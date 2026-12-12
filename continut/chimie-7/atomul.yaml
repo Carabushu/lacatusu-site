@@ -1,6 +1,6 @@
 slug: atomul
 titlu: Atom. Element chimic. Simbol chimic
-eticheta: Chimie · Unitatea 3 · Atomul. Tabelul periodic
+eticheta: Chimie · Unitatea 3 · Lecția 1 din 4
 intrebare: Dacă atomul ar fi un stadion, nucleul ar fi o gămălie de ac
 intro: Totul în jurul tău e făcut din atomi. Află din ce sunt făcuți ei, cum îi „numărăm” cu două numere, Z și A, și de ce fierul se scrie Fe.
 durata: cam 30 de minute
@@ -276,8 +276,8 @@ surse:
 - '<a href="https://en.wikipedia.org/wiki/Tellurium">Tellurium</a> (Wikipedia): descoperirea telurului în 1782, la Zlatna.'
 - Desenele sunt făcute special pentru această pagină și sunt schematice, nu la scară.
 linkuri_subsol:
-- - ../biologie-7/gustul.html
-  - 'Lecția de biologie: Limba și simțul gustului'
+- - izotopi.html
+  - 'Lecția următoare: Izotopi. Masa atomică relativă. Mol de atomi'
 intrebari:
 - id: a-m1
   at: particule

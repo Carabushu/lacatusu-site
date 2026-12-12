@@ -1,0 +1,67 @@
+<div class="lab" id="lab-straturi">
+<h3>Laborator: așază electronii pe straturi</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: tu îi așezi</button></div>
+<div class="grid">
+<svg viewBox="0 0 400 400" role="img" aria-label="Atomul cu nucleul în centru și straturile de electroni K, L, M, N ca cercuri în jurul lui"></svg>
+<div>
+<div class="ctl ctl-ex"><span>Electroni (Z)</span><button data-d="-1" aria-label="scoate un electron">−</button><b data-v="z">1</b><button data-d="1" aria-label="adaugă un electron">+</button></div>
+<div class="ctl-joc" style="display:none;flex-wrap:wrap;gap:8px;margin-bottom:10px"><button data-s="0">pe K</button><button data-s="1">pe L</button><button data-s="2">pe M</button><button data-s="3">pe N</button></div>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Model simplificat (cercuri pentru straturi), folosit la clasa a VII-a pentru primele 20 de elemente: K se umple cu 2 electroni, L cu 8, M cu 8, apoi începe N.</p>
+</div>
+<script>
+{
+const EL = [null,['H','hidrogen'],['He','heliu'],['Li','litiu'],['Be','beriliu'],['B','bor'],['C','carbon'],['N','azot'],['O','oxigen'],['F','fluor'],['Ne','neon'],['Na','sodiu'],['Mg','magneziu'],['Al','aluminiu'],['Si','siliciu'],['P','fosfor'],['S','sulf'],['Cl','clor'],['Ar','argon'],['K','potasiu'],['Ca','calciu']];
+const CAP = [2, 8, 8, 2], NAME = ['K', 'L', 'M', 'N'];
+const lab = document.getElementById('lab-straturi'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const conf = z => { const s = []; let l = z; for (const c of CAP) { if (l <= 0) break; s.push(Math.min(c, l)); l -= c; } return s; };
+const txt = s => s.map((k, i) => `${NAME[i]}: ${k}e⁻`).join(', ');
+function draw(sh, Z, hiLast) {
+  let g = '';
+  for (let i = 0; i < 4; i++) { const r = 70 + i * 38; g += `<circle cx="200" cy="200" r="${r}" fill="none" stroke="var(--line)" stroke-width="2" ${i >= sh.length ? 'stroke-dasharray="4 6"' : ''}/><text x="${200 + r * 0.72 + 6}" y="${200 - r * 0.72}" font-size="14" fill="currentColor">${NAME[i]}</text>`; }
+  sh.forEach((k, i) => { const r = 70 + i * 38;
+    for (let j = 0; j < k; j++) { const a = j / (i ? 8 : 2) * 2 * Math.PI - Math.PI / 2, last = hiLast && i === sh.length - 1 && j === k - 1;
+      g += `<circle cx="${200 + r * Math.cos(a)}" cy="${200 + r * Math.sin(a)}" r="${last ? 9 : 7}" fill="${last ? '#e85d04' : '#ffd166'}" stroke="#a07800"/>`; } });
+  g += `<circle cx="200" cy="200" r="30" fill="#c1121f"/><text x="200" y="207" font-size="20" fill="#fff" text-anchor="middle">+${Z}</text>`;
+  svg.innerHTML = g;
+}
+let z = 1;
+function explore() {
+  const s = conf(z), last = s[s.length - 1], i = s.length - 1, full = last === CAP[i];
+  draw(s, z, true);
+  lab.querySelector('[data-v="z"]').textContent = z;
+  let st = full ? (i === 0 ? '<b>Structură de dublet</b>: ultimul strat (K) e complet, cu 2 electroni. Atom stabil.' : (last === 8 ? '<b>Structură de octet</b>: 8 electroni pe ultimul strat. Atom stabil.' : 'Ultimul strat are 2 electroni.')) : `Ultimul strat (${NAME[i]}) e <b>în curs de completare</b>.`;
+  out.innerHTML = `<div class="big">${EL[z][0]}</div><b>${EL[z][1]}</b>, Z = ${z}: ${z} protoni și ${z} electroni<br><b>Configurația:</b> ${txt(s)}<br>Straturi ocupate: <b>${s.length}</b> · electroni pe ultimul strat: <b>${last}</b><br>${st}<br><span style="color:var(--mute)">Portocaliu = electronul distinctiv, cel adăugat față de elementul anterior.</span>`;
+}
+lab.querySelectorAll('[data-d]').forEach(b => b.addEventListener('click', () => { z = Math.max(1, Math.min(20, z + +b.dataset.d)); explore(); }));
+// Provocare
+let goal = 0, cur = [], round = 0, err = 0, total = 0;
+const POOL = [3, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 19, 20];
+function newGoal() { goal = POOL[Math.floor(Math.random() * POOL.length)]; cur = []; err = 0; round++; show(''); }
+function show(msg) {
+  const n = cur.reduce((a, b) => a + b, 0);
+  draw(cur, goal, false);
+  out.innerHTML = `<b>Runda ${round}:</b> așază cei <b>${goal}</b> electroni ai atomului de <b>${EL[goal][1]}</b> (${EL[goal][0]}, Z = ${goal}). Apasă stratul pe care merge electronul următor.<br>Așezați: ${n} din ${goal}${n ? ' · ' + txt(cur) : ''}<div class="fb" style="margin-top:6px">${msg}</div>`;
+}
+lab.querySelectorAll('[data-s]').forEach(b => b.addEventListener('click', () => {
+  const n = cur.reduce((a, c) => a + c, 0); if (n >= goal) return;
+  const s = +b.dataset.s, want = cur.length && cur[cur.length - 1] < CAP[cur.length - 1] ? cur.length - 1 : cur.length;
+  if (s !== want) { err++; show(`<span style="color:var(--bad)">✘ Nu acolo.</span> ${s < want ? `Stratul ${NAME[s]} e deja plin (maxim ${CAP[s]} electroni aici).` : `Electronii ocupă întâi straturile apropiate de nucleu: ${NAME[want]} nu e încă plin.`}`); return; }
+  if (s === cur.length) cur.push(1); else cur[s]++;
+  const m = n + 1;
+  if (m === goal) { total++; const last = cur[cur.length - 1];
+    show(`<span style="color:var(--good)">✔ Gata${err ? '' : ', fără nicio greșeală'}!</span> ${EL[goal][0]}: ${txt(cur)}. ${cur.length} straturi ocupate, ${last} electroni pe ultimul strat. <button data-next>Alt element</button>`);
+    out.querySelector('[data-next]').onclick = newGoal; }
+  else show('<span style="color:var(--good)">✔</span>');
+}));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const joc = b.dataset.m === 'joc';
+  lab.querySelector('.ctl-ex').style.display = joc ? 'none' : ''; lab.querySelector('.ctl-joc').style.display = joc ? 'flex' : 'none';
+  if (joc) { round = 0; newGoal(); } else explore();
+}));
+explore();
+}
+</script>

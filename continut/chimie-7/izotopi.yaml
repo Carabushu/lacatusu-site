@@ -1,0 +1,174 @@
+slug: izotopi
+titlu: "Izotopi. Masa atomică relativă. Mol de atomi"
+eticheta: "Chimie · Unitatea 3 · Lecția 2 din 4"
+intrebare: "Cum numeri atomii dintr-un cui fără să-i vezi?"
+intro: "Îi cântărești! Afli de ce atomii aceluiași element nu sunt toți la fel de grei (**izotopii**), ce înseamnă **masa atomică relativă** și cum „numără” chimiștii atomii cu pachete uriașe numite **moli**."
+durata: cam 30 de minute
+descriere: "Izotopi, masa atomică relativă și molul de atomi pentru clasa a VII-a: izotopii hidrogenului, unitatea atomică de masă, calculul masei atomice a clorului, numărul lui Avogadro, probleme rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Cei trei izotopi ai hidrogenului: protiu, deuteriu și tritiu, cu 0, 1 și 2 neutroni">
+  <g fill="none" stroke="rgba(255,255,255,.5)" stroke-width="2"><circle cx="80" cy="170" r="55"/><circle cx="200" cy="170" r="55"/><circle cx="320" cy="170" r="55"/></g>
+  <g stroke="#fff" stroke-width="2">
+  <circle cx="80" cy="170" r="14" fill="#c1121f"/>
+  <circle cx="192" cy="170" r="14" fill="#c1121f"/><circle cx="212" cy="170" r="14" fill="#dfe6ee"/>
+  <circle cx="312" cy="162" r="14" fill="#c1121f"/><circle cx="330" cy="174" r="14" fill="#dfe6ee"/><circle cx="310" cy="184" r="14" fill="#dfe6ee"/>
+  </g>
+  <g fill="#ffd166" stroke="#fff" stroke-width="2"><circle cx="135" cy="170" r="8"/><circle cx="255" cy="170" r="8"/><circle cx="375" cy="170" r="8"/></g>
+  <g fill="#fff" font-family="Literata,Georgia,serif" text-anchor="middle">
+  <text x="80" y="260" font-size="24">¹₁H</text><text x="200" y="260" font-size="24">²₁H</text><text x="320" y="260" font-size="24">³₁H</text>
+  <text x="80" y="288" font-size="15">protiu</text><text x="200" y="288" font-size="15">deuteriu</text><text x="320" y="288" font-size="15">tritiu</text>
+  <text x="200" y="60" font-size="17">același element, mase diferite</text>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Tabelul periodic scrie că masa atomică a clorului este 35,5. Dar un atom are un număr întreg de protoni și neutroni. Cum e posibil?"
+  variante: "a) Clorul are jumătăți de neutroni · b) Clorul din natură e un amestec de atomi cu mase diferite, iar 35,5 e o medie · c) E o greșeală de tipar"
+  raspuns: |
+    **b)** Clorul din natură e un amestec: cam trei pătrimi din atomi au numărul de masă **35**, iar restul **37**. Media lor ponderată iese aproximativ **35,5**. Atomii aceluiași element cu mase diferite se numesc **izotopi**. Exact asta afli în lecție.
+toc_extra:
+- [utilizari, romania, În România]
+sectiuni:
+- id: izotopi
+  titlu: "Același element, mase diferite"
+  toc: Izotopii
+  md: |
+    În **1912–1913**, fizicianul britanic **J. J. Thomson** și asistentul său Francis Aston au trecut neon printr-un aparat care desparte atomii după masă. Au găsit **două** feluri de atomi de neon: unii cu numărul de masă **20**, alții cu **22**. Amândouă aveau însă **Z = 10**.
+
+    Dacă Z e același, numărul de protoni și de electroni e același. Diferă doar numărul de **neutroni**: 10 la neon-20, 12 la neon-22. Astfel de atomi se numesc **izotopi**.
+
+    :::cards
+    **Izotopii** sunt specii de atomi cu **același număr atomic Z**, dar cu **număr de masă A diferit**, pentru că au număr diferit de **neutroni**.
+    **De unde vine numele** din grecește: *isos* = același, *topos* = loc. Izotopii ocupă **același loc** în Tabelul periodic, fiindcă sunt același element.
+    :::
+
+    Cele mai multe elemente din natură sunt **amestecuri** de doi sau mai mulți izotopi. Câteva au un singur fel de atomi (sunt **monoizotopice**), de exemplu sodiul, aluminiul, fosforul și beriliul.
+
+    **Izotopii hidrogenului** au chiar nume proprii:
+
+    | Izotop | Notație | Protoni | Neutroni | Electroni |
+    |---|---|---|---|---|
+    | protiu (hidrogen ușor) | ¹₁H | 1 | 0 | 1 |
+    | deuteriu (hidrogen greu) | ²₁H sau D | 1 | 1 | 1 |
+    | tritiu (hidrogen supergreu) | ³₁H sau T | 1 | 2 | 1 |
+
+    [[lab cantar]]
+- id: utilizari
+  titlu: "Izotopi stabili și radioactivi"
+  toc: Utilizări
+  md: |
+    Mulți izotopi sunt **stabili**: rămân neschimbați oricât timp. Alții sunt **radioactivi**: se transformă singuri în alți atomi, mai stabili (se **dezintegrează**), și eliberează energie. **Toți izotopii elementelor de după bismut** (Bi, Z = 83) în Tabelul periodic sunt radioactivi.
+
+    :::cards
+    **Deuteriul** intră în **apa grea** (apă în care hidrogenul e deuteriu), folosită în unele reactoare nucleare.
+    **Tritiul** face să lumineze în întuneric unele cadrane de ceas și indicatoare „Ieșire”.
+    **Carbonul-14** ajută arheologii să afle vârsta oaselor și a lemnului vechi.
+    :::
+
+    :::test
+    Tritiul **a fost obținut artificial**. Toți izotopii elementelor de după bismut sunt radioactivi. Se cunosc **aproximativ 280** de izotopi stabili.
+    ---
+    Tritiul se formează și **în natură**, în cantități foarte mici, când radiațiile cosmice lovesc aerul; cel folosit se obține însă în reactoare. Numărul izotopilor stabili cunoscuți azi este **251**. La test scrie ce cere manualul.
+    :::
+
+    :::ro Apa grea de la Drobeta-Turnu Severin
+    Centrala nucleară de la **Cernavodă** are reactoare de tip **CANDU**, care folosesc **apă grea** ca să încetinească neutronii și ca să răcească reactorul. Cele **două reactoare** produc în jur de **20%** din curentul electric al României. Apa grea a fost produsă în România, la uzina de lângă **Drobeta-Turnu Severin**, care a funcționat din 1987 până în 2015 și a fost una dintre cele mai mari fabrici de apă grea din lume. Nuclearelectrica vrea să o repornească pentru viitoarele reactoare 3 și 4.
+    :::
+
+    [[fig cernavoda.webp | Clădirile cilindrice ale reactoarelor centralei de la Cernavodă, cu un grup de oameni în prim-plan | **Centrala nucleară de la Cernavodă** (decembrie 2024). Cilindrii mari adăpostesc reactoarele. Foto: IAEA Imagebank, CC BY 2.0, prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cernavoda_Nuclear_Power_Plant_of_Romania_in_December_2024_on_an_IAEA_IPPAS_mission_to_advise_on_facility_security_-_1.jpg).]]
+- id: masa
+  titlu: "Masa atomică relativă"
+  toc: Masa atomică
+  md: |
+    Un atom cântărește cam **0,000 000 000 000 000 000 000 000 01 kg**. Kilogramul e o unitate mult prea mare pentru el, așa că chimiștii au ales o unitate pe măsura atomilor:
+
+    :::cards
+    **Unitatea atomică de masă** (u.a.m. sau u) = a **12-a parte** din masa unui atom de carbon-12, ¹²₆C. 1 u.a.m. = 1,66 · 10⁻²⁷ kg.
+    **Masa atomică relativă** arată **de câte ori** este mai mare masa unui atom decât unitatea atomică de masă.
+    :::
+
+    Pentru un element care e amestec de izotopi, masa atomică este o **medie ponderată**: fiecare număr de masă contează după cât de des apare (abundența lui, în procente):
+
+    **mₐ = a₁/100 · A₁ + a₂/100 · A₂ + …**
+
+    De aceea masele atomice nu sunt numere întregi (sulf 32,066; magneziu 24,305), dar sunt **apropiate** de numere întregi. **În probleme folosești masele rotunjite** la cel mai apropiat întreg, **cu excepția clorului: 35,5**.
+
+    :::box Exemplu rezolvat: masa atomică a clorului
+    **Date:** ³⁵₁₇Cl are abundența 75,77%, iar ³⁷₁₇Cl are 24,23%.
+
+    **Rezolvare:** mₐ = 75,77/100 · 35 + 24,23/100 · 37 = 26,52 + 8,97 = **35,48 u.a.m.** ≈ 35,5.
+
+    **Verificare:** rezultatul e între 35 și 37 și mai aproape de 35, izotopul cu procentul mai mare. ✓
+    :::
+- id: mol
+  titlu: "Molul: un pachet uriaș de atomi"
+  toc: Molul
+  md: |
+    O duzină înseamnă 12 bucăți, oricare ar fi ele. Chimiștii au și ei un „pachet”, doar că mult mai mare: **molul**.
+
+    :::cards
+    **Molul** este cantitatea de substanță care conține tot atâția atomi câți sunt în **12 g de carbon-12**.
+    **Numărul lui Avogadro** Nₐ = **6,022 · 10²³** atomi într-un mol, pentru orice element. Poartă numele savantului italian Amedeo Avogadro.
+    **1 mol de atomi** cântărește **masa atomică a elementului, exprimată în grame**: 1 mol de H = 1 g; 1 mol de Fe = 56 g.
+    :::
+
+    :::box Exemplu rezolvat: câți atomi are un cui?
+    **Problema:** Un cui de fier are 1,68 g. Câți atomi de fier conține? (Fe = 56)
+
+    **1. Câți moli?** 1 mol Fe ……… 56 g; x mol ……… 1,68 g → x = 1,68 / 56 = **0,03 mol**.
+
+    **2. Câți atomi?** 1 mol ……… 6,022 · 10²³ atomi; 0,03 mol ……… y → y = 0,03 · 6,022 · 10²³ = **1,8066 · 10²² atomi**.
+
+    **Pe scurt:** grame → (împarți la masa atomică) → moli → (înmulțești cu Nₐ) → atomi.
+    :::
+
+    <details><summary>Încearcă singur: câți atomi sunt în 4 g de sulf (S = 32)? Vezi rezolvarea</summary><p>n = 4 / 32 = 0,125 mol; atomi = 0,125 · 6,022 · 10²³ = 7,5275 · 10²² atomi.</p></details>
+
+    :::sci Ce știe știința azi
+    Din 2019, molul nu se mai definește prin cele 12 g de carbon-12, ci direct prin numărul lui Avogadro, fixat **exact**: 6,022 140 76 · 10²³. Pentru calculele tale nu se schimbă nimic: folosești 6,022 · 10²³.
+    :::
+pe_scurt:
+- "**Izotopii** au același Z (aceiași protoni și electroni), dar A diferit, pentru că au alt număr de **neutroni**. Ocupă același loc în Tabelul periodic."
+- "Izotopii hidrogenului: **protiu** ¹₁H, **deuteriu** ²₁H (D), **tritiu** ³₁H (T)."
+- "**1 u.a.m.** = a 12-a parte din masa atomului de ¹²₆C = 1,66 · 10⁻²⁷ kg. **Masa atomică relativă** arată de câte ori atomul e mai greu decât 1 u.a.m."
+- "Masa atomică a unui element = media ponderată a izotopilor: mₐ = a₁/100 · A₁ + a₂/100 · A₂ + … În probleme: valori rotunjite, clorul 35,5."
+- "**1 mol** de atomi conține **6,022 · 10²³** atomi (numărul lui Avogadro) și cântărește masa atomică în grame."
+- "Grame → moli: împarți la masa atomică. Moli → atomi: înmulțești cu 6,022 · 10²³."
+greseli:
+- ["Izotopii au același număr de neutroni.", "Izotopii au același număr de protoni (același Z) și număr diferit de neutroni."]
+- ["Izotopii sunt elemente diferite.", "Izotopii sunt atomi ai aceluiași element; de aceea stau în același loc în Tabelul periodic."]
+- ["Masa atomică a unui element este egală cu numărul de masă.", "Masa atomică e o medie a izotopilor, deci în general diferă de numărul de masă al unui atom anume."]
+- ["1 mol de fier și 1 mol de aluminiu cântăresc la fel.", "Au același număr de atomi (6,022 · 10²³), dar mase diferite: 56 g, respectiv 27 g."]
+glosar:
+- [izotopi, "atomi cu același Z și A diferit (număr diferit de neutroni)"]
+- [abundență, "procentul în care se găsește un izotop în elementul din natură"]
+- [u.a.m., "unitatea atomică de masă: 1/12 din masa atomului de carbon-12"]
+- [masă atomică relativă, "de câte ori e mai mare masa atomului decât 1 u.a.m."]
+- [mol, "cantitatea de substanță cu 6,022 · 10²³ particule"]
+- [numărul lui Avogadro, "Nₐ = 6,022 · 10²³ particule pe mol"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 3, lecția „Izotopi. Masa atomică relativă. Mol de atomi” (definiții, exercițiile și testul de evaluare)."
+- "[Discovery of neon-22](https://www.nndc.bnl.gov/discovery/abstracts/10/22.pdf) (NNDC, Brookhaven): Thomson a observat în 1913 cele două mase ale neonului; Aston a separat izotopii."
+- "[Stable nuclide](https://en.wikipedia.org/wiki/Stable_nuclide) (Wikipedia): 251 de nuclizi stabili; niciun izotop stabil după plumb."
+- "[Tritium](https://en.wikipedia.org/wiki/Tritium) (Wikipedia): tritiul natural din radiațiile cosmice, folosirea în surse de lumină."
+- "[Cernavodă Nuclear Power Plant](https://en.wikipedia.org/wiki/Cernavoda_nuclear_power_plant) (Wikipedia): reactoare CANDU cu apă grea, două unități, circa 20% din electricitate."
+- "[Nuclearelectrica preia Uzina de Apă Grea Severin](https://www.capital.ro/nuclearelectrica-preia-uzina-de-apa-grea-severin-acum-in-faliment-va-fi-necesara-pentru-reactoarele-3-si-4.html) (Capital): producție 1987–2015, una dintre cele mai mari capacități din lume."
+- "[SI Brochure, Appendix 2: the mole](https://www.bipm.org/documents/20126/41489679/SI-App2-mole.pdf) (BIPM): definiția molului din 2019."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [atomul.html, "Lecția anterioară: Atom. Element chimic. Simbol chimic"]
+- [invelisul.html, "Lecția următoare: Învelișul de electroni. Configurații electronice"]
+intrebari:
+- {id: "iz-m1", at: izotopi, sec: izotopi, t: mcq, q: "Prin ce se deosebesc izotopii aceluiași element?", o: ["prin numărul de protoni", "prin numărul de neutroni", "prin numărul de electroni"], a: 1, e: "Izotopii au același Z (protoni și electroni la fel) și număr diferit de neutroni, deci A diferit."}
+- {id: "iz-m2", at: izotopi, sec: izotopi, t: num, q: "Câți neutroni are tritiul, ³₁H?", a: 2, e: "N = A − Z = 3 − 1 = 2."}
+- {id: "iz-m3", at: utilizari, sec: utilizari, t: tf, q: "Toți izotopii elementelor situate după bismut în Tabelul periodic sunt radioactivi.", a: true, e: "De la Z = 84 în sus nu există izotopi stabili."}
+- {id: "iz-m4", at: masa, sec: masa, t: mcq, q: "Unitatea atomică de masă este:", o: ["masa unui atom de hidrogen", "a 12-a parte din masa unui atom de carbon-12", "1 gram"], a: 1, e: "1 u.a.m. = 1/12 din masa atomului ¹²₆C = 1,66 · 10⁻²⁷ kg."}
+- {id: "iz-m5", at: mol, sec: mol, t: num, q: "Câți moli de atomi sunt în 64 g de sulf (S = 32)?", a: 2, e: "n = 64 / 32 = 2 mol."}
+- {id: "iz-m6", at: mol, sec: mol, t: tf, q: "1 mol de potasiu și 1 mol de sodiu conțin același număr de atomi.", a: true, e: "Orice mol conține 6,022 · 10²³ atomi; diferă doar masa (39 g, respectiv 23 g)."}
+- {id: "iz-1", at: final, sec: izotopi, t: tf, q: "Atomii ⁶⁴₃₀Zn și ⁶⁶₃₀Zn au același număr de neutroni.", a: false, e: "Au același număr de protoni (30). Neutronii: 34, respectiv 36."}
+- {id: "iz-2", at: final, sec: masa, t: mcq, q: "Bromul are doi izotopi, ⁷⁹Br și ⁸¹Br, aproape în procente egale. Masa lui atomică este aproximativ:", o: ["79", "80", "81", "160"], a: 1, e: "Cu abundențe aproape egale, media e la mijloc: ≈ 80 (valoarea exactă e 79,9)."}
+- {id: "iz-3", at: final, sec: masa, t: mcq, q: "Un element are izotopii A = 10 (20%) și A = 11 (80%). Cât este masa atomică?", o: ["10,2", "10,5", "10,8", "21"], a: 2, e: "20/100 · 10 + 80/100 · 11 = 2 + 8,8 = 10,8 u.a.m. (este borul)."}
+- {id: "iz-4", at: final, sec: mol, t: num, q: "Câte grame cântăresc 0,5 mol de atomi de calciu (Ca = 40)?", a: 20, e: "m = 0,5 · 40 = 20 g."}
+- {id: "iz-5", at: final, sec: mol, t: mcq, q: "Câți atomi sunt în 0,5 mol de zinc?", o: ["6,022 · 10²³", "3,011 · 10²³", "12,044 · 10²³", "0,5"], a: 1, e: "0,5 · 6,022 · 10²³ = 3,011 · 10²³ atomi."}
+- {id: "iz-6", at: final, sec: izotopi, t: match, q: "Potrivește izotopul hidrogenului cu numărul lui de neutroni.", pairs: [["protiu", "0 neutroni"], ["deuteriu", "1 neutron"], ["tritiu", "2 neutroni"]], e: "Toți au 1 proton (Z = 1); A = 1, 2, 3."}
+- {id: "iz-7", at: final, sec: masa, t: tf, q: "Masa atomică a unui element este mai apropiată de numărul de masă al izotopului cel mai abundent.", a: true, e: "E o medie ponderată: izotopul cu procentul cel mai mare „trage” media spre el (clorul: 35,5, aproape de 35)."}
+- {id: "iz-8", at: final, sec: mol, t: num, q: "Câți moli de atomi de aluminiu sunt în 54 g de aluminiu (Al = 27)?", a: 2, e: "n = 54 / 27 = 2 mol."}

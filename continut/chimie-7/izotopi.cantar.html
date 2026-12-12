@@ -1,0 +1,96 @@
+<div class="lab" id="lab-izotopi">
+<h3>Laborator: fabrica de izotopi</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="grid">
+<svg viewBox="0 30 320 260" role="img" aria-label="Nucleul atomului ales: protoni roșii și neutroni gri"></svg>
+<div>
+<div class="ctl-ex">
+<div class="tabs el"><button data-e="H" aria-pressed="true">Hidrogen</button><button data-e="C" aria-pressed="false">Carbon</button><button data-e="Ne" aria-pressed="false">Neon</button><button data-e="Cl" aria-pressed="false">Clor</button></div>
+<div class="ctl"><span>Neutroni</span><button data-d="-1" aria-label="scoate un neutron">−</button><b data-v="n">0</b><button data-d="1" aria-label="adaugă un neutron">+</button></div>
+</div>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Model simplificat, nu la scară. Abundențele (procentele din natură) sunt valorile IUPAC rotunjite. Electronii nu sunt desenați: izotopii unui element au același număr de electroni.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-izotopi'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const EL = {
+  H: {Z: 1, nume: 'hidrogen', min: 0, iz: {0: ['protiu (hidrogen ușor)', 99.98, 'stabil, aproape tot hidrogenul din natură'], 1: ['deuteriu, D (hidrogen greu)', 0.02, 'stabil; din el se face apa grea'], 2: ['tritiu, T (hidrogen supergreu)', 0, 'radioactiv; în natură doar urme, se obține mai ales în reactoare']}},
+  C: {Z: 6, nume: 'carbon', min: 4, iz: {6: ['carbon-12', 98.9, 'stabil; din el se definește unitatea atomică de masă'], 7: ['carbon-13', 1.1, 'stabil'], 8: ['carbon-14', 0, 'radioactiv, doar urme; folosit la datarea obiectelor vechi']}},
+  Ne: {Z: 10, nume: 'neon', min: 8, iz: {10: ['neon-20', 90.48, 'stabil'], 11: ['neon-21', 0.27, 'stabil'], 12: ['neon-22', 9.25, 'stabil']}},
+  Cl: {Z: 17, nume: 'clor', min: 16, iz: {18: ['clor-35', 75.76, 'stabil'], 20: ['clor-37', 24.24, 'stabil'], 19: ['clor-36', 0, 'radioactiv, doar urme']}}
+};
+const sup = n => String(n).split('').map(c => '⁰¹²³⁴⁵⁶⁷⁸⁹'[c]).join('');
+const sub = n => String(n).split('').map(c => '₀₁₂₃₄₅₆₇₈₉'[c]).join('');
+const SYM = {H: 'H', C: 'C', Ne: 'Ne', Cl: 'Cl'};
+let e = 'H', n = 0;
+function nucleus(Z, N) {
+  const mix = []; let a = Z, b = N;
+  while (a || b) { if (a) { mix.push('p'); a--; } if (b) { mix.push('n'); b--; } }
+  let g = '';
+  mix.forEach((t, i) => { const r = 11 * Math.sqrt(i), q = i * 2.39996;
+    g += `<circle cx="${160 + r * Math.cos(q)}" cy="${130 + r * Math.sin(q)}" r="12" fill="${t === 'p' ? '#c1121f' : '#dfe6ee'}" stroke="${t === 'p' ? '#fff' : '#7a8899'}" stroke-width="1.5"/>`; });
+  g += `<g font-size="15" fill="currentColor"><circle cx="40" cy="268" r="9" fill="#c1121f"/><text x="56" y="273">protoni: ${Z}</text><circle cx="180" cy="268" r="9" fill="#dfe6ee" stroke="#7a8899"/><text x="196" y="273">neutroni: ${N}</text></g>`;
+  svg.innerHTML = g;
+}
+function mixture(el) {
+  const L = Object.entries(el.iz).filter(x => x[1][1] > 0);
+  const m = L.reduce((s, [N, v]) => s + v[1] / 100 * (el.Z + +N), 0);
+  const bar = L.map(([N, v], i) => `<span style="display:inline-block;height:14px;width:${Math.max(v[1], 1.5)}%;background:${['#0b4f8a', '#6fa8dc', '#c9daf8'][i]}" title="${v[0]}"></span>`).join('');
+  return `<div style="margin-top:10px;font-size:14px"><b>Amestecul din natură:</b> ${L.map(([N, v]) => `${sup(el.Z + +N)}${SYM[e]} ${String(v[1]).replace('.', ',')}%`).join(' · ')}<div style="background:#eee;border-radius:4px;overflow:hidden;margin:4px 0;white-space:nowrap">${bar}</div>Masa atomică ≈ ${m.toFixed(2).replace('.', ',')} u.a.m., mai aproape de izotopul cel mai abundent.</div>`;
+}
+function draw() {
+  const el = EL[e], A = el.Z + n, iz = el.iz[n];
+  nucleus(el.Z, n);
+  lab.querySelector('[data-v="n"]').textContent = n;
+  let txt = `<div class="big">${sup(A)}${sub(el.Z)}${SYM[e]}</div><b>${el.nume}</b> · Z = ${el.Z} · A = ${A} · neutroni = ${n}<br>`;
+  txt += iz ? `<b>${iz[0]}</b>: ${iz[2]}${iz[1] ? ` (${String(iz[1]).replace('.', ',')}% din atomii din natură)` : ''}.` : 'Acest izotop nu există stabil: dacă se formează, se dezintegrează repede.';
+  out.innerHTML = txt + mixture(el);
+  lab.querySelectorAll('[data-e]').forEach(b => b.setAttribute('aria-pressed', b.dataset.e === e));
+}
+lab.querySelectorAll('[data-e]').forEach(b => b.addEventListener('click', () => { e = b.dataset.e; n = +Object.keys(EL[e].iz)[0]; draw(); }));
+lab.querySelectorAll('[data-d]').forEach(b => b.addEventListener('click', () => { const el = EL[e]; n = Math.max(el.min, Math.min(el.min + 6, n + +b.dataset.d)); draw(); }));
+// Provocare
+const R = a => a[Math.floor(Math.random() * a.length)];
+const PAIRS = [[[12, 6, 'C'], [14, 6, 'C'], true], [[35, 17, 'Cl'], [37, 17, 'Cl'], true], [[14, 6, 'C'], [14, 7, 'N'], false], [[40, 18, 'Ar'], [40, 20, 'Ca'], false], [[1, 1, 'H'], [3, 1, 'H'], true], [[16, 8, 'O'], [18, 8, 'O'], true], [[23, 11, 'Na'], [24, 12, 'Mg'], false], [[63, 29, 'Cu'], [65, 29, 'Cu'], true]];
+let qs = [], k = 0, ok = 0, first = true;
+const fmt = x => x.toFixed(1).replace('.', ',');
+function make() {
+  const L = [];
+  for (const p of PAIRS.slice().sort(() => Math.random() - 0.5).slice(0, 3)) {
+    L.push({q: `Atomii ${sup(p[0][0])}${sub(p[0][1])}${p[0][2]} și ${sup(p[1][0])}${sub(p[1][1])}${p[1][2]} sunt izotopi?`, o: ['Da', 'Nu'], a: p[2] ? 0 : 1,
+      e: p[2] ? 'Da: același Z (același element), A diferit, deci alt număr de neutroni.' : 'Nu: au Z diferit, deci sunt elemente diferite. Izotopii au același Z.', nuc: p});
+  }
+  for (let i = 0; i < 3; i++) {
+    const A1 = R([10, 20, 24, 28, 35, 50, 63]), a1 = R([20, 25, 40, 60, 75, 80, 90]), A2 = A1 + 2;
+    const m = (a1 * A1 + (100 - a1) * A2) / 100, wrong = ((100 - a1) * A1 + a1 * A2) / 100;
+    const o = [fmt(m), fmt(wrong), fmt(A1 + 1)];
+    if (o[1] === o[0] || o[2] === o[0]) { i--; continue; }
+    const ord = [0, 1, 2].sort(() => Math.random() - 0.5);
+    L.push({q: `Un element are doi izotopi: A = ${A1} (${a1}%) și A = ${A2} (${100 - a1}%). Cât este masa atomică?`, o: ord.map(j => o[j]), a: ord.indexOf(0),
+      e: `${a1}/100 · ${A1} + ${100 - a1}/100 · ${A2} = ${fmt(m)} u.a.m. Rezultatul e mai aproape de izotopul cu procentul mai mare.`});
+  }
+  return L;
+}
+function ask() {
+  if (k >= qs.length) { out.innerHTML = `<b>Gata: ${ok} din ${qs.length} din prima încercare.</b> Apasă din nou „Provocare” pentru alt set.`; nucleus(EL[e].Z, n); return; }
+  const q = qs[k];
+  if (q.nuc) { nucleus(q.nuc[0][1], q.nuc[0][0] - q.nuc[0][1]); }
+  out.innerHTML = `<b>Întrebarea ${k + 1} din ${qs.length}:</b> ${q.q}<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">${q.o.map((t, i) => `<button data-a="${i}">${t}</button>`).join('')}</div><div class="fb"></div>`;
+  out.querySelectorAll('[data-a]').forEach(b => b.addEventListener('click', () => {
+    const fb = out.querySelector('.fb');
+    if (+b.dataset.a === q.a) { if (first) ok++; first = true; fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q.e}`; out.querySelectorAll('[data-a]').forEach(x => x.disabled = true); k++; setTimeout(ask, 2600); }
+    else { first = false; fb.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> ${q.nuc ? 'Uită-te la numărul de jos (Z).' : 'Înmulțește fiecare număr de masă cu procentul lui și adună.'}`; }
+  }));
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const joc = b.dataset.m === 'joc';
+  lab.querySelector('.ctl-ex').style.display = joc ? 'none' : 'block';
+  if (joc) { qs = make(); k = 0; ok = 0; first = true; ask(); } else draw();
+}));
+draw();
+}
+</script>

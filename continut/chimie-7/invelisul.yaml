@@ -1,0 +1,159 @@
+slug: invelisul
+titlu: "Învelișul de electroni. Configurații electronice"
+eticheta: "Chimie · Unitatea 3 · Lecția 3 din 4"
+intrebare: "De ce aleargă toți pe culoarul din interior?"
+intro: "Pentru că e drumul cel mai scurt. Electronii fac la fel: stau cât mai aproape de nucleu, pe **straturi**. Afli câți electroni încap pe fiecare strat, cum scrii **configurația electronică** și ce înseamnă **dublet** și **octet**."
+durata: cam 25 de minute
+descriere: "Învelișul de electroni pentru clasa a VII-a: straturile K, L, M, N, formula 2n², configurația electronică a primelor 20 de elemente, electronul distinctiv, dublet și octet."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Atomul de sodiu: nucleu și trei straturi de electroni, cu 2, 8 și 1 electroni">
+  <g fill="none" stroke="rgba(255,255,255,.55)" stroke-width="2"><circle cx="200" cy="200" r="62"/><circle cx="200" cy="200" r="108"/><circle cx="200" cy="200" r="154"/></g>
+  <circle cx="200" cy="200" r="30" fill="#c1121f" stroke="#fff" stroke-width="2"/>
+  <text x="200" y="207" fill="#fff" font-size="20" text-anchor="middle" font-family="Literata,Georgia,serif">+11</text>
+  <g fill="#ffd166" stroke="#fff" stroke-width="2">
+  <circle cx="200" cy="138" r="8"/><circle cx="200" cy="262" r="8"/>
+  <circle cx="200" cy="92" r="8"/><circle cx="276" cy="124" r="8"/><circle cx="308" cy="200" r="8"/><circle cx="276" cy="276" r="8"/><circle cx="200" cy="308" r="8"/><circle cx="124" cy="276" r="8"/><circle cx="92" cy="200" r="8"/><circle cx="124" cy="124" r="8"/>
+  </g>
+  <circle cx="200" cy="46" r="10" fill="#e85d04" stroke="#fff" stroke-width="2"/>
+  <g fill="#fff" font-family="Literata,Georgia,serif" font-size="16"><text x="10" y="28">₁₁Na · sodiu</text><text x="246" y="60">K 2 · L 8 · M 1</text><text x="220" y="390" font-size="14">nu la scară</text></g>
+  </svg>
+ghiceste:
+  intrebare: "Atomul de sodiu are 11 electroni. Cum crezi că stau ei în jurul nucleului?"
+  variante: "a) Toți 11 la aceeași distanță de nucleu · b) Pe straturi: 2 aproape de nucleu, 8 mai departe, 1 și mai departe · c) Cum se nimerește, de fiecare dată altfel"
+  raspuns: |
+    **b)** Electronii se așază pe **straturi**. Primul strat (K) primește cel mult 2 electroni, al doilea (L) cel mult 8. Al 11-lea electron al sodiului trebuie să înceapă un strat nou, M. Configurația sodiului este **K: 2, L: 8, M: 1**.
+toc_extra:
+- [invelis, romania, În România]
+sectiuni:
+- id: invelis
+  titlu: "Electronii, ținuți de nucleu"
+  toc: Învelișul
+  md: |
+    **Totalitatea electronilor dintr-un atom formează învelișul de electroni.** Electronii se mișcă foarte repede în jurul nucleului.
+
+    Ce îi ține acolo? **Atracția electrică.** Nucleul are sarcina **+Z**, iar învelișul **−Z**. Sarcinile de semn contrar se atrag, cele de același semn se resping. Atracția e cu atât mai puternică, cu cât particulele sunt **mai aproape**. De aceea electronii tind să stea **cât mai aproape de nucleu**.
+
+    :::box Ca la o cursă pe pistă
+    Alergătorii vor pe **culoarul din interior**: drumul e cel mai scurt și consumă cea mai puțină energie. Pe fiecare culoar încape doar un anumit număr de alergători, așa că, după ce culoarul interior s-a umplut, ceilalți merg pe culoare tot mai depărtate. Electronii se așază la fel, pe **straturi electronice**.
+    :::
+
+    Un atom poate avea până la **7 straturi**, numerotate cu cifre (**n** = 1, 2, … 7) sau cu litere (**K, L, M, N, O, P, Q**). K e cel mai apropiat de nucleu și are energia cea mai mică.
+
+    :::cards
+    **Regula 2n²** stratul cu numărul n poate primi **cel mult 2 · n²** electroni.
+    **K (n = 1)** 2 · 1² = **2** electroni
+    **L (n = 2)** 2 · 2² = **8** electroni
+    **M (n = 3)** 2 · 3² = **18** electroni
+    **N (n = 4)** 2 · 4² = **32** electroni
+    :::
+
+    <figure style="float:right;max-width:200px;margin:0 0 12px 16px"><img src="../img/bohr.webp" width="360" height="507" alt="Fotografie alb-negru a lui Niels Bohr, tânăr, la costum" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption><b>Niels Bohr</b> (1885–1962) a propus în 1913 modelul cu electroni pe straturi. Foto din 1922, AB Lagrelius &amp; Westphal, domeniu public, prin <a href="https://commons.wikimedia.org/wiki/File:Niels_Bohr.jpg">Wikimedia Commons</a>.</figcaption></figure>
+
+    Desenul cu electroni pe cercuri vine de la fizicianul danez **Niels Bohr**, care l-a propus în **1913** și a primit Premiul Nobel pentru fizică în **1922**.
+
+    :::ro Un român a calculat „magnetul” electronului
+    Tot în **1913**, fizicianul **Ștefan Procopiu** (1890–1972), născut la **Bârlad**, a calculat momentul magnetic al electronului, o mărime care arată cât de puternic se comportă electronul ca un mic magnet. Bohr a ajuns la același rezultat independent, puțin mai târziu, de aceea în cărțile românești de fizică mărimea se numește **magnetonul Bohr–Procopiu**. Procopiu a fost profesor la Universitatea din Iași.
+    :::
+
+    [[mini]]
+- id: configuratie
+  titlu: "Configurația electronică"
+  toc: Configurația
+  md: |
+    Straturile se ocupă **în ordinea creșterii energiei**: întâi K, apoi L, apoi M…, fără să se depășească numărul maxim de electroni. **Așezarea electronilor unui atom pe straturi se numește configurația electronică a atomului.**
+
+    Numărul de electroni = numărul de protoni = **Z**. Deci, ca să scrii configurația, îți trebuie doar Z.
+
+    | Element | Z | K | L | M | N |
+    |---|---|---|---|---|---|
+    | H hidrogen | 1 | 1 | | | |
+    | He heliu | 2 | 2 | | | |
+    | Li litiu | 3 | 2 | 1 | | |
+    | C carbon | 6 | 2 | 4 | | |
+    | Ne neon | 10 | 2 | 8 | | |
+    | Na sodiu | 11 | 2 | 8 | 1 | |
+    | Cl clor | 17 | 2 | 8 | 7 | |
+    | Ar argon | 18 | 2 | 8 | 8 | |
+    | K potasiu | 19 | 2 | 8 | 8 | 1 |
+    | Ca calciu | 20 | 2 | 8 | 8 | 2 |
+
+    Fiecare element are cu **un electron mai mult** decât cel dinaintea lui. Acest electron se numește **electron distinctiv**: e ultimul electron așezat.
+
+    :::test
+    La clasa a VII-a lucrezi cu primele 20 de elemente: straturile se umplu cu **2, 8, 8**, apoi electronii 19 și 20 merg pe **N** (potasiul: K 2, L 8, M 8, N 1).
+    ---
+    Stratul M poate primi până la 18 electroni (2 · 3²), dar după primii 8 e mai „ieftin” energetic pentru electron să înceapă stratul N. Locurile rămase pe M se ocupă abia de la elementul 21 (scandiul), lucru pe care îl vei învăța la liceu.
+    :::
+
+    [[lab straturi]]
+
+    [[mini]]
+- id: stabil
+  titlu: "Dublet și octet: straturi complete"
+  toc: Dublet, octet
+  md: |
+    :::cards
+    **Strat complet ocupat** are numărul maxim de electroni pe care îl poate primi.
+    **Strat în curs de completare** are mai puțini electroni decât maximul.
+    **Dublet** 2 electroni pe ultimul strat, când acesta e K (heliul). Structură stabilă.
+    **Octet** 8 electroni pe ultimul strat (neonul, argonul). Structură stabilă.
+    :::
+
+    Heliul are stratul K plin. Următorul element, litiul, își pune electronul distinctiv pe un strat nou, L. Neonul are L plin (octet), iar sodiul începe stratul M. Atomii cu dublet sau octet sunt foarte stabili: de aceea heliul, neonul și argonul aproape că nu reacționează cu nimic.
+
+    :::box Exemplu rezolvat (ca în manual): siliciul
+    **Problema:** Siliciul are în nucleu 14 protoni și 14 neutroni. a) Scrie simbolul atomului. b) Repartizează electronii pe straturi. c) Câți electroni sunt în 0,56 g de siliciu?
+
+    **a)** Z = 14, A = 14 + 14 = 28 → **²⁸₁₄Si**.
+
+    **b)** 14 electroni: **K: 2e⁻, L: 8e⁻, M: 4e⁻**. Ultimul strat (M) e în curs de completare.
+
+    **c)** Masa atomică ≈ 28, deci 0,56 g = 0,56 / 28 = 0,02 mol de atomi = 0,02 · 6,022 · 10²³ = 1,2044 · 10²² atomi. Fiecare atom are 14 electroni: 14 · 1,2044 · 10²² = **1,686 · 10²³ electroni**.
+    :::
+
+    <details><summary>Încearcă singur: elementul care are cu 2 electroni mai mult decât cel cu 2 electroni pe stratul L. Vezi rezolvarea</summary><p>Elementul cu L: 2 are K 2 + L 2 = 4 electroni (beriliu). Cu 2 mai mult: 6 electroni, adică <b>carbonul</b>: K: 2e⁻, L: 4e⁻.</p></details>
+
+    [[mini]]
+pe_scurt:
+- "**Învelișul de electroni** = toți electronii unui atom. Sunt atrași de nucleu (+Z) și stau cât mai aproape de el."
+- "Electronii se așază pe **straturi**: n = 1…7 sau K, L, M, N, O, P, Q. Un strat primește **cel mult 2n²** electroni (K 2, L 8, M 18, N 32)."
+- "Straturile se ocupă în ordinea creșterii energiei: K, apoi L, apoi M. Pentru primele 20 de elemente: **2, 8, 8, 2**."
+- "**Configurația electronică** = așezarea electronilor pe straturi. Număr de electroni = Z."
+- "**Electronul distinctiv** = electronul în plus față de elementul anterior, ultimul așezat."
+- "**Dublet** (2e⁻ pe K) și **octet** (8e⁻ pe ultimul strat) sunt structuri stabile; straturile pot fi complete sau în curs de completare."
+greseli:
+- ["Electronii stau toți la aceeași distanță de nucleu.", "Electronii sunt pe straturi; stratul K e cel mai apropiat de nucleu."]
+- ["Stratul L poate primi 4 electroni (2 · 2).", "Formula e 2 · n²: pentru L, 2 · 2² = 8 electroni."]
+- ["Configurația potasiului: K 2, L 8, M 9.", "Potasiul (Z = 19): K 2, L 8, M 8, N 1."]
+- ["Numărul de electroni este egal cu numărul de neutroni.", "Într-un atom, numărul de electroni este egal cu numărul de protoni (Z)."]
+glosar:
+- [înveliș de electroni, "totalitatea electronilor dintr-un atom"]
+- [strat electronic, "nivel pe care stau electronii (K, L, M…); primește cel mult 2n² electroni"]
+- [configurație electronică, "așezarea electronilor unui atom pe straturi"]
+- [electron distinctiv, "electronul în plus față de elementul anterior"]
+- [dublet, "2 electroni pe ultimul strat (K); structură stabilă"]
+- [octet, "8 electroni pe ultimul strat; structură stabilă"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 3, lecția „Învelișul de electroni. Configurații electronice” (definiții, modelele pentru H–Ne, exercițiile)."
+- "[Bohr model](https://en.wikipedia.org/wiki/Bohr_model) (Wikipedia): modelul din 1913."
+- "[Niels Bohr – Facts](https://www.nobelprize.org/prizes/physics/1922/bohr/facts/) (Nobel Prize): Premiul Nobel pentru fizică, 1922."
+- "[Ștefan Procopiu](https://en.wikipedia.org/wiki/%C8%98tefan_Procopiu) (Wikipedia): născut la Bârlad (1890–1972), lucrarea din 1913 despre momentul magnetic al electronului."
+- "[Bohr magneton](https://en.wikipedia.org/wiki/Bohr_magneton) (Wikipedia): denumirea de magneton Bohr–Procopiu."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [izotopi.html, "Lecția anterioară: Izotopi. Masa atomică relativă. Mol de atomi"]
+- [tabelul.html, "Lecția următoare: Tabelul periodic al elementelor"]
+intrebari:
+- {id: "ie-m1", at: invelis, sec: invelis, t: num, q: "Câți electroni poate primi cel mult stratul M (n = 3)?", a: 18, e: "2 · n² = 2 · 3² = 2 · 9 = 18."}
+- {id: "ie-m2", at: invelis, sec: invelis, t: tf, q: "Electronii tind să ocupe poziții cât mai apropiate de nucleu.", a: true, e: "Atracția nucleului e mai puternică de aproape, iar energia e mai mică."}
+- {id: "ie-m3", at: configuratie, sec: configuratie, t: mcq, q: "Care este configurația electronică a azotului (Z = 7)?", o: ["K: 2, L: 5", "K: 1, L: 6", "K: 7", "K: 2, L: 4, M: 1"], a: 0, e: "7 electroni: 2 pe K (plin), restul de 5 pe L."}
+- {id: "ie-m4", at: configuratie, sec: configuratie, t: num, q: "Câți electroni are pe stratul M atomul de fosfor (Z = 15)?", a: 5, e: "15 = 2 (K) + 8 (L) + 5 (M)."}
+- {id: "ie-m5", at: stabil, sec: stabil, t: mcq, q: "Atomii care au 8 electroni pe ultimul strat au structură de:", o: ["dublet", "octet", "triplet"], a: 1, e: "8 electroni pe ultimul strat = octet (neonul, argonul)."}
+- {id: "ie-1", at: final, sec: stabil, t: tf, q: "Atomul de heliu are structură de dublet.", a: true, e: "Heliul are 2 electroni, pe stratul K, care e astfel complet."}
+- {id: "ie-2", at: final, sec: configuratie, t: num, q: "Câți electroni are pe ultimul strat atomul elementului cu Z = 5?", a: 3, e: "Borul: K 2, L 3. Pe ultimul strat (L) are 3 electroni."}
+- {id: "ie-3", at: final, sec: configuratie, t: num, q: "Câți electroni are pe primul strat atomul elementului cu Z = 12?", a: 2, e: "Primul strat (K) primește cel mult 2 electroni, iar la magneziu e plin: K 2, L 8, M 2."}
+- {id: "ie-4", at: final, sec: configuratie, t: mcq, q: "Care este configurația atomului de calciu (Z = 20)?", o: ["K 2, L 8, M 10", "K 2, L 8, M 8, N 2", "K 2, L 18", "K 2, L 8, M 2, N 8"], a: 1, e: "Pentru primele 20 de elemente straturile se umplu cu 2, 8, 8, apoi N: calciul are K 2, L 8, M 8, N 2."}
+- {id: "ie-5", at: final, sec: invelis, t: tf, q: "Într-un atom, numărul electronilor este egal cu numărul neutronilor din nucleu.", a: false, e: "Numărul electronilor este egal cu numărul protonilor (Z), de aceea atomul e neutru."}
+- {id: "ie-6", at: final, sec: configuratie, t: match, q: "Potrivește elementul cu configurația lui.", pairs: [["₈O", "K 2, L 6"], ["₁₁Na", "K 2, L 8, M 1"], ["₁₇Cl", "K 2, L 8, M 7"], ["₁₀Ne", "K 2, L 8"]], e: "Așezi pe rând 2 electroni pe K, până la 8 pe L, apoi pe M."}
+- {id: "ie-7", at: final, sec: configuratie, t: mcq, q: "Electronul distinctiv este:", o: ["electronul cel mai apropiat de nucleu", "electronul în plus față de elementul anterior, ultimul așezat", "electronul care lipsește din octet", "un electron fără sarcină"], a: 1, e: "Fiecare element are un electron în plus față de cel anterior; acesta e electronul distinctiv."}
+- {id: "ie-8", at: final, sec: stabil, t: mcq, q: "Elementul ai cărui atomi au dublul numărului de electroni de pe ultimul strat al fluorului (₉F) are Z =", o: ["7", "14", "18", "16"], a: 1, e: "Fluorul: K 2, L 7, deci 7 electroni pe ultimul strat. Dublul: 14 electroni → siliciul, Z = 14 (K 2, L 8, M 4)."}

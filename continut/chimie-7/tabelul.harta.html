@@ -1,0 +1,56 @@
+<div class="lab" id="lab-harta">
+<h3>Laborator: harta primelor 20 de elemente</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește elementul</button></div>
+<div style="overflow-x:auto">
+<svg viewBox="0 0 470 300" role="img" aria-label="Primele patru perioade din Tabelul periodic, grupele principale 1, 2 și 13–18"></svg>
+</div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Sunt desenate doar grupele principale (1, 2, 13–18) și primele 4 perioade. În tabelul complet, între grupele 2 și 13 apar, din perioada 4, cele 10 grupe secundare (elementele tranziționale), de la Z = 21 încolo.</p>
+</div>
+<script>
+{
+const D = [null,['H','hidrogen','nemetal'],['He','heliu','gaz nobil'],['Li','litiu','metal alcalin'],['Be','beriliu','metal alcalino-pământos'],['B','bor','semimetal'],['C','carbon','nemetal'],['N','azot','nemetal'],['O','oxigen','nemetal'],['F','fluor','halogen (nemetal)'],['Ne','neon','gaz nobil'],['Na','sodiu','metal alcalin'],['Mg','magneziu','metal alcalino-pământos'],['Al','aluminiu','metal'],['Si','siliciu','semimetal'],['P','fosfor','nemetal'],['S','sulf','nemetal'],['Cl','clor','halogen (nemetal)'],['Ar','argon','gaz nobil'],['K','potasiu','metal alcalin'],['Ca','calciu','metal alcalino-pământos']];
+const CAP = [2, 8, 8, 2], NAME = ['K', 'L', 'M', 'N'], G = [1, 2, 13, 14, 15, 16, 17, 18];
+const COL = {'metal alcalin': '#f6c3a0', 'metal alcalino-pământos': '#f9dfa5', 'metal': '#d9d4ea', 'semimetal': '#c7e3c0', 'nemetal': '#fff3a8', 'halogen (nemetal)': '#ffe07a', 'gaz nobil': '#bfe0f2'};
+const conf = z => { const s = []; let l = z; for (const c of CAP) { if (l <= 0) break; s.push(Math.min(c, l)); l -= c; } return s; };
+function pos(z) { const s = conf(z), p = s.length, v = s[s.length - 1];
+  let g = z === 2 ? 18 : (v <= 2 ? v : v + 10); return [p, g]; }
+const lab = document.getElementById('lab-harta'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const X = g => 40 + G.indexOf(g) * 54, Y = p => 30 + (p - 1) * 66;
+let sel = 0, mode = 'ex', goal = null, score = 0, tries = 0, first = true;
+function draw() {
+  let s = '<g font-size="13" fill="currentColor" text-anchor="middle">';
+  G.forEach(g => s += `<text x="${X(g) + 24}" y="20">${g}</text>`);
+  for (let p = 1; p <= 4; p++) s += `<text x="16" y="${Y(p) + 36}">${p}</text>`;
+  s += '</g>';
+  const [sp, sg] = sel ? pos(sel) : [0, 0];
+  for (let z = 1; z <= 20; z++) {
+    const [p, g] = pos(z), x = X(g), y = Y(p), on = z === sel, rel = mode === 'ex' && sel && !on && (p === sp || g === sg);
+    s += `<g class="zone" data-z="${z}" tabindex="0" role="button" aria-label="${D[z][1]}"><rect x="${x}" y="${y}" width="50" height="60" rx="6" fill="${COL[D[z][2]]}" stroke="${on ? '#0b4f8a' : (rel ? '#e85d04' : '#999')}" stroke-width="${on ? 4 : (rel ? 3 : 1)}"/>
+    <text x="${x + 6}" y="${y + 15}" font-size="11" fill="#333">${z}</text><text x="${x + 25}" y="${y + 41}" font-size="20" font-weight="600" fill="#10131a" text-anchor="middle">${D[z][0]}</text></g>`;
+  }
+  s += `<path d="M${X(13)} ${Y(2)} H${X(14)} V${Y(3)} H${X(15)} V${Y(4)} H${X(16)} V${Y(4) + 62}" fill="none" stroke="#c1121f" stroke-width="3"/>`;
+  s += `<g font-size="12" fill="currentColor"><text x="40" y="292">metale ←</text><text x="${X(16) + 6}" y="292">→ nemetale</text></g>`;
+  svg.innerHTML = s;
+  svg.querySelectorAll('[data-z]').forEach(e => { e.addEventListener('click', () => pick(+e.dataset.z)); e.addEventListener('keydown', k => { if (k.key === 'Enter' || k.key === ' ') { k.preventDefault(); pick(+e.dataset.z); } }); });
+}
+function info(z) { const s = conf(z), [p, g] = pos(z), v = s[s.length - 1];
+  return `<b>${D[z][1]} (${D[z][0]})</b>, Z = ${z} · ${D[z][2]}<br>Configurația: ${s.map((k, i) => `${NAME[i]}: ${k}e⁻`).join(', ')}<br><b>Perioada ${p}</b> = ${p} straturi ocupate · <b>grupa ${g}</b> = ${v} electroni pe ultimul strat${g >= 13 && z !== 2 ? ` (${v} + 10)` : ''}${z === 2 ? '. <b>Excepție:</b> heliul are 2 electroni, dar stă în grupa 18, cu gazele nobile, pentru că are și el ultimul strat complet (dublet).' : ''}`; }
+const TASKS = () => { const z = 1 + Math.floor(Math.random() * 20), s = conf(z), [p, g] = pos(z), t = Math.floor(Math.random() * 3);
+  return [z, t === 0 ? `Găsește elementul din <b>perioada ${p}, grupa ${g}</b>.` : t === 1 ? `Găsește elementul cu configurația <b>${s.map((k, i) => `${NAME[i]}: ${k}e⁻`).join(', ')}</b>.` : `Găsește elementul cu <b>${s.length} straturi</b> ocupate și <b>${s[s.length - 1]} electron${s[s.length - 1] > 1 ? 'i' : ''}</b> pe ultimul strat${z === 2 ? ' (strat complet)' : ''}.`]; };
+function ask() { if (tries >= 6) { out.innerHTML = `<b>Gata: ${score} din 6 din prima încercare.</b> Apasă din nou „Provocare” pentru alte elemente.`; goal = null; return; }
+  goal = TASKS(); first = true; out.innerHTML = `<b>${tries + 1} din 6:</b> ${goal[1]}`; }
+function pick(z) {
+  if (mode === 'ex') { sel = z; draw(); out.innerHTML = info(z) + '<br><span style="color:var(--mute)">Chenar portocaliu: aceeași perioadă sau aceeași grupă.</span>'; return; }
+  if (!goal) return;
+  if (z === goal[0]) { if (first) score++; tries++; sel = z; draw(); out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${info(z)}`; goal = null; setTimeout(ask, 2600); }
+  else { first = false; const [p, g] = pos(z); out.innerHTML = `<span style="color:var(--bad)">✘ ${D[z][1]} e în perioada ${p}, grupa ${g}.</span> ${goal[1]}<br>Indiciu: perioada = numărul de straturi; grupa = electronii de pe ultimul strat (+10 de la 3 electroni în sus).`; }
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; sel = 0; draw();
+  if (mode === 'joc') { score = 0; tries = 0; ask(); } else out.innerHTML = 'Atinge un element ca să vezi configurația lui și de ce stă în acel loc.';
+}));
+draw(); out.innerHTML = 'Atinge un element ca să vezi configurația lui și de ce stă în acel loc.';
+}
+</script>

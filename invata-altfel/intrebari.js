@@ -2328,6 +2328,530 @@ window.BANK = {
     "e": "Prima literă e mare, a doua mică: Co. CO ar însemna carbon și oxigen."
    }
   ]
+ },
+ "invelisul": {
+  "title": "Învelișul de electroni. Configurații electronice",
+  "subject": "Chimie",
+  "url": "chimie-7/invelisul.html",
+  "q": [
+   {
+    "id": "ie-m1",
+    "at": "invelis",
+    "sec": "invelis",
+    "t": "num",
+    "q": "Câți electroni poate primi cel mult stratul M (n = 3)?",
+    "a": 18,
+    "e": "2 · n² = 2 · 3² = 2 · 9 = 18."
+   },
+   {
+    "id": "ie-m2",
+    "at": "invelis",
+    "sec": "invelis",
+    "t": "tf",
+    "q": "Electronii tind să ocupe poziții cât mai apropiate de nucleu.",
+    "a": true,
+    "e": "Atracția nucleului e mai puternică de aproape, iar energia e mai mică."
+   },
+   {
+    "id": "ie-m3",
+    "at": "configuratie",
+    "sec": "configuratie",
+    "t": "mcq",
+    "q": "Care este configurația electronică a azotului (Z = 7)?",
+    "o": [
+     "K: 2, L: 5",
+     "K: 1, L: 6",
+     "K: 7",
+     "K: 2, L: 4, M: 1"
+    ],
+    "a": 0,
+    "e": "7 electroni: 2 pe K (plin), restul de 5 pe L."
+   },
+   {
+    "id": "ie-m4",
+    "at": "configuratie",
+    "sec": "configuratie",
+    "t": "num",
+    "q": "Câți electroni are pe stratul M atomul de fosfor (Z = 15)?",
+    "a": 5,
+    "e": "15 = 2 (K) + 8 (L) + 5 (M)."
+   },
+   {
+    "id": "ie-m5",
+    "at": "stabil",
+    "sec": "stabil",
+    "t": "mcq",
+    "q": "Atomii care au 8 electroni pe ultimul strat au structură de:",
+    "o": [
+     "dublet",
+     "octet",
+     "triplet"
+    ],
+    "a": 1,
+    "e": "8 electroni pe ultimul strat = octet (neonul, argonul)."
+   },
+   {
+    "id": "ie-1",
+    "at": "final",
+    "sec": "stabil",
+    "t": "tf",
+    "q": "Atomul de heliu are structură de dublet.",
+    "a": true,
+    "e": "Heliul are 2 electroni, pe stratul K, care e astfel complet."
+   },
+   {
+    "id": "ie-2",
+    "at": "final",
+    "sec": "configuratie",
+    "t": "num",
+    "q": "Câți electroni are pe ultimul strat atomul elementului cu Z = 5?",
+    "a": 3,
+    "e": "Borul: K 2, L 3. Pe ultimul strat (L) are 3 electroni."
+   },
+   {
+    "id": "ie-3",
+    "at": "final",
+    "sec": "configuratie",
+    "t": "num",
+    "q": "Câți electroni are pe primul strat atomul elementului cu Z = 12?",
+    "a": 2,
+    "e": "Primul strat (K) primește cel mult 2 electroni, iar la magneziu e plin: K 2, L 8, M 2."
+   },
+   {
+    "id": "ie-4",
+    "at": "final",
+    "sec": "configuratie",
+    "t": "mcq",
+    "q": "Care este configurația atomului de calciu (Z = 20)?",
+    "o": [
+     "K 2, L 8, M 10",
+     "K 2, L 8, M 8, N 2",
+     "K 2, L 18",
+     "K 2, L 8, M 2, N 8"
+    ],
+    "a": 1,
+    "e": "Pentru primele 20 de elemente straturile se umplu cu 2, 8, 8, apoi N: calciul are K 2, L 8, M 8, N 2."
+   },
+   {
+    "id": "ie-5",
+    "at": "final",
+    "sec": "invelis",
+    "t": "tf",
+    "q": "Într-un atom, numărul electronilor este egal cu numărul neutronilor din nucleu.",
+    "a": false,
+    "e": "Numărul electronilor este egal cu numărul protonilor (Z), de aceea atomul e neutru."
+   },
+   {
+    "id": "ie-6",
+    "at": "final",
+    "sec": "configuratie",
+    "t": "match",
+    "q": "Potrivește elementul cu configurația lui.",
+    "pairs": [
+     [
+      "₈O",
+      "K 2, L 6"
+     ],
+     [
+      "₁₁Na",
+      "K 2, L 8, M 1"
+     ],
+     [
+      "₁₇Cl",
+      "K 2, L 8, M 7"
+     ],
+     [
+      "₁₀Ne",
+      "K 2, L 8"
+     ]
+    ],
+    "e": "Așezi pe rând 2 electroni pe K, până la 8 pe L, apoi pe M."
+   },
+   {
+    "id": "ie-7",
+    "at": "final",
+    "sec": "configuratie",
+    "t": "mcq",
+    "q": "Electronul distinctiv este:",
+    "o": [
+     "electronul cel mai apropiat de nucleu",
+     "electronul în plus față de elementul anterior, ultimul așezat",
+     "electronul care lipsește din octet",
+     "un electron fără sarcină"
+    ],
+    "a": 1,
+    "e": "Fiecare element are un electron în plus față de cel anterior; acesta e electronul distinctiv."
+   },
+   {
+    "id": "ie-8",
+    "at": "final",
+    "sec": "stabil",
+    "t": "mcq",
+    "q": "Elementul ai cărui atomi au dublul numărului de electroni de pe ultimul strat al fluorului (₉F) are Z =",
+    "o": [
+     "7",
+     "14",
+     "18",
+     "16"
+    ],
+    "a": 1,
+    "e": "Fluorul: K 2, L 7, deci 7 electroni pe ultimul strat. Dublul: 14 electroni → siliciul, Z = 14 (K 2, L 8, M 4)."
+   }
+  ]
+ },
+ "izotopi": {
+  "title": "Izotopi. Masa atomică relativă. Mol de atomi",
+  "subject": "Chimie",
+  "url": "chimie-7/izotopi.html",
+  "q": [
+   {
+    "id": "iz-m1",
+    "at": "izotopi",
+    "sec": "izotopi",
+    "t": "mcq",
+    "q": "Prin ce se deosebesc izotopii aceluiași element?",
+    "o": [
+     "prin numărul de protoni",
+     "prin numărul de neutroni",
+     "prin numărul de electroni"
+    ],
+    "a": 1,
+    "e": "Izotopii au același Z (protoni și electroni la fel) și număr diferit de neutroni, deci A diferit."
+   },
+   {
+    "id": "iz-m2",
+    "at": "izotopi",
+    "sec": "izotopi",
+    "t": "num",
+    "q": "Câți neutroni are tritiul, ³₁H?",
+    "a": 2,
+    "e": "N = A − Z = 3 − 1 = 2."
+   },
+   {
+    "id": "iz-m3",
+    "at": "utilizari",
+    "sec": "utilizari",
+    "t": "tf",
+    "q": "Toți izotopii elementelor situate după bismut în Tabelul periodic sunt radioactivi.",
+    "a": true,
+    "e": "De la Z = 84 în sus nu există izotopi stabili."
+   },
+   {
+    "id": "iz-m4",
+    "at": "masa",
+    "sec": "masa",
+    "t": "mcq",
+    "q": "Unitatea atomică de masă este:",
+    "o": [
+     "masa unui atom de hidrogen",
+     "a 12-a parte din masa unui atom de carbon-12",
+     "1 gram"
+    ],
+    "a": 1,
+    "e": "1 u.a.m. = 1/12 din masa atomului ¹²₆C = 1,66 · 10⁻²⁷ kg."
+   },
+   {
+    "id": "iz-m5",
+    "at": "mol",
+    "sec": "mol",
+    "t": "num",
+    "q": "Câți moli de atomi sunt în 64 g de sulf (S = 32)?",
+    "a": 2,
+    "e": "n = 64 / 32 = 2 mol."
+   },
+   {
+    "id": "iz-m6",
+    "at": "mol",
+    "sec": "mol",
+    "t": "tf",
+    "q": "1 mol de potasiu și 1 mol de sodiu conțin același număr de atomi.",
+    "a": true,
+    "e": "Orice mol conține 6,022 · 10²³ atomi; diferă doar masa (39 g, respectiv 23 g)."
+   },
+   {
+    "id": "iz-1",
+    "at": "final",
+    "sec": "izotopi",
+    "t": "tf",
+    "q": "Atomii ⁶⁴₃₀Zn și ⁶⁶₃₀Zn au același număr de neutroni.",
+    "a": false,
+    "e": "Au același număr de protoni (30). Neutronii: 34, respectiv 36."
+   },
+   {
+    "id": "iz-2",
+    "at": "final",
+    "sec": "masa",
+    "t": "mcq",
+    "q": "Bromul are doi izotopi, ⁷⁹Br și ⁸¹Br, aproape în procente egale. Masa lui atomică este aproximativ:",
+    "o": [
+     "79",
+     "80",
+     "81",
+     "160"
+    ],
+    "a": 1,
+    "e": "Cu abundențe aproape egale, media e la mijloc: ≈ 80 (valoarea exactă e 79,9)."
+   },
+   {
+    "id": "iz-3",
+    "at": "final",
+    "sec": "masa",
+    "t": "mcq",
+    "q": "Un element are izotopii A = 10 (20%) și A = 11 (80%). Cât este masa atomică?",
+    "o": [
+     "10,2",
+     "10,5",
+     "10,8",
+     "21"
+    ],
+    "a": 2,
+    "e": "20/100 · 10 + 80/100 · 11 = 2 + 8,8 = 10,8 u.a.m. (este borul)."
+   },
+   {
+    "id": "iz-4",
+    "at": "final",
+    "sec": "mol",
+    "t": "num",
+    "q": "Câte grame cântăresc 0,5 mol de atomi de calciu (Ca = 40)?",
+    "a": 20,
+    "e": "m = 0,5 · 40 = 20 g."
+   },
+   {
+    "id": "iz-5",
+    "at": "final",
+    "sec": "mol",
+    "t": "mcq",
+    "q": "Câți atomi sunt în 0,5 mol de zinc?",
+    "o": [
+     "6,022 · 10²³",
+     "3,011 · 10²³",
+     "12,044 · 10²³",
+     "0,5"
+    ],
+    "a": 1,
+    "e": "0,5 · 6,022 · 10²³ = 3,011 · 10²³ atomi."
+   },
+   {
+    "id": "iz-6",
+    "at": "final",
+    "sec": "izotopi",
+    "t": "match",
+    "q": "Potrivește izotopul hidrogenului cu numărul lui de neutroni.",
+    "pairs": [
+     [
+      "protiu",
+      "0 neutroni"
+     ],
+     [
+      "deuteriu",
+      "1 neutron"
+     ],
+     [
+      "tritiu",
+      "2 neutroni"
+     ]
+    ],
+    "e": "Toți au 1 proton (Z = 1); A = 1, 2, 3."
+   },
+   {
+    "id": "iz-7",
+    "at": "final",
+    "sec": "masa",
+    "t": "tf",
+    "q": "Masa atomică a unui element este mai apropiată de numărul de masă al izotopului cel mai abundent.",
+    "a": true,
+    "e": "E o medie ponderată: izotopul cu procentul cel mai mare „trage” media spre el (clorul: 35,5, aproape de 35)."
+   },
+   {
+    "id": "iz-8",
+    "at": "final",
+    "sec": "mol",
+    "t": "num",
+    "q": "Câți moli de atomi de aluminiu sunt în 54 g de aluminiu (Al = 27)?",
+    "a": 2,
+    "e": "n = 54 / 27 = 2 mol."
+   }
+  ]
+ },
+ "tabelul": {
+  "title": "Tabelul periodic al elementelor. Relația dintre structura învelișului de electroni și poziția ocupată de element în Tabelul periodic",
+  "subject": "Chimie",
+  "url": "chimie-7/tabelul.html",
+  "q": [
+   {
+    "id": "tp-m1",
+    "at": "istorie",
+    "sec": "istorie",
+    "t": "mcq",
+    "q": "Cine a alcătuit, în 1869, primul Tabel periodic?",
+    "o": [
+     "Döbereiner",
+     "Newlands",
+     "Mendeleev",
+     "Lavoisier"
+    ],
+    "a": 2,
+    "e": "Mendeleev a așezat cele 63 de elemente cunoscute și a lăsat locuri pentru elemente nedescoperite."
+   },
+   {
+    "id": "tp-m2",
+    "at": "legea",
+    "sec": "legea",
+    "t": "tf",
+    "q": "Proprietățile elementelor variază periodic în funcție de numărul atomic.",
+    "a": true,
+    "e": "Aceasta este legea periodicității, baza Tabelului periodic."
+   },
+   {
+    "id": "tp-m3",
+    "at": "structura",
+    "sec": "structura",
+    "t": "tf",
+    "q": "Perioadele sunt șirurile orizontale din Tabelul periodic.",
+    "a": true,
+    "e": "Perioadele = rânduri (1–7); grupele = coloane (1–18)."
+   },
+   {
+    "id": "tp-m4",
+    "at": "structura",
+    "sec": "structura",
+    "t": "mcq",
+    "q": "Cum se numesc elementele din grupa 17?",
+    "o": [
+     "metale alcaline",
+     "halogeni",
+     "gaze nobile",
+     "metale alcalino-pământoase"
+    ],
+    "a": 1,
+    "e": "Grupa 17 (VII A): halogenii (F, Cl, Br, I)."
+   },
+   {
+    "id": "tp-m5",
+    "at": "legatura",
+    "sec": "legatura",
+    "t": "num",
+    "q": "În ce perioadă se află elementul cu configurația K 2, L 8, M 5?",
+    "a": 3,
+    "e": "Are 3 straturi ocupate → perioada 3 (este fosforul)."
+   },
+   {
+    "id": "tp-m6",
+    "at": "legatura",
+    "sec": "legatura",
+    "t": "num",
+    "q": "În ce grupă (numerotarea 1–18) se află elementul cu configurația K 2, L 6?",
+    "a": 16,
+    "e": "6 electroni pe ultimul strat → grupa VI A = 16 (6 + 10). Este oxigenul."
+   },
+   {
+    "id": "tp-1",
+    "at": "final",
+    "sec": "legatura",
+    "t": "tf",
+    "q": "Numărul de straturi ocupate cu electroni din atomul unui element este egal cu numărul perioadei în care se află elementul.",
+    "a": true,
+    "e": "De exemplu, sodiul are 3 straturi (K, L, M) și e în perioada 3."
+   },
+   {
+    "id": "tp-2",
+    "at": "final",
+    "sec": "legatura",
+    "t": "tf",
+    "q": "Elementul care are 5 electroni pe stratul L este în perioada 5.",
+    "a": false,
+    "e": "Ultimul strat e L, deci are 2 straturi: perioada 2 (este azotul). Cei 5 electroni dau grupa 15."
+   },
+   {
+    "id": "tp-3",
+    "at": "final",
+    "sec": "legatura",
+    "t": "mcq",
+    "q": "Elementul care are 7 electroni pe stratul M se află în:",
+    "o": [
+     "grupa 7, perioada 3",
+     "grupa 17, perioada 3",
+     "grupa 17, perioada 7",
+     "grupa 3, perioada 7"
+    ],
+    "a": 1,
+    "e": "M e al treilea strat → perioada 3; 7 electroni → grupa VII A = 17. Este clorul."
+   },
+   {
+    "id": "tp-4",
+    "at": "final",
+    "sec": "legatura",
+    "t": "num",
+    "q": "Un element se află în perioada 3, grupa 2. Care este numărul lui atomic Z?",
+    "a": 12,
+    "e": "3 straturi, 2 electroni pe ultimul: K 2, L 8, M 2 → 12 electroni, Z = 12 (magneziul)."
+   },
+   {
+    "id": "tp-5",
+    "at": "final",
+    "sec": "structura",
+    "t": "match",
+    "q": "Potrivește grupa cu familia ei.",
+    "pairs": [
+     [
+      "grupa 1",
+      "metale alcaline"
+     ],
+     [
+      "grupa 2",
+      "metale alcalino-pământoase"
+     ],
+     [
+      "grupa 17",
+      "halogeni"
+     ],
+     [
+      "grupa 18",
+      "gaze nobile"
+     ]
+    ],
+    "e": "Acestea sunt cele patru familii numite în manual."
+   },
+   {
+    "id": "tp-6",
+    "at": "final",
+    "sec": "structura",
+    "t": "mcq",
+    "q": "Câte grupe are Tabelul periodic?",
+    "o": [
+     "7",
+     "8",
+     "10",
+     "18"
+    ],
+    "a": 3,
+    "e": "18 grupe: 8 principale (A) și 10 secundare (B). Rândurile (perioadele) sunt 7."
+   },
+   {
+    "id": "tp-7",
+    "at": "final",
+    "sec": "legatura",
+    "t": "tf",
+    "q": "Toate elementele ai căror atomi au aceeași configurație electronică pe ultimul strat se află în aceeași grupă.",
+    "a": true,
+    "e": "Același număr de electroni pe ultimul strat = aceeași grupă (de exemplu Li, Na, K au câte 1 electron: grupa 1)."
+   },
+   {
+    "id": "tp-8",
+    "at": "final",
+    "sec": "legatura",
+    "t": "mcq",
+    "q": "Atomul elementului cu 5 electroni pe ultimul strat și 3 straturi ocupate:",
+    "o": [
+     "are Z = 5",
+     "are 15 electroni",
+     "are 5 protoni",
+     "este în grupa 5"
+    ],
+    "a": 1,
+    "e": "K 2, L 8, M 5 = 15 electroni, deci Z = 15 (fosforul), grupa 15, perioada 3."
+   }
+  ]
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}];
