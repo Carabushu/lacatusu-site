@@ -1,6 +1,186 @@
 /* Generat de tools/build.py din fișierele YAML din continut. Nu edita direct.
    Id-urile întrebărilor nu se schimbă niciodată: de ele depinde repetarea salvată pe dispozitivele elevilor. */
 window.BANK = {
+ "articulatiile": {
+  "title": "Articulații",
+  "subject": "Biologie",
+  "url": "biologie-7/articulatiile.html",
+  "q": [
+   {
+    "id": "ar-m1",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Articulațiile dintre oasele cutiei craniene sunt:",
+    "o": [
+     "mobile",
+     "semimobile",
+     "fixe"
+    ],
+    "a": 2,
+    "e": "Oasele cutiei craniene sunt unite prin suturi, articulații fixe, cu margini dințate sau solzoase."
+   },
+   {
+    "id": "ar-m2",
+    "at": "mobila",
+    "sec": "mobila",
+    "t": "tf",
+    "q": "Poziția corectă a oaselor în articulațiile mobile este menținută de ligamente.",
+    "a": true,
+    "e": "Ligamentele țin oasele la locul lor; capsula le ține în contact."
+   },
+   {
+    "id": "ar-m3",
+    "at": "parghii",
+    "sec": "parghii",
+    "t": "mcq",
+    "q": "La pârghia de ordinul I, la mijloc se află:",
+    "o": [
+     "forța",
+     "rezistența",
+     "punctul de sprijin"
+    ],
+    "a": 2,
+    "e": "Ordinul I: S la mijloc (capul pe coloană)."
+   },
+   {
+    "id": "ar-m4",
+    "at": "antagonisti",
+    "sec": "antagonisti",
+    "t": "mcq",
+    "q": "Ce mușchi întinde antebrațul (extensie)?",
+    "o": [
+     "bicepsul",
+     "tricepsul",
+     "deltoidul"
+    ],
+    "a": 1,
+    "e": "Tricepsul, din spatele brațului, întinde antebrațul; bicepsul îl îndoaie."
+   },
+   {
+    "id": "ar-1",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Articulațiile semimobile:",
+    "o": [
+     "au oase cu marginea dințată",
+     "permit mișcarea de rotație",
+     "au o capsulă articulară",
+     "prezintă discuri intervertebrale"
+    ],
+    "a": 3,
+    "e": "Semimobile = între vertebre, cu discuri intervertebrale. Marginea dințată e la cele fixe; capsula și rotația, la cele mobile."
+   },
+   {
+    "id": "ar-2",
+    "at": "final",
+    "sec": "parghii",
+    "t": "mcq",
+    "q": "Enunțul corect despre pârghia de ordinul al II-lea:",
+    "o": [
+     "forța activă e dată de mușchii gâtului",
+     "se realizează la ridicarea corpului pe vârfuri",
+     "este cel mai răspândit tip",
+     "ține capul în echilibru"
+    ],
+    "a": 1,
+    "e": "Ordinul II = ridicarea pe vârfuri. Mușchii gâtului și echilibrul capului țin de ordinul I; cele mai răspândite sunt de ordinul III."
+   },
+   {
+    "id": "ar-3",
+    "at": "final",
+    "sec": "mobila",
+    "t": "mcq",
+    "q": "Oasele articulației umărului sunt:",
+    "o": [
+     "un os lat și un os scurt",
+     "capetele a trei oase lungi",
+     "omoplatul și clavicula",
+     "humerusul și omoplatul"
+    ],
+    "a": 3,
+    "e": "La umăr se articulează humerusul cu omoplatul."
+   },
+   {
+    "id": "ar-4",
+    "at": "final",
+    "sec": "parghii",
+    "t": "match",
+    "q": "Potrivește tipul de pârghie cu exemplul.",
+    "pairs": [
+     [
+      "ordinul I",
+      "capul pe coloana vertebrală"
+     ],
+     [
+      "ordinul II",
+      "ridicarea pe vârfuri"
+     ],
+     [
+      "ordinul III",
+      "ridicarea unei greutăți în palmă"
+     ]
+    ],
+    "e": "SRF = 1, 2, 3: ce e la mijloc dă ordinul."
+   },
+   {
+    "id": "ar-5",
+    "at": "final",
+    "sec": "mobila",
+    "t": "tf",
+    "q": "Genunchiul este cea mai complexă articulație și are menisc.",
+    "a": true,
+    "e": "Genunchiul are meniscuri, ligamente, capsulă, iar în față rotula."
+   },
+   {
+    "id": "ar-6",
+    "at": "final",
+    "sec": "antagonisti",
+    "t": "tf",
+    "q": "Mușchii antagoniști se contractă în același timp ca să miște articulația.",
+    "a": false,
+    "e": "Când unul se contractă, celălalt se relaxează; au efecte opuse."
+   },
+   {
+    "id": "ar-7",
+    "at": "final",
+    "sec": "parghii",
+    "t": "match",
+    "q": "La pârghia de la cot, potrivește elementul cu ce îl reprezintă.",
+    "pairs": [
+     [
+      "punctul de sprijin",
+      "articulația cotului"
+     ],
+     [
+      "forța activă",
+      "mușchiul biceps"
+     ],
+     [
+      "forța rezistentă",
+      "oasele antebrațului și mâinii"
+     ]
+    ],
+    "e": "S = articulația, F = mușchiul, R = oasele cu greutatea."
+   },
+   {
+    "id": "ar-8",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Fontanelele sunt:",
+    "o": [
+     "discuri dintre vertebre",
+     "spații membranoase ale craniului nou-născutului",
+     "cartilaje din genunchi",
+     "mușchi ai feței"
+    ],
+    "a": 1,
+    "e": "Fontanelele permit creșterea craniului și a encefalului; apoi se închid."
+   }
+  ]
+ },
  "glandele": {
   "title": "Recapitulare: glandele endocrine la om",
   "subject": "Biologie",
@@ -548,6 +728,825 @@ window.BANK = {
    }
   ]
  },
+ "igiena-locomotor": {
+  "title": "Igiena și prevenirea îmbolnăvirii sistemului locomotor la om",
+  "subject": "Biologie",
+  "url": "biologie-7/igiena-locomotor.html",
+  "q": [
+   {
+    "id": "ig-m1",
+    "at": "miscarea",
+    "sec": "miscarea",
+    "t": "mcq",
+    "q": "Devierea laterală a coloanei vertebrale se numește:",
+    "o": [
+     "cifoză",
+     "lordoză",
+     "scolioză"
+    ],
+    "a": 2,
+    "e": "Scolioza e laterală; cifoza e curbura toracală accentuată, lordoza e curbura lombară accentuată."
+   },
+   {
+    "id": "ig-m2",
+    "at": "accidente",
+    "sec": "accidente",
+    "t": "tf",
+    "q": "La luxație, capetele osoase ies din articulație.",
+    "a": true,
+    "e": "Asta deosebește luxația de entorsă, unde oasele rămân la locul lor."
+   },
+   {
+    "id": "ig-m3",
+    "at": "muschi",
+    "sec": "muschi",
+    "t": "mcq",
+    "q": "Ce ajută la prevenirea oboselii musculare?",
+    "o": [
+     "sedentarismul",
+     "dozarea efortului",
+     "efortul brusc și intens"
+    ],
+    "a": 1,
+    "e": "Crești efortul treptat și eviți sedentarismul."
+   },
+   {
+    "id": "ig-m4",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "tf",
+    "q": "Vitamina D, făcută în piele la soare, ajută la fixarea calciului în oase.",
+    "a": true,
+    "e": "De aceea expunerea treptată la soare face parte din igiena sistemului locomotor."
+   },
+   {
+    "id": "ig-1",
+    "at": "final",
+    "sec": "accidente",
+    "t": "mcq",
+    "q": "Semnele după care recunoști o entorsă (nu o fractură sau o luxație) sunt:",
+    "o": [
+     "dureri locale și echimoze",
+     "ieșirea capetelor osoase din articulație",
+     "deformarea și scurtarea regiunii",
+     "osul iese prin piele"
+    ],
+    "a": 0,
+    "e": "Entorsa: durere locală, umflătură, vânătăi, fără deformare și fără deplasarea oaselor."
+   },
+   {
+    "id": "ig-2",
+    "at": "final",
+    "sec": "accidente",
+    "t": "match",
+    "q": "Potrivește afecțiunea cu descrierea ei.",
+    "pairs": [
+     [
+      "entorsă",
+      "ligamente întinse forțat, osul rămâne în articulație"
+     ],
+     [
+      "luxație",
+      "capetele osoase ies din articulație"
+     ],
+     [
+      "fractură deschisă",
+      "osul rupt iese prin piele"
+     ],
+     [
+      "fractură închisă",
+      "osul e rupt, pielea e întreagă"
+     ]
+    ],
+    "e": "Vezi tabelul din secțiunea despre accidente."
+   },
+   {
+    "id": "ig-3",
+    "at": "final",
+    "sec": "miscarea",
+    "t": "tf",
+    "q": "Cifoza apare des la persoanele care stau mult în poziție aplecată.",
+    "a": true,
+    "e": "Statul aplecat accentuează și fixează curbura toracală: cifoză."
+   },
+   {
+    "id": "ig-4",
+    "at": "final",
+    "sec": "miscarea",
+    "t": "mcq",
+    "q": "Cum e corect să porți ghiozdanul?",
+    "o": [
+     "mereu în aceeași mână",
+     "pe spate, pe ambii umeri",
+     "pe un singur umăr",
+     "nu contează"
+    ],
+    "a": 1,
+    "e": "Ghiozdanul ținut mereu într-o parte poate favoriza scolioza; pe spate greutatea se împarte egal."
+   },
+   {
+    "id": "ig-5",
+    "at": "final",
+    "sec": "accidente",
+    "t": "tf",
+    "q": "Fracturile deschise sunt însoțite de hemoragie.",
+    "a": true,
+    "e": "Osul rupt străpunge mușchii și pielea, deci rupe și vase de sânge."
+   },
+   {
+    "id": "ig-6",
+    "at": "final",
+    "sec": "muschi",
+    "t": "mcq",
+    "q": "Durere localizată după un efort brusc, urmată de o vânătaie și umflarea zonei, cu oasele și articulațiile în regulă, arată:",
+    "o": [
+     "o luxație",
+     "o întindere musculară",
+     "o scolioză",
+     "o fractură închisă"
+    ],
+    "a": 1,
+    "e": "Așa descrie manualul întinderea musculară."
+   },
+   {
+    "id": "ig-7",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "Care este o regulă de igienă a sistemului locomotor?",
+    "o": [
+     "haine și încălțăminte foarte strâmte",
+     "greutățile purtate alternativ în ambele mâini",
+     "statul aplecat la birou",
+     "evitarea totală a soarelui"
+    ],
+    "a": 1,
+    "e": "Purtatul alternativ împarte efortul și protejează coloana."
+   },
+   {
+    "id": "ig-8",
+    "at": "final",
+    "sec": "miscarea",
+    "t": "tf",
+    "q": "Lordoza este accentuarea curburii toracale a coloanei vertebrale.",
+    "a": false,
+    "e": "Lordoza privește curbura lombară; accentuarea curburii toracale este cifoza."
+   }
+  ]
+ },
+ "integrarea": {
+  "title": "Integrarea funcțiilor de relație",
+  "subject": "Biologie",
+  "url": "biologie-7/integrarea.html",
+  "q": [
+   {
+    "id": "fr-m1",
+    "at": "echipa",
+    "sec": "echipa",
+    "t": "mcq",
+    "q": "Sensibilitatea este realizată de:",
+    "o": [
+     "sistemul osos și cel muscular",
+     "organele de simț și sistemul nervos",
+     "doar glandele endocrine"
+    ],
+    "a": 1,
+    "e": "Organele de simț primesc stimulii, sistemul nervos îi transformă în senzații. Mișcarea o face sistemul locomotor."
+   },
+   {
+    "id": "fr-m2",
+    "at": "echipa",
+    "sec": "echipa",
+    "t": "tf",
+    "q": "Activitatea glandelor endocrine este controlată de sistemul nervos prin hipotalamus.",
+    "a": true,
+    "e": "Hipotalamusul e legătura dintre sistemul nervos și cel endocrin."
+   },
+   {
+    "id": "fr-m3",
+    "at": "locomotia",
+    "sec": "locomotia",
+    "t": "mcq",
+    "q": "Retragerea mâinii de pe un obiect fierbinte este:",
+    "o": [
+     "un reflex",
+     "o mișcare gândită îndelung",
+     "un efect al hormonilor"
+    ],
+    "a": 0,
+    "e": "E un reflex: legătură directă între receptor și mușchi, prin măduva spinării."
+   },
+   {
+    "id": "fr-m4",
+    "at": "frica",
+    "sec": "frica",
+    "t": "mcq",
+    "q": "În reacția de luptă sau fugi, pupilele:",
+    "o": [
+     "se micșorează",
+     "se dilată",
+     "nu se schimbă"
+    ],
+    "a": 1,
+    "e": "Pupilele se dilată ca să intre mai multă lumină și să vezi mai bine."
+   },
+   {
+    "id": "fr-1",
+    "at": "final",
+    "sec": "echipa",
+    "t": "mcq",
+    "q": "Receptorii au rolul de a:",
+    "o": [
+     "contracta mușchii",
+     "transforma energia stimulilor în impuls nervos",
+     "produce hormoni",
+     "forma senzațiile"
+    ],
+    "a": 1,
+    "e": "Receptorii transformă stimulii în impulsuri nervoase; senzațiile se formează în creier."
+   },
+   {
+    "id": "fr-2",
+    "at": "final",
+    "sec": "echipa",
+    "t": "tf",
+    "q": "Răspunsurile sistemului endocrin sunt rapide și de scurtă durată.",
+    "a": false,
+    "e": "Răspunsurile endocrine sunt lente și de lungă durată; cele nervoase sunt rapide și scurte."
+   },
+   {
+    "id": "fr-3",
+    "at": "final",
+    "sec": "frica",
+    "t": "mcq",
+    "q": "Ce se întâmplă cu digestia în reacția de luptă sau fugi?",
+    "o": [
+     "se accelerează",
+     "se oprește",
+     "nu se schimbă",
+     "se dublează"
+    ],
+    "a": 1,
+    "e": "Activitățile care nu ajută la luptă sau fugă se opresc, ca sângele să meargă la mușchi."
+   },
+   {
+    "id": "fr-4",
+    "at": "final",
+    "sec": "frica",
+    "t": "match",
+    "q": "Potrivește reacția la frică cu explicația ei.",
+    "pairs": [
+     [
+      "crește pulsul",
+      "mai mult sânge la mușchi"
+     ],
+     [
+      "transpirația",
+      "corpul se răcește înainte de efort"
+     ],
+     [
+      "pielea de găină",
+      "adrenalina contractă mușchii firelor de păr"
+     ],
+     [
+      "respirație mai rapidă",
+      "mai mult oxigen în sânge"
+     ]
+    ],
+    "e": "Toate pregătesc corpul pentru un efort mare."
+   },
+   {
+    "id": "fr-5",
+    "at": "final",
+    "sec": "frica",
+    "t": "mcq",
+    "q": "Hormonii eliberați la frică de glandele suprarenale, sub comanda sistemului simpatic, sunt:",
+    "o": [
+     "insulina și glucagonul",
+     "adrenalina și noradrenalina",
+     "oxitocina și vasopresina",
+     "hormonii tiroidieni"
+    ],
+    "a": 1,
+    "e": "Adrenalina și noradrenalina accelerează inima și respirația."
+   },
+   {
+    "id": "fr-6",
+    "at": "final",
+    "sec": "locomotia",
+    "t": "tf",
+    "q": "Locomoția este rezultatul contracției mușchilor, stimulată de semnale nervoase.",
+    "a": true,
+    "e": "Mușchii se contractă la comanda nervilor (reflex sau creier) și trag de oase."
+   },
+   {
+    "id": "fr-7",
+    "at": "final",
+    "sec": "echipa",
+    "t": "mcq",
+    "q": "Mișcarea este asigurată de:",
+    "o": [
+     "sistemul locomotor (osos și muscular)",
+     "organele de simț",
+     "glandele endocrine",
+     "doar sistemul nervos"
+    ],
+    "a": 0,
+    "e": "Sistemul locomotor face mișcarea; sistemul nervos o comandă."
+   }
+  ]
+ },
+ "locomotia-vertebrate": {
+  "title": "Adaptări ale locomoției vertebratelor la diferite medii de viață",
+  "subject": "Biologie",
+  "url": "biologie-7/locomotia-vertebrate.html",
+  "q": [
+   {
+    "id": "lv-m1",
+    "at": "acvatic",
+    "sec": "acvatic",
+    "t": "mcq",
+    "q": "Rolul de propulsie la pești îl are:",
+    "o": [
+     "înotătoarea codală",
+     "vezica înotătoare",
+     "mucusul"
+    ],
+    "a": 0,
+    "e": "Înotătoarea codală împinge peștele înainte; vezica înotătoare îi schimbă adâncimea; mucusul ușurează alunecarea."
+   },
+   {
+    "id": "lv-m2",
+    "at": "acvatic",
+    "sec": "acvatic",
+    "t": "tf",
+    "q": "Delfinul are înotătoarea codală dispusă orizontal.",
+    "a": true,
+    "e": "La delfin și balenă coada e orizontală și se mișcă sus-jos; la pești e verticală."
+   },
+   {
+    "id": "lv-m3",
+    "at": "terestru",
+    "sec": "terestru",
+    "t": "match",
+    "q": "Potrivește tipul de mers cu animalul.",
+    "pairs": [
+     [
+      "plantigrad",
+      "urs"
+     ],
+     [
+      "digitigrad",
+      "câine"
+     ],
+     [
+      "unguligrad",
+      "cal"
+     ]
+    ],
+    "e": "Toată talpa: urs (și om); degetele: câine, pisică; vârful degetelor cu copită: cal, porc."
+   },
+   {
+    "id": "lv-m4",
+    "at": "aerian",
+    "sec": "aerian",
+    "t": "mcq",
+    "q": "Pe carena sternală a păsărilor se prind:",
+    "o": [
+     "penele cozii",
+     "mușchii pectorali",
+     "sacii aerieni"
+    ],
+    "a": 1,
+    "e": "Mușchii pectorali puternici, care ridică și coboară aripile, se prind pe carena sternală."
+   },
+   {
+    "id": "lv-1",
+    "at": "final",
+    "sec": "acvatic",
+    "t": "mcq",
+    "q": "La broasca de lac, membrele posterioare:",
+    "o": [
+     "sunt scurte, cu 4 degete libere",
+     "sunt lungi, în formă de Z, cu 5 degete unite de o membrană interdigitală",
+     "sunt transformate în aripi",
+     "lipsesc"
+    ],
+    "a": 1,
+    "e": "Membrele posterioare lungi, în Z, cu membrană interdigitală o ajută la salt și înot."
+   },
+   {
+    "id": "lv-2",
+    "at": "final",
+    "sec": "terestru",
+    "t": "tf",
+    "q": "Mersul este cel mai frecvent tip de locomoție în mediul terestru.",
+    "a": true,
+    "e": "Așa scrie în manual: la mers, greutatea se sprijină alternativ pe membre."
+   },
+   {
+    "id": "lv-3",
+    "at": "final",
+    "sec": "terestru",
+    "t": "mcq",
+    "q": "Șerpii se deplasează prin:",
+    "o": [
+     "mers",
+     "salt",
+     "târâre, prin mișcări ondulatorii ale corpului",
+     "înot exclusiv"
+    ],
+    "a": 2,
+    "e": "Șerpii n-au membre; se târăsc sprijinindu-se pe solzii lați de pe burtă, pe asperitățile solului, pe coaste și pe mușchi."
+   },
+   {
+    "id": "lv-4",
+    "at": "final",
+    "sec": "aerian",
+    "t": "mcq",
+    "q": "Liliacul are aripile formate din:",
+    "o": [
+     "pene",
+     "pliuri subțiri ale pielii",
+     "palete",
+     "membrane interdigitale ale picioarelor posterioare"
+    ],
+    "a": 1,
+    "e": "Liliacul e mamifer: aripile sunt pliuri de piele întinse între degete, trunchi, membrele posterioare și uneori coadă."
+   },
+   {
+    "id": "lv-5",
+    "at": "final",
+    "sec": "terestru",
+    "t": "tf",
+    "q": "Calul are mers digitigrad.",
+    "a": false,
+    "e": "Calul are mers unguligrad (calcă pe vârful degetului, cu copită). Digitigrade sunt pisica, câinele, leopardul."
+   },
+   {
+    "id": "lv-6",
+    "at": "final",
+    "sec": "aerian",
+    "t": "match",
+    "q": "Potrivește adaptarea păsărilor cu rolul ei.",
+    "pairs": [
+     [
+      "oase pneumatice",
+      "schelet ușor"
+     ],
+     [
+      "carena sternală",
+      "prinderea mușchilor pectorali"
+     ],
+     [
+      "penele cozii",
+      "cârmă"
+     ]
+    ],
+    "e": "Oasele cu aer ușurează corpul, carena susține mușchii aripilor, coada dă direcția."
+   },
+   {
+    "id": "lv-7",
+    "at": "final",
+    "sec": "acvatic",
+    "t": "mcq",
+    "q": "Ce structură le permite unor pești osoși să stea la adâncimi diferite?",
+    "o": [
+     "înotătoarea codală",
+     "vezica înotătoare",
+     "solzii",
+     "mucusul"
+    ],
+    "a": 1,
+    "e": "Vezica înotătoare schimbă densitatea corpului."
+   },
+   {
+    "id": "lv-8",
+    "at": "final",
+    "sec": "terestru",
+    "t": "tf",
+    "q": "La cangur, membrele posterioare sunt mai dezvoltate și mai lungi decât cele anterioare.",
+    "a": true,
+    "e": "Ca la iepure și la broasca de lac: membrele posterioare funcționează ca niște resorturi la salt."
+   }
+  ]
+ },
+ "locomotia": {
+  "title": "Recapitulare: locomoția și sistemul locomotor",
+  "subject": "Biologie",
+  "url": "biologie-7/locomotia.html",
+  "q": [
+   {
+    "id": "rl-m1",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Potrivește noțiunea cu lecția ei.",
+    "pairs": [
+     [
+      "oseina",
+      "sistemul osos"
+     ],
+     [
+      "tonusul muscular",
+      "sistemul muscular"
+     ],
+     [
+      "meniscul",
+      "articulații"
+     ],
+     [
+      "scolioza",
+      "igiena sistemului locomotor"
+     ]
+    ],
+    "e": "Vezi tabelul unității."
+   },
+   {
+    "id": "rl-m2",
+    "at": "testul",
+    "sec": "testul",
+    "t": "num",
+    "q": "Scheletul unei persoane cântărește 10 kg. Oasele au 80% substanță uscată. Câte kilograme de substanță uscată are scheletul?",
+    "a": 8,
+    "e": "80% din 10 kg = 10 × 80 : 100 = 8 kg."
+   },
+   {
+    "id": "rl-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "La nivelul trunchiului:",
+    "o": [
+     "osul sacrum e format din vertebre cervicale",
+     "de stern se articulează cubitusul",
+     "diafragma are formă de cupolă",
+     "articulațiile dintre corpurile vertebrelor sunt mobile"
+    ],
+    "a": 2,
+    "e": "Diafragma are formă de cupolă. Sacrumul e din vertebre sacrale, cubitusul e în antebraț, iar între corpurile vertebrelor articulațiile sunt semimobile."
+   },
+   {
+    "id": "rl-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Asocierea corectă este:",
+    "o": [
+     "țesut osos spongios – mijlocul oaselor lungi",
+     "țesut muscular striat – celule cu mai mulți nuclei",
+     "bicepsul – întinde antebrațul",
+     "țesut osos compact – măduvă roșie"
+    ],
+    "a": 1,
+    "e": "Fibra striată are mulți nuclei. Spongiosul e în capetele oaselor lungi, bicepsul îndoaie antebrațul, măduva roșie e în țesutul spongios."
+   },
+   {
+    "id": "rl-3",
+    "at": "final",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Potrivește tipul de os cu exemplul corect.",
+    "pairs": [
+     [
+      "os lung",
+      "femur"
+     ],
+     [
+      "os lat",
+      "stern"
+     ],
+     [
+      "os scurt",
+      "carpiene"
+     ]
+    ],
+    "e": "Femurul e lung, sternul e lat, carpienele sunt scurte."
+   },
+   {
+    "id": "rl-4",
+    "at": "final",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Ulna se află în braț.",
+    "a": false,
+    "e": "Ulna (cubitusul) e în antebraț, alături de radius; în braț e humerusul."
+   },
+   {
+    "id": "rl-5",
+    "at": "final",
+    "sec": "testul",
+    "t": "num",
+    "q": "Scheletul unei persoane cântărește 15 kg și conține 20% apă. Câte kilograme de apă sunt în schelet?",
+    "a": 3,
+    "e": "20% din 15 kg = 15 × 20 : 100 = 3 kg."
+   },
+   {
+    "id": "rl-6",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Mușchii se prind de oase prin:",
+    "o": [
+     "ligamente",
+     "tendoane",
+     "cartilaje",
+     "meniscuri"
+    ],
+    "a": 1,
+    "e": "Tendoanele prind mușchii de oase; ligamentele leagă oasele între ele în articulații."
+   },
+   {
+    "id": "rl-7",
+    "at": "final",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Mandibula este un os mobil al craniului.",
+    "a": true,
+    "e": "Mandibula e singurul os mobil al craniului."
+   }
+  ]
+ },
+ "muschii": {
+  "title": "Sistemul muscular la om",
+  "subject": "Biologie",
+  "url": "biologie-7/muschii.html",
+  "q": [
+   {
+    "id": "ms-m1",
+    "at": "grupe",
+    "sec": "grupe",
+    "t": "mcq",
+    "q": "Cel mai lung mușchi al gâtului este:",
+    "o": [
+     "trapezul",
+     "sternocleidomastoidianul",
+     "deltoidul"
+    ],
+    "a": 1,
+    "e": "Sternocleidomastoidianul merge de la ureche la stern și claviculă și înclină, rotește și apleacă capul."
+   },
+   {
+    "id": "ms-m2",
+    "at": "grupe",
+    "sec": "grupe",
+    "t": "tf",
+    "q": "Deltoidul face parte din mușchii centurii scapulare (ai umărului).",
+    "a": true,
+    "e": "Deltoidul acoperă umărul și ridică brațul lateral."
+   },
+   {
+    "id": "ms-m3",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Mușchii netezi se găsesc:",
+    "o": [
+     "prinși de oase prin tendoane",
+     "în pereții organelor interne, cu excepția inimii",
+     "doar în inimă"
+    ],
+    "a": 1,
+    "e": "Mușchii netezi (viscerali) sunt în stomac, intestin, vase de sânge. Inima are mușchi striat de tip cardiac."
+   },
+   {
+    "id": "ms-m4",
+    "at": "alcatuire",
+    "sec": "alcatuire",
+    "t": "tf",
+    "q": "Tendoanele sunt alcătuite din țesut conjunctiv fibros.",
+    "a": true,
+    "e": "Tendoanele, albe-sidefii, sunt din țesut conjunctiv fibros și prind mușchiul de os."
+   },
+   {
+    "id": "ms-m5",
+    "at": "proprietati",
+    "sec": "proprietati",
+    "t": "mcq",
+    "q": "Proprietatea mușchiului de a reveni la lungimea inițială după ce a fost întins este:",
+    "o": [
+     "extensibilitatea",
+     "elasticitatea",
+     "excitabilitatea"
+    ],
+    "a": 1,
+    "e": "Extensibilitatea = se întinde; elasticitatea = revine."
+   },
+   {
+    "id": "ms-1",
+    "at": "final",
+    "sec": "proprietati",
+    "t": "mcq",
+    "q": "Proprietatea mușchiului de a se întinde sub acțiunea unei forțe este:",
+    "o": [
+     "elasticitatea",
+     "contractilitatea",
+     "extensibilitatea",
+     "excitabilitatea"
+    ],
+    "a": 2,
+    "e": "Extensibilitatea = întinderea sub o greutate sau un efort."
+   },
+   {
+    "id": "ms-2",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "Mușchii netezi au contracții voluntare și de scurtă durată.",
+    "a": false,
+    "e": "Mușchii netezi au contracții involuntare, lente și de lungă durată."
+   },
+   {
+    "id": "ms-3",
+    "at": "final",
+    "sec": "grupe",
+    "t": "tf",
+    "q": "Mușchii scheletici reprezintă cam 40% din greutatea corpului.",
+    "a": true,
+    "e": "Așa scrie în manual: mușchii scheletici reprezintă cam 40% din greutatea corpului."
+   },
+   {
+    "id": "ms-4",
+    "at": "final",
+    "sec": "grupe",
+    "t": "match",
+    "q": "Potrivește zona corpului cu un mușchi al ei.",
+    "pairs": [
+     [
+      "umăr",
+      "deltoid"
+     ],
+     [
+      "braț",
+      "biceps"
+     ],
+     [
+      "coapsă",
+      "croitor"
+     ],
+     [
+      "gât",
+      "sternocleidomastoidian"
+     ]
+    ],
+    "e": "Deltoidul e pe umăr, bicepsul pe braț, croitorul pe coapsă, sternocleidomastoidianul pe gât."
+   },
+   {
+    "id": "ms-5",
+    "at": "final",
+    "sec": "proprietati",
+    "t": "mcq",
+    "q": "Proprietatea comună a fibrei musculare și a neuronului este:",
+    "o": [
+     "contractilitatea",
+     "excitabilitatea",
+     "elasticitatea",
+     "extensibilitatea"
+    ],
+    "a": 1,
+    "e": "Amândouă răspund la stimuli: excitabilitatea."
+   },
+   {
+    "id": "ms-6",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Fibra musculară striată are:",
+    "o": [
+     "formă de fus și un singur nucleu",
+     "formă cilindrică și mulți nuclei la margine",
+     "formă de stea și niciun nucleu",
+     "formă de fus și mulți nuclei"
+    ],
+    "a": 1,
+    "e": "Fibra striată e cilindrică, cu mulți nuclei la periferie; fibra netedă e fusiformă, cu un nucleu."
+   },
+   {
+    "id": "ms-7",
+    "at": "final",
+    "sec": "proprietati",
+    "t": "tf",
+    "q": "La frig, tonusul muscular scade.",
+    "a": false,
+    "e": "La frig tonusul muscular crește și mușchii produc căldură suplimentară."
+   },
+   {
+    "id": "ms-8",
+    "at": "final",
+    "sec": "grupe",
+    "t": "mcq",
+    "q": "Diafragma:",
+    "o": [
+     "e un mușchi al gâtului",
+     "are formă de cupolă și se contractă în inspirație",
+     "se contractă în expirație",
+     "e un os lat"
+    ],
+    "a": 1,
+    "e": "Diafragma, între torace și abdomen, se contractă în inspirație și se relaxează în expirație."
+   }
+  ]
+ },
  "nasul": {
   "title": "Nasul și simțul mirosului la om",
   "subject": "Biologie",
@@ -748,6 +1747,209 @@ window.BANK = {
     ],
     "a": 2,
     "e": "Contează concentrația, solubilitatea, umiditatea mucoasei, vârsta și starea organismului, nu culoarea."
+   }
+  ]
+ },
+ "oasele": {
+  "title": "Sistemul osos la om",
+  "subject": "Biologie",
+  "url": "biologie-7/oasele.html",
+  "q": [
+   {
+    "id": "os-m1",
+    "at": "sistem",
+    "sec": "sistem",
+    "t": "tf",
+    "q": "Oasele sunt organele active ale mișcării.",
+    "a": false,
+    "e": "Oasele sunt organe pasive; mușchii sunt organele active, care trag de oase."
+   },
+   {
+    "id": "os-m2",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Omoplatul este un os:",
+    "o": [
+     "lung",
+     "lat",
+     "scurt"
+    ],
+    "a": 1,
+    "e": "Omoplatul e subțire, ca o placă: os lat. Humerusul e lung, vertebra toracală e scurtă."
+   },
+   {
+    "id": "os-m3",
+    "at": "compozitie",
+    "sec": "compozitie",
+    "t": "mcq",
+    "q": "Ce substanță dă oaselor flexibilitate?",
+    "o": [
+     "sărurile de calciu",
+     "oseina",
+     "apa"
+    ],
+    "a": 1,
+    "e": "Oseina (organică, cu fibre de colagen) dă flexibilitate; sărurile minerale dau duritate."
+   },
+   {
+    "id": "os-m4",
+    "at": "structura",
+    "sec": "structura",
+    "t": "tf",
+    "q": "Măduva roșie se află în țesutul osos spongios și produce celulele sângelui.",
+    "a": true,
+    "e": "Exact: cămăruțele țesutului spongios sunt pline cu măduvă roșie."
+   },
+   {
+    "id": "os-m5",
+    "at": "roluri",
+    "sec": "roluri",
+    "t": "mcq",
+    "q": "Măduva spinării este protejată de:",
+    "o": [
+     "cutia craniană",
+     "canalul vertebral",
+     "cutia toracică"
+    ],
+    "a": 1,
+    "e": "Măduva spinării stă în canalul vertebral, format de vertebre. Encefalul e în cutia craniană."
+   },
+   {
+    "id": "os-m6",
+    "at": "scheletul",
+    "sec": "scheletul",
+    "t": "match",
+    "q": "Potrivește osul cu segmentul corpului.",
+    "pairs": [
+     [
+      "femur",
+      "coapsă"
+     ],
+     [
+      "humerus",
+      "braț"
+     ],
+     [
+      "tibie",
+      "gambă"
+     ],
+     [
+      "frontal",
+      "craniu"
+     ]
+    ],
+    "e": "Femurul e în coapsă, humerusul în braț, tibia (cu fibula) în gambă, frontalul în cutia craniană."
+   },
+   {
+    "id": "os-1",
+    "at": "final",
+    "sec": "compozitie",
+    "t": "mcq",
+    "q": "Oasele sunt organe vii deoarece:",
+    "o": [
+     "sunt tari",
+     "au vase de sânge și nervi",
+     "conțin săruri de calciu",
+     "sunt albe"
+    ],
+    "a": 1,
+    "e": "Vasele de sânge și nervii arată că osul e viu: se hrănește, crește și se repară."
+   },
+   {
+    "id": "os-2",
+    "at": "final",
+    "sec": "scheletul",
+    "t": "mcq",
+    "q": "Singurul os mobil al craniului este:",
+    "o": [
+     "maxila",
+     "frontalul",
+     "mandibula",
+     "occipitalul"
+    ],
+    "a": 2,
+    "e": "Mandibula se mișcă atunci când mesteci și vorbești; celelalte oase ale craniului sunt fixe."
+   },
+   {
+    "id": "os-3",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "match",
+    "q": "Potrivește tipul de os cu un exemplu.",
+    "pairs": [
+     [
+      "os lung",
+      "humerus"
+     ],
+     [
+      "os lat",
+      "omoplat"
+     ],
+     [
+      "os scurt",
+      "vertebră toracală"
+     ]
+    ],
+    "e": "Lung: lungimea domină. Lat: subțire ca o placă. Scurt: dimensiuni aproape egale."
+   },
+   {
+    "id": "os-4",
+    "at": "final",
+    "sec": "structura",
+    "t": "tf",
+    "q": "La oasele lungi, țesutul osos spongios se află în capetele osului.",
+    "a": true,
+    "e": "La oasele lungi: spongios în capete, compact la exterior și la mijloc."
+   },
+   {
+    "id": "os-5",
+    "at": "final",
+    "sec": "scheletul",
+    "t": "tf",
+    "q": "Cutia toracică este formată din vertebrele lombare, coaste și stern.",
+    "a": false,
+    "e": "Cutia toracică e formată din vertebrele toracale, coaste și stern. Vertebrele lombare sunt mai jos, în zona taliei."
+   },
+   {
+    "id": "os-6",
+    "at": "final",
+    "sec": "scheletul",
+    "t": "mcq",
+    "q": "Centura scapulară este formată din:",
+    "o": [
+     "ilion, ischion și pubis",
+     "omoplat și claviculă",
+     "radius și ulnă",
+     "stern și coaste"
+    ],
+    "a": 1,
+    "e": "Omoplatul și clavicula leagă membrul superior de trunchi. Ilionul, ischionul și pubisul formează centura pelviană."
+   },
+   {
+    "id": "os-7",
+    "at": "final",
+    "sec": "scheletul",
+    "t": "num",
+    "q": "Scheletul unei persoane de 50 kg reprezintă 20% din greutatea corpului, iar oasele conțin 20% apă. Câte kilograme de apă sunt în schelet?",
+    "a": 2,
+    "u": "kg",
+    "e": "Scheletul: 20% din 50 kg = 10 kg. Apa: 20% din 10 kg = 2 kg."
+   },
+   {
+    "id": "os-8",
+    "at": "final",
+    "sec": "scheletul",
+    "t": "mcq",
+    "q": "Coloana vertebrală are:",
+    "o": [
+     "12 vertebre, în 2 regiuni",
+     "33–34 de vertebre, în 5 regiuni",
+     "206 vertebre",
+     "24 de vertebre, toate toracale"
+    ],
+    "a": 1,
+    "e": "33–34 de vertebre: cervicale, toracale, lombare, sacrale, coccigiene."
    }
   ]
  },
@@ -8757,4 +9959,4 @@ window.BANK = {
   ]
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}];

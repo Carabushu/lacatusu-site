@@ -1,0 +1,34 @@
+<div class="lab" id="lab-sortare">
+<h3>Laborator de recapitulare: pune fiecare lucru la locul lui</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Fișa unității</button><button data-m="joc" aria-pressed="false">Provocare: 12 întrebări</button></div>
+<div class="fisa"></div>
+<div class="joc" style="display:none">
+<div class="out" aria-live="polite"></div>
+<div class="tabs ctrl" style="margin-top:10px"></div>
+<p class="scor" style="font-size:14px;color:var(--mute);margin:8px 0 0"></p>
+</div>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-sortare'), fisa = lab.querySelector('.fisa'), joc = lab.querySelector('.joc'), out = lab.querySelector('.out'), ctrl = lab.querySelector('.ctrl'), sc = lab.querySelector('.scor');
+const G = [
+ ['Ce fel de os este?', ['os lung', 'os lat', 'os scurt'], [['humerusul', 0], ['femurul', 0], ['tibia', 0], ['omoplatul', 1], ['sternul', 1], ['frontalul', 1], ['vertebra toracală', 2], ['oasele carpiene', 2]]],
+ ['Ce fel de articulație este?', ['fixă', 'semimobilă', 'mobilă'], [['între oasele cutiei craniene', 0], ['între corpurile vertebrelor', 1], ['umărul', 2], ['cotul', 2], ['genunchiul', 2]]],
+ ['Ce fel de mușchi este?', ['striat scheletic', 'neted', 'cardiac'], [['bicepsul', 0], ['croitorul', 0], ['deltoidul', 0], ['mușchiul din peretele stomacului', 1], ['mușchiul din pereții vaselor de sânge', 1], ['miocardul', 2]]],
+ ['Ce pârghie este?', ['ordinul I', 'ordinul II', 'ordinul III'], [['capul pe coloana vertebrală', 0], ['ridicarea pe vârfuri', 1], ['ridicarea unei greutăți în palmă', 2]]],
+ ['Ce fel de mers are?', ['plantigrad', 'digitigrad', 'unguligrad'], [['omul', 0], ['ursul', 0], ['câinele', 1], ['pisica', 1], ['calul', 2], ['porcul', 2]]],
+ ['Ce este?', ['entorsă', 'luxație', 'fractură'], [['ligamente întinse forțat, osul rămâne în articulație', 0], ['capetele osoase ies din articulație', 1], ['osul e fisurat sau rupt', 2]]]
+];
+const T = ['Tipuri de oase', 'Tipuri de articulații', 'Tipuri de mușchi', 'Pârghii', 'Tipuri de mers', 'Accidente'];
+fisa.innerHTML = '<div class="cards">' + G.map(([q, cats, it], n) => `<div><b>${T[n]}</b>${cats.map((c, k) => `<span style="display:block;margin-top:4px"><b style="color:var(--acc)">${c}:</b> ${it.filter(x => x[1] === k).map(x => x[0]).join(', ')}</span>`).join('')}</div>`).join('') + '</div><p style="font-size:14px;color:var(--mute)">Citește fișa, apoi încearcă provocarea fără să te uiți.</p>';
+let order = [], round = 0, score = 0, first = true;
+const ask = () => { if (round >= 12) { out.innerHTML = `<b>Gata! ${score} din 12 din prima încercare.</b> ${score >= 10 ? 'Excelent: ești gata de teste!' : 'Recitește fișa și mai încearcă.'}`; ctrl.innerHTML = ''; return; }
+  const [q, cats, item] = order[round]; out.innerHTML = `<b>${round + 1} din 12.</b> ${q}<br><b style="font-size:18px">${item[0]}</b>`; ctrl.innerHTML = cats.map((c, k) => `<button data-k="${k}">${c}</button>`).join(''); };
+ctrl.addEventListener('click', e => { const b = e.target.closest('button'); if (!b || round >= 12) return; const [, cats, item] = order[round];
+  if (+b.dataset.k === item[1]) { if (first) score++; first = true; round++; sc.textContent = `Scor: ${score}`; out.innerHTML = `<span style="color:var(--good)">✔ Corect:</span> ${item[0]} → <b>${cats[item[1]]}</b>`; ctrl.innerHTML = ''; setTimeout(ask, 1400); }
+  else { first = false; b.disabled = true; out.innerHTML += `<br><span style="color:var(--bad)">✘ Nu e „${cats[b.dataset.k]}”.</span>`; } });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { const m = b.dataset.m; lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  fisa.style.display = m === 'ex' ? '' : 'none'; joc.style.display = m === 'ex' ? 'none' : '';
+  if (m === 'joc') { const all = []; G.forEach(([q, cats, it]) => it.forEach(x => all.push([q, cats, x]))); order = all.sort(() => Math.random() - 0.5).slice(0, 12); round = 0; score = 0; first = true; sc.textContent = ''; ask(); } }));
+}
+</script>

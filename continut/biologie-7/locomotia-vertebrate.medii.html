@@ -1,0 +1,62 @@
+<div class="lab" id="lab-medii">
+<h3>Laborator: cum se deplasează vertebratele</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="grid">
+<div>
+<svg viewBox="0 0 360 240" role="img" aria-label="Trei picioare desenate din lateral: de om, de câine și de cal, cu oasele și linia solului">
+<line x1="0" y1="196" x2="360" y2="196" stroke="#6c757d" stroke-width="3"/>
+<g class="picioare" fill="none" stroke-linecap="round" stroke-linejoin="round"></g>
+</svg>
+<div class="tabs ctrl" style="margin-top:8px"></div>
+</div>
+<div>
+<div class="out" aria-live="polite"></div>
+<p class="scor" style="font-size:14px;color:var(--mute);margin:8px 0 0"></p>
+</div>
+</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Desen simplificat al membrului posterior: <span style="color:#457b9d">■</span> gamba, <span style="color:#e76f51">■</span> tarsiene (cu calcaneul), <span style="color:#2a9d8f">■</span> metatarsiene, <span style="color:#c1121f">■</span> falange.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-medii'), out = lab.querySelector('.out'), ctrl = lab.querySelector('.ctrl'), pg = lab.querySelector('.picioare'), sc = lab.querySelector('.scor');
+const leg = (x, pts, name, hoof) => { const seg = (a, b, c) => `<path d="M${a[0] + x} ${a[1]} L${b[0] + x} ${b[1]}" stroke="${c}" stroke-width="8"/>`;
+  return `<g data-p="${name}">` + seg(pts[0], pts[1], '#457b9d') + seg(pts[1], pts[2], '#e76f51') + seg(pts[2], pts[3], '#2a9d8f') + seg(pts[3], pts[4], '#c1121f') + (hoof ? `<path d="M${pts[4][0] + x - 9} 196 L${pts[4][0] + x + 9} 196 L${pts[4][0] + x + 5} 182 L${pts[4][0] + x - 5} 182Z" fill="#343a40" stroke="none"/>` : '') +
+    `<text x="${x + 60}" y="216" text-anchor="middle" font-size="15" font-weight="700" fill="#343a40" stroke="none">${{ plant: 'om', digit: 'câine', ungul: 'cal' }[name]}</text><text x="${x + 60}" y="234" text-anchor="middle" font-size="14" fill="#c1121f" stroke="none">${{ plant: 'plantigrad', digit: 'digitigrad', ungul: 'unguligrad' }[name]}</text></g>`; };
+pg.innerHTML = leg(0, [[40, 30], [40, 160], [36, 192], [70, 194], [94, 194]], 'plant') + leg(120, [[40, 30], [44, 110], [56, 150], [66, 190], [86, 194]], 'digit') + leg(240, [[40, 30], [46, 90], [52, 120], [54, 176], [56, 188]], 'ungul', true);
+const glow = p => pg.querySelectorAll('[data-p]').forEach(g => g.style.opacity = !p || g.dataset.p === p ? '1' : '.25');
+const A = {
+ 'crap': ['acvatic', 'înot', null, 'Se deplasează cu <b>înotătoarea codală</b> (ca o elice) și prin mișcări ondulatorii ale mușchilor laterali. Înotătoarele perechi și neperechi îl țin în echilibru și îi dau direcția. Corp <b>hidrodinamic</b>, piele elastică cu <b>mucus</b>, <b>vezică înotătoare</b> (la unii pești osoși) pentru adâncimi diferite.'],
+ 'salamandră': ['acvatic și terestru', 'târâre pe uscat, înot în apă', null, 'Amfibian cu coadă. Membrele sunt <b>egale, scurte</b>, pe laturile corpului, și mai mult susțin corpul. În apă înoată prin mișcări ondulatorii ale <b>cozii</b>.'],
+ 'broască de lac': ['acvatic și terestru', 'salt pe uscat, înot în apă', null, 'Amfibian fără coadă. Membrele anterioare sunt scurte, cu 4 degete; cele <b>posterioare sunt lungi, în formă de Z</b>, cu 5 degete unite de o <b>membrană interdigitală</b>.'],
+ 'broască-țestoasă de apă': ['acvatic', 'înot', null, 'Reptilă cu membrele transformate în <b>palete</b>, folosite ca vâsle; degetele au membrane interdigitale.'],
+ 'rață': ['acvatic, terestru și aerian', 'înot, mers, zbor', null, 'Pasăre înotătoare: degetele membrelor posterioare sunt unite de <b>membrane interdigitale</b>.'],
+ 'delfin': ['acvatic', 'înot', null, 'Mamifer acvatic: membrele anterioare sunt <b>palete înotătoare</b>, nu are membre posterioare, corp <b>pisciform</b>, <b>înotătoarea codală e orizontală</b>, pielea e netedă și fină.'],
+ 'șarpe': ['terestru', 'târâre', null, 'N-are membre. Se târăște prin <b>mișcări ondulatorii</b>, sprijinindu-se pe asperitățile solului, pe <b>solzii lați de pe burtă</b>, pe coastele articulate doar cu vertebrele și pe musculatura corpului.'],
+ 'șopârlă': ['terestru', 'târâre, cățărare', null, 'Membre scurte, subțiri, pe laturile corpului, cu <b>gheare</b>; mai mult susțin corpul. Înaintează prin ondularea corpului.'],
+ 'țestoasă de uscat': ['terestru', 'mers', null, 'Membre <b>scurte și groase</b>, cu gheare. Merge încet.'],
+ 'struț': ['terestru', 'alergat', null, 'Pasăre alergătoare: membrele posterioare au mușchi foarte dezvoltați și <b>două degete</b> funcționale, care reduc contactul cu solul și măresc viteza.'],
+ 'urs': ['terestru', 'mers plantigrad', 'plant', 'Calcă pe <b>toată talpa</b> (planta), ca omul și maimuța: mers <b>plantigrad</b>, relativ lent.'],
+ 'pisică': ['terestru', 'mers digitigrad', 'digit', 'Calcă <b>doar pe degete</b>: mers <b>digitigrad</b>, ca la câine și leopard.'],
+ 'cal': ['terestru', 'mers unguligrad', 'ungul', 'Calcă pe <b>vârful degetelor</b>, protejat de un înveliș cornos, <b>copita</b>: mers <b>unguligrad</b> (mamifer copitat), ca la porc și antilopă.'],
+ 'cangur': ['terestru', 'salt', null, 'Membrele posterioare sunt <b>mai lungi și mai puternice</b> decât cele anterioare și se desprind simultan de sol, ca niște resorturi. La fel la iepure și la broasca de lac.'],
+ 'barză': ['aerian', 'zbor (mai ales planat)', null, 'Pasăre: aripi, <b>carenă sternală</b> cu mușchi pectorali puternici, <b>oase pneumatice</b> (cu aer, legate de sacii aerieni), pene; coada e cârma. Barza planează des, cu aripile întinse și nemișcate.'],
+ 'liliac': ['aerian', 'zbor', null, 'Mamifer zburător: membrele anterioare sunt <b>aripi</b> din două pliuri subțiri de piele, întinse între degete, trunchi, membrele posterioare și, la unele specii, coadă.']
+};
+const Q = [['Cum se deplasează șarpele?', ['înot', 'târâre', 'salt', 'zbor'], 1, 'șarpe'], ['Ce tip de mers are calul?', ['plantigrad', 'digitigrad', 'unguligrad'], 2, 'cal'], ['Ce tip de mers are ursul?', ['plantigrad', 'digitigrad', 'unguligrad'], 0, 'urs'], ['Ce tip de mers are pisica?', ['plantigrad', 'digitigrad', 'unguligrad'], 1, 'pisică'], ['Ce adaptare are delfinul?', ['aripi din piele', 'înotătoare codală orizontală', 'membre în formă de Z', 'carenă sternală'], 1, 'delfin'], ['Ce adaptare îl ajută pe pește să coboare și să urce în apă?', ['vezica înotătoare', 'membrana interdigitală', 'copita', 'solzii lați de pe burtă'], 0, 'crap'], ['La ce animal membrele posterioare sunt lungi, în formă de Z, cu membrană interdigitală?', ['salamandră', 'broasca de lac', 'șopârlă', 'struț'], 1, 'broască de lac'], ['Pe ce se prind mușchii pectorali puternici ai păsărilor?', ['pe carena sternală', 'pe copită', 'pe vezica înotătoare', 'pe coadă'], 0, 'barză'], ['Cum se deplasează cangurul?', ['mers plantigrad', 'târâre', 'salt', 'înot'], 2, 'cangur'], ['Aripile liliacului sunt formate din:', ['pene', 'pliuri subțiri ale pielii', 'solzi', 'palete'], 1, 'liliac']];
+let mode = 'ex', order = [], round = 0, score = 0, first = true;
+const show = n => { const a = A[n]; glow(a[2]); out.innerHTML = `<b style="font-size:17px">${n}</b><br>Mediu: <b>${a[0]}</b> · Locomoție: <b>${a[1]}</b><br>${a[3]}`; };
+const ask = () => { if (round >= 6) { out.innerHTML = `<b>Gata! ${score} din 6 din prima încercare.</b> Apasă din nou „Provocare” pentru alte întrebări.`; ctrl.innerHTML = ''; return; }
+  const q = order[round]; glow(null); out.innerHTML = `<b>Întrebarea ${round + 1} din 6:</b> ${q[0]}`; ctrl.innerHTML = q[1].map((o, i) => `<button data-r="${i}">${o}</button>`).join(''); };
+const setCtl = () => { sc.textContent = '';
+  if (mode === 'ex') { ctrl.innerHTML = Object.keys(A).map(n => `<button data-a="${n}">${n}</button>`).join(''); glow(null); out.innerHTML = 'Alege un animal ca să afli în ce mediu trăiește, cum se deplasează și ce adaptări are. La mamiferele terestre, desenul arată cum calcă pe sol.'; }
+  else { order = Q.slice().sort(() => Math.random() - 0.5); round = 0; score = 0; first = true; ask(); } };
+ctrl.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.a) { ctrl.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); show(b.dataset.a); }
+  if (b.dataset.r !== undefined && round < 6) { const q = order[round];
+    if (+b.dataset.r === q[2]) { if (first) score++; first = true; show(q[3]); out.innerHTML = '<span style="color:var(--good)">✔ Corect!</span> ' + out.innerHTML; round++; sc.textContent = `Scor: ${score}`; ctrl.innerHTML = ''; setTimeout(ask, 3000); }
+    else { first = false; b.disabled = true; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> ${q[0]} Mai încearcă.`; } }
+});
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m; lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); setCtl(); }));
+setCtl();
+}
+</script>

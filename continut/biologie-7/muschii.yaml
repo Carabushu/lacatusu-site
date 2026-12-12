@@ -1,0 +1,149 @@
+slug: muschii
+titlu: "Sistemul muscular la om"
+eticheta: "Biologie · Unitatea 5 · Lecția 2 din 7"
+intrebare: "Câți mușchi folosești ca să zâmbești?"
+intro: "Ai cam 600 de mușchi, de la cei care îți închid pleoapele până la cel mai lung, care îți traversează coapsa. Afli cum se numesc cei importanți, ce tipuri de mușchi există și ce „puteri” are un mușchi."
+durata: cam 30 de minute
+descriere: "Sistemul muscular la om, pentru clasa a VII-a: grupele de mușchi scheletici (capului, gâtului, trunchiului, membrelor), mușchi striați, netezi și cardiac, alcătuirea mușchiului, tendoanele, proprietățile mușchilor și tonusul muscular."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un braț îndoit care își arată bicepsul, cu fibre musculare desenate și o fulgerare care arată impulsul nervos">
+  <g fill="rgba(255,255,255,.16)" stroke="#fff" stroke-width="4" stroke-linejoin="round">
+  <path d="M70 330 L150 300 C170 240 200 200 240 190 C270 160 285 120 280 90 L310 80 C330 110 326 170 300 210 C290 260 250 300 190 320 L90 360Z"/>
+  </g>
+  <path d="M170 280 C180 230 210 205 245 200 C262 230 240 280 200 300 C190 302 176 296 170 280Z" fill="rgba(255,107,107,.75)" stroke="#fff" stroke-width="3"/>
+  <g stroke="#fff" stroke-width="1.5" opacity=".8" fill="none"><path d="M180 278 C190 240 214 220 240 212 M188 290 C200 250 224 228 248 222 M198 298 C212 262 236 244 252 236"/></g>
+  <path d="M60 120 L100 160 L84 168 L124 214" fill="none" stroke="#ffd166" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="40" y="100" fill="#fff" font-size="18" font-family="Georgia,serif">impuls nervos</text>
+  <text x="196" y="360" fill="#fff" font-size="20" font-family="Georgia,serif">bicepsul</text>
+  </svg>
+ghiceste:
+  intrebare: "Care este cel mai lung mușchi din corpul tău?"
+  variante: "a) bicepsul brațului · b) croitorul, care traversează coapsa în diagonală · c) mușchiul inimii"
+  raspuns: |
+    **b)** **Croitorul** (în latină _sartorius_, „al croitorului”) pleacă de pe bazin și coboară în diagonală pe coapsă, până sub genunchi. Numele vine de la poziția „turcească” în care stăteau croitorii odinioară, poziție la care acest mușchi te ajută.
+sectiuni:
+- id: grupe
+  titlu: "Mușchii scheletici, pe regiuni"
+  toc: Grupele
+  md: |
+    **Sistemul muscular** e format din toți mușchii corpului. **Mușchii scheletici** (prinși de oase) reprezintă cam **40% din greutatea corpului**, îi dau forma și te țin în poziție verticală. Manualul îi împarte în patru grupe:
+
+    :::cards
+    **Mușchii capului** **ai mimicii** (dau expresia feței: frontalul; **orbicularii ochilor** închid pleoapele, **orbicularul gurii** închide gura) și **masticatori** (mișcă mandibula).
+    **Mușchii gâtului** **sternocleidomastoidianul** (cel mai lung mușchi al gâtului) înclină, rotește și apleacă capul; **pielosul gâtului** încrețește pielea gâtului.
+    **Mușchii trunchiului** spatelui și cefei (**trapez**, **marele dorsal**), toracelui (**pectorali**, **intercostali**), abdomenului (**dreptul abdominal**, **oblicul abdominal**). Abdominalii ajută la expirație, defecație și micțiune.
+    **Mușchii membrelor** superioare: **deltoidul** (umăr), **biceps** și **triceps brahial** (braț), flexori și extensori (antebraț), mușchii mâinii. Inferioare: **fesierii** (bazin), **croitorul** (cel mai lung din corp) și **cvadricepsul femural** (coapsă), flexori și extensori (gambă), mușchii piciorului.
+    :::
+
+    **Diafragma** e un mușchi special, în formă de **cupolă**, între torace și abdomen. Când se contractă, inspiri; când se relaxează, expiri.
+
+    [[lab harta]]
+- id: tipuri
+  titlu: "Trei feluri de mușchi"
+  toc: Tipurile
+  md: |
+    După locul din corp, tipul de țesut și ce fac, mușchii sunt de trei feluri:
+
+    :::cards
+    **Mușchi striați (scheletici)** prinși de schelet prin **tendoane** albe-sidefii. Îi comanzi tu: contracții **voluntare, rapide, de scurtă durată**.
+    **Mușchi netezi (viscerali)** în pereții organelor interne (stomac, intestin, vase de sânge), **cu excepția inimii**. Contracții **involuntare, lente, de lungă durată**.
+    **Mușchiul striat de tip cardiac** formează **miocardul**, mușchiul inimii. Arată striat, dar lucrează involuntar, toată viața.
+    :::
+
+    [[fig tesut-muscular.webp | Trei imagini la microscop, una sub alta: fibre roz lungi cu dungi transversale, apoi fibre roz netede, apoi fibre ramificate cu dungi | La microscop: (a) **mușchi scheletic**, cu fibre lungi și dungi (striații); (b) **mușchi neted**, fără dungi; (c) **mușchi cardiac**, cu dungi și fibre ramificate. Microfotografii OpenStax College (Regents of University of Michigan Medical School), CC BY 4.0, prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:414_Skeletal_Smooth_Cardiac.jpg).]]
+
+    Comparația din manual, pe scurt:
+
+    | | Fibra striată (scheletică) | Fibra netedă (viscerală) |
+    |---|---|---|
+    | Forma | cilindrică, lungă | de **fus** (fusiformă), mai mică |
+    | Nuclei | **mulți**, la margine | **unul singur** |
+    | Aspect | cu dungi (striată) | neted |
+    | Contracții | voluntare, rapide, scurte | involuntare, lente, lungi |
+    | Seamănă prin | ambele sunt celule alungite, cu membrană subțire și miofibrile care se contractă | |
+- id: alcatuire
+  titlu: "Cum e construit un mușchi"
+  toc: Alcătuirea
+  md: |
+    Un mușchi scheletic are **corpul mușchiului** (partea groasă, din mijloc) și **tendoane** la capete. Tendoanele sunt din **țesut conjunctiv fibros** și leagă mușchiul de os.
+
+    Gândește-te la un cablu electric: corpul mușchiului e învelit de o **teacă conjunctivă**, care intră și în interior și împarte mușchiul în **fascicule** (mănunchiuri). Fiecare fascicul are multe **fibre musculare** (celulele mușchiului), iar fiecare fibră are în ea **miofibrile**, firele care se scurtează la contracție.
+
+    Mușchiul are două componente: una **elastică** (învelișurile: al mușchiului, al fasciculelor și al fiecărei fibre) și una **contractilă** (miofibrilele).
+
+    :::test
+    Tendoanele **nu sunt elastice**, așa că, atunci când mușchiul se contractă, forța lui se transmite pe de-a-ntregul osului și îl mișcă.
+    ---
+    Tendoanele sunt **foarte puțin** elastice, nu deloc. Măsurătorile arată că **tendonul lui Ahile** se întinde cu cam **4–5%** la fiecare pas de alergare, stochează energie și o dă înapoi, ca un arc. Pentru test, reține ideea manualului: tendonul transmite forța mușchiului la os.
+    :::
+- id: proprietati
+  titlu: "Cele patru „puteri” ale mușchiului"
+  toc: Proprietățile
+  md: |
+    :::cards
+    **1. Excitabilitatea** proprietatea de a **răspunde la stimuli** (fizici, chimici, mecanici). Stimulul natural e **impulsul (influxul) nervos**: ajunge pe un axon până la butonii terminali, care eliberează un **mediator chimic** pe membrana fibrei musculare. E proprietatea **comună cu neuronul**.
+    **2. Contractilitatea** proprietatea de a răspunde la un excitant prin **schimbarea formei**: mușchiul devine **mai scurt și mai gros**. Are nevoie de **calciu** și se datorează proteinelor contractile.
+    **3. Extensibilitatea** proprietatea de a **se întinde** sub acțiunea unei greutăți sau a unui efort.
+    **4. Elasticitatea** proprietatea de a **reveni la lungimea inițială** după ce forța care l-a întins a încetat.
+    :::
+
+    Truc pentru extensibilitate și elasticitate: un elastic de păr **se întinde** când tragi (extensibilitate) și **revine** când îi dai drumul (elasticitate).
+
+    Contracția poate fi în două feluri: mușchiul **se scurtează** și mișcă o parte a corpului (ridici un ghiozdan), sau **își crește tensiunea fără să se scurteze** și menține o poziție (ții ghiozdanul nemișcat, cu brațul întins).
+
+    **Tonusul muscular** este o ușoară contracție permanentă a mușchilor, menținută de sistemul nervos. Datorită lui stai drept fără să te gândești. **La frig, tonusul crește** și mușchii produc căldură în plus (de aceea tremuri).
+
+    :::ro Cel mai titrat canoist din istoria României
+    **Ivan Patzaichin**, născut în Delta Dunării, a câștigat **4 medalii olimpice de aur** la canoe, la Ciudad de Mexico (1968), München (1972), Moscova (1980) și Los Angeles (1984), plus 3 de argint. O cursă de canoe de 1000 m cere mușchi ai spatelui, ai umerilor și ai brațelor antrenați ani la rând: la sportivii de performanță, fibrele musculare se îngroașă prin efort repetat, iar mușchii devin mai dezvoltați.
+    :::
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Numește proprietatea comună fibrei musculare și neuronului și explică ce înseamnă.
+
+    **Rezolvare:** Proprietatea comună este **excitabilitatea**: capacitatea de a răspunde la un stimul. Neuronul răspunde producând un impuls nervos, iar fibra musculară răspunde contractându-se când primește impulsul nervos prin mediatorul chimic eliberat de butonii terminali.
+    :::
+pe_scurt:
+- "Mușchii scheletici (cam **600**) reprezintă cam **40%** din greutatea corpului; grupe: ai **capului** (mimicii, masticatori), ai **gâtului** (sternocleidomastoidian), ai **trunchiului** (trapez, marele dorsal, pectorali, intercostali, abdominali), ai **membrelor** (deltoid, biceps, triceps, fesieri, croitor, cvadriceps)."
+- "**Croitorul** e cel mai lung mușchi din corp; **sternocleidomastoidianul** e cel mai lung mușchi al gâtului."
+- "Tipuri: **striați scheletici** (voluntari, rapizi, scurți, cu mulți nuclei), **netezi viscerali** (involuntari, lenți, lungi, un nucleu, în pereții organelor), **cardiac** (miocardul)."
+- "Mușchiul = **corp** + **tendoane** (țesut conjunctiv fibros); corpul are teacă conjunctivă, fascicule, fibre musculare, miofibrile."
+- "Proprietăți: **excitabilitate** (comună cu neuronul), **contractilitate** (se scurtează și se îngroașă, cu calciu), **extensibilitate** (se întinde), **elasticitate** (revine)."
+- "**Tonusul muscular** = ușoară contracție permanentă, menținută de sistemul nervos; crește la frig."
+greseli:
+- ["Mușchii netezi au contracții voluntare și rapide.", "Mușchii netezi au contracții involuntare, lente și de lungă durată; cei striați scheletici sunt voluntari și rapizi."]
+- ["Elasticitatea e proprietatea mușchiului de a se întinde.", "Asta e extensibilitatea. Elasticitatea e revenirea la lungimea inițială."]
+- ["Bicepsul e cel mai lung mușchi din corp.", "Cel mai lung mușchi este croitorul, pe coapsă."]
+- ["Inima e un mușchi neted.", "Inima are mușchi striat de tip cardiac (miocardul); mușchii netezi sunt în pereții celorlalte organe interne."]
+- ["Fibra musculară netedă are mulți nuclei.", "Fibra netedă are un singur nucleu; fibra striată are mulți nuclei, la margine."]
+glosar:
+- [mușchi scheletic, "mușchi striat prins de oase prin tendoane, cu contracții voluntare"]
+- [mușchi neted, "mușchi din pereții organelor interne (fără inimă), cu contracții involuntare și lente"]
+- [miocard, "mușchiul inimii, striat de tip cardiac"]
+- [tendon, "capătul alb-sidefiu al mușchiului, din țesut conjunctiv fibros, care îl prinde de os"]
+- [fascicul, "mănunchi de fibre musculare, învelit de țesut conjunctiv"]
+- [miofibrilă, "fir din interiorul fibrei musculare care se scurtează la contracție"]
+- [excitabilitate, "proprietatea de a răspunde la stimuli; comună mușchiului și neuronului"]
+- [tonus muscular, "starea de ușoară contracție permanentă a mușchilor"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea V, lecția „Sistemul muscular la om” și testul de evaluare al unității."
+- "[Muscle](https://my.clevelandclinic.org/health/body/21887-muscle) (Cleveland Clinic): peste 600 de mușchi; tipurile de mușchi."
+- "[Sartorius muscle](https://www.wikipedia.org/wiki/Sartorius_muscle) (Wikipedia, în engleză): croitorul, cel mai lung mușchi din corp; originea numelui."
+- "[Quantifying mechanical loading and elastic strain energy of the human Achilles tendon during walking and running](https://pmc.ncbi.nlm.nih.gov/articles/PMC7955091) (Scientific Reports, 2021): tendonul lui Ahile se întinde cu 4–4,9% și stochează energie elastică."
+- "[Ivan Patzaichin](https://en.wikipedia.org/wiki/Ivan_Patzaichin) (Wikipedia, în engleză): 4 medalii olimpice de aur (1968, 1972, 1980, 1984) și 3 de argint."
+linkuri_subsol:
+- [oasele.html, "Lecția anterioară: Sistemul osos la om"]
+- [articulatiile.html, "Lecția următoare: Articulații"]
+intrebari:
+- {id: "ms-m1", at: grupe, sec: grupe, t: mcq, q: "Cel mai lung mușchi al gâtului este:", o: ["trapezul", "sternocleidomastoidianul", "deltoidul"], a: 1, e: "Sternocleidomastoidianul merge de la ureche la stern și claviculă și înclină, rotește și apleacă capul."}
+- {id: "ms-m2", at: grupe, sec: grupe, t: tf, q: "Deltoidul face parte din mușchii centurii scapulare (ai umărului).", a: true, e: "Deltoidul acoperă umărul și ridică brațul lateral."}
+- {id: "ms-m3", at: tipuri, sec: tipuri, t: mcq, q: "Mușchii netezi se găsesc:", o: ["prinși de oase prin tendoane", "în pereții organelor interne, cu excepția inimii", "doar în inimă"], a: 1, e: "Mușchii netezi (viscerali) sunt în stomac, intestin, vase de sânge. Inima are mușchi striat de tip cardiac."}
+- {id: "ms-m4", at: alcatuire, sec: alcatuire, t: tf, q: "Tendoanele sunt alcătuite din țesut conjunctiv fibros.", a: true, e: "Tendoanele, albe-sidefii, sunt din țesut conjunctiv fibros și prind mușchiul de os."}
+- {id: "ms-m5", at: proprietati, sec: proprietati, t: mcq, q: "Proprietatea mușchiului de a reveni la lungimea inițială după ce a fost întins este:", o: ["extensibilitatea", "elasticitatea", "excitabilitatea"], a: 1, e: "Extensibilitatea = se întinde; elasticitatea = revine."}
+- {id: "ms-1", at: final, sec: proprietati, t: mcq, q: "Proprietatea mușchiului de a se întinde sub acțiunea unei forțe este:", o: ["elasticitatea", "contractilitatea", "extensibilitatea", "excitabilitatea"], a: 2, e: "Extensibilitatea = întinderea sub o greutate sau un efort."}
+- {id: "ms-2", at: final, sec: tipuri, t: tf, q: "Mușchii netezi au contracții voluntare și de scurtă durată.", a: false, e: "Mușchii netezi au contracții involuntare, lente și de lungă durată."}
+- {id: "ms-3", at: final, sec: grupe, t: tf, q: "Mușchii scheletici reprezintă cam 40% din greutatea corpului.", a: true, e: "Așa scrie în manual: mușchii scheletici reprezintă cam 40% din greutatea corpului."}
+- {id: "ms-4", at: final, sec: grupe, t: match, q: "Potrivește zona corpului cu un mușchi al ei.", pairs: [["umăr", "deltoid"], ["braț", "biceps"], ["coapsă", "croitor"], ["gât", "sternocleidomastoidian"]], e: "Deltoidul e pe umăr, bicepsul pe braț, croitorul pe coapsă, sternocleidomastoidianul pe gât."}
+- {id: "ms-5", at: final, sec: proprietati, t: mcq, q: "Proprietatea comună a fibrei musculare și a neuronului este:", o: ["contractilitatea", "excitabilitatea", "elasticitatea", "extensibilitatea"], a: 1, e: "Amândouă răspund la stimuli: excitabilitatea."}
+- {id: "ms-6", at: final, sec: tipuri, t: mcq, q: "Fibra musculară striată are:", o: ["formă de fus și un singur nucleu", "formă cilindrică și mulți nuclei la margine", "formă de stea și niciun nucleu", "formă de fus și mulți nuclei"], a: 1, e: "Fibra striată e cilindrică, cu mulți nuclei la periferie; fibra netedă e fusiformă, cu un nucleu."}
+- {id: "ms-7", at: final, sec: proprietati, t: tf, q: "La frig, tonusul muscular scade.", a: false, e: "La frig tonusul muscular crește și mușchii produc căldură suplimentară."}
+- {id: "ms-8", at: final, sec: grupe, t: mcq, q: "Diafragma:", o: ["e un mușchi al gâtului", "are formă de cupolă și se contractă în inspirație", "se contractă în expirație", "e un os lat"], a: 1, e: "Diafragma, între torace și abdomen, se contractă în inspirație și se relaxează în expirație."}

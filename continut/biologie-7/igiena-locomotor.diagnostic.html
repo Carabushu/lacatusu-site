@@ -1,0 +1,62 @@
+<div class="lab" id="lab-diag">
+<h3>Laborator: coloana și accidentele</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează coloana</button><button data-m="joc" aria-pressed="false">Provocare: pune diagnosticul</button></div>
+<div class="grid">
+<svg viewBox="0 0 300 420" role="img" aria-label="Coloana vertebrală desenată din vertebre; forma ei se schimbă după deviația aleasă">
+<text class="vedere" x="150" y="20" text-anchor="middle" font-size="15" font-weight="700" fill="#c1121f"></text>
+<text class="st" x="22" y="210" font-size="13" fill="#555c6b"></text>
+<text class="dr" x="278" y="210" font-size="13" fill="#555c6b" text-anchor="end"></text>
+<g class="col"></g>
+</svg>
+<div>
+<div class="tabs ctrl"></div>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Desen simplificat; deviațiile sunt exagerate ca să se vadă. Un diagnostic adevărat îl pune doar medicul, de obicei cu o radiografie.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-diag'), out = lab.querySelector('.out'), ctrl = lab.querySelector('.ctrl'), col = lab.querySelector('.col');
+const bump = (y, c, w) => Math.exp(-(((y - c) / w) ** 2));
+const F = {
+ normal: ['Coloana normală', 'side', y => 150 - 10 * bump(y, 80, 40) + 18 * bump(y, 170, 60) - 14 * bump(y, 280, 45), 'Văzută din lateral, coloana sănătoasă are <b>curburi firești</b>, în formă de S: ele amortizează șocurile când mergi și sari. Între vertebre, <b>discurile intervertebrale</b> au rol de pernuțe.'],
+ cifoza: ['Cifoză', 'side', y => 150 - 10 * bump(y, 80, 40) + 44 * bump(y, 170, 60) - 14 * bump(y, 280, 45), '<b>Cifoza</b>: curbura din zona <b>toracală</b> (a spatelui) se accentuează și se fixează: spate „cu cocoașă”, umeri lăsați. Apare la cei care stau mult <b>aplecați</b> în bancă sau la birou.'],
+ lordoza: ['Lordoză', 'side', y => 150 - 10 * bump(y, 80, 40) + 18 * bump(y, 170, 60) - 40 * bump(y, 280, 45), '<b>Lordoza</b>: curbura din zona <b>lombară</b> (a taliei) se accentuează: spatele pare „scobit”. Pozițiile incorecte o pot accentua.'],
+ scolioza: ['Scolioză', 'front', y => 150 + 34 * Math.sin(Math.PI * (y - 60) / 280) * (y > 60 && y < 340 ? 1 : 0), '<b>Scolioza</b>: coloana se curbează <b>lateral</b> (se vede din față sau din spate). Poate fi favorizată de ținuta incorectă, de exemplu când un copil cară ghiozdanul greu <b>mereu în aceeași mână</b> sau pe același umăr. Corect: ghiozdanul pe <b>spate</b>, pe ambii umeri.']
+};
+const draw = k => { const [t, v, f] = F[k];
+  lab.querySelector('.vedere').textContent = t + (v === 'side' ? ' (din lateral)' : ' (din spate)');
+  lab.querySelector('.st').textContent = v === 'side' ? 'față' : 'stânga'; lab.querySelector('.dr').textContent = v === 'side' ? 'spate' : 'dreapta';
+  let s = '<circle cx="' + f(40) + '" cy="40" r="16" fill="#e9ecef" stroke="#adb5bd"/>';
+  for (let y = 66; y <= 360; y += 12) { const x = f(y), w = y > 250 ? 26 : 20; s += `<rect x="${x - w / 2}" y="${y}" width="${w}" height="9" rx="3" fill="#fdf6ec" stroke="#8a6d4b" stroke-width="1.5"/>`; }
+  s += `<path d="M${f(366) - 16} 366 L${f(366) + 16} 366 L${f(366)} 404Z" fill="#fdf6ec" stroke="#8a6d4b" stroke-width="1.5"/>`;
+  col.innerHTML = s; };
+const D = ['entorsă', 'luxație', 'fractură închisă', 'fractură deschisă', 'întindere musculară', 'cifoză', 'scolioză', 'lordoză'];
+const C = [
+ ['Ți-ai răsucit glezna la fotbal. Te doare, s-a umflat și apare o vânătaie, dar osul a rămas în articulație.', 0, 'Ligamentele s-au întins forțat, oasele nu s-au deplasat: <b>entorsă</b>.'],
+ ['După o cădere pe mână, capul humerusului a ieșit din articulația umărului, iar umărul arată deformat.', 1, 'Capetele osoase au ieșit din articulație: <b>luxație</b> (uneori cu ruperea ligamentelor sau a capsulei).'],
+ ['Antebrațul doare, e umflat și deformat. Radiografia arată radiusul rupt, dar pielea e întreagă.', 2, 'Osul e rupt, pielea nu: <b>fractură închisă</b>.'],
+ ['După un accident, un capăt al osului rupt a ieșit prin mușchi și piele, iar rana sângerează.', 3, 'Osul a ieșit la exterior: <b>fractură deschisă</b>, însoțită de hemoragie.'],
+ ['La un sprint, simți brusc o durere în spatele coapsei. Apoi apare o vânătaie și zona se umflă; oasele și articulațiile sunt în regulă.', 4, 'Efort brusc și intens, durere localizată, echimoză, umflare: <b>întindere musculară</b>.'],
+ ['Un elev stă de ani de zile aplecat peste bancă. Spatele i s-a rotunjit în zona toracală.', 5, 'Curbura toracală accentuată și fixată: <b>cifoză</b>.'],
+ ['Un copil a cărat mereu ghiozdanul greu în aceeași mână. Coloana s-a curbat lateral.', 6, 'Deviere laterală: <b>scolioză</b>.'],
+ ['Curbura din zona taliei s-a accentuat mult, iar spatele pare „scobit”.', 7, 'Curbura lombară accentuată: <b>lordoză</b>.']
+];
+let mode = 'ex', order = [], round = 0, score = 0, first = true;
+const ask = () => { if (round >= 6) { out.innerHTML = `<b>Gata! ${score} din 6 din prima încercare.</b> Apasă din nou „Provocare” pentru alte cazuri.`; ctrl.innerHTML = ''; return; }
+  out.innerHTML = `<b>Cazul ${round + 1} din 6:</b> ${order[round][0]}<br>Ce s-a întâmplat?`; };
+const setCtl = () => {
+  if (mode === 'ex') { ctrl.innerHTML = Object.keys(F).map((k, i) => `<button data-k="${k}" aria-pressed="${i === 0}">${F[k][0]}</button>`).join(''); draw('normal'); out.innerHTML = F.normal[3]; }
+  else { ctrl.innerHTML = D.map((t, i) => `<button data-d="${i}">${t}</button>`).join(''); order = C.slice().sort(() => Math.random() - 0.5); round = 0; score = 0; first = true; draw('normal'); ask(); }
+};
+ctrl.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.k) { ctrl.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); draw(b.dataset.k); out.innerHTML = F[b.dataset.k][3]; }
+  if (b.dataset.d !== undefined && round < 6) { const c = order[round];
+    if (+b.dataset.d === c[1]) { if (first) score++; first = true; out.innerHTML = '<span style="color:var(--good)">✔ Corect!</span> ' + c[2]; if (c[1] >= 5) draw(['cifoza', 'scolioza', 'lordoza'][c[1] - 5]); round++; setTimeout(() => { draw('normal'); ask(); }, 3000); }
+    else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu e ${D[b.dataset.d]}.</span> ${c[0]} Citește din nou semnele.`; } }
+});
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m; lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); setCtl(); }));
+setCtl();
+}
+</script>

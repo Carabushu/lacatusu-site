@@ -1,0 +1,48 @@
+<div class="lab" id="lab-frica">
+<h3>Laborator: corpul tău când te sperii</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: luptă sau fugi</button><button data-m="joc" aria-pressed="false">Provocare: ordonează drumul</button></div>
+<div class="grid">
+<svg viewBox="0 0 260 420" role="img" aria-label="Siluetă de om speriat, cu puncte care se pot atinge: creier, ochi, gură, piele, inimă, plămâni, suprarenale, stomac, mușchii picioarelor">
+<path d="M130 20 C106 20 98 40 100 60 C102 76 112 86 120 90 L120 100 C100 104 84 110 78 124 L60 220 L76 224 L92 160 L96 250 L92 400 L118 400 L128 270 L132 270 L142 400 L168 400 L164 250 L168 160 L184 224 L200 220 L182 124 C176 110 160 104 140 100 L140 90 C148 86 158 76 160 60 C162 40 154 20 130 20Z" fill="#fde8e0" stroke="#c9a08f" stroke-width="2"/>
+<g class="pct"></g>
+</svg>
+<div>
+<div class="out" aria-live="polite"></div>
+<ol class="sir" style="padding-left:20px;margin:10px 0 0;font-size:15px"></ol>
+<div class="tabs ctrl" style="margin-top:10px;flex-direction:column;align-items:stretch"></div>
+</div>
+</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Model simplificat. Toate aceste reacții apar împreună, în câteva secunde, și sunt pornite de sistemul nervos vegetativ (simpatic) și de hormoni.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-frica'), out = lab.querySelector('.out'), pct = lab.querySelector('.pct'), ctrl = lab.querySelector('.ctrl'), sir = lab.querySelector('.sir');
+const P = [
+ ['creier', 130, 30, 'Creierul', 'O zonă a creierului legată de emoții recunoaște pericolul (un zgomot brusc, un șarpe) și pornește alarma <b>înainte</b> să te gândești. <b>Hipotalamusul</b>, prin sistemul nervos <b>simpatic</b>, comandă eliberarea de adrenalină și noradrenalină; hipofiza eliberează și ea hormoni.'],
+ ['ochi', 116, 54, 'Ochii', 'Pupilele se <b>dilată</b>: intră mai multă lumină și vezi mai bine ce se întâmplă. Fața speriată (ochi larg deschiși, sprâncene ridicate) e recunoscută de oameni din toate culturile.'],
+ ['gura', 140, 76, 'Gura', 'Gura se <b>usucă</b>, pentru că digestia, care începe cu saliva, e oprită. Poți și să <b>țipi</b>: chemi ajutor și sperii atacatorul.'],
+ ['plamani', 110, 140, 'Plămânii', 'Respiri <b>mai repede și mai adânc</b>: sângele are nevoie de mai mult oxigen pentru mușchi.'],
+ ['inima', 142, 146, 'Inima', 'Pulsul <b>crește</b>: inima pompează mai mult sânge spre mușchii mari, ca să poți lupta sau fugi.'],
+ ['suprarenale', 130, 190, 'Glandele suprarenale', 'Eliberează <b>adrenalină</b>, hormonul care accelerează inima și respirația și dă energie. Aici lucrează împreună <b>sistemul nervos</b> și <b>sistemul endocrin</b>.'],
+ ['stomac', 116, 212, 'Stomacul', '<b>Digestia se oprește</b>, ca energia să meargă la mușchi: de aici „fluturii în stomac”.'],
+ ['piele', 86, 190, 'Pielea', '<b>Transpiri</b> (corpul se răcește dinainte, ca pentru un efort). Vasele pielii se strâng ca sângele să ajungă la mușchi: pielea se răcește și poți <b>tremura</b>. Adrenalina contractă mușchii firelor de păr: <b>piele de găină</b>.'],
+ ['picioare', 150, 320, 'Mușchii picioarelor', 'Primesc <b>mult mai mult sânge</b> și sunt gata de efort. Dacă nu fugi, tensiunea din ei poate face genunchii să tremure.']
+];
+pct.innerHTML = P.map(p => `<g class="zone" data-id="${p[0]}" tabindex="0" role="button" aria-label="${p[3]}"><circle cx="${p[1]}" cy="${p[2]}" r="11" fill="#c1121f" opacity=".85"/><circle cx="${p[1]}" cy="${p[2]}" r="4" fill="#fff"/></g>`).join('');
+const S = ['Auzi un zgomot puternic în spatele tău (stimulul).', 'Receptorii din ureche transformă energia sunetului în impuls nervos.', 'Impulsul nervos merge pe fibre nervoase până la creier.', 'Creierul recunoaște pericolul; hipotalamusul pornește sistemul nervos simpatic.', 'Glandele suprarenale eliberează adrenalină în sânge.', 'Inima bate mai repede, iar mușchii, comandați de nervi, se contractă: fugi.'];
+let mode = 'ex', next = 0, greseli = 0;
+const show = id => { const p = P.find(x => x[0] === id); pct.querySelectorAll('.zone').forEach(z => z.firstChild.setAttribute('fill', z.dataset.id === id ? '#ffb703' : '#c1121f')); out.innerHTML = `<b style="font-size:17px">${p[3]}</b><br>${p[4]}`; };
+pct.querySelectorAll('.zone').forEach(z => { z.addEventListener('click', () => mode === 'ex' && show(z.dataset.id)); z.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && mode === 'ex') { e.preventDefault(); show(z.dataset.id); } }); });
+const setUp = () => { sir.innerHTML = ''; ctrl.innerHTML = '';
+  if (mode === 'ex') { pct.style.display = ''; out.innerHTML = 'Atinge punctele roșii ca să vezi ce face fiecare parte a corpului în reacția de <b>luptă sau fugi</b>.'; return; }
+  pct.style.display = 'none'; next = 0; greseli = 0;
+  out.innerHTML = 'Atinge pașii în ordinea în care se petrec, de la stimul până la mișcare.';
+  ctrl.innerHTML = S.map((s, i) => [s, i]).sort(() => Math.random() - 0.5).map(([s, i]) => `<button data-i="${i}" style="text-align:left">${s}</button>`).join(''); };
+ctrl.addEventListener('click', e => { const b = e.target.closest('button'); if (!b || mode !== 'joc') return;
+  if (+b.dataset.i === next) { sir.insertAdjacentHTML('beforeend', `<li>${S[next]}</li>`); b.remove(); next++;
+    out.innerHTML = next === S.length ? `<span style="color:var(--good)">✔ Gata${greseli ? `, cu ${greseli} ${greseli === 1 ? 'greșeală' : 'greșeli'}` : ', fără nicio greșeală'}!</span> Vezi cum lucrează împreună <b>organele de simț</b>, <b>sistemul nervos</b>, <b>sistemul endocrin</b> și <b>sistemul locomotor</b>.` : '<span style="color:var(--good)">✔ Bine.</span> Ce urmează?'; }
+  else { greseli++; out.innerHTML = '<span style="color:var(--bad)">✘ Nu încă.</span> Gândește-te: ce trebuie să se întâmple înainte de acest pas?'; } });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m; lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); setUp(); }));
+setUp();
+}
+</script>

@@ -1,0 +1,178 @@
+slug: oasele
+titlu: "Sistemul osos la om"
+eticheta: "Biologie · Unitatea 5 · Lecția 1 din 7"
+intrebare: "Oasele tale sunt vii?"
+intro: "Par niște bețe albe și uscate, dar oasele au vase de sânge, nervi și o „fabrică” de sânge în interior. Afli din ce sunt făcute, ce tipuri există și cum se numesc oasele **scheletului**."
+durata: cam 30 de minute
+descriere: "Sistemul osos la om, pentru clasa a VII-a: tipuri de oase (lungi, late, scurte), compoziția osului (oseină, săruri de calciu), țesut osos compact și spongios, măduva roșie și galbenă, rolurile oaselor, scheletul capului, trunchiului și membrelor."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un os lung desenat în alb, tăiat pe lungime, cu interiorul spongios și o picătură de sânge, semn că osul e viu">
+  <g fill="rgba(255,255,255,.16)" stroke="#fff" stroke-width="4" stroke-linejoin="round">
+  <path d="M120 70 C95 45 60 60 66 92 C70 112 92 118 104 112 L270 300 C262 316 268 338 288 344 C318 352 342 322 326 296 C346 290 352 258 330 246 C312 236 296 246 292 258 L126 70 C124 66 122 68 120 70Z"/>
+  </g>
+  <g stroke="#ffd166" stroke-width="2" fill="none" opacity=".9">
+  <path d="M84 80 l14 10 M76 96 l16 4 M92 70 l6 16 M310 296 l-14 -8 M318 312 l-16 -2 M300 322 l-4 -14"/>
+  </g>
+  <path d="M120 108 L284 290" stroke="#ffd166" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 14"/>
+  <path d="M210 150 C210 150 196 170 196 180 C196 188 202 194 210 194 C218 194 224 188 224 180 C224 170 210 150 210 150Z" fill="#ff6b6b" stroke="#fff" stroke-width="2"/>
+  <text x="236" y="182" fill="#fff" font-size="18" font-family="Georgia,serif">vase de sânge</text>
+  <text x="70" y="370" fill="#fff" font-size="20" font-family="Georgia,serif">206 oase la adult</text>
+  </svg>
+ghiceste:
+  intrebare: "Un bebeluș are mai multe oase decât un adult, mai puține sau la fel?"
+  variante: "a) mai puține, pentru că e mic · b) la fel, 206 · c) mai multe, cam 270, care apoi se sudează între ele"
+  raspuns: |
+    **c)** Surprinzător, nou-născutul are **cam 270** de oase. Multe dintre ele (de exemplu bucățile din care se formează craniul sau sacrumul) se **sudează** pe măsură ce crești, așa că un adult are în jur de **206**. Manualul spune „aproximativ 200”, și asta e corect la test.
+sectiuni:
+- id: sistem
+  titlu: "Sistemul locomotor: oase și mușchi"
+  toc: Sistemul
+  md: |
+    Orice mișcare a ta, de la un pas până la o clipire, are nevoie de două sisteme care lucrează împreună. Împreună formează **sistemul locomotor**:
+
+    :::cards
+    **Sistemul osos** cam 200 de oase. Sunt **organe pasive** ale mișcării: nu se mișcă singure.
+    **Sistemul muscular** cam 600 de mușchi. Sunt **organe active** ale mișcării: ei trag de oase.
+    :::
+
+    **Locomoția** înseamnă deplasarea întregului corp dintr-un loc în altul. **Mișcarea** poate fi și doar a unei părți a corpului (îți ridici mâna).
+- id: tipuri
+  titlu: "Lungi, late și scurte"
+  toc: Tipuri
+  md: |
+    Manualul împarte oasele după **dimensiuni** (lungime, lățime, grosime):
+
+    :::cards
+    **Oase lungi** lungimea e mult mai mare decât celelalte două dimensiuni. Ex.: **humerusul**, femurul, tibia.
+    **Oase late** grosimea e mult mai mică decât lungimea și lățimea, ca o placă. Ex.: **omoplatul**, sternul, oasele cutiei craniene.
+    **Oase scurte** cele trei dimensiuni sunt aproape egale, ca un cub. Ex.: **vertebra toracală**, oasele carpiene și tarsiene.
+    :::
+
+    Truc: gândește-te la obiecte. Un **creion** e „os lung”, o **farfurie** e „os lat”, un **zar** e „os scurt”.
+- id: compozitie
+  titlu: "Din ce e făcut un os"
+  toc: Compoziția
+  md: |
+    În os predomină **țesutul conjunctiv dur (osos)**; în interior există și **țesut conjunctiv moale: măduva osoasă**. Substanța osoasă e un amestec de două feluri de substanțe:
+
+    :::cards
+    **Substanțe organice** în special **oseina** (cu fibre de **colagen**). Dau oaselor **flexibilitate** (elasticitate).
+    **Substanțe anorganice (minerale)** **săruri de calciu și de fosfor**. Dau oaselor **duritate**.
+    :::
+
+    Cifrele cerute la test: osul are **20% apă** și **80% substanță uscată**; din substanța uscată, cam **35%** e organică și **65%** anorganică (minerală).
+
+    :::box Experiment pe care îl faci doar cu un adult: osul ars
+    În manual, un os subțire de pasăre se arde în flacăra unei spirtiere. Oseina (organică) arde cu fum și miros, iar la final rămâne doar partea minerală: un os cenușiu, care se **sfărâmă ușor**. Concluzie: fără oseină, osul își pierde flexibilitatea și devine casant. Varianta fără foc: un os de pui lăsat câteva zile în **oțet** pierde o parte din săruri și devine moale, se poate îndoi. Oțetul dizolvă sărurile minerale; rămâne oseina.
+    :::
+
+    **Oasele sunt organe vii**: au **vase de sânge** și **nervi**, cresc și se refac după o fractură. Exact asta trebuie să scrii la test când ți se cere „de ce oasele sunt organe vii”.
+- id: structura
+  titlu: "Compact afară, spongios înăuntru"
+  toc: Structura
+  md: |
+    Substanța osoasă e așezată în **lame osoase**, care formează două feluri de țesut osos:
+
+    :::cards
+    **Țesut osos compact** lamele sunt așezate în cercuri, în jurul unor canale cu **vase de sânge și nervi**. E dens și tare.
+    **Țesut osos spongios** lamele se întretaie și formează niște cămăruțe pline cu **măduvă roșie**. Seamănă cu un burete.
+    :::
+
+    [[fig os-compact-spongios.webp | Desen al unei bucăți de os: la exterior un strat gros și dens cu canale, la interior o rețea de lame ca un burete | Bucată de os: la exterior **țesutul compact**, cu canale pentru vase de sânge (roșu) și nervi; în interior **țesutul spongios**, ca un burete. Etichetele sunt în engleză („compact bone” = os compact, „spongy bone” = os spongios). Desen SEER, Institutul Național al Cancerului din SUA, domeniu public, prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Illu_compact_spongy_bone.jpg).]]
+
+    Unde se află fiecare, ca la test:
+
+    | Tipul de os | Țesut spongios | Țesut compact |
+    |---|---|---|
+    | **Oase late și scurte** | la interior | la exterior |
+    | **Oase lungi** | în **capetele** osului | la exterior și la **mijlocul** osului |
+
+    **Măduva roșie** stă în țesutul spongios și **produce celulele sângelui**. **Măduva galbenă** apare la adulți, la mijlocul oaselor lungi, și conține mai ales celule cu grăsime (rol de rezervă hrănitoare). La copii, și mijlocul oaselor lungi are măduvă roșie.
+
+    Oasele lungi cresc în lungime **până pe la 20–25 de ani**; în grosime cresc aproape toată viața. Creșterea depinde de hormoni (de creștere, tiroidieni, sexuali), de proteine, de vitaminele A, C, D și de calciu, magneziu și fosfor. **Soarele și mișcarea în aer liber** ajută: pielea face vitamina D, care fixează calciul în oase.
+- id: roluri
+  titlu: "La ce îți folosesc oasele"
+  toc: Rolurile
+  md: |
+    :::chain
+    - **Mișcarea**, împreună cu mușchii, și **suprafețe de prindere** (inserție) pentru mușchi.
+    - **Statul în două picioare** (stațiunea bipedă sau ortostatismul).
+    - **Protecția** organelor: encefalul în cutia craniană, măduva spinării în canalul vertebral, inima și plămânii în cutia toracică, organe digestive, excretoare și reproducătoare în bazin.
+    - **Depozit de săruri minerale** (calciu, fosfor) pentru tot corpul.
+    - **Producerea celulelor sângelui**, în măduva roșie.
+    :::
+- id: scheletul
+  titlu: "Scheletul: oasele la locul lor"
+  toc: Scheletul
+  md: |
+    **Scheletul** înseamnă așezarea oaselor în corp, în poziția lor naturală. Se împarte după regiunile corpului:
+
+    :::cards
+    **Scheletul capului (craniul)** **cutia craniană** (frontal, parietale, temporale, occipital) protejează encefalul; **oasele feței** (maxilă, **mandibulă**, nazale, zigomatice) protejează organele capului. Mandibula e singurul os **mobil** al craniului.
+    **Scheletul trunchiului** **coloana vertebrală** (33–34 de vertebre, în 5 regiuni: cervicală, toracală, lombară, sacrală, coccigiană), **coastele** și **sternul**. Vertebrele toracale, coastele și sternul formează **cutia toracică**.
+    **Scheletul membrului superior** **centura scapulară** (omoplat, claviculă) îl leagă de trunchi; apoi **humerusul** (brațul), **radiusul și ulna/cubitusul** (antebrațul), **carpiene, metacarpiene, falange** (mâna).
+    **Scheletul membrului inferior** **centura pelviană** (ilion, ischion, pubis) îl leagă de trunchi; apoi **femurul** (coapsa, cel mai lung os), **tibia și fibula/peroneul** (gamba), **tarsiene, metatarsiene, falange** (piciorul). Calcaneul e osul călcâiului.
+    :::
+
+    [[lab schelet]]
+
+    :::test
+    Scheletul reprezintă cam **20%** din greutatea corpului. Folosește această cifră în probleme.
+    ---
+    Măsurătorile arată de obicei mai puțin: în studiul clasic pe un adult (Mitchell, 1945) scheletul era **cam 15%** din greutatea corpului, iar alte studii dau valori și mai mici. Cifra variază de la om la om. Tot știința spune că adultul are **206** oase (unii oameni au câteva în plus, de exemplu o coastă), iar cel mai mic os e **scărița** din ureche, de 3 mm.
+    :::
+
+    :::ro Cei mai vechi oameni moderni din Europa
+    În **2002**, niște speologi au găsit în **Peștera cu Oase**, lângă **Anina** (județul Caraș-Severin), o **mandibulă** de om. Datarea cu carbon a arătat că are cam **40 000 de ani**: e una dintre cele mai vechi fosile de om modern (_Homo sapiens_) din Europa. Analiza ADN a arătat că omul acesta avea un strămoș neanderthalian cu doar câteva generații în urmă. Vezi că mandibula, un os dur și mineralizat, poate rezista zeci de mii de ani.
+    :::
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Ce cantitate de apă conține scheletul unei persoane de 60 kg? (scheletul = 20% din greutatea corpului; osul = 20% apă)
+
+    **Rezolvare:** Masa scheletului: 20% din 60 kg = 60 × 20 : 100 = **12 kg**. Apa din schelet: 20% din 12 kg = 12 × 20 : 100 = **2,4 kg**. Substanța uscată ar fi restul: 12 − 2,4 = **9,6 kg**.
+    :::
+pe_scurt:
+- "**Sistemul locomotor** = sistemul osos (cam 200 de oase, **organe pasive**) + sistemul muscular (cam 600 de mușchi, **organe active**)."
+- "După dimensiuni, oasele sunt **lungi** (humerus, femur), **late** (omoplat, stern) și **scurte** (vertebra toracală, carpiene)."
+- "Osul = **20% apă** + **80% substanță uscată** (35% organică: **oseina** dă flexibilitate; 65% minerală: **sărurile de calciu și fosfor** dau duritate). Oasele sunt **organe vii**: au vase de sânge și nervi."
+- "**Țesut compact** la exterior (și la mijlocul oaselor lungi); **țesut spongios** la interior (și în capetele oaselor lungi), cu **măduva roșie**, care produce celulele sângelui."
+- "Rolurile oaselor: mișcare, prindere pentru mușchi, stat în două picioare, **protecție**, depozit de minerale, producerea celulelor sângelui."
+- "Scheletul: **capului** (cutie craniană + oasele feței; mandibula e mobilă), **trunchiului** (coloană cu 33–34 vertebre, coaste, stern), **membrelor** (centuri + membrul liber). **Femurul** e cel mai lung os."
+greseli:
+- ["Oasele sunt organe moarte, ca piatra.", "Oasele sunt organe vii: au vase de sânge și nervi, cresc și se refac."]
+- ["Sărurile minerale fac oasele flexibile.", "Sărurile de calciu și fosfor dau duritate; oseina (organică) dă flexibilitate."]
+- ["Omoplatul e un os scurt.", "Omoplatul e un os lat; un exemplu de os scurt este vertebra toracală."]
+- ["La oasele lungi, țesutul spongios e la mijlocul osului.", "La oasele lungi, țesutul spongios e în capete; la mijloc e țesut compact (și măduva, în canal)."]
+- ["Mușchii sunt organele pasive ale mișcării.", "Mușchii sunt organele active; oasele sunt organele pasive."]
+glosar:
+- [oseină, "substanța organică a osului; dă flexibilitate"]
+- [os lung, "os la care lungimea e mult mai mare decât lățimea și grosimea (humerus, femur)"]
+- [os lat, "os subțire, ca o placă (omoplat, stern)"]
+- [os scurt, "os cu cele trei dimensiuni aproape egale (vertebra toracală)"]
+- [măduvă roșie, "țesut moale din osul spongios care produce celulele sângelui"]
+- [ortostatism, "poziția verticală a corpului, statul în două picioare (stațiune bipedă)"]
+- [centură scapulară, "omoplatul și clavicula, care leagă membrul superior de trunchi"]
+- [centură pelviană, "ilionul, ischionul și pubisul, care leagă membrul inferior de trunchi"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea V, lecția „Sistemul osos la om” și testul de evaluare al unității."
+- "[Bones](https://my.clevelandclinic.org/health/articles/25176-bones) (Cleveland Clinic): 206–213 oase la adult, cam 270 la naștere; femurul cel mai lung, scărița cea mai mică."
+- "[Percent of skeleton out of total body weight](https://bionumbers.hms.harvard.edu/bionumber.aspx?id=107236) (BioNumbers, Harvard): scheletul ≈ 14,8% din greutatea corpului (Mitchell și colab., 1945)."
+- "[Peștera cu Oase](https://en.wikipedia.org/wiki/Pe%C8%99tera_cu_Oase) (Wikipedia, în engleză): descoperită în 2002 lângă Anina; mandibula Oase 1, cam 40 000 de ani; strămoș neanderthalian apropiat."
+linkuri_subsol:
+- [glandele.html, "Unitatea anterioară: Recapitulare, glandele endocrine"]
+- [muschii.html, "Lecția următoare: Sistemul muscular la om"]
+intrebari:
+- {id: "os-m1", at: sistem, sec: sistem, t: tf, q: "Oasele sunt organele active ale mișcării.", a: false, e: "Oasele sunt organe pasive; mușchii sunt organele active, care trag de oase."}
+- {id: "os-m2", at: tipuri, sec: tipuri, t: mcq, q: "Omoplatul este un os:", o: ["lung", "lat", "scurt"], a: 1, e: "Omoplatul e subțire, ca o placă: os lat. Humerusul e lung, vertebra toracală e scurtă."}
+- {id: "os-m3", at: compozitie, sec: compozitie, t: mcq, q: "Ce substanță dă oaselor flexibilitate?", o: ["sărurile de calciu", "oseina", "apa"], a: 1, e: "Oseina (organică, cu fibre de colagen) dă flexibilitate; sărurile minerale dau duritate."}
+- {id: "os-m4", at: structura, sec: structura, t: tf, q: "Măduva roșie se află în țesutul osos spongios și produce celulele sângelui.", a: true, e: "Exact: cămăruțele țesutului spongios sunt pline cu măduvă roșie."}
+- {id: "os-m5", at: roluri, sec: roluri, t: mcq, q: "Măduva spinării este protejată de:", o: ["cutia craniană", "canalul vertebral", "cutia toracică"], a: 1, e: "Măduva spinării stă în canalul vertebral, format de vertebre. Encefalul e în cutia craniană."}
+- {id: "os-m6", at: scheletul, sec: scheletul, t: match, q: "Potrivește osul cu segmentul corpului.", pairs: [["femur", "coapsă"], ["humerus", "braț"], ["tibie", "gambă"], ["frontal", "craniu"]], e: "Femurul e în coapsă, humerusul în braț, tibia (cu fibula) în gambă, frontalul în cutia craniană."}
+- {id: "os-1", at: final, sec: compozitie, t: mcq, q: "Oasele sunt organe vii deoarece:", o: ["sunt tari", "au vase de sânge și nervi", "conțin săruri de calciu", "sunt albe"], a: 1, e: "Vasele de sânge și nervii arată că osul e viu: se hrănește, crește și se repară."}
+- {id: "os-2", at: final, sec: scheletul, t: mcq, q: "Singurul os mobil al craniului este:", o: ["maxila", "frontalul", "mandibula", "occipitalul"], a: 2, e: "Mandibula se mișcă atunci când mesteci și vorbești; celelalte oase ale craniului sunt fixe."}
+- {id: "os-3", at: final, sec: tipuri, t: match, q: "Potrivește tipul de os cu un exemplu.", pairs: [["os lung", "humerus"], ["os lat", "omoplat"], ["os scurt", "vertebră toracală"]], e: "Lung: lungimea domină. Lat: subțire ca o placă. Scurt: dimensiuni aproape egale."}
+- {id: "os-4", at: final, sec: structura, t: tf, q: "La oasele lungi, țesutul osos spongios se află în capetele osului.", a: true, e: "La oasele lungi: spongios în capete, compact la exterior și la mijloc."}
+- {id: "os-5", at: final, sec: scheletul, t: tf, q: "Cutia toracică este formată din vertebrele lombare, coaste și stern.", a: false, e: "Cutia toracică e formată din vertebrele toracale, coaste și stern. Vertebrele lombare sunt mai jos, în zona taliei."}
+- {id: "os-6", at: final, sec: scheletul, t: mcq, q: "Centura scapulară este formată din:", o: ["ilion, ischion și pubis", "omoplat și claviculă", "radius și ulnă", "stern și coaste"], a: 1, e: "Omoplatul și clavicula leagă membrul superior de trunchi. Ilionul, ischionul și pubisul formează centura pelviană."}
+- {id: "os-7", at: final, sec: scheletul, t: num, q: "Scheletul unei persoane de 50 kg reprezintă 20% din greutatea corpului, iar oasele conțin 20% apă. Câte kilograme de apă sunt în schelet?", a: 2, u: kg, e: "Scheletul: 20% din 50 kg = 10 kg. Apa: 20% din 10 kg = 2 kg."}
+- {id: "os-8", at: final, sec: scheletul, t: mcq, q: "Coloana vertebrală are:", o: ["12 vertebre, în 2 regiuni", "33–34 de vertebre, în 5 regiuni", "206 vertebre", "24 de vertebre, toate toracale"], a: 1, e: "33–34 de vertebre: cervicale, toracale, lombare, sacrale, coccigiene."}

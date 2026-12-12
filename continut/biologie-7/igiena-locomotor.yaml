@@ -1,0 +1,147 @@
+slug: igiena-locomotor
+titlu: "Igiena și prevenirea îmbolnăvirii sistemului locomotor la om"
+eticheta: "Biologie · Unitatea 5 · Lecția 4 din 7"
+intrebare: "Ți-ai sucit glezna: entorsă, luxație sau fractură?"
+intro: "Cele mai multe probleme ale oaselor și mușchilor vin din căzături, eforturi prea mari sau o ținută greșită, zi de zi. Înveți să le recunoști după semne și, mai ales, cum să le previi."
+durata: cam 25 de minute
+descriere: "Igiena sistemului locomotor, pentru clasa a VII-a: rolul mișcării, ținuta corectă, cifoza, lordoza, scolioza, entorsa, luxația, fractura închisă și deschisă, întinderea și oboseala musculară, vitamina D și regulile de sănătate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un elev care stă drept în bancă, cu coloana desenată, lângă un ghiozdan purtat pe ambii umeri">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="150" cy="80" r="30" fill="rgba(255,255,255,.16)"/>
+  <path d="M150 112 L150 230 L210 230 L210 320"/>
+  <path d="M150 140 L200 180 L250 176"/>
+  <path d="M100 230 L270 230 M120 230 L120 330 M250 176 L250 330"/>
+  </g>
+  <g fill="#ffd166"><rect x="144" y="120" width="12" height="8" rx="2"/><rect x="144" y="132" width="12" height="8" rx="2"/><rect x="144" y="144" width="12" height="8" rx="2"/><rect x="144" y="156" width="12" height="8" rx="2"/><rect x="144" y="168" width="12" height="8" rx="2"/><rect x="143" y="180" width="14" height="9" rx="2"/><rect x="143" y="193" width="14" height="9" rx="2"/><rect x="143" y="206" width="14" height="9" rx="2"/></g>
+  <rect x="90" y="120" width="40" height="70" rx="10" fill="rgba(255,255,255,.25)" stroke="#fff" stroke-width="3"/>
+  <text x="250" y="90" fill="#fff" font-size="20" font-family="Georgia,serif">stai drept!</text>
+  <path d="M300 300 l20 -20 l20 20 l-20 20Z" fill="#ff6b6b" stroke="#fff" stroke-width="2"/>
+  <text x="290" y="350" fill="#fff" font-size="16" font-family="Georgia,serif">112</text>
+  </svg>
+ghiceste:
+  intrebare: "Ai alergat mult ieri, iar azi te dor picioarele. De ce?"
+  variante: "a) s-a strâns acid lactic în mușchi și a rămas acolo · b) fibrele musculare au suferit mici leziuni, iar corpul le repară, ceea ce produce inflamație și durere · c) oasele s-au fisurat"
+  raspuns: |
+    **b)** Știința de azi arată că durerea care apare la o zi-două după efort („febra musculară”) vine din **mici leziuni ale fibrelor musculare** și din inflamația care le repară. Acidul lactic se elimină din mușchi în cam **o oră** după efort. Manualul spune altceva, așa că mai jos ai caseta „Ce cere testul” și „Ce știe știința azi”.
+sectiuni:
+- id: miscarea
+  titlu: "Mișcarea și ținuta corectă"
+  toc: Ținuta
+  md: |
+    **Mișcarea** te ajută să crești armonios și să rămâi sănătos: îmbunătățește activitatea **inimii** și a **plămânilor**, compoziția sângelui, hrănirea țesuturilor, eliminarea substanțelor toxice și întărește **apărarea organismului**.
+
+    **Poziția dreaptă** în bancă, la birou și în mers dezvoltă mușchii, mai ales pe cei ai spatelui, și previne deformarea coloanei. Cine are o ținută incorectă are de obicei mușchi și oase slab dezvoltate, umeri lăsați și spatele „cu cocoașă”.
+
+    Trei **devieri ale coloanei vertebrale** (le vezi în laborator):
+
+    :::cards
+    **Cifoza** se accentuează și se fixează curbura **toracală** (a spatelui). Cauză: statul aplecat, la elevi și la cei care lucrează aplecați.
+    **Lordoza** se accentuează curbura **lombară** (a taliei).
+    **Scolioza** deviere **laterală** a coloanei. Poate apărea când copiii poartă ghiozdanul greu **doar într-o mână**. Corect: schimbi mâna sau, și mai bine, porți ghiozdanul **pe spate**.
+    :::
+
+    **Discurile intervertebrale** amortizează șocurile dintre vertebre. Dacă ridici greutăți prea mari, coloana poate fi suprasolicitată: discurile se pot deforma sau deplasa și pot apăsa pe măduva spinării sau pe nervii spinali.
+- id: accidente
+  titlu: "Entorsă, luxație, fractură"
+  toc: Accidentele
+  md: |
+    Căzăturile, alunecările și loviturile (**factori mecanici**) produc cele mai frecvente probleme ale articulațiilor și oaselor:
+
+    | | Ce se întâmplă | Semne |
+    |---|---|---|
+    | **Entorsa** | răsucirea, îndoirea sau întinderea forțată a **ligamentelor**, **fără** ca osul să iasă din articulație | durere locală, umflătură, **echimoze** (vânătăi) |
+    | **Luxația** | **ieșirea capetelor osoase din articulație**, uneori cu ruperea ligamentelor sau a capsulei | deformare, durere, nu poți mișca articulația |
+    | **Fractura** | **fisura sau ruperea unui os** | durere, **edem** (umflare), deformarea sau scurtarea regiunii |
+
+    Fracturile sunt de două feluri: **închise** (e rupt doar osul) și **deschise** (unul sau ambele capete ale osului ies **prin mușchi și piele**; sunt însoțite de **hemoragie**).
+
+    [[fig fractura-radius.webp | Radiografie alb-negru a încheieturii mâinii, în care capătul de jos al radiusului e rupt și ușor deplasat | Radiografie: **fractură** a radiusului, aproape de încheietura mâinii (se vede linia de rupere și capătul deplasat). Pielea nu e străpunsă, deci e o fractură **închisă**. Imagine de Curtishand, domeniu public, prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Displaced_distal_radius_fracture.jpg).]]
+
+    :::box Dacă se întâmplă
+    Nu încerca să „pui la loc” un os sau o articulație și nu mișca membrul lovit. Anunță un adult, ține zona nemișcată, iar la o lovitură serioasă sună la **112**. Doar medicul poate spune, cu o radiografie, dacă e entorsă, luxație sau fractură.
+    :::
+
+    [[lab diagnostic]]
+- id: muschi
+  titlu: "Când suferă mușchii"
+  toc: Mușchii
+  md: |
+    La **eforturi musculare bruște și intense** (des întâlnite la sportivi) pot apărea:
+
+    :::cards
+    **Întinderea musculară** durere localizată, apoi o echimoză (vânătaie) și **tumefierea** (umflarea) zonei.
+    **Oboseala musculară** scade capacitatea de lucru a mușchiului sau a întregului corp; apare durerea și se instalează **contractura** musculară (mușchiul rămâne încordat).
+    :::
+
+    Ce ajută: **dozezi efortul** (crești treptat), eviți **sedentarismul** (statul mult nemișcat) și ai un stil de viață echilibrat.
+
+    :::test
+    Oboseala musculară apare când mușchiul nu primește destul **oxigen**: glucoza se oxidează parțial și se formează **acid lactic**, care provoacă dureri. „Febra musculară” se înlătură tot prin efort fizic.
+    ---
+    Acidul lactic (lactatul) chiar se formează la efort intens, dar se elimină din mușchi **în aproximativ o oră**. Durerea care apare la **24–72 de ore** după efort („febra musculară”) vine din **mici leziuni** ale fibrelor musculare și ale țesutului din jur și din **inflamația** prin care corpul le repară. Mișcarea ușoară chiar ajută, pentru că grăbește circulația sângelui.
+    :::
+- id: reguli
+  titlu: "Reguli pentru oase și mușchi sănătoși"
+  toc: Regulile
+  md: |
+    :::chain
+    - **Stai corect** pe scaun (spatele sprijinit, picioarele pe podea, ecranul la nivelul ochilor) și în picioare: sprijină greutatea alternativ pe ambele picioare și **poartă greutățile alternativ** în ambele mâini.
+    - **Haine și încălțăminte** care nu sunt prea strâmte, potrivite anotimpului și activității.
+    - **Soare, treptat**: pielea face **vitamina D**, care ajută la absorbția și fixarea **calciului** în oase.
+    - **Alimentație potrivită**, care să mineralizeze scheletul (calciu, fosfor) și să dea energie.
+    - **Mișcare zilnică** și efort dozat, fără sedentarism.
+    :::
+
+    :::ro Salvamont: salvatorii de pe munte
+    Manualul dă exemplul unui elev care cade într-o excursie pe munte și se lovește la genunchi. În România, pe munte intervin echipele **Salvamont**. Dispeceratul lor național răspunde non-stop la **0SALVAMONT (0725 826 668)**: îl suni dacă te-ai rătăcit sau ești epuizat. Pentru un accident grav (răniți, cineva inconștient, sângerare puternică) suni direct la **112**, iar dispeceratul alertează Salvamont, ambulanța și, la nevoie, elicopterul.
+    :::
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** În excursie, Mihai alunecă și se lovește la genunchi. Are dureri locale și o vânătaie, dar nu are deformări și oasele nu au ieșit din articulație. Ce a pățit și ce segmente ale membrului sunt afectate?
+
+    **Rezolvare:** Semnele (durere locală, echimoză, fără deformare și fără ieșirea oaselor din articulație) arată o **entorsă**. Genunchiul unește **coapsa** (femurul) cu **gamba** (tibia), deci segmentele afectate sunt coapsa și gamba. Femurul se articulează cu tibia; rotula e în fața genunchiului, nu la gleznă.
+    :::
+pe_scurt:
+- "**Mișcarea** ajută inima, plămânii, sângele și apărarea organismului; **ținuta corectă** previne deformarea coloanei."
+- "Devieri ale coloanei: **cifoza** (curbura toracală accentuată, din statul aplecat), **lordoza** (curbura lombară accentuată), **scolioza** (deviere laterală, de exemplu din ghiozdanul purtat într-o singură mână)."
+- "**Entorsa** = ligamente întinse sau răsucite, fără ieșirea osului din articulație (durere, umflătură, echimoze). **Luxația** = capetele osoase ies din articulație."
+- "**Fractura** = fisura sau ruperea osului: **închisă** (doar osul) sau **deschisă** (osul iese prin piele; hemoragie)."
+- "Efortul brusc dă **întindere musculară** sau **oboseală musculară** (cu contractură); dozează efortul și evită sedentarismul."
+- "Reguli: ținută corectă, greutăți purtate alternativ, haine potrivite, soare treptat (**vitamina D** fixează calciul), alimentație bună."
+greseli:
+- ["La entorsă osul iese din articulație.", "La entorsă osul rămâne în articulație; ies capetele osoase la luxație."]
+- ["Fractura deschisă înseamnă că osul are doar o fisură.", "La fractura deschisă capetele osului ies prin mușchi și piele; fisura fără ieșire e o fractură închisă."]
+- ["Scolioza este curbura accentuată a spatelui, din statul aplecat.", "Aceea e cifoza. Scolioza e devierea laterală a coloanei."]
+- ["Vitamina D o luăm doar din mâncare.", "Pielea face vitamina D sub acțiunea razelor soarelui; ea ajută la fixarea calciului în oase."]
+- ["Febra musculară e acid lactic rămas în mușchi zile întregi.", "La test scrii ce cere manualul (acid lactic), dar știința arată că lactatul dispare în cam o oră; durerea de a doua zi vine din mici leziuni ale fibrelor."]
+glosar:
+- [cifoză, "accentuarea curburii toracale a coloanei"]
+- [lordoză, "accentuarea curburii lombare a coloanei"]
+- [scolioză, "devierea laterală a coloanei vertebrale"]
+- [entorsă, "leziune a ligamentelor unei articulații, fără ieșirea osului din articulație"]
+- [luxație, "ieșirea capetelor osoase din articulație"]
+- [fractură, "fisura sau ruperea unui os; poate fi închisă sau deschisă"]
+- [echimoză, "vânătaie: sânge ieșit din vase sub piele"]
+- [edem, "umflarea unei zone, din cauza lichidului adunat în țesuturi"]
+- [sedentarism, "lipsa mișcării, statul mult timp nemișcat"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea V, lecția „Igiena și prevenirea îmbolnăvirii sistemului locomotor la om” și aplicația de la final."
+- "[Is Lactic Acid Buildup Really What Causes Muscle Soreness After a Workout?](https://www.houstonmethodist.org/blog/articles/2021/oct/is-lactic-acid-buildup-really-what-causes-muscle-soreness-after-a-workout/) (Houston Methodist): febra musculară vine din mici leziuni și inflamație; acidul lactic dispare în aproximativ o oră; durerea apare la 24–72 de ore."
+- "[Contact Salvamont, telefon](https://www.infocontact.ro/contact-salvamont-telefon/) (InfoContact): dispeceratul național 0SALVAMONT (0725 826 668), non-stop; la accidente grave, 112."
+linkuri_subsol:
+- [articulatiile.html, "Lecția anterioară: Articulații"]
+- [locomotia-vertebrate.html, "Lecția următoare: Locomoția la vertebrate"]
+intrebari:
+- {id: "ig-m1", at: miscarea, sec: miscarea, t: mcq, q: "Devierea laterală a coloanei vertebrale se numește:", o: ["cifoză", "lordoză", "scolioză"], a: 2, e: "Scolioza e laterală; cifoza e curbura toracală accentuată, lordoza e curbura lombară accentuată."}
+- {id: "ig-m2", at: accidente, sec: accidente, t: tf, q: "La luxație, capetele osoase ies din articulație.", a: true, e: "Asta deosebește luxația de entorsă, unde oasele rămân la locul lor."}
+- {id: "ig-m3", at: muschi, sec: muschi, t: mcq, q: "Ce ajută la prevenirea oboselii musculare?", o: ["sedentarismul", "dozarea efortului", "efortul brusc și intens"], a: 1, e: "Crești efortul treptat și eviți sedentarismul."}
+- {id: "ig-m4", at: reguli, sec: reguli, t: tf, q: "Vitamina D, făcută în piele la soare, ajută la fixarea calciului în oase.", a: true, e: "De aceea expunerea treptată la soare face parte din igiena sistemului locomotor."}
+- {id: "ig-1", at: final, sec: accidente, t: mcq, q: "Semnele după care recunoști o entorsă (nu o fractură sau o luxație) sunt:", o: ["dureri locale și echimoze", "ieșirea capetelor osoase din articulație", "deformarea și scurtarea regiunii", "osul iese prin piele"], a: 0, e: "Entorsa: durere locală, umflătură, vânătăi, fără deformare și fără deplasarea oaselor."}
+- {id: "ig-2", at: final, sec: accidente, t: match, q: "Potrivește afecțiunea cu descrierea ei.", pairs: [["entorsă", "ligamente întinse forțat, osul rămâne în articulație"], ["luxație", "capetele osoase ies din articulație"], ["fractură deschisă", "osul rupt iese prin piele"], ["fractură închisă", "osul e rupt, pielea e întreagă"]], e: "Vezi tabelul din secțiunea despre accidente."}
+- {id: "ig-3", at: final, sec: miscarea, t: tf, q: "Cifoza apare des la persoanele care stau mult în poziție aplecată.", a: true, e: "Statul aplecat accentuează și fixează curbura toracală: cifoză."}
+- {id: "ig-4", at: final, sec: miscarea, t: mcq, q: "Cum e corect să porți ghiozdanul?", o: ["mereu în aceeași mână", "pe spate, pe ambii umeri", "pe un singur umăr", "nu contează"], a: 1, e: "Ghiozdanul ținut mereu într-o parte poate favoriza scolioza; pe spate greutatea se împarte egal."}
+- {id: "ig-5", at: final, sec: accidente, t: tf, q: "Fracturile deschise sunt însoțite de hemoragie.", a: true, e: "Osul rupt străpunge mușchii și pielea, deci rupe și vase de sânge."}
+- {id: "ig-6", at: final, sec: muschi, t: mcq, q: "Durere localizată după un efort brusc, urmată de o vânătaie și umflarea zonei, cu oasele și articulațiile în regulă, arată:", o: ["o luxație", "o întindere musculară", "o scolioză", "o fractură închisă"], a: 1, e: "Așa descrie manualul întinderea musculară."}
+- {id: "ig-7", at: final, sec: reguli, t: mcq, q: "Care este o regulă de igienă a sistemului locomotor?", o: ["haine și încălțăminte foarte strâmte", "greutățile purtate alternativ în ambele mâini", "statul aplecat la birou", "evitarea totală a soarelui"], a: 1, e: "Purtatul alternativ împarte efortul și protejează coloana."}
+- {id: "ig-8", at: final, sec: miscarea, t: tf, q: "Lordoza este accentuarea curburii toracale a coloanei vertebrale.", a: false, e: "Lordoza privește curbura lombară; accentuarea curburii toracale este cifoza."}

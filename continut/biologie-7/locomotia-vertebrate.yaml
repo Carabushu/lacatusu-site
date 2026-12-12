@@ -1,0 +1,148 @@
+slug: locomotia-vertebrate
+titlu: "Adaptări ale locomoției vertebratelor la diferite medii de viață"
+eticheta: "Biologie · Unitatea 5 · Lecția 5 din 7"
+intrebare: "De ce calul calcă pe vârful unui singur deget?"
+intro: "Peștele înoată, șarpele se târăște, cangurul sare, liliacul zboară. Fiecare are un schelet și niște mușchi „croiți” pentru mediul în care trăiește: apă, uscat sau aer."
+durata: cam 30 de minute
+descriere: "Adaptări ale locomoției vertebratelor, pentru clasa a VII-a: înotul la pești, amfibieni, reptile, păsări și mamifere acvatice; târâre, mers, salt și alergat pe uscat; mers plantigrad, digitigrad și unguligrad; zborul păsărilor și al liliecilor."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei siluete: un pește în valuri, un cangur care sare și o pasăre în zbor, legate de o săgeată">
+  <g fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="3" stroke-linejoin="round">
+  <path d="M40 320 C70 296 120 296 150 320 C120 344 70 344 40 320Z M150 320 L176 300 L176 340Z"/>
+  <path d="M220 290 C222 250 250 230 270 236 L282 214 L290 236 C300 250 300 280 286 300 L320 330 L300 334 L270 306 C250 312 230 306 220 290Z"/>
+  <path d="M140 120 C170 100 200 100 220 120 C250 90 300 80 340 90 C300 110 270 130 236 136 C220 150 190 150 170 140 C160 136 150 130 140 120Z"/>
+  </g>
+  <path d="M20 360 C60 350 100 370 140 360 C180 350 220 370 260 360" fill="none" stroke="#fff" stroke-width="2" opacity=".7"/>
+  <path d="M160 300 C190 220 230 180 250 150" fill="none" stroke="#ffd166" stroke-width="4" stroke-dasharray="3 10" stroke-linecap="round"/>
+  <text x="40" y="60" fill="#fff" font-size="20" font-family="Georgia,serif">apă · uscat · aer</text>
+  </svg>
+ghiceste:
+  intrebare: "Delfinul trăiește în apă și are formă de pește. Cum se deplasează și ce fel de animal este?"
+  variante: "a) e un pește care înoată din coadă dreaptă, ca peștii · b) e un mamifer: are înotătoarea codală orizontală și membrele anterioare transformate în palete · c) e o reptilă acvatică"
+  raspuns: |
+    **b)** Delfinul e **mamifer**: respiră aer și își alăptează puii. Forma de pește e o **adaptare** la înot, nu o rudenie apropiată. Un indiciu: coada peștelui e verticală și se mișcă stânga-dreapta, pe când înotătoarea codală a delfinului e **orizontală** și se mișcă sus-jos.
+sectiuni:
+- id: acvatic
+  titlu: "În apă: înotul"
+  toc: În apă
+  md: |
+    **Mișcarea** înseamnă deplasarea unor părți ale corpului; **locomoția**, deplasarea întregului animal dintr-un loc în altul. Vertebratele se deplasează ca să se hrănească, să se apere și să se înmulțească.
+
+    **Peștii** se deplasează prin **înot**. Motorul este **înotătoarea codală**, ca o elice, plus mișcările ondulatorii ale mușchilor laterali, care se sprijină pe masele de apă. **Înotătoarele perechi și neperechi** asigură echilibrul, poziția și direcția. Alte adaptări:
+
+    :::cards
+    **Corp hidrodinamic** înaintează cu puțină energie.
+    **Piele elastică, cu mucus** alunecă ușor prin apă.
+    **Vezica înotătoare** (la unii pești osoși) schimbă densitatea corpului: peștele poate sta la adâncimi diferite.
+    :::
+
+    Și alte vertebrate s-au adaptat la apă:
+
+    :::cards
+    **Amfibienii** (tetrapode, în apă și pe uscat) salamandra înoată cu mișcări ale **cozii**; broasca de lac are membrele posterioare **lungi, în formă de Z**, cu 5 degete unite de o **membrană interdigitală**.
+    **Reptile acvatice** (broaște-țestoase de apă) membrele sunt **palete**, folosite ca vâsle, cu membrane între degete.
+    **Păsări înotătoare** (rața, lebăda) degetele membrelor posterioare au **membrane interdigitale**.
+    **Mamifere acvatice** (delfinul, balena) membrele anterioare sunt **palete înotătoare**, lipsesc membrele posterioare, corpul e **pisciform**, **înotătoarea codală e orizontală**, pielea e netedă.
+    :::
+- id: terestru
+  titlu: "Pe uscat: târâre, mers, salt, alergat"
+  toc: Pe uscat
+  md: |
+    Pe uscat, animalele se deplasează **fără membre** sau **cu membre**: prin **târâre, mers, salt** și **alergat**.
+
+    :::cards
+    **Amfibienii** cei cu coadă (salamandra) se **târăsc**; cei fără coadă (broasca) **sar**.
+    **Reptilele** majoritatea se **târăsc** (de aici numele de „târâtoare”). **Șerpii** n-au membre și se sprijină pe asperitățile solului, pe **solzii lați de pe burtă**, pe coaste și pe mușchi. **Șopârlele** au membre scurte, pe laturile corpului, cu gheare. **Țestoasele de uscat** **merg** pe membre scurte și groase.
+    **Păsările** membrele posterioare sunt pentru mers, sărit, alergat; de obicei au 4 degete (3 înainte, unul înapoi). **Păsările alergătoare** (struțul) au mușchi foarte puternici și **două degete**, care reduc contactul cu solul și cresc viteza.
+    **Mamiferele** merg, sar sau aleargă. **Mersul** e cel mai frecvent tip de locomoție pe uscat: greutatea se sprijină alternativ pe membre, iar flexorii și extensorii se contractă alternativ.
+    :::
+
+    La mamiferele terestre se schimbă mai ales **laba piciorului**. După cum calcă pe sol, mersul este:
+
+    | Mersul | Cum calcă | Exemple |
+    |---|---|---|
+    | **plantigrad** | pe **toată talpa** (planta); relativ lent | om, maimuță, urs |
+    | **digitigrad** | doar pe **degete** | pisică, câine, leopard |
+    | **unguligrad** | pe **vârful degetelor**, protejat de **copită** | cal, porc, antilopă (mamifere copitate) |
+
+    **Saltul**: la broasca de lac, iepure și cangur, membrele posterioare sunt **mai lungi și mai puternice** decât cele anterioare și se desprind de pe sol **simultan**, ca niște resorturi.
+
+    [[lab medii]]
+
+    :::test
+    Păsările alergătoare au membrele posterioare terminate cu **două degete** funcționale.
+    ---
+    Doar **struțul** are două degete la fiecare picior. Celelalte păsări mari alergătoare, **emu**, **nandu** și **casuarul**, au **trei** degete. La test, când se cere exemplul din manual, scrii struțul cu două degete.
+    :::
+- id: aerian
+  titlu: "În aer: zborul"
+  toc: În aer
+  md: |
+    **Zburătoarele** (păsările și unele mamifere) au **membrele anterioare transformate în aripi**, **mușchi pectorali** dezvoltați și formă **aerodinamică**.
+
+    **Păsările** sunt cel mai bine adaptate zborului:
+
+    :::chain
+    - **Oase pneumatice**: oasele lungi n-au măduvă, iar **sacii aerieni**, legați de plămâni, le umplu cu aer: schelet ușor.
+    - **Carena sternală**: o creastă pe stern, ca o lamă de topor, pe care se prind **mușchii pectorali** puternici, care ridică și coboară aripile.
+    - **Penele** formează o suprafață mare de contact cu aerul; penele cozii sunt **cârma**.
+    :::
+
+    Zborul păsărilor poate fi **planat** (aripi întinse și nemișcate) sau **ramat** (cu bătăi din aripi).
+
+    **Liliecii** sunt **mamifere** zburătoare: aripile lor sunt două **pliuri subțiri de piele**, întinse între degetele membrelor anterioare, trunchi, membrele posterioare și, la unele specii, coadă.
+
+    [[fig pelicani-delta.webp | Un stol de pelicani albi zburând pe cerul albastru, cu aripile întinse | Pelicani comuni în zbor deasupra Deltei Dunării. Au aripi foarte lungi și planează mult, aproape fără să bată din aripi, iar pe apă înoată cu picioarele cu membrane interdigitale. Fotografie de Charles J. Sharp, CC BY-SA 4.0, prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:White_pelicans_(Pelecanus_onocrotalus)_in_flight_Danube_delta.jpg).]]
+
+    :::ro Cea mai mare colonie de pelicani din Europa
+    În **Delta Dunării**, în colonia de la **Roșca-Buhaiova**, cuibăresc peste **18 600 de pelicani comuni**: este cea mai mare colonie de pelicani comuni din Europa. Pelicanul e un exemplu bun pentru lecție: **zboară** (adesea planat), **înoată** cu degetele unite prin membrane și **merge** pe uscat.
+    :::
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Delfinul și liliacul sunt mamifere cu locomoție diferită. Precizează tipul de locomoție și câte două adaptări pentru fiecare.
+
+    **Rezolvare:** **Delfinul** se deplasează prin **înot**: are membrele anterioare transformate în **palete înotătoare** și **înotătoarea codală orizontală** (alte adaptări: corp pisciform, piele netedă, fără membre posterioare). **Liliacul** se deplasează prin **zbor**: are membrele anterioare transformate în **aripi** din **pliuri ale pielii** și **mușchi pectorali** dezvoltați.
+    :::
+pe_scurt:
+- "**Peștii** înoată cu **înotătoarea codală** (propulsie) și mișcări ondulatorii; înotătoarele perechi și neperechi dau echilibru și direcție; corp **hidrodinamic**, **mucus**, **vezică înotătoare**."
+- "În apă: broasca de lac are membrele posterioare lungi, **în Z**, cu **membrană interdigitală**; țestoasele de apă au **palete**; delfinul are **palete înotătoare**, coadă **orizontală**, corp pisciform."
+- "Pe uscat: **târâre** (șerpi, salamandra), **salt** (broască, iepure, cangur: membre posterioare mai lungi), **mers**, **alergat** (struțul, cu două degete)."
+- "Mers **plantigrad** (toată talpa: om, urs), **digitigrad** (degete: pisică, câine), **unguligrad** (vârful degetelor cu copită: cal, porc)."
+- "Păsările zboară datorită aripilor, **oaselor pneumatice**, **sacilor aerieni**, **carenei sternale** cu mușchi pectorali, penelor; zborul e **planat** sau **ramat**."
+- "**Liliacul** e mamifer zburător, cu aripi din **pliuri ale pielii**."
+greseli:
+- ["Delfinul este un pește.", "Delfinul este mamifer; forma de pește e o adaptare la înot."]
+- ["Calul are mers digitigrad.", "Calul calcă pe vârful degetului, protejat de copită: mers unguligrad. Digitigrade sunt pisica și câinele."]
+- ["Omul are mers digitigrad, pentru că merge pe picioare.", "Omul calcă pe toată talpa: mers plantigrad."]
+- ["Aripile liliacului au pene.", "Aripile liliacului sunt pliuri subțiri de piele; penele sunt doar la păsări."]
+- ["La broasca de lac membrele anterioare sunt cele mai lungi.", "La broasca de lac membrele posterioare sunt lungi, în formă de Z, și o propulsează la salt și înot."]
+glosar:
+- [locomoție, "deplasarea întregului organism dintr-un loc în altul"]
+- [formă hidrodinamică, "formă alungită care înaintează ușor prin apă"]
+- [vezică înotătoare, "sac cu gaz la unii pești osoși, care le schimbă densitatea"]
+- [membrană interdigitală, "piele care unește degetele, ca o lopată (broască, rață)"]
+- [plantigrad, "care calcă pe toată talpa (om, urs)"]
+- [digitigrad, "care calcă doar pe degete (pisică, câine)"]
+- [unguligrad, "care calcă pe vârful degetelor, protejate de copită (cal, porc)"]
+- [carenă sternală, "creastă pe sternul păsărilor, pe care se prind mușchii pectorali"]
+- [oase pneumatice, "oase cu aer în interior, legate de sacii aerieni (la păsări)"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea V, lecția „Adaptări ale locomoției vertebratelor la diferite medii de viață” și aplicațiile ei."
+- "[Ostriches vs emus: what's the difference?](https://www.discoverwildlife.com/animal-facts/birds/ostriches-vs-emus-whats-the-difference) (BBC Wildlife): struțul are două degete la fiecare picior, emu are trei."
+- "[Romania, home to largest colony of great white pelicans in Europe](https://www.romania-insider.com/society/romania-largest-colony-great-white-pelicans-europe) (Romania Insider): peste 18 600 de pelicani comuni în colonia Roșca-Buhaiova din Delta Dunării."
+linkuri_subsol:
+- [igiena-locomotor.html, "Lecția anterioară: Igiena sistemului locomotor"]
+- [integrarea.html, "Lecția următoare: Integrarea funcțiilor de relație"]
+intrebari:
+- {id: "lv-m1", at: acvatic, sec: acvatic, t: mcq, q: "Rolul de propulsie la pești îl are:", o: ["înotătoarea codală", "vezica înotătoare", "mucusul"], a: 0, e: "Înotătoarea codală împinge peștele înainte; vezica înotătoare îi schimbă adâncimea; mucusul ușurează alunecarea."}
+- {id: "lv-m2", at: acvatic, sec: acvatic, t: tf, q: "Delfinul are înotătoarea codală dispusă orizontal.", a: true, e: "La delfin și balenă coada e orizontală și se mișcă sus-jos; la pești e verticală."}
+- {id: "lv-m3", at: terestru, sec: terestru, t: match, q: "Potrivește tipul de mers cu animalul.", pairs: [["plantigrad", "urs"], ["digitigrad", "câine"], ["unguligrad", "cal"]], e: "Toată talpa: urs (și om); degetele: câine, pisică; vârful degetelor cu copită: cal, porc."}
+- {id: "lv-m4", at: aerian, sec: aerian, t: mcq, q: "Pe carena sternală a păsărilor se prind:", o: ["penele cozii", "mușchii pectorali", "sacii aerieni"], a: 1, e: "Mușchii pectorali puternici, care ridică și coboară aripile, se prind pe carena sternală."}
+- {id: "lv-1", at: final, sec: acvatic, t: mcq, q: "La broasca de lac, membrele posterioare:", o: ["sunt scurte, cu 4 degete libere", "sunt lungi, în formă de Z, cu 5 degete unite de o membrană interdigitală", "sunt transformate în aripi", "lipsesc"], a: 1, e: "Membrele posterioare lungi, în Z, cu membrană interdigitală o ajută la salt și înot."}
+- {id: "lv-2", at: final, sec: terestru, t: tf, q: "Mersul este cel mai frecvent tip de locomoție în mediul terestru.", a: true, e: "Așa scrie în manual: la mers, greutatea se sprijină alternativ pe membre."}
+- {id: "lv-3", at: final, sec: terestru, t: mcq, q: "Șerpii se deplasează prin:", o: ["mers", "salt", "târâre, prin mișcări ondulatorii ale corpului", "înot exclusiv"], a: 2, e: "Șerpii n-au membre; se târăsc sprijinindu-se pe solzii lați de pe burtă, pe asperitățile solului, pe coaste și pe mușchi."}
+- {id: "lv-4", at: final, sec: aerian, t: mcq, q: "Liliacul are aripile formate din:", o: ["pene", "pliuri subțiri ale pielii", "palete", "membrane interdigitale ale picioarelor posterioare"], a: 1, e: "Liliacul e mamifer: aripile sunt pliuri de piele întinse între degete, trunchi, membrele posterioare și uneori coadă."}
+- {id: "lv-5", at: final, sec: terestru, t: tf, q: "Calul are mers digitigrad.", a: false, e: "Calul are mers unguligrad (calcă pe vârful degetului, cu copită). Digitigrade sunt pisica, câinele, leopardul."}
+- {id: "lv-6", at: final, sec: aerian, t: match, q: "Potrivește adaptarea păsărilor cu rolul ei.", pairs: [["oase pneumatice", "schelet ușor"], ["carena sternală", "prinderea mușchilor pectorali"], ["penele cozii", "cârmă"]], e: "Oasele cu aer ușurează corpul, carena susține mușchii aripilor, coada dă direcția."}
+- {id: "lv-7", at: final, sec: acvatic, t: mcq, q: "Ce structură le permite unor pești osoși să stea la adâncimi diferite?", o: ["înotătoarea codală", "vezica înotătoare", "solzii", "mucusul"], a: 1, e: "Vezica înotătoare schimbă densitatea corpului."}
+- {id: "lv-8", at: final, sec: terestru, t: tf, q: "La cangur, membrele posterioare sunt mai dezvoltate și mai lungi decât cele anterioare.", a: true, e: "Ca la iepure și la broasca de lac: membrele posterioare funcționează ca niște resorturi la salt."}

@@ -1,0 +1,144 @@
+slug: articulatiile
+titlu: "Articulații"
+eticheta: "Biologie · Unitatea 5 · Lecția 3 din 7"
+intrebare: "De ce poți îndoi genunchiul, dar nu și craniul?"
+intro: "Oasele nu se mișcă singure și nici nu se ating la întâmplare: se leagă prin **articulații**. Unele nu se mișcă deloc, altele puțin, altele foarte mult. Afli și cum formează mușchii, oasele și articulațiile **pârghii**, ca niște unelte."
+durata: cam 30 de minute
+descriere: "Articulațiile, pentru clasa a VII-a: articulații fixe (suturi), semimobile (discuri intervertebrale) și mobile (cartilaj, capsulă, ligamente, menisc), pârghiile de ordinul I, II și III, mușchi antagoniști (biceps și triceps), flexie și extensie, tonus muscular."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un genunchi desenat schematic, cu femurul sus, tibia jos, rotula în față și o săgeată curbă care arată îndoirea">
+  <g fill="rgba(255,255,255,.16)" stroke="#fff" stroke-width="4" stroke-linejoin="round">
+  <path d="M170 40 L230 40 L232 170 C250 176 256 200 240 212 L160 212 C144 200 150 176 168 170Z"/>
+  <path d="M166 230 L236 230 C246 240 240 252 228 256 L224 370 L178 370 L174 256 C162 252 156 240 166 230Z"/>
+  </g>
+  <ellipse cx="250" cy="200" rx="14" ry="22" fill="rgba(255,255,255,.35)" stroke="#fff" stroke-width="3"/>
+  <path d="M160 221 L240 221" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
+  <path d="M110 120 C70 200 90 280 150 320" fill="none" stroke="#ffd166" stroke-width="5" stroke-dasharray="3 10" stroke-linecap="round"/>
+  <path d="M138 324 L156 324 L148 308Z" fill="#ffd166"/>
+  <text x="262" y="160" fill="#fff" font-size="18" font-family="Georgia,serif">rotula</text>
+  <text x="262" y="236" fill="#fff" font-size="18" font-family="Georgia,serif">menisc</text>
+  </svg>
+ghiceste:
+  intrebare: "Cum poate trece capul unui bebeluș prin canalul nașterii, dacă e mai mare decât deschiderea?"
+  variante: "a) craniul bebelușului e moale de tot, fără oase · b) oasele craniului nu sunt încă sudate: între ele sunt spații membranoase (fontanele), așa că pot aluneca puțin unele peste altele · c) capul se micșorează la naștere"
+  raspuns: |
+    **b)** La naștere, între oasele cutiei craniene sunt zone moi, membranoase, numite **fontanele**. Ele permit oaselor să se apropie puțin la naștere și lasă craniul să crească odată cu encefalul. Mai târziu oasele se unesc prin **articulații fixe** (suturi).
+sectiuni:
+- id: tipuri
+  titlu: "Fixe, semimobile și mobile"
+  toc: Tipurile
+  md: |
+    **Articulațiile** sunt ansamblul elementelor care **unesc între ele două sau mai multe capete de oase**. După cât de mult se pot mișca, sunt de trei feluri:
+
+    :::cards
+    **Articulații fixe (suturi)** **nu permit mișcarea**. Marginile oaselor sunt **dințate** (se întrepătrund, ca piesele de puzzle) sau **solzoase** (trec una peste alta). Le găsești la **oasele cutiei craniene**.
+    **Articulații semimobile** permit **mișcări reduse**. Între suprafețele aproape plane ale oaselor se află un **disc intervertebral**. Le găsești între **corpurile vertebrelor**.
+    **Articulații mobile** cele mai numeroase; permit mișcări variate: **flexie** (îndoire), **extensie** (întindere), **rotație**. Le găsești la **umăr, cot, genunchi**.
+    :::
+
+    [[fig craniu-nou-nascut.webp | Desen al craniului unui nou-născut, din lateral, cu oasele separate de zone albastre, moi | Craniul unui nou-născut: între oasele frontal, parietal și occipital se văd **fontanelele** (în albastru). Cu timpul, ele se închid și oasele se unesc prin **suturi**, articulații fixe. Etichete în engleză („fontanelle” = fontanelă, „bone” = os). Desen OpenStax College, CC BY 3.0, prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:905_The_Newborn_Skull.jpg).]]
+- id: mobila
+  titlu: "Cum e făcută o articulație mobilă"
+  toc: Articulația mobilă
+  md: |
+    O articulație mobilă e construită ca o balama bine unsă:
+
+    :::chain
+    - **Cartilajele articulare** acoperă capetele oaselor, netede și alunecoase.
+    - **Capsula articulară** învelește articulația, ține oasele în contact și împiedică ieșirea lor din loc.
+    - O **membrană subțire** căptușește capsula și produce un **lichid** care hrănește cartilajele și ușurează mișcarea.
+    - **Ligamentele** (benzi rezistente) țin oasele în poziția corectă.
+    :::
+
+    **Genunchiul** e **cea mai complexă articulație**: are în plus **meniscuri** (pernuțe de cartilaj între femur și tibie) și **rotula (patela)**, prinsă în tendonul mușchiului cvadriceps femural.
+
+    La umăr se articulează **humerusul cu omoplatul**; la cot, humerusul cu radiusul și ulna; la genunchi, **femurul cu tibia**.
+- id: parghii
+  titlu: "Corpul tău e plin de pârghii"
+  toc: Pârghiile
+  md: |
+    Mușchii, oasele și articulațiile formează **pârghii**, ca o rangă sau un clește. Orice pârghie are trei elemente:
+
+    :::cards
+    **Punctul de sprijin (S)** e **articulația**.
+    **Forța activă (F)** e **mușchiul** care trage.
+    **Forța rezistentă (R)** e reprezentată de **oase** (greutatea de mișcat, plus ce ții în mână).
+    :::
+
+    După ce element se află **la mijloc**, pârghiile sunt de trei ordine:
+
+    | Ordinul | La mijloc | Exemplu din corp |
+    |---|---|---|
+    | **I** | **S** (sprijinul) | capul pe coloana vertebrală: mușchii gâtului = F, greutatea oaselor feței = R; ține capul în echilibru |
+    | **II** | **R** (rezistența) | ridicarea corpului pe vârfuri |
+    | **III** | **F** (forța) | cotul, când ridici o greutate în palmă, îndoind antebrațul; **cele mai răspândite** |
+
+    Truc: **„SRF = 1, 2, 3”**: la ordinul I e la mijloc **S**, la ordinul II **R**, la ordinul III **F**.
+
+    [[lab parghii]]
+- id: antagonisti
+  titlu: "Mușchi care trag în sens opus"
+  toc: Antagoniștii
+  md: |
+    Un mușchi poate doar **să tragă**, nu și să împingă. De aceea pe o pârghie lucrează cel puțin **doi mușchi**, așezați în pereche, cu **acțiune antagonică** (opusă): când unul se contractă, celălalt se relaxează.
+
+    :::cards
+    **La cot** **bicepsul** (în fața brațului) **îndoaie** antebrațul (flexie); **tricepsul** (în spatele brațului) îl **întinde** (extensie).
+    **La genunchi** mușchii din **fața coapsei** (cvadricepsul) **întind** gamba; mușchii din **spatele coapsei** o **îndoaie**.
+    :::
+
+    **Sistemul nervos central** coordonează mușchii. Statul în picioare se datorează **tonusului muscular**: mulți mușchi (ai gâtului, toracelui, abdomenului, coapsei și gambei) sunt mereu ușor contractați.
+
+    :::ro Primul 10 din istoria gimnasticii
+    Pe **18 iulie 1976**, la Jocurile Olimpice de la Montreal, **Nadia Comăneci**, o elevă de **14 ani** din Onești, a primit prima notă de **10** din istoria gimnasticii olimpice, la paralele. Tabela de scor nu fusese făcută pentru un 10 și a afișat „1.00”. Un exercițiu ca al ei cere articulații mobile foarte bine antrenate (umeri, șolduri, genunchi) și mușchi antagoniști perfect coordonați de sistemul nervos.
+    :::
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Completează: la pârghia de ordinul al III-lea de la cot, punctul de sprijin este ..., forța activă este ..., iar forța rezistentă este ... .
+
+    **Rezolvare:** Punctul de sprijin este **articulația cotului**; forța activă este **mușchiul biceps**; forța rezistentă este **antebrațul cu greutatea din palmă** (oasele antebrațului și ale mâinii). Forța e la mijloc, deci e de ordinul III.
+    :::
+pe_scurt:
+- "**Articulațiile** unesc două sau mai multe capete de oase. După mobilitate: **fixe** (suturi dințate sau solzoase, la cutia craniană), **semimobile** (cu disc intervertebral, între vertebre), **mobile** (umăr, cot, genunchi)."
+- "Articulația mobilă are **cartilaje articulare**, **capsulă articulară** (cu membrană care face un lichid hrănitor), **ligamente**; genunchiul are și **menisc** și e cea mai complexă."
+- "Pârghia: **S** = articulația, **F** = mușchiul, **R** = oasele (greutatea)."
+- "**Ordinul I**: S la mijloc (capul pe coloană). **Ordinul II**: R la mijloc (ridicarea pe vârfuri). **Ordinul III**: F la mijloc (cotul, greutate în palmă), cele mai răspândite."
+- "Mușchii **antagoniști** au efecte opuse: **bicepsul** face **flexia** antebrațului, **tricepsul** face **extensia**."
+- "La naștere, craniul are **fontanele**, spații membranoase care permit creșterea craniului și a encefalului."
+greseli:
+- ["Articulațiile dintre vertebre sunt mobile.", "Între corpurile vertebrelor sunt articulații semimobile, cu discuri intervertebrale."]
+- ["La pârghia de ordinul II, forța e la mijloc.", "La ordinul II rezistența e la mijloc; forța e la mijloc la ordinul III."]
+- ["Bicepsul întinde antebrațul.", "Bicepsul îndoaie antebrațul (flexie); tricepsul îl întinde (extensie)."]
+- ["Ligamentele leagă mușchii de oase.", "Ligamentele leagă oasele între ele, în articulație; tendoanele leagă mușchii de oase."]
+- ["Pârghiile de ordinul I sunt cele mai răspândite.", "Cele mai răspândite sunt pârghiile de ordinul III."]
+glosar:
+- [articulație, "ansamblul elementelor care unesc două sau mai multe capete de oase"]
+- [sutură, "articulație fixă, cu margini dințate sau solzoase (la cutia craniană)"]
+- [disc intervertebral, "pernuță de cartilaj între corpurile a două vertebre"]
+- [capsulă articulară, "învelișul care ține oasele unei articulații mobile în contact"]
+- [ligament, "bandă rezistentă care ține oasele unei articulații în poziția corectă"]
+- [menisc, "pernuță de cartilaj din genunchi, între femur și tibie"]
+- [flexie, "îndoire (de exemplu a antebrațului pe braț)"]
+- [extensie, "întindere, mișcarea opusă flexiei"]
+- [mușchi antagoniști, "pereche de mușchi cu efecte opuse asupra aceleiași articulații"]
+- [fontanele, "spații membranoase dintre oasele craniului la nou-născut"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea V, lecția „Articulații” și testul de evaluare al unității."
+- "[Biomechanics: Lever Systems in the Body](https://www.visiblebody.com/blog/biomechanics-lever-systems-in-the-body) (Visible Body): pârghiile de ordinul I, II și III din corp; ordinul III, cel mai frecvent."
+- "[Nadia Comăneci, first perfect 10](https://www.history.com/this-day-in-history/july-18/nadia-comaneci-first-perfect-10-gymnastics-montreal-olympics) (History.com): 18 iulie 1976, Montreal, la 14 ani; tabela a afișat 1.00."
+linkuri_subsol:
+- [muschii.html, "Lecția anterioară: Sistemul muscular la om"]
+- [igiena-locomotor.html, "Lecția următoare: Igiena sistemului locomotor"]
+intrebari:
+- {id: "ar-m1", at: tipuri, sec: tipuri, t: mcq, q: "Articulațiile dintre oasele cutiei craniene sunt:", o: ["mobile", "semimobile", "fixe"], a: 2, e: "Oasele cutiei craniene sunt unite prin suturi, articulații fixe, cu margini dințate sau solzoase."}
+- {id: "ar-m2", at: mobila, sec: mobila, t: tf, q: "Poziția corectă a oaselor în articulațiile mobile este menținută de ligamente.", a: true, e: "Ligamentele țin oasele la locul lor; capsula le ține în contact."}
+- {id: "ar-m3", at: parghii, sec: parghii, t: mcq, q: "La pârghia de ordinul I, la mijloc se află:", o: ["forța", "rezistența", "punctul de sprijin"], a: 2, e: "Ordinul I: S la mijloc (capul pe coloană)."}
+- {id: "ar-m4", at: antagonisti, sec: antagonisti, t: mcq, q: "Ce mușchi întinde antebrațul (extensie)?", o: ["bicepsul", "tricepsul", "deltoidul"], a: 1, e: "Tricepsul, din spatele brațului, întinde antebrațul; bicepsul îl îndoaie."}
+- {id: "ar-1", at: final, sec: tipuri, t: mcq, q: "Articulațiile semimobile:", o: ["au oase cu marginea dințată", "permit mișcarea de rotație", "au o capsulă articulară", "prezintă discuri intervertebrale"], a: 3, e: "Semimobile = între vertebre, cu discuri intervertebrale. Marginea dințată e la cele fixe; capsula și rotația, la cele mobile."}
+- {id: "ar-2", at: final, sec: parghii, t: mcq, q: "Enunțul corect despre pârghia de ordinul al II-lea:", o: ["forța activă e dată de mușchii gâtului", "se realizează la ridicarea corpului pe vârfuri", "este cel mai răspândit tip", "ține capul în echilibru"], a: 1, e: "Ordinul II = ridicarea pe vârfuri. Mușchii gâtului și echilibrul capului țin de ordinul I; cele mai răspândite sunt de ordinul III."}
+- {id: "ar-3", at: final, sec: mobila, t: mcq, q: "Oasele articulației umărului sunt:", o: ["un os lat și un os scurt", "capetele a trei oase lungi", "omoplatul și clavicula", "humerusul și omoplatul"], a: 3, e: "La umăr se articulează humerusul cu omoplatul."}
+- {id: "ar-4", at: final, sec: parghii, t: match, q: "Potrivește tipul de pârghie cu exemplul.", pairs: [["ordinul I", "capul pe coloana vertebrală"], ["ordinul II", "ridicarea pe vârfuri"], ["ordinul III", "ridicarea unei greutăți în palmă"]], e: "SRF = 1, 2, 3: ce e la mijloc dă ordinul."}
+- {id: "ar-5", at: final, sec: mobila, t: tf, q: "Genunchiul este cea mai complexă articulație și are menisc.", a: true, e: "Genunchiul are meniscuri, ligamente, capsulă, iar în față rotula."}
+- {id: "ar-6", at: final, sec: antagonisti, t: tf, q: "Mușchii antagoniști se contractă în același timp ca să miște articulația.", a: false, e: "Când unul se contractă, celălalt se relaxează; au efecte opuse."}
+- {id: "ar-7", at: final, sec: parghii, t: match, q: "La pârghia de la cot, potrivește elementul cu ce îl reprezintă.", pairs: [["punctul de sprijin", "articulația cotului"], ["forța activă", "mușchiul biceps"], ["forța rezistentă", "oasele antebrațului și mâinii"]], e: "S = articulația, F = mușchiul, R = oasele cu greutatea."}
+- {id: "ar-8", at: final, sec: tipuri, t: mcq, q: "Fontanelele sunt:", o: ["discuri dintre vertebre", "spații membranoase ale craniului nou-născutului", "cartilaje din genunchi", "mușchi ai feței"], a: 1, e: "Fontanelele permit creșterea craniului și a encefalului; apoi se închid."}

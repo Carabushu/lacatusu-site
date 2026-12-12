@@ -1,0 +1,132 @@
+slug: integrarea
+titlu: "Integrarea funcțiilor de relație"
+eticheta: "Biologie · Unitatea 5 · Lecția 6 din 7"
+intrebare: "Ce se întâmplă în corpul tău în secunda în care te sperii?"
+intro: "Ochii văd, creierul decide, glandele trimit hormoni, mușchii trag de oase. Toate funcțiile de relație pe care le-ai învățat lucrează ca o echipă. Frica este cel mai bun exemplu."
+durata: cam 25 de minute
+descriere: "Integrarea funcțiilor de relație, pentru clasa a VII-a: rolul sistemului nervos, al sistemului endocrin, al organelor de simț și al sistemului locomotor, sensibilitatea și mișcarea, frica și reacția de luptă sau fugi."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Schemă în cerc: ochi, creier, glandă și picior care aleargă, legate prin săgeți">
+  <g fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="3">
+  <circle cx="200" cy="80" r="44"/><circle cx="320" cy="200" r="44"/><circle cx="200" cy="320" r="44"/><circle cx="80" cy="200" r="44"/>
+  </g>
+  <g fill="none" stroke="#ffd166" stroke-width="5" stroke-linecap="round">
+  <path d="M244 92 C290 110 310 140 316 156"/><path d="M308 244 C290 290 260 310 244 314"/><path d="M156 312 C110 296 92 270 86 244"/><path d="M92 156 C110 110 140 92 156 86"/>
+  </g>
+  <g fill="#fff" font-size="16" font-family="Georgia,serif" text-anchor="middle">
+  <text x="200" y="86">simț</text><text x="320" y="206">nervos</text><text x="200" y="326">mușchi</text><text x="80" y="206">hormoni</text>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Ai atins o farfurie fierbinte și ai tras mâna înainte să simți durerea. Cine a „decis” mișcarea?"
+  variante: "a) creierul, după ce s-a gândit · b) un reflex: o legătură directă prin măduva spinării, între receptor și mușchi · c) mușchiul singur, fără nervi"
+  raspuns: |
+    **b)** E un **reflex**. Impulsul de la receptorii pielii ajunge în măduva spinării și se întoarce direct la mușchi, foarte repede. Senzația de durere ajunge la creier puțin mai târziu. Alte mișcări, ca scrisul sau dansul, sunt coordonate de **creier**, care trimite impulsuri fiecărui mușchi.
+sectiuni:
+- id: echipa
+  titlu: "Echipa funcțiilor de relație"
+  toc: Echipa
+  md: |
+    **Funcțiile de relație** te țin în legătură permanentă cu mediul din jur. Le îndeplinesc: **sistemul nervos**, **sistemul endocrin**, **organele de simț**, **sistemul osos** și **sistemul muscular**. Împreună realizează două lucruri: **sensibilitatea** și **mișcarea**.
+
+    :::cards
+    **Sensibilitatea** e realizată de **organele de simț** și de **sistemul nervos**.
+    **Mișcarea** e realizată de **sistemul locomotor** (osos + muscular), comandat de sistemul nervos.
+    **Coordonarea** o fac **sistemul nervos** și **sistemul endocrin**, care adaptează organismul la condițiile de mediu.
+    :::
+
+    Fiecare membru al echipei are rolul lui:
+
+    :::chain
+    - **Organele de simț** pun corpul în legătură cu mediul. **Receptorii** transformă energia stimulilor în **impuls nervos**.
+    - Impulsul merge pe **fibre nervoase** la creier, în arii specifice, unde se formează **senzațiile**: vizuale, auditive, gustative, olfactive, tactile, dureroase, termice.
+    - **Sistemul nervos**, prin activitatea **reflexă**, răspunde la stimuli din afară și din interior: rapid (prompt) și pe scurtă durată.
+    - **Sistemul endocrin**, prin hormoni, are rol reglator, asemănător sistemului nervos vegetativ, dar răspunde **lent** și pe **durată lungă**. Activitatea glandelor e controlată de sistemul nervos prin **hipotalamus**.
+    - **Mușchii** (organe active) se contractă la semnale nervoase și trag de **oase** (organe pasive).
+    :::
+- id: locomotia
+  titlu: "Locomoția, comandată de nervi"
+  toc: Locomoția
+  md: |
+    **Locomoția** e rezultatul contracției mușchilor, pornită de **semnale nervoase**. Semnalele pot veni:
+
+    :::cards
+    **Dintr-un reflex** legătura directă dintre receptor și mușchi (tragi mâna de pe ceva fierbinte).
+    **De la creier** care trimite o serie de impulsuri prin rețeaua de nervi, ca fiecare mușchi să lucreze când trebuie (mersul, scrisul, dansul).
+    :::
+
+    Felul în care e organizat sistemul locomotor și coordonarea lui nervoasă îți permit **mișcări precise** și o deplasare **coordonată** în mediu. **Sănătatea** depinde de păstrarea întregă a tuturor organelor care realizează funcțiile de relație.
+
+    :::ro Primele filme științifice din lume, despre mers
+    <figure style="float:right;max-width:200px;margin:0 0 8px 14px"><img src="../img/marinescu-timbru.webp" alt="Timbru românesc albastru din 1962 cu portretul lui Gheorghe Marinescu" loading="lazy" style="width:100%;height:auto;border-radius:6px"><figcaption>Timbru din 1962 dedicat lui Gheorghe Marinescu (1863–1938). Poșta Română, domeniu public, prin <a href="https://commons.wikimedia.org/wiki/File:Gheorghe_Marinescu_(timbre_roumain).jpg">Wikimedia Commons</a>.</figcaption></figure>
+
+    Între **1898 și 1901**, medicul neurolog **Gheorghe Marinescu** a filmat, la clinica sa din București, pacienți cu **tulburări ale mersului**: oameni la care boli ale sistemului nervos stricaseră coordonarea mușchilor. Cele cinci filme ale lui sunt considerate printre **primele filme științifice din lume**. Marinescu le-a folosit ca să studieze, cadru cu cadru, cum lucrează împreună nervii și mușchii în locomoție.
+
+    :::
+- id: frica
+  titlu: "Frica: alarma corpului"
+  toc: Frica
+  md: |
+    **Frica** e o reacție care te ține în viață: corpul se pregătește să **lupte** sau să **fugă** înainte să apuci să te gândești. Când apare ceva neașteptat (un zgomot brusc, un șarpe pe potecă), informația ajunge întâi într-o zonă a creierului care leagă imagini, sunete și mirosuri de pericol. Dacă se potrivesc, creierul pornește reacția de **luptă sau fugi**. Între timp, alte părți ale creierului analizează ce se întâmplă de fapt.
+
+    Cine lucrează aici:
+
+    :::chain
+    - **Sistemul nervos vegetativ (autonom)** controlează activitățile pe care nu le comanzi conștient: respirația, digestia, bătăile inimii.
+    - Partea lui **simpatică** pornește reacția: **hipotalamusul**, prin sistemul nervos simpatic, face să se elibereze **adrenalina** și **noradrenalina** (din glandele suprarenale).
+    - Acești hormoni, împreună cu hormoni ai **hipofizei**, accelerează unele organe (inima, plămânii) și le opresc pe cele care nu te ajută să lupți sau să fugi (digestia).
+    :::
+
+    Unii cercetători vorbesc azi de patru variante: **îngheți** (stai nemișcat, sperând să nu fii văzut), **fugi**, **lupți** (doar dacă ești atacat) sau te **prefaci mort**.
+
+    [[lab frica]]
+
+    :::test
+    Reacția de luptă sau fugi a fost descrisă prima dată de **psihiatrul** Walter Cannon de la Harvard, în **1915**.
+    ---
+    Walter Cannon a fost **fiziolog**, nu psihiatru: a condus Departamentul de Fiziologie al Școlii de Medicină Harvard. Expresia „luptă sau fugi” a folosit-o în cartea lui din **1915** despre schimbările din corp în durere, foame, frică și furie. Anul și Harvardul sunt corecte.
+    :::
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Explică pe scurt mecanismul „luptă sau fugi”, folosind termeni științifici.
+
+    **Rezolvare:** Un stimul perceput ca periculos este transformat de **receptori** în **impuls nervos**, care ajunge la **creier**. **Hipotalamusul** activează **sistemul nervos simpatic**, care stimulează **glandele suprarenale** să elibereze **adrenalină** și noradrenalină. Acestea cresc **pulsul** și **frecvența respirației**, dilată **pupilele**, opresc **digestia** și trimit mai mult sânge la **mușchii scheletici**, care se pot contracta puternic: organismul e pregătit să lupte sau să fugă.
+    :::
+pe_scurt:
+- "Funcțiile de relație sunt îndeplinite de **sistemul nervos**, **sistemul endocrin**, **organele de simț**, **sistemul osos** și **sistemul muscular**; ele realizează **sensibilitatea** și **mișcarea**."
+- "**Receptorii** transformă energia stimulilor în **impuls nervos**; în creier se formează **senzațiile**."
+- "**Sistemul nervos** răspunde rapid și scurt (reflexe); **sistemul endocrin** răspunde lent și de lungă durată; glandele sunt controlate prin **hipotalamus**."
+- "**Locomoția** = contracția mușchilor (organe active) care mișcă oasele (organe pasive), la comanda unui reflex sau a creierului."
+- "**Frica** pornește reacția de **luptă sau fugi**: sistemul nervos **simpatic** și **adrenalina** cresc pulsul și respirația, dilată pupilele, opresc digestia, trimit sânge la mușchi."
+greseli:
+- ["Sistemul endocrin răspunde mai repede decât sistemul nervos.", "Sistemul nervos răspunde rapid și scurt; sistemul endocrin, lent și de lungă durată."]
+- ["Senzațiile se formează în organele de simț.", "Organele de simț primesc stimulii și formează impulsuri nervoase; senzațiile se formează în arii ale creierului."]
+- ["Când ți-e frică, digestia se accelerează.", "Digestia se oprește; energia și sângele merg la mușchi."]
+- ["Oasele sunt organele active ale mișcării.", "Mușchii sunt organele active; oasele sunt organele pasive."]
+glosar:
+- [funcții de relație, "funcțiile care leagă organismul de mediu: sensibilitatea și mișcarea"]
+- [receptor, "structură care transformă energia unui stimul în impuls nervos"]
+- [senzație, "ce simți (văz, auz, gust etc.), formată în arii ale creierului"]
+- [reflex, "răspuns automat la un stimul, prin legătura directă dintre receptor și mușchi"]
+- [sistem nervos vegetativ, "partea sistemului nervos care controlează organele interne, fără voia ta"]
+- [sistem nervos simpatic, "parte a sistemului vegetativ care pregătește corpul de efort și pornește reacția de luptă sau fugi"]
+- [adrenalină, "hormon al glandelor suprarenale, eliberat la frică și efort"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea V, lecția „Integrarea funcțiilor de relație” și articolul „Știința fricii” din manual."
+- "[Walter Bradford Cannon](https://en.wikipedia.org/wiki/Walter_Cannon) (Wikipedia, în engleză): fiziolog, șeful Departamentului de Fiziologie de la Harvard Medical School; a introdus expresia „fight or flight” în 1915."
+- "[Gheorghe Marinescu](https://en.wikipedia.org/wiki/Gheorghe_Marinescu) (Wikipedia, în engleză): cinci filme despre tulburări ale mersului și boli ale mușchilor, 1898–1901, considerate primele filme științifice."
+linkuri_subsol:
+- [locomotia-vertebrate.html, "Lecția anterioară: Locomoția la vertebrate"]
+- [locomotia.html, "Lecția următoare: Recapitulare"]
+intrebari:
+- {id: "fr-m1", at: echipa, sec: echipa, t: mcq, q: "Sensibilitatea este realizată de:", o: ["sistemul osos și cel muscular", "organele de simț și sistemul nervos", "doar glandele endocrine"], a: 1, e: "Organele de simț primesc stimulii, sistemul nervos îi transformă în senzații. Mișcarea o face sistemul locomotor."}
+- {id: "fr-m2", at: echipa, sec: echipa, t: tf, q: "Activitatea glandelor endocrine este controlată de sistemul nervos prin hipotalamus.", a: true, e: "Hipotalamusul e legătura dintre sistemul nervos și cel endocrin."}
+- {id: "fr-m3", at: locomotia, sec: locomotia, t: mcq, q: "Retragerea mâinii de pe un obiect fierbinte este:", o: ["un reflex", "o mișcare gândită îndelung", "un efect al hormonilor"], a: 0, e: "E un reflex: legătură directă între receptor și mușchi, prin măduva spinării."}
+- {id: "fr-m4", at: frica, sec: frica, t: mcq, q: "În reacția de luptă sau fugi, pupilele:", o: ["se micșorează", "se dilată", "nu se schimbă"], a: 1, e: "Pupilele se dilată ca să intre mai multă lumină și să vezi mai bine."}
+- {id: "fr-1", at: final, sec: echipa, t: mcq, q: "Receptorii au rolul de a:", o: ["contracta mușchii", "transforma energia stimulilor în impuls nervos", "produce hormoni", "forma senzațiile"], a: 1, e: "Receptorii transformă stimulii în impulsuri nervoase; senzațiile se formează în creier."}
+- {id: "fr-2", at: final, sec: echipa, t: tf, q: "Răspunsurile sistemului endocrin sunt rapide și de scurtă durată.", a: false, e: "Răspunsurile endocrine sunt lente și de lungă durată; cele nervoase sunt rapide și scurte."}
+- {id: "fr-3", at: final, sec: frica, t: mcq, q: "Ce se întâmplă cu digestia în reacția de luptă sau fugi?", o: ["se accelerează", "se oprește", "nu se schimbă", "se dublează"], a: 1, e: "Activitățile care nu ajută la luptă sau fugă se opresc, ca sângele să meargă la mușchi."}
+- {id: "fr-4", at: final, sec: frica, t: match, q: "Potrivește reacția la frică cu explicația ei.", pairs: [["crește pulsul", "mai mult sânge la mușchi"], ["transpirația", "corpul se răcește înainte de efort"], ["pielea de găină", "adrenalina contractă mușchii firelor de păr"], ["respirație mai rapidă", "mai mult oxigen în sânge"]], e: "Toate pregătesc corpul pentru un efort mare."}
+- {id: "fr-5", at: final, sec: frica, t: mcq, q: "Hormonii eliberați la frică de glandele suprarenale, sub comanda sistemului simpatic, sunt:", o: ["insulina și glucagonul", "adrenalina și noradrenalina", "oxitocina și vasopresina", "hormonii tiroidieni"], a: 1, e: "Adrenalina și noradrenalina accelerează inima și respirația."}
+- {id: "fr-6", at: final, sec: locomotia, t: tf, q: "Locomoția este rezultatul contracției mușchilor, stimulată de semnale nervoase.", a: true, e: "Mușchii se contractă la comanda nervilor (reflex sau creier) și trag de oase."}
+- {id: "fr-7", at: final, sec: echipa, t: mcq, q: "Mișcarea este asigurată de:", o: ["sistemul locomotor (osos și muscular)", "organele de simț", "glandele endocrine", "doar sistemul nervos"], a: 0, e: "Sistemul locomotor face mișcarea; sistemul nervos o comandă."}

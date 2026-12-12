@@ -1,0 +1,55 @@
+<div class="lab" id="lab-muschi">
+<h3>Laborator: harta mușchilor</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: ce mușchi face asta?</button></div>
+<div class="grid">
+<svg viewBox="0 0 240 470" role="img" aria-label="Corp omenesc văzut din față, cu principalii mușchi scheletici colorați; fiecare mușchi se poate atinge">
+<path d="M120 10 C98 10 90 28 92 48 C93 62 98 76 108 84 L108 100 C96 104 80 110 72 120 C62 130 60 150 58 170 L50 240 L46 300 L60 302 L66 244 L76 186 L82 262 L84 300 L88 380 L92 450 L112 452 L116 380 L120 310 L124 380 L128 452 L148 450 L152 380 L156 300 L158 262 L164 186 L174 244 L180 302 L194 300 L190 240 L182 170 C180 150 178 130 168 120 C160 110 144 104 132 100 L132 84 C142 76 147 62 148 48 C150 28 142 10 120 10Z" fill="#fde8e0" stroke="#c9a08f" stroke-width="2"/>
+<g class="m" stroke="#7a1d1d" stroke-width="1.5" stroke-linejoin="round"></g>
+</svg>
+<div>
+<div class="out" aria-live="polite"></div>
+<p class="scor" style="font-size:14px;color:var(--mute);margin:8px 0 0"></p>
+</div>
+</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Desen simplificat, din față. Mușchii din spate (marele dorsal, fesierii, tendonul lui Ahile) nu se văd aici; tricepsul apare doar pe marginea brațului.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-muschi'), g = lab.querySelector('.m'), out = lab.querySelector('.out'), sc = lab.querySelector('.scor');
+const mir = s => s.replace(/([MLCQZ])?\s*(\d+(?:\.\d+)?)[ ,](\d+(?:\.\d+)?)/g, (m, c, x, y) => (c || ' ') + (240 - x) + ' ' + y);
+const both = d => `<path d="${d}"/><path d="${mir(d)}"/>`;
+const M = [
+ ['frontal', 'mușchiul frontal', 'mușchii capului (mimicii)', 'Încrețește fruntea și ridică sprâncenele: e un <b>mușchi al mimicii</b>, care dă expresia feței.', '#e76f51', '<path d="M100 22 C110 14 130 14 140 22 L142 36 L98 36Z"/>'],
+ ['orbochi', 'mușchii orbiculari ai ochilor', 'mușchii capului (mimicii)', 'Inele de mușchi în jurul ochilor: <b>închid pleoapele</b> (clipești, mijești ochii).', '#f4a261', '<path fill-rule="evenodd" d="M98 46 a10 8 0 1 0 20 0 a10 8 0 1 0 -20 0Z M103 46 a5 4 0 1 0 10 0 a5 4 0 1 0 -10 0Z"/><path fill-rule="evenodd" d="M122 46 a10 8 0 1 0 20 0 a10 8 0 1 0 -20 0Z M127 46 a5 4 0 1 0 10 0 a5 4 0 1 0 -10 0Z"/>'],
+ ['orbgura', 'mușchiul orbicular al gurii', 'mușchii capului (mimicii)', 'Inel în jurul buzelor: <b>închide gura</b> și îți permite să fluieri sau să țuguiești buzele.', '#f4a261', '<path fill-rule="evenodd" d="M106 68 a14 7 0 1 0 28 0 a14 7 0 1 0 -28 0Z M112 68 a8 3 0 1 0 16 0 a8 3 0 1 0 -16 0Z"/>'],
+ ['masticator', 'mușchii masticatori', 'mușchii capului', 'Pe obraji și pe tâmple: mișcă <b>mandibula</b> când mesteci.', '#e76f51', both('M94 52 L102 56 L104 76 L98 78 C94 70 93 60 94 52Z')],
+ ['scm', 'sternocleidomastoidianul', 'mușchii gâtului', 'Cel mai lung mușchi al gâtului, de la ureche până la stern și claviculă. <b>Înclină, rotește și apleacă capul</b>.', '#d62828', both('M106 84 L112 86 L119 124 L113 124Z')],
+ ['trapez', 'trapezul', 'mușchii spatelui și ai cefei', 'Mare, în formă de romb, pe spate și pe ceafă; din față se vede doar marginea de deasupra umerilor. Ridică umerii și ține capul drept.', '#9d0208', both('M108 100 L112 104 L88 122 L80 120Z')],
+ ['deltoid', 'deltoidul', 'mușchii centurii scapulare (umărului)', 'Acoperă umărul ca o epoletă. <b>Ridică brațul</b> lateral.', '#e63946', both('M84 120 C70 120 62 132 62 150 L70 160 L82 138Z')],
+ ['pectoral', 'marele pectoral', 'mușchii toracelui', 'Mușchiul mare al pieptului. Duce brațul înainte și spre corp (îl folosești la flotări). Între coaste sunt mușchii <b>intercostali</b>, care ajută la respirație.', '#c1121f', both('M118 126 L86 128 L80 142 C88 168 108 172 118 168Z')],
+ ['drept', 'dreptul abdominal', 'mușchii abdomenului', 'Două benzi verticale pe burtă („pătrățelele”). Mușchii abdominali participă la <b>expirație</b>, la defecație și la micțiune și țin trunchiul drept.', '#e5383b', '<path d="M106 176 L119 174 L119 262 L108 258Z M121 174 L134 176 L132 258 L121 262Z"/><path d="M107 196 L133 196 M107 216 L133 216 M107 236 L133 236" fill="none"/>'],
+ ['oblic', 'oblicul abdominal', 'mușchii abdomenului', 'Pe laturile abdomenului, cu fibre oblice. Răsucește și îndoaie trunchiul lateral.', '#ff758f', both('M104 176 L84 168 L80 206 L84 250 L106 256Z')],
+ ['biceps', 'bicepsul brahial', 'mușchii brațului', 'Pe fața din față a brațului. Prin contracție <b>îndoaie (flexează) antebrațul</b> pe braț.', '#d00000', both('M72 158 L82 146 L80 206 L72 214 C68 194 68 172 72 158Z')],
+ ['triceps', 'tricepsul brahial', 'mușchii brațului', 'Pe fața din spate a brațului (aici se vede doar marginea). <b>Întinde (extinde) antebrațul</b>. E antagonistul bicepsului.', '#6a040f', both('M62 152 L70 160 C66 180 66 198 70 214 L62 210 C58 190 58 168 62 152Z')],
+ ['antebrat', 'flexorii și extensorii antebrațului', 'mușchii antebrațului', 'Mișcă <b>mâna și degetele</b>: flexorii le îndoaie, extensorii le întind. Tendoanele lor se văd pe dosul mâinii când întinzi degetele.', '#f28482', both('M62 216 L76 214 L72 246 L64 298 L54 298 L56 250Z')],
+ ['croitor', 'croitorul', 'mușchii coapsei', '<b>Cel mai lung mușchi din corp</b>: traversează coapsa în diagonală, de la bazin până sub genunchi. Te ajută să stai „turcește”.', '#ffb703', both('M82 266 L90 264 L114 376 L106 378Z')],
+ ['cvadriceps', 'cvadricepsul femural', 'mușchii coapsei', 'Mușchiul mare din fața coapsei, cu patru capete. <b>Întinde gamba</b> (lovești mingea, urci scări).', '#e85d04', both('M86 270 L84 300 C84 330 90 360 98 376 L106 376 L90 266Z') + both('M94 284 L113 372 C116 352 116 320 114 300 C110 288 102 282 94 284Z')],
+ ['gamba', 'flexorii și extensorii gambei', 'mușchii gambei', 'Mișcă <b>piciorul</b>: extensorii (în față) ridică vârful, flexorii (în spate, „pulpa”) te ridică pe vârfuri. Pulpa se prinde de călcâi prin <b>tendonul lui Ahile</b>.', '#f48c06', both('M92 392 L112 390 L112 430 L98 444 C92 428 90 410 92 392Z')]
+];
+g.innerHTML = M.map(m => `<g class="zone" data-id="${m[0]}" tabindex="0" role="button" aria-label="${m[1]}" fill="${m[4]}">${m[5]}</g>`).join('');
+const info = m => `<b style="font-size:17px">${m[1]}</b><br><span style="color:var(--mute)">${m[2]}</span><br>${m[3]}`;
+const light = id => g.querySelectorAll('.zone').forEach(z => { z.style.opacity = id && z.dataset.id !== id ? '.35' : ''; z.style.strokeWidth = z.dataset.id === id ? '3' : ''; });
+let mode = 'ex', goal = null, round = 0, score = 0, first = true, order = [];
+const Q = [['biceps', 'îndoaie antebrațul pe braț'], ['triceps', 'întinde antebrațul'], ['croitor', 'este cel mai lung mușchi din corp'], ['scm', 'înclină și rotește capul'], ['orbochi', 'închide pleoapele'], ['orbgura', 'închide gura'], ['deltoid', 'ridică brațul lateral, de la umăr'], ['cvadriceps', 'întinde gamba când lovești mingea'], ['drept', 'ajută la expirație și ține trunchiul drept'], ['frontal', 'încrețește fruntea'], ['masticator', 'mișcă mandibula când mesteci']];
+const ask = () => { if (round >= 6) { out.innerHTML = `<b>Gata! ${score} din 6 din prima încercare.</b> Apasă din nou „Provocare” pentru alte întrebări.`; goal = null; return; } goal = order[round]; out.innerHTML = `<b>Întrebarea ${round + 1} din 6:</b> atinge mușchiul care <b>${goal[1]}</b>.`; };
+const pick = id => { const m = M.find(x => x[0] === id); light(id);
+  if (mode === 'ex' || !goal) { out.innerHTML = info(m); return; }
+  if (id === goal[0]) { if (first) score++; first = true; out.innerHTML = '<span style="color:var(--good)">✔ Corect!</span> ' + info(m); round++; sc.textContent = `Scor: ${score}`; setTimeout(ask, 2400); }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Ai atins: ${m[1]}.</span> Caută mușchiul care <b>${goal[1]}</b>.`; } };
+g.querySelectorAll('.zone').forEach(z => { z.addEventListener('click', () => pick(z.dataset.id)); z.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(z.dataset.id); } }); });
+const start = 'Atinge un mușchi colorat ca să afli cum se numește, din ce grupă face parte și ce mișcare produce.';
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m; lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); light(null); sc.textContent = '';
+  if (mode === 'joc') { order = Q.slice().sort(() => Math.random() - 0.5); round = 0; score = 0; first = true; ask(); } else out.innerHTML = start; }));
+out.innerHTML = start;
+}
+</script>

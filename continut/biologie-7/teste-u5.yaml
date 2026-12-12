@@ -1,0 +1,254 @@
+# Banca testelor recapitulative pentru Unitatea 5. Model: continut/MODEL-teste.yaml
+# Id-urile nu se schimbă niciodată. Întrebările sunt scrise după testul de evaluare din manual (pag. 80) și aplicațiile lecțiilor, nu copiate.
+unitate: 5
+timp: 30
+nr_teste: 10
+intrebari:
+
+# ---------- I. Alege varianta corectă (mcq) ----------
+- {id: r5-a01, t: mcq, lectie: oasele, sec: tipuri, q: "Este un os lung:", o: ["omoplatul", "humerusul", "vertebra toracală", "sternul"], a: 1, e: "Humerusul are lungimea mult mai mare decât celelalte dimensiuni. Omoplatul și sternul sunt late, vertebra toracală e scurtă."}
+- {id: r5-a02, t: mcq, lectie: oasele, sec: tipuri, q: "Este un os lat:", o: ["femurul", "carpienele", "omoplatul", "tibia"], a: 2, e: "Omoplatul e subțire, ca o placă. Femurul și tibia sunt lungi, carpienele scurte."}
+- {id: r5-a03, t: mcq, lectie: oasele, sec: compozitie, q: "Duritatea oaselor este dată de:", o: ["oseină", "sărurile de calciu și fosfor", "apă", "măduva galbenă"], a: 1, e: "Sărurile minerale dau duritate; oseina dă flexibilitate."}
+- {id: r5-a04, t: mcq, lectie: oasele, sec: structura, q: "Măduva roșie osoasă:", o: ["se află în țesutul osos compact", "produce celulele sângelui", "conține mai ales celule cu grăsime", "apare doar la adulți"], a: 1, e: "Măduva roșie, din țesutul spongios, produce celulele sângelui. Măduva galbenă, cu grăsime, apare la adulți."}
+- {id: r5-a05, t: mcq, lectie: oasele, sec: scheletul, q: "Centura pelviană este formată din:", o: ["omoplat și claviculă", "ilion, ischion și pubis", "femur și tibie", "sacrum și coccis"], a: 1, e: "Ilionul, ischionul și pubisul leagă membrul inferior de trunchi. Omoplatul și clavicula formează centura scapulară."}
+- {id: r5-a06, t: mcq, lectie: oasele, sec: scheletul, q: "Cel mai lung os din corpul omului este:", o: ["humerusul", "tibia", "femurul", "fibula"], a: 2, e: "Femurul, osul coapsei, e cel mai lung os."}
+- {id: r5-a07, t: mcq, lectie: oasele, sec: roluri, q: "Encefalul este protejat de:", o: ["cutia toracică", "canalul vertebral", "cutia craniană", "bazin"], a: 2, e: "Encefalul stă în cutia craniană; măduva spinării în canalul vertebral; inima și plămânii în cutia toracică."}
+- {id: r5-a08, t: mcq, lectie: muschii, sec: proprietati, q: "Proprietatea mușchiului de a se scurta și a se îngroșa la un excitant este:", o: ["excitabilitatea", "contractilitatea", "extensibilitatea", "elasticitatea"], a: 1, e: "Contractilitatea: mușchiul își schimbă forma, devine mai scurt și mai gros."}
+- {id: r5-a09, t: mcq, lectie: muschii, sec: grupe, q: "Cel mai lung mușchi din organism este:", o: ["bicepsul brahial", "sternocleidomastoidianul", "croitorul", "deltoidul"], a: 2, e: "Croitorul traversează coapsa în diagonală. Sternocleidomastoidianul e cel mai lung mușchi al gâtului."}
+- {id: r5-a10, t: mcq, lectie: muschii, sec: grupe, q: "Mușchii mimicii:", o: ["mișcă mandibula la mestecat", "dau expresia feței", "înclină capul", "ridică brațul"], a: 1, e: "Mușchii mimicii (frontalul, orbicularii) dau expresia feței; masticatorii mișcă mandibula."}
+- {id: r5-a11, t: mcq, lectie: muschii, sec: tipuri, q: "Miocardul este:", o: ["un mușchi neted", "mușchiul striat de tip cardiac", "un mușchi scheletic al toracelui", "un tendon"], a: 1, e: "Miocardul, mușchiul inimii, e striat de tip cardiac."}
+- {id: r5-a12, t: mcq, lectie: muschii, sec: alcatuire, q: "Tendoanele sunt alcătuite din:", o: ["țesut muscular neted", "țesut conjunctiv fibros", "țesut osos spongios", "țesut nervos"], a: 1, e: "Tendoanele, albe-sidefii, sunt din țesut conjunctiv fibros."}
+- {id: r5-a13, t: mcq, lectie: articulatiile, sec: tipuri, q: "Articulațiile mobile se întâlnesc la:", o: ["oasele cutiei craniene", "corpurile vertebrelor", "umăr, cot și genunchi", "sacrum"], a: 2, e: "Umărul, cotul și genunchiul sunt articulații mobile; craniul are articulații fixe; vertebrele, semimobile."}
+- {id: r5-a14, t: mcq, lectie: articulatiile, sec: parghii, q: "Pârghia de ordinul al III-lea:", o: ["are punctul de sprijin la mijloc", "apare la ridicarea pe vârfuri", "are forța între punctul de sprijin și rezistență", "ține capul în echilibru"], a: 2, e: "La ordinul III forța e la mijloc (cotul, greutate în palmă)."}
+- {id: r5-a15, t: mcq, lectie: articulatiile, sec: mobila, q: "Ce împiedică ieșirea oaselor din articulația mobilă?", o: ["capsula articulară și ligamentele", "discul intervertebral", "fontanelele", "măduva roșie"], a: 0, e: "Capsula ține oasele în contact, iar ligamentele le țin în poziția corectă."}
+- {id: r5-a16, t: mcq, lectie: igiena-locomotor, sec: miscarea, q: "Accentuarea curburii toracale a coloanei vertebrale se numește:", o: ["lordoză", "scolioză", "cifoză", "luxație"], a: 2, e: "Cifoza privește curbura toracală; lordoza, curbura lombară; scolioza e laterală."}
+- {id: r5-a17, t: mcq, lectie: igiena-locomotor, sec: accidente, q: "Fractura deschisă se recunoaște prin:", o: ["osul rămâne în articulație și apare o vânătaie", "un capăt al osului iese prin mușchi și piele", "ligamentele se întind forțat", "mușchiul obosește"], a: 1, e: "La fractura deschisă osul străpunge pielea și apare hemoragia."}
+- {id: r5-a18, t: mcq, lectie: igiena-locomotor, sec: reguli, q: "Vitamina D:", o: ["se formează în piele sub acțiunea razelor solare", "dizolvă calciul din oase", "produce celulele sângelui", "provoacă scolioză"], a: 0, e: "Vitamina D se face în piele la soare și ajută la fixarea calciului în oase."}
+- {id: r5-a19, t: mcq, lectie: locomotia-vertebrate, sec: acvatic, q: "Vezica înotătoare a peștilor:", o: ["propulsează corpul înainte", "permite deplasarea la diferite adâncimi", "ajută la respirația pe uscat", "dă direcția de înot"], a: 1, e: "Vezica înotătoare schimbă densitatea corpului. Propulsia o face înotătoarea codală."}
+- {id: r5-a20, t: mcq, lectie: locomotia-vertebrate, sec: terestru, q: "Mamiferele care calcă doar pe degete au mers:", o: ["plantigrad", "digitigrad", "unguligrad", "pneumatic"], a: 1, e: "Digitigrad: pisica, câinele, leopardul."}
+- {id: r5-a21, t: mcq, lectie: locomotia-vertebrate, sec: aerian, q: "Carena sternală este o adaptare la:", o: ["înot", "târâre", "zbor", "salt"], a: 2, e: "Pe carena sternală se prind mușchii pectorali care mișcă aripile."}
+- {id: r5-a22, t: mcq, lectie: integrarea, sec: echipa, q: "Senzațiile de văz, auz sau gust se formează:", o: ["în receptori", "în arii specifice ale creierului", "în mușchi", "în glandele endocrine"], a: 1, e: "Receptorii formează impulsul nervos; senzația apare în arii ale creierului."}
+- {id: r5-a23, t: mcq, lectie: integrarea, sec: frica, q: "În reacția de luptă sau fugi, glandele suprarenale eliberează:", o: ["insulină", "adrenalină", "hormon de creștere", "oxitocină"], a: 1, e: "Adrenalina (și noradrenalina) accelerează inima și respirația."}
+
+# ---------- II. Adevărat / Fals (tf) ----------
+- {id: r5-b01, t: tf, lectie: oasele, sec: compozitie, q: "Oasele sunt organe vii, pentru că au vase de sânge și nervi.", a: true, e: "Vasele de sânge și nervii arată că oasele sunt vii."}
+- {id: r5-b02, t: tf, lectie: oasele, sec: scheletul, q: "Coastele, sternul și vertebrele lombare formează cutia toracică.", a: false, e: "Corect: coastele, sternul și vertebrele toracale formează cutia toracică."}
+- {id: r5-b03, t: tf, lectie: oasele, sec: compozitie, q: "Oseina dă oaselor duritate.", a: false, e: "Corect: oseina dă oaselor flexibilitate; sărurile de calciu și fosfor dau duritate."}
+- {id: r5-b04, t: tf, lectie: oasele, sec: structura, q: "Oasele lungi cresc în lungime până pe la 20–25 de ani.", a: true, e: "Așa scrie în manual; în grosime cresc aproape toată viața."}
+- {id: r5-b05, t: tf, lectie: oasele, sec: scheletul, q: "Mandibula este singurul os mobil al craniului.", a: true, e: "Mandibula se mișcă la mestecat și vorbit."}
+- {id: r5-b06, t: tf, lectie: muschii, sec: grupe, q: "Mușchii scheletici reprezintă peste 40% din greutatea corpului.", a: true, e: "Manualul: mușchii scheletici reprezintă cam 40% din greutatea corpului."}
+- {id: r5-b07, t: tf, lectie: muschii, sec: tipuri, q: "Mușchii netezi au contracții voluntare și de scurtă durată.", a: false, e: "Corect: mușchii netezi au contracții involuntare, lente și de lungă durată."}
+- {id: r5-b08, t: tf, lectie: muschii, sec: proprietati, q: "Excitabilitatea este o proprietate comună mușchiului și neuronului.", a: true, e: "Amândoi răspund la stimuli."}
+- {id: r5-b09, t: tf, lectie: muschii, sec: proprietati, q: "La frig, tonusul muscular scade.", a: false, e: "Corect: la frig tonusul muscular crește și se produce căldură suplimentară."}
+- {id: r5-b10, t: tf, lectie: articulatiile, sec: tipuri, q: "Articulațiile dintre oasele cutiei craniene sunt semimobile.", a: false, e: "Corect: oasele cutiei craniene sunt unite prin articulații fixe (suturi)."}
+- {id: r5-b11, t: tf, lectie: articulatiile, sec: antagonisti, q: "Bicepsul produce flexia antebrațului, iar tricepsul extensia lui.", a: true, e: "Bicepsul (față) îndoaie, tricepsul (spate) întinde: mușchi antagoniști."}
+- {id: r5-b12, t: tf, lectie: articulatiile, sec: parghii, q: "Pârghiile de ordinul I sunt cele mai răspândite în organism.", a: false, e: "Corect: pârghiile de ordinul III sunt cele mai răspândite."}
+- {id: r5-b13, t: tf, lectie: igiena-locomotor, sec: accidente, q: "La entorsă, capetele osoase ies din articulație.", a: false, e: "Corect: la luxație ies capetele osoase din articulație; la entorsă osul rămâne la locul lui."}
+- {id: r5-b14, t: tf, lectie: igiena-locomotor, sec: miscarea, q: "Purtarea ghiozdanului într-o singură mână poate favoriza scolioza.", a: true, e: "De aceea e bine să porți ghiozdanul pe spate."}
+- {id: r5-b15, t: tf, lectie: locomotia-vertebrate, sec: terestru, q: "Calul are mers unguligrad.", a: true, e: "Calcă pe vârful degetului, protejat de copită."}
+- {id: r5-b16, t: tf, lectie: locomotia-vertebrate, sec: aerian, q: "Aripile liliacului sunt acoperite cu pene.", a: false, e: "Corect: aripile liliacului sunt pliuri subțiri ale pielii; penele sunt doar la păsări."}
+- {id: r5-b17, t: tf, lectie: integrarea, sec: echipa, q: "Sistemul endocrin răspunde lent, dar efectul durează mult.", a: true, e: "Sistemul nervos e rapid și scurt; cel endocrin, lent și de lungă durată."}
+
+# ---------- III. Completează (fill) ----------
+- id: r5-c01
+  t: fill
+  lectie: oasele
+  sec: compozitie
+  q: "Oasele conțin ___ apă și 80% substanță uscată. Substanța organică, numită ___, le dă flexibilitate."
+  a: ["20%", oseină]
+  o: ["20%", "65%", oseină, colagen dur]
+  e: "Osul: 20% apă, 80% substanță uscată; oseina e substanța organică."
+- id: r5-c02
+  t: fill
+  lectie: oasele
+  sec: structura
+  q: "La oasele lungi, țesutul osos spongios se află în ___ osului, iar măduva roșie produce ___."
+  a: [capetele, celulele sângelui]
+  o: [capetele, mijlocul, celulele sângelui, hormoni]
+  e: "Spongiosul e în capetele oaselor lungi; măduva roșie produce celulele sângelui."
+- id: r5-c03
+  t: fill
+  lectie: muschii
+  sec: alcatuire
+  q: "Mușchii se prind de oase prin ___, alcătuite din țesut conjunctiv ___."
+  a: [tendoane, fibros]
+  o: [tendoane, ligamente, fibros, osos spongios]
+  e: "Tendoanele, din țesut conjunctiv fibros, prind mușchii de oase."
+- id: r5-c04
+  t: fill
+  lectie: muschii
+  sec: proprietati
+  q: "Proprietatea mușchiului de a se întinde se numește ___, iar cea de a reveni la lungimea inițială se numește ___."
+  a: [extensibilitate, elasticitate]
+  o: [extensibilitate, elasticitate, excitabilitate, contractilitate]
+  e: "Extensibilitatea = se întinde; elasticitatea = revine."
+- id: r5-c05
+  t: fill
+  lectie: articulatiile
+  sec: parghii
+  q: "La pârghia de ordinul I, la mijloc se află ___, iar la pârghia de ordinul II se află ___."
+  a: [punctul de sprijin, rezistența]
+  o: [punctul de sprijin, rezistența, forța]
+  e: "SRF = 1, 2, 3: S la ordinul I, R la ordinul II, F la ordinul III."
+- id: r5-c06
+  t: fill
+  lectie: articulatiile
+  sec: tipuri
+  q: "Între corpurile vertebrelor se află articulații ___, care au un ___."
+  a: [semimobile, disc intervertebral]
+  o: [semimobile, fixe, disc intervertebral, menisc]
+  e: "Articulațiile semimobile dintre vertebre au disc intervertebral; meniscul e în genunchi."
+- id: r5-c07
+  t: fill
+  lectie: igiena-locomotor
+  sec: accidente
+  q: "Fisura sau ruperea unui os se numește ___. Dacă osul iese prin piele, ea este ___."
+  a: [fractură, deschisă]
+  o: [fractură, luxație, deschisă, închisă]
+  e: "Fractura deschisă: osul iese prin mușchi și piele."
+- id: r5-c08
+  t: fill
+  lectie: locomotia-vertebrate
+  sec: acvatic
+  q: "La broasca de lac, membrele ___ sunt lungi și au degetele unite de o ___."
+  a: [posterioare, membrană interdigitală]
+  o: [posterioare, anterioare, membrană interdigitală, copită]
+  e: "Membrele posterioare, lungi, în Z, au membrană interdigitală."
+- id: r5-c09
+  t: fill
+  lectie: locomotia-vertebrate
+  sec: aerian
+  q: "La păsări, oasele umplute cu aer se numesc oase ___, iar mușchii pectorali se prind pe ___."
+  a: [pneumatice, carena sternală]
+  o: [pneumatice, compacte, carena sternală, coadă]
+  e: "Sacii aerieni umplu oasele cu aer; carena sternală susține mușchii pectorali."
+
+# ---------- IV. Asociere (match) ----------
+- id: r5-d01
+  t: match
+  lectie: oasele
+  sec: scheletul
+  q: "Asociază osul cu segmentul corpului căruia îi aparține."
+  coloane: [Os, Segment]
+  pairs:
+  - [falangă, mână sau picior]
+  - [humerus, braț]
+  - [fibulă, gambă]
+  - [frontal, craniu]
+  extra: [antebraț]
+  e: "Falangele sunt în degete, humerusul în braț, fibula (peroneul) în gambă, frontalul în craniu. Antebrațul are radiusul și ulna."
+- id: r5-d02
+  t: match
+  lectie: oasele
+  sec: tipuri
+  q: "Asociază tipul de os cu exemplul."
+  coloane: [Tip, Exemplu]
+  pairs:
+  - [os lung, femur]
+  - [os lat, stern]
+  - [os scurt, vertebră toracală]
+  extra: [disc intervertebral]
+  e: "Discul intervertebral nu e un os, ci cartilaj între vertebre."
+- id: r5-d03
+  t: match
+  lectie: muschii
+  sec: grupe
+  q: "Asociază zona corpului cu un mușchi al ei."
+  coloane: [Zona, Mușchiul]
+  pairs:
+  - [umăr, deltoid]
+  - [braț, biceps]
+  - [coapsă, croitor]
+  - [gât, sternocleidomastoidian]
+  extra: [trapez – în antebraț]
+  e: "Trapezul e pe spate și ceafă, nu în antebraț."
+- id: r5-d04
+  t: match
+  lectie: muschii
+  sec: tipuri
+  q: "Asociază tipul de mușchi cu caracteristica lui."
+  coloane: [Mușchi, Caracteristică]
+  pairs:
+  - [striat scheletic, contracții voluntare și rapide]
+  - [neted, contracții involuntare și lente]
+  - [cardiac, formează miocardul]
+  extra: [nu are nuclei]
+  e: "Toate fibrele musculare au nuclei: cele striate mulți, cele netede unul."
+- id: r5-d05
+  t: match
+  lectie: articulatiile
+  sec: parghii
+  q: "Asociază tipul de pârghie cu exemplul din corp."
+  coloane: [Pârghie, Exemplu]
+  pairs:
+  - [ordinul I, capul pe coloana vertebrală]
+  - [ordinul II, ridicarea pe vârfuri]
+  - [ordinul III, ridicarea unei greutăți în palmă]
+  e: "Ce e la mijloc: S (I), R (II), F (III)."
+- id: r5-d06
+  t: match
+  lectie: igiena-locomotor
+  sec: accidente
+  q: "Asociază afecțiunea cu descrierea ei."
+  coloane: [Afecțiune, Descriere]
+  pairs:
+  - [entorsă, ligamente întinse forțat; osul rămâne în articulație]
+  - [luxație, capetele osoase ies din articulație]
+  - [fractură, fisura sau ruperea osului]
+  - [scolioză, deviere laterală a coloanei]
+  e: "Vezi tabelul din lecția despre igienă."
+- id: r5-d07
+  t: match
+  lectie: locomotia-vertebrate
+  sec: terestru
+  q: "Asociază tipul de mers cu animalul."
+  coloane: [Mers, Animal]
+  pairs:
+  - [plantigrad, urs]
+  - [digitigrad, pisică]
+  - [unguligrad, porc]
+  extra: [șarpe]
+  e: "Șarpele nu are membre; se târăște."
+- id: r5-d08
+  t: match
+  lectie: integrarea
+  sec: frica
+  q: "Asociază reacția la frică cu rolul ei."
+  coloane: [Reacție, Rol]
+  pairs:
+  - [pupile dilatate, vezi mai bine]
+  - [puls crescut, mai mult sânge la mușchi]
+  - [digestie oprită, energia merge la mușchi]
+  e: "Toate pregătesc corpul să lupte sau să fugă."
+
+# ---------- V. Aplicații ----------
+- {id: r5-e01, t: num, aplicatie: true, lectie: oasele, sec: scheletul, q: "Scheletul reprezintă 20% din greutatea corpului, iar oasele conțin 20% apă. Câtă apă este în scheletul unei persoane de 70 kg?", a: 2.8, tol: 0.01, u: kg, e: "Scheletul: 20% din 70 = 14 kg. Apa: 20% din 14 = 2,8 kg."}
+- {id: r5-e02, t: num, aplicatie: true, lectie: locomotia, sec: testul, q: "O persoană are 50 kg; scheletul reprezintă 20% din greutatea corpului, iar oasele au 80% substanță uscată, din care 35% organică. Câtă substanță organică este în schelet?", a: 2.8, tol: 0.01, u: kg, e: "Scheletul: 10 kg. Substanța uscată: 80% din 10 = 8 kg. Organică: 35% din 8 = 2,8 kg."}
+- {id: r5-e03, t: num, aplicatie: true, lectie: locomotia, sec: testul, q: "O persoană are 80 kg; scheletul reprezintă 20% din greutatea corpului, oasele au 80% substanță uscată, iar sărurile minerale sunt 65% din substanța uscată. Câte kilograme de săruri minerale are scheletul?", a: 8.32, tol: 0.01, u: kg, e: "Scheletul: 16 kg. Substanța uscată: 80% din 16 = 12,8 kg. Săruri: 65% din 12,8 = 8,32 kg."}
+- {id: r5-e04, t: num, aplicatie: true, lectie: oasele, sec: scheletul, q: "Scheletul unui adolescent cântărește 9 kg. Oasele au 80% substanță uscată. Câte kilograme de substanță uscată are scheletul?", a: 7.2, tol: 0.01, u: kg, e: "80% din 9 kg = 9 × 80 : 100 = 7,2 kg."}
+- {id: r5-e05, t: mcq, aplicatie: true, lectie: igiena-locomotor, sec: reguli, q: "Într-o excursie pe munte, Ana alunecă și se lovește la genunchi. Are dureri locale și o vânătaie, fără deformare, iar oasele nu au ieșit din articulație. Ce a pățit și ce segmente sunt afectate?", o: ["luxație; braț și antebraț", "entorsă; coapsă și gambă", "fractură deschisă; gambă și picior", "entorsă; braț și antebraț"], a: 1, e: "Durere locală și echimoză, fără deformare: entorsă. Genunchiul unește coapsa (femurul) cu gamba (tibia)."}
+- {id: r5-e06, t: mcq, aplicatie: true, lectie: articulatiile, sec: parghii, q: "Ții un măr în palmă și îndoi cotul. Care sunt S, F și R în această pârghie?", o: ["S = mărul, F = cotul, R = bicepsul", "S = cotul, F = bicepsul, R = antebrațul cu mărul", "S = bicepsul, F = mărul, R = cotul", "S = umărul, F = tricepsul, R = cotul"], a: 1, e: "Articulația cotului e sprijinul, bicepsul e forța (la mijloc), antebrațul cu mărul e rezistența: ordinul III."}
+- id: r5-e07
+  t: match
+  aplicatie: true
+  lectie: locomotia-vertebrate
+  sec: aerian
+  q: "Delfinul și liliacul sunt mamifere cu locomoție diferită. Asociază fiecare cerință cu răspunsul ei."
+  coloane: [Cerința, Răspunsul]
+  pairs:
+  - [tipul de locomoție al delfinului, înot]
+  - [tipul de locomoție al liliacului, zbor]
+  - [o adaptare a delfinului, înotătoare codală orizontală]
+  - [o adaptare a liliacului, aripi din pliuri ale pielii]
+  extra: [aripi acoperite cu pene]
+  e: "Delfinul înoată (palete, coadă orizontală, corp pisciform); liliacul zboară (aripi din piele)."
+- id: r5-e08
+  t: fill
+  aplicatie: true
+  lectie: integrarea
+  sec: frica
+  q: "Auzi un zgomot brusc. ___ din ureche transformă sunetul în impuls nervos, creierul pornește sistemul nervos simpatic, iar glandele suprarenale eliberează ___."
+  a: [Receptorii, adrenalină]
+  o: [Receptorii, Mușchii, adrenalină, insulină]
+  e: "Receptorii formează impulsul nervos; adrenalina pregătește corpul de luptă sau fugă."
+- {id: r5-e09, t: num, aplicatie: true, lectie: oasele, sec: compozitie, q: "Substanța uscată a unui os cântărește 200 g, iar 65% din ea sunt săruri minerale. Câte grame de oseină și alte substanțe organice conține?", a: 70, tol: 0.5, u: g, e: "Organice: 100% − 65% = 35%. 35% din 200 g = 70 g."}
