@@ -1,0 +1,60 @@
+<div class="lab" id="lab-valenta">
+<h3>Laborator: citește valența din Tabelul periodic</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: ghicește valența</button></div>
+<div class="tg" style="display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin:10px 0"></div>
+<div class="tabs tr" style="margin-bottom:10px"></div>
+<div class="out" aria-live="polite"></div>
+<div class="tabs ans" style="margin-top:10px;display:none"></div>
+<p class="src" style="margin-bottom:0">Doar grupele principale din primele 4 perioade (fără bor) și câteva metale din grupele secundare cerute în manual. Valențele față de oxigen sunt cele din tabelul manualului.</p>
+</div>
+<script>
+{
+// [simbol, nume, grupa, perioada, valențe față de O (sau ale metalului), valența față de H]
+const E = [['H','hidrogen',1,1,'I','I'],['He','heliu',18,1,'',''],
+['Li','litiu',1,2,'I',''],['Be','beriliu',2,2,'II',''],null,['C','carbon',14,2,'IV, II','IV'],['N','azot',15,2,'V, IV, III, II, I','III'],['O','oxigen',16,2,'II','II'],['F','fluor',17,2,'I','I'],['Ne','neon',18,2,'',''],
+['Na','sodiu',1,3,'I',''],['Mg','magneziu',2,3,'II',''],['Al','aluminiu',13,3,'III',''],['Si','siliciu',14,3,'IV','IV'],['P','fosfor',15,3,'V, III','III'],['S','sulf',16,3,'VI, IV, II','II'],['Cl','clor',17,3,'VII, V, III, I','I'],['Ar','argon',18,3,'',''],
+['K','potasiu',1,4,'I',''],['Ca','calciu',2,4,'II',''],null,null,null,null,['Br','brom',17,4,'V, III, I','I'],['Kr','kripton',18,4,'','']];
+const TR = [['Ag','argint','I'],['Zn','zinc','II'],['Cu','cupru','I și II'],['Fe','fier','II și III']];
+const COLS = [1, 2, 13, 14, 15, 16, 17, 18], R = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII'];
+const lab = document.getElementById('lab-valenta'), tg = lab.querySelector('.tg'), tr = lab.querySelector('.tr'), out = lab.querySelector('.out'), ans = lab.querySelector('.ans');
+const metal = e => e[2] <= 2 && e[0] !== 'H' || e[2] === 13;
+let mode = 'ex', q = null, wins = 0, tries = 0;
+let html = COLS.map(g => `<div style="text-align:center;font-size:12px;color:var(--mute)">${g}</div>`).join('');
+for (let p = 1; p <= 4; p++) COLS.forEach(g => { const e = E.find(x => x && x[2] === g && x[3] === p);
+  html += e ? `<button data-s="${e[0]}" style="min-width:0;padding:6px 0;background:${e[2] === 18 ? 'var(--soft)' : metal(e) ? '#e8f0fb' : '#fdf0e6'}">${e[0]}</button>` : '<div></div>'; });
+tg.innerHTML = html;
+tr.innerHTML = '<span style="align-self:center;font-size:14px">Grupe secundare:</span>' + TR.map(t => `<button data-t="${t[0]}">${t[0]}</button>`).join('');
+function explain(e) {
+  const units = e[2] % 10, ve = e[2] === 18 ? 8 : (e[0] === 'H' ? 1 : units === 0 ? 8 : units);
+  let t = `<b>${e[0]}, ${e[1]}</b>: grupa ${e[2]}, perioada ${e[3]} → strat de valență: al ${e[3]}-lea, cu <b>${e[0] === 'He' ? 2 : ve} electroni de valență</b>.<br>`;
+  if (e[2] === 18) return t + 'Gaz nobil: are deja configurație stabilă și practic nu se combină.';
+  if (e[0] === 'H') return t + 'Hidrogenul pune în comun sau cedează 1 electron: <b>valența I</b>.';
+  if (metal(e)) return t + `Metal: cedează ${ve} electron${ve > 1 ? 'i' : ''}. Valența = cifra unităților din numărul grupei (${e[2]}) = <b>${e[4]}</b>.`;
+  t += `Nemetal. <b>Față de hidrogen</b> (și de metale): 18 − ${e[2]} = <b>${e[5]}</b>.<br><b>Față de oxigen</b>: ${e[4]}`;
+  if (['O', 'F'].includes(e[0])) t += ` (excepție: are o singură valență).`; else t += `; valența maximă = cifra unităților din numărul grupei (${R[units]}).`;
+  return t;
+}
+function pick(s) { lab.querySelectorAll('[data-s],[data-t]').forEach(b => b.setAttribute('aria-pressed', b.dataset.s === s || b.dataset.t === s)); }
+function ask() {
+  const pool = E.filter(e => e && e[2] !== 18), e = pool[Math.floor(Math.random() * pool.length)];
+  const vsH = !metal(e) && e[0] !== 'H' && (['O', 'F', 'Br'].includes(e[0]) || Math.random() < 0.7);
+  q = {e, vsH, right: vsH ? e[5] : (metal(e) || e[0] === 'H' ? e[4] : e[4].split(', ')[0])}; tries = 0;
+  out.innerHTML = `<b>Întrebarea ${wins + 1}:</b> ${metal(e) ? `ce valență are metalul <b>${e[1]} (${e[0]})</b>?` : vsH ? `ce valență are <b>${e[1]} (${e[0]})</b> față de hidrogen?` : e[0] === 'H' ? 'ce valență are <b>hidrogenul</b>?' : `care este valența maximă a lui <b>${e[1]} (${e[0]})</b> față de oxigen?`} Uită-te la grupă în tabel.`;
+  pick('');
+}
+ans.innerHTML = R.slice(1).map(r => `<button data-a="${r}">${r}</button>`).join('');
+ans.querySelectorAll('[data-a]').forEach(b => b.onclick = () => {
+  if (!q) return; const e = q.e;
+  if (b.dataset.a === q.right) { wins++; out.innerHTML = `<span style="color:var(--good)">✔ ${q.right}.</span> ${explain(e)}<div style="margin-top:8px"><button data-next>Următoarea</button></div>`; out.querySelector('[data-next]').onclick = ask; q = null; }
+  else { tries++; out.innerHTML += `<br><span style="color:var(--bad)">✘ Nu ${b.dataset.a}.</span> ${tries > 1 ? (metal(e) ? 'Metal: cifra unităților din numărul grupei (' + e[2] + ').' : q.vsH ? 'Față de H: 18 − ' + e[2] + '.' : 'Maxim față de O: cifra unităților din grupă (' + e[2] + ').') : 'Mai încearcă.'}`; }
+});
+tg.querySelectorAll('[data-s]').forEach(b => b.onclick = () => { if (mode === 'joc') return; pick(b.dataset.s); out.innerHTML = explain(E.find(x => x && x[0] === b.dataset.s)); });
+tr.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { if (mode === 'joc') return; const t = TR.find(x => x[0] === b.dataset.t); pick(t[0]); out.innerHTML = `<b>${t[0]}, ${t[1]}</b>: metal din grupele secundare. Valența nu se citește din grupă, ci se reține: <b>${t[2]}</b>.`; });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; ans.style.display = mode === 'joc' ? 'flex' : 'none'; tr.style.display = mode === 'joc' ? 'none' : 'flex';
+  if (mode === 'joc') { wins = 0; ask(); } else { pick('S'); out.innerHTML = explain(E.find(x => x && x[0] === 'S')); }
+}));
+pick('S'); out.innerHTML = 'Atinge un element din tabel. Albastru = metale, portocaliu = nemetale, gri = gaze nobile.<br>' + explain(E.find(x => x && x[0] === 'S'));
+}
+</script>

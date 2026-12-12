@@ -1,0 +1,65 @@
+<div class="lab" id="lab-compozitie">
+<h3>Laborator: din ce e făcută substanța?</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: calculează</button></div>
+<div class="tabs" data-k="s"></div>
+<svg viewBox="0 0 400 130" role="img" aria-label="Bară colorată împărțită după procentul de masă al fiecărui element"></svg>
+<div class="tabs p-ex"><span style="align-self:center">Masa probei:</span><button data-d="-1" aria-label="probă mai mică">−</button><b data-v="m" style="align-self:center;min-width:4em;text-align:center">100 g</b><button data-d="1" aria-label="probă mai mare">+</button></div>
+<div class="p-joc tabs" style="display:none"><input type="text" inputmode="decimal" aria-label="Răspunsul tău" style="font:inherit;width:8em;min-height:44px;padding:6px 10px;border-radius:8px;border:1px solid var(--line)"><button data-ok>Verifică</button></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Mase atomice rotunjite: H 1, C 12, N 14, O 16, Mg 24, Al 27, S 32, Ca 40, Fe 56, Cu 64. Procentele sunt rotunjite la o zecimală.</p>
+</div>
+<script>
+{
+const AT = {H: 1, C: 12, N: 14, O: 16, Mg: 24, Al: 27, S: 32, Ca: 40, Fe: 56, Cu: 64};
+const COL = {H: '#9aa5b1', C: '#333', N: '#4361ee', O: '#e63946', Mg: '#8ecae6', Al: '#adb5bd', S: '#e9c46a', Ca: '#90be6d', Fe: '#9c6644', Cu: '#d4a373'};
+const S = [['H₂O', [['H', 2], ['O', 1]], 'apă'], ['CO₂', [['C', 1], ['O', 2]], 'dioxid de carbon'], ['NH₃', [['N', 1], ['H', 3]], 'amoniac'], ['SO₃', [['S', 1], ['O', 3]], 'trioxid de sulf'], ['MgO', [['Mg', 1], ['O', 1]], 'oxid de magneziu'], ['CuO', [['Cu', 1], ['O', 1]], 'oxid de cupru (II)'], ['Fe₂O₃', [['Fe', 2], ['O', 3]], 'oxid de fier (III)'], ['Al₂S₃', [['Al', 2], ['S', 3]], 'sulfură de aluminiu'], ['CaCO₃', [['Ca', 1], ['C', 1], ['O', 3]], 'carbonat de calciu']];
+const lab = document.getElementById('lab-compozitie'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), inp = lab.querySelector('input');
+const f = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const M = s => s[1].reduce((t, [e, k]) => t + AT[e] * k, 0);
+let si = 7, mass = 100, mode = 'ex', q = null, wins = 0;
+function bar(s) {
+  const T = M(s); let x = 10, g = '';
+  s[1].forEach(([e, k]) => { const w = 380 * AT[e] * k / T;
+    g += `<rect x="${x}" y="30" width="${w}" height="46" fill="${COL[e]}" stroke="#fff" stroke-width="2"/>`;
+    if (w > 34) g += `<text x="${x + w / 2}" y="59" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">${e} ${f(100 * AT[e] * k / T)}%</text>`;
+    x += w; });
+  g += `<text x="10" y="20" font-size="15" fill="currentColor">${s[0]}: M = ${s[1].map(([e, k]) => (k > 1 ? k + '·' : '') + AT[e]).join(' + ')} = ${T} g/mol</text>`;
+  g += `<text x="10" y="105" font-size="14" fill="currentColor">raport atomic ${s[1].map(x => x[0]).join(' : ')} = ${s[1].map(x => x[1]).join(' : ')}</text>`;
+  svg.innerHTML = g;
+}
+function explore() {
+  const s = S[si], T = M(s), parts = s[1].map(([e, k]) => AT[e] * k), g = parts.reduce(gcd);
+  bar(s);
+  lab.querySelector('[data-v="m"]').textContent = mass + ' g';
+  out.innerHTML = `<b>${s[2]}, ${s[0]}</b><br><b>Raport atomic</b> ${s[1].map(x => x[0]).join(' : ')} = ${s[1].map(x => x[1]).join(' : ')} (din indici)<br><b>Raport de masă</b> ${s[1].map(x => x[0]).join(' : ')} = ${s[1].map(([e, k]) => (k > 1 ? k + '·' : '') + AT[e]).join(' : ')} = ${parts.join(' : ')}${g > 1 ? ' = ' + parts.map(p => p / g).join(' : ') : ''}<br><b>Compoziție procentuală</b>: ${s[1].map(([e, k]) => `${e} ${f(100 * AT[e] * k / T)}%`).join(', ')}<br><b>În ${mass} g</b> de ${s[0]}: ${s[1].map(([e, k]) => `${f(mass * AT[e] * k / T)} g ${e}`).join(', ')}<br><span style="color:var(--mute)">Pentru ${mass} g: ${T} g ${s[0]} … ${AT[s[1][0][0]] * s[1][0][1]} g ${s[1][0][0]}; ${mass} g ${s[0]} … x → x = ${mass} · ${AT[s[1][0][0]] * s[1][0][1]} / ${T}</span>`;
+}
+function tabs() {
+  lab.querySelector('[data-k="s"]').innerHTML = S.map((s, i) => `<button data-i="${i}" aria-pressed="${i === si}">${s[0]}</button>`).join('');
+  lab.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { if (mode === 'joc') return; si = +b.dataset.i; tabs(); explore(); });
+}
+function ask() {
+  si = Math.floor(Math.random() * S.length); tabs(); const s = S[si], T = M(s);
+  const [e, k] = s[1][Math.floor(Math.random() * s[1].length)], me = AT[e] * k, kind = Math.random() < 0.5 ? 0 : 1, c = [2, 3, 5, 10][Math.floor(Math.random() * 4)];
+  bar(s); svg.querySelectorAll('rect + text').forEach(t => t.remove());
+  inp.value = '';
+  q = kind === 0 ? {t: `Câte grame de <b>${e}</b> sunt în <b>${c * T} g</b> de ${s[2]} (${s[0]})?`, a: c * me, e: `M = ${T} g/mol; în ${T} g sunt ${me} g ${e}; în ${c * T} g sunt ${c} · ${me} = ${c * me} g.`}
+    : {t: `Ce masă de ${s[2]} (${s[0]}) conține <b>${c * me} g</b> de ${e}? (în grame)`, a: c * T, e: `În ${T} g de ${s[0]} sunt ${me} g ${e}. Pentru ${c * me} g ${e} trebuie ${c} · ${T} = ${c * T} g.`};
+  out.innerHTML = `<b>Problema ${wins + 1}:</b> ${q.t}<div class="fb" style="margin-top:6px"></div>`;
+}
+lab.querySelector('[data-ok]').onclick = () => {
+  if (!q) return; const v = parseFloat(inp.value.replace(',', '.').trim()), fb = out.querySelector('.fb');
+  if (isNaN(v)) { fb.textContent = 'Scrie un număr.'; return; }
+  if (Math.abs(v - q.a) < 0.05) { wins++; fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q.e} <button data-next>Altă problemă</button>`; fb.querySelector('[data-next]').onclick = ask; }
+  else fb.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> Calculează masa molară și câte grame din element sunt într-un mol, apoi fă regula de trei simplă.`;
+};
+const MASSES = [10, 50, 100, 150, 200, 500, 1000];
+lab.querySelectorAll('[data-d]').forEach(b => b.onclick = () => { const i = Math.max(0, Math.min(MASSES.length - 1, MASSES.indexOf(mass) + +b.dataset.d)); mass = MASSES[i]; explore(); });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; lab.querySelector('.p-ex').style.display = mode === 'ex' ? 'flex' : 'none'; lab.querySelector('.p-joc').style.display = mode === 'joc' ? 'flex' : 'none';
+  if (mode === 'joc') { wins = 0; ask(); } else explore();
+}));
+tabs(); explore();
+}
+</script>

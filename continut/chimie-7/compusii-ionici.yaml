@@ -1,0 +1,143 @@
+slug: compusii-ionici
+titlu: "Formarea compușilor ionici"
+eticheta: "Chimie · Unitatea 4 · Lecția 3 din 8"
+intrebare: "De ce sarea uscată nu aprinde becul, dar saramura da?"
+intro: "Sodiul dă un electron, clorul îl primește, iar ionii cu semne contrare se atrag: așa apare **sarea de bucătărie**, un **compus ionic**. Afli cum arată cristalul ei și de ce conduce curentul doar dizolvată sau topită."
+durata: cam 25 de minute
+descriere: "Formarea compușilor ionici pentru clasa a VII-a: transferul de electroni de la sodiu la clor, atracția electrostatică, cristalul de clorură de sodiu, cationi și anioni, electroliți, conductibilitatea saramurii."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Rețea de ioni de sodiu și de clor, așezați alternativ, ca într-un cristal de sare">
+  <g stroke="rgba(255,255,255,.45)" stroke-width="2"><path d="M80 80 H320 M80 160 H320 M80 240 H320 M80 320 H320 M80 80 V320 M160 80 V320 M240 80 V320 M320 80 V320"/></g>
+  <g fill="#3fa34d" stroke="#fff" stroke-width="2"><circle cx="80" cy="80" r="26"/><circle cx="240" cy="80" r="26"/><circle cx="160" cy="160" r="26"/><circle cx="320" cy="160" r="26"/><circle cx="80" cy="240" r="26"/><circle cx="240" cy="240" r="26"/><circle cx="160" cy="320" r="26"/><circle cx="320" cy="320" r="26"/></g>
+  <g fill="#8e5cc7" stroke="#fff" stroke-width="2"><circle cx="160" cy="80" r="16"/><circle cx="320" cy="80" r="16"/><circle cx="80" cy="160" r="16"/><circle cx="240" cy="160" r="16"/><circle cx="160" cy="240" r="16"/><circle cx="320" cy="240" r="16"/><circle cx="80" cy="320" r="16"/><circle cx="240" cy="320" r="16"/></g>
+  <g fill="#fff" font-family="Literata,Georgia,serif" font-size="14" text-anchor="middle"><text x="80" y="85">Cl⁻</text><text x="240" y="85">Cl⁻</text><text x="160" y="165">Cl⁻</text><text x="320" y="165">Cl⁻</text><text x="80" y="245">Cl⁻</text><text x="240" y="245">Cl⁻</text><text x="160" y="325">Cl⁻</text><text x="320" y="325">Cl⁻</text>
+  <text x="160" y="85" font-size="11">Na⁺</text><text x="320" y="85" font-size="11">Na⁺</text><text x="80" y="165" font-size="11">Na⁺</text><text x="240" y="165" font-size="11">Na⁺</text><text x="160" y="245" font-size="11">Na⁺</text><text x="320" y="245" font-size="11">Na⁺</text><text x="80" y="325" font-size="11">Na⁺</text><text x="240" y="325" font-size="11">Na⁺</text></g>
+  <text x="20" y="34" fill="#fff" font-size="24" font-family="Literata,Georgia,serif">Na⁺Cl⁻</text>
+  </svg>
+ghiceste:
+  intrebare: "Pui doi electrozi într-un pahar cu apă distilată și în altul cu apă în care ai dizolvat sare, legați la o baterie și un bec. Ce se întâmplă?"
+  variante: "a) Becul se aprinde la amândouă · b) Becul se aprinde doar la saramură · c) Nu se aprinde la niciunul: apa nu conduce curentul"
+  raspuns: |
+    **b)** În saramură plutesc liberi **ionii** Na⁺ și Cl⁻: ei transportă sarcina electrică. Apa distilată aproape că nu are ioni. (Apa de la robinet conduce puțin, pentru că are săruri dizolvate.)
+toc_extra:
+- [cristal, romania, În România]
+sectiuni:
+- id: formare
+  titlu: "Un electron trece de la sodiu la clor"
+  toc: Formarea
+  md: |
+    Din lecțiile trecute știi că sodiul **cedează** un electron (Na⁺), iar clorul **acceptă** un electron (Cl⁻). Când se întâlnesc, cele două lucruri se întâmplă **deodată**: electronul trece de la atomul de sodiu la atomul de clor.
+
+    **Na· + ·Cl: → Na⁺ [:Cl:]⁻** (8 puncte în jurul clorului)
+
+    Ionii cu **semne contrare** se atrag prin forțe puternice, numite **forțe electrostatice**. Rezultă **clorura de sodiu**, un **compus ionic**.
+
+    :::cards
+    **Compus ionic** substanță formată din ioni pozitivi și ioni negativi, ținuți împreună de atracția electrostatică.
+    **Sare de bucătărie** denumirea obișnuită a clorurii de sodiu, NaCl.
+    :::
+
+    :::test
+    Sodiul cedează un electron și clorul îl acceptă, ca amândoi să ajungă la configurația stabilă de octet. Ionii formați se atrag.
+    ---
+    Asta e explicația de clasa a VII-a și e bună pentru test. Chimiștii măsoară și energiile: smulgerea electronului de la sodiu **costă** mai multă energie decât eliberează clorul când îl primește. Ce face reacția posibilă e **atracția dintre ioni** în cristal, care eliberează foarte multă energie (energia de rețea). De aceea sodiul arde în clor cu flacără și căldură.
+    :::
+
+    [[mini]]
+- id: curent
+  titlu: "Saramura conduce curentul"
+  toc: Curentul
+  md: |
+    **Experimentul profesorului:** două pahare, unul cu **apă distilată**, altul cu **saramură** (apă + sare). În fiecare, doi electrozi de grafit legați la o baterie și un bec.
+
+    :::cards
+    **Apa distilată** becul **nu** se aprinde.
+    **Saramura** becul **se aprinde**: soluția conține purtători de sarcină, adică **ioni**.
+    :::
+
+    Electrodul legat la **polul negativ** se numește **catod**, iar cel legat la **polul pozitiv**, **anod**. Ionii pozitivi Na⁺ sunt atrași de catod, de aceea ionii pozitivi se mai numesc **cationi**. Ionii negativi Cl⁻ merg spre anod: se numesc **anioni**.
+
+    <figure style="float:right;max-width:200px;margin:0 0 12px 16px"><img src="../img/faraday.webp" width="360" height="466" alt="Portretul în ulei al lui Michael Faraday, la masa de lucru" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption><b>Michael Faraday</b> (1791–1867). Pictură de Thomas Phillips, 1842, domeniu public, prin <a href="https://commons.wikimedia.org/wiki/File:M_Faraday_Th_Phillips_oil_1842.jpg">Wikimedia Commons</a>.</figcaption></figure>
+
+    Cuvintele vin de la fizicianul englez **Michael Faraday**, care a studiat trecerea curentului prin soluții. În **1834** a introdus termenul **ion** (din grecescul pentru „a merge”), iar prietenul lui, **William Whewell**, i-a propus cuvintele **anod, catod, anion, cation**.
+
+    **De ce nu conduce sarea solidă?** În cristal, ionii au **poziții fixe** și nu se pot deplasa. În **soluție**, ionii se desprind din cristal și devin **mobili**. La fel în **topitură** (sare încălzită până se face lichidă): ionii se pot mișca.
+
+    **Soluțiile apoase și topiturile compușilor ionici conduc curentul electric: sunt electroliți.**
+
+    [[lab cristal]]
+
+    [[mini]]
+- id: cristal
+  titlu: "Cristalul de sare"
+  toc: Cristalul
+  md: |
+    [[fig halit-cristale.webp | Patru cristale transparente de sare gemă, aproape cubice | Cristale de halit (sare gemă, NaCl): forma de cub vine din aranjarea ionilor. Foto James St. John, CC BY 2.0, prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Halite_crystals_(four).jpg).]]
+
+    Clorura de sodiu este un compus ionic **solid, cristalin**. În cristal, ionii Na⁺ și Cl⁻ sunt așezați **ordonat**: fiecare ion pozitiv e înconjurat de ioni negativi și invers.
+
+    [[fig nacl-retea.webp | Model 3D al rețelei de clorură de sodiu: bile verzi mari și bile mov mici, alternând într-un cub | Modelul cristalului de NaCl: verde = ioni Cl⁻, mov = ioni Na⁺ (mai mici). Desen Benjah-bmm27, domeniu public, prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sodium-chloride-3D-ionic.png).]]
+
+    Cristalul este **neutru din punct de vedere electric**: numărul sarcinilor pozitive este egal cu numărul sarcinilor negative. În NaCl, raportul ionilor este **Na⁺ : Cl⁻ = 1 : 1**.
+
+    :::box Exemplu rezolvat: clorura de calciu
+    **Problema:** Clorura de calciu e formată din ioni de calciu și ioni de clor. Reprezintă formarea ionilor și găsește raportul lor în cristal.
+
+    **·Ca· → Ca²⁺ + 2e⁻** (calciul cedează 2 electroni)
+
+    **Cl + e⁻ → Cl⁻** (fiecare atom de clor acceptă unul), deci trebuie **2 atomi de clor**: 2Cl + 2e⁻ → 2Cl⁻.
+
+    Neutralitate: un Ca²⁺ (+2) are nevoie de doi Cl⁻ (−1 −1). Raportul **Ca²⁺ : Cl⁻ = 1 : 2**, formula **CaCl₂**.
+    :::
+
+    [[fig salina-slanic.webp | Sală uriașă, înaltă, săpată în sare, luminată de becuri | Salina Slănic Prahova: pereții sunt de sare gemă. Foto Andrei Stroe, CC BY-SA 2.5, prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Slanic_Salt_Mine.jpg).]]
+
+    :::ro Sub Slănic, într-un munte de sare
+    La **Slănic Prahova**, sarea (clorură de sodiu) se scoate din subteran de secole. Vechea salină **Unirea**, exploatată între 1943 și 1970, a devenit loc de vizitat: liftul coboară **208 metri**, iar înăuntru e tot timpul cam **12 °C**. Pereții uriașilor săli sunt un singur cristal? Nu: sunt miliarde de cristale mici de NaCl lipite.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Un **compus ionic** se formează prin **transfer de electroni** de la atomul de metal la atomul de nemetal; ionii cu semne contrare se atrag prin **forțe electrostatice**. Exemplu: **NaCl** (clorura de sodiu, sarea de bucătărie)."
+- "La temperatura camerei, compușii ionici sunt **solizi, cristalini**; ionii sunt așezați **ordonat** în cristal."
+- "Cristalul e **neutru**: sarcinile pozitive = sarcinile negative. NaCl: Na⁺ : Cl⁻ = **1 : 1**; CaCl₂: Ca²⁺ : Cl⁻ = **1 : 2**."
+- "În stare **solidă**, compușii ionici **nu** conduc curentul (ionii au poziții fixe). **Soluțiile apoase** și **topiturile** lor conduc curentul: sunt **electroliți**."
+- "**Catodul** = electrodul de la polul negativ; atrage **cationii** (ionii pozitivi). **Anodul** = polul pozitiv; atrage **anionii** (ionii negativi)."
+greseli:
+- ["Sarea solidă conduce curentul, fiindcă are ioni.", "Are ioni, dar ficși în cristal; conduce doar dizolvată sau topită."]
+- ["Cationii sunt ionii negativi.", "Cationii sunt ionii pozitivi (merg la catod, polul −); anionii sunt negativi."]
+- ["Anodul este legat la polul negativ.", "Anodul este legat la polul pozitiv; catodul la cel negativ."]
+- ["Clorura de calciu are raportul Ca²⁺ : Cl⁻ = 1 : 1.", "Ca²⁺ are două sarcini, deci îi trebuie doi Cl⁻: raportul 1 : 2 (CaCl₂)."]
+- ["Apa distilată conduce bine curentul.", "Apa distilată practic nu conduce curentul; saramura da."]
+glosar:
+- [compus ionic, "substanță formată din ioni de semne contrare, ținuți de forțe electrostatice"]
+- [forțe electrostatice, "forțe de atracție între particule cu sarcini electrice de semn contrar"]
+- [cation, "ion pozitiv; e atras de catod"]
+- [anion, "ion negativ; e atras de anod"]
+- [catod, "electrodul legat la polul negativ al sursei"]
+- [anod, "electrodul legat la polul pozitiv al sursei"]
+- [electrolit, "soluție sau topitură care conduce curentul electric prin ioni"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Formarea compușilor ionici” (experimentul cu saramura, cristalul de NaCl, exercițiile)."
+- "[Ion](https://en.wikipedia.org/wiki/Ion) (Wikipedia): Faraday a introdus termenul în 1834, la sugestia lui William Whewell, care a propus și anod, catod, anion, cation."
+- "[Lattice energy](https://en.wikipedia.org/wiki/Lattice_energy) (Wikipedia): energia eliberată la formarea cristalului ionic."
+- "[Sodium chloride](https://en.wikipedia.org/wiki/Sodium_chloride) (Wikipedia): se topește la circa 801 °C; cristal cubic."
+- "[Slănic mine](https://en.wikipedia.org/wiki/Sl%C4%83nic_mine) (Wikipedia): salina Unirea, exploatată 1943–1970, 208 m, 12 °C."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [nemetalele.html, "Lecția anterioară: Nemetale. Formarea ionilor negativi"]
+- [moleculele.html, "Lecția următoare: Molecule. Proprietăți ale compușilor moleculari"]
+intrebari:
+- {id: "ci-m1", at: formare, sec: formare, t: mcq, q: "Clorura de sodiu se formează prin:", o: ["punere în comun de electroni", "transferul unui electron de la sodiu la clor", "transferul unui electron de la clor la sodiu", "transferul unui proton"], a: 1, e: "Sodiul (metal) cedează, clorul (nemetal) acceptă: Na⁺ și Cl⁻."}
+- {id: "ci-m2", at: formare, sec: formare, t: tf, q: "Ionii cu semne contrare se atrag prin forțe electrostatice.", a: true, e: "Așa se formează compusul ionic."}
+- {id: "ci-m3", at: curent, sec: curent, t: mcq, q: "Ionii pozitivi se mai numesc cationi pentru că:", o: ["sunt atrași de catod", "sunt atrași de anod", "sunt mai mari", "nu au electroni"], a: 0, e: "Catodul e legat la polul negativ și atrage ionii pozitivi."}
+- {id: "ci-m4", at: curent, sec: curent, t: tf, q: "Clorura de sodiu solidă conduce curentul electric.", a: false, e: "În stare solidă ionii au poziții fixe; conduce doar în soluție sau topitură."}
+- {id: "ci-m5", at: cristal, sec: cristal, t: mcq, q: "Raportul ionilor în cristalul de clorură de calciu este Ca²⁺ : Cl⁻ =", o: ["1 : 1", "1 : 2", "2 : 1", "2 : 3"], a: 1, e: "Ca²⁺ are +2; trebuie doi Cl⁻ (−1 fiecare) ca să fie neutru."}
+- {id: "ci-1", at: final, sec: curent, t: tf, q: "Soluțiile apoase și topiturile compușilor ionici sunt electroliți.", a: true, e: "Conduc curentul, pentru că ionii sunt mobili."}
+- {id: "ci-2", at: final, sec: curent, t: match, q: "Asociază termenul cu explicația.", pairs: [["catod", "electrodul legat la polul negativ"], ["anod", "electrodul legat la polul pozitiv"], ["cation", "ion pozitiv"], ["anion", "ion negativ"]], e: "Cationii merg la catod, anionii la anod."}
+- {id: "ci-3", at: final, sec: cristal, t: tf, q: "Cristalul de clorură de sodiu are sarcină electrică pozitivă.", a: false, e: "Cristalul e neutru: numărul sarcinilor pozitive e egal cu al celor negative."}
+- {id: "ci-4", at: final, sec: cristal, t: mcq, q: "La temperatura camerei, compușii ionici sunt:", o: ["gaze", "lichide", "solizi", "în toate cele trei stări"], a: 2, e: "Compușii ionici sunt solizi, cristalini. Compușii moleculari se găsesc în toate stările."}
+- {id: "ci-5", at: final, sec: curent, t: mcq, q: "De ce conduce curentul sarea topită?", o: ["pentru că are electroni liberi, ca metalele", "pentru că ionii devin mobili", "pentru că se transformă în apă", "nu conduce"], a: 1, e: "În topitură ionii nu mai sunt ficși și se pot deplasa spre electrozi."}
+- {id: "ci-6", at: final, sec: cristal, t: num, q: "În oxidul de aluminiu, ionii Al³⁺ și O²⁻ sunt în raportul 2 : x. Cât este x?", a: 3, e: "2 · (+3) = +6; ca să fie neutru, trebuie 3 · (−2) = −6. Raportul 2 : 3 (Al₂O₃)."}
+- {id: "ci-7", at: final, sec: formare, t: mcq, q: "Care pereche de elemente formează un compus ionic?", o: ["H și Cl", "Cl și Cl", "Na și Cl", "C și O"], a: 2, e: "Un metal (Na) și un nemetal (Cl): transfer de electroni."}
+- {id: "ci-8", at: final, sec: curent, t: tf, q: "Becul se aprinde când circuitul conține apă distilată.", a: false, e: "Apa distilată practic nu are ioni; becul se aprinde la saramură."}

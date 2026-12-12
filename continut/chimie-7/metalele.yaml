@@ -1,0 +1,166 @@
+slug: metalele
+titlu: "Metale. Formarea ionilor pozitivi"
+eticheta: "Chimie · Unitatea 4 · Lecția 1 din 8"
+intrebare: "De ce sodiul „aruncă” un electron?"
+intro: "Gazele nobile sunt „mulțumite”: au ultimul strat plin. Ceilalți atomi încearcă să ajungă ca ele. Afli cum atomii **metalelor** cedează electroni și devin **ioni pozitivi**."
+durata: cam 25 de minute
+descriere: "Formarea ionilor pozitivi pentru clasa a VII-a: configurații stabile de dublet și octet, ionizarea atomului de sodiu, specii izoelectronice, caracter electropozitiv, metale."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Atomul de sodiu cedează electronul de pe ultimul strat și devine ion pozitiv de sodiu">
+  <g fill="none" stroke="rgba(255,255,255,.55)" stroke-width="2"><circle cx="130" cy="210" r="42"/><circle cx="130" cy="210" r="72"/><circle cx="130" cy="210" r="102"/></g>
+  <circle cx="130" cy="210" r="24" fill="#c1121f" stroke="#fff" stroke-width="2"/>
+  <text x="130" y="216" fill="#fff" font-size="16" text-anchor="middle" font-family="Literata,Georgia,serif">+11</text>
+  <g fill="#ffd166" stroke="#fff" stroke-width="1.5"><circle cx="130" cy="168" r="7"/><circle cx="130" cy="252" r="7"/><circle cx="130" cy="138" r="7"/><circle cx="181" cy="159" r="7"/><circle cx="202" cy="210" r="7"/><circle cx="181" cy="261" r="7"/><circle cx="130" cy="282" r="7"/><circle cx="79" cy="261" r="7"/><circle cx="58" cy="210" r="7"/><circle cx="79" cy="159" r="7"/></g>
+  <circle cx="202" cy="138" r="9" fill="#e85d04" stroke="#fff" stroke-width="2" opacity=".35"/>
+  <path d="M215 128 Q285 70 330 96" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="6 6"/>
+  <circle cx="340" cy="102" r="11" fill="#e85d04" stroke="#fff" stroke-width="2"/>
+  <g fill="#fff" font-family="Literata,Georgia,serif"><text x="312" y="140" font-size="18">e⁻</text><text x="20" y="40" font-size="26">Na → Na⁺ + e⁻</text><text x="230" y="370" font-size="14">nu la scară</text></g>
+  </svg>
+ghiceste:
+  intrebare: "Atomul de sodiu are 11 electroni: K 2, L 8, M 1. Cel mai apropiat gaz nobil, neonul, are 10 electroni (K 2, L 8). Ce e mai simplu pentru sodiu, ca să ajungă ca neonul?"
+  variante: "a) Să primească 7 electroni · b) Să cedeze 1 electron · c) Să-și schimbe numărul de protoni"
+  raspuns: |
+    **b)** Cedând electronul singuratic de pe stratul M, sodiul rămâne cu K 2, L 8, exact ca neonul. Numărul de protoni nu se schimbă niciodată într-o reacție chimică (altfel n-ar mai fi sodiu). Dar acum are 11 protoni și doar 10 electroni: a devenit **ion pozitiv**, Na⁺.
+toc_extra:
+- [ionizare, romania, În România]
+sectiuni:
+- id: stabil
+  titlu: "Modelul de urmat: gazele nobile"
+  toc: Gaze nobile
+  md: |
+    Atomii din **grupa 18 (gazele nobile)** aproape că nu se combină cu alți atomi. Explicația: au **ultimul strat complet ocupat**.
+
+    :::cards
+    **Dublet** 2 electroni pe ultimul strat (stratul K): heliul.
+    **Octet** 8 electroni pe ultimul strat: neonul, argonul, kriptonul, xenonul, radonul.
+    **Configurație stabilă de gaz nobil** un dublet sau un octet pe ultimul strat. Dă o mare stabilitate.
+    :::
+
+    Ceilalți atomi, **în anumite condiții**, ajung la configurația **gazului nobil cel mai apropiat** de ei în Tabelul periodic. Pentru asta, unii **cedează** electroni, alții **acceptă** electroni, alții îi **pun în comun**. În lecția aceasta: cei care cedează.
+
+    :::test
+    Gazele nobile au tendință foarte redusă de a se combina, pentru că au configurație stabilă de dublet sau octet.
+    ---
+    „Foarte redusă” nu înseamnă „zero”. În **1962**, chimistul **Neil Bartlett** a obținut primul compus al unui gaz nobil, cu **xenonul**. Azi se cunosc multe substanțe ale xenonului și kriptonului. Heliul și neonul însă n-au format până acum compuși stabili obișnuiți.
+    :::
+
+    [[mini]]
+- id: ionizare
+  titlu: "Sodiul cedează un electron"
+  toc: Ionizarea
+  md: |
+    Sodiul (Z = 11) e în **perioada a 3-a**, între neon (Z = 10) și argon (Z = 18). Neonul e mai aproape: sodiul are doar **un electron în plus** față de el.
+
+    | | Protoni | Electroni | Configurație | Sarcină |
+    |---|---|---|---|---|
+    | atomul Na | 11 | 11 | K 2, L 8, M 1 | 0 (neutru) |
+    | ionul Na⁺ | 11 | 10 | K 2, L 8 | +1 |
+    | atomul Ne | 10 | 10 | K 2, L 8 | 0 |
+
+    Atomul de sodiu cedează electronul de pe ultimul strat și se transformă într-o specie chimică nouă, numită **ion**. Ce rămâne la fel și ce se schimbă?
+
+    :::cards
+    **La fel** numărul de **protoni** din nucleu (11). Rămâne tot sodiu.
+    **Diferit** numărul de **electroni**: 10 în loc de 11.
+    **Sarcina** 11 protoni (+) și 10 electroni (−): rămâne **o sarcină pozitivă**, +1.
+    :::
+
+    **Ionul pozitiv** se formează prin **cedarea electronilor de valență**. Sarcina lui este egală cu **numărul electronilor cedați**. **Procesul de transformare a unui atom în ion se numește ionizare.**
+
+    :::box Cum se scrie
+    Ionul de sodiu se notează **Na⁺** (cifra 1 nu se scrie). Electronii de pe ultimul strat se desenează ca **puncte** în jurul simbolului:
+
+    **Na· → Na⁺ + e⁻**
+
+    Pentru magneziu (2 electroni de valență): **·Mg· → Mg²⁺ + 2e⁻**. Pentru aluminiu (3): **Al → Al³⁺ + 3e⁻**.
+    :::
+
+    [[lab ionizare]]
+
+    :::ro Aluminiul de la Slatina
+    Ionul Al³⁺ nu e doar pe hârtie. Aluminiul se obține industrial din **alumină** (oxid de aluminiu, în care aluminiul e sub formă de ioni Al³⁺), prin **electroliză**: curentul electric le dă ionilor înapoi electronii și se formează metalul. În România face asta combinatul **Alro Slatina** (județul Olt), înființat în **1963** și pornit în **1965**, una dintre cele mai mari companii producătoare de aluminiu din Europa.
+    :::
+
+    [[mini]]
+- id: izoelectronic
+  titlu: "Specii izoelectronice"
+  toc: Izoelectronice
+  md: |
+    Ionul Na⁺ are **10 electroni**, la fel ca atomul de neon. **Speciile chimice care au același număr de electroni în înveliș se numesc specii izoelectronice.** Spunem: Na⁺ este **izoelectronic** cu Ne.
+
+    Atenție: Na⁺ și Ne au același înveliș, dar **nuclee diferite** (11 protoni, respectiv 10). Na⁺ e tot sodiu, nu „a devenit neon”.
+
+    :::box Exemplu rezolvat
+    **Problema:** Reprezintă ionizarea atomilor de potasiu (Z = 19) și calciu (Z = 20). Cu ce gaz nobil sunt izoelectronici ionii?
+
+    **Potasiul:** K 2, L 8, M 8, N 1 → cedează 1 electron: **K· → K⁺ + e⁻**. K⁺ are 18 electroni.
+
+    **Calciul:** K 2, L 8, M 8, N 2 → cedează 2 electroni: **·Ca· → Ca²⁺ + 2e⁻**. Ca²⁺ are 18 electroni.
+
+    Amândoi sunt **izoelectronici cu argonul** (Z = 18), deci și între ei.
+    :::
+
+    <details><summary>Încearcă singur: aluminiul (Z = 13). Vezi rezolvarea</summary><p>K 2, L 8, M 3 → cedează 3 electroni: <b>Al → Al³⁺ + 3e⁻</b>. Al³⁺ are 10 electroni, ca neonul, deci e izoelectronic cu Ne (și cu Na⁺, Mg²⁺).</p></details>
+
+    [[mini]]
+- id: metale
+  titlu: "Caracter electropozitiv: metalele"
+  toc: Metalele
+  md: |
+    **Atomii care au în stratul de valență 1, 2 sau 3 electroni** îi cedează și formează **ioni pozitivi**. E mai ușor să dai 1–3 electroni decât să primești 5–7.
+
+    :::chain
+    - 1 electron de valență (grupa 1: Li, Na, K) → ion cu sarcina **+1**
+    - 2 electroni de valență (grupa 2: Mg, Ca) → ion cu sarcina **+2**
+    - 3 electroni de valență (grupa 13: Al) → ion cu sarcina **+3**
+    :::
+
+    **Elementele care cedează electroni și se transformă în ioni pozitivi au caracter electropozitiv.** Din punct de vedere chimic, ele sunt **metale**.
+
+    Truc pentru test: într-un **ion pozitiv**, numărul de **electroni** e **mai mic** decât numărul de **protoni**.
+
+    [[mini]]
+pe_scurt:
+- "**Gazele nobile** au configurație stabilă: **dublet** (2e⁻, heliul) sau **octet** (8e⁻) pe ultimul strat. Ceilalți atomi tind să ajungă la configurația gazului nobil cel mai apropiat."
+- "**Ionii** sunt specii chimice cu sarcină electrică, formate din atomi prin cedare sau acceptare de electroni. Formarea unui ion se numește **ionizare**."
+- "**Ionul pozitiv** se formează prin **cedarea electronilor de valență**; sarcina = numărul de electroni cedați; are mai puțini electroni decât protoni. Exemplu: **Na· → Na⁺ + e⁻**."
+- "Numărul de **protoni nu se schimbă** la ionizare; se schimbă doar numărul de electroni."
+- "**Specii izoelectronice** = au același număr de electroni (Na⁺, Mg²⁺, Al³⁺ și Ne au toate 10)."
+- "Atomii cu **1, 2 sau 3 electroni de valență** formează ioni pozitivi (+1, +2, +3): au **caracter electropozitiv** și sunt **metale**."
+greseli:
+- ["Ionul Na⁺ are 12 protoni.", "Ionul Na⁺ are tot 11 protoni; are 10 electroni (cu unul mai puțin)."]
+- ["Ionul pozitiv s-a format prin primirea unui proton.", "Ionul pozitiv se formează prin cedarea de electroni; protonii nu se schimbă."]
+- ["Mg → Mg⁺ + e⁻", "Magneziul are 2 electroni de valență: Mg → Mg²⁺ + 2e⁻."]
+- ["Na⁺ s-a transformat în neon, pentru că are 10 electroni.", "Na⁺ e izoelectronic cu Ne, dar are 11 protoni: e tot sodiu."]
+- ["Se scrie Na¹⁺.", "Cifra 1 nu se scrie: Na⁺."]
+glosar:
+- [ion, "specie chimică cu sarcină electrică, formată dintr-un atom prin cedare sau acceptare de electroni"]
+- [ionizare, "procesul de transformare a unui atom în ion"]
+- [ion pozitiv, "ion format prin cedarea electronilor; are mai puțini electroni decât protoni"]
+- [specii izoelectronice, "specii chimice cu același număr de electroni în înveliș"]
+- [caracter electropozitiv, "proprietatea unui element de a ceda electroni și de a forma ioni pozitivi (metalele)"]
+- [configurație stabilă de gaz nobil, "dublet (2e⁻) sau octet (8e⁻) pe ultimul strat"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Metale. Formarea ionilor pozitivi” (definiții, ionizarea sodiului, exercițiile)."
+- "[Noble gas compound](https://en.wikipedia.org/wiki/Noble_gas_compound) (Wikipedia): Neil Bartlett, primul compus al unui gaz nobil (xenon), 1962."
+- "[Alro Slatina](https://en.wikipedia.org/wiki/Alro_Slatina) (Wikipedia): înființat în 1963, pornit în 1965, una dintre cele mai mari companii de aluminiu din Europa."
+- "[Hall–Héroult process](https://en.wikipedia.org/wiki/Hall%E2%80%93H%C3%A9roult_process) (Wikipedia): obținerea aluminiului prin electroliza aluminei."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [tabelul.html, "Unitatea anterioară: Tabelul periodic al elementelor"]
+- [nemetalele.html, "Lecția următoare: Nemetale. Formarea ionilor negativi"]
+intrebari:
+- {id: "ip-m1", at: stabil, sec: stabil, t: mcq, q: "Ce configurație stabilă are heliul?", o: ["octet", "dublet", "8 electroni pe stratul L", "1 electron pe stratul K"], a: 1, e: "Heliul are 2 electroni pe stratul K, care e plin: dublet."}
+- {id: "ip-m2", at: stabil, sec: stabil, t: tf, q: "Gazele nobile au tendință foarte redusă de a se combina, pentru că au ultimul strat complet ocupat.", a: true, e: "Dubletul sau octetul de pe ultimul strat le face foarte stabile."}
+- {id: "ip-m3", at: ionizare, sec: ionizare, t: num, q: "Câți electroni are ionul Na⁺ (sodiul are Z = 11)?", a: 10, e: "Atomul are 11 electroni; cedează unul și rămân 10."}
+- {id: "ip-m4", at: ionizare, sec: ionizare, t: mcq, q: "Prin ionizarea atomului de sodiu se schimbă:", o: ["numărul de protoni", "numărul de electroni", "numărul de neutroni", "simbolul elementului"], a: 1, e: "Doar electronii se schimbă (11 → 10). Nucleul rămâne același."}
+- {id: "ip-m5", at: izoelectronic, sec: izoelectronic, t: mcq, q: "Ionul Ca²⁺ este izoelectronic cu:", o: ["neonul", "argonul", "heliul", "calciul"], a: 1, e: "Ca (20 e⁻) cedează 2 electroni și rămâne cu 18, ca argonul."}
+- {id: "ip-m6", at: metale, sec: metale, t: tf, q: "Atomii cu 1, 2 sau 3 electroni de valență formează de obicei ioni negativi.", a: false, e: "Ei cedează electronii de valență și formează ioni pozitivi: sunt metale."}
+- {id: "ip-1", at: final, sec: ionizare, t: mcq, q: "Reprezentarea corectă a ionizării atomului de magneziu este:", o: ["Mg → Mg⁺ + e⁻", "Mg + 2e⁻ → Mg²⁻", "Mg → Mg²⁺ + 2e⁻", "Mg → Mg²⁺ + e⁻"], a: 2, e: "Magneziul (K 2, L 8, M 2) cedează cei 2 electroni de valență: Mg²⁺ + 2e⁻."}
+- {id: "ip-2", at: final, sec: ionizare, t: tf, q: "Un ion pozitiv are mai mulți electroni decât protoni.", a: false, e: "Invers: ionul pozitiv are mai puțini electroni decât protoni (de aceea sarcina e pozitivă)."}
+- {id: "ip-3", at: final, sec: ionizare, t: num, q: "Ionul Al³⁺ are 13 protoni. Câți electroni are?", a: 10, e: "13 − 3 = 10 electroni (a cedat 3)."}
+- {id: "ip-4", at: final, sec: izoelectronic, t: mcq, q: "Care grup conține numai specii izoelectronice?", o: ["Na⁺, Mg²⁺, Ne", "K⁺, Na⁺, Ar", "Ca²⁺, Mg²⁺, He", "Li⁺, Na⁺, K⁺"], a: 0, e: "Na⁺, Mg²⁺ și Ne au câte 10 electroni. K⁺ are 18, Li⁺ are 2."}
+- {id: "ip-5", at: final, sec: metale, t: match, q: "Asociază atomul cu ionul pe care îl formează.", pairs: [["K (N: 1e⁻)", "K⁺"], ["Ca (N: 2e⁻)", "Ca²⁺"], ["Al (M: 3e⁻)", "Al³⁺"], ["Li (L: 1e⁻)", "Li⁺"]], e: "Sarcina ionului = numărul electronilor de valență cedați."}
+- {id: "ip-6", at: final, sec: metale, t: mcq, q: "Elementele care cedează electroni și formează ioni pozitivi au:", o: ["caracter electronegativ", "caracter electropozitiv", "configurație de gaz nobil de la început", "8 electroni de valență"], a: 1, e: "Caracter electropozitiv; din punct de vedere chimic, sunt metale."}
+- {id: "ip-7", at: final, sec: ionizare, t: tf, q: "Procesul de transformare a unui atom în ion se numește ionizare.", a: true, e: "Definiția din lecție."}
+- {id: "ip-8", at: final, sec: izoelectronic, t: num, q: "Elementul Y formează ionul Y²⁺, izoelectronic cu neonul (10 e⁻). Care este numărul atomic al lui Y?", a: 12, e: "Y²⁺ are 10 electroni; atomul avea cu 2 mai mult: 12. Y este magneziul."}

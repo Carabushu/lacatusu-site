@@ -1,0 +1,114 @@
+slug: ioni-molecule
+titlu: "Recapitulare: Ioni. Molecule. Calcule pe baza formulei chimice"
+eticheta: "Chimie · Unitatea 4 · Recapitulare"
+intrebare: "Ești gata de test la ioni, molecule și calcule?"
+intro: "Toată unitatea pe o pagină: cum se formează ionii și moleculele, valența, formulele, molul și calculele cu formula chimică. Apoi exersezi cu **10 teste cu notă**."
+durata: cam 30 de minute
+descriere: "Recapitulare pentru Unitatea 4 de chimie, clasa a VII-a: ioni pozitivi și negativi, compuși ionici, molecule, valență, formule chimice, masă molară, calcule pe baza formulei chimice, cum arată testul."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Patru casete: ion, moleculă, formulă, mol, legate între ele">
+  <g fill="none" stroke="#fff" stroke-width="3"><rect x="40" y="60" width="140" height="100" rx="14"/><rect x="220" y="60" width="140" height="100" rx="14"/><rect x="40" y="240" width="140" height="100" rx="14"/><rect x="220" y="240" width="140" height="100" rx="14"/>
+  <path d="M180 110 H220 M110 160 V240 M290 160 V240 M180 290 H220"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle"><text x="110" y="105" font-size="30" font-weight="700">Na⁺ Cl⁻</text><text x="110" y="140" font-size="16">ioni</text>
+  <text x="290" y="105" font-size="30" font-weight="700">H–O–H</text><text x="290" y="140" font-size="16">molecule</text>
+  <text x="110" y="285" font-size="30" font-weight="700">Al₂O₃</text><text x="110" y="320" font-size="16">formule</text>
+  <text x="290" y="285" font-size="26" font-weight="700">n = m / M</text><text x="290" y="320" font-size="16">calcule</text></g>
+  </svg>
+ghiceste:
+  intrebare: "Care dintre aceste trei substanțe conduce curentul electric când e dizolvată în apă: zahărul, sarea de bucătărie sau alcoolul?"
+  variante: "a) Zahărul · b) Sarea de bucătărie · c) Alcoolul"
+  raspuns: |
+    **b)** Sarea (NaCl) este un **compus ionic**: în apă, ionii Na⁺ și Cl⁻ devin mobili și conduc curentul (soluția e un electrolit). Zahărul și alcoolul sunt formate din **molecule**, care rămân întregi în apă și nu transportă sarcină.
+sectiuni:
+- id: tabel
+  titlu: "Toată unitatea într-un tabel"
+  toc: Tabelul
+  md: |
+    | Lecția | Ce trebuie să știi | Exemplu |
+    |---|---|---|
+    | [Metale. Ionii pozitivi](metalele.html) | atomii cu 1, 2, 3 e⁻ de valență **cedează** electroni → ioni pozitivi; caracter **electropozitiv** | Na → Na⁺ + e⁻ |
+    | [Nemetale. Ionii negativi](nemetalele.html) | atomii cu 5, 6, 7 e⁻ de valență **acceptă** electroni → ioni negativi; caracter **electronegativ** | Cl + e⁻ → Cl⁻ |
+    | [Compușii ionici](compusii-ionici.html) | transfer de electroni, **atracție electrostatică**; solizi; conduc în soluție și topitură (**electroliți**); cationi → catod, anioni → anod | NaCl, CaCl₂ |
+    | [Molecule](moleculele.html) | nemetalele **pun în comun** electroni; diatomice și poliatomice; compușii moleculari în toate stările | H₂, Cl₂, HCl, H₂O, NH₃, CH₄ |
+    | [Valența](valenta.html) | metale: cifra unităților din grupă; nemetale față de H: 18 − grupa; față de O: maxim cifra unităților | Al III, Cl I, S VI |
+    | [Formule chimice](formulele.html) | simboluri + indici; formula din valențe (în cruce, simplificat) | Al₂O₃, CO₂, CaO |
+    | [Masa molară](masa-molara.html) | 1 mol = 6,022 · 10²³ particule; M în g/mol; **n = m / M** | M(H₂O) = 18 g/mol |
+    | [Calcule cu formula](calcule.html) | raport atomic, raport de masă, procente, masa unui element, formula din procente | Al₂S₃: 9 : 16; 36% Al |
+
+    :::cards
+    **Specii izoelectronice** au același număr de electroni: Na⁺, Mg²⁺, Al³⁺, O²⁻, F⁻ și Ne au câte 10.
+    **Ion pozitiv** mai puțini electroni decât protoni. **Ion negativ**: mai mulți.
+    **Compus ionic** metal + nemetal (NaCl). **Compus molecular**: nemetale (H₂O).
+    :::
+
+    [[lab sortare]]
+
+    [[mini]]
+- id: teste
+  titlu: "Cum arată testul"
+  toc: Testul
+  md: |
+    Testul de evaluare din manual are patru subiecte (90 de puncte + 10 din oficiu):
+
+    :::cards
+    **I. Completare (20 p)** zece enunțuri cu un cuvânt lipsă: ionizare, compus ionic, valență, electroliți…
+    **II. Alegere (20 p)** cinci întrebări cu un singur răspuns corect, unele cu un mic calcul.
+    **III. Problemă (20 p)** afli o formulă din raportul atomic și faci un calcul cu moli.
+    **IV. Problemă (30 p)** formula din procente, apoi mase de element și impurități.
+    :::
+
+    :::box Exemplu rezolvat: o substanță din miere (ca subiectul III, cu alte numere)
+    **Problema:** Substanța A din miere conține carbon, hidrogen și oxigen, are 24 de atomi în moleculă și raportul atomic C : H : O = 1 : 2 : 1. a) Găsește formula. b) Ce masă de apă conține tot atâta oxigen cât 9 g de A?
+
+    **a)** 1 + 2 + 1 = 4 părți; 24 / 4 = 6 → **C₆H₁₂O₆** (glucoza sau fructoza).
+
+    **b)** M(A) = 6 · 12 + 12 · 1 + 6 · 16 = 72 + 12 + 96 = **180 g/mol**. n = 9 / 180 = **0,05 mol** A. O moleculă are 6 atomi O → 0,05 · 6 = **0,3 mol** de atomi O. Apa are un atom O în moleculă → 0,3 mol H₂O = 0,3 · 18 = **5,4 g de apă**.
+    :::
+
+    :::box Exemplu rezolvat: oxidul unui metal divalent
+    **Problema:** Oxidul MO al unui metal divalent conține 20% oxigen. Ce metal e?
+
+    În 100 g: 20 g O = 20 / 16 = 1,25 mol O. Formula MO → tot 1,25 mol de metal, cu masa 80 g. Masa atomică = 80 / 1,25 = **64** → **cuprul** (CuO).
+    :::
+
+    Exersează cu cele **10 teste recapitulative cu notă** din [Teste recapitulative pentru Unitatea 4](teste-u4.html): fiecare are 10 întrebări (alegere, adevărat/fals, completare, asociere, aplicație), notate ca la școală.
+
+    [[mini]]
+pe_scurt:
+- "**Ionii** se formează prin cedare (metale → ioni pozitivi) sau acceptare (nemetale → ioni negativi) de electroni, până la configurația gazului nobil apropiat (dublet sau octet)."
+- "**Compușii ionici** (NaCl): ioni ținuți de forțe electrostatice, solizi, conduc curentul în soluție și topitură. **Compușii moleculari** (H₂O): electroni puși în comun, în toate stările, nu conduc în stare pură."
+- "**Valența**: metale din grupele principale = cifra unităților din grupă; nemetale față de H = 18 − grupa; față de O, maxim cifra unităților. Ag I, Zn II, Cu I/II, Fe II/III."
+- "**Formula din valențe**: în cruce, simplificat; verificare valență × indice egal (Al₂O₃)."
+- "**Molul** = 6,022 · 10²³ particule; **M** = suma maselor atomice × indici (g/mol); **n = m / M**."
+- "Din formulă afli **raportul atomic**, **raportul de masă**, **procentele**, **masa unui element**; din procente afli **formula**."
+greseli:
+- ["Ionul pozitiv se formează prin acceptare de electroni.", "Ionul pozitiv se formează prin cedare de electroni (metalele)."]
+- ["Compușii ionici conduc curentul și în stare solidă.", "În stare solidă ionii sunt ficși; conduc doar în soluție sau topitură."]
+- ["Clorul are valența VII față de hidrogen.", "Față de hidrogen clorul are valența I (18 − 17)."]
+- ["Raportul atomic al apei este H : O = 1 : 8.", "1 : 8 e raportul de masă; raportul atomic e 2 : 1."]
+- ["n = M / m.", "n = m / M."]
+glosar:
+- [ion, "specie chimică cu sarcină electrică, formată prin cedare sau acceptare de electroni"]
+- [compus ionic, "substanță formată din ioni de semne contrare (NaCl)"]
+- [moleculă, "cea mai mică particulă care poate exista liberă și are proprietățile substanței"]
+- [valență, "capacitatea de combinare a unui atom cu alți atomi"]
+- [mol, "cantitatea de substanță cu 6,022 · 10²³ particule"]
+- [masă molară, "masa unui mol, în g/mol"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 4: lecțiile unității și testul de Evaluare (structura și tipurile de subiecte)."
+- "Faptele noi din această pagină sunt verificate în lecțiile unității, unde găsești și sursele lor."
+linkuri_subsol:
+- [calcule.html, "Lecția anterioară: Calcule pe baza formulei chimice"]
+- [teste-u4.html, "Teste recapitulative pentru Unitatea 4"]
+intrebari:
+- {id: "ru-m1", at: tabel, sec: tabel, t: mcq, q: "Care pereche conține un compus ionic și un compus molecular?", o: ["NaCl și CaO", "H₂O și NH₃", "KCl și CH₄", "Cl₂ și HCl"], a: 2, e: "KCl: metal + nemetal → ionic. CH₄: nemetale → molecular."}
+- {id: "ru-m2", at: tabel, sec: tabel, t: tf, q: "Ionii O²⁻ și Na⁺ sunt izoelectronici.", a: true, e: "Amândoi au 10 electroni (8 + 2 și 11 − 1)."}
+- {id: "ru-m3", at: teste, sec: teste, t: num, q: "Câți atomi de hidrogen are molecula C₆H₁₂O₆?", a: 12, e: "Indicele lui H este 12."}
+- {id: "ru-1", at: final, sec: tabel, t: mcq, q: "Ionul E⁺ este izoelectronic cu ionul N³⁻ (10 electroni). Elementul E se află în:", o: ["grupa 13, perioada 2", "grupa 1, perioada 3", "grupa 2, perioada 3", "grupa 17, perioada 2"], a: 1, e: "E⁺ are 10 electroni, deci atomul E are 11: sodiul, grupa 1, perioada 3."}
+- {id: "ru-2", at: final, sec: tabel, t: mcq, q: "Într-un mol de molecule de clor (Cl₂) sunt:", o: ["2 electroni puși în comun", "12,044 · 10²³ atomi de clor", "6,022 · 10²³ atomi de clor", "35,5 molecule"], a: 1, e: "6,022 · 10²³ molecule × 2 atomi = 12,044 · 10²³ atomi."}
+- {id: "ru-3", at: final, sec: tabel, t: num, q: "Câte grame de calciu sunt în 200 g de carbonat de calciu, CaCO₃?", a: 80, e: "M = 100 g/mol, 40 g Ca în 100 g; în 200 g: 80 g."}
+- {id: "ru-4", at: final, sec: teste, t: mcq, q: "Oxidul MO al unui metal divalent conține 40% oxigen. Metalul este:", o: ["calciul", "magneziul", "zincul", "cuprul"], a: 1, e: "100 g: 40 g O = 2,5 mol → 2,5 mol metal = 60 g → masa atomică 24: magneziul (MgO)."}
+- {id: "ru-5", at: final, sec: tabel, t: tf, q: "Compușii moleculari se găsesc, la temperatura camerei, în toate cele trei stări de agregare.", a: true, e: "Gaze (O₂), lichide (apa), solide (iodul)."}
+- {id: "ru-6", at: final, sec: tabel, t: match, q: "Asociază termenul cu exemplul.", pairs: [["ion pozitiv", "Al³⁺"], ["ion negativ", "S²⁻"], ["moleculă diatomică", "HCl"], ["compus ionic", "CaCl₂"]], e: "Semn + sau − → ion; nemetale → moleculă; metal + nemetal → compus ionic."}
+- {id: "ru-7", at: final, sec: teste, t: num, q: "O substanță are 24 de atomi în moleculă și raportul atomic C : H : O = 1 : 2 : 1. Câți atomi de carbon are molecula?", a: 6, e: "4 părți; 24 / 4 = 6 → C₆H₁₂O₆."}
+- {id: "ru-8", at: final, sec: tabel, t: tf, q: "Valența metalelor din grupele principale este egală cu 18 minus numărul grupei.", a: false, e: "Pentru metale: cifra unităților din numărul grupei. 18 − grupa e regula nemetalelor față de hidrogen."}

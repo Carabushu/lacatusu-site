@@ -2329,6 +2329,519 @@ window.BANK = {
    }
   ]
  },
+ "calcule": {
+  "title": "Calcule pe baza formulei chimice",
+  "subject": "Chimie",
+  "url": "chimie-7/calcule.html",
+  "q": [
+   {
+    "id": "cf-m1",
+    "at": "rapoarte",
+    "sec": "rapoarte",
+    "t": "mcq",
+    "q": "Raportul atomic H : N în amoniac (NH₃) este:",
+    "o": [
+     "1 : 3",
+     "3 : 1",
+     "3 : 14",
+     "14 : 3"
+    ],
+    "a": 1,
+    "e": "3 atomi de H la 1 atom de N. 3 : 14 este raportul de masă."
+   },
+   {
+    "id": "cf-m2",
+    "at": "rapoarte",
+    "sec": "rapoarte",
+    "t": "mcq",
+    "q": "Raportul de masă C : H în metan (CH₄) este:",
+    "o": [
+     "1 : 4",
+     "3 : 1",
+     "12 : 1",
+     "4 : 1"
+    ],
+    "a": 1,
+    "e": "12 : 4 = 3 : 1."
+   },
+   {
+    "id": "cf-m3",
+    "at": "procente",
+    "sec": "procente",
+    "t": "num",
+    "q": "Ce procent de masă de oxigen are oxidul de magneziu, MgO (Mg = 24)?",
+    "a": 40,
+    "e": "M = 40; 16 / 40 · 100 = 40% O (și 60% Mg)."
+   },
+   {
+    "id": "cf-m4",
+    "at": "element",
+    "sec": "element",
+    "t": "num",
+    "q": "Câte grame de calciu sunt în 300 g de carbonat de calciu, CaCO₃?",
+    "a": 120,
+    "e": "M = 40 + 12 + 48 = 100 g/mol; în 100 g sunt 40 g Ca; în 300 g: 120 g."
+   },
+   {
+    "id": "cf-m5",
+    "at": "formula",
+    "sec": "formula",
+    "t": "tf",
+    "q": "Ca să afli formula din procente, împarți fiecare procent la masa atomică a elementului.",
+    "a": true,
+    "e": "Apoi împarți rezultatele la cel mai mic dintre ele."
+   },
+   {
+    "id": "cf-1",
+    "at": "final",
+    "sec": "rapoarte",
+    "t": "mcq",
+    "q": "Raportul de masă H : O în apă este:",
+    "o": [
+     "2 : 1",
+     "1 : 8",
+     "1 : 16",
+     "2 : 16"
+    ],
+    "a": 1,
+    "e": "2 · 1 : 16 = 2 : 16 = 1 : 8."
+   },
+   {
+    "id": "cf-2",
+    "at": "final",
+    "sec": "procente",
+    "t": "num",
+    "q": "Ce procent de masă de sulf are trioxidul de sulf, SO₃?",
+    "a": 40,
+    "e": "M = 32 + 48 = 80; 32 / 80 · 100 = 40% S."
+   },
+   {
+    "id": "cf-3",
+    "at": "final",
+    "sec": "element",
+    "t": "num",
+    "q": "Câte grame de aluminiu sunt în 75 g de sulfură de aluminiu, Al₂S₃ (M = 150 g/mol)?",
+    "a": 27,
+    "e": "În 150 g sunt 54 g Al; în 75 g (jumătate): 27 g."
+   },
+   {
+    "id": "cf-4",
+    "at": "final",
+    "sec": "element",
+    "t": "num",
+    "q": "Ce masă de oxid de cupru (II), CuO (Cu = 64), conține 128 g de cupru? (în grame)",
+    "a": 160,
+    "e": "M = 80; 80 g CuO … 64 g Cu; x … 128 g → x = 160 g."
+   },
+   {
+    "id": "cf-5",
+    "at": "final",
+    "sec": "formula",
+    "t": "mcq",
+    "q": "Substanța cu 70% Fe și 30% O are formula:",
+    "o": [
+     "FeO",
+     "Fe₂O₃",
+     "Fe₃O₄",
+     "FeO₂"
+    ],
+    "a": 1,
+    "e": "Fe: 70/56 = 1,25; O: 30/16 = 1,875. Raport 1 : 1,5 = 2 : 3 → Fe₂O₃."
+   },
+   {
+    "id": "cf-6",
+    "at": "final",
+    "sec": "rapoarte",
+    "t": "tf",
+    "q": "Raportul atomic și raportul de masă sunt întotdeauna egale.",
+    "a": false,
+    "e": "Raportul atomic numără atomii; cel de masă ține cont și de masele atomice (H₂O: 2 : 1 față de 1 : 8)."
+   },
+   {
+    "id": "cf-7",
+    "at": "final",
+    "sec": "rapoarte",
+    "t": "match",
+    "q": "Asociază substanța cu raportul ei de masă.",
+    "pairs": [
+     [
+      "H₂O",
+      "H : O = 1 : 8"
+     ],
+     [
+      "CH₄",
+      "C : H = 3 : 1"
+     ],
+     [
+      "Al₂S₃",
+      "Al : S = 9 : 16"
+     ],
+     [
+      "SO₃",
+      "S : O = 2 : 3"
+     ]
+    ],
+    "e": "Indice × masa atomică, apoi simplifici: 2 : 16, 12 : 4, 54 : 96, 32 : 48."
+   },
+   {
+    "id": "cf-8",
+    "at": "final",
+    "sec": "procente",
+    "t": "tf",
+    "q": "Compoziția procentuală arată masa fiecărui element din 100 g de substanță.",
+    "a": true,
+    "e": "Definiția compoziției procentuale elementale de masă."
+   }
+  ]
+ },
+ "compusii-ionici": {
+  "title": "Formarea compușilor ionici",
+  "subject": "Chimie",
+  "url": "chimie-7/compusii-ionici.html",
+  "q": [
+   {
+    "id": "ci-m1",
+    "at": "formare",
+    "sec": "formare",
+    "t": "mcq",
+    "q": "Clorura de sodiu se formează prin:",
+    "o": [
+     "punere în comun de electroni",
+     "transferul unui electron de la sodiu la clor",
+     "transferul unui electron de la clor la sodiu",
+     "transferul unui proton"
+    ],
+    "a": 1,
+    "e": "Sodiul (metal) cedează, clorul (nemetal) acceptă: Na⁺ și Cl⁻."
+   },
+   {
+    "id": "ci-m2",
+    "at": "formare",
+    "sec": "formare",
+    "t": "tf",
+    "q": "Ionii cu semne contrare se atrag prin forțe electrostatice.",
+    "a": true,
+    "e": "Așa se formează compusul ionic."
+   },
+   {
+    "id": "ci-m3",
+    "at": "curent",
+    "sec": "curent",
+    "t": "mcq",
+    "q": "Ionii pozitivi se mai numesc cationi pentru că:",
+    "o": [
+     "sunt atrași de catod",
+     "sunt atrași de anod",
+     "sunt mai mari",
+     "nu au electroni"
+    ],
+    "a": 0,
+    "e": "Catodul e legat la polul negativ și atrage ionii pozitivi."
+   },
+   {
+    "id": "ci-m4",
+    "at": "curent",
+    "sec": "curent",
+    "t": "tf",
+    "q": "Clorura de sodiu solidă conduce curentul electric.",
+    "a": false,
+    "e": "În stare solidă ionii au poziții fixe; conduce doar în soluție sau topitură."
+   },
+   {
+    "id": "ci-m5",
+    "at": "cristal",
+    "sec": "cristal",
+    "t": "mcq",
+    "q": "Raportul ionilor în cristalul de clorură de calciu este Ca²⁺ : Cl⁻ =",
+    "o": [
+     "1 : 1",
+     "1 : 2",
+     "2 : 1",
+     "2 : 3"
+    ],
+    "a": 1,
+    "e": "Ca²⁺ are +2; trebuie doi Cl⁻ (−1 fiecare) ca să fie neutru."
+   },
+   {
+    "id": "ci-1",
+    "at": "final",
+    "sec": "curent",
+    "t": "tf",
+    "q": "Soluțiile apoase și topiturile compușilor ionici sunt electroliți.",
+    "a": true,
+    "e": "Conduc curentul, pentru că ionii sunt mobili."
+   },
+   {
+    "id": "ci-2",
+    "at": "final",
+    "sec": "curent",
+    "t": "match",
+    "q": "Asociază termenul cu explicația.",
+    "pairs": [
+     [
+      "catod",
+      "electrodul legat la polul negativ"
+     ],
+     [
+      "anod",
+      "electrodul legat la polul pozitiv"
+     ],
+     [
+      "cation",
+      "ion pozitiv"
+     ],
+     [
+      "anion",
+      "ion negativ"
+     ]
+    ],
+    "e": "Cationii merg la catod, anionii la anod."
+   },
+   {
+    "id": "ci-3",
+    "at": "final",
+    "sec": "cristal",
+    "t": "tf",
+    "q": "Cristalul de clorură de sodiu are sarcină electrică pozitivă.",
+    "a": false,
+    "e": "Cristalul e neutru: numărul sarcinilor pozitive e egal cu al celor negative."
+   },
+   {
+    "id": "ci-4",
+    "at": "final",
+    "sec": "cristal",
+    "t": "mcq",
+    "q": "La temperatura camerei, compușii ionici sunt:",
+    "o": [
+     "gaze",
+     "lichide",
+     "solizi",
+     "în toate cele trei stări"
+    ],
+    "a": 2,
+    "e": "Compușii ionici sunt solizi, cristalini. Compușii moleculari se găsesc în toate stările."
+   },
+   {
+    "id": "ci-5",
+    "at": "final",
+    "sec": "curent",
+    "t": "mcq",
+    "q": "De ce conduce curentul sarea topită?",
+    "o": [
+     "pentru că are electroni liberi, ca metalele",
+     "pentru că ionii devin mobili",
+     "pentru că se transformă în apă",
+     "nu conduce"
+    ],
+    "a": 1,
+    "e": "În topitură ionii nu mai sunt ficși și se pot deplasa spre electrozi."
+   },
+   {
+    "id": "ci-6",
+    "at": "final",
+    "sec": "cristal",
+    "t": "num",
+    "q": "În oxidul de aluminiu, ionii Al³⁺ și O²⁻ sunt în raportul 2 : x. Cât este x?",
+    "a": 3,
+    "e": "2 · (+3) = +6; ca să fie neutru, trebuie 3 · (−2) = −6. Raportul 2 : 3 (Al₂O₃)."
+   },
+   {
+    "id": "ci-7",
+    "at": "final",
+    "sec": "formare",
+    "t": "mcq",
+    "q": "Care pereche de elemente formează un compus ionic?",
+    "o": [
+     "H și Cl",
+     "Cl și Cl",
+     "Na și Cl",
+     "C și O"
+    ],
+    "a": 2,
+    "e": "Un metal (Na) și un nemetal (Cl): transfer de electroni."
+   },
+   {
+    "id": "ci-8",
+    "at": "final",
+    "sec": "curent",
+    "t": "tf",
+    "q": "Becul se aprinde când circuitul conține apă distilată.",
+    "a": false,
+    "e": "Apa distilată practic nu are ioni; becul se aprinde la saramură."
+   }
+  ]
+ },
+ "formulele": {
+  "title": "Formule chimice",
+  "subject": "Chimie",
+  "url": "chimie-7/formulele.html",
+  "q": [
+   {
+    "id": "fc-m1",
+    "at": "formula",
+    "sec": "formula",
+    "t": "num",
+    "q": "Câți atomi are în total molecula de metan, CH₄?",
+    "a": 5,
+    "e": "1 atom de C + 4 atomi de H = 5."
+   },
+   {
+    "id": "fc-m2",
+    "at": "formula",
+    "sec": "formula",
+    "t": "mcq",
+    "q": "Formula moleculei de sulf este:",
+    "o": [
+     "S",
+     "S₂",
+     "S₄",
+     "S₈"
+    ],
+    "a": 3,
+    "e": "Molecula de sulf are 8 atomi: S₈. Fosforul are P₄."
+   },
+   {
+    "id": "fc-m3",
+    "at": "valente",
+    "sec": "valente",
+    "t": "mcq",
+    "q": "Formula oxidului de aluminiu (Al III, O II) este:",
+    "o": [
+     "AlO",
+     "Al₃O₂",
+     "Al₂O₃",
+     "AlO₃"
+    ],
+    "a": 2,
+    "e": "În cruce: Al primește 2, O primește 3. Verificare: 3 · 2 = 2 · 3."
+   },
+   {
+    "id": "fc-m4",
+    "at": "valente",
+    "sec": "valente",
+    "t": "num",
+    "q": "Ce valență are azotul în NO₂? (scrie cifra arabă)",
+    "a": 4,
+    "e": "2 atomi O · 2 = 4, deci azotul are valența IV."
+   },
+   {
+    "id": "fc-m5",
+    "at": "ionici",
+    "sec": "ionici",
+    "t": "num",
+    "q": "Câți atomi sunt într-o moleculă de acid sulfuric, H₂SO₄?",
+    "a": 7,
+    "e": "2 H + 1 S + 4 O = 7 atomi."
+   },
+   {
+    "id": "fc-1",
+    "at": "final",
+    "sec": "valente",
+    "t": "mcq",
+    "q": "Formula clorurii de fier (III) este:",
+    "o": [
+     "FeCl",
+     "FeCl₂",
+     "FeCl₃",
+     "Fe₃Cl"
+    ],
+    "a": 2,
+    "e": "Fe III, Cl I → Fe₁Cl₃ = FeCl₃."
+   },
+   {
+    "id": "fc-2",
+    "at": "final",
+    "sec": "valente",
+    "t": "tf",
+    "q": "Formula oxidului de calciu se obține prin simplificarea lui Ca₂O₂ și este CaO.",
+    "a": true,
+    "e": "Ambele valențe sunt II; simplifici cu 2."
+   },
+   {
+    "id": "fc-3",
+    "at": "final",
+    "sec": "valente",
+    "t": "match",
+    "q": "Asociază substanța cu formula ei.",
+    "pairs": [
+     [
+      "amoniac",
+      "NH₃"
+     ],
+     [
+      "acid sulfhidric",
+      "H₂S"
+     ],
+     [
+      "dioxid de carbon",
+      "CO₂"
+     ],
+     [
+      "oxid de calciu",
+      "CaO"
+     ]
+    ],
+    "e": "Fiecare se obține din valențe: N III/H I, H I/S II, C IV/O II, Ca II/O II."
+   },
+   {
+    "id": "fc-4",
+    "at": "final",
+    "sec": "valente",
+    "t": "mcq",
+    "q": "În compusul SO₃, sulful are valența:",
+    "o": [
+     "II",
+     "III",
+     "IV",
+     "VI"
+    ],
+    "a": 3,
+    "e": "3 · II = 6 → valența VI."
+   },
+   {
+    "id": "fc-5",
+    "at": "final",
+    "sec": "ionici",
+    "t": "tf",
+    "q": "Formula NaCl reprezintă o moleculă de clorură de sodiu.",
+    "a": false,
+    "e": "La compușii ionici formula arată perechi de ioni (Na⁺Cl⁻), nu molecule."
+   },
+   {
+    "id": "fc-6",
+    "at": "final",
+    "sec": "ionici",
+    "t": "num",
+    "q": "Câți atomi de oxigen sunt în 5 molecule de CO și 15 molecule de NO₂?",
+    "a": 35,
+    "e": "5 · 1 + 15 · 2 = 5 + 30 = 35."
+   },
+   {
+    "id": "fc-7",
+    "at": "final",
+    "sec": "formula",
+    "t": "mcq",
+    "q": "Care substanță are molecule formate din 4 atomi ai aceluiași element?",
+    "o": [
+     "O₂",
+     "P₄",
+     "S₈",
+     "NH₃"
+    ],
+    "a": 1,
+    "e": "P₄: 4 atomi de fosfor. NH₃ are 4 atomi, dar din două elemente."
+   },
+   {
+    "id": "fc-8",
+    "at": "final",
+    "sec": "formula",
+    "t": "tf",
+    "q": "Indicele numeric 1 nu se scrie în formula chimică.",
+    "a": true,
+    "e": "De aceea scriem CO₂, nu C₁O₂."
+   }
+  ]
+ },
  "invelisul": {
   "title": "Învelișul de electroni. Configurații electronice",
   "subject": "Chimie",
@@ -2496,6 +3009,153 @@ window.BANK = {
     ],
     "a": 1,
     "e": "Fluorul: K 2, L 7, deci 7 electroni pe ultimul strat. Dublul: 14 electroni → siliciul, Z = 14 (K 2, L 8, M 4)."
+   }
+  ]
+ },
+ "ioni-molecule": {
+  "title": "Recapitulare: Ioni. Molecule. Calcule pe baza formulei chimice",
+  "subject": "Chimie",
+  "url": "chimie-7/ioni-molecule.html",
+  "q": [
+   {
+    "id": "ru-m1",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Care pereche conține un compus ionic și un compus molecular?",
+    "o": [
+     "NaCl și CaO",
+     "H₂O și NH₃",
+     "KCl și CH₄",
+     "Cl₂ și HCl"
+    ],
+    "a": 2,
+    "e": "KCl: metal + nemetal → ionic. CH₄: nemetale → molecular."
+   },
+   {
+    "id": "ru-m2",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Ionii O²⁻ și Na⁺ sunt izoelectronici.",
+    "a": true,
+    "e": "Amândoi au 10 electroni (8 + 2 și 11 − 1)."
+   },
+   {
+    "id": "ru-m3",
+    "at": "teste",
+    "sec": "teste",
+    "t": "num",
+    "q": "Câți atomi de hidrogen are molecula C₆H₁₂O₆?",
+    "a": 12,
+    "e": "Indicele lui H este 12."
+   },
+   {
+    "id": "ru-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Ionul E⁺ este izoelectronic cu ionul N³⁻ (10 electroni). Elementul E se află în:",
+    "o": [
+     "grupa 13, perioada 2",
+     "grupa 1, perioada 3",
+     "grupa 2, perioada 3",
+     "grupa 17, perioada 2"
+    ],
+    "a": 1,
+    "e": "E⁺ are 10 electroni, deci atomul E are 11: sodiul, grupa 1, perioada 3."
+   },
+   {
+    "id": "ru-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Într-un mol de molecule de clor (Cl₂) sunt:",
+    "o": [
+     "2 electroni puși în comun",
+     "12,044 · 10²³ atomi de clor",
+     "6,022 · 10²³ atomi de clor",
+     "35,5 molecule"
+    ],
+    "a": 1,
+    "e": "6,022 · 10²³ molecule × 2 atomi = 12,044 · 10²³ atomi."
+   },
+   {
+    "id": "ru-3",
+    "at": "final",
+    "sec": "tabel",
+    "t": "num",
+    "q": "Câte grame de calciu sunt în 200 g de carbonat de calciu, CaCO₃?",
+    "a": 80,
+    "e": "M = 100 g/mol, 40 g Ca în 100 g; în 200 g: 80 g."
+   },
+   {
+    "id": "ru-4",
+    "at": "final",
+    "sec": "teste",
+    "t": "mcq",
+    "q": "Oxidul MO al unui metal divalent conține 40% oxigen. Metalul este:",
+    "o": [
+     "calciul",
+     "magneziul",
+     "zincul",
+     "cuprul"
+    ],
+    "a": 1,
+    "e": "100 g: 40 g O = 2,5 mol → 2,5 mol metal = 60 g → masa atomică 24: magneziul (MgO)."
+   },
+   {
+    "id": "ru-5",
+    "at": "final",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Compușii moleculari se găsesc, la temperatura camerei, în toate cele trei stări de agregare.",
+    "a": true,
+    "e": "Gaze (O₂), lichide (apa), solide (iodul)."
+   },
+   {
+    "id": "ru-6",
+    "at": "final",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Asociază termenul cu exemplul.",
+    "pairs": [
+     [
+      "ion pozitiv",
+      "Al³⁺"
+     ],
+     [
+      "ion negativ",
+      "S²⁻"
+     ],
+     [
+      "moleculă diatomică",
+      "HCl"
+     ],
+     [
+      "compus ionic",
+      "CaCl₂"
+     ]
+    ],
+    "e": "Semn + sau − → ion; nemetale → moleculă; metal + nemetal → compus ionic."
+   },
+   {
+    "id": "ru-7",
+    "at": "final",
+    "sec": "teste",
+    "t": "num",
+    "q": "O substanță are 24 de atomi în moleculă și raportul atomic C : H : O = 1 : 2 : 1. Câți atomi de carbon are molecula?",
+    "a": 6,
+    "e": "4 părți; 24 / 4 = 6 → C₆H₁₂O₆."
+   },
+   {
+    "id": "ru-8",
+    "at": "final",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Valența metalelor din grupele principale este egală cu 18 minus numărul grupei.",
+    "a": false,
+    "e": "Pentru metale: cifra unităților din numărul grupei. 18 − grupa e regula nemetalelor față de hidrogen."
    }
   ]
  },
@@ -2670,6 +3330,723 @@ window.BANK = {
     "q": "Câți moli de atomi de aluminiu sunt în 54 g de aluminiu (Al = 27)?",
     "a": 2,
     "e": "n = 54 / 27 = 2 mol."
+   }
+  ]
+ },
+ "masa-molara": {
+  "title": "Masă molară. Calcule pe baza masei molare",
+  "subject": "Chimie",
+  "url": "chimie-7/masa-molara.html",
+  "q": [
+   {
+    "id": "mm-m1",
+    "at": "molul",
+    "sec": "molul",
+    "t": "tf",
+    "q": "Un mol de oxigen și un mol de fier conțin același număr de particule.",
+    "a": true,
+    "e": "Orice mol conține 6,022 · 10²³ particule."
+   },
+   {
+    "id": "mm-m2",
+    "at": "molul",
+    "sec": "molul",
+    "t": "mcq",
+    "q": "Unitatea de măsură pentru cantitatea de substanță este:",
+    "o": [
+     "kilogramul",
+     "gramul",
+     "molul",
+     "g/mol"
+    ],
+    "a": 2,
+    "e": "Cantitatea de substanță (n) se măsoară în moli; g/mol e unitatea masei molare."
+   },
+   {
+    "id": "mm-m3",
+    "at": "molara",
+    "sec": "molara",
+    "t": "num",
+    "q": "Calculează masa molară a amoniacului, NH₃ (N = 14, H = 1), în g/mol.",
+    "a": 17,
+    "e": "14 + 3 · 1 = 17 g/mol."
+   },
+   {
+    "id": "mm-m4",
+    "at": "molara",
+    "sec": "molara",
+    "t": "num",
+    "q": "Calculează masa molară a dioxidului de carbon, CO₂ (C = 12, O = 16), în g/mol.",
+    "a": 44,
+    "e": "12 + 2 · 16 = 44 g/mol."
+   },
+   {
+    "id": "mm-m5",
+    "at": "calcule",
+    "sec": "calcule",
+    "t": "num",
+    "q": "Câți moli de apă sunt în 540 g de apă?",
+    "a": 30,
+    "e": "M(H₂O) = 18 g/mol; n = 540 / 18 = 30 mol."
+   },
+   {
+    "id": "mm-m6",
+    "at": "calcule",
+    "sec": "calcule",
+    "t": "num",
+    "q": "Câte grame cântăresc 3 mol de hidroxid de sodiu, NaOH (Na = 23)?",
+    "a": 120,
+    "e": "M = 23 + 16 + 1 = 40 g/mol; m = 3 · 40 = 120 g."
+   },
+   {
+    "id": "mm-1",
+    "at": "final",
+    "sec": "molara",
+    "t": "mcq",
+    "q": "Masa molară a sulfurii de fier (III), Fe₂S₃, este:",
+    "o": [
+     "88 g/mol",
+     "152 g/mol",
+     "208 g/mol",
+     "200 g/mol"
+    ],
+    "a": 2,
+    "e": "2 · 56 + 3 · 32 = 112 + 96 = 208 g/mol."
+   },
+   {
+    "id": "mm-2",
+    "at": "final",
+    "sec": "calcule",
+    "t": "tf",
+    "q": "50 mmol de apă cântăresc 0,9 g.",
+    "a": true,
+    "e": "50 mmol · 18 mg/mmol = 900 mg = 0,9 g."
+   },
+   {
+    "id": "mm-3",
+    "at": "final",
+    "sec": "calcule",
+    "t": "num",
+    "q": "Câți kilomoli de trioxid de sulf (SO₃) sunt în 800 kg de SO₃?",
+    "a": 10,
+    "e": "M = 32 + 3 · 16 = 80 → 80 kg/kmol; n = 800 / 80 = 10 kmol."
+   },
+   {
+    "id": "mm-4",
+    "at": "final",
+    "sec": "calcule",
+    "t": "tf",
+    "q": "72,264 · 10²³ molecule de oxigen (O₂) cântăresc 38,4 g.",
+    "a": false,
+    "e": "72,264 / 6,022 = 12 mol; 12 · 32 = 384 g, nu 38,4 g."
+   },
+   {
+    "id": "mm-5",
+    "at": "final",
+    "sec": "calcule",
+    "t": "mcq",
+    "q": "Relația corectă dintre cantitatea de substanță, masă și masa molară este:",
+    "o": [
+     "n = m · M",
+     "n = M / m",
+     "n = m / M",
+     "n = m + M"
+    ],
+    "a": 2,
+    "e": "n = m / M (mol = g : g/mol)."
+   },
+   {
+    "id": "mm-6",
+    "at": "final",
+    "sec": "calcule",
+    "t": "match",
+    "q": "Asociază cantitatea cu masa ei.",
+    "pairs": [
+     [
+      "1 mol de Fe",
+      "56 g"
+     ],
+     [
+      "1 mol de H₂",
+      "2 g"
+     ],
+     [
+      "1 mol de NaCl",
+      "58,5 g"
+     ],
+     [
+      "1 mol de NH₃",
+      "17 g"
+     ]
+    ],
+    "e": "Masa unui mol = masa molară în grame."
+   },
+   {
+    "id": "mm-7",
+    "at": "final",
+    "sec": "calcule",
+    "t": "num",
+    "q": "Câți moli de oxigen (O₂) sunt în 1280 g de oxigen?",
+    "a": 40,
+    "e": "M(O₂) = 32 g/mol; 1280 / 32 = 40 mol."
+   },
+   {
+    "id": "mm-8",
+    "at": "final",
+    "sec": "molul",
+    "t": "tf",
+    "q": "Amestecul echimolar conține aceeași masă din fiecare componentă.",
+    "a": false,
+    "e": "Conține același număr de moli din fiecare componentă; masele diferă."
+   }
+  ]
+ },
+ "metalele": {
+  "title": "Metale. Formarea ionilor pozitivi",
+  "subject": "Chimie",
+  "url": "chimie-7/metalele.html",
+  "q": [
+   {
+    "id": "ip-m1",
+    "at": "stabil",
+    "sec": "stabil",
+    "t": "mcq",
+    "q": "Ce configurație stabilă are heliul?",
+    "o": [
+     "octet",
+     "dublet",
+     "8 electroni pe stratul L",
+     "1 electron pe stratul K"
+    ],
+    "a": 1,
+    "e": "Heliul are 2 electroni pe stratul K, care e plin: dublet."
+   },
+   {
+    "id": "ip-m2",
+    "at": "stabil",
+    "sec": "stabil",
+    "t": "tf",
+    "q": "Gazele nobile au tendință foarte redusă de a se combina, pentru că au ultimul strat complet ocupat.",
+    "a": true,
+    "e": "Dubletul sau octetul de pe ultimul strat le face foarte stabile."
+   },
+   {
+    "id": "ip-m3",
+    "at": "ionizare",
+    "sec": "ionizare",
+    "t": "num",
+    "q": "Câți electroni are ionul Na⁺ (sodiul are Z = 11)?",
+    "a": 10,
+    "e": "Atomul are 11 electroni; cedează unul și rămân 10."
+   },
+   {
+    "id": "ip-m4",
+    "at": "ionizare",
+    "sec": "ionizare",
+    "t": "mcq",
+    "q": "Prin ionizarea atomului de sodiu se schimbă:",
+    "o": [
+     "numărul de protoni",
+     "numărul de electroni",
+     "numărul de neutroni",
+     "simbolul elementului"
+    ],
+    "a": 1,
+    "e": "Doar electronii se schimbă (11 → 10). Nucleul rămâne același."
+   },
+   {
+    "id": "ip-m5",
+    "at": "izoelectronic",
+    "sec": "izoelectronic",
+    "t": "mcq",
+    "q": "Ionul Ca²⁺ este izoelectronic cu:",
+    "o": [
+     "neonul",
+     "argonul",
+     "heliul",
+     "calciul"
+    ],
+    "a": 1,
+    "e": "Ca (20 e⁻) cedează 2 electroni și rămâne cu 18, ca argonul."
+   },
+   {
+    "id": "ip-m6",
+    "at": "metale",
+    "sec": "metale",
+    "t": "tf",
+    "q": "Atomii cu 1, 2 sau 3 electroni de valență formează de obicei ioni negativi.",
+    "a": false,
+    "e": "Ei cedează electronii de valență și formează ioni pozitivi: sunt metale."
+   },
+   {
+    "id": "ip-1",
+    "at": "final",
+    "sec": "ionizare",
+    "t": "mcq",
+    "q": "Reprezentarea corectă a ionizării atomului de magneziu este:",
+    "o": [
+     "Mg → Mg⁺ + e⁻",
+     "Mg + 2e⁻ → Mg²⁻",
+     "Mg → Mg²⁺ + 2e⁻",
+     "Mg → Mg²⁺ + e⁻"
+    ],
+    "a": 2,
+    "e": "Magneziul (K 2, L 8, M 2) cedează cei 2 electroni de valență: Mg²⁺ + 2e⁻."
+   },
+   {
+    "id": "ip-2",
+    "at": "final",
+    "sec": "ionizare",
+    "t": "tf",
+    "q": "Un ion pozitiv are mai mulți electroni decât protoni.",
+    "a": false,
+    "e": "Invers: ionul pozitiv are mai puțini electroni decât protoni (de aceea sarcina e pozitivă)."
+   },
+   {
+    "id": "ip-3",
+    "at": "final",
+    "sec": "ionizare",
+    "t": "num",
+    "q": "Ionul Al³⁺ are 13 protoni. Câți electroni are?",
+    "a": 10,
+    "e": "13 − 3 = 10 electroni (a cedat 3)."
+   },
+   {
+    "id": "ip-4",
+    "at": "final",
+    "sec": "izoelectronic",
+    "t": "mcq",
+    "q": "Care grup conține numai specii izoelectronice?",
+    "o": [
+     "Na⁺, Mg²⁺, Ne",
+     "K⁺, Na⁺, Ar",
+     "Ca²⁺, Mg²⁺, He",
+     "Li⁺, Na⁺, K⁺"
+    ],
+    "a": 0,
+    "e": "Na⁺, Mg²⁺ și Ne au câte 10 electroni. K⁺ are 18, Li⁺ are 2."
+   },
+   {
+    "id": "ip-5",
+    "at": "final",
+    "sec": "metale",
+    "t": "match",
+    "q": "Asociază atomul cu ionul pe care îl formează.",
+    "pairs": [
+     [
+      "K (N: 1e⁻)",
+      "K⁺"
+     ],
+     [
+      "Ca (N: 2e⁻)",
+      "Ca²⁺"
+     ],
+     [
+      "Al (M: 3e⁻)",
+      "Al³⁺"
+     ],
+     [
+      "Li (L: 1e⁻)",
+      "Li⁺"
+     ]
+    ],
+    "e": "Sarcina ionului = numărul electronilor de valență cedați."
+   },
+   {
+    "id": "ip-6",
+    "at": "final",
+    "sec": "metale",
+    "t": "mcq",
+    "q": "Elementele care cedează electroni și formează ioni pozitivi au:",
+    "o": [
+     "caracter electronegativ",
+     "caracter electropozitiv",
+     "configurație de gaz nobil de la început",
+     "8 electroni de valență"
+    ],
+    "a": 1,
+    "e": "Caracter electropozitiv; din punct de vedere chimic, sunt metale."
+   },
+   {
+    "id": "ip-7",
+    "at": "final",
+    "sec": "ionizare",
+    "t": "tf",
+    "q": "Procesul de transformare a unui atom în ion se numește ionizare.",
+    "a": true,
+    "e": "Definiția din lecție."
+   },
+   {
+    "id": "ip-8",
+    "at": "final",
+    "sec": "izoelectronic",
+    "t": "num",
+    "q": "Elementul Y formează ionul Y²⁺, izoelectronic cu neonul (10 e⁻). Care este numărul atomic al lui Y?",
+    "a": 12,
+    "e": "Y²⁺ are 10 electroni; atomul avea cu 2 mai mult: 12. Y este magneziul."
+   }
+  ]
+ },
+ "moleculele": {
+  "title": "Molecule. Proprietăți fizice ale unor compuși moleculari",
+  "subject": "Chimie",
+  "url": "chimie-7/moleculele.html",
+  "q": [
+   {
+    "id": "mo-m1",
+    "at": "comun",
+    "sec": "comun",
+    "t": "tf",
+    "q": "Atomii nemetalelor pot forma molecule punând în comun electroni de pe ultimul strat.",
+    "a": true,
+    "e": "Așa se formează H₂, Cl₂, HCl, H₂O."
+   },
+   {
+    "id": "mo-m2",
+    "at": "comun",
+    "sec": "comun",
+    "t": "mcq",
+    "q": "Clorul își completează octetul în compusul cu sodiul prin:",
+    "o": [
+     "punere în comun de electroni",
+     "acceptarea unui electron",
+     "cedarea a 7 electroni",
+     "nu își completează octetul"
+    ],
+    "a": 1,
+    "e": "Cu metalul sodiu, clorul acceptă un electron și formează Cl⁻ (compus ionic)."
+   },
+   {
+    "id": "mo-m3",
+    "at": "exemple",
+    "sec": "exemple",
+    "t": "num",
+    "q": "Câte perechi de electroni pune în comun atomul de azot în molecula de amoniac?",
+    "a": 3,
+    "e": "Azotul are 5 electroni de valență; îi lipsesc 3 până la octet: 3 perechi cu 3 atomi de H."
+   },
+   {
+    "id": "mo-m4",
+    "at": "exemple",
+    "sec": "exemple",
+    "t": "mcq",
+    "q": "Care moleculă este poliatomică?",
+    "o": [
+     "H₂",
+     "Cl₂",
+     "HCl",
+     "H₂O"
+    ],
+    "a": 3,
+    "e": "H₂O are 3 atomi; celelalte au câte 2 (diatomice)."
+   },
+   {
+    "id": "mo-m5",
+    "at": "modele",
+    "sec": "modele",
+    "t": "num",
+    "q": "Câți atomi sunt în 5 molecule de clor (Cl₂)?",
+    "a": 10,
+    "e": "5 · 2 = 10 atomi."
+   },
+   {
+    "id": "mo-m6",
+    "at": "proprietati",
+    "sec": "proprietati",
+    "t": "mcq",
+    "q": "Care substanță moleculară este lichidă la temperatura camerei?",
+    "o": [
+     "metanul",
+     "bromul",
+     "iodul",
+     "clorul"
+    ],
+    "a": 1,
+    "e": "Bromul și apa sunt lichide; metanul și clorul sunt gaze; iodul e solid."
+   },
+   {
+    "id": "mo-1",
+    "at": "final",
+    "sec": "exemple",
+    "t": "mcq",
+    "q": "În molecula de apă, atomul de oxigen pune în comun:",
+    "o": [
+     "1 electron",
+     "2 electroni",
+     "6 electroni",
+     "8 electroni"
+    ],
+    "a": 1,
+    "e": "Oxigenul are 6 electroni de valență și îi lipsesc 2: pune în comun 2, câte unul cu fiecare H."
+   },
+   {
+    "id": "mo-2",
+    "at": "final",
+    "sec": "exemple",
+    "t": "tf",
+    "q": "În molecula de hidrogen, fiecare atom ajunge la configurația de dublet a heliului.",
+    "a": true,
+    "e": "Perechea pusă în comun dă fiecărui H câte 2 electroni."
+   },
+   {
+    "id": "mo-3",
+    "at": "final",
+    "sec": "modele",
+    "t": "num",
+    "q": "Câți atomi de hidrogen sunt în 7 molecule de metan (CH₄)?",
+    "a": 28,
+    "e": "Fiecare CH₄ are 4 atomi de H: 7 · 4 = 28."
+   },
+   {
+    "id": "mo-4",
+    "at": "final",
+    "sec": "modele",
+    "t": "match",
+    "q": "Asociază numărul de molecule cu numărul de atomi.",
+    "pairs": [
+     [
+      "5 molecule de Cl₂",
+      "10 atomi"
+     ],
+     [
+      "3 molecule de H₂O",
+      "9 atomi"
+     ],
+     [
+      "6 molecule de NH₃",
+      "24 de atomi"
+     ],
+     [
+      "7 molecule de CH₄",
+      "35 de atomi"
+     ]
+    ],
+    "e": "Cl₂: 2 atomi; H₂O: 3; NH₃: 4; CH₄: 5. Înmulțești cu numărul de molecule."
+   },
+   {
+    "id": "mo-5",
+    "at": "final",
+    "sec": "proprietati",
+    "t": "tf",
+    "q": "Compușii moleculari în stare pură conduc curentul electric.",
+    "a": false,
+    "e": "În stare pură nu conduc: nu au ioni mobili."
+   },
+   {
+    "id": "mo-6",
+    "at": "final",
+    "sec": "proprietati",
+    "t": "mcq",
+    "q": "Spre deosebire de compușii ionici, compușii moleculari:",
+    "o": [
+     "sunt toți solizi",
+     "se găsesc în toate stările de agregare",
+     "conduc curentul în stare solidă",
+     "sunt formați din ioni"
+    ],
+    "a": 1,
+    "e": "Compușii ionici sunt solizi; cei moleculari pot fi gaze, lichide sau solizi."
+   },
+   {
+    "id": "mo-7",
+    "at": "final",
+    "sec": "comun",
+    "t": "mcq",
+    "q": "Perechea de electroni pusă în comun se reprezintă prin:",
+    "o": [
+     "un punct",
+     "o liniuță între simboluri",
+     "un semn +",
+     "o paranteză"
+    ],
+    "a": 1,
+    "e": "H–H, Cl–Cl: liniuța înseamnă o pereche de electroni pusă în comun."
+   },
+   {
+    "id": "mo-8",
+    "at": "final",
+    "sec": "exemple",
+    "t": "num",
+    "q": "Câți atomi are molecula de apă oxigenată (H₂O₂)?",
+    "a": 4,
+    "e": "2 atomi de H + 2 atomi de O = 4."
+   }
+  ]
+ },
+ "nemetalele": {
+  "title": "Nemetale. Formarea ionilor negativi",
+  "subject": "Chimie",
+  "url": "chimie-7/nemetalele.html",
+  "q": [
+   {
+    "id": "in-m1",
+    "at": "ionizare",
+    "sec": "ionizare",
+    "t": "num",
+    "q": "Câți electroni are ionul Cl⁻ (clorul are Z = 17)?",
+    "a": 18,
+    "e": "Atomul are 17 electroni; acceptă unul: 18."
+   },
+   {
+    "id": "in-m2",
+    "at": "ionizare",
+    "sec": "ionizare",
+    "t": "mcq",
+    "q": "Ionul Cl⁻ este izoelectronic cu:",
+    "o": [
+     "neonul",
+     "argonul",
+     "sodiul",
+     "heliul"
+    ],
+    "a": 1,
+    "e": "Are 18 electroni, ca atomul de argon."
+   },
+   {
+    "id": "in-m3",
+    "at": "nemetale",
+    "sec": "nemetale",
+    "t": "mcq",
+    "q": "Atomul de sulf (K 2, L 8, M 6) formează ionul:",
+    "o": [
+     "S⁶⁺",
+     "S²⁺",
+     "S²⁻",
+     "S⁻"
+    ],
+    "a": 2,
+    "e": "Are 6 electroni de valență, acceptă 2 până la octet: S²⁻."
+   },
+   {
+    "id": "in-m4",
+    "at": "nemetale",
+    "sec": "nemetale",
+    "t": "tf",
+    "q": "Elementele care formează ioni negativi au caracter electronegativ și sunt nemetale.",
+    "a": true,
+    "e": "Exact: acceptă electroni → electronegative → nemetale."
+   },
+   {
+    "id": "in-m5",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "Care reprezentare este corectă?",
+    "o": [
+     "Cl + 2e⁻ → Cl²⁻",
+     "K → K²⁺ + 2e⁻",
+     "O + 2e⁻ → O²⁻",
+     "N + 5e⁻ → N⁵⁻"
+    ],
+    "a": 2,
+    "e": "Oxigenul are 6 electroni de valență și acceptă 2. Clorul acceptă 1, potasiul cedează 1, azotul acceptă 3."
+   },
+   {
+    "id": "in-1",
+    "at": "final",
+    "sec": "ionizare",
+    "t": "tf",
+    "q": "Într-un ion negativ, numărul electronilor este mai mare decât numărul protonilor.",
+    "a": true,
+    "e": "De aici vine sarcina negativă: Cl⁻ are 18 electroni și 17 protoni."
+   },
+   {
+    "id": "in-2",
+    "at": "final",
+    "sec": "ionizare",
+    "t": "num",
+    "q": "Ionul N³⁻ provine din atomul de azot (Z = 7). Câți electroni are?",
+    "a": 10,
+    "e": "7 + 3 = 10 electroni, ca neonul."
+   },
+   {
+    "id": "in-3",
+    "at": "final",
+    "sec": "nemetale",
+    "t": "match",
+    "q": "Asociază atomul cu ionul pe care îl formează.",
+    "pairs": [
+     [
+      "F (7 e⁻ de valență)",
+      "F⁻"
+     ],
+     [
+      "O (6 e⁻ de valență)",
+      "O²⁻"
+     ],
+     [
+      "P (5 e⁻ de valență)",
+      "P³⁻"
+     ],
+     [
+      "Na (1 e⁻ de valență)",
+      "Na⁺"
+     ]
+    ],
+    "e": "Nemetalele acceptă 8 − (electroni de valență); metalul cedează electronii de valență."
+   },
+   {
+    "id": "in-4",
+    "at": "final",
+    "sec": "nemetale",
+    "t": "mcq",
+    "q": "Atomii care au 5, 6 sau 7 electroni de valență:",
+    "o": [
+     "cedează electroni și formează ioni pozitivi",
+     "acceptă electroni și formează ioni negativi",
+     "nu formează ioni",
+     "au deja octet"
+    ],
+    "a": 1,
+    "e": "Le lipsesc 3, 2 sau 1 electroni până la octet și îi acceptă."
+   },
+   {
+    "id": "in-5",
+    "at": "final",
+    "sec": "nemetale",
+    "t": "tf",
+    "q": "Ionul pozitiv se formează prin acceptare de electroni.",
+    "a": false,
+    "e": "Ionul pozitiv se formează prin cedare de electroni; prin acceptare se formează ionul negativ."
+   },
+   {
+    "id": "in-6",
+    "at": "final",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "Care ioni sunt izoelectronici între ei?",
+    "o": [
+     "K⁺, Ca²⁺, Cl⁻",
+     "Na⁺, K⁺, Cl⁻",
+     "Mg²⁺, Cl⁻, Ar",
+     "Li⁺, F⁻, Ne"
+    ],
+    "a": 0,
+    "e": "K⁺, Ca²⁺ și Cl⁻ au câte 18 electroni."
+   },
+   {
+    "id": "in-7",
+    "at": "final",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "Elementul X are Z = 16. Ionul lui are sarcina:",
+    "o": [
+     "+2",
+     "−2",
+     "+6",
+     "−1"
+    ],
+    "a": 1,
+    "e": "Z = 16: K 2, L 8, M 6 → acceptă 2 electroni → X²⁻ (sulful)."
+   },
+   {
+    "id": "in-8",
+    "at": "final",
+    "sec": "ionizare",
+    "t": "num",
+    "q": "Câți protoni are ionul S²⁻ (sulful are Z = 16)?",
+    "a": 16,
+    "e": "La ionizare protonii nu se schimbă: 16. Electronii sunt 18."
    }
   ]
  },
@@ -2850,6 +4227,215 @@ window.BANK = {
     ],
     "a": 1,
     "e": "K 2, L 8, M 5 = 15 electroni, deci Z = 15 (fosforul), grupa 15, perioada 3."
+   }
+  ]
+ },
+ "valenta": {
+  "title": "Valența",
+  "subject": "Chimie",
+  "url": "chimie-7/valenta.html",
+  "q": [
+   {
+    "id": "va-m1",
+    "at": "definitie",
+    "sec": "definitie",
+    "t": "mcq",
+    "q": "Valența reprezintă:",
+    "o": [
+     "numărul de protoni din nucleu",
+     "capacitatea de combinare a atomului unui element cu alți atomi",
+     "numărul de straturi ocupate",
+     "masa atomului"
+    ],
+    "a": 1,
+    "e": "Definiția din manual. Depinde de electronii de valență."
+   },
+   {
+    "id": "va-m2",
+    "at": "definitie",
+    "sec": "definitie",
+    "t": "tf",
+    "q": "Un element cu valența II este divalent.",
+    "a": true,
+    "e": "I monovalent, II divalent, III trivalent, IV tetravalent."
+   },
+   {
+    "id": "va-m3",
+    "at": "metale",
+    "sec": "metale",
+    "t": "mcq",
+    "q": "Ce valență are aluminiul (grupa 13)?",
+    "o": [
+     "I",
+     "II",
+     "III",
+     "XIII"
+    ],
+    "a": 2,
+    "e": "Cifra unităților din 13 este 3: valența III."
+   },
+   {
+    "id": "va-m4",
+    "at": "metale",
+    "sec": "metale",
+    "t": "tf",
+    "q": "Cuprul are valențele I și II.",
+    "a": true,
+    "e": "Metal din grupele secundare; valențele se rețin."
+   },
+   {
+    "id": "va-m5",
+    "at": "nemetale",
+    "sec": "nemetale",
+    "t": "mcq",
+    "q": "Valența fosforului (grupa 15) față de hidrogen este:",
+    "o": [
+     "V",
+     "III",
+     "II",
+     "I"
+    ],
+    "a": 1,
+    "e": "18 − 15 = 3: valența III (ca la azot în NH₃)."
+   },
+   {
+    "id": "va-m6",
+    "at": "nemetale",
+    "sec": "nemetale",
+    "t": "mcq",
+    "q": "Valența maximă a sulfului față de oxigen este:",
+    "o": [
+     "II",
+     "IV",
+     "VI",
+     "VIII"
+    ],
+    "a": 2,
+    "e": "Grupa 16 → cifra unităților 6 → valența VI."
+   },
+   {
+    "id": "va-1",
+    "at": "final",
+    "sec": "nemetale",
+    "t": "tf",
+    "q": "Valența nemetalelor față de hidrogen este egală cu diferența dintre 18 și numărul grupei.",
+    "a": true,
+    "e": "Exemplu: Br (17) → I; S (16) → II; N (15) → III."
+   },
+   {
+    "id": "va-2",
+    "at": "final",
+    "sec": "metale",
+    "t": "match",
+    "q": "Asociază metalul cu valența lui.",
+    "pairs": [
+     [
+      "Ag",
+      "I"
+     ],
+     [
+      "Zn",
+      "II"
+     ],
+     [
+      "Al",
+      "III"
+     ],
+     [
+      "Fe",
+      "II și III"
+     ]
+    ],
+    "e": "Al: grupa 13 → III. Ag, Zn, Fe sunt din grupele secundare: se rețin."
+   },
+   {
+    "id": "va-3",
+    "at": "final",
+    "sec": "nemetale",
+    "t": "mcq",
+    "q": "Care element are o singură valență?",
+    "o": [
+     "sulful",
+     "clorul",
+     "fluorul",
+     "azotul"
+    ],
+    "a": 2,
+    "e": "Fluorul are numai valența I; oxigenul numai II."
+   },
+   {
+    "id": "va-4",
+    "at": "final",
+    "sec": "definitie",
+    "t": "tf",
+    "q": "Valența depinde de numărul de neutroni din nucleu.",
+    "a": false,
+    "e": "Valența depinde de numărul electronilor de pe ultimul strat (electronii de valență)."
+   },
+   {
+    "id": "va-5",
+    "at": "final",
+    "sec": "nemetale",
+    "t": "mcq",
+    "q": "În metan, CH₄, carbonul are valența:",
+    "o": [
+     "I",
+     "II",
+     "IV",
+     "VI"
+    ],
+    "a": 2,
+    "e": "Carbonul pune în comun 4 electroni, câte unul cu fiecare H: valența IV."
+   },
+   {
+    "id": "va-6",
+    "at": "final",
+    "sec": "metale",
+    "t": "mcq",
+    "q": "Potasiul (grupa 1) are valența:",
+    "o": [
+     "I",
+     "II",
+     "VII",
+     "XIX"
+    ],
+    "a": 0,
+    "e": "Grupa 1: cedează un electron, valența I."
+   },
+   {
+    "id": "va-7",
+    "at": "final",
+    "sec": "nemetale",
+    "t": "match",
+    "q": "Asociază nemetalul cu valența lui față de hidrogen.",
+    "pairs": [
+     [
+      "Cl",
+      "I"
+     ],
+     [
+      "O",
+      "II"
+     ],
+     [
+      "N",
+      "III"
+     ],
+     [
+      "C",
+      "IV"
+     ]
+    ],
+    "e": "18 − 17 = 1, 18 − 16 = 2, 18 − 15 = 3, 18 − 14 = 4."
+   },
+   {
+    "id": "va-8",
+    "at": "final",
+    "sec": "nemetale",
+    "t": "tf",
+    "q": "Oxigenul are valențele II, IV și VI, ca sulful.",
+    "a": false,
+    "e": "Oxigenul este o excepție: are numai valența II."
    }
   ]
  },
@@ -7171,4 +8757,4 @@ window.BANK = {
   ]
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}];

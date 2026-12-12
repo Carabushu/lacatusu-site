@@ -1,0 +1,82 @@
+# Banca testelor recapitulative pentru Chimie 7, Unitatea 4. Model: continut/MODEL-teste.yaml
+# Id-urile (prefix rc4-, unic în tot site-ul) nu se schimbă niciodată. Întrebările urmează tipurile din testul de evaluare al unității din manual (pag. 86) și exercițiile lecțiilor, rescrise, cu numere noi la calcule.
+unitate: 4
+timp: 30
+nr_teste: 10
+intrebari:
+
+# ---------- I. Alege varianta corectă (mcq) ----------
+- {id: rc4-a01, t: mcq, lectie: metalele, sec: stabil, q: "Configurația stabilă de octet înseamnă:", o: ["2 electroni pe stratul K", "8 electroni pe ultimul strat", "8 protoni în nucleu", "8 straturi ocupate"], a: 1, e: "Octet = 8 electroni pe ultimul strat (neon, argon). 2 electroni pe K = dublet."}
+- {id: rc4-a02, t: mcq, lectie: metalele, sec: ionizare, q: "Ionul Na⁺ are:", o: ["11 protoni și 11 electroni", "11 protoni și 10 electroni", "10 protoni și 11 electroni", "12 protoni și 11 electroni"], a: 1, e: "Protonii nu se schimbă (11); sodiul a cedat un electron (10)."}
+- {id: rc4-a03, t: mcq, lectie: metalele, sec: ionizare, q: "Reprezentarea corectă a ionizării atomului de aluminiu este:", o: ["Al → Al⁺ + e⁻", "Al + 3e⁻ → Al³⁻", "Al → Al³⁺ + 3e⁻", "Al → Al²⁺ + 2e⁻"], a: 2, e: "Aluminiul (K 2, L 8, M 3) cedează 3 electroni de valență."}
+- {id: rc4-a04, t: mcq, lectie: metalele, sec: izoelectronic, q: "Ionul Mg²⁺ este izoelectronic cu:", o: ["Ar", "Ne", "He", "Na"], a: 1, e: "Mg (12 e⁻) cedează 2 → 10 electroni, ca neonul."}
+- {id: rc4-a05, t: mcq, lectie: nemetalele, sec: nemetale, q: "Atomul de fluor (Z = 9) formează ionul:", o: ["F⁺", "F⁻", "F²⁻", "F⁷⁺"], a: 1, e: "K 2, L 7 → acceptă 1 electron: F⁻ (10 electroni, ca neonul)."}
+- {id: rc4-a06, t: mcq, lectie: nemetalele, sec: ionizare, q: "Ionul S²⁻ are:", o: ["16 electroni", "14 electroni", "18 electroni", "32 de electroni"], a: 2, e: "Sulful are 16 electroni și acceptă 2: 18."}
+- {id: rc4-a07, t: mcq, lectie: nemetalele, sec: nemetale, q: "Elementele care acceptă electroni și formează ioni negativi:", o: ["au caracter electropozitiv", "sunt metale", "au caracter electronegativ", "sunt gaze nobile"], a: 2, e: "Acceptă electroni → caracter electronegativ → nemetale."}
+- {id: rc4-a08, t: mcq, lectie: compusii-ionici, sec: curent, q: "Ionii negativi se numesc anioni pentru că:", o: ["sunt atrași de anod", "sunt atrași de catod", "nu au electroni", "sunt neutri"], a: 0, e: "Anodul e legat la polul pozitiv și atrage ionii negativi."}
+- {id: rc4-a09, t: mcq, lectie: compusii-ionici, sec: curent, q: "Conduce curentul electric:", o: ["sarea de bucătărie solidă", "apa distilată", "saramura", "zahărul solid"], a: 2, e: "În saramură ionii sunt mobili: e un electrolit."}
+- {id: rc4-a10, t: mcq, lectie: compusii-ionici, sec: cristal, q: "În cristalul de clorură de magneziu, raportul Mg²⁺ : Cl⁻ este:", o: ["1 : 1", "2 : 1", "1 : 2", "1 : 3"], a: 2, e: "Mg²⁺ (+2) are nevoie de doi Cl⁻ (−1) ca să fie neutru: MgCl₂."}
+- {id: rc4-a11, t: mcq, lectie: moleculele, sec: exemple, q: "În molecula de amoniac, atomul de azot pune în comun:", o: ["1 electron", "2 electroni", "3 electroni", "5 electroni"], a: 2, e: "Azotul are 5 electroni de valență, îi lipsesc 3: îi pune în comun cu 3 atomi de H."}
+- {id: rc4-a12, t: mcq, lectie: moleculele, sec: exemple, q: "Este moleculă diatomică:", o: ["H₂O", "NH₃", "HCl", "CH₄"], a: 2, e: "HCl are 2 atomi; celelalte sunt poliatomice."}
+- {id: rc4-a13, t: mcq, lectie: moleculele, sec: proprietati, q: "La temperatura camerei, iodul este:", o: ["gaz", "lichid", "solid", "plasmă"], a: 2, e: "Iodul și sulful sunt solide; apa și bromul lichide; clorul gaz."}
+- {id: rc4-a14, t: mcq, lectie: valenta, sec: metale, q: "Calciul (grupa 2) are valența:", o: ["I", "II", "XX", "IV"], a: 1, e: "Metal din grupa 2: valența II."}
+- {id: rc4-a15, t: mcq, lectie: valenta, sec: nemetale, q: "Valența bromului (grupa 17) față de hidrogen este:", o: ["I", "V", "VII", "XVII"], a: 0, e: "18 − 17 = 1: HBr."}
+- {id: rc4-a16, t: mcq, lectie: valenta, sec: nemetale, q: "Are numai valența II:", o: ["sulful", "oxigenul", "fierul", "azotul"], a: 1, e: "Oxigenul are numai valența II (excepție); sulful are II, IV, VI."}
+- {id: rc4-a17, t: mcq, lectie: formulele, sec: valente, q: "Formula sulfurii de sodiu (Na I, S II) este:", o: ["NaS", "NaS₂", "Na₂S", "Na₂S₂"], a: 2, e: "În cruce: Na primește 2, S primește 1 → Na₂S."}
+- {id: rc4-a18, t: mcq, lectie: formulele, sec: valente, q: "În compusul CO, carbonul are valența:", o: ["I", "II", "III", "IV"], a: 1, e: "1 atom O · II = 2 → carbonul are valența II."}
+- {id: rc4-a19, t: mcq, lectie: formulele, sec: formula, q: "Formula P₄ arată:", o: ["4 molecule de fosfor", "o moleculă formată din 4 atomi de fosfor", "fosfor cu valența IV", "4 grame de fosfor"], a: 1, e: "Indicele 4 arată numărul de atomi din moleculă."}
+- {id: rc4-a20, t: mcq, lectie: masa-molara, sec: molara, q: "Masa molară a carbonatului de calciu, CaCO₃, este:", o: ["68 g/mol", "100 g/mol", "84 g/mol", "116 g/mol"], a: 1, e: "40 + 12 + 3 · 16 = 100 g/mol."}
+- {id: rc4-a21, t: mcq, lectie: masa-molara, sec: molul, q: "Un mol de apă conține:", o: ["18 molecule", "6,022 · 10²³ molecule", "3 molecule", "6,022 · 10²³ atomi de oxigen și nimic altceva"], a: 1, e: "Orice mol conține 6,022 · 10²³ particule; 18 g e masa lui."}
+- {id: rc4-a22, t: mcq, lectie: masa-molara, sec: calcule, q: "2 mol de dioxid de carbon (CO₂) cântăresc:", o: ["44 g", "88 g", "56 g", "22 g"], a: 1, e: "M = 44 g/mol; 2 · 44 = 88 g."}
+- {id: rc4-a23, t: mcq, lectie: calcule, sec: rapoarte, q: "Raportul de masă Ca : C : O în CaCO₃ este:", o: ["1 : 1 : 3", "40 : 12 : 16", "10 : 3 : 12", "3 : 1 : 4"], a: 2, e: "40 : 12 : 48, simplificat cu 4: 10 : 3 : 12."}
+- {id: rc4-a24, t: mcq, lectie: calcule, sec: procente, q: "Procentul de masă de cupru în CuO (Cu = 64) este:", o: ["50%", "64%", "80%", "20%"], a: 2, e: "M = 80; 64 / 80 · 100 = 80%."}
+
+# ---------- II. Adevărat / fals (tf) ----------
+- {id: rc4-b01, t: tf, lectie: metalele, sec: ionizare, q: "Procesul de transformare a unui atom în ion se numește ionizare.", a: true, e: "Definiția din manual."}
+- {id: rc4-b02, t: tf, lectie: metalele, sec: ionizare, q: "La ionizare se schimbă numărul de protoni din nucleu.", a: false, e: "Corect: se schimbă doar numărul de electroni; protonii rămân aceiași."}
+- {id: rc4-b03, t: tf, lectie: metalele, sec: metale, q: "Elementele cu 1, 2 sau 3 electroni de valență au caracter electropozitiv.", a: true, e: "Cedează electroni, formează ioni pozitivi: sunt metale."}
+- {id: rc4-b04, t: tf, lectie: nemetalele, sec: ionizare, q: "Într-un ion negativ, numărul electronilor este mai mic decât numărul protonilor.", a: false, e: "Corect: într-un ion negativ sunt mai mulți electroni decât protoni (Cl⁻: 18 e⁻, 17 p⁺)."}
+- {id: rc4-b05, t: tf, lectie: nemetalele, sec: probleme, q: "Ionii K⁺, Ca²⁺ și Cl⁻ sunt izoelectronici.", a: true, e: "Toți au 18 electroni, ca argonul."}
+- {id: rc4-b06, t: tf, lectie: compusii-ionici, sec: curent, q: "Compușii ionici conduc curentul electric în stare solidă.", a: false, e: "Corect: în stare solidă nu conduc (ionii sunt ficși); conduc în soluție și topitură."}
+- {id: rc4-b07, t: tf, lectie: compusii-ionici, sec: cristal, q: "Cristalul de clorură de sodiu este neutru din punct de vedere electric.", a: true, e: "Numărul sarcinilor pozitive e egal cu al celor negative."}
+- {id: rc4-b08, t: tf, lectie: compusii-ionici, sec: curent, q: "Catodul este electrodul legat la polul pozitiv al sursei.", a: false, e: "Corect: catodul e legat la polul negativ; anodul la cel pozitiv."}
+- {id: rc4-b09, t: tf, lectie: moleculele, sec: comun, q: "Moleculele se formează prin punere în comun de electroni între atomii nemetalelor.", a: true, e: "Așa se formează H₂, Cl₂, HCl, H₂O."}
+- {id: rc4-b10, t: tf, lectie: moleculele, sec: proprietati, q: "Compușii moleculari în stare pură conduc curentul electric.", a: false, e: "Corect: în stare pură compușii moleculari nu conduc curentul."}
+- {id: rc4-b11, t: tf, lectie: moleculele, sec: exemple, q: "În molecula de metan, carbonul pune în comun 4 electroni.", a: true, e: "Câte unul cu fiecare dintre cei 4 atomi de H: CH₄."}
+- {id: rc4-b12, t: tf, lectie: valenta, sec: metale, q: "Fierul are valențele II și III.", a: true, e: "Metal din grupele secundare: valențele se rețin."}
+- {id: rc4-b13, t: tf, lectie: valenta, sec: nemetale, q: "Valența maximă a unui nemetal față de oxigen este egală cu 18 minus numărul grupei.", a: false, e: "Corect: valența maximă față de oxigen = cifra unităților din numărul grupei; 18 − grupa e valența față de hidrogen."}
+- {id: rc4-b14, t: tf, lectie: formulele, sec: ionici, q: "Formula unui compus ionic reprezintă perechi de ioni, nu molecule.", a: true, e: "NaCl = perechi de ioni Na⁺Cl⁻."}
+- {id: rc4-b15, t: tf, lectie: formulele, sec: valente, q: "Formula oxidului de aluminiu este AlO.", a: false, e: "Corect: Al III, O II → Al₂O₃."}
+- {id: rc4-b16, t: tf, lectie: masa-molara, sec: calcule, q: "36 g de apă reprezintă 2 mol de apă.", a: true, e: "M(H₂O) = 18 g/mol; 36 / 18 = 2 mol."}
+- {id: rc4-b17, t: tf, lectie: masa-molara, sec: calcule, q: "1 mol conține 100 mmol.", a: false, e: "Corect: 1 mol = 1000 mmol."}
+- {id: rc4-b18, t: tf, lectie: calcule, sec: rapoarte, q: "În apă, raportul de masă H : O este 1 : 8.", a: true, e: "2 · 1 : 16 = 2 : 16 = 1 : 8."}
+
+# ---------- III. Completează (fill) ----------
+- {id: rc4-c01, t: fill, lectie: metalele, sec: metale, q: "Atomii metalelor ___ electroni și formează ioni ___.", a: [cedează, pozitivi], o: [cedează, pozitivi, acceptă, negativi], e: "Metalele cedează electronii de valență → ioni pozitivi."}
+- {id: rc4-c02, t: fill, lectie: nemetalele, sec: nemetale, q: "Atomii nemetalelor ___ electroni și formează ioni ___.", a: [acceptă, negativi], o: [acceptă, negativi, cedează, pozitivi], e: "Nemetalele acceptă electroni → ioni negativi."}
+- {id: rc4-c03, t: fill, lectie: compusii-ionici, sec: curent, q: "Soluțiile apoase și topiturile compușilor ionici conduc curentul și se numesc ___; ionii pozitivi se îndreaptă spre ___.", a: [electroliți, catod], o: [electroliți, catod, anod, molecule], e: "Electroliți; cationii merg la catod (polul −)."}
+- {id: rc4-c04, t: fill, lectie: moleculele, sec: comun, q: "Molecula de clor se formează prin punerea în comun a ___ pereche de electroni, iar molecula de apă este ___.", a: [unei, poliatomică], o: [unei, poliatomică, două, diatomică], e: "Cl–Cl: o pereche; H₂O are 3 atomi: poliatomică."}
+- {id: rc4-c05, t: fill, lectie: valenta, sec: definitie, q: "Capacitatea de combinare a atomului unui element cu alți atomi se numește ___; ea depinde de numărul electronilor de pe ultimul ___.", a: [valență, strat], o: [valență, strat, nucleu, masă], e: "Valența depinde de electronii de valență, cei de pe ultimul strat."}
+- {id: rc4-c06, t: fill, lectie: formulele, sec: formula, q: "Formula chimică folosește ___ chimice și ___ numerici.", a: [simboluri, indici], o: [simboluri, indici, valențe, moli], e: "Simbolurile arată elementele, indicii numărul de atomi."}
+- {id: rc4-c07, t: fill, lectie: masa-molara, sec: molara, q: "Masa unui mol de substanță se numește masă ___ și se exprimă în ___.", a: [molară, "g/mol"], o: [molară, "g/mol", atomică, kg], e: "Masa molară M, în g/mol."}
+- {id: rc4-c08, t: fill, lectie: calcule, sec: procente, q: "Masa fiecărui element din ___ g de substanță reprezintă compoziția ___.", a: ["100", procentuală], o: ["100", procentuală, "1", atomică], e: "Compoziția procentuală elementală de masă."}
+
+# ---------- IV. Asociere (match) ----------
+- {id: rc4-d01, t: match, lectie: metalele, sec: metale, q: "Asociază atomul cu ionul pe care îl formează.", coloane: [Atom, Ion], pairs: [[sodiu, "Na⁺"], [magneziu, "Mg²⁺"], [aluminiu, "Al³⁺"], [oxigen, "O²⁻"]], extra: ["Na²⁺"], e: "Metalele cedează electronii de valență (1, 2, 3); oxigenul acceptă 2. Na²⁺ nu există la clasa a VII-a: sodiul are un singur electron de valență."}
+- {id: rc4-d02, t: match, lectie: compusii-ionici, sec: curent, q: "Asociază termenul cu explicația.", coloane: [Termen, Explicație], pairs: [[cation, ion pozitiv], [anion, ion negativ], [catod, electrodul de la polul negativ], [electrolit, soluție care conduce curentul prin ioni]], extra: ["moleculă diatomică"], e: "Cationii merg la catod, anionii la anod; soluțiile compușilor ionici sunt electroliți."}
+- {id: rc4-d03, t: match, lectie: moleculele, sec: modele, q: "Asociază numărul de molecule cu numărul de atomi.", coloane: [Molecule, Atomi], pairs: [["4 molecule de N₂", "8 atomi"], ["2 molecule de H₂O", "6 atomi"], ["3 molecule de NH₃", "12 atomi"], ["2 molecule de CH₄", "10 atomi"]], extra: ["15 atomi"], e: "N₂ 2 atomi, H₂O 3, NH₃ 4, CH₄ 5; înmulțești cu numărul de molecule."}
+- {id: rc4-d04, t: match, lectie: valenta, sec: nemetale, q: "Asociază elementul cu valența lui (față de hidrogen, pentru nemetale).", coloane: [Element, Valență], pairs: [[K, I], [S, II], [P, III], [Si, IV]], extra: [VII], e: "K grupa 1 → I; S 18 − 16 = II; P 18 − 15 = III; Si 18 − 14 = IV."}
+- {id: rc4-d05, t: match, lectie: formulele, sec: valente, q: "Asociază substanța cu formula ei.", coloane: [Substanță, Formulă], pairs: [[clorură de calciu, CaCl₂], [oxid de aluminiu, Al₂O₃], [trioxid de sulf, SO₃], [amoniac, NH₃]], extra: [CaCl], e: "Din valențe: Ca II/Cl I, Al III/O II, S VI/O II, N III/H I."}
+- {id: rc4-d06, t: match, lectie: masa-molara, sec: molara, q: "Asociază substanța cu masa ei molară.", coloane: [Substanță, M], pairs: [[H₂O, 18 g/mol], [CO₂, 44 g/mol], [NaOH, 40 g/mol], [SO₃, 80 g/mol]], extra: [32 g/mol], e: "2 + 16; 12 + 32; 23 + 16 + 1; 32 + 48. 32 g/mol ar fi O₂ sau S."}
+- {id: rc4-d07, t: match, lectie: calcule, sec: rapoarte, q: "Asociază substanța cu raportul ei de masă.", coloane: [Substanță, Raport de masă], pairs: [[H₂O, "H : O = 1 : 8"], [MgO, "Mg : O = 3 : 2"], [Al₂S₃, "Al : S = 9 : 16"], [CH₄, "C : H = 3 : 1"]], extra: ["H : O = 2 : 1"], e: "2 : 16; 24 : 16; 54 : 96; 12 : 4, simplificate. H : O = 2 : 1 este raportul atomic al apei."}
+- {id: rc4-d08, t: match, lectie: nemetalele, sec: probleme, q: "Asociază ionul cu gazul nobil cu care e izoelectronic.", coloane: [Ion, Gaz nobil], pairs: [["Cl⁻", Ar], ["F⁻", Ne], ["Li⁺", He], ["Br⁻", Kr]], extra: [Xe], e: "Cl⁻ 18 e⁻ (ca Ar), F⁻ 10 (ca Ne), Li⁺ 2 (ca He), Br⁻ 36 (ca Kr). Xe are 54 de electroni."}
+
+# ---------- V. Aplicații ----------
+- {id: rc4-e01, t: num, aplicatie: true, lectie: masa-molara, sec: calcule, q: "Câți moli de oxigen (O₂) sunt în 960 g de oxigen?", a: 30, u: mol, e: "M(O₂) = 32 g/mol; n = 960 / 32 = 30 mol."}
+- {id: rc4-e02, t: num, aplicatie: true, lectie: masa-molara, sec: calcule, q: "Câte grame cântăresc 2,5 mol de amoniac (NH₃)?", a: 42.5, tol: 0.01, u: g, e: "M = 14 + 3 = 17 g/mol; m = 2,5 · 17 = 42,5 g."}
+- {id: rc4-e03, t: num, aplicatie: true, lectie: calcule, sec: element, q: "Câte grame de fier sunt în 400 g de oxid de fier (III), Fe₂O₃?", a: 280, u: g, e: "M = 160 g/mol; 112 g Fe în 160 g; în 400 g: 400 · 112 / 160 = 280 g."}
+- {id: rc4-e04, t: num, aplicatie: true, lectie: calcule, sec: element, q: "Ce masă de carbonat de calciu (CaCO₃) conține 60 g de calciu?", a: 150, u: g, e: "100 g CaCO₃ conțin 40 g Ca; x conțin 60 g → x = 150 g."}
+- {id: rc4-e05, t: num, aplicatie: true, lectie: calcule, sec: procente, q: "Calculează procentul de masă de azot în amoniac (NH₃), cu o zecimală.", a: 82.4, tol: 0.06, u: "%", e: "M = 17; 14 / 17 · 100 = 82,35… ≈ 82,4%."}
+- {id: rc4-e06, t: mcq, aplicatie: true, lectie: calcule, sec: formula, q: "O substanță conține 40% S și 60% O (procente de masă). Formula ei este:", o: ["SO", "SO₂", "SO₃", "S₂O₃"], a: 2, e: "S: 40 / 32 = 1,25; O: 60 / 16 = 3,75. Împărțim la 1,25: S = 1, O = 3 → SO₃."}
+- {id: rc4-e07, t: num, aplicatie: true, lectie: nemetalele, sec: probleme, q: "Câți moli de electroni acceptă 71 g de atomi de clor (Cl = 35,5) când formează ioni Cl⁻?", a: 2, u: mol, e: "71 / 35,5 = 2 mol de atomi; fiecare acceptă un electron → 2 mol de electroni."}
+- {id: rc4-e08, t: fill, aplicatie: true, lectie: masa-molara, sec: calcule, q: "Un amestec echimolar de fier și sulf cântărește 44 g. El conține ___ mol din fiecare și ___ g de fier.", a: ["0,5", "28"], o: ["0,5", "28", "1", "16"], e: "56a + 32a = 44 → a = 0,5 mol; fier: 0,5 · 56 = 28 g (sulful: 16 g)."}

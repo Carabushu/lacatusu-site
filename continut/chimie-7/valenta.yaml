@@ -1,0 +1,160 @@
+slug: valenta
+titlu: "Valența"
+eticheta: "Chimie · Unitatea 4 · Lecția 5 din 8"
+intrebare: "Câte „mâini” are un atom?"
+intro: "Hidrogenul se ține de un singur partener, oxigenul de doi, azotul de trei, carbonul de patru. Numărul acesta de „mâini” se numește **valență**. Afli cum o citești din Tabelul periodic."
+durata: cam 25 de minute
+descriere: "Valența pentru clasa a VII-a: capacitatea de combinare, electroni de valență, valența metalelor din grupele principale și secundare, valența nemetalelor față de hidrogen și față de oxigen, elemente mono-, di-, tri-, tetravalente."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Patru atomi cu un număr diferit de legături: H cu una, O cu două, N cu trei, C cu patru">
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-size="34" font-weight="700"><text x="100" y="125">H</text><text x="300" y="125">O</text><text x="100" y="305">N</text><text x="300" y="305">C</text></g>
+  <g stroke="#ffd166" stroke-width="6" stroke-linecap="round"><path d="M122 113 H170"/>
+  <path d="M322 113 H366 M300 80 V40"/>
+  <path d="M122 293 H166 M78 293 H34 M100 260 V222"/>
+  <path d="M322 293 H366 M278 293 H234 M300 260 V222 M300 318 V360"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-size="18"><text x="60" y="165">valența I</text><text x="255" y="165">valența II</text><text x="55" y="350">valența III</text><text x="210" y="390">valența IV</text></g>
+  </svg>
+ghiceste:
+  intrebare: "Apa este H₂O, amoniacul NH₃, metanul CH₄. Ce îți spune numărul de atomi de hidrogen legați de O, N și C?"
+  variante: "a) Nimic, e întâmplător · b) Câți electroni pune în comun fiecare atom, adică „capacitatea lui de combinare” · c) Câți protoni are atomul"
+  raspuns: |
+    **b)** Oxigenul pune în comun 2 electroni (se leagă de 2 H), azotul 3, carbonul 4. Această capacitate de combinare se numește **valență**: O are valența II, N are valența III (față de hidrogen), C are valența IV.
+toc_extra:
+- [nemetale, romania, În România]
+sectiuni:
+- id: definitie
+  titlu: "Ce este valența"
+  toc: Definiția
+  md: |
+    În afară de gazele nobile, atomii nu sunt stabili singuri. Ca să ajungă la configurația gazului nobil apropiat, se unesc:
+
+    :::cards
+    **Prin transfer de electroni** (unul cedează, altul acceptă) → compuși ionici (NaCl).
+    **Prin punere în comun de electroni** → compuși moleculari (H₂O, HCl).
+    :::
+
+    Stabilitatea unui atom depinde de ultimul strat, numit **strat de valență**. Electronii de pe el sunt **electronii de valență**.
+
+    **Capacitatea de combinare a atomului unui element chimic cu alți atomi se numește valență.** Valența depinde de numărul electronilor de valență.
+
+    **Valența unui element este egală cu numărul de electroni din stratul de valență cu care atomul participă la formarea compușilor ionici sau moleculari.** Se notează cu **cifre romane** (I, II, III…) sau cu cifre arabe.
+
+    :::cards
+    **Monovalent** valența I (H, Na, Cl)
+    **Divalent** valența II (O, Mg, Ca)
+    **Trivalent** valența III (Al)
+    **Tetravalent** valența IV (C, Si)
+    :::
+
+    [[mini]]
+- id: metale
+  titlu: "Valența metalelor"
+  toc: Metale
+  md: |
+    **Metalele din grupele principale:** valența este egală cu **cifra unităților din numărul grupei**.
+
+    | Grupa | Exemple | Electroni cedați | Valența |
+    |---|---|---|---|
+    | 1 | Li, Na, K | 1 | **I** |
+    | 2 | Mg, Ca | 2 | **II** |
+    | 13 | Al | 3 | **III** (13 → cifra unităților 3) |
+
+    **Metalele din grupele secundare** au una sau mai multe valențe. Nu le citești din tabel, ci le reții:
+
+    :::cards
+    **Argint (Ag)** valența I
+    **Zinc (Zn)** valența II
+    **Cupru (Cu)** valențele I și II
+    **Fier (Fe)** valențele II și III
+    :::
+
+    [[mini]]
+- id: nemetale
+  titlu: "Valența nemetalelor"
+  toc: Nemetale
+  md: |
+    Nemetalele au, cu unele excepții, **una sau mai multe valențe**. Se stabilește **față de hidrogen** sau **față de oxigen**.
+
+    :::box Față de hidrogen (sau de metale)
+    Valența = **18 − numărul grupei**.
+
+    Clorul (grupa 17): 18 − 17 = **I** (HCl). Oxigenul (16): **II** (H₂O). Azotul (15): **III** (NH₃). Carbonul (14): **IV** (CH₄). Ai văzut deja aceste molecule în lecția trecută!
+    :::
+
+    :::box Față de oxigen
+    Nemetalele au mai multe valențe. **Valența maximă = cifra unităților din numărul grupei.** Sulful (grupa 16) are valența maximă **VI**, dar și **IV** (și II). **Excepții:** fluorul are numai valența **I**, oxigenul numai valența **II**.
+    :::
+
+    | Grupa → | 14 | 15 | 16 | 17 |
+    |---|---|---|---|---|
+    | electroni de valență | 4 | 5 | 6 | 7 |
+    | perioada 2 | C: IV, II | N: V, IV, III, II, I | O: II | F: I |
+    | perioada 3 | Si: IV | P: V, III | S: VI, IV, II | Cl: VII, V, III, I |
+    | perioada 4 | | | | Br: V, III, I |
+
+    [[lab tabel]]
+
+    :::box Exemplu rezolvat
+    **Problema:** Reprezintă ionizarea atomilor de oxigen și de calciu. Ce valență are fiecare?
+
+    **O + 2e⁻ → O²⁻**: oxigenul acceptă 2 electroni → **valența II** (18 − 16 = 2).
+
+    **Ca → Ca²⁺ + 2e⁻**: calciul cedează 2 electroni → **valența II** (grupa 2).
+    :::
+
+    <details><summary>Încearcă singur: ce valență are sulful în acidul sulfhidric, H₂S? Vezi rezolvarea</summary><p>Sulful (grupa 16, 6 electroni de valență) pune în comun 2 electroni, câte unul cu fiecare atom de H: <b>valența II</b> (18 − 16 = 2). Molecula: H–S–H.</p></details>
+
+    :::sci Ce urmează la liceu
+    Valența e un număr fără semn: spune câte „legături” face un atom. La liceu vei învăța **numărul de oxidare**, care are și semn (de exemplu +1 pentru sodiu și −1 pentru clor în NaCl) și ajută la reacțiile mai complicate. Valența rămâne însă foarte bună pentru a scrie formulele de la clasa a VII-a.
+    :::
+
+    :::ro Sulful cu valența IV care curăță petrolul
+    Chimistul român **Lazăr Edeleanu** (1861–1941), născut la București, a inventat în **1908** o metodă de rafinare a petrolului cu **dioxid de sulf lichid** (SO₂, în care sulful are valența IV). Metoda a fost încercată prima dată la **rafinăria Vega** din Ploiești, apoi s-a răspândit în Franța, Germania și în alte țări, sub numele de „procedeul Edeleanu”.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Valența** = capacitatea de combinare a atomului unui element cu alți atomi. Depinde de numărul **electronilor de valență** (de pe ultimul strat)."
+- "Se notează cu cifre romane: I monovalent, II divalent, III trivalent, IV tetravalent."
+- "**Metalele din grupele principale**: valența = cifra unităților din numărul grupei (grupa 1 → I, 2 → II, 13 → III)."
+- "**Metalele din grupele secundare** se rețin: Ag I, Zn II, Cu I și II, Fe II și III."
+- "**Nemetalele față de hidrogen**: valența = 18 − numărul grupei (Cl I, O II, N III, C IV)."
+- "**Nemetalele față de oxigen**: mai multe valențe; maxima = cifra unităților din numărul grupei (S VI). Excepții: F numai I, O numai II."
+greseli:
+- ["Clorul are valența VII față de hidrogen (grupa 17).", "Față de hidrogen: 18 − 17 = I (HCl). VII e valența maximă față de oxigen."]
+- ["Aluminiul are valența XIII, fiindcă e în grupa 13.", "Se ia cifra unităților: grupa 13 → valența III."]
+- ["Fierul are o singură valență.", "Fierul are valențele II și III; cuprul I și II."]
+- ["Oxigenul are valența VI față de oxigen, ca sulful.", "Oxigenul are numai valența II (excepție)."]
+- ["Valența este numărul de protoni.", "Valența depinde de electronii de valență, cei de pe ultimul strat."]
+glosar:
+- [valență, "capacitatea de combinare a atomului unui element chimic cu alți atomi"]
+- [strat de valență, "ultimul strat al atomului"]
+- [electroni de valență, "electronii de pe ultimul strat"]
+- [monovalent, "element cu valența I"]
+- [divalent, "element cu valența II"]
+- [trivalent, "element cu valența III"]
+- [tetravalent, "element cu valența IV"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Valența” (regulile, tabelul valențelor unor nemetale, exercițiile)."
+- "[Lazăr Edeleanu](https://en.wikipedia.org/wiki/Laz%C4%83r_Edeleanu) (Wikipedia): 1861–1941; procedeul din 1908 cu SO₂ lichid, încercat întâi la rafinăria Vega."
+- "[Edeleanu process](https://en.wikipedia.org/wiki/Edeleanu_process) (Wikipedia): rafinarea petrolului cu dioxid de sulf lichid."
+- "[Oxidation state](https://en.wikipedia.org/wiki/Oxidation_state) (Wikipedia): numărul de oxidare, cu semn."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [moleculele.html, "Lecția anterioară: Molecule. Proprietăți ale compușilor moleculari"]
+- [formulele.html, "Lecția următoare: Formule chimice"]
+intrebari:
+- {id: "va-m1", at: definitie, sec: definitie, t: mcq, q: "Valența reprezintă:", o: ["numărul de protoni din nucleu", "capacitatea de combinare a atomului unui element cu alți atomi", "numărul de straturi ocupate", "masa atomului"], a: 1, e: "Definiția din manual. Depinde de electronii de valență."}
+- {id: "va-m2", at: definitie, sec: definitie, t: tf, q: "Un element cu valența II este divalent.", a: true, e: "I monovalent, II divalent, III trivalent, IV tetravalent."}
+- {id: "va-m3", at: metale, sec: metale, t: mcq, q: "Ce valență are aluminiul (grupa 13)?", o: ["I", "II", "III", "XIII"], a: 2, e: "Cifra unităților din 13 este 3: valența III."}
+- {id: "va-m4", at: metale, sec: metale, t: tf, q: "Cuprul are valențele I și II.", a: true, e: "Metal din grupele secundare; valențele se rețin."}
+- {id: "va-m5", at: nemetale, sec: nemetale, t: mcq, q: "Valența fosforului (grupa 15) față de hidrogen este:", o: ["V", "III", "II", "I"], a: 1, e: "18 − 15 = 3: valența III (ca la azot în NH₃)."}
+- {id: "va-m6", at: nemetale, sec: nemetale, t: mcq, q: "Valența maximă a sulfului față de oxigen este:", o: ["II", "IV", "VI", "VIII"], a: 2, e: "Grupa 16 → cifra unităților 6 → valența VI."}
+- {id: "va-1", at: final, sec: nemetale, t: tf, q: "Valența nemetalelor față de hidrogen este egală cu diferența dintre 18 și numărul grupei.", a: true, e: "Exemplu: Br (17) → I; S (16) → II; N (15) → III."}
+- {id: "va-2", at: final, sec: metale, t: match, q: "Asociază metalul cu valența lui.", pairs: [["Ag", "I"], ["Zn", "II"], ["Al", "III"], ["Fe", "II și III"]], e: "Al: grupa 13 → III. Ag, Zn, Fe sunt din grupele secundare: se rețin."}
+- {id: "va-3", at: final, sec: nemetale, t: mcq, q: "Care element are o singură valență?", o: ["sulful", "clorul", "fluorul", "azotul"], a: 2, e: "Fluorul are numai valența I; oxigenul numai II."}
+- {id: "va-4", at: final, sec: definitie, t: tf, q: "Valența depinde de numărul de neutroni din nucleu.", a: false, e: "Valența depinde de numărul electronilor de pe ultimul strat (electronii de valență)."}
+- {id: "va-5", at: final, sec: nemetale, t: mcq, q: "În metan, CH₄, carbonul are valența:", o: ["I", "II", "IV", "VI"], a: 2, e: "Carbonul pune în comun 4 electroni, câte unul cu fiecare H: valența IV."}
+- {id: "va-6", at: final, sec: metale, t: mcq, q: "Potasiul (grupa 1) are valența:", o: ["I", "II", "VII", "XIX"], a: 0, e: "Grupa 1: cedează un electron, valența I."}
+- {id: "va-7", at: final, sec: nemetale, t: match, q: "Asociază nemetalul cu valența lui față de hidrogen.", pairs: [["Cl", "I"], ["O", "II"], ["N", "III"], ["C", "IV"]], e: "18 − 17 = 1, 18 − 16 = 2, 18 − 15 = 3, 18 − 14 = 4."}
+- {id: "va-8", at: final, sec: nemetale, t: tf, q: "Oxigenul are valențele II, IV și VI, ca sulful.", a: false, e: "Oxigenul este o excepție: are numai valența II."}

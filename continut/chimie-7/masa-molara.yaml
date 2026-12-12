@@ -1,0 +1,151 @@
+slug: masa-molara
+titlu: "Masă molară. Calcule pe baza masei molare"
+eticheta: "Chimie · Unitatea 4 · Lecția 7 din 8"
+intrebare: "Câte molecule înghiți cu o gură de apă?"
+intro: "O gură de apă (cam 18 g) înseamnă **un mol** de apă: aproximativ 602 200 de miliarde de miliarde de molecule. Afli ce este **masa molară** și cum treci de la grame la moli și la număr de particule."
+durata: cam 30 de minute
+descriere: "Masa molară pentru clasa a VII-a: molul, numărul lui Avogadro, calculul masei molare, relația n = m/M, multipli și submultipli, probleme rezolvate cu număr de molecule și atomi, amestec echimolar."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un pahar cu 18 grame de apă și eticheta: 1 mol, 6,022 · 10²³ molecule">
+  <path d="M120 120 L140 330 H260 L280 120" fill="none" stroke="#fff" stroke-width="5"/>
+  <path d="M128 200 L140 330 H260 L272 200 Z" fill="#9dd3f0" opacity=".75"/>
+  <g fill="#fff" opacity=".85"><circle cx="170" cy="240" r="6"/><circle cx="200" cy="280" r="6"/><circle cx="230" cy="230" r="6"/><circle cx="215" cy="305" r="6"/><circle cx="180" cy="300" r="6"/><circle cx="245" cy="270" r="6"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle"><text x="200" y="80" font-size="34" font-weight="700">18 g H₂O = 1 mol</text><text x="200" y="375" font-size="22">6,022 · 10²³ molecule</text></g>
+  </svg>
+ghiceste:
+  intrebare: "Un mol de fier și un mol de apă. Ce au la fel?"
+  variante: "a) Aceeași masă · b) Același număr de particule · c) Același volum"
+  raspuns: |
+    **b)** Orice mol conține **6,022 · 10²³** particule: un mol de fier are 6,022 · 10²³ atomi și cântărește 56 g, un mol de apă are 6,022 · 10²³ molecule și cântărește doar 18 g. Ca o duzină: o duzină de pepeni și o duzină de nuci au același număr de bucăți, dar nu aceeași greutate.
+toc_extra:
+- [molara, romania, În România]
+sectiuni:
+- id: molul
+  titlu: "Molul și numărul lui Avogadro"
+  toc: Molul
+  md: |
+    | Mărimea fizică | Simbol | Unitate de măsură (SI) | Simbolul unității |
+    |---|---|---|---|
+    | masa | m | kilogramul | kg |
+    | cantitatea de substanță | n | molul | mol |
+
+    **Molul reprezintă cantitatea de substanță care conține 6,022 · 10²³ particule.** Particulele pot fi atomi, molecule, ioni sau perechi de ioni. Numărul 6,022 · 10²³ se numește **numărul lui Avogadro** (Nₐ).
+
+    <figure style="float:right;max-width:170px;margin:0 0 12px 16px"><img src="../img/avogadro.webp" width="360" height="435" alt="Desen alb-negru: portretul lui Amedeo Avogadro" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption><b>Amedeo Avogadro</b> (1776–1856). Domeniu public, prin <a href="https://commons.wikimedia.org/wiki/File:Amadeo_Avogadro.png">Wikimedia Commons</a>.</figcaption></figure>
+
+    :::sci Avogadro n-a cunoscut niciodată „numărul lui Avogadro”
+    Fizicianul italian **Amedeo Avogadro** a propus în **1811** că volume egale de gaze, în aceleași condiții, conțin același număr de molecule. Numele de „numărul lui Avogadro” l-a dat abia în **1909** fizicianul francez **Jean Perrin**, în onoarea lui. Din **2019**, valoarea e fixată exact: **6,02214076 · 10²³** particule pe mol. La școală folosești 6,022 · 10²³.
+    :::
+
+    [[mini]]
+- id: molara
+  titlu: "Masa molară"
+  toc: Masa molară
+  md: |
+    **Masa unui mol dintr-o substanță este masa molară.** Se notează cu **M** și se exprimă în **grame pe mol (g/mol)**.
+
+    **Cum o calculezi:** aduni produsele dintre **masa atomică** și **numărul de atomi** al fiecărui element din formulă.
+
+    :::box Exemple rezolvate
+    M(H₂) = 2 · 1 = **2 g/mol**
+
+    M(CaO) = 40 + 16 = **56 g/mol**
+
+    M(Fe₂S₃) = 2 · 56 + 3 · 32 = 112 + 96 = **208 g/mol**
+    :::
+
+    | 1 mol de | cântărește | și conține |
+    |---|---|---|
+    | Fe | 56 g | 6,022 · 10²³ atomi de Fe |
+    | Ne | 20 g | 6,022 · 10²³ atomi de Ne |
+    | NaCl | 58,5 g | 6,022 · 10²³ perechi de ioni Na⁺Cl⁻ |
+    | H₂ | 2 g | 6,022 · 10²³ molecule de H₂ |
+    | NH₃ | 17 g | 6,022 · 10²³ molecule de NH₃ |
+
+    [[fig kilogram-prototip.webp | Cilindru metalic strălucitor, pe o masă, lângă un șubler | Prototipul internațional al kilogramului, imagine generată pe calculator. Greg L, CC BY-SA 3.0, prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CGKilogram.jpg).]]
+
+    :::ro Kilogramul numărul 2 e al României
+    Până în 2019, kilogramul era masa unui cilindru de platină și iridiu păstrat lângă Paris. Copiile oficiale au fost împărțite țărilor în **1889**, iar **România a primit prototipul național cu numărul 2**. Din **2019**, kilogramul nu mai depinde de un obiect: e definit printr-o constantă a naturii (constanta lui Planck), în aceeași reformă în care s-a fixat și numărul lui Avogadro.
+    :::
+
+    [[mini]]
+- id: calcule
+  titlu: "Din grame în moli și înapoi"
+  toc: Calcule
+  md: |
+    Pentru o probă de substanță cu masa cunoscută poți afla câți moli are și câte particule:
+
+    :::cards
+    **n = m / M** n = cantitatea (mol), m = masa (g), M = masa molară (g/mol)
+    **m = n · M** masa, dacă știi câți moli ai
+    **N = n · 6,022 · 10²³** numărul de particule
+    :::
+
+    **Multipli și submultipli:** 1 kmol = 1000 mol, 1 mol = 1000 mmol. Se potrivesc cu masele: **mmol ↔ mg**, **mol ↔ g**, **kmol ↔ kg**. De exemplu, 1 mmol de apă cântărește 18 mg.
+
+    [[lab cantar]]
+
+    :::box Problemă rezolvată (ca în manual, cu alte numere)
+    **Problema:** Câți moli de oxigen sunt în 640 g de oxigen (O₂)? Câte molecule? Câți atomi?
+
+    **I.** M(O₂) = 2 · 16 = 32 g/mol. n = 640 / 32 = **20 mol O₂**.
+
+    **II.** N = 20 · 6,022 · 10²³ = **120,44 · 10²³ molecule** (= 1,2044 · 10²⁵).
+
+    **III.** Fiecare moleculă are 2 atomi: 2 · 120,44 · 10²³ = **240,88 · 10²³ atomi de oxigen**.
+    :::
+
+    :::box Problemă rezolvată: amestec echimolar
+    **Amestec echimolar** = are **același număr de moli** din fiecare componentă.
+
+    **Problema:** Un amestec echimolar de fier și sulf cântărește 17,6 g. Ce procent din masă e fier?
+
+    Notăm cu a numărul de moli din fiecare: 56a + 32a = 17,6 → 88a = 17,6 → **a = 0,2 mol**. Masa de fier: 0,2 · 56 = 11,2 g. Procentul: 11,2 / 17,6 · 100 = **63,6% Fe** (același procent ca la orice amestec echimolar Fe + S: 56/88).
+    :::
+
+    <details><summary>Încearcă singur: adevărat sau fals? „88 g de CO₂ conțin 36,132 · 10²³ atomi.” Vezi rezolvarea</summary><p>M(CO₂) = 12 + 2 · 16 = 44 g/mol, deci 88 g = 2 mol de molecule. Fiecare moleculă are 3 atomi: 2 · 3 = 6 mol de atomi = 6 · 6,022 · 10²³ = 36,132 · 10²³ atomi. <b>Adevărat.</b></p></details>
+
+    [[mini]]
+pe_scurt:
+- "**Molul** = cantitatea de substanță care conține **6,022 · 10²³ particule** (numărul lui Avogadro). Simbol: n; unitate: mol."
+- "**Masa molară (M)** = masa unui mol, în **g/mol**: aduni masa atomică × numărul de atomi pentru fiecare element. M(H₂O) = 2 · 1 + 16 = 18 g/mol."
+- "**n = m / M** și **m = n · M**; numărul de particule **N = n · 6,022 · 10²³**."
+- "Un mol din orice substanță are același număr de particule, dar mase diferite (1 mol Fe = 56 g; 1 mol H₂ = 2 g)."
+- "**1 kmol = 1000 mol; 1 mol = 1000 mmol**; mmol ↔ mg, mol ↔ g, kmol ↔ kg."
+- "**Amestec echimolar** = același număr de moli din fiecare componentă."
+greseli:
+- ["Un mol de fier și un mol de apă au aceeași masă.", "Au același număr de particule (6,022 · 10²³), dar mase diferite: 56 g și 18 g."]
+- ["M(H₂O) = 1 + 16 = 17 g/mol.", "Sunt 2 atomi de H: 2 · 1 + 16 = 18 g/mol."]
+- ["n = M / m.", "n = m / M: masa împărțită la masa molară."]
+- ["Masa molară se măsoară în grame.", "Masa molară se măsoară în grame pe mol (g/mol)."]
+- ["1 mol = 100 mmol.", "1 mol = 1000 mmol; 1 kmol = 1000 mol."]
+glosar:
+- [mol, "cantitatea de substanță care conține 6,022 · 10²³ particule"]
+- [numărul lui Avogadro, "6,022 · 10²³, numărul de particule dintr-un mol"]
+- [masă molară, "masa unui mol de substanță, în g/mol (M)"]
+- [cantitate de substanță, "mărimea măsurată în moli (n)"]
+- [amestec echimolar, "amestec cu același număr de moli din fiecare componentă"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Masă molară. Calcule pe baza masei molare” (definiții, problemele rezolvate, exercițiile)."
+- "[Avogadro constant](https://en.wikipedia.org/wiki/Avogadro_constant) (Wikipedia): valoarea exactă din 2019; numele dat de Jean Perrin în 1909; ipoteza lui Avogadro din 1811."
+- "[Timeline of International Kilogram Prototypes](https://en.wikipedia.org/wiki/Timeline_of_International_Kilogram_Prototypes) (Wikipedia): România, prototipul nr. 2, 1889."
+- "[International Prototype of the Kilogram](https://en.wikipedia.org/wiki/International_Prototype_of_the_Kilogram) (Wikipedia): redefinirea kilogramului prin constanta lui Planck, 2019."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [formulele.html, "Lecția anterioară: Formule chimice"]
+- [calcule.html, "Lecția următoare: Calcule pe baza formulei chimice"]
+intrebari:
+- {id: "mm-m1", at: molul, sec: molul, t: tf, q: "Un mol de oxigen și un mol de fier conțin același număr de particule.", a: true, e: "Orice mol conține 6,022 · 10²³ particule."}
+- {id: "mm-m2", at: molul, sec: molul, t: mcq, q: "Unitatea de măsură pentru cantitatea de substanță este:", o: ["kilogramul", "gramul", "molul", "g/mol"], a: 2, e: "Cantitatea de substanță (n) se măsoară în moli; g/mol e unitatea masei molare."}
+- {id: "mm-m3", at: molara, sec: molara, t: num, q: "Calculează masa molară a amoniacului, NH₃ (N = 14, H = 1), în g/mol.", a: 17, e: "14 + 3 · 1 = 17 g/mol."}
+- {id: "mm-m4", at: molara, sec: molara, t: num, q: "Calculează masa molară a dioxidului de carbon, CO₂ (C = 12, O = 16), în g/mol.", a: 44, e: "12 + 2 · 16 = 44 g/mol."}
+- {id: "mm-m5", at: calcule, sec: calcule, t: num, q: "Câți moli de apă sunt în 540 g de apă?", a: 30, e: "M(H₂O) = 18 g/mol; n = 540 / 18 = 30 mol."}
+- {id: "mm-m6", at: calcule, sec: calcule, t: num, q: "Câte grame cântăresc 3 mol de hidroxid de sodiu, NaOH (Na = 23)?", a: 120, e: "M = 23 + 16 + 1 = 40 g/mol; m = 3 · 40 = 120 g."}
+- {id: "mm-1", at: final, sec: molara, t: mcq, q: "Masa molară a sulfurii de fier (III), Fe₂S₃, este:", o: ["88 g/mol", "152 g/mol", "208 g/mol", "200 g/mol"], a: 2, e: "2 · 56 + 3 · 32 = 112 + 96 = 208 g/mol."}
+- {id: "mm-2", at: final, sec: calcule, t: tf, q: "50 mmol de apă cântăresc 0,9 g.", a: true, e: "50 mmol · 18 mg/mmol = 900 mg = 0,9 g."}
+- {id: "mm-3", at: final, sec: calcule, t: num, q: "Câți kilomoli de trioxid de sulf (SO₃) sunt în 800 kg de SO₃?", a: 10, e: "M = 32 + 3 · 16 = 80 → 80 kg/kmol; n = 800 / 80 = 10 kmol."}
+- {id: "mm-4", at: final, sec: calcule, t: tf, q: "72,264 · 10²³ molecule de oxigen (O₂) cântăresc 38,4 g.", a: false, e: "72,264 / 6,022 = 12 mol; 12 · 32 = 384 g, nu 38,4 g."}
+- {id: "mm-5", at: final, sec: calcule, t: mcq, q: "Relația corectă dintre cantitatea de substanță, masă și masa molară este:", o: ["n = m · M", "n = M / m", "n = m / M", "n = m + M"], a: 2, e: "n = m / M (mol = g : g/mol)."}
+- {id: "mm-6", at: final, sec: calcule, t: match, q: "Asociază cantitatea cu masa ei.", pairs: [["1 mol de Fe", "56 g"], ["1 mol de H₂", "2 g"], ["1 mol de NaCl", "58,5 g"], ["1 mol de NH₃", "17 g"]], e: "Masa unui mol = masa molară în grame."}
+- {id: "mm-7", at: final, sec: calcule, t: num, q: "Câți moli de oxigen (O₂) sunt în 1280 g de oxigen?", a: 40, e: "M(O₂) = 32 g/mol; 1280 / 32 = 40 mol."}
+- {id: "mm-8", at: final, sec: molul, t: tf, q: "Amestecul echimolar conține aceeași masă din fiecare componentă.", a: false, e: "Conține același număr de moli din fiecare componentă; masele diferă."}

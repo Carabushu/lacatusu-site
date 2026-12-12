@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Masă molară. Calcule pe baza masei molare</title>
+<meta name="description" content="Masa molară pentru clasa a VII-a: molul, numărul lui Avogadro, calculul masei molare, relația n = m/M, multipli și submultipli, probleme rezolvate cu număr de molecule și atomi, amestec echimolar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="chem" data-lesson="masa-molara">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Chimie 7</a><nav><a href="#molul">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0b4f8a"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Chimie · Unitatea 4 · Lecția 7 din 8</p>
+<h1>Câte molecule înghiți cu o gură de apă?</h1>
+<p>O gură de apă (cam 18 g) înseamnă <strong>un mol</strong> de apă: aproximativ 602 200 de miliarde de miliarde de molecule. Afli ce este <strong>masa molară</strong> și cum treci de la grame la moli și la număr de particule.</p>
+<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Un pahar cu 18 grame de apă și eticheta: 1 mol, 6,022 · 10²³ molecule">
+<path d="M120 120 L140 330 H260 L280 120" fill="none" stroke="#fff" stroke-width="5"/>
+<path d="M128 200 L140 330 H260 L272 200 Z" fill="#9dd3f0" opacity=".75"/>
+<g fill="#fff" opacity=".85"><circle cx="170" cy="240" r="6"/><circle cx="200" cy="280" r="6"/><circle cx="230" cy="230" r="6"/><circle cx="215" cy="305" r="6"/><circle cx="180" cy="300" r="6"/><circle cx="245" cy="270" r="6"/></g>
+<g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle"><text x="200" y="80" font-size="34" font-weight="700">18 g H₂O = 1 mol</text><text x="200" y="375" font-size="22">6,022 · 10²³ molecule</text></g>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#molul">Molul</a><a href="#molara">Masa molară</a><a href="#romania">În România</a><a href="#calcule">Calcule</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Un mol de fier și un mol de apă. Ce au la fel?</p>
+<details><summary>a) Aceeași masă · b) Același număr de particule · c) Același volum. Vezi răspunsul</summary>
+<p><strong>b)</strong> Orice mol conține <strong>6,022 · 10²³</strong> particule: un mol de fier are 6,022 · 10²³ atomi și cântărește 56 g, un mol de apă are 6,022 · 10²³ molecule și cântărește doar 18 g. Ca o duzină: o duzină de pepeni și o duzină de nuci au același număr de bucăți, dar nu aceeași greutate.</p>
+</details>
+
+<h2 id="molul">Molul și numărul lui Avogadro</h2>
+<table>
+<thead>
+<tr>
+<th>Mărimea fizică</th>
+<th>Simbol</th>
+<th>Unitate de măsură (SI)</th>
+<th>Simbolul unității</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>masa</td>
+<td>m</td>
+<td>kilogramul</td>
+<td>kg</td>
+</tr>
+<tr>
+<td>cantitatea de substanță</td>
+<td>n</td>
+<td>molul</td>
+<td>mol</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Molul reprezintă cantitatea de substanță care conține 6,022 · 10²³ particule.</strong> Particulele pot fi atomi, molecule, ioni sau perechi de ioni. Numărul 6,022 · 10²³ se numește <strong>numărul lui Avogadro</strong> (Nₐ).</p>
+<figure style="float:right;max-width:170px;margin:0 0 12px 16px"><img src="../img/avogadro.webp" width="360" height="435" alt="Desen alb-negru: portretul lui Amedeo Avogadro" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption><b>Amedeo Avogadro</b> (1776–1856). Domeniu public, prin <a href="https://commons.wikimedia.org/wiki/File:Amadeo_Avogadro.png">Wikimedia Commons</a>.</figcaption></figure>
+<div class="box sci"><h3>Avogadro n-a cunoscut niciodată „numărul lui Avogadro”</h3><p>Fizicianul italian <strong>Amedeo Avogadro</strong> a propus în <strong>1811</strong> că volume egale de gaze, în aceleași condiții, conțin același număr de molecule. Numele de „numărul lui Avogadro” l-a dat abia în <strong>1909</strong> fizicianul francez <strong>Jean Perrin</strong>, în onoarea lui. Din <strong>2019</strong>, valoarea e fixată exact: <strong>6,02214076 · 10²³</strong> particule pe mol. La școală folosești 6,022 · 10²³.</p></div>
+
+<div class="mini" data-at="molul"></div>
+
+
+<h2 id="molara">Masa molară</h2>
+<p><strong>Masa unui mol dintr-o substanță este masa molară.</strong> Se notează cu <strong>M</strong> și se exprimă în <strong>grame pe mol (g/mol)</strong>.</p>
+<p><strong>Cum o calculezi:</strong> aduni produsele dintre <strong>masa atomică</strong> și <strong>numărul de atomi</strong> al fiecărui element din formulă.</p>
+<div class="box"><h3>Exemple rezolvate</h3><p>M(H₂) = 2 · 1 = <strong>2 g/mol</strong></p>
+<p>M(CaO) = 40 + 16 = <strong>56 g/mol</strong></p>
+<p>M(Fe₂S₃) = 2 · 56 + 3 · 32 = 112 + 96 = <strong>208 g/mol</strong></p></div>
+<table>
+<thead>
+<tr>
+<th>1 mol de</th>
+<th>cântărește</th>
+<th>și conține</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fe</td>
+<td>56 g</td>
+<td>6,022 · 10²³ atomi de Fe</td>
+</tr>
+<tr>
+<td>Ne</td>
+<td>20 g</td>
+<td>6,022 · 10²³ atomi de Ne</td>
+</tr>
+<tr>
+<td>NaCl</td>
+<td>58,5 g</td>
+<td>6,022 · 10²³ perechi de ioni Na⁺Cl⁻</td>
+</tr>
+<tr>
+<td>H₂</td>
+<td>2 g</td>
+<td>6,022 · 10²³ molecule de H₂</td>
+</tr>
+<tr>
+<td>NH₃</td>
+<td>17 g</td>
+<td>6,022 · 10²³ molecule de NH₃</td>
+</tr>
+</tbody>
+</table>
+<figure><img src="../img/kilogram-prototip.webp" alt="Cilindru metalic strălucitor, pe o masă, lângă un șubler" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>Prototipul internațional al kilogramului, imagine generată pe calculator. Greg L, CC BY-SA 3.0, prin <a href="https://commons.wikimedia.org/wiki/File:CGKilogram.jpg">Wikimedia Commons</a>.</figcaption></figure>
+
+<div class="box ro" id="romania"><h3>Kilogramul numărul 2 e al României</h3><p>Până în 2019, kilogramul era masa unui cilindru de platină și iridiu păstrat lângă Paris. Copiile oficiale au fost împărțite țărilor în <strong>1889</strong>, iar <strong>România a primit prototipul național cu numărul 2</strong>. Din <strong>2019</strong>, kilogramul nu mai depinde de un obiect: e definit printr-o constantă a naturii (constanta lui Planck), în aceeași reformă în care s-a fixat și numărul lui Avogadro.</p></div>
+
+<div class="mini" data-at="molara"></div>
+
+
+<h2 id="calcule">Din grame în moli și înapoi</h2>
+<p>Pentru o probă de substanță cu masa cunoscută poți afla câți moli are și câte particule:</p>
+<div class="cards"><div><b>n = m / M</b>n = cantitatea (mol), m = masa (g), M = masa molară (g/mol)</div><div><b>m = n · M</b>masa, dacă știi câți moli ai</div><div><b>N = n · 6,022 · 10²³</b>numărul de particule</div></div>
+<p><strong>Multipli și submultipli:</strong> 1 kmol = 1000 mol, 1 mol = 1000 mmol. Se potrivesc cu masele: <strong>mmol ↔ mg</strong>, <strong>mol ↔ g</strong>, <strong>kmol ↔ kg</strong>. De exemplu, 1 mmol de apă cântărește 18 mg.</p>
+<div class="lab" id="lab-moli">
+<h3>Laborator: cântarul molilor</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: calculează</button></div>
+<div class="grid">
+<svg viewBox="0 0 400 300" role="img" aria-label="Un cântar cu grămezi de câte un mol din substanța aleasă și masa totală afișată"></svg>
+<div>
+<div class="tabs" data-k="s"></div>
+<div class="tabs p-ex"><span style="align-self:center">Moli:</span><button data-d="-1" aria-label="mai puțini moli">−</button><b data-v="n" style="align-self:center;min-width:2em;text-align:center">1</b><button data-d="1" aria-label="mai mulți moli">+</button></div>
+<div class="p-joc tabs" style="display:none"><input type="text" inputmode="decimal" aria-label="Răspunsul tău" style="font:inherit;width:8em;min-height:44px;padding:6px 10px;border-radius:8px;border:1px solid var(--line)"><button data-ok>Verifică</button></div>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Mase atomice rotunjite, ca în manual: H 1, C 12, N 14, O 16, Na 23, S 32, Cl 35,5, Ca 40, Fe 56. Numărul lui Avogadro: 6,022 · 10²³.</p>
+</div>
+<script>
+{
+const AT = {H: 1, C: 12, N: 14, O: 16, Na: 23, S: 32, Cl: 35.5, Ca: 40, Fe: 56};
+// formula afișată, compoziție, denumire, tip particule
+const S = [['H₂', {H: 2}, 'hidrogen', 'molecule'], ['O₂', {O: 2}, 'oxigen', 'molecule'], ['H₂O', {H: 2, O: 1}, 'apă', 'molecule'], ['CO₂', {C: 1, O: 2}, 'dioxid de carbon', 'molecule'], ['NH₃', {N: 1, H: 3}, 'amoniac', 'molecule'], ['CH₄', {C: 1, H: 4}, 'metan', 'molecule'], ['SO₃', {S: 1, O: 3}, 'trioxid de sulf', 'molecule'], ['NaCl', {Na: 1, Cl: 1}, 'clorură de sodiu', 'perechi de ioni Na⁺Cl⁻'], ['CaO', {Ca: 1, O: 1}, 'oxid de calciu', 'perechi de ioni Ca²⁺O²⁻'], ['NaOH', {Na: 1, O: 1, H: 1}, 'hidroxid de sodiu', 'perechi de ioni'], ['Fe', {Fe: 1}, 'fier', 'atomi']];
+const lab = document.getElementById('lab-moli'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), inp = lab.querySelector('input');
+const f = x => String(Math.round(x * 1000) / 1000).replace('.', ',');
+const M = s => Object.entries(s[1]).reduce((t, [e, k]) => t + AT[e] * k, 0);
+const steps = s => Object.entries(s[1]).map(([e, k]) => (k > 1 ? k + ' · ' : '') + f(AT[e])).join(' + ');
+const atoms = s => Object.values(s[1]).reduce((a, b) => a + b, 0);
+let si = 2, n = 1, mode = 'ex', q = null, wins = 0;
+function draw(s, n) {
+  const m = n * M(s);
+  let g = `<path d="M60 250 H340 M200 250 V215 M110 215 H290" stroke="currentColor" stroke-width="5" fill="none"/><rect x="80" y="208" width="240" height="10" rx="4" fill="currentColor"/>`;
+  const k = Math.min(n, 10);
+  for (let i = 0; i < k; i++) { const x = 105 + (i % 5) * 40, y = 182 - Math.floor(i / 5) * 32; g += `<rect x="${x}" y="${y}" width="34" height="26" rx="6" fill="var(--acc)" opacity=".85"/><text x="${x + 17}" y="${y + 18}" font-size="11" fill="#fff" text-anchor="middle">1 mol</text>`; }
+  g += `<rect x="130" y="262" width="140" height="32" rx="6" fill="#222"/><text x="200" y="284" font-size="18" fill="#7CFC00" text-anchor="middle" font-family="monospace">${f(m)} g</text>`;
+  g += `<text x="20" y="40" font-size="26" font-weight="700" fill="currentColor">${s[0]}</text><text x="20" y="66" font-size="15" fill="currentColor">M = ${f(M(s))} g/mol</text>`;
+  svg.innerHTML = g;
+}
+function explore() {
+  const s = S[si], m = n * M(s);
+  draw(s, n);
+  lab.querySelector('[data-v="n"]').textContent = n;
+  out.innerHTML = `<b>${s[2]}, ${s[0]}</b><br>M = ${steps(s)} = <b>${f(M(s))} g/mol</b><br>${n} mol cântăresc m = n · M = ${n} · ${f(M(s))} = <b>${f(m)} g</b><br>și conțin N = ${n} · 6,022 · 10²³ = <b>${f(n * 6.022)} · 10²³</b> ${s[3]}` + (s[3] === 'molecule' && atoms(s) > 1 ? `<br>Atomi: ${atoms(s)} în fiecare moleculă → ${f(n * 6.022 * atoms(s))} · 10²³ atomi` : '');
+}
+function tabs() {
+  lab.querySelector('[data-k="s"]').innerHTML = S.map((s, i) => `<button data-i="${i}" aria-pressed="${i === si}">${s[0]}</button>`).join('');
+  lab.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { if (mode === 'joc') return; si = +b.dataset.i; n = 1; tabs(); explore(); });
+}
+function ask() {
+  const i = Math.floor(Math.random() * S.length), s = S[i], kind = Math.floor(Math.random() * 3), k = [2, 3, 4, 5, 10][Math.floor(Math.random() * 5)];
+  si = i; tabs(); draw(s, kind === 1 ? k : 1); inp.value = '';
+  q = kind === 0 ? {t: `Calculează masa molară a substanței <b>${s[2]}, ${s[0]}</b> (în g/mol).`, a: M(s), e: `M = ${steps(s)} = ${f(M(s))} g/mol.`}
+    : kind === 1 ? {t: `Ce masă au <b>${k} mol</b> de ${s[2]} (${s[0]})? Răspunde în grame.`, a: k * M(s), e: `M = ${f(M(s))} g/mol; m = n · M = ${k} · ${f(M(s))} = ${f(k * M(s))} g.`}
+    : {t: `Câți moli sunt în <b>${f(k * M(s))} g</b> de ${s[2]} (${s[0]})?`, a: k, e: `M = ${f(M(s))} g/mol; n = m / M = ${f(k * M(s))} / ${f(M(s))} = ${k} mol.`};
+  out.innerHTML = `<b>Problema ${wins + 1}:</b> ${q.t}<div class="fb" style="margin-top:6px"></div>`;
+}
+lab.querySelector('[data-ok]').onclick = () => {
+  if (!q) return; const v = parseFloat(inp.value.replace(',', '.').trim()), fb = out.querySelector('.fb');
+  if (isNaN(v)) { fb.textContent = 'Scrie un număr (poți folosi virgula).'; return; }
+  if (Math.abs(v - q.a) < 0.01) { wins++; fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q.e} <button data-next>Altă problemă</button>`; fb.querySelector('[data-next]').onclick = ask; }
+  else fb.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> ${q.t.includes('masa molară') ? 'Adună masele atomice, înmulțite cu indicii.' : 'Calculează întâi masa molară; apoi folosește n = m / M.'}`;
+};
+lab.querySelectorAll('[data-d]').forEach(b => b.onclick = () => { n = Math.max(1, Math.min(10, n + +b.dataset.d)); explore(); });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; lab.querySelector('.p-ex').style.display = mode === 'ex' ? 'flex' : 'none'; lab.querySelector('.p-joc').style.display = mode === 'joc' ? 'flex' : 'none';
+  if (mode === 'joc') { wins = 0; ask(); } else { n = 1; explore(); }
+}));
+tabs(); explore();
+}
+</script>
+
+
+<div class="box"><h3>Problemă rezolvată (ca în manual, cu alte numere)</h3><p><strong>Problema:</strong> Câți moli de oxigen sunt în 640 g de oxigen (O₂)? Câte molecule? Câți atomi?</p>
+<p><strong>I.</strong> M(O₂) = 2 · 16 = 32 g/mol. n = 640 / 32 = <strong>20 mol O₂</strong>.</p>
+<p><strong>II.</strong> N = 20 · 6,022 · 10²³ = <strong>120,44 · 10²³ molecule</strong> (= 1,2044 · 10²⁵).</p>
+<p><strong>III.</strong> Fiecare moleculă are 2 atomi: 2 · 120,44 · 10²³ = <strong>240,88 · 10²³ atomi de oxigen</strong>.</p></div>
+
+<div class="box"><h3>Problemă rezolvată: amestec echimolar</h3><p><strong>Amestec echimolar</strong> = are <strong>același număr de moli</strong> din fiecare componentă.</p>
+<p><strong>Problema:</strong> Un amestec echimolar de fier și sulf cântărește 17,6 g. Ce procent din masă e fier?</p>
+<p>Notăm cu a numărul de moli din fiecare: 56a + 32a = 17,6 → 88a = 17,6 → <strong>a = 0,2 mol</strong>. Masa de fier: 0,2 · 56 = 11,2 g. Procentul: 11,2 / 17,6 · 100 = <strong>63,6% Fe</strong> (același procent ca la orice amestec echimolar Fe + S: 56/88).</p></div>
+<details><summary>Încearcă singur: adevărat sau fals? „88 g de CO₂ conțin 36,132 · 10²³ atomi.” Vezi rezolvarea</summary><p>M(CO₂) = 12 + 2 · 16 = 44 g/mol, deci 88 g = 2 mol de molecule. Fiecare moleculă are 3 atomi: 2 · 3 = 6 mol de atomi = 6 · 6,022 · 10²³ = 36,132 · 10²³ atomi. <b>Adevărat.</b></p></details>
+<div class="mini" data-at="calcule"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Molul</strong> = cantitatea de substanță care conține <strong>6,022 · 10²³ particule</strong> (numărul lui Avogadro). Simbol: n; unitate: mol.</li>
+<li><strong>Masa molară (M)</strong> = masa unui mol, în <strong>g/mol</strong>: aduni masa atomică × numărul de atomi pentru fiecare element. M(H₂O) = 2 · 1 + 16 = 18 g/mol.</li>
+<li><strong>n = m / M</strong> și <strong>m = n · M</strong>; numărul de particule <strong>N = n · 6,022 · 10²³</strong>.</li>
+<li>Un mol din orice substanță are același număr de particule, dar mase diferite (1 mol Fe = 56 g; 1 mol H₂ = 2 g).</li>
+<li><strong>1 kmol = 1000 mol; 1 mol = 1000 mmol</strong>; mmol ↔ mg, mol ↔ g, kmol ↔ kg.</li>
+<li><strong>Amestec echimolar</strong> = același număr de moli din fiecare componentă.</li>
+</ol>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Un mol de fier și un mol de apă au aceeași masă.”</s> <strong>Au același număr de particule (6,022 · 10²³), dar mase diferite: 56 g și 18 g.</strong></li>
+<li><s>„M(H₂O) = 1 + 16 = 17 g/mol.”</s> <strong>Sunt 2 atomi de H: 2 · 1 + 16 = 18 g/mol.</strong></li>
+<li><s>„n = M / m.”</s> <strong>n = m / M: masa împărțită la masa molară.</strong></li>
+<li><s>„Masa molară se măsoară în grame.”</s> <strong>Masa molară se măsoară în grame pe mol (g/mol).</strong></li>
+<li><s>„1 mol = 100 mmol.”</s> <strong>1 mol = 1000 mmol; 1 kmol = 1000 mol.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u4.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 4).</p>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Masă molară. Calcule pe baza masei molare” (definiții, problemele rezolvate, exercițiile).</li>
+<li><a href="https://en.wikipedia.org/wiki/Avogadro_constant">Avogadro constant</a> (Wikipedia): valoarea exactă din 2019; numele dat de Jean Perrin în 1909; ipoteza lui Avogadro din 1811.</li>
+<li><a href="https://en.wikipedia.org/wiki/Timeline_of_International_Kilogram_Prototypes">Timeline of International Kilogram Prototypes</a> (Wikipedia): România, prototipul nr. 2, 1889.</li>
+<li><a href="https://en.wikipedia.org/wiki/International_Prototype_of_the_Kilogram">International Prototype of the Kilogram</a> (Wikipedia): redefinirea kilogramului prin constanta lui Planck, 2019.</li>
+<li>Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>mol</dt><dd>cantitatea de substanță care conține 6,022 · 10²³ particule</dd>
+<dt>numărul lui Avogadro</dt><dd>6,022 · 10²³, numărul de particule dintr-un mol</dd>
+<dt>masă molară</dt><dd>masa unui mol de substanță, în g/mol (M)</dd>
+<dt>cantitate de substanță</dt><dd>mărimea măsurată în moli (n)</dd>
+<dt>amestec echimolar</dt><dd>amestec cu același număr de moli din fiecare componentă</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de chimie.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de chimie</a> · <a href="../index.html">Învață altfel</a> · <a href="formulele.html">Lecția anterioară: Formule chimice</a> · <a href="calcule.html">Lecția următoare: Calcule pe baza formulei chimice</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+</body>
+</html>

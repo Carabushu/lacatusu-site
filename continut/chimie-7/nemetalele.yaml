@@ -1,0 +1,157 @@
+slug: nemetalele
+titlu: "Nemetale. Formarea ionilor negativi"
+eticheta: "Chimie · Unitatea 4 · Lecția 2 din 8"
+intrebare: "Unde se duc electronii pe care îi aruncă metalele?"
+intro: "Îi prind atomii **nemetalelor**. Clorul, oxigenul, sulful au ultimul strat aproape plin și acceptă electroni ca să ajungă la octet. Devin **ioni negativi**."
+durata: cam 25 de minute
+descriere: "Formarea ionilor negativi pentru clasa a VII-a: ionizarea atomului de clor, ionul Cl⁻, sarcina negativă, specii izoelectronice, caracter electronegativ, nemetale."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Atomul de clor primește un electron pe ultimul strat și devine ion negativ de clor">
+  <g fill="none" stroke="rgba(255,255,255,.55)" stroke-width="2"><circle cx="230" cy="215" r="42"/><circle cx="230" cy="215" r="72"/><circle cx="230" cy="215" r="102"/></g>
+  <circle cx="230" cy="215" r="24" fill="#c1121f" stroke="#fff" stroke-width="2"/>
+  <text x="230" y="221" fill="#fff" font-size="16" text-anchor="middle" font-family="Literata,Georgia,serif">+17</text>
+  <g fill="#ffd166" stroke="#fff" stroke-width="1.5"><circle cx="230" cy="173" r="7"/><circle cx="230" cy="257" r="7"/>
+  <circle cx="230" cy="143" r="7"/><circle cx="281" cy="164" r="7"/><circle cx="302" cy="215" r="7"/><circle cx="281" cy="266" r="7"/><circle cx="230" cy="287" r="7"/><circle cx="179" cy="266" r="7"/><circle cx="158" cy="215" r="7"/><circle cx="179" cy="164" r="7"/></g>
+  <g fill="#e85d04" stroke="#fff" stroke-width="1.5"><circle cx="230" cy="113" r="7"/><circle cx="302" cy="143" r="7"/><circle cx="332" cy="215" r="7"/><circle cx="302" cy="287" r="7"/><circle cx="230" cy="317" r="7"/><circle cx="158" cy="287" r="7"/><circle cx="128" cy="215" r="7"/></g>
+  <circle cx="158" cy="143" r="9" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="3 3"/>
+  <path d="M40 70 Q110 60 150 132" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="6 6"/>
+  <circle cx="34" cy="70" r="11" fill="#e85d04" stroke="#fff" stroke-width="2"/>
+  <g fill="#fff" font-family="Literata,Georgia,serif"><text x="22" y="108" font-size="18">e⁻</text><text x="180" y="40" font-size="26">Cl + e⁻ → Cl⁻</text><text x="20" y="385" font-size="14">nu la scară</text></g>
+  </svg>
+ghiceste:
+  intrebare: "Atomul de clor (Z = 17) are K 2, L 8, M 7. Gazul nobil cel mai apropiat este argonul (Z = 18): K 2, L 8, M 8. Ce face clorul?"
+  variante: "a) Cedează 7 electroni · b) Acceptă 1 electron · c) Rămâne cum e, fiindcă 7 e aproape de 8"
+  raspuns: |
+    **b)** Un singur electron îi lipsește clorului ca să aibă octet. Îl acceptă și devine **Cl⁻**: 17 protoni, 18 electroni, deci o sarcină negativă. Ar fi mult mai greu să cedeze 7 electroni.
+toc_extra:
+- [ionizare, romania, În România]
+sectiuni:
+- id: ionizare
+  titlu: "Clorul acceptă un electron"
+  toc: Ionul Cl⁻
+  md: |
+    Clorul (Z = 17) e în **perioada a 3-a**, între neon (Z = 10) și argon (Z = 18). Argonul e mai aproape: clorului îi lipsește **un singur electron**.
+
+    | | Protoni | Electroni | Configurație | Sarcină |
+    |---|---|---|---|---|
+    | atomul Cl | 17 | 17 | K 2, L 8, M 7 | 0 (neutru) |
+    | ionul Cl⁻ | 17 | 18 | K 2, L 8, M 8 | −1 |
+    | atomul Ar | 18 | 18 | K 2, L 8, M 8 | 0 |
+
+    :::cards
+    **La fel** numărul de **protoni** (17): rămâne tot clor.
+    **Diferit** numărul de **electroni**: 18 în loc de 17.
+    **Sarcina** 18 electroni > 17 protoni: o sarcină **negativă**, −1.
+    :::
+
+    **În procesul de acceptare de electroni se formează ioni negativi.** Sarcina negativă este egală cu **numărul electronilor acceptați**. Ionul de clor se notează **Cl⁻** și este **izoelectronic cu argonul**.
+
+    :::box Cum se scrie
+    Cei 7 electroni de valență ai clorului se desenează ca puncte în jurul simbolului (3 perechi și unul singur). Electronul primit completează perechea:
+
+    **:Cl· + e⁻ → [:Cl:]⁻** (8 puncte în jurul lui Cl)
+
+    Oxigenul (6 electroni de valență) primește 2: **O + 2e⁻ → O²⁻**. Azotul (5) primește 3: **N + 3e⁻ → N³⁻**.
+    :::
+
+    [[lab ionizare]]
+
+    :::ro Sarea iodată
+    Iodul e un halogen, ca și clorul: are 7 electroni de valență și formează ionul **I⁻** (iodură). Corpul are nevoie de iod pentru hormonii glandei tiroide. De aceea, în România, din **2002** (Hotărârea de Guvern nr. 568), sarea pentru alimentație trebuie să fie **iodată**: i se adaugă puțin iod, sub formă de compuși (iodură sau iodat de potasiu).
+    :::
+
+    [[mini]]
+- id: nemetale
+  titlu: "Caracter electronegativ: nemetalele"
+  toc: Nemetalele
+  md: |
+    **Atomii care au în stratul de valență 7, 6 sau 5 electroni** tind să **accepte** electroni, ca să ajungă la configurația gazului nobil apropiat. Formează **ioni negativi**.
+
+    :::chain
+    - 7 electroni de valență (grupa 17: F, Cl, Br, I) → acceptă 1 → ion **−1** (F⁻, Cl⁻)
+    - 6 electroni de valență (grupa 16: O, S) → acceptă 2 → ion **−2** (O²⁻, S²⁻)
+    - 5 electroni de valență (grupa 15: N, P) → acceptă 3 → ion **−3** (N³⁻, P³⁻)
+    :::
+
+    **Elementele care acceptă electroni și se transformă în ioni negativi au caracter electronegativ.** Din punct de vedere chimic, ele sunt **nemetale**.
+
+    | | Ion pozitiv | Ion negativ |
+    |---|---|---|
+    | se formează prin | **cedare** de electroni | **acceptare** de electroni |
+    | electroni față de protoni | **mai puțini** | **mai mulți** |
+    | elementul are caracter | electropozitiv | electronegativ |
+    | elementul este | metal | nemetal |
+
+    :::test
+    Ionii negativi din aer (de pe lângă cascade, după furtună) apar în manual la rubrica „Știai că… ionii negativi te fac pozitiv?”, care te trimite să cauți pe internet efectele lor asupra sănătății.
+    ---
+    Pe internet găsești multe reclame la „ionizatoare” care ar face orice. Când cercetătorii au adunat toate studiile serioase (o analiză din 2013 a studiilor publicate până atunci), **n-au găsit un efect constant** al ionilor din aer asupra stării de bine, anxietății, somnului sau confortului. Au văzut doar o legătură cu scoruri mai mici de depresie, la cantități foarte mari de ioni negativi, ca în tratamentele de la clinică. Concluzie: verifică sursa, nu reclama.
+    :::
+
+    [[mini]]
+- id: probleme
+  titlu: "Calcule cu ioni"
+  toc: Calcule
+  md: |
+    Uneori testul îți cere câți electroni au fost acceptați de o anumită masă de atomi. Folosești ce ai învățat la **mol** (Unitatea 3): 1 mol de atomi are masa atomică în grame și conține **6,022 · 10²³** atomi.
+
+    :::box Exemplu rezolvat (ca în manual, cu alte numere)
+    **Problema:** Iodul (I = 127) este un halogen. a) Reprezintă ionizarea atomului de iod. b) Câți electroni acceptă 25,4 mg de atomi de iod?
+
+    **a)** Halogen → 7 electroni de valență → acceptă 1: **I + e⁻ → I⁻**.
+
+    **b)** 1 mmol de iod = 127 mg. Deci 25,4 mg / 127 mg = **0,2 mmol** = 0,0002 mol de atomi.
+
+    Fiecare atom acceptă 1 electron, deci numărul de electroni = numărul de atomi: 0,0002 · 6,022 · 10²³ = **1,2044 · 10²⁰ electroni**.
+    :::
+
+    :::box Găsește greșeala
+    - Cl + 2e⁻ → Cl²⁻ ✘ → corect: **Cl + e⁻ → Cl⁻** (clorul are nevoie de un singur electron)
+    - K → K²⁺ + 2e⁻ ✘ → corect: **K → K⁺ + e⁻** (potasiul are 1 electron de valență)
+    - Mg → Mg²⁺ + 2e⁻ ✔ și O + 2e⁻ → O²⁻ ✔
+    :::
+
+    <details><summary>Încearcă singur: care dintre ionii K⁺, Ca²⁺, Cl⁻, Mg²⁺, N³⁻ sunt izoelectronici? Vezi rezolvarea</summary><p>Numără electronii: K⁺ 19−1 = 18, Ca²⁺ 20−2 = 18, Cl⁻ 17+1 = 18 → izoelectronici între ei (ca argonul). Mg²⁺ 12−2 = 10, N³⁻ 7+3 = 10 → izoelectronici între ei (ca neonul).</p></details>
+
+    [[mini]]
+pe_scurt:
+- "**Ionii negativi** se formează prin **acceptare de electroni**; sarcina = numărul electronilor acceptați. Exemplu: **Cl + e⁻ → Cl⁻**."
+- "Într-un ion negativ sunt **mai mulți electroni decât protoni** (Cl⁻: 18 e⁻, 17 p⁺). Protonii nu se schimbă."
+- "Cl⁻ este **izoelectronic cu argonul** (18 electroni)."
+- "Atomii cu **7, 6 sau 5 electroni de valență** acceptă 1, 2 sau 3 electroni: F⁻, Cl⁻, O²⁻, S²⁻, N³⁻."
+- "Elementele care formează ioni negativi au **caracter electronegativ**; sunt **nemetale**. Metalele (electropozitive) formează ioni pozitivi."
+- "Configurații stabile: **2 electroni** pe stratul K, **8 electroni** pe celelalte straturi (ultimul)."
+greseli:
+- ["Ionul negativ se formează prin cedarea de electroni.", "Ionul negativ se formează prin acceptarea de electroni."]
+- ["Cl⁻ are 16 electroni.", "Cl⁻ are 17 + 1 = 18 electroni."]
+- ["Oxigenul formează ionul O⁻.", "Oxigenul are 6 electroni de valență și acceptă 2: O²⁻."]
+- ["Nemetalele au caracter electropozitiv.", "Nemetalele au caracter electronegativ; metalele sunt electropozitive."]
+- ["Ionul Cl⁻ are 18 protoni, ca argonul.", "Cl⁻ are 17 protoni; doar electronii (18) sunt ca la argon."]
+glosar:
+- [ion negativ, "ion format prin acceptarea de electroni; are mai mulți electroni decât protoni"]
+- [caracter electronegativ, "proprietatea unui element de a accepta electroni și de a forma ioni negativi (nemetalele)"]
+- [halogeni, "elementele din grupa 17 (F, Cl, Br, I), cu 7 electroni de valență"]
+- [electroni de valență, "electronii de pe ultimul strat"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Nemetale. Formarea ionilor negativi” (definiții, ionizarea clorului, exercițiile)."
+- "[Air ions and mood outcomes: a review and meta-analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC3598548/) (Perez și colab., BMC Psychiatry, 2013): niciun efect constant asupra stării de spirit; legătură doar cu depresia, la expuneri mari."
+- "[HG 568/2002 privind iodarea universală a sării](https://leap.unep.org/en/countries/ro/national-legislation/government-decision-no-568-universal-iodization-salt-intended) (FAOLEX): în România se folosește în alimentație doar sare iodată."
+- "[Iodised salt](https://en.wikipedia.org/wiki/Iodised_salt) (Wikipedia): iodul se adaugă ca iodură sau iodat de potasiu."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [metalele.html, "Lecția anterioară: Metale. Formarea ionilor pozitivi"]
+- [compusii-ionici.html, "Lecția următoare: Formarea compușilor ionici"]
+intrebari:
+- {id: "in-m1", at: ionizare, sec: ionizare, t: num, q: "Câți electroni are ionul Cl⁻ (clorul are Z = 17)?", a: 18, e: "Atomul are 17 electroni; acceptă unul: 18."}
+- {id: "in-m2", at: ionizare, sec: ionizare, t: mcq, q: "Ionul Cl⁻ este izoelectronic cu:", o: ["neonul", "argonul", "sodiul", "heliul"], a: 1, e: "Are 18 electroni, ca atomul de argon."}
+- {id: "in-m3", at: nemetale, sec: nemetale, t: mcq, q: "Atomul de sulf (K 2, L 8, M 6) formează ionul:", o: ["S⁶⁺", "S²⁺", "S²⁻", "S⁻"], a: 2, e: "Are 6 electroni de valență, acceptă 2 până la octet: S²⁻."}
+- {id: "in-m4", at: nemetale, sec: nemetale, t: tf, q: "Elementele care formează ioni negativi au caracter electronegativ și sunt nemetale.", a: true, e: "Exact: acceptă electroni → electronegative → nemetale."}
+- {id: "in-m5", at: probleme, sec: probleme, t: mcq, q: "Care reprezentare este corectă?", o: ["Cl + 2e⁻ → Cl²⁻", "K → K²⁺ + 2e⁻", "O + 2e⁻ → O²⁻", "N + 5e⁻ → N⁵⁻"], a: 2, e: "Oxigenul are 6 electroni de valență și acceptă 2. Clorul acceptă 1, potasiul cedează 1, azotul acceptă 3."}
+- {id: "in-1", at: final, sec: ionizare, t: tf, q: "Într-un ion negativ, numărul electronilor este mai mare decât numărul protonilor.", a: true, e: "De aici vine sarcina negativă: Cl⁻ are 18 electroni și 17 protoni."}
+- {id: "in-2", at: final, sec: ionizare, t: num, q: "Ionul N³⁻ provine din atomul de azot (Z = 7). Câți electroni are?", a: 10, e: "7 + 3 = 10 electroni, ca neonul."}
+- {id: "in-3", at: final, sec: nemetale, t: match, q: "Asociază atomul cu ionul pe care îl formează.", pairs: [["F (7 e⁻ de valență)", "F⁻"], ["O (6 e⁻ de valență)", "O²⁻"], ["P (5 e⁻ de valență)", "P³⁻"], ["Na (1 e⁻ de valență)", "Na⁺"]], e: "Nemetalele acceptă 8 − (electroni de valență); metalul cedează electronii de valență."}
+- {id: "in-4", at: final, sec: nemetale, t: mcq, q: "Atomii care au 5, 6 sau 7 electroni de valență:", o: ["cedează electroni și formează ioni pozitivi", "acceptă electroni și formează ioni negativi", "nu formează ioni", "au deja octet"], a: 1, e: "Le lipsesc 3, 2 sau 1 electroni până la octet și îi acceptă."}
+- {id: "in-5", at: final, sec: nemetale, t: tf, q: "Ionul pozitiv se formează prin acceptare de electroni.", a: false, e: "Ionul pozitiv se formează prin cedare de electroni; prin acceptare se formează ionul negativ."}
+- {id: "in-6", at: final, sec: probleme, t: mcq, q: "Care ioni sunt izoelectronici între ei?", o: ["K⁺, Ca²⁺, Cl⁻", "Na⁺, K⁺, Cl⁻", "Mg²⁺, Cl⁻, Ar", "Li⁺, F⁻, Ne"], a: 0, e: "K⁺, Ca²⁺ și Cl⁻ au câte 18 electroni."}
+- {id: "in-7", at: final, sec: probleme, t: mcq, q: "Elementul X are Z = 16. Ionul lui are sarcina:", o: ["+2", "−2", "+6", "−1"], a: 1, e: "Z = 16: K 2, L 8, M 6 → acceptă 2 electroni → X²⁻ (sulful)."}
+- {id: "in-8", at: final, sec: ionizare, t: num, q: "Câți protoni are ionul S²⁻ (sulful are Z = 16)?", a: 16, e: "La ionizare protonii nu se schimbă: 16. Electronii sunt 18."}

@@ -1,0 +1,155 @@
+slug: formulele
+titlu: "Formule chimice"
+eticheta: "Chimie · Unitatea 4 · Lecția 6 din 8"
+intrebare: "Cum scrii o moleculă cu doar câteva litere?"
+intro: "Chimiștii nu desenează bile de fiecare dată: scriu **CH₄**, **H₂O**, **CO₂**. Afli ce înseamnă literele și cifrele mici dintr-o **formulă chimică** și cum o scrii singur, pornind de la **valențe**."
+durata: cam 25 de minute
+descriere: "Formule chimice pentru clasa a VII-a: simboluri și indici, formule de tipul Xn (H₂, O₂, P₄, S₈), stabilirea formulei unei substanțe din două elemente cu ajutorul valențelor, formule ale compușilor ionici."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Formula CH₄ cu săgeți: C și H sunt simbolurile, cifra 4 este indicele care arată numărul de atomi de hidrogen">
+  <g font-family="Literata,Georgia,serif" fill="#fff"><text x="90" y="230" font-size="120" font-weight="700">CH</text><text x="300" y="262" font-size="64" font-weight="700" fill="#ffd166">4</text>
+  <text x="40" y="90" font-size="18">simbolurile elementelor</text><text x="220" y="345" font-size="18" fill="#ffd166">indice: 4 atomi de H</text></g>
+  <g stroke="#fff" stroke-width="3" fill="none"><path d="M120 100 L130 140 M200 100 L215 140"/></g>
+  <path d="M318 290 L300 322" stroke="#ffd166" stroke-width="3"/>
+  </svg>
+ghiceste:
+  intrebare: "Formula sulfurii de aluminiu este Al₂S₃. Ce îți spune ea?"
+  variante: "a) 2 grame de aluminiu și 3 grame de sulf · b) 2 atomi de aluminiu la 3 atomi de sulf · c) aluminiul are valența 2 și sulful valența 3"
+  raspuns: |
+    **b)** Cifrele mici de jos se numesc **indici** și arată **numărul de atomi** (aici, raportul în care se combină). Valențele sunt chiar invers: aluminiul are valența **III**, sulful **II**, iar „în cruce” ele devin indicii: Al₂S₃.
+sectiuni:
+- id: formula
+  titlu: "Ce este o formulă chimică"
+  toc: Formula
+  md: |
+    **Notarea în mod convențional a unei substanțe cu ajutorul simbolurilor chimice și a indicilor numerici este formula chimică.**
+
+    :::cards
+    **Simbolurile** arată ce elemente sunt în substanță: în CH₄, carbon (C) și hidrogen (H).
+    **Indicele numeric** cifra mică de jos, din dreapta simbolului: arată câți atomi din acel element sunt în moleculă. CH₄ are 4 atomi de H.
+    **Indicele 1 nu se scrie** CH₄ are un atom de C, dar nu scriem C₁H₄.
+    :::
+
+    | Formula | Ce reprezintă |
+    |---|---|
+    | Cl₂ | o moleculă de clor: 2 atomi de clor |
+    | NH₃ | o moleculă de amoniac: 1 atom de azot și 3 atomi de hidrogen |
+    | CH₄ | o moleculă de metan: 1 atom de carbon și 4 atomi de hidrogen |
+
+    <figure style="float:right;max-width:170px;margin:0 0 12px 16px"><img src="../img/berzelius.webp" width="360" height="458" alt="Portret al lui Jöns Jacob Berzelius din 1826" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption><b>Jöns Jacob Berzelius</b> (1779–1848). Portret din 1826, domeniu public, prin <a href="https://commons.wikimedia.org/wiki/File:J%C3%B6ns_Jacob_Berzelius_1826.jpg">Wikimedia Commons</a>.</figcaption></figure>
+
+    Același chimist suedez care a inventat simbolurile, **Jöns Jacob Berzelius**, a scris și primele formule de acest fel. Doar că el punea cifrele **sus** (H²O); azi le scriem **jos**: H₂O.
+
+    **Substanțele formate dintr-un singur element** cu molecule din cel puțin doi atomi au formula **Xₙ**: X = simbolul, n = numărul de atomi din moleculă.
+
+    :::cards
+    **Molecule din 2 atomi** H₂, N₂, O₂, Cl₂, I₂
+    **Molecule din mai mulți atomi** P₄ (fosfor), S₈ (sulf)
+    **Substanțe formate din atomi** gazele nobile (Ne, Ar) și metalele (Ag, Cu, Fe) se scriu doar cu simbolul.
+    :::
+
+    [[mini]]
+- id: valente
+  titlu: "Formula din valențe"
+  toc: Din valențe
+  md: |
+    Pentru o substanță formată din **două elemente chimice**, urmezi trei pași:
+
+    :::chain
+    - Scrii **simbolurile** elementelor: Al și O.
+    - Scrii deasupra **valența** fiecăruia: Al<sup>III</sup> O<sup>II</sup>.
+    - Pui **indicii** astfel încât **valența × indicele** să fie la fel pentru amândouă: indicele unui element e valența celuilalt („în cruce”), simplificat dacă se poate. Al₂O₃: 3 · 2 = 2 · 3 = 6 ✔
+    :::
+
+    Regula, scrisă cu litere: pentru A<sub>n</sub>B<sub>m</sub>, cu valențele x (pentru A) și y (pentru B): **n · x = m · y**.
+
+    | Substanța | Valențe | În cruce | Formula |
+    |---|---|---|---|
+    | amoniac | N<sup>III</sup> H<sup>I</sup> | N₁H₃ | **NH₃** |
+    | acid sulfhidric | H<sup>I</sup> S<sup>II</sup> | H₂S₁ | **H₂S** |
+    | dioxid de carbon | C<sup>IV</sup> O<sup>II</sup> | C₂O₄ → simplifici cu 2 | **CO₂** |
+    | clorură de fier (II) | Fe<sup>II</sup> Cl<sup>I</sup> | Fe₁Cl₂ | **FeCl₂** |
+    | oxid de calciu | Ca<sup>II</sup> O<sup>II</sup> | Ca₂O₂ → simplifici cu 2 | **CaO** |
+
+    [[lab valente]]
+
+    :::box Exemplu rezolvat (invers): valența din formulă
+    **Problema:** Ce valență are sulful în SO₂ și în SO₃?
+
+    Oxigenul are valența II. În **SO₂**: 2 atomi O · II = 4 → sulful (1 atom) are valența **IV**. În **SO₃**: 3 · 2 = 6 → sulful are valența **VI**.
+    :::
+
+    <details><summary>Încearcă singur: valența fierului în FeS și a azotului în NO₂. Vezi rezolvarea</summary><p>FeS: sulful (cu metalele) are valența II, 1 atom → fierul are valența <b>II</b>. NO₂: 2 · II = 4 → azotul are valența <b>IV</b>.</p></details>
+
+    [[mini]]
+- id: ionici
+  titlu: "Formule cu ioni și formule mai lungi"
+  toc: Alte formule
+  md: |
+    **Pentru compușii ionici, formula chimică nu reprezintă molecule, ci perechi de ioni.**
+
+    :::cards
+    **NaCl** perechi de ioni Na⁺Cl⁻ (raport 1 : 1)
+    **CaO** perechi de ioni Ca²⁺O²⁻ (raport 1 : 1)
+    **CaCl₂** un ion Ca²⁺ la doi ioni Cl⁻
+    :::
+
+    Există și substanțe cu **mai multe elemente** în compoziție:
+
+    | Formula | Denumirea | Atomi în total |
+    |---|---|---|
+    | NaOH | hidroxid de sodiu | 3 |
+    | H₂SO₄ | acid sulfuric | 2 + 1 + 4 = 7 |
+    | HNO₃ | acid azotic | 1 + 1 + 3 = 5 |
+    | KNO₃ | azotat de potasiu | 1 + 1 + 3 = 5 |
+
+    :::box Exemplu rezolvat: număr de atomi
+    **Problema:** Câți atomi de oxigen sunt într-un amestec de 4 molecule de CO și 10 molecule de NO₂?
+
+    CO are 1 atom de O: 4 · 1 = 4. NO₂ are 2 atomi de O: 10 · 2 = 20. Total: **24 de atomi de oxigen**.
+    :::
+
+    :::ro Fabrica de formule de la Târgu Mureș
+    **Azomureș** din Târgu Mureș, cea mai mare fabrică de îngrășăminte din România, pornește de la gaz natural (metan, CH₄) și azotul din aer și produce **amoniac (NH₃)**, apoi **azotat de amoniu (NH₄NO₃)**, un îngrășământ pentru agricultură. În formula NH₄NO₃ numeri: 2 atomi de N, 4 de H și 3 de O, adică 9 atomi.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Formula chimică** = notarea unei substanțe cu simboluri și **indici numerici**. Indicele arată numărul de atomi ai elementului; **indicele 1 nu se scrie**."
+- "Substanțe dintr-un singur element, cu molecule: **Xₙ** (H₂, O₂, N₂, Cl₂, I₂, P₄, S₈)."
+- "Formula din valențe: **simboluri → valențe → indici în cruce**, simplificați; verificarea: valența × indicele e la fel pentru amândouă (**n·x = m·y**)."
+- "Exemple: NH₃, H₂S, CO₂, FeCl₂, CaO, Al₂O₃."
+- "Poți afla **valența din formulă**: SO₂ → S are IV; SO₃ → S are VI."
+- "La **compușii ionici**, formula arată **perechi de ioni**, nu molecule (NaCl = Na⁺Cl⁻)."
+greseli:
+- ["CH₄ are 4 atomi de carbon.", "Indicele e după simbolul H: 4 atomi de hidrogen și 1 de carbon."]
+- ["Oxidul de calciu are formula Ca₂O₂.", "Se simplifică cu 2: CaO."]
+- ["Se scrie C₁O₂.", "Indicele 1 nu se scrie: CO₂."]
+- ["NaCl reprezintă o moleculă.", "NaCl e un compus ionic: formula arată perechi de ioni Na⁺Cl⁻."]
+- ["În SO₃ sulful are valența III, ca numărul de atomi de O.", "3 atomi O · II = 6: sulful are valența VI."]
+glosar:
+- [formulă chimică, "notarea unei substanțe cu simboluri chimice și indici numerici"]
+- [indice numeric, "cifra mică de jos, care arată numărul de atomi ai unui element în moleculă"]
+- [Xₙ, "formula unei substanțe dintr-un singur element, cu n atomi în moleculă"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Formule chimice” (definiția, etapele din tabelul 3, exercițiile)."
+- "[Jöns Jacob Berzelius](https://chemed.chem.purdue.edu/genchem/history/berzelius.html) (Purdue University): Berzelius scria cifrele din formule ca exponenți, nu ca indici."
+- "[Romania's largest fertilizer factory Azomures](https://www.romania-insider.com/news/romanias-largest-fertilizer-factory-azomures-secures-financing-for-eur-66-mln-investment) (Romania Insider) și [Azomures Ammonia Plant](https://www.gem.wiki/Azomures_Ammonia_Plant) (GEM): amoniac, azotat de amoniu, din gaz natural."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [valenta.html, "Lecția anterioară: Valența"]
+- [masa-molara.html, "Lecția următoare: Masă molară. Calcule pe baza masei molare"]
+intrebari:
+- {id: "fc-m1", at: formula, sec: formula, t: num, q: "Câți atomi are în total molecula de metan, CH₄?", a: 5, e: "1 atom de C + 4 atomi de H = 5."}
+- {id: "fc-m2", at: formula, sec: formula, t: mcq, q: "Formula moleculei de sulf este:", o: ["S", "S₂", "S₄", "S₈"], a: 3, e: "Molecula de sulf are 8 atomi: S₈. Fosforul are P₄."}
+- {id: "fc-m3", at: valente, sec: valente, t: mcq, q: "Formula oxidului de aluminiu (Al III, O II) este:", o: ["AlO", "Al₃O₂", "Al₂O₃", "AlO₃"], a: 2, e: "În cruce: Al primește 2, O primește 3. Verificare: 3 · 2 = 2 · 3."}
+- {id: "fc-m4", at: valente, sec: valente, t: num, q: "Ce valență are azotul în NO₂? (scrie cifra arabă)", a: 4, e: "2 atomi O · 2 = 4, deci azotul are valența IV."}
+- {id: "fc-m5", at: ionici, sec: ionici, t: num, q: "Câți atomi sunt într-o moleculă de acid sulfuric, H₂SO₄?", a: 7, e: "2 H + 1 S + 4 O = 7 atomi."}
+- {id: "fc-1", at: final, sec: valente, t: mcq, q: "Formula clorurii de fier (III) este:", o: ["FeCl", "FeCl₂", "FeCl₃", "Fe₃Cl"], a: 2, e: "Fe III, Cl I → Fe₁Cl₃ = FeCl₃."}
+- {id: "fc-2", at: final, sec: valente, t: tf, q: "Formula oxidului de calciu se obține prin simplificarea lui Ca₂O₂ și este CaO.", a: true, e: "Ambele valențe sunt II; simplifici cu 2."}
+- {id: "fc-3", at: final, sec: valente, t: match, q: "Asociază substanța cu formula ei.", pairs: [["amoniac", "NH₃"], ["acid sulfhidric", "H₂S"], ["dioxid de carbon", "CO₂"], ["oxid de calciu", "CaO"]], e: "Fiecare se obține din valențe: N III/H I, H I/S II, C IV/O II, Ca II/O II."}
+- {id: "fc-4", at: final, sec: valente, t: mcq, q: "În compusul SO₃, sulful are valența:", o: ["II", "III", "IV", "VI"], a: 3, e: "3 · II = 6 → valența VI."}
+- {id: "fc-5", at: final, sec: ionici, t: tf, q: "Formula NaCl reprezintă o moleculă de clorură de sodiu.", a: false, e: "La compușii ionici formula arată perechi de ioni (Na⁺Cl⁻), nu molecule."}
+- {id: "fc-6", at: final, sec: ionici, t: num, q: "Câți atomi de oxigen sunt în 5 molecule de CO și 15 molecule de NO₂?", a: 35, e: "5 · 1 + 15 · 2 = 5 + 30 = 35."}
+- {id: "fc-7", at: final, sec: formula, t: mcq, q: "Care substanță are molecule formate din 4 atomi ai aceluiași element?", o: ["O₂", "P₄", "S₈", "NH₃"], a: 1, e: "P₄: 4 atomi de fosfor. NH₃ are 4 atomi, dar din două elemente."}
+- {id: "fc-8", at: final, sec: formula, t: tf, q: "Indicele numeric 1 nu se scrie în formula chimică.", a: true, e: "De aceea scriem CO₂, nu C₁O₂."}

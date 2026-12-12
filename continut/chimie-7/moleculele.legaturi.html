@@ -1,0 +1,82 @@
+<div class="lab" id="lab-molecule">
+<h3>Laborator: atomii pun electroni în comun</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: formează molecula</button></div>
+<div class="grid">
+<svg viewBox="0 0 400 380" role="img" aria-label="Formula cu puncte a moleculei: simbolurile atomilor, perechile de electroni puse în comun ca liniuțe și electronii neparticipanți ca puncte"></svg>
+<div>
+<div class="tabs" data-k="x"></div>
+<div class="tabs"><button data-h="1">+ atom de H</button><button data-h="-1">− atom de H</button><button data-dia>încă un atom la fel</button></div>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Liniuța = o pereche de electroni pusă în comun; punctele = electronii de valență care nu participă. Desen în plan; moleculele reale sunt în trei dimensiuni (apa e „îndoită”, metanul are forma unei piramide cu baza triunghi).</p>
+</div>
+<script>
+{
+const V = {H: 1, F: 7, Cl: 7, O: 6, N: 5, C: 4}, NUME = {H: 'hidrogen', F: 'fluor', Cl: 'clor', O: 'oxigen', N: 'azot', C: 'carbon'};
+const MOL = {'H1': ['H₂', 'hidrogen'], 'F1': ['HF', 'acid fluorhidric'], 'Cl1': ['HCl', 'acid clorhidric'], 'O2': ['H₂O', 'apă'], 'N3': ['NH₃', 'amoniac'], 'C4': ['CH₄', 'metan'],
+  'H-dia': ['H₂', 'hidrogen'], 'F-dia': ['F₂', 'fluor'], 'Cl-dia': ['Cl₂', 'clor'], 'O-dia': ['O₂', 'oxigen'], 'N-dia': ['N₂', 'azot']};
+const need = x => x === 'H' ? 1 : 8 - V[x];
+const lab = document.getElementById('lab-molecule'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+let x = 'O', h = 0, dia = false, mode = 'ex', goal = null, wins = 0;
+const DIR = [[-1, 0], [1, 0], [0, -1], [0, 1]];
+function dots(cx, cy, dir, n) { // n = 1 or 2 dots on side dir
+  const [dx, dy] = dir, px = cx + dx * 34, py = cy + dy * 34 - (dy ? 0 : 0);
+  let g = '';
+  for (let i = 0; i < n; i++) { const off = n === 2 ? (i ? 8 : -8) : 0; g += `<circle cx="${px + (dy ? off : 0)}" cy="${py + (dx ? off : 0)}" r="5" fill="#e85d04"/>`; }
+  return g;
+}
+function atom(cx, cy, s, col) { return `<text x="${cx}" y="${cy + 12}" font-size="36" font-weight="700" text-anchor="middle" fill="${col || 'currentColor'}">${s}</text>`; }
+function lone(cx, cy, free, e, u) { // e electroni neparticipanți, dintre care u singuratici (cei care încă pot forma legături)
+  u = Math.max(0, Math.min(u || 0, e)); let p = Math.floor((e - u) / 2), single = e - 2 * p, g = '';
+  free.forEach(d => { if (p > 0) { g += dots(cx, cy, d, 2); p--; } else if (single > 0) { g += dots(cx, cy, d, 1); single--; } });
+  return g; }
+function draw() {
+  let g = '';
+  if (dia) {
+    const n = need(x), le = V[x] - n;
+    g += atom(140, 190, x) + atom(260, 190, x);
+    for (let i = 0; i < n; i++) { const y = 190 + (i - (n - 1) / 2) * 12; g += `<line x1="164" y1="${y}" x2="236" y2="${y}" stroke="currentColor" stroke-width="4"/>`; }
+    if (le) { g += lone(140, 190, [[-1, 0], [0, -1], [0, 1]].slice(0, Math.ceil(le / 2)), le) + lone(260, 190, [[1, 0], [0, -1], [0, 1]].slice(0, Math.ceil(le / 2)), le); }
+  } else {
+    g += atom(200, 190, x);
+    const pos = [[-1, 0], [1, 0], [0, -1], [0, 1]], used = pos.slice(0, h), free = pos.slice(h);
+    used.forEach(([dx, dy]) => { g += `<line x1="${200 + dx * 26}" y1="${190 + dy * 30}" x2="${200 + dx * 84}" y2="${190 + dy * 84}" stroke="currentColor" stroke-width="4"/>` + atom(200 + dx * 110, 190 + dy * 110, 'H', '#0b4f8a'); });
+    g += lone(200, 190, free, Math.max(0, V[x] - h), need(x) - h);
+  }
+  svg.innerHTML = g;
+}
+function state() {
+  if (dia) { const n = need(x), m = MOL[x + '-dia'];
+    return {ok: true, t: `Doi atomi de ${NUME[x]} pun în comun câte ${n} electron${n > 1 ? 'i' : ''}: ${n === 1 ? 'o pereche de electroni (o liniuță)' : n + ' perechi de electroni (' + n + ' liniuțe)'}. Fiecare ajunge la ${x === 'H' ? 'dublet, ca heliul' : 'octet'}.<br><b>${m[0]}</b>, molecula de ${m[1]}: diatomică.`, f: m[0]}; }
+  const n = need(x), key = x + h;
+  if (x === 'H' && h === 0) return {ok: false, t: 'Un atom de hidrogen singur are 1 electron. Îi mai trebuie unul pentru dublet: adaugă un atom de H.'};
+  if (h < n) return {ok: false, t: `Atomul de ${NUME[x]} are ${V[x]} electroni de valență. Mai are nevoie de <b>${n - h}</b> ${n - h > 1 ? 'perechi puse' : 'pereche pusă'} în comun ca să ajungă la octet.`};
+  if (h > n) return {ok: false, t: `Prea mulți! Atomul de ${NUME[x]} pune în comun doar ${n} electron${n > 1 ? 'i' : ''}.`};
+  const m = MOL[key];
+  return {ok: true, f: m[0], t: `✔ Atomul de ${NUME[x]} pune în comun ${n} electron${n > 1 ? 'i' : ''}, fiecare cu electronul unui atom de hidrogen. ${x === 'H' ? '' : NUME[x][0].toUpperCase() + NUME[x].slice(1) + ': octet; '}hidrogen: dublet.<br><b>${m[0]}</b>, molecula de ${m[1]}: ${h + 1} atomi${h + 1 > 2 ? ' (poliatomică)' : ' (diatomică)'}.`};
+}
+function show(msg) {
+  draw();
+  lab.querySelectorAll('[data-k] button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === x));
+  const s = state();
+  if (mode === 'ex') { out.innerHTML = s.t; return; }
+  out.innerHTML = `<b>Runda ${wins + 1}:</b> formează molecula de <b>${goal[1]}</b>. Alege atomul, adaugă atomi, apoi apasă „Gata”.<br>${s.t}<div style="margin-top:8px"><button data-ok>Gata</button></div><div style="margin-top:6px">${msg || ''}</div>`;
+  out.querySelector('[data-ok]').onclick = () => {
+    if (s.ok && s.f === goal[0]) { wins++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${s.t}<div style="margin-top:8px"><button data-next>Altă moleculă</button></div>`; out.querySelector('[data-next]').onclick = next; }
+    else show(`<span style="color:var(--bad)">✘ Nu e încă molecula de ${goal[1]}.</span> ${s.ok ? 'Ai format ' + s.f + '.' : ''}`);
+  };
+}
+const GOALS = [['H₂O', 'apă'], ['NH₃', 'amoniac'], ['CH₄', 'metan'], ['HCl', 'acid clorhidric'], ['Cl₂', 'clor'], ['H₂', 'hidrogen'], ['N₂', 'azot'], ['HF', 'acid fluorhidric'], ['O₂', 'oxigen']];
+function next() { let g; do g = GOALS[Math.floor(Math.random() * GOALS.length)]; while (goal && g === goal); goal = g; x = 'H'; h = 0; dia = false; show(); }
+lab.querySelector('[data-k="x"]').innerHTML = Object.keys(V).map(k => `<button data-v="${k}">${k}</button>`).join('');
+lab.querySelectorAll('[data-k] button').forEach(b => b.onclick = () => { x = b.dataset.v; h = 0; dia = false; show(); });
+lab.querySelectorAll('[data-h]').forEach(b => b.onclick = () => { if (dia) { dia = false; h = 0; } h = Math.max(0, Math.min(4, h + +b.dataset.h)); if (x === 'H') h = Math.min(h, 1); show(); });
+lab.querySelector('[data-dia]').onclick = () => { if (x === 'C') { out.innerHTML = 'Carbonul nu formează molecule C₂ la clasa a VII-a: alege alt atom.'; return; } dia = true; h = 0; show(); };
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(y => y.setAttribute('aria-pressed', y === b));
+  mode = b.dataset.m; if (mode === 'joc') { wins = 0; goal = null; next(); } else { x = 'O'; h = 0; dia = false; show(); }
+}));
+show();
+}
+</script>

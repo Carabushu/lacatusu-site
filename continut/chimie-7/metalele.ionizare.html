@@ -1,0 +1,73 @@
+<div class="lab" id="lab-ioni-pozitivi">
+<h3>Laborator: atomul cedează electroni</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: formează ionul</button></div>
+<div class="grid">
+<svg viewBox="0 0 400 400" role="img" aria-label="Atomul ales, cu nucleul și electronii pe straturi; electronii de pe ultimul strat sunt portocalii"></svg>
+<div>
+<div class="tabs el"></div>
+<div class="tabs"><button data-d="-1">− cedează un electron</button><button data-d="1">+ acceptă un electron</button></div>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Model simplificat (straturi desenate ca cercuri), ca în manual. În realitate atomii nu cedează electroni „singuri”: electronii trec de la un atom la altul în reacții chimice.</p>
+</div>
+<script>
+{
+const ELS = ['Na','Li','K','Mg','Ca','Al'], POOL = ['Li','Na','K','Mg','Ca','Al'];
+const DATA = {Li:[3,'litiu'],Be:[4,'beriliu'],N:[7,'azot'],O:[8,'oxigen'],F:[9,'fluor'],Na:[11,'sodiu'],Mg:[12,'magneziu'],Al:[13,'aluminiu'],P:[15,'fosfor'],S:[16,'sulf'],Cl:[17,'clor'],K:[19,'potasiu'],Ca:[20,'calciu']};
+const GAS = {2:'heliului (He)',10:'neonului (Ne)',18:'argonului (Ar)'}, NAME = ['K','L','M','N'];
+const lab = document.getElementById('lab-ioni-pozitivi'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), elbox = lab.querySelector('.el');
+const sup = n => String(n).split('').map(c => '⁰¹²³⁴⁵⁶⁷⁸⁹'[c]).join('');
+const conf = n => { const s = []; let l = n; for (const c of [2, 8, 8, 8]) { if (l <= 0) break; s.push(Math.min(c, l)); l -= c; } return s; };
+const charge = (Z, e) => Z - e;
+const notation = (sym, q) => q === 0 ? sym : sym + (Math.abs(q) > 1 ? sup(Math.abs(q)) : '') + (q > 0 ? '⁺' : '⁻');
+const target = Z => { const v = conf(Z), last = v[v.length - 1]; return last <= 3 ? last : -(8 - last); };
+let sym = ELS[0], e = DATA[sym][0], mode = 'ex', goal = null, wins = 0;
+function draw() {
+  const Z = DATA[sym][0], s = conf(e); let g = '';
+  s.forEach((k, i) => { const r = 62 + i * 42;
+    g += `<circle cx="200" cy="200" r="${r}" fill="none" stroke="var(--line)" stroke-width="2"/><text x="${200 + r * 0.72 + 6}" y="${200 - r * 0.72}" font-size="14" fill="currentColor">${NAME[i]}</text>`;
+    const last = i === s.length - 1;
+    for (let j = 0; j < k; j++) { const a = j / (i ? 8 : 2) * 2 * Math.PI - Math.PI / 2;
+      g += `<circle cx="${200 + r * Math.cos(a)}" cy="${200 + r * Math.sin(a)}" r="8" fill="${last ? '#e85d04' : '#ffd166'}" stroke="#a07800"/>`; } });
+  g += `<circle cx="200" cy="200" r="30" fill="#c1121f"/><text x="200" y="207" font-size="20" fill="#fff" text-anchor="middle">+${Z}</text>`;
+  const q = charge(Z, e);
+  g += `<text x="16" y="34" font-size="28" fill="currentColor" font-weight="700">${notation(sym, q)}</text>`;
+  svg.innerHTML = g;
+}
+function info() {
+  const Z = DATA[sym][0], q = charge(Z, e), s = conf(e), t = target(Z);
+  let st = GAS[e] ? `<b style="color:var(--good)">Configurație stabilă</b> de ${e === 2 ? 'dublet' : 'octet'}, ca a ${GAS[e]}: specia e <b>izoelectronică</b> cu acest gaz nobil.` : `Ultimul strat are ${s[s.length - 1]} electroni: <b>nu</b> e o configurație stabilă.`;
+  return `<b>${notation(sym, q)}</b>: ${q === 0 ? 'atom de ' + DATA[sym][1] + ', neutru' : 'ion ' + (q > 0 ? 'pozitiv' : 'negativ') + ' de ' + DATA[sym][1]}<br>Protoni: <b>${Z}</b> · electroni: <b>${e}</b> · sarcina: <b>${q > 0 ? '+' : ''}${q}</b><br>Configurație: ${s.map((k, i) => NAME[i] + ': ' + k).join(', ')}<br>${st}<br><span style="color:var(--mute)">Atomul de ${DATA[sym][1]} are ${conf(Z).slice(-1)[0]} electroni de valență, deci ${t > 0 ? 'cedează ' + t + (t > 1 ? ' electroni' : ' electron') + ' (metal)' : 'acceptă ' + (-t) + (t < -1 ? ' electroni' : ' electron') + ' (nemetal)'}.</span>`;
+}
+function buttons() {
+  elbox.innerHTML = ELS.map(x => `<button data-e="${x}" aria-pressed="${x === sym}">${x}</button>`).join('');
+  elbox.querySelectorAll('button').forEach(b => b.onclick = () => { if (mode === 'joc') return; sym = b.dataset.e; e = DATA[sym][0]; buttons(); show(); });
+  elbox.style.display = mode === 'joc' ? 'none' : 'flex';
+}
+function show(msg) {
+  draw();
+  if (mode === 'ex') { out.innerHTML = info(); return; }
+  const Z = DATA[sym][0], q = charge(Z, e);
+  out.innerHTML = `<b>Runda ${wins + 1}:</b> formează ionul stabil al atomului de <b>${DATA[sym][1]}</b> (${sym}, Z = ${Z}). Cedează sau acceptă electroni, apoi apasă „Gata”.<br>Acum: ${notation(sym, q)}, ${e} electroni.<div style="margin-top:8px"><button data-ok>Gata</button></div><div class="fb" style="margin-top:6px">${msg || ''}</div>`;
+  out.querySelector('[data-ok]').onclick = check;
+}
+function check() {
+  const Z = DATA[sym][0], q = charge(Z, e), t = target(Z);
+  if (q === t) { wins++; out.innerHTML = `<span style="color:var(--good)">✔ Corect: ${notation(sym, q)}</span>, izoelectronic cu atomul ${GAS[e]}. ${t > 0 ? 'Metalul a cedat' : 'Nemetalul a acceptat'} ${Math.abs(t)} electron${Math.abs(t) > 1 ? 'i' : ''}.<br>Reprezentare: ${t > 0 ? `${sym} → ${notation(sym, t)} + ${t > 1 ? t : ''}e⁻` : `${sym} + ${-t > 1 ? -t : ''}e⁻ → ${notation(sym, t)}`}<div style="margin-top:8px"><button data-next>Alt element</button></div>`; out.querySelector('[data-next]').onclick = next; }
+  else if (GAS[e]) show(`<span style="color:var(--bad)">✘ Are octet, dar pe drumul lung.</span> Atomul alege calea cu cei mai puțini electroni mutați: ${t > 0 ? 'cedează ' + t : 'acceptă ' + (-t)}.`);
+  else show(`<span style="color:var(--bad)">✘ Încă nu are configurație de gaz nobil.</span> Numără electronii de pe ultimul strat.`);
+}
+function next() { let s; do s = POOL[Math.floor(Math.random() * POOL.length)]; while (s === sym && POOL.length > 1); sym = s; e = DATA[sym][0]; show(); }
+lab.querySelectorAll('[data-d]').forEach(b => b.addEventListener('click', () => {
+  const Z = DATA[sym][0], ne = e + +b.dataset.d;
+  if (Math.abs(Z - ne) > 3 || ne < 1) { const m = 'Aici te oprești: la clasa a VII-a un atom cedează sau acceptă cel mult 3 electroni.'; if (mode === 'joc') show(m); else out.innerHTML = info() + '<br><b>' + m + '</b>'; return; }
+  e = ne; show();
+}));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; buttons(); if (mode === 'joc') { wins = 0; next(); } else { e = DATA[sym][0]; show(); }
+}));
+buttons(); show();
+}
+</script>

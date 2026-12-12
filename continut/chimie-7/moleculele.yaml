@@ -1,0 +1,167 @@
+slug: moleculele
+titlu: "Molecule. Proprietăți fizice ale unor compuși moleculari"
+eticheta: "Chimie · Unitatea 4 · Lecția 4 din 8"
+intrebare: "Ce faci când nimeni nu vrea să-ți dea electroni?"
+intro: "Doi atomi de clor vor amândoi un electron în plus. Niciunul nu cedează, așa că **împart**: pun electroni în comun și formează o **moleculă**. Afli cum se formează H₂, Cl₂, HCl, H₂O, NH₃, CH₄ și ce proprietăți au compușii moleculari."
+durata: cam 25 de minute
+descriere: "Molecule pentru clasa a VII-a: punerea în comun a electronilor, molecula de hidrogen, clor, acid clorhidric, apă, amoniac, metan; molecule diatomice și poliatomice; modele structurale; proprietăți fizice ale compușilor moleculari."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Modelul compact al unei molecule de apă: o bilă roșie mare de oxigen și două bile albe de hidrogen">
+  <circle cx="200" cy="205" r="80" fill="#e63946" stroke="#fff" stroke-width="3"/>
+  <circle cx="118" cy="270" r="50" fill="#f1f1f1" stroke="#fff" stroke-width="3"/>
+  <circle cx="282" cy="270" r="50" fill="#f1f1f1" stroke="#fff" stroke-width="3"/>
+  <g font-family="Literata,Georgia,serif" text-anchor="middle"><text x="200" y="200" font-size="40" fill="#fff">O</text><text x="118" y="283" font-size="34" fill="#333">H</text><text x="282" y="283" font-size="34" fill="#333">H</text>
+  <text x="200" y="60" font-size="30" fill="#fff">H–O–H</text><text x="200" y="380" font-size="14" fill="#fff">modelul compact al moleculei de apă</text></g>
+  </svg>
+ghiceste:
+  intrebare: "Gazul clor e format din atomi de clor legați câte doi. Fiecare atom de clor are 7 electroni pe ultimul strat. Cum ajung amândoi la octet?"
+  variante: "a) Unul îi dă celuilalt un electron · b) Fiecare pune în comun câte un electron, iar perechea e a amândurora · c) Nu se pot lega, fiindcă sunt la fel"
+  raspuns: |
+    **b)** Dacă unul i-ar da celuilalt un electron, primul ar rămâne cu 6, mai departe de octet. Așa că **pun în comun** câte un electron: perechea formată se „numără” la amândoi, iar fiecare are 8 electroni în jur. Rezultă molecula **Cl₂**, scrisă și **Cl–Cl**.
+toc_extra:
+- [proprietati, romania, În România]
+sectiuni:
+- id: comun
+  titlu: "Electroni puși în comun"
+  toc: În comun
+  md: |
+    Clorul își poate completa octetul în **două feluri**:
+
+    :::cards
+    **Acceptă un electron** de la un atom de metal (de exemplu sodiul) → ion Cl⁻ → compus ionic (NaCl).
+    **Pune în comun un electron** cu alt atom de nemetal → moleculă (Cl₂, HCl).
+    :::
+
+    **Atomii nemetalelor pun în comun unul sau mai mulți electroni de pe ultimul strat, formând molecule.**
+
+    **Molecula** este cea mai mică particulă dintr-o substanță care poate exista în stare liberă și care, în aceleași condiții, prezintă proprietățile substanței respective.
+
+    :::test
+    Molecula = cea mai mică particulă care **prezintă proprietățile substanței**. Învață definiția așa, pentru test.
+    ---
+    Asta e adevărat pentru **proprietățile chimice** (cu ce reacționează substanța). Proprietăți ca **punctul de fierbere, culoarea sau starea de agregare** nu le are o moleculă singură: ele apar doar când sunt foarte multe molecule împreună. O singură moleculă de apă nu e nici lichidă, nici „udă”.
+    :::
+
+    [[mini]]
+- id: exemple
+  titlu: "De la H₂ la CH₄"
+  toc: Exemple
+  md: |
+    **Molecula de hidrogen**, cea mai mică moleculă: doi atomi de hidrogen pun în comun electronii lor. Fiecare ajunge la **dublet**, ca heliul. **H· + ·H → H:H**, scris **H–H**.
+
+    **Perechea de electroni pusă în comun se reprezintă printr-o liniuță** între simbolurile celor doi atomi.
+
+    | Moleculă | Cum se formează | Scris cu liniuțe |
+    |---|---|---|
+    | H₂, hidrogen | fiecare H pune în comun 1 e⁻ | H–H |
+    | Cl₂, clor | fiecare Cl pune în comun 1 e⁻ | Cl–Cl |
+    | HCl, acid clorhidric | H și Cl pun în comun câte 1 e⁻ | H–Cl |
+    | H₂O, apă | O pune în comun 2 e⁻, câte unul cu fiecare H | H–O–H |
+    | NH₃, amoniac | N pune în comun 3 e⁻, câte unul cu fiecare H | 3 liniuțe N–H |
+    | CH₄, metan | C pune în comun 4 e⁻, câte unul cu fiecare H | 4 liniuțe C–H |
+
+    În toate, atomul de hidrogen ajunge la **dublet**, iar ceilalți la **octet**.
+
+    :::cards
+    **Molecule diatomice** formate din 2 atomi: H₂, Cl₂, O₂, N₂, HCl.
+    **Molecule poliatomice** formate din mai mulți atomi: H₂O (3), NH₃ (4), CH₄ (5), H₂O₂ (4, apa oxigenată).
+    :::
+
+    Moleculele pot fi formate din atomi ai **aceluiași element** (H₂, Cl₂) sau din atomi ai **unor elemente diferite** (HCl, H₂O).
+
+    :::sci Numele lui HCl
+    Manualul numește molecula HCl „acid clorhidric” și așa scrii la test. Chimiștii fac o diferență: **gazul** HCl se numește **clorură de hidrogen**, iar **acidul clorhidric** este soluția lui în apă (cea din sticlele de laborator).
+    :::
+
+    [[lab legaturi]]
+
+    [[mini]]
+- id: modele
+  titlu: "Modele de molecule"
+  toc: Modele
+  md: |
+    Atomii și moleculele sunt prea mici ca să fie văzute cu ochiul liber, așa că chimiștii folosesc **modele**. Cu o **trusă de modele** reprezinți atomii prin bile colorate:
+
+    :::cards
+    **Modelul compact** bilele se ating, ca în desenul de sus: arată forma și cât loc ocupă molecula.
+    **Modelul deschis** (bile și bețișoare) bilele sunt legate prin bețișoare: arată care atomi sunt legați între ei.
+    :::
+
+    :::box Exemplu rezolvat: metanul
+    **Problema:** Metanul (gazul de la aragaz) e format dintr-un atom de carbon și atomi de hidrogen. Câți atomi de hidrogen are molecula?
+
+    Carbonul (Z = 6): K 2, L 4 → **4 electroni de valență**, îi lipsesc 4 până la octet. Fiecare atom de H pune în comun 1 electron. Deci trebuie **4 atomi de H**: molecula **CH₄**, cu 4 perechi puse în comun. Carbonul are octet, fiecare H are dublet.
+    :::
+
+    <details><summary>Încearcă singur: câți atomi sunt în 6 molecule de amoniac? Vezi rezolvarea</summary><p>O moleculă NH₃ are 1 + 3 = 4 atomi. 6 molecule: 6 · 4 = <b>24 de atomi</b> (dintre care 18 atomi de hidrogen).</p></details>
+
+    [[mini]]
+- id: proprietati
+  titlu: "Proprietăți fizice ale compușilor moleculari"
+  toc: Proprietăți
+  md: |
+    Spre deosebire de compușii ionici (care sunt solizi), **substanțele formate din molecule se găsesc în toate cele trei stări de agregare** la temperatura camerei:
+
+    :::cards
+    **Gaze** hidrogenul, oxigenul, azotul, clorul, acidul clorhidric (HCl), metanul, amoniacul.
+    **Lichide** bromul, apa.
+    **Solide** sulful, iodul.
+    :::
+
+    **În stare pură, compușii moleculari nu conduc curentul electric** (nu au ioni care să se miște).
+
+    | | Compuși ionici | Compuși moleculari |
+    |---|---|---|
+    | particule | ioni | molecule |
+    | se formează prin | transfer de electroni | punere în comun de electroni |
+    | starea la temperatura camerei | solizi | gaze, lichide sau solizi |
+    | conduc curentul | în soluție și topitură | nu, în stare pură |
+
+    :::ro Metanul din Marea Neagră
+    Gazul natural din România e în cea mai mare parte **metan**, CH₄. Cel mai mare proiect de gaze din Marea Neagră, **Neptun Deep** (OMV Petrom și Romgaz), urmează să scoată primul gaz în **2027**, cu un nivel de producție de circa **8 miliarde de metri cubi pe an**. Fiecare metru cub conține un număr uriaș de molecule CH₄, fiecare cu un carbon și patru hidrogeni.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Atomii nemetalelor pun în comun electroni** de pe ultimul strat și formează **molecule**. Perechea pusă în comun se notează cu o **liniuță** (H–H, Cl–Cl, H–Cl)."
+- "**Molecula** = cea mai mică particulă dintr-o substanță care poate exista liberă și are proprietățile substanței."
+- "Exemple: **H₂, Cl₂, HCl, H₂O, NH₃, CH₄**. Hidrogenul ajunge la **dublet**, ceilalți atomi la **octet**."
+- "Molecule **diatomice** (2 atomi: H₂, Cl₂, HCl) și **poliatomice** (mai mulți: H₂O, NH₃, CH₄); din același element sau din elemente diferite."
+- "Moleculele se reprezintă cu **trusa de modele**: model compact și model deschis."
+- "**Compușii moleculari** se găsesc în **toate stările de agregare** și, în stare pură, **nu conduc** curentul electric."
+greseli:
+- ["În molecula de clor, un atom îi dă celuilalt un electron.", "În Cl₂ fiecare atom pune în comun câte un electron; nu se formează ioni."]
+- ["Molecula de apă are 2 atomi.", "H₂O are 3 atomi: 2 de hidrogen și 1 de oxigen."]
+- ["Compușii moleculari sunt toți gaze.", "Sunt gaze (O₂, CH₄), lichide (apa, bromul) sau solide (sulful, iodul)."]
+- ["În molecule, hidrogenul ajunge la octet.", "Hidrogenul ajunge la dublet (2 electroni), ca heliul."]
+- ["Amoniacul are formula NH₄.", "Azotul are 5 electroni de valență și pune în comun 3: NH₃."]
+glosar:
+- [moleculă, "cea mai mică particulă dintr-o substanță care poate exista liberă și are proprietățile substanței"]
+- [punere în comun de electroni, "doi atomi folosesc împreună o pereche de electroni (liniuța din formulă)"]
+- [moleculă diatomică, "moleculă formată din 2 atomi (H₂, Cl₂, HCl)"]
+- [moleculă poliatomică, "moleculă formată din mai mulți atomi (H₂O, NH₃, CH₄)"]
+- [compus molecular, "substanță formată din molecule"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Molecule. Proprietăți fizice ale unor compuși moleculari” (definiții, exemplele, exercițiile)."
+- "[Hydrogen chloride](https://en.wikipedia.org/wiki/Hydrogen_chloride) (Wikipedia): gazul HCl se numește clorură de hidrogen; acidul clorhidric e soluția lui în apă."
+- "[Molecule](https://en.wikipedia.org/wiki/Molecule) (Wikipedia): proprietăți ale moleculelor și ale substanțelor."
+- "[OMV Petrom, Romgaz confirm production at Neptun Deep](https://www.romania-insider.com/omv-petrom-romgaz-confirm-production-neptun-deep-offshore) (Romania Insider): primul gaz în 2027, platou de 8 miliarde m³ pe an."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [compusii-ionici.html, "Lecția anterioară: Formarea compușilor ionici"]
+- [valenta.html, "Lecția următoare: Valența"]
+intrebari:
+- {id: "mo-m1", at: comun, sec: comun, t: tf, q: "Atomii nemetalelor pot forma molecule punând în comun electroni de pe ultimul strat.", a: true, e: "Așa se formează H₂, Cl₂, HCl, H₂O."}
+- {id: "mo-m2", at: comun, sec: comun, t: mcq, q: "Clorul își completează octetul în compusul cu sodiul prin:", o: ["punere în comun de electroni", "acceptarea unui electron", "cedarea a 7 electroni", "nu își completează octetul"], a: 1, e: "Cu metalul sodiu, clorul acceptă un electron și formează Cl⁻ (compus ionic)."}
+- {id: "mo-m3", at: exemple, sec: exemple, t: num, q: "Câte perechi de electroni pune în comun atomul de azot în molecula de amoniac?", a: 3, e: "Azotul are 5 electroni de valență; îi lipsesc 3 până la octet: 3 perechi cu 3 atomi de H."}
+- {id: "mo-m4", at: exemple, sec: exemple, t: mcq, q: "Care moleculă este poliatomică?", o: ["H₂", "Cl₂", "HCl", "H₂O"], a: 3, e: "H₂O are 3 atomi; celelalte au câte 2 (diatomice)."}
+- {id: "mo-m5", at: modele, sec: modele, t: num, q: "Câți atomi sunt în 5 molecule de clor (Cl₂)?", a: 10, e: "5 · 2 = 10 atomi."}
+- {id: "mo-m6", at: proprietati, sec: proprietati, t: mcq, q: "Care substanță moleculară este lichidă la temperatura camerei?", o: ["metanul", "bromul", "iodul", "clorul"], a: 1, e: "Bromul și apa sunt lichide; metanul și clorul sunt gaze; iodul e solid."}
+- {id: "mo-1", at: final, sec: exemple, t: mcq, q: "În molecula de apă, atomul de oxigen pune în comun:", o: ["1 electron", "2 electroni", "6 electroni", "8 electroni"], a: 1, e: "Oxigenul are 6 electroni de valență și îi lipsesc 2: pune în comun 2, câte unul cu fiecare H."}
+- {id: "mo-2", at: final, sec: exemple, t: tf, q: "În molecula de hidrogen, fiecare atom ajunge la configurația de dublet a heliului.", a: true, e: "Perechea pusă în comun dă fiecărui H câte 2 electroni."}
+- {id: "mo-3", at: final, sec: modele, t: num, q: "Câți atomi de hidrogen sunt în 7 molecule de metan (CH₄)?", a: 28, e: "Fiecare CH₄ are 4 atomi de H: 7 · 4 = 28."}
+- {id: "mo-4", at: final, sec: modele, t: match, q: "Asociază numărul de molecule cu numărul de atomi.", pairs: [["5 molecule de Cl₂", "10 atomi"], ["3 molecule de H₂O", "9 atomi"], ["6 molecule de NH₃", "24 de atomi"], ["7 molecule de CH₄", "35 de atomi"]], e: "Cl₂: 2 atomi; H₂O: 3; NH₃: 4; CH₄: 5. Înmulțești cu numărul de molecule."}
+- {id: "mo-5", at: final, sec: proprietati, t: tf, q: "Compușii moleculari în stare pură conduc curentul electric.", a: false, e: "În stare pură nu conduc: nu au ioni mobili."}
+- {id: "mo-6", at: final, sec: proprietati, t: mcq, q: "Spre deosebire de compușii ionici, compușii moleculari:", o: ["sunt toți solizi", "se găsesc în toate stările de agregare", "conduc curentul în stare solidă", "sunt formați din ioni"], a: 1, e: "Compușii ionici sunt solizi; cei moleculari pot fi gaze, lichide sau solizi."}
+- {id: "mo-7", at: final, sec: comun, t: mcq, q: "Perechea de electroni pusă în comun se reprezintă prin:", o: ["un punct", "o liniuță între simboluri", "un semn +", "o paranteză"], a: 1, e: "H–H, Cl–Cl: liniuța înseamnă o pereche de electroni pusă în comun."}
+- {id: "mo-8", at: final, sec: exemple, t: num, q: "Câți atomi are molecula de apă oxigenată (H₂O₂)?", a: 4, e: "2 atomi de H + 2 atomi de O = 4."}

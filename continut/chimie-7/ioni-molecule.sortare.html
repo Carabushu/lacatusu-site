@@ -1,0 +1,57 @@
+<div class="lab" id="lab-sortare">
+<h3>Laborator de recapitulare: ion, moleculă sau compus ionic?</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: sortează 12</button></div>
+<div class="cards-x tabs" style="margin:10px 0"></div>
+<div class="cats tabs" style="display:none"><button data-c="pos">ion pozitiv</button><button data-c="neg">ion negativ</button><button data-c="mol">moleculă</button><button data-c="ion">compus ionic</button></div>
+<div class="out" aria-live="polite"></div>
+</div>
+<script>
+{
+const IT = [
+ ['Na⁺', 'pos', 'ion pozitiv: atomul de sodiu (metal, grupa 1) a cedat 1 electron; 11 p⁺, 10 e⁻, izoelectronic cu Ne.'],
+ ['Ca²⁺', 'pos', 'ion pozitiv: calciul (grupa 2) a cedat 2 electroni; izoelectronic cu Ar.'],
+ ['Al³⁺', 'pos', 'ion pozitiv: aluminiul (grupa 13) a cedat 3 electroni; izoelectronic cu Ne.'],
+ ['K⁺', 'pos', 'ion pozitiv: potasiul a cedat 1 electron; izoelectronic cu Ar.'],
+ ['Cl⁻', 'neg', 'ion negativ: clorul (grupa 17) a acceptat 1 electron; 17 p⁺, 18 e⁻.'],
+ ['O²⁻', 'neg', 'ion negativ: oxigenul (grupa 16) a acceptat 2 electroni; izoelectronic cu Ne.'],
+ ['S²⁻', 'neg', 'ion negativ: sulful a acceptat 2 electroni; izoelectronic cu Ar.'],
+ ['N³⁻', 'neg', 'ion negativ: azotul (grupa 15) a acceptat 3 electroni.'],
+ ['H₂O', 'mol', 'moleculă poliatomică: oxigenul pune în comun 2 electroni cu 2 atomi de H.'],
+ ['NH₃', 'mol', 'moleculă poliatomică: azotul pune în comun 3 electroni (valența III).'],
+ ['Cl₂', 'mol', 'moleculă diatomică: doi atomi de clor pun în comun câte un electron.'],
+ ['CO₂', 'mol', 'moleculă: carbon (IV) și oxigen (II), ambele nemetale.'],
+ ['CH₄', 'mol', 'moleculă: carbonul (IV) pune în comun 4 electroni cu 4 atomi de H.'],
+ ['HCl', 'mol', 'moleculă diatomică: H și Cl pun în comun câte un electron.'],
+ ['NaCl', 'ion', 'compus ionic: metal + nemetal, perechi de ioni Na⁺Cl⁻ (1 : 1).'],
+ ['CaO', 'ion', 'compus ionic: perechi de ioni Ca²⁺O²⁻ (1 : 1).'],
+ ['MgCl₂', 'ion', 'compus ionic: un ion Mg²⁺ la doi ioni Cl⁻.'],
+ ['Al₂O₃', 'ion', 'compus ionic: 2 ioni Al³⁺ la 3 ioni O²⁻ (6 sarcini + și 6 sarcini −).']];
+const NAME = {pos: 'ion pozitiv', neg: 'ion negativ', mol: 'moleculă', ion: 'compus ionic'};
+const lab = document.getElementById('lab-sortare'), box = lab.querySelector('.cards-x'), cats = lab.querySelector('.cats'), out = lab.querySelector('.out');
+let mode = 'ex', deck = [], cur = 0, good = 0;
+function explore() {
+  cats.style.display = 'none';
+  box.innerHTML = IT.map((x, i) => `<button data-i="${i}">${x[0]}</button>`).join('');
+  box.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { box.querySelectorAll('[data-i]').forEach(y => y.setAttribute('aria-pressed', y === b)); const x = IT[+b.dataset.i]; out.innerHTML = `<b>${x[0]}</b>: ${x[2]}`; });
+  out.innerHTML = 'Atinge o formulă ca să afli ce este. Truc: semn + sau − sus → ion; metal + nemetal → compus ionic; doar nemetale → moleculă.';
+}
+function play() {
+  cats.style.display = 'flex';
+  if (cur >= deck.length) { box.innerHTML = ''; out.innerHTML = `<b>Gata: ${good} din ${deck.length} corecte.</b> ${good === deck.length ? 'Perfect!' : 'Recitește lecțiile la care ai greșit.'} <button data-again>Încă o dată</button>`; cats.style.display = 'none'; out.querySelector('[data-again]').onclick = start; return; }
+  box.innerHTML = `<div style="font-size:34px;font-weight:700;padding:6px 14px;border-radius:10px;background:var(--bg)">${deck[cur][0]}</div>`;
+  out.innerHTML = `<b>${cur + 1} din ${deck.length}</b> · corecte: ${good}. Ce este?`;
+}
+function start() { deck = IT.slice().sort(() => Math.random() - 0.5).slice(0, 12); cur = 0; good = 0; play(); }
+cats.querySelectorAll('[data-c]').forEach(b => b.onclick = () => {
+  if (cur >= deck.length) return; const x = deck[cur], ok = b.dataset.c === x[1]; if (ok) good++;
+  cur++;
+  const msg = `${ok ? '<span style="color:var(--good)">✔</span>' : `<span style="color:var(--bad)">✘ E ${NAME[x[1]]}.</span>`} <b>${x[0]}</b>: ${x[2]}`;
+  play(); out.innerHTML = msg + '<br>' + out.innerHTML;
+});
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; if (mode === 'joc') start(); else explore();
+}));
+explore();
+}
+</script>

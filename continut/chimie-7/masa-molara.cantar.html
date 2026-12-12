@@ -1,0 +1,67 @@
+<div class="lab" id="lab-moli">
+<h3>Laborator: cântarul molilor</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: calculează</button></div>
+<div class="grid">
+<svg viewBox="0 0 400 300" role="img" aria-label="Un cântar cu grămezi de câte un mol din substanța aleasă și masa totală afișată"></svg>
+<div>
+<div class="tabs" data-k="s"></div>
+<div class="tabs p-ex"><span style="align-self:center">Moli:</span><button data-d="-1" aria-label="mai puțini moli">−</button><b data-v="n" style="align-self:center;min-width:2em;text-align:center">1</b><button data-d="1" aria-label="mai mulți moli">+</button></div>
+<div class="p-joc tabs" style="display:none"><input type="text" inputmode="decimal" aria-label="Răspunsul tău" style="font:inherit;width:8em;min-height:44px;padding:6px 10px;border-radius:8px;border:1px solid var(--line)"><button data-ok>Verifică</button></div>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Mase atomice rotunjite, ca în manual: H 1, C 12, N 14, O 16, Na 23, S 32, Cl 35,5, Ca 40, Fe 56. Numărul lui Avogadro: 6,022 · 10²³.</p>
+</div>
+<script>
+{
+const AT = {H: 1, C: 12, N: 14, O: 16, Na: 23, S: 32, Cl: 35.5, Ca: 40, Fe: 56};
+// formula afișată, compoziție, denumire, tip particule
+const S = [['H₂', {H: 2}, 'hidrogen', 'molecule'], ['O₂', {O: 2}, 'oxigen', 'molecule'], ['H₂O', {H: 2, O: 1}, 'apă', 'molecule'], ['CO₂', {C: 1, O: 2}, 'dioxid de carbon', 'molecule'], ['NH₃', {N: 1, H: 3}, 'amoniac', 'molecule'], ['CH₄', {C: 1, H: 4}, 'metan', 'molecule'], ['SO₃', {S: 1, O: 3}, 'trioxid de sulf', 'molecule'], ['NaCl', {Na: 1, Cl: 1}, 'clorură de sodiu', 'perechi de ioni Na⁺Cl⁻'], ['CaO', {Ca: 1, O: 1}, 'oxid de calciu', 'perechi de ioni Ca²⁺O²⁻'], ['NaOH', {Na: 1, O: 1, H: 1}, 'hidroxid de sodiu', 'perechi de ioni'], ['Fe', {Fe: 1}, 'fier', 'atomi']];
+const lab = document.getElementById('lab-moli'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), inp = lab.querySelector('input');
+const f = x => String(Math.round(x * 1000) / 1000).replace('.', ',');
+const M = s => Object.entries(s[1]).reduce((t, [e, k]) => t + AT[e] * k, 0);
+const steps = s => Object.entries(s[1]).map(([e, k]) => (k > 1 ? k + ' · ' : '') + f(AT[e])).join(' + ');
+const atoms = s => Object.values(s[1]).reduce((a, b) => a + b, 0);
+let si = 2, n = 1, mode = 'ex', q = null, wins = 0;
+function draw(s, n) {
+  const m = n * M(s);
+  let g = `<path d="M60 250 H340 M200 250 V215 M110 215 H290" stroke="currentColor" stroke-width="5" fill="none"/><rect x="80" y="208" width="240" height="10" rx="4" fill="currentColor"/>`;
+  const k = Math.min(n, 10);
+  for (let i = 0; i < k; i++) { const x = 105 + (i % 5) * 40, y = 182 - Math.floor(i / 5) * 32; g += `<rect x="${x}" y="${y}" width="34" height="26" rx="6" fill="var(--acc)" opacity=".85"/><text x="${x + 17}" y="${y + 18}" font-size="11" fill="#fff" text-anchor="middle">1 mol</text>`; }
+  g += `<rect x="130" y="262" width="140" height="32" rx="6" fill="#222"/><text x="200" y="284" font-size="18" fill="#7CFC00" text-anchor="middle" font-family="monospace">${f(m)} g</text>`;
+  g += `<text x="20" y="40" font-size="26" font-weight="700" fill="currentColor">${s[0]}</text><text x="20" y="66" font-size="15" fill="currentColor">M = ${f(M(s))} g/mol</text>`;
+  svg.innerHTML = g;
+}
+function explore() {
+  const s = S[si], m = n * M(s);
+  draw(s, n);
+  lab.querySelector('[data-v="n"]').textContent = n;
+  out.innerHTML = `<b>${s[2]}, ${s[0]}</b><br>M = ${steps(s)} = <b>${f(M(s))} g/mol</b><br>${n} mol cântăresc m = n · M = ${n} · ${f(M(s))} = <b>${f(m)} g</b><br>și conțin N = ${n} · 6,022 · 10²³ = <b>${f(n * 6.022)} · 10²³</b> ${s[3]}` + (s[3] === 'molecule' && atoms(s) > 1 ? `<br>Atomi: ${atoms(s)} în fiecare moleculă → ${f(n * 6.022 * atoms(s))} · 10²³ atomi` : '');
+}
+function tabs() {
+  lab.querySelector('[data-k="s"]').innerHTML = S.map((s, i) => `<button data-i="${i}" aria-pressed="${i === si}">${s[0]}</button>`).join('');
+  lab.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { if (mode === 'joc') return; si = +b.dataset.i; n = 1; tabs(); explore(); });
+}
+function ask() {
+  const i = Math.floor(Math.random() * S.length), s = S[i], kind = Math.floor(Math.random() * 3), k = [2, 3, 4, 5, 10][Math.floor(Math.random() * 5)];
+  si = i; tabs(); draw(s, kind === 1 ? k : 1); inp.value = '';
+  q = kind === 0 ? {t: `Calculează masa molară a substanței <b>${s[2]}, ${s[0]}</b> (în g/mol).`, a: M(s), e: `M = ${steps(s)} = ${f(M(s))} g/mol.`}
+    : kind === 1 ? {t: `Ce masă au <b>${k} mol</b> de ${s[2]} (${s[0]})? Răspunde în grame.`, a: k * M(s), e: `M = ${f(M(s))} g/mol; m = n · M = ${k} · ${f(M(s))} = ${f(k * M(s))} g.`}
+    : {t: `Câți moli sunt în <b>${f(k * M(s))} g</b> de ${s[2]} (${s[0]})?`, a: k, e: `M = ${f(M(s))} g/mol; n = m / M = ${f(k * M(s))} / ${f(M(s))} = ${k} mol.`};
+  out.innerHTML = `<b>Problema ${wins + 1}:</b> ${q.t}<div class="fb" style="margin-top:6px"></div>`;
+}
+lab.querySelector('[data-ok]').onclick = () => {
+  if (!q) return; const v = parseFloat(inp.value.replace(',', '.').trim()), fb = out.querySelector('.fb');
+  if (isNaN(v)) { fb.textContent = 'Scrie un număr (poți folosi virgula).'; return; }
+  if (Math.abs(v - q.a) < 0.01) { wins++; fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q.e} <button data-next>Altă problemă</button>`; fb.querySelector('[data-next]').onclick = ask; }
+  else fb.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> ${q.t.includes('masa molară') ? 'Adună masele atomice, înmulțite cu indicii.' : 'Calculează întâi masa molară; apoi folosește n = m / M.'}`;
+};
+lab.querySelectorAll('[data-d]').forEach(b => b.onclick = () => { n = Math.max(1, Math.min(10, n + +b.dataset.d)); explore(); });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; lab.querySelector('.p-ex').style.display = mode === 'ex' ? 'flex' : 'none'; lab.querySelector('.p-joc').style.display = mode === 'joc' ? 'flex' : 'none';
+  if (mode === 'joc') { wins = 0; ask(); } else { n = 1; explore(); }
+}));
+tabs(); explore();
+}
+</script>

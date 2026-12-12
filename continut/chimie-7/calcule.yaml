@@ -1,0 +1,152 @@
+slug: calcule
+titlu: "Calcule pe baza formulei chimice"
+eticheta: "Chimie · Unitatea 4 · Lecția 8 din 8"
+intrebare: "Cât fier scoți dintr-o tonă de minereu?"
+intro: "Formula chimică e ca o rețetă: îți spune exact în ce proporții sunt elementele. Afli cum calculezi **raportul atomic**, **raportul de masă**, **compoziția procentuală** și cât dintr-un element se află într-o anumită masă de substanță."
+durata: cam 30 de minute
+descriere: "Calcule pe baza formulei chimice pentru clasa a VII-a: stoechiometrie, raport atomic, raport de masă, compoziție procentuală elementală de masă, masa unui element dintr-o masă de substanță, masa de substanță care conține o masă de element, formula din compoziția procentuală."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Bară împărțită în 36 la sută aluminiu și 64 la sută sulf, pentru sulfura de aluminiu">
+  <rect x="40" y="170" width="115" height="70" fill="#adb5bd" stroke="#fff" stroke-width="3"/>
+  <rect x="155" y="170" width="205" height="70" fill="#e9c46a" stroke="#fff" stroke-width="3"/>
+  <g font-family="Literata,Georgia,serif" text-anchor="middle" font-weight="700"><text x="97" y="213" font-size="22" fill="#222">Al 36%</text><text x="257" y="213" font-size="22" fill="#222">S 64%</text></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle"><text x="200" y="110" font-size="40" font-weight="700">Al₂S₃</text><text x="200" y="300" font-size="20">Al : S = 2 : 3 (atomi)</text><text x="200" y="335" font-size="20">Al : S = 9 : 16 (masă)</text></g>
+  </svg>
+ghiceste:
+  intrebare: "În apă (H₂O) sunt de două ori mai mulți atomi de hidrogen decât de oxigen. Ce parte din masa apei este hidrogen?"
+  variante: "a) Două treimi · b) Jumătate · c) Doar o noime (aproximativ 11%)"
+  raspuns: |
+    **c)** Un atom de oxigen (16) e mult mai greu decât doi atomi de hidrogen (2 · 1 = 2). Din 18 g de apă, doar 2 g sunt hidrogen: 2/18 = 1/9 ≈ 11,1%. **Raportul atomic** (2 : 1) nu e același lucru cu **raportul de masă** (1 : 8).
+toc_extra:
+- [element, romania, În România]
+sectiuni:
+- id: rapoarte
+  titlu: "Raportul atomic și raportul de masă"
+  toc: Rapoarte
+  md: |
+    Partea chimiei care se ocupă de calcule se numește **stoechiometrie** (din greacă: *stoicheion* = element, *metron* = măsură). Cuvântul a fost folosit prima dată în **1792** de chimistul german **Jeremias Benjamin Richter**.
+
+    **Elementele chimice se combină în proporții bine determinate** pentru a forma o substanță compusă. Cunoscând formula, poți calcula:
+
+    :::cards
+    **Raportul atomic** raportul în care se combină **atomii** elementelor. Îl citești din **indici**.
+    **Raportul de masă** raportul **maselor** elementelor (cele mai mici numere naturale). Înmulțești indicii cu masele atomice și simplifici.
+    :::
+
+    | Substanța | Raport atomic | Raport de masă |
+    |---|---|---|
+    | H₂O | H : O = 2 : 1 | 2 · 1 : 16 = **1 : 8** |
+    | NH₃ | H : N = 3 : 1 | 3 : 14 |
+    | CH₄ | H : C = 4 : 1 | 4 : 12 = **1 : 3** |
+    | H₂SO₄ | H : S : O = 2 : 1 : 4 | 2 : 32 : 64 = **1 : 16 : 32** |
+    | Al₂S₃ | Al : S = 2 : 3 | 2 · 27 : 3 · 32 = 54 : 96 = **9 : 16** |
+
+    [[mini]]
+- id: procente
+  titlu: "Compoziția procentuală"
+  toc: Procente
+  md: |
+    **Compoziția procentuală elementală de masă** = masa fiecărui element conținută în **100 g** de substanță.
+
+    :::box Problemă rezolvată: oxidul de fier (III), Fe₂O₃
+    **I.** Formula: Fe₂O₃ (Fe = 56, O = 16).
+
+    **II.** M = 2 · 56 + 3 · 16 = 112 + 48 = **160 g/mol**. În 160 g de oxid sunt 112 g de fier și 48 g de oxigen.
+
+    **III.** Regula de trei simplă: 160 g oxid … 112 g Fe … 48 g O; 100 g oxid … x … y.
+
+    **IV.** x = 100 · 112 / 160 = **70% Fe**; y = 100 · 48 / 160 = **30% O**. Verificare: 70 + 30 = 100 ✔
+    :::
+
+    [[lab compozitie]]
+
+    [[mini]]
+- id: element
+  titlu: "Cât dintr-un element e într-o probă"
+  toc: Masa elementului
+  md: |
+    **Masa unui element dintr-o masă dată de substanță.** Ai două căi; amândouă dau același rezultat.
+
+    :::box Problemă rezolvată: câte grame de fier sunt în 80 g de Fe₂O₃?
+    **Calea 1 (cu mase).** M(Fe₂O₃) = 160 g/mol; în 160 g sunt 112 g Fe. Deci 160 g … 112 g Fe; 80 g … x → x = 80 · 112 / 160 = **56 g Fe**.
+
+    **Calea 2 (cu moli).** n = 80 / 160 = 0,5 mol Fe₂O₃. Un mol de Fe₂O₃ conține 112 g Fe, deci 0,5 mol conțin 0,5 · 112 = **56 g Fe**.
+
+    **Calea 3 (cu procente).** 70% din 80 g = **56 g**.
+    :::
+
+    **Masa de substanță care conține o masă dată dintr-un element** se face invers:
+
+    :::box Problemă rezolvată: ce masă de Al₂S₃ conține 27 mg de aluminiu?
+    M(Al₂S₃) = 2 · 27 + 3 · 32 = 150 g/mol (adică 150 mg/mmol). În 150 mg de Al₂S₃ sunt 54 mg Al.
+
+    150 mg Al₂S₃ … 54 mg Al; x … 27 mg Al → x = 27 · 150 / 54 = **75 mg Al₂S₃**.
+    :::
+
+    :::ro Aluminiu din alumină, la Tulcea
+    Fabrica **Alum** din **Tulcea** (cumpărată în 2005 de Alro Slatina) produce **alumină**, Al₂O₃, materia primă pentru aluminiu. În 2006 a produs **540 000 de tone** de alumină. Cât aluminiu se află în ea? M(Al₂O₃) = 2 · 27 + 3 · 16 = 102; în 102 t de alumină sunt 54 t de aluminiu, adică **52,9%**. Deci în 540 000 t sunt aproape **286 000 de tone** de aluminiu.
+    :::
+
+    [[mini]]
+- id: formula
+  titlu: "Formula din procente"
+  toc: Formula din %
+  md: |
+    Dacă știi compoziția procentuală, poți afla **formula**. Pași:
+
+    :::chain
+    - Consideri **100 g** de substanță: procentele devin grame.
+    - Împarți fiecare masă la **masa atomică** a elementului: afli molii de atomi.
+    - Împarți toate rezultatele la **cel mai mic** dintre ele: obții raportul atomic, adică indicii.
+    :::
+
+    :::box Problemă rezolvată: 40% Ca, 12% C, 48% O
+    În 100 g: 40 g Ca, 12 g C, 48 g O.
+
+    Ca: 40 / 40 = 1 mol; C: 12 / 12 = 1 mol; O: 48 / 16 = 3 mol.
+
+    Împărțim la 1: **Ca : C : O = 1 : 1 : 3** → formula **CaCO₃** (carbonat de calciu, din calcar și cretă).
+    :::
+
+    <details><summary>Încearcă singur: substanța cu 50% S și 50% O. Vezi rezolvarea</summary><p>În 100 g: 50 g S → 50 / 32 = 1,5625 mol; 50 g O → 50 / 16 = 3,125 mol. Împărțim la 1,5625: S = 1, O = 2. Formula: <b>SO₂</b> (dioxid de sulf).</p></details>
+
+    [[mini]]
+pe_scurt:
+- "**Stoechiometria** = partea chimiei care face calcule; elementele se combină în **proporții bine determinate**."
+- "**Raportul atomic** se citește din indici (Al₂S₃: Al : S = 2 : 3). **Raportul de masă** = indice × masa atomică, simplificat (Al : S = 54 : 96 = 9 : 16)."
+- "**Compoziția procentuală** = masa fiecărui element din 100 g de substanță: % = 100 · masa elementului într-un mol / M."
+- "**Masa unui element** dintr-o probă: regula de trei cu masa molară, sau prin moli, sau cu procentul."
+- "**Masa de substanță** care conține o masă dată de element: aceeași regulă de trei, invers."
+- "**Formula din procente**: 100 g → împarți la masele atomice → împarți la cel mai mic număr → indicii."
+greseli:
+- ["Raportul de masă în H₂O este H : O = 2 : 1.", "2 : 1 este raportul atomic. Raportul de masă este 2 : 16 = 1 : 8."]
+- ["Procentul de fier din Fe₂O₃ = 56 / 160 · 100.", "Sunt 2 atomi de Fe: 112 / 160 · 100 = 70%."]
+- ["La formula din procente împarți procentele la indici.", "Împarți procentele (gramele din 100 g) la masele atomice, apoi la cel mai mic rezultat."]
+- ["Suma procentelor poate fi peste 100%.", "Suma procentelor tuturor elementelor este 100% (bună verificare)."]
+glosar:
+- [stoechiometrie, "partea chimiei care se ocupă de calcule chimice"]
+- [raport atomic, "raportul în care se combină atomii elementelor într-o substanță"]
+- [raport de masă, "raportul maselor elementelor dintr-o substanță, în cele mai mici numere naturale"]
+- [compoziție procentuală elementală de masă, "masa fiecărui element conținută în 100 g de substanță"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Calcule pe baza formulei chimice” (tipurile de calcule, problemele rezolvate)."
+- "[Stoichiometry](https://en.wikipedia.org/wiki/Stoichiometry) (Wikipedia): termenul folosit de J. B. Richter în 1792; etimologia."
+- "[Alro Slatina](https://en.wikipedia.org/wiki/Alro_Slatina) (Wikipedia): Alum Tulcea, cumpărată în 2005, 540 000 t de alumină în 2006."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [masa-molara.html, "Lecția anterioară: Masă molară. Calcule pe baza masei molare"]
+- [ioni-molecule.html, "Recapitulare: Ioni. Molecule. Calcule"]
+intrebari:
+- {id: "cf-m1", at: rapoarte, sec: rapoarte, t: mcq, q: "Raportul atomic H : N în amoniac (NH₃) este:", o: ["1 : 3", "3 : 1", "3 : 14", "14 : 3"], a: 1, e: "3 atomi de H la 1 atom de N. 3 : 14 este raportul de masă."}
+- {id: "cf-m2", at: rapoarte, sec: rapoarte, t: mcq, q: "Raportul de masă C : H în metan (CH₄) este:", o: ["1 : 4", "3 : 1", "12 : 1", "4 : 1"], a: 1, e: "12 : 4 = 3 : 1."}
+- {id: "cf-m3", at: procente, sec: procente, t: num, q: "Ce procent de masă de oxigen are oxidul de magneziu, MgO (Mg = 24)?", a: 40, e: "M = 40; 16 / 40 · 100 = 40% O (și 60% Mg)."}
+- {id: "cf-m4", at: element, sec: element, t: num, q: "Câte grame de calciu sunt în 300 g de carbonat de calciu, CaCO₃?", a: 120, e: "M = 40 + 12 + 48 = 100 g/mol; în 100 g sunt 40 g Ca; în 300 g: 120 g."}
+- {id: "cf-m5", at: formula, sec: formula, t: tf, q: "Ca să afli formula din procente, împarți fiecare procent la masa atomică a elementului.", a: true, e: "Apoi împarți rezultatele la cel mai mic dintre ele."}
+- {id: "cf-1", at: final, sec: rapoarte, t: mcq, q: "Raportul de masă H : O în apă este:", o: ["2 : 1", "1 : 8", "1 : 16", "2 : 16"], a: 1, e: "2 · 1 : 16 = 2 : 16 = 1 : 8."}
+- {id: "cf-2", at: final, sec: procente, t: num, q: "Ce procent de masă de sulf are trioxidul de sulf, SO₃?", a: 40, e: "M = 32 + 48 = 80; 32 / 80 · 100 = 40% S."}
+- {id: "cf-3", at: final, sec: element, t: num, q: "Câte grame de aluminiu sunt în 75 g de sulfură de aluminiu, Al₂S₃ (M = 150 g/mol)?", a: 27, e: "În 150 g sunt 54 g Al; în 75 g (jumătate): 27 g."}
+- {id: "cf-4", at: final, sec: element, t: num, q: "Ce masă de oxid de cupru (II), CuO (Cu = 64), conține 128 g de cupru? (în grame)", a: 160, e: "M = 80; 80 g CuO … 64 g Cu; x … 128 g → x = 160 g."}
+- {id: "cf-5", at: final, sec: formula, t: mcq, q: "Substanța cu 70% Fe și 30% O are formula:", o: ["FeO", "Fe₂O₃", "Fe₃O₄", "FeO₂"], a: 1, e: "Fe: 70/56 = 1,25; O: 30/16 = 1,875. Raport 1 : 1,5 = 2 : 3 → Fe₂O₃."}
+- {id: "cf-6", at: final, sec: rapoarte, t: tf, q: "Raportul atomic și raportul de masă sunt întotdeauna egale.", a: false, e: "Raportul atomic numără atomii; cel de masă ține cont și de masele atomice (H₂O: 2 : 1 față de 1 : 8)."}
+- {id: "cf-7", at: final, sec: rapoarte, t: match, q: "Asociază substanța cu raportul ei de masă.", pairs: [["H₂O", "H : O = 1 : 8"], ["CH₄", "C : H = 3 : 1"], ["Al₂S₃", "Al : S = 9 : 16"], ["SO₃", "S : O = 2 : 3"]], e: "Indice × masa atomică, apoi simplifici: 2 : 16, 12 : 4, 54 : 96, 32 : 48."}
+- {id: "cf-8", at: final, sec: procente, t: tf, q: "Compoziția procentuală arată masa fiecărui element din 100 g de substanță.", a: true, e: "Definiția compoziției procentuale elementale de masă."}

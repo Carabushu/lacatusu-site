@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calcule pe baza formulei chimice</title>
+<meta name="description" content="Calcule pe baza formulei chimice pentru clasa a VII-a: stoechiometrie, raport atomic, raport de masă, compoziție procentuală elementală de masă, masa unui element dintr-o masă de substanță, masa de substanță care conține o masă de element, formula din compoziția procentuală.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="chem" data-lesson="calcule">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Chimie 7</a><nav><a href="#rapoarte">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0b4f8a"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Chimie · Unitatea 4 · Lecția 8 din 8</p>
+<h1>Cât fier scoți dintr-o tonă de minereu?</h1>
+<p>Formula chimică e ca o rețetă: îți spune exact în ce proporții sunt elementele. Afli cum calculezi <strong>raportul atomic</strong>, <strong>raportul de masă</strong>, <strong>compoziția procentuală</strong> și cât dintr-un element se află într-o anumită masă de substanță.</p>
+<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Bară împărțită în 36 la sută aluminiu și 64 la sută sulf, pentru sulfura de aluminiu">
+<rect x="40" y="170" width="115" height="70" fill="#adb5bd" stroke="#fff" stroke-width="3"/>
+<rect x="155" y="170" width="205" height="70" fill="#e9c46a" stroke="#fff" stroke-width="3"/>
+<g font-family="Literata,Georgia,serif" text-anchor="middle" font-weight="700"><text x="97" y="213" font-size="22" fill="#222">Al 36%</text><text x="257" y="213" font-size="22" fill="#222">S 64%</text></g>
+<g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle"><text x="200" y="110" font-size="40" font-weight="700">Al₂S₃</text><text x="200" y="300" font-size="20">Al : S = 2 : 3 (atomi)</text><text x="200" y="335" font-size="20">Al : S = 9 : 16 (masă)</text></g>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#rapoarte">Rapoarte</a><a href="#procente">Procente</a><a href="#element">Masa elementului</a><a href="#romania">În România</a><a href="#formula">Formula din %</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>În apă (H₂O) sunt de două ori mai mulți atomi de hidrogen decât de oxigen. Ce parte din masa apei este hidrogen?</p>
+<details><summary>a) Două treimi · b) Jumătate · c) Doar o noime (aproximativ 11%). Vezi răspunsul</summary>
+<p><strong>c)</strong> Un atom de oxigen (16) e mult mai greu decât doi atomi de hidrogen (2 · 1 = 2). Din 18 g de apă, doar 2 g sunt hidrogen: 2/18 = 1/9 ≈ 11,1%. <strong>Raportul atomic</strong> (2 : 1) nu e același lucru cu <strong>raportul de masă</strong> (1 : 8).</p>
+</details>
+
+<h2 id="rapoarte">Raportul atomic și raportul de masă</h2>
+<p>Partea chimiei care se ocupă de calcule se numește <strong>stoechiometrie</strong> (din greacă: <em>stoicheion</em> = element, <em>metron</em> = măsură). Cuvântul a fost folosit prima dată în <strong>1792</strong> de chimistul german <strong>Jeremias Benjamin Richter</strong>.</p>
+<p><strong>Elementele chimice se combină în proporții bine determinate</strong> pentru a forma o substanță compusă. Cunoscând formula, poți calcula:</p>
+<div class="cards"><div><b>Raportul atomic</b>raportul în care se combină <strong>atomii</strong> elementelor. Îl citești din <strong>indici</strong>.</div><div><b>Raportul de masă</b>raportul <strong>maselor</strong> elementelor (cele mai mici numere naturale). Înmulțești indicii cu masele atomice și simplifici.</div></div>
+<table>
+<thead>
+<tr>
+<th>Substanța</th>
+<th>Raport atomic</th>
+<th>Raport de masă</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H₂O</td>
+<td>H : O = 2 : 1</td>
+<td>2 · 1 : 16 = <strong>1 : 8</strong></td>
+</tr>
+<tr>
+<td>NH₃</td>
+<td>H : N = 3 : 1</td>
+<td>3 : 14</td>
+</tr>
+<tr>
+<td>CH₄</td>
+<td>H : C = 4 : 1</td>
+<td>4 : 12 = <strong>1 : 3</strong></td>
+</tr>
+<tr>
+<td>H₂SO₄</td>
+<td>H : S : O = 2 : 1 : 4</td>
+<td>2 : 32 : 64 = <strong>1 : 16 : 32</strong></td>
+</tr>
+<tr>
+<td>Al₂S₃</td>
+<td>Al : S = 2 : 3</td>
+<td>2 · 27 : 3 · 32 = 54 : 96 = <strong>9 : 16</strong></td>
+</tr>
+</tbody>
+</table>
+<div class="mini" data-at="rapoarte"></div>
+
+
+<h2 id="procente">Compoziția procentuală</h2>
+<p><strong>Compoziția procentuală elementală de masă</strong> = masa fiecărui element conținută în <strong>100 g</strong> de substanță.</p>
+<div class="box"><h3>Problemă rezolvată: oxidul de fier (III), Fe₂O₃</h3><p><strong>I.</strong> Formula: Fe₂O₃ (Fe = 56, O = 16).</p>
+<p><strong>II.</strong> M = 2 · 56 + 3 · 16 = 112 + 48 = <strong>160 g/mol</strong>. În 160 g de oxid sunt 112 g de fier și 48 g de oxigen.</p>
+<p><strong>III.</strong> Regula de trei simplă: 160 g oxid … 112 g Fe … 48 g O; 100 g oxid … x … y.</p>
+<p><strong>IV.</strong> x = 100 · 112 / 160 = <strong>70% Fe</strong>; y = 100 · 48 / 160 = <strong>30% O</strong>. Verificare: 70 + 30 = 100 ✔</p></div>
+
+<div class="lab" id="lab-compozitie">
+<h3>Laborator: din ce e făcută substanța?</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: calculează</button></div>
+<div class="tabs" data-k="s"></div>
+<svg viewBox="0 0 400 130" role="img" aria-label="Bară colorată împărțită după procentul de masă al fiecărui element"></svg>
+<div class="tabs p-ex"><span style="align-self:center">Masa probei:</span><button data-d="-1" aria-label="probă mai mică">−</button><b data-v="m" style="align-self:center;min-width:4em;text-align:center">100 g</b><button data-d="1" aria-label="probă mai mare">+</button></div>
+<div class="p-joc tabs" style="display:none"><input type="text" inputmode="decimal" aria-label="Răspunsul tău" style="font:inherit;width:8em;min-height:44px;padding:6px 10px;border-radius:8px;border:1px solid var(--line)"><button data-ok>Verifică</button></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Mase atomice rotunjite: H 1, C 12, N 14, O 16, Mg 24, Al 27, S 32, Ca 40, Fe 56, Cu 64. Procentele sunt rotunjite la o zecimală.</p>
+</div>
+<script>
+{
+const AT = {H: 1, C: 12, N: 14, O: 16, Mg: 24, Al: 27, S: 32, Ca: 40, Fe: 56, Cu: 64};
+const COL = {H: '#9aa5b1', C: '#333', N: '#4361ee', O: '#e63946', Mg: '#8ecae6', Al: '#adb5bd', S: '#e9c46a', Ca: '#90be6d', Fe: '#9c6644', Cu: '#d4a373'};
+const S = [['H₂O', [['H', 2], ['O', 1]], 'apă'], ['CO₂', [['C', 1], ['O', 2]], 'dioxid de carbon'], ['NH₃', [['N', 1], ['H', 3]], 'amoniac'], ['SO₃', [['S', 1], ['O', 3]], 'trioxid de sulf'], ['MgO', [['Mg', 1], ['O', 1]], 'oxid de magneziu'], ['CuO', [['Cu', 1], ['O', 1]], 'oxid de cupru (II)'], ['Fe₂O₃', [['Fe', 2], ['O', 3]], 'oxid de fier (III)'], ['Al₂S₃', [['Al', 2], ['S', 3]], 'sulfură de aluminiu'], ['CaCO₃', [['Ca', 1], ['C', 1], ['O', 3]], 'carbonat de calciu']];
+const lab = document.getElementById('lab-compozitie'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), inp = lab.querySelector('input');
+const f = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const M = s => s[1].reduce((t, [e, k]) => t + AT[e] * k, 0);
+let si = 7, mass = 100, mode = 'ex', q = null, wins = 0;
+function bar(s) {
+  const T = M(s); let x = 10, g = '';
+  s[1].forEach(([e, k]) => { const w = 380 * AT[e] * k / T;
+    g += `<rect x="${x}" y="30" width="${w}" height="46" fill="${COL[e]}" stroke="#fff" stroke-width="2"/>`;
+    if (w > 34) g += `<text x="${x + w / 2}" y="59" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">${e} ${f(100 * AT[e] * k / T)}%</text>`;
+    x += w; });
+  g += `<text x="10" y="20" font-size="15" fill="currentColor">${s[0]}: M = ${s[1].map(([e, k]) => (k > 1 ? k + '·' : '') + AT[e]).join(' + ')} = ${T} g/mol</text>`;
+  g += `<text x="10" y="105" font-size="14" fill="currentColor">raport atomic ${s[1].map(x => x[0]).join(' : ')} = ${s[1].map(x => x[1]).join(' : ')}</text>`;
+  svg.innerHTML = g;
+}
+function explore() {
+  const s = S[si], T = M(s), parts = s[1].map(([e, k]) => AT[e] * k), g = parts.reduce(gcd);
+  bar(s);
+  lab.querySelector('[data-v="m"]').textContent = mass + ' g';
+  out.innerHTML = `<b>${s[2]}, ${s[0]}</b><br><b>Raport atomic</b> ${s[1].map(x => x[0]).join(' : ')} = ${s[1].map(x => x[1]).join(' : ')} (din indici)<br><b>Raport de masă</b> ${s[1].map(x => x[0]).join(' : ')} = ${s[1].map(([e, k]) => (k > 1 ? k + '·' : '') + AT[e]).join(' : ')} = ${parts.join(' : ')}${g > 1 ? ' = ' + parts.map(p => p / g).join(' : ') : ''}<br><b>Compoziție procentuală</b>: ${s[1].map(([e, k]) => `${e} ${f(100 * AT[e] * k / T)}%`).join(', ')}<br><b>În ${mass} g</b> de ${s[0]}: ${s[1].map(([e, k]) => `${f(mass * AT[e] * k / T)} g ${e}`).join(', ')}<br><span style="color:var(--mute)">Pentru ${mass} g: ${T} g ${s[0]} … ${AT[s[1][0][0]] * s[1][0][1]} g ${s[1][0][0]}; ${mass} g ${s[0]} … x → x = ${mass} · ${AT[s[1][0][0]] * s[1][0][1]} / ${T}</span>`;
+}
+function tabs() {
+  lab.querySelector('[data-k="s"]').innerHTML = S.map((s, i) => `<button data-i="${i}" aria-pressed="${i === si}">${s[0]}</button>`).join('');
+  lab.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { if (mode === 'joc') return; si = +b.dataset.i; tabs(); explore(); });
+}
+function ask() {
+  si = Math.floor(Math.random() * S.length); tabs(); const s = S[si], T = M(s);
+  const [e, k] = s[1][Math.floor(Math.random() * s[1].length)], me = AT[e] * k, kind = Math.random() < 0.5 ? 0 : 1, c = [2, 3, 5, 10][Math.floor(Math.random() * 4)];
+  bar(s); svg.querySelectorAll('rect + text').forEach(t => t.remove());
+  inp.value = '';
+  q = kind === 0 ? {t: `Câte grame de <b>${e}</b> sunt în <b>${c * T} g</b> de ${s[2]} (${s[0]})?`, a: c * me, e: `M = ${T} g/mol; în ${T} g sunt ${me} g ${e}; în ${c * T} g sunt ${c} · ${me} = ${c * me} g.`}
+    : {t: `Ce masă de ${s[2]} (${s[0]}) conține <b>${c * me} g</b> de ${e}? (în grame)`, a: c * T, e: `În ${T} g de ${s[0]} sunt ${me} g ${e}. Pentru ${c * me} g ${e} trebuie ${c} · ${T} = ${c * T} g.`};
+  out.innerHTML = `<b>Problema ${wins + 1}:</b> ${q.t}<div class="fb" style="margin-top:6px"></div>`;
+}
+lab.querySelector('[data-ok]').onclick = () => {
+  if (!q) return; const v = parseFloat(inp.value.replace(',', '.').trim()), fb = out.querySelector('.fb');
+  if (isNaN(v)) { fb.textContent = 'Scrie un număr.'; return; }
+  if (Math.abs(v - q.a) < 0.05) { wins++; fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q.e} <button data-next>Altă problemă</button>`; fb.querySelector('[data-next]').onclick = ask; }
+  else fb.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> Calculează masa molară și câte grame din element sunt într-un mol, apoi fă regula de trei simplă.`;
+};
+const MASSES = [10, 50, 100, 150, 200, 500, 1000];
+lab.querySelectorAll('[data-d]').forEach(b => b.onclick = () => { const i = Math.max(0, Math.min(MASSES.length - 1, MASSES.indexOf(mass) + +b.dataset.d)); mass = MASSES[i]; explore(); });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; lab.querySelector('.p-ex').style.display = mode === 'ex' ? 'flex' : 'none'; lab.querySelector('.p-joc').style.display = mode === 'joc' ? 'flex' : 'none';
+  if (mode === 'joc') { wins = 0; ask(); } else explore();
+}));
+tabs(); explore();
+}
+</script>
+
+
+<div class="mini" data-at="procente"></div>
+
+
+<h2 id="element">Cât dintr-un element e într-o probă</h2>
+<p><strong>Masa unui element dintr-o masă dată de substanță.</strong> Ai două căi; amândouă dau același rezultat.</p>
+<div class="box"><h3>Problemă rezolvată: câte grame de fier sunt în 80 g de Fe₂O₃?</h3><p><strong>Calea 1 (cu mase).</strong> M(Fe₂O₃) = 160 g/mol; în 160 g sunt 112 g Fe. Deci 160 g … 112 g Fe; 80 g … x → x = 80 · 112 / 160 = <strong>56 g Fe</strong>.</p>
+<p><strong>Calea 2 (cu moli).</strong> n = 80 / 160 = 0,5 mol Fe₂O₃. Un mol de Fe₂O₃ conține 112 g Fe, deci 0,5 mol conțin 0,5 · 112 = <strong>56 g Fe</strong>.</p>
+<p><strong>Calea 3 (cu procente).</strong> 70% din 80 g = <strong>56 g</strong>.</p></div>
+<p><strong>Masa de substanță care conține o masă dată dintr-un element</strong> se face invers:</p>
+<div class="box"><h3>Problemă rezolvată: ce masă de Al₂S₃ conține 27 mg de aluminiu?</h3><p>M(Al₂S₃) = 2 · 27 + 3 · 32 = 150 g/mol (adică 150 mg/mmol). În 150 mg de Al₂S₃ sunt 54 mg Al.</p>
+<p>150 mg Al₂S₃ … 54 mg Al; x … 27 mg Al → x = 27 · 150 / 54 = <strong>75 mg Al₂S₃</strong>.</p></div>
+
+<div class="box ro" id="romania"><h3>Aluminiu din alumină, la Tulcea</h3><p>Fabrica <strong>Alum</strong> din <strong>Tulcea</strong> (cumpărată în 2005 de Alro Slatina) produce <strong>alumină</strong>, Al₂O₃, materia primă pentru aluminiu. În 2006 a produs <strong>540 000 de tone</strong> de alumină. Cât aluminiu se află în ea? M(Al₂O₃) = 2 · 27 + 3 · 16 = 102; în 102 t de alumină sunt 54 t de aluminiu, adică <strong>52,9%</strong>. Deci în 540 000 t sunt aproape <strong>286 000 de tone</strong> de aluminiu.</p></div>
+
+<div class="mini" data-at="element"></div>
+
+
+<h2 id="formula">Formula din procente</h2>
+<p>Dacă știi compoziția procentuală, poți afla <strong>formula</strong>. Pași:</p>
+<ol class="chain"><li>Consideri <strong>100 g</strong> de substanță: procentele devin grame.</li><li>Împarți fiecare masă la <strong>masa atomică</strong> a elementului: afli molii de atomi.</li><li>Împarți toate rezultatele la <strong>cel mai mic</strong> dintre ele: obții raportul atomic, adică indicii.</li></ol>
+
+<div class="box"><h3>Problemă rezolvată: 40% Ca, 12% C, 48% O</h3><p>În 100 g: 40 g Ca, 12 g C, 48 g O.</p>
+<p>Ca: 40 / 40 = 1 mol; C: 12 / 12 = 1 mol; O: 48 / 16 = 3 mol.</p>
+<p>Împărțim la 1: <strong>Ca : C : O = 1 : 1 : 3</strong> → formula <strong>CaCO₃</strong> (carbonat de calciu, din calcar și cretă).</p></div>
+<details><summary>Încearcă singur: substanța cu 50% S și 50% O. Vezi rezolvarea</summary><p>În 100 g: 50 g S → 50 / 32 = 1,5625 mol; 50 g O → 50 / 16 = 3,125 mol. Împărțim la 1,5625: S = 1, O = 2. Formula: <b>SO₂</b> (dioxid de sulf).</p></details>
+<div class="mini" data-at="formula"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Stoechiometria</strong> = partea chimiei care face calcule; elementele se combină în <strong>proporții bine determinate</strong>.</li>
+<li><strong>Raportul atomic</strong> se citește din indici (Al₂S₃: Al : S = 2 : 3). <strong>Raportul de masă</strong> = indice × masa atomică, simplificat (Al : S = 54 : 96 = 9 : 16).</li>
+<li><strong>Compoziția procentuală</strong> = masa fiecărui element din 100 g de substanță: % = 100 · masa elementului într-un mol / M.</li>
+<li><strong>Masa unui element</strong> dintr-o probă: regula de trei cu masa molară, sau prin moli, sau cu procentul.</li>
+<li><strong>Masa de substanță</strong> care conține o masă dată de element: aceeași regulă de trei, invers.</li>
+<li><strong>Formula din procente</strong>: 100 g → împarți la masele atomice → împarți la cel mai mic număr → indicii.</li>
+</ol>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Raportul de masă în H₂O este H : O = 2 : 1.”</s> <strong>2 : 1 este raportul atomic. Raportul de masă este 2 : 16 = 1 : 8.</strong></li>
+<li><s>„Procentul de fier din Fe₂O₃ = 56 / 160 · 100.”</s> <strong>Sunt 2 atomi de Fe: 112 / 160 · 100 = 70%.</strong></li>
+<li><s>„La formula din procente împarți procentele la indici.”</s> <strong>Împarți procentele (gramele din 100 g) la masele atomice, apoi la cel mai mic rezultat.</strong></li>
+<li><s>„Suma procentelor poate fi peste 100%.”</s> <strong>Suma procentelor tuturor elementelor este 100% (bună verificare).</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u4.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 4).</p>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Calcule pe baza formulei chimice” (tipurile de calcule, problemele rezolvate).</li>
+<li><a href="https://en.wikipedia.org/wiki/Stoichiometry">Stoichiometry</a> (Wikipedia): termenul folosit de J. B. Richter în 1792; etimologia.</li>
+<li><a href="https://en.wikipedia.org/wiki/Alro_Slatina">Alro Slatina</a> (Wikipedia): Alum Tulcea, cumpărată în 2005, 540 000 t de alumină în 2006.</li>
+<li>Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>stoechiometrie</dt><dd>partea chimiei care se ocupă de calcule chimice</dd>
+<dt>raport atomic</dt><dd>raportul în care se combină atomii elementelor într-o substanță</dd>
+<dt>raport de masă</dt><dd>raportul maselor elementelor dintr-o substanță, în cele mai mici numere naturale</dd>
+<dt>compoziție procentuală elementală de masă</dt><dd>masa fiecărui element conținută în 100 g de substanță</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de chimie.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de chimie</a> · <a href="../index.html">Învață altfel</a> · <a href="masa-molara.html">Lecția anterioară: Masă molară. Calcule pe baza masei molare</a> · <a href="ioni-molecule.html">Recapitulare: Ioni. Molecule. Calcule</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+</body>
+</html>

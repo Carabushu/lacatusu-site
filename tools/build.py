@@ -130,7 +130,11 @@ def lesson_page(M, L, lesson_dir, tests_link=None):
     nxt = ''.join(f' · <a href="{esc(h)}">{esc(t)}</a>' for h, t in L.get('linkuri_subsol', []))
     p.append(f'<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de {esc(M["nume"].lower())}</a> · <a href="../index.html">Învață altfel</a>{nxt}</div></footer>\n\n')
     p.append('<script src="../intrebari.js"></script>\n<script src="../quiz.js"></script>\n</body>\n</html>\n')
-    return ''.join(p)
+    page = ''.join(p)
+    # ancora #romania din bara de sus: dacă nu există deja, o primește prima casetă „În România”
+    if 'href="#romania"' in page and 'id="romania"' not in page:
+        page = page.replace('<div class="box ro">', '<div class="box ro" id="romania">', 1)
+    return page
 
 def subject_page(M, lessons, tests=None):
     rows, tests = '', tests or {}
