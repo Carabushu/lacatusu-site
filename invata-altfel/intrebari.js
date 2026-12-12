@@ -2853,6 +2853,419 @@ window.BANK = {
    }
   ]
  },
+ "al-doilea-razboi": {
+  "title": "Al Doilea Război Mondial: alianțe militare și fronturile de luptă (1939–1945). România și Al Doilea Război Mondial. Conferința de Pace",
+  "subject": "Istorie",
+  "url": "istorie-7/al-doilea-razboi.html",
+  "q": [
+   {
+    "id": "hw-m1",
+    "at": "aliante",
+    "sec": "aliante",
+    "t": "match",
+    "q": "Potrivește statul cu tabăra în care a luptat în 1942.",
+    "pairs": [
+     [
+      "Japonia",
+      "Axa"
+     ],
+     [
+      "Marea Britanie",
+      "Aliații"
+     ],
+     [
+      "Italia",
+      "Axa"
+     ],
+     [
+      "SUA",
+      "Aliații"
+     ]
+    ],
+    "e": "Axa: Germania, Italia, Japonia. Aliații: Marea Britanie, URSS, SUA, China."
+   },
+   {
+    "id": "hw-m2",
+    "at": "europa",
+    "sec": "europa",
+    "t": "mcq",
+    "q": "Cum se numea planul de atac al Germaniei asupra URSS (22 iunie 1941)?",
+    "o": [
+     "Barbarossa",
+     "Overlord",
+     "Torch"
+    ],
+    "a": 0,
+    "e": "Overlord = debarcarea din Normandia; Torch = debarcarea din Africa de Nord."
+   },
+   {
+    "id": "hw-m3",
+    "at": "europa",
+    "sec": "europa",
+    "t": "tf",
+    "q": "Debarcarea din Normandia a avut loc pe 6 iunie 1944.",
+    "a": true,
+    "e": "Operațiunea Overlord, „Ziua Z”."
+   },
+   {
+    "id": "hw-m4",
+    "at": "lumea",
+    "sec": "lumea",
+    "t": "mcq",
+    "q": "Ce eveniment a adus SUA în război?",
+    "o": [
+     "atacul japonez de la Pearl Harbor",
+     "invadarea Poloniei",
+     "bătălia de la Stalingrad"
+    ],
+    "a": 0,
+    "e": "7 decembrie 1941."
+   },
+   {
+    "id": "hw-m5",
+    "at": "romania",
+    "sec": "romania",
+    "t": "mcq",
+    "q": "Cine l-a arestat pe mareșalul Antonescu la 23 august 1944?",
+    "o": [
+     "regele Mihai I",
+     "Hitler",
+     "Stalin"
+    ],
+    "a": 0,
+    "e": "România a trecut apoi de partea Națiunilor Unite."
+   },
+   {
+    "id": "hw-m6",
+    "at": "pace",
+    "sec": "pace",
+    "t": "tf",
+    "q": "La Conferința de la Potsdam s-a hotărât înființarea tribunalului de la Nürnberg.",
+    "a": true,
+    "e": "Pentru judecarea criminalilor de război naziști."
+   },
+   {
+    "id": "hw-1",
+    "at": "final",
+    "sec": "europa",
+    "t": "mcq",
+    "q": "Care bătălie a marcat cotitura războiului pe frontul de Est?",
+    "o": [
+     "Stalingrad",
+     "Pearl Harbor",
+     "El Alamein",
+     "Midway"
+    ],
+    "a": 0,
+    "e": "După Stalingrad (1942–1943), sovieticii au preluat inițiativa strategică."
+   },
+   {
+    "id": "hw-2",
+    "at": "final",
+    "sec": "lumea",
+    "t": "match",
+    "q": "Potrivește bătălia cu frontul.",
+    "pairs": [
+     [
+      "Midway",
+      "Oceanul Pacific"
+     ],
+     [
+      "El Alamein",
+      "Africa de Nord"
+     ],
+     [
+      "Kursk",
+      "frontul de Est"
+     ],
+     [
+      "Normandia",
+      "Europa de Vest"
+     ]
+    ],
+    "e": "Războiul s-a purtat pe mai multe continente."
+   },
+   {
+    "id": "hw-3",
+    "at": "final",
+    "sec": "romania",
+    "t": "mcq",
+    "q": "Prin Dictatul de la Viena (30 august 1940), România a pierdut:",
+    "o": [
+     "nord-vestul Transilvaniei",
+     "Basarabia",
+     "Cadrilaterul",
+     "Dobrogea de nord"
+    ],
+    "a": 0,
+    "e": "Basarabia a fost cedată URSS în iunie 1940, Cadrilaterul Bulgariei în septembrie 1940."
+   },
+   {
+    "id": "hw-4",
+    "at": "final",
+    "sec": "aliante",
+    "t": "tf",
+    "q": "Pactul Tripartit a fost semnat de Germania, Italia și Japonia în 1940.",
+    "a": true,
+    "e": "În septembrie 1940."
+   },
+   {
+    "id": "hw-5",
+    "at": "final",
+    "sec": "lumea",
+    "t": "mcq",
+    "q": "Când a capitulat Japonia?",
+    "o": [
+     "2 septembrie 1945",
+     "8 mai 1945",
+     "6 august 1945",
+     "7 decembrie 1941"
+    ],
+    "a": 0,
+    "e": "8 mai: capitularea Germaniei; 6 august: Hiroshima; 7 decembrie 1941: Pearl Harbor."
+   },
+   {
+    "id": "hw-6",
+    "at": "final",
+    "sec": "pace",
+    "t": "tf",
+    "q": "Tratatul de pace din 1947 a restabilit granița României cu URSS de dinainte de 1940.",
+    "a": false,
+    "e": "Fals: granița cu URSS a rămas cea din 28 iunie 1940; doar Dictatul de la Viena a fost anulat."
+   },
+   {
+    "id": "hw-7",
+    "at": "final",
+    "sec": "lumea",
+    "t": "match",
+    "q": "Potrivește personalitatea cu fapta.",
+    "pairs": [
+     [
+      "Winston Churchill",
+      "prim-ministru britanic în război"
+     ],
+     [
+      "Gheorghi Jukov",
+      "a cucerit Berlinul"
+     ],
+     [
+      "Dwight Eisenhower",
+      "a condus debarcarea din Normandia"
+     ],
+     [
+      "Erwin Rommel",
+      "comandantul Afrika Korps"
+     ]
+    ],
+    "e": "Personalitățile din lecție."
+   },
+   {
+    "id": "hw-8",
+    "at": "final",
+    "sec": "europa",
+    "t": "mcq",
+    "q": "Ce a făcut posibil războiul-fulger al Germaniei la începutul războiului?",
+    "o": [
+     "tancuri rapide și avioane coordonate prin radio",
+     "tranșeele",
+     "flota de portavioane",
+     "bomba atomică"
+    ],
+    "a": 0,
+    "e": "Blitzkrieg: tancuri, avioane și infanterie motorizată, legate prin radio."
+   }
+  ]
+ },
+ "arme-distrugere": {
+  "title": "Studiu de caz: Noile mijloace de distrugere în masă",
+  "subject": "Istorie",
+  "url": "istorie-7/arme-distrugere.html",
+  "q": [
+   {
+    "id": "hm-m1",
+    "at": "stiinta",
+    "sec": "stiinta",
+    "t": "tf",
+    "q": "După intrarea în război a SUA și a URSS, forța economică a Aliaților a crescut foarte mult.",
+    "a": true,
+    "e": "S-a dublat, iar asta a decis victoria asupra Axei."
+   },
+   {
+    "id": "hm-m2",
+    "at": "arme",
+    "sec": "arme",
+    "t": "mcq",
+    "q": "Ce stat a lansat rachetele V1 și V2 asupra Londrei?",
+    "o": [
+     "Germania",
+     "URSS",
+     "Japonia"
+    ],
+    "a": 0,
+    "e": "Germania, în 1944–1945."
+   },
+   {
+    "id": "hm-m3",
+    "at": "arme",
+    "sec": "arme",
+    "t": "mcq",
+    "q": "Care tanc este considerat cel mai eficient din Al Doilea Război Mondial?",
+    "o": [
+     "T-34 (sovietic)",
+     "Panzer (german)",
+     "Sherman (american)"
+    ],
+    "a": 0,
+    "e": "Așa îl prezintă și manualul."
+   },
+   {
+    "id": "hm-m4",
+    "at": "coduri",
+    "sec": "coduri",
+    "t": "mcq",
+    "q": "Cum se numea mașina de criptat folosită de armata germană?",
+    "o": [
+     "Enigma",
+     "Colossus",
+     "Overlord"
+    ],
+    "a": 0,
+    "e": "Codurile ei au fost sparte la Bletchley Park."
+   },
+   {
+    "id": "hm-m5",
+    "at": "orase",
+    "sec": "orase",
+    "t": "tf",
+    "q": "În Al Doilea Război Mondial, orașele și civilii au devenit ținte ale bombardamentelor.",
+    "a": true,
+    "e": "Londra, Coventry, Hamburg, Dresda și multe altele."
+   },
+   {
+    "id": "hm-m6",
+    "at": "atomica",
+    "sec": "atomica",
+    "t": "mcq",
+    "q": "Cum se numea programul american prin care s-a construit bomba atomică?",
+    "o": [
+     "Proiectul Manhattan",
+     "Operațiunea Overlord",
+     "Planul Barbarossa"
+    ],
+    "a": 0,
+    "e": "Condus științific de J. Robert Oppenheimer."
+   },
+   {
+    "id": "hm-1",
+    "at": "final",
+    "sec": "atomica",
+    "t": "match",
+    "q": "Potrivește data cu evenimentul.",
+    "pairs": [
+     [
+      "6 august 1945",
+      "bomba de la Hiroshima"
+     ],
+     [
+      "9 august 1945",
+      "bomba de la Nagasaki"
+     ],
+     [
+      "1 august 1943",
+      "atacul asupra Ploieștiului"
+     ]
+    ],
+    "e": "Hiroshima, Nagasaki, apoi capitularea Japoniei (2 septembrie 1945)."
+   },
+   {
+    "id": "hm-2",
+    "at": "final",
+    "sec": "arme",
+    "t": "tf",
+    "q": "Germania a fost primul stat care a realizat avioane cu motoare cu reacție.",
+    "a": true,
+    "e": "Primul zbor: Heinkel He 178, în 1939."
+   },
+   {
+    "id": "hm-3",
+    "at": "final",
+    "sec": "coduri",
+    "t": "mcq",
+    "q": "Cine este considerat părintele informaticii moderne și a ajutat la spargerea codului Enigma?",
+    "o": [
+     "Alan Turing",
+     "Robert Oppenheimer",
+     "Nikola Tesla",
+     "Winston Churchill"
+    ],
+    "a": 0,
+    "e": "Matematicianul britanic Alan Turing."
+   },
+   {
+    "id": "hm-4",
+    "at": "final",
+    "sec": "arme",
+    "t": "mcq",
+    "q": "Ce rol au avut portavioanele?",
+    "o": [
+     "au decis bătăliile din Pacific și au apărat convoaiele",
+     "au transportat bomba atomică",
+     "au fost folosite doar pe râuri",
+     "au înlocuit tancurile pe uscat"
+    ],
+    "a": 0,
+    "e": "De pe ele decolau avioanele, departe de țărm."
+   },
+   {
+    "id": "hm-5",
+    "at": "final",
+    "sec": "arme",
+    "t": "tf",
+    "q": "Radarul i-a ajutat pe britanici în Bătălia Angliei din 1940.",
+    "a": true,
+    "e": "Vedeau din timp avioanele germane."
+   },
+   {
+    "id": "hm-6",
+    "at": "final",
+    "sec": "orase",
+    "t": "mcq",
+    "q": "De ce au fost bombardate rafinăriile de la Ploiești?",
+    "o": [
+     "dădeau o mare parte din petrolul Axei",
+     "acolo era guvernul român",
+     "acolo se fabricau tancuri T-34",
+     "acolo era Hitler"
+    ],
+    "a": 0,
+    "e": "Aproximativ 30% din petrolul Axei."
+   },
+   {
+    "id": "hm-7",
+    "at": "final",
+    "sec": "atomica",
+    "t": "tf",
+    "q": "Toți istoricii sunt de acord că bombele atomice au fost absolut necesare pentru încheierea războiului.",
+    "a": false,
+    "e": "Fals: subiectul este și azi dezbătut; unii cred că Japonia era deja învinsă."
+   },
+   {
+    "id": "hm-8",
+    "at": "final",
+    "sec": "stiinta",
+    "t": "mcq",
+    "q": "Ce înseamnă că Al Doilea Război Mondial a fost un război total?",
+    "o": [
+     "statele și-au mobilizat toate resursele, iar civilii au devenit ținte",
+     "a durat o singură zi",
+     "s-a purtat doar pe mare",
+     "nu au fost victime civile"
+    ],
+    "a": 0,
+    "e": "Economie, știință, oameni: totul pus în slujba războiului."
+   }
+  ]
+ },
  "cinematograful": {
   "title": "Studiu de caz: Cinematograful – artă și industrie",
   "subject": "Istorie",
@@ -3702,6 +4115,200 @@ window.BANK = {
    }
   ]
  },
+ "holocaustul": {
+  "title": "Studiu de caz: Holocaustul",
+  "subject": "Istorie",
+  "url": "istorie-7/holocaustul.html",
+  "q": [
+   {
+    "id": "hh-m1",
+    "at": "antisemitism",
+    "sec": "antisemitism",
+    "t": "mcq",
+    "q": "Ce au hotărât legile de la Nürnberg (1935)?",
+    "o": [
+     "evreii pierd cetățenia germană",
+     "evreii primesc drept de vot",
+     "naziștii sunt judecați"
+    ],
+    "a": 0,
+    "e": "Au fost legi rasiale ale Germaniei naziste."
+   },
+   {
+    "id": "hh-m2",
+    "at": "antisemitism",
+    "sec": "antisemitism",
+    "t": "tf",
+    "q": "„Noaptea de cristal” a avut loc în 9–10 noiembrie 1938.",
+    "a": true,
+    "e": "Sinagogi incendiate, magazine jefuite, mii de arestări."
+   },
+   {
+    "id": "hh-m3",
+    "at": "etape",
+    "sec": "etape",
+    "t": "mcq",
+    "q": "Care este ordinea corectă a primelor trei trepte ale persecuției?",
+    "o": [
+     "identificare → excludere → confiscarea bunurilor",
+     "deportare → identificare → ghetoizare",
+     "exterminare → excludere → identificare"
+    ],
+    "a": 0,
+    "e": "Apoi: ghetoizare → deportare → exterminare."
+   },
+   {
+    "id": "hh-m4",
+    "at": "lagare",
+    "sec": "lagare",
+    "t": "mcq",
+    "q": "Care a fost cel mai mare lagăr de concentrare și exterminare nazist?",
+    "o": [
+     "Auschwitz-Birkenau",
+     "Bergen-Belsen",
+     "Buchenwald"
+    ],
+    "a": 0,
+    "e": "Pe teritoriul Poloniei; peste 1,1 milioane de victime."
+   },
+   {
+    "id": "hh-m5",
+    "at": "romania",
+    "sec": "romania",
+    "t": "mcq",
+    "q": "Unde au fost deportați evreii din Basarabia și nordul Bucovinei?",
+    "o": [
+     "în Transnistria",
+     "în Ardeal",
+     "în Dobrogea"
+    ],
+    "a": 0,
+    "e": "Peste Nistru, din ordinul lui Ion Antonescu."
+   },
+   {
+    "id": "hh-m6",
+    "at": "nurnberg",
+    "sec": "nurnberg",
+    "t": "tf",
+    "q": "La Nürnberg, liderii naziști au fost judecați pentru crime de război și crime împotriva umanității.",
+    "a": true,
+    "e": "De un Tribunal Militar Internațional, în 1945–1946."
+   },
+   {
+    "id": "hh-1",
+    "at": "final",
+    "sec": "etape",
+    "t": "mcq",
+    "q": "Câți evrei au fost uciși în Holocaust?",
+    "o": [
+     "aproximativ 6 milioane",
+     "aproximativ 60 000",
+     "aproximativ 600 000",
+     "aproximativ 60 de milioane"
+    ],
+    "a": 0,
+    "e": "Două treimi dintre evreii Europei."
+   },
+   {
+    "id": "hh-2",
+    "at": "final",
+    "sec": "romania",
+    "t": "match",
+    "q": "Potrivește personalitatea cu fapta.",
+    "pairs": [
+     [
+      "Traian Popovici",
+      "a salvat de la deportare aproape 20 000 de evrei"
+     ],
+     [
+      "Elie Wiesel",
+      "supraviețuitor, Premiul Nobel pentru Pace 1986"
+     ],
+     [
+      "Anne Frank",
+      "jurnalul scris în ascunzătoare"
+     ],
+     [
+      "Ion Antonescu",
+      "a ordonat deportările în Transnistria"
+     ]
+    ],
+    "e": "Personalitățile din lecție."
+   },
+   {
+    "id": "hh-3",
+    "at": "final",
+    "sec": "lagare",
+    "t": "tf",
+    "q": "27 ianuarie este Ziua Internațională de Comemorare a Victimelor Holocaustului.",
+    "a": true,
+    "e": "Ziua eliberării lagărului Auschwitz (1945). În România: 9 octombrie."
+   },
+   {
+    "id": "hh-4",
+    "at": "final",
+    "sec": "etape",
+    "t": "mcq",
+    "q": "Ce alt popor a fost victimă a genocidului nazist, alături de evrei?",
+    "o": [
+     "romii",
+     "italienii",
+     "japonezii",
+     "spaniolii"
+    ],
+    "a": 0,
+    "e": "Cel puțin 250 000 de romi au fost uciși; în România, romii au fost deportați în Transnistria."
+   },
+   {
+    "id": "hh-5",
+    "at": "final",
+    "sec": "romania",
+    "t": "tf",
+    "q": "Evreii din nordul Transilvaniei au fost deportați în 1944, mai ales la Auschwitz.",
+    "a": true,
+    "e": "Nordul Transilvaniei era sub administrație maghiară; aproximativ 132 000 de oameni au fost deportați."
+   },
+   {
+    "id": "hh-6",
+    "at": "final",
+    "sec": "lagare",
+    "t": "mcq",
+    "q": "Ce era un ghetou?",
+    "o": [
+     "un cartier izolat și păzit în care erau închiși evreii",
+     "un tribunal",
+     "un tip de tren",
+     "o școală militară"
+    ],
+    "a": 0,
+    "e": "Ghetoizarea a precedat deportarea."
+   },
+   {
+    "id": "hh-7",
+    "at": "final",
+    "sec": "antisemitism",
+    "t": "tf",
+    "q": "Ideea naziștilor despre „rasa ariană” superioară avea o bază științifică.",
+    "a": false,
+    "e": "Fals: era o ideologie rasistă, fără nicio bază științifică."
+   },
+   {
+    "id": "hh-8",
+    "at": "final",
+    "sec": "nurnberg",
+    "t": "mcq",
+    "q": "Unde au fost judecați principalii lideri naziști după război?",
+    "o": [
+     "la Nürnberg",
+     "la Yalta",
+     "la München",
+     "la Locarno"
+    ],
+    "a": 0,
+    "e": "Tribunalul Militar Internațional de la Nürnberg, 1945–1946."
+   }
+  ]
+ },
  "recapitulare-u2": {
   "title": "Recapitulare: Perioada interbelică, o lume în schimbare",
   "subject": "Istorie",
@@ -3867,6 +4474,377 @@ window.BANK = {
     "q": "Gestapo era poliția secretă din URSS.",
     "a": false,
     "e": "Fals: Gestapo era poliția secretă a Germaniei naziste; în URSS lagărele formau Gulagul."
+   }
+  ]
+ },
+ "recapitulare-u3": {
+  "title": "Recapitulare: Lumea în război",
+  "subject": "Istorie",
+  "url": "istorie-7/recapitulare-u3.html",
+  "q": [
+   {
+    "id": "hx-m1",
+    "at": "axa",
+    "sec": "axa",
+    "t": "mcq",
+    "q": "Care este ordinea corectă?",
+    "o": [
+     "München → pactul sovieto-german → Pearl Harbor",
+     "Pearl Harbor → München → pactul sovieto-german",
+     "pactul sovieto-german → München → Pearl Harbor"
+    ],
+    "a": 0,
+    "e": "1938 → 1939 → 1941."
+   },
+   {
+    "id": "hx-m2",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește personalitatea cu lecția în care ai întâlnit-o.",
+    "pairs": [
+     [
+      "Nicolae Titulescu",
+      "relațiile internaționale"
+     ],
+     [
+      "Gheorghi Jukov",
+      "fronturile de luptă"
+     ],
+     [
+      "Alan Turing",
+      "spargerea codului Enigma"
+     ],
+     [
+      "Elie Wiesel",
+      "Holocaustul"
+     ]
+    ],
+    "e": "Câte o personalitate din fiecare lecție."
+   },
+   {
+    "id": "hx-m3",
+    "at": "romania",
+    "sec": "romania",
+    "t": "tf",
+    "q": "România a pierdut în 1940 Basarabia, nordul Bucovinei, nord-vestul Transilvaniei și Cadrilaterul.",
+    "a": true,
+    "e": "În favoarea URSS, a Ungariei și a Bulgariei."
+   },
+   {
+    "id": "hx-m4",
+    "at": "testul",
+    "sec": "testul",
+    "t": "mcq",
+    "q": "Care dintre acestea este o modificare teritorială din Europa anilor 1938–1939?",
+    "o": [
+     "anexarea Austriei de către Germania",
+     "unirea Basarabiei cu România",
+     "independența Poloniei",
+     "anexarea Renaniei de către Franța"
+    ],
+    "a": 0,
+    "e": "Anschluss, martie 1938."
+   },
+   {
+    "id": "hx-1",
+    "at": "final",
+    "sec": "axa",
+    "t": "match",
+    "q": "Potrivește anul cu evenimentul.",
+    "pairs": [
+     [
+      "1935",
+      "legile de la Nürnberg"
+     ],
+     [
+      "1938",
+      "Acordul de la München"
+     ],
+     [
+      "1940",
+      "Pactul Tripartit"
+     ],
+     [
+      "1942",
+      "Coaliția Națiunilor Unite"
+     ]
+    ],
+    "e": "Anii de pe axa de la începutul unității."
+   },
+   {
+    "id": "hx-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Ce înseamnă „conciliatorism”?",
+    "o": [
+     "cedarea în fața cererilor unui stat agresiv",
+     "o alianță militară",
+     "un tip de rachetă",
+     "uciderea în masă"
+    ],
+    "a": 0,
+    "e": "Politica Marii Britanii și a Franței față de Hitler până în 1939."
+   },
+   {
+    "id": "hx-3",
+    "at": "final",
+    "sec": "romania",
+    "t": "tf",
+    "q": "România a intrat în Al Doilea Război Mondial la 22 iunie 1941, alături de Germania.",
+    "a": true,
+    "e": "Ca să elibereze Basarabia și nordul Bucovinei."
+   },
+   {
+    "id": "hx-4",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Ce eveniment a încheiat războiul din Pacific?",
+    "o": [
+     "capitularea Japoniei, după bombele atomice",
+     "debarcarea din Normandia",
+     "bătălia de la Stalingrad",
+     "Pactul Briand-Kellogg"
+    ],
+    "a": 0,
+    "e": "2 septembrie 1945."
+   },
+   {
+    "id": "hx-5",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Raționalizarea înseamnă că alimentele se dădeau pe cartelă, în cantități fixe.",
+    "a": true,
+    "e": "O măsură a economiei de război."
+   },
+   {
+    "id": "hx-6",
+    "at": "final",
+    "sec": "romania",
+    "t": "mcq",
+    "q": "Ce a hotărât tratatul de pace din 1947 pentru România?",
+    "o": [
+     "NV Transilvaniei revine României; Basarabia rămâne la URSS",
+     "Basarabia revine României",
+     "România pierde Transilvania",
+     "România primește Cadrilaterul înapoi"
+    ],
+    "a": 0,
+    "e": "Dictatul de la Viena a fost anulat."
+   },
+   {
+    "id": "hx-7",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Victoriile SUA împotriva Japoniei s-au datorat piloților-sinucigași.",
+    "a": false,
+    "e": "Fals: piloții-sinucigași (kamikaze) erau japonezi; SUA au câștigat prin victoriile navale (Midway) și puterea economică."
+   }
+  ]
+ },
+ "relatii-internationale": {
+  "title": "Relațiile internaționale. Agresiunea statelor totalitare",
+  "subject": "Istorie",
+  "url": "istorie-7/relatii-internationale.html",
+  "q": [
+   {
+    "id": "hi-m1",
+    "at": "securitate",
+    "sec": "securitate",
+    "t": "mcq",
+    "q": "Pe ce principiu se baza Societatea Națiunilor?",
+    "o": [
+     "securitatea colectivă",
+     "spațiul vital",
+     "partidul unic"
+    ],
+    "a": 0,
+    "e": "Statele urmau să-l sancționeze împreună pe agresor."
+   },
+   {
+    "id": "hi-m2",
+    "at": "securitate",
+    "sec": "securitate",
+    "t": "tf",
+    "q": "Pactul Briand-Kellogg (1928) a constituit apogeul politicii de securitate colectivă.",
+    "a": true,
+    "e": "Semnatarii renunțau la război ca instrument de politică externă."
+   },
+   {
+    "id": "hi-m3",
+    "at": "agresiune",
+    "sec": "agresiune",
+    "t": "match",
+    "q": "Potrivește statul cu agresiunea lui.",
+    "pairs": [
+     [
+      "Japonia",
+      "Manciuria (1931)"
+     ],
+     [
+      "Italia",
+      "Etiopia (1935–1936)"
+     ],
+     [
+      "Germania",
+      "Austria (1938)"
+     ]
+    ],
+    "e": "Cele trei state revizioniste din manual."
+   },
+   {
+    "id": "hi-m4",
+    "at": "agresiune",
+    "sec": "agresiune",
+    "t": "mcq",
+    "q": "Cum se numește atitudinea Marii Britanii și a Franței față de cererile lui Hitler?",
+    "o": [
+     "conciliatorism",
+     "securitate colectivă",
+     "revizionism"
+    ],
+    "a": 0,
+    "e": "Au cedat, sperând să evite războiul (München, 1938)."
+   },
+   {
+    "id": "hi-m5",
+    "at": "pact",
+    "sec": "pact",
+    "t": "tf",
+    "q": "Pactul Ribbentrop-Molotov a fost semnat la 23 august 1939.",
+    "a": true,
+    "e": "La o săptămână după, Germania a atacat Polonia."
+   },
+   {
+    "id": "hi-m6",
+    "at": "romania",
+    "sec": "romania",
+    "t": "mcq",
+    "q": "Împotriva cui era îndreptată Mica Înțelegere?",
+    "o": [
+     "a Ungariei",
+     "a Franței",
+     "a Greciei"
+    ],
+    "a": 0,
+    "e": "România, Cehoslovacia și Iugoslavia se temeau de un atac al Ungariei."
+   },
+   {
+    "id": "hi-1",
+    "at": "final",
+    "sec": "securitate",
+    "t": "mcq",
+    "q": "Care stat NU a făcut parte din Societatea Națiunilor?",
+    "o": [
+     "SUA",
+     "Franța",
+     "Marea Britanie",
+     "România"
+    ],
+    "a": 0,
+    "e": "Congresul american a refuzat aderarea."
+   },
+   {
+    "id": "hi-2",
+    "at": "final",
+    "sec": "agresiune",
+    "t": "mcq",
+    "q": "Ce teritoriu a obținut Germania prin Acordul de la München (1938)?",
+    "o": [
+     "regiunea sudetă",
+     "Renania",
+     "Austria",
+     "Polonia"
+    ],
+    "a": 0,
+    "e": "Regiunea sudetă, din Cehoslovacia, cu acordul Marii Britanii și al Franței."
+   },
+   {
+    "id": "hi-3",
+    "at": "final",
+    "sec": "pact",
+    "t": "tf",
+    "q": "Prin protocolul secret al Pactului Ribbentrop-Molotov, Germania își declara dezinteresul pentru Basarabia.",
+    "a": true,
+    "e": "Iar URSS își arăta „interesul” pentru Basarabia; a anexat-o în iunie 1940."
+   },
+   {
+    "id": "hi-4",
+    "at": "final",
+    "sec": "agresiune",
+    "t": "match",
+    "q": "Potrivește anul cu evenimentul.",
+    "pairs": [
+     [
+      "1925",
+      "Tratatul de la Locarno"
+     ],
+     [
+      "1933",
+      "Germania iese din Societatea Națiunilor"
+     ],
+     [
+      "1936",
+      "remilitarizarea Renaniei"
+     ],
+     [
+      "1939",
+      "Pactul Ribbentrop-Molotov"
+     ]
+    ],
+    "e": "Cronologia lecției."
+   },
+   {
+    "id": "hi-5",
+    "at": "final",
+    "sec": "romania",
+    "t": "mcq",
+    "q": "Cine a fost supranumit „Ministrul Europei”?",
+    "o": [
+     "Nicolae Titulescu",
+     "Gustav Stresemann",
+     "Jean Louis Barthou",
+     "Ion Antonescu"
+    ],
+    "a": 0,
+    "e": "Diplomatul român, de două ori președinte al Adunării Societății Națiunilor."
+   },
+   {
+    "id": "hi-6",
+    "at": "final",
+    "sec": "agresiune",
+    "t": "tf",
+    "q": "Germania și Italia l-au sprijinit pe generalul Franco în războiul civil din Spania.",
+    "a": true,
+    "e": "Așa s-a întărit Axa Roma-Berlin."
+   },
+   {
+    "id": "hi-7",
+    "at": "final",
+    "sec": "romania",
+    "t": "mcq",
+    "q": "Ce state au format Înțelegerea Balcanică (1934)?",
+    "o": [
+     "România, Iugoslavia, Grecia, Turcia",
+     "România, Cehoslovacia, Iugoslavia",
+     "Germania, Italia, Japonia",
+     "Franța, Marea Britanie, SUA"
+    ],
+    "a": 0,
+    "e": "România, Cehoslovacia și Iugoslavia formau Mica Înțelegere."
+   },
+   {
+    "id": "hi-8",
+    "at": "final",
+    "sec": "agresiune",
+    "t": "tf",
+    "q": "Marea Criză i-a determinat pe Germania, Italia și Japonia să renunțe la reînarmare.",
+    "a": false,
+    "e": "Dimpotrivă: s-au reînarmat și au folosit armata ca să reducă șomajul."
    }
   ]
  },
@@ -4243,6 +5221,177 @@ window.BANK = {
     "e": "Firma Ford a produs automobile în serie, pe bandă rulantă, ceea ce a scăzut mult prețul."
    }
   ]
+ },
+ "viata-in-razboi": {
+  "title": "Studiu de caz: Viața pe front și în frontul de acasă",
+  "subject": "Istorie",
+  "url": "istorie-7/viata-in-razboi.html",
+  "q": [
+   {
+    "id": "hy-m1",
+    "at": "front",
+    "sec": "front",
+    "t": "tf",
+    "q": "Viața de zi cu zi a soldaților din Al Doilea Război Mondial era foarte diferită de cea din Primul Război Mondial.",
+    "a": false,
+    "e": "Fals: manualul spune că nu era cu mult diferită: regulamente, marșuri, lupte."
+   },
+   {
+    "id": "hy-m2",
+    "at": "acasa",
+    "sec": "acasa",
+    "t": "mcq",
+    "q": "Ce era cartela?",
+    "o": [
+     "documentul pe baza căruia primeai o rație de alimente",
+     "un ordin de mobilizare",
+     "o hartă a frontului"
+    ],
+    "a": 0,
+    "e": "Raționalizarea împărțea alimentele în cantități fixe."
+   },
+   {
+    "id": "hy-m3",
+    "at": "acasa",
+    "sec": "acasa",
+    "t": "mcq",
+    "q": "Unde se vindeau produse fără cartelă, la prețuri uriașe?",
+    "o": [
+     "pe piața neagră",
+     "în „grădinile victoriei”",
+     "la centrele de reciclare"
+    ],
+    "a": 0,
+    "e": "Comerț ilegal."
+   },
+   {
+    "id": "hy-m4",
+    "at": "femeile",
+    "sec": "femeile",
+    "t": "tf",
+    "q": "Majoritatea femeilor implicate în efortul de război au lucrat în producția de război, birouri și baze militare.",
+    "a": true,
+    "e": "Femeia în salopetă a devenit imaginea războiului."
+   },
+   {
+    "id": "hy-m5",
+    "at": "informare",
+    "sec": "informare",
+    "t": "mcq",
+    "q": "Care a fost cea mai importantă sursă de informare în timpul războiului?",
+    "o": [
+     "radioul",
+     "televiziunea",
+     "internetul"
+    ],
+    "a": 0,
+    "e": "În țările ocupate, oamenii ascultau în secret BBC."
+   },
+   {
+    "id": "hy-1",
+    "at": "final",
+    "sec": "acasa",
+    "t": "match",
+    "q": "Potrivește termenul cu explicația.",
+    "pairs": [
+     [
+      "raționalizare",
+      "alimente în cantități fixe, pe cartelă"
+     ],
+     [
+      "piață neagră",
+      "comerț ilegal la prețuri mari"
+     ],
+     [
+      "rechiziție",
+      "bunuri luate cu forța pentru armată"
+     ],
+     [
+      "economie de război",
+      "toate resursele țării pentru armată"
+     ]
+    ],
+    "e": "Termenii de bază ai lecției."
+   },
+   {
+    "id": "hy-2",
+    "at": "final",
+    "sec": "acasa",
+    "t": "mcq",
+    "q": "Ce erau „grădinile victoriei”?",
+    "o": [
+     "peluze și parcuri transformate în grădini de legume",
+     "parcuri pentru soldații răniți",
+     "cimitire militare",
+     "grădini zoologice"
+    ],
+    "a": 0,
+    "e": "Oamenii cultivau legume pentru ei și pentru armată."
+   },
+   {
+    "id": "hy-3",
+    "at": "final",
+    "sec": "femeile",
+    "t": "tf",
+    "q": "Evacuarea copiilor din orașele britanice a început în septembrie 1939.",
+    "a": true,
+    "e": "Chiar la începutul războiului, de teama bombardamentelor."
+   },
+   {
+    "id": "hy-4",
+    "at": "final",
+    "sec": "acasa",
+    "t": "mcq",
+    "q": "Ce material strategic era folosit pentru pânza parașutelor?",
+    "o": [
+     "nailonul",
+     "lâna",
+     "pielea",
+     "hârtia"
+    ],
+    "a": 0,
+    "e": "De aceea, ciorapii de nailon deveniseră produs de lux."
+   },
+   {
+    "id": "hy-5",
+    "at": "final",
+    "sec": "ocupatie",
+    "t": "mcq",
+    "q": "Ce NU făcea parte din viața oamenilor din teritoriile ocupate de Axă?",
+    "o": [
+     "alegeri libere",
+     "munca forțată",
+     "rechizițiile de alimente",
+     "execuțiile fără judecată"
+    ],
+    "a": 0,
+    "e": "Ocupanții impuneau măsuri dure, nu alegeri libere."
+   },
+   {
+    "id": "hy-6",
+    "at": "final",
+    "sec": "informare",
+    "t": "tf",
+    "q": "Doar Germania a folosit propaganda în timpul războiului.",
+    "a": false,
+    "e": "Fals: ambele tabere au folosit propaganda ca să-și mobilizeze cetățenii."
+   },
+   {
+    "id": "hy-7",
+    "at": "final",
+    "sec": "romania",
+    "t": "mcq",
+    "q": "Ce s-a întâmplat la București pe 4 aprilie 1944?",
+    "o": [
+     "un mare bombardament american asupra zonei Gării de Nord",
+     "arestarea lui Antonescu",
+     "semnarea tratatului de pace",
+     "intrarea trupelor germane în oraș"
+    ],
+    "a": 0,
+    "e": "Peste 5 000 de oameni au fost uciși sau răniți."
+   }
+  ]
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}];

@@ -1,0 +1,160 @@
+slug: holocaustul
+titlu: "Studiu de caz: Holocaustul"
+eticheta: "Istorie · Unitatea 3 · Lecția 5 din 5 (studiu de caz)"
+intrebare: "Cum ajunge o țară să-și ucidă vecinii, colegii și elevii, doar pentru că s-au născut evrei?"
+intro: "Holocaustul a fost uciderea a aproximativ 6 milioane de evrei de către Germania nazistă și aliații ei. Afli cum a început, pas cu pas, de la cuvinte de ură și legi nedrepte, ce s-a întâmplat în lagăre, ce s-a petrecut în România și cum îi păstrăm azi memoria."
+durata: cam 25 de minute
+descriere: "Studiu de caz pentru clasa a VII-a: Holocaustul: antisemitismul, legile de la Nürnberg, Noaptea de cristal, ghetouri, deportări, lagărele de exterminare, Auschwitz-Birkenau, Holocaustul în România și în nordul Transilvaniei, Transnistria, romii, Traian Popovici, Elie Wiesel, Anne Frank, procesul de la Nürnberg."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O lumânare aprinsă, simbol al amintirii victimelor">
+  <ellipse cx="200" cy="330" rx="110" ry="18" fill="rgba(255,255,255,.18)"/>
+  <rect x="165" y="170" width="70" height="160" rx="8" fill="#fff"/>
+  <path d="M200 170 V150" stroke="#fff" stroke-width="4"/>
+  <path d="M200 70 Q228 112 214 140 Q200 156 186 140 Q172 112 200 70Z" fill="#ffd166"/>
+  <path d="M200 105 Q212 126 205 138 Q200 144 195 138 Q188 126 200 105Z" fill="#ff8c42"/>
+  <circle cx="200" cy="120" r="70" fill="none" stroke="rgba(255,209,102,.35)" stroke-width="3"/>
+  </svg>
+ghiceste:
+  intrebare: "Cu ce a început persecuția evreilor în Germania nazistă, în 1933?"
+  variante: "a) cu lagărele de exterminare · b) cu boicotarea magazinelor evreiești și excluderea din funcții publice · c) cu războiul"
+  raspuns: |
+    **b)** Totul a început cu **cuvinte de ură** și **legi nedrepte**: magazine boicotate (aprilie 1933), evrei dați afară din funcțiile publice, apoi legile din 1935. Lagărele de exterminare au venit abia în timpul războiului. Holocaustul a fost un drum lung, treaptă cu treaptă, pe care mulți oameni l-au văzut și puțini au încercat să-l oprească.
+sectiuni:
+- id: antisemitism
+  titlu: "De la ură la legi"
+  toc: Antisemitismul
+  md: |
+    **Antisemitismul** (ura față de evrei) a creat o imagine falsă despre evrei. În perioada interbelică, mulți oameni i-au acuzat, pe nedrept, de crizele sociale și economice. **Naziștii** îi prezentau pe evrei drept principalul pericol pentru „puritatea **rasei ariene**”, o idee falsă, fără nicio bază științifică.
+
+    După ce Hitler a ajuns la putere (1933), au urmat legi tot mai dure:
+
+    :::chain
+    - **1933:** evreii sunt dați afară din funcțiile publice și din viața intelectuală.
+    - **1935, legile de la Nürnberg:** evreii pierd **cetățenia germană**; căsătoriile cu „arieni” sunt interzise.
+    - Li se interzice dreptul la **educație**, la anumite **profesii** și la **proprietate**.
+    - **9–10 noiembrie 1938, „Noaptea de cristal”:** în toată Germania, Austria și regiunea sudetă, sinagogi incendiate, magazine evreiești jefuite, zeci de mii de evrei arestați și duși în lagăre.
+    :::
+- id: etape
+  titlu: "Treptele persecuției"
+  toc: Etapele
+  md: |
+    Manualul arată discriminarea evreilor ca pe o scară care coboară. Fiecare treaptă a făcut-o posibilă pe următoarea.
+
+    [[lab trepte]]
+
+    În timpul războiului, naziștii au folosit **tehnologia industrială** și **planificarea** ca să-și pună în aplicare politica criminală, numită de ei „**Soluția finală** la problema evreiască”, în Germania și în teritoriile ocupate din Europa Centrală și de Est. Au fost uciși:
+
+    :::cards
+    **aproximativ 6 milioane de evrei** adică două treimi dintre evreii Europei; printre ei, **1,5 milioane de copii**.
+    **sute de mii de romi** cel puțin 250 000, poate până la 500 000.
+    **alte grupuri** persoane cu dizabilități, prizonieri sovietici, polonezi, opozanți politici și alții socotiți „indezirabili”.
+    :::
+- id: lagare
+  titlu: "Ghetouri și lagăre"
+  toc: Lagărele
+  md: |
+    Evreii din țările ocupate erau închiși în **ghetouri**, apoi **deportați** în vagoane de marfă spre **lagăre**. În **lagărele de concentrare**, deținuții munceau până la epuizare, fără hrană, fără igienă, bătuți de gardieni. În **lagărele de exterminare**, cei care nu puteau munci (bătrâni, copii, bolnavi) erau omorâți în **camere de gazare**, cu un gaz otrăvitor numit **Zyklon B**. În Estul Europei, unități speciale (*Einsatzgruppen*), ajutate de armata germană și de colaboratori locali, au **împușcat** sute de mii de oameni.
+
+    :::test
+    **Manualul:** la Auschwitz-Birkenau, cel mai mare lagăr nazist, au fost uciși 1 100 000 de evrei.
+    ---
+    La **Auschwitz** au fost uciși cel puțin **1,1 milioane de oameni**, dintre care aproximativ **960 000 de evrei**; ceilalți au fost polonezi, romi, prizonieri sovietici și alții. Lagărul a fost eliberat de Armata Roșie pe **27 ianuarie 1945**, de aceea în această zi este Ziua Internațională de Comemorare a Victimelor Holocaustului.
+    :::
+
+    Trei copii ale căror povești le cunoaștem:
+
+    :::cards
+    **Anne Frank** (1929–1945) familia ei a fugit din Germania în Olanda și s-a ascuns doi ani. Denunțați, au fost deportați la Auschwitz, iar Anne a murit de tifos în lagărul Bergen-Belsen. Tatăl ei, singurul supraviețuitor, i-a publicat **jurnalul** în 1947.
+    **Hana Brady** (1931–1944) fetiță din Cehoslovacia, deportată cu fratele ei, George, în ghetoul Theresienstadt; ucisă la Auschwitz în octombrie 1944, la 13 ani. Valiza ei a ajuns la un muzeu din Tokyo, unde copiii japonezi, cu profesoara Fumiko Ishioka, i-au aflat povestea. George a supraviețuit.
+    **Eva Heyman** (1931–1944) fetiță din Oradea, al cărei jurnal a fost publicat sub titlul „Am trăit atât de puțin”.
+    :::
+- id: romania
+  titlu: "Holocaustul în România"
+  toc: În România
+  md: |
+    Mult timp, s-a vorbit puțin despre asta. Azi știm, după raportul **Comisiei Internaționale pentru Studierea Holocaustului în România** (condusă de Elie Wiesel, 2004), că autoritățile române sunt responsabile pentru moartea a **între 280 000 și 380 000 de evrei** români și ucraineni, în România și în teritoriile pe care le controla.
+
+    :::cards
+    **Pogromul de la Iași (iunie 1941)** la începutul războiului, peste 13 000 de evrei au fost uciși în oraș și în „trenurile morții”.
+    **Transnistria (1941–1944)** din ordinul mareșalului **Ion Antonescu**, evreii din **Basarabia și nordul Bucovinei** au fost deportați peste Nistru. Mulți au murit de foame, frig și tifos (de exemplu, la Peciora).
+    **Romii** în 1942, aproximativ **25 000** de romi au fost deportați în Transnistria; aproape jumătate au murit.
+    **Nordul Transilvaniei** aflat sub administrație maghiară; după ocuparea Ungariei de către Germania (martie 1944), cam **132 000** de evrei au fost închiși în ghetouri și deportați, mai ales la **Auschwitz**, cu ajutorul jandarmeriei maghiare.
+    :::
+
+    :::test
+    **Manualul:** în lagărele de la Bogdanovka și Peciora, zeci de mii de evrei au murit din cauza foametei, frigului și epidemiilor.
+    ---
+    La **Peciora**, așa a fost: un lagăr în care oamenii erau lăsați să moară de foame. Dar la **Bogdanovka**, în decembrie 1941, aproximativ **48 000** de evrei au fost **împușcați**, de poliția ucraineană ajutată de jandarmi români, cu acordul autorităților române.
+    :::
+
+    <figure style="float:right;max-width:170px;margin:0 0 10px 16px"><img src="../img/elie-wiesel.webp" alt="Portret al lui Elie Wiesel la bătrânețe" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>Elie Wiesel, în 2012. Foto: David Shankbone, CC BY 3.0, <a href="https://commons.wikimedia.org/wiki/File:Elie_Wiesel_2012_Shankbone.JPG">Wikimedia Commons</a>.</figcaption></figure>
+
+    **Elie Wiesel** (1928–2016), născut la **Sighet**, a fost deportat la 15 ani, cu familia, la Auschwitz și apoi la Buchenwald. A supraviețuit și a scris cartea **„Noaptea”**. În **1986** a primit **Premiul Nobel pentru Pace**. Credea că supraviețuitorul are datoria să depună mărturie, pentru cei morți și pentru generațiile viitoare.
+
+    :::ro Un primar curajos
+    **Traian Popovici** (1892–1946), primarul **Cernăuților**, a obținut în 1941 permisiunea ca aproape **20 000 de evrei** să rămână în oraș, scăpând de deportare. Institutul Yad Vashem din Ierusalim i-a acordat titlul de **„Drept între Popoare”**, dat celor care și-au riscat viața ca să salveze evrei. În România, **9 octombrie** este Ziua Națională de Comemorare a Victimelor Holocaustului.
+    :::
+- id: nurnberg
+  titlu: "Judecata și memoria"
+  toc: Memoria
+  md: |
+    La sfârșitul războiului, Aliații au descoperit lagărele și dimensiunea crimelor. La **Nürnberg**, un **Tribunal Militar Internațional** i-a judecat (1945–1946) pe principalii conducători naziști pentru **crime de război**, **crime împotriva umanității** și rolul lor în Holocaust. Procesele au făcut cunoscute lumii execuțiile în masă, deportările, ghetourile, munca forțată, experimentele medicale pe oameni și exterminarea la scară industrială.
+
+    :::sci Ce știu istoricii azi
+    Manualul spune că **Benjamin Ferencz**, evreu născut în Transilvania (1920), a fost unul dintre procurorii Tribunalului de la Nürnberg. Mai exact, după marele proces, americanii au mai ținut la Nürnberg 12 procese. În unul dintre ele, cel împotriva comandanților *Einsatzgruppen*, Ferencz a fost **procurorul-șef**, la doar 27 de ani. A trăit până în 2023 și a luptat toată viața pentru dreptatea internațională.
+    :::
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Pe baza sursei: „Asasinarea la Paris a unui diplomat german de către un tânăr evreu provoacă dezlănțuirea de violență din «noaptea de cristal» (9–10 noiembrie 1938), urmată de persecutarea lor sistematică: excluderea de la orice profesie, arestări și internarea în lagăre.” Menționați trei măsuri care au afectat viața evreilor.
+
+    **Rezolvare:** 1) **excluderea de la orice profesie**; 2) **arestările**; 3) **internarea în lagăre**. (Toate trei apar chiar în sursă: la test, caută răspunsul în text și copiază-l exact.)
+    :::
+
+    De ce învățăm despre Holocaust? Pentru că a început cu lucruri care par „mici”: glume rasiste, etichete, excluderi. Să recunoști și să oprești ura de la primele trepte e cea mai bună lecție a istoriei.
+pe_scurt:
+- "**Holocaustul**: uciderea sistematică a aproximativ **6 milioane de evrei** de către Germania nazistă și aliații ei; au fost uciși și sute de mii de **romi**."
+- "Cauza: **antisemitismul** și ideologia rasistă nazistă (mitul „rasei ariene”)."
+- "Pași: **1935** legile de la **Nürnberg** (pierderea cetățeniei); **9–10 noiembrie 1938** „**Noaptea de cristal**”; ghetouri, deportări, lagăre."
+- "Treptele: **identificare → excludere → confiscarea bunurilor → ghetoizare → deportare → exterminare**."
+- "**Auschwitz-Birkenau**: cel mai mare lagăr; peste 1,1 milioane de victime. **27 ianuarie**: Ziua Internațională a Holocaustului; în România: **9 octombrie**."
+- "România: deportări în **Transnistria** (ordinul lui Antonescu), pogromul de la **Iași**, deportarea romilor; nordul Transilvaniei: deportări la Auschwitz (1944). **Traian Popovici**, Drept între Popoare. **Elie Wiesel**, Nobel pentru Pace 1986."
+greseli:
+- ["Holocaustul a început direct cu lagărele de exterminare.", "A început cu ură și legi discriminatorii (1933, 1935); lagărele de exterminare au venit în timpul războiului."]
+- ["Holocaustul nu a avut legătură cu România.", "Autoritățile române au deportat evreii din Basarabia și nordul Bucovinei în Transnistria; între 280 000 și 380 000 de evrei au murit în teritoriile controlate de România."]
+- ["Victimele Holocaustului au fost doar soldați.", "Victimele au fost civili: bărbați, femei, copii, bătrâni, uciși pentru că erau evrei sau romi."]
+- ["Legile de la Nürnberg au fost date după război, de tribunal.", "Legile rasiale de la Nürnberg sunt din 1935; procesul de la Nürnberg (1945–1946) i-a judecat pe liderii naziști."]
+glosar:
+- [Holocaust, "uciderea sistematică a evreilor Europei de către naziști și aliații lor (mai ales 1941–1945); în ebraică, Shoah"]
+- [antisemitism, "ura și discriminarea față de evrei"]
+- [ghetou, "cartier izolat și păzit în care erau închiși evreii"]
+- [deportare, "mutarea forțată a unor oameni departe de casa lor"]
+- [pogrom, "atac violent, organizat, asupra unei comunități (evreiești)"]
+- [lagăr de exterminare, "lagăr construit pentru uciderea în masă a oamenilor"]
+- [Drept între Popoare, "titlu dat neevreilor care și-au riscat viața ca să salveze evrei"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 3, studiul de caz „Holocaustul”."
+- "[Raportul final al Comisiei Internaționale pentru Studierea Holocaustului în România, rezumat](https://www.yadvashem.org/yv/pdf-drupal/en/report/english/executive-summary.pdf) (Yad Vashem, 2004): 280 000–380 000 de victime, Bogdanovka, romii, nordul Transilvaniei."
+- "[Auschwitz concentration camp](https://en.wikipedia.org/wiki/Auschwitz_concentration_camp) (Wikipedia): cel puțin 1,1 milioane de victime, dintre care circa 960 000 de evrei; eliberat la 27 ianuarie 1945."
+- "[Genocide of European Roma, 1939–1945](https://encyclopedia.ushmm.org/content/en/article/genocide-of-european-roma-gypsies-1939-1945) (USHMM): între 250 000 și 500 000 de romi uciși."
+- "[Hana Brady](https://en.wikipedia.org/wiki/Hana_Brady) (Wikipedia): ucisă la Auschwitz la 23 octombrie 1944; povestea „Valiza Hanei”."
+- "[Traian Popovici](https://en.wikipedia.org/wiki/Traian_Popovici) (Wikipedia): circa 20 000 de evrei salvați la Cernăuți."
+- "[Benjamin B. Ferencz](https://en.wikipedia.org/wiki/Benjamin_B._Ferencz) (Wikipedia): născut în 1920 la Șomcuta Mare, procuror-șef în procesul Einsatzgruppen, mort în 2023."
+- "[Anne Frank](https://www.annefrank.org/en/anne-frank/who-was-anne-frank/) (Anne Frank House): ascunzătoarea, Auschwitz, Bergen-Belsen, jurnalul publicat în 1947."
+linkuri_subsol:
+- [viata-in-razboi.html, "Lecția anterioară: Viața pe front și în frontul de acasă"]
+- [recapitulare-u3.html, "Recapitulare: Lumea în război"]
+intrebari:
+- {id: "hh-m1", at: antisemitism, sec: antisemitism, t: mcq, q: "Ce au hotărât legile de la Nürnberg (1935)?", o: ["evreii pierd cetățenia germană", "evreii primesc drept de vot", "naziștii sunt judecați"], a: 0, e: "Au fost legi rasiale ale Germaniei naziste."}
+- {id: "hh-m2", at: antisemitism, sec: antisemitism, t: tf, q: "„Noaptea de cristal” a avut loc în 9–10 noiembrie 1938.", a: true, e: "Sinagogi incendiate, magazine jefuite, mii de arestări."}
+- {id: "hh-m3", at: etape, sec: etape, t: mcq, q: "Care este ordinea corectă a primelor trei trepte ale persecuției?", o: ["identificare → excludere → confiscarea bunurilor", "deportare → identificare → ghetoizare", "exterminare → excludere → identificare"], a: 0, e: "Apoi: ghetoizare → deportare → exterminare."}
+- {id: "hh-m4", at: lagare, sec: lagare, t: mcq, q: "Care a fost cel mai mare lagăr de concentrare și exterminare nazist?", o: ["Auschwitz-Birkenau", "Bergen-Belsen", "Buchenwald"], a: 0, e: "Pe teritoriul Poloniei; peste 1,1 milioane de victime."}
+- {id: "hh-m5", at: romania, sec: romania, t: mcq, q: "Unde au fost deportați evreii din Basarabia și nordul Bucovinei?", o: ["în Transnistria", "în Ardeal", "în Dobrogea"], a: 0, e: "Peste Nistru, din ordinul lui Ion Antonescu."}
+- {id: "hh-m6", at: nurnberg, sec: nurnberg, t: tf, q: "La Nürnberg, liderii naziști au fost judecați pentru crime de război și crime împotriva umanității.", a: true, e: "De un Tribunal Militar Internațional, în 1945–1946."}
+- {id: "hh-1", at: final, sec: etape, t: mcq, q: "Câți evrei au fost uciși în Holocaust?", o: ["aproximativ 6 milioane", "aproximativ 60 000", "aproximativ 600 000", "aproximativ 60 de milioane"], a: 0, e: "Două treimi dintre evreii Europei."}
+- {id: "hh-2", at: final, sec: romania, t: match, q: "Potrivește personalitatea cu fapta.", pairs: [["Traian Popovici", "a salvat de la deportare aproape 20 000 de evrei"], ["Elie Wiesel", "supraviețuitor, Premiul Nobel pentru Pace 1986"], ["Anne Frank", "jurnalul scris în ascunzătoare"], ["Ion Antonescu", "a ordonat deportările în Transnistria"]], e: "Personalitățile din lecție."}
+- {id: "hh-3", at: final, sec: lagare, t: tf, q: "27 ianuarie este Ziua Internațională de Comemorare a Victimelor Holocaustului.", a: true, e: "Ziua eliberării lagărului Auschwitz (1945). În România: 9 octombrie."}
+- {id: "hh-4", at: final, sec: etape, t: mcq, q: "Ce alt popor a fost victimă a genocidului nazist, alături de evrei?", o: ["romii", "italienii", "japonezii", "spaniolii"], a: 0, e: "Cel puțin 250 000 de romi au fost uciși; în România, romii au fost deportați în Transnistria."}
+- {id: "hh-5", at: final, sec: romania, t: tf, q: "Evreii din nordul Transilvaniei au fost deportați în 1944, mai ales la Auschwitz.", a: true, e: "Nordul Transilvaniei era sub administrație maghiară; aproximativ 132 000 de oameni au fost deportați."}
+- {id: "hh-6", at: final, sec: lagare, t: mcq, q: "Ce era un ghetou?", o: ["un cartier izolat și păzit în care erau închiși evreii", "un tribunal", "un tip de tren", "o școală militară"], a: 0, e: "Ghetoizarea a precedat deportarea."}
+- {id: "hh-7", at: final, sec: antisemitism, t: tf, q: "Ideea naziștilor despre „rasa ariană” superioară avea o bază științifică.", a: false, e: "Fals: era o ideologie rasistă, fără nicio bază științifică."}
+- {id: "hh-8", at: final, sec: nurnberg, t: mcq, q: "Unde au fost judecați principalii lideri naziști după război?", o: ["la Nürnberg", "la Yalta", "la München", "la Locarno"], a: 0, e: "Tribunalul Militar Internațional de la Nürnberg, 1945–1946."}

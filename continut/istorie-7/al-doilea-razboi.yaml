@@ -1,0 +1,181 @@
+slug: al-doilea-razboi
+titlu: "Al Doilea Război Mondial: alianțe militare și fronturile de luptă (1939–1945). România și Al Doilea Război Mondial. Conferința de Pace"
+eticheta: "Istorie · Unitatea 3 · Lecția 2 din 5"
+intrebare: "Cum s-a întors cel mai mare război din istorie, după ce Germania cucerise aproape toată Europa?"
+intro: "Între 1939 și 1945, războiul s-a purtat în Europa, în Africa și în Pacific. Afli cine cu cine a luptat, care au fost bătăliile care au schimbat cursul războiului, de ce a schimbat România tabăra în 1944 și cum s-a încheiat pacea."
+durata: cam 30 de minute
+descriere: "Al Doilea Război Mondial pentru clasa a VII-a: Axa și Coaliția Națiunilor Unite, războiul-fulger, Barbarossa, Stalingrad, Pearl Harbor, Midway, El Alamein, Normandia, Hiroshima, România 1940–1944, 23 august 1944, Teheran, Yalta, Potsdam, Conferința de Pace de la Paris."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un glob pământesc cu trei săgeți de front: Europa, Africa și Pacificul">
+  <circle cx="200" cy="200" r="140" fill="rgba(255,255,255,.15)" stroke="#fff" stroke-width="5"/>
+  <path d="M60 200 H340 M200 60 V340" stroke="rgba(255,255,255,.5)" stroke-width="2"/>
+  <ellipse cx="200" cy="200" rx="70" ry="140" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="2"/>
+  <path d="M170 110 Q200 95 230 115 Q235 140 205 150 Q180 145 170 110Z" fill="#fff"/>
+  <path d="M175 180 Q205 170 225 190 Q228 250 200 280 Q178 240 175 180Z" fill="#fff"/>
+  <path d="M290 160 Q310 165 315 190 Q300 205 285 190Z" fill="#fff"/>
+  <g fill="none" stroke="#ffd166" stroke-width="7" stroke-linecap="round"><path d="M110 90 L165 120"/><path d="M120 300 L180 230"/><path d="M360 120 L305 170"/></g>
+  <g fill="#ffd166"><path d="M170 123 L152 128 L160 110Z"/><path d="M184 225 L183 244 L168 233Z"/><path d="M300 175 L304 156 L318 168Z"/></g>
+  </svg>
+ghiceste:
+  intrebare: "În vara lui 1940, Germania ocupase Polonia, Danemarca, Norvegia, Olanda, Belgia și Franța. Ce credeți că i-a lipsit ca să câștige războiul?"
+  variante: "a) armele · b) puterea economică și oamenii: URSS și SUA au intrat în război împotriva ei · c) nimic, a pierdut din întâmplare"
+  raspuns: |
+    **b)** După 1941, Germania a avut împotriva ei **URSS** (cu milioane de soldați) și **SUA** (cea mai mare economie a lumii). Forța economică a Aliaților a devenit mult mai mare decât a Axei. Războiul s-a întors din **noiembrie 1942**, la Stalingrad, El Alamein și (în Pacific) după Midway.
+sectiuni:
+- id: aliante
+  titlu: "Cele două tabere"
+  toc: Alianțele
+  md: |
+    :::cards
+    **Axa (Pactul Tripartit, septembrie 1940)** **Germania**, **Italia** și **Japonia**. Li s-au alăturat Ungaria, România, Bulgaria, Slovacia, Croația; Finlanda a luptat și ea alături de Germania împotriva URSS.
+    **Coaliția Națiunilor Unite (Aliații, 1 ianuarie 1942)** **Marea Britanie**, **URSS**, **SUA**, China și încă peste 20 de state, plus Franța Liberă a generalului de Gaulle.
+    :::
+
+    Războiul a început cu Germania și URSS **de aceeași parte**, legate de pactul din august 1939. URSS a trecut de partea Aliaților abia când a fost atacată de Germania, în **iunie 1941**. SUA au intrat în război în **decembrie 1941**, după atacul japonez de la Pearl Harbor.
+- id: europa
+  titlu: "Frontul din Europa"
+  toc: Europa
+  md: |
+    **1939–1941: Germania câștigă.** Prin **războiul-fulger** (*Blitzkrieg*: tancuri rapide, avioane și infanterie pe camioane, legate prin radio), Germania a ocupat **Polonia** (1939), apoi **Danemarca, Norvegia** și cea mai mare parte a **Franței** (1940). Hitler a bombardat **Marea Britanie**, dar aceasta a rezistat (**Bătălia Angliei**, 1940). Între timp, URSS a ocupat estul Poloniei, a atacat Finlanda și a anexat țările baltice.
+
+    **22 iunie 1941: Operațiunea Barbarossa.** Germania atacă URSS. Armata germană (*Wehrmacht*) a ajuns până lângă **Moscova** și **Leningrad**, dar acolo a fost oprită.
+
+    :::test
+    **Manualul:** ofensiva Wehrmachtului s-a oprit lângă Moscova din cauza asprimii iernii rusești.
+    ---
+    Iarna a contat (soldații germani nu aveau haine groase), dar nu a fost singura cauză: **noroiul** din toamnă a înțepenit tancurile, **aprovizionarea** nu mai ajungea, iar Stalin a adus la Moscova **trupe proaspete din Siberia**. Pe 5 decembrie 1941, sovieticii au contraatacat și i-au respins pe germani.
+    :::
+
+    **Din noiembrie 1942: Aliații preiau inițiativa.** Cotitura a venit la **Stalingrad**: armata germană, încercuită, a capitulat la începutul lui 1943. Apoi, în iulie 1943, sovieticii au câștigat la **Kursk**, una dintre cele mai mari bătălii de tancuri din istorie.
+
+    :::test
+    **Manualul:** capitularea de la Stalingrad a împiedicat armata germană să ajungă la câmpurile de petrol din Crimeea.
+    ---
+    Petrolul râvnit de Hitler era în **Caucaz** (la Maikop, Groznîi și Baku), nu în Crimeea. Ofensiva germană din 1942 avea ca țintă principală tocmai aceste câmpuri de petrol; Stalingradul trebuia să-i apere flancul. După înfrângerea de la Stalingrad, germanii s-au retras și din Caucaz.
+    :::
+
+    **1943–1945: eliberarea Europei.** Aliații au debarcat în **Sicilia** (iulie 1943), iar Italia a semnat armistițiul în septembrie. Pe **6 iunie 1944**, prin **Operațiunea Overlord**, au debarcat în **Normandia** și au eliberat Parisul în august. Din Est înainta **Armata Roșie**. După ce trupele americane și sovietice s-au întâlnit pe Elba, a început cursa spre **Berlin**. Germania a semnat **capitularea necondiționată** pe **7 și 8 mai 1945**.
+
+    [[fig normandia-1944.webp | Soldați americani coboară dintr-o barcă de debarcare în apă, spre plaja Omaha | Debarcarea din Normandia, plaja Omaha, 6 iunie 1944. Foto: Robert F. Sargent, Paza de Coastă a SUA, domeniu public, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg).]]
+
+    :::sci Ce știu istoricii azi
+    Manualul spune că debarcarea din Sicilia „a scos Italia din război”. Italia a ieșit din Axă (armistițiul din septembrie 1943), dar armata germană a ocupat nordul și centrul Italiei, iar luptele acolo au continuat până în **mai 1945**.
+    :::
+
+    [[lab axa]]
+- id: lumea
+  titlu: "Africa și Pacificul"
+  toc: Africa și Pacificul
+  md: |
+    **În Africa**, Italia a atacat bazele britanice din Egipt, dar a fost respinsă. Germania i-a trimis în ajutor **Afrika Korps**, condus de **Erwin Rommel**. Britanicii au câștigat la **El Alamein** (noiembrie 1942), iar debarcarea anglo-americană din **Maroc și Algeria** (Operațiunea Torch) a încheiat războiul din Africa (1943).
+
+    **În Pacific**, SUA ajutau la început Marea Britanie, China și URSS doar cu bani și arme. Pe **7 decembrie 1941**, Japonia a atacat prin surprindere flota americană de la **Pearl Harbor** (Hawaii). A ocupat apoi o mare parte a Asiei de Sud-Est: Filipine, Birmania, Indochina franceză, Indiile Olandeze, Hong Kong, Singapore. Voia **materiile prime** ale regiunii (petrol, cauciuc).
+
+    :::chain
+    - **Iunie 1942, Midway:** prima mare victorie navală americană, cotitura războiului din Pacific.
+    - 1943–1945: americanii recuceresc insulă după insulă (de exemplu, **Iwo Jima**, februarie 1945).
+    - **6 și 9 august 1945:** bombele atomice de la **Hiroshima** și **Nagasaki**.
+    - **2 septembrie 1945:** Japonia semnează **capitularea necondiționată**. Războiul se termină.
+    :::
+
+    Patru comandanți pe care îi întâlnești la test:
+
+    :::cards
+    **Winston Churchill** (1874–1965) prim-ministrul Marii Britanii în război, unul dintre creatorii Coaliției Națiunilor Unite.
+    **Dwight Eisenhower** (1890–1969) general american; a condus debarcările din Africa de Nord, Sicilia, Italia și Normandia. Mai târziu, președinte al SUA.
+    **Bernard Montgomery** (1887–1976) general britanic, învingătorul de la El Alamein; a luptat în Sicilia și Normandia.
+    **Gheorghi Jukov** (1896–1974) mareșal sovietic: Moscova, Stalingrad, Kursk, cucerirea Berlinului.
+    :::
+
+    :::sci Ce știu istoricii azi
+    Două mici corecturi la sursele din manual. **Operațiunea Leul de Mare** (debarcarea germană în Anglia) nu a „eșuat” pe plajă: n-a fost încercată niciodată. Hitler a amânat-o în septembrie 1940, pentru că nu câștigase controlul aerului. Iar ofensiva germană din **Ardeni** (decembrie 1944) a fost oprită mai ales de trupele americane (apărarea orașului Bastogne, armata generalului Patton); Montgomery a condus flancul de nord.
+    :::
+- id: romania
+  titlu: "România în Al Doilea Război Mondial"
+  toc: România
+  md: |
+    **1940, anul pierderilor.** Rămasă fără aliați după căderea Franței, România a pierdut o treime din teritoriu:
+
+    :::cards
+    **Iunie 1940, către URSS** **Basarabia**, **nordul Bucovinei** și ținutul Herța (ultimatumul sovietic, urmare a pactului Ribbentrop-Molotov).
+    **August 1940, către Ungaria** **nord-vestul Transilvaniei** (Dictatul de la Viena, 30 august).
+    **Septembrie 1940, către Bulgaria** **Cadrilaterul** (sudul Dobrogei).
+    :::
+
+    **1941–1944, alături de Axă.** România, condusă de generalul (apoi mareșalul) **Ion Antonescu**, a intrat în război pe **22 iunie 1941**, alături de Germania, ca să elibereze Basarabia și nordul Bucovinei. Armata română a continuat apoi luptele **dincolo de Nistru** (Odesa, Stalingrad), de aceea Marea Britanie și SUA au declarat război României.
+
+    **23 august 1944, schimbarea taberei.** După înfrângerile de pe front și cu Armata Roșie intrată în Moldova, regele **Mihai I** l-a arestat pe Antonescu, iar România a trecut de partea **Națiunilor Unite**. Frontul german din Balcani s-a prăbușit, iar armata română a luptat pentru eliberarea Transilvaniei și apoi în **Ungaria, Cehoslovacia și Austria**.
+
+    :::ro Un rege de 22 de ani
+    Regele **Mihai I** avea doar **22 de ani** la 23 august 1944. Pentru acest gest a primit, după război, două decorații rare: **Ordinul Victoria** al URSS și **Legiunea de Merit** a SUA.
+    :::
+- id: pace
+  titlu: "Conferințele Aliaților și pacea"
+  toc: Pacea
+  md: |
+    [[fig yalta-1945.webp | Churchill, Roosevelt și Stalin stau așezați, în fața unor ofițeri | Conferința de la Yalta, februarie 1945: Churchill, Roosevelt și Stalin. Foto: fotograf al guvernului SUA, domeniu public, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yalta_Conference_(Churchill,_Roosevelt,_Stalin)_(B%26W).jpg).]]
+
+    Liderii Aliaților s-au întâlnit ca să hotărască soarta lumii după război:
+
+    | Conferința | Data | Ce s-a hotărât |
+    |---|---|---|
+    | **Teheran** | 28 noiembrie – 1 decembrie 1943 | debarcarea în Franța (al doilea front) |
+    | **Yalta** | 4–11 februarie 1945 | **Declarația pentru Europa eliberată**; Germania împărțită în zone de ocupație |
+    | **Potsdam** | 17 iulie – 2 august 1945 | zonele de ocupație din Germania; **tribunalul de la Nürnberg** pentru criminalii de război |
+    | **Paris** (Conferința de Pace) | 29 iulie – 15 octombrie 1946 | tratatele de pace cu foștii aliați ai Germaniei |
+
+    O conferință de pace cu **Germania** nu s-a putut ține, din cauza neînțelegerilor dintre învingători. Pe **10 februarie 1947** s-au semnat la Paris tratatele de pace cu **Italia, România, Ungaria, Bulgaria și Finlanda**: schimbări de granițe și **despăgubiri de război** grele. Germania a devenit locul disputei dintre cele două **superputeri**, SUA și URSS.
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Pe baza tratatului de pace din 10 februarie 1947, precizați granițele de vest și de est ale României.
+
+    **Rezolvare:** **La vest**, granița cu Ungaria redevine cea de la 1 ianuarie 1938: **Dictatul de la Viena este anulat**, iar nord-vestul Transilvaniei revine României. **La est**, granița cu URSS rămâne cea din 28 iunie 1940: **Basarabia și nordul Bucovinei rămân la URSS**. Cadrilaterul rămâne Bulgariei.
+    :::
+pe_scurt:
+- "**Axa** (Pactul Tripartit, 1940): Germania, Italia, Japonia. **Aliații** (Coaliția Națiunilor Unite, 1 ianuarie 1942): Marea Britanie, URSS, SUA, China etc."
+- "1939–1941: **războiul-fulger**; Polonia, Franța ocupate; Anglia rezistă. **22 iunie 1941**: Barbarossa. **7 decembrie 1941**: Pearl Harbor."
+- "Cotituri: **Midway** (iunie 1942), **El Alamein** și **Stalingrad** (noiembrie 1942 – februarie 1943), **Kursk** (1943)."
+- "**6 iunie 1944**: debarcarea din **Normandia**. **8 mai 1945**: capitularea Germaniei. **2 septembrie 1945**: capitularea Japoniei, după Hiroshima și Nagasaki."
+- "România: pierderile din **1940** (Basarabia, nordul Bucovinei, NV Transilvaniei, Cadrilaterul); război alături de Axă din **22 iunie 1941** (Antonescu); **23 august 1944**: regele Mihai I, trecerea de partea Aliaților."
+- "Conferințe: **Teheran** (1943), **Yalta**, **Potsdam** (1945), **Paris** (1946); tratatele de pace: **10 februarie 1947**."
+greseli:
+- ["URSS a luptat de la început împotriva Germaniei.", "Până în iunie 1941, URSS a fost legată de Germania prin pactul din 1939 și a ocupat și ea teritorii (estul Poloniei, țările baltice, Basarabia)."]
+- ["SUA au intrat în război în 1939.", "SUA au intrat în război după atacul de la Pearl Harbor, în decembrie 1941."]
+- ["România a luptat tot războiul de partea Aliaților.", "România a luptat alături de Axă între 1941 și 1944 și de partea Aliaților după 23 august 1944."]
+- ["Tratatul de pace din 1947 a dat Basarabia înapoi României.", "Tratatul de pace din 1947 a anulat Dictatul de la Viena (Transilvania de NV revine), dar Basarabia și nordul Bucovinei au rămas la URSS."]
+- ["Germania voia la Stalingrad petrolul din Crimeea.", "Petrolul râvnit era în Caucaz (Maikop, Groznîi, Baku)."]
+glosar:
+- [Axa, "alianța Germaniei, Italiei și Japoniei (Pactul Tripartit, 1940)"]
+- [Aliații, "statele Coaliției Națiunilor Unite: Marea Britanie, URSS, SUA, China și altele"]
+- [război-fulger, "(Blitzkrieg) atac rapid cu tancuri și avioane, care copleșește adversarul"]
+- [capitulare necondiționată, "predare fără nicio condiție pusă de învins"]
+- [Dictatul de la Viena, "decizia Germaniei și Italiei (30 august 1940) prin care NV Transilvaniei a fost dat Ungariei"]
+- [despăgubiri de război, "bani sau bunuri pe care învinsul le plătește învingătorilor"]
+- [superputere, "stat cu putere militară și economică uriașă (după 1945: SUA și URSS)"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 3, lecția „Al Doilea Război Mondial”."
+- "[Battle of Moscow](https://en.wikipedia.org/wiki/Battle_of_Moscow) (Wikipedia): noroiul, frigul, aprovizionarea, trupele din Siberia; contraofensiva din 5 decembrie 1941."
+- "[Case Blue](https://en.wikipedia.org/wiki/Case_Blue) (Wikipedia): ținta ofensivei din 1942 erau câmpurile de petrol de la Maikop, Groznîi și Baku."
+- "[Operation Sea Lion](https://en.wikipedia.org/wiki/Operation_Sea_Lion) (Wikipedia): invazia a fost amânată în septembrie 1940 și nu a avut loc."
+- "[Battle of the Bulge](https://en.wikipedia.org/wiki/Battle_of_the_Bulge) (Wikipedia): Bastogne, armata lui Patton, rolul lui Montgomery pe flancul de nord."
+- "[Italian Campaign (World War II)](https://en.wikipedia.org/wiki/Italian_campaign_(World_War_II)) (Wikipedia): armistițiul din septembrie 1943, luptele până în mai 1945."
+- "[Michael I of Romania](https://en.wikipedia.org/wiki/Michael_I_of_Romania) (Wikipedia): născut în 1921; Ordinul Victoria și Legiunea de Merit."
+- "[Paris Peace Treaties, 1947](https://en.wikipedia.org/wiki/Paris_Peace_Treaties,_1947) (Wikipedia): semnate la 10 februarie 1947."
+linkuri_subsol:
+- [relatii-internationale.html, "Lecția anterioară: Relațiile internaționale. Agresiunea statelor totalitare"]
+- [arme-distrugere.html, "Lecția următoare: Noile mijloace de distrugere în masă"]
+intrebari:
+- {id: "hw-m1", at: aliante, sec: aliante, t: match, q: "Potrivește statul cu tabăra în care a luptat în 1942.", pairs: [["Japonia", "Axa"], ["Marea Britanie", "Aliații"], ["Italia", "Axa"], ["SUA", "Aliații"]], e: "Axa: Germania, Italia, Japonia. Aliații: Marea Britanie, URSS, SUA, China."}
+- {id: "hw-m2", at: europa, sec: europa, t: mcq, q: "Cum se numea planul de atac al Germaniei asupra URSS (22 iunie 1941)?", o: ["Barbarossa", "Overlord", "Torch"], a: 0, e: "Overlord = debarcarea din Normandia; Torch = debarcarea din Africa de Nord."}
+- {id: "hw-m3", at: europa, sec: europa, t: tf, q: "Debarcarea din Normandia a avut loc pe 6 iunie 1944.", a: true, e: "Operațiunea Overlord, „Ziua Z”."}
+- {id: "hw-m4", at: lumea, sec: lumea, t: mcq, q: "Ce eveniment a adus SUA în război?", o: ["atacul japonez de la Pearl Harbor", "invadarea Poloniei", "bătălia de la Stalingrad"], a: 0, e: "7 decembrie 1941."}
+- {id: "hw-m5", at: romania, sec: romania, t: mcq, q: "Cine l-a arestat pe mareșalul Antonescu la 23 august 1944?", o: ["regele Mihai I", "Hitler", "Stalin"], a: 0, e: "România a trecut apoi de partea Națiunilor Unite."}
+- {id: "hw-m6", at: pace, sec: pace, t: tf, q: "La Conferința de la Potsdam s-a hotărât înființarea tribunalului de la Nürnberg.", a: true, e: "Pentru judecarea criminalilor de război naziști."}
+- {id: "hw-1", at: final, sec: europa, t: mcq, q: "Care bătălie a marcat cotitura războiului pe frontul de Est?", o: ["Stalingrad", "Pearl Harbor", "El Alamein", "Midway"], a: 0, e: "După Stalingrad (1942–1943), sovieticii au preluat inițiativa strategică."}
+- {id: "hw-2", at: final, sec: lumea, t: match, q: "Potrivește bătălia cu frontul.", pairs: [["Midway", "Oceanul Pacific"], ["El Alamein", "Africa de Nord"], ["Kursk", "frontul de Est"], ["Normandia", "Europa de Vest"]], e: "Războiul s-a purtat pe mai multe continente."}
+- {id: "hw-3", at: final, sec: romania, t: mcq, q: "Prin Dictatul de la Viena (30 august 1940), România a pierdut:", o: ["nord-vestul Transilvaniei", "Basarabia", "Cadrilaterul", "Dobrogea de nord"], a: 0, e: "Basarabia a fost cedată URSS în iunie 1940, Cadrilaterul Bulgariei în septembrie 1940."}
+- {id: "hw-4", at: final, sec: aliante, t: tf, q: "Pactul Tripartit a fost semnat de Germania, Italia și Japonia în 1940.", a: true, e: "În septembrie 1940."}
+- {id: "hw-5", at: final, sec: lumea, t: mcq, q: "Când a capitulat Japonia?", o: ["2 septembrie 1945", "8 mai 1945", "6 august 1945", "7 decembrie 1941"], a: 0, e: "8 mai: capitularea Germaniei; 6 august: Hiroshima; 7 decembrie 1941: Pearl Harbor."}
+- {id: "hw-6", at: final, sec: pace, t: tf, q: "Tratatul de pace din 1947 a restabilit granița României cu URSS de dinainte de 1940.", a: false, e: "Fals: granița cu URSS a rămas cea din 28 iunie 1940; doar Dictatul de la Viena a fost anulat."}
+- {id: "hw-7", at: final, sec: lumea, t: match, q: "Potrivește personalitatea cu fapta.", pairs: [["Winston Churchill", "prim-ministru britanic în război"], ["Gheorghi Jukov", "a cucerit Berlinul"], ["Dwight Eisenhower", "a condus debarcarea din Normandia"], ["Erwin Rommel", "comandantul Afrika Korps"]], e: "Personalitățile din lecție."}
+- {id: "hw-8", at: final, sec: europa, t: mcq, q: "Ce a făcut posibil războiul-fulger al Germaniei la începutul războiului?", o: ["tancuri rapide și avioane coordonate prin radio", "tranșeele", "flota de portavioane", "bomba atomică"], a: 0, e: "Blitzkrieg: tancuri, avioane și infanterie motorizată, legate prin radio."}

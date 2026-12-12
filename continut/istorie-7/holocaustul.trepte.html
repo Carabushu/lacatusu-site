@@ -1,0 +1,38 @@
+<style>#lab-trepte .cardsel{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}#lab-trepte ol.trepte{margin:8px 0;padding-left:1.6em}#lab-trepte ol.trepte li{margin:4px 0}</style>
+<div class="lab" id="lab-trepte">
+<h3>Laborator: treptele persecuției</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: pune treptele în ordine</button></div>
+<svg viewBox="0 0 600 368" role="img" aria-label="O scară care coboară, cu 6 trepte">
+<g class="st" data-i="0"><rect x="10" y="10" width="580" height="50" rx="8" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="26" y="45" font-size="28" font-weight="700" fill="currentColor" class="stt">1. ?</text></g>
+<g class="st" data-i="1"><rect x="50" y="68" width="540" height="50" rx="8" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="66" y="103" font-size="28" font-weight="700" fill="currentColor" class="stt">2. ?</text></g>
+<g class="st" data-i="2"><rect x="90" y="126" width="500" height="50" rx="8" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="106" y="161" font-size="28" font-weight="700" fill="currentColor" class="stt">3. ?</text></g>
+<g class="st" data-i="3"><rect x="130" y="184" width="460" height="50" rx="8" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="146" y="219" font-size="28" font-weight="700" fill="currentColor" class="stt">4. ?</text></g>
+<g class="st" data-i="4"><rect x="170" y="242" width="420" height="50" rx="8" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="186" y="277" font-size="28" font-weight="700" fill="currentColor" class="stt">5. ?</text></g>
+<g class="st" data-i="5"><rect x="210" y="300" width="380" height="50" rx="8" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="226" y="335" font-size="28" font-weight="700" fill="currentColor" class="stt">6. ?</text></g>
+</svg>
+<div class="cardsel"></div>
+<div class="out" aria-live="polite">Atinge o treaptă ca să afli ce a însemnat. Fiecare treaptă a pregătit-o pe următoarea: de aceea discriminarea trebuie oprită de la început.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Treptele sunt cele din schema manualului. În realitate, în unele locuri (de exemplu, în teritoriile din Est) deportarea și uciderea au venit aproape deodată.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-trepte'), out = lab.querySelector('.out'), S = [["identificare", "Evreii sunt numărați, înregistrați și marcați (de exemplu, cu steaua galbenă a lui David pe haine)."], ["excludere", "Legile de la Nürnberg (1935) le iau cetățenia germană; sunt dați afară din funcții publice, școli și multe profesii."], ["confiscarea bunurilor", "Magazinele, casele și averile evreilor sunt luate. După „Noaptea de cristal” (9–10 noiembrie 1938), persecuția devine sistematică."], ["ghetoizare", "Evreii sunt închiși în cartiere izolate, păzite (ghetouri), cu foarte puțină hrană."], ["deportare", "Sunt urcați în vagoane de marfă și duși în lagăre de concentrare și de exterminare."], ["exterminare", "Uciderea în masă: împușcări, camere de gazare. Aproximativ 6 milioane de evrei au fost uciși."]], START = "Atinge o treaptă ca să afli ce a însemnat. Fiecare treaptă a pregătit-o pe următoarea: de aceea discriminarea trebuie oprită de la început.";
+let mode = 'ex', next = 0, errs = 0, order = [];
+const box = lab.querySelector('.cardsel'), st = [...lab.querySelectorAll('.st')];
+const show = (i, on) => { st[i].querySelector('.stt').textContent = on ? `${i + 1}. ${S[i][0]}` : `${i + 1}. ?`; st[i].querySelector('rect').setAttribute('stroke', on ? 'var(--acc)' : 'var(--line)'); };
+const draw = () => { box.innerHTML = order.map(i => `<button data-i="${i}" ${mode === 'joc' && i < next ? 'disabled style="opacity:.45"' : ''}>${S[i][0]}</button>`).join('');
+  box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => pick(+b.dataset.i))); };
+const pick = i => {
+  if (mode === 'ex') { st.forEach((_, j) => show(j, j <= i)); out.innerHTML = `<b>Treapta ${i + 1}: ${S[i][0]}</b><br>${S[i][1]}`; return; }
+  if (i === next) { show(i, true); out.innerHTML = `<span style="color:var(--good)">✔ Treapta ${i + 1}: ${S[i][0]}.</span> ${S[i][1]}`; next++; draw();
+    if (next === S.length) out.innerHTML += `<br><b>Ai pus toate treptele în ordine, cu ${errs} ${errs === 1 ? 'greșeală' : 'greșeli'}.</b>`; }
+  else { errs++; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> „${S[i][0]}” nu e treapta ${next + 1}. Gândește-te: ce trebuia să se întâmple înainte?`; } };
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  next = 0; errs = 0;
+  if (mode === 'joc') { order = S.map((_, i) => i).sort(() => Math.random() - 0.5); st.forEach((_, j) => show(j, false)); out.innerHTML = 'Atinge treptele în ordinea în care au fost aplicate, de la prima la ultima.'; }
+  else { order = S.map((_, i) => i); st.forEach((_, j) => show(j, true)); out.innerHTML = START; }
+  draw(); }));
+order = S.map((_, i) => i); st.forEach((_, j) => show(j, true)); draw();
+}
+</script>

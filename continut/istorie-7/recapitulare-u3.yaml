@@ -1,0 +1,114 @@
+slug: recapitulare-u3
+titlu: "Recapitulare: Lumea în război"
+eticheta: "Istorie · Unitatea 3 · Recapitulare"
+intrebare: "Poți povesti în cinci minute drumul de la Pactul Briand-Kellogg la Hiroshima?"
+intro: "Aici strângi tot ce ai învățat în unitate: anii importanți, termenii, personalitățile, ce s-a întâmplat cu România. Apoi vezi cum arată testul de evaluare din manual și exersezi cu testele recapitulative cu notă."
+durata: cam 20 de minute
+descriere: "Recapitulare pentru Unitatea 3 de istorie, clasa a VII-a, Lumea în război: cronologie 1928–1947, termeni, personalități, România în Al Doilea Război Mondial, cum arată testul de evaluare și teste recapitulative cu notă."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O axă a timpului de la 1928 la 1947, cu un porumbel la început, o cască la mijloc și un nor în formă de ciupercă spre final">
+  <path d="M30 200 H370" stroke="#fff" stroke-width="5"/>
+  <g fill="#ffd166"><circle cx="50" cy="200" r="10"/><circle cx="350" cy="200" r="10"/><circle cx="170" cy="200" r="8"/><circle cx="290" cy="200" r="8"/></g>
+  <text x="50" y="240" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">1928</text>
+  <text x="170" y="240" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">1939</text>
+  <text x="290" y="240" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">1945</text>
+  <text x="350" y="275" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">1947</text>
+  <path d="M30 150 Q48 120 76 132 Q62 140 64 150Z" fill="#fff"/><circle cx="72" cy="130" r="5" fill="#fff"/>
+  <path d="M140 160 Q140 115 170 115 Q200 115 200 160Z" fill="#fff"/><path d="M132 160 H208" stroke="#fff" stroke-width="6"/>
+  <path d="M282 170 V140" stroke="#fff" stroke-width="10"/><ellipse cx="282" cy="125" rx="30" ry="20" fill="#fff"/>
+  </svg>
+ghiceste:
+  intrebare: "Care dintre aceste evenimente s-a petrecut **primul**?"
+  variante: "a) Pactul Tripartit · b) Acordul de la München · c) atacul de la Pearl Harbor"
+  raspuns: |
+    **b) Acordul de la München (1938).** Apoi Pactul Tripartit (1940) și Pearl Harbor (1941). Exersează anii pe axa de mai jos.
+sectiuni:
+- id: axa
+  titlu: "Anii de știut"
+  toc: Axa timpului
+  md: |
+    [[lab axa]]
+
+    Trei idei leagă toată unitatea:
+
+    :::chain
+    - **Pacea de după 1918 a fost slabă:** Societatea Națiunilor nu avea armată, iar democrațiile au cedat (conciliatorism) în fața statelor totalitare.
+    - **Războiul a fost total:** pe toate continentele, cu toată economia și știința implicate, cu civilii ca ținte.
+    - **Ideologiile ucigașe** au dus la crime fără precedent: Holocaustul.
+    :::
+- id: notiuni
+  titlu: "Tabelul noțiunilor"
+  toc: Noțiuni
+  md: |
+    | Lecția | Ce trebuie să știi | Termeni și nume |
+    |---|---|---|
+    | [Relațiile internaționale](relatii-internationale.html) | de la securitatea colectivă la agresiune | Societatea Națiunilor, **securitate colectivă**, Locarno, Briand-Kellogg, **revizionism**, **conciliatorism**, **Anschluss**, München, **Pactul Ribbentrop-Molotov**; Titulescu, Stresemann, Barthou |
+    | [Al Doilea Război Mondial](al-doilea-razboi.html) | taberele, fronturile, cotiturile, România, pacea | **Axa**, **Aliații**, **război-fulger**, Barbarossa, Stalingrad, Pearl Harbor, Midway, El Alamein, Overlord; Teheran, Yalta, Potsdam; Churchill, Jukov, Eisenhower, Montgomery |
+    | [Mijloacele de distrugere](arme-distrugere.html) | știința în slujba războiului | radar, avion cu reacție, **V1/V2**, T-34, portavion, Enigma, **Proiectul Manhattan**, Hiroshima, Nagasaki; Alan Turing, Oppenheimer |
+    | [Viața pe front și acasă](viata-in-razboi.html) | economia de război, viața civililor | **economie de război**, **raționalizare**, cartelă, **piață neagră**, **propagandă**, apărare civilă, rezistență |
+    | [Holocaustul](holocaustul.html) | de la antisemitism la exterminare | **antisemitism**, legile de la Nürnberg, Noaptea de cristal, **ghetou**, **deportare**, Auschwitz, Transnistria; Elie Wiesel, Anne Frank, Traian Popovici |
+- id: romania
+  titlu: "România, 1938–1947"
+  toc: România
+  md: |
+    | Anul | Ce s-a întâmplat |
+    |---|---|
+    | 1939 | Pactul Ribbentrop-Molotov: URSS își arată „interesul” pentru **Basarabia** |
+    | 1940 | România pierde **Basarabia** și **nordul Bucovinei** (URSS, iunie), **NV Transilvaniei** (Ungaria, Dictatul de la Viena, august), **Cadrilaterul** (Bulgaria, septembrie) |
+    | 1941 | **22 iunie**: România intră în război alături de Germania (**Ion Antonescu**); deportările evreilor în **Transnistria** |
+    | 1944 | **23 august**: regele **Mihai I** îl arestează pe Antonescu; România trece de partea **Națiunilor Unite** |
+    | 1947 | **10 februarie**: tratatul de pace de la Paris: NV Transilvaniei revine României; Basarabia și nordul Bucovinei rămân la URSS |
+- id: testul
+  titlu: "Cum arată testul din manual"
+  toc: Testul
+  md: |
+    Testul „Evaluare 3” din manual are cinci subiecte: **I.** patru afirmații adevărat/fals despre arme și bătălii; **II.** un simbol (steaua lui David) de completat cu măsuri luate de naziști împotriva evreilor; **III.** întrebări pe o sursă despre **războiul total**; **IV.** hărți ale Europei între 1933 și 1939: trei modificări teritoriale; **V.** argumente pro și contra unei afirmații. Plus 10 puncte din oficiu.
+
+    :::box Exemplu rezolvat: hărțile (subiectul IV)
+    **Cerința:** Comparați harta Europei de după Primul Război Mondial cu cea din 1939 și precizați trei modificări teritoriale.
+
+    **Un răspuns bun:** 1) **Austria** a fost anexată de Germania (**Anschluss**, martie 1938). 2) **Regiunea sudetă** din Cehoslovacia a trecut la Germania (**München**, septembrie 1938). 3) **Boemia și Moravia** au devenit protectorat german, iar **Slovacia** stat separat (martie 1939). (Alte variante corecte: remilitarizarea **Renaniei**, 1936; **Memel** luat de la Lituania, 1939.)
+    :::
+
+    :::box Exemplu rezolvat: pro și contra (subiectul V)
+    **Afirmația:** „Al Doilea Război Mondial a fost o consecință a crizei economice din anii 1929–1933.”
+
+    **Pro:** 1) Criza a adus la putere partide extremiste, ca naziștii în Germania (1933). 2) Ca să scape de șomaj, Germania, Italia și Japonia s-au reînarmat și au atacat alte state.
+
+    **Contra:** 1) Cauze mai vechi: Germania voia să anuleze **Tratatul de la Versailles**, încă din anii 1920. 2) Ideologia nazistă (spațiu vital, rasism) și decizia lui Hitler de a cuceri Estul, plus **conciliatorismul** democrațiilor și pactul cu URSS, au contat la fel de mult.
+    :::
+
+    Gata de antrenament? Dă un **[test recapitulativ cu notă](teste-u3.html)**: 10 întrebări, ca la școală, cu explicații la fiecare răspuns.
+pe_scurt:
+- "**1928** Briand-Kellogg · **1933** Japonia și Germania ies din SN · **1935** legile de la Nürnberg · **1936** Renania; războiul din Spania · **1938** Anschluss, München, Noaptea de cristal · **1939** pactul sovieto-german, atacul asupra Poloniei."
+- "**1940** Pactul Tripartit; pierderile României · **1941** Barbarossa, Pearl Harbor · **1942** Coaliția Națiunilor Unite; Midway, El Alamein, Stalingrad · **1944** Normandia; 23 August · **1945** capitulări; Hiroshima, Nagasaki · **1947** tratatele de pace."
+- "Război total: arme noi (radar, rachete, avioane cu reacție, bomba atomică), economie de război, raționalizare, propagandă, civilii ca ținte."
+- "Holocaustul: aproximativ 6 milioane de evrei uciși; romii; în România, deportările în Transnistria."
+greseli:
+- ["Al Doilea Război Mondial a început cu atacul de la Pearl Harbor.", "A început la 1 septembrie 1939, cu atacul Germaniei asupra Poloniei; Pearl Harbor a fost în decembrie 1941."]
+- ["România a fost toată perioada de partea Aliaților.", "Între 1941 și 1944 a luptat alături de Axă; după 23 august 1944, alături de Aliați."]
+- ["Pactul Tripartit și Coaliția Națiunilor Unite erau aliate.", "Erau taberele adverse: Axa (Pactul Tripartit) contra Aliaților (Coaliția Națiunilor Unite)."]
+glosar:
+- [Axa, "Germania, Italia, Japonia și aliații lor"]
+- [Aliații, "Coaliția Națiunilor Unite: Marea Britanie, URSS, SUA, China și altele"]
+- [război total, "război cu toate resursele unei țări, în care și civilii devin ținte"]
+- [Holocaust, "uciderea sistematică a evreilor Europei de către naziști și aliații lor"]
+- [conciliatorism, "cedarea în fața cererilor unui stat agresiv"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 3: axa timpului de la începutul unității și testul „Evaluare 3” (structura subiectelor)."
+- "Faptele verificate în afara manualului sunt trecute, cu sursele lor, la fiecare lecție din unitate."
+linkuri_subsol:
+- [holocaustul.html, "Lecția anterioară: Holocaustul"]
+- [teste-u3.html, "Teste recapitulative cu notă"]
+intrebari:
+- {id: "hx-m1", at: axa, sec: axa, t: mcq, q: "Care este ordinea corectă?", o: ["München → pactul sovieto-german → Pearl Harbor", "Pearl Harbor → München → pactul sovieto-german", "pactul sovieto-german → München → Pearl Harbor"], a: 0, e: "1938 → 1939 → 1941."}
+- {id: "hx-m2", at: notiuni, sec: notiuni, t: match, q: "Potrivește personalitatea cu lecția în care ai întâlnit-o.", pairs: [["Nicolae Titulescu", "relațiile internaționale"], ["Gheorghi Jukov", "fronturile de luptă"], ["Alan Turing", "spargerea codului Enigma"], ["Elie Wiesel", "Holocaustul"]], e: "Câte o personalitate din fiecare lecție."}
+- {id: "hx-m3", at: romania, sec: romania, t: tf, q: "România a pierdut în 1940 Basarabia, nordul Bucovinei, nord-vestul Transilvaniei și Cadrilaterul.", a: true, e: "În favoarea URSS, a Ungariei și a Bulgariei."}
+- {id: "hx-m4", at: testul, sec: testul, t: mcq, q: "Care dintre acestea este o modificare teritorială din Europa anilor 1938–1939?", o: ["anexarea Austriei de către Germania", "unirea Basarabiei cu România", "independența Poloniei", "anexarea Renaniei de către Franța"], a: 0, e: "Anschluss, martie 1938."}
+- {id: "hx-1", at: final, sec: axa, t: match, q: "Potrivește anul cu evenimentul.", pairs: [["1935", "legile de la Nürnberg"], ["1938", "Acordul de la München"], ["1940", "Pactul Tripartit"], ["1942", "Coaliția Națiunilor Unite"]], e: "Anii de pe axa de la începutul unității."}
+- {id: "hx-2", at: final, sec: notiuni, t: mcq, q: "Ce înseamnă „conciliatorism”?", o: ["cedarea în fața cererilor unui stat agresiv", "o alianță militară", "un tip de rachetă", "uciderea în masă"], a: 0, e: "Politica Marii Britanii și a Franței față de Hitler până în 1939."}
+- {id: "hx-3", at: final, sec: romania, t: tf, q: "România a intrat în Al Doilea Război Mondial la 22 iunie 1941, alături de Germania.", a: true, e: "Ca să elibereze Basarabia și nordul Bucovinei."}
+- {id: "hx-4", at: final, sec: notiuni, t: mcq, q: "Ce eveniment a încheiat războiul din Pacific?", o: ["capitularea Japoniei, după bombele atomice", "debarcarea din Normandia", "bătălia de la Stalingrad", "Pactul Briand-Kellogg"], a: 0, e: "2 septembrie 1945."}
+- {id: "hx-5", at: final, sec: notiuni, t: tf, q: "Raționalizarea înseamnă că alimentele se dădeau pe cartelă, în cantități fixe.", a: true, e: "O măsură a economiei de război."}
+- {id: "hx-6", at: final, sec: romania, t: mcq, q: "Ce a hotărât tratatul de pace din 1947 pentru România?", o: ["NV Transilvaniei revine României; Basarabia rămâne la URSS", "Basarabia revine României", "România pierde Transilvania", "România primește Cadrilaterul înapoi"], a: 0, e: "Dictatul de la Viena a fost anulat."}
+- {id: "hx-7", at: final, sec: notiuni, t: tf, q: "Victoriile SUA împotriva Japoniei s-au datorat piloților-sinucigași.", a: false, e: "Fals: piloții-sinucigași (kamikaze) erau japonezi; SUA au câștigat prin victoriile navale (Midway) și puterea economică."}

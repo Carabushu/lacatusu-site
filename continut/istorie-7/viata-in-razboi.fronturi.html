@@ -1,0 +1,37 @@
+<style>#lab-fronturi .zone{cursor:pointer}#lab-fronturi .zone:focus:not(:focus-visible){outline:none}#lab-fronturi .zone.sel>:first-child{stroke:#ffd166;stroke-width:5}#lab-fronturi .cardsel{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}</style>
+<div class="lab" id="lab-fronturi">
+<h3>Laborator: pe front sau acasă?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: sortează</button></div>
+<svg viewBox="0 0 600 150" role="img" aria-label="Două zone: Pe front și Frontul de acasă">
+<g class="zone" data-k="front"><rect x="10" y="10" width="285" height="130" rx="14" fill="#f2ebe3" stroke="#5b4636" stroke-width="3"/><text x="152" y="72" text-anchor="middle" font-size="44">🪖</text><text x="152" y="118" text-anchor="middle" font-size="24" font-weight="700" fill="#5b4636">Pe front</text></g>
+<g class="zone" data-k="acasa"><rect x="305" y="10" width="285" height="130" rx="14" fill="#e7f0f8" stroke="#0b4f8a" stroke-width="3"/><text x="447" y="72" text-anchor="middle" font-size="44">🏠</text><text x="447" y="118" text-anchor="middle" font-size="24" font-weight="700" fill="#0b4f8a">Frontul de acasă</text></g>
+</svg>
+<div class="cardsel"></div>
+<div class="out" aria-live="polite">Atinge o imagine din război ca să vezi unde se petrecea. Atinge o zonă ca să vezi tot ce ține de ea.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Simplificat: în războiul total, bombele cădeau și peste orașe, așa că „acasă” devenise și el un fel de front.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-fronturi'), out = lab.querySelector('.out'), T = {"mars": ["marșuri și operațiuni de luptă", "front", "Viața soldaților semăna cu cea din Primul Război Mondial."], "regulament": ["regulamentele militare", "front", "Voluntari sau mobilizați, toți le respectau."], "prizonier": ["prizonierii de război", "front", "Mulți soldați au ajuns prizonieri."], "fotograf": ["fotografii de război", "front", "Ei însoțeau trupele; de exemplu, Joe Rosenthal la Iwo Jima."], "cartela": ["cartelele de alimente", "acasa", "Raționalizarea: fiecare primea o cantitate fixă, ca să nu se irosească mâncarea."], "gradina": ["„grădinile victoriei”", "acasa", "Peluze și parcuri transformate în grădini de legume."], "colectare": ["colectarea fierului vechi", "acasa", "Copiii strângeau metal, hârtie, anvelope pentru reciclare."], "salopeta": ["femeia în salopetă", "acasa", "Femeile lucrau în fabricile de armament, în birouri și baze militare."], "piata": ["piața neagră", "acasa", "Produse fără cartelă, la prețuri uriașe."], "adapost": ["adăposturi și măști de gaze", "acasa", "Apărarea civilă îi învăța pe oameni să se ferească de bombardamente."], "evacuare": ["evacuarea copiilor", "acasa", "În Marea Britanie, copiii din orașe au fost mutați la țară, începând cu 1 septembrie 1939."]}, Z = {"front": "Pe front", "acasa": "Frontul de acasă"}, START = "Atinge o imagine din război ca să vezi unde se petrecea. Atinge o zonă ca să vezi tot ce ține de ea.";
+let mode = 'ex', cur = null, done = new Set(), first = new Set(), score = 0;
+const box = lab.querySelector('.cardsel');
+const draw = () => { box.innerHTML = Object.keys(T).map(k => `<button data-t="${k}" aria-pressed="${k === cur}" ${done.has(k) ? 'disabled style="opacity:.45"' : ''}>${T[k][0]}</button>`).join('');
+  box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => pick(b.dataset.t))); };
+const hl = z => lab.querySelectorAll('.zone').forEach(g => g.classList.toggle('sel', g.dataset.k === z));
+const pick = k => { cur = k; draw();
+  if (mode === 'ex') { hl(T[k][1]); out.innerHTML = `<b>${T[k][0]}</b> → <b>${Z[T[k][1]]}</b>. ${T[k][2]}`; }
+  else { hl(null); out.innerHTML = `Ai ales <b>${T[k][0]}</b>. Acum atinge zona potrivită din desen.`; } };
+const drop = z => { if (mode === 'ex') { hl(z); const ks = Object.keys(T).filter(k => T[k][1] === z); out.innerHTML = `<b>${Z[z]}:</b> ${ks.map(k => T[k][0]).join('; ')}.`; return; }
+  if (!cur) { out.innerHTML = 'Alege întâi un termen de pe butoane, apoi atinge zona.'; return; }
+  if (T[cur][1] === z) { if (!first.has(cur)) score++; done.add(cur); out.innerHTML = `<span style="color:var(--good)">✔ Corect:</span> <b>${T[cur][0]}</b> → ${Z[z]}. ${T[cur][2]}`; cur = null; hl(z); draw();
+    if (done.size === Object.keys(T).length) out.innerHTML += `<br><b>Gata: ${score} din ${done.size} din prima încercare.</b>`; }
+  else { first.add(cur); out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${T[cur][0]}</b> nu merge la „${Z[z]}”. Mai încearcă.`; } };
+lab.querySelectorAll('.zone').forEach(g => { g.setAttribute('tabindex', '0'); g.setAttribute('role', 'button'); g.setAttribute('aria-label', Z[g.dataset.k]);
+  g.addEventListener('click', () => drop(g.dataset.k)); g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); drop(g.dataset.k); } }); });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  cur = null; done = new Set(); first = new Set(); score = 0; hl(null); draw();
+  out.innerHTML = mode === 'joc' ? 'Alege un termen, apoi atinge zona în care se potrivește. Fă-i pe toți!' : START; }));
+draw();
+}
+</script>

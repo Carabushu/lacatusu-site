@@ -1,0 +1,37 @@
+<style>#lab-balanta .zone{cursor:pointer}#lab-balanta .zone:focus:not(:focus-visible){outline:none}#lab-balanta .zone.sel>:first-child{stroke:#ffd166;stroke-width:5}#lab-balanta .cardsel{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}</style>
+<div class="lab" id="lab-balanta">
+<h3>Laborator: spre pace sau spre război?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: sortează evenimentele</button></div>
+<svg viewBox="0 0 600 150" role="img" aria-label="Două zone: Spre pace și Spre război">
+<g class="zone" data-k="pace"><rect x="10" y="10" width="285" height="130" rx="14" fill="#e9f5ec" stroke="#1d7a3a" stroke-width="3"/><text x="152" y="72" text-anchor="middle" font-size="44">🕊️</text><text x="152" y="118" text-anchor="middle" font-size="24" font-weight="700" fill="#1d7a3a">Spre pace</text></g>
+<g class="zone" data-k="razboi"><rect x="305" y="10" width="285" height="130" rx="14" fill="#fbeaea" stroke="#9b1c1c" stroke-width="3"/><text x="447" y="72" text-anchor="middle" font-size="44">⚔️</text><text x="447" y="118" text-anchor="middle" font-size="24" font-weight="700" fill="#9b1c1c">Spre război</text></g>
+</svg>
+<div class="cardsel"></div>
+<div class="out" aria-live="polite">Atinge un eveniment ca să vezi dacă a apropiat lumea de pace sau de război. Atinge o zonă ca să vezi toate evenimentele ei.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Simplificat: unii au crezut în 1938 că München aduce pacea. Istoricii văd azi în el un pas spre război.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-balanta'), out = lab.querySelector('.out'), T = {"locarno": ["1925: Tratatul de la Locarno", "pace", "Germania își recunoaște granița cu Franța și Belgia: începe reconcilierea franco-germană."], "sn26": ["1926: Germania intră în Societatea Națiunilor", "pace", "Germania învinsă e primită în organizația păcii."], "bk": ["1928: Pactul Briand-Kellogg", "pace", "Statele semnatare renunță la război ca mijloc de politică externă: apogeul securității colective."], "manciuria": ["1931: Japonia ocupă Manciuria", "razboi", "Prima mare criză a Societății Națiunilor: agresorul nu e oprit."], "iesire": ["1933: Japonia și Germania ies din Societatea Națiunilor", "razboi", "Statele revizioniste nu mai acceptă regulile comune."], "balcanica": ["1934: Înțelegerea Balcanică", "pace", "România, Iugoslavia, Grecia și Turcia își apără împreună granițele."], "serviciu": ["1935: Germania reintroduce serviciul militar obligatoriu", "razboi", "Încălcare directă a Tratatului de la Versailles."], "etiopia": ["1935–1936: Italia ocupă Etiopia", "razboi", "Mussolini vrea colonii; Societatea Națiunilor nu reușește să-l oprească."], "renania": ["1936: remilitarizarea Renaniei", "razboi", "Trupe germane intră în zona care trebuia să rămână fără armată."], "munchen": ["1938: Acordul de la München", "razboi", "Marea Britanie și Franța îi cedează lui Hitler regiunea sudetă, sperând să-l liniștească. Conciliatorismul l-a încurajat să ceară și mai mult."], "pact": ["1939: Pactul Ribbentrop-Molotov", "razboi", "Hitler și Stalin își împart Europa de Est printr-un protocol secret. După o săptămână, Germania atacă Polonia."]}, Z = {"pace": "Spre pace", "razboi": "Spre război"}, START = "Atinge un eveniment ca să vezi dacă a apropiat lumea de pace sau de război. Atinge o zonă ca să vezi toate evenimentele ei.";
+let mode = 'ex', cur = null, done = new Set(), first = new Set(), score = 0;
+const box = lab.querySelector('.cardsel');
+const draw = () => { box.innerHTML = Object.keys(T).map(k => `<button data-t="${k}" aria-pressed="${k === cur}" ${done.has(k) ? 'disabled style="opacity:.45"' : ''}>${T[k][0]}</button>`).join('');
+  box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => pick(b.dataset.t))); };
+const hl = z => lab.querySelectorAll('.zone').forEach(g => g.classList.toggle('sel', g.dataset.k === z));
+const pick = k => { cur = k; draw();
+  if (mode === 'ex') { hl(T[k][1]); out.innerHTML = `<b>${T[k][0]}</b> → <b>${Z[T[k][1]]}</b>. ${T[k][2]}`; }
+  else { hl(null); out.innerHTML = `Ai ales <b>${T[k][0]}</b>. Acum atinge zona potrivită din desen.`; } };
+const drop = z => { if (mode === 'ex') { hl(z); const ks = Object.keys(T).filter(k => T[k][1] === z); out.innerHTML = `<b>${Z[z]}:</b> ${ks.map(k => T[k][0]).join('; ')}.`; return; }
+  if (!cur) { out.innerHTML = 'Alege întâi un termen de pe butoane, apoi atinge zona.'; return; }
+  if (T[cur][1] === z) { if (!first.has(cur)) score++; done.add(cur); out.innerHTML = `<span style="color:var(--good)">✔ Corect:</span> <b>${T[cur][0]}</b> → ${Z[z]}. ${T[cur][2]}`; cur = null; hl(z); draw();
+    if (done.size === Object.keys(T).length) out.innerHTML += `<br><b>Gata: ${score} din ${done.size} din prima încercare.</b>`; }
+  else { first.add(cur); out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${T[cur][0]}</b> nu merge la „${Z[z]}”. Mai încearcă.`; } };
+lab.querySelectorAll('.zone').forEach(g => { g.setAttribute('tabindex', '0'); g.setAttribute('role', 'button'); g.setAttribute('aria-label', Z[g.dataset.k]);
+  g.addEventListener('click', () => drop(g.dataset.k)); g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); drop(g.dataset.k); } }); });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  cur = null; done = new Set(); first = new Set(); score = 0; hl(null); draw();
+  out.innerHTML = mode === 'joc' ? 'Alege un termen, apoi atinge zona în care se potrivește. Fă-i pe toți!' : START; }));
+draw();
+}
+</script>

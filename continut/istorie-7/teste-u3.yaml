@@ -1,0 +1,153 @@
+# Banca testelor recapitulative pentru Istorie 7, Unitatea 3 (Lumea în război). Model: continut/MODEL-teste.yaml
+# Id-urile (prefix ri3-, ca să nu se ciocnească cu r3-/rc3- de la biologie și chimie) nu se schimbă niciodată.
+# Tipurile urmează testul „Evaluare 3” din manual (adevărat/fals, măsuri antievreiești, sursă despre războiul total, hărți, pro/contra), rescrise.
+unitate: 3
+timp: 30
+nr_teste: 10
+intrebari:
+
+# ---------- I. Alege varianta corectă (mcq) ----------
+- {id: ri3-a01, t: mcq, lectie: relatii-internationale, sec: securitate, q: "Societatea Națiunilor se baza pe principiul:", o: ["securității colective", "spațiului vital", "partidului unic", "războiului-fulger"], a: 0, e: "Statele urmau să-l sancționeze împreună pe agresor."}
+- {id: ri3-a02, t: mcq, lectie: relatii-internationale, sec: securitate, q: "Prin Pactul Briand-Kellogg (1928), statele semnatare:", o: ["renunțau la război ca instrument de politică externă", "formau Axa", "împărțeau Polonia", "ieșeau din Societatea Națiunilor"], a: 0, e: "Apogeul politicii de securitate colectivă."}
+- {id: ri3-a03, t: mcq, lectie: relatii-internationale, sec: agresiune, q: "În 1931, Japonia a ocupat:", o: ["Manciuria", "Etiopia", "Albania", "Austria"], a: 0, e: "Provincie a Chinei; prima mare criză a Societății Națiunilor."}
+- {id: ri3-a04, t: mcq, lectie: relatii-internationale, sec: agresiune, q: "Anschluss înseamnă:", o: ["anexarea Austriei de către Germania", "remilitarizarea Renaniei", "ocuparea Etiopiei", "pactul germano-sovietic"], a: 0, e: "Martie 1938."}
+- {id: ri3-a05, t: mcq, lectie: relatii-internationale, sec: pact, q: "Pactul Ribbentrop-Molotov a fost semnat între:", o: ["Germania și URSS", "Germania și Italia", "Marea Britanie și Franța", "SUA și URSS"], a: 0, e: "23 august 1939, cu un protocol adițional secret."}
+- {id: ri3-a06, t: mcq, lectie: relatii-internationale, sec: romania, q: "Nicolae Titulescu a fost ales de două ori președinte al:", o: ["Adunării Generale a Societății Națiunilor", "Consiliului de Miniștri al Germaniei", "Congresului SUA", "Tribunalului de la Nürnberg"], a: 0, e: "În 1930 și 1931; a fost supranumit „Ministrul Europei”."}
+- {id: ri3-a07, t: mcq, lectie: al-doilea-razboi, sec: europa, q: "Al Doilea Război Mondial a început cu atacul Germaniei asupra:", o: ["Poloniei", "Franței", "URSS", "Marii Britanii"], a: 0, e: "1 septembrie 1939."}
+- {id: ri3-a08, t: mcq, lectie: al-doilea-razboi, sec: aliante, q: "Pactul Tripartit (1940) a fost semnat de:", o: ["Germania, Italia și Japonia", "Marea Britanie, SUA și URSS", "România, Iugoslavia și Cehoslovacia", "Germania, URSS și Polonia"], a: 0, e: "Axa."}
+- {id: ri3-a09, t: mcq, lectie: al-doilea-razboi, sec: europa, q: "Operațiunea Barbarossa a fost:", o: ["atacul Germaniei asupra URSS", "debarcarea din Normandia", "evacuarea de la Dunkerque", "debarcarea din Africa de Nord"], a: 0, e: "22 iunie 1941."}
+- {id: ri3-a10, t: mcq, lectie: al-doilea-razboi, sec: lumea, q: "Cotitura războiului din Pacific a fost bătălia de la:", o: ["Midway", "Kursk", "El Alamein", "Stalingrad"], a: 0, e: "Iunie 1942, victoria navală americană."}
+- {id: ri3-a11, t: mcq, lectie: al-doilea-razboi, sec: romania, q: "La 23 august 1944, România:", o: ["a trecut de partea Națiunilor Unite", "a intrat în război alături de Germania", "a pierdut Basarabia", "a semnat Pactul Tripartit"], a: 0, e: "Regele Mihai I l-a arestat pe mareșalul Antonescu."}
+- {id: ri3-a12, t: mcq, lectie: al-doilea-razboi, sec: pace, q: "Tribunalul de la Nürnberg a fost hotărât la Conferința de la:", o: ["Potsdam", "Locarno", "München", "Teheran"], a: 0, e: "17 iulie – 2 august 1945."}
+- {id: ri3-a13, t: mcq, lectie: al-doilea-razboi, sec: lumea, q: "Generalul american care a coordonat debarcarea din Normandia a fost:", o: ["Dwight Eisenhower", "Gheorghi Jukov", "Erwin Rommel", "Bernard Montgomery"], a: 0, e: "Montgomery a colaborat cu el la planuri."}
+- {id: ri3-a14, t: mcq, lectie: arme-distrugere, sec: arme, q: "Primul stat care a realizat avioane cu reacție și rachete V1 și V2 a fost:", o: ["Germania", "SUA", "Japonia", "URSS"], a: 0, e: "Rachetele au fost lansate asupra Londrei și Anversului."}
+- {id: ri3-a15, t: mcq, lectie: arme-distrugere, sec: atomica, q: "Primele bombe atomice au fost aruncate asupra orașelor:", o: ["Hiroshima și Nagasaki", "Tokyo și Osaka", "Berlin și Dresda", "Londra și Coventry"], a: 0, e: "6 și 9 august 1945."}
+- {id: ri3-a16, t: mcq, lectie: arme-distrugere, sec: coduri, q: "Codul mașinii germane Enigma a fost spart la Bletchley Park cu contribuția majoră a lui:", o: ["Alan Turing", "Robert Oppenheimer", "Winston Churchill", "Nikola Tesla"], a: 0, e: "Matematicianul britanic, părintele informaticii moderne."}
+- {id: ri3-a17, t: mcq, lectie: viata-in-razboi, sec: acasa, q: "Prin raționalizare se înțelege:", o: ["distribuirea alimentelor în cantități fixe, pe cartelă", "comerțul ilegal", "mutarea copiilor la țară", "confiscarea armelor"], a: 0, e: "Ca să nu se irosească alimentele."}
+- {id: ri3-a18, t: mcq, lectie: viata-in-razboi, sec: informare, q: "Cea mai importantă sursă de informare a oamenilor în timpul războiului a fost:", o: ["radioul", "televiziunea", "cinematograful", "telefonul"], a: 0, e: "În țările ocupate, oamenii ascultau în secret BBC."}
+- {id: ri3-a19, t: mcq, lectie: holocaustul, sec: antisemitism, q: "Prin legile de la Nürnberg (1935), evreii din Germania:", o: ["au pierdut cetățenia germană", "au primit pământ", "au fost scutiți de impozite", "au primit drept de vot"], a: 0, e: "Primul mare pas legal al persecuției."}
+- {id: ri3-a20, t: mcq, lectie: holocaustul, sec: lagare, q: "Cel mai mare lagăr de concentrare și exterminare nazist a fost:", o: ["Auschwitz-Birkenau", "Bogdanovka", "Peciora", "Theresienstadt"], a: 0, e: "Peste 1,1 milioane de victime."}
+- {id: ri3-a21, t: mcq, lectie: holocaustul, sec: romania, q: "Primarul Cernăuților care a salvat de la deportare aproape 20 000 de evrei a fost:", o: ["Traian Popovici", "Ion Antonescu", "Nicolae Titulescu", "Elie Wiesel"], a: 0, e: "A primit titlul „Drept între Popoare”."}
+- {id: ri3-a22, t: mcq, lectie: holocaustul, sec: lagare, q: "Ziua Internațională de Comemorare a Victimelor Holocaustului este:", o: ["27 ianuarie", "9 octombrie", "23 august", "1 septembrie"], a: 0, e: "Ziua eliberării lagărului Auschwitz; în România, ziua națională este 9 octombrie."}
+
+# ---------- II. Adevărat / fals (tf) ----------
+- {id: ri3-b01, t: tf, lectie: relatii-internationale, sec: securitate, q: "SUA au fost membru fondator al Societății Națiunilor.", a: false, e: "Corect: SUA au refuzat să intre în Societatea Națiunilor."}
+- {id: ri3-b02, t: tf, lectie: relatii-internationale, sec: agresiune, q: "Marea Britanie și Franța au adoptat față de Hitler o atitudine conciliatoristă.", a: true, e: "Au cedat, de exemplu la München (1938)."}
+- {id: ri3-b03, t: tf, lectie: relatii-internationale, sec: romania, q: "Mica Înțelegere era o alianță a României cu Cehoslovacia și Iugoslavia.", a: true, e: "Îndreptată împotriva unui atac al Ungariei."}
+- {id: ri3-b04, t: tf, lectie: relatii-internationale, sec: agresiune, q: "În 1936, Germania a anexat Austria.", a: false, e: "Corect: în 1936 Germania a remilitarizat Renania; Austria a fost anexată în 1938."}
+- {id: ri3-b05, t: tf, lectie: arme-distrugere, sec: arme, q: "În 1940, superioritatea aviației britanice a fost ajutată de folosirea radarului.", a: true, e: "Afirmație din testul manualului: radarul a ajutat Anglia în Bătălia Angliei."}
+- {id: ri3-b06, t: tf, lectie: al-doilea-razboi, sec: lumea, q: "Victoriile obținute de SUA împotriva Japoniei s-au datorat piloților-sinucigași.", a: false, e: "Corect: piloții-sinucigași (kamikaze) erau japonezi; SUA au câștigat prin victorii navale, ca la Midway."}
+- {id: ri3-b07, t: tf, lectie: arme-distrugere, sec: arme, q: "Rachetele germane V1 și V2 au fost folosite pentru bombardarea Londrei.", a: true, e: "Și a Anversului, în 1944–1945."}
+- {id: ri3-b08, t: tf, lectie: al-doilea-razboi, sec: aliante, q: "URSS a luptat alături de Aliați încă din septembrie 1939.", a: false, e: "Corect: până în iunie 1941, URSS a fost legată de Germania prin pactul din 1939; a trecut de partea Aliaților după ce a fost atacată."}
+- {id: ri3-b09, t: tf, lectie: al-doilea-razboi, sec: europa, q: "Germania a semnat capitularea necondiționată pe 7 și 8 mai 1945.", a: true, e: "Războiul din Europa s-a încheiat."}
+- {id: ri3-b10, t: tf, lectie: al-doilea-razboi, sec: romania, q: "Prin Dictatul de la Viena, România a pierdut Cadrilaterul.", a: false, e: "Corect: prin Dictatul de la Viena România a pierdut nord-vestul Transilvaniei; Cadrilaterul a fost cedat Bulgariei."}
+- {id: ri3-b11, t: tf, lectie: al-doilea-razboi, sec: pace, q: "Tratatele de pace de la Paris au fost semnate în februarie 1947.", a: true, e: "Cu Italia, România, Ungaria, Bulgaria și Finlanda."}
+- {id: ri3-b12, t: tf, lectie: arme-distrugere, sec: atomica, q: "Bomba atomică a fost construită în cadrul Proiectului Manhattan, în SUA.", a: true, e: "Condus științific de J. Robert Oppenheimer."}
+- {id: ri3-b13, t: tf, lectie: viata-in-razboi, sec: femeile, q: "În timpul războiului, femeile au lucrat în fabricile de armament.", a: true, e: "Femeia în salopetă a devenit imaginea războiului."}
+- {id: ri3-b14, t: tf, lectie: viata-in-razboi, sec: acasa, q: "Pe piața neagră, produsele se vindeau la prețuri mici, stabilite de stat.", a: false, e: "Corect: pe piața neagră se vindeau produse fără cartelă, la prețuri exorbitante."}
+- {id: ri3-b15, t: tf, lectie: holocaustul, sec: antisemitism, q: "„Noaptea de cristal” a fost un val de violențe împotriva evreilor, în noiembrie 1938.", a: true, e: "9–10 noiembrie 1938."}
+- {id: ri3-b16, t: tf, lectie: holocaustul, sec: romania, q: "Evreii din Basarabia și nordul Bucovinei au fost deportați în Transnistria din ordinul mareșalului Ion Antonescu.", a: true, e: "Zeci de mii au murit de foame, frig, boli sau au fost uciși."}
+- {id: ri3-b17, t: tf, lectie: holocaustul, sec: nurnberg, q: "Procesul de la Nürnberg i-a judecat pe liderii Aliaților.", a: false, e: "Corect: la Nürnberg au fost judecați principalii lideri ai Germaniei naziste."}
+
+# ---------- III. Completează (fill) ----------
+- {id: ri3-c01, t: fill, lectie: relatii-internationale, sec: pact, q: "Pactul de neagresiune dintre Germania și ___ a fost semnat la 23 august 1939 și avea un protocol ___.", a: [URSS, secret], o: [URSS, secret, Italia, public], e: "Pactul Ribbentrop-Molotov, cu protocolul adițional secret."}
+- {id: ri3-c02, t: fill, lectie: relatii-internationale, sec: agresiune, q: "În 1935, Italia a atacat ___, iar în 1938 Germania a anexat ___.", a: [Etiopia, Austria], o: [Etiopia, Austria, Manciuria, Polonia], e: "Etiopia (1935–1936); Anschluss (1938)."}
+- {id: ri3-c03, t: fill, lectie: al-doilea-razboi, sec: lumea, q: "La 7 decembrie 1941, ___ a atacat flota americană de la ___.", a: [Japonia, Pearl Harbor], o: [Japonia, Pearl Harbor, Germania, Midway], e: "Atacul a adus SUA în război."}
+- {id: ri3-c04, t: fill, lectie: al-doilea-razboi, sec: europa, q: "Debarcarea Aliaților în Normandia s-a numit Operațiunea ___ și a avut loc în anul ___.", a: [Overlord, "1944"], o: [Overlord, "1944", Barbarossa, "1942"], e: "6 iunie 1944, „Ziua Z”."}
+- {id: ri3-c05, t: fill, lectie: al-doilea-razboi, sec: romania, q: "La 23 august 1944, regele ___ l-a arestat pe mareșalul ___.", a: [Mihai I, Ion Antonescu], o: [Mihai I, Ion Antonescu, Carol al II-lea, Nicolae Titulescu], e: "România a trecut de partea Națiunilor Unite."}
+- {id: ri3-c06, t: fill, lectie: viata-in-razboi, sec: acasa, q: "Alimentele se distribuiau pe ___, iar produsele fără ștampilă se cumpărau de pe piața ___.", a: [cartelă, neagră], o: [cartelă, neagră, bursă, liberă], e: "Raționalizarea și piața neagră."}
+- {id: ri3-c07, t: fill, lectie: holocaustul, sec: antisemitism, q: "Legile de la ___ (1935) le-au anulat evreilor cetățenia, iar în noiembrie 1938 a avut loc „Noaptea de ___”.", a: [Nürnberg, cristal], o: [Nürnberg, cristal, München, foc], e: "Pași spre persecutarea sistematică."}
+- {id: ri3-c08, t: fill, lectie: arme-distrugere, sec: atomica, q: "Bombele atomice au fost aruncate în august 1945 asupra orașelor ___ și ___.", a: [Hiroshima, Nagasaki], o: [Hiroshima, Nagasaki, Tokyo, Dresda], e: "6 și 9 august 1945."}
+
+# ---------- IV. Asociere (match) ----------
+- {id: ri3-d01, t: match, lectie: al-doilea-razboi, sec: lumea, q: "Asociază personalitatea cu fapta ei.", coloane: [Personalitatea, Fapta], pairs: [[Winston Churchill, șeful guvernului britanic în război], [Gheorghi Jukov, a comandat cucerirea Berlinului], [Erwin Rommel, comandantul Afrika Korps], [Alan Turing, spargerea codului Enigma]], extra: [a construit bomba atomică germană], e: "Germania nu a reușit să construiască bomba atomică."}
+- {id: ri3-d02, t: match, lectie: al-doilea-razboi, sec: pace, q: "Asociază conferința cu anul.", coloane: [Conferința, Anul], pairs: [[Teheran, "1943"], [Yalta, "1945 (februarie)"], [Conferința de Pace de la Paris, "1946"]], extra: ["1925"], e: "1925 este anul Tratatului de la Locarno."}
+- {id: ri3-d03, t: match, lectie: al-doilea-razboi, sec: romania, q: "Asociază teritoriul pierdut de România în 1940 cu statul care l-a primit.", coloane: [Teritoriul, Statul], pairs: [[Basarabia, URSS], [nord-vestul Transilvaniei, Ungaria], [Cadrilaterul, Bulgaria]], extra: [Italia], e: "URSS (iunie), Ungaria (Dictatul de la Viena, august), Bulgaria (septembrie 1940)."}
+- {id: ri3-d04, t: match, lectie: arme-distrugere, sec: arme, q: "Asociază invenția cu rolul ei în război.", coloane: [Invenția, Rolul], pairs: [[radarul, descoperea avioanele de la distanță], [portavionul, aeroport plutitor în Pacific], [racheta V2, lovea Londra fără pilot], [Enigma, cripta mesajele germane]], extra: [tranșeele], e: "Tranșeele țin mai ales de Primul Război Mondial."}
+- {id: ri3-d05, t: match, lectie: relatii-internationale, sec: agresiune, q: "Asociază anul cu evenimentul.", coloane: [Anul, Evenimentul], pairs: [["1925", Tratatul de la Locarno], ["1931", Japonia ocupă Manciuria], ["1936", remilitarizarea Renaniei], ["1938", Acordul de la München]], extra: [Pactul Tripartit], e: "Pactul Tripartit este din 1940."}
+- {id: ri3-d06, t: match, lectie: holocaustul, sec: romania, q: "Asociază personalitatea cu fapta ei.", coloane: [Personalitatea, Fapta], pairs: [[Elie Wiesel, supraviețuitor din Sighet, Nobel pentru Pace 1986], [Traian Popovici, a salvat evrei din Cernăuți], [Anne Frank, jurnalul din ascunzătoare], [Benjamin Ferencz, procuror la procesele de la Nürnberg]], extra: [a condus Afrika Korps], e: "Afrika Korps l-a avut comandant pe Erwin Rommel."}
+- {id: ri3-d07, t: match, lectie: viata-in-razboi, sec: acasa, q: "Asociază termenul cu explicația.", coloane: [Termenul, Explicația], pairs: [[raționalizare, alimente în cantități fixe], [rechiziție, bunuri luate cu forța pentru armată], [propagandă, influențarea oamenilor prin presă și radio], [economie de război, toate resursele pentru armată]], extra: [alegeri libere], e: "Termenii din studiul de caz despre viața în război."}
+- {id: ri3-d08, t: match, lectie: holocaustul, sec: etape, q: "Asociază etapa persecuției cu un exemplu.", coloane: [Etapa, Exemplul], pairs: [[identificare, steaua lui David purtată pe haine], [excludere, legile de la Nürnberg], [ghetoizare, închiderea în cartiere păzite], [deportare, transportul în vagoane de marfă spre lagăre]], e: "Treptele din schema manualului."}
+
+# ---------- V. Aplicații ----------
+- id: ri3-e01
+  t: num
+  aplicatie: true
+  lectie: al-doilea-razboi
+  sec: lumea
+  q: "Al Doilea Război Mondial a început la 1 septembrie 1939 și s-a încheiat la 2 septembrie 1945. Câți ani a durat (rotunjit)?"
+  a: 6
+  u: ani
+  e: "1945 − 1939 = 6 ani."
+- id: ri3-e02
+  t: num
+  aplicatie: true
+  lectie: relatii-internationale
+  sec: securitate
+  q: "Pactul Briand-Kellogg, prin care statele renunțau la război, a fost semnat în 1928. După câți ani a început Al Doilea Război Mondial?"
+  a: 11
+  u: ani
+  e: "1939 − 1928 = 11 ani: promisiunea n-a avut cum să fie impusă."
+- id: ri3-e03
+  t: num
+  aplicatie: true
+  lectie: arme-distrugere
+  sec: orase
+  q: "La atacul asupra Ploieștiului (1 august 1943) au plecat 177 de bombardiere americane, iar 53 au fost distruse. Câte nu au fost distruse?"
+  a: 124
+  u: avioane
+  e: "177 − 53 = 124. Pierderile, aproape o treime, arată cât de puternică era apărarea rafinăriilor."
+- id: ri3-e04
+  t: mcq
+  aplicatie: true
+  lectie: arme-distrugere
+  sec: stiinta
+  q: "Citește sursa: „Ceea ce s-a întâmplat din septembrie 1939 până în august 1945 a fost un război total: geografic, pentru că nu a ocolit niciun continent; economic, pentru că cerea tuturor statelor un efort productiv fără precedent; [...] demografic, pentru că a implicat direct populația civilă.” Ce argument pentru caracterul total al războiului apare în sursă?"
+  o: ["a implicat direct populația civilă", "s-a purtat doar în Europa", "nu a afectat economia", "a durat câteva luni"]
+  a: 0
+  e: "Sursa dă argumentele: geografic (toate continentele), economic (efort fără precedent), demografic (civilii implicați)."
+- id: ri3-e05
+  t: mcq
+  aplicatie: true
+  lectie: relatii-internationale
+  sec: pact
+  q: "Citește sursa: „Art. 3. În legătură cu Europa de Sud-Est, partea sovietică atrage atenția asupra interesului său pentru Basarabia. Partea germană își declară completul dezinteres politic pentru aceste zone.” Ce stat era afectat direct de acest articol?"
+  o: ["România", "Polonia", "Finlanda", "Ungaria"]
+  a: 0
+  e: "Basarabia aparținea României; URSS a anexat-o în iunie 1940."
+- id: ri3-e06
+  t: fill
+  aplicatie: true
+  lectie: recapitulare-u3
+  sec: testul
+  q: "Trei modificări teritoriale din Europa anilor 1936–1939: remilitarizarea ___, anexarea ___ și ocuparea regiunii ___."
+  a: [Renaniei, Austriei, sudete]
+  o: [Renaniei, Austriei, sudete, Basarabiei, Alsaciei]
+  e: "Renania (1936), Austria (1938), regiunea sudetă (1938): ca la subiectul cu hărțile din testul manualului."
+- id: ri3-e07
+  t: mcq
+  aplicatie: true
+  lectie: holocaustul
+  sec: nurnberg
+  q: "Citește sursa: „Asasinarea la Paris a unui diplomat german provoacă violențele din «noaptea de cristal», urmate de persecutarea sistematică a evreilor: excluderea de la orice profesie, arestări și internarea în lagăre.” Care măsură împotriva evreilor apare în sursă?"
+  o: ["excluderea de la orice profesie", "dreptul la vot", "acordarea de pământ", "scutirea de armată"]
+  a: 0
+  e: "Sursa numește trei măsuri: excluderea de la profesii, arestările și internarea în lagăre."
+- id: ri3-e08
+  t: mcq
+  aplicatie: true
+  lectie: recapitulare-u3
+  sec: testul
+  q: "Afirmația: „Al Doilea Război Mondial a fost o consecință a crizei economice din 1929–1933.” Care dintre argumente este CONTRA acestei afirmații?"
+  o: ["Germania voia anularea Tratatului de la Versailles încă din anii 1920", "criza i-a ajutat pe naziști să ajungă la putere", "reînarmarea a fost folosită pentru reducerea șomajului", "criza a slăbit democrațiile"]
+  a: 0
+  e: "Celelalte trei sunt argumente PRO. Dorința de revizuire a Tratatului de la Versailles exista înainte de criză, deci arată că războiul avea și alte cauze."
+- id: ri3-e09
+  t: num
+  aplicatie: true
+  lectie: arme-distrugere
+  sec: atomica
+  q: "Tsutomu Yamaguchi a trăit bombardamentul de la Hiroshima (6 august 1945) și pe cel de la Nagasaki (9 august 1945). Câte zile au trecut între cele două bombe?"
+  a: 3
+  u: zile
+  e: "9 − 6 = 3 zile."

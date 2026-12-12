@@ -1,0 +1,42 @@
+<style>#lab-arsenal .zone{cursor:pointer}#lab-arsenal .zone:focus:not(:focus-visible){outline:none}#lab-arsenal.joc .hj{visibility:hidden}#lab-arsenal .zone.sel>:first-child{stroke:#ffd166;stroke-width:4}#lab-arsenal .zone.ok>:first-child{stroke:var(--good);stroke-width:4}</style>
+<div class="lab" id="lab-arsenal">
+<h3>Laborator: tehnica războiului</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: ghicește invenția</button></div>
+<svg viewBox="0 0 600 632" style="max-width:520px;margin:0 auto" role="img" aria-label="Invenții și arme din război, pe care le poți atinge">
+<g class="zone" data-k="radar" aria-label="Radarul"><rect x="8" y="8" width="584" height="70" rx="12" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="56" y="57" font-size="38" text-anchor="middle">📡</text><text x="104" y="54" font-size="30" font-weight="700" fill="currentColor">Radarul</text></g>
+<g class="zone" data-k="reactie" aria-label="Avionul cu reacție"><rect x="8" y="86" width="584" height="70" rx="12" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="56" y="135" font-size="38" text-anchor="middle">✈️</text><text x="104" y="132" font-size="30" font-weight="700" fill="currentColor">Avionul cu reacție</text></g>
+<g class="zone" data-k="v2" aria-label="Racheta V2"><rect x="8" y="164" width="584" height="70" rx="12" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="56" y="213" font-size="38" text-anchor="middle">🚀</text><text x="104" y="210" font-size="30" font-weight="700" fill="currentColor">Racheta V2</text></g>
+<g class="zone" data-k="tanc" aria-label="Tancul T-34"><rect x="8" y="242" width="584" height="70" rx="12" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="56" y="291" font-size="38" text-anchor="middle">🛡️</text><text x="104" y="288" font-size="30" font-weight="700" fill="currentColor">Tancul T-34</text></g>
+<g class="zone" data-k="portavion" aria-label="Portavionul"><rect x="8" y="320" width="584" height="70" rx="12" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="56" y="369" font-size="38" text-anchor="middle">🚢</text><text x="104" y="366" font-size="30" font-weight="700" fill="currentColor">Portavionul</text></g>
+<g class="zone" data-k="cod" aria-label="Spargerea codurilor"><rect x="8" y="398" width="584" height="70" rx="12" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="56" y="447" font-size="38" text-anchor="middle">🔐</text><text x="104" y="444" font-size="30" font-weight="700" fill="currentColor">Spargerea codurilor</text></g>
+<g class="zone" data-k="atom" aria-label="Bomba atomică"><rect x="8" y="476" width="584" height="70" rx="12" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="56" y="525" font-size="38" text-anchor="middle">☢️</text><text x="104" y="522" font-size="30" font-weight="700" fill="currentColor">Bomba atomică</text></g>
+<g class="zone" data-k="debarcare" aria-label="Porturile prefabricate"><rect x="8" y="554" width="584" height="70" rx="12" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="56" y="603" font-size="38" text-anchor="middle">⚓</text><text x="104" y="600" font-size="30" font-weight="700" fill="currentColor">Porturile prefabricate</text></g>
+</svg>
+<div class="out" aria-live="polite">Atinge o invenție ca să afli ce era și cum a schimbat războiul.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Emoticoanele sunt doar semne; fotografiile reale sunt în lecție.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-arsenal'), out = lab.querySelector('.out'), INFO = {"radar": ["Radarul", "Undele radio se lovesc de avioane și se întorc: așa vezi inamicul de departe. În 1940 i-a ajutat pe piloții britanici în Bătălia Angliei."], "reactie": ["Avionul cu reacție", "Germania a făcut primul zbor cu un avion cu reacție (1939); Messerschmitt Me 262 a fost primul avion de vânătoare cu reacție folosit în luptă."], "v2": ["Racheta V2", "Prima rachetă balistică (după V1, „bomba zburătoare”). Germania le-a lansat asupra Londrei și Anversului în 1944–1945."], "tanc": ["Tancul T-34", "Tancul sovietic considerat cel mai reușit al războiului: rapid, bine blindat, ușor de fabricat în număr mare."], "portavion": ["Portavionul", "O „insulă” plutitoare pentru avioane. În Pacific, bătăliile s-au dat între portavioane, ca la Midway (1942)."], "cod": ["Spargerea codurilor", "La Bletchley Park, Alan Turing și colegii lui au spart mesajele mașinii germane Enigma. Calculatorul Colossus (1944) a spart alt cod german, Lorenz."], "atom": ["Bomba atomică", "Proiectul Manhattan (SUA). Aruncată asupra orașelor Hiroshima (6 august 1945) și Nagasaki (9 august 1945)."], "debarcare": ["Porturile prefabricate", "Pentru debarcarea din Normandia, Aliații au adus porturi plutitoare făcute din bucăți (Mulberry) și tancuri adaptate („drăciile lui Hobart”)."]}, Q0 = [{"p": "Ce invenție i-a ajutat pe britanici să vadă din timp avioanele germane în 1940?", "k": ["radar"], "e": "Radarul."}, {"p": "Cu ce armă a bombardat Germania Londra de la distanță, fără pilot, în 1944–1945?", "k": ["v2"], "e": "Rachetele V1 și V2."}, {"p": "Ce armă a fost folosită la Hiroshima și Nagasaki?", "k": ["atom"], "e": "Bomba atomică, rezultatul Proiectului Manhattan."}, {"p": "Ce tanc e considerat cel mai eficient al războiului?", "k": ["tanc"], "e": "T-34-ul sovietic."}, {"p": "Ce navă a decis bătăliile din Pacific?", "k": ["portavion"], "e": "Portavionul."}, {"p": "Ce legătură are Alan Turing cu războiul?", "k": ["cod"], "e": "A ajutat la spargerea codului Enigma."}, {"p": "Ce a ajutat aprovizionarea trupelor debarcate în Normandia?", "k": ["debarcare"], "e": "Porturile prefabricate Mulberry și vehiculele adaptate."}, {"p": "Ce stat a construit primul avion cu reacție?", "k": ["reactie"], "e": "Germania (Heinkel He 178, 1939)."}], START = "Atinge o invenție ca să afli ce era și cum a schimbat războiul.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const zones = [...lab.querySelectorAll('.zone')];
+const mark = (k, c) => zones.forEach(z => { if (z.dataset.k === k) z.classList.toggle(c, true); });
+const clear = () => zones.forEach(z => z.classList.remove('ok', 'sel'));
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (!q.all || got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+zones.forEach(z => { z.setAttribute('tabindex', '0'); z.setAttribute('role', 'button'); if (!z.getAttribute('aria-label')) z.setAttribute('aria-label', INFO[z.dataset.k][0]);
+  z.addEventListener('click', () => tap(z)); z.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tap(z); } }); });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

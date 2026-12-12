@@ -1,0 +1,155 @@
+slug: viata-in-razboi
+titlu: "Studiu de caz: Viața pe front și în frontul de acasă"
+eticheta: "Istorie · Unitatea 3 · Lecția 4 din 5 (studiu de caz)"
+intrebare: "Ce ai fi pus în ghiozdan dacă ai fi fost un copil în 1940 și ai fi auzit sirena de alarmă?"
+intro: "Războiul nu s-a dus doar pe câmpul de luptă. Acasă, oamenii primeau mâncarea pe cartelă, coborau în adăposturi, strângeau fier vechi, iar femeile lucrau în fabricile de arme. Afli cum arăta viața de zi cu zi în timpul celui de-Al Doilea Război Mondial."
+durata: cam 20 de minute
+descriere: "Studiu de caz pentru clasa a VII-a: viața soldaților pe front și a civililor în frontul de acasă în Al Doilea Război Mondial: economia de război, cartele și raționalizare, piața neagră, reciclarea, femeile în fabrici, apărarea civilă, evacuarea copiilor, radioul și propaganda, ocupația și rezistența."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O cartelă de alimente cu taloane decupate, lângă un aparat de radio">
+  <rect x="50" y="90" width="190" height="230" rx="10" fill="#fff"/>
+  <path d="M70 130 H220" stroke="#7a4410" stroke-width="6"/>
+  <g fill="none" stroke="#7a4410" stroke-width="2.5" stroke-dasharray="6 5">
+  <rect x="70" y="155" width="65" height="45"/><rect x="155" y="155" width="65" height="45"/><rect x="70" y="215" width="65" height="45"/><rect x="155" y="215" width="65" height="45"/>
+  </g>
+  <path d="M155 215 h65 v45 h-65z" fill="#7a4410" opacity=".25"/>
+  <text x="145" y="300" fill="#7a4410" font-size="20" font-family="Georgia,serif" text-anchor="middle" font-weight="700">CARTELĂ</text>
+  <rect x="255" y="190" width="110" height="130" rx="18" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="4"/>
+  <circle cx="310" cy="240" r="30" fill="none" stroke="#fff" stroke-width="4"/>
+  <circle cx="310" cy="240" r="8" fill="#ffd166"/>
+  <path d="M275 295 H345" stroke="#fff" stroke-width="4"/>
+  <path d="M280 190 L320 140" stroke="#fff" stroke-width="3"/>
+  </svg>
+ghiceste:
+  intrebare: "În timpul războiului, în Marea Britanie și în SUA, oamenii erau rugați să păstreze chiar și grăsimea rămasă de la gătit. De ce?"
+  variante: "a) pentru săpun pentru soldați · b) pentru că din ea se putea obține glicerină, folosită la explozivi · c) ca să hrănească animalele"
+  raspuns: |
+    **b)** Din grăsimi se obține **glicerina**, iar din glicerină, **nitroglicerina**, un exploziv. Într-un **război total**, nimic nu se arunca: metalul, hârtia, cauciucul și chiar resturile din bucătărie deveneau materiale pentru front.
+sectiuni:
+- id: front
+  titlu: "Viața pe front"
+  toc: Pe front
+  md: |
+    Viața de zi cu zi a soldaților semăna mult cu cea din Primul Război Mondial. **Voluntari** sau **mobilizați**, toți respectau **regulamentele militare**, făceau **marșuri** lungi și luptau. Mulți au ajuns **prizonieri de război**.
+
+    **Jurnaliștii** și **fotografii de război** însoțeau trupele. Imaginile lor au devenit **documente** despre suferința soldaților și a civililor.
+
+    [[fig iwo-jima.webp | Șase soldați americani ridică un steag pe vârful unui deal plin de moloz | Soldați americani ridică steagul pe Insula Iwo Jima, 23 februarie 1945. Foto: Joe Rosenthal (Associated Press), domeniu public, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Raising_the_Flag_on_Iwo_Jima,_larger_-_edit1.jpg).]]
+
+    Fotografia lui **Joe Rosenthal** de la Iwo Jima a devenit una dintre cele mai cunoscute imagini ale războiului și a primit Premiul Pulitzer.
+- id: acasa
+  titlu: "Frontul de acasă: economia de război"
+  toc: Acasă
+  md: |
+    Statele au trecut la **economia de război**: toate resursele țării (fabrici, materii prime, oameni) erau folosite pentru armată. Pentru civili, asta a însemnat:
+
+    :::cards
+    **Cartele** fiecare primea doar o anumită cantitate de alimente (**raționalizare**), ca să nu se irosească nimic.
+    **Piața neagră** produse vândute „pe sub mână”, fără cartelă, la prețuri uriașe.
+    **Reciclare** copiii strângeau jucării vechi, reviste, anvelope, fier vechi; cauciucul, metalul și hârtia deveniseră **produse strategice**.
+    **Lux** mătasea, lâna, pielea, ciorapii de damă deveniseră de lux; **nailonul** mergea la parașute.
+    **„Grădinile Victoriei”** în Marea Britanie și SUA, peluzele, curțile și parcurile au devenit grădini de legume.
+    **Economie** afișele îi îndemnau pe oameni să economisească alimentele și combustibilul și să-și repare hainele vechi.
+    :::
+
+    :::test
+    **Manualul:** rațiile oficiale nu acopereau decât jumătate din necesarul zilnic de calorii, așa că mulți sufereau de malnutriție.
+    ---
+    **Depindea foarte mult de țară.** În Marea Britanie, rațiile erau mici, dar bine gândite, iar mulți oameni săraci s-au hrănit chiar mai echilibrat decât înainte. În schimb, în țările ocupate și în orașele asediate (de exemplu, **Leningradul**, asediat aproape 900 de zile), foametea a ucis sute de mii de oameni.
+    :::
+
+    [[lab fronturi]]
+- id: femeile
+  titlu: "Femeile și apărarea civilă"
+  toc: Femeile
+  md: |
+    <figure style="float:right;max-width:180px;margin:0 0 10px 16px"><img src="../img/we-can-do-it.webp" alt="Afiș: o muncitoare în salopetă, cu basma roșie cu buline, își arată mușchiul brațului, sub textul We Can Do It!" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>Afișul „We Can Do It!” („Putem face asta!”), 1943. Autor: J. Howard Miller, domeniu public, <a href="https://commons.wikimedia.org/wiki/File:We_Can_Do_It!.jpg">Wikimedia Commons</a>.</figcaption></figure>
+
+    Cu bărbații plecați pe front, **femeile** au luat locul lor. Unele au luptat chiar în prima linie (mai ales în armata sovietică), dar cele mai multe au lucrat în **fabricile de armament**, în birouri și în bazele militare. **Femeia în salopetă** a devenit imaginea războiului, în reclame și afișe.
+
+    Prin **apărarea civilă**, europenii au învățat să-și apere casele, să coboare în **adăposturi** la sunetul sirenei și să folosească **masca de gaze**. Iluminatul public era stins noaptea, ca avioanele inamice să nu vadă orașele.
+
+    :::sci Ce știu istoricii azi
+    Manualul leagă evacuarea copiilor din Marea Britanie de atacurile cu rachete **V2**. De fapt, marea evacuare a început chiar în **prima zi a războiului, 1 septembrie 1939**: în patru zile, aproape 1,5 milioane de oameni, mai ales copii, au fost mutați de la oraș la țară. Un nou val a urmat în vara lui **1944**, din cauza „bombelor zburătoare” **V1**.
+    :::
+
+    :::sci Afișul care a devenit celebru târziu
+    Afișul „We Can Do It!” a stat în 1943 doar câteva săptămâni pe pereții unei fabrici americane. A devenit faimos abia în **anii 1980**, ca simbol al femeilor puternice.
+    :::
+- id: informare
+  titlu: "Radioul și propaganda"
+  toc: Propaganda
+  md: |
+    Ziarele și filmele aduceau imagini de pe front, dar **radioul** era cea mai importantă sursă de informații. Ambele tabere foloseau **propaganda**, ca să-și mobilizeze cetățenii. Posturile de radio clandestine încercau să-i **demoralizeze** pe civilii din tabăra adversă.
+
+    În țările ocupate de Germania, oamenii își riscau viața ca să asculte în secret postul britanic **BBC**. Prin el, **Rezistența** franceză primea chiar instrucțiuni în cod.
+- id: ocupatie
+  titlu: "Sub ocupație"
+  toc: Ocupația
+  md: |
+    Pentru mulți oameni din teritoriile controlate de Axă, războiul a însemnat:
+
+    :::chain
+    - **refugiu** și centre de strămutare;
+    - **rechiziții** de alimente (luate cu forța de armată) și **muncă forțată**;
+    - **execuții** fără judecată și **jefuirea** operelor de artă;
+    - distrugerea unor întregi comunități etnice (vezi lecția despre Holocaust).
+    :::
+
+    Prin aceste măsuri, ocupanții voiau să-i descurajeze pe cei care li se opuneau. **Rețelele de rezistență** aruncau în aer căi ferate și poduri și atacau trupele Axei.
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Pe baza sursei: „Încă din 1942, dintre cei 600 000 de muncitori ai concernului german Reichswerke, 80–90% erau muncitori străini sau prizonieri de război.” Explicați de ce Germania folosea muncitori străini.
+
+    **Rezolvare:** Bărbații germani erau mobilizați în armată, iar fabricile de armament aveau nevoie de **forță de muncă**. Germania a adus, de multe ori cu forța, muncitori din țările ocupate și prizonieri de război: asta era **munca forțată**.
+    :::
+- id: romania
+  titlu: "Războiul ajunge la București"
+  toc: În România
+  md: |
+    :::ro 4 aprilie 1944
+    Pe **4 aprilie 1944**, peste 300 de bombardiere americane au atacat **Gara de Nord** din București. Sirenele au sunat cu doar 15 minute înainte, iar mulți oameni au fost prinși pe stradă: peste **5 000** au fost uciși sau răniți. Au urmat alte bombardamente, până în august 1944. Apoi, pe 24–26 august 1944, după trecerea României de partea Aliaților, aviația germană a bombardat centrul orașului, distrugând Teatrul Național.
+    :::
+pe_scurt:
+- "Pe front: regulamente militare, marșuri, lupte, prizonieri; fotografii de război și jurnaliștii documentează totul."
+- "**Economia de război**: toate resursele pentru armată; **cartele** și **raționalizare**, **piața neagră**, reciclarea metalului, hârtiei, cauciucului."
+- "Femeile lucrează în **fabricile de armament**: **femeia în salopetă** devine simbolul războiului."
+- "**Apărarea civilă**: adăposturi, măști de gaze, iluminat stins; în Marea Britanie, **evacuarea copiilor** (din 1939)."
+- "**Radioul** e principala sursă de informare; ambele tabere folosesc **propaganda**."
+- "Sub ocupație: rechiziții, **muncă forțată**, execuții, jafuri; **rezistența** luptă împotriva ocupanților."
+greseli:
+- ["În timpul războiului, oamenii puteau cumpăra cât voiau.", "Alimentele erau raționalizate: fiecare primea, pe cartelă, o cantitate fixă."]
+- ["Femeile au stat acasă în timpul războiului.", "Femeile au lucrat în fabricile de armament, birouri, baze militare și unele au luptat pe front."]
+- ["Piața neagră era magazinul oficial al statului.", "Piața neagră era comerțul ilegal, fără cartelă, la prețuri foarte mari."]
+glosar:
+- [economie de război, "economie în care toate resursele țării sunt folosite pentru armată"]
+- [raționalizare, "împărțirea alimentelor și a altor bunuri în cantități fixe, pe cartelă"]
+- [cartelă, "document cu tichete pe baza căruia primeai o rație de alimente"]
+- [piață neagră, "comerț ilegal, la prețuri mari, cu produse greu de găsit"]
+- [rechiziție, "luarea forțată de bunuri (alimente, animale) pentru armată"]
+- [rezistență, "grupuri care luptau în secret împotriva ocupanților"]
+- [propagandă, "răspândirea de idei, adevărate sau false, ca să influențezi oamenii"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 3, studiul de caz „Viața pe front și în frontul de acasă”."
+- "[Evacuations of civilians in Britain during World War II](https://en.wikipedia.org/wiki/Evacuations_of_civilians_in_Britain_during_World_War_II) (Wikipedia): evacuarea din 1 septembrie 1939 și valul din 1944."
+- "[Rationing in the United Kingdom](https://en.wikipedia.org/wiki/Rationing_in_the_United_Kingdom) (Wikipedia): rațiile britanice și sănătatea populației."
+- "[Siege of Leningrad](https://www.britannica.com/event/Siege-of-Leningrad) (Britannica): asediul (1941–1944) și foametea."
+- "[Bombing of Bucharest in World War II](https://en.wikipedia.org/wiki/Bombing_of_Bucharest_in_World_War_II) (Wikipedia): 4 aprilie 1944 și bombardamentele germane din 24–26 august 1944."
+- "[We Can Do It!](https://en.wikipedia.org/wiki/We_Can_Do_It!) (Wikipedia): afișul din 1943, devenit celebru în anii 1980."
+- "[Raising the Flag on Iwo Jima](https://en.wikipedia.org/wiki/Raising_the_Flag_on_Iwo_Jima) (Wikipedia): fotografia lui Joe Rosenthal, Premiul Pulitzer."
+linkuri_subsol:
+- [arme-distrugere.html, "Lecția anterioară: Noile mijloace de distrugere în masă"]
+- [holocaustul.html, "Lecția următoare: Holocaustul"]
+intrebari:
+- {id: "hy-m1", at: front, sec: front, t: tf, q: "Viața de zi cu zi a soldaților din Al Doilea Război Mondial era foarte diferită de cea din Primul Război Mondial.", a: false, e: "Fals: manualul spune că nu era cu mult diferită: regulamente, marșuri, lupte."}
+- {id: "hy-m2", at: acasa, sec: acasa, t: mcq, q: "Ce era cartela?", o: ["documentul pe baza căruia primeai o rație de alimente", "un ordin de mobilizare", "o hartă a frontului"], a: 0, e: "Raționalizarea împărțea alimentele în cantități fixe."}
+- {id: "hy-m3", at: acasa, sec: acasa, t: mcq, q: "Unde se vindeau produse fără cartelă, la prețuri uriașe?", o: ["pe piața neagră", "în „grădinile victoriei”", "la centrele de reciclare"], a: 0, e: "Comerț ilegal."}
+- {id: "hy-m4", at: femeile, sec: femeile, t: tf, q: "Majoritatea femeilor implicate în efortul de război au lucrat în producția de război, birouri și baze militare.", a: true, e: "Femeia în salopetă a devenit imaginea războiului."}
+- {id: "hy-m5", at: informare, sec: informare, t: mcq, q: "Care a fost cea mai importantă sursă de informare în timpul războiului?", o: ["radioul", "televiziunea", "internetul"], a: 0, e: "În țările ocupate, oamenii ascultau în secret BBC."}
+- {id: "hy-1", at: final, sec: acasa, t: match, q: "Potrivește termenul cu explicația.", pairs: [["raționalizare", "alimente în cantități fixe, pe cartelă"], ["piață neagră", "comerț ilegal la prețuri mari"], ["rechiziție", "bunuri luate cu forța pentru armată"], ["economie de război", "toate resursele țării pentru armată"]], e: "Termenii de bază ai lecției."}
+- {id: "hy-2", at: final, sec: acasa, t: mcq, q: "Ce erau „grădinile victoriei”?", o: ["peluze și parcuri transformate în grădini de legume", "parcuri pentru soldații răniți", "cimitire militare", "grădini zoologice"], a: 0, e: "Oamenii cultivau legume pentru ei și pentru armată."}
+- {id: "hy-3", at: final, sec: femeile, t: tf, q: "Evacuarea copiilor din orașele britanice a început în septembrie 1939.", a: true, e: "Chiar la începutul războiului, de teama bombardamentelor."}
+- {id: "hy-4", at: final, sec: acasa, t: mcq, q: "Ce material strategic era folosit pentru pânza parașutelor?", o: ["nailonul", "lâna", "pielea", "hârtia"], a: 0, e: "De aceea, ciorapii de nailon deveniseră produs de lux."}
+- {id: "hy-5", at: final, sec: ocupatie, t: mcq, q: "Ce NU făcea parte din viața oamenilor din teritoriile ocupate de Axă?", o: ["alegeri libere", "munca forțată", "rechizițiile de alimente", "execuțiile fără judecată"], a: 0, e: "Ocupanții impuneau măsuri dure, nu alegeri libere."}
+- {id: "hy-6", at: final, sec: informare, t: tf, q: "Doar Germania a folosit propaganda în timpul războiului.", a: false, e: "Fals: ambele tabere au folosit propaganda ca să-și mobilizeze cetățenii."}
+- {id: "hy-7", at: final, sec: romania, t: mcq, q: "Ce s-a întâmplat la București pe 4 aprilie 1944?", o: ["un mare bombardament american asupra zonei Gării de Nord", "arestarea lui Antonescu", "semnarea tratatului de pace", "intrarea trupelor germane în oraș"], a: 0, e: "Peste 5 000 de oameni au fost uciși sau răniți."}

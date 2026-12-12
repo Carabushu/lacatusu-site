@@ -1,0 +1,156 @@
+slug: arme-distrugere
+titlu: "Studiu de caz: Noile mijloace de distrugere în masă"
+eticheta: "Istorie · Unitatea 3 · Lecția 3 din 5 (studiu de caz)"
+intrebare: "Cum a ajuns știința, care ne-a dat radioul și penicilina, să construiască arme care pot șterge un oraș într-o secundă?"
+intro: "Al Doilea Război Mondial a fost cel mai mecanizat război din istorie. Afli ce arme și invenții noi au apărut (radarul, avionul cu reacție, rachetele, primele calculatoare), cum au fost bombardate orașele și ce s-a întâmplat la Hiroshima și Nagasaki."
+durata: cam 25 de minute
+descriere: "Studiu de caz pentru clasa a VII-a: noile mijloace de distrugere în masă în Al Doilea Război Mondial: radar, avioane cu reacție, rachete V1 și V2, tancuri, portavioane, Enigma, Alan Turing, Colossus, bombardamentele asupra orașelor, Proiectul Manhattan, Hiroshima și Nagasaki, Ploiești 1943."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O eprubetă de laborator din care se ridică o rachetă cu flăcări">
+  <path d="M150 380 V250 a50 50 0 0 0 100 0 V380" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="0"/>
+  <rect x="120" y="300" width="160" height="16" rx="4" fill="rgba(255,255,255,.3)"/>
+  <path d="M160 300 V230 H240 V300" fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="4"/>
+  <path d="M200 60 Q230 100 228 190 H172 Q170 100 200 60Z" fill="#fff"/>
+  <path d="M172 160 L145 200 L172 195Z M228 160 L255 200 L228 195Z" fill="#fff"/>
+  <circle cx="200" cy="125" r="13" fill="#7a4410"/>
+  <path d="M178 192 Q200 250 222 192Z" fill="#ffd166"/>
+  <path d="M188 195 Q200 230 212 195Z" fill="#ff8c42"/>
+  </svg>
+ghiceste:
+  intrebare: "Care dintre aceste lucruri pe care le folosești azi au fost dezvoltate (sau mult perfecționate) în timpul celui de-Al Doilea Război Mondial?"
+  variante: "a) cuptorul cu microunde · b) calculatorul electronic · c) avionul cu reacție · d) toate trei"
+  raspuns: |
+    **d) toate trei.** Radarul de război a dus, după 1945, la cuptorul cu microunde. Primele calculatoare electronice (ca **Colossus**, 1944) au fost construite ca să spargă codurile inamicului. Primul avion cu reacție a zburat în Germania în 1939. Războiul a grăbit enorm știința, dar mare parte din ea a fost pusă în slujba distrugerii.
+sectiuni:
+- id: stiinta
+  titlu: "Știința în slujba războiului"
+  toc: Știința
+  md: |
+    Ca să câștige, statele aflate în război au investit sume uriașe în **cercetare**. **Chimia, fizica, electronica, energia nucleară, informatica** au schimbat felul în care se lupta. Armele au devenit **mai distructive** și au lovit **de la distanțe tot mai mari**.
+
+    La început, Germania părea mai avansată tehnic. Dar după ce au intrat în război **SUA** și **URSS**, forța economică a Aliaților s-a dublat: ei puteau fabrica mult mai multe tancuri, avioane și nave. Asta a decis victoria.
+
+    Era un **război total**: fiecare tabără voia să-și surprindă adversarul, așa că fiecare armă nouă primea un „răspuns”: rachetelor li se opuneau armele antiaeriene, submarinelor navele antisubmarin, tancurilor rachetele antitanc.
+- id: arme
+  titlu: "Pe pământ, pe mare și în aer"
+  toc: Armele
+  md: |
+    [[lab arsenal]]
+
+    :::cards
+    **Avioanele** de recunoaștere, de vânătoare, de bombardament. Germania a folosit bombardierele în picaj **Stuka** și primele avioane de luptă **cu reacție** (Messerschmitt Me 262).
+    **Rachetele** Germania a lansat **V1** („bomba zburătoare”) și **V2** (prima rachetă balistică) asupra **Londrei** și a **Anversului**, în 1944–1945. Nu aveau pilot.
+    **Tancurile** germanul **Panzer** și sovieticul **T-34**, considerat cel mai eficient tanc al războiului.
+    **Portavioanele** aeroporturi plutitoare; au decis bătăliile din Pacific și au apărat convoaiele de nave ale Aliaților.
+    **Debarcările** pentru Normandia, Aliații au folosit vehicule adaptate pentru plajă („drăciile lui Hobart”), conducte submarine pentru combustibil și **porturi prefabricate**.
+    **Radarul** vede avioanele și navele de la distanță, cu unde radio. I-a ajutat pe britanici să câștige Bătălia Angliei (1940).
+    :::
+
+    :::sci Ce știu istoricii azi
+    Manualul spune că **Nikola Tesla** a fost primul care a propus folosirea undelor radio pentru a detecta obiecte. Tesla a descris ideea în **1917**, dar germanul **Christian Hülsmeyer** construise deja, în **1904**, un aparat care detecta navele cu unde radio. Radarul folosit în război a fost pus la punct de mai mulți cercetători, în mai multe țări, în anii 1930 (în Marea Britanie, de echipa lui Robert Watson-Watt).
+    :::
+- id: coduri
+  titlu: "Războiul codurilor"
+  toc: Codurile
+  md: |
+    <figure style="float:right;max-width:190px;margin:0 0 10px 16px"><img src="../img/enigma.webp" alt="Mașina Enigma, o cutie de lemn cu tastatură, becuri și rotoare" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>Mașina de criptat Enigma (etichete în engleză: rotoare, becuri, tastatură, panou de conexiuni). Foto: Sperling, domeniu public, <a href="https://commons.wikimedia.org/wiki/File:EnigmaMachineLabeled.jpg">Wikimedia Commons</a>.</figcaption></figure>
+
+    Armatele trimiteau ordinele prin radio, deci oricine le putea asculta. De aceea, mesajele erau **criptate** (transformate într-un cod). Germania folosea mașina **Enigma**, cu miliarde de combinații posibile. Spionii ambelor tabere încercau să afle secretele celuilalt și să-l **dezinformeze**.
+
+    La **Bletchley Park**, în Anglia, mii de oameni (în mare parte femei) lucrau ca să spargă codurile germane. Matematicianul **Alan Turing** (1912–1954), considerat **părintele informaticii moderne și al inteligenței artificiale**, a avut un rol major în descifrarea mesajelor **Enigma**: a proiectat mașina electromecanică numită **Bombe**.
+
+    [[fig colossus.webp | Două femei lucrează la un calculator Colossus, un dulap uriaș cu lămpi și benzi | Calculatorul Colossus la Bletchley Park, 1943–1945. Foto: autor necunoscut (guvernul britanic), domeniu public, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colossus.jpg).]]
+
+    :::test
+    **Manualul:** Turing a coordonat echipa care a creat primul computer digital, Colossus, care a permis accesul la mesajele dintre Hitler și generalii lui.
+    ---
+    **Colossus** (1944), unul dintre primele calculatoare electronice, a fost proiectat de inginerul **Tommy Flowers**, după ideile matematicianului Max Newman. Nu spărgea Enigma, ci un alt cod german, **Lorenz**, folosit chiar de comandamentul suprem al lui Hitler. Turing a contribuit cu metode de calcul, dar mașina lui era **Bombe**, cea pentru Enigma.
+    :::
+- id: orase
+  titlu: "Bombardarea orașelor"
+  toc: Orașele
+  md: |
+    Armatele aveau nevoie de un flux continuu de tancuri, arme, muniție. De aceea, **centrele industriale** și **orașele** au devenit ținte. Bombardamentele au lovit tot mai mult **populația civilă**:
+
+    :::chain
+    - 1940–1941: aviația germană bombardează Londra și alte orașe britanice (*Blitz*-ul); orașul Coventry e aproape distrus.
+    - 1943–1945: aviația britanică și americană bombardează orașele germane, adesea cu **bombe incendiare**: **Hamburg** (1943), **Dresda** (1945), Darmstadt, Kassel, Stuttgart. În total, sute de mii de civili germani au murit.
+    - 1944–1945: rachetele V1 și V2 lovesc Londra și Anversul.
+    :::
+
+    :::sci Ce știu istoricii azi
+    Manualul prezintă bombele incendiare ca „răspuns” la atacurile germane cu rachete. Ordinea a fost alta: marile bombardamente aliate asupra orașelor germane (Hamburg, iulie 1943) au început cu aproape un an **înainte** de primele rachete V1 (iunie 1944). Bombardarea orașelor a fost o strategie a ambelor tabere, încă din 1940.
+    :::
+
+    :::ro Petrolul de la Ploiești
+    Rafinăriile din jurul **Ploieștiului** dădeau aproximativ **30%** din petrolul Axei. De aceea, pe **1 august 1943**, aviația americană le-a atacat cu **177 de bombardiere B-24**, care au zburat foarte jos, din Libia (Operațiunea *Tidal Wave*). Apărarea antiaeriană a fost puternică: **53** de avioane au fost distruse. În 1944, Ploieștiul și Bucureștiul au fost bombardate din nou, de multe ori.
+    :::
+- id: atomica
+  titlu: "Bomba atomică: Hiroshima și Nagasaki"
+  toc: Bomba atomică
+  md: |
+    Oamenii de știință refugiați din Europa în SUA se temeau că Germania nazistă va construi prima **arma atomică**. Așa a pornit **Proiectul Manhattan**, condus științific de fizicianul **J. Robert Oppenheimer**. Prima bombă a fost testată în deșertul din New Mexico, în iulie 1945.
+
+    [[fig hiroshima-nagasaki.webp | Doi nori uriași în formă de ciupercă, deasupra a două orașe | Norii în formă de ciupercă deasupra orașelor Hiroshima (stânga, 6 august 1945) și Nagasaki (dreapta, 9 august 1945). Foto: George R. Caron și Charles Levy, domeniu public, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Atomic_bombing_of_Japan.jpg).]]
+
+    Pe **6 august 1945**, la **8:15** dimineața, o bombă atomică a explodat deasupra orașului **Hiroshima**. Pe **9 august** a urmat **Nagasaki**. Japonia a capitulat pe 2 septembrie.
+
+    :::test
+    **Tabelul din manual (Hiroshima):** energie cât 20 000 de tone de dinamită; 62 000 de clădiri distruse; 70 000 de civili uciși pe loc; 140 000 de morți până la sfârșitul anului.
+    ---
+    Bomba de la Hiroshima a avut cam **15 000 de tone de TNT** (20 000 de tone e cifra apropiată de bomba de la **Nagasaki**). A explodat la aproape **600 m** deasupra orașului. Aproape toate clădirile pe o rază de 1,6 km au fost distruse. Numărul morților (cam **70 000** pe loc, cam **140 000** până la sfârșitul lui 1945) e o **estimare**: mulți au murit mai târziu, din cauza radiațiilor.
+    :::
+
+    Au fost bombele necesare? Istoricii **încă dezbat**. Unii spun că au scurtat războiul și au evitat o invazie a Japoniei, cu și mai multe victime. Alții (chiar și amiralul american William Leahy) credeau că Japonia era deja învinsă de blocada navală și de bombardamente.
+
+    **Tsutomu Yamaguchi** a supraviețuit ambelor explozii: era în călătorie la Hiroshima pe 6 august și s-a întors acasă, la Nagasaki, pe 9 august.
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Precizați o asemănare și o deosebire între armele folosite în Primul și în Al Doilea Război Mondial.
+
+    **Asemănare:** în ambele războaie s-au folosit **tancuri, avioane și submarine**. **Deosebire:** în Al Doilea Război Mondial au apărut arme noi, cu putere mult mai mare: **rachetele** (V1, V2), **avioanele cu reacție**, **portavioanele** și **bomba atomică**; în Primul Război Mondial frontul era mai ales de **tranșee**, iar în al doilea război armatele se mișcau repede, cu tancuri și avioane (războiul-fulger).
+    :::
+pe_scurt:
+- "Al Doilea Război Mondial = cel mai **mecanizat** război din istorie; știința (chimie, fizică, electronică, energie nucleară, informatică) e pusă în slujba războiului."
+- "Arme noi: **radarul**, **avioanele cu reacție** (Germania), **rachetele V1 și V2** (asupra Londrei și Anversului), tancurile **Panzer** și **T-34**, **portavioanele**, porturile prefabricate."
+- "**Alan Turing** a ajutat la spargerea codului **Enigma**; calculatorul **Colossus** (1944) a spart codul Lorenz."
+- "Bombardamentele au lovit **orașele și civilii**: Londra, Coventry, Hamburg, Dresda; în România, Ploiești și București."
+- "**Proiectul Manhattan** (SUA, Oppenheimer): bombele atomice de la **Hiroshima (6 august 1945)** și **Nagasaki (9 august 1945)**."
+greseli:
+- ["Rachetele V1 și V2 erau americane.", "V1 și V2 erau germane și au fost lansate asupra Londrei și Anversului."]
+- ["Bomba atomică a fost construită de Germania.", "Bomba atomică a fost construită în SUA, prin Proiectul Manhattan; Germania nu a reușit."]
+- ["Bombardamentele au lovit doar soldații de pe front.", "Bombardamentele au lovit mai ales orașele și fabricile, deci și populația civilă."]
+- ["Turing a construit calculatorul Colossus.", "Colossus a fost proiectat de Tommy Flowers; Turing a lucrat la spargerea codului Enigma (mașina Bombe)."]
+glosar:
+- [război total, "război în care un stat își folosește toate resursele, iar și civilii devin ținte"]
+- [radar, "aparat care descoperă obiecte de la distanță cu ajutorul undelor radio"]
+- [rachetă balistică, "rachetă care urcă foarte sus și cade pe țintă de la distanțe mari"]
+- [portavion, "navă de război uriașă de pe care decolează și aterizează avioane"]
+- [a cripta, "a transforma un mesaj într-un cod, ca să nu-l poată citi inamicul"]
+- [Proiectul Manhattan, "programul secret american prin care s-a construit bomba atomică"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 3, studiul de caz „Noile mijloace de distrugere în masă”."
+- "[The Atomic Bombing of Hiroshima](https://www.osti.gov/opennet/manhattan-project-history/Events/1945/hiroshima.htm) (Departamentul Energiei al SUA): 15 kilotone, explozie la circa 1 900 de picioare (580 m), circa 70 000 de morți pe loc."
+- "[Colossus computer](https://en.wikipedia.org/wiki/Colossus_computer) (Wikipedia): proiectat de Tommy Flowers, folosit împotriva codului Lorenz, nu Enigma."
+- "[Christian Hülsmeyer](https://en.wikipedia.org/wiki/Christian_H%C3%BClsmeyer) (Wikipedia): telemobiloscopul, brevetat în 1904."
+- "[Operation Tidal Wave](https://en.wikipedia.org/wiki/Operation_Tidal_Wave) (Wikipedia): 1 august 1943, 177 de B-24, 53 pierdute; rafinăriile dădeau circa 30% din petrolul Axei."
+- "[Bombing of Hamburg in World War II](https://en.wikipedia.org/wiki/Bombing_of_Hamburg_in_World_War_II) (Wikipedia): Operațiunea Gomorrah, iulie 1943."
+- "[Tsutomu Yamaguchi](https://en.wikipedia.org/wiki/Tsutomu_Yamaguchi) (Wikipedia): supraviețuitor al ambelor bombardamente."
+linkuri_subsol:
+- [al-doilea-razboi.html, "Lecția anterioară: Al Doilea Război Mondial"]
+- [viata-in-razboi.html, "Lecția următoare: Viața pe front și în frontul de acasă"]
+intrebari:
+- {id: "hm-m1", at: stiinta, sec: stiinta, t: tf, q: "După intrarea în război a SUA și a URSS, forța economică a Aliaților a crescut foarte mult.", a: true, e: "S-a dublat, iar asta a decis victoria asupra Axei."}
+- {id: "hm-m2", at: arme, sec: arme, t: mcq, q: "Ce stat a lansat rachetele V1 și V2 asupra Londrei?", o: ["Germania", "URSS", "Japonia"], a: 0, e: "Germania, în 1944–1945."}
+- {id: "hm-m3", at: arme, sec: arme, t: mcq, q: "Care tanc este considerat cel mai eficient din Al Doilea Război Mondial?", o: ["T-34 (sovietic)", "Panzer (german)", "Sherman (american)"], a: 0, e: "Așa îl prezintă și manualul."}
+- {id: "hm-m4", at: coduri, sec: coduri, t: mcq, q: "Cum se numea mașina de criptat folosită de armata germană?", o: ["Enigma", "Colossus", "Overlord"], a: 0, e: "Codurile ei au fost sparte la Bletchley Park."}
+- {id: "hm-m5", at: orase, sec: orase, t: tf, q: "În Al Doilea Război Mondial, orașele și civilii au devenit ținte ale bombardamentelor.", a: true, e: "Londra, Coventry, Hamburg, Dresda și multe altele."}
+- {id: "hm-m6", at: atomica, sec: atomica, t: mcq, q: "Cum se numea programul american prin care s-a construit bomba atomică?", o: ["Proiectul Manhattan", "Operațiunea Overlord", "Planul Barbarossa"], a: 0, e: "Condus științific de J. Robert Oppenheimer."}
+- {id: "hm-1", at: final, sec: atomica, t: match, q: "Potrivește data cu evenimentul.", pairs: [["6 august 1945", "bomba de la Hiroshima"], ["9 august 1945", "bomba de la Nagasaki"], ["1 august 1943", "atacul asupra Ploieștiului"]], e: "Hiroshima, Nagasaki, apoi capitularea Japoniei (2 septembrie 1945)."}
+- {id: "hm-2", at: final, sec: arme, t: tf, q: "Germania a fost primul stat care a realizat avioane cu motoare cu reacție.", a: true, e: "Primul zbor: Heinkel He 178, în 1939."}
+- {id: "hm-3", at: final, sec: coduri, t: mcq, q: "Cine este considerat părintele informaticii moderne și a ajutat la spargerea codului Enigma?", o: ["Alan Turing", "Robert Oppenheimer", "Nikola Tesla", "Winston Churchill"], a: 0, e: "Matematicianul britanic Alan Turing."}
+- {id: "hm-4", at: final, sec: arme, t: mcq, q: "Ce rol au avut portavioanele?", o: ["au decis bătăliile din Pacific și au apărat convoaiele", "au transportat bomba atomică", "au fost folosite doar pe râuri", "au înlocuit tancurile pe uscat"], a: 0, e: "De pe ele decolau avioanele, departe de țărm."}
+- {id: "hm-5", at: final, sec: arme, t: tf, q: "Radarul i-a ajutat pe britanici în Bătălia Angliei din 1940.", a: true, e: "Vedeau din timp avioanele germane."}
+- {id: "hm-6", at: final, sec: orase, t: mcq, q: "De ce au fost bombardate rafinăriile de la Ploiești?", o: ["dădeau o mare parte din petrolul Axei", "acolo era guvernul român", "acolo se fabricau tancuri T-34", "acolo era Hitler"], a: 0, e: "Aproximativ 30% din petrolul Axei."}
+- {id: "hm-7", at: final, sec: atomica, t: tf, q: "Toți istoricii sunt de acord că bombele atomice au fost absolut necesare pentru încheierea războiului.", a: false, e: "Fals: subiectul este și azi dezbătut; unii cred că Japonia era deja învinsă."}
+- {id: "hm-8", at: final, sec: stiinta, t: mcq, q: "Ce înseamnă că Al Doilea Război Mondial a fost un război total?", o: ["statele și-au mobilizat toate resursele, iar civilii au devenit ținte", "a durat o singură zi", "s-a purtat doar pe mare", "nu au fost victime civile"], a: 0, e: "Economie, știință, oameni: totul pus în slujba războiului."}

@@ -1,0 +1,163 @@
+slug: relatii-internationale
+titlu: "Relațiile internaționale. Agresiunea statelor totalitare"
+eticheta: "Istorie · Unitatea 3 · Lecția 1 din 5"
+intrebare: "Cum a ajuns lumea, în doar 20 de ani, de la „niciodată război” la un nou război mondial?"
+intro: "După Marele Război, statele au creat **Societatea Națiunilor** și au promis că vor păstra pacea. Afli de ce n-a mers: cum au încălcat Germania, Italia și Japonia tratatele, de ce democrațiile au cedat și ce a ascuns pactul dintre Hitler și Stalin."
+durata: cam 25 de minute
+descriere: "Relațiile internaționale în perioada interbelică pentru clasa a VII-a: Societatea Națiunilor, securitatea colectivă, Locarno, Pactul Briand-Kellogg, agresiunea Japoniei, Italiei și Germaniei, Acordul de la München, Pactul Ribbentrop-Molotov, Titulescu, Mica Înțelegere."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O balanță care se înclină: pe un taler un porumbel al păcii, pe celălalt o cască militară, mai grea">
+  <path d="M200 70 V330" stroke="#fff" stroke-width="8"/>
+  <path d="M140 340 H260" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="200" cy="70" r="12" fill="#ffd166"/>
+  <path d="M70 110 L330 150" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+  <path d="M70 110 L40 190 M70 110 L100 190 M330 150 L300 250 M330 150 L360 250" stroke="#fff" stroke-width="2.5"/>
+  <path d="M30 190 Q70 220 110 190Z" fill="rgba(255,255,255,.25)" stroke="#fff" stroke-width="3"/>
+  <path d="M290 250 Q330 280 370 250Z" fill="rgba(255,255,255,.25)" stroke="#fff" stroke-width="3"/>
+  <path d="M52 178 Q68 150 92 162 Q80 168 82 178Z" fill="#fff"/><circle cx="88" cy="160" r="5" fill="#fff"/>
+  <path d="M302 246 Q302 205 330 205 Q358 205 358 246Z" fill="#ffd166"/><path d="M296 246 H364" stroke="#ffd166" stroke-width="6"/>
+  </svg>
+ghiceste:
+  intrebare: "În 1928, peste 60 de state au semnat un pact prin care renunțau la război. Câți ani au trecut până la izbucnirea unui nou război mondial?"
+  variante: "a) 11 ani · b) 30 de ani · c) niciunul, pactul a oprit războaiele"
+  raspuns: |
+    **a) 11 ani.** Pactul Briand-Kellogg (1928) a fost apogeul încrederii în pace. Dar pactul nu avea cum să-i pedepsească pe cei care îl încălcau. După Marea Criză, Japonia, Italia și Germania au atacat alte state, iar în **1939** a început Al Doilea Război Mondial.
+sectiuni:
+- id: securitate
+  titlu: "Pacea după Marele Război: securitatea colectivă"
+  toc: Securitatea colectivă
+  md: |
+    Conferințele de Pace de la Paris și Washington au vrut o lume în care Marele Război să nu se mai repete. Așa a apărut **Societatea Națiunilor** (sau Liga Națiunilor), cu sediul la Geneva. Ideea ei: **securitatea colectivă**. Dacă un stat atacă pe altul, toate celelalte îl sancționează împreună.
+
+    Dar Societatea Națiunilor avea trei mari slăbiciuni:
+
+    :::cards
+    **SUA lipseau** Congresul american a refuzat să intre în organizație, deși ideea fusese a președintelui Wilson.
+    **URSS era izolată** statul comunist era privit cu neîncredere și a intrat abia în 1934.
+    **Nu avea armată** depindea de Marile Puteri (Marea Britanie, Franța) ca să aplice sancțiuni.
+    :::
+
+    În anii 1920, odată cu refacerea economiei, relațiile s-au destins:
+
+    :::chain
+    - **1925, Tratatul de la Locarno:** Germania își recunoaște granița cu Franța și Belgia. Începe **reconcilierea franco-germană**.
+    - **1926:** Germania este primită în Societatea Națiunilor.
+    - **1928, Pactul Briand-Kellogg:** statele semnatare se angajează să **renunțe la război** ca instrument de politică externă. Este **apogeul securității colective**.
+    :::
+
+    Cei doi miniștri de Externe care au împăcat Franța cu Germania, **Aristide Briand** și **Gustav Stresemann**, au primit împreună **Premiul Nobel pentru Pace** în 1926.
+- id: agresiune
+  titlu: "Marea Criză și agresiunea statelor totalitare"
+  toc: Agresiunea
+  md: |
+    **Marea Criză** (1929–1933) a schimbat totul. Ca să scape de șomaj, regimurile din **Italia, Germania și Japonia** s-au **reînarmat**, au introdus serviciul militar obligatoriu și au început o **politică externă ofensivă**. Ele erau state **revizioniste**: voiau să schimbe granițele stabilite după război.
+
+    :::cards
+    **Japonia** 1931: ocupă **Manciuria** (provincie a Chinei) și creează acolo un stat-marionetă. Este prima mare criză a Societății Națiunilor. În 1933, Japonia iese din organizație.
+    **Italia** 1935–1936: ocupă **Etiopia**, ca să-și mărească imperiul colonial din Africa. Împăratul Haile Selassie protestează degeaba la Geneva.
+    **Germania** Hitler numea Tratatul de la Versailles un „**diktat**” umilitor și voia să-l anuleze. 1933: iese din Societatea Națiunilor; 1935: reintroduce **serviciul militar obligatoriu**; 1936: **remilitarizează Renania**; 1938: anexează **Austria** (**Anschluss**).
+    :::
+
+    Germania și Italia s-au apropiat, l-au ajutat împreună pe generalul **Franco** în **războiul civil din Spania** (1936–1939) și au format **Axa Roma-Berlin**.
+
+    Ce au făcut democrațiile? **Marea Britanie și Franța** au ales **conciliatorismul**: au cedat cererilor lui Hitler, sperând că așa vor evita un nou război. Nu au sancționat încălcarea tratatelor.
+
+    [[lab balanta]]
+
+    [[fig munchen-1938.webp | Chamberlain, Daladier, Hitler, Mussolini și Ciano, fotografiați la München în septembrie 1938 | Liderii de la München, 29 septembrie 1938: de la stânga, Chamberlain (Marea Britanie), Daladier (Franța), Hitler, Mussolini și Ciano (Italia). Foto: Bundesarchiv, Bild 183-R69173, autor necunoscut, CC BY-SA 3.0 DE, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R69173,_M%C3%BCnchener_Abkommen,_Staatschefs.jpg).]]
+
+    La **Conferința de la München** (septembrie 1938), Marea Britanie și Franța i-au dat lui Hitler **regiunea sudetă** din Cehoslovacia. Hitler a promis pace. Dar în martie 1939 a ocupat restul Cehiei, iar Italia a anexat **Albania**.
+
+    :::sci Ce știu istoricii azi
+    La München nu a fost invitată chiar **Cehoslovacia**, țara care pierdea teritoriul: cehoslovacii au aflat decizia de la alții. Nici **URSS** nu a fost chemată; caricaturistul britanic David Low l-a desenat pe Stalin întrebând: „Niciun scaun pentru mine?”. De aceea, München a ajuns un simbol: așa nu se apără pacea, cedând agresorului din teritoriile altora.
+    :::
+- id: pact
+  titlu: "Pactul Ribbentrop-Molotov: drumul spre război"
+  toc: Pactul
+  md: |
+    <figure style="float:right;max-width:200px;margin:0 0 10px 16px"><img src="../img/stalin-ribbentrop.webp" alt="Stalin și Ribbentrop zâmbind, la Kremlin, în august 1939" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>Stalin și Ribbentrop la Kremlin, 23 august 1939. Foto: Helmut Laux, Bundesarchiv, Bild 183-H27337, CC BY-SA 3.0 DE, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H27337,_Moskau,_Stalin_und_Ribbentrop_im_Kreml.jpg">Wikimedia Commons</a>.</figcaption></figure>
+
+    După ocuparea Cehiei, Marea Britanie și Franța au înțeles că Hitler nu se oprește. Au promis că vor apăra **Polonia** și au început tratative cu URSS.
+
+    Dar pe **23 august 1939**, Stalin a ales altceva: miniștrii de Externe **Ribbentrop** (Germania) și **Molotov** (URSS) au semnat un **pact de neagresiune**. Cele două state promiteau să nu se atace. Pactul avea și un **protocol adițional secret**, prin care își împărțeau **sferele de influență** în Estul Europei:
+
+    :::cards
+    **Germaniei** vestul Poloniei, Lituania (la început).
+    **URSS** estul Poloniei, Finlanda, Estonia, Letonia și **Basarabia**, „pentru care partea sovietică își arată interesul”.
+    :::
+
+    Sigur că URSS nu o va ataca din Est, Germania a invadat Polonia la **1 septembrie 1939**. A început **Al Doilea Război Mondial**. Peste două săptămâni, armata sovietică a intrat și ea în Polonia, din Est.
+
+    :::test
+    **Manualul:** pactul de neagresiune conținea un protocol secret prin care URSS și Germania își delimitau sferele de influență în răsăritul Europei.
+    ---
+    **Corect, și mai e ceva:** zeci de ani, URSS a negat că protocolul secret ar exista. Abia în **decembrie 1989**, parlamentul sovietic a recunoscut că protocolul a existat și l-a condamnat. Pentru România contează mult: în iunie 1940, URSS a cerut și a ocupat **Basarabia** și **nordul Bucovinei**.
+    :::
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Pe baza sursei: „Art. 3. În legătură cu Europa de Sud-Est, partea sovietică atrage atenția asupra interesului său pentru Basarabia. Partea germană își declară completul dezinteres politic pentru aceste zone.” Precizați statul vizat și o consecință pentru el.
+
+    **Rezolvare:** Statul vizat este **România** (Basarabia era parte a României din 1918). **Consecința:** în iunie 1940, URSS a anexat Basarabia (și nordul Bucovinei), iar Germania nu a intervenit, cum promisese în protocol.
+    :::
+- id: romania
+  titlu: "România: pacea prin alianțe"
+  toc: În România
+  md: |
+    <figure style="float:right;max-width:170px;margin:0 0 10px 16px"><img src="../img/titulescu.webp" alt="Portret al lui Nicolae Titulescu" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>Nicolae Titulescu. Autor necunoscut, domeniu public, <a href="https://commons.wikimedia.org/wiki/File:Nicolae_Titulescu.jpg">Wikimedia Commons</a>.</figcaption></figure>
+
+    România câștigase mult după Marea Unire din 1918, așa că voia **păstrarea granițelor** și a păcii. Relațiile cele mai încordate erau cu **Ungaria** (care voia înapoi Transilvania) și cu **URSS** (care nu recunoștea unirea Basarabiei cu România). De aceea, România a încheiat alianțe regionale:
+
+    :::cards
+    **Mica Înțelegere** (1920–1921) România, Cehoslovacia și Iugoslavia, o alianță de apărare împotriva unui atac al Ungariei.
+    **Înțelegerea Balcanică** (1934) România, Iugoslavia, Grecia și Turcia, pentru păstrarea granițelor din Balcani.
+    :::
+
+    :::ro „Ministrul Europei”
+    **Nicolae Titulescu** (1882–1941), ministrul de Externe al României, a fost ales de **două ori** (1930 și 1931) președinte al Adunării Generale a Societății Națiunilor. A susținut securitatea colectivă, a inițiat Înțelegerea Balcanică și reluarea relațiilor diplomatice cu URSS (1934). În **1936**, regele Carol al II-lea l-a îndepărtat din guvern; a murit în exil, la Cannes, în 1941.
+    :::
+
+    Și alți diplomați au apărat pacea: francezul **Jean Louis Barthou**, asasinat la Marsilia în 1934 alături de regele Iugoslaviei, și germanul **Gustav Stresemann**, omul reconcilierii de la Locarno.
+pe_scurt:
+- "**Societatea Națiunilor**: securitate colectivă, dar fără SUA și fără armată proprie."
+- "Destindere în anii 1920: **Locarno** (1925), Germania în SN (1926), **Pactul Briand-Kellogg** (1928) = renunțarea la război."
+- "După Marea Criză, statele totalitare atacă: **Japonia** (Manciuria, 1931), **Italia** (Etiopia, 1935–1936), **Germania** (Renania 1936, **Anschluss** 1938, regiunea sudetă 1938, Cehia 1939)."
+- "Marea Britanie și Franța practică **conciliatorismul** (cedează): **München**, septembrie 1938."
+- "**23 august 1939, Pactul Ribbentrop-Molotov**: neagresiune + protocol secret (sfere de influență; Basarabia la URSS). **1 septembrie 1939**: Germania atacă Polonia."
+- "România: **Mica Înțelegere** (cu Cehoslovacia, Iugoslavia), **Înțelegerea Balcanică** (1934); **Nicolae Titulescu**, de două ori președinte al Adunării SN."
+greseli:
+- ["SUA au condus Societatea Națiunilor.", "SUA nu au intrat niciodată în Societatea Națiunilor; Congresul american a refuzat."]
+- ["La München, Marea Britanie și Franța s-au opus ferm lui Hitler.", "La München (1938) i-au cedat lui Hitler regiunea sudetă din Cehoslovacia: asta e conciliatorismul."]
+- ["Pactul Ribbentrop-Molotov a fost o alianță între Germania și Marea Britanie.", "A fost un pact de neagresiune între Germania nazistă și URSS (23 august 1939), cu un protocol secret."]
+- ["Mica Înțelegere a fost îndreptată împotriva URSS.", "Mica Înțelegere (România, Cehoslovacia, Iugoslavia) era o alianță de apărare împotriva Ungariei."]
+- ["Anschluss înseamnă ocuparea Renaniei.", "Anschluss = anexarea Austriei de către Germania (martie 1938). Renania a fost remilitarizată în 1936."]
+glosar:
+- [securitate colectivă, "toate statele se apără împreună de un agresor, prin sancțiuni comune"]
+- [stat revizionist, "stat care vrea să schimbe (revizuiască) tratatele și granițele de după război"]
+- [conciliatorism, "politica de a ceda cererilor unui stat agresiv, în speranța că se va opri"]
+- [Anschluss, "anexarea Austriei de către Germania nazistă (1938)"]
+- [pact de neagresiune, "înțelegere prin care două state promit să nu se atace"]
+- [protocol secret, "anexă ascunsă a unui tratat, cunoscută doar de semnatari"]
+- [sferă de influență, "teritoriu în care o mare putere își impune voința"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 3, lecția „Relațiile internaționale. Agresiunea statelor totalitare”."
+- "[Munich Agreement](https://www.britannica.com/event/Munich-Agreement) (Britannica): Cehoslovacia nu a participat la conferință."
+- "[Molotov–Ribbentrop Pact](https://en.wikipedia.org/wiki/Molotov%E2%80%93Ribbentrop_Pact) (Wikipedia): protocolul secret, negat de URSS până în decembrie 1989."
+- "[Nicolae Titulescu](https://en.wikipedia.org/wiki/Nicolae_Titulescu) (Wikipedia): președinte al Adunării SN în 1930 și 1931, îndepărtat în 1936, mort la Cannes în 1941."
+- "[Nobel Peace Prize 1926](https://www.nobelprize.org/prizes/peace/1926/summary/) (Nobel Prize): Aristide Briand și Gustav Stresemann."
+linkuri_subsol:
+- [al-doilea-razboi.html, "Lecția următoare: Al Doilea Război Mondial"]
+intrebari:
+- {id: "hi-m1", at: securitate, sec: securitate, t: mcq, q: "Pe ce principiu se baza Societatea Națiunilor?", o: ["securitatea colectivă", "spațiul vital", "partidul unic"], a: 0, e: "Statele urmau să-l sancționeze împreună pe agresor."}
+- {id: "hi-m2", at: securitate, sec: securitate, t: tf, q: "Pactul Briand-Kellogg (1928) a constituit apogeul politicii de securitate colectivă.", a: true, e: "Semnatarii renunțau la război ca instrument de politică externă."}
+- {id: "hi-m3", at: agresiune, sec: agresiune, t: match, q: "Potrivește statul cu agresiunea lui.", pairs: [["Japonia", "Manciuria (1931)"], ["Italia", "Etiopia (1935–1936)"], ["Germania", "Austria (1938)"]], e: "Cele trei state revizioniste din manual."}
+- {id: "hi-m4", at: agresiune, sec: agresiune, t: mcq, q: "Cum se numește atitudinea Marii Britanii și a Franței față de cererile lui Hitler?", o: ["conciliatorism", "securitate colectivă", "revizionism"], a: 0, e: "Au cedat, sperând să evite războiul (München, 1938)."}
+- {id: "hi-m5", at: pact, sec: pact, t: tf, q: "Pactul Ribbentrop-Molotov a fost semnat la 23 august 1939.", a: true, e: "La o săptămână după, Germania a atacat Polonia."}
+- {id: "hi-m6", at: romania, sec: romania, t: mcq, q: "Împotriva cui era îndreptată Mica Înțelegere?", o: ["a Ungariei", "a Franței", "a Greciei"], a: 0, e: "România, Cehoslovacia și Iugoslavia se temeau de un atac al Ungariei."}
+- {id: "hi-1", at: final, sec: securitate, t: mcq, q: "Care stat NU a făcut parte din Societatea Națiunilor?", o: ["SUA", "Franța", "Marea Britanie", "România"], a: 0, e: "Congresul american a refuzat aderarea."}
+- {id: "hi-2", at: final, sec: agresiune, t: mcq, q: "Ce teritoriu a obținut Germania prin Acordul de la München (1938)?", o: ["regiunea sudetă", "Renania", "Austria", "Polonia"], a: 0, e: "Regiunea sudetă, din Cehoslovacia, cu acordul Marii Britanii și al Franței."}
+- {id: "hi-3", at: final, sec: pact, t: tf, q: "Prin protocolul secret al Pactului Ribbentrop-Molotov, Germania își declara dezinteresul pentru Basarabia.", a: true, e: "Iar URSS își arăta „interesul” pentru Basarabia; a anexat-o în iunie 1940."}
+- {id: "hi-4", at: final, sec: agresiune, t: match, q: "Potrivește anul cu evenimentul.", pairs: [["1925", "Tratatul de la Locarno"], ["1933", "Germania iese din Societatea Națiunilor"], ["1936", "remilitarizarea Renaniei"], ["1939", "Pactul Ribbentrop-Molotov"]], e: "Cronologia lecției."}
+- {id: "hi-5", at: final, sec: romania, t: mcq, q: "Cine a fost supranumit „Ministrul Europei”?", o: ["Nicolae Titulescu", "Gustav Stresemann", "Jean Louis Barthou", "Ion Antonescu"], a: 0, e: "Diplomatul român, de două ori președinte al Adunării Societății Națiunilor."}
+- {id: "hi-6", at: final, sec: agresiune, t: tf, q: "Germania și Italia l-au sprijinit pe generalul Franco în războiul civil din Spania.", a: true, e: "Așa s-a întărit Axa Roma-Berlin."}
+- {id: "hi-7", at: final, sec: romania, t: mcq, q: "Ce state au format Înțelegerea Balcanică (1934)?", o: ["România, Iugoslavia, Grecia, Turcia", "România, Cehoslovacia, Iugoslavia", "Germania, Italia, Japonia", "Franța, Marea Britanie, SUA"], a: 0, e: "România, Cehoslovacia și Iugoslavia formau Mica Înțelegere."}
+- {id: "hi-8", at: final, sec: agresiune, t: tf, q: "Marea Criză i-a determinat pe Germania, Italia și Japonia să renunțe la reînarmare.", a: false, e: "Dimpotrivă: s-au reînarmat și au folosit armata ca să reducă șomajul."}
