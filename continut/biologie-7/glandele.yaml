@@ -257,7 +257,7 @@ surse:
 - "[Iodine status of pregnant women in Romania](https://pmc.ncbi.nlm.nih.gov/articles/PMC6535300) (PMC, NIH): gușa endemică pe două treimi din teritoriu, în Carpați și Subcarpați; legea aplicată din ianuarie 2003; iod suficient la școlarii și gravidele studiate."
 - "[Nicolae Paulescu](https://en.wikipedia.org/wiki/Nicolae_Paulescu) (Wikipedia): articolul din august 1921, brevetul din 10 aprilie 1922 (nr. 6254), Nobelul din 1923 dat lui Banting și Macleod, ideile antisemite."
 linkuri_subsol:
-- [gustul.html, "Lecția anterioară: Limba și simțul gustului"]
+- [vertebrate.html, "Lecția anterioară: Simțurile la vertebrate"]
 intrebari:
 - {id: "ge-m1", at: glande, sec: glande, t: mcq, q: "Prin ce se deosebește o glandă endocrină de una exocrină?", o: ["Este mai mare", "Nu are canal și își varsă produsul în sânge", "Produce doar substanțe digestive"], a: 1, e: "Glandele endocrine n-au canal de excreție: hormonul ajunge direct în sânge. Cele exocrine (sudoripare, salivare) au canal."}
 - {id: "ge-m2", at: glande, sec: glande, t: tf, q: "Acțiunea sistemului endocrin este mai rapidă și mai scurtă decât a sistemului nervos.", a: false, e: "Invers: hormonii acționează mai lent, dar efectul lor durează mai mult."}

@@ -1402,6 +1402,218 @@ window.BANK = {
    }
   ]
  },
+ "vertebrate": {
+  "title": "Particularități ale sensibilității la vertebrate",
+  "subject": "Biologie",
+  "url": "biologie-7/vertebrate.html",
+  "q": [
+   {
+    "id": "ve-m1",
+    "at": "pesti",
+    "sec": "pesti",
+    "t": "mcq",
+    "q": "Ce sesizează linia laterală a peștilor?",
+    "o": [
+     "Lumina",
+     "Curenții de apă",
+     "Gustul hranei"
+    ],
+    "a": 1,
+    "e": "Linia laterală, din pielea de pe laturile corpului, simte curenții de apă."
+   },
+   {
+    "id": "ve-m2",
+    "at": "pesti",
+    "sec": "pesti",
+    "t": "tf",
+    "q": "Peștii osoși au pleoape mobile.",
+    "a": false,
+    "e": "Peștii osoși n-au pleoape; ochii lor stau mereu deschiși."
+   },
+   {
+    "id": "ve-m3",
+    "at": "amfibieni",
+    "sec": "amfibieni",
+    "t": "mcq",
+    "q": "La ce grupă de vertebrate apare urechea medie?",
+    "o": [
+     "Pești",
+     "Amfibieni",
+     "Păsări"
+    ],
+    "a": 1,
+    "e": "Peștii au doar ureche internă; urechea medie apare la amfibieni."
+   },
+   {
+    "id": "ve-m4",
+    "at": "amfibieni",
+    "sec": "amfibieni",
+    "t": "tf",
+    "q": "La șerpi, pleoapele sunt sudate și transparente.",
+    "a": true,
+    "e": "De aceea ochii lor par de sticlă, cu privire fixă."
+   },
+   {
+    "id": "ve-m5",
+    "at": "pasari",
+    "sec": "pasari",
+    "t": "mcq",
+    "q": "Ce celule predomină în retina păsărilor de noapte?",
+    "o": [
+     "Celulele cu conuri",
+     "Celulele cu bastonașe",
+     "Celulele de susținere"
+    ],
+    "a": 1,
+    "e": "Bastonașele sunt pentru vederea nocturnă; la păsările de zi predomină conurile."
+   },
+   {
+    "id": "ve-m6",
+    "at": "mamifere",
+    "sec": "mamifere",
+    "t": "match",
+    "q": "Potrivește mamiferul cu mirosul lui (după manual).",
+    "pairs": [
+     [
+      "carnivorele",
+      "miros foarte dezvoltat"
+     ],
+     [
+      "primatele",
+      "miros slab dezvoltat"
+     ],
+     [
+      "cetaceele",
+      "lipsite de miros"
+     ]
+    ],
+    "e": "Manualul împarte mamiferele după miros în aceste trei grupe."
+   },
+   {
+    "id": "ve-m7",
+    "at": "mamifere",
+    "sec": "mamifere",
+    "t": "tf",
+    "q": "Ecolocația se bazează pe ecoul sunetelor de frecvență înaltă.",
+    "a": true,
+    "e": "Animalul emite ultrasunete și ascultă ecoul întors de obiecte."
+   },
+   {
+    "id": "ve-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Potrivește grupa cu particularitatea ei.",
+    "pairs": [
+     [
+      "pești",
+      "doar ureche internă"
+     ],
+     [
+      "amfibieni",
+      "linie laterală la mormoloci"
+     ],
+     [
+      "păsări",
+      "apare urechea externă"
+     ],
+     [
+      "mamifere",
+      "trei oscioare în urechea medie"
+     ]
+    ],
+    "e": "Urechea se completează de la o grupă la alta: internă → medie → externă."
+   },
+   {
+    "id": "ve-2",
+    "at": "final",
+    "sec": "amfibieni",
+    "t": "mcq",
+    "q": "Ce este membrana nictitantă?",
+    "o": [
+     "O pleoapă transparentă, a treia, care curăță ochiul fără să întrerupă vederea",
+     "Membrana timpanului la păsări",
+     "Pielea care acoperă ochii cârtiței"
+    ],
+    "a": 0,
+    "e": "Există la amfibieni, reptile, păsări și unele mamifere, dar nu la om."
+   },
+   {
+    "id": "ve-3",
+    "at": "final",
+    "sec": "mamifere",
+    "t": "mcq",
+    "q": "De ce ochiul balenei seamănă cu al peștilor?",
+    "o": [
+     "Pentru că balena e un pește",
+     "Pentru că amândouă s-au adaptat la viața în apă",
+     "Pentru că balena trăiește în peșteri"
+    ],
+    "a": 1,
+    "e": "Mediul acvatic: lipsesc glandele lacrimale, cristalinul e rotund, corneea e turtită."
+   },
+   {
+    "id": "ve-4",
+    "at": "final",
+    "sec": "amfibieni",
+    "t": "mcq",
+    "q": "De ce au reptilele gustul slab dezvoltat, după manual?",
+    "o": [
+     "Majoritatea înghit prada întreagă",
+     "N-au limbă",
+     "Trăiesc în apă"
+    ],
+    "a": 0,
+    "e": "Hrana nu stă în gură ca să fie gustată."
+   },
+   {
+    "id": "ve-5",
+    "at": "final",
+    "sec": "pesti",
+    "t": "tf",
+    "q": "Peștii care trăiesc în peșteri pot avea ochi fără cristalin și chiar fără nerv optic.",
+    "a": true,
+    "e": "În întuneric total, ochii nu folosesc și devin rudimentari."
+   },
+   {
+    "id": "ve-6",
+    "at": "final",
+    "sec": "pasari",
+    "t": "tf",
+    "q": "La păsări, pielea de la cioc are rol tactil.",
+    "a": true,
+    "e": "Ciocul simte atingerea, iar echilibrul și auzul sunt foarte perfecționate."
+   },
+   {
+    "id": "ve-7",
+    "at": "final",
+    "sec": "mamifere",
+    "t": "mcq",
+    "q": "Care animal NU folosește ecolocația?",
+    "o": [
+     "Liliacul",
+     "Delfinul",
+     "Broasca"
+    ],
+    "a": 2,
+    "e": "Liliecii și delfinii folosesc ecolocația; broasca nu."
+   },
+   {
+    "id": "ve-8",
+    "at": "final",
+    "sec": "mamifere",
+    "t": "mcq",
+    "q": "Ce particularitate au ochii mamiferelor insectivore care trăiesc în subteran?",
+    "o": [
+     "Sunt telescopici",
+     "Sunt rudimentari, acoperiți de piele",
+     "Au trei pleoape"
+    ],
+    "a": 1,
+    "e": "Exemplu: cârtița. În subteran, văzul contează puțin."
+   }
+  ]
+ },
  "atomul": {
   "title": "Atom. Element chimic. Simbol chimic",
   "subject": "Chimie",

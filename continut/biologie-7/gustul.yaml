@@ -253,8 +253,9 @@ surse:
 - '<a href="https://en.wikipedia.org/wiki/Gustatory_cortex">Gustatory cortex</a> (Wikipedia): aria gustativă primară, insula și operculul frontal.'
 - Desenele sunt făcute special pentru această pagină și sunt schematice.
 linkuri_subsol:
-- - ../chimie-7/atomul.html
-  - 'Lecția următoare de chimie: Atomul'
+- [nasul.html, "Lecția anterioară: Nasul și simțul mirosului"]
+- [pielea.html, "Lecția următoare: Pielea și sensibilitatea cutanată"]
+- [../chimie-7/atomul.html, "La chimie: Atomul"]
 intrebari:
 - id: g-m1
   at: alcatuire

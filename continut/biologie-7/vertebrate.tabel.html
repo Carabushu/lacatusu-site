@@ -1,0 +1,68 @@
+<div class="lab" id="lab-vert">
+<h3>Laborator: simțurile vertebratelor</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">A cui e?</button></div>
+<div class="ex">
+<svg class="urechi" style="max-width:560px;margin:0 auto 10px" viewBox="0 0 400 96" role="img" aria-label="Ce părți ale urechii are grupa aleasă: externă, medie, internă">
+<text x="200" y="16" font-size="14" text-anchor="middle" fill="#333" class="ut">Urechea la pești</text>
+<g class="u" data-u="ext"><rect x="20" y="28" width="110" height="44" rx="8" fill="#eee" stroke="#999"/><text x="75" y="56" font-size="14" text-anchor="middle">externă</text></g>
+<g class="u" data-u="med"><rect x="145" y="28" width="110" height="44" rx="8" fill="#eee" stroke="#999"/><text x="200" y="56" font-size="14" text-anchor="middle">medie</text></g>
+<g class="u" data-u="int"><rect x="270" y="28" width="110" height="44" rx="8" fill="#eee" stroke="#999"/><text x="325" y="56" font-size="14" text-anchor="middle">internă</text></g>
+<text x="200" y="90" font-size="12" text-anchor="middle" fill="#555c6b">colorat = există la grupa aleasă; dungat = abia începe să apară</text>
+<defs><pattern id="dungi" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fde2e4"/><rect width="4" height="8" fill="#f4a3ab"/></pattern></defs>
+</svg>
+
+<div class="tabs grup"></div>
+<div class="tabs simt"></div>
+</div>
+<div class="tabs raspuns" style="display:none"></div>
+<div class="out" aria-live="polite"></div>
+<p class="scor" style="font-size:15px;margin:8px 0 0" hidden></p>
+</div>
+<script>
+{
+const G = { pesti: 'Pești', amf: 'Amfibieni', rep: 'Reptile', pas: 'Păsări', mam: 'Mamifere' };
+const S = { tact: 'Tactil, termic', miros: 'Olfactiv', gust: 'Gustativ', vaz: 'Vizual', auz: 'Acustico-vestibular' };
+const D = {
+ pesti: { tact: 'Apare <b>linia laterală</b>, în tegument, pe laturile corpului: un organ de simț special care sesizează <b>curenții de apă</b>.', miros: 'Acuitatea mirosului este <b>variată</b> de la o specie la alta.', gust: 'Gustul este <b>slab dezvoltat</b>.', vaz: 'Peștii osoși <b>n-au pleoape</b>: ochii stau mereu deschiși. Peștii abisali au <b>ochi telescopici</b> (tubulari). Peștii din peșteri au <b>ochi rudimentari</b>, fără cristalin și chiar fără nerv optic.', auz: 'Există <b>numai urechea internă</b>.' },
+ amf: { tact: '<b>Mormolocii</b> au linie laterală.', miros: 'Mirosul este <b>slab dezvoltat</b>.', gust: 'Gustul este <b>slab dezvoltat</b>.', vaz: 'Două <b>pleoape mobile</b> și o <b>membrană transparentă</b> de apărare. Văd în culori și percep bine obiectele <b>în mișcare</b>. Cristalinul e mai puțin sferic decât la pești; corneea e convexă, dar în apă devine plată. Au <b>glande lacrimale</b>.', auz: '<b>Apare urechea medie.</b>' },
+ rep: { tact: 'Simțul tactil este <b>puțin dezvoltat</b>.', miros: 'Mirosul este <b>slab dezvoltat</b> (după manual).', gust: 'Gustul e <b>slab</b>, pentru că majoritatea reptilelor <b>înghit prada întreagă</b>.', vaz: 'Două pleoape mobile și o membrană transparentă: <b>a treia pleoapă</b>. La <b>șerpi</b>, pleoapele sunt sudate și transparente: ochi sticloși, privire fixă. Văd ziua, la amurg sau noaptea și percep culorile. Acomodarea: prin deplasarea sau deformarea cristalinului.', auz: 'Urechea internă și urechea medie. La <b>crocodili</b> începe să apară <b>urechea externă</b> (canal auditiv și un început de pavilion).' },
+ pas: { tact: 'Pielea de la <b>cioc</b> are rol tactil.', miros: 'La <b>răpitoarele de zi</b>, mirosul este bine dezvoltat (după manual).', gust: 'Gustul este <b>slab dezvoltat</b>.', vaz: 'Văz <b>bine dezvoltat</b>, în culori. Glande lacrimale, două pleoape și membrană transparentă. La păsările de <b>zi</b> predomină <b>conurile</b>, la cele de <b>noapte</b>, <b>bastonașele</b>.', auz: '<b>Apare urechea externă.</b> Auzul este foarte perfecționat, iar simțul static (echilibrul) e perfecționat: se vede din echilibrul perfect în zbor.' },
+ mam: { tact: 'Simțul tactil este <b>bine dezvoltat</b>.', miros: 'Miros <b>foarte dezvoltat</b> (carnivorele), <b>slab dezvoltat</b> (primatele) sau <b>lipsă</b> (cetaceele: balena, delfinul).', gust: 'Gustul este <b>bine dezvoltat</b>, inclusiv la om.', vaz: 'Două pleoape mobile cu <b>gene</b>. La insectivorele din subteran, ochii sunt rudimentari, acoperiți de piele. La <b>cetacee</b>, ochiul seamănă cu al peștilor: fără glande lacrimale, cristalin rotund, cornee turtită.', auz: 'Apar <b>pavilioanele</b>, iar în urechea medie sunt <b>trei oscioare</b>. Pavilion mare la lilieci, iepuri, rumegătoare; redus la cârtiță și la cetacee.' }
+};
+const C = [
+ ['Are linie laterală care simte curenții de apă (adultul).', 'pesti'],
+ ['Are doar ureche internă.', 'pesti'],
+ ['La aceste animale apare pentru prima dată urechea medie.', 'amf'],
+ ['Majoritatea înghit prada întreagă, de aceea gustul e slab.', 'rep'],
+ ['La unele dintre ele pleoapele sunt sudate și transparente: privire fixă.', 'rep'],
+ ['La ele apare pentru prima dată urechea externă.', 'pas'],
+ ['Pielea de la cioc are rol tactil.', 'pas'],
+ ['Au trei oscioare în urechea medie și pavilioane.', 'mam'],
+ ['Pleoapele lor au gene.', 'mam'],
+ ['Mormolocii lor au linie laterală.', 'amf'],
+ ['Ochii celor care trăiesc în peșteri sunt rudimentari, fără cristalin.', 'pesti'],
+ ['La crocodili începe să apară urechea externă.', 'rep']
+];
+const lab = document.getElementById('lab-vert'), q = s => lab.querySelector(s), out = q('.out'), sc = q('.scor');
+let g = 'pesti', s = 'vaz', mode = 'ex', list = [], k = 0, ok = 0, first = true;
+const mk = (box, obj, attr, cur) => { box.innerHTML = ''; Object.keys(obj).forEach(id => { const b = document.createElement('button'); b.textContent = obj[id]; b.dataset[attr] = id; b.setAttribute('aria-pressed', id === cur); box.appendChild(b); }); };
+const U = { pesti: ['', '', 1], amf: ['', 1, 1], rep: ['d', 1, 1], pas: [1, 1, 1], mam: [1, 1, 1] };
+const urechi = () => { const u = U[g]; q('.ut').textContent = 'Urechea la ' + G[g].toLowerCase();
+  ['ext', 'med', 'int'].forEach((id, i) => q(`.u[data-u="${id}"] rect`).setAttribute('fill', u[i] === 1 ? '#f4a3ab' : u[i] === 'd' ? 'url(#dungi)' : '#eee')); };
+const show = () => { urechi(); out.innerHTML = `<b>${G[g]} · ${S[s].toLowerCase()}</b><br>${D[g][s]}`; };
+mk(q('.grup'), G, 'g', g); mk(q('.simt'), S, 's', s); mk(q('.raspuns'), G, 'r', null);
+q('.grup').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; g = b.dataset.g; q('.grup').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); show(); });
+q('.simt').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; s = b.dataset.s; q('.simt').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); show(); });
+const ask = () => { if (k >= list.length) { out.innerHTML = `<b>Gata! ${ok} din ${list.length} din prima încercare.</b> Apasă din nou „A cui e?” pentru o rundă nouă.`; return; }
+  out.innerHTML = `<b>Afirmația ${k + 1} din ${list.length}:</b> ${list[k][0]}<br>Atinge grupa de vertebrate.`; };
+q('.raspuns').addEventListener('click', e => { const b = e.target.closest('button'); if (!b || k >= list.length) return;
+  if (b.dataset.r === list[k][1]) { if (first) ok++; k++; first = true; sc.textContent = `Corecte din prima: ${ok}`; out.innerHTML = `<span style="color:var(--good)">✔ Corect: ${G[b.dataset.r]}.</span>`; setTimeout(ask, 1300); }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu la ${G[b.dataset.r].toLowerCase()}.</span> ${list[k][0]}`; } });
+lab.querySelectorAll('.mod button').forEach(b => b.addEventListener('click', () => {
+  mode = b.dataset.m; lab.querySelectorAll('.mod button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  q('.ex').style.display = mode === 'ex' ? '' : 'none'; q('.raspuns').style.display = mode === 'joc' ? '' : 'none'; sc.hidden = mode !== 'joc';
+  if (mode === 'joc') { list = C.slice().sort(() => Math.random() - .5).slice(0, 8); k = 0; ok = 0; first = true; sc.textContent = 'Corecte din prima: 0'; ask(); } else show();
+}));
+show();
+}
+</script>
