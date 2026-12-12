@@ -1,0 +1,170 @@
+slug: razboiul-rece
+titlu: "Democrație versus comunism. Războiul Rece (1947–1991)"
+eticheta: "Istorie · Unitatea 4 · Lecția 4 din 9"
+intrebare: "Cum poți purta un război 45 de ani fără ca cele două superputeri să tragă vreodată direct una în alta?"
+intro: "După 1945, Europa s-a rupt în două: democrații în Vest, regimuri comuniste în Est, despărțite de o „Cortină de Fier”. Afli cum se deosebeau cele două lumi și cum SUA și URSS s-au înfruntat prin alianțe, crize, rachete și războaie „calde” în alte țări."
+durata: cam 30 de minute
+descriere: "Lecție de istorie pentru clasa a VII-a: democrație versus comunism după 1945, forme de guvernământ (republică, monarhie; sistem parlamentar, prezidențial, semiprezidențial), stat unitar și federal, Războiul Rece, Cortina de Fier, NATO, Tratatul de la Varșovia, Blocada Berlinului, Coreea, Criza rachetelor din Cuba, Gorbaciov, 1989."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un zid care desparte două jumătăți ale unei hărți, cu o stea în dreapta și o stea în stânga">
+  <rect x="40" y="90" width="150" height="220" rx="10" fill="rgba(255,255,255,.3)"/>
+  <rect x="210" y="90" width="150" height="220" rx="10" fill="rgba(255,255,255,.15)"/>
+  <g fill="#fff"><rect x="188" y="70" width="24" height="260"/></g>
+  <g stroke="#7a4410" stroke-width="3"><path d="M188 110 H212 M188 150 H212 M188 190 H212 M188 230 H212 M188 270 H212 M188 310 H212"/></g>
+  <path d="M115 150 l10 30 h31 l-25 18 l10 30 l-26 -19 l-26 19 l10 -30 l-25 -18 h31Z" fill="#fff"/>
+  <path d="M285 150 l10 30 h31 l-25 18 l10 30 l-26 -19 l-26 19 l10 -30 l-25 -18 h31Z" fill="#ffd166"/>
+  </svg>
+ghiceste:
+  intrebare: "De ce i se spune „Rece” acestui război?"
+  variante: "a) pentru că s-a purtat mai ales iarna · b) pentru că SUA și URSS nu s-au luptat niciodată direct, cu armatele lor · c) pentru că s-a purtat la Polul Nord"
+  raspuns: |
+    **b)** Cele două superputeri aveau bombe atomice: un război direct ar fi distrus lumea. Așa că s-au înfruntat prin **alianțe, cursa înarmărilor, propagandă, spioni** și prin războaie „calde” purtate în alte țări (Coreea, Vietnam, Afganistan).
+sectiuni:
+- id: modele
+  titlu: "Două lumi: democrație și comunism"
+  toc: Două modele
+  md: |
+    După 1945, **Europa de Vest** a revenit la **democrația parlamentară**. În **Europa de Est**, ocupată de Armata Roșie, s-au instalat regimuri comuniste după modelul sovietic, numite „**democrații populare**” (deși nu erau democrații).
+
+    | | Statul democratic | Statul comunist |
+    |---|---|---|
+    | Partidele | **pluralism politic**: multe partide | **partid unic**: Partidul Comunist |
+    | Alegerile | **libere** | fără opțiuni reale |
+    | Drepturile | respectate, apărate de justiție | încălcate; **teroare** prin poliția politică |
+    | Proprietatea | privată | **naționalizată**, agricultura **colectivizată** |
+    | Liderul | ales și controlat | **cultul personalității** |
+    | Forma de stat | republică sau monarhie | doar republică (monarhia a fost înlăturată) |
+
+    :::ro România devine „republică populară”
+    Pe **30 decembrie 1947**, regele **Mihai I** a fost obligat să abdice, iar comuniștii au proclamat **Republica Populară Română**. Au urmat naționalizarea (1948), colectivizarea (1949–1962), închisorile politice. Regimul a durat până la **Revoluția din decembrie 1989**.
+    :::
+
+    [[mini]]
+- id: organizare
+  titlu: "Cum se organizează un stat"
+  toc: Organizarea
+  md: |
+    Ca să înțelegi știrile, trebuie să știi trei feluri de a împărți statele:
+
+    :::cards
+    **După șeful statului** **republică** (președinte ales: Franța, Germania, Italia, România) sau **monarhie** (rege: Marea Britanie, Spania, Belgia, Suedia).
+    **Sistem parlamentar** șeful statului are rol mai ales **simbolic**; guvernul răspunde în fața parlamentului (Marea Britanie, Italia, Germania).
+    **Sistem prezidențial** președintele are puteri mari: e **șeful statului și șeful guvernului** (SUA, Brazilia).
+    **Sistem semiprezidențial** și președintele, și primul-ministru au roluri active (Franța; România după 1989).
+    **Stat unitar (centralizat)** totul se conduce din capitală (Franța, România).
+    **Stat federal** statele sau regiunile au propriile parlamente și guverne (SUA, Germania, Brazilia, Rusia).
+    :::
+
+    Statele mai pot fi **naționale** (o națiune majoritară) sau **multinaționale** (mai multe naționalități, niciuna dominantă: Belgia, Canada, fosta URSS).
+
+    :::sci Ce știu istoricii azi
+    Manualul spune că în sistemul prezidențial șeful statului „ocupă de obicei și funcția de prim-ministru”. Mai exact: în **SUA nu există prim-ministru**. Președintele conduce el însuși guvernul (administrația), dar nu poate dizolva Congresul, iar Congresul votează legile: puterile sunt **separate** și se controlează reciproc.
+    :::
+
+    [[mini]]
+- id: rece
+  titlu: "Războiul Rece și Cortina de Fier"
+  toc: Războiul Rece
+  md: |
+    **Războiul Rece** a fost conflictul **politic, ideologic, economic și militar** dintre **SUA** și aliații lor democrați (blocul de Vest) și **URSS** cu statele comuniste (blocul de Est), de la sfârșitul anilor 1940 până în **1991**.
+
+    În **1946**, la **Fulton**, în SUA, fostul premier britanic **Winston Churchill** a spus că o „**Cortină de Fier**” a căzut peste Europa, de la **Stettin** (Marea Baltică) la **Trieste** (Marea Adriatică). Expresia a rămas numele graniței păzite dintre cele două lumi.
+
+    :::cards
+    **NATO (1949)** Organizația Tratatului Atlanticului de Nord: SUA, Canada și statele din vestul Europei.
+    **Tratatul de la Varșovia (1955)** alianța militară a URSS cu statele comuniste din Europa, inclusiv **România**.
+    **Cursa înarmărilor** bombe atomice (SUA 1945, URSS 1949), apoi rachete nucleare tot mai multe.
+    **Pe plan economic** economia de piață contra economiei centralizate (Planul Marshall contra CAER).
+    **Pe plan politic** spioni, propagandă, presiuni diplomatice, sport și cultură.
+    **Războaie „calde”** lupte reale în alte țări: **Coreea (1950–1953)**, **Vietnam**, **Afganistan (1979–1988)**.
+    :::
+
+    :::test
+    **Manualul** dă mai multe date de început: titlul lecției spune 1945–1991, titlul paginii 1947–1991.
+    ---
+    Istoricii **nu au o dată unică** de început. Cel mai des se folosește **1947**, anul în care președintele american Truman a anunțat că SUA vor ajuta statele amenințate de comunism (**doctrina Truman**). Alții pornesc din 1945 sau 1946 (discursul lui Churchill). Sfârșitul e clar: **1991**, destrămarea URSS.
+    :::
+
+    [[mini]]
+- id: crize
+  titlu: "Crizele care puteau aprinde lumea"
+  toc: Crizele
+  md: |
+    [[lab axa]]
+
+    [[fig berlin-pod-aerian.webp | Copii și adulți privesc de pe o movilă un avion cu patru motoare care trece jos deasupra lor | Berlinezi privesc un avion american C-54 care aterizează pe aeroportul Tempelhof, în timpul podului aerian, 1948. Foto: Henry Ries (forțele aeriene ale SUA), domeniu public, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:C-54_landing_at_Tempelhof.jpg).]]
+
+    :::chain
+    - **Blocada Berlinului (1948–1949):** URSS a blocat drumurile spre Berlinul de Vest. Americanii și britanicii au adus hrană și cărbune **cu avioanele**, aproape un an (podul aerian), până când sovieticii au renunțat.
+    - **Criza Suezului (1956):** Egiptul (Nasser) a naționalizat **Canalul de Suez**, controlat de Marea Britanie și Franța, care au atacat împreună cu Israelul; SUA și URSS i-au obligat să se retragă.
+    - **Zidul Berlinului (1961):** ca să-și oprească cetățenii să fugă în Vest, Germania de Est a construit un zid prin mijlocul orașului.
+    - **Criza rachetelor din Cuba (octombrie 1962):** URSS a instalat rachete nucleare în Cuba, la 150 km de SUA. Timp de 13 zile, lumea a fost la un pas de un război nuclear. Hrușciov a retras rachetele, iar SUA au promis că nu vor invada Cuba (și și-au retras în secret rachetele din Turcia).
+    :::
+
+    :::sci Ce știu istoricii azi
+    Manualul spune că în **1983** NATO și URSS au fost „la un pas” de războiul nuclear. Atunci, un exercițiu militar al NATO (**Able Archer 83**) a fost luat de unii conducători sovietici drept pregătirea unui atac real. Documentele deschise după 1990 arată că pericolul a fost mai mare decât se știa, dar istoricii încă discută **cât de aproape** a fost lumea de război.
+    :::
+
+    [[mini]]
+- id: sfarsit
+  titlu: "Cum s-a terminat"
+  toc: Sfârșitul
+  md: |
+    În **1985**, la conducerea URSS a venit **Mihail Gorbaciov** (1931–2022). Economia sovietică era în criză, așa că a lansat reforme: **perestroika** (reconstrucție) și **glasnost** (transparență, mai multă libertate de exprimare). A semnat tratate de reducere a armelor nucleare cu SUA și a lăsat statele din Est să-și aleagă singure drumul. A primit **Premiul Nobel pentru Pace (1990)**.
+
+    În **1989**, regimurile comuniste din Europa Centrală și de Est au căzut, unul după altul: Polonia, Ungaria, Germania de Est (Zidul Berlinului cade pe **9 noiembrie**), Cehoslovacia, Bulgaria, **România** (**Revoluția din decembrie 1989**, singura sângeroasă). În **1991**, Tratatul de la Varșovia și CAER s-au desființat, iar **URSS s-a destrămat** în 15 state. Războiul Rece se încheiase.
+
+    [[fig zidul-berlin-1989.webp | Mulțime de oameni urcați pe Zidul Berlinului, în fața Porții Brandenburg | Germani din Est și din Vest pe Zidul Berlinului, în fața Porții Brandenburg, la sfârșitul lui 1989. Foto: fotograf necunoscut, reproducere de Lear 21, CC BY-SA 3.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg).]]
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Precizați două trăsături ale regimurilor comuniste instaurate după 1945.
+
+    **Răspuns:** 1) **partidul unic** și eliminarea pluralismului politic; 2) **naționalizarea** proprietății private și **colectivizarea** agriculturii. (Alte răspunsuri corecte: teroarea poliției politice, cultul personalității, planificarea economiei, încălcarea drepturilor cetățenești.)
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Democrație** (Vest): pluralism, alegeri libere, drepturi respectate. **Comunism** (Est): partid unic, teroare, naționalizare, colectivizare, cultul personalității."
+- "Forme de stat: **republică / monarhie**; sistem **parlamentar** (șef de stat simbolic), **prezidențial** (SUA), **semiprezidențial** (Franța, România); stat **unitar / federal**."
+- "**Războiul Rece** (1947–1991): SUA contra URSS; **Cortina de Fier** (Churchill, Fulton, 1946); **NATO (1949)** contra **Tratatului de la Varșovia (1955)**."
+- "Crize: **Blocada Berlinului (1948–1949)**, **Coreea (1950–1953)**, **Suez (1956)**, **Zidul Berlinului (1961)**, **rachetele din Cuba (1962)**."
+- "Sfârșitul: **Gorbaciov** (1985, perestroika, glasnost) → căderea comunismului (**1989**) → destrămarea URSS (**1991**)."
+greseli:
+- ["România a fost membră NATO în timpul Războiului Rece.", "În Războiul Rece, România a făcut parte din Tratatul de la Varșovia; a intrat în NATO abia în 2004."]
+- ["În Războiul Rece, armatele SUA și URSS s-au luptat direct în Europa.", "Nu s-au luptat direct; s-au înfruntat prin alianțe, cursa înarmărilor și războaie „calde” în alte țări."]
+- ["Expresia „Cortina de Fier” a fost folosită prima dată de Stalin.", "A făcut-o celebră Winston Churchill, la Fulton (SUA), în 1946."]
+- ["În sistemul parlamentar, președintele are puteri foarte mari.", "În sistemul parlamentar, șeful statului are rol mai ales simbolic; puteri mari are președintele în sistemul prezidențial (SUA)."]
+glosar:
+- [Războiul Rece, "conflictul dintre blocul occidental (SUA) și cel comunist (URSS), 1947–1991, fără luptă directă între superputeri"]
+- [Cortina de Fier, "granița păzită care despărțea Europa de Vest de Europa comunistă"]
+- [NATO, "alianța militară a SUA, Canadei și a statelor democratice din Europa (1949)"]
+- [Tratatul de la Varșovia, "alianța militară a URSS și a statelor comuniste europene (1955–1991)"]
+- [pluralism politic, "existența mai multor partide care concurează liber la alegeri"]
+- [stat federal, "stat în care regiunile au propriile parlamente și guverne"]
+- [perestroika, "„reconstrucție”: reformele lui Gorbaciov în URSS"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 4, Lecția 2."
+- "[Sinews of Peace (Iron Curtain Speech)](https://winstonchurchill.org/resources/speeches/1946-1963-elder-statesman/the-sinews-of-peace/) (International Churchill Society): Fulton, 5 martie 1946."
+- "[Cold War](https://en.wikipedia.org/wiki/Cold_War) (Wikipedia): datarea începutului (1947, doctrina Truman) și sfârșitul (1991)."
+- "[Able Archer 83](https://en.wikipedia.org/wiki/Able_Archer_83) (Wikipedia): exercițiul NATO din noiembrie 1983 și dezbaterea istoricilor."
+- "[Cuban Missile Crisis](https://www.jfklibrary.org/learn/about-jfk/jfk-in-history/cuban-missile-crisis) (JFK Library): octombrie 1962, 13 zile."
+- "[Mikhail Gorbachev, Nobel Peace Prize 1990](https://www.nobelprize.org/prizes/peace/1990/gorbachev/facts/) (Nobel Prize)."
+linkuri_subsol:
+- [protestul-tinerilor.html, "Lecția anterioară: Protestul tinerei generații"]
+- [uniunea-europeana.html, "Lecția următoare: Uniunea Europeană"]
+intrebari:
+- {id: "hq-m1", at: modele, sec: modele, t: mcq, q: "Ce trăsătură aparține unui regim comunist?", o: ["partidul unic", "pluralismul politic", "alegerile libere"], a: 0, e: "Partidul Comunist conducea singur statul."}
+- {id: "hq-m2", at: modele, sec: modele, t: tf, q: "Statele comuniste puteau fi și monarhii.", a: false, e: "Fals: erau toate republici; monarhia a fost înlăturată (în România, la 30 decembrie 1947)."}
+- {id: "hq-m3", at: organizare, sec: organizare, t: mcq, q: "Ce sistem politic are SUA?", o: ["prezidențial", "parlamentar", "semiprezidențial"], a: 0, e: "Președintele e și șeful statului, și șeful guvernului."}
+- {id: "hq-m4", at: organizare, sec: organizare, t: mcq, q: "Care dintre aceste state este federal?", o: ["Germania", "Franța", "România"], a: 0, e: "Și SUA, Brazilia, Rusia; Franța și România sunt state unitare."}
+- {id: "hq-m5", at: rece, sec: rece, t: match, q: "Potrivește alianța cu anul înființării.", pairs: [["NATO", "1949"], ["Tratatul de la Varșovia", "1955"], ["CAER", "1949 (organizație economică)"]], e: "NATO și CAER în 1949; Tratatul de la Varșovia în 1955."}
+- {id: "hq-m6", at: crize, sec: crize, t: mcq, q: "Ce criză a adus lumea cel mai aproape de un război nuclear, în 1962?", o: ["Criza rachetelor din Cuba", "Blocada Berlinului", "Criza Suezului"], a: 0, e: "13 zile, în octombrie 1962."}
+- {id: "hq-m7", at: sfarsit, sec: sfarsit, t: mcq, q: "Ce înseamnă „glasnost”?", o: ["transparență", "reconstrucție", "cortină"], a: 0, e: "Perestroika înseamnă reconstrucție."}
+- {id: "hq-1", at: final, sec: rece, t: mcq, q: "Cine a folosit expresia „Cortina de Fier”, la Fulton, în 1946?", o: ["Winston Churchill", "Harry Truman", "Iosif Stalin", "Mihail Gorbaciov"], a: 0, e: "Fostul premier britanic, într-un discurs în SUA."}
+- {id: "hq-2", at: final, sec: crize, t: tf, q: "În timpul Blocadei Berlinului, Vestul a aprovizionat Berlinul de Vest cu avioane.", a: true, e: "Podul aerian, 1948–1949."}
+- {id: "hq-3", at: final, sec: rece, t: tf, q: "România a făcut parte din Tratatul de la Varșovia.", a: true, e: "Din 1955 până la desființarea lui, în 1991."}
+- {id: "hq-4", at: final, sec: crize, t: match, q: "Potrivește criza cu anul.", pairs: [["Blocada Berlinului", "1948"], ["Criza Suezului", "1956"], ["Zidul Berlinului", "1961"], ["Criza rachetelor din Cuba", "1962"]], e: "Crizele majore ale Războiului Rece."}
+- {id: "hq-5", at: final, sec: organizare, t: mcq, q: "În ce sistem politic șeful statului are un rol mai ales simbolic?", o: ["parlamentar", "prezidențial", "totalitar", "federal"], a: 0, e: "De exemplu regele Marii Britanii sau președintele Italiei."}
+- {id: "hq-6", at: final, sec: sfarsit, t: num, q: "Războiul Rece a durat din 1947 până în 1991. Câți ani a durat?", a: 44, e: "1991 − 1947 = 44 de ani."}
+- {id: "hq-7", at: final, sec: rece, t: tf, q: "Războiul din Coreea a fost un „război cald” purtat în timpul Războiului Rece.", a: true, e: "1950–1953, între Coreea de Nord (sprijinită de URSS și China) și Coreea de Sud (sprijinită de SUA și ONU)."}
+- {id: "hq-8", at: final, sec: sfarsit, t: mcq, q: "Care eveniment a încheiat Războiul Rece?", o: ["destrămarea URSS (1991)", "Criza rachetelor din Cuba", "înființarea NATO", "moartea lui Stalin"], a: 0, e: "Decembrie 1991."}

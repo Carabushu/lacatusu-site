@@ -1,0 +1,135 @@
+slug: drepturile-omului
+titlu: "Studiu de caz: Declarația Universală a Drepturilor Omului"
+eticheta: "Istorie · Unitatea 4 · Lecția 2 din 9 (studiu de caz)"
+intrebare: "Ai drepturi doar pentru că te-ai născut om? Cine a scris asta și de ce abia în 1948?"
+intro: "După ororile războiului și ale Holocaustului, statele lumii au scris pentru prima dată, împreună, o listă de drepturi pe care le are orice om. Afli ce conține, cine a scris-o și de ce unele state n-au votat-o."
+durata: cam 20 de minute
+descriere: "Studiu de caz pentru clasa a VII-a: Declarația Universală a Drepturilor Omului (ONU, 10 decembrie 1948), Eleanor Roosevelt, declarațiile din 1776 și 1789, tipuri de drepturi, Convenția Europeană a Drepturilor Omului, Convenția cu privire la drepturile copilului, Charta 77, Paul Goma."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un document cu sigiliu, ținut de două mâini, deasupra căruia zboară un porumbel">
+  <rect x="120" y="110" width="160" height="210" rx="10" fill="#fff"/>
+  <g stroke="#7a4410" stroke-width="6" stroke-linecap="round"><path d="M145 150 H255"/><path d="M145 180 H255"/><path d="M145 210 H230"/><path d="M145 240 H250"/></g>
+  <circle cx="240" cy="285" r="22" fill="#ffd166"/><path d="M230 300 l-8 26 l18 -10 l18 10 l-8 -26" fill="#ffd166"/>
+  <path d="M90 300 q20 -30 40 -10 v40 h-40Z M310 300 q-20 -30 -40 -10 v40 h40Z" fill="rgba(255,255,255,.55)"/>
+  <path d="M170 70 q30 -30 60 0 q-15 -5 -25 8 q15 2 25 15 q-30 5 -45 -8 q-5 10 -20 12 q8 -12 5 -27Z" fill="#fff"/>
+  </svg>
+ghiceste:
+  intrebare: "Câte state au votat **împotriva** Declarației Universale a Drepturilor Omului, în 1948?"
+  variante: "a) niciunul · b) 8, în frunte cu URSS · c) jumătate dintre membrii ONU"
+  raspuns: |
+    **a) niciunul.** 48 de state au votat „pentru”, **niciunul „împotrivă”**, iar **8 s-au abținut**: URSS, Ucraina și Belarus (republici sovietice), Polonia, Cehoslovacia, Iugoslavia, Africa de Sud și Arabia Saudită. Abținerea nu e un vot contra, dar arăta că acele regimuri nu voiau să-și lege mâinile.
+sectiuni:
+- id: nasterea
+  titlu: "Cum s-a născut Declarația"
+  toc: Nașterea
+  md: |
+    După cel de-Al Doilea Război Mondial și după **Holocaust**, statele au înțeles că trebuie să existe niște drepturi pe care **niciun guvern să nu le poată lua**. Organizația Națiunilor Unite (**ONU**), înființată în 1945, a pus o comisie să le scrie.
+
+    Comisia a fost condusă de **Eleanor Roosevelt** (1884–1962), văduva președintelui american Franklin D. Roosevelt, activistă pentru drepturile omului. Au lucrat în ea juriști și diplomați din toată lumea (Franța, China, Liban, Canada și altele).
+
+    [[fig eleanor-roosevelt-udhr.webp | Eleanor Roosevelt ține în mâini un afiș mare cu textul Declarației Universale a Drepturilor Omului | Eleanor Roosevelt cu Declarația Universală a Drepturilor Omului (afiș în limba engleză), 1949. Foto: FDR Presidential Library & Museum, CC BY 2.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_UDHR.jpg).]]
+
+    Pe **10 decembrie 1948**, la **Paris**, Adunarea Generală a ONU a adoptat **Declarația Universală a Drepturilor Omului** (Rezoluția 217). De aceea, **10 decembrie** este **Ziua internațională a drepturilor omului**.
+
+    :::test
+    **Manualul:** Declarația a fost semnată de 58 de state; multe s-au abținut, între ele URSS și statele din Estul Europei.
+    ---
+    ONU avea atunci **58 de membri**. La vot, **48** au fost pentru, **0** împotrivă, **8** s-au abținut (URSS, RSS Ucraineană, RSS Bielorusă, Polonia, Cehoslovacia, Iugoslavia, Africa de Sud, Arabia Saudită), iar 2 n-au votat. Declarația nu se „semnează” ca un tratat: se adoptă prin vot.
+    :::
+
+    [[mini]]
+- id: continut
+  titlu: "Ce conține"
+  toc: Conținutul
+  md: |
+    Declarația are un **Preambul** și **30 de articole**. Primul spune ideea de bază: toți oamenii se nasc **liberi și egali în demnitate și în drepturi**.
+
+    [[lab drepturi]]
+
+    **Moștenirea:** Declarația s-a inspirat din două texte mai vechi:
+
+    :::cards
+    **1776, SUA** **Declarația de Independență** a coloniilor americane: toți oamenii sunt creați egali și au dreptul la viață, libertate și căutarea fericirii.
+    **1789, Franța** **Declarația Drepturilor Omului și Cetățeanului**, din Revoluția Franceză: oamenii se nasc liberi și egali în drepturi; legea e aceeași pentru toți.
+    **1948, ONU** Declarația Universală: drepturile sunt pentru **toți oamenii de pe Pământ**, nu doar pentru cetățenii unui stat.
+    :::
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Precizați o asemănare și o deosebire între Declarația din 1789 și cea din 1948.
+
+    **Asemănare:** ambele spun că oamenii se nasc **liberi și egali în drepturi** și că sunt **egali în fața legii**. **Deosebire:** Declarația din 1789 era a unui singur stat (Franța) și vorbea despre drepturile **cetățeanului**; cea din 1948 a fost adoptată de **ONU** și e **universală** (pentru orice om). În plus, cea din 1948 adaugă drepturi **economice și sociale**: muncă, educație, odihnă.
+    :::
+
+    [[mini]]
+- id: valoare
+  titlu: "O promisiune, nu o lege"
+  toc: Valoarea
+  md: |
+    Declarația **nu este un tratat internațional**: un stat care o încalcă **nu poate fi pedepsit** pe baza ei. Este un **ideal** comun, „o țintă” spre care trebuie să meargă toate popoarele. ONU a cerut statelor să o publice și să o predea în **școli**. A fost tradusă în **peste 500 de limbi**, mai mult decât orice alt document.
+
+    Ideile ei au fost transformate apoi în **tratate** obligatorii:
+
+    | Anul | Documentul |
+    |---|---|
+    | 1950 | **Convenția Europeană a Drepturilor Omului** (Consiliul Europei), în vigoare din 1953; cetățenii pot face plângere la Curtea de la Strasbourg |
+    | 1966 | două pacte ONU (drepturi civile și politice; drepturi economice, sociale și culturale) |
+    | 1989 | **Convenția ONU cu privire la drepturile copilului** (20 noiembrie), adoptată de România prin Legea 18/1990 |
+
+    [[mini]]
+- id: est
+  titlu: "Drepturile omului dincolo de Cortina de Fier"
+  toc: În Est
+  md: |
+    În statele comuniste, constituțiile scriau frumos despre drepturi, dar **libertatea de exprimare, de asociere și de circulație** nu erau respectate. Unii oameni curajoși au protestat:
+
+    :::cards
+    **Charta 77 (Cehoslovacia)** un grup de intelectuali, între ei scriitorul **Václav Havel**, cer regimului să respecte drepturile omului, ianuarie 1977. Havel a devenit președinte după 1989.
+    **Paul Goma (România)** scriitorul **Paul Goma** pornește în 1977 o mișcare pentru drepturile omului, cea mai cunoscută acțiune de acest fel din România comunistă. A fost arestat, apoi forțat să plece din țară.
+    :::
+
+    :::ro România și Declarația
+    România a intrat în ONU abia pe **14 decembrie 1955**, de aceea manualul spune că a „semnat” Declarația în 1955. Regimul comunist o încălca însă zilnic: zeci de mii de oameni au fost închiși pentru opiniile lor. Azi, drepturile omului sunt garantate de **Constituția României** (1991) și de Convenția Europeană a Drepturilor Omului, pe care România a ratificat-o în **1994**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**10 decembrie 1948**, Paris: ONU adoptă **Declarația Universală a Drepturilor Omului** (Rezoluția 217); de atunci, 10 decembrie e Ziua drepturilor omului."
+- "Comisia a fost condusă de **Eleanor Roosevelt**; 48 de voturi pentru, 0 contra, 8 abțineri (URSS și aliații ei, Africa de Sud, Arabia Saudită)."
+- "Preambul + **30 de articole**: drepturi **civile, politice, economice și sociale**; inspirată din declarațiile din **1776 (SUA)** și **1789 (Franța)**."
+- "Nu e tratat: încălcarea ei nu aduce pedepse; ideile ei au trecut în tratate: **Convenția Europeană (1950)**, **Convenția drepturilor copilului (1989)**."
+- "În Est: **Charta 77** (Cehoslovacia), mișcarea lui **Paul Goma** (România, 1977)."
+greseli:
+- ["Declarația Universală a fost adoptată de NATO.", "A fost adoptată de ONU (Adunarea Generală), la Paris, în 1948."]
+- ["Un stat care încalcă Declarația este pedepsit automat.", "Declarația nu este un tratat; abia tratatele de după ea (de exemplu Convenția Europeană) au putere de lege."]
+- ["Declarația din 1789 este americană.", "Declarația Drepturilor Omului și Cetățeanului (1789) este franceză; cea americană este Declarația de Independență (1776)."]
+glosar:
+- [ONU, "Organizația Națiunilor Unite, înființată în 1945 pentru menținerea păcii"]
+- [drepturile omului, "drepturile pe care le are orice om doar pentru că este om"]
+- [universal, "valabil pentru toată lumea"]
+- [a se abține, "a nu vota nici pentru, nici împotrivă"]
+- [tratat, "înțelegere scrisă între state, obligatorie pentru cele care o semnează"]
+- [Charta 77, "petiție a intelectualilor din Cehoslovacia pentru respectarea drepturilor omului (1977)"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 4, studiul de caz „Declarația universală a drepturilor omului”."
+- "[United Nations General Assembly Resolution 217 (III)](https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_217_(III)) (Wikipedia): 48 pentru, 8 abțineri, 58 de membri."
+- "[Universal Declaration of Human Rights](https://www.un.org/en/about-us/universal-declaration-of-human-rights) (ONU): textul integral."
+- "[Romania and the United Nations](https://en.wikipedia.org/wiki/Romania_and_the_United_Nations) (Wikipedia): România, membră ONU din 14 decembrie 1955."
+- "[Charter 77](https://en.wikipedia.org/wiki/Charter_77) (Wikipedia) și [Paul Goma](https://en.wikipedia.org/wiki/Paul_Goma) (Wikipedia)."
+- "[Convenția Europeană a Drepturilor Omului](https://www.echr.coe.int/european-convention-on-human-rights) (Consiliul Europei); România a ratificat-o în 1994."
+linkuri_subsol:
+- [reconstructia.html, "Lecția anterioară: Reconstrucție și modele economice"]
+- [protestul-tinerilor.html, "Lecția următoare: Protestul tinerei generații"]
+intrebari:
+- {id: "hj-m1", at: nasterea, sec: nasterea, t: mcq, q: "Ce organizație a adoptat Declarația Universală a Drepturilor Omului?", o: ["ONU", "NATO", "CAER"], a: 0, e: "Adunarea Generală a ONU, la Paris."}
+- {id: "hj-m2", at: nasterea, sec: nasterea, t: tf, q: "Ziua internațională a drepturilor omului este 10 decembrie.", a: true, e: "Ziua adoptării Declarației, în 1948."}
+- {id: "hj-m3", at: continut, sec: continut, t: mcq, q: "Câte articole are Declarația Universală?", o: ["30", "10", "240"], a: 0, e: "Un Preambul și 30 de articole."}
+- {id: "hj-m4", at: continut, sec: continut, t: match, q: "Potrivește documentul cu țara și anul.", pairs: [["Declarația de Independență", "SUA, 1776"], ["Declarația Drepturilor Omului și Cetățeanului", "Franța, 1789"], ["Declarația Universală", "ONU, 1948"]], e: "Cele trei mari declarații ale drepturilor."}
+- {id: "hj-m5", at: valoare, sec: valoare, t: tf, q: "Declarația Universală este un tratat internațional, iar statele care o încalcă sunt pedepsite.", a: false, e: "Fals: e un set de principii, fără consecințe juridice; ideile ei au fost preluate apoi în tratate."}
+- {id: "hj-m6", at: est, sec: est, t: mcq, q: "Cine a condus mișcarea pentru drepturile omului din România, în 1977?", o: ["Paul Goma", "Václav Havel", "Nicolae Titulescu"], a: 0, e: "Havel a fost unul dintre autorii Chartei 77, în Cehoslovacia."}
+- {id: "hj-1", at: final, sec: nasterea, t: mcq, q: "Cine a prezidat comisia care a pregătit Declarația?", o: ["Eleanor Roosevelt", "George Marshall", "Winston Churchill", "Robert Schuman"], a: 0, e: "Activistă pentru drepturile omului, văduva președintelui Franklin D. Roosevelt."}
+- {id: "hj-2", at: final, sec: continut, t: match, q: "Potrivește dreptul cu grupa lui.", pairs: [["dreptul la viață", "drept civil"], ["dreptul de vot", "drept politic"], ["dreptul la educație", "drept social"]], e: "Declarația cuprinde drepturi civile, politice, economice și sociale."}
+- {id: "hj-3", at: final, sec: nasterea, t: tf, q: "URSS și statele comuniste din Europa s-au abținut la votul Declarației.", a: true, e: "Împreună cu Africa de Sud și Arabia Saudită; nimeni n-a votat contra."}
+- {id: "hj-4", at: final, sec: valoare, t: mcq, q: "Ce document al Consiliului Europei, din 1950, a transformat drepturile în obligații pentru state?", o: ["Convenția Europeană a Drepturilor Omului", "Tratatul de la Roma", "Planul Marshall", "Charta 77"], a: 0, e: "În vigoare din 1953; plângerile ajung la Curtea de la Strasbourg."}
+- {id: "hj-5", at: final, sec: valoare, t: num, q: "Convenția ONU cu privire la drepturile copilului a fost adoptată în anul 1989. Câți ani au trecut de la Declarația Universală (1948)?", a: 41, e: "1989 − 1948 = 41 de ani."}
+- {id: "hj-6", at: final, sec: est, t: tf, q: "În statele comuniste, drepturile erau scrise în constituție, dar nu erau respectate.", a: true, e: "De aceea au apărut mișcări ca Charta 77 și mișcarea lui Paul Goma."}
+- {id: "hj-7", at: final, sec: est, t: mcq, q: "În ce an a devenit România membră a ONU?", o: ["1955", "1945", "1948", "1989"], a: 0, e: "14 decembrie 1955."}

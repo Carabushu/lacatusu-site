@@ -1,0 +1,133 @@
+slug: protestul-tinerilor
+titlu: "Studiu de caz: Protestul tinerei generații"
+eticheta: "Istorie · Unitatea 4 · Lecția 3 din 9 (studiu de caz)"
+intrebare: "Pot niște tineri cu flori în păr să oprească un război? Și ce se întâmpla cu tinerii care protestau în România comunistă?"
+intro: "Copiii născuți după război au crescut în pace și bunăstare, dar n-au mai vrut să tacă. Afli cum au protestat tinerii din Vest (hippie, Mai 1968) și ce au pățit tinerii care au îndrăznit să protesteze în Est."
+durata: cam 20 de minute
+descriere: "Studiu de caz pentru clasa a VII-a: protestul tinerei generații după 1945: Generația Beat, mișcarea hippie, Flower Power, Woodstock 1969, Bob Dylan, războiul din Vietnam, Mai 1968 în Franța, Fenomenul Pitești, studenții din Timișoara 1956 și Iași 1987."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O chitară și o floare mare, cu semnul păcii">
+  <circle cx="200" cy="150" r="80" fill="none" stroke="#fff" stroke-width="12"/>
+  <path d="M200 70 V230 M200 150 L143 207 M200 150 L257 207" stroke="#fff" stroke-width="12"/>
+  <g fill="#ffd166"><circle cx="110" cy="300" r="20"/><circle cx="140" cy="300" r="20"/><circle cx="125" cy="275" r="20"/><circle cx="125" cy="325" r="20"/></g>
+  <circle cx="125" cy="300" r="12" fill="#ff8c42"/>
+  <path d="M125 345 V385" stroke="#9fe09f" stroke-width="6"/>
+  <ellipse cx="290" cy="320" rx="40" ry="45" fill="rgba(255,255,255,.5)"/><circle cx="290" cy="320" r="12" fill="#7a4410"/>
+  <path d="M290 275 L330 200" stroke="#fff" stroke-width="10"/>
+  </svg>
+ghiceste:
+  intrebare: "Ce a pățit un elev român care, în anii 1950, scria manifeste împotriva regimului comunist?"
+  variante: "a) era chemat la directorul școlii · b) putea fi condamnat la ani grei de închisoare · c) nimic, era doar un copil"
+  raspuns: |
+    **b)** Elevi de liceu din organizații anticomuniste (ca organizația „Avram Iancu”, din care făceau parte elevi de la licee din București) au fost arestați și condamnați la ani de închisoare. În Vest, tinerii protestau în stradă; în Est, protestul putea costa libertatea.
+sectiuni:
+- id: generatia
+  titlu: "O generație nouă"
+  toc: Generația
+  md: |
+    Tinerii născuți după 1945 (**baby boom**) n-au cunoscut ororile războiului. În Occident au crescut în **bunăstare**, au mers mai mult la școală, aveau televizor, radio și discuri. Totuși, lumea lor avea mari probleme:
+
+    :::cards
+    **Războiul din Vietnam** din 1965, sute de mii de tineri americani erau trimiși să lupte, mulți **încorporați obligatoriu**.
+    **Discriminarea rasială** afro-americanii luptau pentru **drepturi civile**, conduși de pastorul **Martin Luther King Jr.**
+    **Bomba atomică** cursa înarmărilor nucleare dintre SUA și URSS.
+    **Societatea de consum** tinerii o criticau ca fiind preocupată doar de bani și cumpărături.
+    :::
+
+    [[mini]]
+- id: hippie
+  titlu: "Hippie și Flower Power"
+  toc: Hippie
+  md: |
+    Drumul l-au deschis poeții **Generației Beat** (anii 1950), ca **Allen Ginsberg**, care criticau o societate a mașinilor și a războaielor.
+
+    În anii 1960 a apărut în SUA mișcarea **hippie**. Hippioții contestau **consumul**, **războiul din Vietnam** și marile companii care urmăreau doar profitul. Trăiau în comunități, purtau haine colorate și părul lung, protestau în stradă. Simbolul lor era **floarea**: de aici expresia **Flower Power** („puterea florilor”).
+
+    [[fig vietnam-protest.webp | O tânără protestatară întinde o floare spre un șir de polițiști militari cu căști și puști | O tânără le oferă o floare polițiștilor militari care păzeau Pentagonul, la protestul împotriva războiului din Vietnam, 21 octombrie 1967. Foto: S.Sgt. Albert R. Simpson (armata SUA), domeniu public, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_female_demonstrator_offers_a_flower_to_military_police_on_guard_at_the_Pentagon_during_an_anti-Vietnam_demonstration._Arlington,_Virginia,_USA.jpg).]]
+
+    **Muzica** a fost vocea lor. **Bob Dylan** (născut în 1941; pe numele adevărat Robert Allen Zimmerman) a scris cântece împotriva războiului și pentru drepturile civile, ca „Blowin' in the Wind” (1963). În 2016 a primit **Premiul Nobel pentru Literatură**. Cel mai mare moment al mișcării a fost **festivalul de la Woodstock** (statul New York), în august **1969**, cu aproape 400 000 de tineri.
+
+    :::sci Ce știu istoricii azi
+    Manualul dă anul 1960 pentru apariția mișcării hippie. Cuvântul și mișcarea au devenit cunoscute abia la **mijlocul anilor 1960** (1965–1967), mai ales la San Francisco. Iar protestele au avut efect: opinia publică americană s-a întors împotriva războiului, iar SUA și-au retras trupele de luptă din Vietnam în **1973**.
+    :::
+
+    [[mini]]
+- id: paris
+  titlu: "Mai 1968 în Franța"
+  toc: Mai 1968
+  md: |
+    În **mai 1968**, studenții și elevii francezi au ocupat universitățile și au ridicat baricade în Paris. Cereau o școală mai modernă, mai multă libertate și se inspirau din idei de stânga (marxiste). Lor li s-au alăturat milioane de muncitori, în cea mai mare grevă din istoria Franței. Pe ziduri scriau lozinci ca „**Este interzis să interzici!**”.
+
+    Proteste asemănătoare au avut loc în universitățile din SUA, Germania de Vest, Italia, Spania, Mexic.
+
+    :::test
+    **Manualul:** Tulburările tinerilor francezi au dus la demisia președintelui Charles de Gaulle.
+    ---
+    De Gaulle **n-a demisionat în 1968**: a dizolvat parlamentul, iar partidul lui a câștigat alegerile din iunie 1968. A demisionat abia în **aprilie 1969**, după ce a pierdut un referendum. Istoricii spun că Mai '68 i-a slăbit autoritatea, deci a contribuit la plecarea lui, dar nu direct.
+    :::
+
+    [[lab axa]]
+
+    [[mini]]
+- id: est
+  titlu: "Tinerii din Est: curajul care costa"
+  toc: În Est
+  md: |
+    În țările comuniste nu exista libertatea de a protesta. Tinerii care se opuneau regimului intrau în **grupuri de rezistență armată** (în munți) sau în **organizații secrete**, iar majoritatea sfârșeau în **închisoare**.
+
+    :::chain
+    - **1949–1952, Fenomenul Pitești:** în închisoarea de la Pitești, studenți arestați au fost torturați până când au acceptat să-și tortureze, la rândul lor, colegii, ca să fie „reeducați” în spirit comunist. Manualul îl numește un experiment fără egal în lumea totalitară.
+    - **1956, Timișoara și București:** în timpul revoltei din Ungaria, pe **30 octombrie 1956**, studenții de la Politehnica din Timișoara au cerut plecarea trupelor sovietice și libertatea presei. **Securitatea** a arestat sute de studenți; mulți au fost condamnați sau exmatriculați.
+    - **17 februarie 1987, Iași:** studenții ies noaptea din căminele înghețate și protestează împotriva frigului și a lipsei de apă caldă și de curent.
+    :::
+
+    :::ro Organizația „Avram Iancu”
+    După 1945, elevi de la Liceul „Mihai Viteazul” și de la Liceul Francez din București au format o organizație anticomunistă: scriau și împărțeau manifeste și au dat foc arhivei unei asociații a elevilor, care urma să fie unită cu organizația tineretului comunist. Au fost arestați și condamnați: un exemplu despre cât de scump plăteau tinerii libertatea de a spune ce gândesc.
+    :::
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Precizați o asemănare și o deosebire între protestele tinerilor din Vest și cele din Estul Europei.
+
+    **Asemănare:** în ambele părți tinerii au protestat împotriva **lipsei de libertate** și a unor decizii ale celor de la putere. **Deosebire:** în Vest, protestele (hippie, Mai 1968) erau **publice** și tolerate de statele democratice, iar tinerii nu riscau ani de închisoare; în Est, protestatarii erau **arestați de Securitate**, condamnați și exmatriculați.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Generația născută după 1945 a protestat împotriva **războiului din Vietnam**, a **discriminării rasiale**, a **armelor nucleare** și a **societății de consum**."
+- "**Generația Beat** (Allen Ginsberg) → mișcarea **hippie** (SUA, anii 1960), simbol: floarea, **Flower Power**; **Woodstock**, 1969; **Bob Dylan**, Nobel 2016."
+- "**Mai 1968**, Franța: studenții și elevii ocupă universitățile; lozinca „Este interzis să interzici!”."
+- "În Est, tinerii plăteau cu închisoarea: **Fenomenul Pitești** (1949–1952), studenții din **Timișoara** (1956), **Iași** (1987)."
+greseli:
+- ["Mișcarea hippie a apărut în Franța.", "A apărut în SUA, în anii 1960; în Franța, protestul cel mare a fost Mai 1968."]
+- ["Hippioții susțineau războiul din Vietnam.", "Îl contestau: florile erau simbolul lor împotriva războiului."]
+- ["În România comunistă, tinerii puteau protesta liber.", "Protestatarii erau arestați de Securitate, condamnați la închisoare și exmatriculați."]
+glosar:
+- [Generația Beat, "grup de scriitori americani din anii 1950 care criticau societatea vremii"]
+- [hippie, "mișcare a tinerilor din SUA, anii 1960, împotriva războiului și a consumului excesiv"]
+- [Flower Power, "„puterea florilor”: lozinca hippie a protestului pașnic"]
+- [Securitatea, "poliția politică a regimului comunist din România"]
+- [exmatriculare, "eliminarea unui student din facultate"]
+- [reeducare, "în comunism, tortura prin care deținuții erau forțați să renunțe la convingerile lor"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 4, studiul de caz „Protestul tinerei generații”."
+- "[Hippie](https://en.wikipedia.org/wiki/Hippie) (Wikipedia): mișcarea apare la mijlocul anilor 1960."
+- "[1969 French constitutional referendum](https://en.wikipedia.org/wiki/1969_French_constitutional_referendum) (Wikipedia): de Gaulle demisionează pe 28 aprilie 1969."
+- "[Timișoara student movement of 1956](https://en.wikipedia.org/wiki/Timi%C8%99oara_student_movement_of_1956) (Wikipedia): 30 octombrie 1956, sute de studenți arestați."
+- "[Bob Dylan, Nobel Prize in Literature 2016](https://www.nobelprize.org/prizes/literature/2016/dylan/facts/) (Nobel Prize)."
+- "[Woodstock](https://en.wikipedia.org/wiki/Woodstock) (Wikipedia): 15–18 august 1969, aproximativ 400 000 de participanți."
+linkuri_subsol:
+- [drepturile-omului.html, "Lecția anterioară: Declarația Universală a Drepturilor Omului"]
+- [razboiul-rece.html, "Lecția următoare: Democrație versus comunism. Războiul Rece"]
+intrebari:
+- {id: "ht-m1", at: generatia, sec: generatia, t: mcq, q: "Împotriva cărui război au protestat tinerii americani în anii 1960?", o: ["războiul din Vietnam", "Al Doilea Război Mondial", "războiul din Coreea"], a: 0, e: "SUA au luptat în Vietnam între 1964/1965 și 1973."}
+- {id: "ht-m2", at: hippie, sec: hippie, t: mcq, q: "Care era simbolul mișcării hippie?", o: ["floarea", "secera și ciocanul", "steaua galbenă"], a: 0, e: "De aici expresia Flower Power."}
+- {id: "ht-m3", at: hippie, sec: hippie, t: tf, q: "Festivalul de la Woodstock a avut loc în SUA, în 1969.", a: true, e: "August 1969, în statul New York."}
+- {id: "ht-m4", at: paris, sec: paris, t: mcq, q: "Ce lozincă au scris protestatarii francezi în 1968?", o: ["Este interzis să interzici!", "Puterea florilor!", "Uniți în diversitate!"], a: 0, e: "Mai 1968, Paris."}
+- {id: "ht-m5", at: est, sec: est, t: mcq, q: "Unde a avut loc „reeducarea” studenților arestați, între 1949 și 1952?", o: ["în închisoarea de la Pitești", "la Woodstock", "la Timișoara"], a: 0, e: "Fenomenul Pitești."}
+- {id: "ht-1", at: final, sec: hippie, t: match, q: "Potrivește personalitatea cu fapta ei.", pairs: [["Bob Dylan", "cântece împotriva războiului, Nobel 2016"], ["Allen Ginsberg", "poet al Generației Beat"], ["Martin Luther King Jr.", "lupta pentru drepturile afro-americanilor"]], e: "Trei voci ale protestului din SUA."}
+- {id: "ht-2", at: final, sec: hippie, t: tf, q: "Mișcarea hippie susținea modul de viață bazat pe consum.", a: false, e: "Fals: îl contesta, ca și războiul și marile companii axate pe profit."}
+- {id: "ht-3", at: final, sec: est, t: mcq, q: "Ce au cerut studenții din Timișoara pe 30 octombrie 1956?", o: ["plecarea trupelor sovietice și libertatea presei", "intrarea în NATO", "colectivizarea agriculturii", "aderarea la Uniunea Europeană"], a: 0, e: "În timpul revoltei din Ungaria; sute au fost arestați."}
+- {id: "ht-4", at: final, sec: paris, t: tf, q: "Protestele din mai 1968 au avut loc în Franța.", a: true, e: "Și au fost urmate de proteste în multe universități din lume."}
+- {id: "ht-5", at: final, sec: est, t: num, q: "Revolta studenților din Iași a avut loc în 1987, iar Revoluția Română în 1989. Câți ani despart cele două evenimente?", a: 2, e: "1989 − 1987 = 2 ani."}
+- {id: "ht-6", at: final, sec: generatia, t: mcq, q: "Care NU a fost un motiv de protest pentru tinerii din Vest?", o: ["Planul Marshall", "războiul din Vietnam", "discriminarea rasială", "înarmarea nucleară"], a: 0, e: "Planul Marshall a ajutat la refacerea Europei, între 1948 și 1951."}
+- {id: "ht-7", at: final, sec: est, t: tf, q: "În țările comuniste, tinerii care protestau puteau fi condamnați la închisoare.", a: true, e: "Exemple: organizația „Avram Iancu”, studenții din 1956."}

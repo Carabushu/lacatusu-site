@@ -1,0 +1,40 @@
+<style>#lab-cauze .zone{cursor:pointer}#lab-cauze .zone:focus:not(:focus-visible){outline:none}#lab-cauze .zone.sel>:first-child{stroke:#ffd166;stroke-width:6}#lab-cauze .cardsel{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}</style>
+<div class="lab" id="lab-cauze">
+<h3>Laborator: de ce pleacă oamenii?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește cauza</button></div>
+<svg viewBox="0 0 600 250" role="img" aria-label="Zone: Politice, Militare, Economice și sociale, Culturale, religioase, naturale">
+<g class="zone" data-k="pol"><rect x="10" y="10" width="285" height="110" rx="14" fill="#fbeaea" stroke="#9b1c1c" stroke-width="3"/><text x="152" y="72" text-anchor="middle" font-size="20" font-weight="700" fill="#9b1c1c">Politice</text></g>
+<g class="zone" data-k="mil"><rect x="305" y="10" width="285" height="110" rx="14" fill="#f1ecf7" stroke="#5b3a8a" stroke-width="3"/><text x="448" y="72" text-anchor="middle" font-size="20" font-weight="700" fill="#5b3a8a">Militare</text></g>
+<g class="zone" data-k="eco"><rect x="10" y="130" width="285" height="110" rx="14" fill="#e9f5ec" stroke="#1d7a3a" stroke-width="3"/><text x="152" y="180" text-anchor="middle" font-size="20" font-weight="700" fill="#1d7a3a">Economice</text><text x="152" y="204" text-anchor="middle" font-size="20" font-weight="700" fill="#1d7a3a">și sociale</text></g>
+<g class="zone" data-k="alt"><rect x="305" y="130" width="285" height="110" rx="14" fill="#e8f0fb" stroke="#1f4e8c" stroke-width="3"/><text x="448" y="180" text-anchor="middle" font-size="20" font-weight="700" fill="#1f4e8c">Culturale, religioase,</text><text x="448" y="204" text-anchor="middle" font-size="20" font-weight="700" fill="#1f4e8c">naturale</text></g>
+</svg>
+<div class="cardsel"></div>
+<div class="out" aria-live="polite">Atinge o situație ca să vezi cauza migrației, sau atinge o grupă.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">În realitate, oamenii pleacă adesea din mai multe motive deodată.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-cauze'), out = lab.querySelector('.out'), T = {"goma": ["un scriitor e persecutat de un regim comunist", "pol", "Ca Paul Goma, expulzat din România în 1977, sau Cicerone Ionițoiu, plecat în 1979."], "siria": ["o familie fuge din Siria, din calea războiului", "mil", "Războiul civil din Siria (din 2011) a dus la valul de refugiați din 2015."], "munca": ["un tată pleacă să lucreze în construcții în Italia", "eco", "Lipsa locurilor de muncă bine plătite e cea mai des întâlnită cauză."], "sezon": ["culegători de căpșuni în Spania, vara", "eco", "O migrație sezonieră (temporară)."], "studii": ["o elevă pleacă la o universitate în străinătate", "alt", "Cauză culturală: un sistem de învățământ mai performant."], "seceta": ["un sat părăsit după ani de secetă", "alt", "Cauză naturală."], "religie": ["o comunitate fuge pentru că e persecutată pentru credința ei", "alt", "Cauză religioasă."], "medic": ["un medic tânăr pleacă pentru un salariu și condiții mai bune", "eco", "Și dorința de afirmare profesională e o cauză economică și socială."], "ucraina": ["mame cu copii fug din Ucraina în 2022", "mil", "După invazia rusă din februarie 2022, milioane de ucraineni au trecut granița, mulți prin România."]}, Z = {"pol": "Politice", "mil": "Militare", "eco": "Economice și sociale", "alt": "Culturale, religioase, naturale"}, START = "Atinge o situație ca să vezi cauza migrației, sau atinge o grupă.";
+let mode = 'ex', cur = null, done = new Set(), first = new Set(), score = 0, order = Object.keys(T);
+const box = lab.querySelector('.cardsel');
+const draw = () => { box.innerHTML = order.map(k => `<button data-t="${k}" aria-pressed="${k === cur}" ${done.has(k) ? 'disabled style="opacity:.45"' : ''}>${T[k][0]}</button>`).join('');
+  box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => pick(b.dataset.t))); };
+const hl = z => lab.querySelectorAll('.zone').forEach(g => g.classList.toggle('sel', g.dataset.k === z));
+const pick = k => { cur = k; draw();
+  if (mode === 'ex') { hl(T[k][1]); out.innerHTML = `<b>${T[k][0]}</b> → <b>${Z[T[k][1]]}</b>. ${T[k][2]}`; }
+  else { hl(null); out.innerHTML = `Ai ales <b>${T[k][0]}</b>. Acum atinge zona potrivită din desen.`; } };
+const drop = z => { if (mode === 'ex') { hl(z); const ks = Object.keys(T).filter(k => T[k][1] === z); out.innerHTML = `<b>${Z[z]}:</b> ${ks.map(k => T[k][0]).join('; ')}.`; return; }
+  if (!cur) { out.innerHTML = 'Alege întâi un buton de mai jos, apoi atinge zona.'; return; }
+  if (T[cur][1] === z) { if (!first.has(cur)) score++; done.add(cur); out.innerHTML = `<span style="color:var(--good)">✔ Corect:</span> <b>${T[cur][0]}</b> → ${Z[z]}. ${T[cur][2]}`; cur = null; hl(z); draw();
+    if (done.size === Object.keys(T).length) out.innerHTML += `<br><b>Gata: ${score} din ${done.size} din prima încercare.</b>`; }
+  else { first.add(cur); out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${T[cur][0]}</b> nu merge la „${Z[z]}”. Mai încearcă.`; } };
+lab.querySelectorAll('.zone').forEach(g => { g.setAttribute('tabindex', '0'); g.setAttribute('role', 'button'); g.setAttribute('aria-label', Z[g.dataset.k]);
+  g.addEventListener('click', () => drop(g.dataset.k)); g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); drop(g.dataset.k); } }); });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  cur = null; done = new Set(); first = new Set(); score = 0; hl(null);
+  order = Object.keys(T); if (mode === 'joc') order.sort(() => Math.random() - 0.5); draw();
+  out.innerHTML = mode === 'joc' ? 'Alege un buton, apoi atinge zona în care se potrivește. Fă-le pe toate!' : START; }));
+draw();
+}
+</script>

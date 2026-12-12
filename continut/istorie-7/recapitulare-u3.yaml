@@ -100,6 +100,7 @@ surse:
 linkuri_subsol:
 - [holocaustul.html, "Lecția anterioară: Holocaustul"]
 - [teste-u3.html, "Teste recapitulative cu notă"]
+- [reconstructia.html, "Unitatea următoare: Lumea postbelică"]
 intrebari:
 - {id: "hx-m1", at: axa, sec: axa, t: mcq, q: "Care este ordinea corectă?", o: ["München → pactul sovieto-german → Pearl Harbor", "Pearl Harbor → München → pactul sovieto-german", "pactul sovieto-german → München → Pearl Harbor"], a: 0, e: "1938 → 1939 → 1941."}
 - {id: "hx-m2", at: notiuni, sec: notiuni, t: match, q: "Potrivește personalitatea cu lecția în care ai întâlnit-o.", pairs: [["Nicolae Titulescu", "relațiile internaționale"], ["Gheorghi Jukov", "fronturile de luptă"], ["Alan Turing", "spargerea codului Enigma"], ["Elie Wiesel", "Holocaustul"]], e: "Câte o personalitate din fiecare lecție."}

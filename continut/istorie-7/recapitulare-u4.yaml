@@ -1,0 +1,125 @@
+slug: recapitulare-u4
+titlu: "Recapitulare: Lumea postbelică"
+eticheta: "Istorie · Unitatea 4 · Recapitulare"
+intrebare: "Poți povesti în cinci minute drumul de la ruinele din 1945 la telefonul din buzunarul tău?"
+intro: "Aici strângi tot ce ai învățat în unitate: anii importanți, termenii, personalitățile, ce s-a întâmplat cu România. Apoi vezi cum arată testul de evaluare din manual și exersezi cu testele recapitulative cu notă."
+durata: cam 20 de minute
+descriere: "Recapitulare pentru Unitatea 4 de istorie, clasa a VII-a, Lumea postbelică: cronologie 1948–2007, termeni, personalități, România după 1945, cum arată testul de evaluare și teste recapitulative cu notă."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O axă a timpului de la 1945 la 2007, cu un zid, o rachetă și un cerc de stele">
+  <path d="M30 220 H370" stroke="#fff" stroke-width="5"/>
+  <g fill="#ffd166"><circle cx="50" cy="220" r="10"/><circle cx="150" cy="220" r="8"/><circle cx="260" cy="220" r="8"/><circle cx="350" cy="220" r="10"/></g>
+  <text x="50" y="260" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">1945</text>
+  <text x="150" y="260" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">1961</text>
+  <text x="260" y="260" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">1989</text>
+  <text x="350" y="290" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">2007</text>
+  <path d="M140 120 Q150 90 160 120 V180 H140Z" fill="#fff"/><path d="M140 165 l-10 18 h10Z M160 165 l10 18 h-10Z" fill="#fff"/>
+  <g fill="#fff"><rect x="238" y="130" width="44" height="12"/><rect x="238" y="146" width="44" height="12"/><rect x="238" y="162" width="20" height="12"/></g>
+  <g fill="#ffd166"><circle cx="350" cy="140" r="5"/><circle cx="372" cy="150" r="5"/><circle cx="380" cy="172" r="5"/><circle cx="328" cy="150" r="5"/><circle cx="320" cy="172" r="5"/><circle cx="350" cy="198" r="5"/></g>
+  </svg>
+ghiceste:
+  intrebare: "Care dintre aceste evenimente s-a petrecut **primul**?"
+  variante: "a) Tratatul de la Roma · b) Declarația Universală a Drepturilor Omului · c) lansarea lui Gagarin în spațiu"
+  raspuns: |
+    **b) Declarația Universală (1948).** Apoi Tratatul de la Roma (1957) și zborul lui Gagarin (1961). Exersează anii pe axa de mai jos.
+sectiuni:
+- id: axa
+  titlu: "Anii de știut"
+  toc: Axa timpului
+  md: |
+    [[lab axa]]
+
+    Trei idei leagă toată unitatea:
+
+    :::chain
+    - **Lumea s-a rupt în două:** democrații cu economie de piață în Vest, regimuri comuniste cu economie planificată în Est, despărțite de Cortina de Fier (Războiul Rece, 1947–1991).
+    - **Europa s-a unit:** din cărbune și oțel (1951) s-a ajuns la Uniunea Europeană (1992), în care a intrat și România (2007).
+    - **Lumea a devenit globală:** după 1991, internetul, comerțul și migrațiile leagă toate țările; cu avantaje, dar și cu probleme noi (inegalitate, terorism).
+    :::
+- id: notiuni
+  titlu: "Tabelul noțiunilor"
+  toc: Noțiuni
+  md: |
+    | Lecția | Ce trebuie să știi | Termeni și nume |
+    |---|---|---|
+    | [Reconstrucția](reconstructia.html) | două modele economice, viața cotidiană | **Planul Marshall**, **economie de piață**, **societate de consum**, **economie centralizată**, naționalizare, colectivizare, **CAER**, Lumea a Treia; George Marshall, Gagarin, Armstrong |
+    | [Drepturile omului](drepturile-omului.html) | Declarația din 1948 și urmările ei | **ONU**, **Declarația Universală** (10 decembrie 1948), 1776, 1789, Convenția Europeană (1950), drepturile copilului (1989), Charta 77; Eleanor Roosevelt, Paul Goma |
+    | [Protestul tinerilor](protestul-tinerilor.html) | protestele din Vest și din Est | Generația Beat, **hippie**, **Flower Power**, Woodstock, Vietnam, **Mai 1968**, Fenomenul Pitești, Timișoara 1956, Iași 1987; Bob Dylan |
+    | [Războiul Rece](razboiul-rece.html) | democrație contra comunism | **pluralism**, **partid unic**, republică, monarhie, sistem parlamentar/prezidențial/semiprezidențial, stat federal, **Cortina de Fier**, **NATO**, **Tratatul de la Varșovia**, Blocada Berlinului, Cuba; Churchill, Gorbaciov |
+    | [Uniunea Europeană](uniunea-europeana.html) | etape, instituții, simboluri | **CECO**, **Tratatul de la Roma**, **Maastricht**, Lisabona, Parlamentul European, Consiliul UE, Comisia Europeană, Consiliul European, euro; Robert Schuman |
+    | [Lumea contemporană](lumea-contemporana.html) | poli de putere, globalizare | lume **bipolară/unipolară/multipolară**, **Mișcarea de Nealiniere**, **globalizare**, multiculturalitate, interculturalitate, **revoluția informațională**; Nehru, Nasser, Tito |
+    | [Jocurile video](jocurile-video.html) | divertismentul și consecințele lui | consolă, joc interactiv, dependență; Ralph Baer |
+    | [Terorismul](terorismul.html) | forme, atentate, combatere | **terorism**, atentat, ostatic, Brigăzile Roșii, IRA, ETA, Al-Qaeda, 11 septembrie 2001; Aldo Moro, I. G. Duca |
+    | [Migrațiile](migratiile.html) | cauze, tipuri, consecințe | **emigrant**, **imigrant**, **refugiat**, migrație sezonieră/definitivă, liberă/forțată; Cicerone Ionițoiu |
+- id: romania
+  titlu: "România, 1945–2025"
+  toc: România
+  md: |
+    | Anul | Ce s-a întâmplat |
+    |---|---|
+    | 1947 | **30 decembrie**: regele Mihai I e obligat să abdice; **Republica Populară Română** |
+    | 1948 | **naționalizarea** industriei și a băncilor (11 iunie) |
+    | 1949 | începe **colectivizarea** (până în 1962); România intră în **CAER**; începe „reeducarea” de la **Pitești** |
+    | 1955 | intră în **Tratatul de la Varșovia** și în **ONU** |
+    | 1956 | mișcările studenților din **Timișoara** și București |
+    | 1977 | mișcarea pentru drepturile omului a lui **Paul Goma** |
+    | 1981 | **Dumitru Prunariu**, primul român în spațiu; bomba de la **Europa Liberă** (comandată de Securitate) |
+    | 1987 | protestul studenților din **Iași** |
+    | 1989 | **Revoluția din decembrie**: cade regimul comunist |
+    | 2004 | intră în **NATO** |
+    | 2007 | **1 ianuarie**: intră în **Uniunea Europeană** |
+    | 2019 | deține **președinția Consiliului UE** (ianuarie–iunie) |
+    | 2025 | intră complet în **spațiul Schengen** |
+- id: testul
+  titlu: "Cum arată testul din manual"
+  toc: Testul
+  md: |
+    Testul „Evaluare 4” din manual are patru subiecte: **I.** două întrebări cu alegere (mișcarea hippie, cine a adoptat Declarația Universală); **II.** patru evenimente de pus **în ordine cronologică**; **III.** un desen cu un mesaj împotriva imigranților, despre care scrii un text scurt folosind termenii **imigrant, emigrant, drepturile omului**; **IV.** o sursă despre **Uniunea Europeană**: un tratat, competențe, o caracteristică și o situație-problemă. Plus 10 puncte din oficiu.
+
+    :::box Exemplu rezolvat: ordinea cronologică (subiectul II)
+    **Cerința:** Ordonați cronologic: a) Convenția Europeană a Drepturilor Omului; b) criza petrolului; c) zborul lui Iuri Gagarin; d) Tratatul de la Roma.
+
+    **Răspuns:** **a** (1950) → **d** (1957) → **c** (1961) → **b** (1973). Sfat: scrie anul lângă fiecare eveniment înainte să le ordonezi.
+    :::
+
+    :::box Exemplu rezolvat: situația-problemă (subiectul IV)
+    **Cerința:** „Creșterea numărului de state membre face necesară și o reformă a instituțiilor.” Răspundeți în cinci rânduri.
+
+    **Un răspuns bun:** Uniunea a crescut de la 6 state (1951) la 28, apoi 27. Cu cât sunt mai multe state, cu atât e mai greu ca toate să cadă de acord (de exemplu, când o decizie cere **unanimitate**). Instituțiile gândite pentru 6 state (un comisar pentru fiecare stat, multe voturi) devin greoaie. De aceea, prin **Tratatul de la Lisabona (2007)**, UE și-a reformat instituțiile: mai multe decizii se iau cu **majoritate calificată**, iar Consiliul European a primit un **președinte permanent**. Concluzie: extinderea cere reforme, ca Uniunea să poată lua decizii repede.
+    :::
+
+    Gata de antrenament? Dă un **[test recapitulativ cu notă](teste-u4.html)**: 10 întrebări, ca la școală, cu explicații la fiecare răspuns.
+pe_scurt:
+- "**1948** Declarația Universală, Planul Marshall · **1949** NATO, CAER · **1950** Convenția Europeană · **1955** Tratatul de la Varșovia · **1957** Tratatul de la Roma, Sputnik · **1961** Gagarin, Zidul Berlinului · **1962** Cuba."
+- "**1968** Mai 68 · **1969** Armstrong pe Lună, Woodstock · **1971** microprocesorul · **1973** criza petrolului · **1989** cade comunismul · **1991** se destramă URSS · **1992** Maastricht · **2001** 11 septembrie · **2007** România în UE."
+- "Vest: democrație, economie de piață, societate de consum. Est: partid unic, economie centralizată, lipsuri, represiune."
+- "Lumea de azi: **multipolară**, **globalizată**, cu revoluție informațională, terorism internațional și migrații mari."
+greseli:
+- ["Războiul Rece a fost un război direct între armatele SUA și URSS.", "A fost o confruntare fără luptă directă între superputeri: alianțe, cursa înarmărilor, crize și războaie „calde” în alte țări."]
+- ["Uniunea Europeană a fost creată în 1957.", "În 1957 s-a creat CEE (Tratatul de la Roma); Uniunea Europeană s-a născut în 1992, la Maastricht."]
+- ["Imigrantul este cel care pleacă din țara lui.", "Cel care pleacă este emigrant; cel care vine într-o țară nouă este imigrant."]
+glosar:
+- [Războiul Rece, "confruntarea dintre blocul occidental (SUA) și cel comunist (URSS), 1947–1991"]
+- [globalizare, "procesul prin care barierele dintre țări dispar"]
+- [societate de consum, "societate în care oamenii cumpără multe bunuri, ajutați de salarii, credit și publicitate"]
+- [Uniunea Europeană, "comunitatea politică și economică a 27 de state europene"]
+- [drepturile omului, "drepturile pe care le are orice om doar pentru că este om"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 4: cronologia de la începutul unității și testul „Evaluare 4” (structura subiectelor)."
+- "[Treaty of Lisbon](https://en.wikipedia.org/wiki/Treaty_of_Lisbon) (Wikipedia): extinderea votului cu majoritate calificată, președinte permanent al Consiliului European."
+- "Faptele verificate în afara manualului sunt trecute, cu sursele lor, la fiecare lecție din unitate."
+linkuri_subsol:
+- [migratiile.html, "Lecția anterioară: Migrații în lumea contemporană"]
+- [teste-u4.html, "Teste recapitulative cu notă"]
+intrebari:
+- {id: "hz-m1", at: axa, sec: axa, t: mcq, q: "Care este ordinea corectă?", o: ["Declarația Universală → Tratatul de la Roma → căderea comunismului", "Tratatul de la Roma → Declarația Universală → căderea comunismului", "căderea comunismului → Tratatul de la Roma → Declarația Universală"], a: 0, e: "1948 → 1957 → 1989."}
+- {id: "hz-m2", at: notiuni, sec: notiuni, t: match, q: "Potrivește personalitatea cu lecția în care ai întâlnit-o.", pairs: [["George Marshall", "reconstrucția Europei"], ["Eleanor Roosevelt", "drepturile omului"], ["Robert Schuman", "Uniunea Europeană"], ["Mihail Gorbaciov", "sfârșitul Războiului Rece"]], e: "Câte o personalitate din patru lecții."}
+- {id: "hz-m3", at: romania, sec: romania, t: tf, q: "România a intrat în NATO în 2004 și în Uniunea Europeană în 2007.", a: true, e: "NATO: 29 martie 2004; UE: 1 ianuarie 2007."}
+- {id: "hz-m4", at: testul, sec: testul, t: mcq, q: "Care este ordinea cronologică corectă?", o: ["Tratatul de la Roma → Gagarin în spațiu → criza petrolului", "Gagarin în spațiu → Tratatul de la Roma → criza petrolului", "criza petrolului → Gagarin în spațiu → Tratatul de la Roma", "Tratatul de la Roma → criza petrolului → Gagarin în spațiu"], a: 0, e: "1957 → 1961 → 1973."}
+- {id: "hz-1", at: final, sec: axa, t: match, q: "Potrivește anul cu evenimentul.", pairs: [["1949", "înființarea NATO"], ["1957", "Tratatul de la Roma"], ["1969", "primul om pe Lună"], ["1991", "destrămarea URSS"]], e: "Anii de pe axa unității."}
+- {id: "hz-2", at: final, sec: notiuni, t: mcq, q: "Ce înseamnă „lume multipolară”?", o: ["o lume cu mai multe centre de putere", "o lume cu o singură superputere", "o lume împărțită între SUA și URSS", "o lume fără state"], a: 0, e: "Azi: SUA, China, UE, Rusia, Japonia."}
+- {id: "hz-3", at: final, sec: notiuni, t: tf, q: "Mișcarea hippie a protestat împotriva participării tinerilor americani la războiul din Vietnam.", a: true, e: "Întrebare luată după modelul testului din manual."}
+- {id: "hz-4", at: final, sec: notiuni, t: mcq, q: "Cine a adoptat Declarația Universală a Drepturilor Omului?", o: ["ONU", "NATO", "CAER", "ASEAN"], a: 0, e: "Adunarea Generală a ONU, 10 decembrie 1948."}
+- {id: "hz-5", at: final, sec: romania, t: mcq, q: "În ce an a căzut regimul comunist din România?", o: ["1989", "1947", "1991", "2007"], a: 0, e: "Revoluția din decembrie 1989."}
+- {id: "hz-6", at: final, sec: notiuni, t: tf, q: "Planul Marshall a ajutat la refacerea statelor din Estul Europei.", a: false, e: "Fals: statele din Est l-au refuzat la ordinul URSS; a ajutat Europa de Vest."}
+- {id: "hz-7", at: final, sec: testul, t: num, q: "Ce an lipsește din șirul cronologic? Convenția Europeană a Drepturilor Omului (1950), Tratatul de la Roma (1957), zborul lui Gagarin (?), criza petrolului (1973).", a: 1961, e: "Iuri Gagarin, 12 aprilie 1961."}

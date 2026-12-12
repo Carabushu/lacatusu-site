@@ -1,0 +1,140 @@
+slug: terorismul
+titlu: "Studiu de caz: Terorismul"
+eticheta: "Istorie · Unitatea 4 · Lecția 8 din 9 (studiu de caz)"
+intrebare: "De ce controlează aeroporturile fiecare sticlă de apă din bagajul tău? Răspunsul are legătură cu o dimineață de septembrie 2001."
+intro: "Terorismul folosește violența împotriva oamenilor nevinovați ca să sperie o țară întreagă și să-și impună voința. Afli de unde vine, cum s-a schimbat în timp, care au fost cele mai grave atentate și cum se apără lumea de el."
+durata: cam 20 de minute
+descriere: "Studiu de caz pentru clasa a VII-a: terorismul: definiție, originea termenului în Revoluția Franceză, atentate din secolele XIX–XX (țarul Alexandru al II-lea, I. G. Duca, Marsilia 1934), Brigăzile Roșii, IRA, ETA, München 1972, Aldo Moro, Europa Liberă 1981, 11 septembrie 2001, Charlie Hebdo, combaterea terorismului."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un scut cu o porumbiță a păcii, apărând un oraș">
+  <g fill="rgba(255,255,255,.3)"><rect x="40" y="260" width="50" height="100"/><rect x="100" y="220" width="40" height="140"/><rect x="260" y="230" width="45" height="130"/><rect x="315" y="270" width="45" height="90"/></g>
+  <path d="M200 60 L300 100 V200 Q300 300 200 350 Q100 300 100 200 V100Z" fill="#fff"/>
+  <path d="M160 200 q30 -40 70 -10 q-20 0 -25 12 q20 4 30 20 q-40 6 -55 -10 q-8 12 -25 12 q12 -10 5 -24Z" fill="#7a4410"/>
+  </svg>
+ghiceste:
+  intrebare: "De unde vine cuvântul „terorism”?"
+  variante: "a) din Revoluția Franceză · b) din Războiul Rece · c) din secolul XXI"
+  raspuns: |
+    **a)** În timpul Revoluției Franceze, guvernul iacobin a numit perioada 1793–1794 „**Teroarea**”: zeci de mii de oameni au fost executați ca să-i sperie pe toți adversarii. De aici vine cuvântul. Azi, „terorism” înseamnă violența grupurilor care atacă oameni nevinovați ca să sperie o societate și să obțină ce vor.
+sectiuni:
+- id: definitie
+  titlu: "Ce este terorismul"
+  toc: Definiția
+  md: |
+    **Terorismul** este o formă de luptă politică prin care un grup folosește **violența** (atentate cu bombe, răpiri, crime) împotriva oamenilor și a statului, ca să **răspândească frica** și să-și impună cererile sau să răstoarne puterea legală.
+
+    :::chain
+    - **Revoluția Franceză (1793–1794):** apare termenul; „teroarea” devine politică de stat.
+    - **Secolul XIX:** societăți secrete, nihiliști și anarhiști organizează comploturi. În Rusia, organizația „Voința Poporului” îl ucide cu o bombă pe **țarul Alexandru al II-lea (1881)**.
+    - **Secolul XX:** grupuri de **extremă dreaptă** și de **extremă stângă** țintesc oamenii politici: primul-ministru român **I. G. Duca** (ucis de legionari în gara din Sinaia, **1933**), regele **Alexandru I al Iugoslaviei** și ministrul francez **Louis Barthou** (Marsilia, **1934**).
+    :::
+
+    [[mini]]
+- id: europa
+  titlu: "Anii 1970–1980: Europa sub amenințare"
+  toc: Anii 1970–1980
+  md: |
+    În anii 1970–1980, grupuri teroriste au încercat să destabilizeze democrațiile din Europa de Vest:
+
+    :::cards
+    **„Brigăzile Roșii” (Italia)** extremă stângă. În **1978** l-au răpit și l-au ucis pe **Aldo Moro**, fost prim-ministru, după aproape două luni de captivitate.
+    **IRA (Irlanda de Nord)** gruparea care lupta prin atentate pentru unirea Irlandei de Nord cu Irlanda; după acordul de pace din 1998, și-a încheiat oficial lupta armată în 2005.
+    **ETA (Spania)** gruparea care cerea independența Țării Bascilor; a anunțat încetarea violențelor în 2011 și s-a desființat în 2018.
+    **Terorismul internațional** grupări palestiniene au deturnat avioane și au luat ostatici, ca să obțină ce cereau.
+    :::
+
+    La **Jocurile Olimpice de la München (1972)**, gruparea palestiniană „**Septembrie Negru**” a luat ostatici sportivi israelieni; **11 sportivi israelieni** au fost uciși.
+
+    :::test
+    **Manualul:** Organizația pentru Eliberarea Palestinei (OEP) i-a asasinat pe cei 11 sportivi israelieni la München.
+    ---
+    Atacul a fost făcut de gruparea **„Septembrie Negru”**, legată de **Fatah**, cea mai mare grupare din OEP. OEP a negat oficial atunci orice legătură. La test poți scrie „o grupare palestiniană” sau „Septembrie Negru”.
+    :::
+
+    :::ro Bomba de la Europa Liberă
+    Pe **21 februarie 1981**, o bombă a explodat la sediul postului de radio **Europa Liberă** din München, care transmitea știri libere spre țările comuniste, inclusiv spre România. Patru angajați au fost grav răniți. Documentele deschise după 1989 arată că atentatul a fost cerut de **Securitatea** lui **Nicolae Ceaușescu** și executat de echipa teroristului **Carlos „Șacalul”**.
+    :::
+
+    [[lab axa]]
+
+    [[mini]]
+- id: global
+  titlu: "Terorismul global: 11 septembrie 2001"
+  toc: 11 septembrie
+  md: |
+    Pe **11 septembrie 2001**, **19 teroriști** ai grupării islamiste **Al-Qaeda** au deturnat **patru avioane** de pasageri. Două au lovit **turnurile gemene** ale World Trade Center din **New York**, care s-au prăbușit; unul a lovit **Pentagonul** (ministerul apărării SUA), lângă Washington; al patrulea s-a prăbușit într-un câmp din Pennsylvania, după ce pasagerii s-au luptat cu teroriștii.
+
+    :::test
+    **Manualul:** 2 933 de oameni uciși.
+    ---
+    Cifra oficială este de **2 977 de victime** (fără cei 19 teroriști). Atacul a schimbat lumea: au urmat războaiele din Afganistan (2001) și Irak (2003) și controalele stricte din aeroporturi.
+    :::
+
+    Au urmat alte atentate grave: **Madrid** (trenuri, 2004, 193 de morți), **Londra** (metrou și autobuz, 2005), **Paris** (revista **Charlie Hebdo**, ianuarie 2015, 12 morți; atacurile din noiembrie 2015), dar și în **Afganistan, Irak, Pakistan, Nigeria**, unde au loc cele mai multe atacuri.
+
+    :::sci Ce știu cercetătorii azi
+    Manualul spune că „cele mai grave acțiuni teroriste sunt ale organizațiilor arabe”. Mai exact: cele mai multe victime din ultimele decenii le-au făcut grupări **islamiste extremiste** (Al-Qaeda, Statul Islamic, Boko Haram), iar **majoritatea victimelor lor sunt tot musulmani**. Terorismul nu ține de un popor sau de o religie: au existat teroriști de extremă dreaptă și de extremă stângă, naționaliști și religioși, în multe țări (de exemplu atentatul de la Oklahoma City, SUA, 1995, sau cel din Norvegia, 2011, făcute de extremiști locali).
+    :::
+
+    [[mini]]
+- id: combatere
+  titlu: "Cum se apără lumea"
+  toc: Combaterea
+  md: |
+    Terorismul trece granițele, așa că nicio țară nu se poate apăra singură. De aceea, statele **cooperează**:
+
+    :::cards
+    **Informații** serviciile secrete schimbă date despre persoane și grupări periculoase.
+    **Lege** Uniunea Europeană a adoptat o **directivă privind combaterea terorismului** (2017), care pedepsește și pregătirea atentatelor și finanțarea lor.
+    **Prevenire** prin **educație** și **incluziune socială**, ca tinerii să nu fie atrași de idei extremiste (radicalizare).
+    **Controale** în aeroporturi, la granițe, pe internet.
+    :::
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Precizați două forme de manifestare ale terorismului.
+
+    **Răspuns:** 1) **atentatele cu bombe** în locuri publice (de exemplu în trenurile din Madrid, 2004); 2) **răpirile și luarea de ostatici** (de exemplu răpirea lui Aldo Moro, 1978, sau ostaticii de la München, 1972). (Alte răspunsuri corecte: deturnarea de avioane, asasinarea oamenilor politici.)
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Terorismul** = violență împotriva oamenilor și a statului, ca să răspândească frica și să-și impună cererile; termenul vine din **Revoluția Franceză**."
+- "Atentate vechi: **țarul Alexandru al II-lea (1881)**, **I. G. Duca (1933)**, regele Alexandru I și **Louis Barthou (Marsilia, 1934)**."
+- "Anii 1970–1980: **Brigăzile Roșii** (Italia; **Aldo Moro**, 1978), **IRA**, **ETA**; **München 1972** (11 sportivi israelieni uciși); **Europa Liberă 1981**."
+- "**11 septembrie 2001**: Al-Qaeda, turnurile gemene din New York și Pentagonul, aproape 3 000 de victime; apoi Madrid 2004, Londra 2005, Paris 2015."
+- "Combaterea: **cooperare internațională**, schimb de informații, legi comune (UE), **prevenirea radicalizării** prin educație."
+greseli:
+- ["Terorismul a apărut abia în 2001.", "Termenul vine din Revoluția Franceză; atentate teroriste au existat în secolele XIX și XX (de exemplu asasinarea țarului Alexandru al II-lea, 1881)."]
+- ["Teroriștii țintesc numai militari.", "Teroriștii lovesc mai ales civili nevinovați, ca să răspândească frica."]
+- ["Terorismul ține de un singur popor sau de o singură religie.", "Au existat teroriști de multe ideologii (extremă dreaptă, extremă stângă, naționaliști, religioși), în multe țări."]
+glosar:
+- [terorism, "folosirea violenței împotriva oamenilor nevinovați, ca să sperie o societate și să-și impună cererile"]
+- [atentat, "atac violent, plănuit, împotriva unei persoane sau a unui loc"]
+- [ostatic, "persoană ținută prizonieră ca să se obțină ceva în schimbul eliberării ei"]
+- [a deturna, "a lua cu forța controlul unui avion sau al unui vehicul și a-l duce în altă parte"]
+- [radicalizare, "procesul prin care cineva ajunge să susțină idei extremiste și violența"]
+- [anarhist, "adept al ideii că statul trebuie desființat"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 4, studiul de caz „Terorismul”."
+- "[Casualties of the September 11 attacks](https://en.wikipedia.org/wiki/Casualties_of_the_September_11_attacks) (Wikipedia): 2 977 de victime, plus cei 19 atacatori."
+- "[Munich massacre](https://en.wikipedia.org/wiki/Munich_massacre) (Wikipedia): gruparea „Septembrie Negru”, 11 sportivi israelieni uciși."
+- "[Carlos the Jackal and the bombing of RFE/RL Munich, 1981](https://pressroom.rferl.org/a/carlos-the-jackal-and-the-bombing-of-rfe-rl-munich-1981/30554421.html) (RFE/RL): 21 februarie 1981, comandat de Ceaușescu."
+- "[Aldo Moro](https://en.wikipedia.org/wiki/Aldo_Moro) (Wikipedia): răpit pe 16 martie, ucis pe 9 mai 1978."
+- "[2004 Madrid train bombings](https://en.wikipedia.org/wiki/2004_Madrid_train_bombings) (Wikipedia): 193 de morți."
+- "[Directiva (UE) 2017/541 privind combaterea terorismului](https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:32017L0541) (EUR-Lex)."
+linkuri_subsol:
+- [jocurile-video.html, "Lecția anterioară: Noile forme de divertisment"]
+- [migratiile.html, "Lecția următoare: Migrații în lumea contemporană"]
+intrebari:
+- {id: "ho-m1", at: definitie, sec: definitie, t: mcq, q: "În timpul cărui eveniment a apărut termenul de „terorism”?", o: ["Revoluția Franceză", "Războiul Rece", "Primul Război Mondial"], a: 0, e: "Perioada „Terorii”, 1793–1794."}
+- {id: "ho-m2", at: definitie, sec: definitie, t: tf, q: "Primul-ministru român I. G. Duca a fost asasinat în 1933.", a: true, e: "De legionari, în gara din Sinaia."}
+- {id: "ho-m3", at: europa, sec: europa, t: match, q: "Potrivește gruparea cu țara în care a acționat.", pairs: [["Brigăzile Roșii", "Italia"], ["ETA", "Spania"], ["IRA", "Irlanda de Nord / Marea Britanie"]], e: "Grupările teroriste din Europa anilor 1970–1980."}
+- {id: "ho-m4", at: global, sec: global, t: mcq, q: "Ce grupare a organizat atacurile din 11 septembrie 2001?", o: ["Al-Qaeda", "Brigăzile Roșii", "ETA"], a: 0, e: "19 teroriști au deturnat patru avioane."}
+- {id: "ho-m5", at: combatere, sec: combatere, t: tf, q: "Un stat se poate apăra singur de terorism, fără să coopereze cu alte state.", a: false, e: "Fals: terorismul trece granițele, de aceea statele cooperează (informații, legi comune)."}
+- {id: "ho-1", at: final, sec: europa, t: mcq, q: "Cine a fost Aldo Moro?", o: ["un fost prim-ministru italian ucis de Brigăzile Roșii", "un terorist palestinian", "un sportiv israelian", "un rege al Iugoslaviei"], a: 0, e: "Răpit și ucis în 1978."}
+- {id: "ho-2", at: final, sec: global, t: match, q: "Potrivește atentatul cu anul.", pairs: [["Jocurile Olimpice de la München", "1972"], ["turnurile gemene din New York", "2001"], ["redacția Charlie Hebdo, Paris", "2015"]], e: "Trei atentate din cronologia manualului."}
+- {id: "ho-3", at: final, sec: definitie, t: tf, q: "Țarul Alexandru al II-lea a fost ucis într-un atentat cu bombă.", a: true, e: "În 1881, de organizația „Voința Poporului”."}
+- {id: "ho-4", at: final, sec: europa, t: mcq, q: "Ce post de radio a fost ținta unei bombe comandate de Securitatea lui Ceaușescu, în 1981?", o: ["Europa Liberă", "BBC", "Radio România", "Vocea Americii"], a: 0, e: "La München, 21 februarie 1981."}
+- {id: "ho-5", at: final, sec: global, t: tf, q: "În atacurile din 11 septembrie 2001 au fost lovite și turnurile World Trade Center, și Pentagonul.", a: true, e: "Al patrulea avion s-a prăbușit în Pennsylvania."}
+- {id: "ho-6", at: final, sec: combatere, t: mcq, q: "Care este o măsură de prevenire a terorismului?", o: ["educația și incluziunea socială", "închiderea tuturor școlilor", "interzicerea internetului", "desființarea poliției"], a: 0, e: "Ca tinerii să nu fie atrași de ideile extremiste."}
+- {id: "ho-7", at: final, sec: definitie, t: match, q: "Potrivește persoana cu locul unde a fost asasinată.", pairs: [["I. G. Duca", "Sinaia"], ["regele Alexandru I al Iugoslaviei", "Marsilia"], ["țarul Alexandru al II-lea", "Sankt Petersburg"]], e: "Atentate împotriva oamenilor politici."}

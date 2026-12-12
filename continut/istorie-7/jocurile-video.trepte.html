@@ -1,0 +1,39 @@
+<style>#lab-jocuri .cardsel{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}</style>
+<div class="lab" id="lab-jocuri">
+<h3>Laborator: de la oscilograf la telefon</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: pune pașii în ordine</button></div>
+<svg viewBox="0 0 600 420" role="img" aria-label="O scară cu 7 trepte, în ordine">
+<g class="st" data-i="0"><rect x="10" y="10" width="580" height="50" rx="8" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="26" y="44" font-size="21" font-weight="700" fill="currentColor" class="stt">1. ?</text></g>
+<g class="st" data-i="1"><rect x="30" y="68" width="560" height="50" rx="8" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="46" y="102" font-size="21" font-weight="700" fill="currentColor" class="stt">2. ?</text></g>
+<g class="st" data-i="2"><rect x="50" y="126" width="540" height="50" rx="8" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="66" y="160" font-size="21" font-weight="700" fill="currentColor" class="stt">3. ?</text></g>
+<g class="st" data-i="3"><rect x="70" y="184" width="520" height="50" rx="8" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="86" y="218" font-size="21" font-weight="700" fill="currentColor" class="stt">4. ?</text></g>
+<g class="st" data-i="4"><rect x="90" y="242" width="500" height="50" rx="8" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="106" y="276" font-size="21" font-weight="700" fill="currentColor" class="stt">5. ?</text></g>
+<g class="st" data-i="5"><rect x="110" y="300" width="480" height="50" rx="8" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="126" y="334" font-size="21" font-weight="700" fill="currentColor" class="stt">6. ?</text></g>
+<g class="st" data-i="6"><rect x="130" y="358" width="460" height="50" rx="8" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="146" y="392" font-size="21" font-weight="700" fill="currentColor" class="stt">7. ?</text></g>
+</svg>
+<div class="cardsel"></div>
+<div class="out" aria-live="polite">Atinge un pas ca să afli ce s-a întâmplat.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Anii sunt rotunjiți la momentul principal; unele invenții au avut loc în mai multe etape.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-jocuri'), out = lab.querySelector('.out'), S = [["1958: Tennis for Two", "Fizicianul William Higinbotham face un joc de tenis pe ecranul unui osciloscop, pentru vizitatorii unui laborator din SUA."], ["1962: Spacewar!", "Studenți de la MIT (SUA) programează un joc cu nave spațiale pe calculatorul PDP-1. Manualul îl datează în 1961, când a început lucrul la el."], ["1967–1968: Brown Box (Ralph Baer)", "Primul aparat de jocuri care se conectează la televizorul de acasă: „părintele jocurilor video”."], ["1972: Magnavox Odyssey și Pong", "Prima consolă vândută în magazine (după prototipul lui Baer) și primul joc arcade de succes."], ["anii 1980: console și PC-uri", "Jocurile intră în casele oamenilor; în România, calculatoarele HC (clone ale ZX Spectrum)."], ["anii 1990: jocuri 3D și internet", "Jocurile în rețea; în 1992 se deschide la București primul studio Ubisoft din afara Franței."], ["azi: telefoane și jocuri online", "Jocurile pe telefon devin cea mai răspândită formă de joc."]], START = "Atinge un pas ca să afli ce s-a întâmplat.";
+let mode = 'ex', next = 0, errs = 0, order = [];
+const box = lab.querySelector('.cardsel'), st = [...lab.querySelectorAll('.st')];
+const show = (i, on) => { st[i].querySelector('.stt').textContent = on ? `${i + 1}. ${S[i][0]}` : `${i + 1}. ?`; st[i].querySelector('rect').setAttribute('stroke', on ? 'var(--acc)' : 'var(--line)'); };
+const draw = () => { box.innerHTML = order.map(i => `<button data-i="${i}" ${mode === 'joc' && i < next ? 'disabled style="opacity:.45"' : ''}>${S[i][0]}</button>`).join('');
+  box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => pick(+b.dataset.i))); };
+const pick = i => {
+  if (mode === 'ex') { st.forEach((_, j) => show(j, j <= i)); out.innerHTML = `<b>${i + 1}. ${S[i][0]}</b><br>${S[i][1]}`; return; }
+  if (i === next) { show(i, true); out.innerHTML = `<span style="color:var(--good)">✔ ${i + 1}. ${S[i][0]}.</span> ${S[i][1]}`; next++; draw();
+    if (next === S.length) out.innerHTML += `<br><b>Ai pus totul în ordine, cu ${errs} ${errs === 1 ? 'greșeală' : 'greșeli'}.</b>`; }
+  else { errs++; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> „${S[i][0]}” nu e pasul ${next + 1}. Ce a venit înainte?`; } };
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  next = 0; errs = 0;
+  if (mode === 'joc') { order = S.map((_, i) => i).sort(() => Math.random() - 0.5); st.forEach((_, j) => show(j, false)); out.innerHTML = "Atinge pașii în ordine, de la cel mai vechi la cel mai nou."; }
+  else { order = S.map((_, i) => i); st.forEach((_, j) => show(j, true)); out.innerHTML = START; }
+  draw(); }));
+order = S.map((_, i) => i); st.forEach((_, j) => show(j, true)); draw();
+}
+</script>

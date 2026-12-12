@@ -1,0 +1,38 @@
+<style>#lab-globalizare .zone{cursor:pointer}#lab-globalizare .zone:focus:not(:focus-visible){outline:none}#lab-globalizare .zone.sel>:first-child{stroke:#ffd166;stroke-width:6}#lab-globalizare .cardsel{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}</style>
+<div class="lab" id="lab-globalizare">
+<h3>Laborator: globalizarea: plusuri și minusuri</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: sortează efectele</button></div>
+<svg viewBox="0 0 600 170" role="img" aria-label="Zone: Avantaje, Dezavantaje">
+<g class="zone" data-k="plus"><rect x="10" y="10" width="285" height="150" rx="14" fill="#e9f5ec" stroke="#1d7a3a" stroke-width="3"/><text x="152" y="93" text-anchor="middle" font-size="22" font-weight="700" fill="#1d7a3a">Avantaje</text></g>
+<g class="zone" data-k="minus"><rect x="305" y="10" width="285" height="150" rx="14" fill="#fbeaea" stroke="#9b1c1c" stroke-width="3"/><text x="448" y="93" text-anchor="middle" font-size="22" font-weight="700" fill="#9b1c1c">Dezavantaje</text></g>
+</svg>
+<div class="cardsel"></div>
+<div class="out" aria-live="polite">Atinge un efect ca să vezi dacă e avantaj sau dezavantaj, sau atinge o coloană.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Unele efecte sunt discutate: aceeași fabrică mutată în altă țară e un avantaj pentru unii și un dezavantaj pentru alții.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-globalizare'), out = lab.querySelector('.out'), T = {"invest": ["mai multe investiții în toată lumea", "plus", "Firmele construiesc fabrici și birouri în multe țări."], "comunic": ["comunicare rapidă și ieftină (internet)", "plus", "Poți vorbi pe loc cu oricine din lume."], "piete": ["piețe libere, produse din toată lumea", "plus", "Un telefon e proiectat într-o țară și asamblat în alta, din piese de peste tot."], "saracie": ["scăderea sărăciei extreme", "plus", "Manualul o numește „eliminarea sărăciei și a marginalizării”; e un obiectiv, încă neatins peste tot."], "cultura": ["acces la culturile altor popoare", "plus", "Interculturalitate: muzică, filme, mâncare, limbi."], "inegal": ["crește inegalitatea dintre state", "minus", "Unele state câștigă mult mai mult decât altele."], "crima": ["crima organizată trece granițele", "minus", "Traficul de droguri, de arme și de persoane."], "teror": ["terorism internațional", "minus", "Grupările teroriste folosesc și ele internetul și călătoriile."], "traditii": ["pierderea unor tradiții locale", "minus", "Cultura globală (în engleză) poate acoperi culturile mici."], "arme": ["sporirea armamentului", "minus", "Un dezavantaj numit în manual."]}, Z = {"plus": "Avantaje", "minus": "Dezavantaje"}, START = "Atinge un efect ca să vezi dacă e avantaj sau dezavantaj, sau atinge o coloană.";
+let mode = 'ex', cur = null, done = new Set(), first = new Set(), score = 0, order = Object.keys(T);
+const box = lab.querySelector('.cardsel');
+const draw = () => { box.innerHTML = order.map(k => `<button data-t="${k}" aria-pressed="${k === cur}" ${done.has(k) ? 'disabled style="opacity:.45"' : ''}>${T[k][0]}</button>`).join('');
+  box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => pick(b.dataset.t))); };
+const hl = z => lab.querySelectorAll('.zone').forEach(g => g.classList.toggle('sel', g.dataset.k === z));
+const pick = k => { cur = k; draw();
+  if (mode === 'ex') { hl(T[k][1]); out.innerHTML = `<b>${T[k][0]}</b> → <b>${Z[T[k][1]]}</b>. ${T[k][2]}`; }
+  else { hl(null); out.innerHTML = `Ai ales <b>${T[k][0]}</b>. Acum atinge zona potrivită din desen.`; } };
+const drop = z => { if (mode === 'ex') { hl(z); const ks = Object.keys(T).filter(k => T[k][1] === z); out.innerHTML = `<b>${Z[z]}:</b> ${ks.map(k => T[k][0]).join('; ')}.`; return; }
+  if (!cur) { out.innerHTML = 'Alege întâi un buton de mai jos, apoi atinge zona.'; return; }
+  if (T[cur][1] === z) { if (!first.has(cur)) score++; done.add(cur); out.innerHTML = `<span style="color:var(--good)">✔ Corect:</span> <b>${T[cur][0]}</b> → ${Z[z]}. ${T[cur][2]}`; cur = null; hl(z); draw();
+    if (done.size === Object.keys(T).length) out.innerHTML += `<br><b>Gata: ${score} din ${done.size} din prima încercare.</b>`; }
+  else { first.add(cur); out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${T[cur][0]}</b> nu merge la „${Z[z]}”. Mai încearcă.`; } };
+lab.querySelectorAll('.zone').forEach(g => { g.setAttribute('tabindex', '0'); g.setAttribute('role', 'button'); g.setAttribute('aria-label', Z[g.dataset.k]);
+  g.addEventListener('click', () => drop(g.dataset.k)); g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); drop(g.dataset.k); } }); });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  cur = null; done = new Set(); first = new Set(); score = 0; hl(null);
+  order = Object.keys(T); if (mode === 'joc') order.sort(() => Math.random() - 0.5); draw();
+  out.innerHTML = mode === 'joc' ? 'Alege un buton, apoi atinge zona în care se potrivește. Fă-le pe toate!' : START; }));
+draw();
+}
+</script>

@@ -1,0 +1,154 @@
+slug: uniunea-europeana
+titlu: "Uniunea Europeană: principii de organizare și funcționare"
+eticheta: "Istorie · Unitatea 4 · Lecția 5 din 9"
+intrebare: "Cum au ajuns doi dușmani care s-au luptat în trei războaie, Franța și Germania, să construiască împreună o Europă fără granițe?"
+intro: "Uniunea Europeană a pornit de la cărbune și oțel și a ajuns o comunitate de 27 de state, cu monedă comună, parlament ales și libertatea de a călători, de a învăța și de a munci oriunde. Afli cum s-a construit, cine o conduce și unde e România."
+durata: cam 25 de minute
+descriere: "Lecție de istorie pentru clasa a VII-a: Uniunea Europeană: Robert Schuman, CECO 1951, Tratatul de la Roma 1957, Maastricht 1992, Amsterdam 1997, Lisabona 2007, instituțiile UE (Parlamentul European, Consiliul European, Consiliul UE, Comisia Europeană), simbolurile UE, euro, România în UE."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un cerc de 12 stele aurii">
+  <circle cx="200" cy="200" r="150" fill="rgba(255,255,255,.12)"/>
+  <g fill="#ffd166">
+  <path id="st" d="M200 80 l7 21 h22 l-18 13 l7 21 l-18 -13 l-18 13 l7 -21 l-18 -13 h22Z"/>
+  <use href="#st" transform="rotate(30 200 200)"/><use href="#st" transform="rotate(60 200 200)"/><use href="#st" transform="rotate(90 200 200)"/><use href="#st" transform="rotate(120 200 200)"/><use href="#st" transform="rotate(150 200 200)"/><use href="#st" transform="rotate(180 200 200)"/><use href="#st" transform="rotate(210 200 200)"/><use href="#st" transform="rotate(240 200 200)"/><use href="#st" transform="rotate(270 200 200)"/><use href="#st" transform="rotate(300 200 200)"/><use href="#st" transform="rotate(330 200 200)"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Câte state membre are Uniunea Europeană azi, câte stele are steagul ei?"
+  variante: "a) 27 de state, 27 de stele · b) 27 de state, 12 stele · c) 12 state, 12 stele"
+  raspuns: |
+    **b)** Steagul are mereu **12 stele**, oricâte state ar fi. Numărul 12 e un simbol al perfecțiunii și al unității, nu numărul de membri. Azi UE are **27 de state** (după ieșirea Marii Britanii, în 2020).
+sectiuni:
+- id: inceput
+  titlu: "De la cărbune și oțel la o comunitate"
+  toc: Începuturile
+  md: |
+    După război, Europa voia ca **Franța și Germania** să nu se mai poată lupta niciodată. Pe **9 mai 1950**, ministrul francez de externe **Robert Schuman** a propus ca producția de **cărbune și oțel** (materiile din care se fac armele) a celor două țări să fie pusă sub o conducere comună. De aceea, **9 mai** este **Ziua Europei**.
+
+    :::chain
+    - **1951:** Tratatul de la Paris creează **Comunitatea Europeană a Cărbunelui și Oțelului** (CECO): **Franța, Germania de Vest, Italia, Belgia, Țările de Jos (Olanda) și Luxemburg**.
+    - **25 martie 1957:** **Tratatul de la Roma** creează **Comunitatea Economică Europeană** (CEE), numită și **Piața Comună**: o **uniune vamală** în care mărfurile circulă fără taxe. Tot atunci se creează Euratom (energia atomică).
+    - **1992:** **Tratatul de la Maastricht** creează **Uniunea Europeană**: pe lângă economie, și politică externă comună, cetățenie europeană și pregătirea monedei unice.
+    - **1997, Amsterdam** și **2007, Lisabona:** UE primește noi puteri (muncă, justiție, afaceri interne) și își reformează instituțiile.
+    :::
+
+    :::sci Ce știu istoricii azi
+    Două detalii din manual trebuie corectate: sediul CECO nu era la Bruxelles, ci la **Luxemburg**. Iar Tratatul de la Roma care a creat CEE avea **248 de articole**, nu 240.
+    :::
+
+    [[mini]]
+- id: institutii
+  titlu: "Cine conduce Uniunea"
+  toc: Instituțiile
+  md: |
+    UE funcționează după principiul democratic al **separării puterilor**:
+
+    [[lab institutii]]
+
+    | Instituția | Cine o formează | Ce face |
+    |---|---|---|
+    | **Parlamentul European** | **720** de deputați aleși direct de cetățeni, pe **5 ani** | adoptă legile (cu Consiliul UE) și bugetul |
+    | **Consiliul Uniunii Europene** (Consiliul de Miniștri) | miniștrii statelor membre | adoptă legile (cu Parlamentul); președinția prin **rotație, la 6 luni** |
+    | **Comisia Europeană** | **27 de comisari**, unul din fiecare stat | **executivul**: propune legi, gestionează bugetul |
+    | **Consiliul European** | șefii de stat sau de guvern | stabilește direcțiile mari, rezolvă crizele |
+    | **Curtea de Justiție a UE** | judecători din toate statele | verifică respectarea legilor UE |
+
+    Parlamentul European are trei sedii: **Strasbourg** (Franța), **Bruxelles** (Belgia) și **Luxemburg**. Celelalte instituții de conducere sunt la Bruxelles.
+
+    [[fig parlamentul-european.webp | O sală uriașă în formă de semicerc, cu sute de locuri albastre | Sala de ședințe (hemiciclul) a Parlamentului European de la Strasbourg. Foto: David Iliff (Diliff), CC BY-SA 3.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg).]]
+
+    Două principii de lucru: **subsidiaritatea** (UE se ocupă doar de ce nu pot rezolva mai bine statele singure) și **proporționalitatea** (UE face doar cât e necesar).
+
+    [[mini]]
+- id: simboluri
+  titlu: "Simbolurile Uniunii"
+  toc: Simbolurile
+  md: |
+    :::cards
+    **Drapelul** **12 stele aurii** în cerc, pe fond albastru.
+    **Imnul** „**Oda Bucuriei**”, din **Simfonia a IX-a** de **Ludwig van Beethoven**, pe versurile poetului **Friedrich Schiller** (fără cuvinte, ca imn al UE).
+    **Ziua Europei** **9 mai** (ziua declarației lui Schuman, 1950).
+    **Deviza** „**Uniți în diversitate**”.
+    **Moneda** **euro** (€), folosită azi de 21 de state (Bulgaria a trecut la euro la 1 ianuarie 2026).
+    :::
+
+    :::sci Ce știu istoricii azi
+    Manualul spune că euro a fost „introdus din 2002”. De fapt, euro a devenit moneda oficială la **1 ianuarie 1999** (în bănci și plăți electronice); **bancnotele și monedele** au apărut abia la **1 ianuarie 2002**.
+    :::
+
+    [[mini]]
+- id: extindere
+  titlu: "Cum a crescut Uniunea și unde e România"
+  toc: România în UE
+  md: |
+    Din cele 6 state fondatoare, Uniunea a ajuns la **28**, apoi **27**. Ca să intre, un stat trebuie să respecte **criteriile de la Copenhaga** (1993): instituții stabile care garantează **democrația, statul de drept, drepturile omului și protecția minorităților**, plus o **economie de piață** funcțională, care să facă față concurenței.
+
+    :::test
+    **Manualul** cere să identifici „țara care a ieșit din UE în 2019”.
+    ---
+    Țara este **Marea Britanie** (Regatul Unit). A votat ieșirea la un referendum în **2016** (**Brexit**), dar a ieșit efectiv din UE abia pe **31 ianuarie 2020**, după mai multe amânări. La test scrie „Marea Britanie”.
+    :::
+
+    :::ro România, de la cerere la Schengen
+    | Anul | Ce s-a întâmplat |
+    |---|---|
+    | 1995 | România cere aderarea la UE |
+    | 2004 | intră în **NATO** |
+    | **1 ianuarie 2007** | intră în **Uniunea Europeană**, împreună cu Bulgaria |
+    | 2019 | deține pentru prima dată **președinția Consiliului UE** (ianuarie–iunie) |
+    | 1 ianuarie 2025 | intră complet în **spațiul Schengen** (fără controale la granițele cu alte state Schengen) |
+
+    România încă nu folosește moneda euro.
+    :::
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Prezentați, în ordine, trei etape ale formării Uniunii Europene.
+
+    **Răspuns:** 1) **1951**: se creează **CECO** (Comunitatea Europeană a Cărbunelui și Oțelului), cu 6 state; 2) **1957**: **Tratatul de la Roma** creează **Comunitatea Economică Europeană** (Piața Comună); 3) **1992**: **Tratatul de la Maastricht** creează **Uniunea Europeană**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Robert Schuman** (9 mai 1950 = Ziua Europei) → **CECO (1951)**: Franța, Germania de Vest, Italia, Belgia, Olanda, Luxemburg."
+- "**Tratatul de la Roma (1957)**: CEE, Piața Comună → **Maastricht (1992)**: Uniunea Europeană → **Amsterdam (1997)**, **Lisabona (2007)**: reforme."
+- "Instituții: **Parlamentul European** (ales, 5 ani), **Consiliul UE** (miniștrii, rotație la 6 luni), **Comisia Europeană** (executiv, 27 de comisari), **Consiliul European** (șefii de stat), Curtea de Justiție."
+- "Simboluri: **12 stele** pe albastru, **Oda Bucuriei** (Beethoven, Schiller), **9 mai**, „**Uniți în diversitate**”, **euro**."
+- "România: **NATO 2004**, **UE 1 ianuarie 2007**, președinția Consiliului UE **2019**; Marea Britanie iese din UE în **2020** (Brexit)."
+greseli:
+- ["Consiliul European și Consiliul Uniunii Europene sunt aceeași instituție.", "Consiliul European = șefii de stat sau de guvern; Consiliul UE (de Miniștri) = miniștrii, care adoptă legile."]
+- ["Steagul UE are câte o stea pentru fiecare stat membru.", "Are mereu 12 stele, simbol al unității, oricâte state ar fi."]
+- ["Uniunea Europeană a fost creată prin Tratatul de la Roma.", "Tratatul de la Roma (1957) a creat CEE; Uniunea Europeană s-a născut prin Tratatul de la Maastricht (1992)."]
+- ["România a intrat în UE în 2004.", "În 2004 a intrat în NATO; în UE a intrat la 1 ianuarie 2007."]
+glosar:
+- [CECO, "Comunitatea Europeană a Cărbunelui și Oțelului (1951), prima comunitate europeană"]
+- [Piața Comună, "Comunitatea Economică Europeană (1957), în care mărfurile circulă fără taxe vamale"]
+- [uniune vamală, "grup de state fără taxe vamale între ele și cu aceleași taxe față de restul lumii"]
+- [Comisia Europeană, "executivul UE: propune legile și gestionează bugetul"]
+- [subsidiaritate, "UE intervine doar acolo unde poate rezolva mai bine decât statele singure"]
+- [spațiul Schengen, "grup de state între care oamenii trec granița fără control"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 4, Lecția 3."
+- "[High Authority of the European Coal and Steel Community](https://en.wikipedia.org/wiki/High_Authority_of_the_European_Coal_and_Steel_Community) (Wikipedia): sediul la Luxemburg."
+- "[Treaty establishing the European Economic Community](https://www.cvce.eu/en/obj/treaty_establishing_the_european_economic_community_rome_25_march_1957-en-cca6ba28-0bf3-4ce6-8a76-6b0b3252696e.html) (CVCE): 25 martie 1957, 248 de articole."
+- "[Brexit](https://www.consilium.europa.eu/en/brexit/) (Consiliul UE): Regatul Unit a ieșit din UE la 31 ianuarie 2020."
+- "[The euro](https://european-union.europa.eu/institutions-law-budget/euro_en) (Uniunea Europeană): introdus în 1999, bancnote și monede din 2002."
+- "[Bulgaria joins the euro](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html) (Banca Centrală Europeană): 1 ianuarie 2026, al 21-lea stat din zona euro."
+- "[Bulgaria and Romania join the Schengen area](https://home-affairs.ec.europa.eu/news/bulgaria-and-romania-join-schengen-area-2025-01-03_en) (Comisia Europeană): 1 ianuarie 2025."
+- "[European Parliament](https://www.europarl.europa.eu/about-parliament/en) (Parlamentul European): 720 de deputați, legislatura 2024–2029."
+linkuri_subsol:
+- [razboiul-rece.html, "Lecția anterioară: Războiul Rece"]
+- [lumea-contemporana.html, "Lecția următoare: Lumea contemporană"]
+intrebari:
+- {id: "he-m1", at: inceput, sec: inceput, t: mcq, q: "Cine a propus, în 1950, unirea producției de cărbune și oțel a Franței și Germaniei?", o: ["Robert Schuman", "George Marshall", "Charles de Gaulle"], a: 0, e: "Ministrul francez de externe; de aceea 9 mai e Ziua Europei."}
+- {id: "he-m2", at: inceput, sec: inceput, t: match, q: "Potrivește tratatul cu ce a creat.", pairs: [["Tratatul de la Paris (1951)", "CECO"], ["Tratatul de la Roma (1957)", "Comunitatea Economică Europeană"], ["Tratatul de la Maastricht (1992)", "Uniunea Europeană"]], e: "Trei pași spre Europa unită."}
+- {id: "he-m3", at: institutii, sec: institutii, t: mcq, q: "Ce instituție a UE este aleasă direct de cetățeni?", o: ["Parlamentul European", "Comisia Europeană", "Consiliul European"], a: 0, e: "La alegerile europarlamentare, o dată la 5 ani."}
+- {id: "he-m4", at: institutii, sec: institutii, t: tf, q: "Președinția Consiliului UE se schimbă prin rotație, la fiecare 6 luni.", a: true, e: "România a deținut-o în ianuarie–iunie 2019."}
+- {id: "he-m5", at: simboluri, sec: simboluri, t: mcq, q: "Care este imnul Uniunii Europene?", o: ["Oda Bucuriei", "Deșteaptă-te, române!", "Marseillaise"], a: 0, e: "Din Simfonia a IX-a de Beethoven, pe versuri de Schiller."}
+- {id: "he-m6", at: extindere, sec: extindere, t: mcq, q: "Când a intrat România în Uniunea Europeană?", o: ["1 ianuarie 2007", "2004", "1 ianuarie 2025"], a: 0, e: "Împreună cu Bulgaria; în 2004 a intrat în NATO."}
+- {id: "he-1", at: final, sec: inceput, t: mcq, q: "Care dintre aceste state NU a fost fondator al CECO?", o: ["Marea Britanie", "Franța", "Italia", "Luxemburg"], a: 0, e: "Fondatorii: Franța, Germania de Vest, Italia, Belgia, Olanda, Luxemburg. Marea Britanie a intrat abia în 1973."}
+- {id: "he-2", at: final, sec: institutii, t: match, q: "Potrivește instituția cu rolul ei.", pairs: [["Comisia Europeană", "propune legile, gestionează bugetul"], ["Consiliul European", "șefii de stat sau de guvern"], ["Parlamentul European", "deputați aleși de cetățeni"]], e: "Nu confunda Consiliul European cu Consiliul UE."}
+- {id: "he-3", at: final, sec: simboluri, t: tf, q: "Ziua Europei se sărbătorește pe 9 mai.", a: true, e: "Ziua declarației lui Robert Schuman, 1950."}
+- {id: "he-4", at: final, sec: simboluri, t: tf, q: "Steagul Uniunii Europene are 27 de stele, câte una pentru fiecare stat.", a: false, e: "Fals: are 12 stele aurii pe fond albastru, oricâte state ar fi."}
+- {id: "he-5", at: final, sec: extindere, t: mcq, q: "Ce stat a ieșit din Uniunea Europeană?", o: ["Marea Britanie", "Franța", "Grecia", "Norvegia"], a: 0, e: "Brexit: referendum în 2016, ieșire la 31 ianuarie 2020. Norvegia n-a fost niciodată membră."}
+- {id: "he-6", at: final, sec: extindere, t: mcq, q: "Ce cer criteriile de la Copenhaga (1993) unui stat care vrea să intre în UE?", o: ["democrație, stat de drept, drepturile omului și economie de piață", "să aibă armată mare", "să fie monarhie", "să folosească euro"], a: 0, e: "Criteriile politice și economice de aderare."}
+- {id: "he-7", at: final, sec: inceput, t: num, q: "Tratatul de la Roma a fost semnat în 1957, iar Tratatul de la Maastricht în 1992. Câți ani au trecut între ele?", a: 35, e: "1992 − 1957 = 35 de ani."}

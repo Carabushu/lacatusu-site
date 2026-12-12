@@ -3963,6 +3963,189 @@ window.BANK = {
    }
   ]
  },
+ "drepturile-omului": {
+  "title": "Studiu de caz: Declarația Universală a Drepturilor Omului",
+  "subject": "Istorie",
+  "url": "istorie-7/drepturile-omului.html",
+  "q": [
+   {
+    "id": "hj-m1",
+    "at": "nasterea",
+    "sec": "nasterea",
+    "t": "mcq",
+    "q": "Ce organizație a adoptat Declarația Universală a Drepturilor Omului?",
+    "o": [
+     "ONU",
+     "NATO",
+     "CAER"
+    ],
+    "a": 0,
+    "e": "Adunarea Generală a ONU, la Paris."
+   },
+   {
+    "id": "hj-m2",
+    "at": "nasterea",
+    "sec": "nasterea",
+    "t": "tf",
+    "q": "Ziua internațională a drepturilor omului este 10 decembrie.",
+    "a": true,
+    "e": "Ziua adoptării Declarației, în 1948."
+   },
+   {
+    "id": "hj-m3",
+    "at": "continut",
+    "sec": "continut",
+    "t": "mcq",
+    "q": "Câte articole are Declarația Universală?",
+    "o": [
+     "30",
+     "10",
+     "240"
+    ],
+    "a": 0,
+    "e": "Un Preambul și 30 de articole."
+   },
+   {
+    "id": "hj-m4",
+    "at": "continut",
+    "sec": "continut",
+    "t": "match",
+    "q": "Potrivește documentul cu țara și anul.",
+    "pairs": [
+     [
+      "Declarația de Independență",
+      "SUA, 1776"
+     ],
+     [
+      "Declarația Drepturilor Omului și Cetățeanului",
+      "Franța, 1789"
+     ],
+     [
+      "Declarația Universală",
+      "ONU, 1948"
+     ]
+    ],
+    "e": "Cele trei mari declarații ale drepturilor."
+   },
+   {
+    "id": "hj-m5",
+    "at": "valoare",
+    "sec": "valoare",
+    "t": "tf",
+    "q": "Declarația Universală este un tratat internațional, iar statele care o încalcă sunt pedepsite.",
+    "a": false,
+    "e": "Fals: e un set de principii, fără consecințe juridice; ideile ei au fost preluate apoi în tratate."
+   },
+   {
+    "id": "hj-m6",
+    "at": "est",
+    "sec": "est",
+    "t": "mcq",
+    "q": "Cine a condus mișcarea pentru drepturile omului din România, în 1977?",
+    "o": [
+     "Paul Goma",
+     "Václav Havel",
+     "Nicolae Titulescu"
+    ],
+    "a": 0,
+    "e": "Havel a fost unul dintre autorii Chartei 77, în Cehoslovacia."
+   },
+   {
+    "id": "hj-1",
+    "at": "final",
+    "sec": "nasterea",
+    "t": "mcq",
+    "q": "Cine a prezidat comisia care a pregătit Declarația?",
+    "o": [
+     "Eleanor Roosevelt",
+     "George Marshall",
+     "Winston Churchill",
+     "Robert Schuman"
+    ],
+    "a": 0,
+    "e": "Activistă pentru drepturile omului, văduva președintelui Franklin D. Roosevelt."
+   },
+   {
+    "id": "hj-2",
+    "at": "final",
+    "sec": "continut",
+    "t": "match",
+    "q": "Potrivește dreptul cu grupa lui.",
+    "pairs": [
+     [
+      "dreptul la viață",
+      "drept civil"
+     ],
+     [
+      "dreptul de vot",
+      "drept politic"
+     ],
+     [
+      "dreptul la educație",
+      "drept social"
+     ]
+    ],
+    "e": "Declarația cuprinde drepturi civile, politice, economice și sociale."
+   },
+   {
+    "id": "hj-3",
+    "at": "final",
+    "sec": "nasterea",
+    "t": "tf",
+    "q": "URSS și statele comuniste din Europa s-au abținut la votul Declarației.",
+    "a": true,
+    "e": "Împreună cu Africa de Sud și Arabia Saudită; nimeni n-a votat contra."
+   },
+   {
+    "id": "hj-4",
+    "at": "final",
+    "sec": "valoare",
+    "t": "mcq",
+    "q": "Ce document al Consiliului Europei, din 1950, a transformat drepturile în obligații pentru state?",
+    "o": [
+     "Convenția Europeană a Drepturilor Omului",
+     "Tratatul de la Roma",
+     "Planul Marshall",
+     "Charta 77"
+    ],
+    "a": 0,
+    "e": "În vigoare din 1953; plângerile ajung la Curtea de la Strasbourg."
+   },
+   {
+    "id": "hj-5",
+    "at": "final",
+    "sec": "valoare",
+    "t": "num",
+    "q": "Convenția ONU cu privire la drepturile copilului a fost adoptată în anul 1989. Câți ani au trecut de la Declarația Universală (1948)?",
+    "a": 41,
+    "e": "1989 − 1948 = 41 de ani."
+   },
+   {
+    "id": "hj-6",
+    "at": "final",
+    "sec": "est",
+    "t": "tf",
+    "q": "În statele comuniste, drepturile erau scrise în constituție, dar nu erau respectate.",
+    "a": true,
+    "e": "De aceea au apărut mișcări ca Charta 77 și mișcarea lui Paul Goma."
+   },
+   {
+    "id": "hj-7",
+    "at": "final",
+    "sec": "est",
+    "t": "mcq",
+    "q": "În ce an a devenit România membră a ONU?",
+    "o": [
+     "1955",
+     "1945",
+     "1948",
+     "1989"
+    ],
+    "a": 0,
+    "e": "14 decembrie 1955."
+   }
+  ]
+ },
  "femeia": {
   "title": "Studiu de caz: Femeia în viața publică",
   "subject": "Istorie",
@@ -4309,6 +4492,878 @@ window.BANK = {
    }
   ]
  },
+ "jocurile-video": {
+  "title": "Studiu de caz: Noile forme de divertisment. Jocurile și tehnologia. Consecințe",
+  "subject": "Istorie",
+  "url": "istorie-7/jocurile-video.html",
+  "q": [
+   {
+    "id": "hl-m1",
+    "at": "timp",
+    "sec": "timp",
+    "t": "tf",
+    "q": "După război, în țările dezvoltate oamenii au avut mai mult timp liber și mai mulți bani pentru distracție.",
+    "a": true,
+    "e": "Divertismentul a devenit o industrie."
+   },
+   {
+    "id": "hl-m2",
+    "at": "istorie",
+    "sec": "istorie",
+    "t": "mcq",
+    "q": "Cine este numit „părintele jocurilor video”?",
+    "o": [
+     "Ralph Baer",
+     "Alan Turing",
+     "Bob Dylan"
+    ],
+    "a": 0,
+    "e": "Inginerul care a creat primul aparat de jocuri pentru televizor."
+   },
+   {
+    "id": "hl-m3",
+    "at": "istorie",
+    "sec": "istorie",
+    "t": "mcq",
+    "q": "Cum se numea prima consolă de jocuri vândută în magazine (1972)?",
+    "o": [
+     "Magnavox Odyssey",
+     "PlayStation",
+     "Brown Box"
+    ],
+    "a": 0,
+    "e": "Brown Box a fost prototipul lui Baer; Odyssey, varianta de vânzare."
+   },
+   {
+    "id": "hl-m4",
+    "at": "consecinte",
+    "sec": "consecinte",
+    "t": "mcq",
+    "q": "Ce efect pot avea jocurile video jucate în exces?",
+    "o": [
+     "dependență și oboseală",
+     "mai mult somn",
+     "mai multă mișcare"
+    ],
+    "a": 0,
+    "e": "Plus retragerea din realitate și probleme de sănătate."
+   },
+   {
+    "id": "hl-1",
+    "at": "final",
+    "sec": "istorie",
+    "t": "match",
+    "q": "Potrivește anul cu momentul din istoria jocurilor.",
+    "pairs": [
+     [
+      "1958",
+      "Tennis for Two"
+     ],
+     [
+      "1962",
+      "Spacewar!"
+     ],
+     [
+      "1972",
+      "Magnavox Odyssey"
+     ]
+    ],
+    "e": "Primele trepte ale jocurilor video."
+   },
+   {
+    "id": "hl-2",
+    "at": "final",
+    "sec": "consecinte",
+    "t": "tf",
+    "q": "Jocurile video, jucate cu măsură, pot dezvolta atenția și gândirea strategică.",
+    "a": true,
+    "e": "Așa spune și manualul."
+   },
+   {
+    "id": "hl-3",
+    "at": "final",
+    "sec": "consecinte",
+    "t": "tf",
+    "q": "Toți cei care joacă jocuri video devin dependenți.",
+    "a": false,
+    "e": "Fals: tulburarea de joc afectează o mică parte dintre jucători; contează cât și ce joci."
+   },
+   {
+    "id": "hl-4",
+    "at": "final",
+    "sec": "istorie",
+    "t": "mcq",
+    "q": "Ce a fost special la Brown Box-ul lui Ralph Baer?",
+    "o": [
+     "se juca pe televizorul de acasă",
+     "a fost primul calculator",
+     "se juca pe telefon",
+     "era un joc de cărți"
+    ],
+    "a": 0,
+    "e": "1967–1968; a devenit consola Magnavox Odyssey."
+   },
+   {
+    "id": "hl-5",
+    "at": "final",
+    "sec": "istorie",
+    "t": "num",
+    "q": "Prima consolă de jocuri de vânzare a apărut în 1972. Câți ani au trecut până în 2022?",
+    "a": 50,
+    "e": "2022 − 1972 = 50 de ani."
+   },
+   {
+    "id": "hl-6",
+    "at": "final",
+    "sec": "consecinte",
+    "t": "mcq",
+    "q": "Care este un avantaj al jocurilor educaționale?",
+    "o": [
+     "ajută la învățare",
+     "dau dependență",
+     "înlocuiesc somnul",
+     "elimină nevoia de școală"
+    ],
+    "a": 0,
+    "e": "Manualul spune că au contribuit la modernizarea învățământului."
+   },
+   {
+    "id": "hl-7",
+    "at": "final",
+    "sec": "istorie",
+    "t": "tf",
+    "q": "Din anii 1990, jocurile video s-au mutat tot mai mult pe internet.",
+    "a": true,
+    "e": "Odată cu extinderea internetului în toată lumea."
+   }
+  ]
+ },
+ "lumea-contemporana": {
+  "title": "Lumea contemporană: o lume multipolară. Globalizarea, diversitatea culturală și revoluția informațională",
+  "subject": "Istorie",
+  "url": "istorie-7/lumea-contemporana.html",
+  "q": [
+   {
+    "id": "hg-m1",
+    "at": "poli",
+    "sec": "poli",
+    "t": "match",
+    "q": "Potrivește perioada cu tipul de lume.",
+    "pairs": [
+     [
+      "1945–1991",
+      "lume bipolară"
+     ],
+     [
+      "anii 1990",
+      "lume unipolară"
+     ],
+     [
+      "secolul XXI",
+      "lume multipolară"
+     ]
+    ],
+    "e": "Doi poli, un pol, mai mulți poli."
+   },
+   {
+    "id": "hg-m2",
+    "at": "poli",
+    "sec": "poli",
+    "t": "mcq",
+    "q": "Care NU a fost fondator al Mișcării de Nealiniere?",
+    "o": [
+     "Mihail Gorbaciov",
+     "Jawaharlal Nehru",
+     "Iosip Broz Tito"
+    ],
+    "a": 0,
+    "e": "Fondatorii: Nehru (India), Nasser (Egipt), Tito (Iugoslavia)."
+   },
+   {
+    "id": "hg-m3",
+    "at": "globalizare",
+    "sec": "globalizare",
+    "t": "tf",
+    "q": "Globalizarea înseamnă dispariția barierelor dintre țări în tot mai multe domenii.",
+    "a": true,
+    "e": "Mărfuri, bani, informații și oameni circulă tot mai ușor."
+   },
+   {
+    "id": "hg-m4",
+    "at": "cultura",
+    "sec": "cultura",
+    "t": "mcq",
+    "q": "Cum se numește situația în care culturile diferite comunică și învață una de la alta?",
+    "o": [
+     "interculturalitate",
+     "multipolaritate",
+     "colectivizare"
+    ],
+    "a": 0,
+    "e": "Multiculturalitatea înseamnă doar că trăiesc alături."
+   },
+   {
+    "id": "hg-m5",
+    "at": "informatie",
+    "sec": "informatie",
+    "t": "mcq",
+    "q": "Ce a produs compania Intel în 1971?",
+    "o": [
+     "primul microprocesor",
+     "primul telefon mobil",
+     "primul televizor"
+    ],
+    "a": 0,
+    "e": "Intel 4004."
+   },
+   {
+    "id": "hg-1",
+    "at": "final",
+    "sec": "poli",
+    "t": "mcq",
+    "q": "După destrămarea URSS, în anii 1990, lumea a devenit:",
+    "o": [
+     "unipolară",
+     "bipolară",
+     "multipolară",
+     "nealiniată"
+    ],
+    "a": 0,
+    "e": "SUA au rămas singura superputere."
+   },
+   {
+    "id": "hg-2",
+    "at": "final",
+    "sec": "cultura",
+    "t": "match",
+    "q": "Potrivește termenul cu explicația.",
+    "pairs": [
+     [
+      "globalizare",
+      "dispariția barierelor dintre țări"
+     ],
+     [
+      "multiculturalitate",
+      "culturi care trăiesc alături"
+     ],
+     [
+      "interculturalitate",
+      "culturi care comunică între ele"
+     ]
+    ],
+    "e": "Termenii-cheie ai lecției."
+   },
+   {
+    "id": "hg-3",
+    "at": "final",
+    "sec": "poli",
+    "t": "tf",
+    "q": "China și Uniunea Europeană sunt considerate noi centre de putere ale lumii multipolare.",
+    "a": true,
+    "e": "Alături de SUA, Rusia și Japonia."
+   },
+   {
+    "id": "hg-4",
+    "at": "final",
+    "sec": "cultura",
+    "t": "mcq",
+    "q": "Ce limbă a devenit limba de comunicare internațională?",
+    "o": [
+     "engleza",
+     "franceza",
+     "rusa",
+     "latina"
+    ],
+    "a": 0,
+    "e": "În știință, afaceri, internet."
+   },
+   {
+    "id": "hg-5",
+    "at": "final",
+    "sec": "informatie",
+    "t": "match",
+    "q": "Potrivește deceniul cu noutatea.",
+    "pairs": [
+     [
+      "anii 1950",
+      "calculatoare mari, rapide"
+     ],
+     [
+      "anii 1980",
+      "calculatorul personal (PC)"
+     ],
+     [
+      "anii 1990",
+      "internetul în toată lumea"
+     ]
+    ],
+    "e": "Etapele revoluției informaționale."
+   },
+   {
+    "id": "hg-6",
+    "at": "final",
+    "sec": "globalizare",
+    "t": "tf",
+    "q": "Statele intră în organizații ca UE sau NATO și ca să micșoreze riscurile globalizării.",
+    "a": true,
+    "e": "Așa spune și manualul."
+   },
+   {
+    "id": "hg-7",
+    "at": "final",
+    "sec": "informatie",
+    "t": "tf",
+    "q": "Multimedia înseamnă îmbinarea textului, imaginii, sunetului și video-ului cu ajutorul calculatorului.",
+    "a": true,
+    "e": "A schimbat radical comunicarea."
+   }
+  ]
+ },
+ "migratiile": {
+  "title": "Studiu de caz: Migrații în lumea contemporană",
+  "subject": "Istorie",
+  "url": "istorie-7/migratiile.html",
+  "q": [
+   {
+    "id": "hs-m1",
+    "at": "cauze",
+    "sec": "cauze",
+    "t": "mcq",
+    "q": "Cum se numește o persoană care își părăsește țara ca să trăiască în alta?",
+    "o": [
+     "emigrant",
+     "imigrant",
+     "turist"
+    ],
+    "a": 0,
+    "e": "Pentru țara în care ajunge, aceeași persoană e imigrant."
+   },
+   {
+    "id": "hs-m2",
+    "at": "cauze",
+    "sec": "cauze",
+    "t": "mcq",
+    "q": "Care sunt cele mai frecvente cauze ale migrației?",
+    "o": [
+     "economice și sociale",
+     "religioase",
+     "naturale"
+    ],
+    "a": 0,
+    "e": "Lipsa locurilor de muncă, sărăcia, dorința de afirmare."
+   },
+   {
+    "id": "hs-m3",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "O migrație sezonieră durează pentru totdeauna.",
+    "a": false,
+    "e": "Fals: e temporară, de obicei pentru munci de sezon; cea pentru totdeauna se numește definitivă."
+   },
+   {
+    "id": "hs-m4",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "De unde au fugit cei mai mulți refugiați ajunși în UE în 2015–2016?",
+    "o": [
+     "din Siria, Afganistan și Irak",
+     "din Canada",
+     "din Australia"
+    ],
+    "a": 0,
+    "e": "Din cauza războaielor."
+   },
+   {
+    "id": "hs-m5",
+    "at": "consecinte",
+    "sec": "consecinte",
+    "t": "mcq",
+    "q": "Care este o consecință a emigrării pentru țara de origine?",
+    "o": [
+     "scade populația aptă de muncă",
+     "crește numărul de muncitori",
+     "apar cartiere de imigranți"
+    ],
+    "a": 0,
+    "e": "Cartierele de imigranți apar în țara de destinație."
+   },
+   {
+    "id": "hs-1",
+    "at": "final",
+    "sec": "cauze",
+    "t": "match",
+    "q": "Potrivește situația cu tipul de cauză.",
+    "pairs": [
+     [
+      "fuga dintr-o țară aflată în război",
+      "militară"
+     ],
+     [
+      "plecarea la muncă pentru un salariu mai mare",
+      "economică"
+     ],
+     [
+      "plecarea la o universitate mai bună",
+      "culturală"
+     ],
+     [
+      "fuga de un regim care persecută opozanții",
+      "politică"
+     ]
+    ],
+    "e": "Cauzele migrațiilor din manual."
+   },
+   {
+    "id": "hs-2",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "În interiorul unei țări, oamenii se mută mai ales de la oraș la sat.",
+    "a": false,
+    "e": "Fals: se mută mai ales de la sat la oraș și din regiunile sărace spre cele industrializate."
+   },
+   {
+    "id": "hs-3",
+    "at": "final",
+    "sec": "consecinte",
+    "t": "mcq",
+    "q": "Ce consecință pot avea migrațiile în țara de destinație?",
+    "o": [
+     "concurență pe piața muncii și cartiere separate ale imigranților",
+     "scăderea populației active",
+     "familii despărțite în țară",
+     "dispariția orașelor"
+    ],
+    "a": 0,
+    "e": "Celelalte sunt consecințe în țara de origine."
+   },
+   {
+    "id": "hs-4",
+    "at": "final",
+    "sec": "consecinte",
+    "t": "tf",
+    "q": "România este statul UE cu cei mai mulți cetățeni care trăiesc în alte state ale Uniunii.",
+    "a": true,
+    "e": "Aproximativ 3,1 milioane, în 2024."
+   },
+   {
+    "id": "hs-5",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Spre ce regiuni s-au îndreptat mai ales migranții în lumea contemporană?",
+    "o": [
+     "Europa de Vest, SUA, Canada, Australia",
+     "Antarctica",
+     "Siberia și Sahara",
+     "Europa de Est în anii 1990"
+    ],
+    "a": 0,
+    "e": "Statele care oferă protecție economică și socială."
+   },
+   {
+    "id": "hs-6",
+    "at": "final",
+    "sec": "consecinte",
+    "t": "mcq",
+    "q": "Cine a fost Cicerone Ionițoiu?",
+    "o": [
+     "un fost deținut politic român care a emigrat în Franța în 1979",
+     "un terorist",
+     "președintele Franței",
+     "un cântăreț hippie"
+    ],
+    "a": 0,
+    "e": "În exil a adunat numele a mii de victime ale comunismului."
+   },
+   {
+    "id": "hs-7",
+    "at": "final",
+    "sec": "consecinte",
+    "t": "num",
+    "q": "Politica de imigrație „Australia Albă” a durat din 1901 până în 1973. Câți ani a durat?",
+    "a": 72,
+    "e": "1973 − 1901 = 72 de ani; apoi Australia a renunțat la ea."
+   }
+  ]
+ },
+ "protestul-tinerilor": {
+  "title": "Studiu de caz: Protestul tinerei generații",
+  "subject": "Istorie",
+  "url": "istorie-7/protestul-tinerilor.html",
+  "q": [
+   {
+    "id": "ht-m1",
+    "at": "generatia",
+    "sec": "generatia",
+    "t": "mcq",
+    "q": "Împotriva cărui război au protestat tinerii americani în anii 1960?",
+    "o": [
+     "războiul din Vietnam",
+     "Al Doilea Război Mondial",
+     "războiul din Coreea"
+    ],
+    "a": 0,
+    "e": "SUA au luptat în Vietnam între 1964/1965 și 1973."
+   },
+   {
+    "id": "ht-m2",
+    "at": "hippie",
+    "sec": "hippie",
+    "t": "mcq",
+    "q": "Care era simbolul mișcării hippie?",
+    "o": [
+     "floarea",
+     "secera și ciocanul",
+     "steaua galbenă"
+    ],
+    "a": 0,
+    "e": "De aici expresia Flower Power."
+   },
+   {
+    "id": "ht-m3",
+    "at": "hippie",
+    "sec": "hippie",
+    "t": "tf",
+    "q": "Festivalul de la Woodstock a avut loc în SUA, în 1969.",
+    "a": true,
+    "e": "August 1969, în statul New York."
+   },
+   {
+    "id": "ht-m4",
+    "at": "paris",
+    "sec": "paris",
+    "t": "mcq",
+    "q": "Ce lozincă au scris protestatarii francezi în 1968?",
+    "o": [
+     "Este interzis să interzici!",
+     "Puterea florilor!",
+     "Uniți în diversitate!"
+    ],
+    "a": 0,
+    "e": "Mai 1968, Paris."
+   },
+   {
+    "id": "ht-m5",
+    "at": "est",
+    "sec": "est",
+    "t": "mcq",
+    "q": "Unde a avut loc „reeducarea” studenților arestați, între 1949 și 1952?",
+    "o": [
+     "în închisoarea de la Pitești",
+     "la Woodstock",
+     "la Timișoara"
+    ],
+    "a": 0,
+    "e": "Fenomenul Pitești."
+   },
+   {
+    "id": "ht-1",
+    "at": "final",
+    "sec": "hippie",
+    "t": "match",
+    "q": "Potrivește personalitatea cu fapta ei.",
+    "pairs": [
+     [
+      "Bob Dylan",
+      "cântece împotriva războiului, Nobel 2016"
+     ],
+     [
+      "Allen Ginsberg",
+      "poet al Generației Beat"
+     ],
+     [
+      "Martin Luther King Jr.",
+      "lupta pentru drepturile afro-americanilor"
+     ]
+    ],
+    "e": "Trei voci ale protestului din SUA."
+   },
+   {
+    "id": "ht-2",
+    "at": "final",
+    "sec": "hippie",
+    "t": "tf",
+    "q": "Mișcarea hippie susținea modul de viață bazat pe consum.",
+    "a": false,
+    "e": "Fals: îl contesta, ca și războiul și marile companii axate pe profit."
+   },
+   {
+    "id": "ht-3",
+    "at": "final",
+    "sec": "est",
+    "t": "mcq",
+    "q": "Ce au cerut studenții din Timișoara pe 30 octombrie 1956?",
+    "o": [
+     "plecarea trupelor sovietice și libertatea presei",
+     "intrarea în NATO",
+     "colectivizarea agriculturii",
+     "aderarea la Uniunea Europeană"
+    ],
+    "a": 0,
+    "e": "În timpul revoltei din Ungaria; sute au fost arestați."
+   },
+   {
+    "id": "ht-4",
+    "at": "final",
+    "sec": "paris",
+    "t": "tf",
+    "q": "Protestele din mai 1968 au avut loc în Franța.",
+    "a": true,
+    "e": "Și au fost urmate de proteste în multe universități din lume."
+   },
+   {
+    "id": "ht-5",
+    "at": "final",
+    "sec": "est",
+    "t": "num",
+    "q": "Revolta studenților din Iași a avut loc în 1987, iar Revoluția Română în 1989. Câți ani despart cele două evenimente?",
+    "a": 2,
+    "e": "1989 − 1987 = 2 ani."
+   },
+   {
+    "id": "ht-6",
+    "at": "final",
+    "sec": "generatia",
+    "t": "mcq",
+    "q": "Care NU a fost un motiv de protest pentru tinerii din Vest?",
+    "o": [
+     "Planul Marshall",
+     "războiul din Vietnam",
+     "discriminarea rasială",
+     "înarmarea nucleară"
+    ],
+    "a": 0,
+    "e": "Planul Marshall a ajutat la refacerea Europei, între 1948 și 1951."
+   },
+   {
+    "id": "ht-7",
+    "at": "final",
+    "sec": "est",
+    "t": "tf",
+    "q": "În țările comuniste, tinerii care protestau puteau fi condamnați la închisoare.",
+    "a": true,
+    "e": "Exemple: organizația „Avram Iancu”, studenții din 1956."
+   }
+  ]
+ },
+ "razboiul-rece": {
+  "title": "Democrație versus comunism. Războiul Rece (1947–1991)",
+  "subject": "Istorie",
+  "url": "istorie-7/razboiul-rece.html",
+  "q": [
+   {
+    "id": "hq-m1",
+    "at": "modele",
+    "sec": "modele",
+    "t": "mcq",
+    "q": "Ce trăsătură aparține unui regim comunist?",
+    "o": [
+     "partidul unic",
+     "pluralismul politic",
+     "alegerile libere"
+    ],
+    "a": 0,
+    "e": "Partidul Comunist conducea singur statul."
+   },
+   {
+    "id": "hq-m2",
+    "at": "modele",
+    "sec": "modele",
+    "t": "tf",
+    "q": "Statele comuniste puteau fi și monarhii.",
+    "a": false,
+    "e": "Fals: erau toate republici; monarhia a fost înlăturată (în România, la 30 decembrie 1947)."
+   },
+   {
+    "id": "hq-m3",
+    "at": "organizare",
+    "sec": "organizare",
+    "t": "mcq",
+    "q": "Ce sistem politic are SUA?",
+    "o": [
+     "prezidențial",
+     "parlamentar",
+     "semiprezidențial"
+    ],
+    "a": 0,
+    "e": "Președintele e și șeful statului, și șeful guvernului."
+   },
+   {
+    "id": "hq-m4",
+    "at": "organizare",
+    "sec": "organizare",
+    "t": "mcq",
+    "q": "Care dintre aceste state este federal?",
+    "o": [
+     "Germania",
+     "Franța",
+     "România"
+    ],
+    "a": 0,
+    "e": "Și SUA, Brazilia, Rusia; Franța și România sunt state unitare."
+   },
+   {
+    "id": "hq-m5",
+    "at": "rece",
+    "sec": "rece",
+    "t": "match",
+    "q": "Potrivește alianța cu anul înființării.",
+    "pairs": [
+     [
+      "NATO",
+      "1949"
+     ],
+     [
+      "Tratatul de la Varșovia",
+      "1955"
+     ],
+     [
+      "CAER",
+      "1949 (organizație economică)"
+     ]
+    ],
+    "e": "NATO și CAER în 1949; Tratatul de la Varșovia în 1955."
+   },
+   {
+    "id": "hq-m6",
+    "at": "crize",
+    "sec": "crize",
+    "t": "mcq",
+    "q": "Ce criză a adus lumea cel mai aproape de un război nuclear, în 1962?",
+    "o": [
+     "Criza rachetelor din Cuba",
+     "Blocada Berlinului",
+     "Criza Suezului"
+    ],
+    "a": 0,
+    "e": "13 zile, în octombrie 1962."
+   },
+   {
+    "id": "hq-m7",
+    "at": "sfarsit",
+    "sec": "sfarsit",
+    "t": "mcq",
+    "q": "Ce înseamnă „glasnost”?",
+    "o": [
+     "transparență",
+     "reconstrucție",
+     "cortină"
+    ],
+    "a": 0,
+    "e": "Perestroika înseamnă reconstrucție."
+   },
+   {
+    "id": "hq-1",
+    "at": "final",
+    "sec": "rece",
+    "t": "mcq",
+    "q": "Cine a folosit expresia „Cortina de Fier”, la Fulton, în 1946?",
+    "o": [
+     "Winston Churchill",
+     "Harry Truman",
+     "Iosif Stalin",
+     "Mihail Gorbaciov"
+    ],
+    "a": 0,
+    "e": "Fostul premier britanic, într-un discurs în SUA."
+   },
+   {
+    "id": "hq-2",
+    "at": "final",
+    "sec": "crize",
+    "t": "tf",
+    "q": "În timpul Blocadei Berlinului, Vestul a aprovizionat Berlinul de Vest cu avioane.",
+    "a": true,
+    "e": "Podul aerian, 1948–1949."
+   },
+   {
+    "id": "hq-3",
+    "at": "final",
+    "sec": "rece",
+    "t": "tf",
+    "q": "România a făcut parte din Tratatul de la Varșovia.",
+    "a": true,
+    "e": "Din 1955 până la desființarea lui, în 1991."
+   },
+   {
+    "id": "hq-4",
+    "at": "final",
+    "sec": "crize",
+    "t": "match",
+    "q": "Potrivește criza cu anul.",
+    "pairs": [
+     [
+      "Blocada Berlinului",
+      "1948"
+     ],
+     [
+      "Criza Suezului",
+      "1956"
+     ],
+     [
+      "Zidul Berlinului",
+      "1961"
+     ],
+     [
+      "Criza rachetelor din Cuba",
+      "1962"
+     ]
+    ],
+    "e": "Crizele majore ale Războiului Rece."
+   },
+   {
+    "id": "hq-5",
+    "at": "final",
+    "sec": "organizare",
+    "t": "mcq",
+    "q": "În ce sistem politic șeful statului are un rol mai ales simbolic?",
+    "o": [
+     "parlamentar",
+     "prezidențial",
+     "totalitar",
+     "federal"
+    ],
+    "a": 0,
+    "e": "De exemplu regele Marii Britanii sau președintele Italiei."
+   },
+   {
+    "id": "hq-6",
+    "at": "final",
+    "sec": "sfarsit",
+    "t": "num",
+    "q": "Războiul Rece a durat din 1947 până în 1991. Câți ani a durat?",
+    "a": 44,
+    "e": "1991 − 1947 = 44 de ani."
+   },
+   {
+    "id": "hq-7",
+    "at": "final",
+    "sec": "rece",
+    "t": "tf",
+    "q": "Războiul din Coreea a fost un „război cald” purtat în timpul Războiului Rece.",
+    "a": true,
+    "e": "1950–1953, între Coreea de Nord (sprijinită de URSS și China) și Coreea de Sud (sprijinită de SUA și ONU)."
+   },
+   {
+    "id": "hq-8",
+    "at": "final",
+    "sec": "sfarsit",
+    "t": "mcq",
+    "q": "Care eveniment a încheiat Războiul Rece?",
+    "o": [
+     "destrămarea URSS (1991)",
+     "Criza rachetelor din Cuba",
+     "înființarea NATO",
+     "moartea lui Stalin"
+    ],
+    "a": 0,
+    "e": "Decembrie 1991."
+   }
+  ]
+ },
  "recapitulare-u2": {
   "title": "Recapitulare: Perioada interbelică, o lume în schimbare",
   "subject": "Istorie",
@@ -4643,6 +5698,358 @@ window.BANK = {
     "q": "Victoriile SUA împotriva Japoniei s-au datorat piloților-sinucigași.",
     "a": false,
     "e": "Fals: piloții-sinucigași (kamikaze) erau japonezi; SUA au câștigat prin victoriile navale (Midway) și puterea economică."
+   }
+  ]
+ },
+ "recapitulare-u4": {
+  "title": "Recapitulare: Lumea postbelică",
+  "subject": "Istorie",
+  "url": "istorie-7/recapitulare-u4.html",
+  "q": [
+   {
+    "id": "hz-m1",
+    "at": "axa",
+    "sec": "axa",
+    "t": "mcq",
+    "q": "Care este ordinea corectă?",
+    "o": [
+     "Declarația Universală → Tratatul de la Roma → căderea comunismului",
+     "Tratatul de la Roma → Declarația Universală → căderea comunismului",
+     "căderea comunismului → Tratatul de la Roma → Declarația Universală"
+    ],
+    "a": 0,
+    "e": "1948 → 1957 → 1989."
+   },
+   {
+    "id": "hz-m2",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește personalitatea cu lecția în care ai întâlnit-o.",
+    "pairs": [
+     [
+      "George Marshall",
+      "reconstrucția Europei"
+     ],
+     [
+      "Eleanor Roosevelt",
+      "drepturile omului"
+     ],
+     [
+      "Robert Schuman",
+      "Uniunea Europeană"
+     ],
+     [
+      "Mihail Gorbaciov",
+      "sfârșitul Războiului Rece"
+     ]
+    ],
+    "e": "Câte o personalitate din patru lecții."
+   },
+   {
+    "id": "hz-m3",
+    "at": "romania",
+    "sec": "romania",
+    "t": "tf",
+    "q": "România a intrat în NATO în 2004 și în Uniunea Europeană în 2007.",
+    "a": true,
+    "e": "NATO: 29 martie 2004; UE: 1 ianuarie 2007."
+   },
+   {
+    "id": "hz-m4",
+    "at": "testul",
+    "sec": "testul",
+    "t": "mcq",
+    "q": "Care este ordinea cronologică corectă?",
+    "o": [
+     "Tratatul de la Roma → Gagarin în spațiu → criza petrolului",
+     "Gagarin în spațiu → Tratatul de la Roma → criza petrolului",
+     "criza petrolului → Gagarin în spațiu → Tratatul de la Roma",
+     "Tratatul de la Roma → criza petrolului → Gagarin în spațiu"
+    ],
+    "a": 0,
+    "e": "1957 → 1961 → 1973."
+   },
+   {
+    "id": "hz-1",
+    "at": "final",
+    "sec": "axa",
+    "t": "match",
+    "q": "Potrivește anul cu evenimentul.",
+    "pairs": [
+     [
+      "1949",
+      "înființarea NATO"
+     ],
+     [
+      "1957",
+      "Tratatul de la Roma"
+     ],
+     [
+      "1969",
+      "primul om pe Lună"
+     ],
+     [
+      "1991",
+      "destrămarea URSS"
+     ]
+    ],
+    "e": "Anii de pe axa unității."
+   },
+   {
+    "id": "hz-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Ce înseamnă „lume multipolară”?",
+    "o": [
+     "o lume cu mai multe centre de putere",
+     "o lume cu o singură superputere",
+     "o lume împărțită între SUA și URSS",
+     "o lume fără state"
+    ],
+    "a": 0,
+    "e": "Azi: SUA, China, UE, Rusia, Japonia."
+   },
+   {
+    "id": "hz-3",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Mișcarea hippie a protestat împotriva participării tinerilor americani la războiul din Vietnam.",
+    "a": true,
+    "e": "Întrebare luată după modelul testului din manual."
+   },
+   {
+    "id": "hz-4",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Cine a adoptat Declarația Universală a Drepturilor Omului?",
+    "o": [
+     "ONU",
+     "NATO",
+     "CAER",
+     "ASEAN"
+    ],
+    "a": 0,
+    "e": "Adunarea Generală a ONU, 10 decembrie 1948."
+   },
+   {
+    "id": "hz-5",
+    "at": "final",
+    "sec": "romania",
+    "t": "mcq",
+    "q": "În ce an a căzut regimul comunist din România?",
+    "o": [
+     "1989",
+     "1947",
+     "1991",
+     "2007"
+    ],
+    "a": 0,
+    "e": "Revoluția din decembrie 1989."
+   },
+   {
+    "id": "hz-6",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Planul Marshall a ajutat la refacerea statelor din Estul Europei.",
+    "a": false,
+    "e": "Fals: statele din Est l-au refuzat la ordinul URSS; a ajutat Europa de Vest."
+   },
+   {
+    "id": "hz-7",
+    "at": "final",
+    "sec": "testul",
+    "t": "num",
+    "q": "Ce an lipsește din șirul cronologic? Convenția Europeană a Drepturilor Omului (1950), Tratatul de la Roma (1957), zborul lui Gagarin (?), criza petrolului (1973).",
+    "a": 1961,
+    "e": "Iuri Gagarin, 12 aprilie 1961."
+   }
+  ]
+ },
+ "reconstructia": {
+  "title": "Reconstrucție și modele ale dezvoltării economice. Viața cotidiană",
+  "subject": "Istorie",
+  "url": "istorie-7/reconstructia.html",
+  "q": [
+   {
+    "id": "ha-m1",
+    "at": "marshall",
+    "sec": "marshall",
+    "t": "mcq",
+    "q": "Cine a propus planul american de refacere a Europei?",
+    "o": [
+     "George Marshall",
+     "Winston Churchill",
+     "Iosif Stalin"
+    ],
+    "a": 0,
+    "e": "Secretarul de stat american George Marshall, în 1947."
+   },
+   {
+    "id": "ha-m2",
+    "at": "marshall",
+    "sec": "marshall",
+    "t": "tf",
+    "q": "Statele comuniste din Estul Europei au primit bani prin Planul Marshall.",
+    "a": false,
+    "e": "Fals: URSS le-a interzis să-l accepte; în schimb a creat CAER (1949)."
+   },
+   {
+    "id": "ha-m3",
+    "at": "piata",
+    "sec": "piata",
+    "t": "mcq",
+    "q": "Ce sursă de energie a înlocuit treptat cărbunele după război?",
+    "o": [
+     "petrolul",
+     "lemnul",
+     "energia solară"
+    ],
+    "a": 0,
+    "e": "Petrolul a revoluționat transporturile."
+   },
+   {
+    "id": "ha-m4",
+    "at": "est",
+    "sec": "est",
+    "t": "mcq",
+    "q": "Ce înseamnă naționalizarea?",
+    "o": [
+     "fabricile și băncile trec în proprietatea statului",
+     "statul vinde fabricile oamenilor",
+     "un stat devine independent"
+    ],
+    "a": 0,
+    "e": "O măsură specifică regimurilor comuniste."
+   },
+   {
+    "id": "ha-m5",
+    "at": "spatiu",
+    "sec": "spatiu",
+    "t": "match",
+    "q": "Potrivește anul cu evenimentul.",
+    "pairs": [
+     [
+      "1957",
+      "primul satelit artificial (Sputnik)"
+     ],
+     [
+      "1961",
+      "Gagarin, primul om în spațiu"
+     ],
+     [
+      "1969",
+      "primul om pe Lună"
+     ]
+    ],
+    "e": "Primele două, reușite ale URSS; a treia, a SUA."
+   },
+   {
+    "id": "ha-m6",
+    "at": "cotidian",
+    "sec": "cotidian",
+    "t": "tf",
+    "q": "În primii ani după război, în țările comuniste existau cozi și produse pe cartelă.",
+    "a": true,
+    "e": "Lipsurile au caracterizat primii ani de după război."
+   },
+   {
+    "id": "ha-1",
+    "at": "final",
+    "sec": "piata",
+    "t": "mcq",
+    "q": "Ce a dus la apariția societății de consum în Vest?",
+    "o": [
+     "creșterea salariilor, creditul și publicitatea",
+     "raționalizarea alimentelor",
+     "colectivizarea agriculturii",
+     "planurile cincinale"
+    ],
+    "a": 0,
+    "e": "Oamenii aveau mai mulți bani și erau îndemnați să cumpere."
+   },
+   {
+    "id": "ha-2",
+    "at": "final",
+    "sec": "est",
+    "t": "match",
+    "q": "Potrivește modelul economic cu o trăsătură.",
+    "pairs": [
+     [
+      "economie de piață",
+      "proprietate privată și concurență"
+     ],
+     [
+      "economie centralizată",
+      "planificare de către stat"
+     ],
+     [
+      "Lumea a Treia",
+      "fostele colonii, subdezvoltate"
+     ]
+    ],
+    "e": "Cele trei lumi ale perioadei postbelice."
+   },
+   {
+    "id": "ha-3",
+    "at": "final",
+    "sec": "marshall",
+    "t": "num",
+    "q": "Planul Marshall s-a aplicat din 1948 până în 1951. Câți ani a durat, socotind diferența dintre ani?",
+    "a": 3,
+    "e": "1951 − 1948 = 3 ani (de fapt, aproape 4 ani, din aprilie 1948 până la sfârșitul lui 1951)."
+   },
+   {
+    "id": "ha-4",
+    "at": "final",
+    "sec": "marshall",
+    "t": "mcq",
+    "q": "Ce organizație economică au creat statele comuniste în 1949?",
+    "o": [
+     "CAER",
+     "NATO",
+     "CEE",
+     "ONU"
+    ],
+    "a": 0,
+    "e": "Consiliul de Ajutor Economic Reciproc."
+   },
+   {
+    "id": "ha-5",
+    "at": "final",
+    "sec": "piata",
+    "t": "tf",
+    "q": "Primul tren de mare viteză, Shinkansen, a apărut în Japonia în 1964.",
+    "a": true,
+    "e": "Linia Tokyo–Osaka, deschisă înaintea Jocurilor Olimpice de la Tokyo."
+   },
+   {
+    "id": "ha-6",
+    "at": "final",
+    "sec": "est",
+    "t": "tf",
+    "q": "În economia comunistă, deciziile erau luate de cumpărători, prin cerere.",
+    "a": false,
+    "e": "Fals: deciziile erau luate de autoritățile statului, prin planificare."
+   },
+   {
+    "id": "ha-7",
+    "at": "final",
+    "sec": "spatiu",
+    "t": "mcq",
+    "q": "Cine a fost primul român în spațiu?",
+    "o": [
+     "Dumitru Prunariu",
+     "Iuri Gagarin",
+     "Neil Armstrong",
+     "Hermann Oberth"
+    ],
+    "a": 0,
+    "e": "14 mai 1981, cu Soiuz 40."
    }
   ]
  },
@@ -5012,6 +6419,376 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Măsurile sociale costau, iar banii veneau din impozitele celor mai bogați."
+   }
+  ]
+ },
+ "terorismul": {
+  "title": "Studiu de caz: Terorismul",
+  "subject": "Istorie",
+  "url": "istorie-7/terorismul.html",
+  "q": [
+   {
+    "id": "ho-m1",
+    "at": "definitie",
+    "sec": "definitie",
+    "t": "mcq",
+    "q": "În timpul cărui eveniment a apărut termenul de „terorism”?",
+    "o": [
+     "Revoluția Franceză",
+     "Războiul Rece",
+     "Primul Război Mondial"
+    ],
+    "a": 0,
+    "e": "Perioada „Terorii”, 1793–1794."
+   },
+   {
+    "id": "ho-m2",
+    "at": "definitie",
+    "sec": "definitie",
+    "t": "tf",
+    "q": "Primul-ministru român I. G. Duca a fost asasinat în 1933.",
+    "a": true,
+    "e": "De legionari, în gara din Sinaia."
+   },
+   {
+    "id": "ho-m3",
+    "at": "europa",
+    "sec": "europa",
+    "t": "match",
+    "q": "Potrivește gruparea cu țara în care a acționat.",
+    "pairs": [
+     [
+      "Brigăzile Roșii",
+      "Italia"
+     ],
+     [
+      "ETA",
+      "Spania"
+     ],
+     [
+      "IRA",
+      "Irlanda de Nord / Marea Britanie"
+     ]
+    ],
+    "e": "Grupările teroriste din Europa anilor 1970–1980."
+   },
+   {
+    "id": "ho-m4",
+    "at": "global",
+    "sec": "global",
+    "t": "mcq",
+    "q": "Ce grupare a organizat atacurile din 11 septembrie 2001?",
+    "o": [
+     "Al-Qaeda",
+     "Brigăzile Roșii",
+     "ETA"
+    ],
+    "a": 0,
+    "e": "19 teroriști au deturnat patru avioane."
+   },
+   {
+    "id": "ho-m5",
+    "at": "combatere",
+    "sec": "combatere",
+    "t": "tf",
+    "q": "Un stat se poate apăra singur de terorism, fără să coopereze cu alte state.",
+    "a": false,
+    "e": "Fals: terorismul trece granițele, de aceea statele cooperează (informații, legi comune)."
+   },
+   {
+    "id": "ho-1",
+    "at": "final",
+    "sec": "europa",
+    "t": "mcq",
+    "q": "Cine a fost Aldo Moro?",
+    "o": [
+     "un fost prim-ministru italian ucis de Brigăzile Roșii",
+     "un terorist palestinian",
+     "un sportiv israelian",
+     "un rege al Iugoslaviei"
+    ],
+    "a": 0,
+    "e": "Răpit și ucis în 1978."
+   },
+   {
+    "id": "ho-2",
+    "at": "final",
+    "sec": "global",
+    "t": "match",
+    "q": "Potrivește atentatul cu anul.",
+    "pairs": [
+     [
+      "Jocurile Olimpice de la München",
+      "1972"
+     ],
+     [
+      "turnurile gemene din New York",
+      "2001"
+     ],
+     [
+      "redacția Charlie Hebdo, Paris",
+      "2015"
+     ]
+    ],
+    "e": "Trei atentate din cronologia manualului."
+   },
+   {
+    "id": "ho-3",
+    "at": "final",
+    "sec": "definitie",
+    "t": "tf",
+    "q": "Țarul Alexandru al II-lea a fost ucis într-un atentat cu bombă.",
+    "a": true,
+    "e": "În 1881, de organizația „Voința Poporului”."
+   },
+   {
+    "id": "ho-4",
+    "at": "final",
+    "sec": "europa",
+    "t": "mcq",
+    "q": "Ce post de radio a fost ținta unei bombe comandate de Securitatea lui Ceaușescu, în 1981?",
+    "o": [
+     "Europa Liberă",
+     "BBC",
+     "Radio România",
+     "Vocea Americii"
+    ],
+    "a": 0,
+    "e": "La München, 21 februarie 1981."
+   },
+   {
+    "id": "ho-5",
+    "at": "final",
+    "sec": "global",
+    "t": "tf",
+    "q": "În atacurile din 11 septembrie 2001 au fost lovite și turnurile World Trade Center, și Pentagonul.",
+    "a": true,
+    "e": "Al patrulea avion s-a prăbușit în Pennsylvania."
+   },
+   {
+    "id": "ho-6",
+    "at": "final",
+    "sec": "combatere",
+    "t": "mcq",
+    "q": "Care este o măsură de prevenire a terorismului?",
+    "o": [
+     "educația și incluziunea socială",
+     "închiderea tuturor școlilor",
+     "interzicerea internetului",
+     "desființarea poliției"
+    ],
+    "a": 0,
+    "e": "Ca tinerii să nu fie atrași de ideile extremiste."
+   },
+   {
+    "id": "ho-7",
+    "at": "final",
+    "sec": "definitie",
+    "t": "match",
+    "q": "Potrivește persoana cu locul unde a fost asasinată.",
+    "pairs": [
+     [
+      "I. G. Duca",
+      "Sinaia"
+     ],
+     [
+      "regele Alexandru I al Iugoslaviei",
+      "Marsilia"
+     ],
+     [
+      "țarul Alexandru al II-lea",
+      "Sankt Petersburg"
+     ]
+    ],
+    "e": "Atentate împotriva oamenilor politici."
+   }
+  ]
+ },
+ "uniunea-europeana": {
+  "title": "Uniunea Europeană: principii de organizare și funcționare",
+  "subject": "Istorie",
+  "url": "istorie-7/uniunea-europeana.html",
+  "q": [
+   {
+    "id": "he-m1",
+    "at": "inceput",
+    "sec": "inceput",
+    "t": "mcq",
+    "q": "Cine a propus, în 1950, unirea producției de cărbune și oțel a Franței și Germaniei?",
+    "o": [
+     "Robert Schuman",
+     "George Marshall",
+     "Charles de Gaulle"
+    ],
+    "a": 0,
+    "e": "Ministrul francez de externe; de aceea 9 mai e Ziua Europei."
+   },
+   {
+    "id": "he-m2",
+    "at": "inceput",
+    "sec": "inceput",
+    "t": "match",
+    "q": "Potrivește tratatul cu ce a creat.",
+    "pairs": [
+     [
+      "Tratatul de la Paris (1951)",
+      "CECO"
+     ],
+     [
+      "Tratatul de la Roma (1957)",
+      "Comunitatea Economică Europeană"
+     ],
+     [
+      "Tratatul de la Maastricht (1992)",
+      "Uniunea Europeană"
+     ]
+    ],
+    "e": "Trei pași spre Europa unită."
+   },
+   {
+    "id": "he-m3",
+    "at": "institutii",
+    "sec": "institutii",
+    "t": "mcq",
+    "q": "Ce instituție a UE este aleasă direct de cetățeni?",
+    "o": [
+     "Parlamentul European",
+     "Comisia Europeană",
+     "Consiliul European"
+    ],
+    "a": 0,
+    "e": "La alegerile europarlamentare, o dată la 5 ani."
+   },
+   {
+    "id": "he-m4",
+    "at": "institutii",
+    "sec": "institutii",
+    "t": "tf",
+    "q": "Președinția Consiliului UE se schimbă prin rotație, la fiecare 6 luni.",
+    "a": true,
+    "e": "România a deținut-o în ianuarie–iunie 2019."
+   },
+   {
+    "id": "he-m5",
+    "at": "simboluri",
+    "sec": "simboluri",
+    "t": "mcq",
+    "q": "Care este imnul Uniunii Europene?",
+    "o": [
+     "Oda Bucuriei",
+     "Deșteaptă-te, române!",
+     "Marseillaise"
+    ],
+    "a": 0,
+    "e": "Din Simfonia a IX-a de Beethoven, pe versuri de Schiller."
+   },
+   {
+    "id": "he-m6",
+    "at": "extindere",
+    "sec": "extindere",
+    "t": "mcq",
+    "q": "Când a intrat România în Uniunea Europeană?",
+    "o": [
+     "1 ianuarie 2007",
+     "2004",
+     "1 ianuarie 2025"
+    ],
+    "a": 0,
+    "e": "Împreună cu Bulgaria; în 2004 a intrat în NATO."
+   },
+   {
+    "id": "he-1",
+    "at": "final",
+    "sec": "inceput",
+    "t": "mcq",
+    "q": "Care dintre aceste state NU a fost fondator al CECO?",
+    "o": [
+     "Marea Britanie",
+     "Franța",
+     "Italia",
+     "Luxemburg"
+    ],
+    "a": 0,
+    "e": "Fondatorii: Franța, Germania de Vest, Italia, Belgia, Olanda, Luxemburg. Marea Britanie a intrat abia în 1973."
+   },
+   {
+    "id": "he-2",
+    "at": "final",
+    "sec": "institutii",
+    "t": "match",
+    "q": "Potrivește instituția cu rolul ei.",
+    "pairs": [
+     [
+      "Comisia Europeană",
+      "propune legile, gestionează bugetul"
+     ],
+     [
+      "Consiliul European",
+      "șefii de stat sau de guvern"
+     ],
+     [
+      "Parlamentul European",
+      "deputați aleși de cetățeni"
+     ]
+    ],
+    "e": "Nu confunda Consiliul European cu Consiliul UE."
+   },
+   {
+    "id": "he-3",
+    "at": "final",
+    "sec": "simboluri",
+    "t": "tf",
+    "q": "Ziua Europei se sărbătorește pe 9 mai.",
+    "a": true,
+    "e": "Ziua declarației lui Robert Schuman, 1950."
+   },
+   {
+    "id": "he-4",
+    "at": "final",
+    "sec": "simboluri",
+    "t": "tf",
+    "q": "Steagul Uniunii Europene are 27 de stele, câte una pentru fiecare stat.",
+    "a": false,
+    "e": "Fals: are 12 stele aurii pe fond albastru, oricâte state ar fi."
+   },
+   {
+    "id": "he-5",
+    "at": "final",
+    "sec": "extindere",
+    "t": "mcq",
+    "q": "Ce stat a ieșit din Uniunea Europeană?",
+    "o": [
+     "Marea Britanie",
+     "Franța",
+     "Grecia",
+     "Norvegia"
+    ],
+    "a": 0,
+    "e": "Brexit: referendum în 2016, ieșire la 31 ianuarie 2020. Norvegia n-a fost niciodată membră."
+   },
+   {
+    "id": "he-6",
+    "at": "final",
+    "sec": "extindere",
+    "t": "mcq",
+    "q": "Ce cer criteriile de la Copenhaga (1993) unui stat care vrea să intre în UE?",
+    "o": [
+     "democrație, stat de drept, drepturile omului și economie de piață",
+     "să aibă armată mare",
+     "să fie monarhie",
+     "să folosească euro"
+    ],
+    "a": 0,
+    "e": "Criteriile politice și economice de aderare."
+   },
+   {
+    "id": "he-7",
+    "at": "final",
+    "sec": "inceput",
+    "t": "num",
+    "q": "Tratatul de la Roma a fost semnat în 1957, iar Tratatul de la Maastricht în 1992. Câți ani au trecut între ele?",
+    "a": 35,
+    "e": "1992 − 1957 = 35 de ani."
    }
   ]
  },
@@ -5394,4 +7171,4 @@ window.BANK = {
   ]
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}];

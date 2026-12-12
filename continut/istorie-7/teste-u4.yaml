@@ -1,0 +1,145 @@
+# Banca testelor recapitulative pentru Istorie 7, Unitatea 4 (Lumea postbelică). Model: continut/MODEL-teste.yaml
+# Id-urile (prefix ri4-, ca să nu se ciocnească cu r4- de la biologie) nu se schimbă niciodată.
+# Tipurile urmează testul „Evaluare 4” din manual (alegere, ordine cronologică, imigrant/emigrant, sursă despre UE), rescrise.
+unitate: 4
+timp: 30
+nr_teste: 10
+intrebari:
+
+# ---------- I. Alege varianta corectă (mcq) ----------
+- {id: ri4-a01, t: mcq, lectie: reconstructia, sec: marshall, q: "Planul Marshall a fost un program de ajutor economic oferit de:", o: ["SUA", "URSS", "Uniunea Europeană", "ONU"], a: 0, e: "Propus de secretarul de stat american George Marshall, aplicat între 1948 și 1951."}
+- {id: ri4-a02, t: mcq, lectie: reconstructia, sec: marshall, q: "Organizația economică a statelor comuniste, creată în 1949, a fost:", o: ["CAER", "NATO", "CEE", "CECO"], a: 0, e: "Consiliul de Ajutor Economic Reciproc."}
+- {id: ri4-a03, t: mcq, lectie: reconstructia, sec: est, q: "O trăsătură a economiei centralizate comuniste a fost:", o: ["planificarea producției de către stat", "concurența liberă", "proprietatea privată asupra fabricilor", "creditul ușor pentru cumpărături"], a: 0, e: "Statul decidea ce și cât se produce."}
+- {id: ri4-a04, t: mcq, lectie: reconstructia, sec: spatiu, q: "Primul om care a zburat în spațiul cosmic a fost:", o: ["Iuri Gagarin", "Neil Armstrong", "Dumitru Prunariu", "George Marshall"], a: 0, e: "12 aprilie 1961, URSS."}
+- {id: ri4-a05, t: mcq, lectie: drepturile-omului, sec: nasterea, q: "Declarația Universală a Drepturilor Omului a fost adoptată de:", o: ["ONU", "CAER", "NATO", "ASEAN"], a: 0, e: "Adunarea Generală a ONU, Paris, 10 decembrie 1948 (întrebare din testul manualului)."}
+- {id: ri4-a06, t: mcq, lectie: drepturile-omului, sec: nasterea, q: "Comisia care a pregătit Declarația Universală a fost prezidată de:", o: ["Eleanor Roosevelt", "Robert Schuman", "Charles de Gaulle", "Paul Goma"], a: 0, e: "Activistă pentru drepturile omului, văduva președintelui F. D. Roosevelt."}
+- {id: ri4-a07, t: mcq, lectie: protestul-tinerilor, sec: hippie, q: "Mișcarea hippie, apărută în SUA în anii 1960, a protestat împotriva:", o: ["participării tinerilor la războiul din Vietnam", "aplicării Planului Marshall", "creșterii salariilor și pensiilor", "respectării drepturilor omului"], a: 0, e: "Întrebare după modelul testului din manual."}
+- {id: ri4-a08, t: mcq, lectie: protestul-tinerilor, sec: paris, q: "Protestele studenților și elevilor francezi au avut loc în anul:", o: ["1968", "1956", "1989", "1948"], a: 0, e: "Mai 1968, la Paris."}
+- {id: ri4-a09, t: mcq, lectie: protestul-tinerilor, sec: est, q: "Experimentul de „reeducare” a studenților arestați (1949–1952) a avut loc în închisoarea de la:", o: ["Pitești", "Sighet", "Timișoara", "Iași"], a: 0, e: "Fenomenul Pitești."}
+- {id: ri4-a10, t: mcq, lectie: razboiul-rece, sec: rece, q: "Expresia „Cortina de Fier” a fost făcută celebră de:", o: ["Winston Churchill", "Mihail Gorbaciov", "Harry Truman", "Iosif Stalin"], a: 0, e: "La Fulton, SUA, în 1946."}
+- {id: ri4-a11, t: mcq, lectie: razboiul-rece, sec: rece, q: "Alianța militară a statelor comuniste din Europa s-a numit:", o: ["Tratatul de la Varșovia", "NATO", "Mișcarea de Nealiniere", "Piața Comună"], a: 0, e: "Creată în 1955, desființată în 1991."}
+- {id: ri4-a12, t: mcq, lectie: razboiul-rece, sec: crize, q: "Criza din 1962, în care lumea a fost aproape de un război nuclear, a avut loc în:", o: ["Cuba", "Berlin", "Coreea", "Egipt"], a: 0, e: "Criza rachetelor din Cuba, octombrie 1962."}
+- {id: ri4-a13, t: mcq, lectie: razboiul-rece, sec: organizare, q: "Un stat în care regiunile au propriile parlamente și guverne se numește:", o: ["stat federal", "stat unitar", "stat totalitar", "monarhie"], a: 0, e: "De exemplu SUA, Germania, Brazilia."}
+- {id: ri4-a14, t: mcq, lectie: razboiul-rece, sec: sfarsit, q: "Liderul sovietic care a inițiat reformele perestroika și glasnost a fost:", o: ["Mihail Gorbaciov", "Nikita Hrușciov", "Iosif Stalin", "Iosip Broz Tito"], a: 0, e: "Din 1985; Premiul Nobel pentru Pace în 1990."}
+- {id: ri4-a15, t: mcq, lectie: uniunea-europeana, sec: inceput, q: "Uniunea Europeană a fost creată prin tratatul de la:", o: ["Maastricht (1992)", "Roma (1957)", "Paris (1951)", "Varșovia (1955)"], a: 0, e: "Tratatul de la Roma a creat CEE, iar cel de la Paris, CECO."}
+- {id: ri4-a16, t: mcq, lectie: uniunea-europeana, sec: institutii, q: "Instituția Uniunii Europene care propune legile și gestionează bugetul este:", o: ["Comisia Europeană", "Parlamentul European", "Consiliul European", "Curtea de Justiție"], a: 0, e: "Executivul UE, cu un comisar din fiecare stat membru."}
+- {id: ri4-a17, t: mcq, lectie: uniunea-europeana, sec: simboluri, q: "Imnul Uniunii Europene este un fragment din:", o: ["Simfonia a IX-a de Beethoven", "Rapsodia română de Enescu", "Imnul SUA", "Marseillaise"], a: 0, e: "„Oda Bucuriei”, pe versurile lui Schiller."}
+- {id: ri4-a18, t: mcq, lectie: lumea-contemporana, sec: poli, q: "Lumea din timpul Războiului Rece, împărțită între SUA și URSS, a fost o lume:", o: ["bipolară", "unipolară", "multipolară", "nealiniată"], a: 0, e: "Doi poli de putere."}
+- {id: ri4-a19, t: mcq, lectie: lumea-contemporana, sec: globalizare, q: "Un dezavantaj al globalizării este:", o: ["creșterea inegalităților dintre state", "dezvoltarea comunicațiilor", "creșterea investițiilor", "accesul la alte culturi"], a: 0, e: "Celelalte sunt avantaje."}
+- {id: ri4-a20, t: mcq, lectie: jocurile-video, sec: istorie, q: "Inginerul numit „părintele jocurilor video” este:", o: ["Ralph Baer", "Alan Turing", "Bob Dylan", "Robert Schuman"], a: 0, e: "A creat primul aparat de jocuri pentru televizor."}
+- {id: ri4-a21, t: mcq, lectie: terorismul, sec: global, q: "Atacurile din 11 septembrie 2001 au fost organizate de gruparea:", o: ["Al-Qaeda", "Brigăzile Roșii", "ETA", "IRA"], a: 0, e: "19 teroriști au deturnat patru avioane."}
+- {id: ri4-a22, t: mcq, lectie: migratiile, sec: cauze, q: "Persoana care își părăsește țara ca să trăiască în alta este, pentru țara de origine:", o: ["emigrant", "imigrant", "turist", "ostatic"], a: 0, e: "Pentru țara în care ajunge, este imigrant."}
+- {id: ri4-a23, t: mcq, lectie: terorismul, sec: europa, q: "Fostul prim-ministru italian răpit și ucis de „Brigăzile Roșii” în 1978 a fost:", o: ["Aldo Moro", "I. G. Duca", "Louis Barthou", "Charles de Gaulle"], a: 0, e: "Răpit pe 16 martie, ucis pe 9 mai 1978."}
+
+# ---------- II. Adevărat / fals (tf) ----------
+- {id: ri4-b01, t: tf, lectie: reconstructia, sec: marshall, q: "România a primit ajutor prin Planul Marshall.", a: false, e: "Corect: statele din blocul sovietic, inclusiv România, au refuzat ajutorul la ordinul URSS."}
+- {id: ri4-b02, t: tf, lectie: reconstructia, sec: piata, q: "În Vest, creșterea salariilor, creditul și publicitatea au dus la apariția societății de consum.", a: true, e: "Oamenii aveau bani și erau îndemnați să cumpere."}
+- {id: ri4-b03, t: tf, lectie: reconstructia, sec: spatiu, q: "Primul om care a pășit pe Lună a fost Iuri Gagarin.", a: false, e: "Corect: primul om pe Lună a fost Neil Armstrong (SUA, 1969); Gagarin a fost primul om în spațiu (1961)."}
+- {id: ri4-b04, t: tf, lectie: drepturile-omului, sec: valoare, q: "Declarația Universală a Drepturilor Omului este un tratat, iar statele care o încalcă sunt pedepsite.", a: false, e: "Corect: Declarația nu este un tratat; încălcarea ei nu aducea consecințe juridice."}
+- {id: ri4-b05, t: tf, lectie: drepturile-omului, sec: nasterea, q: "Ziua internațională a drepturilor omului se sărbătorește pe 10 decembrie.", a: true, e: "Ziua adoptării Declarației, 1948."}
+- {id: ri4-b06, t: tf, lectie: protestul-tinerilor, sec: hippie, q: "Simbolul mișcării hippie a fost floarea.", a: true, e: "De aici expresia Flower Power."}
+- {id: ri4-b07, t: tf, lectie: protestul-tinerilor, sec: est, q: "În 1956, studenții din Timișoara au protestat liber, fără să fie arestați.", a: false, e: "Corect: Securitatea a arestat sute de studenți; mulți au fost condamnați sau exmatriculați."}
+- {id: ri4-b08, t: tf, lectie: razboiul-rece, sec: rece, q: "NATO a fost înființat în 1949.", a: true, e: "Alianța SUA, Canadei și a statelor din vestul Europei."}
+- {id: ri4-b09, t: tf, lectie: razboiul-rece, sec: modele, q: "Regimurile comuniste se caracterizau prin pluralism politic și alegeri libere.", a: false, e: "Corect: regimurile comuniste aveau partid unic; pluralismul și alegerile libere țin de democrație."}
+- {id: ri4-b10, t: tf, lectie: razboiul-rece, sec: crize, q: "În timpul Blocadei Berlinului, Berlinul de Vest a fost aprovizionat cu avioane.", a: true, e: "Podul aerian, 1948–1949."}
+- {id: ri4-b11, t: tf, lectie: uniunea-europeana, sec: simboluri, q: "Ziua Europei este 9 mai.", a: true, e: "Ziua declarației lui Robert Schuman, 1950."}
+- {id: ri4-b12, t: tf, lectie: uniunea-europeana, sec: institutii, q: "Consiliul European și Consiliul Uniunii Europene sunt aceeași instituție.", a: false, e: "Corect: Consiliul European reunește șefii de stat sau de guvern; Consiliul UE (de Miniștri) reunește miniștrii."}
+- {id: ri4-b13, t: tf, lectie: uniunea-europeana, sec: extindere, q: "România a intrat în Uniunea Europeană la 1 ianuarie 2007.", a: true, e: "Împreună cu Bulgaria."}
+- {id: ri4-b14, t: tf, lectie: lumea-contemporana, sec: poli, q: "După destrămarea URSS, în anii 1990, lumea a devenit unipolară.", a: true, e: "SUA au rămas singura superputere."}
+- {id: ri4-b15, t: tf, lectie: jocurile-video, sec: consecinte, q: "Jocurile video jucate în exces pot produce dependență.", a: true, e: "Și oboseală, retragere din realitate, probleme de sănătate."}
+- {id: ri4-b16, t: tf, lectie: terorismul, sec: definitie, q: "Termenul de „terorism” a apărut în timpul Revoluției Franceze.", a: true, e: "Perioada „Terorii”, 1793–1794."}
+- {id: ri4-b17, t: tf, lectie: migratiile, sec: tipuri, q: "Migrația sezonieră este o plecare definitivă din țară.", a: false, e: "Corect: migrația sezonieră este temporară; cea definitivă e plecarea pentru totdeauna."}
+
+# ---------- III. Completează (fill) ----------
+- {id: ri4-c01, t: fill, lectie: reconstructia, sec: est, q: "În statele comuniste, trecerea fabricilor în proprietatea statului s-a numit ___, iar luarea pământului țăranilor s-a numit ___.", a: [naționalizare, colectivizare], o: [naționalizare, colectivizare, globalizare, privatizare], e: "Două măsuri ale economiei centralizate."}
+- {id: ri4-c02, t: fill, lectie: drepturile-omului, sec: continut, q: "Declarația Universală a fost adoptată de ___ în anul ___.", a: [ONU, "1948"], o: [ONU, "1948", NATO, "1789"], e: "10 decembrie 1948, la Paris."}
+- {id: ri4-c03, t: fill, lectie: protestul-tinerilor, sec: hippie, q: "Mișcarea ___ a apărut în SUA, iar cel mai cunoscut festival al ei a avut loc la ___, în 1969.", a: [hippie, Woodstock], o: [hippie, Woodstock, Generația Beat, Paris], e: "Flower Power, august 1969."}
+- {id: ri4-c04, t: fill, lectie: razboiul-rece, sec: rece, q: "Alianța militară a Vestului, ___, a fost creată în 1949, iar cea a Estului, Tratatul de la ___, în 1955.", a: [NATO, Varșovia], o: [NATO, Varșovia, CAER, Roma], e: "Cele două blocuri militare ale Războiului Rece."}
+- {id: ri4-c05, t: fill, lectie: uniunea-europeana, sec: inceput, q: "Tratatul de la ___ (1957) a creat Comunitatea Economică Europeană, iar Tratatul de la ___ (1992) a creat Uniunea Europeană.", a: [Roma, Maastricht], o: [Roma, Maastricht, Lisabona, Varșovia], e: "Lisabona (2007) a reformat instituțiile."}
+- {id: ri4-c06, t: fill, lectie: lumea-contemporana, sec: poli, q: "Mișcarea de ___ a fost fondată de Nehru, Nasser și ___.", a: [Nealiniere, Tito], o: [Nealiniere, Tito, Rezistență, Gorbaciov], e: "Prima conferință: Belgrad, 1961."}
+- {id: ri4-c07, t: fill, lectie: migratiile, sec: cauze, q: "Cel care pleacă din țara lui este ___, iar cel care vine într-o țară nouă este ___.", a: [emigrant, imigrant], o: [emigrant, imigrant, turist, refugiu], e: "Aceeași persoană poate fi și una, și alta, după țara din care o privești."}
+- {id: ri4-c08, t: fill, lectie: reconstructia, sec: spatiu, q: "În 1957, URSS a lansat primul ___ artificial, iar în 1969 americanul Neil ___ a pășit pe Lună.", a: [satelit, Armstrong], o: [satelit, Armstrong, avion, Gagarin], e: "Sputnik 1 și Apollo 11."}
+
+# ---------- IV. Asociere (match) ----------
+- {id: ri4-d01, t: match, lectie: razboiul-rece, sec: crize, q: "Asociază criza cu anul.", coloane: [Criza, Anul], pairs: [[Blocada Berlinului, "1948"], [Criza Suezului, "1956"], [construirea Zidului Berlinului, "1961"], [Criza rachetelor din Cuba, "1962"]], extra: ["1973"], e: "1973 este anul crizei petrolului."}
+- {id: ri4-d02, t: match, lectie: recapitulare-u4, sec: notiuni, q: "Asociază personalitatea cu fapta ei.", coloane: [Personalitatea, Fapta], pairs: [[George Marshall, planul de refacere a Europei], [Eleanor Roosevelt, comisia Declarației Universale], [Robert Schuman, propunerea care a dus la CECO], [Mihail Gorbaciov, perestroika și glasnost]], extra: [primul om pe Lună], e: "Primul om pe Lună a fost Neil Armstrong."}
+- {id: ri4-d03, t: match, lectie: uniunea-europeana, sec: institutii, q: "Asociază instituția UE cu rolul ei.", coloane: [Instituția, Rolul], pairs: [[Parlamentul European, ales direct de cetățeni], [Comisia Europeană, propune legile și gestionează bugetul], [Consiliul European, reunește șefii de stat sau de guvern]], extra: [alianță militară], e: "Alianța militară este NATO, nu o instituție a UE."}
+- {id: ri4-d04, t: match, lectie: razboiul-rece, sec: organizare, q: "Asociază sistemul politic cu un stat.", coloane: [Sistemul, Statul], pairs: [[prezidențial, SUA], [semiprezidențial, Franța], [parlamentar, Marea Britanie]], extra: [URSS], e: "URSS era un stat totalitar comunist, cu partid unic."}
+- {id: ri4-d05, t: match, lectie: lumea-contemporana, sec: poli, q: "Asociază perioada cu tipul de lume.", coloane: [Perioada, Lumea], pairs: [["1945–1991", lume bipolară], [anii 1990, lume unipolară], [secolul XXI, lume multipolară]], extra: [lume nealiniată], e: "Nealiniate erau doar unele state din Lumea a Treia, nu lumea întreagă."}
+- {id: ri4-d06, t: match, lectie: terorismul, sec: europa, q: "Asociază gruparea teroristă cu țara în care a acționat.", coloane: [Gruparea, Țara], pairs: [[Brigăzile Roșii, Italia], [ETA, Spania], [IRA, Irlanda de Nord / Marea Britanie]], extra: [Norvegia], e: "Grupările teroriste din Europa anilor 1970–1980."}
+- {id: ri4-d07, t: match, lectie: migratiile, sec: cauze, q: "Asociază situația cu cauza migrației.", coloane: [Situația, Cauza], pairs: [[fuga dintr-o țară în război, militară], [plecarea pentru un salariu mai bun, economică], [plecarea la o universitate mai bună, culturală], [fuga de un regim care persecută opozanții, politică]], extra: [sportivă], e: "Cauzele din manual."}
+- {id: ri4-d08, t: match, lectie: reconstructia, sec: piata, q: "Asociază modelul economic cu o trăsătură.", coloane: [Modelul, Trăsătura], pairs: [[economie de piață, proprietate privată și concurență], [economie centralizată, planificare de către stat], [Lumea a Treia, foste colonii subdezvoltate]], extra: [Cortina de Fier], e: "Cortina de Fier era granița dintre Vest și Est, nu un model economic."}
+
+# ---------- V. Aplicații ----------
+- id: ri4-e01
+  t: mcq
+  aplicatie: true
+  lectie: recapitulare-u4
+  sec: testul
+  q: "Ordonează cronologic: a) Tratatul de la Roma; b) criza petrolului; c) zborul lui Iuri Gagarin; d) Convenția Europeană a Drepturilor Omului. Care este ordinea corectă?"
+  o: ["d, a, c, b", "a, d, c, b", "d, c, a, b", "c, d, a, b"]
+  a: 0
+  e: "Convenția (1950) → Tratatul de la Roma (1957) → Gagarin (1961) → criza petrolului (1973). Ca subiectul II din testul manualului."
+- id: ri4-e02
+  t: num
+  aplicatie: true
+  lectie: reconstructia
+  sec: marshall
+  q: "Prin Planul Marshall, Marea Britanie a primit aproximativ 3 297 de milioane de dolari, iar Franța 2 296 de milioane. Cu câte milioane de dolari a primit Marea Britanie mai mult?"
+  a: 1001
+  u: milioane de dolari
+  e: "3 297 − 2 296 = 1 001 milioane de dolari."
+- id: ri4-e03
+  t: mcq
+  aplicatie: true
+  lectie: drepturile-omului
+  sec: continut
+  q: "Citește sursa: „Toate ființele umane se nasc libere și egale în demnitate și în drepturi. Ele sunt înzestrate cu rațiune și conștiință și trebuie să se comporte unele față de altele în spiritul fraternității.” (Declarația Universală a Drepturilor Omului, art. 1). Ce principiu apare în sursă?"
+  o: ["egalitatea tuturor oamenilor în drepturi", "dreptul statului de a pedepsi fără lege", "superioritatea unei rase", "partidul unic"]
+  a: 0
+  e: "Articolul 1: libertate, egalitate, fraternitate."
+- id: ri4-e04
+  t: mcq
+  aplicatie: true
+  lectie: migratiile
+  sec: consecinte
+  q: "Un afiș vechi scrie: „Opriți invazia asiatică! Australia este doar pentru albi.” Ce afirmație despre mesajul lui este corectă?"
+  o: ["încalcă drepturile omului, pentru că discriminează imigranții după rasă", "susține drepturile imigranților", "descrie o migrație sezonieră", "este un mesaj împotriva terorismului"]
+  a: 0
+  e: "Declarația Universală interzice discriminarea după rasă sau origine. Ca subiectul III din testul manualului."
+- id: ri4-e05
+  t: num
+  aplicatie: true
+  lectie: uniunea-europeana
+  sec: inceput
+  q: "CECO a pornit în 1951 cu 6 state. Azi, Uniunea Europeană are 27 de state membre. Cu câte state a crescut numărul membrilor?"
+  a: 21
+  u: state
+  e: "27 − 6 = 21 de state."
+- id: ri4-e06
+  t: fill
+  aplicatie: true
+  lectie: uniunea-europeana
+  sec: extindere
+  q: "Citește sursa: „Pentru aderare, un stat trebuie să aibă instituții stabile care garantează democrația, statul de drept, drepturile omului și protecția minorităților, precum și o economie de piață funcțională.” Sursa cere un criteriu politic, de exemplu respectarea ___, și unul economic: o economie de ___."
+  a: [drepturilor omului, piață]
+  o: [drepturilor omului, piață, partidului unic, planificată]
+  e: "Criteriile de la Copenhaga (1993), cerute și României."
+- id: ri4-e07
+  t: num
+  aplicatie: true
+  lectie: razboiul-rece
+  sec: crize
+  q: "Zidul Berlinului a fost construit în 1961 și a căzut în 1989. Câți ani a despărțit orașul?"
+  a: 28
+  u: ani
+  e: "1989 − 1961 = 28 de ani."
+- id: ri4-e08
+  t: mcq
+  aplicatie: true
+  lectie: lumea-contemporana
+  sec: globalizare
+  q: "Citește sursa: „Majoritatea produselor nu mai sunt fabricate într-o singură țară. Un telefon poate fi proiectat în Europa sau în SUA și asamblat în Asia, din piese făcute în alte țări.” Ce fenomen descrie sursa?"
+  o: ["globalizarea", "colectivizarea", "Războiul Rece", "terorismul"]
+  a: 0
+  e: "Lanțurile de producție au devenit globale."

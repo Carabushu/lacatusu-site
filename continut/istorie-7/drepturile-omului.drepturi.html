@@ -1,0 +1,39 @@
+<style>#lab-drepturi .zone{cursor:pointer}#lab-drepturi .zone:focus:not(:focus-visible){outline:none}#lab-drepturi .zone.sel>:first-child{stroke:#ffd166;stroke-width:6}#lab-drepturi .cardsel{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}</style>
+<div class="lab" id="lab-drepturi">
+<h3>Laborator: ce fel de drept este?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: sortează drepturile</button></div>
+<svg viewBox="0 0 600 170" role="img" aria-label="Zone: Civile (viață, libertate), Politice (vot, asociere), Economice și sociale">
+<g class="zone" data-k="civ"><rect x="10" y="10" width="187" height="150" rx="14" fill="#e8f0fb" stroke="#1f4e8c" stroke-width="3"/><text x="103" y="80" text-anchor="middle" font-size="20" font-weight="700" fill="#1f4e8c">Civile</text><text x="103" y="104" text-anchor="middle" font-size="20" font-weight="700" fill="#1f4e8c">(viață, libertate)</text></g>
+<g class="zone" data-k="pol"><rect x="207" y="10" width="187" height="150" rx="14" fill="#e9f5ec" stroke="#1d7a3a" stroke-width="3"/><text x="300" y="80" text-anchor="middle" font-size="20" font-weight="700" fill="#1d7a3a">Politice</text><text x="300" y="104" text-anchor="middle" font-size="20" font-weight="700" fill="#1d7a3a">(vot, asociere)</text></g>
+<g class="zone" data-k="soc"><rect x="403" y="10" width="187" height="150" rx="14" fill="#fdf3e1" stroke="#8a5a00" stroke-width="3"/><text x="497" y="80" text-anchor="middle" font-size="20" font-weight="700" fill="#8a5a00">Economice</text><text x="497" y="104" text-anchor="middle" font-size="20" font-weight="700" fill="#8a5a00">și sociale</text></g>
+</svg>
+<div class="cardsel"></div>
+<div class="out" aria-live="polite">Atinge un drept ca să vezi în ce grupă intră, sau atinge o grupă ca să vezi toate drepturile ei.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Gruparea e simplificată: unele drepturi (de exemplu libertatea de exprimare) sunt socotite și civile, și politice.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-drepturi'), out = lab.querySelector('.out'), T = {"viata": ["dreptul la viață, libertate și siguranță", "civ", "Articolul 3 din Declarație."], "sclavie": ["nimeni nu poate fi ținut în sclavie", "civ", "Articolul 4."], "tortura": ["nimeni nu poate fi torturat", "civ", "Articolul 5."], "lege": ["egalitatea în fața legii", "civ", "Articolul 7; apare și în Declarația din 1789."], "gand": ["libertatea gândirii și a religiei", "civ", "Articolul 18."], "vot": ["dreptul de a vota la alegeri libere", "pol", "Articolul 21: voința poporului e baza puterii."], "asociere": ["libertatea de întrunire și asociere", "pol", "Articolul 20: oamenii se pot aduna pașnic și pot forma asociații."], "opinie": ["libertatea de opinie și exprimare", "pol", "Articolul 19; poate fi socotit și drept civil."], "munca": ["dreptul la muncă și la salariu egal", "soc", "Articolul 23."], "educatie": ["dreptul la educație gratuită (măcar școala elementară)", "soc", "Articolul 26."], "odihna": ["dreptul la odihnă și concediu plătit", "soc", "Articolul 24."]}, Z = {"civ": "Civile (viață, libertate)", "pol": "Politice (vot, asociere)", "soc": "Economice și sociale"}, START = "Atinge un drept ca să vezi în ce grupă intră, sau atinge o grupă ca să vezi toate drepturile ei.";
+let mode = 'ex', cur = null, done = new Set(), first = new Set(), score = 0, order = Object.keys(T);
+const box = lab.querySelector('.cardsel');
+const draw = () => { box.innerHTML = order.map(k => `<button data-t="${k}" aria-pressed="${k === cur}" ${done.has(k) ? 'disabled style="opacity:.45"' : ''}>${T[k][0]}</button>`).join('');
+  box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => pick(b.dataset.t))); };
+const hl = z => lab.querySelectorAll('.zone').forEach(g => g.classList.toggle('sel', g.dataset.k === z));
+const pick = k => { cur = k; draw();
+  if (mode === 'ex') { hl(T[k][1]); out.innerHTML = `<b>${T[k][0]}</b> → <b>${Z[T[k][1]]}</b>. ${T[k][2]}`; }
+  else { hl(null); out.innerHTML = `Ai ales <b>${T[k][0]}</b>. Acum atinge zona potrivită din desen.`; } };
+const drop = z => { if (mode === 'ex') { hl(z); const ks = Object.keys(T).filter(k => T[k][1] === z); out.innerHTML = `<b>${Z[z]}:</b> ${ks.map(k => T[k][0]).join('; ')}.`; return; }
+  if (!cur) { out.innerHTML = 'Alege întâi un buton de mai jos, apoi atinge zona.'; return; }
+  if (T[cur][1] === z) { if (!first.has(cur)) score++; done.add(cur); out.innerHTML = `<span style="color:var(--good)">✔ Corect:</span> <b>${T[cur][0]}</b> → ${Z[z]}. ${T[cur][2]}`; cur = null; hl(z); draw();
+    if (done.size === Object.keys(T).length) out.innerHTML += `<br><b>Gata: ${score} din ${done.size} din prima încercare.</b>`; }
+  else { first.add(cur); out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${T[cur][0]}</b> nu merge la „${Z[z]}”. Mai încearcă.`; } };
+lab.querySelectorAll('.zone').forEach(g => { g.setAttribute('tabindex', '0'); g.setAttribute('role', 'button'); g.setAttribute('aria-label', Z[g.dataset.k]);
+  g.addEventListener('click', () => drop(g.dataset.k)); g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); drop(g.dataset.k); } }); });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  cur = null; done = new Set(); first = new Set(); score = 0; hl(null);
+  order = Object.keys(T); if (mode === 'joc') order.sort(() => Math.random() - 0.5); draw();
+  out.innerHTML = mode === 'joc' ? 'Alege un buton, apoi atinge zona în care se potrivește. Fă-le pe toate!' : START; }));
+draw();
+}
+</script>

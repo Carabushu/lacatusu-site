@@ -1,0 +1,128 @@
+slug: lumea-contemporana
+titlu: "Lumea contemporană: o lume multipolară. Globalizarea, diversitatea culturală și revoluția informațională"
+eticheta: "Istorie · Unitatea 4 · Lecția 6 din 9"
+intrebare: "Telefonul din buzunarul tău a fost proiectat într-o țară, are piese din alte zece și a fost asamblat în alta. Cum s-a ajuns aici?"
+intro: "După Războiul Rece, lumea nu mai e împărțită în două tabere. Afli ce înseamnă lume bipolară, unipolară și multipolară, ce este globalizarea, cu avantajele și dezavantajele ei, și cum internetul a schimbat felul în care trăim."
+durata: cam 25 de minute
+descriere: "Lecție de istorie pentru clasa a VII-a: lumea bipolară, unipolară și multipolară, Mișcarea de Nealiniere (Nehru, Nasser, Tito), globalizarea (avantaje și dezavantaje), diversitatea culturală, multiculturalitate și interculturalitate, revoluția informațională, internetul."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un glob pământesc înconjurat de linii de legătură între puncte">
+  <circle cx="200" cy="200" r="120" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="6"/>
+  <ellipse cx="200" cy="200" rx="50" ry="120" fill="none" stroke="#fff" stroke-width="4"/>
+  <path d="M80 200 H320 M95 140 H305 M95 260 H305" stroke="#fff" stroke-width="4"/>
+  <g fill="#ffd166"><circle cx="70" cy="90" r="14"/><circle cx="330" cy="90" r="14"/><circle cx="60" cy="320" r="14"/><circle cx="340" cy="320" r="14"/><circle cx="200" cy="40" r="14"/></g>
+  <path d="M70 90 Q200 30 330 90 M60 320 Q200 380 340 320 M70 90 L60 320 M330 90 L340 320 M200 40 L340 320 M200 40 L60 320" stroke="#ffd166" stroke-width="3" fill="none" stroke-dasharray="8 6"/>
+  </svg>
+ghiceste:
+  intrebare: "Cum se numește o lume în care **o singură** superputere poate decide aproape orice?"
+  variante: "a) bipolară · b) unipolară · c) multipolară"
+  raspuns: |
+    **b) unipolară** (un singur „pol” de putere): așa a fost lumea în anii 1990, după destrămarea URSS, când SUA au rămas singura superputere. **Bipolară** = doi poli (SUA și URSS, 1945–1991); **multipolară** = mai mulți poli (azi).
+sectiuni:
+- id: poli
+  titlu: "Bipolar, unipolar, multipolar"
+  toc: Polii puterii
+  md: |
+    :::chain
+    - **1945–1991, lumea bipolară:** două superputeri cu forță militară și economică asemănătoare, **SUA** și **URSS**. Celelalte state se aliau cu una dintre ele.
+    - **Anii 1990, lumea unipolară:** după destrămarea URSS (1991), **SUA** rămân singura superputere.
+    - **Secolul XXI, lumea multipolară:** apar noi centre de putere care pot contesta deciziile americane: **China**, **Uniunea Europeană**, **Federația Rusă**, **Japonia** (și, tot mai mult, **India**). Deciziile mari se iau din mai multe centre.
+    :::
+
+    **A treia cale:** în Războiul Rece, multe state din **Lumea a Treia** (Asia, Africa, America Latină) n-au vrut să aleagă nicio tabără. Ele au format **Mișcarea de Nealiniere** (prima conferință: **Belgrad, 1961**). Fondatorii: **Jawaharlal Nehru** (primul prim-ministru al Indiei independente, 1947–1964), **Gamal Abdel Nasser** (președintele Egiptului) și **Iosip Broz Tito** (președintele Iugoslaviei comuniste).
+
+    [[mini]]
+- id: globalizare
+  titlu: "Globalizarea"
+  toc: Globalizarea
+  md: |
+    **Globalizarea** este procesul prin care **barierele dintre țări dispar** în tot mai multe domenii: mărfurile, banii, informațiile și oamenii circulă tot mai ușor, iar lumea devine tot mai legată, ca un „sat global”. Efectele ei se văd în **economie, politică, societate, armată, demografie și cultură**.
+
+    Un exemplu din viața ta: un telefon e proiectat în SUA sau Europa și asamblat în Asia, din piese făcute în multe țări. Produsele nu mai sunt „fabricate într-o țară”, ci „**fabricate în lume**”.
+
+    [[lab globalizare]]
+
+    Ca să câștige mai mult din globalizare și să se apere de riscurile ei, statele intră în organizații precum **Uniunea Europeană** sau **NATO**.
+
+    :::ro Dacia, o poveste globală
+    Uzina de automobile **Dacia** de la Mioveni a fost cumpărată în **1999** de firma franceză **Renault**. Din 2004 a produs modelul **Logan**, iar azi mașinile Dacia se vând în zeci de țări, cu piese venite din multe părți ale lumii: un exemplu de globalizare care a adus investiții și locuri de muncă în România.
+    :::
+
+    [[mini]]
+- id: cultura
+  titlu: "Noua diversitate culturală"
+  toc: Cultura
+  md: |
+    Globalizarea schimbă și **cultura**: oamenii călătoresc mai mult, văd aceleași filme, ascultă aceeași muzică, iar **engleza** a devenit limba comună a lumii (în știință, afaceri, internet, jocuri). Unii vorbesc de o „**cultură globală**”.
+
+    În același timp, multe popoare își **întăresc identitatea** (limba, tradițiile, sărbătorile), ca să nu se piardă. Doi termeni de știut:
+
+    :::cards
+    **Multiculturalitate** mai multe culturi **trăiesc una lângă alta** în aceeași țară sau oraș.
+    **Interculturalitate** culturile **comunică și învață** una de la alta (schimburi, prietenii, proiecte comune).
+    :::
+
+    **Știați că** statuia „**Muncitorul și colhoznica**” a sculptoriței **Vera Muhina**, simbol al epocii staliniste, prezentată la Expoziția de la Paris din 1937, a fost păstrată și reamplasată la Moscova? Împreună cu soclul în formă de pavilion are aproape 60 m. Rușii au păstrat-o ca amintire a vremii când URSS era superputere.
+
+    [[mini]]
+- id: informatie
+  titlu: "Revoluția informațională"
+  toc: Revoluția informațională
+  md: |
+    | Perioada | Ce a apărut |
+    |---|---|
+    | din anii **1950** | **calculatoare** mari, rapide, cu memorie pentru multe informații |
+    | **1971** | **Intel** produce primul **microprocesor** (Intel 4004), „creierul” unui calculator pe un singur cip |
+    | anii **1980** | **calculatorul personal (PC)** și **rețelele locale** (LAN) |
+    | anii **1990** | **internetul** se extinde în toată lumea (World Wide Web, 1991) |
+    | secolul XXI | **telefonul inteligent**, rețelele sociale, inteligența artificială |
+
+    Unirea calculatorului cu telecomunicațiile și audiovizualul a dus la **multimedia** (text, imagine, sunet, video împreună). Internetul a adus o **explozie a informației**: oricine poate afla și publica orice, oricând.
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Precizați un avantaj și un dezavantaj al globalizării.
+
+    **Avantaj:** dezvoltarea **comunicațiilor** globale (internet, telefon), care îi apropie pe oameni și ajută la învățare și comerț. **Dezavantaj:** **crește inegalitatea** dintre statele bogate și cele sărace (sau: se extind crima organizată și terorismul, se pierd unele tradiții locale).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Lume **bipolară** (1945–1991: SUA și URSS) → **unipolară** (anii 1990: SUA) → **multipolară** (secolul XXI: SUA, China, UE, Rusia, Japonia)."
+- "**Mișcarea de Nealiniere** (1961): state din Lumea a Treia care n-au ales nicio tabără; fondatori **Nehru**, **Nasser**, **Tito**."
+- "**Globalizarea** = dispariția barierelor dintre țări; **avantaje**: investiții, comunicare, piețe libere; **dezavantaje**: inegalități, crimă organizată, terorism, pierderea tradițiilor."
+- "Cultura: engleza, limba comună; **multiculturalitate** (culturi alăturate) și **interculturalitate** (culturi care comunică)."
+- "Revoluția informațională: calculatoare (1950) → microprocesor (1971) → PC (1980) → **internet** (1990) → multimedia, telefon inteligent."
+greseli:
+- ["Lumea de azi este bipolară.", "Lumea bipolară a fost cea din Războiul Rece; lumea de azi este multipolară."]
+- ["Globalizarea are doar avantaje.", "Are și dezavantaje: inegalitate între state, crimă organizată, terorism, pierderea unor tradiții."]
+- ["Multiculturalitatea și interculturalitatea înseamnă același lucru.", "Multiculturalitate = culturi care trăiesc alături; interculturalitate = culturi care comunică și învață una de la alta."]
+glosar:
+- [lume bipolară, "lume împărțită între două superputeri (SUA și URSS)"]
+- [lume multipolară, "lume cu mai multe centre de putere"]
+- [globalizare, "procesul prin care barierele dintre țări dispar și lumea devine tot mai legată"]
+- [Mișcarea de Nealiniere, "statele care n-au intrat în niciunul dintre blocurile Războiului Rece"]
+- [multinațională, "firmă care are fabrici și magazine în multe țări"]
+- [multimedia, "îmbinarea textului, imaginii, sunetului și video-ului cu ajutorul calculatorului"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 4, Lecția 4."
+- "[Non-Aligned Movement](https://en.wikipedia.org/wiki/Non-Aligned_Movement) (Wikipedia): prima conferință, Belgrad, 1961."
+- "[Intel 4004](https://en.wikipedia.org/wiki/Intel_4004) (Wikipedia): primul microprocesor comercial, 1971."
+- "[Worker and Kolkhoz Woman](https://en.wikipedia.org/wiki/Worker_and_Kolkhoz_Woman) (Wikipedia): Vera Muhina, 1937; reamplasată pe un pavilion în 2009."
+- "[Dacia](https://en.wikipedia.org/wiki/Automobile_Dacia) (Wikipedia): preluată de Renault în 1999; Logan din 2004."
+- "[Document de reflecție privind valorificarea oportunităților oferite de globalizare](https://commission.europa.eu/publications/reflection-paper-harnessing-globalisation_ro) (Comisia Europeană, 2017)."
+linkuri_subsol:
+- [uniunea-europeana.html, "Lecția anterioară: Uniunea Europeană"]
+- [jocurile-video.html, "Lecția următoare: Noile forme de divertisment"]
+intrebari:
+- {id: "hg-m1", at: poli, sec: poli, t: match, q: "Potrivește perioada cu tipul de lume.", pairs: [["1945–1991", "lume bipolară"], ["anii 1990", "lume unipolară"], ["secolul XXI", "lume multipolară"]], e: "Doi poli, un pol, mai mulți poli."}
+- {id: "hg-m2", at: poli, sec: poli, t: mcq, q: "Care NU a fost fondator al Mișcării de Nealiniere?", o: ["Mihail Gorbaciov", "Jawaharlal Nehru", "Iosip Broz Tito"], a: 0, e: "Fondatorii: Nehru (India), Nasser (Egipt), Tito (Iugoslavia)."}
+- {id: "hg-m3", at: globalizare, sec: globalizare, t: tf, q: "Globalizarea înseamnă dispariția barierelor dintre țări în tot mai multe domenii.", a: true, e: "Mărfuri, bani, informații și oameni circulă tot mai ușor."}
+- {id: "hg-m4", at: cultura, sec: cultura, t: mcq, q: "Cum se numește situația în care culturile diferite comunică și învață una de la alta?", o: ["interculturalitate", "multipolaritate", "colectivizare"], a: 0, e: "Multiculturalitatea înseamnă doar că trăiesc alături."}
+- {id: "hg-m5", at: informatie, sec: informatie, t: mcq, q: "Ce a produs compania Intel în 1971?", o: ["primul microprocesor", "primul telefon mobil", "primul televizor"], a: 0, e: "Intel 4004."}
+- {id: "hg-1", at: final, sec: poli, t: mcq, q: "După destrămarea URSS, în anii 1990, lumea a devenit:", o: ["unipolară", "bipolară", "multipolară", "nealiniată"], a: 0, e: "SUA au rămas singura superputere."}
+- {id: "hg-2", at: final, sec: cultura, t: match, q: "Potrivește termenul cu explicația.", pairs: [["globalizare", "dispariția barierelor dintre țări"], ["multiculturalitate", "culturi care trăiesc alături"], ["interculturalitate", "culturi care comunică între ele"]], e: "Termenii-cheie ai lecției."}
+- {id: "hg-3", at: final, sec: poli, t: tf, q: "China și Uniunea Europeană sunt considerate noi centre de putere ale lumii multipolare.", a: true, e: "Alături de SUA, Rusia și Japonia."}
+- {id: "hg-4", at: final, sec: cultura, t: mcq, q: "Ce limbă a devenit limba de comunicare internațională?", o: ["engleza", "franceza", "rusa", "latina"], a: 0, e: "În știință, afaceri, internet."}
+- {id: "hg-5", at: final, sec: informatie, t: match, q: "Potrivește deceniul cu noutatea.", pairs: [["anii 1950", "calculatoare mari, rapide"], ["anii 1980", "calculatorul personal (PC)"], ["anii 1990", "internetul în toată lumea"]], e: "Etapele revoluției informaționale."}
+- {id: "hg-6", at: final, sec: globalizare, t: tf, q: "Statele intră în organizații ca UE sau NATO și ca să micșoreze riscurile globalizării.", a: true, e: "Așa spune și manualul."}
+- {id: "hg-7", at: final, sec: informatie, t: tf, q: "Multimedia înseamnă îmbinarea textului, imaginii, sunetului și video-ului cu ajutorul calculatorului.", a: true, e: "A schimbat radical comunicarea."}

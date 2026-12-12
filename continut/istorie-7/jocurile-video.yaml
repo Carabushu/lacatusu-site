@@ -1,0 +1,117 @@
+slug: jocurile-video
+titlu: "Studiu de caz: Noile forme de divertisment. Jocurile și tehnologia. Consecințe"
+eticheta: "Istorie · Unitatea 4 · Lecția 7 din 9 (studiu de caz)"
+intrebare: "Bunicii tăi se jucau cu mingea și cu cărțile. Cum s-a ajuns de la un punct care sărea pe un ecran la jocurile din telefonul tău?"
+intro: "Jocurile video au doar vreo 65 de ani, dar au devenit cea mai răspândită distracție de acasă. Afli cine le-a inventat, cum au evoluat și ce efecte bune și rele au, după cum spun cercetătorii."
+durata: cam 20 de minute
+descriere: "Studiu de caz pentru clasa a VII-a: noile forme de divertisment după 1945: jocurile video (Tennis for Two, Spacewar!, Ralph Baer, Magnavox Odyssey, Pong), consolele, calculatorul personal, internetul, consecințele pozitive și negative ale jocurilor, dependența de jocuri, jocurile în România."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un controler de jocuri și un ecran cu o minge și două palete">
+  <rect x="80" y="60" width="240" height="160" rx="14" fill="rgba(255,255,255,.25)" stroke="#fff" stroke-width="6"/>
+  <rect x="100" y="110" width="10" height="50" fill="#fff"/><rect x="290" y="120" width="10" height="50" fill="#fff"/>
+  <rect x="190" y="130" width="12" height="12" fill="#ffd166"/><path d="M200 75 V205" stroke="#fff" stroke-width="3" stroke-dasharray="8 8"/>
+  <path d="M110 270 q90 -30 180 0 q30 10 25 50 q-5 35 -35 25 l-30 -20 h-100 l-30 20 q-30 10 -35 -25 q-5 -40 25 -50Z" fill="#fff"/>
+  <path d="M140 285 v30 M125 300 h30" stroke="#7a4410" stroke-width="7"/>
+  <circle cx="255" cy="290" r="8" fill="#7a4410"/><circle cx="275" cy="308" r="8" fill="#ffd166"/>
+  </svg>
+ghiceste:
+  intrebare: "Care a fost, după istorici, unul dintre primele jocuri video din lume?"
+  variante: "a) Super Mario (1985) · b) un joc de tenis pe ecranul unui aparat de laborator (1958) · c) Minecraft (2011)"
+  raspuns: |
+    **b)** „**Tennis for Two**” a fost făcut în **1958** de fizicianul american William Higinbotham, ca să-i distreze pe vizitatorii laboratorului în care lucra. Ecranul era al unui **osciloscop**, un aparat de măsură. Au mai existat și câteva experimente mai vechi, de exemplu un joc de X și 0 pe calculator (1952).
+sectiuni:
+- id: timp
+  titlu: "Timpul liber după război"
+  toc: Timpul liber
+  md: |
+    După 1945, în țările dezvoltate oamenii au avut **mai mult timp liber și mai mulți bani**. Generația născută după război a avut la îndemână noi forme de **divertisment** (distracție): televizorul, discurile cu muzică, cinematograful, iar pe lângă jocurile tradiționale (**șah**, **cărți**), au apărut **aparatele de joc mecanice** (ca pinball-ul) și apoi **jocurile video**. Distracția a devenit o adevărată **industrie**.
+
+    :::sci Ce știu istoricii azi
+    Manualul spune că divertismentul „a apărut în anii 1960”. Oamenii s-au distrat dintotdeauna (jocuri, teatru, sport, circ). Ce s-a schimbat după război este că **distracția a devenit o industrie uriașă**, cu produse fabricate în serie și vândute în toată lumea.
+    :::
+
+    [[mini]]
+- id: istorie
+  titlu: "Scurtă istorie a jocurilor video"
+  toc: Istoria jocurilor
+  md: |
+    [[lab trepte]]
+
+    Omul pe care manualul îl numește „**părintele jocurilor video**” este **Ralph Baer** (1922–2014), inginer american născut în Germania. El a construit, în **1967–1968**, „**Brown Box**”, primul aparat de jocuri care se lega la **televizorul de acasă**. Din el a ieșit, în **1972**, prima consolă vândută în magazine, **Magnavox Odyssey**. Pentru invențiile sale, Baer a primit **Medalia Națională pentru Tehnologie** a SUA.
+
+    [[fig magnavox-odyssey.webp | Consola Magnavox Odyssey: o cutie albă cu negru și două controlere dreptunghiulare cu butoane rotunde | Magnavox Odyssey (1972), prima consolă de jocuri pentru televizor vândută în magazine. Foto: Evan-Amos, domeniu public, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Magnavox-Odyssey-Console-Set.jpg).]]
+
+    :::test
+    **Manualul:** 1961, primul joc video pe computer; 1968, primul joc video interactiv, creat de Ralph Baer.
+    ---
+    Jocul pe care îl numește manualul e probabil „**Spacewar!**”, început în 1961 și terminat în **1962** de studenți de la MIT (SUA), pe un calculator PDP-1. Au existat și jocuri mai vechi (1952, 1958), dar erau experimente pe aparate rare. Meritul lui Baer este altul: a făcut primul joc pentru **televizorul din casă**.
+    :::
+
+    În anii **1970–1980** au urmat jocurile de **sală** (Pong, 1972), **consolele** și **calculatoarele personale**. Din anii **1990**, jocurile au devenit **3D** și s-au mutat pe **internet**; azi, cele mai multe jocuri se joacă pe **telefon**.
+
+    :::ro Jocuri făcute în România
+    În anii 1980, elevii români se jucau pe calculatoare făcute în țară, ca **HC-85** (o copie românească a calculatorului britanic ZX Spectrum), folosite și în școli. În **1992**, firma franceză Ubisoft a deschis la **București** primul ei studio de producție din afara Franței. Azi, în România lucrează mii de oameni la jocuri cunoscute în toată lumea.
+    :::
+
+    [[mini]]
+- id: consecinte
+  titlu: "Bune sau rele? Depinde cât"
+  toc: Consecințele
+  md: |
+    | Jucate cu măsură | Jucate în exces |
+    |---|---|
+    | dezvoltă **atenția** și reflexele | **dependență** |
+    | dezvoltă **gândirea strategică**, rezolvarea de probleme | **oboseală**, somn prost |
+    | învață **reguli**, competiție corectă, lucru în echipă | retragerea din viața reală, mai puțini prieteni „pe bune” |
+    | ajută la **învățat** (jocuri educaționale, limbi străine) | probleme de **sănătate**: ochi, spate, prea puțină mișcare |
+    | | mai multă **agresivitate** la unele persoane, după jocuri violente (cercetătorii nu sunt de acord cât de mult) |
+
+    :::sci Ce știu cercetătorii azi
+    Organizația Mondială a Sănătății a recunoscut, în **2019**, „**tulburarea de joc**” (gaming disorder) ca boală: e atunci când jocul devine mai important decât orice altceva, timp de luni de zile, chiar dacă îți face rău. Ea afectează **o mică parte** dintre jucători; pentru majoritatea, jocurile sunt o distracție normală. Contează **cât** și **ce** joci.
+    :::
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Sunt jocurile video cea mai sigură formă de divertisment pentru copii? Argumentați.
+
+    **Un răspuns bun:** Jocurile video **nu sunt cea mai sigură** formă de divertisment, dar nici nu sunt rele în sine. **Pro:** dezvoltă atenția, gândirea strategică, iar jocurile educaționale ajută la învățat. **Contra:** jucate în exces, pot da dependență, oboseală, probleme de sănătate și îndepărtare de prieteni. **Concluzie:** sunt sigure doar dacă sunt jucate **cu măsură**, cu pauze și alese potrivit vârstei; sportul și jocurile cu prietenii rămân la fel de importante.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "După 1945, timpul liber și banii mai mulți au transformat divertismentul într-o **industrie**."
+- "Primele jocuri video: **Tennis for Two** (1958), **Spacewar!** (1961–1962); **Ralph Baer**, „părintele jocurilor video”: **Brown Box** (1967–1968), **Magnavox Odyssey** (1972)."
+- "Anii 1970–1980: săli de jocuri, **console**, **calculatoare personale**; din anii 1990: **internet**, 3D; azi: **telefonul**."
+- "**Cu măsură**: atenție, gândire strategică, învățare. **În exces**: dependență, oboseală, retragere din realitate, probleme de sănătate."
+greseli:
+- ["Jocurile video au apărut după anul 2000.", "Primele jocuri video au apărut în anii 1950–1960; prima consolă de vânzare, în 1972."]
+- ["Jocurile video au numai efecte negative.", "Jucate cu măsură, dezvoltă atenția și gândirea strategică; în exces, pot da dependență."]
+- ["Ralph Baer a inventat calculatorul.", "Ralph Baer a inventat primul aparat de jocuri pentru televizor (Brown Box) și consola de jocuri."]
+glosar:
+- [divertisment, "distracție, petrecere plăcută a timpului liber"]
+- [consolă, "aparat făcut special pentru jocuri video, legat la televizor"]
+- [joc interactiv, "joc în care jucătorul controlează ce se întâmplă pe ecran"]
+- [dependență, "nevoia greu de controlat de a repeta ceva, chiar dacă îți face rău"]
+- [joc educațional, "joc făcut ca să te ajute să înveți"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 4, studiul de caz „Noile forme de divertisment – Jocurile și tehnologia. Consecințe”."
+- "[Tennis for Two](https://en.wikipedia.org/wiki/Tennis_for_Two) (Wikipedia): William Higinbotham, 1958."
+- "[Spacewar!](https://en.wikipedia.org/wiki/Spacewar!) (Wikipedia): MIT, PDP-1, 1961–1962."
+- "[The Father of the Video Game: The Ralph Baer Prototypes](https://www.si.edu/spotlight/the-father-of-the-video-game-the-ralph-baer-prototypes-and-electronic-games/introduction) (Smithsonian): Brown Box, 1967–1968; Magnavox Odyssey, 1972."
+- "[Ubisoft Bucharest](https://www.ubisoft.com/en-us/studio/bucharest.aspx) (Ubisoft): fondat în 1992, primul studio de producție din afara Franței."
+- "[Gaming disorder](https://www.who.int/news-room/questions-and-answers/item/addictive-behaviours-gaming-disorder) (Organizația Mondială a Sănătății)."
+- "[HC (computer)](https://en.wikipedia.org/wiki/HC_(computer)) (Wikipedia): calculatoarele românești HC-85, compatibile ZX Spectrum."
+linkuri_subsol:
+- [lumea-contemporana.html, "Lecția anterioară: Lumea contemporană"]
+- [terorismul.html, "Lecția următoare: Terorismul"]
+intrebari:
+- {id: "hl-m1", at: timp, sec: timp, t: tf, q: "După război, în țările dezvoltate oamenii au avut mai mult timp liber și mai mulți bani pentru distracție.", a: true, e: "Divertismentul a devenit o industrie."}
+- {id: "hl-m2", at: istorie, sec: istorie, t: mcq, q: "Cine este numit „părintele jocurilor video”?", o: ["Ralph Baer", "Alan Turing", "Bob Dylan"], a: 0, e: "Inginerul care a creat primul aparat de jocuri pentru televizor."}
+- {id: "hl-m3", at: istorie, sec: istorie, t: mcq, q: "Cum se numea prima consolă de jocuri vândută în magazine (1972)?", o: ["Magnavox Odyssey", "PlayStation", "Brown Box"], a: 0, e: "Brown Box a fost prototipul lui Baer; Odyssey, varianta de vânzare."}
+- {id: "hl-m4", at: consecinte, sec: consecinte, t: mcq, q: "Ce efect pot avea jocurile video jucate în exces?", o: ["dependență și oboseală", "mai mult somn", "mai multă mișcare"], a: 0, e: "Plus retragerea din realitate și probleme de sănătate."}
+- {id: "hl-1", at: final, sec: istorie, t: match, q: "Potrivește anul cu momentul din istoria jocurilor.", pairs: [["1958", "Tennis for Two"], ["1962", "Spacewar!"], ["1972", "Magnavox Odyssey"]], e: "Primele trepte ale jocurilor video."}
+- {id: "hl-2", at: final, sec: consecinte, t: tf, q: "Jocurile video, jucate cu măsură, pot dezvolta atenția și gândirea strategică.", a: true, e: "Așa spune și manualul."}
+- {id: "hl-3", at: final, sec: consecinte, t: tf, q: "Toți cei care joacă jocuri video devin dependenți.", a: false, e: "Fals: tulburarea de joc afectează o mică parte dintre jucători; contează cât și ce joci."}
+- {id: "hl-4", at: final, sec: istorie, t: mcq, q: "Ce a fost special la Brown Box-ul lui Ralph Baer?", o: ["se juca pe televizorul de acasă", "a fost primul calculator", "se juca pe telefon", "era un joc de cărți"], a: 0, e: "1967–1968; a devenit consola Magnavox Odyssey."}
+- {id: "hl-5", at: final, sec: istorie, t: num, q: "Prima consolă de jocuri de vânzare a apărut în 1972. Câți ani au trecut până în 2022?", a: 50, e: "2022 − 1972 = 50 de ani."}
+- {id: "hl-6", at: final, sec: consecinte, t: mcq, q: "Care este un avantaj al jocurilor educaționale?", o: ["ajută la învățare", "dau dependență", "înlocuiesc somnul", "elimină nevoia de școală"], a: 0, e: "Manualul spune că au contribuit la modernizarea învățământului."}
+- {id: "hl-7", at: final, sec: istorie, t: tf, q: "Din anii 1990, jocurile video s-au mutat tot mai mult pe internet.", a: true, e: "Odată cu extinderea internetului în toată lumea."}

@@ -1,0 +1,40 @@
+<style>#lab-institutii .zone{cursor:pointer}#lab-institutii .zone:focus:not(:focus-visible){outline:none}#lab-institutii.joc .hj{visibility:hidden}#lab-institutii .zone.sel>:first-child{stroke:#ffd166;stroke-width:4}#lab-institutii .zone.ok>:first-child{stroke:var(--good);stroke-width:4}</style>
+<div class="lab" id="lab-institutii">
+<h3>Laborator: cine ce face în Uniunea Europeană?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește instituția</button></div>
+<svg viewBox="0 0 600 340"  role="img" aria-label="cine ce face în Uniunea Europeană?: desen cu zone pe care le poți atinge">
+<g class="zone" data-k="pe"><rect x="10" y="10" width="285" height="100" rx="14" fill="#e9f5ec" stroke="#1d7a3a" stroke-width="3"/><text x="152" y="55" text-anchor="middle" font-size="22" font-weight="700" fill="#1d7a3a">Parlamentul European</text><text class="hj" x="152" y="85" text-anchor="middle" font-size="18" fill="#1d7a3a">ales de cetățeni</text></g>
+<g class="zone" data-k="cue"><rect x="305" y="10" width="285" height="100" rx="14" fill="#e8f0fb" stroke="#1f4e8c" stroke-width="3"/><text x="447" y="55" text-anchor="middle" font-size="22" font-weight="700" fill="#1f4e8c">Consiliul UE</text><text class="hj" x="447" y="85" text-anchor="middle" font-size="18" fill="#1f4e8c">(Consiliul de Miniștri)</text></g>
+<g class="zone" data-k="ce"><rect x="10" y="120" width="285" height="100" rx="14" fill="#fdf3e1" stroke="#8a5a00" stroke-width="3"/><text x="152" y="165" text-anchor="middle" font-size="22" font-weight="700" fill="#8a5a00">Comisia Europeană</text><text class="hj" x="152" y="195" text-anchor="middle" font-size="18" fill="#8a5a00">un comisar / stat</text></g>
+<g class="zone" data-k="cons"><rect x="305" y="120" width="285" height="100" rx="14" fill="#fbeaea" stroke="#9b1c1c" stroke-width="3"/><text x="447" y="165" text-anchor="middle" font-size="22" font-weight="700" fill="#9b1c1c">Consiliul European</text><text class="hj" x="447" y="195" text-anchor="middle" font-size="18" fill="#9b1c1c">șefii de stat și de guvern</text></g>
+<g class="zone" data-k="curte"><rect x="10" y="230" width="285" height="100" rx="14" fill="#f1ecf7" stroke="#5b3a8a" stroke-width="3"/><text x="152" y="275" text-anchor="middle" font-size="22" font-weight="700" fill="#5b3a8a">Curtea de Justiție</text><text class="hj" x="152" y="305" text-anchor="middle" font-size="18" fill="#5b3a8a">a UE (Luxemburg)</text></g>
+<g class="zone" data-k="bce"><rect x="305" y="230" width="285" height="100" rx="14" fill="#eef4f4" stroke="#255e5e" stroke-width="3"/><text x="447" y="275" text-anchor="middle" font-size="22" font-weight="700" fill="#255e5e">Banca Centrală</text><text class="hj" x="447" y="305" text-anchor="middle" font-size="18" fill="#255e5e">Europeană (Frankfurt)</text></g>
+</svg>
+<div class="out" aria-live="polite">Atinge o instituție ca să afli ce face. În provocare, explicațiile mici se ascund.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Desen simplificat: UE mai are și alte instituții (Curtea de Conturi) și organisme consultative (Comitetul Economic și Social, Comitetul Regiunilor).</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-institutii'), out = lab.querySelector('.out'), INFO = {"pe": ["Parlamentul European", "Ales direct de cetățeni, o dată la 5 ani (720 de membri). Adoptă legile UE împreună cu Consiliul UE și aprobă bugetul. Sedii: Strasbourg, Bruxelles și Luxemburg."], "cue": ["Consiliul Uniunii Europene (Consiliul de Miniștri)", "Miniștrii statelor membre. Adoptă legile împreună cu Parlamentul. Președinția se schimbă la 6 luni; România a avut-o în prima jumătate a lui 2019."], "ce": ["Comisia Europeană", "Puterea executivă: propune legile, gestionează bugetul și verifică dacă statele respectă tratatele. Câte un comisar din fiecare stat membru."], "cons": ["Consiliul European", "Șefii de stat sau de guvern ai statelor membre. Stabilește direcțiile mari și rezolvă crizele. Nu se confundă cu Consiliul UE!"], "curte": ["Curtea de Justiție a Uniunii Europene", "Puterea judecătorească: verifică dacă legile UE sunt respectate și interpretate la fel peste tot."], "bce": ["Banca Centrală Europeană", "Se ocupă de moneda euro și de stabilitatea prețurilor în zona euro."]}, Q0 = [{"p": "Ce instituție este <b>aleasă direct de cetățeni</b>?", "k": ["pe"], "e": "Parlamentul European, o dată la 5 ani."}, {"p": "Ce instituție <b>propune</b> legile și gestionează bugetul?", "k": ["ce"], "e": "Comisia Europeană, puterea executivă."}, {"p": "Ce două instituții <b>adoptă</b> legile împreună? Atinge-le pe amândouă.", "k": ["pe", "cue"], "all": true, "e": "Parlamentul European și Consiliul UE: puterea legislativă."}, {"p": "Unde se întâlnesc <b>șefii de stat și de guvern</b>?", "k": ["cons"], "e": "În Consiliul European."}, {"p": "Ce instituție a fost <b>condusă prin rotație de România</b> în 2019?", "k": ["cue"], "e": "Consiliul UE, ianuarie–iunie 2019."}, {"p": "Ce instituție are rol de <b>instanță</b>?", "k": ["curte"], "e": "Curtea de Justiție a UE."}, {"p": "Cine se ocupă de <b>moneda euro</b>?", "k": ["bce"], "e": "Banca Centrală Europeană."}], START = "Atinge o instituție ca să afli ce face. În provocare, explicațiile mici se ascund.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const zones = [...lab.querySelectorAll('.zone')];
+const mark = (k, c) => zones.forEach(z => { if (z.dataset.k === k) z.classList.toggle(c, true); });
+const clear = () => zones.forEach(z => z.classList.remove('ok', 'sel'));
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (!q.all || got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+zones.forEach(z => { z.setAttribute('tabindex', '0'); z.setAttribute('role', 'button'); if (!z.getAttribute('aria-label')) z.setAttribute('aria-label', INFO[z.dataset.k][0]);
+  z.addEventListener('click', () => tap(z)); z.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tap(z); } }); });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>
