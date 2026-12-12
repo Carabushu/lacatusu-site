@@ -1,6 +1,259 @@
 /* Generat de tools/build.py din fișierele YAML din continut. Nu edita direct.
    Id-urile întrebărilor nu se schimbă niciodată: de ele depinde repetarea salvată pe dispozitivele elevilor. */
 window.BANK = {
+ "glandele": {
+  "title": "Glandele endocrine la om",
+  "subject": "Biologie",
+  "url": "biologie-7/glandele.html",
+  "q": [
+   {
+    "id": "ge-m1",
+    "at": "glande",
+    "sec": "glande",
+    "t": "mcq",
+    "q": "Prin ce se deosebește o glandă endocrină de una exocrină?",
+    "o": [
+     "Este mai mare",
+     "Nu are canal și își varsă produsul în sânge",
+     "Produce doar substanțe digestive"
+    ],
+    "a": 1,
+    "e": "Glandele endocrine n-au canal de excreție: hormonul ajunge direct în sânge. Cele exocrine (sudoripare, salivare) au canal."
+   },
+   {
+    "id": "ge-m2",
+    "at": "glande",
+    "sec": "glande",
+    "t": "tf",
+    "q": "Acțiunea sistemului endocrin este mai rapidă și mai scurtă decât a sistemului nervos.",
+    "a": false,
+    "e": "Invers: hormonii acționează mai lent, dar efectul lor durează mai mult."
+   },
+   {
+    "id": "ge-m3",
+    "at": "hipofiza",
+    "sec": "hipofiza",
+    "t": "mcq",
+    "q": "Un adult are mâinile, picioarele, nasul și mandibula tot mai mari. Ce se întâmplă?",
+    "o": [
+     "Gigantism: prea puțin hormon de creștere",
+     "Acromegalie: prea mult hormon de creștere",
+     "Nanism hipofizar"
+    ],
+    "a": 1,
+    "e": "La adult, excesul de hormon de creștere produce acromegalie: cresc extremitățile, nu înălțimea."
+   },
+   {
+    "id": "ge-m4",
+    "at": "hipofiza",
+    "sec": "hipofiza",
+    "t": "tf",
+    "q": "Hipofiza produce hormoni care controlează activitatea altor glande endocrine.",
+    "a": true,
+    "e": "De aceea e numită „dirijorul” sistemului endocrin; ea însăși e controlată de hipotalamus."
+   },
+   {
+    "id": "ge-m5",
+    "at": "tiroida",
+    "sec": "tiroida",
+    "t": "mcq",
+    "q": "Care dintre aceste semne apare la un adult cu prea puțini hormoni tiroidieni (mixedem)?",
+    "o": [
+     "Senzație de frig și inimă lentă",
+     "Ochi proeminenți și slăbire",
+     "Intoleranță la căldură și transpirație"
+    ],
+    "a": 0,
+    "e": "Prea puțin hormon tiroidian încetinește metabolismul: frig, îngrășare, puls mic, căderea părului. Celelalte sunt semne ale bolii Basedow–Graves."
+   },
+   {
+    "id": "ge-m6",
+    "at": "tiroida",
+    "sec": "tiroida",
+    "t": "tf",
+    "q": "Gușa apare doar când tiroida produce prea mult hormon.",
+    "a": false,
+    "e": "Gușa (tiroida mărită) poate apărea și la hiposecreție (glanda crește ca să compenseze), și la hipersecreție."
+   },
+   {
+    "id": "ge-m7",
+    "at": "suprarenale",
+    "sec": "suprarenale",
+    "t": "mcq",
+    "q": "Ce efect NU are adrenalina?",
+    "o": [
+     "Accelerează bătăile inimii",
+     "Dilată pupilele",
+     "Încetinește respirația"
+    ],
+    "a": 2,
+    "e": "Adrenalina pregătește corpul de „luptă sau fugi”: inimă și respirație mai rapide, pupile dilatate, mai multă glucoză și oxigen în sânge."
+   },
+   {
+    "id": "ge-m8",
+    "at": "suprarenale",
+    "sec": "suprarenale",
+    "t": "match",
+    "q": "Potrivește boala cu cauza ei.",
+    "pairs": [
+     [
+      "boala Cushing",
+      "prea mult cortizol"
+     ],
+     [
+      "boala Addison",
+      "prea puțini hormoni din partea externă a suprarenalelor"
+     ]
+    ],
+    "e": "Cushing = exces de cortizol (tensiune mare, obezitate); Addison = deficit (deshidratare, tensiune mică, ten închis)."
+   },
+   {
+    "id": "ge-m9",
+    "at": "pancreas",
+    "sec": "pancreas",
+    "t": "mcq",
+    "q": "Ce hormon eliberează pancreasul după ce ai mâncat o prăjitură?",
+    "o": [
+     "Glucagon",
+     "Insulină",
+     "Adrenalină"
+    ],
+    "a": 1,
+    "e": "După masă glicemia crește, iar insulina o scade la loc. Glucagonul face invers, când n-ai mâncat de mult."
+   },
+   {
+    "id": "ge-m10",
+    "at": "pancreas",
+    "sec": "pancreas",
+    "t": "num",
+    "q": "Pancreasul are cam 98% secreție exocrină. Cam ce procent din el este endocrin?",
+    "a": 2,
+    "e": "Restul de aproximativ 2% sunt grupurile de celule care fac insulină și glucagon."
+   },
+   {
+    "id": "ge-1",
+    "at": "final",
+    "sec": "tiroida",
+    "t": "mcq",
+    "q": "Hipersecreția tiroidiană provoacă:",
+    "o": [
+     "obezitate",
+     "scădere în greutate",
+     "mixedem",
+     "reducerea metabolismului"
+    ],
+    "a": 1,
+    "e": "Prea mult hormon tiroidian grăbește metabolismul: slăbire, inimă rapidă, căldură, nervozitate (boala Basedow–Graves)."
+   },
+   {
+    "id": "ge-2",
+    "at": "final",
+    "sec": "hipofiza",
+    "t": "mcq",
+    "q": "Setea exagerată și eliminarea unei cantități mari de urină diluată sunt simptome pentru:",
+    "o": [
+     "gigantism",
+     "nanism tiroidian",
+     "diabet insipid",
+     "nanism hipofizar"
+    ],
+    "a": 2,
+    "e": "Lipsa vasopresinei face ca rinichii să nu rețină apa: urină multă, diluată, și sete mare."
+   },
+   {
+    "id": "ge-3",
+    "at": "final",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Asociază disfuncția cu cauza ei.",
+    "pairs": [
+     [
+      "diabet insipid",
+      "insuficiență de vasopresină"
+     ],
+     [
+      "acromegalie",
+      "exces de hormon de creștere"
+     ],
+     [
+      "gușă exoftalmică",
+      "exces de hormoni tiroidieni"
+     ],
+     [
+      "mixedem",
+      "insuficiență de hormoni tiroidieni"
+     ]
+    ],
+    "e": "Tabelul din lecție: hipofiza/hipotalamusul (diabet insipid, acromegalie) și tiroida (Basedow–Graves la exces, mixedem la deficit)."
+   },
+   {
+    "id": "ge-4",
+    "at": "final",
+    "sec": "hipofiza",
+    "t": "tf",
+    "q": "Hormonul vasopresină este produs de hipofiză.",
+    "a": false,
+    "e": "Vasopresina e produsă de hipotalamus; hipofiza o depozitează și o eliberează în sânge."
+   },
+   {
+    "id": "ge-5",
+    "at": "final",
+    "sec": "tiroida",
+    "t": "tf",
+    "q": "Tiroida se află în spatele traheii.",
+    "a": false,
+    "e": "Tiroida e în fața traheii, la baza laringelui, sub cartilajul tiroid."
+   },
+   {
+    "id": "ge-6",
+    "at": "final",
+    "sec": "suprarenale",
+    "t": "tf",
+    "q": "Glandele suprarenale secretă hormoni cu rol în adaptarea organismului la stres.",
+    "a": true,
+    "e": "Cortizolul (stresul zilnic) și adrenalina (urgențe, „luptă sau fugi”) vin din suprarenale."
+   },
+   {
+    "id": "ge-7",
+    "at": "final",
+    "sec": "glande",
+    "t": "mcq",
+    "q": "Care dintre următoarele este o glandă mixtă?",
+    "o": [
+     "tiroida",
+     "pancreasul",
+     "hipofiza",
+     "glanda salivară"
+    ],
+    "a": 1,
+    "e": "Pancreasul face suc digestiv (exocrin, prin canale) și insulină și glucagon (endocrin, în sânge)."
+   },
+   {
+    "id": "ge-8",
+    "at": "final",
+    "sec": "pancreas",
+    "t": "mcq",
+    "q": "Diabetul zaharat apare când:",
+    "o": [
+     "scade secreția de insulină",
+     "crește secreția de insulină",
+     "scade secreția de vasopresină",
+     "crește secreția de glucagon"
+    ],
+    "a": 0,
+    "e": "După manual, diabetul zaharat apare la scăderea secreției de insulină: glicemie mare, glucoză în urină, sete, oboseală."
+   },
+   {
+    "id": "ge-9",
+    "at": "final",
+    "sec": "tiroida",
+    "t": "num",
+    "q": "Câte glande paratiroide se află pe spatele tiroidei?",
+    "a": 4,
+    "e": "Patru paratiroide (două perechi); hormonul lor eliberează calciu din oase."
+   }
+  ]
+ },
  "gustul": {
   "title": "Limba și simțul gustului",
   "subject": "Biologie",

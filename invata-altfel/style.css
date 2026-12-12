@@ -54,6 +54,7 @@ figcaption{font-size:14px;color:var(--mute);margin-top:6px}
 table{border-collapse:collapse;width:100%;font-size:15px;margin:1em 0}
 th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
 th{font-weight:600}
+@media(max-width:640px){main table{display:block;overflow-x:auto;font-size:14px}}
 details{background:var(--soft);border-radius:8px;padding:12px 16px;margin:1em 0}
 summary{cursor:pointer;font-weight:600;color:var(--acc);min-height:28px}
 ol.sum li,ul.err li{margin-bottom:.5em}

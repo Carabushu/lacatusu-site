@@ -1,0 +1,84 @@
+<div class="lab" id="lab-glicemie">
+<h3>Laborator: pancreasul și glicemia</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Tu ești pancreasul</button></div>
+<div class="grid">
+<svg viewBox="0 0 320 300" role="img" aria-label="Termometrul glicemiei, de la 0 la 2 grame de glucoză la litru de sânge, cu zona normală marcată">
+<rect x="70" y="20" width="60" height="250" rx="10" fill="#fff" stroke="#888" stroke-width="2"/>
+<rect x="70" y="145" width="60" height="25" fill="#b7e4c7"/>
+<rect class="lvl" x="74" y="157" width="52" height="111" rx="6" fill="#c1121f"/>
+<g font-size="13" fill="#555c6b" text-anchor="end"><text x="64" y="24">2,0</text><text x="64" y="86">1,5</text><text x="64" y="149">1,0</text><text x="64" y="174">0,8</text><text x="64" y="211">0,5</text><text x="64" y="273">0</text></g>
+<text x="100" y="292" font-size="12" fill="#555c6b" text-anchor="middle">g glucoză / l sânge</text>
+<text x="136" y="162" font-size="12" fill="#1d7a3a">← normal (manual)</text>
+<text class="val" x="230" y="60" font-size="34" font-weight="700" fill="#c1121f" text-anchor="middle">0,9</text>
+<text x="230" y="80" font-size="12" fill="#555c6b" text-anchor="middle">glicemia (g/l)</text>
+<path d="M190 200 C200 186 230 192 250 192 C270 192 290 186 294 198 C298 210 276 212 254 212 C230 212 210 218 198 214 C188 212 186 206 190 200Z" fill="#2a9d8f"/>
+<text x="242" y="234" font-size="12" fill="#555c6b" text-anchor="middle">pancreas</text>
+<text class="horm" x="242" y="262" font-size="15" font-weight="700" fill="#2a9d8f" text-anchor="middle"></text>
+</svg>
+<div>
+<div class="ctrls" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px">
+<button data-e="masa">🍞 Mănânci o masă</button>
+<button data-e="post">🏃 Faci sport / nu mănânci ore întregi</button>
+<button data-e="diab" aria-pressed="false">Simulează diabet (fără insulină)</button>
+</div>
+<div class="joc-ctrls" style="display:none;flex-wrap:wrap;gap:8px;margin-bottom:10px">
+<button data-h="ins">Eliberează insulină</button>
+<button data-h="glu">Eliberează glucagon</button>
+</div>
+<div class="out" aria-live="polite">Glicemia e <b>0,9 g/l</b>, în zona normală. Alege ce se întâmplă cu corpul.</div>
+</div>
+</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Model simplificat: în corp, glicemia urcă și coboară treptat, în zeci de minute, iar valorile exacte diferă de la om la om.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-glicemie'), out = lab.querySelector('.out');
+const lvl = lab.querySelector('.lvl'), val = lab.querySelector('.val'), horm = lab.querySelector('.horm');
+const ctrls = lab.querySelector('.ctrls'), joc = lab.querySelector('.joc-ctrls'), dBtn = lab.querySelector('[data-e=diab]');
+let g = 0.9, diab = false, busy = false, mode = 'ex', round = 0, score = 0, need = '';
+const fmt = x => x.toFixed(1).replace('.', ',');
+const draw = () => { const h = Math.max(0, Math.min(2, g)) / 2 * 246; lvl.setAttribute('y', 268 - h); lvl.setAttribute('height', h);
+  val.textContent = fmt(g); const okz = g >= 0.8 && g <= 1.0; val.setAttribute('fill', okz ? '#1d7a3a' : '#c1121f'); };
+const glide = (to, done) => { const step = () => { const d = to - g; if (Math.abs(d) < 0.02) { g = to; draw(); done && done(); return; }
+  g += d * 0.25; draw(); setTimeout(step, 120); }; step(); };
+const event = e => {
+  if (busy) return; busy = true; horm.textContent = '';
+  if (e === 'masa') {
+    out.innerHTML = 'Digeri mâncarea: glucoza trece din intestin în sânge și glicemia <b>crește</b>.';
+    glide(1.6, () => setTimeout(() => {
+      if (diab) { horm.textContent = 'insulină: lipsă'; out.innerHTML = 'Fără insulină, glucoza <b>rămâne în sânge</b>: glicemie mare, glucoză în urină, sete exagerată, oboseală. Așa arată <b>diabetul zaharat</b> netratat.'; busy = false; return; }
+      horm.textContent = 'INSULINĂ ↓'; out.innerHTML = 'Pancreasul simte glicemia mare și eliberează <b>insulină</b>. Celulele iau glucoza, iar ficatul și mușchii o depozitează. Glicemia <b>scade</b> înapoi spre normal.';
+      glide(0.9, () => { busy = false; }); }, 700));
+  } else {
+    out.innerHTML = 'Mușchii consumă glucoză și nu vine alta din mâncare: glicemia <b>scade</b>.';
+    glide(0.6, () => setTimeout(() => {
+      horm.textContent = 'GLUCAGON ↑'; out.innerHTML = 'Pancreasul simte glicemia mică și eliberează <b>glucagon</b>. Ficatul scoate glucoză din rezervă în sânge. Glicemia <b>crește</b> înapoi spre normal.';
+      glide(0.9, () => { busy = false; }); }, 700));
+  }
+};
+const next = () => {
+  if (round >= 6) { out.innerHTML = `<b>Gata! Ai ținut glicemia în echilibru de ${score} ori din 6.</b> Apasă din nou „Tu ești pancreasul” pentru o rundă nouă.`; horm.textContent = ''; return; }
+  round++; const up = Math.random() < 0.5; need = up ? 'ins' : 'glu'; horm.textContent = '';
+  out.innerHTML = `<b>Runda ${round} din 6:</b> ` + (up ? ['Ai mâncat o farfurie de paste.', 'Ai băut un suc dulce.', 'Ai mâncat o prăjitură.'] : ['Ai alergat la ora de sport.', 'N-ai mai mâncat de 5 ore.', 'Ai înotat o oră.'])[Math.floor(Math.random() * 3)] + ' Ce hormon eliberezi?';
+  busy = true; glide(up ? 1.5 : 0.6, () => { busy = false; });
+};
+const answer = h => {
+  if (busy || !need) return; busy = true; const ok = h === need; need = '';
+  horm.textContent = h === 'ins' ? 'INSULINĂ ↓' : 'GLUCAGON ↑';
+  if (ok) { score++; out.innerHTML = '<span style="color:var(--good)">✔ Bine!</span> ' + (h === 'ins' ? 'Insulina scade glicemia.' : 'Glucagonul crește glicemia.'); glide(0.9, () => setTimeout(() => { busy = false; next(); }, 900)); }
+  else { out.innerHTML = '<span style="color:var(--bad)">✘ Invers!</span> ' + (h === 'ins' ? 'Insulina scade glicemia, care era deja mică: ar ajunge periculos de jos.' : 'Glucagonul crește glicemia, care era deja mare.'); glide(h === 'ins' ? 0.4 : 1.9, () => setTimeout(() => { glide(0.9, () => { busy = false; next(); }); }, 1400)); }
+};
+ctrls.querySelectorAll('[data-e]').forEach(b => b.addEventListener('click', () => {
+  if (b.dataset.e === 'diab') { diab = !diab; b.setAttribute('aria-pressed', diab); out.innerHTML = diab ? 'Mod <b>diabet</b>: pancreasul nu mai face insulină. Apasă „Mănânci o masă”.' : 'Pancreas <b>sănătos</b> din nou.'; return; }
+  event(b.dataset.e); }));
+joc.querySelectorAll('[data-h]').forEach(b => b.addEventListener('click', () => answer(b.dataset.h)));
+lab.querySelectorAll('.tabs button').forEach(b => b.addEventListener('click', () => {
+  mode = b.dataset.m; lab.querySelectorAll('.tabs button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  ctrls.style.display = mode === 'ex' ? 'flex' : 'none'; joc.style.display = mode === 'joc' ? 'flex' : 'none';
+  g = 0.9; draw(); horm.textContent = ''; busy = false; need = '';
+  if (mode === 'joc') { round = 0; score = 0; diab = false; dBtn.setAttribute('aria-pressed', false); next(); }
+  else out.innerHTML = 'Glicemia e <b>0,9 g/l</b>, în zona normală. Alege ce se întâmplă cu corpul.';
+}));
+draw();
+}
+</script>

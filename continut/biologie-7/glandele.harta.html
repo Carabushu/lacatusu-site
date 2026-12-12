@@ -1,0 +1,87 @@
+<div class="lab" id="lab-harta">
+<h3>Laborator: harta glandelor endocrine</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Găsește glanda</button></div>
+<div class="grid">
+<svg viewBox="0 0 300 470" role="group" aria-label="Silueta corpului omenesc cu glandele endocrine; fiecare glandă se poate atinge">
+<g fill="#fde2e4" stroke="#c1121f" stroke-width="2">
+<circle cx="150" cy="62" r="44"/>
+<path d="M132 102 L132 128 L168 128 L168 102"/>
+<path d="M92 140 C110 128 190 128 208 140 L238 260 L220 266 L196 180 L200 330 C200 360 190 380 182 400 L182 460 L160 460 L152 380 L148 380 L140 460 L118 460 L118 400 C110 380 100 360 100 330 L104 180 L80 266 L62 260 Z"/>
+</g>
+<path d="M120 40 C130 25 170 25 180 40 C188 52 186 70 176 78 C165 84 135 84 124 78 C114 70 112 52 120 40Z" fill="#f6c3c9" stroke="#d9848f" stroke-width="1.5"/>
+<g class="zone" data-z="hip" tabindex="0" role="button" aria-label="hipofiza"><circle cx="150" cy="78" r="22" fill="transparent"/><circle cx="150" cy="78" r="6" fill="#7b2cbf"/></g>
+<g class="zone" data-z="tir" tabindex="0" role="button" aria-label="tiroida"><rect x="122" y="104" width="56" height="34" fill="transparent"/><path d="M150 122 C142 108 128 108 128 122 C128 134 142 136 150 126 C158 136 172 134 172 122 C172 108 158 108 150 122Z" fill="#e85d04"/></g>
+<g class="zone" data-z="tim" tabindex="0" role="button" aria-label="timusul"><rect x="128" y="146" width="44" height="40" fill="transparent"/><path d="M150 152 C138 152 136 176 146 180 L150 172 L154 180 C164 176 162 152 150 152Z" fill="#adb5bd"/></g>
+<g fill="#d4a5a5" stroke="#9d4b4b" stroke-width="1.5"><path d="M112 252 C100 254 100 290 114 292 C124 292 126 282 120 272 C126 262 124 250 112 252Z"/><path d="M188 252 C200 254 200 290 186 292 C176 292 174 282 180 272 C174 262 176 250 188 252Z"/></g>
+<g class="zone" data-z="sup" tabindex="0" role="button" aria-label="glandele suprarenale"><rect x="94" y="222" width="112" height="34" fill="transparent"/><path d="M104 252 L113 234 L124 252Z M176 252 L187 234 L196 252Z" fill="#ffb703" stroke="#b07d00" stroke-width="1.5"/></g>
+<g class="zone" data-z="pan" tabindex="0" role="button" aria-label="pancreasul"><rect x="118" y="290" width="84" height="36" fill="transparent"/><path d="M124 306 C130 296 150 300 168 300 C182 300 196 296 198 304 C200 312 186 314 170 314 C150 314 136 318 128 316 C122 314 120 310 124 306Z" fill="#2a9d8f"/></g>
+<g class="zone" data-z="sex" tabindex="0" role="button" aria-label="glandele sexuale"><rect x="116" y="340" width="68" height="40" fill="transparent"/><ellipse cx="134" cy="360" rx="9" ry="7" fill="#577590"/><ellipse cx="166" cy="360" rx="9" ry="7" fill="#577590"/></g>
+<text x="6" y="16" font-size="11" fill="#555c6b">Desen simplificat, nu la scară.</text>
+</svg>
+<div>
+<div class="out" aria-live="polite"><b>Atinge o glandă colorată</b> ca să afli unde se află, ce hormoni produce și ce se întâmplă când produce prea puțin sau prea mult.</div>
+<p class="joc-scor" style="font-size:15px;margin-top:8px" hidden></p>
+</div>
+</div>
+</div>
+<script>
+{
+const G = {
+ hip: ['Hipofiza (glanda pituitară)', 'La baza encefalului, în cutia craniană. Cât un bob de mazăre. E condusă de hipotalamus.',
+  'Hormonul de creștere; hormoni care comandă tiroida, suprarenalele și glandele sexuale. Depozitează vasopresina și oxitocina făcute de hipotalamus.',
+  'Hormon de creștere prea puțin la copil: nanism hipofizar. Vasopresină prea puțină: diabet insipid.',
+  'Hormon de creștere prea mult: gigantism (copil), acromegalie (adult).'],
+ tir: ['Tiroida', 'La baza gâtului, în fața traheii, sub cartilajul tiroid („mărul lui Adam”). Are formă de fluture.',
+  'Hormonii tiroidieni (au nevoie de iod): grăbesc metabolismul și producerea de căldură, ajută creierul copilului să se dezvolte. Pe spatele ei: 4 paratiroide (calciul).',
+  'La copil: nanism tiroidian cu cretinism. La adult: mixedem. Poate apărea gușa.',
+  'Boala Basedow–Graves: gușă, ochi proeminenți (exoftalmie), slăbire, inimă rapidă, nervozitate.'],
+ tim: ['Timusul', 'În piept, în spatele sternului, deasupra inimii.',
+  'Ajută la „instruirea” unor celule ale apărării (limfocitele T). Manualul îl pomenește doar ca altă glandă endocrină.',
+  'Se micșorează (involuează) după pubertate.', 'Nu se cere la test.'],
+ sup: ['Glandele suprarenale (o pereche)', 'Deasupra rinichilor, ca niște „căciulițe” triunghiulare.',
+  'Cortizol (stres zilnic, arderea grăsimilor și proteinelor, tensiunea, glucoza din ficat) și adrenalină („luptă sau fugi”).',
+  'Cortizol prea puțin: boala Addison (deshidratare, tensiune mică, ten închis).',
+  'Cortizol prea mult: boala Cushing (tensiune mare, glicemie mare, obezitate).'],
+ pan: ['Pancreasul (glandă mixtă)', 'În abdomen, în spatele stomacului, între duoden și splină.',
+  '98% suc digestiv (exocrin, prin canale spre duoden). 2% hormoni în sânge: insulina (scade glicemia) și glucagonul (o crește).',
+  'Insulină prea puțină: diabet zaharat.', 'Insulină prea multă: glicemie prea mică (neliniște, tremur, transpirații).'],
+ sex: ['Glandele sexuale (ovare sau testicule)', 'În bazin. Desenul arată doar locul lor aproximativ.',
+  'Glande mixte: produc celule sexuale și hormoni sexuali.', 'Se studiază la capitolul Reproducere.', '']
+};
+const C = [
+ ['Găsește glanda de mărimea unui bob de mazăre, „dirijorul” celorlalte.', 'hip'],
+ ['Găsește glanda care are nevoie de iod.', 'tir'],
+ ['Găsește glandele care secretă adrenalină.', 'sup'],
+ ['Găsește glanda care produce insulină și glucagon.', 'pan'],
+ ['Acromegalia vine de la prea mult hormon de creștere. Ce glandă îl face?', 'hip'],
+ ['Mixedemul apare când e prea puțin hormon de la…', 'tir'],
+ ['Boala Addison înseamnă prea puțin cortizol. De unde vine cortizolul?', 'sup'],
+ ['Diabetul zaharat: ce glandă nu mai face destulă insulină?', 'pan'],
+ ['Pe spatele ei stau patru glande mici, paratiroidele. Care e ea?', 'tir'],
+ ['Diabetul insipid: vasopresina e depozitată și eliberată de…', 'hip']
+];
+const lab = document.getElementById('lab-harta'), out = lab.querySelector('.out'), sc = lab.querySelector('.joc-scor');
+let mode = 'ex', list = [], k = 0, ok = 0;
+const show = z => { const g = G[z];
+  out.innerHTML = `<b>${g[0]}</b><br><i>Unde:</i> ${g[1]}<br><i>Hormoni și rol:</i> ${g[2]}` + (g[3] ? `<br><i>Prea puțin:</i> ${g[3]}` : '') + (g[4] ? `<br><i>Prea mult:</i> ${g[4]}` : ''); };
+const ask = () => { if (k >= list.length) { out.innerHTML = `<b>Gata! Ai găsit ${ok} din ${list.length} din prima încercare.</b> Apasă din nou „Găsește glanda” pentru o rundă nouă.`; return; }
+  out.innerHTML = `<b>Provocarea ${k + 1} din ${list.length}:</b> ${list[k][0]}`; };
+let first = true;
+const pick = z => {
+  if (mode === 'ex') return show(z);
+  if (k >= list.length) return;
+  if (z === list[k][1]) { if (first) ok++; out.innerHTML = `<span style="color:var(--good)">✔ Corect: ${G[z][0]}.</span>`; k++; first = true; sc.textContent = `Corecte din prima: ${ok}`; setTimeout(ask, 1300); }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Asta e ${G[z][0].toLowerCase()}.</span> Mai încearcă: ${list[k][0]}`; }
+};
+lab.querySelectorAll('.zone').forEach(el => {
+  el.addEventListener('click', () => pick(el.dataset.z));
+  el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(el.dataset.z); } });
+});
+lab.querySelectorAll('.tabs button').forEach(b => b.addEventListener('click', () => {
+  mode = b.dataset.m;
+  lab.querySelectorAll('.tabs button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (mode === 'joc') { list = C.map(v => [Math.random(), v]).sort((a, c) => a[0] - c[0]).map(v => v[1]).slice(0, 6); k = 0; ok = 0; first = true; sc.hidden = false; sc.textContent = 'Corecte din prima: 0'; ask(); }
+  else { sc.hidden = true; out.innerHTML = '<b>Atinge o glandă colorată</b> ca să afli unde se află, ce hormoni produce și ce se întâmplă când produce prea puțin sau prea mult.'; }
+}));
+}
+</script>
