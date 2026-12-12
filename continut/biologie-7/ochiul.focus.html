@@ -1,0 +1,87 @@
+<div class="lab" id="lab-focus">
+<h3>Laborator: acomodarea, miopia și hipermetropia</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocări</button></div>
+<svg style="max-width:560px;margin:0 auto" viewBox="0 0 400 238" role="img" aria-label="Ochi văzut din lateral; razele de la o lampă trec prin cristalin și se strâng pe retină, în fața ei sau în spatele ei">
+<line x1="0" y1="110" x2="400" y2="110" stroke="#ccc" stroke-dasharray="3 5"/>
+<ellipse class="glob" cx="219" cy="110" rx="101" ry="82" fill="#eef6fb" stroke="#999" stroke-width="2"/>
+<path class="ret" d="" fill="none" stroke="#e76f51" stroke-width="5"/>
+<g class="raze" fill="none" stroke="#e0a100" stroke-width="2"></g>
+<ellipse class="crist" cx="150" cy="110" rx="8" ry="40" fill="#fff4cc" stroke="#d4a017" stroke-width="2"/>
+<path class="ochel" d="" fill="#cfe8ff" stroke="#3a7bd5" stroke-width="2"/>
+<circle class="pata" cx="320" cy="110" r="3" fill="#c1121f"/>
+<g class="lampa"><circle cx="0" cy="110" r="7" fill="#ffd166" stroke="#b07d00" stroke-width="2"/><path d="M-12 110 h-5 M12 110 h5 M0 98 v-5 M0 122 v5" stroke="#b07d00" stroke-width="2"/></g>
+<text x="4" y="216" font-size="12" fill="#555c6b">Desen simplificat: distanțele nu sunt la scară,</text><text x="4" y="232" font-size="12" fill="#555c6b">iar diferențele de lungime a ochiului sunt exagerate.</text>
+</svg>
+<div class="tabs ochi"><button data-o="n" aria-pressed="true">Ochi normal</button><button data-o="m" aria-pressed="false">Ochi miop</button><button data-o="h" aria-pressed="false">Ochi hipermetrop</button></div>
+<div class="tabs lent"><button data-g="0" aria-pressed="true">Fără ochelari</button><button data-g="-2.5" aria-pressed="false">Lentile divergente</button><button data-g="2.5" aria-pressed="false">Lentile convergente</button></div>
+<label style="display:block;font-size:15px;margin:6px 0">Distanța până la lampă: <b class="dist"></b><input class="u" type="range" min="0" max="100" value="100" style="width:100%;min-height:44px" aria-label="Distanța până la lampă"></label>
+<div class="out" aria-live="polite"></div>
+<p class="joc" style="margin:8px 0 0" hidden><button class="verif">Verifică</button> <span class="scor" style="font-size:15px"></span></p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-focus'), q = s => lab.querySelector(s);
+const out = q('.out'), slider = q('.u');
+const RET = { n: 60, m: 57.5, h: 62.5 }, NUME = { n: 'normal', m: 'miop', h: 'hipermetrop' };
+let eye = 'n', G = 0, mode = 'ex', task = 0, ok = 0;
+const T = [
+ ['n', 'Ochi normal: adu lampa cât mai aproape, dar să rămână clară. Așa găsești <b>punctul proximum</b>.', s => s.clar && s.u <= 0.2],
+ ['m', 'Ochi miop, fără ochelari: găsește cea mai mare distanță la care lampa se vede încă clar.', s => s.clar && s.u >= 0.3 && s.G === 0],
+ ['m', 'Ochi miop: pune lampa la 6 m sau mai departe și alege ochelarii care o fac clară.', s => s.clar && s.u >= 6 && s.G < 0],
+ ['h', 'Ochi hipermetrop: pune lampa la 20–25 cm (cât ții o carte) și alege ochelarii care o fac clară.', s => s.clar && s.u >= 0.17 && s.u <= 0.25 && s.G > 0]
+];
+const press = (sel, attr, val) => lab.querySelectorAll(sel + ' button').forEach(b => b.setAttribute('aria-pressed', b.dataset[attr] === String(val)));
+const state = () => {
+  const u = Math.pow(10, -1 + 2 * slider.value / 100), vr = 1 / RET[eye];
+  const need = RET[eye] + 1 / u - G;            // puterea de care ar avea nevoie cristalinul
+  const P = Math.min(66, Math.max(60, need));     // cristalinul poate merge de la 60 la 66 dioptrii
+  const v = 1 / (P + G - 1 / u);
+  return { u, G, P, clar: Math.abs(need - P) < 0.05, v, vr };
+};
+const draw = () => {
+  const s = state(), K = 40000;                   // pixeli pe metru, pentru diferențele din ochi (exagerat)
+  const xr = 320 + (s.vr - 1 / 60) * K, xf = Math.min(395, 320 + (s.v - 1 / 60) * K);
+  q('.glob').setAttribute('cx', (118 + xr) / 2); q('.glob').setAttribute('rx', (xr - 118) / 2);
+  q('.ret').setAttribute('d', `M${xr - 18} 52 Q${xr + 6} 110 ${xr - 18} 168`);
+  const xo = 110 - (Math.log10(s.u) + 1) / 2 * 100 + 10;
+  q('.lampa').setAttribute('transform', `translate(${xo} 0)`);
+  let r = '';
+  [70, 110, 150].forEach(y => {
+    const yr = 110 + (y - 110) * (xf - xr) / (xf - 150);
+    r += `<path d="M${xo} 110 L150 ${y} L${xr - 4} ${yr.toFixed(1)}"/>`;
+  });
+  q('.raze').innerHTML = r;
+  const spot = Math.max(3, Math.abs(40 * (xf - xr) / (xf - 150)));
+  q('.pata').setAttribute('cx', xr - 4); q('.pata').setAttribute('r', Math.min(spot, 30).toFixed(1));
+  q('.pata').setAttribute('opacity', s.clar ? 1 : .45);
+  q('.crist').setAttribute('rx', (7 + (s.P - 60) * 1.6).toFixed(1));
+  q('.ochel').setAttribute('d', G < 0 ? 'M88 64 L104 64 Q96 110 104 156 L88 156 Q96 110 88 64Z' : G > 0 ? 'M96 64 Q108 110 96 156 Q84 110 96 64Z' : '');
+  q('.dist').textContent = s.u >= 6 ? `${s.u.toFixed(1).replace('.', ',')} m (de la 6 m e practic „la infinit”)` : s.u >= 1 ? `${s.u.toFixed(1).replace('.', ',')} m` : `${Math.round(s.u * 100)} cm`;
+  const crist = s.P < 60.1 ? 'relaxat (aplatizat)' : s.P > 65.9 ? 'bombat la maximum' : 'bombat';
+  const unde = s.clar ? '<span style="color:var(--good)">✔ Imagine clară: razele se strâng exact pe retină.</span>'
+    : s.v < s.vr ? '<span style="color:var(--bad)">✘ Încețoșat: razele se strâng <b>în fața</b> retinei.</span>'
+    : '<span style="color:var(--bad)">✘ Încețoșat: razele s-ar strânge <b>în spatele</b> retinei.</span>';
+  const intro = mode === 'joc' ? `<b>Provocarea ${task + 1} din ${T.length}:</b> ${T[task][0] ? T[task][1] : ''}<br>` : '';
+  out.innerHTML = `${intro}Ochi ${NUME[eye]}${G ? (G < 0 ? ', cu lentile divergente' : ', cu lentile convergente') : ''}. Cristalinul: <b>${crist}</b>.<br>${unde}`;
+  return s;
+};
+lab.querySelectorAll('.ochi button').forEach(b => b.addEventListener('click', () => { if (mode === 'joc') return; eye = b.dataset.o; press('.ochi', 'o', eye); draw(); }));
+lab.querySelectorAll('.lent button').forEach(b => b.addEventListener('click', () => { G = +b.dataset.g; press('.lent', 'g', b.dataset.g); draw(); }));
+slider.addEventListener('input', draw);
+const start = i => { task = i; eye = T[i][0]; press('.ochi', 'o', eye); G = 0; press('.lent', 'g', '0'); slider.value = 50; draw(); };
+q('.verif').addEventListener('click', () => {
+  if (task >= T.length) return;
+  if (T[task][2](state())) {
+    ok++; q('.scor').textContent = `Rezolvate: ${ok} din ${T.length}`;
+    if (task + 1 < T.length) { out.innerHTML = '<span style="color:var(--good)">✔ Corect!</span> Urmează provocarea următoare.'; setTimeout(() => start(task + 1), 1400); }
+    else { task = T.length; out.innerHTML = '<b>Bravo, ai rezolvat toate provocările!</b> Miopul vede clar doar aproape și poartă lentile divergente; hipermetropul nu vede clar aproape și poartă lentile convergente.'; }
+  } else out.innerHTML += '<br><b>Nu încă.</b> Mută lampa sau schimbă ochelarii și verifică din nou.';
+});
+lab.querySelectorAll('.mod button').forEach(b => b.addEventListener('click', () => {
+  mode = b.dataset.m; press('.mod', 'm', mode); q('.joc').hidden = mode !== 'joc';
+  lab.querySelectorAll('.ochi button').forEach(x => x.disabled = mode === 'joc');
+  if (mode === 'joc') { ok = 0; q('.scor').textContent = `Rezolvate: 0 din ${T.length}`; start(0); } else draw();
+}));
+draw();
+}
+</script>

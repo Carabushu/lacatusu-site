@@ -454,6 +454,274 @@ window.BANK = {
    }
   ]
  },
+ "ochiul": {
+  "title": "Ochiul și simțul văzului la om",
+  "subject": "Biologie",
+  "url": "biologie-7/ochiul.html",
+  "q": [
+   {
+    "id": "oc-m1",
+    "at": "globul",
+    "sec": "globul",
+    "t": "mcq",
+    "q": "Care tunică a globului ocular conține celulele fotoreceptoare?",
+    "o": [
+     "Tunica externă (sclerotica)",
+     "Tunica medie (coroida)",
+     "Tunica internă (retina)"
+    ],
+    "a": 2,
+    "e": "Retina, tunica internă, e de natură nervoasă și conține conurile și bastonașele."
+   },
+   {
+    "id": "oc-m2",
+    "at": "globul",
+    "sec": "globul",
+    "t": "tf",
+    "q": "La lumină puternică se contractă mușchii circulari ai irisului, iar pupila se micșorează.",
+    "a": true,
+    "e": "Mușchii circulari strâng pupila la lumină; la întuneric se contractă cei radiari și pupila se mărește."
+   },
+   {
+    "id": "oc-m3",
+    "at": "retina",
+    "sec": "retina",
+    "t": "match",
+    "q": "Potrivește celula cu rolul ei.",
+    "pairs": [
+     [
+      "celule cu bastonașe",
+      "vederea nocturnă, rodopsină"
+     ],
+     [
+      "celule cu conuri",
+      "vederea diurnă și în culori, iodopsină"
+     ]
+    ],
+    "e": "Bastonașele lucrează la lumină slabă; conurile, la lumină puternică și pentru culori."
+   },
+   {
+    "id": "oc-m4",
+    "at": "retina",
+    "sec": "retina",
+    "t": "tf",
+    "q": "Pata oarbă este locul unde se formează imaginea cea mai clară.",
+    "a": false,
+    "e": "Pata oarbă n-are fotoreceptori. Imaginea cea mai clară se formează în pata galbenă, în fovea centralis."
+   },
+   {
+    "id": "oc-m5",
+    "at": "anexe",
+    "sec": "anexe",
+    "t": "num",
+    "q": "Câți mușchi externi are fiecare glob ocular?",
+    "a": 6,
+    "e": "Patru mușchi drepți (superior, inferior, intern, extern) și doi oblici (superior, inferior)."
+   },
+   {
+    "id": "oc-m6",
+    "at": "anexe",
+    "sec": "anexe",
+    "t": "mcq",
+    "q": "Ce substanță din lacrimi distruge bacteriile?",
+    "o": [
+     "Rodopsina",
+     "Lizozima",
+     "Melanina"
+    ],
+    "a": 1,
+    "e": "Lizozima dă lacrimilor rolul bactericid."
+   },
+   {
+    "id": "oc-m7",
+    "at": "functii",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "Cum este imaginea formată pe retină?",
+    "o": [
+     "Reală, dreaptă, mai mare",
+     "Reală, răsturnată, mai mică",
+     "Virtuală, răsturnată, de aceeași mărime"
+    ],
+    "a": 1,
+    "e": "Mediile transparente refractă lumina și formează pe pata galbenă o imagine reală, răsturnată și mai mică."
+   },
+   {
+    "id": "oc-m8",
+    "at": "functii",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "Unde se formează senzația de văz?",
+    "o": [
+     "În retină",
+     "În nervul optic",
+     "În aria vizuală din lobul occipital"
+    ],
+    "a": 2,
+    "e": "Retina face impulsul nervos, nervul optic îl conduce, iar senzația apare în aria vizuală din lobul occipital."
+   },
+   {
+    "id": "oc-m9",
+    "at": "functii",
+    "sec": "functii",
+    "t": "tf",
+    "q": "Când privești un obiect apropiat, cristalinul se bombează.",
+    "a": true,
+    "e": "Pentru aproape cristalinul se bombează, pentru departe se aplatizează: asta e acomodarea."
+   },
+   {
+    "id": "oc-m10",
+    "at": "functii",
+    "sec": "functii",
+    "t": "match",
+    "q": "Potrivește defectul de vedere cu corectarea lui.",
+    "pairs": [
+     [
+      "miopie",
+      "lentile divergente (biconcave)"
+     ],
+     [
+      "hipermetropie",
+      "lentile convergente (biconvexe)"
+     ]
+    ],
+    "e": "La miop imaginea cade în fața retinei; la hipermetrop, în spatele ei."
+   },
+   {
+    "id": "oc-m11",
+    "at": "vederea",
+    "sec": "vederea",
+    "t": "mcq",
+    "q": "Pentru ce culoare este câmpul vizual cel mai larg?",
+    "o": [
+     "Verde",
+     "Roșu",
+     "Alb"
+    ],
+    "a": 2,
+    "e": "Câmpul vizual e cel mai larg pentru alb, apoi se îngustează: albastru, roșu, verde."
+   },
+   {
+    "id": "oc-m12",
+    "at": "igiena",
+    "sec": "igiena",
+    "t": "tf",
+    "q": "Conjunctivita poate avea cauze infecțioase, alergice sau traumatice.",
+    "a": true,
+    "e": "Conjunctivita e inflamarea conjunctivei și are mai multe cauze posibile."
+   },
+   {
+    "id": "oc-1",
+    "at": "final",
+    "sec": "globul",
+    "t": "match",
+    "q": "Asociază partea ochiului cu rolul ei.",
+    "pairs": [
+     [
+      "sclerotica",
+      "apărare, pe ea se prind mușchii externi"
+     ],
+     [
+      "coroida",
+      "hrănește ochiul prin vasele de sânge"
+     ],
+     [
+      "irisul",
+      "reglează diametrul pupilei"
+     ],
+     [
+      "procesele ciliare",
+      "secretă umoarea apoasă"
+     ]
+    ],
+    "e": "Fiecare tunică are rolul ei: externă (apărare), medie (hrănire, irisul și corpul ciliar), internă (recepție)."
+   },
+   {
+    "id": "oc-2",
+    "at": "final",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "Care dintre acestea NU este un mediu transparent al ochiului?",
+    "o": [
+     "Cristalinul",
+     "Corpul vitros",
+     "Coroida",
+     "Umoarea apoasă"
+    ],
+    "a": 2,
+    "e": "Coroida e o tunică brună, cu vase de sânge. Mediile transparente: cornee, umoare apoasă, cristalin, umoare sticloasă."
+   },
+   {
+    "id": "oc-3",
+    "at": "final",
+    "sec": "functii",
+    "t": "num",
+    "q": "La câți metri de ochi se află punctul remotum, după manual?",
+    "a": 6,
+    "e": "De la 6 m încolo ochiul vede clar fără efort de acomodare."
+   },
+   {
+    "id": "oc-4",
+    "at": "final",
+    "sec": "functii",
+    "t": "tf",
+    "q": "Miopul vede bine la distanță, dar nu vede bine de aproape.",
+    "a": false,
+    "e": "Invers: miopul nu vede bine la distanță (imaginea cade în fața retinei). Hipermetropul nu vede bine de aproape."
+   },
+   {
+    "id": "oc-5",
+    "at": "final",
+    "sec": "retina",
+    "t": "mcq",
+    "q": "Unde se află fovea centralis?",
+    "o": [
+     "În centrul petei galbene",
+     "În pata oarbă",
+     "Pe cornee"
+    ],
+    "a": 0,
+    "e": "Fovea centralis e adâncitura din centrul petei galbene, cu foarte multe conuri: aici vezi cel mai clar."
+   },
+   {
+    "id": "oc-6",
+    "at": "final",
+    "sec": "anexe",
+    "t": "mcq",
+    "q": "De ce îți curge nasul când plângi?",
+    "o": [
+     "Lacrimile ajung prin canalul nazolacrimal în fosele nazale",
+     "Glandele lacrimale sunt în nas",
+     "Plânsul irită mucoasa nazală"
+    ],
+    "a": 0,
+    "e": "Lacrimile se adună în unghiul intern al ochiului și trec printr-un canal în fosele nazale."
+   },
+   {
+    "id": "oc-7",
+    "at": "final",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "Cu vârsta, punctul proximum se depărtează. De ce?",
+    "o": [
+     "Retina se subțiază",
+     "Cristalinul devine mai gros și mai puțin elastic",
+     "Pupila nu se mai poate micșora"
+    ],
+    "a": 1,
+    "e": "Cristalinul nu se mai poate bomba destul, așa că omul trebuie să țină obiectele mai departe ca să le vadă clar."
+   },
+   {
+    "id": "oc-8",
+    "at": "final",
+    "sec": "vederea",
+    "t": "tf",
+    "q": "Daltonismul apare când lipsesc unii pigmenți din celulele cu conuri.",
+    "a": true,
+    "e": "Fără unii pigmenți, anumite culori nu se văd sau se confundă. Numele vine de la John Dalton, care avea un astfel de defect."
+   }
+  ]
+ },
  "atomul": {
   "title": "Atom. Element chimic. Simbol chimic",
   "subject": "Chimie",

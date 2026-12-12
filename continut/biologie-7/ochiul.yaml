@@ -1,0 +1,283 @@
+slug: ochiul
+titlu: "Ochiul și simțul văzului la om"
+eticheta: "Biologie · Unitatea 3 · Organele de simț"
+intrebare: "De ce vezi lumea cu susul în jos și totuși nu observi?"
+intro: "Pe retina ta, tot ce privești apare **răsturnat și mai mic**. Afli din ce e făcut ochiul, cum ajunge lumina să devină imagine în creier și de ce unii oameni au nevoie de ochelari."
+durata: cam 35 de minute
+descriere: "Ochiul și simțul văzului, pentru clasa a VII-a: globul ocular, tunicile, mediile transparente, retina, organele anexe, formarea imaginii, acomodarea, miopia, hipermetropia și igiena ochiului, cu laboratoare interactive."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un ochi văzut din lateral: razele de la un copac trec prin cristalin și formează pe retină o imagine răsturnată">
+  <g stroke="#fff" stroke-width="3" fill="rgba(255,255,255,.12)">
+  <circle cx="250" cy="200" r="110"/>
+  </g>
+  <path d="M152 150 Q110 200 152 250" fill="rgba(255,255,255,.25)" stroke="#fff" stroke-width="3"/>
+  <ellipse cx="178" cy="200" rx="13" ry="38" fill="#ffd166" stroke="#fff" stroke-width="2"/>
+  <path d="M166 150 L166 182 M166 218 L166 250" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <g fill="none" stroke="#ffd166" stroke-width="2.5" stroke-dasharray="6 5">
+  <path d="M40 120 L178 190 L352 236"/>
+  <path d="M40 280 L178 210 L352 164"/>
+  </g>
+  <g fill="#fff">
+  <path d="M40 120 L22 170 L58 170 Z"/><path d="M40 160 L16 220 L64 220 Z"/><rect x="34" y="220" width="12" height="60"/>
+  </g>
+  <g fill="#ffd166" transform="translate(352 200) scale(.38) translate(-40 -200)">
+  <g transform="rotate(180 40 200)"><path d="M40 120 L22 170 L58 170 Z"/><path d="M40 160 L16 220 L64 220 Z"/><rect x="34" y="220" width="12" height="60"/></g>
+  </g>
+  <text x="250" y="355" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">imagine răsturnată pe retină</text>
+  </svg>
+ghiceste:
+  intrebare: "Ții un creion la un braț distanță și te uiți la el doar cu ochiul stâng, apoi doar cu cel drept. Creionul pare că „sare” într-o parte. Și totuși, cu ambii ochi deschiși, vezi un singur creion. De ce?"
+  variante: "a) un ochi nu lucrează când îl ai pe celălalt deschis · b) fiecare retină face propria imagine, iar creierul le unește într-una singură · c) cristalinele celor doi ochi se unesc într-o singură lentilă"
+  raspuns: |
+    **b)** Fiecare ochi vede obiectul dintr-un unghi puțin diferit, de aceea creionul „sare”. Impulsurile de la ambele retine ajung în **aria vizuală** din **lobul occipital** al scoarței cerebrale, care le unește într-o **imagine unică**. Asta e **vederea binoculară** și te ajută să apreciezi distanțele.
+toc_extra:
+- [functii, acomodare, Acomodarea]
+sectiuni:
+- id: globul
+  titlu: "Globul ocular: o minge cu trei învelișuri"
+  toc: Globul ocular
+  md: |
+    Vederea te ajută să deosebești **lumina, forma, culoarea și mărimea** obiectelor și să te orientezi în spațiu. Manualul spune că prin ea primești **peste 90%** din informațiile despre mediu. Organul văzului, **ochiul**, este alcătuit din **globul ocular** și **organele anexe**.
+
+    **Globul ocular** e aproape sferic și stă în **orbită**, o cavitate a craniului. În față e acoperit parțial de o membrană subțire, **conjunctiva**. Peretele lui are **trei tunici** (învelișuri), de la exterior spre interior:
+
+    :::cards
+    **Tunica externă** **Sclerotica** (albul ochiului): opacă, alb-sidefie, tare, fibroasă, cu rol de **apărare**; pe ea se prind mușchii externi ai ochiului. În față se continuă cu **corneea**, transparentă.
+    **Tunica medie** În spate, **coroida**: brun-închisă, plină de vase de sânge care **hrănesc** ochiul și îi păstrează temperatura. În față: **corpul ciliar** și **irisul**.
+    **Tunica internă** **Retina**: o membrană **nervoasă**, sensibilă la lumină, cu **celulele fotoreceptoare** care transformă lumina în **impuls nervos**.
+    :::
+
+    **Corpul ciliar** are **procesele ciliare**, care secretă **umoarea apoasă**, și **mușchii ciliari** (mușchi netezi), care lucrează la **acomodare**.
+
+    **Irisul** e un disc colorat așezat în fața cristalinului. În mijloc are un orificiu rotund, **pupila**, prin care intră lumina. În iris sunt mușchi netezi **circulari** și **radiari**, care schimbă diametrul pupilei:
+
+    :::cards
+    **Lumină puternică** se contractă mușchii **circulari**: pupila se **micșorează**.
+    **Lumină slabă, întuneric** se contractă mușchii **radiari**: pupila se **mărește**.
+    :::
+
+    :::sci Ochii albaștri n-au pigment albastru
+    Manualul spune că irisul are culoare datorită celulelor cu pigment și că, după cantitatea de pigment, ochii sunt negri, căprui, verzi sau albaștri. Pigmentul este **melanina**, maro. Ochii căprui au multă melanină în partea din față a irisului. Ochii **albaștri** au foarte puțină acolo: fibrele irisului împrăștie mai ales lumina albastră, la fel cum aerul face cerul să pară albastru. Nu există pigment albastru în ochi.
+    :::
+
+    [[mini]]
+
+    [[lab harta]]
+- id: retina
+  titlu: "Retina, ecranul viu din fundul ochiului"
+  toc: Retina
+  md: |
+    Retina are două feluri de **celule fotoreceptoare**, numite după forma lor:
+
+    | | **Celule cu bastonașe** | **Celule cu conuri** |
+    |---|---|---|
+    | Câte sunt (manual) | 125–130 milioane | 6–7 milioane |
+    | Pentru ce | vederea **nocturnă** și la amurg (crepusculară) | vederea **diurnă** (ziua) și **în culori** (cromatică) |
+    | Pigmentul | **rodopsina** | **iodopsina** |
+
+    Conurile sunt de trei feluri: pentru **roșu**, **verde** și **albastru**. Din combinarea semnalelor lor vezi toate culorile. Sub fotoreceptori se află **stratul pigmentar**, iar deasupra lor, **neuronii** retinei, ai căror axoni formează **nervul optic**.
+
+    Pe retină se deosebesc două pete:
+
+    :::cards
+    **Pata galbenă** are foarte multe **conuri**. În centrul ei e o mică adâncitură, **fovea centralis**, locul unde se formează **imaginea cea mai clară** (acuitate vizuală maximă).
+    **Pata oarbă** e mai jos de pata galbenă, locul pe unde **iese nervul optic** din ochi. **N-are fotoreceptori**, deci acolo nu vezi nimic.
+    :::
+
+    [[fig fundul-ochiului.webp | Fotografie a fundului de ochi: un disc deschis la culoare din care pornesc vase de sânge și, mai la dreapta, o zonă mai închisă | Fundul de ochi fotografiat prin pupilă. Discul luminos din stânga e **pata oarbă** (de acolo pleacă nervul optic și vasele de sânge); zona mai închisă din centru e **pata galbenă**. Fotografie de domeniu public (National Eye Institute), prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fundus_photograph-normal_retina_EDA06.JPG).]]
+
+    :::box Experiment acasă: găsește-ți pata oarbă
+    Desenează pe o foaie un **X** și, la 8 cm în dreapta lui, un **punct** mare. Acoperă **ochiul stâng** și privește X-ul cu ochiul drept, ținând foaia la vreo 40 cm. Apropie foaia încet, fără să muți privirea de pe X. La o anumită distanță, **punctul dispare**: imaginea lui a căzut exact pe pata oarbă. În viața de zi cu zi nu observi „gaura”, pentru că celălalt ochi și creierul o completează.
+    :::
+
+    :::test
+    Bastonașe: **125–130 de milioane**. Conuri: **6–7 milioane**. Pigmentul conurilor: **iodopsina**.
+    ---
+    Numărătorile atente pe retine reale (Curcio și colaboratorii, 1990) au găsit în medie cam **92 de milioane** de bastonașe și **4,6 milioane** de conuri, cu diferențe mari de la om la om. Ideea rămâne: bastonașe sunt de **aproape 20 de ori** mai multe. Iar „iodopsina” e un nume vechi: azi se știe că fiecare fel de con are propriul pigment.
+    :::
+
+    [[mini]]
+- id: anexe
+  titlu: "Organele anexe: cine mișcă și cine apără ochiul"
+  toc: Anexele
+  md: |
+    **Organele de mișcare** sunt **mușchii externi** ai globului ocular: **șase** la fiecare ochi, prinși cu un capăt de sclerotică și cu celălalt de orbită.
+
+    :::cards
+    **4 mușchi drepți** superior, inferior, intern și extern.
+    **2 mușchi oblici** superior și inferior.
+    :::
+
+    Încearcă: uită-te cu ambii ochi la vârful nasului. Ochii se întorc spre interior pentru că se contractă **mușchii drepți interni**.
+
+    **Organele de protecție**:
+
+    - **sprâncenele** opresc transpirația și apa să intre în ochi;
+    - **pleoapele** sunt cute ale pielii care închid ochiul, iar **genele** de pe marginea lor rețin praful;
+    - **conjunctiva** acoperă partea din față a ochiului;
+    - **glandele lacrimale**, sus, în unghiul **extern** al orbitei, produc **lacrimile**, care curăță ochiul și îl țin umed. Lacrimile conțin **lizozimă**, o substanță care distruge bacteriile (rol **bactericid**).
+
+    :::chain
+    - Glanda lacrimală produce lacrimi.
+    - Ele trec prin canale fine pe suprafața ochiului.
+    - Se adună în unghiul **intern** al ochiului (lângă nas).
+    - Printr-un canal ajung în **fosele nazale**. De aceea îți curge nasul când plângi.
+    :::
+
+    [[mini]]
+- id: functii
+  titlu: "Cum se formează imaginea și senzația de văz"
+  toc: Funcțiile
+  md: |
+    Lumina trece, în ordine, prin **mediile transparente** ale ochiului, care formează **aparatul optic**:
+
+    :::chain
+    - **Corneea**: subțire, transparentă, fără vase de sânge, cu multe fibre nervoase.
+    - **Umoarea apoasă**: un lichid incolor.
+    - **Cristalinul**: o lentilă **biconvexă**, prinsă de mușchiul ciliar prin **ligamentul suspensor**.
+    - **Umoarea sticloasă** (corpul vitros): gelatinoasă, umple ochiul.
+    :::
+
+    Trecând prin ele, razele de lumină se **refractă** (își schimbă direcția) și se strâng pe retină, în **pata galbenă**. Acolo apare o imagine **reală, răsturnată și mai mică** decât obiectul.
+
+    ### De la lumină la senzație
+
+    :::chain
+    - Pigmenții din **conuri și bastonașe** absorb lumina.
+    - Fotoreceptorii transformă excitația în **impuls nervos**.
+    - Neuronii retinei preiau impulsul; axonii lor formează **nervul optic**.
+    - Impulsul ajunge în **aria vizuală** din **lobul occipital** al scoarței cerebrale.
+    - Acolo se formează **senzația de văz**; imaginile celor doi ochi se unesc într-una singură (**vedere binoculară**), iar creierul o „întoarce” cu susul în sus.
+    :::
+
+    [[mini]]
+
+    ### Acomodarea: zoom-ul ochiului {#acomodare}
+
+    **Acomodarea** este adaptarea ochiului ca să vadă clar obiecte aflate la distanțe diferite. O face **cristalinul**, cu ajutorul mușchilor ciliari:
+
+    :::cards
+    **Obiect aproape** cristalinul se **bombează** (devine mai gros); pupila se micșorează.
+    **Obiect departe** cristalinul se **aplatizează** (devine mai subțire); pupila se mărește.
+    :::
+
+    - **Punctul proximum** = cel mai apropiat punct pe care îl vezi clar **cu efort** de acomodare: la **15–20 cm** de ochi. Cu vârsta se depărtează, până la vreo **80 cm**, pentru că cristalinul devine mai gros și mai puțin elastic (după 50 de ani mulți oameni țin cartea la distanța brațului).
+    - **Punctul remotum** = de la el încolo vezi clar **fără efort** de acomodare: la **6 m**.
+
+    ### Defectele de vedere
+
+    :::cards
+    **Miopia** nu vezi bine **la distanță**. Globul ocular e **prea lung** (peste 24 mm), iar imaginea se formează **în fața** retinei. Se corectează cu lentile **divergente (biconcave)**.
+    **Hipermetropia** nu vezi bine **de aproape**. Imaginea s-ar forma **în spatele** retinei. Se corectează cu lentile **convergente (biconvexe)**.
+    :::
+
+    [[lab focus]]
+
+    :::box Exemplu rezolvat
+    **Problemă:** Andrei citește bine cartea, dar nu deslușește ce scrie pe tablă din ultima bancă. Ce defect are, unde se formează imaginea tablei și ce ochelari îi trebuie?
+
+    **Rezolvare:** Nu vede bine **la distanță**, deci are **miopie**. Globul ocular e prea lung, așa că imaginea tablei se formează **în fața retinei**. Lentilele **divergente (biconcave)** „împrăștie” puțin razele, iar imaginea se mută înapoi, pe retină.
+    :::
+
+    [[mini]]
+- id: vederea
+  titlu: "Câmpul vizual, culorile și reflexul pupilar"
+  toc: Lucrări practice
+  md: |
+    Manualul are trei lucrări practice. Iată ce trebuie să reții din ele:
+
+    :::cards
+    **Reflexul pupilar fotomotor** după 2–3 minute cu ochii acoperiți, pupilele sunt mari (s-au contractat mușchii **radiari**). Când dai mâinile la o parte și privești spre lumină, pupilele se micșorează repede (se contractă mușchii **circulari**).
+    **Câmpul vizual** porțiunea de spațiu pe care o vede un ochi care stă nemișcat. E **cel mai larg pentru alb**, apoi se îngustează în ordinea **albastru, roșu, verde**. Partea comună a câmpurilor celor doi ochi este **câmpul vizual binocular**.
+    **Vederea cromatică** se verifică cu planșe colorate cu cifre ascunse. Dacă lipsesc unii pigmenți din conuri, unele culori sunt confundate: **daltonismul**.
+    :::
+
+    <figure style="float:right;width:34%;max-width:180px;margin:0 0 8px 14px"><img src="../img/dalton.webp" alt="Portret gravat al lui John Dalton" loading="lazy" style="width:100%;height:auto;border-radius:6px"><figcaption>John Dalton. Gravură de Charles Turner, domeniu public, prin <a href="https://commons.wikimedia.org/wiki/File:John_Dalton_by_Charles_Turner.jpg">Wikimedia Commons</a>.</figcaption></figure>
+
+    **De unde vine numele „daltonism”?** De la **John Dalton**, chimistul englez pe care îl întâlnești și la lecția despre atom. În **1794** a descris într-o lucrare propriile lui ciudățenii de vedere a culorilor. A cerut ca după moarte să i se examineze ochii, care au fost păstrați. În **1995**, cercetătorii au analizat ADN-ul din ochiul lui și au aflat că îi lipsea pigmentul conurilor pentru **verde** (deuteranopie). Daltonismul e mult mai frecvent la băieți decât la fete.
+
+    <div style="clear:both"></div>
+
+    [[mini]]
+- id: igiena
+  titlu: "Ai grijă de ochii tăi"
+  toc: Igiena
+  md: |
+    | Factor de risc | Exemple | Ce poate produce |
+    |---|---|---|
+    | **mecanic** | obiecte dure, tăioase, așchii de metal | răni, hemoragii, orbire |
+    | **fizic** | lumină prea puternică sau prea slabă | leziuni ale retinei |
+    | **chimic** | acizi, soda caustică | arsuri, răni ale corneei, orbire |
+    | **biologic** | virusuri, bacterii, ciuperci | infecții, **conjunctivită**, orbire |
+
+    **Conjunctivita** este inflamarea conjunctivei: ochi roșu, lăcrimare, mâncărime. Poate fi produsă de microbi, de alergii sau de o lovitură.
+
+    **Reguli de igienă:**
+
+    - lumina să cadă pe carte, nu în ochi, și să fie destul de puternică: cititul la lumină slabă favorizează miopia;
+    - păstrează distanța potrivită față de carte și ecran și fă **pauze** în care privești **în depărtare**, ca să se relaxeze mușchii acomodării;
+    - poartă **ochelari de soare** în lumină puternică și **ochelari de protecție** la lucru cu unelte sau substanțe;
+    - nu-ți freca ochii cu mâinile murdare și folosește **prosopul tău**;
+    - ai grijă cu creionul, pixul, rigla și compasul în preajma ochilor;
+    - la orice problemă de vedere sau lovitură la ochi, mergi la **medicul oftalmolog**.
+
+    :::ro Ziua în care România s-a uitat la Soare
+    Pe **11 august 1999**, o **eclipsă totală de Soare** a traversat Europa, iar punctul ei maxim a fost **în România**, lângă **Râmnicu Vâlcea** (la Ocnele Mari), unde Luna a acoperit Soarele aproape **2 minute și 23 de secunde**. Umbra a trecut și peste București. Milioane de oameni au privit cerul cu ochelari speciali, pentru că **privitul direct spre Soare**, chiar și în timpul unei eclipse parțiale, poate arde retina. În Marea Britanie, medicii au raportat după eclipsă 14 cazuri de ochi afectați; cel mai grav era al cuiva care privise Soarele fără protecție 20 de minute.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Globul ocular** are 3 tunici: **externă** (sclerotica, opacă, de apărare + corneea, transparentă), **medie** (coroida cu vase de sânge, corpul ciliar, irisul cu pupila), **internă** (**retina**, cu fotoreceptori)."
+- "**Bastonașele** (multe, rodopsină) = vedere nocturnă; **conurile** (roșu, verde, albastru; iodopsină) = vedere diurnă și în culori. **Pata galbenă** (fovea centralis) = imaginea cea mai clară; **pata oarbă** = ieșirea nervului optic, fără fotoreceptori."
+- "**Mediile transparente** (aparatul optic): cornee, umoare apoasă, cristalin, umoare sticloasă. Imaginea pe retină este **reală, răsturnată și mai mică**."
+- "Calea: fotoreceptori → neuronii retinei → **nervul optic** → **aria vizuală din lobul occipital**, unde se formează **senzația de văz** (vedere binoculară, imagine unică)."
+- "**Acomodarea** = cristalinul se bombează pentru aproape și se aplatizează pentru departe. Punctul proximum: 15–20 cm; punctul remotum: 6 m. **Miopia**: imaginea în fața retinei, lentile **divergente**; **hipermetropia**: nu vezi de aproape, lentile **convergente**."
+- "Anexe: **6 mușchi externi** (4 drepți, 2 oblici); protecție: sprâncene, pleoape, gene, conjunctivă, **glande lacrimale** (lizozimă, bactericidă). Pupila se micșorează la lumină (mușchii circulari) și se mărește la întuneric (mușchii radiari)."
+greseli:
+- ["Pata oarbă este locul unde vedem cel mai clar.", "Pata oarbă n-are fotoreceptori (de acolo iese nervul optic); imaginea cea mai clară se formează în pata galbenă, în fovea centralis."]
+- ["Conurile sunt pentru vederea de noapte.", "Bastonașele sunt pentru vederea nocturnă; conurile, pentru vederea diurnă și în culori."]
+- ["Senzația de văz se formează în retină.", "În retină se formează impulsul nervos; senzația de văz apare în aria vizuală din lobul occipital."]
+- ["Miopul nu vede bine de aproape și poartă lentile convergente.", "Miopul nu vede bine la distanță și poartă lentile divergente (biconcave); hipermetropul poartă lentile convergente."]
+- ["Pentru obiectele apropiate, cristalinul se aplatizează.", "Pentru obiectele apropiate, cristalinul se bombează; pentru cele îndepărtate se aplatizează."]
+- ["Imaginea pe retină este dreaptă și mai mare.", "Imaginea pe retină este reală, răsturnată și mai mică; creierul o interpretează corect."]
+glosar:
+- [sclerotică, "tunica externă albă, opacă și tare a globului ocular, cu rol de apărare"]
+- [cornee, "partea din față, transparentă, a tunicii externe"]
+- [coroidă, "tunica medie, brună, plină de vase de sânge care hrănesc ochiul"]
+- [retină, "tunica internă, nervoasă, cu celulele fotoreceptoare"]
+- [pupilă, "orificiul din mijlocul irisului prin care intră lumina"]
+- [cristalin, "lentilă biconvexă, transparentă, care se bombează sau se aplatizează la acomodare"]
+- [fovea centralis, "adâncitura din centrul petei galbene, locul vederii celei mai clare"]
+- [acomodare, "adaptarea ochiului pentru a vedea clar obiecte la distanțe diferite"]
+- [lizozimă, "substanță din lacrimi care distruge bacteriile"]
+- [daltonism, "defect al vederii în culori, când lipsesc unii pigmenți din conuri"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea III, lecția 1 „Ochiul și simțul văzului la om”, lucrările practice și aplicațiile."
+- "[Human photoreceptor topography](https://pubmed.ncbi.nlm.nih.gov/2324310/) (Curcio și colab., 1990, PubMed): în medie 92 de milioane de bastonașe și 4,6 milioane de conuri pe retină."
+- "[Your Blue Eyes Aren’t Really Blue](https://www.aao.org/salud-ocular/consejos/your-blue-eyes-arent-really-blue) (Academia Americană de Oftalmologie): ochii albaștri n-au pigment albastru; culoarea vine din împrăștierea luminii."
+- "[John Dalton](https://en.wikipedia.org/wiki/John_Dalton) (Wikipedia): lucrarea din 1794 despre vederea culorilor; analiza din 1995 a ochiului păstrat a arătat deuteranopie."
+- "[Solar eclipse of August 11, 1999](https://en.wikipedia.org/wiki/Solar_eclipse_of_August_11,_1999) (Wikipedia): maximul eclipsei lângă Râmnicu Vâlcea (Ocnele Mari), totalitate 2 min 23 s; 14 cazuri de leziuni oculare raportate în Marea Britanie."
+linkuri_subsol:
+- [index.html, "Cuprinsul materiei"]
+- [urechea.html, "Lecția următoare: Urechea, auzul și echilibrul"]
+intrebari:
+- {id: "oc-m1", at: globul, sec: globul, t: mcq, q: "Care tunică a globului ocular conține celulele fotoreceptoare?", o: ["Tunica externă (sclerotica)", "Tunica medie (coroida)", "Tunica internă (retina)"], a: 2, e: "Retina, tunica internă, e de natură nervoasă și conține conurile și bastonașele."}
+- {id: "oc-m2", at: globul, sec: globul, t: tf, q: "La lumină puternică se contractă mușchii circulari ai irisului, iar pupila se micșorează.", a: true, e: "Mușchii circulari strâng pupila la lumină; la întuneric se contractă cei radiari și pupila se mărește."}
+- {id: "oc-m3", at: retina, sec: retina, t: match, q: "Potrivește celula cu rolul ei.", pairs: [["celule cu bastonașe", "vederea nocturnă, rodopsină"], ["celule cu conuri", "vederea diurnă și în culori, iodopsină"]], e: "Bastonașele lucrează la lumină slabă; conurile, la lumină puternică și pentru culori."}
+- {id: "oc-m4", at: retina, sec: retina, t: tf, q: "Pata oarbă este locul unde se formează imaginea cea mai clară.", a: false, e: "Pata oarbă n-are fotoreceptori. Imaginea cea mai clară se formează în pata galbenă, în fovea centralis."}
+- {id: "oc-m5", at: anexe, sec: anexe, t: num, q: "Câți mușchi externi are fiecare glob ocular?", a: 6, e: "Patru mușchi drepți (superior, inferior, intern, extern) și doi oblici (superior, inferior)."}
+- {id: "oc-m6", at: anexe, sec: anexe, t: mcq, q: "Ce substanță din lacrimi distruge bacteriile?", o: ["Rodopsina", "Lizozima", "Melanina"], a: 1, e: "Lizozima dă lacrimilor rolul bactericid."}
+- {id: "oc-m7", at: functii, sec: functii, t: mcq, q: "Cum este imaginea formată pe retină?", o: ["Reală, dreaptă, mai mare", "Reală, răsturnată, mai mică", "Virtuală, răsturnată, de aceeași mărime"], a: 1, e: "Mediile transparente refractă lumina și formează pe pata galbenă o imagine reală, răsturnată și mai mică."}
+- {id: "oc-m8", at: functii, sec: functii, t: mcq, q: "Unde se formează senzația de văz?", o: ["În retină", "În nervul optic", "În aria vizuală din lobul occipital"], a: 2, e: "Retina face impulsul nervos, nervul optic îl conduce, iar senzația apare în aria vizuală din lobul occipital."}
+- {id: "oc-m9", at: functii, sec: functii, t: tf, q: "Când privești un obiect apropiat, cristalinul se bombează.", a: true, e: "Pentru aproape cristalinul se bombează, pentru departe se aplatizează: asta e acomodarea."}
+- {id: "oc-m10", at: functii, sec: functii, t: match, q: "Potrivește defectul de vedere cu corectarea lui.", pairs: [["miopie", "lentile divergente (biconcave)"], ["hipermetropie", "lentile convergente (biconvexe)"]], e: "La miop imaginea cade în fața retinei; la hipermetrop, în spatele ei."}
+- {id: "oc-m11", at: vederea, sec: vederea, t: mcq, q: "Pentru ce culoare este câmpul vizual cel mai larg?", o: ["Verde", "Roșu", "Alb"], a: 2, e: "Câmpul vizual e cel mai larg pentru alb, apoi se îngustează: albastru, roșu, verde."}
+- {id: "oc-m12", at: igiena, sec: igiena, t: tf, q: "Conjunctivita poate avea cauze infecțioase, alergice sau traumatice.", a: true, e: "Conjunctivita e inflamarea conjunctivei și are mai multe cauze posibile."}
+- {id: "oc-1", at: final, sec: globul, t: match, q: "Asociază partea ochiului cu rolul ei.", pairs: [["sclerotica", "apărare, pe ea se prind mușchii externi"], ["coroida", "hrănește ochiul prin vasele de sânge"], ["irisul", "reglează diametrul pupilei"], ["procesele ciliare", "secretă umoarea apoasă"]], e: "Fiecare tunică are rolul ei: externă (apărare), medie (hrănire, irisul și corpul ciliar), internă (recepție)."}
+- {id: "oc-2", at: final, sec: functii, t: mcq, q: "Care dintre acestea NU este un mediu transparent al ochiului?", o: ["Cristalinul", "Corpul vitros", "Coroida", "Umoarea apoasă"], a: 2, e: "Coroida e o tunică brună, cu vase de sânge. Mediile transparente: cornee, umoare apoasă, cristalin, umoare sticloasă."}
+- {id: "oc-3", at: final, sec: functii, t: num, q: "La câți metri de ochi se află punctul remotum, după manual?", a: 6, e: "De la 6 m încolo ochiul vede clar fără efort de acomodare."}
+- {id: "oc-4", at: final, sec: functii, t: tf, q: "Miopul vede bine la distanță, dar nu vede bine de aproape.", a: false, e: "Invers: miopul nu vede bine la distanță (imaginea cade în fața retinei). Hipermetropul nu vede bine de aproape."}
+- {id: "oc-5", at: final, sec: retina, t: mcq, q: "Unde se află fovea centralis?", o: ["În centrul petei galbene", "În pata oarbă", "Pe cornee"], a: 0, e: "Fovea centralis e adâncitura din centrul petei galbene, cu foarte multe conuri: aici vezi cel mai clar."}
+- {id: "oc-6", at: final, sec: anexe, t: mcq, q: "De ce îți curge nasul când plângi?", o: ["Lacrimile ajung prin canalul nazolacrimal în fosele nazale", "Glandele lacrimale sunt în nas", "Plânsul irită mucoasa nazală"], a: 0, e: "Lacrimile se adună în unghiul intern al ochiului și trec printr-un canal în fosele nazale."}
+- {id: "oc-7", at: final, sec: functii, t: mcq, q: "Cu vârsta, punctul proximum se depărtează. De ce?", o: ["Retina se subțiază", "Cristalinul devine mai gros și mai puțin elastic", "Pupila nu se mai poate micșora"], a: 1, e: "Cristalinul nu se mai poate bomba destul, așa că omul trebuie să țină obiectele mai departe ca să le vadă clar."}
+- {id: "oc-8", at: final, sec: vederea, t: tf, q: "Daltonismul apare când lipsesc unii pigmenți din celulele cu conuri.", a: true, e: "Fără unii pigmenți, anumite culori nu se văd sau se confundă. Numele vine de la John Dalton, care avea un astfel de defect."}

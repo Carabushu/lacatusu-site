@@ -1,0 +1,72 @@
+<div class="lab" id="lab-ochi">
+<h3>Laborator: harta globului ocular</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Recunoaște partea</button></div>
+<svg style="max-width:560px;margin:0 auto" viewBox="0 0 400 300" role="img" aria-label="Secțiune prin globul ocular, văzut din lateral; lumina vine din stânga">
+<style>
+#lab-ochi .pt{transition:stroke .2s,fill .2s,stroke-width .2s}
+#lab-ochi .hl{stroke:#f4a100!important;stroke-width:9!important}
+#lab-ochi .hlf{fill:#ffd166!important;stroke:#f4a100!important;stroke-width:3!important}
+</style>
+<path class="pt" data-p="vitros" d="M125 101 A98 98 0 1 1 125 199 Z" fill="#eef6fb" stroke="none"/>
+<path class="pt" data-p="apoasa" d="M110 104 Q70 150 110 196 L126 196 L126 104 Z" fill="#d8eefa" stroke="none"/>
+<path class="pt" data-p="sclerotica" d="M110.3 103.5 A110 110 0 1 1 110.3 196.5" fill="none" stroke="#e9e4da" stroke-width="7"/>
+<path class="pt" data-p="coroida" d="M119.9 98 A104 104 0 1 1 119.9 202" fill="none" stroke="#7a4a2a" stroke-width="5"/>
+<path class="pt" data-p="retina" d="M125 101 A98 98 0 1 1 125 199" fill="none" stroke="#e76f51" stroke-width="4"/>
+<path class="pt" data-p="cornee" d="M110 103.5 Q70 150 110 196.5" fill="none" stroke="#90c2e7" stroke-width="4"/>
+<path class="pt" data-p="ciliar" d="M118 98 C130 100 134 108 128 114 C122 112 116 106 118 98Z M118 202 C130 200 134 192 128 186 C122 188 116 194 118 202Z" fill="#b5838d" stroke="#6d4c55" stroke-width="1.5"/>
+<path class="pt" data-p="iris" d="M124 110 L124 140 M124 160 L124 190" stroke="#2a9d8f" stroke-width="6" stroke-linecap="round"/>
+<rect class="pt" data-p="pupila" x="120" y="141" width="8" height="18" rx="3" fill="#222" stroke="none"/>
+<ellipse class="pt" data-p="cristalin" cx="140" cy="150" rx="11" ry="34" fill="#fff4cc" stroke="#d4a017" stroke-width="2"/>
+<circle class="pt" data-p="galbena" cx="305" cy="150" r="6" fill="#f2c94c" stroke="#a67c00" stroke-width="1.5"/>
+<path class="pt" data-p="nerv" d="M313 164 L392 170 L392 196 L310 188 Z" fill="#f4d58d" stroke="#b08900" stroke-width="2"/>
+<circle class="pt" data-p="oarba" cx="304" cy="176" r="6" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<g stroke="#e9c46a" stroke-width="1.6" stroke-dasharray="4 4" fill="none" opacity=".9"><path d="M8 135 L140 150 L300 168"/><path d="M8 165 L140 150 L300 132"/></g>
+<path d="M8 165 L8 135 M3 141 L8 135 L13 141" stroke="#333" stroke-width="3" fill="none"/>
+<path d="M300 132 L300 168 M296 162 L300 168 L304 162" stroke="#333" stroke-width="2" fill="none"/>
+<text x="4" y="278" font-size="12" fill="#555c6b">Desen simplificat, nu la scară.</text><text x="4" y="294" font-size="12" fill="#555c6b">Săgeata din stânga apare răsturnată pe retină.</text>
+</svg>
+<div class="tabs nume" style="margin-top:10px"></div>
+<div class="out" aria-live="polite"><b>Atinge un nume</b> ca să vezi partea pe desen și să afli rolul ei.</div>
+<p class="scor" style="font-size:15px;margin:8px 0 0" hidden></p>
+</div>
+<script>
+{
+const P = {
+ cornee: ['Corneea', 'Tunica externă, în față. Transparentă, fără vase de sânge, cu multe fibre nervoase. Primul mediu transparent prin care trece lumina.'],
+ sclerotica: ['Sclerotica', 'Tunica externă, în spate: „albul ochiului”. Opacă, tare, fibroasă, cu rol de apărare. Pe ea se prind mușchii externi.'],
+ coroida: ['Coroida', 'Tunica medie, în spate. Brun-închisă, cu multe vase de sânge care hrănesc ochiul și îi păstrează temperatura.'],
+ ciliar: ['Corpul ciliar', 'Tunica medie, în față. Procesele ciliare secretă umoarea apoasă; mușchii ciliari schimbă forma cristalinului (acomodarea).'],
+ iris: ['Irisul', 'Tunica medie: discul colorat. Mușchii circulari micșorează pupila la lumină, cei radiari o măresc la întuneric.'],
+ pupila: ['Pupila', 'Orificiul rotund din mijlocul irisului, prin care intră lumina în ochi.'],
+ retina: ['Retina', 'Tunica internă, de natură nervoasă. Conține conurile și bastonașele, care transformă lumina în impuls nervos.'],
+ galbena: ['Pata galbenă', 'Zona retinei cu cele mai multe conuri. În centrul ei, fovea centralis: aici se formează imaginea cea mai clară.'],
+ oarba: ['Pata oarbă', 'Locul pe unde iese nervul optic. N-are fotoreceptori, deci acolo nu se formează imagine.'],
+ nerv: ['Nervul optic', 'Format din axonii neuronilor retinei. Duce impulsul nervos spre aria vizuală din lobul occipital.'],
+ apoasa: ['Umoarea apoasă', 'Lichid incolor, între cornee și cristalin. Mediu transparent, secretat de procesele ciliare.'],
+ cristalin: ['Cristalinul', 'Lentilă biconvexă, transparentă, prinsă de mușchiul ciliar prin ligamentul suspensor. Se bombează pentru aproape, se aplatizează pentru departe.'],
+ vitros: ['Corpul vitros (umoarea sticloasă)', 'Masă gelatinoasă, transparentă, care umple ochiul în spatele cristalinului. Ultimul mediu transparent.']
+};
+const FILL = ['vitros', 'apoasa', 'pupila', 'cristalin', 'galbena', 'nerv', 'oarba', 'ciliar'];
+const lab = document.getElementById('lab-ochi'), out = lab.querySelector('.out'), sc = lab.querySelector('.scor'), box = lab.querySelector('.nume');
+const keys = Object.keys(P);
+let mode = 'ex', list = [], k = 0, ok = 0, first = true;
+const hl = id => lab.querySelectorAll('.pt').forEach(el => { el.classList.remove('hl', 'hlf'); if (el.dataset.p === id) el.classList.add(FILL.includes(id) ? 'hlf' : 'hl'); });
+keys.forEach(id => { const b = document.createElement('button'); b.textContent = P[id][0].replace(/ \(.*\)/, ''); b.dataset.p = id; box.appendChild(b); });
+const ask = () => {
+  if (k >= list.length) { hl(null); out.innerHTML = `<b>Gata! Ai recunoscut ${ok} din ${list.length} din prima încercare.</b> Apasă din nou „Recunoaște partea” pentru o rundă nouă.`; return; }
+  hl(list[k]); out.innerHTML = `<b>Provocarea ${k + 1} din ${list.length}:</b> ce parte e colorată cu galben pe desen? Atinge numele ei.`;
+};
+box.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return; const id = b.dataset.p;
+  if (mode === 'ex') { hl(id); out.innerHTML = `<b>${P[id][0]}</b><br>${P[id][1]}`; return; }
+  if (k >= list.length) return;
+  if (id === list[k]) { if (first) ok++; out.innerHTML = `<span style="color:var(--good)">✔ Corect: ${P[id][0]}.</span> ${P[id][1]}`; k++; first = true; sc.textContent = `Corecte din prima: ${ok}`; setTimeout(ask, 1800); }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu e ${P[id][0].toLowerCase()}.</span> Mai încearcă.`; }
+});
+lab.querySelectorAll('.tabs:not(.nume) button').forEach(b => b.addEventListener('click', () => {
+  mode = b.dataset.m; lab.querySelectorAll('.tabs:not(.nume) button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (mode === 'joc') { list = keys.slice().sort(() => Math.random() - .5).slice(0, 8); k = 0; ok = 0; first = true; sc.hidden = false; sc.textContent = 'Corecte din prima: 0'; ask(); }
+  else { sc.hidden = true; hl(null); out.innerHTML = '<b>Atinge un nume</b> ca să vezi partea pe desen și să afli rolul ei.'; }
+}));
+}
+</script>
