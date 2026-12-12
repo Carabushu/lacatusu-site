@@ -14,8 +14,9 @@ python3 tools/build.py
 - `continut/<materie>-<clasa>/materie.yaml`: numele, culoarea, clasa CSS, unitățile din manual și ce lecții are fiecare unitate.
 - `continut/<materie>-<clasa>/<slug>.yaml`: o lecție (text Markdown cu scurtături, întrebări, surse). Model complet: `continut/MODEL.yaml`. Scurtăturile sunt descrise la începutul lui `tools/build.py`.
 - `continut/<materie>-<clasa>/<slug>.<nume>.html`: laboratorul interactiv al lecției, inclus cu `[[lab nume]]`.
-- **Nu edita direct** fișierele generate (`invata-altfel/<materie>-<clasa>/*.html`, `invata-altfel/intrebari.js`): se suprascriu. Editează YAML-ul și rulează generatorul. Commit atât sursa, cât și fișierele generate (GitHub Pages servește HTML-ul).
-- Fișierele scrise de mână: `index.html`, `invata-altfel/index.html`, `exerseaza.html`, `quiz.js`, `style.css`.
+- `continut/<materie>-<clasa>/teste-u<N>.yaml`: banca testelor recapitulative ale unității N (model: `continut/MODEL-teste.yaml`). Generatorul face `invata-altfel/<materie>-<clasa>/teste-u<N>.html`: 10 teste a câte 10 întrebări (I. 4 alegere, II. 3 A/F, III. completare, IV. asociere, V. aplicație), 9 p + 1 p din oficiu, notă rotunjită; linkurile din cuprins, lecții și Exersează apar singure. Motorul: `invata-altfel/teste.js` (generic, nu-l modifica pentru o unitate).
+- **Nu edita direct** fișierele generate (`invata-altfel/<materie>-<clasa>/*.html`, `invata-altfel/intrebari.js`, `teste-u*.html`): se suprascriu. Editează YAML-ul și rulează generatorul. Commit atât sursa, cât și fișierele generate (GitHub Pages servește HTML-ul).
+- Fișierele scrise de mână: `index.html`, `invata-altfel/index.html`, `exerseaza.html`, `quiz.js`, `teste.js`, `style.css`.
 
 ## Structură
 
