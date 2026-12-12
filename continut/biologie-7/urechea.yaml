@@ -1,0 +1,236 @@
+slug: urechea
+titlu: "Urechea și simțul auzului și al echilibrului la om"
+eticheta: "Biologie · Unitatea 3 · Organele de simț"
+intrebare: "Cum ajunge o melodie din căști până în creierul tău?"
+intro: "Sunetul face un drum lung prin trei încăperi ale urechii, trece prin cel mai mic os din corp și devine impuls nervos. Iar tot în ureche ai și un „nivel cu bulă” care te ține în echilibru."
+durata: cam 30 de minute
+descriere: "Urechea, auzul și echilibrul, pentru clasa a VII-a: urechea externă, medie și internă, oscioarele, melcul și organul Corti, receptorii vestibulari, mecanismul auzului, probele de echilibru și igiena urechii, cu laboratoare interactive."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Unde sonore care pornesc din căști și intră într-o ureche desenată, spre un melc spiralat">
+  <g fill="none" stroke="#fff" stroke-width="3">
+  <path d="M120 110 C60 100 50 190 80 230 C95 250 82 290 112 296 C135 300 140 270 128 255"/>
+  <path d="M120 150 C100 150 95 185 115 190"/>
+  </g>
+  <path d="M128 200 L230 200" stroke="#fff" stroke-width="16" stroke-linecap="round" opacity=".35"/>
+  <ellipse cx="236" cy="200" rx="5" ry="24" fill="#ffd166"/>
+  <g fill="#fff"><circle cx="252" cy="186" r="6"/><circle cx="266" cy="194" r="5"/><circle cx="278" cy="202" r="4"/></g>
+  <path d="M330 230 m0 0 a10 10 0 1 1 -10 -10 a20 20 0 1 1 20 20 a30 30 0 1 1 -30 -30 a40 40 0 1 1 40 40" fill="none" stroke="#ffd166" stroke-width="5" stroke-linecap="round"/>
+  <g fill="none" stroke="#ffd166" stroke-width="3" stroke-linecap="round" opacity=".9">
+  <path d="M40 60 q14 14 0 28"/><path d="M28 50 q24 24 0 48"/><path d="M16 40 q34 34 0 68"/>
+  </g>
+  <text x="200" y="360" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">undă → oscioare → melc → impuls</text>
+  </svg>
+ghiceste:
+  intrebare: "Când avionul coboară sau urci repede cu mașina pe munte, urechile ți se „înfundă”. Dacă înghiți sau caști, se desfundă cu un mic „poc”. Ce s-a întâmplat?"
+  variante: "a) s-a mișcat timpanul spre exterior și înapoi · b) aerul din urechea medie și-a egalat presiunea cu cel de afară, prin trompa lui Eustachio · c) s-a mișcat lichidul din melc"
+  raspuns: |
+    **b)** Urechea medie e o cămăruță cu aer, legată de **faringe** prin **trompa lui Eustachio**. Când presiunea de afară se schimbă brusc, timpanul e împins într-o parte și auzi mai înfundat. Înghițitul deschide puțin trompa, aerul trece și presiunea devine **aceeași pe ambele fețe ale timpanului**. „Pocul” e timpanul care revine la locul lui.
+sectiuni:
+- id: alcatuire
+  titlu: "Trei încăperi: urechea externă, medie și internă"
+  toc: Alcătuire
+  md: |
+    **Urechea** e un organ **pereche**, așezat pe părțile laterale ale capului, în regiunea **temporală**. Ea e organul de simț pentru **auz** și pentru **echilibru**.
+
+    [[fig urechea-schema.webp | Schema urechii cu denumiri în română: pavilion, canal auditiv extern, timpan, ciocan, nicovală, scăriță, canale semicirculare, cohlee, nervi, trompa lui Eustachio | Secțiune prin ureche, cu cele trei părți: externă (stânga), medie (cu oscioarele) și internă (violet: canalele semicirculare și cohleea, adică melcul). Unele etichete din dreapta sunt tăiate în fișierul original: „Nerv auditiv”, „Cohlee”, „Trompa lui Eustachio”. Desen de Lars Chittka și Axel Brockmann, tradus de Bornaz Sebastian, CC BY-SA 3.0, prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Anatomy_of_the_Human_Ear_ro.svg).]]
+
+    ### Urechea externă
+
+    :::cards
+    **Pavilionul urechii** are formă de pâlnie: **captează undele sonore** și le trimite în conduct.
+    **Conductul auditiv extern** un canal de vreo **2,5 cm** care duce undele la timpan. Are fire de păr, glande sebacee și glande care fac **cerumen** (ceara urechii); părul și cerumenul opresc impuritățile.
+    :::
+
+    ### Urechea medie (camera timpanică)
+
+    E o cavitate **plină cu aer**, săpată în **stânca osului temporal**.
+
+    - Spre exterior are **timpanul**: o membrană subțire, elastică și rezistentă, care **vibrează** ca un rezonator și **desparte urechea externă de cea medie**. Timpanul e sensibil la durere. O perforație a lui **nu duce la surditate**, ci doar la auz mai slab la urechea aceea.
+    - Spre interior are două orificii: **fereastra ovală** și **fereastra rotundă**.
+    - Între timpan și fereastra ovală stă un lanț de **trei oscioare**: **ciocanul** (prins de timpan), **nicovala** și **scărița** (cu talpa pe membrana ferestrei ovale).
+    - Comunică cu **faringele** prin **trompa lui Eustachio**, care păstrează **aceeași presiune a aerului pe ambele fețe ale timpanului**.
+
+    :::box Știai?
+    **Scărița** e **cel mai mic și cel mai ușor os din corpul omului**: are doar vreo 2–3 milimetri.
+    :::
+
+    ### Urechea internă: un labirint cu lichide
+
+    Stă în interiorul osului temporal și are forma unui **labirint**. În **labirintul osos** se află **labirintul membranos**. Între ele e un lichid numit **perilimfă**, iar în labirintul membranos, alt lichid, **endolimfa**.
+
+    | Labirintul osos | Labirintul membranos | Ce receptori conține |
+    |---|---|---|
+    | 3 canale semicirculare osoase | 3 canale semicirculare membranoase | la bază, în **dilatări**: receptori vestibulari (rotație) |
+    | vestibulul osos | vestibulul membranos: **utricula** (mai mare, sus) și **sacula** (mai mică, jos) | receptori vestibulari (echilibru static, mișcare în linie dreaptă) |
+    | melcul osos (cohleea) | melcul membranos (**canalul cohlear**) | **organul Corti**: receptorii **auditivi** |
+
+    **Canalele semicirculare** sunt **perpendiculare** unele pe altele, orientate pe **cele trei direcții ale spațiului** (ca podeaua și doi pereți dintr-un colț de cameră). Așa simți rotația capului în orice direcție.
+
+    De la receptorii auditivi și vestibulari pleacă fibre care formează **nervul acustico-vestibular**, perechea **VIII** de nervi cranieni.
+
+    [[mini]]
+
+    [[lab drum]]
+- id: auzul
+  titlu: "Funcția auditivă: cum auzi"
+  toc: Auzul
+  md: |
+    **Stimulul** pentru auz este **unda sonoră**: comprimări și destinderi ale aerului care pleacă de la sursă în toate direcțiile, ca cercurile de pe apă când arunci o piatră.
+
+    O undă sonoră are trei proprietăți:
+
+    :::cards
+    **Înălțimea** (sunet subțire sau gros) depinde de **frecvență**, măsurată în herți (Hz).
+    **Intensitatea** (sunet tare sau încet) depinde de **amplitudine**, măsurată în decibeli (dB).
+    **Timbrul** (te face să recunoști o voce sau un instrument) depinde de vibrațiile **armonice** care se adaugă.
+    :::
+
+    Urechea omului aude frecvențe între **16 și 20.000 Hz** și intensități între **0 și 130 dB**. Sub 16 Hz sunt **infrasunetele**, peste 20.000 Hz, **ultrasunetele**: noi nu le auzim.
+
+    **Receptorul auditiv** este **organul Corti**, din melcul membranos. El are **celule receptoare ciliate** (senzoriale) și celule de susținere.
+
+    ### Mecanismul auzului
+
+    :::chain
+    - **Pavilionul** captează undele sonore.
+    - Prin **conductul auditiv extern**, ele ajung la **timpan**, care vibrează.
+    - Vibrația trece prin **ciocan, nicovală și scăriță** până la **fereastra ovală**.
+    - Membrana ferestrei ovale pune în vibrație **perilimfa**, apoi **endolimfa**.
+    - Endolimfa excită **celulele receptoare auditive** din organul Corti: apare **impulsul nervos**.
+    - **Nervul auditiv** duce impulsul la **aria auditivă** din **lobul temporal**, unde se formează **senzația de auz**.
+    :::
+
+    :::box Exemplu rezolvat
+    **Problemă:** Un om are timpanul perforat la urechea stângă. Va rămâne surd la acea ureche? Dar dacă i s-ar distruge canalul cohlear?
+
+    **Rezolvare:** Timpanul perforat **nu** produce surditate, doar **scade acuitatea** auditivă: vibrațiile ajung, mai slab, la oscioare. Dacă însă e distrus **canalul cohlear**, dispare **organul Corti**, deci nu mai există receptori care să transforme vibrația în impuls nervos: urechea aceea **nu mai aude**.
+    :::
+
+    [[lab sunete]]
+
+    [[mini]]
+- id: echilibrul
+  titlu: "Funcția de echilibru: nivela cu bulă din capul tău"
+  toc: Echilibrul
+  md: |
+    **Stimulul** pentru echilibru este **mișcarea sau schimbarea poziției capului** ori a întregului corp.
+
+    :::cards
+    **Utricula și sacula** receptori pentru **echilibrul static** (cum stă capul) și pentru **mișcarea rectilinie** (accelerezi în linie dreaptă, ca în lift sau mașină).
+    **Baza canalelor semicirculare** receptori pentru **mișcarea de rotație** (te învârți, întorci capul).
+    :::
+
+    **Receptorii vestibulari** sunt **celule receptoare ciliate**. În utriculă și saculă, cilii lor stau într-o **substanță gelatinoasă cu otolite**, mici cristale de **carbonat de calciu**. Când apleci capul, otolitele, mai grele, trag gelatina într-o parte și îndoaie cilii. În canalele semicirculare, gelatina **n-are otolite**: acolo cilii sunt împinși de endolimfa care rămâne puțin în urmă când capul se rotește.
+
+    Celulele ciliate transformă stimulul în **impuls nervos**, care pleacă pe **nervul vestibular** spre creier.
+
+    :::test
+    Impulsul ajunge în **lobul temporal**, unde se formează **reflexele de echilibru**.
+    ---
+    Reflexele de echilibru (ținerea corpului drept, mișcarea ochilor care compensează mișcarea capului) se fac mai ales în **nucleii vestibulari din trunchiul cerebral**, ajutați de **cerebel**. Scoarța cerebrală primește și ea informațiile, ca să-ți dai seama cum stai, dar zona ei pentru echilibru e împrăștiată, nu una singură clar delimitată ca aria auditivă.
+    :::
+
+    De ce te clatini după ce te-ai învârtit mult? Endolimfa din canale continuă să se miște puțin după ce te-ai oprit, iar creierul crede că încă te rotești.
+
+    ### Probele de echilibru (lucrarea practică)
+
+    Se fac cu **ochii închiși sau legați**, ca echilibrul să depindă doar de ureche, și cu un coleg alături, ca să te prindă.
+
+    :::cards
+    **Proba Romberg** stai drept, brațele lipite de corp, o talpă în fața celeilalte, ochii închiși. Dacă o ureche nu lucrează bine, corpul se **înclină spre partea ei**.
+    **Proba Weil-Babinski** (mersul în stea) legat la ochi, faci 6 pași înainte și 6 înapoi de câteva ori. O abatere sub **45°** după 5 drumuri e normală; cu probleme, traseul ia formă de **stea**.
+    **Proba Unterberger** legat la ochi, „bați pasul pe loc”. Cu probleme vestibulare, corpul se **rotește treptat** spre urechea afectată.
+    :::
+
+    [[mini]]
+- id: igiena
+  titlu: "Ai grijă de urechile tale"
+  toc: Igiena
+  md: |
+    | Factor de risc | Exemple | Ce poate produce |
+    |---|---|---|
+    | **mecanic** | lovituri; bețișoare, agrafe, chibrituri băgate în ureche; dop de ceară | leziuni, infecții, **spargerea timpanului**, surditate |
+    | **fizic** | zgomote puternice, frig | spargerea timpanului, auz scăzut, surditate |
+    | **chimic** | substanțe pătrunse în ureche | arsuri, răni, surditate |
+    | **biologic** | microbi | **otită**, spargerea timpanului, surditate |
+
+    **Zgomotul** după intensitate (tabelul din manual):
+
+    | Intensitate | Exemple | Efecte |
+    |---|---|---|
+    | 0–30 dB | șoaptă, foșnet de frunze, valuri | zona de liniște |
+    | 30–65 dB | conversație obișnuită | efecte psihice favorabile |
+    | 65–90 dB | aer condiționat, apa trasă la toaletă | supărătoare, tulburări ușoare |
+    | 90–120 dB | motocicletă, sirenă de poliție, mașină de tuns iarba | efecte psihice și fiziologice |
+    | 120–150 dB | artificii, motor cu reacție, foc de armă | efecte permanente, **pragul durerii** |
+
+    **La copii**, **trompa lui Eustachio** e **scurtă și așezată orizontal**, așa că infecțiile din gât ajung ușor în urechea medie și produc **otită**. Iar surditatea apărută la vârstă mică poate aduce tulburări de vorbire, pentru că un copil învață să vorbească auzind.
+
+    **Reguli de igienă:**
+
+    - spală urechile, inclusiv în spatele lor, dar **nu băga obiecte tari sau ascuțite** în conductul auditiv;
+    - evită zgomotele și loviturile puternice;
+    - **nu asculta muzică tare**, mai ales în căști: în timp, auzul slăbește;
+    - la durere, scurgeri sau auz scăzut, mergi la **medicul ORL**.
+
+    :::sci Căștile, pe înțelesul științei de azi
+    Organizația Mondială a Sănătății estimează că **peste un miliard de tineri** între 12 și 35 de ani își pun auzul în pericol prin muzica ascultată prea tare și prea mult, în căști sau la concerte. Pentru concerte și cluburi, OMS recomandă un nivel mediu de cel mult **100 dB**. Regula simplă pentru căști: dacă nu auzi pe cineva care îți vorbește de lângă tine, e prea tare. Și unele medicamente, luate în exces, pot slăbi auzul (**hipoacuzie**).
+    :::
+
+    :::ro Primul implant cohlear din România, la Iași
+    Unii oameni nu aud pentru că celulele ciliate din melc nu mai funcționează. Un **implant cohlear** ocolește aceste celule: un mic aparat preia sunetul și stimulează direct, prin electrozi, fibrele nervului auditiv. În România, prima operație de implant cohlear s-a făcut pe **10 martie 2000**, la **Clinica ORL a Spitalului Clinic de Recuperare din Iași**. Echipa a fost condusă de profesorul **Dan Mârțu**. Astăzi se fac implanturi și la bebeluși de câteva luni, ca să poată învăța să vorbească.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Urechea are 3 părți: **externă** (pavilion, conduct auditiv extern), **medie** (camera timpanică cu aer, timpanul, **ciocanul, nicovala, scărița**, ferestrele ovală și rotundă, **trompa lui Eustachio** spre faringe) și **internă** (labirintul osos și membranos, cu perilimfă și endolimfă)."
+- "Labirintul membranos: **3 canale semicirculare** (perpendiculare, 3 direcții), **utricula și sacula** (vestibulul), **canalul cohlear** cu **organul Corti** (receptorii auditivi). Nervul: **acustico-vestibular (VIII)**."
+- "Drumul sunetului: unde sonore → pavilion → conduct → **timpan** → ciocan → nicovală → scăriță → **fereastra ovală** → perilimfă → endolimfă → celulele receptoare din **organul Corti** → nervul auditiv → **aria auditivă din lobul temporal**."
+- "Omul aude **16–20.000 Hz** și **0–130 dB**. Înălțimea depinde de frecvență, intensitatea de amplitudine, timbrul de armonice."
+- "Echilibru: **utricula și sacula** (echilibru static, mișcare rectilinie, gelatină cu **otolite** de carbonat de calciu); **canalele semicirculare** (rotație, fără otolite). Probe: Romberg, Weil-Babinski, Unterberger."
+- "Timpanul perforat **nu** duce la surditate, doar la auz mai slab. La copii, trompa lui Eustachio e scurtă și orizontală, deci **otita** apare ușor. Fără obiecte în ureche și fără muzică tare în căști."
+greseli:
+- ["Ciocanul se sprijină pe fereastra ovală.", "Ciocanul e prins de timpan; scărița are talpa pe membrana ferestrei ovale."]
+- ["Urechea medie este plină cu lichid.", "Urechea medie (camera timpanică) e plină cu aer; lichidele (perilimfa, endolimfa) sunt în urechea internă."]
+- ["Receptorii auditivi se află în canalele semicirculare.", "Receptorii auditivi sunt în organul Corti, din melcul membranos; canalele semicirculare au receptori pentru echilibru (rotație)."]
+- ["Perforarea timpanului produce surditate.", "Perforarea timpanului scade doar acuitatea auditivă la urechea respectivă."]
+- ["Otolitele se găsesc în canalele semicirculare.", "Otolitele sunt în utriculă și saculă; în canalele semicirculare gelatina nu are otolite."]
+- ["Senzația de auz se formează în melc.", "În melc (organul Corti) apare impulsul nervos; senzația de auz se formează în aria auditivă din lobul temporal."]
+glosar:
+- [timpan, "membrană elastică dintre urechea externă și cea medie, care vibrează la sunete"]
+- [oscioare, "ciocanul, nicovala și scărița, lanțul care duce vibrațiile de la timpan la fereastra ovală"]
+- [trompa lui Eustachio, "canal care leagă urechea medie de faringe și egalează presiunea aerului"]
+- [perilimfă, "lichidul dintre labirintul osos și cel membranos"]
+- [endolimfă, "lichidul din interiorul labirintului membranos"]
+- [organul Corti, "receptorul auditiv din melcul membranos, cu celule ciliate"]
+- [otolite, "cristale mici de carbonat de calciu din utriculă și saculă"]
+- [cerumen, "ceara urechii, care oprește impuritățile"]
+- [otită, "inflamarea urechii, de obicei a urechii medii"]
+- [hipoacuzie, "scăderea auzului"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea III, lecția 2 „Urechea și simțul auzului și al echilibrului la om”, lucrarea practică și aplicațiile."
+- "[Stapes](https://en.wikipedia.org/wiki/Stapes) (Wikipedia): scărița, cel mai mic și mai ușor os din corpul omului, 2–3 mm."
+- "[Vestibular System: Structure and Function](https://nba.uth.tmc.edu/neuroscience/s2/chapter11.html) (Neuroscience Online, Universitatea Texas): reflexele vestibulare prin nucleii vestibulari din trunchiul cerebral, rolul cerebelului, cortexul vestibular difuz."
+- "[WHO releases new standard to tackle rising threat of hearing loss](https://www.who.int/news/item/02-03-2022-who-releases-new-standard-to-tackle-rising-threat-of-hearing-loss) (OMS, 2022): peste un miliard de tineri de 12–35 de ani în pericol; nivel mediu maxim de 100 dB la evenimente."
+- "[Prof. univ. dr. Dan Mârțu, autorul primului implant cohlear din România](https://www.bzi.ro/prof-univ-dr-dan-martu-autorul-primului-implant-cohlear-din-romania-vine-la-bzi-live-nu-rata-povestea-unor-pacienti-afectati-de-lipsa-auzului-care-au-facut-trecerea-de-la-lumea-tacerii-la-cea-a-4148191) (BZI): prima implantare cohleară din România, 10 martie 2000, Spitalul Clinic de Recuperare Iași."
+linkuri_subsol:
+- [ochiul.html, "Lecția anterioară: Ochiul și simțul văzului"]
+- [nasul.html, "Lecția următoare: Nasul și simțul mirosului"]
+intrebari:
+- {id: "ur-m1", at: alcatuire, sec: alcatuire, t: mcq, q: "Ce rol are trompa lui Eustachio?", o: ["Duce undele sonore la timpan", "Asigură aceeași presiune a aerului pe ambele fețe ale timpanului", "Conține receptorii auditivi"], a: 1, e: "Trompa leagă urechea medie de faringe și egalează presiunea aerului de o parte și de alta a timpanului."}
+- {id: "ur-m2", at: alcatuire, sec: alcatuire, t: match, q: "Potrivește partea urechii cu locul ei.", pairs: [["pavilionul", "urechea externă"], ["oscioarele", "urechea medie"], ["melcul", "urechea internă"]], e: "Externă: pavilion și conduct. Medie: timpan, oscioare, trompă. Internă: canale semicirculare, vestibul, melc."}
+- {id: "ur-m3", at: alcatuire, sec: alcatuire, t: tf, q: "Între labirintul osos și cel membranos se află endolimfa.", a: false, e: "Între ele e perilimfa; endolimfa se află în interiorul labirintului membranos."}
+- {id: "ur-m4", at: auzul, sec: auzul, t: mcq, q: "Unde se află receptorul auditiv?", o: ["În canalele semicirculare", "În organul Corti, din melcul membranos", "În timpan"], a: 1, e: "Organul Corti, din canalul cohlear, are celulele receptoare ciliate ale auzului."}
+- {id: "ur-m5", at: auzul, sec: auzul, t: num, q: "Care este frecvența maximă (în Hz) pe care o aude urechea omului, după manual?", a: 20000, e: "Omul aude între 16 și 20.000 Hz. Peste 20.000 Hz sunt ultrasunetele."}
+- {id: "ur-m6", at: auzul, sec: auzul, t: tf, q: "Intensitatea unui sunet depinde de amplitudinea undei.", a: true, e: "Intensitatea depinde de amplitudine, înălțimea de frecvență, timbrul de armonice."}
+- {id: "ur-m7", at: echilibrul, sec: echilibrul, t: mcq, q: "Unde sunt receptorii pentru mișcarea de rotație?", o: ["În utriculă și saculă", "La baza canalelor semicirculare", "În organul Corti"], a: 1, e: "În dilatările de la baza canalelor semicirculare. Utricula și sacula simt echilibrul static și mișcarea rectilinie."}
+- {id: "ur-m8", at: echilibrul, sec: echilibrul, t: tf, q: "Otolitele sunt cristale de carbonat de calciu aflate în utriculă și saculă.", a: true, e: "Ele îndoaie cilii receptorilor când capul se înclină."}
+- {id: "ur-m9", at: igiena, sec: igiena, t: mcq, q: "De ce fac copiii otită mai ușor decât adulții?", o: ["Au timpanul mai subțire", "Trompa lui Eustachio e scurtă și orizontală", "Nu au cerumen"], a: 1, e: "Infecția din faringe urcă ușor pe trompa scurtă și orizontală în urechea medie."}
+- {id: "ur-1", at: final, sec: auzul, t: match, q: "Pune în ordine drumul vibrației: potrivește fiecare pas cu ce urmează după el.", pairs: [["timpanul", "ciocanul"], ["scărița", "fereastra ovală"], ["perilimfa", "endolimfa"], ["organul Corti", "nervul auditiv"]], e: "Timpan → ciocan → nicovală → scăriță → fereastra ovală → perilimfă → endolimfă → organul Corti → nervul auditiv → aria auditivă."}
+- {id: "ur-2", at: final, sec: alcatuire, t: mcq, q: "Care oscior are talpa pe membrana ferestrei ovale?", o: ["Ciocanul", "Nicovala", "Scărița"], a: 2, e: "Ciocanul e prins de timpan, nicovala e la mijloc, scărița se sprijină pe fereastra ovală."}
+- {id: "ur-3", at: final, sec: auzul, t: mcq, q: "Unde se formează senzația de auz?", o: ["În organul Corti", "În aria auditivă din lobul temporal", "În lobul occipital"], a: 1, e: "Organul Corti produce impulsul; senzația apare în aria auditivă din lobul temporal. Lobul occipital e pentru văz."}
+- {id: "ur-4", at: final, sec: alcatuire, t: tf, q: "Perforarea timpanului duce întotdeauna la surditate.", a: false, e: "Duce doar la scăderea acuității auditive la urechea respectivă."}
+- {id: "ur-5", at: final, sec: alcatuire, t: num, q: "Câte canale semicirculare are o ureche internă?", a: 3, e: "Trei, perpendiculare între ele, câte unul pentru fiecare direcție a spațiului."}
+- {id: "ur-6", at: final, sec: echilibrul, t: mcq, q: "La proba Romberg, o persoană se înclină mereu spre stânga. Ce arată asta?", o: ["O problemă vestibulară la urechea stângă", "O problemă la ochiul stâng", "Este normal"], a: 0, e: "La o deficiență vestibulară corpul se înclină spre partea urechii afectate."}
+- {id: "ur-7", at: final, sec: alcatuire, t: tf, q: "Nervul acustico-vestibular este perechea a VIII-a de nervi cranieni.", a: true, e: "El duce impulsurile de la receptorii auditivi și vestibulari spre creier."}
+- {id: "ur-8", at: final, sec: igiena, t: mcq, q: "Care sursă de zgomot ajunge la pragul durerii (peste 120 dB)?", o: ["Conversația obișnuită", "Aerul condiționat", "Motorul cu reacție"], a: 2, e: "Artificiile, motorul cu reacție și focul de armă depășesc 120 dB și pot produce efecte permanente."}

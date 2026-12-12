@@ -198,6 +198,8 @@ sectiuni:
 
     <div style="clear:both"></div>
 
+    <figure style="max-width:260px;margin:1em auto"><img src="../img/ishihara-9.webp" alt="Planșă din puncte colorate: cifre verzi pe fond portocaliu" loading="lazy" style="width:100%;height:auto;border-radius:50%"><figcaption>Ce număr vezi? O persoană cu vedere normală a culorilor citește <b>74</b>; o persoană cu daltonism roșu-verde poate citi <b>21</b> sau nimic. Atenție: pe un ecran, culorile nu sunt exacte, deci nu e un test medical. Planșă de Shinobu Ishihara, domeniu public, prin <a href="https://commons.wikimedia.org/wiki/File:Ishihara_9.png">Wikimedia Commons</a>.</figcaption></figure>
+
     [[mini]]
 - id: igiena
   titlu: "Ai grijă de ochii tăi"
@@ -256,6 +258,7 @@ surse:
 - "[Human photoreceptor topography](https://pubmed.ncbi.nlm.nih.gov/2324310/) (Curcio și colab., 1990, PubMed): în medie 92 de milioane de bastonașe și 4,6 milioane de conuri pe retină."
 - "[Your Blue Eyes Aren’t Really Blue](https://www.aao.org/salud-ocular/consejos/your-blue-eyes-arent-really-blue) (Academia Americană de Oftalmologie): ochii albaștri n-au pigment albastru; culoarea vine din împrăștierea luminii."
 - "[John Dalton](https://en.wikipedia.org/wiki/John_Dalton) (Wikipedia): lucrarea din 1794 despre vederea culorilor; analiza din 1995 a ochiului păstrat a arătat deuteranopie."
+- "[Ishihara test](https://en.wikipedia.org/wiki/Ishihara_test) (Wikipedia): planșa cu 74, citită 21 de persoanele cu daltonism roșu-verde."
 - "[Solar eclipse of August 11, 1999](https://en.wikipedia.org/wiki/Solar_eclipse_of_August_11,_1999) (Wikipedia): maximul eclipsei lângă Râmnicu Vâlcea (Ocnele Mari), totalitate 2 min 23 s; 14 cazuri de leziuni oculare raportate în Marea Britanie."
 linkuri_subsol:
 - [index.html, "Cuprinsul materiei"]
