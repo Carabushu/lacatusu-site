@@ -1,0 +1,107 @@
+slug: suprarenalele
+titlu: "Glandele suprarenale"
+eticheta: "Biologie · Unitatea 4 · Lecția 3 din 5"
+intrebare: "Cine îți face inima să bată nebunește când te sperii?"
+intro: "Două glande mici, așezate ca niște căciulițe pe rinichi, care te ajută să faci față **stresului**: de la un test greu până la un urs în pădure. Afli ce fac **cortizolul** și **adrenalina**."
+durata: cam 20 de minute
+descriere: "Glandele suprarenale pentru clasa a VII-a: localizare, cortizolul și adrenalina, reacția „luptă sau fugi”, boala Cushing și boala Addison."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Doi rinichi cu glandele suprarenale deasupra, din care pleacă adrenalina spre o inimă care bate">
+  <g fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="3">
+  <path d="M120 200 C80 205 80 320 125 325 C155 328 160 300 148 270 C160 240 158 196 120 200Z"/>
+  <path d="M280 200 C320 205 320 320 275 325 C245 328 240 300 252 270 C240 240 242 196 280 200Z"/>
+  </g>
+  <path d="M100 196 L120 158 L142 196Z M258 196 L280 158 L300 196Z" fill="#ffd166"/>
+  <path d="M200 70 C200 45 168 45 168 70 C168 95 200 110 200 122 C200 110 232 95 232 70 C232 45 200 45 200 70Z" fill="#fff"/>
+  <g fill="none" stroke="#ffd166" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 9">
+  <path d="M122 156 C130 120 160 100 182 104"/><path d="M278 156 C270 120 240 100 218 104"/>
+  </g>
+  <text x="200" y="360" fill="#fff" font-size="17" text-anchor="middle" font-family="Georgia,serif">suprarenalele, deasupra rinichilor</text>
+  <text x="250" y="70" fill="#fff" font-size="15" font-family="Georgia,serif">adrenalină!</text>
+  </svg>
+ghiceste:
+  intrebare: "Mergi seara pe o stradă și un câine sare brusc la gard, lătrând. În câteva secunde inima îți bate tare, respiri repede și tremuri. Iar după ce câinele a rămas în urmă, inima tot nu se liniștește câteva minute. Ce a pornit și ce a prelungit reacția?"
+  variante: "a) doar nervii, care se opresc imediat · b) nervii au dat alarma, iar un hormon din sânge, adrenalina, a ținut corpul în alertă · c) insulina, care îți dă energie"
+  raspuns: |
+    **b)** Sistemul nervos dă alarma în fracțiuni de secundă și comandă **glandelor suprarenale** să elibereze **adrenalină** în sânge. Hormonul ajunge la inimă, plămâni și mușchi și îi ține „în alertă” până se descompune. De aceea emoția nu dispare imediat.
+sectiuni:
+- id: suprarenale
+  titlu: "Două glande deasupra rinichilor"
+  toc: Suprarenalele
+  md: |
+    **Glandele suprarenale** sunt o **pereche**: câte una, în formă de triunghi, **deasupra fiecărui rinichi** (de aici numele: „supra” = deasupra, „ren” = rinichi). Ele te ajută să faci față **stresului** și fac doi hormoni pe care trebuie să-i știi:
+
+    :::cards
+    **Cortizolul** hormonul stresului de zi cu zi. Controlează arderea grăsimilor și a proteinelor, reglează **tensiunea arterială** și face ficatul să elibereze **glucoză** pentru energie rapidă (la stres, la sport).
+    **Adrenalina** hormonul situațiilor de urgență (frică, emoție, frig). Acționează **rapid** și pregătește corpul să **lupte sau să fugă**. O produc celule speciale, înrudite cu neuronii, din **partea centrală** a glandei.
+    :::
+
+    În mod normal, cortizolul e **mai mult dimineața** și **mai puțin noaptea**. Suprarenalele mai fac hormoni pentru **echilibrul sărurilor minerale** și hormoni care contribuie la apariția **caracterelor sexuale secundare** (barbă și voce mai groasă la băieți, depuneri de grăsime pe șolduri la fete).
+- id: adrenalina
+  titlu: "Adrenalina: luptă sau fugi"
+  toc: Adrenalina
+  md: |
+    :::chain
+    - Pericol! Sistemul nervos dă alarma.
+    - Suprarenalele eliberează **adrenalină** în sânge.
+    - Inima bate **mai repede**, respiri **mai repede**, pupilele se **dilată**.
+    - Mai multă **glucoză și oxigen** ajung la mușchi.
+    - Ai energie să fugi sau să te aperi.
+    :::
+
+    [[lab alarma]]
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Un tânăr traversează o pădure și dă nas în nas cu un urs. Ce efecte are întâlnirea asupra lui? a) pupile dilatate; b) inimă mai rapidă; c) respirație mai lentă; d) piele albă.
+
+    **Rezolvare:** Frica pornește eliberarea de **adrenalină**. Ea grăbește inima (**b**) și respirația (deci **nu** c), dilată pupilele (**a**) și trimite sângele spre mușchi, iar pielea **pălește** (**d**). Răspuns: **a, b, d**.
+    :::
+
+    :::ro Țara cu mulți urși
+    Exercițiul cu ursul din manual nu e deloc imaginar în România. Un studiu genetic al Institutului de Cercetări Silvice, publicat în 2025, estimează că în pădurile Carpaților trăiesc **până la 13.000 de urși bruni**, față de cam 8.000 cât se credea înainte. Unii experți contestă cifra, dar e sigur că România are una dintre cele mai mari populații de urși din Europa.
+    :::
+
+    Încearcă și tu, în siguranță: după ce urci în fugă câteva etaje, pune mâna pe piept și numără bătăile inimii timp de 15 secunde, apoi înmulțește cu 4. Efortul crește și el pulsul, la fel cum face adrenalina la emoții.
+- id: disfunctii
+  titlu: "Când cortizolul e prea mult sau prea puțin"
+  toc: Disfuncții
+  md: |
+    :::cards
+    **Prea mult cortizol: boala Cushing** tensiune mare (hipertensiune), mult zahăr în sânge, obezitate.
+    **Prea puțin: boala Addison** (hormonii părții externe a glandei) pierdere de apă (deshidratare), tensiune mică, piele mai închisă la culoare. Poate fi foarte gravă fără tratament.
+    :::
+
+    Și stresul care durează mult timp suprasolicită suprarenalele și poate îmbolnăvi corpul. De aceea somnul, mișcarea și pauzele contează.
+pe_scurt:
+- "**Suprarenalele** sunt o pereche de glande triunghiulare, **deasupra rinichilor**."
+- "**Cortizolul**: stresul zilnic; controlează arderea grăsimilor și proteinelor, tensiunea și eliberarea de glucoză din ficat. E mai mult dimineața."
+- "**Adrenalina**: urgențe (frică, emoție, frig), reacția **„luptă sau fugi”**: inimă și respirație mai rapide, pupile dilatate, mai multă glucoză și oxigen în sânge."
+- "Prea mult cortizol → **boala Cushing** (hipertensiune, glicemie mare, obezitate)."
+- "Prea puțin → **boala Addison** (deshidratare, tensiune mică, ten închis)."
+- "Suprarenalele mai fac hormoni pentru echilibrul mineral și caracterele sexuale secundare."
+greseli:
+- ["Adrenalina încetinește respirația ca să te calmezi.", "Adrenalina accelerează inima și respirația: pregătește corpul de luptă sau fugă."]
+- ["Boala Addison vine din prea mult cortizol.", "Addison = prea puțini hormoni ai părții externe; prea mult cortizol dă boala Cushing."]
+- ["Suprarenalele se află sub rinichi.", "Suprarenalele se află deasupra rinichilor („supra” = deasupra)."]
+glosar:
+- [cortizol, "hormon al suprarenalelor pentru stresul zilnic; reglează tensiunea și glucoza"]
+- [adrenalină, "hormon al suprarenalelor care pregătește corpul de „luptă sau fugi”"]
+- [hipertensiune, "tensiune arterială prea mare"]
+- [pupilodilatație, "mărirea pupilei"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea IV, lecția „Glandele suprarenale” și testul de evaluare al unității."
+- "[New data show Romania's brown bear population higher than previously thought](https://www.euronews.com/2025/04/15/new-data-show-romanias-brown-bear-population-higher-than-previously-thought) (Euronews, aprilie 2025): până la 13.000 de urși, studiu genetic al Institutului de Cercetări Silvice, față de 8.000 estimați anterior; rezervele WWF."
+linkuri_subsol:
+- [tiroida.html, "Lecția anterioară: Glanda tiroidă"]
+- [pancreasul.html, "Lecția următoare: Pancreasul endocrin"]
+intrebari:
+- {id: "su-m1", at: suprarenale, sec: suprarenale, t: mcq, q: "Unde se află glandele suprarenale?", o: ["deasupra rinichilor", "în fața traheii", "la baza encefalului"], a: 0, e: "„Supra” = deasupra, „ren” = rinichi."}
+- {id: "ge-m7", at: adrenalina, sec: adrenalina, t: mcq, q: "Ce efect NU are adrenalina?", o: ["Accelerează bătăile inimii", "Dilată pupilele", "Încetinește respirația"], a: 2, e: "Adrenalina pregătește corpul de „luptă sau fugi”: inimă și respirație mai rapide, pupile dilatate, mai multă glucoză și oxigen în sânge."}
+- {id: "ge-m8", at: disfunctii, sec: disfunctii, t: match, q: "Potrivește boala cu cauza ei.", pairs: [["boala Cushing", "prea mult cortizol"], ["boala Addison", "prea puțini hormoni din partea externă a suprarenalelor"]], e: "Cushing = exces de cortizol (tensiune mare, obezitate); Addison = deficit (deshidratare, tensiune mică, ten închis)."}
+- {id: "ge-6", at: final, sec: suprarenale, t: tf, q: "Glandele suprarenale secretă hormoni cu rol în adaptarea organismului la stres.", a: true, e: "Cortizolul (stresul zilnic) și adrenalina (urgențe, „luptă sau fugi”) vin din suprarenale."}
+- {id: "su-1", at: final, sec: adrenalina, t: mcq, q: "Adrenalina este eliberată mai ales:", o: ["după masă", "în situații de frică, emoție sau frig", "în timpul somnului adânc", "când bem multă apă"], a: 1, e: "Adrenalina e hormonul urgențelor: frică, emoție, frig."}
+- {id: "su-2", at: final, sec: suprarenale, t: tf, q: "Nivelul de cortizol este, în mod normal, mai mare dimineața și mai mic noaptea.", a: true, e: "Cortizolul urmează un ritm zilnic: crește dimineața, scade noaptea."}
+- {id: "su-3", at: final, sec: disfunctii, t: mcq, q: "Hipertensiunea, glicemia crescută și obezitatea sunt semne ale:", o: ["bolii Addison", "bolii Cushing", "mixedemului", "diabetului insipid"], a: 1, e: "Boala Cushing vine din prea mult cortizol."}
+- {id: "su-4", at: final, sec: disfunctii, t: tf, q: "Boala Addison se manifestă prin deshidratare, tensiune arterială scăzută și ten închis la culoare.", a: true, e: "Addison = prea puțini hormoni ai părții externe a suprarenalelor."}
+- {id: "su-5", at: final, sec: suprarenale, t: match, q: "Potrivește hormonul cu rolul lui.", pairs: [["cortizol", "stresul de zi cu zi, glucoză din ficat"], ["adrenalină", "reacția rapidă „luptă sau fugi”"]], e: "Ambele vin din suprarenale; cortizolul lucrează zilnic, adrenalina la urgențe."}
+- {id: "su-6", at: final, sec: adrenalina, t: mcq, q: "De ce crește adrenalina cantitatea de glucoză și oxigen din sânge?", o: ["ca să te adoarmă", "ca mușchii să aibă energie de luptă sau fugă", "ca să scadă tensiunea", "ca să se depoziteze grăsime"], a: 1, e: "Mușchii au nevoie de glucoză și oxigen ca să producă rapid energie."}

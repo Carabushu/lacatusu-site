@@ -1,0 +1,117 @@
+slug: pancreasul
+titlu: "Pancreasul endocrin"
+eticheta: "Biologie · Unitatea 4 · Lecția 4 din 5"
+intrebare: "Ce se întâmplă în corpul tău după ce mănânci o prăjitură?"
+intro: "Zahărul din ea ajunge repede în sânge, iar o glandă din spatele stomacului trebuie să-l pună la locul lui. Afli cum țin **insulina** și **glucagonul** glicemia în echilibru și ce este **diabetul zaharat**."
+durata: cam 25 de minute
+descriere: "Pancreasul endocrin pentru clasa a VII-a: glandă mixtă, insulina și glucagonul, glicemia, diabetul zaharat, Nicolae Paulescu."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Pancreasul în spatele stomacului, cu o balanță între insulină și glucagon">
+  <path d="M150 90 C110 90 100 150 130 190 C160 230 240 230 260 190 C280 150 250 110 220 120 C200 126 190 90 150 90Z" fill="rgba(255,255,255,.14)" stroke="#fff" stroke-width="3"/>
+  <text x="150" y="160" fill="#fff" font-size="15" font-family="Georgia,serif" opacity=".85">stomac</text>
+  <path d="M90 250 C110 228 170 236 220 236 C260 236 300 226 310 240 C320 256 280 262 240 262 C190 262 140 272 110 268 C90 266 82 258 90 250Z" fill="#ffd166"/>
+  <text x="200" y="300" fill="#fff" font-size="17" text-anchor="middle" font-family="Georgia,serif">pancreasul</text>
+  <g stroke="#fff" stroke-width="3" fill="none"><path d="M200 320 L200 380 M120 336 L280 324"/></g>
+  <circle cx="120" cy="350" r="18" fill="#fff"/><circle cx="280" cy="338" r="18" fill="rgba(255,255,255,.4)"/>
+  <text x="120" y="390" fill="#fff" font-size="13" text-anchor="middle" font-family="Georgia,serif">insulină ↓</text>
+  <text x="280" y="378" fill="#fff" font-size="13" text-anchor="middle" font-family="Georgia,serif">glucagon ↑</text>
+  </svg>
+ghiceste:
+  intrebare: "Ai mâncat la prânz o porție mare de paste, iar seara n-ai mai mâncat nimic până a doua zi. Cum crezi că s-a schimbat cantitatea de glucoză din sângele tău?"
+  variante: "a) a crescut mult și a rămas sus până dimineața · b) a crescut după masă, apoi a revenit aproape de normal și a rămas stabilă peste noapte · c) a scăzut la zero peste noapte"
+  raspuns: |
+    **b)** După masă, glicemia crește, dar pancreasul eliberează **insulină** și o aduce înapoi. Peste noapte, când nu mănânci, eliberează **glucagon**, iar ficatul scoate glucoză din rezervă. Rezultatul: glicemia rămâne aproape constantă. Asta e treaba pancreasului endocrin.
+sectiuni:
+- id: pancreas
+  titlu: "O glandă cu două meserii"
+  toc: Pancreasul
+  md: |
+    **Pancreasul** stă în **abdomen**, **în spatele stomacului**, între **duoden** și **splină**. E o **glandă mixtă**:
+
+    :::cards
+    **Partea exocrină (cam 98%)** face un **suc digestiv** plin de enzime, care ajunge prin **canale** în duoden. Ajută la digestie.
+    **Partea endocrină (cam 2%)** grupuri mici de celule care varsă **hormoni direct în sânge**: **insulina** și **glucagonul**.
+    :::
+
+    [[fig insula-pancreas.webp | O insulă pancreatică văzută la microscop, cu celule colorate în albastru și roșu | Partea endocrină a pancreasului: o „insulă” de celule, văzută la microscop după o colorare specială. **Albastru**: celulele care fac **insulină**; **roșu**: celulele care fac **glucagon**. Foto: Afferent, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Human_pancreatic_islet.jpg).]]
+
+- id: glicemie
+  titlu: "Insulina și glucagonul"
+  toc: Glicemia
+  md: |
+    Amândoi hormonii reglează **glicemia**, adică **cantitatea de glucoză din sânge**. Manualul dă ca valoare normală **0,8–1 g de glucoză la 1 litru de sânge**.
+
+    :::cards
+    **Insulina scade glicemia** După ce mănânci, glucoza din sânge crește. Pancreasul eliberează insulină, iar glucoza intră în celule, e folosită sau depozitată pentru mai târziu.
+    **Glucagonul crește glicemia** Când n-ai mâncat de mult (sau faci efort), glicemia scade. Pancreasul eliberează glucagon, iar ficatul scoate glucoză din rezervă.
+    :::
+
+    Cei doi lucrează ca o balanță: unul trage în jos, celălalt în sus, iar glicemia rămâne aproape constantă.
+
+    [[lab glicemie]]
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Completează: „Insulina este un hormon care ... glicemia.” Apoi explică ce se întâmplă cu glicemia unui om la două ore după prânz.
+
+    **Rezolvare:** Insulina **scade** glicemia. La prânz glucoza din mâncare intră în sânge și glicemia crește; pancreasul eliberează insulină, iar după aproximativ două ore glicemia a revenit aproape de normal (0,8–1 g/l, după manual).
+    :::
+
+- id: diabet
+  titlu: "Diabetul zaharat"
+  toc: Diabetul
+  md: |
+    :::cards
+    **Prea puțină insulină: diabet zaharat** glicemie mare, multă urină care conține glucoză, sete exagerată, foame, lipsă de energie, oboseală.
+    **Prea multă insulină** glicemia scade prea mult, iar creierul suferă primul: neliniște, dezorientare, slăbiciune, tremur, transpirații.
+    :::
+
+    :::box Nu confunda cele două „diabeturi”
+    **Diabet zaharat** = prea puțină **insulină** (pancreas): urină **cu glucoză**. **Diabet insipid** = prea puțină **vasopresină** (hipotalamus–hipofiză): urină multă, **diluată**, fără gust dulce („insipid”). Ambele dau sete mare, de aceea se încurcă ușor.
+    :::
+
+    :::test
+    Glicemia normală: **0,8–1 g/l**. Diabetul zaharat apare când **scade secreția de insulină**.
+    ---
+    Laboratoarele dau de obicei, pe nemâncate, **70–99 mg/dl**, adică cam **0,7–1 g/l**; o valoare de **1,26 g/l** sau mai mare indică de obicei diabet. Există mai multe tipuri: în **tipul 1** (cam 6 din 100 de cazuri, adesea la copii) pancreasul nu mai face insulină; în **tipul 2** (cam 9 din 10 cazuri) insulina există, dar celulele **nu mai răspund bine** la ea.
+    :::
+
+    :::ro Paulescu și insulina
+    <figure style="float:right;width:38%;max-width:200px;margin:0 0 8px 14px"><img src="../img/paulescu.webp" alt="Portret al lui Nicolae C. Paulescu" loading="lazy" style="width:100%;height:auto;border-radius:6px"><figcaption>Nicolae C. Paulescu. Domeniu public, prin <a href="https://commons.wikimedia.org/wiki/File:Nicolae_Constantin_Paulescu.jpg">Wikimedia Commons</a>.</figcaption></figure>
+
+    Medicul și fiziologul român **Nicolae C. Paulescu** a publicat în **1921**, la Paris, rezultatele obținute cu un extract din pancreas, pe care l-a numit **pancreină** și care scădea glicemia la animale cu diabet. În **aprilie 1922** a primit brevet românesc pentru metoda de fabricare. Premiul Nobel pentru descoperirea insulinei a fost dat în **1923** lui Frederick Banting și John Macleod, de la Universitatea din Toronto (Canada); Paulescu a scris comitetului Nobel că el descoperise primul substanța. Istoricii amintesc și că Paulescu a susținut idei antisemite, condamnate astăzi: poți recunoaște o contribuție științifică fără să aprobi tot ce a crezut un om.
+    :::
+pe_scurt:
+- "**Pancreasul** e în abdomen, **în spatele stomacului**, între duoden și splină. E o **glandă mixtă**: 98% exocrin (suc digestiv, prin canale în duoden), 2% endocrin (hormoni în sânge)."
+- "**Glicemia** = cantitatea de glucoză din sânge. Valoarea normală după manual: **0,8–1 g/l**."
+- "**Insulina scade glicemia** (e eliberată după masă). **Glucagonul crește glicemia** (e eliberat când n-ai mâncat de mult)."
+- "Prea puțină insulină → **diabet zaharat**: glicemie mare, urină multă cu glucoză, sete, foame, oboseală."
+- "Prea multă insulină → glicemie prea mică: neliniște, dezorientare, tremur, transpirații."
+- "Românul **Nicolae Paulescu** a fost un pionier al cercetărilor despre insulină (pancreina, 1921)."
+greseli:
+- ["Insulina crește glicemia.", "Insulina scade glicemia; glucagonul o crește."]
+- ["Pancreasul este o glandă endocrină.", "Pancreasul este o glandă mixtă: exocrină (suc digestiv) și endocrină (insulină, glucagon)."]
+- ["Diabetul insipid și diabetul zaharat sunt aceeași boală.", "Diabetul insipid vine din lipsa vasopresinei; diabetul zaharat, din lipsa insulinei."]
+glosar:
+- [glicemie, "cantitatea de glucoză din sânge"]
+- [insulină, "hormon al pancreasului care scade glicemia"]
+- [glucagon, "hormon al pancreasului care crește glicemia"]
+- [diabet zaharat, "boală în care insulina lipsește sau nu acționează, iar glicemia rămâne mare"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea IV, lecția „Pancreasul endocrin”, articolul „Prea mult zahăr” și testul de evaluare al unității."
+- "[Blood sugar test](https://medlineplus.gov/ency/article/003482.htm) (MedlinePlus, Biblioteca Națională de Medicină a SUA): glicemia normală pe nemâncate 70–99 mg/dl; 126 mg/dl sau mai mult indică de obicei diabet."
+- "[Prevalence of Diagnosed Diabetes in Adults by Diabetes Type, 2016](https://www.cdc.gov/mmwr/volumes/67/wr/mm6712a2.htm) (CDC, SUA): tipul 1 cam 5,8%, tipul 2 cam 90,9% din cazurile diagnosticate la adulți."
+- "[Nicolae Paulescu](https://en.wikipedia.org/wiki/Nicolae_Paulescu) (Wikipedia): articolul din august 1921, brevetul din 10 aprilie 1922 (nr. 6254), Nobelul din 1923 dat lui Banting și Macleod, ideile antisemite."
+linkuri_subsol:
+- [suprarenalele.html, "Lecția anterioară: Glandele suprarenale"]
+- [glandele.html, "Lecția următoare: Recapitulare"]
+intrebari:
+- {id: "ge-m10", at: pancreas, sec: pancreas, t: num, q: "Pancreasul are cam 98% secreție exocrină. Cam ce procent din el este endocrin?", a: 2, e: "Restul de aproximativ 2% sunt grupurile de celule care fac insulină și glucagon."}
+- {id: "ge-m9", at: glicemie, sec: glicemie, t: mcq, q: "Ce hormon eliberează pancreasul după ce ai mâncat o prăjitură?", o: ["Glucagon", "Insulină", "Adrenalină"], a: 1, e: "După masă glicemia crește, iar insulina o scade la loc. Glucagonul face invers, când n-ai mâncat de mult."}
+- {id: "pa-m1", at: diabet, sec: diabet, t: tf, q: "În diabetul zaharat, urina conține glucoză.", a: true, e: "Glicemia e atât de mare încât rinichii lasă glucoza să treacă în urină; de aceea se pierde și multă apă."}
+- {id: "ge-8", at: final, sec: diabet, t: mcq, q: "Diabetul zaharat apare când:", o: ["scade secreția de insulină", "crește secreția de insulină", "scade secreția de vasopresină", "crește secreția de glucagon"], a: 0, e: "După manual, diabetul zaharat apare la scăderea secreției de insulină: glicemie mare, glucoză în urină, sete, oboseală."}
+- {id: "pa-1", at: final, sec: glicemie, t: mcq, q: "Rolul insulinei în organism constă în:", o: ["eliminarea apei din organism", "scăderea cantității de glucoză din sânge", "reținerea apei în organism", "creșterea cantității de glucoză din sânge"], a: 1, e: "Insulina scade glicemia: glucoza intră în celule sau e depozitată."}
+- {id: "pa-2", at: final, sec: glicemie, t: tf, q: "Glucagonul este eliberat când glicemia scade prea mult și are rolul de a o crește.", a: true, e: "Glucagonul face ficatul să scoată glucoză din rezervă; lucrează invers față de insulină."}
+- {id: "pa-3", at: final, sec: pancreas, t: mcq, q: "Pancreasul se află:", o: ["în cutia craniană", "în fața traheii", "în abdomen, în spatele stomacului", "deasupra rinichilor"], a: 2, e: "Pancreasul e în cavitatea abdominală, în spatele stomacului, între duoden și splină."}
+- {id: "pa-4", at: final, sec: glicemie, t: match, q: "Potrivește.", pairs: [["insulina", "scade glicemia"], ["glucagonul", "crește glicemia"], ["glicemia", "cantitatea de glucoză din sânge"]], e: "Cei doi hormoni ai pancreasului lucrează ca o balanță asupra glicemiei."}
+- {id: "pa-5", at: final, sec: diabet, t: mcq, q: "Excesul de insulină duce la:", o: ["sete exagerată și urină multă", "neliniște, tremur, transpirații, din cauza glicemiei prea mici", "gușă", "acromegalie"], a: 1, e: "Prea multă insulină scade glicemia prea mult; creierul suferă primul."}
+- {id: "pa-6", at: final, sec: diabet, t: tf, q: "Diabetul zaharat și diabetul insipid au aceeași cauză.", a: false, e: "Diabetul zaharat vine din lipsa insulinei (pancreas), diabetul insipid din lipsa vasopresinei (hipotalamus–hipofiză)."}

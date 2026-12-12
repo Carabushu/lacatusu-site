@@ -1,0 +1,155 @@
+slug: hipofiza
+titlu: "Glandele endocrine la om. Hipofiza"
+eticheta: "Biologie · Unitatea 4 · Lecția 1 din 5"
+intrebare: "De ce unii oameni cresc peste 2 metri, iar alții rămân mici?"
+intro: "Răspunsul stă într-o glandă cât un bob de mazăre, la baza creierului. Afli întâi ce sunt glandele endocrine și hormonii, apoi cum conduce **hipofiza** celelalte glande."
+durata: cam 25 de minute
+descriere: "Glandele endocrine și hipofiza, pentru clasa a VII-a: glande exocrine, endocrine și mixte, hormonii, hormonul de creștere, nanism, gigantism, acromegalie, vasopresina și oxitocina."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Capul unui om, cu creierul și hipofiza luminoasă la baza lui, de unde pleacă semnale spre corp">
+  <g fill="rgba(255,255,255,.14)" stroke="#fff" stroke-width="3">
+  <path d="M120 250 C90 200 95 110 170 80 C240 52 320 90 325 170 C328 215 305 240 290 255 L292 320 L210 320 L205 290 C170 292 140 280 120 250Z"/>
+  </g>
+  <path d="M150 170 C150 115 200 95 245 105 C295 115 310 160 295 195 C280 225 240 230 205 222 C175 216 150 205 150 170Z" fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="2"/>
+  <path d="M222 222 L226 240" stroke="#ffd166" stroke-width="4"/>
+  <circle cx="227" cy="248" r="10" fill="#ffd166"/>
+  <g fill="none" stroke="#ffd166" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 9">
+  <path d="M235 256 C270 290 300 330 330 370"/><path d="M220 258 C200 300 180 340 160 380"/>
+  </g>
+  <text x="250" y="262" fill="#fff" font-size="17" font-family="Georgia,serif">hipofiza</text>
+  <text x="175" y="160" fill="#fff" font-size="14" font-family="Georgia,serif" opacity=".85">encefal</text>
+  </svg>
+ghiceste:
+  intrebare: "Un baschetbalist are 2,20 m. Un actor are 1,30 m și e perfect proporționat. Amândoi sunt la fel de inteligenți ca oricine. Ce au în comun?"
+  variante: "a) au mâncat mult, respectiv puțin în copilărie · b) la amândoi, în copilărie, hipofiza a făcut prea mult, respectiv prea puțin hormon de creștere · c) au o boală a tiroidei"
+  raspuns: |
+    **b)** se poate. Înălțimea depinde mult de gene și de hrană, dar o talie foarte mare sau foarte mică poate veni și de la **hipofiză**: prea mult **hormon de creștere** în copilărie dă **gigantism**, prea puțin dă **nanism hipofizar**. În ambele cazuri inteligența nu e afectată. Afli totul mai jos.
+sectiuni:
+- id: glande
+  titlu: "Glande cu canal și glande fără canal"
+  toc: Glandele
+  md: |
+    Ai întâlnit deja glande: transpiri prin **glandele sudoripare**, lacrimi îți dau **glandele lacrimale**, saliva vine din **glandele salivare**. O glandă este un grup de celule din **țesut epitelial** specializate să **secrete** (să producă și să elimine) o substanță.
+
+    Manualul le împarte după un singur criteriu: **are glanda un canal de excreție?**
+
+    :::cards
+    **Glande exocrine** (cu secreție externă) Au canal. Produsul ajunge la suprafața pielii sau într-o cavitate. Ex.: sudoripare, sebacee, salivare, lacrimale.
+    **Glande endocrine** (cu secreție internă) N-au canal. Produsul, numit **hormon**, se varsă direct în **sânge**. Ex.: hipofiza, tiroida, suprarenalele.
+    **Glande mixte** Fac și una, și alta. Ex.: **pancreasul** și **glandele sexuale** (ovare, testicule).
+    :::
+
+    Toate glandele endocrine formează împreună **sistemul endocrin**. Știința care le studiază se numește **endocrinologie**.
+
+    :::ro Unul dintre fondatorii endocrinologiei
+    În **1909**, medicii români **Constantin I. Parhon** și **Moise Goldstein** au publicat cartea „Secrețiile interne”, considerată una dintre primele cărți de endocrinologie din lume. Institutul de Endocrinologie din București îi poartă azi numele lui Parhon. Parhon a fost și primul șef al statului în Republica Populară Română (1947–1952).
+    :::
+- id: hormoni
+  titlu: "Hormonii: scrisori trimise prin sânge"
+  toc: Hormonii
+  md: |
+    **Hormonii** sunt mesageri chimici. Sunt produși în cantități foarte mici, călătoresc prin sânge și acționează **la distanță** de glanda care i-a făcut, pe **organe-țintă**. Un organ-țintă are **receptori** potriviți pentru hormonul acela, ca o broască pentru o anumită cheie. Un hormon poate avea rol **stimulator** (pornește sau grăbește o activitate) sau **inhibitor** (o încetinește). În corpul tău există zeci de hormoni diferiți.
+
+    Sistemul endocrin lucrează în echipă cu sistemul nervos: amândouă asigură creșterea, dezvoltarea și echilibrul corpului. Diferența: un impuls nervos e ca un telefon (rapid, scurt), un hormon e ca o scrisoare trimisă tuturor (**mai lent**, dar cu efect **de lungă durată**).
+
+    Când o glandă nu merge cum trebuie, apare o **disfuncție**:
+
+    :::cards
+    **Hiposecreție** glanda produce **prea puțin** hormon.
+    **Hipersecreție** glanda produce **prea mult** hormon.
+    :::
+
+    Principalele glande endocrine: **hipofiza**, **tiroida**, **glandele suprarenale** (o pereche), **pancreasul endocrin** și **glandele sexuale** (le studiezi la Reproducere). Mai există **paratiroidele** (două perechi), **timusul** și **epifiza**, care se micșorează (involuează) în jurul pubertății. Pe toate le găsești pe harta din [Recapitulare](glandele.html#harta).
+- id: hipofiza
+  titlu: "Hipofiza, dirijorul orchestrei"
+  toc: Hipofiza
+  md: |
+    **Hipofiza** (glanda pituitară) e cât un **bob de mazăre** și stă la **baza encefalului**, în cutia craniană. E numită **„dirijorul” sistemului endocrin**, pentru că produce hormoni care **controlează activitatea altor glande endocrine**: tiroida, suprarenalele, glandele sexuale. Tot ea pornește dezvoltarea foliculilor din ovare la femei și producerea spermatozoizilor la bărbați.
+
+    Dar și dirijorul are un șef: **hipotalamusul**, o parte a creierului aflată chiar deasupra ei. Cele două sunt legate printr-o **tijă** în care trec prelungiri (axoni) ale neuronilor din hipotalamus și vase de sânge. Hipotalamusul trimite pe acolo hormoni care pornesc sau opresc hipofiza. Aici se vede cel mai bine cum sistemul nervos și cel endocrin lucrează împreună.
+
+    :::chain
+    - **Hipotalamusul** (creier) simte ce îi trebuie corpului.
+    - Trimite hormoni spre **hipofiză**, prin tijă.
+    - Hipofiza trimite hormoni prin sânge spre **alte glande** (tiroida, suprarenalele, glandele sexuale).
+    - Acele glande își fac propriii hormoni, care acționează pe **organele-țintă**.
+    :::
+- id: crestere
+  titlu: "Hormonul de creștere"
+  toc: Creșterea
+  md: |
+    **Hormonul de creștere** (somatotrop) face să crească oasele, mușchii și organele interne (nu și creierul). La copii stimulează creșterea în înălțime, iar la adulți păstrează masa mușchilor și tăria oaselor. Efectul unei disfuncții depinde de **vârsta** la care apare:
+
+    | | Prea puțin (hiposecreție) | Prea mult (hipersecreție) |
+    |---|---|---|
+    | **La copil** | **nanism hipofizar**: talie mică, dar proporționată | **gigantism**: talie foarte mare (peste 2 m) |
+    | **La adult** | (nu se cere) | **acromegalie**: cresc mâinile, picioarele, nasul, buzele, mandibula și unele organe (inima, ficatul, limba) |
+
+    În nanismul hipofizar și în gigantism **inteligența nu este afectată**. La adult oasele nu mai pot crește în lungime, de aceea excesul de hormon îi mărește doar extremitățile.
+
+    [[lab crestere]]
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Stabilește dacă enunțul e adevărat (A) sau fals (F): „Hipersecreția hormonului de creștere produce la copil nanism hipofizar.”
+
+    **Rezolvare:** „Hiper” = prea mult. Prea mult hormon de creștere la copil dă **gigantism**, nu nanism. Enunțul e **F**. Ca să-l corectezi, schimbi un singur cuvânt: „**Hiposecreția** hormonului de creștere produce la copil nanism hipofizar.”
+    :::
+- id: vasopresina
+  titlu: "Doi hormoni „împrumutați” de la hipotalamus"
+  toc: Vasopresina
+  md: |
+    Hipofiza **depozitează și eliberează** doi hormoni făcuți de **hipotalamus**:
+
+    :::cards
+    **Vasopresina** face rinichii să **rețină apa** în corp și strânge vasele de sânge (crește tensiunea). Prea puțină vasopresină: **diabet insipid**, cu foarte multă urină și sete exagerată.
+    **Oxitocina** declanșează **nașterea** și ajută la eliminarea laptelui când mama alăptează.
+    :::
+
+    :::box Atenție la capcană
+    „Vasopresina este produsă de hipofiză” este **fals**: ea e produsă de **hipotalamus** și doar **depozitată** și eliberată de hipofiză. Testul din manual are exact această întrebare.
+    :::
+
+    Când te bucuri, hipotalamusul și hipofiza eliberează și **endorfine**, substanțe care îți dau o stare de bine.
+pe_scurt:
+- "Glandele **exocrine** au canal (sudoripare, salivare), cele **endocrine** n-au canal și varsă **hormoni** în **sânge**, cele **mixte** fac ambele (pancreasul, glandele sexuale)."
+- "**Hormonii** sunt mesageri chimici, produși în cantități mici, care acționează la distanță pe **organe-țintă**. Sistemul endocrin acționează **mai lent** și **mai mult timp** decât cel nervos."
+- "**Hiposecreție** = prea puțin hormon; **hipersecreție** = prea mult."
+- "**Hipofiza** stă la baza encefalului, e cât un bob de mazăre, e controlată de **hipotalamus** și conduce celelalte glande endocrine („dirijorul”)."
+- "**Hormonul de creștere**: puțin la copil → **nanism hipofizar**; mult la copil → **gigantism**; mult la adult → **acromegalie**. Inteligența nu e afectată."
+- "**Vasopresina** (reține apa; lipsa ei → **diabet insipid**) și **oxitocina** (naștere, lapte) sunt făcute de hipotalamus și depozitate în hipofiză."
+greseli:
+- ["Vasopresina este produsă de hipofiză.", "Vasopresina este produsă de hipotalamus; hipofiza doar o depozitează și o eliberează."]
+- ["Hipersecreția hormonului de creștere la copil produce nanism hipofizar.", "Hiposecreția (prea puțin hormon) produce nanism; hipersecreția la copil produce gigantism."]
+- ["Acromegalia îl face pe adult mai înalt.", "La adult înălțimea nu se mai schimbă; acromegalia mărește mâinile, picioarele, nasul, buzele, mandibula și unele organe."]
+- ["Glandele endocrine își varsă produsul printr-un canal.", "Glandele endocrine n-au canal: hormonul intră direct în sânge."]
+glosar:
+- [glandă endocrină, "glandă fără canal, care își varsă produsul (hormonul) direct în sânge"]
+- [glandă mixtă, "glandă cu secreție externă și internă (pancreasul, glandele sexuale)"]
+- [hormon, "mesager chimic produs de o glandă endocrină, care acționează la distanță pe organe-țintă"]
+- [organ-țintă, "organ cu receptori pentru un anumit hormon, care răspunde la el"]
+- [hiposecreție, "secreție de hormon prea mică"]
+- [hipersecreție, "secreție de hormon prea mare"]
+- [acromegalie, "mărirea extremităților și a unor organe la adult, din cauza excesului de hormon de creștere"]
+- [diabet insipid, "boală dată de lipsa vasopresinei: urină multă, diluată, și sete mare"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea IV, lecția „Glandele endocrine la om. Hipofiza” și testul de evaluare al unității."
+- "[17.3 The Pituitary Gland and Hypothalamus](https://openstax.org/books/anatomy-and-physiology/pages/17-3-the-pituitary-gland-and-hypothalamus) (OpenStax, Anatomy and Physiology): vasopresina și oxitocina făcute în hipotalamus și depozitate în hipofiză; gigantism, acromegalie, nanism hipofizar, diabet insipid."
+- "[Constantin Ion Parhon](https://en.wikipedia-on-ipfs.org/wiki/Constantin_Ion_Parhon) (copie a Wikipedia în engleză): cartea „Secrețiile interne” (1909), scrisă cu Moise Goldstein; șef al statului 1947–1952."
+linkuri_subsol:
+- [vertebrate.html, "Lecția anterioară: Simțurile la vertebrate"]
+- [tiroida.html, "Lecția următoare: Glanda tiroidă"]
+intrebari:
+- {id: "ge-m1", at: glande, sec: glande, t: mcq, q: "Prin ce se deosebește o glandă endocrină de una exocrină?", o: ["Este mai mare", "Nu are canal și își varsă produsul în sânge", "Produce doar substanțe digestive"], a: 1, e: "Glandele endocrine n-au canal de excreție: hormonul ajunge direct în sânge. Cele exocrine (sudoripare, salivare) au canal."}
+- {id: "ge-m2", at: hormoni, sec: hormoni, t: tf, q: "Acțiunea sistemului endocrin este mai rapidă și mai scurtă decât a sistemului nervos.", a: false, e: "Invers: hormonii acționează mai lent, dar efectul lor durează mai mult."}
+- {id: "hp-m1", at: hormoni, sec: hormoni, t: mcq, q: "Cum se numește situația în care o glandă produce prea puțin hormon?", o: ["hipersecreție", "hiposecreție", "excreție"], a: 1, e: "„Hipo” = sub, prea puțin. „Hiper” = peste, prea mult."}
+- {id: "ge-m4", at: hipofiza, sec: hipofiza, t: tf, q: "Hipofiza produce hormoni care controlează activitatea altor glande endocrine.", a: true, e: "De aceea e numită „dirijorul” sistemului endocrin; ea însăși e controlată de hipotalamus."}
+- {id: "ge-m3", at: crestere, sec: crestere, t: mcq, q: "Un adult are mâinile, picioarele, nasul și mandibula tot mai mari. Ce se întâmplă?", o: ["Gigantism: prea puțin hormon de creștere", "Acromegalie: prea mult hormon de creștere", "Nanism hipofizar"], a: 1, e: "La adult, excesul de hormon de creștere produce acromegalie: cresc extremitățile, nu înălțimea."}
+- {id: "hp-m2", at: vasopresina, sec: vasopresina, t: mcq, q: "Ce hormon declanșează nașterea?", o: ["vasopresina", "oxitocina", "hormonul de creștere"], a: 1, e: "Oxitocina declanșează nașterea și ajută la eliminarea laptelui. Vasopresina reține apa în corp."}
+- {id: "ge-2", at: final, sec: vasopresina, t: mcq, q: "Setea exagerată și eliminarea unei cantități mari de urină diluată sunt simptome pentru:", o: ["gigantism", "nanism tiroidian", "diabet insipid", "nanism hipofizar"], a: 2, e: "Lipsa vasopresinei face ca rinichii să nu rețină apa: urină multă, diluată, și sete mare."}
+- {id: "ge-4", at: final, sec: vasopresina, t: tf, q: "Hormonul vasopresină este produs de hipofiză.", a: false, e: "Vasopresina e produsă de hipotalamus; hipofiza o depozitează și o eliberează în sânge."}
+- {id: "ge-7", at: final, sec: glande, t: mcq, q: "Care dintre următoarele este o glandă mixtă?", o: ["tiroida", "pancreasul", "hipofiza", "glanda salivară"], a: 1, e: "Pancreasul face suc digestiv (exocrin, prin canale) și insulină și glucagon (endocrin, în sânge)."}
+- {id: "hp-1", at: final, sec: crestere, t: mcq, q: "Acromegalia este determinată de:", o: ["hipersecreția de hormoni tiroidieni", "hiposecreția de hormoni tiroidieni", "hipersecreția de hormon de creștere", "hiposecreția de hormon de creștere"], a: 2, e: "Acromegalia apare la adult, când hipofiza face prea mult hormon de creștere."}
+- {id: "hp-2", at: final, sec: crestere, t: tf, q: "În gigantism și în nanismul hipofizar, intelectul nu este afectat.", a: true, e: "Hormonul de creștere nu acționează asupra creierului, așa că inteligența rămâne normală."}
+- {id: "hp-3", at: final, sec: hipofiza, t: mcq, q: "Hipofiza se află:", o: ["în fața traheii", "deasupra rinichilor", "la baza encefalului, în cutia craniană", "în spatele stomacului"], a: 2, e: "Hipofiza stă la baza encefalului, sub hipotalamus. În fața traheii e tiroida, deasupra rinichilor sunt suprarenalele, în spatele stomacului e pancreasul."}
+- {id: "hp-4", at: final, sec: glande, t: match, q: "Potrivește tipul de glandă cu un exemplu.", pairs: [["glandă exocrină", "glanda sudoripară"], ["glandă endocrină", "hipofiza"], ["glandă mixtă", "pancreasul"]], e: "Exocrinele au canal (sudoripare, salivare), endocrinele varsă hormoni în sânge (hipofiza, tiroida), mixtele fac ambele (pancreasul, glandele sexuale)."}
+- {id: "hp-5", at: final, sec: hipofiza, t: tf, q: "Hipofiza funcționează sub controlul hipotalamusului.", a: true, e: "Hipotalamusul, parte a creierului, trimite hormoni prin tijă și pornește sau oprește hipofiza."}

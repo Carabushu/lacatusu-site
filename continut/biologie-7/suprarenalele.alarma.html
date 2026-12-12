@@ -1,0 +1,55 @@
+<div class="lab" id="lab-alarma">
+<h3>Laborator: alarma „luptă sau fugi”</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: ce face adrenalina?</button></div>
+<div class="grid">
+<svg viewBox="0 0 320 300" role="img" aria-label="Corpul în repaus și în alertă: inima, respirația, pupila și glucoza din sânge">
+<g font-size="13" fill="#555c6b">
+<text x="20" y="30">Inima (bătăi/minut)</text><text class="bpm" x="20" y="62" font-size="30" font-weight="700" fill="#c1121f">75</text>
+<path class="inima" d="M250 40 C250 22 228 22 228 40 C228 56 250 66 250 74 C250 66 272 56 272 40 C272 22 250 22 250 40Z" fill="#c1121f" style="transform-origin:250px 50px"/>
+<text x="20" y="100">Respirații/minut</text><text class="rsp" x="20" y="132" font-size="30" font-weight="700" fill="#2a9d8f">15</text>
+<text x="20" y="170">Pupila</text>
+<circle cx="250" cy="160" r="26" fill="#fff" stroke="#888" stroke-width="2"/><circle cx="250" cy="160" r="15" fill="#6c8ebf"/><circle class="pup" cx="250" cy="160" r="5" fill="#10131a"/>
+<text x="20" y="215">Glucoză și oxigen spre mușchi</text>
+<rect x="20" y="226" width="200" height="16" rx="8" fill="#dfe2e8"/><rect class="glu" x="20" y="226" width="70" height="16" rx="8" fill="#ffb703"/>
+<text x="20" y="272">Pielea</text><rect class="piele" x="80" y="258" width="60" height="22" rx="6" fill="#e9b5a4"/>
+</g>
+</svg>
+<div>
+<div class="ctl-ex" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px"><button data-e="urs">🐻 Apare un urs!</button><button data-e="calm">Pericolul a trecut</button></div>
+<div class="ctl-joc" style="display:none;flex-wrap:wrap;gap:8px;margin-bottom:10px"><button data-r="1">Da, o face adrenalina</button><button data-r="0">Nu</button></div>
+<div class="out" aria-live="polite">Corpul e în <b>repaus</b>. Apasă „Apare un urs!”.</div>
+</div>
+</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Valori orientative, pentru un adolescent în repaus; la fiecare om diferă.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-alarma'), out = lab.querySelector('.out'), q = s => lab.querySelector(s);
+let st = 0, timer = null;
+const set = x => { st = x;
+  q('.bpm').textContent = Math.round(75 + 55 * x); q('.rsp').textContent = Math.round(15 + 15 * x);
+  q('.pup').setAttribute('r', (5 + 8 * x).toFixed(1)); q('.glu').setAttribute('width', 70 + 130 * x);
+  q('.piele').setAttribute('fill', x > 0.5 ? '#f3e1da' : '#e9b5a4');
+  q('.inima').style.animation = `bate ${(60 / (75 + 55 * x)).toFixed(2)}s infinite`; };
+const go = (to, ms, done) => { clearInterval(timer); const from = st, t0 = Date.now(); timer = setInterval(() => { const p = Math.min(1, (Date.now() - t0) / ms); set(from + (to - from) * p); if (p === 1) { clearInterval(timer); done && done(); } }, 60); };
+lab.querySelectorAll('[data-e]').forEach(b => b.addEventListener('click', () => {
+  if (b.dataset.e === 'urs') { out.innerHTML = 'Ochii văd ursul, <b>sistemul nervos</b> dă alarma, iar <b>suprarenalele</b> varsă <b>adrenalină</b> în sânge…'; go(1, 1500, () => { out.innerHTML = '<b>Adrenalina</b> a ajuns peste tot: inima și respirația s-au accelerat, pupilele s-au dilatat, mai multă glucoză și oxigen merg spre mușchi, pielea a pălit. Ești gata să fugi sau să te aperi.'; }); }
+  else { out.innerHTML = 'Pericolul a trecut, dar adrenalina din sânge se descompune în câteva minute, așa că inima se liniștește <b>treptat</b>.'; go(0, 5000); }
+}));
+const E = [['Accelerează bătăile inimii', 1], ['Dilată pupilele', 1], ['Încetinește respirația', 0], ['Crește glucoza și oxigenul din sânge', 1], ['Te face somnoros', 0], ['Face pielea să pălească', 1], ['Scade glicemia, ca insulina', 0], ['Accelerează respirația', 1]];
+let list = [], k = 0, ok = 0, first = true;
+const ask = () => { if (k >= list.length) { out.innerHTML = `<b>Gata: ${ok} din ${list.length} din prima încercare.</b>`; return; } out.innerHTML = `<b>${k + 1} din ${list.length}:</b> „${list[k][0]}”. Este un efect al adrenalinei?`; };
+lab.querySelectorAll('[data-r]').forEach(b => b.addEventListener('click', () => {
+  if (k >= list.length) return; const r = +b.dataset.r;
+  if (r === list[k][1]) { if (first) ok++; first = true; out.innerHTML = '<span style="color:var(--good)">✔ Corect.</span> ' + (r ? 'Adrenalina pregătește corpul de luptă sau fugă.' : 'Adrenalina face corpul mai alert, nu mai lent.'); if (r) go(Math.min(1, st + 0.25), 500); k++; setTimeout(ask, 1400); }
+  else { first = false; out.innerHTML = '<span style="color:var(--bad)">✘ Mai gândește-te:</span> te-ar ajuta asta să fugi de urs?'; }
+}));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); const joc = b.dataset.m === 'joc';
+  q('.ctl-ex').style.display = joc ? 'none' : 'flex'; q('.ctl-joc').style.display = joc ? 'flex' : 'none'; clearInterval(timer); set(0);
+  if (joc) { list = E.slice().sort(() => Math.random() - 0.5).slice(0, 6); k = 0; ok = 0; first = true; ask(); } else out.innerHTML = 'Corpul e în <b>repaus</b>. Apasă „Apare un urs!”.';
+}));
+const css = document.createElement('style'); css.textContent = '@keyframes bate{0%,100%{transform:scale(1)}30%{transform:scale(1.18)}}'; document.head.appendChild(css);
+set(0);
+}
+</script>

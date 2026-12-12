@@ -1,10 +1,10 @@
 slug: glandele
-titlu: "Glandele endocrine la om"
-eticheta: "Biologie · Unitatea 4 · Glandele endocrine"
-intrebare: "Cine îți face inima să bată nebunește când te sperii?"
-intro: "Un mesager invizibil, care călătorește prin sânge: un **hormon**. Afli ce glande fac hormoni, unde sunt în corpul tău și ce se întâmplă când produc prea puțin sau prea mult."
-durata: cam 35 de minute
-descriere: "Glandele endocrine la om, pentru clasa a VII-a: hipofiza, tiroida, suprarenalele și pancreasul endocrin, hormonii și disfuncțiile lor, cu laboratoare interactive și întrebări de verificare."
+titlu: "Recapitulare: glandele endocrine la om"
+eticheta: "Biologie · Unitatea 4 · Lecția 5 din 5 · Recapitulare"
+intrebare: "Poți ține minte toate glandele endocrine dintr-o privire?"
+intro: "Aici legi între ele cele patru lecții ale unității: unde e fiecare glandă, ce hormoni face și ce boli apar când produce prea puțin sau prea mult. La final te așteaptă **testele recapitulative cu notă**."
+durata: cam 20 de minute
+descriere: "Recapitulare pentru Unitatea 4 de biologie, clasa a VII-a: glandele endocrine la om, tabelul glandelor, hormonilor și disfuncțiilor, harta interactivă și teste recapitulative."
 hero_svg: |
   <svg viewBox="0 0 400 400" role="img" aria-label="Silueta unui om cu glandele endocrine luminoase, din care pleacă mesaje prin sânge">
   <g fill="rgba(255,255,255,.14)" stroke="#fff" stroke-width="3">
@@ -28,191 +28,16 @@ hero_svg: |
   <text x="300" y="132" fill="#fff" font-size="14" font-family="Georgia,serif" opacity=".85">prin sânge</text>
   </svg>
 ghiceste:
-  intrebare: "Mergi seara pe o stradă și un câine sare brusc la gard, lătrând. În câteva secunde inima îți bate tare, respiri repede și tremuri. Iar după ce câinele a rămas în urmă, inima tot nu se liniștește câteva minute. Ce a pornit și ce a prelungit reacția?"
-  variante: "a) doar nervii, care se opresc imediat · b) nervii au dat alarma, iar un hormon din sânge, adrenalina, a ținut corpul în alertă · c) insulina, care îți dă energie"
+  intrebare: "Un elev spune: „Toate bolile glandelor endocrine vin din prea mult hormon.” Are dreptate?"
+  variante: "a) da · b) nu: unele vin din prea puțin hormon (hiposecreție), altele din prea mult (hipersecreție) · c) nu: bolile glandelor vin doar din infecții"
   raspuns: |
-    **b)** Sistemul nervos dă alarma în fracțiuni de secundă și comandă **glandelor suprarenale** să elibereze **adrenalină** în sânge. Hormonul ajunge la inimă, plămâni și mușchi și îi ține „în alertă” până se descompune. De aceea emoția nu dispare imediat. Nervii și glandele lucrează împreună, dar hormonii acționează mai lent și mai mult timp.
+    **b)** Fiecare glandă poate greși în două direcții. De exemplu, prea puțină insulină dă diabet zaharat, dar prea multă scade periculos glicemia. Tabelul de mai jos le pune pe toate față în față.
 sectiuni:
-- id: glande
-  titlu: "Glande cu canal și glande fără canal"
-  toc: Glandele
-  md: |
-    Ai întâlnit deja glande: transpiri prin **glandele sudoripare**, lacrimi îți dau **glandele lacrimale**, saliva vine din **glandele salivare**. O glandă este un grup de celule din **țesut epitelial** specializate să **secrete** (să producă și să elimine) o substanță.
-
-    Manualul le împarte după un singur criteriu: **are glanda un canal de excreție?**
-
-    :::cards
-    **Glande exocrine** (cu secreție externă) Au canal. Produsul ajunge la suprafața pielii sau într-o cavitate. Ex.: sudoripare, sebacee, salivare, lacrimale.
-    **Glande endocrine** (cu secreție internă) N-au canal. Produsul, numit **hormon**, se varsă direct în **sânge**. Ex.: hipofiza, tiroida, suprarenalele.
-    **Glande mixte** Fac și una, și alta. Ex.: **pancreasul** și **glandele sexuale** (ovare, testicule).
-    :::
-
-    Toate glandele endocrine formează împreună **sistemul endocrin**. Știința care le studiază se numește **endocrinologie**.
-
-    ### Hormonii: scrisori trimise prin sânge
-
-    **Hormonii** sunt mesageri chimici. Sunt produși în cantități foarte mici, călătoresc prin sânge și acționează **la distanță** de glanda care i-a făcut, pe **organe-țintă**. Un organ-țintă are **receptori** potriviți pentru hormonul acela, ca o broască pentru o anumită cheie. Un hormon poate avea rol **stimulator** (pornește sau grăbește o activitate) sau **inhibitor** (o încetinește). În corpul tău există zeci de hormoni diferiți.
-
-    Sistemul endocrin lucrează în echipă cu sistemul nervos: amândouă asigură creșterea, dezvoltarea și echilibrul corpului. Diferența: un impuls nervos e ca un telefon (rapid, scurt), un hormon e ca o scrisoare trimisă tuturor (**mai lent**, dar cu efect **de lungă durată**).
-
-    Când o glandă nu merge cum trebuie, apare o **disfuncție**:
-
-    :::cards
-    **Hiposecreție** glanda produce **prea puțin** hormon.
-    **Hipersecreție** glanda produce **prea mult** hormon.
-    :::
-
-    Principalele glande endocrine: **hipofiza**, **tiroida**, **glandele suprarenale** (o pereche), **pancreasul endocrin** și **glandele sexuale** (le studiezi la Reproducere). Mai există **paratiroidele** (două perechi), **timusul** și **epifiza**, care se micșorează (involuează) în jurul pubertății.
-
-    [[lab harta]]
-
-- id: hipofiza
-  titlu: "Hipofiza, dirijorul orchestrei"
-  toc: Hipofiza
-  md: |
-    **Hipofiza** (glanda pituitară) e cât un **bob de mazăre** și stă la **baza encefalului**, în cutia craniană. E numită **„dirijorul” sistemului endocrin**, pentru că produce hormoni care **controlează activitatea altor glande endocrine**: tiroida, suprarenalele, glandele sexuale.
-
-    Dar și dirijorul are un șef: **hipotalamusul**, o parte a creierului aflată chiar deasupra ei. Cele două sunt legate printr-o **tijă** în care trec prelungiri (axoni) ale neuronilor din hipotalamus și vase de sânge. Hipotalamusul trimite pe acolo hormoni care pornesc sau opresc hipofiza. Aici se vede cel mai bine cum sistemul nervos și cel endocrin lucrează împreună.
-
-    ### Hormonul de creștere
-
-    **Hormonul de creștere** (somatotrop) face să crească oasele, mușchii și organele interne (nu și creierul). La copii stimulează creșterea în înălțime, iar la adulți păstrează masa mușchilor și tăria oaselor. Efectul lui depinde de **vârsta** la care apare problema:
-
-    | | Prea puțin (hiposecreție) | Prea mult (hipersecreție) |
-    |---|---|---|
-    | **La copil** | **nanism hipofizar**: talie mică, dar proporționată | **gigantism**: talie foarte mare (peste 2 m) |
-    | **La adult** | (nu se cere) | **acromegalie**: cresc mâinile, picioarele, nasul, buzele, mandibula și unele organe (inima, ficatul, limba) |
-
-    În nanismul hipofizar și în gigantism **inteligența nu este afectată**. La adult oasele nu mai pot crește în lungime, de aceea excesul de hormon le îngroașă doar extremitățile.
-
-    ### Doi hormoni „împrumutați” de la hipotalamus
-
-    Hipofiza **depozitează și eliberează** doi hormoni făcuți de **hipotalamus**:
-
-    :::cards
-    **Vasopresina** face rinichii să **rețină apa** în corp și strânge vasele de sânge (crește tensiunea). Prea puțină vasopresină: **diabet insipid**, cu foarte multă urină și sete exagerată.
-    **Oxitocina** declanșează **nașterea** și ajută la eliminarea laptelui când mama alăptează.
-    :::
-
-    :::box Atenție la capcană
-    „Vasopresina este produsă de hipofiză” este **fals**: ea e produsă de **hipotalamus** și doar **depozitată** și eliberată de hipofiză. Testul din manual are exact această întrebare.
-    :::
-
-    Hipofiza mai face hormoni care pornesc dezvoltarea foliculilor din ovare la femei și producerea spermatozoizilor la bărbați. Iar când te bucuri, hipotalamusul și hipofiza eliberează **endorfine**, substanțe care îți dau o stare de bine.
-- id: tiroida
-  titlu: "Tiroida, termostatul care are nevoie de iod"
-  toc: Tiroida
-  md: |
-    Pune degetele pe gât și înghite: simți cum urcă și coboară **cartilajul tiroid**, „mărul lui Adam”. Chiar **sub** el, la baza laringelui și **în fața traheii**, stă **tiroida**, o glandă în formă de fluture.
-
-    Tiroida face **hormonii tiroidieni** și are nevoie pentru ei de **iod** din alimente și apă. Rolurile lor:
-
-    - controlează **metabolismul** (schimburile de materie și energie dintre corp și mediu): grăbesc „arderile” din celule, care produc **căldură**;
-    - controlează **creșterea și dezvoltarea creierului la copil**.
-
-    ### Prea puțin sau prea mult
-
-    :::cards
-    **Hiposecreție la copil: nanism tiroidian** însoțit de **cretinism**: statură mică și **disproporționată** (membre scurte, abdomen mărit), gușă, oase deformate, dinți cu defecte, față îmbătrânită, **retard mental**, oboseală.
-    **Hiposecreție la adult: mixedem** lichid adunat în țesuturi (umflături), față somnoroasă, căderea părului, **îngrășare**, senzație de **frig**, **inimă lentă**, mușchi slabi, lipsă de energie.
-    **Hipersecreție la adult: boala Basedow–Graves** (gușa exoftalmică), mai frecventă la femei: gușă, **exoftalmie** (ochi proeminenți), **slăbire**, nu suporți căldura, **inimă rapidă**, transpirație, nervozitate, insomnii.
-    :::
-
-    Observă că simptomele sunt „în oglindă”: prea puțin hormon încetinește totul (frig, kilograme în plus, puls mic), prea mult grăbește totul (căldură, slăbire, puls mare).
-
-    **Gușa** înseamnă tiroidă **mărită**. Apare **și** când glanda face prea puțin hormon (crește ca să compenseze), **și** când face prea mult. Deci gușa singură nu-ți spune care e problema.
-
-    :::ro Sarea iodată, o lege care a schimbat sănătatea copiilor
-    În zonele de munte și de deal, apa și solul au puțin iod, iar **gușa endemică** (care apare la mulți oameni din aceeași zonă) era frecventă: odinioară, cam două treimi din teritoriul României erau afectate, mai ales în Carpați și Subcarpați. Prin **Hotărârea de Guvern nr. 568 din 2002**, aplicată din 2003, toată **sarea pentru consum uman** vândută în România trebuie să fie **iodată**, inclusiv cea folosită în industria alimentară. Studiile de după aceea arată că școlarii și gravidele testați au, în medie, iod suficient. Uită-te pe punga de sare din bucătărie: scrie „sare iodată”.
-    :::
-
-    Pe spatele tiroidei se află **patru glande paratiroide**. Hormonul lor scoate din oase **calciul** de care au nevoie mușchii ca să se contracte și nervii ca să transmită impulsul nervos.
-- id: suprarenale
-  titlu: "Suprarenalele, glandele „luptă sau fugi”"
-  toc: Suprarenalele
-  md: |
-    **Glandele suprarenale** sunt o **pereche**: câte una, în formă de triunghi, **deasupra fiecărui rinichi** (de aici numele: „supra” = deasupra, „ren” = rinichi). Ele te ajută să faci față **stresului**.
-
-    :::cards
-    **Cortizolul** hormonul stresului de zi cu zi. Controlează arderea grăsimilor și a proteinelor, reglează **tensiunea arterială** și face ficatul să elibereze **glucoză** pentru energie rapidă (la stres, la sport). E mai mult dimineața și mai puțin noaptea.
-    **Adrenalina** hormonul situațiilor de urgență (frică, emoție, frig). Acționează **rapid** și pregătește corpul să **lupte sau să fugă**. O produc celule speciale, înrudite cu neuronii, din **partea centrală** a glandei.
-    :::
-
-    Ce face adrenalina, pe scurt:
-
-    :::chain
-    - Pericol! Sistemul nervos dă alarma.
-    - Suprarenalele eliberează **adrenalină** în sânge.
-    - Inima bate **mai repede**, respiri **mai repede**, pupilele se **dilată**.
-    - Mai multă **glucoză și oxigen** ajung la mușchi.
-    - Ai energie să fugi sau să te aperi.
-    :::
-
-    ### Disfuncții ale cortizolului
-
-    :::cards
-    **Prea mult cortizol: boala Cushing** tensiune mare (hipertensiune), mult zahăr în sânge, obezitate.
-    **Prea puțin: boala Addison** (hormonii părții externe a glandei) pierdere de apă (deshidratare), tensiune mică, piele mai închisă la culoare. Poate fi foarte gravă fără tratament.
-    :::
-
-    Suprarenalele mai fac hormoni pentru **echilibrul sărurilor minerale** și hormoni care contribuie la apariția **caracterelor sexuale secundare** (barbă și voce mai groasă la băieți, depuneri de grăsime pe șolduri la fete).
-
-    :::box Exemplu rezolvat (ca la test)
-    **Cerința:** Un tânăr traversează o pădure și dă nas în nas cu un urs. Ce efecte are întâlnirea asupra lui? a) pupile dilatate; b) inimă mai rapidă; c) respirație mai lentă; d) piele albă.
-
-    **Rezolvare:** Frica pornește eliberarea de **adrenalină**. Ea grăbește inima (**b**) și respirația (deci **nu** c), dilată pupilele ca să vezi mai bine (**a**) și trimite sângele spre mușchi, iar pielea **pălește** (**d**). Răspuns: **a, b, d**.
-    :::
-- id: pancreas
-  titlu: "Pancreasul și glicemia"
-  toc: Pancreasul
-  md: |
-    **Pancreasul** stă în **abdomen**, **în spatele stomacului**, între **duoden** și **splină**. E o **glandă mixtă**:
-
-    :::cards
-    **Partea exocrină (cam 98%)** face un **suc digestiv** plin de enzime, care ajunge prin **canale** în duoden. Ajută la digestie.
-    **Partea endocrină (cam 2%)** grupuri mici de celule care varsă **hormoni direct în sânge**: **insulina** și **glucagonul**.
-    :::
-
-    [[fig insula-pancreas.webp | O insulă pancreatică văzută la microscop, cu celule colorate în albastru și roșu | Partea endocrină a pancreasului: o „insulă” de celule, văzută la microscop după o colorare specială. **Albastru**: celulele care fac **insulină**; **roșu**: celulele care fac **glucagon**. Foto: Afferent, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Human_pancreatic_islet.jpg).]]
-
-    Amândoi hormonii reglează **glicemia**, adică **cantitatea de glucoză din sânge**. Manualul dă ca valoare normală **0,8–1 g de glucoză la 1 litru de sânge**.
-
-    :::cards
-    **Insulina scade glicemia** După ce mănânci, glucoza din sânge crește. Pancreasul eliberează insulină, iar glucoza intră în celule, e folosită sau depozitată pentru mai târziu.
-    **Glucagonul crește glicemia** Când n-ai mâncat de mult (sau faci efort), glicemia scade. Pancreasul eliberează glucagon, iar ficatul scoate glucoză din rezervă.
-    :::
-
-    Cei doi lucrează ca o balanță: unul trage în jos, celălalt în sus, iar glicemia rămâne aproape constantă.
-
-    [[lab glicemie]]
-
-    ### Disfuncții
-
-    :::cards
-    **Prea puțină insulină: diabet zaharat** glicemie mare, multă urină care conține glucoză, sete exagerată, foame, lipsă de energie, oboseală.
-    **Prea multă insulină** glicemia scade prea mult, iar creierul suferă primul: neliniște, dezorientare, slăbiciune, tremur, transpirații.
-    :::
-
-    :::box Nu confunda cele două „diabeturi”
-    **Diabet zaharat** = prea puțină **insulină** (pancreas): urină **cu glucoză**. **Diabet insipid** = prea puțină **vasopresină** (hipotalamus–hipofiză): urină multă, **diluată**, fără gust dulce („insipid”). Ambele dau sete mare, de aceea se încurcă ușor.
-    :::
-
-    :::test
-    Glicemia normală: **0,8–1 g/l**. Diabetul zaharat apare când **scade secreția de insulină**.
-    ---
-    Laboratoarele dau de obicei, pe nemâncate, **70–99 mg/dl**, adică cam **0,7–1 g/l**; o valoare de **1,26 g/l** sau mai mare indică de obicei diabet. Există mai multe tipuri: în **tipul 1** (cam 6 din 100 de cazuri, adesea la copii) pancreasul nu mai face insulină; în **tipul 2** (cam 9 din 10 cazuri) insulina există, dar celulele **nu mai răspund bine** la ea.
-    :::
-
-    :::ro Paulescu și insulina
-    <figure style="float:right;width:38%;max-width:200px;margin:0 0 8px 14px"><img src="../img/paulescu.webp" alt="Portret al lui Nicolae C. Paulescu" loading="lazy" style="width:100%;height:auto;border-radius:6px"><figcaption>Nicolae C. Paulescu. Domeniu public, prin <a href="https://commons.wikimedia.org/wiki/File:Nicolae_Constantin_Paulescu.jpg">Wikimedia Commons</a>.</figcaption></figure>
-
-    Medicul și fiziologul român **Nicolae C. Paulescu** a publicat în **1921**, la Paris, rezultatele obținute cu un extract din pancreas, pe care l-a numit **pancreină** și care scădea glicemia la animale cu diabet. În **aprilie 1922** a primit brevet românesc pentru metoda de fabricare. Premiul Nobel pentru descoperirea insulinei a fost dat în **1923** lui Frederick Banting și John Macleod, de la Universitatea din Toronto (Canada); Paulescu a scris comitetului Nobel că el descoperise primul substanța. Istoricii amintesc și că Paulescu a susținut idei antisemite, condamnate astăzi: poți recunoaște o contribuție științifică fără să aprobi tot ce a crezut un om.
-    :::
 - id: tabel
   titlu: "Toate glandele într-un singur tabel"
   toc: Tabelul
   md: |
-    Tabelul de mai jos e „fițuica” legală a lecției: dacă îl știi, poți răspunde la aproape orice întrebare de test.
+    Tabelul de mai jos e „fițuica” legală a unității: dacă îl știi, poți răspunde la aproape orice întrebare de test.
 
     | Glanda | Unde | Hormoni | Prea puțin | Prea mult |
     |---|---|---|---|---|
@@ -223,58 +48,61 @@ sectiuni:
     | **Pancreasul endocrin** | în spatele stomacului | insulină, glucagon | diabet zaharat (insulină) | glicemie prea mică (insulină) |
 
     Truc de memorie: **„Hipo” la copil = mic** (nanism), **„hiper” la copil = mare** (gigantism). Pentru tiroidă gândește-te la un cuptor: prea puțin hormon = frig și încetineală, prea mult = căldură și grabă.
+
+    Ai uitat ceva? Fiecare rând te trimite la lecția lui: [Hipofiza](hipofiza.html), [Tiroida](tiroida.html), [Suprarenalele](suprarenalele.html), [Pancreasul endocrin](pancreasul.html).
+- id: harta
+  titlu: "Harta glandelor endocrine"
+  toc: Harta
+  md: |
+    Glandele endocrine sunt împrăștiate prin tot corpul, dar lucrează ca o echipă: hipofiza, condusă de hipotalamus, le dă comenzi celorlalte, iar hormonii lor ajung prin sânge la organele-țintă. Încearcă harta în modul „Găsește glanda”: dacă le nimerești pe toate din prima, ești gata de test.
+
+    [[lab harta]]
+
+    :::cards
+    **Sistemul nervos** mesaje electrice prin nervi; acțiune **rapidă** și **scurtă**.
+    **Sistemul endocrin** mesageri chimici (hormoni) prin sânge; acțiune **lentă** și **de lungă durată**.
+    **Împreună** asigură creșterea, dezvoltarea și echilibrul corpului (homeostazia).
+    :::
+- id: teste
+  titlu: "Cum arată testul"
+  toc: Testul
+  md: |
+    Testul de la sfârșitul unității din manual are cinci tipuri de cerințe: **alegi varianta corectă**, **asociezi** disfuncții și cauze, **completezi** propoziții, stabilești dacă un enunț e **adevărat sau fals** și **recunoști o glandă** într-o imagine. Mai cere un **minieseu** despre diabetul zaharat, cu patru termeni specifici (de exemplu: insulină, glicemie, pancreas, sete exagerată).
+
+    :::box Exemplu rezolvat: minieseul
+    **Diabetul zaharat** apare când **pancreasul** produce prea puțină **insulină**. Insulina scade **glicemia**, adică cantitatea de glucoză din sânge, așa că fără ea glicemia rămâne mare. Bolnavul elimină multă urină care conține glucoză, are **sete exagerată**, îi e foame și obosește repede.
+    :::
+
+    Exersează cu cele **10 teste recapitulative cu notă** din [Teste recapitulative pentru Unitatea 4](teste-u4.html): fiecare are 10 întrebări, ca la școală.
 pe_scurt:
-- "Glandele **exocrine** au canal (sudoripare, salivare), cele **endocrine** n-au canal și varsă **hormoni** în **sânge**, cele **mixte** fac ambele (pancreasul, glandele sexuale)."
-- "**Hormonii** sunt mesageri chimici, produși în cantități mici, care acționează la distanță pe **organe-țintă**. Sistemul endocrin acționează **mai lent** și **mai mult timp** decât cel nervos. Hiposecreție = prea puțin hormon, hipersecreție = prea mult."
-- "**Hipofiza** (baza encefalului, controlată de hipotalamus) e dirijorul glandelor. **Hormonul de creștere**: puțin la copil → nanism hipofizar; mult → gigantism (copil), acromegalie (adult). Vasopresina (puțină → diabet insipid) și oxitocina sunt făcute de hipotalamus și depozitate în hipofiză."
-- "**Tiroida** (în fața traheii, sub cartilajul tiroid) are nevoie de **iod** și controlează **metabolismul**. Puțin: nanism tiroidian cu cretinism (copil), mixedem (adult). Mult: boala Basedow–Graves. Gușa = tiroidă mărită."
-- "**Suprarenalele** (deasupra rinichilor): **cortizol** (mult → Cushing, puțin → Addison) și **adrenalină** (luptă sau fugi: inimă și respirație rapide, pupile dilatate)."
-- "**Pancreasul** (glandă mixtă): **insulina scade** glicemia, **glucagonul o crește**. Glicemia normală (manual): 0,8–1 g/l. Prea puțină insulină → **diabet zaharat**."
+- "Glandele **endocrine** n-au canal și varsă **hormoni** în sânge; hormonii acționează la distanță pe **organe-țintă**, mai lent și mai mult timp decât nervii."
+- "**Hipofiza** (baza encefalului, condusă de hipotalamus): hormon de creștere (nanism hipofizar, gigantism, acromegalie); depozitează vasopresina (diabet insipid) și oxitocina."
+- "**Tiroida** (în fața traheii, sub cartilajul tiroid; are nevoie de iod): metabolism. Puțin: nanism tiroidian, mixedem. Mult: Basedow–Graves."
+- "**Suprarenalele** (deasupra rinichilor): cortizol (Cushing, Addison) și adrenalină („luptă sau fugi”)."
+- "**Pancreasul** (glandă mixtă, în spatele stomacului): insulina scade glicemia, glucagonul o crește. Puțină insulină: diabet zaharat."
 greseli:
 - ["Vasopresina este produsă de hipofiză.", "Vasopresina este produsă de hipotalamus; hipofiza doar o depozitează și o eliberează."]
-- ["Tiroida se află în spatele traheii, deasupra cartilajului tiroid.", "Tiroida se află în fața traheii, sub cartilajul tiroid („mărul lui Adam”)."]
-- ["Hormonii tiroidieni încetinesc metabolismul.", "Hormonii tiroidieni stimulează (grăbesc) metabolismul; hipersecreția duce la slăbire, hiposecreția la îngrășare."]
+- ["Tiroida se află în spatele traheii.", "Tiroida se află în fața traheii, sub cartilajul tiroid."]
 - ["Insulina crește glicemia.", "Insulina scade glicemia; glucagonul o crește."]
-- ["Hipersecreția hormonului de creștere la copil produce nanism hipofizar.", "Hiposecreția (prea puțin hormon) produce nanism; hipersecreția la copil produce gigantism."]
-- ["Diabetul insipid și diabetul zaharat sunt aceeași boală.", "Diabetul insipid vine din lipsa vasopresinei; diabetul zaharat, din lipsa insulinei."]
+- ["Hipersecreția hormonului de creștere la copil produce nanism hipofizar.", "Hiposecreția produce nanism; hipersecreția la copil produce gigantism."]
 glosar:
-- [glandă endocrină, "glandă fără canal, care își varsă produsul (hormonul) direct în sânge"]
 - [hormon, "mesager chimic produs de o glandă endocrină, care acționează la distanță pe organe-țintă"]
-- [organ-țintă, "organ cu receptori pentru un anumit hormon, care răspunde la el"]
 - [hiposecreție, "secreție de hormon prea mică"]
 - [hipersecreție, "secreție de hormon prea mare"]
-- [metabolism, "schimburile de materie și energie dintre organism și mediu"]
-- [glicemie, "cantitatea de glucoză din sânge"]
-- [gușă, "mărirea tiroidei"]
-- [exoftalmie, "globi oculari proeminenți (ochi „ieșiți”)"]
-- [acromegalie, "mărirea extremităților și a unor organe la adult, din cauza excesului de hormon de creștere"]
+- [homeostazie, "menținerea unui mediu intern relativ constant în corp"]
 surse:
-- "Manualul de biologie pentru clasa a VII-a, Unitatea IV „Glandele endocrine la om”: lecțiile Hipofiza, Glanda tiroidă, Glandele suprarenale, Pancreasul endocrin, recapitularea și testul de evaluare."
-- "[17.3 The Pituitary Gland and Hypothalamus](https://openstax.org/books/anatomy-and-physiology/pages/17-3-the-pituitary-gland-and-hypothalamus) (OpenStax, Anatomy and Physiology): vasopresina și oxitocina făcute în hipotalamus și depozitate în hipofiză; gigantism, acromegalie, nanism hipofizar, diabet insipid."
-- "[Blood sugar test](https://medlineplus.gov/ency/article/003482.htm) (MedlinePlus, Biblioteca Națională de Medicină a SUA): glicemia normală pe nemâncate 70–99 mg/dl; 126 mg/dl sau mai mult indică de obicei diabet."
-- "[Prevalence of Diagnosed Diabetes in Adults by Diabetes Type, 2016](https://www.cdc.gov/mmwr/volumes/67/wr/mm6712a2.htm) (CDC, SUA): tipul 1 cam 5,8%, tipul 2 cam 90,9% din cazurile diagnosticate la adulți."
-- "[Hotărârea de Guvern nr. 568/2002 privind iodarea universală a sării](https://leap.unep.org/en/countries/ro/national-legislation/government-decision-no-568-universal-iodization-salt-intended) (rezumat FAOLEX): sare iodată pentru consumul uman, hrana animalelor și industria alimentară."
-- "[Iodine status of pregnant women in Romania](https://pmc.ncbi.nlm.nih.gov/articles/PMC6535300) (PMC, NIH): gușa endemică pe două treimi din teritoriu, în Carpați și Subcarpați; legea aplicată din ianuarie 2003; iod suficient la școlarii și gravidele studiate."
-- "[Nicolae Paulescu](https://en.wikipedia.org/wiki/Nicolae_Paulescu) (Wikipedia): articolul din august 1921, brevetul din 10 aprilie 1922 (nr. 6254), Nobelul din 1923 dat lui Banting și Macleod, ideile antisemite."
+- "Manualul de biologie pentru clasa a VII-a, Unitatea IV „Glandele endocrine la om”: recapitularea și testul de evaluare."
+- "Faptele verificate pe web sunt citate în lecțiile unității: [Hipofiza](hipofiza.html), [Tiroida](tiroida.html), [Suprarenalele](suprarenalele.html), [Pancreasul endocrin](pancreasul.html)."
 linkuri_subsol:
-- [vertebrate.html, "Lecția anterioară: Simțurile la vertebrate"]
+- [pancreasul.html, "Lecția anterioară: Pancreasul endocrin"]
+- [teste-u4.html, "Teste recapitulative pentru Unitatea 4"]
 intrebari:
-- {id: "ge-m1", at: glande, sec: glande, t: mcq, q: "Prin ce se deosebește o glandă endocrină de una exocrină?", o: ["Este mai mare", "Nu are canal și își varsă produsul în sânge", "Produce doar substanțe digestive"], a: 1, e: "Glandele endocrine n-au canal de excreție: hormonul ajunge direct în sânge. Cele exocrine (sudoripare, salivare) au canal."}
-- {id: "ge-m2", at: glande, sec: glande, t: tf, q: "Acțiunea sistemului endocrin este mai rapidă și mai scurtă decât a sistemului nervos.", a: false, e: "Invers: hormonii acționează mai lent, dar efectul lor durează mai mult."}
-- {id: "ge-m3", at: hipofiza, sec: hipofiza, t: mcq, q: "Un adult are mâinile, picioarele, nasul și mandibula tot mai mari. Ce se întâmplă?", o: ["Gigantism: prea puțin hormon de creștere", "Acromegalie: prea mult hormon de creștere", "Nanism hipofizar"], a: 1, e: "La adult, excesul de hormon de creștere produce acromegalie: cresc extremitățile, nu înălțimea."}
-- {id: "ge-m4", at: hipofiza, sec: hipofiza, t: tf, q: "Hipofiza produce hormoni care controlează activitatea altor glande endocrine.", a: true, e: "De aceea e numită „dirijorul” sistemului endocrin; ea însăși e controlată de hipotalamus."}
-- {id: "ge-m5", at: tiroida, sec: tiroida, t: mcq, q: "Care dintre aceste semne apare la un adult cu prea puțini hormoni tiroidieni (mixedem)?", o: ["Senzație de frig și inimă lentă", "Ochi proeminenți și slăbire", "Intoleranță la căldură și transpirație"], a: 0, e: "Prea puțin hormon tiroidian încetinește metabolismul: frig, îngrășare, puls mic, căderea părului. Celelalte sunt semne ale bolii Basedow–Graves."}
-- {id: "ge-m6", at: tiroida, sec: tiroida, t: tf, q: "Gușa apare doar când tiroida produce prea mult hormon.", a: false, e: "Gușa (tiroida mărită) poate apărea și la hiposecreție (glanda crește ca să compenseze), și la hipersecreție."}
-- {id: "ge-m7", at: suprarenale, sec: suprarenale, t: mcq, q: "Ce efect NU are adrenalina?", o: ["Accelerează bătăile inimii", "Dilată pupilele", "Încetinește respirația"], a: 2, e: "Adrenalina pregătește corpul de „luptă sau fugi”: inimă și respirație mai rapide, pupile dilatate, mai multă glucoză și oxigen în sânge."}
-- {id: "ge-m8", at: suprarenale, sec: suprarenale, t: match, q: "Potrivește boala cu cauza ei.", pairs: [["boala Cushing", "prea mult cortizol"], ["boala Addison", "prea puțini hormoni din partea externă a suprarenalelor"]], e: "Cushing = exces de cortizol (tensiune mare, obezitate); Addison = deficit (deshidratare, tensiune mică, ten închis)."}
-- {id: "ge-m9", at: pancreas, sec: pancreas, t: mcq, q: "Ce hormon eliberează pancreasul după ce ai mâncat o prăjitură?", o: ["Glucagon", "Insulină", "Adrenalină"], a: 1, e: "După masă glicemia crește, iar insulina o scade la loc. Glucagonul face invers, când n-ai mâncat de mult."}
-- {id: "ge-m10", at: pancreas, sec: pancreas, t: num, q: "Pancreasul are cam 98% secreție exocrină. Cam ce procent din el este endocrin?", a: 2, e: "Restul de aproximativ 2% sunt grupurile de celule care fac insulină și glucagon."}
-- {id: "ge-1", at: final, sec: tiroida, t: mcq, q: "Hipersecreția tiroidiană provoacă:", o: ["obezitate", "scădere în greutate", "mixedem", "reducerea metabolismului"], a: 1, e: "Prea mult hormon tiroidian grăbește metabolismul: slăbire, inimă rapidă, căldură, nervozitate (boala Basedow–Graves)."}
-- {id: "ge-2", at: final, sec: hipofiza, t: mcq, q: "Setea exagerată și eliminarea unei cantități mari de urină diluată sunt simptome pentru:", o: ["gigantism", "nanism tiroidian", "diabet insipid", "nanism hipofizar"], a: 2, e: "Lipsa vasopresinei face ca rinichii să nu rețină apa: urină multă, diluată, și sete mare."}
-- {id: "ge-3", at: final, sec: tabel, t: match, q: "Asociază disfuncția cu cauza ei.", pairs: [["diabet insipid", "insuficiență de vasopresină"], ["acromegalie", "exces de hormon de creștere"], ["gușă exoftalmică", "exces de hormoni tiroidieni"], ["mixedem", "insuficiență de hormoni tiroidieni"]], e: "Tabelul din lecție: hipofiza/hipotalamusul (diabet insipid, acromegalie) și tiroida (Basedow–Graves la exces, mixedem la deficit)."}
-- {id: "ge-4", at: final, sec: hipofiza, t: tf, q: "Hormonul vasopresină este produs de hipofiză.", a: false, e: "Vasopresina e produsă de hipotalamus; hipofiza o depozitează și o eliberează în sânge."}
-- {id: "ge-5", at: final, sec: tiroida, t: tf, q: "Tiroida se află în spatele traheii.", a: false, e: "Tiroida e în fața traheii, la baza laringelui, sub cartilajul tiroid."}
-- {id: "ge-6", at: final, sec: suprarenale, t: tf, q: "Glandele suprarenale secretă hormoni cu rol în adaptarea organismului la stres.", a: true, e: "Cortizolul (stresul zilnic) și adrenalina (urgențe, „luptă sau fugi”) vin din suprarenale."}
-- {id: "ge-7", at: final, sec: glande, t: mcq, q: "Care dintre următoarele este o glandă mixtă?", o: ["tiroida", "pancreasul", "hipofiza", "glanda salivară"], a: 1, e: "Pancreasul face suc digestiv (exocrin, prin canale) și insulină și glucagon (endocrin, în sânge)."}
-- {id: "ge-8", at: final, sec: pancreas, t: mcq, q: "Diabetul zaharat apare când:", o: ["scade secreția de insulină", "crește secreția de insulină", "scade secreția de vasopresină", "crește secreția de glucagon"], a: 0, e: "După manual, diabetul zaharat apare la scăderea secreției de insulină: glicemie mare, glucoză în urină, sete, oboseală."}
-- {id: "ge-9", at: final, sec: tiroida, t: num, q: "Câte glande paratiroide se află pe spatele tiroidei?", a: 4, e: "Patru paratiroide (două perechi); hormonul lor eliberează calciu din oase."}
+- {id: "gr-m1", at: tabel, sec: tabel, t: match, q: "Potrivește glanda cu locul ei.", pairs: [["hipofiza", "baza encefalului"], ["tiroida", "în fața traheii"], ["suprarenalele", "deasupra rinichilor"], ["pancreasul", "în spatele stomacului"]], e: "Locurile din tabel; la test se cer des."}
+- {id: "gr-m2", at: harta, sec: harta, t: tf, q: "Sistemul endocrin acționează mai lent, dar mai mult timp decât sistemul nervos.", a: true, e: "Hormonii circulă prin sânge și se descompun treptat; impulsul nervos e rapid și scurt."}
+- {id: "ge-3", at: final, sec: tabel, t: match, q: "Asociază disfuncția cu cauza ei.", pairs: [["diabet insipid", "insuficiență de vasopresină"], ["acromegalie", "exces de hormon de creștere"], ["gușă exoftalmică", "exces de hormoni tiroidieni"], ["mixedem", "insuficiență de hormoni tiroidieni"]], e: "Hipofiza/hipotalamusul (diabet insipid, acromegalie) și tiroida (Basedow–Graves la exces, mixedem la deficit)."}
+- {id: "gr-1", at: final, sec: tabel, t: match, q: "Potrivește hormonul cu glanda care îl eliberează.", pairs: [["hormonul de creștere", "hipofiza"], ["cortizolul", "suprarenalele"], ["insulina", "pancreasul"], ["hormonii tiroidieni", "tiroida"]], e: "Vezi coloana „Hormoni” din tabel."}
+- {id: "gr-2", at: final, sec: tabel, t: mcq, q: "Un exemplu de glandă endocrină situată în cutia craniană este:", o: ["tiroida", "hipofiza", "pancreasul", "suprarenala"], a: 1, e: "Hipofiza e la baza encefalului, în cutia craniană."}
+- {id: "gr-3", at: final, sec: tabel, t: tf, q: "Boala Cushing și boala Addison sunt disfuncții ale glandelor suprarenale.", a: true, e: "Cushing = prea mult cortizol; Addison = prea puțini hormoni ai părții externe a suprarenalelor."}
+- {id: "gr-4", at: final, sec: tabel, t: mcq, q: "Care pereche hormon–efect este corectă?", o: ["insulina – crește glicemia", "adrenalina – încetinește inima", "hormonii tiroidieni – stimulează metabolismul", "vasopresina – elimină apa din corp"], a: 2, e: "Hormonii tiroidieni stimulează metabolismul. Insulina scade glicemia, adrenalina accelerează inima, vasopresina reține apa."}
+- {id: "gr-5", at: final, sec: tabel, t: tf, q: "Gigantismul și acromegalia au aceeași cauză, dar apar la vârste diferite.", a: true, e: "Amândouă vin din prea mult hormon de creștere: gigantism la copil, acromegalie la adult."}
+- {id: "gr-6", at: final, sec: harta, t: mcq, q: "Care glandă e numită „dirijorul” sistemului endocrin?", o: ["tiroida", "pancreasul", "hipofiza", "suprarenala"], a: 2, e: "Hipofiza produce hormoni care controlează alte glande endocrine."}

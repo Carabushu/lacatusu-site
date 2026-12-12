@@ -1,0 +1,68 @@
+<div class="lab" id="lab-crestere">
+<h3>Laborator: hormonul de creștere</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: construiește cazul</button></div>
+<div class="grid">
+<svg viewBox="0 0 320 300" role="img" aria-label="O persoană lângă o riglă de înălțime; înălțimea și mâinile se schimbă după vârstă și cantitatea de hormon">
+<g stroke="#888" stroke-width="1" font-size="11" fill="#555c6b">
+<line x1="40" y1="20" x2="40" y2="270"/>
+<g class="rig"></g>
+</g>
+<line x1="30" y1="270" x2="300" y2="270" stroke="#888" stroke-width="2"/>
+<g class="om" fill="#fde2e4" stroke="#c1121f" stroke-width="2"></g>
+<text class="et" x="200" y="292" font-size="14" font-weight="700" fill="#c1121f" text-anchor="middle"></text>
+</svg>
+<div>
+<p style="margin:0 0 6px;font-size:15px"><b>Vârsta</b></p>
+<div class="tabs v"><button data-v="copil" aria-pressed="true">Copil (încă crește)</button><button data-v="adult" aria-pressed="false">Adult</button></div>
+<p style="margin:8px 0 6px;font-size:15px"><b>Hormon de creștere</b></p>
+<div class="tabs h"><button data-h="0" aria-pressed="false">Prea puțin</button><button data-h="1" aria-pressed="true">Normal</button><button data-h="2" aria-pressed="false">Prea mult</button></div>
+<button class="ver" style="display:none;margin-bottom:10px">Verifică</button>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Desen simplificat: înălțimile sunt orientative. În toate cazurile de mai sus, inteligența nu este afectată.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-crestere'), out = lab.querySelector('.out'), om = lab.querySelector('.om'), et = lab.querySelector('.et'), ver = lab.querySelector('.ver');
+lab.querySelector('.rig').innerHTML = [0, 0.5, 1, 1.5, 2].map(m => { const y = 270 - m * 110; return `<line x1="36" y1="${y}" x2="44" y2="${y}"/><text x="32" y="${y + 4}" text-anchor="end">${String(m).replace('.', ',')} m</text>`; }).join('');
+const R = {
+ 'copil-0': ['nanism hipofizar', 1.2, 1, 'La copil, <b>prea puțin</b> hormon de creștere → <b>nanism hipofizar</b>: talie mică, dar corpul rămâne <b>proporționat</b>. Inteligența e normală.'],
+ 'copil-1': ['creștere normală', 1.7, 1, 'Hormon de creștere <b>normal</b>: copilul crește în ritmul obișnuit până după pubertate.'],
+ 'copil-2': ['gigantism', 2.15, 1, 'La copil, <b>prea mult</b> hormon de creștere → <b>gigantism</b>: talie foarte mare (peste 2 m). Inteligența e normală.'],
+ 'adult-0': ['(nu se cere la test)', 1.7, 1, 'La adult oasele nu mai cresc în lungime. Manualul spune doar că hormonul întreține masa mușchilor și tăria oaselor; deficitul la adult nu se cere la test.'],
+ 'adult-1': ['adult sănătos', 1.7, 1, 'Hormon <b>normal</b> la adult: păstrează masa musculară și densitatea oaselor.'],
+ 'adult-2': ['acromegalie', 1.7, 1.8, 'La adult, <b>prea mult</b> hormon de creștere → <b>acromegalie</b>: înălțimea nu se mai schimbă, dar cresc <b>mâinile, picioarele, nasul, buzele, mandibula</b> și unele organe (inima, ficatul, limba).']
+};
+let v = 'copil', h = 1, mode = 'ex', goal = '', round = 0, score = 0;
+const C = [['nanism hipofizar', 'copil-0'], ['gigantism', 'copil-2'], ['acromegalie', 'adult-2']];
+const draw = () => { const [name, H, X] = R[v + '-' + h], s = H * 110 / 175, cx = 200, y0 = 270;
+  const Y = k => y0 - k * s;
+  om.innerHTML = `<circle cx="${cx}" cy="${Y(160)}" r="${14 * s * (X > 1 ? 1.12 : 1)}"/>` +
+   `<path d="M${cx - 18 * s} ${Y(140)} L${cx + 18 * s} ${Y(140)} L${cx + 14 * s} ${Y(80)} L${cx - 14 * s} ${Y(80)}Z"/>` +
+   `<path d="M${cx - 10 * s} ${Y(80)} L${cx - 9 * s} ${Y(4)} M${cx + 10 * s} ${Y(80)} L${cx + 9 * s} ${Y(4)}" stroke-width="${7 * s}" stroke-linecap="round"/>` +
+   `<path d="M${cx - 18 * s} ${Y(138)} L${cx - 26 * s} ${Y(82)} M${cx + 18 * s} ${Y(138)} L${cx + 26 * s} ${Y(82)}" stroke-width="${5 * s}" stroke-linecap="round"/>` +
+   `<circle cx="${cx - 26 * s}" cy="${Y(78)}" r="${4 * s * X}" fill="#f6c3c9"/><circle cx="${cx + 26 * s}" cy="${Y(78)}" r="${4 * s * X}" fill="#f6c3c9"/>` +
+   `<ellipse cx="${cx - 11 * s}" cy="${Y(1)}" rx="${7 * s * X}" ry="${3 * s}" fill="#f6c3c9"/><ellipse cx="${cx + 11 * s}" cy="${Y(1)}" rx="${7 * s * X}" ry="${3 * s}" fill="#f6c3c9"/>`;
+  et.textContent = mode === 'ex' ? name : '';
+  if (mode === 'ex') out.innerHTML = R[v + '-' + h][3]; };
+const set = () => { lab.querySelectorAll('[data-v]').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === v)); lab.querySelectorAll('[data-h]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.h === h)); draw(); };
+lab.querySelectorAll('[data-v]').forEach(b => b.addEventListener('click', () => { v = b.dataset.v; set(); }));
+lab.querySelectorAll('[data-h]').forEach(b => b.addEventListener('click', () => { h = +b.dataset.h; set(); }));
+const ask = () => { if (round >= C.length) { out.innerHTML = `<b>Gata: ${score} din ${C.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou toate cazurile.`; ver.style.display = 'none'; return; }
+  goal = C[round][1]; out.innerHTML = `<b>Cazul ${round + 1} din ${C.length}:</b> alege vârsta și cantitatea de hormon care produc <b>${C[round][0]}</b>, apoi apasă „Verifică”.`; };
+let first = true;
+ver.addEventListener('click', () => {
+  const k = v + '-' + h;
+  if (k === goal) { if (first) score++; first = true; et.textContent = R[k][0]; out.innerHTML = '<span style="color:var(--good)">✔ Corect!</span> ' + R[k][3]; round++; setTimeout(ask, 2600); }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> Așa obții: <b>${R[k][0]}</b>. Mai încearcă pentru <b>${C[round][0]}</b>.`; }
+});
+lab.querySelectorAll('.tabs:first-of-type button[data-m]').forEach(b => b.addEventListener('click', () => {
+  mode = b.dataset.m; lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  ver.style.display = mode === 'joc' ? 'inline-block' : 'none';
+  v = 'copil'; h = 1; set();
+  if (mode === 'joc') { C.sort(() => Math.random() - 0.5); round = 0; score = 0; first = true; ask(); }
+}));
+set();
+}
+</script>

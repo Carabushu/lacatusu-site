@@ -1,0 +1,60 @@
+<div class="lab" id="lab-termostat">
+<h3>Laborator: tiroida, termostatul corpului</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: puțin sau mult?</button></div>
+<div class="grid">
+<svg viewBox="0 0 320 260" role="img" aria-label="Un cadran care arată cât de repede merge metabolismul, de la lent la rapid">
+<path d="M40 200 A120 120 0 0 1 280 200" fill="none" stroke="#dfe2e8" stroke-width="26"/>
+<path d="M40 200 A120 120 0 0 1 100 96" fill="none" stroke="#4d9be6" stroke-width="26"/>
+<path d="M100 96 A120 120 0 0 1 220 96" fill="none" stroke="#5cc77f" stroke-width="26"/>
+<path d="M220 96 A120 120 0 0 1 280 200" fill="none" stroke="#e85d04" stroke-width="26"/>
+<g font-size="13" fill="#555c6b" text-anchor="middle"><text x="44" y="228">lent, frig</text><text x="160" y="58">normal</text><text x="276" y="228">rapid, cald</text></g>
+<line class="ac" x1="160" y1="200" x2="160" y2="104" stroke="#10131a" stroke-width="5" stroke-linecap="round" style="transition:transform .6s;transform-origin:160px 200px"/>
+<circle cx="160" cy="200" r="10" fill="#10131a"/>
+<text x="160" y="250" font-size="14" fill="#555c6b" text-anchor="middle">metabolism (arderile din celule)</text>
+</svg>
+<div>
+<div class="ctl-ex">
+<p style="margin:0 0 6px;font-size:15px"><b>Hormoni tiroidieni</b></p>
+<div class="tabs h"><button data-h="0" aria-pressed="false">Prea puțini</button><button data-h="1" aria-pressed="true">Normal</button><button data-h="2" aria-pressed="false">Prea mulți</button></div>
+<p style="margin:8px 0 6px;font-size:15px"><b>Vârsta</b></p>
+<div class="tabs v"><button data-v="copil" aria-pressed="false">Copil</button><button data-v="adult" aria-pressed="true">Adult</button></div>
+</div>
+<div class="ctl-joc" style="display:none;flex-wrap:wrap;gap:8px;margin-bottom:10px"><button data-r="0">Prea puțini hormoni</button><button data-r="2">Prea mulți hormoni</button></div>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-termostat'), out = lab.querySelector('.out'), ac = lab.querySelector('.ac');
+const T = {
+ '0copil': '<b>Nanism tiroidian</b>, însoțit de <b>cretinism</b>: statură mică și disproporționată (membre scurte, abdomen mărit), gușă, oase deformate, dinți cu defecte, față îmbătrânită, retard mental, oboseală.',
+ '0adult': '<b>Mixedem</b>: lichid adunat în țesuturi (umflături), față somnoroasă, căderea părului, îngrășare, senzație de frig, inimă lentă, mușchi slabi, lipsă de energie. Poate apărea gușa.',
+ '1copil': '<b>Normal</b>: metabolismul merge în ritmul potrivit, iar creierul copilului se dezvoltă normal.',
+ '1adult': '<b>Normal</b>: metabolismul merge în ritmul potrivit; corpul produce cât trebuie căldură și energie.',
+ '2copil': 'Manualul descrie excesul de hormoni tiroidieni doar <b>la adult</b> (boala Basedow–Graves). Alege „Adult”.',
+ '2adult': '<b>Boala Basedow–Graves</b> (gușa exoftalmică), mai frecventă la femei: gușă, exoftalmie (ochi proeminenți), slăbire, nu suporți căldura, inimă rapidă, transpirație, nervozitate, insomnii.'
+};
+const S = [['senzație de frig', 0], ['scădere în greutate', 2], ['inimă lentă (ritm cardiac scăzut)', 0], ['globi oculari proeminenți (exoftalmie)', 2], ['căderea părului', 0], ['intoleranță la căldură, transpirație', 2], ['creștere în greutate', 0], ['nervozitate, insomnii', 2], ['față cu aspect somnoros', 0], ['ritm cardiac crescut', 2]];
+let h = 1, v = 'adult', list = [], k = 0, ok = 0, first = true;
+const needle = x => { ac.style.transform = `rotate(${[-62, 0, 62][x]}deg)`; };
+const draw = () => { needle(h); out.innerHTML = T[h + v];
+  lab.querySelectorAll('[data-h]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.h === h)); lab.querySelectorAll('[data-v]').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === v)); };
+lab.querySelectorAll('[data-h]').forEach(b => b.addEventListener('click', () => { h = +b.dataset.h; draw(); }));
+lab.querySelectorAll('[data-v]').forEach(b => b.addEventListener('click', () => { v = b.dataset.v; draw(); }));
+const ask = () => { needle(1); if (k >= list.length) { out.innerHTML = `<b>Gata: ${ok} din ${list.length} din prima încercare.</b> Ține minte: prea puțin încetinește totul, prea mult grăbește totul.`; return; }
+  out.innerHTML = `<b>Semnul ${k + 1} din ${list.length}:</b> un adult are <b>${list[k][0]}</b>. E vorba de prea puțini sau de prea mulți hormoni tiroidieni?`; };
+lab.querySelectorAll('[data-r]').forEach(b => b.addEventListener('click', () => {
+  if (k >= list.length) return; const r = +b.dataset.r;
+  if (r === list[k][1]) { if (first) ok++; first = true; needle(r); out.innerHTML = `<span style="color:var(--good)">✔ Corect:</span> ${list[k][0]} → ${r ? 'prea mulți (Basedow–Graves)' : 'prea puțini (mixedem)'}.`; k++; setTimeout(ask, 1500); }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Invers.</span> Gândește-te: metabolismul e mai lent sau mai rapid când apare „${list[k][0]}”?`; }
+}));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const joc = b.dataset.m === 'joc';
+  lab.querySelector('.ctl-ex').style.display = joc ? 'none' : 'block'; lab.querySelector('.ctl-joc').style.display = joc ? 'flex' : 'none';
+  if (joc) { list = S.slice().sort(() => Math.random() - 0.5).slice(0, 6); k = 0; ok = 0; first = true; ask(); } else { h = 1; v = 'adult'; draw(); }
+}));
+draw();
+}
+</script>

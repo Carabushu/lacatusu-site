@@ -1,0 +1,112 @@
+slug: tiroida
+titlu: "Glanda tiroidă"
+eticheta: "Biologie · Unitatea 4 · Lecția 2 din 5"
+intrebare: "De ce scrie „sare iodată” pe punga de sare din bucătărie?"
+intro: "Pentru că o glandă în formă de fluture din gâtul tău are nevoie de iod ca să-ți țină corpul „la temperatura potrivită”. Afli unde e **tiroida**, ce face și ce se întâmplă când lucrează prea încet sau prea repede."
+durata: cam 20 de minute
+descriere: "Glanda tiroidă pentru clasa a VII-a: localizare, hormonii tiroidieni și iodul, metabolismul, nanism tiroidian, mixedem, boala Basedow–Graves, gușa, paratiroidele."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Gâtul unui om cu tiroida în formă de fluture, sub mărul lui Adam">
+  <g fill="rgba(255,255,255,.14)" stroke="#fff" stroke-width="3">
+  <circle cx="200" cy="90" r="62"/>
+  <path d="M160 145 L160 250 C120 260 80 290 70 360 L330 360 C320 290 280 260 240 250 L240 145"/>
+  </g>
+  <rect x="186" y="160" width="28" height="120" rx="10" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="2"/>
+  <path d="M188 178 L212 178 L206 190 L194 190Z" fill="#fff" opacity=".8"/>
+  <path d="M200 222 C186 196 160 196 160 220 C160 244 186 248 200 230 C214 248 240 244 240 220 C240 196 214 196 200 222Z" fill="#ffd166"/>
+  <text x="250" y="186" fill="#fff" font-size="15" font-family="Georgia,serif">mărul lui Adam</text>
+  <text x="250" y="230" fill="#fff" font-size="17" font-family="Georgia,serif">tiroida</text>
+  <text x="100" y="300" fill="#fff" font-size="14" font-family="Georgia,serif" opacity=".85">trahee</text>
+  </svg>
+ghiceste:
+  intrebare: "Două persoane au gușă (gâtul umflat din cauza tiroidei mărite). Una slăbește și transpiră, cealaltă se îngrașă și îi e mereu frig. Ce poți spune?"
+  variante: "a) amândouă au prea mult hormon tiroidian · b) prima are prea mult, a doua prea puțin: gușa apare în ambele cazuri · c) gușa nu are legătură cu hormonii"
+  raspuns: |
+    **b)** Gușa înseamnă doar că tiroida s-a **mărit**. Se poate mări când face **prea mult** hormon, dar și când face **prea puțin** și „se străduiește” să compenseze. Restul semnelor îți spun care e problema: slăbire și căldură = prea mult; îngrășare și frig = prea puțin.
+sectiuni:
+- id: tiroida
+  titlu: "Unde e și ce face tiroida"
+  toc: Tiroida
+  md: |
+    Pune degetele pe gât și înghite: simți cum urcă și coboară **cartilajul tiroid**, „mărul lui Adam”. Chiar **sub** el, la baza laringelui și **în fața traheii**, stă **tiroida**, o glandă în formă de fluture.
+
+    Tiroida face **hormonii tiroidieni** și are nevoie pentru ei de **iod** din alimente și apă. Rolurile lor:
+
+    - controlează **metabolismul** (schimburile de materie și energie dintre corp și mediu): grăbesc „arderile” din celule, care produc **căldură**;
+    - controlează **creșterea și dezvoltarea creierului la copil**.
+
+    Ca un termostat, tiroida e reglată de sus: **hipotalamusul și hipofiza** îi cer mai mult sau mai puțin hormon, după nevoile corpului.
+- id: disfunctii
+  titlu: "Prea puțin sau prea mult"
+  toc: Disfuncții
+  md: |
+    :::cards
+    **Hiposecreție la copil: nanism tiroidian** însoțit de **cretinism**: statură mică și **disproporționată** (membre scurte, abdomen mărit), gușă, oase deformate, dinți cu defecte, față îmbătrânită, **retard mental**, oboseală.
+    **Hiposecreție la adult: mixedem** lichid adunat în țesuturi (umflături), față somnoroasă, căderea părului, **îngrășare**, senzație de **frig**, **inimă lentă**, mușchi slabi, lipsă de energie.
+    **Hipersecreție la adult: boala Basedow–Graves** (gușa exoftalmică), mai frecventă la femei: gușă, **exoftalmie** (ochi proeminenți), **slăbire**, nu suporți căldura, **inimă rapidă**, transpirație, nervozitate, insomnii.
+    :::
+
+    Observă că simptomele sunt „în oglindă”: prea puțin hormon încetinește totul (frig, kilograme în plus, puls mic), prea mult grăbește totul (căldură, slăbire, puls mare).
+
+    **Gușa** înseamnă tiroidă **mărită**. Apare **și** când glanda face prea puțin hormon (crește ca să compenseze), **și** când face prea mult. Deci gușa singură nu-ți spune care e problema.
+
+    :::box Nu confunda cele două nanisme
+    **Nanism hipofizar** (lipsă de hormon de creștere): mic, dar **proporționat**, inteligență **normală**. **Nanism tiroidian** (lipsă de hormoni tiroidieni la copil): mic și **disproporționat**, cu **retard mental** (cretinism).
+    :::
+
+    [[lab termostat]]
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Selectează manifestările deficitului de hormoni tiroidieni la adult: creștere în greutate, gușă, senzație de frig, iritabilitate, căderea părului, ritm cardiac crescut, ochi proeminenți, ritm cardiac scăzut.
+
+    **Rezolvare:** Deficitul încetinește metabolismul. Se potrivesc: **creștere în greutate, gușă, senzație de frig, căderea părului, ritm cardiac scăzut**. Iritabilitatea, ritmul cardiac crescut și ochii proeminenți sunt semne ale **excesului** (Basedow–Graves).
+    :::
+- id: iod
+  titlu: "Iodul și paratiroidele"
+  toc: Iodul
+  md: |
+    În zonele unde apa și solul au puțin iod, mulți oameni din aceeași regiune fac gușă: se numește **gușă endemică**. Se previne cu **sare iodată** sau tablete cu iod.
+
+    :::ro Sarea iodată, o lege care a schimbat sănătatea copiilor
+    Odinioară, gușa endemică apărea pe cam două treimi din teritoriul României, mai ales în Carpați și Subcarpați. Prin **Hotărârea de Guvern nr. 568 din 2002**, aplicată din 2003, toată **sarea pentru consum uman** vândută în România trebuie să fie **iodată**, inclusiv cea folosită în industria alimentară. Studiile de după aceea arată că școlarii și gravidele testați au, în medie, iod suficient. Uită-te pe punga de sare din bucătărie: scrie „sare iodată”.
+    :::
+
+    Pe spatele tiroidei se află **patru glande paratiroide**. Hormonul lor scoate din oase **calciul** de care au nevoie mușchii ca să se contracte și nervii ca să transmită impulsul nervos.
+pe_scurt:
+- "**Tiroida** e la baza gâtului, **în fața traheii**, **sub cartilajul tiroid** („mărul lui Adam”)."
+- "Face **hormonii tiroidieni**, pentru care are nevoie de **iod**. Ei **stimulează metabolismul** (și producerea de căldură) și dezvoltarea creierului la copil."
+- "Prea puțin la copil: **nanism tiroidian** cu **cretinism** (mic, disproporționat, retard mental). Prea puțin la adult: **mixedem** (frig, îngrășare, inimă lentă, căderea părului)."
+- "Prea mult la adult: **boala Basedow–Graves** (gușă, exoftalmie, slăbire, inimă rapidă, nervozitate)."
+- "**Gușa** = tiroidă mărită; apare și la hipo-, și la hipersecreție. Gușa endemică vine din lipsa iodului și se previne cu sare iodată."
+- "Pe spatele tiroidei: **4 paratiroide**, care eliberează calciu din oase."
+greseli:
+- ["Tiroida se află în spatele traheii, deasupra cartilajului tiroid.", "Tiroida se află în fața traheii, sub cartilajul tiroid („mărul lui Adam”)."]
+- ["Hormonii tiroidieni încetinesc metabolismul.", "Hormonii tiroidieni stimulează (grăbesc) metabolismul; hipersecreția duce la slăbire, hiposecreția la îngrășare."]
+- ["Gușa înseamnă întotdeauna prea mult hormon tiroidian.", "Gușa (tiroida mărită) apare și la hiposecreție, și la hipersecreție."]
+- ["Nanismul tiroidian și cel hipofizar sunt la fel.", "Cel tiroidian e disproporționat și vine cu retard mental; cel hipofizar e proporționat, cu inteligență normală."]
+glosar:
+- [metabolism, "schimburile de materie și energie dintre organism și mediu"]
+- [gușă, "mărirea tiroidei"]
+- [gușă endemică, "gușă frecventă la mulți oameni dintr-o zonă săracă în iod"]
+- [exoftalmie, "globi oculari proeminenți (ochi „ieșiți”)"]
+- [mixedem, "deficit de hormoni tiroidieni la adult: umflături, frig, îngrășare, inimă lentă"]
+- [cretinism, "retard mental care însoțește nanismul tiroidian"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea IV, lecția „Glanda tiroidă” și testul de evaluare al unității."
+- "[Hotărârea de Guvern nr. 568/2002 privind iodarea universală a sării](https://leap.unep.org/en/countries/ro/national-legislation/government-decision-no-568-universal-iodization-salt-intended) (rezumat FAOLEX): sare iodată pentru consumul uman, hrana animalelor și industria alimentară."
+- "[Iodine status of pregnant women in Romania](https://pmc.ncbi.nlm.nih.gov/articles/PMC6535300) (PMC, NIH): gușa endemică pe două treimi din teritoriu, în Carpați și Subcarpați; legea aplicată din ianuarie 2003; iod suficient la școlarii și gravidele studiate."
+linkuri_subsol:
+- [hipofiza.html, "Lecția anterioară: Hipofiza"]
+- [suprarenalele.html, "Lecția următoare: Glandele suprarenale"]
+intrebari:
+- {id: "ti-m1", at: tiroida, sec: tiroida, t: mcq, q: "De ce substanță din alimente are nevoie tiroida ca să-și facă hormonii?", o: ["calciu", "iod", "fier"], a: 1, e: "Hormonii tiroidieni conțin iod; de aceea sarea se iodează."}
+- {id: "ge-m5", at: disfunctii, sec: disfunctii, t: mcq, q: "Care dintre aceste semne apare la un adult cu prea puțini hormoni tiroidieni (mixedem)?", o: ["Senzație de frig și inimă lentă", "Ochi proeminenți și slăbire", "Intoleranță la căldură și transpirație"], a: 0, e: "Prea puțin hormon tiroidian încetinește metabolismul: frig, îngrășare, puls mic, căderea părului. Celelalte sunt semne ale bolii Basedow–Graves."}
+- {id: "ge-m6", at: disfunctii, sec: disfunctii, t: tf, q: "Gușa apare doar când tiroida produce prea mult hormon.", a: false, e: "Gușa (tiroida mărită) poate apărea și la hiposecreție (glanda crește ca să compenseze), și la hipersecreție."}
+- {id: "ti-m2", at: iod, sec: iod, t: tf, q: "Paratiroidele eliberează din oase calciul necesar contracției musculare și impulsului nervos.", a: true, e: "Cele patru paratiroide, de pe spatele tiroidei, reglează calciul."}
+- {id: "ge-1", at: final, sec: disfunctii, t: mcq, q: "Hipersecreția tiroidiană provoacă:", o: ["obezitate", "scădere în greutate", "mixedem", "reducerea metabolismului"], a: 1, e: "Prea mult hormon tiroidian grăbește metabolismul: slăbire, inimă rapidă, căldură, nervozitate (boala Basedow–Graves)."}
+- {id: "ge-5", at: final, sec: tiroida, t: tf, q: "Tiroida se află în spatele traheii.", a: false, e: "Tiroida e în fața traheii, la baza laringelui, sub cartilajul tiroid."}
+- {id: "ge-9", at: final, sec: iod, t: num, q: "Câte glande paratiroide se află pe spatele tiroidei?", a: 4, e: "Patru paratiroide (două perechi); hormonul lor eliberează calciu din oase."}
+- {id: "ti-1", at: final, sec: tiroida, t: tf, q: "Hormonii secretați de tiroidă au efect de reducere a metabolismului.", a: false, e: "Hormonii tiroidieni stimulează metabolismul (arderile din celule); de aceea excesul lor slăbește, iar lipsa îngrașă."}
+- {id: "ti-2", at: final, sec: disfunctii, t: match, q: "Potrivește disfuncția cu descrierea.", pairs: [["nanism tiroidian", "copil mic, disproporționat, cu retard mental"], ["mixedem", "adult cu umflături, frig, inimă lentă"], ["boala Basedow–Graves", "adult cu ochi proeminenți, slăbire, inimă rapidă"]], e: "Primele două vin din prea puțini hormoni tiroidieni (la copil, respectiv la adult), a treia din prea mulți."}
+- {id: "ti-3", at: final, sec: disfunctii, t: mcq, q: "Exoftalmia înseamnă:", o: ["mărirea tiroidei", "globi oculari proeminenți", "căderea părului", "umflarea țesuturilor"], a: 1, e: "Exoftalmia (ochi „ieșiți”) e un semn al bolii Basedow–Graves, numită și gușă exoftalmică."}
+- {id: "ti-4", at: final, sec: iod, t: mcq, q: "Gușa endemică se previne prin:", o: ["mai mult zahăr în alimentație", "sare iodată", "mai multă apă", "vitamina C"], a: 1, e: "Gușa endemică vine din lipsa iodului din apă și sol; sarea iodată aduce iodul necesar."}
