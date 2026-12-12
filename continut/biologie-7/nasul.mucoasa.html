@@ -1,0 +1,100 @@
+<div class="lab" id="lab-nas">
+<h3>Laborator: mucoasa olfactivă și adaptarea la miros</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Recunoaște</button><button data-m="ad" aria-pressed="false">Adaptarea</button></div>
+<div class="v-muc">
+<svg style="max-width:560px;margin:0 auto" viewBox="0 0 400 300" role="img" aria-label="Mucoasa olfactivă: celule receptoare cu cili în mucus, celule de susținere, celule bazale, glandă, lama ciuruită a etmoidului și bulbul olfactiv">
+<style>
+#lab-nas .pt{transition:fill .2s,stroke .2s}
+#lab-nas .hl{stroke:#f4a100!important;stroke-width:5!important}
+#lab-nas .hlf{fill:#ffd166!important;stroke:#f4a100!important;stroke-width:3!important}
+</style>
+<g class="pt" data-p="bulb"><ellipse cx="200" cy="30" rx="120" ry="18" fill="#e9c46a" stroke="#a67c00" stroke-width="2"/></g>
+<path class="pt" data-p="tract" d="M318 24 L396 14 L396 34 L318 38Z" fill="#f4d58d" stroke="#a67c00" stroke-width="2"/>
+<path class="pt" data-p="lama" d="M0 80 L400 80 L400 98 L0 98 Z" fill="#ddd5c7" stroke="#9c8f7a" stroke-width="1.5"/>
+<g fill="#fff"><rect x="96" y="79" width="8" height="20"/><rect x="176" y="79" width="8" height="20"/><rect x="256" y="79" width="8" height="20"/><rect x="336" y="79" width="8" height="20"/></g>
+<g class="pt" data-p="sust" fill="#fde2e4" stroke="#c9848f" stroke-width="1.5">
+<rect x="40" y="110" width="40" height="120" rx="6"/><rect x="120" y="110" width="40" height="120" rx="6"/><rect x="200" y="110" width="40" height="120" rx="6"/><rect x="280" y="110" width="40" height="120" rx="6"/><rect x="350" y="110" width="40" height="120" rx="6"/>
+</g>
+<g class="pt" data-p="glanda"><path d="M8 110 L30 110 L30 232 L22 232 L22 120 L8 120Z" fill="#a8dadc" stroke="#457b9d" stroke-width="1.5"/></g>
+<g class="pt" data-p="nerv" fill="none" stroke="#b08900" stroke-width="3"><path d="M100 150 L100 40 M180 150 L180 40 M260 150 L260 40 M340 150 L340 44"/></g>
+<g class="pt" data-p="receptor" fill="#95d5b2" stroke="#2d6a4f" stroke-width="2">
+<ellipse cx="100" cy="160" rx="13" ry="18"/><ellipse cx="180" cy="160" rx="13" ry="18"/><ellipse cx="260" cy="160" rx="13" ry="18"/><ellipse cx="340" cy="160" rx="13" ry="18"/>
+<path d="M98 178 L98 226 L102 226 L102 178Z M178 178 L178 226 L182 226 L182 178Z M258 178 L258 226 L262 226 L262 178Z M338 178 L338 226 L342 226 L342 178Z"/>
+</g>
+<g class="pt" data-p="buton" fill="#f4a261" stroke="#9c4f16" stroke-width="1.5"><circle cx="100" cy="230" r="6"/><circle cx="180" cy="230" r="6"/><circle cx="260" cy="230" r="6"/><circle cx="340" cy="230" r="6"/></g>
+<g class="pt" data-p="bazala" fill="#cdb4db" stroke="#7b5ea7" stroke-width="1.5"><circle cx="140" cy="104" r="7"/><circle cx="220" cy="104" r="7"/><circle cx="300" cy="104" r="7"/><circle cx="60" cy="104" r="7"/></g>
+<path class="pt" data-p="mucus" d="M0 236 L400 236 L400 262 L0 262 Z" fill="#d8eefa" stroke="#7fb3d5" stroke-width="1" opacity=".9"/>
+<g class="pt" data-p="cili" fill="none" stroke="#9c4f16" stroke-width="2"><path d="M100 236 l-10 20 M100 236 l0 22 M100 236 l10 20 M180 236 l-10 20 M180 236 l0 22 M180 236 l10 20 M260 236 l-10 20 M260 236 l0 22 M260 236 l10 20 M340 236 l-10 20 M340 236 l0 22 M340 236 l10 20"/></g>
+<g class="pt" data-p="odor" fill="#e76f51"><circle cx="70" cy="282" r="4"/><circle cx="150" cy="276" r="4"/><circle cx="230" cy="286" r="4"/><circle cx="310" cy="278" r="4"/><circle cx="196" cy="252" r="4"/></g>
+<text x="396" y="298" font-size="11" fill="#555c6b" text-anchor="end">aer inspirat ↓ desen simplificat</text>
+</svg>
+<div class="tabs nume" style="margin-top:10px"></div>
+<div class="out" aria-live="polite"><b>Atinge un nume</b> ca să vezi partea pe desen și să afli rolul ei.</div>
+</div>
+<div class="v-ad" hidden>
+<p style="font-size:15px;margin:0 0 8px">Alege un miros și apasă „Inspiră” de mai multe ori, ca la lucrarea practică. Urmărește cât de puternic îl simți. (Model simplificat: procentele sunt doar ilustrative.)</p>
+<div class="tabs sub"><button data-s="parfum" aria-pressed="true">Parfum</button><button data-s="spirt" aria-pressed="false">Spirt</button><button data-s="aer" aria-pressed="false">Aer curat</button></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 10px"><button class="insp">Inspiră</button><button class="pauza">Ieși la aer 2 minute</button></div>
+<div style="background:var(--bg);border-radius:8px;padding:10px 12px">
+<div style="font-size:14px;margin-bottom:4px">Cât de puternic simți mirosul:</div>
+<div style="height:22px;background:#e9ecef;border-radius:11px;overflow:hidden"><div class="bara" style="height:100%;width:0;background:var(--acc);transition:width .4s"></div></div>
+</div>
+<div class="out2 out" aria-live="polite" style="margin-top:10px">Încă n-ai inspirat nimic.</div>
+</div>
+</div>
+<script>
+{
+const P = {
+ receptor: ['Celulele receptoare olfactive', 'Neuroni bipolari: au o dendrită spre suprafață și un axon spre creier. Transformă excitația în impuls nervos.'],
+ buton: ['Butonul olfactiv', 'Capătul umflat al dendritei celulei receptoare. De pe el pleacă cilii olfactivi.'],
+ cili: ['Cilii olfactivi', 'Prelungiri imobile, scufundate în mucus. Măresc suprafața de contact cu substanțele odorante.'],
+ mucus: ['Mucusul', 'Stratul umed de la suprafață, secretat de celulele glandulare. Substanța odorantă trebuie să se dizolve în el ca să excite receptorii.'],
+ sust: ['Celulele de susținere', 'Celule epiteliale cilindrice, așezate între celulele receptoare.'],
+ bazala: ['Celulele bazale', 'Se divid permanent și se transformă în celule receptoare noi și celule de susținere.'],
+ glanda: ['Celulele glandulare (glanda)', 'Secretă mucusul în care se dizolvă substanțele odorante.'],
+ nerv: ['Nervii olfactivi', 'Formați din axonii celulelor receptoare. Trec prin găurile lamei ciuruite și ajung în bulbul olfactiv.'],
+ lama: ['Lama ciuruită a etmoidului', 'O placă de os cu multe găuri, ca o sită, prin care trec nervii olfactivi spre craniu.'],
+ bulb: ['Bulbul olfactiv', 'Primește impulsurile de la nervii olfactivi.'],
+ tract: ['Tractul olfactiv', 'Duce impulsul de la bulbul olfactiv spre aria olfactivă din lobul temporal, unde apare senzația de miros.'],
+ odor: ['Substanțele odorante', 'Excitantul mirosului: substanțe chimice volatile (în stare de gaz), aduse de aerul inspirat.']
+};
+const FILL = ['receptor', 'buton', 'mucus', 'sust', 'bazala', 'glanda', 'lama', 'bulb', 'tract', 'odor'];
+const lab = document.getElementById('lab-nas'), out = lab.querySelector('.v-muc .out'), box = lab.querySelector('.nume');
+const keys = Object.keys(P);
+let mode = 'ex', list = [], k = 0, ok = 0, first = true;
+const hl = id => lab.querySelectorAll('.pt').forEach(el => { el.classList.remove('hl', 'hlf'); if (el.dataset.p === id) el.classList.add(FILL.includes(id) ? 'hlf' : 'hl'); });
+keys.forEach(id => { const b = document.createElement('button'); b.textContent = P[id][0].replace(/ \(.*\)/, ''); b.dataset.p = id; box.appendChild(b); });
+const ask = () => {
+  if (k >= list.length) { hl(null); out.innerHTML = `<b>Gata! Ai recunoscut ${ok} din ${list.length} din prima încercare.</b>`; return; }
+  hl(list[k]); out.innerHTML = `<b>Provocarea ${k + 1} din ${list.length}:</b> ce e colorat cu galben pe desen?`;
+};
+box.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return; const id = b.dataset.p;
+  if (mode === 'ex') { hl(id); out.innerHTML = `<b>${P[id][0]}</b><br>${P[id][1]}`; return; }
+  if (k >= list.length) return;
+  if (id === list[k]) { if (first) ok++; out.innerHTML = `<span style="color:var(--good)">✔ Corect: ${P[id][0]}.</span> ${P[id][1]}`; k++; first = true; setTimeout(ask, 1800); }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu: acolo nu sunt ${P[id][0].toLowerCase()}.</span> Mai încearcă.`; }
+});
+// adaptarea: fiecare inspirație din același miros scade senzația; un miros nou e simțit din plin
+const A = { parfum: 0, spirt: 0 };
+let sub = 'parfum';
+const bara = lab.querySelector('.bara'), o2 = lab.querySelector('.out2');
+lab.querySelectorAll('.sub button').forEach(b => b.addEventListener('click', () => { sub = b.dataset.s; lab.querySelectorAll('.sub button').forEach(x => x.setAttribute('aria-pressed', x === b)); }));
+lab.querySelector('.insp').addEventListener('click', () => {
+  if (sub === 'aer') { bara.style.width = '0'; o2.innerHTML = 'Aer curat: niciun miros. Între timp, receptorii obosiți se refac încet.'; Object.keys(A).forEach(s => A[s] = Math.max(0, A[s] - 1)); return; }
+  const n = A[sub]++, v = Math.round(100 * Math.pow(0.6, n));
+  bara.style.width = v + '%';
+  const alt = sub === 'parfum' ? 'spirt' : 'parfum';
+  o2.innerHTML = `${sub === 'parfum' ? 'Parfum' : 'Spirt'}, inspirația ${n + 1}: îl simți <b>${v}%</b> din cât la început.` +
+    (v < 15 ? ` Aproape nu-l mai simți, deși substanța e tot acolo: receptorii s-au <b>adaptat</b>. Încearcă acum ${alt === 'spirt' ? 'spirtul' : 'parfumul'}!` :
+     n === 0 && A[alt] > 3 ? ' Deși te-ai obișnuit cu celălalt miros, pe acesta îl simți din plin: adaptarea e <b>pentru fiecare substanță în parte</b>.' : '');
+});
+lab.querySelector('.pauza').addEventListener('click', () => { A.parfum = 0; A.spirt = 0; bara.style.width = '0'; o2.innerHTML = 'Ai stat la aer curat: receptorii s-au refăcut și vei simți iar mirosurile din plin.'; });
+lab.querySelectorAll('.mod button').forEach(b => b.addEventListener('click', () => {
+  mode = b.dataset.m; lab.querySelectorAll('.mod button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  lab.querySelector('.v-muc').hidden = mode === 'ad'; lab.querySelector('.v-ad').hidden = mode !== 'ad';
+  if (mode === 'joc') { list = keys.slice().sort(() => Math.random() - .5).slice(0, 7); k = 0; ok = 0; first = true; ask(); }
+  else if (mode === 'ex') { hl(null); out.innerHTML = '<b>Atinge un nume</b> ca să vezi partea pe desen și să afli rolul ei.'; }
+}));
+}
+</script>

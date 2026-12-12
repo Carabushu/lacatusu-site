@@ -1,0 +1,174 @@
+slug: nasul
+titlu: "Nasul și simțul mirosului la om"
+eticheta: "Biologie · Unitatea 3 · Organele de simț"
+intrebare: "De ce gazul din bucătărie miroase, dacă metanul n-are miros?"
+intro: "Mirosul e un simț **chimic**: nasul tău „gustă” aerul. Afli unde stau receptorii mirosului, cum ajunge un parfum până în creier și de ce, după câteva minute, nu-l mai simți."
+durata: cam 20 de minute
+descriere: "Nasul și simțul mirosului, pentru clasa a VII-a: fosele nazale, mucoasa olfactivă, celulele receptoare olfactive, calea olfactivă, adaptarea, tipurile de mirosuri și igiena nasului, cu laborator interactiv."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Profilul unui nas care inspiră molecule mirositoare dintr-o ceașcă aburindă">
+  <path d="M150 60 C170 120 190 170 232 222 C246 240 232 258 212 256 C200 255 190 262 186 272" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M196 248 C204 244 214 246 216 252" fill="none" stroke="#fff" stroke-width="3"/>
+  <path d="M160 120 C190 130 205 150 210 175" fill="none" stroke="#ffd166" stroke-width="3" stroke-dasharray="3 6"/>
+  <g fill="#ffd166"><circle cx="262" cy="300" r="6"/><circle cx="246" cy="276" r="5"/><circle cx="280" cy="270" r="4"/><circle cx="232" cy="256" r="4"/><circle cx="300" cy="290" r="5"/></g>
+  <path d="M250 330 L330 330 L322 380 L258 380 Z" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="3"/>
+  <path d="M330 342 C352 342 352 368 326 366" fill="none" stroke="#fff" stroke-width="3"/>
+  <g fill="none" stroke="#fff" stroke-width="2" opacity=".7"><path d="M270 322 q-8 -12 0 -24"/><path d="M292 322 q8 -12 0 -24"/></g>
+  <text x="100" y="360" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">molecule</text>
+  <text x="100" y="382" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">mirositoare</text>
+  </svg>
+ghiceste:
+  intrebare: "Intri dimineața în bucătărie și simți imediat mirosul de cafea. După zece minute în aceeași cameră, nu-l mai simți, deși cafeaua e tot acolo. Ce s-a întâmplat?"
+  variante: "a) cafeaua s-a răcit și nu mai miroase · b) receptorii olfactivi s-au adaptat și trimit tot mai puține semnale · c) ți s-a înfundat nasul"
+  raspuns: |
+    **b)** Simțul mirosului **se adaptează repede**: dacă un miros rămâne mereu la fel, senzația scade până dispare, chiar dacă substanța mirositoare e tot acolo. Dacă ieși puțin afară și revii, simți iar cafeaua. Asta e exact lucrarea practică „Adaptarea receptorilor olfactivi”.
+sectiuni:
+- id: alcatuire
+  titlu: "Nasul și mucoasa olfactivă"
+  toc: Alcătuire
+  md: |
+    **Nasul** e un organ **nepereche**, în mijlocul feței. Are două roluri: **olfactiv** (de miros) și **respirator** (pe aici intră aerul).
+
+    **Cavitatea nazală** e formată din două **fose nazale**, despărțite de un perete numit **sept**, care comunică cu exteriorul prin **nări**. În **partea de sus** a foselor nazale se află **mucoasa olfactivă**, de culoare **gălbuie**, cu receptorii mirosului. Restul mucoasei nazale încălzește și umezește aerul pe care îl respiri.
+
+    [[fig nervul-olfactiv.webp | Secțiune prin cap: cavitatea nazală, iar sus, în galben, ramificațiile nervului olfactiv care urcă spre bulbul olfactiv | În galben: ramificațiile **nervilor olfactivi** din tavanul foselor nazale, care trec prin lama ciuruită și ajung în **bulbul olfactiv**. Observă cât de sus, aproape de creier, se află zona mirosului. Desen de Patrick J. Lynch, CC BY 2.5, prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Head_olfactory_nerve.jpg).]]
+
+    ### Structura mucoasei olfactive
+
+    Mucoasa olfactivă este un **epiteliu senzorial** format din patru feluri de celule:
+
+    :::cards
+    **Celulele receptoare olfactive** sunt **neuroni bipolari** (celule nervoase modificate). Dendrita lor se termină cu un **buton olfactiv** cu **cili olfactivi imobili**, care măresc suprafața de contact cu substanțele mirositoare. Axonii lor formează **nervii olfactivi**.
+    **Celulele de susținere** celule epiteliale **cilindrice**, așezate printre receptori.
+    **Celulele bazale** se **divid permanent** și se transformă în celule receptoare și de susținere noi.
+    **Celulele glandulare** secretă **mucusul** în care se dizolvă substanțele mirositoare.
+    :::
+
+    Nervii olfactivi trec prin găurile **lamei ciuruite a etmoidului** (o placă de os ca o sită) și ajung în **bulbul olfactiv**.
+
+    :::box Știai?
+    Celulele receptoare olfactive sunt printre puținii **neuroni care se înlocuiesc** toată viața: de aceea manualul spune că celulele bazale se divid permanent.
+    :::
+
+    [[mini]]
+
+    [[lab mucoasa]]
+- id: functii
+  titlu: "Cum simți un miros"
+  toc: Funcții
+  md: |
+    Mirosul te ajută să **apreciezi calitatea alimentelor și a aerului**, să simți substanțele **urât mirositoare, uneori periculoase**, și pornește **secrețiile digestive** (salivă, suc gastric): de aceea ți se face poftă când miroase a mâncare.
+
+    **Excitantul** mirosului este **chimic**: o **substanță odorantă**, adică **volatilă** (în stare de gaz), care ajunge la receptori odată cu **aerul inspirat**. Ca să excite receptorii, ea trebuie mai întâi să **se dizolve în mucus**.
+
+    :::chain
+    - Substanța odorantă intră cu aerul și **se dizolvă în mucus**.
+    - Excită **celulele receptoare olfactive** (neuronii bipolari), care produc **impulsul nervos**.
+    - **Nervii olfactivi** duc impulsul în **bulbul olfactiv**.
+    - **Tractul olfactiv** îl duce în **aria olfactivă din lobul temporal**.
+    - Acolo se formează **senzația de miros**.
+    :::
+
+    **Intensitatea** senzației depinde de: **concentrația** substanței, cât de **solubilă** este, **umiditatea** mucoasei, **vârsta** și **starea** organismului. La guturai, mucoasa e prea umedă și nu mai simți mirosurile.
+
+    **Adaptarea:** simțul mirosului se adaptează **rapid**: senzația dispare, chiar dacă stimulul rămâne.
+
+    ### Tipurile de mirosuri (după manual)
+
+    | Miros | Exemplu |
+    |---|---|
+    | **eteric** | de fructe |
+    | **aromatic** | de lămâie, camfor |
+    | **balsamic** | de flori |
+    | **aliaceu** | de ceapă, usturoi |
+    | **caprilic** | de brânză |
+
+    :::test
+    Mirosurile se împart în tipurile de mai sus: **eterice, aromatice, balsamice, aliacee, caprilice**.
+    ---
+    Nu există „mirosuri de bază” sigure, cum sunt gusturile de bază. Omul are cam **400 de feluri de receptori olfactivi**; fiecare celulă receptoare are un singur fel. O substanță mirositoare activează mai multe feluri de receptori deodată, iar creierul recunoaște **combinația**, ca pe un cod. Din câteva sute de receptori ies astfel foarte multe mirosuri diferite.
+    :::
+
+    :::box Exemplu rezolvat
+    **Problemă:** De ce, când ești răcit, mâncarea pare să nu aibă gust?
+
+    **Rezolvare:** O mare parte din ce numim „gustul” mâncării e de fapt **miros**: moleculele urcă spre mucoasa olfactivă și pe la spatele gurii. La guturai, mucoasa olfactivă e **prea umedă** (plină de secreții), substanțele odorante nu mai ajung bine la receptori și **mirosul e suspendat**. Rămân doar gusturile simțite de limbă: dulce, sărat, acru, amar.
+    :::
+
+    [[mini]]
+- id: igiena
+  titlu: "Ai grijă de nasul tău"
+  toc: Igiena
+  md: |
+    | Factor de risc | Exemple | Ce poate produce |
+    |---|---|---|
+    | **mecanic** | obiecte tăioase, dure | răni, hemoragii |
+    | **chimic** | acizi, detergenți | arsuri, **scăderea simțului olfactiv** |
+    | **biologic** | virusul gripei, bacterii, ciuperci | **gripă**, infecții |
+
+    **Reguli de igienă:**
+
+    - suflă-ți nasul corect, câte o nară pe rând, cu **șervețele de unică folosință**;
+    - **aerisește** camera în care lucrezi;
+    - evită locurile aglomerate în timpul epidemiilor de **gripă**;
+    - folosește cu grijă substanțele chimice: nu inspira direct din sticlă (la lucrarea practică, adu mirosul spre nas cu mâna).
+
+    **Guturaiul** (răceala) se vede prin dureri în gât, strănut, febră, poftă de mâncare scăzută, secreții nazale multe și senzație de frig.
+
+    :::sci Pierderea mirosului
+    Pierderea mirosului se numește **anosmie**. Pe lângă răceală și gripă, un exemplu recent a fost **COVID-19**: „pierderea nouă a gustului sau a mirosului” e trecută de CDC (agenția de sănătate publică a SUA) printre simptomele bolii.
+    :::
+
+    :::ro Gazul de la Sărmășel și mirosul care te apără
+    În **1909**, lângă **Sărmășel** (județul Mureș), cei care forau după săruri de potasiu au dat, la peste 300 m adâncime, de **gaz natural**. Așa a început exploatarea gazului metan din Transilvania: gazul a fost folosit pentru iluminat la Bazna și dus prin conducte până la Turda. **Metanul n-are miros**, așa că o scăpare nu s-ar simți. De aceea, înainte să ajungă în case, în gaz se adaugă o substanță cu miros puternic: în Europa, cel mai des **tetrahidrotiofen** (THT), iar în alte țări **mercaptani**. Dacă simți „miros de gaz”, nasul tău a detectat substanța adăugată: nu aprinde lumina și nicio flacără, deschide geamurile, ieși afară și anunță un adult.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Nasul** e organ nepereche, cu rol **olfactiv** și **respirator**. Cele două **fose nazale** sunt despărțite de **sept**; sus se află **mucoasa olfactivă**, gălbuie."
+- "Mucoasa olfactivă: **celule receptoare olfactive** (neuroni bipolari, cu buton olfactiv și **cili olfactivi imobili**), **celule de susținere** (cilindrice), **celule bazale** (se divid permanent), **celule glandulare** (mucus)."
+- "Excitantul e **chimic**: substanța odorantă, volatilă, care trebuie să **se dizolve în mucus**."
+- "Calea: receptori → **nervii olfactivi** (prin lama ciuruită a etmoidului) → **bulbul olfactiv** → **tractul olfactiv** → **aria olfactivă din lobul temporal** (senzația de miros)."
+- "Intensitatea depinde de concentrație, solubilitate, umiditatea mucoasei, vârstă, starea organismului. Mirosul **se adaptează rapid**. Tipuri: eterice (fructe), aromatice (lămâie, camfor), balsamice (flori), aliacee (ceapă, usturoi), caprilice (brânză)."
+- "Igienă: șervețele de unică folosință, aerisire, fără aglomerație în epidemii de gripă, grijă la substanțe chimice. La guturai, mucoasa prea umedă suspendă mirosul."
+greseli:
+- ["Mucoasa olfactivă căptușește toate fosele nazale.", "Mucoasa olfactivă se află doar în partea superioară a foselor nazale."]
+- ["Cilii olfactivi se mișcă și împing mucusul.", "Cilii olfactivi sunt imobili; ei măresc suprafața de contact cu substanțele odorante."]
+- ["Substanțele odorante excită receptorii direct, din aer.", "Substanțele odorante trebuie mai întâi să se dizolve în mucus."]
+- ["Senzația de miros se formează în bulbul olfactiv.", "Bulbul olfactiv primește impulsul; senzația se formează în aria olfactivă din lobul temporal."]
+- ["Dacă nu mai simți un miros, înseamnă că a dispărut substanța.", "Receptorii s-au adaptat: substanța poate fi încă acolo, dar senzația a dispărut."]
+glosar:
+- [fose nazale, "cele două cavități ale nasului, despărțite de sept"]
+- [mucoasă olfactivă, "epiteliul senzorial gălbui din partea de sus a foselor nazale, cu receptorii mirosului"]
+- [neuron bipolar, "celulă nervoasă cu o dendrită și un axon; așa sunt celulele receptoare olfactive"]
+- [cili olfactivi, "prelungiri imobile ale butonului olfactiv, scufundate în mucus"]
+- [substanță odorantă, "substanță volatilă care produce miros"]
+- [bulb olfactiv, "parte a creierului unde ajung nervii olfactivi"]
+- [lama ciuruită, "placa cu găuri a osului etmoid, prin care trec nervii olfactivi"]
+- [adaptare, "scăderea senzației când stimulul rămâne mult timp la fel"]
+- [anosmie, "pierderea simțului mirosului"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea III, lecția 3 „Nasul și simțul mirosului la om”, lucrările practice și aplicațiile."
+- "[Olfactory receptor](https://en.wikipedia.org/wiki/Olfactory_receptor) (Wikipedia): circa 400 de gene funcționale pentru receptori olfactivi la om; un singur tip de receptor pe neuron; recunoaștere combinatorie."
+- "[Olfactory receptor neuron](https://en.wikipedia.org/wiki/Olfactory_receptor_neuron) (Wikipedia): neuronii olfactivi sunt înlocuiți toată viața din celulele bazale."
+- "[Gas leak detection: what is the science behind gas odorization?](https://www.arkema.com/global/en/resources/post/gas-leak-detection-what-science-behind-gas-odorization/) (Arkema): gazul natural e incolor și inodor; THT, principalul odorant în Europa; mercaptani în SUA."
+- "[History](https://romgaz.ro/en/history) (Romgaz): gazul de la Sărmășel, descoperit în 1909 la peste 300 m, la o forare pentru săruri de potasiu; iluminat la Bazna, rețea Sărmășel–Turda."
+- "[Symptoms of COVID-19](https://www.cdc.gov/covid/signs-symptoms/index.html) (CDC): pierderea nouă a gustului sau a mirosului printre simptome."
+linkuri_subsol:
+- [urechea.html, "Lecția anterioară: Urechea, auzul și echilibrul"]
+- [gustul.html, "Lecția următoare: Limba și simțul gustului"]
+intrebari:
+- {id: "na-m1", at: alcatuire, sec: alcatuire, t: mcq, q: "Unde se află mucoasa olfactivă?", o: ["În toată cavitatea nazală", "În partea superioară a foselor nazale", "Pe sept, lângă nări"], a: 1, e: "Mucoasa olfactivă, gălbuie, e doar în partea de sus a foselor nazale."}
+- {id: "na-m2", at: alcatuire, sec: alcatuire, t: match, q: "Potrivește celula mucoasei olfactive cu rolul ei.", pairs: [["celulele receptoare olfactive", "transformă excitația în impuls nervos"], ["celulele bazale", "se divid și formează celule noi"], ["celulele glandulare", "secretă mucusul"]], e: "Receptorii (neuroni bipolari) fac impulsul, bazalele se divid, glandularele fac mucusul; celulele de susținere stau printre receptori."}
+- {id: "na-m3", at: alcatuire, sec: alcatuire, t: tf, q: "Cilii olfactivi sunt mobili și împing mucusul spre faringe.", a: false, e: "Cilii olfactivi sunt imobili; ei doar măresc suprafața de contact cu substanțele odorante."}
+- {id: "na-m4", at: functii, sec: functii, t: mcq, q: "Ce trebuie să se întâmple cu o substanță odorantă ca să excite receptorii?", o: ["Să se încălzească", "Să se dizolve în mucus", "Să ajungă în sânge"], a: 1, e: "Substanța volatilă trebuie să se dizolve în mucusul de pe mucoasa olfactivă."}
+- {id: "na-m5", at: functii, sec: functii, t: match, q: "Asociază tipul de miros cu exemplul (aplicația din manual).", pairs: [["caprilic", "brânză"], ["aromatic", "lămâie"], ["aliaceu", "usturoi"], ["eteric", "fructe"]], e: "Eteric = fructe, aromatic = lămâie/camfor, balsamic = flori, aliaceu = ceapă/usturoi, caprilic = brânză."}
+- {id: "na-m6", at: igiena, sec: igiena, t: mcq, q: "De ce se adaugă în gazul metan o substanță cu miros puternic?", o: ["Ca să ardă mai bine", "Ca scăpările de gaz să poată fi simțite", "Ca să nu fie toxic"], a: 1, e: "Metanul n-are miros; substanța adăugată (THT sau mercaptani) te avertizează la o scăpare."}
+- {id: "na-1", at: final, sec: functii, t: mcq, q: "Unde se formează senzația de miros?", o: ["În mucoasa olfactivă", "În bulbul olfactiv", "În aria olfactivă din lobul temporal"], a: 2, e: "Impulsul trece prin nervii olfactivi, bulbul și tractul olfactiv până în aria olfactivă din lobul temporal."}
+- {id: "na-2", at: final, sec: alcatuire, t: tf, q: "Celulele receptoare olfactive sunt neuroni bipolari.", a: true, e: "Au o dendrită cu buton olfactiv și un axon care intră în nervul olfactiv."}
+- {id: "na-3", at: final, sec: alcatuire, t: mcq, q: "Prin ce os trec nervii olfactivi spre bulbul olfactiv?", o: ["Prin lama ciuruită a etmoidului", "Prin osul temporal", "Prin maxilar"], a: 0, e: "Lama ciuruită a etmoidului are multe găuri, ca o sită, prin care trec nervii olfactivi."}
+- {id: "na-4", at: final, sec: functii, t: tf, q: "Dacă stai mult timp lângă un miros, îl simți din ce în ce mai puternic.", a: false, e: "Invers: mirosul se adaptează rapid și senzația scade până dispare."}
+- {id: "na-5", at: final, sec: functii, t: mcq, q: "De ce nu simți mirosurile când ai guturai?", o: ["Mucoasa olfactivă e prea umedă", "Nervii olfactivi se rup", "Bulbul olfactiv se inflamează"], a: 0, e: "Umiditatea exagerată a mucoasei olfactive suspendă mirosul."}
+- {id: "na-6", at: final, sec: functii, t: mcq, q: "De ce natură este excitantul pentru simțul mirosului?", o: ["Mecanică", "Chimică", "Luminoasă"], a: 1, e: "Excitantul e chimic: o substanță odorantă, volatilă."}
+- {id: "na-7", at: final, sec: alcatuire, t: tf, q: "Celulele bazale ale mucoasei olfactive se divid permanent.", a: true, e: "Ele se transformă în celule receptoare și de susținere noi."}
+- {id: "na-8", at: final, sec: functii, t: mcq, q: "Care NU influențează intensitatea senzației olfactive?", o: ["Concentrația substanței", "Umiditatea mucoasei", "Culoarea substanței"], a: 2, e: "Contează concentrația, solubilitatea, umiditatea mucoasei, vârsta și starea organismului, nu culoarea."}

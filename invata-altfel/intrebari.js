@@ -454,6 +454,209 @@ window.BANK = {
    }
   ]
  },
+ "nasul": {
+  "title": "Nasul și simțul mirosului la om",
+  "subject": "Biologie",
+  "url": "biologie-7/nasul.html",
+  "q": [
+   {
+    "id": "na-m1",
+    "at": "alcatuire",
+    "sec": "alcatuire",
+    "t": "mcq",
+    "q": "Unde se află mucoasa olfactivă?",
+    "o": [
+     "În toată cavitatea nazală",
+     "În partea superioară a foselor nazale",
+     "Pe sept, lângă nări"
+    ],
+    "a": 1,
+    "e": "Mucoasa olfactivă, gălbuie, e doar în partea de sus a foselor nazale."
+   },
+   {
+    "id": "na-m2",
+    "at": "alcatuire",
+    "sec": "alcatuire",
+    "t": "match",
+    "q": "Potrivește celula mucoasei olfactive cu rolul ei.",
+    "pairs": [
+     [
+      "celulele receptoare olfactive",
+      "transformă excitația în impuls nervos"
+     ],
+     [
+      "celulele bazale",
+      "se divid și formează celule noi"
+     ],
+     [
+      "celulele glandulare",
+      "secretă mucusul"
+     ]
+    ],
+    "e": "Receptorii (neuroni bipolari) fac impulsul, bazalele se divid, glandularele fac mucusul; celulele de susținere stau printre receptori."
+   },
+   {
+    "id": "na-m3",
+    "at": "alcatuire",
+    "sec": "alcatuire",
+    "t": "tf",
+    "q": "Cilii olfactivi sunt mobili și împing mucusul spre faringe.",
+    "a": false,
+    "e": "Cilii olfactivi sunt imobili; ei doar măresc suprafața de contact cu substanțele odorante."
+   },
+   {
+    "id": "na-m4",
+    "at": "functii",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "Ce trebuie să se întâmple cu o substanță odorantă ca să excite receptorii?",
+    "o": [
+     "Să se încălzească",
+     "Să se dizolve în mucus",
+     "Să ajungă în sânge"
+    ],
+    "a": 1,
+    "e": "Substanța volatilă trebuie să se dizolve în mucusul de pe mucoasa olfactivă."
+   },
+   {
+    "id": "na-m5",
+    "at": "functii",
+    "sec": "functii",
+    "t": "match",
+    "q": "Asociază tipul de miros cu exemplul (aplicația din manual).",
+    "pairs": [
+     [
+      "caprilic",
+      "brânză"
+     ],
+     [
+      "aromatic",
+      "lămâie"
+     ],
+     [
+      "aliaceu",
+      "usturoi"
+     ],
+     [
+      "eteric",
+      "fructe"
+     ]
+    ],
+    "e": "Eteric = fructe, aromatic = lămâie/camfor, balsamic = flori, aliaceu = ceapă/usturoi, caprilic = brânză."
+   },
+   {
+    "id": "na-m6",
+    "at": "igiena",
+    "sec": "igiena",
+    "t": "mcq",
+    "q": "De ce se adaugă în gazul metan o substanță cu miros puternic?",
+    "o": [
+     "Ca să ardă mai bine",
+     "Ca scăpările de gaz să poată fi simțite",
+     "Ca să nu fie toxic"
+    ],
+    "a": 1,
+    "e": "Metanul n-are miros; substanța adăugată (THT sau mercaptani) te avertizează la o scăpare."
+   },
+   {
+    "id": "na-1",
+    "at": "final",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "Unde se formează senzația de miros?",
+    "o": [
+     "În mucoasa olfactivă",
+     "În bulbul olfactiv",
+     "În aria olfactivă din lobul temporal"
+    ],
+    "a": 2,
+    "e": "Impulsul trece prin nervii olfactivi, bulbul și tractul olfactiv până în aria olfactivă din lobul temporal."
+   },
+   {
+    "id": "na-2",
+    "at": "final",
+    "sec": "alcatuire",
+    "t": "tf",
+    "q": "Celulele receptoare olfactive sunt neuroni bipolari.",
+    "a": true,
+    "e": "Au o dendrită cu buton olfactiv și un axon care intră în nervul olfactiv."
+   },
+   {
+    "id": "na-3",
+    "at": "final",
+    "sec": "alcatuire",
+    "t": "mcq",
+    "q": "Prin ce os trec nervii olfactivi spre bulbul olfactiv?",
+    "o": [
+     "Prin lama ciuruită a etmoidului",
+     "Prin osul temporal",
+     "Prin maxilar"
+    ],
+    "a": 0,
+    "e": "Lama ciuruită a etmoidului are multe găuri, ca o sită, prin care trec nervii olfactivi."
+   },
+   {
+    "id": "na-4",
+    "at": "final",
+    "sec": "functii",
+    "t": "tf",
+    "q": "Dacă stai mult timp lângă un miros, îl simți din ce în ce mai puternic.",
+    "a": false,
+    "e": "Invers: mirosul se adaptează rapid și senzația scade până dispare."
+   },
+   {
+    "id": "na-5",
+    "at": "final",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "De ce nu simți mirosurile când ai guturai?",
+    "o": [
+     "Mucoasa olfactivă e prea umedă",
+     "Nervii olfactivi se rup",
+     "Bulbul olfactiv se inflamează"
+    ],
+    "a": 0,
+    "e": "Umiditatea exagerată a mucoasei olfactive suspendă mirosul."
+   },
+   {
+    "id": "na-6",
+    "at": "final",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "De ce natură este excitantul pentru simțul mirosului?",
+    "o": [
+     "Mecanică",
+     "Chimică",
+     "Luminoasă"
+    ],
+    "a": 1,
+    "e": "Excitantul e chimic: o substanță odorantă, volatilă."
+   },
+   {
+    "id": "na-7",
+    "at": "final",
+    "sec": "alcatuire",
+    "t": "tf",
+    "q": "Celulele bazale ale mucoasei olfactive se divid permanent.",
+    "a": true,
+    "e": "Ele se transformă în celule receptoare și de susținere noi."
+   },
+   {
+    "id": "na-8",
+    "at": "final",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "Care NU influențează intensitatea senzației olfactive?",
+    "o": [
+     "Concentrația substanței",
+     "Umiditatea mucoasei",
+     "Culoarea substanței"
+    ],
+    "a": 2,
+    "e": "Contează concentrația, solubilitatea, umiditatea mucoasei, vârsta și starea organismului, nu culoarea."
+   }
+  ]
+ },
  "ochiul": {
   "title": "Ochiul și simțul văzului la om",
   "subject": "Biologie",
