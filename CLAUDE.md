@@ -1,0 +1,51 @@
+# lacatusu.com · Învață altfel
+
+Site static publicat cu GitHub Pages din ramura `main` (fiecare push pe `main` se publică în ~1 minut pe https://lacatusu.com). Fără framework, fără build: HTML + CSS + JavaScript simplu.
+
+## Structură
+
+- `index.html`: pagina de start lacatusu.com („Proiecte”). Fiecare proiect nou primește un card aici.
+- `invata-altfel/index.html`: alegerea materiei. Fiecare materie/clasă nouă primește un bloc colorat aici.
+- `invata-altfel/<materie>-<clasa>/index.html`: cuprinsul materiei (unitățile din manual; lecțiile gata au link, restul „În lucru”).
+- `invata-altfel/<materie>-<clasa>/<slug>.html`: o lecție. Slug scurt, fără diacritice (ex. `gustul`, `atomul`).
+- `invata-altfel/intrebari.js`: banca de întrebări (`window.BANK`), câte o intrare pe lecție.
+- `invata-altfel/quiz.js`: motorul întrebărilor și repetarea la distanță. Nu-l modifica pentru o lecție anume.
+- `invata-altfel/style.css`: stilul comun. Clasa de pe `<body>` dă culoarea materiei (`bio` roșu #c1121f, `chem` albastru #0b4f8a). O materie nouă primește o clasă nouă cu `--acc`/`--acc2` și o culoare proprie.
+- `invata-altfel/img/`: fotografii WebP (max ~700 px lățime), nume fără diacritice.
+- `invata-altfel/exerseaza.html`: exersarea; citește automat toate lecțiile din BANK.
+
+Lecțiile de referință, de copiat ca punct de plecare: `invata-altfel/biologie-7/gustul.html` și `invata-altfel/chimie-7/atomul.html`.
+
+## Reguli de conținut (cerute de Ciprian)
+
+- Limba: română, cu diacritice corecte (ș, ț cu virgulă). Ton cald, la persoana a II-a („tu”), pentru elevi de 12–15 ani.
+- Lecția urmează programa și conținutul lecției din manual: tot ce se cere la test trebuie să fie în pagină, cu termenii din manual.
+- Doar informații reale, verificate. Orice fapt care nu e în manual (date, nume, cifre, curiozități) se verifică pe web și apare în „Surse”.
+- Unde manualul e depășit sau greșit: caseta „Ce cere testul (după manual)” + caseta „Ce știe știința azi”. Elevul scrie la test ce cere manualul, dar află și adevărul.
+- Nu copia text sau figuri din manual (drepturi de autor). Rescrie, desenează SVG propriu, sau folosește imagini libere.
+- Imagini: doar domeniu public / CC0 / CC BY / CC BY-SA, de pe Wikimedia Commons sau surse publice (NASA, CDC, NIST). Autorul, licența și linkul spre pagina fișierului apar în `figcaption`.
+- Fără puncte, insigne sau jocuri fără legătură cu materia.
+
+## Structura unei lecții (în această ordine)
+
+1. Hero colorat: materia · unitatea, titlu-întrebare captivant, 1–2 propoziții, etichete (durată, nr. întrebări), un desen SVG.
+2. Bara de secțiuni (`.toc`), cu ancore.
+3. „Înainte să citești: tu ce crezi?” cu `<details>` (3 variante + răspuns explicat).
+4. Secțiuni scurte (`<h2 id="...">`), fiecare urmată de `<div class="mini" data-at="<id>"></div>` (1–2 întrebări „Verifică rapid”).
+5. Cel puțin un „Laborator” interactiv (`<div class="lab">`): desen SVG pe care elevul îl atinge sau îl modifică, cu mod „explorează” și mod „provocare/găsește”. Script inline, vanilla JS, în bloc `{ }`.
+6. „Exemplu rezolvat” (casetă `.box`), „În România” (casetă `.box.ro`) cu un fapt românesc verificat, experiment acasă sigur (dacă se potrivește).
+7. „Pe scurt” (5–6 puncte = tot ce trebuie știut la test), „Greșeli frecvente” (`ul.err`, greșit → corect).
+8. „Verifică-te”: `<div id="quiz"></div>` (întrebările cu `at:'final'`, 7–8 bucăți, tipuri amestecate).
+9. „Surse”, aside cu glosar și „Despre această pagină” (lucrare independentă, neverificată încă de un profesor).
+10. `<body class="<materie>" data-lesson="<slug>">`, la final `<script src="../intrebari.js"></script><script src="../quiz.js"></script>`.
+
+## Banca de întrebări (`intrebari.js`)
+
+- Intrare nouă: `<slug>: {title, subject, url:'<materie>-<clasa>/<slug>.html', q:[...]}`.
+- Fiecare întrebare: `id` unic și **niciodată schimbat** (repetarea salvată pe dispozitive depinde de el; prefix scurt pe lecție, ex. `g-m1`, `a-3`), `at` (id-ul secțiunii pentru mini-întrebări sau `'final'`), `sec` (secțiunea la care trimite „Recitește paragraful”), `t` (`mcq`, `tf`, `num`, `match`), `q`, `e` (explicație), plus `o`/`a` sau `pairs`.
+- Întrebările seamănă cu cele de la test (adevărat/fals, asociere, calcul, completare), cu explicație care spune de ce.
+
+## Verificare înainte de push
+
+- `node --check` pe fiecare script; test în jsdom sau Chrome headless (`google-chrome --headless=new --screenshot`) servind folderul cu `python3 -m http.server`: zero erori în consolă, mini-întrebările și laboratorul răspund, aspect bun la 390 px și 1000 px lățime.
+- Actualizează cuprinsul materiei și blocul materiei din `invata-altfel/index.html` („Disponibil acum”).
