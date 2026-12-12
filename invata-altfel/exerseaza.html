@@ -20,6 +20,7 @@
 <div class="tabs" id="modes"></div>
 </div>
 <div id="list"></div>
+<div id="tlinks"></div>
 <p class="src">Progresul se păstrează doar pe acest dispozitiv, fără cont. Dacă ștergi datele browserului, repetarea o ia de la capăt.</p>
 </article>
 </div></main>
@@ -46,6 +47,12 @@ modes.onclick = e => {
   [...modes.children].forEach(x => x.setAttribute('aria-pressed', x === b));
   Q.render(list, opts[+b.dataset.i][1](), {score: true, number: true, external: true});
 };
+const T = window.TESTE || [];
+if (T.length) {
+  const tl = document.getElementById('tlinks');
+  tl.innerHTML = '<h2>Teste recapitulative cu notă</h2><p>La sfârșitul unei unități, dă un test ca la școală: 10 întrebări, notă de la 1 la 10.</p><ul></ul>';
+  T.forEach(t => { const li = document.createElement('li'), a = document.createElement('a'); a.href = t.url; a.textContent = `${t.title} (${t.n} teste)`; li.append(a); tl.lastChild.append(li); });
+}
 }
 </script>
 </body>

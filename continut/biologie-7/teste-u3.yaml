@@ -1,0 +1,617 @@
+# Banca testelor recapitulative pentru Unitatea 3. Model: continut/MODEL-teste.yaml
+# Id-urile nu se schimbă niciodată. Întrebările sunt scrise după testul de evaluare din manual (pag. 50), nu copiate.
+unitate: 3
+timp: 30
+nr_teste: 10
+intrebari:
+
+# ---------- I. Alege varianta corectă (mcq) ----------
+- id: r3-a01
+  t: mcq
+  lectie: ochiul
+  sec: retina
+  q: "Celulele fotoreceptoare ale ochiului se găsesc în:"
+  o: ["tunica externă", "tunica medie", "tunica internă (retina)", "cristalin"]
+  a: 2
+  e: "Conurile și bastonașele sunt în retină, tunica internă a globului ocular. Tunica externă (sclerotica, corneea) apără, tunica medie (coroida) hrănește."
+- id: r3-a02
+  t: mcq
+  lectie: ochiul
+  sec: functii
+  q: "Miopia se corectează cu lentile:"
+  o: ["convergente (biconvexe)", "divergente (biconcave)", "colorate", "de soare"]
+  a: 1
+  e: "La miop imaginea se formează în fața retinei; lentila divergentă (biconcavă) o împinge înapoi, pe retină. Hipermetropia se corectează cu lentile convergente."
+- id: r3-a03
+  t: mcq
+  lectie: ochiul
+  sec: functii
+  q: "Senzația de văz se formează în:"
+  o: ["retină", "nervul optic", "cristalin", "aria vizuală din lobul occipital"]
+  a: 3
+  e: "Retina transformă lumina în impuls nervos, nervul optic îl duce, iar senzația apare abia în scoarța cerebrală, în aria vizuală din lobul occipital."
+- id: r3-a04
+  t: mcq
+  lectie: ochiul
+  sec: retina
+  q: "Pata oarbă este:"
+  o: ["locul pe unde iese nervul optic, fără fotoreceptori", "locul cu cele mai multe conuri", "orificiul din centrul irisului", "locul unde se formează imaginea cea mai clară"]
+  a: 0
+  e: "Pe la pata oarbă iese nervul optic, deci acolo nu sunt nici conuri, nici bastonașe. Imaginea cea mai clară se formează în pata galbenă (fovea centralis)."
+- id: r3-a05
+  t: mcq
+  lectie: ochiul
+  sec: globul
+  q: "La lumină puternică pupila se micșorează, pentru că se contractă:"
+  o: ["mușchii radiari ai irisului", "mușchii circulari ai irisului", "mușchii ciliari", "mușchii drepți externi"]
+  a: 1
+  e: "Mușchii circulari ai irisului strâng pupila la lumină; mușchii radiari o lărgesc la întuneric. Mușchii ciliari lucrează la acomodare."
+- id: r3-a06
+  t: mcq
+  lectie: urechea
+  sec: auzul
+  q: "Receptorii auditivi se găsesc în:"
+  o: ["canalele semicirculare", "timpan", "organul Corti din melcul membranos", "utriculă și saculă"]
+  a: 2
+  e: "Organul Corti, din canalul cohlear (melcul membranos), are celulele receptoare auditive. Canalele semicirculare, utricula și sacula sunt pentru echilibru."
+- id: r3-a07
+  t: mcq
+  lectie: urechea
+  sec: auzul
+  q: "De la timpan spre urechea internă, vibrațiile trec prin oscioare în ordinea:"
+  o: ["nicovală, ciocan, scăriță", "ciocan, nicovală, scăriță", "scăriță, nicovală, ciocan", "ciocan, scăriță, nicovală"]
+  a: 1
+  e: "Ciocanul e prins de timpan, nicovala e la mijloc, iar scărița are talpa pe fereastra ovală, la intrarea în urechea internă."
+- id: r3-a08
+  t: mcq
+  lectie: urechea
+  sec: alcatuire
+  q: "Trompa lui Eustachio face legătura dintre:"
+  o: ["urechea medie și faringe", "urechea externă și urechea medie", "melc și vestibul", "urechea internă și creier"]
+  a: 0
+  e: "Trompa lui Eustachio leagă camera timpanică (urechea medie) de faringe și egalează presiunea aerului de pe cele două fețe ale timpanului."
+- id: r3-a09
+  t: mcq
+  lectie: urechea
+  sec: echilibrul
+  q: "Otolitele (cristale de carbonat de calciu) se găsesc în:"
+  o: ["canalele semicirculare", "camera timpanică", "conductul auditiv extern", "utriculă și saculă"]
+  a: 3
+  e: "Otolitele sunt în gelatina din utriculă și saculă, receptorii echilibrului static. În canalele semicirculare gelatina nu are otolite."
+- id: r3-a10
+  t: mcq
+  lectie: nasul
+  sec: alcatuire
+  q: "Celulele receptoare olfactive sunt:"
+  o: ["celule epiteliale cu cili mobili", "neuroni bipolari", "celule de susținere", "celule glandulare"]
+  a: 1
+  e: "Receptorii olfactivi sunt neuroni bipolari, cu buton olfactiv și cili imobili. Celulele de susținere și cele glandulare îi însoțesc în mucoasă."
+- id: r3-a11
+  t: mcq
+  lectie: nasul
+  sec: functii
+  q: "Senzația de miros se formează în:"
+  o: ["bulbul olfactiv", "mucoasa olfactivă", "aria olfactivă din lobul temporal", "lama ciuruită a etmoidului"]
+  a: 2
+  e: "Bulbul olfactiv doar primește și trimite mai departe impulsul; senzația apare în aria olfactivă din lobul temporal."
+- id: r3-a12
+  t: mcq
+  lectie: nasul
+  sec: alcatuire
+  q: "Mucoasa olfactivă se află:"
+  o: ["în partea superioară a foselor nazale", "pe toată suprafața foselor nazale", "lângă nări", "în faringe"]
+  a: 0
+  e: "Mucoasa olfactivă, gălbuie, căptușește doar partea de sus a foselor nazale; restul este mucoasă respiratorie."
+- id: r3-a13
+  t: mcq
+  lectie: nasul
+  sec: functii
+  q: "Ceapa și usturoiul au mirosuri:"
+  o: ["eterice", "balsamice", "aliacee", "caprilice"]
+  a: 2
+  e: "Mirosurile aliacee sunt ale cepei și usturoiului. Eterice: fructe; balsamice: flori; caprilice: brânză."
+- id: r3-a14
+  t: mcq
+  lectie: gustul
+  sec: papile
+  q: "Papilele care NU au receptori gustativi sunt papilele:"
+  o: ["caliciforme", "fungiforme", "foliate", "filiforme"]
+  a: 3
+  e: "Papilele filiforme, sub formă de fire, sunt peste tot pe limbă, dar au doar receptori pentru atingere, temperatură și durere."
+- id: r3-a15
+  t: mcq
+  lectie: gustul
+  sec: papile
+  q: "Papilele caliciforme sunt așezate:"
+  o: ["pe vârful limbii", "la baza limbii, în formă de V", "pe marginile limbii", "pe toată fața limbii"]
+  a: 1
+  e: "Caliciformele (circumvalate), în formă de cupă, stau la baza limbii, într-un V cu deschiderea spre vârf."
+- id: r3-a16
+  t: mcq
+  lectie: gustul
+  sec: mugure
+  q: "Mugurele gustativ conține:"
+  o: ["neuroni bipolari și celule glandulare", "celule receptoare gustative, celule de susținere și celule bazale", "doar terminații nervoase libere", "celule cu conuri"]
+  a: 1
+  e: "Mugurele gustativ are celule receptoare (cu cili care ies prin porul gustativ), celule de susținere și celule bazale, care se divid."
+- id: r3-a17
+  t: mcq
+  lectie: gustul
+  sec: drum
+  q: "Senzația de gust se formează în aria gustativă din lobul:"
+  o: ["occipital", "temporal", "parietal", "frontal"]
+  a: 2
+  e: "Nervii gustativi duc impulsul la aria gustativă din lobul parietal. Văz: occipital; auz și miros: temporal."
+- id: r3-a18
+  t: mcq
+  lectie: pielea
+  sec: straturi
+  q: "Stratul pielii care depozitează grăsimi este:"
+  o: ["epiderma", "derma", "hipoderma", "stratul cornos"]
+  a: 2
+  e: "Hipoderma, stratul cel mai profund, are celule pline cu grăsime: rezervă de energie și izolator termic."
+- id: r3-a19
+  t: mcq
+  lectie: pielea
+  sec: straturi
+  q: "Stratul pielii care NU are vase de sânge este:"
+  o: ["epiderma", "derma", "hipoderma", "papilele dermice"]
+  a: 0
+  e: "Epiderma e un țesut epitelial fără vase; se hrănește din dermă. De aceea o zgârietură superficială nu sângerează."
+- id: r3-a20
+  t: mcq
+  lectie: pielea
+  sec: anexe
+  q: "Sebumul este produs de glandele:"
+  o: ["sudoripare", "sebacee", "mamare", "lacrimale"]
+  a: 1
+  e: "Glandele sebacee, legate de firul de păr, produc sebum, care unge pielea și părul. Sudoripare: sudoare; mamare: lapte."
+- id: r3-a21
+  t: mcq
+  lectie: pielea
+  sec: functii
+  q: "Senzațiile tactile, termice și dureroase se formează în lobul:"
+  o: ["parietal", "occipital", "temporal", "frontal"]
+  a: 0
+  e: "Impulsurile de la receptorii pielii merg prin nervi și măduva spinării până în lobul parietal."
+- id: r3-a22
+  t: mcq
+  lectie: vertebrate
+  sec: pesti
+  q: "Linia laterală, organul care sesizează curenții de apă, se întâlnește la:"
+  o: ["păsări", "pești și mormoloci", "reptile", "mamifere"]
+  a: 1
+  e: "Linia laterală e specifică peștilor; o au și mormolocii, larvele de broască, cât timp trăiesc în apă."
+- id: r3-a23
+  t: mcq
+  lectie: vertebrate
+  sec: amfibieni
+  q: "Urechea medie apare pentru prima dată la:"
+  o: ["pești", "amfibieni", "păsări", "mamifere"]
+  a: 1
+  e: "Peștii au doar ureche internă; urechea medie apare la amfibieni, iar urechea externă la păsări (cu un început la crocodili)."
+- id: r3-a24
+  t: mcq
+  lectie: vertebrate
+  sec: mamifere
+  q: "Ecolocația, orientarea după ecoul sunetelor înalte, este folosită de:"
+  o: ["lilieci și delfini", "peștii abisali", "șerpi", "broaște"]
+  a: 0
+  e: "Liliecii și delfinii emit sunete de frecvență înaltă și ascultă ecoul întors de obstacole și de pradă."
+- id: r3-a25
+  t: mcq
+  lectie: vertebrate
+  sec: pasari
+  q: "În retina păsărilor de noapte, cum e bufnița, predomină:"
+  o: ["conurile", "bastonașele", "otolitele", "papilele"]
+  a: 1
+  e: "Bastonașele lucrează la lumină slabă, deci predomină la păsările de noapte; conurile predomină la păsările de zi."
+
+# ---------- II. Adevărat / fals (tf) ----------
+- id: r3-b01
+  t: tf
+  lectie: ochiul
+  sec: functii
+  q: "Imaginea formată pe retină este reală, răsturnată și mai mică decât obiectul."
+  a: true
+  e: "Mediile transparente refractă lumina ca o lentilă convergentă; creierul „întoarce” apoi imaginea."
+- id: r3-b02
+  t: tf
+  lectie: ochiul
+  sec: retina
+  q: "Celulele cu conuri asigură vederea nocturnă."
+  a: false
+  e: "Corect: celulele cu bastonașe asigură vederea nocturnă; conurile asigură vederea diurnă și în culori."
+- id: r3-b03
+  t: tf
+  lectie: ochiul
+  sec: acomodare
+  q: "Când privești un obiect apropiat, cristalinul se bombează."
+  a: true
+  e: "Pentru aproape cristalinul devine mai gros (bombat), iar pentru departe se aplatizează. Asta este acomodarea."
+- id: r3-b04
+  t: tf
+  lectie: ochiul
+  sec: anexe
+  q: "Lacrimile conțin lizozimă, o substanță care distruge bacteriile."
+  a: true
+  e: "Lizozima dă lacrimilor rol bactericid; lacrimile mai curăță ochiul și îl țin umed."
+- id: r3-b05
+  t: tf
+  lectie: urechea
+  sec: alcatuire
+  q: "Urechea medie este plină cu lichid."
+  a: false
+  e: "Corect: urechea medie (camera timpanică) conține aer. Lichidele, perilimfa și endolimfa, sunt în urechea internă."
+- id: r3-b06
+  t: tf
+  lectie: urechea
+  sec: auzul
+  q: "Omul aude sunete cu frecvențe cuprinse între 16 și 20 000 Hz."
+  a: true
+  e: "Sub 16 Hz sunt infrasunetele, peste 20 000 Hz ultrasunetele; pe acestea omul nu le aude."
+- id: r3-b07
+  t: tf
+  lectie: urechea
+  sec: igiena
+  q: "Perforarea timpanului produce surditate."
+  a: false
+  e: "Corect: un timpan perforat scade doar acuitatea auditivă la urechea respectivă; nu duce la surditate."
+- id: r3-b08
+  t: tf
+  lectie: nasul
+  sec: functii
+  q: "Substanțele odorante trebuie să se dizolve în mucus ca să excite receptorii olfactivi."
+  a: true
+  e: "Moleculele volatile ajung cu aerul inspirat, se dizolvă în mucus și abia apoi excită cilii olfactivi."
+- id: r3-b09
+  t: tf
+  lectie: nasul
+  sec: alcatuire
+  q: "Cilii celulelor olfactive sunt mobili și împing mucusul spre faringe."
+  a: false
+  e: "Corect: cilii olfactivi sunt imobili; ei măresc suprafața de contact cu substanțele odorante."
+- id: r3-b10
+  t: tf
+  lectie: nasul
+  sec: functii
+  q: "Mirosul se adaptează rapid: după un timp nu mai simți un miros care persistă."
+  a: true
+  e: "Receptorii olfactivi se adaptează repede; substanța poate fi încă acolo, dar senzația dispare."
+- id: r3-b11
+  t: tf
+  lectie: gustul
+  sec: drum
+  q: "Impulsul nervos gustativ se formează în aria gustativă."
+  a: false
+  e: "Corect: impulsul nervos se formează în celulele receptoare din mugurii gustativi; în aria gustativă se formează senzația de gust."
+- id: r3-b12
+  t: tf
+  lectie: gustul
+  sec: gusturi
+  q: "După manual, gustul amar este perceput mai ales la baza limbii."
+  a: true
+  e: "Manualul dă: amar la bază, dulce pe vârf, acru pe părțile laterale, sărat pe vârf și margini. Știința de azi arată că fiecare zonă simte toate gusturile."
+- id: r3-b13
+  t: tf
+  lectie: gustul
+  sec: drum
+  q: "Substanțele sapide sunt simțite numai dacă se dizolvă în salivă."
+  a: true
+  e: "Stimulul gustului e chimic: substanța trebuie dizolvată în salivă ca să ajungă la cilii celulelor gustative, prin porul gustativ."
+- id: r3-b14
+  t: tf
+  lectie: pielea
+  sec: straturi
+  q: "Epiderma conține vase de sânge."
+  a: false
+  e: "Corect: epiderma nu are vase de sânge; vasele sunt în dermă și hipodermă."
+- id: r3-b15
+  t: tf
+  lectie: pielea
+  sec: functii
+  q: "La frig, vasele de sânge din piele se dilată."
+  a: false
+  e: "Corect: la frig vasele se strâng (vasoconstricție), ca să se piardă mai puțină căldură; la cald se dilată."
+- id: r3-b16
+  t: tf
+  lectie: pielea
+  sec: anexe
+  q: "Tulpina firului de păr este formată din celule moarte, fără nervi."
+  a: true
+  e: "De aceea tunsul nu doare; doare doar smulgerea, pentru că rădăcina firului este vie."
+- id: r3-b17
+  t: tf
+  lectie: vertebrate
+  sec: pesti
+  q: "Peștii osoși nu au pleoape, deci ochii lor rămân mereu deschiși."
+  a: true
+  e: "Apa ține ochii peștilor umezi, deci pleoapele nu sunt necesare. Pleoapele mobile apar la amfibieni."
+- id: r3-b18
+  t: tf
+  lectie: vertebrate
+  sec: amfibieni
+  q: "Omul are membrană nictitantă, a treia pleoapă."
+  a: false
+  e: "Corect: omul nu are membrană nictitantă; în colțul intern al ochiului are doar o mică cută, plica semilunară."
+- id: r3-b19
+  t: tf
+  lectie: vertebrate
+  sec: mamifere
+  q: "După manual, cetaceele (balena, delfinul) sunt mamifere lipsite de miros."
+  a: true
+  e: "Manualul împarte mamiferele în: cu miros foarte dezvoltat (carnivore), slab dezvoltat (primate) și lipsite de miros (cetacee)."
+
+# ---------- III. Completare (fill): ___ = spațiu liber; o = cuvintele din listă ----------
+- id: r3-c01
+  t: fill
+  lectie: ochiul
+  sec: retina
+  q: "Celulele cu ___ asigură vederea diurnă și în culori, iar celulele cu ___ asigură vederea ___."
+  a: [conuri, bastonașe, nocturnă]
+  o: [conuri, bastonașe, nocturnă, binoculară, rodopsină]
+  e: "Conurile (6–7 milioane, după manual) lucrează ziua și văd culorile; bastonașele (125–130 de milioane) lucrează la lumină slabă."
+- id: r3-c02
+  t: fill
+  lectie: ochiul
+  sec: acomodare
+  q: "Miopul nu vede bine la ___, pentru că imaginea se formează ___ retinei; defectul se corectează cu lentile ___."
+  a: [distanță, în fața, divergente]
+  o: [distanță, aproape, în fața, în spatele, divergente, convergente]
+  e: "La miop globul ocular e prea lung, imaginea cade în fața retinei, iar lentila divergentă o mută pe retină."
+- id: r3-c03
+  t: fill
+  lectie: urechea
+  sec: auzul
+  q: "Undele sonore fac să vibreze ___, apoi oscioarele; scărița transmite vibrațiile ferestrei ___, iar receptorii din organul ___ produc impulsul nervos."
+  a: [timpanul, ovale, Corti]
+  o: [timpanul, pavilionul, ovale, rotunde, Corti, Eustachio]
+  e: "Drumul sunetului: pavilion → conduct → timpan → ciocan → nicovală → scăriță → fereastra ovală → lichidele urechii interne → organul Corti."
+- id: r3-c04
+  t: fill
+  lectie: urechea
+  sec: echilibrul
+  q: "Utricula și sacula conțin ___ și răspund de echilibrul ___, iar canalele semicirculare sesizează mișcările de ___."
+  a: [otolite, static, rotație]
+  o: [otolite, cerumen, static, rotație, auz]
+  e: "Utricula și sacula: echilibru static și mișcare în linie dreaptă, cu otolite. Canalele semicirculare, așezate în trei direcții: rotația capului."
+- id: r3-c05
+  t: fill
+  lectie: nasul
+  sec: functii
+  q: "Nervii olfactivi trec prin lama ciuruită a ___ și ajung în bulbul olfactiv; senzația de miros se formează în aria olfactivă din lobul ___."
+  a: [etmoidului, temporal]
+  o: [etmoidului, sfenoidului, temporal, occipital, parietal]
+  e: "Calea olfactivă: receptori → nervi olfactivi (prin lama ciuruită a etmoidului) → bulb olfactiv → tract olfactiv → aria olfactivă din lobul temporal."
+- id: r3-c06
+  t: fill
+  lectie: gustul
+  sec: papile
+  q: "Papilele ___ au formă de ciupercă și se află pe vârful și pe marginile limbii, iar papilele ___ au formă de fire și nu au receptori gustativi."
+  a: [fungiforme, filiforme]
+  o: [fungiforme, filiforme, caliciforme, foliate]
+  e: "Fungus = ciupercă, filum = fir. Caliciformele sunt la baza limbii, foliatele pe părțile laterale, spre spate."
+- id: r3-c07
+  t: fill
+  lectie: pielea
+  sec: functii
+  q: "Pielea este organ de simț pentru că are receptori ___, termici, de presiune și de ___."
+  a: [tactili, durere]
+  o: [tactili, durere, auditivi, gustativi, olfactivi]
+  e: "Receptorii pielii sunt tactili, termici, de presiune și de durere; senzațiile se formează în lobul parietal."
+- id: r3-c08
+  t: fill
+  lectie: pielea
+  sec: straturi
+  q: "Celulele moarte din stratul superficial al epidermei conțin ___, iar celulele vii din stratul profund produc ___, pigmentul care colorează pielea."
+  a: [cheratină, melanină]
+  o: [cheratină, melanină, sebum, rodopsină]
+  e: "Cheratina face stratul de la suprafață rezistent; melanina dă culoarea pielii și o apără de radiațiile Soarelui."
+- id: r3-c09
+  t: fill
+  lectie: vertebrate
+  sec: tabel
+  q: "Peștii au numai ureche ___; urechea medie apare la ___, iar urechea externă apare la ___."
+  a: [internă, amfibieni, păsări]
+  o: [internă, externă, amfibieni, reptile, păsări]
+  e: "Urechea se „construiește” treptat: internă (pești), plus medie (amfibieni), plus externă (păsări, mamifere; un început la crocodili)."
+
+# ---------- IV. Asociere (match): pairs = [coloana A, coloana B]; extra = variante din B care nu se potrivesc ----------
+- id: r3-d01
+  t: match
+  lectie: ochiul
+  sec: globul
+  q: "Asociază fiecare componentă a globului ocular cu descrierea ei."
+  pairs:
+  - [sclerotica, "tunică externă, opacă, cu rol de apărare"]
+  - [coroida, "tunică medie, bogată în vase de sânge"]
+  - [retina, "tunică internă, cu celule fotoreceptoare"]
+  - [irisul, "disc colorat, cu pupila în mijloc"]
+  extra: ["lentilă biconvexă care face acomodarea"]
+  e: "Ultima variantă descrie cristalinul, care nu e o tunică, ci un mediu transparent."
+- id: r3-d02
+  t: match
+  lectie: ochiul
+  sec: igiena
+  q: "Asociază fiecare problemă a ochiului cu descrierea potrivită."
+  pairs:
+  - [miopie, "se corectează cu lentile divergente"]
+  - [hipermetropie, "se corectează cu lentile convergente"]
+  - [daltonism, "confuzia unor culori"]
+  - [conjunctivită, "inflamarea conjunctivei"]
+  extra: ["formarea imaginii în pata galbenă"]
+  e: "Imaginea în pata galbenă e vederea normală, clară, nu o boală."
+- id: r3-d03
+  t: match
+  lectie: urechea
+  sec: alcatuire
+  q: "Asociază fiecare parte a urechii cu componentele ei."
+  pairs:
+  - [urechea externă, "pavilion și conduct auditiv extern"]
+  - [urechea medie, "camera timpanică cu ciocan, nicovală, scăriță"]
+  - [urechea internă, "labirint cu perilimfă și endolimfă"]
+  extra: ["bulb olfactiv și tract olfactiv"]
+  e: "Bulbul și tractul olfactiv țin de calea mirosului, nu de ureche."
+- id: r3-d04
+  t: match
+  lectie: nasul
+  sec: functii
+  q: "Asociază fiecare tip de miros cu un exemplu."
+  pairs:
+  - [eteric, fructe]
+  - [aromatic, "lămâie, camfor"]
+  - [balsamic, flori]
+  - [aliaceu, "ceapă, usturoi"]
+  extra: [brânză]
+  e: "Mirosul de brânză este de tip caprilic, care nu apare în coloana A."
+- id: r3-d05
+  t: match
+  lectie: gustul
+  sec: papile
+  q: "Asociază fiecare tip de papile gustative cu locul unde se află."
+  pairs:
+  - [caliciforme, "la baza limbii, în formă de V"]
+  - [fungiforme, "pe vârful și pe marginile limbii"]
+  - [foliate, "pe părțile laterale, spre spatele limbii"]
+  - [filiforme, "pe toată limba, fără receptori gustativi"]
+  e: "Formele dau numele: cupă (caliciu), ciupercă (fungus), foaie (folium), fir (filum)."
+- id: r3-d06
+  t: match
+  lectie: pielea
+  sec: straturi
+  q: "Asociază fiecare termen din coloana A cu descrierea din coloana B."
+  pairs:
+  - [epiderma, "celule strâns unite, fără vase de sânge"]
+  - [derma, "stratul mijlociu, cu vase, glande și receptori"]
+  - [hipoderma, "depozitează grăsimi"]
+  - [firul de păr, "are rădăcină vie și tulpină nevie"]
+  extra: ["produce lapte"]
+  e: "Laptele e produs de glandele mamare, o anexă glandulară a pielii, nu de un strat."
+- id: r3-d07
+  t: match
+  lectie: pielea
+  sec: anexe
+  q: "Asociază fiecare glandă a pielii cu produsul ei."
+  pairs:
+  - [glande sudoripare, sudoare]
+  - [glande sebacee, sebum]
+  - [glande mamare, lapte]
+  extra: [lacrimi, salivă]
+  e: "Lacrimile și saliva vin din glande care nu sunt ale pielii (lacrimale, salivare)."
+- id: r3-d08
+  t: match
+  lectie: vertebrate
+  sec: tabel
+  q: "Asociază fiecare animal cu o particularitate a simțurilor lui."
+  pairs:
+  - [peștii, linia laterală]
+  - [șerpii, "pleoape sudate și transparente"]
+  - [liliecii, ecolocație]
+  - [păsările, "cioc cu rol tactil"]
+  extra: ["membrană nictitantă la om"]
+  e: "Omul nu are membrană nictitantă, doar plica semilunară."
+- id: r3-d09
+  t: match
+  lectie: gustul
+  sec: gusturi
+  q: "După manual, asociază fiecare gust fundamental cu zona limbii unde e simțit mai ales."
+  pairs:
+  - [dulce, "vârful limbii"]
+  - [amar, "baza limbii"]
+  - [acru, "părțile laterale ale limbii"]
+  extra: ["papilele filiforme"]
+  e: "Așa cere testul, după manual. Știința de azi arată că mugurii din toate zonele simt toate gusturile. Filiformele nu simt gust deloc."
+
+# ---------- V. Aplicații (aplicatie: true): calcule și situații din viață ----------
+- id: r3-e01
+  t: num
+  aplicatie: true
+  lectie: urechea
+  sec: auzul
+  q: "Vezi fulgerul și auzi tunetul după 9 secunde. Sunetul parcurge prin aer 340 m într-o secundă, iar lumina ajunge practic imediat. La câți kilometri a căzut fulgerul?"
+  a: 3.06
+  tol: 0.005
+  u: km
+  e: "Distanța = viteza × timpul = 340 m/s × 9 s = 3060 m = 3,06 km (1 km = 1000 m)."
+- id: r3-e02
+  t: num
+  aplicatie: true
+  lectie: urechea
+  sec: auzul
+  q: "Între fulger și tunet trec 5 secunde. Știind că viteza sunetului în aer este de 340 m/s, la câți kilometri de tine s-a produs descărcarea electrică?"
+  a: 1.7
+  tol: 0.005
+  u: km
+  e: "340 m/s × 5 s = 1700 m = 1,7 km. Truc: cam 3 secunde înseamnă 1 km."
+- id: r3-e03
+  t: mcq
+  aplicatie: true
+  lectie: ochiul
+  sec: acomodare
+  q: "Bunica ține ziarul la distanța brațului ca să poată citi. Care este explicația?"
+  o: ["cristalinul ei a devenit mai puțin elastic, iar punctul proximum s-a depărtat", "are pata oarbă mai mare", "retina ei nu mai are conuri", "pupila nu se mai poate mări"]
+  a: 0
+  e: "Cu vârsta cristalinul se îngroașă și se bombează mai greu, deci punctul proximum se depărtează de la 15–20 cm până la vreo 80 cm."
+- id: r3-e04
+  t: mcq
+  aplicatie: true
+  lectie: ochiul
+  sec: retina
+  q: "Desenezi un X și un punct la 8 cm de el. Cu ochiul stâng închis, privești X-ul și apropii foaia: la un moment dat punctul dispare. De ce?"
+  o: ["imaginea punctului cade pe pata galbenă", "imaginea punctului cade pe pata oarbă, unde nu sunt fotoreceptori", "cristalinul nu se mai poate acomoda", "pupila se închide"]
+  a: 1
+  e: "Pata oarbă nu are conuri și bastonașe, deci imaginea care cade acolo nu produce impuls nervos."
+- id: r3-e05
+  t: mcq
+  aplicatie: true
+  lectie: urechea
+  sec: alcatuire
+  q: "La aterizarea avionului ți se înfundă urechile, dar după ce înghiți se desfundă. Ce s-a întâmplat?"
+  o: ["s-a mișcat lichidul din melc", "timpanul s-a perforat și s-a refăcut", "aerul a trecut prin trompa lui Eustachio și a egalat presiunea de pe cele două fețe ale timpanului", "otolitele și-au schimbat locul"]
+  a: 2
+  e: "Când înghiți se deschide trompa lui Eustachio, iar presiunea din urechea medie devine egală cu cea de afară; timpanul vibrează din nou liber."
+- id: r3-e06
+  t: mcq
+  aplicatie: true
+  lectie: urechea
+  sec: echilibrul
+  q: "După ce te-ai dat într-un carusel care se învârte, ai impresia că lumea se învârte în continuare. Ce receptori au fost stimulați cel mai mult?"
+  o: ["cei din organul Corti", "cei din canalele semicirculare", "cei din pielea tălpilor", "cei din mucoasa olfactivă"]
+  a: 1
+  e: "Canalele semicirculare simt rotația capului; lichidul din ele se mai mișcă puțin și după ce te oprești."
+- id: r3-e07
+  t: mcq
+  aplicatie: true
+  lectie: nasul
+  sec: igiena
+  q: "Când ai guturai nu simți mirosul mâncării. De ce?"
+  o: ["nervul olfactiv se rupe", "mucoasa olfactivă e prea umedă și substanțele odorante nu mai ajung bine la receptori", "bulbul olfactiv se oprește din cauza febrei", "aerul nu mai intră deloc în plămâni"]
+  a: 1
+  e: "Secrețiile multe acoperă mucoasa olfactivă; mirosul revine după ce trece răceala."
+- id: r3-e08
+  t: mcq
+  aplicatie: true
+  lectie: gustul
+  sec: gusturi
+  q: "Cu nasul ținut strâns, mănânci o bucată de căpșună și nu-ți dai seama ce fruct e. Explicația:"
+  o: ["papilele se închid când nu respiri pe nas", "savoarea alimentelor vine din asocierea senzațiilor gustative cu cele olfactive", "căpșuna nu are gust", "saliva nu mai dizolvă substanțele"]
+  a: 1
+  e: "Limba simte doar gusturile de bază (aici dulce și puțin acru); aroma care spune „căpșună” vine de la miros."
+- id: r3-e09
+  t: mcq
+  aplicatie: true
+  lectie: pielea
+  sec: igiena
+  q: "Te-ai ars la mână cu apă clocotită și pe piele au apărut vezicule (bășici). Ce fel de arsură e și ce faci?"
+  o: ["gradul I; spargi veziculele", "gradul II; ții zona sub apă rece și nu spargi veziculele", "gradul III; pui unt pe arsură", "nu e arsură; nu faci nimic"]
+  a: 1
+  e: "Veziculele arată o arsură de gradul II (epiderma și derma). Primul ajutor: apă rece, fără să spargi veziculele, apoi pansament curat."
+- id: r3-e10
+  t: mcq
+  aplicatie: true
+  lectie: vertebrate
+  sec: pesti
+  q: "Un pește trăiește într-o peșteră, în întuneric total. Ce te aștepți să aibă?"
+  o: ["ochi telescopici", "ochi rudimentari, dar linie laterală care simte curenții de apă", "urechi externe mari", "pleoape mobile"]
+  a: 1
+  e: "În întuneric ochii nu folosesc, deci sunt rudimentari; linia laterală îl ajută să simtă obstacolele și prada."

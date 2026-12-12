@@ -1,0 +1,506 @@
+# Banca testelor recapitulative pentru Unitatea 4. Model: continut/MODEL-teste.yaml
+# Id-urile nu se schimbă niciodată. Întrebările sunt scrise după testul de evaluare din manual (pag. 60), nu copiate.
+unitate: 4
+timp: 30
+nr_teste: 10
+intrebari:
+
+# ---------- I. Alege varianta corectă (mcq) ----------
+- id: r4-a01
+  t: mcq
+  lectie: glandele
+  sec: glande
+  q: "Glandele endocrine se deosebesc de cele exocrine prin faptul că:"
+  o: ["au canal de excreție", "își varsă produsul (hormonii) direct în sânge", "produc doar enzime digestive", "se află numai în cap"]
+  a: 1
+  e: "Glandele endocrine n-au canal: hormonii lor intră direct în sânge. Glandele exocrine își varsă produsul printr-un canal."
+- id: r4-a02
+  t: mcq
+  lectie: glandele
+  sec: glande
+  q: "Este o glandă mixtă:"
+  o: ["glanda sudoripară", "hipofiza", "pancreasul", "tiroida"]
+  a: 2
+  e: "Pancreasul face și suc digestiv (exocrin, prin canal), și hormoni (endocrin, în sânge). Mixte sunt și glandele sexuale."
+- id: r4-a03
+  t: mcq
+  lectie: glandele
+  sec: glande
+  q: "Este o glandă exocrină:"
+  o: ["glanda salivară", "suprarenala", "hipofiza", "tiroida"]
+  a: 0
+  e: "Glanda salivară își varsă saliva printr-un canal în cavitatea bucală. Celelalte sunt endocrine."
+- id: r4-a04
+  t: mcq
+  lectie: glandele
+  sec: glande
+  q: "Față de sistemul nervos, sistemul endocrin acționează:"
+  o: ["mai repede și mai scurt", "mai lent, dar cu efect de lungă durată", "numai noaptea", "doar asupra mușchilor"]
+  a: 1
+  e: "Impulsul nervos e rapid și scurt; hormonii călătoresc prin sânge, deci acționează mai lent, dar efectul durează mai mult."
+- id: r4-a05
+  t: mcq
+  lectie: glandele
+  sec: hipofiza
+  q: "Hipofiza este numită „dirijorul” sistemului endocrin pentru că:"
+  o: ["este cea mai mare glandă", "produce hormoni care controlează alte glande endocrine", "produce insulină", "se află deasupra rinichilor"]
+  a: 1
+  e: "Hipofiza comandă tiroida, suprarenalele și glandele sexuale. Ea însăși e controlată de hipotalamus."
+- id: r4-a06
+  t: mcq
+  lectie: glandele
+  sec: hipofiza
+  q: "Acromegalia este determinată de:"
+  o: ["hipersecreția de hormoni tiroidieni", "hiposecreția de hormoni tiroidieni", "hipersecreția de hormon de creștere la adult", "hiposecreția de hormon de creștere la copil"]
+  a: 2
+  e: "La adult oasele nu mai cresc în lungime, așa că excesul de hormon de creștere îngroașă extremitățile: mâini, picioare, nas, mandibulă."
+- id: r4-a07
+  t: mcq
+  lectie: glandele
+  sec: hipofiza
+  q: "Prea puțin hormon de creștere la copil produce:"
+  o: ["gigantism", "nanism hipofizar", "mixedem", "acromegalie"]
+  a: 1
+  e: "Nanismul hipofizar: talie mică, dar proporționată, cu inteligență normală. Prea mult hormon la copil dă gigantism."
+- id: r4-a08
+  t: mcq
+  lectie: glandele
+  sec: hipofiza
+  q: "Setea exagerată și eliminarea unei cantități mari de urină diluată sunt semne de:"
+  o: ["diabet insipid", "diabet zaharat", "gigantism", "boala Addison"]
+  a: 0
+  e: "Diabetul insipid vine din lipsa vasopresinei: rinichii nu mai rețin apa, iar urina e multă și diluată, fără glucoză."
+- id: r4-a09
+  t: mcq
+  lectie: glandele
+  sec: hipofiza
+  q: "Vasopresina și oxitocina sunt produse de:"
+  o: ["hipofiză", "hipotalamus", "tiroidă", "pancreas"]
+  a: 1
+  e: "Le produce hipotalamusul; hipofiza doar le depozitează și le eliberează în sânge."
+- id: r4-a10
+  t: mcq
+  lectie: glandele
+  sec: tiroida
+  q: "Hipersecreția tiroidiană provoacă:"
+  o: ["îngrășare", "scădere în greutate", "senzație permanentă de frig", "încetinirea metabolismului"]
+  a: 1
+  e: "Prea mulți hormoni tiroidieni grăbesc metabolismul: slăbire, căldură, inimă rapidă, nervozitate."
+- id: r4-a11
+  t: mcq
+  lectie: glandele
+  sec: tiroida
+  q: "Pentru a produce hormonii, tiroida are nevoie de:"
+  o: ["calciu", "fier", "iod", "glucoză din urină"]
+  a: 2
+  e: "Hormonii tiroidieni conțin iod, luat din alimente și apă. De aceea sarea de bucătărie din România este iodată."
+- id: r4-a12
+  t: mcq
+  lectie: glandele
+  sec: tiroida
+  q: "Mixedemul apare la adult când:"
+  o: ["tiroida produce prea puțini hormoni", "tiroida produce prea mulți hormoni", "pancreasul nu face insulină", "hipofiza face prea mult hormon de creștere"]
+  a: 0
+  e: "Mixedemul: umflături, îngrășare, frig, căderea părului, inimă lentă. Toate arată un metabolism încetinit."
+- id: r4-a13
+  t: mcq
+  lectie: glandele
+  sec: tiroida
+  q: "Nanismul tiroidian însoțit de cretinism apare când:"
+  o: ["la copil se secretă prea mult hormon de creștere", "la copil se secretă prea puțini hormoni tiroidieni", "la adult se secretă prea multă adrenalină", "la adult lipsește insulina"]
+  a: 1
+  e: "Hormonii tiroidieni controlează creșterea și dezvoltarea creierului la copil; lipsa lor dă statură mică, disproporționată, și retard mental."
+- id: r4-a14
+  t: mcq
+  lectie: glandele
+  sec: suprarenale
+  q: "Glandele suprarenale sunt așezate:"
+  o: ["la baza encefalului", "în fața traheii", "deasupra rinichilor", "în spatele stomacului"]
+  a: 2
+  e: "„Supra” = deasupra, „ren” = rinichi. Sunt o pereche, câte una în formă de triunghi pe fiecare rinichi."
+- id: r4-a15
+  t: mcq
+  lectie: glandele
+  sec: suprarenale
+  q: "Adrenalina NU produce:"
+  o: ["accelerarea bătăilor inimii", "dilatarea pupilelor", "respirație mai rapidă", "încetinirea respirației"]
+  a: 3
+  e: "Adrenalina pregătește corpul să lupte sau să fugă: inimă și respirație mai rapide, pupile dilatate, mai multă glucoză și oxigen la mușchi."
+- id: r4-a16
+  t: mcq
+  lectie: glandele
+  sec: suprarenale
+  q: "Prea mult cortizol produce:"
+  o: ["boala Cushing", "boala Addison", "boala Basedow–Graves", "diabet insipid"]
+  a: 0
+  e: "Boala Cushing: hipertensiune, glicemie mare, obezitate. Lipsa hormonilor părții externe a suprarenalelor dă boala Addison."
+- id: r4-a17
+  t: mcq
+  lectie: glandele
+  sec: pancreas
+  q: "Rolul insulinei în organism este:"
+  o: ["eliminarea apei din organism", "scăderea cantității de glucoză din sânge", "reținerea apei în organism", "creșterea cantității de glucoză din sânge"]
+  a: 1
+  e: "Insulina face glucoza să intre în celule, deci glicemia scade. Glucagonul are efectul opus."
+- id: r4-a18
+  t: mcq
+  lectie: glandele
+  sec: pancreas
+  q: "Diabetul zaharat apare când:"
+  o: ["scade secreția de insulină", "crește secreția de insulină", "scade secreția de vasopresină", "crește secreția de glucagon din cauza iodului"]
+  a: 0
+  e: "Fără destulă insulină, glucoza rămâne în sânge: glicemie mare, urină cu glucoză, sete, foame, oboseală."
+- id: r4-a19
+  t: mcq
+  lectie: glandele
+  sec: pancreas
+  q: "Glicemia normală, după manual, este de:"
+  o: ["0,08–0,1 g/l", "0,8–1 g/l", "8–10 g/l", "80–100 g/l"]
+  a: 1
+  e: "Manualul dă 0,8–1 g de glucoză la un litru de sânge (laboratoarele scriu de obicei 70–99 mg/dl)."
+- id: r4-a20
+  t: mcq
+  lectie: glandele
+  sec: hipofiza
+  q: "O glandă endocrină situată în cutia craniană este:"
+  o: ["tiroida", "hipofiza", "suprarenala", "pancreasul"]
+  a: 1
+  e: "Hipofiza stă la baza encefalului, în cutia craniană, chiar sub hipotalamus."
+
+# ---------- II. Adevărat / fals (tf) ----------
+- id: r4-b01
+  t: tf
+  lectie: glandele
+  sec: hipofiza
+  q: "Hipersecreția hormonului de creștere produce la copil nanism hipofizar."
+  a: false
+  e: "Corect: hipersecreția la copil produce gigantism; nanismul hipofizar vine din hiposecreție."
+- id: r4-b02
+  t: tf
+  lectie: glandele
+  sec: suprarenale
+  q: "Glandele suprarenale secretă hormoni cu rol în adaptarea organismului la stres."
+  a: true
+  e: "Cortizolul ajută la stresul de zi cu zi, iar adrenalina în situațiile de urgență."
+- id: r4-b03
+  t: tf
+  lectie: glandele
+  sec: hipofiza
+  q: "Vasopresina este produsă de hipofiză."
+  a: false
+  e: "Corect: vasopresina este produsă de hipotalamus; hipofiza doar o depozitează și o eliberează."
+- id: r4-b04
+  t: tf
+  lectie: glandele
+  sec: tiroida
+  q: "Tiroida se află în spatele traheii."
+  a: false
+  e: "Corect: tiroida se află în fața traheii, sub cartilajul tiroid („mărul lui Adam”)."
+- id: r4-b05
+  t: tf
+  lectie: glandele
+  sec: pancreas
+  q: "Insulina crește glicemia."
+  a: false
+  e: "Corect: insulina scade glicemia; glucagonul o crește."
+- id: r4-b06
+  t: tf
+  lectie: glandele
+  sec: pancreas
+  q: "Glucagonul crește cantitatea de glucoză din sânge."
+  a: true
+  e: "Când n-ai mâncat de mult, glucagonul face ficatul să scoată glucoză din rezervă, iar glicemia crește."
+- id: r4-b07
+  t: tf
+  lectie: glandele
+  sec: glande
+  q: "Hormonii acționează la distanță de glanda care i-a produs, asupra unor organe-țintă."
+  a: true
+  e: "Hormonii călătoresc prin sânge; organul-țintă are receptori potriviți pentru hormonul respectiv."
+- id: r4-b08
+  t: tf
+  lectie: glandele
+  sec: glande
+  q: "Glandele exocrine își varsă produsul direct în sânge."
+  a: false
+  e: "Corect: glandele endocrine își varsă produsul (hormonii) direct în sânge; cele exocrine îl elimină printr-un canal."
+- id: r4-b09
+  t: tf
+  lectie: glandele
+  sec: tiroida
+  q: "Gușa apare numai când tiroida produce prea mult hormon."
+  a: false
+  e: "Corect: gușa (tiroida mărită) poate apărea și când glanda produce prea puțin hormon, și când produce prea mult."
+- id: r4-b10
+  t: tf
+  lectie: glandele
+  sec: tiroida
+  q: "Hormonii tiroidieni stimulează metabolismul."
+  a: true
+  e: "Ei grăbesc „arderile” din celule, care produc căldură și energie."
+- id: r4-b11
+  t: tf
+  lectie: glandele
+  sec: hipofiza
+  q: "În nanismul hipofizar, inteligența nu este afectată."
+  a: true
+  e: "Nanismul hipofizar dă talie mică, dar proporționată, cu inteligență normală. Retardul mental apare în nanismul tiroidian (cretinism)."
+- id: r4-b12
+  t: tf
+  lectie: glandele
+  sec: pancreas
+  q: "Pancreasul se află în cavitatea abdominală, în spatele stomacului."
+  a: true
+  e: "Pancreasul stă în spatele stomacului, între duoden și splină."
+- id: r4-b13
+  t: tf
+  lectie: glandele
+  sec: suprarenale
+  q: "Adrenalina micșorează pupilele, ca ochiul să fie protejat."
+  a: false
+  e: "Corect: adrenalina dilată (mărește) pupilele, ca să vezi mai bine în pericol."
+- id: r4-b14
+  t: tf
+  lectie: glandele
+  sec: tiroida
+  q: "Pe fața din spate a tiroidei se află patru glande paratiroide."
+  a: true
+  e: "Hormonul paratiroidelor scoate calciu din oase, necesar mușchilor și nervilor."
+- id: r4-b15
+  t: tf
+  lectie: glandele
+  sec: pancreas
+  q: "Diabetul zaharat și diabetul insipid au aceeași cauză."
+  a: false
+  e: "Corect: diabetul zaharat vine din lipsa insulinei (pancreas), iar diabetul insipid din lipsa vasopresinei (hipotalamus–hipofiză)."
+- id: r4-b16
+  t: tf
+  lectie: glandele
+  sec: hipofiza
+  q: "Hipofiza funcționează sub controlul hipotalamusului."
+  a: true
+  e: "Hipotalamusul, parte a creierului, trimite hormoni prin tija care îl leagă de hipofiză și o pornește sau o oprește."
+
+# ---------- III. Completare (fill) ----------
+- id: r4-c01
+  t: fill
+  lectie: glandele
+  sec: glande
+  q: "Glandele care își elimină produsul de secreție direct în sânge se numesc glande ___, iar produsul lor se numește ___."
+  a: [endocrine, hormon]
+  o: [endocrine, exocrine, hormon, enzimă, sebum]
+  e: "Endo = înăuntru: secreție internă, direct în sânge. Produsul este hormonul."
+- id: r4-c02
+  t: fill
+  lectie: glandele
+  sec: tiroida
+  q: "Hormonii produși de tiroidă au rol de ___ a metabolismului, iar pentru a-i produce tiroida are nevoie de ___."
+  a: [stimulare, iod]
+  o: [stimulare, încetinire, iod, calciu, fier]
+  e: "Hormonii tiroidieni grăbesc metabolismul; fără iod din hrană, tiroida nu-i poate face."
+- id: r4-c03
+  t: fill
+  lectie: glandele
+  sec: pancreas
+  q: "Insulina este un hormon care ___ glicemia, iar glucagonul o ___."
+  a: [scade, crește]
+  o: [scade, crește, menține la zero]
+  e: "Cei doi hormoni ai pancreasului lucrează ca o balanță și țin glicemia aproape constantă."
+- id: r4-c04
+  t: fill
+  lectie: glandele
+  sec: hipofiza
+  q: "Hormonul de creștere este produs de ___. Prea mult hormon la copil produce ___, iar la adult produce ___."
+  a: [hipofiză, gigantism, acromegalie]
+  o: [hipofiză, tiroidă, gigantism, acromegalie, mixedem]
+  e: "Efectul depinde de vârstă: la copil oasele cresc în lungime (gigantism), la adult se îngroașă extremitățile (acromegalie)."
+- id: r4-c05
+  t: fill
+  lectie: glandele
+  sec: suprarenale
+  q: "Glandele suprarenale se află deasupra ___ și produc ___, hormonul reacției „luptă sau fugi”."
+  a: [rinichilor, adrenalină]
+  o: [rinichilor, plămânilor, adrenalină, insulină, oxitocină]
+  e: "Suprarenalele mai produc cortizol, hormonul stresului de zi cu zi."
+- id: r4-c06
+  t: fill
+  lectie: glandele
+  sec: glande
+  q: "Pancreasul este o glandă ___: partea exocrină produce suc ___, iar partea endocrină produce insulină și glucagon."
+  a: [mixtă, digestiv]
+  o: [mixtă, exocrină, digestiv, gastric, lacrimal]
+  e: "Partea exocrină (cam 98%) trimite sucul digestiv prin canale în duoden; partea endocrină (cam 2%) varsă hormoni în sânge."
+- id: r4-c07
+  t: fill
+  lectie: glandele
+  sec: hipofiza
+  q: "Vasopresina este produsă de ___ și face rinichii să rețină ___; lipsa ei produce diabet ___."
+  a: [hipotalamus, apa, insipid]
+  o: [hipotalamus, hipofiză, apa, glucoza, insipid, zaharat]
+  e: "Hipofiza doar depozitează vasopresina. Fără ea, apa se pierde prin urină multă și diluată."
+
+# ---------- IV. Asociere (match) ----------
+- id: r4-d01
+  t: match
+  lectie: glandele
+  sec: tabel
+  q: "Asociază fiecare disfuncție din coloana A cu cauza ei din coloana B."
+  coloane: [Disfuncția, Cauza]
+  pairs:
+  - [diabet insipid, "insuficiență de vasopresină"]
+  - [acromegalie, "exces de hormon de creștere la adult"]
+  - [gușă exoftalmică (Basedow–Graves), "exces de hormoni tiroidieni"]
+  - [mixedem, "insuficiență de hormoni tiroidieni la adult"]
+  extra: ["exces de insulină"]
+  e: "Excesul de insulină nu e cauza niciuneia: el scade prea mult glicemia (tremur, transpirații)."
+- id: r4-d02
+  t: match
+  lectie: glandele
+  sec: tabel
+  q: "Asociază fiecare glandă cu locul în care se află."
+  coloane: [Glanda, Locul]
+  pairs:
+  - [hipofiza, "la baza encefalului"]
+  - [tiroida, "în fața traheii, sub cartilajul tiroid"]
+  - [suprarenalele, "deasupra rinichilor"]
+  - [pancreasul, "în spatele stomacului, între duoden și splină"]
+  extra: ["în cavitatea bucală"]
+  e: "În cavitatea bucală se varsă glandele salivare, care sunt exocrine."
+- id: r4-d03
+  t: match
+  lectie: glandele
+  sec: tabel
+  q: "Asociază fiecare hormon cu glanda care îl eliberează în sânge."
+  coloane: [Hormonul, Glanda]
+  pairs:
+  - [insulina, pancreasul]
+  - [adrenalina, suprarenalele]
+  - [hormonul de creștere, hipofiza]
+  - [hormonii cu iod, tiroida]
+  extra: [glanda sudoripară]
+  e: "Glanda sudoripară e exocrină: produce sudoare, nu hormoni."
+- id: r4-d04
+  t: match
+  lectie: glandele
+  sec: tabel
+  q: "Asociază fiecare boală cu glanda care funcționează greșit."
+  coloane: [Boala, Glanda]
+  pairs:
+  - [diabet zaharat, pancreasul]
+  - [boala Addison, suprarenalele]
+  - [nanism tiroidian, tiroida]
+  - [gigantism, hipofiza]
+  extra: [glanda lacrimală]
+  e: "Glanda lacrimală e exocrină și nu are legătură cu aceste boli."
+- id: r4-d05
+  t: match
+  lectie: glandele
+  sec: glande
+  q: "Asociază fiecare tip de glandă cu un exemplu."
+  coloane: [Tipul, Exemplu]
+  pairs:
+  - [glandă exocrină, glanda sudoripară]
+  - [glandă endocrină, tiroida]
+  - [glandă mixtă, pancreasul]
+  extra: [retina]
+  e: "Retina nu e glandă, ci tunica internă a ochiului."
+- id: r4-d06
+  t: match
+  lectie: glandele
+  sec: tiroida
+  q: "Asociază fiecare semn cu disfuncția tiroidiană în care apare."
+  coloane: [Semnul, Disfuncția]
+  pairs:
+  - [ochi proeminenți (exoftalmie), boala Basedow–Graves]
+  - [retard mental și statură disproporționată la copil, nanism tiroidian cu cretinism]
+  - [umflături și senzație de frig la adult, mixedem]
+  extra: [acromegalie]
+  e: "Acromegalia ține de hipofiză (hormonul de creștere), nu de tiroidă."
+- id: r4-d07
+  t: match
+  lectie: glandele
+  sec: tabel
+  q: "Asociază fiecare hormon cu efectul lui."
+  coloane: [Hormonul, Efectul]
+  pairs:
+  - [insulina, scade glicemia]
+  - [glucagonul, crește glicemia]
+  - [oxitocina, declanșează nașterea]
+  - [vasopresina, reține apa în corp]
+  extra: [produce lacrimi]
+  e: "Lacrimile sunt produse de glandele lacrimale, exocrine, nu de un hormon."
+
+# ---------- V. Aplicații ----------
+- id: r4-e01
+  t: mcq
+  aplicatie: true
+  lectie: glandele
+  sec: suprarenale
+  q: "Mergi seara pe o stradă pustie și auzi deodată un câine lătrând chiar lângă tine. Ce se întâmplă în corpul tău în primele secunde?"
+  o: ["suprarenalele eliberează adrenalină: inima bate mai repede, pupilele se dilată", "pancreasul eliberează insulină: glicemia scade", "tiroida se mărește și apare gușa", "hipofiza oprește creșterea"]
+  a: 0
+  e: "Frica declanșează reacția „luptă sau fugi”: adrenalina grăbește inima și respirația și trimite glucoză și oxigen la mușchi."
+- id: r4-e02
+  t: mcq
+  aplicatie: true
+  lectie: glandele
+  sec: pancreas
+  q: "La o oră după ce Ana mănâncă o prăjitură, glicemia ei revine la normal. Ce hormon a lucrat?"
+  o: ["glucagonul", "insulina", "adrenalina", "vasopresina"]
+  a: 1
+  e: "După masă glicemia crește; pancreasul eliberează insulină, glucoza intră în celule, iar glicemia scade la normal."
+- id: r4-e03
+  t: mcq
+  aplicatie: true
+  lectie: glandele
+  sec: tiroida
+  q: "Într-o zonă de munte, cu apă săracă în iod, mulți oameni aveau gușă. Ce măsură a redus această problemă în România?"
+  o: ["vaccinarea", "iodarea sării pentru consum", "consumul de zahăr", "băutul a mai multă apă"]
+  a: 1
+  e: "Gușa endemică vine din lipsa iodului. Din 2003, toată sarea pentru consum uman vândută în România trebuie să fie iodată."
+- id: r4-e04
+  t: num
+  aplicatie: true
+  lectie: glandele
+  sec: pancreas
+  q: "Un om are 5 litri de sânge, iar glicemia lui este de 1 g/l. Câte grame de glucoză are în tot sângele?"
+  a: 5
+  u: g
+  e: "1 g în fiecare litru × 5 litri = 5 g de glucoză, cam cât o linguriță de zahăr."
+- id: r4-e05
+  t: num
+  aplicatie: true
+  lectie: glandele
+  sec: pancreas
+  q: "Analiza de sânge a unui elev arată o glicemie de 90 mg/dl. Cât înseamnă asta în g/l? (1 g = 1000 mg, 1 l = 10 dl)"
+  a: 0.9
+  tol: 0.001
+  u: g/l
+  e: "90 mg/dl × 10 = 900 mg/l = 0,9 g/l, o valoare normală (manual: 0,8–1 g/l)."
+- id: r4-e06
+  t: mcq
+  aplicatie: true
+  lectie: glandele
+  sec: hipofiza
+  q: "Un bărbat de 40 de ani observă că îi rămân mici inelul și pantofii, iar nasul și bărbia i s-au mărit. Ce problemă poate avea?"
+  o: ["nanism hipofizar", "acromegalie, din cauza excesului de hormon de creștere", "mixedem", "diabet insipid"]
+  a: 1
+  e: "La adult, excesul de hormon de creștere nu mai lungește oasele, ci îngroașă extremitățile: mâini, picioare, nas, mandibulă."
+- id: r4-e07
+  t: mcq
+  aplicatie: true
+  lectie: glandele
+  sec: tiroida
+  q: "O femeie slăbește deși mănâncă mult, transpiră, nu suportă căldura, are inima rapidă și ochii proeminenți. Ce glandă și ce disfuncție sunt implicate?"
+  o: ["tiroida, hipersecreție (boala Basedow–Graves)", "tiroida, hiposecreție (mixedem)", "pancreasul, lipsa insulinei", "suprarenalele, boala Addison"]
+  a: 0
+  e: "Prea mult hormon tiroidian grăbește totul: slăbire, căldură, inimă rapidă; ochii proeminenți (exoftalmia) sunt semnul bolii Basedow–Graves."
+- id: r4-e08
+  t: mcq
+  aplicatie: true
+  lectie: glandele
+  sec: pancreas
+  q: "Un om bea foarte multă apă, urinează des, iar analiza arată glucoză în urină. Ce boală e probabilă?"
+  o: ["diabet insipid", "diabet zaharat", "gigantism", "gușă"]
+  a: 1
+  e: "Glucoza în urină arată diabetul zaharat (prea puțină insulină). În diabetul insipid urina e multă, dar fără glucoză."

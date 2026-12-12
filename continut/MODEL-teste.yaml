@@ -1,0 +1,56 @@
+# Model pentru testele recapitulative ale unei unități. Copiază-l în continut/<materie>-<clasa>/teste-u<N>.yaml
+# (N = numărul unității din materie.yaml), completează banca, apoi rulează python3 tools/build.py.
+# Generatorul face nr_teste teste a câte 10 întrebări, alese determinist (aceleași la fiecare rulare):
+#   I. 4 × mcq (0,75 p) · II. 3 × tf (0,5 p) · III. 1 × fill (1,5 p) · IV. 1 × match (1,5 p) · V. 1 aplicație (1,5 p)
+#   = 9 p + 1 p din oficiu. Nota = rotunjire la cel mai apropiat întreg (8,50 → 9).
+# Bancă recomandată pentru 10 teste: cel puțin 20 mcq, 15 tf, 7 fill, 7 match, 7 aplicații, repartizate pe toate lecțiile.
+# Id-urile (prefix r<N>-) nu se schimbă niciodată. lectie = slug-ul lecției; sec = id-ul secțiunii de recitit.
+unitate: 3
+timp: 30            # minute recomandate
+nr_teste: 10
+intrebari:
+- id: r3-a01
+  t: mcq
+  lectie: ochiul
+  sec: retina
+  q: "Întrebarea?"
+  o: ["varianta a", "varianta b", "varianta c", "varianta d"]
+  a: 2               # indicele variantei corecte, de la 0
+  e: "Explicația: de ce e corect și ce e greșit la celelalte."
+- id: r3-b01
+  t: tf
+  lectie: ochiul
+  sec: retina
+  q: "Afirmația."
+  a: false           # true sau false
+  e: "Corect: varianta adevărată a afirmației (ca la test, unde elevul corectează afirmația falsă)."
+- id: r3-c01
+  t: fill
+  lectie: ochiul
+  sec: retina
+  q: "Text cu ___ spații ___ libere."      # fiecare ___ devine o listă de alegere
+  a: [primul, al doilea]                  # răspunsurile, în ordine
+  o: [primul, al doilea, capcană]         # lista de cuvinte (răspunsuri + 1–3 capcane)
+  e: "Explicația."
+- id: r3-d01
+  t: match
+  lectie: ochiul
+  sec: retina
+  q: "Asociază …"
+  coloane: [Coloana A, Coloana B]          # opțional
+  pairs:
+  - [termen 1, descriere 1]
+  - [termen 2, descriere 2]
+  - [termen 3, descriere 3]
+  extra: ["o descriere care nu se potrivește cu niciun termen"]   # opțional, ca la test
+  e: "Explicația, inclusiv de ce extra nu se potrivește."
+- id: r3-e01
+  t: num             # aplicațiile pot fi num, mcq, fill sau match
+  aplicatie: true
+  lectie: urechea
+  sec: auzul
+  q: "O problemă cu calcul."
+  a: 3.06
+  tol: 0.005         # toleranța acceptată (opțional)
+  u: km              # unitatea afișată lângă căsuță (opțional)
+  e: "Rezolvarea pas cu pas."
