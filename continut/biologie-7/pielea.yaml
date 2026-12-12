@@ -1,0 +1,229 @@
+slug: pielea
+titlu: "Pielea și sensibilitatea cutanată la om"
+eticheta: "Biologie · Unitatea 3 · Organele de simț"
+intrebare: "Care e cel mai mare organ al tău și de ce te doare când smulgi un fir de păr, dar nu când îl tai?"
+intro: "Pielea te îmbracă pe toată suprafața corpului: la un adult, cam cât o masă de 2 metri pătrați. Afli din ce straturi e făcută, ce „unelte” are (păr, unghii, glande), cum te răcorește și cum simți atingerea, căldura și durerea."
+durata: cam 35 de minute
+descriere: "Pielea și sensibilitatea cutanată, pentru clasa a VII-a: epiderma, derma, hipoderma, anexele cutanate, funcțiile pielii, termoreglarea, receptorii, acuitatea tactilă, igiena și primul ajutor la arsuri, cu laborator interactiv."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Vârful unui deget cu amprentă, mărit ca sub o lupă">
+  <g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".9">
+  <path d="M200 120 c-50 0 -80 40 -80 90 v80"/><path d="M200 120 c50 0 80 40 80 90 v80"/>
+  <path d="M200 150 c-34 0 -54 28 -54 62 v70"/><path d="M200 150 c34 0 54 28 54 62 v70"/>
+  <path d="M200 180 c-18 0 -28 16 -28 34 v60"/><path d="M200 180 c18 0 28 16 28 34 v60"/>
+  <path d="M200 206 v70"/>
+  </g>
+  <circle cx="200" cy="215" r="135" fill="none" stroke="#ffd166" stroke-width="8"/>
+  <path d="M296 311 L360 375" stroke="#ffd166" stroke-width="16" stroke-linecap="round"/>
+  <text x="200" y="60" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">creste papilare = amprente</text>
+  </svg>
+ghiceste:
+  intrebare: "Dimineața, în baie, calci desculț pe gresie și pe un preș de lână. Amândouă stau în aceeași cameră, deci au aceeași temperatură. Totuși gresia pare mult mai rece. De ce?"
+  variante: "a) gresia e de fapt mai rece · b) gresia ia căldura din talpă mult mai repede decât lâna, iar receptorii termici simt pierderea de căldură · c) lâna produce căldură"
+  raspuns: |
+    **b)** Receptorii **termici** din piele nu măsoară temperatura obiectului, ci cât de repede **primește sau pierde pielea căldură**. Gresia (ca și metalul) **conduce bine căldura** și o ia repede din talpă; lâna o conduce prost. Așa arată și lucrarea practică „Evidențierea sensibilității termice”.
+sectiuni:
+- id: straturi
+  titlu: "Trei straturi: epiderma, derma, hipoderma"
+  toc: Straturile
+  md: |
+    **Pielea** este învelișul **protector și sensibil** al corpului; în cavități (gură, nas) se continuă cu **mucoasele**. E un organ **conjunctivo-epitelial**, cu o suprafață de **1,5–2 m²** la adult și o grosime de **2,5–4 mm**. Are trei straturi, de la exterior spre interior:
+
+    :::cards
+    **Epiderma** țesut **epitelial**, **fără vase de sânge**, din mai multe straturi de celule strâns unite. E străbătută de fire de păr, canalele glandelor și receptori.
+    **Derma** stratul mijlociu, **mai gros** decât epiderma: țesut **conjunctiv** cu vase de sânge, fire de păr, **mușchiul erector** al firului de păr, glande sebacee, canalele glandelor sudoripare și receptori.
+    **Hipoderma** țesut **conjunctiv** cu **celule cu grăsime** (adipocite), vase de sânge și receptori.
+    :::
+
+    ### Epiderma, pe straturi
+
+    - **Stratul profund** stă pe o **membrană bazală** și are **celule vii**, care **se divid intens** și refac epiderma. Ele conțin **melanină**, pigmentul care dă **culoarea pielii** și o apără de **razele solare** prea puternice.
+    - **Stratul superficial** are **celule moarte, turtite**, strâns unite și pline de **cheratină**, o substanță **impermeabilă** pentru apă și gaze. Aceste celule se desprind mereu și sunt înlocuite de jos.
+
+    ### Papilele dermice și amprentele
+
+    Derma are niște ridicături numite **papile dermice**. Pe **pulpa degetelor** ele sunt mai înalte și se văd la suprafață ca **creste papilare**; urma lor formează **amprentele**. Amprentele diferă de la om la om și sunt importante în **medicina legală** și **criminalistică**.
+
+    [[fig amprente.webp | Patru fragmente de amprente digitale alb-negru, cu desene diferite de linii, marcate cu cercuri roșii și arce albastre | Patru amprente cu desene diferite (bucle, spirale, arc). Semnele colorate arată punctele după care specialiștii clasifică amprentele. Se formează pe la **săptămâna a 15-a** de viață intrauterină și diferă chiar și la **gemenii identici**, deși seamănă. Imagine NIST (Institutul Național de Standarde și Tehnologie al SUA), domeniu public, prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fingerprints_(6648736721).jpg).]]
+
+    :::box Experiment acasă: amprentele tale
+    Freacă vârful degetului pe un vârf de creion moale (sau apasă-l pe o pernuță de ștampilă), apoi apasă degetul pe o bandă adezivă transparentă și lipește banda pe o foaie albă. Cu o lupă, caută bucle, spirale sau arce. Compară cu amprenta unui membru al familiei.
+    :::
+
+    În papilele dermice și mai adânc, în dermă, se află **receptorii tactili, termici, de presiune și de durere**.
+
+    [[mini]]
+
+    [[lab lab]]
+- id: anexe
+  titlu: "Producțiile pielii: păr, unghii și glande"
+  toc: Anexele
+  md: |
+    **Anexele cutanate** (producțiile pielii) sunt de două feluri: **cornoase** și **glandulare**.
+
+    ### Anexele cornoase
+
+    :::cards
+    **Firul de păr** are **rădăcina** vie (umflată la bază în **bulbul firului de păr**, unde intră vase de sânge și fibre nervoase) și **tulpina** nevie, din celule cornoase cu cheratină și pigmenți. Rădăcina asigură creșterea firului, cu circa **2 mm pe săptămână** (manualul dă și 1,25 cm pe lună). Cu timpul pigmenții dispar, celulele se umplu cu aer și părul **albește**.
+    **Unghiile** stau pe ultima falangă și apără vârful degetelor. Au **rădăcina** vie, ascunsă sub o cută a pielii, care face unghia să crească, și **lama**, din celule puternic cheratinizate.
+    :::
+
+    **Mușchiul erector** al firului de păr, din dermă, se contractă la frig sau la emoții puternice: firul se ridică și ai **piele de găină**.
+
+    :::box Exemplu rezolvat
+    **Problemă (aplicația din manual):** De ce nu te doare când îți tai părul sau unghiile, dar te doare când smulgi un fir de păr?
+
+    **Rezolvare:** **Tulpina** firului de păr și **lama** unghiei sunt formate din celule **moarte**, cheratinizate, fără nervi: tăiatul lor nu stimulează niciun receptor. Când smulgi firul, tragi de **rădăcina vie**, din bulbul căreia pornesc **fibre nervoase**, iar receptorii de durere din jur sunt stimulați.
+    :::
+
+    ### Anexele glandulare
+
+    :::cards
+    **Glandele sudoripare** pe toată pielea, mai ales pe palme, tălpi, frunte și subsuori. Sunt tuburi cu un capăt **încolăcit ca un ghem**, înconjurat de capilare; celălalt capăt se deschide printr-un **por**. **Sudoarea** conține apă, săruri și substanțe nefolositoare (**uree**, **acid uric**).
+    **Glandele sebacee** secretă **sebumul**, o grăsime care unge pielea și părul: pielea e catifelată, părul mătăsos și rezistent. Pe față sunt mai mari și mai numeroase.
+    **Glandele mamare** la femei, după naștere, secretă **laptele** pentru hrănirea copilului.
+    :::
+
+    :::test
+    Glandele mamare sunt **glande sebacee transformate**.
+    ---
+    Anatomiștii le consideră azi **glande sudoripare modificate** (din tipul de glande sudoripare de la subsuoară), nu sebacee.
+    :::
+
+    [[mini]]
+- id: functii
+  titlu: "Ce face pielea pentru tine"
+  toc: Funcțiile
+  md: |
+    | Funcția | Cum se realizează |
+    |---|---|
+    | **de protecție** | **melanina** apără de razele ultraviolete; **sebumul** și **sudoarea** apără de bacterii și ciuperci; **stratul cornos** e o barieră |
+    | **de înveliș** | separă corpul de mediu |
+    | **de termoreglare** | **sudoare** la efort și căldură; **vasodilatație** la cald (cedează căldură) și **vasoconstricție** la frig (păstrează căldura) |
+    | **de depozitare** | grăsimi, în **hipodermă** |
+    | **de excreție** | apa, substanțele toxice și sărurile în exces pleacă prin **transpirație** |
+    | **de absorbție** | pot trece prin piele unele substanțe și gaze |
+    | **de organ de simț** | receptori **termici, dureroși, tactili și de presiune** |
+
+    ### Sensibilitatea cutanată
+
+    :::chain
+    - **Receptorii** din piele primesc excitațiile (atingere, presiune, cald, rece, durere).
+    - Le transformă în **impuls nervos** (influx nervos).
+    - Impulsul merge prin **nervi** la **măduva spinării**.
+    - De acolo urcă la **creier**, în **lobul parietal**.
+    - Aici se formează **senzațiile** tactile, termice, dureroase și de presiune.
+    :::
+
+    ### Ce arată lucrările practice
+
+    **Sensibilitatea termică.** Ții în mâini un obiect de **lemn** și unul de **metal**, apoi le răcești pe amândouă. **Metalul răcit** dă o senzație de rece **mai puternică** decât lemnul, pentru că **conduce mai bine căldura**.
+
+    :::test
+    Manualul scrie că, la aceeași temperatură, metalul dă o senzație de temperatură **mai ridicată** decât lemnul, iar după răcire, una de rece mai puternică. Concluzia de reținut: **contează cât de bun conducător de căldură este obiectul**.
+    ---
+    Concluzia e corectă, dar prima observație depinde de temperatură. La **temperatura camerei** (mai mică decât a pielii), **metalul pare mai rece** decât lemnul, pentru că ia căldura din mână mai repede. Metalul pare **mai cald** decât lemnul doar dacă obiectele sunt **mai calde decât pielea**: atunci el îți dă căldura mai repede.
+    :::
+
+    **Discriminarea (acuitatea) tactilă** = distanța **cea mai mică** la care simți separat **două puncte** atinse în același timp. Cu cât distanța e mai mică, cu atât pielea e mai sensibilă.
+
+    | Zona | Prag (mm, după manual) |
+    |---|---|
+    | buza superioară | 1 |
+    | buza inferioară | 1,5 |
+    | vârful degetelor | 1–2 |
+    | fruntea, palma | 4 |
+    | antebrațul | 15 |
+    | ceafa | 20 |
+    | spatele | 50–60 |
+
+    Vârful degetelor și buzele au **foarte mulți receptori tactili**, de aceea simți acolo cele mai fine detalii.
+
+    [[mini]]
+- id: igiena
+  titlu: "Ai grijă de pielea ta"
+  toc: Igiena
+  md: |
+    | Factor de risc | Exemple | Ce poate produce |
+    |---|---|---|
+    | **mecanic** | obiecte tăioase, dure | răni, zgârieturi, înțepături, hemoragii |
+    | **fizic** | raze ultraviolete, temperaturi foarte mari sau foarte mici | insolații, arsuri, degerături |
+    | **chimic** | acizi sau baze puternice | arsuri, răni, pete |
+    | **biologic** | virusul *Herpes simplex*; stafilococi, streptococi; ciuperca *Trichophyton*; artropode (acarianul râiei) | herpes, foliculită, tricofiție, râie |
+    | **nutrițional** | lipsa vitaminei A | piele uscată, cenușie, unghii cu striații |
+    | **psihic** | emoții puternice | căderea părului |
+
+    **Reguli de igienă:** păstrează pielea, părul și unghiile curate; **nu împrumuta** obiectele de igienă personală; **spală-te pe mâini** înainte de masă, după toaletă și când vii de afară sau de la școală; poartă haine și încălțăminte comode, potrivite vremii; stai **cu măsură la soare**; ai grijă la obiectele tăioase, la foc, la curentul electric, la gaze și la substanțele chimice.
+
+    ### Arsurile
+
+    :::cards
+    **Gradul I** doar **epiderma**: piele roșie, ușor umflată, dureroasă (de exemplu, arsura de soare).
+    **Gradul II** **epiderma și derma**: apar **vezicule** (bășici) cu lichid.
+    **Gradul III** **toată grosimea pielii**: zona e neagră sau albă, ca pergamentul.
+    :::
+
+    **Primul ajutor (după manual):** răcește arsura cu **apă rece**, **nu sparge** veziculele și acoperă zona cu un **pansament**.
+
+    :::sci Ce recomandă medicii azi
+    Serviciul de sănătate al Marii Britanii (NHS) recomandă: ține arsura sub **apă rece de la robinet, 20 de minute**, cât mai repede (cel mult în primele 3 ore); scoate inelele sau hainele din jurul ei, dar nu ce s-a lipit de piele; **nu pune unt, creme sau ulei** și **nu sparge** bășicile. După răcire, acoperă arsura lejer cu folie alimentară. La arsuri mari, adânci sau pe față, mergi la medic.
+    :::
+
+    :::ro SMURD și numărul 112
+    La o arsură gravă, o rană adâncă sau orice urgență, adultul de lângă tine sună la **112**. Una dintre echipele care pot veni este **SMURD** (Serviciul Mobil de Urgență, Reanimare și Descarcerare), înființat în **1990** la **Târgu Mureș** de medicul **Raed Arafat**, împreună cu pompierii conduși de Mircea Pintilie. Azi SMURD funcționează în toată țara, alături de pompieri și ambulanță.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Pielea are 3 straturi: **epiderma** (epitelială, fără vase; stratul profund cu celule vii și **melanină**, stratul superficial cu celule moarte și **cheratină**), **derma** (conjunctivă, cu vase, păr, glande, receptori, **papile dermice**), **hipoderma** (conjunctivă, cu **grăsime**)."
+- "Crestele papilare de pe degete formează **amprentele**, diferite la fiecare om (medicină legală, criminalistică)."
+- "Anexe **cornoase**: firul de păr (rădăcină vie cu bulb, tulpină nevie) și unghiile (rădăcină vie, lamă cheratinizată). Anexe **glandulare**: glande **sudoripare** (sudoare cu apă, săruri, uree), **sebacee** (sebum), **mamare** (lapte)."
+- "Funcții: protecție, înveliș, **termoreglare** (sudoare, vasodilatație la cald, vasoconstricție la frig), depozitare de grăsimi, excreție, absorbție, organ de simț."
+- "Receptori **tactili, termici, de presiune, de durere** → nervi → măduva spinării → **lobul parietal**. Acuitatea tactilă e cea mai mare pe buze și vârful degetelor, cea mai mică pe spate."
+- "Arsuri: gradul I (epiderma, roșeață), gradul II (epiderma și derma, vezicule), gradul III (toată pielea). Prim ajutor: apă rece, nu spargi veziculele, pansament."
+greseli:
+- ["Epiderma conține vase de sânge.", "Epiderma nu are vase de sânge; vasele sunt în dermă și hipodermă."]
+- ["Hipoderma este stratul cel mai subțire, de la suprafață.", "Hipoderma este stratul cel mai profund, cu celule cu grăsime."]
+- ["Glandele sebacee produc sudoarea.", "Glandele sudoripare produc sudoarea; glandele sebacee produc sebumul."]
+- ["La frig, vasele de sânge din piele se dilată.", "La frig se strâng (vasoconstricție) ca să păstreze căldura; la cald se dilată."]
+- ["Senzațiile pielii se formează în lobul occipital.", "Senzațiile tactile, termice, dureroase și de presiune se formează în lobul parietal."]
+- ["Tăiatul părului doare pentru că firul are nervi în toată lungimea.", "Tulpina firului de păr e nevie și fără nervi; doare doar smulgerea, pentru că rădăcina vie are fibre nervoase."]
+glosar:
+- [epidermă, "stratul de la exterior al pielii, epitelial, fără vase de sânge"]
+- [dermă, "stratul mijlociu al pielii, conjunctiv, cu vase, glande, păr și receptori"]
+- [hipodermă, "stratul profund al pielii, cu celule cu grăsime"]
+- [melanină, "pigment care dă culoarea pielii și o apără de razele UV"]
+- [cheratină, "substanță impermeabilă din celulele moarte ale stratului superficial, din păr și unghii"]
+- [papile dermice, "ridicături ale dermei; pe degete formează crestele papilare (amprentele)"]
+- [sebum, "grăsimea secretată de glandele sebacee"]
+- [termoreglare, "păstrarea constantă a temperaturii corpului"]
+- [vasodilatație, "lărgirea vaselor de sânge"]
+- [vasoconstricție, "îngustarea vaselor de sânge"]
+- [acuitate tactilă, "cea mai mică distanță la care simți separat două puncte atinse"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea III, lecția 5 „Pielea și sensibilitatea cutanată la om”, lucrările practice, igiena și primul ajutor."
+- "[Cold Metal](https://van.physics.illinois.edu/ask/listing/1829) (Universitatea Illinois, Ask the Van): metalul pare mai rece la temperatura camerei și mai cald când obiectele sunt mai calde decât pielea, pentru că transmite căldura mai repede."
+- "[Mammary Glands](https://www.training.seer.cancer.gov/anatomy/reproductive/female/glands.html) (Institutul Național al Cancerului, SUA, SEER Training): glandele mamare sunt glande sudoripare modificate."
+- "[Fingerprint](https://en.wikipedia.org/wiki/Fingerprint) (Wikipedia): amprentele se formează în jurul săptămânii a 15-a; la gemenii identici sunt foarte asemănătoare, dar nu identice."
+- "[Burns and scalds: treatment](https://www.nhs.uk/conditions/burns-and-scalds/treatment/) (NHS): apă rece 20 de minute, fără unt sau creme, nu spargi bășicile, folie alimentară."
+- "[SMURD](https://en.wikipedia.org/wiki/SMURD) (Wikipedia): înființat în 1990 la Târgu Mureș de Raed Arafat și Mircea Pintilie."
+linkuri_subsol:
+- [gustul.html, "Lecția anterioară: Limba și simțul gustului"]
+- [vertebrate.html, "Lecția următoare: Simțurile la vertebrate"]
+intrebari:
+- {id: "pi-m1", at: straturi, sec: straturi, t: mcq, q: "Care strat al pielii NU are vase de sânge?", o: ["Epiderma", "Derma", "Hipoderma"], a: 0, e: "Epiderma e un țesut epitelial nevascularizat; vasele sunt în dermă și hipodermă."}
+- {id: "pi-m2", at: straturi, sec: straturi, t: match, q: "Potrivește stratul pielii cu ce conține.", pairs: [["epiderma", "celule cu melanină și cheratină"], ["derma", "papile dermice, glande sebacee, vase de sânge"], ["hipoderma", "celule cu grăsime"]], e: "Epiderma: melanină (profund), cheratină (superficial). Derma: vase, glande, păr, receptori. Hipoderma: adipocite."}
+- {id: "pi-m3", at: straturi, sec: straturi, t: tf, q: "Amprentele sunt urma crestelor papilare de pe pulpa degetelor.", a: true, e: "Papilele dermice înalte de pe degete formează crestele papilare; urma lor e amprenta."}
+- {id: "pi-m4", at: anexe, sec: anexe, t: mcq, q: "De ce nu te doare când îți tai unghiile?", o: ["Lama unghiei e formată din celule moarte, cheratinizate, fără nervi", "Unghia nu are rădăcină", "Receptorii de durere sunt doar în hipodermă"], a: 0, e: "Lama e nevie; doar rădăcina, ascunsă sub piele, e vie."}
+- {id: "pi-m5", at: anexe, sec: anexe, t: match, q: "Potrivește glanda cu produsul ei.", pairs: [["glanda sudoripară", "sudoarea"], ["glanda sebacee", "sebumul"], ["glanda mamară", "laptele"]], e: "Sudoripară → sudoare (apă, săruri, uree); sebacee → sebum; mamară → lapte."}
+- {id: "pi-m6", at: functii, sec: functii, t: mcq, q: "Ce se întâmplă cu vasele de sânge din piele când îți este frig?", o: ["Se dilată", "Se strâng (vasoconstricție)", "Rămân la fel"], a: 1, e: "Vasoconstricția reduce pierderea de căldură. La cald, vasele se dilată și cedează căldură."}
+- {id: "pi-m7", at: functii, sec: functii, t: mcq, q: "Unde este cea mai mare acuitate tactilă (cel mai mic prag)?", o: ["Pe spate", "Pe antebraț", "Pe buza superioară"], a: 2, e: "Pe buza superioară pragul e de 1 mm; pe spate, 50–60 mm."}
+- {id: "pi-m8", at: igiena, sec: igiena, t: match, q: "Potrivește arsura cu straturile afectate.", pairs: [["gradul I", "doar epiderma"], ["gradul II", "epiderma și derma, cu vezicule"], ["gradul III", "toată grosimea pielii"]], e: "Cu cât arsura e mai adâncă, cu atât e mai gravă."}
+- {id: "pi-1", at: final, sec: functii, t: mcq, q: "Unde se formează senzațiile tactile, termice și dureroase?", o: ["În lobul parietal", "În măduva spinării", "În receptorii din dermă"], a: 0, e: "Receptorii fac impulsul, măduva îl conduce, senzația apare în lobul parietal."}
+- {id: "pi-2", at: final, sec: straturi, t: tf, q: "Stratul superficial al epidermei are celule vii, care se divid intens.", a: false, e: "Stratul superficial are celule moarte, cu cheratină. Celulele vii, care se divid, sunt în stratul profund."}
+- {id: "pi-3", at: final, sec: functii, t: mcq, q: "Ce rol are melanina?", o: ["Face pielea impermeabilă", "Dă culoarea pielii și o apără de razele ultraviolete", "Unge pielea și părul"], a: 1, e: "Impermeabilitatea vine de la cheratină, iar sebumul unge pielea."}
+- {id: "pi-4", at: final, sec: functii, t: match, q: "Potrivește funcția pielii cu exemplul ei.", pairs: [["excreție", "eliminarea ureei prin transpirație"], ["termoreglare", "vasodilatația la cald"], ["depozitare", "grăsimile din hipodermă"], ["protecție", "stratul cornos ca barieră"]], e: "Pielea are multe funcții; fiecare se bazează pe o parte a ei."}
+- {id: "pi-5", at: final, sec: anexe, t: tf, q: "Rădăcina firului de păr este vie și are vase de sânge și fibre nervoase în bulb.", a: true, e: "Rădăcina e vie (de aceea doare smulgerea); tulpina e nevie."}
+- {id: "pi-6", at: final, sec: functii, t: num, q: "Câți milimetri este pragul de discriminare tactilă pe frunte, după manual?", a: 4, e: "Fruntea și palma: 4 mm. Buza superioară: 1 mm. Spatele: 50–60 mm."}
+- {id: "pi-7", at: final, sec: igiena, t: mcq, q: "Care este un prim ajutor corect la o arsură ușoară?", o: ["Spargi bășicile ca să iasă lichidul", "Răcești zona cu apă rece și o acoperi cu un pansament", "Pui unt sau ulei"], a: 1, e: "Apă rece (medicii recomandă 20 de minute), nu spargi veziculele, pansament curat. Fără unt sau ulei."}
+- {id: "pi-8", at: final, sec: anexe, t: mcq, q: "De ce albește părul?", o: ["Tulpina se umple cu sebum", "Pigmenții dispar și celulele se umplu cu aer", "Rădăcina moare"], a: 1, e: "Fără pigmenți și cu aer în celule, firul de păr pare alb."}
