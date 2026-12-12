@@ -1,0 +1,17 @@
+nume: Biologie
+clasa: 7
+clasa_text: a VII-a
+clasa_css: bio
+culoare: "#c1121f"
+profesor: biologie
+descriere: Corpul omului și felul în care el simte, se mișcă și se adaptează.
+manual: /mnt/project-files/Biologie_7
+unitati:
+  - titlu: Funcțiile de relație
+  - titlu: Sistemul nervos
+  - titlu: Organele de simț și simțurile la om
+    lectii: [gustul]
+  - titlu: Glandele endocrine
+  - titlu: Locomoția și sistemul locomotor
+  - titlu: Reproducerea și sistemul reproducător
+  - titlu: Mecanisme de autoreglare

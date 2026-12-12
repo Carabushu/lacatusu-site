@@ -1,0 +1,15 @@
+nume: Chimie
+clasa: 7
+clasa_text: a VII-a
+clasa_css: chem
+culoare: "#0b4f8a"
+profesor: chimie
+descriere: Din ce sunt făcute lucrurile și cum se transformă.
+manual: /mnt/project-files/Chimie_7
+unitati:
+  - titlu: Chimia și viața. Substanțele în natură
+  - titlu: Aerul. Apa. Solul
+  - titlu: Atomul. Tabelul periodic al elementelor
+    lectii: [atomul]
+  - titlu: Ioni. Molecule. Calcule pe baza formulei chimice
+  - titlu: Substanțe chimice

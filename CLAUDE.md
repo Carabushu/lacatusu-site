@@ -1,6 +1,21 @@
 # lacatusu.com · Învață altfel
 
-Site static publicat cu GitHub Pages din ramura `main` (fiecare push pe `main` se publică în ~1 minut pe https://lacatusu.com). Fără framework, fără build: HTML + CSS + JavaScript simplu.
+Site static publicat cu GitHub Pages din ramura `main` (fiecare push pe `main` se publică în ~1 minut pe https://lacatusu.com). HTML + CSS + JavaScript simplu, fără framework.
+
+## Generatorul (important)
+
+Lecțiile, cuprinsurile materiilor și `intrebari.js` se **generează** din `continut/`:
+
+```
+pip install -r requirements.txt
+python3 tools/build.py
+```
+
+- `continut/<materie>-<clasa>/materie.yaml`: numele, culoarea, clasa CSS, unitățile din manual și ce lecții are fiecare unitate.
+- `continut/<materie>-<clasa>/<slug>.yaml`: o lecție (text Markdown cu scurtături, întrebări, surse). Model complet: `continut/MODEL.yaml`. Scurtăturile sunt descrise la începutul lui `tools/build.py`.
+- `continut/<materie>-<clasa>/<slug>.<nume>.html`: laboratorul interactiv al lecției, inclus cu `[[lab nume]]`.
+- **Nu edita direct** fișierele generate (`invata-altfel/<materie>-<clasa>/*.html`, `invata-altfel/intrebari.js`): se suprascriu. Editează YAML-ul și rulează generatorul. Commit atât sursa, cât și fișierele generate (GitHub Pages servește HTML-ul).
+- Fișierele scrise de mână: `index.html`, `invata-altfel/index.html`, `exerseaza.html`, `quiz.js`, `style.css`.
 
 ## Structură
 
@@ -14,7 +29,7 @@ Site static publicat cu GitHub Pages din ramura `main` (fiecare push pe `main` s
 - `invata-altfel/img/`: fotografii WebP (max ~700 px lățime), nume fără diacritice.
 - `invata-altfel/exerseaza.html`: exersarea; citește automat toate lecțiile din BANK.
 
-Lecțiile de referință, de copiat ca punct de plecare: `invata-altfel/biologie-7/gustul.html` și `invata-altfel/chimie-7/atomul.html`.
+Lecțiile de referință: `continut/biologie-7/gustul.yaml` și `continut/chimie-7/atomul.yaml` (convertite din HTML, folosesc cheia `html`; lecțiile noi folosesc `md`, mult mai scurt).
 
 ## Reguli de conținut (cerute de Ciprian)
 
@@ -37,15 +52,15 @@ Lecțiile de referință, de copiat ca punct de plecare: `invata-altfel/biologie
 7. „Pe scurt” (5–6 puncte = tot ce trebuie știut la test), „Greșeli frecvente” (`ul.err`, greșit → corect).
 8. „Verifică-te”: `<div id="quiz"></div>` (întrebările cu `at:'final'`, 7–8 bucăți, tipuri amestecate).
 9. „Surse”, aside cu glosar și „Despre această pagină” (lucrare independentă, neverificată încă de un profesor).
-10. `<body class="<materie>" data-lesson="<slug>">`, la final `<script src="../intrebari.js"></script><script src="../quiz.js"></script>`.
+10. Antetul, bara de secțiuni, `body`, scripturile și subsolul le pune generatorul.
 
-## Banca de întrebări (`intrebari.js`)
+## Întrebările (cheia `intrebari` din YAML-ul lecției)
 
-- Intrare nouă: `<slug>: {title, subject, url:'<materie>-<clasa>/<slug>.html', q:[...]}`.
+- Generatorul le adună în `invata-altfel/intrebari.js` și verifică id-urile duplicate și secțiunile inexistente.
 - Fiecare întrebare: `id` unic și **niciodată schimbat** (repetarea salvată pe dispozitive depinde de el; prefix scurt pe lecție, ex. `g-m1`, `a-3`), `at` (id-ul secțiunii pentru mini-întrebări sau `'final'`), `sec` (secțiunea la care trimite „Recitește paragraful”), `t` (`mcq`, `tf`, `num`, `match`), `q`, `e` (explicație), plus `o`/`a` sau `pairs`.
 - Întrebările seamănă cu cele de la test (adevărat/fals, asociere, calcul, completare), cu explicație care spune de ce.
 
 ## Verificare înainte de push
 
 - `node --check` pe fiecare script; test în jsdom sau Chrome headless (`google-chrome --headless=new --screenshot`) servind folderul cu `python3 -m http.server`: zero erori în consolă, mini-întrebările și laboratorul răspund, aspect bun la 390 px și 1000 px lățime.
-- Actualizează cuprinsul materiei și blocul materiei din `invata-altfel/index.html` („Disponibil acum”).
+- Adaugă slug-ul lecției la unitatea ei în `materie.yaml` (cuprinsul se regenerează) și actualizează „Disponibil acum” în `invata-altfel/index.html`.

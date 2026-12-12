@@ -1,0 +1,54 @@
+# Model de lecție nouă. Copiază-l în continut/<materie>-<clasa>/<slug>.yaml, completează, apoi:
+#   pip install -r requirements.txt && python3 tools/build.py
+# Pune între ghilimele orice text care conține : ? # [ ] { } sau începe cu un simbol.
+slug: exemplu                 # = numele fișierului, fără diacritice
+titlu: "Titlul lecției din manual"
+eticheta: "Materie · Unitatea N · Titlul unității"
+intrebare: "Titlul-întrebare captivant din hero?"
+intro: "1–2 propoziții care spun ce află elevul."
+durata: cam 25 de minute
+descriere: "Opțional: descrierea pentru motoarele de căutare (altfel se folosește intro)."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Ce arată desenul">…</svg>
+ghiceste:
+  intrebare: "Situația din viața de zi cu zi + întrebarea."
+  variante: "a) … · b) … · c) …"
+  raspuns: |
+    **b) …** Explicația, legată de lecție.
+toc_extra:                    # opțional: ancore din interiorul secțiunilor, în bara de sus
+- [id_secțiune, ancora, Eticheta]
+sectiuni:
+- id: primul
+  titlu: "Titlul secțiunii"
+  toc: Scurt               # opțional: eticheta din bara de sus
+  md: |
+    Text în Markdown, scurt, la persoana a II-a.
+
+    :::cards
+    **Termen** explicație
+    :::
+
+    [[mini]]
+
+    :::box Exemplu rezolvat
+    …
+    :::
+
+    [[lab nume]]              # include continut/<materie>-<clasa>/<slug>.nume.html
+    [[fig fisier.webp | text alternativ | Legendă. Autor, licență, prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:…).]]
+pe_scurt:
+- "Tot ce trebuie știut la test, în 5–6 puncte."
+greseli:
+- ["afirmația greșită", "varianta corectă"]
+glosar:
+- [termen, definiție]
+surse:
+- "Manualul de … pentru clasa a …-a, Unitatea N, lecția „…”."
+- "[Titlu sursă](https://…) (Site): ce s-a verificat acolo."
+linkuri_subsol:               # opțional
+- [../alta-materie/alta.html, "Lecția următoare: …"]
+intrebari:                    # id unic, nu se schimbă niciodată; at = id secțiune sau final
+- {id: "x-m1", at: primul, sec: primul, t: mcq, q: "Întrebarea?", o: ["A", "B", "C"], a: 1, e: "De ce B."}
+- {id: "x-1", at: final, sec: primul, t: tf, q: "Afirmație.", a: true, e: "De ce."}
+- {id: "x-2", at: final, sec: primul, t: num, q: "Calcul?", a: 12, e: "Rezolvarea."}
+- {id: "x-3", at: final, sec: primul, t: match, q: "Potrivește.", pairs: [["stânga", "dreapta"], ["…", "…"]], e: "De ce."}
