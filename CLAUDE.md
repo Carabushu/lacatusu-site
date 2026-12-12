@@ -1,6 +1,20 @@
-# lacatusu.com · Învață altfel
+# lacatusu.com
 
-Site static publicat cu GitHub Pages din ramura `main` (fiecare push pe `main` se publică în ~1 minut pe https://lacatusu.com). HTML + CSS + JavaScript simplu, fără framework.
+Site static publicat cu GitHub Pages din ramura `main` (fiecare push pe `main` se publică în ~1 minut pe https://lacatusu.com). HTML + CSS + JavaScript simplu, fără framework. Site-ul găzduiește mai multe proiecte ale lui Ciprian, foarte diferite între ele; primul e „Învață altfel” (lecții de clasa a VII-a). Ciprian scrie în română: răspunde-i în română, pe înțeles (nu e programator).
+
+## Proiectele și pagina de start (citește asta pentru orice proiect nou)
+
+- Pagina de start `index.html` se **generează** din `proiecte.yaml` (de `tools/pagina_start.py`, apelat și de `tools/build.py`). Nu edita `index.html` direct.
+- Un proiect = un bloc în `proiecte.yaml` (`id`, `vizibil`, `titlu`, `eticheta`, `descriere`, `link`, `buton`, `culoare`, `culoare2`, `desen` sau `pictograma`; câmpurile sunt explicate în capul fișierului). Ordinea din fișier e ordinea de pe pagină.
+- **Ascunde / arată**: `vizibil: false` scoate cardul de pe pagina de start, fără să șteargă nimic; pagina proiectului rămâne la adresa ei (ascuns ≠ secret: repo-ul e public). `vizibil: true` îl readuce.
+- **Proiect nou**: (1) folder propriu în rădăcină, numit ca `id`-ul (ex. `fotbal-alex/`), cu `index.html` care merge singur (CSS/JS în folder sau inline) și un link înapoi spre `../index.html` (lacatusu.com); (2) bloc nou în `proiecte.yaml`; (3) desenul cardului, opțional, ca SVG propriu în `continut/pagina-start/<id>.svg` (viewBox ~400×300, fără text), altfel un emoji în `pictograma`; (4) `python3 tools/build.py`, verifică pagina la 390 și 1000 px, commit sursa + `index.html`, push pe `main`. Nu atinge alte proiecte.
+- Generatorul verifică: câmpurile obligatorii, id-uri unice, culori `"#rrggbb"` între ghilimele, că linkul și desenul există.
+- `.github/workflows/genereaza.yml` rulează `tools/build.py` la fiecare push pe `main` care schimbă `proiecte.yaml`, `continut/` sau `tools/` și salvează paginile refăcute. Așa merge și editarea direct pe github.com. Dacă ai generat local, nu face nimic.
+- **Fără costuri pentru vizitatori**: doar fișiere statice. Fără AI, server sau bază de date la vizită. Date care se schimbă (ex. rezultatele meciurilor de ieri) se aduc cu o sarcină programată GitHub Actions (`.github/workflows/<id>.yml`, `on: schedule` cu cron în UTC + `workflow_dispatch`) care scrie un fișier JSON în folderul proiectului (ex. `fotbal-alex/date.json`) și îl face commit; pagina îl citește cu `fetch`. Cheile de API stau doar în Settings → Secrets and variables → Actions, niciodată în repo. Alege surse gratuite, cu termeni care permit folosirea, și scrie sursa în pagină.
+- Repo-ul e public: nu pune date personale (adrese, școli, telefoane, nume complete ale copiilor) în pagini sau în YAML.
+- Instrucțiunile pentru Ciprian (fără cod): `docs/proiecte-pe-lacatusu.md`. Ține-le la zi dacă schimbi procedura.
+
+# Învață altfel
 
 ## Generatorul (important)
 
@@ -16,11 +30,11 @@ python3 tools/build.py
 - `continut/<materie>-<clasa>/<slug>.<nume>.html`: laboratorul interactiv al lecției, inclus cu `[[lab nume]]`.
 - `continut/<materie>-<clasa>/teste-u<N>.yaml`: banca testelor recapitulative ale unității N (model: `continut/MODEL-teste.yaml`). Generatorul face `invata-altfel/<materie>-<clasa>/teste-u<N>.html`: 10 teste a câte 10 întrebări (I. 4 alegere, II. 3 A/F, III. completare, IV. asociere, V. aplicație), 9 p + 1 p din oficiu, notă rotunjită; linkurile din cuprins, lecții și Exersează apar singure. Motorul: `invata-altfel/teste.js` (generic, nu-l modifica pentru o unitate).
 - **Nu edita direct** fișierele generate (`invata-altfel/<materie>-<clasa>/*.html`, `invata-altfel/intrebari.js`, `teste-u*.html`): se suprascriu. Editează YAML-ul și rulează generatorul. Commit atât sursa, cât și fișierele generate (GitHub Pages servește HTML-ul).
-- Fișierele scrise de mână: `index.html`, `invata-altfel/index.html`, `exerseaza.html`, `quiz.js`, `teste.js`, `style.css`.
+- Fișierele scrise de mână: `invata-altfel/index.html`, `exerseaza.html`, `quiz.js`, `teste.js`, `style.css`.
 
 ## Structură
 
-- `index.html`: pagina de start lacatusu.com („Proiecte”). Fiecare proiect nou primește un card aici.
+- `index.html`: pagina de start lacatusu.com, generată din `proiecte.yaml` (vezi mai sus).
 - `invata-altfel/index.html`: alegerea materiei. Fiecare materie/clasă nouă primește un bloc colorat aici.
 - `invata-altfel/<materie>-<clasa>/index.html`: cuprinsul materiei (unitățile din manual; lecțiile gata au link, restul „În lucru”).
 - `invata-altfel/<materie>-<clasa>/<slug>.html`: o lecție. Slug scurt, fără diacritice (ex. `gustul`, `atomul`).
