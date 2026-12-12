@@ -1,0 +1,44 @@
+# Pagina de start a lacatusu.com se construiește din acest fișier.
+#
+# Ca să ADAUGI un proiect: copiază un bloc care începe cu „- id:” (cu tot ce e sub el),
+#   lipește-l unde vrei să apară pe pagină și schimbă textele.
+# Ca să ASCUNZI un proiect de pe pagina de start: schimbă „vizibil: true” în „vizibil: false”.
+#   Proiectul nu se șterge și rămâne la adresa lui; doar nu mai apare în listă.
+#   Ca să-l arăți din nou, pune înapoi „vizibil: true”.
+# Ordinea de aici e ordinea de pe pagină.
+#
+# Câmpurile unui proiect:
+#   id          nume scurt, fără spații și diacritice (ex. fotbal-alex); de obicei e și folderul proiectului
+#   vizibil     true = apare pe pagina de start, false = ascuns
+#   titlu       titlul mare de pe card
+#   eticheta    rândul mic de deasupra titlului (ex. „educație”, „sport”)
+#   descriere   1–2 paragrafe; un rând gol între paragrafe
+#   link        adresa proiectului (ex. fotbal-alex/index.html) sau un link complet https://...
+#   buton       textul linkului de jos (ex. „Vezi rezultatele”)
+#   culoare     culoarea cardului (cod hex între ghilimele, ex. "#1b7f3b")
+#   culoare2    culoarea panoului cu desenul
+#   desen       (opțional) fișier SVG din continut/pagina-start/
+#   pictograma  (opțional, dacă nu ai desen) un emoji mare, ex. "⚽"
+#
+# După ce salvezi pe github.com, pagina se refă singură în 1–2 minute (GitHub Actions).
+# Local: python3 tools/build.py
+
+pagina:
+  titlu: Proiecte
+  text: Lucruri construite cu grijă, ca să fie de folos. Le adaug aici pe rând.
+  urmeaza: Alte proiecte vor apărea aici în curând.   # șterge rândul ca să ascunzi caseta „Urmează”
+
+proiecte:
+  - id: invata-altfel
+    vizibil: true
+    titlu: Învață altfel
+    eticheta: educație
+    descriere: |
+      Lecții de biologie și chimie pentru clasa a VII-a, explicate pe înțeles, după programa școlară.
+
+      Desene pe care le poți atinge, întrebări după fiecare secțiune și repetare câteva minute pe zi, ca să ții minte până la test.
+    link: invata-altfel/index.html
+    buton: Intră în lecții
+    culoare: "#0b4f8a"
+    culoare2: "#c1121f"
+    desen: invata-altfel.svg

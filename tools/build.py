@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generatorul „Învață altfel”.
+"""Generatorul site-ului: pagina de start (din proiecte.yaml, vezi tools/pagina_start.py) și „Învață altfel”.
 
 Citește continut/<materie>-<clasa>/materie.yaml și continut/<materie>-<clasa>/<slug>.yaml
 și scrie invata-altfel/<materie>-<clasa>/<slug>.html, invata-altfel/<materie>-<clasa>/index.html
@@ -254,6 +254,8 @@ def tests_page(M, T, lessons, mdir):
             '<script>window.TESTE_UNITATE = ' + json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';</script>\n<script src="../teste.js"></script>\n</body>\n</html>\n'), n
 
 def main():
+    import pagina_start
+    pagina_start.build()  # pagina de start (index.html) din proiecte.yaml
     bank, ids, alltests = {}, set(), []
     for mdir in sorted(p for p in SRC.iterdir() if (p / 'materie.yaml').exists()):
         M = yaml.safe_load((mdir / 'materie.yaml').read_text())

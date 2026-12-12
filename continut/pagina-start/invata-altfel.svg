@@ -1,0 +1,10 @@
+<svg viewBox="0 0 400 300">
+<path d="M40 70 C110 50 170 60 200 85 C230 60 290 50 360 70 V250 C290 232 230 240 200 262 C170 240 110 232 40 250Z" fill="#fff" opacity=".95"/>
+<path d="M200 85 V262" stroke="#c1121f" stroke-width="3"/>
+<g stroke="#e8b7bd" stroke-width="4" stroke-linecap="round"><path d="M70 110h100M70 135h90M70 160h100M70 185h70M70 210h95"/></g>
+<g transform="translate(282 165)">
+<g fill="none" stroke="#0b4f8a" stroke-width="3"><ellipse rx="62" ry="24"/><ellipse rx="62" ry="24" transform="rotate(60)"/><ellipse rx="62" ry="24" transform="rotate(-60)"/></g>
+<circle r="11" fill="#c1121f"/>
+<g fill="#d4a017"><circle cx="62" cy="0" r="6"/><circle cx="-31" cy="-53" r="6"/><circle cx="-31" cy="53" r="6"/></g>
+</g>
+</svg>

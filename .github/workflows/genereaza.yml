@@ -1,0 +1,40 @@
+# Reface paginile generate (pagina de start, lecțiile, intrebari.js) când se schimbă sursele pe main,
+# de exemplu când proiecte.yaml e editat direct pe github.com. Dacă paginile generate sunt deja
+# la zi (au fost făcute local cu python3 tools/build.py), nu face nimic. Gratuit pentru repo-uri publice.
+name: Generează site-ul
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - proiecte.yaml
+      - continut/**
+      - tools/**
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: genereaza
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python3 tools/build.py
+      - name: Salvează paginile refăcute
+        run: |
+          git add -A
+          if git diff --cached --quiet; then echo "Totul era deja la zi."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Pagini regenerate automat din sursă"
+          git pull --rebase origin main
+          git push origin HEAD:main
