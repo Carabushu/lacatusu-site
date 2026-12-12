@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exersează</title>
+<meta name="claude:search" content="Pagina de exersare a lecțiilor alternative de biologie și chimie pentru clasa a VII-a. Elevul repetă întrebările programate pentru azi sau alege 10 întrebări dintr-o lecție, cu explicații după fiecare răspuns. Întrebările greșite revin a doua zi, iar cele corecte la intervale tot mai mari.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel</a><nav><a href="index.html">Materii</a><a href="exerseaza.html">Exersează</a></nav></div></header>
+<main><div class="wrap" style="display:block">
+<article class="txt" style="padding-top:28px">
+<h1>Exersează</h1>
+<p>Fiecare răspuns programează următoarea repetare: o întrebare greșită revine <b>mâine</b>, iar una corectă revine peste <b>2</b>, apoi <b>7</b>, <b>21</b> și <b>60</b> de zile. Așa ții minte până la test, cu puțin efort pe zi.</p>
+<div class="lab" style="margin-top:0">
+<p id="status" style="margin-top:0"></p>
+<div class="tabs" id="modes"></div>
+</div>
+<div id="list"></div>
+<p class="src">Progresul se păstrează doar pe acest dispozitiv, fără cont. Dacă ștergi datele browserului, repetarea o ia de la capăt.</p>
+</article>
+</div></main>
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile</a></div></footer>
+<script src="intrebari.js"></script>
+<script src="quiz.js"></script>
+<script>
+{
+const list = document.getElementById('list'), modes = document.getElementById('modes'), status = document.getElementById('status');
+const s = Q.load(), t = Q.day();
+const due = Q.due();
+const seen = Object.keys(s).length;
+const upcoming = Object.values(s).map(r => r.due).filter(d => d > t).sort()[0];
+status.textContent = due.length
+  ? `Ai ${due.length === 1 ? 'o întrebare' : due.length + ' întrebări'} de repetat azi.`
+  : seen ? `Nimic de repetat azi.${upcoming ? ' Următoarea repetare: ' + upcoming.split('-').reverse().join('.') + '.' : ''}` : 'Încă n-ai răspuns la nicio întrebare. Alege o lecție mai jos.';
+const opts = [];
+if (due.length) opts.push(['Repetă ce e de azi', () => Q.shuffle(due)]);
+for (const [lid, L] of Object.entries(BANK)) opts.push([`${L.subject}: ${L.title}`, () => Q.shuffle(L.q.map(q => ({q, lid}))).slice(0, 10)]);
+modes.innerHTML = opts.map((o, i) => `<button data-i="${i}" aria-pressed="false"></button>`).join('');
+[...modes.children].forEach((b, i) => b.textContent = opts[i][0]);
+modes.onclick = e => {
+  const b = e.target.closest('button'); if (!b) return;
+  [...modes.children].forEach(x => x.setAttribute('aria-pressed', x === b));
+  Q.render(list, opts[+b.dataset.i][1](), {score: true, number: true, external: true});
+};
+}
+</script>
+</body>
+</html>

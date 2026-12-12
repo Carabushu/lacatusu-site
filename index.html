@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>lacatusu.com</title>
+<meta name="description" content="Proiecte personale. Primul: Învață altfel, lecții de biologie și chimie pentru clasa a VII-a, explicate pe înțeles.">
+<meta name="claude:search" content="Pagina de start a site-ului lacatusu.com, o colecție de proiecte personale. Vizitatorul vede proiectele și deschide primul, Învață altfel, cu lecții de biologie și chimie pentru clasa a VII-a. Pagină albă, cu un card mare colorat și un desen cu un atom și o carte.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1217);--ink:light-dark(#10131a,#e8eaef);--mute:light-dark(#555c6b,#a3a9b6);--line:light-dark(#dfe2e8,#2a2f3a);--soft:light-dark(#f4f5f8,#171b23)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Literata,Georgia,serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+header b{font-size:18px}
+h1{font-size:clamp(34px,6vw,56px);line-height:1.05;margin:0 0 .3em;font-weight:600}
+.intro{padding:48px 0 32px}
+.intro p{font-size:19px;color:var(--mute);max-width:60ch;margin:0}
+.card{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:#0b4f8a;color:#fff;border-radius:16px;overflow:hidden;text-decoration:none;margin-bottom:24px}
+.card .t{padding:40px 36px}
+.card small{font-size:15px;opacity:.9}
+.card h2{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:.2em 0 .4em;font-weight:600}
+.card p{margin:0 0 .6em;opacity:.95;max-width:46ch}
+.card span{display:inline-block;margin-top:14px;border-bottom:2px solid #fff;font-weight:600}
+.card:hover span{border-bottom-width:4px}
+.card .art{background:#c1121f;display:flex;align-items:center;justify-content:center;padding:24px}
+.card svg{width:100%;max-width:380px;height:auto}
+@media(max-width:760px){.card{grid-template-columns:minmax(0,1fr)}.card .art{order:-1}}
+.soon{border:2px dashed var(--line);border-radius:16px;padding:28px 32px;color:var(--mute)}
+.soon h2{font-size:24px;margin:0 0 .3em;color:var(--ink);font-weight:600}
+footer{margin-top:48px;border-top:1px solid var(--line);padding:24px 0;font-size:14px;color:var(--mute)}
+a:focus-visible{outline:3px solid #c1121f;outline-offset:3px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><b>lacatusu.com</b></div></header>
+<main class="wrap">
+<section class="intro">
+<h1>Proiecte</h1>
+<p>Lucruri construite cu grijă, ca să fie de folos. Le adaug aici pe rând.</p>
+</section>
+<a class="card" href="invata-altfel/index.html">
+<div class="t">
+<small>Proiectul 1 · educație</small>
+<h2>Învață altfel</h2>
+<p>Lecții de biologie și chimie pentru clasa a VII-a, explicate pe înțeles, după programa școlară.</p>
+<p>Desene pe care le poți atinge, întrebări după fiecare secțiune și repetare câteva minute pe zi, ca să ții minte până la test.</p>
+<span>Intră în lecții</span>
+</div>
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 400 300">
+<path d="M40 70 C110 50 170 60 200 85 C230 60 290 50 360 70 V250 C290 232 230 240 200 262 C170 240 110 232 40 250Z" fill="#fff" opacity=".95"/>
+<path d="M200 85 V262" stroke="#c1121f" stroke-width="3"/>
+<g stroke="#e8b7bd" stroke-width="4" stroke-linecap="round"><path d="M70 110h100M70 135h90M70 160h100M70 185h70M70 210h95"/></g>
+<g transform="translate(282 165)">
+<g fill="none" stroke="#0b4f8a" stroke-width="3"><ellipse rx="62" ry="24"/><ellipse rx="62" ry="24" transform="rotate(60)"/><ellipse rx="62" ry="24" transform="rotate(-60)"/></g>
+<circle r="11" fill="#c1121f"/>
+<g fill="#d4a017"><circle cx="62" cy="0" r="6"/><circle cx="-31" cy="-53" r="6"/><circle cx="-31" cy="53" r="6"/></g>
+</g>
+</svg>
+</div>
+</a>
+<section class="soon"><h2>Urmează</h2><p style="margin:0">Alte proiecte vor apărea aici în curând.</p></section>
+</main>
+<footer><div class="wrap">lacatusu.com</div></footer>
+</body>
+</html>
