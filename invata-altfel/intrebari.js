@@ -2852,6 +2852,1397 @@ window.BANK = {
     "e": "K 2, L 8, M 5 = 15 electroni, deci Z = 15 (fosforul), grupa 15, perioada 3."
    }
   ]
+ },
+ "cinematograful": {
+  "title": "Studiu de caz: Cinematograful – artă și industrie",
+  "subject": "Istorie",
+  "url": "istorie-7/cinematograful.html",
+  "q": [
+   {
+    "id": "hc-m1",
+    "at": "nastere",
+    "sec": "nastere",
+    "t": "mcq",
+    "q": "Cine a inventat cinematograful, în 1895?",
+    "o": [
+     "frații Lumière",
+     "Walt Disney",
+     "Charlie Chaplin"
+    ],
+    "a": 0,
+    "e": "Frații Lumière, în Franța."
+   },
+   {
+    "id": "hc-m2",
+    "at": "sonor",
+    "sec": "sonor",
+    "t": "tf",
+    "q": "Apariția filmului sonor a transformat cinematograful într-o adevărată industrie.",
+    "a": true,
+    "e": "Oamenii de afaceri au investit în studiouri, scenariști, regizori și actori, pentru profit."
+   },
+   {
+    "id": "hc-m3",
+    "at": "vedete",
+    "sec": "vedete",
+    "t": "mcq",
+    "q": "Care a fost primul film în care Charlie Chaplin a vorbit cu adevărat?",
+    "o": [
+     "Cântărețul de jazz",
+     "Dictatorul",
+     "Crucișătorul Potemkin"
+    ],
+    "a": 1,
+    "e": "„Dictatorul”, lansat în 1940, în care îl ridiculizează pe Hitler."
+   },
+   {
+    "id": "hc-m4",
+    "at": "propaganda",
+    "sec": "propaganda",
+    "t": "mcq",
+    "q": "De ce au folosit regimurile totalitare filmul pentru propagandă?",
+    "o": [
+     "pentru că era ieftin de interzis",
+     "pentru că avea o mare putere de influență asupra populației",
+     "pentru că filmele nu aveau sunet"
+    ],
+    "a": 1,
+    "e": "Filmul era popular, ușor de înțeles și stârnea emoții puternice."
+   },
+   {
+    "id": "hc-m5",
+    "at": "romania",
+    "sec": "romania",
+    "t": "tf",
+    "q": "Problema principală a cinematografiei românești interbelice a fost lipsa capitalului (a banilor).",
+    "a": true,
+    "e": "Atât Brezeanu (1913), cât și Rebreanu (1930) se plângeau de lipsa mijloacelor materiale."
+   },
+   {
+    "id": "hc-1",
+    "at": "final",
+    "sec": "sonor",
+    "t": "mcq",
+    "q": "Primul film sonor a fost:",
+    "o": [
+     "Dictatorul",
+     "Cântărețul de jazz",
+     "Iancu Jianu",
+     "Independența României"
+    ],
+    "a": 1,
+    "e": "„Cântărețul de jazz”, 1927."
+   },
+   {
+    "id": "hc-2",
+    "at": "final",
+    "sec": "nastere",
+    "t": "tf",
+    "q": "Înainte de Primul Război Mondial, majoritatea filmelor erau produse în SUA.",
+    "a": false,
+    "e": "Fals: peste 90% erau produse în Europa; centrul s-a mutat în SUA în timpul războiului și după el."
+   },
+   {
+    "id": "hc-3",
+    "at": "final",
+    "sec": "sonor",
+    "t": "match",
+    "q": "Potrivește anul cu evenimentul.",
+    "pairs": [
+     [
+      "1895",
+      "frații Lumière inventează cinematograful"
+     ],
+     [
+      "1927",
+      "primul film sonor"
+     ],
+     [
+      "1928",
+      "Disney lansează Mickey Mouse sonor"
+     ],
+     [
+      "1940",
+      "este lansat „Dictatorul”"
+     ]
+    ],
+    "e": "Anii din cronologia manualului (1928 = Steamboat Willie)."
+   },
+   {
+    "id": "hc-4",
+    "at": "final",
+    "sec": "sonor",
+    "t": "mcq",
+    "q": "În anii 1920, Hollywoodul producea cam:",
+    "o": [
+     "10% din filmele lumii",
+     "jumătate din filmele lumii",
+     "peste 80% din filmele lumii",
+     "toate filmele lumii"
+    ],
+    "a": 2,
+    "e": "După manual, circa 800 de filme pe an, adică peste 80% din cinematografia mondială."
+   },
+   {
+    "id": "hc-5",
+    "at": "final",
+    "sec": "vedete",
+    "t": "tf",
+    "q": "Charlie Chaplin a fost singurul mare actor al filmului mut care a rămas popular și în perioada filmelor vorbite.",
+    "a": true,
+    "e": "Personajul lui, vagabondul elegant, a rămas îndrăgit."
+   },
+   {
+    "id": "hc-6",
+    "at": "final",
+    "sec": "propaganda",
+    "t": "mcq",
+    "q": "Ce conducător considera filmul „cea mai importantă artă”?",
+    "o": [
+     "Roosevelt",
+     "Lenin",
+     "Chaplin",
+     "Rebreanu"
+    ],
+    "a": 1,
+    "e": "Lenin, în 1922, pentru că filmul e accesibil, credibil și stârnește emoții."
+   },
+   {
+    "id": "hc-7",
+    "at": "final",
+    "sec": "sonor",
+    "t": "mcq",
+    "q": "De ce a câștigat filmul de divertisment în fața filmului de artă?",
+    "o": [
+     "costuri de producție mai mici și pe gustul publicului",
+     "era impus prin lege",
+     "filmele de artă erau interzise",
+     "nu avea actori"
+    ],
+    "a": 0,
+    "e": "Manualul dă două motive: costurile de producție și gusturile publicului."
+   }
+  ]
+ },
+ "comunism-nazism": {
+  "title": "Studiu de caz: Comunismul. Nazismul",
+  "subject": "Istorie",
+  "url": "istorie-7/comunism-nazism.html",
+  "q": [
+   {
+    "id": "hn-m1",
+    "at": "comunism",
+    "sec": "comunism",
+    "t": "mcq",
+    "q": "Ce a impus Stalin prin primul plan cincinal (1928–1932)?",
+    "o": [
+     "industrializarea accelerată și colectivizarea forțată",
+     "democrația și libertatea presei",
+     "proprietatea privată asupra pământului"
+    ],
+    "a": 0,
+    "e": "Industrializare cu orice preț și colectivizarea forțată a agriculturii."
+   },
+   {
+    "id": "hn-m2",
+    "at": "comunism",
+    "sec": "comunism",
+    "t": "tf",
+    "q": "Marea Teroare a fost ordonată de Stalin în anii 1936–1938.",
+    "a": true,
+    "e": "Au fost eliminați adversarii reali și inventați; milioane de oameni au ajuns în Gulag sau au fost executați."
+   },
+   {
+    "id": "hn-m3",
+    "at": "nazism",
+    "sec": "nazism",
+    "t": "mcq",
+    "q": "În ce carte și-a expus Hitler ideile?",
+    "o": [
+     "Mein Kampf",
+     "Capitalul",
+     "Tribuna femeii"
+    ],
+    "a": 0,
+    "e": "„Mein Kampf” („Lupta mea”), scrisă în închisoare, în 1924."
+   },
+   {
+    "id": "hn-m4",
+    "at": "nazism",
+    "sec": "nazism",
+    "t": "mcq",
+    "q": "În ce an a devenit Hitler Führer, cu putere totală în Germania?",
+    "o": [
+     "1924",
+     "1933",
+     "1934"
+    ],
+    "a": 2,
+    "e": "Cancelar în ianuarie 1933, Führer în 1934."
+   },
+   {
+    "id": "hn-m5",
+    "at": "venn",
+    "sec": "venn",
+    "t": "mcq",
+    "q": "Care trăsătură era comună comunismului și nazismului?",
+    "o": [
+     "antisemitismul ca ideologie de bază",
+     "partidul unic",
+     "colectivizarea agriculturii"
+    ],
+    "a": 1,
+    "e": "Partidul unic (și cultul personalității, propaganda, teroarea) apar în ambele regimuri."
+   },
+   {
+    "id": "hn-m6",
+    "at": "romania",
+    "sec": "romania",
+    "t": "tf",
+    "q": "În România interbelică, Partidul Comunist a fost interzis în 1924.",
+    "a": true,
+    "e": "Prin Legea Mârzescu; comuniștii au activat apoi în ilegalitate."
+   },
+   {
+    "id": "hn-1",
+    "at": "final",
+    "sec": "venn",
+    "t": "match",
+    "q": "Potrivește termenul cu explicația lui.",
+    "pairs": [
+     [
+      "Gulag",
+      "lagărele de muncă forțată din URSS"
+     ],
+     [
+      "Gestapo",
+      "poliția secretă nazistă"
+     ],
+     [
+      "plan cincinal",
+      "plan economic pe 5 ani al lui Stalin"
+     ],
+     [
+      "spațiu vital",
+      "teritorii de cucerit în Est, după Hitler"
+     ]
+    ],
+    "e": "Gulag și plan cincinal: URSS (Stalin). Gestapo și spațiu vital: Germania (Hitler)."
+   },
+   {
+    "id": "hn-2",
+    "at": "final",
+    "sec": "nazism",
+    "t": "tf",
+    "q": "Partidul nazist a crescut cel mai mult în anii crizei economice din 1929–1933.",
+    "a": true,
+    "e": "De la 12 locuri (1928) la 230 (iulie 1932)."
+   },
+   {
+    "id": "hn-3",
+    "at": "final",
+    "sec": "comunism",
+    "t": "mcq",
+    "q": "Cine a câștigat lupta pentru putere în URSS după moartea lui Lenin (1924)?",
+    "o": [
+     "Hitler",
+     "Stalin",
+     "Mussolini",
+     "Roosevelt"
+    ],
+    "a": 1,
+    "e": "I. V. Stalin, care a devenit conducător unic."
+   },
+   {
+    "id": "hn-4",
+    "at": "final",
+    "sec": "nazism",
+    "t": "mcq",
+    "q": "Cine conducea Ministerul Propagandei în Germania nazistă?",
+    "o": [
+     "Hermann Göring",
+     "Joseph Goebbels",
+     "Adolf Hitler",
+     "Benito Mussolini"
+    ],
+    "a": 1,
+    "e": "Joseph Goebbels. Göring a creat Gestapo."
+   },
+   {
+    "id": "hn-5",
+    "at": "final",
+    "sec": "comunism",
+    "t": "tf",
+    "q": "Colectivizarea înseamnă că țăranii au primit mai mult pământ în proprietate privată.",
+    "a": false,
+    "e": "Fals: colectivizarea le-a luat țăranilor pământul, obligându-i să lucreze în ferme ale statului."
+   },
+   {
+    "id": "hn-6",
+    "at": "final",
+    "sec": "nazism",
+    "t": "mcq",
+    "q": "Care idee NU apare în Mein Kampf?",
+    "o": [
+     "superioritatea rasei germane",
+     "spațiul vital",
+     "antisemitismul",
+     "egalitatea tuturor oamenilor"
+    ],
+    "a": 3,
+    "e": "Nazismul nega egalitatea oamenilor, pe baza unor idei rasiste false."
+   },
+   {
+    "id": "hn-7",
+    "at": "final",
+    "sec": "comunism",
+    "t": "mcq",
+    "q": "Ce poreclă primise Stalin, în cultul personalității?",
+    "o": [
+     "Führer",
+     "Părinte al Națiunii",
+     "Duce",
+     "Marele Cancelar"
+    ],
+    "a": 1,
+    "e": "„Părinte al Națiunii” sau „Marele Arhitect al Comunismului”. Führer era Hitler, Duce era Mussolini."
+   },
+   {
+    "id": "hn-8",
+    "at": "final",
+    "sec": "comunism",
+    "t": "tf",
+    "q": "Primul plan cincinal a fost gândit pentru 5 ani, dar regimul l-a declarat îndeplinit mai devreme, pentru anii 1928–1932.",
+    "a": true,
+    "e": "A durat din 1928 până la sfârșitul lui 1932; propaganda a lăudat „îndeplinirea planului înainte de termen”, chiar dacă multe ținte nu fuseseră atinse."
+   }
+  ]
+ },
+ "crize-economice": {
+  "title": "Studiu de caz: Crize economice",
+  "subject": "Istorie",
+  "url": "istorie-7/crize-economice.html",
+  "q": [
+   {
+    "id": "hk-m1",
+    "at": "dupa-razboi",
+    "sec": "dupa-razboi",
+    "t": "mcq",
+    "q": "În favoarea căror state a pierdut Europa primul loc în economia mondială după Primul Război Mondial?",
+    "o": [
+     "SUA și Japonia",
+     "URSS și China",
+     "Germania și Italia"
+    ],
+    "a": 0,
+    "e": "SUA și Japonia fuseseră mai puțin afectate de război."
+   },
+   {
+    "id": "hk-m2",
+    "at": "marea-criza",
+    "sec": "marea-criza",
+    "t": "tf",
+    "q": "Marea Criză a pornit de la Crahul bursei din New York, din 24 octombrie 1929.",
+    "a": true,
+    "e": "„Joia Neagră”, 24 octombrie 1929."
+   },
+   {
+    "id": "hk-m3",
+    "at": "marea-criza",
+    "sec": "marea-criza",
+    "t": "mcq",
+    "q": "Ce stat aproape că n-a fost atins de Marea Criză?",
+    "o": [
+     "SUA",
+     "Germania",
+     "URSS"
+    ],
+    "a": 2,
+    "e": "URSS avea economie controlată de stat, izolată de piața mondială; producția ei a crescut chiar în anii crizei."
+   },
+   {
+    "id": "hk-m4",
+    "at": "solutii",
+    "sec": "solutii",
+    "t": "mcq",
+    "q": "Cum se numea programul prin care Roosevelt a scos SUA din criză?",
+    "o": [
+     "Planul cincinal",
+     "New Deal",
+     "Prohibiția"
+    ],
+    "a": 1,
+    "e": "New Deal, din 1933: intervenția statului în economie și măsuri de protecție socială."
+   },
+   {
+    "id": "hk-m5",
+    "at": "romania",
+    "sec": "romania",
+    "t": "tf",
+    "q": "În România, criza a lovit puternic agricultura, iar veniturile țăranilor au scăzut drastic.",
+    "a": true,
+    "e": "Fabricile cereau mai puține materii prime, iar prețurile agricole s-au prăbușit."
+   },
+   {
+    "id": "hk-1",
+    "at": "final",
+    "sec": "marea-criza",
+    "t": "mcq",
+    "q": "Criza economică din 1929–1933 s-a caracterizat prin:",
+    "o": [
+     "supraproducție și subconsum",
+     "lipsă de mărfuri în magazine",
+     "creșterea salariilor",
+     "scăderea șomajului"
+    ],
+    "a": 0,
+    "e": "Se producea prea mult față de ce puteau cumpăra oamenii; urmau falimente și șomaj."
+   },
+   {
+    "id": "hk-2",
+    "at": "final",
+    "sec": "dupa-razboi",
+    "t": "match",
+    "q": "Potrivește perioada cu ce s-a întâmplat în economie.",
+    "pairs": [
+     [
+      "1919–1922",
+      "criză în țările afectate de război"
+     ],
+     [
+      "1924–1928",
+      "creștere economică"
+     ],
+     [
+      "1929–1933",
+      "criza economică mondială"
+     ],
+     [
+      "1934–1938",
+      "creștere, cu pregătiri de război"
+     ]
+    ],
+    "e": "Cele patru etape din cronologia manualului."
+   },
+   {
+    "id": "hk-3",
+    "at": "final",
+    "sec": "solutii",
+    "t": "tf",
+    "q": "Prin New Deal, statul american a introdus indemnizația de șomaj și concediul plătit pentru salariați.",
+    "a": true,
+    "e": "Măsuri de protecție socială, alături de intervenția statului în economie."
+   },
+   {
+    "id": "hk-4",
+    "at": "final",
+    "sec": "marea-criza",
+    "t": "mcq",
+    "q": "Ce consecință politică a avut criza în unele state europene?",
+    "o": [
+     "a favorizat ascensiunea regimurilor autoritare și totalitare",
+     "a desființat toate partidele",
+     "a dus la unirea Europei",
+     "nu a avut nicio consecință politică"
+    ],
+    "a": 0,
+    "e": "Oamenii disperați au ascultat de lideri care promiteau salvarea, de exemplu Hitler în Germania."
+   },
+   {
+    "id": "hk-5",
+    "at": "final",
+    "sec": "solutii",
+    "t": "tf",
+    "q": "După 1933–1934, creșterea economică din Europa a fost impulsionată și de pregătirile pentru un nou război.",
+    "a": true,
+    "e": "S-au dezvoltat industriile utile armatei: mașini, chimie, aeronautică, metalurgie."
+   },
+   {
+    "id": "hk-6",
+    "at": "final",
+    "sec": "marea-criza",
+    "t": "num",
+    "q": "În tabelul din manual, producția industrială a SUA era 100 în 1929 și 54 în 1932. Cu câte procente a scăzut?",
+    "a": 46,
+    "u": "%",
+    "e": "100 − 54 = 46. Producția a scăzut cu 46%, aproape la jumătate."
+   },
+   {
+    "id": "hk-7",
+    "at": "final",
+    "sec": "dupa-razboi",
+    "t": "mcq",
+    "q": "Ce oraș a înlocuit Londra ca metropolă financiară a lumii după Primul Război Mondial?",
+    "o": [
+     "Paris",
+     "Berlin",
+     "New York",
+     "Tokyo"
+    ],
+    "a": 2,
+    "e": "New York, datorită bogăției SUA și datoriilor de război ale Aliaților față de americani."
+   }
+  ]
+ },
+ "democratie-totalitarism": {
+  "title": "Cetățean și stat în democrație și în totalitarism",
+  "subject": "Istorie",
+  "url": "istorie-7/democratie-totalitarism.html",
+  "q": [
+   {
+    "id": "hd-m1",
+    "at": "statul",
+    "sec": "statul",
+    "t": "tf",
+    "q": "După Primul Război Mondial, la presiunea sindicatelor, statul s-a implicat în stabilirea salariilor și a duratei zilei de muncă.",
+    "a": true,
+    "e": "Astfel a crescut încrederea oamenilor în stat."
+   },
+   {
+    "id": "hd-m2",
+    "at": "democratie",
+    "sec": "democratie",
+    "t": "mcq",
+    "q": "Care dintre aceste state a rămas democrație în toată perioada interbelică?",
+    "o": [
+     "Italia",
+     "Marea Britanie",
+     "Germania"
+    ],
+    "a": 1,
+    "e": "Marea Britanie, monarhie parlamentară. Italia a devenit fascistă (1922), Germania nazistă (1933)."
+   },
+   {
+    "id": "hd-m3",
+    "at": "totalitarism",
+    "sec": "totalitarism",
+    "t": "match",
+    "q": "Potrivește ideologia cu liderul ei.",
+    "pairs": [
+     [
+      "comunism",
+      "Lenin"
+     ],
+     [
+      "fascism",
+      "Mussolini"
+     ],
+     [
+      "nazism",
+      "Hitler"
+     ]
+    ],
+    "e": "Comunism: Rusia 1917; fascism: Italia 1922; nazism: Germania 1933."
+   },
+   {
+    "id": "hd-m4",
+    "at": "comparatie",
+    "sec": "comparatie",
+    "t": "mcq",
+    "q": "Ce NU se întâlnește într-un regim totalitar?",
+    "o": [
+     "partidul unic",
+     "presa liberă",
+     "cultul conducătorului"
+    ],
+    "a": 1,
+    "e": "În totalitarism presa e cenzurată și folosită pentru propagandă."
+   },
+   {
+    "id": "hd-1",
+    "at": "final",
+    "sec": "totalitarism",
+    "t": "mcq",
+    "q": "Regimul fascist a fost instaurat în:",
+    "o": [
+     "Germania, 1933",
+     "Italia, 1922",
+     "Rusia, 1917",
+     "Spania, 1939"
+    ],
+    "a": 1,
+    "e": "Mussolini, după Marșul asupra Romei (1922)."
+   },
+   {
+    "id": "hd-2",
+    "at": "final",
+    "sec": "totalitarism",
+    "t": "tf",
+    "q": "În regimurile totalitare, interesul individual al cetățeanului este subordonat interesului statului.",
+    "a": true,
+    "e": "Aceasta e esența totalitarismului."
+   },
+   {
+    "id": "hd-3",
+    "at": "final",
+    "sec": "totalitarism",
+    "t": "mcq",
+    "q": "Care NU a fost o cauză a ascensiunii regimurilor totalitare?",
+    "o": [
+     "greutățile războiului",
+     "nemulțumirea față de tratatele de pace",
+     "crizele economice",
+     "prosperitatea și stabilitatea"
+    ],
+    "a": 3,
+    "e": "Totalitarismele au profitat de greutăți și nemulțumiri, nu de prosperitate."
+   },
+   {
+    "id": "hd-4",
+    "at": "final",
+    "sec": "totalitarism",
+    "t": "match",
+    "q": "Pentru fiecare regim, ce „grup” apăra justiția?",
+    "pairs": [
+     [
+      "comunism (Rusia)",
+      "clasa proletară"
+     ],
+     [
+      "fascism (Italia)",
+      "statul"
+     ],
+     [
+      "nazism (Germania)",
+      "rasa"
+     ]
+    ],
+    "e": "Justiția totalitară nu mai apără individul, ci grupul."
+   },
+   {
+    "id": "hd-5",
+    "at": "final",
+    "sec": "democratie",
+    "t": "tf",
+    "q": "Franța interbelică era o monarhie parlamentară.",
+    "a": false,
+    "e": "Fals: Franța era republică, cu președinte ales; Marea Britanie era monarhie parlamentară."
+   },
+   {
+    "id": "hd-6",
+    "at": "final",
+    "sec": "comparatie",
+    "t": "mcq",
+    "q": "Într-un regim democratic, conducătorii:",
+    "o": [
+     "sunt aleși prin vot liber și pot fi schimbați",
+     "conduc pe viață",
+     "sunt numiți de partidul unic",
+     "nu pot fi criticați"
+    ],
+    "a": 0,
+    "e": "Alegerile libere între mai multe partide sunt semnul democrației."
+   },
+   {
+    "id": "hd-7",
+    "at": "final",
+    "sec": "democratie",
+    "t": "mcq",
+    "q": "Ce regim a instaurat Carol al II-lea în România, în 1938?",
+    "o": [
+     "democratic",
+     "autoritar (dictatura regală)",
+     "comunist",
+     "republican"
+    ],
+    "a": 1,
+    "e": "Constituția din februarie 1938 a concentrat puterea în mâinile regelui."
+   }
+  ]
+ },
+ "femeia": {
+  "title": "Studiu de caz: Femeia în viața publică",
+  "subject": "Istorie",
+  "url": "istorie-7/femeia.html",
+  "q": [
+   {
+    "id": "hf-m1",
+    "at": "razboi",
+    "sec": "razboi",
+    "t": "tf",
+    "q": "În timpul Primului Război Mondial, femeile au lucrat în fabrici și uzine, în locul bărbaților plecați pe front.",
+    "a": true,
+    "e": "Războiul a deschis femeilor domenii economice care până atunci le erau interzise."
+   },
+   {
+    "id": "hf-m2",
+    "at": "vot",
+    "sec": "vot",
+    "t": "mcq",
+    "q": "În ce țară au votat femeile primele, în 1893?",
+    "o": [
+     "Finlanda",
+     "Noua Zeelandă",
+     "Marea Britanie"
+    ],
+    "a": 1,
+    "e": "Noua Zeelandă, în 1893. Finlanda a fost prima din Europa, în 1906."
+   },
+   {
+    "id": "hf-m3",
+    "at": "emancipare",
+    "sec": "emancipare",
+    "t": "mcq",
+    "q": "Cine a creat stilul „garçon” în moda anilor 1920?",
+    "o": [
+     "Coco Chanel",
+     "Amelia Earhart",
+     "Elena Meissner"
+    ],
+    "a": 0,
+    "e": "Coco Chanel: păr scurt, haine simple. „Simplitatea este cheia adevăratei eleganțe”, spunea ea."
+   },
+   {
+    "id": "hf-m4",
+    "at": "romania",
+    "sec": "romania",
+    "t": "mcq",
+    "q": "Constituția din 1938 dădea drept de vot femeilor din România care:",
+    "o": [
+     "aveau peste 18 ani",
+     "aveau peste 30 de ani și erau știutoare de carte",
+     "erau căsătorite cu un deputat"
+    ],
+    "a": 1,
+    "e": "Peste 30 de ani și știutoare de carte; în practică, au votat la alegeri parlamentare abia în 1946."
+   },
+   {
+    "id": "hf-1",
+    "at": "final",
+    "sec": "vot",
+    "t": "tf",
+    "q": "Femeile din SUA au primit drept de vot în anul 1920.",
+    "a": true,
+    "e": "Prin al 19-lea amendament la Constituția SUA."
+   },
+   {
+    "id": "hf-2",
+    "at": "final",
+    "sec": "romania",
+    "t": "mcq",
+    "q": "Militantă pentru drepturile femeilor din România, care a condus Asociația pentru Emanciparea Civilă și Politică a Femeilor Române:",
+    "o": [
+     "Coco Chanel",
+     "Elena Meissner",
+     "Greta Garbo",
+     "Amelia Earhart"
+    ],
+    "a": 1,
+    "e": "Elena Meissner (1867–1940)."
+   },
+   {
+    "id": "hf-3",
+    "at": "final",
+    "sec": "emancipare",
+    "t": "match",
+    "q": "Potrivește personalitatea cu ce a făcut.",
+    "pairs": [
+     [
+      "Amelia Earhart",
+      "aviatoare, a traversat singură Atlanticul"
+     ],
+     [
+      "Coco Chanel",
+      "a lansat stilul „garçon”"
+     ],
+     [
+      "Ella Negruzzi",
+      "prima avocată din România"
+     ]
+    ],
+    "e": "Earhart: zborul din 1932; Chanel: moda anilor 1920; Negruzzi: avocată din 1920."
+   },
+   {
+    "id": "hf-4",
+    "at": "final",
+    "sec": "emancipare",
+    "t": "mcq",
+    "q": "Care NU este o schimbare a vieții femeilor în anii 1920?",
+    "o": [
+     "tunsori scurte și haine lejere",
+     "independență financiară",
+     "interzicerea muncii femeilor în fabrici",
+     "implicarea în afaceri și politică"
+    ],
+    "a": 2,
+    "e": "Dimpotrivă: femeile au intrat tot mai mult în fabrici, birouri, afaceri și politică."
+   },
+   {
+    "id": "hf-5",
+    "at": "final",
+    "sec": "vot",
+    "t": "tf",
+    "q": "În Marea Britanie, din 1918, toate femeile au votat în aceleași condiții ca bărbații.",
+    "a": false,
+    "e": "Fals: în 1918 au votat doar femeile de peste 30 de ani (cu condiții); egalitatea cu bărbații a venit în 1928."
+   },
+   {
+    "id": "hf-6",
+    "at": "final",
+    "sec": "romania",
+    "t": "mcq",
+    "q": "Ziarul „Tribuna femeii”, apărut în 1930, publica articole despre:",
+    "o": [
+     "doar rețete de bucătărie",
+     "viața politică, modă, medicină, cultură, drepturi civile",
+     "doar sport",
+     "doar anunțuri de vânzare"
+    ],
+    "a": 1,
+    "e": "Era o publicație variată, care susținea și drepturile civile ale femeilor."
+   },
+   {
+    "id": "hf-7",
+    "at": "final",
+    "sec": "emancipare",
+    "t": "tf",
+    "q": "Aparatele electrocasnice le-au eliberat pe femei de o parte din muncile casnice, dându-le mai mult timp liber.",
+    "a": true,
+    "e": "Sursele din manual leagă direct electrocasnicele de timpul liber nou al femeilor."
+   }
+  ]
+ },
+ "recapitulare-u2": {
+  "title": "Recapitulare: Perioada interbelică, o lume în schimbare",
+  "subject": "Istorie",
+  "url": "istorie-7/recapitulare-u2.html",
+  "q": [
+   {
+    "id": "hr-m1",
+    "at": "axa",
+    "sec": "axa",
+    "t": "mcq",
+    "q": "Care este ordinea corectă?",
+    "o": [
+     "Marșul asupra Romei → Crahul bursei → Hitler cancelar",
+     "Crahul bursei → Marșul asupra Romei → Hitler cancelar",
+     "Hitler cancelar → Crahul bursei → Marșul asupra Romei"
+    ],
+    "a": 0,
+    "e": "1922 → 1929 → 1933."
+   },
+   {
+    "id": "hr-m2",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește personalitatea cu lecția în care ai întâlnit-o.",
+    "pairs": [
+     [
+      "Coco Chanel",
+      "moda femeii moderne"
+     ],
+     [
+      "Charlie Chaplin",
+      "cinematograful"
+     ],
+     [
+      "F. D. Roosevelt",
+      "New Deal"
+     ],
+     [
+      "Iosif Stalin",
+      "planul cincinal"
+     ]
+    ],
+    "e": "Chanel: stilul „garçon”; Chaplin: vagabondul și „Dictatorul”; Roosevelt: New Deal; Stalin: planurile cincinale."
+   },
+   {
+    "id": "hr-m3",
+    "at": "regimuri",
+    "sec": "regimuri",
+    "t": "tf",
+    "q": "Marea Britanie a fost în perioada interbelică un stat totalitar.",
+    "a": false,
+    "e": "Fals: Marea Britanie a rămas democrație (monarhie parlamentară)."
+   },
+   {
+    "id": "hr-m4",
+    "at": "testul",
+    "sec": "testul",
+    "t": "mcq",
+    "q": "Ordonează cronologic: A) primul film sonor; B) frații Lumière; C) „Dictatorul”. Ordinea corectă este:",
+    "o": [
+     "A, B, C",
+     "B, A, C",
+     "B, C, A"
+    ],
+    "a": 1,
+    "e": "Lumière 1895, film sonor 1927, „Dictatorul” 1940."
+   },
+   {
+    "id": "hr-1",
+    "at": "final",
+    "sec": "axa",
+    "t": "match",
+    "q": "Potrivește anul cu evenimentul.",
+    "pairs": [
+     [
+      "1917",
+      "bolșevicii preiau puterea în Rusia"
+     ],
+     [
+      "1922",
+      "Marșul asupra Romei"
+     ],
+     [
+      "1929",
+      "Crahul bursei din New York"
+     ],
+     [
+      "1933",
+      "aplicarea New Deal în SUA"
+     ]
+    ],
+    "e": "Anii de pe axa de la începutul unității."
+   },
+   {
+    "id": "hr-2",
+    "at": "final",
+    "sec": "regimuri",
+    "t": "mcq",
+    "q": "Ce stat a avut un regim totalitar fascist?",
+    "o": [
+     "Franța",
+     "Italia",
+     "SUA",
+     "Marea Britanie"
+    ],
+    "a": 1,
+    "e": "Italia lui Mussolini, din 1922."
+   },
+   {
+    "id": "hr-3",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Penicilina a fost descoperită de Alexander Fleming în anul 1928.",
+    "a": true,
+    "e": "Primul antibiotic, descoperit din întâmplare."
+   },
+   {
+    "id": "hr-4",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Criza economică din 1929–1933 a început:",
+    "o": [
+     "la bursa din New York",
+     "la Moscova",
+     "în Germania",
+     "la Londra"
+    ],
+    "a": 0,
+    "e": "Cu Crahul bursei din New York, 24 octombrie 1929."
+   },
+   {
+    "id": "hr-5",
+    "at": "final",
+    "sec": "regimuri",
+    "t": "tf",
+    "q": "România a fost democrație după Constituția din 1923, iar în 1938 a devenit regim autoritar.",
+    "a": true,
+    "e": "Carol al II-lea a impus constituția din februarie 1938."
+   },
+   {
+    "id": "hr-6",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Care termen se potrivește cu arhitectura din beton, sticlă și oțel?",
+    "o": [
+     "dadaism",
+     "suprarealism",
+     "funcționalism",
+     "colectivizare"
+    ],
+    "a": 2,
+    "e": "Funcționalismul: Bauhaus (Gropius), Le Corbusier."
+   },
+   {
+    "id": "hr-7",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Gestapo era poliția secretă din URSS.",
+    "a": false,
+    "e": "Fals: Gestapo era poliția secretă a Germaniei naziste; în URSS lagărele formau Gulagul."
+   }
+  ]
+ },
+ "sua": {
+  "title": "Studiu de caz: Un model democratic – SUA",
+  "subject": "Istorie",
+  "url": "istorie-7/sua.html",
+  "q": [
+   {
+    "id": "hu-m1",
+    "at": "constitutia",
+    "sec": "constitutia",
+    "t": "mcq",
+    "q": "Cine deține dreptul de veto asupra legilor votate de Congres?",
+    "o": [
+     "Curtea Supremă",
+     "Președintele",
+     "Senatul"
+    ],
+    "a": 1,
+    "e": "Președintele se poate opune legilor votate de Congres."
+   },
+   {
+    "id": "hu-m2",
+    "at": "constitutia",
+    "sec": "constitutia",
+    "t": "tf",
+    "q": "Judecătorii Curții Supreme a SUA sunt numiți pe viață de către președinte.",
+    "a": true,
+    "e": "Sunt 9 judecători numiți pe viață."
+   },
+   {
+    "id": "hu-m3",
+    "at": "republicanii",
+    "sec": "republicanii",
+    "t": "mcq",
+    "q": "Ce au refuzat republicanii în anii 1920?",
+    "o": [
+     "intervenția statului în economie",
+     "producția în serie",
+     "vânzarea de automobile"
+    ],
+    "a": 0,
+    "e": "Republicanii lăsau economia liberă și protejau produsele americane de concurența străină."
+   },
+   {
+    "id": "hu-m4",
+    "at": "newdeal",
+    "sec": "newdeal",
+    "t": "mcq",
+    "q": "Care măsură a făcut parte din New Deal?",
+    "o": [
+     "ajutoarele de șomaj și lucrările publice",
+     "desființarea sindicatelor",
+     "interzicerea alegerilor"
+    ],
+    "a": 0,
+    "e": "Statul a dat ajutoare de șomaj și a finanțat lucrări publice: șosele, case, școli, baraje."
+   },
+   {
+    "id": "hu-m5",
+    "at": "romania",
+    "sec": "romania",
+    "t": "tf",
+    "q": "După Constituția din 1923, România era o republică prezidențială, ca SUA.",
+    "a": false,
+    "e": "Fals: România era monarhie constituțională, cu un rege ca șef al statului."
+   },
+   {
+    "id": "hu-1",
+    "at": "final",
+    "sec": "constitutia",
+    "t": "match",
+    "q": "Potrivește puterea cu instituția care o deține în SUA.",
+    "pairs": [
+     [
+      "puterea executivă",
+      "Președintele"
+     ],
+     [
+      "puterea legislativă",
+      "Congresul"
+     ],
+     [
+      "puterea judecătorească",
+      "Curtea Supremă"
+     ]
+    ],
+    "e": "Separarea puterilor după Constituția din 1787."
+   },
+   {
+    "id": "hu-2",
+    "at": "final",
+    "sec": "constitutia",
+    "t": "mcq",
+    "q": "Președintele SUA era ales pentru un mandat de:",
+    "o": [
+     "2 ani",
+     "4 ani",
+     "6 ani",
+     "pe viață"
+    ],
+    "a": 1,
+    "e": "4 ani. Camera Reprezentanților: 2 ani; Senatul: 6 ani."
+   },
+   {
+    "id": "hu-3",
+    "at": "final",
+    "sec": "newdeal",
+    "t": "tf",
+    "q": "Franklin D. Roosevelt a fost singurul președinte al SUA ales pentru patru mandate.",
+    "a": true,
+    "e": "A condus din 1933 până la moartea sa, în 1945."
+   },
+   {
+    "id": "hu-4",
+    "at": "final",
+    "sec": "republicanii",
+    "t": "mcq",
+    "q": "Care era situația SUA în 1932–1933, la nivelul maxim al crizei?",
+    "o": [
+     "un sfert din populația activă era în șomaj",
+     "producția crescuse cu 40%",
+     "nu exista șomaj",
+     "venitul național se dublase"
+    ],
+    "a": 0,
+    "e": "Venitul național scăzuse la jumătate, iar șomajul afecta un sfert din populația activă."
+   },
+   {
+    "id": "hu-5",
+    "at": "final",
+    "sec": "newdeal",
+    "t": "mcq",
+    "q": "Prin New Deal, „motorul” economiei americane s-a mutat:",
+    "o": [
+     "de pe Wall Street la Washington",
+     "de la Washington pe Wall Street",
+     "din SUA în Europa",
+     "de la oraș la sat"
+    ],
+    "a": 0,
+    "e": "Statul (guvernul de la Washington) a început să conducă relansarea economiei, nu doar bursa."
+   },
+   {
+    "id": "hu-6",
+    "at": "final",
+    "sec": "constitutia",
+    "t": "tf",
+    "q": "Cele două partide care alternau la putere în SUA erau Partidul Republican și Partidul Democrat.",
+    "a": true,
+    "e": "Ca și astăzi."
+   },
+   {
+    "id": "hu-7",
+    "at": "final",
+    "sec": "newdeal",
+    "t": "mcq",
+    "q": "De ce a mărit guvernul Roosevelt impozitele pe veniturile mari?",
+    "o": [
+     "ca să plătească măsurile sociale (pensii, ajutoare)",
+     "ca să pedepsească fabricile",
+     "ca să oprească alegerile",
+     "ca să scadă salariile"
+    ],
+    "a": 0,
+    "e": "Măsurile sociale costau, iar banii veneau din impozitele celor mai bogați."
+   }
+  ]
+ },
+ "viata-cotidiana": {
+  "title": "Viața cotidiană în perioada interbelică",
+  "subject": "Istorie",
+  "url": "istorie-7/viata-cotidiana.html",
+  "q": [
+   {
+    "id": "hv-m1",
+    "at": "orase",
+    "sec": "orase",
+    "t": "mcq",
+    "q": "Care dintre următoarele a apărut în orașele interbelice?",
+    "o": [
+     "castele cu ziduri de apărare",
+     "zgârie-nori pentru birouri și locuințe",
+     "televiziunea prin cablu"
+    ],
+    "a": 1,
+    "e": "Zgârie-norii s-au înmulțit în anii 1920–1930, mai ales în New York (Empire State Building, 1931)."
+   },
+   {
+    "id": "hv-m2",
+    "at": "orase",
+    "sec": "orase",
+    "t": "tf",
+    "q": "Lumea rurală a fost la fel de deschisă la progres și la societatea de consum ca orașele.",
+    "a": false,
+    "e": "Fals: lumea rurală a fost mai puțin deschisă la noutăți și și-a păstrat modul de viață tradițional."
+   },
+   {
+    "id": "hv-m3",
+    "at": "inventii",
+    "sec": "inventii",
+    "t": "mcq",
+    "q": "Ce au câștigat oamenii datorită aparatelor electrocasnice?",
+    "o": [
+     "mai mult timp liber",
+     "salarii mai mici",
+     "mai multe zile de lucru"
+    ],
+    "a": 0,
+    "e": "Electrocasnicele au preluat treburi grele din gospodărie; timpul economisit a mers spre divertisment."
+   },
+   {
+    "id": "hv-m4",
+    "at": "distractie",
+    "sec": "distractie",
+    "t": "mcq",
+    "q": "Unde s-a jucat primul Campionat Mondial de Fotbal, în 1930?",
+    "o": [
+     "în România",
+     "în Uruguay",
+     "în Anglia"
+    ],
+    "a": 1,
+    "e": "În Uruguay, care a și câștigat. România a învins Peru cu 3–1 și a pierdut cu Uruguay."
+   },
+   {
+    "id": "hv-m5",
+    "at": "sanatate",
+    "sec": "sanatate",
+    "t": "mcq",
+    "q": "Cine a descoperit penicilina, în 1928?",
+    "o": [
+     "Albert Einstein",
+     "Alexander Fleming",
+     "Henry Ford"
+    ],
+    "a": 1,
+    "e": "Bacteriologul scoțian Alexander Fleming, observând din întâmplare un mucegai care omora bacteriile."
+   },
+   {
+    "id": "hv-m6",
+    "at": "cultura",
+    "sec": "cultura",
+    "t": "match",
+    "q": "Potrivește curentul cu domeniul sau ideea lui.",
+    "pairs": [
+     [
+      "dadaism",
+      "Tristan Tzara, împotriva regulilor artei"
+     ],
+     [
+      "suprarealism",
+      "explorarea subconștientului"
+     ],
+     [
+      "funcționalism",
+      "arhitectură din beton, sticlă și oțel"
+     ]
+    ],
+    "e": "Dadaism: Tzara; suprarealism: Breton, Dalí; funcționalism: Gropius, Le Corbusier."
+   },
+   {
+    "id": "hv-1",
+    "at": "final",
+    "sec": "cultura",
+    "t": "mcq",
+    "q": "Unul dintre fondatorii dadaismului, născut la Moinești, a fost:",
+    "o": [
+     "Salvador Dalí",
+     "André Breton",
+     "Tristan Tzara",
+     "Le Corbusier"
+    ],
+    "a": 2,
+    "e": "Tristan Tzara (1896–1963). Dalí și Breton sunt suprarealiști, iar Le Corbusier e arhitect funcționalist."
+   },
+   {
+    "id": "hv-2",
+    "at": "final",
+    "sec": "inventii",
+    "t": "tf",
+    "q": "Prima emisiune a postului Radio România a avut loc în anul 1928.",
+    "a": true,
+    "e": "Pe 1 noiembrie 1928; de atunci, 1 noiembrie e Ziua Radioului."
+   },
+   {
+    "id": "hv-3",
+    "at": "final",
+    "sec": "sanatate",
+    "t": "match",
+    "q": "Potrivește personalitatea cu realizarea ei.",
+    "pairs": [
+     [
+      "Albert Einstein",
+      "teoria relativității"
+     ],
+     [
+      "Alexander Fleming",
+      "penicilina"
+     ],
+     [
+      "Salvador Dalí",
+      "suprarealismul"
+     ],
+     [
+      "Tristan Tzara",
+      "dadaismul"
+     ]
+    ],
+    "e": "Exact ca în testul de evaluare din manual: Einstein–relativitatea, Fleming–penicilina, Dalí–suprarealismul, Tzara–dadaismul."
+   },
+   {
+    "id": "hv-4",
+    "at": "final",
+    "sec": "cultura",
+    "t": "mcq",
+    "q": "Care este cel mai important mijloc de răspândire a culturii de masă în perioada interbelică, după sursa din manual?",
+    "o": [
+     "cinematograful",
+     "teatrul de operă",
+     "scrisorile",
+     "televiziunea"
+    ],
+    "a": 0,
+    "e": "Radioul și discurile erau foarte populare, dar cinematograful era cel mai important mijloc de răspândire a culturii de masă."
+   },
+   {
+    "id": "hv-5",
+    "at": "final",
+    "sec": "orase",
+    "t": "tf",
+    "q": "Nivelul de trai al clasei de mijloc a crescut, datorită salariilor mai mari și creditelor oferite de bănci.",
+    "a": true,
+    "e": "Băncile ofereau credite pentru locuințe, automobile, electrocasnice și mobilă."
+   },
+   {
+    "id": "hv-6",
+    "at": "final",
+    "sec": "inventii",
+    "t": "mcq",
+    "q": "Care obiect NU se găsea într-o casă din 1930?",
+    "o": [
+     "aparatul de radio",
+     "frigiderul electric",
+     "cuptorul cu microunde",
+     "fierul de călcat electric"
+    ],
+    "a": 2,
+    "e": "Cuptorul cu microunde a fost inventat după al Doilea Război Mondial."
+   },
+   {
+    "id": "hv-7",
+    "at": "final",
+    "sec": "cultura",
+    "t": "tf",
+    "q": "Funcționalismul a fost un curent artistic din muzică.",
+    "a": false,
+    "e": "Fals: funcționalismul este un curent din arhitectură (Bauhaus, Le Corbusier)."
+   },
+   {
+    "id": "hv-8",
+    "at": "final",
+    "sec": "inventii",
+    "t": "mcq",
+    "q": "Ce a făcut automobilul mai ieftin în anii 1920?",
+    "o": [
+     "producția în serie, pe bandă rulantă",
+     "interzicerea benzinei",
+     "importul din Japonia",
+     "folosirea cailor"
+    ],
+    "a": 0,
+    "e": "Firma Ford a produs automobile în serie, pe bandă rulantă, ceea ce a scăzut mult prețul."
+   }
+  ]
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}];

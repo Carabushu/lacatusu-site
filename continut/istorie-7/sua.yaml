@@ -1,0 +1,143 @@
+slug: sua
+titlu: "Studiu de caz: Un model democratic – SUA"
+eticheta: "Istorie · Unitatea 2 · Lecția 6 din 7 (studiu de caz)"
+intrebare: "Cum a trecut SUA prin cea mai grea criză fără să renunțe la democrație?"
+intro: "În timp ce în Europa apăreau dictatori, Statele Unite au rămas o democrație. Afli cum era împărțită puterea în SUA, ce au făcut republicanii în anii 1920 și cum a schimbat **New Deal**-ul lui Roosevelt rolul statului."
+durata: cam 25 de minute
+descriere: "SUA în perioada interbelică, studiu de caz pentru clasa a VII-a: Constituția din 1787, separarea puterilor, președintele, Congresul, Curtea Supremă, guvernarea republicană, criza din 1929, Roosevelt și New Deal."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O clădire cu cupolă și coloane, ca un Capitoliu, cu trei stâlpi mari în față: legislativ, executiv, judecătoresc">
+  <g fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="3">
+  <path d="M140 150 Q200 70 260 150Z"/>
+  <rect x="190" y="70" width="20" height="20"/>
+  <path d="M60 175 L200 150 L340 175Z"/>
+  <rect x="70" y="178" width="260" height="14"/>
+  <rect x="55" y="330" width="290" height="18"/>
+  </g>
+  <g fill="#fff"><rect x="95" y="196" width="34" height="130"/><rect x="183" y="196" width="34" height="130"/><rect x="271" y="196" width="34" height="130"/></g>
+  <g fill="#7a4410" font-size="13" font-family="Georgia,serif" font-weight="700" text-anchor="middle">
+  <text x="112" y="265" transform="rotate(-90 112 265)">LEGISLATIV</text><text x="200" y="265" transform="rotate(-90 200 265)">EXECUTIV</text><text x="288" y="265" transform="rotate(-90 288 265)">JUDECĂTORESC</text>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Congresul SUA votează o lege, dar președintelui nu-i place. Ce poate face președintele?"
+  variante: "a) să dizolve Congresul · b) să se opună legii prin drept de veto · c) nimic, legea intră automat în vigoare"
+  raspuns: |
+    **b) dreptul de veto.** Președintele poate respinge o lege votată de Congres. Dar nici el nu poate face orice: nu poate dizolva Congresul, iar Curtea Supremă poate judeca dacă legile respectă Constituția. Asta e **separarea puterilor**: fiecare putere o controlează pe cealaltă.
+sectiuni:
+- id: constitutia
+  titlu: "Democrația americană: cine are puterea?"
+  toc: Organizarea
+  md: |
+    Organizarea politică a SUA se baza pe **Constituția din 1787**, valabilă și azi. Statul era o **republică federală prezidențială**: mai multe state unite, conduse de un **președinte** ales. Puterea era împărțită între trei instituții relativ independente:
+
+    :::cards
+    **Puterea executivă: Președintele** ales o dată la **4 ani**, deține toată puterea executivă, nu poate fi demis de Congres pentru politica lui și are **drept de veto** asupra legilor.
+    **Puterea legislativă: Congresul** două camere alese: **Senatul** și **Camera Reprezentanților**. Votează legile.
+    **Puterea judecătorească: Curtea Supremă** **9 judecători** numiți **pe viață** de președinte.
+    :::
+
+    Din **1920**, când au primit drept de vot și femeile, președintele și Congresul erau aleși prin **vot universal**. La putere alternau două partide: **Partidul Republican** și **Partidul Democrat**.
+
+    [[lab puteri]]
+
+    :::test
+    **Schema din manual:** Senatul are 100 de membri aleși pe 6 ani, Camera Reprezentanților 453 de membri aleși pe 2 ani; votul era universal din 1920.
+    ---
+    **În perioada interbelică**, Senatul avea **96** de membri (2 din fiecare din cele 48 de state); 100 sunt abia din 1959. Camera Reprezentanților are **435** de membri din 1913 (453 e o greșeală de tipar). Iar „vot universal” era mai mult pe hârtie: în statele din sud, majoritatea **afro-americanilor** erau împiedicați să voteze, prin taxe și teste nedrepte, până în anii 1960.
+    :::
+- id: republicanii
+  titlu: "Republicanii și „revenirea la normalitate” (1921–1933)"
+  toc: Republicanii
+  md: |
+    În anii 1920, **republicanii** (președinții Harding, Coolidge, Hoover) au făcut opusul democraților și al președintelui **Woodrow Wilson**:
+
+    :::chain
+    - Au **refuzat intervenția statului în economie**.
+    - Au **protejat** economia americană de concurența europeană și japoneză.
+    - Au protejat muncitorii americani: salarii mai mari, sindicate încurajate, **imigrație limitată**.
+    - Au încurajat **producția și consumul de masă**: fabricare în serie, standardizare, mașini, **lucru pe bandă**.
+    :::
+
+    Prosperitatea a fost oprită brusc de **criza de supraproducție din 1929**. În **1932–1933**, venitul național ajunsese la jumătate din cel din 1929, producția scăzuse în medie cu 40%, iar **un sfert** din populația activă era în **șomaj**.
+- id: newdeal
+  titlu: "Roosevelt și New Deal"
+  toc: New Deal
+  md: |
+    <figure style="float:right;max-width:190px;margin:0 0 10px 16px"><img src="../img/roosevelt-1933.webp" alt="Portret al președintelui Franklin D. Roosevelt" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>Franklin D. Roosevelt, 1933. Foto: Elias Goldensky, domeniu public, <a href="https://commons.wikimedia.org/wiki/File:FDR_in_1933.jpg">Wikimedia Commons</a>.</figcaption></figure>
+
+    Republicanii n-au găsit soluții și au pierdut alegerile din **1932**. Democratul **Franklin Delano Roosevelt** a devenit președinte (1933–1945). Prin programul de reforme **New Deal**, statul s-a implicat în **relansarea economiei** și în **echilibrul social**:
+
+    :::cards
+    **Ajutoare de șomaj** pentru cei rămași fără lucru.
+    **Lucrări publice** tabere de muncă pentru tineri, șosele, căi ferate, case, școli, baraje (pe râul Tennessee, din 1933).
+    **Asigurări sociale** (1935) pensii pentru bătrânețe, asigurări de șomaj, drepturi pentru sindicate.
+    **Impozite mai mari** pe veniturile foarte mari, ca să fie bani pentru măsurile sociale.
+    :::
+
+    Statul intra acum în domenii rezervate până atunci inițiativei private. „Motorul” economiei americane s-a mutat de pe **Wall Street** (bursa) la **Washington** (guvernul). Așa a apărut **statul bunăstării sociale**.
+
+    **Roosevelt** (1882–1945), avocat, fost guvernator al statului New York, a fost singurul președinte american ales de **patru ori**. Le explica americanilor politica lui la radio, în „**taifasurile la gura sobei**”. A pregătit și înființarea **ONU**, dar a murit în aprilie 1945, cu puțin înainte.
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Explică legătura dintre măsurile sociale și cele fiscale (impozitele) luate de guvernul american în 1935.
+
+    **Rezolvare:** Măsurile sociale (pensii, asigurări de șomaj, asistență medicală) **costă bani**. Guvernul i-a luat prin **impozite mai mari pe veniturile mari**. Deci: cei mai bogați plăteau mai mult, iar banii mergeau la cei aflați în nevoie. Așa se reduc diferențele dintre bogați și săraci.
+    :::
+- id: romania
+  titlu: "SUA și România: două democrații diferite"
+  toc: În România
+  md: |
+    | | SUA | România (Constituția din 1923) |
+    |---|---|---|
+    | **Forma de stat** | republică federală prezidențială | **monarhie constituțională** |
+    | **Șeful statului** | președintele, ales la 4 ani | **regele**, ereditar |
+    | **Legislativul** | Congresul (Senat + Camera Reprezentanților) | regele și **Parlamentul** (Adunarea Deputaților + Senat) |
+    | **Executivul** | președintele și guvernul lui | regele, prin **guvernul** condus de un prim-ministru |
+
+    :::ro Un alt fel de democrație
+    Și Constituția României din **1923** se baza pe **separarea puterilor** și garanta drepturi și libertăți. Diferența e că șeful statului era un **rege**, nu un președinte ales. Această constituție a funcționat până în **1938**, când Carol al II-lea a impus un regim autoritar.
+    :::
+pe_scurt:
+- "SUA: **Constituția din 1787**, **republică federală prezidențială**, cu **separarea puterilor**."
+- "**Președintele** (executiv): ales la 4 ani, drept de **veto**, nu poate fi demis de Congres. **Congresul** (legislativ): Senat + Camera Reprezentanților. **Curtea Supremă** (judecătoresc): 9 judecători numiți pe viață."
+- "Din **1920** votează și femeile: vot universal. Două partide: **Republican** și **Democrat**."
+- "**Republicanii** (1921–1933): fără intervenția statului în economie, protecționism, imigrație limitată, producție în serie."
+- "Criza din 1929: în 1932–1933 un sfert din populația activă era în șomaj."
+- "**F. D. Roosevelt** (1933–1945, ales de 4 ori) și **New Deal**: statul intervine în economie, ajutoare de șomaj, lucrări publice, asigurări sociale."
+greseli:
+- ["Președintele SUA era ales pe viață.", "Președintele SUA era ales o dată la 4 ani; pe viață erau numiți judecătorii Curții Supreme."]
+- ["Congresul îl putea demite pe președinte oricând nu-i plăcea politica lui.", "Președintele nu putea fi demis de Congres pentru politica lui; avea în schimb drept de veto asupra legilor."]
+- ["New Deal a fost programul republicanilor.", "New Deal a fost programul democratului Roosevelt (din 1933); republicanii refuzau intervenția statului în economie."]
+- ["Curtea Supremă deținea puterea legislativă.", "Curtea Supremă deținea puterea judecătorească; legislativul era Congresul."]
+glosar:
+- [republică federală, "stat format din mai multe state unite, condus de un președinte ales"]
+- [separarea puterilor, "împărțirea puterii între legislativ, executiv și judecătoresc, care se controlează reciproc"]
+- [drept de veto, "dreptul de a te opune unei decizii (aici: unei legi votate de Congres)"]
+- [Congres, "parlamentul SUA: Senatul și Camera Reprezentanților"]
+- [protecționism, "politica de a proteja produsele proprii de concurența străină (taxe vamale mari)"]
+- [statul bunăstării sociale, "stat care ajută cetățenii prin pensii, ajutoare de șomaj, sănătate, educație"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 2, studiul de caz „Un model democratic – SUA”."
+- "[The 1911 House Reapportionment](https://history.house.gov/Historical-Highlights/1901-1950/The-1911-House-reapportionment/) (U.S. House of Representatives, History): Camera are 435 de membri din 1913."
+- "[United States Senate](https://en.wikipedia.org/wiki/United_States_Senate) (Wikipedia): 2 senatori pe stat; 48 de state până în 1959, deci 96 de senatori în perioada interbelică."
+- "[Voting Rights Act of 1965](https://www.britannica.com/event/Voting-Rights-Act) (Britannica): cum erau împiedicați afro-americanii să voteze înainte de 1965."
+- "[Franklin D. Roosevelt](https://www.britannica.com/biography/Franklin-D-Roosevelt) (Britannica): ales de patru ori, „fireside chats”, mort în aprilie 1945."
+- "[Social Security Act (1935)](https://www.ssa.gov/history/35act.html) (Social Security Administration): asigurările sociale din august 1935."
+- "[1923 Constitution of Romania](https://en.wikipedia.org/wiki/1923_Constitution_of_Romania) (Wikipedia): monarhie constituțională, separarea puterilor."
+linkuri_subsol:
+- [democratie-totalitarism.html, "Lecția anterioară: Cetățean și stat în democrație și în totalitarism"]
+- [comunism-nazism.html, "Lecția următoare: Comunismul. Nazismul"]
+intrebari:
+- {id: "hu-m1", at: constitutia, sec: constitutia, t: mcq, q: "Cine deține dreptul de veto asupra legilor votate de Congres?", o: ["Curtea Supremă", "Președintele", "Senatul"], a: 1, e: "Președintele se poate opune legilor votate de Congres."}
+- {id: "hu-m2", at: constitutia, sec: constitutia, t: tf, q: "Judecătorii Curții Supreme a SUA sunt numiți pe viață de către președinte.", a: true, e: "Sunt 9 judecători numiți pe viață."}
+- {id: "hu-m3", at: republicanii, sec: republicanii, t: mcq, q: "Ce au refuzat republicanii în anii 1920?", o: ["intervenția statului în economie", "producția în serie", "vânzarea de automobile"], a: 0, e: "Republicanii lăsau economia liberă și protejau produsele americane de concurența străină."}
+- {id: "hu-m4", at: newdeal, sec: newdeal, t: mcq, q: "Care măsură a făcut parte din New Deal?", o: ["ajutoarele de șomaj și lucrările publice", "desființarea sindicatelor", "interzicerea alegerilor"], a: 0, e: "Statul a dat ajutoare de șomaj și a finanțat lucrări publice: șosele, case, școli, baraje."}
+- {id: "hu-m5", at: romania, sec: romania, t: tf, q: "După Constituția din 1923, România era o republică prezidențială, ca SUA.", a: false, e: "Fals: România era monarhie constituțională, cu un rege ca șef al statului."}
+- {id: "hu-1", at: final, sec: constitutia, t: match, q: "Potrivește puterea cu instituția care o deține în SUA.", pairs: [["puterea executivă", "Președintele"], ["puterea legislativă", "Congresul"], ["puterea judecătorească", "Curtea Supremă"]], e: "Separarea puterilor după Constituția din 1787."}
+- {id: "hu-2", at: final, sec: constitutia, t: mcq, q: "Președintele SUA era ales pentru un mandat de:", o: ["2 ani", "4 ani", "6 ani", "pe viață"], a: 1, e: "4 ani. Camera Reprezentanților: 2 ani; Senatul: 6 ani."}
+- {id: "hu-3", at: final, sec: newdeal, t: tf, q: "Franklin D. Roosevelt a fost singurul președinte al SUA ales pentru patru mandate.", a: true, e: "A condus din 1933 până la moartea sa, în 1945."}
+- {id: "hu-4", at: final, sec: republicanii, t: mcq, q: "Care era situația SUA în 1932–1933, la nivelul maxim al crizei?", o: ["un sfert din populația activă era în șomaj", "producția crescuse cu 40%", "nu exista șomaj", "venitul național se dublase"], a: 0, e: "Venitul național scăzuse la jumătate, iar șomajul afecta un sfert din populația activă."}
+- {id: "hu-5", at: final, sec: newdeal, t: mcq, q: "Prin New Deal, „motorul” economiei americane s-a mutat:", o: ["de pe Wall Street la Washington", "de la Washington pe Wall Street", "din SUA în Europa", "de la oraș la sat"], a: 0, e: "Statul (guvernul de la Washington) a început să conducă relansarea economiei, nu doar bursa."}
+- {id: "hu-6", at: final, sec: constitutia, t: tf, q: "Cele două partide care alternau la putere în SUA erau Partidul Republican și Partidul Democrat.", a: true, e: "Ca și astăzi."}
+- {id: "hu-7", at: final, sec: newdeal, t: mcq, q: "De ce a mărit guvernul Roosevelt impozitele pe veniturile mari?", o: ["ca să plătească măsurile sociale (pensii, ajutoare)", "ca să pedepsească fabricile", "ca să oprească alegerile", "ca să scadă salariile"], a: 0, e: "Măsurile sociale costau, iar banii veneau din impozitele celor mai bogați."}

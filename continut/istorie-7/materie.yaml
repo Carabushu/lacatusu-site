@@ -1,0 +1,15 @@
+nume: Istorie
+clasa: 7
+clasa_text: a VII-a
+clasa_css: ist
+culoare: "#7a4410"
+profesor: istorie
+azi: Ce știu istoricii azi
+descriere: Lumea de la 1900 până după al Doilea Război Mondial, cu oamenii ei, invențiile, crizele și regimurile politice.
+manual: E:\AI_Work\Manuale_Alternative\Input\Istorie_7 (pe calculatorul lui Ciprian)
+unitati:
+  - titlu: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea
+  - titlu: "Perioada interbelică: o lume în schimbare"
+    lectii: [viata-cotidiana, femeia, cinematograful, crize-economice, democratie-totalitarism, sua, comunism-nazism, recapitulare-u2]
+  - titlu: Lumea în război
+  - titlu: Lumea postbelică

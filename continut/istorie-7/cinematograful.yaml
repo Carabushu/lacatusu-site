@@ -1,0 +1,126 @@
+slug: cinematograful
+titlu: "Studiu de caz: Cinematograful – artă și industrie"
+eticheta: "Istorie · Unitatea 2 · Lecția 3 din 7 (studiu de caz)"
+intrebare: "Cum era să mergi la un film în care nimeni nu vorbea?"
+intro: "Primele filme erau mute, iar în sală cânta un pianist. Afli cum s-a născut cinematograful, cum filmul sonor l-a transformat într-o industrie, de ce Hollywoodul a cucerit lumea și cum au folosit dictatorii filmul pentru propagandă."
+durata: cam 20 de minute
+descriere: "Cinematograful în perioada interbelică, studiu de caz pentru clasa a VII-a: frații Lumière, filmul mut și filmul sonor, Hollywood, Charlie Chaplin, Greta Garbo, propaganda prin film, filmul românesc."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un proiector de film vechi cu două role, din care pleacă un fascicul de lumină spre un ecran">
+  <g fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="3">
+  <circle cx="110" cy="150" r="48"/><circle cx="210" cy="150" r="48"/>
+  <rect x="80" y="210" width="160" height="80" rx="10"/>
+  <path d="M240 235 L275 225 L275 275 L240 265Z"/>
+  </g>
+  <g fill="#fff"><circle cx="110" cy="150" r="9"/><circle cx="210" cy="150" r="9"/></g>
+  <g stroke="#fff" stroke-width="3"><path d="M110 105 L110 195 M65 150 L155 150 M210 105 L210 195 M165 150 L255 150"/></g>
+  <path d="M275 225 L390 160 L390 340 L275 275Z" fill="#ffd166" opacity=".45"/>
+  <rect x="120" y="300" width="20" height="60" fill="#fff"/><rect x="180" y="300" width="20" height="60" fill="#fff"/>
+  </svg>
+ghiceste:
+  intrebare: "Înainte de Primul Război Mondial, peste 90% dintre filme se făceau într-un singur loc. Unde?"
+  variante: "a) la Hollywood, în SUA · b) în Europa · c) în Japonia"
+  raspuns: |
+    **b) în Europa**. Cinematograful s-a născut în Franța. Abia în timpul războiului și după el, centrul filmului s-a mutat în **SUA**, la Hollywood, care în anii 1920 ajunsese să facă peste 80% din filmele lumii (după manual). Afli mai jos de ce.
+sectiuni:
+- id: nastere
+  titlu: "De la Lumière la filmul mut"
+  toc: Filmul mut
+  md: |
+    Cinematograful s-a născut în **Franța**, în **1895**, datorită invenției **fraților Lumière**. La început, filmul era **mut**: nu avea sunet, doar din când în când apăreau pe ecran **inscripții** cu replicile sau explicațiile. Ca să creeze atmosferă, în sală cânta o **orchestră** sau un **pianist**.
+
+    Înainte de Primul Război Mondial, peste 90% dintre filme erau produse în **Europa**. Războiul i-a făcut pe mulți artiști și cineaști europeni să plece în **SUA**, iar cinematografia europeană a avut greutăți și după război. Așa s-a mutat **centrul cinematografiei** pe continentul american.
+- id: sonor
+  titlu: "Filmul sonor și „uzina de vise” de la Hollywood"
+  toc: Filmul sonor
+  md: |
+    În **1927**, filmul **„Cântărețul de jazz”** a adus replici și cântece sincronizate cu imaginea: a început epoca **filmului sonor** (vorbit). Publicul l-a iubit imediat, iar cinematograful s-a transformat într-o adevărată **industrie**.
+
+    :::chain
+    - Oamenii de afaceri au văzut în film o nouă sursă de **profit**.
+    - Au investit în **studiouri** cu aparatură performantă.
+    - Au angajat scenariști, regizori și actori celebri.
+    - Filmele au atras tot mai mult public, deci și mai mulți bani.
+    :::
+
+    Studiourile de la **Hollywood** au devenit o „**uzină de vise**”. Au apărut multe **genuri**: comedii, melodrame, filme de aventuri, desene animate. Filmul de **divertisment** a câștigat teren în fața filmului de artă, pentru că era mai ieftin de făcut și plăcea publicului.
+
+    [[lab axa]]
+
+    :::test
+    **Manualul:** „1928: Disney a lansat prima animație.”
+    ---
+    În 1928 Disney a lansat **„Steamboat Willie”**, desenul animat cu **Mickey Mouse** care a avut sunet sincronizat și a avut un succes uriaș. Desene animate existau însă de mai bine de 20 de ani (de exemplu, francezul Émile Cohl, în 1908). La test scrii ce cere manualul, dar acum știi și că Disney n-a inventat animația.
+    :::
+- id: vedete
+  titlu: "Vedetele: Chaplin și Garbo"
+  toc: Vedetele
+  md: |
+    [[fig chaplin.webp | Portret al lui Charlie Chaplin, fără costumul de vagabond | Charlie Chaplin în 1921. Foto: Strauss-Peyton Studio, domeniu public, prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Charlie_Chaplin_portrait.jpg).]]
+
+    **Charlie Chaplin** (1889–1977) a fost cel mai cunoscut actor al filmului mut. Personajul lui, **vagabondul** cu melon, baston și pantofi prea mari, era în același timp sărac și elegant, ca un gentleman. A fost singurul mare actor al filmului mut care a rămas la fel de iubit și după apariția filmului sonor. Primul lui film cu adevărat vorbit a fost **„Dictatorul”** (realizat din 1938, lansat în **1940**), în care îl ridiculizează pe Hitler.
+
+    Actrița suedeză **Greta Garbo** a jucat în **melodrame** (filme triste, cu povești de dragoste) de mare succes.
+- id: propaganda
+  titlu: "Filmul folosit pentru propagandă"
+  toc: Propaganda
+  md: |
+    Pentru că filmul ajungea la milioane de oameni și îi emoționa puternic, a fost folosit și **în scopuri politice**. **Regimurile totalitare** din Europa interbelică (comunist, fascist, nazist) au făcut filme de **propagandă** ca să-și impună și să-și păstreze autoritatea.
+
+    **Lenin** considera filmul cea mai importantă artă, pentru că e ușor de înțeles, popular, face orice poveste credibilă și stârnește **emoții**. În 1925, filmul sovietic **„Crucișătorul Potemkin”** a prezentat revolta marinarilor ruși din 1905 în favoarea regimului comunist. Crucișătorul răsculat ajunsese atunci în portul **Constanța**, unde marinarii au predat nava autorităților române.
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Precizează, pe baza afirmației lui Lenin, două motive pentru care filmul e potrivit pentru propagandă.
+
+    **Rezolvare:** Cauți în sursă însușirile filmului și le copiezi pe scurt: (1) este **foarte accesibil și popular**; (2) **face orice poveste credibilă** (sau: **stârnește emoții**). Două motive, două propoziții scurte.
+    :::
+- id: romania
+  titlu: "Filmul românesc"
+  toc: În România
+  md: |
+    Și în România s-au făcut filme încă dinainte de Primul Război Mondial, dar cinematografia românească a avut mereu aceeași problemă: **lipsa banilor**. Producătorul **Grigore Brezeanu** scria în 1913 că visul lui, o casă mare de filme, e imposibil fără capital. În 1930, scriitorul **Liviu Rebreanu** se plângea de același lucru, dar credea în talentul românesc.
+
+    :::ro Primul lungmetraj românesc important
+    **„Independența României”**, despre Războiul de Independență din 1877–1878, a avut premiera în **septembrie 1912**, la București. L-a regizat **Aristide Demetriade**, iar producător a fost Grigore Brezeanu. Imaginea de pe prima pagină a unității din manual vine din alt film mut românesc, **„Iancu Jianu”** (1928), regizat de Horia Igiroșanu.
+    :::
+pe_scurt:
+- "Cinematograful a fost inventat de **frații Lumière** (Franța, **1895**). La început filmul era **mut**, cu inscripții și muzică live în sală."
+- "Înainte de 1914, peste 90% din filme erau europene; după război, centrul s-a mutat în **SUA (Hollywood)**."
+- "**Filmul sonor** („Cântărețul de jazz”, **1927**) a transformat cinematograful într-o **industrie**: studiouri, investiții, profit, vedete."
+- "Vedete: **Charlie Chaplin** (vagabondul; „Dictatorul”, 1940), **Greta Garbo** (melodrame). Filmul de divertisment a câștigat în fața filmului de artă."
+- "Regimurile **totalitare** au folosit filmul pentru **propagandă** (ex.: „Crucișătorul Potemkin”, 1925)."
+- "Filmul românesc avea talent, dar **lipsă de bani** (Brezeanu 1913, Rebreanu 1930)."
+greseli:
+- ["Cinematograful a fost inventat la Hollywood.", "A fost inventat în Franța, în 1895, de frații Lumière; Hollywoodul a devenit centrul filmului abia după Primul Război Mondial."]
+- ["Primul film sonor a fost „Dictatorul” lui Chaplin.", "Primul film sonor a fost „Cântărețul de jazz” (1927); „Dictatorul” (1940) a fost primul film vorbit al lui Chaplin."]
+- ["Filmul de artă a câștigat publicul în fața filmului de divertisment.", "Invers: filmul de divertisment a câștigat teren, fiind mai ieftin și pe gustul publicului."]
+- ["Filmele mute nu aveau deloc sunet în sală.", "Filmul nu avea sunet înregistrat, dar în sală cântau adesea un pianist sau o orchestră."]
+glosar:
+- [film mut, "film fără sunet înregistrat; replicile apăreau scrise pe ecran"]
+- [film sonor, "film cu sunet (voci, muzică) sincronizat cu imaginea; primul: 1927"]
+- [Hollywood, "cartierul din Los Angeles (SUA) unde s-au strâns marile studiouri de film"]
+- [propagandă, "răspândirea unor idei, adesea mincinoase sau exagerate, ca să controlezi ce crede lumea"]
+- [melodramă, "film sau piesă cu întâmplări triste și emoții puternice"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 2, studiul de caz „Cinematograful – artă și industrie”."
+- "[Steamboat Willie](https://en.wikipedia.org/wiki/Steamboat_Willie) (Wikipedia): desenul animat Disney din 1928 cu sunet sincronizat; animația exista dinainte."
+- "[Fantasmagorie (1908)](https://en.wikipedia.org/wiki/Fantasmagorie_(1908_film)) (Wikipedia): desenul animat al lui Émile Cohl, 1908."
+- "[The Jazz Singer](https://en.wikipedia.org/wiki/The_Jazz_Singer) (Wikipedia): primul lungmetraj cu dialog sincronizat, 1927."
+- "[Independența României (film)](https://en.wikipedia.org/wiki/Independen%C8%9Ba_Rom%C3%A2niei) (Wikipedia): premiera în septembrie 1912, regia Aristide Demetriade, producător Grigore Brezeanu."
+- "[The Great Dictator](https://en.wikipedia.org/wiki/The_Great_Dictator) (Wikipedia): filmul lui Chaplin, lansat în 1940, primul lui film cu dialog."
+linkuri_subsol:
+- [femeia.html, "Lecția anterioară: Femeia în viața publică"]
+- [crize-economice.html, "Lecția următoare: Crize economice"]
+intrebari:
+- {id: "hc-m1", at: nastere, sec: nastere, t: mcq, q: "Cine a inventat cinematograful, în 1895?", o: ["frații Lumière", "Walt Disney", "Charlie Chaplin"], a: 0, e: "Frații Lumière, în Franța."}
+- {id: "hc-m2", at: sonor, sec: sonor, t: tf, q: "Apariția filmului sonor a transformat cinematograful într-o adevărată industrie.", a: true, e: "Oamenii de afaceri au investit în studiouri, scenariști, regizori și actori, pentru profit."}
+- {id: "hc-m3", at: vedete, sec: vedete, t: mcq, q: "Care a fost primul film în care Charlie Chaplin a vorbit cu adevărat?", o: ["Cântărețul de jazz", "Dictatorul", "Crucișătorul Potemkin"], a: 1, e: "„Dictatorul”, lansat în 1940, în care îl ridiculizează pe Hitler."}
+- {id: "hc-m4", at: propaganda, sec: propaganda, t: mcq, q: "De ce au folosit regimurile totalitare filmul pentru propagandă?", o: ["pentru că era ieftin de interzis", "pentru că avea o mare putere de influență asupra populației", "pentru că filmele nu aveau sunet"], a: 1, e: "Filmul era popular, ușor de înțeles și stârnea emoții puternice."}
+- {id: "hc-m5", at: romania, sec: romania, t: tf, q: "Problema principală a cinematografiei românești interbelice a fost lipsa capitalului (a banilor).", a: true, e: "Atât Brezeanu (1913), cât și Rebreanu (1930) se plângeau de lipsa mijloacelor materiale."}
+- {id: "hc-1", at: final, sec: sonor, t: mcq, q: "Primul film sonor a fost:", o: ["Dictatorul", "Cântărețul de jazz", "Iancu Jianu", "Independența României"], a: 1, e: "„Cântărețul de jazz”, 1927."}
+- {id: "hc-2", at: final, sec: nastere, t: tf, q: "Înainte de Primul Război Mondial, majoritatea filmelor erau produse în SUA.", a: false, e: "Fals: peste 90% erau produse în Europa; centrul s-a mutat în SUA în timpul războiului și după el."}
+- {id: "hc-3", at: final, sec: sonor, t: match, q: "Potrivește anul cu evenimentul.", pairs: [["1895", "frații Lumière inventează cinematograful"], ["1927", "primul film sonor"], ["1928", "Disney lansează Mickey Mouse sonor"], ["1940", "este lansat „Dictatorul”"]], e: "Anii din cronologia manualului (1928 = Steamboat Willie)."}
+- {id: "hc-4", at: final, sec: sonor, t: mcq, q: "În anii 1920, Hollywoodul producea cam:", o: ["10% din filmele lumii", "jumătate din filmele lumii", "peste 80% din filmele lumii", "toate filmele lumii"], a: 2, e: "După manual, circa 800 de filme pe an, adică peste 80% din cinematografia mondială."}
+- {id: "hc-5", at: final, sec: vedete, t: tf, q: "Charlie Chaplin a fost singurul mare actor al filmului mut care a rămas popular și în perioada filmelor vorbite.", a: true, e: "Personajul lui, vagabondul elegant, a rămas îndrăgit."}
+- {id: "hc-6", at: final, sec: propaganda, t: mcq, q: "Ce conducător considera filmul „cea mai importantă artă”?", o: ["Roosevelt", "Lenin", "Chaplin", "Rebreanu"], a: 1, e: "Lenin, în 1922, pentru că filmul e accesibil, credibil și stârnește emoții."}
+- {id: "hc-7", at: final, sec: sonor, t: mcq, q: "De ce a câștigat filmul de divertisment în fața filmului de artă?", o: ["costuri de producție mai mici și pe gustul publicului", "era impus prin lege", "filmele de artă erau interzise", "nu avea actori"], a: 0, e: "Manualul dă două motive: costurile de producție și gusturile publicului."}

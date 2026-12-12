@@ -40,7 +40,7 @@ python3 tools/build.py
 - `invata-altfel/<materie>-<clasa>/<slug>.html`: o lecție. Slug scurt, fără diacritice (ex. `gustul`, `atomul`).
 - `invata-altfel/intrebari.js`: banca de întrebări (`window.BANK`), câte o intrare pe lecție.
 - `invata-altfel/quiz.js`: motorul întrebărilor și repetarea la distanță. Nu-l modifica pentru o lecție anume.
-- `invata-altfel/style.css`: stilul comun. Clasa de pe `<body>` dă culoarea materiei (`bio` roșu #c1121f, `chem` albastru #0b4f8a). O materie nouă primește o clasă nouă cu `--acc`/`--acc2` și o culoare proprie.
+- `invata-altfel/style.css`: stilul comun. Clasa de pe `<body>` dă culoarea materiei (`bio` roșu #c1121f, `chem` albastru #0b4f8a, `ist` maro #7a4410). O materie nouă primește o clasă nouă cu `--acc`/`--acc2` și o culoare proprie.
 - `invata-altfel/img/`: fotografii WebP (max ~700 px lățime), nume fără diacritice.
 - `invata-altfel/exerseaza.html`: exersarea; citește automat toate lecțiile din BANK.
 
@@ -51,7 +51,7 @@ Lecțiile de referință: `continut/biologie-7/gustul.yaml` și `continut/chimie
 - Limba: română, cu diacritice corecte (ș, ț cu virgulă). Ton cald, la persoana a II-a („tu”), pentru elevi de 12–15 ani.
 - Lecția urmează programa și conținutul lecției din manual: tot ce se cere la test trebuie să fie în pagină, cu termenii din manual.
 - Doar informații reale, verificate. Orice fapt care nu e în manual (date, nume, cifre, curiozități) se verifică pe web și apare în „Surse”.
-- Unde manualul e depășit sau greșit: caseta „Ce cere testul (după manual)” + caseta „Ce știe știința azi”. Elevul scrie la test ce cere manualul, dar află și adevărul.
+- Unde manualul e depășit sau greșit: caseta „Ce cere testul (după manual)” + caseta „Ce știe știința azi” (titlul coloanei a doua din `:::test` se schimbă cu cheia `azi` din `materie.yaml`; la istorie: „Ce știu istoricii azi”). Elevul scrie la test ce cere manualul, dar află și adevărul.
 - Nu copia text sau figuri din manual (drepturi de autor). Rescrie, desenează SVG propriu, sau folosește imagini libere.
 - Imagini: doar domeniu public / CC0 / CC BY / CC BY-SA, de pe Wikimedia Commons sau surse publice (NASA, CDC, NIST). Autorul, licența și linkul spre pagina fișierului apar în `figcaption`.
 - Fără puncte, insigne sau jocuri fără legătură cu materia.

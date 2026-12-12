@@ -1,0 +1,153 @@
+slug: viata-cotidiana
+titlu: "Viața cotidiană în perioada interbelică"
+eticheta: "Istorie · Unitatea 2 · Lecția 1 din 7"
+intrebare: "Cum arăta o seară obișnuită în familie, acum 100 de ani?"
+intro: "Fără televizor și fără telefon mobil, dar cu **radio**, gramofon, cinema și meciuri de fotbal. Afli cum s-au schimbat orașele, satele, casele, sănătatea și cultura între cele două războaie mondiale (1918–1939)."
+durata: cam 25 de minute
+descriere: "Viața cotidiană în perioada interbelică, pentru clasa a VII-a: orașele, lumea rurală, invențiile și viața casnică, divertismentul, sănătatea, cultura (dadaism, suprarealism, funcționalism, cultura de masă)."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un oraș cu zgârie-nori și, în față, un aparat de radio din anii 1930 din care ies note muzicale">
+  <g fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="2">
+  <rect x="40" y="150" width="60" height="200"/><rect x="110" y="90" width="70" height="260"/><path d="M200 350 L200 70 L215 50 L230 70 L230 350Z"/><rect x="245" y="130" width="70" height="220"/><rect x="325" y="180" width="45" height="170"/>
+  </g>
+  <g fill="#ffd166" opacity=".8"><rect x="120" y="110" width="10" height="10"/><rect x="150" y="140" width="10" height="10"/><rect x="255" y="150" width="10" height="10"/><rect x="290" y="190" width="10" height="10"/><rect x="60" y="180" width="10" height="10"/></g>
+  <rect x="120" y="260" width="160" height="110" rx="24" fill="#c98b4a" stroke="#fff" stroke-width="3"/>
+  <circle cx="170" cy="315" r="32" fill="#5a3a1a" stroke="#fff" stroke-width="2"/>
+  <rect x="215" y="292" width="48" height="10" fill="#f5e6c8"/><rect x="215" y="316" width="48" height="10" fill="#f5e6c8"/><rect x="215" y="340" width="48" height="10" fill="#f5e6c8"/>
+  <g fill="#fff" font-size="34" font-family="Georgia,serif"><text x="290" y="250">♪</text><text x="320" y="225">♫</text><text x="90" y="240">♪</text></g>
+  </svg>
+ghiceste:
+  intrebare: "Bunicii bunicilor tăi, într-un oraș din anii 1930, se pregătesc de o seară liberă. Ce **nu** puteau face?"
+  variante: "a) să asculte un concert la radio · b) să meargă la cinema · c) să se uite la un meci la televizor"
+  raspuns: |
+    **c)**. Televiziunea făcea abia primii pași (emisiuni de probă în câteva țări, spre sfârșitul anilor 1930) și aproape nimeni nu avea televizor acasă. În schimb, **radioul**, **discurile** și **cinematograful** erau la modă, iar la meciurile de fotbal și de box veneau mii de oameni. Afli mai jos cum noile invenții au schimbat viața de zi cu zi.
+sectiuni:
+- id: orase
+  titlu: "Orașe care cresc, sate care se schimbă încet"
+  toc: Orașe și sate
+  md: |
+    După **Primul Război Mondial** (1914–1918), oamenii voiau să lase în urmă ororile războiului și să se bucure de noutăți. Perioada dintre cele două războaie mondiale (1918–1939) se numește **perioada interbelică**. **Electricitatea**, **radioul** și noile mijloace de transport au schimbat viața de zi cu zi.
+
+    :::cards
+    **Orașele** Au crescut odată cu industriile noi: **chimia**, **petrochimia**, extracția și prelucrarea **petrolului**, **automobilele**, aparatele **electrocasnice**. Au apărut **zgârie-nori** (pentru birouri și locuințe), magazine mari, cinematografe, săli de dans și **stadioane**.
+    **Clasa de mijloc** A trăit mai bine: salarii mai mari și **credite** de la bănci pentru case, mașini, mobilă și electrocasnice.
+    **Lumea rurală** (satele) A fost **mai puțin deschisă** la noutăți și la societatea de consum. Mulți țărani din zonele industriale s-au mutat la oraș. În anii buni, țăranii au vândut mai bine și au trăit mai bine, dar și-au păstrat **modul de viață tradițional**.
+    :::
+
+    Cea mai faimoasă imagine a orașului nou este New York-ul. Clădirea **Empire State Building**, terminată în **1931**, avea 381 de metri și a fost multă vreme cea mai înaltă din lume.
+- id: inventii
+  titlu: "Invențiile intră în casă"
+  toc: Invențiile
+  md: |
+    Multe treburi grele din gospodărie au fost preluate de **aparatele electrocasnice**: **aspiratorul**, **mașina de spălat**, **frigiderul**, **fierul de călcat electric**, **mașina de cusut electrică**. Oamenii au câștigat **timp liber**, mai ales femeile.
+
+    Telefonul și **radioul** îi țineau pe oameni la curent cu ce se întâmpla în lume. Automobilul s-a ieftinit, pentru că firma **Ford** l-a produs **în serie**, pe **bandă rulantă**. Manualul compară succesul lui Ford cu cel al marilor firme digitale de azi.
+
+    :::chain
+    - **1920**: primul fier de călcat electric cu termostat (după manual).
+    - **1922**: ia ființă **BBC**, compania britanică de radio.
+    - **1926**: în SUA încep congelarea și vânzarea alimentelor congelate.
+    - **1928**: prima emisiune oficială a **Radio România**.
+    - **1938**: se descoperă **fisiunea nucleară** (ruperea nucleului atomului).
+    :::
+
+    [[lab casa]]
+
+    :::ro Primul program al radioului românesc
+    Pe **1 noiembrie 1928**, la ora 17, s-a difuzat primul program oficial al radioului public românesc, deschis de fizicianul **Dragomir Hurmuzescu**. De aceea, 1 noiembrie este azi **Ziua Radioului** în România. În 1927 doar circa 8 000 de familii aveau radio; în 1939, aproape 350 000.
+    :::
+- id: distractie
+  titlu: "Timp liber: radio, cinema, fotbal"
+  toc: Divertismentul
+  md: |
+    Cu mai mult timp liber, oamenii s-au distrat altfel: **cluburi de muzică și de dans** (era la modă **jazzul**), **meciuri de box și de fotbal**, iar mai ales **cinematograful**. Acasă, radioul și discurile adunau familia seara.
+
+    :::ro România la primul Campionat Mondial de Fotbal (1930)
+    Primul Campionat Mondial de Fotbal s-a jucat în **Uruguay**, în iulie **1930**, cu 13 echipe. România a fost una dintre cele patru echipe venite din Europa: a învins **Peru cu 3–1** și a pierdut cu **Uruguay, 0–4**, așa că n-a trecut de grupă. Campioană a devenit gazda, **Uruguay**.
+    :::
+- id: sanatate
+  titlu: "Sănătatea: vaccinuri, insulină, penicilină"
+  toc: Sănătatea
+  md: |
+    Progresele din fizică, chimie și biologie au ajutat medicii să afle **cauzele bolilor** și să facă medicamente noi:
+
+    :::cards
+    **Vaccinul împotriva tuberculozei** (BCG) folosit la oameni din anii 1920 (manualul dă anul 1920).
+    **Insulina** pentru tratarea **diabetului**, din 1922. (Ai aflat de ea la biologie, la pancreas.)
+    **Penicilina** descoperită în **1928** de **Alexander Fleming**, primul antibiotic.
+    **Imagistica medicală și radioterapia** razele X folosite ca să vezi în interiorul corpului și ca să tratezi unele boli.
+    :::
+
+    **Alexander Fleming** (1881–1955), bacteriolog scoțian, a observat **din întâmplare** că un mucegai omorâse bacteriile dintr-un vas uitat în laborator. Substanța făcută de mucegai a fost numită **penicilină**. A devenit medicament folosit pe scară largă abia în anii celui de-Al Doilea Război Mondial.
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Pe baza unui tabel cu cheltuielile pentru sănătate în 1935 (România: 85 lei de locuitor; SUA: 250; Italia: 261), precizează un domeniu în care România era în urma altor state.
+
+    **Rezolvare:** Citești cifrele și compari: România cheltuia de aproape trei ori mai puțin pe locuitor decât SUA. Răspuns: **sănătatea** (cheltuielile pentru sănătate pe locuitor). La test, dai răspunsul scurt și îl sprijini pe o informație din sursă.
+    :::
+- id: cultura
+  titlu: "Cultura: artiști care sparg regulile și cultura de masă"
+  toc: Cultura
+  md: |
+    Artiștii interbelici au vrut să **renunțe la tradiție**, să experimenteze și să schimbe regulile creației:
+
+    | Curentul | Ce susținea | Reprezentanți |
+    |---|---|---|
+    | **Dadaismul** | literatură și artă „anti-artă”, joc cu cuvinte fără sens, împotriva tradiției | **Tristan Tzara** |
+    | **Suprarealismul** | explorarea **subconștientului** și a viselor, libertate deplină a artistului | **André Breton**, **Salvador Dalí** |
+    | **Funcționalismul** | **arhitectura**: clădiri simple, utile, din **beton, sticlă și oțel** | **Walter Gropius** (școala **Bauhaus**), **Le Corbusier** |
+
+    <figure style="float:right;max-width:170px;margin:0 0 10px 16px"><img src="../img/tzara.webp" alt="Portret al tânărului Tristan Tzara" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>Tristan Tzara, 1915. Autor necunoscut, retușat de Rlevente, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Tristan_Tzara.jpg">Wikimedia Commons</a>.</figcaption></figure>
+
+    **Tristan Tzara** s-a născut la **Moinești**, în 1896, și a murit la Paris, în 1963. A fost unul dintre fondatorii **dadaismului**, apărut la **Zürich**, în **1916**.
+
+    În același timp, ziarele, revistele, cărțile ieftine, **radioul** și mai ales **cinematograful** au răspândit **cultura de masă**: distracție și informații pentru publicul larg, nu doar pentru cei bogați și educați. În România, numărul publicațiilor periodice a crescut de la 16 în 1918 la peste 2 300 în 1935 (după sursa din manual).
+
+    <figure style="float:right;max-width:170px;margin:0 0 10px 16px"><img src="../img/einstein.webp" alt="Portret al lui Albert Einstein" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>Albert Einstein, 1947. Foto: Orren Jack Turner, domeniu public, <a href="https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head.jpg">Wikimedia Commons</a>.</figcaption></figure>
+
+    Și știința a schimbat felul în care oamenii vedeau lumea. **Albert Einstein** (1879–1955) a formulat **teoriile relativității**, despre spațiu, timp și mișcare, și a primit **Premiul Nobel pentru fizică** pe anul 1921. Descoperirile din fizica atomului au dus mai târziu și la bomba atomică; după război, Einstein s-a pronunțat împotriva armelor nucleare.
+pe_scurt:
+- "**Perioada interbelică** = anii dintre cele două războaie mondiale (1918–1939). Electricitatea, radioul și transporturile noi au schimbat viața de zi cu zi."
+- "**Orașele** au crescut (industrii noi, zgârie-nori, magazine mari, cinematografe, stadioane); **lumea rurală** a fost mai puțin deschisă la noutăți și și-a păstrat modul de viață tradițional."
+- "**Electrocasnicele** (aspirator, mașina de spălat, frigider, fier de călcat electric) au dat oamenilor **timp liber**; automobilul s-a ieftinit prin producția în serie (**Ford**)."
+- "**Sănătate**: vaccinul împotriva tuberculozei, **insulina**, **penicilina** (Fleming, 1928), imagistica medicală, radioterapia."
+- "**Cultura**: **dadaismul** (Tristan Tzara), **suprarealismul** (André Breton, Salvador Dalí), **funcționalismul** în arhitectură (Gropius, Le Corbusier); radioul, presa și cinematograful au răspândit **cultura de masă**."
+- "**În România**: primul program oficial de radio la 1 noiembrie 1928; România a jucat la primul Campionat Mondial de Fotbal (Uruguay, 1930)."
+greseli:
+- ["În perioada interbelică familiile se uitau seara la televizor.", "Televizorul nu ajunsese în case; familiile ascultau radio și discuri și mergeau la cinema."]
+- ["Satele s-au modernizat la fel de repede ca orașele.", "Lumea rurală a fost mai puțin deschisă la progres și și-a păstrat modul de viață tradițional."]
+- ["Tristan Tzara a fost un pictor suprarealist francez.", "Tristan Tzara, născut la Moinești, a fost unul dintre fondatorii dadaismului; suprarealiști au fost André Breton și Salvador Dalí."]
+- ["Funcționalismul a fost un curent din pictură.", "Funcționalismul este un curent din arhitectură: clădiri simple, utile, din beton, sticlă și oțel."]
+- ["Penicilina a fost descoperită de Albert Einstein.", "Penicilina a fost descoperită în 1928 de Alexander Fleming; Einstein a formulat teoriile relativității."]
+glosar:
+- [perioada interbelică, "anii dintre Primul și Al Doilea Război Mondial (1918–1939)"]
+- [electrocasnice, "aparate electrice care ajută la treburile casei: aspirator, frigider, mașină de spălat"]
+- [cultura de masă, "cultură răspândită la publicul larg prin presă, radio, cinema, cărți ieftine"]
+- [dadaism, "curent în literatură și artă (din 1916) care respingea tradiția și regulile artei"]
+- [suprarealism, "curent în literatură și artă care explora subconștientul și visele"]
+- [funcționalism, "curent în arhitectură: clădiri simple, utile, din beton, sticlă și oțel"]
+- [penicilină, "primul antibiotic, descoperit de Alexander Fleming în 1928"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 2, lecția „Viața cotidiană: organizarea orașelor, lumea rurală, invențiile și viața casnică, divertismentul, sănătatea oamenilor, cultura”."
+- "[Romanian Radio Broadcasting Company](https://en.wikipedia.org/wiki/Romanian_Radio_Broadcasting_Company) (Wikipedia): primul program oficial pe 1 noiembrie 1928, ora 17, deschis de Dragomir Hurmuzescu."
+- "[1930 FIFA World Cup Group 3](https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_Group_3) (Wikipedia): România–Peru 3–1, Uruguay–România 4–0, iulie 1930."
+- "[Empire State Building](https://en.wikipedia.org/wiki/Empire_State_Building) (Wikipedia): inaugurat în 1931, 381 m până la acoperiș."
+- "[Alexander Fleming](https://www.britannica.com/biography/Alexander-Fleming) (Britannica): descoperirea penicilinei în 1928."
+- "[Tristan Tzara](https://en.wikipedia.org/wiki/Tristan_Tzara) (Wikipedia): născut la Moinești în 1896, cofondator al dadaismului la Zürich (1916)."
+linkuri_subsol:
+- [femeia.html, "Lecția următoare: Femeia în viața publică"]
+intrebari:
+- {id: "hv-m1", at: orase, sec: orase, t: mcq, q: "Care dintre următoarele a apărut în orașele interbelice?", o: ["castele cu ziduri de apărare", "zgârie-nori pentru birouri și locuințe", "televiziunea prin cablu"], a: 1, e: "Zgârie-norii s-au înmulțit în anii 1920–1930, mai ales în New York (Empire State Building, 1931)."}
+- {id: "hv-m2", at: orase, sec: orase, t: tf, q: "Lumea rurală a fost la fel de deschisă la progres și la societatea de consum ca orașele.", a: false, e: "Fals: lumea rurală a fost mai puțin deschisă la noutăți și și-a păstrat modul de viață tradițional."}
+- {id: "hv-m3", at: inventii, sec: inventii, t: mcq, q: "Ce au câștigat oamenii datorită aparatelor electrocasnice?", o: ["mai mult timp liber", "salarii mai mici", "mai multe zile de lucru"], a: 0, e: "Electrocasnicele au preluat treburi grele din gospodărie; timpul economisit a mers spre divertisment."}
+- {id: "hv-m4", at: distractie, sec: distractie, t: mcq, q: "Unde s-a jucat primul Campionat Mondial de Fotbal, în 1930?", o: ["în România", "în Uruguay", "în Anglia"], a: 1, e: "În Uruguay, care a și câștigat. România a învins Peru cu 3–1 și a pierdut cu Uruguay."}
+- {id: "hv-m5", at: sanatate, sec: sanatate, t: mcq, q: "Cine a descoperit penicilina, în 1928?", o: ["Albert Einstein", "Alexander Fleming", "Henry Ford"], a: 1, e: "Bacteriologul scoțian Alexander Fleming, observând din întâmplare un mucegai care omora bacteriile."}
+- {id: "hv-m6", at: cultura, sec: cultura, t: match, q: "Potrivește curentul cu domeniul sau ideea lui.", pairs: [["dadaism", "Tristan Tzara, împotriva regulilor artei"], ["suprarealism", "explorarea subconștientului"], ["funcționalism", "arhitectură din beton, sticlă și oțel"]], e: "Dadaism: Tzara; suprarealism: Breton, Dalí; funcționalism: Gropius, Le Corbusier."}
+- {id: "hv-1", at: final, sec: cultura, t: mcq, q: "Unul dintre fondatorii dadaismului, născut la Moinești, a fost:", o: ["Salvador Dalí", "André Breton", "Tristan Tzara", "Le Corbusier"], a: 2, e: "Tristan Tzara (1896–1963). Dalí și Breton sunt suprarealiști, iar Le Corbusier e arhitect funcționalist."}
+- {id: "hv-2", at: final, sec: inventii, t: tf, q: "Prima emisiune a postului Radio România a avut loc în anul 1928.", a: true, e: "Pe 1 noiembrie 1928; de atunci, 1 noiembrie e Ziua Radioului."}
+- {id: "hv-3", at: final, sec: sanatate, t: match, q: "Potrivește personalitatea cu realizarea ei.", pairs: [["Albert Einstein", "teoria relativității"], ["Alexander Fleming", "penicilina"], ["Salvador Dalí", "suprarealismul"], ["Tristan Tzara", "dadaismul"]], e: "Exact ca în testul de evaluare din manual: Einstein–relativitatea, Fleming–penicilina, Dalí–suprarealismul, Tzara–dadaismul."}
+- {id: "hv-4", at: final, sec: cultura, t: mcq, q: "Care este cel mai important mijloc de răspândire a culturii de masă în perioada interbelică, după sursa din manual?", o: ["cinematograful", "teatrul de operă", "scrisorile", "televiziunea"], a: 0, e: "Radioul și discurile erau foarte populare, dar cinematograful era cel mai important mijloc de răspândire a culturii de masă."}
+- {id: "hv-5", at: final, sec: orase, t: tf, q: "Nivelul de trai al clasei de mijloc a crescut, datorită salariilor mai mari și creditelor oferite de bănci.", a: true, e: "Băncile ofereau credite pentru locuințe, automobile, electrocasnice și mobilă."}
+- {id: "hv-6", at: final, sec: inventii, t: mcq, q: "Care obiect NU se găsea într-o casă din 1930?", o: ["aparatul de radio", "frigiderul electric", "cuptorul cu microunde", "fierul de călcat electric"], a: 2, e: "Cuptorul cu microunde a fost inventat după al Doilea Război Mondial."}
+- {id: "hv-7", at: final, sec: cultura, t: tf, q: "Funcționalismul a fost un curent artistic din muzică.", a: false, e: "Fals: funcționalismul este un curent din arhitectură (Bauhaus, Le Corbusier)."}
+- {id: "hv-8", at: final, sec: inventii, t: mcq, q: "Ce a făcut automobilul mai ieftin în anii 1920?", o: ["producția în serie, pe bandă rulantă", "interzicerea benzinei", "importul din Japonia", "folosirea cailor"], a: 0, e: "Firma Ford a produs automobile în serie, pe bandă rulantă, ceea ce a scăzut mult prețul."}

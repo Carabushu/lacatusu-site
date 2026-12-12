@@ -28,6 +28,8 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC, OUT = ROOT / 'continut', ROOT / 'invata-altfel'
 esc = lambda s: html.escape(str(s), quote=True)
 
+AZI = ['Ce știe știința azi']  # titlul coloanei a doua din :::test; materie.yaml îl poate schimba cu cheia azi
+
 def md(text):
     return markdown.markdown(text or '', extensions=['tables', 'attr_list', 'md_in_html'])
 
@@ -62,7 +64,7 @@ def blocks(text, lesson_dir, slug):
                 out.append('<ol class="chain">' + ''.join(f'<li>{inline(r.strip()[1:].strip())}</li>' for r in body if r.strip().startswith('-')) + '</ol>')
             elif kind == 'test':
                 a, _, c = b.partition('\n---\n')
-                out.append(f'<div class="test"><div><h3>Ce cere testul (după manual)</h3>{md(a)}</div><div><h3>Ce știe știința azi</h3>{md(c)}</div></div>')
+                out.append(f'<div class="test"><div><h3>Ce cere testul (după manual)</h3>{md(a)}</div><div><h3>{AZI[0]}</h3>{md(c)}</div></div>')
             i += 1; continue
         m = re.match(r'^\[\[lab\s+([\w-]+)\]\]\s*$', ln)
         if m:
@@ -259,6 +261,7 @@ def main():
     bank, ids, alltests = {}, set(), []
     for mdir in sorted(p for p in SRC.iterdir() if (p / 'materie.yaml').exists()):
         M = yaml.safe_load((mdir / 'materie.yaml').read_text())
+        AZI[0] = M.get('azi', 'Ce știe știința azi')
         lessons, srcs = {}, {}
         for f in sorted(mdir.glob('*.yaml')):
             if f.name == 'materie.yaml' or f.name.startswith('teste-'): continue

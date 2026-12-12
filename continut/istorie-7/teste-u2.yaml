@@ -1,0 +1,146 @@
+# Banca testelor recapitulative pentru Istorie 7, Unitatea 2 (Perioada interbelică). Model: continut/MODEL-teste.yaml
+# Id-urile (prefix ri2-, ca să nu se ciocnească cu r3-/r4- de la biologie sau rc3- de la chimie) nu se schimbă niciodată.
+# Tipurile urmează testul „Evaluare 2” din manual (asociere, regimuri politice, ordine cronologică, termeni, surse), rescrise.
+unitate: 2
+timp: 30
+nr_teste: 10
+intrebari:
+
+# ---------- I. Alege varianta corectă (mcq) ----------
+- {id: ri2-a01, t: mcq, lectie: viata-cotidiana, sec: orase, q: "Perioada interbelică cuprinde anii:", o: ["1900–1914", "1918–1939", "1939–1945", "1945–1989"], a: 1, e: "Între sfârșitul Primului Război Mondial (1918) și începutul celui de-Al Doilea (1939)."}
+- {id: ri2-a02, t: mcq, lectie: viata-cotidiana, sec: cultura, q: "Suprarealismul a pus accent pe:", o: ["explorarea subconștientului", "construcțiile din beton și sticlă", "producția în serie", "imitarea fidelă a naturii"], a: 0, e: "Suprarealiștii (André Breton, Salvador Dalí) explorau visele și subconștientul."}
+- {id: ri2-a03, t: mcq, lectie: viata-cotidiana, sec: sanatate, q: "Primul antibiotic, descoperit în 1928, este:", o: ["insulina", "vaccinul BCG", "penicilina", "aspirina"], a: 2, e: "Penicilina, descoperită de Alexander Fleming."}
+- {id: ri2-a04, t: mcq, lectie: viata-cotidiana, sec: orase, q: "Lumea rurală din perioada interbelică:", o: ["a adoptat imediat toate invențiile", "a fost mai puțin deschisă la progres și și-a păstrat modul de viață tradițional", "a dispărut complet", "a construit zgârie-nori"], a: 1, e: "Satul s-a schimbat mult mai încet decât orașul."}
+- {id: ri2-a05, t: mcq, lectie: viata-cotidiana, sec: cultura, q: "Cel mai important mijloc de răspândire a culturii de masă în perioada interbelică a fost:", o: ["cinematograful", "televiziunea", "internetul", "teatrul de operă"], a: 0, e: "Radioul și presa erau importante, dar cinematograful era pe primul loc."}
+- {id: ri2-a06, t: mcq, lectie: femeia, sec: vot, q: "Primele femei care au obținut drept de vot au fost cele din:", o: ["SUA", "România", "Noua Zeelandă", "Marea Britanie"], a: 2, e: "Noua Zeelandă, în 1893."}
+- {id: ri2-a07, t: mcq, lectie: femeia, sec: romania, q: "Femeile din România au primit drept de vot prin Constituția din:", o: ["1866", "1923", "1938", "1991"], a: 2, e: "Constituția din 1938 (femei de peste 30 de ani, știutoare de carte); în practică, 1946."}
+- {id: ri2-a08, t: mcq, lectie: femeia, sec: emancipare, q: "Stilul vestimentar „garçon” a fost creat de:", o: ["Coco Chanel", "Greta Garbo", "Amelia Earhart", "Elena Meissner"], a: 0, e: "Coco Chanel, la începutul anilor 1920."}
+- {id: ri2-a09, t: mcq, lectie: cinematograful, sec: nastere, q: "Cinematograful a fost inventat în:", o: ["SUA, 1927", "Franța, 1895", "Germania, 1933", "Italia, 1922"], a: 1, e: "De frații Lumière, în Franța, în 1895."}
+- {id: ri2-a10, t: mcq, lectie: cinematograful, sec: sonor, q: "Apariția filmului sonor a dus la:", o: ["dispariția cinematografelor", "transformarea cinematografiei într-o industrie", "interzicerea filmelor de comedie", "mutarea centrului filmului în Europa"], a: 1, e: "Oamenii de afaceri au investit masiv în studiouri, regizori și actori."}
+- {id: ri2-a11, t: mcq, lectie: cinematograful, sec: vedete, q: "Actorul care și-a fermecat spectatorii cu personajul vagabondului elegant a fost:", o: ["Charlie Chaplin", "Walt Disney", "Liviu Rebreanu", "Franklin Roosevelt"], a: 0, e: "Charlie Chaplin."}
+- {id: ri2-a12, t: mcq, lectie: crize-economice, sec: marea-criza, q: "Marea Criză economică a început în:", o: ["1919", "1924", "1929", "1934"], a: 2, e: "Cu Crahul bursei din New York, pe 24 octombrie 1929."}
+- {id: ri2-a13, t: mcq, lectie: crize-economice, sec: marea-criza, q: "O caracteristică a crizei din 1929–1933 a fost:", o: ["scăderea șomajului", "creșterea salariilor", "falimentele în lanț", "lipsa produselor din fabrici"], a: 2, e: "Băncile și fabricile se închideau una după alta; șomajul a crescut enorm."}
+- {id: ri2-a14, t: mcq, lectie: crize-economice, sec: dupa-razboi, q: "După Primul Război Mondial, Europa a pierdut primul loc în economia mondială în favoarea:", o: ["SUA și Japoniei", "URSS și Chinei", "Germaniei și Italiei", "României și Poloniei"], a: 0, e: "SUA și Japonia fuseseră mai puțin afectate de război."}
+- {id: ri2-a15, t: mcq, lectie: democratie-totalitarism, sec: totalitarism, q: "Regimul nazist a fost instaurat în Germania în anul:", o: ["1917", "1922", "1933", "1939"], a: 2, e: "Hitler a devenit cancelar în ianuarie 1933."}
+- {id: ri2-a16, t: mcq, lectie: democratie-totalitarism, sec: totalitarism, q: "În regimurile totalitare:", o: ["există mai multe partide care se întrec în alegeri", "statul controlează toate aspectele vieții sociale", "presa critică liber guvernul", "justiția apără drepturile individului"], a: 1, e: "Totalitarism = control total al statului, interesul individului subordonat statului."}
+- {id: ri2-a17, t: mcq, lectie: democratie-totalitarism, sec: democratie, q: "Care stat a rămas democratic în perioada interbelică?", o: ["Italia", "URSS", "Germania", "Franța"], a: 3, e: "Franța a rămas republică democratică; celelalte au devenit totalitare."}
+- {id: ri2-a18, t: mcq, lectie: sua, sec: constitutia, q: "În SUA, puterea legislativă aparține:", o: ["Președintelui", "Congresului", "Curții Supreme", "guvernatorilor"], a: 1, e: "Congresul (Senatul + Camera Reprezentanților) votează legile."}
+- {id: ri2-a19, t: mcq, lectie: sua, sec: newdeal, q: "Programul New Deal a fost aplicat de președintele:", o: ["Woodrow Wilson", "Herbert Hoover", "Franklin D. Roosevelt", "Calvin Coolidge"], a: 2, e: "Roosevelt, democrat, din 1933."}
+- {id: ri2-a20, t: mcq, lectie: sua, sec: republicanii, q: "În anii 1920, republicanii americani:", o: ["au refuzat intervenția statului în economie", "au introdus New Deal", "au desființat Congresul", "au interzis producția în serie"], a: 0, e: "Ei lăsau economia liberă și protejau produsele americane de concurența străină."}
+- {id: ri2-a21, t: mcq, lectie: comunism-nazism, sec: comunism, q: "Primul plan cincinal din URSS (1928–1932) urmărea:", o: ["industrializarea accelerată și colectivizarea agriculturii", "privatizarea fabricilor", "alegeri libere", "reducerea armatei"], a: 0, e: "Stalin a impus industrializare cu orice preț și colectivizare forțată."}
+- {id: ri2-a22, t: mcq, lectie: comunism-nazism, sec: nazism, q: "Poliția secretă a statului nazist se numea:", o: ["Gulag", "Gestapo", "NEP", "NSDAP"], a: 1, e: "Gestapo. Gulagul era sistemul de lagăre din URSS, NSDAP era partidul nazist."}
+- {id: ri2-a23, t: mcq, lectie: comunism-nazism, sec: comunism, q: "Marea Teroare din URSS a avut loc în anii:", o: ["1917–1921", "1928–1932", "1936–1938", "1941–1945"], a: 2, e: "1936–1938, ordonată de Stalin."}
+
+# ---------- II. Adevărat / fals (tf) ----------
+- {id: ri2-b01, t: tf, lectie: viata-cotidiana, sec: cultura, q: "Tristan Tzara, născut la Moinești, a fost unul dintre fondatorii dadaismului.", a: true, e: "Dadaismul a apărut la Zürich, în 1916."}
+- {id: ri2-b02, t: tf, lectie: viata-cotidiana, sec: inventii, q: "Prima emisiune a postului Radio România a avut loc în 1938.", a: false, e: "Corect: prima emisiune oficială a Radio România a avut loc în 1928 (1 noiembrie)."}
+- {id: ri2-b03, t: tf, lectie: viata-cotidiana, sec: cultura, q: "Funcționalismul a fost un curent din arhitectura interbelică.", a: true, e: "Clădiri simple și utile, din beton, sticlă și oțel (Bauhaus, Le Corbusier)."}
+- {id: ri2-b04, t: tf, lectie: viata-cotidiana, sec: sanatate, q: "Albert Einstein a descoperit penicilina.", a: false, e: "Corect: Alexander Fleming a descoperit penicilina; Einstein a formulat teoriile relativității."}
+- {id: ri2-b05, t: tf, lectie: femeia, sec: razboi, q: "Primul Război Mondial a permis accesul femeilor în sectoare economice care până atunci le erau interzise.", a: true, e: "Femeile i-au înlocuit pe bărbații plecați pe front."}
+- {id: ri2-b06, t: tf, lectie: femeia, sec: vot, q: "Femeile din SUA au obținut drept de vot în 1920.", a: true, e: "Prin al 19-lea amendament."}
+- {id: ri2-b07, t: tf, lectie: cinematograful, sec: nastere, q: "Înainte de Primul Război Mondial, majoritatea filmelor erau produse la Hollywood.", a: false, e: "Corect: peste 90% din filme erau produse în Europa; Hollywoodul a preluat conducerea după război."}
+- {id: ri2-b08, t: tf, lectie: cinematograful, sec: propaganda, q: "Regimurile totalitare au folosit filmul ca instrument de propagandă.", a: true, e: "Pentru puterea lui mare de influență asupra populației."}
+- {id: ri2-b09, t: tf, lectie: cinematograful, sec: sonor, q: "Primul film sonor a fost „Cântărețul de jazz”, lansat în 1927.", a: true, e: "A început epoca filmului vorbit."}
+- {id: ri2-b10, t: tf, lectie: crize-economice, sec: marea-criza, q: "Criza din 1929–1933 a afectat cel mai puternic economia URSS.", a: false, e: "Corect: URSS aproape n-a fost afectată; cele mai lovite au fost SUA și Germania."}
+- {id: ri2-b11, t: tf, lectie: crize-economice, sec: solutii, q: "În Europa, refacerea economică a fost favorizată de renunțarea la datoriile de război și de intervenția statului în economie.", a: true, e: "Iar după 1933–1934, și de pregătirile pentru un nou război."}
+- {id: ri2-b12, t: tf, lectie: democratie-totalitarism, sec: totalitarism, q: "Fascismul a fost instaurat în Italia în 1922, după Marșul asupra Romei.", a: true, e: "Benito Mussolini a devenit prim-ministru."}
+- {id: ri2-b13, t: tf, lectie: democratie-totalitarism, sec: totalitarism, q: "În concepția regimurilor totalitare, libertatea cetățeanului întărește forța națiunii.", a: false, e: "Corect: pentru regimurile totalitare, libertatea cetățeanului slăbește forța grupului, a națiunii."}
+- {id: ri2-b14, t: tf, lectie: sua, sec: constitutia, q: "Președintele SUA putea fi demis de Congres pentru că nu-i plăcea politica lui.", a: false, e: "Corect: președintele nu putea fi demis de Congres pentru politica lui; avea în schimb drept de veto."}
+- {id: ri2-b15, t: tf, lectie: sua, sec: newdeal, q: "Prin New Deal, statul american s-a implicat în relansarea economiei și în asigurarea echilibrului social.", a: true, e: "Ajutoare de șomaj, lucrări publice, asigurări sociale."}
+- {id: ri2-b16, t: tf, lectie: comunism-nazism, sec: nazism, q: "Lucrarea Mein Kampf a fost scrisă de Stalin.", a: false, e: "Corect: Mein Kampf a fost scrisă de Adolf Hitler, în 1924, în închisoare."}
+- {id: ri2-b17, t: tf, lectie: comunism-nazism, sec: comunism, q: "Cultul personalității lui Stalin l-a prezentat ca „Părinte al Națiunii”.", a: true, e: "Sute de localități i-au primit numele."}
+
+# ---------- III. Completează (fill) ----------
+- {id: ri2-c01, t: fill, lectie: viata-cotidiana, sec: cultura, q: "Curentul ___ a explorat subconștientul, iar curentul ___ s-a manifestat în arhitectură.", a: [suprarealist, funcționalist], o: [suprarealist, funcționalist, dadaist, comunist], e: "Suprarealism: Breton, Dalí; funcționalism: Gropius, Le Corbusier."}
+- {id: ri2-c02, t: fill, lectie: femeia, sec: vot, q: "Primele care au obținut drept de vot au fost femeile din ___, în anul ___.", a: [Noua Zeelandă, "1893"], o: [Noua Zeelandă, "1893", SUA, "1920"], e: "Noua Zeelandă, 1893. SUA au urmat în 1920."}
+- {id: ri2-c03, t: fill, lectie: cinematograful, sec: nastere, q: "Cinematograful a fost inventat de frații ___, iar primul film sonor a fost „Cântărețul de ___”.", a: [Lumière, jazz], o: [Lumière, jazz, Chaplin, blues], e: "Frații Lumière, 1895; „Cântărețul de jazz”, 1927."}
+- {id: ri2-c04, t: fill, lectie: crize-economice, sec: marea-criza, q: "Criza din 1929–1933 s-a caracterizat prin ___ și subconsum și a început cu crahul bursei din ___.", a: [supraproducție, New York], o: [supraproducție, New York, subproducție, Londra], e: "Supraproducție și subconsum; Crahul bursei din New York, 24 octombrie 1929."}
+- {id: ri2-c05, t: fill, lectie: democratie-totalitarism, sec: totalitarism, q: "Fascismul a fost adoptat de ___, iar nazismul de ___.", a: [Benito Mussolini, Adolf Hitler], o: [Benito Mussolini, Adolf Hitler, Lenin, Stalin], e: "Mussolini (Italia, 1922); Hitler (Germania, 1933)."}
+- {id: ri2-c06, t: fill, lectie: sua, sec: constitutia, q: "În SUA, președintele avea drept de ___ asupra legilor, iar Curtea Supremă era formată din ___ judecători numiți pe viață.", a: [veto, "9"], o: [veto, "9", vot, "100"], e: "Drept de veto; 9 judecători."}
+- {id: ri2-c07, t: fill, lectie: comunism-nazism, sec: comunism, q: "Lagărele de muncă forțată din URSS formau ___, iar poliția secretă nazistă se numea ___.", a: [Gulagul, Gestapo], o: [Gulagul, Gestapo, NSDAP, Bauhaus], e: "Gulag (URSS); Gestapo (Germania)."}
+- {id: ri2-c08, t: fill, lectie: sua, sec: newdeal, q: "Programul ___ al președintelui ___ a presupus intervenția statului în economie.", a: [New Deal, Roosevelt], o: [New Deal, Roosevelt, planul cincinal, Hoover], e: "New Deal, Franklin D. Roosevelt, din 1933."}
+
+# ---------- IV. Asociere (match) ----------
+- {id: ri2-d01, t: match, lectie: viata-cotidiana, sec: cultura, q: "Asociază personalitatea cu realizarea ei.", coloane: [Personalitatea, Realizarea], pairs: [[Albert Einstein, teoria relativității], [Salvador Dalí, suprarealismul], [Tristan Tzara, dadaismul], [Alexander Fleming, penicilina]], extra: [primul film sonor], e: "Exact tipul din testul de evaluare al manualului. Primul film sonor nu ține de niciunul."}
+- {id: ri2-d02, t: match, lectie: democratie-totalitarism, sec: totalitarism, q: "Asociază ideologia cu liderul și statul.", coloane: [Ideologia, Liderul și statul], pairs: [[comunism, "Lenin, Rusia"], [fascism, "Mussolini, Italia"], [nazism, "Hitler, Germania"]], extra: ["Roosevelt, SUA"], e: "Roosevelt conducea o democrație."}
+- {id: ri2-d03, t: match, lectie: crize-economice, sec: dupa-razboi, q: "Asociază perioada cu evoluția economiei.", coloane: [Perioada, Economia], pairs: [["1919–1922", criză în țările afectate de război], ["1924–1928", creștere economică], ["1929–1933", criza economică mondială], ["1934–1938", creștere și pregătiri de război]], e: "Cele patru etape din cronologia manualului."}
+- {id: ri2-d04, t: match, lectie: sua, sec: constitutia, q: "Asociază instituția americană cu puterea pe care o deține.", coloane: [Instituția, Puterea], pairs: [[Președintele, executivă], [Congresul, legislativă], [Curtea Supremă, judecătorească]], extra: [militară absolută], e: "Separarea puterilor în Constituția din 1787."}
+- {id: ri2-d05, t: match, lectie: comunism-nazism, sec: venn, q: "Asociază termenul cu explicația lui.", coloane: [Termenul, Explicația], pairs: [[Gulag, lagărele de muncă forțată din URSS], [spațiu vital, ideea lui Hitler de a cuceri teritorii în Est], [colectivizare, luarea pământului țăranilor în URSS], [Führer, titlul lui Hitler din 1934]], extra: [poliția secretă nazistă], e: "Poliția secretă nazistă era Gestapo, care nu e în listă. Gulag, colectivizare: URSS. Spațiu vital, Führer: Germania nazistă."}
+- {id: ri2-d06, t: match, lectie: cinematograful, sec: sonor, q: "Asociază anul cu evenimentul din istoria filmului.", coloane: [Anul, Evenimentul], pairs: [["1895", frații Lumière inventează cinematograful], ["1927", primul film sonor], ["1928", Disney lansează Mickey Mouse sonor], ["1940", este lansat „Dictatorul”]], e: "Cronologia din manual."}
+- {id: ri2-d07, t: match, lectie: femeia, sec: emancipare, q: "Asociază personalitatea feminină cu ce a făcut.", coloane: [Personalitatea, Realizarea], pairs: [[Amelia Earhart, aviatoare care a traversat singură Atlanticul], [Coco Chanel, creatoare a stilului „garçon”], [Elena Meissner, militantă pentru dreptul de vot în România]], extra: [prima femeie cosmonaut], e: "Prima femeie cosmonaut (Valentina Tereșkova, 1963) nu ține de perioada interbelică."}
+- {id: ri2-d08, t: match, lectie: recapitulare-u2, sec: regimuri, q: "Asociază statul cu tipul de regim din perioada interbelică.", coloane: [Statul, Regimul], pairs: [[Marea Britanie, democratic (monarhie parlamentară)], [Italia, totalitar fascist], [URSS, totalitar comunist], [SUA, democratic (republică federală)]], e: "Ca în subiectul cu harta din testul manualului."}
+
+# ---------- V. Aplicații ----------
+- id: ri2-e01
+  t: num
+  aplicatie: true
+  lectie: crize-economice
+  sec: marea-criza
+  q: "Producția industrială a Germaniei a fost 100 în 1929 și 58 în 1932. Cu câte procente a scăzut producția?"
+  a: 42
+  u: "%"
+  e: "100 − 58 = 42. Producția Germaniei a scăzut cu 42% în trei ani: de aici șomajul uriaș care i-a adus voturi lui Hitler."
+- id: ri2-e02
+  t: num
+  aplicatie: true
+  lectie: comunism-nazism
+  sec: nazism
+  q: "Partidul nazist avea 12 locuri în Reichstag în 1928 și 230 în iulie 1932. Câte locuri a câștigat în plus?"
+  a: 218
+  u: locuri
+  e: "230 − 12 = 218 locuri în plus, în plină criză economică."
+- id: ri2-e03
+  t: mcq
+  aplicatie: true
+  lectie: crize-economice
+  sec: romania
+  q: "Citește sursa: „Lovind în industria românească și reducând folosirea materiilor prime, depresiunea a accentuat criza din agricultură. Satul și orașul deveniseră tot mai dependente unele de altele.” Ce cauză a accentuării crizei din agricultura românească reiese din sursă?"
+  o: ["fabricile au cerut mai puține materii prime de la țărani", "țăranii au refuzat să mai lucreze", "a plouat prea mult", "statul a interzis exportul de petrol"]
+  a: 0
+  e: "Criza din industrie a redus cererea de materii prime (cereale, sfeclă, lână), deci veniturile țăranilor au scăzut."
+- id: ri2-e04
+  t: mcq
+  aplicatie: true
+  lectie: democratie-totalitarism
+  sec: comparatie
+  q: "Citește sursa: „Germanii erau controlați la locurile de muncă de Frontul Nazist al Muncii, iar copiii erau îndoctrinați la școală și îndemnați să intre în Tineretul Hitlerist.” Ce drept era încălcat?"
+  o: ["libertatea de gândire și de exprimare", "dreptul la vacanță", "dreptul de a avea automobil", "niciun drept"]
+  a: 0
+  e: "Îndoctrinarea și controlul impun o singură ideologie: se încalcă libertatea de gândire și de exprimare."
+- id: ri2-e05
+  t: fill
+  aplicatie: true
+  lectie: recapitulare-u2
+  sec: testul
+  q: "Ordonează cronologic aceste trei evenimente: Crahul bursei din New York, Hitler devine Führer, Marșul asupra Romei. Primul este ___, al doilea ___, iar ultimul ___."
+  a: ["Marșul asupra Romei (1922)", "Crahul bursei din New York (1929)", "Hitler devine Führer (1934)"]
+  o: ["Marșul asupra Romei (1922)", "Crahul bursei din New York (1929)", "Hitler devine Führer (1934)", "aplicarea New Deal (1933)"]
+  e: "1922 → 1929 → 1934. Pune anul lângă fiecare eveniment, apoi ordonează. New Deal nu era printre cele trei."
+- id: ri2-e06
+  t: mcq
+  aplicatie: true
+  lectie: sua
+  sec: newdeal
+  q: "În 1935, guvernul american a creat asigurări pentru bătrânețe și șomaj și, în același timp, a mărit impozitele pe veniturile mari. Care e legătura dintre cele două măsuri?"
+  o: ["impozitele de la cei bogați plăteau măsurile sociale", "impozitele mari au provocat criza", "nu există nicio legătură", "măsurile sociale au fost plătite de bănci private"]
+  a: 0
+  e: "Măsurile sociale costă; banii au venit din impozitele pe veniturile mari."
+- id: ri2-e07
+  t: mcq
+  aplicatie: true
+  lectie: viata-cotidiana
+  sec: sanatate
+  q: "În 1935, România cheltuia pentru sănătate 85 de lei pe locuitor, SUA 250 de lei, iar Italia 261 de lei. Ce poți concluziona?"
+  o: ["România cheltuia de aproximativ trei ori mai puțin pe locuitor decât SUA", "România cheltuia cel mai mult", "toate țările cheltuiau la fel", "Italia cheltuia cel mai puțin"]
+  a: 0
+  e: "250 : 85 ≈ 3. România era mult în urmă la cheltuielile pentru sănătate."
+- id: ri2-e08
+  t: match
+  aplicatie: true
+  lectie: comunism-nazism
+  sec: venn
+  q: "Completează diagrama Venn: unde se așază fiecare trăsătură?"
+  coloane: [Trăsătura, Locul în diagramă]
+  pairs: [[plan cincinal, doar comunism], [antisemitism, doar nazism], [partid unic, la amândouă (mijloc)]]
+  extra: [la niciunul]
+  e: "Planul cincinal: URSS. Antisemitismul: centrul ideologiei naziste. Partidul unic: comun ambelor regimuri totalitare."

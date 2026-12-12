@@ -1,0 +1,121 @@
+slug: femeia
+titlu: "Studiu de caz: Femeia în viața publică"
+eticheta: "Istorie · Unitatea 2 · Lecția 2 din 7 (studiu de caz)"
+intrebare: "De ce străbunica ta n-a putut vota până la 30 de ani?"
+intro: "Acum 100 de ani, în multe țări femeile nu aveau drept de vot. Afli cum a schimbat războiul viața femeilor, cum au luptat ele pentru drepturi și cum arăta „femeia modernă” din anii 1920."
+durata: cam 20 de minute
+descriere: "Femeia în viața publică în perioada interbelică, studiu de caz pentru clasa a VII-a: emanciparea femeii, dreptul de vot, moda anilor 1920, Elena Meissner, Ella Negruzzi, Amelia Earhart."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O femeie cu tunsoare scurtă și pălărie clopot pune un buletin de vot într-o urnă">
+  <g fill="rgba(255,255,255,.16)" stroke="#fff" stroke-width="3">
+  <path d="M150 380 L165 230 Q200 210 235 230 L250 380Z"/>
+  <circle cx="200" cy="170" r="42"/>
+  </g>
+  <path d="M155 165 Q160 112 200 110 Q242 112 247 165 Q240 140 200 138 Q162 140 155 165Z" fill="#fff"/>
+  <path d="M150 160 L250 160" stroke="#fff" stroke-width="5"/>
+  <rect x="250" y="290" width="110" height="90" rx="6" fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="3"/>
+  <rect x="280" y="284" width="50" height="8" fill="#fff"/>
+  <path d="M235 250 L300 230" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+  <rect x="292" y="214" width="34" height="44" fill="#ffd166" transform="rotate(-12 309 236)"/>
+  <text x="285" y="350" fill="#fff" font-size="22" font-family="Georgia,serif">VOT</text>
+  </svg>
+ghiceste:
+  intrebare: "În care dintre aceste țări au votat femeile **primele**, la alegeri pentru parlament?"
+  variante: "a) Franța · b) Noua Zeelandă · c) SUA"
+  raspuns: |
+    **b) Noua Zeelandă, în 1893**. SUA au urmat în 1920, iar Franța abia în 1944. În România, Constituția din 1938 a acordat vot femeilor de peste 30 de ani, dar ele au votat la alegeri parlamentare abia în 1946. Afli mai jos de ce a durat atât.
+sectiuni:
+- id: razboi
+  titlu: "Războiul schimbă totul"
+  toc: Războiul
+  md: |
+    În **Primul Război Mondial**, bărbații au fost trimiși pe front. Femeile le-au luat locul în **fabrici și uzine**, în birouri și în transporturi, adică în domenii economice care până atunci le erau interzise. Au organizat **asistența socială și sanitară**: au îngrijit răniții, au deschis cantine pentru săraci și orfelinate; unele au fost chiar spioane sau au luptat.
+
+    După război, nu mai puteai spune că femeile „nu sunt în stare” să muncească sau să conducă. **Modelele tradiționale de viață** s-au schimbat, iar statutul femeii în viața publică a crescut.
+- id: vot
+  titlu: "Lupta pentru dreptul de vot"
+  toc: Dreptul de vot
+  md: |
+    Încă dinainte de război, femeile s-au organizat în asociații naționale și internaționale. Ele cereau **egalitate cu bărbații**, **drept de vot** și, în general, **emancipare** (eliberare de restricții, drepturi egale).
+
+    [[lab vot]]
+
+    :::test
+    **Ani din manual:** Noua Zeelandă 1893, Finlanda 1906, Rusia și Marea Britanie 1918, Germania și Olanda 1919, SUA 1920, Turcia 1934, România 1938. Pe aceștia îi scrii la test.
+    ---
+    **Detalii:** în Rusia femeile au votat deja în 1917, iar în Germania legea e din noiembrie 1918. În Marea Britanie, în 1918 au votat doar femeile de peste 30 de ani; egalitatea cu bărbații a venit în **1928**. În România, unele femei (de exemplu, cele cu studii superioare) au putut vota la **alegerile locale din 1930**, după o lege din 1929.
+    :::
+- id: emancipare
+  titlu: "Femeia modernă a anilor 1920"
+  toc: Emanciparea
+  md: |
+    Electrocasnicele le-au eliberat pe femei de o parte din muncile casei. Ele au ieșit mai mult din casă: și-au făcut **cluburi**, au jucat în **filme**, au intrat în **afaceri** și chiar în **politică**. Emanciparea a însemnat și:
+
+    :::cards
+    **Moda** haine mai lejere și mai scurte, **tunsori scurte**. Stilul „**garçon**” („băiat”), lansat de **Coco Chanel** la începutul anilor 1920.
+    **Independența financiară** femei cu salariu propriu, care își cheltuiesc singure banii.
+    **Educația și presa feminină** mai multe școli și reviste pentru femei.
+    **Activismul social** organizații de caritate, de sănătate, proteste pentru drepturi.
+    :::
+
+    [[fig earhart.webp | Amelia Earhart, în costum de zbor, sub botul avionului ei | Amelia Earhart sub botul avionului ei Lockheed Electra, în anii 1930. Foto: Underwood & Underwood, domeniu public, prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra,_small.jpg).]]
+
+    **Amelia Earhart** (1897–1937), aviatoare americană, a fost în **1932** prima femeie care a traversat **singură** Atlanticul cu avionul. A susținut egalitatea în drepturi. A dispărut în 1937, în încercarea de a zbura în jurul lumii.
+
+    Nu toate schimbările au venit deodată. În anii 1920, milioane de americance au votat, dar într-o proporție mai mică decât bărbații, iar la sate viața femeilor s-a schimbat mult mai încet.
+- id: romania
+  titlu: "Femeile din România"
+  toc: În România
+  md: |
+    În România, femeile erau încă puțin prezente în viața publică. Mișcarea pentru emancipare a fost condusă de doamne educate, din familii influente, cu legături în Europa: **Alexandrina Cantacuzino**, **Elena Meissner**, **Ella Negruzzi**. Ele au lucrat prin asociații precum **Societatea Ortodoxă Națională a Femeilor Române**. Ziarul **„Tribuna femeii”** (din 1930) scria despre politică, modă, medicină, cultură și drepturi civile.
+
+    **Elena Meissner** (1867–1940), una dintre primele studente ale Universității din Iași, a condus **Asociația pentru Emanciparea Civilă și Politică a Femeilor Române** (înființată în 1918) și a luptat mai ales pentru dreptul de vot.
+
+    :::ro Prima avocată din România
+    **Ella Negruzzi** a fost respinsă de mai multe ori când a vrut să devină avocată, doar pentru că era femeie. În **1920** a devenit prima femeie din România care a primit dreptul să profeseze ca avocat. La alegerile locale din 1930, primele la care au votat femei, a fost aleasă printre primele femei consilier ale Bucureștiului.
+    :::
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** „Prin Constituția din 1938 se acorda dreptul de vot femeilor din România.” Precizează două condiții pe care trebuia să le îndeplinească o femeie ca să voteze.
+
+    **Rezolvare:** Cauți în text condițiile: vârsta de **peste 30 de ani** și să fie **știutoare de carte** (să știe să citească și să scrie). Bonus de reținut: în practică, femeile au votat la alegeri parlamentare abia în **1946**.
+    :::
+pe_scurt:
+- "**Primul Război Mondial** le-a adus pe femei în fabrici, uzine, spitale și organizații de ajutor: modelele tradiționale de viață s-au schimbat."
+- "**Emancipare** = drepturi egale cu bărbații: drept de vot, educație, muncă plătită, independență financiară, implicare în politică."
+- "Dreptul de vot: **Noua Zeelandă 1893** (primele), Finlanda 1906, Marea Britanie 1918, SUA 1920, Turcia 1934, **România 1938** (în practică 1946)."
+- "Femeia anilor 1920: tunsori scurte, haine lejere, stilul „garçon” al lui **Coco Chanel**; femei aviator (**Amelia Earhart**), actrițe, femei de afaceri."
+- "În România: **Elena Meissner**, **Ella Negruzzi** (prima avocată, 1920), **Alexandrina Cantacuzino**; ziarul „Tribuna femeii” (1930)."
+greseli:
+- ["Femeile din România au votat la alegeri parlamentare imediat după 1918.", "Constituția din 1938 le-a dat drept de vot (peste 30 de ani, știutoare de carte); au votat la alegeri parlamentare abia în 1946."]
+- ["Primele care au primit drept de vot au fost femeile din SUA.", "Primele au fost femeile din Noua Zeelandă, în 1893; în SUA, în 1920."]
+- ["Stilul „garçon” a fost lansat de Amelia Earhart.", "Stilul „garçon” a fost creat de Coco Chanel; Amelia Earhart a fost aviatoare."]
+- ["În anii 1920 femeile votau în aceeași proporție ca bărbații.", "Milioane de femei au votat, dar într-o proporție mai mică decât bărbații."]
+glosar:
+- [emancipare, "eliberarea de restricții; pentru femei, obținerea unor drepturi egale cu ale bărbaților"]
+- [drept de vot, "dreptul de a alege conducătorii prin vot (vot universal = toți cetățenii adulți)"]
+- [stil „garçon”, "moda feminină a anilor 1920: păr scurt, haine drepte și simple (Coco Chanel)"]
+- [activism, "implicarea în acțiuni publice pentru o cauză"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 2, studiul de caz „Femeia în viața publică”."
+- "[Timeline of women's suffrage](https://en.wikipedia.org/wiki/Timeline_of_women%27s_suffrage) (Wikipedia): anii în care femeile au primit drept de vot (Rusia 1917, Germania 1918, Marea Britanie 1918/1928, Turcia 1930/1934, România 1929/1938/1946)."
+- "[1930 Romanian local elections](https://en.wikipedia.org/wiki/1930_Romanian_local_elections) (Wikipedia): primele alegeri la care au votat femei în România."
+- "[Istoria alegerilor din România: când au primit femeile drept de vot](https://newsweek.ro/politica/istoria-alegerilor-din-romania-cand-au-primit-femeile-drept-de-vot) (Newsweek România): votul din 1929 pentru femeile cu studii superioare; Constituția din 1938, femei de peste 30 de ani."
+- "[Ella Negruzzi](https://en.wikipedia.org/wiki/Ella_Negruzzi) (Wikipedia): prima femeie admisă să profeseze avocatura în România (1920); aleasă în consiliul Bucureștiului."
+- "[Elena Meissner](https://en.wikipedia.org/wiki/Elena_Meissner) (Wikipedia): 1867–1940, cofondatoare (1918) și președintă a asociației pentru emanciparea femeilor."
+- "[Amelia Earhart](https://www.britannica.com/biography/Amelia-Earhart) (Britannica): prima femeie care a traversat singură Atlanticul în zbor (1932), dispărută în 1937."
+linkuri_subsol:
+- [viata-cotidiana.html, "Lecția anterioară: Viața cotidiană"]
+- [cinematograful.html, "Lecția următoare: Cinematograful"]
+intrebari:
+- {id: "hf-m1", at: razboi, sec: razboi, t: tf, q: "În timpul Primului Război Mondial, femeile au lucrat în fabrici și uzine, în locul bărbaților plecați pe front.", a: true, e: "Războiul a deschis femeilor domenii economice care până atunci le erau interzise."}
+- {id: "hf-m2", at: vot, sec: vot, t: mcq, q: "În ce țară au votat femeile primele, în 1893?", o: ["Finlanda", "Noua Zeelandă", "Marea Britanie"], a: 1, e: "Noua Zeelandă, în 1893. Finlanda a fost prima din Europa, în 1906."}
+- {id: "hf-m3", at: emancipare, sec: emancipare, t: mcq, q: "Cine a creat stilul „garçon” în moda anilor 1920?", o: ["Coco Chanel", "Amelia Earhart", "Elena Meissner"], a: 0, e: "Coco Chanel: păr scurt, haine simple. „Simplitatea este cheia adevăratei eleganțe”, spunea ea."}
+- {id: "hf-m4", at: romania, sec: romania, t: mcq, q: "Constituția din 1938 dădea drept de vot femeilor din România care:", o: ["aveau peste 18 ani", "aveau peste 30 de ani și erau știutoare de carte", "erau căsătorite cu un deputat"], a: 1, e: "Peste 30 de ani și știutoare de carte; în practică, au votat la alegeri parlamentare abia în 1946."}
+- {id: "hf-1", at: final, sec: vot, t: tf, q: "Femeile din SUA au primit drept de vot în anul 1920.", a: true, e: "Prin al 19-lea amendament la Constituția SUA."}
+- {id: "hf-2", at: final, sec: romania, t: mcq, q: "Militantă pentru drepturile femeilor din România, care a condus Asociația pentru Emanciparea Civilă și Politică a Femeilor Române:", o: ["Coco Chanel", "Elena Meissner", "Greta Garbo", "Amelia Earhart"], a: 1, e: "Elena Meissner (1867–1940)."}
+- {id: "hf-3", at: final, sec: emancipare, t: match, q: "Potrivește personalitatea cu ce a făcut.", pairs: [["Amelia Earhart", "aviatoare, a traversat singură Atlanticul"], ["Coco Chanel", "a lansat stilul „garçon”"], ["Ella Negruzzi", "prima avocată din România"]], e: "Earhart: zborul din 1932; Chanel: moda anilor 1920; Negruzzi: avocată din 1920."}
+- {id: "hf-4", at: final, sec: emancipare, t: mcq, q: "Care NU este o schimbare a vieții femeilor în anii 1920?", o: ["tunsori scurte și haine lejere", "independență financiară", "interzicerea muncii femeilor în fabrici", "implicarea în afaceri și politică"], a: 2, e: "Dimpotrivă: femeile au intrat tot mai mult în fabrici, birouri, afaceri și politică."}
+- {id: "hf-5", at: final, sec: vot, t: tf, q: "În Marea Britanie, din 1918, toate femeile au votat în aceleași condiții ca bărbații.", a: false, e: "Fals: în 1918 au votat doar femeile de peste 30 de ani (cu condiții); egalitatea cu bărbații a venit în 1928."}
+- {id: "hf-6", at: final, sec: romania, t: mcq, q: "Ziarul „Tribuna femeii”, apărut în 1930, publica articole despre:", o: ["doar rețete de bucătărie", "viața politică, modă, medicină, cultură, drepturi civile", "doar sport", "doar anunțuri de vânzare"], a: 1, e: "Era o publicație variată, care susținea și drepturile civile ale femeilor."}
+- {id: "hf-7", at: final, sec: emancipare, t: tf, q: "Aparatele electrocasnice le-au eliberat pe femei de o parte din muncile casnice, dându-le mai mult timp liber.", a: true, e: "Sursele din manual leagă direct electrocasnicele de timpul liber nou al femeilor."}

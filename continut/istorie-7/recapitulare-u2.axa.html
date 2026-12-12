@@ -1,0 +1,42 @@
+<style>#lab-axa .zone{cursor:pointer}#lab-axa .zone:focus:not(:focus-visible){outline:none}#lab-axa.joc .hj{visibility:hidden}#lab-axa .zone.sel>:first-child{stroke:#ffd166;stroke-width:4}#lab-axa .zone.ok>:first-child{stroke:var(--good);stroke-width:4}</style>
+<div class="lab" id="lab-axa">
+<h3>Laborator: axa timpului a unității</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: anul potrivit</button></div>
+<svg viewBox="0 0 360 370" style="max-width:440px;margin:0 auto" role="img" aria-label="Axa timpului, cu evenimente pe care le poți atinge">
+<line x1="90" y1="10" x2="90" y2="360" stroke="currentColor" stroke-width="3"/>
+<g class="zone" data-k="b17"><rect x="4" y="14" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text class="" x="74" y="41" font-size="18" font-weight="700" text-anchor="end" fill="currentColor">1917</text><circle cx="90" cy="35" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="hj" x="108" y="41" font-size="17" fill="currentColor">bolșevicii iau puterea</text></g>
+<g class="zone" data-k="m22"><rect x="4" y="64" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text class="" x="74" y="91" font-size="18" font-weight="700" text-anchor="end" fill="currentColor">1922</text><circle cx="90" cy="85" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="hj" x="108" y="91" font-size="17" fill="currentColor">Marșul asupra Romei</text></g>
+<g class="zone" data-k="p28"><rect x="4" y="114" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text class="" x="74" y="141" font-size="18" font-weight="700" text-anchor="end" fill="currentColor">1928</text><circle cx="90" cy="135" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="hj" x="108" y="141" font-size="17" fill="currentColor">penicilina; plan cincinal</text></g>
+<g class="zone" data-k="c29"><rect x="4" y="164" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text class="" x="74" y="191" font-size="18" font-weight="700" text-anchor="end" fill="currentColor">1929</text><circle cx="90" cy="185" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="hj" x="108" y="191" font-size="17" fill="currentColor">Crahul bursei</text></g>
+<g class="zone" data-k="n33"><rect x="4" y="214" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text class="" x="74" y="241" font-size="18" font-weight="700" text-anchor="end" fill="currentColor">1933</text><circle cx="90" cy="235" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="hj" x="108" y="241" font-size="17" fill="currentColor">Hitler cancelar; New Deal</text></g>
+<g class="zone" data-k="f34"><rect x="4" y="264" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text class="" x="74" y="291" font-size="18" font-weight="700" text-anchor="end" fill="currentColor">1934</text><circle cx="90" cy="285" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="hj" x="108" y="291" font-size="17" fill="currentColor">Hitler devine Führer</text></g>
+<g class="zone" data-k="r38"><rect x="4" y="314" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text class="" x="74" y="341" font-size="18" font-weight="700" text-anchor="end" fill="currentColor">1938</text><circle cx="90" cy="335" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="hj" x="108" y="341" font-size="17" fill="currentColor">vot pentru femei (România)</text></g>
+</svg>
+<div class="out" aria-live="polite">Atinge un an ca să vezi ce s-a întâmplat. În provocare, numele evenimentelor se ascund: trebuie să știi anii, ca la test.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Sunt anii de pe axa de la începutul unității din manual, plus câteva repere din lecții.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-axa'), out = lab.querySelector('.out'), INFO = {"b17": ["1917", "Bolșevicii conduși de Lenin preiau puterea în Rusia (25 octombrie / 7 noiembrie)."], "m22": ["1922", "Marșul asupra Romei: Mussolini devine prim-ministru al Italiei. Tot în 1922 se creează URSS."], "p28": ["1928", "Alexander Fleming descoperă penicilina. Stalin începe primul plan cincinal. Primul program oficial al radioului românesc."], "c29": ["1929", "Crahul bursei din New York (joi, 24 octombrie): începe Marea Criză."], "n33": ["1933", "Hitler devine cancelar al Germaniei (ianuarie). Roosevelt devine președinte al SUA și pornește New Deal."], "f34": ["1934", "Hitler devine Führer: preia controlul total al puterii în Germania."], "r38": ["1938", "Constituția României acordă drept de vot femeilor (de peste 30 de ani). Se descoperă fisiunea nucleară."]}, Q0 = [{"p": "Când a început <b>Marea Criză</b>?", "k": ["c29"], "e": "1929, cu Crahul bursei din New York."}, {"p": "Când au preluat <b>bolșevicii</b> puterea în Rusia?", "k": ["b17"], "e": "1917, conduși de Lenin."}, {"p": "Anul <b>Marșului asupra Romei</b>?", "k": ["m22"], "e": "1922: începe regimul fascist al lui Mussolini."}, {"p": "Anul în care se aplică <b>New Deal</b> și Hitler devine cancelar?", "k": ["n33"], "e": "1933."}, {"p": "Anul descoperirii <b>penicilinei</b>?", "k": ["p28"], "e": "1928, Alexander Fleming."}, {"p": "Când devine Hitler <b>Führer</b>?", "k": ["f34"], "e": "1934."}, {"p": "Când acordă Constituția României <b>drept de vot femeilor</b>?", "k": ["r38"], "e": "1938 (femei de peste 30 de ani, știutoare de carte)."}], START = "Atinge un an ca să vezi ce s-a întâmplat. În provocare, numele evenimentelor se ascund: trebuie să știi anii, ca la test.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const zones = [...lab.querySelectorAll('.zone')];
+const mark = (k, c) => zones.forEach(z => { if (z.dataset.k === k) z.classList.toggle(c, true); });
+const clear = () => zones.forEach(z => z.classList.remove('ok', 'sel'));
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (!q.all || got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+zones.forEach(z => { z.setAttribute('tabindex', '0'); z.setAttribute('role', 'button'); if (!z.getAttribute('aria-label')) z.setAttribute('aria-label', INFO[z.dataset.k][0]);
+  z.addEventListener('click', () => tap(z)); z.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tap(z); } }); });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

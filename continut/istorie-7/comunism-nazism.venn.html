@@ -1,0 +1,38 @@
+<style>#lab-venn .zone{cursor:pointer}#lab-venn .zone:focus:not(:focus-visible){outline:none}#lab-venn .zone.sel>:first-child{stroke:#ffd166;stroke-width:5}#lab-venn .cardsel{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}</style>
+<div class="lab" id="lab-venn">
+<h3>Laborator: diagrama Venn comunism–nazism</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: completează diagrama</button></div>
+<svg viewBox="0 0 400 300" style="max-width:560px;margin:0 auto" role="img" aria-label="Diagramă Venn: comunism, nazism și trăsăturile comune din mijloc">
+<g class="zone" data-k="com"><path d="M200 33 A130 130 0 1 0 200 267 A130 130 0 0 1 200 33Z" fill="#fbeaea" stroke="#b3261e" stroke-width="3"/><text x="70" y="148" text-anchor="middle" font-size="16" font-weight="700" fill="#b3261e">comunism</text><text x="70" y="172" text-anchor="middle" font-size="14" fill="#333">URSS</text></g>
+<g class="zone" data-k="naz"><path d="M200 33 A130 130 0 1 1 200 267 A130 130 0 0 0 200 33Z" fill="#eceff3" stroke="#3b4652" stroke-width="3"/><text x="330" y="148" text-anchor="middle" font-size="16" font-weight="700" fill="#3b4652">nazism</text><text x="330" y="172" text-anchor="middle" font-size="14" fill="#333">Germania</text></g>
+<g class="zone" data-k="amb"><path d="M200 33 A130 130 0 0 1 200 267 A130 130 0 0 1 200 33Z" fill="#f3e3c8" stroke="#7a4410" stroke-width="3"/><text x="200" y="146" text-anchor="middle" font-size="15" font-weight="700" fill="#7a4410">ambele</text><text x="200" y="166" text-anchor="middle" font-size="13" fill="#7a4410">regimuri</text></g>
+</svg>
+<div class="cardsel"></div>
+<div class="out" aria-live="polite">Atinge un termen ca să vezi unde se așază în diagramă, sau atinge o zonă ca să vezi toți termenii ei.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Termenii sunt cei din aplicația manualului, plus trăsăturile comune ale regimurilor totalitare.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-venn'), out = lab.querySelector('.out'), T = {"gulag": ["Gulag", "com", "Sistemul de lagăre de muncă forțată din URSS."], "cinci": ["plan cincinal", "com", "Planul pe 5 ani al lui Stalin (primul: 1928–1932): industrializare accelerată."], "colect": ["colectivizare", "com", "Țăranilor li s-a luat pământul și au fost obligați să lucreze în ferme ale statului."], "teroare": ["Marea Teroare", "com", "Epurarea ordonată de Stalin în 1936–1938."], "parinte": ["„Părinte al Națiunii”", "com", "Unul dintre titlurile din cultul personalității lui Stalin."], "mein": ["Mein Kampf", "naz", "Cartea lui Hitler („Lupta mea”), scrisă în închisoare în 1924."], "anti": ["antisemitism", "naz", "Ura față de evrei, în centrul ideologiei naziste; a dus la persecutarea și, mai târziu, la exterminarea evreilor (Holocaustul)."], "spatiu": ["spațiu vital", "naz", "Ideea lui Hitler că Germania trebuie să cucerească teritorii, mai ales în Est."], "fuhrer": ["Führer", "naz", "Titlul lui Hitler din 1934: „conducătorul”, sursa supremă a legii."], "gestapo": ["Gestapo", "naz", "Poliția secretă de stat nazistă, creată în 1933 de Hermann Göring."], "unic": ["partid unic", "amb", "Partidul Comunist în URSS, NSDAP în Germania."], "cult": ["cultul personalității", "amb", "Stalin și Hitler erau lăudați peste tot: portrete, poezii, filme, numele dat orașelor."], "prop": ["propagandă și cenzură", "amb", "Presa, radioul, filmul și școala erau controlate de stat."], "lagare": ["lagăre și poliție politică", "amb", "Opozanții reali sau inventați erau arestați și trimiși în lagăre."]}, Z = {"com": "Doar comunism", "naz": "Doar nazism", "amb": "Comun (amândouă)"}, START = "Atinge un termen ca să vezi unde se așază în diagramă, sau atinge o zonă ca să vezi toți termenii ei.";
+let mode = 'ex', cur = null, done = new Set(), first = new Set(), score = 0;
+const box = lab.querySelector('.cardsel');
+const draw = () => { box.innerHTML = Object.keys(T).map(k => `<button data-t="${k}" aria-pressed="${k === cur}" ${done.has(k) ? 'disabled style="opacity:.45"' : ''}>${T[k][0]}</button>`).join('');
+  box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => pick(b.dataset.t))); };
+const hl = z => lab.querySelectorAll('.zone').forEach(g => g.classList.toggle('sel', g.dataset.k === z));
+const pick = k => { cur = k; draw();
+  if (mode === 'ex') { hl(T[k][1]); out.innerHTML = `<b>${T[k][0]}</b> → <b>${Z[T[k][1]]}</b>. ${T[k][2]}`; }
+  else { hl(null); out.innerHTML = `Ai ales <b>${T[k][0]}</b>. Acum atinge zona potrivită din desen.`; } };
+const drop = z => { if (mode === 'ex') { hl(z); const ks = Object.keys(T).filter(k => T[k][1] === z); out.innerHTML = `<b>${Z[z]}:</b> ${ks.map(k => T[k][0]).join(', ')}.`; return; }
+  if (!cur) { out.innerHTML = 'Alege întâi un termen de pe butoane, apoi atinge zona.'; return; }
+  if (T[cur][1] === z) { if (!first.has(cur)) score++; done.add(cur); out.innerHTML = `<span style="color:var(--good)">✔ Corect:</span> <b>${T[cur][0]}</b> → ${Z[z]}. ${T[cur][2]}`; cur = null; hl(z); draw();
+    if (done.size === Object.keys(T).length) out.innerHTML += `<br><b>Gata: ${score} din ${done.size} din prima încercare.</b>`; }
+  else { first.add(cur); out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${T[cur][0]}</b> nu merge la „${Z[z]}”. Mai încearcă.`; } };
+lab.querySelectorAll('.zone').forEach(g => { g.setAttribute('tabindex', '0'); g.setAttribute('role', 'button'); g.setAttribute('aria-label', Z[g.dataset.k]);
+  g.addEventListener('click', () => drop(g.dataset.k)); g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); drop(g.dataset.k); } }); });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  cur = null; done = new Set(); first = new Set(); score = 0; hl(null); draw();
+  out.innerHTML = mode === 'joc' ? 'Alege un termen, apoi atinge zona în care se potrivește. Fă-i pe toți!' : START; }));
+draw();
+}
+</script>

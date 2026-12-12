@@ -1,6 +1,9 @@
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0f1217);--ink:light-dark(#10131a,#e8eaef);--mute:light-dark(#555c6b,#a3a9b6);--line:light-dark(#dfe2e8,#2a2f3a);--soft:light-dark(#f4f5f8,#171b23);--acc:#c1121f;--acc2:#0b4f8a;--good:light-dark(#1d7a3a,#5cc77f);--bad:light-dark(#b3261e,#ff8a80)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 body.chem{--acc:#0b4f8a;--acc2:#c1121f}
+body.ist{--acc:#7a4410;--acc2:#0b4f8a}
+@media (prefers-color-scheme:dark){body.ist{--acc:#e0a060}}
+:root[data-theme=dark] body.ist{--acc:#e0a060}
 @media (prefers-color-scheme:dark){body.chem{--acc:#4d9be6}}
 :root[data-theme=dark] body.chem{--acc:#4d9be6}
 *{box-sizing:border-box;min-width:0}

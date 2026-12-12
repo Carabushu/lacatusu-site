@@ -1,0 +1,148 @@
+slug: comunism-nazism
+titlu: "Studiu de caz: Comunismul. Nazismul"
+eticheta: "Istorie · Unitatea 2 · Lecția 7 din 7 (studiu de caz)"
+intrebare: "Cum ajunge un singur om să controleze tot ce citesc, aud și gândesc milioane de oameni?"
+intro: "Stalin în URSS și Hitler în Germania au condus două dintre cele mai crude regimuri din istorie. Ideile lor erau diferite, dar metodele semănau mult. Afli asemănările și deosebirile, ca să le poți recunoaște."
+durata: cam 25 de minute
+descriere: "Comunismul și nazismul, studiu de caz pentru clasa a VII-a: Lenin, Stalin, planul cincinal, colectivizarea, Marea Teroare, Gulag, cultul personalității; Hitler, Mein Kampf, NSDAP, Führer, Gestapo, propaganda, antisemitismul; asemănări și deosebiri."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Două cercuri care se suprapun, ca o diagramă Venn, peste un zid de sârmă ghimpată">
+  <circle cx="155" cy="170" r="105" fill="rgba(255,255,255,.14)" stroke="#fff" stroke-width="3"/>
+  <circle cx="245" cy="170" r="105" fill="rgba(255,255,255,.14)" stroke="#fff" stroke-width="3"/>
+  <text x="105" y="175" fill="#fff" font-size="17" font-family="Georgia,serif" text-anchor="middle">comunism</text>
+  <text x="295" y="175" fill="#fff" font-size="17" font-family="Georgia,serif" text-anchor="middle">nazism</text>
+  <text x="200" y="165" fill="#ffd166" font-size="13" font-family="Georgia,serif" text-anchor="middle">partid</text>
+  <text x="200" y="182" fill="#ffd166" font-size="13" font-family="Georgia,serif" text-anchor="middle">unic</text>
+  <g stroke="#fff" stroke-width="2.5" fill="none"><path d="M20 330 H380 M20 350 H380"/>
+  <path d="M60 322 l8 16 l-8 16 M140 322 l8 16 l-8 16 M220 322 l8 16 l-8 16 M300 322 l8 16 l-8 16"/></g>
+  <g fill="#fff"><rect x="30" y="300" width="8" height="80"/><rect x="190" y="300" width="8" height="80"/><rect x="360" y="300" width="8" height="80"/></g>
+  </svg>
+ghiceste:
+  intrebare: "În 1932 naziștii au devenit cel mai mare partid din parlamentul Germaniei. Cum au ajuns acolo?"
+  variante: "a) printr-o lovitură de stat · b) prin voturi, în timpul crizei economice · c) au fost numiți de alte state"
+  raspuns: |
+    **b) prin voturi.** În 1928 aveau doar 12 locuri în parlament (Reichstag); în iulie 1932, în plină criză, aveau 230. Oamenii disperați de șomaj și sărăcie au crezut promisiunile lui Hitler. Odată ajuns la putere, în 1933, el a desființat însă democrația care îl alesese.
+sectiuni:
+- id: comunism
+  titlu: "Comunismul în Rusia: de la Lenin la Stalin"
+  toc: Comunismul
+  md: |
+    Regimul **comunist** s-a bazat pe ideologia **marxistă** (a lui Karl Marx), adaptată de **V. I. Lenin** la situația Rusiei.
+
+    :::chain
+    - **1917** (25 octombrie / 7 noiembrie): bolșevicii lui Lenin preiau puterea. Ca să câștige poporul, Lenin încheie războiul și le dă **pământ țăranilor**.
+    - **1918–1921**: **războiul civil**, câștigat de bolșevici (comuniști).
+    - **1922**: se creează **URSS** (Uniunea Republicilor Sovietice Socialiste).
+    - **1924**: moare Lenin; urmează lupta pentru putere, câștigată de **I. V. Stalin**.
+    - **1928–1932**: primul **plan cincinal**: **industrializare accelerată** și **colectivizarea forțată** a agriculturii.
+    - **1936–1938**: **Marea Teroare**.
+    :::
+
+    **Stalin**, conducător unic al **partidului unic**, a impus **controlul strict al statului** asupra tuturor aspectelor vieții, **propaganda permanentă** și un sistem de **teroare și violență**. În **Marea Teroare** au fost eliminați adversarii reali și inventați ai dictatorului, inclusiv conducători din partid, din stat și din armată. **Milioane** de oameni au fost deportați în lagărele de muncă forțată din **Gulag** sau executați.
+
+    **Colectivizarea** a însemnat că țăranilor li s-au luat pământul și animalele, iar ei au fost obligați să lucreze în ferme ale statului. Cei care se opuneau erau deportați.
+
+    Un rol esențial l-a avut **cultul personalității**: sute de localități au primit numele lui Stalin, iar el era numit „**Părinte al Națiunii**” sau „Marele Arhitect al Comunismului”. Constituția din 1936 părea democratică, dar presa era cenzurată, școala supravegheată, istoria rescrisă și Biserica persecutată.
+- id: nazism
+  titlu: "Nazismul în Germania: Hitler"
+  toc: Nazismul
+  md: |
+    **Adolf Hitler** și-a scris ideile în cartea **„Mein Kampf”** („Lupta mea”), în **1924**, în închisoare:
+
+    :::cards
+    **Superioritatea „rasei germane”** o idee falsă, fără nicio bază științifică.
+    **Antisemitismul** ura violentă față de **evrei**, în centrul ideologiei naziste.
+    **Spațiul vital** Germania ar trebui să cucerească teritorii, mai ales în Est.
+    **Revanșa** schimbarea tratatelor de pace de după Primul Război Mondial (**revizionism**).
+    **Cultul conducătorului**, **anticomunismul** și ideile **antidemocratice**.
+    :::
+
+    Instrumentul lui politic a fost **Partidul Muncitoresc Național-Socialist German (NSDAP)**, care a câștigat voturi profitând de **criza economică din 1929–1933**:
+
+    | Alegeri | Locuri ale naziștilor în Reichstag | Locul partidului |
+    |---|---|---|
+    | 1928 | 12 | al IX-lea |
+    | 1930 | 107 | al II-lea |
+    | iulie 1932 | 230 | I |
+    | noiembrie 1932 | 196 | I |
+
+    Hitler a devenit **cancelar** (șef al guvernului) în **ianuarie 1933**, iar în **1934** a preluat controlul total, ca **Führer** („conducător”). Regimul s-a bazat pe **partidul unic** și pe ascultarea oarbă față de Führer, considerat **sursa dreptului**.
+
+    Ca să controleze oamenii, naziștii au creat un **Minister al Propagandei** (condus de **Joseph Goebbels**), care controla presa, radioul, filmul, teatrul și literatura. Opozanții erau urmăriți de poliția secretă, **Gestapo**, sau închiși în **lagăre de concentrare**. Copiii erau îndoctrinați în **Tineretul Hitlerist**. Evreii au fost persecutați: din 1935 le-au fost luate drepturile de cetățeni. Acesta a fost drumul spre **Holocaust**, pe care îl studiezi în unitatea următoare.
+- id: venn
+  titlu: "Asemănări și deosebiri"
+  toc: Comparația
+  md: |
+    Manualul îți cere o **diagramă Venn**: în mijloc asemănările, în părți trăsăturile proprii fiecărui regim.
+
+    [[lab venn]]
+
+    | | Comunism (URSS) | Nazism (Germania) |
+    |---|---|---|
+    | **Liderul** | Lenin, apoi **Stalin** | **Hitler** (Führer) |
+    | **Ideologia** | marxistă: lupta de clasă, fără proprietate privată | rasistă: „rasa superioară”, **antisemitism**, spațiu vital |
+    | **„Dușmanul”** | „exploatatorii”: marii proprietari, capitaliștii | evreii, alte etnii, comuniștii, opozanții |
+    | **Poliția politică și lagărele** | poliția politică, **Gulag** | **Gestapo**, lagăre de concentrare |
+    | **Economia** | a statului: **planuri cincinale**, **colectivizare** | proprietate privată, dar controlată de stat; înarmare |
+    | **Comun** | **partid unic**, **cultul personalității**, **propagandă**, **cenzură**, **teroare** | |
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** Pe baza tabelului cu alegerile din Germania, precizează legătura dintre numărul de locuri câștigate de naziști și situația economică.
+
+    **Rezolvare:** Locurile cresc de la **12 (1928)** la **107 (1930)** și **230 (iulie 1932)**, exact în anii **crizei economice** (1929–1933). Legătura: cu cât șomajul și sărăcia au crescut, cu atât mai mulți germani i-au votat pe naziști, care promiteau soluții rapide. Când economia a dat primele semne de revenire (noiembrie 1932), au pierdut locuri (196).
+    :::
+- id: romania
+  titlu: "Și în România?"
+  toc: În România
+  md: |
+    România interbelică era o monarhie constituțională. Partidele care voiau să distrugă statul democratic au fost privite ca un pericol.
+
+    :::ro Partidul Comunist scos în afara legii (1924)
+    În **1924**, prin **Legea Mârzescu**, Partidul Comunist din România a fost interzis, pentru că lucra pentru Internaționala Comunistă de la Moscova și contesta granițele României Mari. Comuniștii au activat apoi în ilegalitate, până în 1944. Tot în anii 1930 a crescut în România și o mișcare de extremă dreaptă, violentă și antisemită: **Garda de Fier** (Mișcarea Legionară).
+    :::
+pe_scurt:
+- "**Comunismul**: ideologie marxistă, adaptată de **Lenin**; bolșevicii iau puterea în Rusia în **1917**; războiul civil (1918–1921); **URSS** din 1922."
+- "**Stalin**: primul **plan cincinal** (1928–1932), **industrializare** accelerată, **colectivizare forțată**, **Marea Teroare** (1936–1938), **Gulag**, cultul personalității („Părinte al Națiunii”)."
+- "**Nazismul**: **Hitler**, **Mein Kampf** (1924): rasism, **antisemitism**, **spațiu vital**, revanșă, anticomunism, cultul conducătorului."
+- "**NSDAP** a crescut prin voturi în timpul crizei (12 locuri în 1928 → 230 în 1932); Hitler cancelar în **1933**, **Führer** în **1934**."
+- "Instrumente naziste: **propaganda** (Goebbels), **Gestapo**, lagăre de concentrare, persecutarea evreilor."
+- "Asemănări: **partid unic**, **lider cu putere absolută**, **cultul personalității**, **propagandă**, **cenzură**, **teroare**, **lagăre**."
+greseli:
+- ["Gulagul a fost poliția secretă a lui Hitler.", "Gulagul era sistemul de lagăre de muncă forțată din URSS; poliția secretă nazistă era Gestapo."]
+- ["Hitler a luat puterea printr-o lovitură de stat în 1923 și a condus de atunci Germania.", "Naziștii au crescut prin voturi în timpul crizei; Hitler a devenit cancelar în 1933 și Führer în 1934."]
+- ["Planul cincinal și colectivizarea au fost măsuri naziste.", "Sunt măsuri ale lui Stalin în URSS (primul plan cincinal: 1928–1932)."]
+- ["Comunismul și nazismul nu aveau nimic în comun, fiind dușmani.", "Ideologiile erau opuse, dar metodele semănau: partid unic, cult al liderului, propagandă, teroare, lagăre."]
+glosar:
+- [bolșevici, "partidul comunist condus de Lenin, care a preluat puterea în Rusia în 1917"]
+- [plan cincinal, "plan economic pe 5 ani, impus de stat în URSS"]
+- [colectivizare, "luarea pământului țăranilor și obligarea lor să lucreze în ferme ale statului"]
+- [Gulag, "sistemul de lagăre de muncă forțată din URSS"]
+- [cultul personalității, "lăudarea exagerată a liderului, prezentat ca fără greșeală"]
+- [antisemitism, "ura și discriminarea față de evrei"]
+- [Gestapo, "poliția secretă a statului nazist"]
+- [Führer, "„conducătorul”: titlul lui Hitler din 1934"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 2, studiul de caz „Comunismul. Nazismul” (inclusiv tabelul alegerilor din Germania)."
+- "[Great Purge](https://www.britannica.com/event/Great-Purge) (Britannica): Marea Teroare, 1936–1938."
+- "[Gulag](https://www.britannica.com/topic/Gulag) (Britannica): sistemul de lagăre de muncă forțată din URSS."
+- "[Mein Kampf](https://www.britannica.com/topic/Mein-Kampf) (Britannica): scrisă de Hitler în închisoare, 1924."
+- "[Nuremberg Laws](https://encyclopedia.ushmm.org/content/en/article/the-nuremberg-race-laws) (United States Holocaust Memorial Museum): legile din septembrie 1935 care le-au luat evreilor drepturile de cetățeni."
+- "[Repression of communists in the Kingdom of Romania](https://en.wikipedia.org/wiki/Repression_of_communists_in_the_Kingdom_of_Romania) (Wikipedia): interzicerea Partidului Comunist în 1924, prin Legea Mârzescu."
+linkuri_subsol:
+- [sua.html, "Lecția anterioară: Un model democratic – SUA"]
+- [recapitulare-u2.html, "Recapitulare: Perioada interbelică"]
+intrebari:
+- {id: "hn-m1", at: comunism, sec: comunism, t: mcq, q: "Ce a impus Stalin prin primul plan cincinal (1928–1932)?", o: ["industrializarea accelerată și colectivizarea forțată", "democrația și libertatea presei", "proprietatea privată asupra pământului"], a: 0, e: "Industrializare cu orice preț și colectivizarea forțată a agriculturii."}
+- {id: "hn-m2", at: comunism, sec: comunism, t: tf, q: "Marea Teroare a fost ordonată de Stalin în anii 1936–1938.", a: true, e: "Au fost eliminați adversarii reali și inventați; milioane de oameni au ajuns în Gulag sau au fost executați."}
+- {id: "hn-m3", at: nazism, sec: nazism, t: mcq, q: "În ce carte și-a expus Hitler ideile?", o: ["Mein Kampf", "Capitalul", "Tribuna femeii"], a: 0, e: "„Mein Kampf” („Lupta mea”), scrisă în închisoare, în 1924."}
+- {id: "hn-m4", at: nazism, sec: nazism, t: mcq, q: "În ce an a devenit Hitler Führer, cu putere totală în Germania?", o: ["1924", "1933", "1934"], a: 2, e: "Cancelar în ianuarie 1933, Führer în 1934."}
+- {id: "hn-m5", at: venn, sec: venn, t: mcq, q: "Care trăsătură era comună comunismului și nazismului?", o: ["antisemitismul ca ideologie de bază", "partidul unic", "colectivizarea agriculturii"], a: 1, e: "Partidul unic (și cultul personalității, propaganda, teroarea) apar în ambele regimuri."}
+- {id: "hn-m6", at: romania, sec: romania, t: tf, q: "În România interbelică, Partidul Comunist a fost interzis în 1924.", a: true, e: "Prin Legea Mârzescu; comuniștii au activat apoi în ilegalitate."}
+- {id: "hn-1", at: final, sec: venn, t: match, q: "Potrivește termenul cu explicația lui.", pairs: [["Gulag", "lagărele de muncă forțată din URSS"], ["Gestapo", "poliția secretă nazistă"], ["plan cincinal", "plan economic pe 5 ani al lui Stalin"], ["spațiu vital", "teritorii de cucerit în Est, după Hitler"]], e: "Gulag și plan cincinal: URSS (Stalin). Gestapo și spațiu vital: Germania (Hitler)."}
+- {id: "hn-2", at: final, sec: nazism, t: tf, q: "Partidul nazist a crescut cel mai mult în anii crizei economice din 1929–1933.", a: true, e: "De la 12 locuri (1928) la 230 (iulie 1932)."}
+- {id: "hn-3", at: final, sec: comunism, t: mcq, q: "Cine a câștigat lupta pentru putere în URSS după moartea lui Lenin (1924)?", o: ["Hitler", "Stalin", "Mussolini", "Roosevelt"], a: 1, e: "I. V. Stalin, care a devenit conducător unic."}
+- {id: "hn-4", at: final, sec: nazism, t: mcq, q: "Cine conducea Ministerul Propagandei în Germania nazistă?", o: ["Hermann Göring", "Joseph Goebbels", "Adolf Hitler", "Benito Mussolini"], a: 1, e: "Joseph Goebbels. Göring a creat Gestapo."}
+- {id: "hn-5", at: final, sec: comunism, t: tf, q: "Colectivizarea înseamnă că țăranii au primit mai mult pământ în proprietate privată.", a: false, e: "Fals: colectivizarea le-a luat țăranilor pământul, obligându-i să lucreze în ferme ale statului."}
+- {id: "hn-6", at: final, sec: nazism, t: mcq, q: "Care idee NU apare în Mein Kampf?", o: ["superioritatea rasei germane", "spațiul vital", "antisemitismul", "egalitatea tuturor oamenilor"], a: 3, e: "Nazismul nega egalitatea oamenilor, pe baza unor idei rasiste false."}
+- {id: "hn-7", at: final, sec: comunism, t: mcq, q: "Ce poreclă primise Stalin, în cultul personalității?", o: ["Führer", "Părinte al Națiunii", "Duce", "Marele Cancelar"], a: 1, e: "„Părinte al Națiunii” sau „Marele Arhitect al Comunismului”. Führer era Hitler, Duce era Mussolini."}
+- {id: "hn-8", at: final, sec: comunism, t: tf, q: "Primul plan cincinal a fost gândit pentru 5 ani, dar regimul l-a declarat îndeplinit mai devreme, pentru anii 1928–1932.", a: true, e: "A durat din 1928 până la sfârșitul lui 1932; propaganda a lăudat „îndeplinirea planului înainte de termen”, chiar dacă multe ținte nu fuseseră atinse."}

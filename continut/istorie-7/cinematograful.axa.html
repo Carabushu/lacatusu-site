@@ -1,0 +1,41 @@
+<style>#lab-cinema .zone{cursor:pointer}#lab-cinema .zone:focus:not(:focus-visible){outline:none}#lab-cinema.joc .hj{visibility:hidden}#lab-cinema .zone.sel>:first-child{stroke:#ffd166;stroke-width:4}#lab-cinema .zone.ok>:first-child{stroke:var(--good);stroke-width:4}</style>
+<div class="lab" id="lab-cinema">
+<h3>Laborator: de la Lumière la Chaplin</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește momentul</button></div>
+<svg viewBox="0 0 360 320" style="max-width:440px;margin:0 auto" role="img" aria-label="Axa timpului, cu evenimente pe care le poți atinge">
+<line x1="90" y1="10" x2="90" y2="310" stroke="currentColor" stroke-width="3"/>
+<g class="zone" data-k="lumiere"><rect x="4" y="14" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text class="hj" x="74" y="41" font-size="18" font-weight="700" text-anchor="end" fill="currentColor">1895</text><circle cx="90" cy="35" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="" x="108" y="41" font-size="17" fill="currentColor">frații Lumière</text></g>
+<g class="zone" data-k="indep"><rect x="4" y="64" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text class="hj" x="74" y="91" font-size="18" font-weight="700" text-anchor="end" fill="currentColor">1912</text><circle cx="90" cy="85" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="" x="108" y="91" font-size="17" fill="currentColor">„Independența României”</text></g>
+<g class="zone" data-k="jazz"><rect x="4" y="114" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text class="hj" x="74" y="141" font-size="18" font-weight="700" text-anchor="end" fill="currentColor">1927</text><circle cx="90" cy="135" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="" x="108" y="141" font-size="17" fill="currentColor">primul film sonor</text></g>
+<g class="zone" data-k="disney"><rect x="4" y="164" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text class="hj" x="74" y="191" font-size="18" font-weight="700" text-anchor="end" fill="currentColor">1928</text><circle cx="90" cy="185" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="" x="108" y="191" font-size="17" fill="currentColor">Mickey Mouse sonor</text></g>
+<g class="zone" data-k="jianu"><rect x="4" y="214" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text class="hj" x="74" y="241" font-size="18" font-weight="700" text-anchor="end" fill="currentColor">1928</text><circle cx="90" cy="235" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="" x="108" y="241" font-size="17" fill="currentColor">„Iancu Jianu”</text></g>
+<g class="zone" data-k="dictator"><rect x="4" y="264" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text class="hj" x="74" y="291" font-size="18" font-weight="700" text-anchor="end" fill="currentColor">1940</text><circle cx="90" cy="285" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="" x="108" y="291" font-size="17" fill="currentColor">„Dictatorul”</text></g>
+</svg>
+<div class="out" aria-live="polite">Atinge un moment ca să afli ce s-a întâmplat atunci în istoria filmului. În provocare, anii se ascund.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Pe axă sunt doar câteva momente din istoria filmului.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-cinema'), out = lab.querySelector('.out'), INFO = {"lumiere": ["1895: frații Lumière", "Au prezentat la Paris, contra cost, primele proiecții publice cu „cinematograful”, aparatul lor care filma și proiecta. Filmele erau scurte și mute."], "indep": ["1912: „Independența României”", "Unul dintre primele lungmetraje românești (regia: Aristide Demetriade; producător: Grigore Brezeanu), despre războiul din 1877–1878. Premiera: septembrie 1912, la București."], "jazz": ["1927: „Cântărețul de jazz”", "Primul lungmetraj cu replici și cântece sincronizate cu imaginea: începe epoca filmului sonor (vorbit)."], "disney": ["1928: Mickey Mouse sonor", "Disney lansează „Steamboat Willie”, desenul animat cu Mickey Mouse care a avut sunet sincronizat. Manualul îl numește „prima animație”; desene animate existau însă de pe la 1908."], "jianu": ["1928: „Iancu Jianu”", "Film mut românesc de aventuri, în regia lui Horia Igiroșanu (imaginea de pe prima pagină a unității din manual)."], "dictator": ["1940: „Dictatorul”", "Filmul lui Charlie Chaplin care îl ridiculizează pe Hitler (realizat din 1938, lansat în 1940). E primul film în care Chaplin vorbește cu adevărat."]}, Q0 = [{"p": "Atinge momentul în care s-a <b>născut</b> cinematograful.", "k": ["lumiere"], "e": "1895, frații Lumière, în Franța."}, {"p": "Atinge <b>primul film sonor</b>.", "k": ["jazz"], "e": "„Cântărețul de jazz”, 1927."}, {"p": "Atinge filmul în care Charlie Chaplin ridiculizează un dictator.", "k": ["dictator"], "e": "„Dictatorul”, lansat în 1940."}, {"p": "Atinge un film <b>românesc</b> de pe axă.", "k": ["indep", "jianu"], "e": "„Independența României” (1912) și „Iancu Jianu” (1928) sunt filme românești mute."}, {"p": "Atinge anul în care Disney a lansat desenul animat sonor cu Mickey Mouse.", "k": ["disney"], "e": "1928, „Steamboat Willie”."}], START = "Atinge un moment ca să afli ce s-a întâmplat atunci în istoria filmului. În provocare, anii se ascund.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const zones = [...lab.querySelectorAll('.zone')];
+const mark = (k, c) => zones.forEach(z => { if (z.dataset.k === k) z.classList.toggle(c, true); });
+const clear = () => zones.forEach(z => z.classList.remove('ok', 'sel'));
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (!q.all || got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+zones.forEach(z => { z.setAttribute('tabindex', '0'); z.setAttribute('role', 'button'); if (!z.getAttribute('aria-label')) z.setAttribute('aria-label', INFO[z.dataset.k][0]);
+  z.addEventListener('click', () => tap(z)); z.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tap(z); } }); });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

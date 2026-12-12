@@ -1,0 +1,130 @@
+slug: democratie-totalitarism
+titlu: "Cetățean și stat în democrație și în totalitarism"
+eticheta: "Istorie · Unitatea 2 · Lecția 5 din 7"
+intrebare: "Cine ar trebui să fie mai important: tu sau statul?"
+intro: "După Primul Război Mondial, statele au răspuns la întrebarea asta în două feluri opuse. În **democrații**, statul apără drepturile cetățeanului. În regimurile **totalitare**, cetățeanul trebuie să se supună statului în tot."
+durata: cam 25 de minute
+descriere: "Cetățean și stat în democrație și în totalitarism, pentru clasa a VII-a: rolul statului după Primul Război Mondial, regimurile democratice, comunismul, fascismul, nazismul, trăsăturile regimurilor totalitare."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="În stânga, mulți oameni care pun buletine într-o urnă; în dreapta, un singur portret uriaș care privește spre un șir de oameni mici, toți la fel">
+  <g fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="2.5">
+  <rect x="60" y="240" width="90" height="70" rx="6"/>
+  <circle cx="45" cy="200" r="12"/><circle cx="105" cy="190" r="12"/><circle cx="165" cy="200" r="12"/>
+  <rect x="235" y="70" width="130" height="160" rx="6"/>
+  <circle cx="300" cy="130" r="32"/><path d="M255 225 Q300 175 345 225"/>
+  </g>
+  <g fill="#ffd166"><rect x="90" y="215" width="14" height="22" transform="rotate(-10 97 226)"/><rect x="40" y="225" width="12" height="18"/><rect x="160" y="225" width="12" height="18"/></g>
+  <g fill="#fff"><circle cx="245" cy="300" r="9"/><circle cx="275" cy="300" r="9"/><circle cx="305" cy="300" r="9"/><circle cx="335" cy="300" r="9"/><circle cx="365" cy="300" r="9"/>
+  <rect x="238" y="312" width="14" height="30"/><rect x="268" y="312" width="14" height="30"/><rect x="298" y="312" width="14" height="30"/><rect x="328" y="312" width="14" height="30"/><rect x="358" y="312" width="14" height="30"/></g>
+  <path d="M200 60 L200 360" stroke="#fff" stroke-width="2" stroke-dasharray="6 6"/>
+  </svg>
+ghiceste:
+  intrebare: "Un elev scrie pe un blog că nu-i place cum conduce guvernul. A doua zi e arestat, iar școala îl exmatriculează. În ce fel de stat se poate întâmpla asta?"
+  variante: "a) într-un regim democratic · b) într-un regim totalitar · c) în orice stat, e normal"
+  raspuns: |
+    **b) într-un regim totalitar.** Acolo statul controlează tot (presa, școala, justiția), iar cine nu se supune e pedepsit. Într-o democrație, **libertatea de exprimare** e un drept: poți critica guvernul fără să fii pedepsit. În perioada interbelică, ambele tipuri de regimuri au existat în Europa.
+sectiuni:
+- id: statul
+  titlu: "Războiul face statul mai puternic"
+  toc: Rolul statului
+  md: |
+    Primul Război Mondial a schimbat felul în care oamenii vedeau **statul**. În război, statul a mobilizat oameni și resurse, a coordonat armata, a păstrat unitatea și a susținut moralul populației.
+
+    După război, statul a condus **refacerea economică** și s-a implicat în relațiile dintre grupurile sociale, mai ales în anii de criză. La presiunea **sindicatelor**, a stabilit și **nivelul salariilor**, **durata zilei de muncă** și alte **măsuri de protecție socială**. Oamenii au început să aibă **încredere în stat**, crezând că poate aduce prosperitate și siguranță.
+
+    Dar statele au folosit această autoritate crescută în feluri foarte diferite. De aici, două tipuri de regimuri politice.
+- id: democratie
+  titlu: "Regimurile democratice"
+  toc: Democrația
+  md: |
+    **Democrațiile** s-au păstrat și s-au consolidat în țările cu **tradiție democratică**: **SUA**, **Marea Britanie**, **Franța**, **țările scandinave**. Și acolo războiul a adus reforme: statul a avut un rol mai mare în **echilibrul social** și în **respectarea drepturilor și libertăților cetățenești**.
+
+    :::cards
+    **Marea Britanie** monarhie parlamentară: un rege și un prim-ministru care răspunde în fața Parlamentului ales.
+    **Franța** republică: președinte ales și un șef de guvern care răspunde în fața Camerei Deputaților.
+    **State noi sau reîntregite** Cehoslovacia, Iugoslavia, Polonia, **România** au adoptat constituții democratice; la fel Germania și Austria, devenite republici.
+    :::
+
+    Democrația **n-a supraviețuit peste tot**. În unele state, greutățile au dus la **regimuri autoritare** (dictaturi) sau **totalitare**.
+
+    :::ro De la Constituția din 1923 la dictatura regală
+    România Mare a adoptat în **1923** o constituție democratică: monarhie constituțională, cu drepturi și libertăți garantate și cu separarea puterilor. În **februarie 1938**, regele **Carol al II-lea** a impus o nouă constituție și un **regim autoritar** (dictatura regală): partidele au fost desființate, iar puterea s-a concentrat în mâinile regelui.
+    :::
+- id: totalitarism
+  titlu: "Regimurile totalitare"
+  toc: Totalitarismul
+  md: |
+    Greutățile războiului, nemulțumirea față de **tratatele de pace** și **crizele economice** au ajutat ascensiunea **regimurilor totalitare**:
+
+    | Ideologia | Liderul | Partidul | Unde și când a ajuns la putere |
+    |---|---|---|---|
+    | **comunism** | **Vladimir Ilici Lenin** | Partidul Bolșevic | Rusia, **1917** |
+    | **fascism** | **Benito Mussolini** | Partidul Național Fascist | Italia, **1922** (Marșul asupra Romei) |
+    | **nazism** | **Adolf Hitler** | Partidul Nazist (NSDAP) | Germania, **1933** |
+
+    **Totalitarism** = **statul controlează toate aspectele vieții** (economia, presa, școala, cultura, chiar și viața privată), iar **interesul cetățeanului e subordonat interesului statului**. Pentru aceste regimuri, democrația e slabă și nu poate servi interesul național, iar libertatea individului slăbește grupul. De aceea statul se crede îndreptățit să-i **pedepsească** pe toți cei care nu se supun.
+
+    Justiția nu mai apără **individul**, ci „grupul”: **clasa proletară** în Rusia, **statul** în Italia, **rasa** în Germania.
+
+    [[lab sortare]]
+- id: comparatie
+  titlu: "Față în față: cetățeanul în cele două regimuri"
+  toc: Comparație
+  md: |
+    | | Democrație | Totalitarism |
+    |---|---|---|
+    | **Partide** | mai multe, care se întrec în alegeri | **partid unic** |
+    | **Conducătorii** | aleși prin vot liber, pot fi schimbați | un **lider** cu putere absolută, lăudat prin **cultul personalității** |
+    | **Presa** | liberă | **cenzură** și **propagandă** |
+    | **Drepturile omului** | respectate și apărate | încălcate; teroare, poliție politică, lagăre |
+    | **Justiția** | apără individul | apără regimul și „grupul” |
+
+
+    **Benito Mussolini** (1883–1945), fost socialist, a întemeiat **Partidul Fascist**. După **Marșul asupra Romei** (**1922**) a devenit prim-ministru și a instaurat regimul totalitar **fascist**, cu drepturi și libertăți restrânse. S-a aliat cu Hitler și a fost înlăturat în 1943.
+
+    :::box Exemplu rezolvat (ca la test)
+    **Cerința:** „Statul nazist s-a amestecat în viața de zi cu zi: germanii erau controlați la locul de muncă de Frontul Nazist al Muncii, copiii erau îndoctrinați la școală, iar naziștii au încercat să înlocuiască Biblia cu Mein Kampf.” Menționează două drepturi și libertăți încălcate.
+
+    **Rezolvare:** Cauți ce nu mai era voie: (1) **libertatea de gândire și de exprimare** (copiii îndoctrinați, o singură ideologie); (2) **libertatea religioasă** (atacul asupra credinței tradiționale). Două drepturi, fiecare legat de o informație din sursă.
+    :::
+pe_scurt:
+- "După Primul Război Mondial a crescut **autoritatea statului**: refacere, salarii, durata zilei de muncă, protecție socială."
+- "**Democrațiile** s-au păstrat în SUA, Marea Britanie, Franța, țările scandinave; au apărut constituții democratice și în state noi (inclusiv România, 1923). Democrația n-a supraviețuit peste tot."
+- "Cauzele **totalitarismului**: greutățile războiului, nemulțumirea față de tratatele de pace, crizele economice."
+- "**Comunism** (Lenin, Rusia, 1917), **fascism** (Mussolini, Italia, 1922), **nazism** (Hitler, Germania, 1933)."
+- "Totalitarism = statul controlează toate aspectele vieții, interesul individului e subordonat statului; partid unic, lider absolut, cenzură, propagandă, teroare."
+- "Justiția totalitară apără grupul: **clasa proletară** (Rusia), **statul** (Italia), **rasa** (Germania)."
+greseli:
+- ["Fascismul a fost instaurat de Hitler în Germania.", "Fascismul a fost instaurat de Mussolini în Italia (1922); Hitler a instaurat nazismul în Germania (1933)."]
+- ["În regimurile totalitare statul apără drepturile individului.", "În totalitarism interesul individului e subordonat statului, iar drepturile sunt încălcate."]
+- ["După Primul Război Mondial toate statele Europei au rămas democrații.", "Democrația n-a supraviețuit peste tot: au apărut regimuri autoritare și totalitare (Rusia, Italia, Germania etc.)."]
+- ["Comunismul s-a instalat în Rusia în 1933.", "Bolșevicii (comuniștii) lui Lenin au preluat puterea în Rusia în 1917."]
+glosar:
+- [regim politic, "felul în care e organizată și exercitată puterea într-un stat"]
+- [democrație, "regim în care puterea vine de la popor, prin alegeri libere, iar drepturile omului sunt respectate"]
+- [totalitarism, "regim în care statul controlează toate aspectele vieții, iar individul e subordonat statului"]
+- [regim autoritar, "dictatură care limitează libertățile, dar nu controlează chiar toată viața oamenilor"]
+- [ideologie, "un sistem de idei despre cum ar trebui să fie organizată societatea"]
+- [partid unic, "singurul partid permis într-un stat"]
+- [sindicat, "organizație a angajaților care își apără drepturile (salariu, program)"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 2, lecția „Cetățean și stat în democrație și în totalitarism”."
+- "[Constitution of Romania (1923)](https://en.wikipedia.org/wiki/1923_Constitution_of_Romania) (Wikipedia): constituția democratică a României Mari."
+- "[1938 Constitution of Romania](https://en.wikipedia.org/wiki/1938_Constitution_of_Romania) (Wikipedia): constituția regimului autoritar al lui Carol al II-lea (februarie 1938)."
+- "[March on Rome](https://www.britannica.com/event/March-on-Rome) (Britannica): octombrie 1922, Mussolini prim-ministru."
+- "[Totalitarianism](https://www.britannica.com/topic/totalitarianism) (Britannica): trăsăturile regimurilor totalitare."
+linkuri_subsol:
+- [crize-economice.html, "Lecția anterioară: Crize economice"]
+- [sua.html, "Lecția următoare: Un model democratic – SUA"]
+intrebari:
+- {id: "hd-m1", at: statul, sec: statul, t: tf, q: "După Primul Război Mondial, la presiunea sindicatelor, statul s-a implicat în stabilirea salariilor și a duratei zilei de muncă.", a: true, e: "Astfel a crescut încrederea oamenilor în stat."}
+- {id: "hd-m2", at: democratie, sec: democratie, t: mcq, q: "Care dintre aceste state a rămas democrație în toată perioada interbelică?", o: ["Italia", "Marea Britanie", "Germania"], a: 1, e: "Marea Britanie, monarhie parlamentară. Italia a devenit fascistă (1922), Germania nazistă (1933)."}
+- {id: "hd-m3", at: totalitarism, sec: totalitarism, t: match, q: "Potrivește ideologia cu liderul ei.", pairs: [["comunism", "Lenin"], ["fascism", "Mussolini"], ["nazism", "Hitler"]], e: "Comunism: Rusia 1917; fascism: Italia 1922; nazism: Germania 1933."}
+- {id: "hd-m4", at: comparatie, sec: comparatie, t: mcq, q: "Ce NU se întâlnește într-un regim totalitar?", o: ["partidul unic", "presa liberă", "cultul conducătorului"], a: 1, e: "În totalitarism presa e cenzurată și folosită pentru propagandă."}
+- {id: "hd-1", at: final, sec: totalitarism, t: mcq, q: "Regimul fascist a fost instaurat în:", o: ["Germania, 1933", "Italia, 1922", "Rusia, 1917", "Spania, 1939"], a: 1, e: "Mussolini, după Marșul asupra Romei (1922)."}
+- {id: "hd-2", at: final, sec: totalitarism, t: tf, q: "În regimurile totalitare, interesul individual al cetățeanului este subordonat interesului statului.", a: true, e: "Aceasta e esența totalitarismului."}
+- {id: "hd-3", at: final, sec: totalitarism, t: mcq, q: "Care NU a fost o cauză a ascensiunii regimurilor totalitare?", o: ["greutățile războiului", "nemulțumirea față de tratatele de pace", "crizele economice", "prosperitatea și stabilitatea"], a: 3, e: "Totalitarismele au profitat de greutăți și nemulțumiri, nu de prosperitate."}
+- {id: "hd-4", at: final, sec: totalitarism, t: match, q: "Pentru fiecare regim, ce „grup” apăra justiția?", pairs: [["comunism (Rusia)", "clasa proletară"], ["fascism (Italia)", "statul"], ["nazism (Germania)", "rasa"]], e: "Justiția totalitară nu mai apără individul, ci grupul."}
+- {id: "hd-5", at: final, sec: democratie, t: tf, q: "Franța interbelică era o monarhie parlamentară.", a: false, e: "Fals: Franța era republică, cu președinte ales; Marea Britanie era monarhie parlamentară."}
+- {id: "hd-6", at: final, sec: comparatie, t: mcq, q: "Într-un regim democratic, conducătorii:", o: ["sunt aleși prin vot liber și pot fi schimbați", "conduc pe viață", "sunt numiți de partidul unic", "nu pot fi criticați"], a: 0, e: "Alegerile libere între mai multe partide sunt semnul democrației."}
+- {id: "hd-7", at: final, sec: democratie, t: mcq, q: "Ce regim a instaurat Carol al II-lea în România, în 1938?", o: ["democratic", "autoritar (dictatura regală)", "comunist", "republican"], a: 1, e: "Constituția din februarie 1938 a concentrat puterea în mâinile regelui."}

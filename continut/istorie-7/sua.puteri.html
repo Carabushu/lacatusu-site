@@ -1,0 +1,46 @@
+<style>#lab-puteri .zone{cursor:pointer}#lab-puteri .zone:focus:not(:focus-visible){outline:none}#lab-puteri.joc .hj{visibility:hidden}#lab-puteri .zone.sel>:first-child{stroke:#ffd166;stroke-width:4}#lab-puteri .zone.ok>:first-child{stroke:var(--good);stroke-width:4}</style>
+<div class="lab" id="lab-puteri">
+<h3>Laborator: cum e împărțită puterea în SUA</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: cine face ce?</button></div>
+<svg viewBox="0 0 400 470" style="max-width:520px;margin:0 auto" role="img" aria-label="Schema puterilor în statul american: Congresul, Președintele, Curtea Supremă și poporul care votează">
+<defs><marker id="sg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#a46b00"/></marker></defs>
+<g class="zone" data-k="congres"><rect x="6" y="6" width="388" height="150" rx="14" fill="#e9f1fb" stroke="#0b4f8a" stroke-width="3"/>
+<text x="200" y="36" text-anchor="middle" font-size="20" font-weight="700" fill="#0b4f8a">Congresul</text><text x="200" y="58" text-anchor="middle" font-size="15" fill="#333">puterea legislativă: votează legile</text></g>
+<g class="zone" data-k="senat"><rect x="22" y="72" width="170" height="72" rx="10" fill="#fff" stroke="#0b4f8a" stroke-width="2"/><text x="107" y="102" text-anchor="middle" font-size="17" font-weight="700" fill="#0b4f8a">Senatul</text><text x="107" y="126" text-anchor="middle" font-size="15" fill="#333">aleși pe 6 ani</text></g>
+<g class="zone" data-k="camera"><rect x="208" y="72" width="170" height="72" rx="10" fill="#fff" stroke="#0b4f8a" stroke-width="2"/><text x="293" y="98" text-anchor="middle" font-size="16" font-weight="700" fill="#0b4f8a">Camera Reprez.</text><text x="293" y="126" text-anchor="middle" font-size="15" fill="#333">aleși pe 2 ani</text></g>
+<g class="zone" data-k="presedinte"><rect x="6" y="172" width="186" height="140" rx="14" fill="#fdecea" stroke="#b3261e" stroke-width="3"/>
+<text x="99" y="204" text-anchor="middle" font-size="19" font-weight="700" fill="#b3261e">Președintele</text><text x="99" y="228" text-anchor="middle" font-size="15" fill="#333">puterea executivă</text><text x="99" y="256" text-anchor="middle" font-size="15" fill="#333">ales pe 4 ani</text><text x="99" y="280" text-anchor="middle" font-size="15" fill="#333">drept de veto</text></g>
+<g class="zone" data-k="curte"><rect x="208" y="172" width="186" height="140" rx="14" fill="#eef7ee" stroke="#1d7a3a" stroke-width="3"/>
+<text x="301" y="204" text-anchor="middle" font-size="18" font-weight="700" fill="#1d7a3a">Curtea Supremă</text><text x="301" y="228" text-anchor="middle" font-size="15" fill="#333">puterea judecătorească</text><text x="301" y="256" text-anchor="middle" font-size="15" fill="#333">9 judecători</text><text x="301" y="280" text-anchor="middle" font-size="15" fill="#333">numiți pe viață</text></g>
+<g stroke="#a46b00" stroke-width="3" fill="none" marker-end="url(#sg)"><path d="M140 394 L100 318"/><path d="M200 394 L200 162"/></g>
+<text x="60" y="360" font-size="15" fill="currentColor">aleg</text><text x="208" y="350" font-size="15" fill="currentColor">aleg</text>
+<g class="zone" data-k="popor"><rect x="80" y="396" width="240" height="66" rx="14" fill="#fff6dc" stroke="#a46b00" stroke-width="3"/><text x="200" y="424" text-anchor="middle" font-size="19" font-weight="700" fill="#7a4410">Poporul</text><text x="200" y="448" text-anchor="middle" font-size="15" fill="#333">vot universal din 1920</text></g>
+</svg>
+<div class="out" aria-live="polite">Atinge o instituție ca să afli ce rol are. Separarea puterilor înseamnă că nicio instituție nu le are pe toate.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Schemă simplificată, pentru perioada interbelică.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-puteri'), out = lab.querySelector('.out'), INFO = {"congres": ["Congresul (puterea legislativă)", "Votează legile. Are două camere alese: Senatul și Camera Reprezentanților. Nu-l poate demite pe președinte doar pentru că nu-i place politica lui."], "senat": ["Senatul", "Senatorii sunt aleși pe 6 ani, câte doi din fiecare stat. În perioada interbelică erau 96 (48 de state); azi sunt 100."], "camera": ["Camera Reprezentanților", "Membrii sunt aleși pe 2 ani, după populația fiecărui stat. Sunt 435 din 1913 (în schema din manual apare greșit 453)."], "presedinte": ["Președintele (puterea executivă)", "Ales o dată la 4 ani, conduce guvernul și are toată puterea executivă. Are <b>drept de veto</b>: se poate opune legilor votate de Congres. Numește judecătorii Curții Supreme."], "curte": ["Curtea Supremă (puterea judecătorească)", "9 judecători numiți pe viață de președinte. Judecă și dacă legile respectă Constituția din 1787."], "popor": ["Poporul", "Alege prin vot universal Congresul și (prin marii electori) președintele. Din 1920 votează și femeile."]}, Q0 = [{"p": "Cine are <b>drept de veto</b> asupra legilor?", "k": ["presedinte"], "e": "Președintele se poate opune legilor votate de Congres."}, {"p": "Ce instituție <b>votează legile</b>?", "k": ["congres", "senat", "camera"], "e": "Congresul (Senatul + Camera Reprezentanților) are puterea legislativă."}, {"p": "Unde sunt <b>9 judecători numiți pe viață</b>?", "k": ["curte"], "e": "Curtea Supremă, puterea judecătorească."}, {"p": "Ce cameră a Congresului se alege la fiecare <b>2 ani</b>?", "k": ["camera"], "e": "Camera Reprezentanților; senatorii au mandat de 6 ani."}, {"p": "Cine deține <b>puterea executivă</b>?", "k": ["presedinte"], "e": "Președintele, ales pe 4 ani."}, {"p": "De la cine pornește toată puterea, prin vot?", "k": ["popor"], "e": "Poporul alege Congresul și președintele: asta e democrația."}], START = "Atinge o instituție ca să afli ce rol are. Separarea puterilor înseamnă că nicio instituție nu le are pe toate.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const zones = [...lab.querySelectorAll('.zone')];
+const mark = (k, c) => zones.forEach(z => { if (z.dataset.k === k) z.classList.toggle(c, true); });
+const clear = () => zones.forEach(z => z.classList.remove('ok', 'sel'));
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (!q.all || got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+zones.forEach(z => { z.setAttribute('tabindex', '0'); z.setAttribute('role', 'button'); if (!z.getAttribute('aria-label')) z.setAttribute('aria-label', INFO[z.dataset.k][0]);
+  z.addEventListener('click', () => tap(z)); z.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tap(z); } }); });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

@@ -1,0 +1,52 @@
+<div class="lab" id="lab-productie">
+<h3>Laborator: producția industrială în anii crizei</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: citește graficul</button></div>
+<div class="tabs ani"><button data-a="0" aria-pressed="true">1929</button><button data-a="1" aria-pressed="false">1930</button><button data-a="2" aria-pressed="false">1932</button><button data-a="3" aria-pressed="false">1938</button></div>
+<svg viewBox="0 0 420 330" style="max-width:640px;margin:0 auto" role="img" aria-label="Grafic cu bare: producția industrială a șapte țări în anul ales, față de 1929 (100)">
+<g class="ax" font-size="15" fill="currentColor"></g>
+<g class="bars"></g>
+</svg>
+<div class="out" aria-live="polite">Alege un an. Fiecare bară arată producția industrială a țării față de 1929, când a fost 100. Atinge o bară ca să afli de ce a crescut sau a scăzut.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Datele (indice, 1929 = 100) sunt cele din tabelul manualului, după istoricii Pierre Milza și Serge Berstein. Bara URSS din 1938 (424) e tăiată sus, ca să încapă.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-productie'), out = lab.querySelector('.out'), bars = lab.querySelector('.bars'), ax = lab.querySelector('.ax');
+const ANI = [1929, 1930, 1932, 1938];
+const D = { 'SUA': [100, 81, 54, 92], 'Germania': [100, 88, 58, 116], 'M. Brit.': [100, 92, 83, 124], 'Franța': [100, 100, 77, 83], 'Italia': [100, 92, 67, 100], 'Japonia': [100, 95, 98, 171], 'URSS': [100, 131, 183, 424] };
+const WHY = {
+ 'SUA': 'SUA au fost lovite cel mai tare: criza a pornit chiar de la bursa din New York. În 1932 produceau cam jumătate cât în 1929. New Deal (din 1933) a adus redresarea, dar în 1938 nivelul din 1929 nu fusese încă atins.',
+ 'Germania': 'Germania depindea de împrumuturile americane, retrase după crah: șomaj uriaș în 1932. După 1933, regimul nazist a crescut producția mai ales prin înarmare.',
+ 'M. Brit.': 'Marea Britanie: scădere mai mică decât în SUA și Germania; în anii 1930 producția a crescut din nou, inclusiv pentru pregătirea militară.',
+ 'Franța': 'Criza a ajuns mai târziu în Franța (1930 = 100), dar redresarea a fost lentă: în 1938 tot sub nivelul din 1929.',
+ 'Italia': 'Scădere puternică până în 1932, apoi revenire la nivelul din 1929, cu intervenția statului fascist în economie.',
+ 'Japonia': 'Japonia a ieșit repede din criză și a crescut mult prin industria de armament, pregătind războiul din Asia.',
+ 'URSS': 'URSS avea economie controlată de stat, aproape ruptă de piața mondială, deci criza n-a atins-o. Planurile cincinale au forțat industrializarea, cu prețul colectivizării, al foametei și al terorii.'
+};
+let a = 0, mode = 'ex', Q = [], r = 0, score = 0, first = true;
+const C = Object.keys(D), H = 250, top = 30, max = 200, X0 = 44, DX = 53, BW = 40, y = v => top + H - Math.min(v, max) * H / max;
+ax.innerHTML = [0, 50, 100, 150, 200].map(v => `<line x1="${X0}" x2="414" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${X0 - 4}" y="${y(v) + 4}" text-anchor="end">${v}</text>`).join('') + `<line x1="${X0}" x2="414" y1="${y(100)}" y2="${y(100)}" stroke="currentColor" stroke-dasharray="6 4"/>`;
+const draw = (sel) => { bars.innerHTML = C.map((c, i) => { const v = D[c][a], x = X0 + 6 + i * DX;
+  return `<g class="bar" data-c="${c}" tabindex="0" role="button" aria-label="${c}: ${v}" style="cursor:pointer"><rect x="${x}" y="${y(v)}" width="${BW}" height="${top + H - y(v)}" rx="4" fill="${c === sel ? '#ffd166' : 'var(--acc)'}"/>` +
+   `<text x="${x + BW / 2}" y="${y(v) - 6}" text-anchor="middle" font-size="15" font-weight="700" fill="currentColor">${v}${v > max ? ' ↑' : ''}</text><text x="${x + BW / 2}" y="${top + H + 22}" text-anchor="middle" font-size="12" fill="currentColor">${c}</text></g>`; }).join('');
+  bars.querySelectorAll('.bar').forEach(g => { g.addEventListener('click', () => tap(g.dataset.c)); g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tap(g.dataset.c); } }); }); };
+const setA = i => { a = i; lab.querySelectorAll('[data-a]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.a === a)); draw(); };
+lab.querySelectorAll('[data-a]').forEach(b => b.addEventListener('click', () => { setA(+b.dataset.a); if (mode === 'ex') out.innerHTML = `Anul ${ANI[a]}: atinge o bară ca să afli ce s-a întâmplat în țara aceea.`; }));
+const Q0 = [
+ { p: 'Alege anul <b>1932</b> și atinge țara cu <b>cea mai mică</b> producție.', an: 2, k: 'SUA', e: 'SUA: 54, adică puțin peste jumătate din 1929.' },
+ { p: 'Atinge singura țară a cărei producție a <b>crescut</b> chiar în anii crizei (1930–1932).', an: null, k: 'URSS', e: 'URSS: economie de stat, izolată de piața mondială, cu industrializare forțată prin planul cincinal.' },
+ { p: 'Alege <b>1938</b> și atinge țara <b>extraeuropeană</b> (în afara Europei) care aproape și-a dublat producția față de 1929.', an: 3, k: 'Japonia', e: 'Japonia: 171, mai ales prin industria de armament.' },
+ { p: 'Alege <b>1938</b> și atinge țara care avea <b>exact</b> producția din 1929.', an: 3, k: 'Italia', e: 'Italia: 100.' },
+ { p: 'Alege <b>1930</b> și atinge țara pe care criza încă nu o atinsese deloc (tot 100).', an: 1, k: 'Franța', e: 'Franța: criza a ajuns acolo mai târziu.' }
+];
+const ask = () => { first = true; if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b>`; return; } out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = c => { if (mode === 'ex') { draw(c); out.innerHTML = `<b>${c}, ${ANI[a]}: ${D[c][a]}</b> (1929 = 100). ${WHY[c]}`; return; }
+  if (r >= Q.length) return; const q = Q[r];
+  if (q.an !== null && a !== q.an) { out.innerHTML = `Întâi alege anul <b>${ANI[q.an]}</b> de pe butoanele de sus. ${q.p}`; return; }
+  if (c === q.k) { if (first) score++; draw(c); out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3000); }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> ${c} are ${D[c][a]} în ${ANI[a]}. Mai încearcă: ${q.p}`; } };
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m; lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; setA(0); ask(); } else { setA(0); out.innerHTML = 'Alege un an, apoi atinge o bară.'; } }));
+draw();
+}
+</script>
