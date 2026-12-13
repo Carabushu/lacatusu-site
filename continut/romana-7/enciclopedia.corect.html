@@ -1,0 +1,31 @@
+<style>#lab-corect .txt2{font-size:17px;line-height:2.5;background:var(--bg);border-radius:8px;padding:10px 14px;margin:0 0 10px}#lab-corect .tw{font:inherit;font-size:17px;min-height:38px;line-height:1.45;text-align:left;padding:4px 6px;margin:0 1px;border-radius:6px;border:2px dashed var(--acc);background:transparent;color:var(--ink);cursor:pointer}#lab-corect .tw.cur{background:#ffd166;color:#10131a;border-style:solid}#lab-corect .tw.ok{border:2px solid var(--good);background:transparent}#lab-corect .tw.sel{background:var(--acc);color:#fff}#lab-corect .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}#lab-corect .zones{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-corect .zones button{min-height:64px;font-weight:700;border:2px solid var(--acc)}#lab-corect .ord li{margin:6px 0}</style><div class="lab" id="lab-corect">
+<h3>Laborator: ce spune, de fapt, articolul?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: corect sau incorect</button></div>
+<div class="ctrl"></div><div class="zones"></div>
+<div class="out" aria-live="polite">Atinge o afirmație ca să vezi dacă articolul despre porțelan o susține. Așa verifici că ai înțeles un text informativ.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Afirmațiile urmează exercițiul din manual, rescris.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-corect'), out = lab.querySelector('.out'), T = [["China a devenit celebră pentru porțelanul „alb cu albastru”.", "da", "Articolul spune chiar asta: decorul albastru de cobalt sub glazură a făcut faima Chinei."], ["Porțelanul e apreciat pentru albul pur, duritate și transparență.", "da", "Cele trei calități sunt numite în primul paragraf."], ["Cel mai important atelier de pictat porțelan era la Jingdezhen.", "nu", "Jingdezhen era cea mai mare zonă de producție. Atelierele de pictat ale curții s-au deschis la Beijing, sub dinastia Qing."], ["În nord, cuptoarele ardeau lemn, iar în sud, cărbune.", "nu", "Invers: în nord cărbune (era din belșug), în sud lemn."], ["Albastrul, galbenul și negrul se obțineau toate din fier.", "nu", "Albastrul se obținea din cobalt sau fier; galbenul și negrul din fier."], ["Porțelanul era folosit doar pentru vesela curții imperiale.", "nu", "Vesela era și pentru oamenii de rând; se făceau și vase de templu, figurine, țigle."], ["Prima țară europeană care a comandat porțelan chinezesc a fost Portugalia.", "da", "Din secolul al XVI-lea; apoi Olanda, Anglia, Suedia, Germania."], ["Exportul de porțelan chinezesc a început în epoca Ming.", "nu", "A început mai devreme, sub dinastia Tang; arheologii l-au găsit în Irak, Egipt, Africa de Est."]], Z = {"da": "Corect, după text", "nu": "Incorect"}, START = "Atinge o afirmație ca să vezi dacă articolul despre porțelan o susține. Așa verifici că ai înțeles un text informativ.";
+let mode = 'ex', cur = null, done = new Set(), first = new Set(), score = 0;
+const box = lab.querySelector('.ctrl'), zb = lab.querySelector('.zones');
+zb.innerHTML = Object.keys(Z).map(k => `<button data-z="${k}">${Z[k]}</button>`).join('');
+const draw = () => { box.innerHTML = T.map((t, k) => `<button data-t="${k}" aria-pressed="${k === cur}" ${done.has(k) ? 'disabled style="opacity:.45"' : ''}>${t[0]}</button>`).join('');
+  box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => pick(+b.dataset.t))); };
+const pick = k => { cur = k; draw();
+  if (mode === 'ex') out.innerHTML = `<b>${T[k][0]}</b> → <b>${Z[T[k][1]]}</b>. ${T[k][2]}`;
+  else out.innerHTML = `Ai ales <b>${T[k][0]}</b>. Acum atinge categoria potrivită.`; };
+zb.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { const z = b.dataset.z;
+  if (mode === 'ex') { out.innerHTML = `<b>${Z[z]}:</b> ${T.filter(t => t[1] === z).map(t => t[0]).join('; ')}.`; return; }
+  if (cur === null) { out.innerHTML = 'Alege întâi un cartonaș, apoi categoria.'; return; }
+  if (T[cur][1] === z) { if (!first.has(cur)) score++; done.add(cur); out.innerHTML = `<span style="color:var(--good)">✔ Corect:</span> <b>${T[cur][0]}</b> → ${Z[z]}. ${T[cur][2]}`; cur = null; draw();
+    if (done.size === T.length) out.innerHTML += `<br><b>Gata: ${score} din ${T.length} din prima încercare.</b>`; }
+  else { first.add(cur); out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${T[cur][0]}</b> nu merge la „${Z[z]}”. Mai încearcă.`; } }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  cur = null; done = new Set(); first = new Set(); score = 0; draw();
+  out.innerHTML = mode === 'joc' ? 'Alege un cartonaș, apoi categoria în care se potrivește. Fă-le pe toate!' : START; }));
+draw();
+}
+</script>

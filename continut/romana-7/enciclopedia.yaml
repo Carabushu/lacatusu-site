@@ -1,0 +1,146 @@
+slug: enciclopedia
+titlu: "Textul multimodal. Enciclopedia"
+eticheta: "Limba română · Unitatea 4 · Lecția 5 din 19"
+intrebare: "De ce în engleză farfuriile de porțelan se numesc „china”?"
+intro: "Pornind de la farfuriile sparte de Lefter, citești un **articol de enciclopedie** despre porțelanul chinezesc. Afli ce este o **enciclopedie**, ce înseamnă **text multimodal**, cum se deosebește de un **dicționar** și cum citezi corect o sursă."
+durata: cam 30 de minute
+descriere: "Textul multimodal și enciclopedia pentru clasa a VII-a: enciclopedie generală și tematică, enciclopedii online, Wikipedia, hiperlinkuri, text continuu și discontinuu, monomodal și multimodal, dicționar și enciclopedie, regulile citării, articolul despre porțelanul chinezesc."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un rând de volume de enciclopedie și un bol de porțelan cu model albastru">
+  <g fill="#fff"><rect x="40" y="90" width="38" height="200" rx="4"/><rect x="84" y="90" width="38" height="200" rx="4" opacity=".85"/><rect x="128" y="90" width="38" height="200" rx="4"/><rect x="172" y="90" width="38" height="200" rx="4" opacity=".85"/></g>
+  <g stroke="#1e6b3a" stroke-width="4"><path d="M48 120 H70 M92 120 H114 M136 120 H158 M180 120 H202 M48 260 H70 M92 260 H114 M136 260 H158 M180 260 H202"/></g>
+  <path d="M235 210 H365 C362 260 330 290 300 290 C270 290 238 260 235 210Z" fill="#fff"/>
+  <path d="M255 235 C275 225 285 250 300 240 S330 225 345 238" fill="none" stroke="#1d4e9e" stroke-width="5"/>
+  <path d="M30 310 H370" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  </svg>
+ghiceste:
+  intrebare: "Prin ce se deosebește un articol de enciclopedie de un articol de dicționar despre același cuvânt?"
+  variante: "a) Nu se deosebesc deloc · b) Dicționarul explică pe scurt sensurile cuvântului; enciclopedia dă informații detaliate despre lucru, cu imagini și surse · c) Enciclopedia are doar imagini"
+  raspuns: |
+    **b)** **Dicționarul** explică **cuvântul**: ce înseamnă porțelan, în câteva rânduri. **Enciclopedia** explică **lucrul**: istoria porțelanului, cum se face, unde s-a răspândit, cu fotografii și cu bibliografie.
+sectiuni:
+- id: articolul
+  titlu: "Articolul: porțelanul chinezesc"
+  toc: Porțelanul
+  md: |
+    Manualul reproduce un articol scris de **Stacey Pierson**, din enciclopedia *Cele șaptezeci de minuni ale Chinei* (coordonată de Jonathan Fenby). Iată, pe scurt, ce afli din el:
+
+    :::cards
+    **Inventat în China** prin arderea ceramicii albe la temperaturi înalte; primele porțelanuri, în epoca **Sui** (581–618).
+    **Calități** alb pur, dur (sună ca sticla), translucid (lasă lumina să treacă).
+    **Materiale** **caolin** și piatră de porțelan, arse până la circa **1 320 °C**.
+    **Decor** albastru de **cobalt** sub glazură: celebrul porțelan „alb cu albastru”.
+    **Centrul** orașul **Jingdezhen**, cea mai mare zonă de producție, sub dinastiile Yuan și Ming.
+    **Export** din epoca **Tang**; spre Europa din secolul al XVI-lea, prima țară fiind **Portugalia**.
+    :::
+
+    De aici vine și numele: în engleză, porțelanul se numește **china**, iar în română obiectele de porțelan din China se numeau **chinezării** (derivat de la *chinez*).
+
+    :::sci Pagoda de porțelan
+    Articolul amintește „Pagoda de Porțelan” din Nanjing, acoperită cu țigle albe. Turnul a fost terminat în **1431**, a fost distrus în **1856**, în timpul Războiului Taiping, iar în **2015** s-a deschis o reconstrucție modernă.
+    :::
+
+    [[lab corect]]
+
+    [[mini]]
+- id: enciclopedia
+  titlu: "Ce este o enciclopedie"
+  toc: Enciclopedia
+  md: |
+    **Enciclopedia** este o **lucrare de referință** cu informații sistematizate și detaliate:
+
+    :::cards
+    **Generală (universală)** din toate domeniile cunoașterii; de obicei mai multe volume.
+    **Tematică** dintr-un singur domeniu: artă, istorie, mitologie, științe, tehnică.
+    **Organizare** alfabetică sau tematică.
+    **Bibliografie** ca orice text științific, trimite la lucrările folosite.
+    :::
+
+    Enciclopedia *Cele șaptezeci de minuni ale Chinei* este **tematică** (despre China).
+
+    | | Dicționar | Enciclopedie |
+    |---|---|---|
+    | Ce explică | **cuvântul** (sensuri, formă) | **realitatea** din spatele cuvântului |
+    | Spațiu | câteva rânduri | pagini întregi |
+    | Moduri de expresie | doar text | text, imagini, hărți, uneori sunet și video |
+
+    :::ro Enciclopedia României
+    Între **1938 și 1943**, sub coordonarea sociologului **Dimitrie Gusti**, au apărut **patru volume** din *Enciclopedia României*, o lucrare tematică despre țară, gândită inițial în șase volume.
+    :::
+
+    [[mini]]
+- id: multimodal
+  titlu: "Textul multimodal și enciclopediile online"
+  toc: Multimodal
+  md: |
+    Un text **multimodal** transmite informația prin **mai multe moduri de expresie**: lingvistic (cuvinte), vizual (fotografii, desene, hărți), auditiv (sunete, muzică), uneori **chinestezic** (interacționezi: atingi, tragi, rotești). Un text doar cu cuvinte este **monomodal**.
+
+    Articolul despre porțelan este **nonliterar**, **continuu** (paragrafe) și **multimodal** (textul e însoțit de o pictură și de o fotografie).
+
+    În enciclopediile **online**, cuvintele evidențiate cu albastru sunt **hiperlinkuri**: te duc la alte articole. **Wikipedia** a fost creată în **2001**. Articolele nu sunt semnate, pentru că oricine le poate scrie sau modifica. De aceea pot avea erori, iar informațiile trebuie **verificate și din alte surse**.
+
+    :::test
+    Manualul spune că Wikipedia are „peste un milion de articole”.
+    ---
+    Cifra e mult depășită: la sfârșitul lui 2025, Wikipedia avea **peste 66 de milioane** de articole în peste 300 de limbi, dintre care circa **7 milioane** în engleză. Wikipedia în română (din 2003) are peste o jumătate de milion.
+    :::
+
+    [[mini]]
+- id: citarea
+  titlu: "Cum citezi o sursă"
+  toc: Citarea
+  md: |
+    Când scrii un articol de tip enciclopedic (de exemplu, pentru site-ul școlii), spui de unde ai luat informațiile, în **note de subsol**:
+
+    :::cards
+    **Carte** Prenume Nume, *Titlul cărții*, loc, editură, an, pagina.
+    **Volum colectiv** Prenume Nume (coord.), *Titlul*, loc, editură, an, pagina.
+    **Articol online** Prenume Nume, „Titlul articolului”, adresa de internet, accesat la data de ...
+    **Articol de revistă** Prenume Nume, „Titlul articolului”, în *Numele revistei*, volum, număr, an, pagina.
+    :::
+
+    :::box Exemplu rezolvat
+    Ai folosit un articol online fără autor despre porțelan, citit pe 5 martie 2026. Nota arată așa: „Porțelan”, https://ro.wikipedia.org/wiki/Porțelan, accesat la data de 5 martie 2026. Lipsa autorului e un motiv în plus să verifici informația și în altă sursă.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Enciclopedia** = lucrare de referință cu informații sistematizate și detaliate; **generală** (toate domeniile) sau **tematică** (un domeniu); organizată alfabetic sau tematic."
+- "**Textul multimodal** folosește mai multe moduri de expresie: cuvinte, imagini, sunet, interacțiune. Textul doar cu cuvinte e **monomodal**."
+- "Articolul despre porțelan: **nonliterar, continuu, multimodal**, dintr-o enciclopedie **tematică**."
+- "**Dicționarul** explică cuvântul; **enciclopedia** explică realitatea, pe larg, cu imagini și bibliografie."
+- "**Wikipedia** (2001): enciclopedie online, scrisă de oricine; informațiile trebuie verificate. **Hiperlinkurile** duc la alte pagini."
+- "Sursele se citează după reguli: autor, titlu, loc, editură, an, pagină (sau adresa și data accesării)."
+greseli:
+- ["Enciclopedia și dicționarul sunt același lucru.", "Dicționarul explică pe scurt cuvântul; enciclopedia explică pe larg realitatea, cu imagini și surse."]
+- ["Un text cu o fotografie este monomodal.", "Textul cu imagini e multimodal: îmbină modul lingvistic cu cel vizual."]
+- ["Ce scrie pe Wikipedia e sigur adevărat.", "Oricine poate modifica articolele; verifică și în alte surse."]
+- ["Exportul porțelanului chinezesc a început în epoca Ming.", "A început sub dinastia Tang; spre Europa a ajuns din secolul al XVI-lea, sub Ming."]
+glosar:
+- [enciclopedie, "lucrare de referință cu informații sistematizate și detaliate"]
+- [text multimodal, "text care folosește mai multe moduri de expresie (cuvinte, imagini, sunet...)"]
+- [hiperlink, "cuvânt sau imagine pe care apeși ca să ajungi la altă pagină"]
+- [caolin, "rocă argiloasă albă, folosită la ceramică și porțelan"]
+- [translucid, "care lasă lumina să treacă parțial"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea IV, Lecția 5 (articolul *Porțelanul* după Stacey Pierson, Repere despre enciclopedie, regulile citării)."
+- "[Wikipedia at 25: What the data tells us](https://www.pewresearch.org/short-reads/2026/01/13/wikipedia-at-25-what-the-data-tells-us/) (Pew Research Center, 2026): peste 66 de milioane de articole, circa 7 milioane în engleză."
+- "[Romanian Wikipedia](https://en.wikipedia.org/wiki/Romanian_Wikipedia) (Wikipedia): lansată în iulie 2003, peste 500 000 de articole."
+- "[Porcelain Tower of Nanjing](https://en.wikipedia.org/wiki/Porcelain_Tower_of_Nanjing) (Wikipedia): terminat în 1431, distrus în 1856, reconstrucție deschisă în 2015."
+- "[Enciclopedia României](https://en.wikipedia.org/wiki/Enciclopedia_Rom%C3%A2niei) (Wikipedia): patru volume, 1938–1943, coordonator Dimitrie Gusti."
+linkuri_subsol:
+- [semnificatii-loturi.html, "Lecția anterioară: Semnificațiile textului"]
+- [cersetorul-si-regele.html, "Lecția următoare: Cerșetorul și regele"]
+intrebari:
+- {id: "ro4e-m1", at: articolul, sec: articolul, t: mcq, q: "Ce culoare se obținea din cobalt în decorul porțelanului?", o: ["albastru", "roșu", "galben", "verde"], a: 0, e: "Pictura cu cobalt sub glazură dă celebrul porțelan „alb cu albastru”."}
+- {id: "ro4e-m2", at: articolul, sec: articolul, t: tf, q: "Prima țară europeană care a comandat porțelan chinezesc a fost Portugalia.", a: true, e: "Din secolul al XVI-lea, sub dinastia Ming."}
+- {id: "ro4e-m3", at: enciclopedia, sec: enciclopedia, t: mcq, q: "O enciclopedie care cuprinde informații dintr-un singur domeniu este:", o: ["tematică", "generală", "universală", "un dicționar"], a: 0, e: "Enciclopedia generală (universală) cuprinde toate domeniile; cea tematică, unul singur."}
+- {id: "ro4e-m4", at: multimodal, sec: multimodal, t: mcq, q: "Un text care îmbină cuvinte, fotografii și o hartă este:", o: ["multimodal", "monomodal", "literar", "liric"], a: 0, e: "Folosește mai multe moduri de expresie: lingvistic și vizual."}
+- {id: "ro4e-m5", at: citarea, sec: citarea, t: tf, q: "La citarea unui articol online se trece și data la care l-ai accesat.", a: true, e: "Paginile online se pot schimba, deci data accesării contează."}
+- {id: "ro4e-1", at: final, sec: enciclopedia, t: match, q: "Potrivește lucrarea cu ce explică.", pairs: [["dicționarul", "sensurile unui cuvânt, pe scurt"], ["enciclopedia", "realitatea, pe larg, cu imagini și surse"], ["hiperlinkul", "trimiterea la altă pagină online"]], e: "Dicționarul explică cuvinte; enciclopedia explică lucruri și fenomene."}
+- {id: "ro4e-2", at: final, sec: multimodal, t: mcq, q: "Articolul „Porțelanul” din manual este un text:", o: ["nonliterar, continuu, multimodal", "literar, discontinuu, monomodal", "literar, liric", "nonliterar, doar cu imagini"], a: 0, e: "Informează (nonliterar), e scris în paragrafe (continuu), are imagini (multimodal)."}
+- {id: "ro4e-3", at: final, sec: multimodal, t: tf, q: "Articolele de pe Wikipedia pot conține erori, pentru că oricine le poate modifica.", a: true, e: "De aceea informațiile trebuie verificate și din alte surse."}
+- {id: "ro4e-4", at: final, sec: articolul, t: mcq, q: "Din ce materiale se face porțelanul chinezesc, după articol?", o: ["caolin și piatră de porțelan", "nisip și var", "lut roșu și paie", "sticlă și fier"], a: 0, e: "Ambele se găsesc din belșug în sudul Chinei."}
+- {id: "ro4e-5", at: final, sec: articolul, t: tf, q: "Exportul de porțelan chinezesc a început în epoca Ming.", a: false, e: "A început sub dinastia Tang (618–907); obiecte au fost găsite în Irak, Egipt și Africa de Est."}
+- {id: "ro4e-6", at: final, sec: enciclopedia, t: mcq, q: "Enciclopedia „Cele șaptezeci de minuni ale Chinei” este:", o: ["tematică", "generală", "un dicționar explicativ", "un roman"], a: 0, e: "Tratează un singur subiect: China."}
+- {id: "ro4e-7", at: final, sec: multimodal, t: mcq, q: "În ce an a fost creată Wikipedia?", o: ["2001", "1991", "2011", "1985"], a: 0, e: "Wikipedia a pornit în 2001; varianta în limba română, în 2003."}

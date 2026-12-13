@@ -9,6 +9,9 @@ body.ist{--acc:#7a4410;--acc2:#0b4f8a}
 body.fiz{--acc:#5a2d91;--acc2:#0b4f8a}
 @media (prefers-color-scheme:dark){body.fiz{--acc:#b794e6}}
 :root[data-theme=dark] body.fiz{--acc:#b794e6}
+body.rom{--acc:#1e6b3a;--acc2:#7a4410}
+@media (prefers-color-scheme:dark){body.rom{--acc:#6fcf97}}
+:root[data-theme=dark] body.rom{--acc:#6fcf97}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Literata,Georgia,serif;overflow-x:clip}

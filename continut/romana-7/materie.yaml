@@ -1,0 +1,16 @@
+nume: Limba și literatura română
+clasa: 7
+clasa_text: a VII-a
+clasa_css: rom
+culoare: "#1e6b3a"
+profesor: română
+azi: Ce spun specialiștii azi
+descriere: Texte literare și nonliterare, gramatică (pronumele și adjectivele pronominale), comunicare și redactare, cu exerciții ca la test.
+manual: E:\AI_Work\Manuale_Alternative\Input\Romana_7 (pe calculatorul lui Ciprian)
+unitati:
+  - titlu: Călătorie în necunoscut
+  - titlu: Aproape de ceilalți
+  - titlu: Harta sentimentelor
+  - titlu: Cu noroc, fără noroc
+    lectii: [doua-loturi, spatiul-timpul, naratorul-personajele, semnificatii-loturi, enciclopedia, cersetorul-si-regele, baba-dochia]
+  - titlu: Lumea de pe scenă

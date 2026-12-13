@@ -1,0 +1,30 @@
+<style>#lab-cine .txt2{font-size:17px;line-height:2.5;background:var(--bg);border-radius:8px;padding:10px 14px;margin:0 0 10px}#lab-cine .tw{font:inherit;font-size:17px;min-height:38px;line-height:1.45;text-align:left;padding:4px 6px;margin:0 1px;border-radius:6px;border:2px dashed var(--acc);background:transparent;color:var(--ink);cursor:pointer}#lab-cine .tw.cur{background:#ffd166;color:#10131a;border-style:solid}#lab-cine .tw.ok{border:2px solid var(--good);background:transparent}#lab-cine .tw.sel{background:var(--acc);color:#fff}#lab-cine .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}#lab-cine .zones{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-cine .zones button{min-height:64px;font-weight:700;border:2px solid var(--acc)}#lab-cine .ord li{margin:6px 0}</style><div class="lab" id="lab-cine">
+<h3>Laborator: cine vorbește?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: recunoaște vocile</button></div>
+<p class="txt2"><button class="tw">Caută două bilete de lotărie, cu cari d. Lefter Popescu a câștigat.</button> <button class="tw">— Ți-ai găsit! eu și noroc!</button> <button class="tw">— De unde știi dumneata norocul meu?</button></p><p class="txt2"><button class="tw">— Leftere!... nu știi nimica? Ieri s-a tras lotăriile noastre!</button> <button class="tw">Cititorul a înțeles acuma ce caută de trei zile pe brânci soții Popescu.</button></p><p class="txt2"><button class="tw">— Am... dat-o.</button> <button class="tw">— Pe câte farfurii ai dat-o?</button> <button class="tw">— Pe zece... Destul m-am tocmit</button></p><p class="txt2"><button class="tw">Dar... fiindcă nu sunt dintre acei autori, prefer să vă spun drept</button></p><div class="ctrl"></div>
+<div class="out" aria-live="polite">Atinge un fragment încadrat ca să afli cine îl spune: naratorul sau un personaj. Butoanele de jos arată toate fragmentele unei voci.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Fragmentele sunt din textul lui I.L. Caragiale (domeniul public), cu ortografia de atunci.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-cine'), out = lab.querySelector('.out'), C = {"nar": "naratorul", "lef": "Lefter Popescu", "sot": "madam Popescu", "cap": "căpitanul Pandele"}, T = [["nar", "Cine explică cititorului ce se întâmplă? Naratorul, la persoana a III-a."], ["lef", "Lefter râde „pesimist” când cumpără biletele: nu crede în norocul lui."], ["cap", "Căpitanul Pandele, „mai optimist”, îi dă banii cu împrumut."], ["cap", "Căpitanul aduce vestea câștigului, strigând ca și cum Lefter ar fi surd."], ["nar", "Naratorul vorbește direct cu cititorul: o adresare specifică stilului lui Caragiale."], ["sot", "Madam Popescu mărturisește că a dat jacheta cenușie unei chivuțe."], ["lef", "Lefter o interoghează pe soție ca un judecător."], ["sot", "Soția, speriată, se laudă că s-a tocmit, fără să-și dea seama cât de rău e."], ["nar", "În final, naratorul refuză sfârșitul „sentimental” și lasă finalul deschis."]], START = "Atinge un fragment încadrat ca să afli cine îl spune: naratorul sau un personaj. Butoanele de jos arată toate fragmentele unei voci.";
+const tw = [...lab.querySelectorAll('.tw')], ctrl = lab.querySelector('.ctrl');
+let mode = 'ex', i = 0, score = 0, miss = false;
+ctrl.innerHTML = Object.keys(C).map(k => `<button data-c="${k}">${C[k]}</button>`).join('');
+const say = (k, pre) => { const t = T[k]; out.innerHTML = (pre || '') + `<b>${tw[k].textContent}</b> → <b>${C[t[0]]}</b>. ${t[1]}`; };
+const setCur = () => { tw.forEach((b, k) => b.classList.toggle('cur', mode === 'joc' && k === i));
+  if (mode === 'joc' && i < tw.length) { tw[i].scrollIntoView({block: 'nearest'}); out.innerHTML = `Cuvântul marcat cu galben: <b>${tw[i].textContent}</b>. Ce este? Alege de pe butoane.`; } };
+tw.forEach((b, k) => b.addEventListener('click', () => { if (mode === 'ex') { tw.forEach(x => x.classList.remove('sel')); b.classList.add('sel'); say(k); } }));
+ctrl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+  if (mode === 'ex') { const ks = tw.map((x, k) => k).filter(k => T[k][0] === b.dataset.c); tw.forEach((x, k) => x.classList.toggle('sel', ks.includes(k)));
+    out.innerHTML = ks.length ? `<b>${C[b.dataset.c]}</b> în text: ${ks.map(k => tw[k].textContent).join(', ')}.` : `Nu există <b>${C[b.dataset.c]}</b> în textul acesta.`; return; }
+  if (i >= tw.length) return;
+  if (T[i][0] === b.dataset.c) { if (!miss) score++; miss = false; tw[i].classList.add('ok'); say(i, '<span style="color:var(--good)">✔ Corect.</span> '); i++;
+    if (i === tw.length) { tw.forEach(x => x.classList.remove('cur')); out.innerHTML += `<br><b>Gata: ${score} din ${tw.length} din prima încercare.</b>`; } else { const msg = out.innerHTML; setCur(); out.innerHTML = msg + `<br>Următorul: <b>${tw[i].textContent}</b>.`; } }
+  else { miss = true; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${tw[i].textContent}</b> nu este „${C[b.dataset.c]}”. Mai încearcă.`; } }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  i = 0; score = 0; miss = false; tw.forEach(x => x.classList.remove('ok', 'sel', 'cur'));
+  if (mode === 'joc') setCur(); else out.innerHTML = START; }));
+}
+</script>

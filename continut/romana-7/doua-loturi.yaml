@@ -1,0 +1,138 @@
+slug: doua-loturi
+titlu: "Textul narativ literar: „Două loturi” de I.L. Caragiale"
+eticheta: "Limba română · Unitatea 4 · Lecția 1 din 19"
+intrebare: "Ce faci dacă ai câștigat de două ori la loterie, dar nu mai găsești biletele?"
+intro: "Lefter Popescu, un funcționar mărunt, află că a câștigat **ambele loturi mari**. Biletele însă au dispărut. Citești povestea lui **I.L. Caragiale** și recunoști trăsăturile unui **text narativ literar**: narator, acțiune, personaje, timp și spațiu imaginate de autor."
+durata: cam 30 de minute
+descriere: "Două loturi de I.L. Caragiale pentru clasa a VII-a: autorul, rezumatul întâmplărilor, cuvintele vechi și formele lor literare, trăsăturile textului narativ literar (narator, acțiune, personaje, ficțiune)."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Două bilete de loterie, unul peste altul, și un semn de întrebare">
+  <g fill="#fff"><rect x="60" y="120" width="200" height="110" rx="10" transform="rotate(-10 160 175)"/><rect x="140" y="170" width="200" height="110" rx="10" transform="rotate(8 240 225)" opacity=".85"/></g>
+  <g fill="none" stroke="#1e6b3a" stroke-width="5" stroke-linecap="round"><path d="M85 160 H190 M90 185 H170" transform="rotate(-10 160 175)"/><path d="M165 210 H300 M170 235 H260" transform="rotate(8 240 225)"/></g>
+  <path d="M300 60 a34 34 0 1 1 34 34 v26" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><circle cx="334" cy="150" r="8" fill="#fff"/>
+  <path d="M60 330 H340" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 18"/>
+  </svg>
+ghiceste:
+  intrebare: "Ce fel de text este „Două loturi”?"
+  variante: "a) Un articol de ziar despre o loterie adevărată · b) Un text narativ literar, cu întâmplări și personaje imaginate · c) O poezie lirică despre noroc"
+  raspuns: |
+    **b)** Caragiale **imaginează** întâmplările și personajele, chiar dacă ele seamănă cu oameni reali din Bucureștiul de la 1900. Un **narator** povestește la persoana a III-a ce se întâmplă, iar personajele vorbesc în dialog. Acestea sunt semnele unui **text narativ literar**.
+sectiuni:
+- id: autorul
+  titlu: "Autorul: I.L. Caragiale"
+  toc: Autorul
+  md: |
+    **Ion Luca Caragiale** (1852–1912) este considerat cel mai important **dramaturg** al literaturii române. Ai auzit, poate, de comediile lui: *O scrisoare pierdută*, *O noapte furtunoasă*, *D'ale carnavalului*. A scris și **proză**: schițele din volumul *Momente* și narațiuni cu întâmplări stranii, ca *La hanul lui Mânjoală*.
+
+    :::cards
+    **Observator ironic** râde de minciună, de prostie, de lăcomie și de fițele oamenilor obișnuiți.
+    **Lumea lui** funcționari, negustori, polițiști, mahalale bucureștene de la 1900.
+    **Textul nostru** publicat întâi sub titlul *Două bilete pierdute*, apoi în volumul *Momente* (1901) cu titlul *Două loturi*.
+    :::
+
+    „Lot” înseamnă aici **câștig la loterie**, iar „lotărie” este forma veche a cuvântului **loterie**.
+
+    [[mini]]
+- id: intamplarile
+  titlu: "Ce se întâmplă în „Două loturi”"
+  toc: Întâmplările
+  md: |
+    Pe scurt, în ordinea în care se petrec faptele:
+
+    :::chain
+    - Lefter Popescu cumpără două bilete de loterie cu bani împrumutați de la **căpitanul Pandele**, căruia îi promite 10% din câștig.
+    - După mult timp, căpitanul vine seara în fugă: numerele din carnetul lui au câștigat **ambele loturi mari** (de câte 50 000 de lei).
+    - Biletele nu se găsesc. Lefter își amintește că le pusese în **jacheta cenușie**, dar soția lui o dăduse unei **chivuțe**, Țâca, pe zece farfurii. Furios, Lefter **sparge farfuriile**.
+    - Cu căpitanul și cu **comisarul Turtureanu**, merge în mahalaua Farfurigiilor. Jacheta e găsită, dar biletele nu sunt în ea.
+    - A doua zi, la minister, biletele cad din **sertarul biroului său**. Fericit, Lefter își scrie **demisia**.
+    - La bancher află adevărul: fiecare număr câștigase **la cealaltă loterie**. „...și **viceversa**.” Lefter face scandal, iar bancherul cheamă poliția.
+    :::
+
+    La final, naratorul propune un sfârșit „sentimental” (soția ajunge călugăriță, Lefter umblă pe stradă repetând „Viceversa!”), apoi recunoaște: „nu știu ce s-a mai întâmplat cu eroul meu”. Este un **final deschis**.
+
+    :::box Exemplu rezolvat: de ce n-au câștigat?
+    Pe biletul de la loteria Universitate-Constanța era numărul 109.520, iar pe cel de la loteria București-Astronomie, 076.384. Rezultatele erau invers: **076.384** câștigase la Constanța, **109.520** la București. Numerele erau „bune”, dar fiecare era pe biletul celeilalte loterii. Cine a încurcat numerele? Textul nu spune. Cel mai probabil Lefter, când le-a scris în carnetul căpitanului, dar la clasă trebuie să-ți argumentezi alegerea cu fragmente din text.
+    :::
+
+    [[mini]]
+- id: narativ
+  titlu: "Trăsăturile textului narativ literar"
+  toc: Text narativ
+  md: |
+    Din clasele anterioare știi că un **text narativ** povestește întâmplări. Când întâmplările și personajele sunt **imaginate** de autor (ficțiune) și textul are valoare artistică, vorbim despre un **text narativ literar**.
+
+    | Trăsătura | În „Două loturi” |
+    |---|---|
+    | **Narator** (vocea care povestește) | povestește la **persoana a III-a**, dar vorbește uneori direct cu cititorul: „Însă oricine mă poate întreba...” |
+    | **Acțiune** (șir de întâmplări) | căutarea biletelor, de la vestea câștigului până la scena de la bancher |
+    | **Personaje** | Lefter Popescu, madam Popescu, căpitanul Pandele, comisarul Turtureanu, Țâca, șeful, bancherul |
+    | **Timp și spațiu** | Bucureștiul de la sfârșitul secolului al XIX-lea, câteva zile |
+    | **Moduri de expunere** | **narațiunea** (domină), **dialogul**, puțină **descriere** |
+
+    [[lab cine-vorbeste]]
+
+    [[mini]]
+- id: cuvinte
+  titlu: "Cuvinte de altădată"
+  toc: Cuvinte
+  md: |
+    Textul are peste 120 de ani, iar Caragiale scrie cum vorbeau personajele lui. De aceea întâlnești **forme vechi sau populare**. La test ți se poate cere forma literară de azi:
+
+    | În text | Azi (forma literară) |
+    |---|---|
+    | lotărie | **loterie** |
+    | cari | **care** |
+    | voi să văz | **vreau să văd** |
+    | țiu minte | **țin minte** |
+    | porțălan | **porțelan** |
+    | să vie | **să vină** |
+    | pe-ntunerec | **pe întuneric** |
+    | să răspunză | **să răspundă** |
+    | jacheta a cenușie | **jacheta cenușie** |
+
+    Câteva cuvinte explicate în manual: **consoartă** = soție; **a canoni** = a chinui; **canțilerie** = cancelarie, birou; **chivuță** = femeie care lucra cu ziua prin case și făcea comerț cu haine vechi; **impiegat** = funcționar mărunt; **viceversa** = invers.
+
+    :::ro Loteria pentru Ateneu
+    Și în România de atunci se organizau loterii pentru construcții publice, exact ca în text. Pentru **Ateneul Român** s-au strâns bani printr-o subscripție publică cu lozinca „**Dați un leu pentru Ateneu!**”. Clădirea a fost inaugurată în **1888**, iar lucrările au continuat până în 1897.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**I.L. Caragiale** (1852–1912): dramaturg și prozator, observator ironic al oamenilor obișnuiți. *Două loturi* apare în volumul *Momente* (1901)."
+- "**Subiectul**: Lefter Popescu crede că a câștigat ambele loturi mari, caută biletele, le găsește în sertar, dar numerele câștigaseră **viceversa**, fiecare la cealaltă loterie."
+- "**Textul narativ literar**: întâmplări și personaje **imaginate** de autor, povestite de un **narator**; moduri de expunere: narațiunea, dialogul, descrierea."
+- "Naratorul din *Două loturi* povestește la **persoana a III-a** și se adresează uneori cititorului."
+- "Textul are un **final deschis**: naratorul spune că nu știe ce s-a mai întâmplat cu personajele."
+- "Formele vechi au corespondente literare: lotărie → loterie, porțălan → porțelan, să vie → să vină."
+greseli:
+- ["Lefter a pierdut pentru că biletele erau false.", "Biletele erau bune, dar fiecare număr câștigase la cealaltă loterie (viceversa)."]
+- ["Naratorul este Lefter Popescu.", "Naratorul nu e personaj: povestește la persoana a III-a despre Lefter."]
+- ["Un text narativ literar relatează fapte reale, ca un articol de ziar.", "Întâmplările sunt imaginate de autor (ficțiune), chiar dacă seamănă cu viața reală."]
+- ["„Lot” înseamnă o bucată de pământ, în titlu.", "În text, „lot” (înv.) înseamnă loz, câștig la loterie."]
+glosar:
+- [text narativ literar, "text artistic în care un narator povestește întâmplări imaginate, cu personaje"]
+- [narator, "vocea care povestește întâmplările"]
+- [lot, "(înv.) loz, câștig la loterie"]
+- [viceversa, "invers"]
+- [final deschis, "sfârșit care nu spune ce se întâmplă mai departe cu personajele"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea IV, Lecția 1 (textul *Două loturi*, notele de vocabular, exercițiile)."
+- "I.L. Caragiale, *Două loturi*, în *Momente* (1901), text în domeniul public: [Momente, ediția Humanitas (PDF)](https://humanitas.ro/assets/pdf/I-L-Caragiale_Momente.pdf)."
+- "[Romanian Athenaeum](https://en.wikipedia.org/wiki/Romanian_Athenaeum) (Wikipedia): subscripția „Dați un leu pentru Ateneu”, inaugurarea din 1888."
+- "Laboratorul folosește fragmente din textul lui Caragiale, aflat în domeniul public."
+linkuri_subsol:
+- [spatiul-timpul.html, "Lecția următoare: Spațiul, timpul, acțiunea"]
+intrebari:
+- {id: "ro4a-m1", at: autorul, sec: autorul, t: mcq, q: "I.L. Caragiale este considerat, mai ales:", o: ["cel mai important dramaturg al literaturii române", "primul poet român", "un autor de enciclopedii", "un scriitor de basme populare"], a: 0, e: "Comediile lui (O scrisoare pierdută, O noapte furtunoasă) sunt cele mai cunoscute; a scris și proză, ca Două loturi."}
+- {id: "ro4a-m2", at: intamplarile, sec: intamplarile, t: mcq, q: "Unde găsește, în final, Lefter Popescu biletele?", o: ["în jacheta cenușie", "la chivuța Țâca", "în sertarul biroului de la minister", "la căpitanul Pandele"], a: 2, e: "Biletele cad dintr-un vraf de hârtii din sertarul biroului său de la minister."}
+- {id: "ro4a-m3", at: intamplarile, sec: intamplarile, t: tf, q: "Lefter nu încasează banii pentru că numerele câștigaseră fiecare la cealaltă loterie.", a: true, e: "Bancherul îi explică: „Dumneata ai la una tocmai numărul care a câștigat la cealaltă și... viceversa”."}
+- {id: "ro4a-m4", at: narativ, sec: narativ, t: mcq, q: "La ce persoană povestește naratorul din „Două loturi”?", o: ["persoana I", "persoana a II-a", "persoana a III-a", "nu există narator"], a: 2, e: "Naratorul povestește despre Lefter („D. Lefter sare să deschidă...”), deci la persoana a III-a."}
+- {id: "ro4a-m5", at: cuvinte, sec: cuvinte, t: match, q: "Potrivește forma din text cu forma literară de azi.", pairs: [["lotărie", "loterie"], ["porțălan", "porțelan"], ["să vie", "să vină"]], e: "Caragiale păstrează formele vorbite de personaje la 1900."}
+- {id: "ro4a-1", at: final, sec: narativ, t: mcq, q: "Care NU este o trăsătură a textului narativ literar?", o: ["prezența unui narator", "întâmplări imaginate de autor", "personaje", "relatarea exactă a unor fapte reale, cu sursă"], a: 3, e: "Relatarea faptelor reale, cu surse, e specifică textelor nonliterare (știre, articol)."}
+- {id: "ro4a-2", at: final, sec: intamplarile, t: mcq, q: "Cui îi dăduse madam Popescu jacheta cenușie?", o: ["unei chivuțe, pe zece farfurii", "căpitanului Pandele", "comisarului Turtureanu", "unui bancher"], a: 0, e: "A dat-o chivuței Țâca, pe zece farfurii; Lefter le sparge pe toate."}
+- {id: "ro4a-3", at: final, sec: intamplarile, t: tf, q: "Lefter cumpărase biletele cu banii lui, fără să promită nimic nimănui.", a: false, e: "Le cumpărase cu bani împrumutați de la căpitanul Pandele, căruia îi promisese zece la sută din câștig."}
+- {id: "ro4a-4", at: final, sec: cuvinte, t: mcq, q: "Ce înseamnă „viceversa”?", o: ["invers", "din nou", "niciodată", "în secret"], a: 0, e: "Viceversa = invers: numărul de la o loterie câștigase la cealaltă și invers."}
+- {id: "ro4a-5", at: final, sec: intamplarile, t: tf, q: "Textul are un final deschis: naratorul spune că nu știe ce s-a mai întâmplat cu eroul său.", a: true, e: "După varianta „sentimentală”, naratorul recunoaște: „nu știu ce s-a mai întâmplat cu eroul meu”."}
+- {id: "ro4a-6", at: final, sec: narativ, t: match, q: "Potrivește elementul textului narativ cu exemplul din „Două loturi”.", pairs: [["narator", "vocea care povestește la persoana a III-a"], ["personaj", "căpitanul Pandele"], ["spațiu", "mahalaua Farfurigiilor"]], e: "Naratorul povestește, personajele acționează, spațiul este locul acțiunii."}
+- {id: "ro4a-7", at: final, sec: autorul, t: mcq, q: "În ce volum a fost retipărit textul cu titlul „Două loturi”?", o: ["Momente (1901)", "Poezii (1883)", "Amintiri din copilărie", "O scrisoare pierdută"], a: 0, e: "Publicat întâi ca „Două bilete pierdute”, apoi în volumul Momente (1901)."}
+- {id: "ro4a-8", at: final, sec: cuvinte, t: mcq, q: "Forma literară actuală pentru „voi să văz” este:", o: ["vreau să văd", "voi vedea", "vroi să văz", "să văd voi"], a: 0, e: "Forma literară: vreau să văd."}

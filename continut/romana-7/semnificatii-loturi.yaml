@@ -1,0 +1,123 @@
+slug: semnificatii-loturi
+titlu: "Semnificațiile textului „Două loturi”"
+eticheta: "Limba română · Unitatea 4 · Lecția 4 din 19"
+intrebare: "Cioburile aduc noroc? Atunci de ce n-a avut Lefter niciun noroc după zece farfurii sparte?"
+intro: "Interpretezi textul: cine e adevăratul **adversar** al lui Lefter, ce simbolizează **Fortuna** oarbă cu roata ei, cum construiește Caragiale **ironia** și de ce o poveste comică lasă un **gust amar**."
+durata: cam 30 de minute
+descriere: "Semnificațiile textului Două loturi de I.L. Caragiale: tema norocului și a hazardului, cioburile și superstițiile, Fortuna oarbă și roata norocului, ironia (exagerarea, diminuarea, contrastul, aluzia), comicul și finalul amar."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O roată a norocului cu spițe și o farfurie spartă în cioburi">
+  <g fill="none" stroke="#fff" stroke-width="8"><circle cx="200" cy="160" r="100"/><path d="M200 60 V260 M100 160 H300 M129 89 L271 231 M271 89 L129 231"/></g>
+  <circle cx="200" cy="160" r="16" fill="#fff"/>
+  <g fill="#fff"><path d="M120 330 L160 300 L175 335Z"/><path d="M185 340 L215 295 L240 335Z" opacity=".85"/><path d="M250 330 L285 305 L290 345Z"/></g>
+  </svg>
+ghiceste:
+  intrebare: "Cu cine se luptă, de fapt, Lefter Popescu în tot textul?"
+  variante: "a) Cu soția lui · b) Cu chivuța Țâca · c) Cu soarta, cu hazardul, cu un noroc capricios"
+  raspuns: |
+    **c)** Lefter se ceartă pe rând cu soția, cu Țâca, cu căpitanul, cu poliția, cu bancherul. Toate sunt conflicte trecătoare. Adversarul lui adevărat e **mult mai puternic**: **soarta**, **hazardul**, pe care nu-l poate învinge. Chiar el spune: „Îmi cunosc eu norocul!”.
+sectiuni:
+- id: norocul
+  titlu: "Tema: norocul și hazardul"
+  toc: Norocul
+  md: |
+    Tema textului este **norocul** (și lipsa lui). Caragiale presară trimiteri la noroc peste tot:
+
+    - la cumpărare: „Ți-ai găsit! eu și noroc!”; căpitanul: „De unde știi dumneata norocul meu?”;
+    - la berărie: „să știi [...] că le găsim tocma a doua zi după termen... **Îmi cunosc eu norocul!**”;
+    - la găsirea biletelor: „Toți zeii! toți au murit! toți mor! **numai Norocul trăiește**”.
+
+    Lefter nu se luptă cu oameni răi, ci cu **hazardul**: biletele se pierd, se găsesc, iar numerele câștigă fiecare la cealaltă loterie. E o întâmplare **aproape imposibilă**, care îl lovește tocmai pe el.
+
+    **Cioburile.** O superstiție populară spune că un vas spart „aduce noroc”. Lefter sparge zece farfurii și tot rămâne fără câștig. Iar la bancă, el cade „**alb ca porțelanul**”, ca și cum ar fi el însuși o farfurie spartă.
+
+    [[mini]]
+- id: fortuna
+  titlu: "Fortuna oarbă și roata norocului"
+  toc: Fortuna
+  md: |
+    Romanii o numeau **Fortuna**, zeița norocului. Era înfățișată adesea **legată la ochi** (oarbă): împarte norocul **fără să privească** cui. Obiectele de lângă ea au și ele un înțeles:
+
+    :::cards
+    **Cornul abundenței** bogăția pe care o poate dărui.
+    **Cârma** ea conduce viețile oamenilor, ca pe o corabie.
+    **Roata** în Evul Mediu: cine e sus azi poate fi jos mâine.
+    **Sfera** instabilitatea: norocul se rostogolește.
+    :::
+
+    <figure style="float:right;max-width:200px;margin:0 0 12px 16px"><img src="../img/fortuna-beham.webp" alt="Gravură: Fortuna, o femeie pe o sferă, cu o cârmă și un spic" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>Hans Sebald Beham, <i>Fortuna</i>, gravură, 1541 (Statens Museum for Kunst). Domeniu public, prin <a href="https://commons.wikimedia.org/wiki/File:Hans_Sebald_Beham,_Lykke_Fortuna_,_1541,_KKSgb21897,_Statens_Museum_for_Kunst.jpg">Wikimedia Commons</a>.</figcaption></figure>
+
+    Lefter trăiește exact „roata” Fortunei: într-o singură dimineață e sus (bogat, liber, își dă demisia), apoi jos (fără bani, fără slujbă, scos din bancă de poliție).
+
+    [[mini]]
+- id: ironia
+  titlu: "Ironia lui Caragiale"
+  toc: Ironia
+  md: |
+    **Ironia** este o trăsătură a stilului lui Caragiale: spune un lucru ca să se înțeleagă, de fapt, altceva, ca să ne facă să râdem de personaje. Manualul numește patru procedee:
+
+    | Procedeul | Ce face | Exemplu |
+    |---|---|---|
+    | **Exagerarea** | mărește peste măsură | „farfurii de câte zece mii de franci una!” |
+    | **Diminuarea** | micșorează ceva mare | „— Sunt câștiguri mari? — Măricele...” |
+    | **Contrastul** | pune alături lucruri nepotrivite | o ceartă în casă, spusă cu tonul unui judecător către un criminal |
+    | **Aluzia** | trimite pe ocolite la altceva | „alb ca porțelanul” (farfuriile sparte) |
+
+    [[lab ironia]]
+
+    [[mini]]
+- id: gustul
+  titlu: "Comic, dar cu gust amar"
+  toc: Gust amar
+  md: |
+    Râdem de Lefter: de furia lui, de cum se laudă, de cum se umilește în fața șefului. Totuși, finalul e **amar**: un om sărac pierde și speranța câștigului, și slujba, iar soarta pare să-și bată joc de el. Comicul ascunde o **dramă**.
+
+    :::box Exemplu rezolvat: o interpretare argumentată
+    *Cerința*: Explică de ce finalul lasă un gust amar. *Răspuns*: Deși scenele sunt comice, Lefter pierde totul tocmai când se credea salvat: își dăduse demisia, iar biletele nu valorau nimic. Personajul pare victima unei soarte **capricioase și crude**, nu doar a propriilor greșeli. De aceea, după ce râdem, rămânem cu un sentiment de tristețe.
+    :::
+
+    :::ro Loteria în România de azi
+    Loteria există și azi: **Loteria Română** organizează jocuri precum Loto 6/49. Șansa de a ghici toate cele 6 numere la 6/49 este de **1 la 13 983 816**. Matematica arată de ce, pe termen lung, jucătorii pierd mai mult decât câștigă.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Tema**: norocul, hazardul. Adversarul adevărat al lui Lefter este **soarta**, nu celelalte personaje."
+- "Trimiteri la noroc: „eu și noroc!”, „Îmi cunosc eu norocul!”, „numai Norocul trăiește”."
+- "**Fortuna** (zeița romană a norocului) e oarbă: împarte norocul la întâmplare. **Roata norocului**: azi sus, mâine jos."
+- "**Ironia** lui Caragiale folosește **exagerarea**, **diminuarea**, **contrastul** și **aluzia**."
+- "Textul e **comic**, dar finalul lasă un **gust amar**: Lefter pierde și câștigul, și slujba."
+- "Detaliile au sens: strada Pacienții nr. 13, farfuriile sparte, „alb ca porțelanul”."
+greseli:
+- ["Lefter pierde din cauza chivuței, care i-a furat biletele.", "Țâca n-a luat nimic: biletele erau în sertar. De vină e hazardul (numerele inversate)."]
+- ["Fortuna e oarbă pentru că e bătrână.", "E înfățișată oarbă ca să arate că împarte norocul la întâmplare."]
+- ["Ironia înseamnă să jignești pe cineva.", "Ironia spune ceva ca să înțelegi altceva, ca să râzi de slăbiciunile cuiva."]
+- ["Textul fiind comic, nu are nimic trist.", "Comicul ascunde o dramă: finalul e amar."]
+glosar:
+- [tema, "ideea generală despre care vorbește textul (aici, norocul)"]
+- [hazard, "întâmplare neprevăzută, noroc orb"]
+- [Fortuna, "zeița romană a norocului, înfățișată oarbă, cu roată, cârmă sau corn al abundenței"]
+- [ironie, "a spune un lucru ca să se înțeleagă altceva, pentru a râde de cineva sau de ceva"]
+- [aluzie, "trimitere indirectă la ceva"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea IV, Lecția 4 (Interpretare: cioburile, Fortuna, ironia, finalul amar)."
+- "I.L. Caragiale, *Două loturi* (domeniul public)."
+- "[Fortuna](https://en.wikipedia.org/wiki/Fortuna) și [Rota Fortunae](https://en.wikipedia.org/wiki/Rota_Fortunae) (Wikipedia): atributele zeiței, roata norocului."
+- "[Lottery mathematics](https://en.wikipedia.org/wiki/Lottery_mathematics) (Wikipedia): 6 din 49 = 13 983 816 combinații."
+- "Gravura lui Hans Sebald Beham (1541), domeniu public, Wikimedia Commons."
+linkuri_subsol:
+- [naratorul-personajele.html, "Lecția anterioară: Naratorul și personajele"]
+- [enciclopedia.html, "Lecția următoare: Textul multimodal. Enciclopedia"]
+intrebari:
+- {id: "ro4d-m1", at: norocul, sec: norocul, t: mcq, q: "Care este adversarul cel mai puternic al lui Lefter?", o: ["soarta, hazardul", "chivuța Țâca", "căpitanul Pandele", "soția lui"], a: 0, e: "Conflictele cu oamenii sunt trecătoare; soarta capricioasă e cea care îl învinge."}
+- {id: "ro4d-m2", at: fortuna, sec: fortuna, t: tf, q: "Fortuna e înfățișată oarbă pentru a arăta că împarte norocul la întâmplare.", a: true, e: "Nu se uită cui dăruiește: norocul e orb."}
+- {id: "ro4d-m3", at: fortuna, sec: fortuna, t: mcq, q: "Ce simbolizează roata Fortunei?", o: ["schimbarea sorții: azi sus, mâine jos", "bogăția", "drumul spre casă", "timpul petrecut la muncă"], a: 0, e: "Roata se învârte: cine e sus ajunge jos și invers."}
+- {id: "ro4d-m4", at: ironia, sec: ironia, t: match, q: "Potrivește fragmentul cu procedeul ironiei.", pairs: [["„Măricele...”", "diminuarea"], ["„farfurii de câte zece mii de franci una!”", "exagerarea"], ["„alb ca porțelanul”", "aluzia"]], e: "Diminuarea micșorează, exagerarea mărește, aluzia trimite pe ocolite la farfurii."}
+- {id: "ro4d-m5", at: gustul, sec: gustul, t: tf, q: "„Două loturi” este doar comic, fără nimic trist în final.", a: false, e: "Finalul lasă un gust amar: Lefter pierde și câștigul, și slujba."}
+- {id: "ro4d-1", at: final, sec: norocul, t: mcq, q: "Tema textului „Două loturi” este:", o: ["norocul și hazardul", "prietenia", "dragostea de țară", "natura"], a: 0, e: "Totul se învârte în jurul norocului care îl ocolește pe Lefter."}
+- {id: "ro4d-2", at: final, sec: norocul, t: tf, q: "Superstiția spune că un vas spart aduce noroc, dar lui Lefter farfuriile sparte nu i-au adus nimic.", a: true, e: "Detaliul e ironic: zece cioburi și niciun câștig."}
+- {id: "ro4d-3", at: final, sec: ironia, t: mcq, q: "„cu tonul sever [...] al judecătorului ne-nduplecat către criminalul care-i stă de față” se bazează mai ales pe:", o: ["contrast", "diminuare", "repetiție", "descriere de natură"], a: 0, e: "Contrastul dintre o ceartă casnică și un proces face scena comică."}
+- {id: "ro4d-4", at: final, sec: fortuna, t: mcq, q: "Zeița romană a norocului este:", o: ["Fortuna", "Minerva", "Venus", "Diana"], a: 0, e: "Fortuna, înfățișată oarbă, cu roată, cârmă sau corn al abundenței."}
+- {id: "ro4d-5", at: final, sec: norocul, t: mcq, q: "Ce spune Lefter la berărie, după ce citește notița din ziar?", o: ["„le găsim tocma a doua zi după termen... Îmi cunosc eu norocul!”", "„Am câștigat!”", "„Viceversa!”", "„Ți-ai găsit!”"], a: 0, e: "Râde „vânăt”: e convins că are ghinion."}
+- {id: "ro4d-6", at: final, sec: ironia, t: tf, q: "Ironia este o trăsătură a stilului lui I.L. Caragiale.", a: true, e: "Manualul cere să explici fragmente ironice prin aluzie, exagerare, diminuare sau contrast."}
+- {id: "ro4d-7", at: final, sec: gustul, t: mcq, q: "De ce finalul textului lasă un gust amar?", o: ["Lefter pierde câștigul tocmai când își dăduse demisia", "Lefter devine foarte bogat", "căpitanul îl iartă", "Țâca îi dă biletele înapoi"], a: 0, e: "Comicul ascunde drama unui om pe care soarta pare să-l bată joc."}

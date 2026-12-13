@@ -12075,6 +12075,1259 @@ window.BANK = {
     "e": "Peste 5 000 de oameni au fost uciși sau răniți."
    }
   ]
+ },
+ "baba-dochia": {
+  "title": "Elemente de mitologie românească: Baba-Dochia și mărțișorul",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/baba-dochia.html",
+  "q": [
+   {
+    "id": "ro4g-m1",
+    "at": "martisorul",
+    "sec": "martisorul",
+    "t": "mcq",
+    "q": "Ce simbolizau, după Ion Ghinoiu, cele două fire ale mărțișorului?",
+    "o": [
+     "iarna și vara",
+     "ziua și noaptea",
+     "binele și răul",
+     "băiatul și fata"
+    ],
+    "a": 0,
+    "e": "Șnurul alb-roșu e un calendar simbolic: iarna și vara."
+   },
+   {
+    "id": "ro4g-m2",
+    "at": "martisorul",
+    "sec": "martisorul",
+    "t": "tf",
+    "q": "La începutul secolului al XX-lea, mărțișorul se dăruia copiilor, fete și băieți.",
+    "a": true,
+    "e": "Se dădea pe 1 martie dimineața, înainte de răsăritul soarelui."
+   },
+   {
+    "id": "ro4g-m3",
+    "at": "dochia",
+    "sec": "dochia",
+    "t": "mcq",
+    "q": "Câte cojoace purta Baba-Dochia, după legendă?",
+    "o": [
+     "nouă sau douăsprezece",
+     "trei",
+     "șapte",
+     "unul singur"
+    ],
+    "a": 0,
+    "e": "Numărul 12 trimite la lunile anului."
+   },
+   {
+    "id": "ro4g-m4",
+    "at": "mitologie",
+    "sec": "mitologie",
+    "t": "match",
+    "q": "Potrivește făptura cu ce personifică.",
+    "pairs": [
+     [
+      "Baba-Dochia",
+      "timpul"
+     ],
+     [
+      "Moș Crivăț",
+      "o forță a naturii"
+     ],
+     [
+      "Piaza-Rea",
+      "soarta (ghinionul)"
+     ]
+    ],
+    "e": "Exemplele urmează clasificarea din manual."
+   },
+   {
+    "id": "ro4g-m5",
+    "at": "sarbatori",
+    "sec": "sarbatori",
+    "t": "mcq",
+    "q": "Care sărbătoare are dată mobilă?",
+    "o": [
+     "Paștele",
+     "Mucenicii",
+     "Armindenul",
+     "1 Martie"
+    ],
+    "a": 0,
+    "e": "Paștele (și Floriile) se schimbă de la an la an."
+   },
+   {
+    "id": "ro4g-1",
+    "at": "final",
+    "sec": "dochia",
+    "t": "mcq",
+    "q": "Ce reprezintă Baba-Dochia?",
+    "o": [
+     "timpul vechi, care moare simbolic ca anul să se înnoiască",
+     "primăvara care vine",
+     "o zână a apelor",
+     "o eroină de război"
+    ],
+    "a": 0,
+    "e": "Moartea Dochiei marchează trecerea de la iarnă la primăvară."
+   },
+   {
+    "id": "ro4g-2",
+    "at": "final",
+    "sec": "dochia",
+    "t": "tf",
+    "q": "Ursitoarele torc firul vieții omului, iar Dochia toarce firul anului.",
+    "a": true,
+    "e": "Firul tors simbolizează timpul care curge."
+   },
+   {
+    "id": "ro4g-3",
+    "at": "final",
+    "sec": "sarbatori",
+    "t": "match",
+    "q": "Potrivește poporul cu numele obiceiului.",
+    "pairs": [
+     [
+      "bulgarii",
+      "martenița"
+     ],
+     [
+      "albanezii",
+      "verore"
+     ],
+     [
+      "grecii",
+      "martis"
+     ]
+    ],
+    "e": "Nume diferite, același șnur de început de primăvară."
+   },
+   {
+    "id": "ro4g-4",
+    "at": "final",
+    "sec": "martisorul",
+    "t": "mcq",
+    "q": "Ce se făcea, după tradiție, cu mărțișorul la sfârșit?",
+    "o": [
+     "se agăța de ramurile unui pom înflorit",
+     "se ardea în sobă",
+     "se dădea înapoi",
+     "se îngropa"
+    ],
+    "a": 0,
+    "e": "Se agăța pe ramuri înflorite (măceș, porumbar, trandafir, cireș)."
+   },
+   {
+    "id": "ro4g-5",
+    "at": "final",
+    "sec": "mitologie",
+    "t": "tf",
+    "q": "Făpturile mitologiei românești provin doar din credințe creștine.",
+    "a": false,
+    "e": "Provin dintr-un amestec de credințe păgâne și creștine."
+   },
+   {
+    "id": "ro4g-6",
+    "at": "final",
+    "sec": "sarbatori",
+    "t": "mcq",
+    "q": "În ce an a fost înscris în patrimoniul UNESCO obiceiul legat de 1 Martie?",
+    "o": [
+     "2017",
+     "2001",
+     "1990",
+     "2023"
+    ],
+    "a": 0,
+    "e": "Nominalizare comună: România, Bulgaria, Republica Moldova, Macedonia de Nord."
+   },
+   {
+    "id": "ro4g-7",
+    "at": "final",
+    "sec": "martisorul",
+    "t": "mcq",
+    "q": "De la ce vine cuvântul „mărțișor”?",
+    "o": [
+     "de la „martie”",
+     "de la „mare”",
+     "de la „marți”",
+     "de la „mărgea”"
+    ],
+    "a": 0,
+    "e": "Martie + sufixul diminutival -ișor; martie vine de la zeul roman Marte."
+   }
+  ]
+ },
+ "cersetorul-si-regele": {
+  "title": "Noi pagini: „Cerșetorul și regele”",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/cersetorul-si-regele.html",
+  "q": [
+   {
+    "id": "ro4f-m1",
+    "at": "povestea",
+    "sec": "povestea",
+    "t": "mcq",
+    "q": "Ce îi dă cerșetorul regelui?",
+    "o": [
+     "un bob de orez",
+     "toată traista cu orez",
+     "un bob de aur",
+     "o monedă"
+    ],
+    "a": 0,
+    "e": "Dă doar un bob; seara găsește în traistă un bob de aur."
+   },
+   {
+    "id": "ro4f-m2",
+    "at": "povestea",
+    "sec": "povestea",
+    "t": "tf",
+    "q": "„Cerșetorul și regele” este o poveste populară indiană.",
+    "a": true,
+    "e": "Precizarea de sub titlu: „Poveste populară indiană”."
+   },
+   {
+    "id": "ro4f-m3",
+    "at": "analiza",
+    "sec": "analiza",
+    "t": "mcq",
+    "q": "Naratorul din „Cerșetorul și regele” este:",
+    "o": [
+     "o voce ficțională care știe totul",
+     "cerșetorul, care își amintește",
+     "un martor din sat",
+     "regele"
+    ],
+    "a": 0,
+    "e": "Știe și gândurile cerșetorului: e narator omniscient, la persoana a III-a."
+   },
+   {
+    "id": "ro4f-m4",
+    "at": "analiza",
+    "sec": "analiza",
+    "t": "tf",
+    "q": "Indicii de timp și de spațiu sunt vagi, ca întâmplarea să aibă un înțeles general.",
+    "a": true,
+    "e": "„Într-o bună zi”, „în sat”: s-ar putea întâmpla oriunde, oricui."
+   },
+   {
+    "id": "ro4f-m5",
+    "at": "planul",
+    "sec": "planul",
+    "t": "mcq",
+    "q": "Care enunț poate fi ultima idee din planul simplu?",
+    "o": [
+     "Cerșetorul găsește un bob de aur și regretă",
+     "Un cerșetor vede o caleașcă",
+     "Regele îi cere ceva",
+     "Cerșetorul crede că a venit norocul"
+    ],
+    "a": 0,
+    "e": "Deznodământul: bobul de aur și regretul."
+   },
+   {
+    "id": "ro4f-m6",
+    "at": "sens",
+    "sec": "sens",
+    "t": "mcq",
+    "q": "De ce plânge cerșetorul la final?",
+    "o": [
+     "pentru că nu i-a dat regelui tot orezul",
+     "pentru că regele l-a lovit",
+     "pentru că i s-a furat traista",
+     "de bucurie"
+    ],
+    "a": 0,
+    "e": "„De ce oare nu i-am dat tot orezul?”: ar fi primit aur pentru fiecare bob."
+   },
+   {
+    "id": "ro4f-1",
+    "at": "final",
+    "sec": "analiza",
+    "t": "mcq",
+    "q": "Titlul „Cerșetorul și regele” se bazează pe:",
+    "o": [
+     "antiteză",
+     "comparație",
+     "personificare",
+     "repetiție"
+    ],
+    "a": 0,
+    "e": "Pune alături cel mai sărac și cel mai bogat om."
+   },
+   {
+    "id": "ro4f-2",
+    "at": "final",
+    "sec": "analiza",
+    "t": "mcq",
+    "q": "„caleașcă de aur” conține:",
+    "o": [
+     "un epitet",
+     "o enumerație",
+     "o personificare",
+     "o interjecție"
+    ],
+    "a": 0,
+    "e": "„de aur” arată o însușire deosebită a caleștii: epitet."
+   },
+   {
+    "id": "ro4f-3",
+    "at": "final",
+    "sec": "povestea",
+    "t": "tf",
+    "q": "Povestea a fost scrisă de I.L. Caragiale.",
+    "a": false,
+    "e": "E o poveste populară indiană, repovestită de Jean-Claude Carrière."
+   },
+   {
+    "id": "ro4f-4",
+    "at": "final",
+    "sec": "planul",
+    "t": "tf",
+    "q": "Ca și Lefter Popescu, cerșetorul își pierde norocul doar din cauza hazardului.",
+    "a": false,
+    "e": "Cerșetorul pierde prin propria alegere (dă un singur bob); Lefter, prin hazard."
+   },
+   {
+    "id": "ro4f-5",
+    "at": "final",
+    "sec": "analiza",
+    "t": "match",
+    "q": "Potrivește trăsătura cerșetorului cu fragmentul.",
+    "pairs": [
+     [
+      "visător",
+      "își închipuie o viață fără griji"
+     ],
+     [
+      "neîncrezător",
+      "se întreabă dacă regele își bate joc de el"
+     ],
+     [
+      "zgârcit",
+      "îi dă un singur bob de orez"
+     ]
+    ],
+    "e": "Trăsăturile reies indirect, din gânduri și fapte."
+   },
+   {
+    "id": "ro4f-6",
+    "at": "final",
+    "sec": "sens",
+    "t": "mcq",
+    "q": "Ce înțeles are povestea?",
+    "o": [
+     "cine dă din inimă primește înapoi; norocul trebuie primit cu generozitate",
+     "regii sunt răi",
+     "orezul e mai valoros decât aurul",
+     "nu trebuie să ieși din sat"
+    ],
+    "a": 0,
+    "e": "Bobul de aur arată că darul ar fi fost răsplătit întocmai."
+   },
+   {
+    "id": "ro4f-7",
+    "at": "final",
+    "sec": "analiza",
+    "t": "mcq",
+    "q": "Personajul principal al poveștii este:",
+    "o": [
+     "cerșetorul",
+     "regele",
+     "caii",
+     "naratorul"
+    ],
+    "a": 0,
+    "e": "Întâmplarea e urmărită prin gândurile și faptele cerșetorului."
+   }
+  ]
+ },
+ "doua-loturi": {
+  "title": "Textul narativ literar: „Două loturi” de I.L. Caragiale",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/doua-loturi.html",
+  "q": [
+   {
+    "id": "ro4a-m1",
+    "at": "autorul",
+    "sec": "autorul",
+    "t": "mcq",
+    "q": "I.L. Caragiale este considerat, mai ales:",
+    "o": [
+     "cel mai important dramaturg al literaturii române",
+     "primul poet român",
+     "un autor de enciclopedii",
+     "un scriitor de basme populare"
+    ],
+    "a": 0,
+    "e": "Comediile lui (O scrisoare pierdută, O noapte furtunoasă) sunt cele mai cunoscute; a scris și proză, ca Două loturi."
+   },
+   {
+    "id": "ro4a-m2",
+    "at": "intamplarile",
+    "sec": "intamplarile",
+    "t": "mcq",
+    "q": "Unde găsește, în final, Lefter Popescu biletele?",
+    "o": [
+     "în jacheta cenușie",
+     "la chivuța Țâca",
+     "în sertarul biroului de la minister",
+     "la căpitanul Pandele"
+    ],
+    "a": 2,
+    "e": "Biletele cad dintr-un vraf de hârtii din sertarul biroului său de la minister."
+   },
+   {
+    "id": "ro4a-m3",
+    "at": "intamplarile",
+    "sec": "intamplarile",
+    "t": "tf",
+    "q": "Lefter nu încasează banii pentru că numerele câștigaseră fiecare la cealaltă loterie.",
+    "a": true,
+    "e": "Bancherul îi explică: „Dumneata ai la una tocmai numărul care a câștigat la cealaltă și... viceversa”."
+   },
+   {
+    "id": "ro4a-m4",
+    "at": "narativ",
+    "sec": "narativ",
+    "t": "mcq",
+    "q": "La ce persoană povestește naratorul din „Două loturi”?",
+    "o": [
+     "persoana I",
+     "persoana a II-a",
+     "persoana a III-a",
+     "nu există narator"
+    ],
+    "a": 2,
+    "e": "Naratorul povestește despre Lefter („D. Lefter sare să deschidă...”), deci la persoana a III-a."
+   },
+   {
+    "id": "ro4a-m5",
+    "at": "cuvinte",
+    "sec": "cuvinte",
+    "t": "match",
+    "q": "Potrivește forma din text cu forma literară de azi.",
+    "pairs": [
+     [
+      "lotărie",
+      "loterie"
+     ],
+     [
+      "porțălan",
+      "porțelan"
+     ],
+     [
+      "să vie",
+      "să vină"
+     ]
+    ],
+    "e": "Caragiale păstrează formele vorbite de personaje la 1900."
+   },
+   {
+    "id": "ro4a-1",
+    "at": "final",
+    "sec": "narativ",
+    "t": "mcq",
+    "q": "Care NU este o trăsătură a textului narativ literar?",
+    "o": [
+     "prezența unui narator",
+     "întâmplări imaginate de autor",
+     "personaje",
+     "relatarea exactă a unor fapte reale, cu sursă"
+    ],
+    "a": 3,
+    "e": "Relatarea faptelor reale, cu surse, e specifică textelor nonliterare (știre, articol)."
+   },
+   {
+    "id": "ro4a-2",
+    "at": "final",
+    "sec": "intamplarile",
+    "t": "mcq",
+    "q": "Cui îi dăduse madam Popescu jacheta cenușie?",
+    "o": [
+     "unei chivuțe, pe zece farfurii",
+     "căpitanului Pandele",
+     "comisarului Turtureanu",
+     "unui bancher"
+    ],
+    "a": 0,
+    "e": "A dat-o chivuței Țâca, pe zece farfurii; Lefter le sparge pe toate."
+   },
+   {
+    "id": "ro4a-3",
+    "at": "final",
+    "sec": "intamplarile",
+    "t": "tf",
+    "q": "Lefter cumpărase biletele cu banii lui, fără să promită nimic nimănui.",
+    "a": false,
+    "e": "Le cumpărase cu bani împrumutați de la căpitanul Pandele, căruia îi promisese zece la sută din câștig."
+   },
+   {
+    "id": "ro4a-4",
+    "at": "final",
+    "sec": "cuvinte",
+    "t": "mcq",
+    "q": "Ce înseamnă „viceversa”?",
+    "o": [
+     "invers",
+     "din nou",
+     "niciodată",
+     "în secret"
+    ],
+    "a": 0,
+    "e": "Viceversa = invers: numărul de la o loterie câștigase la cealaltă și invers."
+   },
+   {
+    "id": "ro4a-5",
+    "at": "final",
+    "sec": "intamplarile",
+    "t": "tf",
+    "q": "Textul are un final deschis: naratorul spune că nu știe ce s-a mai întâmplat cu eroul său.",
+    "a": true,
+    "e": "După varianta „sentimentală”, naratorul recunoaște: „nu știu ce s-a mai întâmplat cu eroul meu”."
+   },
+   {
+    "id": "ro4a-6",
+    "at": "final",
+    "sec": "narativ",
+    "t": "match",
+    "q": "Potrivește elementul textului narativ cu exemplul din „Două loturi”.",
+    "pairs": [
+     [
+      "narator",
+      "vocea care povestește la persoana a III-a"
+     ],
+     [
+      "personaj",
+      "căpitanul Pandele"
+     ],
+     [
+      "spațiu",
+      "mahalaua Farfurigiilor"
+     ]
+    ],
+    "e": "Naratorul povestește, personajele acționează, spațiul este locul acțiunii."
+   },
+   {
+    "id": "ro4a-7",
+    "at": "final",
+    "sec": "autorul",
+    "t": "mcq",
+    "q": "În ce volum a fost retipărit textul cu titlul „Două loturi”?",
+    "o": [
+     "Momente (1901)",
+     "Poezii (1883)",
+     "Amintiri din copilărie",
+     "O scrisoare pierdută"
+    ],
+    "a": 0,
+    "e": "Publicat întâi ca „Două bilete pierdute”, apoi în volumul Momente (1901)."
+   },
+   {
+    "id": "ro4a-8",
+    "at": "final",
+    "sec": "cuvinte",
+    "t": "mcq",
+    "q": "Forma literară actuală pentru „voi să văz” este:",
+    "o": [
+     "vreau să văd",
+     "voi vedea",
+     "vroi să văz",
+     "să văd voi"
+    ],
+    "a": 0,
+    "e": "Forma literară: vreau să văd."
+   }
+  ]
+ },
+ "enciclopedia": {
+  "title": "Textul multimodal. Enciclopedia",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/enciclopedia.html",
+  "q": [
+   {
+    "id": "ro4e-m1",
+    "at": "articolul",
+    "sec": "articolul",
+    "t": "mcq",
+    "q": "Ce culoare se obținea din cobalt în decorul porțelanului?",
+    "o": [
+     "albastru",
+     "roșu",
+     "galben",
+     "verde"
+    ],
+    "a": 0,
+    "e": "Pictura cu cobalt sub glazură dă celebrul porțelan „alb cu albastru”."
+   },
+   {
+    "id": "ro4e-m2",
+    "at": "articolul",
+    "sec": "articolul",
+    "t": "tf",
+    "q": "Prima țară europeană care a comandat porțelan chinezesc a fost Portugalia.",
+    "a": true,
+    "e": "Din secolul al XVI-lea, sub dinastia Ming."
+   },
+   {
+    "id": "ro4e-m3",
+    "at": "enciclopedia",
+    "sec": "enciclopedia",
+    "t": "mcq",
+    "q": "O enciclopedie care cuprinde informații dintr-un singur domeniu este:",
+    "o": [
+     "tematică",
+     "generală",
+     "universală",
+     "un dicționar"
+    ],
+    "a": 0,
+    "e": "Enciclopedia generală (universală) cuprinde toate domeniile; cea tematică, unul singur."
+   },
+   {
+    "id": "ro4e-m4",
+    "at": "multimodal",
+    "sec": "multimodal",
+    "t": "mcq",
+    "q": "Un text care îmbină cuvinte, fotografii și o hartă este:",
+    "o": [
+     "multimodal",
+     "monomodal",
+     "literar",
+     "liric"
+    ],
+    "a": 0,
+    "e": "Folosește mai multe moduri de expresie: lingvistic și vizual."
+   },
+   {
+    "id": "ro4e-m5",
+    "at": "citarea",
+    "sec": "citarea",
+    "t": "tf",
+    "q": "La citarea unui articol online se trece și data la care l-ai accesat.",
+    "a": true,
+    "e": "Paginile online se pot schimba, deci data accesării contează."
+   },
+   {
+    "id": "ro4e-1",
+    "at": "final",
+    "sec": "enciclopedia",
+    "t": "match",
+    "q": "Potrivește lucrarea cu ce explică.",
+    "pairs": [
+     [
+      "dicționarul",
+      "sensurile unui cuvânt, pe scurt"
+     ],
+     [
+      "enciclopedia",
+      "realitatea, pe larg, cu imagini și surse"
+     ],
+     [
+      "hiperlinkul",
+      "trimiterea la altă pagină online"
+     ]
+    ],
+    "e": "Dicționarul explică cuvinte; enciclopedia explică lucruri și fenomene."
+   },
+   {
+    "id": "ro4e-2",
+    "at": "final",
+    "sec": "multimodal",
+    "t": "mcq",
+    "q": "Articolul „Porțelanul” din manual este un text:",
+    "o": [
+     "nonliterar, continuu, multimodal",
+     "literar, discontinuu, monomodal",
+     "literar, liric",
+     "nonliterar, doar cu imagini"
+    ],
+    "a": 0,
+    "e": "Informează (nonliterar), e scris în paragrafe (continuu), are imagini (multimodal)."
+   },
+   {
+    "id": "ro4e-3",
+    "at": "final",
+    "sec": "multimodal",
+    "t": "tf",
+    "q": "Articolele de pe Wikipedia pot conține erori, pentru că oricine le poate modifica.",
+    "a": true,
+    "e": "De aceea informațiile trebuie verificate și din alte surse."
+   },
+   {
+    "id": "ro4e-4",
+    "at": "final",
+    "sec": "articolul",
+    "t": "mcq",
+    "q": "Din ce materiale se face porțelanul chinezesc, după articol?",
+    "o": [
+     "caolin și piatră de porțelan",
+     "nisip și var",
+     "lut roșu și paie",
+     "sticlă și fier"
+    ],
+    "a": 0,
+    "e": "Ambele se găsesc din belșug în sudul Chinei."
+   },
+   {
+    "id": "ro4e-5",
+    "at": "final",
+    "sec": "articolul",
+    "t": "tf",
+    "q": "Exportul de porțelan chinezesc a început în epoca Ming.",
+    "a": false,
+    "e": "A început sub dinastia Tang (618–907); obiecte au fost găsite în Irak, Egipt și Africa de Est."
+   },
+   {
+    "id": "ro4e-6",
+    "at": "final",
+    "sec": "enciclopedia",
+    "t": "mcq",
+    "q": "Enciclopedia „Cele șaptezeci de minuni ale Chinei” este:",
+    "o": [
+     "tematică",
+     "generală",
+     "un dicționar explicativ",
+     "un roman"
+    ],
+    "a": 0,
+    "e": "Tratează un singur subiect: China."
+   },
+   {
+    "id": "ro4e-7",
+    "at": "final",
+    "sec": "multimodal",
+    "t": "mcq",
+    "q": "În ce an a fost creată Wikipedia?",
+    "o": [
+     "2001",
+     "1991",
+     "2011",
+     "1985"
+    ],
+    "a": 0,
+    "e": "Wikipedia a pornit în 2001; varianta în limba română, în 2003."
+   }
+  ]
+ },
+ "naratorul-personajele": {
+  "title": "Naratorul și personajele în „Două loturi”",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/naratorul-personajele.html",
+  "q": [
+   {
+    "id": "ro4c-m1",
+    "at": "naratorul",
+    "sec": "naratorul",
+    "t": "tf",
+    "q": "Autorul real al unui text narativ literar comunică direct cu cititorii, fără narator.",
+    "a": false,
+    "e": "Autorul construiește un emițător fictiv, naratorul, prin vocea căruia aflăm întâmplările."
+   },
+   {
+    "id": "ro4c-m2",
+    "at": "naratorul",
+    "sec": "naratorul",
+    "t": "mcq",
+    "q": "„Cititorul a înțeles acuma ce caută de trei zile pe brânci soții Popescu.” Fragmentul arată:",
+    "o": [
+     "o adresare a naratorului către cititor",
+     "o replică a lui Lefter",
+     "o descriere de peisaj",
+     "o autocaracterizare"
+    ],
+    "a": 0,
+    "e": "Naratorul vorbește cu cititorul fictiv ca să-i capteze atenția."
+   },
+   {
+    "id": "ro4c-m3",
+    "at": "personajele",
+    "sec": "personajele",
+    "t": "match",
+    "q": "Potrivește personajul cu tipul lui.",
+    "pairs": [
+     [
+      "Lefter Popescu",
+      "principal"
+     ],
+     [
+      "căpitanul Pandele",
+      "secundar"
+     ],
+     [
+      "bancherul",
+      "episodic"
+     ]
+    ],
+    "e": "Lefter e în centrul acțiunii; căpitanul apare în mai multe episoade; bancherul doar în scena finală."
+   },
+   {
+    "id": "ro4c-m4",
+    "at": "caracterizare",
+    "sec": "caracterizare",
+    "t": "mcq",
+    "q": "„— Ți-ai găsit! eu și noroc!” este un exemplu de:",
+    "o": [
+     "autocaracterizare",
+     "caracterizare directă de narator",
+     "descriere",
+     "caracterizare directă de alt personaj"
+    ],
+    "a": 0,
+    "e": "Lefter vorbește despre sine: se consideră fără noroc."
+   },
+   {
+    "id": "ro4c-m5",
+    "at": "caracterizare",
+    "sec": "caracterizare",
+    "t": "tf",
+    "q": "Faptul că Lefter sparge farfuriile îl caracterizează indirect, prin fapte.",
+    "a": true,
+    "e": "Din faptă deduci trăsătura: impulsivitatea."
+   },
+   {
+    "id": "ro4c-1",
+    "at": "final",
+    "sec": "personajele",
+    "t": "mcq",
+    "q": "Ce înseamnă cuvântul grecesc de la care provine numele Lefter (Elefterie)?",
+    "o": [
+     "liber",
+     "norocos",
+     "bogat",
+     "răbdător"
+    ],
+    "a": 0,
+    "e": "Eleutheros = liber; numele e ironic pentru un funcționar legat de slujbă."
+   },
+   {
+    "id": "ro4c-2",
+    "at": "final",
+    "sec": "naratorul",
+    "t": "mcq",
+    "q": "Naratorul din „Două loturi” este:",
+    "o": [
+     "o voce care povestește la persoana a III-a și comentează ironic",
+     "Lefter, care își amintește întâmplarea",
+     "madam Popescu",
+     "un ziarist care relatează o știre"
+    ],
+    "a": 0,
+    "e": "Naratorul nu e personaj; povestește despre Lefter și își spune părerea."
+   },
+   {
+    "id": "ro4c-3",
+    "at": "final",
+    "sec": "caracterizare",
+    "t": "match",
+    "q": "Potrivește fragmentul cu mijlocul de caracterizare.",
+    "pairs": [
+     [
+      "„uite ce prăpădit ești!” (șeful)",
+      "directă, de alt personaj"
+     ],
+     [
+      "„Ți-ai găsit! eu și noroc!”",
+      "autocaracterizare"
+     ],
+     [
+      "se face palid și salută șeful",
+      "indirectă, prin gesturi"
+     ]
+    ],
+    "e": "Cine spune trăsătura? Alt personaj, el însuși, sau o deduci din gesturi."
+   },
+   {
+    "id": "ro4c-4",
+    "at": "final",
+    "sec": "caracterizare",
+    "t": "tf",
+    "q": "Față de șeful său, Lefter se poartă umil și temător.",
+    "a": true,
+    "e": "Se face palid, se ridică, salută, promite că vine „negreșit”."
+   },
+   {
+    "id": "ro4c-5",
+    "at": "final",
+    "sec": "personajele",
+    "t": "mcq",
+    "q": "Cum semnează Lefter cererea de demisie?",
+    "o": [
+     "Eleutheriu Poppescu",
+     "Lefter Popescu, impiegat",
+     "Mitică",
+     "Domnul Georgescu"
+    ],
+    "a": 0,
+    "e": "Forma pompoasă a numelui arată cât de important se simte după ce crede că e bogat."
+   },
+   {
+    "id": "ro4c-6",
+    "at": "final",
+    "sec": "personajele",
+    "t": "tf",
+    "q": "Comisarul Turtureanu este personajul principal al textului.",
+    "a": false,
+    "e": "Personajul principal este Lefter Popescu; comisarul e personaj secundar."
+   },
+   {
+    "id": "ro4c-7",
+    "at": "final",
+    "sec": "caracterizare",
+    "t": "mcq",
+    "q": "Ce trăsătură arată Lefter când crede că a câștigat și își dă demisia fără să verifice biletele?",
+    "o": [
+     "graba, încrederea oarbă în noroc",
+     "prudența",
+     "modestia",
+     "răbdarea"
+    ],
+    "a": 0,
+    "e": "Nu verifică listele înainte de demisie; abia la bancă le compară."
+   }
+  ]
+ },
+ "semnificatii-loturi": {
+  "title": "Semnificațiile textului „Două loturi”",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/semnificatii-loturi.html",
+  "q": [
+   {
+    "id": "ro4d-m1",
+    "at": "norocul",
+    "sec": "norocul",
+    "t": "mcq",
+    "q": "Care este adversarul cel mai puternic al lui Lefter?",
+    "o": [
+     "soarta, hazardul",
+     "chivuța Țâca",
+     "căpitanul Pandele",
+     "soția lui"
+    ],
+    "a": 0,
+    "e": "Conflictele cu oamenii sunt trecătoare; soarta capricioasă e cea care îl învinge."
+   },
+   {
+    "id": "ro4d-m2",
+    "at": "fortuna",
+    "sec": "fortuna",
+    "t": "tf",
+    "q": "Fortuna e înfățișată oarbă pentru a arăta că împarte norocul la întâmplare.",
+    "a": true,
+    "e": "Nu se uită cui dăruiește: norocul e orb."
+   },
+   {
+    "id": "ro4d-m3",
+    "at": "fortuna",
+    "sec": "fortuna",
+    "t": "mcq",
+    "q": "Ce simbolizează roata Fortunei?",
+    "o": [
+     "schimbarea sorții: azi sus, mâine jos",
+     "bogăția",
+     "drumul spre casă",
+     "timpul petrecut la muncă"
+    ],
+    "a": 0,
+    "e": "Roata se învârte: cine e sus ajunge jos și invers."
+   },
+   {
+    "id": "ro4d-m4",
+    "at": "ironia",
+    "sec": "ironia",
+    "t": "match",
+    "q": "Potrivește fragmentul cu procedeul ironiei.",
+    "pairs": [
+     [
+      "„Măricele...”",
+      "diminuarea"
+     ],
+     [
+      "„farfurii de câte zece mii de franci una!”",
+      "exagerarea"
+     ],
+     [
+      "„alb ca porțelanul”",
+      "aluzia"
+     ]
+    ],
+    "e": "Diminuarea micșorează, exagerarea mărește, aluzia trimite pe ocolite la farfurii."
+   },
+   {
+    "id": "ro4d-m5",
+    "at": "gustul",
+    "sec": "gustul",
+    "t": "tf",
+    "q": "„Două loturi” este doar comic, fără nimic trist în final.",
+    "a": false,
+    "e": "Finalul lasă un gust amar: Lefter pierde și câștigul, și slujba."
+   },
+   {
+    "id": "ro4d-1",
+    "at": "final",
+    "sec": "norocul",
+    "t": "mcq",
+    "q": "Tema textului „Două loturi” este:",
+    "o": [
+     "norocul și hazardul",
+     "prietenia",
+     "dragostea de țară",
+     "natura"
+    ],
+    "a": 0,
+    "e": "Totul se învârte în jurul norocului care îl ocolește pe Lefter."
+   },
+   {
+    "id": "ro4d-2",
+    "at": "final",
+    "sec": "norocul",
+    "t": "tf",
+    "q": "Superstiția spune că un vas spart aduce noroc, dar lui Lefter farfuriile sparte nu i-au adus nimic.",
+    "a": true,
+    "e": "Detaliul e ironic: zece cioburi și niciun câștig."
+   },
+   {
+    "id": "ro4d-3",
+    "at": "final",
+    "sec": "ironia",
+    "t": "mcq",
+    "q": "„cu tonul sever [...] al judecătorului ne-nduplecat către criminalul care-i stă de față” se bazează mai ales pe:",
+    "o": [
+     "contrast",
+     "diminuare",
+     "repetiție",
+     "descriere de natură"
+    ],
+    "a": 0,
+    "e": "Contrastul dintre o ceartă casnică și un proces face scena comică."
+   },
+   {
+    "id": "ro4d-4",
+    "at": "final",
+    "sec": "fortuna",
+    "t": "mcq",
+    "q": "Zeița romană a norocului este:",
+    "o": [
+     "Fortuna",
+     "Minerva",
+     "Venus",
+     "Diana"
+    ],
+    "a": 0,
+    "e": "Fortuna, înfățișată oarbă, cu roată, cârmă sau corn al abundenței."
+   },
+   {
+    "id": "ro4d-5",
+    "at": "final",
+    "sec": "norocul",
+    "t": "mcq",
+    "q": "Ce spune Lefter la berărie, după ce citește notița din ziar?",
+    "o": [
+     "„le găsim tocma a doua zi după termen... Îmi cunosc eu norocul!”",
+     "„Am câștigat!”",
+     "„Viceversa!”",
+     "„Ți-ai găsit!”"
+    ],
+    "a": 0,
+    "e": "Râde „vânăt”: e convins că are ghinion."
+   },
+   {
+    "id": "ro4d-6",
+    "at": "final",
+    "sec": "ironia",
+    "t": "tf",
+    "q": "Ironia este o trăsătură a stilului lui I.L. Caragiale.",
+    "a": true,
+    "e": "Manualul cere să explici fragmente ironice prin aluzie, exagerare, diminuare sau contrast."
+   },
+   {
+    "id": "ro4d-7",
+    "at": "final",
+    "sec": "gustul",
+    "t": "mcq",
+    "q": "De ce finalul textului lasă un gust amar?",
+    "o": [
+     "Lefter pierde câștigul tocmai când își dăduse demisia",
+     "Lefter devine foarte bogat",
+     "căpitanul îl iartă",
+     "Țâca îi dă biletele înapoi"
+    ],
+    "a": 0,
+    "e": "Comicul ascunde drama unui om pe care soarta pare să-l bată joc."
+   }
+  ]
+ },
+ "spatiul-timpul": {
+  "title": "Spațiul, timpul, acțiunea în „Două loturi”",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/spatiul-timpul.html",
+  "q": [
+   {
+    "id": "ro4b-m1",
+    "at": "spatiul",
+    "sec": "spatiul",
+    "t": "mcq",
+    "q": "În ce oraș se petrece acțiunea din „Două loturi”?",
+    "o": [
+     "București",
+     "Constanța",
+     "Iași",
+     "Ploiești"
+    ],
+    "a": 0,
+    "e": "Constanța apare doar în numele uneia dintre loterii; acțiunea se petrece în București."
+   },
+   {
+    "id": "ro4b-m2",
+    "at": "spatiul",
+    "sec": "spatiul",
+    "t": "tf",
+    "q": "Numărul 13 al casei lui Lefter poate fi citit ca semn al ghinionului.",
+    "a": true,
+    "e": "Caragiale alege adrese cu înțeles: strada Pacienții (răbdarea), numărul 13 (ghinionul)."
+   },
+   {
+    "id": "ro4b-m3",
+    "at": "timpul",
+    "sec": "timpul",
+    "t": "mcq",
+    "q": "„Peste un ceas, pe-nserate” este un indice:",
+    "o": [
+     "temporal",
+     "spațial",
+     "de caracterizare",
+     "de dialog"
+    ],
+    "a": 0,
+    "e": "Arată momentul în care se petrece întâmplarea: este indice temporal."
+   },
+   {
+    "id": "ro4b-m4",
+    "at": "momentele",
+    "sec": "momentele",
+    "t": "mcq",
+    "q": "Cu ce moment al subiectului începe textul?",
+    "o": [
+     "expozițiunea",
+     "intriga",
+     "punctul culminant",
+     "deznodământul"
+    ],
+    "a": 1,
+    "e": "Începe cu căutarea biletelor (intriga); expozițiunea e povestită după."
+   },
+   {
+    "id": "ro4b-m5",
+    "at": "finalul",
+    "sec": "finalul",
+    "t": "tf",
+    "q": "Naratorul spune la final că nu știe ce s-a mai întâmplat cu Lefter și cu soția lui.",
+    "a": true,
+    "e": "După varianta ironică, alege „să spună drept”: finalul rămâne deschis."
+   },
+   {
+    "id": "ro4b-1",
+    "at": "final",
+    "sec": "momentele",
+    "t": "match",
+    "q": "Potrivește momentul subiectului cu întâmplarea.",
+    "pairs": [
+     [
+      "expozițiunea",
+      "Lefter cumpără biletele cu bani împrumutați"
+     ],
+     [
+      "punctul culminant",
+      "Lefter găsește biletele în sertar"
+     ],
+     [
+      "deznodământul",
+      "bancherul îi spune „viceversa”"
+     ]
+    ],
+    "e": "Ordinea faptelor: cumpărarea, căutarea, găsirea, vestea de la bancă."
+   },
+   {
+    "id": "ro4b-2",
+    "at": "final",
+    "sec": "momentele",
+    "t": "mcq",
+    "q": "Ce face Lefter imediat după ce găsește biletele?",
+    "o": [
+     "își scrie demisia",
+     "le dă căpitanului",
+     "le arde",
+     "merge la chivuță"
+    ],
+    "a": 0,
+    "e": "Sigur că e bogat, își scrie demisia și apoi pleacă la bancher."
+   },
+   {
+    "id": "ro4b-3",
+    "at": "final",
+    "sec": "spatiul",
+    "t": "mcq",
+    "q": "Unde locuiește chivuța Țâca?",
+    "o": [
+     "în mahalaua Farfurigiilor",
+     "pe strada Pacienții",
+     "lângă minister",
+     "la Constanța"
+    ],
+    "a": 0,
+    "e": "Pe strada Emancipării, în mahalaua Farfurigiilor."
+   },
+   {
+    "id": "ro4b-4",
+    "at": "final",
+    "sec": "timpul",
+    "t": "tf",
+    "q": "Întâmplările de după vestea câștigului se petrec într-un timp scurt, cu ritm alert.",
+    "a": true,
+    "e": "Trei zile de căutări, apoi o seară, o noapte și o dimineață."
+   },
+   {
+    "id": "ro4b-5",
+    "at": "final",
+    "sec": "momentele",
+    "t": "tf",
+    "q": "În „Două loturi”, toate întâmplările sunt povestite exact în ordinea în care s-au petrecut.",
+    "a": false,
+    "e": "Textul începe cu intriga; cumpărarea biletelor (expozițiunea) e povestită după."
+   },
+   {
+    "id": "ro4b-6",
+    "at": "final",
+    "sec": "finalul",
+    "t": "mcq",
+    "q": "Finalul cu maica Elefteria și cu bătrânul care repetă „Viceversa!” este:",
+    "o": [
+     "o variantă ironică, respinsă de narator",
+     "finalul real al poveștii",
+     "un vis al lui Lefter",
+     "o scrisoare de la Mitică"
+    ],
+    "a": 0,
+    "e": "Naratorul îl atribuie „autorilor care se respectă”, apoi spune că nu știe ce s-a întâmplat."
+   },
+   {
+    "id": "ro4b-7",
+    "at": "final",
+    "sec": "timpul",
+    "t": "mcq",
+    "q": "Ce detaliu plasează acțiunea într-o epocă de altădată?",
+    "o": [
+     "birja cu care merg la chivuță",
+     "telefonul mobil al bancherului",
+     "autobuzul spre minister",
+     "televizorul din berărie"
+    ],
+    "a": 0,
+    "e": "Birjele, sergenții, „lotăriile” și francii arată sfârșitul secolului al XIX-lea."
+   }
+  ]
  }
 };
 window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}];

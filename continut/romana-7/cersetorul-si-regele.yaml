@@ -1,0 +1,121 @@
+slug: cersetorul-si-regele
+titlu: "Noi pagini: „Cerșetorul și regele”"
+eticheta: "Limba română · Unitatea 4 · Lecția 6 din 19"
+intrebare: "Dacă un rege ți-ar întinde mâna și te-ar întreba „Ce-mi dai?”, ce i-ai da?"
+intro: "Citești o **poveste populară indiană**, repovestită de Jean-Claude Carrière, despre un cerșetor care își ratează norocul. Exersezi tot ce ai învățat la „Două loturi”: narator, personaje, timp și spațiu, plan de idei, figuri de stil, comparația dintre două texte."
+durata: cam 25 de minute
+descriere: "Cerșetorul și regele, poveste populară indiană din volumul Cercul mincinoșilor de Jean-Claude Carrière: rezumat, narator omniscient, indici vagi de timp și spațiu, personaje, antiteza, epitetele, planul simplu de idei, semnificația, comparația cu Două loturi."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O mână întinsă care oferă un bob mic și o caleașcă aurie în depărtare">
+  <g fill="#fff"><rect x="210" y="110" width="130" height="70" rx="14"/><circle cx="235" cy="195" r="22"/><circle cx="315" cy="195" r="22"/></g>
+  <path d="M215 110 L240 80 H310 L335 110" fill="none" stroke="#fff" stroke-width="6"/>
+  <circle cx="275" cy="145" r="12" fill="#f2c14e"/>
+  <path d="M40 330 C80 300 120 290 160 295 C175 297 178 312 165 316 L120 322" fill="#fff"/>
+  <circle cx="150" cy="282" r="7" fill="#f2c14e"/>
+  <path d="M30 350 H370" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  </svg>
+ghiceste:
+  intrebare: "Cerșetorul îi dă regelui un singur bob de orez. Seara găsește în traistă un bob de aur. Ce înțelege?"
+  variante: "a) Că regele l-a păcălit · b) Că ar fi primit aur pentru fiecare bob dăruit și a pierdut norocul din zgârcenie · c) Că orezul s-a transformat singur"
+  raspuns: |
+    **b)** Plânge amar: „De ce oare nu i-am dat tot orezul?”. Norocul a trecut pe lângă el, iar el n-a avut **curajul și generozitatea** să-l primească. Povestea e o **parabolă**: cine dă din inimă primește înapoi.
+sectiuni:
+- id: povestea
+  titlu: "Povestea, pe scurt"
+  toc: Povestea
+  md: |
+    Textul apare în volumul *Cercul mincinoșilor. Povești filozofice din toată lumea* de **Jean-Claude Carrière** (1931–2021), scriitor și scenarist francez. Este o **poveste populară indiană**, tradusă din franceză.
+
+    Un om sărac, care trăia din cerșit, vede intrând în sat o **caleașcă de aur** cu un rege frumos și surâzător. Crede că suferințele lui s-au terminat. Regele se oprește chiar în fața lui, dar, în loc să-i dea ceva, **îi întinde mâna și îi cere**: „Ce-mi dai?”. Încurcat, cerșetorul scotocește în traistă și îi dă **un singur bob de orez**. Regele mulțumește și pleacă. Seara, cerșetorul găsește în traistă **un bob de aur** și plânge că nu i-a dat tot orezul.
+
+    Povestea începe cu o frază a naratorului care spune ideea textului: **norocul trece uneori pe lângă noi, și încă repede**.
+
+    :::sci Aceeași poveste, la Tagore
+    Aceeași întâmplare apare în poemul **50** din *Gitanjali* al poetului indian **Rabindranath Tagore** (Premiul Nobel pentru Literatură, 1913): un cerșetor, carul de aur al unui rege, un bob de grâu dăruit și „un grăunte de aur” găsit seara. Povestea circulă de mult în cultura indiană.
+    :::
+
+    [[mini]]
+- id: analiza
+  titlu: "Narator, timp, spațiu, personaje"
+  toc: Analiza
+  md: |
+    | Element | În „Cerșetorul și regele” |
+    |---|---|
+    | **Narator** | o **voce ficțională care știe totul** (omniscientă), la persoana a III-a; știe și ce gândește cerșetorul |
+    | **Timp și spațiu** | **vagi**: „într-o bună zi”, „în sat”; nu știm când și unde exact |
+    | **Personaje** | **cerșetorul** (principal) și **regele** |
+    | **Titlul** | două substantive cu sensuri **opuse**: cel mai sărac și cel mai bogat om (**antiteză**) |
+
+    Indicii vagi au un rost: întâmplarea poate avea loc **oricând și oriunde**, oricui. Asta face din ea o poveste cu **înțeles general**, o **parabolă**.
+
+    **Figuri de stil**: **epitete** („caleașcă **de aur**”, rege „frumos și surâzător”, „chip **luminos**”, „cai **nemaipomenit de iuți**”); **antiteza** cerșetor–rege, orez–aur.
+
+    **Trăsăturile cerșetorului**: **sărac**, **visător** (își imaginează o viață fără griji), **neîncrezător** (se întreabă dacă regele își bate joc de el), **zgârcit** de teamă (dă un bob), apoi **plin de regret**. Le afli mai ales **indirect**, din gânduri și fapte.
+
+    [[mini]]
+- id: planul
+  titlu: "Planul simplu de idei"
+  toc: Planul
+  md: |
+    Planul simplu de idei are câte **un enunț scurt** pentru fiecare episod, în ordinea întâmplărilor.
+
+    [[lab plan]]
+
+    :::box Exemplu rezolvat: comparația cu „Două loturi”
+    *Cerința*: O asemănare și o deosebire de conținut. *Asemănare*: în ambele texte, un om sărac crede că norocul i-a venit în sfârșit, iar până la urmă rămâne fără nimic și plânge sau se jelește. *Deosebire*: Lefter e victima **hazardului** (numerele inversate), pe când cerșetorul pierde din **propria alegere** (zgârcenia). În plus, „Două loturi” are loc și timp **precise** (Bucureștiul de la 1900), iar povestea indiană are indici **vagi**.
+    :::
+
+    [[mini]]
+- id: sens
+  titlu: "Ce înțelegem din poveste"
+  toc: Semnificația
+  md: |
+    Regele bogat **cere** de la cel sărac: e o răsturnare surprinzătoare. Darul nu se măsoară în valoare, ci în **cât de mult dai din ce ai**. Cerșetorul a fost și **ghinionist** (norocul a trecut repede), și **norocos** (a avut o șansă pe care puțini o primesc), dar n-a știut s-o folosească.
+
+    Întrebarea pentru tine, ca la portofoliul din manual: în viață contează mai mult **norocul** sau **voința**? Un răspuns bun are o părere clară și un argument din text (de exemplu: „Norocul i-a ieșit în cale cerșetorului, dar a contat ce a ales el să dea”).
+
+    :::ro Povești filozofice și la noi
+    Și folclorul românesc are povești în care norocul se câștigă prin bunătate și generozitate: în povestea *Fata babei și fata moșneagului* de **Ion Creangă**, fata harnică și bună primește o ladă plină de bogății, iar cea leneșă și rea, o ladă din care ies balauri.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "„Cerșetorul și regele”: **poveste populară indiană**, repovestită de **Jean-Claude Carrière** în *Cercul mincinoșilor*."
+- "Un cerșetor îi dă regelui un singur bob de orez și primește înapoi un singur bob de aur: **norocul trece repede**, iar zgârcenia îl face să-l piardă."
+- "**Narator omniscient**, la persoana a III-a; **timp și spațiu vagi** („într-o bună zi”, „în sat”) = poveste cu înțeles general (**parabolă**)."
+- "Titlul e o **antiteză** (cel mai sărac – cel mai bogat); **epitete**: „caleașcă de aur”, „chip luminos”."
+- "Cerșetorul: sărac, visător, neîncrezător, zgârcit de teamă, plin de regret."
+- "Comparație cu „Două loturi”: ambii pierd norocul; Lefter prin hazard, cerșetorul prin propria alegere."
+greseli:
+- ["Naratorul este cerșetorul, care își amintește.", "Naratorul e o voce ficțională, omniscientă, la persoana a III-a."]
+- ["Locul și timpul acțiunii sunt precizate exact.", "Sunt vagi („într-o bună zi”, „în sat”), ca să dea poveștii un înțeles general."]
+- ["Regele îl pedepsește pe cerșetor.", "Regele îi răsplătește darul: un bob de aur pentru un bob de orez."]
+- ["Povestea a fost inventată de Carrière.", "E o poveste populară indiană, repovestită de el."]
+glosar:
+- [parabolă, "povestire scurtă cu înțeles moral, general"]
+- [narator omniscient, "narator care știe totul despre întâmplări și despre gândurile personajelor"]
+- [antiteză, "figură de stil care pune alături idei, personaje sau imagini opuse"]
+- [epitet, "figură de stil care arată o însușire deosebită a unui obiect sau a unei ființe"]
+- [plan simplu de idei, "șir de enunțuri scurte care rezumă, în ordine, episoadele textului"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea IV, Lecția 6 (textul *Cerșetorul și regele*, întrebările de discutare a textului). Textul lui Carrière este protejat de drepturi de autor: pagina îl rezumă, cu un singur citat scurt."
+- "[Gitanjali 50](https://poets.org/poem/gitanjali-50) de Rabindranath Tagore (poets.org): cerșetorul, carul de aur, grăuntele de aur."
+- "[Jean-Claude Carrière](https://en.wikipedia.org/wiki/Jean-Claude_Carri%C3%A8re) (Wikipedia): 1931–2021, scriitor și scenarist francez."
+- "Ion Creangă, *Fata babei și fata moșneagului* (domeniul public)."
+linkuri_subsol:
+- [enciclopedia.html, "Lecția anterioară: Textul multimodal. Enciclopedia"]
+- [baba-dochia.html, "Lecția următoare: Baba-Dochia și mărțișorul"]
+intrebari:
+- {id: "ro4f-m1", at: povestea, sec: povestea, t: mcq, q: "Ce îi dă cerșetorul regelui?", o: ["un bob de orez", "toată traista cu orez", "un bob de aur", "o monedă"], a: 0, e: "Dă doar un bob; seara găsește în traistă un bob de aur."}
+- {id: "ro4f-m2", at: povestea, sec: povestea, t: tf, q: "„Cerșetorul și regele” este o poveste populară indiană.", a: true, e: "Precizarea de sub titlu: „Poveste populară indiană”."}
+- {id: "ro4f-m3", at: analiza, sec: analiza, t: mcq, q: "Naratorul din „Cerșetorul și regele” este:", o: ["o voce ficțională care știe totul", "cerșetorul, care își amintește", "un martor din sat", "regele"], a: 0, e: "Știe și gândurile cerșetorului: e narator omniscient, la persoana a III-a."}
+- {id: "ro4f-m4", at: analiza, sec: analiza, t: tf, q: "Indicii de timp și de spațiu sunt vagi, ca întâmplarea să aibă un înțeles general.", a: true, e: "„Într-o bună zi”, „în sat”: s-ar putea întâmpla oriunde, oricui."}
+- {id: "ro4f-m5", at: planul, sec: planul, t: mcq, q: "Care enunț poate fi ultima idee din planul simplu?", o: ["Cerșetorul găsește un bob de aur și regretă", "Un cerșetor vede o caleașcă", "Regele îi cere ceva", "Cerșetorul crede că a venit norocul"], a: 0, e: "Deznodământul: bobul de aur și regretul."}
+- {id: "ro4f-m6", at: sens, sec: sens, t: mcq, q: "De ce plânge cerșetorul la final?", o: ["pentru că nu i-a dat regelui tot orezul", "pentru că regele l-a lovit", "pentru că i s-a furat traista", "de bucurie"], a: 0, e: "„De ce oare nu i-am dat tot orezul?”: ar fi primit aur pentru fiecare bob."}
+- {id: "ro4f-1", at: final, sec: analiza, t: mcq, q: "Titlul „Cerșetorul și regele” se bazează pe:", o: ["antiteză", "comparație", "personificare", "repetiție"], a: 0, e: "Pune alături cel mai sărac și cel mai bogat om."}
+- {id: "ro4f-2", at: final, sec: analiza, t: mcq, q: "„caleașcă de aur” conține:", o: ["un epitet", "o enumerație", "o personificare", "o interjecție"], a: 0, e: "„de aur” arată o însușire deosebită a caleștii: epitet."}
+- {id: "ro4f-3", at: final, sec: povestea, t: tf, q: "Povestea a fost scrisă de I.L. Caragiale.", a: false, e: "E o poveste populară indiană, repovestită de Jean-Claude Carrière."}
+- {id: "ro4f-4", at: final, sec: planul, t: tf, q: "Ca și Lefter Popescu, cerșetorul își pierde norocul doar din cauza hazardului.", a: false, e: "Cerșetorul pierde prin propria alegere (dă un singur bob); Lefter, prin hazard."}
+- {id: "ro4f-5", at: final, sec: analiza, t: match, q: "Potrivește trăsătura cerșetorului cu fragmentul.", pairs: [["visător", "își închipuie o viață fără griji"], ["neîncrezător", "se întreabă dacă regele își bate joc de el"], ["zgârcit", "îi dă un singur bob de orez"]], e: "Trăsăturile reies indirect, din gânduri și fapte."}
+- {id: "ro4f-6", at: final, sec: sens, t: mcq, q: "Ce înțeles are povestea?", o: ["cine dă din inimă primește înapoi; norocul trebuie primit cu generozitate", "regii sunt răi", "orezul e mai valoros decât aurul", "nu trebuie să ieși din sat"], a: 0, e: "Bobul de aur arată că darul ar fi fost răsplătit întocmai."}
+- {id: "ro4f-7", at: final, sec: analiza, t: mcq, q: "Personajul principal al poveștii este:", o: ["cerșetorul", "regele", "caii", "naratorul"], a: 0, e: "Întâmplarea e urmărită prin gândurile și faptele cerșetorului."}

@@ -1,0 +1,31 @@
+<style>#lab-ironia .txt2{font-size:17px;line-height:2.5;background:var(--bg);border-radius:8px;padding:10px 14px;margin:0 0 10px}#lab-ironia .tw{font:inherit;font-size:17px;min-height:38px;line-height:1.45;text-align:left;padding:4px 6px;margin:0 1px;border-radius:6px;border:2px dashed var(--acc);background:transparent;color:var(--ink);cursor:pointer}#lab-ironia .tw.cur{background:#ffd166;color:#10131a;border-style:solid}#lab-ironia .tw.ok{border:2px solid var(--good);background:transparent}#lab-ironia .tw.sel{background:var(--acc);color:#fff}#lab-ironia .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}#lab-ironia .zones{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-ironia .zones button{min-height:64px;font-weight:700;border:2px solid var(--acc)}#lab-ironia .ord li{margin:6px 0}</style><div class="lab" id="lab-ironia">
+<h3>Laborator: cum face Caragiale ironie?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește procedeul</button></div>
+<div class="ctrl"></div><div class="zones"></div>
+<div class="out" aria-live="polite">Atinge un fragment ca să vezi prin ce procedeu devine amuzant. Atinge un procedeu ca să vezi toate exemplele lui.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Manualul numește aceste patru procedee ale ironiei. Unele fragmente pot fi argumentate și altfel: contează explicația ta.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-ironia'), out = lab.querySelector('.out'), T = [["„farfurii de câte zece mii de franci una!”", "ex", "Lefter mărește absurd prețul farfuriilor: crede că e deja bogat."], ["„Toți zeii! toți au murit! [...] numai Norocul trăiește”", "ex", "Ton solemn, de epopee, pentru o hârtiuță găsită într-un sertar."], ["„cu fața luminată de raza adevărului”", "ex", "O amintire banală (unde a pus jacheta) e prezentată ca o revelație."], ["„— Sunt câștiguri mari? — Măricele...”", "dim", "Lefter micșorează, cu falsă modestie, câștigul pe care îl crede uriaș."], ["„cu tonul [...] al judecătorului ne-nduplecat către criminalul”", "con", "Contrast între o ceartă casnică și un tribunal: soția e tratată ca o criminală."], ["Semnătura „Eleutheriu Poppescu”", "con", "Contrast între numele pompos și funcționarul mărunt."], ["„cade, alb ca porțelanul, pe un scaun”", "alu", "Aluzie la farfuriile de porțelan sparte de Lefter."], ["Adresa: strada Pacienții, numărul 13", "alu", "Aluzie la răbdarea pusă la încercare și la ghinion."]], Z = {"ex": "exagerarea", "dim": "diminuarea", "con": "contrastul", "alu": "aluzia"}, START = "Atinge un fragment ca să vezi prin ce procedeu devine amuzant. Atinge un procedeu ca să vezi toate exemplele lui.";
+let mode = 'ex', cur = null, done = new Set(), first = new Set(), score = 0;
+const box = lab.querySelector('.ctrl'), zb = lab.querySelector('.zones');
+zb.innerHTML = Object.keys(Z).map(k => `<button data-z="${k}">${Z[k]}</button>`).join('');
+const draw = () => { box.innerHTML = T.map((t, k) => `<button data-t="${k}" aria-pressed="${k === cur}" ${done.has(k) ? 'disabled style="opacity:.45"' : ''}>${t[0]}</button>`).join('');
+  box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => pick(+b.dataset.t))); };
+const pick = k => { cur = k; draw();
+  if (mode === 'ex') out.innerHTML = `<b>${T[k][0]}</b> → <b>${Z[T[k][1]]}</b>. ${T[k][2]}`;
+  else out.innerHTML = `Ai ales <b>${T[k][0]}</b>. Acum atinge categoria potrivită.`; };
+zb.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { const z = b.dataset.z;
+  if (mode === 'ex') { out.innerHTML = `<b>${Z[z]}:</b> ${T.filter(t => t[1] === z).map(t => t[0]).join('; ')}.`; return; }
+  if (cur === null) { out.innerHTML = 'Alege întâi un cartonaș, apoi categoria.'; return; }
+  if (T[cur][1] === z) { if (!first.has(cur)) score++; done.add(cur); out.innerHTML = `<span style="color:var(--good)">✔ Corect:</span> <b>${T[cur][0]}</b> → ${Z[z]}. ${T[cur][2]}`; cur = null; draw();
+    if (done.size === T.length) out.innerHTML += `<br><b>Gata: ${score} din ${T.length} din prima încercare.</b>`; }
+  else { first.add(cur); out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${T[cur][0]}</b> nu merge la „${Z[z]}”. Mai încearcă.`; } }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  cur = null; done = new Set(); first = new Set(); score = 0; draw();
+  out.innerHTML = mode === 'joc' ? 'Alege un cartonaș, apoi categoria în care se potrivește. Fă-le pe toate!' : START; }));
+draw();
+}
+</script>

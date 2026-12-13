@@ -1,0 +1,113 @@
+slug: naratorul-personajele
+titlu: "Naratorul și personajele în „Două loturi”"
+eticheta: "Limba română · Unitatea 4 · Lecția 3 din 19"
+intrebare: "Cine îți povestește, de fapt, întâmplarea: Caragiale sau altcineva?"
+intro: "Afli diferența dintre **autor** și **narator**, de ce naratorul îți vorbește direct, cum împarți personajele în **principal, secundare și episodice** și cum îl **caracterizezi** pe Lefter Popescu, cu exemple din text."
+durata: cam 35 de minute
+descriere: "Naratorul și personajele în Două loturi: autor și narator, cititor fictiv, adresările către cititor, personaj principal, secundar, episodic, caracterizare directă și indirectă, autocaracterizare, semnificația numelui Lefter (Elefterie)."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un povestitor cu o carte și trei siluete de personaje">
+  <g fill="#fff"><circle cx="110" cy="120" r="34"/><path d="M60 260 V190 a50 50 0 0 1 100 0 V260Z"/></g>
+  <path d="M75 210 H145 V250 H75Z" fill="#1e6b3a"/><path d="M110 210 V250" stroke="#fff" stroke-width="3"/>
+  <g fill="#fff" opacity=".85"><circle cx="250" cy="170" r="20"/><path d="M225 260 V215 a25 25 0 0 1 50 0 V260Z"/><circle cx="310" cy="160" r="24"/><path d="M280 260 V210 a30 30 0 0 1 60 0 V260Z"/></g>
+  <path d="M170 140 C200 110 240 110 260 130" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="4 10" stroke-linecap="round"/>
+  <path d="M40 290 H360" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  </svg>
+ghiceste:
+  intrebare: "În text, cineva spune: „Însă oricine mă poate întreba: — Bine, dacă a pierdut biletele, de unde știe d. Lefter de câștig?”. Cine vorbește aici?"
+  variante: "a) I.L. Caragiale, omul în carne și oase · b) Naratorul, care se adresează unui cititor imaginat · c) Căpitanul Pandele"
+  raspuns: |
+    **b)** Autorul real nu vorbește direct cu tine. El creează o voce, **naratorul**, care povestește și se adresează unui **cititor fictiv** („oricine mă poate întreba”). Adresările de acest fel îți captează atenția și te fac să participi la poveste.
+sectiuni:
+- id: naratorul
+  titlu: "Autorul și naratorul"
+  toc: Naratorul
+  md: |
+    :::cards
+    **Autorul** omul real care a scris textul: I.L. Caragiale (1852–1912).
+    **Naratorul** vocea imaginată de autor, care povestește întâmplările.
+    **Cititorul fictiv** destinatarul căruia i se adresează naratorul, diferit de tine, cititorul concret.
+    :::
+
+    Naratorul din „Două loturi” povestește la **persoana a III-a**, dar **nu e un povestitor neutru**:
+
+    - **comentează** întâmplările, adesea cu **ironie**: Lefter se ridică „cu fața luminată de raza adevărului”;
+    - **se adresează cititorului**: „Cititorul a înțeles acuma...”, „Însă oricine mă poate întreba...”;
+    - **vorbește despre el însuși** la persoana I: „fiindcă nu sunt dintre acei autori, prefer să vă spun drept”.
+
+    Aceste intervenții atrag **interesul** cititorului și arată atitudinea naratorului față de personaje.
+
+    [[mini]]
+- id: personajele
+  titlu: "Personajele"
+  toc: Personajele
+  md: |
+    | Tipul | Cine | De ce |
+    |---|---|---|
+    | **Principal** | **Lefter Popescu** | e în centrul tuturor întâmplărilor, intră în conflict cu aproape toți |
+    | **Secundare** | madam Popescu, căpitanul Pandele, comisarul Turtureanu, chivuța Țâca | participă la mai multe episoade, îl ajută sau îl încurcă |
+    | **Episodice** | șeful Georgescu, bancherul, prietenul Mitică, aprodul, baba și fata din casa Țâcăi | apar într-un singur episod sau doar amintite |
+
+    :::box Numele spune ceva
+    **Lefter** vine de la **Elefterie**, din grecescul *eleutheros* = **liber**. Pe cererea de demisie semnează pompos „**Eleutheriu Poppescu**”, crezându-se, în sfârșit, liber de slujbă și bogat. Contrastul dintre numele grandios și omul mărunt e **ironic**: libertatea durează câteva minute.
+    :::
+
+    [[mini]]
+- id: caracterizare
+  titlu: "Cum îl caracterizăm pe Lefter"
+  toc: Caracterizarea
+  md: |
+    | Mijlocul | Ce înseamnă | Exemplu |
+    |---|---|---|
+    | **Caracterizare directă, de narator** | naratorul spune cum e personajul | „se așază grav pe scaun [...] cu tonul sever, dar calm, al judecătorului” |
+    | **Caracterizare directă, de alte personaje** | alt personaj spune ce crede despre el | căpitanul: „se poate să fii așa de indiferent?”; șeful: „uite ce prăpădit ești!” |
+    | **Autocaracterizare** | personajul vorbește despre sine | „Ți-ai găsit! eu și noroc!” |
+    | **Caracterizare indirectă** | deduci trăsăturile din fapte, gesturi, limbaj, nume, relații | sparge farfuriile; se face palid când vede șeful |
+
+    **Trăsături** pe care le poți argumenta: **pesimist, fără încredere în noroc** (la cumpărare); **impulsiv și violent** când e furios (farfuriile, palmele date Țâcăi); **umil și temător** față de șef; **încăpățânat** în căutare. Dintr-un om pasiv, „împăcat cu soarta”, devine un om agitat, trecând prin **speranță, disperare, entuziasm, furie, dezamăgire**.
+
+    [[lab caracterizare]]
+
+    :::box Exemplu rezolvat: o trăsătură, argumentată
+    *Trăsătura*: Lefter este impulsiv. *Argument*: când află că soția a dat jacheta pe zece farfurii, „pac! trântește una jos... țăndări!” și le sparge pe toate. *Mijlocul*: caracterizare **indirectă**, prin fapte.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Autorul** (omul real) nu vorbește direct cu cititorul; creează un **narator**, vocea care povestește."
+- "Naratorul din „Două loturi” povestește la **persoana a III-a**, comentează ironic și se adresează **cititorului fictiv**."
+- "**Personaj principal**: Lefter Popescu. **Secundare**: soția, căpitanul Pandele, comisarul Turtureanu, Țâca. **Episodice**: șeful, bancherul, Mitică, aprodul."
+- "**Caracterizare directă** (de narator, de alte personaje, autocaracterizare) și **indirectă** (fapte, gesturi, limbaj, nume, relații)."
+- "Lefter: pesimist, impulsiv, umil față de șef; trece prin speranță, disperare, furie, dezamăgire."
+- "**Lefter** < Elefterie < gr. *eleutheros* „liber”: nume ironic pentru un funcționar dependent de slujbă."
+greseli:
+- ["Naratorul este I.L. Caragiale.", "Naratorul e o voce creată de autor; autorul real nu comunică direct cu cititorul."]
+- ["Dacă naratorul spune „eu” o dată, povestirea e la persoana I.", "Întâmplările sunt povestite la persoana a III-a; „eu”-ul apare doar în comentariile naratorului."]
+- ["Căpitanul Pandele e personaj episodic.", "Apare în mai multe episoade (vestea, căutarea, Țâca, berăria): e personaj secundar."]
+- ["Caracterizarea indirectă înseamnă că naratorul spune trăsătura.", "Indirectă înseamnă că o deduci tu din fapte, gesturi, vorbe, nume."]
+glosar:
+- [autor, "persoana reală care a scris opera"]
+- [narator, "vocea care povestește întâmplările în textul narativ"]
+- [personaj episodic, "personaj care apare într-un singur episod"]
+- [autocaracterizare, "personajul vorbește despre sine"]
+- [caracterizare indirectă, "trăsăturile reies din fapte, gesturi, limbaj, nume, relații"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea IV, Lecția 3 (Repere despre narator și personaj, exercițiile despre caracterizare și numele Lefter)."
+- "I.L. Caragiale, *Două loturi* (domeniul public)."
+- "[Eleutherios](https://en.wikipedia.org/wiki/Eleutherios) (Wikipedia): numele grecesc, înrudit cu *eleutheros* „liber”."
+linkuri_subsol:
+- [spatiul-timpul.html, "Lecția anterioară: Spațiul, timpul, acțiunea"]
+- [semnificatii-loturi.html, "Lecția următoare: Semnificațiile textului"]
+intrebari:
+- {id: "ro4c-m1", at: naratorul, sec: naratorul, t: tf, q: "Autorul real al unui text narativ literar comunică direct cu cititorii, fără narator.", a: false, e: "Autorul construiește un emițător fictiv, naratorul, prin vocea căruia aflăm întâmplările."}
+- {id: "ro4c-m2", at: naratorul, sec: naratorul, t: mcq, q: "„Cititorul a înțeles acuma ce caută de trei zile pe brânci soții Popescu.” Fragmentul arată:", o: ["o adresare a naratorului către cititor", "o replică a lui Lefter", "o descriere de peisaj", "o autocaracterizare"], a: 0, e: "Naratorul vorbește cu cititorul fictiv ca să-i capteze atenția."}
+- {id: "ro4c-m3", at: personajele, sec: personajele, t: match, q: "Potrivește personajul cu tipul lui.", pairs: [["Lefter Popescu", "principal"], ["căpitanul Pandele", "secundar"], ["bancherul", "episodic"]], e: "Lefter e în centrul acțiunii; căpitanul apare în mai multe episoade; bancherul doar în scena finală."}
+- {id: "ro4c-m4", at: caracterizare, sec: caracterizare, t: mcq, q: "„— Ți-ai găsit! eu și noroc!” este un exemplu de:", o: ["autocaracterizare", "caracterizare directă de narator", "descriere", "caracterizare directă de alt personaj"], a: 0, e: "Lefter vorbește despre sine: se consideră fără noroc."}
+- {id: "ro4c-m5", at: caracterizare, sec: caracterizare, t: tf, q: "Faptul că Lefter sparge farfuriile îl caracterizează indirect, prin fapte.", a: true, e: "Din faptă deduci trăsătura: impulsivitatea."}
+- {id: "ro4c-1", at: final, sec: personajele, t: mcq, q: "Ce înseamnă cuvântul grecesc de la care provine numele Lefter (Elefterie)?", o: ["liber", "norocos", "bogat", "răbdător"], a: 0, e: "Eleutheros = liber; numele e ironic pentru un funcționar legat de slujbă."}
+- {id: "ro4c-2", at: final, sec: naratorul, t: mcq, q: "Naratorul din „Două loturi” este:", o: ["o voce care povestește la persoana a III-a și comentează ironic", "Lefter, care își amintește întâmplarea", "madam Popescu", "un ziarist care relatează o știre"], a: 0, e: "Naratorul nu e personaj; povestește despre Lefter și își spune părerea."}
+- {id: "ro4c-3", at: final, sec: caracterizare, t: match, q: "Potrivește fragmentul cu mijlocul de caracterizare.", pairs: [["„uite ce prăpădit ești!” (șeful)", "directă, de alt personaj"], ["„Ți-ai găsit! eu și noroc!”", "autocaracterizare"], ["se face palid și salută șeful", "indirectă, prin gesturi"]], e: "Cine spune trăsătura? Alt personaj, el însuși, sau o deduci din gesturi."}
+- {id: "ro4c-4", at: final, sec: caracterizare, t: tf, q: "Față de șeful său, Lefter se poartă umil și temător.", a: true, e: "Se face palid, se ridică, salută, promite că vine „negreșit”."}
+- {id: "ro4c-5", at: final, sec: personajele, t: mcq, q: "Cum semnează Lefter cererea de demisie?", o: ["Eleutheriu Poppescu", "Lefter Popescu, impiegat", "Mitică", "Domnul Georgescu"], a: 0, e: "Forma pompoasă a numelui arată cât de important se simte după ce crede că e bogat."}
+- {id: "ro4c-6", at: final, sec: personajele, t: tf, q: "Comisarul Turtureanu este personajul principal al textului.", a: false, e: "Personajul principal este Lefter Popescu; comisarul e personaj secundar."}
+- {id: "ro4c-7", at: final, sec: caracterizare, t: mcq, q: "Ce trăsătură arată Lefter când crede că a câștigat și își dă demisia fără să verifice biletele?", o: ["graba, încrederea oarbă în noroc", "prudența", "modestia", "răbdarea"], a: 0, e: "Nu verifică listele înainte de demisie; abia la bancă le compară."}

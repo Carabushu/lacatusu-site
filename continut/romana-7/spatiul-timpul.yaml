@@ -1,0 +1,125 @@
+slug: spatiul-timpul
+titlu: "Spațiul, timpul, acțiunea în „Două loturi”"
+eticheta: "Limba română · Unitatea 4 · Lecția 2 din 19"
+intrebare: "De ce începe Caragiale povestea cu soții Popescu răsturnând casa, și nu cu cumpărarea biletelor?"
+intro: "Afli **unde** și **când** se petrece acțiunea, ce înseamnă numele străzilor inventate de Caragiale și cum găsești **momentele subiectului** într-un text care nu povestește întâmplările în ordine."
+durata: cam 30 de minute
+descriere: "Spațiul, timpul și acțiunea în Două loturi de I.L. Caragiale: indicii de timp și de spațiu, semnificația numelor de locuri, momentele subiectului (expozițiunea, intriga, desfășurarea acțiunii, punctul culminant, deznodământul), ordinea cronologică și ordinea povestirii, finalul dublu."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O stradă cu case vechi și un ceas deasupra">
+  <circle cx="200" cy="90" r="52" fill="none" stroke="#fff" stroke-width="8"/><path d="M200 90 V58 M200 90 L222 104" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  <g fill="#fff"><path d="M40 330 V240 L80 205 L120 240 V330Z"/><path d="M140 330 V220 L190 180 L240 220 V330Z" opacity=".85"/><path d="M260 330 V250 L300 215 L340 250 V330Z"/></g>
+  <g fill="#1e6b3a"><rect x="65" y="265" width="30" height="30"/><rect x="170" y="250" width="40" height="40"/><rect x="285" y="270" width="30" height="30"/><rect x="180" y="300" width="20" height="30"/></g>
+  <path d="M20 345 H380" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  </svg>
+ghiceste:
+  intrebare: "Textul începe cu: „— Asta e culmea!... culmea!... strigă d. Lefter”. Ce moment al subiectului este, de fapt, acesta?"
+  variante: "a) Expozițiunea · b) Intriga · c) Deznodământul"
+  raspuns: |
+    **b) Intriga.** Soții Popescu caută biletele pierdute: aici începe conflictul. Abia după aceea naratorul se întoarce în timp și explică de unde aveau biletele (expozițiunea). Începutul „din mijlocul acțiunii” te prinde imediat: vrei să afli ce caută și dacă găsesc.
+sectiuni:
+- id: spatiul
+  titlu: "Spațiul: un București de altădată"
+  toc: Spațiul
+  md: |
+    Acțiunea se petrece în **București**, în mai multe locuri pe care le poți urmări ca pe o hartă:
+
+    :::cards
+    **Casa soților Popescu** căutarea biletelor, farfuriile sparte.
+    **Mahalaua Farfurigiilor** casa chivuței Țâca, plină de vechituri.
+    **Secția de poliție** interogatoriul chivuțelor.
+    **Berăria** discuția cu comisarul; întâlnirea cu șeful.
+    **Ministerul** biletele găsite în sertar, demisia.
+    **Banca** vestea „viceversa” și scandalul.
+    :::
+
+    Unele nume sunt **inventate și au un înțeles**: Lefter locuiește pe **strada Pacienții** (a răbdării), la **numărul 13**, număr socotit „cu ghinion”. Chivuța stă pe **strada Emancipării** (a eliberării), în **mahalaua Farfurigiilor**, ca o glumă cu cele zece farfurii. Astfel de detalii îi dau cititorului **iluzia că lumea imaginată există**.
+
+    [[mini]]
+- id: timpul
+  titlu: "Timpul: câteva zile pline de agitație"
+  toc: Timpul
+  md: |
+    **Epoca**: sfârșitul secolului al XIX-lea. O arată birjele, sergenții, „lotăriile” pentru o universitate la Constanța și un observator astronomic la București, sumele în lei și în franci.
+
+    **Durata**: între cumpărarea biletelor și tragerea loteriilor „a trecut mult”. Aventura propriu-zisă e însă **foarte scurtă**: trei zile de căutări prin casă, apoi o seară (la chivuțe, la secție, la berărie), o noapte, o dimineață (la minister și la bancă). Ritmul e **alert**.
+
+    Cuvintele care fixează momentul se numesc **indici temporali**: „Era seară”, „Peste un ceas, pe-nserate”, „Pe la șapte și jumătate”, „La opt și cinci”.
+
+    [[mini]]
+- id: momentele
+  titlu: "Acțiunea și momentele subiectului"
+  toc: Momentele
+  md: |
+    Știi din clasele trecute cele cinci **momente ale subiectului**. În „Două loturi” le poți lega de întâmplări astfel:
+
+    | Momentul | Întâmplarea |
+    |---|---|
+    | **Expozițiunea** (situația inițială) | Lefter, funcționar „fără noroc”, cumpără două bilete cu bani de la căpitanul Pandele. |
+    | **Intriga** | Căpitanul anunță câștigul, iar soții Popescu caută cu disperare biletele. |
+    | **Desfășurarea acțiunii** | jacheta dată chivuței, farfuriile sparte, drumul la Țâca, secția, berăria, scrisoarea de la minister. |
+    | **Punctul culminant** | Lefter găsește biletele în sertar și, sigur de bogăție, își dă demisia. |
+    | **Deznodământul** | La bancă află că numerele au câștigat „viceversa”; face scandal și e scos de poliție. |
+
+    :::box Ordinea povestirii nu e ordinea faptelor
+    Textul începe cu **intriga** (căutarea). Expozițiunea e povestită **după** aceea, ca o întoarcere în timp. De la intrigă încolo, întâmplările urmează **ordinea cronologică**. Autorii pot schimba ordinea ca să stârnească **curiozitatea** cititorului.
+    :::
+
+    [[lab ordinea]]
+
+    [[mini]]
+- id: finalul
+  titlu: "Două finaluri"
+  toc: Finalul
+  md: |
+    Naratorul propune întâi un final „ca la carte”, cum l-ar scrie „autorii care se respectă”: după mulți ani, madam Popescu, ajunsă **maica Elefteria**, adună cioburi de străchini la mănăstire, iar Lefter se plimbă prin București șoptind „Viceversa!”. Imediat după aceea renunță la el: „prefer să vă spun drept: [...] nu știu ce s-a mai întâmplat cu eroul meu”.
+
+    Finalul „sentimental” e **ironic**: naratorul râde de prozatorii care vor să-l emoționeze pe cititor cu orice preț. Finalul adevărat rămâne **deschis**.
+
+    :::box Exemplu rezolvat: cum argumentezi la test
+    *Cerința*: De ce crezi că naratorul începe cu intriga? *Răspuns*: Începând cu strigătul lui Lefter și cu căutarea disperată, naratorul **stârnește curiozitatea**: cititorul vrea să afle ce caută personajele. Explicațiile (expozițiunea) vin abia după ce interesul a fost captat.
+    :::
+
+    :::ro Două loturi, de două ori pe ecran
+    Povestea a fost ecranizată în **1957** (*Două lozuri*, regia Gheorghe Naghi și Aurel Miheleș, cu Grigore Vasiliu-Birlic în rolul lui Lefter). În **2016**, Paul Negoescu a făcut o comedie nouă, tot *Două lozuri*, cu trei prieteni de azi care pierd un bilet câștigător.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Spațiul**: Bucureștiul de la 1900: casa Popescu, mahalaua Farfurigiilor, secția, berăria, ministerul, banca. Numele inventate (strada Pacienții nr. 13, strada Emancipării) au înțeles."
+- "**Timpul**: sfârșitul secolului al XIX-lea; aventura durează doar câteva zile, cu ritm alert. Indicii temporali fixează momentele."
+- "**Momentele subiectului**: expozițiunea (biletele cumpărate), intriga (căutarea), desfășurarea (jacheta, chivuța, secția), punctul culminant (biletele găsite), deznodământul (viceversa)."
+- "Textul **începe cu intriga**; expozițiunea e povestită după, ca să stârnească curiozitatea."
+- "Naratorul propune un final „sentimental”, ironic, apoi lasă **finalul deschis**."
+- "Detaliile concrete creează **iluzia realității** într-un text de ficțiune."
+greseli:
+- ["Textul începe cu expozițiunea, ca orice narațiune.", "Începe cu intriga (căutarea biletelor); expozițiunea vine după, ca o întoarcere în timp."]
+- ["Acțiunea durează mai multe luni.", "Între cumpărare și tragere trece mult timp, dar aventura propriu-zisă durează doar câteva zile."]
+- ["Strada Pacienții e o stradă reală din București.", "E un nume inventat, cu înțeles: răbdarea pusă la încercare; nr. 13 sugerează ghinionul."]
+- ["Finalul cu mănăstirea este finalul adevărat al poveștii.", "E varianta ironică a „autorilor care se respectă”; naratorul spune că nu știe ce s-a întâmplat."]
+glosar:
+- [indici spațiali, "cuvinte care arată locul acțiunii"]
+- [indici temporali, "cuvinte care arată momentul sau durata acțiunii"]
+- [momentele subiectului, "expozițiunea, intriga, desfășurarea acțiunii, punctul culminant, deznodământul"]
+- [ordine cronologică, "ordinea în care s-au petrecut faptele"]
+- [mahala, "(înv.) cartier de la marginea orașului"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea IV, Lecția 2 (Repere și Aplicații despre spațiu, timp, momentele subiectului)."
+- "I.L. Caragiale, *Două loturi* (domeniul public)."
+- "[Doua lozuri (1957)](https://imdb.com/title/tt0050332) (IMDb) și [Two Lottery Tickets (2016)](https://en.wikipedia.org/wiki/Two_Lottery_Tickets) (Wikipedia): cele două ecranizări."
+linkuri_subsol:
+- [doua-loturi.html, "Lecția anterioară: Textul narativ literar. Două loturi"]
+- [naratorul-personajele.html, "Lecția următoare: Naratorul și personajele"]
+intrebari:
+- {id: "ro4b-m1", at: spatiul, sec: spatiul, t: mcq, q: "În ce oraș se petrece acțiunea din „Două loturi”?", o: ["București", "Constanța", "Iași", "Ploiești"], a: 0, e: "Constanța apare doar în numele uneia dintre loterii; acțiunea se petrece în București."}
+- {id: "ro4b-m2", at: spatiul, sec: spatiul, t: tf, q: "Numărul 13 al casei lui Lefter poate fi citit ca semn al ghinionului.", a: true, e: "Caragiale alege adrese cu înțeles: strada Pacienții (răbdarea), numărul 13 (ghinionul)."}
+- {id: "ro4b-m3", at: timpul, sec: timpul, t: mcq, q: "„Peste un ceas, pe-nserate” este un indice:", o: ["temporal", "spațial", "de caracterizare", "de dialog"], a: 0, e: "Arată momentul în care se petrece întâmplarea: este indice temporal."}
+- {id: "ro4b-m4", at: momentele, sec: momentele, t: mcq, q: "Cu ce moment al subiectului începe textul?", o: ["expozițiunea", "intriga", "punctul culminant", "deznodământul"], a: 1, e: "Începe cu căutarea biletelor (intriga); expozițiunea e povestită după."}
+- {id: "ro4b-m5", at: finalul, sec: finalul, t: tf, q: "Naratorul spune la final că nu știe ce s-a mai întâmplat cu Lefter și cu soția lui.", a: true, e: "După varianta ironică, alege „să spună drept”: finalul rămâne deschis."}
+- {id: "ro4b-1", at: final, sec: momentele, t: match, q: "Potrivește momentul subiectului cu întâmplarea.", pairs: [["expozițiunea", "Lefter cumpără biletele cu bani împrumutați"], ["punctul culminant", "Lefter găsește biletele în sertar"], ["deznodământul", "bancherul îi spune „viceversa”"]], e: "Ordinea faptelor: cumpărarea, căutarea, găsirea, vestea de la bancă."}
+- {id: "ro4b-2", at: final, sec: momentele, t: mcq, q: "Ce face Lefter imediat după ce găsește biletele?", o: ["își scrie demisia", "le dă căpitanului", "le arde", "merge la chivuță"], a: 0, e: "Sigur că e bogat, își scrie demisia și apoi pleacă la bancher."}
+- {id: "ro4b-3", at: final, sec: spatiul, t: mcq, q: "Unde locuiește chivuța Țâca?", o: ["în mahalaua Farfurigiilor", "pe strada Pacienții", "lângă minister", "la Constanța"], a: 0, e: "Pe strada Emancipării, în mahalaua Farfurigiilor."}
+- {id: "ro4b-4", at: final, sec: timpul, t: tf, q: "Întâmplările de după vestea câștigului se petrec într-un timp scurt, cu ritm alert.", a: true, e: "Trei zile de căutări, apoi o seară, o noapte și o dimineață."}
+- {id: "ro4b-5", at: final, sec: momentele, t: tf, q: "În „Două loturi”, toate întâmplările sunt povestite exact în ordinea în care s-au petrecut.", a: false, e: "Textul începe cu intriga; cumpărarea biletelor (expozițiunea) e povestită după."}
+- {id: "ro4b-6", at: final, sec: finalul, t: mcq, q: "Finalul cu maica Elefteria și cu bătrânul care repetă „Viceversa!” este:", o: ["o variantă ironică, respinsă de narator", "finalul real al poveștii", "un vis al lui Lefter", "o scrisoare de la Mitică"], a: 0, e: "Naratorul îl atribuie „autorilor care se respectă”, apoi spune că nu știe ce s-a întâmplat."}
+- {id: "ro4b-7", at: final, sec: timpul, t: mcq, q: "Ce detaliu plasează acțiunea într-o epocă de altădată?", o: ["birja cu care merg la chivuță", "telefonul mobil al bancherului", "autobuzul spre minister", "televizorul din berărie"], a: 0, e: "Birjele, sergenții, „lotăriile” și francii arată sfârșitul secolului al XIX-lea."}

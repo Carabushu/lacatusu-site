@@ -1,0 +1,27 @@
+<style>#lab-plan .txt2{font-size:17px;line-height:2.5;background:var(--bg);border-radius:8px;padding:10px 14px;margin:0 0 10px}#lab-plan .tw{font:inherit;font-size:17px;min-height:38px;line-height:1.45;text-align:left;padding:4px 6px;margin:0 1px;border-radius:6px;border:2px dashed var(--acc);background:transparent;color:var(--ink);cursor:pointer}#lab-plan .tw.cur{background:#ffd166;color:#10131a;border-style:solid}#lab-plan .tw.ok{border:2px solid var(--good);background:transparent}#lab-plan .tw.sel{background:var(--acc);color:#fff}#lab-plan .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}#lab-plan .zones{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-plan .zones button{min-height:64px;font-weight:700;border:2px solid var(--acc)}#lab-plan .ord li{margin:6px 0}</style><div class="lab" id="lab-plan">
+<h3>Laborator: planul simplu de idei</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: ordonează ideile</button></div>
+<ol class="ord"></ol><div class="ctrl"></div>
+<div class="out" aria-live="polite">Atinge fiecare idee ca să vezi ce parte a poveștii rezumă. Apoi încearcă provocarea: pune ideile în ordine.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Un plan simplu de idei are enunțuri scurte, la persoana a III-a, câte unul pentru fiecare episod.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-plan'), out = lab.querySelector('.out'), S = [["Un cerșetor sărac vede o caleașcă de aur intrând în sat", "Situația inițială: cine, unde (un sat), când (într-o bună zi, nedeterminat)."], ["Cerșetorul crede că norocul a venit la el", "Speranța: își închipuie că regele îl va face bogat."], ["Regele se oprește și îi cere ceva", "Întâmplarea neașteptată, intriga: rolurile se inversează."], ["Cerșetorul îi dă un singur bob de orez", "Ezitarea și zgârcenia: dă cât mai puțin."], ["Seara găsește în traistă un bob de aur și plânge", "Deznodământul: ar fi primit aur pentru fiecare bob dăruit."]], START = "Atinge fiecare idee ca să vezi ce parte a poveștii rezumă. Apoi încearcă provocarea: pune ideile în ordine.";
+const box = lab.querySelector('.ctrl'), ol = lab.querySelector('.ord');
+let mode = 'ex', next = 0, miss = 0, order = [];
+const shuffle = () => { order = S.map((s, k) => k); for (let k = order.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [order[k], order[j]] = [order[j], order[k]]; }
+  if (order.every((v, k) => v === k)) order.reverse(); };
+const draw = () => { if (mode === 'ex') { ol.innerHTML = ''; box.innerHTML = S.map((s, k) => `<button data-k="${k}">${k + 1}. ${s[0]}</button>`).join(''); }
+  else { ol.innerHTML = S.slice(0, next).map(s => `<li>${s[0]}</li>`).join(''); box.innerHTML = order.map(k => `<button data-k="${k}" ${k < next ? 'disabled style="opacity:.45"' : ''}>${S[k][0]}</button>`).join(''); }
+  box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => tap(+b.dataset.k))); };
+const tap = k => { if (mode === 'ex') { out.innerHTML = `<b>${k + 1}. ${S[k][0]}</b>. ${S[k][1]}`; return; }
+  if (k === next) { next++; draw(); out.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${S[k][1]}`;
+    if (next === S.length) out.innerHTML += `<br><b>Gata! ${miss === 0 ? 'Fără nicio greșeală.' : 'Ai greșit de ' + miss + ' ori pe drum.'}</b>`; }
+  else { miss++; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> „${S[k][0]}” nu vine acum. Ce se întâmplă imediat după „${next ? S[next - 1][0] : 'început'}”?`; } };
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  next = 0; miss = 0; shuffle(); draw(); out.innerHTML = mode === 'joc' ? 'Atinge cartonașele în ordinea corectă, de la primul la ultimul.' : START; }));
+shuffle(); draw();
+}
+</script>

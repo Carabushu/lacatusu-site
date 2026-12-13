@@ -1,0 +1,129 @@
+slug: baba-dochia
+titlu: "Elemente de mitologie românească: Baba-Dochia și mărțișorul"
+eticheta: "Limba română · Unitatea 4 · Lecția 7 din 19"
+intrebare: "De ce porți un șnur alb cu roșu pe 1 martie?"
+intro: "Mărțișorul nu e doar o bijuterie: în cultura veche era un **calendar** și un **talisman**. Afli legenda **Babei-Dochia**, ce înseamnă culorile șnurului, ce făpturi are **mitologia românească** și cum sărbătoresc 1 martie vecinii noștri."
+durata: cam 25 de minute
+descriere: "Elemente de mitologie românească pentru clasa a VII-a: mărțișorul (semnificația șnurului, cum se purta), legenda Babei-Dochia, făpturile mitologiei (personificări ale timpului, naturii, sorții, duhuri, personaje de basm), sărbători cu dată fixă și mobilă, mărțișorul la alte popoare, UNESCO."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un mărțișor: șnur răsucit alb și roșu cu un ghiocel">
+  <path d="M120 60 C160 120 240 120 280 60" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+  <path d="M120 60 C160 120 240 120 280 60" fill="none" stroke="#e63946" stroke-width="10" stroke-linecap="round" stroke-dasharray="14 14"/>
+  <path d="M200 106 V160" stroke="#fff" stroke-width="5"/>
+  <path d="M200 160 C180 190 175 230 200 262 C225 230 220 190 200 160Z" fill="#fff"/>
+  <path d="M200 262 V330 M200 300 C175 285 160 290 150 305 M200 290 C222 275 238 280 248 292" fill="none" stroke="#a7e3b5" stroke-width="7" stroke-linecap="round"/>
+  </svg>
+ghiceste:
+  intrebare: "După legendă, de ce a înghețat Baba-Dochia la munte?"
+  variante: "a) S-a rătăcit în pădure · b) Păcălită de vremea frumoasă de la început de martie, și-a lepădat cojoacele unul câte unul, iar apoi a venit gerul · c) A căzut într-un râu"
+  raspuns: |
+    **b)** Dochia urcă la munte cu oile, purtând nouă (sau douăsprezece) cojoace. Plouă, cojoacele se îngreunează și le aruncă pe rând. Rămasă doar în ie, e prinsă de un **ger năprasnic** și îngheață cu turma. Legenda explică vremea schimbătoare din primele zile ale lui martie.
+sectiuni:
+- id: martisorul
+  titlu: "Mărțișorul: un calendar de purtat"
+  toc: Mărțișorul
+  md: |
+    Pornim de la lucrarea etnologului **Ion Ghinoiu**, *Calendarul țăranului român*. Iată ideile ei, pe scurt:
+
+    :::cards
+    **Numele** de la **martie** (prima lună a anului la romanii vechi, închinată zeului **Marte**) + sufixul *-ișor*.
+    **Ce este** un **calendar simbolic**: un șnur care „împletește” cele 365 de zile ale anului, din două fire, alb și roșu (iarna și vara).
+    **Cine îl primea** la începutul secolului al XX-lea, copiii, fete și băieți, pe 1 martie dimineața, înainte de răsăritul soarelui.
+    **Cum se purta** legat la mână, în piept sau la gât, cu o monedă de argint sau de aur, până la o sărbătoare de primăvară sau până înfloreau pomii; apoi se agăța de o creangă înflorită.
+    **De ce** să nu te ardă soarele vara, să fii sănătos, frumos, norocos, ferit de boli și de **deochi**.
+    :::
+
+    Mai demult, șnurul era uneori **alb cu negru**. La **aromâni**, mărțișorul se punea chiar în seara de dinainte, pe 28 sau 29 februarie.
+
+    [[mini]]
+- id: dochia
+  titlu: "Legenda Babei-Dochia"
+  toc: Baba-Dochia
+  md: |
+    **Dochia** e o bătrână urâcioasă care, păcălită de vremea bună de la începutul lui martie, pornește cu oile spre pășunile de la munte. Poartă **nouă sau douăsprezece cojoace** (cât lunile anului). Plouă, iar ea le leapădă **unul pe zi**. În ziua a noua sau a douăsprezecea, rămasă doar în ie, e prinsă de un **ger năprasnic** și îngheață împreună cu turma.
+
+    :::box Ce înseamnă legenda
+    - Baba-Dochia reprezintă **timpul vechi** (anul care se încheie, iarna), care trebuie să **moară simbolic** ca timpul să se **reînnoiască**.
+    - Firul mărțișorului ar fi fost **tors de Dochia** în timp ce urca la munte. Firul tors înseamnă **timpul care curge**.
+    - Asemănarea cu **ursitoarele**: ele torc **firul vieții** omului la naștere, Dochia toarce **firul anului** la început de primăvară.
+    :::
+
+    Din legendă vine și obiceiul „**babelor**”: în primele zile ale lui martie, fiecare își alege o zi, iar vremea din ziua aleasă arată, se spune, cum îi va merge peste an.
+
+    [[mini]]
+- id: mitologie
+  titlu: "Făpturile mitologiei românești"
+  toc: Mitologia
+  md: |
+    Elementele de **mitologie românească** se găsesc în **credințe, datini, superstiții, basme și legende**. Făpturile mitologice, născute dintr-un amestec de credințe **păgâne și creștine**, pot **ocroti sau amenința** omul, așa că trebuie respectate, îmbunate sau ocolite.
+
+    | Categoria | Exemple |
+    |---|---|
+    | personificări ale **timpului** | Baba-Dochia, lunile anului |
+    | personificări ale **forțelor naturii** | Muma-Pădurii, Moș Crivăț, uriașii, Vântul-Turbat |
+    | personificări ale **înțelepciunii** și ale **sorții** | ursitoarele, solomonarii; Norocul, Piaza-Rea |
+    | **duhuri** curate și necurate | ielele, îngerii, strigoii, zburătorul, zânele |
+    | **personaje de basm** | Sfarmă-Piatră, Strâmbă-Lemne, Statu-Palmă-Barbă-Cot |
+    | **plante** și **animale** miraculoase | alunul, busuiocul, iarba-fiarelor, mătrăguna; ariciul, boul, lupul |
+
+    [[lab mitologie]]
+
+    [[mini]]
+- id: sarbatori
+  titlu: "Sărbători și vecini"
+  toc: Sărbători
+  md: |
+    Mărțișorul se purta până la o sărbătoare de primăvară. Unele au **dată fixă**, altele **mobilă** (se schimbă de la an la an, după data Paștelui):
+
+    :::cards
+    **Mucenicii** 9 martie: dată fixă.
+    **Floriile** duminica dinaintea Paștelui: dată mobilă.
+    **Paștele** dată mobilă.
+    **Arminden** 1 mai: dată fixă.
+    :::
+
+    Obiceiul există și la popoarele din jur, cu nume diferite: **martenița** la bulgari (cu **Baba Marta**), **martinka** la macedoneni, **martis** la greci, **verore** la albanezi. Peste tot e vorba de un **șnur în două culori** (de obicei alb și roșu), purtat la **început de primăvară**, pentru **noroc și sănătate**, apoi agățat de un pom înflorit sau pus sub o piatră.
+
+    :::ro Patrimoniu UNESCO
+    În **2017**, UNESCO a înscris pe Lista patrimoniului cultural imaterial al umanității „**Practicile culturale asociate zilei de 1 Martie**”, o nominalizare comună a **României**, **Bulgariei**, **Republicii Moldova** și **Macedoniei de Nord**. UNESCO descrie șnurul alb-roșu ca pe o protecție simbolică pentru trecerea de la iarnă la primăvară.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Mărțișorul** = calendar simbolic (șnur alb-roșu: iarna și vara) și talisman pentru sănătate și noroc, oferit pe **1 martie**, vechiul început de an agrar."
+- "Se purta la mână, în piept sau la gât până la o sărbătoare de primăvară sau până înfloreau pomii; apoi se agăța de o creangă."
+- "**Baba-Dochia**, păcălită de vreme, își leapădă cele 9 sau 12 cojoace și îngheață: reprezintă **timpul vechi** care moare ca anul să se înnoiască."
+- "Firul tors de Dochia = timpul; **ursitoarele** torc firul vieții, Dochia firul anului."
+- "Mitologia românească are personificări ale timpului, naturii, sorții, duhuri, personaje de basm, plante și animale miraculoase."
+- "Obiceiul există și la bulgari, macedoneni, greci, albanezi; din 2017 e patrimoniu UNESCO (România, Bulgaria, Moldova, Macedonia de Nord)."
+greseli:
+- ["Mărțișorul a fost mereu doar o bijuterie de dăruit fetelor.", "La început era un șnur-talisman, dăruit copiilor, fete și băieți; obiectul-bijuterie a fost adăugat mai târziu."]
+- ["Baba-Dochia e o zână bună a primăverii.", "E o bătrână urâcioasă care reprezintă timpul vechi, iarna."]
+- ["Paștele are dată fixă, ca Mucenicii.", "Paștele și Floriile au dată mobilă; Mucenicii (9 martie) și Armindenul (1 mai), dată fixă."]
+- ["Mărțișorul există doar la români.", "Există și la bulgari, macedoneni, greci, albanezi și moldoveni."]
+glosar:
+- [mitologie, "totalitatea miturilor și a făpturilor fabuloase în care a crezut un popor"]
+- [deochi, "rău provocat, se credea, de o privire invidioasă"]
+- [ursitoare, "ființe care hotărăsc soarta copilului la naștere"]
+- [dată mobilă, "dată care se schimbă de la an la an (ex. Paștele)"]
+- [aromâni, "ramură a poporului român din sudul Peninsulei Balcanice"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea IV, Lecția 7 (fragmentul din Ion Ghinoiu, *Calendarul țăranului român*, Repere, tabelul cu obiceiurile vecinilor)."
+- "[Cultural practices associated to the 1st of March](https://ich.unesco.org/en/RL/cultural-practices-associated-to-the-1st-of-march-01287) (UNESCO, 2017)."
+- "[Mărțișor](https://en.wikipedia.org/wiki/M%C4%83r%C8%9Bi%C8%99or) (Wikipedia): tradiția, legenda Dochiei, obiceiuri înrudite."
+linkuri_subsol:
+- [cersetorul-si-regele.html, "Lecția anterioară: Cerșetorul și regele"]
+- [narativ-oral.html, "Lecția următoare: Structura textului narativ oral"]
+intrebari:
+- {id: "ro4g-m1", at: martisorul, sec: martisorul, t: mcq, q: "Ce simbolizau, după Ion Ghinoiu, cele două fire ale mărțișorului?", o: ["iarna și vara", "ziua și noaptea", "binele și răul", "băiatul și fata"], a: 0, e: "Șnurul alb-roșu e un calendar simbolic: iarna și vara."}
+- {id: "ro4g-m2", at: martisorul, sec: martisorul, t: tf, q: "La începutul secolului al XX-lea, mărțișorul se dăruia copiilor, fete și băieți.", a: true, e: "Se dădea pe 1 martie dimineața, înainte de răsăritul soarelui."}
+- {id: "ro4g-m3", at: dochia, sec: dochia, t: mcq, q: "Câte cojoace purta Baba-Dochia, după legendă?", o: ["nouă sau douăsprezece", "trei", "șapte", "unul singur"], a: 0, e: "Numărul 12 trimite la lunile anului."}
+- {id: "ro4g-m4", at: mitologie, sec: mitologie, t: match, q: "Potrivește făptura cu ce personifică.", pairs: [["Baba-Dochia", "timpul"], ["Moș Crivăț", "o forță a naturii"], ["Piaza-Rea", "soarta (ghinionul)"]], e: "Exemplele urmează clasificarea din manual."}
+- {id: "ro4g-m5", at: sarbatori, sec: sarbatori, t: mcq, q: "Care sărbătoare are dată mobilă?", o: ["Paștele", "Mucenicii", "Armindenul", "1 Martie"], a: 0, e: "Paștele (și Floriile) se schimbă de la an la an."}
+- {id: "ro4g-1", at: final, sec: dochia, t: mcq, q: "Ce reprezintă Baba-Dochia?", o: ["timpul vechi, care moare simbolic ca anul să se înnoiască", "primăvara care vine", "o zână a apelor", "o eroină de război"], a: 0, e: "Moartea Dochiei marchează trecerea de la iarnă la primăvară."}
+- {id: "ro4g-2", at: final, sec: dochia, t: tf, q: "Ursitoarele torc firul vieții omului, iar Dochia toarce firul anului.", a: true, e: "Firul tors simbolizează timpul care curge."}
+- {id: "ro4g-3", at: final, sec: sarbatori, t: match, q: "Potrivește poporul cu numele obiceiului.", pairs: [["bulgarii", "martenița"], ["albanezii", "verore"], ["grecii", "martis"]], e: "Nume diferite, același șnur de început de primăvară."}
+- {id: "ro4g-4", at: final, sec: martisorul, t: mcq, q: "Ce se făcea, după tradiție, cu mărțișorul la sfârșit?", o: ["se agăța de ramurile unui pom înflorit", "se ardea în sobă", "se dădea înapoi", "se îngropa"], a: 0, e: "Se agăța pe ramuri înflorite (măceș, porumbar, trandafir, cireș)."}
+- {id: "ro4g-5", at: final, sec: mitologie, t: tf, q: "Făpturile mitologiei românești provin doar din credințe creștine.", a: false, e: "Provin dintr-un amestec de credințe păgâne și creștine."}
+- {id: "ro4g-6", at: final, sec: sarbatori, t: mcq, q: "În ce an a fost înscris în patrimoniul UNESCO obiceiul legat de 1 Martie?", o: ["2017", "2001", "1990", "2023"], a: 0, e: "Nominalizare comună: România, Bulgaria, Republica Moldova, Macedonia de Nord."}
+- {id: "ro4g-7", at: final, sec: martisorul, t: mcq, q: "De la ce vine cuvântul „mărțișor”?", o: ["de la „martie”", "de la „mare”", "de la „marți”", "de la „mărgea”"], a: 0, e: "Martie + sufixul diminutival -ișor; martie vine de la zeul roman Marte."}
