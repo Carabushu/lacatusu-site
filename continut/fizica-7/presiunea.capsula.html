@@ -1,0 +1,79 @@
+<div class="lab" id="lab-capsula">
+<h3>Laborator: zăpada și capsula manometrică</h3>
+<div class="tabs mod"><button data-m="z" aria-pressed="true">Explorează: zăpada</button><button data-m="l" aria-pressed="false">Explorează: lichidul</button><button data-m="p" aria-pressed="false">Provocare: capsula</button></div>
+<svg viewBox="0 0 400 270" role="img" aria-label="Desen interactiv: un om pe zăpadă sau un vas cu lichid în care coboară o capsulă manometrică"></svg>
+<div class="p-z"><div class="tabs"><button data-f="0" aria-pressed="true">bocanci</button><button data-f="1" aria-pressed="false">rachete</button><button data-f="2" aria-pressed="false">schiuri</button></div>
+<div class="tabs"><span style="align-self:center;min-width:4.5em">Masa:</span><button data-dm="-10" aria-label="masă mai mică">− 10 kg</button><button data-dm="10" aria-label="masă mai mare">+ 10 kg</button></div></div>
+<div class="p-l" style="display:none"><div class="tabs lq"></div>
+<div class="tabs"><span style="align-self:center;min-width:4.5em">Capsula:</span><button data-dh="-5" aria-label="ridică capsula">↑ sus</button><button data-dh="5" aria-label="coboară capsula">↓ jos</button><button data-rot aria-label="rotește capsula">⟳ rotește</button><button data-chk style="display:none">Verifică</button></div></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Model simplificat: g = 10 N/kg; adâncimea se schimbă din 5 în 5 cm; în tubul în U este apă. Afundarea în zăpadă e desenată doar ca să compari presiunile.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-capsula'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const F = [['bocanci', 0.03], ['rachete de zăpadă', 0.2], ['schiuri', 0.3]];
+const L = [['apă', 1000, '#4ea8de'], ['ulei', 800, '#e9c46a'], ['alcool', 790, '#bde0fe'], ['apă sărată', 1200, '#2a9d8f'], ['glicerină', 1260, '#cdb4db']];
+let mode = 'z', fi = 0, m = 70, li = 0, h = 20, rot = 0, goal = null, wins = 0;
+const fmt = x => String(Math.round(x)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+lab.querySelector('.lq').innerHTML = L.map((l, i) => `<button data-l="${i}" aria-pressed="${i === 0}">${l[0]}</button>`).join('');
+function drawZ() {
+  const p = m * 10 / F[fi][1], sink = Math.min(70, p / 400), top = 170 + sink;
+  let g = `<rect x="20" y="170" width="360" height="90" rx="8" fill="#f1f5f9" stroke="#94a3b8"/>`;
+  const w = fi === 0 ? 50 : fi === 1 ? 110 : 230, x0 = 200 - w / 2;
+  g += `<rect x="${x0}" y="170" width="${w}" height="${sink}" fill="#cbd5e1"/>`;
+  g += `<g transform="translate(200 ${top})"><circle cx="0" cy="-118" r="16" fill="#5a2d91"/><path d="M-17 -12 V-88 a17 17 0 0 1 34 0 V-12Z" fill="#5a2d91"/>`;
+  g += fi === 0 ? `<rect x="-25" y="-14" width="50" height="14" rx="4" fill="#3c1f63"/>` : fi === 1 ? `<ellipse cx="0" cy="-5" rx="55" ry="7" fill="none" stroke="#3c1f63" stroke-width="4"/>` : `<rect x="-115" y="-8" width="230" height="8" rx="4" fill="#e9c46a"/>`;
+  g += `</g><text x="200" y="22" font-size="15" text-anchor="middle" fill="currentColor" font-weight="700">${m} kg pe ${F[fi][0]}</text>`;
+  svg.innerHTML = g;
+  out.innerHTML = `G = ${m} · 10 = <b>${m * 10} N</b>; aria de contact S = <b>${f2(F[fi][1])} m²</b>.<br>p = G / S = ${m * 10} / ${f2(F[fi][1])} = <b>${fmt(p)} Pa</b> (${f2(p / 1000)} kPa). ` + (fi === 0 ? 'Aria mică: te afunzi.' : 'Aria mare împarte greutatea: presiunea scade.');
+}
+function drawL() {
+  const l = L[li], p = l[1] * 10 * h / 100, dh = p / 100; // denivelare în cm de apă
+  const y0 = 50, k = 4, py = y0 + h * k;
+  let g = `<rect x="40" y="${y0}" width="200" height="205" fill="${l[2]}" opacity=".55"/><path d="M40 30 V255 H240 V30" fill="none" stroke="currentColor" stroke-width="3"/>`;
+  for (let c = 0; c <= 50; c += 10) g += `<line x1="240" x2="250" y1="${y0 + c * k}" y2="${y0 + c * k}" stroke="currentColor"/><text x="254" y="${y0 + c * k + 4}" font-size="11" fill="currentColor">${c}</text>`;
+  g += `<text x="254" y="${y0 - 8}" font-size="11" fill="currentColor">h (cm)</text>`;
+  const a = rot * Math.PI / 4, cx = 140, mx = cx + 14 * Math.cos(a), my = py + 14 * Math.sin(a);
+  g += `<path d="M${cx} ${py} C ${cx} ${y0 - 40}, 300 ${y0 - 40}, 312 ${y0 - 10} V 200" fill="none" stroke="#475569" stroke-width="4"/>`;
+  g += `<circle cx="${cx}" cy="${py}" r="14" fill="#475569"/><line x1="${mx - 12 * Math.sin(a)}" y1="${my + 12 * Math.cos(a)}" x2="${mx + 12 * Math.sin(a)}" y2="${my - 12 * Math.cos(a)}" stroke="#e63946" stroke-width="5" stroke-linecap="round"/>`;
+  const s = 1.3, lv = 170, d = dh * s / 2;
+  g += `<path d="M305 90 V230 a20 20 0 0 0 40 0 V90" fill="none" stroke="currentColor" stroke-width="3"/>`;
+  g += `<rect x="308" y="${lv + d}" width="8" height="${230 - lv - d}" fill="#4ea8de"/><rect x="334" y="${lv - d}" width="8" height="${230 - lv + d}" fill="#4ea8de"/><path d="M308 230 a17 17 0 0 0 34 0" fill="none" stroke="#4ea8de" stroke-width="8"/>`;
+  g += `<line x1="300" x2="350" y1="${lv + d}" y2="${lv + d}" stroke="#e63946" stroke-dasharray="3 3"/><line x1="300" x2="350" y1="${lv - d}" y2="${lv - d}" stroke="#e63946" stroke-dasharray="3 3"/>`;
+  g += `<text x="355" y="80" font-size="12" text-anchor="middle" fill="currentColor">Δh = ${f2(dh)} cm</text><text x="140" y="22" font-size="15" text-anchor="middle" fill="currentColor" font-weight="700">${l[0]}, ρ = ${fmt(l[1])} kg/m³</text>`;
+  svg.innerHTML = g;
+  const txt = `Adâncimea capsulei: <b>h = ${h} cm = ${f2(h / 100)} m</b>.<br>p = ρ · g · h = ${fmt(l[1])} · 10 · ${f2(h / 100)} = <b>${fmt(p)} Pa</b>. Denivelarea în tubul cu apă: <b>${f2(dh)} cm</b>.`;
+  if (mode === 'l') out.innerHTML = txt + (rot ? '<br><span style="color:var(--mute)">Ai rotit membrana, dar denivelarea a rămas aceeași: presiunea nu depinde de orientare.</span>' : '');
+  else out.innerHTML = `<b>Provocarea ${wins + 1}:</b> în <b>${l[0]}</b> (ρ = ${fmt(l[1])} kg/m³), coboară capsula la adâncimea la care presiunea hidrostatică este <b>${fmt(goal)} Pa</b>, apoi apasă „Verifică”.<br>Acum: h = ${h} cm.<div class="fb"></div>`;
+}
+function draw() { mode === 'z' ? drawZ() : drawL(); }
+function ask() {
+  li = Math.floor(Math.random() * L.length); let hh;
+  do { hh = 5 * (1 + Math.floor(Math.random() * 10)); } while (hh === h);
+  goal = L[li][1] * 10 * hh / 100; rot = 0;
+  lab.querySelectorAll('[data-l]').forEach(x => x.setAttribute('aria-pressed', +x.dataset.l === li)); draw();
+}
+lab.querySelectorAll('[data-f]').forEach(b => b.onclick = () => { fi = +b.dataset.f; lab.querySelectorAll('[data-f]').forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); });
+lab.querySelectorAll('[data-dm]').forEach(b => b.onclick = () => { m = Math.max(30, Math.min(120, m + +b.dataset.dm)); draw(); });
+lab.querySelectorAll('[data-l]').forEach(b => b.onclick = () => { if (mode === 'p') return; li = +b.dataset.l; lab.querySelectorAll('[data-l]').forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); });
+lab.querySelectorAll('[data-dh]').forEach(b => b.onclick = () => { h = Math.max(0, Math.min(50, h + +b.dataset.dh)); draw(); });
+lab.querySelector('[data-rot]').onclick = () => { rot = (rot + 1) % 8; draw(); };
+lab.querySelector('[data-chk]').onclick = () => {
+  const p = L[li][1] * 10 * h / 100, fb = out.querySelector('.fb');
+  if (Math.abs(p - goal) < 1) { fb.innerHTML = `<span style="color:var(--good)">✔ Corect: h = ${goal / (L[li][1] * 10) * 100} cm, pentru că ${fmt(L[li][1])} · 10 · ${f2(h / 100)} = ${fmt(goal)} Pa.</span> <button data-nx>Altă provocare</button>`; fb.querySelector('[data-nx]').onclick = () => { wins++; ask(); }; }
+  else fb.innerHTML = `<span style="color:var(--bad)">✘ La ${h} cm presiunea este ${fmt(p)} Pa, ${p < goal ? 'prea mică: coboară' : 'prea mare: urcă'}. Indiciu: h = p / (ρ · g).</span>`;
+};
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m;
+  lab.querySelector('.p-z').style.display = mode === 'z' ? 'block' : 'none';
+  lab.querySelector('.p-l').style.display = mode === 'z' ? 'none' : 'block';
+  lab.querySelector('[data-chk]').style.display = mode === 'p' ? '' : 'none';
+  lab.querySelector('[data-rot]').style.display = mode === 'p' ? 'none' : '';
+  if (mode === 'p') { wins = 0; ask(); } else draw();
+}));
+draw();
+}
+</script>

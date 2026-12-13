@@ -1,0 +1,62 @@
+<div class="lab" id="lab-torricelli">
+<h3>Laborator: tubul lui Torricelli</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: unde ești?</button></div>
+<svg viewBox="0 0 400 290" role="img" aria-label="Un tub barometric răsturnat într-o cuvă; coloana de lichid se schimbă cu locul și cu lichidul ales"></svg>
+<div class="tabs locuri"></div>
+<div class="p-ex"><div class="tabs"><button data-lq="hg" aria-pressed="true">mercur</button><button data-lq="apa" aria-pressed="false">apă</button><button data-tilt aria-label="înclină tubul">↗ înclină tubul</button></div></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Presiunile sunt valori medii, calculate cu formula atmosferei standard (15 °C la nivelul mării); vremea le schimbă cu câteva procente. Mercur: 13 600 kg/m³, apă: 1 000 kg/m³, g = 9,8 N/kg.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-torricelli'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const P = [['nivelul mării', 0], ['Brașov', 600], ['vârful Burj Khalifa', 828], ['Vârful Omu', 2504], ['vârful Muntelui Fuji', 3776], ['vârful Kilimanjaro', 5895], ['vârful Everest', 8849], ['avion de linie', 10000]];
+const pr = z => 101325 * Math.pow(1 - 2.25577e-5 * z, 5.25588);
+let mode = 'ex', pi = 0, lq = 'hg', tilt = 0, goal = 0, wins = 0, order = [];
+const fmt = x => String(Math.round(x)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+lab.querySelector('.locuri').innerHTML = P.map((p, i) => `<button data-p="${i}" aria-pressed="${i === 0}">${p[0]}${p[1] ? ' (' + fmt(p[1]) + ' m)' : ''}</button>`).join('');
+function draw() {
+  const p = pr(P[pi][1]), rho = lq === 'hg' ? 13600 : 1000, h = p / (rho * 9.8); // m
+  const scale = lq === 'hg' ? 260 : 20, hp = h * scale, base = 255, L = lq === 'hg' ? 250 : 236;
+  const ang = tilt ? 40 : 0, a = ang * Math.PI / 180;
+  const along = Math.min(L, hp / Math.cos(a));
+  const col = lq === 'hg' ? '#94a3b8' : '#4ea8de';
+  let g = `<rect x="80" y="${base - 10}" width="190" height="35" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><rect x="82" y="${base}" width="186" height="23" fill="${col}"/>`;
+  g += `<g transform="translate(175 ${base + 15}) rotate(${ang})"><rect x="-11" y="${-L - 15}" width="22" height="${L + 15}" rx="8" fill="none" stroke="currentColor" stroke-width="3"/><rect x="-8" y="${-along - 15 + (lq === 'apa' ? 0 : 0)}" width="16" height="${along}" fill="${col}"/>${along < L ? `<text x="0" y="${-along - 22}" font-size="11" text-anchor="middle" fill="currentColor">vid</text>` : ''}</g>`;
+  const ty = base - hp;
+  g += `<line x1="190" x2="290" y1="${Math.max(10, ty)}" y2="${Math.max(10, ty)}" stroke="#e63946" stroke-dasharray="4 3"/><line x1="270" x2="290" y1="${base}" y2="${base}" stroke="#e63946" stroke-dasharray="4 3"/><line x1="282" x2="282" y1="${Math.max(10, ty)}" y2="${base}" stroke="#e63946" stroke-width="2"/>`;
+  const htxt = lq === 'hg' ? fmt(h * 1000) + ' mm' : String(Math.round(h * 100) / 100).replace('.', ',') + ' m';
+  g += `<text x="288" y="${(Math.max(10, ty) + base) / 2}" font-size="15" fill="currentColor" font-weight="700">h ≈ ${htxt}</text>`;
+  if (lq === 'apa') g += `<text x="396" y="16" font-size="12" text-anchor="end" fill="currentColor">tubul cu apă e desenat</text><text x="396" y="31" font-size="12" text-anchor="end" fill="currentColor">de 13 ori mai mic</text>`;
+  svg.innerHTML = g;
+  if (mode === 'ex') out.innerHTML = `Pe <b>${P[pi][0]}</b>, presiunea medie este <b>${fmt(p)} Pa</b> (${fmt(p / 100)} hPa, ${String(Math.round(p / 1013.25) / 100).replace('.', ',')} atm).<br>Coloana de ${lq === 'hg' ? 'mercur' : 'apă'}: h = p / (ρ · g) = ${fmt(p)} / (${fmt(rho)} · 9,8) ≈ <b>${htxt}</b>.` + (tilt ? '<br><span style="color:var(--mute)">Tubul e înclinat: în tub intră mai mult lichid, dar înălțimea pe verticală rămâne aceeași.</span>' : '');
+}
+function ask() {
+  if (!order.length) order = P.map((p, i) => i).sort(() => Math.random() - 0.5);
+  goal = order.pop(); const h = pr(P[goal][1]) / (13600 * 9.8) * 1000;
+  out.innerHTML = `<b>Provocarea ${wins + 1}:</b> barometrul tău cu mercur arată <b>${fmt(h)} mm</b>. Unde ești? Atinge locul potrivit.<div class="fb"></div>`;
+}
+lab.querySelectorAll('[data-p]').forEach(b => b.onclick = () => {
+  if (mode === 'pr') {
+    const fb = out.querySelector('.fb'); if (!fb || fb.dataset.done) return;
+    pi = +b.dataset.p; lq = 'hg'; tilt = 0;
+    lab.querySelectorAll('[data-p]').forEach(x => x.setAttribute('aria-pressed', x === b));
+    const txt = out.innerHTML; draw(); out.innerHTML = txt;
+    const f = out.querySelector('.fb');
+    if (pi === goal) { f.dataset.done = 1; f.innerHTML = `<span style="color:var(--good)">✔ Corect: ${P[goal][0]}. Cu cât urci mai sus, cu atât coloana e mai scurtă.</span> <button data-nx>Următorul</button>`; f.querySelector('[data-nx]').onclick = () => { wins++; ask(); }; }
+    else f.innerHTML = `<span style="color:var(--bad)">✘ Acolo coloana ar avea ${fmt(pr(P[pi][1]) / (13600 * 9.8) * 1000)} mm. ${pr(P[pi][1]) > pr(P[goal][1]) ? 'Ai nevoie de o coloană mai scurtă: urcă mai sus.' : 'Ai nevoie de o coloană mai înaltă: coboară.'}</span>`;
+    return;
+  }
+  pi = +b.dataset.p; lab.querySelectorAll('[data-p]').forEach(x => x.setAttribute('aria-pressed', x === b)); draw();
+});
+lab.querySelectorAll('[data-lq]').forEach(b => b.onclick = () => { lq = b.dataset.lq; lab.querySelectorAll('[data-lq]').forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); });
+lab.querySelector('[data-tilt]').onclick = () => { tilt = 1 - tilt; draw(); };
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; lab.querySelector('.p-ex').style.display = mode === 'ex' ? 'block' : 'none';
+  lq = 'hg'; tilt = 0; lab.querySelectorAll('[data-lq]').forEach(x => x.setAttribute('aria-pressed', x.dataset.lq === 'hg'));
+  if (mode === 'pr') { wins = 0; order = []; pi = 0; draw(); ask(); } else draw();
+}));
+draw();
+}
+</script>

@@ -100,6 +100,7 @@ surse:
 linkuri_subsol:
 - [echilibru-energie.html, "Lecția anterioară: Echilibrul corpurilor și energia potențială"]
 - [teste-u4.html, "Testele recapitulative ale unității"]
+- [presiunea.html, "Unitatea următoare: Presiunea. Presiunea hidrostatică"]
 intrebari:
 - {id: "fx-m1", at: notiuni, sec: notiuni, t: match, q: "Potrivește noțiunea cu relația ei.", pairs: [["echilibru de translație", "R = 0"], ["momentul forței", "M = F · b"], ["legea pârghiilor", "Fa · bF = R · bR"], ["scripete mobil ideal", "Fa = R / 2"]], e: "Acestea sunt relațiile principale ale unității."}
 - {id: "fx-m2", at: test, sec: test, t: num, q: "O ladă de 80 kg este ridicată uniform cu un scripete fix cu randamentul de 80% (g = 10 N/kg). Cu ce forță se trage, în newtoni?", a: 1000, e: "η = R / Fa → Fa = 800 / 0,8 = 1 000 N."}

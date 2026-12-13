@@ -1,0 +1,80 @@
+<div class="lab" id="lab-dinamometru">
+<h3>Laborator: dinamometrul și paharul cu lichid</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: ce se întâmplă?</button></div>
+<svg viewBox="0 0 400 280" role="img" aria-label="Un corp atârnat de un dinamometru, deasupra sau în interiorul unui pahar cu lichid"></svg>
+<div class="p-ex">
+<div class="tabs corp"></div>
+<div class="tabs lich"></div>
+<div class="tabs"><button data-vol aria-label="schimbă volumul corpului">volum: 1 L</button><button data-in>⬇ scufundă corpul</button></div>
+</div>
+<div class="p-pr" style="display:none"><div class="tabs"><button data-a="0">se scufundă</button><button data-a="1">plutește la suprafață</button><button data-a="2">plutește în interior</button></div></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Model simplificat: corpuri omogene, g = 10 N/kg, densități rotunjite. „Sticla plină” e o sticlă de plastic plină cu apă, cu densitatea medie aproape egală cu a apei.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-dinamometru'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const C = [['fier', 7800, '#64748b'], ['aluminiu', 2700, '#cbd5e1'], ['gheață', 900, '#e0f2fe'], ['lemn', 600, '#b07d48'], ['plută', 250, '#d4a373'], ['sticla plină', 1000, '#90e0ef']];
+const L = [['apă', 1000, '#4ea8de'], ['apă sărată', 1200, '#2a9d8f'], ['ulei', 800, '#e9c46a'], ['alcool', 790, '#bde0fe']];
+let mode = 'ex', ci = 0, li = 0, V = 0.001, inn = false, q = null, wins = 0;
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const fv = x => String(x).replace('.', ',');
+const fmt = x => String(Math.round(x)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+lab.querySelector('.corp').innerHTML = C.map((c, i) => `<button data-c="${i}">${c[0]}</button>`).join('');
+lab.querySelector('.lich').innerHTML = L.map((l, i) => `<button data-l="${i}">${l[0]}</button>`).join('');
+function state(c, l, vol) {
+  const G = c[1] * vol * 10, FAmax = l[1] * vol * 10;
+  if (c[1] < l[1]) return {k: 1, G, FA: G, f: c[1] / l[1], Ga: 0};
+  if (c[1] === l[1]) return {k: 2, G, FA: G, f: 1, Ga: 0};
+  return {k: 0, G, FA: FAmax, f: 1, Ga: G - FAmax};
+}
+function draw(show) {
+  const c = C[ci], l = L[li], s = state(c, l, V), side = 60 * Math.cbrt(V / 0.001), surf = 150;
+  let g = `<rect x="110" y="${surf}" width="180" height="110" fill="${l[2]}" opacity=".55"/><path d="M110 110 V260 H290 V110" fill="none" stroke="currentColor" stroke-width="3"/>`;
+  let top; const showIn = mode === 'ex' ? inn : show;
+  if (!showIn) top = 50; else if (s.k === 0) top = 175; else if (s.k === 2) top = 175; else top = surf - side * (1 - s.f);
+  const read = !showIn ? s.G : s.Ga, slack = showIn && s.k !== 0;
+  const springTop = 8, springBot = Math.max(30, top - 22);
+  g += `<rect x="186" y="${springTop}" width="28" height="18" rx="3" fill="#475569"/>`;
+  if (!slack) { let p = `M200 ${springTop + 18}`; const n = 8, dy = (springBot - springTop - 18) / n; for (let i = 1; i <= n; i++) p += ` L${i % 2 ? 210 : 190} ${springTop + 18 + dy * (i - 0.5)}`; p += ` L200 ${springBot} V${top}`; g += `<path d="${p}" fill="none" stroke="#475569" stroke-width="2"/>`; }
+  else g += `<path d="M200 26 Q 230 ${(26 + top) / 2} 200 ${top}" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="3 3"/>`;
+  g += `<rect x="${200 - side / 2}" y="${top}" width="${side}" height="${side}" rx="4" fill="${c[2]}" stroke="#334155"/>`;
+  g += `<rect x="300" y="20" width="92" height="44" rx="6" fill="#fff" stroke="#475569"/><text x="346" y="38" font-size="11" text-anchor="middle" fill="#334155">dinamometrul</text><text x="346" y="56" font-size="16" text-anchor="middle" fill="#111" font-weight="700">${mode === 'pr' && !show ? '?' : f2(read) + ' N'}</text>`;
+  if (showIn) { g += `<path d="M${200 + side / 2 + 14} ${top + side / 2} v-40" stroke="#2a9d8f" stroke-width="4"/><path d="M${200 + side / 2 + 6} ${top + side / 2 - 32} l8 -14 l8 14z" fill="#2a9d8f"/><text x="${200 + side / 2 + 26}" y="${top + side / 2 - 30}" font-size="13" fill="currentColor" font-weight="700">FA</text>`; }
+  svg.innerHTML = g;
+  return s;
+}
+function explain(s, c, l) {
+  const base = `${c[0]}: ρ = ${fmt(c[1])} kg/m³, V = ${f2(V * 1000)} L → G = ${f2(s.G)} N. Lichid: ${l[0]}, ρ = ${fmt(l[1])} kg/m³.<br>`;
+  if (s.k === 0) return base + `Scufundat complet: FA = ρ · V · g = ${fmt(l[1])} · ${fv(V)} · 10 = <b>${f2(s.FA)} N</b> &lt; G, deci <b>se scufundă</b>. Dinamometrul arată Ga = G − FA = <b>${f2(s.Ga)} N</b>.`;
+  if (s.k === 2) return base + `Densitățile sunt egale: FA = G = ${f2(s.G)} N. Corpul <b>plutește în interiorul lichidului</b>, iar firul nu mai e întins (dinamometrul arată 0).`;
+  return base + `ρcorp &lt; ρlichid: corpul urcă și <b>plutește la suprafață</b>, cu fracțiunea scufundată f = ${fmt(c[1])} / ${fmt(l[1])} = <b>${f2(s.f)}</b> (${Math.round(s.f * 100)}%). Atunci FA = G = ${f2(s.G)} N, iar firul nu mai e întins.`;
+}
+function render() {
+  lab.querySelectorAll('[data-c]').forEach(x => x.setAttribute('aria-pressed', +x.dataset.c === ci));
+  lab.querySelectorAll('[data-l]').forEach(x => x.setAttribute('aria-pressed', +x.dataset.l === li));
+  lab.querySelector('[data-in]').textContent = inn ? '⬆ scoate corpul' : '⬇ scufundă corpul';
+  lab.querySelector('[data-vol]').textContent = 'volum: ' + f2(V * 1000) + ' L';
+  const s = draw(false);
+  out.innerHTML = inn ? explain(s, C[ci], L[li]) : `În aer, dinamometrul arată greutatea: G = ρ · V · g = ${fmt(C[ci][1])} · ${fv(V)} · 10 = <b>${f2(s.G)} N</b>. Scufundă corpul și compară.`;
+}
+const Q = [[0, 0], [3, 0], [4, 2], [2, 0], [2, 3], [5, 0], [1, 1], [3, 3], [5, 1], [0, 3]];
+function ask() { const t = Q[wins % Q.length]; ci = t[0]; li = t[1]; V = 0.001; q = state(C[ci], L[li], V); draw(false); out.innerHTML = `<b>${wins + 1}.</b> Corp de <b>${C[ci][0]}</b> (ρ = ${fmt(C[ci][1])} kg/m³) lăsat liber în <b>${L[li][0]}</b> (ρ = ${fmt(L[li][1])} kg/m³). Ce se întâmplă?<div class="fb"></div>`; }
+lab.querySelectorAll('[data-a]').forEach(b => b.onclick = () => {
+  const fb = out.querySelector('.fb'); if (!fb || fb.dataset.done) return; fb.dataset.done = 1;
+  const ok = +b.dataset.a === q.k; draw(true);
+  fb.innerHTML = (ok ? '<span style="color:var(--good)">✔ Corect.</span> ' : '<span style="color:var(--bad)">✘ Nu.</span> ') + explain(q, C[ci], L[li]) + ' <button data-nx>Următorul</button>';
+  fb.querySelector('[data-nx]').onclick = () => { wins++; ask(); };
+});
+lab.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { ci = +b.dataset.c; render(); });
+lab.querySelectorAll('[data-l]').forEach(b => b.onclick = () => { li = +b.dataset.l; render(); });
+lab.querySelector('[data-in]').onclick = () => { inn = !inn; render(); };
+lab.querySelector('[data-vol]').onclick = () => { V = V === 0.001 ? 0.0005 : V === 0.0005 ? 0.002 : 0.001; render(); };
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; lab.querySelector('.p-ex').style.display = mode === 'ex' ? 'block' : 'none'; lab.querySelector('.p-pr').style.display = mode === 'pr' ? 'block' : 'none';
+  if (mode === 'pr') { wins = 0; ask(); } else { inn = false; render(); }
+}));
+render();
+}
+</script>

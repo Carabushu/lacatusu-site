@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presiunea atmosferică</title>
+<meta name="description" content="Presiunea atmosferică pentru clasa a VII-a: oul în sticlă, experimentul lui Torricelli, p0 = ρHg · g · h, presiunea atmosferică normală (760 mmHg, 101 325 Pa), atmosfera fizică, torr, hPa, barometrul, variația cu altitudinea și vremea, emisferele de Magdeburg.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="fiz" data-lesson="presiunea-atmosferica">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Fizică 7</a><nav><a href="#aerul">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#5a2d91"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Fizică · Unitatea 5 · Lecția 2 din 4</p>
+<h1>Ce greutate apasă acum pe umerii tăi fără să o simți?</h1>
+<p>Trăiești pe fundul unui „ocean” de aer gros de zeci de kilometri. Afli cum a măsurat <strong>Torricelli</strong> presiunea aerului cu un tub cu mercur, de ce <strong>760 mm</strong> înseamnă presiunea normală, ce sunt <strong>barometrul</strong>, <strong>atmosfera</strong> și <strong>hectopascalul</strong>, și de ce presiunea scade când urci pe munte.</p>
+<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Tubul lui Torricelli: o coloană de mercur înaltă de 760 mm într-un tub răsturnat într-o cuvă, cu vid deasupra">
+<rect x="110" y="300" width="180" height="50" rx="6" fill="#fff" opacity=".35"/><rect x="110" y="318" width="180" height="32" fill="#cbd5e1"/>
+<rect x="186" y="40" width="28" height="300" rx="10" fill="none" stroke="#fff" stroke-width="4"/>
+<rect x="190" y="110" width="20" height="228" fill="#cbd5e1"/>
+<g stroke="#fff" stroke-width="3"><path d="M240 110 H262 M240 318 H262 M251 110 V318"/></g>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700"><text x="270" y="220" font-size="22">760 mm</text><text x="120" y="80" font-size="18">vid</text><text x="200" y="388" font-size="26" text-anchor="middle">p₀ = ρ · g · h</text></g>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#aerul">Aerul apasă</a><a href="#torricelli">Torricelli</a><a href="#unitati">Unități</a><a href="#variatie">Altitudinea</a><a href="#magdeburg">Magdeburg</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Torricelli a folosit mercur. Dacă ar fi folosit apă, cam cât de lung ar fi trebuit să fie tubul?</p>
+<details><summary>a) Tot cam 76 cm · b) Cam 1,5 m · c) Peste 10 m. Vezi răspunsul</summary>
+<p><strong>c)</strong> Apa este de <strong>13,6 ori</strong> mai puțin densă decât mercurul, deci coloana care echilibrează aerul trebuie să fie de 13,6 ori mai înaltă: 0,76 m · 13,6 ≈ <strong>10,3 m</strong>, cât o clădire cu trei etaje. De aceea barometrele cu lichid folosesc mercur.</p>
+</details>
+
+<h2 id="aerul">Și aerul apasă</h2>
+<p>Aerul este un fluid și are greutate. Straturile de jos ale atmosferei sunt apăsate de toate cele de deasupra, de aceea sunt mai comprimate. Presiunea din atmosfera Pământului se numește <strong>presiune atmosferică</strong>.</p>
+<p>Nu o simți, pentru că aerul apasă din <strong>toate direcțiile</strong>, iar în corpul tău presiunea este la fel de mare. O simți abia când se schimbă repede: urechile „îți pocnesc” în lift, în avion sau când urci cu mașina pe munte.</p>
+<p>Un experiment clasic, făcut doar cu profesorul: pui o hârtie aprinsă într-o sticlă cu gâtul ceva mai îngust decât un ou fiert și decojit, apoi așezi oul pe gură. După ce flacăra se stinge, oul este <strong>împins în sticlă</strong>. Presiunea aerului din sticlă a scăzut, iar presiunea atmosferică de afară, mai mare, a împins oul înăuntru.</p>
+<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>Manualul explică: arderea consumă oxigenul din sticlă, deci presiunea din sticlă scade sub presiunea atmosferică, iar aerul de afară împinge oul.</p></div><div><h3>Ce știe știința azi</h3><p>Arderea consumă oxigen, dar produce <strong>dioxid de carbon și vapori de apă</strong>, așa că asta schimbă puțin cantitatea de gaz. Cauza principală e <strong>temperatura</strong>: flacăra încălzește aerul din sticlă, o parte din el iese pe lângă ou, apoi aerul rămas <strong>se răcește și se contractă</strong>. Presiunea dinăuntru scade, iar presiunea atmosferică împinge oul. Concluzia e aceeași: <strong>presiunea de afară e mai mare decât cea din sticlă</strong>.</p></div></div>
+
+<div class="mini" data-at="aerul"></div>
+
+
+<h2 id="torricelli">Experimentul lui Torricelli</h2>
+<p>Presiunea aerului nu se poate calcula cu p = ρ · g · h, pentru că densitatea aerului <strong>scade cu înălțimea</strong>. Fizicianul italian <strong>Evangelista Torricelli</strong> (1608–1647) a găsit, în <strong>1643–1644</strong>, o metodă ingenioasă de a o măsura:</p>
+<ol class="chain"><li>A umplut cu <strong>mercur</strong> un tub de sticlă lung de aproximativ <strong>1 m</strong>, închis la un capăt (<strong>tubul barometric</strong>).</li><li>A astupat capătul deschis cu degetul și a răsturnat tubul într-o cuvă cu mercur.</li><li>Când a luat degetul, o parte din mercur s-a scurs în cuvă, dar în tub a rămas o coloană înaltă de aproximativ <strong>76 cm</strong>.</li><li>Deasupra mercurului a rămas un spațiu gol, <strong>vid</strong>, numit <strong>cameră barometrică</strong>.</li></ol>
+<p>De ce nu curge tot mercurul? Suprafața mercurului din cuvă este apăsată de aer. Punctele aflate în același plan orizontal au aceeași presiune, deci la baza coloanei presiunea mercurului este egală cu presiunea aerului:</p>
+<div class="box"><h3>Presiunea atmosferică</h3><p><strong>p₀ = ρHg · g · h</strong>: presiunea atmosferică este egală cu presiunea hidrostatică a coloanei de mercur care o echilibrează. Ajunge să măsori înălțimea coloanei, dacă știi densitatea mercurului și g.</p></div>
+<p>Prin convenție, presiunea pentru care coloana are <strong>h = 760 mm</strong> se numește <strong>presiune atmosferică normală</strong>: p₀ = 13 595 kg/m³ · 9,81 N/kg · 0,76 m ≈ <strong>101 325 Pa</strong> ≈ 101 kPa.</p>
+<p>Coloana are aceeași înălțime chiar dacă înclini tubul (urcă pe tub mai mult mercur, dar diferența de nivel pe <strong>verticală</strong> rămâne 760 mm) sau dacă tubul e mai gros ori mai subțire: presiunea depinde de înălțime, nu de forma tubului.</p>
+<div class="lab" id="lab-torricelli">
+<h3>Laborator: tubul lui Torricelli</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: unde ești?</button></div>
+<svg viewBox="0 0 400 290" role="img" aria-label="Un tub barometric răsturnat într-o cuvă; coloana de lichid se schimbă cu locul și cu lichidul ales"></svg>
+<div class="tabs locuri"></div>
+<div class="p-ex"><div class="tabs"><button data-lq="hg" aria-pressed="true">mercur</button><button data-lq="apa" aria-pressed="false">apă</button><button data-tilt aria-label="înclină tubul">↗ înclină tubul</button></div></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Presiunile sunt valori medii, calculate cu formula atmosferei standard (15 °C la nivelul mării); vremea le schimbă cu câteva procente. Mercur: 13 600 kg/m³, apă: 1 000 kg/m³, g = 9,8 N/kg.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-torricelli'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const P = [['nivelul mării', 0], ['Brașov', 600], ['vârful Burj Khalifa', 828], ['Vârful Omu', 2504], ['vârful Muntelui Fuji', 3776], ['vârful Kilimanjaro', 5895], ['vârful Everest', 8849], ['avion de linie', 10000]];
+const pr = z => 101325 * Math.pow(1 - 2.25577e-5 * z, 5.25588);
+let mode = 'ex', pi = 0, lq = 'hg', tilt = 0, goal = 0, wins = 0, order = [];
+const fmt = x => String(Math.round(x)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+lab.querySelector('.locuri').innerHTML = P.map((p, i) => `<button data-p="${i}" aria-pressed="${i === 0}">${p[0]}${p[1] ? ' (' + fmt(p[1]) + ' m)' : ''}</button>`).join('');
+function draw() {
+  const p = pr(P[pi][1]), rho = lq === 'hg' ? 13600 : 1000, h = p / (rho * 9.8); // m
+  const scale = lq === 'hg' ? 260 : 20, hp = h * scale, base = 255, L = lq === 'hg' ? 250 : 236;
+  const ang = tilt ? 40 : 0, a = ang * Math.PI / 180;
+  const along = Math.min(L, hp / Math.cos(a));
+  const col = lq === 'hg' ? '#94a3b8' : '#4ea8de';
+  let g = `<rect x="80" y="${base - 10}" width="190" height="35" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><rect x="82" y="${base}" width="186" height="23" fill="${col}"/>`;
+  g += `<g transform="translate(175 ${base + 15}) rotate(${ang})"><rect x="-11" y="${-L - 15}" width="22" height="${L + 15}" rx="8" fill="none" stroke="currentColor" stroke-width="3"/><rect x="-8" y="${-along - 15 + (lq === 'apa' ? 0 : 0)}" width="16" height="${along}" fill="${col}"/>${along < L ? `<text x="0" y="${-along - 22}" font-size="11" text-anchor="middle" fill="currentColor">vid</text>` : ''}</g>`;
+  const ty = base - hp;
+  g += `<line x1="190" x2="290" y1="${Math.max(10, ty)}" y2="${Math.max(10, ty)}" stroke="#e63946" stroke-dasharray="4 3"/><line x1="270" x2="290" y1="${base}" y2="${base}" stroke="#e63946" stroke-dasharray="4 3"/><line x1="282" x2="282" y1="${Math.max(10, ty)}" y2="${base}" stroke="#e63946" stroke-width="2"/>`;
+  const htxt = lq === 'hg' ? fmt(h * 1000) + ' mm' : String(Math.round(h * 100) / 100).replace('.', ',') + ' m';
+  g += `<text x="288" y="${(Math.max(10, ty) + base) / 2}" font-size="15" fill="currentColor" font-weight="700">h ≈ ${htxt}</text>`;
+  if (lq === 'apa') g += `<text x="396" y="16" font-size="12" text-anchor="end" fill="currentColor">tubul cu apă e desenat</text><text x="396" y="31" font-size="12" text-anchor="end" fill="currentColor">de 13 ori mai mic</text>`;
+  svg.innerHTML = g;
+  if (mode === 'ex') out.innerHTML = `Pe <b>${P[pi][0]}</b>, presiunea medie este <b>${fmt(p)} Pa</b> (${fmt(p / 100)} hPa, ${String(Math.round(p / 1013.25) / 100).replace('.', ',')} atm).<br>Coloana de ${lq === 'hg' ? 'mercur' : 'apă'}: h = p / (ρ · g) = ${fmt(p)} / (${fmt(rho)} · 9,8) ≈ <b>${htxt}</b>.` + (tilt ? '<br><span style="color:var(--mute)">Tubul e înclinat: în tub intră mai mult lichid, dar înălțimea pe verticală rămâne aceeași.</span>' : '');
+}
+function ask() {
+  if (!order.length) order = P.map((p, i) => i).sort(() => Math.random() - 0.5);
+  goal = order.pop(); const h = pr(P[goal][1]) / (13600 * 9.8) * 1000;
+  out.innerHTML = `<b>Provocarea ${wins + 1}:</b> barometrul tău cu mercur arată <b>${fmt(h)} mm</b>. Unde ești? Atinge locul potrivit.<div class="fb"></div>`;
+}
+lab.querySelectorAll('[data-p]').forEach(b => b.onclick = () => {
+  if (mode === 'pr') {
+    const fb = out.querySelector('.fb'); if (!fb || fb.dataset.done) return;
+    pi = +b.dataset.p; lq = 'hg'; tilt = 0;
+    lab.querySelectorAll('[data-p]').forEach(x => x.setAttribute('aria-pressed', x === b));
+    const txt = out.innerHTML; draw(); out.innerHTML = txt;
+    const f = out.querySelector('.fb');
+    if (pi === goal) { f.dataset.done = 1; f.innerHTML = `<span style="color:var(--good)">✔ Corect: ${P[goal][0]}. Cu cât urci mai sus, cu atât coloana e mai scurtă.</span> <button data-nx>Următorul</button>`; f.querySelector('[data-nx]').onclick = () => { wins++; ask(); }; }
+    else f.innerHTML = `<span style="color:var(--bad)">✘ Acolo coloana ar avea ${fmt(pr(P[pi][1]) / (13600 * 9.8) * 1000)} mm. ${pr(P[pi][1]) > pr(P[goal][1]) ? 'Ai nevoie de o coloană mai scurtă: urcă mai sus.' : 'Ai nevoie de o coloană mai înaltă: coboară.'}</span>`;
+    return;
+  }
+  pi = +b.dataset.p; lab.querySelectorAll('[data-p]').forEach(x => x.setAttribute('aria-pressed', x === b)); draw();
+});
+lab.querySelectorAll('[data-lq]').forEach(b => b.onclick = () => { lq = b.dataset.lq; lab.querySelectorAll('[data-lq]').forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); });
+lab.querySelector('[data-tilt]').onclick = () => { tilt = 1 - tilt; draw(); };
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; lab.querySelector('.p-ex').style.display = mode === 'ex' ? 'block' : 'none';
+  lq = 'hg'; tilt = 0; lab.querySelectorAll('[data-lq]').forEach(x => x.setAttribute('aria-pressed', x.dataset.lq === 'hg'));
+  if (mode === 'pr') { wins = 0; order = []; pi = 0; draw(); ask(); } else draw();
+}));
+draw();
+}
+</script>
+
+
+<div class="mini" data-at="torricelli"></div>
+
+
+<h2 id="unitati">Unități pentru presiune</h2>
+<table>
+<thead>
+<tr>
+<th>Unitatea</th>
+<th>Cât face</th>
+<th>Unde o întâlnești</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>pascal (Pa)</strong></td>
+<td>1 N/m²</td>
+<td>unitatea din SI</td>
+</tr>
+<tr>
+<td><strong>hectopascal (hPa)</strong> = <strong>milibar (mbar)</strong></td>
+<td>100 Pa</td>
+<td>buletinele meteo (cam 1 013 hPa)</td>
+</tr>
+<tr>
+<td><strong>atmosfera fizică (atm)</strong></td>
+<td>presiunea unei coloane de 760 mm de mercur = 101 325 Pa</td>
+<td>scafandri, chimie</td>
+</tr>
+<tr>
+<td><strong>torr</strong> = <strong>mm coloană de mercur (mmHg)</strong></td>
+<td>presiunea unei coloane de 1 mm de mercur ≈ 133 Pa</td>
+<td>tensiunea arterială (ex. 120 mmHg)</td>
+</tr>
+<tr>
+<td><strong>bar</strong></td>
+<td>100 000 Pa</td>
+<td>presiunea din roțile mașinii (cam 2–2,5 bar)</td>
+</tr>
+</tbody>
+</table>
+<div class="box"><h3>Exemplu rezolvat: cât face un torr?</h3><p>1 torr este presiunea unei coloane de mercur înalte de <strong>1 mm</strong> (ρ = 13 600 kg/m³, g = 9,8 N/kg).</p>
+<p>p = ρ · g · h = 13 600 · 9,8 · 0,001 ≈ <strong>133 Pa</strong>. Verificare: 760 · 133 ≈ 101 000 Pa, cât presiunea normală.</p></div>
+
+<div class="mini" data-at="unitati"></div>
+
+
+<h2 id="variatie">Presiunea scade când urci</h2>
+<p>Când urci, deasupra ta rămâne tot mai puțin aer, și acela mai rarefiat. De aceea <strong>presiunea atmosferică scade cu altitudinea</strong>. Experimental, înălțimea coloanei de mercur variază <strong>cu altitudinea</strong> și <strong>de la o regiune la alta</strong>.</p>
+<p>Primul care a verificat asta a fost <strong>Florin Périer</strong>, cumnatul lui <strong>Blaise Pascal</strong>: la <strong>19 septembrie 1648</strong> a urcat cu un tub barometric pe muntele <strong>Puy de Dôme</strong> din Franța, cam 1 000 m mai sus decât orașul de la poale. Pe vârf, coloana de mercur era cu aproape <strong>8 cm</strong> (3 țoli) mai scurtă.</p>
+<figure><img src="../img/perier-puy-de-dome.webp" alt="Gravură veche: un om în haine de secol XVII citește nivelul mercurului într-un tub barometric pe vârful unui munte, înconjurat de însoțitori" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>Florin Périer măsoară coloana de mercur pe Puy de Dôme (gravură de Yan Dargent, din Louis Figuier, secolul al XIX-lea). Domeniu public, prin <a href="https://commons.wikimedia.org/wiki/File:Florin_P%C3%A9rier_measuring_the_mercury_level_in_a_Torricelli_barometer_near_the_top_of_the_Puy_de_D%C3%B4me.jpg">Wikimedia Commons</a>.</figcaption></figure>
+<p>Valoarea medie la nivelul mării se consideră <strong>101,325 kPa</strong>. Recordurile, la nivelul mării: <strong>1 083,8 hPa</strong>, la Agata, în Siberia (31 decembrie 1968, într-o masă de aer foarte rece), și <strong>870 hPa</strong>, în ochiul taifunului <strong>Tip</strong> (12 octombrie 1979).</p>
+<p>Presiunea se schimbă și cu <strong>vremea</strong>. În general, o presiune care <strong>scade</strong> anunță vânt și ploaie, iar una care <strong>crește</strong> anunță vreme mai bună. Pentru prognoză contează mai mult <strong>tendința</strong> (crește sau scade) decât valoarea însăși.</p>
+<div class="box ro"><h3>Vârful Omu</h3><p>Stația meteorologică de pe <strong>Vârful Omu</strong> din Munții Bucegi se află la <strong>2 504 m</strong>. La această altitudine, după modelul atmosferei standard folosit de meteorologi, presiunea medie este de aproximativ <strong>75 kPa</strong> (750 hPa), adică doar trei sferturi din presiunea de la malul mării. Un barometru cu mercur ar arăta acolo în jur de <strong>560 mm</strong>.</p></div>
+
+<div class="box sci"><h3>Se poate urca pe Everest fără butelii de oxigen?</h3><p>În testul din manual, pragul pentru respirat fără butelii este 0,47 atm, iar pe vârful Everestului (8 849 m) presiunea e cam o treime din cea de la mare. Pentru majoritatea oamenilor, peste 8 000 m aerul e prea rarefiat: corpul primește prea puțin oxigen. Totuși, alpiniști foarte bine antrenați și aclimatizați au reușit: <strong>Reinhold Messner</strong> și <strong>Peter Habeler</strong> au urcat pe Everest <strong>fără oxigen suplimentar</strong> la <strong>8 mai 1978</strong>. La test folosești pragul dat în problemă.</p></div>
+
+<div class="mini" data-at="variatie"></div>
+
+
+<h2 id="magdeburg">Emisferele de Magdeburg și barometrul</h2>
+<p>Cât de mare este forța presiunii atmosferice? Primarul orașului <strong>Magdeburg</strong>, <strong>Otto von Guericke</strong>, a făcut o demonstrație celebră. A lipit două <strong>emisfere de cupru</strong> cu diametrul de aproape <strong>50 cm</strong> și a scos aerul dintre ele cu o pompă inventată de el. Apoi a pus cai să tragă de ele, în sensuri opuse.</p>
+<div class="cards"><div><b>1654, Regensburg</b>în fața împăratului, <strong>30 de cai</strong> (două echipe de câte 15) n-au reușit să le despartă.</div><div><b>1656, Magdeburg</b>demonstrația cu <strong>16 cai</strong>, câte 8 de fiecare parte, desenată în cartea lui Gaspar Schott.</div><div><b>Ce le ține lipite</b>presiunea aerului de afară; înăuntru nu mai e aer care să împingă înapoi. Când lași aerul să intre, emisferele se desfac singure.</div></div>
+
+<figure><img src="../img/emisferele-magdeburg.webp" alt="Gravură veche: două echipe de câte opt cai trag în sensuri opuse de o sferă de metal" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>Experimentul cu emisferele de Magdeburg, gravură din cartea lui Gaspar Schott (secolul al XVII-lea). Domeniu public, prin <a href="https://commons.wikimedia.org/wiki/File:Magdeburger-Halbkugeln.jpg">Wikimedia Commons</a>.</figcaption></figure>
+<p>Emisferele originale se află azi la <strong>Deutsches Museum</strong> din München.</p>
+<p>Presiunea atmosferică se măsoară cu <strong>barometrul</strong>. Primul a fost chiar tubul lui Torricelli (barometrul cu mercur). Azi se folosesc <strong>barometre aneroide</strong> (cu o cutiuță metalică vidată, care se turtește mai mult sau mai puțin) și <strong>senzori electronici</strong>, ca cei din telefoane.</p>
+<div class="box"><h3>Exemplu rezolvat: forța de pe un hublou</h3><p>În cabina unui avion presiunea este de <strong>80 kPa</strong>, iar afară, la 10 000 m, de aproximativ <strong>26 kPa</strong>. Hubloul are aria de <strong>0,05 m²</strong> (5 dm²). Cu ce forță este împins spre exterior?</p>
+<p>Δp = 80 000 − 26 000 = 54 000 Pa. F = Δp · S = 54 000 · 0,05 = <strong>2 700 N</strong>, cât greutatea unui corp de 270 kg. De aceea hublourile sunt mici, rotunjite și groase.</p></div>
+
+<div class="mini" data-at="magdeburg"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Presiunea atmosferică</strong> = presiunea exercitată de aerul atmosferei; se măsoară cu <strong>barometrul</strong>.</li>
+<li><strong>Torricelli</strong> (1643–1644): tub cu mercur răsturnat în cuvă; deasupra rămâne <strong>vid</strong> (camera barometrică).</li>
+<li><strong>p₀ = ρHg · g · h</strong>: presiunea atmosferică = presiunea coloanei de mercur care o echilibrează.</li>
+<li><strong>Presiunea normală</strong>: 760 mmHg = 1 atm ≈ <strong>101 325 Pa</strong>. 1 torr = 1 mmHg ≈ 133 Pa; 1 hPa = 100 Pa.</li>
+<li>Presiunea atmosferică <strong>scade cu altitudinea</strong> și variază de la o regiune la alta și cu vremea.</li>
+<li>Coloana din tub nu depinde de înclinarea sau grosimea tubului: contează înălțimea pe verticală.</li>
+</ol>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Presiunea atmosferică se calculează cu p = ρ · g · h pentru aer.”</s> <strong>Nu se poate, pentru că densitatea aerului scade cu înălțimea; se măsoară cu coloana de mercur.</strong></li>
+<li><s>„Deasupra mercurului din tubul lui Torricelli este aer.”</s> <strong>Este vid (camera barometrică); de aceea coloana măsoară exact presiunea de afară.</strong></li>
+<li><s>„Dacă înclini tubul, coloana de mercur devine mai scurtă.”</s> <strong>Înălțimea pe verticală rămâne aceeași; doar lungimea mercurului din tub crește.</strong></li>
+<li><s>„Pe munte presiunea atmosferică e mai mare, pentru că ești mai aproape de cer.”</s> <strong>Pe munte e mai mică: deasupra ta e mai puțin aer.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u5.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 5).</p>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de fizică pentru clasa a VII-a, Capitolul V, lecția „Presiunea atmosferică” și „Pentru curioși. Despre fluide” (experimentul lui Torricelli, presiunea normală, problemele).</li>
+<li><a href="https://van.physics.illinois.edu/ask/listing/912">Egg in a Bottle</a> (Physics Van, University of Illinois): explicația corectă a experimentului cu oul este răcirea aerului, nu consumul de oxigen.</li>
+<li><a href="https://www.lindahall.org/about/news/scientist-of-the-day/florin-perier">Florin Périer</a> (Linda Hall Library): experimentul de pe Puy de Dôme, 19 septembrie 1648, coloana mai scurtă cu 3 țoli.</li>
+<li><a href="https://en.wikipedia.org/wiki/Magdeburg_hemispheres">Magdeburg hemispheres</a> (Wikipedia): Regensburg 1654 (30 de cai), Magdeburg 1656 (16 cai), diametrul de circa 50 cm, Deutsches Museum.</li>
+<li><a href="https://public.wmo.int/sites/default/files/2025-07/Table_Records_25Jul2025.pdf">Tabelul recordurilor meteorologice</a> (Organizația Meteorologică Mondială): 1 083,8 hPa la Agata (1968) și 870 hPa în taifunul Tip (1979).</li>
+<li><a href="https://en.wikipedia.org/wiki/Omu_Peak">Omu Peak</a> (Wikipedia): stația meteorologică de la 2 504 m. Presiunea de acolo este calculată cu formula atmosferei standard (<a href="https://en.wikipedia.org/wiki/Barometric_formula">Barometric formula</a>).</li>
+<li><a href="https://en.wikipedia.org/wiki/Reinhold_Messner">Reinhold Messner</a> (Wikipedia): prima urcare pe Everest fără oxigen suplimentar, cu Peter Habeler, 8 mai 1978.</li>
+<li>Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>presiune atmosferică</dt><dd>presiunea exercitată de aerul atmosferei terestre</dd>
+<dt>tub barometric</dt><dd>tub de sticlă de circa 1 m, închis la un capăt, umplut cu mercur</dd>
+<dt>cameră barometrică</dt><dd>spațiul vid de deasupra mercurului din tubul barometric</dd>
+<dt>barometru</dt><dd>instrumentul care măsoară presiunea atmosferică</dd>
+<dt>atmosferă fizică</dt><dd>1 atm = presiunea unei coloane de 760 mm de mercur = 101 325 Pa</dd>
+<dt>torr</dt><dd>presiunea unei coloane de mercur de 1 mm, aproximativ 133 Pa</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de fizică</a> · <a href="../index.html">Învață altfel</a> · <a href="presiunea.html">Lecția anterioară: Presiunea. Presiunea hidrostatică</a> · <a href="legea-pascal.html">Lecția următoare: Legea lui Pascal</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+</body>
+</html>

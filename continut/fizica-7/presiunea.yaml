@@ -1,0 +1,186 @@
+slug: presiunea
+titlu: "Presiunea. Presiunea hidrostatică"
+eticheta: "Fizică · Unitatea 5 · Lecția 1 din 4"
+intrebare: "De ce te scufunzi în zăpadă cu bocancii, dar nu și cu schiurile?"
+intro: "Aceeași greutate poate lăsa o urmă adâncă sau abia vizibilă. Afli ce este **presiunea**, cum se calculează (**p = F / S**), ce sunt **fluidele** și de ce apasă apa tot mai tare cu cât cobori mai adânc: **presiunea hidrostatică**, **p = ρ · g · h**."
+durata: cam 35 de minute
+descriere: "Presiunea pentru clasa a VII-a: definiția p = Fn / S, pascalul, exemple (cuțit, schiuri, ghiozdan), fluidele, presiunea hidrostatică p = ρ · g · h, diferența de presiune Δp = ρ · g · Δh, capsula manometrică, probleme rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Doi oameni la fel de grei pe zăpadă: cel cu bocanci se afundă, cel cu schiuri rămâne la suprafață">
+  <rect x="20" y="250" width="360" height="90" rx="10" fill="#fff" opacity=".9"/>
+  <g fill="#fff"><circle cx="110" cy="120" r="18"/><path d="M92 250 V158 a18 18 0 0 1 36 0 V250Z"/><circle cx="290" cy="110" r="18"/><path d="M272 232 V148 a18 18 0 0 1 36 0 V232Z"/></g>
+  <rect x="88" y="250" width="44" height="34" rx="4" fill="#3c1f63"/>
+  <rect x="220" y="232" width="140" height="10" rx="5" fill="#e9c46a"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-weight="700"><text x="110" y="70" font-size="20">bocanci</text><text x="290" y="70" font-size="20">schiuri</text><text x="200" y="385" font-size="30">p = F / S</text></g>
+  </svg>
+ghiceste:
+  intrebare: "Un vas înalt și îngust și un vas lat, ca o farfurie adâncă, sunt umplute cu apă până la aceeași înălțime, 20 cm. Pe fundul cărui vas presiunea apei este mai mare?"
+  variante: "a) În vasul lat, pentru că are mai multă apă · b) În vasul îngust · c) La fel în amândouă"
+  raspuns: |
+    **c)** Presiunea hidrostatică depinde doar de **adâncime**, de **densitatea lichidului** și de **g**: p = ρ · g · h = 1 000 · 10 · 0,2 = **2 000 Pa** în ambele vase. Cantitatea de apă și forma vasului nu contează. Pare ciudat, de aceea fizicienii i-au spus **paradoxul hidrostatic**.
+sectiuni:
+- id: presiunea
+  titlu: "Ce este presiunea"
+  toc: Presiunea
+  md: |
+    Pune o carte grea pe un burete, întâi culcată, apoi în picioare. Greutatea e aceeași, dar în al doilea caz buretele se adâncește mult mai tare. Efectul unei apăsări depinde de **forță** și de **aria** pe care se împarte ea.
+
+    :::cards
+    **Presiunea (p)** mărime fizică **scalară**, egală cu raportul dintre **forța normală** (perpendiculară pe suprafață), uniform distribuită, și **aria** suprafeței: **p = Fn / S**.
+    **Pascalul (Pa)** unitatea presiunii în SI: **1 Pa = 1 N / 1 m²**, presiunea unei forțe de 1 N care apasă perpendicular, uniform, pe 1 m².
+    **Manometrul** instrumentul cu care se măsoară presiunea.
+    :::
+
+    Dacă forța este înclinată față de suprafață, apasă doar partea ei **perpendiculară** pe suprafață (componenta normală **Fn**). Cealaltă parte, paralelă cu suprafața, doar împinge corpul într-o parte.
+
+    Un pascal e o presiune foarte mică: atât apasă o foaie de hârtie întinsă pe masă. De aceea folosești des **kilopascalul** (1 kPa = 1 000 Pa). Mai există și alte unități: **atmosfera** și **barul** (le întâlnești în lecția despre presiunea atmosferică).
+
+    :::box Exemplu rezolvat: ghiozdanul
+    Un ghiozdan plin are **4 kg** (G = 40 N, cu g = 10 N/kg). Cele două curele apasă pe umeri pe câte **40 cm²**, adică S = 80 cm² = **0,008 m²**.
+
+    p = G / S = 40 / 0,008 = **5 000 Pa = 5 kPa**.
+
+    Cu niște curele subțiri, de câte 10 cm² (S = 0,002 m²), presiunea ar fi de **4 ori mai mare**: 20 000 Pa. De aceea curelele late sunt mai confortabile.
+    :::
+
+    [[mini]]
+- id: viata
+  titlu: "Presiunea în viața de zi cu zi"
+  toc: Exemple
+  md: |
+    Ca să **mărești** presiunea, micșorezi aria. Ca să o **micșorezi**, mărești aria.
+
+    | Vrei presiune **mare** (arie mică) | Vrei presiune **mică** (arie mare) |
+    |---|---|
+    | lama ascuțită a cuțitului, foarfecii | schiurile și rachetele de zăpadă |
+    | vârful acului, al cuiului, al piunezei | șenilele tractoarelor și ale buldozerelor |
+    | colții și ghearele animalelor | tălpile late ale elefantului și ale cămilei |
+    | creionul ascuțit care sparge balonul | curelele late ale ghiozdanului |
+
+    **Patul fachirului** pare un truc, dar e fizică: greutatea omului se împarte pe sute de cuie, deci fiecare cui apasă cu o forță mică. Un singur cui ar înțepa, pentru că toată greutatea ar apăsa pe aria minusculă a unui vârf.
+
+    :::box Exemplu rezolvat: bocanci sau schiuri?
+    Un schior de **72 kg** (G = 720 N) stă în bocanci, care ating zăpada pe **0,03 m²** în total. Apoi se urcă pe schiuri, cu aria totală de **0,3 m²**.
+
+    Bocanci: p = 720 / 0,03 = **24 000 Pa**. Schiuri: p = 720 / 0,3 = **2 400 Pa**, de **10 ori** mai mică. De aceea pe schiuri nu te afunzi. Și invers: dacă tragi schiurile după tine, apasă doar greutatea lor, mică, așa că lasă o urmă abia vizibilă.
+    :::
+
+    [[mini]]
+- id: fluide
+  titlu: "Fluidele"
+  toc: Fluide
+  md: |
+    Din clasa a VI-a știi că lichidele și gazele **nu au formă proprie**. De aceea au un nume comun:
+
+    :::cards
+    **Fluid** substanță care **poate curge** și care **ia forma vasului** în care se află. Lichidele și gazele sunt fluide.
+    **Lichidele** sunt practic **incompresibile** (volumul lor nu scade când le apeși) și au **suprafață liberă**.
+    **Gazele** se comprimă ușor și ocupă tot vasul.
+    :::
+
+    Fluidele apasă și ele: straturile de sus apasă pe cele de jos, iar fluidul apasă pe pereții și pe fundul vasului. Un experiment simplu: fă trei găuri, una sub alta, într-o sticlă de plastic plină cu apă, cu dopul scos. Jetul de **jos** țâșnește **cel mai departe**, pentru că acolo apa apasă cel mai tare.
+
+    [[mini]]
+- id: hidrostatica
+  titlu: "Presiunea hidrostatică"
+  toc: Hidrostatică
+  md: |
+    Când te scufunzi într-o piscină, simți apăsarea apei pe timpane, din ce în ce mai tare pe măsură ce cobori. De unde vine?
+
+    :::cards
+    **Presiunea hidrostatică** presiunea dintr-un punct al unui lichid aflat în echilibru, datorată **atracției gravitaționale** a Pământului asupra lichidului (la gaze se numește presiune **aerostatică**).
+    **Formula** pentru lichide cu densitate constantă: **p = ρ · g · h**, unde ρ = densitatea lichidului, g = accelerația gravitațională, h = adâncimea față de suprafața liberă.
+    :::
+
+    De unde vine formula? Gândește-te la coloana de lichid aflată deasupra unei suprafețe orizontale de arie S, la adâncimea h. Volumul coloanei este V = S · h, masa ei m = ρ · S · h, iar greutatea G = ρ · S · h · g. Împarți greutatea la arie: **p = G / S = ρ · g · h**. Aria se simplifică: de aceea nu contează cât de lat e vasul.
+
+    :::box Diferența de presiune
+    Între două plane orizontale din același lichid, aflate la distanța **Δh** unul de altul: **Δp = ρ · g · Δh**. Diferența de presiune este greutatea „păturii” de lichid dintre ele, împărțită la arie.
+    :::
+
+    :::box Exemplu rezolvat
+    Un acvariu are apă până la **50 cm**. Cât este presiunea hidrostatică pe fundul lui? (ρ = 1 000 kg/m³, g = 10 N/kg)
+
+    p = ρ · g · h = 1 000 · 10 · 0,5 = **5 000 Pa**. Atenție: transformă înălțimea în metri și densitatea în kg/m³ (1 g/cm³ = 1 000 kg/m³) înainte de calcul.
+
+    Cât este diferența de presiune între două puncte aflate la 10 cm unul sub altul? Δp = 1 000 · 10 · 0,1 = **1 000 Pa**.
+    :::
+
+    [[mini]]
+- id: proprietati
+  titlu: "Ce știi despre presiunea hidrostatică"
+  toc: Proprietăți
+  md: |
+    În laborator, presiunea din lichid se măsoară cu **capsula manometrică**: o cutiuță închisă cu o membrană elastică, legată printr-un tub de cauciuc de un **tub manometric** în formă de U, cu lichid colorat. Cu cât lichidul apasă mai tare pe membrană, cu atât **denivelarea** din tubul în U este mai mare.
+
+    Ce arată experimentul:
+
+    :::chain
+    - Denivelarea crește când cobori capsula: presiunea crește **direct proporțional cu adâncimea**.
+    - Dacă rotești capsula la aceeași adâncime, denivelarea rămâne aceeași: presiunea **nu depinde de orientarea** suprafeței.
+    - În puncte diferite ale aceluiași **plan orizontal**, presiunea este **aceeași** (planele orizontale sunt suprafețe de egală presiune).
+    - La aceeași adâncime, presiunea e mai mare într-un lichid mai **dens** (apă sărată față de alcool).
+    :::
+
+    [[lab capsula]]
+
+    :::box Pentru curioși: paradoxul hidrostatic
+    Dacă legi între ele vase de forme diferite și torni apă, apa urcă în toate **la același nivel**: așa funcționează **vasele comunicante** (ceainicul, stropitoarea, ecluzele). Explicația: la baza vaselor, în același plan orizontal, presiunea trebuie să fie aceeași, deci și înălțimea apei.
+
+    Manualul numește acest fenomen „paradoxul hidrostatic”. În cărțile de fizică, paradoxul hidrostatic se referă de obicei la faptul înrudit din „Tu ce crezi?”: presiunea pe fundul vasului depinde doar de înălțimea lichidului, nu de cantitatea lui sau de forma vasului.
+    :::
+
+    :::ro Barajul Vidraru
+    Barajul de pe **Argeș**, terminat în **1966**, are **166 m** înălțime. Peretele lui de beton este mult mai gros jos decât sus, pentru că presiunea apei crește cu adâncimea. La **100 m** sub suprafața lacului, presiunea hidrostatică este p = 1 000 · 10 · 100 = **1 000 000 Pa** (1 MPa), de aproape **10 ori** presiunea atmosferică. Fiecare metru pătrat de baraj de acolo e împins cu o forță de un milion de newtoni, cât greutatea a circa 100 de mașini.
+    :::
+
+    <figure style="float:right;width:42%;max-width:210px;margin:0 0 12px 16px"><img src="../img/baraj-vidraru.webp" alt="Barajul Vidraru, un zid curbat de beton între munți, cu lacul în spate" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>Barajul Vidraru. Foto: Andrei Stroe, <a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a>, <a href="https://commons.wikimedia.org/wiki/File:Vidraru_Dam.jpg">Wikimedia Commons</a>.</figcaption></figure>
+
+    **Scafandrii** simt același lucru: la fiecare **10 m** de apă coborâți, presiunea crește cu aproximativ 100 000 Pa, adică aproape cu încă o atmosferă. De aceea nu poți coborî oricât de adânc fără echipament special.
+
+    <div style="clear:both"></div>
+
+    [[mini]]
+pe_scurt:
+- "**Presiunea**: p = Fn / S (forța normală împărțită la arie). Mărime **scalară**; se măsoară cu **manometrul**."
+- "**1 Pa = 1 N/m²**. 1 kPa = 1 000 Pa. Arie mică → presiune mare (cuțit); arie mare → presiune mică (schiuri)."
+- "**Fluid** = substanță care curge și ia forma vasului (lichidele și gazele)."
+- "**Presiunea hidrostatică**: p = ρ · g · h; crește direct proporțional cu adâncimea și depinde de densitatea lichidului și de g."
+- "**Δp = ρ · g · Δh** între două plane orizontale din același lichid."
+- "Presiunea hidrostatică e **aceeași** în tot planul orizontal și **nu depinde de orientarea** suprafeței sau de forma vasului."
+greseli:
+- ["Presiunea și forța sunt același lucru.", "Presiunea este forța împărțită la arie: aceeași forță dă presiuni diferite pe arii diferite."]
+- ["Pe fundul unui vas lat presiunea e mai mare, pentru că are mai multă apă.", "Presiunea hidrostatică depinde doar de adâncime (și de ρ și g), nu de cantitatea de lichid."]
+- ["În p = ρ · g · h pun h în centimetri.", "În SI, h se pune în metri, iar ρ în kg/m³; rezultatul iese în Pa."]
+- ["Apa apasă doar în jos, pe fundul vasului.", "Presiunea hidrostatică acționează în toate direcțiile, deci și pe pereții vasului."]
+glosar:
+- [presiune, "p = Fn / S, forța normală pe unitatea de arie"]
+- [pascal, "1 Pa = 1 N/m², unitatea presiunii în SI"]
+- [fluid, "substanță care curge și ia forma vasului (lichid sau gaz)"]
+- [presiune hidrostatică, "presiunea din interiorul unui lichid, datorată greutății lui: p = ρ · g · h"]
+- [capsulă manometrică, "cutiuță cu membrană elastică, legată de un tub în U, care măsoară presiunea din lichid"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul V, lecția „Presiunea. Presiunea hidrostatică” (definițiile, demonstrația, activitățile experimentale, problemele)."
+- "[Pressure](https://en.wikipedia.org/wiki/Pressure) și [Hydrostatics](https://en.wikipedia.org/wiki/Hydrostatics) (Wikipedia): definiția presiunii, p = ρ · g · h, paradoxul hidrostatic."
+- "[Vidraru Dam](https://en.wikipedia.org/wiki/Vidraru_Dam) (Wikipedia): înălțimea de 166 m, râul Argeș, terminat în 1966."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [echilibrul-corpurilor.html, "Unitatea anterioară: Recapitulare, Echilibrul corpurilor"]
+- [presiunea-atmosferica.html, "Lecția următoare: Presiunea atmosferică"]
+intrebari:
+- {id: "fh-m1", at: presiunea, sec: presiunea, t: mcq, q: "Presiunea se calculează cu relația:", o: ["p = F · S", "p = Fn / S", "p = S / F", "p = m · g"], a: 1, e: "Forța normală împărțită la aria pe care apasă."}
+- {id: "fh-m2", at: presiunea, sec: presiunea, t: num, q: "O cutie cu greutatea de 600 N stă pe o podea și o atinge pe o arie de 0,2 m². Ce presiune exercită, în pascali?", a: 3000, e: "p = F / S = 600 / 0,2 = 3 000 Pa."}
+- {id: "fh-m3", at: viata, sec: viata, t: tf, q: "Lama cuțitului se ascute ca să micșoreze aria de contact și să mărească presiunea.", a: true, e: "Aceeași forță pe o arie mai mică dă o presiune mai mare."}
+- {id: "fh-m4", at: viata, sec: viata, t: mcq, q: "Tractoarele care lucrează pe teren moale au șenile late pentru că:", o: ["măresc presiunea asupra solului", "micșorează presiunea asupra solului", "micșorează greutatea tractorului", "măresc greutatea tractorului"], a: 1, e: "Aria mare împarte greutatea, deci presiunea scade și tractorul nu se afundă."}
+- {id: "fh-m5", at: fluide, sec: fluide, t: mcq, q: "Care dintre acestea NU este fluid?", o: ["apa", "aerul", "uleiul", "gheața"], a: 3, e: "Gheața e un solid: are formă proprie și nu curge."}
+- {id: "fh-m6", at: hidrostatica, sec: hidrostatica, t: num, q: "Cât este presiunea hidrostatică la 2 m adâncime într-un lac (ρ = 1 000 kg/m³, g = 10 N/kg), în pascali?", a: 20000, e: "p = ρ · g · h = 1 000 · 10 · 2 = 20 000 Pa."}
+- {id: "fh-m7", at: hidrostatica, sec: hidrostatica, t: tf, q: "Presiunea hidrostatică depinde de densitatea lichidului.", a: true, e: "p = ρ · g · h: la aceeași adâncime, un lichid mai dens apasă mai tare."}
+- {id: "fh-m8", at: proprietati, sec: proprietati, t: tf, q: "Dacă rotești capsula manometrică la aceeași adâncime, denivelarea din tubul manometric se schimbă mult.", a: false, e: "Presiunea hidrostatică nu depinde de orientarea suprafeței: denivelarea rămâne aceeași."}
+- {id: "fh-1", at: final, sec: presiunea, t: mcq, q: "Unitatea de măsură a presiunii în SI este:", o: ["newtonul", "pascalul", "joule-ul", "kilogramul"], a: 1, e: "1 Pa = 1 N/m²."}
+- {id: "fh-2", at: final, sec: presiunea, t: num, q: "Un elefant de 4 000 kg stă pe patru picioare, fiecare cu talpa de 0,1 m². Ce presiune exercită asupra solului, în pascali? (g = 10 N/kg)", a: 100000, e: "G = 40 000 N; S = 4 · 0,1 = 0,4 m²; p = 40 000 / 0,4 = 100 000 Pa."}
+- {id: "fh-3", at: final, sec: hidrostatica, t: num, q: "Într-un vas este petrol (ρ = 800 kg/m³) până la 30 cm. Cât este presiunea hidrostatică pe fundul vasului, în pascali? (g = 10 N/kg)", a: 2400, e: "p = 800 · 10 · 0,3 = 2 400 Pa."}
+- {id: "fh-4", at: final, sec: proprietati, t: mcq, q: "Trei vase de forme diferite au apă până la aceeași înălțime. Presiunea pe fundul lor este:", o: ["mai mare în vasul cu cea mai multă apă", "mai mare în vasul cel mai îngust", "aceeași în toate trei", "zero"], a: 2, e: "Presiunea hidrostatică depinde doar de adâncime, densitate și g."}
+- {id: "fh-5", at: final, sec: hidrostatica, t: num, q: "Două puncte din apă se află la 25 cm unul sub altul. Cât este diferența de presiune dintre ele, în pascali? (ρ = 1 000 kg/m³, g = 10 N/kg)", a: 2500, e: "Δp = ρ · g · Δh = 1 000 · 10 · 0,25 = 2 500 Pa."}
+- {id: "fh-6", at: final, sec: proprietati, t: tf, q: "Toate punctele aflate în același plan orizontal al unui lichid în echilibru au aceeași presiune hidrostatică.", a: true, e: "Planele orizontale sunt suprafețe de egală presiune."}
+- {id: "fh-7", at: final, sec: viata, t: match, q: "Potrivește situația cu efectul ei.", pairs: [["acul de cusut", "presiune mare: arie mică"], ["rachetele de zăpadă", "presiune mică: arie mare"], ["coborâți mai adânc în apă", "presiune hidrostatică mai mare"]], e: "Presiunea crește când aria scade sau când adâncimea crește."}
+- {id: "fh-8", at: final, sec: hidrostatica, t: mcq, q: "Presiunea hidrostatică la aceeași adâncime este cea mai mare în:", o: ["alcool (790 kg/m³)", "apă (1 000 kg/m³)", "ulei (800 kg/m³)", "mercur (13 600 kg/m³)"], a: 3, e: "La aceeași adâncime, presiunea e proporțională cu densitatea, iar mercurul e cel mai dens."}

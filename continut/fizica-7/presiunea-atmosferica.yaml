@@ -1,0 +1,177 @@
+slug: presiunea-atmosferica
+titlu: "Presiunea atmosferică"
+eticheta: "Fizică · Unitatea 5 · Lecția 2 din 4"
+intrebare: "Ce greutate apasă acum pe umerii tăi fără să o simți?"
+intro: "Trăiești pe fundul unui „ocean” de aer gros de zeci de kilometri. Afli cum a măsurat **Torricelli** presiunea aerului cu un tub cu mercur, de ce **760 mm** înseamnă presiunea normală, ce sunt **barometrul**, **atmosfera** și **hectopascalul**, și de ce presiunea scade când urci pe munte."
+durata: cam 30 de minute
+descriere: "Presiunea atmosferică pentru clasa a VII-a: oul în sticlă, experimentul lui Torricelli, p0 = ρHg · g · h, presiunea atmosferică normală (760 mmHg, 101 325 Pa), atmosfera fizică, torr, hPa, barometrul, variația cu altitudinea și vremea, emisferele de Magdeburg."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Tubul lui Torricelli: o coloană de mercur înaltă de 760 mm într-un tub răsturnat într-o cuvă, cu vid deasupra">
+  <rect x="110" y="300" width="180" height="50" rx="6" fill="#fff" opacity=".35"/><rect x="110" y="318" width="180" height="32" fill="#cbd5e1"/>
+  <rect x="186" y="40" width="28" height="300" rx="10" fill="none" stroke="#fff" stroke-width="4"/>
+  <rect x="190" y="110" width="20" height="228" fill="#cbd5e1"/>
+  <g stroke="#fff" stroke-width="3"><path d="M240 110 H262 M240 318 H262 M251 110 V318"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700"><text x="270" y="220" font-size="22">760 mm</text><text x="120" y="80" font-size="18">vid</text><text x="200" y="388" font-size="26" text-anchor="middle">p₀ = ρ · g · h</text></g>
+  </svg>
+ghiceste:
+  intrebare: "Torricelli a folosit mercur. Dacă ar fi folosit apă, cam cât de lung ar fi trebuit să fie tubul?"
+  variante: "a) Tot cam 76 cm · b) Cam 1,5 m · c) Peste 10 m"
+  raspuns: |
+    **c)** Apa este de **13,6 ori** mai puțin densă decât mercurul, deci coloana care echilibrează aerul trebuie să fie de 13,6 ori mai înaltă: 0,76 m · 13,6 ≈ **10,3 m**, cât o clădire cu trei etaje. De aceea barometrele cu lichid folosesc mercur.
+sectiuni:
+- id: aerul
+  titlu: "Și aerul apasă"
+  toc: Aerul apasă
+  md: |
+    Aerul este un fluid și are greutate. Straturile de jos ale atmosferei sunt apăsate de toate cele de deasupra, de aceea sunt mai comprimate. Presiunea din atmosfera Pământului se numește **presiune atmosferică**.
+
+    Nu o simți, pentru că aerul apasă din **toate direcțiile**, iar în corpul tău presiunea este la fel de mare. O simți abia când se schimbă repede: urechile „îți pocnesc” în lift, în avion sau când urci cu mașina pe munte.
+
+    Un experiment clasic, făcut doar cu profesorul: pui o hârtie aprinsă într-o sticlă cu gâtul ceva mai îngust decât un ou fiert și decojit, apoi așezi oul pe gură. După ce flacăra se stinge, oul este **împins în sticlă**. Presiunea aerului din sticlă a scăzut, iar presiunea atmosferică de afară, mai mare, a împins oul înăuntru.
+
+    :::test
+    Manualul explică: arderea consumă oxigenul din sticlă, deci presiunea din sticlă scade sub presiunea atmosferică, iar aerul de afară împinge oul.
+    ---
+    Arderea consumă oxigen, dar produce **dioxid de carbon și vapori de apă**, așa că asta schimbă puțin cantitatea de gaz. Cauza principală e **temperatura**: flacăra încălzește aerul din sticlă, o parte din el iese pe lângă ou, apoi aerul rămas **se răcește și se contractă**. Presiunea dinăuntru scade, iar presiunea atmosferică împinge oul. Concluzia e aceeași: **presiunea de afară e mai mare decât cea din sticlă**.
+    :::
+
+    [[mini]]
+- id: torricelli
+  titlu: "Experimentul lui Torricelli"
+  toc: Torricelli
+  md: |
+    Presiunea aerului nu se poate calcula cu p = ρ · g · h, pentru că densitatea aerului **scade cu înălțimea**. Fizicianul italian **Evangelista Torricelli** (1608–1647) a găsit, în **1643–1644**, o metodă ingenioasă de a o măsura:
+
+    :::chain
+    - A umplut cu **mercur** un tub de sticlă lung de aproximativ **1 m**, închis la un capăt (**tubul barometric**).
+    - A astupat capătul deschis cu degetul și a răsturnat tubul într-o cuvă cu mercur.
+    - Când a luat degetul, o parte din mercur s-a scurs în cuvă, dar în tub a rămas o coloană înaltă de aproximativ **76 cm**.
+    - Deasupra mercurului a rămas un spațiu gol, **vid**, numit **cameră barometrică**.
+    :::
+
+    De ce nu curge tot mercurul? Suprafața mercurului din cuvă este apăsată de aer. Punctele aflate în același plan orizontal au aceeași presiune, deci la baza coloanei presiunea mercurului este egală cu presiunea aerului:
+
+    :::box Presiunea atmosferică
+    **p₀ = ρHg · g · h**: presiunea atmosferică este egală cu presiunea hidrostatică a coloanei de mercur care o echilibrează. Ajunge să măsori înălțimea coloanei, dacă știi densitatea mercurului și g.
+    :::
+
+    Prin convenție, presiunea pentru care coloana are **h = 760 mm** se numește **presiune atmosferică normală**: p₀ = 13 595 kg/m³ · 9,81 N/kg · 0,76 m ≈ **101 325 Pa** ≈ 101 kPa.
+
+    Coloana are aceeași înălțime chiar dacă înclini tubul (urcă pe tub mai mult mercur, dar diferența de nivel pe **verticală** rămâne 760 mm) sau dacă tubul e mai gros ori mai subțire: presiunea depinde de înălțime, nu de forma tubului.
+
+    [[lab torricelli]]
+
+    [[mini]]
+- id: unitati
+  titlu: "Unități pentru presiune"
+  toc: Unități
+  md: |
+    | Unitatea | Cât face | Unde o întâlnești |
+    |---|---|---|
+    | **pascal (Pa)** | 1 N/m² | unitatea din SI |
+    | **hectopascal (hPa)** = **milibar (mbar)** | 100 Pa | buletinele meteo (cam 1 013 hPa) |
+    | **atmosfera fizică (atm)** | presiunea unei coloane de 760 mm de mercur = 101 325 Pa | scafandri, chimie |
+    | **torr** = **mm coloană de mercur (mmHg)** | presiunea unei coloane de 1 mm de mercur ≈ 133 Pa | tensiunea arterială (ex. 120 mmHg) |
+    | **bar** | 100 000 Pa | presiunea din roțile mașinii (cam 2–2,5 bar) |
+
+    :::box Exemplu rezolvat: cât face un torr?
+    1 torr este presiunea unei coloane de mercur înalte de **1 mm** (ρ = 13 600 kg/m³, g = 9,8 N/kg).
+
+    p = ρ · g · h = 13 600 · 9,8 · 0,001 ≈ **133 Pa**. Verificare: 760 · 133 ≈ 101 000 Pa, cât presiunea normală.
+    :::
+
+    [[mini]]
+- id: variatie
+  titlu: "Presiunea scade când urci"
+  toc: Altitudinea
+  md: |
+    Când urci, deasupra ta rămâne tot mai puțin aer, și acela mai rarefiat. De aceea **presiunea atmosferică scade cu altitudinea**. Experimental, înălțimea coloanei de mercur variază **cu altitudinea** și **de la o regiune la alta**.
+
+    Primul care a verificat asta a fost **Florin Périer**, cumnatul lui **Blaise Pascal**: la **19 septembrie 1648** a urcat cu un tub barometric pe muntele **Puy de Dôme** din Franța, cam 1 000 m mai sus decât orașul de la poale. Pe vârf, coloana de mercur era cu aproape **8 cm** (3 țoli) mai scurtă.
+
+    [[fig perier-puy-de-dome.webp | Gravură veche: un om în haine de secol XVII citește nivelul mercurului într-un tub barometric pe vârful unui munte, înconjurat de însoțitori | Florin Périer măsoară coloana de mercur pe Puy de Dôme (gravură de Yan Dargent, din Louis Figuier, secolul al XIX-lea). Domeniu public, prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Florin_P%C3%A9rier_measuring_the_mercury_level_in_a_Torricelli_barometer_near_the_top_of_the_Puy_de_D%C3%B4me.jpg).]]
+
+    Valoarea medie la nivelul mării se consideră **101,325 kPa**. Recordurile, la nivelul mării: **1 083,8 hPa**, la Agata, în Siberia (31 decembrie 1968, într-o masă de aer foarte rece), și **870 hPa**, în ochiul taifunului **Tip** (12 octombrie 1979).
+
+    Presiunea se schimbă și cu **vremea**. În general, o presiune care **scade** anunță vânt și ploaie, iar una care **crește** anunță vreme mai bună. Pentru prognoză contează mai mult **tendința** (crește sau scade) decât valoarea însăși.
+
+    :::ro Vârful Omu
+    Stația meteorologică de pe **Vârful Omu** din Munții Bucegi se află la **2 504 m**. La această altitudine, după modelul atmosferei standard folosit de meteorologi, presiunea medie este de aproximativ **75 kPa** (750 hPa), adică doar trei sferturi din presiunea de la malul mării. Un barometru cu mercur ar arăta acolo în jur de **560 mm**.
+    :::
+
+    :::sci Se poate urca pe Everest fără butelii de oxigen?
+    În testul din manual, pragul pentru respirat fără butelii este 0,47 atm, iar pe vârful Everestului (8 849 m) presiunea e cam o treime din cea de la mare. Pentru majoritatea oamenilor, peste 8 000 m aerul e prea rarefiat: corpul primește prea puțin oxigen. Totuși, alpiniști foarte bine antrenați și aclimatizați au reușit: **Reinhold Messner** și **Peter Habeler** au urcat pe Everest **fără oxigen suplimentar** la **8 mai 1978**. La test folosești pragul dat în problemă.
+    :::
+
+    [[mini]]
+- id: magdeburg
+  titlu: "Emisferele de Magdeburg și barometrul"
+  toc: Magdeburg
+  md: |
+    Cât de mare este forța presiunii atmosferice? Primarul orașului **Magdeburg**, **Otto von Guericke**, a făcut o demonstrație celebră. A lipit două **emisfere de cupru** cu diametrul de aproape **50 cm** și a scos aerul dintre ele cu o pompă inventată de el. Apoi a pus cai să tragă de ele, în sensuri opuse.
+
+    :::cards
+    **1654, Regensburg** în fața împăratului, **30 de cai** (două echipe de câte 15) n-au reușit să le despartă.
+    **1656, Magdeburg** demonstrația cu **16 cai**, câte 8 de fiecare parte, desenată în cartea lui Gaspar Schott.
+    **Ce le ține lipite** presiunea aerului de afară; înăuntru nu mai e aer care să împingă înapoi. Când lași aerul să intre, emisferele se desfac singure.
+    :::
+
+    [[fig emisferele-magdeburg.webp | Gravură veche: două echipe de câte opt cai trag în sensuri opuse de o sferă de metal | Experimentul cu emisferele de Magdeburg, gravură din cartea lui Gaspar Schott (secolul al XVII-lea). Domeniu public, prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Magdeburger-Halbkugeln.jpg).]]
+
+    Emisferele originale se află azi la **Deutsches Museum** din München.
+
+    Presiunea atmosferică se măsoară cu **barometrul**. Primul a fost chiar tubul lui Torricelli (barometrul cu mercur). Azi se folosesc **barometre aneroide** (cu o cutiuță metalică vidată, care se turtește mai mult sau mai puțin) și **senzori electronici**, ca cei din telefoane.
+
+    :::box Exemplu rezolvat: forța de pe un hublou
+    În cabina unui avion presiunea este de **80 kPa**, iar afară, la 10 000 m, de aproximativ **26 kPa**. Hubloul are aria de **0,05 m²** (5 dm²). Cu ce forță este împins spre exterior?
+
+    Δp = 80 000 − 26 000 = 54 000 Pa. F = Δp · S = 54 000 · 0,05 = **2 700 N**, cât greutatea unui corp de 270 kg. De aceea hublourile sunt mici, rotunjite și groase.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Presiunea atmosferică** = presiunea exercitată de aerul atmosferei; se măsoară cu **barometrul**."
+- "**Torricelli** (1643–1644): tub cu mercur răsturnat în cuvă; deasupra rămâne **vid** (camera barometrică)."
+- "**p₀ = ρHg · g · h**: presiunea atmosferică = presiunea coloanei de mercur care o echilibrează."
+- "**Presiunea normală**: 760 mmHg = 1 atm ≈ **101 325 Pa**. 1 torr = 1 mmHg ≈ 133 Pa; 1 hPa = 100 Pa."
+- "Presiunea atmosferică **scade cu altitudinea** și variază de la o regiune la alta și cu vremea."
+- "Coloana din tub nu depinde de înclinarea sau grosimea tubului: contează înălțimea pe verticală."
+greseli:
+- ["Presiunea atmosferică se calculează cu p = ρ · g · h pentru aer.", "Nu se poate, pentru că densitatea aerului scade cu înălțimea; se măsoară cu coloana de mercur."]
+- ["Deasupra mercurului din tubul lui Torricelli este aer.", "Este vid (camera barometrică); de aceea coloana măsoară exact presiunea de afară."]
+- ["Dacă înclini tubul, coloana de mercur devine mai scurtă.", "Înălțimea pe verticală rămâne aceeași; doar lungimea mercurului din tub crește."]
+- ["Pe munte presiunea atmosferică e mai mare, pentru că ești mai aproape de cer.", "Pe munte e mai mică: deasupra ta e mai puțin aer."]
+glosar:
+- [presiune atmosferică, "presiunea exercitată de aerul atmosferei terestre"]
+- [tub barometric, "tub de sticlă de circa 1 m, închis la un capăt, umplut cu mercur"]
+- [cameră barometrică, "spațiul vid de deasupra mercurului din tubul barometric"]
+- [barometru, "instrumentul care măsoară presiunea atmosferică"]
+- [atmosferă fizică, "1 atm = presiunea unei coloane de 760 mm de mercur = 101 325 Pa"]
+- [torr, "presiunea unei coloane de mercur de 1 mm, aproximativ 133 Pa"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul V, lecția „Presiunea atmosferică” și „Pentru curioși. Despre fluide” (experimentul lui Torricelli, presiunea normală, problemele)."
+- "[Egg in a Bottle](https://van.physics.illinois.edu/ask/listing/912) (Physics Van, University of Illinois): explicația corectă a experimentului cu oul este răcirea aerului, nu consumul de oxigen."
+- "[Florin Périer](https://www.lindahall.org/about/news/scientist-of-the-day/florin-perier) (Linda Hall Library): experimentul de pe Puy de Dôme, 19 septembrie 1648, coloana mai scurtă cu 3 țoli."
+- "[Magdeburg hemispheres](https://en.wikipedia.org/wiki/Magdeburg_hemispheres) (Wikipedia): Regensburg 1654 (30 de cai), Magdeburg 1656 (16 cai), diametrul de circa 50 cm, Deutsches Museum."
+- "[Tabelul recordurilor meteorologice](https://public.wmo.int/sites/default/files/2025-07/Table_Records_25Jul2025.pdf) (Organizația Meteorologică Mondială): 1 083,8 hPa la Agata (1968) și 870 hPa în taifunul Tip (1979)."
+- "[Omu Peak](https://en.wikipedia.org/wiki/Omu_Peak) (Wikipedia): stația meteorologică de la 2 504 m. Presiunea de acolo este calculată cu formula atmosferei standard ([Barometric formula](https://en.wikipedia.org/wiki/Barometric_formula))."
+- "[Reinhold Messner](https://en.wikipedia.org/wiki/Reinhold_Messner) (Wikipedia): prima urcare pe Everest fără oxigen suplimentar, cu Peter Habeler, 8 mai 1978."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [presiunea.html, "Lecția anterioară: Presiunea. Presiunea hidrostatică"]
+- [legea-pascal.html, "Lecția următoare: Legea lui Pascal"]
+intrebari:
+- {id: "fa-m1", at: aerul, sec: aerul, t: tf, q: "Nu simțim presiunea atmosferică pentru că aerul apasă din toate direcțiile, iar presiunea din corpul nostru este la fel de mare.", a: true, e: "Forțele se echilibrează; simți doar schimbările bruște de presiune, în urechi."}
+- {id: "fa-m2", at: torricelli, sec: torricelli, t: mcq, q: "În tubul lui Torricelli, deasupra coloanei de mercur se află:", o: ["aer", "vapori de apă", "vid", "mercur solid"], a: 2, e: "Spațiul gol se numește cameră barometrică."}
+- {id: "fa-m3", at: torricelli, sec: torricelli, t: mcq, q: "Dacă înclini tubul barometric, înălțimea pe verticală a coloanei de mercur:", o: ["crește", "scade", "rămâne aceeași", "devine zero"], a: 2, e: "Presiunea depinde doar de înălțimea pe verticală, care trebuie să echilibreze presiunea aerului."}
+- {id: "fa-m4", at: unitati, sec: unitati, t: num, q: "Un buletin meteo anunță 1 020 hPa. Câți pascali înseamnă?", a: 102000, e: "1 hPa = 100 Pa, deci 1 020 · 100 = 102 000 Pa."}
+- {id: "fa-m5", at: variatie, sec: variatie, t: tf, q: "Presiunea atmosferică crește cu altitudinea.", a: false, e: "Scade: deasupra ta rămâne tot mai puțin aer."}
+- {id: "fa-m6", at: magdeburg, sec: magdeburg, t: mcq, q: "Emisferele de Magdeburg nu puteau fi despărțite pentru că:", o: ["erau sudate", "presiunea aerului din afară le apăsa una spre alta", "erau magnetice", "aerul dinăuntru era comprimat"], a: 1, e: "Înăuntru era vid, deci nimic nu împingea în sens invers presiunii atmosferice."}
+- {id: "fa-1", at: final, sec: torricelli, t: mcq, q: "Presiunea atmosferică normală corespunde unei coloane de mercur înalte de:", o: ["76 mm", "760 mm", "1 000 mm", "10 m"], a: 1, e: "760 mm de mercur ≈ 101 325 Pa."}
+- {id: "fa-2", at: final, sec: torricelli, t: mcq, q: "Relația care dă presiunea atmosferică în experimentul lui Torricelli este:", o: ["p₀ = F · S", "p₀ = ρHg · g · h", "p₀ = m · g", "p₀ = ρ · V"], a: 1, e: "Presiunea aerului este egală cu presiunea hidrostatică a coloanei de mercur."}
+- {id: "fa-3", at: final, sec: magdeburg, t: mcq, q: "Instrumentul cu care se măsoară presiunea atmosferică este:", o: ["termometrul", "dinamometrul", "barometrul", "densimetrul"], a: 2, e: "Barometrul; manometrul măsoară presiunea în general (în lichide, în incinte)."}
+- {id: "fa-4", at: final, sec: unitati, t: num, q: "Cât este presiunea unei coloane de mercur (ρ = 13 600 kg/m³) înalte de 0,75 m, cu g = 10 N/kg, în pascali?", a: 102000, e: "p = 13 600 · 10 · 0,75 = 102 000 Pa."}
+- {id: "fa-5", at: final, sec: variatie, t: tf, q: "O scădere a presiunii atmosferice anunță de obicei vreme rea, cu vânt și ploaie.", a: true, e: "Zonele de presiune scăzută aduc nori și precipitații; creșterea presiunii anunță vreme bună."}
+- {id: "fa-6", at: final, sec: torricelli, t: tf, q: "Dacă folosești un tub mai gros, coloana de mercur din tubul lui Torricelli este mai scurtă.", a: false, e: "Înălțimea nu depinde de grosimea tubului, ci doar de presiunea atmosferică."}
+- {id: "fa-7", at: final, sec: unitati, t: match, q: "Potrivește unitatea cu valoarea ei.", pairs: [["1 hPa", "100 Pa"], ["1 bar", "100 000 Pa"], ["1 atm", "101 325 Pa"], ["1 torr", "aproximativ 133 Pa"]], e: "Toate sunt unități de presiune; în SI se folosește pascalul."}
+- {id: "fa-8", at: final, sec: magdeburg, t: num, q: "Presiunea din cabina unui avion este de 90 000 Pa, iar afară de 30 000 Pa. Cu ce forță, în newtoni, este împins spre exterior un hublou cu aria de 0,04 m²?", a: 2400, e: "F = (90 000 − 30 000) · 0,04 = 60 000 · 0,04 = 2 400 N."}

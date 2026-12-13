@@ -1,0 +1,164 @@
+slug: legea-pascal
+titlu: "Legea lui Pascal. Aplicații"
+eticheta: "Fizică · Unitatea 5 · Lecția 3 din 4"
+intrebare: "Cum ridică un mecanic o mașină de o tonă apăsând cu o singură mână?"
+intro: "Apeși tubul de pastă de dinți la un capăt și pasta iese la celălalt. Afli **legea lui Pascal**: cum se transmite presiunea prin lichide, cum funcționează **presa hidraulică** (**F₂ = F₁ · S₂ / S₁**) și unde o găsești: cricul, elevatorul din service, frânele mașinii, excavatorul."
+durata: cam 30 de minute
+descriere: "Legea lui Pascal pentru clasa a VII-a: transmiterea presiunii în lichide, presiunea totală p = p0 + ρ · g · h, presa hidraulică F2 = F1 · S2 / S1, deplasările pistoanelor, aplicații (cric, elevator, frâne hidraulice, excavator), butoiul lui Pascal."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Presa hidraulică: un piston mic apăsat cu o forță mică ridică un piston mare pe care stă o mașină">
+  <path d="M40 330 H360 V250 H300 V170 H200 V250 H120 V250 H90 V200 H60 V330Z" fill="#fff" opacity=".35"/>
+  <rect x="60" y="210" width="30" height="120" fill="#4ea8de"/><rect x="200" y="180" width="100" height="150" fill="#4ea8de"/><rect x="60" y="300" width="300" height="30" fill="#4ea8de"/>
+  <rect x="56" y="200" width="38" height="10" fill="#fff"/><rect x="196" y="170" width="108" height="10" fill="#fff"/>
+  <path d="M75 120 V190" stroke="#fff" stroke-width="5"/><path d="M63 180 L75 198 L87 180Z" fill="#fff"/>
+  <g fill="#fff"><path d="M205 165 V140 Q215 115 245 112 H265 Q290 115 298 140 V165Z"/><circle cx="222" cy="166" r="9" fill="#3c1f63"/><circle cx="282" cy="166" r="9" fill="#3c1f63"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-weight="700"><text x="75" y="105" font-size="20">F₁</text><text x="250" y="95" font-size="20">F₂</text><text x="200" y="385" font-size="26">F₁ / S₁ = F₂ / S₂</text></g>
+  </svg>
+ghiceste:
+  intrebare: "O sticlă de plastic plină cu apă are șase găuri mici, toate la aceeași înălțime, de jur împrejur. O strângi cu mâna. Cum țâșnesc jeturile?"
+  variante: "a) Mai tare cele din partea pe care apeși · b) Toate la fel de departe · c) Doar cele de jos"
+  raspuns: |
+    **b)** Presiunea pe care o adaugi strângând sticla se transmite **la fel în toate punctele** lichidului și **în toate direcțiile**, așa că toate jeturile cresc la fel. Asta e **legea lui Pascal**.
+sectiuni:
+- id: legea
+  titlu: "Legea lui Pascal"
+  toc: Legea
+  md: |
+    Când apeși tubul de pastă de dinți, pasta iese prin capătul celălalt, deși tu ai apăsat la mijloc. Lichidele **nu se comprimă**, așa că apăsarea ta se transmite prin tot lichidul.
+
+    :::box Legea lui Pascal
+    Presiunea exercitată **din exterior** la suprafața unui lichid se transmite **cu aceeași intensitate** în **orice punct** și **în toate direcțiile** în lichidul respectiv.
+    :::
+
+    O consecință: în orice punct al unui lichid dintr-un vas deschis, presiunea totală este presiunea atmosferică (transmisă de la suprafață) plus presiunea hidrostatică:
+
+    :::box Presiunea totală
+    **p = p₀ + ρ · g · h**. Exemplu: pe fundul unui pahar cu 10 cm de apă, cu p₀ = 100 000 Pa: p = 100 000 + 1 000 · 10 · 0,1 = **101 000 Pa**.
+    :::
+
+    Legea poartă numele lui **Blaise Pascal** (1623–1662), matematician, fizician și filosof francez. Tratatul lui despre echilibrul lichidelor a apărut în **1663**, la un an după moartea lui. Tot de la el vine și numele unității de presiune, **pascalul**.
+
+    :::sci Și gazele transmit presiunea?
+    Manualul spune că, fiind compresibile, gazele nu transmit integral presiunea și dă exemplul unei explozii, care se simte tot mai slab la distanță. Exemplul descrie însă o **undă** care se împrăștie, nu un gaz în **echilibru**. Într-un gaz închis și în repaus, presiunea adăugată ajunge, după ce gazul se liniștește, **la fel în toate punctele**: de aceea, când umfli o minge sau o roată, presiunea este aceeași peste tot înăuntru. Diferența față de lichide: gazul se comprimă, deci pistonul trebuie să meargă mai mult ca să crească presiunea.
+    :::
+
+    [[mini]]
+- id: presa
+  titlu: "Presa hidraulică"
+  toc: Presa
+  md: |
+    Presa hidraulică are două cilindri cu pistoane, unul **îngust** (aria S₁) și unul **larg** (aria S₂), legați printr-un tub plin cu lichid (de obicei ulei).
+
+    :::chain
+    - Apeși pistonul mic cu forța **F₁**: în lichid apare presiunea p₁ = F₁ / S₁.
+    - Presiunea se transmite neschimbată până la pistonul mare: **p₂ = p₁** (legea lui Pascal).
+    - Pe pistonul mare acționează forța F₂ = p₂ · S₂, mult mai mare, pentru că aria e mai mare.
+    :::
+
+    :::box Formula presei hidraulice
+    **F₁ / S₁ = F₂ / S₂**, deci **F₂ = F₁ · S₂ / S₁**. Presa **amplifică forța** de atâtea ori de câte ori aria pistonului mare este mai mare decât a celui mic.
+    :::
+
+    Dar nimic nu e gratis. Volumul de lichid care pleacă din cilindrul mic ajunge în cel mare: S₁ · l₁ = S₂ · l₂. Pistonul mic coboară mult (**l₁**), pistonul mare urcă puțin (**l₂**). **Deplasările sunt invers proporționale cu forțele**: F₁ / F₂ = l₂ / l₁. Lucrul mecanic este același la ambele pistoane (dacă neglijezi frecările), exact ca la pârghie.
+
+    :::box Exemplu rezolvat: elevatorul din service
+    Pistonul mic are **10 cm²**, pistonul mare **1 000 cm²**. Pe pistonul mare stă o mașină de **1 000 kg** (G = 10 000 N). Ce forță trebuie pe pistonul mic?
+
+    F₁ = F₂ · S₁ / S₂ = 10 000 · 10 / 1 000 = **100 N**, cât greutatea unui corp de 10 kg. Ca mașina să urce **1 cm**, pistonul mic trebuie să coboare **100 cm**; de aceea, la cric pompezi de multe ori.
+    :::
+
+    :::box Exemplu rezolvat: cu diametre
+    Pistoanele unei prese au **diametrele** de 2 cm și 20 cm. Pe cel mic apeși cu **50 N**. Aria unui cerc depinde de pătratul diametrului (S = π · d² / 4), deci raportul ariilor este (20 / 2)² = **100**.
+
+    F₂ = 50 · 100 = **5 000 N**. Atenție: diametrul de 10 ori mai mare înseamnă arie de **100** de ori mai mare, nu de 10 ori.
+    :::
+
+    [[lab presa]]
+
+    [[mini]]
+- id: aplicatii
+  titlu: "Unde folosim legea lui Pascal"
+  toc: Aplicații
+  md: |
+    :::cards
+    **Presa hidraulică** pentru stors uleiul din semințe și pentru presarea pieselor: caroserii de mașini, obiecte din plastic.
+    **Cricul și elevatorul hidraulic** ridică mașinile în service.
+    **Frânele hidraulice** apeși pedala, presiunea lichidului de frână ajunge la toate roțile deodată și împinge saboții sau plăcuțele.
+    **Excavatoarele și macaralele hidraulice** brațele lor sunt mișcate de cilindri cu ulei sub presiune.
+    **Avioanele** folosesc sisteme hidraulice pentru frâne, trenul de aterizare și comenzi.
+    :::
+
+    :::test
+    Manualul enumeră și **fântânile arteziene** printre dispozitivele care funcționează pe principiul presei hidraulice.
+    ---
+    O fântână arteziană nu are pistoane. Apa vine dintr-un strat subteran aflat între straturi impermeabile, care pornește de sus, de pe dealuri. Apa țâșnește din cauza **presiunii hidrostatice** a apei din partea mai înaltă a stratului, ca la **vasele comunicante**. Legea lui Pascal explică doar că presiunea se transmite prin apă până la fântână.
+    :::
+
+    :::ro Gogu Constantinescu
+    Inginerul **George (Gogu) Constantinescu** (1881–1965), născut la **Craiova**, a inventat **sonicitatea**: transmiterea energiei prin **unde de presiune** într-un lichid (apă sau ulei) închis într-o țeavă, în loc de pistoane și bare. Cea mai cunoscută invenție a lui: un mecanism hidraulic care sincroniza mitraliera avionului cu elicea, ca gloanțele să treacă printre pale. Din martie 1917 a fost montat pe avioanele britanice, iar până la sfârșitul anului 1917 fuseseră echipate peste **6 000** de aparate.
+    :::
+
+    [[mini]]
+- id: butoi
+  titlu: "Butoiul lui Pascal"
+  toc: Butoiul
+  md: |
+    <figure style="float:right;width:38%;max-width:170px;margin:0 0 12px 16px"><img src="../img/butoiul-pascal.webp" alt="Ilustrație veche: un om pe un balcon toarnă apă într-un tub foarte lung și subțire, înfipt într-un butoi care crapă" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>„Butoiul lui Pascal”, ilustrație de Amédée Guillemin (secolul al XIX-lea). Domeniu public, <a href="https://commons.wikimedia.org/wiki/File:Pascal%27s_Barrel.png">Wikimedia Commons</a>.</figcaption></figure>
+
+    Lui Pascal i se atribuie un experiment spectaculos: a înfipt într-un butoi plin cu apă un tub **foarte lung și foarte subțire** și a turnat apă în tub. Doar câteva căni de apă, și butoiul a crăpat. Nu știm sigur dacă Pascal l-a făcut: în scrierile lui nu apare.
+
+    Explicația științifică folosește ce ai învățat:
+
+    <div style="clear:both"></div>
+
+    :::chain
+    - Tubul subțire conține puțină apă, dar coloana este **foarte înaltă** (de exemplu 10 m).
+    - Presiunea hidrostatică depinde de **înălțime**, nu de cantitate: la baza tubului, p = ρ · g · h = 1 000 · 10 · 10 = **100 000 Pa**.
+    - Conform **legii lui Pascal**, această presiune se transmite **în tot butoiul**, pe toți pereții.
+    - Pe un capac cu aria de 0,25 m², forța suplimentară este F = p · S = 100 000 · 0,25 = **25 000 N**, ca greutatea a 2,5 tone. Doagele cedează.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Legea lui Pascal**: presiunea exercitată din exterior la suprafața unui lichid se transmite **cu aceeași intensitate în orice punct și în toate direcțiile**."
+- "Presiunea totală într-un lichid dintr-un vas deschis: **p = p₀ + ρ · g · h**."
+- "**Presa hidraulică**: F₁ / S₁ = F₂ / S₂, deci **F₂ = F₁ · S₂ / S₁** (amplifică forța de S₂ / S₁ ori)."
+- "Deplasările pistoanelor sunt **invers proporționale** cu forțele: S₁ · l₁ = S₂ · l₂."
+- "**Aplicații**: presa, cricul și elevatorul hidraulic, frânele hidraulice, excavatorul, sistemele hidraulice din avioane."
+- "Diametru de n ori mai mare → arie de **n²** ori mai mare."
+greseli:
+- ["Presa hidraulică dă și forță mai mare, și drum mai lung.", "Ce câștigi la forță pierzi la deplasare: pistonul mare urcă puțin."]
+- ["Presiunea se transmite mai tare în direcția în care apeși.", "Se transmite la fel în toate direcțiile și în orice punct."]
+- ["Dacă diametrul pistonului e de 3 ori mai mare, forța e de 3 ori mai mare.", "Aria crește cu pătratul diametrului: forța e de 9 ori mai mare."]
+- ["Butoiul lui Pascal a crăpat pentru că s-a turnat multă apă.", "S-a turnat puțină apă, dar într-o coloană foarte înaltă: contează înălțimea."]
+glosar:
+- [legea lui Pascal, "presiunea exterioară se transmite integral în tot lichidul, în toate direcțiile"]
+- [presă hidraulică, "dispozitiv cu două pistoane de arii diferite, legate prin lichid, care amplifică forța"]
+- [incompresibil, "care nu își micșorează volumul când este apăsat (lichidele)"]
+- [frână hidraulică, "frână în care pedala împinge un lichid care transmite presiunea la roți"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul V, lecția „Legea lui Pascal. Aplicații” (enunțul legii, presa hidraulică, demonstrația din „Pentru curioși”, problemele)."
+- "[Pascal's law](https://en.wikipedia.org/wiki/Pascal%27s_law) și [Pascal's barrel](https://en.wikipedia.org/wiki/Pascal%27s_barrel) (Wikipedia): enunțul legii, presa hidraulică, experimentul atribuit lui Pascal."
+- "[Blaise Pascal](https://www.lindahall.org/blaise-pascal/) (Linda Hall Library): viața lui Pascal (1623–1662) și lucrările despre echilibrul lichidelor, publicate postum în 1663."
+- "[Artesian aquifer](https://en.wikipedia.org/wiki/Artesian_aquifer) (Wikipedia): fântânile arteziene funcționează prin presiunea apei dintr-un strat subteran închis."
+- "[George Constantinescu](https://en.wikipedia.org/wiki/George_Constantinescu) și [Synchronization gear](https://en.wikipedia.org/wiki/Synchronization_gear) (Wikipedia): Craiova 1881, sonicitatea, mecanismul CC din martie 1917, peste 6 000 de aparate echipate în 1917."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [presiunea-atmosferica.html, "Lecția anterioară: Presiunea atmosferică"]
+- [legea-arhimede.html, "Lecția următoare: Legea lui Arhimede"]
+- [parghia.html, "Legătură: Pârghia (ce câștigi la forță pierzi la distanță)"]
+intrebari:
+- {id: "fl-m1", at: legea, sec: legea, t: tf, q: "Conform legii lui Pascal, presiunea exercitată din exterior asupra unui lichid se transmite cu aceeași intensitate în orice punct și în toate direcțiile.", a: true, e: "Acesta este chiar enunțul legii."}
+- {id: "fl-m2", at: legea, sec: legea, t: num, q: "Pe fundul unei piscine adânci de 2 m, cu presiunea atmosferică de 100 000 Pa, cât este presiunea totală, în pascali? (ρ = 1 000 kg/m³, g = 10 N/kg)", a: 120000, e: "p = p₀ + ρ · g · h = 100 000 + 20 000 = 120 000 Pa."}
+- {id: "fl-m3", at: presa, sec: presa, t: num, q: "La o presă hidraulică S₁ = 5 cm² și S₂ = 500 cm². Pe pistonul mic apeși cu 40 N. Ce forță, în newtoni, apare la pistonul mare?", a: 4000, e: "F₂ = F₁ · S₂ / S₁ = 40 · 100 = 4 000 N."}
+- {id: "fl-m4", at: presa, sec: presa, t: mcq, q: "La o presă hidraulică ideală, pistonul mic coboară 50 cm, iar aria pistonului mare este de 25 de ori mai mare. Pistonul mare urcă:", o: ["50 cm", "25 cm", "2 cm", "1 250 cm"], a: 2, e: "S₁ · l₁ = S₂ · l₂ → l₂ = 50 / 25 = 2 cm."}
+- {id: "fl-m5", at: aplicatii, sec: aplicatii, t: mcq, q: "Care dintre acestea funcționează pe baza legii lui Pascal?", o: ["termometrul", "frâna hidraulică a mașinii", "densimetrul", "scripetele"], a: 1, e: "Pedala creează o presiune care se transmite prin lichidul de frână la toate roțile."}
+- {id: "fl-m6", at: butoi, sec: butoi, t: tf, q: "Butoiul lui Pascal crapă pentru că apa din tubul subțire, deși puțină, formează o coloană foarte înaltă, iar presiunea ei se transmite în tot butoiul.", a: true, e: "Presiunea hidrostatică depinde de înălțime, iar legea lui Pascal o transmite pe toți pereții."}
+- {id: "fl-1", at: final, sec: presa, t: mcq, q: "Formula presei hidraulice este:", o: ["F₁ · S₁ = F₂ · S₂", "F₁ / S₁ = F₂ / S₂", "F₁ + S₁ = F₂ + S₂", "F₁ = F₂"], a: 1, e: "Presiunea este aceeași la ambele pistoane."}
+- {id: "fl-2", at: final, sec: presa, t: num, q: "Un elevator hidraulic ridică o mașină de 1 200 kg (g = 10 N/kg). Pistonul mare are 0,3 m². Ce presiune, în pascali, trebuie să aibă uleiul?", a: 40000, e: "p = F / S = 12 000 / 0,3 = 40 000 Pa."}
+- {id: "fl-3", at: final, sec: presa, t: num, q: "Pistoanele unei prese au diametrele de 1 cm și 10 cm. Pe pistonul mic apeși cu 30 N. Ce forță, în newtoni, apare la pistonul mare?", a: 3000, e: "Raportul diametrelor este 10, deci raportul ariilor este 10² = 100: F₂ = 30 · 100 = 3 000 N."}
+- {id: "fl-4", at: final, sec: legea, t: tf, q: "Lichidele se comprimă ușor, de aceea transmit presiunea.", a: false, e: "Invers: lichidele sunt practic incompresibile, și de aceea transmit presiunea integral și imediat."}
+- {id: "fl-5", at: final, sec: aplicatii, t: match, q: "Potrivește dispozitivul cu legea care îl explică.", pairs: [["cricul hidraulic", "legea lui Pascal"], ["tubul lui Torricelli", "presiunea atmosferică"], ["sticla cu jetul de jos cel mai lung", "presiunea hidrostatică"]], e: "Fiecare fenomen ține de altă lecție a unității."}
+- {id: "fl-6", at: final, sec: presa, t: tf, q: "La presa hidraulică ideală, lucrul mecanic efectuat la pistonul mic este egal cu cel de la pistonul mare.", a: true, e: "F₁ · l₁ = F₂ · l₂: forța crește, dar drumul scade în aceeași proporție."}
+- {id: "fl-7", at: final, sec: butoi, t: num, q: "Un tub subțire, înalt de 5 m, este plin cu apă și înfipt într-un butoi plin. Cât este presiunea hidrostatică suplimentară transmisă în butoi, în pascali? (ρ = 1 000 kg/m³, g = 10 N/kg)", a: 50000, e: "p = ρ · g · h = 1 000 · 10 · 5 = 50 000 Pa."}
+- {id: "fl-8", at: final, sec: presa, t: mcq, q: "La o presă hidraulică, ca să obții o forță mai mare la pistonul mare, cu aceeași apăsare pe pistonul mic, trebuie:", o: ["să micșorezi aria pistonului mare", "să mărești raportul S₂ / S₁", "să folosești mai puțin ulei", "să micșorezi forța pe pistonul mic"], a: 1, e: "F₂ = F₁ · S₂ / S₁: cu cât raportul ariilor e mai mare, cu atât forța e mai mare."}

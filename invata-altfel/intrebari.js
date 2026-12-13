@@ -6129,6 +6129,370 @@ window.BANK = {
    }
   ]
  },
+ "legea-arhimede": {
+  "title": "Legea lui Arhimede. Aplicații",
+  "subject": "Fizică",
+  "url": "fizica-7/legea-arhimede.html",
+  "q": [
+   {
+    "id": "fb-m1",
+    "at": "forta",
+    "sec": "forta",
+    "t": "num",
+    "q": "Un corp cântărește în aer 12 N. Scufundat în apă, dinamometrul arată 8 N. Cât este forța arhimedică, în newtoni?",
+    "a": 4,
+    "e": "FA = G − Ga = 12 − 8 = 4 N."
+   },
+   {
+    "id": "fb-m2",
+    "at": "forta",
+    "sec": "forta",
+    "t": "tf",
+    "q": "Când un corp e scufundat în apă, greutatea lui scade.",
+    "a": false,
+    "e": "Greutatea rămâne aceeași; scade indicația dinamometrului, adică greutatea aparentă."
+   },
+   {
+    "id": "fb-m3",
+    "at": "legea",
+    "sec": "legea",
+    "t": "num",
+    "q": "Un corp cu volumul de 0,002 m³ este scufundat complet în apă (ρ = 1 000 kg/m³, g = 10 N/kg). Cât este forța arhimedică, în newtoni?",
+    "a": 20,
+    "e": "FA = ρ · V · g = 1 000 · 0,002 · 10 = 20 N."
+   },
+   {
+    "id": "fb-m4",
+    "at": "legea",
+    "sec": "legea",
+    "t": "mcq",
+    "q": "Forța arhimedică depinde de:",
+    "o": [
+     "masa corpului",
+     "materialul corpului",
+     "densitatea fluidului și volumul dezlocuit",
+     "adâncimea la care se află corpul complet scufundat"
+    ],
+    "a": 2,
+    "e": "FA = ρf · Vf · g."
+   },
+   {
+    "id": "fb-m5",
+    "at": "plutire",
+    "sec": "plutire",
+    "t": "mcq",
+    "q": "Un corp cu densitatea mai mică decât a apei, lăsat liber sub apă:",
+    "o": [
+     "se scufundă",
+     "rămâne pe loc",
+     "urcă și plutește la suprafață",
+     "se dizolvă"
+    ],
+    "a": 2,
+    "e": "FA > G: forța ascensională îl ridică până plutește, parțial scufundat."
+   },
+   {
+    "id": "fb-m6",
+    "at": "plutire",
+    "sec": "plutire",
+    "t": "num",
+    "q": "Un corp omogen plutește pe apă (1 000 kg/m³) cu jumătate din volum scufundat. Care este densitatea lui, în kg/m³?",
+    "a": 500,
+    "e": "f = ρc / ρa → ρc = 0,5 · 1 000 = 500 kg/m³."
+   },
+   {
+    "id": "fb-m7",
+    "at": "aplicatii",
+    "sec": "aplicatii",
+    "t": "tf",
+    "q": "Ca să coboare, submarinul își umple rezervoarele cu apă.",
+    "a": true,
+    "e": "Greutatea crește peste forța arhimedică; ca să urce, golește rezervoarele cu aer comprimat."
+   },
+   {
+    "id": "fb-m8",
+    "at": "coroana",
+    "sec": "coroana",
+    "t": "mcq",
+    "q": "O coroană din aur amestecat cu argint, cu aceeași masă ca un lingou de aur pur, scufundată în apă primește o forță arhimedică:",
+    "o": [
+     "mai mică",
+     "egală",
+     "mai mare",
+     "nulă"
+    ],
+    "a": 2,
+    "e": "Argintul e mai puțin dens, deci coroana are volum mai mare și dezlocuiește mai multă apă."
+   },
+   {
+    "id": "fb-1",
+    "at": "final",
+    "sec": "legea",
+    "t": "mcq",
+    "q": "Forța arhimedică este egală cu:",
+    "o": [
+     "greutatea corpului",
+     "greutatea fluidului dezlocuit de corp",
+     "masa fluidului dezlocuit",
+     "volumul corpului"
+    ],
+    "a": 1,
+    "e": "Enunțul legii: greutatea fluidului dezlocuit."
+   },
+   {
+    "id": "fb-2",
+    "at": "final",
+    "sec": "plutire",
+    "t": "match",
+    "q": "Potrivește situația cu ce se întâmplă cu corpul lăsat liber în lichid.",
+    "pairs": [
+     [
+      "ρcorp < ρlichid",
+      "urcă și plutește la suprafață"
+     ],
+     [
+      "ρcorp = ρlichid",
+      "plutește în interiorul lichidului"
+     ],
+     [
+      "ρcorp > ρlichid",
+      "se scufundă"
+     ]
+    ],
+    "e": "Comparația densităților decide."
+   },
+   {
+    "id": "fb-3",
+    "at": "final",
+    "sec": "legea",
+    "t": "num",
+    "q": "Un cub de lemn cu latura de 10 cm este ținut complet sub apă (ρ = 1 000 kg/m³, g = 10 N/kg). Cât este forța arhimedică, în newtoni?",
+    "a": 10,
+    "e": "V = 0,001 m³; FA = 1 000 · 0,001 · 10 = 10 N."
+   },
+   {
+    "id": "fb-4",
+    "at": "final",
+    "sec": "plutire",
+    "t": "num",
+    "q": "Același cub de lemn (latura 10 cm) are densitatea de 800 kg/m³. Cu ce forță, în newtoni, trebuie apăsat ca să stea complet sub apă? (g = 10 N/kg)",
+    "a": 2,
+    "e": "G = 800 · 0,001 · 10 = 8 N; FA = 10 N; F = FA − G = 2 N."
+   },
+   {
+    "id": "fb-5",
+    "at": "final",
+    "sec": "aplicatii",
+    "t": "tf",
+    "q": "Un balon umflat cu hidrogen urcă în aer pentru că forța arhimedică este mai mică decât greutatea lui.",
+    "a": false,
+    "e": "Urcă pentru că forța arhimedică este mai mare decât greutatea totală a balonului și a hidrogenului."
+   },
+   {
+    "id": "fb-6",
+    "at": "final",
+    "sec": "aplicatii",
+    "t": "mcq",
+    "q": "Densimetrul se scufundă cel mai puțin în:",
+    "o": [
+     "alcool",
+     "apă",
+     "apă foarte sărată",
+     "ulei"
+    ],
+    "a": 2,
+    "e": "Cu cât lichidul e mai dens, cu atât ajunge un volum scufundat mai mic pentru FA = G."
+   },
+   {
+    "id": "fb-7",
+    "at": "final",
+    "sec": "legea",
+    "t": "tf",
+    "q": "Punctul de aplicație al forței arhimedice se află în centrul de greutate al fluidului dezlocuit, numit centru de presiune.",
+    "a": true,
+    "e": "Nu în centrul corpului, ci în centrul volumului scufundat."
+   },
+   {
+    "id": "fb-8",
+    "at": "final",
+    "sec": "forta",
+    "t": "num",
+    "q": "O piatră de 3 kg are volumul de 0,001 m³. Cât arată dinamometrul de care atârnă când e scufundată complet în apă, în newtoni? (ρ = 1 000 kg/m³, g = 10 N/kg)",
+    "a": 20,
+    "e": "G = 30 N; FA = 1 000 · 0,001 · 10 = 10 N; Ga = 30 − 10 = 20 N."
+   }
+  ]
+ },
+ "legea-pascal": {
+  "title": "Legea lui Pascal. Aplicații",
+  "subject": "Fizică",
+  "url": "fizica-7/legea-pascal.html",
+  "q": [
+   {
+    "id": "fl-m1",
+    "at": "legea",
+    "sec": "legea",
+    "t": "tf",
+    "q": "Conform legii lui Pascal, presiunea exercitată din exterior asupra unui lichid se transmite cu aceeași intensitate în orice punct și în toate direcțiile.",
+    "a": true,
+    "e": "Acesta este chiar enunțul legii."
+   },
+   {
+    "id": "fl-m2",
+    "at": "legea",
+    "sec": "legea",
+    "t": "num",
+    "q": "Pe fundul unei piscine adânci de 2 m, cu presiunea atmosferică de 100 000 Pa, cât este presiunea totală, în pascali? (ρ = 1 000 kg/m³, g = 10 N/kg)",
+    "a": 120000,
+    "e": "p = p₀ + ρ · g · h = 100 000 + 20 000 = 120 000 Pa."
+   },
+   {
+    "id": "fl-m3",
+    "at": "presa",
+    "sec": "presa",
+    "t": "num",
+    "q": "La o presă hidraulică S₁ = 5 cm² și S₂ = 500 cm². Pe pistonul mic apeși cu 40 N. Ce forță, în newtoni, apare la pistonul mare?",
+    "a": 4000,
+    "e": "F₂ = F₁ · S₂ / S₁ = 40 · 100 = 4 000 N."
+   },
+   {
+    "id": "fl-m4",
+    "at": "presa",
+    "sec": "presa",
+    "t": "mcq",
+    "q": "La o presă hidraulică ideală, pistonul mic coboară 50 cm, iar aria pistonului mare este de 25 de ori mai mare. Pistonul mare urcă:",
+    "o": [
+     "50 cm",
+     "25 cm",
+     "2 cm",
+     "1 250 cm"
+    ],
+    "a": 2,
+    "e": "S₁ · l₁ = S₂ · l₂ → l₂ = 50 / 25 = 2 cm."
+   },
+   {
+    "id": "fl-m5",
+    "at": "aplicatii",
+    "sec": "aplicatii",
+    "t": "mcq",
+    "q": "Care dintre acestea funcționează pe baza legii lui Pascal?",
+    "o": [
+     "termometrul",
+     "frâna hidraulică a mașinii",
+     "densimetrul",
+     "scripetele"
+    ],
+    "a": 1,
+    "e": "Pedala creează o presiune care se transmite prin lichidul de frână la toate roțile."
+   },
+   {
+    "id": "fl-m6",
+    "at": "butoi",
+    "sec": "butoi",
+    "t": "tf",
+    "q": "Butoiul lui Pascal crapă pentru că apa din tubul subțire, deși puțină, formează o coloană foarte înaltă, iar presiunea ei se transmite în tot butoiul.",
+    "a": true,
+    "e": "Presiunea hidrostatică depinde de înălțime, iar legea lui Pascal o transmite pe toți pereții."
+   },
+   {
+    "id": "fl-1",
+    "at": "final",
+    "sec": "presa",
+    "t": "mcq",
+    "q": "Formula presei hidraulice este:",
+    "o": [
+     "F₁ · S₁ = F₂ · S₂",
+     "F₁ / S₁ = F₂ / S₂",
+     "F₁ + S₁ = F₂ + S₂",
+     "F₁ = F₂"
+    ],
+    "a": 1,
+    "e": "Presiunea este aceeași la ambele pistoane."
+   },
+   {
+    "id": "fl-2",
+    "at": "final",
+    "sec": "presa",
+    "t": "num",
+    "q": "Un elevator hidraulic ridică o mașină de 1 200 kg (g = 10 N/kg). Pistonul mare are 0,3 m². Ce presiune, în pascali, trebuie să aibă uleiul?",
+    "a": 40000,
+    "e": "p = F / S = 12 000 / 0,3 = 40 000 Pa."
+   },
+   {
+    "id": "fl-3",
+    "at": "final",
+    "sec": "presa",
+    "t": "num",
+    "q": "Pistoanele unei prese au diametrele de 1 cm și 10 cm. Pe pistonul mic apeși cu 30 N. Ce forță, în newtoni, apare la pistonul mare?",
+    "a": 3000,
+    "e": "Raportul diametrelor este 10, deci raportul ariilor este 10² = 100: F₂ = 30 · 100 = 3 000 N."
+   },
+   {
+    "id": "fl-4",
+    "at": "final",
+    "sec": "legea",
+    "t": "tf",
+    "q": "Lichidele se comprimă ușor, de aceea transmit presiunea.",
+    "a": false,
+    "e": "Invers: lichidele sunt practic incompresibile, și de aceea transmit presiunea integral și imediat."
+   },
+   {
+    "id": "fl-5",
+    "at": "final",
+    "sec": "aplicatii",
+    "t": "match",
+    "q": "Potrivește dispozitivul cu legea care îl explică.",
+    "pairs": [
+     [
+      "cricul hidraulic",
+      "legea lui Pascal"
+     ],
+     [
+      "tubul lui Torricelli",
+      "presiunea atmosferică"
+     ],
+     [
+      "sticla cu jetul de jos cel mai lung",
+      "presiunea hidrostatică"
+     ]
+    ],
+    "e": "Fiecare fenomen ține de altă lecție a unității."
+   },
+   {
+    "id": "fl-6",
+    "at": "final",
+    "sec": "presa",
+    "t": "tf",
+    "q": "La presa hidraulică ideală, lucrul mecanic efectuat la pistonul mic este egal cu cel de la pistonul mare.",
+    "a": true,
+    "e": "F₁ · l₁ = F₂ · l₂: forța crește, dar drumul scade în aceeași proporție."
+   },
+   {
+    "id": "fl-7",
+    "at": "final",
+    "sec": "butoi",
+    "t": "num",
+    "q": "Un tub subțire, înalt de 5 m, este plin cu apă și înfipt într-un butoi plin. Cât este presiunea hidrostatică suplimentară transmisă în butoi, în pascali? (ρ = 1 000 kg/m³, g = 10 N/kg)",
+    "a": 50000,
+    "e": "p = ρ · g · h = 1 000 · 10 · 5 = 50 000 Pa."
+   },
+   {
+    "id": "fl-8",
+    "at": "final",
+    "sec": "presa",
+    "t": "mcq",
+    "q": "La o presă hidraulică, ca să obții o forță mai mare la pistonul mare, cu aceeași apăsare pe pistonul mic, trebuie:",
+    "o": [
+     "să micșorezi aria pistonului mare",
+     "să mărești raportul S₂ / S₁",
+     "să folosești mai puțin ulei",
+     "să micșorezi forța pe pistonul mic"
+    ],
+    "a": 1,
+    "e": "F₂ = F₁ · S₂ / S₁: cu cât raportul ariilor e mai mare, cu atât forța e mai mare."
+   }
+  ]
+ },
  "momentul-fortei": {
   "title": "Momentul forței. Unitate de măsură. Echilibrul de rotație",
   "subject": "Fizică",
@@ -6500,6 +6864,392 @@ window.BANK = {
    }
   ]
  },
+ "presiunea-atmosferica": {
+  "title": "Presiunea atmosferică",
+  "subject": "Fizică",
+  "url": "fizica-7/presiunea-atmosferica.html",
+  "q": [
+   {
+    "id": "fa-m1",
+    "at": "aerul",
+    "sec": "aerul",
+    "t": "tf",
+    "q": "Nu simțim presiunea atmosferică pentru că aerul apasă din toate direcțiile, iar presiunea din corpul nostru este la fel de mare.",
+    "a": true,
+    "e": "Forțele se echilibrează; simți doar schimbările bruște de presiune, în urechi."
+   },
+   {
+    "id": "fa-m2",
+    "at": "torricelli",
+    "sec": "torricelli",
+    "t": "mcq",
+    "q": "În tubul lui Torricelli, deasupra coloanei de mercur se află:",
+    "o": [
+     "aer",
+     "vapori de apă",
+     "vid",
+     "mercur solid"
+    ],
+    "a": 2,
+    "e": "Spațiul gol se numește cameră barometrică."
+   },
+   {
+    "id": "fa-m3",
+    "at": "torricelli",
+    "sec": "torricelli",
+    "t": "mcq",
+    "q": "Dacă înclini tubul barometric, înălțimea pe verticală a coloanei de mercur:",
+    "o": [
+     "crește",
+     "scade",
+     "rămâne aceeași",
+     "devine zero"
+    ],
+    "a": 2,
+    "e": "Presiunea depinde doar de înălțimea pe verticală, care trebuie să echilibreze presiunea aerului."
+   },
+   {
+    "id": "fa-m4",
+    "at": "unitati",
+    "sec": "unitati",
+    "t": "num",
+    "q": "Un buletin meteo anunță 1 020 hPa. Câți pascali înseamnă?",
+    "a": 102000,
+    "e": "1 hPa = 100 Pa, deci 1 020 · 100 = 102 000 Pa."
+   },
+   {
+    "id": "fa-m5",
+    "at": "variatie",
+    "sec": "variatie",
+    "t": "tf",
+    "q": "Presiunea atmosferică crește cu altitudinea.",
+    "a": false,
+    "e": "Scade: deasupra ta rămâne tot mai puțin aer."
+   },
+   {
+    "id": "fa-m6",
+    "at": "magdeburg",
+    "sec": "magdeburg",
+    "t": "mcq",
+    "q": "Emisferele de Magdeburg nu puteau fi despărțite pentru că:",
+    "o": [
+     "erau sudate",
+     "presiunea aerului din afară le apăsa una spre alta",
+     "erau magnetice",
+     "aerul dinăuntru era comprimat"
+    ],
+    "a": 1,
+    "e": "Înăuntru era vid, deci nimic nu împingea în sens invers presiunii atmosferice."
+   },
+   {
+    "id": "fa-1",
+    "at": "final",
+    "sec": "torricelli",
+    "t": "mcq",
+    "q": "Presiunea atmosferică normală corespunde unei coloane de mercur înalte de:",
+    "o": [
+     "76 mm",
+     "760 mm",
+     "1 000 mm",
+     "10 m"
+    ],
+    "a": 1,
+    "e": "760 mm de mercur ≈ 101 325 Pa."
+   },
+   {
+    "id": "fa-2",
+    "at": "final",
+    "sec": "torricelli",
+    "t": "mcq",
+    "q": "Relația care dă presiunea atmosferică în experimentul lui Torricelli este:",
+    "o": [
+     "p₀ = F · S",
+     "p₀ = ρHg · g · h",
+     "p₀ = m · g",
+     "p₀ = ρ · V"
+    ],
+    "a": 1,
+    "e": "Presiunea aerului este egală cu presiunea hidrostatică a coloanei de mercur."
+   },
+   {
+    "id": "fa-3",
+    "at": "final",
+    "sec": "magdeburg",
+    "t": "mcq",
+    "q": "Instrumentul cu care se măsoară presiunea atmosferică este:",
+    "o": [
+     "termometrul",
+     "dinamometrul",
+     "barometrul",
+     "densimetrul"
+    ],
+    "a": 2,
+    "e": "Barometrul; manometrul măsoară presiunea în general (în lichide, în incinte)."
+   },
+   {
+    "id": "fa-4",
+    "at": "final",
+    "sec": "unitati",
+    "t": "num",
+    "q": "Cât este presiunea unei coloane de mercur (ρ = 13 600 kg/m³) înalte de 0,75 m, cu g = 10 N/kg, în pascali?",
+    "a": 102000,
+    "e": "p = 13 600 · 10 · 0,75 = 102 000 Pa."
+   },
+   {
+    "id": "fa-5",
+    "at": "final",
+    "sec": "variatie",
+    "t": "tf",
+    "q": "O scădere a presiunii atmosferice anunță de obicei vreme rea, cu vânt și ploaie.",
+    "a": true,
+    "e": "Zonele de presiune scăzută aduc nori și precipitații; creșterea presiunii anunță vreme bună."
+   },
+   {
+    "id": "fa-6",
+    "at": "final",
+    "sec": "torricelli",
+    "t": "tf",
+    "q": "Dacă folosești un tub mai gros, coloana de mercur din tubul lui Torricelli este mai scurtă.",
+    "a": false,
+    "e": "Înălțimea nu depinde de grosimea tubului, ci doar de presiunea atmosferică."
+   },
+   {
+    "id": "fa-7",
+    "at": "final",
+    "sec": "unitati",
+    "t": "match",
+    "q": "Potrivește unitatea cu valoarea ei.",
+    "pairs": [
+     [
+      "1 hPa",
+      "100 Pa"
+     ],
+     [
+      "1 bar",
+      "100 000 Pa"
+     ],
+     [
+      "1 atm",
+      "101 325 Pa"
+     ],
+     [
+      "1 torr",
+      "aproximativ 133 Pa"
+     ]
+    ],
+    "e": "Toate sunt unități de presiune; în SI se folosește pascalul."
+   },
+   {
+    "id": "fa-8",
+    "at": "final",
+    "sec": "magdeburg",
+    "t": "num",
+    "q": "Presiunea din cabina unui avion este de 90 000 Pa, iar afară de 30 000 Pa. Cu ce forță, în newtoni, este împins spre exterior un hublou cu aria de 0,04 m²?",
+    "a": 2400,
+    "e": "F = (90 000 − 30 000) · 0,04 = 60 000 · 0,04 = 2 400 N."
+   }
+  ]
+ },
+ "presiunea": {
+  "title": "Presiunea. Presiunea hidrostatică",
+  "subject": "Fizică",
+  "url": "fizica-7/presiunea.html",
+  "q": [
+   {
+    "id": "fh-m1",
+    "at": "presiunea",
+    "sec": "presiunea",
+    "t": "mcq",
+    "q": "Presiunea se calculează cu relația:",
+    "o": [
+     "p = F · S",
+     "p = Fn / S",
+     "p = S / F",
+     "p = m · g"
+    ],
+    "a": 1,
+    "e": "Forța normală împărțită la aria pe care apasă."
+   },
+   {
+    "id": "fh-m2",
+    "at": "presiunea",
+    "sec": "presiunea",
+    "t": "num",
+    "q": "O cutie cu greutatea de 600 N stă pe o podea și o atinge pe o arie de 0,2 m². Ce presiune exercită, în pascali?",
+    "a": 3000,
+    "e": "p = F / S = 600 / 0,2 = 3 000 Pa."
+   },
+   {
+    "id": "fh-m3",
+    "at": "viata",
+    "sec": "viata",
+    "t": "tf",
+    "q": "Lama cuțitului se ascute ca să micșoreze aria de contact și să mărească presiunea.",
+    "a": true,
+    "e": "Aceeași forță pe o arie mai mică dă o presiune mai mare."
+   },
+   {
+    "id": "fh-m4",
+    "at": "viata",
+    "sec": "viata",
+    "t": "mcq",
+    "q": "Tractoarele care lucrează pe teren moale au șenile late pentru că:",
+    "o": [
+     "măresc presiunea asupra solului",
+     "micșorează presiunea asupra solului",
+     "micșorează greutatea tractorului",
+     "măresc greutatea tractorului"
+    ],
+    "a": 1,
+    "e": "Aria mare împarte greutatea, deci presiunea scade și tractorul nu se afundă."
+   },
+   {
+    "id": "fh-m5",
+    "at": "fluide",
+    "sec": "fluide",
+    "t": "mcq",
+    "q": "Care dintre acestea NU este fluid?",
+    "o": [
+     "apa",
+     "aerul",
+     "uleiul",
+     "gheața"
+    ],
+    "a": 3,
+    "e": "Gheața e un solid: are formă proprie și nu curge."
+   },
+   {
+    "id": "fh-m6",
+    "at": "hidrostatica",
+    "sec": "hidrostatica",
+    "t": "num",
+    "q": "Cât este presiunea hidrostatică la 2 m adâncime într-un lac (ρ = 1 000 kg/m³, g = 10 N/kg), în pascali?",
+    "a": 20000,
+    "e": "p = ρ · g · h = 1 000 · 10 · 2 = 20 000 Pa."
+   },
+   {
+    "id": "fh-m7",
+    "at": "hidrostatica",
+    "sec": "hidrostatica",
+    "t": "tf",
+    "q": "Presiunea hidrostatică depinde de densitatea lichidului.",
+    "a": true,
+    "e": "p = ρ · g · h: la aceeași adâncime, un lichid mai dens apasă mai tare."
+   },
+   {
+    "id": "fh-m8",
+    "at": "proprietati",
+    "sec": "proprietati",
+    "t": "tf",
+    "q": "Dacă rotești capsula manometrică la aceeași adâncime, denivelarea din tubul manometric se schimbă mult.",
+    "a": false,
+    "e": "Presiunea hidrostatică nu depinde de orientarea suprafeței: denivelarea rămâne aceeași."
+   },
+   {
+    "id": "fh-1",
+    "at": "final",
+    "sec": "presiunea",
+    "t": "mcq",
+    "q": "Unitatea de măsură a presiunii în SI este:",
+    "o": [
+     "newtonul",
+     "pascalul",
+     "joule-ul",
+     "kilogramul"
+    ],
+    "a": 1,
+    "e": "1 Pa = 1 N/m²."
+   },
+   {
+    "id": "fh-2",
+    "at": "final",
+    "sec": "presiunea",
+    "t": "num",
+    "q": "Un elefant de 4 000 kg stă pe patru picioare, fiecare cu talpa de 0,1 m². Ce presiune exercită asupra solului, în pascali? (g = 10 N/kg)",
+    "a": 100000,
+    "e": "G = 40 000 N; S = 4 · 0,1 = 0,4 m²; p = 40 000 / 0,4 = 100 000 Pa."
+   },
+   {
+    "id": "fh-3",
+    "at": "final",
+    "sec": "hidrostatica",
+    "t": "num",
+    "q": "Într-un vas este petrol (ρ = 800 kg/m³) până la 30 cm. Cât este presiunea hidrostatică pe fundul vasului, în pascali? (g = 10 N/kg)",
+    "a": 2400,
+    "e": "p = 800 · 10 · 0,3 = 2 400 Pa."
+   },
+   {
+    "id": "fh-4",
+    "at": "final",
+    "sec": "proprietati",
+    "t": "mcq",
+    "q": "Trei vase de forme diferite au apă până la aceeași înălțime. Presiunea pe fundul lor este:",
+    "o": [
+     "mai mare în vasul cu cea mai multă apă",
+     "mai mare în vasul cel mai îngust",
+     "aceeași în toate trei",
+     "zero"
+    ],
+    "a": 2,
+    "e": "Presiunea hidrostatică depinde doar de adâncime, densitate și g."
+   },
+   {
+    "id": "fh-5",
+    "at": "final",
+    "sec": "hidrostatica",
+    "t": "num",
+    "q": "Două puncte din apă se află la 25 cm unul sub altul. Cât este diferența de presiune dintre ele, în pascali? (ρ = 1 000 kg/m³, g = 10 N/kg)",
+    "a": 2500,
+    "e": "Δp = ρ · g · Δh = 1 000 · 10 · 0,25 = 2 500 Pa."
+   },
+   {
+    "id": "fh-6",
+    "at": "final",
+    "sec": "proprietati",
+    "t": "tf",
+    "q": "Toate punctele aflate în același plan orizontal al unui lichid în echilibru au aceeași presiune hidrostatică.",
+    "a": true,
+    "e": "Planele orizontale sunt suprafețe de egală presiune."
+   },
+   {
+    "id": "fh-7",
+    "at": "final",
+    "sec": "viata",
+    "t": "match",
+    "q": "Potrivește situația cu efectul ei.",
+    "pairs": [
+     [
+      "acul de cusut",
+      "presiune mare: arie mică"
+     ],
+     [
+      "rachetele de zăpadă",
+      "presiune mică: arie mare"
+     ],
+     [
+      "coborâți mai adânc în apă",
+      "presiune hidrostatică mai mare"
+     ]
+    ],
+    "e": "Presiunea crește când aria scade sau când adâncimea crește."
+   },
+   {
+    "id": "fh-8",
+    "at": "final",
+    "sec": "hidrostatica",
+    "t": "mcq",
+    "q": "Presiunea hidrostatică la aceeași adâncime este cea mai mare în:",
+    "o": [
+     "alcool (790 kg/m³)",
+     "apă (1 000 kg/m³)",
+     "ulei (800 kg/m³)",
+     "mercur (13 600 kg/m³)"
+    ],
+    "a": 3,
+    "e": "La aceeași adâncime, presiunea e proporțională cu densitatea, iar mercurul e cel mai dens."
+   }
+  ]
+ },
  "scripetele": {
   "title": "Scripetele",
   "subject": "Fizică",
@@ -6661,6 +7411,147 @@ window.BANK = {
     "q": "Doi muncitori ridică uniform un corp de 60 kg cu un scripete fix ideal, trăgând la fel (g = 10 N/kg). Cu ce forță trage fiecare, în newtoni?",
     "a": 300,
     "e": "2F = m · g = 600 N → F = 300 N."
+   }
+  ]
+ },
+ "statica-fluidelor": {
+  "title": "Recapitulare: Statica fluidelor",
+  "subject": "Fizică",
+  "url": "fizica-7/statica-fluidelor.html",
+  "q": [
+   {
+    "id": "fz-m1",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește mărimea sau legea cu relația ei.",
+    "pairs": [
+     [
+      "presiunea",
+      "p = F / S"
+     ],
+     [
+      "presiunea hidrostatică",
+      "p = ρ · g · h"
+     ],
+     [
+      "presa hidraulică",
+      "F₁ / S₁ = F₂ / S₂"
+     ],
+     [
+      "forța arhimedică",
+      "FA = ρ · V · g"
+     ]
+    ],
+    "e": "Acestea sunt cele patru relații principale ale unității."
+   },
+   {
+    "id": "fz-m2",
+    "at": "test",
+    "sec": "test",
+    "t": "num",
+    "q": "O forță normală de 10 N apasă pe 1 cm². Cât este presiunea, în pascali?",
+    "a": 100000,
+    "e": "1 cm² = 0,0001 m²; p = 10 / 0,0001 = 100 000 Pa = 100 kPa."
+   },
+   {
+    "id": "fz-m3",
+    "at": "teste",
+    "sec": "teste",
+    "t": "tf",
+    "q": "Testele recapitulative ale unității dau 1 punct din oficiu, ca la școală.",
+    "a": true,
+    "e": "9 puncte pentru întrebări și 1 punct din oficiu."
+   },
+   {
+    "id": "fz-1",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Presiunea atmosferică se măsoară cu:",
+    "o": [
+     "manometrul cu lichid",
+     "barometrul",
+     "dinamometrul",
+     "densimetrul"
+    ],
+    "a": 1,
+    "e": "Barometrul (cu mercur, aneroid sau electronic)."
+   },
+   {
+    "id": "fz-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "Cât este presiunea hidrostatică la 3 m adâncime în apă, în pascali? (ρ = 1 000 kg/m³, g = 10 N/kg)",
+    "a": 30000,
+    "e": "p = 1 000 · 10 · 3 = 30 000 Pa."
+   },
+   {
+    "id": "fz-3",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Presiunea exercitată din exterior asupra unui lichid se transmite mai tare în direcția în care apeși.",
+    "a": false,
+    "e": "Conform legii lui Pascal, se transmite la fel în toate direcțiile."
+   },
+   {
+    "id": "fz-4",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "La o presă hidraulică, S₂ / S₁ = 50. Pe pistonul mic apeși cu 60 N. Ce forță, în newtoni, apare la pistonul mare?",
+    "a": 3000,
+    "e": "F₂ = 60 · 50 = 3 000 N."
+   },
+   {
+    "id": "fz-5",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Un corp cu densitatea de 1 200 kg/m³, lăsat liber în apă (1 000 kg/m³):",
+    "o": [
+     "plutește la suprafață",
+     "plutește în interior",
+     "se scufundă",
+     "urcă"
+    ],
+    "a": 2,
+    "e": "ρcorp > ρapă, deci FA < G."
+   },
+   {
+    "id": "fz-6",
+    "at": "final",
+    "sec": "test",
+    "t": "num",
+    "q": "Un corp de 5 kg are volumul de 0,002 m³. Cât arată dinamometrul când corpul e scufundat complet în apă, în newtoni? (ρ = 1 000 kg/m³, g = 10 N/kg)",
+    "a": 30,
+    "e": "G = 50 N; FA = 20 N; Ga = 30 N."
+   },
+   {
+    "id": "fz-7",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Presiunea atmosferică normală corespunde unei coloane de mercur de 760 mm.",
+    "a": true,
+    "e": "760 mmHg = 1 atm ≈ 101 325 Pa."
+   },
+   {
+    "id": "fz-8",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Apa dintr-un pahar plin, acoperit cu o foaie și întors, nu curge pentru că:",
+    "o": [
+     "apa se lipește de hârtie",
+     "presiunea atmosferică apasă foaia de jos în sus",
+     "apa nu are greutate",
+     "paharul e prea mic"
+    ],
+    "a": 1,
+    "e": "Presiunea atmosferică (≈ 100 kPa) e mult mai mare decât presiunea hidrostatică a apei din pahar."
    }
   ]
  },
@@ -11186,4 +12077,4 @@ window.BANK = {
   ]
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}];

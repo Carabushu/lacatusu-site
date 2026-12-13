@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legea lui Arhimede. Aplicații</title>
+<meta name="description" content="Legea lui Arhimede pentru clasa a VII-a: forța arhimedică, greutatea aparentă, FA = ρf · Vf · g, centrul de presiune, plutirea (FA &gt; G, FA = G, FA &lt; G), fracțiunea scufundată, nave, metacentru, linia de plutire, submarin, baloane, densimetru, coroana lui Hieron.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="fiz" data-lesson="legea-arhimede">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Fizică 7</a><nav><a href="#forta">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#5a2d91"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Fizică · Unitatea 5 · Lecția 4 din 4</p>
+<h1>Cum plutește un vapor de oțel de mii de tone, când un cui se duce la fund?</h1>
+<p>Apa împinge în sus orice corp scufundat în ea. Afli <strong>legea lui Arhimede</strong> (<strong>FA = ρf · Vf · g</strong>), de ce un corp <strong>plutește</strong>, <strong>se scufundă</strong> sau stă <strong>între două ape</strong>, și cum folosesc această forță vapoarele, submarinele, baloanele, densimetrul și peștii.</p>
+<div class="meta"><span>cam 35 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Un vapor care plutește pe apă, cu săgeata forței arhimedice în sus și a greutății în jos">
+<rect x="20" y="200" width="360" height="150" rx="8" fill="#fff" opacity=".3"/>
+<path d="M90 170 H310 L280 240 H120Z" fill="#fff"/><rect x="170" y="120" width="70" height="50" fill="#fff"/><rect x="190" y="95" width="18" height="25" fill="#fff"/>
+<path d="M20 200 H380" stroke="#fff" stroke-width="3" stroke-dasharray="10 6"/>
+<path d="M200 225 V310" stroke="#e9c46a" stroke-width="6"/><path d="M188 300 L200 322 L212 300Z" fill="#e9c46a"/>
+<path d="M230 225 V150" stroke="#2a9d8f" stroke-width="6"/><path d="M218 160 L230 138 L242 160Z" fill="#2a9d8f"/>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700"><text x="250" y="160" font-size="22">FA</text><text x="150" y="320" font-size="22">G</text><text x="200" y="385" font-size="26" text-anchor="middle">FA = ρf · Vf · g</text></g>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#forta">Forța</a><a href="#legea">Legea</a><a href="#plutire">Plutirea</a><a href="#aplicatii">Aplicații</a><a href="#coroana">Coroana</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Atârni o bilă de fier de un dinamometru, care arată 10 N. Apoi scufunzi bila, tot atârnată, într-un pahar cu apă. Ce arată dinamometrul?</p>
+<details><summary>a) Tot 10 N · b) Mai puțin de 10 N · c) Mai mult de 10 N. Vezi răspunsul</summary>
+<p><strong>b)</strong> Apa împinge bila în sus cu o forță numită <strong>forță arhimedică</strong>, așa că dinamometrul trebuie să țină mai puțin. Greutatea bilei nu s-a schimbat (Pământul o atrage la fel), dar bila pare mai ușoară: dinamometrul arată <strong>greutatea aparentă</strong>, Ga = G − FA.</p>
+</details>
+
+<h2 id="forta">Lichidul împinge în sus</h2>
+<p>Un vapor greu plutește, un balon cu heliu urcă în aer, o minge de ping-pong lăsată sub apă țâșnește la suprafață. Fluidele împing corpurile din ele <strong>de jos în sus</strong>.</p>
+<p>Experimentul din manual: atârni un corp metalic de un <strong>dinamometru</strong> și notezi indicația (greutatea G). Apoi îl scufunzi în apă. Dinamometrul arată mai puțin. Ce observi dacă repeți:</p>
+<div class="cards"><div><b>Corp mai voluminos</b>scăderea e mai mare: forța depinde de <strong>volumul scufundat</strong>.</div><div><b>Alt lichid</b>(apă sărată, alcool) scăderea se schimbă: forța depinde de <strong>densitatea lichidului</strong>.</div><div><b>Corp mai greu, dar la fel de mare</b>scăderea e aceeași: forța <strong>nu</strong> depinde de masa corpului.</div></div>
+
+<div class="box"><h3>Greutatea aparentă</h3><p><strong>Ga = G − FA</strong>: ce arată dinamometrul când corpul e scufundat. Diferența dintre greutatea în aer și greutatea aparentă este <strong>forța arhimedică</strong>.</p></div>
+<p>De unde vine forța? Pe fața de jos a corpului, aflată mai adânc, presiunea hidrostatică e <strong>mai mare</strong> decât pe fața de sus. Forțele laterale se anulează, dar cea de jos o învinge pe cea de sus: rezultanta e îndreptată <strong>în sus</strong>.</p>
+<div class="mini" data-at="forta"></div>
+
+
+<h2 id="legea">Legea lui Arhimede</h2>
+<p>Fenomenul a fost studiat de <strong>Arhimede</strong> din Siracuza, în <strong>secolul al III-lea î.Hr.</strong></p>
+<div class="box"><h3>Legea lui Arhimede</h3><p>Un corp scufundat într-un fluid aflat în echilibru este împins <strong>de jos în sus</strong> cu o forță <strong>verticală</strong>, egală cu <strong>greutatea fluidului dezlocuit</strong> de corp.</p></div>
+
+<div class="cards"><div><b>Formula</b><strong>FA = Gf = ρf · Vf · g</strong>, unde ρf = densitatea fluidului, Vf = volumul de fluid dezlocuit (volumul părții scufundate a corpului).</div><div><b>Punctul de aplicație</b>în <strong>centrul de greutate al fluidului dezlocuit</strong>, numit <strong>centru de presiune</strong>.</div><div><b>Depinde de</b>natura fluidului (prin ρf) și de volumul dezlocuit (Vf). Nu depinde de masa sau de materialul corpului.</div></div>
+<p>De ce e adevărată? Gândește-te la o bucată de apă, de forma corpului, în mijlocul unui lac. Ea stă în echilibru, deci apa din jur o împinge în sus exact cu greutatea ei. Dacă pui un corp în locul ei, apa din jur îl împinge <strong>la fel</strong>.</p>
+<div class="box"><h3>Exemplu rezolvat</h3><p>Un cub de piatră cu latura de <strong>10 cm</strong> este scufundat complet în apă (ρ = 1 000 kg/m³, g = 10 N/kg). Volumul lui este V = 0,1 · 0,1 · 0,1 = <strong>0,001 m³</strong> (1 litru).</p>
+<p>FA = ρ · V · g = 1 000 · 0,001 · 10 = <strong>10 N</strong>. Dacă piatra cântărește în aer 25 N, sub apă dinamometrul arată Ga = 25 − 10 = <strong>15 N</strong>.</p></div>
+
+<div class="mini" data-at="legea"></div>
+
+
+<h2 id="plutire">Plutește sau se scufundă?</h2>
+<p>Asupra unui corp scufundat complet acționează în jos greutatea <strong>G</strong>, în sus forța arhimedică <strong>FA</strong>. Pentru un corp omogen, totul se reduce la comparația densităților:</p>
+<table>
+<thead>
+<tr>
+<th>Situația</th>
+<th>Densitățile</th>
+<th>Ce se întâmplă</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>FA &gt; G</strong></td>
+<td>ρcorp &lt; ρfluid</td>
+<td>corpul <strong>urcă</strong> (forța ascensională F = FA − G), apoi <strong>plutește la suprafață</strong>, parțial scufundat</td>
+</tr>
+<tr>
+<td><strong>FA = G</strong></td>
+<td>ρcorp = ρfluid</td>
+<td>corpul <strong>plutește în interiorul fluidului</strong>, în orice punct („între două ape”)</td>
+</tr>
+<tr>
+<td><strong>FA &lt; G</strong></td>
+<td>ρcorp &gt; ρfluid</td>
+<td>corpul <strong>se scufundă</strong>; în fluid are greutatea aparentă Ga = G − FA</td>
+</tr>
+</tbody>
+</table>
+<p>Când plutește la suprafață, corpul se scufundă exact cât să dezlocuiască un fluid cu greutatea lui (<strong>FA = G</strong>). Fracțiunea scufundată este <strong>f = ρcorp / ρfluid</strong>.</p>
+<div class="box"><h3>Exemplu rezolvat: lemnul care plutește</h3><p>Un cub de lemn cu ρ = <strong>800 kg/m³</strong> plutește pe apă. Fracțiunea scufundată: f = 800 / 1 000 = <strong>0,8</strong>, adică 80% din cub e sub apă și 20% deasupra.</p>
+<p>Un aisberg (gheață, cam 917 kg/m³) în apa mării (cam 1 025 kg/m³): f = 917 / 1 025 ≈ 0,9. De aici expresia „doar vârful aisbergului”: aproape 90% din el e ascuns sub apă.</p></div>
+<p>Un corp <strong>gol pe dinăuntru</strong> plutește chiar dacă materialul lui e dens: contează densitatea medie (masa totală împărțită la volumul total). Așa plutește vaporul de oțel: carena lui dezlocuiește un volum uriaș de apă, iar înăuntru e mult aer.</p>
+<div class="lab" id="lab-dinamometru">
+<h3>Laborator: dinamometrul și paharul cu lichid</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: ce se întâmplă?</button></div>
+<svg viewBox="0 0 400 280" role="img" aria-label="Un corp atârnat de un dinamometru, deasupra sau în interiorul unui pahar cu lichid"></svg>
+<div class="p-ex">
+<div class="tabs corp"></div>
+<div class="tabs lich"></div>
+<div class="tabs"><button data-vol aria-label="schimbă volumul corpului">volum: 1 L</button><button data-in>⬇ scufundă corpul</button></div>
+</div>
+<div class="p-pr" style="display:none"><div class="tabs"><button data-a="0">se scufundă</button><button data-a="1">plutește la suprafață</button><button data-a="2">plutește în interior</button></div></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Model simplificat: corpuri omogene, g = 10 N/kg, densități rotunjite. „Sticla plină” e o sticlă de plastic plină cu apă, cu densitatea medie aproape egală cu a apei.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-dinamometru'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const C = [['fier', 7800, '#64748b'], ['aluminiu', 2700, '#cbd5e1'], ['gheață', 900, '#e0f2fe'], ['lemn', 600, '#b07d48'], ['plută', 250, '#d4a373'], ['sticla plină', 1000, '#90e0ef']];
+const L = [['apă', 1000, '#4ea8de'], ['apă sărată', 1200, '#2a9d8f'], ['ulei', 800, '#e9c46a'], ['alcool', 790, '#bde0fe']];
+let mode = 'ex', ci = 0, li = 0, V = 0.001, inn = false, q = null, wins = 0;
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const fv = x => String(x).replace('.', ',');
+const fmt = x => String(Math.round(x)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+lab.querySelector('.corp').innerHTML = C.map((c, i) => `<button data-c="${i}">${c[0]}</button>`).join('');
+lab.querySelector('.lich').innerHTML = L.map((l, i) => `<button data-l="${i}">${l[0]}</button>`).join('');
+function state(c, l, vol) {
+  const G = c[1] * vol * 10, FAmax = l[1] * vol * 10;
+  if (c[1] < l[1]) return {k: 1, G, FA: G, f: c[1] / l[1], Ga: 0};
+  if (c[1] === l[1]) return {k: 2, G, FA: G, f: 1, Ga: 0};
+  return {k: 0, G, FA: FAmax, f: 1, Ga: G - FAmax};
+}
+function draw(show) {
+  const c = C[ci], l = L[li], s = state(c, l, V), side = 60 * Math.cbrt(V / 0.001), surf = 150;
+  let g = `<rect x="110" y="${surf}" width="180" height="110" fill="${l[2]}" opacity=".55"/><path d="M110 110 V260 H290 V110" fill="none" stroke="currentColor" stroke-width="3"/>`;
+  let top; const showIn = mode === 'ex' ? inn : show;
+  if (!showIn) top = 50; else if (s.k === 0) top = 175; else if (s.k === 2) top = 175; else top = surf - side * (1 - s.f);
+  const read = !showIn ? s.G : s.Ga, slack = showIn && s.k !== 0;
+  const springTop = 8, springBot = Math.max(30, top - 22);
+  g += `<rect x="186" y="${springTop}" width="28" height="18" rx="3" fill="#475569"/>`;
+  if (!slack) { let p = `M200 ${springTop + 18}`; const n = 8, dy = (springBot - springTop - 18) / n; for (let i = 1; i <= n; i++) p += ` L${i % 2 ? 210 : 190} ${springTop + 18 + dy * (i - 0.5)}`; p += ` L200 ${springBot} V${top}`; g += `<path d="${p}" fill="none" stroke="#475569" stroke-width="2"/>`; }
+  else g += `<path d="M200 26 Q 230 ${(26 + top) / 2} 200 ${top}" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="3 3"/>`;
+  g += `<rect x="${200 - side / 2}" y="${top}" width="${side}" height="${side}" rx="4" fill="${c[2]}" stroke="#334155"/>`;
+  g += `<rect x="300" y="20" width="92" height="44" rx="6" fill="#fff" stroke="#475569"/><text x="346" y="38" font-size="11" text-anchor="middle" fill="#334155">dinamometrul</text><text x="346" y="56" font-size="16" text-anchor="middle" fill="#111" font-weight="700">${mode === 'pr' && !show ? '?' : f2(read) + ' N'}</text>`;
+  if (showIn) { g += `<path d="M${200 + side / 2 + 14} ${top + side / 2} v-40" stroke="#2a9d8f" stroke-width="4"/><path d="M${200 + side / 2 + 6} ${top + side / 2 - 32} l8 -14 l8 14z" fill="#2a9d8f"/><text x="${200 + side / 2 + 26}" y="${top + side / 2 - 30}" font-size="13" fill="currentColor" font-weight="700">FA</text>`; }
+  svg.innerHTML = g;
+  return s;
+}
+function explain(s, c, l) {
+  const base = `${c[0]}: ρ = ${fmt(c[1])} kg/m³, V = ${f2(V * 1000)} L → G = ${f2(s.G)} N. Lichid: ${l[0]}, ρ = ${fmt(l[1])} kg/m³.<br>`;
+  if (s.k === 0) return base + `Scufundat complet: FA = ρ · V · g = ${fmt(l[1])} · ${fv(V)} · 10 = <b>${f2(s.FA)} N</b> &lt; G, deci <b>se scufundă</b>. Dinamometrul arată Ga = G − FA = <b>${f2(s.Ga)} N</b>.`;
+  if (s.k === 2) return base + `Densitățile sunt egale: FA = G = ${f2(s.G)} N. Corpul <b>plutește în interiorul lichidului</b>, iar firul nu mai e întins (dinamometrul arată 0).`;
+  return base + `ρcorp &lt; ρlichid: corpul urcă și <b>plutește la suprafață</b>, cu fracțiunea scufundată f = ${fmt(c[1])} / ${fmt(l[1])} = <b>${f2(s.f)}</b> (${Math.round(s.f * 100)}%). Atunci FA = G = ${f2(s.G)} N, iar firul nu mai e întins.`;
+}
+function render() {
+  lab.querySelectorAll('[data-c]').forEach(x => x.setAttribute('aria-pressed', +x.dataset.c === ci));
+  lab.querySelectorAll('[data-l]').forEach(x => x.setAttribute('aria-pressed', +x.dataset.l === li));
+  lab.querySelector('[data-in]').textContent = inn ? '⬆ scoate corpul' : '⬇ scufundă corpul';
+  lab.querySelector('[data-vol]').textContent = 'volum: ' + f2(V * 1000) + ' L';
+  const s = draw(false);
+  out.innerHTML = inn ? explain(s, C[ci], L[li]) : `În aer, dinamometrul arată greutatea: G = ρ · V · g = ${fmt(C[ci][1])} · ${fv(V)} · 10 = <b>${f2(s.G)} N</b>. Scufundă corpul și compară.`;
+}
+const Q = [[0, 0], [3, 0], [4, 2], [2, 0], [2, 3], [5, 0], [1, 1], [3, 3], [5, 1], [0, 3]];
+function ask() { const t = Q[wins % Q.length]; ci = t[0]; li = t[1]; V = 0.001; q = state(C[ci], L[li], V); draw(false); out.innerHTML = `<b>${wins + 1}.</b> Corp de <b>${C[ci][0]}</b> (ρ = ${fmt(C[ci][1])} kg/m³) lăsat liber în <b>${L[li][0]}</b> (ρ = ${fmt(L[li][1])} kg/m³). Ce se întâmplă?<div class="fb"></div>`; }
+lab.querySelectorAll('[data-a]').forEach(b => b.onclick = () => {
+  const fb = out.querySelector('.fb'); if (!fb || fb.dataset.done) return; fb.dataset.done = 1;
+  const ok = +b.dataset.a === q.k; draw(true);
+  fb.innerHTML = (ok ? '<span style="color:var(--good)">✔ Corect.</span> ' : '<span style="color:var(--bad)">✘ Nu.</span> ') + explain(q, C[ci], L[li]) + ' <button data-nx>Următorul</button>';
+  fb.querySelector('[data-nx]').onclick = () => { wins++; ask(); };
+});
+lab.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { ci = +b.dataset.c; render(); });
+lab.querySelectorAll('[data-l]').forEach(b => b.onclick = () => { li = +b.dataset.l; render(); });
+lab.querySelector('[data-in]').onclick = () => { inn = !inn; render(); };
+lab.querySelector('[data-vol]').onclick = () => { V = V === 0.001 ? 0.0005 : V === 0.0005 ? 0.002 : 0.001; render(); };
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; lab.querySelector('.p-ex').style.display = mode === 'ex' ? 'block' : 'none'; lab.querySelector('.p-pr').style.display = mode === 'pr' ? 'block' : 'none';
+  if (mode === 'pr') { wins = 0; ask(); } else { inn = false; render(); }
+}));
+render();
+}
+</script>
+
+
+<div class="mini" data-at="plutire"></div>
+
+
+<h2 id="aplicatii">Aplicații ale legii lui Arhimede</h2>
+<div class="cards"><div><b>Navele</b>plutesc cu FA = G. Ca să nu se răstoarne, <strong>metacentrul</strong> (punctul în care verticala forței arhimedice taie axa navei, când nava se înclină) trebuie să fie <strong>deasupra centrului de greutate</strong>. De aceea încărcătura grea se pune cât mai jos.</div><div><b>Linia de plutire</b>desenată pe carenă arată până unde poate fi încărcată nava. Un vapor gol e instabil, de aceea, fără marfă, ia <strong>balast</strong> (apă în rezervoare).</div><div><b>Submarinul</b>își umple rezervoarele cu apă ca să coboare și le golește cu aer comprimat ca să urce.</div><div><b>Baloanele</b>cu aer cald, zepelinele și baloanele meteorologice urcă atunci când forța arhimedică a aerului depășește greutatea lor totală.</div><div><b>Densimetrul</b>un tub de sticlă cu alice de plumb (sau mercur) jos și o tijă gradată sus. Se scufundă mai puțin în lichidele mai dense. Îl folosesc laboratoarele (lapte, vin, antigel).</div><div><b>Peștii osoși</b>își reglează volumul <strong>vezicii înotătoare</strong> cu gaze, ca să plutească la adâncimea dorită fără efort.</div></div>
+
+<figure><img src="../img/linia-plutire.webp" alt="Carena unui vapor, cu semnul liniei de plutire: un cerc tăiat de o linie și o scară cu trepte" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>Linia de plutire pe nava „Alexander Grin”. Foto: David Wright, CC BY-SA 2.0, prin <a href="https://commons.wikimedia.org/wiki/File:International_Load_Line_on_%22Alexander_Grin%22_-_geograph.org.uk_-_1759965.jpg">Wikimedia Commons</a>.</figcaption></figure>
+
+<div class="box"><h3>Pentru curioși: astronauții din piscină</h3><p>NASA își antrenează astronauții pentru ieșirile în spațiu în <strong>Neutral Buoyancy Laboratory</strong> din Houston, un bazin lung de <strong>62 m</strong>, lat de <strong>31 m</strong> și adânc de <strong>12 m</strong>, cu circa <strong>23 de milioane de litri</strong> de apă (manualul îl numește cea mai mare piscină interioară din lume; NASA spune că e „unul dintre cele mai mari bazine interioare din lume”). Costumele sunt echilibrate cu greutăți și plutitori astfel încât <strong>FA = G</strong>: astronautul nici nu urcă, nici nu coboară, ca în imponderabilitate. Atenție, nu e chiar imponderabilitate: greutatea există, doar e echilibrată, iar apa frânează mișcările.</p></div>
+
+<div class="box ro"><h3>Lacul Ursu de la Sovata</h3><p><strong>Lacul Ursu</strong> din <strong>Sovata</strong> (județul Mureș) s-a format în <strong>1875</strong>, când tavanul unui masiv de sare s-a prăbușit și golul s-a umplut cu apă. Apa lui este foarte sărată (în medie circa <strong>250 g de sare la litru</strong>), deci mult mai densă decât apa dulce. Forța arhimedică e mai mare, așa că <strong>plutești foarte ușor</strong>, aproape fără să dai din mâini. Lacul e celebru și pentru că straturile lui de apă sărată rețin căldura soarelui: la câțiva metri adâncime, apa poate depăși 40 °C vara.</p></div>
+
+<figure><img src="../img/lacul-ursu.webp" alt="Lacul Ursu, înconjurat de copaci, cu clădirile stațiunii pe mal" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>Lacul Ursu, Sovata. Foto: DimiTalen, CC0, prin <a href="https://commons.wikimedia.org/wiki/File:Lacul_Ursu_resort,_seen_through_foliage_from_across_the_lake,_Sovata,_2017.jpg">Wikimedia Commons</a>.</figcaption></figure>
+
+<div class="mini" data-at="aplicatii"></div>
+
+
+<h2 id="coroana">Coroana regelui Hieron</h2>
+<p>Povestea spune că regele <strong>Hieron al II-lea</strong> al Siracuzei a dat unui aurar aur pentru o coroană. Când a primit-o, a auzit zvonuri că aurarul a păstrat o parte din aur și a pus argint în loc. Coroana cântărea cât aurul dat, deci cântarul nu ajuta. Arhimede ar fi găsit soluția în baie, când a văzut cum urcă apa, și ar fi strigat „<strong>Evrika!</strong>” („Am găsit!”).</p>
+<p>Ideea: <strong>argintul e mai puțin dens decât aurul</strong> (cam 10 500 kg/m³ față de 19 300 kg/m³). O coroană cu argint, la aceeași masă, are un <strong>volum mai mare</strong> decât un lingou de aur pur, deci dezlocuiește <strong>mai multă apă</strong> și primește o <strong>forță arhimedică mai mare</strong>.</p>
+<div class="box sci"><h3>Așa s-a întâmplat?</h3><p>Povestea o cunoaștem de la arhitectul roman <strong>Vitruviu</strong>, care a scris-o cam <strong>două secole</strong> după moartea lui Arhimede. Istoricii o socotesc probabil o legendă. Metoda din poveste (măsori cât urcă apa) e corectă în principiu, dar diferența de nivel ar fi fost de mai puțin de <strong>o jumătate de milimetru</strong>, greu de văzut. În <strong>1586</strong>, tânărul <strong>Galileo Galilei</strong> a propus o metodă mai precisă, care folosește chiar legea lui Arhimede: atârni coroana și un lingou de aur pur, de aceeași masă, la capetele unei balanțe, în aer sunt în echilibru, apoi le scufunzi în apă. Dacă balanța se înclină spre aur, coroana are volum mai mare, deci conține un metal mai ușor.</p></div>
+
+<div class="mini" data-at="coroana"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Legea lui Arhimede</strong>: un corp scufundat într-un fluid este împins <strong>de jos în sus</strong> cu o forță egală cu <strong>greutatea fluidului dezlocuit</strong>.</li>
+<li><strong>FA = ρf · Vf · g</strong>; depinde de densitatea fluidului și de volumul dezlocuit, nu de masa corpului.</li>
+<li>Punctul de aplicație: <strong>centrul de presiune</strong> (centrul de greutate al fluidului dezlocuit).</li>
+<li><strong>Greutatea aparentă</strong>: Ga = G − FA (ce arată dinamometrul când corpul e în lichid).</li>
+<li>ρcorp &lt; ρfluid → urcă și plutește la suprafață (f = ρc / ρf); ρcorp = ρfluid → plutește în interior; ρcorp &gt; ρfluid → se scufundă.</li>
+<li><strong>Aplicații</strong>: nave (metacentru, linie de plutire, balast), submarin, baloane, densimetru, vezica înotătoare a peștilor.</li>
+</ol>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Corpurile grele se scufundă, cele ușoare plutesc.”</s> <strong>Contează densitatea (medie) față de a fluidului: un vapor de mii de tone plutește, un cui de câteva grame se scufundă.</strong></li>
+<li><s>„În apă, greutatea corpului scade.”</s> <strong>Greutatea rămâne aceeași; scade doar ce arată dinamometrul (greutatea aparentă), pentru că apare forța arhimedică.</strong></li>
+<li><s>„Forța arhimedică depinde de materialul corpului.”</s> <strong>Depinde doar de densitatea fluidului și de volumul dezlocuit: o bilă de fier și una de aluminiu de același volum primesc aceeași forță.</strong></li>
+<li><s>„Forța arhimedică există doar în apă.”</s> <strong>Există în orice fluid, deci și în aer: de aceea urcă baloanele.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u5.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 5).</p>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de fizică pentru clasa a VII-a, Capitolul V, lecția „Legea lui Arhimede. Aplicații” și „Pentru curioși. Despre fluide” (enunțul legii, cele trei cazuri, aplicațiile, problemele).</li>
+<li><a href="https://en.wikipedia.org/wiki/Archimedes%27_principle">Archimedes' principle</a> și <a href="https://en.wikipedia.org/wiki/Buoyancy">Buoyancy</a> (Wikipedia): legea, plutirea, densitatea medie, metacentrul.</li>
+<li><a href="https://math.nyu.edu/Archimedes/Crown/CrownIntro.html">The Golden Crown</a> și <a href="https://math.nyu.edu/Archimedes/Crown/bilancetta.html">Galileo, La Bilancetta</a> (Chris Rorres, New York University): povestea lui Vitruviu, calculul diferenței de nivel, metoda balanței propusă de Galilei în 1586.</li>
+<li><a href="https://en.wikipedia.org/wiki/Neutral_Buoyancy_Laboratory">Neutral Buoyancy Laboratory</a> (Wikipedia) și <a href="https://www.nasa.gov/johnson/neutral-buoyancy-laboratory/">pagina NASA</a>: dimensiunile bazinului (62 × 31 × 12 m, 23 000 m³).</li>
+<li><a href="https://financiarul.ro/actuale/cel-mai-mare-lac-sarat-helioterm/">Lacul Ursu din Sovata</a> (Financiarul): format în 1875, salinitate medie de circa 250 g/L, încălzirea apei în adâncime (heliotermie).</li>
+<li><a href="https://en.wikipedia.org/wiki/Iceberg">Iceberg</a> (Wikipedia): densitatea gheții (~917 kg/m³) și a apei de mare, partea de sub apă.</li>
+<li>Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>forță arhimedică</dt><dd>forța verticală, în sus, cu care un fluid împinge un corp scufundat: FA = ρf · Vf · g</dd>
+<dt>greutate aparentă</dt><dd>Ga = G − FA, indicația dinamometrului pentru corpul scufundat</dd>
+<dt>centru de presiune</dt><dd>centrul de greutate al fluidului dezlocuit, punctul de aplicație al forței arhimedice</dd>
+<dt>forță ascensională</dt><dd>F = FA − G, forța care urcă un corp mai puțin dens decât fluidul</dd>
+<dt>metacentru</dt><dd>punctul care trebuie să fie deasupra centrului de greutate ca o navă să revină după înclinare</dd>
+<dt>densimetru</dt><dd>instrument care plutește în lichid și arată densitatea lui</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de fizică</a> · <a href="../index.html">Învață altfel</a> · <a href="legea-pascal.html">Lecția anterioară: Legea lui Pascal</a> · <a href="statica-fluidelor.html">Recapitularea unității: Statica fluidelor</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+</body>
+</html>

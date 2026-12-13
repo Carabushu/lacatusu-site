@@ -1,0 +1,179 @@
+slug: legea-arhimede
+titlu: "Legea lui Arhimede. Aplicații"
+eticheta: "Fizică · Unitatea 5 · Lecția 4 din 4"
+intrebare: "Cum plutește un vapor de oțel de mii de tone, când un cui se duce la fund?"
+intro: "Apa împinge în sus orice corp scufundat în ea. Afli **legea lui Arhimede** (**FA = ρf · Vf · g**), de ce un corp **plutește**, **se scufundă** sau stă **între două ape**, și cum folosesc această forță vapoarele, submarinele, baloanele, densimetrul și peștii."
+durata: cam 35 de minute
+descriere: "Legea lui Arhimede pentru clasa a VII-a: forța arhimedică, greutatea aparentă, FA = ρf · Vf · g, centrul de presiune, plutirea (FA > G, FA = G, FA < G), fracțiunea scufundată, nave, metacentru, linia de plutire, submarin, baloane, densimetru, coroana lui Hieron."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un vapor care plutește pe apă, cu săgeata forței arhimedice în sus și a greutății în jos">
+  <rect x="20" y="200" width="360" height="150" rx="8" fill="#fff" opacity=".3"/>
+  <path d="M90 170 H310 L280 240 H120Z" fill="#fff"/><rect x="170" y="120" width="70" height="50" fill="#fff"/><rect x="190" y="95" width="18" height="25" fill="#fff"/>
+  <path d="M20 200 H380" stroke="#fff" stroke-width="3" stroke-dasharray="10 6"/>
+  <path d="M200 225 V310" stroke="#e9c46a" stroke-width="6"/><path d="M188 300 L200 322 L212 300Z" fill="#e9c46a"/>
+  <path d="M230 225 V150" stroke="#2a9d8f" stroke-width="6"/><path d="M218 160 L230 138 L242 160Z" fill="#2a9d8f"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700"><text x="250" y="160" font-size="22">FA</text><text x="150" y="320" font-size="22">G</text><text x="200" y="385" font-size="26" text-anchor="middle">FA = ρf · Vf · g</text></g>
+  </svg>
+ghiceste:
+  intrebare: "Atârni o bilă de fier de un dinamometru, care arată 10 N. Apoi scufunzi bila, tot atârnată, într-un pahar cu apă. Ce arată dinamometrul?"
+  variante: "a) Tot 10 N · b) Mai puțin de 10 N · c) Mai mult de 10 N"
+  raspuns: |
+    **b)** Apa împinge bila în sus cu o forță numită **forță arhimedică**, așa că dinamometrul trebuie să țină mai puțin. Greutatea bilei nu s-a schimbat (Pământul o atrage la fel), dar bila pare mai ușoară: dinamometrul arată **greutatea aparentă**, Ga = G − FA.
+sectiuni:
+- id: forta
+  titlu: "Lichidul împinge în sus"
+  toc: Forța
+  md: |
+    Un vapor greu plutește, un balon cu heliu urcă în aer, o minge de ping-pong lăsată sub apă țâșnește la suprafață. Fluidele împing corpurile din ele **de jos în sus**.
+
+    Experimentul din manual: atârni un corp metalic de un **dinamometru** și notezi indicația (greutatea G). Apoi îl scufunzi în apă. Dinamometrul arată mai puțin. Ce observi dacă repeți:
+
+    :::cards
+    **Corp mai voluminos** scăderea e mai mare: forța depinde de **volumul scufundat**.
+    **Alt lichid** (apă sărată, alcool) scăderea se schimbă: forța depinde de **densitatea lichidului**.
+    **Corp mai greu, dar la fel de mare** scăderea e aceeași: forța **nu** depinde de masa corpului.
+    :::
+
+    :::box Greutatea aparentă
+    **Ga = G − FA**: ce arată dinamometrul când corpul e scufundat. Diferența dintre greutatea în aer și greutatea aparentă este **forța arhimedică**.
+    :::
+
+    De unde vine forța? Pe fața de jos a corpului, aflată mai adânc, presiunea hidrostatică e **mai mare** decât pe fața de sus. Forțele laterale se anulează, dar cea de jos o învinge pe cea de sus: rezultanta e îndreptată **în sus**.
+
+    [[mini]]
+- id: legea
+  titlu: "Legea lui Arhimede"
+  toc: Legea
+  md: |
+    Fenomenul a fost studiat de **Arhimede** din Siracuza, în **secolul al III-lea î.Hr.**
+
+    :::box Legea lui Arhimede
+    Un corp scufundat într-un fluid aflat în echilibru este împins **de jos în sus** cu o forță **verticală**, egală cu **greutatea fluidului dezlocuit** de corp.
+    :::
+
+    :::cards
+    **Formula** **FA = Gf = ρf · Vf · g**, unde ρf = densitatea fluidului, Vf = volumul de fluid dezlocuit (volumul părții scufundate a corpului).
+    **Punctul de aplicație** în **centrul de greutate al fluidului dezlocuit**, numit **centru de presiune**.
+    **Depinde de** natura fluidului (prin ρf) și de volumul dezlocuit (Vf). Nu depinde de masa sau de materialul corpului.
+    :::
+
+    De ce e adevărată? Gândește-te la o bucată de apă, de forma corpului, în mijlocul unui lac. Ea stă în echilibru, deci apa din jur o împinge în sus exact cu greutatea ei. Dacă pui un corp în locul ei, apa din jur îl împinge **la fel**.
+
+    :::box Exemplu rezolvat
+    Un cub de piatră cu latura de **10 cm** este scufundat complet în apă (ρ = 1 000 kg/m³, g = 10 N/kg). Volumul lui este V = 0,1 · 0,1 · 0,1 = **0,001 m³** (1 litru).
+
+    FA = ρ · V · g = 1 000 · 0,001 · 10 = **10 N**. Dacă piatra cântărește în aer 25 N, sub apă dinamometrul arată Ga = 25 − 10 = **15 N**.
+    :::
+
+    [[mini]]
+- id: plutire
+  titlu: "Plutește sau se scufundă?"
+  toc: Plutirea
+  md: |
+    Asupra unui corp scufundat complet acționează în jos greutatea **G**, în sus forța arhimedică **FA**. Pentru un corp omogen, totul se reduce la comparația densităților:
+
+    | Situația | Densitățile | Ce se întâmplă |
+    |---|---|---|
+    | **FA > G** | ρcorp < ρfluid | corpul **urcă** (forța ascensională F = FA − G), apoi **plutește la suprafață**, parțial scufundat |
+    | **FA = G** | ρcorp = ρfluid | corpul **plutește în interiorul fluidului**, în orice punct („între două ape”) |
+    | **FA < G** | ρcorp > ρfluid | corpul **se scufundă**; în fluid are greutatea aparentă Ga = G − FA |
+
+    Când plutește la suprafață, corpul se scufundă exact cât să dezlocuiască un fluid cu greutatea lui (**FA = G**). Fracțiunea scufundată este **f = ρcorp / ρfluid**.
+
+    :::box Exemplu rezolvat: lemnul care plutește
+    Un cub de lemn cu ρ = **800 kg/m³** plutește pe apă. Fracțiunea scufundată: f = 800 / 1 000 = **0,8**, adică 80% din cub e sub apă și 20% deasupra.
+
+    Un aisberg (gheață, cam 917 kg/m³) în apa mării (cam 1 025 kg/m³): f = 917 / 1 025 ≈ 0,9. De aici expresia „doar vârful aisbergului”: aproape 90% din el e ascuns sub apă.
+    :::
+
+    Un corp **gol pe dinăuntru** plutește chiar dacă materialul lui e dens: contează densitatea medie (masa totală împărțită la volumul total). Așa plutește vaporul de oțel: carena lui dezlocuiește un volum uriaș de apă, iar înăuntru e mult aer.
+
+    [[lab dinamometru]]
+
+    [[mini]]
+- id: aplicatii
+  titlu: "Aplicații ale legii lui Arhimede"
+  toc: Aplicații
+  md: |
+    :::cards
+    **Navele** plutesc cu FA = G. Ca să nu se răstoarne, **metacentrul** (punctul în care verticala forței arhimedice taie axa navei, când nava se înclină) trebuie să fie **deasupra centrului de greutate**. De aceea încărcătura grea se pune cât mai jos.
+    **Linia de plutire** desenată pe carenă arată până unde poate fi încărcată nava. Un vapor gol e instabil, de aceea, fără marfă, ia **balast** (apă în rezervoare).
+    **Submarinul** își umple rezervoarele cu apă ca să coboare și le golește cu aer comprimat ca să urce.
+    **Baloanele** cu aer cald, zepelinele și baloanele meteorologice urcă atunci când forța arhimedică a aerului depășește greutatea lor totală.
+    **Densimetrul** un tub de sticlă cu alice de plumb (sau mercur) jos și o tijă gradată sus. Se scufundă mai puțin în lichidele mai dense. Îl folosesc laboratoarele (lapte, vin, antigel).
+    **Peștii osoși** își reglează volumul **vezicii înotătoare** cu gaze, ca să plutească la adâncimea dorită fără efort.
+    :::
+
+    [[fig linia-plutire.webp | Carena unui vapor, cu semnul liniei de plutire: un cerc tăiat de o linie și o scară cu trepte | Linia de plutire pe nava „Alexander Grin”. Foto: David Wright, CC BY-SA 2.0, prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:International_Load_Line_on_%22Alexander_Grin%22_-_geograph.org.uk_-_1759965.jpg).]]
+
+    :::box Pentru curioși: astronauții din piscină
+    NASA își antrenează astronauții pentru ieșirile în spațiu în **Neutral Buoyancy Laboratory** din Houston, un bazin lung de **62 m**, lat de **31 m** și adânc de **12 m**, cu circa **23 de milioane de litri** de apă (manualul îl numește cea mai mare piscină interioară din lume; NASA spune că e „unul dintre cele mai mari bazine interioare din lume”). Costumele sunt echilibrate cu greutăți și plutitori astfel încât **FA = G**: astronautul nici nu urcă, nici nu coboară, ca în imponderabilitate. Atenție, nu e chiar imponderabilitate: greutatea există, doar e echilibrată, iar apa frânează mișcările.
+    :::
+
+    :::ro Lacul Ursu de la Sovata
+    **Lacul Ursu** din **Sovata** (județul Mureș) s-a format în **1875**, când tavanul unui masiv de sare s-a prăbușit și golul s-a umplut cu apă. Apa lui este foarte sărată (în medie circa **250 g de sare la litru**), deci mult mai densă decât apa dulce. Forța arhimedică e mai mare, așa că **plutești foarte ușor**, aproape fără să dai din mâini. Lacul e celebru și pentru că straturile lui de apă sărată rețin căldura soarelui: la câțiva metri adâncime, apa poate depăși 40 °C vara.
+    :::
+
+    [[fig lacul-ursu.webp | Lacul Ursu, înconjurat de copaci, cu clădirile stațiunii pe mal | Lacul Ursu, Sovata. Foto: DimiTalen, CC0, prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lacul_Ursu_resort,_seen_through_foliage_from_across_the_lake,_Sovata,_2017.jpg).]]
+
+    [[mini]]
+- id: coroana
+  titlu: "Coroana regelui Hieron"
+  toc: Coroana
+  md: |
+    Povestea spune că regele **Hieron al II-lea** al Siracuzei a dat unui aurar aur pentru o coroană. Când a primit-o, a auzit zvonuri că aurarul a păstrat o parte din aur și a pus argint în loc. Coroana cântărea cât aurul dat, deci cântarul nu ajuta. Arhimede ar fi găsit soluția în baie, când a văzut cum urcă apa, și ar fi strigat „**Evrika!**” („Am găsit!”).
+
+    Ideea: **argintul e mai puțin dens decât aurul** (cam 10 500 kg/m³ față de 19 300 kg/m³). O coroană cu argint, la aceeași masă, are un **volum mai mare** decât un lingou de aur pur, deci dezlocuiește **mai multă apă** și primește o **forță arhimedică mai mare**.
+
+    :::sci Așa s-a întâmplat?
+    Povestea o cunoaștem de la arhitectul roman **Vitruviu**, care a scris-o cam **două secole** după moartea lui Arhimede. Istoricii o socotesc probabil o legendă. Metoda din poveste (măsori cât urcă apa) e corectă în principiu, dar diferența de nivel ar fi fost de mai puțin de **o jumătate de milimetru**, greu de văzut. În **1586**, tânărul **Galileo Galilei** a propus o metodă mai precisă, care folosește chiar legea lui Arhimede: atârni coroana și un lingou de aur pur, de aceeași masă, la capetele unei balanțe, în aer sunt în echilibru, apoi le scufunzi în apă. Dacă balanța se înclină spre aur, coroana are volum mai mare, deci conține un metal mai ușor.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Legea lui Arhimede**: un corp scufundat într-un fluid este împins **de jos în sus** cu o forță egală cu **greutatea fluidului dezlocuit**."
+- "**FA = ρf · Vf · g**; depinde de densitatea fluidului și de volumul dezlocuit, nu de masa corpului."
+- "Punctul de aplicație: **centrul de presiune** (centrul de greutate al fluidului dezlocuit)."
+- "**Greutatea aparentă**: Ga = G − FA (ce arată dinamometrul când corpul e în lichid)."
+- "ρcorp < ρfluid → urcă și plutește la suprafață (f = ρc / ρf); ρcorp = ρfluid → plutește în interior; ρcorp > ρfluid → se scufundă."
+- "**Aplicații**: nave (metacentru, linie de plutire, balast), submarin, baloane, densimetru, vezica înotătoare a peștilor."
+greseli:
+- ["Corpurile grele se scufundă, cele ușoare plutesc.", "Contează densitatea (medie) față de a fluidului: un vapor de mii de tone plutește, un cui de câteva grame se scufundă."]
+- ["În apă, greutatea corpului scade.", "Greutatea rămâne aceeași; scade doar ce arată dinamometrul (greutatea aparentă), pentru că apare forța arhimedică."]
+- ["Forța arhimedică depinde de materialul corpului.", "Depinde doar de densitatea fluidului și de volumul dezlocuit: o bilă de fier și una de aluminiu de același volum primesc aceeași forță."]
+- ["Forța arhimedică există doar în apă.", "Există în orice fluid, deci și în aer: de aceea urcă baloanele."]
+glosar:
+- [forță arhimedică, "forța verticală, în sus, cu care un fluid împinge un corp scufundat: FA = ρf · Vf · g"]
+- [greutate aparentă, "Ga = G − FA, indicația dinamometrului pentru corpul scufundat"]
+- [centru de presiune, "centrul de greutate al fluidului dezlocuit, punctul de aplicație al forței arhimedice"]
+- [forță ascensională, "F = FA − G, forța care urcă un corp mai puțin dens decât fluidul"]
+- [metacentru, "punctul care trebuie să fie deasupra centrului de greutate ca o navă să revină după înclinare"]
+- [densimetru, "instrument care plutește în lichid și arată densitatea lui"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul V, lecția „Legea lui Arhimede. Aplicații” și „Pentru curioși. Despre fluide” (enunțul legii, cele trei cazuri, aplicațiile, problemele)."
+- "[Archimedes' principle](https://en.wikipedia.org/wiki/Archimedes%27_principle) și [Buoyancy](https://en.wikipedia.org/wiki/Buoyancy) (Wikipedia): legea, plutirea, densitatea medie, metacentrul."
+- "[The Golden Crown](https://math.nyu.edu/Archimedes/Crown/CrownIntro.html) și [Galileo, La Bilancetta](https://math.nyu.edu/Archimedes/Crown/bilancetta.html) (Chris Rorres, New York University): povestea lui Vitruviu, calculul diferenței de nivel, metoda balanței propusă de Galilei în 1586."
+- "[Neutral Buoyancy Laboratory](https://en.wikipedia.org/wiki/Neutral_Buoyancy_Laboratory) (Wikipedia) și [pagina NASA](https://www.nasa.gov/johnson/neutral-buoyancy-laboratory/): dimensiunile bazinului (62 × 31 × 12 m, 23 000 m³)."
+- "[Lacul Ursu din Sovata](https://financiarul.ro/actuale/cel-mai-mare-lac-sarat-helioterm/) (Financiarul): format în 1875, salinitate medie de circa 250 g/L, încălzirea apei în adâncime (heliotermie)."
+- "[Iceberg](https://en.wikipedia.org/wiki/Iceberg) (Wikipedia): densitatea gheții (~917 kg/m³) și a apei de mare, partea de sub apă."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [legea-pascal.html, "Lecția anterioară: Legea lui Pascal"]
+- [statica-fluidelor.html, "Recapitularea unității: Statica fluidelor"]
+intrebari:
+- {id: "fb-m1", at: forta, sec: forta, t: num, q: "Un corp cântărește în aer 12 N. Scufundat în apă, dinamometrul arată 8 N. Cât este forța arhimedică, în newtoni?", a: 4, e: "FA = G − Ga = 12 − 8 = 4 N."}
+- {id: "fb-m2", at: forta, sec: forta, t: tf, q: "Când un corp e scufundat în apă, greutatea lui scade.", a: false, e: "Greutatea rămâne aceeași; scade indicația dinamometrului, adică greutatea aparentă."}
+- {id: "fb-m3", at: legea, sec: legea, t: num, q: "Un corp cu volumul de 0,002 m³ este scufundat complet în apă (ρ = 1 000 kg/m³, g = 10 N/kg). Cât este forța arhimedică, în newtoni?", a: 20, e: "FA = ρ · V · g = 1 000 · 0,002 · 10 = 20 N."}
+- {id: "fb-m4", at: legea, sec: legea, t: mcq, q: "Forța arhimedică depinde de:", o: ["masa corpului", "materialul corpului", "densitatea fluidului și volumul dezlocuit", "adâncimea la care se află corpul complet scufundat"], a: 2, e: "FA = ρf · Vf · g."}
+- {id: "fb-m5", at: plutire, sec: plutire, t: mcq, q: "Un corp cu densitatea mai mică decât a apei, lăsat liber sub apă:", o: ["se scufundă", "rămâne pe loc", "urcă și plutește la suprafață", "se dizolvă"], a: 2, e: "FA > G: forța ascensională îl ridică până plutește, parțial scufundat."}
+- {id: "fb-m6", at: plutire, sec: plutire, t: num, q: "Un corp omogen plutește pe apă (1 000 kg/m³) cu jumătate din volum scufundat. Care este densitatea lui, în kg/m³?", a: 500, e: "f = ρc / ρa → ρc = 0,5 · 1 000 = 500 kg/m³."}
+- {id: "fb-m7", at: aplicatii, sec: aplicatii, t: tf, q: "Ca să coboare, submarinul își umple rezervoarele cu apă.", a: true, e: "Greutatea crește peste forța arhimedică; ca să urce, golește rezervoarele cu aer comprimat."}
+- {id: "fb-m8", at: coroana, sec: coroana, t: mcq, q: "O coroană din aur amestecat cu argint, cu aceeași masă ca un lingou de aur pur, scufundată în apă primește o forță arhimedică:", o: ["mai mică", "egală", "mai mare", "nulă"], a: 2, e: "Argintul e mai puțin dens, deci coroana are volum mai mare și dezlocuiește mai multă apă."}
+- {id: "fb-1", at: final, sec: legea, t: mcq, q: "Forța arhimedică este egală cu:", o: ["greutatea corpului", "greutatea fluidului dezlocuit de corp", "masa fluidului dezlocuit", "volumul corpului"], a: 1, e: "Enunțul legii: greutatea fluidului dezlocuit."}
+- {id: "fb-2", at: final, sec: plutire, t: match, q: "Potrivește situația cu ce se întâmplă cu corpul lăsat liber în lichid.", pairs: [["ρcorp < ρlichid", "urcă și plutește la suprafață"], ["ρcorp = ρlichid", "plutește în interiorul lichidului"], ["ρcorp > ρlichid", "se scufundă"]], e: "Comparația densităților decide."}
+- {id: "fb-3", at: final, sec: legea, t: num, q: "Un cub de lemn cu latura de 10 cm este ținut complet sub apă (ρ = 1 000 kg/m³, g = 10 N/kg). Cât este forța arhimedică, în newtoni?", a: 10, e: "V = 0,001 m³; FA = 1 000 · 0,001 · 10 = 10 N."}
+- {id: "fb-4", at: final, sec: plutire, t: num, q: "Același cub de lemn (latura 10 cm) are densitatea de 800 kg/m³. Cu ce forță, în newtoni, trebuie apăsat ca să stea complet sub apă? (g = 10 N/kg)", a: 2, e: "G = 800 · 0,001 · 10 = 8 N; FA = 10 N; F = FA − G = 2 N."}
+- {id: "fb-5", at: final, sec: aplicatii, t: tf, q: "Un balon umflat cu hidrogen urcă în aer pentru că forța arhimedică este mai mică decât greutatea lui.", a: false, e: "Urcă pentru că forța arhimedică este mai mare decât greutatea totală a balonului și a hidrogenului."}
+- {id: "fb-6", at: final, sec: aplicatii, t: mcq, q: "Densimetrul se scufundă cel mai puțin în:", o: ["alcool", "apă", "apă foarte sărată", "ulei"], a: 2, e: "Cu cât lichidul e mai dens, cu atât ajunge un volum scufundat mai mic pentru FA = G."}
+- {id: "fb-7", at: final, sec: legea, t: tf, q: "Punctul de aplicație al forței arhimedice se află în centrul de greutate al fluidului dezlocuit, numit centru de presiune.", a: true, e: "Nu în centrul corpului, ci în centrul volumului scufundat."}
+- {id: "fb-8", at: final, sec: forta, t: num, q: "O piatră de 3 kg are volumul de 0,001 m³. Cât arată dinamometrul de care atârnă când e scufundată complet în apă, în newtoni? (ρ = 1 000 kg/m³, g = 10 N/kg)", a: 20, e: "G = 30 N; FA = 1 000 · 0,001 · 10 = 10 N; Ga = 30 − 10 = 20 N."}
