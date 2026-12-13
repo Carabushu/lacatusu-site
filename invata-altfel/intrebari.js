@@ -5641,6 +5641,1233 @@ window.BANK = {
    }
   ]
  },
+ "centrul-greutate": {
+  "title": "Centrul de greutate",
+  "subject": "Fizică",
+  "url": "fizica-7/centrul-greutate.html",
+  "q": [
+   {
+    "id": "fg-m1",
+    "at": "definitie",
+    "sec": "definitie",
+    "t": "mcq",
+    "q": "Centrul de greutate este:",
+    "o": [
+     "punctul cel mai de jos al corpului",
+     "punctul de aplicație al greutății corpului",
+     "mijlocul suprafeței de sprijin",
+     "punctul în care corpul e cel mai greu"
+    ],
+    "a": 1,
+    "e": "Definiția din manual: punctul de aplicație al greutății."
+   },
+   {
+    "id": "fg-m2",
+    "at": "pozitie",
+    "sec": "pozitie",
+    "t": "mcq",
+    "q": "Centrul de greutate al unei plăci triunghiulare omogene se află la intersecția:",
+    "o": [
+     "bisectoarelor",
+     "înălțimilor",
+     "medianelor",
+     "mediatoarelor"
+    ],
+    "a": 2,
+    "e": "La intersecția medianelor."
+   },
+   {
+    "id": "fg-m3",
+    "at": "pozitie",
+    "sec": "pozitie",
+    "t": "tf",
+    "q": "Centrul de greutate al unui inel omogen se află în afara materialului inelului.",
+    "a": true,
+    "e": "Este în centrul inelului, unde nu e material."
+   },
+   {
+    "id": "fg-m4",
+    "at": "suspendat",
+    "sec": "suspendat",
+    "t": "tf",
+    "q": "Un corp suspendat este în echilibru stabil când centrul său de greutate se află sub punctul de susținere.",
+    "a": true,
+    "e": "Dacă îl deviezi, greutatea îl readuce în poziția inițială."
+   },
+   {
+    "id": "fg-m5",
+    "at": "sprijin",
+    "sec": "sprijin",
+    "t": "mcq",
+    "q": "Un corp așezat pe o suprafață este în echilibru dacă:",
+    "o": [
+     "centrul de greutate e cât mai sus",
+     "verticala prin centrul de greutate cade în interiorul suprafeței de sprijin",
+     "baza este rotundă",
+     "masa este mică"
+    ],
+    "a": 1,
+    "e": "Dacă verticala iese din suprafața de sprijin, corpul se răstoarnă."
+   },
+   {
+    "id": "fg-m6",
+    "at": "sistem",
+    "sec": "sistem",
+    "t": "num",
+    "q": "Două corpuri de câte 2 kg sunt prinse la capetele unei bare ușoare lungi de 40 cm. La câți cm de un capăt este centrul de greutate al sistemului?",
+    "a": 20,
+    "e": "Corpurile sunt egale, deci centrul de greutate e la mijloc: 20 cm."
+   },
+   {
+    "id": "fg-1",
+    "at": "final",
+    "sec": "suspendat",
+    "t": "mcq",
+    "q": "Un corp suspendat este în echilibru atunci când verticala dusă prin punctul de suspensie:",
+    "o": [
+     "este orizontală",
+     "trece prin centrul de greutate",
+     "trece prin cel mai jos punct al corpului",
+     "nu atinge corpul"
+    ],
+    "a": 1,
+    "e": "Abia atunci greutatea nu mai are moment față de punctul de suspensie."
+   },
+   {
+    "id": "fg-2",
+    "at": "final",
+    "sec": "sprijin",
+    "t": "tf",
+    "q": "Un dulap înalt și îngust se răstoarnă mai greu decât o ladă scundă și lată de aceeași masă.",
+    "a": false,
+    "e": "Invers: dulapul înalt are centrul de greutate sus și baza mică; verticala lui iese mai repede din suprafața de sprijin."
+   },
+   {
+    "id": "fg-3",
+    "at": "final",
+    "sec": "sprijin",
+    "t": "tf",
+    "q": "Într-un autobuz care merge, ești mai stabil dacă îți depărtezi picioarele.",
+    "a": true,
+    "e": "Mărești suprafața de sprijin, iar verticala prin centrul de greutate rămâne mai ușor în interiorul ei."
+   },
+   {
+    "id": "fg-4",
+    "at": "final",
+    "sec": "definitie",
+    "t": "tf",
+    "q": "Un creion de 10 cm folosit până la 5 cm își schimbă poziția centrului de greutate.",
+    "a": true,
+    "e": "Creionul e omogen, deci C e la mijloc. La început era la 5 cm de capătul nefolosit; după ce creionul a ajuns la 5 cm, C e la 2,5 cm de același capăt. S-a mutat cu 2,5 cm."
+   },
+   {
+    "id": "fg-5",
+    "at": "final",
+    "sec": "sistem",
+    "t": "num",
+    "q": "Două sfere lipite se ating într-un punct: una de 2 kg cu raza de 10 cm și una de 3 kg cu raza de 20 cm. La câți centimetri de punctul de contact se află centrul de greutate al sistemului?",
+    "a": 8,
+    "e": "Centrele sunt la 10 cm și la 20 cm de punctul de contact, în părți opuse. x = (3 · 20 − 2 · 10) / (2 + 3) = 40 / 5 = 8 cm, spre sfera mai grea."
+   },
+   {
+    "id": "fg-6",
+    "at": "final",
+    "sec": "pozitie",
+    "t": "match",
+    "q": "Potrivește corpul omogen cu poziția centrului de greutate.",
+    "pairs": [
+     [
+      "sfera",
+      "centrul sferei"
+     ],
+     [
+      "placa dreptunghiulară",
+      "intersecția diagonalelor"
+     ],
+     [
+      "placa triunghiulară",
+      "intersecția medianelor"
+     ],
+     [
+      "inelul",
+      "centrul inelului, în afara materialului"
+     ]
+    ],
+    "e": "La corpurile omogene și simetrice, centrul de greutate este centrul de simetrie."
+   },
+   {
+    "id": "fg-7",
+    "at": "final",
+    "sec": "suspendat",
+    "t": "mcq",
+    "q": "Cum afli centrul de greutate al unei bucăți de carton cu formă neregulată?",
+    "o": [
+     "o cântărești de două ori",
+     "o suspenzi din două puncte și trasezi de fiecare dată linia firului cu plumb; C e la intersecție",
+     "măsori diagonalele",
+     "o tai în două bucăți egale"
+    ],
+    "a": 1,
+    "e": "Firul cu plumb arată verticala, care trece de fiecare dată prin centrul de greutate."
+   }
+  ]
+ },
+ "echilibru-energie": {
+  "title": "Echilibrul corpurilor și energia potențială",
+  "subject": "Fizică",
+  "url": "fizica-7/echilibru-energie.html",
+  "q": [
+   {
+    "id": "fe-m1",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Dacă la mici deviații față de poziția de echilibru un corp nu mai revine în poziția inițială, el este în echilibru:",
+    "o": [
+     "stabil",
+     "instabil",
+     "indiferent",
+     "permanent"
+    ],
+    "a": 1,
+    "e": "Exemplu: creionul pus pe vârf."
+   },
+   {
+    "id": "fe-m2",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "O lustră atârnată de tavan este în echilibru stabil.",
+    "a": true,
+    "e": "Centrul ei de greutate este sub punctul de prindere; dacă o împingi, revine."
+   },
+   {
+    "id": "fe-m3",
+    "at": "energie",
+    "sec": "energie",
+    "t": "mcq",
+    "q": "Dacă energia potențială gravitațională a sistemului corp-Pământ este minimă, corpul este în echilibru:",
+    "o": [
+     "permanent",
+     "indiferent",
+     "instabil",
+     "stabil"
+    ],
+    "a": 3,
+    "e": "Echilibrul stabil corespunde energiei potențiale minime."
+   },
+   {
+    "id": "fe-m4",
+    "at": "energie",
+    "sec": "energie",
+    "t": "tf",
+    "q": "În echilibrul indiferent, energia potențială gravitațională rămâne aceeași oricum ai muta corpul.",
+    "a": true,
+    "e": "Centrul de greutate rămâne la aceeași înălțime."
+   },
+   {
+    "id": "fe-m5",
+    "at": "exemple",
+    "sec": "exemple",
+    "t": "mcq",
+    "q": "De ce stau în echilibru stabil furculițele prinse de o scobitoare pe marginea paharului?",
+    "o": [
+     "pentru că sunt ușoare",
+     "pentru că centrul lor de greutate ajunge sub punctul de sprijin",
+     "pentru că paharul le atrage",
+     "pentru că scobitoarea e lipicioasă"
+    ],
+    "a": 1,
+    "e": "Mânerele grele coboară centrul de greutate sub vârful scobitorii."
+   },
+   {
+    "id": "fe-1",
+    "at": "final",
+    "sec": "energie",
+    "t": "mcq",
+    "q": "Corpurile au tendința de a reveni de la sine în poziția în care energia potențială a sistemului corp-Pământ este:",
+    "o": [
+     "oarecare",
+     "nedeterminată",
+     "minimă",
+     "maximă"
+    ],
+    "a": 2,
+    "e": "Poziția cu energie potențială minimă este echilibrul stabil."
+   },
+   {
+    "id": "fe-2",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "match",
+    "q": "Potrivește exemplul cu tipul de echilibru.",
+    "pairs": [
+     [
+      "tabloul atârnat de un cui",
+      "stabil"
+     ],
+     [
+      "creionul pus pe vârf",
+      "instabil"
+     ],
+     [
+      "bila pe o masă orizontală",
+      "indiferent"
+     ]
+    ],
+    "e": "Tabloul revine, creionul cade, bila rămâne oriunde."
+   },
+   {
+    "id": "fe-3",
+    "at": "final",
+    "sec": "energie",
+    "t": "mcq",
+    "q": "În ce tip de echilibru energia potențială gravitațională este maximă?",
+    "o": [
+     "stabil",
+     "instabil",
+     "indiferent",
+     "în niciunul"
+    ],
+    "a": 1,
+    "e": "În echilibrul instabil centrul de greutate e cel mai sus."
+   },
+   {
+    "id": "fe-4",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "Gimnasta care stă în echilibru pe paralele este în echilibru stabil.",
+    "a": false,
+    "e": "Este un exemplu de echilibru instabil din manual: orice abatere trebuie corectată de gimnastă, altfel cade."
+   },
+   {
+    "id": "fe-5",
+    "at": "final",
+    "sec": "energie",
+    "t": "mcq",
+    "q": "Poziția stabilă a pendulului unui ceas este:",
+    "o": [
+     "vertical, cu greutatea jos",
+     "vertical, cu greutatea sus",
+     "orizontală",
+     "oricare"
+    ],
+    "a": 0,
+    "e": "Jos, energia potențială este minimă."
+   },
+   {
+    "id": "fe-6",
+    "at": "final",
+    "sec": "energie",
+    "t": "tf",
+    "q": "Când un clopot atârnat este balansat, centrul lui de greutate urcă puțin, iar energia lui potențială crește.",
+    "a": true,
+    "e": "De aceea clopotul revine spre poziția cea mai joasă, cea de energie minimă."
+   },
+   {
+    "id": "fe-7",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Ce se întâmplă cu o bilă așezată pe vârful unei cupole (un castron întors) dacă o atingi ușor?",
+    "o": [
+     "revine în vârf",
+     "se rostogolește și nu mai revine",
+     "rămâne în noua poziție",
+     "se ridică"
+    ],
+    "a": 1,
+    "e": "Echilibru instabil: energia potențială era maximă, iar bila coboară spre energie mai mică."
+   }
+  ]
+ },
+ "echilibrul-corpurilor": {
+  "title": "Recapitulare: Echilibrul corpurilor",
+  "subject": "Fizică",
+  "url": "fizica-7/echilibrul-corpurilor.html",
+  "q": [
+   {
+    "id": "fx-m1",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește noțiunea cu relația ei.",
+    "pairs": [
+     [
+      "echilibru de translație",
+      "R = 0"
+     ],
+     [
+      "momentul forței",
+      "M = F · b"
+     ],
+     [
+      "legea pârghiilor",
+      "Fa · bF = R · bR"
+     ],
+     [
+      "scripete mobil ideal",
+      "Fa = R / 2"
+     ]
+    ],
+    "e": "Acestea sunt relațiile principale ale unității."
+   },
+   {
+    "id": "fx-m2",
+    "at": "test",
+    "sec": "test",
+    "t": "num",
+    "q": "O ladă de 80 kg este ridicată uniform cu un scripete fix cu randamentul de 80% (g = 10 N/kg). Cu ce forță se trage, în newtoni?",
+    "a": 1000,
+    "e": "η = R / Fa → Fa = 800 / 0,8 = 1 000 N."
+   },
+   {
+    "id": "fx-m3",
+    "at": "teste",
+    "sec": "teste",
+    "t": "tf",
+    "q": "Testele recapitulative ale unității dau 1 punct din oficiu, ca la școală.",
+    "a": true,
+    "e": "9 puncte pentru întrebări și 1 punct din oficiu."
+   },
+   {
+    "id": "fx-1",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Un corp care se poate roti în jurul unui ax este în echilibru dacă:",
+    "o": [
+     "R = 0",
+     "M = 0",
+     "R = 0 și M = 0",
+     "v = 0"
+    ],
+    "a": 2,
+    "e": "Trebuie îndeplinite ambele condiții."
+   },
+   {
+    "id": "fx-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Penseta, roaba și foarfeca sunt, în ordine, pârghii de genul:",
+    "o": [
+     "I, II, III",
+     "III, II, I",
+     "II, III, I",
+     "III, I, II"
+    ],
+    "a": 1,
+    "e": "Penseta: forța activă la mijloc (III); roaba: rezistența la mijloc (II); foarfeca: sprijinul la mijloc (I)."
+   },
+   {
+    "id": "fx-3",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "O forță de 40 N acționează perpendicular pe o ușă, la 0,8 m de balamale. Cât este momentul forței, în N · m?",
+    "a": 32,
+    "e": "M = F · b = 40 · 0,8 = 32 N · m."
+   },
+   {
+    "id": "fx-4",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "La un scripete mobil ideal, deplasarea forței active este de două ori mai mare decât deplasarea forței rezistente.",
+    "a": true,
+    "e": "da = 2 · dr."
+   },
+   {
+    "id": "fx-5",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Un corp suspendat este în echilibru stabil când centrul său de greutate este:",
+    "o": [
+     "deasupra punctului de suspensie",
+     "sub punctul de suspensie",
+     "chiar în punctul de suspensie",
+     "în afara corpului"
+    ],
+    "a": 1,
+    "e": "Când îl deviezi, greutatea îl readuce, iar energia potențială este minimă jos."
+   },
+   {
+    "id": "fx-6",
+    "at": "final",
+    "sec": "test",
+    "t": "num",
+    "q": "Pe o pârghie de genul I, o piatră de 900 N are brațul de 0,3 m. Ce forță trebuie aplicată la un braț de 1,8 m, în newtoni?",
+    "a": 150,
+    "e": "Fa = R · bR / bF = 900 · 0,3 / 1,8 = 150 N."
+   },
+   {
+    "id": "fx-7",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Corpurile tind de la sine spre poziția cu energie potențială maximă.",
+    "a": false,
+    "e": "Tind spre energia potențială minimă, adică spre echilibrul stabil."
+   },
+   {
+    "id": "fx-8",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Un camion se răstoarnă pe un drum înclinat atunci când:",
+    "o": [
+     "verticala prin centrul de greutate iese din suprafața de sprijin",
+     "are roți mari",
+     "merge încet",
+     "centrul de greutate e jos"
+    ],
+    "a": 0,
+    "e": "Atunci momentul greutății nu mai poate fi echilibrat de momentele normalelor."
+   }
+  ]
+ },
+ "momentul-fortei": {
+  "title": "Momentul forței. Unitate de măsură. Echilibrul de rotație",
+  "subject": "Fizică",
+  "url": "fizica-7/momentul-fortei.html",
+  "q": [
+   {
+    "id": "fm-m1",
+    "at": "rotatie",
+    "sec": "rotatie",
+    "t": "mcq",
+    "q": "Efectul de rotație al unei forțe depinde de:",
+    "o": [
+     "doar mărimea forței",
+     "mărimea forței și distanța de la centrul de rotație la dreapta suport a forței",
+     "doar culoarea și masa corpului",
+     "doar punctul de aplicație de pe dreapta forței"
+    ],
+    "a": 1,
+    "e": "Experimentul cu discul arată că contează forța și brațul ei. Mutarea punctului de aplicație pe aceeași dreaptă nu schimbă nimic."
+   },
+   {
+    "id": "fm-m2",
+    "at": "moment",
+    "sec": "moment",
+    "t": "num",
+    "q": "O forță de 50 N acționează perpendicular la capătul unei chei lungi de 0,4 m. Cât este momentul forței, în N · m?",
+    "a": 20,
+    "e": "M = F · b = 50 · 0,4 = 20 N · m."
+   },
+   {
+    "id": "fm-m3",
+    "at": "moment",
+    "sec": "moment",
+    "t": "tf",
+    "q": "Momentul unei forțe a cărei dreaptă suport trece prin centrul de rotație este zero.",
+    "a": true,
+    "e": "Brațul este zero, deci M = F · 0 = 0."
+   },
+   {
+    "id": "fm-m4",
+    "at": "sens",
+    "sec": "sens",
+    "t": "mcq",
+    "q": "Pe un disc acționează două momente: 6 N · m în sens orar și 4 N · m în sens antiorar. Discul se rotește:",
+    "o": [
+     "în sens orar",
+     "în sens antiorar",
+     "nu se rotește",
+     "spre dreapta"
+    ],
+    "a": 0,
+    "e": "Momentul rezultant este 6 − 4 = 2 N · m, în sens orar."
+   },
+   {
+    "id": "fm-m5",
+    "at": "echilibru",
+    "sec": "echilibru",
+    "t": "num",
+    "q": "Bara AB (3 m, masă neglijabilă) stă pe suporturi în A și B. O forță de 90 N apasă în C, cu AC = 1 m. Cu ce forță apasă bara pe suportul din B, în newtoni?",
+    "a": 30,
+    "e": "Față de A: 90 · 1 = N₂ · 3 → N₂ = 30 N (și N₁ = 60 N)."
+   },
+   {
+    "id": "fm-m6",
+    "at": "echilibru",
+    "sec": "echilibru",
+    "t": "tf",
+    "q": "Un corp care se poate roti este în echilibru dacă R = 0, chiar dacă M ≠ 0.",
+    "a": false,
+    "e": "Trebuie îndeplinite ambele condiții: R = 0 și M = 0."
+   },
+   {
+    "id": "fm-1",
+    "at": "final",
+    "sec": "rotatie",
+    "t": "mcq",
+    "q": "Mărimea fizică ce măsoară efectul de rotație produs de o forță este:",
+    "o": [
+     "brațul forței",
+     "momentul forței",
+     "forța",
+     "viteza"
+    ],
+    "a": 1,
+    "e": "Momentul forței, M = F · b."
+   },
+   {
+    "id": "fm-2",
+    "at": "final",
+    "sec": "moment",
+    "t": "mcq",
+    "q": "Unitatea de măsură a momentului forței în SI este:",
+    "o": [
+     "N",
+     "N/m",
+     "N · m",
+     "kg · m"
+    ],
+    "a": 2,
+    "e": "M = F · b: newton înmulțit cu metru."
+   },
+   {
+    "id": "fm-3",
+    "at": "final",
+    "sec": "sens",
+    "t": "mcq",
+    "q": "La capetele unui diametru al unui disc acționează forțele F₁ > F₂, perpendiculare pe diametru. Singură, F₁ ar roti discul în sens orar, iar F₂ în sens antiorar. Împreună, discul:",
+    "o": [
+     "se rotește în sens orar",
+     "se rotește în sens antiorar",
+     "nu se rotește",
+     "se deplasează în sus"
+    ],
+    "a": 0,
+    "e": "Brațele sunt egale (raza), deci câștigă forța mai mare: momentul ei e mai mare."
+   },
+   {
+    "id": "fm-4",
+    "at": "final",
+    "sec": "echilibru",
+    "t": "mcq",
+    "q": "Asupra unui corp acționează, în două puncte diferite A și B, două forțe paralele, egale și de sens contrar, iar AB nu este pe direcția forțelor. Corpul:",
+    "o": [
+     "este în echilibru de rotație",
+     "face o mișcare de translație",
+     "face o mișcare de rotație",
+     "urcă pe verticală"
+    ],
+    "a": 2,
+    "e": "R = 0, dar forțele nu sunt pe aceeași dreaptă: momentele lor se adună și corpul se rotește (ca volanul)."
+   },
+   {
+    "id": "fm-5",
+    "at": "final",
+    "sec": "moment",
+    "t": "num",
+    "q": "Ce forță trebuie să aplici perpendicular la 0,25 m de axă ca să obții un moment de 30 N · m (în newtoni)?",
+    "a": 120,
+    "e": "F = M / b = 30 / 0,25 = 120 N."
+   },
+   {
+    "id": "fm-6",
+    "at": "final",
+    "sec": "moment",
+    "t": "tf",
+    "q": "O cheie cu coada mai lungă desface mai ușor un șurub pentru că, la aceeași forță, brațul și deci momentul sunt mai mari.",
+    "a": true,
+    "e": "M = F · b: un braț mai mare dă același moment cu o forță mai mică."
+   },
+   {
+    "id": "fm-7",
+    "at": "final",
+    "sec": "echilibru",
+    "t": "num",
+    "q": "Pe un balansoar, un copil de 300 N stă la 2 m de punctul de sprijin. La ce distanță, în metri, trebuie să stea de cealaltă parte un adult de 600 N pentru echilibru?",
+    "a": 1,
+    "e": "300 · 2 = 600 · x → x = 1 m. Momentele din cele două sensuri trebuie să fie egale."
+   },
+   {
+    "id": "fm-8",
+    "at": "final",
+    "sec": "moment",
+    "t": "match",
+    "q": "Potrivește mărimea cu definiția sau unitatea ei.",
+    "pairs": [
+     [
+      "brațul forței",
+      "distanța perpendiculară de la centru la dreapta forței"
+     ],
+     [
+      "momentul forței",
+      "M = F · b"
+     ],
+     [
+      "N · m",
+      "unitatea momentului forței"
+     ],
+     [
+      "momentul rezultant",
+      "suma algebrică a momentelor"
+     ]
+    ],
+    "e": "Noțiunile de bază ale lecției."
+   }
+  ]
+ },
+ "parghia": {
+  "title": "Pârghia (pârghii în sistemul locomotor)",
+  "subject": "Fizică",
+  "url": "fizica-7/parghia.html",
+  "q": [
+   {
+    "id": "fp-m1",
+    "at": "mecanisme",
+    "sec": "mecanisme",
+    "t": "mcq",
+    "q": "Pârghia este:",
+    "o": [
+     "o roată cu un șanț",
+     "o bară rigidă care se poate roti în jurul unui punct de sprijin",
+     "un resort",
+     "o suprafață înclinată"
+    ],
+    "a": 1,
+    "e": "Asupra barei acționează forța activă și forța rezistentă."
+   },
+   {
+    "id": "fp-m2",
+    "at": "genuri",
+    "sec": "genuri",
+    "t": "mcq",
+    "q": "La o roabă, roata este punctul de sprijin, încărcătura este la mijloc, iar mâinile ridică mânerele. Roaba este o pârghie de genul:",
+    "o": [
+     "I",
+     "II",
+     "III",
+     "nu este pârghie"
+    ],
+    "a": 1,
+    "e": "Rezistența (încărcătura) este între punctul de sprijin și forța activă: genul II."
+   },
+   {
+    "id": "fp-m3",
+    "at": "genuri",
+    "sec": "genuri",
+    "t": "tf",
+    "q": "Penseta este o pârghie de genul III, pentru că forța activă se află între punctul de sprijin și forța rezistentă.",
+    "a": true,
+    "e": "Degetele apasă la mijloc, articulația e la un capăt, obiectul prins la celălalt."
+   },
+   {
+    "id": "fp-m4",
+    "at": "legea",
+    "sec": "legea",
+    "t": "num",
+    "q": "Un clește taie o sârmă aflată la 2 cm de articulație. Mâna strânge cu 300 N la 12 cm de articulație. Cât este forța care acționează asupra sârmei, în newtoni?",
+    "a": 1800,
+    "e": "R = Fa · bF / bR = 300 · 12 / 2 = 1 800 N."
+   },
+   {
+    "id": "fp-m5",
+    "at": "legea",
+    "sec": "legea",
+    "t": "num",
+    "q": "Pe un balansoar, un copil de 30 kg stă la 2 m de punctul de sprijin. La câți metri trebuie să stea, de cealaltă parte, tatăl lui de 60 kg?",
+    "a": 1,
+    "e": "300 · 2 = 600 · x → x = 1 m."
+   },
+   {
+    "id": "fp-m6",
+    "at": "randament",
+    "sec": "randament",
+    "t": "num",
+    "q": "Cu o pârghie ridici un corp de 500 N cu 0,1 m, apăsând cu 125 N pe o distanță de 0,5 m. Cât este randamentul, în procente?",
+    "a": 80,
+    "e": "Lu = 500 · 0,1 = 50 J; Lc = 125 · 0,5 = 62,5 J; η = 50 / 62,5 = 0,8 = 80%."
+   },
+   {
+    "id": "fp-m7",
+    "at": "corp",
+    "sec": "corp",
+    "t": "mcq",
+    "q": "Când ridici un obiect îndoind cotul, antebrațul este o pârghie de genul:",
+    "o": [
+     "I",
+     "II",
+     "III",
+     "nu este pârghie"
+    ],
+    "a": 2,
+    "e": "Cotul = punct de sprijin, bicepsul (forța activă) se prinde între cot și mână, obiectul = rezistența: genul III."
+   },
+   {
+    "id": "fp-1",
+    "at": "final",
+    "sec": "genuri",
+    "t": "match",
+    "q": "Potrivește obiectul cu genul pârghiei.",
+    "pairs": [
+     [
+      "foarfeca",
+      "genul I"
+     ],
+     [
+      "spărgătorul de nuci",
+      "genul II"
+     ],
+     [
+      "undița",
+      "genul III"
+     ]
+    ],
+    "e": "Foarfeca are articulația la mijloc; spărgătorul de nuci are nuca la mijloc; la undiță mâna din față (forța activă) e între mâna de la capăt și pește."
+   },
+   {
+    "id": "fp-2",
+    "at": "final",
+    "sec": "corp",
+    "t": "mcq",
+    "q": "Când te ridici pe vârfurile picioarelor, laba piciorului acționează ca o pârghie de genul:",
+    "o": [
+     "I",
+     "II",
+     "III",
+     "IV"
+    ],
+    "a": 1,
+    "e": "Așa cere manualul: sprijinul la degete, greutatea corpului la mijloc, forța mușchilor gambei pe călcâi."
+   },
+   {
+    "id": "fp-3",
+    "at": "final",
+    "sec": "legea",
+    "t": "mcq",
+    "q": "Legea pârghiilor se scrie:",
+    "o": [
+     "Fa · R = bF · bR",
+     "Fa · bF = R · bR",
+     "Fa + bF = R + bR",
+     "Fa / bF = R / bR"
+    ],
+    "a": 1,
+    "e": "Momentele celor două forțe față de punctul de sprijin sunt egale."
+   },
+   {
+    "id": "fp-4",
+    "at": "final",
+    "sec": "legea",
+    "t": "num",
+    "q": "La fântâna cu cumpănă, găleata plină are 250 N și atârnă la capătul A. Raportul brațelor este OA / OB = 2. Ce greutate, în newtoni, trebuie să aibă contragreutatea din B ca găleata să fie ridicată fără efort?",
+    "a": 500,
+    "e": "G · OA = Gx · OB → Gx = 250 · 2 = 500 N (adică 50 kg)."
+   },
+   {
+    "id": "fp-5",
+    "at": "final",
+    "sec": "legea",
+    "t": "num",
+    "q": "La o pârghie de gen I cu masa neglijabilă, Fa = 200 N și R = 600 N. Cât este forța normală din punctul de sprijin, în newtoni?",
+    "a": 800,
+    "e": "N = Fa + R = 200 + 600 = 800 N."
+   },
+   {
+    "id": "fp-6",
+    "at": "final",
+    "sec": "mecanisme",
+    "t": "tf",
+    "q": "La orice pârghie, forța activă este mai mică decât forța rezistentă.",
+    "a": false,
+    "e": "La pârghiile de gradul III forța activă este mai mare decât rezistența; în schimb, capătul se mișcă mai mult și mai repede."
+   },
+   {
+    "id": "fp-7",
+    "at": "final",
+    "sec": "corp",
+    "t": "tf",
+    "q": "Capul sprijinit pe coloana vertebrală este o pârghie de genul I, cu punctul de sprijin pe vertebra atlas.",
+    "a": true,
+    "e": "Rezistența e greutatea capului, forța activă e a mușchilor cefei; sprijinul e la mijloc."
+   },
+   {
+    "id": "fp-8",
+    "at": "final",
+    "sec": "legea",
+    "t": "num",
+    "q": "Pe o pârghie lungă de 1 m, de brațul scurt de 20 cm atârnă un corp de 12 kg. Ce forță trebuie aplicată la capătul brațului lung (80 cm), în newtoni?",
+    "a": 30,
+    "e": "Fa = R · bR / bF = 120 · 20 / 80 = 30 N."
+   }
+  ]
+ },
+ "scripetele": {
+  "title": "Scripetele",
+  "subject": "Fizică",
+  "url": "fizica-7/scripetele.html",
+  "q": [
+   {
+    "id": "fs-m1",
+    "at": "alcatuire",
+    "sec": "alcatuire",
+    "t": "tf",
+    "q": "La un scripete mobil, axul se deplasează odată cu corpul ridicat.",
+    "a": true,
+    "e": "La scripetele fix axul rămâne pe loc; la cel mobil urcă împreună cu corpul."
+   },
+   {
+    "id": "fs-m2",
+    "at": "fix",
+    "sec": "fix",
+    "t": "mcq",
+    "q": "La un scripete fix ideal, forța activă este:",
+    "o": [
+     "jumătate din forța rezistentă",
+     "egală cu forța rezistentă",
+     "dublul forței rezistente",
+     "zero"
+    ],
+    "a": 1,
+    "e": "Fa = R; scripetele fix doar schimbă direcția forței."
+   },
+   {
+    "id": "fs-m3",
+    "at": "fix",
+    "sec": "fix",
+    "t": "num",
+    "q": "Ridici un corp cu 3 m folosind un scripete fix. Cu câți metri tragi de fir?",
+    "a": 3,
+    "e": "La scripetele fix da = dr."
+   },
+   {
+    "id": "fs-m4",
+    "at": "mobil",
+    "sec": "mobil",
+    "t": "num",
+    "q": "Cu un scripete mobil ideal ridici uniform un corp de 800 N. Cu ce forță tragi, în newtoni?",
+    "a": 400,
+    "e": "Fa = R / 2 = 400 N."
+   },
+   {
+    "id": "fs-m5",
+    "at": "mobil",
+    "sec": "mobil",
+    "t": "num",
+    "q": "Cu un scripete mobil ridici un corp cu 2 m. Cu câți metri trebuie să tragi de fir?",
+    "a": 4,
+    "e": "da = 2 · dr = 4 m."
+   },
+   {
+    "id": "fs-m6",
+    "at": "compus",
+    "sec": "compus",
+    "t": "tf",
+    "q": "Un scripete compus dintr-un scripete fix și unul mobil (ideali) reduce forța la jumătate și îți permite să tragi în jos.",
+    "a": true,
+    "e": "Cel mobil înjumătățește forța, cel fix schimbă direcția."
+   },
+   {
+    "id": "fs-m7",
+    "at": "randament",
+    "sec": "randament",
+    "t": "num",
+    "q": "Un corp de 900 N este ridicat uniform cu un scripete fix, trăgând cu 1 000 N. Cât este randamentul, în procente?",
+    "a": 90,
+    "e": "η = R / Fa = 900 / 1 000 = 0,9 = 90%."
+   },
+   {
+    "id": "fs-1",
+    "at": "final",
+    "sec": "randament",
+    "t": "mcq",
+    "q": "Randamentul unui scripete ideal mobil este:",
+    "o": [
+     "1,5",
+     "0,5",
+     "1",
+     "0"
+    ],
+    "a": 2,
+    "e": "Scripetele ideal nu are frecări: Lu = Lc, deci η = 1."
+   },
+   {
+    "id": "fs-2",
+    "at": "final",
+    "sec": "mobil",
+    "t": "num",
+    "q": "Un corp de 1 200 N este ridicat uniform cu un scripete mobil ideal de mai mulți muncitori, care trag fiecare vertical cu 200 N. Câți muncitori sunt necesari?",
+    "a": 3,
+    "e": "Forța totală necesară: 1 200 / 2 = 600 N; 600 / 200 = 3 muncitori."
+   },
+   {
+    "id": "fs-3",
+    "at": "final",
+    "sec": "randament",
+    "t": "num",
+    "q": "Un corp de 1 600 N este ridicat uniform cu un scripete mobil, trăgând cu 1 000 N. Cât este randamentul, în procente?",
+    "a": 80,
+    "e": "η = R / (2 · Fa) = 1 600 / 2 000 = 0,8 = 80%."
+   },
+   {
+    "id": "fs-4",
+    "at": "final",
+    "sec": "fix",
+    "t": "mcq",
+    "q": "La ce folosește scripetele fix, dacă nu micșorează forța?",
+    "o": [
+     "mărește masa corpului",
+     "schimbă direcția forței",
+     "micșorează greutatea",
+     "dublează viteza corpului"
+    ],
+    "a": 1,
+    "e": "Tragi în jos și corpul urcă; e mai comod și te poți ajuta de greutatea ta."
+   },
+   {
+    "id": "fs-5",
+    "at": "final",
+    "sec": "mobil",
+    "t": "tf",
+    "q": "La un scripete mobil ideal, lucrul mecanic al forței active este jumătate din lucrul mecanic util.",
+    "a": false,
+    "e": "Fa e jumătate, dar da e dublu: Fa · da = R · dr. Lucrul mecanic este același."
+   },
+   {
+    "id": "fs-6",
+    "at": "final",
+    "sec": "alcatuire",
+    "t": "match",
+    "q": "Potrivește scripetele cu relațiile lui (ideal).",
+    "pairs": [
+     [
+      "scripete fix",
+      "Fa = R, da = dr"
+     ],
+     [
+      "scripete mobil",
+      "Fa = R/2, da = 2dr"
+     ],
+     [
+      "palan cu 4 fire",
+      "Fa = R/4"
+     ]
+    ],
+    "e": "Cu cât sunt mai multe fire care țin greutatea, cu atât forța e mai mică și firul trebuie tras mai mult."
+   },
+   {
+    "id": "fs-7",
+    "at": "final",
+    "sec": "fix",
+    "t": "num",
+    "q": "Doi muncitori ridică uniform un corp de 60 kg cu un scripete fix ideal, trăgând la fel (g = 10 N/kg). Cu ce forță trage fiecare, în newtoni?",
+    "a": 300,
+    "e": "2F = m · g = 600 N → F = 300 N."
+   }
+  ]
+ },
+ "translatie": {
+  "title": "Echilibrul de translație",
+  "subject": "Fizică",
+  "url": "fizica-7/translatie.html",
+  "q": [
+   {
+    "id": "ft-m1",
+    "at": "translatia",
+    "sec": "translatia",
+    "t": "tf",
+    "q": "Mișcarea unei mașini în linie dreaptă pe o șosea este o mișcare de translație.",
+    "a": true,
+    "e": "Toate punctele mașinii se deplasează la fel, pe traiectorii rectilinii și paralele."
+   },
+   {
+    "id": "ft-m2",
+    "at": "translatia",
+    "sec": "translatia",
+    "t": "mcq",
+    "q": "Un corp rigid este un corp pentru care:",
+    "o": [
+     "masa este foarte mică",
+     "distanța dintre oricare două puncte ale sale rămâne constantă",
+     "viteza este constantă",
+     "nu acționează nicio forță"
+    ],
+    "a": 1,
+    "e": "Corpul rigid nu se deformează: distanțele dintre punctele lui nu se schimbă."
+   },
+   {
+    "id": "ft-m3",
+    "at": "echilibru",
+    "sec": "echilibru",
+    "t": "mcq",
+    "q": "Condiția de echilibru de translație este:",
+    "o": [
+     "R = 0",
+     "v = 0",
+     "G = 0",
+     "F = m"
+    ],
+    "a": 0,
+    "e": "Rezultanta tuturor forțelor trebuie să fie nulă. Viteza poate fi diferită de zero (mișcare rectilinie uniformă)."
+   },
+   {
+    "id": "ft-m4",
+    "at": "echilibru",
+    "sec": "echilibru",
+    "t": "tf",
+    "q": "O parașută care coboară cu viteză constantă este în echilibru de translație.",
+    "a": true,
+    "e": "Viteza constantă înseamnă R = 0: greutatea este anulată de rezistența aerului."
+   },
+   {
+    "id": "ft-m5",
+    "at": "doua",
+    "sec": "doua",
+    "t": "mcq",
+    "q": "Două forțe care acționează asupra unui punct material îl țin în echilibru dacă au:",
+    "o": [
+     "aceeași direcție, aceeași mărime și același sens",
+     "aceeași direcție, aceeași mărime și sensuri contrare",
+     "direcții perpendiculare și mărimi egale",
+     "orice direcție, dacă mărimile sunt egale"
+    ],
+    "a": 1,
+    "e": "F₁ = −F₂: aceeași dreaptă suport, același modul, sensuri opuse."
+   },
+   {
+    "id": "ft-m6",
+    "at": "doua",
+    "sec": "doua",
+    "t": "num",
+    "q": "Un resort cu k = 100 N/m susține un corp cu masa de 3 kg (g = 10 N/kg). Cu câți centimetri se alungește resortul?",
+    "a": 30,
+    "e": "k · Δℓ = m · g → Δℓ = 30 / 100 = 0,3 m = 30 cm."
+   },
+   {
+    "id": "ft-m7",
+    "at": "trei",
+    "sec": "trei",
+    "t": "tf",
+    "q": "Trei forțe egale în mărime care fac între ele unghiuri de 120° au rezultanta nulă.",
+    "a": true,
+    "e": "Rezultanta a două dintre ele are aceeași mărime ca a treia și sens opus."
+   },
+   {
+    "id": "ft-m8",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "O ladă de 50 kg este trasă orizontal, uniform, pe o podea cu μ = 0,2 (g = 10 N/kg). Cât este forța de tracțiune, în newtoni?",
+    "a": 100,
+    "e": "N = m · g = 500 N; F = F_f = μ · N = 0,2 · 500 = 100 N."
+   },
+   {
+    "id": "ft-1",
+    "at": "final",
+    "sec": "echilibru",
+    "t": "mcq",
+    "q": "Un corp aflat în echilibru de translație, care inițial se mișca, va:",
+    "o": [
+     "se opri treptat",
+     "accelera",
+     "continua să se miște rectiliniu uniform",
+     "se mișca pe un cerc"
+    ],
+    "a": 2,
+    "e": "Echilibrul păstrează starea de mișcare: viteza rămâne constantă."
+   },
+   {
+    "id": "ft-2",
+    "at": "final",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "Un dinamometru orizontal trage uniform un corp pe o masă și arată 2 N. Forța de frecare este:",
+    "o": [
+     "1 N",
+     "2 N",
+     "3 N",
+     "4 N"
+    ],
+    "a": 1,
+    "e": "Mișcare uniformă → R = 0 → frecarea este egală cu forța indicată de dinamometru."
+   },
+   {
+    "id": "ft-3",
+    "at": "final",
+    "sec": "trei",
+    "t": "mcq",
+    "q": "Un punct material este în echilibru sub acțiunea forțelor F₁, F₂ și F₃ dacă:",
+    "o": [
+     "F₁ = F₂ = F₃",
+     "F₁ = F₂ + F₃",
+     "F₁ = −F₂ − F₃",
+     "F₁ = F₂ − F₃"
+    ],
+    "a": 2,
+    "e": "F₁ + F₂ + F₃ = 0 înseamnă F₁ = −F₂ − F₃ (relație între vectori)."
+   },
+   {
+    "id": "ft-4",
+    "at": "final",
+    "sec": "doua",
+    "t": "tf",
+    "q": "O carte așezată pe masă este în echilibru pentru că greutatea ei este anulată de forța normală.",
+    "a": true,
+    "e": "Greutatea (în jos) și normala (în sus) au aceeași direcție, aceeași mărime și sensuri contrare."
+   },
+   {
+    "id": "ft-5",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "O sanie de 40 kg este trasă orizontal, cu viteză constantă, cu o forță de 40 N (g = 10 N/kg). Cât este coeficientul de frecare înmulțit cu 10?",
+    "a": 1,
+    "e": "F = μ · m · g → μ = 40 / 400 = 0,1; înmulțit cu 10 dă 1."
+   },
+   {
+    "id": "ft-6",
+    "at": "final",
+    "sec": "translatia",
+    "t": "match",
+    "q": "Potrivește noțiunea cu descrierea ei.",
+    "pairs": [
+     [
+      "translație",
+      "orice dreaptă de pe corp rămâne paralelă cu ea însăși"
+     ],
+     [
+      "corp rigid",
+      "nu se deformează"
+     ],
+     [
+      "rezultantă",
+      "forța care înlocuiește toate forțele"
+     ],
+     [
+      "echilibru de translație",
+      "R = 0"
+     ]
+    ],
+    "e": "Acestea sunt noțiunile de bază ale lecției."
+   },
+   {
+    "id": "ft-7",
+    "at": "final",
+    "sec": "doua",
+    "t": "tf",
+    "q": "Două forțe de câte 5 N, perpendiculare una pe alta, țin un corp în echilibru.",
+    "a": false,
+    "e": "Forțele trebuie să aibă aceeași direcție și sensuri contrare. Două forțe perpendiculare au rezultanta diferită de zero."
+   },
+   {
+    "id": "ft-8",
+    "at": "final",
+    "sec": "doua",
+    "t": "num",
+    "q": "Un resort are, nedeformat, 20 cm și k = 400 N/m. Agăți de el un corp de 2 kg (g = 10 N/kg). Ce lungime are resortul la echilibru, în cm?",
+    "a": 25,
+    "e": "Δℓ = m · g / k = 20 / 400 = 0,05 m = 5 cm; lungimea: 20 + 5 = 25 cm."
+   }
+  ]
+ },
  "al-doilea-razboi": {
   "title": "Al Doilea Război Mondial: alianțe militare și fronturile de luptă (1939–1945). România și Al Doilea Război Mondial. Conferința de Pace",
   "subject": "Istorie",
@@ -9959,4 +11186,4 @@ window.BANK = {
   ]
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}];

@@ -1,0 +1,160 @@
+slug: scripetele
+titlu: "Scripetele"
+eticheta: "Fizică · Unitatea 4 · Lecția 4 din 6"
+intrebare: "Cum ridici singur un sac de 100 kg trăgând cu doar 500 N?"
+intro: "Scripetele e o roată cu un șanț prin care trece o frânghie. **Scripetele fix** îți schimbă direcția forței, iar **scripetele mobil** îți înjumătățește efortul. Afli cât tragi, pe ce distanță, și cum calculezi **randamentul** unui scripete real."
+durata: cam 30 de minute
+descriere: "Scripetele pentru clasa a VII-a: alcătuire, scripetele fix ideal (Fa = R, da = dr), scripetele mobil ideal (Fa = R/2, da = 2dr), scripetele compus, palanul, randamentul scripetelui fix și mobil, probleme rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un scripete mobil: frânghia prinsă de tavan trece pe sub roată și e trasă în sus; sacul de 1000 N atârnă de roată, iar forța de tragere este 500 N">
+  <path d="M60 40 H340" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  <g fill="none" stroke="#fff" stroke-width="5"><path d="M160 44 V230"/><path d="M240 230 V110"/><circle cx="200" cy="230" r="40"/></g>
+  <path d="M228 128 L240 98 L252 128Z" fill="#fff"/>
+  <path d="M200 270 V300" stroke="#fff" stroke-width="5"/>
+  <rect x="160" y="300" width="80" height="60" rx="8" fill="#fff"/>
+  <g font-family="Literata,Georgia,serif" font-weight="700" text-anchor="middle"><text x="200" y="338" font-size="20" fill="#5a2d91">1000 N</text><text x="300" y="120" font-size="22" fill="#fff">500 N</text><text x="300" y="250" font-size="20" fill="#fff">Fa = R/2</text></g>
+  </svg>
+ghiceste:
+  intrebare: "Patru muncitori ridică uniform un corp de 100 kg cu o frânghie trecută peste un scripete fix. Trag toți la fel, vertical, în jos. Cu ce forță trage fiecare? (g = 10 N/kg)"
+  variante: "a) 1 000 N · b) 500 N · c) 250 N"
+  raspuns: |
+    **c)** La scripetele fix ideal forța activă totală este egală cu greutatea: 4F = m · g = 1 000 N, deci F = **250 N**. Scripetele fix nu micșorează efortul total, doar schimbă direcția forței: e mai comod să tragi în jos decât să ridici.
+sectiuni:
+- id: alcatuire
+  titlu: "Ce este scripetele"
+  toc: Alcătuire
+  md: |
+    :::box Definiție
+    **Scripetele** este un mecanism simplu alcătuit dintr-o **roată** cu un **șanț** pe margine, care se poate roti în jurul unui **ax** ce trece prin centrul ei. Axul este prins printr-un **cârlig** de un suport. Prin șanț trece un **cablu**, o frânghie sau un lanț.
+    :::
+
+    În probleme folosim un **scripete ideal** (fără masă și fără frecări) și un **fir ideal** (fără masă și inextensibil, adică nu se lungește).
+
+    :::cards
+    **Scripete fix** axul **rămâne pe loc** în timpul funcționării (ca la fântâna cu roată sau la catargul unui steag).
+    **Scripete mobil** axul **se deplasează** împreună cu corpul ridicat.
+    :::
+
+    :::box Învață din imagini: podul Gustave-Flaubert
+    La **Rouen**, în Franța, podul Gustave-Flaubert (deschis în **2008**) își ridică partea centrală ca să treacă vapoarele pe Sena. Fiecare tablier ridicat are **120 m** și cântărește **1 300 de tone**; ridicarea completă durează **circa 12 minute**, iar sub pod rămân atunci **55 m** liberi. Manualul spune că ridicarea se face cu scripeți uriași, cu diametrul de 3 m, și cabluri groase de 8 cm.
+    :::
+
+    [[mini]]
+- id: fix
+  titlu: "Scripetele fix"
+  toc: Fix
+  md: |
+    Firul trece peste roată: la un capăt e corpul (forța rezistentă **R**), la celălalt tragi tu (forța activă **Fa**). Tensiunile din fir acționează la aceeași distanță de ax, **raza** roții. Din echilibrul de rotație: T₁ · r = T₂ · r, deci **T₁ = T₂**. Iar din echilibrul de translație al capetelor firului: Fa = T₁ și R = T₂.
+
+    :::box Reține: scripetele fix ideal
+    - Forța activă este **egală** cu forța rezistentă: **Fa = R**.
+    - Mâna se deplasează **cât** se ridică și corpul: **da = dr = h**.
+    :::
+
+    Atunci la ce folosește? **Schimbă direcția forței**: tragi în jos, iar corpul urcă. Poți să te ajuți și de greutatea ta.
+
+    [[mini]]
+- id: mobil
+  titlu: "Scripetele mobil"
+  toc: Mobil
+  md: |
+    Corpul atârnă de axul scripetelui. Firul e prins cu un capăt de tavan, trece **pe sub** roată, iar de celălalt capăt tragi tu. Roata e ținută de **două fire**, fiecare cu tensiunea T: **2T = R**, iar forța ta este Fa = T.
+
+    :::box Reține: scripetele mobil ideal
+    - Forța activă este **jumătate** din forța rezistentă: **Fa = R / 2**.
+    - Mâna se deplasează **de două ori mai mult** decât corpul: **da = 2 · dr**.
+    :::
+
+    Câștigi la forță, pierzi la distanță. Lucrul mecanic rămâne același: Fa · da = (R / 2) · (2 · dr) = R · dr.
+
+    [[lab scripeti]]
+
+    [[mini]]
+- id: compus
+  titlu: "Scripetele compus și palanul"
+  toc: Compus
+  md: |
+    Un **scripete compus** combină un scripete **mobil** (care înjumătățește forța) cu unul **fix** (care schimbă direcția, ca să tragi în jos). Forța rămâne **R / 2**, dar e mult mai comod.
+
+    :::box Exemplu rezolvat: macaraua
+    O macara cu un motor de **5 CP** are un scripete compus (unul fix și unul mobil). Ce masă maximă poate ridica uniform la **30 m** într-un **minut**? (1 CP ≈ 736 W, g = 10 N/kg)
+
+    P = 5 · 736 = 3 680 W. Corpul urcă cu v = h / t = 30 / 60 = 0,5 m/s, iar capătul firului (care merge dublu) cu 1 m/s, trăgând cu F = G / 2.
+
+    P = F · v_fir = (G / 2) · (2h / t) = m · g · h / t → m = P · t / (g · h) = 3 680 · 60 / (10 · 30) = **736 kg**.
+
+    Observă: rezultatul e același ca fără scripete. Scripeții ideali nu economisesc energie, doar o împart altfel între forță și distanță. (Un cal-putere metric are exact 735,5 W; manualul rotunjește la 736 W.)
+    :::
+
+    :::box Pentru curioși: palanul
+    Macaralele și bărcile cu pânze folosesc **palane**: mai mulți scripeți mobili și ficși legați împreună. Dacă greutatea e ținută de **n** fire, forța ideală este **R / n**, iar firul trebuie tras de **n** ori mai mult.
+    :::
+
+    [[mini]]
+- id: randament
+  titlu: "Randamentul scripetelui"
+  toc: Randament
+  md: |
+    Un scripete real are **frecări** în ax (și roata are masă), așa că tragi puțin mai tare decât în cazul ideal. Randamentul este **η = Lu / Lc = (R · dr) / (Fa · da)**.
+
+    :::cards
+    **Scripete fix** da = dr, deci **η = R / Fa**.
+    **Scripete mobil** da = 2 · dr, deci **η = R / (2 · Fa)**.
+    :::
+
+    :::box Exemple rezolvate
+    **Fix:** un corp de **1 000 N** este ridicat uniform cu **Fa = 1 250 N**. η = 1 000 / 1 250 = **0,8 = 80%**.
+
+    **Mobil:** un corp de **1 400 N** este ridicat uniform cu **Fa = 1 000 N**. η = 1 400 / (2 · 1 000) = **0,7 = 70%**.
+    :::
+
+    Randamentul unui scripete **ideal** (fix sau mobil) este **1**, adică 100%: nu se pierde nimic.
+
+    :::ro Crivacul de la Salina Turda
+    În **Salina Turda** se păstrează un **crivac**, un troliu uriaș pus în mișcare de cai, construit în **1881**. Caii mergeau în cerc și învârteau mecanismul care trăgea sarea din mina Rudolf. Este singurul troliu cu cai din Europa păstrat chiar în locul în care a funcționat. Alături, în puțul de extracție adânc de **87 m**, sarea urca în saci uriași din piele de bou.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Scripetele**: roată cu șanț, care se rotește în jurul unui ax; prin șanț trece un fir. Ideal = fără masă și fără frecări."
+- "**Scripetele fix ideal**: **Fa = R** și **da = dr**. Schimbă doar direcția forței."
+- "**Scripetele mobil ideal**: **Fa = R / 2** și **da = 2 · dr**. Câștigi la forță, pierzi la distanță."
+- "**Scripetele compus** (fix + mobil): Fa = R / 2, dar tragi în jos."
+- "**Randamentul**: η = Lu / Lc. Fix: η = R / Fa. Mobil: η = R / (2 · Fa). Ideal: η = 1."
+- "Scripeții nu economisesc lucru mecanic: Fa · da = R · dr (ideal)."
+greseli:
+- ["Scripetele fix ideal înjumătățește forța.", "La scripetele fix ideal Fa = R; doar scripetele mobil înjumătățește forța."]
+- ["La scripetele mobil, mâna și corpul se mișcă pe aceeași distanță.", "La scripetele mobil da = 2 · dr: tragi de fir de două ori mai mult decât urcă corpul."]
+- ["Randamentul unui scripete ideal mobil este 0,5.", "Randamentul oricărui scripete ideal este 1 (100%). 1/2 este raportul forțelor, nu randamentul."]
+- ["Un scripete mobil îți economisește lucru mecanic.", "Lucrul mecanic rămâne același (ideal) sau chiar crește puțin (real, din cauza frecărilor)."]
+glosar:
+- [scripete, "mecanism simplu: roată cu șanț, care se rotește în jurul unui ax prin centrul ei"]
+- [scripete fix, "scripete al cărui ax rămâne pe loc; Fa = R, da = dr"]
+- [scripete mobil, "scripete al cărui ax se deplasează odată cu corpul; Fa = R/2, da = 2dr"]
+- [scripete ideal, "scripete fără masă și fără frecări"]
+- [palan, "sistem de mai mulți scripeți ficși și mobili"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul IV, lecția „Scripetele” (definițiile, scripetele fix și mobil, problemele rezolvate și propuse)."
+- "[Pulley](https://en.wikipedia.org/wiki/Pulley) și [Block and tackle](https://en.wikipedia.org/wiki/Block_and_tackle) (Wikipedia): scripetele fix, mobil, palanul și câștigul mecanic."
+- "[Pont Gustave-Flaubert](https://en.wikipedia.org/wiki/Pont_Gustave-Flaubert) (Wikipedia): deschis în 2008, tabliere de 120 m și 1 300 t, 55 m liberi sub pod, ridicare în circa 12 minute."
+- "[Horsepower](https://en.wikipedia.org/wiki/Horsepower) (Wikipedia): calul-putere metric = 735,5 W."
+- "[The “Crivac” Chamber](https://www.salinaturda.eu/en/?p=12315) și [Extraction Shaft Chamber](https://salinaturda.eu/en/locatie/extraction-well-room) (Salina Turda): crivacul din 1881, puțul de 87 m, sacii din piele de bou."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [parghia.html, "Lecția anterioară: Pârghia"]
+- [centrul-greutate.html, "Lecția următoare: Centrul de greutate"]
+intrebari:
+- {id: "fs-m1", at: alcatuire, sec: alcatuire, t: tf, q: "La un scripete mobil, axul se deplasează odată cu corpul ridicat.", a: true, e: "La scripetele fix axul rămâne pe loc; la cel mobil urcă împreună cu corpul."}
+- {id: "fs-m2", at: fix, sec: fix, t: mcq, q: "La un scripete fix ideal, forța activă este:", o: ["jumătate din forța rezistentă", "egală cu forța rezistentă", "dublul forței rezistente", "zero"], a: 1, e: "Fa = R; scripetele fix doar schimbă direcția forței."}
+- {id: "fs-m3", at: fix, sec: fix, t: num, q: "Ridici un corp cu 3 m folosind un scripete fix. Cu câți metri tragi de fir?", a: 3, e: "La scripetele fix da = dr."}
+- {id: "fs-m4", at: mobil, sec: mobil, t: num, q: "Cu un scripete mobil ideal ridici uniform un corp de 800 N. Cu ce forță tragi, în newtoni?", a: 400, e: "Fa = R / 2 = 400 N."}
+- {id: "fs-m5", at: mobil, sec: mobil, t: num, q: "Cu un scripete mobil ridici un corp cu 2 m. Cu câți metri trebuie să tragi de fir?", a: 4, e: "da = 2 · dr = 4 m."}
+- {id: "fs-m6", at: compus, sec: compus, t: tf, q: "Un scripete compus dintr-un scripete fix și unul mobil (ideali) reduce forța la jumătate și îți permite să tragi în jos.", a: true, e: "Cel mobil înjumătățește forța, cel fix schimbă direcția."}
+- {id: "fs-m7", at: randament, sec: randament, t: num, q: "Un corp de 900 N este ridicat uniform cu un scripete fix, trăgând cu 1 000 N. Cât este randamentul, în procente?", a: 90, e: "η = R / Fa = 900 / 1 000 = 0,9 = 90%."}
+- {id: "fs-1", at: final, sec: randament, t: mcq, q: "Randamentul unui scripete ideal mobil este:", o: ["1,5", "0,5", "1", "0"], a: 2, e: "Scripetele ideal nu are frecări: Lu = Lc, deci η = 1."}
+- {id: "fs-2", at: final, sec: mobil, t: num, q: "Un corp de 1 200 N este ridicat uniform cu un scripete mobil ideal de mai mulți muncitori, care trag fiecare vertical cu 200 N. Câți muncitori sunt necesari?", a: 3, e: "Forța totală necesară: 1 200 / 2 = 600 N; 600 / 200 = 3 muncitori."}
+- {id: "fs-3", at: final, sec: randament, t: num, q: "Un corp de 1 600 N este ridicat uniform cu un scripete mobil, trăgând cu 1 000 N. Cât este randamentul, în procente?", a: 80, e: "η = R / (2 · Fa) = 1 600 / 2 000 = 0,8 = 80%."}
+- {id: "fs-4", at: final, sec: fix, t: mcq, q: "La ce folosește scripetele fix, dacă nu micșorează forța?", o: ["mărește masa corpului", "schimbă direcția forței", "micșorează greutatea", "dublează viteza corpului"], a: 1, e: "Tragi în jos și corpul urcă; e mai comod și te poți ajuta de greutatea ta."}
+- {id: "fs-5", at: final, sec: mobil, t: tf, q: "La un scripete mobil ideal, lucrul mecanic al forței active este jumătate din lucrul mecanic util.", a: false, e: "Fa e jumătate, dar da e dublu: Fa · da = R · dr. Lucrul mecanic este același."}
+- {id: "fs-6", at: final, sec: alcatuire, t: match, q: "Potrivește scripetele cu relațiile lui (ideal).", pairs: [["scripete fix", "Fa = R, da = dr"], ["scripete mobil", "Fa = R/2, da = 2dr"], ["palan cu 4 fire", "Fa = R/4"]], e: "Cu cât sunt mai multe fire care țin greutatea, cu atât forța e mai mică și firul trebuie tras mai mult."}
+- {id: "fs-7", at: final, sec: fix, t: num, q: "Doi muncitori ridică uniform un corp de 60 kg cu un scripete fix ideal, trăgând la fel (g = 10 N/kg). Cu ce forță trage fiecare, în newtoni?", a: 300, e: "2F = m · g = 600 N → F = 300 N."}

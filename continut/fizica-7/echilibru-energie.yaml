@@ -1,0 +1,129 @@
+slug: echilibru-energie
+titlu: "Echilibrul corpurilor și energia potențială"
+eticheta: "Fizică · Unitatea 4 · Lecția 6 din 6"
+intrebare: "De ce o bilă stă liniștită pe fundul unui castron, dar nu și pe un castron întors?"
+intro: "Și bila din castron, și bila de pe castronul întors sunt în echilibru, dar sunt echilibre foarte diferite. Afli ce înseamnă echilibru **stabil**, **instabil** și **indiferent** și ce legătură are fiecare cu **energia potențială gravitațională**."
+durata: cam 25 de minute
+descriere: "Echilibrul corpurilor și energia potențială pentru clasa a VII-a: echilibrul stabil, instabil și indiferent, exemple, legătura cu energia potențială gravitațională minimă, maximă sau constantă, tendința corpurilor spre energie minimă."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei bile: una în fundul unei văi (stabil), una pe vârful unui deal (instabil), una pe o suprafață plană (indiferent)">
+  <g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"><path d="M20 150 Q70 230 120 150"/><path d="M150 230 Q200 130 250 230"/><path d="M280 200 H380"/></g>
+  <g fill="#e9c46a"><circle cx="70" cy="176" r="14"/><circle cx="200" cy="166" r="14"/><circle cx="330" cy="186" r="14"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle" font-size="19"><text x="70" y="275">stabil</text><text x="200" y="275">instabil</text><text x="330" y="275">indiferent</text><text x="70" y="305" font-size="16">Ep minimă</text><text x="200" y="305" font-size="16">Ep maximă</text><text x="330" y="305" font-size="16">Ep constantă</text></g>
+  </svg>
+ghiceste:
+  intrebare: "Un pendul de ceas oprit poate sta, teoretic, în echilibru în două poziții: drept în jos sau drept în sus. Care e poziția stabilă?"
+  variante: "a) Drept în sus · b) Drept în jos · c) Amândouă la fel"
+  raspuns: |
+    **b)** Jos, centrul de greutate este cel mai coborât, iar energia potențială e **minimă**. Dacă împingi puțin pendulul, el revine. Sus, energia potențială e **maximă**: cea mai mică abatere îl face să cadă. Corpurile tind singure spre poziția cu energie potențială minimă.
+toc_extra:
+- [energie, romania, În România]
+sectiuni:
+- id: tipuri
+  titlu: "Trei feluri de echilibru"
+  toc: Tipuri
+  md: |
+    Ai învățat că un corp este în echilibru când sunt îndeplinite condițiile de echilibru de translație și de rotație. Dar ce se întâmplă dacă îl **deviezi puțin** din poziția de echilibru?
+
+    :::cards
+    **Echilibru stabil** la mici deviații, corpul **revine** în poziția inițială. Exemple: tabloul atârnat de un cui, lustra, leagănul, bila în fundul unui castron.
+    **Echilibru instabil** la mici deviații, corpul **nu mai revine** singur. Exemple: creionul pus pe vârf, un turn din pietre, gimnasta în echilibru pe paralele, bila pe un castron întors.
+    **Echilibru indiferent** corpul rămâne în echilibru **în orice poziție** îl muți. Exemple: o bilă pe o masă orizontală, o roată care se învârte în jurul axului din centrul ei.
+    :::
+
+    :::test
+    Manualul dă ca exemplu de echilibru indiferent **o carte care stă pe masă**: oriunde ai muta-o pe masă, rămâne în echilibru.
+    ---
+    Asta e adevărat doar dacă **o glisezi** pe masă. Dacă o **înclini** puțin (ridici o margine), cartea cade înapoi: față de înclinare este în echilibru **stabil**. Exemplul cel mai curat de echilibru indiferent este **o bilă pe o suprafață orizontală**: oricum o rostogolești, centrul ei de greutate rămâne la aceeași înălțime.
+    :::
+
+    [[lab bila]]
+
+    [[mini]]
+- id: energie
+  titlu: "Echilibrul și energia potențială"
+  toc: Energia
+  md: |
+    În capitolul despre energie ai învățat că un corp are **energie potențială gravitațională** (Ep = m · g · h), care depinde de înălțimea la care se află, și că de obicei alegem Ep = 0 la cea mai joasă poziție. Acum compară cele trei feluri de echilibru:
+
+    | Echilibrul | Centrul de greutate | Energia potențială |
+    |---|---|---|
+    | **stabil** | în cea mai **joasă** poziție posibilă | **minimă** |
+    | **instabil** | în cea mai **înaltă** poziție | **maximă** |
+    | **indiferent** | la **aceeași** înălțime oriunde | **constantă** |
+
+    :::box Reține
+    - Echilibru **instabil**: energia potențială gravitațională a sistemului corp-Pământ este **maximă**.
+    - Echilibru **stabil**: energia potențială este **minimă**.
+    - Echilibru **indiferent**: energia potențială **rămâne aceeași**.
+    - Corpurile au **tendința să ajungă de la sine** în poziția cu **energie potențială minimă**, adică în echilibru stabil.
+    :::
+
+    De aceea apa curge la vale, o bilă se oprește în cea mai joasă groapă, iar un pendul se oprește întotdeauna jos.
+
+    :::ro Cel mai mare clopot al Catedralei Naționale
+    În turnul **Catedralei Mântuirii Neamului** din București au fost montate în **2018** șase clopote, turnate la Innsbruck, în Austria. Cel mare cântărește **25 de tone** și are înălțimea și diametrul de **3 m**; TVR scrie că este cel mai mare clopot cu balans liber din lume. Clopotul atârnat este în **echilibru stabil**: centrul lui de greutate e sub axul de care e prins. Când e balansat, urcă puțin și energia lui potențială crește, apoi revine mereu spre poziția cea mai joasă.
+    :::
+
+    [[mini]]
+- id: exemple
+  titlu: "Echilibre curioase"
+  toc: Curiozități
+  md: |
+    Uneori un corp pare să stea „imposibil” în echilibru, dar secretul este mereu același: **centrul de greutate ajunge sub punctul de sprijin**.
+
+    <figure style="float:right;max-width:200px;margin:0 0 12px 16px"><img src="../img/tom-tit-farfuria.webp" alt="Gravură veche: o farfurie sprijinită pe vârful unui ac, cu patru furculițe înfipte în dopuri, atârnate pe margine" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>„Farfuria pe un ac”, din <i>La Science amusante</i> de Tom Tit (1890). Domeniu public, prin <a href="https://commons.wikimedia.org/wiki/File:La_Science_Amusante_L%27assiette_sur_une_aiguille_Tom_Tit.png">Wikimedia Commons</a>.</figcaption></figure>
+
+    În **1890**, francezul Arthur Good, cu pseudonimul **Tom Tit**, a publicat la Paris cartea *La Science amusante* („Știința amuzantă”), cu experimente făcute din obiecte de prin casă. Unul dintre ele: o farfurie care stă pe vârful unui ac. Furculițele grele atârnă **mult sub** marginea farfuriei, așa că centrul de greutate al întregului sistem coboară **sub vârful acului**. Rezultatul: un echilibru **stabil**.
+
+    :::box Experiment acasă: furculițele echilibriste
+    Ai nevoie de: două furculițe, o scobitoare, un pahar.
+
+    1. Împletește dinții celor două furculițe, ca să formeze un „V” cu mânerele în jos.
+    2. Înfige scobitoarea între dinții din mijloc.
+    3. Așază vârful scobitorii pe marginea paharului și mută-l până găsești echilibrul.
+
+    Totul stă pe un vârf subțire, pentru că mânerele grele coboară centrul de greutate sub punctul de sprijin. Atinge-l ușor: se leagănă și revine (echilibru stabil). Fă experimentul cu un adult, pe o masă, cu un pahar care nu se sparge ușor.
+    :::
+
+    <div style="clear:both"></div>
+
+    [[mini]]
+pe_scurt:
+- "**Echilibru stabil**: la mici deviații corpul **revine**; energia potențială gravitațională este **minimă** (tabloul pe cui, lustra, pendulul jos)."
+- "**Echilibru instabil**: la mici deviații corpul **nu mai revine**; energia potențială este **maximă** (creionul pe vârf, turnul din pietre)."
+- "**Echilibru indiferent**: corpul rămâne în echilibru în orice poziție; energia potențială rămâne **aceeași** (bila pe masă orizontală)."
+- "Corpurile tind **de la sine** spre poziția cu **energie potențială minimă** (echilibru stabil)."
+- "Un corp suspendat e stabil când centrul de greutate este **sub** punctul de suspensie."
+greseli:
+- ["Un corp în echilibru instabil are energia potențială minimă.", "În echilibru instabil energia potențială este maximă; minimă este în echilibrul stabil."]
+- ["Creionul pus pe vârf nu este în echilibru deloc.", "Este în echilibru, dar instabil: orice abatere mică îl face să cadă."]
+- ["Corpurile tind spre poziția cu energia potențială maximă.", "Tind spre poziția cu energia potențială minimă."]
+- ["Echilibrul stabil înseamnă că un corp nu se poate mișca deloc.", "Se poate mișca puțin, dar revine singur în poziția de echilibru."]
+glosar:
+- [echilibru stabil, "corpul revine singur după o mică deviație; Ep minimă"]
+- [echilibru instabil, "corpul nu mai revine după o mică deviație; Ep maximă"]
+- [echilibru indiferent, "corpul rămâne în echilibru în orice poziție; Ep constantă"]
+- [energie potențială gravitațională, "energia unui corp datorată poziției lui față de Pământ; Ep = m · g · h"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul IV, lecția „Echilibrul corpurilor și energia potențială” (tipurile de echilibru, legătura cu energia potențială, activitățile de evaluare)."
+- "[Mechanical equilibrium](https://en.wikipedia.org/wiki/Mechanical_equilibrium) (Wikipedia): echilibru stabil, instabil și neutru (indiferent) și minimul energiei potențiale."
+- "[Arthur Good](https://en.wikipedia.org/wiki/Arthur_Good) (Wikipedia): Tom Tit, *La Science amusante*, Paris, Larousse, 1890."
+- "[Catedrala Națională are cel mai mare clopot cu balans liber din lume](https://tvrinfo.ro/?p=641632) (TVR Info): clopotul de 25 t, înalt și lat de 3 m, turnat la Innsbruck, cele șase clopote montate în 2018."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [centrul-greutate.html, "Lecția anterioară: Centrul de greutate"]
+- [echilibrul-corpurilor.html, "Recapitulare: Echilibrul corpurilor"]
+intrebari:
+- {id: "fe-m1", at: tipuri, sec: tipuri, t: mcq, q: "Dacă la mici deviații față de poziția de echilibru un corp nu mai revine în poziția inițială, el este în echilibru:", o: ["stabil", "instabil", "indiferent", "permanent"], a: 1, e: "Exemplu: creionul pus pe vârf."}
+- {id: "fe-m2", at: tipuri, sec: tipuri, t: tf, q: "O lustră atârnată de tavan este în echilibru stabil.", a: true, e: "Centrul ei de greutate este sub punctul de prindere; dacă o împingi, revine."}
+- {id: "fe-m3", at: energie, sec: energie, t: mcq, q: "Dacă energia potențială gravitațională a sistemului corp-Pământ este minimă, corpul este în echilibru:", o: ["permanent", "indiferent", "instabil", "stabil"], a: 3, e: "Echilibrul stabil corespunde energiei potențiale minime."}
+- {id: "fe-m4", at: energie, sec: energie, t: tf, q: "În echilibrul indiferent, energia potențială gravitațională rămâne aceeași oricum ai muta corpul.", a: true, e: "Centrul de greutate rămâne la aceeași înălțime."}
+- {id: "fe-m5", at: exemple, sec: exemple, t: mcq, q: "De ce stau în echilibru stabil furculițele prinse de o scobitoare pe marginea paharului?", o: ["pentru că sunt ușoare", "pentru că centrul lor de greutate ajunge sub punctul de sprijin", "pentru că paharul le atrage", "pentru că scobitoarea e lipicioasă"], a: 1, e: "Mânerele grele coboară centrul de greutate sub vârful scobitorii."}
+- {id: "fe-1", at: final, sec: energie, t: mcq, q: "Corpurile au tendința de a reveni de la sine în poziția în care energia potențială a sistemului corp-Pământ este:", o: ["oarecare", "nedeterminată", "minimă", "maximă"], a: 2, e: "Poziția cu energie potențială minimă este echilibrul stabil."}
+- {id: "fe-2", at: final, sec: tipuri, t: match, q: "Potrivește exemplul cu tipul de echilibru.", pairs: [["tabloul atârnat de un cui", "stabil"], ["creionul pus pe vârf", "instabil"], ["bila pe o masă orizontală", "indiferent"]], e: "Tabloul revine, creionul cade, bila rămâne oriunde."}
+- {id: "fe-3", at: final, sec: energie, t: mcq, q: "În ce tip de echilibru energia potențială gravitațională este maximă?", o: ["stabil", "instabil", "indiferent", "în niciunul"], a: 1, e: "În echilibrul instabil centrul de greutate e cel mai sus."}
+- {id: "fe-4", at: final, sec: tipuri, t: tf, q: "Gimnasta care stă în echilibru pe paralele este în echilibru stabil.", a: false, e: "Este un exemplu de echilibru instabil din manual: orice abatere trebuie corectată de gimnastă, altfel cade."}
+- {id: "fe-5", at: final, sec: energie, t: mcq, q: "Poziția stabilă a pendulului unui ceas este:", o: ["vertical, cu greutatea jos", "vertical, cu greutatea sus", "orizontală", "oricare"], a: 0, e: "Jos, energia potențială este minimă."}
+- {id: "fe-6", at: final, sec: energie, t: tf, q: "Când un clopot atârnat este balansat, centrul lui de greutate urcă puțin, iar energia lui potențială crește.", a: true, e: "De aceea clopotul revine spre poziția cea mai joasă, cea de energie minimă."}
+- {id: "fe-7", at: final, sec: tipuri, t: mcq, q: "Ce se întâmplă cu o bilă așezată pe vârful unei cupole (un castron întors) dacă o atingi ușor?", o: ["revine în vârf", "se rostogolește și nu mai revine", "rămâne în noua poziție", "se ridică"], a: 1, e: "Echilibru instabil: energia potențială era maximă, iar bila coboară spre energie mai mică."}

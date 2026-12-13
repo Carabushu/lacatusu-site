@@ -1,0 +1,114 @@
+slug: echilibrul-corpurilor
+titlu: "Recapitulare: Echilibrul corpurilor"
+eticheta: "Fizică · Unitatea 4 · Recapitulare"
+intrebare: "Ești gata de testul despre echilibru, pârghii și scripeți?"
+intro: "Toată unitatea pe o singură pagină: condițiile de echilibru, momentul forței, pârghiile, scripeții, centrul de greutate și cele trei feluri de echilibru. La final găsești **10 teste cu notă**, ca la școală."
+durata: cam 25 de minute
+descriere: "Recapitulare pentru unitatea Echilibrul corpurilor, fizică clasa a VII-a: tabelul noțiunilor și formulelor, exemplu de test rezolvat, probleme combinate cu pârghii și scripeți, legătura spre testele recapitulative."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Simbolurile unității: R = 0, M = F · b, o pârghie, un scripete și o bilă în echilibru">
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="110" y="100" font-size="34">R = 0</text><text x="290" y="100" font-size="34">M = 0</text><text x="200" y="370" font-size="22">Echilibrul corpurilor</text></g>
+  <path d="M40 220 H180" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="M110 224 L94 256 H126Z" fill="#fff"/><rect x="44" y="196" width="22" height="22" rx="3" fill="#e9c46a"/><rect x="128" y="186" width="26" height="32" rx="3" fill="#e9c46a"/>
+  <g fill="none" stroke="#fff" stroke-width="5"><path d="M230 150 H350"/><path d="M290 150 V170"/><circle cx="290" cy="195" r="25"/><path d="M265 195 V280 M315 195 V240"/></g><rect x="250" y="280" width="30" height="30" rx="4" fill="#e9c46a"/>
+  </svg>
+ghiceste:
+  intrebare: "Care dintre aceste afirmații este FALSĂ?"
+  variante: "a) Un corp care merge rectiliniu uniform este în echilibru de translație · b) Scripetele fix ideal înjumătățește forța · c) Centrul de greutate al unui inel este în afara materialului"
+  raspuns: |
+    **b)** Scripetele **fix** ideal are Fa = R: doar schimbă direcția forței. Cel care înjumătățește forța este scripetele **mobil**. Celelalte două afirmații sunt adevărate. Dacă ai ezitat, recitește tabelul de mai jos.
+sectiuni:
+- id: notiuni
+  titlu: "Tot ce trebuie să știi, într-un tabel"
+  toc: Noțiuni
+  md: |
+    | Noțiunea | Ce trebuie să știi | Lecția |
+    |---|---|---|
+    | **Echilibru de translație** | R = 0; corpul rămâne în repaus sau merge rectiliniu uniform. Două forțe: aceeași direcție, aceeași mărime, sensuri contrare. Trei forțe: F₃ = −F₁₂ | [Translația](translatie.html) |
+    | **Momentul forței** | M = F · b, în N · m; b = distanța perpendiculară de la centrul de rotație la dreapta forței; M = 0 dacă dreapta trece prin centru | [Momentul](momentul-fortei.html) |
+    | **Echilibru de rotație** | M = 0: momentele dintr-un sens = momentele din sensul opus. Corp care se rotește: R = 0 și M = 0 | [Momentul](momentul-fortei.html) |
+    | **Pârghia** | Genul I: sprijinul la mijloc; II: rezistența la mijloc; III: forța activă la mijloc. **Fa · bF = R · bR** | [Pârghia](parghia.html) |
+    | **Scripetele** | Fix: Fa = R, da = dr. Mobil: Fa = R / 2, da = 2dr. Randament: η = Lu / Lc (ideal: 1) | [Scripetele](scripetele.html) |
+    | **Centrul de greutate** | Punctul de aplicație al greutății. Suspendat: verticala prin punctul de suspensie trece prin C. Sprijinit: verticala prin C cade în suprafața de sprijin | [Centrul de greutate](centrul-greutate.html) |
+    | **Tipuri de echilibru** | Stabil: revine, Ep minimă. Instabil: nu revine, Ep maximă. Indiferent: rămâne oriunde, Ep constantă | [Echilibrul și energia](echilibru-energie.html) |
+
+    [[lab potriveste]]
+
+    [[mini]]
+- id: test
+  titlu: "Cum arată testul din manual"
+  toc: Testul
+  md: |
+    Testul de evaluare de la sfârșitul unității are **9 întrebări cu alegere** (a, b, c, d), câte **1 punct** fiecare, plus **1 punct din oficiu**. În caiet mai găsești exerciții de completare, aplicații din viața de zi cu zi și probleme. Iată câteva întrebări de tipul celor din manual, rezolvate:
+
+    :::box Exemplu rezolvat: trei întrebări de test
+    **1. Un dinamometru orizontal trage uniform un corp și arată 3 N. Forța de frecare este:** a) 1,5 N b) 3 N c) 6 N d) 0 N.
+    → **b)** Mișcare uniformă înseamnă R = 0, deci frecarea este egală cu forța de tracțiune.
+
+    **2. Asupra unui corp acționează, în două puncte diferite, două forțe paralele, egale și de sens contrar, care nu sunt pe aceeași dreaptă. Corpul:** a) e în echilibru de rotație b) face o translație c) se rotește d) urcă.
+    → **c)** R = 0, dar momentele nu se anulează: corpul se rotește (ca un volan).
+
+    **3. Randamentul unui scripete ideal fix este:** a) 0,5 b) 1 c) 2 d) 0.
+    → **b)** Fără frecări, lucrul mecanic util este egal cu cel consumat.
+    :::
+
+    :::box Exemplu rezolvat: problemă combinată
+    Un muncitor ridică uniform o ladă de **60 kg** cu un **scripete mobil** cu randamentul de **75%** (g = 10 N/kg). Cu ce forță trage?
+
+    η = R / (2 · Fa) → Fa = R / (2 · η) = 600 / (2 · 0,75) = 600 / 1,5 = **400 N**. Un scripete ideal ar fi cerut doar 300 N; diferența de 100 N învinge frecările.
+
+    Apoi ridică aceeași ladă cu o **rangă** (pârghie de genul I) cu brațele de **1,5 m** (al lui) și **0,5 m** (al lăzii). Fa = R · bR / bF = 600 · 0,5 / 1,5 = **200 N** (dacă neglijăm frecările).
+    :::
+
+    [[mini]]
+- id: teste
+  titlu: "Testele recapitulative"
+  toc: Teste
+  md: |
+    Ai pregătite **[10 teste recapitulative cu notă](teste-u4.html)**, a câte 10 întrebări, ca la școală:
+
+    :::cards
+    **I. Alegere** 4 întrebări cu 4 variante (0,75 p fiecare)
+    **II. Adevărat / fals** 3 afirmații (0,5 p fiecare)
+    **III. Completare** un text cu spații libere (1,5 p)
+    **IV. Asociere** două coloane de potrivit (1,5 p)
+    **V. Aplicație** o problemă cu calcul (1,5 p)
+    :::
+
+    Primești **1 punct din oficiu**, nota de la 1 la 10 și explicația fiecărui răspuns, cu link la paragraful pe care trebuie să-l recitești.
+
+    [[mini]]
+pe_scurt:
+- "**R = 0** (translație) și **M = 0** (rotație): un corp care se poate roti e în echilibru doar dacă le îndeplinește pe amândouă."
+- "**M = F · b**, în N · m; b se măsoară pe perpendiculară, până la dreapta forței."
+- "**Pârghia**: genul după ce e la mijloc (I sprijinul, II rezistența, III forța activă); **Fa · bF = R · bR**."
+- "**Scripete fix**: Fa = R, da = dr. **Scripete mobil**: Fa = R / 2, da = 2dr. **η = Lu / Lc**."
+- "**Centrul de greutate**: corpul sprijinit stă dacă verticala prin C cade în suprafața de sprijin."
+- "**Stabil** = Ep minimă; **instabil** = Ep maximă; **indiferent** = Ep constantă."
+greseli:
+- ["Echilibru înseamnă că un corp stă pe loc.", "Și un corp care merge rectiliniu uniform este în echilibru (R = 0)."]
+- ["Brațul forței e distanța până la punctul în care apeși.", "E distanța perpendiculară până la dreapta suport a forței."]
+- ["Scripetele fix ideal înjumătățește forța.", "Doar scripetele mobil înjumătățește forța; cel fix schimbă direcția."]
+- ["În echilibru stabil energia potențială e maximă.", "În echilibru stabil e minimă; maximă e în echilibrul instabil."]
+glosar:
+- [echilibru de translație, "R = 0"]
+- [echilibru de rotație, "M = 0"]
+- [legea pârghiilor, "Fa · bF = R · bR"]
+- [randament, "η = Lu / Lc"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul IV „Echilibrul corpurilor” (Rezumat, Activități de evaluare, Test de evaluare)."
+- "Faptele suplimentare și sursele lor sunt în fiecare lecție a unității."
+linkuri_subsol:
+- [echilibru-energie.html, "Lecția anterioară: Echilibrul corpurilor și energia potențială"]
+- [teste-u4.html, "Testele recapitulative ale unității"]
+intrebari:
+- {id: "fx-m1", at: notiuni, sec: notiuni, t: match, q: "Potrivește noțiunea cu relația ei.", pairs: [["echilibru de translație", "R = 0"], ["momentul forței", "M = F · b"], ["legea pârghiilor", "Fa · bF = R · bR"], ["scripete mobil ideal", "Fa = R / 2"]], e: "Acestea sunt relațiile principale ale unității."}
+- {id: "fx-m2", at: test, sec: test, t: num, q: "O ladă de 80 kg este ridicată uniform cu un scripete fix cu randamentul de 80% (g = 10 N/kg). Cu ce forță se trage, în newtoni?", a: 1000, e: "η = R / Fa → Fa = 800 / 0,8 = 1 000 N."}
+- {id: "fx-m3", at: teste, sec: teste, t: tf, q: "Testele recapitulative ale unității dau 1 punct din oficiu, ca la școală.", a: true, e: "9 puncte pentru întrebări și 1 punct din oficiu."}
+- {id: "fx-1", at: final, sec: notiuni, t: mcq, q: "Un corp care se poate roti în jurul unui ax este în echilibru dacă:", o: ["R = 0", "M = 0", "R = 0 și M = 0", "v = 0"], a: 2, e: "Trebuie îndeplinite ambele condiții."}
+- {id: "fx-2", at: final, sec: notiuni, t: mcq, q: "Penseta, roaba și foarfeca sunt, în ordine, pârghii de genul:", o: ["I, II, III", "III, II, I", "II, III, I", "III, I, II"], a: 1, e: "Penseta: forța activă la mijloc (III); roaba: rezistența la mijloc (II); foarfeca: sprijinul la mijloc (I)."}
+- {id: "fx-3", at: final, sec: notiuni, t: num, q: "O forță de 40 N acționează perpendicular pe o ușă, la 0,8 m de balamale. Cât este momentul forței, în N · m?", a: 32, e: "M = F · b = 40 · 0,8 = 32 N · m."}
+- {id: "fx-4", at: final, sec: notiuni, t: tf, q: "La un scripete mobil ideal, deplasarea forței active este de două ori mai mare decât deplasarea forței rezistente.", a: true, e: "da = 2 · dr."}
+- {id: "fx-5", at: final, sec: notiuni, t: mcq, q: "Un corp suspendat este în echilibru stabil când centrul său de greutate este:", o: ["deasupra punctului de suspensie", "sub punctul de suspensie", "chiar în punctul de suspensie", "în afara corpului"], a: 1, e: "Când îl deviezi, greutatea îl readuce, iar energia potențială este minimă jos."}
+- {id: "fx-6", at: final, sec: test, t: num, q: "Pe o pârghie de genul I, o piatră de 900 N are brațul de 0,3 m. Ce forță trebuie aplicată la un braț de 1,8 m, în newtoni?", a: 150, e: "Fa = R · bR / bF = 900 · 0,3 / 1,8 = 150 N."}
+- {id: "fx-7", at: final, sec: notiuni, t: tf, q: "Corpurile tind de la sine spre poziția cu energie potențială maximă.", a: false, e: "Tind spre energia potențială minimă, adică spre echilibrul stabil."}
+- {id: "fx-8", at: final, sec: notiuni, t: mcq, q: "Un camion se răstoarnă pe un drum înclinat atunci când:", o: ["verticala prin centrul de greutate iese din suprafața de sprijin", "are roți mari", "merge încet", "centrul de greutate e jos"], a: 0, e: "Atunci momentul greutății nu mai poate fi echilibrat de momentele normalelor."}

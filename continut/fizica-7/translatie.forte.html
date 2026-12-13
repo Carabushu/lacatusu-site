@@ -1,0 +1,64 @@
+<div class="lab" id="lab-forte">
+<h3>Laborator: inelul tras de trei forțe</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: echilibrează inelul</button></div>
+<svg viewBox="0 0 400 340" role="img" aria-label="Un inel în centru, cu trei săgeți care reprezintă forțele și o săgeată punctată pentru rezultantă"></svg>
+<div class="tabs" data-k="f"></div>
+<div class="tabs"><button data-d="F-" aria-label="forță mai mică">− mărime</button><button data-d="F+" aria-label="forță mai mare">+ mărime</button><button data-d="a+" aria-label="rotește în sens antiorar">⟲ rotește</button><button data-d="a-" aria-label="rotește în sens orar">⟳ rotește</button></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Model simplificat: inelul este un punct material; fiecare pătrățel de pe grilă înseamnă 1 N. Săgeata punctată este rezultanta R.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-forte'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const COL = ['#e63946', '#2a9d8f', '#e9a03b'], CX = 200, CY = 170, S = 16;
+let F = [{F: 4, a: 0}, {F: 3, a: 90}, {F: 5, a: 233}], sel = 2, mode = 'ex', step = 15, locked = [false, false, false], wins = 0;
+const rad = d => d * Math.PI / 180, f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+function res() { let x = 0, y = 0; F.forEach(f => { x += f.F * Math.cos(rad(f.a)); y += f.F * Math.sin(rad(f.a)); }); return {x, y, m: Math.hypot(x, y)}; }
+function arrow(x, y, col, dash, lab2) {
+  const L = Math.hypot(x, y); if (L < 0.05) return '';
+  const ex = CX + x * S, ey = CY - y * S, ux = x / L, uy = -y / L, h = 12;
+  const bx = ex - ux * h, by = ey - uy * h;
+  return `<line x1="${CX}" y1="${CY}" x2="${bx}" y2="${by}" stroke="${col}" stroke-width="${dash ? 3 : 5}" ${dash ? 'stroke-dasharray="6 5"' : ''} stroke-linecap="round"/>` +
+    `<path d="M${ex} ${ey} L${bx - uy * 7} ${by + ux * 7} L${bx + uy * 7} ${by - ux * 7}Z" fill="${col}"/>` +
+    (lab2 ? `<text x="${ex + ux * 16}" y="${ey + uy * 16 + 5}" font-size="20" font-weight="700" fill="${col}" text-anchor="middle">${lab2}</text>` : '');
+}
+function draw() {
+  let g = '<g stroke="currentColor" stroke-opacity=".12">';
+  for (let i = -13; i <= 13; i++) g += `<line x1="${CX + i * S}" y1="0" x2="${CX + i * S}" y2="340"/>`;
+  for (let j = -11; j <= 11; j++) g += `<line x1="0" y1="${CY + j * S}" x2="400" y2="${CY + j * S}"/>`;
+  g += '</g>';
+  const r = res();
+  F.forEach((f, i) => g += arrow(f.F * Math.cos(rad(f.a)), f.F * Math.sin(rad(f.a)), COL[i], false, 'F' + '₁₂₃'[i]));
+  if (mode === 'ex' || r.m < 0.35) g += arrow(r.x, r.y, 'currentColor', true, r.m >= 0.35 ? 'R' : '');
+  g += `<circle cx="${CX}" cy="${CY}" r="10" fill="none" stroke="currentColor" stroke-width="4"/>`;
+  svg.innerHTML = g;
+  const ok = r.m < 0.35;
+  const list = F.map((f, i) => `<span style="color:${COL[i]};font-weight:700">F${'₁₂₃'[i]}</span> = ${f.F} N la ${((f.a % 360) + 360) % 360}°`).join(' · ');
+  if (mode === 'ex') out.innerHTML = `${list}<br><b>Rezultanta R ≈ ${f1(r.m)} N</b>. ${ok ? '<span style="color:var(--good)">✔ Inelul este în echilibru de translație (R ≈ 0).</span>' : 'Inelul nu este în echilibru: ar porni pe direcția săgeții punctate.'}<br><span style="color:var(--mute)">Alege o forță din butoanele colorate, apoi schimbă-i mărimea sau direcția.</span>`;
+  else out.innerHTML = `<b>Provocarea ${wins + 1}:</b> F₁ și F₂ sunt fixe. Potrivește <b style="color:${COL[2]}">F₃</b> (mărime și direcție) ca inelul să rămână în echilibru.<br>${list}<br>${ok ? `<span style="color:var(--good)">✔ Reușit! R ≈ ${f1(r.m)} N. F₃ are aceeași mărime ca F₁₂ (rezultanta lui F₁ și F₂) și sens opus.</span> <button data-next>Altă provocare</button>` : `Acum R ≈ ${f1(r.m)} N. ${r.m < 1.5 ? 'Aproape!' : ''}`}`;
+  const nb = out.querySelector('[data-next]'); if (nb) nb.onclick = ask;
+}
+function tabs() {
+  lab.querySelector('[data-k="f"]').innerHTML = F.map((f, i) => `<button data-i="${i}" aria-pressed="${i === sel}" ${locked[i] ? 'disabled style="opacity:.45"' : ''} style="border-color:${COL[i]}">F${'₁₂₃'[i]}</button>`).join('');
+  lab.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { if (locked[+b.dataset.i]) return; sel = +b.dataset.i; tabs(); });
+}
+lab.querySelectorAll('[data-d]').forEach(b => b.onclick = () => {
+  const f = F[sel], d = b.dataset.d;
+  if (d === 'F-') f.F = Math.max(1, f.F - 1); if (d === 'F+') f.F = Math.min(10, f.F + 1);
+  if (d === 'a+') f.a = (f.a + step) % 360; if (d === 'a-') f.a = (f.a - step + 360) % 360;
+  draw();
+});
+const PUZ = [[{F: 4, a: 0}, {F: 3, a: 90}], [{F: 6, a: 0}, {F: 8, a: 90}], [{F: 5, a: 90}, {F: 5, a: 210}], [{F: 3, a: 0}, {F: 4, a: 270}], [{F: 7, a: 30}, {F: 7, a: 150}], [{F: 2, a: 0}, {F: 2, a: 120}]];
+function ask() {
+  const p = PUZ[wins % PUZ.length];
+  F = [{...p[0]}, {...p[1]}, {F: 1, a: 0}]; sel = 2; locked = [true, true, false]; step = 5; tabs(); draw();
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m;
+  if (mode === 'joc') { wins = 0; ask(); } else { locked = [false, false, false]; step = 15; F = [{F: 4, a: 0}, {F: 3, a: 90}, {F: 5, a: 225}]; sel = 2; tabs(); draw(); }
+}));
+lab.addEventListener('click', e => { if (e.target.dataset && e.target.dataset.next !== undefined && mode === 'joc') { wins++; } }, true);
+tabs(); draw();
+}
+</script>

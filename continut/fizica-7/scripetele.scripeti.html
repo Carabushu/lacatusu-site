@@ -1,0 +1,70 @@
+<div class="lab" id="lab-scripeti">
+<h3>Laborator: trage de fir</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: calculează</button></div>
+<div class="tabs" data-k="tip"><button data-t="fix" aria-pressed="true">Scripete fix</button><button data-t="mobil" aria-pressed="false">Scripete mobil</button><button data-t="compus" aria-pressed="false">Fix + mobil</button></div>
+<div class="grid">
+<svg viewBox="0 0 320 300" role="img" aria-label="Scripetele ales, frânghia, corpul ridicat și mâna care trage"></svg>
+<div>
+<div class="p-ex"><div class="tabs"><span style="align-self:center">Masa corpului:</span><button data-dm="-1" aria-label="masă mai mică">−</button><b data-v="m" style="align-self:center;min-width:3.5em;text-align:center"></b><button data-dm="1" aria-label="masă mai mare">+</button></div>
+<div class="tabs"><button data-pull="1">Trage 1 m de fir</button><button data-pull="0">Coboară corpul</button></div></div>
+<div class="p-joc tabs" style="display:none"><input type="text" inputmode="decimal" aria-label="Răspunsul tău" style="font:inherit;width:7em;min-height:44px;padding:6px 10px;border-radius:8px;border:1px solid var(--line)"><button data-ok>Verifică</button></div>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Scripeți și fire ideale (fără masă, fără frecări); g = 10 N/kg.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-scripeti'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), inp = lab.querySelector('input');
+let tip = 'fix', m = 50, pulled = 0, mode = 'ex', q = null, wins = 0;
+const K = 26, f1 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const ratio = () => tip === 'fix' ? 1 : 2;
+function draw() {
+  const rise = pulled / ratio(), R = m * 10, Fa = R / ratio();
+  let g = '<path d="M20 18 H300" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><g stroke="currentColor" stroke-opacity=".4">' + [40, 80, 120, 160, 200, 240, 280].map(x => `<line x1="${x}" y1="18" x2="${x - 10}" y2="6"/>`).join('') + '</g>';
+  const wheel = (cx, cy, r) => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#7b2cbf" stroke-width="5"/><circle cx="${cx}" cy="${cy}" r="4" fill="#7b2cbf"/>`;
+  const rope = d => `<path d="${d}" fill="none" stroke="#9c6644" stroke-width="3"/>`;
+  const box = (cx, top) => `<rect x="${cx - 28}" y="${top}" width="56" height="44" rx="6" fill="#2a9d8f"/><text x="${cx}" y="${top + 28}" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">${R} N</text>`;
+  const hand = (x, y, dir) => `<circle cx="${x}" cy="${y}" r="9" fill="#e63946"/><path d="M${x} ${y + dir * 12} v${dir * 30}" stroke="#e63946" stroke-width="4"/><path d="M${x - 7} ${y + dir * 34} L${x} ${y + dir * 46} L${x + 7} ${y + dir * 34}Z" fill="#e63946"/><text x="${x + 14}" y="${y + dir * 30}" font-size="14" font-weight="700" fill="#e63946">${f1(Fa)} N</text>`;
+  if (tip === 'fix') {
+    const top = 230 - rise * K, hy = 120 + pulled * K;
+    g += `<line x1="140" y1="18" x2="140" y2="40" stroke="currentColor" stroke-width="3"/>` + rope(`M116 ${top} V60 A24 24 0 0 1 164 60 V${hy}`) + wheel(140, 60, 24) + box(116, top) + hand(164, hy, 1);
+  } else if (tip === 'mobil') {
+    const cy = 200 - rise * K, hy = 150 - pulled * K;
+    g += rope(`M96 18 V${cy} A24 24 0 0 0 144 ${cy} V${hy}`) + wheel(120, cy, 24) + `<line x1="120" y1="${cy}" x2="120" y2="${cy + 36}" stroke="currentColor" stroke-width="3"/>` + box(120, cy + 36) + hand(144, hy, -1);
+  } else {
+    const cy = 200 - rise * K, hy = 140 + pulled * K;
+    g += `<line x1="186" y1="18" x2="186" y2="62" stroke="currentColor" stroke-width="3"/>` + rope(`M96 18 V${cy} A24 24 0 0 0 144 ${cy} V60 A28 28 0 0 1 228 60 V${hy}`) + wheel(120, cy, 24) + wheel(186, 62, 38) + `<line x1="120" y1="${cy}" x2="120" y2="${cy + 36}" stroke="currentColor" stroke-width="3"/>` + box(120, cy + 36) + hand(228, hy, 1);
+  }
+  svg.innerHTML = g;
+  lab.querySelector('[data-v="m"]').textContent = m + ' kg';
+  if (mode === 'ex') out.innerHTML = `<b>R = ${R} N</b> → <b>Fa = ${f1(Fa)} N</b>${tip === 'fix' ? ' (Fa = R)' : ' (Fa = R / 2)'}<br>Ai tras <b>${pulled} m</b> de fir; corpul a urcat <b>${f1(rise)} m</b>${tip === 'fix' ? ' (da = dr)' : ' (da = 2 · dr)'}.<br><span style="color:var(--mute)">Lucrul tău: ${f1(Fa)} · ${pulled} = ${f1(Fa * pulled)} J · Lucrul util: ${R} · ${f1(rise)} = ${f1(R * rise)} J</span>`;
+}
+function setTip(t) { tip = t; pulled = 0; lab.querySelectorAll('[data-t]').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === t)); }
+lab.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { if (mode === 'joc') return; setTip(b.dataset.t); draw(); });
+lab.querySelectorAll('[data-dm]').forEach(b => b.onclick = () => { m = Math.max(10, Math.min(100, m + 10 * b.dataset.dm)); draw(); });
+lab.querySelectorAll('[data-pull]').forEach(b => b.onclick = () => { pulled = b.dataset.pull === '1' ? Math.min(4, pulled + 1) : 0; draw(); });
+const NAME = {fix: 'un scripete fix', mobil: 'un scripete mobil', compus: 'un scripete compus (fix + mobil)'};
+function ask() {
+  const t = ['fix', 'mobil', 'compus'][Math.floor(Math.random() * 3)]; setTip(t);
+  m = [20, 30, 40, 50, 60, 80, 100][Math.floor(Math.random() * 7)]; const R = m * 10, r = ratio(), h = [1, 2, 3, 4, 5][Math.floor(Math.random() * 5)];
+  const k = Math.floor(Math.random() * 3); pulled = 0; draw(); inp.value = '';
+  q = k === 0 ? {t: `Cu ${NAME[t]} ridici uniform un corp de <b>${m} kg</b>. Cu ce forță tragi (în N)?`, a: R / r, e: `R = ${R} N; ${r === 1 ? 'Fa = R' : 'Fa = R / 2'} = ${R / r} N.`}
+    : k === 1 ? {t: `Cu ${NAME[t]} vrei să ridici corpul cu <b>${h} m</b>. Cât fir tragi (în m)?`, a: h * r, e: r === 1 ? `da = dr = ${h} m.` : `da = 2 · dr = ${2 * h} m.`}
+    : {t: `Cu ${NAME[t]} tragi cu <b>${R / r} N</b>. Ce greutate are corpul ridicat uniform (în N)?`, a: R, e: r === 1 ? `R = Fa = ${R} N.` : `R = 2 · Fa = ${R} N.`};
+  out.innerHTML = `<b>Problema ${wins + 1}:</b> ${q.t}<div class="fb" style="margin-top:6px"></div>`;
+}
+lab.querySelector('[data-ok]').onclick = () => {
+  if (!q) return; const v = parseFloat(inp.value.replace(',', '.')), fb = out.querySelector('.fb');
+  if (isNaN(v)) { fb.textContent = 'Scrie un număr.'; return; }
+  if (Math.abs(v - q.a) < 0.01) { wins++; fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q.e} <button data-next>Altă problemă</button>`; fb.querySelector('[data-next]').onclick = ask; }
+  else fb.innerHTML = '<span style="color:var(--bad)">✘ Nu încă.</span> Scripetele fix: Fa = R și da = dr. Scripetele mobil: Fa = R / 2 și da = 2 · dr.';
+};
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; lab.querySelector('.p-ex').style.display = mode === 'ex' ? 'block' : 'none'; lab.querySelector('.p-joc').style.display = mode === 'joc' ? 'flex' : 'none';
+  if (mode === 'joc') { wins = 0; ask(); } else { pulled = 0; draw(); }
+}));
+draw();
+}
+</script>

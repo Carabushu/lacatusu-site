@@ -1,0 +1,190 @@
+slug: parghia
+titlu: "Pârghia (pârghii în sistemul locomotor)"
+eticheta: "Fizică · Unitatea 4 · Lecția 3 din 6"
+intrebare: "Cum ridică un copil de 25 kg un adult de 40 kg pe balansoar?"
+intro: "Foarfeca, roaba, penseta, cumpăna fântânii și chiar brațul tău sunt **pârghii**. Afli ce sunt **forța activă**, **forța rezistentă** și **punctul de sprijin**, cum recunoști cele **trei genuri** de pârghii și cum calculezi cu **legea pârghiilor**."
+durata: cam 35 de minute
+descriere: "Pârghia pentru clasa a VII-a: mecanisme simple, forța activă și forța rezistentă, punctul de sprijin, pârghiile de gradul I, II și III, legea pârghiilor, randamentul pârghiei, pârghii în corpul omenesc (capul, statul pe vârfuri, brațul)."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un balansoar: copilul mai ușor stă departe de punctul de sprijin, adultul mai greu stă aproape, și scândura e orizontală">
+  <path d="M200 236 L172 300 H228Z" fill="#fff"/>
+  <rect x="30" y="222" width="340" height="14" rx="5" fill="#fff"/>
+  <g fill="#fff"><circle cx="50" cy="160" r="15"/><path d="M36 222 V186 a14 14 0 0 1 28 0 V222Z"/><circle cx="294" cy="140" r="19"/><path d="M275 222 V172 a19 19 0 0 1 38 0 V222Z"/></g>
+  <g stroke="#fff" stroke-width="3"><path d="M50 322 H194 M206 322 H294" stroke-dasharray="7 6"/><path d="M50 312 V332 M200 312 V332 M294 312 V332"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-weight="700"><text x="50" y="125" font-size="20">25 kg</text><text x="294" y="105" font-size="20">40 kg</text><text x="125" y="352" font-size="18">2 m</text><text x="247" y="352" font-size="18">1,25 m</text><text x="200" y="390" font-size="24">Fa · bF = R · bR</text></g>
+  </svg>
+ghiceste:
+  intrebare: "Ana (25 kg) stă la capătul unui balansoar lung de 4 m, adică la 2 m de mijloc. Unde trebuie să stea Vlad (40 kg) ca balansoarul să rămână orizontal?"
+  variante: "a) Tot la 2 m de mijloc, la celălalt capăt · b) La 1,25 m de mijloc · c) Chiar pe punctul de sprijin"
+  raspuns: |
+    **b)** Cel mai greu trebuie să stea mai aproape de punctul de sprijin. Momentele trebuie să fie egale: 250 N · 2 m = 400 N · x, deci x = 500 / 400 = **1,25 m**. Asta e **legea pârghiilor**: forța mai mică are brațul mai mare.
+toc_extra:
+- [corp, romania, În România]
+sectiuni:
+- id: mecanisme
+  titlu: "Mecanisme simple. Ce este pârghia"
+  toc: Pârghia
+  md: |
+    Foarfeca, penseta, cleștele de spart nuci, roaba, balansoarul, capsatorul, clanța, ciocanul, mătura: pentru fizician, toate sunt **pârghii**. Ele fac parte din **mecanismele simple**.
+
+    :::cards
+    **Mecanism simplu** dispozitiv pus în mișcare de o **forță activă (Fa)**, care deplasează punctul de aplicație al altei forțe, **forța rezistentă (R)**.
+    **Pârghia** o **bară rigidă** care se poate roti în jurul unui **punct de sprijin (O)**, asupra căreia acționează o forță activă și o forță rezistentă.
+    **Brațele** bF = distanța de la O la dreapta forței active; bR = distanța de la O la dreapta forței rezistente.
+    :::
+
+    Forța activă este cea pe care o faci tu (sau un mușchi, un motor). Forța rezistentă este cea pe care vrei s-o învingi: greutatea unei pietre, rezistența unei nuci, greutatea unei găleți cu apă.
+
+    :::test
+    Manualul spune că mecanismele simple sunt folosite „pentru a crește forța exercitată de mușchi”.
+    ---
+    Asta e adevărat doar pentru unele pârghii. Pârghiile de **gradul III** (penseta, brațul tău) cer o forță **mai mare** decât rezistența, dar mută capătul **mai repede și pe o distanță mai mare**. Regula generală a mecanismelor simple: **ce câștigi la forță pierzi la distanță** (și invers); lucrul mecanic făcut nu scade.
+    :::
+
+    [[mini]]
+- id: genuri
+  titlu: "Cele trei genuri de pârghii"
+  toc: Genuri
+  md: |
+    Ce contează este **ce se află la mijloc**: punctul de sprijin, rezistența sau forța activă.
+
+    | Genul (gradul) | La mijloc este | Exemple |
+    |---|---|---|
+    | **I** | **punctul de sprijin** O (între Fa și R) | balansoarul, foarfeca, cleștele, cumpăna fântânii |
+    | **II** | **forța rezistentă** R (între O și Fa) | roaba, spărgătorul de nuci, desfăcătorul de capace |
+    | **III** | **forța activă** Fa (între O și R) | penseta, undița, antebrațul ridicat de biceps |
+
+    Un truc de memorare, după ce e la mijloc: **I = sprijin, II = rezistență, III = forță activă** (ordinea „S, R, F”).
+
+    [[mini]]
+- id: legea
+  titlu: "Legea pârghiilor"
+  toc: Legea
+  md: |
+    O pârghie este în echilibru dacă sunt îndeplinite **ambele** condiții de echilibru, cea de translație și cea de rotație. Pentru o pârghie de gradul I, cu masa neglijabilă:
+
+    :::cards
+    **Translație** în punctul de sprijin acționează normala: **N = Fa + R**.
+    **Rotație** față de O: **Fa · bF = R · bR**.
+    :::
+
+    :::box Legea pârghiilor
+    **Fa / R = bR / bF**: forțele sunt **invers proporționale** cu brațele lor. Forța cu brațul mai mare poate fi mai mică. Legea se aplică **la orice gen** de pârghie.
+    :::
+
+    :::box Exemplu rezolvat: ranga
+    Un bloc de piatră de **240 kg** (G = 2 400 N) este ridicat cu o rangă lungă de **2,8 m**, sprijinită la **2,2 m** de capătul unde apasă omul. Brațul forței active este bF = 2,2 m, iar al rezistenței bR = 2,8 − 2,2 = 0,6 m.
+
+    Fa = R · bR / bF = 2 400 · 0,6 / 2,2 ≈ **655 N**. Omul apasă cu o forță de aproape patru ori mai mică decât greutatea pietrei.
+    :::
+
+    :::box Exemplu rezolvat: cleștele
+    Un clește taie un cui aflat la **3 cm** de articulație, iar mâna strânge la **15 cm** de articulație, cu **600 N**.
+
+    R = Fa · bF / bR = 600 · 15 / 3 = **3 000 N**. Brațul de cinci ori mai lung înmulțește forța de cinci ori.
+    :::
+
+    [[lab balansoar]]
+
+    :::sci Arhimede și Pământul
+    Lui **Arhimede** (secolul al III-lea î.Hr.) i se atribuie fraza „Dați-mi un punct de sprijin și o pârghie și voi mișca Pământul”. N-a scris-o el: o povestesc autori de mai târziu, ca **Plutarh** (secolul I) și Ioannes **Tzetzes** (secolul al XII-lea). Ideea e corectă după legea pârghiilor, dar pârghia ar fi trebuit să fie de neimaginat de lungă, iar capătul ei s-ar fi deplasat pe distanțe uriașe pentru o mișcare abia măsurabilă a Pământului.
+    :::
+
+    [[mini]]
+- id: randament
+  titlu: "Randamentul pârghiei"
+  toc: Randament
+  md: |
+    O pârghie reală are și ea frecări, iar bara are masă. De aceea lucrul mecanic consumat (al forței active, **Lc**) este puțin mai mare decât cel util (al forței rezistente, **Lu**). Raportul lor este **randamentul**, pe care l-ai învățat în capitolul despre lucrul mecanic:
+
+    :::box Exemplu rezolvat
+    De brațul scurt al unei pârghii atârnă un corp de **100 kg** (G = 1 000 N). La celălalt capăt apeși cu **F = 250 N**. Corpul urcă **0,08 m** în timp ce mâna coboară **0,4 m**.
+
+    Lu = G · h₁ = 1 000 · 0,08 = 80 J. Lc = F · h₂ = 250 · 0,4 = 100 J.
+
+    **η = Lu / Lc = 80 / 100 = 0,8 = 80%**.
+    :::
+
+    Observă: forța ta a fost de 4 ori mai mică decât greutatea, dar mâna a mers de 5 ori mai mult. Câștigul la forță se plătește cu drum mai lung.
+
+    :::box Pentru curioși: roata de la Falkirk
+    În Scoția funcționează din **2002** **Falkirk Wheel**, singurul lift rotativ pentru vapoare din lume. E o pârghie uriașă cu două brațe; la capete are câte o cuvă plină cu apă. O barcă intrată în cuvă dislocă exact atâta apă cât cântărește, așa că cele două brațe rămân mereu în echilibru. De aceea, o jumătate de rotație consumă doar circa **1,5 kWh**, cu motoare de **22,5 kW**.
+
+    Manualul spune că roata leagă canale aflate la o diferență de nivel de 35 m. Diferența totală e într-adevăr de 35 m, dar roata ridică bărcile **24 m**; restul de **11 m** îl urcă prin **două ecluze**. 35 m este și diametrul roții.
+    :::
+
+    [[fig falkirk-wheel.webp | Roata de la Falkirk, o structură de oțel care se rotește, cu două cuve pentru bărci | Falkirk Wheel, Scoția. Foto: Sean Mack, CC BY 2.5, prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FalkirkWheelSide_2004_SeanMcClean.jpg).]]
+
+    [[mini]]
+- id: corp
+  titlu: "Pârghii în corpul tău"
+  toc: În corp
+  md: |
+    Corpul tău se mișcă printr-un sistem de pârghii (ai învățat despre oase, mușchi și articulații la biologie):
+
+    :::cards
+    **Punctul de sprijin (O)** articulațiile
+    **Forța activă (Fa)** forța mușchilor care se contractă
+    **Forța rezistentă (R)** greutatea unei părți a corpului, plus greutatea unui obiect ținut
+    :::
+
+    | Exemplu | Genul | Cine e cine |
+    |---|---|---|
+    | **Capul** pe coloana vertebrală | **I** (pârghie de **echilibru**) | O = vertebra **atlas**; R = greutatea capului; Fa = mușchii cefei, care opresc căderea capului în față |
+    | **Stai pe vârfuri** | **II** (pârghie de **forță**) | O = articulațiile degetelor de la picior; R = greutatea corpului; Fa = mușchii gambei, prin **tendonul lui Ahile**, pe călcâi |
+    | **Ridici un obiect** îndoind cotul | **III** (pârghie de **deplasare**) | O = articulația **cotului**; Fa = mușchiul **biceps**; R = antebrațul, mâna și obiectul |
+
+    :::ro Fântâna cu cumpănă
+    În **Câmpia Română** și în **Bărăgan** încă se mai văd fântâni cu cumpănă, deși multe au dispărut. Cumpăna este o pârghie de **gradul I**: o prăjină lungă, sprijinită pe un stâlp, cu găleata (ciutura) atârnată la un capăt. Pe brațul scurt se pune o **contragreutate**, de obicei o piatră grea. Când tragi găleata plină în sus, contragreutatea face aproape tot efortul. Dispozitive asemănătoare se foloseau în Mesopotamia acum peste 4 000 de ani.
+    :::
+
+    [[fig fantana-cumpana.webp | Fântână cu cumpănă: un stâlp, o prăjină lungă și o găleată atârnată deasupra fântânii | Fântână cu cumpănă. Foto: Superbe777, CC BY-SA 4.0, prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fantana_cu_cumpana.jpg).]]
+
+    [[mini]]
+pe_scurt:
+- "**Pârghia** = bară rigidă care se poate roti în jurul unui **punct de sprijin (O)**; asupra ei acționează **forța activă (Fa)** și **forța rezistentă (R)**."
+- "**Genul I**: punctul de sprijin la mijloc (balansoar, foarfecă). **Genul II**: rezistența la mijloc (roabă, spărgător de nuci). **Genul III**: forța activă la mijloc (pensetă, antebraț)."
+- "**Legea pârghiilor**: **Fa · bF = R · bR**, adică Fa / R = bR / bF (pentru orice gen)."
+- "La genul I, în punctul de sprijin: **N = Fa + R**."
+- "**Randamentul**: η = Lu / Lc = R · h_R / (Fa · h_a). Ce câștigi la forță pierzi la distanță."
+- "**În corp**: capul pe atlas = gen I; statul pe vârfuri = gen II; ridicarea cu biceps = gen III."
+greseli:
+- ["Genul pârghiei depinde de lungimea ei.", "Genul depinde de ce se află la mijloc: punctul de sprijin (I), rezistența (II) sau forța activă (III)."]
+- ["Legea pârghiilor e valabilă doar pentru balansoar.", "Se aplică la toate pârghiile, de orice gen."]
+- ["Forța mai mare trebuie să aibă brațul mai mare.", "Invers: forța mai mică are brațul mai mare (Fa · bF = R · bR)."]
+- ["Orice pârghie micșorează forța de care ai nevoie.", "Pârghiile de gradul III cer o forță mai mare decât rezistența, dar câștigă la viteză și distanță."]
+glosar:
+- [mecanism simplu, "dispozitiv în care o forță activă deplasează punctul de aplicație al unei forțe rezistente"]
+- [pârghie, "bară rigidă care se poate roti în jurul unui punct de sprijin"]
+- [forță activă, "forța care pune mecanismul în mișcare (a omului, a mușchiului, a motorului)"]
+- [forță rezistentă, "forța învinsă de mecanism (greutatea corpului ridicat, rezistența materialului tăiat)"]
+- [legea pârghiilor, "Fa · bF = R · bR"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul IV, lecția „Pârghia (tratare interdisciplinară – pârghii în sistemul locomotor)” (definițiile, genurile, legea, problemele rezolvate și propuse)."
+- "[Lever](https://en.wikipedia.org/wiki/Lever) și [Mechanical advantage](https://en.wikipedia.org/wiki/Mechanical_advantage) (Wikipedia): genurile pârghiilor, câștigul la forță și pierderea la distanță."
+- "[Falkirk Wheel](https://en.wikipedia.org/wiki/Falkirk_Wheel) (Wikipedia): deschisă în 2002, ridică bărcile 24 m, încă 11 m prin două ecluze, diametru 35 m, 1,5 kWh pe jumătate de rotație, motoare de 22,5 kW."
+- "[Archimedes: quotations about the lever](https://math.nyu.edu/Archimedes/Lever/LeverQuotes.html) (New York University): fraza atribuită lui Arhimede, la Plutarh și Tzetzes."
+- "[Shadoof](https://en.wikipedia.org/wiki/Shadoof) (Wikipedia): cumpăna cu contragreutate, folosită în Mesopotamia din jurul anului 2200 î.Hr."
+- "[Fântânile cu ciutură și cumpănă, pe cale de dispariție în Câmpia Română](https://adevarul.ro/blogurile-adevarul/foto-fantanile-cu-ciutura-si-cumpana-pe-cale-de-1483953.html) (Adevărul, 2013): fântânile din Câmpia Română și Bărăgan."
+- "[Tip toe](https://www.sciencelearn.org.nz/images/2375-tip-toe) (Science Learning Hub): statul pe vârfuri ca pârghie de gradul II."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [momentul-fortei.html, "Lecția anterioară: Momentul forței"]
+- [scripetele.html, "Lecția următoare: Scripetele"]
+- [../biologie-7/oasele.html, "Biologie: Sistemul osos"]
+intrebari:
+- {id: "fp-m1", at: mecanisme, sec: mecanisme, t: mcq, q: "Pârghia este:", o: ["o roată cu un șanț", "o bară rigidă care se poate roti în jurul unui punct de sprijin", "un resort", "o suprafață înclinată"], a: 1, e: "Asupra barei acționează forța activă și forța rezistentă."}
+- {id: "fp-m2", at: genuri, sec: genuri, t: mcq, q: "La o roabă, roata este punctul de sprijin, încărcătura este la mijloc, iar mâinile ridică mânerele. Roaba este o pârghie de genul:", o: ["I", "II", "III", "nu este pârghie"], a: 1, e: "Rezistența (încărcătura) este între punctul de sprijin și forța activă: genul II."}
+- {id: "fp-m3", at: genuri, sec: genuri, t: tf, q: "Penseta este o pârghie de genul III, pentru că forța activă se află între punctul de sprijin și forța rezistentă.", a: true, e: "Degetele apasă la mijloc, articulația e la un capăt, obiectul prins la celălalt."}
+- {id: "fp-m4", at: legea, sec: legea, t: num, q: "Un clește taie o sârmă aflată la 2 cm de articulație. Mâna strânge cu 300 N la 12 cm de articulație. Cât este forța care acționează asupra sârmei, în newtoni?", a: 1800, e: "R = Fa · bF / bR = 300 · 12 / 2 = 1 800 N."}
+- {id: "fp-m5", at: legea, sec: legea, t: num, q: "Pe un balansoar, un copil de 30 kg stă la 2 m de punctul de sprijin. La câți metri trebuie să stea, de cealaltă parte, tatăl lui de 60 kg?", a: 1, e: "300 · 2 = 600 · x → x = 1 m."}
+- {id: "fp-m6", at: randament, sec: randament, t: num, q: "Cu o pârghie ridici un corp de 500 N cu 0,1 m, apăsând cu 125 N pe o distanță de 0,5 m. Cât este randamentul, în procente?", a: 80, e: "Lu = 500 · 0,1 = 50 J; Lc = 125 · 0,5 = 62,5 J; η = 50 / 62,5 = 0,8 = 80%."}
+- {id: "fp-m7", at: corp, sec: corp, t: mcq, q: "Când ridici un obiect îndoind cotul, antebrațul este o pârghie de genul:", o: ["I", "II", "III", "nu este pârghie"], a: 2, e: "Cotul = punct de sprijin, bicepsul (forța activă) se prinde între cot și mână, obiectul = rezistența: genul III."}
+- {id: "fp-1", at: final, sec: genuri, t: match, q: "Potrivește obiectul cu genul pârghiei.", pairs: [["foarfeca", "genul I"], ["spărgătorul de nuci", "genul II"], ["undița", "genul III"]], e: "Foarfeca are articulația la mijloc; spărgătorul de nuci are nuca la mijloc; la undiță mâna din față (forța activă) e între mâna de la capăt și pește."}
+- {id: "fp-2", at: final, sec: corp, t: mcq, q: "Când te ridici pe vârfurile picioarelor, laba piciorului acționează ca o pârghie de genul:", o: ["I", "II", "III", "IV"], a: 1, e: "Așa cere manualul: sprijinul la degete, greutatea corpului la mijloc, forța mușchilor gambei pe călcâi."}
+- {id: "fp-3", at: final, sec: legea, t: mcq, q: "Legea pârghiilor se scrie:", o: ["Fa · R = bF · bR", "Fa · bF = R · bR", "Fa + bF = R + bR", "Fa / bF = R / bR"], a: 1, e: "Momentele celor două forțe față de punctul de sprijin sunt egale."}
+- {id: "fp-4", at: final, sec: legea, t: num, q: "La fântâna cu cumpănă, găleata plină are 250 N și atârnă la capătul A. Raportul brațelor este OA / OB = 2. Ce greutate, în newtoni, trebuie să aibă contragreutatea din B ca găleata să fie ridicată fără efort?", a: 500, e: "G · OA = Gx · OB → Gx = 250 · 2 = 500 N (adică 50 kg)."}
+- {id: "fp-5", at: final, sec: legea, t: num, q: "La o pârghie de gen I cu masa neglijabilă, Fa = 200 N și R = 600 N. Cât este forța normală din punctul de sprijin, în newtoni?", a: 800, e: "N = Fa + R = 200 + 600 = 800 N."}
+- {id: "fp-6", at: final, sec: mecanisme, t: tf, q: "La orice pârghie, forța activă este mai mică decât forța rezistentă.", a: false, e: "La pârghiile de gradul III forța activă este mai mare decât rezistența; în schimb, capătul se mișcă mai mult și mai repede."}
+- {id: "fp-7", at: final, sec: corp, t: tf, q: "Capul sprijinit pe coloana vertebrală este o pârghie de genul I, cu punctul de sprijin pe vertebra atlas.", a: true, e: "Rezistența e greutatea capului, forța activă e a mușchilor cefei; sprijinul e la mijloc."}
+- {id: "fp-8", at: final, sec: legea, t: num, q: "Pe o pârghie lungă de 1 m, de brațul scurt de 20 cm atârnă un corp de 12 kg. Ce forță trebuie aplicată la capătul brațului lung (80 cm), în newtoni?", a: 30, e: "Fa = R · bR / bF = 120 · 20 / 80 = 30 N."}

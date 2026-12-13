@@ -1,0 +1,169 @@
+slug: centrul-greutate
+titlu: "Centrul de greutate"
+eticheta: "Fizică · Unitatea 4 · Lecția 5 din 6"
+intrebare: "De ce se răstoarnă mai ușor un camion încărcat cu baloți până sus decât unul încărcat cu fier?"
+intro: "Fiecare corp are un punct special în care se aplică greutatea lui: **centrul de greutate**. Afli unde se află la corpurile simetrice, cum îl găsești cu un **fir cu plumb** și de ce un corp stă în picioare doar dacă **verticala prin centrul de greutate cade în interiorul suprafeței de sprijin**."
+durata: cam 30 de minute
+descriere: "Centrul de greutate pentru clasa a VII-a: definiție, poziția la corpurile omogene și simetrice, centrul de greutate în afara corpului, corpul suspendat, determinarea cu firul cu plumb, corpul sprijinit și răsturnarea, centrul de greutate al unui sistem de corpuri."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un camion pe un drum înclinat; verticala dusă prin centrul de greutate cade în interiorul roților, deci camionul nu se răstoarnă">
+  <path d="M20 330 L380 250" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <g transform="translate(0 -14) rotate(-12.5 200 290)">
+  <rect x="120" y="150" width="160" height="120" rx="6" fill="#fff" opacity=".9"/>
+  <rect x="280" y="205" width="50" height="65" rx="6" fill="#fff" opacity=".9"/>
+  <circle cx="155" cy="282" r="16" fill="#fff"/><circle cx="300" cy="282" r="16" fill="#fff"/>
+  </g>
+  <circle cx="211" cy="202" r="9" fill="#e9c46a" stroke="#5a2d91" stroke-width="3"/>
+  <path d="M211 212 V286" stroke="#e9c46a" stroke-width="4" stroke-dasharray="8 6"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="232" y="190" font-size="24" fill="#5a2d91">C</text><text x="200" y="375" font-size="22">verticala prin C cade între roți</text></g>
+  </svg>
+ghiceste:
+  intrebare: "Unde se află centrul de greutate al unui inel subțire de metal (o verighetă)?"
+  variante: "a) Undeva în metalul inelului · b) În centrul inelului, unde nu e deloc metal · c) Inelul nu are centru de greutate"
+  raspuns: |
+    **b)** Inelul este omogen și simetric, deci centrul lui de greutate este **centrul de simetrie**, adică mijlocul golului. Centrul de greutate poate fi și **în afara corpului**. Dacă ai prinde inelul de trei fire legate în centru, l-ai ține perfect echilibrat.
+toc_extra:
+- [sprijin, romania, În România]
+sectiuni:
+- id: definitie
+  titlu: "Ce este centrul de greutate"
+  toc: Definiție
+  md: |
+    Un corp este format din foarte multe părți mici, și fiecare are propria greutate. Toate aceste greutăți pot fi înlocuite cu **una singură**, greutatea corpului, aplicată într-un anumit punct.
+
+    :::box Definiție
+    **Centrul de greutate** (notat **C**) este **punctul de aplicație al greutății** corpului.
+    :::
+
+    :::cards
+    **Poziție fixă** la un corp solid, centrul de greutate are o poziție fixă față de celelalte puncte ale corpului, oricum l-ai întoarce.
+    **Sprijinit în C** un corp susținut în centrul de greutate (sau într-un punct de pe verticala lui) rămâne în echilibru.
+    :::
+
+    Încearcă: pune o riglă pe un deget și mută degetul până când rigla stă orizontal. Degetul a ajuns sub centrul de greutate, la mijlocul riglei.
+
+    :::sci Centrul de greutate și centrul de masă
+    Fizicienii mai folosesc și noțiunea de **centru de masă**. Pentru corpurile obișnuite de pe Pământ, unde câmpul gravitațional e la fel peste tot, cele două puncte **coincid**. Ar fi diferite doar pentru corpuri uriașe, de mărimea munților sau a planetelor.
+    :::
+
+    [[mini]]
+- id: pozitie
+  titlu: "Unde este centrul de greutate"
+  toc: Poziția
+  md: |
+    :::box Reține
+    Centrul de greutate al unui corp **omogen** (din același material peste tot) și **simetric** este **centrul lui de simetrie**.
+    :::
+
+    | Corpul (omogen) | Centrul de greutate |
+    |---|---|
+    | cerc (disc), sferă | centrul |
+    | dreptunghi, paralelipiped | intersecția diagonalelor |
+    | cilindru | mijlocul axei |
+    | placă triunghiulară | intersecția **medianelor** |
+    | inel | centrul inelului, **în afara** materialului |
+
+    [[mini]]
+- id: suspendat
+  titlu: "Corpul suspendat. Firul cu plumb"
+  toc: Suspendat
+  md: |
+    Când agăți un corp, de exemplu un tablou sau o scândură prinsă cu un cui, poți avea trei situații:
+
+    :::cards
+    **Echilibru instabil** centrul de greutate este pe verticală, **deasupra** punctului de susținere: cea mai mică mișcare îl face să se răstoarne.
+    **Echilibru indiferent** axa de rotație trece **chiar prin centrul de greutate**: corpul rămâne în echilibru oricum l-ai așeza.
+    **Echilibru stabil** centrul de greutate este **sub** punctul de susținere: corpul revine singur.
+    :::
+
+    :::box Reține
+    Un corp suspendat este în echilibru atunci când **verticala dusă prin punctul de suspensie trece prin centrul de greutate**.
+    :::
+
+    :::box Experiment: găsește centrul de greutate al unei bucăți de carton
+    Ai nevoie de: carton gros, foarfecă, ață, o piuliță (pentru firul cu plumb), un ac sau un cui, un creion.
+
+    1. Decupează o formă neregulată din carton și fă câteva găuri mici lângă margini.
+    2. Agață cartonul de ac printr-o gaură, astfel încât să se poată roti liber. Agață și firul cu plumb (ața cu piulița) de același ac.
+    3. Când totul s-a oprit, trasează pe carton linia firului: ea trece prin centrul de greutate.
+    4. Repetă din altă gaură. Liniile se intersectează **într-un singur punct**: acela este centrul de greutate.
+    5. Verifică: sprijină cartonul orizontal pe vârful unui creion, exact în acel punct. Rămâne în echilibru.
+    :::
+
+    [[mini]]
+- id: sprijin
+  titlu: "Corpul sprijinit. Când se răstoarnă"
+  toc: Sprijinit
+  md: |
+    Un camion pe un drum înclinat rămâne pe roți cât timp **momentele normalelor** (forțele cu care drumul împinge roțile) pot echilibra **momentul greutății**. Asta se întâmplă cât timp verticala dusă prin centrul de greutate cade **între roți**. Dacă încărcătura e prea sus sau drumul prea înclinat, verticala iese în afara bazei, momentul greutății nu mai poate fi echilibrat și camionul se răstoarnă.
+
+    :::box Reține
+    Un corp așezat pe o suprafață este în echilibru atunci când **verticala dusă prin centrul de greutate cade în interiorul suprafeței de sprijin**.
+    :::
+
+    De aici vin câteva reguli practice: corpurile **scunde** și cu **bază largă** sunt mai stabile; încărcătura grea se pune **jos**; într-un autobuz, stai mai sigur cu picioarele **depărtate** (baza de sprijin mai mare).
+
+    [[lab rasturnare]]
+
+    :::ro Nadia Comăneci pe bârnă
+    La Olimpiada de la **Montreal, 1976**, **Nadia Comăneci** a primit primul 10 din istoria gimnasticii olimpice. Pe **22 iulie** a câștigat finala de la **bârnă**, tot cu nota 10. Bârna are, după normele de azi ale Federației Internaționale de Gimnastică, **10 cm** lățime, 5 m lungime și 1,25 m înălțime. Ca să nu cadă, gimnasta trebuie să-și țină centrul de greutate tot timpul pe verticala unei suprafețe de sprijin lată de numai 10 cm.
+    :::
+
+    [[mini]]
+- id: sistem
+  titlu: "Centrul de greutate al unui sistem de corpuri"
+  toc: Sistem
+  md: |
+    Pentru mai multe corpuri prinse împreună, greutatea totală se aplică în centrul de greutate al sistemului. Îl găsești cu **momentele**: momentul greutății totale față de un punct O este egal cu **suma momentelor** greutăților componente.
+
+    :::box Exemplu rezolvat: bara cu un cub la capăt
+    La capătul din dreapta al unei bare lungi de **L₁ = 12 cm** este prins un cub cu latura de **L₂ = 6 cm**. Masa cubului este **dublul** masei barei (m₂ = 2m₁). Unde este centrul de greutate față de capătul liber al barei (O)?
+
+    - Centrul barei: la L₁ / 2 = **6 cm** de O. Centrul cubului: la L₁ + L₂ / 2 = 12 + 3 = **15 cm** de O.
+    - Momentele față de O: (m₁ + m₂) · g · x = m₁ · g · 6 + m₂ · g · 15.
+    - Cu m₂ = 2m₁: 3m₁ · x = 6m₁ + 30m₁ = 36m₁ → **x = 12 cm**.
+
+    Centrul de greutate al sistemului este exact în punctul în care cubul se lipește de bară, mai aproape de corpul mai greu.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Centrul de greutate (C)** = **punctul de aplicație al greutății** corpului; la un solid, are poziție fixă în corp."
+- "La corpurile **omogene și simetrice**, C este **centrul de simetrie**; la triunghi, intersecția medianelor; poate fi și **în afara corpului** (inelul)."
+- "**Corp suspendat**: în echilibru când **verticala prin punctul de suspensie trece prin C**. C sub punct = stabil; deasupra = instabil; chiar în punct = indiferent."
+- "**Firul cu plumb** arată verticala; suspendând corpul din două puncte, liniile se intersectează în C."
+- "**Corp sprijinit**: în echilibru când **verticala prin C cade în interiorul suprafeței de sprijin**; altfel se răstoarnă."
+- "Stabilitate mare: **C jos** și **bază largă**."
+greseli:
+- ["Centrul de greutate este mereu în interiorul corpului.", "Poate fi și în afara lui, de exemplu la un inel sau la o potcoavă."]
+- ["Un corp sprijinit se răstoarnă când centrul de greutate trece de jumătatea înălțimii.", "Se răstoarnă când verticala prin centrul de greutate iese din suprafața de sprijin."]
+- ["Un camion e mai stabil cu încărcătura grea sus.", "E mai stabil cu încărcătura grea jos: centrul de greutate coboară."]
+- ["Centrul de greutate al triunghiului este la intersecția bisectoarelor.", "Este la intersecția medianelor."]
+glosar:
+- [centru de greutate, "punctul de aplicație al greutății unui corp"]
+- [corp omogen, "corp făcut din același material, cu aceeași densitate peste tot"]
+- [fir cu plumb, "fir cu un corp mic și greu la capăt, care arată direcția verticală"]
+- [suprafață de sprijin, "suprafața delimitată de punctele în care corpul se sprijină pe suport"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul IV, lecția „Centrul de greutate” (definiția, pozițiile, corpul suspendat și sprijinit, experimentul cu firul cu plumb, problema rezolvată)."
+- "[Center of mass](https://en.wikipedia.org/wiki/Center_of_mass) (Wikipedia): centrul de greutate și centrul de masă, metoda firului cu plumb, stabilitatea la răsturnare."
+- "[Gymnastics at the 1976 Summer Olympics – Women's balance beam](https://en.wikipedia.org/wiki/Gymnastics_at_the_1976_Summer_Olympics_%E2%80%93_Women%27s_balance_beam) (Wikipedia): Nadia Comăneci, aur la bârnă cu 10,000, pe 22 iulie 1976."
+- "[Balance beam](https://en.wikipedia.org/wiki/Balance_beam) (Wikipedia): dimensiunile bârnei după normele FIG (10 cm, 5 m, 1,25 m)."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [scripetele.html, "Lecția anterioară: Scripetele"]
+- [echilibru-energie.html, "Lecția următoare: Echilibrul corpurilor și energia potențială"]
+intrebari:
+- {id: "fg-m1", at: definitie, sec: definitie, t: mcq, q: "Centrul de greutate este:", o: ["punctul cel mai de jos al corpului", "punctul de aplicație al greutății corpului", "mijlocul suprafeței de sprijin", "punctul în care corpul e cel mai greu"], a: 1, e: "Definiția din manual: punctul de aplicație al greutății."}
+- {id: "fg-m2", at: pozitie, sec: pozitie, t: mcq, q: "Centrul de greutate al unei plăci triunghiulare omogene se află la intersecția:", o: ["bisectoarelor", "înălțimilor", "medianelor", "mediatoarelor"], a: 2, e: "La intersecția medianelor."}
+- {id: "fg-m3", at: pozitie, sec: pozitie, t: tf, q: "Centrul de greutate al unui inel omogen se află în afara materialului inelului.", a: true, e: "Este în centrul inelului, unde nu e material."}
+- {id: "fg-m4", at: suspendat, sec: suspendat, t: tf, q: "Un corp suspendat este în echilibru stabil când centrul său de greutate se află sub punctul de susținere.", a: true, e: "Dacă îl deviezi, greutatea îl readuce în poziția inițială."}
+- {id: "fg-m5", at: sprijin, sec: sprijin, t: mcq, q: "Un corp așezat pe o suprafață este în echilibru dacă:", o: ["centrul de greutate e cât mai sus", "verticala prin centrul de greutate cade în interiorul suprafeței de sprijin", "baza este rotundă", "masa este mică"], a: 1, e: "Dacă verticala iese din suprafața de sprijin, corpul se răstoarnă."}
+- {id: "fg-m6", at: sistem, sec: sistem, t: num, q: "Două corpuri de câte 2 kg sunt prinse la capetele unei bare ușoare lungi de 40 cm. La câți cm de un capăt este centrul de greutate al sistemului?", a: 20, e: "Corpurile sunt egale, deci centrul de greutate e la mijloc: 20 cm."}
+- {id: "fg-1", at: final, sec: suspendat, t: mcq, q: "Un corp suspendat este în echilibru atunci când verticala dusă prin punctul de suspensie:", o: ["este orizontală", "trece prin centrul de greutate", "trece prin cel mai jos punct al corpului", "nu atinge corpul"], a: 1, e: "Abia atunci greutatea nu mai are moment față de punctul de suspensie."}
+- {id: "fg-2", at: final, sec: sprijin, t: tf, q: "Un dulap înalt și îngust se răstoarnă mai greu decât o ladă scundă și lată de aceeași masă.", a: false, e: "Invers: dulapul înalt are centrul de greutate sus și baza mică; verticala lui iese mai repede din suprafața de sprijin."}
+- {id: "fg-3", at: final, sec: sprijin, t: tf, q: "Într-un autobuz care merge, ești mai stabil dacă îți depărtezi picioarele.", a: true, e: "Mărești suprafața de sprijin, iar verticala prin centrul de greutate rămâne mai ușor în interiorul ei."}
+- {id: "fg-4", at: final, sec: definitie, t: tf, q: "Un creion de 10 cm folosit până la 5 cm își schimbă poziția centrului de greutate.", a: true, e: "Creionul e omogen, deci C e la mijloc. La început era la 5 cm de capătul nefolosit; după ce creionul a ajuns la 5 cm, C e la 2,5 cm de același capăt. S-a mutat cu 2,5 cm."}
+- {id: "fg-5", at: final, sec: sistem, t: num, q: "Două sfere lipite se ating într-un punct: una de 2 kg cu raza de 10 cm și una de 3 kg cu raza de 20 cm. La câți centimetri de punctul de contact se află centrul de greutate al sistemului?", a: 8, e: "Centrele sunt la 10 cm și la 20 cm de punctul de contact, în părți opuse. x = (3 · 20 − 2 · 10) / (2 + 3) = 40 / 5 = 8 cm, spre sfera mai grea."}
+- {id: "fg-6", at: final, sec: pozitie, t: match, q: "Potrivește corpul omogen cu poziția centrului de greutate.", pairs: [["sfera", "centrul sferei"], ["placa dreptunghiulară", "intersecția diagonalelor"], ["placa triunghiulară", "intersecția medianelor"], ["inelul", "centrul inelului, în afara materialului"]], e: "La corpurile omogene și simetrice, centrul de greutate este centrul de simetrie."}
+- {id: "fg-7", at: final, sec: suspendat, t: mcq, q: "Cum afli centrul de greutate al unei bucăți de carton cu formă neregulată?", o: ["o cântărești de două ori", "o suspenzi din două puncte și trasezi de fiecare dată linia firului cu plumb; C e la intersecție", "măsori diagonalele", "o tai în două bucăți egale"], a: 1, e: "Firul cu plumb arată verticala, care trece de fiecare dată prin centrul de greutate."}

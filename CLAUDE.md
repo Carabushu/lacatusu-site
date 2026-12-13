@@ -38,9 +38,9 @@ python3 tools/build.py
 - `invata-altfel/index.html`: alegerea materiei. Fiecare materie/clasă nouă primește un bloc colorat aici.
 - `invata-altfel/<materie>-<clasa>/index.html`: cuprinsul materiei (unitățile din manual; lecțiile gata au link, restul „În lucru”).
 - `invata-altfel/<materie>-<clasa>/<slug>.html`: o lecție. Slug scurt, fără diacritice (ex. `gustul`, `atomul`).
-- `invata-altfel/intrebari.js`: banca de întrebări (`window.BANK`), câte o intrare pe lecție.
+- `invata-altfel/intrebari.js`: banca de întrebări (`window.BANK`), câte o intrare pe lecție, indexată după slug: slug-ul trebuie să fie unic în toate materiile (generatorul oprește build-ul la duplicat; de aceea recapitulările au nume proprii, ex. `echilibrul-corpurilor`).
 - `invata-altfel/quiz.js`: motorul întrebărilor și repetarea la distanță. Nu-l modifica pentru o lecție anume.
-- `invata-altfel/style.css`: stilul comun. Clasa de pe `<body>` dă culoarea materiei (`bio` roșu #c1121f, `chem` albastru #0b4f8a, `ist` maro #7a4410). O materie nouă primește o clasă nouă cu `--acc`/`--acc2` și o culoare proprie.
+- `invata-altfel/style.css`: stilul comun. Clasa de pe `<body>` dă culoarea materiei (`bio` roșu #c1121f, `chem` albastru #0b4f8a, `ist` maro #7a4410, `fiz` violet #5a2d91). O materie nouă primește o clasă nouă cu `--acc`/`--acc2` și o culoare proprie.
 - `invata-altfel/img/`: fotografii WebP (max ~700 px lățime), nume fără diacritice.
 - `invata-altfel/exerseaza.html`: exersarea; citește automat toate lecțiile din BANK.
 

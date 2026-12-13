@@ -1,0 +1,16 @@
+nume: Fizică
+clasa: 7
+clasa_text: a VII-a
+clasa_css: fiz
+culoare: "#5a2d91"
+profesor: fizică
+descriere: Forțe, lucru mecanic, energie, echilibru, fluide și sunet, cu calcule pas cu pas.
+manual: E:\AI_Work\Manuale_Alternative\Input\Fizica_7 (pe calculatorul lui Ciprian)
+unitati:
+  - titlu: Concepte și modele matematice de studiu în fizică
+  - titlu: Interacțiuni
+  - titlu: Lucrul mecanic. Energie
+  - titlu: Echilibrul corpurilor
+    lectii: [translatie, momentul-fortei, parghia, scripetele, centrul-greutate, echilibru-energie, echilibrul-corpurilor]
+  - titlu: Statica fluidelor
+  - titlu: Unde mecanice. Sunetul

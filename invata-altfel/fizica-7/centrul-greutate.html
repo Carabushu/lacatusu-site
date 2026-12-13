@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Centrul de greutate</title>
+<meta name="description" content="Centrul de greutate pentru clasa a VII-a: definiție, poziția la corpurile omogene și simetrice, centrul de greutate în afara corpului, corpul suspendat, determinarea cu firul cu plumb, corpul sprijinit și răsturnarea, centrul de greutate al unui sistem de corpuri.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="fiz" data-lesson="centrul-greutate">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Fizică 7</a><nav><a href="#definitie">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#5a2d91"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Fizică · Unitatea 4 · Lecția 5 din 6</p>
+<h1>De ce se răstoarnă mai ușor un camion încărcat cu baloți până sus decât unul încărcat cu fier?</h1>
+<p>Fiecare corp are un punct special în care se aplică greutatea lui: <strong>centrul de greutate</strong>. Afli unde se află la corpurile simetrice, cum îl găsești cu un <strong>fir cu plumb</strong> și de ce un corp stă în picioare doar dacă <strong>verticala prin centrul de greutate cade în interiorul suprafeței de sprijin</strong>.</p>
+<div class="meta"><span>cam 30 de minute</span><span>7 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Un camion pe un drum înclinat; verticala dusă prin centrul de greutate cade în interiorul roților, deci camionul nu se răstoarnă">
+<path d="M20 330 L380 250" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<g transform="translate(0 -14) rotate(-12.5 200 290)">
+<rect x="120" y="150" width="160" height="120" rx="6" fill="#fff" opacity=".9"/>
+<rect x="280" y="205" width="50" height="65" rx="6" fill="#fff" opacity=".9"/>
+<circle cx="155" cy="282" r="16" fill="#fff"/><circle cx="300" cy="282" r="16" fill="#fff"/>
+</g>
+<circle cx="211" cy="202" r="9" fill="#e9c46a" stroke="#5a2d91" stroke-width="3"/>
+<path d="M211 212 V286" stroke="#e9c46a" stroke-width="4" stroke-dasharray="8 6"/>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="232" y="190" font-size="24" fill="#5a2d91">C</text><text x="200" y="375" font-size="22">verticala prin C cade între roți</text></g>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#definitie">Definiție</a><a href="#pozitie">Poziția</a><a href="#suspendat">Suspendat</a><a href="#sprijin">Sprijinit</a><a href="#romania">În România</a><a href="#sistem">Sistem</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Unde se află centrul de greutate al unui inel subțire de metal (o verighetă)?</p>
+<details><summary>a) Undeva în metalul inelului · b) În centrul inelului, unde nu e deloc metal · c) Inelul nu are centru de greutate. Vezi răspunsul</summary>
+<p><strong>b)</strong> Inelul este omogen și simetric, deci centrul lui de greutate este <strong>centrul de simetrie</strong>, adică mijlocul golului. Centrul de greutate poate fi și <strong>în afara corpului</strong>. Dacă ai prinde inelul de trei fire legate în centru, l-ai ține perfect echilibrat.</p>
+</details>
+
+<h2 id="definitie">Ce este centrul de greutate</h2>
+<p>Un corp este format din foarte multe părți mici, și fiecare are propria greutate. Toate aceste greutăți pot fi înlocuite cu <strong>una singură</strong>, greutatea corpului, aplicată într-un anumit punct.</p>
+<div class="box"><h3>Definiție</h3><p><strong>Centrul de greutate</strong> (notat <strong>C</strong>) este <strong>punctul de aplicație al greutății</strong> corpului.</p></div>
+
+<div class="cards"><div><b>Poziție fixă</b>la un corp solid, centrul de greutate are o poziție fixă față de celelalte puncte ale corpului, oricum l-ai întoarce.</div><div><b>Sprijinit în C</b>un corp susținut în centrul de greutate (sau într-un punct de pe verticala lui) rămâne în echilibru.</div></div>
+<p>Încearcă: pune o riglă pe un deget și mută degetul până când rigla stă orizontal. Degetul a ajuns sub centrul de greutate, la mijlocul riglei.</p>
+<div class="box sci"><h3>Centrul de greutate și centrul de masă</h3><p>Fizicienii mai folosesc și noțiunea de <strong>centru de masă</strong>. Pentru corpurile obișnuite de pe Pământ, unde câmpul gravitațional e la fel peste tot, cele două puncte <strong>coincid</strong>. Ar fi diferite doar pentru corpuri uriașe, de mărimea munților sau a planetelor.</p></div>
+
+<div class="mini" data-at="definitie"></div>
+
+
+<h2 id="pozitie">Unde este centrul de greutate</h2>
+<div class="box"><h3>Reține</h3><p>Centrul de greutate al unui corp <strong>omogen</strong> (din același material peste tot) și <strong>simetric</strong> este <strong>centrul lui de simetrie</strong>.</p></div>
+<table>
+<thead>
+<tr>
+<th>Corpul (omogen)</th>
+<th>Centrul de greutate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>cerc (disc), sferă</td>
+<td>centrul</td>
+</tr>
+<tr>
+<td>dreptunghi, paralelipiped</td>
+<td>intersecția diagonalelor</td>
+</tr>
+<tr>
+<td>cilindru</td>
+<td>mijlocul axei</td>
+</tr>
+<tr>
+<td>placă triunghiulară</td>
+<td>intersecția <strong>medianelor</strong></td>
+</tr>
+<tr>
+<td>inel</td>
+<td>centrul inelului, <strong>în afara</strong> materialului</td>
+</tr>
+</tbody>
+</table>
+<div class="mini" data-at="pozitie"></div>
+
+
+<h2 id="suspendat">Corpul suspendat. Firul cu plumb</h2>
+<p>Când agăți un corp, de exemplu un tablou sau o scândură prinsă cu un cui, poți avea trei situații:</p>
+<div class="cards"><div><b>Echilibru instabil</b>centrul de greutate este pe verticală, <strong>deasupra</strong> punctului de susținere: cea mai mică mișcare îl face să se răstoarne.</div><div><b>Echilibru indiferent</b>axa de rotație trece <strong>chiar prin centrul de greutate</strong>: corpul rămâne în echilibru oricum l-ai așeza.</div><div><b>Echilibru stabil</b>centrul de greutate este <strong>sub</strong> punctul de susținere: corpul revine singur.</div></div>
+
+<div class="box"><h3>Reține</h3><p>Un corp suspendat este în echilibru atunci când <strong>verticala dusă prin punctul de suspensie trece prin centrul de greutate</strong>.</p></div>
+
+<div class="box"><h3>Experiment: găsește centrul de greutate al unei bucăți de carton</h3><p>Ai nevoie de: carton gros, foarfecă, ață, o piuliță (pentru firul cu plumb), un ac sau un cui, un creion.</p>
+<ol>
+<li>Decupează o formă neregulată din carton și fă câteva găuri mici lângă margini.</li>
+<li>Agață cartonul de ac printr-o gaură, astfel încât să se poată roti liber. Agață și firul cu plumb (ața cu piulița) de același ac.</li>
+<li>Când totul s-a oprit, trasează pe carton linia firului: ea trece prin centrul de greutate.</li>
+<li>Repetă din altă gaură. Liniile se intersectează <strong>într-un singur punct</strong>: acela este centrul de greutate.</li>
+<li>Verifică: sprijină cartonul orizontal pe vârful unui creion, exact în acel punct. Rămâne în echilibru.</li>
+</ol></div>
+
+<div class="mini" data-at="suspendat"></div>
+
+
+<h2 id="sprijin">Corpul sprijinit. Când se răstoarnă</h2>
+<p>Un camion pe un drum înclinat rămâne pe roți cât timp <strong>momentele normalelor</strong> (forțele cu care drumul împinge roțile) pot echilibra <strong>momentul greutății</strong>. Asta se întâmplă cât timp verticala dusă prin centrul de greutate cade <strong>între roți</strong>. Dacă încărcătura e prea sus sau drumul prea înclinat, verticala iese în afara bazei, momentul greutății nu mai poate fi echilibrat și camionul se răstoarnă.</p>
+<div class="box"><h3>Reține</h3><p>Un corp așezat pe o suprafață este în echilibru atunci când <strong>verticala dusă prin centrul de greutate cade în interiorul suprafeței de sprijin</strong>.</p></div>
+<p>De aici vin câteva reguli practice: corpurile <strong>scunde</strong> și cu <strong>bază largă</strong> sunt mai stabile; încărcătura grea se pune <strong>jos</strong>; într-un autobuz, stai mai sigur cu picioarele <strong>depărtate</strong> (baza de sprijin mai mare).</p>
+<div class="lab" id="lab-rasturnare">
+<h3>Laborator: se răstoarnă sau nu?</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: ghicește</button></div>
+<div class="tabs" data-k="c"></div>
+<svg viewBox="0 0 400 280" role="img" aria-label="Un corp pe o scândură înclinată; punctul C este centrul de greutate, iar linia punctată este verticala prin C"></svg>
+<div class="tabs p-ex"><span style="align-self:center">Înclinarea:</span><button data-d="-5" aria-label="mai puțin înclinat">−</button><b data-v="a" style="align-self:center;min-width:3em;text-align:center"></b><button data-d="5" aria-label="mai înclinat">+</button></div>
+<div class="tabs p-joc" style="display:none"><button data-g="0">Rămâne în picioare</button><button data-g="1">Se răstoarnă</button></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Model simplificat: corpurile nu alunecă pe scândură, doar se pot răsturna. Zona verde de pe scândură este suprafața de sprijin.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-rasturnare'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const C = [['Ladă scundă și lată', 1.2, 0.8, 0.4, '#9c6644'], ['Frigider înalt', 0.6, 1.8, 0.9, '#adb5bd'], ['Camion cu baloți sus', 1.0, 1.8, 1.25, '#2a9d8f'], ['Camion cu fier jos', 1.0, 1.8, 0.6, '#264653']];
+let ci = 1, ang = 10, mode = 'ex', q = null, wins = 0, tries = 0, reveal = true;
+const S = 70, X0 = 30, Y0 = 250, rad = d => d * Math.PI / 180;
+const crit = c => Math.atan((c[1] / 2) / c[3]) * 180 / Math.PI;
+function draw() {
+  const c = C[ci], t = rad(ang), d = [Math.cos(t), -Math.sin(t)], n = [-Math.sin(t), -Math.cos(t)], uc = 2.4;
+  const P = (u, v) => [X0 + (u * d[0] + v * n[0]) * S, Y0 + (u * d[1] + v * n[1]) * S];
+  const tips = c[3] * Math.tan(t) > c[1] / 2 + 1e-9, show = reveal || mode === 'ex';
+  let g = '';
+  const e = P(5, 0); g += `<line x1="${X0}" y1="${Y0}" x2="${e[0]}" y2="${e[1]}" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M${X0} ${Y0} H${X0 + 340}" stroke="currentColor" stroke-opacity=".25"/>`;
+  const b1 = P(uc - c[1] / 2, 0), b2 = P(uc + c[1] / 2, 0); g += `<line x1="${b1[0]}" y1="${b1[1]}" x2="${b2[0]}" y2="${b2[1]}" stroke="#2a9d8f" stroke-width="8" stroke-linecap="round"/>`;
+  const pts = [[uc - c[1] / 2, 0], [uc + c[1] / 2, 0], [uc + c[1] / 2, c[2]], [uc - c[1] / 2, c[2]]].map(p => P(...p).join(',')).join(' ');
+  const pivot = P(uc - c[1] / 2, 0), cg = P(uc, c[3]);
+  const rot = show && tips ? `transform="rotate(-28 ${pivot[0]} ${pivot[1]})"` : '';
+  g += `<g ${rot}><polygon points="${pts}" fill="${c[4]}" opacity="${show && tips ? .55 : .9}" stroke="currentColor" stroke-width="2"/>`;
+  g += `<circle cx="${cg[0]}" cy="${cg[1]}" r="7" fill="#e9c46a" stroke="#5a2d91" stroke-width="3"/><text x="${cg[0] + 10}" y="${cg[1] - 8}" font-size="16" font-weight="700" fill="currentColor">C</text>`;
+  if (!(show && tips)) g += `<line x1="${cg[0]}" y1="${cg[1] + 8}" x2="${cg[0]}" y2="${Y0 + 20}" stroke="#e63946" stroke-width="3" stroke-dasharray="6 5"/>`;
+  g += '</g>';
+  g += `<text x="${X0 + 250}" y="${Y0 + 22}" font-size="15" fill="currentColor">${ang}°</text>`;
+  if (show && tips) g += `<text x="200" y="40" font-size="20" font-weight="700" fill="#e63946" text-anchor="middle">Se răstoarnă!</text>`;
+  svg.innerHTML = g;
+  lab.querySelector('[data-v="a"]').textContent = ang + '°';
+  const cr = Math.floor(crit(c));
+  if (mode === 'ex') out.innerHTML = `<b>${c[0]}</b>: bază ${String(c[1]).replace('.', ',')} m, centrul de greutate la ${String(c[3]).replace('.', ',')} m înălțime.<br>${tips ? '<span style="color:var(--bad)">Verticala prin C a ieșit din suprafața de sprijin: corpul se răstoarnă.</span>' : '<span style="color:var(--good)">Verticala prin C cade pe suprafața de sprijin (verde): corpul stă în picioare.</span>'}<br><span style="color:var(--mute)">Se răstoarnă după aproximativ ${cr}°. Compară cele două camioane: au aceeași formă, dar încărcătura e la înălțimi diferite.</span>`;
+}
+function tabs() {
+  lab.querySelector('[data-k="c"]').innerHTML = C.map((c, i) => `<button data-i="${i}" aria-pressed="${i === ci}">${c[0]}</button>`).join('');
+  lab.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { if (mode === 'joc') return; ci = +b.dataset.i; tabs(); draw(); });
+}
+function ask() {
+  ci = Math.floor(Math.random() * C.length); const cr = crit(C[ci]);
+  const opts = [5, 10, 15, 20, 25, 30, 35, 40, 45, 50].filter(a => Math.abs(a - cr) > 3);
+  ang = opts[Math.floor(Math.random() * opts.length)]; reveal = false; tabs(); draw();
+  out.innerHTML = `<b>Întrebarea ${tries + 1}:</b> ${C[ci][0]} pe o scândură înclinată cu <b>${ang}°</b>. Urmărește verticala punctată prin C. Rămâne în picioare sau se răstoarnă?<div class="fb" style="margin-top:6px"></div>`;
+}
+lab.querySelectorAll('[data-g]').forEach(b => b.onclick = () => {
+  if (reveal) return; const c = C[ci], tips = c[3] * Math.tan(rad(ang)) > c[1] / 2, ok = (+b.dataset.g === 1) === tips;
+  reveal = true; tries++; if (ok) wins++; draw();
+  out.querySelector('.fb').innerHTML = (ok ? '<span style="color:var(--good)">✔ Corect.</span> ' : '<span style="color:var(--bad)">✘ Nu.</span> ') + (tips ? 'Verticala prin C cădea în afara bazei.' : 'Verticala prin C cădea pe bază.') + ` Scor: ${wins} din ${tries}. <button data-next>Următoarea</button>`;
+  out.querySelector('[data-next]').onclick = ask;
+});
+lab.querySelectorAll('[data-d]').forEach(b => b.onclick = () => { ang = Math.max(0, Math.min(50, ang + +b.dataset.d)); draw(); });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; lab.querySelector('.p-ex').style.display = mode === 'ex' ? 'flex' : 'none'; lab.querySelector('.p-joc').style.display = mode === 'joc' ? 'flex' : 'none';
+  if (mode === 'joc') { wins = 0; tries = 0; ask(); } else { reveal = true; ang = 10; tabs(); draw(); }
+}));
+tabs(); draw();
+}
+</script>
+
+
+<div class="box ro" id="romania"><h3>Nadia Comăneci pe bârnă</h3><p>La Olimpiada de la <strong>Montreal, 1976</strong>, <strong>Nadia Comăneci</strong> a primit primul 10 din istoria gimnasticii olimpice. Pe <strong>22 iulie</strong> a câștigat finala de la <strong>bârnă</strong>, tot cu nota 10. Bârna are, după normele de azi ale Federației Internaționale de Gimnastică, <strong>10 cm</strong> lățime, 5 m lungime și 1,25 m înălțime. Ca să nu cadă, gimnasta trebuie să-și țină centrul de greutate tot timpul pe verticala unei suprafețe de sprijin lată de numai 10 cm.</p></div>
+
+<div class="mini" data-at="sprijin"></div>
+
+
+<h2 id="sistem">Centrul de greutate al unui sistem de corpuri</h2>
+<p>Pentru mai multe corpuri prinse împreună, greutatea totală se aplică în centrul de greutate al sistemului. Îl găsești cu <strong>momentele</strong>: momentul greutății totale față de un punct O este egal cu <strong>suma momentelor</strong> greutăților componente.</p>
+<div class="box"><h3>Exemplu rezolvat: bara cu un cub la capăt</h3><p>La capătul din dreapta al unei bare lungi de <strong>L₁ = 12 cm</strong> este prins un cub cu latura de <strong>L₂ = 6 cm</strong>. Masa cubului este <strong>dublul</strong> masei barei (m₂ = 2m₁). Unde este centrul de greutate față de capătul liber al barei (O)?</p>
+<ul>
+<li>Centrul barei: la L₁ / 2 = <strong>6 cm</strong> de O. Centrul cubului: la L₁ + L₂ / 2 = 12 + 3 = <strong>15 cm</strong> de O.</li>
+<li>Momentele față de O: (m₁ + m₂) · g · x = m₁ · g · 6 + m₂ · g · 15.</li>
+<li>Cu m₂ = 2m₁: 3m₁ · x = 6m₁ + 30m₁ = 36m₁ → <strong>x = 12 cm</strong>.</li>
+</ul>
+<p>Centrul de greutate al sistemului este exact în punctul în care cubul se lipește de bară, mai aproape de corpul mai greu.</p></div>
+
+<div class="mini" data-at="sistem"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Centrul de greutate (C)</strong> = <strong>punctul de aplicație al greutății</strong> corpului; la un solid, are poziție fixă în corp.</li>
+<li>La corpurile <strong>omogene și simetrice</strong>, C este <strong>centrul de simetrie</strong>; la triunghi, intersecția medianelor; poate fi și <strong>în afara corpului</strong> (inelul).</li>
+<li><strong>Corp suspendat</strong>: în echilibru când <strong>verticala prin punctul de suspensie trece prin C</strong>. C sub punct = stabil; deasupra = instabil; chiar în punct = indiferent.</li>
+<li><strong>Firul cu plumb</strong> arată verticala; suspendând corpul din două puncte, liniile se intersectează în C.</li>
+<li><strong>Corp sprijinit</strong>: în echilibru când <strong>verticala prin C cade în interiorul suprafeței de sprijin</strong>; altfel se răstoarnă.</li>
+<li>Stabilitate mare: <strong>C jos</strong> și <strong>bază largă</strong>.</li>
+</ol>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Centrul de greutate este mereu în interiorul corpului.”</s> <strong>Poate fi și în afara lui, de exemplu la un inel sau la o potcoavă.</strong></li>
+<li><s>„Un corp sprijinit se răstoarnă când centrul de greutate trece de jumătatea înălțimii.”</s> <strong>Se răstoarnă când verticala prin centrul de greutate iese din suprafața de sprijin.</strong></li>
+<li><s>„Un camion e mai stabil cu încărcătura grea sus.”</s> <strong>E mai stabil cu încărcătura grea jos: centrul de greutate coboară.</strong></li>
+<li><s>„Centrul de greutate al triunghiului este la intersecția bisectoarelor.”</s> <strong>Este la intersecția medianelor.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u4.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 4).</p>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de fizică pentru clasa a VII-a, Capitolul IV, lecția „Centrul de greutate” (definiția, pozițiile, corpul suspendat și sprijinit, experimentul cu firul cu plumb, problema rezolvată).</li>
+<li><a href="https://en.wikipedia.org/wiki/Center_of_mass">Center of mass</a> (Wikipedia): centrul de greutate și centrul de masă, metoda firului cu plumb, stabilitatea la răsturnare.</li>
+<li><a href="https://en.wikipedia.org/wiki/Gymnastics_at_the_1976_Summer_Olympics_%E2%80%93_Women%27s_balance_beam">Gymnastics at the 1976 Summer Olympics – Women's balance beam</a> (Wikipedia): Nadia Comăneci, aur la bârnă cu 10,000, pe 22 iulie 1976.</li>
+<li><a href="https://en.wikipedia.org/wiki/Balance_beam">Balance beam</a> (Wikipedia): dimensiunile bârnei după normele FIG (10 cm, 5 m, 1,25 m).</li>
+<li>Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>centru de greutate</dt><dd>punctul de aplicație al greutății unui corp</dd>
+<dt>corp omogen</dt><dd>corp făcut din același material, cu aceeași densitate peste tot</dd>
+<dt>fir cu plumb</dt><dd>fir cu un corp mic și greu la capăt, care arată direcția verticală</dd>
+<dt>suprafață de sprijin</dt><dd>suprafața delimitată de punctele în care corpul se sprijină pe suport</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de fizică</a> · <a href="../index.html">Învață altfel</a> · <a href="scripetele.html">Lecția anterioară: Scripetele</a> · <a href="echilibru-energie.html">Lecția următoare: Echilibrul corpurilor și energia potențială</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+</body>
+</html>

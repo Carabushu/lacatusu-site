@@ -4,20 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Învață altfel</title>
-<meta name="description" content="Lecții de biologie, chimie și istorie pentru clasa a VII-a, explicate pe înțeles, după programa școlară, cu desene interactive, întrebări pe parcurs și repetare la distanță.">
-<meta name="claude:search" content="Pagina principală a proiectului Învață altfel: lecții alternative de biologie, chimie și istorie pentru clasa a VII-a. Elevul alege materia, apoi o lecție, și poate exersa zilnic întrebările programate pentru repetare. Trei benzi mari de culoare: roșu pentru biologie, albastru pentru chimie, maro pentru istorie.">
+<meta name="description" content="Lecții de biologie, chimie, istorie și fizică pentru clasa a VII-a, explicate pe înțeles, după programa școlară, cu desene interactive, întrebări pe parcurs și repetare la distanță.">
+<meta name="claude:search" content="Pagina principală a proiectului Învață altfel: lecții alternative de biologie, chimie, istorie și fizică pentru clasa a VII-a. Elevul alege materia, apoi o lecție, și poate exersa zilnic întrebările programate pentru repetare. Patru benzi mari de culoare: roșu pentru biologie, albastru pentru chimie, maro pentru istorie, violet pentru fizică.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
 <link rel="stylesheet" href="style.css">
 <style>
-.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
-.pick>a{display:block;color:#fff;text-decoration:none;padding:44px 32px;min-height:300px}
-.pick>a:nth-child(1){background:#c1121f}.pick>a:nth-child(2){background:#0b4f8a}.pick>a:nth-child(3){background:#7a4410}
+.pick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.pick>a{display:block;color:#fff;text-decoration:none;padding:40px 24px;min-height:300px}
+.pick>a:nth-child(1){background:#c1121f}.pick>a:nth-child(2){background:#0b4f8a}.pick>a:nth-child(3){background:#7a4410}.pick>a:nth-child(4){background:#5a2d91}
 .pick small{font-size:15px;opacity:.9}
-.pick h2{font-size:clamp(32px,5vw,52px);margin:.25em 0 .35em}
+.pick h2{font-size:clamp(30px,3.6vw,46px);margin:.25em 0 .35em}
 .pick p{max-width:44ch;opacity:.95;margin:0 0 .4em}
 .pick span{display:inline-block;margin-top:16px;border-bottom:2px solid #fff;font-weight:600}
 .pick>a:hover span{border-bottom-width:4px}
+@media(max-width:1100px){.pick{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:720px){.pick{grid-template-columns:minmax(0,1fr)}.pick>a{min-height:0}}
 .how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:1em 0}
 .how>div{border-top:4px solid var(--acc2);padding:12px 4px}
@@ -35,6 +36,7 @@
 <a href="biologie-7/index.html"><small>Clasa a VII-a</small><h2>Biologie</h2><p>Corpul omului: sistemul nervos, organele de simț, glandele, mișcarea, reproducerea.</p><p>Disponibil acum: unitățile 3, 4 și 5, complete: Organele de simț (Ochiul; Urechea; Nasul; Limba și gustul; Pielea; Simțurile la vertebrate), Glandele endocrine (Hipofiza; Tiroida; Suprarenalele; Pancreasul endocrin; Recapitulare) și Locomoția (Sistemul osos; Sistemul muscular; Articulații; Igiena sistemului locomotor; Locomoția la vertebrate; Integrarea funcțiilor de relație; Recapitulare), fiecare cu teste recapitulative cu notă.</p><span>Alege o lecție</span></a>
 <a href="chimie-7/index.html"><small>Clasa a VII-a</small><h2>Chimie</h2><p>Substanțe, aer, apă, atomi, ioni și molecule, calcule cu formule chimice.</p><p>Disponibil acum: unitățile 3 și 4, complete: Atomul. Tabelul periodic (Atom; Izotopi și mol de atomi; Învelișul de electroni; Tabelul periodic) și Ioni. Molecule. Calcule (Ionii pozitivi; Ionii negativi; Compușii ionici; Moleculele; Valența; Formulele chimice; Masa molară; Calcule cu formula chimică; Recapitulare), fiecare cu teste recapitulative cu notă.</p><span>Alege o lecție</span></a>
 <a href="istorie-7/index.html"><small>Clasa a VII-a</small><h2>Istorie</h2><p>Lumea secolului XX: perioada interbelică, războiul, lumea de după război.</p><p>Disponibil acum: unitățile 2, 3 și 4, complete: Perioada interbelică (7 lecții), Lumea în război (5 lecții) și Lumea postbelică (Reconstrucția; Drepturile omului; Protestul tinerilor; Războiul Rece; Uniunea Europeană; Lumea contemporană; Jocurile video; Terorismul; Migrațiile), fiecare cu recapitulare și teste recapitulative cu notă.</p><span>Alege o lecție</span></a>
+<a href="fizica-7/index.html"><small>Clasa a VII-a</small><h2>Fizică</h2><p>Forțe și echilibru, pârghii și scripeți, lucru mecanic și energie, fluide, sunetul.</p><p>Disponibil acum: unitatea 4, completă: Echilibrul corpurilor (Echilibrul de translație; Momentul forței; Pârghia; Scripetele; Centrul de greutate; Echilibrul și energia potențială; Recapitulare), cu teste recapitulative cu notă.</p><span>Alege o lecție</span></a>
 </section>
 <section class="wrap" id="cum">
 <h2>Cum funcționează o lecție</h2>

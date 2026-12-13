@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Echilibrul corpurilor și energia potențială</title>
+<meta name="description" content="Echilibrul corpurilor și energia potențială pentru clasa a VII-a: echilibrul stabil, instabil și indiferent, exemple, legătura cu energia potențială gravitațională minimă, maximă sau constantă, tendința corpurilor spre energie minimă.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="fiz" data-lesson="echilibru-energie">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Fizică 7</a><nav><a href="#tipuri">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#5a2d91"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Fizică · Unitatea 4 · Lecția 6 din 6</p>
+<h1>De ce o bilă stă liniștită pe fundul unui castron, dar nu și pe un castron întors?</h1>
+<p>Și bila din castron, și bila de pe castronul întors sunt în echilibru, dar sunt echilibre foarte diferite. Afli ce înseamnă echilibru <strong>stabil</strong>, <strong>instabil</strong> și <strong>indiferent</strong> și ce legătură are fiecare cu <strong>energia potențială gravitațională</strong>.</p>
+<div class="meta"><span>cam 25 de minute</span><span>7 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Trei bile: una în fundul unei văi (stabil), una pe vârful unui deal (instabil), una pe o suprafață plană (indiferent)">
+<g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"><path d="M20 150 Q70 230 120 150"/><path d="M150 230 Q200 130 250 230"/><path d="M280 200 H380"/></g>
+<g fill="#e9c46a"><circle cx="70" cy="176" r="14"/><circle cx="200" cy="166" r="14"/><circle cx="330" cy="186" r="14"/></g>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle" font-size="19"><text x="70" y="275">stabil</text><text x="200" y="275">instabil</text><text x="330" y="275">indiferent</text><text x="70" y="305" font-size="16">Ep minimă</text><text x="200" y="305" font-size="16">Ep maximă</text><text x="330" y="305" font-size="16">Ep constantă</text></g>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#tipuri">Tipuri</a><a href="#energie">Energia</a><a href="#romania">În România</a><a href="#exemple">Curiozități</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Un pendul de ceas oprit poate sta, teoretic, în echilibru în două poziții: drept în jos sau drept în sus. Care e poziția stabilă?</p>
+<details><summary>a) Drept în sus · b) Drept în jos · c) Amândouă la fel. Vezi răspunsul</summary>
+<p><strong>b)</strong> Jos, centrul de greutate este cel mai coborât, iar energia potențială e <strong>minimă</strong>. Dacă împingi puțin pendulul, el revine. Sus, energia potențială e <strong>maximă</strong>: cea mai mică abatere îl face să cadă. Corpurile tind singure spre poziția cu energie potențială minimă.</p>
+</details>
+
+<h2 id="tipuri">Trei feluri de echilibru</h2>
+<p>Ai învățat că un corp este în echilibru când sunt îndeplinite condițiile de echilibru de translație și de rotație. Dar ce se întâmplă dacă îl <strong>deviezi puțin</strong> din poziția de echilibru?</p>
+<div class="cards"><div><b>Echilibru stabil</b>la mici deviații, corpul <strong>revine</strong> în poziția inițială. Exemple: tabloul atârnat de un cui, lustra, leagănul, bila în fundul unui castron.</div><div><b>Echilibru instabil</b>la mici deviații, corpul <strong>nu mai revine</strong> singur. Exemple: creionul pus pe vârf, un turn din pietre, gimnasta în echilibru pe paralele, bila pe un castron întors.</div><div><b>Echilibru indiferent</b>corpul rămâne în echilibru <strong>în orice poziție</strong> îl muți. Exemple: o bilă pe o masă orizontală, o roată care se învârte în jurul axului din centrul ei.</div></div>
+
+<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>Manualul dă ca exemplu de echilibru indiferent <strong>o carte care stă pe masă</strong>: oriunde ai muta-o pe masă, rămâne în echilibru.</p></div><div><h3>Ce știe știința azi</h3><p>Asta e adevărat doar dacă <strong>o glisezi</strong> pe masă. Dacă o <strong>înclini</strong> puțin (ridici o margine), cartea cade înapoi: față de înclinare este în echilibru <strong>stabil</strong>. Exemplul cel mai curat de echilibru indiferent este <strong>o bilă pe o suprafață orizontală</strong>: oricum o rostogolești, centrul ei de greutate rămâne la aceeași înălțime.</p></div></div>
+
+<div class="lab" id="lab-bila">
+<h3>Laborator: împinge bila</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: ce echilibru e?</button></div>
+<div class="p-ex"><div class="tabs" data-k="s"><button data-s="vale" aria-pressed="true">Vale (castron)</button><button data-s="deal" aria-pressed="false">Deal (castron întors)</button><button data-s="plan" aria-pressed="false">Masă orizontală</button></div>
+<svg viewBox="0 0 400 230" role="img" aria-label="O bilă pe o suprafață; în dreapta, o bară arată energia potențială a bilei"></svg>
+<div class="tabs"><button data-push>Împinge puțin bila</button><button data-reset>Pune bila înapoi</button></div></div>
+<div class="p-joc" style="display:none"><div class="tabs"><button data-g="stabil">Stabil</button><button data-g="instabil">Instabil</button><button data-g="indiferent">Indiferent</button></div></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Model simplificat: bila se rostogolește fără să alunece, cu puțină frecare. Bara violet arată energia potențială (cât de sus este bila).</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-bila'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const F = {vale: x => x * x / 160, deal: x => 140 - x * x / 160, plan: x => 60}, D = {vale: x => x / 80, deal: x => -x / 80, plan: x => 0};
+const TXT = {vale: ['stabil', 'Bila a revenit în fundul văii: echilibru <b>stabil</b>. Acolo energia potențială este <b>minimă</b>.'], deal: ['instabil', 'Bila a plecat și nu s-a mai întors: echilibru <b>instabil</b>. Pe vârf energia potențială era <b>maximă</b>.'], plan: ['indiferent', 'Bila s-a oprit în alt loc și stă și acolo: echilibru <b>indiferent</b>. Energia potențială a rămas <b>aceeași</b>.']};
+let s = 'vale', x = 0, v = 0, run = null, mode = 'ex', gi = 0, order = [], wins = 0;
+const BY = 200, CX = 170, R = 12;
+const EX = [['un tablou atârnat de un cui', 'stabil'], ['o lustră atârnată de tavan', 'stabil'], ['un leagăn în repaus', 'stabil'], ['pendulul ceasului, cu greutatea jos', 'stabil'], ['un creion pus pe vârf', 'instabil'], ['un turn din pietre așezate una peste alta', 'instabil'], ['gimnasta în echilibru pe paralele', 'instabil'], ['o bilă pe castronul întors', 'instabil'], ['o bilă pe o masă orizontală', 'indiferent'], ['o roată care se rotește în jurul axului din centrul ei', 'indiferent'], ['o bilă în fundul unui castron', 'stabil']];
+function draw() {
+  const f = F[s]; let d = '';
+  for (let i = -160; i <= 160; i += 4) d += (i === -160 ? 'M' : 'L') + (CX + i) + ' ' + (BY - f(i));
+  const sl = D[s](x), nx = -sl / Math.hypot(1, sl), ny = 1 / Math.hypot(1, sl);
+  const bx = CX + x + nx * R, by = BY - f(x) - ny * R, ep = Math.max(0, Math.min(1, f(Math.max(-160, Math.min(160, x))) / 140));
+  svg.innerHTML = `<path d="${d}" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>` + (Math.abs(x) <= 160 ? `<circle cx="${bx}" cy="${by}" r="${R}" fill="#e9c46a" stroke="#5a2d91" stroke-width="3"/>` : '') +
+    `<rect x="355" y="40" width="26" height="150" rx="5" fill="none" stroke="currentColor" stroke-opacity=".4"/><rect x="355" y="${190 - 150 * ep}" width="26" height="${150 * ep}" rx="5" fill="#7b2cbf"/><text x="368" y="30" font-size="15" text-anchor="middle" fill="currentColor" font-weight="700">Ep</text>`;
+}
+function stop() { if (run) cancelAnimationFrame(run); run = null; }
+function step() {
+  const a = -0.35 * D[s](x) * 2 - (s === 'vale' ? 0.03 : 0) * v; v += a;
+  if (s === 'plan') { v *= 0.965; if (Math.abs(v) < 0.05) v = 0; }
+  x += v; draw();
+  const done = (s === 'vale' && Math.abs(v) < 0.04 && Math.abs(x) < 0.6) || (s === 'plan' && v === 0) || (s === 'deal' && Math.abs(x) > 175);
+  if (done) { stop(); if (s === 'vale') { x = 0; draw(); } out.innerHTML = TXT[s][1]; return; }
+  run = requestAnimationFrame(step);
+}
+lab.querySelector('[data-push]').onclick = () => { stop(); if (s === 'deal' && Math.abs(x) > 160) x = 0; v = s === 'deal' ? 0.6 : 3.2; out.textContent = 'Urmărește bila și bara energiei potențiale…'; run = requestAnimationFrame(step); };
+lab.querySelector('[data-reset]').onclick = () => { stop(); x = 0; v = 0; draw(); out.innerHTML = 'Bila e în echilibru. Ce crezi că se întâmplă dacă o împingi puțin?'; };
+lab.querySelectorAll('[data-s]').forEach(b => b.onclick = () => { stop(); s = b.dataset.s; x = 0; v = 0; lab.querySelectorAll('[data-s]').forEach(y => y.setAttribute('aria-pressed', y === b)); draw(); out.innerHTML = 'Bila e în echilibru. Ce crezi că se întâmplă dacă o împingi puțin?'; });
+function ask() {
+  if (!order.length) order = EX.map((e, i) => i).sort(() => Math.random() - 0.5);
+  out.innerHTML = `<b>${gi + 1}.</b> În ce fel de echilibru este <b>${EX[order[gi % order.length]][0]}</b>?<div class="fb" style="margin-top:6px"></div>`;
+}
+lab.querySelectorAll('[data-g]').forEach(b => b.onclick = () => {
+  const e = EX[order[gi % order.length]], fb = out.querySelector('.fb'); if (!fb || fb.dataset.done) return; fb.dataset.done = 1;
+  const ok = b.dataset.g === e[1]; if (ok) wins++;
+  const why = {stabil: 'dacă îl deviezi puțin, revine (Ep minimă).', instabil: 'la cea mai mică abatere nu mai revine (Ep maximă).', indiferent: 'rămâne în echilibru în orice poziție (Ep constantă).'}[e[1]];
+  fb.innerHTML = (ok ? '<span style="color:var(--good)">✔ Corect:</span> ' : `<span style="color:var(--bad)">✘ Este ${e[1]}:</span> `) + why + ` Scor: ${wins} din ${gi + 1}. <button data-nx>Următorul</button>`;
+  fb.querySelector('[data-nx]').onclick = () => { gi++; ask(); };
+});
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x2 => x2.setAttribute('aria-pressed', x2 === b));
+  mode = b.dataset.m; stop();
+  lab.querySelector('.p-ex').style.display = mode === 'ex' ? 'block' : 'none'; lab.querySelector('.p-joc').style.display = mode === 'joc' ? 'block' : 'none';
+  if (mode === 'joc') { gi = 0; wins = 0; order = []; ask(); } else { x = 0; v = 0; draw(); out.innerHTML = 'Bila e în echilibru. Ce crezi că se întâmplă dacă o împingi puțin?'; }
+}));
+draw(); out.innerHTML = 'Bila e în echilibru. Ce crezi că se întâmplă dacă o împingi puțin?';
+}
+</script>
+
+
+<div class="mini" data-at="tipuri"></div>
+
+
+<h2 id="energie">Echilibrul și energia potențială</h2>
+<p>În capitolul despre energie ai învățat că un corp are <strong>energie potențială gravitațională</strong> (Ep = m · g · h), care depinde de înălțimea la care se află, și că de obicei alegem Ep = 0 la cea mai joasă poziție. Acum compară cele trei feluri de echilibru:</p>
+<table>
+<thead>
+<tr>
+<th>Echilibrul</th>
+<th>Centrul de greutate</th>
+<th>Energia potențială</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>stabil</strong></td>
+<td>în cea mai <strong>joasă</strong> poziție posibilă</td>
+<td><strong>minimă</strong></td>
+</tr>
+<tr>
+<td><strong>instabil</strong></td>
+<td>în cea mai <strong>înaltă</strong> poziție</td>
+<td><strong>maximă</strong></td>
+</tr>
+<tr>
+<td><strong>indiferent</strong></td>
+<td>la <strong>aceeași</strong> înălțime oriunde</td>
+<td><strong>constantă</strong></td>
+</tr>
+</tbody>
+</table>
+<div class="box"><h3>Reține</h3><ul>
+<li>Echilibru <strong>instabil</strong>: energia potențială gravitațională a sistemului corp-Pământ este <strong>maximă</strong>.</li>
+<li>Echilibru <strong>stabil</strong>: energia potențială este <strong>minimă</strong>.</li>
+<li>Echilibru <strong>indiferent</strong>: energia potențială <strong>rămâne aceeași</strong>.</li>
+<li>Corpurile au <strong>tendința să ajungă de la sine</strong> în poziția cu <strong>energie potențială minimă</strong>, adică în echilibru stabil.</li>
+</ul></div>
+<p>De aceea apa curge la vale, o bilă se oprește în cea mai joasă groapă, iar un pendul se oprește întotdeauna jos.</p>
+<div class="box ro" id="romania"><h3>Cel mai mare clopot al Catedralei Naționale</h3><p>În turnul <strong>Catedralei Mântuirii Neamului</strong> din București au fost montate în <strong>2018</strong> șase clopote, turnate la Innsbruck, în Austria. Cel mare cântărește <strong>25 de tone</strong> și are înălțimea și diametrul de <strong>3 m</strong>; TVR scrie că este cel mai mare clopot cu balans liber din lume. Clopotul atârnat este în <strong>echilibru stabil</strong>: centrul lui de greutate e sub axul de care e prins. Când e balansat, urcă puțin și energia lui potențială crește, apoi revine mereu spre poziția cea mai joasă.</p></div>
+
+<div class="mini" data-at="energie"></div>
+
+
+<h2 id="exemple">Echilibre curioase</h2>
+<p>Uneori un corp pare să stea „imposibil” în echilibru, dar secretul este mereu același: <strong>centrul de greutate ajunge sub punctul de sprijin</strong>.</p>
+<figure style="float:right;max-width:200px;margin:0 0 12px 16px"><img src="../img/tom-tit-farfuria.webp" alt="Gravură veche: o farfurie sprijinită pe vârful unui ac, cu patru furculițe înfipte în dopuri, atârnate pe margine" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>„Farfuria pe un ac”, din <i>La Science amusante</i> de Tom Tit (1890). Domeniu public, prin <a href="https://commons.wikimedia.org/wiki/File:La_Science_Amusante_L%27assiette_sur_une_aiguille_Tom_Tit.png">Wikimedia Commons</a>.</figcaption></figure>
+
+<p>În <strong>1890</strong>, francezul Arthur Good, cu pseudonimul <strong>Tom Tit</strong>, a publicat la Paris cartea <em>La Science amusante</em> („Știința amuzantă”), cu experimente făcute din obiecte de prin casă. Unul dintre ele: o farfurie care stă pe vârful unui ac. Furculițele grele atârnă <strong>mult sub</strong> marginea farfuriei, așa că centrul de greutate al întregului sistem coboară <strong>sub vârful acului</strong>. Rezultatul: un echilibru <strong>stabil</strong>.</p>
+<div class="box"><h3>Experiment acasă: furculițele echilibriste</h3><p>Ai nevoie de: două furculițe, o scobitoare, un pahar.</p>
+<ol>
+<li>Împletește dinții celor două furculițe, ca să formeze un „V” cu mânerele în jos.</li>
+<li>Înfige scobitoarea între dinții din mijloc.</li>
+<li>Așază vârful scobitorii pe marginea paharului și mută-l până găsești echilibrul.</li>
+</ol>
+<p>Totul stă pe un vârf subțire, pentru că mânerele grele coboară centrul de greutate sub punctul de sprijin. Atinge-l ușor: se leagănă și revine (echilibru stabil). Fă experimentul cu un adult, pe o masă, cu un pahar care nu se sparge ușor.</p></div>
+<div style="clear:both"></div>
+<div class="mini" data-at="exemple"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Echilibru stabil</strong>: la mici deviații corpul <strong>revine</strong>; energia potențială gravitațională este <strong>minimă</strong> (tabloul pe cui, lustra, pendulul jos).</li>
+<li><strong>Echilibru instabil</strong>: la mici deviații corpul <strong>nu mai revine</strong>; energia potențială este <strong>maximă</strong> (creionul pe vârf, turnul din pietre).</li>
+<li><strong>Echilibru indiferent</strong>: corpul rămâne în echilibru în orice poziție; energia potențială rămâne <strong>aceeași</strong> (bila pe masă orizontală).</li>
+<li>Corpurile tind <strong>de la sine</strong> spre poziția cu <strong>energie potențială minimă</strong> (echilibru stabil).</li>
+<li>Un corp suspendat e stabil când centrul de greutate este <strong>sub</strong> punctul de suspensie.</li>
+</ol>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Un corp în echilibru instabil are energia potențială minimă.”</s> <strong>În echilibru instabil energia potențială este maximă; minimă este în echilibrul stabil.</strong></li>
+<li><s>„Creionul pus pe vârf nu este în echilibru deloc.”</s> <strong>Este în echilibru, dar instabil: orice abatere mică îl face să cadă.</strong></li>
+<li><s>„Corpurile tind spre poziția cu energia potențială maximă.”</s> <strong>Tind spre poziția cu energia potențială minimă.</strong></li>
+<li><s>„Echilibrul stabil înseamnă că un corp nu se poate mișca deloc.”</s> <strong>Se poate mișca puțin, dar revine singur în poziția de echilibru.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u4.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 4).</p>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de fizică pentru clasa a VII-a, Capitolul IV, lecția „Echilibrul corpurilor și energia potențială” (tipurile de echilibru, legătura cu energia potențială, activitățile de evaluare).</li>
+<li><a href="https://en.wikipedia.org/wiki/Mechanical_equilibrium">Mechanical equilibrium</a> (Wikipedia): echilibru stabil, instabil și neutru (indiferent) și minimul energiei potențiale.</li>
+<li><a href="https://en.wikipedia.org/wiki/Arthur_Good">Arthur Good</a> (Wikipedia): Tom Tit, <em>La Science amusante</em>, Paris, Larousse, 1890.</li>
+<li><a href="https://tvrinfo.ro/?p=641632">Catedrala Națională are cel mai mare clopot cu balans liber din lume</a> (TVR Info): clopotul de 25 t, înalt și lat de 3 m, turnat la Innsbruck, cele șase clopote montate în 2018.</li>
+<li>Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>echilibru stabil</dt><dd>corpul revine singur după o mică deviație; Ep minimă</dd>
+<dt>echilibru instabil</dt><dd>corpul nu mai revine după o mică deviație; Ep maximă</dd>
+<dt>echilibru indiferent</dt><dd>corpul rămâne în echilibru în orice poziție; Ep constantă</dd>
+<dt>energie potențială gravitațională</dt><dd>energia unui corp datorată poziției lui față de Pământ; Ep = m · g · h</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de fizică</a> · <a href="../index.html">Învață altfel</a> · <a href="centrul-greutate.html">Lecția anterioară: Centrul de greutate</a> · <a href="echilibrul-corpurilor.html">Recapitulare: Echilibrul corpurilor</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+</body>
+</html>

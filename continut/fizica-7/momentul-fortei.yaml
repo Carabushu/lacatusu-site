@@ -1,0 +1,169 @@
+slug: momentul-fortei
+titlu: "Momentul forței. Unitate de măsură. Echilibrul de rotație"
+eticheta: "Fizică · Unitatea 4 · Lecția 2 din 6"
+intrebare: "De ce clanța este pusă departe de balamale, niciodată lângă ele?"
+intro: "Aceeași forță poate roti ușor o ușă sau aproape deloc, în funcție de **unde** și **cum** împingi. Afli ce este **momentul forței**, cum îl calculezi cu **M = F · b** și când un corp care se poate roti stă în **echilibru de rotație**."
+durata: cam 30 de minute
+descriere: "Momentul forței pentru clasa a VII-a: efectul de rotație, brațul forței, M = F · b, unitatea newton metru, sensul orar și antiorar, momentul rezultant, condiția de echilibru de rotație, probleme rezolvate cu bara pe două suporturi și discul."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O cheie fixă pe o piuliță, cu o forță perpendiculară la capătul mânerului și brațul forței marcat">
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M70 200 m-34 0 a34 34 0 1 0 68 0 a34 34 0 1 0 -68 0" stroke-width="8"/>
+  <path d="M100 186 H330 M100 214 H330 M330 186 a14 14 0 0 1 0 28" stroke-width="7"/>
+  <path d="M320 200 V86" stroke-width="7"/><path d="M308 108 L320 80 L332 108" stroke-width="7"/>
+  <path d="M70 262 H320" stroke-width="3" stroke-dasharray="8 7"/><path d="M70 252 V272 M320 252 V272" stroke-width="3"/>
+  </g>
+  <circle cx="70" cy="200" r="7" fill="#fff"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="345" y="100" font-size="26">F</text><text x="195" y="295" font-size="24">b</text><text x="200" y="350" font-size="28">M = F · b</text></g>
+  </svg>
+ghiceste:
+  intrebare: "Vrei să deșurubezi o piuliță foarte strânsă cu o cheie. Unde și cum apeși ca să-ți fie cel mai ușor?"
+  variante: "a) Aproape de piuliță, perpendicular pe cheie · b) La capătul cheii, perpendicular pe ea · c) La capătul cheii, trăgând de-a lungul ei"
+  raspuns: |
+    **b)** Efectul de rotație depinde de mărimea forței și de **distanța de la axa de rotație la dreapta pe care acționează forța** (brațul forței). La capătul cheii, cu forța perpendiculară, brațul este cel mai mare. Dacă tragi de-a lungul cheii (c), dreapta forței trece prin piuliță: brațul e zero și cheia nu se rotește deloc.
+sectiuni:
+- id: rotatie
+  titlu: "Forțe care rotesc corpurile"
+  toc: Rotația
+  md: |
+    O ușă, un robinet, volanul, pedala bicicletei, balansoarul din parc: toate se rotesc în jurul unui ax când acționezi asupra lor cu o forță. Mărimea fizică ce arată **cât de puternic rotește o forță** un corp se numește **momentul forței** (notat **M**).
+
+    Experimentul din manual folosește un disc care se poate roti în jurul centrului său, **O** (centrul de rotație), și câteva corpuri agățate de el:
+
+    :::chain
+    - Greutăți **egale**, la distanțe **egale** de O, de o parte și de alta: discul **nu se rotește** (echilibru de rotație).
+    - O greutate **mai mare** de o parte, la aceeași distanță: discul se rotește spre greutatea mai mare.
+    - Greutăți egale, dar una **mai departe** de O: discul se rotește spre cea mai depărtată.
+    - Muți punctul de agățare **de-a lungul dreptei** pe care acționează forța: efectul **nu se schimbă**.
+    :::
+
+    :::box Concluzie
+    Efectul de rotație al unei forțe depinde de **mărimea forței** și de **distanța de la centrul de rotație la dreapta suport a forței**.
+    :::
+
+    [[mini]]
+- id: moment
+  titlu: "Brațul forței și momentul forței"
+  toc: M = F · b
+  md: |
+    :::cards
+    **Brațul forței (b)** distanța de la centrul de rotație la **dreapta suport** a forței, măsurată pe **perpendiculară**.
+    **Momentul forței (M)** față de centrul de rotație O: **M = F · b**.
+    **Unitatea de măsură** în SI: **newton metru**, [M]SI = **N · m**.
+    :::
+
+    Atenție: brațul **nu** este distanța până la punctul în care apeși, ci distanța **perpendiculară** până la dreapta forței. Ele coincid doar când forța este **perpendiculară** pe bară. Dacă împingi oblic, brațul se micșorează, iar momentul scade.
+
+    :::box Observație
+    Momentul unei forțe a cărei dreaptă suport **trece prin centrul de rotație** este **zero** (brațul e zero). De aceea nu poți deschide o ușă împingând-o spre balamale, în planul ei.
+    :::
+
+    :::box Exemplu rezolvat: bara orizontală
+    O bară lungă de **2 m** se poate roti în jurul capătului O. La celălalt capăt acționează o forță de **100 N**, **perpendiculară** pe bară.
+
+    Brațul este chiar lungimea barei: b = 2 m. **M = F · b = 100 N · 2 m = 200 N · m**.
+
+    Dacă aceeași forță ar face un unghi cu perpendiculara pe bară, brațul ar fi mai mic decât 2 m (manualul calculează b ≈ 1,73 m pentru un unghi de 30°), deci și momentul ar fi mai mic: aproximativ 173 N · m. **Momentul este maxim când forța este perpendiculară pe bară.**
+    :::
+
+    [[lab cheia]]
+
+    [[mini]]
+- id: sens
+  titlu: "Sensul de rotație și momentul rezultant"
+  toc: Sensul
+  md: |
+    O forță poate roti corpul **în sensul acelor de ceasornic** (sens **orar**) sau **invers** (sens **antiorar**). Când acționează mai multe forțe:
+
+    :::chain
+    - Stabilești în ce sens ar roti corpul **fiecare forță**, singură.
+    - Alegi un sens **pozitiv** (de exemplu antiorar); momentele care rotesc invers primesc semnul **minus**.
+    - Aduni momentele cu semnul lor (**sumă algebrică**): obții **momentul rezultant**.
+    :::
+
+    Corpul se rotește în sensul momentului rezultant: dacă iese pozitiv, în sensul ales; dacă iese negativ, invers.
+
+    :::box Exemplu rezolvat: discul cu două forțe
+    Un disc cu **diametrul de 20 cm** (raza 0,1 m) se poate roti în jurul centrului. La capetele diametrului orizontal acționează forțe verticale: **F₁ = 20 N** (rotește în sens antiorar) și **F₂ = 30 N** (rotește în sens orar). Brațul fiecăreia este raza.
+
+    Aleg sensul **orar** pozitiv: M = −20 · 0,1 + 30 · 0,1 = −2 + 3 = **1 N · m**.
+
+    Rezultatul e pozitiv, deci discul se rotește în **sens orar**, în sensul forței mai mari.
+    :::
+
+    [[mini]]
+- id: echilibru
+  titlu: "Echilibrul de rotație"
+  toc: Echilibrul
+  md: |
+    :::box Reține
+    Un corp este în **echilibru de rotație** când **momentul rezultant** al forțelor este **nul**: **M = 0**.
+
+    Altfel spus: **suma momentelor care rotesc corpul într-un sens este egală cu suma momentelor care îl rotesc în sens contrar**.
+    :::
+
+    Pentru un **punct material** ajunge condiția de echilibru de translație (R = 0). Dar un corp care se poate roti este în echilibru doar dacă îndeplinește **ambele** condiții:
+
+    :::cards
+    **Echilibru de translație** R = 0 (nu pornește într-o direcție)
+    **Echilibru de rotație** M = 0 (nu începe să se rotească)
+    :::
+
+    Două forțe **egale și de sens contrar**, dar care **nu** sunt pe aceeași dreaptă (ca mâinile pe volan), dau R = 0, dar M ≠ 0: corpul **se rotește**. Exact așa învârți volanul sau un robinet.
+
+    :::box Exemplu rezolvat: bara pe două suporturi
+    O bară AB de masă neglijabilă, lungă de **3 m**, stă pe două suporturi, în A și în B. În punctul C, cu **AC = 2 m**, apasă o forță verticală **F = 60 N**. Cu ce forțe apasă bara pe suporturi?
+
+    **Rotație față de A** (momentul normalei din A este zero, pentru că trece prin A): F · AC = N₂ · AB → 60 · 2 = N₂ · 3 → **N₂ = 40 N**.
+
+    **Translație**: N₁ + N₂ = F → N₁ = 60 − 40 = **20 N**.
+
+    Suportul mai apropiat de forță (B, la 1 m) duce mai mult. Bara apasă pe suporturi cu forțe egale și opuse normalelor: 20 N în A, 40 N în B.
+    :::
+
+    :::ro Morile de vânt de la Muzeul ASTRA
+    În Muzeul în aer liber **ASTRA** din Dumbrava Sibiului (deschis publicului în 1967) se păstrează un grup de **mori de vânt aduse din Dobrogea**. Vântul împinge aripile, iar forța lui produce un moment față de axul morii. Aripile sunt lungi tocmai ca să aibă un braț mare: același vânt rotește mai puternic axul care învârte pietrele de moară.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Momentul forței (M)** = mărimea fizică ce exprimă capacitatea unei forțe de a **roti** un corp: **M = F · b**, în **N · m**."
+- "**Brațul forței (b)** = distanța **perpendiculară** de la centrul de rotație la **dreapta suport** a forței."
+- "Dacă dreapta forței **trece prin centrul de rotație**, momentul este **zero**. Momentul e **maxim** când forța e perpendiculară pe bară."
+- "**Momentul rezultant** = suma algebrică a momentelor (un sens pozitiv, celălalt negativ)."
+- "**Echilibrul de rotație**: M = 0, adică momentele dintr-un sens sunt egale cu cele din sensul opus."
+- "Un corp care se poate roti e în echilibru dacă **R = 0 și M = 0**."
+greseli:
+- ["Brațul forței este distanța până la punctul în care apeși.", "Brațul este distanța perpendiculară de la centrul de rotație la dreapta suport a forței."]
+- ["Momentul forței se măsoară în N/m.", "Se măsoară în newton metru: N · m."]
+- ["Dacă R = 0, corpul sigur nu se rotește.", "Două forțe egale și opuse, pe drepte diferite, dau R = 0, dar rotesc corpul (M ≠ 0)."]
+- ["O forță mai mare rotește mereu mai tare.", "Contează produsul F · b: o forță mică cu braț mare poate învinge o forță mare cu braț mic."]
+glosar:
+- [centru de rotație, "punctul (axa) în jurul căruia se poate roti corpul"]
+- [brațul forței, "distanța perpendiculară de la centrul de rotație la dreapta suport a forței"]
+- [momentul forței, "mărimea fizică ce exprimă capacitatea unei forțe de a roti un corp; M = F · b"]
+- [moment rezultant, "suma algebrică a momentelor tuturor forțelor"]
+- [echilibru de rotație, "starea unui corp pentru care momentul rezultant este zero"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul IV, lecția „Momentul forței. Unitate de măsură. Echilibrul de rotație” (experimentul cu discul, definițiile, problemele rezolvate)."
+- "[Torque](https://en.wikipedia.org/wiki/Torque) (Wikipedia): momentul forței, brațul ca distanță perpendiculară, unitatea N·m."
+- "[ASTRA Museum](https://en.wikipedia.org/wiki/ASTRA_Museum) (Wikipedia): muzeul în aer liber din Dumbrava Sibiului, deschis în 1967, cu morile de vânt din Dobrogea."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [translatie.html, "Lecția anterioară: Echilibrul de translație"]
+- [parghia.html, "Lecția următoare: Pârghia"]
+intrebari:
+- {id: "fm-m1", at: rotatie, sec: rotatie, t: mcq, q: "Efectul de rotație al unei forțe depinde de:", o: ["doar mărimea forței", "mărimea forței și distanța de la centrul de rotație la dreapta suport a forței", "doar culoarea și masa corpului", "doar punctul de aplicație de pe dreapta forței"], a: 1, e: "Experimentul cu discul arată că contează forța și brațul ei. Mutarea punctului de aplicație pe aceeași dreaptă nu schimbă nimic."}
+- {id: "fm-m2", at: moment, sec: moment, t: num, q: "O forță de 50 N acționează perpendicular la capătul unei chei lungi de 0,4 m. Cât este momentul forței, în N · m?", a: 20, e: "M = F · b = 50 · 0,4 = 20 N · m."}
+- {id: "fm-m3", at: moment, sec: moment, t: tf, q: "Momentul unei forțe a cărei dreaptă suport trece prin centrul de rotație este zero.", a: true, e: "Brațul este zero, deci M = F · 0 = 0."}
+- {id: "fm-m4", at: sens, sec: sens, t: mcq, q: "Pe un disc acționează două momente: 6 N · m în sens orar și 4 N · m în sens antiorar. Discul se rotește:", o: ["în sens orar", "în sens antiorar", "nu se rotește", "spre dreapta"], a: 0, e: "Momentul rezultant este 6 − 4 = 2 N · m, în sens orar."}
+- {id: "fm-m5", at: echilibru, sec: echilibru, t: num, q: "Bara AB (3 m, masă neglijabilă) stă pe suporturi în A și B. O forță de 90 N apasă în C, cu AC = 1 m. Cu ce forță apasă bara pe suportul din B, în newtoni?", a: 30, e: "Față de A: 90 · 1 = N₂ · 3 → N₂ = 30 N (și N₁ = 60 N)."}
+- {id: "fm-m6", at: echilibru, sec: echilibru, t: tf, q: "Un corp care se poate roti este în echilibru dacă R = 0, chiar dacă M ≠ 0.", a: false, e: "Trebuie îndeplinite ambele condiții: R = 0 și M = 0."}
+- {id: "fm-1", at: final, sec: rotatie, t: mcq, q: "Mărimea fizică ce măsoară efectul de rotație produs de o forță este:", o: ["brațul forței", "momentul forței", "forța", "viteza"], a: 1, e: "Momentul forței, M = F · b."}
+- {id: "fm-2", at: final, sec: moment, t: mcq, q: "Unitatea de măsură a momentului forței în SI este:", o: ["N", "N/m", "N · m", "kg · m"], a: 2, e: "M = F · b: newton înmulțit cu metru."}
+- {id: "fm-3", at: final, sec: sens, t: mcq, q: "La capetele unui diametru al unui disc acționează forțele F₁ > F₂, perpendiculare pe diametru. Singură, F₁ ar roti discul în sens orar, iar F₂ în sens antiorar. Împreună, discul:", o: ["se rotește în sens orar", "se rotește în sens antiorar", "nu se rotește", "se deplasează în sus"], a: 0, e: "Brațele sunt egale (raza), deci câștigă forța mai mare: momentul ei e mai mare."}
+- {id: "fm-4", at: final, sec: echilibru, t: mcq, q: "Asupra unui corp acționează, în două puncte diferite A și B, două forțe paralele, egale și de sens contrar, iar AB nu este pe direcția forțelor. Corpul:", o: ["este în echilibru de rotație", "face o mișcare de translație", "face o mișcare de rotație", "urcă pe verticală"], a: 2, e: "R = 0, dar forțele nu sunt pe aceeași dreaptă: momentele lor se adună și corpul se rotește (ca volanul)."}
+- {id: "fm-5", at: final, sec: moment, t: num, q: "Ce forță trebuie să aplici perpendicular la 0,25 m de axă ca să obții un moment de 30 N · m (în newtoni)?", a: 120, e: "F = M / b = 30 / 0,25 = 120 N."}
+- {id: "fm-6", at: final, sec: moment, t: tf, q: "O cheie cu coada mai lungă desface mai ușor un șurub pentru că, la aceeași forță, brațul și deci momentul sunt mai mari.", a: true, e: "M = F · b: un braț mai mare dă același moment cu o forță mai mică."}
+- {id: "fm-7", at: final, sec: echilibru, t: num, q: "Pe un balansoar, un copil de 300 N stă la 2 m de punctul de sprijin. La ce distanță, în metri, trebuie să stea de cealaltă parte un adult de 600 N pentru echilibru?", a: 1, e: "300 · 2 = 600 · x → x = 1 m. Momentele din cele două sensuri trebuie să fie egale."}
+- {id: "fm-8", at: final, sec: moment, t: match, q: "Potrivește mărimea cu definiția sau unitatea ei.", pairs: [["brațul forței", "distanța perpendiculară de la centru la dreapta forței"], ["momentul forței", "M = F · b"], ["N · m", "unitatea momentului forței"], ["momentul rezultant", "suma algebrică a momentelor"]], e: "Noțiunile de bază ale lecției."}

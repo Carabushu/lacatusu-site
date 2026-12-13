@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scripetele</title>
+<meta name="description" content="Scripetele pentru clasa a VII-a: alcătuire, scripetele fix ideal (Fa = R, da = dr), scripetele mobil ideal (Fa = R/2, da = 2dr), scripetele compus, palanul, randamentul scripetelui fix și mobil, probleme rezolvate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="fiz" data-lesson="scripetele">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Fizică 7</a><nav><a href="#alcatuire">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#5a2d91"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Fizică · Unitatea 4 · Lecția 4 din 6</p>
+<h1>Cum ridici singur un sac de 100 kg trăgând cu doar 500 N?</h1>
+<p>Scripetele e o roată cu un șanț prin care trece o frânghie. <strong>Scripetele fix</strong> îți schimbă direcția forței, iar <strong>scripetele mobil</strong> îți înjumătățește efortul. Afli cât tragi, pe ce distanță, și cum calculezi <strong>randamentul</strong> unui scripete real.</p>
+<div class="meta"><span>cam 30 de minute</span><span>7 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Un scripete mobil: frânghia prinsă de tavan trece pe sub roată și e trasă în sus; sacul de 1000 N atârnă de roată, iar forța de tragere este 500 N">
+<path d="M60 40 H340" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+<g fill="none" stroke="#fff" stroke-width="5"><path d="M160 44 V230"/><path d="M240 230 V110"/><circle cx="200" cy="230" r="40"/></g>
+<path d="M228 128 L240 98 L252 128Z" fill="#fff"/>
+<path d="M200 270 V300" stroke="#fff" stroke-width="5"/>
+<rect x="160" y="300" width="80" height="60" rx="8" fill="#fff"/>
+<g font-family="Literata,Georgia,serif" font-weight="700" text-anchor="middle"><text x="200" y="338" font-size="20" fill="#5a2d91">1000 N</text><text x="300" y="120" font-size="22" fill="#fff">500 N</text><text x="300" y="250" font-size="20" fill="#fff">Fa = R/2</text></g>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#alcatuire">Alcătuire</a><a href="#fix">Fix</a><a href="#mobil">Mobil</a><a href="#compus">Compus</a><a href="#randament">Randament</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Patru muncitori ridică uniform un corp de 100 kg cu o frânghie trecută peste un scripete fix. Trag toți la fel, vertical, în jos. Cu ce forță trage fiecare? (g = 10 N/kg)</p>
+<details><summary>a) 1 000 N · b) 500 N · c) 250 N. Vezi răspunsul</summary>
+<p><strong>c)</strong> La scripetele fix ideal forța activă totală este egală cu greutatea: 4F = m · g = 1 000 N, deci F = <strong>250 N</strong>. Scripetele fix nu micșorează efortul total, doar schimbă direcția forței: e mai comod să tragi în jos decât să ridici.</p>
+</details>
+
+<h2 id="alcatuire">Ce este scripetele</h2>
+<div class="box"><h3>Definiție</h3><p><strong>Scripetele</strong> este un mecanism simplu alcătuit dintr-o <strong>roată</strong> cu un <strong>șanț</strong> pe margine, care se poate roti în jurul unui <strong>ax</strong> ce trece prin centrul ei. Axul este prins printr-un <strong>cârlig</strong> de un suport. Prin șanț trece un <strong>cablu</strong>, o frânghie sau un lanț.</p></div>
+<p>În probleme folosim un <strong>scripete ideal</strong> (fără masă și fără frecări) și un <strong>fir ideal</strong> (fără masă și inextensibil, adică nu se lungește).</p>
+<div class="cards"><div><b>Scripete fix</b>axul <strong>rămâne pe loc</strong> în timpul funcționării (ca la fântâna cu roată sau la catargul unui steag).</div><div><b>Scripete mobil</b>axul <strong>se deplasează</strong> împreună cu corpul ridicat.</div></div>
+
+<div class="box"><h3>Învață din imagini: podul Gustave-Flaubert</h3><p>La <strong>Rouen</strong>, în Franța, podul Gustave-Flaubert (deschis în <strong>2008</strong>) își ridică partea centrală ca să treacă vapoarele pe Sena. Fiecare tablier ridicat are <strong>120 m</strong> și cântărește <strong>1 300 de tone</strong>; ridicarea completă durează <strong>circa 12 minute</strong>, iar sub pod rămân atunci <strong>55 m</strong> liberi. Manualul spune că ridicarea se face cu scripeți uriași, cu diametrul de 3 m, și cabluri groase de 8 cm.</p></div>
+
+<div class="mini" data-at="alcatuire"></div>
+
+
+<h2 id="fix">Scripetele fix</h2>
+<p>Firul trece peste roată: la un capăt e corpul (forța rezistentă <strong>R</strong>), la celălalt tragi tu (forța activă <strong>Fa</strong>). Tensiunile din fir acționează la aceeași distanță de ax, <strong>raza</strong> roții. Din echilibrul de rotație: T₁ · r = T₂ · r, deci <strong>T₁ = T₂</strong>. Iar din echilibrul de translație al capetelor firului: Fa = T₁ și R = T₂.</p>
+<div class="box"><h3>Reține: scripetele fix ideal</h3><ul>
+<li>Forța activă este <strong>egală</strong> cu forța rezistentă: <strong>Fa = R</strong>.</li>
+<li>Mâna se deplasează <strong>cât</strong> se ridică și corpul: <strong>da = dr = h</strong>.</li>
+</ul></div>
+<p>Atunci la ce folosește? <strong>Schimbă direcția forței</strong>: tragi în jos, iar corpul urcă. Poți să te ajuți și de greutatea ta.</p>
+<div class="mini" data-at="fix"></div>
+
+
+<h2 id="mobil">Scripetele mobil</h2>
+<p>Corpul atârnă de axul scripetelui. Firul e prins cu un capăt de tavan, trece <strong>pe sub</strong> roată, iar de celălalt capăt tragi tu. Roata e ținută de <strong>două fire</strong>, fiecare cu tensiunea T: <strong>2T = R</strong>, iar forța ta este Fa = T.</p>
+<div class="box"><h3>Reține: scripetele mobil ideal</h3><ul>
+<li>Forța activă este <strong>jumătate</strong> din forța rezistentă: <strong>Fa = R / 2</strong>.</li>
+<li>Mâna se deplasează <strong>de două ori mai mult</strong> decât corpul: <strong>da = 2 · dr</strong>.</li>
+</ul></div>
+<p>Câștigi la forță, pierzi la distanță. Lucrul mecanic rămâne același: Fa · da = (R / 2) · (2 · dr) = R · dr.</p>
+<div class="lab" id="lab-scripeti">
+<h3>Laborator: trage de fir</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: calculează</button></div>
+<div class="tabs" data-k="tip"><button data-t="fix" aria-pressed="true">Scripete fix</button><button data-t="mobil" aria-pressed="false">Scripete mobil</button><button data-t="compus" aria-pressed="false">Fix + mobil</button></div>
+<div class="grid">
+<svg viewBox="0 0 320 300" role="img" aria-label="Scripetele ales, frânghia, corpul ridicat și mâna care trage"></svg>
+<div>
+<div class="p-ex"><div class="tabs"><span style="align-self:center">Masa corpului:</span><button data-dm="-1" aria-label="masă mai mică">−</button><b data-v="m" style="align-self:center;min-width:3.5em;text-align:center"></b><button data-dm="1" aria-label="masă mai mare">+</button></div>
+<div class="tabs"><button data-pull="1">Trage 1 m de fir</button><button data-pull="0">Coboară corpul</button></div></div>
+<div class="p-joc tabs" style="display:none"><input type="text" inputmode="decimal" aria-label="Răspunsul tău" style="font:inherit;width:7em;min-height:44px;padding:6px 10px;border-radius:8px;border:1px solid var(--line)"><button data-ok>Verifică</button></div>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Scripeți și fire ideale (fără masă, fără frecări); g = 10 N/kg.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-scripeti'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), inp = lab.querySelector('input');
+let tip = 'fix', m = 50, pulled = 0, mode = 'ex', q = null, wins = 0;
+const K = 26, f1 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const ratio = () => tip === 'fix' ? 1 : 2;
+function draw() {
+  const rise = pulled / ratio(), R = m * 10, Fa = R / ratio();
+  let g = '<path d="M20 18 H300" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><g stroke="currentColor" stroke-opacity=".4">' + [40, 80, 120, 160, 200, 240, 280].map(x => `<line x1="${x}" y1="18" x2="${x - 10}" y2="6"/>`).join('') + '</g>';
+  const wheel = (cx, cy, r) => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#7b2cbf" stroke-width="5"/><circle cx="${cx}" cy="${cy}" r="4" fill="#7b2cbf"/>`;
+  const rope = d => `<path d="${d}" fill="none" stroke="#9c6644" stroke-width="3"/>`;
+  const box = (cx, top) => `<rect x="${cx - 28}" y="${top}" width="56" height="44" rx="6" fill="#2a9d8f"/><text x="${cx}" y="${top + 28}" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">${R} N</text>`;
+  const hand = (x, y, dir) => `<circle cx="${x}" cy="${y}" r="9" fill="#e63946"/><path d="M${x} ${y + dir * 12} v${dir * 30}" stroke="#e63946" stroke-width="4"/><path d="M${x - 7} ${y + dir * 34} L${x} ${y + dir * 46} L${x + 7} ${y + dir * 34}Z" fill="#e63946"/><text x="${x + 14}" y="${y + dir * 30}" font-size="14" font-weight="700" fill="#e63946">${f1(Fa)} N</text>`;
+  if (tip === 'fix') {
+    const top = 230 - rise * K, hy = 120 + pulled * K;
+    g += `<line x1="140" y1="18" x2="140" y2="40" stroke="currentColor" stroke-width="3"/>` + rope(`M116 ${top} V60 A24 24 0 0 1 164 60 V${hy}`) + wheel(140, 60, 24) + box(116, top) + hand(164, hy, 1);
+  } else if (tip === 'mobil') {
+    const cy = 200 - rise * K, hy = 150 - pulled * K;
+    g += rope(`M96 18 V${cy} A24 24 0 0 0 144 ${cy} V${hy}`) + wheel(120, cy, 24) + `<line x1="120" y1="${cy}" x2="120" y2="${cy + 36}" stroke="currentColor" stroke-width="3"/>` + box(120, cy + 36) + hand(144, hy, -1);
+  } else {
+    const cy = 200 - rise * K, hy = 140 + pulled * K;
+    g += `<line x1="186" y1="18" x2="186" y2="62" stroke="currentColor" stroke-width="3"/>` + rope(`M96 18 V${cy} A24 24 0 0 0 144 ${cy} V60 A28 28 0 0 1 228 60 V${hy}`) + wheel(120, cy, 24) + wheel(186, 62, 38) + `<line x1="120" y1="${cy}" x2="120" y2="${cy + 36}" stroke="currentColor" stroke-width="3"/>` + box(120, cy + 36) + hand(228, hy, 1);
+  }
+  svg.innerHTML = g;
+  lab.querySelector('[data-v="m"]').textContent = m + ' kg';
+  if (mode === 'ex') out.innerHTML = `<b>R = ${R} N</b> → <b>Fa = ${f1(Fa)} N</b>${tip === 'fix' ? ' (Fa = R)' : ' (Fa = R / 2)'}<br>Ai tras <b>${pulled} m</b> de fir; corpul a urcat <b>${f1(rise)} m</b>${tip === 'fix' ? ' (da = dr)' : ' (da = 2 · dr)'}.<br><span style="color:var(--mute)">Lucrul tău: ${f1(Fa)} · ${pulled} = ${f1(Fa * pulled)} J · Lucrul util: ${R} · ${f1(rise)} = ${f1(R * rise)} J</span>`;
+}
+function setTip(t) { tip = t; pulled = 0; lab.querySelectorAll('[data-t]').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === t)); }
+lab.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { if (mode === 'joc') return; setTip(b.dataset.t); draw(); });
+lab.querySelectorAll('[data-dm]').forEach(b => b.onclick = () => { m = Math.max(10, Math.min(100, m + 10 * b.dataset.dm)); draw(); });
+lab.querySelectorAll('[data-pull]').forEach(b => b.onclick = () => { pulled = b.dataset.pull === '1' ? Math.min(4, pulled + 1) : 0; draw(); });
+const NAME = {fix: 'un scripete fix', mobil: 'un scripete mobil', compus: 'un scripete compus (fix + mobil)'};
+function ask() {
+  const t = ['fix', 'mobil', 'compus'][Math.floor(Math.random() * 3)]; setTip(t);
+  m = [20, 30, 40, 50, 60, 80, 100][Math.floor(Math.random() * 7)]; const R = m * 10, r = ratio(), h = [1, 2, 3, 4, 5][Math.floor(Math.random() * 5)];
+  const k = Math.floor(Math.random() * 3); pulled = 0; draw(); inp.value = '';
+  q = k === 0 ? {t: `Cu ${NAME[t]} ridici uniform un corp de <b>${m} kg</b>. Cu ce forță tragi (în N)?`, a: R / r, e: `R = ${R} N; ${r === 1 ? 'Fa = R' : 'Fa = R / 2'} = ${R / r} N.`}
+    : k === 1 ? {t: `Cu ${NAME[t]} vrei să ridici corpul cu <b>${h} m</b>. Cât fir tragi (în m)?`, a: h * r, e: r === 1 ? `da = dr = ${h} m.` : `da = 2 · dr = ${2 * h} m.`}
+    : {t: `Cu ${NAME[t]} tragi cu <b>${R / r} N</b>. Ce greutate are corpul ridicat uniform (în N)?`, a: R, e: r === 1 ? `R = Fa = ${R} N.` : `R = 2 · Fa = ${R} N.`};
+  out.innerHTML = `<b>Problema ${wins + 1}:</b> ${q.t}<div class="fb" style="margin-top:6px"></div>`;
+}
+lab.querySelector('[data-ok]').onclick = () => {
+  if (!q) return; const v = parseFloat(inp.value.replace(',', '.')), fb = out.querySelector('.fb');
+  if (isNaN(v)) { fb.textContent = 'Scrie un număr.'; return; }
+  if (Math.abs(v - q.a) < 0.01) { wins++; fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q.e} <button data-next>Altă problemă</button>`; fb.querySelector('[data-next]').onclick = ask; }
+  else fb.innerHTML = '<span style="color:var(--bad)">✘ Nu încă.</span> Scripetele fix: Fa = R și da = dr. Scripetele mobil: Fa = R / 2 și da = 2 · dr.';
+};
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; lab.querySelector('.p-ex').style.display = mode === 'ex' ? 'block' : 'none'; lab.querySelector('.p-joc').style.display = mode === 'joc' ? 'flex' : 'none';
+  if (mode === 'joc') { wins = 0; ask(); } else { pulled = 0; draw(); }
+}));
+draw();
+}
+</script>
+
+
+<div class="mini" data-at="mobil"></div>
+
+
+<h2 id="compus">Scripetele compus și palanul</h2>
+<p>Un <strong>scripete compus</strong> combină un scripete <strong>mobil</strong> (care înjumătățește forța) cu unul <strong>fix</strong> (care schimbă direcția, ca să tragi în jos). Forța rămâne <strong>R / 2</strong>, dar e mult mai comod.</p>
+<div class="box"><h3>Exemplu rezolvat: macaraua</h3><p>O macara cu un motor de <strong>5 CP</strong> are un scripete compus (unul fix și unul mobil). Ce masă maximă poate ridica uniform la <strong>30 m</strong> într-un <strong>minut</strong>? (1 CP ≈ 736 W, g = 10 N/kg)</p>
+<p>P = 5 · 736 = 3 680 W. Corpul urcă cu v = h / t = 30 / 60 = 0,5 m/s, iar capătul firului (care merge dublu) cu 1 m/s, trăgând cu F = G / 2.</p>
+<p>P = F · v_fir = (G / 2) · (2h / t) = m · g · h / t → m = P · t / (g · h) = 3 680 · 60 / (10 · 30) = <strong>736 kg</strong>.</p>
+<p>Observă: rezultatul e același ca fără scripete. Scripeții ideali nu economisesc energie, doar o împart altfel între forță și distanță. (Un cal-putere metric are exact 735,5 W; manualul rotunjește la 736 W.)</p></div>
+
+<div class="box"><h3>Pentru curioși: palanul</h3><p>Macaralele și bărcile cu pânze folosesc <strong>palane</strong>: mai mulți scripeți mobili și ficși legați împreună. Dacă greutatea e ținută de <strong>n</strong> fire, forța ideală este <strong>R / n</strong>, iar firul trebuie tras de <strong>n</strong> ori mai mult.</p></div>
+
+<div class="mini" data-at="compus"></div>
+
+
+<h2 id="randament">Randamentul scripetelui</h2>
+<p>Un scripete real are <strong>frecări</strong> în ax (și roata are masă), așa că tragi puțin mai tare decât în cazul ideal. Randamentul este <strong>η = Lu / Lc = (R · dr) / (Fa · da)</strong>.</p>
+<div class="cards"><div><b>Scripete fix</b>da = dr, deci <strong>η = R / Fa</strong>.</div><div><b>Scripete mobil</b>da = 2 · dr, deci <strong>η = R / (2 · Fa)</strong>.</div></div>
+
+<div class="box"><h3>Exemple rezolvate</h3><p><strong>Fix:</strong> un corp de <strong>1 000 N</strong> este ridicat uniform cu <strong>Fa = 1 250 N</strong>. η = 1 000 / 1 250 = <strong>0,8 = 80%</strong>.</p>
+<p><strong>Mobil:</strong> un corp de <strong>1 400 N</strong> este ridicat uniform cu <strong>Fa = 1 000 N</strong>. η = 1 400 / (2 · 1 000) = <strong>0,7 = 70%</strong>.</p></div>
+<p>Randamentul unui scripete <strong>ideal</strong> (fix sau mobil) este <strong>1</strong>, adică 100%: nu se pierde nimic.</p>
+<div class="box ro"><h3>Crivacul de la Salina Turda</h3><p>În <strong>Salina Turda</strong> se păstrează un <strong>crivac</strong>, un troliu uriaș pus în mișcare de cai, construit în <strong>1881</strong>. Caii mergeau în cerc și învârteau mecanismul care trăgea sarea din mina Rudolf. Este singurul troliu cu cai din Europa păstrat chiar în locul în care a funcționat. Alături, în puțul de extracție adânc de <strong>87 m</strong>, sarea urca în saci uriași din piele de bou.</p></div>
+
+<div class="mini" data-at="randament"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Scripetele</strong>: roată cu șanț, care se rotește în jurul unui ax; prin șanț trece un fir. Ideal = fără masă și fără frecări.</li>
+<li><strong>Scripetele fix ideal</strong>: <strong>Fa = R</strong> și <strong>da = dr</strong>. Schimbă doar direcția forței.</li>
+<li><strong>Scripetele mobil ideal</strong>: <strong>Fa = R / 2</strong> și <strong>da = 2 · dr</strong>. Câștigi la forță, pierzi la distanță.</li>
+<li><strong>Scripetele compus</strong> (fix + mobil): Fa = R / 2, dar tragi în jos.</li>
+<li><strong>Randamentul</strong>: η = Lu / Lc. Fix: η = R / Fa. Mobil: η = R / (2 · Fa). Ideal: η = 1.</li>
+<li>Scripeții nu economisesc lucru mecanic: Fa · da = R · dr (ideal).</li>
+</ol>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Scripetele fix ideal înjumătățește forța.”</s> <strong>La scripetele fix ideal Fa = R; doar scripetele mobil înjumătățește forța.</strong></li>
+<li><s>„La scripetele mobil, mâna și corpul se mișcă pe aceeași distanță.”</s> <strong>La scripetele mobil da = 2 · dr: tragi de fir de două ori mai mult decât urcă corpul.</strong></li>
+<li><s>„Randamentul unui scripete ideal mobil este 0,5.”</s> <strong>Randamentul oricărui scripete ideal este 1 (100%). 1/2 este raportul forțelor, nu randamentul.</strong></li>
+<li><s>„Un scripete mobil îți economisește lucru mecanic.”</s> <strong>Lucrul mecanic rămâne același (ideal) sau chiar crește puțin (real, din cauza frecărilor).</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u4.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 4).</p>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de fizică pentru clasa a VII-a, Capitolul IV, lecția „Scripetele” (definițiile, scripetele fix și mobil, problemele rezolvate și propuse).</li>
+<li><a href="https://en.wikipedia.org/wiki/Pulley">Pulley</a> și <a href="https://en.wikipedia.org/wiki/Block_and_tackle">Block and tackle</a> (Wikipedia): scripetele fix, mobil, palanul și câștigul mecanic.</li>
+<li><a href="https://en.wikipedia.org/wiki/Pont_Gustave-Flaubert">Pont Gustave-Flaubert</a> (Wikipedia): deschis în 2008, tabliere de 120 m și 1 300 t, 55 m liberi sub pod, ridicare în circa 12 minute.</li>
+<li><a href="https://en.wikipedia.org/wiki/Horsepower">Horsepower</a> (Wikipedia): calul-putere metric = 735,5 W.</li>
+<li><a href="https://www.salinaturda.eu/en/?p=12315">The “Crivac” Chamber</a> și <a href="https://salinaturda.eu/en/locatie/extraction-well-room">Extraction Shaft Chamber</a> (Salina Turda): crivacul din 1881, puțul de 87 m, sacii din piele de bou.</li>
+<li>Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>scripete</dt><dd>mecanism simplu: roată cu șanț, care se rotește în jurul unui ax prin centrul ei</dd>
+<dt>scripete fix</dt><dd>scripete al cărui ax rămâne pe loc; Fa = R, da = dr</dd>
+<dt>scripete mobil</dt><dd>scripete al cărui ax se deplasează odată cu corpul; Fa = R/2, da = 2dr</dd>
+<dt>scripete ideal</dt><dd>scripete fără masă și fără frecări</dd>
+<dt>palan</dt><dd>sistem de mai mulți scripeți ficși și mobili</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de fizică</a> · <a href="../index.html">Învață altfel</a> · <a href="parghia.html">Lecția anterioară: Pârghia</a> · <a href="centrul-greutate.html">Lecția următoare: Centrul de greutate</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+</body>
+</html>

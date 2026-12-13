@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Echilibrul de translație</title>
+<meta name="description" content="Echilibrul de translație pentru clasa a VII-a: mișcarea de translație, solidul rigid, condiția de echilibru R = 0, echilibrul sub acțiunea a două forțe și a trei forțe, probleme rezolvate cu frecare și cu forțe la 120 de grade.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="fiz" data-lesson="translatie">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Fizică 7</a><nav><a href="#translatia">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#5a2d91"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Fizică · Unitatea 4 · Lecția 1 din 6</p>
+<h1>De ce o mașină poate merge cu 90 km/h fără ca vreo forță să o „împingă” în plus?</h1>
+<p>Un corp poate fi în <strong>echilibru</strong> și când stă pe loc, și când merge drept, cu viteză constantă. Afli ce înseamnă <strong>echilibrul de translație</strong>, cum arată condiția <strong>R = 0</strong> și cum verifici dacă două sau trei forțe se anulează.</p>
+<div class="meta"><span>cam 25 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Un inel tras de trei forțe egale, la 120 de grade una de alta, care se anulează">
+<g stroke="#fff" stroke-width="6" stroke-linecap="round" fill="#fff">
+<path d="M200 200 V70"/><path d="M200 50 l-14 26 h28z" stroke-width="2"/>
+<path d="M200 200 L312 265"/><path d="M329 275 l-29.5 -1 l14 -24.2z" stroke-width="2"/>
+<path d="M200 200 L88 265"/><path d="M71 275 l15.5 -25.2 l14 24.2z" stroke-width="2"/>
+</g>
+<circle cx="200" cy="200" r="18" fill="none" stroke="#fff" stroke-width="6"/>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-size="24" font-weight="700" text-anchor="middle"><text x="232" y="96">F₁</text><text x="330" y="238">F₂</text><text x="70" y="238">F₃</text><text x="200" y="350">R = 0</text></g>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#translatia">Translația</a><a href="#echilibru">R = 0</a><a href="#doua">Două forțe</a><a href="#trei">Trei forțe</a><a href="#probleme">Probleme</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Un vagon de metrou merge în linie dreaptă cu viteza constantă de 60 km/h. Ce poți spune despre forțele care acționează asupra lui?</p>
+<details><summary>a) Forța de tracțiune e mai mare decât frecarea, altfel s-ar opri · b) Forțele se anulează: rezultanta lor este zero · c) Asupra lui nu acționează nicio forță. Vezi răspunsul</summary>
+<p><strong>b)</strong> Dacă viteza nu se schimbă (nici ca mărime, nici ca direcție), rezultanta forțelor este <strong>zero</strong>. Tracțiunea motoarelor doar <strong>compensează</strong> frecările și rezistența aerului. Corpul este în <strong>echilibru de translație</strong>, deși se mișcă. Forțe există (greutate, normală, tracțiune, frecare), dar se anulează două câte două.</p>
+</details>
+
+<h2 id="translatia">Ce este mișcarea de translație</h2>
+<p>Când o mașină merge pe o șosea dreaptă, toate punctele ei se deplasează la fel: aceeași distanță, în aceeași direcție. Spunem că face o mișcare de <strong>translație</strong>.</p>
+<div class="cards"><div><b>Translația</b>(după manual) deplasarea unui <strong>punct material</strong> pe o traiectorie <strong>rectilinie</strong>.</div><div><b>Corpul rigid</b>(solidul rigid) un corp ale cărui deformări se pot neglija: distanța dintre oricare două puncte ale lui rămâne aceeași.</div><div><b>Translația unui corp rigid</b>orice dreaptă desenată pe corp se mișcă rămânând <strong>paralelă cu ea însăși</strong>.</div></div>
+<p>În realitate, toate corpurile se deformează puțin. Dar o scândură, o ladă sau o mașină se deformează atât de puțin încât le putem trata ca pe niște corpuri rigide. Iar când dimensiunile corpului nu contează pentru problemă, îl desenăm ca pe un <strong>punct material</strong> (un mic pătrat sau un punct).</p>
+<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>Translația este deplasarea unui punct material pe o <strong>traiectorie rectilinie</strong> (exemplu: mașina pe o șosea dreaptă).</p></div><div><h3>Ce știe știința azi</h3><p>Fizicienii numesc translație orice mișcare în care corpul <strong>nu se rotește</strong>: fiecare dreaptă legată de corp rămâne paralelă cu ea însăși. Traiectoria poate fi și curbă: o <strong>cabină a roții panoramice</strong> rămâne mereu verticală, deci face o translație, deși se mișcă pe un cerc.</p></div></div>
+
+<div class="mini" data-at="translatia"></div>
+
+
+<h2 id="echilibru">Condiția de echilibru de translație</h2>
+<p>Ai învățat că mai multe forțe care acționează asupra unui corp pot fi înlocuite cu o singură forță, <strong>rezultanta</strong> (notată <strong>R</strong>). Dacă rezultanta este zero, efectele forțelor se anulează.</p>
+<div class="box"><h3>Reține</h3><p>Un corp este în <strong>echilibru de translație</strong> dacă <strong>rezultanta forțelor</strong> care acționează asupra lui este <strong>nulă</strong>: <strong>R = 0</strong>.</p></div>
+<p>Ce face un corp aflat în echilibru de translație? <strong>Își păstrează starea de mișcare</strong>:</p>
+<div class="cards"><div><b>Era în repaus</b>rămâne în repaus (cartea pe masă, lustra din tavan).</div><div><b>Era în mișcare</b>continuă să se miște <strong>rectiliniu și uniform</strong> (cu viteză constantă), ca vagonul de metrou de mai sus.</div></div>
+<p>Așa că „echilibru” nu înseamnă neapărat „stă pe loc”. O parașută care coboară cu viteză constantă este tot în echilibru: greutatea este anulată de rezistența aerului.</p>
+<div class="mini" data-at="echilibru"></div>
+
+
+<h2 id="doua">Echilibrul sub acțiunea a două forțe</h2>
+<p>Cel mai simplu caz: asupra unui corp acționează doar două forțe, <strong>F₁</strong> și <strong>F₂</strong>. Ca rezultanta să fie zero, trebuie ca <strong>F₁ = −F₂</strong> (semnul minus arată sensul opus).</p>
+<div class="box"><h3>Reține</h3><p>Un punct material este în echilibru sub acțiunea a <strong>două forțe</strong> dacă ele au:</p>
+<ul>
+<li><strong>aceeași direcție</strong> (aceeași dreaptă suport);</li>
+<li><strong>aceeași mărime</strong> (F₁ = F₂);</li>
+<li><strong>sensuri contrare</strong>.</li>
+</ul></div>
+<p>Exemple: un corp atârnat de un resort (greutatea în jos, forța elastică în sus); o carte pe masă (greutatea în jos, normala în sus); două echipe egale la „trasul frânghiei”.</p>
+<div class="box"><h3>Problemă rezolvată: resortul</h3><p>Un resort cu constanta elastică <strong>k = 200 N/m</strong> are, nedeformat, lungimea de <strong>30 cm</strong>. Agăți de el un corp cu masa de <strong>2 kg</strong> (g = 10 N/kg). Cât devine lungimea resortului?</p>
+<p>La echilibru, forța elastică anulează greutatea: <strong>k · Δℓ = m · g</strong>, deci Δℓ = 2 · 10 / 200 = <strong>0,1 m = 10 cm</strong>.</p>
+<p>Lungimea finală: 30 cm + 10 cm = <strong>40 cm</strong>.</p></div>
+
+<div class="mini" data-at="doua"></div>
+
+
+<h2 id="trei">Echilibrul sub acțiunea a trei forțe</h2>
+<p>Când sunt trei forțe, <strong>R = F₁ + F₂ + F₃ = 0</strong>. Truc: le compui întâi pe două dintre ele, cu <strong>regula paralelogramului</strong>, și obții <strong>F₁₂</strong>. Apoi ai din nou doar două forțe: F₁₂ și F₃.</p>
+<div class="box"><h3>Reține</h3><p>Un punct material este în echilibru sub acțiunea a <strong>trei forțe</strong> dacă <strong>rezultanta a două dintre ele este egală și de sens contrar cu a treia</strong>: F₃ = −F₁₂ (aceeași direcție, aceeași mărime, sens contrar).</p></div>
+
+<div class="box"><h3>Problemă rezolvată: trei forțe egale, la 120°</h3><p>Trei forțe egale în mărime fac între ele unghiuri de 120°. Arată că rezultanta lor este zero.</p>
+<p>Construiești paralelogramul pe F₁ și F₂. Pentru că laturile sunt egale, paralelogramul este <strong>romb</strong>, iar diagonala lui (F₁₂) împarte unghiul de 120° în două unghiuri de 60°. Triunghiul format de F₁, latura rombului și F₁₂ are două laturi egale și un unghi de 60°, deci este <strong>echilateral</strong>: <strong>F₁₂ = F₁ = F₃</strong>.</p>
+<p>Unghiul dintre F₁₂ și F₃ este 60° + 120° = <strong>180°</strong>: au aceeași direcție, aceeași mărime și sensuri opuse. Deci <strong>R = F₁₂ + F₃ = 0</strong>.</p></div>
+<p>Încearcă în laborator: alege două forțe, apoi caută a treia forță care le echilibrează.</p>
+<div class="lab" id="lab-forte">
+<h3>Laborator: inelul tras de trei forțe</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: echilibrează inelul</button></div>
+<svg viewBox="0 0 400 340" role="img" aria-label="Un inel în centru, cu trei săgeți care reprezintă forțele și o săgeată punctată pentru rezultantă"></svg>
+<div class="tabs" data-k="f"></div>
+<div class="tabs"><button data-d="F-" aria-label="forță mai mică">− mărime</button><button data-d="F+" aria-label="forță mai mare">+ mărime</button><button data-d="a+" aria-label="rotește în sens antiorar">⟲ rotește</button><button data-d="a-" aria-label="rotește în sens orar">⟳ rotește</button></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Model simplificat: inelul este un punct material; fiecare pătrățel de pe grilă înseamnă 1 N. Săgeata punctată este rezultanta R.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-forte'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const COL = ['#e63946', '#2a9d8f', '#e9a03b'], CX = 200, CY = 170, S = 16;
+let F = [{F: 4, a: 0}, {F: 3, a: 90}, {F: 5, a: 233}], sel = 2, mode = 'ex', step = 15, locked = [false, false, false], wins = 0;
+const rad = d => d * Math.PI / 180, f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+function res() { let x = 0, y = 0; F.forEach(f => { x += f.F * Math.cos(rad(f.a)); y += f.F * Math.sin(rad(f.a)); }); return {x, y, m: Math.hypot(x, y)}; }
+function arrow(x, y, col, dash, lab2) {
+  const L = Math.hypot(x, y); if (L < 0.05) return '';
+  const ex = CX + x * S, ey = CY - y * S, ux = x / L, uy = -y / L, h = 12;
+  const bx = ex - ux * h, by = ey - uy * h;
+  return `<line x1="${CX}" y1="${CY}" x2="${bx}" y2="${by}" stroke="${col}" stroke-width="${dash ? 3 : 5}" ${dash ? 'stroke-dasharray="6 5"' : ''} stroke-linecap="round"/>` +
+    `<path d="M${ex} ${ey} L${bx - uy * 7} ${by + ux * 7} L${bx + uy * 7} ${by - ux * 7}Z" fill="${col}"/>` +
+    (lab2 ? `<text x="${ex + ux * 16}" y="${ey + uy * 16 + 5}" font-size="20" font-weight="700" fill="${col}" text-anchor="middle">${lab2}</text>` : '');
+}
+function draw() {
+  let g = '<g stroke="currentColor" stroke-opacity=".12">';
+  for (let i = -13; i <= 13; i++) g += `<line x1="${CX + i * S}" y1="0" x2="${CX + i * S}" y2="340"/>`;
+  for (let j = -11; j <= 11; j++) g += `<line x1="0" y1="${CY + j * S}" x2="400" y2="${CY + j * S}"/>`;
+  g += '</g>';
+  const r = res();
+  F.forEach((f, i) => g += arrow(f.F * Math.cos(rad(f.a)), f.F * Math.sin(rad(f.a)), COL[i], false, 'F' + '₁₂₃'[i]));
+  if (mode === 'ex' || r.m < 0.35) g += arrow(r.x, r.y, 'currentColor', true, r.m >= 0.35 ? 'R' : '');
+  g += `<circle cx="${CX}" cy="${CY}" r="10" fill="none" stroke="currentColor" stroke-width="4"/>`;
+  svg.innerHTML = g;
+  const ok = r.m < 0.35;
+  const list = F.map((f, i) => `<span style="color:${COL[i]};font-weight:700">F${'₁₂₃'[i]}</span> = ${f.F} N la ${((f.a % 360) + 360) % 360}°`).join(' · ');
+  if (mode === 'ex') out.innerHTML = `${list}<br><b>Rezultanta R ≈ ${f1(r.m)} N</b>. ${ok ? '<span style="color:var(--good)">✔ Inelul este în echilibru de translație (R ≈ 0).</span>' : 'Inelul nu este în echilibru: ar porni pe direcția săgeții punctate.'}<br><span style="color:var(--mute)">Alege o forță din butoanele colorate, apoi schimbă-i mărimea sau direcția.</span>`;
+  else out.innerHTML = `<b>Provocarea ${wins + 1}:</b> F₁ și F₂ sunt fixe. Potrivește <b style="color:${COL[2]}">F₃</b> (mărime și direcție) ca inelul să rămână în echilibru.<br>${list}<br>${ok ? `<span style="color:var(--good)">✔ Reușit! R ≈ ${f1(r.m)} N. F₃ are aceeași mărime ca F₁₂ (rezultanta lui F₁ și F₂) și sens opus.</span> <button data-next>Altă provocare</button>` : `Acum R ≈ ${f1(r.m)} N. ${r.m < 1.5 ? 'Aproape!' : ''}`}`;
+  const nb = out.querySelector('[data-next]'); if (nb) nb.onclick = ask;
+}
+function tabs() {
+  lab.querySelector('[data-k="f"]').innerHTML = F.map((f, i) => `<button data-i="${i}" aria-pressed="${i === sel}" ${locked[i] ? 'disabled style="opacity:.45"' : ''} style="border-color:${COL[i]}">F${'₁₂₃'[i]}</button>`).join('');
+  lab.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { if (locked[+b.dataset.i]) return; sel = +b.dataset.i; tabs(); });
+}
+lab.querySelectorAll('[data-d]').forEach(b => b.onclick = () => {
+  const f = F[sel], d = b.dataset.d;
+  if (d === 'F-') f.F = Math.max(1, f.F - 1); if (d === 'F+') f.F = Math.min(10, f.F + 1);
+  if (d === 'a+') f.a = (f.a + step) % 360; if (d === 'a-') f.a = (f.a - step + 360) % 360;
+  draw();
+});
+const PUZ = [[{F: 4, a: 0}, {F: 3, a: 90}], [{F: 6, a: 0}, {F: 8, a: 90}], [{F: 5, a: 90}, {F: 5, a: 210}], [{F: 3, a: 0}, {F: 4, a: 270}], [{F: 7, a: 30}, {F: 7, a: 150}], [{F: 2, a: 0}, {F: 2, a: 120}]];
+function ask() {
+  const p = PUZ[wins % PUZ.length];
+  F = [{...p[0]}, {...p[1]}, {F: 1, a: 0}]; sel = 2; locked = [true, true, false]; step = 5; tabs(); draw();
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m;
+  if (mode === 'joc') { wins = 0; ask(); } else { locked = [false, false, false]; step = 15; F = [{F: 4, a: 0}, {F: 3, a: 90}, {F: 5, a: 225}]; sel = 2; tabs(); draw(); }
+}));
+lab.addEventListener('click', e => { if (e.target.dataset && e.target.dataset.next !== undefined && mode === 'joc') { wins++; } }, true);
+tabs(); draw();
+}
+</script>
+
+
+<div class="mini" data-at="trei"></div>
+
+
+<h2 id="probleme">Cum rezolvi o problemă de echilibru</h2>
+<p>Rețeta este aceeași de fiecare dată:</p>
+<ol class="chain"><li>Desenezi corpul ca pe un punct (un mic dreptunghi).</li><li>Reprezinți <strong>toate</strong> forțele: greutate, normală, tracțiune, frecare, tensiune.</li><li>Alegi două axe: <strong>Ox</strong> orizontală și <strong>Oy</strong> verticală.</li><li>Scrii <strong>R = 0 pe fiecare axă</strong> și afli necunoscuta.</li></ol>
+
+<div class="box"><h3>Exemplu rezolvat: scândura trasă uniform</h3><p>O scândură de <strong>20 kg</strong> este trasă orizontal, <strong>cu viteză constantă</strong>, pe o podea orizontală. Coeficientul de frecare este <strong>μ = 0,3</strong> (g = 10 N/kg). Cât este forța de tracțiune F?</p>
+<p><strong>Pe Oy</strong> (scândura nu urcă și nu coboară): N = G = m · g = 20 · 10 = <strong>200 N</strong>.</p>
+<p><strong>Pe Ox</strong> (viteză constantă, deci echilibru): F = F_f = μ · N = 0,3 · 200 = <strong>60 N</strong>.</p></div>
+<p>Observă: „cu viteză constantă” sau „uniform” în enunț îți spune că poți folosi <strong>R = 0</strong>. La fel, dinamometrul care trage uniform un corp arată exact <strong>forța de frecare</strong>.</p>
+<div class="box ro"><h3>Podul de la Cernavodă și cele 15 locomotive</h3><p>Podul construit de inginerul <strong>Anghel Saligny</strong> peste Dunăre, la Cernavodă, a fost inaugurat în <strong>1895</strong>. Cu viaductele lui, avea aproape <strong>4,1 km</strong>, cel mai lung pod din Europa la vremea aceea. La recepție, un convoi de <strong>15 locomotive</strong> l-a traversat cu <strong>60 km/h</strong>. Fiecare parte a podului a rămas în echilibru: greutatea podului și a trenului a fost anulată de forțele cu care pilele au împins în sus.</p></div>
+
+<div class="mini" data-at="probleme"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Translația</strong> (după manual): deplasarea unui punct material pe o traiectorie rectilinie. La corpul rigid, orice dreaptă de pe corp rămâne paralelă cu ea însăși.</li>
+<li>Un corp este în <strong>echilibru de translație</strong> dacă <strong>rezultanta forțelor este nulă: R = 0</strong>.</li>
+<li>În echilibru, corpul <strong>își păstrează starea</strong>: rămâne în repaus sau merge <strong>rectiliniu uniform</strong>.</li>
+<li><strong>Două forțe</strong> se echilibrează dacă au <strong>aceeași direcție, aceeași mărime și sensuri contrare</strong> (F₁ = −F₂).</li>
+<li><strong>Trei forțe</strong> se echilibrează dacă <strong>rezultanta a două dintre ele este egală și opusă celei de-a treia</strong> (F₃ = −F₁₂).</li>
+<li>„Uniform” în problemă → R = 0 → tracțiunea egală cu frecarea: F = μ · m · g.</li>
+</ol>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Dacă un corp se mișcă, nu poate fi în echilibru.”</s> <strong>Un corp care merge rectiliniu uniform (viteză constantă) este în echilibru de translație.</strong></li>
+<li><s>„Două forțe egale se echilibrează oricum ar fi orientate.”</s> <strong>Trebuie să aibă și aceeași direcție, și sensuri contrare.</strong></li>
+<li><s>„La mișcarea uniformă, forța de tracțiune e mai mare decât frecarea.”</s> <strong>La mișcarea uniformă, tracțiunea este egală cu frecarea.</strong></li>
+<li><s>„Trei forțe egale nu se pot anula niciodată.”</s> <strong>Trei forțe egale care fac între ele unghiuri de 120° au rezultanta zero.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u4.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 4).</p>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de fizică pentru clasa a VII-a, Capitolul IV, lecția „Echilibrul de translație” (definițiile, condițiile de echilibru, problemele rezolvate).</li>
+<li><a href="https://en.wikipedia.org/wiki/Translation_(geometry)">Translation (geometry)</a> și <a href="https://en.wikipedia.org/wiki/Rigid_body">Rigid body</a> (Wikipedia): translația ca mișcare fără rotație, inclusiv pe traiectorii curbe.</li>
+<li><a href="https://en.wikipedia.org/wiki/King_Carol_I_Bridge">King Carol I Bridge</a> (Wikipedia): inaugurarea din 1895, lungimea de 4 088 m, cel mai lung pod din Europa atunci, proba cu 15 locomotive la 60 km/h.</li>
+<li>Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>translație</dt><dd>mișcarea în care orice dreaptă legată de corp rămâne paralelă cu ea însăși; la punctul material, deplasarea pe o traiectorie rectilinie</dd>
+<dt>corp rigid</dt><dd>corp ale cărui deformări se neglijează (distanța dintre oricare două puncte rămâne constantă)</dd>
+<dt>rezultantă</dt><dd>forța care are singură același efect ca toate forțele care acționează asupra corpului</dd>
+<dt>echilibru de translație</dt><dd>starea unui corp asupra căruia rezultanta forțelor este zero (R = 0)</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de fizică</a> · <a href="../index.html">Învață altfel</a> · <a href="momentul-fortei.html">Lecția următoare: Momentul forței. Echilibrul de rotație</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+</body>
+</html>

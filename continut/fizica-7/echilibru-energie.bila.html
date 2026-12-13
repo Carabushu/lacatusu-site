@@ -1,0 +1,58 @@
+<div class="lab" id="lab-bila">
+<h3>Laborator: împinge bila</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: ce echilibru e?</button></div>
+<div class="p-ex"><div class="tabs" data-k="s"><button data-s="vale" aria-pressed="true">Vale (castron)</button><button data-s="deal" aria-pressed="false">Deal (castron întors)</button><button data-s="plan" aria-pressed="false">Masă orizontală</button></div>
+<svg viewBox="0 0 400 230" role="img" aria-label="O bilă pe o suprafață; în dreapta, o bară arată energia potențială a bilei"></svg>
+<div class="tabs"><button data-push>Împinge puțin bila</button><button data-reset>Pune bila înapoi</button></div></div>
+<div class="p-joc" style="display:none"><div class="tabs"><button data-g="stabil">Stabil</button><button data-g="instabil">Instabil</button><button data-g="indiferent">Indiferent</button></div></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Model simplificat: bila se rostogolește fără să alunece, cu puțină frecare. Bara violet arată energia potențială (cât de sus este bila).</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-bila'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const F = {vale: x => x * x / 160, deal: x => 140 - x * x / 160, plan: x => 60}, D = {vale: x => x / 80, deal: x => -x / 80, plan: x => 0};
+const TXT = {vale: ['stabil', 'Bila a revenit în fundul văii: echilibru <b>stabil</b>. Acolo energia potențială este <b>minimă</b>.'], deal: ['instabil', 'Bila a plecat și nu s-a mai întors: echilibru <b>instabil</b>. Pe vârf energia potențială era <b>maximă</b>.'], plan: ['indiferent', 'Bila s-a oprit în alt loc și stă și acolo: echilibru <b>indiferent</b>. Energia potențială a rămas <b>aceeași</b>.']};
+let s = 'vale', x = 0, v = 0, run = null, mode = 'ex', gi = 0, order = [], wins = 0;
+const BY = 200, CX = 170, R = 12;
+const EX = [['un tablou atârnat de un cui', 'stabil'], ['o lustră atârnată de tavan', 'stabil'], ['un leagăn în repaus', 'stabil'], ['pendulul ceasului, cu greutatea jos', 'stabil'], ['un creion pus pe vârf', 'instabil'], ['un turn din pietre așezate una peste alta', 'instabil'], ['gimnasta în echilibru pe paralele', 'instabil'], ['o bilă pe castronul întors', 'instabil'], ['o bilă pe o masă orizontală', 'indiferent'], ['o roată care se rotește în jurul axului din centrul ei', 'indiferent'], ['o bilă în fundul unui castron', 'stabil']];
+function draw() {
+  const f = F[s]; let d = '';
+  for (let i = -160; i <= 160; i += 4) d += (i === -160 ? 'M' : 'L') + (CX + i) + ' ' + (BY - f(i));
+  const sl = D[s](x), nx = -sl / Math.hypot(1, sl), ny = 1 / Math.hypot(1, sl);
+  const bx = CX + x + nx * R, by = BY - f(x) - ny * R, ep = Math.max(0, Math.min(1, f(Math.max(-160, Math.min(160, x))) / 140));
+  svg.innerHTML = `<path d="${d}" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>` + (Math.abs(x) <= 160 ? `<circle cx="${bx}" cy="${by}" r="${R}" fill="#e9c46a" stroke="#5a2d91" stroke-width="3"/>` : '') +
+    `<rect x="355" y="40" width="26" height="150" rx="5" fill="none" stroke="currentColor" stroke-opacity=".4"/><rect x="355" y="${190 - 150 * ep}" width="26" height="${150 * ep}" rx="5" fill="#7b2cbf"/><text x="368" y="30" font-size="15" text-anchor="middle" fill="currentColor" font-weight="700">Ep</text>`;
+}
+function stop() { if (run) cancelAnimationFrame(run); run = null; }
+function step() {
+  const a = -0.35 * D[s](x) * 2 - (s === 'vale' ? 0.03 : 0) * v; v += a;
+  if (s === 'plan') { v *= 0.965; if (Math.abs(v) < 0.05) v = 0; }
+  x += v; draw();
+  const done = (s === 'vale' && Math.abs(v) < 0.04 && Math.abs(x) < 0.6) || (s === 'plan' && v === 0) || (s === 'deal' && Math.abs(x) > 175);
+  if (done) { stop(); if (s === 'vale') { x = 0; draw(); } out.innerHTML = TXT[s][1]; return; }
+  run = requestAnimationFrame(step);
+}
+lab.querySelector('[data-push]').onclick = () => { stop(); if (s === 'deal' && Math.abs(x) > 160) x = 0; v = s === 'deal' ? 0.6 : 3.2; out.textContent = 'Urmărește bila și bara energiei potențiale…'; run = requestAnimationFrame(step); };
+lab.querySelector('[data-reset]').onclick = () => { stop(); x = 0; v = 0; draw(); out.innerHTML = 'Bila e în echilibru. Ce crezi că se întâmplă dacă o împingi puțin?'; };
+lab.querySelectorAll('[data-s]').forEach(b => b.onclick = () => { stop(); s = b.dataset.s; x = 0; v = 0; lab.querySelectorAll('[data-s]').forEach(y => y.setAttribute('aria-pressed', y === b)); draw(); out.innerHTML = 'Bila e în echilibru. Ce crezi că se întâmplă dacă o împingi puțin?'; });
+function ask() {
+  if (!order.length) order = EX.map((e, i) => i).sort(() => Math.random() - 0.5);
+  out.innerHTML = `<b>${gi + 1}.</b> În ce fel de echilibru este <b>${EX[order[gi % order.length]][0]}</b>?<div class="fb" style="margin-top:6px"></div>`;
+}
+lab.querySelectorAll('[data-g]').forEach(b => b.onclick = () => {
+  const e = EX[order[gi % order.length]], fb = out.querySelector('.fb'); if (!fb || fb.dataset.done) return; fb.dataset.done = 1;
+  const ok = b.dataset.g === e[1]; if (ok) wins++;
+  const why = {stabil: 'dacă îl deviezi puțin, revine (Ep minimă).', instabil: 'la cea mai mică abatere nu mai revine (Ep maximă).', indiferent: 'rămâne în echilibru în orice poziție (Ep constantă).'}[e[1]];
+  fb.innerHTML = (ok ? '<span style="color:var(--good)">✔ Corect:</span> ' : `<span style="color:var(--bad)">✘ Este ${e[1]}:</span> `) + why + ` Scor: ${wins} din ${gi + 1}. <button data-nx>Următorul</button>`;
+  fb.querySelector('[data-nx]').onclick = () => { gi++; ask(); };
+});
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x2 => x2.setAttribute('aria-pressed', x2 === b));
+  mode = b.dataset.m; stop();
+  lab.querySelector('.p-ex').style.display = mode === 'ex' ? 'block' : 'none'; lab.querySelector('.p-joc').style.display = mode === 'joc' ? 'block' : 'none';
+  if (mode === 'joc') { gi = 0; wins = 0; order = []; ask(); } else { x = 0; v = 0; draw(); out.innerHTML = 'Bila e în echilibru. Ce crezi că se întâmplă dacă o împingi puțin?'; }
+}));
+draw(); out.innerHTML = 'Bila e în echilibru. Ce crezi că se întâmplă dacă o împingi puțin?';
+}
+</script>

@@ -1,0 +1,181 @@
+slug: translatie
+titlu: "Echilibrul de translație"
+eticheta: "Fizică · Unitatea 4 · Lecția 1 din 6"
+intrebare: "De ce o mașină poate merge cu 90 km/h fără ca vreo forță să o „împingă” în plus?"
+intro: "Un corp poate fi în **echilibru** și când stă pe loc, și când merge drept, cu viteză constantă. Afli ce înseamnă **echilibrul de translație**, cum arată condiția **R = 0** și cum verifici dacă două sau trei forțe se anulează."
+durata: cam 25 de minute
+descriere: "Echilibrul de translație pentru clasa a VII-a: mișcarea de translație, solidul rigid, condiția de echilibru R = 0, echilibrul sub acțiunea a două forțe și a trei forțe, probleme rezolvate cu frecare și cu forțe la 120 de grade."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un inel tras de trei forțe egale, la 120 de grade una de alta, care se anulează">
+  <g stroke="#fff" stroke-width="6" stroke-linecap="round" fill="#fff">
+  <path d="M200 200 V70"/><path d="M200 50 l-14 26 h28z" stroke-width="2"/>
+  <path d="M200 200 L312 265"/><path d="M329 275 l-29.5 -1 l14 -24.2z" stroke-width="2"/>
+  <path d="M200 200 L88 265"/><path d="M71 275 l15.5 -25.2 l14 24.2z" stroke-width="2"/>
+  </g>
+  <circle cx="200" cy="200" r="18" fill="none" stroke="#fff" stroke-width="6"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-size="24" font-weight="700" text-anchor="middle"><text x="232" y="96">F₁</text><text x="330" y="238">F₂</text><text x="70" y="238">F₃</text><text x="200" y="350">R = 0</text></g>
+  </svg>
+ghiceste:
+  intrebare: "Un vagon de metrou merge în linie dreaptă cu viteza constantă de 60 km/h. Ce poți spune despre forțele care acționează asupra lui?"
+  variante: "a) Forța de tracțiune e mai mare decât frecarea, altfel s-ar opri · b) Forțele se anulează: rezultanta lor este zero · c) Asupra lui nu acționează nicio forță"
+  raspuns: |
+    **b)** Dacă viteza nu se schimbă (nici ca mărime, nici ca direcție), rezultanta forțelor este **zero**. Tracțiunea motoarelor doar **compensează** frecările și rezistența aerului. Corpul este în **echilibru de translație**, deși se mișcă. Forțe există (greutate, normală, tracțiune, frecare), dar se anulează două câte două.
+sectiuni:
+- id: translatia
+  titlu: "Ce este mișcarea de translație"
+  toc: Translația
+  md: |
+    Când o mașină merge pe o șosea dreaptă, toate punctele ei se deplasează la fel: aceeași distanță, în aceeași direcție. Spunem că face o mișcare de **translație**.
+
+    :::cards
+    **Translația** (după manual) deplasarea unui **punct material** pe o traiectorie **rectilinie**.
+    **Corpul rigid** (solidul rigid) un corp ale cărui deformări se pot neglija: distanța dintre oricare două puncte ale lui rămâne aceeași.
+    **Translația unui corp rigid** orice dreaptă desenată pe corp se mișcă rămânând **paralelă cu ea însăși**.
+    :::
+
+    În realitate, toate corpurile se deformează puțin. Dar o scândură, o ladă sau o mașină se deformează atât de puțin încât le putem trata ca pe niște corpuri rigide. Iar când dimensiunile corpului nu contează pentru problemă, îl desenăm ca pe un **punct material** (un mic pătrat sau un punct).
+
+    :::test
+    Translația este deplasarea unui punct material pe o **traiectorie rectilinie** (exemplu: mașina pe o șosea dreaptă).
+    ---
+    Fizicienii numesc translație orice mișcare în care corpul **nu se rotește**: fiecare dreaptă legată de corp rămâne paralelă cu ea însăși. Traiectoria poate fi și curbă: o **cabină a roții panoramice** rămâne mereu verticală, deci face o translație, deși se mișcă pe un cerc.
+    :::
+
+    [[mini]]
+- id: echilibru
+  titlu: "Condiția de echilibru de translație"
+  toc: R = 0
+  md: |
+    Ai învățat că mai multe forțe care acționează asupra unui corp pot fi înlocuite cu o singură forță, **rezultanta** (notată **R**). Dacă rezultanta este zero, efectele forțelor se anulează.
+
+    :::box Reține
+    Un corp este în **echilibru de translație** dacă **rezultanta forțelor** care acționează asupra lui este **nulă**: **R = 0**.
+    :::
+
+    Ce face un corp aflat în echilibru de translație? **Își păstrează starea de mișcare**:
+
+    :::cards
+    **Era în repaus** rămâne în repaus (cartea pe masă, lustra din tavan).
+    **Era în mișcare** continuă să se miște **rectiliniu și uniform** (cu viteză constantă), ca vagonul de metrou de mai sus.
+    :::
+
+    Așa că „echilibru” nu înseamnă neapărat „stă pe loc”. O parașută care coboară cu viteză constantă este tot în echilibru: greutatea este anulată de rezistența aerului.
+
+    [[mini]]
+- id: doua
+  titlu: "Echilibrul sub acțiunea a două forțe"
+  toc: Două forțe
+  md: |
+    Cel mai simplu caz: asupra unui corp acționează doar două forțe, **F₁** și **F₂**. Ca rezultanta să fie zero, trebuie ca **F₁ = −F₂** (semnul minus arată sensul opus).
+
+    :::box Reține
+    Un punct material este în echilibru sub acțiunea a **două forțe** dacă ele au:
+
+    - **aceeași direcție** (aceeași dreaptă suport);
+    - **aceeași mărime** (F₁ = F₂);
+    - **sensuri contrare**.
+    :::
+
+    Exemple: un corp atârnat de un resort (greutatea în jos, forța elastică în sus); o carte pe masă (greutatea în jos, normala în sus); două echipe egale la „trasul frânghiei”.
+
+    :::box Problemă rezolvată: resortul
+    Un resort cu constanta elastică **k = 200 N/m** are, nedeformat, lungimea de **30 cm**. Agăți de el un corp cu masa de **2 kg** (g = 10 N/kg). Cât devine lungimea resortului?
+
+    La echilibru, forța elastică anulează greutatea: **k · Δℓ = m · g**, deci Δℓ = 2 · 10 / 200 = **0,1 m = 10 cm**.
+
+    Lungimea finală: 30 cm + 10 cm = **40 cm**.
+    :::
+
+    [[mini]]
+- id: trei
+  titlu: "Echilibrul sub acțiunea a trei forțe"
+  toc: Trei forțe
+  md: |
+    Când sunt trei forțe, **R = F₁ + F₂ + F₃ = 0**. Truc: le compui întâi pe două dintre ele, cu **regula paralelogramului**, și obții **F₁₂**. Apoi ai din nou doar două forțe: F₁₂ și F₃.
+
+    :::box Reține
+    Un punct material este în echilibru sub acțiunea a **trei forțe** dacă **rezultanta a două dintre ele este egală și de sens contrar cu a treia**: F₃ = −F₁₂ (aceeași direcție, aceeași mărime, sens contrar).
+    :::
+
+    :::box Problemă rezolvată: trei forțe egale, la 120°
+    Trei forțe egale în mărime fac între ele unghiuri de 120°. Arată că rezultanta lor este zero.
+
+    Construiești paralelogramul pe F₁ și F₂. Pentru că laturile sunt egale, paralelogramul este **romb**, iar diagonala lui (F₁₂) împarte unghiul de 120° în două unghiuri de 60°. Triunghiul format de F₁, latura rombului și F₁₂ are două laturi egale și un unghi de 60°, deci este **echilateral**: **F₁₂ = F₁ = F₃**.
+
+    Unghiul dintre F₁₂ și F₃ este 60° + 120° = **180°**: au aceeași direcție, aceeași mărime și sensuri opuse. Deci **R = F₁₂ + F₃ = 0**.
+    :::
+
+    Încearcă în laborator: alege două forțe, apoi caută a treia forță care le echilibrează.
+
+    [[lab forte]]
+
+    [[mini]]
+- id: probleme
+  titlu: "Cum rezolvi o problemă de echilibru"
+  toc: Probleme
+  md: |
+    Rețeta este aceeași de fiecare dată:
+
+    :::chain
+    - Desenezi corpul ca pe un punct (un mic dreptunghi).
+    - Reprezinți **toate** forțele: greutate, normală, tracțiune, frecare, tensiune.
+    - Alegi două axe: **Ox** orizontală și **Oy** verticală.
+    - Scrii **R = 0 pe fiecare axă** și afli necunoscuta.
+    :::
+
+    :::box Exemplu rezolvat: scândura trasă uniform
+    O scândură de **20 kg** este trasă orizontal, **cu viteză constantă**, pe o podea orizontală. Coeficientul de frecare este **μ = 0,3** (g = 10 N/kg). Cât este forța de tracțiune F?
+
+    **Pe Oy** (scândura nu urcă și nu coboară): N = G = m · g = 20 · 10 = **200 N**.
+
+    **Pe Ox** (viteză constantă, deci echilibru): F = F_f = μ · N = 0,3 · 200 = **60 N**.
+    :::
+
+    Observă: „cu viteză constantă” sau „uniform” în enunț îți spune că poți folosi **R = 0**. La fel, dinamometrul care trage uniform un corp arată exact **forța de frecare**.
+
+    :::ro Podul de la Cernavodă și cele 15 locomotive
+    Podul construit de inginerul **Anghel Saligny** peste Dunăre, la Cernavodă, a fost inaugurat în **1895**. Cu viaductele lui, avea aproape **4,1 km**, cel mai lung pod din Europa la vremea aceea. La recepție, un convoi de **15 locomotive** l-a traversat cu **60 km/h**. Fiecare parte a podului a rămas în echilibru: greutatea podului și a trenului a fost anulată de forțele cu care pilele au împins în sus.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Translația** (după manual): deplasarea unui punct material pe o traiectorie rectilinie. La corpul rigid, orice dreaptă de pe corp rămâne paralelă cu ea însăși."
+- "Un corp este în **echilibru de translație** dacă **rezultanta forțelor este nulă: R = 0**."
+- "În echilibru, corpul **își păstrează starea**: rămâne în repaus sau merge **rectiliniu uniform**."
+- "**Două forțe** se echilibrează dacă au **aceeași direcție, aceeași mărime și sensuri contrare** (F₁ = −F₂)."
+- "**Trei forțe** se echilibrează dacă **rezultanta a două dintre ele este egală și opusă celei de-a treia** (F₃ = −F₁₂)."
+- "„Uniform” în problemă → R = 0 → tracțiunea egală cu frecarea: F = μ · m · g."
+greseli:
+- ["Dacă un corp se mișcă, nu poate fi în echilibru.", "Un corp care merge rectiliniu uniform (viteză constantă) este în echilibru de translație."]
+- ["Două forțe egale se echilibrează oricum ar fi orientate.", "Trebuie să aibă și aceeași direcție, și sensuri contrare."]
+- ["La mișcarea uniformă, forța de tracțiune e mai mare decât frecarea.", "La mișcarea uniformă, tracțiunea este egală cu frecarea."]
+- ["Trei forțe egale nu se pot anula niciodată.", "Trei forțe egale care fac între ele unghiuri de 120° au rezultanta zero."]
+glosar:
+- [translație, "mișcarea în care orice dreaptă legată de corp rămâne paralelă cu ea însăși; la punctul material, deplasarea pe o traiectorie rectilinie"]
+- [corp rigid, "corp ale cărui deformări se neglijează (distanța dintre oricare două puncte rămâne constantă)"]
+- [rezultantă, "forța care are singură același efect ca toate forțele care acționează asupra corpului"]
+- [echilibru de translație, "starea unui corp asupra căruia rezultanta forțelor este zero (R = 0)"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul IV, lecția „Echilibrul de translație” (definițiile, condițiile de echilibru, problemele rezolvate)."
+- "[Translation (geometry)](https://en.wikipedia.org/wiki/Translation_(geometry)) și [Rigid body](https://en.wikipedia.org/wiki/Rigid_body) (Wikipedia): translația ca mișcare fără rotație, inclusiv pe traiectorii curbe."
+- "[King Carol I Bridge](https://en.wikipedia.org/wiki/King_Carol_I_Bridge) (Wikipedia): inaugurarea din 1895, lungimea de 4 088 m, cel mai lung pod din Europa atunci, proba cu 15 locomotive la 60 km/h."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [momentul-fortei.html, "Lecția următoare: Momentul forței. Echilibrul de rotație"]
+intrebari:
+- {id: "ft-m1", at: translatia, sec: translatia, t: tf, q: "Mișcarea unei mașini în linie dreaptă pe o șosea este o mișcare de translație.", a: true, e: "Toate punctele mașinii se deplasează la fel, pe traiectorii rectilinii și paralele."}
+- {id: "ft-m2", at: translatia, sec: translatia, t: mcq, q: "Un corp rigid este un corp pentru care:", o: ["masa este foarte mică", "distanța dintre oricare două puncte ale sale rămâne constantă", "viteza este constantă", "nu acționează nicio forță"], a: 1, e: "Corpul rigid nu se deformează: distanțele dintre punctele lui nu se schimbă."}
+- {id: "ft-m3", at: echilibru, sec: echilibru, t: mcq, q: "Condiția de echilibru de translație este:", o: ["R = 0", "v = 0", "G = 0", "F = m"], a: 0, e: "Rezultanta tuturor forțelor trebuie să fie nulă. Viteza poate fi diferită de zero (mișcare rectilinie uniformă)."}
+- {id: "ft-m4", at: echilibru, sec: echilibru, t: tf, q: "O parașută care coboară cu viteză constantă este în echilibru de translație.", a: true, e: "Viteza constantă înseamnă R = 0: greutatea este anulată de rezistența aerului."}
+- {id: "ft-m5", at: doua, sec: doua, t: mcq, q: "Două forțe care acționează asupra unui punct material îl țin în echilibru dacă au:", o: ["aceeași direcție, aceeași mărime și același sens", "aceeași direcție, aceeași mărime și sensuri contrare", "direcții perpendiculare și mărimi egale", "orice direcție, dacă mărimile sunt egale"], a: 1, e: "F₁ = −F₂: aceeași dreaptă suport, același modul, sensuri opuse."}
+- {id: "ft-m6", at: doua, sec: doua, t: num, q: "Un resort cu k = 100 N/m susține un corp cu masa de 3 kg (g = 10 N/kg). Cu câți centimetri se alungește resortul?", a: 30, e: "k · Δℓ = m · g → Δℓ = 30 / 100 = 0,3 m = 30 cm."}
+- {id: "ft-m7", at: trei, sec: trei, t: tf, q: "Trei forțe egale în mărime care fac între ele unghiuri de 120° au rezultanta nulă.", a: true, e: "Rezultanta a două dintre ele are aceeași mărime ca a treia și sens opus."}
+- {id: "ft-m8", at: probleme, sec: probleme, t: num, q: "O ladă de 50 kg este trasă orizontal, uniform, pe o podea cu μ = 0,2 (g = 10 N/kg). Cât este forța de tracțiune, în newtoni?", a: 100, e: "N = m · g = 500 N; F = F_f = μ · N = 0,2 · 500 = 100 N."}
+- {id: "ft-1", at: final, sec: echilibru, t: mcq, q: "Un corp aflat în echilibru de translație, care inițial se mișca, va:", o: ["se opri treptat", "accelera", "continua să se miște rectiliniu uniform", "se mișca pe un cerc"], a: 2, e: "Echilibrul păstrează starea de mișcare: viteza rămâne constantă."}
+- {id: "ft-2", at: final, sec: probleme, t: mcq, q: "Un dinamometru orizontal trage uniform un corp pe o masă și arată 2 N. Forța de frecare este:", o: ["1 N", "2 N", "3 N", "4 N"], a: 1, e: "Mișcare uniformă → R = 0 → frecarea este egală cu forța indicată de dinamometru."}
+- {id: "ft-3", at: final, sec: trei, t: mcq, q: "Un punct material este în echilibru sub acțiunea forțelor F₁, F₂ și F₃ dacă:", o: ["F₁ = F₂ = F₃", "F₁ = F₂ + F₃", "F₁ = −F₂ − F₃", "F₁ = F₂ − F₃"], a: 2, e: "F₁ + F₂ + F₃ = 0 înseamnă F₁ = −F₂ − F₃ (relație între vectori)."}
+- {id: "ft-4", at: final, sec: doua, t: tf, q: "O carte așezată pe masă este în echilibru pentru că greutatea ei este anulată de forța normală.", a: true, e: "Greutatea (în jos) și normala (în sus) au aceeași direcție, aceeași mărime și sensuri contrare."}
+- {id: "ft-5", at: final, sec: probleme, t: num, q: "O sanie de 40 kg este trasă orizontal, cu viteză constantă, cu o forță de 40 N (g = 10 N/kg). Cât este coeficientul de frecare înmulțit cu 10?", a: 1, e: "F = μ · m · g → μ = 40 / 400 = 0,1; înmulțit cu 10 dă 1."}
+- {id: "ft-6", at: final, sec: translatia, t: match, q: "Potrivește noțiunea cu descrierea ei.", pairs: [["translație", "orice dreaptă de pe corp rămâne paralelă cu ea însăși"], ["corp rigid", "nu se deformează"], ["rezultantă", "forța care înlocuiește toate forțele"], ["echilibru de translație", "R = 0"]], e: "Acestea sunt noțiunile de bază ale lecției."}
+- {id: "ft-7", at: final, sec: doua, t: tf, q: "Două forțe de câte 5 N, perpendiculare una pe alta, țin un corp în echilibru.", a: false, e: "Forțele trebuie să aibă aceeași direcție și sensuri contrare. Două forțe perpendiculare au rezultanta diferită de zero."}
+- {id: "ft-8", at: final, sec: doua, t: num, q: "Un resort are, nedeformat, 20 cm și k = 400 N/m. Agăți de el un corp de 2 kg (g = 10 N/kg). Ce lungime are resortul la echilibru, în cm?", a: 25, e: "Δℓ = m · g / k = 20 / 400 = 0,05 m = 5 cm; lungimea: 20 + 5 = 25 cm."}

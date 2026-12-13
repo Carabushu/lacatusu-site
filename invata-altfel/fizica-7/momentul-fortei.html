@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Momentul forței. Unitate de măsură. Echilibrul de rotație</title>
+<meta name="description" content="Momentul forței pentru clasa a VII-a: efectul de rotație, brațul forței, M = F · b, unitatea newton metru, sensul orar și antiorar, momentul rezultant, condiția de echilibru de rotație, probleme rezolvate cu bara pe două suporturi și discul.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="fiz" data-lesson="momentul-fortei">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Fizică 7</a><nav><a href="#rotatie">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#5a2d91"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Fizică · Unitatea 4 · Lecția 2 din 6</p>
+<h1>De ce clanța este pusă departe de balamale, niciodată lângă ele?</h1>
+<p>Aceeași forță poate roti ușor o ușă sau aproape deloc, în funcție de <strong>unde</strong> și <strong>cum</strong> împingi. Afli ce este <strong>momentul forței</strong>, cum îl calculezi cu <strong>M = F · b</strong> și când un corp care se poate roti stă în <strong>echilibru de rotație</strong>.</p>
+<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="O cheie fixă pe o piuliță, cu o forță perpendiculară la capătul mânerului și brațul forței marcat">
+<g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+<path d="M70 200 m-34 0 a34 34 0 1 0 68 0 a34 34 0 1 0 -68 0" stroke-width="8"/>
+<path d="M100 186 H330 M100 214 H330 M330 186 a14 14 0 0 1 0 28" stroke-width="7"/>
+<path d="M320 200 V86" stroke-width="7"/><path d="M308 108 L320 80 L332 108" stroke-width="7"/>
+<path d="M70 262 H320" stroke-width="3" stroke-dasharray="8 7"/><path d="M70 252 V272 M320 252 V272" stroke-width="3"/>
+</g>
+<circle cx="70" cy="200" r="7" fill="#fff"/>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="345" y="100" font-size="26">F</text><text x="195" y="295" font-size="24">b</text><text x="200" y="350" font-size="28">M = F · b</text></g>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#rotatie">Rotația</a><a href="#moment">M = F · b</a><a href="#sens">Sensul</a><a href="#echilibru">Echilibrul</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Vrei să deșurubezi o piuliță foarte strânsă cu o cheie. Unde și cum apeși ca să-ți fie cel mai ușor?</p>
+<details><summary>a) Aproape de piuliță, perpendicular pe cheie · b) La capătul cheii, perpendicular pe ea · c) La capătul cheii, trăgând de-a lungul ei. Vezi răspunsul</summary>
+<p><strong>b)</strong> Efectul de rotație depinde de mărimea forței și de <strong>distanța de la axa de rotație la dreapta pe care acționează forța</strong> (brațul forței). La capătul cheii, cu forța perpendiculară, brațul este cel mai mare. Dacă tragi de-a lungul cheii (c), dreapta forței trece prin piuliță: brațul e zero și cheia nu se rotește deloc.</p>
+</details>
+
+<h2 id="rotatie">Forțe care rotesc corpurile</h2>
+<p>O ușă, un robinet, volanul, pedala bicicletei, balansoarul din parc: toate se rotesc în jurul unui ax când acționezi asupra lor cu o forță. Mărimea fizică ce arată <strong>cât de puternic rotește o forță</strong> un corp se numește <strong>momentul forței</strong> (notat <strong>M</strong>).</p>
+<p>Experimentul din manual folosește un disc care se poate roti în jurul centrului său, <strong>O</strong> (centrul de rotație), și câteva corpuri agățate de el:</p>
+<ol class="chain"><li>Greutăți <strong>egale</strong>, la distanțe <strong>egale</strong> de O, de o parte și de alta: discul <strong>nu se rotește</strong> (echilibru de rotație).</li><li>O greutate <strong>mai mare</strong> de o parte, la aceeași distanță: discul se rotește spre greutatea mai mare.</li><li>Greutăți egale, dar una <strong>mai departe</strong> de O: discul se rotește spre cea mai depărtată.</li><li>Muți punctul de agățare <strong>de-a lungul dreptei</strong> pe care acționează forța: efectul <strong>nu se schimbă</strong>.</li></ol>
+
+<div class="box"><h3>Concluzie</h3><p>Efectul de rotație al unei forțe depinde de <strong>mărimea forței</strong> și de <strong>distanța de la centrul de rotație la dreapta suport a forței</strong>.</p></div>
+
+<div class="mini" data-at="rotatie"></div>
+
+
+<h2 id="moment">Brațul forței și momentul forței</h2>
+<div class="cards"><div><b>Brațul forței (b)</b>distanța de la centrul de rotație la <strong>dreapta suport</strong> a forței, măsurată pe <strong>perpendiculară</strong>.</div><div><b>Momentul forței (M)</b>față de centrul de rotație O: <strong>M = F · b</strong>.</div><div><b>Unitatea de măsură</b>în SI: <strong>newton metru</strong>, [M]SI = <strong>N · m</strong>.</div></div>
+<p>Atenție: brațul <strong>nu</strong> este distanța până la punctul în care apeși, ci distanța <strong>perpendiculară</strong> până la dreapta forței. Ele coincid doar când forța este <strong>perpendiculară</strong> pe bară. Dacă împingi oblic, brațul se micșorează, iar momentul scade.</p>
+<div class="box"><h3>Observație</h3><p>Momentul unei forțe a cărei dreaptă suport <strong>trece prin centrul de rotație</strong> este <strong>zero</strong> (brațul e zero). De aceea nu poți deschide o ușă împingând-o spre balamale, în planul ei.</p></div>
+
+<div class="box"><h3>Exemplu rezolvat: bara orizontală</h3><p>O bară lungă de <strong>2 m</strong> se poate roti în jurul capătului O. La celălalt capăt acționează o forță de <strong>100 N</strong>, <strong>perpendiculară</strong> pe bară.</p>
+<p>Brațul este chiar lungimea barei: b = 2 m. <strong>M = F · b = 100 N · 2 m = 200 N · m</strong>.</p>
+<p>Dacă aceeași forță ar face un unghi cu perpendiculara pe bară, brațul ar fi mai mic decât 2 m (manualul calculează b ≈ 1,73 m pentru un unghi de 30°), deci și momentul ar fi mai mic: aproximativ 173 N · m. <strong>Momentul este maxim când forța este perpendiculară pe bară.</strong></p></div>
+
+<div class="lab" id="lab-cheia">
+<h3>Laborator: cheia și piulița</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: atinge momentul cerut</button></div>
+<svg viewBox="0 0 400 290" role="img" aria-label="O cheie fixă orizontală prinsă pe o piuliță, o forță aplicată pe mâner și brațul forței desenat punctat"></svg>
+<div class="tabs"><span style="align-self:center;min-width:5.5em">Forța F:</span><button data-k="F" data-d="-1" aria-label="forță mai mică">−</button><b data-v="F" style="align-self:center;min-width:4.5em;text-align:center"></b><button data-k="F" data-d="1" aria-label="forță mai mare">+</button></div>
+<div class="tabs"><span style="align-self:center;min-width:5.5em">Unde apeși:</span><button data-k="d" data-d="-1" aria-label="mai aproape de piuliță">−</button><b data-v="d" style="align-self:center;min-width:4.5em;text-align:center"></b><button data-k="d" data-d="1" aria-label="mai departe de piuliță">+</button></div>
+<div class="tabs"><span style="align-self:center;min-width:5.5em">Unghiul:</span><button data-k="t" data-d="-1" aria-label="unghi mai mic">−</button><b data-v="t" style="align-self:center;min-width:4.5em;text-align:center"></b><button data-k="t" data-d="1" aria-label="unghi mai mare">+</button></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Unghiul este cel dintre forță și mânerul cheii. Linia violet punctată este brațul forței: perpendiculara din centrul piuliței pe dreapta suport a forței.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-cheia'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const V = {F: [50, 100, 150, 200], d: [0.1, 0.2, 0.3, 0.4], t: [0, 30, 60, 90, 120, 150, 180]};
+let I = {F: 1, d: 3, t: 3}, mode = 'ex', goal = null, wins = 0;
+const OX = 50, OY = 200, PX = 750, f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const GOALS = [[40, 100], [30, 100], [60, 150], [20, 50], [45, 150], [80, 200], [15, 50], [60, 200]];
+function val() { const F = V.F[I.F], d = V.d[I.d], t = V.t[I.t], b = d * Math.sin(t * Math.PI / 180); return {F, d, t, b: Math.abs(b) < 1e-9 ? 0 : b, M: F * (Math.abs(b) < 1e-9 ? 0 : b)}; }
+function draw() {
+  const {F, d, t, b, M} = val(), px = OX + d * PX, r = t * Math.PI / 180, ux = Math.cos(r), uy = -Math.sin(r), L = 0.55 * F;
+  let g = `<path d="M${OX + 22} ${OY - 14} H${OX + 0.42 * PX} a14 14 0 0 1 0 28 H${OX + 22}" fill="#adb5bd" stroke="currentColor" stroke-width="2"/>`;
+  g += `<polygon points="${[0, 60, 120, 180, 240, 300].map(a => `${OX + 26 * Math.cos(a * Math.PI / 180)},${OY + 26 * Math.sin(a * Math.PI / 180)}`).join(' ')}" fill="#6c757d" stroke="currentColor" stroke-width="2"/><circle cx="${OX}" cy="${OY}" r="5" fill="currentColor"/>`;
+  [0.1, 0.2, 0.3, 0.4].forEach(x => g += `<line x1="${OX + x * PX}" y1="${OY + 14}" x2="${OX + x * PX}" y2="${OY + 24}" stroke="currentColor"/><text x="${OX + x * PX}" y="${OY + 40}" font-size="13" text-anchor="middle" fill="currentColor">${String(x).replace('.', ',')} m</text>`);
+  // dreapta suport
+  g += `<line x1="${px - ux * 400}" y1="${OY - uy * 400}" x2="${px + ux * 400}" y2="${OY + uy * 400}" stroke="currentColor" stroke-opacity=".35" stroke-dasharray="4 5"/>`;
+  // braț: piciorul perpendicularei din O pe dreaptă
+  const k = (OX - px) * ux + 0 * uy, fx = px + k * ux, fy = OY + k * uy;
+  if (b > 0) g += `<line x1="${OX}" y1="${OY}" x2="${fx}" y2="${fy}" stroke="#7b2cbf" stroke-width="4" stroke-dasharray="7 5"/><text x="${(OX + fx) / 2 - 12}" y="${(OY + fy) / 2 - 6}" font-size="16" font-weight="700" fill="#7b2cbf">b</text>`;
+  // forța
+  const ex = px + ux * L, ey = OY + uy * L, bx = ex - ux * 13, by = ey - uy * 13;
+  g += `<line x1="${px}" y1="${OY}" x2="${bx}" y2="${by}" stroke="#e63946" stroke-width="5" stroke-linecap="round"/><path d="M${ex} ${ey} L${bx - uy * 8} ${by + ux * 8} L${bx + uy * 8} ${by - ux * 8}Z" fill="#e63946"/><circle cx="${px}" cy="${OY}" r="5" fill="#e63946"/><text x="${ex + ux * 16}" y="${ey + uy * 16 + 5}" font-size="18" font-weight="700" fill="#e63946" text-anchor="middle">F</text>`;
+  if (M > 0) g += `<path d="M${OX + 44} ${OY + 20} A46 46 0 0 0 ${OX + 20} ${OY - 42}" fill="none" stroke="#2a9d8f" stroke-width="3"/><path d="M${OX + 20} ${OY - 42} l12 -2 l-6 11z" fill="#2a9d8f"/>`;
+  svg.innerHTML = g;
+  lab.querySelector('[data-v="F"]').textContent = F + ' N';
+  lab.querySelector('[data-v="d"]').textContent = String(d).replace('.', ',') + ' m';
+  lab.querySelector('[data-v="t"]').textContent = t + '°';
+  const calc = `Brațul b = ${b === 0 ? '0 m (dreapta forței trece prin piuliță)' : f2(b) + ' m'}${t === 90 ? ' (forța e perpendiculară: brațul este chiar distanța până la mână)' : ''}<br><b>M = F · b = ${F} N · ${f2(b)} m = ${f2(M)} N · m</b>${M > 0 ? ' (rotește în sens antiorar)' : ' : cheia nu se rotește'}`;
+  if (mode === 'ex') out.innerHTML = calc;
+  else {
+    const ok = Math.abs(M - goal[0]) < 0.5;
+    out.innerHTML = `<b>Provocarea ${wins + 1}:</b> obține un moment de <b>${goal[0]} N · m</b> cu o forță de <b>cel mult ${goal[1]} N</b>.<br>${calc}<br>${F > goal[1] ? '<span style="color:var(--bad)">Forța e prea mare pentru această provocare.</span>' : ok ? '<span style="color:var(--good)">✔ Reușit!</span> <button data-next>Altă provocare</button>' : 'Încă nu. Gândește-te: cum faci brațul cât mai mare?'}`;
+    const nb = out.querySelector('[data-next]'); if (nb) nb.onclick = () => { wins++; ask(); };
+  }
+}
+function ask() { goal = GOALS[wins % GOALS.length]; I = {F: 0, d: 0, t: 1}; draw(); }
+lab.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { const k = b.dataset.k; I[k] = Math.max(0, Math.min(V[k].length - 1, I[k] + +b.dataset.d)); draw(); });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; if (mode === 'joc') { wins = 0; ask(); } else { I = {F: 1, d: 3, t: 3}; draw(); }
+}));
+draw();
+}
+</script>
+
+
+<div class="mini" data-at="moment"></div>
+
+
+<h2 id="sens">Sensul de rotație și momentul rezultant</h2>
+<p>O forță poate roti corpul <strong>în sensul acelor de ceasornic</strong> (sens <strong>orar</strong>) sau <strong>invers</strong> (sens <strong>antiorar</strong>). Când acționează mai multe forțe:</p>
+<ol class="chain"><li>Stabilești în ce sens ar roti corpul <strong>fiecare forță</strong>, singură.</li><li>Alegi un sens <strong>pozitiv</strong> (de exemplu antiorar); momentele care rotesc invers primesc semnul <strong>minus</strong>.</li><li>Aduni momentele cu semnul lor (<strong>sumă algebrică</strong>): obții <strong>momentul rezultant</strong>.</li></ol>
+<p>Corpul se rotește în sensul momentului rezultant: dacă iese pozitiv, în sensul ales; dacă iese negativ, invers.</p>
+<div class="box"><h3>Exemplu rezolvat: discul cu două forțe</h3><p>Un disc cu <strong>diametrul de 20 cm</strong> (raza 0,1 m) se poate roti în jurul centrului. La capetele diametrului orizontal acționează forțe verticale: <strong>F₁ = 20 N</strong> (rotește în sens antiorar) și <strong>F₂ = 30 N</strong> (rotește în sens orar). Brațul fiecăreia este raza.</p>
+<p>Aleg sensul <strong>orar</strong> pozitiv: M = −20 · 0,1 + 30 · 0,1 = −2 + 3 = <strong>1 N · m</strong>.</p>
+<p>Rezultatul e pozitiv, deci discul se rotește în <strong>sens orar</strong>, în sensul forței mai mari.</p></div>
+
+<div class="mini" data-at="sens"></div>
+
+
+<h2 id="echilibru">Echilibrul de rotație</h2>
+<div class="box"><h3>Reține</h3><p>Un corp este în <strong>echilibru de rotație</strong> când <strong>momentul rezultant</strong> al forțelor este <strong>nul</strong>: <strong>M = 0</strong>.</p>
+<p>Altfel spus: <strong>suma momentelor care rotesc corpul într-un sens este egală cu suma momentelor care îl rotesc în sens contrar</strong>.</p></div>
+<p>Pentru un <strong>punct material</strong> ajunge condiția de echilibru de translație (R = 0). Dar un corp care se poate roti este în echilibru doar dacă îndeplinește <strong>ambele</strong> condiții:</p>
+<div class="cards"><div><b>Echilibru de translație</b>R = 0 (nu pornește într-o direcție)</div><div><b>Echilibru de rotație</b>M = 0 (nu începe să se rotească)</div></div>
+<p>Două forțe <strong>egale și de sens contrar</strong>, dar care <strong>nu</strong> sunt pe aceeași dreaptă (ca mâinile pe volan), dau R = 0, dar M ≠ 0: corpul <strong>se rotește</strong>. Exact așa învârți volanul sau un robinet.</p>
+<div class="box"><h3>Exemplu rezolvat: bara pe două suporturi</h3><p>O bară AB de masă neglijabilă, lungă de <strong>3 m</strong>, stă pe două suporturi, în A și în B. În punctul C, cu <strong>AC = 2 m</strong>, apasă o forță verticală <strong>F = 60 N</strong>. Cu ce forțe apasă bara pe suporturi?</p>
+<p><strong>Rotație față de A</strong> (momentul normalei din A este zero, pentru că trece prin A): F · AC = N₂ · AB → 60 · 2 = N₂ · 3 → <strong>N₂ = 40 N</strong>.</p>
+<p><strong>Translație</strong>: N₁ + N₂ = F → N₁ = 60 − 40 = <strong>20 N</strong>.</p>
+<p>Suportul mai apropiat de forță (B, la 1 m) duce mai mult. Bara apasă pe suporturi cu forțe egale și opuse normalelor: 20 N în A, 40 N în B.</p></div>
+
+<div class="box ro"><h3>Morile de vânt de la Muzeul ASTRA</h3><p>În Muzeul în aer liber <strong>ASTRA</strong> din Dumbrava Sibiului (deschis publicului în 1967) se păstrează un grup de <strong>mori de vânt aduse din Dobrogea</strong>. Vântul împinge aripile, iar forța lui produce un moment față de axul morii. Aripile sunt lungi tocmai ca să aibă un braț mare: același vânt rotește mai puternic axul care învârte pietrele de moară.</p></div>
+
+<div class="mini" data-at="echilibru"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Momentul forței (M)</strong> = mărimea fizică ce exprimă capacitatea unei forțe de a <strong>roti</strong> un corp: <strong>M = F · b</strong>, în <strong>N · m</strong>.</li>
+<li><strong>Brațul forței (b)</strong> = distanța <strong>perpendiculară</strong> de la centrul de rotație la <strong>dreapta suport</strong> a forței.</li>
+<li>Dacă dreapta forței <strong>trece prin centrul de rotație</strong>, momentul este <strong>zero</strong>. Momentul e <strong>maxim</strong> când forța e perpendiculară pe bară.</li>
+<li><strong>Momentul rezultant</strong> = suma algebrică a momentelor (un sens pozitiv, celălalt negativ).</li>
+<li><strong>Echilibrul de rotație</strong>: M = 0, adică momentele dintr-un sens sunt egale cu cele din sensul opus.</li>
+<li>Un corp care se poate roti e în echilibru dacă <strong>R = 0 și M = 0</strong>.</li>
+</ol>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Brațul forței este distanța până la punctul în care apeși.”</s> <strong>Brațul este distanța perpendiculară de la centrul de rotație la dreapta suport a forței.</strong></li>
+<li><s>„Momentul forței se măsoară în N/m.”</s> <strong>Se măsoară în newton metru: N · m.</strong></li>
+<li><s>„Dacă R = 0, corpul sigur nu se rotește.”</s> <strong>Două forțe egale și opuse, pe drepte diferite, dau R = 0, dar rotesc corpul (M ≠ 0).</strong></li>
+<li><s>„O forță mai mare rotește mereu mai tare.”</s> <strong>Contează produsul F · b: o forță mică cu braț mare poate învinge o forță mare cu braț mic.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u4.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 4).</p>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de fizică pentru clasa a VII-a, Capitolul IV, lecția „Momentul forței. Unitate de măsură. Echilibrul de rotație” (experimentul cu discul, definițiile, problemele rezolvate).</li>
+<li><a href="https://en.wikipedia.org/wiki/Torque">Torque</a> (Wikipedia): momentul forței, brațul ca distanță perpendiculară, unitatea N·m.</li>
+<li><a href="https://en.wikipedia.org/wiki/ASTRA_Museum">ASTRA Museum</a> (Wikipedia): muzeul în aer liber din Dumbrava Sibiului, deschis în 1967, cu morile de vânt din Dobrogea.</li>
+<li>Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>centru de rotație</dt><dd>punctul (axa) în jurul căruia se poate roti corpul</dd>
+<dt>brațul forței</dt><dd>distanța perpendiculară de la centrul de rotație la dreapta suport a forței</dd>
+<dt>momentul forței</dt><dd>mărimea fizică ce exprimă capacitatea unei forțe de a roti un corp; M = F · b</dd>
+<dt>moment rezultant</dt><dd>suma algebrică a momentelor tuturor forțelor</dd>
+<dt>echilibru de rotație</dt><dd>starea unui corp pentru care momentul rezultant este zero</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de fizică</a> · <a href="../index.html">Învață altfel</a> · <a href="translatie.html">Lecția anterioară: Echilibrul de translație</a> · <a href="parghia.html">Lecția următoare: Pârghia</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+</body>
+</html>
