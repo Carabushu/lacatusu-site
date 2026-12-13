@@ -42,3 +42,15 @@ proiecte:
     culoare: "#0b4f8a"
     culoare2: "#c1121f"
     desen: invata-altfel.svg
+
+  - id: fotbal-alex
+    vizibil: true
+    titlu: "Alex's Football Scoreboard"
+    eticheta: sport
+    descriere: |
+      Rezultatele de aseară de la echipele preferate, clasamentele și următoarele meciuri.
+    link: fotbal-alex/index.html
+    buton: Vezi rezultatele
+    culoare: "#14532d"
+    culoare2: "#1b7f3b"
+    desen: fotbal-alex.svg

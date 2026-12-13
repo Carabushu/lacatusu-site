@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#14532d">
+<title>Alex's Football Scoreboard</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f4,#0e1310);--card:light-dark(#fff,#18201b);--ink:light-dark(#111713,#e8eee9);--mute:light-dark(#55605a,#9fada4);--line:light-dark(#dde3de,#2a352e);--acc:light-dark(#14532d,#7ddf9d)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:#14532d;color:#fff;padding:14px 16px 18px}
+.wrap{max-width:720px;margin:0 auto}
+header a{color:#fff;font-size:14px;display:inline-block;padding:8px 0}
+h1{margin:4px 0 2px;font-size:28px;line-height:1.15}
+header p{margin:0;opacity:.9}
+main{max-width:720px;margin:0 auto;padding:0 12px 32px}
+h2{font-size:19px;margin:24px 4px 10px}
+.proba{background:#ffd43b;color:#1a1600;border-radius:10px;padding:10px 14px;margin-top:14px;font-weight:600}
+.m,details,.f{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px}
+.l{font-size:13px;color:var(--mute);margin-bottom:4px}
+.r{display:flex;justify-content:space-between;gap:10px;font-size:19px;padding:2px 0}
+.r b{font-variant-numeric:tabular-nums}
+.win{font-weight:700}
+.fav{color:var(--acc)}
+.v{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:8px;border:1px solid var(--line);border-radius:8px;color:var(--acc);text-decoration:none;font-weight:600}
+.f{display:flex;justify-content:space-between;gap:12px}
+.f small{display:block;color:var(--mute);font-size:14px}
+summary{min-height:28px;cursor:pointer;font-weight:600}
+table{width:100%;border-collapse:collapse;margin-top:8px;font-size:15px}
+td,th{text-align:left;padding:5px 4px;border-top:1px solid var(--line)}
+td.n,th.n{text-align:right}
+footer{font-size:13px;color:var(--mute);margin:24px 4px}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="../index.html">← lacatusu.com</a><h1>Alex's Football Scoreboard ⚽</h1><p id="sub">Se încarcă…</p></div></header>
+<main id="app"></main>
+<script>
+{
+const $=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
+const zi=(s,o)=>new Intl.DateTimeFormat('ro-RO',{timeZone:'Europe/Bucharest',...o}).format(new Date(s));
+const get=u=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});
+Promise.all([get('date.json'),get('echipe.json')]).then(([D,C])=>{
+  const app=document.getElementById('app');
+  const este=(full,f)=>full.includes(f.cauta);
+  const fav=full=>C.favorite.some(f=>este(full,f));
+  const vechi=(Date.now()-new Date(D.actualizat))/36e5>36;
+  document.getElementById('sub').textContent='Rezultatele de '+zi(D.ziua+'T12:00:00Z',{weekday:'long',day:'numeric',month:'long'});
+  if(D.proba)app.append($('div','proba','Date de probă: scorurile și clasamentele de aici sunt inventate.'));
+  else if(vechi)app.append($('div','proba','Atenție: datele nu s-au mai actualizat din '+zi(D.actualizat,{day:'numeric',month:'long'})+'.'));
+  const card=m=>{
+    const d=$('div','m');
+    d.append($('div','l',C.competitii[m.liga]||m.liga));
+    const are=m.sg!=null&&m.so!=null;
+    [[m.gazde,m.gazde_full,m.sg,m.so],[m.oaspeti,m.oaspeti_full,m.so,m.sg]].forEach(([n,full,g,alt])=>{
+      const r=$('div','r'+(are&&g>alt?' win':''));
+      r.append($('span',fav(full)?'fav':'',n),$('b','',are?g:'–'));d.append(r)});
+    if(m.stare==='FINISHED'){
+      const a=$('a','v','▶ Vezi rezumatul');
+      a.href='https://www.youtube.com/results?search_query='+encodeURIComponent(m.gazde+' '+m.oaspeti+' rezumat '+zi(m.data,{day:'numeric',month:'long',year:'numeric'}));
+      a.target='_blank';a.rel='noopener';d.append(a)}
+    else d.append($('div','l','Scorul final nu a apărut încă.'));
+    return d};
+  const sectiune=(titlu,lista,gol)=>{app.append($('h2','',titlu));if(lista.length)lista.forEach(m=>app.append(card(m)));else app.append($('div','m',gol))};
+  const ale=D.meciuri.filter(m=>fav(m.gazde_full)||fav(m.oaspeti_full));
+  sectiune('Echipele mele',ale,'Aseară nu a jucat nicio echipă favorită.');
+  C.toate_meciurile.forEach(code=>sectiune('Restul din '+C.competitii[code],D.meciuri.filter(m=>m.liga===code&&!ale.includes(m)),'Nu au mai fost alte meciuri aseară.'));
+  app.append($('h2','','Unde sunt și cu cine joacă'));
+  C.favorite.forEach(f=>{
+    const rand=(D.clasamente[f.liga]||[]).find(r=>este(r.full,f));
+    const u=D.urmatoare.find(m=>este(m.gazde_full,f)||este(m.oaspeti_full,f));
+    const d=$('div','f'),s=$('div');
+    s.append($('strong','',f.nume),$('small','',u?'Urmează: '+u.gazde+' – '+u.oaspeti+', '+zi(u.data,{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'Următorul meci: încă necunoscut'));
+    d.append(s,$('div','',rand?'locul '+rand.loc:''));app.append(d)});
+  app.append($('h2','','Clasamente'));
+  Object.entries(D.clasamente).forEach(([code,t])=>{
+    const d=$('details'),tb=$('table');d.append($('summary','',C.competitii[code]));
+    const h=tb.insertRow();['#','Echipa','M','Pct'].forEach((x,i)=>h.append($('th',i>1?'n':'',x)));
+    t.forEach(r=>{const tr=tb.insertRow();[r.loc,r.echipa,r.meciuri,r.puncte].forEach((x,i)=>{const c=tr.insertCell();c.textContent=x;c.className=(i>1?'n':'')+(i===1&&fav(r.full)?' fav':'')})});
+    d.append(tb);app.append(d)});
+  const ft=$('footer');ft.append('Date: ');const a=$('a','','football-data.org');a.href='https://www.football-data.org';ft.append(a,'. Actualizat '+zi(D.actualizat,{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})+'.');app.append(ft);
+}).catch(()=>{document.getElementById('sub').textContent='Nu am putut încărca rezultatele. Încearcă din nou mai târziu.'});
+}
+</script>
+</body>
+</html>

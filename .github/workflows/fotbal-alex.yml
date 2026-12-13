@@ -1,0 +1,39 @@
+# Aduce în fiecare dimineață rezultatele de aseară pentru fotbal-alex/. Gratuit pentru repo-uri publice.
+name: Rezultate fotbal
+
+on:
+  schedule:
+    - cron: '23 4 * * *'   # UTC: 06:23 iarna, 07:23 vara, ora României
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: fotbal-alex
+  cancel-in-progress: false
+
+jobs:
+  rezultate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 fotbal-alex/aduna.py
+        env:
+          FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
+      - name: Salvează și publică
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add fotbal-alex/date.json
+          if git diff --cached --quiet; then echo "Nimic nou."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Rezultate fotbal actualizate"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

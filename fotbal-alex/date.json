@@ -1,0 +1,303 @@
+{
+ "proba": true,
+ "actualizat": "2026-12-13T06:23+02:00",
+ "ziua": "2026-12-12",
+ "meciuri": [
+  {
+   "liga": "PD",
+   "data": "2026-12-12T22:00+02:00",
+   "gazde": "Real Madrid",
+   "oaspeti": "Sevilla",
+   "gazde_full": "Real Madrid",
+   "oaspeti_full": "Sevilla",
+   "sg": 3,
+   "so": 1,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "PD",
+   "data": "2026-12-12T19:30+02:00",
+   "gazde": "Valencia",
+   "oaspeti": "FC Barcelona",
+   "gazde_full": "Valencia",
+   "oaspeti_full": "FC Barcelona",
+   "sg": 0,
+   "so": 2,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "PD",
+   "data": "2026-12-12T17:15+02:00",
+   "gazde": "Villarreal",
+   "oaspeti": "Real Betis",
+   "gazde_full": "Villarreal",
+   "oaspeti_full": "Real Betis",
+   "sg": 1,
+   "so": 1,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "FL1",
+   "data": "2026-12-12T22:05+02:00",
+   "gazde": "Paris Saint-Germain",
+   "oaspeti": "Lille",
+   "gazde_full": "Paris Saint-Germain",
+   "oaspeti_full": "Lille",
+   "sg": 2,
+   "so": 0,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "SA",
+   "data": "2026-12-12T21:45+02:00",
+   "gazde": "Juventus",
+   "oaspeti": "Roma",
+   "gazde_full": "Juventus",
+   "oaspeti_full": "Roma",
+   "sg": 1,
+   "so": 0,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "PL",
+   "data": "2026-12-12T19:30+02:00",
+   "gazde": "Arsenal FC",
+   "oaspeti": "Chelsea",
+   "gazde_full": "Arsenal FC",
+   "oaspeti_full": "Chelsea",
+   "sg": 2,
+   "so": 2,
+   "stare": "FINISHED"
+  }
+ ],
+ "clasamente": {
+  "PD": [
+   {
+    "loc": 1,
+    "echipa": "Real Madrid",
+    "full": "Real Madrid",
+    "meciuri": 16,
+    "puncte": 40
+   },
+   {
+    "loc": 2,
+    "echipa": "FC Barcelona",
+    "full": "FC Barcelona",
+    "meciuri": 16,
+    "puncte": 37
+   },
+   {
+    "loc": 3,
+    "echipa": "Atlético de Madrid",
+    "full": "Atlético de Madrid",
+    "meciuri": 16,
+    "puncte": 34
+   }
+  ],
+  "FL1": [
+   {
+    "loc": 1,
+    "echipa": "Paris Saint-Germain",
+    "full": "Paris Saint-Germain",
+    "meciuri": 16,
+    "puncte": 40
+   }
+  ],
+  "SA": [
+   {
+    "loc": 1,
+    "echipa": "Internazionale",
+    "full": "Internazionale",
+    "meciuri": 16,
+    "puncte": 40
+   },
+   {
+    "loc": 2,
+    "echipa": "AC Milan",
+    "full": "AC Milan",
+    "meciuri": 16,
+    "puncte": 37
+   },
+   {
+    "loc": 3,
+    "echipa": "Juventus",
+    "full": "Juventus",
+    "meciuri": 16,
+    "puncte": 34
+   }
+  ],
+  "BL1": [
+   {
+    "loc": 1,
+    "echipa": "Bayern",
+    "full": "Bayern",
+    "meciuri": 16,
+    "puncte": 40
+   },
+   {
+    "loc": 2,
+    "echipa": "Borussia Dortmund",
+    "full": "Borussia Dortmund",
+    "meciuri": 16,
+    "puncte": 37
+   }
+  ],
+  "PL": [
+   {
+    "loc": 1,
+    "echipa": "Liverpool",
+    "full": "Liverpool",
+    "meciuri": 16,
+    "puncte": 40
+   },
+   {
+    "loc": 2,
+    "echipa": "Manchester City",
+    "full": "Manchester City",
+    "meciuri": 16,
+    "puncte": 37
+   },
+   {
+    "loc": 3,
+    "echipa": "Arsenal FC",
+    "full": "Arsenal FC",
+    "meciuri": 16,
+    "puncte": 34
+   }
+  ]
+ },
+ "urmatoare": [
+  {
+   "liga": "PD",
+   "data": "2026-12-20T21:00+02:00",
+   "gazde": "Real Madrid",
+   "oaspeti": "Adversar de probă",
+   "gazde_full": "Real Madrid",
+   "oaspeti_full": "Adversar de probă",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PD",
+   "data": "2026-12-20T21:00+02:00",
+   "gazde": "FC Barcelona",
+   "oaspeti": "Adversar de probă",
+   "gazde_full": "FC Barcelona",
+   "oaspeti_full": "Adversar de probă",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PD",
+   "data": "2026-12-20T21:00+02:00",
+   "gazde": "Atlético de Madrid",
+   "oaspeti": "Adversar de probă",
+   "gazde_full": "Atlético de Madrid",
+   "oaspeti_full": "Adversar de probă",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "FL1",
+   "data": "2026-12-20T21:00+02:00",
+   "gazde": "Paris Saint-Germain",
+   "oaspeti": "Adversar de probă",
+   "gazde_full": "Paris Saint-Germain",
+   "oaspeti_full": "Adversar de probă",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "SA",
+   "data": "2026-12-20T21:00+02:00",
+   "gazde": "Internazionale",
+   "oaspeti": "Adversar de probă",
+   "gazde_full": "Internazionale",
+   "oaspeti_full": "Adversar de probă",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "SA",
+   "data": "2026-12-20T21:00+02:00",
+   "gazde": "AC Milan",
+   "oaspeti": "Adversar de probă",
+   "gazde_full": "AC Milan",
+   "oaspeti_full": "Adversar de probă",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "SA",
+   "data": "2026-12-20T21:00+02:00",
+   "gazde": "Juventus",
+   "oaspeti": "Adversar de probă",
+   "gazde_full": "Juventus",
+   "oaspeti_full": "Adversar de probă",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "BL1",
+   "data": "2026-12-20T21:00+02:00",
+   "gazde": "Bayern",
+   "oaspeti": "Adversar de probă",
+   "gazde_full": "Bayern",
+   "oaspeti_full": "Adversar de probă",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "BL1",
+   "data": "2026-12-20T21:00+02:00",
+   "gazde": "Borussia Dortmund",
+   "oaspeti": "Adversar de probă",
+   "gazde_full": "Borussia Dortmund",
+   "oaspeti_full": "Adversar de probă",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PL",
+   "data": "2026-12-20T21:00+02:00",
+   "gazde": "Liverpool",
+   "oaspeti": "Adversar de probă",
+   "gazde_full": "Liverpool",
+   "oaspeti_full": "Adversar de probă",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PL",
+   "data": "2026-12-20T21:00+02:00",
+   "gazde": "Manchester City",
+   "oaspeti": "Adversar de probă",
+   "gazde_full": "Manchester City",
+   "oaspeti_full": "Adversar de probă",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PL",
+   "data": "2026-12-20T21:00+02:00",
+   "gazde": "Arsenal FC",
+   "oaspeti": "Adversar de probă",
+   "gazde_full": "Arsenal FC",
+   "oaspeti_full": "Adversar de probă",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  }
+ ]
+}

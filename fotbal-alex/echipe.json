@@ -1,0 +1,18 @@
+{
+  "competitii": {"PD": "Spania · La Liga", "FL1": "Franța · Ligue 1", "SA": "Italia · Serie A", "BL1": "Germania · Bundesliga", "PL": "Anglia · Premier League", "CL": "Champions League"},
+  "toate_meciurile": ["PD"],
+  "favorite": [
+    {"nume": "Real Madrid", "cauta": "Real Madrid", "liga": "PD"},
+    {"nume": "Barcelona", "cauta": "FC Barcelona", "liga": "PD"},
+    {"nume": "Atlético Madrid", "cauta": "Atlético de Madrid", "liga": "PD"},
+    {"nume": "Paris Saint-Germain", "cauta": "Paris Saint-Germain", "liga": "FL1"},
+    {"nume": "Inter", "cauta": "Internazionale", "liga": "SA"},
+    {"nume": "Milan", "cauta": "AC Milan", "liga": "SA"},
+    {"nume": "Juventus", "cauta": "Juventus", "liga": "SA"},
+    {"nume": "Bayern München", "cauta": "Bayern", "liga": "BL1"},
+    {"nume": "Borussia Dortmund", "cauta": "Borussia Dortmund", "liga": "BL1"},
+    {"nume": "Liverpool", "cauta": "Liverpool", "liga": "PL"},
+    {"nume": "Manchester City", "cauta": "Manchester City", "liga": "PL"},
+    {"nume": "Arsenal", "cauta": "Arsenal FC", "liga": "PL"}
+  ]
+}
