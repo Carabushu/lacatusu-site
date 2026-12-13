@@ -1,0 +1,122 @@
+slug: pronumele-demonstrativ
+titlu: "Pronumele și adjectivul pronominal demonstrativ"
+eticheta: "Limba română · Unitatea 4 · Lecția 12 din 19"
+intrebare: "„Asta”, „aia”, „ăla”: sunt greșite sau corecte?"
+intro: "Sunt **forme din limba vorbită** ale **pronumelui demonstrativ**, care arată spre un obiect: **aproape** sau **departe**, **același** sau **altul**. Înveți toate cele patru feluri, formele scurte *cel, cea* și cum devine demonstrativul **adjectiv** (cu sau fără *-a* final)."
+durata: cam 35 de minute
+descriere: "Pronumele și adjectivul pronominal demonstrativ pentru clasa a VII-a: de apropiere, de depărtare, de identitate, de diferențiere, forme literare și forme vorbite, pronumele semiindependent cel, cea, cei, cele, valoarea neutră a lui asta, adjectivul demonstrativ (acest / acesta), funcțiile sintactice."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O mână care arată spre o cutie aproape și spre una departe">
+  <path d="M40 230 H150 a14 14 0 0 0 0 -28 H110 L118 180 a12 12 0 0 0 -22 -8 L70 206 H40Z" fill="#fff"/>
+  <rect x="175" y="190" width="70" height="70" rx="8" fill="#fff"/>
+  <rect x="300" y="215" width="40" height="40" rx="6" fill="#fff" opacity=".75"/>
+  <g fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="3 12" stroke-linecap="round"><path d="M160 150 C200 110 270 110 320 190"/></g>
+  <path d="M30 290 H370" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  </svg>
+ghiceste:
+  intrebare: "„Fata aceea” și „acea fată”: de ce o dată are -a la final și o dată nu?"
+  variante: "a) E o greșeală de tipar · b) Adjectivul demonstrativ pus înaintea substantivului pierde de obicei -a final; pus după, îl păstrează · c) Depinde de cazul substantivului"
+  raspuns: |
+    **b)** Înaintea substantivului: **acest**, **acel** băiat, **acea** fată. După substantiv: băiatul **acesta**, **acela**, fata **aceea**. Ambele sunt **adjective pronominale demonstrative**, cu funcția de **atribut adjectival**.
+sectiuni:
+- id: pronumele
+  titlu: "Pronumele demonstrativ: patru feluri"
+  toc: Pronumele
+  md: |
+    **Pronumele demonstrativ** înlocuiește numele unui obiect și arată **apropierea** sau **depărtarea** lui (în spațiu sau timp), **identitatea** sau **diferențierea** față de alte obiecte. **Nu are categoria persoanei.**
+
+    | Felul | Masculin sg. / pl. | Feminin sg. / pl. | G.-D. (exemple) |
+    |---|---|---|---|
+    | **de apropiere** | acesta / aceștia | aceasta / acestea | acestuia, acesteia, acestora |
+    | **de depărtare** | acela / aceia | aceea / acelea | aceluia, aceleia, acelora |
+    | **de identitate** | același / aceiași | aceeași / aceleași | aceluiași, aceleiași, acelorași |
+    | **de diferențiere** | celălalt / ceilalți | cealaltă / celelalte | celuilalt, celeilalte, celorlalți |
+
+    **Formele din limba vorbită** (corecte în conversație, evitate în scris formal): *ăsta, ăștia, asta, astea, ăstuia, ăla, ăia, aia, alea, ăluia, ălora*.
+
+    :::cards
+    **„asta” neutru** în limba literară, *asta* poate însemna „acest lucru”: „Nu mi-ai spus **asta**!”
+    **cel, cea, cei, cele** pronume demonstrative **semiindependente** (forme scurte), când țin locul unui substantiv și sunt urmate de un atribut sau de o propoziție: **cea** verde, **cei** de acolo, **cel** care te-a chemat.
+    :::
+
+    Pronumele demonstrativ are **aceleași funcții sintactice ca substantivul**.
+
+    [[mini]]
+- id: adjectivul
+  titlu: "Adjectivul pronominal demonstrativ"
+  toc: Adjectivul
+  md: |
+    Demonstrativul devine **adjectiv pronominal demonstrativ** când **însoțește un substantiv** cu care se **acordă în gen, număr și caz**. Funcția lui: **atribut adjectival**.
+
+    | Poziția | Apropiere | Depărtare |
+    |---|---|---|
+    | **înaintea** substantivului (fără *-a*) | **acest** băiat, **această** fată, **acești** băieți, **aceste** fete | **acel** băiat, **acea** fată, **acei** băieți, **acele** fete |
+    | **după** substantiv (cu *-a*) | băiatul **acesta**, fata **aceasta** | băiatul **acela**, fata **aceea** |
+
+    Adjectivele de **diferențiere** (și cele de identitate) pot sta **înainte sau după** substantiv **fără să-și schimbe forma**: *celălalt băiat* / *băiatul celălalt*.
+
+    În **limbajul popular**, *cel, cea* pot fi adjective: „Pe **cel** deal, pe **cel** colnic / Trece mândru un voinic.” (folclor)
+
+    [[lab demonstrativ]]
+
+    [[mini]]
+- id: scriere
+  titlu: "Scriere corectă și analiză"
+  toc: Scrierea
+  md: |
+    Greșeli frecvente de scriere, care contează la test:
+
+    | Corect | Greșit |
+    |---|---|
+    | fata **aceea** (fem. sg.) | fata acea / fata aceia |
+    | băieții **aceia** (masc. pl.) | băieții aceea |
+    | **aceeași** (fem.) / **același** (masc.) | aceiași fată |
+    | **acestuia**, **aceluia** | acestui, acelui (singure, fără substantiv) |
+
+    :::box Exemplu rezolvat
+    „Îmi place ia **aceasta**, dar **cealaltă** e mai veche.”
+    - *aceasta*: **adjectiv pronominal demonstrativ de apropiere**, se acordă cu „ia” (feminin, singular, N.), **atribut adjectival**;
+    - *cealaltă*: **pronume demonstrativ de diferențiere**, feminin, singular, N., **subiect** (cine e mai veche?).
+    :::
+
+    :::ro „Cel deal”, „cel colnic”
+    Versurile populare cu *cel* adjectiv („pe cel deal”) se găsesc în multe colinde și cântece culese de folcloriști. Ele păstrează un mod vechi de a vorbi, care azi a rămas doar în limbajul popular.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Pronumele demonstrativ** arată apropierea (acesta), depărtarea (acela), identitatea (același) sau diferențierea (celălalt). Nu are persoană."
+- "Formele vorbite (ăsta, aia, ăla) sunt corecte în conversație, dar se evită în scrisul formal."
+- "**Asta** poate avea valoare neutră („acest lucru”). **Cel, cea, cei, cele** + atribut / propoziție = pronume semiindependente."
+- "Pronumele demonstrativ are funcțiile substantivului."
+- "**Adjectivul demonstrativ** însoțește substantivul și se acordă cu el: înainte, fără -a (acest om); după, cu -a (omul acesta). Funcția: **atribut adjectival**."
+- "Scrie corect: fata **aceea**, băieții **aceia**, **aceeași** fată, **același** băiat."
+greseli:
+- ["„fata aceia”", "Corect: „fata aceea” (feminin singular); „aceia” e masculin plural (băieții aceia)."]
+- ["„aceiași fată”", "Corect: „aceeași fată”; „aceiași” e masculin plural (aceiași elevi)."]
+- ["Pronumele demonstrativ are persoană, ca pronumele personal.", "Pronumele demonstrativ nu are categoria persoanei."]
+- ["„acest” din „acest băiat” e pronume.", "E adjectiv pronominal demonstrativ: însoțește substantivul; funcția: atribut adjectival."]
+glosar:
+- [pronume demonstrativ, "pronume care arată apropierea, depărtarea, identitatea sau diferențierea unui obiect"]
+- [pronume semiindependent, "cel, cea, cei, cele, urmate de un atribut sau de o propoziție"]
+- [valoare neutră, "„asta” cu sensul „acest lucru”"]
+- [adjectiv pronominal demonstrativ, "demonstrativ care însoțește un substantiv și se acordă cu el"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea IV, Lecția 12 (tabelele de forme, formele vorbite, adjectivul demonstrativ, exemplul popular „Pe cel deal”)."
+- "[DOOM3 pe dexonline](https://dexonline.ro/): formele aceea, aceia, aceeași, aceiași."
+linkuri_subsol:
+- [pronumele-posesiv.html, "Lecția anterioară: Pronumele și adjectivul pronominal posesiv"]
+- [pronumele-nehotarat.html, "Lecția următoare: Pronumele și adjectivul pronominal nehotărât"]
+intrebari:
+- {id: "ro4l-m1", at: pronumele, sec: pronumele, t: mcq, q: "„Același” este pronume demonstrativ de:", o: ["identitate", "apropiere", "depărtare", "diferențiere"], a: 0, e: "Arată că e vorba de un obiect identic cu altul."}
+- {id: "ro4l-m2", at: pronumele, sec: pronumele, t: tf, q: "„Ăsta” și „aia” sunt forme ale pronumelui demonstrativ din limba vorbită.", a: true, e: "Formele literare corespunzătoare: acesta, aceea."}
+- {id: "ro4l-m3", at: adjectivul, sec: adjectivul, t: mcq, q: "„Fata aceea a câștigat.” Ce este „aceea”?", o: ["adjectiv pronominal demonstrativ", "pronume demonstrativ", "pronume personal", "pronume relativ"], a: 0, e: "Însoțește substantivul „fata” și se acordă cu el: adjectiv, atribut adjectival."}
+- {id: "ro4l-m4", at: adjectivul, sec: adjectivul, t: mcq, q: "Forma corectă a adjectivului de apropiere înaintea substantivului feminin „carte” este:", o: ["această carte", "aceasta carte", "acest carte", "aceea carte"], a: 0, e: "Înainte de substantiv, fără -a final: această carte; după: cartea aceasta."}
+- {id: "ro4l-m5", at: scriere, sec: scriere, t: mcq, q: "Care formă e scrisă corect?", o: ["aceeași fată", "aceiași fată", "aceași fată", "aceeaș fată"], a: 0, e: "Feminin singular: aceeași; „aceiași” e masculin plural."}
+- {id: "ro4l-1", at: final, sec: pronumele, t: match, q: "Potrivește pronumele cu felul lui.", pairs: [["acesta", "de apropiere"], ["acela", "de depărtare"], ["celălalt", "de diferențiere"]], e: "Identitatea o exprimă „același”."}
+- {id: "ro4l-2", at: final, sec: pronumele, t: tf, q: "Pronumele demonstrativ are categoria gramaticală a persoanei.", a: false, e: "Manualul: pronumele demonstrativ este lipsit de categoria persoanei."}
+- {id: "ro4l-3", at: final, sec: pronumele, t: mcq, q: "„Cel care te-a chemat este directorul.” Ce este „cel”?", o: ["pronume demonstrativ semiindependent", "articol hotărât", "adjectiv posesiv", "pronume personal"], a: 0, e: "Ține locul unui substantiv și e urmat de o propoziție: pronume demonstrativ semiindependent."}
+- {id: "ro4l-4", at: final, sec: adjectivul, t: tf, q: "Adjectivul pronominal demonstrativ are funcția de atribut adjectival.", a: true, e: "Însoțește substantivul și se acordă cu el."}
+- {id: "ro4l-5", at: final, sec: scriere, t: mcq, q: "„Îmi place ia aceasta, dar cealaltă e mai veche.” Funcția lui „cealaltă”:", o: ["subiect", "atribut adjectival", "complement direct", "nume predicativ"], a: 0, e: "Cine e mai veche? cealaltă: pronume demonstrativ de diferențiere, subiect."}
+- {id: "ro4l-6", at: final, sec: pronumele, t: mcq, q: "„Nu mi-ai spus asta!” Ce sens are „asta”?", o: ["acest lucru (valoare neutră)", "această fată", "acest băiat", "aici"], a: 0, e: "În limba literară, „asta” se folosește cu valoare neutră când nu se referă la persoane."}
+- {id: "ro4l-7", at: final, sec: scriere, t: mcq, q: "Completează corect: „Băieții ... au plecat.”", o: ["aceia", "aceea", "acea", "acel"], a: 0, e: "Masculin plural, după substantiv: aceia."}

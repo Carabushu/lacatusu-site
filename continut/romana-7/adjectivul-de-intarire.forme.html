@@ -1,0 +1,31 @@
+<style>#lab-intar .txt2{font-size:17px;line-height:2.5;background:var(--bg);border-radius:8px;padding:10px 14px;margin:0 0 10px}#lab-intar .tw{font:inherit;font-size:17px;min-height:38px;line-height:1.45;text-align:left;padding:4px 6px;margin:0 1px;border-radius:6px;border:2px dashed var(--acc);background:transparent;color:var(--ink);cursor:pointer}#lab-intar .tw.cur{background:#ffd166;color:#10131a;border-style:solid}#lab-intar .tw.ok{border:2px solid var(--good);background:transparent}#lab-intar .tw.sel{background:var(--acc);color:#fff}#lab-intar .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}#lab-intar .zones{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-intar .zones button{min-height:64px;font-weight:700;border:2px solid var(--acc)}#lab-intar .ord li{margin:6px 0}</style><div class="lab" id="lab-intar">
+<h3>Laborator: alege forma potrivită</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: completează</button></div>
+<div class="ctrl"></div><div class="zones"></div>
+<div class="out" aria-live="polite">Atinge un enunț ca să vezi ce formă a adjectivului de întărire îi trebuie și de ce. Atinge o formă ca să vezi toate enunțurile ei.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Formele de persoana I și a II-a (însumi, însămi, însuți, înșine, înșivă) le găsești în tabelul din lecție.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-intar'), out = lab.querySelector('.out'), T = [["Directorul ___ a deschis serbarea.", "m1", "Pers. a III-a, masculin, singular, N.: însuși."], ["Directoarea ___ a deschis serbarea.", "f1", "Pers. a III-a, feminin, singular, N.: însăși."], ["Elevii ___ au organizat târgul.", "mp", "Pers. a III-a, masculin, plural: înșiși."], ["Elevele ___ au pictat mărțișoarele.", "fp", "Pers. a III-a, feminin, plural: înseși (sau însele)."], ["Am vorbit cu ea ___.", "f1", "Pers. a III-a, feminin, singular (după „ea”): însăși."], ["Au venit ei ___ să ne ajute.", "mp", "Pers. a III-a, masculin, plural: înșiși."], ["I-am spus chiar autorului ___.", "m1", "Pers. a III-a, masculin, singular, D.: tot însuși (D.-G. are aceeași formă la masculin singular)."], ["Mi-au scris chiar profesoarele ___.", "fp", "Pers. a III-a, feminin, plural: înseși."]], Z = {"m1": "însuși", "f1": "însăși", "mp": "înșiși", "fp": "înseși"}, START = "Atinge un enunț ca să vezi ce formă a adjectivului de întărire îi trebuie și de ce. Atinge o formă ca să vezi toate enunțurile ei.";
+let mode = 'ex', cur = null, done = new Set(), first = new Set(), score = 0;
+const box = lab.querySelector('.ctrl'), zb = lab.querySelector('.zones');
+zb.innerHTML = Object.keys(Z).map(k => `<button data-z="${k}">${Z[k]}</button>`).join('');
+const draw = () => { box.innerHTML = T.map((t, k) => `<button data-t="${k}" aria-pressed="${k === cur}" ${done.has(k) ? 'disabled style="opacity:.45"' : ''}>${t[0]}</button>`).join('');
+  box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => pick(+b.dataset.t))); };
+const pick = k => { cur = k; draw();
+  if (mode === 'ex') out.innerHTML = `<b>${T[k][0]}</b> → <b>${Z[T[k][1]]}</b>. ${T[k][2]}`;
+  else out.innerHTML = `Ai ales <b>${T[k][0]}</b>. Acum atinge categoria potrivită.`; };
+zb.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { const z = b.dataset.z;
+  if (mode === 'ex') { out.innerHTML = `<b>${Z[z]}:</b> ${T.filter(t => t[1] === z).map(t => t[0]).join('; ')}.`; return; }
+  if (cur === null) { out.innerHTML = 'Alege întâi un cartonaș, apoi categoria.'; return; }
+  if (T[cur][1] === z) { if (!first.has(cur)) score++; done.add(cur); out.innerHTML = `<span style="color:var(--good)">✔ Corect:</span> <b>${T[cur][0]}</b> → ${Z[z]}. ${T[cur][2]}`; cur = null; draw();
+    if (done.size === T.length) out.innerHTML += `<br><b>Gata: ${score} din ${T.length} din prima încercare.</b>`; }
+  else { first.add(cur); out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${T[cur][0]}</b> nu merge la „${Z[z]}”. Mai încearcă.`; } }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  cur = null; done = new Set(); first = new Set(); score = 0; draw();
+  out.innerHTML = mode === 'joc' ? 'Alege un cartonaș, apoi categoria în care se potrivește. Fă-le pe toate!' : START; }));
+draw();
+}
+</script>

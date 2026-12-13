@@ -1,0 +1,116 @@
+slug: pronumele-nehotarat
+titlu: "Pronumele și adjectivul pronominal nehotărât"
+eticheta: "Limba română · Unitatea 4 · Lecția 13 din 19"
+intrebare: "„Cineva a câștigat ceva”: ce aflăm, de fapt, din propoziția asta?"
+intro: "Aproape nimic precis! **Pronumele nehotărât** vorbește despre ființe sau lucruri **fără să spună exact** care sunt. Înveți formele **simple** și **compuse**, **locuțiunile** nehotărâte, pronumele care arată **însoțirea** (amândoi, tustrei) și regulile de scriere (*vreun*, *oricare*, *fiecare știe*)."
+durata: cam 30 de minute
+descriere: "Pronumele și adjectivul pronominal nehotărât pentru clasa a VII-a: forme simple și compuse, locuțiuni pronominale nehotărâte, pronume care exprimă însoțirea (amândoi, ambii, tustrei), funcțiile sintactice, adjectivul nehotărât (atribut adjectival), scrierea vreun/vreo, oricare, acordul cu fiecare."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Siluete estompate și un semn de întrebare">
+  <g fill="#fff" opacity=".5"><circle cx="90" cy="170" r="26"/><path d="M55 280 V230 a35 35 0 0 1 70 0 V280Z"/><circle cx="310" cy="170" r="26"/><path d="M275 280 V230 a35 35 0 0 1 70 0 V280Z"/></g>
+  <g fill="#fff" opacity=".8"><circle cx="200" cy="150" r="30"/><path d="M160 280 V215 a40 40 0 0 1 80 0 V280Z"/></g>
+  <path d="M180 70 a22 22 0 1 1 22 22 v14" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/><circle cx="202" cy="122" r="5" fill="#fff"/>
+  <path d="M30 310 H370" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  </svg>
+ghiceste:
+  intrebare: "Care formă este corectă?"
+  variante: "a) Fiecare știu acest lucru. · b) Fiecare știe acest lucru. · c) Fiecare știm acest lucru."
+  raspuns: |
+    **b)** Când e **subiect**, pronumele **fiecare** cere verbul la **singular**: „Fiecare **știe**.” Chiar dacă te gândești la mai mulți oameni, gramatical vorbești despre fiecare în parte.
+sectiuni:
+- id: forme
+  titlu: "Formele pronumelui nehotărât"
+  toc: Formele
+  md: |
+    **Pronumele nehotărât** nu dă informații **precise** despre obiectul denumit de substantivul pe care îl înlocuiește.
+
+    | Tipul | Exemple |
+    |---|---|
+    | **simple** | atât, unul, altul, mult, puțin, tot, cutare |
+    | **compuse** | altceva, altcineva, careva, ceva, cineva, câtva, fiecare, oricare, oricine, orice, oricât, vreunul |
+    | **locuțiuni pronominale nehotărâte** | cine știe cine, nu știu ce, te miri cine |
+    | **care exprimă însoțirea** | amândoi, ambii, tustrei, câteșitrei, câteșipatru |
+
+    Cele de **însoțire** au și forme de G.-D.: „**Amândoi** au plecat.” (N.); „**Amândurora** le-a plăcut excursia.” (D.)
+
+    **Locuțiunea pronominală** e un grup de cuvinte cu **înțeles unitar** care se comportă ca un singur pronume: „A adus **nu știu ce** de la târg.” (complement direct)
+
+    [[mini]]
+- id: functii
+  titlu: "Funcții sintactice. Adjectivul nehotărât"
+  toc: Funcții
+  md: |
+    Pronumele nehotărât are **aceleași funcții sintactice ca substantivul**:
+
+    :::cards
+    **Subiect** **Cineva** a sunat.
+    **Complement direct** Am găsit **ceva**.
+    **Complement indirect** Le-am dat **tuturor** câte un mărțișor.
+    **Atribut pronominal genitival** părerea **altora**
+    **Nume predicativ** Câștigătorul nu e **oricine**.
+    :::
+
+    Când **determină un substantiv** și se **acordă** cu el în gen, număr și caz, pronumele nehotărât devine **adjectiv pronominal nehotărât**, cu funcția de **atribut adjectival**: **unii** copii, **multe** premii, **orice** bilet, **vreun** câștig, **toată** lumea.
+
+    [[lab nehotarat]]
+
+    [[mini]]
+- id: scriere
+  titlu: "Cum scriem și cum acordăm"
+  toc: Scrierea
+  md: |
+    | Regula | Corect | Greșit |
+    |---|---|---|
+    | Compusele se scriu **într-un cuvânt** | **vreun**, **vreo**, **vreunul**, **oricare**, **fiecare** | vre un, vre o |
+    | În compusele cu *ori*, se scrie și se pronunță **i „șoptit”** | **oricare**, **orice**, **oricine** | orcare, orce |
+    | **Fiecare** subiect cere verbul la **singular** | Fiecare **știe**. | Fiecare știu. |
+
+    :::box Exemplu rezolvat (cu un fragment din recapitularea manualului)
+    „Încercați-vă norocul! **Fiecare** număr câștigător! [...] **Toată** lumea câștigă!” (C. Chiriță, *Cireșarii*)
+
+    - *Fiecare*: **adjectiv pronominal nehotărât**, se acordă cu „număr” (neutru, singular, N.), **atribut adjectival**;
+    - *Toată*: **adjectiv pronominal nehotărât**, se acordă cu „lumea” (feminin, singular, N.), **atribut adjectival**.
+    :::
+
+    :::ro „Câteșitrei” și „tustrei”
+    Româna are pronume speciale pentru „toți trei împreună”: **tustrei**, **câteșitrei**, **câteșipatru**. Le găsești des în basme („Au plecat câteșitrei frații...”). Multe limbi europene nu au un singur cuvânt pentru asta: spun „toți trei”.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Pronumele nehotărât** nu precizează exact obiectul: **simple** (unul, altul, mult, tot, cutare) și **compuse** (cineva, ceva, fiecare, oricare, vreunul)."
+- "**Locuțiuni nehotărâte**: cine știe cine, nu știu ce, te miri cine."
+- "Pronume de **însoțire**: amândoi, ambii, tustrei, câteșitrei (G.-D.: amândurora)."
+- "Are funcțiile substantivului. **Adjectivul nehotărât** se acordă cu substantivul: atribut adjectival (unii copii, orice bilet)."
+- "Compusele se scriu **într-un cuvânt** (vreun, vreo, oricare); scrie **oricare**, nu „orcare”."
+- "**Fiecare** subiect cere verbul la singular: Fiecare știe."
+greseli:
+- ["„vre un premiu”", "Corect: „vreun premiu” (într-un cuvânt)."]
+- ["„Fiecare au primit un loz.”", "Corect: „Fiecare a primit un loz.”"]
+- ["„orcine poate juca”", "Corect: „oricine poate juca”, cu i „șoptit”."]
+- ["„unii” din „unii copii” e pronume.", "E adjectiv pronominal nehotărât: însoțește substantivul; atribut adjectival."]
+glosar:
+- [pronume nehotărât, "pronume care nu dă informații precise despre obiectul înlocuit"]
+- [locuțiune pronominală, "grup de cuvinte cu înțeles unitar, folosit ca pronume (nu știu ce)"]
+- [pronume de însoțire, "arată că obiectele sunt luate împreună (amândoi, tustrei)"]
+- [i „șoptit”, "i final abia pronunțat, scris obligatoriu (ori-care → oricare)"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea IV, Lecția 13 (Repere: forme simple și compuse, locuțiuni, însoțire, scriere, acordul cu fiecare)."
+- "Constantin Chiriță, *Cireșarii*, vol. *Roata norocului* (citat scurt, din recapitularea manualului)."
+- "[DOOM3 pe dexonline](https://dexonline.ro/): scrierea vreun, vreo, oricare."
+linkuri_subsol:
+- [pronumele-demonstrativ.html, "Lecția anterioară: Pronumele și adjectivul pronominal demonstrativ"]
+- [pronumele-interogativ.html, "Lecția următoare: Pronumele și adjectivul pronominal interogativ"]
+intrebari:
+- {id: "ro4m-m1", at: forme, sec: forme, t: mcq, q: "Care este un pronume nehotărât compus?", o: ["cineva", "unul", "mult", "tot"], a: 0, e: "Cineva = cine + va; unul, mult, tot sunt simple."}
+- {id: "ro4m-m2", at: forme, sec: forme, t: tf, q: "„Nu știu ce” poate fi o locuțiune pronominală nehotărâtă.", a: true, e: "Grup cu înțeles unitar, folosit ca un pronume: „A adus nu știu ce.”"}
+- {id: "ro4m-m3", at: functii, sec: functii, t: mcq, q: "„Am găsit ceva.” Funcția lui „ceva”:", o: ["complement direct", "subiect", "atribut", "nume predicativ"], a: 0, e: "Ce am găsit? ceva: Ac., complement direct."}
+- {id: "ro4m-m4", at: functii, sec: functii, t: mcq, q: "„Orice bilet poate câștiga.” Ce este „orice”?", o: ["adjectiv pronominal nehotărât", "pronume nehotărât", "pronume relativ", "adverb"], a: 0, e: "Însoțește „bilet” și se acordă cu el: adjectiv, atribut adjectival."}
+- {id: "ro4m-m5", at: scriere, sec: scriere, t: mcq, q: "Care formă e corectă?", o: ["vreun câștig", "vre un câștig", "vre-un câștig", "vrun câștig"], a: 0, e: "Compusele nehotărâte se scriu într-un cuvânt."}
+- {id: "ro4m-1", at: final, sec: scriere, t: mcq, q: "Completează corect: „Fiecare ... ce are de făcut.”", o: ["știe", "știu", "știm", "știți"], a: 0, e: "Fiecare subiect cere verbul la singular."}
+- {id: "ro4m-2", at: final, sec: forme, t: match, q: "Potrivește pronumele cu tipul lui.", pairs: [["altul", "simplu"], ["oricine", "compus"], ["amândoi", "exprimă însoțirea"]], e: "Altul e simplu; oricine = ori + cine; amândoi arată însoțirea."}
+- {id: "ro4m-3", at: final, sec: forme, t: mcq, q: "„Amândurora le-a plăcut excursia.” Cazul lui „amândurora”:", o: ["dativ", "nominativ", "acuzativ", "vocativ"], a: 0, e: "Cui i-a plăcut? amândurora: dativ, complement indirect."}
+- {id: "ro4m-4", at: final, sec: functii, t: tf, q: "Adjectivul pronominal nehotărât are funcția de atribut adjectival.", a: true, e: "Determină un substantiv și se acordă cu el."}
+- {id: "ro4m-5", at: final, sec: scriere, t: tf, q: "„Orcare” este o formă corectă.", a: false, e: "Corect: „oricare”, cu i „șoptit” scris și pronunțat."}
+- {id: "ro4m-6", at: final, sec: functii, t: mcq, q: "„Cineva a bătut la ușă.” Funcția lui „cineva”:", o: ["subiect", "complement direct", "atribut", "circumstanțial"], a: 0, e: "Cine a bătut? cineva: N., subiect."}
+- {id: "ro4m-7", at: final, sec: scriere, t: mcq, q: "„Toată lumea câștigă!” Ce este „toată”?", o: ["adjectiv pronominal nehotărât", "pronume nehotărât", "adverb", "pronume demonstrativ"], a: 0, e: "Se acordă cu „lumea” (feminin, singular, N.): atribut adjectival."}

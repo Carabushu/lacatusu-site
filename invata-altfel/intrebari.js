@@ -12076,6 +12076,167 @@ window.BANK = {
    }
   ]
  },
+ "adjectivul-de-intarire": {
+  "title": "Adjectivul pronominal de întărire",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/adjectivul-de-intarire.html",
+  "q": [
+   {
+    "id": "ro4q-m1",
+    "at": "ce-este",
+    "sec": "ce-este",
+    "t": "tf",
+    "q": "În limba română contemporană se folosește doar adjectivul pronominal de întărire, nu și pronumele.",
+    "a": true,
+    "e": "Pronumele de întărire a dispărut."
+   },
+   {
+    "id": "ro4q-m2",
+    "at": "ce-este",
+    "sec": "ce-este",
+    "t": "mcq",
+    "q": "Cu ce cuvânt este adesea înlocuit azi adjectivul de întărire?",
+    "o": [
+     "chiar",
+     "foarte",
+     "deja",
+     "totuși"
+    ],
+    "a": 0,
+    "e": "„chiar el” în loc de „el însuși”."
+   },
+   {
+    "id": "ro4q-m3",
+    "at": "forme",
+    "sec": "forme",
+    "t": "mcq",
+    "q": "Completează: „Elevele ... au pictat afișul.”",
+    "o": [
+     "înseși",
+     "înșiși",
+     "însăși",
+     "însuși"
+    ],
+    "a": 0,
+    "e": "Feminin plural, persoana a III-a: înseși (sau însele)."
+   },
+   {
+    "id": "ro4q-m4",
+    "at": "analiza",
+    "sec": "analiza",
+    "t": "mcq",
+    "q": "Funcția sintactică a adjectivului pronominal de întărire este:",
+    "o": [
+     "atribut adjectival",
+     "subiect",
+     "complement direct",
+     "nume predicativ"
+    ],
+    "a": 0,
+    "e": "Ca orice adjectiv pronominal, determină un substantiv sau un pronume."
+   },
+   {
+    "id": "ro4q-1",
+    "at": "final",
+    "sec": "forme",
+    "t": "match",
+    "q": "Potrivește cuvântul determinat cu forma de întărire.",
+    "pairs": [
+     [
+      "directorul",
+      "însuși"
+     ],
+     [
+      "directoarea",
+      "însăși"
+     ],
+     [
+      "directorii",
+      "înșiși"
+     ]
+    ],
+    "e": "Persoana a III-a: masculin sg., feminin sg., masculin pl."
+   },
+   {
+    "id": "ro4q-2",
+    "at": "final",
+    "sec": "forme",
+    "t": "mcq",
+    "q": "O fată spune: „Am făcut-o eu ...”.",
+    "o": [
+     "însămi",
+     "însumi",
+     "însăși",
+     "înseși"
+    ],
+    "a": 0,
+    "e": "Persoana I, feminin, singular: însămi."
+   },
+   {
+    "id": "ro4q-3",
+    "at": "final",
+    "sec": "ce-este",
+    "t": "tf",
+    "q": "Adjectivul de întărire se acordă doar în gen și număr, nu și în caz.",
+    "a": false,
+    "e": "Se acordă în gen, număr și caz (și în persoană)."
+   },
+   {
+    "id": "ro4q-4",
+    "at": "final",
+    "sec": "analiza",
+    "t": "mcq",
+    "q": "Care enunț e corect?",
+    "o": [
+     "Ele înseși au cerut asta.",
+     "Ele înșiși au cerut asta.",
+     "Ele însăși au cerut asta.",
+     "Ele însuși au cerut asta."
+    ],
+    "a": 0,
+    "e": "Feminin plural: înseși."
+   },
+   {
+    "id": "ro4q-5",
+    "at": "final",
+    "sec": "forme",
+    "t": "mcq",
+    "q": "„Tu însuți ai spus-o.” Persoana adjectivului de întărire:",
+    "o": [
+     "a II-a",
+     "I",
+     "a III-a",
+     "nu are persoană"
+    ],
+    "a": 0,
+    "e": "Însuți se acordă cu „tu”: persoana a II-a, masculin, singular."
+   },
+   {
+    "id": "ro4q-6",
+    "at": "final",
+    "sec": "analiza",
+    "t": "tf",
+    "q": "„Ea însuși a câștigat” este o formă corectă.",
+    "a": false,
+    "e": "Corect: „Ea însăși a câștigat.”"
+   },
+   {
+    "id": "ro4q-7",
+    "at": "final",
+    "sec": "forme",
+    "t": "mcq",
+    "q": "„I-am mulțumit profesoarei ...”. Forma corectă (D., feminin, singular):",
+    "o": [
+     "înseși",
+     "însăși",
+     "însuși",
+     "înșiși"
+    ],
+    "a": 0,
+    "e": "La D.-G. feminin singular, persoana a III-a: înseși."
+   }
+  ]
+ },
  "baba-dochia": {
   "title": "Elemente de mitologie românească: Baba-Dochia și mărțișorul",
   "subject": "Limba și literatura română",
@@ -12441,6 +12602,365 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Întâmplarea e urmărită prin gândurile și faptele cerșetorului."
+   }
+  ]
+ },
+ "combinatii-pronume": {
+  "title": "Posibilități combinatorii ale pronumelui și ale adjectivului pronominal",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/combinatii-pronume.html",
+  "q": [
+   {
+    "id": "ro4r-m1",
+    "at": "centru",
+    "sec": "centru",
+    "t": "mcq",
+    "q": "În „ceva frumos”, ce funcție are „frumos”?",
+    "o": [
+     "atribut adjectival al pronumelui „ceva”",
+     "nume predicativ",
+     "complement direct",
+     "subiect"
+    ],
+    "a": 0,
+    "e": "Pronumele „ceva” e centrul grupului; „frumos” îl determină."
+   },
+   {
+    "id": "ro4r-m2",
+    "at": "centru",
+    "sec": "centru",
+    "t": "tf",
+    "q": "În „care dintre ei”, „dintre ei” este atribut pronominal prepozițional al pronumelui „care”.",
+    "a": true,
+    "e": "Pronumele „care” e centrul grupului nominal."
+   },
+   {
+    "id": "ro4r-m3",
+    "at": "adjunct-nominal",
+    "sec": "adjunct-nominal",
+    "t": "mcq",
+    "q": "„casa acestora”: funcția lui „acestora”:",
+    "o": [
+     "atribut pronominal genitival",
+     "complement indirect",
+     "subiect",
+     "atribut adjectival"
+    ],
+    "a": 0,
+    "e": "Casa cui? acestora: genitiv."
+   },
+   {
+    "id": "ro4r-m4",
+    "at": "adjunct-verbal",
+    "sec": "adjunct-verbal",
+    "t": "mcq",
+    "q": "„Caietul este al meu.” Funcția lui „al meu”:",
+    "o": [
+     "nume predicativ",
+     "subiect",
+     "atribut",
+     "complement direct"
+    ],
+    "a": 0,
+    "e": "După verbul copulativ „este”: nume predicativ (relație ternară)."
+   },
+   {
+    "id": "ro4r-m5",
+    "at": "analiza",
+    "sec": "analiza",
+    "t": "mcq",
+    "q": "„Cine-or mai fi și ăștia?” Funcția lui „ăștia”:",
+    "o": [
+     "subiect",
+     "nume predicativ",
+     "complement direct",
+     "atribut"
+    ],
+    "a": 0,
+    "e": "Cine sunt? ăștia (subiect); „cine” e nume predicativ."
+   },
+   {
+    "id": "ro4r-1",
+    "at": "final",
+    "sec": "adjunct-verbal",
+    "t": "match",
+    "q": "Potrivește pronumele cu funcția lui.",
+    "pairs": [
+     [
+      "Fiecăruia îi pasă.",
+      "complement indirect"
+     ],
+     [
+      "Te gândești la asta.",
+      "complement prepozițional"
+     ],
+     [
+      "Sosise înaintea lor.",
+      "circumstanțial de timp"
+     ]
+    ],
+    "e": "Întrebările: cui? la ce? când?"
+   },
+   {
+    "id": "ro4r-2",
+    "at": "final",
+    "sec": "adjunct-verbal",
+    "t": "tf",
+    "q": "Subiectul se află în relație de interdependență cu predicatul.",
+    "a": true,
+    "e": "Așa îl descrie manualul; numele predicativ e în relație ternară."
+   },
+   {
+    "id": "ro4r-3",
+    "at": "final",
+    "sec": "adjunct-nominal",
+    "t": "mcq",
+    "q": "Ce funcție au întotdeauna adjectivele pronominale?",
+    "o": [
+     "atribut adjectival",
+     "subiect",
+     "complement direct",
+     "nume predicativ"
+    ],
+    "a": 0,
+    "e": "Determină un substantiv și se acordă cu el."
+   },
+   {
+    "id": "ro4r-4",
+    "at": "final",
+    "sec": "centru",
+    "t": "mcq",
+    "q": "„acesta de alături”: funcția lui „de alături”:",
+    "o": [
+     "atribut adverbial",
+     "circumstanțial de loc",
+     "complement prepozițional",
+     "nume predicativ"
+    ],
+    "a": 0,
+    "e": "Determină pronumele „acesta”, deci e atribut (adverbial)."
+   },
+   {
+    "id": "ro4r-5",
+    "at": "final",
+    "sec": "adjunct-verbal",
+    "t": "mcq",
+    "q": "„Îl ia cu sine.” Funcția lui „cu sine”:",
+    "o": [
+     "complement prepozițional",
+     "complement direct",
+     "subiect",
+     "atribut"
+    ],
+    "a": 0,
+    "e": "Pronume reflexiv cu prepoziție, cerut de verb: complement prepozițional."
+   },
+   {
+    "id": "ro4r-6",
+    "at": "final",
+    "sec": "adjunct-nominal",
+    "t": "tf",
+    "q": "În „vina nimănui”, „nimănui” este complement indirect.",
+    "a": false,
+    "e": "Determină substantivul „vina”: atribut pronominal genitival."
+   },
+   {
+    "id": "ro4r-7",
+    "at": "final",
+    "sec": "analiza",
+    "t": "mcq",
+    "q": "„Sunt un popor care nu mai este?!” Felul lui „care”:",
+    "o": [
+     "pronume relativ",
+     "pronume interogativ",
+     "adjectiv relativ",
+     "pronume nehotărât"
+    ],
+    "a": 0,
+    "e": "Leagă propoziția „care nu mai este” de „Sunt un popor”."
+   }
+  ]
+ },
+ "cu-noroc-fara-noroc": {
+  "title": "Recapitulare: Cu noroc, fără noroc",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/cu-noroc-fara-noroc.html",
+  "q": [
+   {
+    "id": "ro4z-m1",
+    "at": "lectura",
+    "sec": "lectura",
+    "t": "mcq",
+    "q": "Cu ce moment al subiectului începe „Două loturi”?",
+    "o": [
+     "intriga",
+     "expozițiunea",
+     "punctul culminant",
+     "deznodământul"
+    ],
+    "a": 0,
+    "e": "Începe cu căutarea biletelor; expozițiunea vine după."
+   },
+   {
+    "id": "ro4z-m2",
+    "at": "lectura",
+    "sec": "lectura",
+    "t": "tf",
+    "q": "În fragmentul din „Cireșarii”, jocul de la roata norocului pare aranjat, astfel încât premiile să fie mărunte.",
+    "a": true,
+    "e": "„Niciun număr nu pierdea”, dar se câștigau doar bucăți de ghips sau ceșcuțe ieftine."
+   },
+   {
+    "id": "ro4z-m3",
+    "at": "pronumele",
+    "sec": "pronumele",
+    "t": "match",
+    "q": "Potrivește cuvântul cu felul lui.",
+    "pairs": [
+     [
+      "nimeni",
+      "pronume negativ"
+     ],
+     [
+      "ceea ce",
+      "pronume relativ"
+     ],
+     [
+      "același",
+      "pronume demonstrativ"
+     ]
+    ],
+    "e": "Recapitulează tabelul mare al pronumelor."
+   },
+   {
+    "id": "ro4z-m4",
+    "at": "pronumele",
+    "sec": "pronumele",
+    "t": "mcq",
+    "q": "Ce funcție au adjectivele pronominale?",
+    "o": [
+     "atribut adjectival",
+     "subiect",
+     "complement direct",
+     "nume predicativ"
+    ],
+    "a": 0,
+    "e": "Determină un substantiv și se acordă cu el."
+   },
+   {
+    "id": "ro4z-m5",
+    "at": "evaluarea",
+    "sec": "evaluarea",
+    "t": "mcq",
+    "q": "„Părerea oricui contează.” Funcția lui „oricui”:",
+    "o": [
+     "atribut pronominal genitival",
+     "complement indirect",
+     "subiect",
+     "complement direct"
+    ],
+    "a": 0,
+    "e": "Părerea cui? oricui: genitiv."
+   },
+   {
+    "id": "ro4z-1",
+    "at": "final",
+    "sec": "pronumele",
+    "t": "mcq",
+    "q": "„Încercați-vă norocul! Fiecare număr câștigător! Nimeni nu pierde!” Ce sunt, în ordine, „fiecare” și „nimeni”?",
+    "o": [
+     "adjectiv pronominal nehotărât, pronume negativ",
+     "pronume nehotărât, adjectiv negativ",
+     "pronume demonstrativ, pronume negativ",
+     "adjectiv relativ, pronume nehotărât"
+    ],
+    "a": 0,
+    "e": "„Fiecare” însoțește „număr”; „nimeni” stă singur, subiect."
+   },
+   {
+    "id": "ro4z-2",
+    "at": "final",
+    "sec": "evaluarea",
+    "t": "tf",
+    "q": "Partea B a evaluării din manual cere caracterizarea unui personaj.",
+    "a": true,
+    "e": "Compunere de minimum 150 de cuvinte despre Eugenița."
+   },
+   {
+    "id": "ro4z-3",
+    "at": "final",
+    "sec": "lectura",
+    "t": "match",
+    "q": "Potrivește textul cu autorul.",
+    "pairs": [
+     [
+      "Două loturi",
+      "I.L. Caragiale"
+     ],
+     [
+      "Cerșetorul și regele",
+      "Jean-Claude Carrière (poveste indiană)"
+     ],
+     [
+      "Cireșarii",
+      "Constantin Chiriță"
+     ]
+    ],
+    "e": "Hamurabi, textul evaluării, e de Mircea Sântimbreanu."
+   },
+   {
+    "id": "ro4z-4",
+    "at": "final",
+    "sec": "pronumele",
+    "t": "mcq",
+    "q": "„Ăștia” din „Cine-or mai fi și ăștia?” este:",
+    "o": [
+     "pronume demonstrativ, formă din limba vorbită",
+     "pronume personal",
+     "pronume relativ",
+     "adjectiv demonstrativ"
+    ],
+    "a": 0,
+    "e": "Forma literară: aceștia. Stă singur, deci e pronume."
+   },
+   {
+    "id": "ro4z-5",
+    "at": "final",
+    "sec": "lectura",
+    "t": "mcq",
+    "q": "Conectorul „totuși” exprimă:",
+    "o": [
+     "concesia",
+     "cauza",
+     "concluzia",
+     "confirmarea"
+    ],
+    "a": 0,
+    "e": "Ceva se întâmplă în ciuda unui obstacol."
+   },
+   {
+    "id": "ro4z-6",
+    "at": "final",
+    "sec": "lectura",
+    "t": "tf",
+    "q": "Un text însoțit de imagini și de un clip video este multimodal.",
+    "a": true,
+    "e": "Folosește mai multe moduri de expresie."
+   },
+   {
+    "id": "ro4z-7",
+    "at": "final",
+    "sec": "pronumele",
+    "t": "mcq",
+    "q": "„Directoarea ... a venit.” Forma corectă:",
+    "o": [
+     "însăși",
+     "însuși",
+     "înșiși",
+     "înseși"
+    ],
+    "a": 0,
+    "e": "Feminin singular, persoana a III-a, N.: însăși."
    }
   ]
  },
@@ -12812,6 +13332,146 @@ window.BANK = {
    }
   ]
  },
+ "narativ-oral": {
+  "title": "Structura textului narativ oral",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/narativ-oral.html",
+  "q": [
+   {
+    "id": "ro4h-m1",
+    "at": "parti",
+    "sec": "parti",
+    "t": "mcq",
+    "q": "La ce întrebare răspunde deznodământul povestirii orale?",
+    "o": [
+     "Cum s-a terminat?",
+     "Cine?",
+     "Unde?",
+     "Ce semnificație are?"
+    ],
+    "a": 0,
+    "e": "Cine, unde, când țin de împrejurări; semnificația ține de evaluare."
+   },
+   {
+    "id": "ro4h-m2",
+    "at": "parti",
+    "sec": "parti",
+    "t": "tf",
+    "q": "„Cam așa a fost.” este o formulă prin care povestitorul revine în prezent și încheie.",
+    "a": true,
+    "e": "Formule ca „Atât.”, „Asta e tot.” închid povestirea."
+   },
+   {
+    "id": "ro4h-m3",
+    "at": "criterii",
+    "sec": "criterii",
+    "t": "mcq",
+    "q": "Care NU e un criteriu pentru o povestire orală reușită?",
+    "o": [
+     "să vorbești cât mai repede, fără pauze",
+     "detalii despre loc și timp",
+     "acțiuni care duc la un deznodământ",
+     "expresivitate"
+    ],
+    "a": 0,
+    "e": "Pauzele și tonul ajută ascultătorul; viteza mare îl încurcă."
+   },
+   {
+    "id": "ro4h-1",
+    "at": "final",
+    "sec": "parti",
+    "t": "match",
+    "q": "Potrivește partea povestirii cu întrebarea ei.",
+    "pairs": [
+     [
+      "împrejurările",
+      "Cine? Când? Unde?"
+     ],
+     [
+      "desfășurarea",
+      "Ce s-a întâmplat?"
+     ],
+     [
+      "evaluarea",
+      "Ce semnificație are?"
+     ]
+    ],
+    "e": "Deznodământul răspunde la „Cum s-a terminat?”."
+   },
+   {
+    "id": "ro4h-2",
+    "at": "final",
+    "sec": "parti",
+    "t": "mcq",
+    "q": "„De atunci nu mai plec la munte fără să verific vremea.” Ce parte a povestirii este?",
+    "o": [
+     "evaluarea",
+     "împrejurările",
+     "desfășurarea",
+     "titlul"
+    ],
+    "a": 0,
+    "e": "Arată ce a învățat povestitorul: sensul întâmplării."
+   },
+   {
+    "id": "ro4h-3",
+    "at": "final",
+    "sec": "parti",
+    "t": "tf",
+    "q": "Povestirile orale sunt spuse, de obicei, ca să dea un sens întâmplărilor trăite, nu doar ca să înșire fapte.",
+    "a": true,
+    "e": "Așa spune manualul: sunt bazate pe experiența personală."
+   },
+   {
+    "id": "ro4h-4",
+    "at": "final",
+    "sec": "criterii",
+    "t": "tf",
+    "q": "O povestire orală poate fi spusă și la persoana a III-a.",
+    "a": true,
+    "e": "Când povestești ce i s-a întâmplat altcuiva."
+   },
+   {
+    "id": "ro4h-5",
+    "at": "final",
+    "sec": "parti",
+    "t": "mcq",
+    "q": "„Ieri, după ore, eram cu Mihai în parcul de lângă școală.” Ce parte a povestirii este?",
+    "o": [
+     "prezentarea împrejurărilor",
+     "deznodământul",
+     "evaluarea",
+     "o formulă de încheiere"
+    ],
+    "a": 0,
+    "e": "Spune când (ieri, după ore), cine (eu și Mihai), unde (în parc)."
+   },
+   {
+    "id": "ro4h-6",
+    "at": "final",
+    "sec": "parti",
+    "t": "mcq",
+    "q": "Câte părți de bază are textul narativ oral, după manual?",
+    "o": [
+     "patru",
+     "două",
+     "cinci",
+     "șapte"
+    ],
+    "a": 0,
+    "e": "Împrejurările, desfășurarea, deznodământul, evaluarea."
+   },
+   {
+    "id": "ro4h-7",
+    "at": "final",
+    "sec": "criterii",
+    "t": "tf",
+    "q": "Mimica, gesturile și tonul vocii nu contează într-o povestire orală.",
+    "a": false,
+    "e": "Fac povestirea expresivă și păstrează interesul ascultătorului."
+   }
+  ]
+ },
  "naratorul-personajele": {
   "title": "Naratorul și personajele în „Două loturi”",
   "subject": "Limba și literatura română",
@@ -12986,6 +13646,1429 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Nu verifică listele înainte de demisie; abia la bancă le compară."
+   }
+  ]
+ },
+ "pronumele-demonstrativ": {
+  "title": "Pronumele și adjectivul pronominal demonstrativ",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/pronumele-demonstrativ.html",
+  "q": [
+   {
+    "id": "ro4l-m1",
+    "at": "pronumele",
+    "sec": "pronumele",
+    "t": "mcq",
+    "q": "„Același” este pronume demonstrativ de:",
+    "o": [
+     "identitate",
+     "apropiere",
+     "depărtare",
+     "diferențiere"
+    ],
+    "a": 0,
+    "e": "Arată că e vorba de un obiect identic cu altul."
+   },
+   {
+    "id": "ro4l-m2",
+    "at": "pronumele",
+    "sec": "pronumele",
+    "t": "tf",
+    "q": "„Ăsta” și „aia” sunt forme ale pronumelui demonstrativ din limba vorbită.",
+    "a": true,
+    "e": "Formele literare corespunzătoare: acesta, aceea."
+   },
+   {
+    "id": "ro4l-m3",
+    "at": "adjectivul",
+    "sec": "adjectivul",
+    "t": "mcq",
+    "q": "„Fata aceea a câștigat.” Ce este „aceea”?",
+    "o": [
+     "adjectiv pronominal demonstrativ",
+     "pronume demonstrativ",
+     "pronume personal",
+     "pronume relativ"
+    ],
+    "a": 0,
+    "e": "Însoțește substantivul „fata” și se acordă cu el: adjectiv, atribut adjectival."
+   },
+   {
+    "id": "ro4l-m4",
+    "at": "adjectivul",
+    "sec": "adjectivul",
+    "t": "mcq",
+    "q": "Forma corectă a adjectivului de apropiere înaintea substantivului feminin „carte” este:",
+    "o": [
+     "această carte",
+     "aceasta carte",
+     "acest carte",
+     "aceea carte"
+    ],
+    "a": 0,
+    "e": "Înainte de substantiv, fără -a final: această carte; după: cartea aceasta."
+   },
+   {
+    "id": "ro4l-m5",
+    "at": "scriere",
+    "sec": "scriere",
+    "t": "mcq",
+    "q": "Care formă e scrisă corect?",
+    "o": [
+     "aceeași fată",
+     "aceiași fată",
+     "aceași fată",
+     "aceeaș fată"
+    ],
+    "a": 0,
+    "e": "Feminin singular: aceeași; „aceiași” e masculin plural."
+   },
+   {
+    "id": "ro4l-1",
+    "at": "final",
+    "sec": "pronumele",
+    "t": "match",
+    "q": "Potrivește pronumele cu felul lui.",
+    "pairs": [
+     [
+      "acesta",
+      "de apropiere"
+     ],
+     [
+      "acela",
+      "de depărtare"
+     ],
+     [
+      "celălalt",
+      "de diferențiere"
+     ]
+    ],
+    "e": "Identitatea o exprimă „același”."
+   },
+   {
+    "id": "ro4l-2",
+    "at": "final",
+    "sec": "pronumele",
+    "t": "tf",
+    "q": "Pronumele demonstrativ are categoria gramaticală a persoanei.",
+    "a": false,
+    "e": "Manualul: pronumele demonstrativ este lipsit de categoria persoanei."
+   },
+   {
+    "id": "ro4l-3",
+    "at": "final",
+    "sec": "pronumele",
+    "t": "mcq",
+    "q": "„Cel care te-a chemat este directorul.” Ce este „cel”?",
+    "o": [
+     "pronume demonstrativ semiindependent",
+     "articol hotărât",
+     "adjectiv posesiv",
+     "pronume personal"
+    ],
+    "a": 0,
+    "e": "Ține locul unui substantiv și e urmat de o propoziție: pronume demonstrativ semiindependent."
+   },
+   {
+    "id": "ro4l-4",
+    "at": "final",
+    "sec": "adjectivul",
+    "t": "tf",
+    "q": "Adjectivul pronominal demonstrativ are funcția de atribut adjectival.",
+    "a": true,
+    "e": "Însoțește substantivul și se acordă cu el."
+   },
+   {
+    "id": "ro4l-5",
+    "at": "final",
+    "sec": "scriere",
+    "t": "mcq",
+    "q": "„Îmi place ia aceasta, dar cealaltă e mai veche.” Funcția lui „cealaltă”:",
+    "o": [
+     "subiect",
+     "atribut adjectival",
+     "complement direct",
+     "nume predicativ"
+    ],
+    "a": 0,
+    "e": "Cine e mai veche? cealaltă: pronume demonstrativ de diferențiere, subiect."
+   },
+   {
+    "id": "ro4l-6",
+    "at": "final",
+    "sec": "pronumele",
+    "t": "mcq",
+    "q": "„Nu mi-ai spus asta!” Ce sens are „asta”?",
+    "o": [
+     "acest lucru (valoare neutră)",
+     "această fată",
+     "acest băiat",
+     "aici"
+    ],
+    "a": 0,
+    "e": "În limba literară, „asta” se folosește cu valoare neutră când nu se referă la persoane."
+   },
+   {
+    "id": "ro4l-7",
+    "at": "final",
+    "sec": "scriere",
+    "t": "mcq",
+    "q": "Completează corect: „Băieții ... au plecat.”",
+    "o": [
+     "aceia",
+     "aceea",
+     "acea",
+     "acel"
+    ],
+    "a": 0,
+    "e": "Masculin plural, după substantiv: aceia."
+   }
+  ]
+ },
+ "pronumele-interogativ": {
+  "title": "Pronumele și adjectivul pronominal interogativ",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/pronumele-interogativ.html",
+  "q": [
+   {
+    "id": "ro4n-m1",
+    "at": "forme",
+    "sec": "forme",
+    "t": "tf",
+    "q": "Pronumele interogativ apare numai în enunțuri interogative.",
+    "a": true,
+    "e": "Ține locul răspunsului la o întrebare; se încheie cu semnul întrebării."
+   },
+   {
+    "id": "ro4n-m2",
+    "at": "forme",
+    "sec": "forme",
+    "t": "mcq",
+    "q": "Cum afli funcția sintactică a pronumelui interogativ?",
+    "o": [
+     "e aceeași cu a cuvântului din răspuns",
+     "e mereu subiect",
+     "e mereu complement direct",
+     "nu are funcție"
+    ],
+    "a": 0,
+    "e": "Formulezi răspunsul și analizezi cuvântul care înlocuiește pronumele."
+   },
+   {
+    "id": "ro4n-m3",
+    "at": "functii",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "„Pe cine ai remarcat?” Funcția lui „pe cine”:",
+    "o": [
+     "complement direct",
+     "subiect",
+     "complement indirect",
+     "atribut"
+    ],
+    "a": 0,
+    "e": "Răspuns: „Am remarcat-o pe Ana” → complement direct."
+   },
+   {
+    "id": "ro4n-m4",
+    "at": "functii",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "„Al cui costum ți-a plăcut?” Funcția lui „al cui”:",
+    "o": [
+     "atribut pronominal genitival",
+     "subiect",
+     "complement direct",
+     "nume predicativ"
+    ],
+    "a": 0,
+    "e": "Răspuns: „Costumul Mariei” → atribut genitival."
+   },
+   {
+    "id": "ro4n-m5",
+    "at": "adjectivul",
+    "sec": "adjectivul",
+    "t": "mcq",
+    "q": "„Care bilet e al tău?” Ce este „care”?",
+    "o": [
+     "adjectiv pronominal interogativ",
+     "pronume interogativ",
+     "pronume relativ",
+     "conjuncție"
+    ],
+    "a": 0,
+    "e": "Însoțește substantivul „bilet”: atribut adjectival."
+   },
+   {
+    "id": "ro4n-1",
+    "at": "final",
+    "sec": "functii",
+    "t": "match",
+    "q": "Potrivește întrebarea cu funcția pronumelui interogativ.",
+    "pairs": [
+     [
+      "Cine a câștigat?",
+      "subiect"
+     ],
+     [
+      "Cui i-ai spus?",
+      "complement indirect"
+     ],
+     [
+      "Despre ce vorbiți?",
+      "complement prepozițional"
+     ]
+    ],
+    "e": "Funcția e a cuvântului din răspuns."
+   },
+   {
+    "id": "ro4n-2",
+    "at": "final",
+    "sec": "forme",
+    "t": "mcq",
+    "q": "Care NU este pronume interogativ?",
+    "o": [
+     "nimeni",
+     "cine",
+     "ce",
+     "câți"
+    ],
+    "a": 0,
+    "e": "„Nimeni” e pronume negativ."
+   },
+   {
+    "id": "ro4n-3",
+    "at": "final",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "„Spre ce ai mers?” Funcția lui „spre ce”:",
+    "o": [
+     "circumstanțial de loc",
+     "complement direct",
+     "subiect",
+     "atribut"
+    ],
+    "a": 0,
+    "e": "Răspuns: „spre poartă” → circumstanțial de loc."
+   },
+   {
+    "id": "ro4n-4",
+    "at": "final",
+    "sec": "adjectivul",
+    "t": "tf",
+    "q": "În „Câți bani ai cheltuit?”, „câți” este adjectiv pronominal interogativ.",
+    "a": true,
+    "e": "Se acordă cu „bani” (masculin, plural): atribut adjectival."
+   },
+   {
+    "id": "ro4n-5",
+    "at": "final",
+    "sec": "adjectivul",
+    "t": "tf",
+    "q": "În „Știu cine a venit.”, „cine” este pronume interogativ.",
+    "a": false,
+    "e": "Enunțul nu e interogativ: „cine” leagă propozițiile, e pronume relativ."
+   },
+   {
+    "id": "ro4n-6",
+    "at": "final",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "„Cine au fost invitații?” Funcția lui „cine”:",
+    "o": [
+     "nume predicativ",
+     "subiect",
+     "complement direct",
+     "complement indirect"
+    ],
+    "a": 0,
+    "e": "Stă pe lângă verbul copulativ „au fost”: nume predicativ (subiectul e „invitații”)."
+   },
+   {
+    "id": "ro4n-7",
+    "at": "final",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "„Cui” este forma de:",
+    "o": [
+     "dativ (și genitiv) a lui „cine”",
+     "nominativ a lui „care”",
+     "vocativ a lui „ce”",
+     "acuzativ a lui „cât”"
+    ],
+    "a": 0,
+    "e": "Cine → G.-D. cui."
+   }
+  ]
+ },
+ "pronumele-negativ": {
+  "title": "Pronumele și adjectivul pronominal negativ",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/pronumele-negativ.html",
+  "q": [
+   {
+    "id": "ro4p-m1",
+    "at": "pronumele",
+    "sec": "pronumele",
+    "t": "mcq",
+    "q": "Care NU este pronume negativ?",
+    "o": [
+     "cineva",
+     "nimeni",
+     "nimic",
+     "niciunul"
+    ],
+    "a": 0,
+    "e": "„Cineva” e pronume nehotărât."
+   },
+   {
+    "id": "ro4p-m2",
+    "at": "pronumele",
+    "sec": "pronumele",
+    "t": "mcq",
+    "q": "Completează corect: „Nimeni dintre ei nu ... la timp.”",
+    "o": [
+     "a venit",
+     "au venit",
+     "am venit",
+     "ați venit"
+    ],
+    "a": 0,
+    "e": "Nimeni subiect cere verbul la singular."
+   },
+   {
+    "id": "ro4p-m3",
+    "at": "pronumele",
+    "sec": "pronumele",
+    "t": "mcq",
+    "q": "„Nu i-am spus nimănui secretul.” Funcția lui „nimănui”:",
+    "o": [
+     "complement indirect",
+     "subiect",
+     "complement direct",
+     "atribut"
+    ],
+    "a": 0,
+    "e": "D.: cui nu i-am spus? nimănui."
+   },
+   {
+    "id": "ro4p-m4",
+    "at": "adjectivul",
+    "sec": "adjectivul",
+    "t": "mcq",
+    "q": "Care formă e scrisă corect?",
+    "o": [
+     "nicio problemă",
+     "nici o problemă",
+     "nici-o problemă",
+     "niciö problemă"
+    ],
+    "a": 0,
+    "e": "Adjectivul negativ se scrie într-un cuvânt: nicio."
+   },
+   {
+    "id": "ro4p-m5",
+    "at": "adjectivul",
+    "sec": "adjectivul",
+    "t": "tf",
+    "q": "În „Niciun număr nu pierdea”, „niciun” este adjectiv pronominal negativ.",
+    "a": true,
+    "e": "Însoțește „număr” și se acordă cu el: atribut adjectival."
+   },
+   {
+    "id": "ro4p-1",
+    "at": "final",
+    "sec": "pronumele",
+    "t": "tf",
+    "q": "Pronumele negative apar numai în enunțuri negative.",
+    "a": true,
+    "e": "De aceea sunt însoțite de „nu”: Nimeni nu știe."
+   },
+   {
+    "id": "ro4p-2",
+    "at": "final",
+    "sec": "pronumele",
+    "t": "match",
+    "q": "Potrivește pronumele negativ cu funcția lui.",
+    "pairs": [
+     [
+      "Nimeni n-a ieșit.",
+      "subiect"
+     ],
+     [
+      "Nu observ pe nimeni.",
+      "complement direct"
+     ],
+     [
+      "Nu mă gândesc la nimic.",
+      "complement prepozițional"
+     ]
+    ],
+    "e": "Funcția se află ca la substantiv, cu întrebarea potrivită."
+   },
+   {
+    "id": "ro4p-3",
+    "at": "final",
+    "sec": "pronumele",
+    "t": "mcq",
+    "q": "„Caietul niciunuia nu e pe masă.” Cazul și funcția lui „niciunuia”:",
+    "o": [
+     "G., atribut pronominal genitival",
+     "D., complement indirect",
+     "N., subiect",
+     "Ac., complement direct"
+    ],
+    "a": 0,
+    "e": "Caietul cui? niciunuia: genitiv."
+   },
+   {
+    "id": "ro4p-4",
+    "at": "final",
+    "sec": "adjectivul",
+    "t": "tf",
+    "q": "„Nici un” în două cuvinte este scrierea recomandată azi pentru adjectivul negativ.",
+    "a": false,
+    "e": "Din 2005 (DOOM2) se scrie „niciun”, într-un cuvânt."
+   },
+   {
+    "id": "ro4p-5",
+    "at": "final",
+    "sec": "pronumele",
+    "t": "mcq",
+    "q": "„Noul medic nu este niciunul dintre ei.” Funcția lui „niciunul”:",
+    "o": [
+     "nume predicativ",
+     "subiect",
+     "complement direct",
+     "atribut adjectival"
+    ],
+    "a": 0,
+    "e": "Stă după verbul copulativ „este”: nume predicativ."
+   },
+   {
+    "id": "ro4p-6",
+    "at": "final",
+    "sec": "adjectivul",
+    "t": "mcq",
+    "q": "Funcția adjectivului pronominal negativ este:",
+    "o": [
+     "atribut adjectival",
+     "subiect",
+     "complement indirect",
+     "nume predicativ"
+    ],
+    "a": 0,
+    "e": "Ca toate adjectivele pronominale, determină un substantiv."
+   },
+   {
+    "id": "ro4p-7",
+    "at": "final",
+    "sec": "pronumele",
+    "t": "mcq",
+    "q": "„Asta nu înseamnă nimic.” Ce este „nimic”?",
+    "o": [
+     "pronume negativ, complement direct",
+     "adjectiv negativ, atribut",
+     "pronume nehotărât, subiect",
+     "adverb"
+    ],
+    "a": 0,
+    "e": "Ce nu înseamnă? nimic: Ac., complement direct."
+   }
+  ]
+ },
+ "pronumele-nehotarat": {
+  "title": "Pronumele și adjectivul pronominal nehotărât",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/pronumele-nehotarat.html",
+  "q": [
+   {
+    "id": "ro4m-m1",
+    "at": "forme",
+    "sec": "forme",
+    "t": "mcq",
+    "q": "Care este un pronume nehotărât compus?",
+    "o": [
+     "cineva",
+     "unul",
+     "mult",
+     "tot"
+    ],
+    "a": 0,
+    "e": "Cineva = cine + va; unul, mult, tot sunt simple."
+   },
+   {
+    "id": "ro4m-m2",
+    "at": "forme",
+    "sec": "forme",
+    "t": "tf",
+    "q": "„Nu știu ce” poate fi o locuțiune pronominală nehotărâtă.",
+    "a": true,
+    "e": "Grup cu înțeles unitar, folosit ca un pronume: „A adus nu știu ce.”"
+   },
+   {
+    "id": "ro4m-m3",
+    "at": "functii",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "„Am găsit ceva.” Funcția lui „ceva”:",
+    "o": [
+     "complement direct",
+     "subiect",
+     "atribut",
+     "nume predicativ"
+    ],
+    "a": 0,
+    "e": "Ce am găsit? ceva: Ac., complement direct."
+   },
+   {
+    "id": "ro4m-m4",
+    "at": "functii",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "„Orice bilet poate câștiga.” Ce este „orice”?",
+    "o": [
+     "adjectiv pronominal nehotărât",
+     "pronume nehotărât",
+     "pronume relativ",
+     "adverb"
+    ],
+    "a": 0,
+    "e": "Însoțește „bilet” și se acordă cu el: adjectiv, atribut adjectival."
+   },
+   {
+    "id": "ro4m-m5",
+    "at": "scriere",
+    "sec": "scriere",
+    "t": "mcq",
+    "q": "Care formă e corectă?",
+    "o": [
+     "vreun câștig",
+     "vre un câștig",
+     "vre-un câștig",
+     "vrun câștig"
+    ],
+    "a": 0,
+    "e": "Compusele nehotărâte se scriu într-un cuvânt."
+   },
+   {
+    "id": "ro4m-1",
+    "at": "final",
+    "sec": "scriere",
+    "t": "mcq",
+    "q": "Completează corect: „Fiecare ... ce are de făcut.”",
+    "o": [
+     "știe",
+     "știu",
+     "știm",
+     "știți"
+    ],
+    "a": 0,
+    "e": "Fiecare subiect cere verbul la singular."
+   },
+   {
+    "id": "ro4m-2",
+    "at": "final",
+    "sec": "forme",
+    "t": "match",
+    "q": "Potrivește pronumele cu tipul lui.",
+    "pairs": [
+     [
+      "altul",
+      "simplu"
+     ],
+     [
+      "oricine",
+      "compus"
+     ],
+     [
+      "amândoi",
+      "exprimă însoțirea"
+     ]
+    ],
+    "e": "Altul e simplu; oricine = ori + cine; amândoi arată însoțirea."
+   },
+   {
+    "id": "ro4m-3",
+    "at": "final",
+    "sec": "forme",
+    "t": "mcq",
+    "q": "„Amândurora le-a plăcut excursia.” Cazul lui „amândurora”:",
+    "o": [
+     "dativ",
+     "nominativ",
+     "acuzativ",
+     "vocativ"
+    ],
+    "a": 0,
+    "e": "Cui i-a plăcut? amândurora: dativ, complement indirect."
+   },
+   {
+    "id": "ro4m-4",
+    "at": "final",
+    "sec": "functii",
+    "t": "tf",
+    "q": "Adjectivul pronominal nehotărât are funcția de atribut adjectival.",
+    "a": true,
+    "e": "Determină un substantiv și se acordă cu el."
+   },
+   {
+    "id": "ro4m-5",
+    "at": "final",
+    "sec": "scriere",
+    "t": "tf",
+    "q": "„Orcare” este o formă corectă.",
+    "a": false,
+    "e": "Corect: „oricare”, cu i „șoptit” scris și pronunțat."
+   },
+   {
+    "id": "ro4m-6",
+    "at": "final",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "„Cineva a bătut la ușă.” Funcția lui „cineva”:",
+    "o": [
+     "subiect",
+     "complement direct",
+     "atribut",
+     "circumstanțial"
+    ],
+    "a": 0,
+    "e": "Cine a bătut? cineva: N., subiect."
+   },
+   {
+    "id": "ro4m-7",
+    "at": "final",
+    "sec": "scriere",
+    "t": "mcq",
+    "q": "„Toată lumea câștigă!” Ce este „toată”?",
+    "o": [
+     "adjectiv pronominal nehotărât",
+     "pronume nehotărât",
+     "adverb",
+     "pronume demonstrativ"
+    ],
+    "a": 0,
+    "e": "Se acordă cu „lumea” (feminin, singular, N.): atribut adjectival."
+   }
+  ]
+ },
+ "pronumele-personal": {
+  "title": "Pronumele personal. Pronumele de politețe. Pronumele reflexiv",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/pronumele-personal.html",
+  "q": [
+   {
+    "id": "ro4j-m1",
+    "at": "personal",
+    "sec": "personal",
+    "t": "mcq",
+    "q": "La ce persoană are pronumele personal forme de gen?",
+    "o": [
+     "doar la persoana a III-a",
+     "la toate persoanele",
+     "doar la persoana I",
+     "la niciuna"
+    ],
+    "a": 0,
+    "e": "El, ea, ei, ele: genul apare doar la persoana a III-a."
+   },
+   {
+    "id": "ro4j-m2",
+    "at": "personal",
+    "sec": "personal",
+    "t": "tf",
+    "q": "În „Pe Mihai l-am văzut ieri”, „l-” reia complementul direct „pe Mihai”.",
+    "a": true,
+    "e": "Cliticul dublează complementul direct, reluându-l."
+   },
+   {
+    "id": "ro4j-m3",
+    "at": "politete",
+    "sec": "politete",
+    "t": "mcq",
+    "q": "Care este o locuțiune pronominală de politețe, scrisă corect?",
+    "o": [
+     "Majestatea Sa",
+     "majestatea sa",
+     "Majestatea sa",
+     "majestatea Sa"
+    ],
+    "a": 0,
+    "e": "Locuțiunile de politețe se scriu cu majusculă la ambii termeni."
+   },
+   {
+    "id": "ro4j-m4",
+    "at": "politete",
+    "sec": "politete",
+    "t": "mcq",
+    "q": "„Dumneaei știe deja.” Ce persoană are pronumele de politețe?",
+    "o": [
+     "a III-a",
+     "a II-a",
+     "I",
+     "nu are persoană"
+    ],
+    "a": 0,
+    "e": "Dumneaei = ea, cu respect: persoana a III-a, singular, feminin."
+   },
+   {
+    "id": "ro4j-m5",
+    "at": "reflexiv",
+    "sec": "reflexiv",
+    "t": "mcq",
+    "q": "În care enunț „te” este pronume reflexiv?",
+    "o": [
+     "Te pregătești de concurs.",
+     "Te ajut eu.",
+     "Te-a sunat Ana.",
+     "Te văd mâine."
+    ],
+    "a": 0,
+    "e": "(tu) te pregătești: pronume și verb la persoana a II-a singular."
+   },
+   {
+    "id": "ro4j-m6",
+    "at": "analiza",
+    "sec": "analiza",
+    "t": "tf",
+    "q": "În „Le-am dat dumnealor mărțișoarele”, „dumnealor” este complement indirect.",
+    "a": true,
+    "e": "Cui am dat? dumnealor: D., complement indirect (dublat de „le”)."
+   },
+   {
+    "id": "ro4j-1",
+    "at": "final",
+    "sec": "reflexiv",
+    "t": "match",
+    "q": "Potrivește pronumele subliniat cu felul lui.",
+    "pairs": [
+     [
+      "(eu) mă întreb",
+      "reflexiv"
+     ],
+     [
+      "(el) mă întreabă",
+      "personal"
+     ],
+     [
+      "dumneavoastră aveți dreptate",
+      "de politețe"
+     ]
+    ],
+    "e": "Compari persoana pronumelui cu a verbului; dumneavoastră exprimă respect."
+   },
+   {
+    "id": "ro4j-2",
+    "at": "final",
+    "sec": "reflexiv",
+    "t": "mcq",
+    "q": "Care sunt formele proprii ale pronumelui reflexiv în acuzativ?",
+    "o": [
+     "sine, se",
+     "sie, sieși",
+     "își, și-",
+     "el, ea"
+    ],
+    "a": 0,
+    "e": "Ac.: (pe) sine, se, s-; D.: sie, sieși, își, și-."
+   },
+   {
+    "id": "ro4j-3",
+    "at": "final",
+    "sec": "personal",
+    "t": "tf",
+    "q": "Pronumele personal are forme de vocativ doar la persoana a II-a.",
+    "a": true,
+    "e": "Tu!, Voi!: te adresezi celui cu care vorbești."
+   },
+   {
+    "id": "ro4j-4",
+    "at": "final",
+    "sec": "personal",
+    "t": "mcq",
+    "q": "Care formă este scrisă corect?",
+    "o": [
+     "Mi-a plăcut cursul.",
+     "Mia plăcut cursul.",
+     "Mi a plăcut cursul.",
+     "Mi-ia plăcut cursul."
+    ],
+    "a": 0,
+    "e": "Pronumele neaccentuat „mi” se leagă cu cratimă de auxiliarul „a”."
+   },
+   {
+    "id": "ro4j-5",
+    "at": "final",
+    "sec": "personal",
+    "t": "mcq",
+    "q": "În expresia „a nimerit-o”, pronumele „o”:",
+    "o": [
+     "nu are funcție sintactică",
+     "este complement direct",
+     "este subiect",
+     "este atribut"
+    ],
+    "a": 0,
+    "e": "În astfel de expresii pronumele are valoare neutră și nu are funcție sintactică."
+   },
+   {
+    "id": "ro4j-6",
+    "at": "final",
+    "sec": "politete",
+    "t": "tf",
+    "q": "Pronumele de politețe are forme și pentru persoana I.",
+    "a": false,
+    "e": "Are forme doar pentru persoanele a II-a și a III-a."
+   },
+   {
+    "id": "ro4j-7",
+    "at": "final",
+    "sec": "analiza",
+    "t": "mcq",
+    "q": "„Ei și-au pus mărțișoare.” Felul și cazul lui „și-”:",
+    "o": [
+     "pronume reflexiv, D.",
+     "pronume personal, Ac.",
+     "pronume de politețe, N.",
+     "pronume reflexiv, N."
+    ],
+    "a": 0,
+    "e": "Formă proprie reflexivă de dativ (își, și-), aceeași persoană ca verbul."
+   }
+  ]
+ },
+ "pronumele-posesiv": {
+  "title": "Pronumele și adjectivul pronominal posesiv",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/pronumele-posesiv.html",
+  "q": [
+   {
+    "id": "ro4k-m1",
+    "at": "pronumele",
+    "sec": "pronumele",
+    "t": "mcq",
+    "q": "În pronumele posesiv „al meu”, ce arată articolul „al”?",
+    "o": [
+     "genul și numărul obiectului posedat",
+     "persoana posesorului",
+     "cazul vocativ",
+     "numărul posesorilor"
+    ],
+    "a": 0,
+    "e": "Articolul posesiv se schimbă după obiectul posedat (al meu, a mea, ai mei, ale mele)."
+   },
+   {
+    "id": "ro4k-m2",
+    "at": "pronumele",
+    "sec": "pronumele",
+    "t": "tf",
+    "q": "Pronumele posesiv are forme speciale pentru persoana a III-a plural (posesorii „ei”).",
+    "a": false,
+    "e": "Nu are; folosim genitivul pronumelui personal: al lor, a lor."
+   },
+   {
+    "id": "ro4k-m3",
+    "at": "functii",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "„Cana aceasta este a ta.” Funcția lui „a ta”:",
+    "o": [
+     "nume predicativ",
+     "subiect",
+     "complement direct",
+     "atribut adjectival"
+    ],
+    "a": 0,
+    "e": "Stă după verbul copulativ „este”: nume predicativ."
+   },
+   {
+    "id": "ro4k-m4",
+    "at": "functii",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "„Le-am dat alor tăi rețeta.” Cazul și funcția lui „alor tăi”:",
+    "o": [
+     "D., complement indirect",
+     "G., atribut",
+     "N., subiect",
+     "Ac., complement direct"
+    ],
+    "a": 0,
+    "e": "Cui am dat? alor tăi: dativ, complement indirect."
+   },
+   {
+    "id": "ro4k-m5",
+    "at": "adjectivul",
+    "sec": "adjectivul",
+    "t": "mcq",
+    "q": "„Telefonul său a sunat.” Ce este „său”?",
+    "o": [
+     "adjectiv pronominal posesiv",
+     "pronume posesiv",
+     "pronume personal",
+     "pronume reflexiv"
+    ],
+    "a": 0,
+    "e": "Se acordă cu „telefonul”: adjectiv pronominal posesiv, atribut adjectival."
+   },
+   {
+    "id": "ro4k-m6",
+    "at": "analiza",
+    "sec": "analiza",
+    "t": "mcq",
+    "q": "Care formă e scrisă corect?",
+    "o": [
+     "ai voștri",
+     "ai voștrii",
+     "ai vostrii",
+     "a-i voștri"
+    ],
+    "a": 0,
+    "e": "Pluralul masculin: voștri, cu un singur i."
+   },
+   {
+    "id": "ro4k-1",
+    "at": "final",
+    "sec": "adjectivul",
+    "t": "match",
+    "q": "Potrivește cuvântul cu felul lui.",
+    "pairs": [
+     [
+      "„a mea” din „Cartea e a mea.”",
+      "pronume posesiv"
+     ],
+     [
+      "„mea” din „Cartea mea e nouă.”",
+      "adjectiv pronominal posesiv"
+     ],
+     [
+      "„lui” din „Cartea lui e nouă.”",
+      "pronume personal în genitiv"
+     ]
+    ],
+    "e": "Pronumele stă singur cu articolul posesiv; adjectivul se acordă cu substantivul; „lui” e personal în genitiv."
+   },
+   {
+    "id": "ro4k-2",
+    "at": "final",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "„Ai mei sunt la atelier.” Funcția lui „ai mei”:",
+    "o": [
+     "subiect",
+     "nume predicativ",
+     "complement indirect",
+     "atribut"
+    ],
+    "a": 0,
+    "e": "Cine sunt la atelier? ai mei: subiect, N."
+   },
+   {
+    "id": "ro4k-3",
+    "at": "pronumele",
+    "sec": "pronumele",
+    "t": "tf",
+    "q": "Forma „alor noștri” este de genitiv-dativ.",
+    "a": true,
+    "e": "La G.-D. pronumele posesiv are forme cu „alor”, doar pentru mai multe obiecte posedate."
+   },
+   {
+    "id": "ro4k-4",
+    "at": "final",
+    "sec": "adjectivul",
+    "t": "tf",
+    "q": "Adjectivul pronominal posesiv are funcția de atribut adjectival.",
+    "a": true,
+    "e": "Determină un substantiv și se acordă cu el."
+   },
+   {
+    "id": "ro4k-5",
+    "at": "final",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "„Pensulele alor voștri au rămas în atelier.” Funcția lui „alor voștri”:",
+    "o": [
+     "atribut pronominal genitival",
+     "complement indirect",
+     "subiect",
+     "circumstanțial de loc"
+    ],
+    "a": 0,
+    "e": "Pensulele cui? alor voștri: genitiv, atribut pronominal genitival."
+   },
+   {
+    "id": "ro4k-6",
+    "at": "final",
+    "sec": "pronumele",
+    "t": "mcq",
+    "q": "„a noastră” arată:",
+    "o": [
+     "mai mulți posesori, un obiect feminin",
+     "un posesor, mai multe obiecte",
+     "un posesor, un obiect masculin",
+     "mai mulți posesori, mai multe obiecte masculine"
+    ],
+    "a": 0,
+    "e": "„noastră” = posesorii noi; „a” = un obiect, feminin."
+   },
+   {
+    "id": "ro4k-7",
+    "at": "final",
+    "sec": "analiza",
+    "t": "mcq",
+    "q": "Corectează: „Colega mia i-a chemat pe ai voștrii.”",
+    "o": [
+     "Colega mea i-a chemat pe ai voștri.",
+     "Colega mia ia chemat pe ai voștri.",
+     "Colega mea ia chemat pe ai voștrii.",
+     "Enunțul e corect."
+    ],
+    "a": 0,
+    "e": "mea (nu mia), i-a (cu cratimă), voștri (un singur i)."
+   }
+  ]
+ },
+ "pronumele-relativ": {
+  "title": "Pronumele și adjectivul pronominal relativ",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/pronumele-relativ.html",
+  "q": [
+   {
+    "id": "ro4o-m1",
+    "at": "rolul",
+    "sec": "rolul",
+    "t": "mcq",
+    "q": "Rolul pronumelui relativ este:",
+    "o": [
+     "să lege o propoziție secundară de propoziția de care depinde",
+     "să pună o întrebare",
+     "să arate respectul",
+     "să arate apropierea"
+    ],
+    "a": 0,
+    "e": "De aceea apare în fraze, nu în propoziții simple."
+   },
+   {
+    "id": "ro4o-m2",
+    "at": "rolul",
+    "sec": "rolul",
+    "t": "mcq",
+    "q": "În care enunț „cine” este pronume relativ?",
+    "o": [
+     "Știu cine a câștigat.",
+     "Cine a câștigat?",
+     "Cine e acolo?",
+     "Pe cine aștepți?"
+    ],
+    "a": 0,
+    "e": "Leagă „cine a câștigat” de „Știu”."
+   },
+   {
+    "id": "ro4o-m3",
+    "at": "functii",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "„Persoana căreia îi povestesc m-a înțeles.” Funcția lui „căreia”:",
+    "o": [
+     "complement indirect",
+     "subiect",
+     "complement direct",
+     "atribut"
+    ],
+    "a": 0,
+    "e": "D.: îi povestesc cui? căreia."
+   },
+   {
+    "id": "ro4o-m4",
+    "at": "functii",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "Completează corect: „Expertul ... părere ne-a ajutat este arhitect.”",
+    "o": [
+     "a cărui",
+     "a cărei",
+     "al cărui",
+     "a căror"
+    ],
+    "a": 0,
+    "e": "„cărui” se acordă cu „expertul” (masc. sg.); „a” cu „părere” (fem. sg.)."
+   },
+   {
+    "id": "ro4o-m5",
+    "at": "adjectivul",
+    "sec": "adjectivul",
+    "t": "mcq",
+    "q": "„Nu știu ce carte să aleg.” Ce este „ce”?",
+    "o": [
+     "adjectiv pronominal relativ",
+     "pronume interogativ",
+     "pronume relativ",
+     "pronume nehotărât"
+    ],
+    "a": 0,
+    "e": "Stă înaintea substantivului nearticulat „carte”: adjectiv relativ, atribut adjectival."
+   },
+   {
+    "id": "ro4o-1",
+    "at": "final",
+    "sec": "functii",
+    "t": "tf",
+    "q": "Când „care” are funcția de complement direct, primește obligatoriu prepoziția „pe”.",
+    "a": true,
+    "e": "Femeia pe care am văzut-o (nu „care am văzut-o”)."
+   },
+   {
+    "id": "ro4o-2",
+    "at": "final",
+    "sec": "functii",
+    "t": "match",
+    "q": "Potrivește pronumele relativ cu funcția lui.",
+    "pairs": [
+     [
+      "Întâmplarea care m-a speriat",
+      "subiect"
+     ],
+     [
+      "Femeia pe care am văzut-o",
+      "complement direct"
+     ],
+     [
+      "Locul spre care mă îndrept",
+      "circumstanțial de loc"
+     ]
+    ],
+    "e": "Funcția se stabilește în propoziția introdusă de relativ."
+   },
+   {
+    "id": "ro4o-3",
+    "at": "final",
+    "sec": "rolul",
+    "t": "mcq",
+    "q": "Care este pronumele relativ compus?",
+    "o": [
+     "ceea ce",
+     "cel ce",
+     "orice",
+     "fiecare"
+    ],
+    "a": 0,
+    "e": "„Cel ce” se analizează separat (demonstrativ + relativ); „orice”, „fiecare” sunt nehotărâte."
+   },
+   {
+    "id": "ro4o-4",
+    "at": "final",
+    "sec": "adjectivul",
+    "t": "tf",
+    "q": "În „Sunt un popor care nu mai este?!”, „care” este pronume interogativ, pentru că enunțul are semnul întrebării.",
+    "a": false,
+    "e": "„Care” leagă propoziția „care nu mai este” de „Sunt un popor”: e relativ, subiect."
+   },
+   {
+    "id": "ro4o-5",
+    "at": "final",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "„Întâmplarea al cărei sens nu-l înțeleg se va lămuri.” Funcția lui „al cărei”:",
+    "o": [
+     "atribut pronominal genitival",
+     "complement direct",
+     "subiect",
+     "complement indirect"
+    ],
+    "a": 0,
+    "e": "Sensul cui? al cărei (al întâmplării): genitiv."
+   },
+   {
+    "id": "ro4o-6",
+    "at": "final",
+    "sec": "rolul",
+    "t": "mcq",
+    "q": "Ce formă de pronume relativ aparține limbii populare?",
+    "o": [
+     "de",
+     "care",
+     "ceea ce",
+     "cât"
+    ],
+    "a": 0,
+    "e": "„omul de l-am văzut” = omul pe care l-am văzut."
+   },
+   {
+    "id": "ro4o-7",
+    "at": "final",
+    "sec": "functii",
+    "t": "mcq",
+    "q": "„Felul în care a procedat m-a surprins.” Funcția lui „în care”:",
+    "o": [
+     "circumstanțial de mod",
+     "circumstanțial de loc",
+     "complement direct",
+     "subiect"
+    ],
+    "a": 0,
+    "e": "A procedat cum? în care (în acel fel): mod."
+   }
+  ]
+ },
+ "secvente-textuale": {
+  "title": "Structuri textuale: secvențe narative, descriptive, dialogate, explicative",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/secvente-textuale.html",
+  "q": [
+   {
+    "id": "ro4s-m1",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "„— Unde mi-e jacheta? strigă Lefter.” Ce fel de secvență este?",
+    "o": [
+     "dialogată",
+     "descriptivă",
+     "explicativă",
+     "narativă"
+    ],
+    "a": 0,
+    "e": "Replică cu linie de dialog și verb de declarație („strigă”)."
+   },
+   {
+    "id": "ro4s-m2",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "În secvența descriptivă predomină grupurile nominale (substantiv + adjectiv).",
+    "a": true,
+    "e": "Descrierea fixează detaliile concrete prin substantive și adjective."
+   },
+   {
+    "id": "ro4s-m3",
+    "at": "integrarea",
+    "sec": "integrarea",
+    "t": "mcq",
+    "q": "Ce faci după ce ai asamblat părțile compunerii?",
+    "o": [
+     "o citești și o rescrii, armonizând părțile",
+     "o predai imediat",
+     "ștergi dialogul",
+     "schimbi subiectul"
+    ],
+    "a": 0,
+    "e": "Rescrierea corectează legăturile, ortografia și dezacordurile."
+   },
+   {
+    "id": "ro4s-m4",
+    "at": "grila",
+    "sec": "grila",
+    "t": "mcq",
+    "q": "„Pentru că hrana era puțină, animalele au devenit mai mici.” Ce secvență este?",
+    "o": [
+     "explicativă",
+     "dialogată",
+     "descriptivă",
+     "narativă"
+    ],
+    "a": 0,
+    "e": "Explică o cauză („pentru că”): răspunde la „De ce?”."
+   },
+   {
+    "id": "ro4s-1",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "match",
+    "q": "Potrivește secvența cu marca ei.",
+    "pairs": [
+     [
+      "dialogată",
+      "linie de dialog, verb de declarație"
+     ],
+     [
+      "explicativă",
+      "mai întâi, apoi, pentru că"
+     ],
+     [
+      "descriptivă",
+      "substantiv + adjectiv, verbe la imperfect"
+     ]
+    ],
+    "e": "Secvența narativă are narator și acțiuni în ordine."
+   },
+   {
+    "id": "ro4s-2",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "La ce întrebări răspunde secvența explicativă?",
+    "o": [
+     "De ce? Cum?",
+     "Cine vorbește?",
+     "Cum arată?",
+     "Ce a spus?"
+    ],
+    "a": 0,
+    "e": "Precizează cauze, caracteristici, etape."
+   },
+   {
+    "id": "ro4s-3",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "Secvența narativă prezintă întâmplări într-o ordine logică și temporală.",
+    "a": true,
+    "e": "Urmărește o înlănțuire de evenimente cu un deznodământ."
+   },
+   {
+    "id": "ro4s-4",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "„Odaia avea două paturi, o masă și o sobiță de tuci.” Ce secvență este?",
+    "o": [
+     "descriptivă",
+     "narativă",
+     "dialogată",
+     "explicativă"
+    ],
+    "a": 0,
+    "e": "Prezintă detaliile unui loc."
+   },
+   {
+    "id": "ro4s-5",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "Un text literar nu poate conține secvențe explicative.",
+    "a": false,
+    "e": "Secvențele se combină în orice fel, în texte literare și nonliterare."
+   },
+   {
+    "id": "ro4s-6",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Care e un verb de declarație?",
+    "o": [
+     "a șopti",
+     "a alerga",
+     "a dormi",
+     "a construi"
+    ],
+    "a": 0,
+    "e": "Introduce vorbele cuiva: a spune, a întreba, a șopti, a zice."
+   },
+   {
+    "id": "ro4s-7",
+    "at": "final",
+    "sec": "integrarea",
+    "t": "mcq",
+    "q": "Ce element NU e cerut de grila de evaluare a compunerii?",
+    "o": [
+     "o poezie la final",
+     "o secvență descriptivă",
+     "o secvență dialogată",
+     "un titlu incitant"
+    ],
+    "a": 0,
+    "e": "Grila cere structură narativă, descriere, dialog, explicație, legătura părților, titlu, corectitudine."
    }
   ]
  },
@@ -13326,6 +15409,176 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Birjele, sergenții, „lotăriile” și francii arată sfârșitul secolului al XIX-lea."
+   }
+  ]
+ },
+ "textul-oral": {
+  "title": "Strategii de concepere și de înțelegere a textului oral",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/textul-oral.html",
+  "q": [
+   {
+    "id": "ro4i-m1",
+    "at": "repetarea",
+    "sec": "repetarea",
+    "t": "mcq",
+    "q": "„Este interzis să traversezi pe roșu.” → „Traversarea pe roșu este interzisă.” Ce procedeu s-a folosit?",
+    "o": [
+     "transformarea verbului în substantiv",
+     "sinonimia",
+     "schimbarea temei",
+     "repetarea structurii"
+    ],
+    "a": 0,
+    "e": "„a traversa” devine „traversarea”."
+   },
+   {
+    "id": "ro4i-m2",
+    "at": "repetarea",
+    "sec": "repetarea",
+    "t": "tf",
+    "q": "„Echipa a câștigat medalia” → „Medalia a fost câștigată de echipă” este o reformulare prin schimbarea formei verbului.",
+    "a": true,
+    "e": "Conținutul e același; verbul trece de la forma activă la cea pasivă."
+   },
+   {
+    "id": "ro4i-m3",
+    "at": "conectorii",
+    "sec": "conectorii",
+    "t": "mcq",
+    "q": "„Ai citit toate cărțile lui, așa că poți să-mi recomanzi una.” „Așa că” exprimă:",
+    "o": [
+     "concluzia",
+     "concesia",
+     "confirmarea",
+     "dezacordul"
+    ],
+    "a": 0,
+    "e": "Din faptul că ai citit tot rezultă că poți recomanda: concluzie."
+   },
+   {
+    "id": "ro4i-m4",
+    "at": "conectorii",
+    "sec": "conectorii",
+    "t": "mcq",
+    "q": "„Era neatent la chimie. În fine, era atent doar la ce îl interesa.” „În fine” exprimă:",
+    "o": [
+     "rectificarea / clarificarea",
+     "cauza",
+     "adaosul",
+     "confirmarea"
+    ],
+    "a": 0,
+    "e": "Vorbitorul își corectează și precizează afirmația."
+   },
+   {
+    "id": "ro4i-m5",
+    "at": "exersare",
+    "sec": "exersare",
+    "t": "tf",
+    "q": "Conectorii îl ajută și pe ascultător să înțeleagă încotro merge textul.",
+    "a": true,
+    "e": "„Totuși” anunță o surpriză, „deci” o concluzie, „de fapt” o corectare."
+   },
+   {
+    "id": "ro4i-1",
+    "at": "final",
+    "sec": "conectorii",
+    "t": "match",
+    "q": "Potrivește conectorul cu ce exprimă.",
+    "pairs": [
+     [
+      "într-adevăr",
+      "confirmarea"
+     ],
+     [
+      "totuși",
+      "concesia"
+     ],
+     [
+      "în plus",
+      "adaosul"
+     ]
+    ],
+    "e": "Fiecare conector arată o anumită relație între enunțuri."
+   },
+   {
+    "id": "ro4i-2",
+    "at": "final",
+    "sec": "conectorii",
+    "t": "mcq",
+    "q": "Care conector exprimă dezacordul?",
+    "o": [
+     "dimpotrivă",
+     "în plus",
+     "într-adevăr",
+     "așadar"
+    ],
+    "a": 0,
+    "e": "„Dimpotrivă” (și „însă”) arată că vorbitorul nu e de acord."
+   },
+   {
+    "id": "ro4i-3",
+    "at": "final",
+    "sec": "repetarea",
+    "t": "mcq",
+    "q": "„Stăteau într-o casă dărăpănată.” → „Locuința lor era dărăpănată.” Procedeul este:",
+    "o": [
+     "reformulare prin sinonime",
+     "repetare integrală",
+     "conector de cauză",
+     "schimbarea temei"
+    ],
+    "a": 0,
+    "e": "„casă” → „locuință”: sinonime."
+   },
+   {
+    "id": "ro4i-4",
+    "at": "final",
+    "sec": "conectorii",
+    "t": "tf",
+    "q": "„Pentru că” și „de aceea” exprimă cauza.",
+    "a": true,
+    "e": "Așa îi clasifică manualul."
+   },
+   {
+    "id": "ro4i-5",
+    "at": "final",
+    "sec": "repetarea",
+    "t": "mcq",
+    "q": "„Orașul e cunoscut pentru patrimoniul bogat.” → „... pentru bogăția patrimoniului.” Ce s-a transformat?",
+    "o": [
+     "un adjectiv în substantiv",
+     "un verb în substantiv",
+     "un substantiv în verb",
+     "nimic"
+    ],
+    "a": 0,
+    "e": "„bogat” (adjectiv) → „bogăția” (substantiv)."
+   },
+   {
+    "id": "ro4i-6",
+    "at": "final",
+    "sec": "conectorii",
+    "t": "mcq",
+    "q": "„Eu am ales matematica. Sora mea, în schimb, iubește desenul.” „În schimb” exprimă:",
+    "o": [
+     "schimbarea temei",
+     "confirmarea",
+     "concluzia",
+     "cauza"
+    ],
+    "a": 0,
+    "e": "Trece de la vorbitor la sora lui: altă temă."
+   },
+   {
+    "id": "ro4i-7",
+    "at": "final",
+    "sec": "repetarea",
+    "t": "tf",
+    "q": "Reformularea înseamnă să spui altceva decât ai spus înainte.",
+    "a": false,
+    "e": "Reformularea spune același conținut, în altă formă."
    }
   ]
  }

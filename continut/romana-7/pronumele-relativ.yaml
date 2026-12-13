@@ -1,0 +1,122 @@
+slug: pronumele-relativ
+titlu: "Pronumele și adjectivul pronominal relativ"
+eticheta: "Limba română · Unitatea 4 · Lecția 15 din 19"
+intrebare: "„Cine” din „Cine a venit?” și „cine” din „Știu cine a venit” sunt la fel?"
+intro: "Forma e aceeași, rolul nu. În întrebare, „cine” e **interogativ**. În frază, „cine” **leagă două propoziții**: e **pronume relativ**. Înveți formele, funcțiile din propoziția pe care o introduce, acordul în genitiv („a **cărui** părere”) și **adjectivul relativ**."
+durata: cam 35 de minute
+descriere: "Pronumele și adjectivul pronominal relativ pentru clasa a VII-a: rolul de legătură în frază, formele (care, cine, ce, cât, ceea ce; cel ce analizabil; de popular), funcțiile sintactice în propoziția secundară, care cu prepoziția pe, acordul în genitiv (al cărui, a cărei), adjectivul pronominal relativ, deosebirea de pronumele interogativ."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Două blocuri de text legate de o punte">
+  <g fill="#fff"><rect x="30" y="160" width="140" height="80" rx="12"/><rect x="230" y="160" width="140" height="80" rx="12" opacity=".85"/></g>
+  <path d="M170 200 C185 150 215 150 230 200" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+  <g stroke="#1e6b3a" stroke-width="6" stroke-linecap="round"><path d="M55 190 H145 M55 212 H120 M255 190 H345 M255 212 H320"/></g>
+  <g fill="#fff" font-family="Literata,Georgia,serif" font-weight="700" font-size="30" text-anchor="middle"><text x="200" y="130">1/ 2/</text></g>
+  </svg>
+ghiceste:
+  intrebare: "„Femeia ... am văzut-o a intrat în bloc.” Ce pui în spațiul liber?"
+  variante: "a) care · b) pe care · c) ce care"
+  raspuns: |
+    **b) pe care.** Când pronumele relativ **care** are funcția de **complement direct**, primește **obligatoriu** prepoziția **pe**: „Femeia **pe care** am văzut-o...”. Forma fără „pe” este o greșeală frecventă.
+sectiuni:
+- id: rolul
+  titlu: "Rolul și formele pronumelui relativ"
+  toc: Rolul
+  md: |
+    **Pronumele relativ** face **legătura**, în frază, între o **propoziție secundară** și propoziția de care aceasta depinde: „Cel **1/** care te-a chemat **2/** este directorul. **1/**”
+
+    :::cards
+    **Formele** la fel ca interogativele: care, cine, ce, cât, câtă, câți, câte.
+    **Compus** **ceea ce**: „**Ceea ce** ai spus m-a ajutat.”
+    **Cel ce, cei ce** se analizează separat: cel (pronume demonstrativ semiindependent) + ce (relativ, = care).
+    **Popular** relativul invariabil **de**: „omul **de** l-am văzut”.
+    :::
+
+    | | Pronume interogativ | Pronume relativ |
+    |---|---|---|
+    | Unde apare | în enunțuri **interogative** | în **fraze** (enunțuri cu mai multe propoziții) |
+    | Ce face | ține locul răspunsului | **leagă** o propoziție secundară de alta |
+    | Exemplu | **Cine** a venit? | Știu **cine** a venit. |
+
+    [[mini]]
+- id: functii
+  titlu: "Funcțiile din propoziția pe care o introduce"
+  toc: Funcțiile
+  md: |
+    Pronumele relativ are funcție sintactică **în propoziția pe care o introduce**:
+
+    | Funcția | Exemplu |
+    |---|---|
+    | **subiect** (N.) | Întâmplarea **care** m-a speriat n-are o explicație. |
+    | **nume predicativ** (N.) | M-a uimit **ce** a ajuns Dan. |
+    | **complement direct** (Ac.) | Femeia **pe care** am văzut-o a intrat în bloc. |
+    | **complement prepozițional** (Ac.) | Întâmplarea **la care** mă gândesc are o explicație. |
+    | **circumstanțial de loc / timp / mod** | Locul **spre care** mă îndrept; ora **după care** va veni; felul **în care** a procedat |
+    | **circumstanțial de cauză / scop** | motivul **din care** ai acționat; documentarea **pentru care** ai mers la bibliotecă |
+    | **complement indirect** (D.) | Persoana **căreia** îi povestesc m-a înțeles. |
+    | **atribut pronominal genitival** (G.) | Întâmplarea **al cărei** sens nu-l înțeleg se va lămuri. |
+
+    :::box Acordul în genitiv
+    În „Expertul **a cărui** părere ne-a ajutat”: **cărui** se acordă cu substantivul înlocuit (**expertul**, masculin singular), iar articolul **a** se acordă cu substantivul determinat (**părere**, feminin singular). Compară: „Vecina **ale cărei** pisici îmi plăceau.”
+    :::
+
+    [[lab relativ]]
+
+    [[mini]]
+- id: adjectivul
+  titlu: "Adjectivul pronominal relativ"
+  toc: Adjectivul
+  md: |
+    Pronumele relativ devine **adjectiv pronominal relativ** când **determină un substantiv nearticulat**, **înaintea** căruia stă, și se **acordă** cu el. Funcția: **atribut adjectival**.
+
+    :::cards
+    Nu știu **ce** carte să aleg.
+    Întreabă-l **care** drum e mai scurt.
+    Vezi **câți** bani ți-au rămas.
+    :::
+
+    :::box Exemplu rezolvat (ca la evaluarea din manual)
+    „Sunt un popor **care** nu mai este?!”
+    - *care*: **pronume relativ** (leagă „care nu mai este” de „Sunt un popor”), N., **subiect** în propoziția „care nu mai este”. Deși enunțul are semnul întrebării, „care” nu întreabă, ci leagă propoziții!
+    :::
+
+    :::ro O greșeală auzită des
+    Ascultă cu atenție la televizor sau pe stradă: vei auzi des „omul **care** l-am întâlnit” sau „cartea **care** am citit-o”. În limba literară, „care” complement direct cere **pe**: „omul **pe care** l-am întâlnit”, „cartea **pe care** am citit-o”. E una dintre cele mai frecvente greșeli de exprimare din româna vorbită.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Pronumele relativ** leagă o propoziție secundară de propoziția de care depinde."
+- "Forme: care, cine, ce, cât (câtă, câți, câte), compusul **ceea ce**; *cel ce* se analizează separat; popular, **de**."
+- "Funcția lui se stabilește **în propoziția pe care o introduce**: subiect, nume predicativ, complement direct (**pe care**), indirect (**căreia**), prepozițional, circumstanțiale, atribut genitival (**al cărei**)."
+- "În genitiv: *cărui/cărei* se acordă cu substantivul înlocuit; articolul *al/a/ai/ale* cu substantivul determinat."
+- "**Adjectivul relativ** stă înaintea unui substantiv nearticulat și se acordă cu el: Nu știu **ce** carte să aleg (atribut adjectival)."
+- "Interogativul întreabă; relativul **leagă propoziții**."
+greseli:
+- ["„Femeia care am văzut-o”", "Corect: „femeia pe care am văzut-o” (care complement direct cere „pe”)."]
+- ["„Expertul a cărei părere”", "Corect: „expertul a cărui părere”: cărui se acordă cu expertul (masculin)."]
+- ["Dacă există semnul întrebării, „care” e sigur interogativ.", "Verifică dacă leagă propoziții: în „Sunt un popor care nu mai este?!”, „care” e relativ."]
+- ["Pronumele relativ nu are funcție sintactică, doar leagă.", "Are funcție în propoziția pe care o introduce."]
+glosar:
+- [pronume relativ, "pronume care leagă o propoziție secundară de propoziția de care depinde"]
+- [frază, "enunț alcătuit din mai multe propoziții"]
+- [propoziție secundară, "propoziție care depinde de alta"]
+- [adjectiv pronominal relativ, "relativ care stă înaintea unui substantiv nearticulat și se acordă cu el"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea IV, Lecția 15 (Repere, tabelul funcțiilor, acordul în genitiv, adjectivul relativ) și Evaluarea unității (fragmentul din M. Sântimbreanu, citat scurt)."
+- "[Dexonline](https://dexonline.ro/) (DOOM3 și dicționare): formele pronumelui relativ."
+linkuri_subsol:
+- [pronumele-interogativ.html, "Lecția anterioară: Pronumele și adjectivul pronominal interogativ"]
+- [pronumele-negativ.html, "Lecția următoare: Pronumele și adjectivul pronominal negativ"]
+intrebari:
+- {id: "ro4o-m1", at: rolul, sec: rolul, t: mcq, q: "Rolul pronumelui relativ este:", o: ["să lege o propoziție secundară de propoziția de care depinde", "să pună o întrebare", "să arate respectul", "să arate apropierea"], a: 0, e: "De aceea apare în fraze, nu în propoziții simple."}
+- {id: "ro4o-m2", at: rolul, sec: rolul, t: mcq, q: "În care enunț „cine” este pronume relativ?", o: ["Știu cine a câștigat.", "Cine a câștigat?", "Cine e acolo?", "Pe cine aștepți?"], a: 0, e: "Leagă „cine a câștigat” de „Știu”."}
+- {id: "ro4o-m3", at: functii, sec: functii, t: mcq, q: "„Persoana căreia îi povestesc m-a înțeles.” Funcția lui „căreia”:", o: ["complement indirect", "subiect", "complement direct", "atribut"], a: 0, e: "D.: îi povestesc cui? căreia."}
+- {id: "ro4o-m4", at: functii, sec: functii, t: mcq, q: "Completează corect: „Expertul ... părere ne-a ajutat este arhitect.”", o: ["a cărui", "a cărei", "al cărui", "a căror"], a: 0, e: "„cărui” se acordă cu „expertul” (masc. sg.); „a” cu „părere” (fem. sg.)."}
+- {id: "ro4o-m5", at: adjectivul, sec: adjectivul, t: mcq, q: "„Nu știu ce carte să aleg.” Ce este „ce”?", o: ["adjectiv pronominal relativ", "pronume interogativ", "pronume relativ", "pronume nehotărât"], a: 0, e: "Stă înaintea substantivului nearticulat „carte”: adjectiv relativ, atribut adjectival."}
+- {id: "ro4o-1", at: final, sec: functii, t: tf, q: "Când „care” are funcția de complement direct, primește obligatoriu prepoziția „pe”.", a: true, e: "Femeia pe care am văzut-o (nu „care am văzut-o”)."}
+- {id: "ro4o-2", at: final, sec: functii, t: match, q: "Potrivește pronumele relativ cu funcția lui.", pairs: [["Întâmplarea care m-a speriat", "subiect"], ["Femeia pe care am văzut-o", "complement direct"], ["Locul spre care mă îndrept", "circumstanțial de loc"]], e: "Funcția se stabilește în propoziția introdusă de relativ."}
+- {id: "ro4o-3", at: final, sec: rolul, t: mcq, q: "Care este pronumele relativ compus?", o: ["ceea ce", "cel ce", "orice", "fiecare"], a: 0, e: "„Cel ce” se analizează separat (demonstrativ + relativ); „orice”, „fiecare” sunt nehotărâte."}
+- {id: "ro4o-4", at: final, sec: adjectivul, t: tf, q: "În „Sunt un popor care nu mai este?!”, „care” este pronume interogativ, pentru că enunțul are semnul întrebării.", a: false, e: "„Care” leagă propoziția „care nu mai este” de „Sunt un popor”: e relativ, subiect."}
+- {id: "ro4o-5", at: final, sec: functii, t: mcq, q: "„Întâmplarea al cărei sens nu-l înțeleg se va lămuri.” Funcția lui „al cărei”:", o: ["atribut pronominal genitival", "complement direct", "subiect", "complement indirect"], a: 0, e: "Sensul cui? al cărei (al întâmplării): genitiv."}
+- {id: "ro4o-6", at: final, sec: rolul, t: mcq, q: "Ce formă de pronume relativ aparține limbii populare?", o: ["de", "care", "ceea ce", "cât"], a: 0, e: "„omul de l-am văzut” = omul pe care l-am văzut."}
+- {id: "ro4o-7", at: final, sec: functii, t: mcq, q: "„Felul în care a procedat m-a surprins.” Funcția lui „în care”:", o: ["circumstanțial de mod", "circumstanțial de loc", "complement direct", "subiect"], a: 0, e: "A procedat cum? în care (în acel fel): mod."}

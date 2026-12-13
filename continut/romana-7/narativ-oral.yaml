@@ -1,0 +1,93 @@
+slug: narativ-oral
+titlu: "Structura textului narativ oral"
+eticheta: "Limba română · Unitatea 4 · Lecția 8 din 19"
+intrebare: "De ce unele povești spuse în pauză țin toată clasa cu sufletul la gură, iar altele nu?"
+intro: "Povestim zilnic: ce ni s-a întâmplat la școală, în excursie, pe stradă. O **povestire orală** bună are patru părți: **împrejurările**, **desfășurarea**, **deznodământul** și **evaluarea**. Le recunoști și le exersezi."
+durata: cam 20 de minute
+descriere: "Structura textului narativ oral pentru clasa a VII-a: prezentarea împrejurărilor (cine, când, unde), desfășurarea întâmplărilor, deznodământul, evaluarea; formule de încheiere; criterii pentru o narațiune orală reușită."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Doi copii care vorbesc, cu un balon de dialog plin de puncte">
+  <g fill="#fff"><circle cx="110" cy="210" r="30"/><path d="M70 330 V280 a40 40 0 0 1 80 0 V330Z"/><circle cx="290" cy="220" r="28" opacity=".85"/><path d="M252 330 V285 a38 38 0 0 1 76 0 V330Z" opacity=".85"/></g>
+  <path d="M90 70 H320 a20 20 0 0 1 20 20 V140 a20 20 0 0 1 -20 20 H170 L130 190 L140 160 H90 a20 20 0 0 1 -20 -20 V90 a20 20 0 0 1 20 -20Z" fill="#fff"/>
+  <g fill="#1e6b3a"><circle cx="150" cy="115" r="9"/><circle cx="205" cy="115" r="9"/><circle cx="260" cy="115" r="9"/></g>
+  </svg>
+ghiceste:
+  intrebare: "Prietenul tău îți povestește: „A fost tare ciudat. Și apoi a căzut. Gata.” Ce lipsește cel mai mult din povestirea lui?"
+  variante: "a) Nimic, e perfectă · b) Împrejurările: cine, când, unde, despre ce e vorba · c) O poezie la final"
+  raspuns: |
+    **b)** Fără **împrejurări** nu știi cine a căzut, unde și când. O povestire orală bună începe prin a răspunde la întrebările **Cine? Când? Unde? La ce se referă?**, apoi spune ce s-a întâmplat, cum s-a terminat și ce înseamnă întâmplarea pentru povestitor.
+sectiuni:
+- id: parti
+  titlu: "Cele patru părți ale povestirii orale"
+  toc: Părțile
+  md: |
+    **Narațiunea orală** este una dintre cele mai frecvente forme de comunicare. Oricât de diferite ar fi poveștile, părțile de bază rămân aceleași:
+
+    | Partea | La ce întrebare răspunde |
+    |---|---|
+    | **Prezentarea împrejurărilor** | Cine? Când? Unde? La ce se referă? |
+    | **Desfășurarea întâmplărilor** | Ce s-a întâmplat? |
+    | **Deznodământul** | Cum s-a terminat? |
+    | **Evaluarea** | Ce semnificație are întâmplarea? (atitudinea povestitorului, spusă direct sau doar sugerată) |
+
+    Povestirile orale pornesc de obicei din **experiența personală**. Le spunem nu doar ca să înșirăm fapte, ci ca să **dăm un sens** celor trăite. La final, povestitorul revine adesea în prezent cu o formulă: „**Cam așa a fost.**”, „**Atât.**”, „**Asta e tot.**”.
+
+    [[lab povestea]]
+
+    [[mini]]
+- id: criterii
+  titlu: "Cum povestești bine"
+  toc: Criterii
+  md: |
+    Manualul îți dă criteriile după care un coleg îți poate evalua povestirea:
+
+    :::chain
+    - Dai **detalii** despre persoane, loc și timp.
+    - Prezinți o **succesiune de acțiuni** care ajunge la un **deznodământ**.
+    - Folosești **persoana I** (ți s-a întâmplat ție) sau **persoana a III-a** (i s-a întâmplat altcuiva) și **subliniezi semnificația**.
+    - Vorbești **expresiv**, ca să păstrezi **interesul** ascultătorului (tonul, pauzele, mimica, gesturile).
+    :::
+
+    :::box Exemplu rezolvat: povestire la persoana I
+    *Împrejurări*: „Anul trecut, în tabăra de la Sinaia, am plecat cu trei colegi spre cascadă.” *Desfășurare*: „Pe drum ne-a prins o ploaie torențială, ne-am adăpostit sub o stâncă și am pierdut poteca.” *Deznodământ*: „Ne-a găsit un pădurar, care ne-a dus înapoi.” *Evaluare*: „De atunci, nu mai plec la munte fără să verific prognoza. Cam așa a fost.”
+    :::
+
+    :::ro Povestitorii de la noi
+    Ion Creangă își începe *Amintirile din copilărie* chiar ca o povestire orală, la persoana I, despre locurile copilăriei. Multe povești populare românești au formule fixe de început și de sfârșit („A fost odată ca niciodată...”, „Și-am încălecat pe-o șa și v-am spus povestea așa”), care marchează intrarea în poveste și întoarcerea în prezent.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Textul narativ oral** are patru părți: **prezentarea împrejurărilor**, **desfășurarea întâmplărilor**, **deznodământul**, **evaluarea**."
+- "Împrejurările răspund la: Cine? Când? Unde? La ce se referă?"
+- "**Evaluarea** arată atitudinea povestitorului și sensul întâmplării, spuse direct sau sugerate."
+- "Formule de încheiere: „Cam așa a fost.”, „Atât.”, „Asta e tot.”"
+- "Se poate povesti la **persoana I** sau la **persoana a III-a**."
+- "O povestire reușită: detalii, acțiuni care duc la deznodământ, semnificație, expresivitate."
+greseli:
+- ["Evaluarea înseamnă nota dată de profesor.", "În povestirea orală, evaluarea e partea în care povestitorul spune ce înseamnă întâmplarea pentru el."]
+- ["O povestire orală se spune doar la persoana I.", "Se poate povesti și la persoana a III-a, despre întâmplarea altcuiva."]
+- ["Începi direct cu acțiunea, fără să spui cine și unde.", "Întâi prezinți împrejurările, ca ascultătorul să înțeleagă."]
+glosar:
+- [narațiune orală, "povestire spusă cu voce tare, de obicei despre o experiență personală"]
+- [împrejurări, "cine, când, unde și despre ce e vorba"]
+- [evaluare, "partea în care povestitorul arată sensul întâmplării"]
+- [expresivitate, "felul viu, captivant în care vorbești"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea IV, Lecția 8 (Repere despre textul narativ oral, criteriile de evaluare)."
+- "Ion Creangă, *Amintiri din copilărie*; formulele poveștilor populare (domeniul public)."
+- "Exemplele de povestiri din pagină sunt inventate pentru exercițiu."
+linkuri_subsol:
+- [baba-dochia.html, "Lecția anterioară: Baba-Dochia și mărțișorul"]
+- [textul-oral.html, "Lecția următoare: Strategii de concepere a textului oral"]
+intrebari:
+- {id: "ro4h-m1", at: parti, sec: parti, t: mcq, q: "La ce întrebare răspunde deznodământul povestirii orale?", o: ["Cum s-a terminat?", "Cine?", "Unde?", "Ce semnificație are?"], a: 0, e: "Cine, unde, când țin de împrejurări; semnificația ține de evaluare."}
+- {id: "ro4h-m2", at: parti, sec: parti, t: tf, q: "„Cam așa a fost.” este o formulă prin care povestitorul revine în prezent și încheie.", a: true, e: "Formule ca „Atât.”, „Asta e tot.” închid povestirea."}
+- {id: "ro4h-m3", at: criterii, sec: criterii, t: mcq, q: "Care NU e un criteriu pentru o povestire orală reușită?", o: ["să vorbești cât mai repede, fără pauze", "detalii despre loc și timp", "acțiuni care duc la un deznodământ", "expresivitate"], a: 0, e: "Pauzele și tonul ajută ascultătorul; viteza mare îl încurcă."}
+- {id: "ro4h-1", at: final, sec: parti, t: match, q: "Potrivește partea povestirii cu întrebarea ei.", pairs: [["împrejurările", "Cine? Când? Unde?"], ["desfășurarea", "Ce s-a întâmplat?"], ["evaluarea", "Ce semnificație are?"]], e: "Deznodământul răspunde la „Cum s-a terminat?”."}
+- {id: "ro4h-2", at: final, sec: parti, t: mcq, q: "„De atunci nu mai plec la munte fără să verific vremea.” Ce parte a povestirii este?", o: ["evaluarea", "împrejurările", "desfășurarea", "titlul"], a: 0, e: "Arată ce a învățat povestitorul: sensul întâmplării."}
+- {id: "ro4h-3", at: final, sec: parti, t: tf, q: "Povestirile orale sunt spuse, de obicei, ca să dea un sens întâmplărilor trăite, nu doar ca să înșire fapte.", a: true, e: "Așa spune manualul: sunt bazate pe experiența personală."}
+- {id: "ro4h-4", at: final, sec: criterii, t: tf, q: "O povestire orală poate fi spusă și la persoana a III-a.", a: true, e: "Când povestești ce i s-a întâmplat altcuiva."}
+- {id: "ro4h-5", at: final, sec: parti, t: mcq, q: "„Ieri, după ore, eram cu Mihai în parcul de lângă școală.” Ce parte a povestirii este?", o: ["prezentarea împrejurărilor", "deznodământul", "evaluarea", "o formulă de încheiere"], a: 0, e: "Spune când (ieri, după ore), cine (eu și Mihai), unde (în parc)."}
+- {id: "ro4h-6", at: final, sec: parti, t: mcq, q: "Câte părți de bază are textul narativ oral, după manual?", o: ["patru", "două", "cinci", "șapte"], a: 0, e: "Împrejurările, desfășurarea, deznodământul, evaluarea."}
+- {id: "ro4h-7", at: final, sec: criterii, t: tf, q: "Mimica, gesturile și tonul vocii nu contează într-o povestire orală.", a: false, e: "Fac povestirea expresivă și păstrează interesul ascultătorului."}

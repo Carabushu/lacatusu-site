@@ -1,0 +1,111 @@
+slug: pronumele-interogativ
+titlu: "Pronumele și adjectivul pronominal interogativ"
+eticheta: "Limba română · Unitatea 4 · Lecția 14 din 19"
+intrebare: "Cum afli funcția unui cuvânt care doar întreabă?"
+intro: "**Pronumele interogativ** (cine, ce, care, cât) ține locul **răspunsului** pe care îl aștepți. De aceea are **aceeași funcție** ca acel răspuns. Înveți formele, funcțiile sintactice și cum devine **adjectiv** („**ce** premiu?”)."
+durata: cam 30 de minute
+descriere: "Pronumele și adjectivul pronominal interogativ pentru clasa a VII-a: formele (care, cine, ce, cât, câtă, câți, câte), locul în enunțul interogativ, regula funcției sintactice (aceeași ca a cuvântului din răspuns), tabelul funcțiilor pe cazuri, adjectivul interogativ (atribut adjectival)."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un semn de întrebare mare și un balon de răspuns">
+  <path d="M120 120 a60 60 0 1 1 60 60 v40" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round"/><circle cx="180" cy="270" r="13" fill="#fff"/>
+  <path d="M250 230 H360 a14 14 0 0 1 14 14 V300 a14 14 0 0 1 -14 14 H290 L265 336 L270 314 H250 a14 14 0 0 1 -14 -14 V244 a14 14 0 0 1 14 -14Z" fill="#fff" opacity=".85"/>
+  <path d="M265 262 H345 M265 284 H320" stroke="#1e6b3a" stroke-width="6" stroke-linecap="round"/>
+  </svg>
+ghiceste:
+  intrebare: "„Cui i-ai dat fructele?” Ce funcție are „cui”?"
+  variante: "a) Subiect · b) Complement indirect · c) Atribut"
+  raspuns: |
+    **b)** Răspunsul ar fi „I-am dat fructele **bunicii**”, iar „bunicii” e complement indirect (D.). **Pronumele interogativ are funcția cuvântului care vine ca răspuns**, deci „cui” e tot **complement indirect**.
+sectiuni:
+- id: forme
+  titlu: "Formele și locul pronumelui interogativ"
+  toc: Formele
+  md: |
+    **Pronumele interogativ** ține locul **substantivului așteptat ca răspuns** la o întrebare.
+
+    :::cards
+    **Formele** care, cine, ce, cât, câtă, câți, câte (G.-D.: cărui, cărei, căror, cui, câtor).
+    **Unde apare** numai în **enunțuri interogative**, de obicei **la început**: „**Cine** vorbește?”
+    **Regula de aur** funcția lui = funcția cuvântului din **răspuns**: *Cine vorbește?* → *Vorbește **Ana**.* (subiect) → „cine” e **subiect**.
+    :::
+
+    [[mini]]
+- id: functii
+  titlu: "Funcțiile sintactice"
+  toc: Funcțiile
+  md: |
+    | Caz | Funcția | Exemplu |
+    |---|---|---|
+    | N. | **subiect** | **Cine** a venit? |
+    | N. | **nume predicativ** | **Cine** au fost invitații? |
+    | Ac. | **complement direct** | **Pe cine** ai remarcat? |
+    | Ac. | **complement prepozițional** | **Despre ce** ați vorbit? |
+    | Ac. | **nume predicativ** | **Din ce** era costumul? |
+    | Ac. | **circumstanțial de loc** | **Spre ce** ai mers? |
+    | Ac. | **circumstanțial de timp** | **După cine** ai sosit? |
+    | Ac. | **circumstanțial de mod** | **Precum cine** s-a purtat? |
+    | D. | **complement indirect** | **Cui** i-ai dat fructele? |
+    | G. | **atribut pronominal genitival** | **Al cui** costum ți-a plăcut? |
+
+    [[lab functii]]
+
+    [[mini]]
+- id: adjectivul
+  titlu: "Adjectivul pronominal interogativ"
+  toc: Adjectivul
+  md: |
+    Când **determină un substantiv** și se **acordă** cu el în gen, număr și caz, pronumele interogativ devine **adjectiv pronominal interogativ**. Funcția lui: **atribut adjectival**.
+
+    :::cards
+    **Ce** premiu ai câștigat?
+    **Care** bilet e al tău?
+    **Câte** lulele de ghips a luat Tic?
+    **Cărui** coleg i-ai spus?
+    :::
+
+    :::box Exemplu rezolvat
+    „**Ce** număr a ieșit la roata norocului și **cine** l-a avut?”
+    - *ce*: **adjectiv pronominal interogativ**, însoțește „număr” (neutru, singular, N.), **atribut adjectival**;
+    - *cine*: **pronume interogativ**, N., **subiect** (răspuns: „l-a avut **Tic**”).
+    :::
+
+    **Atenție la punctuație**: enunțul cu pronume interogativ se încheie cu **semnul întrebării**. Dacă „cine”, „ce”, „care” apar într-o frază fără semnul întrebării („Știu **cine** a venit.”), probabil sunt **pronume relative** (lecția următoare)!
+
+    :::ro Întrebările de la „Ziua Limbii Române”
+    Pe **31 august** se sărbătorește **Ziua Limbii Române**, stabilită prin lege în 2013. În multe școli, elevii primesc atunci concursuri de tipul „**Cine** a scris...?”, „**Ce** înseamnă...?”: exact pronumele interogative din lecția asta.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Pronumele interogativ** (care, cine, ce, cât, câtă, câți, câte) ține locul substantivului așteptat ca răspuns."
+- "Apare numai în **enunțuri interogative**, de obicei la început."
+- "**Funcția** lui = funcția cuvântului din răspuns: subiect, nume predicativ, complement direct, indirect, prepozițional, circumstanțial, atribut genitival."
+- "**Adjectivul interogativ** însoțește un substantiv și se acordă cu el: **ce** premiu, **care** bilet; funcția: **atribut adjectival**."
+- "Fără semnul întrebării, „cine, ce, care” sunt de obicei **relative**."
+greseli:
+- ["„Cine” e mereu subiect.", "Funcția depinde de răspuns: „Pe cine ai văzut?” → complement direct."]
+- ["„Ce” din „Ce premiu ai luat?” e pronume.", "E adjectiv interogativ: însoțește substantivul „premiu”; atribut adjectival."]
+- ["Pronumele interogativ poate apărea în orice enunț.", "Apare numai în enunțuri interogative."]
+glosar:
+- [pronume interogativ, "pronume care ține locul răspunsului la o întrebare"]
+- [enunț interogativ, "enunț care întreabă, încheiat cu semnul întrebării"]
+- [adjectiv pronominal interogativ, "interogativ care însoțește un substantiv (ce carte?)"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea IV, Lecția 14 (Repere și tabelul funcțiilor sintactice)."
+- "[Legea nr. 53/2013 pentru instituirea Zilei Limbii Române](https://www.avocatnet.ro/articol_32575/Legea-nr-53-2013-instituirea-Zilei-Limbii-Romane.html) (avocatnet.ro): 31 august."
+linkuri_subsol:
+- [pronumele-nehotarat.html, "Lecția anterioară: Pronumele și adjectivul pronominal nehotărât"]
+- [pronumele-relativ.html, "Lecția următoare: Pronumele și adjectivul pronominal relativ"]
+intrebari:
+- {id: "ro4n-m1", at: forme, sec: forme, t: tf, q: "Pronumele interogativ apare numai în enunțuri interogative.", a: true, e: "Ține locul răspunsului la o întrebare; se încheie cu semnul întrebării."}
+- {id: "ro4n-m2", at: forme, sec: forme, t: mcq, q: "Cum afli funcția sintactică a pronumelui interogativ?", o: ["e aceeași cu a cuvântului din răspuns", "e mereu subiect", "e mereu complement direct", "nu are funcție"], a: 0, e: "Formulezi răspunsul și analizezi cuvântul care înlocuiește pronumele."}
+- {id: "ro4n-m3", at: functii, sec: functii, t: mcq, q: "„Pe cine ai remarcat?” Funcția lui „pe cine”:", o: ["complement direct", "subiect", "complement indirect", "atribut"], a: 0, e: "Răspuns: „Am remarcat-o pe Ana” → complement direct."}
+- {id: "ro4n-m4", at: functii, sec: functii, t: mcq, q: "„Al cui costum ți-a plăcut?” Funcția lui „al cui”:", o: ["atribut pronominal genitival", "subiect", "complement direct", "nume predicativ"], a: 0, e: "Răspuns: „Costumul Mariei” → atribut genitival."}
+- {id: "ro4n-m5", at: adjectivul, sec: adjectivul, t: mcq, q: "„Care bilet e al tău?” Ce este „care”?", o: ["adjectiv pronominal interogativ", "pronume interogativ", "pronume relativ", "conjuncție"], a: 0, e: "Însoțește substantivul „bilet”: atribut adjectival."}
+- {id: "ro4n-1", at: final, sec: functii, t: match, q: "Potrivește întrebarea cu funcția pronumelui interogativ.", pairs: [["Cine a câștigat?", "subiect"], ["Cui i-ai spus?", "complement indirect"], ["Despre ce vorbiți?", "complement prepozițional"]], e: "Funcția e a cuvântului din răspuns."}
+- {id: "ro4n-2", at: final, sec: forme, t: mcq, q: "Care NU este pronume interogativ?", o: ["nimeni", "cine", "ce", "câți"], a: 0, e: "„Nimeni” e pronume negativ."}
+- {id: "ro4n-3", at: final, sec: functii, t: mcq, q: "„Spre ce ai mers?” Funcția lui „spre ce”:", o: ["circumstanțial de loc", "complement direct", "subiect", "atribut"], a: 0, e: "Răspuns: „spre poartă” → circumstanțial de loc."}
+- {id: "ro4n-4", at: final, sec: adjectivul, t: tf, q: "În „Câți bani ai cheltuit?”, „câți” este adjectiv pronominal interogativ.", a: true, e: "Se acordă cu „bani” (masculin, plural): atribut adjectival."}
+- {id: "ro4n-5", at: final, sec: adjectivul, t: tf, q: "În „Știu cine a venit.”, „cine” este pronume interogativ.", a: false, e: "Enunțul nu e interogativ: „cine” leagă propozițiile, e pronume relativ."}
+- {id: "ro4n-6", at: final, sec: functii, t: mcq, q: "„Cine au fost invitații?” Funcția lui „cine”:", o: ["nume predicativ", "subiect", "complement direct", "complement indirect"], a: 0, e: "Stă pe lângă verbul copulativ „au fost”: nume predicativ (subiectul e „invitații”)."}
+- {id: "ro4n-7", at: final, sec: functii, t: mcq, q: "„Cui” este forma de:", o: ["dativ (și genitiv) a lui „cine”", "nominativ a lui „care”", "vocativ a lui „ce”", "acuzativ a lui „cât”"], a: 0, e: "Cine → G.-D. cui."}

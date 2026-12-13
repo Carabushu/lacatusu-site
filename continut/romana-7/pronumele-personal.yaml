@@ -1,0 +1,146 @@
+slug: pronumele-personal
+titlu: "Pronumele personal. Pronumele de politețe. Pronumele reflexiv"
+eticheta: "Limba română · Unitatea 4 · Lecția 10 din 19"
+intrebare: "În „mă întreb” și „mă întreabă”, „mă” e același cuvânt?"
+intro: "Ca formă, da. Ca fel de pronume, nu: în primul caz e **reflexiv**, în al doilea **personal**. Recapitulezi **pronumele personal**, înveți **pronumele de politețe** (cu **locuțiunile** lui) și **pronumele reflexiv**, cu persoana, numărul, cazul și funcția sintactică."
+durata: cam 40 de minute
+descriere: "Pronumele personal, pronumele personal de politețe și pronumele reflexiv pentru clasa a VII-a: persoană, număr, gen, caz, forme accentuate și neaccentuate (clitice), dublarea complementelor, valoare neutră, locuțiuni pronominale de politețe, DOOM3, forme reflexive proprii, cum deosebești pronumele reflexiv de cel personal."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei siluete: eu, tu, el, și o oglindă">
+  <g fill="#fff"><circle cx="90" cy="150" r="30"/><path d="M50 280 V220 a40 40 0 0 1 80 0 V280Z"/><circle cx="200" cy="150" r="30" opacity=".85"/><path d="M160 280 V220 a40 40 0 0 1 80 0 V280Z" opacity=".85"/></g>
+  <rect x="270" y="100" width="90" height="190" rx="45" fill="none" stroke="#fff" stroke-width="8"/>
+  <g fill="#fff" opacity=".6"><circle cx="315" cy="160" r="22"/><path d="M285 270 V225 a30 30 0 0 1 60 0 V270Z"/></g>
+  <path d="M30 320 H370" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  </svg>
+ghiceste:
+  intrebare: "În „Îți confecționez un mărțișor” și „Îți confecționezi un mărțișor”, ce fel de pronume este „îți”?"
+  variante: "a) Personal în ambele · b) Personal în primul, reflexiv în al doilea · c) Reflexiv în ambele"
+  raspuns: |
+    **b)** În „(eu) **îți** confecționez” persoana pronumelui (a II-a) diferă de a verbului (I): pronume **personal**. În „(tu) **îți** confecționezi” pronumele și verbul au aceeași persoană și același număr (a II-a, singular): pronume **reflexiv**, adică pentru tine însuți.
+sectiuni:
+- id: personal
+  titlu: "Pronumele personal"
+  toc: Personal
+  md: |
+    **Pronumele** este partea de vorbire flexibilă care **ține locul unui substantiv**. **Pronumele personal** desemnează persoanele care participă la comunicare: cel care vorbește (I), cel cu care se vorbește (a II-a), cel despre care se vorbește (a III-a).
+
+    | Categoria | Ce trebuie să știi |
+    |---|---|
+    | **Persoana** | I, a II-a, a III-a |
+    | **Numărul** | singular și plural |
+    | **Genul** | doar la persoana a III-a: el, ea, ei, ele |
+    | **Cazul** | ca la substantiv; **G.** doar la persoana a III-a (lui, ei, lor); **V.** doar la persoana a II-a (tu!, voi!) |
+    | **Forme** | la **D.** și **Ac.** are forme **accentuate** (mie, pe mine) și **neaccentuate** (clitice: îmi, mi-, mă, m-) |
+
+    **Funcțiile sintactice** sunt, în general, ca ale substantivului: subiect, nume predicativ, complement direct, indirect, prepozițional, circumstanțiale, atribut. În unele expresii, pronumele **nu are funcție sintactică** (valoare neutră): *a nimerit-o*, *ce să-i faci*.
+
+    :::box Cliticele dublează complementul
+    Formele neaccentuate pot **dubla** un complement direct sau indirect:
+    - îl **anticipează**: „**L**-am văzut **pe Alex**.”, „**I**-am dat **Alexandrei**.”
+    - îl **reiau**: „**Pe Mihai** **l**-am văzut ieri.”, „**Alexandrei** **i**-am dat DVD-ul.”
+    Cliticul și cuvântul dublat au împreună **o singură funcție** (complement direct, respectiv indirect).
+    :::
+
+    **Atenție la scriere**: *i-a* (pronume + verb: „**i-a** plăcut”) ≠ *ia* (verbul a lua: „**ia** o carte”); *l-am*, *a-l*, *mi-aș* se scriu cu cratimă.
+
+    [[mini]]
+- id: politete
+  titlu: "Pronumele de politețe"
+  toc: Politețe
+  md: |
+    **Pronumele personal de politețe** arată **respectul** față de o persoană.
+
+    | Persoana | Forme |
+    |---|---|
+    | **a II-a** | dumneata, mata (familiar), **dumneavoastră**, domnia-ta, domnia-voastră |
+    | **a III-a** | **dumnealui**, **dumneaei**, **dumnealor**, dânsul, dânsa, dânșii, dânsele, domnia-sa |
+
+    Are **persoana** a II-a sau a III-a, **număr**, **gen** (doar la a III-a), **caz** ca substantivul și aceleași **funcții sintactice**.
+
+    :::cards
+    **Locuțiunile pronominale de politețe** formule reverențioase scrise cu **majusculă la ambii termeni**: Excelența Voastră, Majestatea Sa, Sfinția Voastră, Sanctitatea Sa.
+    **După DOOM3** *domnia-sa* (pronume de politețe) se scrie cu literă mică; *Domnia Sa* (locuțiune) se scrie cu majuscule.
+    :::
+
+    [[mini]]
+- id: reflexiv
+  titlu: "Pronumele reflexiv"
+  toc: Reflexiv
+  md: |
+    **Pronumele reflexiv** arată că **subiectul** și **complementul** sunt **aceeași persoană**: „Mihai **se** spală” (îl spală pe Mihai însuși).
+
+    Are **forme proprii** doar la **persoana a III-a**, în **Ac.** și **D.**:
+
+    | Caz | Accentuat | Neaccentuat |
+    |---|---|---|
+    | **Ac.** | (pe) **sine** | **se**, **s-** |
+    | **D.** | **sie**, **sieși** | **își**, **și-** |
+
+    La persoanele **I** și **a II-a** împrumută formele pronumelui personal: *mă, te, ne, vă, îmi, îți, ne, vă*...
+
+    :::box Cum deosebești reflexivul de personal
+    Compară persoana și numărul pronumelui cu ale **verbului**:
+    - „(eu) **Mă** întreb.” → pronume pers. I, verb pers. I: **reflexiv**.
+    - „(el) **Mă** întreabă.” → pronume pers. I, verb pers. a III-a: **personal**.
+    :::
+
+    [[lab pronume]]
+
+    [[mini]]
+- id: analiza
+  titlu: "Exemplu de analiză"
+  toc: Analiza
+  md: |
+    :::box Exemplu rezolvat
+    *Enunțul*: „Le-am dat **dumnealor** mărțișoarele, iar **ei** **și**-au pus câte unul în piept.”
+
+    - **le** (anticipează pe „dumnealor”) + **dumnealor**: pronume personal de politețe, pers. a III-a, plural, D., **complement indirect** (cui am dat?);
+    - **ei**: pronume personal, pers. a III-a, plural, masculin, N., **subiect**;
+    - **și-**: pronume reflexiv, pers. a III-a, plural, D., formă neaccentuată (aceeași persoană ca verbul „au pus”).
+    :::
+
+    :::ro Politețea în română
+    Româna are mai multe trepte de politețe decât multe limbi: *tu* (familiar), *dumneata* (politețe redusă, mai rar azi) și *dumneavoastră* (politețe deplină). În limba vorbită, „**dânsul**” e simțit ca mai respectuos decât „el”. Iar *dumneavoastră* vine, istoric, din „domnia voastră”, adică o formulă de adresare către un domn.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Pronumele personal**: persoana I, a II-a, a III-a; număr; gen doar la a III-a; G. doar la a III-a, V. doar la a II-a; la D. și Ac. are forme accentuate și **neaccentuate (clitice)**."
+- "Cliticele pot **dubla** complementul direct și indirect, anticipându-l sau reluându-l: „L-am văzut pe Alex.”"
+- "În expresii ca *a nimerit-o*, pronumele **nu are funcție sintactică** (valoare neutră)."
+- "**Pronumele de politețe**: dumneata, dumneavoastră, dumnealui, dumneaei, dumnealor (pers. a II-a și a III-a). **Locuțiunile** de politețe se scriu cu majuscule: Majestatea Sa."
+- "**Pronumele reflexiv**: forme proprii doar la pers. a III-a, Ac. (sine, se) și D. (sie, sieși, își); la pers. I–II împrumută formele personale."
+- "Reflexivul are **aceeași persoană și același număr cu verbul**: *mă întreb* (reflexiv) / *mă întreabă* (personal)."
+greseli:
+- ["„Mă” e mereu pronume reflexiv.", "E reflexiv doar dacă verbul e tot la persoana I singular (mă întreb); în „mă întreabă” e personal."]
+- ["„Ia plăcut” se scrie legat.", "Se scrie „i-a plăcut” (pronume + verb); „ia” e verbul a lua."]
+- ["Locuțiunile de politețe se scriu cu literă mică: excelența voastră.", "Se scriu cu majuscule la ambii termeni: Excelența Voastră."]
+- ["Pronumele personal are gen la toate persoanele.", "Are gen doar la persoana a III-a."]
+- ["„Pe Mihai l-am văzut”: „pe Mihai” și „l-” sunt două complemente directe.", "Cliticul dublează complementul: împreună au o singură funcție, complement direct."]
+glosar:
+- [pronume, "parte de vorbire flexibilă care ține locul unui substantiv"]
+- [clitic, "formă neaccentuată a pronumelui (îmi, mă, îl, i-, se, își)"]
+- [dublarea complementului, "reluarea sau anticiparea unui complement direct sau indirect printr-un clitic"]
+- [locuțiune pronominală, "grup de cuvinte care se comportă ca un pronume (Majestatea Sa)"]
+- [pronume reflexiv, "pronume care arată că subiectul și complementul sunt aceeași persoană"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea IV, Lecția 10 (Repere: pronumele personal, de politețe, reflexiv; tabelele cu forme; exercițiile)."
+- "[DOOM3 pe dexonline](https://dexonline.ro/): scrierea formelor de politețe (domnia-sa, Domnia Sa) și a formelor cu cratimă."
+- "Exemplele de enunțuri sunt create pentru exercițiu, după modelul celor din manual."
+linkuri_subsol:
+- [textul-oral.html, "Lecția anterioară: Strategii de concepere a textului oral"]
+- [pronumele-posesiv.html, "Lecția următoare: Pronumele și adjectivul pronominal posesiv"]
+intrebari:
+- {id: "ro4j-m1", at: personal, sec: personal, t: mcq, q: "La ce persoană are pronumele personal forme de gen?", o: ["doar la persoana a III-a", "la toate persoanele", "doar la persoana I", "la niciuna"], a: 0, e: "El, ea, ei, ele: genul apare doar la persoana a III-a."}
+- {id: "ro4j-m2", at: personal, sec: personal, t: tf, q: "În „Pe Mihai l-am văzut ieri”, „l-” reia complementul direct „pe Mihai”.", a: true, e: "Cliticul dublează complementul direct, reluându-l."}
+- {id: "ro4j-m3", at: politete, sec: politete, t: mcq, q: "Care este o locuțiune pronominală de politețe, scrisă corect?", o: ["Majestatea Sa", "majestatea sa", "Majestatea sa", "majestatea Sa"], a: 0, e: "Locuțiunile de politețe se scriu cu majusculă la ambii termeni."}
+- {id: "ro4j-m4", at: politete, sec: politete, t: mcq, q: "„Dumneaei știe deja.” Ce persoană are pronumele de politețe?", o: ["a III-a", "a II-a", "I", "nu are persoană"], a: 0, e: "Dumneaei = ea, cu respect: persoana a III-a, singular, feminin."}
+- {id: "ro4j-m5", at: reflexiv, sec: reflexiv, t: mcq, q: "În care enunț „te” este pronume reflexiv?", o: ["Te pregătești de concurs.", "Te ajut eu.", "Te-a sunat Ana.", "Te văd mâine."], a: 0, e: "(tu) te pregătești: pronume și verb la persoana a II-a singular."}
+- {id: "ro4j-m6", at: analiza, sec: analiza, t: tf, q: "În „Le-am dat dumnealor mărțișoarele”, „dumnealor” este complement indirect.", a: true, e: "Cui am dat? dumnealor: D., complement indirect (dublat de „le”)."}
+- {id: "ro4j-1", at: final, sec: reflexiv, t: match, q: "Potrivește pronumele subliniat cu felul lui.", pairs: [["(eu) mă întreb", "reflexiv"], ["(el) mă întreabă", "personal"], ["dumneavoastră aveți dreptate", "de politețe"]], e: "Compari persoana pronumelui cu a verbului; dumneavoastră exprimă respect."}
+- {id: "ro4j-2", at: final, sec: reflexiv, t: mcq, q: "Care sunt formele proprii ale pronumelui reflexiv în acuzativ?", o: ["sine, se", "sie, sieși", "își, și-", "el, ea"], a: 0, e: "Ac.: (pe) sine, se, s-; D.: sie, sieși, își, și-."}
+- {id: "ro4j-3", at: final, sec: personal, t: tf, q: "Pronumele personal are forme de vocativ doar la persoana a II-a.", a: true, e: "Tu!, Voi!: te adresezi celui cu care vorbești."}
+- {id: "ro4j-4", at: final, sec: personal, t: mcq, q: "Care formă este scrisă corect?", o: ["Mi-a plăcut cursul.", "Mia plăcut cursul.", "Mi a plăcut cursul.", "Mi-ia plăcut cursul."], a: 0, e: "Pronumele neaccentuat „mi” se leagă cu cratimă de auxiliarul „a”."}
+- {id: "ro4j-5", at: final, sec: personal, t: mcq, q: "În expresia „a nimerit-o”, pronumele „o”:", o: ["nu are funcție sintactică", "este complement direct", "este subiect", "este atribut"], a: 0, e: "În astfel de expresii pronumele are valoare neutră și nu are funcție sintactică."}
+- {id: "ro4j-6", at: final, sec: politete, t: tf, q: "Pronumele de politețe are forme și pentru persoana I.", a: false, e: "Are forme doar pentru persoanele a II-a și a III-a."}
+- {id: "ro4j-7", at: final, sec: analiza, t: mcq, q: "„Ei și-au pus mărțișoare.” Felul și cazul lui „și-”:", o: ["pronume reflexiv, D.", "pronume personal, Ac.", "pronume de politețe, N.", "pronume reflexiv, N."], a: 0, e: "Formă proprie reflexivă de dativ (își, și-), aceeași persoană ca verbul."}

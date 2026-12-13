@@ -1,0 +1,118 @@
+slug: cu-noroc-fara-noroc
+titlu: "Recapitulare: Cu noroc, fără noroc"
+eticheta: "Limba română · Unitatea 4 · Recapitulare"
+intrebare: "Ești gata pentru testul unității? Verifică aici, în 20 de minute."
+intro: "Strângi într-un singur loc tot ce ai învățat în unitate: textul narativ literar, enciclopedia, mitologia, textul oral, **toate pronumele și adjectivele pronominale** și secvențele textuale. Apoi vezi cum arată **evaluarea din manual** și exersezi cu **testele recapitulative cu notă**."
+durata: cam 20 de minute
+descriere: "Recapitulare pentru Unitatea 4 de limba română, clasa a VII-a, Cu noroc, fără noroc: lectură (Două loturi, enciclopedia, Cerșetorul și regele, Baba-Dochia), comunicare orală, pronumele și adjectivele pronominale (tabel), secvențe textuale, structura evaluării, teste recapitulative cu notă."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O roată a norocului și o bifă">
+  <g fill="none" stroke="#fff" stroke-width="8"><circle cx="160" cy="180" r="100"/><path d="M160 80 V280 M60 180 H260 M89 109 L231 251 M231 109 L89 251"/></g>
+  <circle cx="160" cy="180" r="16" fill="#fff"/>
+  <circle cx="300" cy="290" r="58" fill="#fff"/>
+  <path d="M272 290 L293 312 L330 268" fill="none" stroke="#1e6b3a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+ghiceste:
+  intrebare: "„Babilonienii? Cine-or mai fi și ăștia? Sunt un popor care nu mai este?! Încurcată mai e și istoria asta!” Ce pronume apar, în ordine?"
+  variante: "a) interogativ, demonstrativ, interogativ, demonstrativ · b) relativ, demonstrativ, relativ, demonstrativ · c) interogativ, demonstrativ, relativ"
+  raspuns: |
+    **c)** *cine* = pronume **interogativ**; *ăștia* = pronume **demonstrativ** (formă vorbită); *care* = pronume **relativ** (leagă propozițiile, chiar dacă enunțul are semnul întrebării). Iar *asta* din „istoria **asta**” **nu e pronume**: însoțește substantivul „istoria”, deci e **adjectiv** demonstrativ. E exact primul item al evaluării din manual (răspunsul d acolo).
+sectiuni:
+- id: lectura
+  titlu: "Lectură și comunicare: ce trebuie să știi"
+  toc: Lectura
+  md: |
+    | Tema | Ideile de bază | Lecția |
+    |---|---|---|
+    | **Textul narativ literar** | narator, acțiune, personaje, timp și spațiu imaginate | [Două loturi](doua-loturi.html) |
+    | **Momentele subiectului** | expozițiune, intrigă, desfășurare, punct culminant, deznodământ; textul începe cu intriga | [Spațiul, timpul, acțiunea](spatiul-timpul.html) |
+    | **Narator și personaje** | autor ≠ narator; principal, secundare, episodice; caracterizare directă / indirectă | [Naratorul și personajele](naratorul-personajele.html) |
+    | **Semnificații** | norocul, hazardul, Fortuna; ironia: exagerare, diminuare, contrast, aluzie | [Semnificațiile textului](semnificatii-loturi.html) |
+    | **Enciclopedia** | generală / tematică; text multimodal; hiperlink; citarea surselor | [Enciclopedia](enciclopedia.html) |
+    | **Text auxiliar** | parabolă, narator omniscient, timp și spațiu vagi, antiteză | [Cerșetorul și regele](cersetorul-si-regele.html) |
+    | **Mitologie** | mărțișorul, Baba-Dochia, făpturile mitologice | [Baba-Dochia](baba-dochia.html) |
+    | **Textul oral** | împrejurări, desfășurare, deznodământ, evaluare; repetare, reformulare, conectori | [Narativ oral](narativ-oral.html), [Textul oral](textul-oral.html) |
+    | **Redactare** | secvențe narative, descriptive, dialogate, explicative | [Secvențe textuale](secvente-textuale.html) |
+
+    În recapitularea din manual citești un fragment din *Cireșarii* de **Constantin Chiriță** (vol. *Roata norocului*): Tic și Dan pierd bani la o roată a norocului de la bâlci, unde „niciun număr nu pierdea”, dar premiile erau mărunte; un om ciudat, îmbrăcat în gri, vrea să cumpere statueta unui aruncător de disc. Poți compara fragmentul cu „Două loturi”: și aici norocul e o capcană, iar jocul e **aranjat**.
+
+    [[mini]]
+- id: pronumele
+  titlu: "Pronumele și adjectivele pronominale: tabelul mare"
+  toc: Pronumele
+  md: |
+    | Felul | Exemple de pronume | Adjectiv pronominal (atribut adjectival) |
+    |---|---|---|
+    | **personal** | eu, tu, el, ea, noi, voi, ei, ele; îmi, mă, îl, i- | nu are |
+    | **de politețe** | dumneata, dumneavoastră, dumnealui, dumneaei; Majestatea Sa | nu are |
+    | **reflexiv** | sine, se, sie, sieși, își (+ mă, te, ne, vă la pers. I–II) | nu are |
+    | **posesiv** | al meu, a ta, ai noștri, alor voștri | prietenul **meu** |
+    | **demonstrativ** | acesta, acela, același, celălalt; cel, cea + atribut | **acest** om, omul **acesta** |
+    | **nehotărât** | cineva, ceva, fiecare, oricare, amândoi | **unii** copii, **orice** bilet |
+    | **interogativ** | cine?, ce?, care?, cât? | **ce** premiu? |
+    | **relativ** | care, cine, ce, cât, ceea ce | Nu știu **ce** carte să aleg. |
+    | **negativ** | nimeni, nimic, niciunul, niciuna | **niciun** număr, **nicio** carte |
+    | **de întărire** | (a dispărut) | el **însuși**, ea **însăși** |
+
+    **Funcțiile pronumelor**: ca ale substantivului (subiect, nume predicativ, complement direct, indirect, prepozițional, circumstanțiale, atribut genitival / prepozițional). **Adjectivele pronominale**: întotdeauna **atribut adjectival**.
+
+    [[lab pronume]]
+
+    [[mini]]
+- id: evaluarea
+  titlu: "Cum arată evaluarea din manual"
+  toc: Evaluarea
+  md: |
+    Evaluarea unității pornește de la un fragment din schița *Hamurabi* de **Mircea Sântimbreanu**: Eugenița, o elevă dintr-a cincea care nu știe lecția de istorie despre babilonieni, se ascunde în bancă „ca-ntr-o tranșee” și încearcă tot felul de strategii ca să nu fie ascultată. Până la urmă e scoasă la răspuns.
+
+    :::cards
+    **Partea A (60 de puncte)** 10 cerințe × 6 puncte: felul pronumelor, adjective pronominale (fel, caz), felul, cazul și funcția pronumelor, forme vorbite, enunț cu „oricine” atribut genitival, înțelegerea textului, emoțiile personajului, părerea ta (50–100 de cuvinte), efectul metaforelor de război.
+    **Partea B (30 de puncte)** o compunere de minimum 150 de cuvinte: **caracterizarea** personajului Eugenița.
+    **Din oficiu** 10 puncte.
+    :::
+
+    :::box Exemplu rezolvat: enunț cu „oricine” atribut în genitiv
+    *Cerința*: Alcătuiește un enunț asertiv în care pronumele *oricine* să fie atribut în cazul genitiv. *Răspuns*: „Părerea **oricui** contează la vot.” → *oricui*: pronume nehotărât, G., **atribut pronominal genitival** (părerea cui?). Enunțul e **asertiv** (afirmă ceva, se termină cu punct).
+    :::
+
+    :::box Planul unei caracterizări (partea B)
+    1) două **date de identificare** (nume, vârstă, ocupație: Eugenița, elevă în clasa a V-a); 2) două **trăsături morale**, fiecare ilustrată de o secvență comentată (ex.: **neatentă la învățătură**, **ingenioasă / descurcăreață** în a evita ascultarea); 3) două **mijloace de caracterizare** diferite (indirect, prin fapte: scapă creionul ca să se ascundă; prin limbaj și gânduri: „Habar n-am”); 4) **părerea ta** despre personaj; 5) minimum 150 de cuvinte, ortografie și punctuație corecte.
+    :::
+
+    Gata de antrenament? Dă un **[test recapitulativ cu notă](teste-u4.html)**: 10 întrebări, ca la școală, cu explicații la fiecare răspuns.
+
+    [[mini]]
+pe_scurt:
+- "**Două loturi** (I.L. Caragiale): text narativ literar, începe cu intriga, final deschis; tema: norocul și hazardul; ironia."
+- "**Enciclopedia**: lucrare de referință, generală sau tematică; textul enciclopedic e de obicei **multimodal**."
+- "**Mărțișorul** și **Baba-Dochia**: timpul vechi care moare ca anul să se înnoiască."
+- "**Textul oral**: împrejurări, desfășurare, deznodământ, evaluare; legat prin repetare, reformulare, conectori."
+- "**Pronumele**: personal, de politețe, reflexiv, posesiv, demonstrativ, nehotărât, interogativ, relativ, negativ; adjectivele pronominale = **atribut adjectival**."
+- "**Secvențe textuale**: narativă, descriptivă, dialogată, explicativă."
+greseli:
+- ["„asta” din „istoria asta” e pronume demonstrativ.", "Însoțește substantivul „istoria”: e adjectiv pronominal demonstrativ."]
+- ["„care” dintr-un enunț cu semnul întrebării e mereu interogativ.", "Dacă leagă propoziții, e relativ: „Sunt un popor care nu mai este?!”"]
+- ["Naratorul e autorul.", "Naratorul e vocea creată de autor."]
+glosar:
+- [enunț asertiv, "enunț care afirmă sau neagă ceva, încheiat cu punct"]
+- [caracterizare, "prezentarea trăsăturilor unui personaj, cu argumente din text"]
+- [recapitulare, "reluarea pe scurt a noțiunilor importante"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea IV, Recapitulare (fragment din C. Chiriță, *Cireșarii*) și Evaluare (fragment din M. Sântimbreanu, *Hamurabi*). Ambele texte sunt protejate de drepturi de autor: pagina le rezumă, cu citate scurte."
+- "Lecțiile 1–19 ale unității, pe acest site."
+linkuri_subsol:
+- [secvente-textuale.html, "Lecția anterioară: Secvențe textuale"]
+- [teste-u4.html, "Teste recapitulative cu notă"]
+intrebari:
+- {id: "ro4z-m1", at: lectura, sec: lectura, t: mcq, q: "Cu ce moment al subiectului începe „Două loturi”?", o: ["intriga", "expozițiunea", "punctul culminant", "deznodământul"], a: 0, e: "Începe cu căutarea biletelor; expozițiunea vine după."}
+- {id: "ro4z-m2", at: lectura, sec: lectura, t: tf, q: "În fragmentul din „Cireșarii”, jocul de la roata norocului pare aranjat, astfel încât premiile să fie mărunte.", a: true, e: "„Niciun număr nu pierdea”, dar se câștigau doar bucăți de ghips sau ceșcuțe ieftine."}
+- {id: "ro4z-m3", at: pronumele, sec: pronumele, t: match, q: "Potrivește cuvântul cu felul lui.", pairs: [["nimeni", "pronume negativ"], ["ceea ce", "pronume relativ"], ["același", "pronume demonstrativ"]], e: "Recapitulează tabelul mare al pronumelor."}
+- {id: "ro4z-m4", at: pronumele, sec: pronumele, t: mcq, q: "Ce funcție au adjectivele pronominale?", o: ["atribut adjectival", "subiect", "complement direct", "nume predicativ"], a: 0, e: "Determină un substantiv și se acordă cu el."}
+- {id: "ro4z-m5", at: evaluarea, sec: evaluarea, t: mcq, q: "„Părerea oricui contează.” Funcția lui „oricui”:", o: ["atribut pronominal genitival", "complement indirect", "subiect", "complement direct"], a: 0, e: "Părerea cui? oricui: genitiv."}
+- {id: "ro4z-1", at: final, sec: pronumele, t: mcq, q: "„Încercați-vă norocul! Fiecare număr câștigător! Nimeni nu pierde!” Ce sunt, în ordine, „fiecare” și „nimeni”?", o: ["adjectiv pronominal nehotărât, pronume negativ", "pronume nehotărât, adjectiv negativ", "pronume demonstrativ, pronume negativ", "adjectiv relativ, pronume nehotărât"], a: 0, e: "„Fiecare” însoțește „număr”; „nimeni” stă singur, subiect."}
+- {id: "ro4z-2", at: final, sec: evaluarea, t: tf, q: "Partea B a evaluării din manual cere caracterizarea unui personaj.", a: true, e: "Compunere de minimum 150 de cuvinte despre Eugenița."}
+- {id: "ro4z-3", at: final, sec: lectura, t: match, q: "Potrivește textul cu autorul.", pairs: [["Două loturi", "I.L. Caragiale"], ["Cerșetorul și regele", "Jean-Claude Carrière (poveste indiană)"], ["Cireșarii", "Constantin Chiriță"]], e: "Hamurabi, textul evaluării, e de Mircea Sântimbreanu."}
+- {id: "ro4z-4", at: final, sec: pronumele, t: mcq, q: "„Ăștia” din „Cine-or mai fi și ăștia?” este:", o: ["pronume demonstrativ, formă din limba vorbită", "pronume personal", "pronume relativ", "adjectiv demonstrativ"], a: 0, e: "Forma literară: aceștia. Stă singur, deci e pronume."}
+- {id: "ro4z-5", at: final, sec: lectura, t: mcq, q: "Conectorul „totuși” exprimă:", o: ["concesia", "cauza", "concluzia", "confirmarea"], a: 0, e: "Ceva se întâmplă în ciuda unui obstacol."}
+- {id: "ro4z-6", at: final, sec: lectura, t: tf, q: "Un text însoțit de imagini și de un clip video este multimodal.", a: true, e: "Folosește mai multe moduri de expresie."}
+- {id: "ro4z-7", at: final, sec: pronumele, t: mcq, q: "„Directoarea ... a venit.” Forma corectă:", o: ["însăși", "însuși", "înșiși", "înseși"], a: 0, e: "Feminin singular, persoana a III-a, N.: însăși."}

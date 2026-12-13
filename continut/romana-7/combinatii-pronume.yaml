@@ -1,0 +1,134 @@
+slug: combinatii-pronume
+titlu: "Posibilități combinatorii ale pronumelui și ale adjectivului pronominal"
+eticheta: "Limba română · Unitatea 4 · Lecția 18 din 19"
+intrebare: "Poate un pronume să aibă și el „ajutoare”, ca un substantiv?"
+intro: "Da: în „**acela** roșu” sau „**unul** dintre ei”, pronumele e **centrul** unui grup, iar alte cuvinte îl determină. Alteori pronumele e el însuși **adjunct** (subiect, complement, atribut). Aduni tot ce ai învățat despre pronume într-o singură hartă a funcțiilor."
+durata: cam 35 de minute
+descriere: "Posibilitățile combinatorii ale pronumelui pentru clasa a VII-a: pronumele centru de grup nominal (cu atribut adjectival, substantival prepozițional, genitival, pronominal prepozițional, adverbial), pronumele adjunct în grupul nominal (atribut pronominal prepozițional, genitival, în dativ) și în grupul verbal (subiect, nume predicativ, complemente, circumstanțiale), adjectivele pronominale (atribut adjectival)."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un cerc central legat de mai multe cercuri mici, ca o hartă">
+  <circle cx="200" cy="200" r="48" fill="#fff"/>
+  <g stroke="#fff" stroke-width="6"><path d="M200 152 V90 M242 176 L310 120 M248 210 L330 230 M225 242 L270 320 M175 242 L130 320 M152 210 L70 230 M158 176 L90 120"/></g>
+  <g fill="#fff" opacity=".8"><circle cx="200" cy="80" r="20"/><circle cx="318" cy="112" r="20"/><circle cx="340" cy="232" r="20"/><circle cx="276" cy="330" r="20"/><circle cx="124" cy="330" r="20"/><circle cx="60" cy="232" r="20"/><circle cx="82" cy="112" r="20"/></g>
+  </svg>
+ghiceste:
+  intrebare: "„Ea n-a văzut.” și „Câștigătorul a fost el.” Ce funcții au pronumele „ea” și „el”?"
+  variante: "a) Amândouă sunt subiecte · b) „ea” e subiect, „el” e nume predicativ · c) Amândouă sunt complemente directe"
+  raspuns: |
+    **b)** „Ea” e **subiect**, în relație de **interdependență** cu predicatul („n-a văzut”). „El” stă după verbul copulativ „a fost” și depinde și de verb, și de subiectul „câștigătorul”: e **nume predicativ** (relație **ternară**, între trei termeni).
+sectiuni:
+- id: centru
+  titlu: "Pronumele, centru de grup nominal"
+  toc: Centrul
+  md: |
+    Ca și substantivul, pronumele poate fi **centrul** unui **grup nominal**. Atunci i se subordonează:
+
+    | Determinantul | Exemple |
+    |---|---|
+    | **atribut adjectival** | acela **roșu**, ceva **frumos**, mulți **alții**, nimic **interesant**, unul **norocos** |
+    | **atribut substantival prepozițional** | tu **din fotografie**, niciunul **din clasă** |
+    | **atribut substantival genitival** | nimic / orice **al Mariei** |
+    | **atribut pronominal prepozițional** | care **dintre ei**, unul **ca dumneata**, oricare **dintre aceștia** |
+    | **atribut adverbial** | acesta **de alături**, oricine **de aici** |
+
+    [[mini]]
+- id: adjunct-nominal
+  titlu: "Pronumele, adjunct în grupul nominal"
+  toc: În grup nominal
+  md: |
+    Pronumele poate **determina** el însuși un substantiv, fiind **atribut**:
+
+    :::cards
+    **Atribut pronominal prepozițional** felicitarea **de la unii**, informația **de la celălalt**, părerea **despre sine**
+    **Atribut pronominal genitival** casa **acestora**, atenția **oricui**, tatăl **ei**, vina **nimănui**, vecina **ale cărei** pisici
+    **Atribut pronominal în dativ** gândurile-**ți** frumoase, delicata-**i** mână (construcții literare, mai rare)
+    :::
+
+    Iar **adjectivele pronominale** (posesive, demonstrative, nehotărâte, interogative, relative, negative, de întărire) au întotdeauna funcția de **atribut adjectival**: prietenul **meu**, **acest** loz, **orice** număr, **ce** premiu, **niciun** câștig, el **însuși**.
+
+    [[mini]]
+- id: adjunct-verbal
+  titlu: "Pronumele în grupul verbal"
+  toc: În grup verbal
+  md: |
+    În **grupul verbal**, pronumele are funcțiile substantivului:
+
+    | Funcția | Exemple |
+    |---|---|
+    | **complement direct** | L-ai văzut **pe dumnealui**. Spune **ceva**. **Ce** ai văzut? |
+    | **complement indirect** | I-ai povestit **aceluia**. **Fiecăruia** îi pasă. Le-am dat **alor săi**. |
+    | **complement prepozițional** | Discută **despre voi**. Îl ia **cu sine**. Te gândești **la asta**. |
+    | **circumstanțial de loc** | Vine **pe la noi**. Stă **lângă oricine**. |
+    | **circumstanțial de timp** | Sosise **înaintea lor**. Ziua **în care** începi... |
+    | **circumstanțial de mod, cauză, scop** | atenția **cu care**; boala **de care**; examenul **pentru care** |
+
+    Două funcții sunt **deosebite**:
+
+    :::cards
+    **Subiectul** în relație de **interdependență** cu predicatul: **Ea** n-a văzut. **Unul** întreabă, **celălalt** răspunde. **Nimeni** n-a răspuns.
+    **Numele predicativ** în relație **ternară**: depinde și de verbul copulativ, și de subiect: Câștigătorul a fost **el**. Caietul este **al meu**. Actorul pare **același**.
+    :::
+
+    [[lab functii]]
+
+    [[mini]]
+- id: analiza
+  titlu: "Analiza completă, pas cu pas"
+  toc: Analiza
+  md: |
+    La test ți se cere de obicei: **felul**, **cazul** și **funcția sintactică**. Pașii:
+
+    :::chain
+    - Stabilește **felul**: personal, de politețe, reflexiv, posesiv, demonstrativ, nehotărât, interogativ, relativ, negativ (sau adjectiv pronominal, dacă însoțește un substantiv).
+    - Pune **întrebarea** potrivită: cine? (subiect), pe cine? ce? (complement direct), cui? (complement indirect), al cui? (atribut genitival), unde? când? cum? (circumstanțiale).
+    - Stabilește **cazul** din întrebare și din prepoziție.
+    - Scrie funcția.
+    :::
+
+    :::box Exemplu rezolvat (ca la evaluarea din manual)
+    „**Cine**-or mai fi și **ăștia**? Sunt un popor **care** nu mai este?!”
+    - *cine*: pronume **interogativ**, N., **nume predicativ** (subiectul e „ăștia”: cine sunt ăștia?);
+    - *ăștia*: pronume **demonstrativ** de apropiere, **formă vorbită**, N., **subiect**;
+    - *care*: pronume **relativ**, N., **subiect** în propoziția „care nu mai este”.
+    :::
+
+    :::ro Un text care e mereu la test
+    Fragmentul de mai sus vine din schița *Hamurabi* a lui **Mircea Sântimbreanu** (1926–1999), prozator iubit de generații de elevi pentru umorul cu care descrie școala românească (volumul lui *Recreația mare* e și el plin de întâmplări de la ore).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Pronumele poate fi **centrul** unui grup nominal: i se subordonează atribute (acela **roșu**, unul **dintre ei**, acesta **de alături**)."
+- "Ca **adjunct** în grup nominal, pronumele e **atribut**: prepozițional (de la unii), genitival (casa acestora), în dativ (gândurile-ți)."
+- "În grup verbal: complement direct, indirect, prepozițional, circumstanțiale (loc, timp, mod, cauză, scop)."
+- "**Subiectul**: relație de interdependență cu predicatul. **Numele predicativ**: relație ternară (verb copulativ + subiect)."
+- "**Adjectivele pronominale** au mereu funcția de **atribut adjectival**."
+greseli:
+- ["Pronumele nu poate avea atribute.", "Poate: „acela roșu”, „unul dintre ei”, „cineva de aici”."]
+- ["„el” din „Câștigătorul a fost el” e subiect.", "E nume predicativ; subiectul e „câștigătorul”."]
+- ["„Cine” din „Cine-or mai fi și ăștia?” e subiect.", "Subiectul e „ăștia”; „cine” e nume predicativ."]
+glosar:
+- [grup nominal, "grup de cuvinte cu centrul un substantiv sau un pronume"]
+- [grup verbal, "grup de cuvinte cu centrul un verb"]
+- [centru, "cuvântul principal al unui grup, de care depind celelalte"]
+- [adjunct, "cuvânt care depinde de centrul grupului"]
+- [relație ternară, "relație între trei termeni: subiect, verb copulativ, nume predicativ"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea IV, Lecția 18 (Repere și tabelul funcțiilor pronumelui ca adjunct) și Evaluarea unității (fragmentul din M. Sântimbreanu, *Hamurabi*, citat scurt)."
+- "[Mircea Sântimbreanu](https://ro.wikipedia.org/wiki/Mircea_S%C3%A2ntimbreanu) (Wikipedia): 1926–1999, scriitor de proză umoristică pentru copii."
+linkuri_subsol:
+- [adjectivul-de-intarire.html, "Lecția anterioară: Adjectivul pronominal de întărire"]
+- [secvente-textuale.html, "Lecția următoare: Secvențe narative, descriptive, dialogate, explicative"]
+intrebari:
+- {id: "ro4r-m1", at: centru, sec: centru, t: mcq, q: "În „ceva frumos”, ce funcție are „frumos”?", o: ["atribut adjectival al pronumelui „ceva”", "nume predicativ", "complement direct", "subiect"], a: 0, e: "Pronumele „ceva” e centrul grupului; „frumos” îl determină."}
+- {id: "ro4r-m2", at: centru, sec: centru, t: tf, q: "În „care dintre ei”, „dintre ei” este atribut pronominal prepozițional al pronumelui „care”.", a: true, e: "Pronumele „care” e centrul grupului nominal."}
+- {id: "ro4r-m3", at: adjunct-nominal, sec: adjunct-nominal, t: mcq, q: "„casa acestora”: funcția lui „acestora”:", o: ["atribut pronominal genitival", "complement indirect", "subiect", "atribut adjectival"], a: 0, e: "Casa cui? acestora: genitiv."}
+- {id: "ro4r-m4", at: adjunct-verbal, sec: adjunct-verbal, t: mcq, q: "„Caietul este al meu.” Funcția lui „al meu”:", o: ["nume predicativ", "subiect", "atribut", "complement direct"], a: 0, e: "După verbul copulativ „este”: nume predicativ (relație ternară)."}
+- {id: "ro4r-m5", at: analiza, sec: analiza, t: mcq, q: "„Cine-or mai fi și ăștia?” Funcția lui „ăștia”:", o: ["subiect", "nume predicativ", "complement direct", "atribut"], a: 0, e: "Cine sunt? ăștia (subiect); „cine” e nume predicativ."}
+- {id: "ro4r-1", at: final, sec: adjunct-verbal, t: match, q: "Potrivește pronumele cu funcția lui.", pairs: [["Fiecăruia îi pasă.", "complement indirect"], ["Te gândești la asta.", "complement prepozițional"], ["Sosise înaintea lor.", "circumstanțial de timp"]], e: "Întrebările: cui? la ce? când?"}
+- {id: "ro4r-2", at: final, sec: adjunct-verbal, t: tf, q: "Subiectul se află în relație de interdependență cu predicatul.", a: true, e: "Așa îl descrie manualul; numele predicativ e în relație ternară."}
+- {id: "ro4r-3", at: final, sec: adjunct-nominal, t: mcq, q: "Ce funcție au întotdeauna adjectivele pronominale?", o: ["atribut adjectival", "subiect", "complement direct", "nume predicativ"], a: 0, e: "Determină un substantiv și se acordă cu el."}
+- {id: "ro4r-4", at: final, sec: centru, t: mcq, q: "„acesta de alături”: funcția lui „de alături”:", o: ["atribut adverbial", "circumstanțial de loc", "complement prepozițional", "nume predicativ"], a: 0, e: "Determină pronumele „acesta”, deci e atribut (adverbial)."}
+- {id: "ro4r-5", at: final, sec: adjunct-verbal, t: mcq, q: "„Îl ia cu sine.” Funcția lui „cu sine”:", o: ["complement prepozițional", "complement direct", "subiect", "atribut"], a: 0, e: "Pronume reflexiv cu prepoziție, cerut de verb: complement prepozițional."}
+- {id: "ro4r-6", at: final, sec: adjunct-nominal, t: tf, q: "În „vina nimănui”, „nimănui” este complement indirect.", a: false, e: "Determină substantivul „vina”: atribut pronominal genitival."}
+- {id: "ro4r-7", at: final, sec: analiza, t: mcq, q: "„Sunt un popor care nu mai este?!” Felul lui „care”:", o: ["pronume relativ", "pronume interogativ", "adjectiv relativ", "pronume nehotărât"], a: 0, e: "Leagă propoziția „care nu mai este” de „Sunt un popor”."}

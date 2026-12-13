@@ -1,0 +1,30 @@
+<style>#lab-secv .txt2{font-size:17px;line-height:2.5;background:var(--bg);border-radius:8px;padding:10px 14px;margin:0 0 10px}#lab-secv .tw{font:inherit;font-size:17px;min-height:38px;line-height:1.45;text-align:left;padding:4px 6px;margin:0 1px;border-radius:6px;border:2px dashed var(--acc);background:transparent;color:var(--ink);cursor:pointer}#lab-secv .tw.cur{background:#ffd166;color:#10131a;border-style:solid}#lab-secv .tw.ok{border:2px solid var(--good);background:transparent}#lab-secv .tw.sel{background:var(--acc);color:#fff}#lab-secv .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}#lab-secv .zones{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-secv .zones button{min-height:64px;font-weight:700;border:2px solid var(--acc)}#lab-secv .ord li{margin:6px 0}</style><div class="lab" id="lab-secv">
+<h3>Laborator: ce fel de secvență este?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: sortează fragmentele</button></div>
+<div class="ctrl"></div><div class="zones"></div>
+<div class="out" aria-live="polite">Atinge un fragment ca să afli ce tip de secvență este și după ce îl recunoști.</div>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-secv'), out = lab.querySelector('.out'), T = [["„D. Lefter sare să deschidă [...], iar madam Popescu se repede în odaie.”", "nar", "Acțiuni în ordine temporală, verbe de mișcare, narator la persoana a III-a."], ["„Odaia are două paturi, o masă, o laviță, un scaun și o sobiță de tuci.”", "desc", "Enumeră detalii concrete ale unui loc; grupuri nominale (substantiv + adjectiv), verb la prezent."], ["„— Care jachetă? — Cea cenușie.”", "dial", "Replicile personajelor, cu linie de dialog."], ["Asteroidul a provocat cutremure și incendii; de aceea, multe animale n-au putut supraviețui.", "expl", "Răspunde la „De ce?”; conectori de cauză și consecință (de aceea)."], ["Mai întâi se modelează petalele, apoi se fixează de codiță și, în cele din urmă, se lasă la uscat.", "expl", "Explică etapele unui proces: mai întâi, apoi, în cele din urmă."], ["Pădurea era deasă și umedă, cu trunchiuri înalte, acoperite de mușchi verde-închis.", "desc", "Imagine a unui peisaj: adjective, verb la imperfect."], ["Am ieșit din cort, am luat lanterna și am pornit spre lac.", "nar", "Șir de acțiuni la persoana I, la trecut."], ["— Ce s-a întâmplat? șopti Ana.", "dial", "Replică cu linie de dialog și verb de declarație („șopti”)."]], Z = {"nar": "narativă", "desc": "descriptivă", "dial": "dialogată", "expl": "explicativă"}, START = "Atinge un fragment ca să afli ce tip de secvență este și după ce îl recunoști.";
+let mode = 'ex', cur = null, done = new Set(), first = new Set(), score = 0;
+const box = lab.querySelector('.ctrl'), zb = lab.querySelector('.zones');
+zb.innerHTML = Object.keys(Z).map(k => `<button data-z="${k}">${Z[k]}</button>`).join('');
+const draw = () => { box.innerHTML = T.map((t, k) => `<button data-t="${k}" aria-pressed="${k === cur}" ${done.has(k) ? 'disabled style="opacity:.45"' : ''}>${t[0]}</button>`).join('');
+  box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => pick(+b.dataset.t))); };
+const pick = k => { cur = k; draw();
+  if (mode === 'ex') out.innerHTML = `<b>${T[k][0]}</b> → <b>${Z[T[k][1]]}</b>. ${T[k][2]}`;
+  else out.innerHTML = `Ai ales <b>${T[k][0]}</b>. Acum atinge categoria potrivită.`; };
+zb.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { const z = b.dataset.z;
+  if (mode === 'ex') { out.innerHTML = `<b>${Z[z]}:</b> ${T.filter(t => t[1] === z).map(t => t[0]).join('; ')}.`; return; }
+  if (cur === null) { out.innerHTML = 'Alege întâi un cartonaș, apoi categoria.'; return; }
+  if (T[cur][1] === z) { if (!first.has(cur)) score++; done.add(cur); out.innerHTML = `<span style="color:var(--good)">✔ Corect:</span> <b>${T[cur][0]}</b> → ${Z[z]}. ${T[cur][2]}`; cur = null; draw();
+    if (done.size === T.length) out.innerHTML += `<br><b>Gata: ${score} din ${T.length} din prima încercare.</b>`; }
+  else { first.add(cur); out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${T[cur][0]}</b> nu merge la „${Z[z]}”. Mai încearcă.`; } }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  cur = null; done = new Set(); first = new Set(); score = 0; draw();
+  out.innerHTML = mode === 'joc' ? 'Alege un cartonaș, apoi categoria în care se potrivește. Fă-le pe toate!' : START; }));
+draw();
+}
+</script>

@@ -1,0 +1,107 @@
+slug: adjectivul-de-intarire
+titlu: "Adjectivul pronominal de întărire"
+eticheta: "Limba română · Unitatea 4 · Lecția 17 din 19"
+intrebare: "„Directoarea însuși” sau „directoarea însăși”?"
+intro: "**Adjectivul pronominal de întărire** (însumi, însuți, însuși, însăși...) **insistă** asupra persoanei: chiar ea, nu altcineva. Se **acordă** în persoană, gen, număr și caz, de aceea e ușor de greșit. Înveți tabelul formelor și cum să alegi forma corectă."
+durata: cam 25 de minute
+descriere: "Adjectivul pronominal de întărire pentru clasa a VII-a: dispariția pronumelui de întărire, tabelul formelor pe persoane, gen, număr și caz (însumi, însămi, însuți, însăți, însuși, însăși, înșine, înșivă, înșiși, înseși, însele), acordul, funcția de atribut adjectival, înlocuirea cu semiadverbul chiar, greșeli frecvente."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O siluetă evidențiată de un reflector, între altele estompate">
+  <path d="M200 40 L120 330 H280Z" fill="#fff" opacity=".25"/>
+  <g fill="#fff"><circle cx="200" cy="190" r="30"/><path d="M160 320 V255 a40 40 0 0 1 80 0 V320Z"/></g>
+  <g fill="#fff" opacity=".45"><circle cx="70" cy="220" r="22"/><path d="M42 320 V270 a28 28 0 0 1 56 0 V320Z"/><circle cx="330" cy="220" r="22"/><path d="M302 320 V270 a28 28 0 0 1 56 0 V320Z"/></g>
+  <path d="M30 330 H370" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  </svg>
+ghiceste:
+  intrebare: "„Directoarea ... a venit la serbare.” Ce formă pui?"
+  variante: "a) însuși · b) însăși · c) înseși"
+  raspuns: |
+    **b) însăși.** „Directoarea” e de **persoana a III-a, feminin, singular, N.**, iar adjectivul de întărire se acordă cu ea: **însăși**. „Însuși” e masculin (directorul însuși); „înseși” e feminin plural (directoarele înseși) sau D.-G. feminin singular.
+sectiuni:
+- id: ce-este
+  titlu: "Ce este adjectivul de întărire"
+  toc: Definiția
+  md: |
+    **Pronumele de întărire** a **dispărut** din limba română contemporană. Astăzi se folosește numai **adjectivul pronominal de întărire**, care:
+
+    :::cards
+    **Precizează prin insistență** persoana la care se referă: „A venit **el însuși**.” (chiar el, personal)
+    **Se acordă** în **gen, număr și caz** cu substantivul sau pronumele determinat, ba chiar și în **persoană**.
+    **Funcția** **atribut adjectival**.
+    :::
+
+    În limba de azi există **tendința** de a-l înlocui cu semiadverbul **chiar**: „A venit **chiar el**.” în loc de „A venit **el însuși**.”
+
+    [[mini]]
+- id: forme
+  titlu: "Tabelul formelor"
+  toc: Formele
+  md: |
+    | Persoana | Caz | masc. sg. | fem. sg. | masc. pl. | fem. pl. |
+    |---|---|---|---|---|---|
+    | **I** | N.-Ac. | însumi | însămi | înșine | însene |
+    | **I** | D.-G. | însumi | însemi | înșine | însene |
+    | **a II-a** | N.-Ac. | însuți | însăți | înșivă | însevă |
+    | **a II-a** | D.-G. | însuți | înseți | înșivă | însevă |
+    | **a III-a** | N.-Ac. | **însuși** | **însăși** | **înșiși** | **înseși, însele** |
+    | **a III-a** | D.-G. | însuși | înseși | înșiși | înseși, însele |
+
+    **Pași** ca să alegi forma: 1) la ce **persoană** e cuvântul determinat (eu → I, tu → a II-a, el / un substantiv → a III-a); 2) ce **gen** și **număr** are; 3) în ce **caz** este.
+
+    [[lab forme]]
+
+    [[mini]]
+- id: analiza
+  titlu: "Analiză și greșeli frecvente"
+  toc: Analiza
+  md: |
+    :::box Exemplu rezolvat
+    „Am scris eu **însămi** scrisoarea.” (spune o fată) → *însămi*: **adjectiv pronominal de întărire**, se acordă cu pronumele „eu” (persoana I, feminin, singular, N.), **atribut adjectival**.
+
+    „I-am dat-o profesoarei **înseși**.” → *înseși*: adjectiv de întărire, persoana a III-a, feminin, singular, **D.**, se acordă cu „profesoarei”, **atribut adjectival**.
+    :::
+
+    | Greșit | Corect | De ce |
+    |---|---|---|
+    | ea însuși | ea **însăși** | feminin |
+    | ei înseși | ei **înșiși** | masculin plural |
+    | ele înșiși | ele **înseși** | feminin plural |
+    | (o fată:) eu însumi | eu **însămi** | feminin, persoana I |
+
+    :::ro Un cuvânt vechi, păstrat în texte solemne
+    Formele de întărire apar des în textele vechi și solemne, iar în vorbirea de zi cu zi românii spun mai mult „**chiar** el”, „**chiar** eu”. Totuși, la ore și la examene se cere forma corectă de acord, pentru că greșelile de acord la *însuși / însăși* sunt urmărite la corectarea lucrărilor.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Pronumele de întărire** a dispărut; azi se folosește doar **adjectivul pronominal de întărire**."
+- "Insistă asupra persoanei: „el însuși” = chiar el."
+- "Se acordă în **persoană, gen, număr și caz** cu cuvântul determinat."
+- "Formele de persoana a III-a: **însuși** (m. sg.), **însăși** (f. sg.), **înșiși** (m. pl.), **înseși / însele** (f. pl.); D.-G. fem. sg.: **înseși**."
+- "Funcția: **atribut adjectival**. Azi e adesea înlocuit cu „**chiar**”."
+greseli:
+- ["„Directoarea însuși a venit.”", "Corect: „Directoarea însăși a venit.” (feminin)."]
+- ["„Elevii înseși au organizat.”", "Corect: „Elevii înșiși au organizat.” (masculin plural)."]
+- ["Există și pronume de întărire, folosit singur.", "În limba de azi există doar adjectivul de întărire, care însoțește un substantiv sau un pronume."]
+glosar:
+- [adjectiv pronominal de întărire, "adjectiv care insistă asupra persoanei (însuși, însăși)"]
+- [semiadverb, "cuvânt invariabil care întărește sau precizează (chiar, și, mai, tot)"]
+- [acord, "potrivirea formei unui cuvânt cu a celui pe care îl determină"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea IV, Lecția 17 (Repere și tabelul formelor)."
+- "[DOOM3 pe dexonline](https://dexonline.ro/definitie/%C3%AEnsu%C8%99i): formele adjectivului de întărire."
+linkuri_subsol:
+- [pronumele-negativ.html, "Lecția anterioară: Pronumele și adjectivul pronominal negativ"]
+- [combinatii-pronume.html, "Lecția următoare: Pronumele în enunț (posibilități combinatorii)"]
+intrebari:
+- {id: "ro4q-m1", at: ce-este, sec: ce-este, t: tf, q: "În limba română contemporană se folosește doar adjectivul pronominal de întărire, nu și pronumele.", a: true, e: "Pronumele de întărire a dispărut."}
+- {id: "ro4q-m2", at: ce-este, sec: ce-este, t: mcq, q: "Cu ce cuvânt este adesea înlocuit azi adjectivul de întărire?", o: ["chiar", "foarte", "deja", "totuși"], a: 0, e: "„chiar el” în loc de „el însuși”."}
+- {id: "ro4q-m3", at: forme, sec: forme, t: mcq, q: "Completează: „Elevele ... au pictat afișul.”", o: ["înseși", "înșiși", "însăși", "însuși"], a: 0, e: "Feminin plural, persoana a III-a: înseși (sau însele)."}
+- {id: "ro4q-m4", at: analiza, sec: analiza, t: mcq, q: "Funcția sintactică a adjectivului pronominal de întărire este:", o: ["atribut adjectival", "subiect", "complement direct", "nume predicativ"], a: 0, e: "Ca orice adjectiv pronominal, determină un substantiv sau un pronume."}
+- {id: "ro4q-1", at: final, sec: forme, t: match, q: "Potrivește cuvântul determinat cu forma de întărire.", pairs: [["directorul", "însuși"], ["directoarea", "însăși"], ["directorii", "înșiși"]], e: "Persoana a III-a: masculin sg., feminin sg., masculin pl."}
+- {id: "ro4q-2", at: final, sec: forme, t: mcq, q: "O fată spune: „Am făcut-o eu ...”.", o: ["însămi", "însumi", "însăși", "înseși"], a: 0, e: "Persoana I, feminin, singular: însămi."}
+- {id: "ro4q-3", at: final, sec: ce-este, t: tf, q: "Adjectivul de întărire se acordă doar în gen și număr, nu și în caz.", a: false, e: "Se acordă în gen, număr și caz (și în persoană)."}
+- {id: "ro4q-4", at: final, sec: analiza, t: mcq, q: "Care enunț e corect?", o: ["Ele înseși au cerut asta.", "Ele înșiși au cerut asta.", "Ele însăși au cerut asta.", "Ele însuși au cerut asta."], a: 0, e: "Feminin plural: înseși."}
+- {id: "ro4q-5", at: final, sec: forme, t: mcq, q: "„Tu însuți ai spus-o.” Persoana adjectivului de întărire:", o: ["a II-a", "I", "a III-a", "nu are persoană"], a: 0, e: "Însuți se acordă cu „tu”: persoana a II-a, masculin, singular."}
+- {id: "ro4q-6", at: final, sec: analiza, t: tf, q: "„Ea însuși a câștigat” este o formă corectă.", a: false, e: "Corect: „Ea însăși a câștigat.”"}
+- {id: "ro4q-7", at: final, sec: forme, t: mcq, q: "„I-am mulțumit profesoarei ...”. Forma corectă (D., feminin, singular):", o: ["înseși", "însăși", "însuși", "înșiși"], a: 0, e: "La D.-G. feminin singular, persoana a III-a: înseși."}

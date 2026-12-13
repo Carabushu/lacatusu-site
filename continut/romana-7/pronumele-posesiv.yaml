@@ -1,0 +1,136 @@
+slug: pronumele-posesiv
+titlu: "Pronumele și adjectivul pronominal posesiv"
+eticheta: "Limba română · Unitatea 4 · Lecția 11 din 19"
+intrebare: "Cum spui, dintr-un singur cuvânt, și ce ai, și al cui este?"
+intro: "„Al meu”, „a ta”, „ai noștri”: **pronumele posesiv** înlocuiește în același timp **obiectul posedat** și **posesorul**. Când stă lângă substantiv („cartea **mea**”), devine **adjectiv pronominal posesiv**. Înveți formele, cazurile și funcțiile lor."
+durata: cam 35 de minute
+descriere: "Pronumele și adjectivul pronominal posesiv pentru clasa a VII-a: alcătuirea (articol posesiv + formă specifică), un posesor sau mai mulți, un obiect posedat sau mai multe, tabelul formelor, cazurile N.-Ac. și G.-D. (alor), funcțiile sintactice, atributul adjectival, deosebirea de pronumele personal în genitiv (său / lui)."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Două mâini care țin fiecare câte o cană, cu o săgeată spre fiecare">
+  <g fill="#fff"><path d="M70 170 H160 V260 a25 25 0 0 1 -25 25 H95 a25 25 0 0 1 -25 -25Z"/><path d="M240 170 H330 V260 a25 25 0 0 1 -25 25 H265 a25 25 0 0 1 -25 -25Z" opacity=".85"/></g>
+  <g fill="none" stroke="#fff" stroke-width="8"><path d="M160 190 a22 22 0 0 1 0 44"/><path d="M330 190 a22 22 0 0 1 0 44"/></g>
+  <g fill="#1e6b3a"><circle cx="115" cy="225" r="16"/><circle cx="285" cy="225" r="16"/></g>
+  <path d="M115 140 V90 M285 140 V90 M95 110 L115 90 L135 110 M265 110 L285 90 L305 110" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+  <path d="M40 320 H360" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  </svg>
+ghiceste:
+  intrebare: "„Prietenul meu a pictat o cană.” Ce este „meu”?"
+  variante: "a) Pronume posesiv · b) Adjectiv pronominal posesiv · c) Pronume personal"
+  raspuns: |
+    **b)** „Meu” **determină** substantivul „prietenul” și **se acordă** cu el (masculin, singular, N.). Nu are articol posesiv în față și nu stă singur: e **adjectiv pronominal posesiv**, cu funcția de **atribut adjectival**. Pronume ar fi fost în „Acesta e **al meu**.”
+sectiuni:
+- id: pronumele
+  titlu: "Pronumele posesiv: alcătuire și forme"
+  toc: Pronumele
+  md: |
+    **Pronumele posesiv** este un **grup de cuvinte** care înlocuiește atât numele **obiectului posedat**, cât și numele **posesorului**, arătând relația dintre ele.
+
+    :::cards
+    **Articolul posesiv** (al, a, ai, ale) arată **obiectul posedat**: se schimbă după genul și numărul lui.
+    **Forma specifică** (meu, tău, său, nostru, vostru) arată **posesorul**: se schimbă după persoana și numărul lui.
+    :::
+
+    | Posesorul | 1 obiect, masc. | 1 obiect, fem. | mai multe, masc. | mai multe, fem. |
+    |---|---|---|---|---|
+    | eu | al meu | a mea | ai mei | ale mele |
+    | tu | al tău | a ta | ai tăi | ale tale |
+    | el, ea | al său | a sa | ai săi | ale sale |
+    | noi | al nostru | a noastră | ai noștri | ale noastre |
+    | voi | al vostru | a voastră | ai voștri | ale voastre |
+
+    **G.-D.** are forme doar pentru **mai multe obiecte posedate**: **alor** mei, alor tăi, alor săi, alor noștri, alor voștri (alor mele, alor tale...).
+
+    **Nu există** formă pentru persoana a III-a plural („ei, ele” ca posesori). În locul ei folosim genitivul pronumelui personal: „**al lor**”, „**a lor**”.
+
+    [[mini]]
+- id: functii
+  titlu: "Funcțiile sintactice ale pronumelui posesiv"
+  toc: Funcții
+  md: |
+    Pronumele posesiv poate avea toate funcțiile substantivului:
+
+    | Exemplu | Caz | Funcția |
+    |---|---|---|
+    | **Ai mei** sunt la atelier. | N. | subiect |
+    | Cana aceasta este **a ta**. | N. | nume predicativ |
+    | I-am găsit **pe ai mei**. | Ac. | complement direct |
+    | Mă gândesc **la ai noștri**. | Ac. | complement prepozițional |
+    | Le-am dat **alor tăi** rețeta. | D. | complement indirect |
+    | Am intrat **după ai tăi**. | Ac. | circumstanțial de timp |
+    | Mihai a cântat **ca ai mei**. | Ac. | circumstanțial de mod |
+    | Pensulele **alor voștri** au rămas aici. | G. | atribut pronominal genitival |
+    | Biletele **de la ai săi** au rămas pe masă. | Ac. | atribut pronominal prepozițional |
+
+    [[mini]]
+- id: adjectivul
+  titlu: "Adjectivul pronominal posesiv"
+  toc: Adjectivul
+  md: |
+    Când **determină un substantiv** (numele obiectului posedat) și se **acordă cu el în gen, număr și caz**, posesivul devine **adjectiv pronominal posesiv**. Funcția lui este de **atribut adjectival**.
+
+    :::cards
+    **Prietenul meu** masculin, singular.
+    **Prietena mea** feminin, singular.
+    **Prietenii mei** masculin, plural.
+    :::
+
+    :::box Atenție: „său” sau „lui”?
+    „Telefonul **său**” → **adjectiv pronominal posesiv** (se acordă cu „telefonul”, atribut adjectival). „Telefonul **lui**” → **pronume personal** în **genitiv** (nu se acordă, atribut pronominal genitival). Sensul e același, analiza e diferită!
+    :::
+
+    [[lab posesiv]]
+
+    [[mini]]
+- id: analiza
+  titlu: "Modele de analiză"
+  toc: Analiza
+  md: |
+    :::box Exemplu rezolvat (modelul din manual)
+    „I-am văzut **pe ai mei** pe fereastră.” → *pe ai mei*: **pronume posesiv**, un singur posesor (pers. I), mai multe obiecte posedate (masculin, plural), Ac., cu prepoziția „pe”, **complement direct**.
+
+    „**Bunica mea** a primit un serviciu.” → *mea*: **adjectiv pronominal posesiv**, se acordă cu „bunica” (feminin, singular, N.), un obiect posedat, un posesor (pers. I), **atribut adjectival**.
+    :::
+
+    **Greșeli de scriere** frecvente: „ai voștri” (nu „ai voștrii”: un singur *i* la final), „colega mea” (nu „colega mia”).
+
+    :::ro „Ai mei” și „alor mei”
+    În română, „**ai mei**” poate însemna simplu **părinții, familia mea**: „Vin și ai mei la serbare.” E o construcție foarte românească, greu de tradus cuvânt cu cuvânt în alte limbi. Iar dativul „**alor mei**” e corect, chiar dacă unora le sună ciudat: „Le-am spus **alor mei**.”
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Pronumele posesiv** = articol posesiv (al, a, ai, ale: obiectul) + formă specifică (meu, tău, său, nostru, vostru: posesorul)."
+- "Nu are formă pentru persoana a III-a plural (se folosește „al lor”). La G.-D. are forme doar pentru mai multe obiecte: **alor** mei, alor tăi..."
+- "Are toate funcțiile substantivului: subiect, nume predicativ, complement direct, indirect, prepozițional, circumstanțiale, atribut."
+- "**Adjectivul pronominal posesiv** determină un substantiv și se acordă cu el (prietenul **meu**); funcția: **atribut adjectival**."
+- "„Telefonul **său**” = adjectiv posesiv; „telefonul **lui**” = pronume personal în genitiv."
+greseli:
+- ["„Meu” din „prietenul meu” e pronume posesiv.", "E adjectiv pronominal posesiv: determină substantivul și se acordă cu el."]
+- ["„ai voștrii”", "Corect: „ai voștri”."]
+- ["„Lui” din „telefonul lui” e adjectiv posesiv.", "E pronume personal, pers. a III-a, în genitiv: atribut pronominal genitival."]
+- ["Articolul posesiv se acordă cu posesorul.", "Articolul (al, a, ai, ale) se acordă cu obiectul posedat; forma specifică arată posesorul."]
+glosar:
+- [pronume posesiv, "înlocuiește și obiectul posedat, și posesorul (al meu, a ta)"]
+- [articol posesiv, "al, a, ai, ale, alor: arată genul și numărul obiectului posedat"]
+- [adjectiv pronominal posesiv, "posesiv care determină un substantiv și se acordă cu el (cartea mea)"]
+- [atribut adjectival, "funcția unui adjectiv care determină un substantiv"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea IV, Lecția 11 (tabelul formelor, funcțiile sintactice, modelele de analiză)."
+- "[DOOM3 pe dexonline](https://dexonline.ro/): formele „voștri”, „alor”."
+linkuri_subsol:
+- [pronumele-personal.html, "Lecția anterioară: Pronumele personal, de politețe, reflexiv"]
+- [pronumele-demonstrativ.html, "Lecția următoare: Pronumele și adjectivul pronominal demonstrativ"]
+intrebari:
+- {id: "ro4k-m1", at: pronumele, sec: pronumele, t: mcq, q: "În pronumele posesiv „al meu”, ce arată articolul „al”?", o: ["genul și numărul obiectului posedat", "persoana posesorului", "cazul vocativ", "numărul posesorilor"], a: 0, e: "Articolul posesiv se schimbă după obiectul posedat (al meu, a mea, ai mei, ale mele)."}
+- {id: "ro4k-m2", at: pronumele, sec: pronumele, t: tf, q: "Pronumele posesiv are forme speciale pentru persoana a III-a plural (posesorii „ei”).", a: false, e: "Nu are; folosim genitivul pronumelui personal: al lor, a lor."}
+- {id: "ro4k-m3", at: functii, sec: functii, t: mcq, q: "„Cana aceasta este a ta.” Funcția lui „a ta”:", o: ["nume predicativ", "subiect", "complement direct", "atribut adjectival"], a: 0, e: "Stă după verbul copulativ „este”: nume predicativ."}
+- {id: "ro4k-m4", at: functii, sec: functii, t: mcq, q: "„Le-am dat alor tăi rețeta.” Cazul și funcția lui „alor tăi”:", o: ["D., complement indirect", "G., atribut", "N., subiect", "Ac., complement direct"], a: 0, e: "Cui am dat? alor tăi: dativ, complement indirect."}
+- {id: "ro4k-m5", at: adjectivul, sec: adjectivul, t: mcq, q: "„Telefonul său a sunat.” Ce este „său”?", o: ["adjectiv pronominal posesiv", "pronume posesiv", "pronume personal", "pronume reflexiv"], a: 0, e: "Se acordă cu „telefonul”: adjectiv pronominal posesiv, atribut adjectival."}
+- {id: "ro4k-m6", at: analiza, sec: analiza, t: mcq, q: "Care formă e scrisă corect?", o: ["ai voștri", "ai voștrii", "ai vostrii", "a-i voștri"], a: 0, e: "Pluralul masculin: voștri, cu un singur i."}
+- {id: "ro4k-1", at: final, sec: adjectivul, t: match, q: "Potrivește cuvântul cu felul lui.", pairs: [["„a mea” din „Cartea e a mea.”", "pronume posesiv"], ["„mea” din „Cartea mea e nouă.”", "adjectiv pronominal posesiv"], ["„lui” din „Cartea lui e nouă.”", "pronume personal în genitiv"]], e: "Pronumele stă singur cu articolul posesiv; adjectivul se acordă cu substantivul; „lui” e personal în genitiv."}
+- {id: "ro4k-2", at: final, sec: functii, t: mcq, q: "„Ai mei sunt la atelier.” Funcția lui „ai mei”:", o: ["subiect", "nume predicativ", "complement indirect", "atribut"], a: 0, e: "Cine sunt la atelier? ai mei: subiect, N."}
+- {id: "ro4k-3", at: pronumele, sec: pronumele, t: tf, q: "Forma „alor noștri” este de genitiv-dativ.", a: true, e: "La G.-D. pronumele posesiv are forme cu „alor”, doar pentru mai multe obiecte posedate."}
+- {id: "ro4k-4", at: final, sec: adjectivul, t: tf, q: "Adjectivul pronominal posesiv are funcția de atribut adjectival.", a: true, e: "Determină un substantiv și se acordă cu el."}
+- {id: "ro4k-5", at: final, sec: functii, t: mcq, q: "„Pensulele alor voștri au rămas în atelier.” Funcția lui „alor voștri”:", o: ["atribut pronominal genitival", "complement indirect", "subiect", "circumstanțial de loc"], a: 0, e: "Pensulele cui? alor voștri: genitiv, atribut pronominal genitival."}
+- {id: "ro4k-6", at: final, sec: pronumele, t: mcq, q: "„a noastră” arată:", o: ["mai mulți posesori, un obiect feminin", "un posesor, mai multe obiecte", "un posesor, un obiect masculin", "mai mulți posesori, mai multe obiecte masculine"], a: 0, e: "„noastră” = posesorii noi; „a” = un obiect, feminin."}
+- {id: "ro4k-7", at: final, sec: analiza, t: mcq, q: "Corectează: „Colega mia i-a chemat pe ai voștrii.”", o: ["Colega mea i-a chemat pe ai voștri.", "Colega mia ia chemat pe ai voștri.", "Colega mea ia chemat pe ai voștrii.", "Enunțul e corect."], a: 0, e: "mea (nu mia), i-a (cu cratimă), voștri (un singur i)."}

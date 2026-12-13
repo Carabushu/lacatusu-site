@@ -1,0 +1,119 @@
+slug: textul-oral
+titlu: "Strategii de concepere și de înțelegere a textului oral"
+eticheta: "Limba română · Unitatea 4 · Lecția 9 din 19"
+intrebare: "Cum faci ca ideile tale să se lege, nu să sune ca o listă de propoziții?"
+intro: "Un text oral bun e **unitar**: enunțurile se leagă între ele. Afli trei procedee: **repetarea**, **reformularea** și **conectorii**, și ce exprimă fiecare conector (confirmare, cauză, concesie, concluzie...)."
+durata: cam 25 de minute
+descriere: "Strategii de concepere și de comprehensiune a textului oral pentru clasa a VII-a: legătura dintre enunțuri prin repetare, reformulare (sinonime, adjectiv transformat în substantiv, verb transformat în substantiv, schimbarea formei verbului) și conectori (confirmare, cauză, concesie, rectificare, obiecție, dezacord, concluzie, adaos, schimbarea temei)."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei balonașe de dialog legate între ele prin lanțuri">
+  <g fill="#fff"><rect x="40" y="70" width="140" height="70" rx="18"/><rect x="220" y="165" width="140" height="70" rx="18"/><rect x="40" y="260" width="140" height="70" rx="18"/></g>
+  <g fill="none" stroke="#fff" stroke-width="8"><ellipse cx="200" cy="140" rx="22" ry="12" transform="rotate(35 200 140)"/><ellipse cx="200" cy="262" rx="22" ry="12" transform="rotate(-35 200 262)"/></g>
+  <g stroke="#1e6b3a" stroke-width="6" stroke-linecap="round"><path d="M65 105 H155 M245 200 H335 M65 295 H155"/></g>
+  </svg>
+ghiceste:
+  intrebare: "Un copil spune: „Ia uite, toate păsările se bucură de venirea primăverii!”. Celălalt răspunde: „Într-adevăr, sosirea ei a binedispus toată natura!”. Ce face „într-adevăr”?"
+  variante: "a) Leagă replicile și confirmă ce s-a spus · b) Contrazice · c) Schimbă subiectul"
+  raspuns: |
+    **a)** „Într-adevăr” este un **conector** care exprimă **confirmarea**. Mai observă: a doua replică spune același lucru cu alte cuvinte (**reformulare**): *venirea* → *sosirea*, *se bucură* → *a binedispus*. Așa se leagă un text.
+sectiuni:
+- id: repetarea
+  titlu: "Repetarea și reformularea"
+  toc: Repetarea
+  md: |
+    Părțile unui act de comunicare trebuie să fie **unitare**. Ca să lege enunțurile, vorbitorul poate folosi:
+
+    :::cards
+    **Repetarea** unui cuvânt (întreg sau parțial): „Am **așteptat** în același loc. **Așteptarea** n-a durat mult.” Sau a unei structuri: „Lucian a citit mult și a reflectat, David a citit mult și a aplicat.”
+    **Reformularea** spui același conținut în altă formă.
+    :::
+
+    | Procedeul de reformulare | Înainte | După |
+    |---|---|---|
+    | **sinonime** | Stăteau într-o **casă** dărăpănată. | **Locuința** lor era dărăpănată. |
+    | **adjectiv → substantiv** | patrimoniul cultural **bogat** | **bogăția** patrimoniului |
+    | **verb → substantiv** | Este interzis să **traversezi** pe roșu. | **Traversarea** pe roșu este interzisă. |
+    | **schimbarea formei verbului** | Echipa școlii **a câștigat** medalia. | Medalia **a fost câștigată** de echipa școlii. |
+
+    [[mini]]
+- id: conectorii
+  titlu: "Conectorii și ce exprimă"
+  toc: Conectorii
+  md: |
+    **Conectorii** sunt cuvinte sau grupuri de cuvinte care fac **legătura de sens** între enunțuri și contextul comunicării:
+
+    | Exprimă | Conectori |
+    |---|---|
+    | **confirmarea** | într-adevăr |
+    | **cauza** | pentru că, de aici, de aceea |
+    | **concesia** | totuși, cu toate acestea |
+    | **rectificarea / clarificarea** | de fapt, în fine, mai bine zis |
+    | **obiecția** | dar, păi |
+    | **dezacordul** | dimpotrivă, însă |
+    | **concluzia** | așa că, așadar, deci |
+    | **adaosul** | în plus, mai mult, de altfel, și |
+    | **schimbarea temei** | în schimb, iar |
+
+    [[lab conectori]]
+
+    :::box Exemplu rezolvat
+    *Cerința*: Ce exprimă conectorul? „Nu a spus nimic. **Cu toate acestea**, a văzut tot ce s-a întâmplat.” *Răspuns*: **concesia**: deși nu a vorbit (ceea ce te-ar face să crezi că n-a observat), totuși a văzut tot.
+    :::
+
+    [[mini]]
+- id: exersare
+  titlu: "Exersează: povestea în lanț"
+  toc: Exersează
+  md: |
+    Un joc din manual: un elev începe să povestească o întâmplare cunoscută de toată clasa, apoi numește un coleg care continuă, **pornind cu un conector**, și tot așa până la final. Încearcă și acasă, cu familia:
+
+    :::chain
+    - „Ieri am mers la bunici cu trenul.”
+    - „**Așadar**, ne-am trezit la cinci dimineața...” (concluzie)
+    - „**Totuși**, n-am întârziat...” (concesie)
+    - „**În plus**, în tren am cunoscut un câine foarte vorbăreț...” (adaos)
+    - „**De fapt**, vorbăreț era stăpânul lui!” (rectificare)
+    :::
+
+    Ca **ascultător**, conectorii te ajută să **înțelegi** textul oral: „totuși” anunță o surpriză, „deci” anunță concluzia, „de fapt” anunță o corectare.
+
+    :::ro Conectori pe care îi auzi la radio
+    Ascultă buletinul de știri de la Radio România Actualități sau o emisiune de dezbateri: crainicii folosesc des „**în schimb**”, „**pe de altă parte**”, „**așadar**”, ca să treacă de la o știre la alta și să lege ideile. Numără-i timp de cinci minute!
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Legătura dintre enunțurile unui text oral se face prin **repetare**, **reformulare** și **conectori**."
+- "**Repetarea**: același cuvânt (sau înrudit) ori aceeași structură sintactică."
+- "**Reformularea**: sinonime; adjectiv → substantiv; verb → substantiv; schimbarea formei verbului (a câștigat → a fost câștigată)."
+- "**Conectorii** exprimă: confirmarea (într-adevăr), cauza (pentru că), concesia (totuși), rectificarea (de fapt), obiecția (dar, păi), dezacordul (dimpotrivă), concluzia (deci, așadar), adaosul (în plus), schimbarea temei (în schimb)."
+- "Ca ascultător, conectorii îți arată încotro merge textul."
+greseli:
+- ["„Totuși” exprimă cauza.", "„Totuși” exprimă concesia; cauza o exprimă „pentru că”, „de aceea”."]
+- ["Reformularea schimbă sensul enunțului.", "Reformularea păstrează conținutul, schimbă doar forma."]
+- ["„Deci” adaugă o informație nouă.", "„Deci” exprimă concluzia; adaosul îl exprimă „în plus”, „mai mult”."]
+- ["Repetarea e mereu o greșeală de exprimare.", "Repetarea voită leagă enunțurile; greșeala e repetiția inutilă, din neatenție."]
+glosar:
+- [conector, "cuvânt sau grup de cuvinte care leagă enunțurile și arată relația dintre ele"]
+- [reformulare, "spunerea aceluiași conținut în altă formă"]
+- [concesie, "relație în care ceva se întâmplă în ciuda unui obstacol (totuși)"]
+- [rectificare, "corectarea a ceea ce s-a spus (de fapt)"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea IV, Lecția 9 (Repere despre repetare, reformulare și conectori, exercițiile)."
+- "Exemplele din pagină și din laborator sunt create pentru exercițiu."
+linkuri_subsol:
+- [narativ-oral.html, "Lecția anterioară: Structura textului narativ oral"]
+- [pronumele-personal.html, "Lecția următoare: Pronumele personal, de politețe, reflexiv"]
+intrebari:
+- {id: "ro4i-m1", at: repetarea, sec: repetarea, t: mcq, q: "„Este interzis să traversezi pe roșu.” → „Traversarea pe roșu este interzisă.” Ce procedeu s-a folosit?", o: ["transformarea verbului în substantiv", "sinonimia", "schimbarea temei", "repetarea structurii"], a: 0, e: "„a traversa” devine „traversarea”."}
+- {id: "ro4i-m2", at: repetarea, sec: repetarea, t: tf, q: "„Echipa a câștigat medalia” → „Medalia a fost câștigată de echipă” este o reformulare prin schimbarea formei verbului.", a: true, e: "Conținutul e același; verbul trece de la forma activă la cea pasivă."}
+- {id: "ro4i-m3", at: conectorii, sec: conectorii, t: mcq, q: "„Ai citit toate cărțile lui, așa că poți să-mi recomanzi una.” „Așa că” exprimă:", o: ["concluzia", "concesia", "confirmarea", "dezacordul"], a: 0, e: "Din faptul că ai citit tot rezultă că poți recomanda: concluzie."}
+- {id: "ro4i-m4", at: conectorii, sec: conectorii, t: mcq, q: "„Era neatent la chimie. În fine, era atent doar la ce îl interesa.” „În fine” exprimă:", o: ["rectificarea / clarificarea", "cauza", "adaosul", "confirmarea"], a: 0, e: "Vorbitorul își corectează și precizează afirmația."}
+- {id: "ro4i-m5", at: exersare, sec: exersare, t: tf, q: "Conectorii îl ajută și pe ascultător să înțeleagă încotro merge textul.", a: true, e: "„Totuși” anunță o surpriză, „deci” o concluzie, „de fapt” o corectare."}
+- {id: "ro4i-1", at: final, sec: conectorii, t: match, q: "Potrivește conectorul cu ce exprimă.", pairs: [["într-adevăr", "confirmarea"], ["totuși", "concesia"], ["în plus", "adaosul"]], e: "Fiecare conector arată o anumită relație între enunțuri."}
+- {id: "ro4i-2", at: final, sec: conectorii, t: mcq, q: "Care conector exprimă dezacordul?", o: ["dimpotrivă", "în plus", "într-adevăr", "așadar"], a: 0, e: "„Dimpotrivă” (și „însă”) arată că vorbitorul nu e de acord."}
+- {id: "ro4i-3", at: final, sec: repetarea, t: mcq, q: "„Stăteau într-o casă dărăpănată.” → „Locuința lor era dărăpănată.” Procedeul este:", o: ["reformulare prin sinonime", "repetare integrală", "conector de cauză", "schimbarea temei"], a: 0, e: "„casă” → „locuință”: sinonime."}
+- {id: "ro4i-4", at: final, sec: conectorii, t: tf, q: "„Pentru că” și „de aceea” exprimă cauza.", a: true, e: "Așa îi clasifică manualul."}
+- {id: "ro4i-5", at: final, sec: repetarea, t: mcq, q: "„Orașul e cunoscut pentru patrimoniul bogat.” → „... pentru bogăția patrimoniului.” Ce s-a transformat?", o: ["un adjectiv în substantiv", "un verb în substantiv", "un substantiv în verb", "nimic"], a: 0, e: "„bogat” (adjectiv) → „bogăția” (substantiv)."}
+- {id: "ro4i-6", at: final, sec: conectorii, t: mcq, q: "„Eu am ales matematica. Sora mea, în schimb, iubește desenul.” „În schimb” exprimă:", o: ["schimbarea temei", "confirmarea", "concluzia", "cauza"], a: 0, e: "Trece de la vorbitor la sora lui: altă temă."}
+- {id: "ro4i-7", at: final, sec: repetarea, t: tf, q: "Reformularea înseamnă să spui altceva decât ai spus înainte.", a: false, e: "Reformularea spune același conținut, în altă formă."}

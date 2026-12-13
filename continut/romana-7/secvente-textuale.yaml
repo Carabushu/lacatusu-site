@@ -1,0 +1,116 @@
+slug: secvente-textuale
+titlu: "Structuri textuale: secvențe narative, descriptive, dialogate, explicative"
+eticheta: "Limba română · Unitatea 4 · Lecția 19 din 19"
+intrebare: "Cum transformi o știre despre dinozauri într-o poveste captivantă?"
+intro: "Un text bun nu e făcut dintr-o singură bucată: povestești (**secvență narativă**), descrii (**descriptivă**), lași personajele să vorbească (**dialogată**) și explici (**explicativă**). Înveți semnele fiecărei secvențe și cum le **îmbini** într-o compunere."
+durata: cam 30 de minute
+descriere: "Structuri textuale pentru clasa a VII-a: secvența narativă, descriptivă, dialogată și explicativă (rol și mărci), integrarea părților într-o compunere narativă, planul, grila de evaluare, exemplu pornind de la articolul despre dispariția dinozaurilor."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Patru piese de puzzle care se îmbină">
+  <g fill="#fff"><path d="M60 60 H190 V110 a20 20 0 0 1 0 40 V190 H60Z"/><path d="M210 60 H340 V190 H290 a20 20 0 0 0 -40 0 H210Z" opacity=".85"/><path d="M60 210 H110 a20 20 0 0 0 40 0 H190 V340 H60Z" opacity=".85"/><path d="M210 210 V250 a20 20 0 0 1 0 40 V340 H340 V210Z"/></g>
+  <g stroke="#1e6b3a" stroke-width="6" stroke-linecap="round" fill="none"><path d="M85 100 H160 M85 125 H140"/><circle cx="275" cy="120" r="22"/><path d="M85 260 H120 M85 285 H160"/><path d="M240 260 L270 300 L300 250"/></g>
+  </svg>
+ghiceste:
+  intrebare: "„Mai întâi se modelează petalele, apoi se lipesc de codiță și, în cele din urmă, se lasă la uscat.” Ce fel de secvență este?"
+  variante: "a) Narativă · b) Explicativă · c) Dialogată"
+  raspuns: |
+    **b) Explicativă.** Explică **cum** se face un obiect, pe **etape**, cu cuvinte ca *mai întâi, apoi, în cele din urmă*. Secvența explicativă răspunde la întrebările „**Cum?**” sau „**De ce?**”.
+sectiuni:
+- id: tipuri
+  titlu: "Cele patru tipuri de secvențe"
+  toc: Tipurile
+  md: |
+    Un **text** este un ansamblu de enunțuri organizate într-un **întreg coerent**. Într-un text în care domină narațiunea pot apărea și alte **secvențe**:
+
+    | Secvența | Ce face | După ce o recunoști |
+    |---|---|---|
+    | **narativă** | prezintă întâmplări într-o ordine logică și temporală, până la un deznodământ | un **narator** (atotștiutor, implicat sau martor); persoana a III-a sau I |
+    | **descriptivă** | prezintă trăsăturile unor persoane, obiecte, fenomene, peisaje; conturează locul și timpul | cuvinte din același **câmp lexical**; multe **grupuri nominale** (substantiv + adjectiv); verbe la **prezent** sau **imperfect** |
+    | **dialogată** | reproduce cuvintele personajelor; dezvăluie direct gânduri, sentimente, atitudini | **verbe de declarație** (a spune, a întreba, a șopti); **linie de dialog** sau ghilimele; punctuație pentru intonație (. ? !) |
+    | **explicativă** | dă informațiile necesare ca să înțelegi o acțiune, un fenomen, un personaj; cauze, caracteristici, etape | răspunde la „**De ce?**” / „**Cum?**”; **mai întâi, apoi, în cele din urmă, în consecință, pentru că, deoarece**; definiții, exemple, comparații, reformulări |
+
+    [[lab secvente]]
+
+    [[mini]]
+- id: integrarea
+  titlu: "Integrarea părților într-o compunere"
+  toc: Integrarea
+  md: |
+    Secvențele se pot combina în **foarte multe feluri**, în texte literare sau nonliterare. Manualul propune un exercițiu de grup: porniți de la un articol de știință și scrieți o **compunere narativă** cu câte o secvență **descriptivă**, **dialogată** și **explicativă**.
+
+    :::chain
+    - Stabiliți **subiectul**: ce se întâmplă, unde, când, ce declanșează acțiunea, cine participă, cine povestește.
+    - Scrieți **planul** narațiunii.
+    - Decideți **unde** intră fiecare secvență: ce descrieți? cine dialoghează? cine explică (naratorul, un personaj)?
+    - Împărțiți sarcinile; documentați-vă pentru descriere și explicație.
+    - **Asamblați** textul și citiți-l ca să vedeți dacă e logic.
+    - **Rescrieți**: armonizați părțile, corectați ortografia, dezacordurile.
+    - Găsiți un **titlu** care stârnește interesul.
+    :::
+
+    :::sci Articolul de pornire: un „ghinion colosal”
+    Paleontologul **Steve Brusatte** (Universitatea din Edinburgh) susține că dinozaurii au dispărut din cauza unui **cumul de factori**: asteroidul de circa **10 km** care a lovit Pământul acum **66 de milioane de ani** a venit într-un moment în care ecosistemele erau deja slăbite (vulcanism intens, schimbări ale nivelului mării și ale temperaturii). Tema unității, norocul și ghinionul, apare și în știință.
+    :::
+
+    [[mini]]
+- id: grila
+  titlu: "Grila de evaluare și un exemplu"
+  toc: Grila
+  md: |
+    Verifică-ți compunerea cu întrebările din grila manualului:
+
+    :::cards
+    **Structura narativă** situație inițială, element declanșator, întâmplări, deznodământ?
+    **Descriere** a locului, a personajelor, a unui fenomen sau obiect?
+    **Dialog** între două sau mai multe personaje?
+    **Explicație** convingătoare despre fenomenul ales?
+    **Legătura** armonioasă între părți? **Titlu** incitant?
+    **Corectitudine** gramatică, ortografie, punctuație, așezare în pagină.
+    :::
+
+    :::box Exemplu rezolvat: patru secvențe în șase rânduri
+    *(narativă)* Am coborât primii din autocar și am fugit spre panoul cu oase uriașe. *(descriptivă)* În vitrina luminată stătea un craniu lung, cenușiu, cu dinți ascuțiți ca niște cuie. *(dialogată)* — De ce sunt atât de mici oasele astea? am întrebat-o pe ghidă. *(explicativă)* — Pentru că pe insula de atunci hrana era puțină, așa că animalele mari au devenit, în timp, mai mici, ne-a explicat ea.
+    :::
+
+    :::ro Dinozaurii pitici din Țara Hațegului
+    La sfârșitul erei dinozaurilor, zona **Hațegului** era o insulă. Baronul **Franz Nopcsa** a observat, la începutul secolului al XX-lea, că dinozaurii de aici erau **mult mai mici** decât rudele lor de pe continente și a explicat fenomenul prin **viața pe o insulă** cu hrană puțină (**nanism insular**). Azi, **Geoparcul Țara Hațegului** face parte din rețeaua UNESCO a geoparcurilor globale.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Un **text** e un ansamblu coerent de enunțuri; poate îmbina mai multe **secvențe**."
+- "**Narativă**: întâmplări în ordine, narator, persoana a III-a sau I."
+- "**Descriptivă**: trăsături, cadru; grupuri nominale, câmp lexical, verbe la prezent sau imperfect."
+- "**Dialogată**: replicile personajelor; verbe de declarație, linie de dialog, punctuație."
+- "**Explicativă**: De ce? Cum?; cauze, etape; mai întâi, apoi, pentru că, deoarece; definiții, exemple, comparații."
+- "**Integrarea**: plan, locul fiecărei secvențe, asamblare, rescriere, titlu; verificare cu grila."
+greseli:
+- ["Orice fragment cu verbe la trecut e narativ.", "Descrierea poate folosi imperfectul („Pădurea era deasă”): uită-te la ce face fragmentul."]
+- ["Secvența explicativă apare doar în manuale de știință.", "Apare și în texte literare, când naratorul sau un personaj explică ceva."]
+- ["Dialogul se poate scrie fără niciun semn.", "Replicile se marchează cu linie de dialog sau ghilimele."]
+glosar:
+- [secvență textuală, "fragment dintr-un text cu un anumit rol: narativ, descriptiv, dialogat, explicativ"]
+- [câmp lexical, "cuvinte care se referă la aceeași temă"]
+- [verb de declarație, "verb care introduce vorbele cuiva (a spune, a întreba, a șopti)"]
+- [coerență, "legătura logică dintre părțile unui text"]
+- [nanism insular, "micșorarea în timp a animalelor mari care trăiesc pe insule"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea IV, Lecția 19 (Repere despre secvențe, aplicația cu articolul despre dinozauri, grila de evaluare)."
+- "[Hațeg Island](https://en.wikipedia.org/wiki/Ha%C8%9Beg_Island) (Wikipedia): insula Hațeg, Franz Nopcsa, nanismul insular."
+- "[Hațeg Country UNESCO Global Geopark](https://en.wikipedia.org/wiki/Ha%C8%9Beg_Country_Dinosaurs_Geopark) (Wikipedia)."
+- "Fragmentele din laborator: I.L. Caragiale, *Două loturi* (domeniul public) și exemple create pentru exercițiu."
+linkuri_subsol:
+- [combinatii-pronume.html, "Lecția anterioară: Pronumele în enunț"]
+- [cu-noroc-fara-noroc.html, "Recapitulare: Cu noroc, fără noroc"]
+intrebari:
+- {id: "ro4s-m1", at: tipuri, sec: tipuri, t: mcq, q: "„— Unde mi-e jacheta? strigă Lefter.” Ce fel de secvență este?", o: ["dialogată", "descriptivă", "explicativă", "narativă"], a: 0, e: "Replică cu linie de dialog și verb de declarație („strigă”)."}
+- {id: "ro4s-m2", at: tipuri, sec: tipuri, t: tf, q: "În secvența descriptivă predomină grupurile nominale (substantiv + adjectiv).", a: true, e: "Descrierea fixează detaliile concrete prin substantive și adjective."}
+- {id: "ro4s-m3", at: integrarea, sec: integrarea, t: mcq, q: "Ce faci după ce ai asamblat părțile compunerii?", o: ["o citești și o rescrii, armonizând părțile", "o predai imediat", "ștergi dialogul", "schimbi subiectul"], a: 0, e: "Rescrierea corectează legăturile, ortografia și dezacordurile."}
+- {id: "ro4s-m4", at: grila, sec: grila, t: mcq, q: "„Pentru că hrana era puțină, animalele au devenit mai mici.” Ce secvență este?", o: ["explicativă", "dialogată", "descriptivă", "narativă"], a: 0, e: "Explică o cauză („pentru că”): răspunde la „De ce?”."}
+- {id: "ro4s-1", at: final, sec: tipuri, t: match, q: "Potrivește secvența cu marca ei.", pairs: [["dialogată", "linie de dialog, verb de declarație"], ["explicativă", "mai întâi, apoi, pentru că"], ["descriptivă", "substantiv + adjectiv, verbe la imperfect"]], e: "Secvența narativă are narator și acțiuni în ordine."}
+- {id: "ro4s-2", at: final, sec: tipuri, t: mcq, q: "La ce întrebări răspunde secvența explicativă?", o: ["De ce? Cum?", "Cine vorbește?", "Cum arată?", "Ce a spus?"], a: 0, e: "Precizează cauze, caracteristici, etape."}
+- {id: "ro4s-3", at: final, sec: tipuri, t: tf, q: "Secvența narativă prezintă întâmplări într-o ordine logică și temporală.", a: true, e: "Urmărește o înlănțuire de evenimente cu un deznodământ."}
+- {id: "ro4s-4", at: final, sec: tipuri, t: mcq, q: "„Odaia avea două paturi, o masă și o sobiță de tuci.” Ce secvență este?", o: ["descriptivă", "narativă", "dialogată", "explicativă"], a: 0, e: "Prezintă detaliile unui loc."}
+- {id: "ro4s-5", at: final, sec: tipuri, t: tf, q: "Un text literar nu poate conține secvențe explicative.", a: false, e: "Secvențele se combină în orice fel, în texte literare și nonliterare."}
+- {id: "ro4s-6", at: final, sec: tipuri, t: mcq, q: "Care e un verb de declarație?", o: ["a șopti", "a alerga", "a dormi", "a construi"], a: 0, e: "Introduce vorbele cuiva: a spune, a întreba, a șopti, a zice."}
+- {id: "ro4s-7", at: final, sec: integrarea, t: mcq, q: "Ce element NU e cerut de grila de evaluare a compunerii?", o: ["o poezie la final", "o secvență descriptivă", "o secvență dialogată", "un titlu incitant"], a: 0, e: "Grila cere structură narativă, descriere, dialog, explicație, legătura părților, titlu, corectitudine."}

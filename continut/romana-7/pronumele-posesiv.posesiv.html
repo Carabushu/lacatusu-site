@@ -1,0 +1,30 @@
+<style>#lab-pos .txt2{font-size:17px;line-height:2.5;background:var(--bg);border-radius:8px;padding:10px 14px;margin:0 0 10px}#lab-pos .tw{font:inherit;font-size:17px;min-height:38px;line-height:1.45;text-align:left;padding:4px 6px;margin:0 1px;border-radius:6px;border:2px dashed var(--acc);background:transparent;color:var(--ink);cursor:pointer}#lab-pos .tw.cur{background:#ffd166;color:#10131a;border-style:solid}#lab-pos .tw.ok{border:2px solid var(--good);background:transparent}#lab-pos .tw.sel{background:var(--acc);color:#fff}#lab-pos .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}#lab-pos .zones{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-pos .zones button{min-height:64px;font-weight:700;border:2px solid var(--acc)}#lab-pos .ord li{margin:6px 0}</style><div class="lab" id="lab-pos">
+<h3>Laborator: pronume sau adjectiv posesiv?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: clasifică</button></div>
+<p class="txt2">Bunica <button class="tw">mea</button> a primit de la bunica <button class="tw">sa</button> un serviciu de porțelan.</p><p class="txt2">„Într-o zi, serviciul acesta va fi <button class="tw">al tău</button>”, mi-a spus bunica.</p><p class="txt2">Mi-am pierdut stiloul. Mi-l împrumuți pe <button class="tw">al tău</button>?</p><p class="txt2">Telefonul <button class="tw">său</button> a sunat; telefonul <button class="tw">lui</button> a tăcut.</p><p class="txt2"><button class="tw">Alor tăi</button> le plac cireșele. Prietenii <button class="tw">mei</button> au venit la film. Eu mă gândesc la <button class="tw">ai noștri</button>.</p><div class="ctrl"></div>
+<div class="out" aria-live="polite">Atinge un cuvânt încadrat ca să-i afli felul, cazul și funcția sintactică.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Truc: dacă are în față articolul posesiv (al, a, ai, ale, alor) și stă singur, e pronume; dacă stă lângă substantiv și se acordă cu el, e adjectiv.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-pos'), out = lab.querySelector('.out'), C = {"pron": "pronume posesiv", "adj": "adjectiv pronominal posesiv", "pers": "pronume personal în genitiv"}, T = [["adj", "Adjectiv pronominal posesiv: determină substantivul „bunica”, se acordă cu el (feminin, singular, N.). Un posesor (pers. I), un obiect posedat. Atribut adjectival."], ["adj", "Adjectiv pronominal posesiv: determină „bunica” (feminin, singular, Ac., după prepoziția „de la”). Un posesor (pers. a III-a). Atribut adjectival."], ["pron", "Pronume posesiv (articolul posesiv „al” + forma „tău”), N., nume predicativ: înlocuiește și obiectul (serviciul), și posesorul (tu)."], ["pron", "Pronume posesiv, Ac. cu prepoziția „pe”, complement direct (dublat de „-l”)."], ["adj", "Adjectiv pronominal posesiv, atribut adjectival: se acordă cu „telefonul”."], ["pers", "Pronume personal, persoana a III-a, G., atribut pronominal genitival. Nu e posesiv: forma nu se acordă cu „telefonul”."], ["pron", "Pronume posesiv, D. plural („alor”), complement indirect: cui le plac cireșele?"], ["adj", "Adjectiv pronominal posesiv, masculin plural, N., atribut adjectival."], ["pron", "Pronume posesiv, Ac. cu prepoziția „la”, complement prepozițional: la cine mă gândesc?"]], START = "Atinge un cuvânt încadrat ca să-i afli felul, cazul și funcția sintactică.";
+const tw = [...lab.querySelectorAll('.tw')], ctrl = lab.querySelector('.ctrl');
+let mode = 'ex', i = 0, score = 0, miss = false;
+ctrl.innerHTML = Object.keys(C).map(k => `<button data-c="${k}">${C[k]}</button>`).join('');
+const say = (k, pre) => { const t = T[k]; out.innerHTML = (pre || '') + `<b>${tw[k].textContent}</b> → <b>${C[t[0]]}</b>. ${t[1]}`; };
+const setCur = () => { tw.forEach((b, k) => b.classList.toggle('cur', mode === 'joc' && k === i));
+  if (mode === 'joc' && i < tw.length) { tw[i].scrollIntoView({block: 'nearest'}); out.innerHTML = `Cuvântul marcat cu galben: <b>${tw[i].textContent}</b>. Ce este? Alege de pe butoane.`; } };
+tw.forEach((b, k) => b.addEventListener('click', () => { if (mode === 'ex') { tw.forEach(x => x.classList.remove('sel')); b.classList.add('sel'); say(k); } }));
+ctrl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+  if (mode === 'ex') { const ks = tw.map((x, k) => k).filter(k => T[k][0] === b.dataset.c); tw.forEach((x, k) => x.classList.toggle('sel', ks.includes(k)));
+    out.innerHTML = ks.length ? `<b>${C[b.dataset.c]}</b> în text: ${ks.map(k => tw[k].textContent).join(', ')}.` : `Nu există <b>${C[b.dataset.c]}</b> în textul acesta.`; return; }
+  if (i >= tw.length) return;
+  if (T[i][0] === b.dataset.c) { if (!miss) score++; miss = false; tw[i].classList.add('ok'); say(i, '<span style="color:var(--good)">✔ Corect.</span> '); i++;
+    if (i === tw.length) { tw.forEach(x => x.classList.remove('cur')); out.innerHTML += `<br><b>Gata: ${score} din ${tw.length} din prima încercare.</b>`; } else { const msg = out.innerHTML; setCur(); out.innerHTML = msg + `<br>Următorul: <b>${tw[i].textContent}</b>.`; } }
+  else { miss = true; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${tw[i].textContent}</b> nu este „${C[b.dataset.c]}”. Mai încearcă.`; } }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  i = 0; score = 0; miss = false; tw.forEach(x => x.classList.remove('ok', 'sel', 'cur'));
+  if (mode === 'joc') setCur(); else out.innerHTML = START; }));
+}
+</script>

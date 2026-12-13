@@ -1,0 +1,30 @@
+<style>#lab-povestea .txt2{font-size:17px;line-height:2.5;background:var(--bg);border-radius:8px;padding:10px 14px;margin:0 0 10px}#lab-povestea .tw{font:inherit;font-size:17px;min-height:38px;line-height:1.45;text-align:left;padding:4px 6px;margin:0 1px;border-radius:6px;border:2px dashed var(--acc);background:transparent;color:var(--ink);cursor:pointer}#lab-povestea .tw.cur{background:#ffd166;color:#10131a;border-style:solid}#lab-povestea .tw.ok{border:2px solid var(--good);background:transparent}#lab-povestea .tw.sel{background:var(--acc);color:#fff}#lab-povestea .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}#lab-povestea .zones{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-povestea .zones button{min-height:64px;font-weight:700;border:2px solid var(--acc)}#lab-povestea .ord li{margin:6px 0}</style><div class="lab" id="lab-povestea">
+<h3>Laborator: părțile unei povestiri orale</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește partea</button></div>
+<div class="ctrl"></div><div class="zones"></div>
+<div class="out" aria-live="polite">Ana îi povestește prietenei ei ce i s-a întâmplat. Atinge fiecare replică ca să vezi ce parte a povestirii orale este.</div>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-povestea'), out = lab.querySelector('.out'), T = [["„Sâmbăta trecută eram cu bunicul în piață, la Obor.”", "imp", "Afli cine (Ana și bunicul), când (sâmbăta trecută) și unde (în piață)."], ["„Aveam la mine doar banii de autobuz.”", "imp", "Un detaliu despre situația de la început, important pentru ce urmează."], ["„Deodată, văd pe jos un portofel plin de acte.”", "des", "Începe întâmplarea propriu-zisă: „Ce s-a întâmplat?”."], ["„Am întrebat la toate tarabele dacă l-a pierdut cineva.”", "des", "Șirul de acțiuni continuă."], ["„O doamnă a venit alergând: era al ei!”", "dez", "Răspunde la „Cum s-a terminat?”."], ["„De atunci cred că norocul ți-l mai faci și singur.”", "ev", "Povestitoarea spune ce înseamnă pentru ea întâmplarea."], ["„Cam așa a fost. Asta e tot.”", "ev", "Formulă care întoarce discuția în prezent și închide povestirea."]], Z = {"imp": "împrejurările (cine, când, unde)", "des": "desfășurarea întâmplărilor", "dez": "deznodământul", "ev": "evaluarea (ce înseamnă pentru mine)"}, START = "Ana îi povestește prietenei ei ce i s-a întâmplat. Atinge fiecare replică ca să vezi ce parte a povestirii orale este.";
+let mode = 'ex', cur = null, done = new Set(), first = new Set(), score = 0;
+const box = lab.querySelector('.ctrl'), zb = lab.querySelector('.zones');
+zb.innerHTML = Object.keys(Z).map(k => `<button data-z="${k}">${Z[k]}</button>`).join('');
+const draw = () => { box.innerHTML = T.map((t, k) => `<button data-t="${k}" aria-pressed="${k === cur}" ${done.has(k) ? 'disabled style="opacity:.45"' : ''}>${t[0]}</button>`).join('');
+  box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => pick(+b.dataset.t))); };
+const pick = k => { cur = k; draw();
+  if (mode === 'ex') out.innerHTML = `<b>${T[k][0]}</b> → <b>${Z[T[k][1]]}</b>. ${T[k][2]}`;
+  else out.innerHTML = `Ai ales <b>${T[k][0]}</b>. Acum atinge categoria potrivită.`; };
+zb.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { const z = b.dataset.z;
+  if (mode === 'ex') { out.innerHTML = `<b>${Z[z]}:</b> ${T.filter(t => t[1] === z).map(t => t[0]).join('; ')}.`; return; }
+  if (cur === null) { out.innerHTML = 'Alege întâi un cartonaș, apoi categoria.'; return; }
+  if (T[cur][1] === z) { if (!first.has(cur)) score++; done.add(cur); out.innerHTML = `<span style="color:var(--good)">✔ Corect:</span> <b>${T[cur][0]}</b> → ${Z[z]}. ${T[cur][2]}`; cur = null; draw();
+    if (done.size === T.length) out.innerHTML += `<br><b>Gata: ${score} din ${T.length} din prima încercare.</b>`; }
+  else { first.add(cur); out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${T[cur][0]}</b> nu merge la „${Z[z]}”. Mai încearcă.`; } }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  cur = null; done = new Set(); first = new Set(); score = 0; draw();
+  out.innerHTML = mode === 'joc' ? 'Alege un cartonaș, apoi categoria în care se potrivește. Fă-le pe toate!' : START; }));
+draw();
+}
+</script>

@@ -1,0 +1,104 @@
+slug: pronumele-negativ
+titlu: "Pronumele și adjectivul pronominal negativ"
+eticheta: "Limba română · Unitatea 4 · Lecția 16 din 19"
+intrebare: "„Nimeni nu a venit”: două negații nu se anulează, ca la matematică?"
+intro: "În română, nu! **Pronumele negativ** (nimeni, nimic, niciunul, niciuna) apare **numai în enunțuri negative**, deci alături de „nu”. Înveți formele, funcțiile, acordul la singular și **adjectivul negativ** *niciun, nicio*, scris **într-un cuvânt**."
+durata: cam 25 de minute
+descriere: "Pronumele și adjectivul pronominal negativ pentru clasa a VII-a: formele (nimeni, nimic, niciunul, niciuna), enunțul negativ și negația dublă, acordul la singular cu nimeni și nimic, funcțiile sintactice pe cazuri, adjectivul negativ niciun, nicio (atribut adjectival), scrierea într-un cuvânt."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un scaun gol și un cerc tăiat">
+  <circle cx="200" cy="180" r="110" fill="none" stroke="#fff" stroke-width="14"/>
+  <path d="M122 102 L278 258" stroke="#fff" stroke-width="14" stroke-linecap="round"/>
+  <g fill="#fff" opacity=".8"><rect x="160" y="150" width="80" height="14" rx="4"/><rect x="160" y="90" width="12" height="74"/><rect x="164" y="164" width="10" height="60"/><rect x="226" y="164" width="10" height="60"/></g>
+  <path d="M60 330 H340" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  </svg>
+ghiceste:
+  intrebare: "Care formă este corectă?"
+  variante: "a) Nici un elev n-a lipsit. · b) Niciun elev n-a lipsit. · c) Nici-un elev n-a lipsit."
+  raspuns: |
+    **b)** **Niciun** și **nicio** se scriu **într-un cuvânt** (regulă din DOOM2, 2005, păstrată în DOOM3). Sunt **adjective pronominale negative**, cu funcția de **atribut adjectival**: „**niciun** elev”, „**nicio** carte”.
+sectiuni:
+- id: pronumele
+  titlu: "Pronumele negativ"
+  toc: Pronumele
+  md: |
+    **Pronumele negativ** înlocuiește numele obiectelor prezentate ca **inexistente**. Formele: **nimeni**, **nimic**, **niciunul**, **niciuna** (G.-D.: nimănui, niciunuia, niciuneia, niciunora).
+
+    :::cards
+    **Doar în enunțuri negative** „**Nimeni** **n**-a ieșit.” Negația dublă (pronume + „nu”) e corectă și obligatorie în română.
+    **Acord la singular** **nimeni** și **nimic** subiecte cer verbul la singular, chiar dacă se referă la mai mulți: „Nimeni dintre ei **n-a** răspuns.”
+    :::
+
+    | Caz | Funcția | Exemplu |
+    |---|---|---|
+    | N. | **subiect** | **Nimeni** n-a ieșit afară. |
+    | N. | **nume predicativ** | Noul medic nu este **niciunul** dintre ei. |
+    | Ac. | **complement direct** | Nu observ **pe nimeni** acolo. |
+    | Ac. | **complement prepozițional** | Nu mă gândesc **la nimic** rău. |
+    | Ac. | **atribut pronominal prepozițional** | Darul **de la niciunul** nu i-a plăcut. |
+    | Ac. | **circumstanțial de loc** | N-a mers **la nimeni**. |
+    | D. | **complement indirect** | Nu i-am spus **nimănui** secretul. |
+    | G. | **atribut pronominal genitival** | Caietul **niciunuia** nu e pe masă. |
+
+    [[mini]]
+- id: adjectivul
+  titlu: "Adjectivul pronominal negativ"
+  toc: Adjectivul
+  md: |
+    Când **determină un substantiv** și se **acordă** cu el în gen, număr și caz, pronumele negativ devine **adjectiv pronominal negativ**: **niciun** (masculin și neutru), **nicio** (feminin). Funcția: **atribut adjectival**.
+
+    :::cards
+    **Niciun** număr nu pierdea.
+    **Nicio** carte nu e pe raft.
+    Nu i-am dat **niciunui** copil.
+    :::
+
+    [[lab negativ]]
+
+    :::box Exemplu rezolvat (fragment din recapitularea manualului)
+    „Roata se învârtea mereu. **Niciun** număr nu pierdea.” (C. Chiriță, *Cireșarii*) → *niciun*: **adjectiv pronominal negativ**, se acordă cu „număr” (neutru, singular, N.), **atribut adjectival**.
+
+    „Asta nu înseamnă **nimic**.” → *nimic*: **pronume negativ**, Ac., **complement direct** (ce nu înseamnă?).
+    :::
+
+    :::ro „Nici un” sau „niciun”?
+    Până în **2005**, „nici un” se scria în două cuvinte. **DOOM2** a schimbat regula: **niciun, nicio, niciunul, niciuna** se scriu legat. În cărțile vechi (de exemplu în textele lui Caragiale) vei găsi încă „nici un”. Se scrie separat doar în situații rare, când „nici” și „un” sunt cuvinte diferite: „N-am **nici un** frate, nici mai mulți” (un = numeral, opus lui „mai mulți”).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Pronumele negativ**: nimeni, nimic, niciunul, niciuna; înlocuiește obiecte prezentate ca inexistente."
+- "Apare numai în **enunțuri negative**; negația dublă (Nimeni **nu**...) e corectă."
+- "**Nimeni** și **nimic** subiecte cer verbul la **singular**."
+- "Are funcțiile substantivului: subiect, nume predicativ, complement direct, indirect (nimănui), prepozițional, circumstanțial, atribut."
+- "**Adjectivul negativ**: niciun, nicio (atribut adjectival), scrise **într-un cuvânt** (DOOM2, DOOM3)."
+greseli:
+- ["„Nici un elev n-a lipsit.”", "Corect: „Niciun elev n-a lipsit.” (într-un cuvânt)."]
+- ["„Nimeni dintre ei n-au răspuns.”", "Corect: „Nimeni dintre ei n-a răspuns.” (verb la singular)."]
+- ["„Nimeni a venit” e mai corect, fără dublă negație.", "În română, pronumele negativ cere și „nu”: „Nimeni n-a venit.”"]
+- ["„niciun” din „niciun număr” e pronume.", "E adjectiv pronominal negativ: însoțește substantivul; atribut adjectival."]
+glosar:
+- [pronume negativ, "pronume care prezintă obiectele ca inexistente (nimeni, nimic)"]
+- [enunț negativ, "enunț care neagă, cu „nu”"]
+- [adjectiv pronominal negativ, "niciun, nicio, care însoțesc un substantiv"]
+- [DOOM, "Dicționarul ortografic, ortoepic și morfologic al limbii române"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea IV, Lecția 16 (Repere și tabelul funcțiilor)."
+- "[DOOM3 pe dexonline](https://dexonline.ro/definitie/niciun): scrierea niciun, nicio."
+- "Constantin Chiriță, *Cireșarii*, vol. *Roata norocului* (citat scurt, din recapitularea manualului)."
+linkuri_subsol:
+- [pronumele-relativ.html, "Lecția anterioară: Pronumele și adjectivul pronominal relativ"]
+- [adjectivul-de-intarire.html, "Lecția următoare: Adjectivul pronominal de întărire"]
+intrebari:
+- {id: "ro4p-m1", at: pronumele, sec: pronumele, t: mcq, q: "Care NU este pronume negativ?", o: ["cineva", "nimeni", "nimic", "niciunul"], a: 0, e: "„Cineva” e pronume nehotărât."}
+- {id: "ro4p-m2", at: pronumele, sec: pronumele, t: mcq, q: "Completează corect: „Nimeni dintre ei nu ... la timp.”", o: ["a venit", "au venit", "am venit", "ați venit"], a: 0, e: "Nimeni subiect cere verbul la singular."}
+- {id: "ro4p-m3", at: pronumele, sec: pronumele, t: mcq, q: "„Nu i-am spus nimănui secretul.” Funcția lui „nimănui”:", o: ["complement indirect", "subiect", "complement direct", "atribut"], a: 0, e: "D.: cui nu i-am spus? nimănui."}
+- {id: "ro4p-m4", at: adjectivul, sec: adjectivul, t: mcq, q: "Care formă e scrisă corect?", o: ["nicio problemă", "nici o problemă", "nici-o problemă", "niciö problemă"], a: 0, e: "Adjectivul negativ se scrie într-un cuvânt: nicio."}
+- {id: "ro4p-m5", at: adjectivul, sec: adjectivul, t: tf, q: "În „Niciun număr nu pierdea”, „niciun” este adjectiv pronominal negativ.", a: true, e: "Însoțește „număr” și se acordă cu el: atribut adjectival."}
+- {id: "ro4p-1", at: final, sec: pronumele, t: tf, q: "Pronumele negative apar numai în enunțuri negative.", a: true, e: "De aceea sunt însoțite de „nu”: Nimeni nu știe."}
+- {id: "ro4p-2", at: final, sec: pronumele, t: match, q: "Potrivește pronumele negativ cu funcția lui.", pairs: [["Nimeni n-a ieșit.", "subiect"], ["Nu observ pe nimeni.", "complement direct"], ["Nu mă gândesc la nimic.", "complement prepozițional"]], e: "Funcția se află ca la substantiv, cu întrebarea potrivită."}
+- {id: "ro4p-3", at: final, sec: pronumele, t: mcq, q: "„Caietul niciunuia nu e pe masă.” Cazul și funcția lui „niciunuia”:", o: ["G., atribut pronominal genitival", "D., complement indirect", "N., subiect", "Ac., complement direct"], a: 0, e: "Caietul cui? niciunuia: genitiv."}
+- {id: "ro4p-4", at: final, sec: adjectivul, t: tf, q: "„Nici un” în două cuvinte este scrierea recomandată azi pentru adjectivul negativ.", a: false, e: "Din 2005 (DOOM2) se scrie „niciun”, într-un cuvânt."}
+- {id: "ro4p-5", at: final, sec: pronumele, t: mcq, q: "„Noul medic nu este niciunul dintre ei.” Funcția lui „niciunul”:", o: ["nume predicativ", "subiect", "complement direct", "atribut adjectival"], a: 0, e: "Stă după verbul copulativ „este”: nume predicativ."}
+- {id: "ro4p-6", at: final, sec: adjectivul, t: mcq, q: "Funcția adjectivului pronominal negativ este:", o: ["atribut adjectival", "subiect", "complement indirect", "nume predicativ"], a: 0, e: "Ca toate adjectivele pronominale, determină un substantiv."}
+- {id: "ro4p-7", at: final, sec: pronumele, t: mcq, q: "„Asta nu înseamnă nimic.” Ce este „nimic”?", o: ["pronume negativ, complement direct", "adjectiv negativ, atribut", "pronume nehotărât, subiect", "adverb"], a: 0, e: "Ce nu înseamnă? nimic: Ac., complement direct."}

@@ -1,0 +1,30 @@
+<style>#lab-interog .txt2{font-size:17px;line-height:2.5;background:var(--bg);border-radius:8px;padding:10px 14px;margin:0 0 10px}#lab-interog .tw{font:inherit;font-size:17px;min-height:38px;line-height:1.45;text-align:left;padding:4px 6px;margin:0 1px;border-radius:6px;border:2px dashed var(--acc);background:transparent;color:var(--ink);cursor:pointer}#lab-interog .tw.cur{background:#ffd166;color:#10131a;border-style:solid}#lab-interog .tw.ok{border:2px solid var(--good);background:transparent}#lab-interog .tw.sel{background:var(--acc);color:#fff}#lab-interog .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}#lab-interog .zones{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-interog .zones button{min-height:64px;font-weight:700;border:2px solid var(--acc)}#lab-interog .ord li{margin:6px 0}</style><div class="lab" id="lab-interog">
+<h3>Laborator: ce funcție are întrebarea?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește funcția</button></div>
+<p class="txt2"><button class="tw">Cine</button> a venit la bâlci? <button class="tw">Pe cine</button> ai remarcat acolo?</p><p class="txt2"><button class="tw">Cui</button> i-ai dat fructele? <button class="tw">Despre ce</button> ați vorbit?</p><p class="txt2"><button class="tw">Al cui</button> costum ți-a plăcut? <button class="tw">Cine</button> au fost invitații?</p><p class="txt2"><button class="tw">Spre ce</button> ai mers? <button class="tw">După cine</button> ai sosit?</p><p class="txt2"><button class="tw">Ce</button> premiu ai câștigat? <button class="tw">Câți</button> bani ai cheltuit?</p><div class="ctrl"></div>
+<div class="out" aria-live="polite">Truc: funcția pronumelui interogativ e funcția cuvântului care ar veni ca răspuns. Atinge un cuvânt ca să vezi răspunsul și funcția.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Exemplele urmează tabelul din manual. „Circumstanțial” cuprinde aici felurile de loc, de timp și de mod.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-interog'), out = lab.querySelector('.out'), C = {"sb": "subiect", "np": "nume predicativ", "cd": "complement direct", "ci": "complement indirect", "cp": "complement prepozițional", "circ": "circumstanțial", "atg": "atribut pronominal genitival", "ata": "atribut adjectival (adjectiv interogativ)"}, T = [["sb", "Răspuns: „A venit Ana.” → Ana e subiect, deci și „cine” e subiect (N.)."], ["cd", "Răspuns: „Am remarcat-o pe Ana.” → complement direct (Ac. cu „pe”)."], ["ci", "Răspuns: „I-ai dat fructele bunicii.” → complement indirect (D.)."], ["cp", "Răspuns: „Am vorbit despre roata norocului.” → complement prepozițional (Ac. cu prepoziție, cerut de verbul „a vorbi despre”)."], ["atg", "Răspuns: „Costumul Mariei.” → atribut genitival (G.), deci „al cui” e atribut pronominal genitival."], ["np", "Răspuns: „Invitații au fost colegii.” Aici „cine” stă după verbul copulativ „au fost”: nume predicativ."], ["circ", "Răspuns: „Am mers spre poartă.” → circumstanțial de loc."], ["circ", "Răspuns: „Am sosit după Ion.” → circumstanțial de timp."], ["ata", "Adjectiv pronominal interogativ: „ce” însoțește substantivul „premiu”; atribut adjectival."], ["ata", "Adjectiv pronominal interogativ: se acordă cu „bani” (masculin plural); atribut adjectival."]], START = "Truc: funcția pronumelui interogativ e funcția cuvântului care ar veni ca răspuns. Atinge un cuvânt ca să vezi răspunsul și funcția.";
+const tw = [...lab.querySelectorAll('.tw')], ctrl = lab.querySelector('.ctrl');
+let mode = 'ex', i = 0, score = 0, miss = false;
+ctrl.innerHTML = Object.keys(C).map(k => `<button data-c="${k}">${C[k]}</button>`).join('');
+const say = (k, pre) => { const t = T[k]; out.innerHTML = (pre || '') + `<b>${tw[k].textContent}</b> → <b>${C[t[0]]}</b>. ${t[1]}`; };
+const setCur = () => { tw.forEach((b, k) => b.classList.toggle('cur', mode === 'joc' && k === i));
+  if (mode === 'joc' && i < tw.length) { tw[i].scrollIntoView({block: 'nearest'}); out.innerHTML = `Cuvântul marcat cu galben: <b>${tw[i].textContent}</b>. Ce este? Alege de pe butoane.`; } };
+tw.forEach((b, k) => b.addEventListener('click', () => { if (mode === 'ex') { tw.forEach(x => x.classList.remove('sel')); b.classList.add('sel'); say(k); } }));
+ctrl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+  if (mode === 'ex') { const ks = tw.map((x, k) => k).filter(k => T[k][0] === b.dataset.c); tw.forEach((x, k) => x.classList.toggle('sel', ks.includes(k)));
+    out.innerHTML = ks.length ? `<b>${C[b.dataset.c]}</b> în text: ${ks.map(k => tw[k].textContent).join(', ')}.` : `Nu există <b>${C[b.dataset.c]}</b> în textul acesta.`; return; }
+  if (i >= tw.length) return;
+  if (T[i][0] === b.dataset.c) { if (!miss) score++; miss = false; tw[i].classList.add('ok'); say(i, '<span style="color:var(--good)">✔ Corect.</span> '); i++;
+    if (i === tw.length) { tw.forEach(x => x.classList.remove('cur')); out.innerHTML += `<br><b>Gata: ${score} din ${tw.length} din prima încercare.</b>`; } else { const msg = out.innerHTML; setCur(); out.innerHTML = msg + `<br>Următorul: <b>${tw[i].textContent}</b>.`; } }
+  else { miss = true; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${tw[i].textContent}</b> nu este „${C[b.dataset.c]}”. Mai încearcă.`; } }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  i = 0; score = 0; miss = false; tw.forEach(x => x.classList.remove('ok', 'sel', 'cur'));
+  if (mode === 'joc') setCur(); else out.innerHTML = START; }));
+}
+</script>
