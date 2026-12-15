@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poligoane regulate înscrise într-un cerc</title>
+<meta name="description" content="Poligoane regulate înscrise în cerc pentru clasa a VII-a: poligon înscris, cerc circumscris, poligon regulat, unghiul poligonului regulat (n − 2) · 180° : n, arcul 360° : n, construcția cu raportorul, construcția pătratului, hexagonului regulat și triunghiului echilateral cu rigla și compasul, probleme rezolvate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="poligoane-regulate">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#definitie">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 5 · Lecția 4 din 5</p>
+<h1>Cum desenezi un hexagon perfect doar cu un compas?</h1>
+<p>Afli ce este un <strong>poligon regulat</strong>, cum calculezi <strong>unghiurile</strong> și <strong>arcele</strong> lui și cum construiești, cu rigla și compasul, <strong>pătratul</strong>, <strong>hexagonul regulat</strong> și <strong>triunghiul echilateral</strong> înscrise într-un cerc.</p>
+<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Un hexagon regulat înscris într-un cerc, împărțit în șase triunghiuri echilaterale">
+<circle cx="200" cy="190" r="140" fill="rgba(255,255,255,.1)" stroke="#fff" stroke-width="5"/>
+<path d="M200 50 L321 120 L321 260 L200 330 L79 260 L79 120Z" fill="rgba(255,255,255,.15)" stroke="#ffd166" stroke-width="6" stroke-linejoin="round"/>
+<path d="M200 50 L200 330 M321 120 L79 260 M321 260 L79 120" stroke="#fff" stroke-width="2.5" stroke-dasharray="8 6"/>
+<circle cx="200" cy="190" r="7" fill="#fff"/>
+<text x="200" y="385" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle">latura = raza</text>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#definitie">Definiții</a><a href="#unghiuri">Unghiuri</a><a href="#constructii">Construcții</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Iei în compas exact raza unui cerc și o „plimbi” pe cerc, din punct în punct. De câte ori încape până te întorci de unde ai plecat?</p>
+<details><summary>a) de 4 ori · b) de 6 ori · c) de π ori, adică puțin peste 3. Vezi răspunsul</summary>
+<p><strong>b) De 6 ori, exact.</strong> O coardă egală cu raza formează cu centrul un triunghi echilateral, deci „vede” din centru un unghi de 60°, iar 360° : 60° = 6. Cele șase puncte sunt vârfurile unui <strong>hexagon regulat</strong>. (Varianta c) amestecă lucrurile: π apare când compari lungimea curbă a cercului cu diametrul, în lecția 5.)</p>
+</details>
+
+<h2 id="definitie">Poligon înscris, poligon regulat</h2>
+<div class="cards"><div><b>Poligon înscris</b>un poligon cu <strong>toate vârfurile pe un cerc</strong>. Spunem atunci că cercul este <strong>circumscris</strong> poligonului.</div><div><b>Poligon regulat</b>un poligon <strong>convex</strong> cu <strong>toate laturile congruente</strong> și <strong>toate unghiurile congruente</strong>.</div><div><b>Exemple</b>triunghiul echilateral (3 laturi), pătratul (4), hexagonul regulat (6).</div></div>
+
+<div class="box"><h3>Teorema</h3><p><strong>Orice poligon regulat se poate înscrie într-un cerc.</strong> Centrul acestui cerc se numește și <strong>centrul poligonului</strong>: în el se întâlnesc mediatoarele laturilor și bisectoarele unghiurilor.</p></div>
+<p>Iar dacă un poligon este deja înscris într-un cerc, îți ajunge <strong>o singură</strong> condiție ca să fie regulat:</p>
+<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>Manualul spune că un poligon înscris într-un cerc este regulat dacă are <strong>toate laturile congruente</strong> sau dacă are <strong>toate unghiurile congruente</strong>. Prima afirmație e adevărată pentru orice număr de laturi: laturi egale ⇒ arce egale ⇒ unghiuri egale.</p></div><div><h3>Ce spun matematicienii</h3><p>A doua este adevărată <strong>doar când poligonul are un număr impar de laturi</strong>. Un <strong>dreptunghi</strong> care nu e pătrat are toate unghiurile drepte (deci congruente) și toate vârfurile pe un cerc, dar <strong>nu</strong> este poligon regulat. La fel se pot construi hexagoane sau octogoane înscrise, cu unghiuri egale, dar laturi alternativ lungi și scurte. La test, sigur e să folosești criteriul cu <strong>laturile</strong>.</p></div></div>
+
+<div class="mini" data-at="definitie"></div>
+
+
+<h2 id="unghiuri">Unghiurile și arcele unui poligon regulat</h2>
+<div class="box"><h3>Formulele (n = numărul de laturi, n ≥ 3)</h3><ul>
+<li>fiecare <strong>unghi</strong> al poligonului regulat: <strong>(n − 2) · 180° : n</strong>;</li>
+<li>laturile împart cercul circumscris în <strong>n arce congruente</strong>, fiecare de <strong>360° : n</strong>, iar fiecare <strong>unghi la centru</strong> dintre două vârfuri consecutive are tot <strong>360° : n</strong>.</li>
+</ul></div>
+<p><strong>De unde vine (n − 2) · 180°?</strong> Din un vârf poți duce diagonale care împart poligonul în n − 2 triunghiuri, fiecare cu 180°. Suma tuturor unghiurilor este (n − 2) · 180°, iar la poligonul regulat ele sunt egale.</p>
+<p><strong>Un drum mai scurt:</strong> unghiul <strong>exterior</strong> (suplementul unui unghi al poligonului) are la poligonul regulat <strong>360° : n</strong>, pentru că unghiurile exterioare însumează 360°. De exemplu, la pentagonul regulat: exterior 72°, interior 180° − 72° = <strong>108°</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Poligonul regulat</th>
+<th>n</th>
+<th>Arcul (unghiul la centru)</th>
+<th>Unghiul poligonului</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>triunghi echilateral</td>
+<td>3</td>
+<td>120°</td>
+<td>60°</td>
+</tr>
+<tr>
+<td>pătrat</td>
+<td>4</td>
+<td>90°</td>
+<td>90°</td>
+</tr>
+<tr>
+<td>pentagon</td>
+<td>5</td>
+<td>72°</td>
+<td>108°</td>
+</tr>
+<tr>
+<td>hexagon</td>
+<td>6</td>
+<td>60°</td>
+<td>120°</td>
+</tr>
+<tr>
+<td>octogon</td>
+<td>8</td>
+<td>45°</td>
+<td>135°</td>
+</tr>
+<tr>
+<td>decagon</td>
+<td>10</td>
+<td>36°</td>
+<td>144°</td>
+</tr>
+<tr>
+<td>dodecagon</td>
+<td>12</td>
+<td>30°</td>
+<td>150°</td>
+</tr>
+</tbody>
+</table>
+<p>Denumiri: pentagon (5), hexagon (6), heptagon (7), octogon (8), eneagon (9), decagon (10), dodecagon (12), icosagon (20).</p>
+<div class="lab" id="lab-poligon">
+<h3>Laborator: poligonul regulat înscris</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: calculează</button></div>
+<svg viewBox="0 0 400 320" role="img" aria-label="Un poligon regulat înscris într-un cerc, cu unghiurile la centru marcate; numărul de laturi se poate schimba" style="max-width:560px;margin:0 auto"></svg>
+<div class="ctrl"><div class="tabs" style="margin-top:8px"><button data-d="-1" aria-label="mai puține laturi">n − 1</button><button data-d="1" aria-label="mai multe laturi">n + 1</button><button data-c="1" aria-pressed="false">Arată razele</button></div></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Raza cercului este de 5 cm. Latura și perimetrul sunt rotunjite la zecimi.</p>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const rad = d => d * Math.PI / 180;
+const onC = (O, r, d) => [O[0] + r * Math.cos(rad(d)), O[1] - r * Math.sin(rad(d))];
+const angOf = (O, q) => { let d = Math.atan2(O[1] - q[1], q[0] - O[0]) * 180 / Math.PI; return (Math.round(d) + 360) % 360; };
+const arcPath = (O, r, d1, d2) => { const a = onC(O, r, d1), b = onC(O, r, d2), span = ((d2 - d1) % 360 + 360) % 360; return `M${a[0]} ${a[1]} A${r} ${r} 0 ${span > 180 ? 1 : 0} 0 ${b[0]} ${b[1]}`; };
+const lbl = (O, r, d, n, extra = 18) => { const p = onC(O, r + extra, d); return T(p[0], p[1] + 6, n, 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"'); };
+const dot = (p, c = 'currentColor', rr = 6) => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr}" fill="${c}"/>`;
+const line = (P, Q, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" ${o}/>`;
+function svgPos(svg, e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+function dragger(svg, getPts, onMove) {
+  let act = -1;
+  svg.addEventListener('pointerdown', e => { const q = svgPos(svg, e); let best = -1, bd = 34; getPts().forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; onMove(act, svgPos(svg, e)); });
+  const up = () => { act = -1; };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const lab = document.getElementById('lab-poligon'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const O = [200, 150], r = 125;
+const nume = {3: 'triunghi echilateral', 4: 'pătrat', 5: 'pentagon regulat', 6: 'hexagon regulat', 7: 'heptagon regulat', 8: 'octogon regulat', 9: 'eneagon regulat', 10: 'decagon regulat', 11: 'poligon regulat cu 11 laturi', 12: 'dodecagon regulat'};
+let n = 6, raze = false, mode = 'ex';
+const fmt = x => String(Math.round(x * 100) / 100).replace('.', ',');
+function fig(n, L) {
+  L = L || {};
+  const V = [...Array(n)].map((_, i) => onC(O, r, 90 + 360 * i / n));
+  let g = `<circle cx="${O[0]}" cy="${O[1]}" r="${r}" fill="none" stroke="currentColor" stroke-width="2.5" opacity=".6"/>`;
+  g += `<polygon points="${V.map(p => p.join(',')).join(' ')}" fill="rgba(15,110,120,.15)" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>`;
+  if (L.raze) V.forEach(p => g += line(O, p, 'stroke="#d4a017" stroke-width="2" stroke-dasharray="5 4"'));
+  else g += line(O, V[0], 'stroke="#d4a017" stroke-width="2.5" stroke-dasharray="5 4"') + line(O, V[1], 'stroke="#d4a017" stroke-width="2.5" stroke-dasharray="5 4"');
+  g += `<path d="${arcPath(O, r, 90, 90 + 360 / n)}" fill="none" stroke="#c1121f" stroke-width="7" stroke-linecap="round" opacity=".75"/>`;
+  V.forEach((p, i) => g += dot(p, 'currentColor', 5) + (n <= 8 ? lbl(O, r, 90 + 360 * i / n, 'ABCDEFGH'[i], 16) : ''));
+  g += dot(O, '#b8860b', 5);
+  if (L.lab) g += T(O[0], 312, L.lab, 'font-size="15" text-anchor="middle" fill="currentColor" font-weight="600"');
+  return g;
+}
+function draw() {
+  if (mode !== 'ex') return;
+  svg.innerHTML = fig(n, {raze});
+  const c = 360 / n, u = (n - 2) * 180 / n, l = 2 * 5 * Math.sin(rad(c / 2));
+  let msg = `<b>${nume[n]}</b> (n = ${n}) · unghiul la centru și arcul <span style="color:#c1121f">■</span> dintre două vârfuri consecutive: 360° : ${n} = <b>${fmt(c)}°</b><br>fiecare unghi al poligonului: (${n} − 2) · 180° : ${n} = <b>${fmt(u)}°</b> · latura ≈ <b>${f1(l)} cm</b>, perimetrul ≈ <b>${f1(n * l)} cm</b>`;
+  if (n === 6) msg += '<br>' + OK('La hexagonul regulat, latura este egală cu raza (5 cm): triunghiurile din centru sunt echilaterale.');
+  if (n === 4) msg += '<br>' + OK('La pătrat, diagonalele sunt diametre perpendiculare.');
+  if (n >= 10) msg += '<br>Cu cât n e mai mare, cu atât poligonul seamănă mai mult cu cercul: perimetrul se apropie de lungimea cercului, 2π · 5 ≈ 31,4 cm.';
+  out.innerHTML = msg;
+}
+lab.querySelectorAll('[data-d]').forEach(b => b.onclick = () => { n = Math.max(3, Math.min(12, n + +b.dataset.d)); draw(); });
+lab.querySelector('[data-c]').onclick = e => { raze = !raze; e.target.setAttribute('aria-pressed', raze); draw(); };
+function gen(i) {
+  const t = i % 5;
+  const ns = [3, 4, 5, 6, 8, 9, 10, 12, 15, 18, 20, 24, 30, 36];
+  if (t === 0) { const m = ns[R(ns.length)], u = (m - 2) * 180 / m; const o = opts(`${u}°`, [`${360 / m}°`, `${180 - 360 / m + 10}°`, `${u - 10}°`]); return {n: Math.min(m, 12), lab: `n = ${m}`, q: `Cât măsoară un unghi al unui poligon regulat cu ${m} laturi?`, ...o, e: `(${m} − 2) · 180° : ${m} = ${u}°.`}; }
+  if (t === 1) { const m = ns[R(ns.length)]; const o = opts(`${360 / m}°`, [`${(m - 2) * 180 / m}°`, `${720 / m}°`, `${180 / m}°`.replace('.', ',')]); return {n: Math.min(m, 12), lab: `n = ${m}`, q: `Două vârfuri consecutive ale unui poligon regulat cu ${m} laturi determină arcul mic. Cât măsoară el?`, ...o, e: `Cele ${m} arce sunt congruente: 360° : ${m} = ${360 / m}°.`}; }
+  if (t === 2) { const m = [5, 6, 8, 9, 10, 12, 15, 18, 20, 36][R(10)], u = (m - 2) * 180 / m; const o = opts(`${m}`, [`${m + 2}`, `${m - 1}`, `${2 * m}`]); return {n: Math.min(m, 12), lab: `un unghi = ${u}°`, q: `Un unghi al unui poligon regulat are ${u}°. Câte laturi are poligonul?`, ...o, e: `Unghiul exterior are 180° − ${u}° = ${180 - u}°, iar suma unghiurilor exterioare este 360°: n = 360 : ${180 - u} = ${m}. (Sau rezolvi (n − 2) · 180 = ${u} · n.)`}; }
+  if (t === 3) { const rr = 2 + R(9); const o = opts(`${6 * rr} cm`, [`${3 * rr} cm`, `${12 * rr} cm`, `${4 * rr} cm`]); return {n: 6, lab: `r = ${rr} cm`, q: `Un hexagon regulat este înscris într-un cerc de rază ${rr} cm. Cât este perimetrul lui?`, ...o, e: `Latura hexagonului regulat este egală cu raza: P = 6 · ${rr} = ${6 * rr} cm.`}; }
+  const rr = 2 + R(9); const o = opts(`${2 * rr * rr} cm²`, [`${rr * rr} cm²`, `${4 * rr * rr} cm²`, `${4 * rr} cm²`]); return {n: 4, lab: `r = ${rr} cm`, q: `Un pătrat este înscris într-un cerc de rază ${rr} cm. Cât este aria pătratului?`, ...o, e: `Diagonala pătratului este diametrul: d = ${2 * rr} cm. Aria = d² : 2 = ${4 * rr * rr} : 2 = ${2 * rr * rr} cm².`};
+}
+modes(lab, m => { mode = m; lab.querySelector('.ctrl').style.display = m === 'ex' ? '' : 'none'; if (m === 'ex') draw(); else quizRunner(out, gen, it => { svg.innerHTML = fig(it.n, {lab: it.lab, raze: true}); }); });
+draw();
+}
+</script>
+
+
+<div class="mini" data-at="unghiuri"></div>
+
+
+<h2 id="constructii">Construcțiile cu raportorul, rigla și compasul</h2>
+<p><strong>Cu raportorul (când n este divizor al lui 360):</strong> desenezi un cerc și o rază, apoi construiești, unul după altul, unghiuri la centru de <strong>360° : n</strong>. Capetele razelor sunt vârfurile. De exemplu, pentru pentagonul regulat: unghiuri de 72°.</p>
+<p><strong>Fără raportor</strong>, trei poligoane se construiesc doar cu rigla și compasul:</p>
+<ol class="chain"><li><strong>Pătratul ABCD:</strong> duci un diametru AC, apoi diametrul BD <strong>perpendicular</strong> pe el. Unești A, B, C, D.</li><li><strong>Hexagonul regulat ABCDEF:</strong> alegi A și punctul diametral opus D. Cu deschiderea compasului <strong>egală cu raza</strong>, trasezi din A două arce (taie cercul în B și F) și din D încă două (în C și E). Unești punctele în ordine.</li><li><strong>Triunghiul echilateral PQR:</strong> alegi P și punctul diametral opus S. Cu deschiderea egală cu raza, trasezi din S două arce, care taie cercul în Q și R. Triunghiul PQR este echilateral. (Sau, din hexagon, unești vârfurile din două în două: ACE.)</li></ol>
+<p><strong>De ce merge la hexagon?</strong> Coarda AB = raza, deci triunghiul AOB este echilateral și ∢AOB = 60° = 360° : 6. La fel pentru toate laturile.</p>
+<p><strong>Octogonul</strong> îl obții din pătrat: adaugi mijloacele celor patru arce (cu bisectoarele unghiurilor drepte din centru). <strong>Dodecagonul</strong> îl obții la fel din hexagon.</p>
+<div class="mini" data-at="constructii"></div>
+
+
+<h2 id="probleme">Probleme ca la test</h2>
+<div class="box"><h3>Exemplu rezolvat: hexagonul regulat</h3><p>Hexagonul regulat ABCDEF este înscris într-un cerc de centru O și rază 6 cm. a) Află perimetrul. b) Arată că BCEF este dreptunghi. c) Află ∢ACD, ∢ACE și ∢ACF.</p>
+<p><strong>Rezolvare.</strong></p>
+<ul>
+<li>a) Latura = raza = 6 cm, deci <strong>P = 36 cm</strong>.</li>
+<li>b) Arcul BCDE = 3 · 60° = 180°, deci <strong>BE este diametru</strong>; la fel CF. Diagonalele lui BCEF sunt congruente (diametre) și se înjumătățesc (în O), deci BCEF este <strong>dreptunghi</strong>.</li>
+<li>c) Unghiuri înscrise, fiecare jumătate din arcul prins: ∢ACD vede arcul AFED = 180°, deci <strong>90°</strong>; ∢ACE vede arcul AFE = 120°, deci <strong>60°</strong>; ∢ACF vede arcul AF = 60°, deci <strong>30°</strong>.</li>
+</ul></div>
+
+<div class="box"><h3>Exemplu rezolvat: câte laturi?</h3><p>a) Un unghi al unui poligon regulat are 170°. b) Arcul mare dintre două vârfuri consecutive are 351°. Câte laturi are poligonul în fiecare caz?</p>
+<p><strong>Rezolvare.</strong> a) Unghiul exterior = 180° − 170° = 10°, deci n = 360 : 10 = <strong>36</strong>. b) Arcul mic = 360° − 351° = 9°, deci n = 360 : 9 = <strong>40</strong>.</p></div>
+
+<div class="box"><h3>Exemplu rezolvat: pătrat cu același perimetru</h3><p>Un pătrat are același perimetru ca hexagonul regulat înscris într-un cerc de rază 6 cm. Află latura pătratului.</p>
+<p><strong>Rezolvare.</strong> Perimetrul hexagonului: 6 · 6 = 36 cm. Latura pătratului: 36 : 4 = <strong>9 cm</strong>.</p></div>
+
+<div class="box ro" id="romania"><h3>Teorema lui Pompeiu</h3><p>Matematicianul român <strong>Dimitrie Pompeiu</strong> a publicat în <strong>1936</strong> o teoremă despre triunghiul echilateral: pentru orice punct P din plan, segmentele <strong>PA, PB, PC</strong> pot fi laturile unui triunghi. Excepția apare tocmai pe <strong>cercul circumscris</strong>: dacă P este pe cerc, „triunghiul” se turtește, iar cel mai lung dintre segmente este egal cu suma celorlalte două (de exemplu, pentru P pe arcul mic BC: PA = PB + PC). Un rezultat mai general publicase deja August Möbius, în 1852, de aceea i se spune și teorema Möbius–Pompeiu.</p></div>
+
+<div class="mini" data-at="probleme"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Poligon înscris</strong>: toate vârfurile pe cerc (cercul e <strong>circumscris</strong>). <strong>Poligon regulat</strong>: convex, toate laturile și toate unghiurile congruente.</li>
+<li>Orice poligon regulat se poate înscrie într-un cerc.</li>
+<li>Unghiul poligonului regulat: <strong>(n − 2) · 180° : n</strong>; unghiul exterior: <strong>360° : n</strong>.</li>
+<li>Arcul (și unghiul la centru) dintre două vârfuri consecutive: <strong>360° : n</strong>.</li>
+<li><strong>Hexagonul regulat</strong>: latura = raza, arcul 60°, unghiul 120°. <strong>Pătratul</strong>: diagonalele sunt diametre perpendiculare.</li>
+<li>Construcții: pătrat (două diametre perpendiculare), hexagon (compasul cu deschiderea razei), triunghi echilateral (vârfurile din două în două ale hexagonului).</li>
+</ol>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Orice poligon cu toate laturile egale este regulat.”</s> <strong>Trebuie și <strong>unghiurile</strong> egale (un romb are laturile egale, dar nu e regulat), <strong>sau</strong> poligonul să fie <strong>înscris</strong> într-un cerc.</strong></li>
+<li><s>„Unghiul poligonului regulat este 360° : n.”</s> <strong>360° : n este <strong>unghiul la centru</strong> (și unghiul exterior); unghiul poligonului este <strong>(n − 2) · 180° : n</strong>.</strong></li>
+<li><s>„Latura hexagonului regulat este diametrul.”</s> <strong>Latura hexagonului regulat este egală cu <strong>raza</strong>.</strong></li>
+<li><s>„Un poligon înscris cu toate unghiurile egale e mereu regulat.”</s> <strong>Doar dacă are un număr <strong>impar</strong> de laturi; dreptunghiul este un contraexemplu.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u5.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 5).</p>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 5, Lecția 4 „Poligoane regulate înscrise într-un cerc”.</li>
+<li><a href="https://en.wikipedia.org/wiki/Equiangular_polygon">Equiangular polygon</a> (Wikipedia): un poligon înscris are unghiurile egale exact când laturile „din două în două” sunt egale; pentru n impar asta înseamnă regulat, pentru n par nu (contraexemplu: dreptunghiul).</li>
+<li><a href="https://en.wikipedia.org/wiki/Pompeiu%27s_theorem">Pompeiu's theorem</a> (Wikipedia): teorema lui Dimitrie Pompeiu (1936), cazul punctului de pe cercul circumscris, rezultatul mai general al lui Möbius (1852).</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>poligon înscris</dt><dd>poligon cu toate vârfurile pe un cerc</dd>
+<dt>cerc circumscris</dt><dd>cercul care trece prin toate vârfurile unui poligon</dd>
+<dt>poligon regulat</dt><dd>poligon convex cu toate laturile și toate unghiurile congruente</dd>
+<dt>unghi exterior</dt><dd>unghiul format de o latură cu prelungirea laturii vecine; suplementul unghiului poligonului</dd>
+<dt>hexagon</dt><dd>poligon cu 6 laturi</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="tangente.html">Lecția anterioară: Tangente la cerc</a> · <a href="lungimea-aria.html">Lecția următoare: Lungimea cercului și aria discului</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+</body>
+</html>

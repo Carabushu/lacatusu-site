@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recapitulare: Cercul</title>
+<meta name="description" content="Recapitulare pentru unitatea Cercul, matematică clasa a VII-a: tabelul noțiunilor și teoremelor, toate tipurile de unghiuri în cerc, formulele pentru lungimea cercului, aria discului, arc și sector, cum arată testul, probleme rezolvate pas cu pas, legătura spre testele recapitulative.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="cercul">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#notiuni">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 5 · Recapitulare</p>
+<h1>Ești gata de testul despre cerc?</h1>
+<p>Toată unitatea pe o singură pagină: coarde și arce, unghiul înscris, tangentele, poligoanele regulate, lungimea cercului și aria discului. La final găsești <strong>10 teste cu notă</strong>, ca la școală.</p>
+<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Un cerc cu o coardă, un unghi înscris, o tangentă și un hexagon regulat înscris">
+<circle cx="200" cy="185" r="140" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="6"/>
+<path d="M200 45 L321 115 L321 255 L200 325 L79 255 L79 115Z" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="8 6"/>
+<path d="M30 325 L370 325" stroke="#ffd166" stroke-width="5" stroke-linecap="round"/>
+<path d="M200 45 L79 255 M200 45 L321 255" stroke="#ffd166" stroke-width="5"/>
+<circle cx="200" cy="185" r="7" fill="#fff"/>
+<text x="200" y="385" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle">Cercul</text>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#notiuni">Noțiuni</a><a href="#unghiuri">Unghiuri</a><a href="#formule">Formule</a><a href="#testul">Testul</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Care dintre aceste afirmații este FALSĂ?</p>
+<details><summary>a) Unghiul înscris în semicerc este drept · b) Unghiul înscris este egal cu arcul cuprins între laturi · c) Tangenta este perpendiculară pe rază în punctul de tangență. Vezi răspunsul</summary>
+<p><strong>b)</strong> Unghiul <strong>la centru</strong> este egal cu arcul; unghiul <strong>înscris</strong> este <strong>jumătate</strong> din arc. Celelalte două sunt adevărate. Dacă ai ezitat, încearcă laboratorul de mai jos: îți arată toate tipurile de unghiuri în cerc.</p>
+</details>
+
+<h2 id="notiuni">Tot ce trebuie să știi, într-un tabel</h2>
+<table>
+<thead>
+<tr>
+<th>Noțiunea</th>
+<th>Ce reții</th>
+<th>Lecția</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Cerc, disc</strong></td>
+<td>C(O, r): OM = r; interior: OM &lt; r; exterior: OM &gt; r; disc = cerc + interior</td>
+<td><a href="coarde-arce.html">L1</a></td>
+</tr>
+<tr>
+<td><strong>Coardă, diametru</strong></td>
+<td>diametrul trece prin centru, are 2r, e cea mai lungă coardă</td>
+<td><a href="coarde-arce.html">L1</a></td>
+</tr>
+<tr>
+<td><strong>Arc</strong></td>
+<td>arcul mic = unghiul la centru; arcul mare = 360° − el; semicerc = 180°</td>
+<td><a href="coarde-arce.html">L1</a></td>
+</tr>
+<tr>
+<td><strong>Teoremele coardelor</strong></td>
+<td>coarde ≡ ⇔ arce ≡ ⇔ egal depărtate de centru; diametrul ⊥ coardă o înjumătățește; între coarde paralele arcele sunt ≡</td>
+<td><a href="coarde-arce.html">L1</a></td>
+</tr>
+<tr>
+<td><strong>Unghi înscris</strong></td>
+<td>jumătate din arcul cuprins; în semicerc = 90°; același arc ⇒ unghiuri egale</td>
+<td><a href="unghi-inscris.html">L2</a></td>
+</tr>
+<tr>
+<td><strong>Patrulater pe cerc</strong></td>
+<td>unghiurile opuse au suma 180°</td>
+<td><a href="unghi-inscris.html">L2</a></td>
+</tr>
+<tr>
+<td><strong>Tangentă</strong></td>
+<td>⊥ pe raza din punctul de tangență; din punct exterior: două tangente egale</td>
+<td><a href="tangente.html">L3</a></td>
+</tr>
+<tr>
+<td><strong>Poligon regulat</strong></td>
+<td>unghiul (n − 2) · 180° : n; arcul 360° : n; hexagon: latura = raza</td>
+<td><a href="poligoane-regulate.html">L4</a></td>
+</tr>
+<tr>
+<td><strong>Lungimi și arii</strong></td>
+<td>L = 2πR; A = πR²; arc πR · x : 180; sector πR² · x : 360</td>
+<td><a href="lungimea-aria.html">L5</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Consecințe utile:</strong> trapez cu vârfurile pe cerc ⇒ isoscel; paralelogram cu vârfurile pe cerc ⇒ dreptunghi; romb cu vârfurile pe cerc ⇒ pătrat; patrulater cu laturile tangente la cerc ⇒ AB + CD = AD + BC (Pitot).</p>
+<div class="mini" data-at="notiuni"></div>
+
+
+<h2 id="unghiuri">Toate unghiurile din cerc</h2>
+<table>
+<thead>
+<tr>
+<th>Unghiul</th>
+<th>Unde e vârful</th>
+<th>Măsura</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>la centru</td>
+<td>în centru</td>
+<td><strong>= arcul</strong></td>
+</tr>
+<tr>
+<td>înscris</td>
+<td>pe cerc (laturile conțin coarde)</td>
+<td><strong>arcul : 2</strong></td>
+</tr>
+<tr>
+<td>tangentă–coardă</td>
+<td>pe cerc (o latură e tangentă)</td>
+<td><strong>arcul : 2</strong></td>
+</tr>
+<tr>
+<td>cu vârful în interior</td>
+<td>în interiorul cercului</td>
+<td><strong>(arc₁ + arc₂) : 2</strong></td>
+</tr>
+<tr>
+<td>cu vârful în exterior</td>
+<td>în afara cercului</td>
+<td><strong>(arc mare − arc mic) : 2</strong></td>
+</tr>
+<tr>
+<td>între două tangente</td>
+<td>în afara cercului</td>
+<td><strong>180° − arcul mic</strong> dintre punctele de tangență</td>
+</tr>
+</tbody>
+</table>
+<div class="lab" id="lab-unghiuri">
+<h3>Laborator: detectivul de unghiuri în cerc</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: recunoaște și calculează</button></div>
+<div class="ctrl"><div class="tabs" style="margin-top:8px"><button data-k="centru" aria-pressed="true">la centru</button><button data-k="inscris" aria-pressed="false">înscris</button><button data-k="tangenta" aria-pressed="false">tangentă–coardă</button><button data-k="interior" aria-pressed="false">vârf în interior</button><button data-k="exterior" aria-pressed="false">vârf în exterior</button><button data-k="tangente" aria-pressed="false">două tangente</button></div>
+<div class="tabs" style="margin-top:6px"><button data-a="-10">arc roșu −10°</button><button data-a="10">arc roșu +10°</button><button data-b="-10">arc albastru −10°</button><button data-b="10">arc albastru +10°</button></div></div>
+<svg viewBox="0 0 400 300" role="img" aria-label="Un cerc cu un unghi marcat și arcele pe care le prinde între laturi" style="max-width:560px;margin:0 auto"></svg>
+<div class="out" aria-live="polite"></div>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const rad = d => d * Math.PI / 180;
+const onC = (O, r, d) => [O[0] + r * Math.cos(rad(d)), O[1] - r * Math.sin(rad(d))];
+const angOf = (O, q) => { let d = Math.atan2(O[1] - q[1], q[0] - O[0]) * 180 / Math.PI; return (Math.round(d) + 360) % 360; };
+const arcPath = (O, r, d1, d2) => { const a = onC(O, r, d1), b = onC(O, r, d2), span = ((d2 - d1) % 360 + 360) % 360; return `M${a[0]} ${a[1]} A${r} ${r} 0 ${span > 180 ? 1 : 0} 0 ${b[0]} ${b[1]}`; };
+const lbl = (O, r, d, n, extra = 18) => { const p = onC(O, r + extra, d); return T(p[0], p[1] + 6, n, 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"'); };
+const dot = (p, c = 'currentColor', rr = 6) => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr}" fill="${c}"/>`;
+const line = (P, Q, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" ${o}/>`;
+function svgPos(svg, e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+function dragger(svg, getPts, onMove) {
+  let act = -1;
+  svg.addEventListener('pointerdown', e => { const q = svgPos(svg, e); let best = -1, bd = 34; getPts().forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; onMove(act, svgPos(svg, e)); });
+  const up = () => { act = -1; };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const lab = document.getElementById('lab-unghiuri'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const O = [160, 150], r = 110;
+let kind = 'centru', a = 100, b = 40, mode = 'ex';
+const inter = (P1, P2, P3, P4) => { const d = (P1[0] - P2[0]) * (P3[1] - P4[1]) - (P1[1] - P2[1]) * (P3[0] - P4[0]); const t = ((P1[0] - P3[0]) * (P3[1] - P4[1]) - (P1[1] - P3[1]) * (P3[0] - P4[0])) / d; return [P1[0] + t * (P2[0] - P1[0]), P1[1] + t * (P2[1] - P1[1])]; };
+const ray = (P, Q, f = 1.25) => line(P, [P[0] + (Q[0] - P[0]) * f, P[1] + (Q[1] - P[1]) * f]);
+const red = (d1, d2) => `<path d="${arcPath(O, r, d1, d2)}" fill="none" stroke="#c1121f" stroke-width="8" stroke-linecap="round" opacity=".75"/>`;
+const blue = (d1, d2) => `<path d="${arcPath(O, r, d1, d2)}" fill="none" stroke="#1d6fd1" stroke-width="8" stroke-linecap="round" opacity=".7"/>`;
+const V = (p, n) => dot(p, '#b8860b', 7) + T(p[0] > 365 ? p[0] - 8 : p[0] + 10, p[0] > 365 ? p[1] + 26 : p[1] - 10, n, 'font-size="17" font-weight="700" fill="#b8860b"');
+const INFO = {
+  centru: ['Unghi la centru', 'vârful în centru', (a) => a, a => `∢ = arcul = ${a}°`],
+  inscris: ['Unghi înscris', 'vârful pe cerc, laturile conțin coarde', a => a / 2, a => `∢ = arcul : 2 = ${a}° : 2`],
+  tangenta: ['Unghi între tangentă și coardă', 'vârful pe cerc, o latură tangentă', a => a / 2, a => `∢ = arcul : 2 = ${a}° : 2`],
+  interior: ['Unghi cu vârful în interiorul cercului', 'două coarde care se taie', (a, b) => (a + b) / 2, (a, b) => `∢ = (arc roșu + arc albastru) : 2 = (${a}° + ${b}°) : 2`],
+  exterior: ['Unghi cu vârful în exteriorul cercului', 'două secante din același punct', (a, b) => (a - b) / 2, (a, b) => `∢ = (arc roșu − arc albastru) : 2 = (${a}° − ${b}°) : 2`],
+  tangente: ['Unghi între două tangente', 'două tangente din același punct', a => 180 - a, a => `∢ = 180° − arcul mic dintre punctele de tangență = 180° − ${a}°`]
+};
+function fig(k, a, b, lab2) {
+  let g = `<circle cx="${O[0]}" cy="${O[1]}" r="${r}" fill="rgba(15,110,120,.08)" stroke="currentColor" stroke-width="3"/>` + dot(O, 'currentColor', 4);
+  const P = d => onC(O, r, d);
+  if (k === 'centru' || k === 'inscris') {
+    const B = P(270 - a / 2), C = P(270 + a / 2); g += red(270 - a / 2, 270 + a / 2);
+    const X = k === 'centru' ? O : P(90); g += ray(X, B, 1) + ray(X, C, 1) + V(X, k === 'centru' ? 'O' : 'A');
+  } else if (k === 'tangenta') {
+    const th = 270 - a / 2, A = P(th), C = P(270 + a / 2); g += red(th, 270 + a / 2);
+    const d = [-Math.sin(rad(th)), -Math.cos(rad(th))]; g += line([A[0] - d[0] * 70, A[1] - d[1] * 70], [A[0] + d[0] * 150, A[1] + d[1] * 150]) + line(A, C) + V(A, 'A');
+  } else if (k === 'interior') {
+    const A = P(270 - a / 2), B = P(270 + a / 2), D = P(90 - b / 2), C = P(90 + b / 2); g += red(270 - a / 2, 270 + a / 2) + blue(90 - b / 2, 90 + b / 2);
+    g += line(A, D) + line(B, C) + V(inter(A, D, B, C), 'P');
+  } else if (k === 'exterior') {
+    const A = P(180 + a / 2), B = P(180 - a / 2), D = P(-b / 2), C = P(b / 2); g += red(180 - a / 2, 180 + a / 2) + blue(-b / 2, b / 2);
+    const X = inter(A, D, B, C); g += line(A, X) + line(B, X) + V(X, 'P');
+  } else {
+    const T1 = P(a / 2), T2 = P(-a / 2), X = [O[0] + r / Math.cos(rad(a / 2)), O[1]]; g += red(-a / 2, a / 2);
+    g += line(T1, X) + line(T2, X) + line(O, T1, 'stroke="#d4a017" stroke-width="2" stroke-dasharray="5 4"') + line(O, T2, 'stroke="#d4a017" stroke-width="2" stroke-dasharray="5 4"') + V(X, 'P');
+  }
+  if (lab2) g += T(200, 292, lab2, 'font-size="15" text-anchor="middle" fill="currentColor" font-weight="600"');
+  return g;
+}
+const extX = (a, b) => inter(onC(O, r, 180 + a / 2), onC(O, r, -b / 2), onC(O, r, 180 - a / 2), onC(O, r, b / 2))[0];
+function lim() { // limite ca desenul să încapă
+  if (kind === 'exterior') { a = Math.max(100, Math.min(200, a)); b = Math.max(20, Math.min(a - 60, b)); while (b > 20 && extX(a, b) > 385) b -= 10; }
+  else if (kind === 'tangente') a = Math.max(60, Math.min(120, a));
+  else if (kind === 'interior') { a = Math.max(20, Math.min(160, a)); b = Math.max(20, Math.min(160, b)); }
+  else a = Math.max(20, Math.min(kind === 'centru' ? 180 : 300, a));
+}
+const two = k => k === 'interior' || k === 'exterior';
+function draw() {
+  if (mode !== 'ex') return;
+  lim(); svg.innerHTML = fig(kind, a, b);
+  const I = INFO[kind], v = I[2](a, b);
+  out.innerHTML = `<b>${I[0]}</b> (${I[1]})<br>arc roșu: ${a}°` + (two(kind) ? `, arc albastru: ${b}°` : '') + `<br>${I[3](a, b)} = <b>${String(v).replace('.', ',')}°</b>`;
+  lab.querySelectorAll('[data-b]').forEach(x => x.disabled = !two(kind));
+}
+lab.querySelectorAll('[data-k]').forEach(x => x.onclick = () => { kind = x.dataset.k; lab.querySelectorAll('[data-k]').forEach(y => y.setAttribute('aria-pressed', y === x)); draw(); });
+lab.querySelectorAll('[data-a]').forEach(x => x.onclick = () => { a += +x.dataset.a; draw(); });
+lab.querySelectorAll('[data-b]').forEach(x => x.onclick = () => { b += +x.dataset.b; draw(); });
+const KINDS = Object.keys(INFO);
+function gen(i) {
+  const k = KINDS[(i * 5 + R(3)) % 6]; let A = 0, B = 0;
+  if (k === 'exterior') { A = 120 + 20 * R(5); B = 20 + 20 * R(Math.floor((A - 80) / 20)); while (B > 20 && extX(A, B) > 385) B -= 20; }
+  else if (k === 'interior') { A = 40 + 20 * R(6); B = 20 + 20 * R(6); }
+  else if (k === 'tangente') A = 60 + 10 * R(7);
+  else A = 40 + 20 * R(7);
+  const v = INFO[k][2](A, B), lbl2 = `arc roșu ${A}°` + (two(k) ? `, arc albastru ${B}°` : '');
+  const cand = [A, A / 2, (A + B) / 2, (A - B) / 2, 180 - A, 2 * A, 180 - A / 2].filter(x => x > 0 && x !== v && Number.isInteger(x));
+  const o = opts(`${v}°`, shuffle(cand.map(x => `${x}°`)));
+  return {k, A, B, lab: lbl2, q: `Recunoaște tipul unghiului cu vârful în punctul galben. Cât măsoară?`, ...o, e: `Este ${INFO[k][0].toLowerCase()}: ${INFO[k][3](A, B)} = ${v}°.`};
+}
+modes(lab, m => { mode = m; lab.querySelector('.ctrl').style.display = m === 'ex' ? '' : 'none'; if (m === 'ex') draw(); else quizRunner(out, gen, it => { svg.innerHTML = fig(it.k, it.A, it.B, it.lab); }); });
+draw();
+}
+</script>
+
+
+<div class="mini" data-at="unghiuri"></div>
+
+
+<h2 id="formule">Formulele de lungime și arie</h2>
+<table>
+<thead>
+<tr>
+<th>Ce calculezi</th>
+<th>Formula</th>
+<th>Exemplu, R = 6 cm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>lungimea cercului</td>
+<td>2πR</td>
+<td>12π cm</td>
+</tr>
+<tr>
+<td>aria discului</td>
+<td>πR²</td>
+<td>36π cm²</td>
+</tr>
+<tr>
+<td>lungimea arcului de x°</td>
+<td>πR · x : 180</td>
+<td>arc de 60°: 2π cm</td>
+</tr>
+<tr>
+<td>aria sectorului de x°</td>
+<td>πR² · x : 360</td>
+<td>sector de 60°: 6π cm²</td>
+</tr>
+<tr>
+<td>latura hexagonului regulat înscris</td>
+<td>R</td>
+<td>6 cm</td>
+</tr>
+<tr>
+<td>aria pătratului înscris</td>
+<td>(2R)² : 2 = 2R²</td>
+<td>72 cm²</td>
+</tr>
+</tbody>
+</table>
+<p>π ≈ 3,14; 3,14 &lt; π &lt; 3,15. Lasă rezultatul „cu π” dacă nu ți se cere altfel.</p>
+<div class="mini" data-at="formule"></div>
+
+
+<h2 id="testul">Cum arată testul</h2>
+<p>Evaluarea unității din manual are multe întrebări <strong>cu variante</strong> (alegi răspunsul corect), apoi <strong>adevărat/fals</strong>, <strong>asocieri</strong> (poligonul cu măsura unghiului), <strong>completări</strong> de numere și <strong>probleme</strong> cu rezolvare completă. Testele de pe site au aceeași structură: I. alegere (4 × 0,75 p), II. adevărat/fals (3 × 0,5 p), III. completare (1,5 p), IV. asociere (1,5 p), V. aplicație (1,5 p) și 1 punct din oficiu.</p>
+<div class="box"><h3>Exemplu rezolvat: tangente și unghi înscris</h3><p>AB și AC sunt tangente din A la cercul C(O, r), iar ∢BAC = 60°. Semidreapta CO taie cercul în P. Află ∢OPB.</p>
+<p><strong>Rezolvare.</strong> ∢BOC = 180° − 60° = 120°. CP este diametru, deci ∢BOP = 180° − 120° = 60°. Triunghiul OBP are OB = OP (raze) și un unghi de 60°, deci este <strong>echilateral</strong>: <strong>∢OPB = 60°</strong>.</p></div>
+
+<div class="box"><h3>Exemplu rezolvat: arce și triunghi dreptunghic</h3><p>A, B, C sunt pe un cerc, în această ordine; arcele mici AB, BC și arcul AC care nu conține B sunt proporționale cu 2, 1 și 3. Află arcele și arată că triunghiul ABC este dreptunghic.</p>
+<p><strong>Rezolvare.</strong> 2k + k + 3k = 360°, deci k = 60°: ◠AB = 120°, ◠BC = 60°, ◠AC = 180°. ∢ABC subîntinde arcul AC de 180°, deci <strong>∢ABC = 90°</strong>: triunghiul este dreptunghic în B (AC e diametru).</p></div>
+
+<div class="box"><h3>Exemplu rezolvat: roata</h3><p>Andrei marchează un punct A pe anvelopa unei roți cu diametrul de 63,2 cm. Este adevărat că mașina parcurge cel puțin 2 km până când A atinge solul de 1000 de ori, dacă A pornește din punctul cel mai de sus?</p>
+<p><strong>Rezolvare.</strong> Prima atingere vine după o jumătate de rotație, apoi câte una la fiecare rotație completă: până la a 1000-a atingere, roata face 999,5 rotații. Distanța = 999,5 · π · 63,2 cm &lt; 999,5 · 3,15 · 63,2 cm ≈ 198 980 cm ≈ 1,99 km. Deci afirmația este <strong>falsă</strong>.</p></div>
+
+<div class="box"><h3>Sfaturi pentru test</h3><ul>
+<li>Fă <strong>desenul</strong> și scrie pe el măsurile arcelor, nu doar ale unghiurilor: aproape orice problemă se rezolvă „prin arce”.</li>
+<li>Întreabă-te <strong>unde e vârful</strong> unghiului: în centru, pe cerc, în interior sau în exterior? De asta depinde formula.</li>
+<li>Unde e o <strong>tangentă</strong>, desenează raza în punctul de tangență și marchează <strong>unghiul drept</strong>.</li>
+<li>Când apare un unghi înscris, verifică <strong>pe ce arc e vârful</strong>: uneori problema are <strong>două soluții</strong>.</li>
+<li>La lungimi și arii, nu încurca <strong>2πR</strong> (lungime, cm) cu <strong>πR²</strong> (arie, cm²).</li>
+</ul></div>
+
+<div class="box ro" id="romania"><h3>Prima Olimpiadă Internațională de Matematică</h3><p>Prima <strong>Olimpiadă Internațională de Matematică (IMO)</strong> a avut loc în <strong>1959</strong>, în <strong>România</strong>, la <strong>Brașov și București</strong>, cu șapte țări participante: Bulgaria, Cehoslovacia, Germania de Est, Polonia, România, Ungaria și Uniunea Sovietică. De atunci, olimpiada se organizează în fiecare an, iar problemele de geometrie, multe cu cercuri, tangente și unghiuri înscrise, sunt aproape nelipsite.</p></div>
+<p>Gata? Dă un <a href="teste-u5.html">test recapitulativ cu notă</a>: 10 teste diferite, a câte 10 întrebări.</p>
+<div class="mini" data-at="testul"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Arcul mic</strong> = unghiul la centru; <strong>arcul mare</strong> = 360° minus el; <strong>semicercul</strong> = 180°.</li>
+<li>Coarde congruente ⇔ arce congruente ⇔ coarde egal depărtate de centru; diametrul ⊥ pe coardă o împarte în două.</li>
+<li><strong>Unghi înscris</strong> = arcul : 2; în semicerc = 90°; patrulater pe cerc: unghiuri opuse suplementare.</li>
+<li><strong>Tangenta</strong> ⊥ raza; din punct exterior: două tangente egale, iar MO e bisectoare.</li>
+<li><strong>Poligon regulat</strong>: unghi (n − 2) · 180° : n, arc 360° : n; hexagon: latura = raza.</li>
+<li><strong>L = 2πR</strong>, <strong>A = πR²</strong>, arc <strong>πR · x : 180</strong>, sector <strong>πR² · x : 360</strong>.</li>
+</ol>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Unghiul înscris este egal cu arcul.”</s> <strong>Unghiul <strong>la centru</strong> e egal cu arcul; cel <strong>înscris</strong> e jumătate.</strong></li>
+<li><s>„Aria discului este 2πR.”</s> <strong>Aria este <strong>πR²</strong>; 2πR este lungimea cercului.</strong></li>
+<li><s>„Unghiul poligonului regulat este 360° : n.”</s> <strong>Acesta este <strong>unghiul la centru</strong>; unghiul poligonului este (n − 2) · 180° : n.</strong></li>
+<li><s>„Tangentele dintr-un punct au lungimi diferite.”</s> <strong>Segmentele tangente dintr-un punct exterior sunt <strong>egale</strong>.</strong></li>
+<li><s>„Arcul mare AB se notează ◠AB.”</s> <strong>Se notează cu <strong>trei litere</strong>, de exemplu ◠ACB, ca să nu-l confunzi cu arcul mic.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u5.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 5).</p>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 5 „Cercul”, lecțiile 1–5 și „Recapitulare și evaluare”.</li>
+<li><a href="https://en.wikipedia.org/wiki/List_of_International_Mathematical_Olympiads">List of International Mathematical Olympiads</a> (Wikipedia): prima ediție, 1959, Brașov și București, șapte țări.</li>
+<li>Sursele verificate pentru fiecare lecție sunt trecute în paginile lecțiilor.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>arc de cerc</dt><dd>porțiunea de cerc dintre două puncte ale lui</dd>
+<dt>unghi înscris</dt><dd>unghi cu vârful pe cerc, ale cărui laturi conțin coarde</dd>
+<dt>tangentă</dt><dd>dreaptă cu un singur punct comun cu cercul</dd>
+<dt>poligon regulat</dt><dd>poligon convex cu toate laturile și unghiurile congruente</dd>
+<dt>sector de cerc</dt><dd>porțiune de disc dintre două raze</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="lungimea-aria.html">Lecția anterioară: Lungimea cercului și aria discului</a> · <a href="teste-u5.html">Testele recapitulative ale unității</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+</body>
+</html>

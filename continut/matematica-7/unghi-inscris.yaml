@@ -1,0 +1,168 @@
+slug: unghi-inscris
+titlu: "Unghi înscris în cerc"
+eticheta: "Matematică · Unitatea 5 · Lecția 2 din 5"
+intrebare: "De unde vezi poarta sub același unghi, oriunde ai sta pe un arc?"
+intro: "Afli ce este un **unghi înscris în cerc**, de ce măsoară **jumătate din arcul** cuprins între laturile lui și ce urmează de aici: unghiul din semicerc e drept, iar unghiurile care „văd” același arc sunt egale."
+durata: cam 30 de minute
+descriere: "Unghiul înscris în cerc pentru clasa a VII-a: definiție, teorema unghiului înscris (jumătate din arc) cu cele trei cazuri, unghiuri înscrise care subîntind același arc, unghiul înscris în semicerc, unghiuri cu vârful în interiorul și exteriorul cercului, patrulaterul cu vârfurile pe cerc, probleme rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un cerc cu trei unghiuri înscrise care subîntind același arc BC și sunt egale">
+  <circle cx="200" cy="190" r="140" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="6"/>
+  <path d="M101 289 A140 140 0 0 0 299 289" fill="none" stroke="#ffd166" stroke-width="10" stroke-linecap="round"/>
+  <g stroke="#fff" stroke-width="3.5" fill="none"><path d="M101 289 L110 82 L299 289"/><path d="M101 289 L200 50 L299 289" stroke-dasharray="9 6"/><path d="M101 289 L300 92 L299 289"/></g>
+  <g fill="#fff"><circle cx="110" cy="82" r="7"/><circle cx="200" cy="50" r="7"/><circle cx="300" cy="92" r="7"/><circle cx="101" cy="289" r="7"/><circle cx="299" cy="289" r="7"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24"><text x="70" y="306">B</text><text x="306" y="310">C</text></g>
+  <text x="200" y="385" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle">∢BAC = ◠BC : 2</text>
+  </svg>
+ghiceste:
+  intrebare: "BC este diametrul unui cerc, iar A este un punct oarecare al cercului (diferit de B și C). Cât măsoară unghiul BAC?"
+  variante: "a) depinde de unde e A · b) mereu 90° · c) mereu 60°"
+  raspuns: |
+    **b) Mereu 90°.** Unghiul BAC „vede” un semicerc, de 180°, iar un unghi înscris măsoară jumătate din arcul cuprins între laturi: 180° : 2 = 90°. În laborator poți muta A oriunde: unghiul rămâne drept.
+toc_extra:
+- [probleme, romania, În România]
+sectiuni:
+- id: definitie
+  titlu: "Ce este un unghi înscris"
+  toc: Definiția
+  md: |
+    :::box Definiția
+    Un unghi cu **vârful pe cerc** se numește **unghi înscris în cerc** dacă **laturile lui conțin coarde** ale cercului.
+    :::
+
+    De exemplu, dacă A, B, C sunt pe cerc, ∢BAC este înscris. Spunem că el **subîntinde arcul BC** (arcul dintre laturi, cel care nu conține vârful A).
+
+    :::cards
+    **Este înscris** vârful pe cerc, ambele laturi taie cercul a doua oară (ex. ∢BAC cu A, B, C pe cerc).
+    **Nu este înscris** un unghi la centru (vârful în O, nu pe cerc), sau un unghi cu vârful pe cerc a cărui latură nu mai taie cercul.
+    **Atenție** dacă B și C sunt pe cerc, iar O e centrul, ∢OBC **este** înscris: latura lui este **semidreapta** BO, care se prelungește dincolo de O și conține diametrul care pleacă din B.
+    :::
+
+    [[mini]]
+- id: teorema
+  titlu: "Teorema unghiului înscris"
+  toc: Teorema
+  md: |
+    :::box Teorema
+    Măsura unui unghi înscris este **jumătate din măsura arcului** cuprins între laturile lui: **∢BAC = ◠BC : 2**.
+    :::
+
+    Prin urmare, unghiul înscris este **jumătate din unghiul la centru** care subîntinde același arc: ∢BAC = ∢BOC : 2.
+
+    **De ce?** Se demonstrează în trei cazuri, după unde e centrul O față de unghi:
+
+    :::chain
+    - **O este pe o latură** (de exemplu pe AC). Triunghiul AOB e isoscel (OA = OB), iar ∢BOC este unghi exterior lui: ∢BOC = ∢OAB + ∢OBA = 2 · ∢BAC. Deci ∢BAC = ∢BOC : 2 = ◠BC : 2.
+    - **O este în interiorul unghiului.** Duci diametrul AD și împarți unghiul în două, fiecare de tipul din primul caz: ∢BAC = ◠BD : 2 + ◠DC : 2 = ◠BC : 2.
+    - **O este în exteriorul unghiului.** Tot cu diametrul AD, dar faci o diferență: ∢BAC = ◠BD : 2 − ◠CD : 2 = ◠BC : 2.
+    :::
+
+    [[lab inscris]]
+
+    [[mini]]
+- id: consecinte
+  titlu: "Două consecințe foarte folosite"
+  toc: Consecințe
+  md: |
+    :::cards
+    **Același arc, același unghi** unghiurile înscrise care subîntind **același arc** sunt **congruente** (toate sunt jumătate din același arc).
+    **Unghiul din semicerc** orice unghi înscris într-un **semicerc** (latura opusă e diametru) este **drept**: 180° : 2 = 90°.
+    :::
+
+    Prima consecință explică titlul: dacă stai oriunde pe un arc de cerc care trece prin cei doi stâlpi ai porții, vezi poarta sub **același unghi**.
+
+    A doua e un instrument de construcție: ca să faci un unghi drept, îți ajunge un cerc și un diametru.
+
+    [[mini]]
+- id: alte
+  titlu: "Unghiuri cu vârful în interior sau în exterior"
+  toc: Alte unghiuri
+  md: |
+    Manualul îți cere să demonstrezi (la portofoliu) încă trei proprietăți. Le folosești des în probleme:
+
+    :::cards
+    **Vârful în interiorul cercului** dacă coardele AD și BC se taie în P, atunci ∢APB = (◠AB + ◠CD) : 2, **semisuma** arcelor.
+    **Vârful în exteriorul cercului** dacă dreptele AD și BC se taie în P, în afara cercului, atunci ∢APB = (◠AB − ◠CD) : 2, **semidiferența** arcelor (arcul mai mare minus cel mai mic).
+    **Patrulater cu vârfurile pe cerc** unghiurile opuse sunt **suplementare**: ∢A + ∢C = ∢B + ∢D = 180°.
+    :::
+
+    **Indicația pentru patrulater:** ∢A și ∢C sunt înscrise și subîntind cele două arce BD, care împreună fac 360°. Deci ∢A + ∢C = 360° : 2 = 180°.
+
+    **Indicația pentru vârful interior:** ∢APB este unghi exterior triunghiului BDP, deci ∢APB = ∢ADB + ∢CBD = ◠AB : 2 + ◠CD : 2.
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::box Exemplu rezolvat: unghi la centru din unghi înscris
+    A, B, C sunt pe cerc și ∢ACB = 64°. Află ∢AOB. Apoi, dacă ◠BC = 50°, află ∢BOC și ∢BAC (cu A pe arcul mare BC).
+
+    **Rezolvare.** ◠AB = 2 · 64° = 128°, deci **∢AOB = 128°**. ∢BOC = ◠BC = **50°**, iar ∢BAC = 50° : 2 = **25°**.
+
+    **Atenție:** dacă A ar fi pe **arcul mic** BC, unghiul BAC ar subîntinde arcul mare: (360° − 50°) : 2 = 155°. De aceea, la astfel de probleme, întreabă-te **pe ce arc e vârful**.
+    :::
+
+    :::box Exemplu rezolvat: arce proporționale
+    A, B, C sunt pe cerc, iar arcele mici AB, AC, BC sunt direct proporționale cu 6, 8 și 10. Află unghiurile triunghiului ABC.
+
+    **Rezolvare.** ◠AB = 6k, ◠AC = 8k, ◠BC = 10k, iar suma lor este 360°: 24k = 360°, **k = 15°**. Deci ◠AB = 90°, ◠AC = 120°, ◠BC = 150°. Fiecare unghi al triunghiului e jumătate din arcul opus: **∢C = 45°**, **∢B = 60°**, **∢A = 75°**. Verificare: 45° + 60° + 75° = 180°.
+    :::
+
+    :::box Exemplu rezolvat: două soluții
+    A, B, C sunt pe cerc, ◠AB = 46° și ◠BC = 134° (arcele mici). Află unghiurile triunghiului ABC.
+
+    **Rezolvare.** Contează unde e A față de B și C.
+
+    - **A nu e pe arcul mic BC:** ◠CA = 360° − 46° − 134° = 180°, deci ∢B = 90°, ∢A = 134° : 2 = 67°, ∢C = 46° : 2 = 23°.
+    - **A e pe arcul mic BC:** ◠AC = 134° − 46° = 88°, iar A „vede” arcul mare BC: ∢A = (360° − 134°) : 2 = 113°, ∢B = 88° : 2 = 44°, ∢C = 23°.
+    :::
+
+    :::ro Problema monedei de 5 lei
+    Trei cercuri cu **aceeași rază** trec printr-un punct comun. Fiecare două dintre ele se mai taie într-un punct. Surpriza: aceste trei puncte se află și ele pe un cerc **cu aceeași rază**. În lume, rezultatul se numește teorema lui Johnson, după matematicianul american Roger A. Johnson, care a publicat-o în 1916. În România este cunoscut drept **„problema monedei de 5 lei”** a lui **Gheorghe Țițeica** (1873–1939), unul dintre marii geometri români: poți verifica teorema chiar cu o monedă, pe care o folosești ca șablon pentru toate cele patru cercuri.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Unghi înscris**: vârful pe cerc, laturile conțin coarde. Subîntinde arcul dintre laturi."
+- "**∢BAC = ◠BC : 2**, adică jumătate din unghiul la centru ∢BOC."
+- "Unghiurile înscrise care subîntind **același arc** sunt **congruente**."
+- "Unghiul înscris în **semicerc** este **drept** (90°)."
+- "Vârf în interior: **semisuma** arcelor; vârf în exterior: **semidiferența** arcelor."
+- "Patrulater cu vârfurile pe cerc: **unghiurile opuse suplementare** (sumă 180°)."
+greseli:
+- ["Unghiul înscris este egal cu arcul.", "Unghiul **la centru** este egal cu arcul; unghiul **înscris** este **jumătate**."]
+- ["∢AOB este unghi înscris.", "∢AOB are vârful în centru: este **unghi la centru**."]
+- ["Unghiul BAC subîntinde mereu arcul mic BC.", "Subîntinde arcul care **nu conține vârful A**; dacă A e pe arcul mic, unghiul vede arcul mare și e obtuz."]
+- ["În orice patrulater, unghiurile opuse au suma 180°.", "Doar în patrulaterul cu **toate vârfurile pe un cerc**."]
+glosar:
+- [unghi înscris, "unghi cu vârful pe cerc, ale cărui laturi conțin coarde"]
+- [a subîntinde un arc, "a avea între laturi acel arc"]
+- [semisumă, "suma împărțită la 2"]
+- [semidiferență, "diferența împărțită la 2"]
+- [unghiuri suplementare, "unghiuri cu suma 180°"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 5, Lecția 2 „Unghi înscris în cerc”."
+- "[Johnson circles](https://en.wikipedia.org/wiki/Johnson_circles) (Wikipedia): teorema lui Johnson (R. A. Johnson, American Mathematical Monthly, 1916), cunoscută în România ca „problema monedei de 5 lei” a lui Gheorghe Țițeica."
+- "[3 circles having the same radius](https://www.cut-the-knot.org/proofs/3circlesFormal.shtml) (Cut the Knot): enunțul și demonstrația teoremei celor trei cercuri congruente."
+linkuri_subsol:
+- [coarde-arce.html, "Lecția anterioară: Cercul. Coarde și arce"]
+- [tangente.html, "Lecția următoare: Tangente la cerc"]
+intrebari:
+- {id: "m5b-m1", at: definitie, sec: definitie, t: tf, q: "Unghiul AOB, cu O centrul cercului, este un unghi înscris în cerc.", a: false, e: "Are vârful în centru, nu pe cerc: este unghi la centru."}
+- {id: "m5b-m9", at: definitie, sec: definitie, t: tf, q: "B și C sunt pe cercul de centru O. Unghiul OBC este înscris în cerc.", a: true, e: "Latura BO este o semidreaptă care conține diametrul care pleacă din B, iar BC este coardă: unghiul este înscris."}
+- {id: "m5b-m2", at: definitie, sec: definitie, t: tf, q: "Dacă A, B, C sunt pe cerc, unghiul ABC este înscris în cerc.", a: true, e: "Vârful B e pe cerc, iar laturile conțin coardele BA și BC."}
+- {id: "m5b-m3", at: teorema, sec: teorema, t: num, q: "Arcul BC cuprins între laturile unghiului înscris BAC are 110°. Câte grade are ∢BAC?", a: 55, e: "110° : 2 = 55°."}
+- {id: "m5b-m4", at: teorema, sec: teorema, t: num, q: "În C(O, r), unghiul înscris ABC are 40°. Câte grade are unghiul la centru AOC?", a: 80, e: "∢AOC = ◠AC = 2 · 40° = 80°."}
+- {id: "m5b-m5", at: consecinte, sec: consecinte, t: num, q: "A, B, C, D sunt pe un cerc, în această ordine, și ∢BAC = 30°. Câte grade are ∢BDC?", a: 30, e: "Ambele unghiuri subîntind arcul BC, deci sunt congruente."}
+- {id: "m5b-m6", at: consecinte, sec: consecinte, t: num, q: "AB este diametru, iar C este un punct al cercului. Câte grade are ∢ACB?", a: 90, e: "Unghi înscris în semicerc: 90°."}
+- {id: "m5b-m7", at: alte, sec: alte, t: num, q: "Patrulaterul ABCD are vârfurile pe un cerc și ∢A = 72°. Câte grade are ∢C?", a: 108, e: "Unghiurile opuse sunt suplementare: 180° − 72° = 108°."}
+- {id: "m5b-m8", at: probleme, sec: probleme, t: num, q: "Arcele mici AB, AC, BC sunt proporționale cu 9, 12 și 15. Câte grade are ∢A al triunghiului ABC?", a: 75, e: "36k = 360°, k = 10°; ◠BC = 150°, ∢A = 75°."}
+- {id: "m5b-1", at: final, sec: teorema, t: num, q: "Pe cerc, ◠AB = 120° (arcul care nu conține C). Câte grade are ∢ACB?", a: 60, e: "120° : 2 = 60°."}
+- {id: "m5b-2", at: final, sec: probleme, t: mcq, q: "Pe cerc, ◠AB = 120° (arcul mic). Unghiul ACB, cu C pe cerc, poate avea:", o: ["doar 60°", "doar 120°", "60° sau 120°", "60° sau 240°"], a: 2, e: "Dacă C e pe arcul mare, ∢ACB = 60°; dacă C e pe arcul mic, vede arcul de 240°: ∢ACB = 120°."}
+- {id: "m5b-3", at: final, sec: alte, t: num, q: "A, B, C, D sunt pe cerc, în această ordine, cu ◠AB = 60° și ◠BC = ◠CD = ◠DA. Câte grade are ∢BCD?", a: 80, e: "◠BC = ◠CD = ◠DA = (360° − 60°) : 3 = 100°. ∢BCD subîntinde arcul BAD = 100° + 60° = 160°, deci are 80°."}
+- {id: "m5b-4", at: final, sec: consecinte, t: tf, q: "Unghiurile înscrise care subîntind același arc sunt congruente.", a: true, e: "Toate au jumătate din același arc."}
+- {id: "m5b-5", at: final, sec: alte, t: tf, q: "În orice patrulater convex, suma unghiurilor opuse este 180°.", a: false, e: "Doar dacă patrulaterul are toate vârfurile pe un cerc."}
+- {id: "m5b-6", at: final, sec: probleme, t: num, q: "Patrulaterul ABCD are vârfurile pe cercul C(O, r), ∢ACB = 32° și ∢ABD = 58°. Câte grade are arcul BAD (care conține A)?", a: 180, e: "◠AB = 64°, ◠AD = 116°, deci ◠BAD = 180°: BD este diametru."}
+- {id: "m5b-7", at: final, sec: alte, t: num, q: "Coardele AD și BC se taie în P, în interiorul cercului. ◠AB = 70° și ◠CD = 50°. Câte grade are ∢APB?", a: 60, e: "Vârf în interior: (70° + 50°) : 2 = 60°."}
+- {id: "m5b-8", at: final, sec: teorema, t: match, q: "Potrivește unghiul cu măsura lui, dacă ◠BC = 80° (A pe arcul mare BC).", pairs: [["unghiul la centru BOC", "80°"], ["unghiul înscris BAC", "40°"], ["un unghi înscris în semicerc", "90°"], ["∢BDC, cu D pe arcul mic BC", "140°"]], e: "∢BOC = arcul; ∢BAC = arcul : 2; semicerc: 90°; D pe arcul mic vede arcul mare: (360° − 80°) : 2 = 140°."}

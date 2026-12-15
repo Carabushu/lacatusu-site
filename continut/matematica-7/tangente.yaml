@@ -1,0 +1,179 @@
+slug: tangente
+titlu: "Tangente la cerc"
+eticheta: "Matematică · Unitatea 5 · Lecția 3 din 5"
+intrebare: "În ce direcție zboară ciocanul când atletul îi dă drumul?"
+intro: "Afli când o dreaptă este **exterioară**, **secantă** sau **tangentă** la un cerc, de ce tangenta este **perpendiculară pe rază** și de ce cele **două tangente** duse dintr-un punct exterior sunt **egale**."
+durata: cam 30 de minute
+descriere: "Tangente la cerc pentru clasa a VII-a: pozițiile unei drepte față de un cerc, tangenta perpendiculară pe rază, cele două tangente dintr-un punct exterior, segmentele tangente congruente, „ciocul de cioară”, construcția tangentelor, unghiul dintre tangentă și coardă, teorema lui Pitot, probleme rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un cerc și două tangente duse dintr-un punct exterior M, cu unghiurile drepte marcate în punctele de tangență">
+  <circle cx="150" cy="190" r="100" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="6"/>
+  <path d="M360 190 L184 96 M360 190 L184 284" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
+  <path d="M150 190 L184 96 M150 190 L184 284" stroke="#fff" stroke-width="3"/>
+  <path d="M150 190 H360" stroke="#fff" stroke-width="3" stroke-dasharray="9 7"/>
+  <g fill="#fff"><circle cx="150" cy="190" r="7"/><circle cx="360" cy="190" r="8"/><circle cx="184" cy="96" r="7"/><circle cx="184" cy="284" r="7"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24"><text x="118" y="200">O</text><text x="368" y="182">M</text><text x="170" y="82">T₁</text><text x="170" y="318">T₂</text></g>
+  <text x="200" y="385" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle">MT₁ = MT₂</text>
+  </svg>
+ghiceste:
+  intrebare: "O dreaptă atinge un cerc într-un singur punct T. Ce unghi face ea cu raza OT?"
+  variante: "a) 45° · b) 90° · c) depinde de dreaptă"
+  raspuns: |
+    **b) 90°.** Tangenta este întotdeauna **perpendiculară pe raza** dusă în punctul de tangență. Aceasta este prima teoremă a lecției și cheia aproape tuturor problemelor cu tangente: unde vezi o tangentă, desenează raza și marchează unghiul drept.
+toc_extra:
+- [probleme, romania, În România]
+sectiuni:
+- id: pozitii
+  titlu: "Dreapta și cercul: trei poziții"
+  toc: Poziții
+  md: |
+    O dreaptă și un cerc au **cel mult două puncte comune**. După numărul lor:
+
+    :::cards
+    **Dreaptă exterioară** niciun punct comun. Distanța de la centru la dreaptă este **mai mare** decât raza.
+    **Dreaptă secantă** două puncte comune. Distanța de la centru este **mai mică** decât raza.
+    **Dreaptă tangentă** un singur punct comun, numit **punct de tangență**. Distanța de la centru este **egală** cu raza.
+    :::
+
+    Ca să decizi poziția, compari **distanța de la O la dreaptă** cu **raza**, exact cum comparai OM cu raza pentru un punct.
+
+    [[mini]]
+- id: tangenta
+  titlu: "Tangenta este perpendiculară pe rază"
+  toc: Teorema 1
+  md: |
+    :::box Teorema 1
+    Tangenta la un cerc este **perpendiculară pe raza** care conține punctul de tangență: dacă dreapta d atinge cercul în T, atunci **d ⊥ OT**.
+    :::
+
+    **De ce?** Prin reducere la absurd. Dacă d nu ar fi perpendiculară pe OT, ducem OA ⊥ d (A ∈ d) și luăm B pe d, de cealaltă parte a lui A, cu AB = AT. Triunghiurile dreptunghice OAT și OAB sunt congruente (C.C.), deci OB = OT = r: B ar fi încă un punct comun al dreptei cu cercul. Dar d are un singur punct comun, contradicție.
+
+    **Reciproca:** perpendiculara în T pe raza OT este tangentă la cerc. Așa **construiești** tangenta într-un punct al cercului: desenezi raza și apoi perpendiculara pe ea.
+
+    [[mini]]
+- id: exterior
+  titlu: "Două tangente dintr-un punct exterior"
+  toc: Teoremele 2 și 3
+  md: |
+    :::cards
+    **Teorema 2** Printr-un punct M **exterior** cercului se pot duce **exact două** tangente la cerc.
+    **Teorema 3** Segmentele tangente sunt **congruente**: **MT₁ = MT₂**.
+    :::
+
+    **De ce sunt egale?** OT₁ ⊥ MT₁ și OT₂ ⊥ MT₂ (teorema 1). Triunghiurile dreptunghice OT₁M și OT₂M au ipotenuza OM comună și catetele OT₁ = OT₂ (raze), deci sunt congruente (I.C.). De aici MT₁ = MT₂.
+
+    Din aceeași congruență vin proprietățile **„ciocului de cioară”** (figura seamănă cu un cioc deschis):
+
+    :::chain
+    - MT₁ = MT₂;
+    - **MO** este **bisectoarea** unghiului T₁MT₂;
+    - dreapta **MO** este **mediatoarea** coardei T₁T₂;
+    - **OM** este bisectoarea unghiului T₁OT₂.
+    :::
+
+    În patrulaterul OT₁MT₂, unghiurile din T₁ și T₂ sunt drepte, deci **∢T₁MT₂ + ∢T₁OT₂ = 180°**.
+
+    [[lab punct]]
+
+    [[mini]]
+- id: constructie
+  titlu: "Cum construiești tangentele dintr-un punct exterior"
+  toc: Construcția
+  md: |
+    Ai nevoie de punctele T în care unghiul OTM este drept. Le găsești cu un cerc, folosind unghiul înscris în semicerc (lecția 2):
+
+    :::chain
+    - Construiești **mijlocul P** al segmentului OM.
+    - Construiești **cercul de centru P și rază PO** (are diametrul OM).
+    - Cele două cercuri se taie în **T₁ și T₂**. Dreptele **MT₁** și **MT₂** sunt tangentele.
+    :::
+
+    **De ce merge?** T₁ este pe cercul de diametru OM, deci ∢OT₁M este înscris în semicerc: **90°**. Atunci MT₁ ⊥ OT₁, adică MT₁ e tangentă (reciproca teoremei 1).
+
+    [[mini]]
+- id: unghi
+  titlu: "Unghiul dintre o tangentă și o coardă. Teorema lui Pitot"
+  toc: Tangentă și coardă
+  md: |
+    :::box Unghiul dintre tangentă și coardă
+    Dacă AB este **tangentă** în A, iar AC este o **coardă**, atunci **∢BAC = ◠AC : 2**, unde ◠AC este arcul din interiorul unghiului. Și **reciproc**: dacă ∢BAC este jumătate din arcul AC din interiorul lui, atunci AB este tangentă.
+    :::
+
+    Așadar unghiul dintre tangentă și coardă se comportă exact ca un **unghi înscris**: jumătate din arcul „prins” între laturi. Reciproca e un mod comod de a arăta că o dreaptă este tangentă.
+
+    :::box Teorema lui Pitot
+    Dacă toate laturile patrulaterului ABCD sunt **tangente la un cerc**, atunci **AB + CD = AD + BC** (sumele laturilor opuse sunt egale).
+    :::
+
+    **De ce?** Fie M, N, P, Q punctele de tangență de pe AB, BC, CD, DA. Din fiecare vârf pleacă două tangente egale: AM = AQ, BM = BN, CN = CP, DP = DQ. Atunci AB + CD = AM + BM + CP + DP = AQ + BN + CN + DQ = AD + BC.
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::box Exemplu rezolvat: tangente perpendiculare
+    Tangentele din M la un cerc de centru O formează un unghi de 90°, iar OM = 6√2 cm. Află raza.
+
+    **Rezolvare.** Fie A, B punctele de tangență. ∢OAM = ∢OBM = ∢AMB = 90°, deci OAMB este dreptunghi; cum OA = OB, este **pătrat**, cu diagonala OM = 6√2 cm. Diagonala pătratului este latura · √2, deci **r = OA = 6 cm**.
+    :::
+
+    :::box Exemplu rezolvat: perimetrul din tangente
+    Laturile AB, BC, CA ale triunghiului ABC sunt tangente la un cerc în D, E, F. AD = 7 cm, BE = 5 cm, CF = 3 cm. Află perimetrul triunghiului.
+
+    **Rezolvare.** Tangentele din același punct sunt egale: AF = AD = 7, BD = BE = 5, CE = CF = 3. Deci AB = 12 cm, BC = 8 cm, CA = 10 cm, iar **perimetrul este 30 cm**.
+    :::
+
+    :::box Exemplu rezolvat: unghi de 60° între tangente
+    Tangentele din A la un cerc de centru O și rază 8 cm formează un unghi de 60°. Află AO.
+
+    **Rezolvare.** AO este bisectoare, deci face 30° cu fiecare tangentă. În triunghiul dreptunghic format de rază, tangentă și AO, raza (8 cm) este cateta opusă unghiului de 30°, deci este jumătate din ipotenuza AO: **AO = 16 cm**.
+    :::
+
+    :::ro Mihaela Melinte și ciocanul care pleacă pe tangentă
+    La aruncarea ciocanului, atletul învârte bila legată de un cablu, deci bila se mișcă aproape pe un cerc, iar cablul este „raza”. În clipa în care atletul dă drumul, bila pleacă în direcția în care se mișca chiar atunci: pe **tangenta** la cerc, **perpendiculară pe cablu**. Apoi gravitația îi curbează drumul. Românca **Mihaela Melinte** a fost campioană mondială la aruncarea ciocanului în **1999, la Sevilla** (75,20 m) și a stabilit în același an recordul mondial de **76,07 m**, care a rezistat până în 2005.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Față de un cerc, o dreaptă poate fi **exterioară** (0 puncte comune), **secantă** (2) sau **tangentă** (1, punctul de tangență)."
+- "**Tangenta este perpendiculară pe rază** în punctul de tangență; perpendiculara pe rază în capătul ei este tangentă."
+- "Dintr-un punct exterior M pleacă **exact două tangente**, iar **MT₁ = MT₂**."
+- "„Ciocul de cioară”: MO este bisectoarea unghiului T₁MT₂ și mediatoarea coardei T₁T₂; ∢T₁MT₂ + ∢T₁OT₂ = 180°."
+- "Unghiul dintre **tangentă și coardă** = jumătate din arcul cuprins (ca un unghi înscris)."
+- "**Pitot**: patrulater cu laturile tangente la un cerc ⇒ AB + CD = AD + BC."
+greseli:
+- ["Tangenta poate face orice unghi cu raza.", "Tangenta este **perpendiculară** pe raza dusă în punctul de tangență."]
+- ["Dintr-un punct exterior se poate duce o singură tangentă.", "Se pot duce **exact două**, iar segmentele lor sunt egale."]
+- ["Dintr-un punct interior se pot duce tangente.", "Prin un punct **interior** nu trece nicio tangentă; printr-un punct **de pe cerc** trece una singură."]
+- ["Unghiul dintre două tangente e egal cu unghiul la centru dintre raze.", "Cele două sunt **suplementare**: suma lor este 180°."]
+glosar:
+- [tangentă, "dreaptă care are un singur punct comun cu cercul"]
+- [punct de tangență, "punctul comun al tangentei cu cercul"]
+- [secantă, "dreaptă care taie cercul în două puncte"]
+- [dreaptă exterioară cercului, "dreaptă fără puncte comune cu cercul"]
+- [mediatoare, "dreapta perpendiculară pe un segment prin mijlocul lui"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 5, Lecția 3 „Tangente la cerc”."
+- "[Mihaela Melinte](https://en.wikipedia.org/wiki/Mihaela_Melinte) (Wikipedia): campioană mondială în 1999 la Sevilla (75,20 m), record mondial 76,07 m (13 mai 1999), depășit în iulie 2005."
+- "[Melinte sets hammer throw world record](https://worldathletics.org/news/news/melinte-sets-hammer-throw-world-record) (World Athletics, 1999)."
+linkuri_subsol:
+- [unghi-inscris.html, "Lecția anterioară: Unghi înscris în cerc"]
+- [poligoane-regulate.html, "Lecția următoare: Poligoane regulate înscrise într-un cerc"]
+intrebari:
+- {id: "m5c-m1", at: pozitii, sec: pozitii, t: mcq, q: "Un cerc are raza de 5 cm, iar distanța de la centru la dreapta d este 3 cm. Dreapta d este:", o: ["exterioară cercului", "secantă", "tangentă", "nu se poate ști"], a: 1, e: "3 cm < 5 cm: dreapta taie cercul în două puncte."}
+- {id: "m5c-m2", at: pozitii, sec: pozitii, t: tf, q: "O dreaptă tangentă la cerc are un singur punct comun cu cercul.", a: true, e: "Acesta este punctul de tangență."}
+- {id: "m5c-m3", at: tangenta, sec: tangenta, t: num, q: "BA este tangentă în A la cercul de centru O. Câte grade are ∢BAO?", a: 90, e: "Tangenta este perpendiculară pe raza OA."}
+- {id: "m5c-m4", at: exterior, sec: exterior, t: num, q: "AB și AC sunt tangente din A la un cerc, iar AB = 9 cm. Câți centimetri are AC?", a: 9, e: "Segmentele tangente dintr-un punct exterior sunt congruente."}
+- {id: "m5c-m5", at: exterior, sec: exterior, t: num, q: "Tangentele AB și AC din punctul A sunt perpendiculare. Câte grade are ∢BOC?", a: 90, e: "∢BAC + ∢BOC = 180°, deci ∢BOC = 90°."}
+- {id: "m5c-m6", at: constructie, sec: constructie, t: mcq, q: "Ca să construiești tangentele din M la cercul C(O, r), desenezi întâi cercul:", o: ["de centru M și rază r", "de diametru OM", "de centru O și rază OM", "de rază 2r"], a: 1, e: "Pe cercul de diametru OM, unghiul OTM este drept (înscris în semicerc)."}
+- {id: "m5c-m7", at: unghi, sec: unghi, t: num, q: "AB este tangentă în A, iar coarda AC delimitează în interiorul unghiului BAC un arc de 100°. Câte grade are ∢BAC?", a: 50, e: "Jumătate din arcul cuprins: 50°."}
+- {id: "m5c-m8", at: unghi, sec: unghi, t: num, q: "Laturile patrulaterului ABCD sunt tangente la un cerc. AB = 10 cm, BC = 7 cm, CD = 8 cm. Câți centimetri are AD?", a: 11, e: "Pitot: AB + CD = AD + BC ⇒ 18 = AD + 7 ⇒ AD = 11 cm."}
+- {id: "m5c-1", at: final, sec: exterior, t: num, q: "Tangentele din A la un cerc de rază 8 cm formează un unghi de 60°. Câți centimetri are AO?", a: 16, e: "∢OAB = 30°, iar raza e cateta opusă: AO = 2 · 8 = 16 cm."}
+- {id: "m5c-2", at: final, sec: tangenta, t: num, q: "A este pe cercul C(O, 10 cm), MA este tangentă, iar ∢AMO = 45°. Câți centimetri are MA?", a: 10, e: "Triunghiul OAM e dreptunghic în A, cu un unghi de 45°: e isoscel, MA = OA = 10 cm."}
+- {id: "m5c-3", at: final, sec: tangenta, t: num, q: "A este pe cercul C(O, 10 cm), MA este tangentă, iar ∢AMO = 30°. Câți centimetri are OM?", a: 20, e: "OA e cateta opusă unghiului de 30°: OM = 2 · 10 = 20 cm."}
+- {id: "m5c-4", at: final, sec: probleme, t: num, q: "Laturile triunghiului ABC sunt tangente la un cerc în D (pe AB), E (pe BC), F (pe CA). AD = 8 cm, BE = 6 cm, CF = 4 cm. Câți centimetri are perimetrul?", a: 36, e: "AB = 14, BC = 10, CA = 12: perimetrul 36 cm."}
+- {id: "m5c-5", at: final, sec: exterior, t: tf, q: "Dintr-un punct exterior unui cerc se pot duce exact două tangente la cerc.", a: true, e: "Teorema 2."}
+- {id: "m5c-6", at: final, sec: exterior, t: tf, q: "Dacă MT₁ și MT₂ sunt tangente la cerc, atunci MO este bisectoarea unghiului T₁MT₂.", a: true, e: "Din congruența triunghiurilor OT₁M și OT₂M."}
+- {id: "m5c-7", at: final, sec: unghi, t: num, q: "Punctele A, B, C sunt pe cerc, ◠ACB (arcul care trece prin C) = 144°, iar AT și BT sunt tangente. Câte grade are ∢ATB?", a: 36, e: "◠ACB = 144° este arcul mic AB, deci ∢AOB = 144°. În patrulaterul OATB, unghiurile din A și B sunt drepte: ∢ATB = 180° − 144° = 36°."}
+- {id: "m5c-8", at: final, sec: pozitii, t: match, q: "Raza cercului este 6 cm. Potrivește distanța de la centru la dreaptă cu poziția dreptei.", pairs: [["4 cm", "secantă"], ["6 cm", "tangentă"], ["9 cm", "exterioară"]], e: "Mai mică decât raza: secantă; egală: tangentă; mai mare: exterioară."}

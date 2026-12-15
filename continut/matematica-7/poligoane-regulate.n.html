@@ -1,0 +1,89 @@
+<div class="lab" id="lab-poligon">
+<h3>Laborator: poligonul regulat înscris</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: calculează</button></div>
+<svg viewBox="0 0 400 320" role="img" aria-label="Un poligon regulat înscris într-un cerc, cu unghiurile la centru marcate; numărul de laturi se poate schimba" style="max-width:560px;margin:0 auto"></svg>
+<div class="ctrl"><div class="tabs" style="margin-top:8px"><button data-d="-1" aria-label="mai puține laturi">n − 1</button><button data-d="1" aria-label="mai multe laturi">n + 1</button><button data-c="1" aria-pressed="false">Arată razele</button></div></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Raza cercului este de 5 cm. Latura și perimetrul sunt rotunjite la zecimi.</p>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const rad = d => d * Math.PI / 180;
+const onC = (O, r, d) => [O[0] + r * Math.cos(rad(d)), O[1] - r * Math.sin(rad(d))];
+const angOf = (O, q) => { let d = Math.atan2(O[1] - q[1], q[0] - O[0]) * 180 / Math.PI; return (Math.round(d) + 360) % 360; };
+const arcPath = (O, r, d1, d2) => { const a = onC(O, r, d1), b = onC(O, r, d2), span = ((d2 - d1) % 360 + 360) % 360; return `M${a[0]} ${a[1]} A${r} ${r} 0 ${span > 180 ? 1 : 0} 0 ${b[0]} ${b[1]}`; };
+const lbl = (O, r, d, n, extra = 18) => { const p = onC(O, r + extra, d); return T(p[0], p[1] + 6, n, 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"'); };
+const dot = (p, c = 'currentColor', rr = 6) => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr}" fill="${c}"/>`;
+const line = (P, Q, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" ${o}/>`;
+function svgPos(svg, e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+function dragger(svg, getPts, onMove) {
+  let act = -1;
+  svg.addEventListener('pointerdown', e => { const q = svgPos(svg, e); let best = -1, bd = 34; getPts().forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; onMove(act, svgPos(svg, e)); });
+  const up = () => { act = -1; };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const lab = document.getElementById('lab-poligon'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const O = [200, 150], r = 125;
+const nume = {3: 'triunghi echilateral', 4: 'pătrat', 5: 'pentagon regulat', 6: 'hexagon regulat', 7: 'heptagon regulat', 8: 'octogon regulat', 9: 'eneagon regulat', 10: 'decagon regulat', 11: 'poligon regulat cu 11 laturi', 12: 'dodecagon regulat'};
+let n = 6, raze = false, mode = 'ex';
+const fmt = x => String(Math.round(x * 100) / 100).replace('.', ',');
+function fig(n, L) {
+  L = L || {};
+  const V = [...Array(n)].map((_, i) => onC(O, r, 90 + 360 * i / n));
+  let g = `<circle cx="${O[0]}" cy="${O[1]}" r="${r}" fill="none" stroke="currentColor" stroke-width="2.5" opacity=".6"/>`;
+  g += `<polygon points="${V.map(p => p.join(',')).join(' ')}" fill="rgba(15,110,120,.15)" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>`;
+  if (L.raze) V.forEach(p => g += line(O, p, 'stroke="#d4a017" stroke-width="2" stroke-dasharray="5 4"'));
+  else g += line(O, V[0], 'stroke="#d4a017" stroke-width="2.5" stroke-dasharray="5 4"') + line(O, V[1], 'stroke="#d4a017" stroke-width="2.5" stroke-dasharray="5 4"');
+  g += `<path d="${arcPath(O, r, 90, 90 + 360 / n)}" fill="none" stroke="#c1121f" stroke-width="7" stroke-linecap="round" opacity=".75"/>`;
+  V.forEach((p, i) => g += dot(p, 'currentColor', 5) + (n <= 8 ? lbl(O, r, 90 + 360 * i / n, 'ABCDEFGH'[i], 16) : ''));
+  g += dot(O, '#b8860b', 5);
+  if (L.lab) g += T(O[0], 312, L.lab, 'font-size="15" text-anchor="middle" fill="currentColor" font-weight="600"');
+  return g;
+}
+function draw() {
+  if (mode !== 'ex') return;
+  svg.innerHTML = fig(n, {raze});
+  const c = 360 / n, u = (n - 2) * 180 / n, l = 2 * 5 * Math.sin(rad(c / 2));
+  let msg = `<b>${nume[n]}</b> (n = ${n}) · unghiul la centru și arcul <span style="color:#c1121f">■</span> dintre două vârfuri consecutive: 360° : ${n} = <b>${fmt(c)}°</b><br>fiecare unghi al poligonului: (${n} − 2) · 180° : ${n} = <b>${fmt(u)}°</b> · latura ≈ <b>${f1(l)} cm</b>, perimetrul ≈ <b>${f1(n * l)} cm</b>`;
+  if (n === 6) msg += '<br>' + OK('La hexagonul regulat, latura este egală cu raza (5 cm): triunghiurile din centru sunt echilaterale.');
+  if (n === 4) msg += '<br>' + OK('La pătrat, diagonalele sunt diametre perpendiculare.');
+  if (n >= 10) msg += '<br>Cu cât n e mai mare, cu atât poligonul seamănă mai mult cu cercul: perimetrul se apropie de lungimea cercului, 2π · 5 ≈ 31,4 cm.';
+  out.innerHTML = msg;
+}
+lab.querySelectorAll('[data-d]').forEach(b => b.onclick = () => { n = Math.max(3, Math.min(12, n + +b.dataset.d)); draw(); });
+lab.querySelector('[data-c]').onclick = e => { raze = !raze; e.target.setAttribute('aria-pressed', raze); draw(); };
+function gen(i) {
+  const t = i % 5;
+  const ns = [3, 4, 5, 6, 8, 9, 10, 12, 15, 18, 20, 24, 30, 36];
+  if (t === 0) { const m = ns[R(ns.length)], u = (m - 2) * 180 / m; const o = opts(`${u}°`, [`${360 / m}°`, `${180 - 360 / m + 10}°`, `${u - 10}°`]); return {n: Math.min(m, 12), lab: `n = ${m}`, q: `Cât măsoară un unghi al unui poligon regulat cu ${m} laturi?`, ...o, e: `(${m} − 2) · 180° : ${m} = ${u}°.`}; }
+  if (t === 1) { const m = ns[R(ns.length)]; const o = opts(`${360 / m}°`, [`${(m - 2) * 180 / m}°`, `${720 / m}°`, `${180 / m}°`.replace('.', ',')]); return {n: Math.min(m, 12), lab: `n = ${m}`, q: `Două vârfuri consecutive ale unui poligon regulat cu ${m} laturi determină arcul mic. Cât măsoară el?`, ...o, e: `Cele ${m} arce sunt congruente: 360° : ${m} = ${360 / m}°.`}; }
+  if (t === 2) { const m = [5, 6, 8, 9, 10, 12, 15, 18, 20, 36][R(10)], u = (m - 2) * 180 / m; const o = opts(`${m}`, [`${m + 2}`, `${m - 1}`, `${2 * m}`]); return {n: Math.min(m, 12), lab: `un unghi = ${u}°`, q: `Un unghi al unui poligon regulat are ${u}°. Câte laturi are poligonul?`, ...o, e: `Unghiul exterior are 180° − ${u}° = ${180 - u}°, iar suma unghiurilor exterioare este 360°: n = 360 : ${180 - u} = ${m}. (Sau rezolvi (n − 2) · 180 = ${u} · n.)`}; }
+  if (t === 3) { const rr = 2 + R(9); const o = opts(`${6 * rr} cm`, [`${3 * rr} cm`, `${12 * rr} cm`, `${4 * rr} cm`]); return {n: 6, lab: `r = ${rr} cm`, q: `Un hexagon regulat este înscris într-un cerc de rază ${rr} cm. Cât este perimetrul lui?`, ...o, e: `Latura hexagonului regulat este egală cu raza: P = 6 · ${rr} = ${6 * rr} cm.`}; }
+  const rr = 2 + R(9); const o = opts(`${2 * rr * rr} cm²`, [`${rr * rr} cm²`, `${4 * rr * rr} cm²`, `${4 * rr} cm²`]); return {n: 4, lab: `r = ${rr} cm`, q: `Un pătrat este înscris într-un cerc de rază ${rr} cm. Cât este aria pătratului?`, ...o, e: `Diagonala pătratului este diametrul: d = ${2 * rr} cm. Aria = d² : 2 = ${4 * rr * rr} : 2 = ${2 * rr * rr} cm².`};
+}
+modes(lab, m => { mode = m; lab.querySelector('.ctrl').style.display = m === 'ex' ? '' : 'none'; if (m === 'ex') draw(); else quizRunner(out, gen, it => { svg.innerHTML = fig(it.n, {lab: it.lab, raze: true}); }); });
+draw();
+}
+</script>

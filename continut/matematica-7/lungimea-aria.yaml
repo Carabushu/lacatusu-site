@@ -1,0 +1,184 @@
+slug: lungimea-aria
+titlu: "Lungimea cercului și aria discului"
+eticheta: "Matematică · Unitatea 5 · Lecția 5 din 5"
+intrebare: "Ce pizza e mai avantajoasă: una mică sau una mare?"
+intro: "Afli ce este numărul **π**, cum calculezi **lungimea cercului** (2πR), **aria discului** (πR²), **lungimea unui arc** și **aria unui sector de cerc**."
+durata: cam 35 de minute
+descriere: "Lungimea cercului și aria discului pentru clasa a VII-a: numărul pi, L = 2πR, A = πR², lungimea arcului de cerc πR · x : 180, aria sectorului de cerc πR² · x : 360, încadrarea 3,14 < π < 3,15, probleme rezolvate cu suprafețe hașurate, roți și pizza."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un cerc desfășurat pe o dreaptă: lungimea lui este puțin mai mult decât de trei ori diametrul">
+  <circle cx="75" cy="170" r="60" fill="rgba(255,255,255,.15)" stroke="#fff" stroke-width="6"/>
+  <path d="M15 170 H135" stroke="#ffd166" stroke-width="5"/>
+  <path d="M15 290 H392" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <g stroke="#ffd166" stroke-width="5"><path d="M15 275 V305 M135 275 V305 M255 275 V305 M375 275 V305"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="22" text-anchor="middle"><text x="75" y="160">d</text><text x="75" y="330">d</text><text x="195" y="330">d</text><text x="315" y="330">d</text></g>
+  <text x="270" y="190" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="34" text-anchor="middle">L = π · d</text>
+  <text x="200" y="385" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="26" text-anchor="middle">π ≈ 3,14</text>
+  </svg>
+ghiceste:
+  intrebare: "O pizza mică are diametrul de 24 cm și costă 28 de lei; una mare are diametrul de 40 cm și costă 64 de lei. Diametrul celei mari e de 40 : 24 ≈ 1,7 ori mai mare. De câte ori mai multă pizza primești?"
+  variante: "a) tot de cam 1,7 ori · b) de cam 2,8 ori · c) de 2 ori"
+  raspuns: |
+    **b) De cam 2,8 ori.** „Cantitatea” de pizza înseamnă **aria** discului, πR², care crește cu **pătratul** razei: (40 : 24)² ≈ 2,78. Prețul e doar de 64 : 28 ≈ 2,3 ori mai mare, deci la pizza mare plătești mai puțin pe cm². Calculul complet, cu trei mărimi, e la finalul lecției.
+toc_extra:
+- [probleme, romania, În România]
+sectiuni:
+- id: pi
+  titlu: "Numărul π"
+  toc: Numărul π
+  md: |
+    Dacă înfășori o sfoară pe un cerc și o compari cu diametrul, găsești mereu cam **3,14** diametre, oricât de mare ar fi cercul.
+
+    :::box De reținut
+    Raportul dintre **lungimea unui cerc** și **diametrul** lui este același pentru toate cercurile. Această constantă se notează cu **π** (litera grecească „pi”):
+
+    **π = L : d = 3,14159265358979…**
+
+    π este un număr **irațional**. În probleme folosim **π ≈ 3,14** sau încadrarea **3,14 < π < 3,15**. De cele mai multe ori, rezultatul se lasă exact, „cu π” (de exemplu 14π cm).
+    :::
+
+    :::box Atenție la manual
+    La investigația cu sfoara, tabelul din manual are coloana „Raportul **d/l**”, dar exemplul dat calculează de fapt **l : d** (50,3 cm : 16 cm ≈ 3,143). Raportul corect, care dă π, este **lungimea sforii împărțită la diametru**: l : d. Raportul invers, d : l, ar da cam 0,318.
+    :::
+
+    :::sci Pe scurt din istoria lui π
+    **Arhimede** (secolul al III-lea î.Hr.) a încadrat cercul între poligoane regulate cu până la **96 de laturi** și a obținut 223/71 < π < 22/7, adică aproximativ 3,1408 < π < 3,1429. Litera π a fost folosită prima dată cu acest sens de galezul **William Jones**, în **1706**, iar **Leonhard Euler** a răspândit-o din 1737. Că π este irațional a demonstrat **Johann Heinrich Lambert**, în **1761**.
+    :::
+
+    [[mini]]
+- id: lungimea
+  titlu: "Lungimea cercului și a arcului"
+  toc: Lungimea
+  md: |
+    :::box Formulele
+    - **Lungimea cercului** de rază R: **L = 2πR** (adică π · d).
+    - **Lungimea semicercului**: **πR**.
+    - **Lungimea arcului** de x°: lungimea e direct proporțională cu măsura arcului, iar arcul de 360° are 2πR. Deci **ℓ = πR · x : 180**.
+    :::
+
+    :::chain
+    - Cerc cu R = 7 cm: L = 2π · 7 = **14π cm** ≈ 43,96 cm.
+    - Cerc cu L = 36π cm: R = 36π : 2π = **18 cm**.
+    - Arc de 60° într-un cerc cu R = 9 cm: ℓ = π · 9 · 60 : 180 = **3π cm**; arcul mare (300°) are π · 9 · 300 : 180 = **15π cm**.
+    :::
+
+    [[mini]]
+- id: aria
+  titlu: "Aria discului și a sectorului de cerc"
+  toc: Aria
+  md: |
+    :::box Formulele
+    - **Aria discului** de rază R: **A = πR²**.
+    - **Sectorul de cerc** (sector circular) este porțiunea din disc delimitată de **două raze** și arcul dintre ele.
+    - **Aria sectorului** de x°: aria e direct proporțională cu măsura arcului, iar discul întreg corespunde la 360°. Deci **A(sector) = πR² · x : 360**.
+    :::
+
+    Atenție la **unități**: lungimea se dă în cm, aria în **cm²**. Și atenție la **pătrat**: dacă dublezi raza, lungimea cercului se dublează, dar aria se face de **4 ori** mai mare.
+
+    :::box Exemplu rezolvat: două sectoare
+    Pe un cerc de centru O și rază 6 cm sunt A, B, C, în această ordine, cu ∢AOB = 120° și ◠BC = 90°. Află aria sectorului AOB (arcul mic AB) și aria sectorului corespunzător arcului mic AC.
+
+    **Rezolvare.** A₁ = π · 36 · 120 : 360 = **12π cm²**. Arcul mic AC = 360° − 120° − 90° = 150°, deci A₂ = π · 36 · 150 : 360 = **15π cm²**.
+    :::
+
+    [[lab sector]]
+
+    [[mini]]
+- id: hasurate
+  titlu: "Suprafețe hașurate"
+  toc: Hașurate
+  md: |
+    Multe probleme cer aria unei figuri „ciudate”. Truc: o scrii ca **diferență** (sau sumă) de figuri pe care le știi.
+
+    :::box Exemplu rezolvat: pătrat și sfert de disc
+    BA și BC sunt tangente la cercul de centru O și rază 4 cm, iar ∢ABC = 90°. a) Arată că ABCO este pătrat. b) Află aria suprafeței din interiorul pătratului, dar din exteriorul cercului.
+
+    **Rezolvare.**
+
+    - a) BA = BC (tangente din B), BA ⊥ OA, BC ⊥ OC și ∢ABC = 90°: ABCO are trei unghiuri drepte, deci e dreptunghi, cu două laturi consecutive egale (OA = OC = 4 cm), deci **pătrat**.
+    - b) Aria cerută = aria pătratului − aria sectorului AOC de 90°: 16 − π · 16 · 90 : 360 = **16 − 4π = 4(4 − π) cm²** (cam 3,44 cm²).
+    :::
+
+    :::box Exemplu rezolvat: pătrat înscris
+    Pătratul ABCD este înscris într-un cerc de rază 4 cm. Află aria părții din disc care nu e acoperită de pătrat.
+
+    **Rezolvare.** Diagonala pătratului = diametrul = 8 cm, deci aria pătratului = 8² : 2 = 32 cm². Aria discului = π · 4² = 16π cm². Rămâne **16π − 32 = 16(π − 2) cm²** (cam 18,2 cm²).
+    :::
+
+    :::box Exemplu rezolvat: coroana circulară
+    Două cercuri concentrice au razele de 8 cm și 6 cm. Află aria dintre ele.
+
+    **Rezolvare.** 64π − 36π = **28π cm²**.
+    :::
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme din viața reală"
+  toc: Probleme
+  md: |
+    :::box Exemplu rezolvat: pizza
+    O pizzerie vinde pizza mică (diametru 24 cm, 28 lei), medie (32 cm, 40 lei) și mare (40 cm, 64 lei). Care e cea mai avantajoasă, ca preț pe cm²?
+
+    **Rezolvare.** Razele sunt 12, 16 și 20 cm, deci ariile sunt 144π, 256π și 400π cm² (cam 452, 804 și 1256 cm²). Prețul pe cm²: 28 : 452 ≈ **0,062** lei, 40 : 804 ≈ **0,050** lei, 64 : 1256 ≈ **0,051** lei. Cea mai avantajoasă e pizza **medie**, la mică diferență de cea mare; cea mică e cea mai scumpă.
+    :::
+
+    :::box Exemplu rezolvat: pomi pe marginea unui teren rotund
+    Pe marginea unui teren în formă de disc, cu raza de 5 m, se plantează 8 pomi la distanțe egale. Arată că, mergând pe margine, distanța dintre doi pomi vecini este între 3,9 m și 4 m.
+
+    **Rezolvare.** Lungimea marginii: 2π · 5 = 10π m. Între doi pomi: 10π : 8 = 1,25 · π m. Cu 3,14 < π < 3,15: 1,25 · 3,14 = 3,925 și 1,25 · 3,15 = 3,9375, deci distanța este **între 3,925 m și 3,9375 m**, adică între 3,9 m și 4 m.
+    :::
+
+    :::box Exemplu rezolvat: roata
+    O roată cu diametrul de 40 cm face 8000 de rotații complete. Arată că distanța parcursă este mai mare de 10 km.
+
+    **Rezolvare.** La o rotație, roata parcurge lungimea cercului: π · 40 cm. În total: 8000 · 40π = 320 000π cm > 320 000 · 3,14 = 1 004 800 cm = 10,048 km > **10 km**.
+    :::
+
+    :::ro Trofeul lui Traian de la Adamclisi
+    Monumentul **Tropaeum Traiani**, ridicat de romani în anul **109** la Adamclisi (jud. Constanța), după cucerirea Daciei, are o bază **cilindrică** cu diametrul de **40 m**, decorată cu 54 de metope. Circumferința bazei: L = π · 40 ≈ **125,6 m**, iar aria discului pe care stă: πR² = π · 20² = 400π ≈ **1256 m²**. Monumentul de azi este o reconstituire din 1977.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**π** = lungimea cercului : diametru ≈ 3,14 (număr irațional; 3,14 < π < 3,15)."
+- "**Lungimea cercului**: L = 2πR; semicercul are πR."
+- "**Aria discului**: A = πR² (în cm²)."
+- "**Lungimea arcului** de x°: πR · x : 180."
+- "**Aria sectorului** de x°: πR² · x : 360."
+- "Suprafețe hașurate: diferența dintre aria unei figuri cunoscute și aria unui disc sau sector."
+greseli:
+- ["Aria discului este 2πR.", "2πR este **lungimea** cercului; aria este **πR²**."]
+- ["Dacă dublez raza, aria se dublează.", "Aria crește de **4 ori** (raza apare la pătrat)."]
+- ["Lungimea arcului de 60° este 60 cm.", "60° este **măsura** arcului; lungimea este πR · 60 : 180 = πR : 3."]
+- ["π = 3,14 exact.", "π este irațional; 3,14 este doar o **aproximare**."]
+- ["L = 2πd.", "L = 2πR = **πd**, unde d este diametrul."]
+glosar:
+- [π (pi), "raportul dintre lungimea oricărui cerc și diametrul lui, ≈ 3,14"]
+- [lungimea cercului, "lungimea „conturului”, 2πR"]
+- [aria discului, "suprafața din interiorul cercului (cu tot cu cerc), πR²"]
+- [sector de cerc, "porțiune de disc delimitată de două raze și arcul dintre ele"]
+- [coroană circulară, "suprafața dintre două cercuri concentrice"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 5, Lecția 5 „Lungimea cercului și aria discului”."
+- "[A history of Pi](https://mathshistory.st-andrews.ac.uk/HistTopics/Pi_through_the_ages/) (MacTutor, Universitatea St Andrews): Arhimede (poligoane cu 96 de laturi, 223/71 < π < 22/7), William Jones (1706), Euler (1737), Lambert (1761)."
+- "[Tropaeum Traiani](https://en.wikipedia.org/wiki/Tropaeum_Traiani) (Wikipedia): construit în 109, bază cilindrică cu diametrul de 40 m, 54 de metope, reconstituit în 1977."
+linkuri_subsol:
+- [poligoane-regulate.html, "Lecția anterioară: Poligoane regulate"]
+- [cercul.html, "Recapitulare: Cercul"]
+intrebari:
+- {id: "m5e-m1", at: pi, sec: pi, t: tf, q: "Raportul dintre lungimea unui cerc și diametrul său depinde de mărimea cercului.", a: false, e: "Este același pentru toate cercurile: π."}
+- {id: "m5e-m2", at: pi, sec: pi, t: mcq, q: "Numărul π este:", o: ["natural", "rațional, egal cu 3,14", "irațional", "egal cu 22/7"], a: 2, e: "π este irațional; 3,14 și 22/7 sunt doar aproximări."}
+- {id: "m5e-m3", at: lungimea, sec: lungimea, t: num, q: "Lungimea unui cerc cu raza de 12 cm este kπ cm. Cât este k?", a: 24, e: "L = 2π · 12 = 24π cm."}
+- {id: "m5e-m4", at: lungimea, sec: lungimea, t: num, q: "Un cerc are lungimea 72π cm. Câți centimetri are raza?", a: 36, e: "2πR = 72π ⇒ R = 36 cm."}
+- {id: "m5e-m5", at: aria, sec: aria, t: num, q: "Aria unui disc este 196π cm². Câți centimetri are diametrul?", a: 28, e: "R² = 196 ⇒ R = 14 cm ⇒ d = 28 cm."}
+- {id: "m5e-m6", at: aria, sec: aria, t: num, q: "Aria sectorului de 90° dintr-un cerc de rază 6 cm este kπ cm². Cât este k?", a: 9, e: "π · 36 · 90 : 360 = 9π cm²."}
+- {id: "m5e-m7", at: hasurate, sec: hasurate, t: num, q: "Două cercuri concentrice au razele de 5 cm și 3 cm. Aria dintre ele este kπ cm². Cât este k?", a: 16, e: "25π − 9π = 16π cm²."}
+- {id: "m5e-m8", at: probleme, sec: probleme, t: mcq, q: "O roată cu diametrul de 50 cm face 1000 de rotații complete. Distanța parcursă este:", o: ["50 000 cm", "50 000π cm", "25 000π cm", "100 000π cm"], a: 1, e: "La o rotație: π · 50 cm; la 1000: 50 000π cm (cam 1,57 km)."}
+- {id: "m5e-1", at: final, sec: lungimea, t: num, q: "Lungimea arcului de 120° dintr-un cerc de rază 9 cm este kπ cm. Cât este k?", a: 6, e: "π · 9 · 120 : 180 = 6π cm."}
+- {id: "m5e-2", at: final, sec: aria, t: num, q: "Lungimea unui cerc de rază 2R este 12π cm. Aria discului de rază 3R este kπ cm². Cât este k?", a: 81, e: "2π · 2R = 12π ⇒ R = 3 cm; 3R = 9 cm; aria = 81π cm²."}
+- {id: "m5e-3", at: final, sec: lungimea, t: num, q: "Un arc dintr-un cerc de rază 10 cm are lungimea 5π cm. Câte grade măsoară arcul?", a: 90, e: "π · 10 · x : 180 = 5π ⇒ x = 90°."}
+- {id: "m5e-4", at: final, sec: aria, t: mcq, q: "Aria discului cu raza de 3 cm este mai mică decât:", o: ["26 cm²", "27 cm²", "28 cm²", "29 cm²"], a: 3, e: "9π ≈ 28,3 cm², care e mai mic decât 29 cm², dar nu și decât 28 cm²."}
+- {id: "m5e-5", at: final, sec: lungimea, t: num, q: "Coarda AB are 4 cm într-un cerc de rază 4 cm. Lungimea arcului mare AB este kπ/3 cm. Cât este k?", a: 20, e: "△AOB e echilateral ⇒ arcul mic 60°, arcul mare 300°: π · 4 · 300 : 180 = 20π/3 cm."}
+- {id: "m5e-6", at: final, sec: hasurate, t: num, q: "Un teren pătrat ABCD are latura de 30 m. Pe sectorul de centru A și rază AB se plantează flori, iar în rest gazon. Aria cu gazon este k(4 − π) m². Cât este k?", a: 225, e: "Aria pătratului 900; sectorul de 90°: π · 900 : 4 = 225π. Gazon: 900 − 225π = 225(4 − π) m²."}
+- {id: "m5e-7", at: final, sec: aria, t: tf, q: "Dacă raza unui disc se dublează, aria lui se dublează.", a: false, e: "Aria se face de 4 ori mai mare: π(2R)² = 4πR²."}
+- {id: "m5e-8", at: final, sec: aria, t: match, q: "Potrivește mărimea cu formula (cerc de rază R, arc/sector de x°).", pairs: [["lungimea cercului", "2πR"], ["aria discului", "πR²"], ["lungimea arcului", "πR · x : 180"], ["aria sectorului", "πR² · x : 360"]], e: "Formulele lecției."}

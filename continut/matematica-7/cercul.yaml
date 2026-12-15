@@ -1,0 +1,156 @@
+slug: cercul
+titlu: "Recapitulare: Cercul"
+eticheta: "Matematică · Unitatea 5 · Recapitulare"
+intrebare: "Ești gata de testul despre cerc?"
+intro: "Toată unitatea pe o singură pagină: coarde și arce, unghiul înscris, tangentele, poligoanele regulate, lungimea cercului și aria discului. La final găsești **10 teste cu notă**, ca la școală."
+durata: cam 30 de minute
+descriere: "Recapitulare pentru unitatea Cercul, matematică clasa a VII-a: tabelul noțiunilor și teoremelor, toate tipurile de unghiuri în cerc, formulele pentru lungimea cercului, aria discului, arc și sector, cum arată testul, probleme rezolvate pas cu pas, legătura spre testele recapitulative."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un cerc cu o coardă, un unghi înscris, o tangentă și un hexagon regulat înscris">
+  <circle cx="200" cy="185" r="140" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="6"/>
+  <path d="M200 45 L321 115 L321 255 L200 325 L79 255 L79 115Z" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="8 6"/>
+  <path d="M30 325 L370 325" stroke="#ffd166" stroke-width="5" stroke-linecap="round"/>
+  <path d="M200 45 L79 255 M200 45 L321 255" stroke="#ffd166" stroke-width="5"/>
+  <circle cx="200" cy="185" r="7" fill="#fff"/>
+  <text x="200" y="385" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle">Cercul</text>
+  </svg>
+ghiceste:
+  intrebare: "Care dintre aceste afirmații este FALSĂ?"
+  variante: "a) Unghiul înscris în semicerc este drept · b) Unghiul înscris este egal cu arcul cuprins între laturi · c) Tangenta este perpendiculară pe rază în punctul de tangență"
+  raspuns: |
+    **b)** Unghiul **la centru** este egal cu arcul; unghiul **înscris** este **jumătate** din arc. Celelalte două sunt adevărate. Dacă ai ezitat, încearcă laboratorul de mai jos: îți arată toate tipurile de unghiuri în cerc.
+toc_extra:
+- [testul, romania, În România]
+sectiuni:
+- id: notiuni
+  titlu: "Tot ce trebuie să știi, într-un tabel"
+  toc: Noțiuni
+  md: |
+    | Noțiunea | Ce reții | Lecția |
+    |---|---|---|
+    | **Cerc, disc** | C(O, r): OM = r; interior: OM < r; exterior: OM > r; disc = cerc + interior | [L1](coarde-arce.html) |
+    | **Coardă, diametru** | diametrul trece prin centru, are 2r, e cea mai lungă coardă | [L1](coarde-arce.html) |
+    | **Arc** | arcul mic = unghiul la centru; arcul mare = 360° − el; semicerc = 180° | [L1](coarde-arce.html) |
+    | **Teoremele coardelor** | coarde ≡ ⇔ arce ≡ ⇔ egal depărtate de centru; diametrul ⊥ coardă o înjumătățește; între coarde paralele arcele sunt ≡ | [L1](coarde-arce.html) |
+    | **Unghi înscris** | jumătate din arcul cuprins; în semicerc = 90°; același arc ⇒ unghiuri egale | [L2](unghi-inscris.html) |
+    | **Patrulater pe cerc** | unghiurile opuse au suma 180° | [L2](unghi-inscris.html) |
+    | **Tangentă** | ⊥ pe raza din punctul de tangență; din punct exterior: două tangente egale | [L3](tangente.html) |
+    | **Poligon regulat** | unghiul (n − 2) · 180° : n; arcul 360° : n; hexagon: latura = raza | [L4](poligoane-regulate.html) |
+    | **Lungimi și arii** | L = 2πR; A = πR²; arc πR · x : 180; sector πR² · x : 360 | [L5](lungimea-aria.html) |
+
+    **Consecințe utile:** trapez cu vârfurile pe cerc ⇒ isoscel; paralelogram cu vârfurile pe cerc ⇒ dreptunghi; romb cu vârfurile pe cerc ⇒ pătrat; patrulater cu laturile tangente la cerc ⇒ AB + CD = AD + BC (Pitot).
+
+    [[mini]]
+- id: unghiuri
+  titlu: "Toate unghiurile din cerc"
+  toc: Unghiuri
+  md: |
+    | Unghiul | Unde e vârful | Măsura |
+    |---|---|---|
+    | la centru | în centru | **= arcul** |
+    | înscris | pe cerc (laturile conțin coarde) | **arcul : 2** |
+    | tangentă–coardă | pe cerc (o latură e tangentă) | **arcul : 2** |
+    | cu vârful în interior | în interiorul cercului | **(arc₁ + arc₂) : 2** |
+    | cu vârful în exterior | în afara cercului | **(arc mare − arc mic) : 2** |
+    | între două tangente | în afara cercului | **180° − arcul mic** dintre punctele de tangență |
+
+    [[lab unghiuri]]
+
+    [[mini]]
+- id: formule
+  titlu: "Formulele de lungime și arie"
+  toc: Formule
+  md: |
+    | Ce calculezi | Formula | Exemplu, R = 6 cm |
+    |---|---|---|
+    | lungimea cercului | 2πR | 12π cm |
+    | aria discului | πR² | 36π cm² |
+    | lungimea arcului de x° | πR · x : 180 | arc de 60°: 2π cm |
+    | aria sectorului de x° | πR² · x : 360 | sector de 60°: 6π cm² |
+    | latura hexagonului regulat înscris | R | 6 cm |
+    | aria pătratului înscris | (2R)² : 2 = 2R² | 72 cm² |
+
+    π ≈ 3,14; 3,14 < π < 3,15. Lasă rezultatul „cu π” dacă nu ți se cere altfel.
+
+    [[mini]]
+- id: testul
+  titlu: "Cum arată testul"
+  toc: Testul
+  md: |
+    Evaluarea unității din manual are multe întrebări **cu variante** (alegi răspunsul corect), apoi **adevărat/fals**, **asocieri** (poligonul cu măsura unghiului), **completări** de numere și **probleme** cu rezolvare completă. Testele de pe site au aceeași structură: I. alegere (4 × 0,75 p), II. adevărat/fals (3 × 0,5 p), III. completare (1,5 p), IV. asociere (1,5 p), V. aplicație (1,5 p) și 1 punct din oficiu.
+
+    :::box Exemplu rezolvat: tangente și unghi înscris
+    AB și AC sunt tangente din A la cercul C(O, r), iar ∢BAC = 60°. Semidreapta CO taie cercul în P. Află ∢OPB.
+
+    **Rezolvare.** ∢BOC = 180° − 60° = 120°. CP este diametru, deci ∢BOP = 180° − 120° = 60°. Triunghiul OBP are OB = OP (raze) și un unghi de 60°, deci este **echilateral**: **∢OPB = 60°**.
+    :::
+
+    :::box Exemplu rezolvat: arce și triunghi dreptunghic
+    A, B, C sunt pe un cerc, în această ordine; arcele mici AB, BC și arcul AC care nu conține B sunt proporționale cu 2, 1 și 3. Află arcele și arată că triunghiul ABC este dreptunghic.
+
+    **Rezolvare.** 2k + k + 3k = 360°, deci k = 60°: ◠AB = 120°, ◠BC = 60°, ◠AC = 180°. ∢ABC subîntinde arcul AC de 180°, deci **∢ABC = 90°**: triunghiul este dreptunghic în B (AC e diametru).
+    :::
+
+    :::box Exemplu rezolvat: roata
+    Andrei marchează un punct A pe anvelopa unei roți cu diametrul de 63,2 cm. Este adevărat că mașina parcurge cel puțin 2 km până când A atinge solul de 1000 de ori, dacă A pornește din punctul cel mai de sus?
+
+    **Rezolvare.** Prima atingere vine după o jumătate de rotație, apoi câte una la fiecare rotație completă: până la a 1000-a atingere, roata face 999,5 rotații. Distanța = 999,5 · π · 63,2 cm < 999,5 · 3,15 · 63,2 cm ≈ 198 980 cm ≈ 1,99 km. Deci afirmația este **falsă**.
+    :::
+
+    :::box Sfaturi pentru test
+    - Fă **desenul** și scrie pe el măsurile arcelor, nu doar ale unghiurilor: aproape orice problemă se rezolvă „prin arce”.
+    - Întreabă-te **unde e vârful** unghiului: în centru, pe cerc, în interior sau în exterior? De asta depinde formula.
+    - Unde e o **tangentă**, desenează raza în punctul de tangență și marchează **unghiul drept**.
+    - Când apare un unghi înscris, verifică **pe ce arc e vârful**: uneori problema are **două soluții**.
+    - La lungimi și arii, nu încurca **2πR** (lungime, cm) cu **πR²** (arie, cm²).
+    :::
+
+    :::ro Prima Olimpiadă Internațională de Matematică
+    Prima **Olimpiadă Internațională de Matematică (IMO)** a avut loc în **1959**, în **România**, la **Brașov și București**, cu șapte țări participante: Bulgaria, Cehoslovacia, Germania de Est, Polonia, România, Ungaria și Uniunea Sovietică. De atunci, olimpiada se organizează în fiecare an, iar problemele de geometrie, multe cu cercuri, tangente și unghiuri înscrise, sunt aproape nelipsite.
+    :::
+
+    Gata? Dă un [test recapitulativ cu notă](teste-u5.html): 10 teste diferite, a câte 10 întrebări.
+
+    [[mini]]
+pe_scurt:
+- "**Arcul mic** = unghiul la centru; **arcul mare** = 360° minus el; **semicercul** = 180°."
+- "Coarde congruente ⇔ arce congruente ⇔ coarde egal depărtate de centru; diametrul ⊥ pe coardă o împarte în două."
+- "**Unghi înscris** = arcul : 2; în semicerc = 90°; patrulater pe cerc: unghiuri opuse suplementare."
+- "**Tangenta** ⊥ raza; din punct exterior: două tangente egale, iar MO e bisectoare."
+- "**Poligon regulat**: unghi (n − 2) · 180° : n, arc 360° : n; hexagon: latura = raza."
+- "**L = 2πR**, **A = πR²**, arc **πR · x : 180**, sector **πR² · x : 360**."
+greseli:
+- ["Unghiul înscris este egal cu arcul.", "Unghiul **la centru** e egal cu arcul; cel **înscris** e jumătate."]
+- ["Aria discului este 2πR.", "Aria este **πR²**; 2πR este lungimea cercului."]
+- ["Unghiul poligonului regulat este 360° : n.", "Acesta este **unghiul la centru**; unghiul poligonului este (n − 2) · 180° : n."]
+- ["Tangentele dintr-un punct au lungimi diferite.", "Segmentele tangente dintr-un punct exterior sunt **egale**."]
+- ["Arcul mare AB se notează ◠AB.", "Se notează cu **trei litere**, de exemplu ◠ACB, ca să nu-l confunzi cu arcul mic."]
+glosar:
+- [arc de cerc, "porțiunea de cerc dintre două puncte ale lui"]
+- [unghi înscris, "unghi cu vârful pe cerc, ale cărui laturi conțin coarde"]
+- [tangentă, "dreaptă cu un singur punct comun cu cercul"]
+- [poligon regulat, "poligon convex cu toate laturile și unghiurile congruente"]
+- [sector de cerc, "porțiune de disc dintre două raze"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 5 „Cercul”, lecțiile 1–5 și „Recapitulare și evaluare”."
+- "[List of International Mathematical Olympiads](https://en.wikipedia.org/wiki/List_of_International_Mathematical_Olympiads) (Wikipedia): prima ediție, 1959, Brașov și București, șapte țări."
+- "Sursele verificate pentru fiecare lecție sunt trecute în paginile lecțiilor."
+linkuri_subsol:
+- [lungimea-aria.html, "Lecția anterioară: Lungimea cercului și aria discului"]
+- [teste-u5.html, "Testele recapitulative ale unității"]
+intrebari:
+- {id: "m5z-m1", at: notiuni, sec: notiuni, t: num, q: "Un cerc are raza de 6,4 cm. Câți milimetri are diametrul?", a: 128, e: "Diametrul = 2 · 6,4 = 12,8 cm = 128 mm."}
+- {id: "m5z-m2", at: notiuni, sec: notiuni, t: mcq, q: "În trapezul ABCD, înscris într-un cerc, AB ∥ CD și BC = 13 cm. Atunci AD este:", o: ["26 cm", "13 cm", "6,5 cm", "nu se poate ști"], a: 1, e: "Un trapez cu vârfurile pe cerc este isoscel: AD = BC = 13 cm."}
+- {id: "m5z-m3", at: unghiuri, sec: unghiuri, t: num, q: "Într-un cerc, unghiul înscris ABC are 40°. Câte grade are ∢AOC?", a: 80, e: "Unghiul la centru este dublul unghiului înscris care vede același arc."}
+- {id: "m5z-m4", at: unghiuri, sec: unghiuri, t: num, q: "A, B, C sunt pe cerc, în această ordine, ◠AB = 150° și ∢BAC = 50°. Câte grade are arcul mic AC?", a: 110, e: "◠BC = 2 · 50° = 100°; ◠AC = 360° − 150° − 100° = 110°."}
+- {id: "m5z-m5", at: formule, sec: formule, t: num, q: "Diametrul cercului cu aria 81π cm² are câți centimetri?", a: 18, e: "R² = 81 ⇒ R = 9 cm ⇒ d = 18 cm."}
+- {id: "m5z-m6", at: formule, sec: formule, t: num, q: "Lungimea arcului de 60° într-un cerc de rază 3 cm este kπ cm. Cât este k?", a: 1, e: "π · 3 · 60 : 180 = π cm."}
+- {id: "m5z-m7", at: testul, sec: testul, t: num, q: "Tangentele AB și AC din A la un cerc formează un unghi de 60°. Câte grade are ∢BOC?", a: 120, e: "180° − 60° = 120°."}
+- {id: "m5z-1", at: final, sec: notiuni, t: num, q: "Pătratul ABCD este înscris într-un cerc, iar T este mijlocul arcului mic CD. Câte grade are ∢ATB?", a: 45, e: "◠AB = 90°, iar T e pe arcul mare AB: ∢ATB = 90° : 2 = 45°."}
+- {id: "m5z-2", at: final, sec: formule, t: num, q: "Un hexagon regulat este înscris într-un cerc de rază 6 cm. Câți centimetri are perimetrul?", a: 36, e: "Latura = raza: 6 · 6 = 36 cm."}
+- {id: "m5z-3", at: final, sec: notiuni, t: num, q: "Un unghi al unui poligon regulat are 144°. Câte laturi are poligonul?", a: 10, e: "Unghiul exterior 36°, n = 360 : 36 = 10."}
+- {id: "m5z-4", at: final, sec: unghiuri, t: num, q: "A, B, C, D sunt pe un cerc, în această ordine. Dacă ∢DCB = 110°, câte grade are arcul BAD?", a: 220, e: "∢DCB este înscris și subîntinde arcul BAD: 2 · 110° = 220°."}
+- {id: "m5z-5", at: final, sec: unghiuri, t: num, q: "A, B, C, D sunt pe cerc, în această ordine, iar arcul ABC are 130°. Câte grade are ∢ADC?", a: 65, e: "∢ADC subîntinde arcul ABC: 130° : 2 = 65°."}
+- {id: "m5z-6", at: final, sec: notiuni, t: tf, q: "Lungimea unui cerc este mai mică decât lungimea unui diametru al său.", a: false, e: "L = π · d ≈ 3,14 · d, deci cercul este de peste trei ori mai lung decât diametrul."}
+- {id: "m5z-7", at: final, sec: notiuni, t: tf, q: "Dacă triunghiul echilateral ABC este înscris într-un cerc, atunci arcul mic AC are 120°.", a: true, e: "Cele trei arce sunt egale: 360° : 3 = 120°."}
+- {id: "m5z-8", at: final, sec: formule, t: match, q: "Raza cercului este 5 cm. Potrivește mărimea cu valoarea ei.", pairs: [["lungimea cercului", "10π cm"], ["aria discului", "25π cm²"], ["lungimea semicercului", "5π cm"], ["aria sectorului de 72°", "5π cm²"]], e: "2π · 5 = 10π; π · 25 = 25π; π · 5 = 5π; 25π · 72 : 360 = 5π."}

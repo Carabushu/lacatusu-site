@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lungimea cercului și aria discului</title>
+<meta name="description" content="Lungimea cercului și aria discului pentru clasa a VII-a: numărul pi, L = 2πR, A = πR², lungimea arcului de cerc πR · x : 180, aria sectorului de cerc πR² · x : 360, încadrarea 3,14 &lt; π &lt; 3,15, probleme rezolvate cu suprafețe hașurate, roți și pizza.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="lungimea-aria">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#pi">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 5 · Lecția 5 din 5</p>
+<h1>Ce pizza e mai avantajoasă: una mică sau una mare?</h1>
+<p>Afli ce este numărul <strong>π</strong>, cum calculezi <strong>lungimea cercului</strong> (2πR), <strong>aria discului</strong> (πR²), <strong>lungimea unui arc</strong> și <strong>aria unui sector de cerc</strong>.</p>
+<div class="meta"><span>cam 35 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Un cerc desfășurat pe o dreaptă: lungimea lui este puțin mai mult decât de trei ori diametrul">
+<circle cx="75" cy="170" r="60" fill="rgba(255,255,255,.15)" stroke="#fff" stroke-width="6"/>
+<path d="M15 170 H135" stroke="#ffd166" stroke-width="5"/>
+<path d="M15 290 H392" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<g stroke="#ffd166" stroke-width="5"><path d="M15 275 V305 M135 275 V305 M255 275 V305 M375 275 V305"/></g>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="22" text-anchor="middle"><text x="75" y="160">d</text><text x="75" y="330">d</text><text x="195" y="330">d</text><text x="315" y="330">d</text></g>
+<text x="270" y="190" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="34" text-anchor="middle">L = π · d</text>
+<text x="200" y="385" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="26" text-anchor="middle">π ≈ 3,14</text>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#pi">Numărul π</a><a href="#lungimea">Lungimea</a><a href="#aria">Aria</a><a href="#hasurate">Hașurate</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>O pizza mică are diametrul de 24 cm și costă 28 de lei; una mare are diametrul de 40 cm și costă 64 de lei. Diametrul celei mari e de 40 : 24 ≈ 1,7 ori mai mare. De câte ori mai multă pizza primești?</p>
+<details><summary>a) tot de cam 1,7 ori · b) de cam 2,8 ori · c) de 2 ori. Vezi răspunsul</summary>
+<p><strong>b) De cam 2,8 ori.</strong> „Cantitatea” de pizza înseamnă <strong>aria</strong> discului, πR², care crește cu <strong>pătratul</strong> razei: (40 : 24)² ≈ 2,78. Prețul e doar de 64 : 28 ≈ 2,3 ori mai mare, deci la pizza mare plătești mai puțin pe cm². Calculul complet, cu trei mărimi, e la finalul lecției.</p>
+</details>
+
+<h2 id="pi">Numărul π</h2>
+<p>Dacă înfășori o sfoară pe un cerc și o compari cu diametrul, găsești mereu cam <strong>3,14</strong> diametre, oricât de mare ar fi cercul.</p>
+<div class="box"><h3>De reținut</h3><p>Raportul dintre <strong>lungimea unui cerc</strong> și <strong>diametrul</strong> lui este același pentru toate cercurile. Această constantă se notează cu <strong>π</strong> (litera grecească „pi”):</p>
+<p><strong>π = L : d = 3,14159265358979…</strong></p>
+<p>π este un număr <strong>irațional</strong>. În probleme folosim <strong>π ≈ 3,14</strong> sau încadrarea <strong>3,14 &lt; π &lt; 3,15</strong>. De cele mai multe ori, rezultatul se lasă exact, „cu π” (de exemplu 14π cm).</p></div>
+
+<div class="box"><h3>Atenție la manual</h3><p>La investigația cu sfoara, tabelul din manual are coloana „Raportul <strong>d/l</strong>”, dar exemplul dat calculează de fapt <strong>l : d</strong> (50,3 cm : 16 cm ≈ 3,143). Raportul corect, care dă π, este <strong>lungimea sforii împărțită la diametru</strong>: l : d. Raportul invers, d : l, ar da cam 0,318.</p></div>
+
+<div class="box sci"><h3>Pe scurt din istoria lui π</h3><p><strong>Arhimede</strong> (secolul al III-lea î.Hr.) a încadrat cercul între poligoane regulate cu până la <strong>96 de laturi</strong> și a obținut 223/71 &lt; π &lt; 22/7, adică aproximativ 3,1408 &lt; π &lt; 3,1429. Litera π a fost folosită prima dată cu acest sens de galezul <strong>William Jones</strong>, în <strong>1706</strong>, iar <strong>Leonhard Euler</strong> a răspândit-o din 1737. Că π este irațional a demonstrat <strong>Johann Heinrich Lambert</strong>, în <strong>1761</strong>.</p></div>
+
+<div class="mini" data-at="pi"></div>
+
+
+<h2 id="lungimea">Lungimea cercului și a arcului</h2>
+<div class="box"><h3>Formulele</h3><ul>
+<li><strong>Lungimea cercului</strong> de rază R: <strong>L = 2πR</strong> (adică π · d).</li>
+<li><strong>Lungimea semicercului</strong>: <strong>πR</strong>.</li>
+<li><strong>Lungimea arcului</strong> de x°: lungimea e direct proporțională cu măsura arcului, iar arcul de 360° are 2πR. Deci <strong>ℓ = πR · x : 180</strong>.</li>
+</ul></div>
+
+<ol class="chain"><li>Cerc cu R = 7 cm: L = 2π · 7 = <strong>14π cm</strong> ≈ 43,96 cm.</li><li>Cerc cu L = 36π cm: R = 36π : 2π = <strong>18 cm</strong>.</li><li>Arc de 60° într-un cerc cu R = 9 cm: ℓ = π · 9 · 60 : 180 = <strong>3π cm</strong>; arcul mare (300°) are π · 9 · 300 : 180 = <strong>15π cm</strong>.</li></ol>
+
+<div class="mini" data-at="lungimea"></div>
+
+
+<h2 id="aria">Aria discului și a sectorului de cerc</h2>
+<div class="box"><h3>Formulele</h3><ul>
+<li><strong>Aria discului</strong> de rază R: <strong>A = πR²</strong>.</li>
+<li><strong>Sectorul de cerc</strong> (sector circular) este porțiunea din disc delimitată de <strong>două raze</strong> și arcul dintre ele.</li>
+<li><strong>Aria sectorului</strong> de x°: aria e direct proporțională cu măsura arcului, iar discul întreg corespunde la 360°. Deci <strong>A(sector) = πR² · x : 360</strong>.</li>
+</ul></div>
+<p>Atenție la <strong>unități</strong>: lungimea se dă în cm, aria în <strong>cm²</strong>. Și atenție la <strong>pătrat</strong>: dacă dublezi raza, lungimea cercului se dublează, dar aria se face de <strong>4 ori</strong> mai mare.</p>
+<div class="box"><h3>Exemplu rezolvat: două sectoare</h3><p>Pe un cerc de centru O și rază 6 cm sunt A, B, C, în această ordine, cu ∢AOB = 120° și ◠BC = 90°. Află aria sectorului AOB (arcul mic AB) și aria sectorului corespunzător arcului mic AC.</p>
+<p><strong>Rezolvare.</strong> A₁ = π · 36 · 120 : 360 = <strong>12π cm²</strong>. Arcul mic AC = 360° − 120° − 90° = 150°, deci A₂ = π · 36 · 150 : 360 = <strong>15π cm²</strong>.</p></div>
+
+<div class="lab" id="lab-sector">
+<h3>Laborator: arcul și sectorul de cerc</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: calculează</button></div>
+<svg viewBox="0 0 400 320" role="img" aria-label="Un cerc cu un sector colorat; punctul B se poate trage pe cerc, iar raza se poate schimba" style="max-width:560px;margin:0 auto;touch-action:none"></svg>
+<div class="ctrl"><div class="tabs" style="margin-top:8px"><button data-d="-1" aria-label="rază mai mică">R − 1 cm</button><button data-d="1" aria-label="rază mai mare">R + 1 cm</button><button data-s="30">30°</button><button data-s="60">60°</button><button data-s="90">90°</button><button data-s="180">180°</button></div></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Trage punctul B pe cerc sau alege un unghi. Valorile cu zecimale folosesc π ≈ 3,14 și sunt rotunjite la zecimi.</p>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const rad = d => d * Math.PI / 180;
+const onC = (O, r, d) => [O[0] + r * Math.cos(rad(d)), O[1] - r * Math.sin(rad(d))];
+const angOf = (O, q) => { let d = Math.atan2(O[1] - q[1], q[0] - O[0]) * 180 / Math.PI; return (Math.round(d) + 360) % 360; };
+const arcPath = (O, r, d1, d2) => { const a = onC(O, r, d1), b = onC(O, r, d2), span = ((d2 - d1) % 360 + 360) % 360; return `M${a[0]} ${a[1]} A${r} ${r} 0 ${span > 180 ? 1 : 0} 0 ${b[0]} ${b[1]}`; };
+const lbl = (O, r, d, n, extra = 18) => { const p = onC(O, r + extra, d); return T(p[0], p[1] + 6, n, 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"'); };
+const dot = (p, c = 'currentColor', rr = 6) => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr}" fill="${c}"/>`;
+const line = (P, Q, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" ${o}/>`;
+function svgPos(svg, e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+function dragger(svg, getPts, onMove) {
+  let act = -1;
+  svg.addEventListener('pointerdown', e => { const q = svgPos(svg, e); let best = -1, bd = 34; getPts().forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; onMove(act, svgPos(svg, e)); });
+  const up = () => { act = -1; };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const lab = document.getElementById('lab-sector'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const O = [200, 150], r = 120;
+let Rc = 6, x = 60, mode = 'ex';
+const fr = (num, den) => { const g = (a, b) => b ? g(b, a % b) : a, d = g(num, den); num /= d; den /= d; return den === 1 ? (num === 1 ? '' : String(num)) : `${num}/${den}`; };
+const pi = (num, den) => `${fr(num, den)}π`; // (num/den)·π
+const ap = v => f1(v * 3.14);
+function fig(x, L) {
+  L = L || {};
+  const A = onC(O, r, 0), B = onC(O, r, x), full = x >= 360;
+  let g = `<circle cx="${O[0]}" cy="${O[1]}" r="${r}" fill="rgba(15,110,120,.08)" stroke="currentColor" stroke-width="3"/>`;
+  if (x >= 360) g += `<circle cx="${O[0]}" cy="${O[1]}" r="${r}" fill="rgba(212,160,23,.35)"/>`;
+  else g += `<path d="M${O[0]} ${O[1]} L${A[0]} ${A[1]} A${r} ${r} 0 ${x > 180 ? 1 : 0} 0 ${B[0]} ${B[1]} Z" fill="rgba(212,160,23,.35)" stroke="#d4a017" stroke-width="2"/>`;
+  g += `<path d="${arcPath(O, r, 0, Math.min(x, 359.9))}" fill="none" stroke="#c1121f" stroke-width="7" stroke-linecap="round"/>`;
+  g += line(O, A, 'stroke="currentColor" stroke-width="2.5"') + (full ? '' : line(O, B, 'stroke="currentColor" stroke-width="2.5"'));
+  const m = onC(O, 36, x / 2); if (!full) g += T(m[0], m[1] + 5, `${x}°`, 'font-size="15" font-weight="700" text-anchor="middle" fill="currentColor"');
+  const h = onC(O, r / 2, -14); g += T(h[0], h[1] + 5, L.R ? `R = ${L.R} cm` : 'R', 'font-size="14" font-weight="600" text-anchor="middle" fill="currentColor"');
+  g += dot(O, '#b8860b', 5) + T(O[0] - 16, O[1] + 6, 'O', 'font-size="15" font-weight="700" fill="#b8860b"');
+  g += full ? dot(B, 'currentColor', 9) + lbl(O, r, 0, 'B', 20) : dot(A, 'currentColor', 7) + lbl(O, r, 0, 'A', 18) + dot(B, 'currentColor', 9) + lbl(O, r, x, 'B', 20);
+  if (L.lab) g += T(O[0], 312, L.lab, 'font-size="15" text-anchor="middle" fill="currentColor" font-weight="600"');
+  return g;
+}
+function draw() {
+  if (mode !== 'ex') return;
+  svg.innerHTML = fig(x, {R: Rc});
+  out.innerHTML = `Cercul: L = 2πR = <b>${pi(2 * Rc, 1)} cm</b> ≈ ${ap(2 * Rc)} cm · Discul: A = πR² = <b>${pi(Rc * Rc, 1)} cm²</b> ≈ ${ap(Rc * Rc)} cm²<br>Arcul <span style="color:#c1121f">■</span> AB de ${x}°: πR · ${x} : 180 = <b>${pi(Rc * x, 180)} cm</b> ≈ ${ap(Rc * x / 180)} cm<br>Sectorul <span style="color:#d4a017">■</span> de ${x}°: πR² · ${x} : 360 = <b>${pi(Rc * Rc * x, 360)} cm²</b> ≈ ${ap(Rc * Rc * x / 360)} cm²` + (x === 180 ? '<br>' + OK('Semicerc: lungimea arcului e πR, aria sectorului e jumătate din disc.') : x === 90 ? '<br>' + OK('Un sfert de cerc: arcul are πR/2, sectorul are un sfert din aria discului.') : '');
+}
+dragger(svg, () => mode === 'ex' ? [onC(O, r, x)] : [], (i, q) => { const d = angOf(O, q); x = d === 0 ? 360 : d; draw(); });
+lab.querySelectorAll('[data-d]').forEach(b => b.onclick = () => { Rc = Math.max(1, Math.min(12, Rc + +b.dataset.d)); draw(); });
+lab.querySelectorAll('[data-s]').forEach(b => b.onclick = () => { x = +b.dataset.s; draw(); });
+function gen(i) {
+  const t = i % 5;
+  if (t === 0) { const R0 = 2 + R(14); const o = opts(`${2 * R0}π cm`, [`${R0}π cm`, `${R0 * R0}π cm`, `${4 * R0}π cm`]); return {x: 360, R: R0, lab: `R = ${R0} cm`, q: `Cât este lungimea unui cerc cu raza de ${R0} cm?`, ...o, e: `L = 2πR = 2π · ${R0} = ${2 * R0}π cm.`}; }
+  if (t === 1) { const R0 = 2 + R(14); const o = opts(`${R0 * R0}π cm²`, [`${2 * R0}π cm²`, `${2 * R0 * R0}π cm²`, `${R0}π cm²`]); return {x: 360, R: R0, lab: `R = ${R0} cm`, q: `Cât este aria discului cu raza de ${R0} cm?`, ...o, e: `A = πR² = π · ${R0}² = ${R0 * R0}π cm².`}; }
+  if (t === 2) { const c = [[6, 60], [9, 60], [6, 120], [12, 30], [4, 90], [10, 36], [8, 45], [3, 120]][R(8)]; const o = opts(`${pi(c[0] * c[1], 180)} cm`, [`${pi(c[0] * c[1], 360)} cm`, `${pi(2 * c[0] * c[1], 180)} cm`, `${pi(c[0] * c[0] * c[1], 360)} cm`]); return {x: c[1], R: c[0], lab: `R = ${c[0]} cm, ∢AOB = ${c[1]}°`, q: `Raza este ${c[0]} cm, iar ∢AOB = ${c[1]}°. Cât este lungimea arcului mic AB?`, ...o, e: `πR · x : 180 = π · ${c[0]} · ${c[1]} : 180 = ${pi(c[0] * c[1], 180)} cm.`}; }
+  if (t === 3) { const c = [[6, 120], [6, 90], [4, 90], [6, 60], [12, 30], [3, 120], [10, 72], [2, 180]][R(8)]; const o = opts(`${pi(c[0] * c[0] * c[1], 360)} cm²`, [`${pi(c[0] * c[1], 180)} cm²`, `${pi(c[0] * c[0] * c[1], 180)} cm²`, `${pi(c[0] * c[0], 1)} cm²`]); return {x: c[1], R: c[0], lab: `R = ${c[0]} cm, ${c[1]}°`, q: `Cât este aria sectorului de cerc de ${c[1]}°, într-un cerc de rază ${c[0]} cm?`, ...o, e: `πR² · x : 360 = π · ${c[0] * c[0]} · ${c[1]} : 360 = ${pi(c[0] * c[0] * c[1], 360)} cm².`}; }
+  const R0 = 2 + R(12); const o = opts(`${R0} cm`, [`${2 * R0} cm`, `${R0 * R0} cm`, `${R0 + 1} cm`]); return {x: 360, R: '?', lab: `L = ${2 * R0}π cm`, q: `Un cerc are lungimea ${2 * R0}π cm. Cât este raza lui?`, ...o, e: `2πR = ${2 * R0}π ⇒ R = ${2 * R0} : 2 = ${R0} cm.`};
+}
+modes(lab, m => { mode = m; lab.querySelector('.ctrl').style.display = m === 'ex' ? '' : 'none'; if (m === 'ex') draw(); else quizRunner(out, gen, it => { svg.innerHTML = fig(it.x, {R: it.R, lab: it.lab}); }); });
+draw();
+}
+</script>
+
+
+<div class="mini" data-at="aria"></div>
+
+
+<h2 id="hasurate">Suprafețe hașurate</h2>
+<p>Multe probleme cer aria unei figuri „ciudate”. Truc: o scrii ca <strong>diferență</strong> (sau sumă) de figuri pe care le știi.</p>
+<div class="box"><h3>Exemplu rezolvat: pătrat și sfert de disc</h3><p>BA și BC sunt tangente la cercul de centru O și rază 4 cm, iar ∢ABC = 90°. a) Arată că ABCO este pătrat. b) Află aria suprafeței din interiorul pătratului, dar din exteriorul cercului.</p>
+<p><strong>Rezolvare.</strong></p>
+<ul>
+<li>a) BA = BC (tangente din B), BA ⊥ OA, BC ⊥ OC și ∢ABC = 90°: ABCO are trei unghiuri drepte, deci e dreptunghi, cu două laturi consecutive egale (OA = OC = 4 cm), deci <strong>pătrat</strong>.</li>
+<li>b) Aria cerută = aria pătratului − aria sectorului AOC de 90°: 16 − π · 16 · 90 : 360 = <strong>16 − 4π = 4(4 − π) cm²</strong> (cam 3,44 cm²).</li>
+</ul></div>
+
+<div class="box"><h3>Exemplu rezolvat: pătrat înscris</h3><p>Pătratul ABCD este înscris într-un cerc de rază 4 cm. Află aria părții din disc care nu e acoperită de pătrat.</p>
+<p><strong>Rezolvare.</strong> Diagonala pătratului = diametrul = 8 cm, deci aria pătratului = 8² : 2 = 32 cm². Aria discului = π · 4² = 16π cm². Rămâne <strong>16π − 32 = 16(π − 2) cm²</strong> (cam 18,2 cm²).</p></div>
+
+<div class="box"><h3>Exemplu rezolvat: coroana circulară</h3><p>Două cercuri concentrice au razele de 8 cm și 6 cm. Află aria dintre ele.</p>
+<p><strong>Rezolvare.</strong> 64π − 36π = <strong>28π cm²</strong>.</p></div>
+
+<div class="mini" data-at="hasurate"></div>
+
+
+<h2 id="probleme">Probleme din viața reală</h2>
+<div class="box"><h3>Exemplu rezolvat: pizza</h3><p>O pizzerie vinde pizza mică (diametru 24 cm, 28 lei), medie (32 cm, 40 lei) și mare (40 cm, 64 lei). Care e cea mai avantajoasă, ca preț pe cm²?</p>
+<p><strong>Rezolvare.</strong> Razele sunt 12, 16 și 20 cm, deci ariile sunt 144π, 256π și 400π cm² (cam 452, 804 și 1256 cm²). Prețul pe cm²: 28 : 452 ≈ <strong>0,062</strong> lei, 40 : 804 ≈ <strong>0,050</strong> lei, 64 : 1256 ≈ <strong>0,051</strong> lei. Cea mai avantajoasă e pizza <strong>medie</strong>, la mică diferență de cea mare; cea mică e cea mai scumpă.</p></div>
+
+<div class="box"><h3>Exemplu rezolvat: pomi pe marginea unui teren rotund</h3><p>Pe marginea unui teren în formă de disc, cu raza de 5 m, se plantează 8 pomi la distanțe egale. Arată că, mergând pe margine, distanța dintre doi pomi vecini este între 3,9 m și 4 m.</p>
+<p><strong>Rezolvare.</strong> Lungimea marginii: 2π · 5 = 10π m. Între doi pomi: 10π : 8 = 1,25 · π m. Cu 3,14 &lt; π &lt; 3,15: 1,25 · 3,14 = 3,925 și 1,25 · 3,15 = 3,9375, deci distanța este <strong>între 3,925 m și 3,9375 m</strong>, adică între 3,9 m și 4 m.</p></div>
+
+<div class="box"><h3>Exemplu rezolvat: roata</h3><p>O roată cu diametrul de 40 cm face 8000 de rotații complete. Arată că distanța parcursă este mai mare de 10 km.</p>
+<p><strong>Rezolvare.</strong> La o rotație, roata parcurge lungimea cercului: π · 40 cm. În total: 8000 · 40π = 320 000π cm &gt; 320 000 · 3,14 = 1 004 800 cm = 10,048 km &gt; <strong>10 km</strong>.</p></div>
+
+<div class="box ro" id="romania"><h3>Trofeul lui Traian de la Adamclisi</h3><p>Monumentul <strong>Tropaeum Traiani</strong>, ridicat de romani în anul <strong>109</strong> la Adamclisi (jud. Constanța), după cucerirea Daciei, are o bază <strong>cilindrică</strong> cu diametrul de <strong>40 m</strong>, decorată cu 54 de metope. Circumferința bazei: L = π · 40 ≈ <strong>125,6 m</strong>, iar aria discului pe care stă: πR² = π · 20² = 400π ≈ <strong>1256 m²</strong>. Monumentul de azi este o reconstituire din 1977.</p></div>
+
+<div class="mini" data-at="probleme"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>π</strong> = lungimea cercului : diametru ≈ 3,14 (număr irațional; 3,14 &lt; π &lt; 3,15).</li>
+<li><strong>Lungimea cercului</strong>: L = 2πR; semicercul are πR.</li>
+<li><strong>Aria discului</strong>: A = πR² (în cm²).</li>
+<li><strong>Lungimea arcului</strong> de x°: πR · x : 180.</li>
+<li><strong>Aria sectorului</strong> de x°: πR² · x : 360.</li>
+<li>Suprafețe hașurate: diferența dintre aria unei figuri cunoscute și aria unui disc sau sector.</li>
+</ol>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Aria discului este 2πR.”</s> <strong>2πR este <strong>lungimea</strong> cercului; aria este <strong>πR²</strong>.</strong></li>
+<li><s>„Dacă dublez raza, aria se dublează.”</s> <strong>Aria crește de <strong>4 ori</strong> (raza apare la pătrat).</strong></li>
+<li><s>„Lungimea arcului de 60° este 60 cm.”</s> <strong>60° este <strong>măsura</strong> arcului; lungimea este πR · 60 : 180 = πR : 3.</strong></li>
+<li><s>„π = 3,14 exact.”</s> <strong>π este irațional; 3,14 este doar o <strong>aproximare</strong>.</strong></li>
+<li><s>„L = 2πd.”</s> <strong>L = 2πR = <strong>πd</strong>, unde d este diametrul.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u5.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 5).</p>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 5, Lecția 5 „Lungimea cercului și aria discului”.</li>
+<li><a href="https://mathshistory.st-andrews.ac.uk/HistTopics/Pi_through_the_ages/">A history of Pi</a> (MacTutor, Universitatea St Andrews): Arhimede (poligoane cu 96 de laturi, 223/71 &lt; π &lt; 22/7), William Jones (1706), Euler (1737), Lambert (1761).</li>
+<li><a href="https://en.wikipedia.org/wiki/Tropaeum_Traiani">Tropaeum Traiani</a> (Wikipedia): construit în 109, bază cilindrică cu diametrul de 40 m, 54 de metope, reconstituit în 1977.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>π (pi)</dt><dd>raportul dintre lungimea oricărui cerc și diametrul lui, ≈ 3,14</dd>
+<dt>lungimea cercului</dt><dd>lungimea „conturului”, 2πR</dd>
+<dt>aria discului</dt><dd>suprafața din interiorul cercului (cu tot cu cerc), πR²</dd>
+<dt>sector de cerc</dt><dd>porțiune de disc delimitată de două raze și arcul dintre ele</dd>
+<dt>coroană circulară</dt><dd>suprafața dintre două cercuri concentrice</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="poligoane-regulate.html">Lecția anterioară: Poligoane regulate</a> · <a href="cercul.html">Recapitulare: Cercul</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+</body>
+</html>

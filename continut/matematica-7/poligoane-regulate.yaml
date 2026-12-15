@@ -1,0 +1,165 @@
+slug: poligoane-regulate
+titlu: "Poligoane regulate înscrise într-un cerc"
+eticheta: "Matematică · Unitatea 5 · Lecția 4 din 5"
+intrebare: "Cum desenezi un hexagon perfect doar cu un compas?"
+intro: "Afli ce este un **poligon regulat**, cum calculezi **unghiurile** și **arcele** lui și cum construiești, cu rigla și compasul, **pătratul**, **hexagonul regulat** și **triunghiul echilateral** înscrise într-un cerc."
+durata: cam 30 de minute
+descriere: "Poligoane regulate înscrise în cerc pentru clasa a VII-a: poligon înscris, cerc circumscris, poligon regulat, unghiul poligonului regulat (n − 2) · 180° : n, arcul 360° : n, construcția cu raportorul, construcția pătratului, hexagonului regulat și triunghiului echilateral cu rigla și compasul, probleme rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un hexagon regulat înscris într-un cerc, împărțit în șase triunghiuri echilaterale">
+  <circle cx="200" cy="190" r="140" fill="rgba(255,255,255,.1)" stroke="#fff" stroke-width="5"/>
+  <path d="M200 50 L321 120 L321 260 L200 330 L79 260 L79 120Z" fill="rgba(255,255,255,.15)" stroke="#ffd166" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M200 50 L200 330 M321 120 L79 260 M321 260 L79 120" stroke="#fff" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <circle cx="200" cy="190" r="7" fill="#fff"/>
+  <text x="200" y="385" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle">latura = raza</text>
+  </svg>
+ghiceste:
+  intrebare: "Iei în compas exact raza unui cerc și o „plimbi” pe cerc, din punct în punct. De câte ori încape până te întorci de unde ai plecat?"
+  variante: "a) de 4 ori · b) de 6 ori · c) de π ori, adică puțin peste 3"
+  raspuns: |
+    **b) De 6 ori, exact.** O coardă egală cu raza formează cu centrul un triunghi echilateral, deci „vede” din centru un unghi de 60°, iar 360° : 60° = 6. Cele șase puncte sunt vârfurile unui **hexagon regulat**. (Varianta c) amestecă lucrurile: π apare când compari lungimea curbă a cercului cu diametrul, în lecția 5.)
+toc_extra:
+- [probleme, romania, În România]
+sectiuni:
+- id: definitie
+  titlu: "Poligon înscris, poligon regulat"
+  toc: Definiții
+  md: |
+    :::cards
+    **Poligon înscris** un poligon cu **toate vârfurile pe un cerc**. Spunem atunci că cercul este **circumscris** poligonului.
+    **Poligon regulat** un poligon **convex** cu **toate laturile congruente** și **toate unghiurile congruente**.
+    **Exemple** triunghiul echilateral (3 laturi), pătratul (4), hexagonul regulat (6).
+    :::
+
+    :::box Teorema
+    **Orice poligon regulat se poate înscrie într-un cerc.** Centrul acestui cerc se numește și **centrul poligonului**: în el se întâlnesc mediatoarele laturilor și bisectoarele unghiurilor.
+    :::
+
+    Iar dacă un poligon este deja înscris într-un cerc, îți ajunge **o singură** condiție ca să fie regulat:
+
+    :::test
+    Manualul spune că un poligon înscris într-un cerc este regulat dacă are **toate laturile congruente** sau dacă are **toate unghiurile congruente**. Prima afirmație e adevărată pentru orice număr de laturi: laturi egale ⇒ arce egale ⇒ unghiuri egale.
+    ---
+    A doua este adevărată **doar când poligonul are un număr impar de laturi**. Un **dreptunghi** care nu e pătrat are toate unghiurile drepte (deci congruente) și toate vârfurile pe un cerc, dar **nu** este poligon regulat. La fel se pot construi hexagoane sau octogoane înscrise, cu unghiuri egale, dar laturi alternativ lungi și scurte. La test, sigur e să folosești criteriul cu **laturile**.
+    :::
+
+    [[mini]]
+- id: unghiuri
+  titlu: "Unghiurile și arcele unui poligon regulat"
+  toc: Unghiuri
+  md: |
+    :::box Formulele (n = numărul de laturi, n ≥ 3)
+    - fiecare **unghi** al poligonului regulat: **(n − 2) · 180° : n**;
+    - laturile împart cercul circumscris în **n arce congruente**, fiecare de **360° : n**, iar fiecare **unghi la centru** dintre două vârfuri consecutive are tot **360° : n**.
+    :::
+
+    **De unde vine (n − 2) · 180°?** Din un vârf poți duce diagonale care împart poligonul în n − 2 triunghiuri, fiecare cu 180°. Suma tuturor unghiurilor este (n − 2) · 180°, iar la poligonul regulat ele sunt egale.
+
+    **Un drum mai scurt:** unghiul **exterior** (suplementul unui unghi al poligonului) are la poligonul regulat **360° : n**, pentru că unghiurile exterioare însumează 360°. De exemplu, la pentagonul regulat: exterior 72°, interior 180° − 72° = **108°**.
+
+    | Poligonul regulat | n | Arcul (unghiul la centru) | Unghiul poligonului |
+    |---|---|---|---|
+    | triunghi echilateral | 3 | 120° | 60° |
+    | pătrat | 4 | 90° | 90° |
+    | pentagon | 5 | 72° | 108° |
+    | hexagon | 6 | 60° | 120° |
+    | octogon | 8 | 45° | 135° |
+    | decagon | 10 | 36° | 144° |
+    | dodecagon | 12 | 30° | 150° |
+
+    Denumiri: pentagon (5), hexagon (6), heptagon (7), octogon (8), eneagon (9), decagon (10), dodecagon (12), icosagon (20).
+
+    [[lab n]]
+
+    [[mini]]
+- id: constructii
+  titlu: "Construcțiile cu raportorul, rigla și compasul"
+  toc: Construcții
+  md: |
+    **Cu raportorul (când n este divizor al lui 360):** desenezi un cerc și o rază, apoi construiești, unul după altul, unghiuri la centru de **360° : n**. Capetele razelor sunt vârfurile. De exemplu, pentru pentagonul regulat: unghiuri de 72°.
+
+    **Fără raportor**, trei poligoane se construiesc doar cu rigla și compasul:
+
+    :::chain
+    - **Pătratul ABCD:** duci un diametru AC, apoi diametrul BD **perpendicular** pe el. Unești A, B, C, D.
+    - **Hexagonul regulat ABCDEF:** alegi A și punctul diametral opus D. Cu deschiderea compasului **egală cu raza**, trasezi din A două arce (taie cercul în B și F) și din D încă două (în C și E). Unești punctele în ordine.
+    - **Triunghiul echilateral PQR:** alegi P și punctul diametral opus S. Cu deschiderea egală cu raza, trasezi din S două arce, care taie cercul în Q și R. Triunghiul PQR este echilateral. (Sau, din hexagon, unești vârfurile din două în două: ACE.)
+    :::
+
+    **De ce merge la hexagon?** Coarda AB = raza, deci triunghiul AOB este echilateral și ∢AOB = 60° = 360° : 6. La fel pentru toate laturile.
+
+    **Octogonul** îl obții din pătrat: adaugi mijloacele celor patru arce (cu bisectoarele unghiurilor drepte din centru). **Dodecagonul** îl obții la fel din hexagon.
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::box Exemplu rezolvat: hexagonul regulat
+    Hexagonul regulat ABCDEF este înscris într-un cerc de centru O și rază 6 cm. a) Află perimetrul. b) Arată că BCEF este dreptunghi. c) Află ∢ACD, ∢ACE și ∢ACF.
+
+    **Rezolvare.**
+
+    - a) Latura = raza = 6 cm, deci **P = 36 cm**.
+    - b) Arcul BCDE = 3 · 60° = 180°, deci **BE este diametru**; la fel CF. Diagonalele lui BCEF sunt congruente (diametre) și se înjumătățesc (în O), deci BCEF este **dreptunghi**.
+    - c) Unghiuri înscrise, fiecare jumătate din arcul prins: ∢ACD vede arcul AFED = 180°, deci **90°**; ∢ACE vede arcul AFE = 120°, deci **60°**; ∢ACF vede arcul AF = 60°, deci **30°**.
+    :::
+
+    :::box Exemplu rezolvat: câte laturi?
+    a) Un unghi al unui poligon regulat are 170°. b) Arcul mare dintre două vârfuri consecutive are 351°. Câte laturi are poligonul în fiecare caz?
+
+    **Rezolvare.** a) Unghiul exterior = 180° − 170° = 10°, deci n = 360 : 10 = **36**. b) Arcul mic = 360° − 351° = 9°, deci n = 360 : 9 = **40**.
+    :::
+
+    :::box Exemplu rezolvat: pătrat cu același perimetru
+    Un pătrat are același perimetru ca hexagonul regulat înscris într-un cerc de rază 6 cm. Află latura pătratului.
+
+    **Rezolvare.** Perimetrul hexagonului: 6 · 6 = 36 cm. Latura pătratului: 36 : 4 = **9 cm**.
+    :::
+
+    :::ro Teorema lui Pompeiu
+    Matematicianul român **Dimitrie Pompeiu** a publicat în **1936** o teoremă despre triunghiul echilateral: pentru orice punct P din plan, segmentele **PA, PB, PC** pot fi laturile unui triunghi. Excepția apare tocmai pe **cercul circumscris**: dacă P este pe cerc, „triunghiul” se turtește, iar cel mai lung dintre segmente este egal cu suma celorlalte două (de exemplu, pentru P pe arcul mic BC: PA = PB + PC). Un rezultat mai general publicase deja August Möbius, în 1852, de aceea i se spune și teorema Möbius–Pompeiu.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Poligon înscris**: toate vârfurile pe cerc (cercul e **circumscris**). **Poligon regulat**: convex, toate laturile și toate unghiurile congruente."
+- "Orice poligon regulat se poate înscrie într-un cerc."
+- "Unghiul poligonului regulat: **(n − 2) · 180° : n**; unghiul exterior: **360° : n**."
+- "Arcul (și unghiul la centru) dintre două vârfuri consecutive: **360° : n**."
+- "**Hexagonul regulat**: latura = raza, arcul 60°, unghiul 120°. **Pătratul**: diagonalele sunt diametre perpendiculare."
+- "Construcții: pătrat (două diametre perpendiculare), hexagon (compasul cu deschiderea razei), triunghi echilateral (vârfurile din două în două ale hexagonului)."
+greseli:
+- ["Orice poligon cu toate laturile egale este regulat.", "Trebuie și **unghiurile** egale (un romb are laturile egale, dar nu e regulat), **sau** poligonul să fie **înscris** într-un cerc."]
+- ["Unghiul poligonului regulat este 360° : n.", "360° : n este **unghiul la centru** (și unghiul exterior); unghiul poligonului este **(n − 2) · 180° : n**."]
+- ["Latura hexagonului regulat este diametrul.", "Latura hexagonului regulat este egală cu **raza**."]
+- ["Un poligon înscris cu toate unghiurile egale e mereu regulat.", "Doar dacă are un număr **impar** de laturi; dreptunghiul este un contraexemplu."]
+glosar:
+- [poligon înscris, "poligon cu toate vârfurile pe un cerc"]
+- [cerc circumscris, "cercul care trece prin toate vârfurile unui poligon"]
+- [poligon regulat, "poligon convex cu toate laturile și toate unghiurile congruente"]
+- [unghi exterior, "unghiul format de o latură cu prelungirea laturii vecine; suplementul unghiului poligonului"]
+- [hexagon, "poligon cu 6 laturi"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 5, Lecția 4 „Poligoane regulate înscrise într-un cerc”."
+- "[Equiangular polygon](https://en.wikipedia.org/wiki/Equiangular_polygon) (Wikipedia): un poligon înscris are unghiurile egale exact când laturile „din două în două” sunt egale; pentru n impar asta înseamnă regulat, pentru n par nu (contraexemplu: dreptunghiul)."
+- "[Pompeiu's theorem](https://en.wikipedia.org/wiki/Pompeiu%27s_theorem) (Wikipedia): teorema lui Dimitrie Pompeiu (1936), cazul punctului de pe cercul circumscris, rezultatul mai general al lui Möbius (1852)."
+linkuri_subsol:
+- [tangente.html, "Lecția anterioară: Tangente la cerc"]
+- [lungimea-aria.html, "Lecția următoare: Lungimea cercului și aria discului"]
+intrebari:
+- {id: "m5d-m1", at: definitie, sec: definitie, t: tf, q: "Rombul care nu este pătrat este un poligon regulat.", a: false, e: "Are laturile egale, dar unghiurile nu sunt toate egale."}
+- {id: "m5d-m2", at: definitie, sec: definitie, t: mcq, q: "Care poligon înscris într-un cerc NU este sigur regulat?", o: ["un pentagon cu toate laturile egale", "un patrulater cu toate unghiurile egale", "un triunghi cu toate laturile egale", "un hexagon cu toate laturile egale"], a: 1, e: "Un patrulater înscris cu unghiurile egale poate fi un dreptunghi oarecare, care nu e regulat."}
+- {id: "m5d-m3", at: unghiuri, sec: unghiuri, t: num, q: "Câte grade are un unghi al unui poligon regulat cu 18 laturi?", a: 160, e: "(18 − 2) · 180° : 18 = 16 · 10° = 160°."}
+- {id: "m5d-m4", at: unghiuri, sec: unghiuri, t: num, q: "Un unghi al unui poligon regulat are 144°. Câte laturi are poligonul?", a: 10, e: "Unghiul exterior: 36°; n = 360 : 36 = 10."}
+- {id: "m5d-m5", at: unghiuri, sec: unghiuri, t: num, q: "Câte grade are arcul dintre două vârfuri consecutive ale unui poligon regulat cu 12 laturi?", a: 30, e: "360° : 12 = 30°."}
+- {id: "m5d-m6", at: constructii, sec: constructii, t: mcq, q: "Ca să construiești un hexagon regulat înscris, deschiderea compasului trebuie să fie egală cu:", o: ["diametrul", "raza", "jumătate din rază", "latura pătratului înscris"], a: 1, e: "Latura hexagonului regulat este egală cu raza."}
+- {id: "m5d-m7", at: probleme, sec: probleme, t: num, q: "Un hexagon regulat este înscris într-un cerc de rază 6 cm. Câți centimetri are perimetrul?", a: 36, e: "Latura = raza = 6 cm; P = 36 cm."}
+- {id: "m5d-1", at: final, sec: unghiuri, t: num, q: "Câte grade are un unghi al unui pentagon regulat?", a: 108, e: "(5 − 2) · 180° : 5 = 108°."}
+- {id: "m5d-2", at: final, sec: unghiuri, t: num, q: "Unghiul exterior al unui poligon regulat are 20°. Câte laturi are poligonul?", a: 18, e: "360 : 20 = 18."}
+- {id: "m5d-3", at: final, sec: probleme, t: num, q: "Un pătrat este înscris într-un cerc de rază 12 cm. Câți cm² are aria pătratului?", a: 288, e: "Diagonala = diametrul = 24 cm; aria = 24² : 2 = 288 cm²."}
+- {id: "m5d-4", at: final, sec: probleme, t: num, q: "Triunghiul echilateral ABC este înscris într-un cerc. Câte grade are arcul ABC (care trece prin B)?", a: 240, e: "Fiecare arc are 120°; arcul ABC = ◠AB + ◠BC = 240°."}
+- {id: "m5d-5", at: final, sec: probleme, t: num, q: "ABCDEF este hexagon regulat. Câte grade are ∢ACF?", a: 30, e: "∢ACF este înscris și vede arcul AF de 60°: 30°."}
+- {id: "m5d-6", at: final, sec: constructii, t: tf, q: "Dacă unești din două în două vârfurile unui hexagon regulat, obții un triunghi echilateral.", a: true, e: "ACE are toate arcele de 120°, deci toate laturile egale."}
+- {id: "m5d-7", at: final, sec: unghiuri, t: tf, q: "Unghiul unui poligon regulat cu n laturi este 360° : n.", a: false, e: "360° : n este unghiul la centru; unghiul poligonului este (n − 2) · 180° : n."}
+- {id: "m5d-8", at: final, sec: unghiuri, t: match, q: "Potrivește poligonul regulat cu măsura unui unghi al lui.", pairs: [["cu 20 de laturi", "162°"], ["cu 30 de laturi", "168°"], ["cu 90 de laturi", "176°"], ["hexagon", "120°"]], e: "(n − 2) · 180° : n, sau 180° − 360° : n: 180 − 18 = 162; 180 − 12 = 168; 180 − 4 = 176; 180 − 60 = 120."}

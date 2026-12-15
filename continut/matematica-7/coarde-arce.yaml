@@ -1,0 +1,212 @@
+slug: coarde-arce
+titlu: "Cercul. Coarde și arce în cerc. Proprietăți"
+eticheta: "Matematică · Unitatea 5 · Lecția 1 din 5"
+intrebare: "De ce o pizza tăiată „în stea” are felii egale?"
+intro: "Afli ce sunt **cercul**, **discul**, **coarda**, **diametrul**, **unghiul la centru** și **arcul**, cum se măsoară un arc și cele patru teoreme care leagă coardele de arce."
+durata: cam 35 de minute
+descriere: "Cercul pentru clasa a VII-a: cerc, interior, exterior, disc, coardă, diametru, unghi la centru, arc mic și arc mare, măsura arcului, arce congruente, teoremele despre coarde și arce, diametrul perpendicular pe coardă, coarde paralele, coarde egal depărtate de centru, probleme rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un cerc de centru O, cu două coarde congruente și distanțele lor egale până la centru">
+  <circle cx="200" cy="190" r="140" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="6"/>
+  <path d="M86 108 L314 108 M86 272 L314 272" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
+  <path d="M200 190 V108 M200 190 V272" stroke="#fff" stroke-width="3" stroke-dasharray="8 6"/>
+  <circle cx="200" cy="190" r="7" fill="#fff"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24"><text x="212" y="200">O</text><text x="62" y="104">A</text><text x="320" y="104">B</text><text x="62" y="290">C</text><text x="320" y="290">D</text></g>
+  <text x="200" y="385" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle">AB ≡ CD ⇔ ◠AB ≡ ◠CD</text>
+  </svg>
+ghiceste:
+  intrebare: "Pe un cerc de rază 5 cm desenezi o coardă AB lungă de 5 cm. Cât măsoară unghiul AOB, unde O este centrul?"
+  variante: "a) 30° · b) 60° · c) 90°"
+  raspuns: |
+    **b) 60°.** OA și OB sunt raze, deci OA = OB = 5 cm, iar AB = 5 cm: triunghiul AOB este **echilateral**, cu toate unghiurile de 60°. Ideea asta apare des în probleme: o coardă egală cu raza „vede” din centru un unghi de 60°.
+toc_extra:
+- [probleme, romania, În România]
+sectiuni:
+- id: cercul
+  titlu: "Cercul, interiorul, exteriorul și discul"
+  toc: Cercul
+  md: |
+    :::box Definiția
+    Fie un punct O și un număr real pozitiv r. **Cercul de centru O și rază r**, notat **C(O, r)**, este mulțimea punctelor din plan aflate la distanța **r** de O.
+    :::
+
+    Cu același centru și aceeași rază mai definim trei mulțimi:
+
+    :::cards
+    **Interiorul cercului** Int C(O, r): punctele M cu OM < r.
+    **Exteriorul cercului** Ext C(O, r): punctele M cu OM > r.
+    **Discul** D(O, r) = cercul reunit cu interiorul: punctele M cu OM ≤ r.
+    :::
+
+    Deci, ca să afli unde e un punct M, compari **OM cu raza**: mai mic (interior), egal (pe cerc), mai mare (exterior). Cercul este doar „conturul”; discul este conturul împreună cu tot ce e înăuntru. Diferența contează în lecția 5: **lungimea** se calculează pentru cerc, **aria** pentru disc.
+
+    [[mini]]
+- id: coarde
+  titlu: "Coarda, diametrul și unghiul la centru"
+  toc: Coarde
+  md: |
+    :::cards
+    **Coardă** segmentul care unește două puncte distincte ale cercului.
+    **Diametru** coarda care trece prin centru. Are lungimea **2r** și este **cea mai lungă coardă** a cercului. Capetele lui se numesc puncte **diametral opuse**.
+    **Unghi la centru** unghiul cu vârful în centrul cercului, de exemplu ∢AOB.
+    :::
+
+    Orice coardă AB împreună cu centrul O formează un **triunghi isoscel** AOB (OA = OB = r). Aproape toate demonstrațiile din lecție pornesc de aici.
+
+    [[mini]]
+- id: arce
+  titlu: "Arcul de cerc și măsura lui"
+  toc: Arce
+  md: |
+    O coardă AB împarte cercul în două **arce de cerc**: fiecare arc conține punctele cercului de aceeași parte a coardei, plus capetele A și B. Notăm arcul cu **◠AB** (în caiet desenezi un mic arc deasupra literelor).
+
+    :::cards
+    **Arcul mic AB** punctele cercului din interiorul unghiului la centru AOB (plus A și B).
+    **Arcul mare AB** punctele din exteriorul unghiului AOB (plus A și B). Ca să nu le confunzi, arcul mare se notează cu trei litere, de exemplu **◠ACB**, unde C este un punct al lui.
+    **Semicercul** arcul determinat de două puncte diametral opuse.
+    :::
+
+    :::box Măsura unui arc
+    - **arcul mic AB** are aceeași măsură ca **unghiul la centru AOB**;
+    - **arcul mare AB** are **360° − ∢AOB**;
+    - **semicercul** are **180°**, iar **cercul întreg** are **360°**.
+
+    Două arce ale aceluiași cerc (sau ale unor cercuri congruente) sunt **congruente** dacă au aceeași măsură.
+    :::
+
+    Atenție: măsura unui arc este în **grade**, nu în centimetri. Lungimea arcului (în cm) o calculezi în lecția 5.
+
+    [[lab coarde]]
+
+    [[mini]]
+- id: teoreme
+  titlu: "Coarde congruente, arce congruente"
+  toc: Teorema 1
+  md: |
+    :::box Teorema 1
+    Două coarde ale unui cerc sunt **congruente dacă și numai dacă** arcele pe care le subîntind sunt congruente: **AB ≡ CD ⇔ ◠AB ≡ ◠CD**.
+    :::
+
+    **De ce?** „⇒”: △AOB ≡ △COD (L.L.L.: două raze și coardele egale), deci ∢AOB ≡ ∢COD, deci arcele mici sunt egale. „⇐”: arce egale înseamnă unghiuri la centru egale, deci △AOB ≡ △COD (L.U.L.) și AB ≡ CD.
+
+    De aici răspunsul la întrebarea din titlu: când tai pizza prin centru, cu toate unghiurile la centru egale, **arcele de crustă sunt egale**, deci și **coardele** care le unesc capetele sunt egale: feliile sunt triunghiuri „rotunjite” congruente.
+
+    :::box Exemplu rezolvat: coarde egale cu raza
+    Pe un cerc de centru O și rază 4 cm se iau punctele A, B, C, D, în această ordine, cu AB = BC = CD = 4 cm. Arată că A, O, D sunt coliniare.
+
+    **Rezolvare.** Triunghiurile AOB, BOC, COD au toate laturile de 4 cm, deci sunt **echilaterale**: fiecare unghi la centru are 60°. ∢AOD = 60° + 60° + 60° = **180°**, deci A, O, D sunt coliniare (AD este diametru).
+    :::
+
+    [[mini]]
+- id: diametrul
+  titlu: "Diametrul perpendicular pe o coardă"
+  toc: Teorema 2
+  md: |
+    :::box Teorema 2
+    Diametrul **perpendicular pe o coardă AB** trece prin **mijlocul coardei** și prin **mijloacele celor două arce** AB (arcul mic și arcul mare).
+    :::
+
+    **De ce?** În triunghiul isoscel AOB, perpendiculara din O pe AB este înălțime, deci este și **mediană** (taie AB în două) și **bisectoare** (taie unghiul AOB, deci și arcul mic, în două).
+
+    **Reciproca:** dacă un diametru împarte o coardă sau unul dintre arcele ei în două părți congruente, atunci diametrul este **perpendicular** pe coardă.
+
+    :::box Exemplu rezolvat: raza din distanța la coardă
+    Pe cercul C(O, r), ◠AB = 120°. M este piciorul perpendicularei din O pe AB și OM = 5 cm. Află raza.
+
+    **Rezolvare.** Dreapta OM taie arcul mic AB în P, mijlocul lui (teorema 2), deci ∢AOP = 120° : 2 = 60°. OA = OP (raze), deci △OAP este **echilateral**. AM ⊥ OP, deci AM este și mediană: M este mijlocul lui OP. **r = OP = 2 · 5 = 10 cm.**
+    :::
+
+    [[mini]]
+- id: paralele
+  titlu: "Coarde paralele și coarde egal depărtate de centru"
+  toc: Teoremele 3 și 4
+  md: |
+    :::cards
+    **Teorema 3** Arcele și coardele **cuprinse între două coarde paralele** sunt congruente: dacă AB ∥ CD (A, B, C, D în această ordine), atunci ◠AD ≡ ◠BC și AD ≡ BC.
+    **Reciproca 3** Dacă A, B, C, D sunt pe cerc, în această ordine, și AD ≡ BC (sau ◠AD ≡ ◠BC), atunci AB ∥ CD.
+    **Teorema 4** Două coarde sunt **congruente dacă și numai dacă sunt egal depărtate de centru**.
+    :::
+
+    **De ce teorema 3?** Diametrul perpendicular pe AB este perpendicular și pe CD (coardele sunt paralele). După teorema 2, el taie în două și arcul AB, și arcul CD. Scăzând jumătăți egale din două semicercuri, rămân arcele AD și BC egale.
+
+    **De ce teorema 4?** Dacă OM ⊥ AB și OP ⊥ CD, atunci MB = AB : 2 și PC = CD : 2. Triunghiurile dreptunghice MOB și POC au ipotenuzele egale (raze). Dacă și MB = PC, ele sunt congruente, deci OM = OP; și invers.
+
+    :::cards
+    **Consecința 1** Un **trapez** cu vârfurile pe un cerc este **isoscel** (teorema 3, apoi teorema 1).
+    **Consecința 2** Un **paralelogram** cu vârfurile pe un cerc este **dreptunghi**; deci un **romb** cu vârfurile pe un cerc este **pătrat**.
+    :::
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::box Exemplu rezolvat: ecuație cu distanțe
+    Coardele BC și FG ale unui cerc de centru O sunt congruente. OA ⊥ BC (A ∈ BC), OH ⊥ FG (H ∈ FG), OA = 3x + 2 cm și OH = x + 10 cm. Află OA.
+
+    **Rezolvare.** Coarde congruente ⇒ egal depărtate de centru (teorema 4): 3x + 2 = x + 10, deci 2x = 8, **x = 4**. OA = 3 · 4 + 2 = **14 cm**.
+    :::
+
+    :::box Exemplu rezolvat: distanța de la centru la o coardă
+    Punctele A, B, C sunt pe cercul de centru O și rază 12 cm, cu AB = AC și ∢BAC = 60°. Află distanța de la O la dreapta AB.
+
+    **Rezolvare.** Fie OM ⊥ AB și OP ⊥ AC. Coardele AB și AC sunt egale, deci OM = OP (teorema 4). Triunghiurile dreptunghice AOM și AOP sunt congruente (ipotenuza AO comună, catetele OM = OP), deci AO este bisectoarea unghiului A: ∢OAM = 30°. În triunghiul dreptunghic AOM, cateta opusă unghiului de 30° este jumătate din ipotenuză: **OM = 12 : 2 = 6 cm**.
+    :::
+
+    :::box Exemplu rezolvat: arce pe un cerc
+    Punctele A, B, C, D sunt pe un cerc, în această ordine, cu ◠AB = 50°, arcul ◠ABC (care trece prin B) = 130° și ◠CD = 110°. Află ◠BC și ◠DA.
+
+    **Rezolvare.** ◠BC = 130° − 50° = **80°**. ◠DA = 360° − 130° − 110° = **120°**.
+    :::
+
+    :::ro Soarele de andezit de la Sarmizegetusa Regia
+    În zona sacră a cetății dacice **Sarmizegetusa Regia** (Munții Orăștiei, jud. Hunedoara) se află un altar circular numit „Soarele de andezit”, cu diametrul de aproximativ **7 m** (6,98 m). Suprafața lui este formată din **10 lespezi** de andezit așezate în jurul unui disc central. Dacă lespezile ar fi egale, fiecare ar corespunde unui unghi la centru de 360° : 10 = **36°**, deci unor **arce congruente** și, după teorema 1, unor **coarde congruente**. Lângă el se află marele sanctuar rotund, cu diametrul de 29,4 m, cea mai mare construcție circulară cunoscută din Dacia.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Cercul** C(O, r): punctele aflate la distanța r de O. **Interior**: OM < r; **exterior**: OM > r; **disc** = cerc + interior."
+- "**Coardă**: unește două puncte ale cercului; **diametrul** trece prin centru, are 2r și este cea mai lungă coardă."
+- "**Arcul mic AB** = ∢AOB (unghiul la centru); **arcul mare** = 360° − ∢AOB; **semicercul** = 180°."
+- "**T1**: coarde congruente ⇔ arce congruente. **T4**: coarde congruente ⇔ egal depărtate de centru."
+- "**T2**: diametrul perpendicular pe o coardă o taie în două și taie în două și arcele ei."
+- "**T3**: între două coarde paralele, arcele (și coardele) sunt congruente. Trapez pe cerc ⇒ isoscel; paralelogram pe cerc ⇒ dreptunghi; romb pe cerc ⇒ pătrat."
+greseli:
+- ["Cercul și discul sunt același lucru.", "Cercul este doar conturul; **discul** este cercul împreună cu interiorul."]
+- ["Arcul AB măsoară 6 cm.", "Măsura arcului se dă în **grade** (cât unghiul la centru); lungimea lui în cm se calculează separat (lecția 5)."]
+- ["Arcul mare AB are tot ∢AOB.", "Arcul mare are **360° − ∢AOB**."]
+- ["Orice coardă trece prin centru.", "Doar **diametrul** trece prin centru."]
+- ["Coardele egale sunt paralele.", "Coardele egale sunt **egal depărtate de centru**, dar pot avea orice direcție."]
+glosar:
+- [cerc, "mulțimea punctelor aflate la aceeași distanță r de un punct O"]
+- [disc, "cercul împreună cu interiorul lui"]
+- [coardă, "segment cu capetele pe cerc"]
+- [diametru, "coardă care trece prin centru; are lungimea 2r"]
+- [unghi la centru, "unghi cu vârful în centrul cercului"]
+- [arc de cerc, "porțiunea de cerc dintre două puncte ale lui, de aceeași parte a coardei"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 5, Lecția 1 „Cercul. Coarde și arce în cerc. Proprietăți”."
+- "[Catalogul DACIT, Universitatea Tehnică din Cluj-Napoca, p. 199](https://dacit.utcluj.ro/upload/rezultate/spread_html/files/basic-html/page199.html): marele sanctuar rotund (29,4 m) și altarul circular (6,98 m, 10 lespezi de andezit și un disc central)."
+- "[Sarmizegetusa Regia](https://en.wikipedia.org/wiki/Sarmizegetusa_Regia) (Wikipedia): sanctuarele cetății dacice."
+linkuri_subsol:
+- [patrulaterul.html, "Unitatea anterioară: Recapitulare Patrulaterul"]
+- [unghi-inscris.html, "Lecția următoare: Unghi înscris în cerc"]
+intrebari:
+- {id: "m5a-m1", at: cercul, sec: cercul, t: mcq, q: "Cercul C(O, 6 cm) și punctul M, cu OM = 4 cm. Punctul M se află:", o: ["pe cerc", "în interiorul cercului", "în exteriorul cercului", "nu se poate ști"], a: 1, e: "OM = 4 cm < 6 cm = raza, deci M este în interior."}
+- {id: "m5a-m2", at: cercul, sec: cercul, t: tf, q: "Discul D(O, r) conține și punctele cercului C(O, r).", a: true, e: "Discul este cercul reunit cu interiorul său: OM ≤ r."}
+- {id: "m5a-m3", at: coarde, sec: coarde, t: num, q: "Un cerc are raza de 7 cm. Câți centimetri are cea mai lungă coardă a lui?", a: 14, e: "Cea mai lungă coardă este diametrul: 2 · 7 = 14 cm."}
+- {id: "m5a-m4", at: arce, sec: arce, t: num, q: "Unghiul la centru AOB are 75°. Câte grade are arcul mare AB?", a: 285, e: "360° − 75° = 285°."}
+- {id: "m5a-m5", at: arce, sec: arce, t: num, q: "Câte grade are un semicerc?", a: 180, e: "Semicercul este jumătate din cerc: 360° : 2 = 180°."}
+- {id: "m5a-m6", at: teoreme, sec: teoreme, t: num, q: "În cercul C(O, r), ◠AB ≡ ◠CD și AB = 8 cm. Câți centimetri are CD?", a: 8, e: "Arce congruente ⇒ coarde congruente (teorema 1)."}
+- {id: "m5a-m7", at: diametrul, sec: diametrul, t: num, q: "Diametrul perpendicular pe coarda AB o intersectează în P. Dacă AB = 20 cm, câți centimetri are PB?", a: 10, e: "Diametrul perpendicular trece prin mijlocul coardei: PB = 20 : 2 = 10 cm."}
+- {id: "m5a-m8", at: paralele, sec: paralele, t: num, q: "Două coarde ale unui cerc sunt egal depărtate de centru. Una are 22 cm. Câți centimetri are cealaltă?", a: 22, e: "Coarde egal depărtate de centru ⇒ coarde congruente (teorema 4)."}
+- {id: "m5a-m9", at: paralele, sec: paralele, t: mcq, q: "Un paralelogram are toate vârfurile pe un cerc. Atunci el este sigur:", o: ["romb", "dreptunghi", "pătrat", "trapez"], a: 1, e: "Arcele dintre laturile paralele sunt congruente, de unde diagonalele sunt diametre, deci egale: paralelogramul este dreptunghi."}
+- {id: "m5a-m10", at: probleme, sec: probleme, t: num, q: "Coardele congruente BC și FG au distanțele până la centru OA = 2x + 5 cm și OH = x + 9 cm. Câți centimetri are OA?", a: 13, e: "Teorema 4: 2x + 5 = x + 9 ⇒ x = 4; OA = 13 cm."}
+- {id: "m5a-1", at: final, sec: arce, t: num, q: "Punctele A, B, C sunt pe un cerc, astfel încât ◠AB ≡ ◠BC ≡ ◠CA. Câte grade are ∢AOB?", a: 120, e: "Cele trei arce egale împart cercul: 360° : 3 = 120°, iar ∢AOB = ◠AB."}
+- {id: "m5a-2", at: final, sec: coarde, t: tf, q: "Într-un cerc de rază r, orice coardă are lungimea cel mult 2r.", a: true, e: "Diametrul (2r) este cea mai lungă coardă."}
+- {id: "m5a-3", at: final, sec: arce, t: num, q: "Punctele A, B, C, D sunt pe un cerc, în această ordine, cu ◠AB = 60°, ◠AC (care conține B) = 80° și ◠DC = 120°. Câte grade are ◠AD (care nu conține B și C)?", a: 160, e: "◠AD = 360° − 80° − 120° = 160°."}
+- {id: "m5a-4", at: final, sec: diametrul, t: num, q: "Pe un cerc, ◠AB = 120°, iar distanța de la centrul O la coarda AB este 4 cm. Câți centimetri are raza?", a: 8, e: "Ca în exemplul rezolvat: triunghiul OAP este echilateral, iar M (piciorul perpendicularei) este mijlocul lui OP, deci r = 2 · 4 = 8 cm."}
+- {id: "m5a-5", at: final, sec: paralele, t: tf, q: "Un trapez cu toate vârfurile pe un cerc este isoscel.", a: true, e: "Arcele dintre bazele paralele sunt congruente (teorema 3), deci și laturile neparalele (teorema 1)."}
+- {id: "m5a-6", at: final, sec: paralele, t: mcq, q: "Coardele AB și CD sunt egal depărtate de centru. Atunci:", o: ["AB ∥ CD", "AB ⊥ CD", "AB ≡ CD", "AB și CD sunt diametre"], a: 2, e: "Teorema 4: coarde egal depărtate de centru ⇔ coarde congruente."}
+- {id: "m5a-7", at: final, sec: probleme, t: num, q: "Punctele A, B, C sunt pe cercul de centru O și rază 10 cm, cu AB = AC și ∢BAC = 60°. Câți centimetri are distanța de la O la dreapta AB?", a: 5, e: "AO este bisectoare, ∢OAM = 30°, iar OM = AO : 2 = 5 cm."}
+- {id: "m5a-8", at: final, sec: arce, t: match, q: "Potrivește noțiunea cu măsura (unghiul la centru ∢AOB = 70°).", pairs: [["arcul mic AB", "70°"], ["arcul mare AB", "290°"], ["un semicerc", "180°"], ["cercul întreg", "360°"]], e: "Arcul mic = unghiul la centru; arcul mare = 360° minus el; semicercul = 180°; cercul = 360°."}

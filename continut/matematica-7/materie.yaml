@@ -14,5 +14,6 @@ unitati:
   - titlu: Patrulaterul
     lectii: [patrulaterul-convex, paralelogramul, linia-mijlocie, dreptunghiul, rombul, patratul, trapezul, perimetre-arii, patrulaterul]
   - titlu: Cercul
+    lectii: [coarde-arce, unghi-inscris, tangente, poligoane-regulate, lungimea-aria, cercul]
   - titlu: Asemănarea triunghiurilor
   - titlu: Relații metrice în triunghiul dreptunghic

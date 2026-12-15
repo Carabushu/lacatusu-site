@@ -1,0 +1,118 @@
+<div class="lab" id="lab-unghiuri">
+<h3>Laborator: detectivul de unghiuri în cerc</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: recunoaște și calculează</button></div>
+<div class="ctrl"><div class="tabs" style="margin-top:8px"><button data-k="centru" aria-pressed="true">la centru</button><button data-k="inscris" aria-pressed="false">înscris</button><button data-k="tangenta" aria-pressed="false">tangentă–coardă</button><button data-k="interior" aria-pressed="false">vârf în interior</button><button data-k="exterior" aria-pressed="false">vârf în exterior</button><button data-k="tangente" aria-pressed="false">două tangente</button></div>
+<div class="tabs" style="margin-top:6px"><button data-a="-10">arc roșu −10°</button><button data-a="10">arc roșu +10°</button><button data-b="-10">arc albastru −10°</button><button data-b="10">arc albastru +10°</button></div></div>
+<svg viewBox="0 0 400 300" role="img" aria-label="Un cerc cu un unghi marcat și arcele pe care le prinde între laturi" style="max-width:560px;margin:0 auto"></svg>
+<div class="out" aria-live="polite"></div>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const rad = d => d * Math.PI / 180;
+const onC = (O, r, d) => [O[0] + r * Math.cos(rad(d)), O[1] - r * Math.sin(rad(d))];
+const angOf = (O, q) => { let d = Math.atan2(O[1] - q[1], q[0] - O[0]) * 180 / Math.PI; return (Math.round(d) + 360) % 360; };
+const arcPath = (O, r, d1, d2) => { const a = onC(O, r, d1), b = onC(O, r, d2), span = ((d2 - d1) % 360 + 360) % 360; return `M${a[0]} ${a[1]} A${r} ${r} 0 ${span > 180 ? 1 : 0} 0 ${b[0]} ${b[1]}`; };
+const lbl = (O, r, d, n, extra = 18) => { const p = onC(O, r + extra, d); return T(p[0], p[1] + 6, n, 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"'); };
+const dot = (p, c = 'currentColor', rr = 6) => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr}" fill="${c}"/>`;
+const line = (P, Q, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" ${o}/>`;
+function svgPos(svg, e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+function dragger(svg, getPts, onMove) {
+  let act = -1;
+  svg.addEventListener('pointerdown', e => { const q = svgPos(svg, e); let best = -1, bd = 34; getPts().forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; onMove(act, svgPos(svg, e)); });
+  const up = () => { act = -1; };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const lab = document.getElementById('lab-unghiuri'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const O = [160, 150], r = 110;
+let kind = 'centru', a = 100, b = 40, mode = 'ex';
+const inter = (P1, P2, P3, P4) => { const d = (P1[0] - P2[0]) * (P3[1] - P4[1]) - (P1[1] - P2[1]) * (P3[0] - P4[0]); const t = ((P1[0] - P3[0]) * (P3[1] - P4[1]) - (P1[1] - P3[1]) * (P3[0] - P4[0])) / d; return [P1[0] + t * (P2[0] - P1[0]), P1[1] + t * (P2[1] - P1[1])]; };
+const ray = (P, Q, f = 1.25) => line(P, [P[0] + (Q[0] - P[0]) * f, P[1] + (Q[1] - P[1]) * f]);
+const red = (d1, d2) => `<path d="${arcPath(O, r, d1, d2)}" fill="none" stroke="#c1121f" stroke-width="8" stroke-linecap="round" opacity=".75"/>`;
+const blue = (d1, d2) => `<path d="${arcPath(O, r, d1, d2)}" fill="none" stroke="#1d6fd1" stroke-width="8" stroke-linecap="round" opacity=".7"/>`;
+const V = (p, n) => dot(p, '#b8860b', 7) + T(p[0] > 365 ? p[0] - 8 : p[0] + 10, p[0] > 365 ? p[1] + 26 : p[1] - 10, n, 'font-size="17" font-weight="700" fill="#b8860b"');
+const INFO = {
+  centru: ['Unghi la centru', 'vârful în centru', (a) => a, a => `∢ = arcul = ${a}°`],
+  inscris: ['Unghi înscris', 'vârful pe cerc, laturile conțin coarde', a => a / 2, a => `∢ = arcul : 2 = ${a}° : 2`],
+  tangenta: ['Unghi între tangentă și coardă', 'vârful pe cerc, o latură tangentă', a => a / 2, a => `∢ = arcul : 2 = ${a}° : 2`],
+  interior: ['Unghi cu vârful în interiorul cercului', 'două coarde care se taie', (a, b) => (a + b) / 2, (a, b) => `∢ = (arc roșu + arc albastru) : 2 = (${a}° + ${b}°) : 2`],
+  exterior: ['Unghi cu vârful în exteriorul cercului', 'două secante din același punct', (a, b) => (a - b) / 2, (a, b) => `∢ = (arc roșu − arc albastru) : 2 = (${a}° − ${b}°) : 2`],
+  tangente: ['Unghi între două tangente', 'două tangente din același punct', a => 180 - a, a => `∢ = 180° − arcul mic dintre punctele de tangență = 180° − ${a}°`]
+};
+function fig(k, a, b, lab2) {
+  let g = `<circle cx="${O[0]}" cy="${O[1]}" r="${r}" fill="rgba(15,110,120,.08)" stroke="currentColor" stroke-width="3"/>` + dot(O, 'currentColor', 4);
+  const P = d => onC(O, r, d);
+  if (k === 'centru' || k === 'inscris') {
+    const B = P(270 - a / 2), C = P(270 + a / 2); g += red(270 - a / 2, 270 + a / 2);
+    const X = k === 'centru' ? O : P(90); g += ray(X, B, 1) + ray(X, C, 1) + V(X, k === 'centru' ? 'O' : 'A');
+  } else if (k === 'tangenta') {
+    const th = 270 - a / 2, A = P(th), C = P(270 + a / 2); g += red(th, 270 + a / 2);
+    const d = [-Math.sin(rad(th)), -Math.cos(rad(th))]; g += line([A[0] - d[0] * 70, A[1] - d[1] * 70], [A[0] + d[0] * 150, A[1] + d[1] * 150]) + line(A, C) + V(A, 'A');
+  } else if (k === 'interior') {
+    const A = P(270 - a / 2), B = P(270 + a / 2), D = P(90 - b / 2), C = P(90 + b / 2); g += red(270 - a / 2, 270 + a / 2) + blue(90 - b / 2, 90 + b / 2);
+    g += line(A, D) + line(B, C) + V(inter(A, D, B, C), 'P');
+  } else if (k === 'exterior') {
+    const A = P(180 + a / 2), B = P(180 - a / 2), D = P(-b / 2), C = P(b / 2); g += red(180 - a / 2, 180 + a / 2) + blue(-b / 2, b / 2);
+    const X = inter(A, D, B, C); g += line(A, X) + line(B, X) + V(X, 'P');
+  } else {
+    const T1 = P(a / 2), T2 = P(-a / 2), X = [O[0] + r / Math.cos(rad(a / 2)), O[1]]; g += red(-a / 2, a / 2);
+    g += line(T1, X) + line(T2, X) + line(O, T1, 'stroke="#d4a017" stroke-width="2" stroke-dasharray="5 4"') + line(O, T2, 'stroke="#d4a017" stroke-width="2" stroke-dasharray="5 4"') + V(X, 'P');
+  }
+  if (lab2) g += T(200, 292, lab2, 'font-size="15" text-anchor="middle" fill="currentColor" font-weight="600"');
+  return g;
+}
+const extX = (a, b) => inter(onC(O, r, 180 + a / 2), onC(O, r, -b / 2), onC(O, r, 180 - a / 2), onC(O, r, b / 2))[0];
+function lim() { // limite ca desenul să încapă
+  if (kind === 'exterior') { a = Math.max(100, Math.min(200, a)); b = Math.max(20, Math.min(a - 60, b)); while (b > 20 && extX(a, b) > 385) b -= 10; }
+  else if (kind === 'tangente') a = Math.max(60, Math.min(120, a));
+  else if (kind === 'interior') { a = Math.max(20, Math.min(160, a)); b = Math.max(20, Math.min(160, b)); }
+  else a = Math.max(20, Math.min(kind === 'centru' ? 180 : 300, a));
+}
+const two = k => k === 'interior' || k === 'exterior';
+function draw() {
+  if (mode !== 'ex') return;
+  lim(); svg.innerHTML = fig(kind, a, b);
+  const I = INFO[kind], v = I[2](a, b);
+  out.innerHTML = `<b>${I[0]}</b> (${I[1]})<br>arc roșu: ${a}°` + (two(kind) ? `, arc albastru: ${b}°` : '') + `<br>${I[3](a, b)} = <b>${String(v).replace('.', ',')}°</b>`;
+  lab.querySelectorAll('[data-b]').forEach(x => x.disabled = !two(kind));
+}
+lab.querySelectorAll('[data-k]').forEach(x => x.onclick = () => { kind = x.dataset.k; lab.querySelectorAll('[data-k]').forEach(y => y.setAttribute('aria-pressed', y === x)); draw(); });
+lab.querySelectorAll('[data-a]').forEach(x => x.onclick = () => { a += +x.dataset.a; draw(); });
+lab.querySelectorAll('[data-b]').forEach(x => x.onclick = () => { b += +x.dataset.b; draw(); });
+const KINDS = Object.keys(INFO);
+function gen(i) {
+  const k = KINDS[(i * 5 + R(3)) % 6]; let A = 0, B = 0;
+  if (k === 'exterior') { A = 120 + 20 * R(5); B = 20 + 20 * R(Math.floor((A - 80) / 20)); while (B > 20 && extX(A, B) > 385) B -= 20; }
+  else if (k === 'interior') { A = 40 + 20 * R(6); B = 20 + 20 * R(6); }
+  else if (k === 'tangente') A = 60 + 10 * R(7);
+  else A = 40 + 20 * R(7);
+  const v = INFO[k][2](A, B), lbl2 = `arc roșu ${A}°` + (two(k) ? `, arc albastru ${B}°` : '');
+  const cand = [A, A / 2, (A + B) / 2, (A - B) / 2, 180 - A, 2 * A, 180 - A / 2].filter(x => x > 0 && x !== v && Number.isInteger(x));
+  const o = opts(`${v}°`, shuffle(cand.map(x => `${x}°`)));
+  return {k, A, B, lab: lbl2, q: `Recunoaște tipul unghiului cu vârful în punctul galben. Cât măsoară?`, ...o, e: `Este ${INFO[k][0].toLowerCase()}: ${INFO[k][3](A, B)} = ${v}°.`};
+}
+modes(lab, m => { mode = m; lab.querySelector('.ctrl').style.display = m === 'ex' ? '' : 'none'; if (m === 'ex') draw(); else quizRunner(out, gen, it => { svg.innerHTML = fig(it.k, it.A, it.B, it.lab); }); });
+draw();
+}
+</script>

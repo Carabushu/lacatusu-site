@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cercul. Coarde și arce în cerc. Proprietăți</title>
+<meta name="description" content="Cercul pentru clasa a VII-a: cerc, interior, exterior, disc, coardă, diametru, unghi la centru, arc mic și arc mare, măsura arcului, arce congruente, teoremele despre coarde și arce, diametrul perpendicular pe coardă, coarde paralele, coarde egal depărtate de centru, probleme rezolvate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="coarde-arce">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#cercul">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 5 · Lecția 1 din 5</p>
+<h1>De ce o pizza tăiată „în stea” are felii egale?</h1>
+<p>Afli ce sunt <strong>cercul</strong>, <strong>discul</strong>, <strong>coarda</strong>, <strong>diametrul</strong>, <strong>unghiul la centru</strong> și <strong>arcul</strong>, cum se măsoară un arc și cele patru teoreme care leagă coardele de arce.</p>
+<div class="meta"><span>cam 35 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Un cerc de centru O, cu două coarde congruente și distanțele lor egale până la centru">
+<circle cx="200" cy="190" r="140" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="6"/>
+<path d="M86 108 L314 108 M86 272 L314 272" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
+<path d="M200 190 V108 M200 190 V272" stroke="#fff" stroke-width="3" stroke-dasharray="8 6"/>
+<circle cx="200" cy="190" r="7" fill="#fff"/>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24"><text x="212" y="200">O</text><text x="62" y="104">A</text><text x="320" y="104">B</text><text x="62" y="290">C</text><text x="320" y="290">D</text></g>
+<text x="200" y="385" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle">AB ≡ CD ⇔ ◠AB ≡ ◠CD</text>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#cercul">Cercul</a><a href="#coarde">Coarde</a><a href="#arce">Arce</a><a href="#teoreme">Teorema 1</a><a href="#diametrul">Teorema 2</a><a href="#paralele">Teoremele 3 și 4</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Pe un cerc de rază 5 cm desenezi o coardă AB lungă de 5 cm. Cât măsoară unghiul AOB, unde O este centrul?</p>
+<details><summary>a) 30° · b) 60° · c) 90°. Vezi răspunsul</summary>
+<p><strong>b) 60°.</strong> OA și OB sunt raze, deci OA = OB = 5 cm, iar AB = 5 cm: triunghiul AOB este <strong>echilateral</strong>, cu toate unghiurile de 60°. Ideea asta apare des în probleme: o coardă egală cu raza „vede” din centru un unghi de 60°.</p>
+</details>
+
+<h2 id="cercul">Cercul, interiorul, exteriorul și discul</h2>
+<div class="box"><h3>Definiția</h3><p>Fie un punct O și un număr real pozitiv r. <strong>Cercul de centru O și rază r</strong>, notat <strong>C(O, r)</strong>, este mulțimea punctelor din plan aflate la distanța <strong>r</strong> de O.</p></div>
+<p>Cu același centru și aceeași rază mai definim trei mulțimi:</p>
+<div class="cards"><div><b>Interiorul cercului</b>Int C(O, r): punctele M cu OM &lt; r.</div><div><b>Exteriorul cercului</b>Ext C(O, r): punctele M cu OM &gt; r.</div><div><b>Discul</b>D(O, r) = cercul reunit cu interiorul: punctele M cu OM ≤ r.</div></div>
+<p>Deci, ca să afli unde e un punct M, compari <strong>OM cu raza</strong>: mai mic (interior), egal (pe cerc), mai mare (exterior). Cercul este doar „conturul”; discul este conturul împreună cu tot ce e înăuntru. Diferența contează în lecția 5: <strong>lungimea</strong> se calculează pentru cerc, <strong>aria</strong> pentru disc.</p>
+<div class="mini" data-at="cercul"></div>
+
+
+<h2 id="coarde">Coarda, diametrul și unghiul la centru</h2>
+<div class="cards"><div><b>Coardă</b>segmentul care unește două puncte distincte ale cercului.</div><div><b>Diametru</b>coarda care trece prin centru. Are lungimea <strong>2r</strong> și este <strong>cea mai lungă coardă</strong> a cercului. Capetele lui se numesc puncte <strong>diametral opuse</strong>.</div><div><b>Unghi la centru</b>unghiul cu vârful în centrul cercului, de exemplu ∢AOB.</div></div>
+<p>Orice coardă AB împreună cu centrul O formează un <strong>triunghi isoscel</strong> AOB (OA = OB = r). Aproape toate demonstrațiile din lecție pornesc de aici.</p>
+<div class="mini" data-at="coarde"></div>
+
+
+<h2 id="arce">Arcul de cerc și măsura lui</h2>
+<p>O coardă AB împarte cercul în două <strong>arce de cerc</strong>: fiecare arc conține punctele cercului de aceeași parte a coardei, plus capetele A și B. Notăm arcul cu <strong>◠AB</strong> (în caiet desenezi un mic arc deasupra literelor).</p>
+<div class="cards"><div><b>Arcul mic AB</b>punctele cercului din interiorul unghiului la centru AOB (plus A și B).</div><div><b>Arcul mare AB</b>punctele din exteriorul unghiului AOB (plus A și B). Ca să nu le confunzi, arcul mare se notează cu trei litere, de exemplu <strong>◠ACB</strong>, unde C este un punct al lui.</div><div><b>Semicercul</b>arcul determinat de două puncte diametral opuse.</div></div>
+
+<div class="box"><h3>Măsura unui arc</h3><ul>
+<li><strong>arcul mic AB</strong> are aceeași măsură ca <strong>unghiul la centru AOB</strong>;</li>
+<li><strong>arcul mare AB</strong> are <strong>360° − ∢AOB</strong>;</li>
+<li><strong>semicercul</strong> are <strong>180°</strong>, iar <strong>cercul întreg</strong> are <strong>360°</strong>.</li>
+</ul>
+<p>Două arce ale aceluiași cerc (sau ale unor cercuri congruente) sunt <strong>congruente</strong> dacă au aceeași măsură.</p></div>
+<p>Atenție: măsura unui arc este în <strong>grade</strong>, nu în centimetri. Lungimea arcului (în cm) o calculezi în lecția 5.</p>
+<div class="lab" id="lab-coarde">
+<h3>Laborator: coarde, arce și distanța până la centru</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: calculează</button></div>
+<svg viewBox="0 0 400 320" role="img" aria-label="Un cerc de centru O cu două coarde, AB și CD; punctele A, B, C, D se pot trage pe cerc" style="max-width:560px;margin:0 auto;touch-action:none"></svg>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Trage punctele A, B, C, D pe cerc. Raza este de 5 cm; lungimile sunt rotunjite la zecimi.</p>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const rad = d => d * Math.PI / 180;
+const onC = (O, r, d) => [O[0] + r * Math.cos(rad(d)), O[1] - r * Math.sin(rad(d))];
+const angOf = (O, q) => { let d = Math.atan2(O[1] - q[1], q[0] - O[0]) * 180 / Math.PI; return (Math.round(d) + 360) % 360; };
+const arcPath = (O, r, d1, d2) => { const a = onC(O, r, d1), b = onC(O, r, d2), span = ((d2 - d1) % 360 + 360) % 360; return `M${a[0]} ${a[1]} A${r} ${r} 0 ${span > 180 ? 1 : 0} 0 ${b[0]} ${b[1]}`; };
+const lbl = (O, r, d, n, extra = 18) => { const p = onC(O, r + extra, d); return T(p[0], p[1] + 6, n, 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"'); };
+const dot = (p, c = 'currentColor', rr = 6) => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr}" fill="${c}"/>`;
+const line = (P, Q, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" ${o}/>`;
+function svgPos(svg, e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+function dragger(svg, getPts, onMove) {
+  let act = -1;
+  svg.addEventListener('pointerdown', e => { const q = svgPos(svg, e); let best = -1, bd = 34; getPts().forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; onMove(act, svgPos(svg, e)); });
+  const up = () => { act = -1; };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const lab = document.getElementById('lab-coarde'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const O = [200, 150], r = 115, k = 5 / r;
+let P = {A: 150, B: 60, C: 300, D: 210}, mode = 'ex';
+const names = ['A', 'B', 'C', 'D'];
+const minor = (d1, d2) => { const s = Math.abs(d1 - d2) % 360; return s > 180 ? 360 - s : s; };
+const foot = (X, Y) => [(X[0] + Y[0]) / 2, (X[1] + Y[1]) / 2];
+function fig(p, show) {
+  const pt = n => onC(O, r, p[n]);
+  let g = `<circle cx="${O[0]}" cy="${O[1]}" r="${r}" fill="rgba(15,110,120,.08)" stroke="currentColor" stroke-width="3"/>`;
+  const s1 = minor(p.A, p.B), s2 = minor(p.C, p.D);
+  const arc = (a, b, c) => { const lo = ((b - a + 360) % 360) <= 180 ? [a, b] : [b, a]; return `<path d="${arcPath(O, r, lo[0], lo[1])}" fill="none" stroke="${c}" stroke-width="7" stroke-linecap="round" opacity=".75"/>`; };
+  const cd = p.C !== p.D;
+  g += arc(p.A, p.B, '#d4a017') + (cd ? arc(p.C, p.D, '#c1121f') : '');
+  g += line(O, pt('A'), 'stroke="#d4a017" stroke-width="2" stroke-dasharray="5 4"') + line(O, pt('B'), 'stroke="#d4a017" stroke-width="2" stroke-dasharray="5 4"');
+  if (cd) g += line(O, pt('C'), 'stroke="#c1121f" stroke-width="2" stroke-dasharray="5 4"') + line(O, pt('D'), 'stroke="#c1121f" stroke-width="2" stroke-dasharray="5 4"') + line(pt('C'), pt('D'));
+  g += line(pt('A'), pt('B'));
+  if (show.om) { const M = foot(pt('A'), pt('B')); g += line(O, M, 'stroke="#0f6e78" stroke-width="2.5"') + dot(M, '#0f6e78', 5) + T(M[0] + 8, M[1] + 18, 'M', 'font-size="15" font-weight="700" fill="#0f6e78"'); }
+  if (show.dist) { const M = foot(pt('A'), pt('B')), N = foot(pt('C'), pt('D')); g += line(O, M, 'stroke="#0f6e78" stroke-width="2.5"') + line(O, N, 'stroke="#0f6e78" stroke-width="2.5"') + dot(M, '#0f6e78', 4) + dot(N, '#0f6e78', 4); }
+  g += dot(O, '#b8860b', 5) + T(O[0] - 14, O[1] + 20, 'O', 'font-size="15" font-weight="700" fill="#b8860b"');
+  names.forEach(n => { if (!cd && (n === 'C' || n === 'D')) return; g += dot(pt(n), 'currentColor', 9) + lbl(O, r, p[n], n, 20); });
+  if (show.lab) g += T(O[0], 312, show.lab, 'font-size="15" text-anchor="middle" fill="currentColor" font-weight="600"');
+  return {g, s1, s2};
+}
+function draw() {
+  if (mode !== 'ex') return;
+  const F = fig(P, {dist: true}); svg.innerHTML = F.g;
+  const c1 = 2 * r * Math.sin(rad(F.s1 / 2)) * k, c2 = 2 * r * Math.sin(rad(F.s2 / 2)) * k;
+  const d1 = r * Math.cos(rad(F.s1 / 2)) * k, d2 = r * Math.cos(rad(F.s2 / 2)) * k;
+  let msg = `<span style="color:#b8860b">■</span> ∢AOB = <b>${F.s1}°</b>, arcul mic ◠AB = <b>${F.s1}°</b>, arcul mare = ${360 - F.s1}° · coarda AB = <b>${f1(c1)} cm</b> · distanța de la O la AB = <b>${f1(d1)} cm</b><br><span style="color:#c1121f">■</span> ∢COD = <b>${F.s2}°</b>, arcul mic ◠CD = <b>${F.s2}°</b>, arcul mare = ${360 - F.s2}° · coarda CD = <b>${f1(c2)} cm</b> · distanța de la O la CD = <b>${f1(d2)} cm</b>`;
+  if (F.s1 === F.s2) msg += '<br>' + OK('Arce congruente ⇒ coarde congruente ⇒ coardele sunt egal depărtate de centru (teoremele 1 și 4).');
+  if (F.s1 === 180 || F.s2 === 180) msg += '<br>' + OK('O coardă trece prin centru: este <b>diametru</b> (10 cm), cea mai lungă coardă, iar arcele ei sunt semicercuri de 180°.');
+  out.innerHTML = msg;
+}
+dragger(svg, () => mode === 'ex' ? names.map(n => onC(O, r, P[n])) : [], (i, q) => { P[names[i]] = angOf(O, q); draw(); });
+function gen(i) {
+  const t = i % 5;
+  if (t === 0) { const x = 20 + 10 * R(15); const o = opts(`${360 - x}°`, [`${x}°`, `${180 - x}°`, `${2 * x}°`]); return {p: {A: 90 + x / 2, B: 90 - x / 2, C: 260, D: 260}, lab: `∢AOB = ${x}°`, q: `Unghiul la centru AOB are ${x}°. Cât măsoară arcul mare AB?`, ...o, e: `Arcul mic are ${x}°, iar arcul mare: 360° − ${x}° = ${360 - x}°.`}; }
+  if (t === 1) { const c = 6 + 2 * R(10); const o = opts(`${c / 2} cm`, [`${c} cm`, `${c * 2} cm`, `${c / 2 + 1} cm`]); return {p: {A: 140, B: 40, C: 270, D: 270}, om: true, lab: `AB = ${c} cm, OM ⊥ AB`, q: `Coarda AB are ${c} cm, iar M este piciorul perpendicularei din O pe AB. Cât este MB?`, ...o, e: `Diametrul perpendicular pe o coardă trece prin mijlocul ei (teorema 2): MB = ${c} : 2 = ${c / 2} cm.`}; }
+  if (t === 2) { const d = 3 + R(8); const o = opts(`${d} cm`, [`${2 * d} cm`, `${d + 2} cm`, `${d / 2} cm`.replace('.', ',')]); return {p: {A: 150, B: 70, C: 290, D: 210}, lab: 'AB ≡ CD', q: `Coardele AB și CD sunt congruente, iar distanța de la O la AB este ${d} cm. Cât este distanța de la O la CD?`, ...o, e: `Coardele congruente sunt egal depărtate de centru (teorema 4): ${d} cm.`}; }
+  if (t === 3) { const a = 30 + 10 * R(8), b = 40 + 10 * R(8); const o = opts(`${(360 - a - b) / 2}°`, [`${360 - a - b}°`, `${a + b}°`, `${180 - a}°`]); const m = (360 - a - b) / 2; return {p: {A: 90 + a / 2, B: 90 - a / 2, C: 90 - a / 2 - m, D: 90 - a / 2 - m - b}, lab: `◠AB = ${a}°, ◠CD = ${b}°, AB ∥ CD`, q: `Pe un cerc sunt A, B, C, D, în această ordine, cu ◠AB = ${a}° și ◠CD = ${b}°. Dacă ◠BC ≡ ◠DA, cât măsoară ◠BC?`, ...o, e: `◠BC + ◠DA = 360° − ${a}° − ${b}° = ${360 - a - b}°, iar arcele sunt egale: ${(360 - a - b) / 2}° fiecare.`}; }
+  const rr = 4 + R(9); const o = opts(`echilateral, OA = ${rr} cm`, [`dreptunghic, OA = ${rr} cm`, `obtuzunghic, OA = ${2 * rr} cm`, `echilateral, OA = ${2 * rr} cm`]); return {p: {A: 120, B: 60, C: 0, D: 0}, lab: `AB = ${rr} cm`, q: `Pe un cerc de centru O, coarda AB are ${rr} cm, cât raza. Ce fel de triunghi este AOB și cât este OA?`, ...o, e: `OA = OB = ${rr} cm (raze) și AB = ${rr} cm, deci △AOB este echilateral, iar ∢AOB = ◠AB = 60°.`};
+}
+modes(lab, m => { mode = m; if (m === 'ex') draw(); else quizRunner(out, gen, it => { svg.innerHTML = fig(it.p, {lab: it.lab, om: it.om}).g; }); });
+draw();
+}
+</script>
+
+
+<div class="mini" data-at="arce"></div>
+
+
+<h2 id="teoreme">Coarde congruente, arce congruente</h2>
+<div class="box"><h3>Teorema 1</h3><p>Două coarde ale unui cerc sunt <strong>congruente dacă și numai dacă</strong> arcele pe care le subîntind sunt congruente: <strong>AB ≡ CD ⇔ ◠AB ≡ ◠CD</strong>.</p></div>
+<p><strong>De ce?</strong> „⇒”: △AOB ≡ △COD (L.L.L.: două raze și coardele egale), deci ∢AOB ≡ ∢COD, deci arcele mici sunt egale. „⇐”: arce egale înseamnă unghiuri la centru egale, deci △AOB ≡ △COD (L.U.L.) și AB ≡ CD.</p>
+<p>De aici răspunsul la întrebarea din titlu: când tai pizza prin centru, cu toate unghiurile la centru egale, <strong>arcele de crustă sunt egale</strong>, deci și <strong>coardele</strong> care le unesc capetele sunt egale: feliile sunt triunghiuri „rotunjite” congruente.</p>
+<div class="box"><h3>Exemplu rezolvat: coarde egale cu raza</h3><p>Pe un cerc de centru O și rază 4 cm se iau punctele A, B, C, D, în această ordine, cu AB = BC = CD = 4 cm. Arată că A, O, D sunt coliniare.</p>
+<p><strong>Rezolvare.</strong> Triunghiurile AOB, BOC, COD au toate laturile de 4 cm, deci sunt <strong>echilaterale</strong>: fiecare unghi la centru are 60°. ∢AOD = 60° + 60° + 60° = <strong>180°</strong>, deci A, O, D sunt coliniare (AD este diametru).</p></div>
+
+<div class="mini" data-at="teoreme"></div>
+
+
+<h2 id="diametrul">Diametrul perpendicular pe o coardă</h2>
+<div class="box"><h3>Teorema 2</h3><p>Diametrul <strong>perpendicular pe o coardă AB</strong> trece prin <strong>mijlocul coardei</strong> și prin <strong>mijloacele celor două arce</strong> AB (arcul mic și arcul mare).</p></div>
+<p><strong>De ce?</strong> În triunghiul isoscel AOB, perpendiculara din O pe AB este înălțime, deci este și <strong>mediană</strong> (taie AB în două) și <strong>bisectoare</strong> (taie unghiul AOB, deci și arcul mic, în două).</p>
+<p><strong>Reciproca:</strong> dacă un diametru împarte o coardă sau unul dintre arcele ei în două părți congruente, atunci diametrul este <strong>perpendicular</strong> pe coardă.</p>
+<div class="box"><h3>Exemplu rezolvat: raza din distanța la coardă</h3><p>Pe cercul C(O, r), ◠AB = 120°. M este piciorul perpendicularei din O pe AB și OM = 5 cm. Află raza.</p>
+<p><strong>Rezolvare.</strong> Dreapta OM taie arcul mic AB în P, mijlocul lui (teorema 2), deci ∢AOP = 120° : 2 = 60°. OA = OP (raze), deci △OAP este <strong>echilateral</strong>. AM ⊥ OP, deci AM este și mediană: M este mijlocul lui OP. <strong>r = OP = 2 · 5 = 10 cm.</strong></p></div>
+
+<div class="mini" data-at="diametrul"></div>
+
+
+<h2 id="paralele">Coarde paralele și coarde egal depărtate de centru</h2>
+<div class="cards"><div><b>Teorema 3</b>Arcele și coardele <strong>cuprinse între două coarde paralele</strong> sunt congruente: dacă AB ∥ CD (A, B, C, D în această ordine), atunci ◠AD ≡ ◠BC și AD ≡ BC.</div><div><b>Reciproca 3</b>Dacă A, B, C, D sunt pe cerc, în această ordine, și AD ≡ BC (sau ◠AD ≡ ◠BC), atunci AB ∥ CD.</div><div><b>Teorema 4</b>Două coarde sunt <strong>congruente dacă și numai dacă sunt egal depărtate de centru</strong>.</div></div>
+<p><strong>De ce teorema 3?</strong> Diametrul perpendicular pe AB este perpendicular și pe CD (coardele sunt paralele). După teorema 2, el taie în două și arcul AB, și arcul CD. Scăzând jumătăți egale din două semicercuri, rămân arcele AD și BC egale.</p>
+<p><strong>De ce teorema 4?</strong> Dacă OM ⊥ AB și OP ⊥ CD, atunci MB = AB : 2 și PC = CD : 2. Triunghiurile dreptunghice MOB și POC au ipotenuzele egale (raze). Dacă și MB = PC, ele sunt congruente, deci OM = OP; și invers.</p>
+<div class="cards"><div><b>Consecința 1</b>Un <strong>trapez</strong> cu vârfurile pe un cerc este <strong>isoscel</strong> (teorema 3, apoi teorema 1).</div><div><b>Consecința 2</b>Un <strong>paralelogram</strong> cu vârfurile pe un cerc este <strong>dreptunghi</strong>; deci un <strong>romb</strong> cu vârfurile pe un cerc este <strong>pătrat</strong>.</div></div>
+
+<div class="mini" data-at="paralele"></div>
+
+
+<h2 id="probleme">Probleme ca la test</h2>
+<div class="box"><h3>Exemplu rezolvat: ecuație cu distanțe</h3><p>Coardele BC și FG ale unui cerc de centru O sunt congruente. OA ⊥ BC (A ∈ BC), OH ⊥ FG (H ∈ FG), OA = 3x + 2 cm și OH = x + 10 cm. Află OA.</p>
+<p><strong>Rezolvare.</strong> Coarde congruente ⇒ egal depărtate de centru (teorema 4): 3x + 2 = x + 10, deci 2x = 8, <strong>x = 4</strong>. OA = 3 · 4 + 2 = <strong>14 cm</strong>.</p></div>
+
+<div class="box"><h3>Exemplu rezolvat: distanța de la centru la o coardă</h3><p>Punctele A, B, C sunt pe cercul de centru O și rază 12 cm, cu AB = AC și ∢BAC = 60°. Află distanța de la O la dreapta AB.</p>
+<p><strong>Rezolvare.</strong> Fie OM ⊥ AB și OP ⊥ AC. Coardele AB și AC sunt egale, deci OM = OP (teorema 4). Triunghiurile dreptunghice AOM și AOP sunt congruente (ipotenuza AO comună, catetele OM = OP), deci AO este bisectoarea unghiului A: ∢OAM = 30°. În triunghiul dreptunghic AOM, cateta opusă unghiului de 30° este jumătate din ipotenuză: <strong>OM = 12 : 2 = 6 cm</strong>.</p></div>
+
+<div class="box"><h3>Exemplu rezolvat: arce pe un cerc</h3><p>Punctele A, B, C, D sunt pe un cerc, în această ordine, cu ◠AB = 50°, arcul ◠ABC (care trece prin B) = 130° și ◠CD = 110°. Află ◠BC și ◠DA.</p>
+<p><strong>Rezolvare.</strong> ◠BC = 130° − 50° = <strong>80°</strong>. ◠DA = 360° − 130° − 110° = <strong>120°</strong>.</p></div>
+
+<div class="box ro" id="romania"><h3>Soarele de andezit de la Sarmizegetusa Regia</h3><p>În zona sacră a cetății dacice <strong>Sarmizegetusa Regia</strong> (Munții Orăștiei, jud. Hunedoara) se află un altar circular numit „Soarele de andezit”, cu diametrul de aproximativ <strong>7 m</strong> (6,98 m). Suprafața lui este formată din <strong>10 lespezi</strong> de andezit așezate în jurul unui disc central. Dacă lespezile ar fi egale, fiecare ar corespunde unui unghi la centru de 360° : 10 = <strong>36°</strong>, deci unor <strong>arce congruente</strong> și, după teorema 1, unor <strong>coarde congruente</strong>. Lângă el se află marele sanctuar rotund, cu diametrul de 29,4 m, cea mai mare construcție circulară cunoscută din Dacia.</p></div>
+
+<div class="mini" data-at="probleme"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Cercul</strong> C(O, r): punctele aflate la distanța r de O. <strong>Interior</strong>: OM &lt; r; <strong>exterior</strong>: OM &gt; r; <strong>disc</strong> = cerc + interior.</li>
+<li><strong>Coardă</strong>: unește două puncte ale cercului; <strong>diametrul</strong> trece prin centru, are 2r și este cea mai lungă coardă.</li>
+<li><strong>Arcul mic AB</strong> = ∢AOB (unghiul la centru); <strong>arcul mare</strong> = 360° − ∢AOB; <strong>semicercul</strong> = 180°.</li>
+<li><strong>T1</strong>: coarde congruente ⇔ arce congruente. <strong>T4</strong>: coarde congruente ⇔ egal depărtate de centru.</li>
+<li><strong>T2</strong>: diametrul perpendicular pe o coardă o taie în două și taie în două și arcele ei.</li>
+<li><strong>T3</strong>: între două coarde paralele, arcele (și coardele) sunt congruente. Trapez pe cerc ⇒ isoscel; paralelogram pe cerc ⇒ dreptunghi; romb pe cerc ⇒ pătrat.</li>
+</ol>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Cercul și discul sunt același lucru.”</s> <strong>Cercul este doar conturul; <strong>discul</strong> este cercul împreună cu interiorul.</strong></li>
+<li><s>„Arcul AB măsoară 6 cm.”</s> <strong>Măsura arcului se dă în <strong>grade</strong> (cât unghiul la centru); lungimea lui în cm se calculează separat (lecția 5).</strong></li>
+<li><s>„Arcul mare AB are tot ∢AOB.”</s> <strong>Arcul mare are <strong>360° − ∢AOB</strong>.</strong></li>
+<li><s>„Orice coardă trece prin centru.”</s> <strong>Doar <strong>diametrul</strong> trece prin centru.</strong></li>
+<li><s>„Coardele egale sunt paralele.”</s> <strong>Coardele egale sunt <strong>egal depărtate de centru</strong>, dar pot avea orice direcție.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u5.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 5).</p>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 5, Lecția 1 „Cercul. Coarde și arce în cerc. Proprietăți”.</li>
+<li><a href="https://dacit.utcluj.ro/upload/rezultate/spread_html/files/basic-html/page199.html">Catalogul DACIT, Universitatea Tehnică din Cluj-Napoca, p. 199</a>: marele sanctuar rotund (29,4 m) și altarul circular (6,98 m, 10 lespezi de andezit și un disc central).</li>
+<li><a href="https://en.wikipedia.org/wiki/Sarmizegetusa_Regia">Sarmizegetusa Regia</a> (Wikipedia): sanctuarele cetății dacice.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>cerc</dt><dd>mulțimea punctelor aflate la aceeași distanță r de un punct O</dd>
+<dt>disc</dt><dd>cercul împreună cu interiorul lui</dd>
+<dt>coardă</dt><dd>segment cu capetele pe cerc</dd>
+<dt>diametru</dt><dd>coardă care trece prin centru; are lungimea 2r</dd>
+<dt>unghi la centru</dt><dd>unghi cu vârful în centrul cercului</dd>
+<dt>arc de cerc</dt><dd>porțiunea de cerc dintre două puncte ale lui, de aceeași parte a coardei</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="patrulaterul.html">Unitatea anterioară: Recapitulare Patrulaterul</a> · <a href="unghi-inscris.html">Lecția următoare: Unghi înscris în cerc</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+</body>
+</html>

@@ -12076,6 +12076,375 @@ window.BANK = {
    }
   ]
  },
+ "cercul": {
+  "title": "Recapitulare: Cercul",
+  "subject": "Matematică",
+  "url": "matematica-7/cercul.html",
+  "q": [
+   {
+    "id": "m5z-m1",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "Un cerc are raza de 6,4 cm. Câți milimetri are diametrul?",
+    "a": 128,
+    "e": "Diametrul = 2 · 6,4 = 12,8 cm = 128 mm."
+   },
+   {
+    "id": "m5z-m2",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "În trapezul ABCD, înscris într-un cerc, AB ∥ CD și BC = 13 cm. Atunci AD este:",
+    "o": [
+     "26 cm",
+     "13 cm",
+     "6,5 cm",
+     "nu se poate ști"
+    ],
+    "a": 1,
+    "e": "Un trapez cu vârfurile pe cerc este isoscel: AD = BC = 13 cm."
+   },
+   {
+    "id": "m5z-m3",
+    "at": "unghiuri",
+    "sec": "unghiuri",
+    "t": "num",
+    "q": "Într-un cerc, unghiul înscris ABC are 40°. Câte grade are ∢AOC?",
+    "a": 80,
+    "e": "Unghiul la centru este dublul unghiului înscris care vede același arc."
+   },
+   {
+    "id": "m5z-m4",
+    "at": "unghiuri",
+    "sec": "unghiuri",
+    "t": "num",
+    "q": "A, B, C sunt pe cerc, în această ordine, ◠AB = 150° și ∢BAC = 50°. Câte grade are arcul mic AC?",
+    "a": 110,
+    "e": "◠BC = 2 · 50° = 100°; ◠AC = 360° − 150° − 100° = 110°."
+   },
+   {
+    "id": "m5z-m5",
+    "at": "formule",
+    "sec": "formule",
+    "t": "num",
+    "q": "Diametrul cercului cu aria 81π cm² are câți centimetri?",
+    "a": 18,
+    "e": "R² = 81 ⇒ R = 9 cm ⇒ d = 18 cm."
+   },
+   {
+    "id": "m5z-m6",
+    "at": "formule",
+    "sec": "formule",
+    "t": "num",
+    "q": "Lungimea arcului de 60° într-un cerc de rază 3 cm este kπ cm. Cât este k?",
+    "a": 1,
+    "e": "π · 3 · 60 : 180 = π cm."
+   },
+   {
+    "id": "m5z-m7",
+    "at": "testul",
+    "sec": "testul",
+    "t": "num",
+    "q": "Tangentele AB și AC din A la un cerc formează un unghi de 60°. Câte grade are ∢BOC?",
+    "a": 120,
+    "e": "180° − 60° = 120°."
+   },
+   {
+    "id": "m5z-1",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "Pătratul ABCD este înscris într-un cerc, iar T este mijlocul arcului mic CD. Câte grade are ∢ATB?",
+    "a": 45,
+    "e": "◠AB = 90°, iar T e pe arcul mare AB: ∢ATB = 90° : 2 = 45°."
+   },
+   {
+    "id": "m5z-2",
+    "at": "final",
+    "sec": "formule",
+    "t": "num",
+    "q": "Un hexagon regulat este înscris într-un cerc de rază 6 cm. Câți centimetri are perimetrul?",
+    "a": 36,
+    "e": "Latura = raza: 6 · 6 = 36 cm."
+   },
+   {
+    "id": "m5z-3",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "Un unghi al unui poligon regulat are 144°. Câte laturi are poligonul?",
+    "a": 10,
+    "e": "Unghiul exterior 36°, n = 360 : 36 = 10."
+   },
+   {
+    "id": "m5z-4",
+    "at": "final",
+    "sec": "unghiuri",
+    "t": "num",
+    "q": "A, B, C, D sunt pe un cerc, în această ordine. Dacă ∢DCB = 110°, câte grade are arcul BAD?",
+    "a": 220,
+    "e": "∢DCB este înscris și subîntinde arcul BAD: 2 · 110° = 220°."
+   },
+   {
+    "id": "m5z-5",
+    "at": "final",
+    "sec": "unghiuri",
+    "t": "num",
+    "q": "A, B, C, D sunt pe cerc, în această ordine, iar arcul ABC are 130°. Câte grade are ∢ADC?",
+    "a": 65,
+    "e": "∢ADC subîntinde arcul ABC: 130° : 2 = 65°."
+   },
+   {
+    "id": "m5z-6",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Lungimea unui cerc este mai mică decât lungimea unui diametru al său.",
+    "a": false,
+    "e": "L = π · d ≈ 3,14 · d, deci cercul este de peste trei ori mai lung decât diametrul."
+   },
+   {
+    "id": "m5z-7",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Dacă triunghiul echilateral ABC este înscris într-un cerc, atunci arcul mic AC are 120°.",
+    "a": true,
+    "e": "Cele trei arce sunt egale: 360° : 3 = 120°."
+   },
+   {
+    "id": "m5z-8",
+    "at": "final",
+    "sec": "formule",
+    "t": "match",
+    "q": "Raza cercului este 5 cm. Potrivește mărimea cu valoarea ei.",
+    "pairs": [
+     [
+      "lungimea cercului",
+      "10π cm"
+     ],
+     [
+      "aria discului",
+      "25π cm²"
+     ],
+     [
+      "lungimea semicercului",
+      "5π cm"
+     ],
+     [
+      "aria sectorului de 72°",
+      "5π cm²"
+     ]
+    ],
+    "e": "2π · 5 = 10π; π · 25 = 25π; π · 5 = 5π; 25π · 72 : 360 = 5π."
+   }
+  ]
+ },
+ "coarde-arce": {
+  "title": "Cercul. Coarde și arce în cerc. Proprietăți",
+  "subject": "Matematică",
+  "url": "matematica-7/coarde-arce.html",
+  "q": [
+   {
+    "id": "m5a-m1",
+    "at": "cercul",
+    "sec": "cercul",
+    "t": "mcq",
+    "q": "Cercul C(O, 6 cm) și punctul M, cu OM = 4 cm. Punctul M se află:",
+    "o": [
+     "pe cerc",
+     "în interiorul cercului",
+     "în exteriorul cercului",
+     "nu se poate ști"
+    ],
+    "a": 1,
+    "e": "OM = 4 cm < 6 cm = raza, deci M este în interior."
+   },
+   {
+    "id": "m5a-m2",
+    "at": "cercul",
+    "sec": "cercul",
+    "t": "tf",
+    "q": "Discul D(O, r) conține și punctele cercului C(O, r).",
+    "a": true,
+    "e": "Discul este cercul reunit cu interiorul său: OM ≤ r."
+   },
+   {
+    "id": "m5a-m3",
+    "at": "coarde",
+    "sec": "coarde",
+    "t": "num",
+    "q": "Un cerc are raza de 7 cm. Câți centimetri are cea mai lungă coardă a lui?",
+    "a": 14,
+    "e": "Cea mai lungă coardă este diametrul: 2 · 7 = 14 cm."
+   },
+   {
+    "id": "m5a-m4",
+    "at": "arce",
+    "sec": "arce",
+    "t": "num",
+    "q": "Unghiul la centru AOB are 75°. Câte grade are arcul mare AB?",
+    "a": 285,
+    "e": "360° − 75° = 285°."
+   },
+   {
+    "id": "m5a-m5",
+    "at": "arce",
+    "sec": "arce",
+    "t": "num",
+    "q": "Câte grade are un semicerc?",
+    "a": 180,
+    "e": "Semicercul este jumătate din cerc: 360° : 2 = 180°."
+   },
+   {
+    "id": "m5a-m6",
+    "at": "teoreme",
+    "sec": "teoreme",
+    "t": "num",
+    "q": "În cercul C(O, r), ◠AB ≡ ◠CD și AB = 8 cm. Câți centimetri are CD?",
+    "a": 8,
+    "e": "Arce congruente ⇒ coarde congruente (teorema 1)."
+   },
+   {
+    "id": "m5a-m7",
+    "at": "diametrul",
+    "sec": "diametrul",
+    "t": "num",
+    "q": "Diametrul perpendicular pe coarda AB o intersectează în P. Dacă AB = 20 cm, câți centimetri are PB?",
+    "a": 10,
+    "e": "Diametrul perpendicular trece prin mijlocul coardei: PB = 20 : 2 = 10 cm."
+   },
+   {
+    "id": "m5a-m8",
+    "at": "paralele",
+    "sec": "paralele",
+    "t": "num",
+    "q": "Două coarde ale unui cerc sunt egal depărtate de centru. Una are 22 cm. Câți centimetri are cealaltă?",
+    "a": 22,
+    "e": "Coarde egal depărtate de centru ⇒ coarde congruente (teorema 4)."
+   },
+   {
+    "id": "m5a-m9",
+    "at": "paralele",
+    "sec": "paralele",
+    "t": "mcq",
+    "q": "Un paralelogram are toate vârfurile pe un cerc. Atunci el este sigur:",
+    "o": [
+     "romb",
+     "dreptunghi",
+     "pătrat",
+     "trapez"
+    ],
+    "a": 1,
+    "e": "Arcele dintre laturile paralele sunt congruente, de unde diagonalele sunt diametre, deci egale: paralelogramul este dreptunghi."
+   },
+   {
+    "id": "m5a-m10",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Coardele congruente BC și FG au distanțele până la centru OA = 2x + 5 cm și OH = x + 9 cm. Câți centimetri are OA?",
+    "a": 13,
+    "e": "Teorema 4: 2x + 5 = x + 9 ⇒ x = 4; OA = 13 cm."
+   },
+   {
+    "id": "m5a-1",
+    "at": "final",
+    "sec": "arce",
+    "t": "num",
+    "q": "Punctele A, B, C sunt pe un cerc, astfel încât ◠AB ≡ ◠BC ≡ ◠CA. Câte grade are ∢AOB?",
+    "a": 120,
+    "e": "Cele trei arce egale împart cercul: 360° : 3 = 120°, iar ∢AOB = ◠AB."
+   },
+   {
+    "id": "m5a-2",
+    "at": "final",
+    "sec": "coarde",
+    "t": "tf",
+    "q": "Într-un cerc de rază r, orice coardă are lungimea cel mult 2r.",
+    "a": true,
+    "e": "Diametrul (2r) este cea mai lungă coardă."
+   },
+   {
+    "id": "m5a-3",
+    "at": "final",
+    "sec": "arce",
+    "t": "num",
+    "q": "Punctele A, B, C, D sunt pe un cerc, în această ordine, cu ◠AB = 60°, ◠AC (care conține B) = 80° și ◠DC = 120°. Câte grade are ◠AD (care nu conține B și C)?",
+    "a": 160,
+    "e": "◠AD = 360° − 80° − 120° = 160°."
+   },
+   {
+    "id": "m5a-4",
+    "at": "final",
+    "sec": "diametrul",
+    "t": "num",
+    "q": "Pe un cerc, ◠AB = 120°, iar distanța de la centrul O la coarda AB este 4 cm. Câți centimetri are raza?",
+    "a": 8,
+    "e": "Ca în exemplul rezolvat: triunghiul OAP este echilateral, iar M (piciorul perpendicularei) este mijlocul lui OP, deci r = 2 · 4 = 8 cm."
+   },
+   {
+    "id": "m5a-5",
+    "at": "final",
+    "sec": "paralele",
+    "t": "tf",
+    "q": "Un trapez cu toate vârfurile pe un cerc este isoscel.",
+    "a": true,
+    "e": "Arcele dintre bazele paralele sunt congruente (teorema 3), deci și laturile neparalele (teorema 1)."
+   },
+   {
+    "id": "m5a-6",
+    "at": "final",
+    "sec": "paralele",
+    "t": "mcq",
+    "q": "Coardele AB și CD sunt egal depărtate de centru. Atunci:",
+    "o": [
+     "AB ∥ CD",
+     "AB ⊥ CD",
+     "AB ≡ CD",
+     "AB și CD sunt diametre"
+    ],
+    "a": 2,
+    "e": "Teorema 4: coarde egal depărtate de centru ⇔ coarde congruente."
+   },
+   {
+    "id": "m5a-7",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Punctele A, B, C sunt pe cercul de centru O și rază 10 cm, cu AB = AC și ∢BAC = 60°. Câți centimetri are distanța de la O la dreapta AB?",
+    "a": 5,
+    "e": "AO este bisectoare, ∢OAM = 30°, iar OM = AO : 2 = 5 cm."
+   },
+   {
+    "id": "m5a-8",
+    "at": "final",
+    "sec": "arce",
+    "t": "match",
+    "q": "Potrivește noțiunea cu măsura (unghiul la centru ∢AOB = 70°).",
+    "pairs": [
+     [
+      "arcul mic AB",
+      "70°"
+     ],
+     [
+      "arcul mare AB",
+      "290°"
+     ],
+     [
+      "un semicerc",
+      "180°"
+     ],
+     [
+      "cercul întreg",
+      "360°"
+     ]
+    ],
+    "e": "Arcul mic = unghiul la centru; arcul mare = 360° minus el; semicercul = 180°; cercul = 360°."
+   }
+  ]
+ },
  "dreptunghiul": {
   "title": "Dreptunghiul. Proprietăți",
   "subject": "Matematică",
@@ -12400,6 +12769,192 @@ window.BANK = {
      ]
     ],
     "e": "AG = 2/3 · 18 = 12, GD = 18 : 3 = 6; linia mijlocie = 18 : 2 = 9; perimetrul se înjumătățește: 15."
+   }
+  ]
+ },
+ "lungimea-aria": {
+  "title": "Lungimea cercului și aria discului",
+  "subject": "Matematică",
+  "url": "matematica-7/lungimea-aria.html",
+  "q": [
+   {
+    "id": "m5e-m1",
+    "at": "pi",
+    "sec": "pi",
+    "t": "tf",
+    "q": "Raportul dintre lungimea unui cerc și diametrul său depinde de mărimea cercului.",
+    "a": false,
+    "e": "Este același pentru toate cercurile: π."
+   },
+   {
+    "id": "m5e-m2",
+    "at": "pi",
+    "sec": "pi",
+    "t": "mcq",
+    "q": "Numărul π este:",
+    "o": [
+     "natural",
+     "rațional, egal cu 3,14",
+     "irațional",
+     "egal cu 22/7"
+    ],
+    "a": 2,
+    "e": "π este irațional; 3,14 și 22/7 sunt doar aproximări."
+   },
+   {
+    "id": "m5e-m3",
+    "at": "lungimea",
+    "sec": "lungimea",
+    "t": "num",
+    "q": "Lungimea unui cerc cu raza de 12 cm este kπ cm. Cât este k?",
+    "a": 24,
+    "e": "L = 2π · 12 = 24π cm."
+   },
+   {
+    "id": "m5e-m4",
+    "at": "lungimea",
+    "sec": "lungimea",
+    "t": "num",
+    "q": "Un cerc are lungimea 72π cm. Câți centimetri are raza?",
+    "a": 36,
+    "e": "2πR = 72π ⇒ R = 36 cm."
+   },
+   {
+    "id": "m5e-m5",
+    "at": "aria",
+    "sec": "aria",
+    "t": "num",
+    "q": "Aria unui disc este 196π cm². Câți centimetri are diametrul?",
+    "a": 28,
+    "e": "R² = 196 ⇒ R = 14 cm ⇒ d = 28 cm."
+   },
+   {
+    "id": "m5e-m6",
+    "at": "aria",
+    "sec": "aria",
+    "t": "num",
+    "q": "Aria sectorului de 90° dintr-un cerc de rază 6 cm este kπ cm². Cât este k?",
+    "a": 9,
+    "e": "π · 36 · 90 : 360 = 9π cm²."
+   },
+   {
+    "id": "m5e-m7",
+    "at": "hasurate",
+    "sec": "hasurate",
+    "t": "num",
+    "q": "Două cercuri concentrice au razele de 5 cm și 3 cm. Aria dintre ele este kπ cm². Cât este k?",
+    "a": 16,
+    "e": "25π − 9π = 16π cm²."
+   },
+   {
+    "id": "m5e-m8",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "O roată cu diametrul de 50 cm face 1000 de rotații complete. Distanța parcursă este:",
+    "o": [
+     "50 000 cm",
+     "50 000π cm",
+     "25 000π cm",
+     "100 000π cm"
+    ],
+    "a": 1,
+    "e": "La o rotație: π · 50 cm; la 1000: 50 000π cm (cam 1,57 km)."
+   },
+   {
+    "id": "m5e-1",
+    "at": "final",
+    "sec": "lungimea",
+    "t": "num",
+    "q": "Lungimea arcului de 120° dintr-un cerc de rază 9 cm este kπ cm. Cât este k?",
+    "a": 6,
+    "e": "π · 9 · 120 : 180 = 6π cm."
+   },
+   {
+    "id": "m5e-2",
+    "at": "final",
+    "sec": "aria",
+    "t": "num",
+    "q": "Lungimea unui cerc de rază 2R este 12π cm. Aria discului de rază 3R este kπ cm². Cât este k?",
+    "a": 81,
+    "e": "2π · 2R = 12π ⇒ R = 3 cm; 3R = 9 cm; aria = 81π cm²."
+   },
+   {
+    "id": "m5e-3",
+    "at": "final",
+    "sec": "lungimea",
+    "t": "num",
+    "q": "Un arc dintr-un cerc de rază 10 cm are lungimea 5π cm. Câte grade măsoară arcul?",
+    "a": 90,
+    "e": "π · 10 · x : 180 = 5π ⇒ x = 90°."
+   },
+   {
+    "id": "m5e-4",
+    "at": "final",
+    "sec": "aria",
+    "t": "mcq",
+    "q": "Aria discului cu raza de 3 cm este mai mică decât:",
+    "o": [
+     "26 cm²",
+     "27 cm²",
+     "28 cm²",
+     "29 cm²"
+    ],
+    "a": 3,
+    "e": "9π ≈ 28,3 cm², care e mai mic decât 29 cm², dar nu și decât 28 cm²."
+   },
+   {
+    "id": "m5e-5",
+    "at": "final",
+    "sec": "lungimea",
+    "t": "num",
+    "q": "Coarda AB are 4 cm într-un cerc de rază 4 cm. Lungimea arcului mare AB este kπ/3 cm. Cât este k?",
+    "a": 20,
+    "e": "△AOB e echilateral ⇒ arcul mic 60°, arcul mare 300°: π · 4 · 300 : 180 = 20π/3 cm."
+   },
+   {
+    "id": "m5e-6",
+    "at": "final",
+    "sec": "hasurate",
+    "t": "num",
+    "q": "Un teren pătrat ABCD are latura de 30 m. Pe sectorul de centru A și rază AB se plantează flori, iar în rest gazon. Aria cu gazon este k(4 − π) m². Cât este k?",
+    "a": 225,
+    "e": "Aria pătratului 900; sectorul de 90°: π · 900 : 4 = 225π. Gazon: 900 − 225π = 225(4 − π) m²."
+   },
+   {
+    "id": "m5e-7",
+    "at": "final",
+    "sec": "aria",
+    "t": "tf",
+    "q": "Dacă raza unui disc se dublează, aria lui se dublează.",
+    "a": false,
+    "e": "Aria se face de 4 ori mai mare: π(2R)² = 4πR²."
+   },
+   {
+    "id": "m5e-8",
+    "at": "final",
+    "sec": "aria",
+    "t": "match",
+    "q": "Potrivește mărimea cu formula (cerc de rază R, arc/sector de x°).",
+    "pairs": [
+     [
+      "lungimea cercului",
+      "2πR"
+     ],
+     [
+      "aria discului",
+      "πR²"
+     ],
+     [
+      "lungimea arcului",
+      "πR · x : 180"
+     ],
+     [
+      "aria sectorului",
+      "πR² · x : 360"
+     ]
+    ],
+    "e": "Formulele lecției."
    }
   ]
  },
@@ -13287,6 +13842,177 @@ window.BANK = {
    }
   ]
  },
+ "poligoane-regulate": {
+  "title": "Poligoane regulate înscrise într-un cerc",
+  "subject": "Matematică",
+  "url": "matematica-7/poligoane-regulate.html",
+  "q": [
+   {
+    "id": "m5d-m1",
+    "at": "definitie",
+    "sec": "definitie",
+    "t": "tf",
+    "q": "Rombul care nu este pătrat este un poligon regulat.",
+    "a": false,
+    "e": "Are laturile egale, dar unghiurile nu sunt toate egale."
+   },
+   {
+    "id": "m5d-m2",
+    "at": "definitie",
+    "sec": "definitie",
+    "t": "mcq",
+    "q": "Care poligon înscris într-un cerc NU este sigur regulat?",
+    "o": [
+     "un pentagon cu toate laturile egale",
+     "un patrulater cu toate unghiurile egale",
+     "un triunghi cu toate laturile egale",
+     "un hexagon cu toate laturile egale"
+    ],
+    "a": 1,
+    "e": "Un patrulater înscris cu unghiurile egale poate fi un dreptunghi oarecare, care nu e regulat."
+   },
+   {
+    "id": "m5d-m3",
+    "at": "unghiuri",
+    "sec": "unghiuri",
+    "t": "num",
+    "q": "Câte grade are un unghi al unui poligon regulat cu 18 laturi?",
+    "a": 160,
+    "e": "(18 − 2) · 180° : 18 = 16 · 10° = 160°."
+   },
+   {
+    "id": "m5d-m4",
+    "at": "unghiuri",
+    "sec": "unghiuri",
+    "t": "num",
+    "q": "Un unghi al unui poligon regulat are 144°. Câte laturi are poligonul?",
+    "a": 10,
+    "e": "Unghiul exterior: 36°; n = 360 : 36 = 10."
+   },
+   {
+    "id": "m5d-m5",
+    "at": "unghiuri",
+    "sec": "unghiuri",
+    "t": "num",
+    "q": "Câte grade are arcul dintre două vârfuri consecutive ale unui poligon regulat cu 12 laturi?",
+    "a": 30,
+    "e": "360° : 12 = 30°."
+   },
+   {
+    "id": "m5d-m6",
+    "at": "constructii",
+    "sec": "constructii",
+    "t": "mcq",
+    "q": "Ca să construiești un hexagon regulat înscris, deschiderea compasului trebuie să fie egală cu:",
+    "o": [
+     "diametrul",
+     "raza",
+     "jumătate din rază",
+     "latura pătratului înscris"
+    ],
+    "a": 1,
+    "e": "Latura hexagonului regulat este egală cu raza."
+   },
+   {
+    "id": "m5d-m7",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Un hexagon regulat este înscris într-un cerc de rază 6 cm. Câți centimetri are perimetrul?",
+    "a": 36,
+    "e": "Latura = raza = 6 cm; P = 36 cm."
+   },
+   {
+    "id": "m5d-1",
+    "at": "final",
+    "sec": "unghiuri",
+    "t": "num",
+    "q": "Câte grade are un unghi al unui pentagon regulat?",
+    "a": 108,
+    "e": "(5 − 2) · 180° : 5 = 108°."
+   },
+   {
+    "id": "m5d-2",
+    "at": "final",
+    "sec": "unghiuri",
+    "t": "num",
+    "q": "Unghiul exterior al unui poligon regulat are 20°. Câte laturi are poligonul?",
+    "a": 18,
+    "e": "360 : 20 = 18."
+   },
+   {
+    "id": "m5d-3",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Un pătrat este înscris într-un cerc de rază 12 cm. Câți cm² are aria pătratului?",
+    "a": 288,
+    "e": "Diagonala = diametrul = 24 cm; aria = 24² : 2 = 288 cm²."
+   },
+   {
+    "id": "m5d-4",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Triunghiul echilateral ABC este înscris într-un cerc. Câte grade are arcul ABC (care trece prin B)?",
+    "a": 240,
+    "e": "Fiecare arc are 120°; arcul ABC = ◠AB + ◠BC = 240°."
+   },
+   {
+    "id": "m5d-5",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "ABCDEF este hexagon regulat. Câte grade are ∢ACF?",
+    "a": 30,
+    "e": "∢ACF este înscris și vede arcul AF de 60°: 30°."
+   },
+   {
+    "id": "m5d-6",
+    "at": "final",
+    "sec": "constructii",
+    "t": "tf",
+    "q": "Dacă unești din două în două vârfurile unui hexagon regulat, obții un triunghi echilateral.",
+    "a": true,
+    "e": "ACE are toate arcele de 120°, deci toate laturile egale."
+   },
+   {
+    "id": "m5d-7",
+    "at": "final",
+    "sec": "unghiuri",
+    "t": "tf",
+    "q": "Unghiul unui poligon regulat cu n laturi este 360° : n.",
+    "a": false,
+    "e": "360° : n este unghiul la centru; unghiul poligonului este (n − 2) · 180° : n."
+   },
+   {
+    "id": "m5d-8",
+    "at": "final",
+    "sec": "unghiuri",
+    "t": "match",
+    "q": "Potrivește poligonul regulat cu măsura unui unghi al lui.",
+    "pairs": [
+     [
+      "cu 20 de laturi",
+      "162°"
+     ],
+     [
+      "cu 30 de laturi",
+      "168°"
+     ],
+     [
+      "cu 90 de laturi",
+      "176°"
+     ],
+     [
+      "hexagon",
+      "120°"
+     ]
+    ],
+    "e": "(n − 2) · 180° : n, sau 180° − 360° : n: 180 − 18 = 162; 180 − 12 = 168; 180 − 4 = 176; 180 − 60 = 120."
+   }
+  ]
+ },
  "rombul": {
   "title": "Rombul. Proprietăți",
   "subject": "Matematică",
@@ -13449,6 +14175,182 @@ window.BANK = {
    }
   ]
  },
+ "tangente": {
+  "title": "Tangente la cerc",
+  "subject": "Matematică",
+  "url": "matematica-7/tangente.html",
+  "q": [
+   {
+    "id": "m5c-m1",
+    "at": "pozitii",
+    "sec": "pozitii",
+    "t": "mcq",
+    "q": "Un cerc are raza de 5 cm, iar distanța de la centru la dreapta d este 3 cm. Dreapta d este:",
+    "o": [
+     "exterioară cercului",
+     "secantă",
+     "tangentă",
+     "nu se poate ști"
+    ],
+    "a": 1,
+    "e": "3 cm < 5 cm: dreapta taie cercul în două puncte."
+   },
+   {
+    "id": "m5c-m2",
+    "at": "pozitii",
+    "sec": "pozitii",
+    "t": "tf",
+    "q": "O dreaptă tangentă la cerc are un singur punct comun cu cercul.",
+    "a": true,
+    "e": "Acesta este punctul de tangență."
+   },
+   {
+    "id": "m5c-m3",
+    "at": "tangenta",
+    "sec": "tangenta",
+    "t": "num",
+    "q": "BA este tangentă în A la cercul de centru O. Câte grade are ∢BAO?",
+    "a": 90,
+    "e": "Tangenta este perpendiculară pe raza OA."
+   },
+   {
+    "id": "m5c-m4",
+    "at": "exterior",
+    "sec": "exterior",
+    "t": "num",
+    "q": "AB și AC sunt tangente din A la un cerc, iar AB = 9 cm. Câți centimetri are AC?",
+    "a": 9,
+    "e": "Segmentele tangente dintr-un punct exterior sunt congruente."
+   },
+   {
+    "id": "m5c-m5",
+    "at": "exterior",
+    "sec": "exterior",
+    "t": "num",
+    "q": "Tangentele AB și AC din punctul A sunt perpendiculare. Câte grade are ∢BOC?",
+    "a": 90,
+    "e": "∢BAC + ∢BOC = 180°, deci ∢BOC = 90°."
+   },
+   {
+    "id": "m5c-m6",
+    "at": "constructie",
+    "sec": "constructie",
+    "t": "mcq",
+    "q": "Ca să construiești tangentele din M la cercul C(O, r), desenezi întâi cercul:",
+    "o": [
+     "de centru M și rază r",
+     "de diametru OM",
+     "de centru O și rază OM",
+     "de rază 2r"
+    ],
+    "a": 1,
+    "e": "Pe cercul de diametru OM, unghiul OTM este drept (înscris în semicerc)."
+   },
+   {
+    "id": "m5c-m7",
+    "at": "unghi",
+    "sec": "unghi",
+    "t": "num",
+    "q": "AB este tangentă în A, iar coarda AC delimitează în interiorul unghiului BAC un arc de 100°. Câte grade are ∢BAC?",
+    "a": 50,
+    "e": "Jumătate din arcul cuprins: 50°."
+   },
+   {
+    "id": "m5c-m8",
+    "at": "unghi",
+    "sec": "unghi",
+    "t": "num",
+    "q": "Laturile patrulaterului ABCD sunt tangente la un cerc. AB = 10 cm, BC = 7 cm, CD = 8 cm. Câți centimetri are AD?",
+    "a": 11,
+    "e": "Pitot: AB + CD = AD + BC ⇒ 18 = AD + 7 ⇒ AD = 11 cm."
+   },
+   {
+    "id": "m5c-1",
+    "at": "final",
+    "sec": "exterior",
+    "t": "num",
+    "q": "Tangentele din A la un cerc de rază 8 cm formează un unghi de 60°. Câți centimetri are AO?",
+    "a": 16,
+    "e": "∢OAB = 30°, iar raza e cateta opusă: AO = 2 · 8 = 16 cm."
+   },
+   {
+    "id": "m5c-2",
+    "at": "final",
+    "sec": "tangenta",
+    "t": "num",
+    "q": "A este pe cercul C(O, 10 cm), MA este tangentă, iar ∢AMO = 45°. Câți centimetri are MA?",
+    "a": 10,
+    "e": "Triunghiul OAM e dreptunghic în A, cu un unghi de 45°: e isoscel, MA = OA = 10 cm."
+   },
+   {
+    "id": "m5c-3",
+    "at": "final",
+    "sec": "tangenta",
+    "t": "num",
+    "q": "A este pe cercul C(O, 10 cm), MA este tangentă, iar ∢AMO = 30°. Câți centimetri are OM?",
+    "a": 20,
+    "e": "OA e cateta opusă unghiului de 30°: OM = 2 · 10 = 20 cm."
+   },
+   {
+    "id": "m5c-4",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Laturile triunghiului ABC sunt tangente la un cerc în D (pe AB), E (pe BC), F (pe CA). AD = 8 cm, BE = 6 cm, CF = 4 cm. Câți centimetri are perimetrul?",
+    "a": 36,
+    "e": "AB = 14, BC = 10, CA = 12: perimetrul 36 cm."
+   },
+   {
+    "id": "m5c-5",
+    "at": "final",
+    "sec": "exterior",
+    "t": "tf",
+    "q": "Dintr-un punct exterior unui cerc se pot duce exact două tangente la cerc.",
+    "a": true,
+    "e": "Teorema 2."
+   },
+   {
+    "id": "m5c-6",
+    "at": "final",
+    "sec": "exterior",
+    "t": "tf",
+    "q": "Dacă MT₁ și MT₂ sunt tangente la cerc, atunci MO este bisectoarea unghiului T₁MT₂.",
+    "a": true,
+    "e": "Din congruența triunghiurilor OT₁M și OT₂M."
+   },
+   {
+    "id": "m5c-7",
+    "at": "final",
+    "sec": "unghi",
+    "t": "num",
+    "q": "Punctele A, B, C sunt pe cerc, ◠ACB (arcul care trece prin C) = 144°, iar AT și BT sunt tangente. Câte grade are ∢ATB?",
+    "a": 36,
+    "e": "◠ACB = 144° este arcul mic AB, deci ∢AOB = 144°. În patrulaterul OATB, unghiurile din A și B sunt drepte: ∢ATB = 180° − 144° = 36°."
+   },
+   {
+    "id": "m5c-8",
+    "at": "final",
+    "sec": "pozitii",
+    "t": "match",
+    "q": "Raza cercului este 6 cm. Potrivește distanța de la centru la dreaptă cu poziția dreptei.",
+    "pairs": [
+     [
+      "4 cm",
+      "secantă"
+     ],
+     [
+      "6 cm",
+      "tangentă"
+     ],
+     [
+      "9 cm",
+      "exterioară"
+     ]
+    ],
+    "e": "Mai mică decât raza: secantă; egală: tangentă; mai mare: exterioară."
+   }
+  ]
+ },
  "trapezul": {
   "title": "Trapezul: clasificare, proprietăți. Linia mijlocie în trapez",
   "subject": "Matematică",
@@ -13602,6 +14504,189 @@ window.BANK = {
      ]
     ],
     "e": "(14 + 6) : 2 = 10; (14 − 6) : 2 = 4; 14 + 6 = 20; perimetrul: 14 + 6 + 5 + 5 = 30 cm."
+   }
+  ]
+ },
+ "unghi-inscris": {
+  "title": "Unghi înscris în cerc",
+  "subject": "Matematică",
+  "url": "matematica-7/unghi-inscris.html",
+  "q": [
+   {
+    "id": "m5b-m1",
+    "at": "definitie",
+    "sec": "definitie",
+    "t": "tf",
+    "q": "Unghiul AOB, cu O centrul cercului, este un unghi înscris în cerc.",
+    "a": false,
+    "e": "Are vârful în centru, nu pe cerc: este unghi la centru."
+   },
+   {
+    "id": "m5b-m9",
+    "at": "definitie",
+    "sec": "definitie",
+    "t": "tf",
+    "q": "B și C sunt pe cercul de centru O. Unghiul OBC este înscris în cerc.",
+    "a": true,
+    "e": "Latura BO este o semidreaptă care conține diametrul care pleacă din B, iar BC este coardă: unghiul este înscris."
+   },
+   {
+    "id": "m5b-m2",
+    "at": "definitie",
+    "sec": "definitie",
+    "t": "tf",
+    "q": "Dacă A, B, C sunt pe cerc, unghiul ABC este înscris în cerc.",
+    "a": true,
+    "e": "Vârful B e pe cerc, iar laturile conțin coardele BA și BC."
+   },
+   {
+    "id": "m5b-m3",
+    "at": "teorema",
+    "sec": "teorema",
+    "t": "num",
+    "q": "Arcul BC cuprins între laturile unghiului înscris BAC are 110°. Câte grade are ∢BAC?",
+    "a": 55,
+    "e": "110° : 2 = 55°."
+   },
+   {
+    "id": "m5b-m4",
+    "at": "teorema",
+    "sec": "teorema",
+    "t": "num",
+    "q": "În C(O, r), unghiul înscris ABC are 40°. Câte grade are unghiul la centru AOC?",
+    "a": 80,
+    "e": "∢AOC = ◠AC = 2 · 40° = 80°."
+   },
+   {
+    "id": "m5b-m5",
+    "at": "consecinte",
+    "sec": "consecinte",
+    "t": "num",
+    "q": "A, B, C, D sunt pe un cerc, în această ordine, și ∢BAC = 30°. Câte grade are ∢BDC?",
+    "a": 30,
+    "e": "Ambele unghiuri subîntind arcul BC, deci sunt congruente."
+   },
+   {
+    "id": "m5b-m6",
+    "at": "consecinte",
+    "sec": "consecinte",
+    "t": "num",
+    "q": "AB este diametru, iar C este un punct al cercului. Câte grade are ∢ACB?",
+    "a": 90,
+    "e": "Unghi înscris în semicerc: 90°."
+   },
+   {
+    "id": "m5b-m7",
+    "at": "alte",
+    "sec": "alte",
+    "t": "num",
+    "q": "Patrulaterul ABCD are vârfurile pe un cerc și ∢A = 72°. Câte grade are ∢C?",
+    "a": 108,
+    "e": "Unghiurile opuse sunt suplementare: 180° − 72° = 108°."
+   },
+   {
+    "id": "m5b-m8",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Arcele mici AB, AC, BC sunt proporționale cu 9, 12 și 15. Câte grade are ∢A al triunghiului ABC?",
+    "a": 75,
+    "e": "36k = 360°, k = 10°; ◠BC = 150°, ∢A = 75°."
+   },
+   {
+    "id": "m5b-1",
+    "at": "final",
+    "sec": "teorema",
+    "t": "num",
+    "q": "Pe cerc, ◠AB = 120° (arcul care nu conține C). Câte grade are ∢ACB?",
+    "a": 60,
+    "e": "120° : 2 = 60°."
+   },
+   {
+    "id": "m5b-2",
+    "at": "final",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "Pe cerc, ◠AB = 120° (arcul mic). Unghiul ACB, cu C pe cerc, poate avea:",
+    "o": [
+     "doar 60°",
+     "doar 120°",
+     "60° sau 120°",
+     "60° sau 240°"
+    ],
+    "a": 2,
+    "e": "Dacă C e pe arcul mare, ∢ACB = 60°; dacă C e pe arcul mic, vede arcul de 240°: ∢ACB = 120°."
+   },
+   {
+    "id": "m5b-3",
+    "at": "final",
+    "sec": "alte",
+    "t": "num",
+    "q": "A, B, C, D sunt pe cerc, în această ordine, cu ◠AB = 60° și ◠BC = ◠CD = ◠DA. Câte grade are ∢BCD?",
+    "a": 80,
+    "e": "◠BC = ◠CD = ◠DA = (360° − 60°) : 3 = 100°. ∢BCD subîntinde arcul BAD = 100° + 60° = 160°, deci are 80°."
+   },
+   {
+    "id": "m5b-4",
+    "at": "final",
+    "sec": "consecinte",
+    "t": "tf",
+    "q": "Unghiurile înscrise care subîntind același arc sunt congruente.",
+    "a": true,
+    "e": "Toate au jumătate din același arc."
+   },
+   {
+    "id": "m5b-5",
+    "at": "final",
+    "sec": "alte",
+    "t": "tf",
+    "q": "În orice patrulater convex, suma unghiurilor opuse este 180°.",
+    "a": false,
+    "e": "Doar dacă patrulaterul are toate vârfurile pe un cerc."
+   },
+   {
+    "id": "m5b-6",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Patrulaterul ABCD are vârfurile pe cercul C(O, r), ∢ACB = 32° și ∢ABD = 58°. Câte grade are arcul BAD (care conține A)?",
+    "a": 180,
+    "e": "◠AB = 64°, ◠AD = 116°, deci ◠BAD = 180°: BD este diametru."
+   },
+   {
+    "id": "m5b-7",
+    "at": "final",
+    "sec": "alte",
+    "t": "num",
+    "q": "Coardele AD și BC se taie în P, în interiorul cercului. ◠AB = 70° și ◠CD = 50°. Câte grade are ∢APB?",
+    "a": 60,
+    "e": "Vârf în interior: (70° + 50°) : 2 = 60°."
+   },
+   {
+    "id": "m5b-8",
+    "at": "final",
+    "sec": "teorema",
+    "t": "match",
+    "q": "Potrivește unghiul cu măsura lui, dacă ◠BC = 80° (A pe arcul mare BC).",
+    "pairs": [
+     [
+      "unghiul la centru BOC",
+      "80°"
+     ],
+     [
+      "unghiul înscris BAC",
+      "40°"
+     ],
+     [
+      "un unghi înscris în semicerc",
+      "90°"
+     ],
+     [
+      "∢BDC, cu D pe arcul mic BC",
+      "140°"
+     ]
+    ],
+    "e": "∢BOC = arcul; ∢BAC = arcul : 2; semicerc: 90°; D pe arcul mic vede arcul mare: (360° − 80°) : 2 = 140°."
    }
   ]
  },
@@ -17112,4 +18197,4 @@ window.BANK = {
   ]
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}];

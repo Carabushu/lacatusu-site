@@ -1,0 +1,91 @@
+<div class="lab" id="lab-inscris">
+<h3>Laborator: unghiul înscris „vede” jumătate din arc</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: calculează</button></div>
+<svg viewBox="0 0 400 320" role="img" aria-label="Un cerc de centru O cu unghiul înscris BAC și unghiul la centru BOC; punctele A, B, C se pot trage pe cerc" style="max-width:560px;margin:0 auto;touch-action:none"></svg>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Trage A pe cerc: cât timp rămâne pe același arc, unghiul BAC nu se schimbă. Trage B sau C ca să schimbi arcul. Unghiurile sunt rotunjite la grad.</p>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const rad = d => d * Math.PI / 180;
+const onC = (O, r, d) => [O[0] + r * Math.cos(rad(d)), O[1] - r * Math.sin(rad(d))];
+const angOf = (O, q) => { let d = Math.atan2(O[1] - q[1], q[0] - O[0]) * 180 / Math.PI; return (Math.round(d) + 360) % 360; };
+const arcPath = (O, r, d1, d2) => { const a = onC(O, r, d1), b = onC(O, r, d2), span = ((d2 - d1) % 360 + 360) % 360; return `M${a[0]} ${a[1]} A${r} ${r} 0 ${span > 180 ? 1 : 0} 0 ${b[0]} ${b[1]}`; };
+const lbl = (O, r, d, n, extra = 18) => { const p = onC(O, r + extra, d); return T(p[0], p[1] + 6, n, 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"'); };
+const dot = (p, c = 'currentColor', rr = 6) => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr}" fill="${c}"/>`;
+const line = (P, Q, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" ${o}/>`;
+function svgPos(svg, e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+function dragger(svg, getPts, onMove) {
+  let act = -1;
+  svg.addEventListener('pointerdown', e => { const q = svgPos(svg, e); let best = -1, bd = 34; getPts().forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; onMove(act, svgPos(svg, e)); });
+  const up = () => { act = -1; };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const lab = document.getElementById('lab-inscris'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const O = [200, 150], r = 115;
+let P = {A: 110, B: 220, C: 320}, mode = 'ex';
+const names = ['A', 'B', 'C'];
+const ccw = (a, b) => ((b - a) % 360 + 360) % 360; // de la a la b în sens trigonometric
+function arcBC(p) { // arcul BC care NU conține A, ca [start, end] în sens trigonometric
+  return ccw(p.B, p.A) < ccw(p.B, p.C) ? [p.C, p.B] : [p.B, p.C];
+}
+function fig(p, L) {
+  L = L || {};
+  const pt = n => onC(O, r, p[n]), [s, e] = arcBC(p), m = ccw(s, e);
+  let g = `<circle cx="${O[0]}" cy="${O[1]}" r="${r}" fill="rgba(15,110,120,.08)" stroke="currentColor" stroke-width="3"/>`;
+  g += `<path d="${arcPath(O, r, s, e)}" fill="none" stroke="#c1121f" stroke-width="8" stroke-linecap="round" opacity=".7"/>`;
+  if (L.center !== false && m !== 180) g += line(O, pt('B'), 'stroke="#d4a017" stroke-width="2.5" stroke-dasharray="6 4"') + line(O, pt('C'), 'stroke="#d4a017" stroke-width="2.5" stroke-dasharray="6 4"');
+  if (m === 180) g += line(pt('B'), pt('C'), 'stroke="#d4a017" stroke-width="2.5" stroke-dasharray="6 4"');
+  g += line(pt('A'), pt('B')) + line(pt('A'), pt('C'));
+  if (L.D !== undefined) { const D = onC(O, r, L.D); g += line(D, pt('B'), 'stroke="#0f6e78" stroke-width="3"') + line(D, pt('C'), 'stroke="#0f6e78" stroke-width="3"') + dot(D, '#0f6e78', 7) + lbl(O, r, L.D, 'D', 20); }
+  g += dot(O, '#b8860b', 5) + T(O[0] + 10, O[1] + 20, 'O', 'font-size="15" font-weight="700" fill="#b8860b"');
+  names.forEach(n => { g += dot(pt(n), 'currentColor', 9) + lbl(O, r, p[n], n, 20); });
+  if (L.lab) g += T(O[0], 312, L.lab, 'font-size="15" text-anchor="middle" fill="currentColor" font-weight="600"');
+  return {g, m};
+}
+function draw() {
+  if (mode !== 'ex') return;
+  const F = fig(P); svg.innerHTML = F.g;
+  const half = F.m / 2;
+  let msg = `Arcul <span style="color:#c1121f">■</span> ◠BC cuprins între laturile unghiului: <b>${F.m}°</b><br>Unghiul la centru <span style="color:#b8860b">■</span> ∢BOC = <b>${F.m <= 180 ? F.m + '°' : '— (arcul e mai mare de 180°)'}</b> · Unghiul înscris ∢BAC = <b>${String(half).replace('.', ',')}°</b> = ${F.m}° : 2`;
+  if (F.m === 180) msg += '<br>' + OK('BC este diametru: orice unghi înscris în semicerc este <b>drept</b>.');
+  else if (F.m > 180) msg += '<br>' + OK('A este pe arcul mic BC, deci unghiul BAC este <b>obtuz</b>: vede arcul mare.');
+  out.innerHTML = msg;
+}
+dragger(svg, () => mode === 'ex' ? names.map(n => onC(O, r, P[n])) : [], (i, q) => { const d = angOf(O, q), n = names[i]; if (names.some(x => x !== n && P[x] === d)) return; P[n] = d; draw(); });
+function gen(i) {
+  const t = i % 5;
+  if (t === 0) { const x = 2 * (20 + 5 * R(25)); const o = opts(`${x / 2}°`, [`${x}°`, `${2 * x}°`, `${180 - x / 2}°`]); return {p: {A: 90, B: 270 - x / 2, C: 270 + x / 2}, lab: `◠BC = ${x}°`, q: `Arcul BC cuprins între laturile unghiului înscris BAC are ${x}°. Cât măsoară ∢BAC?`, ...o, e: `Unghiul înscris are jumătate din arcul cuprins între laturi: ${x}° : 2 = ${x / 2}°.`}; }
+  if (t === 1) { const a = 25 + 3 * R(20); const o = opts(`${2 * a}°`, [`${a}°`, `${a / 2}°`.replace('.', ','), `${180 - a}°`]); return {p: {A: 90, B: 270 - a, C: 270 + a}, lab: `∢BAC = ${a}°`, q: `Unghiul înscris BAC are ${a}°. Cât măsoară unghiul la centru BOC?`, ...o, e: `∢BOC = ◠BC = 2 · ∢BAC = ${2 * a}°.`}; }
+  if (t === 2) { const o = opts('90°', ['45°', '180°', '60°']); const a = 120 + R(60); return {p: {A: a, B: 180, C: 0}, L: {center: false}, lab: 'BC este diametru', q: 'BC este diametru, iar A este un alt punct al cercului. Cât măsoară ∢BAC?', ...o, e: 'Unghiul înscris în semicerc subîntinde un arc de 180°, deci are 180° : 2 = 90°.'}; }
+  if (t === 3) { const a = 50 + 5 * R(14); const o = opts(`${180 - a}°`, [`${a}°`, `${2 * a}°`, `${90 - a / 2}°`.replace('.', ',')]); return {p: {A: 90, B: 270 - a, C: 270 + a}, D: 270, lab: `ABDC pe cerc, ∢BAC = ${a}°`, q: `Patrulaterul ABDC are toate vârfurile pe cerc, iar ∢BAC = ${a}°. Cât măsoară ∢BDC?`, ...o, e: `Unghiurile opuse ale unui patrulater cu vârfurile pe cerc sunt suplementare (vezi arcele: ◠BC + ◠BAC = 360°): ∢BDC = 180° − ${a}° = ${180 - a}°.`}; }
+  const k = [[2, 3, 4], [3, 4, 5], [1, 2, 3], [2, 3, 7], [4, 5, 9]][R(5)], s = k[0] + k[1] + k[2], u = 360 / s;
+  const o = opts(`${k[2] * u / 2}°`, [`${k[2] * u}°`, `${k[0] * u / 2}°`, `${180 - k[2] * u / 2}°`]);
+  return {p: {A: 90, B: 90 + k[0] * u, C: 90 - k[1] * u}, lab: `◠AB : ◠BC : ◠CA = ${k[0]} : ${k[2]} : ${k[1]}`, q: `Arcele mici AB, BC, CA sunt proporționale cu ${k[0]}, ${k[2]} și ${k[1]}. Cât măsoară unghiul BAC?`, ...o, e: `O parte = 360° : ${s} = ${u}°; ◠BC = ${k[2]} · ${u}° = ${k[2] * u}°, iar ∢BAC = ${k[2] * u}° : 2 = ${k[2] * u / 2}°.`};
+}
+modes(lab, m => { mode = m; if (m === 'ex') draw(); else quizRunner(out, gen, it => { const L = Object.assign({}, it.L || {}, {lab: it.lab}); if (it.D !== undefined) L.D = it.D; svg.innerHTML = fig(it.p, L).g; }); });
+draw();
+}
+</script>
