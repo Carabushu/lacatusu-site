@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paralelogramul. Proprietăți</title>
+<meta name="description" content="Paralelogramul pentru clasa a VII-a: definiție, laturile opuse congruente, unghiurile opuse congruente, unghiurile alăturate suplementare, diagonalele se înjumătățesc, reciprocele, centrul de simetrie, cum demonstrezi că un patrulater este paralelogram, probleme rezolvate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="paralelogramul">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#definitie">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 4 · Lecția 2 din 8</p>
+<h1>Ce figură apare când două linii de tramvai se încrucișează?</h1>
+<p>Afli ce este un <strong>paralelogram</strong>, ce proprietăți au <strong>laturile</strong>, <strong>unghiurile</strong> și <strong>diagonalele</strong> lui și, mai ales, cum <strong>demonstrezi</strong> că un patrulater este paralelogram, ca la test.</p>
+<div class="meta"><span>cam 35 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Două perechi de șine paralele care se încrucișează și formează un paralelogram">
+<g stroke="#fff" stroke-width="7" stroke-linecap="round"><path d="M10 150 L390 150"/><path d="M10 260 L390 260"/><path d="M60 360 L210 40"/><path d="M190 360 L340 40"/></g>
+<path d="M137 260 L267 260 L318 150 L189 150Z" fill="#ffd166" fill-opacity=".85"/>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24"><text x="108" y="292">A</text><text x="272" y="292">B</text><text x="326" y="138">C</text><text x="160" y="138">D</text></g>
+<text x="200" y="390" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="26" text-anchor="middle">AB ∥ CD și AD ∥ BC</text>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#definitie">Definiția</a><a href="#laturi">Laturile</a><a href="#unghiuri">Unghiurile</a><a href="#diagonale">Diagonalele</a><a href="#demonstreaza">Demonstrații</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Într-un paralelogram, un unghi are 50°. Ce măsuri au celelalte trei unghiuri?</p>
+<details><summary>a) 50°, 50°, 50° · b) 130°, 50°, 130° · c) 40°, 50°, 40°. Vezi răspunsul</summary>
+<p><strong>b)</strong> Unghiurile <strong>alăturate</strong> sunt suplementare (180° − 50° = 130°), iar unghiurile <strong>opuse</strong> sunt egale. Deci unghiurile sunt, pe rând, 50°, 130°, 50°, 130°. Suma: 360°, ca la orice patrulater convex.</p>
+</details>
+
+<h2 id="definitie">Ce este paralelogramul</h2>
+<p>Când două linii de tramvai se încrucișează, șinele formează un patrulater cu <strong>laturile opuse paralele</strong>. Acesta este un paralelogram.</p>
+<div class="box"><h3>Definiția</h3><p><strong>Paralelogramul</strong> este patrulaterul convex cu <strong>laturile opuse paralele două câte două</strong>: ABCD paralelogram ⇔ AB ∥ CD și AD ∥ BC.</p></div>
+<p>Definiția merge în ambele sensuri: dacă știi că ABCD e paralelogram, folosești AB ∥ CD și AD ∥ BC; dacă arăți că AB ∥ CD și AD ∥ BC, ai demonstrat că e paralelogram.</p>
+<p><strong>Cum îl desenezi</strong> (două metode folosite în manual):</p>
+<ol class="chain"><li>Desenezi <strong>două segmente care au același mijloc</strong> (și lungimi diferite). Capetele lor sunt vârfurile unui paralelogram.</li><li>Desenezi <strong>două segmente paralele și congruente</strong>. Capetele lor sunt vârfurile unui paralelogram.</li></ol>
+
+<div class="mini" data-at="definitie"></div>
+
+
+<h2 id="laturi">Laturile opuse sunt congruente</h2>
+<div class="box"><h3>Teorema 1</h3><p>Într-un paralelogram, <strong>laturile opuse sunt congruente</strong> două câte două: AB ≡ CD și AD ≡ BC.</p></div>
+<p><strong>De ce?</strong> Desenează diagonala BD. Unghiurile ∢ADB și ∢CBD sunt <strong>alterne interne</strong> (AD ∥ BC, secanta BD), deci congruente; la fel ∢ABD ≡ ∢CDB (AB ∥ CD). BD este latură comună. După cazul <strong>U.L.U.</strong>, △ADB ≡ △CBD, deci AB ≡ CD și AD ≡ BC.</p>
+<p><strong>Reciproca:</strong> dacă într-un patrulater convex laturile opuse sunt congruente două câte două, atunci el este paralelogram (cazul <strong>L.L.L.</strong> dă unghiuri alterne interne congruente, deci laturi paralele).</p>
+<div class="box"><h3>Teorema 2 (foarte folosită la probleme)</h3><p>Dacă într-un patrulater convex <strong>două laturi opuse sunt și paralele, și congruente</strong>, atunci patrulaterul este paralelogram.</p></div>
+<p>Atenție: trebuie <strong>aceeași</strong> pereche de laturi să fie paralelă și congruentă. „AB ∥ CD și AD ≡ BC” <strong>nu</strong> ajunge: așa arată și un trapez isoscel.</p>
+<div class="mini" data-at="laturi"></div>
+
+
+<h2 id="unghiuri">Unghiurile: opuse egale, alăturate suplementare</h2>
+<div class="cards"><div><b>Teorema 3</b>unghiurile <strong>alăturate</strong> sunt suplementare: ∢A + ∢B = ∢B + ∢C = ∢C + ∢D = ∢D + ∢A = 180°.</div><div><b>Teorema 4</b>unghiurile <strong>opuse</strong> sunt congruente: ∢A ≡ ∢C și ∢B ≡ ∢D.</div></div>
+<p><strong>De ce?</strong> ∢A și ∢B sunt unghiuri <strong>interne de aceeași parte a secantei</strong> AB, formate de paralelele AD și BC, deci au suma 180°. Apoi ∢A = 180° − ∢B și ∢C = 180° − ∢B, deci ∢A = ∢C.</p>
+<p><strong>Reciprocele</strong> (pentru un patrulater convex):</p>
+<ul>
+<li>dacă un unghi este suplementar cu <strong>ambele</strong> unghiuri alăturate lui, patrulaterul este paralelogram;</li>
+<li>dacă unghiurile opuse sunt congruente două câte două, patrulaterul este paralelogram.</li>
+</ul>
+<div class="box"><h3>Exemplu rezolvat</h3><p>În paralelogramul ABCD, ∢A = 2x + 10° și ∢B = 3x + 20°. Află unghiurile paralelogramului.</p>
+<p><strong>Rezolvare.</strong> ∢A și ∢B sunt alăturate, deci suplementare: 2x + 10° + 3x + 20° = 180°, adică 5x = 150° și <strong>x = 30°</strong>. Atunci ∢A = 2 · 30° + 10° = <strong>70°</strong> și ∢B = 3 · 30° + 20° = <strong>110°</strong>. Unghiurile opuse sunt egale: <strong>∢C = 70°</strong>, <strong>∢D = 110°</strong>. Verificare: 70 + 110 + 70 + 110 = 360. ✔</p></div>
+
+<div class="mini" data-at="unghiuri"></div>
+
+
+<h2 id="diagonale">Diagonalele se înjumătățesc</h2>
+<div class="box"><h3>Teorema 5</h3><p>Într-un paralelogram, <strong>diagonalele au același mijloc</strong>. Dacă AC ∩ BD = {O}, atunci AO ≡ OC și BO ≡ OD.</p></div>
+<p><strong>De ce?</strong> △AOD ≡ △COB după U.L.U.: AD ≡ BC (laturi opuse), ∢DAO ≡ ∢BCO și ∢ADO ≡ ∢CBO (alterne interne).</p>
+<p><strong>Reciproca:</strong> dacă diagonalele unui patrulater convex au același mijloc, patrulaterul este paralelogram.</p>
+<p>Atenție: diagonalele unui paralelogram <strong>se înjumătățesc</strong>, dar în general <strong>nu sunt egale</strong> și <strong>nu sunt perpendiculare</strong>. Când sunt egale, ai un dreptunghi; când sunt perpendiculare, ai un romb (le vei vedea în lecțiile următoare).</p>
+<div class="cards"><div><b>Centrul de simetrie</b>punctul O, intersecția diagonalelor (centrul paralelogramului).</div><div><b>Ce înseamnă</b>simetricul oricărui punct al paralelogramului față de O este tot pe paralelogram: A ↔ C, B ↔ D, un punct de pe AB ↔ un punct de pe CD.</div><div><b>Consecință</b>segmentele simetrice față de O sunt congruente; așa regăsești AB ≡ CD și AD ≡ BC.</div></div>
+
+<div class="lab" id="lab-paralelogram">
+<h3>Laborator: paralelogramul articulat</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: calculează</button></div>
+<svg viewBox="0 0 400 260" role="img" aria-label="Un paralelogram ABCD cu diagonalele AC și BD care se taie în O; poți schimba unghiul A și lungimile laturilor" style="max-width:560px;margin:0 auto"></svg>
+<div class="ctrl"><div class="tabs" style="margin-top:8px"><button data-c="t" data-d="-5" aria-label="micșorează unghiul A">∢A −5°</button><button data-c="t" data-d="5" aria-label="mărește unghiul A">∢A +5°</button><button data-c="a" data-d="-1" aria-label="micșorează latura AB">AB −1</button><button data-c="a" data-d="1" aria-label="mărește latura AB">AB +1</button><button data-c="b" data-d="-1" aria-label="micșorează latura AD">AD −1</button><button data-c="b" data-d="1" aria-label="mărește latura AD">AD +1</button></div></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Ca un cadru din patru stinghii prinse cu nituri: când îl înclini, laturile rămân aceleași, dar unghiurile și diagonalele se schimbă.</p>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const dist = (P, Q) => Math.hypot(P[0] - Q[0], P[1] - Q[1]);
+const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
+const angAt = (P, Q, R) => { let a = Math.abs(Math.atan2(P[1] - Q[1], P[0] - Q[0]) - Math.atan2(R[1] - Q[1], R[0] - Q[0])) * 180 / Math.PI; return a > 180 ? 360 - a : a; };
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+function dragger(svg, pts, cb, lim) {
+  let act = -1;
+  const pos = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; };
+  svg.addEventListener('pointerdown', e => { const q = pos(e); let best = -1, bd = 36; pts.forEach((p, i) => { const d = dist(p, q); if (d < bd && (!lim || lim(i, q) !== null)) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; let q = pos(e); q = [Math.max(12, Math.min(388, q[0])), Math.max(12, Math.min(+svg.viewBox.baseVal.height - 12, q[1]))]; if (lim) q = lim(act, q); if (q) { pts[act] = q; cb(); } });
+  const up = () => { if (act >= 0) { act = -1; cb(true); } };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const lab = document.getElementById('lab-paralelogram'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+let S = {a: 8, b: 5, t: 60}, mode = 'ex';
+function fig(st, lab2) {
+  const s = 30, r = st.t * Math.PI / 180, ca = Math.cos(r), sa = Math.sin(r);
+  const minX = Math.min(0, st.b * ca) * s, maxX = Math.max(st.a, st.a + st.b * ca) * s, x0 = 200 - (minX + maxX) / 2, y0 = 130 + st.b * sa * s / 2;
+  const A = [x0, y0], B = [x0 + st.a * s, y0], D = [x0 + st.b * ca * s, y0 - st.b * sa * s], C = [B[0] + D[0] - A[0], D[1]], O = mid(A, C);
+  let g = `<polygon points="${[A, B, C, D].map(p => p.join(',')).join(' ')}" fill="rgba(15,110,120,.15)" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>`;
+  g += `<g stroke="#d4a017" stroke-width="2.5" stroke-dasharray="7 5"><line x1="${A[0]}" y1="${A[1]}" x2="${C[0]}" y2="${C[1]}"/><line x1="${B[0]}" y1="${B[1]}" x2="${D[0]}" y2="${D[1]}"/></g><circle cx="${O[0]}" cy="${O[1]}" r="4" fill="#d4a017"/>`;
+  const L = lab2 || {};
+  [[A, 'A', -16, 20], [B, 'B', 16, 20], [C, 'C', 16, -8], [D, 'D', -16, -8]].forEach(([p, n, dx, dy]) => g += T(p[0] + dx, p[1] + dy, n, 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"'));
+  g += T(O[0], O[1] + 22, 'O', 'font-size="16" font-weight="700" text-anchor="middle" fill="#b8860b"');
+  const ang = [[A, (L.A ?? st.t + '°'), 1], [B, (L.B ?? 180 - st.t + '°'), -1], [C, (L.C ?? st.t + '°'), -1], [D, (L.D ?? 180 - st.t + '°'), 1]];
+  const cen = [(A[0] + C[0]) / 2, (A[1] + C[1]) / 2];
+  ang.forEach(([p, v]) => { if (v === '') return; const dx = cen[0] - p[0], dy = cen[1] - p[1], l = Math.hypot(dx, dy); g += T(p[0] + dx / l * 40, p[1] + dy / l * 40 + 5, v, 'font-size="15" text-anchor="middle" fill="currentColor" font-weight="600"'); });
+  if (L.sides !== false) { g += T((A[0] + B[0]) / 2, A[1] + 22, L.AB ?? 'AB = ' + st.a, 'font-size="14" text-anchor="middle" fill="currentColor"'); g += T((D[0] + C[0]) / 2, D[1] - 10, L.CD ?? 'CD = ' + st.a, 'font-size="14" text-anchor="middle" fill="currentColor"'); }
+  return {g, A, B, C, D, O};
+}
+function draw() {
+  if (mode !== 'ex') return;
+  const F = fig(S); svg.innerHTML = F.g;
+  const d1 = dist(F.A, F.C) / 30, d2 = dist(F.B, F.D) / 30;
+  out.innerHTML = `Laturi opuse: AB = CD = <b>${S.a} cm</b>, AD = BC = <b>${S.b} cm</b> · Perimetrul: 2 · (${S.a} + ${S.b}) = <b>${2 * (S.a + S.b)} cm</b><br>Unghiuri opuse congruente: ∢A = ∢C = <b>${S.t}°</b>, ∢B = ∢D = <b>${180 - S.t}°</b>; alăturate suplementare: ${S.t}° + ${180 - S.t}° = 180°<br>Diagonalele se înjumătățesc: AO = OC = <b>${f1(d1 / 2)} cm</b>, BO = OD = <b>${f1(d2 / 2)} cm</b>` + (S.t === 90 ? `<br>${OK('Cu ∢A = 90° ai un dreptunghi: diagonalele au devenit egale.')}` : '');
+}
+const R = n => Math.floor(Math.random() * n);
+function gen(i) {
+  const k = i % 5, t = 35 + 5 * R(18), st = {a: 7 + R(2), b: 4 + R(2), t: t === 90 ? 75 : t};
+  if (k === 0) { const o = opts(180 - st.t + '°', [st.t + '°', 90 - st.t / 2 + '°', 360 - st.t + '°']); return {st, L: {A: st.t + '°', B: '?', C: '', D: ''}, q: `În paralelogramul ABCD, ∢A = ${st.t}°. Cât măsoară ∢B?`, ...o, e: `Unghiurile alăturate sunt suplementare: ∢B = 180° − ${st.t}° = ${180 - st.t}°.`}; }
+  if (k === 1) { const o = opts(st.t + '°', [180 - st.t + '°', 2 * st.t + '°', 360 - 3 * st.t + '°']); return {st, L: {A: st.t + '°', B: '', C: '?', D: ''}, q: `În paralelogramul ABCD, ∢A = ${st.t}°. Cât măsoară ∢C?`, ...o, e: `Unghiurile opuse sunt congruente: ∢C = ∢A = ${st.t}°.`}; }
+  if (k === 2) { const AO = 3 + R(4), BO = 2 + R(4), AB = 4 + R(4), p = AO + BO + AB; st.a = AB; const o = opts(p + ' cm', [2 * AO + 2 * BO + AB + ' cm', AO + BO + ' cm', 2 * p + ' cm']); return {st, L: {A: '', B: '', C: '', D: '', AB: 'AB = ' + AB, CD: ''}, q: `În paralelogramul ABCD, AC ∩ BD = {O}, AC = ${2 * AO} cm, BD = ${2 * BO} cm și AB = ${AB} cm. Cât este perimetrul triunghiului AOB?`, ...o, e: `Diagonalele se înjumătățesc: AO = ${2 * AO} : 2 = ${AO} cm, BO = ${2 * BO} : 2 = ${BO} cm. P(AOB) = ${AO} + ${BO} + ${AB} = ${p} cm.`}; }
+  if (k === 3) { const xx = 10 + R(10); const ang = 3 * xx + 5; if (ang >= 180) return gen(i + 5); const o = opts(xx + '°', [ang + '°', (ang + 15) / 2 + '°', xx + 5 + '°']); return {st, L: {A: '3x + 5°', B: '', C: '2x + ' + (xx + 5) + '°', D: ''}, q: `În paralelogramul ABCD, ∢A = 3x + 5° și ∢C = 2x + ${xx + 5}°. Cât este x?`, ...o, e: `Unghiurile opuse sunt egale: 3x + 5° = 2x + ${xx + 5}°, deci x = ${xx}° (și ∢A = ${ang}°).`}; }
+  const a = 3 + R(6), b = 2 + R(5); st.a = Math.max(a, b) > 8 ? 8 : Math.max(a, b); const P = 2 * (a + b); const o = opts(P + ' cm', [a + b + ' cm', 4 * a + ' cm', a * b + ' cm']); return {st, L: {A: '', B: '', C: '', D: '', AB: 'AB = ' + a, CD: ''}, q: `Paralelogramul ABCD are AB = ${a} cm și BC = ${b} cm. Cât este perimetrul lui?`, ...o, e: `Laturile opuse sunt egale: P = 2 · (AB + BC) = 2 · (${a} + ${b}) = ${P} cm.`};
+}
+lab.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { const k = b.dataset.c, d = +b.dataset.d; if (k === 't') S.t = Math.max(30, Math.min(150, S.t + d)); else if (k === 'a') S.a = Math.max(4, Math.min(8, S.a + d)); else S.b = Math.max(2, Math.min(5, S.b + d)); draw(); });
+modes(lab, m => { mode = m; lab.querySelector('.ctrl').style.display = m === 'ex' ? '' : 'none'; if (m === 'ex') draw(); else quizRunner(out, gen, it => { svg.innerHTML = fig(it.st, it.L).g; }); });
+draw();
+}
+</script>
+
+
+<div class="mini" data-at="diagonale"></div>
+
+
+<h2 id="demonstreaza">Cum arăți că un patrulater este paralelogram</h2>
+<p>La test ți se cere des „Arătați că ABCD este paralelogram”. Alege <strong>una</strong> dintre aceste cinci căi, după ce știi din ipoteză:</p>
+<table>
+<thead>
+<tr>
+<th>Dacă știi că… (patrulater convex)</th>
+<th>atunci e paralelogram după…</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AB ∥ CD și AD ∥ BC</td>
+<td>definiție</td>
+</tr>
+<tr>
+<td>AB ≡ CD și AD ≡ BC</td>
+<td>reciproca teoremei 1</td>
+</tr>
+<tr>
+<td>AB ∥ CD și AB ≡ CD (aceeași pereche)</td>
+<td>teorema 2</td>
+</tr>
+<tr>
+<td>∢A ≡ ∢C și ∢B ≡ ∢D</td>
+<td>reciproca teoremei 4</td>
+</tr>
+<tr>
+<td>diagonalele au același mijloc</td>
+<td>reciproca teoremei 5</td>
+</tr>
+</tbody>
+</table>
+<div class="box"><h3>Exemplu rezolvat: diagonalele în cerc</h3><p>În cercul de centru O, AC este un diametru, iar B și D sunt puncte în interiorul cercului, cu O ∈ BD și OB = OD. Arată că ABCD este paralelogram.</p>
+<p><strong>Rezolvare.</strong> AC este diametru, deci O este mijlocul lui AC (OA = OC = raza). Din ipoteză, O este și mijlocul lui BD. Diagonalele AC și BD au același mijloc, deci <strong>ABCD este paralelogram</strong> (reciproca teoremei 5).</p></div>
+
+<div class="box"><h3>Exemplu rezolvat: un punct simetric</h3><p>În triunghiul ABC, D este mijlocul lui BC, iar E este simetricul lui A față de D. Arată că ABEC este paralelogram și că BE ∥ AC.</p>
+<p><strong>Rezolvare.</strong> D este mijlocul lui BC (ipoteză) și mijlocul lui AE (E e simetricul lui A față de D). În patrulaterul ABEC, diagonalele AE și BC au același mijloc D, deci <strong>ABEC este paralelogram</strong>. Laturile opuse ale unui paralelogram sunt paralele, deci <strong>BE ∥ AC</strong> (și BE = AC).</p></div>
+
+<div class="box"><h3>Exemplu rezolvat: calcul cu diagonalele</h3><p>În paralelogramul ABCD, AC ∩ BD = {O}, AC = 12 cm, BD = 16 cm și AB = 10 cm. Află perimetrul triunghiului DOC.</p>
+<p><strong>Rezolvare.</strong> OC = 12 : 2 = 6 cm, OD = 16 : 2 = 8 cm, CD = AB = 10 cm. P(DOC) = 6 + 8 + 10 = <strong>24 cm</strong>.</p></div>
+
+<div class="box ro" id="romania"><h3>Gazeta Matematică, o revistă de peste 130 de ani</h3><p>Problemele de geometrie ca acestea sunt de generații întregi pe paginile <strong>Gazetei Matematice</strong>, revista pentru elevi a matematicienilor români, apărută prima dată pe <strong>15 septembrie 1895</strong>, fondată de cinci tineri ingineri din București îngrijorați că viitorii ingineri știau prea puțină matematică. A apărut fără întrerupere, chiar și în timpul războaielor, iar astăzi o editează Societatea de Științe Matematice din România.</p></div>
+
+<div class="mini" data-at="demonstreaza"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Paralelogram</strong> = patrulater convex cu laturile opuse paralele: AB ∥ CD și AD ∥ BC.</li>
+<li><strong>Laturile opuse</strong> sunt congruente: AB = CD, AD = BC; perimetrul este P = 2 · (AB + BC).</li>
+<li><strong>Unghiurile opuse</strong> sunt congruente (∢A = ∢C, ∢B = ∢D), iar <strong>unghiurile alăturate</strong> sunt suplementare (∢A + ∢B = 180°).</li>
+<li><strong>Diagonalele se înjumătățesc</strong>: AO = OC, BO = OD; O este centrul de simetrie.</li>
+<li>Arăți că un patrulater e paralelogram cu: laturi opuse paralele, laturi opuse congruente, o pereche de laturi paralele <strong>și</strong> congruente, unghiuri opuse congruente sau diagonale cu același mijloc.</li>
+</ol>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Diagonalele unui paralelogram sunt egale.”</s> <strong>Se <strong>înjumătățesc</strong>, dar sunt egale doar la dreptunghi (și pătrat).</strong></li>
+<li><s>„Unghiurile alăturate ale unui paralelogram sunt congruente.”</s> <strong>Alăturate = <strong>suplementare</strong> (suma 180°); <strong>opuse</strong> = congruente.</strong></li>
+<li><s>„Dacă AB ∥ CD și AD ≡ BC, atunci ABCD e paralelogram.”</s> <strong>Trebuie ca <strong>aceeași pereche</strong> de laturi să fie paralelă și congruentă (AB ∥ CD și AB ≡ CD). Altfel poate fi un trapez isoscel.</strong></li>
+<li><s>„Perimetrul paralelogramului cu laturile 5 cm și 3 cm este 8 cm.”</s> <strong>P = 2 · (5 + 3) = <strong>16 cm</strong>: sunt patru laturi, câte două egale.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u4.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 4).</p>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 4, Lecția 2 „Paralelogramul. Proprietăți”.</li>
+<li><a href="https://en.wikipedia.org/wiki/Romanian_Mathematical_Society">Romanian Mathematical Society</a> (Wikipedia): primul număr al Gazetei Matematice, 15 septembrie 1895.</li>
+<li><a href="https://mathshistory.st-andrews.ac.uk/Societies/Romanian">Gazeta Matematică – istoric</a> (MacTutor, University of St Andrews): fondarea de către cinci tineri ingineri, apariția neîntreruptă, legătura cu Societatea de Științe Matematice din România.</li>
+<li><a href="https://ssmr.ro/gazeta/gmb/2018/12/articol.pdf">Gazeta Matematică, seria B</a> (SSMR): un număr recent al revistei.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>paralelogram</dt><dd>patrulater convex cu laturile opuse paralele două câte două</dd>
+<dt>unghiuri suplementare</dt><dd>unghiuri cu suma măsurilor 180°</dd>
+<dt>unghiuri alterne interne</dt><dd>formate de două drepte cu o secantă, între drepte, de o parte și de alta a secantei; la drepte paralele sunt congruente</dd>
+<dt>centru de simetrie</dt><dd>punct față de care simetricul oricărui punct al figurii este tot în figură</dd>
+<dt>reciprocă</dt><dd>teorema în care ipoteza și concluzia își schimbă locurile</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="patrulaterul-convex.html">Lecția anterioară: Patrulaterul convex</a> · <a href="linia-mijlocie.html">Lecția următoare: Linia mijlocie în triunghi. Centrul de greutate</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+</body>
+</html>

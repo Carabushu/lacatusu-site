@@ -1,0 +1,18 @@
+nume: Matematică
+clasa: 7
+clasa_text: a VII-a
+clasa_css: mate
+culoare: "#0f6e78"
+profesor: matematică
+azi: Ce spun matematicienii
+descriere: Numere reale, ecuații, date, geometria patrulaterului și a cercului, asemănare și relații metrice, cu exerciții rezolvate pas cu pas.
+manual: E:\AI_Work\Manuale_Alternative\Input\Matematica_7 (pe calculatorul lui Ciprian)
+unitati:
+  - titlu: Mulțimea numerelor reale
+  - titlu: Ecuații și sisteme de ecuații liniare
+  - titlu: Elemente de organizare a datelor
+  - titlu: Patrulaterul
+    lectii: [patrulaterul-convex, paralelogramul, linia-mijlocie, dreptunghiul, rombul, patratul, trapezul, perimetre-arii, patrulaterul]
+  - titlu: Cercul
+  - titlu: Asemănarea triunghiurilor
+  - titlu: Relații metrice în triunghiul dreptunghic

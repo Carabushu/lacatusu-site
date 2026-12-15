@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trapezul: clasificare, proprietăți. Linia mijlocie în trapez</title>
+<meta name="description" content="Trapezul pentru clasa a VII-a: definiție, baze, laturi neparalele, trapezul dreptunghic, trapezul isoscel (unghiuri la bază congruente, diagonale congruente, axa de simetrie), linia mijlocie a trapezului (semisuma bazelor), segmentul dintre mijloacele diagonalelor (semidiferența bazelor), probleme rezolvate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="trapezul">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#definitie">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 4 · Lecția 7 din 8</p>
+<h1>Ce legătură are aparatul acrobaților de la circ cu geometria?</h1>
+<p>Afli ce este <strong>trapezul</strong>, ce sunt <strong>trapezul dreptunghic</strong> și <strong>trapezul isoscel</strong>, ce proprietăți au unghiurile și diagonalele lor și cum calculezi <strong>linia mijlocie</strong> a trapezului: <strong>media bazelor</strong>.</p>
+<div class="meta"><span>cam 35 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Un trapez isoscel cu baza mare jos și baza mică sus și linia mijlocie la jumătatea înălțimii">
+<path d="M40 300 L360 300 L280 100 L120 100Z" fill="rgba(255,255,255,.15)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+<path d="M80 200 L320 200" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="200" y="334" font-size="22">B (baza mare)</text><text x="200" y="88" font-size="22">b (baza mică)</text><text x="200" y="190" font-size="22" fill="#ffd166">(B + b) : 2</text><text x="200" y="385" font-size="26">linia mijlocie = media bazelor</text></g>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#definitie">Definiția</a><a href="#clasificare">Clasificare</a><a href="#isoscel">Trapezul isoscel</a><a href="#linia">Linia mijlocie</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Un trapez are bazele de 18 cm și 12 cm. Unești mijloacele laturilor neparalele. Cât de lung este segmentul?</p>
+<details><summary>a) 6 cm · b) 15 cm · c) 30 cm. Vezi răspunsul</summary>
+<p><strong>b) 15 cm.</strong> Segmentul este <strong>linia mijlocie</strong> a trapezului și are lungimea egală cu <strong>media bazelor</strong>: (18 + 12) : 2 = <strong>15 cm</strong>. Variantele „capcană” sunt diferența bazelor (6) și suma lor (30).</p>
+</details>
+
+<h2 id="definitie">Ce este trapezul</h2>
+<p>La circ, unii acrobați zboară pe un aparat format dintr-o bară și două corzi: privit din față, aparatul are două laturi paralele (bara și tavanul) și două neparalele. Aparatul se numește chiar <strong>trapez</strong>.</p>
+<div class="box"><h3>Definiția</h3><p><strong>Trapezul</strong> este patrulaterul care are <strong>două laturi paralele</strong> și <strong>celelalte două neparalele</strong>.</p></div>
+
+<div class="cards"><div><b>Bazele</b>laturile paralele; au lungimi diferite: <strong>baza mare</strong> (B) și <strong>baza mică</strong> (b).</div><div><b>Laturile neparalele</b>celelalte două laturi.</div><div><b>Exemplu</b>în trapezul ABCD cu AB ∥ CD și AB &gt; CD: AB e baza mare, CD baza mică, AD și BC laturile neparalele.</div></div>
+<p>Două proprietăți ale oricărui trapez (vin din unghiurile formate de paralele cu o secantă):</p>
+<div class="cards"><div><b>Teorema 1</b>unghiurile alăturate unei laturi neparalele sunt <strong>suplementare</strong>: ∢A + ∢D = 180°, ∢B + ∢C = 180°.</div><div><b>Teorema 2</b>fiecare diagonală face cu bazele <strong>unghiuri congruente</strong> (alterne interne): ∢BAC ≡ ∢ACD, ∢ABD ≡ ∢BDC.</div></div>
+<p>Cuvântul vine din grecescul <em>trapezion</em>, „măsuță”.</p>
+<div class="mini" data-at="definitie"></div>
+
+
+<h2 id="clasificare">Trapezul dreptunghic și trapezul isoscel</h2>
+<div class="cards"><div><b>Trapezul dreptunghic</b>o latură neparalelă este <strong>perpendiculară pe baze</strong>. Are două unghiuri drepte (dacă ∢A = 90°, atunci și ∢D = 180° − 90° = 90°).</div><div><b>Trapezul isoscel</b>are <strong>laturile neparalele congruente</strong>: AD ≡ BC.</div><div><b>Trapezul oarecare</b>nici dreptunghic, nici isoscel.</div></div>
+<p>E suficient ca trapezul să aibă <strong>un unghi drept</strong> ca să fie dreptunghic.</p>
+<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>În manual (și la test), un trapez are <strong>exact</strong> o pereche de laturi paralele; de aceea paralelogramul <strong>nu</strong> este trapez.</p></div><div><h3>Ce spun matematicienii</h3><p>În matematica de azi circulă două definiții. Cea „exclusivă” (exact o pereche de laturi paralele) e folosită și în multe școli din alte țări, dar matematicienii preferă de obicei definiția „incluzivă”: <strong>cel puțin</strong> o pereche de laturi paralele. După ea, orice paralelogram este și trapez, iar proprietățile trapezului (de exemplu linia mijlocie) rămân valabile și pentru paralelogram. Clasificările au variat încă din Antichitate: Euclid numea „trapezium” orice patrulater care nu intra în celelalte categorii ale lui. La test, folosește definiția din manual.</p></div></div>
+
+<div class="mini" data-at="clasificare"></div>
+
+
+<h2 id="isoscel">Proprietățile trapezului isoscel</h2>
+<div class="cards"><div><b>Teorema 3</b>într-un trapez isoscel, <strong>unghiurile alăturate unei baze sunt congruente</strong>: ∢A ≡ ∢B și ∢C ≡ ∢D.</div><div><b>Teorema 4</b>într-un trapez isoscel, <strong>diagonalele sunt congruente</strong>: AC ≡ BD.</div><div><b>Reciprocele</b>un trapez cu unghiurile de la o bază congruente sau cu diagonalele congruente este isoscel.</div></div>
+<p><strong>De ce teorema 3?</strong> Duci CE ∥ AD (E ∈ AB). AECD este paralelogram, deci CE = AD = BC: △CEB e isoscel, iar ∢CEB = ∢B. Dar ∢CEB = ∢A (corespondente), deci ∢A = ∢B.</p>
+<p><strong>De ce teorema 4?</strong> △ABD ≡ △BAC (L.U.L.: AD ≡ BC, ∢A ≡ ∢B, AB comună), deci BD ≡ AC.</p>
+<p>Consecințe: dacă O este intersecția diagonalelor, triunghiurile <strong>OAB și OCD sunt isoscele</strong>. Dreapta care unește <strong>mijloacele bazelor</strong> este <strong>axa de simetrie</strong> a trapezului isoscel (mediatoarea comună a bazelor).</p>
+<div class="box"><h3>Exemplu rezolvat: proiecțiile laturilor neparalele</h3><p>În trapezul isoscel ABCD (AB ∥ CD, AB &gt; CD), DE ⊥ AB și CF ⊥ AB. Arată că AE = BF = (AB − CD) : 2.</p>
+<p><strong>Rezolvare.</strong> DEFC este dreptunghi, deci EF = CD. △AED ≡ △BFC (ipotenuză AD ≡ BC și ∢A ≡ ∢B), deci AE = BF. Atunci AE + BF = AB − EF = AB − CD, deci <strong>AE = BF = (AB − CD) : 2</strong>.</p>
+<p>Exemplu numeric: AB = 16 cm, CD = 6 cm ⇒ AE = (16 − 6) : 2 = 5 cm. Dacă, în plus, ∢A = 45°, △AED este dreptunghic isoscel și înălțimea DE = AE = 5 cm.</p></div>
+
+<div class="mini" data-at="isoscel"></div>
+
+
+<h2 id="linia">Linia mijlocie a trapezului</h2>
+<div class="box"><h3>Definiția și teorema 5</h3><p><strong>Linia mijlocie a trapezului</strong> unește <strong>mijloacele laturilor neparalele</strong>. Ea este <strong>paralelă cu bazele</strong> și are lungimea egală cu <strong>semisuma bazelor</strong>: <strong>EF = (B + b) : 2</strong>.</p></div>
+<p><strong>De ce?</strong> Fie F mijlocul lui BC și DF ∩ AB = {G}. △DCF ≡ △GBF (U.L.U.), deci DF = FG și DC = BG. În △DAG, EF este linie mijlocie, deci EF ∥ AG și EF = AG : 2 = (AB + BG) : 2 = <strong>(AB + CD) : 2</strong>.</p>
+<div class="cards"><div><b>Mijloacele diagonalelor</b>M (al lui AC) și N (al lui BD) se află <strong>pe linia mijlocie</strong>.</div><div><b>MN = (B − b) : 2</b>segmentul dintre ele este <strong>semidiferența</strong> bazelor.</div><div><b>Reciproca</b>dacă E e mijlocul lui AD și EF ∥ AB (F ∈ BC), atunci F e mijlocul lui BC.</div></div>
+<p>De ce MN = (B − b) : 2? EM și FN sunt linii mijlocii în triunghiurile ADC și BCD, deci EM = FN = b : 2. Atunci MN = EF − EM − FN = (B + b) : 2 − b = (B − b) : 2.</p>
+<div class="lab" id="lab-trapez">
+<h3>Laborator: mută baza mică</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocări</button></div>
+<svg viewBox="0 0 400 250" role="img" aria-label="Un trapez ABCD cu baza mare AB fixă; vârfurile C și D ale bazei mici se pot trage stânga-dreapta; se văd linia mijlocie și mijloacele diagonalelor" style="touch-action:none;max-width:560px;margin:0 auto"></svg>
+<div class="tabs" style="margin-top:8px"><button data-c="0" data-d="-1">D ←</button><button data-c="0" data-d="1">D →</button><button data-c="1" data-d="-1">C ←</button><button data-c="1" data-d="1">C →</button></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">AB = 10 cm, înălțimea = 5 cm. Vârfurile C și D sar din centimetru în centimetru (trage de ele sau folosește butoanele).</p>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const dist = (P, Q) => Math.hypot(P[0] - Q[0], P[1] - Q[1]);
+const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
+const angAt = (P, Q, R) => { let a = Math.abs(Math.atan2(P[1] - Q[1], P[0] - Q[0]) - Math.atan2(R[1] - Q[1], R[0] - Q[0])) * 180 / Math.PI; return a > 180 ? 360 - a : a; };
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+function dragger(svg, pts, cb, lim) {
+  let act = -1;
+  const pos = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; };
+  svg.addEventListener('pointerdown', e => { const q = pos(e); let best = -1, bd = 36; pts.forEach((p, i) => { const d = dist(p, q); if (d < bd && (!lim || lim(i, q) !== null)) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; let q = pos(e); q = [Math.max(12, Math.min(388, q[0])), Math.max(12, Math.min(+svg.viewBox.baseVal.height - 12, q[1]))]; if (lim) q = lim(act, q); if (q) { pts[act] = q; cb(); } });
+  const up = () => { if (act >= 0) { act = -1; cb(true); } };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const lab = document.getElementById('lab-trapez'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const U = 28, X0 = 60, Y0 = 200, H = 5;
+let d = 2, c = 7, mode = 'ex', ci = 0, done = false;
+const px = (x, y) => [X0 + x * U, Y0 - y * U];
+const pts = [px(d, H), px(c, H)];
+const CH = [
+  ['Fă un trapez <b>isoscel</b> (laturile neparalele egale).', () => d === 10 - c, 'D și C sunt la fel de departe de capetele bazei mari: AD = BC, iar unghiurile de la bază sunt egale.'],
+  ['Fă un trapez <b>dreptunghic</b>.', () => d === 0 || c === 10, 'O latură neparalelă e perpendiculară pe baze: trapezul are două unghiuri drepte.'],
+  ['Fă un trapez cu <b>linia mijlocie de 8 cm</b>.', () => (10 + c - d) === 16, '(10 + 6) : 2 = 8: baza mică trebuie să aibă 6 cm.'],
+  ['Fă un trapez în care segmentul dintre <b>mijloacele diagonalelor</b> are <b>2 cm</b>.', () => (10 - (c - d)) === 4, '(10 − 6) : 2 = 2: tot baza mică de 6 cm.'],
+  ['Fă un trapez <b>isoscel</b> cu <b>linia mijlocie de 7 cm</b>.', () => d === 10 - c && c - d === 4, 'Baza mică = 2 · 7 − 10 = 4 cm, așezată simetric: D la 3 cm, C la 7 cm.'],
+  ['Fă un trapez <b>dreptunghic</b> cu <b>baza mică de 3 cm</b>.', () => (d === 0 || c === 10) && c - d === 3, 'Linia mijlocie: (10 + 3) : 2 = 6,5 cm.']
+];
+function draw(end) {
+  pts[0] = px(d, H); pts[1] = px(c, H);
+  const A = px(0, 0), B = px(10, 0), C = pts[1], D = pts[0], b = c - d;
+  const E = mid(A, D), F = mid(B, C), M = mid(A, C), N = mid(B, D);
+  const par = b === 10, iso = d === 10 - c, dr = d === 0 || c === 10;
+  let g = `<polygon points="${[A, B, C, D].map(p => p.join(',')).join(' ')}" fill="${par ? 'rgba(179,38,30,.12)' : 'rgba(15,110,120,.15)'}" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>`;
+  g += `<g stroke="var(--mute)" stroke-width="1.5" stroke-dasharray="4 5"><line x1="${A[0]}" y1="${A[1]}" x2="${C[0]}" y2="${C[1]}"/><line x1="${B[0]}" y1="${B[1]}" x2="${D[0]}" y2="${D[1]}"/></g>`;
+  g += `<line x1="${E[0]}" y1="${E[1]}" x2="${F[0]}" y2="${F[1]}" stroke="#c1121f" stroke-width="4"/><line x1="${M[0]}" y1="${M[1]}" x2="${N[0]}" y2="${N[1]}" stroke="#d4a017" stroke-width="6"/>`;
+  [[E, 'E'], [F, 'F'], [M, 'M'], [N, 'N']].forEach(([p, n], i) => g += `<circle cx="${p[0]}" cy="${p[1]}" r="4" fill="${i < 2 ? '#c1121f' : '#b8860b'}"/>` + T(p[0] + (i === 0 ? -14 : i === 1 ? 14 : 0), p[1] + (i < 2 ? 5 : 20), n, `font-size="14" font-weight="700" text-anchor="middle" fill="${i < 2 ? '#c1121f' : '#b8860b'}"`));
+  if (dr) { const P = d === 0 ? A : B, s = d === 0 ? 1 : -1; g += `<path d="M${P[0] + s * 12} ${P[1]} V${P[1] - 12} H${P[0]}" fill="none" stroke="currentColor" stroke-width="2"/>`; }
+  [[A, 'A', -14, 18], [B, 'B', 14, 18], [C, 'C', 12, -10], [D, 'D', -12, -10]].forEach(([p, n, dx, dy]) => g += T(p[0] + dx, p[1] + dy, n, 'font-size="17" font-weight="700" text-anchor="middle" fill="currentColor"'));
+  g += [D, C].map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="11" fill="var(--acc)" stroke="#fff" stroke-width="2"/>`).join('');
+  svg.innerHTML = g;
+  let t = par ? NO('Baza „mică” a ajuns cât baza mare: ABCD este acum un paralelogram, nu un trapez (la trapez, bazele au lungimi diferite).') :
+    `Baza mare AB = <b>10 cm</b>, baza mică DC = <b>${b} cm</b>` + (iso ? ' · trapez <b>isoscel</b> (AD = BC, diagonale egale)' : dr ? ' · trapez <b>dreptunghic</b>' : ' · trapez <b>oarecare</b>') +
+    `<br><span style="color:#c1121f">Linia mijlocie EF</span> = (10 + ${b}) : 2 = <b>${f1((10 + b) / 2)} cm</b> (media bazelor)<br><span style="color:#b8860b">Segmentul MN</span> dintre mijloacele diagonalelor = (10 − ${b}) : 2 = <b>${f1((10 - b) / 2)} cm</b> (stă pe linia mijlocie)`;
+  if (mode === 'pr') { const ch = CH[ci % CH.length]; if (!par && ch[1]() && end) done = true; t = `<b>Provocarea ${ci + 1}:</b> ${ch[0]}<br>` + t + (done ? `<br>${OK('Reușit!')} ${ch[2]} <button data-nx>Altă provocare</button>` : ''); }
+  out.innerHTML = t;
+  const nb = out.querySelector('[data-nx]'); if (nb) nb.onclick = () => { ci++; done = false; d = 2; c = 7; draw(); };
+}
+dragger(svg, pts, end => { d = Math.round((pts[0][0] - X0) / U); c = Math.round((pts[1][0] - X0) / U); draw(end); }, (i, q) => {
+  const x = Math.max(-1, Math.min(11, Math.round((q[0] - X0) / U)));
+  if (i === 0 ? x >= c : x <= d) return null;
+  return px(x, H);
+});
+lab.querySelectorAll('[data-c]').forEach(bt => bt.onclick = () => { const k = +bt.dataset.c, s = +bt.dataset.d; if (k === 0) d = Math.max(-1, Math.min(c - 1, d + s)); else c = Math.min(11, Math.max(d + 1, c + s)); draw(true); });
+modes(lab, m => { mode = m; ci = 0; done = false; d = 2; c = 7; draw(); });
+draw();
+}
+</script>
+
+
+<div class="mini" data-at="linia"></div>
+
+
+<h2 id="probleme">Probleme ca la test</h2>
+<div class="box"><h3>Exemplu rezolvat: unghiurile trapezului isoscel</h3><p>În trapezul isoscel ABCD (AB ∥ CD), ∢A = 4 · ∢D. Află unghiurile.</p>
+<p><strong>Rezolvare.</strong> ∢A + ∢D = 180° (alăturate laturii neparalele AD), deci 5 · ∢D = 180°, <strong>∢D = 36°</strong>, <strong>∢A = 144°</strong>. Fiind isoscel, ∢B = ∢A = 144° și ∢C = ∢D = 36°.</p></div>
+
+<div class="box"><h3>Exemplu rezolvat: baza mică din linia mijlocie</h3><p>Într-un trapez, linia mijlocie are 20 cm, iar baza mare 28 cm. Află baza mică.</p>
+<p><strong>Rezolvare.</strong> (28 + b) : 2 = 20, deci 28 + b = 40 și <strong>b = 12 cm</strong>.</p></div>
+
+<div class="box"><h3>Exemplu rezolvat: trapez cu trei laturi egale</h3><p>În trapezul ABCD (AB ∥ CD), AD = DC = CB și ∢B = 60°, iar linia mijlocie are 12 cm. Află perimetrul.</p>
+<p><strong>Rezolvare.</strong> Fie AD = DC = CB = x. Trapezul e isoscel (AD = BC), deci ∢A = 60°. Duci CE ∥ AD (E ∈ AB): AECD e paralelogram (AE = x, CE = x), iar △CEB are CE = CB și ∢B = 60°, deci e echilateral: EB = x. Atunci AB = 2x. Linia mijlocie: (2x + x) : 2 = 12, deci 3x = 24, <strong>x = 8 cm</strong>. Perimetrul: 8 + 8 + 8 + 16 = <strong>40 cm</strong>.</p></div>
+
+<div class="box"><h3>Știai că…</h3><p>Francezul <strong>Jules Léotard</strong> a prezentat primul număr de <strong>trapez zburător</strong> pe 12 noiembrie 1859, la Cirque Napoléon din Paris, apoi, în 1861, la sala Alhambra din Londra. Tot după numele lui se numește și costumul mulat al gimnaștilor, „leotard”.</p></div>
+
+<div class="box ro" id="romania"><h3>Canalul Dunăre–Marea Neagră, văzut „în secțiune”</h3><p>Pe brațul principal, lung de 64,4 km, canalul are adâncimea de 7 m, o lățime de 70 m la fund și de 90–120 m la suprafață. Pe porțiunea cea mai îngustă, dacă îl „tai” transversal, obții un <strong>model simplificat de trapez isoscel</strong>: baza mică 70 m (fundul), baza mare 90 m (oglinda apei) și înălțimea 7 m. Linia mijlocie, adică lățimea apei la 3,5 m adâncime în acest model, ar fi (90 + 70) : 2 = <strong>80 m</strong>.</p></div>
+
+
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Trapez</strong> = patrulater cu două laturi paralele (<strong>bazele</strong>, de lungimi diferite) și două neparalele.</li>
+<li>În orice trapez, unghiurile alăturate unei laturi neparalele sunt <strong>suplementare</strong>.</li>
+<li><strong>Trapez dreptunghic</strong>: o latură neparalelă e perpendiculară pe baze (are două unghiuri drepte).</li>
+<li><strong>Trapez isoscel</strong>: laturile neparalele egale ⇔ unghiurile de la o bază egale ⇔ diagonalele egale; are o axă de simetrie.</li>
+<li><strong>Linia mijlocie</strong> unește mijloacele laturilor neparalele: <strong>EF = (B + b) : 2</strong>, paralelă cu bazele.</li>
+<li>Segmentul dintre <strong>mijloacele diagonalelor</strong>: <strong>(B − b) : 2</strong>; în trapezul isoscel, <strong>AE = (B − b) : 2</strong> (proiecția laturii neparalele).</li>
+</ol>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Linia mijlocie a trapezului este jumătate din baza mare.”</s> <strong>Este <strong>media bazelor</strong>: (B + b) : 2.</strong></li>
+<li><s>„Paralelogramul este un trapez.”</s> <strong>După definiția din manual, trapezul are <strong>exact</strong> două laturi paralele, deci paralelogramul nu este trapez.</strong></li>
+<li><s>„În orice trapez diagonalele sunt egale.”</s> <strong>Doar în trapezul <strong>isoscel</strong>.</strong></li>
+<li><s>„Trapezul dreptunghic are un singur unghi drept.”</s> <strong>Are <strong>două</strong>: dacă ∢A = 90°, atunci și ∢D = 90°.</strong></li>
+<li><s>„Segmentul dintre mijloacele diagonalelor este (B + b) : 2.”</s> <strong>Acela este <strong>(B − b) : 2</strong>; (B + b) : 2 este linia mijlocie.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u4.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 4).</p>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 4, Lecția 7 „Trapezul: clasificare, proprietăți. Linia mijlocie în trapez”.</li>
+<li><a href="https://en.wikipedia.org/wiki/Trapezoid">Trapezoid</a> (Wikipedia): originea cuvântului (<em>trapezion</em>, „măsuță”), Euclid, definiția exclusivă și cea inclusivă.</li>
+<li><a href="https://en.wikipedia.org/wiki/Jules_L%C3%A9otard">Jules Léotard</a> (Wikipedia): primul trapez zburător, 12 noiembrie 1859, Cirque Napoléon; Alhambra, Londra, 1861.</li>
+<li><a href="https://ro.wikipedia.org/wiki/Canalul_Dun%C4%83re%E2%80%93Marea_Neagr%C4%83">Canalul Dunăre–Marea Neagră</a> (Wikipedia): 64,4 km, adâncime 7 m, lățime 70 m la bază și 90–120 m la suprafață.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>trapez</dt><dd>patrulater cu două laturi paralele și două neparalele</dd>
+<dt>baze</dt><dd>laturile paralele ale trapezului (baza mare B, baza mică b)</dd>
+<dt>trapez isoscel</dt><dd>trapez cu laturile neparalele congruente</dd>
+<dt>trapez dreptunghic</dt><dd>trapez cu o latură neparalelă perpendiculară pe baze</dd>
+<dt>linia mijlocie a trapezului</dt><dd>segmentul care unește mijloacele laturilor neparalele; = (B + b) : 2</dd>
+<dt>semisumă</dt><dd>jumătatea sumei: (B + b) : 2</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="patratul.html">Lecția anterioară: Pătratul</a> · <a href="perimetre-arii.html">Lecția următoare: Perimetre și arii</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+</body>
+</html>

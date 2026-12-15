@@ -1,0 +1,141 @@
+slug: patrulaterul
+titlu: "Recapitulare: Patrulaterul"
+eticheta: "Matematică · Unitatea 4 · Recapitulare"
+intrebare: "Ești gata de testul despre patrulatere?"
+intro: "Toată unitatea pe o singură pagină: patrulaterul convex, paralelogramul și „familia” lui (dreptunghi, romb, pătrat), linia mijlocie, centrul de greutate, trapezul, perimetrele și ariile. La final găsești **10 teste cu notă**, ca la școală."
+durata: cam 30 de minute
+descriere: "Recapitulare pentru unitatea Patrulaterul, matematică clasa a VII-a: tabelul proprietăților paralelogramului, dreptunghiului, rombului, pătratului și trapezului, formulele de perimetru și arie, cum arată testul, probleme rezolvate pas cu pas, legătura spre testele recapitulative."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Familia patrulaterelor: paralelogram, dreptunghi, romb, pătrat și trapez desenate unul lângă altul">
+  <g fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="5" stroke-linejoin="round">
+  <path d="M40 150 L150 150 L180 70 L70 70Z"/>
+  <rect x="220" y="70" width="140" height="80"/>
+  <path d="M40 260 L100 205 L160 260 L100 315Z"/>
+  <rect x="190" y="200" width="70" height="70"/>
+  <path d="M285 270 L375 270 L350 200 L310 200Z"/>
+  </g>
+  <text x="200" y="370" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle">Patrulaterul</text>
+  </svg>
+ghiceste:
+  intrebare: "Care dintre aceste afirmații este FALSĂ?"
+  variante: "a) Orice pătrat este romb · b) Diagonalele oricărui paralelogram sunt congruente · c) Linia mijlocie a trapezului este media bazelor"
+  raspuns: |
+    **b)** Diagonalele unui paralelogram **se înjumătățesc**, dar sunt congruente doar la dreptunghi (și pătrat). Celelalte două sunt adevărate. Dacă ai ezitat, completează tabelul din laboratorul de mai jos.
+sectiuni:
+- id: notiuni
+  titlu: "Tot ce trebuie să știi, într-un tabel"
+  toc: Noțiuni
+  md: |
+    | Figura | Definiția | Proprietăți caracteristice | Lecția |
+    |---|---|---|---|
+    | **Patrulater convex** | dreapta prin oricare două vârfuri alăturate nu separă celelalte două | ∢A + ∢B + ∢C + ∢D = 360° | [L1](patrulaterul-convex.html) |
+    | **Paralelogram** | laturile opuse paralele | laturi opuse egale; unghiuri opuse egale, alăturate suplementare; diagonalele se înjumătățesc | [L2](paralelogramul.html) |
+    | **Linia mijlocie în △** | unește mijloacele a două laturi | paralelă cu a treia latură și jumătate din ea | [L3](linia-mijlocie.html) |
+    | **Centrul de greutate G** | intersecția medianelor | AG = 2/3 · AD, GD = 1/3 · AD | [L3](linia-mijlocie.html) |
+    | **Dreptunghi** | paralelogram cu un unghi drept | toate unghiurile drepte; diagonalele egale | [L4](dreptunghiul.html) |
+    | **Romb** | paralelogram cu două laturi consecutive egale | toate laturile egale; diagonalele perpendiculare și bisectoare | [L5](rombul.html) |
+    | **Pătrat** | dreptunghi cu două laturi consecutive egale | e și dreptunghi, și romb; 4 axe de simetrie | [L6](patratul.html) |
+    | **Trapez** | două laturi paralele, două neparalele | isoscel: unghiurile de la bază egale, diagonalele egale; linia mijlocie = (B + b) : 2 | [L7](trapezul.html) |
+
+    **Cum demonstrezi** că un patrulater convex e…
+
+    :::cards
+    **paralelogram** laturi opuse paralele; sau laturi opuse egale; sau o pereche paralelă și egală; sau unghiuri opuse egale; sau diagonale cu același mijloc.
+    **dreptunghi** paralelogram cu un unghi drept; sau trei unghiuri drepte; sau paralelogram cu diagonale egale.
+    **romb** paralelogram cu două laturi consecutive egale; sau toate laturile egale; sau paralelogram cu diagonale perpendiculare; sau paralelogram cu o diagonală bisectoare.
+    **pătrat** dreptunghi cu laturi consecutive egale; sau romb cu un unghi drept; sau dreptunghi cu diagonale perpendiculare; sau romb cu diagonale egale.
+    **trapez isoscel** trapez cu laturile neparalele egale; sau cu unghiurile de la o bază egale; sau cu diagonalele egale.
+    :::
+
+    [[mini]]
+- id: formule
+  titlu: "Formulele de perimetru și arie"
+  toc: Formule
+  md: |
+    | Figura | Perimetrul | Aria |
+    |---|---|---|
+    | triunghi | a + b + c | b · h : 2 (dreptunghic: c₁ · c₂ : 2) |
+    | dreptunghi | 2 · (L + l) | L · l |
+    | pătrat | 4 · l | l² = d² : 2 |
+    | paralelogram | 2 · (a + b) | b · h |
+    | romb | 4 · l | l · h = d₁ · d₂ : 2 |
+    | trapez | B + b + cele două laturi neparalele | (B + b) · h : 2 = linia mijlocie · h |
+
+    Unghiurile de care ai nevoie des: în dreptunghic cu un unghi de **30°**, cateta opusă e **jumătate din ipotenuză**; cu un unghi de **45°**, triunghiul e **isoscel**; cu **60°** și două laturi egale, triunghiul e **echilateral**.
+
+    [[lab tabel]]
+
+    [[mini]]
+- id: testul
+  titlu: "Cum arată testul"
+  toc: Testul
+  md: |
+    Evaluarea unității din manual are întrebări **cu variante** (alegi răspunsul corect), **adevărat/fals**, **asocieri** (formula cu figura), **completări** cu numere și **probleme** cu rezolvare completă. Testele de pe site au aceeași structură: I. alegere (4 × 0,75 p), II. adevărat/fals (3 × 0,5 p), III. completare (1,5 p), IV. asociere (1,5 p), V. aplicație (1,5 p) și 1 punct din oficiu.
+
+    :::box Exemplu rezolvat: arie dintr-un pătrat
+    Pătratul ABCD are AB = 10 cm, iar M și P sunt mijloacele laturilor DC și BC. a) Află aria triunghiului ADM. b) Află aria patrulaterului AMPB.
+
+    **Rezolvare.**
+
+    - a) △ADM e dreptunghic în D, cu catetele AD = 10 cm și DM = 5 cm: A(ADM) = 10 · 5 : 2 = **25 cm²**.
+    - b) A(AMPB) = A(ABCD) − A(ADM) − A(MCP). △MCP e dreptunghic în C, cu catetele de 5 cm: A(MCP) = 5 · 5 : 2 = 12,5 cm². Deci A(AMPB) = 100 − 25 − 12,5 = **62,5 cm²**.
+    :::
+
+    :::box Exemplu rezolvat: trapez cu un paralelogram ascuns
+    În trapezul ABCD, AB ∥ CD, AB = 6 cm, DC = 14 cm, ∢C = 30° și AD ⊥ BC. E este pe latura CD, cu CE = 6 cm. a) Arată că ABCE este paralelogram. b) Află AD.
+
+    **Rezolvare.**
+
+    - a) AB ∥ CE (sunt pe bazele trapezului) și AB = CE = 6 cm: o pereche de laturi opuse paralele și egale, deci **ABCE este paralelogram**.
+    - b) Atunci AE ∥ BC, iar AD ⊥ BC, deci AD ⊥ AE: △DAE este dreptunghic în A. DE = 14 − 6 = 8 cm, iar ∢AED = ∢BCD = 30° (unghiuri corespondente). Cateta opusă unghiului de 30° e jumătate din ipotenuză: **AD = 8 : 2 = 4 cm**.
+    :::
+
+    :::box Sfaturi pentru test
+    - Fă **întotdeauna desenul** și scrie pe el datele (unghiuri, lungimi, semnele ∥ și ⊥).
+    - Când ți se cere „Arătați că… este paralelogram/romb/…”, scrie explicit **ce condiție** folosești, ca în tabelul de mai sus.
+    - La arii, întreabă-te: **care e baza și care e înălțimea corespunzătoare?** Dacă nu știi înălțimea, caut-o cu un unghi de 30° sau 45°.
+    - Verifică rezultatul: suma unghiurilor 360°, înălțimea mai mică decât latura oblică.
+    :::
+
+    Gata? Dă un [test recapitulativ cu notă](teste-u4.html): 10 teste diferite, a câte 10 întrebări.
+
+    [[mini]]
+pe_scurt:
+- "Suma unghiurilor patrulaterului convex: **360°**."
+- "**Paralelogram**: laturi opuse paralele și egale, unghiuri opuse egale, alăturate suplementare, diagonale care se înjumătățesc."
+- "**Dreptunghi** (+ unghiuri drepte, diagonale egale), **romb** (+ laturi egale, diagonale perpendiculare și bisectoare), **pătrat** (toate)."
+- "**Linia mijlocie**: în triunghi = latura paralelă : 2; în trapez = (B + b) : 2. **G** pe mediană la 2/3 de vârf."
+- "**Trapez isoscel**: unghiurile de la bază egale, diagonalele egale, o axă de simetrie."
+- "**Arii**: triunghi b · h : 2, paralelogram b · h, romb d₁ · d₂ : 2, trapez (B + b) · h : 2."
+greseli:
+- ["Diagonalele oricărui paralelogram sunt egale.", "Doar la dreptunghi și pătrat; în general doar se înjumătățesc."]
+- ["Un patrulater cu diagonalele perpendiculare este romb.", "Trebuie să fie **paralelogram** cu diagonalele perpendiculare."]
+- ["G este mijlocul medianei.", "G este la **2/3** de vârf."]
+- ["Aria rombului = d₁ · d₂.", "A = d₁ · d₂ **: 2**."]
+- ["Paralelogramul este un trapez (la test).", "După manual, trapezul are **exact** două laturi paralele."]
+glosar:
+- [patrulater convex, "dreapta prin două vârfuri alăturate nu separă celelalte două"]
+- [paralelogram, "patrulater cu laturile opuse paralele"]
+- [linie mijlocie, "segment care unește mijloacele a două laturi (triunghi) sau ale laturilor neparalele (trapez)"]
+- [centru de greutate, "intersecția medianelor unui triunghi"]
+- [figuri echivalente, "figuri cu aceeași arie"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 4 „Patrulaterul”, lecțiile 1–8 și „Recapitulare și evaluare”."
+- "Sursele verificate pentru fiecare lecție sunt trecute în paginile lecțiilor."
+linkuri_subsol:
+- [perimetre-arii.html, "Lecția anterioară: Perimetre și arii"]
+- [teste-u4.html, "Testele recapitulative ale unității"]
+intrebari:
+- {id: "m4z-m1", at: notiuni, sec: notiuni, t: mcq, q: "Un paralelogram cu diagonalele congruente și perpendiculare este:", o: ["dreptunghi", "romb", "pătrat", "trapez isoscel"], a: 2, e: "Diagonale congruente ⇒ dreptunghi; perpendiculare ⇒ romb; amândouă ⇒ pătrat."}
+- {id: "m4z-m2", at: notiuni, sec: notiuni, t: num, q: "Linia mijlocie a unui trapez este de 10 cm, iar baza mare de 12 cm. Câți centimetri are baza mică?", a: 8, e: "(12 + b) : 2 = 10 ⇒ b = 8 cm."}
+- {id: "m4z-m3", at: formule, sec: formule, t: num, q: "Aria unui romb cu diagonalele de 12 cm și 6 cm este (în cm²):", a: 36, e: "12 · 6 : 2 = 36 cm²."}
+- {id: "m4z-m4", at: formule, sec: formule, t: num, q: "Un pătrat are aria 49 cm². Câți centimetri are latura?", a: 7, e: "l² = 49, deci l = 7 cm."}
+- {id: "m4z-m5", at: testul, sec: testul, t: num, q: "Pătratul ABCD are AB = 8 cm, iar M este mijlocul lui DC. Câți cm² are triunghiul ADM?", a: 16, e: "Catetele AD = 8 cm și DM = 4 cm: A = 8 · 4 : 2 = 16 cm²."}
+- {id: "m4z-1", at: final, sec: notiuni, t: num, q: "G este centrul de greutate al △ABC și AG = 12 cm, unde AM e mediană. Câți centimetri are AM?", a: 18, e: "AG = 2/3 · AM ⇒ AM = 12 · 3 : 2 = 18 cm."}
+- {id: "m4z-2", at: final, sec: notiuni, t: num, q: "În paralelogramul ABCD, ∢A = 100°. Câte grade are ∢D?", a: 80, e: "∢A și ∢D sunt alăturate: 180° − 100° = 80°."}
+- {id: "m4z-3", at: final, sec: notiuni, t: num, q: "Un triunghi are perimetrul de 30 cm. Câți centimetri are perimetrul triunghiului format de liniile lui mijlocii?", a: 15, e: "Perimetrul se înjumătățește: 15 cm."}
+- {id: "m4z-4", at: final, sec: notiuni, t: tf, q: "Centrul de greutate al unui triunghi este mijlocul unei mediane.", a: false, e: "G este la 2/3 de vârf și la 1/3 de mijlocul laturii."}
+- {id: "m4z-5", at: final, sec: notiuni, t: num, q: "Câte axe de simetrie are un trapez isoscel?", a: 1, e: "Una: dreapta care unește mijloacele bazelor."}
+- {id: "m4z-6", at: final, sec: formule, t: num, q: "Un romb și un pătrat sunt echivalente. Pătratul are aria 144 cm², iar o diagonală a rombului are 9 cm. Câți centimetri are cealaltă diagonală?", a: 32, e: "d₁ · d₂ : 2 = 144 ⇒ 9 · d₂ = 288 ⇒ d₂ = 32 cm."}
+- {id: "m4z-7", at: final, sec: testul, t: num, q: "În rombul ABCD, ∢BCD = 30° și AB = 14 cm. Câți centimetri are distanța de la D la dreapta BC?", a: 7, e: "În triunghiul dreptunghic format de perpendiculara din D pe BC și latura DC = 14 cm, unghiul de 30° e în C, deci distanța = 14 : 2 = 7 cm."}
+- {id: "m4z-8", at: final, sec: formule, t: match, q: "Potrivește formula cu figura.", pairs: [["L · l", "aria dreptunghiului"], ["d₁ · d₂ : 2", "aria rombului"], ["(B + b) · h : 2", "aria trapezului"], ["4 · l", "perimetrul pătratului"]], e: "Formulele din tabelul de mai sus."}

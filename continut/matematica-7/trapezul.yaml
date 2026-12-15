@@ -1,0 +1,186 @@
+slug: trapezul
+titlu: "Trapezul: clasificare, proprietăți. Linia mijlocie în trapez"
+eticheta: "Matematică · Unitatea 4 · Lecția 7 din 8"
+intrebare: "Ce legătură are aparatul acrobaților de la circ cu geometria?"
+intro: "Afli ce este **trapezul**, ce sunt **trapezul dreptunghic** și **trapezul isoscel**, ce proprietăți au unghiurile și diagonalele lor și cum calculezi **linia mijlocie** a trapezului: **media bazelor**."
+durata: cam 35 de minute
+descriere: "Trapezul pentru clasa a VII-a: definiție, baze, laturi neparalele, trapezul dreptunghic, trapezul isoscel (unghiuri la bază congruente, diagonale congruente, axa de simetrie), linia mijlocie a trapezului (semisuma bazelor), segmentul dintre mijloacele diagonalelor (semidiferența bazelor), probleme rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un trapez isoscel cu baza mare jos și baza mică sus și linia mijlocie la jumătatea înălțimii">
+  <path d="M40 300 L360 300 L280 100 L120 100Z" fill="rgba(255,255,255,.15)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M80 200 L320 200" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="200" y="334" font-size="22">B (baza mare)</text><text x="200" y="88" font-size="22">b (baza mică)</text><text x="200" y="190" font-size="22" fill="#ffd166">(B + b) : 2</text><text x="200" y="385" font-size="26">linia mijlocie = media bazelor</text></g>
+  </svg>
+ghiceste:
+  intrebare: "Un trapez are bazele de 18 cm și 12 cm. Unești mijloacele laturilor neparalele. Cât de lung este segmentul?"
+  variante: "a) 6 cm · b) 15 cm · c) 30 cm"
+  raspuns: |
+    **b) 15 cm.** Segmentul este **linia mijlocie** a trapezului și are lungimea egală cu **media bazelor**: (18 + 12) : 2 = **15 cm**. Variantele „capcană” sunt diferența bazelor (6) și suma lor (30).
+toc_extra:
+- [probleme, romania, În România]
+sectiuni:
+- id: definitie
+  titlu: "Ce este trapezul"
+  toc: Definiția
+  md: |
+    La circ, unii acrobați zboară pe un aparat format dintr-o bară și două corzi: privit din față, aparatul are două laturi paralele (bara și tavanul) și două neparalele. Aparatul se numește chiar **trapez**.
+
+    :::box Definiția
+    **Trapezul** este patrulaterul care are **două laturi paralele** și **celelalte două neparalele**.
+    :::
+
+    :::cards
+    **Bazele** laturile paralele; au lungimi diferite: **baza mare** (B) și **baza mică** (b).
+    **Laturile neparalele** celelalte două laturi.
+    **Exemplu** în trapezul ABCD cu AB ∥ CD și AB > CD: AB e baza mare, CD baza mică, AD și BC laturile neparalele.
+    :::
+
+    Două proprietăți ale oricărui trapez (vin din unghiurile formate de paralele cu o secantă):
+
+    :::cards
+    **Teorema 1** unghiurile alăturate unei laturi neparalele sunt **suplementare**: ∢A + ∢D = 180°, ∢B + ∢C = 180°.
+    **Teorema 2** fiecare diagonală face cu bazele **unghiuri congruente** (alterne interne): ∢BAC ≡ ∢ACD, ∢ABD ≡ ∢BDC.
+    :::
+
+    Cuvântul vine din grecescul *trapezion*, „măsuță”.
+
+    [[mini]]
+- id: clasificare
+  titlu: "Trapezul dreptunghic și trapezul isoscel"
+  toc: Clasificare
+  md: |
+    :::cards
+    **Trapezul dreptunghic** o latură neparalelă este **perpendiculară pe baze**. Are două unghiuri drepte (dacă ∢A = 90°, atunci și ∢D = 180° − 90° = 90°).
+    **Trapezul isoscel** are **laturile neparalele congruente**: AD ≡ BC.
+    **Trapezul oarecare** nici dreptunghic, nici isoscel.
+    :::
+
+    E suficient ca trapezul să aibă **un unghi drept** ca să fie dreptunghic.
+
+    :::test
+    În manual (și la test), un trapez are **exact** o pereche de laturi paralele; de aceea paralelogramul **nu** este trapez.
+    ---
+    În matematica de azi circulă două definiții. Cea „exclusivă” (exact o pereche de laturi paralele) e folosită și în multe școli din alte țări, dar matematicienii preferă de obicei definiția „incluzivă”: **cel puțin** o pereche de laturi paralele. După ea, orice paralelogram este și trapez, iar proprietățile trapezului (de exemplu linia mijlocie) rămân valabile și pentru paralelogram. Clasificările au variat încă din Antichitate: Euclid numea „trapezium” orice patrulater care nu intra în celelalte categorii ale lui. La test, folosește definiția din manual.
+    :::
+
+    [[mini]]
+- id: isoscel
+  titlu: "Proprietățile trapezului isoscel"
+  toc: Trapezul isoscel
+  md: |
+    :::cards
+    **Teorema 3** într-un trapez isoscel, **unghiurile alăturate unei baze sunt congruente**: ∢A ≡ ∢B și ∢C ≡ ∢D.
+    **Teorema 4** într-un trapez isoscel, **diagonalele sunt congruente**: AC ≡ BD.
+    **Reciprocele** un trapez cu unghiurile de la o bază congruente sau cu diagonalele congruente este isoscel.
+    :::
+
+    **De ce teorema 3?** Duci CE ∥ AD (E ∈ AB). AECD este paralelogram, deci CE = AD = BC: △CEB e isoscel, iar ∢CEB = ∢B. Dar ∢CEB = ∢A (corespondente), deci ∢A = ∢B.
+
+    **De ce teorema 4?** △ABD ≡ △BAC (L.U.L.: AD ≡ BC, ∢A ≡ ∢B, AB comună), deci BD ≡ AC.
+
+    Consecințe: dacă O este intersecția diagonalelor, triunghiurile **OAB și OCD sunt isoscele**. Dreapta care unește **mijloacele bazelor** este **axa de simetrie** a trapezului isoscel (mediatoarea comună a bazelor).
+
+    :::box Exemplu rezolvat: proiecțiile laturilor neparalele
+    În trapezul isoscel ABCD (AB ∥ CD, AB > CD), DE ⊥ AB și CF ⊥ AB. Arată că AE = BF = (AB − CD) : 2.
+
+    **Rezolvare.** DEFC este dreptunghi, deci EF = CD. △AED ≡ △BFC (ipotenuză AD ≡ BC și ∢A ≡ ∢B), deci AE = BF. Atunci AE + BF = AB − EF = AB − CD, deci **AE = BF = (AB − CD) : 2**.
+
+    Exemplu numeric: AB = 16 cm, CD = 6 cm ⇒ AE = (16 − 6) : 2 = 5 cm. Dacă, în plus, ∢A = 45°, △AED este dreptunghic isoscel și înălțimea DE = AE = 5 cm.
+    :::
+
+    [[mini]]
+- id: linia
+  titlu: "Linia mijlocie a trapezului"
+  toc: Linia mijlocie
+  md: |
+    :::box Definiția și teorema 5
+    **Linia mijlocie a trapezului** unește **mijloacele laturilor neparalele**. Ea este **paralelă cu bazele** și are lungimea egală cu **semisuma bazelor**: **EF = (B + b) : 2**.
+    :::
+
+    **De ce?** Fie F mijlocul lui BC și DF ∩ AB = {G}. △DCF ≡ △GBF (U.L.U.), deci DF = FG și DC = BG. În △DAG, EF este linie mijlocie, deci EF ∥ AG și EF = AG : 2 = (AB + BG) : 2 = **(AB + CD) : 2**.
+
+    :::cards
+    **Mijloacele diagonalelor** M (al lui AC) și N (al lui BD) se află **pe linia mijlocie**.
+    **MN = (B − b) : 2** segmentul dintre ele este **semidiferența** bazelor.
+    **Reciproca** dacă E e mijlocul lui AD și EF ∥ AB (F ∈ BC), atunci F e mijlocul lui BC.
+    :::
+
+    De ce MN = (B − b) : 2? EM și FN sunt linii mijlocii în triunghiurile ADC și BCD, deci EM = FN = b : 2. Atunci MN = EF − EM − FN = (B + b) : 2 − b = (B − b) : 2.
+
+    [[lab baze]]
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::box Exemplu rezolvat: unghiurile trapezului isoscel
+    În trapezul isoscel ABCD (AB ∥ CD), ∢A = 4 · ∢D. Află unghiurile.
+
+    **Rezolvare.** ∢A + ∢D = 180° (alăturate laturii neparalele AD), deci 5 · ∢D = 180°, **∢D = 36°**, **∢A = 144°**. Fiind isoscel, ∢B = ∢A = 144° și ∢C = ∢D = 36°.
+    :::
+
+    :::box Exemplu rezolvat: baza mică din linia mijlocie
+    Într-un trapez, linia mijlocie are 20 cm, iar baza mare 28 cm. Află baza mică.
+
+    **Rezolvare.** (28 + b) : 2 = 20, deci 28 + b = 40 și **b = 12 cm**.
+    :::
+
+    :::box Exemplu rezolvat: trapez cu trei laturi egale
+    În trapezul ABCD (AB ∥ CD), AD = DC = CB și ∢B = 60°, iar linia mijlocie are 12 cm. Află perimetrul.
+
+    **Rezolvare.** Fie AD = DC = CB = x. Trapezul e isoscel (AD = BC), deci ∢A = 60°. Duci CE ∥ AD (E ∈ AB): AECD e paralelogram (AE = x, CE = x), iar △CEB are CE = CB și ∢B = 60°, deci e echilateral: EB = x. Atunci AB = 2x. Linia mijlocie: (2x + x) : 2 = 12, deci 3x = 24, **x = 8 cm**. Perimetrul: 8 + 8 + 8 + 16 = **40 cm**.
+    :::
+
+    :::box Știai că…
+    Francezul **Jules Léotard** a prezentat primul număr de **trapez zburător** pe 12 noiembrie 1859, la Cirque Napoléon din Paris, apoi, în 1861, la sala Alhambra din Londra. Tot după numele lui se numește și costumul mulat al gimnaștilor, „leotard”.
+    :::
+
+    :::ro Canalul Dunăre–Marea Neagră, văzut „în secțiune”
+    Pe brațul principal, lung de 64,4 km, canalul are adâncimea de 7 m, o lățime de 70 m la fund și de 90–120 m la suprafață. Pe porțiunea cea mai îngustă, dacă îl „tai” transversal, obții un **model simplificat de trapez isoscel**: baza mică 70 m (fundul), baza mare 90 m (oglinda apei) și înălțimea 7 m. Linia mijlocie, adică lățimea apei la 3,5 m adâncime în acest model, ar fi (90 + 70) : 2 = **80 m**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Trapez** = patrulater cu două laturi paralele (**bazele**, de lungimi diferite) și două neparalele."
+- "În orice trapez, unghiurile alăturate unei laturi neparalele sunt **suplementare**."
+- "**Trapez dreptunghic**: o latură neparalelă e perpendiculară pe baze (are două unghiuri drepte)."
+- "**Trapez isoscel**: laturile neparalele egale ⇔ unghiurile de la o bază egale ⇔ diagonalele egale; are o axă de simetrie."
+- "**Linia mijlocie** unește mijloacele laturilor neparalele: **EF = (B + b) : 2**, paralelă cu bazele."
+- "Segmentul dintre **mijloacele diagonalelor**: **(B − b) : 2**; în trapezul isoscel, **AE = (B − b) : 2** (proiecția laturii neparalele)."
+greseli:
+- ["Linia mijlocie a trapezului este jumătate din baza mare.", "Este **media bazelor**: (B + b) : 2."]
+- ["Paralelogramul este un trapez.", "După definiția din manual, trapezul are **exact** două laturi paralele, deci paralelogramul nu este trapez."]
+- ["În orice trapez diagonalele sunt egale.", "Doar în trapezul **isoscel**."]
+- ["Trapezul dreptunghic are un singur unghi drept.", "Are **două**: dacă ∢A = 90°, atunci și ∢D = 90°."]
+- ["Segmentul dintre mijloacele diagonalelor este (B + b) : 2.", "Acela este **(B − b) : 2**; (B + b) : 2 este linia mijlocie."]
+glosar:
+- [trapez, "patrulater cu două laturi paralele și două neparalele"]
+- [baze, "laturile paralele ale trapezului (baza mare B, baza mică b)"]
+- [trapez isoscel, "trapez cu laturile neparalele congruente"]
+- [trapez dreptunghic, "trapez cu o latură neparalelă perpendiculară pe baze"]
+- [linia mijlocie a trapezului, "segmentul care unește mijloacele laturilor neparalele; = (B + b) : 2"]
+- [semisumă, "jumătatea sumei: (B + b) : 2"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 4, Lecția 7 „Trapezul: clasificare, proprietăți. Linia mijlocie în trapez”."
+- "[Trapezoid](https://en.wikipedia.org/wiki/Trapezoid) (Wikipedia): originea cuvântului (*trapezion*, „măsuță”), Euclid, definiția exclusivă și cea inclusivă."
+- "[Jules Léotard](https://en.wikipedia.org/wiki/Jules_L%C3%A9otard) (Wikipedia): primul trapez zburător, 12 noiembrie 1859, Cirque Napoléon; Alhambra, Londra, 1861."
+- "[Canalul Dunăre–Marea Neagră](https://ro.wikipedia.org/wiki/Canalul_Dun%C4%83re%E2%80%93Marea_Neagr%C4%83) (Wikipedia): 64,4 km, adâncime 7 m, lățime 70 m la bază și 90–120 m la suprafață."
+linkuri_subsol:
+- [patratul.html, "Lecția anterioară: Pătratul"]
+- [perimetre-arii.html, "Lecția următoare: Perimetre și arii"]
+intrebari:
+- {id: "m4g-m1", at: definitie, sec: definitie, t: num, q: "În trapezul ABCD cu AB ∥ CD, ∢A = 65°. Câte grade are ∢D?", a: 115, e: "∢A și ∢D sunt alăturate laturii neparalele AD: ∢D = 180° − 65° = 115°."}
+- {id: "m4g-m2", at: clasificare, sec: clasificare, t: num, q: "Trapezul dreptunghic ABCD (AB ∥ CD, ∢A = 90°) are ∢ABC = 40°. Câte grade are ∢BCD?", a: 140, e: "∢B + ∢C = 180°, deci ∢BCD = 140° (iar ∢D = 90°)."}
+- {id: "m4g-m3", at: isoscel, sec: isoscel, t: num, q: "În trapezul isoscel ABCD (AB ∥ CD), ∢A = 30°. Câte grade are ∢C?", a: 150, e: "∢B = ∢A = 30°, iar ∢C = 180° − 30° = 150° (și ∢D = 150°)."}
+- {id: "m4g-m4", at: isoscel, sec: isoscel, t: tf, q: "Un trapez cu diagonalele congruente este isoscel.", a: true, e: "Aceasta este reciproca teoremei 4."}
+- {id: "m4g-m5", at: linia, sec: linia, t: num, q: "Un trapez are bazele de 18 cm și 12 cm. Câți centimetri are segmentul determinat de mijloacele diagonalelor?", a: 3, e: "(18 − 12) : 2 = 3 cm."}
+- {id: "m4g-m6", at: linia, sec: linia, t: num, q: "Linia mijlocie a unui trapez are 20 cm, iar baza mare 28 cm. Câți centimetri are baza mică?", a: 12, e: "(28 + b) : 2 = 20 ⇒ b = 40 − 28 = 12 cm."}
+- {id: "m4g-1", at: final, sec: linia, t: num, q: "Trapezul are bazele de 15 cm și 9 cm. Câți centimetri are linia mijlocie?", a: 12, e: "(15 + 9) : 2 = 12 cm."}
+- {id: "m4g-2", at: final, sec: linia, t: num, q: "Segmentul dintre mijloacele diagonalelor unui trapez are 6 cm, iar baza mare 28 cm. Câți centimetri are baza mică?", a: 16, e: "(28 − b) : 2 = 6 ⇒ 28 − b = 12 ⇒ b = 16 cm."}
+- {id: "m4g-3", at: final, sec: probleme, t: num, q: "În trapezul isoscel ABCD (AB ∥ CD), ∢A = 4 · ∢D. Câte grade are ∢A?", a: 144, e: "∢A + ∢D = 180° ⇒ 5 · ∢D = 180° ⇒ ∢D = 36°, ∢A = 144°."}
+- {id: "m4g-4", at: final, sec: isoscel, t: tf, q: "Într-un trapez isoscel, unghiurile alăturate unei baze sunt suplementare.", a: false, e: "Unghiurile alăturate unei **baze** sunt **congruente**; suplementare sunt cele alăturate unei laturi neparalele."}
+- {id: "m4g-5", at: final, sec: isoscel, t: num, q: "În trapezul isoscel ABCD, AB = 20 cm, CD = 8 cm și DE ⊥ AB (E ∈ AB). Câți centimetri are AE?", a: 6, e: "AE = (AB − CD) : 2 = (20 − 8) : 2 = 6 cm."}
+- {id: "m4g-6", at: final, sec: clasificare, t: mcq, q: "Un trapez care are un unghi drept este:", o: ["isoscel", "dreptunghic", "paralelogram", "imposibil"], a: 1, e: "Un unghi drept face o latură neparalelă perpendiculară pe baze: trapez dreptunghic (cu două unghiuri drepte)."}
+- {id: "m4g-7", at: final, sec: probleme, t: num, q: "În trapezul isoscel ABCD (AB ∥ CD), ∢A = 45°. Câte grade are unghiul dintre dreptele AD și BC?", a: 90, e: "Prelungim AD și BC până se întâlnesc în P: în △PAB, ∢A = ∢B = 45°, deci ∢APB = 90°: AD ⊥ BC."}
+- {id: "m4g-8", at: final, sec: linia, t: match, q: "Trapezul are B = 14 cm și b = 6 cm. Potrivește.", pairs: [["linia mijlocie", "10 cm"], ["segmentul dintre mijloacele diagonalelor", "4 cm"], ["suma bazelor", "20 cm"], ["perimetrul, dacă laturile neparalele au câte 5 cm", "30 cm"]], e: "(14 + 6) : 2 = 10; (14 − 6) : 2 = 4; 14 + 6 = 20; perimetrul: 14 + 6 + 5 + 5 = 30 cm."}

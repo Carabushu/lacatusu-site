@@ -1,0 +1,170 @@
+slug: patratul
+titlu: "Pătratul. Proprietăți"
+eticheta: "Matematică · Unitatea 4 · Lecția 6 din 8"
+intrebare: "Indicatorul galben „Drum cu prioritate” este romb sau pătrat?"
+intro: "Afli de ce **pătratul este în același timp dreptunghi și romb**, ce proprietăți moștenește de la amândouă, cum demonstrezi că un patrulater este pătrat și de ce are **patru axe de simetrie**."
+durata: cam 30 de minute
+descriere: "Pătratul pentru clasa a VII-a: definiție (dreptunghi cu două laturi consecutive congruente, romb cu un unghi drept), proprietățile laturilor, unghiurilor și diagonalelor, cum arăți că un patrulater este pătrat, patru axe de simetrie, construcție, tangram, probleme rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un indicator rutier galben în formă de pătrat așezat pe un vârf, cu cele patru axe de simetrie desenate">
+  <path d="M200 40 L360 200 L200 360 L40 200Z" fill="#fff"/>
+  <path d="M200 80 L320 200 L200 320 L80 200Z" fill="#ffd166" stroke="#222" stroke-width="5"/>
+  <g stroke="#0f6e78" stroke-width="3" stroke-dasharray="9 7"><path d="M200 20 V380"/><path d="M20 200 H380"/><path d="M80 80 L320 320"/><path d="M320 80 L80 320"/></g>
+  <text x="200" y="392" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="22" text-anchor="middle">4 axe de simetrie</text>
+  </svg>
+ghiceste:
+  intrebare: "Indicatorul „Drum cu prioritate” are toate laturile egale și este așezat „pe vârf”. Ce figură este conturul lui?"
+  variante: "a) Un romb care nu e pătrat · b) Un pătrat rotit · c) Un trapez"
+  raspuns: |
+    **b) Un pătrat rotit.** Convenția de la Viena, pe care o respectă și România, îl descrie ca **„un pătrat cu o diagonală verticală”**. Faptul că stă pe vârf nu îl transformă în romb oarecare: unghiurile lui sunt tot drepte. De fapt, pătratul **este** și romb, și dreptunghi, cum vezi în lecție.
+toc_extra:
+- [probleme, romania, În România]
+sectiuni:
+- id: definitie
+  titlu: "Ce este pătratul"
+  toc: Definiția
+  md: |
+    :::box Definiția
+    **Pătratul** este **dreptunghiul care are două laturi consecutive congruente**.
+    :::
+
+    Asta înseamnă că pătratul este un paralelogram cu un unghi drept **și** cu două laturi consecutive egale, deci este și **romb**. Pătratul este **rombul cu un unghi drept**. Pe scurt:
+
+    :::cards
+    **dreptunghi + AB ≡ AD** ⇒ pătrat
+    **romb + ∢A = 90°** ⇒ pătrat
+    **dreptunghi și romb** ⇒ pătrat
+    :::
+
+    Gândește-te la o „familie”: orice pătrat este romb, dreptunghi și paralelogram; invers nu e adevărat.
+
+    [[mini]]
+- id: proprietati
+  titlu: "Pătratul are toate proprietățile"
+  toc: Proprietăți
+  md: |
+    Fiind și dreptunghi, și romb, pătratul ABCD (cu AC ∩ BD = {O}) are:
+
+    | | Proprietatea | Moștenită de la |
+    |---|---|---|
+    | P1 | laturile opuse paralele: AB ∥ CD, AD ∥ BC | paralelogram |
+    | P2 | toate laturile egale: AB = BC = CD = DA | romb |
+    | P3 | toate unghiurile drepte | dreptunghi |
+    | P4 | diagonalele se înjumătățesc: OA = OB = OC = OD | paralelogram + dreptunghi |
+    | P5 | diagonalele sunt bisectoare: ∢BAC = ∢DAC = **45°** | romb |
+    | P6 | diagonalele sunt **congruente și perpendiculare** | dreptunghi + romb |
+
+    Consecință utilă: diagonalele împart pătratul în **patru triunghiuri dreptunghice isoscele** congruente (AOB, BOC, COD, DOA), cu unghiurile de 45°, 45°, 90°.
+
+    [[mini]]
+- id: demonstreaza
+  titlu: "Cum arăți că un patrulater este pătrat"
+  toc: Demonstrații
+  md: |
+    Pe lângă definiție, folosești trei teoreme:
+
+    :::cards
+    **Teorema 1** un **dreptunghi** cu **diagonalele perpendiculare** este pătrat.
+    **Teorema 2** un **dreptunghi** în care **o diagonală este bisectoarea unui unghi** este pătrat.
+    **Teorema 3** un **romb** cu **diagonalele congruente** este pătrat.
+    :::
+
+    **De ce teorema 1?** Dreptunghiul e paralelogram; un paralelogram cu diagonalele perpendiculare e romb, deci AB ≡ AD; un dreptunghi cu două laturi consecutive egale e pătrat. Celelalte se arată la fel: arăți că figura e **și dreptunghi, și romb**.
+
+    [[lab diagonale]]
+
+    [[mini]]
+- id: simetrie
+  titlu: "Patru axe de simetrie"
+  toc: Simetria
+  md: |
+    :::cards
+    **Centrul de simetrie** O, intersecția diagonalelor.
+    **Axele de simetrie** patru: cele **două mediatoare ale laturilor** (ca la dreptunghi) și cele **două diagonale** (ca la romb).
+    :::
+
+    **Cum desenezi un pătrat:**
+
+    :::chain
+    - Desenezi **două segmente congruente, perpendiculare, cu același mijloc**. Capetele lor sunt vârfurile pătratului.
+    - Pornești de la un **triunghi dreptunghic isoscel** și construiești simetricul vârfului unghiului drept față de ipotenuză.
+    :::
+
+    :::box Jocul tangram
+    Tangramul este un puzzle din **șapte piese** obținute prin tăierea unui pătrat: **cinci triunghiuri dreptunghice isoscele** (două mari, unul mijlociu, două mici), **un pătrat** și **un paralelogram**. Cu ele formezi sute de siluete, cu regula că piesele se ating fără să se suprapună. Jocul a apărut în China, probabil spre sfârșitul secolului al XVIII-lea, și a devenit la modă în Europa și America la începutul secolului al XIX-lea. Fă-ți unul din carton!
+    :::
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::box Exemplu rezolvat: triunghi echilateral în pătrat
+    ABCD este pătrat, iar ABM este un triunghi echilateral cu M în interiorul pătratului. Află ∢MCD.
+
+    **Rezolvare.**
+
+    - BM = AB = BC, deci △BMC este isoscel cu baza MC.
+    - ∢CBM = ∢ABC − ∢ABM = 90° − 60° = 30°.
+    - ∢BCM = (180° − 30°) : 2 = 75°.
+    - ∢MCD = 90° − 75° = **15°**.
+
+    Dacă M ar fi în **exteriorul** pătratului (de cealaltă parte a lui AB), ∢CBM = 90° + 60° = 150°, deci ∢BCM = (180° − 150°) : 2 = 15°. Semidreapta CM trece prin interiorul unghiului BCD, deci ∢MCD = 90° − 15° = **75°**. Fă desenul de fiecare dată: poziția lui M schimbă rezultatul.
+    :::
+
+    :::box Exemplu rezolvat: puncte egal depărtate de vârfuri
+    Pe laturile AB, BC, CD, DA ale pătratului ABCD se iau E, F, G, H cu AE = BF = CG = DH. Arată că EFGH este pătrat.
+
+    **Rezolvare.** Atunci și AH = BE = CF = DG (diferențe de segmente egale). Triunghiurile dreptunghice AEH, BFE, CGF, DHG sunt congruente (C.C.), deci HE = EF = FG = GH: EFGH este **romb**. În plus, ∢AEH + ∢BEF = ∢AEH + ∢AHE = 90°, deci ∢HEF = 180° − 90° = 90°. Romb cu un unghi drept: **pătrat**.
+    :::
+
+    :::box Exemplu rezolvat: din pătrate, un dreptunghi
+    Cinci pătrate cu latura de 4 cm sunt așezate unul lângă altul, în linie, și formează un dreptunghi. Află perimetrul lui.
+
+    **Rezolvare.** Dreptunghiul are lungimea 5 · 4 = 20 cm și lățimea 4 cm. P = 2 · (20 + 4) = **48 cm**.
+    :::
+
+    :::ro Indicatorul „Drum cu prioritate”
+    România a semnat în 1968 și a ratificat în 1980 **Convenția de la Viena privind semnalizarea rutieră**. Convenția descrie indicatorul „Drum cu prioritate” ca **un pătrat cu o diagonală verticală**, cu centrul galben sau portocaliu, chenar alb și margine neagră. Deci data viitoare când îl vezi, știi: e un pătrat „pe vârf”, cu patru axe de simetrie.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Pătrat** = dreptunghi cu două laturi consecutive congruente = romb cu un unghi drept."
+- "Are **toate laturile egale** și **toate unghiurile drepte**."
+- "**Diagonalele** sunt **congruente, perpendiculare**, se **înjumătățesc** și sunt **bisectoare** (fac 45° cu laturile)."
+- "Arăți că e pătrat: dreptunghi + diagonale perpendiculare; dreptunghi + diagonală bisectoare; romb + diagonale congruente."
+- "Are **4 axe de simetrie** (2 mediatoare ale laturilor + 2 diagonale) și centrul de simetrie O."
+greseli:
+- ["Pătratul nu este dreptunghi.", "Pătratul **este** dreptunghi (și romb, și paralelogram)."]
+- ["Un patrulater cu diagonalele congruente și perpendiculare este pătrat.", "Trebuie ca diagonalele să aibă și **același mijloc** (să fie paralelogram)."]
+- ["Pătratul are 2 axe de simetrie.", "Are **4**: două mediatoare ale laturilor și două diagonale."]
+- ["Un pătrat rotit pe vârf devine romb (și nu mai e pătrat).", "Poziția nu schimbă figura: unghiurile rămân drepte, deci e tot pătrat."]
+glosar:
+- [pătrat, "dreptunghi cu două laturi consecutive congruente (romb cu un unghi drept)"]
+- [triunghi dreptunghic isoscel, "triunghi cu un unghi drept și catetele egale (unghiurile de 45°)"]
+- [tangram, "puzzle din șapte piese obținute dintr-un pătrat"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 4, Lecția 6 „Pătratul. Proprietăți”."
+- "[Convention on Road Signs and Signals, Viena, 1968](https://likumi.lv/ta/en/starptautiskie-ligumi/id/718-convention-on-road-signs-and-signals) (textul convenției): semnul „Priority road” este „a square with one diagonal vertical”, galben sau portocaliu, chenar alb, margine neagră."
+- "[Road signs in Romania](https://en.wikipedia.org/wiki/Road_signs_in_Romania) (Wikipedia): România a semnat convenția în 1968 și a ratificat-o în 1980."
+- "[Tangram](https://en.wikipedia.org/wiki/Tangram) (Wikipedia): șapte piese, apariția în China spre sfârșitul secolului al XVIII-lea, răspândirea în America (1816) și Europa."
+linkuri_subsol:
+- [rombul.html, "Lecția anterioară: Rombul"]
+- [trapezul.html, "Lecția următoare: Trapezul"]
+intrebari:
+- {id: "m4f-m1", at: definitie, sec: definitie, t: tf, q: "Orice pătrat este romb.", a: true, e: "Pătratul este rombul cu un unghi drept."}
+- {id: "m4f-m2", at: definitie, sec: definitie, t: tf, q: "Orice romb este pătrat.", a: false, e: "Doar rombul cu un unghi drept este pătrat."}
+- {id: "m4f-m3", at: proprietati, sec: proprietati, t: num, q: "În pătratul ABCD, câte grade are ∢BAC?", a: 45, e: "Diagonala AC este bisectoarea unghiului drept A: 90° : 2 = 45°."}
+- {id: "m4f-m4", at: proprietati, sec: proprietati, t: num, q: "În pătratul ABCD, AC ∩ BD = {O} și AO = 2 cm. Câți centimetri are AC + BD?", a: 8, e: "AC = BD = 2 · 2 = 4 cm, deci suma este 8 cm."}
+- {id: "m4f-m5", at: demonstreaza, sec: demonstreaza, t: mcq, q: "Un romb are diagonalele congruente. El este:", o: ["doar romb", "pătrat", "trapez", "dreptunghi care nu e romb"], a: 1, e: "Un romb cu diagonalele congruente este pătrat (teorema 3)."}
+- {id: "m4f-m6", at: simetrie, sec: simetrie, t: num, q: "Câte axe de simetrie are un pătrat?", a: 4, e: "Două mediatoare ale laturilor și două diagonale."}
+- {id: "m4f-m7", at: probleme, sec: probleme, t: num, q: "ABCD este pătrat, iar ABM este triunghi echilateral cu M în interiorul pătratului. Câte grade are ∢BCM?", a: 75, e: "BM = BC și ∢CBM = 30°, deci ∢BCM = (180° − 30°) : 2 = 75°."}
+- {id: "m4f-1", at: final, sec: demonstreaza, t: tf, q: "Dacă ABCD este romb și ∢DAC = 45°, atunci ABCD este pătrat.", a: true, e: "AC e bisectoare, deci ∢DAB = 90°: romb cu un unghi drept = pătrat."}
+- {id: "m4f-2", at: final, sec: proprietati, t: num, q: "În pătratul ABCD, câte grade are ∢ABD + ∢DCA?", a: 90, e: "Fiecare unghi dintre o diagonală și o latură are 45°: 45° + 45° = 90°."}
+- {id: "m4f-3", at: final, sec: demonstreaza, t: tf, q: "Un dreptunghi MNPQ cu ∢PMN = 45° este pătrat.", a: true, e: "Diagonala MP face 45° cu latura MN, deci e bisectoarea unghiului drept M: dreptunghi cu diagonală bisectoare = pătrat."}
+- {id: "m4f-4", at: final, sec: proprietati, t: num, q: "Un pătrat are perimetrul de 36 cm. Câți centimetri are latura lui?", a: 9, e: "P = 4 · l, deci l = 36 : 4 = 9 cm."}
+- {id: "m4f-5", at: final, sec: probleme, t: num, q: "Cinci pătrate cu latura de 3 cm, așezate în linie, formează un dreptunghi. Câți centimetri are perimetrul lui?", a: 36, e: "Dreptunghiul are 15 cm pe 3 cm: P = 2 · (15 + 3) = 36 cm."}
+- {id: "m4f-6", at: final, sec: proprietati, t: mcq, q: "Diagonalele pătratului ABCD împart pătratul în patru triunghiuri:", o: ["echilaterale", "dreptunghice isoscele", "obtuzunghice", "oarecare"], a: 1, e: "Au unghiul drept în O și laturile OA = OB (= OC = OD): dreptunghice isoscele."}
+- {id: "m4f-7", at: final, sec: simetrie, t: match, q: "Potrivește figura cu numărul axelor ei de simetrie.", pairs: [["pătrat", "4 axe"], ["dreptunghi (nepătrat)", "2 axe: mediatoarele laturilor"], ["romb (nepătrat)", "2 axe: diagonalele"], ["paralelogram oarecare", "nicio axă"]], e: "Pătratul le adună pe ale dreptunghiului și pe ale rombului; paralelogramul oarecare are doar centru de simetrie."}
+- {id: "m4f-8", at: final, sec: probleme, t: num, q: "Pe laturile pătratului ABCD de latură 6 cm se iau M, N, P, Q cu AM = BN = CP = DQ = 4 cm. Câte grade are ∢QMN?", a: 90, e: "Triunghiurile AMQ, BNM, CPN, DQP sunt congruente, deci MNPQ e romb; ∢AMQ + ∢BMN = 90°, deci ∢QMN = 90°: MNPQ este pătrat."}

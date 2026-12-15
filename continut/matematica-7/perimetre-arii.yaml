@@ -1,0 +1,199 @@
+slug: perimetre-arii
+titlu: "Perimetre și arii"
+eticheta: "Matematică · Unitatea 4 · Lecția 8 din 8"
+intrebare: "De ce un paralelogram „strâmb” are aceeași arie ca un dreptunghi?"
+intro: "Recapitulezi **perimetrele** și afli **formulele de arie** pentru triunghi, paralelogram, romb și trapez, de unde vin ele (din aria dreptunghiului) și cum le folosești în problemele de la test, inclusiv pentru a afla o **înălțime** sau o **distanță**."
+durata: cam 40 de minute
+descriere: "Perimetre și arii pentru clasa a VII-a: perimetrul poligoanelor, aria pătratului, dreptunghiului, triunghiului (b · h / 2), paralelogramului (b · h), rombului (d1 · d2 / 2), trapezului ((B + b) · h / 2), figuri echivalente, înălțimea în triunghiul dreptunghic, mediana împarte aria în două, probleme rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un paralelogram pe un caroiaj: triunghiul tăiat din stânga se mută în dreapta și formează un dreptunghi cu aceeași arie">
+  <g stroke="rgba(255,255,255,.3)" stroke-width="1"><path d="M20 80 H380 M20 120 H380 M20 160 H380 M20 200 H380 M20 240 H380 M20 280 H380"/><path d="M60 60 V300 M100 60 V300 M140 60 V300 M180 60 V300 M220 60 V300 M260 60 V300 M300 60 V300 M340 60 V300"/></g>
+  <path d="M60 280 L260 280 L340 120 L140 120Z" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M60 280 L140 280 L140 120Z" fill="#ffd166" opacity=".9"/>
+  <path d="M260 280 L340 280 L340 120Z" fill="none" stroke="#ffd166" stroke-width="4" stroke-dasharray="9 6"/>
+  <path d="M190 200 C 230 165, 270 175, 290 215" fill="none" stroke="#ffd166" stroke-width="3"/><path d="M290 215 l-12 -4 l8 -10z" fill="#ffd166"/>
+  <text x="200" y="350" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="34" text-anchor="middle">A = b · h</text>
+  </svg>
+ghiceste:
+  intrebare: "Un dreptunghi și un paralelogram au aceeași bază, 8 cm, și aceeași înălțime, 5 cm. Paralelogramul are laturile oblice de 6 cm. Care are aria mai mare?"
+  variante: "a) Dreptunghiul · b) Paralelogramul, pentru că laturile oblice sunt mai lungi · c) Au aceeași arie, 40 cm²"
+  raspuns: |
+    **c)** Aria paralelogramului este **baza ori înălțimea**, nu baza ori latura oblică: 8 · 5 = **40 cm²**, exact ca a dreptunghiului. Dacă tai triunghiul de la un capăt al paralelogramului și îl muți la celălalt capăt, obții dreptunghiul. Perimetrele însă diferă: 26 cm la dreptunghi, 28 cm la paralelogram.
+toc_extra:
+- [probleme, romania, În România]
+sectiuni:
+- id: perimetre
+  titlu: "Perimetrele (recapitulare)"
+  toc: Perimetre
+  md: |
+    **Perimetrul** unei figuri mărginite de segmente este **suma lungimilor acestor segmente**. Se notează cu P și se măsoară în unități de lungime (cm, m).
+
+    | Figura | Perimetrul |
+    |---|---|
+    | triunghi cu laturile a, b, c | P = a + b + c |
+    | triunghi echilateral cu latura a | P = 3 · a |
+    | patrulater oarecare, trapez | P = AB + BC + CD + DA |
+    | paralelogram cu laturile a, b | P = 2 · (a + b) |
+    | dreptunghi L × l | P = 2 · (L + l) |
+    | romb sau pătrat cu latura l | P = 4 · l |
+    | poligon A₁A₂…Aₙ | suma tuturor celor n laturi |
+
+    Un poligon cu 5 laturi este **pentagon**, cu 6 laturi **hexagon**, cu 7 laturi **heptagon**.
+
+    [[mini]]
+- id: dreptunghi
+  titlu: "Aria pătratului și a dreptunghiului"
+  toc: Dreptunghi
+  md: |
+    **Aria** arată de câte ori „încape” o unitate de suprafață într-o figură. Unitatea principală este **metrul pătrat (m²)**: aria unui pătrat cu latura de 1 m. Multiplii: dam², hm², km²; submultiplii: dm², cm², mm². Între două unități vecine factorul este **100** (1 m² = 100 dm² = 10 000 cm²).
+
+    :::cards
+    **Pătratul** cu latura l: **A = l²**
+    **Dreptunghiul** cu lungimea L și lățimea l: **A = L · l**
+    :::
+
+    Toate celelalte formule de arie se obțin din aria dreptunghiului, prin „tăiere și mutare”. Două figuri cu aceeași arie se numesc **echivalente**.
+
+    [[mini]]
+- id: triunghi
+  titlu: "Aria triunghiului"
+  toc: Triunghi
+  md: |
+    :::box Teorema
+    **Aria triunghiului** este jumătate din produsul dintre o latură (**baza**) și **înălțimea corespunzătoare** ei: **A = b · h : 2**.
+    :::
+
+    **De ce?** Înălțimea AD împarte △ABC în două triunghiuri dreptunghice. Fiecare este jumătatea unui dreptunghi; cele două dreptunghiuri formează un dreptunghi cu dimensiunile BC și AD. Deci A(ABC) = BC · AD : 2.
+
+    Poți folosi **oricare** latură, cu înălțimea ei: A = a · hₐ : 2 = b · h_b : 2 = c · h_c : 2. La triunghiul obtuzunghic, două înălțimi cad în afara triunghiului, pe prelungirile laturilor, dar formula rămâne aceeași.
+
+    :::cards
+    **Triunghi dreptunghic** catetele sunt una înălțimea celeilalte: **A = c₁ · c₂ : 2**.
+    **Înălțimea pe ipotenuză** din A = c₁ · c₂ : 2 = ip · h : 2 rezultă **h = c₁ · c₂ : ip**.
+    **Mediana** împarte triunghiul în **două triunghiuri echivalente** (aceeași înălțime, baze egale).
+    **Latură și înălțime** a · hₐ = b · h_b = c · h_c = 2 · A: laturile sunt invers proporționale cu înălțimile lor.
+    :::
+
+    :::box Exemplu rezolvat: triunghiul dreptunghic 6–8–10
+    În △ABC dreptunghic în A, AB = 6 cm, AC = 8 cm și BC = 10 cm. Află aria și distanța de la A la BC.
+
+    **Rezolvare.** A = 6 · 8 : 2 = **24 cm²**. Distanța de la A la BC este înălțimea pe ipotenuză: h = 6 · 8 : 10 = **4,8 cm**. (Ipotenuza de 10 cm se poate afla cu teorema lui Pitagora, pe care o vei studia în unitatea 7: 6² + 8² = 100 = 10².)
+    :::
+
+    [[mini]]
+- id: paralelogram
+  titlu: "Aria paralelogramului și a rombului"
+  toc: Paralelogram și romb
+  md: |
+    **Înălțimea paralelogramului** este un segment perpendicular pe două laturi opuse, cu capetele pe ele. Lungimea ei este **distanța dintre cele două laturi opuse**.
+
+    :::box Teorema
+    **Aria paralelogramului** este produsul dintre o latură (**baza**) și **înălțimea corespunzătoare**: **A = b · h**.
+    :::
+
+    **De ce?** Diagonala AC împarte paralelogramul în două triunghiuri congruente, fiecare cu aria CD · h : 2. Sau: tai triunghiul de la un capăt și îl muți la celălalt, ca în desenul de sus; obții un dreptunghi b × h.
+
+    :::cards
+    **Romb, ca paralelogram** A = l · h (latura ori înălțimea).
+    **Romb, cu diagonalele** **A = d₁ · d₂ : 2** (diagonalele perpendiculare îl împart în două triunghiuri cu baza d₁ și înălțimile care adunate dau d₂).
+    **Pătrat, cu diagonala** pătratul e și romb: A = d · d : 2 = d² : 2.
+    **Diagonalele paralelogramului** îl împart în **4 triunghiuri echivalente** (fiecare = A : 4).
+    :::
+
+    :::box Exemplu rezolvat: o distanță aflată cu aria
+    Rombul ABCD are perimetrul 20 cm, AC = 6 cm și BD = 8 cm. Află distanța de la A la dreapta CD.
+
+    **Rezolvare.** Latura: 20 : 4 = 5 cm. Aria cu diagonalele: 6 · 8 : 2 = 24 cm². Aria ca paralelogram: CD · d(A, CD) = 5 · d. Deci 5 · d = 24 și **d(A, CD) = 4,8 cm**. Ideea „calculez aria în două feluri” apare des la test.
+    :::
+
+    :::box Verifică dacă figura poate exista
+    Înălțimea paralelogramului este o **catetă**, iar latura oblică este **ipotenuza** aceluiași triunghi dreptunghic, deci **înălțimea nu poate fi mai lungă decât latura oblică**. Un paralelogram cu AD = 6 cm și înălțimea pe CD de 8 cm nu se poate desena, chiar dacă formula „dă” un rezultat. Atenție: și în manual apare un exemplu cu astfel de date (AE = 8 cm, BC = 6 cm, distanța de la A la BC 16 cm), care este bun doar ca exercițiu de calcul.
+    :::
+
+    [[mini]]
+- id: trapez
+  titlu: "Aria trapezului și a poligoanelor"
+  toc: Trapez
+  md: |
+    **Înălțimea trapezului** este un segment perpendicular pe baze, cu capetele pe ele; lungimea ei este distanța dintre baze.
+
+    :::box Teorema
+    **Aria trapezului** este produsul dintre **semisuma bazelor** și **înălțime**: **A = (B + b) · h : 2**.
+    :::
+
+    **De ce?** Două trapeze identice, unul întors cu susul în jos și lipit de celălalt, formează un paralelogram cu baza B + b și înălțimea h. Trapezul este jumătate din el. Cum (B + b) : 2 este **linia mijlocie**, mai poți scrie: **A = linia mijlocie · h**.
+
+    **Poligoane:** aria oricărui poligon convex se află tăindu-l în triunghiuri (de exemplu cu diagonalele dintr-un vârf) și adunând ariile lor. La fel, aria unui patrulater convex ABCD = A(ABC) + A(ACD).
+
+    [[lab caroiaj]]
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::box Exemplu rezolvat: trapez isoscel cu unghi de 45°
+    În trapezul isoscel ABCD (AB ∥ CD), AB = 12 cm, CD = 4 cm și ∢A = 45°. Află aria.
+
+    **Rezolvare.** Duci DP ⊥ AB. AP = (12 − 4) : 2 = 4 cm. △APD e dreptunghic cu un unghi de 45°, deci isoscel: DP = AP = 4 cm. A = (12 + 4) · 4 : 2 = **32 cm²**.
+    :::
+
+    :::box Exemplu rezolvat: paralelogram cu unghi de 30°
+    Paralelogramul ABCD are AB = 10 cm, AD = 6 cm și ∢A = 30°. Află aria și distanța de la D la dreapta BC.
+
+    **Rezolvare.** Duci DE ⊥ AB. În △AED, cateta opusă unghiului de 30° este jumătate din ipotenuză: DE = 6 : 2 = 3 cm. A = AB · DE = 10 · 3 = **30 cm²**. Aria e și BC · d(D, BC) = 6 · d, deci **d(D, BC) = 5 cm**.
+    :::
+
+    :::box Exemplu rezolvat: aria împărțită de un punct
+    M este pe latura BC a △ABC, cu BM = 2 cm și MC = 6 cm. Arată că A(AMC) = 3 · A(ABM).
+
+    **Rezolvare.** Triunghiurile ABM și AMC au **aceeași înălțime** din A (pe dreapta BC). Atunci A(ABM) = 2 · h : 2 = h și A(AMC) = 6 · h : 2 = 3h. Deci **A(AMC) = 3 · A(ABM)**. Regula: la aceeași înălțime, ariile sunt în același raport ca bazele.
+    :::
+
+    :::ro Palatul Parlamentului, măsurat cu formula dreptunghiului
+    Palatul Parlamentului din București are, după datele Camerei Deputaților, **270 m lungime și 245 m lățime**. Un dreptunghi cu aceste dimensiuni are aria 270 · 245 = **66 150 m²**, adică peste 6,6 hectare (1 ha = 10 000 m²). Clădirea nu este un dreptunghi perfect: suprafața ei la sol, măsurată exact, este de 73 615 m², iar suprafața tuturor etajelor adunate ajunge la 365 000 m².
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Perimetrul** = suma laturilor; paralelogram/dreptunghi: 2 · (a + b); romb/pătrat: 4 · l."
+- "**Pătrat** A = l², **dreptunghi** A = L · l; 1 m² = 100 dm² = 10 000 cm²."
+- "**Triunghi** A = b · h : 2 (orice latură, cu înălțimea ei); triunghi dreptunghic A = c₁ · c₂ : 2, înălțimea pe ipotenuză h = c₁ · c₂ : ip."
+- "**Paralelogram** A = b · h; **romb** A = l · h = d₁ · d₂ : 2."
+- "**Trapez** A = (B + b) · h : 2 = linia mijlocie · h."
+- "Trucuri: mediana împarte aria în două; aria calculată în două feluri dă o înălțime sau o distanță; la aceeași înălțime, ariile sunt proporționale cu bazele."
+greseli:
+- ["Aria paralelogramului = latura ori latura.", "A = **baza ori înălțimea**, nu ori latura oblică."]
+- ["Aria triunghiului = baza ori înălțimea.", "Nu uita **împărțirea la 2**: A = b · h : 2."]
+- ["Aria rombului = d₁ · d₂.", "A = d₁ · d₂ **: 2**."]
+- ["Aria trapezului = (B + b) · h.", "A = (B + b) · h **: 2** (sau linia mijlocie ori înălțimea)."]
+- ["1 m² = 100 cm².", "1 m² = **10 000 cm²** (100 · 100), pentru că 1 m = 100 cm pe fiecare latură."]
+glosar:
+- [arie, "măsura suprafeței unei figuri, în unități pătrate (cm², m²)"]
+- [figuri echivalente, "figuri cu aceeași arie"]
+- [înălțimea paralelogramului, "segment perpendicular pe două laturi opuse, cu capetele pe ele"]
+- [înălțimea trapezului, "segment perpendicular pe baze, cu capetele pe ele"]
+- [poligon, "figură închisă formată din n segmente (laturi); pentagon = 5, hexagon = 6 laturi"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 4, Lecția 8 „Perimetre și arii”."
+- "[Clădirea Palatului Parlamentului](https://cic.cdep.ro/en/prezentare/cladire) (Camera Deputaților): lungime 270 m, lățime 245 m, suprafața la sol 73 615 m², suprafața desfășurată 365 000 m²."
+linkuri_subsol:
+- [trapezul.html, "Lecția anterioară: Trapezul"]
+- [patrulaterul.html, "Recapitularea unității: Patrulaterul"]
+intrebari:
+- {id: "m4h-m1", at: perimetre, sec: perimetre, t: num, q: "Un paralelogram are laturile de 7 cm și 4 cm. Câți centimetri are perimetrul?", a: 22, e: "P = 2 · (7 + 4) = 22 cm."}
+- {id: "m4h-m2", at: dreptunghi, sec: dreptunghi, t: num, q: "Câți cm² are un dreptunghi cu lungimea de 8 cm și lățimea de 7 cm?", a: 56, e: "A = 8 · 7 = 56 cm²."}
+- {id: "m4h-m3", at: dreptunghi, sec: dreptunghi, t: mcq, q: "Câți cm² are 1 m²?", o: ["100", "1 000", "10 000", "1 000 000"], a: 2, e: "1 m = 100 cm, deci 1 m² = 100 · 100 = 10 000 cm²."}
+- {id: "m4h-m4", at: triunghi, sec: triunghi, t: num, q: "Un triunghi dreptunghic isoscel are catetele de 6 cm. Câți cm² are aria?", a: 18, e: "A = 6 · 6 : 2 = 18 cm²."}
+- {id: "m4h-m5", at: triunghi, sec: triunghi, t: num, q: "Un triunghi are baza de 12 cm și înălțimea corespunzătoare de 10 cm. Câți cm² are aria?", a: 60, e: "A = 12 · 10 : 2 = 60 cm²."}
+- {id: "m4h-m6", at: paralelogram, sec: paralelogram, t: num, q: "Un romb are diagonalele de 10 cm și 16 cm. Câți cm² are aria?", a: 80, e: "A = 10 · 16 : 2 = 80 cm²."}
+- {id: "m4h-m7", at: paralelogram, sec: paralelogram, t: num, q: "Un paralelogram are o latură de 9 cm și înălțimea corespunzătoare de 4 cm. Câți cm² are aria?", a: 36, e: "A = b · h = 9 · 4 = 36 cm²."}
+- {id: "m4h-m8", at: trapez, sec: trapez, t: num, q: "Un trapez are linia mijlocie de 14 cm și înălțimea de 8 cm. Câți cm² are aria?", a: 112, e: "A = linia mijlocie · h = 14 · 8 = 112 cm²."}
+- {id: "m4h-1", at: final, sec: trapez, t: num, q: "Un trapez are bazele de 7 cm și 5 cm și înălțimea de 3 cm. Câți cm² are aria?", a: 18, e: "A = (7 + 5) · 3 : 2 = 18 cm²."}
+- {id: "m4h-2", at: final, sec: paralelogram, t: num, q: "Rombul ABCD are aria de 36 cm². Câți cm² are triunghiul ABC?", a: 18, e: "Diagonala AC împarte rombul în două triunghiuri congruente: 36 : 2 = 18 cm²."}
+- {id: "m4h-3", at: final, sec: paralelogram, t: num, q: "În paralelogramul ABCD, AC ∩ BD = {O} și aria triunghiului AOB este 11 cm². Câți cm² are paralelogramul?", a: 44, e: "Diagonalele împart paralelogramul în 4 triunghiuri echivalente: 4 · 11 = 44 cm²."}
+- {id: "m4h-4", at: final, sec: paralelogram, t: num, q: "Un romb este echivalent cu un dreptunghi cu aria de 135 cm², iar o diagonală a rombului are 15 cm. Câți centimetri are cealaltă diagonală?", a: 18, e: "d₁ · d₂ : 2 = 135 ⇒ 15 · d₂ = 270 ⇒ d₂ = 18 cm."}
+- {id: "m4h-5", at: final, sec: triunghi, t: num, q: "În △ABC, M ∈ BC, BM = 3 cm și MC = 12 cm. De câte ori este mai mare aria lui AMC decât aria lui ABM?", a: 4, e: "Au aceeași înălțime din A, deci raportul ariilor este 12 : 3 = 4."}
+- {id: "m4h-6", at: final, sec: probleme, t: num, q: "Paralelogramul ABCD are AB = 7 cm, AD = 12 cm și ∢A = 30°. Câți cm² are aria?", a: 42, e: "Înălțimea din D pe AB: 12 : 2 = 6 cm (opusă unghiului de 30°). A = 7 · 6 = 42 cm²."}
+- {id: "m4h-7", at: final, sec: paralelogram, t: num, q: "Un pătrat are diagonala de 8 cm. Câți cm² are aria lui?", a: 32, e: "Pătratul e romb: A = d · d : 2 = 8 · 8 : 2 = 32 cm²."}
+- {id: "m4h-8", at: final, sec: probleme, t: match, q: "Potrivește figura cu formula ariei.", pairs: [["triunghi", "b · h : 2"], ["paralelogram", "b · h"], ["romb", "d₁ · d₂ : 2"], ["trapez", "(B + b) · h : 2"]], e: "Toate vin din aria dreptunghiului, L · l."}

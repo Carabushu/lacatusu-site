@@ -1,0 +1,94 @@
+<div class="lab" id="lab-patrulater">
+<h3>Laborator: trage de vârfuri</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocări</button></div>
+<svg viewBox="0 0 400 280" role="img" aria-label="Un patrulater ABCD cu vârfurile care pot fi trase cu degetul sau cu mouse-ul; sub desen apar unghiurile și tipul patrulaterului" style="touch-action:none;max-width:560px;margin:0 auto"></svg>
+<div class="tabs" style="margin-top:8px"><button data-dg aria-pressed="false">Arată diagonalele</button><button data-rs>Pornește din nou</button></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Unghiurile sunt măsurate de program și rotunjite la grad. Un unghi mai mare de 180° apare doar la patrulaterele concave.</p>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const dist = (P, Q) => Math.hypot(P[0] - Q[0], P[1] - Q[1]);
+const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
+const angAt = (P, Q, R) => { let a = Math.abs(Math.atan2(P[1] - Q[1], P[0] - Q[0]) - Math.atan2(R[1] - Q[1], R[0] - Q[0])) * 180 / Math.PI; return a > 180 ? 360 - a : a; };
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+function dragger(svg, pts, cb, lim) {
+  let act = -1;
+  const pos = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; };
+  svg.addEventListener('pointerdown', e => { const q = pos(e); let best = -1, bd = 36; pts.forEach((p, i) => { const d = dist(p, q); if (d < bd && (!lim || lim(i, q) !== null)) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; let q = pos(e); q = [Math.max(12, Math.min(388, q[0])), Math.max(12, Math.min(+svg.viewBox.baseVal.height - 12, q[1]))]; if (lim) q = lim(act, q); if (q) { pts[act] = q; cb(); } });
+  const up = () => { if (act >= 0) { act = -1; cb(true); } };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const lab = document.getElementById('lab-patrulater'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const START = [[80, 220], [320, 230], [300, 70], [110, 60]], N = ['A', 'B', 'C', 'D'];
+const P = START.map(p => p.slice()); let mode = 'ex', ci = 0, diag = false, done = false;
+const cr = (O, A, B) => (A[0] - O[0]) * (B[1] - O[1]) - (A[1] - O[1]) * (B[0] - O[0]);
+const cut = (a, b, c, d) => cr(a, b, c) * cr(a, b, d) < 0 && cr(c, d, a) * cr(c, d, b) < 0;
+function info() {
+  for (let i = 0; i < 4; i++) for (let j = i + 1; j < 4; j++) for (let k = j + 1; k < 4; k++) if (Math.abs(cr(P[i], P[j], P[k])) < 900) return {bad: `Punctele ${N[i]}, ${N[j]}, ${N[k]} sunt (aproape) coliniare: nu mai avem patrulater.`};
+  if (cut(P[0], P[1], P[2], P[3]) || cut(P[1], P[2], P[3], P[0])) return {bad: 'Două laturi se intersectează: figura nu este patrulaterul ABCD (dar cu aceleași puncte, luate în altă ordine, ai putea forma un patrulater).'};
+  let s = 0; for (let i = 0; i < 4; i++) s += cr([0, 0], P[i], P[(i + 1) % 4]);
+  const A = P.map((Q, i) => { const p = P[(i + 3) % 4], r = P[(i + 1) % 4], a = angAt(p, Q, r); return cr(p, Q, r) * s > 0 ? a : 360 - a; });
+  for (let i = 0; i < 3; i++) A[i] = Math.round(A[i]);
+  A[3] = 360 - A[0] - A[1] - A[2];
+  const sep = [];
+  for (let i = 0; i < 4; i++) { const a = P[i], b = P[(i + 1) % 4], c = P[(i + 2) % 4], d = P[(i + 3) % 4]; if (cr(a, b, c) * cr(a, b, d) < 0) sep.push(`dreapta ${N[i]}${N[(i + 1) % 4]} separă vârfurile ${N[(i + 2) % 4]} și ${N[(i + 3) % 4]}`); }
+  return {A, convex: !sep.length, sep};
+}
+const CH = [
+  ['Fă un patrulater <b>concav</b>: împinge un vârf „înăuntru”.', I => I.A && !I.convex, 'Un patrulater concav are un vârf „scobit”: o dreaptă care trece prin două vârfuri alăturate îi separă pe celelalte două.'],
+  ['Fă un patrulater convex cu <b>∢A = 90°</b>.', I => I.convex && I.A[0] === 90, 'Ai obținut un unghi drept în A.'],
+  ['Fă <b>∢A = 90°</b> și <b>∢C = 90°</b>. Uită-te apoi la ∢B + ∢D.', I => I.convex && I.A[0] === 90 && I.A[2] === 90, 'Cum suma e 360°, rămâne ∢B + ∢D = 360° − 180° = 180°: unghiurile B și D sunt suplementare.'],
+  ['Mută un singur vârf astfel încât <b>două laturi să se intersecteze</b>.', I => I.bad && /laturi/.test(I.bad), 'Asta nu mai e patrulaterul ABCD: laturile unui patrulater nu au voie să se taie.'],
+  ['Fă un patrulater convex cu <b>toate unghiurile între 80° și 100°</b>.', I => I.convex && I.A.every(a => a >= 80 && a <= 100), 'Seamănă cu un dreptunghi. Suma tot 360° este.'],
+  ['Fă un patrulater convex cu un unghi de <b>cel puțin 150°</b>.', I => I.convex && I.A.some(a => a >= 150 && a < 180), 'Celelalte trei unghiuri trebuie să împartă între ele cel mult 210°.']
+];
+function draw(end) {
+  const I = info();
+  let g = `<polygon points="${P.map(p => p.join(',')).join(' ')}" fill="${I.bad ? 'rgba(179,38,30,.12)' : 'rgba(15,110,120,.15)'}" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>`;
+  if (diag && !I.bad) g += `<g stroke="#d4a017" stroke-width="2.5" stroke-dasharray="7 5"><line x1="${P[0][0]}" y1="${P[0][1]}" x2="${P[2][0]}" y2="${P[2][1]}"/><line x1="${P[1][0]}" y1="${P[1][1]}" x2="${P[3][0]}" y2="${P[3][1]}"/></g>`;
+  const c = [(P[0][0] + P[1][0] + P[2][0] + P[3][0]) / 4, (P[0][1] + P[1][1] + P[2][1] + P[3][1]) / 4];
+  P.forEach((p, i) => {
+    const dx = p[0] - c[0], dy = p[1] - c[1], L = Math.hypot(dx, dy) || 1;
+    g += `<circle cx="${p[0]}" cy="${p[1]}" r="11" fill="var(--acc)" stroke="#fff" stroke-width="2"/>` + T(p[0] + dx / L * 26, p[1] + dy / L * 26 + 6, N[i], 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"');
+    if (I.A) g += T(p[0] - dx / L * 36, p[1] - dy / L * 36 + 5, I.A[i] + '°', 'font-size="14" text-anchor="middle" fill="currentColor"');
+  });
+  svg.innerHTML = g;
+  let t;
+  if (I.bad) t = NO(I.bad);
+  else t = `∢A = ${I.A[0]}°, ∢B = ${I.A[1]}°, ∢C = ${I.A[2]}°, ∢D = ${I.A[3]}° · <b>suma = ${I.A.reduce((a, b) => a + b)}°</b><br>` + (I.convex ? '<b>Patrulater convex</b>: nicio dreaptă care trece prin două vârfuri alăturate nu separă celelalte două vârfuri' + (diag ? '; diagonalele se intersectează în interior.' : '.') : `<b>Patrulater concav</b>: ${I.sep[0]}.` + (diag ? ' Vezi că o diagonală iese în afara figurii.' : ''));
+  if (mode === 'pr') {
+    const ch = CH[ci % CH.length], ok = ch[1](I);
+    if (ok && end) done = true;
+    t = `<b>Provocarea ${ci + 1}:</b> ${ch[0]}<br>` + t + (done ? `<br>${OK('Reușit!')} ${ch[2]} <button data-nx>Altă provocare</button>` : '');
+  }
+  out.innerHTML = t;
+  const nb = out.querySelector('[data-nx]'); if (nb) nb.onclick = () => { ci++; done = false; P.splice(0, 4, ...START.map(p => p.slice())); draw(); };
+}
+dragger(svg, P, draw);
+modes(lab, m => { mode = m; ci = 0; done = false; P.splice(0, 4, ...START.map(p => p.slice())); draw(); });
+lab.querySelector('[data-dg]').onclick = e => { diag = !diag; e.target.setAttribute('aria-pressed', diag); draw(); };
+lab.querySelector('[data-rs]').onclick = () => { P.splice(0, 4, ...START.map(p => p.slice())); done = false; draw(); };
+draw();
+}
+</script>

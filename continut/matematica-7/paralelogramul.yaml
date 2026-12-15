@@ -1,0 +1,186 @@
+slug: paralelogramul
+titlu: "Paralelogramul. Proprietăți"
+eticheta: "Matematică · Unitatea 4 · Lecția 2 din 8"
+intrebare: "Ce figură apare când două linii de tramvai se încrucișează?"
+intro: "Afli ce este un **paralelogram**, ce proprietăți au **laturile**, **unghiurile** și **diagonalele** lui și, mai ales, cum **demonstrezi** că un patrulater este paralelogram, ca la test."
+durata: cam 35 de minute
+descriere: "Paralelogramul pentru clasa a VII-a: definiție, laturile opuse congruente, unghiurile opuse congruente, unghiurile alăturate suplementare, diagonalele se înjumătățesc, reciprocele, centrul de simetrie, cum demonstrezi că un patrulater este paralelogram, probleme rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Două perechi de șine paralele care se încrucișează și formează un paralelogram">
+  <g stroke="#fff" stroke-width="7" stroke-linecap="round"><path d="M10 150 L390 150"/><path d="M10 260 L390 260"/><path d="M60 360 L210 40"/><path d="M190 360 L340 40"/></g>
+  <path d="M137 260 L267 260 L318 150 L189 150Z" fill="#ffd166" fill-opacity=".85"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24"><text x="108" y="292">A</text><text x="272" y="292">B</text><text x="326" y="138">C</text><text x="160" y="138">D</text></g>
+  <text x="200" y="390" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="26" text-anchor="middle">AB ∥ CD și AD ∥ BC</text>
+  </svg>
+ghiceste:
+  intrebare: "Într-un paralelogram, un unghi are 50°. Ce măsuri au celelalte trei unghiuri?"
+  variante: "a) 50°, 50°, 50° · b) 130°, 50°, 130° · c) 40°, 50°, 40°"
+  raspuns: |
+    **b)** Unghiurile **alăturate** sunt suplementare (180° − 50° = 130°), iar unghiurile **opuse** sunt egale. Deci unghiurile sunt, pe rând, 50°, 130°, 50°, 130°. Suma: 360°, ca la orice patrulater convex.
+toc_extra:
+- [demonstreaza, romania, În România]
+sectiuni:
+- id: definitie
+  titlu: "Ce este paralelogramul"
+  toc: Definiția
+  md: |
+    Când două linii de tramvai se încrucișează, șinele formează un patrulater cu **laturile opuse paralele**. Acesta este un paralelogram.
+
+    :::box Definiția
+    **Paralelogramul** este patrulaterul convex cu **laturile opuse paralele două câte două**: ABCD paralelogram ⇔ AB ∥ CD și AD ∥ BC.
+    :::
+
+    Definiția merge în ambele sensuri: dacă știi că ABCD e paralelogram, folosești AB ∥ CD și AD ∥ BC; dacă arăți că AB ∥ CD și AD ∥ BC, ai demonstrat că e paralelogram.
+
+    **Cum îl desenezi** (două metode folosite în manual):
+
+    :::chain
+    - Desenezi **două segmente care au același mijloc** (și lungimi diferite). Capetele lor sunt vârfurile unui paralelogram.
+    - Desenezi **două segmente paralele și congruente**. Capetele lor sunt vârfurile unui paralelogram.
+    :::
+
+    [[mini]]
+- id: laturi
+  titlu: "Laturile opuse sunt congruente"
+  toc: Laturile
+  md: |
+    :::box Teorema 1
+    Într-un paralelogram, **laturile opuse sunt congruente** două câte două: AB ≡ CD și AD ≡ BC.
+    :::
+
+    **De ce?** Desenează diagonala BD. Unghiurile ∢ADB și ∢CBD sunt **alterne interne** (AD ∥ BC, secanta BD), deci congruente; la fel ∢ABD ≡ ∢CDB (AB ∥ CD). BD este latură comună. După cazul **U.L.U.**, △ADB ≡ △CBD, deci AB ≡ CD și AD ≡ BC.
+
+    **Reciproca:** dacă într-un patrulater convex laturile opuse sunt congruente două câte două, atunci el este paralelogram (cazul **L.L.L.** dă unghiuri alterne interne congruente, deci laturi paralele).
+
+    :::box Teorema 2 (foarte folosită la probleme)
+    Dacă într-un patrulater convex **două laturi opuse sunt și paralele, și congruente**, atunci patrulaterul este paralelogram.
+    :::
+
+    Atenție: trebuie **aceeași** pereche de laturi să fie paralelă și congruentă. „AB ∥ CD și AD ≡ BC” **nu** ajunge: așa arată și un trapez isoscel.
+
+    [[mini]]
+- id: unghiuri
+  titlu: "Unghiurile: opuse egale, alăturate suplementare"
+  toc: Unghiurile
+  md: |
+    :::cards
+    **Teorema 3** unghiurile **alăturate** sunt suplementare: ∢A + ∢B = ∢B + ∢C = ∢C + ∢D = ∢D + ∢A = 180°.
+    **Teorema 4** unghiurile **opuse** sunt congruente: ∢A ≡ ∢C și ∢B ≡ ∢D.
+    :::
+
+    **De ce?** ∢A și ∢B sunt unghiuri **interne de aceeași parte a secantei** AB, formate de paralelele AD și BC, deci au suma 180°. Apoi ∢A = 180° − ∢B și ∢C = 180° − ∢B, deci ∢A = ∢C.
+
+    **Reciprocele** (pentru un patrulater convex):
+
+    - dacă un unghi este suplementar cu **ambele** unghiuri alăturate lui, patrulaterul este paralelogram;
+    - dacă unghiurile opuse sunt congruente două câte două, patrulaterul este paralelogram.
+
+    :::box Exemplu rezolvat
+    În paralelogramul ABCD, ∢A = 2x + 10° și ∢B = 3x + 20°. Află unghiurile paralelogramului.
+
+    **Rezolvare.** ∢A și ∢B sunt alăturate, deci suplementare: 2x + 10° + 3x + 20° = 180°, adică 5x = 150° și **x = 30°**. Atunci ∢A = 2 · 30° + 10° = **70°** și ∢B = 3 · 30° + 20° = **110°**. Unghiurile opuse sunt egale: **∢C = 70°**, **∢D = 110°**. Verificare: 70 + 110 + 70 + 110 = 360. ✔
+    :::
+
+    [[mini]]
+- id: diagonale
+  titlu: "Diagonalele se înjumătățesc"
+  toc: Diagonalele
+  md: |
+    :::box Teorema 5
+    Într-un paralelogram, **diagonalele au același mijloc**. Dacă AC ∩ BD = {O}, atunci AO ≡ OC și BO ≡ OD.
+    :::
+
+    **De ce?** △AOD ≡ △COB după U.L.U.: AD ≡ BC (laturi opuse), ∢DAO ≡ ∢BCO și ∢ADO ≡ ∢CBO (alterne interne).
+
+    **Reciproca:** dacă diagonalele unui patrulater convex au același mijloc, patrulaterul este paralelogram.
+
+    Atenție: diagonalele unui paralelogram **se înjumătățesc**, dar în general **nu sunt egale** și **nu sunt perpendiculare**. Când sunt egale, ai un dreptunghi; când sunt perpendiculare, ai un romb (le vei vedea în lecțiile următoare).
+
+    :::cards
+    **Centrul de simetrie** punctul O, intersecția diagonalelor (centrul paralelogramului).
+    **Ce înseamnă** simetricul oricărui punct al paralelogramului față de O este tot pe paralelogram: A ↔ C, B ↔ D, un punct de pe AB ↔ un punct de pe CD.
+    **Consecință** segmentele simetrice față de O sunt congruente; așa regăsești AB ≡ CD și AD ≡ BC.
+    :::
+
+    [[lab cadru]]
+
+    [[mini]]
+- id: demonstreaza
+  titlu: "Cum arăți că un patrulater este paralelogram"
+  toc: Demonstrații
+  md: |
+    La test ți se cere des „Arătați că ABCD este paralelogram”. Alege **una** dintre aceste cinci căi, după ce știi din ipoteză:
+
+    | Dacă știi că… (patrulater convex) | atunci e paralelogram după… |
+    |---|---|
+    | AB ∥ CD și AD ∥ BC | definiție |
+    | AB ≡ CD și AD ≡ BC | reciproca teoremei 1 |
+    | AB ∥ CD și AB ≡ CD (aceeași pereche) | teorema 2 |
+    | ∢A ≡ ∢C și ∢B ≡ ∢D | reciproca teoremei 4 |
+    | diagonalele au același mijloc | reciproca teoremei 5 |
+
+    :::box Exemplu rezolvat: diagonalele în cerc
+    În cercul de centru O, AC este un diametru, iar B și D sunt puncte în interiorul cercului, cu O ∈ BD și OB = OD. Arată că ABCD este paralelogram.
+
+    **Rezolvare.** AC este diametru, deci O este mijlocul lui AC (OA = OC = raza). Din ipoteză, O este și mijlocul lui BD. Diagonalele AC și BD au același mijloc, deci **ABCD este paralelogram** (reciproca teoremei 5).
+    :::
+
+    :::box Exemplu rezolvat: un punct simetric
+    În triunghiul ABC, D este mijlocul lui BC, iar E este simetricul lui A față de D. Arată că ABEC este paralelogram și că BE ∥ AC.
+
+    **Rezolvare.** D este mijlocul lui BC (ipoteză) și mijlocul lui AE (E e simetricul lui A față de D). În patrulaterul ABEC, diagonalele AE și BC au același mijloc D, deci **ABEC este paralelogram**. Laturile opuse ale unui paralelogram sunt paralele, deci **BE ∥ AC** (și BE = AC).
+    :::
+
+    :::box Exemplu rezolvat: calcul cu diagonalele
+    În paralelogramul ABCD, AC ∩ BD = {O}, AC = 12 cm, BD = 16 cm și AB = 10 cm. Află perimetrul triunghiului DOC.
+
+    **Rezolvare.** OC = 12 : 2 = 6 cm, OD = 16 : 2 = 8 cm, CD = AB = 10 cm. P(DOC) = 6 + 8 + 10 = **24 cm**.
+    :::
+
+    :::ro Gazeta Matematică, o revistă de peste 130 de ani
+    Problemele de geometrie ca acestea sunt de generații întregi pe paginile **Gazetei Matematice**, revista pentru elevi a matematicienilor români, apărută prima dată pe **15 septembrie 1895**, fondată de cinci tineri ingineri din București îngrijorați că viitorii ingineri știau prea puțină matematică. A apărut fără întrerupere, chiar și în timpul războaielor, iar astăzi o editează Societatea de Științe Matematice din România.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Paralelogram** = patrulater convex cu laturile opuse paralele: AB ∥ CD și AD ∥ BC."
+- "**Laturile opuse** sunt congruente: AB = CD, AD = BC; perimetrul este P = 2 · (AB + BC)."
+- "**Unghiurile opuse** sunt congruente (∢A = ∢C, ∢B = ∢D), iar **unghiurile alăturate** sunt suplementare (∢A + ∢B = 180°)."
+- "**Diagonalele se înjumătățesc**: AO = OC, BO = OD; O este centrul de simetrie."
+- "Arăți că un patrulater e paralelogram cu: laturi opuse paralele, laturi opuse congruente, o pereche de laturi paralele **și** congruente, unghiuri opuse congruente sau diagonale cu același mijloc."
+greseli:
+- ["Diagonalele unui paralelogram sunt egale.", "Se **înjumătățesc**, dar sunt egale doar la dreptunghi (și pătrat)."]
+- ["Unghiurile alăturate ale unui paralelogram sunt congruente.", "Alăturate = **suplementare** (suma 180°); **opuse** = congruente."]
+- ["Dacă AB ∥ CD și AD ≡ BC, atunci ABCD e paralelogram.", "Trebuie ca **aceeași pereche** de laturi să fie paralelă și congruentă (AB ∥ CD și AB ≡ CD). Altfel poate fi un trapez isoscel."]
+- ["Perimetrul paralelogramului cu laturile 5 cm și 3 cm este 8 cm.", "P = 2 · (5 + 3) = **16 cm**: sunt patru laturi, câte două egale."]
+glosar:
+- [paralelogram, "patrulater convex cu laturile opuse paralele două câte două"]
+- [unghiuri suplementare, "unghiuri cu suma măsurilor 180°"]
+- [unghiuri alterne interne, "formate de două drepte cu o secantă, între drepte, de o parte și de alta a secantei; la drepte paralele sunt congruente"]
+- [centru de simetrie, "punct față de care simetricul oricărui punct al figurii este tot în figură"]
+- [reciprocă, "teorema în care ipoteza și concluzia își schimbă locurile"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 4, Lecția 2 „Paralelogramul. Proprietăți”."
+- "[Romanian Mathematical Society](https://en.wikipedia.org/wiki/Romanian_Mathematical_Society) (Wikipedia): primul număr al Gazetei Matematice, 15 septembrie 1895."
+- "[Gazeta Matematică – istoric](https://mathshistory.st-andrews.ac.uk/Societies/Romanian) (MacTutor, University of St Andrews): fondarea de către cinci tineri ingineri, apariția neîntreruptă, legătura cu Societatea de Științe Matematice din România."
+- "[Gazeta Matematică, seria B](https://ssmr.ro/gazeta/gmb/2018/12/articol.pdf) (SSMR): un număr recent al revistei."
+linkuri_subsol:
+- [patrulaterul-convex.html, "Lecția anterioară: Patrulaterul convex"]
+- [linia-mijlocie.html, "Lecția următoare: Linia mijlocie în triunghi. Centrul de greutate"]
+intrebari:
+- {id: "m4b-m1", at: definitie, sec: definitie, t: tf, q: "Un patrulater convex cu AB ∥ CD și AD ∥ BC este paralelogram.", a: true, e: "Aceasta este chiar definiția paralelogramului."}
+- {id: "m4b-m2", at: laturi, sec: laturi, t: num, q: "Paralelogramul MNPQ are MN = 3x + 2 și PQ = 5x − 6 (în cm). Câți centimetri are MN?", a: 14, e: "Laturile opuse sunt egale: 3x + 2 = 5x − 6, deci 2x = 8 și x = 4. MN = 3 · 4 + 2 = 14 cm."}
+- {id: "m4b-m3", at: laturi, sec: laturi, t: mcq, q: "Care condiție arată sigur că patrulaterul convex ABCD este paralelogram?", o: ["AB ∥ CD și AD ≡ BC", "AB ∥ CD și AB ≡ CD", "AB ≡ AD și CB ≡ CD"], a: 1, e: "Aceeași pereche de laturi opuse trebuie să fie paralelă și congruentă (teorema 2). Prima variantă poate fi un trapez isoscel, a treia un „zmeu”."}
+- {id: "m4b-m4", at: unghiuri, sec: unghiuri, t: num, q: "În paralelogramul ABCD, ∢ABC = 50°. Câte grade are ∢BAD?", a: 130, e: "∢A și ∢B sunt alăturate, deci suplementare: 180° − 50° = 130°."}
+- {id: "m4b-m5", at: unghiuri, sec: unghiuri, t: num, q: "În paralelogramul MNPQ, ∢M = 2x + 3° și ∢P = 3x − 27°. Câte grade are ∢M?", a: 63, e: "∢M și ∢P sunt opuse, deci egale: 2x + 3 = 3x − 27, x = 30, ∢M = 63°."}
+- {id: "m4b-m6", at: diagonale, sec: diagonale, t: num, q: "În paralelogramul ABCD, AC ∩ BD = {O}, AO = 4 cm, BO = 7 cm și DC = 6 cm. Câți centimetri are perimetrul triunghiului AOB?", a: 17, e: "AB = DC = 6 cm, deci P(AOB) = 4 + 7 + 6 = 17 cm."}
+- {id: "m4b-m7", at: diagonale, sec: diagonale, t: tf, q: "Diagonalele oricărui paralelogram sunt perpendiculare.", a: false, e: "Se înjumătățesc, dar sunt perpendiculare doar la romb (și pătrat)."}
+- {id: "m4b-m8", at: demonstreaza, sec: demonstreaza, t: match, q: "Potrivește ipoteza cu motivul pentru care ABCD (convex) este paralelogram.", pairs: [["AB ∥ CD, AD ∥ BC", "definiția"], ["AB ≡ CD, AD ≡ BC", "laturi opuse congruente"], ["∢A ≡ ∢C, ∢B ≡ ∢D", "unghiuri opuse congruente"], ["AC și BD au același mijloc", "diagonalele se înjumătățesc"]], e: "Fiecare dintre aceste condiții, singură, ajunge ca să arăți că un patrulater convex este paralelogram."}
+- {id: "m4b-1", at: final, sec: unghiuri, t: num, q: "În paralelogramul ABCD, ∢A = 40°. Câte grade are ∢D?", a: 140, e: "∢A și ∢D sunt alăturate (latura AD comună), deci ∢D = 180° − 40° = 140°."}
+- {id: "m4b-2", at: final, sec: laturi, t: num, q: "Paralelogramul ABCD are AB = 9 cm și BC = 6 cm. Câți centimetri are perimetrul?", a: 30, e: "P = 2 · (9 + 6) = 30 cm."}
+- {id: "m4b-3", at: final, sec: diagonale, t: tf, q: "În paralelogramul ABCD, AC ∩ BD = {O}, triunghiurile AOD și COB sunt congruente.", a: true, e: "AD ≡ BC, AO ≡ OC, DO ≡ OB (L.L.L.), deci sunt congruente."}
+- {id: "m4b-4", at: final, sec: unghiuri, t: tf, q: "În paralelogramul ABCD, unghiurile BAC și DCA sunt suplementare.", a: false, e: "∢BAC și ∢DCA sunt alterne interne (AB ∥ CD, secanta AC), deci sunt congruente, nu suplementare."}
+- {id: "m4b-5", at: final, sec: demonstreaza, t: mcq, q: "În △ABC, D este mijlocul lui BC și E este simetricul lui A față de D. Patrulaterul ABEC este paralelogram pentru că:", o: ["AB = AC", "diagonalele AE și BC au același mijloc", "∢A = 90°", "AE ⊥ BC"], a: 1, e: "D este mijlocul lui BC și al lui AE: diagonalele se înjumătățesc, deci ABEC este paralelogram."}
+- {id: "m4b-6", at: final, sec: diagonale, t: num, q: "În paralelogramul ABCD, AC = 10 cm, BD = 14 cm și CD = 8 cm. Câți centimetri are perimetrul triunghiului COD?", a: 20, e: "OC = 5 cm, OD = 7 cm, CD = 8 cm; P = 5 + 7 + 8 = 20 cm."}
+- {id: "m4b-7", at: final, sec: unghiuri, t: num, q: "Bisectoarele unghiurilor A și B ale paralelogramului ABCD se intersectează în P. Câte grade are ∢APB?", a: 90, e: "∢A + ∢B = 180°, deci jumătățile lor au suma 90°; în triunghiul APB, ∢APB = 180° − 90° = 90°."}
+- {id: "m4b-8", at: final, sec: definitie, t: mcq, q: "Care dintre aceste construcții dă sigur un paralelogram?", o: ["două segmente egale, perpendiculare", "două segmente cu același mijloc, ale căror capete le unești în ordine", "un triunghi isoscel și o paralelă la bază", "trei segmente egale"], a: 1, e: "Capetele a două segmente care au același mijloc sunt vârfurile unui paralelogram (reciproca teoremei 5)."}

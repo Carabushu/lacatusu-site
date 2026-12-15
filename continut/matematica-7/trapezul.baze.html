@@ -1,0 +1,84 @@
+<div class="lab" id="lab-trapez">
+<h3>Laborator: mută baza mică</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocări</button></div>
+<svg viewBox="0 0 400 250" role="img" aria-label="Un trapez ABCD cu baza mare AB fixă; vârfurile C și D ale bazei mici se pot trage stânga-dreapta; se văd linia mijlocie și mijloacele diagonalelor" style="touch-action:none;max-width:560px;margin:0 auto"></svg>
+<div class="tabs" style="margin-top:8px"><button data-c="0" data-d="-1">D ←</button><button data-c="0" data-d="1">D →</button><button data-c="1" data-d="-1">C ←</button><button data-c="1" data-d="1">C →</button></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">AB = 10 cm, înălțimea = 5 cm. Vârfurile C și D sar din centimetru în centimetru (trage de ele sau folosește butoanele).</p>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const dist = (P, Q) => Math.hypot(P[0] - Q[0], P[1] - Q[1]);
+const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
+const angAt = (P, Q, R) => { let a = Math.abs(Math.atan2(P[1] - Q[1], P[0] - Q[0]) - Math.atan2(R[1] - Q[1], R[0] - Q[0])) * 180 / Math.PI; return a > 180 ? 360 - a : a; };
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+function dragger(svg, pts, cb, lim) {
+  let act = -1;
+  const pos = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; };
+  svg.addEventListener('pointerdown', e => { const q = pos(e); let best = -1, bd = 36; pts.forEach((p, i) => { const d = dist(p, q); if (d < bd && (!lim || lim(i, q) !== null)) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; let q = pos(e); q = [Math.max(12, Math.min(388, q[0])), Math.max(12, Math.min(+svg.viewBox.baseVal.height - 12, q[1]))]; if (lim) q = lim(act, q); if (q) { pts[act] = q; cb(); } });
+  const up = () => { if (act >= 0) { act = -1; cb(true); } };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const lab = document.getElementById('lab-trapez'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const U = 28, X0 = 60, Y0 = 200, H = 5;
+let d = 2, c = 7, mode = 'ex', ci = 0, done = false;
+const px = (x, y) => [X0 + x * U, Y0 - y * U];
+const pts = [px(d, H), px(c, H)];
+const CH = [
+  ['Fă un trapez <b>isoscel</b> (laturile neparalele egale).', () => d === 10 - c, 'D și C sunt la fel de departe de capetele bazei mari: AD = BC, iar unghiurile de la bază sunt egale.'],
+  ['Fă un trapez <b>dreptunghic</b>.', () => d === 0 || c === 10, 'O latură neparalelă e perpendiculară pe baze: trapezul are două unghiuri drepte.'],
+  ['Fă un trapez cu <b>linia mijlocie de 8 cm</b>.', () => (10 + c - d) === 16, '(10 + 6) : 2 = 8: baza mică trebuie să aibă 6 cm.'],
+  ['Fă un trapez în care segmentul dintre <b>mijloacele diagonalelor</b> are <b>2 cm</b>.', () => (10 - (c - d)) === 4, '(10 − 6) : 2 = 2: tot baza mică de 6 cm.'],
+  ['Fă un trapez <b>isoscel</b> cu <b>linia mijlocie de 7 cm</b>.', () => d === 10 - c && c - d === 4, 'Baza mică = 2 · 7 − 10 = 4 cm, așezată simetric: D la 3 cm, C la 7 cm.'],
+  ['Fă un trapez <b>dreptunghic</b> cu <b>baza mică de 3 cm</b>.', () => (d === 0 || c === 10) && c - d === 3, 'Linia mijlocie: (10 + 3) : 2 = 6,5 cm.']
+];
+function draw(end) {
+  pts[0] = px(d, H); pts[1] = px(c, H);
+  const A = px(0, 0), B = px(10, 0), C = pts[1], D = pts[0], b = c - d;
+  const E = mid(A, D), F = mid(B, C), M = mid(A, C), N = mid(B, D);
+  const par = b === 10, iso = d === 10 - c, dr = d === 0 || c === 10;
+  let g = `<polygon points="${[A, B, C, D].map(p => p.join(',')).join(' ')}" fill="${par ? 'rgba(179,38,30,.12)' : 'rgba(15,110,120,.15)'}" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>`;
+  g += `<g stroke="var(--mute)" stroke-width="1.5" stroke-dasharray="4 5"><line x1="${A[0]}" y1="${A[1]}" x2="${C[0]}" y2="${C[1]}"/><line x1="${B[0]}" y1="${B[1]}" x2="${D[0]}" y2="${D[1]}"/></g>`;
+  g += `<line x1="${E[0]}" y1="${E[1]}" x2="${F[0]}" y2="${F[1]}" stroke="#c1121f" stroke-width="4"/><line x1="${M[0]}" y1="${M[1]}" x2="${N[0]}" y2="${N[1]}" stroke="#d4a017" stroke-width="6"/>`;
+  [[E, 'E'], [F, 'F'], [M, 'M'], [N, 'N']].forEach(([p, n], i) => g += `<circle cx="${p[0]}" cy="${p[1]}" r="4" fill="${i < 2 ? '#c1121f' : '#b8860b'}"/>` + T(p[0] + (i === 0 ? -14 : i === 1 ? 14 : 0), p[1] + (i < 2 ? 5 : 20), n, `font-size="14" font-weight="700" text-anchor="middle" fill="${i < 2 ? '#c1121f' : '#b8860b'}"`));
+  if (dr) { const P = d === 0 ? A : B, s = d === 0 ? 1 : -1; g += `<path d="M${P[0] + s * 12} ${P[1]} V${P[1] - 12} H${P[0]}" fill="none" stroke="currentColor" stroke-width="2"/>`; }
+  [[A, 'A', -14, 18], [B, 'B', 14, 18], [C, 'C', 12, -10], [D, 'D', -12, -10]].forEach(([p, n, dx, dy]) => g += T(p[0] + dx, p[1] + dy, n, 'font-size="17" font-weight="700" text-anchor="middle" fill="currentColor"'));
+  g += [D, C].map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="11" fill="var(--acc)" stroke="#fff" stroke-width="2"/>`).join('');
+  svg.innerHTML = g;
+  let t = par ? NO('Baza „mică” a ajuns cât baza mare: ABCD este acum un paralelogram, nu un trapez (la trapez, bazele au lungimi diferite).') :
+    `Baza mare AB = <b>10 cm</b>, baza mică DC = <b>${b} cm</b>` + (iso ? ' · trapez <b>isoscel</b> (AD = BC, diagonale egale)' : dr ? ' · trapez <b>dreptunghic</b>' : ' · trapez <b>oarecare</b>') +
+    `<br><span style="color:#c1121f">Linia mijlocie EF</span> = (10 + ${b}) : 2 = <b>${f1((10 + b) / 2)} cm</b> (media bazelor)<br><span style="color:#b8860b">Segmentul MN</span> dintre mijloacele diagonalelor = (10 − ${b}) : 2 = <b>${f1((10 - b) / 2)} cm</b> (stă pe linia mijlocie)`;
+  if (mode === 'pr') { const ch = CH[ci % CH.length]; if (!par && ch[1]() && end) done = true; t = `<b>Provocarea ${ci + 1}:</b> ${ch[0]}<br>` + t + (done ? `<br>${OK('Reușit!')} ${ch[2]} <button data-nx>Altă provocare</button>` : ''); }
+  out.innerHTML = t;
+  const nb = out.querySelector('[data-nx]'); if (nb) nb.onclick = () => { ci++; done = false; d = 2; c = 7; draw(); };
+}
+dragger(svg, pts, end => { d = Math.round((pts[0][0] - X0) / U); c = Math.round((pts[1][0] - X0) / U); draw(end); }, (i, q) => {
+  const x = Math.max(-1, Math.min(11, Math.round((q[0] - X0) / U)));
+  if (i === 0 ? x >= c : x <= d) return null;
+  return px(x, H);
+});
+lab.querySelectorAll('[data-c]').forEach(bt => bt.onclick = () => { const k = +bt.dataset.c, s = +bt.dataset.d; if (k === 0) d = Math.max(-1, Math.min(c - 1, d + s)); else c = Math.min(11, Math.max(d + 1, c + s)); draw(true); });
+modes(lab, m => { mode = m; ci = 0; done = false; d = 2; c = 7; draw(); });
+draw();
+}
+</script>

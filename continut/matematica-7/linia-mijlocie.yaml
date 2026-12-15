@@ -1,0 +1,161 @@
+slug: linia-mijlocie
+titlu: "Aplicații ale paralelogramului în geometria triunghiului. Linia mijlocie în triunghi, centrul de greutate al unui triunghi"
+eticheta: "Matematică · Unitatea 4 · Lecția 3 din 8"
+intrebare: "În ce punct poți ține un triunghi de carton în echilibru pe vârful unui creion?"
+intro: "Afli ce este **linia mijlocie** a unui triunghi, de ce este **paralelă cu a treia latură și jumătate din ea**, și cum găsești **centrul de greutate**, punctul în care se întâlnesc medianele, la **două treimi** de vârf."
+durata: cam 35 de minute
+descriere: "Linia mijlocie în triunghi pentru clasa a VII-a: definiție, teorema liniei mijlocii și cele două reciproce, centrul de greutate (concurența medianelor, 2/3 de vârf, 1/3 de bază), patrulaterul lui Varignon, probleme rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un triunghi cu linia mijlocie MN paralelă cu baza BC și de două ori mai scurtă; un creion sprijină triunghiul în centrul de greutate">
+  <path d="M170 50 L40 300 L360 300Z" fill="rgba(255,255,255,.15)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M105 175 L265 175" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
+  <path d="M40 300 L360 300" stroke="#ffd166" stroke-width="3" stroke-dasharray="9 7"/>
+  <circle cx="190" cy="217" r="9" fill="#ffd166"/>
+  <path d="M190 226 L182 380 H198Z" fill="#fff" opacity=".85"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24"><text x="160" y="38">A</text><text x="12" y="318">B</text><text x="366" y="318">C</text><text x="72" y="172">M</text><text x="276" y="172">N</text><text x="210" y="225" fill="#ffd166">G</text></g>
+  <text x="300" y="370" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24" text-anchor="middle">MN = BC : 2</text>
+  </svg>
+ghiceste:
+  intrebare: "În triunghiul ABC, BC = 12 cm. Unești mijlocul lui AB cu mijlocul lui AC. Cât de lung este segmentul obținut?"
+  variante: "a) 4 cm · b) 6 cm · c) depinde de forma triunghiului"
+  raspuns: |
+    **b) 6 cm**, oricare ar fi forma triunghiului. Segmentul care unește mijloacele a două laturi (linia mijlocie) este **jumătate** din a treia latură și **paralel** cu ea. În laborator poți trage de vârfuri ca să te convingi.
+toc_extra:
+- [aplicatii, romania, În România]
+sectiuni:
+- id: definitie
+  titlu: "Ce este linia mijlocie"
+  toc: Definiția
+  md: |
+    :::box Definiția
+    **Linia mijlocie** a unui triunghi este segmentul care unește **mijloacele a două laturi**.
+    :::
+
+    Orice triunghi are **trei** linii mijlocii. Dacă M, N, P sunt mijloacele laturilor AB, AC și BC, liniile mijlocii sunt MN, NP și PM. Ele formează un triunghi mai mic, MNP, în interiorul lui ABC.
+
+    Atenție să nu confunzi: **mediana** unește un **vârf** cu mijlocul laturii opuse; **linia mijlocie** unește **două mijloace**.
+
+    [[mini]]
+- id: teorema
+  titlu: "Teorema liniei mijlocii"
+  toc: Teorema
+  md: |
+    :::box Teorema 1 (proprietatea liniei mijlocii)
+    Dacă M este mijlocul lui AB și N este mijlocul lui AC, atunci **MN ∥ BC** și **MN = BC : 2**.
+    :::
+
+    **De ce? Cu un paralelogram.** Construiește P, simetricul lui M față de N.
+
+    :::chain
+    - N este mijlocul lui MP și al lui AC, deci AMCP este paralelogram (diagonalele au același mijloc). Rezultă CP ∥ AM și CP = AM.
+    - Dar AM = MB, deci CP ∥ MB și CP = MB: BCPM este paralelogram (o pereche de laturi paralele și congruente).
+    - Atunci MP ∥ BC și MP = BC. Cum MN este jumătate din MP, **MN ∥ BC și MN = BC : 2**.
+    :::
+
+    Teorema are două **reciproce**, utile la probleme:
+
+    :::cards
+    **Reciproca 1** dacă M este mijlocul lui AB, N ∈ AC și **MN ∥ BC**, atunci N este mijlocul lui AC. (Paralela prin mijlocul unei laturi la altă latură taie a treia latură la mijloc.)
+    **Reciproca 2** dacă M ∈ AB, N ∈ AC, **MN ∥ BC și MN = BC : 2**, atunci MN este linie mijlocie.
+    :::
+
+    :::box Exemplu rezolvat
+    În △ABC, punctele M, P, Q sunt mijloacele laturilor AB, BC, CA. Perimetrul △ABC este 28 cm. Află perimetrul △MPQ.
+
+    **Rezolvare.** Fiecare latură a △MPQ este linie mijlocie, deci jumătate dintr-o latură a △ABC: MQ = BC : 2, MP = AC : 2, PQ = AB : 2. Adunând, P(MPQ) = P(ABC) : 2 = **14 cm**.
+    :::
+
+    [[mini]]
+- id: centrul
+  titlu: "Centrul de greutate"
+  toc: Centrul de greutate
+  md: |
+    :::box Teorema 4
+    În orice triunghi, cele trei **mediane sunt concurente** într-un punct G, numit **centrul de greutate**. Pe fiecare mediană, G se află la **două treimi de vârf** și la **o treime de mijlocul laturii opuse**.
+    :::
+
+    Dacă AD este mediană (D mijlocul lui BC), atunci:
+
+    :::cards
+    **AG = 2/3 · AD** distanța de la vârf la G
+    **GD = 1/3 · AD** distanța de la G la mijlocul laturii
+    **AG = 2 · GD** cele două bucăți sunt în raportul 2 : 1
+    :::
+
+    **Ideea demonstrației** (tot cu linii mijlocii): fie BE și CF două mediane, care se taie în G, iar M, N mijloacele lui BG și CG. EF și MN sunt linii mijlocii (în △ABC și △GBC), deci ambele sunt paralele cu BC și egale cu BC : 2. Atunci EFMN este paralelogram, iar G este mijlocul diagonalelor lui: BM = MG = GE, deci GE este o treime din BE.
+
+    **Cum construiești G:** e suficientă **o singură mediană**: o împarți în trei părți egale; G este punctul de diviziune mai apropiat de latură.
+
+    De ce „de greutate”? Un triunghi decupat dintr-un carton de grosime egală stă în echilibru dacă îl sprijini exact în G (ai întâlnit centrul de greutate și la fizică). Într-un **triunghi echilateral**, G coincide cu centrul cercului înscris, cu centrul cercului circumscris și cu ortocentrul.
+
+    [[lab triunghi]]
+
+    [[mini]]
+- id: aplicatii
+  titlu: "Probleme rezolvate cu linia mijlocie"
+  toc: Aplicații
+  md: |
+    :::box Exemplu rezolvat: patrulaterul lui Varignon
+    ABCD este un patrulater convex, iar M, N, P, Q sunt mijloacele laturilor AB, BC, CD, DA. Arată că MNPQ este paralelogram.
+
+    **Rezolvare.** În △ABD, MQ este linie mijlocie, deci MQ ∥ BD și MQ = BD : 2. În △CBD, NP este linie mijlocie, deci NP ∥ BD și NP = BD : 2. Rezultă MQ ∥ NP și MQ = NP: o pereche de laturi opuse paralele și congruente, deci **MNPQ este paralelogram**.
+
+    Rezultatul poartă numele matematicianului francez **Pierre Varignon**; demonstrația lui a fost publicată în 1731, după moartea sa.
+    :::
+
+    :::box Exemplu rezolvat: un mijloc ascuns
+    În paralelogramul ABCD, E este mijlocul lui CD, iar AE ∩ BC = {F}. Arată că C este mijlocul lui BF.
+
+    **Rezolvare.** EC ∥ AB (laturi opuse ale paralelogramului) și EC = CD : 2 = AB : 2. În △ABF, segmentul EC (cu E ∈ AF, C ∈ BF) este paralel cu AB și egal cu jumătatea lui, deci este **linie mijlocie** (reciproca 2). Așadar **C este mijlocul lui BF**.
+    :::
+
+    :::box Exemplu rezolvat: medianele
+    În △MPQ, medianele MA, PB, QC se întâlnesc în G. Dacă MA = 12 cm și PG = 10 cm, află MG, GA, GB și PB.
+
+    **Rezolvare.** MG = 2/3 · 12 = **8 cm**, GA = 12 − 8 = **4 cm**. Pe mediana PB: PG = 2 · GB, deci GB = **5 cm** și PB = 10 + 5 = **15 cm**.
+    :::
+
+    :::ro Un matematician român și triunghiul echilateral
+    **Dimitrie Pompeiu** (1873–1954), matematician român, a publicat în 1936 o teoremă care îi poartă numele: dacă ABC este un triunghi **echilateral** și P este **orice** punct din planul lui, atunci cu segmentele PA, PB și PC se poate construi întotdeauna un triunghi (uneori „turtit”, cu vârfurile coliniare). Un rezultat mai general fusese obținut de matematicianul german Möbius în 1852, dar teorema a rămas cunoscută cu numele lui Pompeiu.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Linia mijlocie** unește mijloacele a două laturi ale triunghiului; un triunghi are 3 linii mijlocii."
+- "**MN ∥ BC și MN = BC : 2** (M mijlocul lui AB, N mijlocul lui AC)."
+- "Reciproce: paralela prin mijlocul unei laturi la a doua latură trece prin mijlocul celei de-a treia; un segment paralel cu latura și egal cu jumătatea ei, cu capetele pe celelalte laturi, este linie mijlocie."
+- "Triunghiul format de liniile mijlocii are **perimetrul jumătate** din perimetrul triunghiului mare."
+- "**Medianele** sunt concurente în **centrul de greutate G**: AG = 2/3 · AD, GD = 1/3 · AD, AG = 2 · GD."
+- "Mijloacele laturilor oricărui patrulater convex formează un **paralelogram** (Varignon)."
+greseli:
+- ["Linia mijlocie unește un vârf cu mijlocul laturii opuse.", "Aceea este **mediana**. Linia mijlocie unește **mijloacele a două laturi**."]
+- ["Linia mijlocie MN este jumătate din AB.", "MN este jumătate din latura **cu care e paralelă**, adică din BC (latura pe care nu se află M și N)."]
+- ["Centrul de greutate este mijlocul medianei.", "G este la **două treimi** de vârf și la **o treime** de latură, nu la jumătate."]
+- ["Dacă AD = 12 cm, atunci GD = 8 cm.", "GD = 12 : 3 = **4 cm**; 8 cm este AG."]
+glosar:
+- [linie mijlocie, "segmentul care unește mijloacele a două laturi ale unui triunghi"]
+- [mediană, "segmentul care unește un vârf cu mijlocul laturii opuse"]
+- [centru de greutate, "punctul de intersecție al medianelor; la 2/3 de vârf pe fiecare mediană"]
+- [drepte concurente, "drepte care trec toate prin același punct"]
+- [patrulaterul lui Varignon, "paralelogramul format de mijloacele laturilor unui patrulater convex"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 4, Lecția 3 „Aplicații ale paralelogramului în geometria triunghiului. Linia mijlocie în triunghi, centrul de greutate al unui triunghi”."
+- "[Varignon's theorem](https://en.wikipedia.org/wiki/Varignon%27s_theorem) (Wikipedia): demonstrația lui Varignon, publicată postum în 1731."
+- "[Pompeiu's theorem](https://en.wikipedia.org/wiki/Pompeiu%27s_theorem) (Wikipedia): enunțul, anul 1936, rezultatul mai general al lui Möbius din 1852."
+linkuri_subsol:
+- [paralelogramul.html, "Lecția anterioară: Paralelogramul"]
+- [dreptunghiul.html, "Lecția următoare: Dreptunghiul"]
+intrebari:
+- {id: "m4c-m1", at: definitie, sec: definitie, t: mcq, q: "M este mijlocul lui AB, iar N este mijlocul lui AC. Segmentul MN este:", o: ["mediană", "linie mijlocie", "înălțime", "bisectoare"], a: 1, e: "Unește mijloacele a două laturi, deci este linie mijlocie."}
+- {id: "m4c-m2", at: teorema, sec: teorema, t: num, q: "În △ABC, M și P sunt mijloacele lui AB și AC, iar BC = 16 cm. Câți centimetri are MP?", a: 8, e: "MP este linie mijlocie, paralelă cu BC: MP = 16 : 2 = 8 cm."}
+- {id: "m4c-m3", at: teorema, sec: teorema, t: num, q: "Triunghiul format de liniile mijlocii ale △ABC are perimetrul 17 cm. Câți centimetri are perimetrul △ABC?", a: 34, e: "Perimetrul triunghiului liniilor mijlocii este jumătate: P(ABC) = 2 · 17 = 34 cm."}
+- {id: "m4c-m4", at: centrul, sec: centrul, t: num, q: "AD este mediană în △ABC, G este centrul de greutate și AD = 15 cm. Câți centimetri are AG?", a: 10, e: "AG = 2/3 · 15 = 10 cm."}
+- {id: "m4c-m5", at: centrul, sec: centrul, t: tf, q: "Centrul de greutate al unui triunghi este mijlocul fiecărei mediane.", a: false, e: "G împarte fiecare mediană în raportul 2 : 1, fiind la 2/3 de vârf."}
+- {id: "m4c-m6", at: aplicatii, sec: aplicatii, t: mcq, q: "Mijloacele laturilor unui patrulater convex oarecare formează:", o: ["un pătrat", "un paralelogram", "un trapez", "un triunghi"], a: 1, e: "Este patrulaterul lui Varignon: două laturi opuse sunt paralele cu aceeași diagonală și egale cu jumătatea ei."}
+- {id: "m4c-1", at: final, sec: teorema, t: num, q: "În △ABC, S, T, Q sunt mijloacele lui AB, BC, AC, AB = 10 cm, ST = 7 cm și BC = 16 cm. Câți centimetri are TQ?", a: 5, e: "TQ unește mijloacele lui BC și AC, deci e paralelă cu AB: TQ = 10 : 2 = 5 cm."}
+- {id: "m4c-2", at: final, sec: teorema, t: num, q: "Cu datele de mai sus (ST = 7 cm, unde S e mijlocul lui AB și T al lui BC), câți centimetri are AC?", a: 14, e: "ST este paralelă cu AC și jumătate din ea: AC = 2 · 7 = 14 cm."}
+- {id: "m4c-3", at: final, sec: centrul, t: num, q: "G este centrul de greutate al △ABC, iar pe mediana BE avem GE = 3 cm. Câți centimetri are BE?", a: 9, e: "GE este o treime din BE, deci BE = 3 · 3 = 9 cm (BG = 6 cm)."}
+- {id: "m4c-4", at: final, sec: teorema, t: tf, q: "Dacă M este mijlocul lui AB și prin M ducem paralela la BC, ea intersectează AC în mijlocul lui AC.", a: true, e: "Aceasta este prima reciprocă a teoremei liniei mijlocii."}
+- {id: "m4c-5", at: final, sec: teorema, t: num, q: "În △ABC, AB = 6 cm, AC = 8 cm, perimetrul este 24 cm, iar M și P sunt mijloacele lui AB și AC. Câți centimetri are perimetrul patrulaterului MPCB?", a: 22, e: "BC = 24 − 6 − 8 = 10 cm; MP = 10 : 2 = 5 cm; MB = 3 cm; PC = 4 cm. P(MPCB) = 5 + 4 + 10 + 3 = 22 cm."}
+- {id: "m4c-6", at: final, sec: centrul, t: mcq, q: "Pentru a găsi centrul de greutate al unui triunghi este suficient să:", o: ["construiești o mediană și o împarți în trei părți egale", "construiești o bisectoare", "unești mijloacele a două laturi", "construiești o înălțime"], a: 0, e: "G este pe mediană, la o treime de mijlocul laturii (la două treimi de vârf)."}
+- {id: "m4c-7", at: final, sec: aplicatii, t: match, q: "Potrivește (D mijlocul lui BC, G centrul de greutate, AD = 18 cm).", pairs: [["AG", "12 cm"], ["GD", "6 cm"], ["linia mijlocie paralelă cu BC, dacă BC = 18 cm", "9 cm"], ["perimetrul triunghiului liniilor mijlocii, dacă P(ABC) = 30 cm", "15 cm"]], e: "AG = 2/3 · 18 = 12, GD = 18 : 3 = 6; linia mijlocie = 18 : 2 = 9; perimetrul se înjumătățește: 15."}

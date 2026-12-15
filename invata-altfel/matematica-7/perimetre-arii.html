@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perimetre și arii</title>
+<meta name="description" content="Perimetre și arii pentru clasa a VII-a: perimetrul poligoanelor, aria pătratului, dreptunghiului, triunghiului (b · h / 2), paralelogramului (b · h), rombului (d1 · d2 / 2), trapezului ((B + b) · h / 2), figuri echivalente, înălțimea în triunghiul dreptunghic, mediana împarte aria în două, probleme rezolvate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="perimetre-arii">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#perimetre">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 4 · Lecția 8 din 8</p>
+<h1>De ce un paralelogram „strâmb” are aceeași arie ca un dreptunghi?</h1>
+<p>Recapitulezi <strong>perimetrele</strong> și afli <strong>formulele de arie</strong> pentru triunghi, paralelogram, romb și trapez, de unde vin ele (din aria dreptunghiului) și cum le folosești în problemele de la test, inclusiv pentru a afla o <strong>înălțime</strong> sau o <strong>distanță</strong>.</p>
+<div class="meta"><span>cam 40 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Un paralelogram pe un caroiaj: triunghiul tăiat din stânga se mută în dreapta și formează un dreptunghi cu aceeași arie">
+<g stroke="rgba(255,255,255,.3)" stroke-width="1"><path d="M20 80 H380 M20 120 H380 M20 160 H380 M20 200 H380 M20 240 H380 M20 280 H380"/><path d="M60 60 V300 M100 60 V300 M140 60 V300 M180 60 V300 M220 60 V300 M260 60 V300 M300 60 V300 M340 60 V300"/></g>
+<path d="M60 280 L260 280 L340 120 L140 120Z" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+<path d="M60 280 L140 280 L140 120Z" fill="#ffd166" opacity=".9"/>
+<path d="M260 280 L340 280 L340 120Z" fill="none" stroke="#ffd166" stroke-width="4" stroke-dasharray="9 6"/>
+<path d="M190 200 C 230 165, 270 175, 290 215" fill="none" stroke="#ffd166" stroke-width="3"/><path d="M290 215 l-12 -4 l8 -10z" fill="#ffd166"/>
+<text x="200" y="350" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="34" text-anchor="middle">A = b · h</text>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#perimetre">Perimetre</a><a href="#dreptunghi">Dreptunghi</a><a href="#triunghi">Triunghi</a><a href="#paralelogram">Paralelogram și romb</a><a href="#trapez">Trapez</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Un dreptunghi și un paralelogram au aceeași bază, 8 cm, și aceeași înălțime, 5 cm. Paralelogramul are laturile oblice de 6 cm. Care are aria mai mare?</p>
+<details><summary>a) Dreptunghiul · b) Paralelogramul, pentru că laturile oblice sunt mai lungi · c) Au aceeași arie, 40 cm². Vezi răspunsul</summary>
+<p><strong>c)</strong> Aria paralelogramului este <strong>baza ori înălțimea</strong>, nu baza ori latura oblică: 8 · 5 = <strong>40 cm²</strong>, exact ca a dreptunghiului. Dacă tai triunghiul de la un capăt al paralelogramului și îl muți la celălalt capăt, obții dreptunghiul. Perimetrele însă diferă: 26 cm la dreptunghi, 28 cm la paralelogram.</p>
+</details>
+
+<h2 id="perimetre">Perimetrele (recapitulare)</h2>
+<p><strong>Perimetrul</strong> unei figuri mărginite de segmente este <strong>suma lungimilor acestor segmente</strong>. Se notează cu P și se măsoară în unități de lungime (cm, m).</p>
+<table>
+<thead>
+<tr>
+<th>Figura</th>
+<th>Perimetrul</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>triunghi cu laturile a, b, c</td>
+<td>P = a + b + c</td>
+</tr>
+<tr>
+<td>triunghi echilateral cu latura a</td>
+<td>P = 3 · a</td>
+</tr>
+<tr>
+<td>patrulater oarecare, trapez</td>
+<td>P = AB + BC + CD + DA</td>
+</tr>
+<tr>
+<td>paralelogram cu laturile a, b</td>
+<td>P = 2 · (a + b)</td>
+</tr>
+<tr>
+<td>dreptunghi L × l</td>
+<td>P = 2 · (L + l)</td>
+</tr>
+<tr>
+<td>romb sau pătrat cu latura l</td>
+<td>P = 4 · l</td>
+</tr>
+<tr>
+<td>poligon A₁A₂…Aₙ</td>
+<td>suma tuturor celor n laturi</td>
+</tr>
+</tbody>
+</table>
+<p>Un poligon cu 5 laturi este <strong>pentagon</strong>, cu 6 laturi <strong>hexagon</strong>, cu 7 laturi <strong>heptagon</strong>.</p>
+<div class="mini" data-at="perimetre"></div>
+
+
+<h2 id="dreptunghi">Aria pătratului și a dreptunghiului</h2>
+<p><strong>Aria</strong> arată de câte ori „încape” o unitate de suprafață într-o figură. Unitatea principală este <strong>metrul pătrat (m²)</strong>: aria unui pătrat cu latura de 1 m. Multiplii: dam², hm², km²; submultiplii: dm², cm², mm². Între două unități vecine factorul este <strong>100</strong> (1 m² = 100 dm² = 10 000 cm²).</p>
+<div class="cards"><div><b>Pătratul</b>cu latura l: <strong>A = l²</strong></div><div><b>Dreptunghiul</b>cu lungimea L și lățimea l: <strong>A = L · l</strong></div></div>
+<p>Toate celelalte formule de arie se obțin din aria dreptunghiului, prin „tăiere și mutare”. Două figuri cu aceeași arie se numesc <strong>echivalente</strong>.</p>
+<div class="mini" data-at="dreptunghi"></div>
+
+
+<h2 id="triunghi">Aria triunghiului</h2>
+<div class="box"><h3>Teorema</h3><p><strong>Aria triunghiului</strong> este jumătate din produsul dintre o latură (<strong>baza</strong>) și <strong>înălțimea corespunzătoare</strong> ei: <strong>A = b · h : 2</strong>.</p></div>
+<p><strong>De ce?</strong> Înălțimea AD împarte △ABC în două triunghiuri dreptunghice. Fiecare este jumătatea unui dreptunghi; cele două dreptunghiuri formează un dreptunghi cu dimensiunile BC și AD. Deci A(ABC) = BC · AD : 2.</p>
+<p>Poți folosi <strong>oricare</strong> latură, cu înălțimea ei: A = a · hₐ : 2 = b · h_b : 2 = c · h_c : 2. La triunghiul obtuzunghic, două înălțimi cad în afara triunghiului, pe prelungirile laturilor, dar formula rămâne aceeași.</p>
+<div class="cards"><div><b>Triunghi dreptunghic</b>catetele sunt una înălțimea celeilalte: <strong>A = c₁ · c₂ : 2</strong>.</div><div><b>Înălțimea pe ipotenuză</b>din A = c₁ · c₂ : 2 = ip · h : 2 rezultă <strong>h = c₁ · c₂ : ip</strong>.</div><div><b>Mediana</b>împarte triunghiul în <strong>două triunghiuri echivalente</strong> (aceeași înălțime, baze egale).</div><div><b>Latură și înălțime</b>a · hₐ = b · h_b = c · h_c = 2 · A: laturile sunt invers proporționale cu înălțimile lor.</div></div>
+
+<div class="box"><h3>Exemplu rezolvat: triunghiul dreptunghic 6–8–10</h3><p>În △ABC dreptunghic în A, AB = 6 cm, AC = 8 cm și BC = 10 cm. Află aria și distanța de la A la BC.</p>
+<p><strong>Rezolvare.</strong> A = 6 · 8 : 2 = <strong>24 cm²</strong>. Distanța de la A la BC este înălțimea pe ipotenuză: h = 6 · 8 : 10 = <strong>4,8 cm</strong>. (Ipotenuza de 10 cm se poate afla cu teorema lui Pitagora, pe care o vei studia în unitatea 7: 6² + 8² = 100 = 10².)</p></div>
+
+<div class="mini" data-at="triunghi"></div>
+
+
+<h2 id="paralelogram">Aria paralelogramului și a rombului</h2>
+<p><strong>Înălțimea paralelogramului</strong> este un segment perpendicular pe două laturi opuse, cu capetele pe ele. Lungimea ei este <strong>distanța dintre cele două laturi opuse</strong>.</p>
+<div class="box"><h3>Teorema</h3><p><strong>Aria paralelogramului</strong> este produsul dintre o latură (<strong>baza</strong>) și <strong>înălțimea corespunzătoare</strong>: <strong>A = b · h</strong>.</p></div>
+<p><strong>De ce?</strong> Diagonala AC împarte paralelogramul în două triunghiuri congruente, fiecare cu aria CD · h : 2. Sau: tai triunghiul de la un capăt și îl muți la celălalt, ca în desenul de sus; obții un dreptunghi b × h.</p>
+<div class="cards"><div><b>Romb, ca paralelogram</b>A = l · h (latura ori înălțimea).</div><div><b>Romb, cu diagonalele</b><strong>A = d₁ · d₂ : 2</strong> (diagonalele perpendiculare îl împart în două triunghiuri cu baza d₁ și înălțimile care adunate dau d₂).</div><div><b>Pătrat, cu diagonala</b>pătratul e și romb: A = d · d : 2 = d² : 2.</div><div><b>Diagonalele paralelogramului</b>îl împart în <strong>4 triunghiuri echivalente</strong> (fiecare = A : 4).</div></div>
+
+<div class="box"><h3>Exemplu rezolvat: o distanță aflată cu aria</h3><p>Rombul ABCD are perimetrul 20 cm, AC = 6 cm și BD = 8 cm. Află distanța de la A la dreapta CD.</p>
+<p><strong>Rezolvare.</strong> Latura: 20 : 4 = 5 cm. Aria cu diagonalele: 6 · 8 : 2 = 24 cm². Aria ca paralelogram: CD · d(A, CD) = 5 · d. Deci 5 · d = 24 și <strong>d(A, CD) = 4,8 cm</strong>. Ideea „calculez aria în două feluri” apare des la test.</p></div>
+
+<div class="box"><h3>Verifică dacă figura poate exista</h3><p>Înălțimea paralelogramului este o <strong>catetă</strong>, iar latura oblică este <strong>ipotenuza</strong> aceluiași triunghi dreptunghic, deci <strong>înălțimea nu poate fi mai lungă decât latura oblică</strong>. Un paralelogram cu AD = 6 cm și înălțimea pe CD de 8 cm nu se poate desena, chiar dacă formula „dă” un rezultat. Atenție: și în manual apare un exemplu cu astfel de date (AE = 8 cm, BC = 6 cm, distanța de la A la BC 16 cm), care este bun doar ca exercițiu de calcul.</p></div>
+
+<div class="mini" data-at="paralelogram"></div>
+
+
+<h2 id="trapez">Aria trapezului și a poligoanelor</h2>
+<p><strong>Înălțimea trapezului</strong> este un segment perpendicular pe baze, cu capetele pe ele; lungimea ei este distanța dintre baze.</p>
+<div class="box"><h3>Teorema</h3><p><strong>Aria trapezului</strong> este produsul dintre <strong>semisuma bazelor</strong> și <strong>înălțime</strong>: <strong>A = (B + b) · h : 2</strong>.</p></div>
+<p><strong>De ce?</strong> Două trapeze identice, unul întors cu susul în jos și lipit de celălalt, formează un paralelogram cu baza B + b și înălțimea h. Trapezul este jumătate din el. Cum (B + b) : 2 este <strong>linia mijlocie</strong>, mai poți scrie: <strong>A = linia mijlocie · h</strong>.</p>
+<p><strong>Poligoane:</strong> aria oricărui poligon convex se află tăindu-l în triunghiuri (de exemplu cu diagonalele dintr-un vârf) și adunând ariile lor. La fel, aria unui patrulater convex ABCD = A(ABC) + A(ACD).</p>
+<div class="lab" id="lab-arii">
+<h3>Laborator: arii pe caroiaj</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: calculează aria</button></div>
+<div class="ctrl">
+<div class="tabs"><button data-f="d" aria-pressed="true">Dreptunghi</button><button data-f="p" aria-pressed="false">Paralelogram</button><button data-f="t" aria-pressed="false">Triunghi</button><button data-f="z" aria-pressed="false">Trapez</button><button data-f="r" aria-pressed="false">Romb</button></div>
+</div>
+<svg viewBox="0 0 400 250" role="img" aria-label="O figură desenată pe un caroiaj cu pătrățele de 1 cm; se pot schimba baza, înălțimea și înclinarea" style="max-width:560px;margin:0 auto"></svg>
+<div class="ctrl"><div class="tabs" style="margin-top:8px"><button data-c="b" data-d="-1">baza −1</button><button data-c="b" data-d="1">baza +1</button><button data-c="h" data-d="-1">înălțimea −1</button><button data-c="h" data-d="1">înălțimea +1</button><button data-c="s" data-d="-1" class="sk">← înclină</button><button data-c="s" data-d="1" class="sk">înclină →</button><button data-c="t" data-d="-1" class="tk">baza mică −1</button><button data-c="t" data-d="1" class="tk">baza mică +1</button></div></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Fiecare pătrățel are latura de 1 cm, deci aria lui este 1 cm². La romb, „baza” și „înălțimea” sunt cele două diagonale.</p>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const dist = (P, Q) => Math.hypot(P[0] - Q[0], P[1] - Q[1]);
+const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
+const angAt = (P, Q, R) => { let a = Math.abs(Math.atan2(P[1] - Q[1], P[0] - Q[0]) - Math.atan2(R[1] - Q[1], R[0] - Q[0])) * 180 / Math.PI; return a > 180 ? 360 - a : a; };
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+function dragger(svg, pts, cb, lim) {
+  let act = -1;
+  const pos = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; };
+  svg.addEventListener('pointerdown', e => { const q = pos(e); let best = -1, bd = 36; pts.forEach((p, i) => { const d = dist(p, q); if (d < bd && (!lim || lim(i, q) !== null)) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; let q = pos(e); q = [Math.max(12, Math.min(388, q[0])), Math.max(12, Math.min(+svg.viewBox.baseVal.height - 12, q[1]))]; if (lim) q = lim(act, q); if (q) { pts[act] = q; cb(); } });
+  const up = () => { if (act >= 0) { act = -1; cb(true); } };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const lab = document.getElementById('lab-arii'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const U = 20;
+let S = {f: 'd', b: 8, h: 5, s: 3, t: 4}, mode = 'ex';
+const NM = {d: 'dreptunghiului', p: 'paralelogramului', t: 'triunghiului', z: 'trapezului', r: 'rombului'};
+function poly(st) {
+  const {f, b, h} = st, s = f === 'd' ? 0 : st.s, t = st.t;
+  if (f === 'd') return [[0, 0], [b, 0], [b, h], [0, h]];
+  if (f === 'p') return [[0, 0], [b, 0], [b + s, h], [s, h]];
+  if (f === 't') return [[0, 0], [b, 0], [s, h]];
+  if (f === 'z') return [[0, 0], [b, 0], [s + t, h], [s, h]];
+  return [[0, h / 2], [b / 2, 0], [b, h / 2], [b / 2, h]];
+}
+function area(st) { const {f, b, h, t} = st; return f === 'd' || f === 'p' ? b * h : f === 't' ? b * h / 2 : f === 'z' ? (b + t) * h / 2 : b * h / 2; }
+function fig(st, lbl) {
+  const P = poly(st), xs = P.map(p => p[0]), mn = Math.min(...xs), mx = Math.max(...xs);
+  const ox = Math.round(10 - (mn + mx) / 2), oy = Math.round(6 - st.h / 2);
+  const X = x => (x + ox) * U, Y = y => 250 - (y + oy) * U - 5;
+  let g = '';
+  for (let i = 0; i <= 20; i++) g += `<line x1="${i * U}" y1="0" x2="${i * U}" y2="250" stroke="var(--line)" stroke-width="1"/>`;
+  for (let j = 0; j <= 12; j++) g += `<line x1="0" y1="${245 - j * U}" x2="400" y2="${245 - j * U}" stroke="var(--line)" stroke-width="1"/>`;
+  g += `<polygon points="${P.map(p => X(p[0]) + ',' + Y(p[1])).join(' ')}" fill="rgba(15,110,120,.25)" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>`;
+  const L = (a, b, c, d, col) => `<line x1="${X(a)}" y1="${Y(b)}" x2="${X(c)}" y2="${Y(d)}" stroke="${col}" stroke-width="3" stroke-dasharray="6 4"/>`;
+  if (st.f === 'r') g += L(0, st.h / 2, st.b, st.h / 2, '#c1121f') + L(st.b / 2, 0, st.b / 2, st.h, '#0b4f8a');
+  else if (st.f !== 'd') { const hx = st.f === 't' ? st.s : Math.max(0, Math.min(st.b, st.s)); g += L(hx, 0, hx, st.h, '#0b4f8a'); if (hx < 0 || hx > st.b || (st.f === 't' && (st.s < 0 || st.s > st.b))) g += L(Math.min(0, hx), 0, Math.max(st.b, hx), 0, 'var(--mute)'); }
+  const tx = (x, y, s, c) => T(x, y, s, `font-size="14" font-weight="700" text-anchor="middle" fill="${c}" paint-order="stroke" stroke="var(--soft)" stroke-width="4"`);
+  if (lbl !== false) {
+    if (st.f === 'r') g += tx(X(st.b * 0.25), Y(st.h / 2) - 6, 'd₁ = ' + st.b, '#c1121f') + tx(X(st.b / 2) + 26, Y(st.h * 0.75), 'd₂ = ' + st.h, '#0b4f8a');
+    else { g += tx(X(st.b / 2), Y(0) + 17, (st.f === 'z' ? 'B = ' : 'b = ') + st.b, 'currentColor'); const hx = st.f === 't' ? st.s : st.f === 'd' ? st.b : Math.max(0, Math.min(st.b, st.s)); g += tx(X(hx) + 22, Y(st.h / 2), 'h = ' + st.h, '#0b4f8a'); if (st.f === 'z') g += tx(X(st.s + st.t / 2), Y(st.h) - 7, 'b = ' + st.t, 'currentColor'); }
+  }
+  return g;
+}
+function formula(st) {
+  const {f, b, h, t} = st, A = area(st), a = String(A).replace('.', ',');
+  return {d: `A = L · l = ${b} · ${h} = <b>${a} cm²</b>`, p: `A = b · h = ${b} · ${h} = <b>${a} cm²</b>`, t: `A = b · h : 2 = ${b} · ${h} : 2 = <b>${a} cm²</b>`, z: `A = (B + b) · h : 2 = (${b} + ${t}) · ${h} : 2 = <b>${a} cm²</b>`, r: `A = d₁ · d₂ : 2 = ${b} · ${h} : 2 = <b>${a} cm²</b>`}[f];
+}
+function draw() {
+  if (mode !== 'ex') return;
+  svg.innerHTML = fig(S);
+  lab.querySelectorAll('.sk').forEach(x => x.style.display = S.f === 'p' || S.f === 't' || S.f === 'z' ? '' : 'none');
+  lab.querySelectorAll('.tk').forEach(x => x.style.display = S.f === 'z' ? '' : 'none');
+  const tip = {d: `Numără pătrățelele: ${S.h} rânduri a câte ${S.b} pătrățele.`, p: 'Înclină paralelogramul: aria nu se schimbă! Triunghiul tăiat dintr-o parte se mută în cealaltă și obții un dreptunghi.', t: 'Înclină vârful: cât timp baza și înălțimea rămân aceleași, aria nu se schimbă. Triunghiul e jumătate dintr-un paralelogram.', z: 'Două trapeze identice, unul întors, formează un paralelogram cu baza B + b: de aici „împărțit la 2”.', r: 'Rombul e jumătate din dreptunghiul cu laturile egale cu diagonalele.'}[S.f];
+  out.innerHTML = `Aria ${NM[S.f]}: ${formula(S)}` + (S.f === 'd' || S.f === 'r' ? '' : ` · Perimetrul depinde de înclinare, aria nu.`) + `<br><span style="color:var(--mute)">${tip}</span>`;
+}
+const R = n => Math.floor(Math.random() * n);
+function gen(i) {
+  const fs = ['d', 'p', 't', 'z', 'r'], f = fs[i % 5];
+  const st = {f, b: 4 + R(7), h: 2 + R(6), s: R(5) - 1, t: 2 + R(3)};
+  if (f === 'r' || f === 't') { st.b = 2 * (2 + R(5)); st.h = 2 * (1 + R(4)); }
+  if (f === 'z' && st.t >= st.b) st.t = st.b - 2;
+  const A = area(st), w = [st.b * st.h, (st.b + st.h) * 2, A * 2, A + st.h, f === 'z' ? (st.b + st.t) * st.h : A / 2].map(x => String(x).replace('.', ',') + ' cm²');
+  const o = opts(String(A).replace('.', ',') + ' cm²', w);
+  return {st, q: `Calculează aria ${NM[f]} din desen (pătrățele de 1 cm).`, ...o, e: formula(st) + '.'};
+}
+lab.querySelectorAll('[data-f]').forEach(b => b.onclick = () => { lab.querySelectorAll('[data-f]').forEach(x => x.setAttribute('aria-pressed', x === b)); S.f = b.dataset.f; if (S.f === 'r') { S.b = 8; S.h = 6; } if (S.f === 'z') { S.b = 10; S.t = 4; S.s = 2; } draw(); });
+lab.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { const k = b.dataset.c, d = +b.dataset.d; if (k === 'b') S.b = Math.max(2, Math.min(14, S.b + d * (S.f === 'r' ? 2 : 1))); else if (k === 'h') S.h = Math.max(1, Math.min(10, S.h + d * (S.f === 'r' ? 2 : 1))); else if (k === 's') S.s = Math.max(-4, Math.min(8, S.s + d)); else S.t = Math.max(1, Math.min(S.b - 1, S.t + d)); if (S.f === 'z') S.t = Math.min(S.t, S.b - 1); draw(); });
+modes(lab, m => { mode = m; lab.querySelectorAll('.ctrl').forEach(x => x.style.display = m === 'ex' ? '' : 'none'); if (m === 'ex') draw(); else quizRunner(out, gen, it => { svg.innerHTML = fig(it.st); }); });
+draw();
+}
+</script>
+
+
+<div class="mini" data-at="trapez"></div>
+
+
+<h2 id="probleme">Probleme ca la test</h2>
+<div class="box"><h3>Exemplu rezolvat: trapez isoscel cu unghi de 45°</h3><p>În trapezul isoscel ABCD (AB ∥ CD), AB = 12 cm, CD = 4 cm și ∢A = 45°. Află aria.</p>
+<p><strong>Rezolvare.</strong> Duci DP ⊥ AB. AP = (12 − 4) : 2 = 4 cm. △APD e dreptunghic cu un unghi de 45°, deci isoscel: DP = AP = 4 cm. A = (12 + 4) · 4 : 2 = <strong>32 cm²</strong>.</p></div>
+
+<div class="box"><h3>Exemplu rezolvat: paralelogram cu unghi de 30°</h3><p>Paralelogramul ABCD are AB = 10 cm, AD = 6 cm și ∢A = 30°. Află aria și distanța de la D la dreapta BC.</p>
+<p><strong>Rezolvare.</strong> Duci DE ⊥ AB. În △AED, cateta opusă unghiului de 30° este jumătate din ipotenuză: DE = 6 : 2 = 3 cm. A = AB · DE = 10 · 3 = <strong>30 cm²</strong>. Aria e și BC · d(D, BC) = 6 · d, deci <strong>d(D, BC) = 5 cm</strong>.</p></div>
+
+<div class="box"><h3>Exemplu rezolvat: aria împărțită de un punct</h3><p>M este pe latura BC a △ABC, cu BM = 2 cm și MC = 6 cm. Arată că A(AMC) = 3 · A(ABM).</p>
+<p><strong>Rezolvare.</strong> Triunghiurile ABM și AMC au <strong>aceeași înălțime</strong> din A (pe dreapta BC). Atunci A(ABM) = 2 · h : 2 = h și A(AMC) = 6 · h : 2 = 3h. Deci <strong>A(AMC) = 3 · A(ABM)</strong>. Regula: la aceeași înălțime, ariile sunt în același raport ca bazele.</p></div>
+
+<div class="box ro" id="romania"><h3>Palatul Parlamentului, măsurat cu formula dreptunghiului</h3><p>Palatul Parlamentului din București are, după datele Camerei Deputaților, <strong>270 m lungime și 245 m lățime</strong>. Un dreptunghi cu aceste dimensiuni are aria 270 · 245 = <strong>66 150 m²</strong>, adică peste 6,6 hectare (1 ha = 10 000 m²). Clădirea nu este un dreptunghi perfect: suprafața ei la sol, măsurată exact, este de 73 615 m², iar suprafața tuturor etajelor adunate ajunge la 365 000 m².</p></div>
+
+
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Perimetrul</strong> = suma laturilor; paralelogram/dreptunghi: 2 · (a + b); romb/pătrat: 4 · l.</li>
+<li><strong>Pătrat</strong> A = l², <strong>dreptunghi</strong> A = L · l; 1 m² = 100 dm² = 10 000 cm².</li>
+<li><strong>Triunghi</strong> A = b · h : 2 (orice latură, cu înălțimea ei); triunghi dreptunghic A = c₁ · c₂ : 2, înălțimea pe ipotenuză h = c₁ · c₂ : ip.</li>
+<li><strong>Paralelogram</strong> A = b · h; <strong>romb</strong> A = l · h = d₁ · d₂ : 2.</li>
+<li><strong>Trapez</strong> A = (B + b) · h : 2 = linia mijlocie · h.</li>
+<li>Trucuri: mediana împarte aria în două; aria calculată în două feluri dă o înălțime sau o distanță; la aceeași înălțime, ariile sunt proporționale cu bazele.</li>
+</ol>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Aria paralelogramului = latura ori latura.”</s> <strong>A = <strong>baza ori înălțimea</strong>, nu ori latura oblică.</strong></li>
+<li><s>„Aria triunghiului = baza ori înălțimea.”</s> <strong>Nu uita <strong>împărțirea la 2</strong>: A = b · h : 2.</strong></li>
+<li><s>„Aria rombului = d₁ · d₂.”</s> <strong>A = d₁ · d₂ <strong>: 2</strong>.</strong></li>
+<li><s>„Aria trapezului = (B + b) · h.”</s> <strong>A = (B + b) · h <strong>: 2</strong> (sau linia mijlocie ori înălțimea).</strong></li>
+<li><s>„1 m² = 100 cm².”</s> <strong>1 m² = <strong>10 000 cm²</strong> (100 · 100), pentru că 1 m = 100 cm pe fiecare latură.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u4.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 4).</p>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 4, Lecția 8 „Perimetre și arii”.</li>
+<li><a href="https://cic.cdep.ro/en/prezentare/cladire">Clădirea Palatului Parlamentului</a> (Camera Deputaților): lungime 270 m, lățime 245 m, suprafața la sol 73 615 m², suprafața desfășurată 365 000 m².</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>arie</dt><dd>măsura suprafeței unei figuri, în unități pătrate (cm², m²)</dd>
+<dt>figuri echivalente</dt><dd>figuri cu aceeași arie</dd>
+<dt>înălțimea paralelogramului</dt><dd>segment perpendicular pe două laturi opuse, cu capetele pe ele</dd>
+<dt>înălțimea trapezului</dt><dd>segment perpendicular pe baze, cu capetele pe ele</dd>
+<dt>poligon</dt><dd>figură închisă formată din n segmente (laturi); pentagon = 5, hexagon = 6 laturi</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="trapezul.html">Lecția anterioară: Trapezul</a> · <a href="patrulaterul.html">Recapitularea unității: Patrulaterul</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+</body>
+</html>

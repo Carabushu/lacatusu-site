@@ -1,0 +1,167 @@
+slug: dreptunghiul
+titlu: "Dreptunghiul. Proprietăți"
+eticheta: "Matematică · Unitatea 4 · Lecția 4 din 8"
+intrebare: "Cum verifică un tâmplar că o ramă are colțurile drepte, fără echer?"
+intro: "Afli ce este **dreptunghiul**, de ce are **toate unghiurile drepte** și **diagonalele egale**, cum demonstrezi că un patrulater este dreptunghi și unde îți folosesc aceste proprietăți la probleme."
+durata: cam 30 de minute
+descriere: "Dreptunghiul pentru clasa a VII-a: definiție (paralelogram cu un unghi drept), toate unghiurile drepte, diagonalele congruente, reciprocele, axele și centrul de simetrie, construcția, probleme rezolvate cu unghiuri de 30° și bisectoare."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O ramă dreptunghiulară cu cele două diagonale egale măsurate cu o ruletă">
+  <rect x="50" y="90" width="300" height="190" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="12"/>
+  <path d="M50 280 L350 90" stroke="#ffd166" stroke-width="5" stroke-dasharray="12 8"/>
+  <path d="M50 90 L350 280" stroke="#ffd166" stroke-width="5" stroke-dasharray="12 8"/>
+  <g fill="none" stroke="#fff" stroke-width="3"><path d="M50 255 h25 v25"/><path d="M350 255 h-25 v25"/></g>
+  <text x="200" y="350" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="30" text-anchor="middle">AC = BD</text>
+  </svg>
+ghiceste:
+  intrebare: "Un tâmplar a făcut o ramă cu laturile opuse egale. Ce măsoară ca să fie sigur că rama are colțuri drepte?"
+  variante: "a) Doar cele patru laturi, încă o dată · b) Cele două diagonale · c) Greutatea ramei"
+  raspuns: |
+    **b) Diagonalele.** Laturile opuse egale îi garantează doar că rama e un **paralelogram** (care se poate „strâmba”). Dacă, în plus, **diagonalele sunt egale**, paralelogramul este **dreptunghi**. Încearcă în laboratorul de mai jos.
+toc_extra:
+- [probleme, romania, În România]
+sectiuni:
+- id: definitie
+  titlu: "Ce este dreptunghiul"
+  toc: Definiția
+  md: |
+    Ușa, tabla, coperta caietului, ecranul telefonului: toate sunt dreptunghiuri.
+
+    :::box Definiția
+    **Dreptunghiul** este **paralelogramul care are un unghi drept**.
+    :::
+
+    Fiind un paralelogram, dreptunghiul are **toate proprietățile paralelogramului**: laturile opuse paralele și congruente, unghiurile opuse congruente și cele alăturate suplementare, diagonalele cu același mijloc. Pe lângă ele, are câteva proprietăți „ale lui”, numite **proprietăți caracteristice**.
+
+    Latura mai lungă se numește **lungime** (L), iar cea mai scurtă **lățime** (l).
+
+    [[mini]]
+- id: unghiuri
+  titlu: "Toate unghiurile sunt drepte"
+  toc: Unghiurile
+  md: |
+    :::box Teorema 1
+    Într-un dreptunghi, **toate unghiurile sunt drepte**: ∢A = ∢B = ∢C = ∢D = 90°.
+    :::
+
+    **De ce?** Dacă ∢A = 90°, atunci ∢B = 180° − 90° = 90° (unghiuri alăturate în paralelogram), iar ∢C = ∢A și ∢D = ∢B (unghiuri opuse).
+
+    **Reciproca:** dacă un patrulater are **trei unghiuri drepte**, el este dreptunghi. Al patrulea unghi are 360° − 270° = 90°, deci unghiurile opuse sunt egale (paralelogram), iar unul e drept.
+
+    :::box Exemplu rezolvat
+    În △ABC, dreptunghic în A, M este mijlocul ipotenuzei BC, MN ⊥ AB (N ∈ AB) și MP ⊥ AC (P ∈ AC). Arată că NP = AM.
+
+    **Rezolvare.** Patrulaterul ANMP are ∢A = 90°, ∢ANM = 90° și ∢APM = 90°: trei unghiuri drepte, deci este **dreptunghi**. Diagonalele unui dreptunghi sunt egale (vezi mai jos), deci **NP = AM**.
+    :::
+
+    [[mini]]
+- id: diagonale
+  titlu: "Diagonalele sunt egale"
+  toc: Diagonalele
+  md: |
+    :::box Teorema 2
+    Într-un dreptunghi, **diagonalele sunt congruente**: AC ≡ BD.
+    :::
+
+    **De ce?** Triunghiurile dreptunghice ABC și BAD au catetele AB (comună) și BC ≡ AD, deci sunt congruente (cazul **C.C.**). Rezultă AC ≡ BD.
+
+    **Reciproca:** dacă un **paralelogram** are diagonalele congruente, el este dreptunghi. Aceasta este „verificarea tâmplarului”.
+
+    Diagonalele dreptunghiului se înjumătățesc și sunt egale, deci **cele patru jumătăți sunt egale**: OA = OB = OC = OD. De aceea triunghiurile AOB, BOC, COD, DOA sunt **isoscele**.
+
+    :::test
+    Reciproca este pentru **paralelogram**: „dacă un patrulater oarecare are diagonalele egale, e dreptunghi” este **fals**.
+    ---
+    Un trapez isoscel are și el diagonalele egale, dar nu este dreptunghi. De aceea, la demonstrații, arată întâi că patrulaterul e paralelogram.
+    :::
+
+    [[lab rama]]
+
+    [[mini]]
+- id: simetrie
+  titlu: "Simetrie și construcție"
+  toc: Simetria
+  md: |
+    :::cards
+    **Două axe de simetrie** mediatoarele laturilor (dreapta prin mijloacele lui AB și CD și dreapta prin mijloacele lui AD și BC).
+    **Centrul de simetrie** punctul O, intersecția diagonalelor (și a axelor).
+    **Diagonalele nu sunt axe** de simetrie ale dreptunghiului (decât dacă dreptunghiul e pătrat).
+    :::
+
+    **Cum desenezi un dreptunghi** (cele două metode din manual):
+
+    :::chain
+    - Desenezi **două segmente congruente care au același mijloc**. Capetele lor sunt vârfurile unui dreptunghi (reciproca teoremei 2).
+    - Pornești de la un **triunghi dreptunghic**: prin vârfurile unghiurilor ascuțite duci paralele la catete; ele se întâlnesc în al patrulea vârf.
+    :::
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::box Exemplu rezolvat: unghiurile din jurul diagonalelor
+    În dreptunghiul ABCD, AC ∩ BD = {O} și ∢BDC = 35°. Află ∢ADB, ∢DOC și ∢BAC.
+
+    **Rezolvare.**
+
+    - ∢ADB = 90° − ∢BDC = 90° − 35° = **55°** (∢ADC e drept).
+    - OD = OC, deci △DOC e isoscel: ∢OCD = ∢ODC = 35°, iar ∢DOC = 180° − 70° = **110°**.
+    - ∢BAC = ∢ACD = **35°** (alterne interne, AB ∥ CD).
+    :::
+
+    :::box Exemplu rezolvat: bisectoarea unui unghi drept
+    Dreptunghiul ABCD are AB = 12 cm și BC = 7 cm. Bisectoarea unghiului ABC taie latura CD în M. Află DM.
+
+    **Rezolvare.** Bisectoarea împarte unghiul drept în două unghiuri de 45°, deci ∢CBM = 45°. În △BCM, dreptunghic în C, al treilea unghi este tot 45°, deci triunghiul este **isoscel**: CM = BC = 7 cm. Atunci DM = DC − CM = 12 − 7 = **5 cm**.
+    :::
+
+    :::box Exemplu rezolvat: unghiul de 30°
+    În dreptunghiul ABCD, ∢ADB = 60°, AH ⊥ BD (H ∈ BD) și DH = 5 cm. Află BD.
+
+    **Rezolvare.** În △AHD, dreptunghic în H, ∢DAH = 90° − 60° = 30°, iar cateta opusă unghiului de 30° este jumătate din ipotenuză: AD = 2 · DH = **10 cm**. În △ABD, dreptunghic în A, ∢ABD = 90° − 60° = 30°, deci BD = 2 · AD = **20 cm**.
+    :::
+
+    :::ro Drapelul României este un dreptunghi cu proporții fixate prin lege
+    Legea nr. 75/1994 stabilește că drapelul României are **lățimea egală cu două treimi din lungime** (raportul 2 : 3) și trei benzi verticale egale: albastru la lance, galben la mijloc, roșu la capăt. Deci un drapel lung de 1,5 m are lățimea de 1 m, iar fiecare bandă este un dreptunghi de 0,5 m pe 1 m.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Dreptunghi** = paralelogram cu un unghi drept. Are toate proprietățile paralelogramului."
+- "Are **toate unghiurile drepte**; un patrulater cu **trei unghiuri drepte** este dreptunghi."
+- "**Diagonalele sunt congruente** (și se înjumătățesc): OA = OB = OC = OD."
+- "Un **paralelogram** cu diagonalele congruente este dreptunghi (atenție: trebuie să fie paralelogram)."
+- "Are **două axe de simetrie** (mediatoarele laturilor) și **centrul de simetrie** O."
+- "Truc de problemă: triunghiurile AOB și BOC sunt isoscele; bisectoarea unui unghi drept face 45°."
+greseli:
+- ["Orice patrulater cu diagonalele egale este dreptunghi.", "Doar un **paralelogram** cu diagonalele egale este dreptunghi; trapezul isoscel are și el diagonalele egale."]
+- ["Diagonalele dreptunghiului sunt perpendiculare.", "Sunt **egale**; perpendiculare sunt doar dacă dreptunghiul este pătrat."]
+- ["Diagonalele sunt axe de simetrie ale dreptunghiului.", "Axele sunt **mediatoarele laturilor**; diagonalele sunt axe doar la pătrat."]
+- ["Un patrulater cu două unghiuri drepte este dreptunghi.", "Ai nevoie de **trei** unghiuri drepte (un trapez dreptunghic are două)."]
+glosar:
+- [dreptunghi, "paralelogram cu un unghi drept"]
+- [lungime și lățime, "latura mai lungă (L) și latura mai scurtă (l) a dreptunghiului"]
+- [axă de simetrie, "dreaptă față de care figura se suprapune peste ea însăși prin îndoire"]
+- [proprietate caracteristică, "proprietate pe care o are figura specială, dar nu orice paralelogram"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 4, Lecția 4 „Dreptunghiul. Proprietăți”."
+- "[Flag of Romania](https://en.wikipedia.org/wiki/Flag_of_Romania) (Wikipedia): raportul 2 : 3 stabilit prin Legea nr. 75/1994, benzile egale albastru–galben–roșu."
+linkuri_subsol:
+- [linia-mijlocie.html, "Lecția anterioară: Linia mijlocie. Centrul de greutate"]
+- [rombul.html, "Lecția următoare: Rombul"]
+intrebari:
+- {id: "m4d-m1", at: definitie, sec: definitie, t: tf, q: "Orice dreptunghi este paralelogram.", a: true, e: "Dreptunghiul este un paralelogram particular (cu un unghi drept)."}
+- {id: "m4d-m2", at: unghiuri, sec: unghiuri, t: mcq, q: "Un patrulater are trei unghiuri de 90°. El este:", o: ["un trapez", "un dreptunghi", "un romb oarecare", "nu se poate ști"], a: 1, e: "Al patrulea unghi are tot 90°, deci patrulaterul e dreptunghi."}
+- {id: "m4d-m3", at: diagonale, sec: diagonale, t: num, q: "În dreptunghiul ABCD, AC = 14 cm și AC ∩ BD = {O}. Câți centimetri are OD?", a: 7, e: "BD = AC = 14 cm, iar O este mijlocul lui BD: OD = 7 cm."}
+- {id: "m4d-m4", at: diagonale, sec: diagonale, t: tf, q: "Un paralelogram cu diagonalele congruente este dreptunghi.", a: true, e: "Aceasta este reciproca teoremei 2."}
+- {id: "m4d-m5", at: simetrie, sec: simetrie, t: mcq, q: "Câte axe de simetrie are un dreptunghi care nu este pătrat?", o: ["0", "1", "2", "4"], a: 2, e: "Două: mediatoarele laturilor."}
+- {id: "m4d-m6", at: probleme, sec: probleme, t: num, q: "Dreptunghiul ABCD are AB = 10 cm și BC = 6 cm. Bisectoarea unghiului ABC taie CD în M. Câți centimetri are DM?", a: 4, e: "∢CBM = 45°, deci △BCM e isoscel: CM = 6 cm, DM = 10 − 6 = 4 cm."}
+- {id: "m4d-1", at: final, sec: diagonale, t: num, q: "În dreptunghiul ABCD, AC = 5 cm. Cât este 2 · AC + 3 · BD (în cm)?", a: 25, e: "BD = AC = 5 cm, deci 2 · 5 + 3 · 5 = 25 cm."}
+- {id: "m4d-2", at: final, sec: probleme, t: num, q: "În dreptunghiul ABCD, AC ∩ BD = {O}, ∢DOC = 120° și BD = 8 cm. Câți centimetri are perimetrul triunghiului BOC?", a: 12, e: "∢BOC = 180° − 120° = 60° și OB = OC = 4 cm, deci △BOC e echilateral: P = 3 · 4 = 12 cm."}
+- {id: "m4d-3", at: final, sec: probleme, t: num, q: "În dreptunghiul ABCD, ∢BDC = 40°. Câte grade are ∢ADB?", a: 50, e: "∢ADC = 90°, deci ∢ADB = 90° − 40° = 50°."}
+- {id: "m4d-4", at: final, sec: probleme, t: num, q: "În dreptunghiul ABCD, ∢BDC = 40° și AC ∩ BD = {O}. Câte grade are ∢DOC?", a: 100, e: "OD = OC, deci ∢OCD = 40°; ∢DOC = 180° − 80° = 100°."}
+- {id: "m4d-5", at: final, sec: diagonale, t: tf, q: "Diagonalele unui dreptunghi sunt perpendiculare.", a: false, e: "Sunt congruente; perpendiculare sunt doar la pătrat."}
+- {id: "m4d-6", at: final, sec: probleme, t: num, q: "În dreptunghiul ABCD, ∢ADB = 60°, AH ⊥ BD și DH = 8 cm. Câți centimetri are BD?", a: 32, e: "∢DAH = 30°, deci AD = 2 · DH = 16 cm; ∢ABD = 30°, deci BD = 2 · AD = 32 cm."}
+- {id: "m4d-7", at: final, sec: unghiuri, t: mcq, q: "În △ABC dreptunghic în A, M e mijlocul lui BC, MN ⊥ AB și MP ⊥ AC. Patrulaterul ANMP este:", o: ["romb", "dreptunghi", "trapez", "concav"], a: 1, e: "Are trei unghiuri drepte (în A, N și P), deci e dreptunghi."}
+- {id: "m4d-8", at: final, sec: simetrie, t: match, q: "Potrivește pentru dreptunghiul ABCD, cu AC ∩ BD = {O}.", pairs: [["centrul de simetrie", "punctul O"], ["axele de simetrie", "mediatoarele laturilor"], ["OA, OB, OC, OD", "segmente egale"], ["∢A, ∢B, ∢C, ∢D", "unghiuri drepte"]], e: "O e centrul de simetrie, axele sunt mediatoarele laturilor, jumătățile diagonalelor sunt egale, toate unghiurile sunt drepte."}

@@ -12076,6 +12076,1535 @@ window.BANK = {
    }
   ]
  },
+ "dreptunghiul": {
+  "title": "Dreptunghiul. Proprietăți",
+  "subject": "Matematică",
+  "url": "matematica-7/dreptunghiul.html",
+  "q": [
+   {
+    "id": "m4d-m1",
+    "at": "definitie",
+    "sec": "definitie",
+    "t": "tf",
+    "q": "Orice dreptunghi este paralelogram.",
+    "a": true,
+    "e": "Dreptunghiul este un paralelogram particular (cu un unghi drept)."
+   },
+   {
+    "id": "m4d-m2",
+    "at": "unghiuri",
+    "sec": "unghiuri",
+    "t": "mcq",
+    "q": "Un patrulater are trei unghiuri de 90°. El este:",
+    "o": [
+     "un trapez",
+     "un dreptunghi",
+     "un romb oarecare",
+     "nu se poate ști"
+    ],
+    "a": 1,
+    "e": "Al patrulea unghi are tot 90°, deci patrulaterul e dreptunghi."
+   },
+   {
+    "id": "m4d-m3",
+    "at": "diagonale",
+    "sec": "diagonale",
+    "t": "num",
+    "q": "În dreptunghiul ABCD, AC = 14 cm și AC ∩ BD = {O}. Câți centimetri are OD?",
+    "a": 7,
+    "e": "BD = AC = 14 cm, iar O este mijlocul lui BD: OD = 7 cm."
+   },
+   {
+    "id": "m4d-m4",
+    "at": "diagonale",
+    "sec": "diagonale",
+    "t": "tf",
+    "q": "Un paralelogram cu diagonalele congruente este dreptunghi.",
+    "a": true,
+    "e": "Aceasta este reciproca teoremei 2."
+   },
+   {
+    "id": "m4d-m5",
+    "at": "simetrie",
+    "sec": "simetrie",
+    "t": "mcq",
+    "q": "Câte axe de simetrie are un dreptunghi care nu este pătrat?",
+    "o": [
+     "0",
+     "1",
+     "2",
+     "4"
+    ],
+    "a": 2,
+    "e": "Două: mediatoarele laturilor."
+   },
+   {
+    "id": "m4d-m6",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Dreptunghiul ABCD are AB = 10 cm și BC = 6 cm. Bisectoarea unghiului ABC taie CD în M. Câți centimetri are DM?",
+    "a": 4,
+    "e": "∢CBM = 45°, deci △BCM e isoscel: CM = 6 cm, DM = 10 − 6 = 4 cm."
+   },
+   {
+    "id": "m4d-1",
+    "at": "final",
+    "sec": "diagonale",
+    "t": "num",
+    "q": "În dreptunghiul ABCD, AC = 5 cm. Cât este 2 · AC + 3 · BD (în cm)?",
+    "a": 25,
+    "e": "BD = AC = 5 cm, deci 2 · 5 + 3 · 5 = 25 cm."
+   },
+   {
+    "id": "m4d-2",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "În dreptunghiul ABCD, AC ∩ BD = {O}, ∢DOC = 120° și BD = 8 cm. Câți centimetri are perimetrul triunghiului BOC?",
+    "a": 12,
+    "e": "∢BOC = 180° − 120° = 60° și OB = OC = 4 cm, deci △BOC e echilateral: P = 3 · 4 = 12 cm."
+   },
+   {
+    "id": "m4d-3",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "În dreptunghiul ABCD, ∢BDC = 40°. Câte grade are ∢ADB?",
+    "a": 50,
+    "e": "∢ADC = 90°, deci ∢ADB = 90° − 40° = 50°."
+   },
+   {
+    "id": "m4d-4",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "În dreptunghiul ABCD, ∢BDC = 40° și AC ∩ BD = {O}. Câte grade are ∢DOC?",
+    "a": 100,
+    "e": "OD = OC, deci ∢OCD = 40°; ∢DOC = 180° − 80° = 100°."
+   },
+   {
+    "id": "m4d-5",
+    "at": "final",
+    "sec": "diagonale",
+    "t": "tf",
+    "q": "Diagonalele unui dreptunghi sunt perpendiculare.",
+    "a": false,
+    "e": "Sunt congruente; perpendiculare sunt doar la pătrat."
+   },
+   {
+    "id": "m4d-6",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "În dreptunghiul ABCD, ∢ADB = 60°, AH ⊥ BD și DH = 8 cm. Câți centimetri are BD?",
+    "a": 32,
+    "e": "∢DAH = 30°, deci AD = 2 · DH = 16 cm; ∢ABD = 30°, deci BD = 2 · AD = 32 cm."
+   },
+   {
+    "id": "m4d-7",
+    "at": "final",
+    "sec": "unghiuri",
+    "t": "mcq",
+    "q": "În △ABC dreptunghic în A, M e mijlocul lui BC, MN ⊥ AB și MP ⊥ AC. Patrulaterul ANMP este:",
+    "o": [
+     "romb",
+     "dreptunghi",
+     "trapez",
+     "concav"
+    ],
+    "a": 1,
+    "e": "Are trei unghiuri drepte (în A, N și P), deci e dreptunghi."
+   },
+   {
+    "id": "m4d-8",
+    "at": "final",
+    "sec": "simetrie",
+    "t": "match",
+    "q": "Potrivește pentru dreptunghiul ABCD, cu AC ∩ BD = {O}.",
+    "pairs": [
+     [
+      "centrul de simetrie",
+      "punctul O"
+     ],
+     [
+      "axele de simetrie",
+      "mediatoarele laturilor"
+     ],
+     [
+      "OA, OB, OC, OD",
+      "segmente egale"
+     ],
+     [
+      "∢A, ∢B, ∢C, ∢D",
+      "unghiuri drepte"
+     ]
+    ],
+    "e": "O e centrul de simetrie, axele sunt mediatoarele laturilor, jumătățile diagonalelor sunt egale, toate unghiurile sunt drepte."
+   }
+  ]
+ },
+ "linia-mijlocie": {
+  "title": "Aplicații ale paralelogramului în geometria triunghiului. Linia mijlocie în triunghi, centrul de greutate al unui triunghi",
+  "subject": "Matematică",
+  "url": "matematica-7/linia-mijlocie.html",
+  "q": [
+   {
+    "id": "m4c-m1",
+    "at": "definitie",
+    "sec": "definitie",
+    "t": "mcq",
+    "q": "M este mijlocul lui AB, iar N este mijlocul lui AC. Segmentul MN este:",
+    "o": [
+     "mediană",
+     "linie mijlocie",
+     "înălțime",
+     "bisectoare"
+    ],
+    "a": 1,
+    "e": "Unește mijloacele a două laturi, deci este linie mijlocie."
+   },
+   {
+    "id": "m4c-m2",
+    "at": "teorema",
+    "sec": "teorema",
+    "t": "num",
+    "q": "În △ABC, M și P sunt mijloacele lui AB și AC, iar BC = 16 cm. Câți centimetri are MP?",
+    "a": 8,
+    "e": "MP este linie mijlocie, paralelă cu BC: MP = 16 : 2 = 8 cm."
+   },
+   {
+    "id": "m4c-m3",
+    "at": "teorema",
+    "sec": "teorema",
+    "t": "num",
+    "q": "Triunghiul format de liniile mijlocii ale △ABC are perimetrul 17 cm. Câți centimetri are perimetrul △ABC?",
+    "a": 34,
+    "e": "Perimetrul triunghiului liniilor mijlocii este jumătate: P(ABC) = 2 · 17 = 34 cm."
+   },
+   {
+    "id": "m4c-m4",
+    "at": "centrul",
+    "sec": "centrul",
+    "t": "num",
+    "q": "AD este mediană în △ABC, G este centrul de greutate și AD = 15 cm. Câți centimetri are AG?",
+    "a": 10,
+    "e": "AG = 2/3 · 15 = 10 cm."
+   },
+   {
+    "id": "m4c-m5",
+    "at": "centrul",
+    "sec": "centrul",
+    "t": "tf",
+    "q": "Centrul de greutate al unui triunghi este mijlocul fiecărei mediane.",
+    "a": false,
+    "e": "G împarte fiecare mediană în raportul 2 : 1, fiind la 2/3 de vârf."
+   },
+   {
+    "id": "m4c-m6",
+    "at": "aplicatii",
+    "sec": "aplicatii",
+    "t": "mcq",
+    "q": "Mijloacele laturilor unui patrulater convex oarecare formează:",
+    "o": [
+     "un pătrat",
+     "un paralelogram",
+     "un trapez",
+     "un triunghi"
+    ],
+    "a": 1,
+    "e": "Este patrulaterul lui Varignon: două laturi opuse sunt paralele cu aceeași diagonală și egale cu jumătatea ei."
+   },
+   {
+    "id": "m4c-1",
+    "at": "final",
+    "sec": "teorema",
+    "t": "num",
+    "q": "În △ABC, S, T, Q sunt mijloacele lui AB, BC, AC, AB = 10 cm, ST = 7 cm și BC = 16 cm. Câți centimetri are TQ?",
+    "a": 5,
+    "e": "TQ unește mijloacele lui BC și AC, deci e paralelă cu AB: TQ = 10 : 2 = 5 cm."
+   },
+   {
+    "id": "m4c-2",
+    "at": "final",
+    "sec": "teorema",
+    "t": "num",
+    "q": "Cu datele de mai sus (ST = 7 cm, unde S e mijlocul lui AB și T al lui BC), câți centimetri are AC?",
+    "a": 14,
+    "e": "ST este paralelă cu AC și jumătate din ea: AC = 2 · 7 = 14 cm."
+   },
+   {
+    "id": "m4c-3",
+    "at": "final",
+    "sec": "centrul",
+    "t": "num",
+    "q": "G este centrul de greutate al △ABC, iar pe mediana BE avem GE = 3 cm. Câți centimetri are BE?",
+    "a": 9,
+    "e": "GE este o treime din BE, deci BE = 3 · 3 = 9 cm (BG = 6 cm)."
+   },
+   {
+    "id": "m4c-4",
+    "at": "final",
+    "sec": "teorema",
+    "t": "tf",
+    "q": "Dacă M este mijlocul lui AB și prin M ducem paralela la BC, ea intersectează AC în mijlocul lui AC.",
+    "a": true,
+    "e": "Aceasta este prima reciprocă a teoremei liniei mijlocii."
+   },
+   {
+    "id": "m4c-5",
+    "at": "final",
+    "sec": "teorema",
+    "t": "num",
+    "q": "În △ABC, AB = 6 cm, AC = 8 cm, perimetrul este 24 cm, iar M și P sunt mijloacele lui AB și AC. Câți centimetri are perimetrul patrulaterului MPCB?",
+    "a": 22,
+    "e": "BC = 24 − 6 − 8 = 10 cm; MP = 10 : 2 = 5 cm; MB = 3 cm; PC = 4 cm. P(MPCB) = 5 + 4 + 10 + 3 = 22 cm."
+   },
+   {
+    "id": "m4c-6",
+    "at": "final",
+    "sec": "centrul",
+    "t": "mcq",
+    "q": "Pentru a găsi centrul de greutate al unui triunghi este suficient să:",
+    "o": [
+     "construiești o mediană și o împarți în trei părți egale",
+     "construiești o bisectoare",
+     "unești mijloacele a două laturi",
+     "construiești o înălțime"
+    ],
+    "a": 0,
+    "e": "G este pe mediană, la o treime de mijlocul laturii (la două treimi de vârf)."
+   },
+   {
+    "id": "m4c-7",
+    "at": "final",
+    "sec": "aplicatii",
+    "t": "match",
+    "q": "Potrivește (D mijlocul lui BC, G centrul de greutate, AD = 18 cm).",
+    "pairs": [
+     [
+      "AG",
+      "12 cm"
+     ],
+     [
+      "GD",
+      "6 cm"
+     ],
+     [
+      "linia mijlocie paralelă cu BC, dacă BC = 18 cm",
+      "9 cm"
+     ],
+     [
+      "perimetrul triunghiului liniilor mijlocii, dacă P(ABC) = 30 cm",
+      "15 cm"
+     ]
+    ],
+    "e": "AG = 2/3 · 18 = 12, GD = 18 : 3 = 6; linia mijlocie = 18 : 2 = 9; perimetrul se înjumătățește: 15."
+   }
+  ]
+ },
+ "paralelogramul": {
+  "title": "Paralelogramul. Proprietăți",
+  "subject": "Matematică",
+  "url": "matematica-7/paralelogramul.html",
+  "q": [
+   {
+    "id": "m4b-m1",
+    "at": "definitie",
+    "sec": "definitie",
+    "t": "tf",
+    "q": "Un patrulater convex cu AB ∥ CD și AD ∥ BC este paralelogram.",
+    "a": true,
+    "e": "Aceasta este chiar definiția paralelogramului."
+   },
+   {
+    "id": "m4b-m2",
+    "at": "laturi",
+    "sec": "laturi",
+    "t": "num",
+    "q": "Paralelogramul MNPQ are MN = 3x + 2 și PQ = 5x − 6 (în cm). Câți centimetri are MN?",
+    "a": 14,
+    "e": "Laturile opuse sunt egale: 3x + 2 = 5x − 6, deci 2x = 8 și x = 4. MN = 3 · 4 + 2 = 14 cm."
+   },
+   {
+    "id": "m4b-m3",
+    "at": "laturi",
+    "sec": "laturi",
+    "t": "mcq",
+    "q": "Care condiție arată sigur că patrulaterul convex ABCD este paralelogram?",
+    "o": [
+     "AB ∥ CD și AD ≡ BC",
+     "AB ∥ CD și AB ≡ CD",
+     "AB ≡ AD și CB ≡ CD"
+    ],
+    "a": 1,
+    "e": "Aceeași pereche de laturi opuse trebuie să fie paralelă și congruentă (teorema 2). Prima variantă poate fi un trapez isoscel, a treia un „zmeu”."
+   },
+   {
+    "id": "m4b-m4",
+    "at": "unghiuri",
+    "sec": "unghiuri",
+    "t": "num",
+    "q": "În paralelogramul ABCD, ∢ABC = 50°. Câte grade are ∢BAD?",
+    "a": 130,
+    "e": "∢A și ∢B sunt alăturate, deci suplementare: 180° − 50° = 130°."
+   },
+   {
+    "id": "m4b-m5",
+    "at": "unghiuri",
+    "sec": "unghiuri",
+    "t": "num",
+    "q": "În paralelogramul MNPQ, ∢M = 2x + 3° și ∢P = 3x − 27°. Câte grade are ∢M?",
+    "a": 63,
+    "e": "∢M și ∢P sunt opuse, deci egale: 2x + 3 = 3x − 27, x = 30, ∢M = 63°."
+   },
+   {
+    "id": "m4b-m6",
+    "at": "diagonale",
+    "sec": "diagonale",
+    "t": "num",
+    "q": "În paralelogramul ABCD, AC ∩ BD = {O}, AO = 4 cm, BO = 7 cm și DC = 6 cm. Câți centimetri are perimetrul triunghiului AOB?",
+    "a": 17,
+    "e": "AB = DC = 6 cm, deci P(AOB) = 4 + 7 + 6 = 17 cm."
+   },
+   {
+    "id": "m4b-m7",
+    "at": "diagonale",
+    "sec": "diagonale",
+    "t": "tf",
+    "q": "Diagonalele oricărui paralelogram sunt perpendiculare.",
+    "a": false,
+    "e": "Se înjumătățesc, dar sunt perpendiculare doar la romb (și pătrat)."
+   },
+   {
+    "id": "m4b-m8",
+    "at": "demonstreaza",
+    "sec": "demonstreaza",
+    "t": "match",
+    "q": "Potrivește ipoteza cu motivul pentru care ABCD (convex) este paralelogram.",
+    "pairs": [
+     [
+      "AB ∥ CD, AD ∥ BC",
+      "definiția"
+     ],
+     [
+      "AB ≡ CD, AD ≡ BC",
+      "laturi opuse congruente"
+     ],
+     [
+      "∢A ≡ ∢C, ∢B ≡ ∢D",
+      "unghiuri opuse congruente"
+     ],
+     [
+      "AC și BD au același mijloc",
+      "diagonalele se înjumătățesc"
+     ]
+    ],
+    "e": "Fiecare dintre aceste condiții, singură, ajunge ca să arăți că un patrulater convex este paralelogram."
+   },
+   {
+    "id": "m4b-1",
+    "at": "final",
+    "sec": "unghiuri",
+    "t": "num",
+    "q": "În paralelogramul ABCD, ∢A = 40°. Câte grade are ∢D?",
+    "a": 140,
+    "e": "∢A și ∢D sunt alăturate (latura AD comună), deci ∢D = 180° − 40° = 140°."
+   },
+   {
+    "id": "m4b-2",
+    "at": "final",
+    "sec": "laturi",
+    "t": "num",
+    "q": "Paralelogramul ABCD are AB = 9 cm și BC = 6 cm. Câți centimetri are perimetrul?",
+    "a": 30,
+    "e": "P = 2 · (9 + 6) = 30 cm."
+   },
+   {
+    "id": "m4b-3",
+    "at": "final",
+    "sec": "diagonale",
+    "t": "tf",
+    "q": "În paralelogramul ABCD, AC ∩ BD = {O}, triunghiurile AOD și COB sunt congruente.",
+    "a": true,
+    "e": "AD ≡ BC, AO ≡ OC, DO ≡ OB (L.L.L.), deci sunt congruente."
+   },
+   {
+    "id": "m4b-4",
+    "at": "final",
+    "sec": "unghiuri",
+    "t": "tf",
+    "q": "În paralelogramul ABCD, unghiurile BAC și DCA sunt suplementare.",
+    "a": false,
+    "e": "∢BAC și ∢DCA sunt alterne interne (AB ∥ CD, secanta AC), deci sunt congruente, nu suplementare."
+   },
+   {
+    "id": "m4b-5",
+    "at": "final",
+    "sec": "demonstreaza",
+    "t": "mcq",
+    "q": "În △ABC, D este mijlocul lui BC și E este simetricul lui A față de D. Patrulaterul ABEC este paralelogram pentru că:",
+    "o": [
+     "AB = AC",
+     "diagonalele AE și BC au același mijloc",
+     "∢A = 90°",
+     "AE ⊥ BC"
+    ],
+    "a": 1,
+    "e": "D este mijlocul lui BC și al lui AE: diagonalele se înjumătățesc, deci ABEC este paralelogram."
+   },
+   {
+    "id": "m4b-6",
+    "at": "final",
+    "sec": "diagonale",
+    "t": "num",
+    "q": "În paralelogramul ABCD, AC = 10 cm, BD = 14 cm și CD = 8 cm. Câți centimetri are perimetrul triunghiului COD?",
+    "a": 20,
+    "e": "OC = 5 cm, OD = 7 cm, CD = 8 cm; P = 5 + 7 + 8 = 20 cm."
+   },
+   {
+    "id": "m4b-7",
+    "at": "final",
+    "sec": "unghiuri",
+    "t": "num",
+    "q": "Bisectoarele unghiurilor A și B ale paralelogramului ABCD se intersectează în P. Câte grade are ∢APB?",
+    "a": 90,
+    "e": "∢A + ∢B = 180°, deci jumătățile lor au suma 90°; în triunghiul APB, ∢APB = 180° − 90° = 90°."
+   },
+   {
+    "id": "m4b-8",
+    "at": "final",
+    "sec": "definitie",
+    "t": "mcq",
+    "q": "Care dintre aceste construcții dă sigur un paralelogram?",
+    "o": [
+     "două segmente egale, perpendiculare",
+     "două segmente cu același mijloc, ale căror capete le unești în ordine",
+     "un triunghi isoscel și o paralelă la bază",
+     "trei segmente egale"
+    ],
+    "a": 1,
+    "e": "Capetele a două segmente care au același mijloc sunt vârfurile unui paralelogram (reciproca teoremei 5)."
+   }
+  ]
+ },
+ "patratul": {
+  "title": "Pătratul. Proprietăți",
+  "subject": "Matematică",
+  "url": "matematica-7/patratul.html",
+  "q": [
+   {
+    "id": "m4f-m1",
+    "at": "definitie",
+    "sec": "definitie",
+    "t": "tf",
+    "q": "Orice pătrat este romb.",
+    "a": true,
+    "e": "Pătratul este rombul cu un unghi drept."
+   },
+   {
+    "id": "m4f-m2",
+    "at": "definitie",
+    "sec": "definitie",
+    "t": "tf",
+    "q": "Orice romb este pătrat.",
+    "a": false,
+    "e": "Doar rombul cu un unghi drept este pătrat."
+   },
+   {
+    "id": "m4f-m3",
+    "at": "proprietati",
+    "sec": "proprietati",
+    "t": "num",
+    "q": "În pătratul ABCD, câte grade are ∢BAC?",
+    "a": 45,
+    "e": "Diagonala AC este bisectoarea unghiului drept A: 90° : 2 = 45°."
+   },
+   {
+    "id": "m4f-m4",
+    "at": "proprietati",
+    "sec": "proprietati",
+    "t": "num",
+    "q": "În pătratul ABCD, AC ∩ BD = {O} și AO = 2 cm. Câți centimetri are AC + BD?",
+    "a": 8,
+    "e": "AC = BD = 2 · 2 = 4 cm, deci suma este 8 cm."
+   },
+   {
+    "id": "m4f-m5",
+    "at": "demonstreaza",
+    "sec": "demonstreaza",
+    "t": "mcq",
+    "q": "Un romb are diagonalele congruente. El este:",
+    "o": [
+     "doar romb",
+     "pătrat",
+     "trapez",
+     "dreptunghi care nu e romb"
+    ],
+    "a": 1,
+    "e": "Un romb cu diagonalele congruente este pătrat (teorema 3)."
+   },
+   {
+    "id": "m4f-m6",
+    "at": "simetrie",
+    "sec": "simetrie",
+    "t": "num",
+    "q": "Câte axe de simetrie are un pătrat?",
+    "a": 4,
+    "e": "Două mediatoare ale laturilor și două diagonale."
+   },
+   {
+    "id": "m4f-m7",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "ABCD este pătrat, iar ABM este triunghi echilateral cu M în interiorul pătratului. Câte grade are ∢BCM?",
+    "a": 75,
+    "e": "BM = BC și ∢CBM = 30°, deci ∢BCM = (180° − 30°) : 2 = 75°."
+   },
+   {
+    "id": "m4f-1",
+    "at": "final",
+    "sec": "demonstreaza",
+    "t": "tf",
+    "q": "Dacă ABCD este romb și ∢DAC = 45°, atunci ABCD este pătrat.",
+    "a": true,
+    "e": "AC e bisectoare, deci ∢DAB = 90°: romb cu un unghi drept = pătrat."
+   },
+   {
+    "id": "m4f-2",
+    "at": "final",
+    "sec": "proprietati",
+    "t": "num",
+    "q": "În pătratul ABCD, câte grade are ∢ABD + ∢DCA?",
+    "a": 90,
+    "e": "Fiecare unghi dintre o diagonală și o latură are 45°: 45° + 45° = 90°."
+   },
+   {
+    "id": "m4f-3",
+    "at": "final",
+    "sec": "demonstreaza",
+    "t": "tf",
+    "q": "Un dreptunghi MNPQ cu ∢PMN = 45° este pătrat.",
+    "a": true,
+    "e": "Diagonala MP face 45° cu latura MN, deci e bisectoarea unghiului drept M: dreptunghi cu diagonală bisectoare = pătrat."
+   },
+   {
+    "id": "m4f-4",
+    "at": "final",
+    "sec": "proprietati",
+    "t": "num",
+    "q": "Un pătrat are perimetrul de 36 cm. Câți centimetri are latura lui?",
+    "a": 9,
+    "e": "P = 4 · l, deci l = 36 : 4 = 9 cm."
+   },
+   {
+    "id": "m4f-5",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Cinci pătrate cu latura de 3 cm, așezate în linie, formează un dreptunghi. Câți centimetri are perimetrul lui?",
+    "a": 36,
+    "e": "Dreptunghiul are 15 cm pe 3 cm: P = 2 · (15 + 3) = 36 cm."
+   },
+   {
+    "id": "m4f-6",
+    "at": "final",
+    "sec": "proprietati",
+    "t": "mcq",
+    "q": "Diagonalele pătratului ABCD împart pătratul în patru triunghiuri:",
+    "o": [
+     "echilaterale",
+     "dreptunghice isoscele",
+     "obtuzunghice",
+     "oarecare"
+    ],
+    "a": 1,
+    "e": "Au unghiul drept în O și laturile OA = OB (= OC = OD): dreptunghice isoscele."
+   },
+   {
+    "id": "m4f-7",
+    "at": "final",
+    "sec": "simetrie",
+    "t": "match",
+    "q": "Potrivește figura cu numărul axelor ei de simetrie.",
+    "pairs": [
+     [
+      "pătrat",
+      "4 axe"
+     ],
+     [
+      "dreptunghi (nepătrat)",
+      "2 axe: mediatoarele laturilor"
+     ],
+     [
+      "romb (nepătrat)",
+      "2 axe: diagonalele"
+     ],
+     [
+      "paralelogram oarecare",
+      "nicio axă"
+     ]
+    ],
+    "e": "Pătratul le adună pe ale dreptunghiului și pe ale rombului; paralelogramul oarecare are doar centru de simetrie."
+   },
+   {
+    "id": "m4f-8",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Pe laturile pătratului ABCD de latură 6 cm se iau M, N, P, Q cu AM = BN = CP = DQ = 4 cm. Câte grade are ∢QMN?",
+    "a": 90,
+    "e": "Triunghiurile AMQ, BNM, CPN, DQP sunt congruente, deci MNPQ e romb; ∢AMQ + ∢BMN = 90°, deci ∢QMN = 90°: MNPQ este pătrat."
+   }
+  ]
+ },
+ "patrulaterul-convex": {
+  "title": "Patrulaterul convex. Suma măsurilor unghiurilor unui patrulater convex",
+  "subject": "Matematică",
+  "url": "matematica-7/patrulaterul-convex.html",
+  "q": [
+   {
+    "id": "m4a-m1",
+    "at": "ce-este",
+    "sec": "ce-este",
+    "t": "tf",
+    "q": "Punctele A, B, C, D, dintre care A, B, C sunt coliniare, pot forma patrulaterul ABCD.",
+    "a": false,
+    "e": "La un patrulater, oricare trei vârfuri trebuie să fie necoliniare."
+   },
+   {
+    "id": "m4a-m2",
+    "at": "ce-este",
+    "sec": "ce-este",
+    "t": "mcq",
+    "q": "Care dintre următoarele denumiri NU este a patrulaterului ABCD?",
+    "o": [
+     "BCDA",
+     "DCBA",
+     "ACBD"
+    ],
+    "a": 2,
+    "e": "Literele se citesc în ordine circulară (într-un sens sau în celălalt). ACBD ar uni A cu C, adică un alt traseu."
+   },
+   {
+    "id": "m4a-m3",
+    "at": "convex",
+    "sec": "convex",
+    "t": "mcq",
+    "q": "Într-un patrulater, dreapta AB lasă vârful C de o parte și vârful D de cealaltă parte. Patrulaterul este:",
+    "o": [
+     "convex",
+     "concav",
+     "nu se poate ști"
+    ],
+    "a": 1,
+    "e": "Dacă dreapta prin două vârfuri alăturate separă celelalte două vârfuri, patrulaterul este concav."
+   },
+   {
+    "id": "m4a-m4",
+    "at": "convex",
+    "sec": "convex",
+    "t": "tf",
+    "q": "La un patrulater convex, diagonalele se intersectează într-un punct din interiorul lui.",
+    "a": true,
+    "e": "Da. La un patrulater concav, o diagonală iese în afara figurii."
+   },
+   {
+    "id": "m4a-m5",
+    "at": "elemente",
+    "sec": "elemente",
+    "t": "match",
+    "q": "Potrivește, pentru patrulaterul ABCD.",
+    "pairs": [
+     [
+      "AB și CD",
+      "laturi opuse"
+     ],
+     [
+      "AB și BC",
+      "laturi consecutive"
+     ],
+     [
+      "∢A și ∢C",
+      "unghiuri opuse"
+     ],
+     [
+      "AC și BD",
+      "diagonale"
+     ]
+    ],
+    "e": "Opuse = fără element comun; consecutive = cu un vârf (laturi) sau o latură (unghiuri) comune; diagonalele unesc vârfuri opuse."
+   },
+   {
+    "id": "m4a-m6",
+    "at": "suma",
+    "sec": "suma",
+    "t": "num",
+    "q": "Un patrulater convex are ∢A = 75°, ∢B = 95° și ∢C = 110°. Câte grade are ∢D?",
+    "a": 80,
+    "e": "∢D = 360° − (75° + 95° + 110°) = 360° − 280° = 80°."
+   },
+   {
+    "id": "m4a-m7",
+    "at": "suma",
+    "sec": "suma",
+    "t": "num",
+    "q": "Unghiurile unui patrulater convex sunt direct proporționale cu 1, 2, 3 și 4. Câte grade are cel mai mare unghi?",
+    "a": 144,
+    "e": "Partea = 360° : (1 + 2 + 3 + 4) = 36°; cel mai mare unghi = 4 · 36° = 144°."
+   },
+   {
+    "id": "m4a-m8",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "În patrulaterul convex ABCD, P(ABC) = 20 cm, P(ACD) = 24 cm, iar P(ABCD) = 32 cm. Câți centimetri are diagonala AC?",
+    "a": 6,
+    "e": "P(ABC) + P(ACD) = P(ABCD) + 2 · AC, deci 44 = 32 + 2 · AC, AC = 6 cm."
+   },
+   {
+    "id": "m4a-1",
+    "at": "final",
+    "sec": "elemente",
+    "t": "tf",
+    "q": "În patrulaterul ABCD, unghiurile B și D sunt opuse.",
+    "a": true,
+    "e": "∢B și ∢D nu au nicio latură comună, deci sunt opuse."
+   },
+   {
+    "id": "m4a-2",
+    "at": "final",
+    "sec": "suma",
+    "t": "num",
+    "q": "Într-un patrulater convex, ∢A = ∢C = 70° și ∢B = 120°. Câte grade are ∢D?",
+    "a": 100,
+    "e": "∢D = 360° − 70° − 70° − 120° = 100°."
+   },
+   {
+    "id": "m4a-3",
+    "at": "final",
+    "sec": "suma",
+    "t": "num",
+    "q": "Un patrulater convex are toate unghiurile congruente. Câte grade are fiecare unghi?",
+    "a": 90,
+    "e": "4 · x = 360°, deci x = 90°: toate unghiurile sunt drepte."
+   },
+   {
+    "id": "m4a-4",
+    "at": "final",
+    "sec": "suma",
+    "t": "mcq",
+    "q": "Unghiurile unui patrulater convex sunt x, x + 10°, x + 20° și x + 30°. Cât este x?",
+    "o": [
+     "75°",
+     "80°",
+     "90°",
+     "85°"
+    ],
+    "a": 0,
+    "e": "4x + 60° = 360°, deci 4x = 300° și x = 75°. Unghiurile: 75°, 85°, 95°, 105°."
+   },
+   {
+    "id": "m4a-5",
+    "at": "final",
+    "sec": "convex",
+    "t": "tf",
+    "q": "Un patrulater concav are un unghi mai mare de 180°, măsurat în interiorul figurii.",
+    "a": true,
+    "e": "Colțul „scobit” al unui patrulater concav are, în interior, mai mult de 180°. De aceea teorema cu 360° și proprietățile din această unitate se referă la patrulatere convexe."
+   },
+   {
+    "id": "m4a-6",
+    "at": "final",
+    "sec": "suma",
+    "t": "mcq",
+    "q": "Într-un patrulater convex, ∢A = 90° și ∢C = 90°. Atunci unghiurile B și D sunt:",
+    "o": [
+     "congruente",
+     "suplementare",
+     "complementare",
+     "drepte"
+    ],
+    "a": 1,
+    "e": "∢B + ∢D = 360° − 180° = 180°, deci sunt suplementare (nu neapărat egale)."
+   },
+   {
+    "id": "m4a-7",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "În patrulaterul convex ABCD, P(ABD) = 27 cm, P(BCD) = 25 cm și P(ABCD) = 36 cm. Câți centimetri are BD?",
+    "a": 8,
+    "e": "27 + 25 = 36 + 2 · BD, deci 2 · BD = 16 cm și BD = 8 cm."
+   },
+   {
+    "id": "m4a-8",
+    "at": "final",
+    "sec": "elemente",
+    "t": "match",
+    "q": "Potrivește, pentru patrulaterul ABCD.",
+    "pairs": [
+     [
+      "numărul laturilor",
+      "4"
+     ],
+     [
+      "numărul diagonalelor",
+      "2"
+     ],
+     [
+      "perechile de laturi opuse",
+      "AB–CD și AD–BC"
+     ],
+     [
+      "perechile de unghiuri opuse",
+      "∢A–∢C și ∢B–∢D"
+     ]
+    ],
+    "e": "Un patrulater are 4 laturi, 4 unghiuri și 2 diagonale; are 2 perechi de laturi opuse și 2 perechi de unghiuri opuse."
+   }
+  ]
+ },
+ "patrulaterul": {
+  "title": "Recapitulare: Patrulaterul",
+  "subject": "Matematică",
+  "url": "matematica-7/patrulaterul.html",
+  "q": [
+   {
+    "id": "m4z-m1",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Un paralelogram cu diagonalele congruente și perpendiculare este:",
+    "o": [
+     "dreptunghi",
+     "romb",
+     "pătrat",
+     "trapez isoscel"
+    ],
+    "a": 2,
+    "e": "Diagonale congruente ⇒ dreptunghi; perpendiculare ⇒ romb; amândouă ⇒ pătrat."
+   },
+   {
+    "id": "m4z-m2",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "Linia mijlocie a unui trapez este de 10 cm, iar baza mare de 12 cm. Câți centimetri are baza mică?",
+    "a": 8,
+    "e": "(12 + b) : 2 = 10 ⇒ b = 8 cm."
+   },
+   {
+    "id": "m4z-m3",
+    "at": "formule",
+    "sec": "formule",
+    "t": "num",
+    "q": "Aria unui romb cu diagonalele de 12 cm și 6 cm este (în cm²):",
+    "a": 36,
+    "e": "12 · 6 : 2 = 36 cm²."
+   },
+   {
+    "id": "m4z-m4",
+    "at": "formule",
+    "sec": "formule",
+    "t": "num",
+    "q": "Un pătrat are aria 49 cm². Câți centimetri are latura?",
+    "a": 7,
+    "e": "l² = 49, deci l = 7 cm."
+   },
+   {
+    "id": "m4z-m5",
+    "at": "testul",
+    "sec": "testul",
+    "t": "num",
+    "q": "Pătratul ABCD are AB = 8 cm, iar M este mijlocul lui DC. Câți cm² are triunghiul ADM?",
+    "a": 16,
+    "e": "Catetele AD = 8 cm și DM = 4 cm: A = 8 · 4 : 2 = 16 cm²."
+   },
+   {
+    "id": "m4z-1",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "G este centrul de greutate al △ABC și AG = 12 cm, unde AM e mediană. Câți centimetri are AM?",
+    "a": 18,
+    "e": "AG = 2/3 · AM ⇒ AM = 12 · 3 : 2 = 18 cm."
+   },
+   {
+    "id": "m4z-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "În paralelogramul ABCD, ∢A = 100°. Câte grade are ∢D?",
+    "a": 80,
+    "e": "∢A și ∢D sunt alăturate: 180° − 100° = 80°."
+   },
+   {
+    "id": "m4z-3",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "Un triunghi are perimetrul de 30 cm. Câți centimetri are perimetrul triunghiului format de liniile lui mijlocii?",
+    "a": 15,
+    "e": "Perimetrul se înjumătățește: 15 cm."
+   },
+   {
+    "id": "m4z-4",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Centrul de greutate al unui triunghi este mijlocul unei mediane.",
+    "a": false,
+    "e": "G este la 2/3 de vârf și la 1/3 de mijlocul laturii."
+   },
+   {
+    "id": "m4z-5",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "Câte axe de simetrie are un trapez isoscel?",
+    "a": 1,
+    "e": "Una: dreapta care unește mijloacele bazelor."
+   },
+   {
+    "id": "m4z-6",
+    "at": "final",
+    "sec": "formule",
+    "t": "num",
+    "q": "Un romb și un pătrat sunt echivalente. Pătratul are aria 144 cm², iar o diagonală a rombului are 9 cm. Câți centimetri are cealaltă diagonală?",
+    "a": 32,
+    "e": "d₁ · d₂ : 2 = 144 ⇒ 9 · d₂ = 288 ⇒ d₂ = 32 cm."
+   },
+   {
+    "id": "m4z-7",
+    "at": "final",
+    "sec": "testul",
+    "t": "num",
+    "q": "În rombul ABCD, ∢BCD = 30° și AB = 14 cm. Câți centimetri are distanța de la D la dreapta BC?",
+    "a": 7,
+    "e": "În triunghiul dreptunghic format de perpendiculara din D pe BC și latura DC = 14 cm, unghiul de 30° e în C, deci distanța = 14 : 2 = 7 cm."
+   },
+   {
+    "id": "m4z-8",
+    "at": "final",
+    "sec": "formule",
+    "t": "match",
+    "q": "Potrivește formula cu figura.",
+    "pairs": [
+     [
+      "L · l",
+      "aria dreptunghiului"
+     ],
+     [
+      "d₁ · d₂ : 2",
+      "aria rombului"
+     ],
+     [
+      "(B + b) · h : 2",
+      "aria trapezului"
+     ],
+     [
+      "4 · l",
+      "perimetrul pătratului"
+     ]
+    ],
+    "e": "Formulele din tabelul de mai sus."
+   }
+  ]
+ },
+ "perimetre-arii": {
+  "title": "Perimetre și arii",
+  "subject": "Matematică",
+  "url": "matematica-7/perimetre-arii.html",
+  "q": [
+   {
+    "id": "m4h-m1",
+    "at": "perimetre",
+    "sec": "perimetre",
+    "t": "num",
+    "q": "Un paralelogram are laturile de 7 cm și 4 cm. Câți centimetri are perimetrul?",
+    "a": 22,
+    "e": "P = 2 · (7 + 4) = 22 cm."
+   },
+   {
+    "id": "m4h-m2",
+    "at": "dreptunghi",
+    "sec": "dreptunghi",
+    "t": "num",
+    "q": "Câți cm² are un dreptunghi cu lungimea de 8 cm și lățimea de 7 cm?",
+    "a": 56,
+    "e": "A = 8 · 7 = 56 cm²."
+   },
+   {
+    "id": "m4h-m3",
+    "at": "dreptunghi",
+    "sec": "dreptunghi",
+    "t": "mcq",
+    "q": "Câți cm² are 1 m²?",
+    "o": [
+     "100",
+     "1 000",
+     "10 000",
+     "1 000 000"
+    ],
+    "a": 2,
+    "e": "1 m = 100 cm, deci 1 m² = 100 · 100 = 10 000 cm²."
+   },
+   {
+    "id": "m4h-m4",
+    "at": "triunghi",
+    "sec": "triunghi",
+    "t": "num",
+    "q": "Un triunghi dreptunghic isoscel are catetele de 6 cm. Câți cm² are aria?",
+    "a": 18,
+    "e": "A = 6 · 6 : 2 = 18 cm²."
+   },
+   {
+    "id": "m4h-m5",
+    "at": "triunghi",
+    "sec": "triunghi",
+    "t": "num",
+    "q": "Un triunghi are baza de 12 cm și înălțimea corespunzătoare de 10 cm. Câți cm² are aria?",
+    "a": 60,
+    "e": "A = 12 · 10 : 2 = 60 cm²."
+   },
+   {
+    "id": "m4h-m6",
+    "at": "paralelogram",
+    "sec": "paralelogram",
+    "t": "num",
+    "q": "Un romb are diagonalele de 10 cm și 16 cm. Câți cm² are aria?",
+    "a": 80,
+    "e": "A = 10 · 16 : 2 = 80 cm²."
+   },
+   {
+    "id": "m4h-m7",
+    "at": "paralelogram",
+    "sec": "paralelogram",
+    "t": "num",
+    "q": "Un paralelogram are o latură de 9 cm și înălțimea corespunzătoare de 4 cm. Câți cm² are aria?",
+    "a": 36,
+    "e": "A = b · h = 9 · 4 = 36 cm²."
+   },
+   {
+    "id": "m4h-m8",
+    "at": "trapez",
+    "sec": "trapez",
+    "t": "num",
+    "q": "Un trapez are linia mijlocie de 14 cm și înălțimea de 8 cm. Câți cm² are aria?",
+    "a": 112,
+    "e": "A = linia mijlocie · h = 14 · 8 = 112 cm²."
+   },
+   {
+    "id": "m4h-1",
+    "at": "final",
+    "sec": "trapez",
+    "t": "num",
+    "q": "Un trapez are bazele de 7 cm și 5 cm și înălțimea de 3 cm. Câți cm² are aria?",
+    "a": 18,
+    "e": "A = (7 + 5) · 3 : 2 = 18 cm²."
+   },
+   {
+    "id": "m4h-2",
+    "at": "final",
+    "sec": "paralelogram",
+    "t": "num",
+    "q": "Rombul ABCD are aria de 36 cm². Câți cm² are triunghiul ABC?",
+    "a": 18,
+    "e": "Diagonala AC împarte rombul în două triunghiuri congruente: 36 : 2 = 18 cm²."
+   },
+   {
+    "id": "m4h-3",
+    "at": "final",
+    "sec": "paralelogram",
+    "t": "num",
+    "q": "În paralelogramul ABCD, AC ∩ BD = {O} și aria triunghiului AOB este 11 cm². Câți cm² are paralelogramul?",
+    "a": 44,
+    "e": "Diagonalele împart paralelogramul în 4 triunghiuri echivalente: 4 · 11 = 44 cm²."
+   },
+   {
+    "id": "m4h-4",
+    "at": "final",
+    "sec": "paralelogram",
+    "t": "num",
+    "q": "Un romb este echivalent cu un dreptunghi cu aria de 135 cm², iar o diagonală a rombului are 15 cm. Câți centimetri are cealaltă diagonală?",
+    "a": 18,
+    "e": "d₁ · d₂ : 2 = 135 ⇒ 15 · d₂ = 270 ⇒ d₂ = 18 cm."
+   },
+   {
+    "id": "m4h-5",
+    "at": "final",
+    "sec": "triunghi",
+    "t": "num",
+    "q": "În △ABC, M ∈ BC, BM = 3 cm și MC = 12 cm. De câte ori este mai mare aria lui AMC decât aria lui ABM?",
+    "a": 4,
+    "e": "Au aceeași înălțime din A, deci raportul ariilor este 12 : 3 = 4."
+   },
+   {
+    "id": "m4h-6",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Paralelogramul ABCD are AB = 7 cm, AD = 12 cm și ∢A = 30°. Câți cm² are aria?",
+    "a": 42,
+    "e": "Înălțimea din D pe AB: 12 : 2 = 6 cm (opusă unghiului de 30°). A = 7 · 6 = 42 cm²."
+   },
+   {
+    "id": "m4h-7",
+    "at": "final",
+    "sec": "paralelogram",
+    "t": "num",
+    "q": "Un pătrat are diagonala de 8 cm. Câți cm² are aria lui?",
+    "a": 32,
+    "e": "Pătratul e romb: A = d · d : 2 = 8 · 8 : 2 = 32 cm²."
+   },
+   {
+    "id": "m4h-8",
+    "at": "final",
+    "sec": "probleme",
+    "t": "match",
+    "q": "Potrivește figura cu formula ariei.",
+    "pairs": [
+     [
+      "triunghi",
+      "b · h : 2"
+     ],
+     [
+      "paralelogram",
+      "b · h"
+     ],
+     [
+      "romb",
+      "d₁ · d₂ : 2"
+     ],
+     [
+      "trapez",
+      "(B + b) · h : 2"
+     ]
+    ],
+    "e": "Toate vin din aria dreptunghiului, L · l."
+   }
+  ]
+ },
+ "rombul": {
+  "title": "Rombul. Proprietăți",
+  "subject": "Matematică",
+  "url": "matematica-7/rombul.html",
+  "q": [
+   {
+    "id": "m4e-m1",
+    "at": "definitie",
+    "sec": "definitie",
+    "t": "tf",
+    "q": "Un paralelogram cu două laturi consecutive congruente este romb.",
+    "a": true,
+    "e": "Aceasta este definiția rombului."
+   },
+   {
+    "id": "m4e-m2",
+    "at": "laturi",
+    "sec": "laturi",
+    "t": "num",
+    "q": "Un romb are latura de 16 cm. Câți centimetri are perimetrul?",
+    "a": 64,
+    "e": "P = 4 · 16 = 64 cm."
+   },
+   {
+    "id": "m4e-m3",
+    "at": "diagonale",
+    "sec": "diagonale",
+    "t": "num",
+    "q": "În rombul ABCD, AC ∩ BD = {O}. Câte grade are ∢AOD?",
+    "a": 90,
+    "e": "Diagonalele rombului sunt perpendiculare."
+   },
+   {
+    "id": "m4e-m4",
+    "at": "diagonale",
+    "sec": "diagonale",
+    "t": "num",
+    "q": "În rombul ABCD, ∢BAC = 40°. Câte grade are ∢BAD?",
+    "a": 80,
+    "e": "AC este bisectoarea unghiului A: ∢BAD = 2 · 40° = 80°."
+   },
+   {
+    "id": "m4e-m5",
+    "at": "simetrie",
+    "sec": "simetrie",
+    "t": "mcq",
+    "q": "Axele de simetrie ale unui romb (care nu e pătrat) sunt:",
+    "o": [
+     "mediatoarele laturilor",
+     "diagonalele",
+     "laturile",
+     "nu are axe"
+    ],
+    "a": 1,
+    "e": "Rombul are două axe de simetrie: dreptele care conțin diagonalele."
+   },
+   {
+    "id": "m4e-m6",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Rombul ABCD are latura de 12 cm și ∢ABC = 120°. Câți centimetri are BD?",
+    "a": 12,
+    "e": "∢BAD = 60°, deci △ABD e echilateral: BD = 12 cm."
+   },
+   {
+    "id": "m4e-1",
+    "at": "final",
+    "sec": "diagonale",
+    "t": "num",
+    "q": "În rombul ABCD, ∢BDC = 50°. Câte grade are ∢ADB?",
+    "a": 50,
+    "e": "BD este bisectoarea unghiului D: ∢ADB = ∢BDC = 50°."
+   },
+   {
+    "id": "m4e-2",
+    "at": "final",
+    "sec": "diagonale",
+    "t": "num",
+    "q": "În rombul ABCD, ∢BDC = 50°. Câte grade are ∢BAC?",
+    "a": 40,
+    "e": "În △DOC, ∢DOC = 90°, deci ∢DCO = 40°; ∢BAC = ∢DCA = 40° (alterne interne)."
+   },
+   {
+    "id": "m4e-3",
+    "at": "final",
+    "sec": "diagonale",
+    "t": "tf",
+    "q": "Un paralelogram cu diagonalele perpendiculare este romb.",
+    "a": true,
+    "e": "Aceasta este reciproca teoremei 2."
+   },
+   {
+    "id": "m4e-4",
+    "at": "final",
+    "sec": "diagonale",
+    "t": "tf",
+    "q": "În orice romb, triunghiul AOD este echilateral.",
+    "a": false,
+    "e": "△AOD este dreptunghic în O (diagonale perpendiculare), deci nu poate fi echilateral."
+   },
+   {
+    "id": "m4e-5",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "În rombul ABCD, distanța de la O (AC ∩ BD) la dreapta AB este 7 cm. Câți centimetri are distanța de la D la dreapta AB?",
+    "a": 14,
+    "e": "O este mijlocul lui BD, deci distanța de la D la AB este dublul distanței de la O: 14 cm."
+   },
+   {
+    "id": "m4e-6",
+    "at": "final",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "În △ABC, AD este bisectoare, DE ∥ AC (E ∈ AB) și DF ∥ AB (F ∈ AC). AEDF este:",
+    "o": [
+     "dreptunghi",
+     "romb",
+     "trapez isoscel",
+     "pătrat"
+    ],
+    "a": 1,
+    "e": "Este paralelogram (laturi opuse paralele) cu diagonala AD bisectoare, deci romb."
+   },
+   {
+    "id": "m4e-7",
+    "at": "final",
+    "sec": "simetrie",
+    "t": "num",
+    "q": "Trei romburi identice sunt așezate în jurul unui punct, fără goluri. Câte grade are unghiul fiecărui romb din acel punct?",
+    "a": 120,
+    "e": "3 · x = 360°, deci x = 120°."
+   },
+   {
+    "id": "m4e-8",
+    "at": "final",
+    "sec": "diagonale",
+    "t": "match",
+    "q": "Potrivește diagonalele cu paralelogramul care le are.",
+    "pairs": [
+     [
+      "diagonale congruente, neperpendiculare",
+      "dreptunghi"
+     ],
+     [
+      "diagonale perpendiculare, necongruente",
+      "romb"
+     ],
+     [
+      "diagonale congruente și perpendiculare",
+      "pătrat"
+     ],
+     [
+      "diagonale care doar se înjumătățesc",
+      "paralelogram oarecare"
+     ]
+    ],
+    "e": "Orice paralelogram are diagonalele cu același mijloc; dreptunghiul le are și egale, rombul și perpendiculare, pătratul și egale, și perpendiculare."
+   }
+  ]
+ },
+ "trapezul": {
+  "title": "Trapezul: clasificare, proprietăți. Linia mijlocie în trapez",
+  "subject": "Matematică",
+  "url": "matematica-7/trapezul.html",
+  "q": [
+   {
+    "id": "m4g-m1",
+    "at": "definitie",
+    "sec": "definitie",
+    "t": "num",
+    "q": "În trapezul ABCD cu AB ∥ CD, ∢A = 65°. Câte grade are ∢D?",
+    "a": 115,
+    "e": "∢A și ∢D sunt alăturate laturii neparalele AD: ∢D = 180° − 65° = 115°."
+   },
+   {
+    "id": "m4g-m2",
+    "at": "clasificare",
+    "sec": "clasificare",
+    "t": "num",
+    "q": "Trapezul dreptunghic ABCD (AB ∥ CD, ∢A = 90°) are ∢ABC = 40°. Câte grade are ∢BCD?",
+    "a": 140,
+    "e": "∢B + ∢C = 180°, deci ∢BCD = 140° (iar ∢D = 90°)."
+   },
+   {
+    "id": "m4g-m3",
+    "at": "isoscel",
+    "sec": "isoscel",
+    "t": "num",
+    "q": "În trapezul isoscel ABCD (AB ∥ CD), ∢A = 30°. Câte grade are ∢C?",
+    "a": 150,
+    "e": "∢B = ∢A = 30°, iar ∢C = 180° − 30° = 150° (și ∢D = 150°)."
+   },
+   {
+    "id": "m4g-m4",
+    "at": "isoscel",
+    "sec": "isoscel",
+    "t": "tf",
+    "q": "Un trapez cu diagonalele congruente este isoscel.",
+    "a": true,
+    "e": "Aceasta este reciproca teoremei 4."
+   },
+   {
+    "id": "m4g-m5",
+    "at": "linia",
+    "sec": "linia",
+    "t": "num",
+    "q": "Un trapez are bazele de 18 cm și 12 cm. Câți centimetri are segmentul determinat de mijloacele diagonalelor?",
+    "a": 3,
+    "e": "(18 − 12) : 2 = 3 cm."
+   },
+   {
+    "id": "m4g-m6",
+    "at": "linia",
+    "sec": "linia",
+    "t": "num",
+    "q": "Linia mijlocie a unui trapez are 20 cm, iar baza mare 28 cm. Câți centimetri are baza mică?",
+    "a": 12,
+    "e": "(28 + b) : 2 = 20 ⇒ b = 40 − 28 = 12 cm."
+   },
+   {
+    "id": "m4g-1",
+    "at": "final",
+    "sec": "linia",
+    "t": "num",
+    "q": "Trapezul are bazele de 15 cm și 9 cm. Câți centimetri are linia mijlocie?",
+    "a": 12,
+    "e": "(15 + 9) : 2 = 12 cm."
+   },
+   {
+    "id": "m4g-2",
+    "at": "final",
+    "sec": "linia",
+    "t": "num",
+    "q": "Segmentul dintre mijloacele diagonalelor unui trapez are 6 cm, iar baza mare 28 cm. Câți centimetri are baza mică?",
+    "a": 16,
+    "e": "(28 − b) : 2 = 6 ⇒ 28 − b = 12 ⇒ b = 16 cm."
+   },
+   {
+    "id": "m4g-3",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "În trapezul isoscel ABCD (AB ∥ CD), ∢A = 4 · ∢D. Câte grade are ∢A?",
+    "a": 144,
+    "e": "∢A + ∢D = 180° ⇒ 5 · ∢D = 180° ⇒ ∢D = 36°, ∢A = 144°."
+   },
+   {
+    "id": "m4g-4",
+    "at": "final",
+    "sec": "isoscel",
+    "t": "tf",
+    "q": "Într-un trapez isoscel, unghiurile alăturate unei baze sunt suplementare.",
+    "a": false,
+    "e": "Unghiurile alăturate unei **baze** sunt **congruente**; suplementare sunt cele alăturate unei laturi neparalele."
+   },
+   {
+    "id": "m4g-5",
+    "at": "final",
+    "sec": "isoscel",
+    "t": "num",
+    "q": "În trapezul isoscel ABCD, AB = 20 cm, CD = 8 cm și DE ⊥ AB (E ∈ AB). Câți centimetri are AE?",
+    "a": 6,
+    "e": "AE = (AB − CD) : 2 = (20 − 8) : 2 = 6 cm."
+   },
+   {
+    "id": "m4g-6",
+    "at": "final",
+    "sec": "clasificare",
+    "t": "mcq",
+    "q": "Un trapez care are un unghi drept este:",
+    "o": [
+     "isoscel",
+     "dreptunghic",
+     "paralelogram",
+     "imposibil"
+    ],
+    "a": 1,
+    "e": "Un unghi drept face o latură neparalelă perpendiculară pe baze: trapez dreptunghic (cu două unghiuri drepte)."
+   },
+   {
+    "id": "m4g-7",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "În trapezul isoscel ABCD (AB ∥ CD), ∢A = 45°. Câte grade are unghiul dintre dreptele AD și BC?",
+    "a": 90,
+    "e": "Prelungim AD și BC până se întâlnesc în P: în △PAB, ∢A = ∢B = 45°, deci ∢APB = 90°: AD ⊥ BC."
+   },
+   {
+    "id": "m4g-8",
+    "at": "final",
+    "sec": "linia",
+    "t": "match",
+    "q": "Trapezul are B = 14 cm și b = 6 cm. Potrivește.",
+    "pairs": [
+     [
+      "linia mijlocie",
+      "10 cm"
+     ],
+     [
+      "segmentul dintre mijloacele diagonalelor",
+      "4 cm"
+     ],
+     [
+      "suma bazelor",
+      "20 cm"
+     ],
+     [
+      "perimetrul, dacă laturile neparalele au câte 5 cm",
+      "30 cm"
+     ]
+    ],
+    "e": "(14 + 6) : 2 = 10; (14 − 6) : 2 = 4; 14 + 6 = 20; perimetrul: 14 + 6 + 5 + 5 = 30 cm."
+   }
+  ]
+ },
  "adjectivul-de-intarire": {
   "title": "Adjectivul pronominal de întărire",
   "subject": "Limba și literatura română",
@@ -15583,4 +17112,4 @@ window.BANK = {
   ]
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}];

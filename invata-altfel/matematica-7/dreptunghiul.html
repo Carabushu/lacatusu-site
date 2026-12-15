@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dreptunghiul. Proprietăți</title>
+<meta name="description" content="Dreptunghiul pentru clasa a VII-a: definiție (paralelogram cu un unghi drept), toate unghiurile drepte, diagonalele congruente, reciprocele, axele și centrul de simetrie, construcția, probleme rezolvate cu unghiuri de 30° și bisectoare.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="dreptunghiul">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#definitie">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 4 · Lecția 4 din 8</p>
+<h1>Cum verifică un tâmplar că o ramă are colțurile drepte, fără echer?</h1>
+<p>Afli ce este <strong>dreptunghiul</strong>, de ce are <strong>toate unghiurile drepte</strong> și <strong>diagonalele egale</strong>, cum demonstrezi că un patrulater este dreptunghi și unde îți folosesc aceste proprietăți la probleme.</p>
+<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="O ramă dreptunghiulară cu cele două diagonale egale măsurate cu o ruletă">
+<rect x="50" y="90" width="300" height="190" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="12"/>
+<path d="M50 280 L350 90" stroke="#ffd166" stroke-width="5" stroke-dasharray="12 8"/>
+<path d="M50 90 L350 280" stroke="#ffd166" stroke-width="5" stroke-dasharray="12 8"/>
+<g fill="none" stroke="#fff" stroke-width="3"><path d="M50 255 h25 v25"/><path d="M350 255 h-25 v25"/></g>
+<text x="200" y="350" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="30" text-anchor="middle">AC = BD</text>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#definitie">Definiția</a><a href="#unghiuri">Unghiurile</a><a href="#diagonale">Diagonalele</a><a href="#simetrie">Simetria</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Un tâmplar a făcut o ramă cu laturile opuse egale. Ce măsoară ca să fie sigur că rama are colțuri drepte?</p>
+<details><summary>a) Doar cele patru laturi, încă o dată · b) Cele două diagonale · c) Greutatea ramei. Vezi răspunsul</summary>
+<p><strong>b) Diagonalele.</strong> Laturile opuse egale îi garantează doar că rama e un <strong>paralelogram</strong> (care se poate „strâmba”). Dacă, în plus, <strong>diagonalele sunt egale</strong>, paralelogramul este <strong>dreptunghi</strong>. Încearcă în laboratorul de mai jos.</p>
+</details>
+
+<h2 id="definitie">Ce este dreptunghiul</h2>
+<p>Ușa, tabla, coperta caietului, ecranul telefonului: toate sunt dreptunghiuri.</p>
+<div class="box"><h3>Definiția</h3><p><strong>Dreptunghiul</strong> este <strong>paralelogramul care are un unghi drept</strong>.</p></div>
+<p>Fiind un paralelogram, dreptunghiul are <strong>toate proprietățile paralelogramului</strong>: laturile opuse paralele și congruente, unghiurile opuse congruente și cele alăturate suplementare, diagonalele cu același mijloc. Pe lângă ele, are câteva proprietăți „ale lui”, numite <strong>proprietăți caracteristice</strong>.</p>
+<p>Latura mai lungă se numește <strong>lungime</strong> (L), iar cea mai scurtă <strong>lățime</strong> (l).</p>
+<div class="mini" data-at="definitie"></div>
+
+
+<h2 id="unghiuri">Toate unghiurile sunt drepte</h2>
+<div class="box"><h3>Teorema 1</h3><p>Într-un dreptunghi, <strong>toate unghiurile sunt drepte</strong>: ∢A = ∢B = ∢C = ∢D = 90°.</p></div>
+<p><strong>De ce?</strong> Dacă ∢A = 90°, atunci ∢B = 180° − 90° = 90° (unghiuri alăturate în paralelogram), iar ∢C = ∢A și ∢D = ∢B (unghiuri opuse).</p>
+<p><strong>Reciproca:</strong> dacă un patrulater are <strong>trei unghiuri drepte</strong>, el este dreptunghi. Al patrulea unghi are 360° − 270° = 90°, deci unghiurile opuse sunt egale (paralelogram), iar unul e drept.</p>
+<div class="box"><h3>Exemplu rezolvat</h3><p>În △ABC, dreptunghic în A, M este mijlocul ipotenuzei BC, MN ⊥ AB (N ∈ AB) și MP ⊥ AC (P ∈ AC). Arată că NP = AM.</p>
+<p><strong>Rezolvare.</strong> Patrulaterul ANMP are ∢A = 90°, ∢ANM = 90° și ∢APM = 90°: trei unghiuri drepte, deci este <strong>dreptunghi</strong>. Diagonalele unui dreptunghi sunt egale (vezi mai jos), deci <strong>NP = AM</strong>.</p></div>
+
+<div class="mini" data-at="unghiuri"></div>
+
+
+<h2 id="diagonale">Diagonalele sunt egale</h2>
+<div class="box"><h3>Teorema 2</h3><p>Într-un dreptunghi, <strong>diagonalele sunt congruente</strong>: AC ≡ BD.</p></div>
+<p><strong>De ce?</strong> Triunghiurile dreptunghice ABC și BAD au catetele AB (comună) și BC ≡ AD, deci sunt congruente (cazul <strong>C.C.</strong>). Rezultă AC ≡ BD.</p>
+<p><strong>Reciproca:</strong> dacă un <strong>paralelogram</strong> are diagonalele congruente, el este dreptunghi. Aceasta este „verificarea tâmplarului”.</p>
+<p>Diagonalele dreptunghiului se înjumătățesc și sunt egale, deci <strong>cele patru jumătăți sunt egale</strong>: OA = OB = OC = OD. De aceea triunghiurile AOB, BOC, COD, DOA sunt <strong>isoscele</strong>.</p>
+<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>Reciproca este pentru <strong>paralelogram</strong>: „dacă un patrulater oarecare are diagonalele egale, e dreptunghi” este <strong>fals</strong>.</p></div><div><h3>Ce spun matematicienii</h3><p>Un trapez isoscel are și el diagonalele egale, dar nu este dreptunghi. De aceea, la demonstrații, arată întâi că patrulaterul e paralelogram.</p></div></div>
+
+<div class="lab" id="lab-rama">
+<h3>Laborator: verificarea tâmplarului</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: îndreaptă rama</button></div>
+<svg viewBox="0 0 400 260" role="img" aria-label="O ramă în formă de paralelogram care poate fi înclinată; se văd diagonalele și lungimile lor" style="max-width:560px;margin:0 auto"></svg>
+<div class="tabs" style="margin-top:8px"><button data-d="-5" aria-label="înclină mult spre stânga">−5°</button><button data-d="-1" aria-label="înclină puțin spre stânga">−1°</button><button data-d="1" aria-label="înclină puțin spre dreapta">+1°</button><button data-d="5" aria-label="înclină mult spre dreapta">+5°</button></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Rama are laturile de 8 dm și 5 dm, prinse în colțuri cu articulații. Diagonalele sunt măsurate de program și rotunjite la centimetru.</p>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const dist = (P, Q) => Math.hypot(P[0] - Q[0], P[1] - Q[1]);
+const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
+const angAt = (P, Q, R) => { let a = Math.abs(Math.atan2(P[1] - Q[1], P[0] - Q[0]) - Math.atan2(R[1] - Q[1], R[0] - Q[0])) * 180 / Math.PI; return a > 180 ? 360 - a : a; };
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+function dragger(svg, pts, cb, lim) {
+  let act = -1;
+  const pos = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; };
+  svg.addEventListener('pointerdown', e => { const q = pos(e); let best = -1, bd = 36; pts.forEach((p, i) => { const d = dist(p, q); if (d < bd && (!lim || lim(i, q) !== null)) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; let q = pos(e); q = [Math.max(12, Math.min(388, q[0])), Math.max(12, Math.min(+svg.viewBox.baseVal.height - 12, q[1]))]; if (lim) q = lim(act, q); if (q) { pts[act] = q; cb(); } });
+  const up = () => { if (act >= 0) { act = -1; cb(true); } };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const lab = document.getElementById('lab-rama'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+let t = 70, mode = 'ex', tries = 0;
+function draw() {
+  const s = 30, a = 8, b = 5, r = t * Math.PI / 180, ca = Math.cos(r), sa = Math.sin(r);
+  const minX = Math.min(0, b * ca) * s, maxX = Math.max(a, a + b * ca) * s, x0 = 200 - (minX + maxX) / 2, y0 = 130 + b * sa * s / 2;
+  const A = [x0, y0], B = [x0 + a * s, y0], D = [x0 + b * ca * s, y0 - b * sa * s], C = [B[0] + D[0] - A[0], D[1]], O = mid(A, C);
+  const d1 = Math.round(dist(A, C) / s * 10) / 10, d2 = Math.round(dist(B, D) / s * 10) / 10, right = t === 90;
+  let g = `<polygon points="${[A, B, C, D].map(p => p.join(',')).join(' ')}" fill="${right ? 'rgba(29,122,58,.15)' : 'rgba(15,110,120,.12)'}" stroke="#9c6644" stroke-width="9" stroke-linejoin="round"/>`;
+  g += `<line x1="${A[0]}" y1="${A[1]}" x2="${C[0]}" y2="${C[1]}" stroke="#c1121f" stroke-width="2.5" stroke-dasharray="7 5"/><line x1="${B[0]}" y1="${B[1]}" x2="${D[0]}" y2="${D[1]}" stroke="#0b4f8a" stroke-width="2.5" stroke-dasharray="7 5"/>`;
+  if (right && mode === 'ex') g += `<g stroke="#1d7a3a" stroke-width="2" stroke-dasharray="3 5"><line x1="${O[0]}" y1="${D[1] - 14}" x2="${O[0]}" y2="${A[1] + 14}"/><line x1="${A[0] - 14}" y1="${O[1]}" x2="${B[0] + 14}" y2="${O[1]}"/></g>`;
+  [[A, 'A', -16, 20], [B, 'B', 16, 20], [C, 'C', 16, -8], [D, 'D', -16, -8]].forEach(([p, n, dx, dy]) => g += T(p[0] + dx, p[1] + dy, n, 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"'));
+  if (mode === 'ex') g += T(A[0] + 34 * Math.cos(r / 2), A[1] - 34 * Math.sin(r / 2) + 5, t + '°', 'font-size="15" font-weight="600" text-anchor="middle" fill="currentColor"');
+  svg.innerHTML = g;
+  const dg = `Diagonala <b style="color:#c1121f">AC = ${String(d1).replace('.', ',')} dm</b>, diagonala <b style="color:#0b4f8a">BD = ${String(d2).replace('.', ',')} dm</b>`;
+  if (mode === 'ex') out.innerHTML = `∢A = <b>${t}°</b>, ∢B = <b>${180 - t}°</b> · ${dg}<br>` + (right ? OK('Toate unghiurile sunt drepte: rama este <b>dreptunghi</b>, iar diagonalele sunt <b>egale</b>. Liniile verzi sunt cele două axe de simetrie.') : `Rama este un paralelogram, dar nu dreptunghi: diagonala ${d1 > d2 ? 'AC' : 'BD'} e mai lungă.`);
+  else out.innerHTML = `Nu vezi unghiurile, ai doar o ruletă pentru diagonale. Înclină rama până când e <b>dreptunghi</b>.<br>${dg}<br>` + (right ? OK(`Diagonalele sunt egale, deci paralelogramul este dreptunghi (reciproca teoremei 2). Așa verifică tâmplarii și zidarii colțurile drepte. Ai reușit din ${tries} mișcări.`) + ' <button data-nx>Încă o dată</button>' : (Math.abs(d1 - d2) < 0.6 ? 'Aproape! Diferența dintre diagonale e foarte mică.' : 'Diagonalele încă diferă.'));
+  const nb = out.querySelector('[data-nx]'); if (nb) nb.onclick = () => { start(); };
+}
+function start() { t = [55, 60, 65, 70, 110, 115, 120, 125, 103, 77][Math.floor(Math.random() * 10)]; tries = 0; draw(); }
+lab.querySelectorAll('[data-d]').forEach(b => b.onclick = () => { t = Math.max(30, Math.min(150, t + +b.dataset.d)); tries++; draw(); });
+modes(lab, m => { mode = m; if (m === 'pr') start(); else { t = 70; draw(); } });
+draw();
+}
+</script>
+
+
+<div class="mini" data-at="diagonale"></div>
+
+
+<h2 id="simetrie">Simetrie și construcție</h2>
+<div class="cards"><div><b>Două axe de simetrie</b>mediatoarele laturilor (dreapta prin mijloacele lui AB și CD și dreapta prin mijloacele lui AD și BC).</div><div><b>Centrul de simetrie</b>punctul O, intersecția diagonalelor (și a axelor).</div><div><b>Diagonalele nu sunt axe</b>de simetrie ale dreptunghiului (decât dacă dreptunghiul e pătrat).</div></div>
+<p><strong>Cum desenezi un dreptunghi</strong> (cele două metode din manual):</p>
+<ol class="chain"><li>Desenezi <strong>două segmente congruente care au același mijloc</strong>. Capetele lor sunt vârfurile unui dreptunghi (reciproca teoremei 2).</li><li>Pornești de la un <strong>triunghi dreptunghic</strong>: prin vârfurile unghiurilor ascuțite duci paralele la catete; ele se întâlnesc în al patrulea vârf.</li></ol>
+
+<div class="mini" data-at="simetrie"></div>
+
+
+<h2 id="probleme">Probleme ca la test</h2>
+<div class="box"><h3>Exemplu rezolvat: unghiurile din jurul diagonalelor</h3><p>În dreptunghiul ABCD, AC ∩ BD = {O} și ∢BDC = 35°. Află ∢ADB, ∢DOC și ∢BAC.</p>
+<p><strong>Rezolvare.</strong></p>
+<ul>
+<li>∢ADB = 90° − ∢BDC = 90° − 35° = <strong>55°</strong> (∢ADC e drept).</li>
+<li>OD = OC, deci △DOC e isoscel: ∢OCD = ∢ODC = 35°, iar ∢DOC = 180° − 70° = <strong>110°</strong>.</li>
+<li>∢BAC = ∢ACD = <strong>35°</strong> (alterne interne, AB ∥ CD).</li>
+</ul></div>
+
+<div class="box"><h3>Exemplu rezolvat: bisectoarea unui unghi drept</h3><p>Dreptunghiul ABCD are AB = 12 cm și BC = 7 cm. Bisectoarea unghiului ABC taie latura CD în M. Află DM.</p>
+<p><strong>Rezolvare.</strong> Bisectoarea împarte unghiul drept în două unghiuri de 45°, deci ∢CBM = 45°. În △BCM, dreptunghic în C, al treilea unghi este tot 45°, deci triunghiul este <strong>isoscel</strong>: CM = BC = 7 cm. Atunci DM = DC − CM = 12 − 7 = <strong>5 cm</strong>.</p></div>
+
+<div class="box"><h3>Exemplu rezolvat: unghiul de 30°</h3><p>În dreptunghiul ABCD, ∢ADB = 60°, AH ⊥ BD (H ∈ BD) și DH = 5 cm. Află BD.</p>
+<p><strong>Rezolvare.</strong> În △AHD, dreptunghic în H, ∢DAH = 90° − 60° = 30°, iar cateta opusă unghiului de 30° este jumătate din ipotenuză: AD = 2 · DH = <strong>10 cm</strong>. În △ABD, dreptunghic în A, ∢ABD = 90° − 60° = 30°, deci BD = 2 · AD = <strong>20 cm</strong>.</p></div>
+
+<div class="box ro" id="romania"><h3>Drapelul României este un dreptunghi cu proporții fixate prin lege</h3><p>Legea nr. 75/1994 stabilește că drapelul României are <strong>lățimea egală cu două treimi din lungime</strong> (raportul 2 : 3) și trei benzi verticale egale: albastru la lance, galben la mijloc, roșu la capăt. Deci un drapel lung de 1,5 m are lățimea de 1 m, iar fiecare bandă este un dreptunghi de 0,5 m pe 1 m.</p></div>
+
+<div class="mini" data-at="probleme"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Dreptunghi</strong> = paralelogram cu un unghi drept. Are toate proprietățile paralelogramului.</li>
+<li>Are <strong>toate unghiurile drepte</strong>; un patrulater cu <strong>trei unghiuri drepte</strong> este dreptunghi.</li>
+<li><strong>Diagonalele sunt congruente</strong> (și se înjumătățesc): OA = OB = OC = OD.</li>
+<li>Un <strong>paralelogram</strong> cu diagonalele congruente este dreptunghi (atenție: trebuie să fie paralelogram).</li>
+<li>Are <strong>două axe de simetrie</strong> (mediatoarele laturilor) și <strong>centrul de simetrie</strong> O.</li>
+<li>Truc de problemă: triunghiurile AOB și BOC sunt isoscele; bisectoarea unui unghi drept face 45°.</li>
+</ol>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Orice patrulater cu diagonalele egale este dreptunghi.”</s> <strong>Doar un <strong>paralelogram</strong> cu diagonalele egale este dreptunghi; trapezul isoscel are și el diagonalele egale.</strong></li>
+<li><s>„Diagonalele dreptunghiului sunt perpendiculare.”</s> <strong>Sunt <strong>egale</strong>; perpendiculare sunt doar dacă dreptunghiul este pătrat.</strong></li>
+<li><s>„Diagonalele sunt axe de simetrie ale dreptunghiului.”</s> <strong>Axele sunt <strong>mediatoarele laturilor</strong>; diagonalele sunt axe doar la pătrat.</strong></li>
+<li><s>„Un patrulater cu două unghiuri drepte este dreptunghi.”</s> <strong>Ai nevoie de <strong>trei</strong> unghiuri drepte (un trapez dreptunghic are două).</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u4.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 4).</p>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 4, Lecția 4 „Dreptunghiul. Proprietăți”.</li>
+<li><a href="https://en.wikipedia.org/wiki/Flag_of_Romania">Flag of Romania</a> (Wikipedia): raportul 2 : 3 stabilit prin Legea nr. 75/1994, benzile egale albastru–galben–roșu.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>dreptunghi</dt><dd>paralelogram cu un unghi drept</dd>
+<dt>lungime și lățime</dt><dd>latura mai lungă (L) și latura mai scurtă (l) a dreptunghiului</dd>
+<dt>axă de simetrie</dt><dd>dreaptă față de care figura se suprapune peste ea însăși prin îndoire</dd>
+<dt>proprietate caracteristică</dt><dd>proprietate pe care o are figura specială, dar nu orice paralelogram</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="linia-mijlocie.html">Lecția anterioară: Linia mijlocie. Centrul de greutate</a> · <a href="rombul.html">Lecția următoare: Rombul</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+</body>
+</html>

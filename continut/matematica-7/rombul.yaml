@@ -1,0 +1,162 @@
+slug: rombul
+titlu: "Rombul. Proprietăți"
+eticheta: "Matematică · Unitatea 4 · Lecția 5 din 8"
+intrebare: "Ce au în comun Coloana Infinită, zmeul și un covor oltenesc?"
+intro: "Afli ce este **rombul**, de ce are **toate laturile egale**, **diagonalele perpendiculare** și **diagonale care sunt bisectoare**, și cum demonstrezi că un patrulater este romb."
+durata: cam 30 de minute
+descriere: "Rombul pentru clasa a VII-a: definiție (paralelogram cu două laturi consecutive congruente), toate laturile congruente, diagonalele perpendiculare, diagonalele bisectoare ale unghiurilor, reciprocele, axele și centrul de simetrie, construcția, probleme rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un romb cu diagonalele perpendiculare și un unghi drept marcat în centru">
+  <path d="M40 190 L200 320 L360 190 L200 60Z" fill="rgba(255,255,255,.15)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M40 190 H360 M200 60 V320" stroke="#ffd166" stroke-width="4" stroke-dasharray="10 8"/>
+  <path d="M216 190 V174 H200" fill="none" stroke="#fff" stroke-width="3"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24"><text x="10" y="198">A</text><text x="192" y="350">B</text><text x="368" y="198">C</text><text x="192" y="48">D</text></g>
+  <text x="200" y="390" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle">AC ⊥ BD</text>
+  </svg>
+ghiceste:
+  intrebare: "Patru bețe de aceeași lungime sunt prinse la capete ca să formeze un patrulater. Ce figură obții, oricum l-ai înclina?"
+  variante: "a) Mereu un pătrat · b) Mereu un romb · c) Uneori un trapez"
+  raspuns: |
+    **b) Mereu un romb.** Un patrulater convex cu **toate laturile egale** este romb. Pătratul e doar un caz particular, când unghiurile devin drepte. În laborator vezi ce se întâmplă cu diagonalele când îl înclini.
+toc_extra:
+- [probleme, romania, În România]
+sectiuni:
+- id: definitie
+  titlu: "Ce este rombul"
+  toc: Definiția
+  md: |
+    :::box Definiția
+    **Rombul** este **paralelogramul care are două laturi consecutive congruente**.
+    :::
+
+    Fiind paralelogram, rombul are toate proprietățile paralelogramului: laturile opuse paralele și congruente, unghiurile opuse congruente, unghiurile alăturate suplementare, diagonalele se înjumătățesc. În plus, are trei proprietăți caracteristice, pe care le vezi mai jos.
+
+    Cuvântul vine din grecescul *rhombos*, care însemna și „romb”, și „titirez” (sfârlează): o jucărie care se învârtea.
+
+    [[mini]]
+- id: laturi
+  titlu: "Toate laturile sunt egale"
+  toc: Laturile
+  md: |
+    :::box Teorema 1
+    **Toate laturile rombului sunt congruente**: AB ≡ BC ≡ CD ≡ DA.
+    :::
+
+    **De ce?** Din definiție, AB ≡ BC. Fiind paralelogram, AB ≡ CD și BC ≡ DA. Deci toate patru sunt egale. Perimetrul rombului cu latura l este **P = 4 · l**.
+
+    **Reciproca:** un patrulater convex cu **toate laturile congruente** este romb (laturile opuse congruente îl fac paralelogram, iar două laturi consecutive egale îl fac romb).
+
+    [[mini]]
+- id: diagonale
+  titlu: "Diagonalele: perpendiculare și bisectoare"
+  toc: Diagonalele
+  md: |
+    :::cards
+    **Teorema 2** diagonalele rombului sunt **perpendiculare**: AC ⊥ BD.
+    **Teorema 3** diagonalele rombului sunt **bisectoarele unghiurilor** lui: ∢BAC ≡ ∢DAC, ∢ABD ≡ ∢CBD etc.
+    :::
+
+    **De ce perpendiculare?** AB ≡ AD, deci △ABD este isoscel cu baza BD. O este mijlocul lui BD, deci AO este **mediană** în triunghiul isoscel, deci este și **înălțime**: AO ⊥ BD.
+
+    **De ce bisectoare?** △ABC ≡ △ADC (L.L.L.: AB ≡ AD, BC ≡ DC, AC comună), deci ∢BAC ≡ ∢DAC și ∢BCA ≡ ∢DCA.
+
+    **Reciprocele** (atenție: pornesc de la un **paralelogram**):
+
+    - un paralelogram cu **diagonalele perpendiculare** este romb;
+    - un paralelogram în care **o diagonală este bisectoarea unui unghi** este romb.
+
+    Diagonalele împart rombul în **patru triunghiuri dreptunghice congruente** (AOB, BOC, COD, DOA). În multe probleme, de aici pornești.
+
+    [[lab articulat]]
+
+    [[mini]]
+- id: simetrie
+  titlu: "Simetrie și construcție"
+  toc: Simetria
+  md: |
+    :::cards
+    **Două axe de simetrie** chiar **diagonalele** rombului (dreptele AC și BD).
+    **Centrul de simetrie** punctul O, intersecția diagonalelor.
+    **Comparație** la dreptunghi axele sunt mediatoarele laturilor; la romb sunt diagonalele.
+    :::
+
+    **Cum desenezi un romb:**
+
+    :::chain
+    - Desenezi **două segmente diferite ca lungime, care au același mijloc și sunt perpendiculare**. Capetele lor sunt vârfurile rombului.
+    - Pornești de la un **triunghi isoscel** (nedreptunghic) și construiești simetricul vârfului opus bazei față de bază.
+    :::
+
+    :::box Exemplu rezolvat: pavele în formă de romb
+    O curte este pavată cu pavele identice în formă de romb, așezate câte trei în jurul unui punct P, fără goluri. Cât măsoară unghiul fiecărui romb din P?
+
+    **Rezolvare.** Cele trei unghiuri congruente din jurul lui P acoperă un unghi complet: 3 · x = 360°, deci **x = 120°**. Celălalt unghi al fiecărui romb are 180° − 120° = 60°.
+    :::
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::box Exemplu rezolvat: unghiurile rombului
+    În rombul ABCD, AC ∩ BD = {O} și ∢BAC = 35°. Află ∢BAD, ∢ADC, ∢DBC și ∢DOC.
+
+    **Rezolvare.** AC este bisectoare: ∢BAD = 2 · 35° = **70°**. ∢ADC = 180° − 70° = **110°** (alăturate). BD este bisectoarea unghiului B, iar ∢ABC = 110°, deci ∢DBC = **55°**. Diagonalele sunt perpendiculare: ∢DOC = **90°**.
+    :::
+
+    :::box Exemplu rezolvat: rombul cu un unghi de 120°
+    Rombul ABCD are latura de 9 cm și ∢ABC = 120°. Află diagonala BD.
+
+    **Rezolvare.** ∢BAD = 180° − 120° = 60°. În △ABD, AB = AD (laturi ale rombului) și unghiul dintre ele este 60°, deci △ABD este **echilateral**: **BD = 9 cm**.
+    :::
+
+    :::box Exemplu rezolvat: demonstrează că e romb
+    În △ABC, bisectoarea unghiului A taie BC în D. Prin D se duc DE ∥ AC (E ∈ AB) și DF ∥ AB (F ∈ AC). Arată că AEDF este romb.
+
+    **Rezolvare.** DE ∥ AF și DF ∥ AE, deci AEDF este **paralelogram**. Diagonala AD a acestui paralelogram este bisectoarea unghiului EAF (ipoteză). Un paralelogram în care o diagonală este bisectoare este **romb**.
+    :::
+
+    :::ro Coloana Infinită, o stivă de „romburi”
+    **Coloana Infinită** a lui Constantin Brâncuși, de la Târgu Jiu, terminată în 1938, are 29,3 m înălțime și este formată din **15 module romboidale** suprapuse, plus câte o jumătate de modul jos și sus. Privit din față, fiecare modul are conturul unui romb alungit. Modulele sunt corpuri în spațiu, nu figuri plane, dar „rombul” se vede de departe.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Romb** = paralelogram cu două laturi consecutive congruente. Are toate proprietățile paralelogramului."
+- "**Toate laturile sunt egale**: P = 4 · l. Un patrulater convex cu toate laturile egale este romb."
+- "**Diagonalele sunt perpendiculare**; un paralelogram cu diagonalele perpendiculare este romb."
+- "**Diagonalele sunt bisectoarele unghiurilor**; un paralelogram cu o diagonală bisectoare este romb."
+- "**Axele de simetrie** sunt diagonalele; **centrul de simetrie** este O."
+- "Truc de problemă: diagonalele împart rombul în 4 triunghiuri dreptunghice congruente; un unghi de 60° face din triunghiul ABD unul echilateral."
+greseli:
+- ["Diagonalele rombului sunt egale.", "Sunt **perpendiculare** și se înjumătățesc; egale sunt doar la pătrat."]
+- ["Un patrulater cu diagonalele perpendiculare este romb.", "Trebuie să fie **paralelogram** cu diagonalele perpendiculare (un „zmeu” are diagonalele perpendiculare, dar nu e romb)."]
+- ["Axele de simetrie ale rombului sunt mediatoarele laturilor.", "La romb, axele sunt **diagonalele**."]
+- ["Pătratul nu este romb.", "Pătratul **este** un romb (cu un unghi drept)."]
+glosar:
+- [romb, "paralelogram cu două laturi consecutive congruente"]
+- [bisectoare, "semidreaptă care împarte un unghi în două unghiuri congruente"]
+- [diagonale perpendiculare, "diagonale care formează între ele un unghi de 90°"]
+- [modul romboidal, "element care, privit din față, are formă de romb"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 4, Lecția 5 „Rombul. Proprietăți”."
+- "[rhombus](https://en.wiktionary.org/wiki/rhombus) (Wiktionary): grecescul *rhómbos* = „romb, titirez”."
+- "[Sculptural Ensemble of Constantin Brâncuși at Târgu Jiu](https://en.wikipedia.org/wiki/Sculptural_Ensemble_of_Constantin_Br%C3%A2ncu%C8%99i_at_T%C3%A2rgu_Jiu) (Wikipedia): 15 module romboidale plus două jumătăți, 29,3 m, terminată la 27 octombrie 1938."
+linkuri_subsol:
+- [dreptunghiul.html, "Lecția anterioară: Dreptunghiul"]
+- [patratul.html, "Lecția următoare: Pătratul"]
+intrebari:
+- {id: "m4e-m1", at: definitie, sec: definitie, t: tf, q: "Un paralelogram cu două laturi consecutive congruente este romb.", a: true, e: "Aceasta este definiția rombului."}
+- {id: "m4e-m2", at: laturi, sec: laturi, t: num, q: "Un romb are latura de 16 cm. Câți centimetri are perimetrul?", a: 64, e: "P = 4 · 16 = 64 cm."}
+- {id: "m4e-m3", at: diagonale, sec: diagonale, t: num, q: "În rombul ABCD, AC ∩ BD = {O}. Câte grade are ∢AOD?", a: 90, e: "Diagonalele rombului sunt perpendiculare."}
+- {id: "m4e-m4", at: diagonale, sec: diagonale, t: num, q: "În rombul ABCD, ∢BAC = 40°. Câte grade are ∢BAD?", a: 80, e: "AC este bisectoarea unghiului A: ∢BAD = 2 · 40° = 80°."}
+- {id: "m4e-m5", at: simetrie, sec: simetrie, t: mcq, q: "Axele de simetrie ale unui romb (care nu e pătrat) sunt:", o: ["mediatoarele laturilor", "diagonalele", "laturile", "nu are axe"], a: 1, e: "Rombul are două axe de simetrie: dreptele care conțin diagonalele."}
+- {id: "m4e-m6", at: probleme, sec: probleme, t: num, q: "Rombul ABCD are latura de 12 cm și ∢ABC = 120°. Câți centimetri are BD?", a: 12, e: "∢BAD = 60°, deci △ABD e echilateral: BD = 12 cm."}
+- {id: "m4e-1", at: final, sec: diagonale, t: num, q: "În rombul ABCD, ∢BDC = 50°. Câte grade are ∢ADB?", a: 50, e: "BD este bisectoarea unghiului D: ∢ADB = ∢BDC = 50°."}
+- {id: "m4e-2", at: final, sec: diagonale, t: num, q: "În rombul ABCD, ∢BDC = 50°. Câte grade are ∢BAC?", a: 40, e: "În △DOC, ∢DOC = 90°, deci ∢DCO = 40°; ∢BAC = ∢DCA = 40° (alterne interne)."}
+- {id: "m4e-3", at: final, sec: diagonale, t: tf, q: "Un paralelogram cu diagonalele perpendiculare este romb.", a: true, e: "Aceasta este reciproca teoremei 2."}
+- {id: "m4e-4", at: final, sec: diagonale, t: tf, q: "În orice romb, triunghiul AOD este echilateral.", a: false, e: "△AOD este dreptunghic în O (diagonale perpendiculare), deci nu poate fi echilateral."}
+- {id: "m4e-5", at: final, sec: probleme, t: num, q: "În rombul ABCD, distanța de la O (AC ∩ BD) la dreapta AB este 7 cm. Câți centimetri are distanța de la D la dreapta AB?", a: 14, e: "O este mijlocul lui BD, deci distanța de la D la AB este dublul distanței de la O: 14 cm."}
+- {id: "m4e-6", at: final, sec: probleme, t: mcq, q: "În △ABC, AD este bisectoare, DE ∥ AC (E ∈ AB) și DF ∥ AB (F ∈ AC). AEDF este:", o: ["dreptunghi", "romb", "trapez isoscel", "pătrat"], a: 1, e: "Este paralelogram (laturi opuse paralele) cu diagonala AD bisectoare, deci romb."}
+- {id: "m4e-7", at: final, sec: simetrie, t: num, q: "Trei romburi identice sunt așezate în jurul unui punct, fără goluri. Câte grade are unghiul fiecărui romb din acel punct?", a: 120, e: "3 · x = 360°, deci x = 120°."}
+- {id: "m4e-8", at: final, sec: diagonale, t: match, q: "Potrivește diagonalele cu paralelogramul care le are.", pairs: [["diagonale congruente, neperpendiculare", "dreptunghi"], ["diagonale perpendiculare, necongruente", "romb"], ["diagonale congruente și perpendiculare", "pătrat"], ["diagonale care doar se înjumătățesc", "paralelogram oarecare"]], e: "Orice paralelogram are diagonalele cu același mijloc; dreptunghiul le are și egale, rombul și perpendiculare, pătratul și egale, și perpendiculare."}

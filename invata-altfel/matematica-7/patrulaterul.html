@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recapitulare: Patrulaterul</title>
+<meta name="description" content="Recapitulare pentru unitatea Patrulaterul, matematică clasa a VII-a: tabelul proprietăților paralelogramului, dreptunghiului, rombului, pătratului și trapezului, formulele de perimetru și arie, cum arată testul, probleme rezolvate pas cu pas, legătura spre testele recapitulative.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="patrulaterul">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#notiuni">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 4 · Recapitulare</p>
+<h1>Ești gata de testul despre patrulatere?</h1>
+<p>Toată unitatea pe o singură pagină: patrulaterul convex, paralelogramul și „familia” lui (dreptunghi, romb, pătrat), linia mijlocie, centrul de greutate, trapezul, perimetrele și ariile. La final găsești <strong>10 teste cu notă</strong>, ca la școală.</p>
+<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Familia patrulaterelor: paralelogram, dreptunghi, romb, pătrat și trapez desenate unul lângă altul">
+<g fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="5" stroke-linejoin="round">
+<path d="M40 150 L150 150 L180 70 L70 70Z"/>
+<rect x="220" y="70" width="140" height="80"/>
+<path d="M40 260 L100 205 L160 260 L100 315Z"/>
+<rect x="190" y="200" width="70" height="70"/>
+<path d="M285 270 L375 270 L350 200 L310 200Z"/>
+</g>
+<text x="200" y="370" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle">Patrulaterul</text>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#notiuni">Noțiuni</a><a href="#formule">Formule</a><a href="#testul">Testul</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Care dintre aceste afirmații este FALSĂ?</p>
+<details><summary>a) Orice pătrat este romb · b) Diagonalele oricărui paralelogram sunt congruente · c) Linia mijlocie a trapezului este media bazelor. Vezi răspunsul</summary>
+<p><strong>b)</strong> Diagonalele unui paralelogram <strong>se înjumătățesc</strong>, dar sunt congruente doar la dreptunghi (și pătrat). Celelalte două sunt adevărate. Dacă ai ezitat, completează tabelul din laboratorul de mai jos.</p>
+</details>
+
+<h2 id="notiuni">Tot ce trebuie să știi, într-un tabel</h2>
+<table>
+<thead>
+<tr>
+<th>Figura</th>
+<th>Definiția</th>
+<th>Proprietăți caracteristice</th>
+<th>Lecția</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Patrulater convex</strong></td>
+<td>dreapta prin oricare două vârfuri alăturate nu separă celelalte două</td>
+<td>∢A + ∢B + ∢C + ∢D = 360°</td>
+<td><a href="patrulaterul-convex.html">L1</a></td>
+</tr>
+<tr>
+<td><strong>Paralelogram</strong></td>
+<td>laturile opuse paralele</td>
+<td>laturi opuse egale; unghiuri opuse egale, alăturate suplementare; diagonalele se înjumătățesc</td>
+<td><a href="paralelogramul.html">L2</a></td>
+</tr>
+<tr>
+<td><strong>Linia mijlocie în △</strong></td>
+<td>unește mijloacele a două laturi</td>
+<td>paralelă cu a treia latură și jumătate din ea</td>
+<td><a href="linia-mijlocie.html">L3</a></td>
+</tr>
+<tr>
+<td><strong>Centrul de greutate G</strong></td>
+<td>intersecția medianelor</td>
+<td>AG = 2/3 · AD, GD = 1/3 · AD</td>
+<td><a href="linia-mijlocie.html">L3</a></td>
+</tr>
+<tr>
+<td><strong>Dreptunghi</strong></td>
+<td>paralelogram cu un unghi drept</td>
+<td>toate unghiurile drepte; diagonalele egale</td>
+<td><a href="dreptunghiul.html">L4</a></td>
+</tr>
+<tr>
+<td><strong>Romb</strong></td>
+<td>paralelogram cu două laturi consecutive egale</td>
+<td>toate laturile egale; diagonalele perpendiculare și bisectoare</td>
+<td><a href="rombul.html">L5</a></td>
+</tr>
+<tr>
+<td><strong>Pătrat</strong></td>
+<td>dreptunghi cu două laturi consecutive egale</td>
+<td>e și dreptunghi, și romb; 4 axe de simetrie</td>
+<td><a href="patratul.html">L6</a></td>
+</tr>
+<tr>
+<td><strong>Trapez</strong></td>
+<td>două laturi paralele, două neparalele</td>
+<td>isoscel: unghiurile de la bază egale, diagonalele egale; linia mijlocie = (B + b) : 2</td>
+<td><a href="trapezul.html">L7</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Cum demonstrezi</strong> că un patrulater convex e…</p>
+<div class="cards"><div><b>paralelogram</b>laturi opuse paralele; sau laturi opuse egale; sau o pereche paralelă și egală; sau unghiuri opuse egale; sau diagonale cu același mijloc.</div><div><b>dreptunghi</b>paralelogram cu un unghi drept; sau trei unghiuri drepte; sau paralelogram cu diagonale egale.</div><div><b>romb</b>paralelogram cu două laturi consecutive egale; sau toate laturile egale; sau paralelogram cu diagonale perpendiculare; sau paralelogram cu o diagonală bisectoare.</div><div><b>pătrat</b>dreptunghi cu laturi consecutive egale; sau romb cu un unghi drept; sau dreptunghi cu diagonale perpendiculare; sau romb cu diagonale egale.</div><div><b>trapez isoscel</b>trapez cu laturile neparalele egale; sau cu unghiurile de la o bază egale; sau cu diagonalele egale.</div></div>
+
+<div class="mini" data-at="notiuni"></div>
+
+
+<h2 id="formule">Formulele de perimetru și arie</h2>
+<table>
+<thead>
+<tr>
+<th>Figura</th>
+<th>Perimetrul</th>
+<th>Aria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>triunghi</td>
+<td>a + b + c</td>
+<td>b · h : 2 (dreptunghic: c₁ · c₂ : 2)</td>
+</tr>
+<tr>
+<td>dreptunghi</td>
+<td>2 · (L + l)</td>
+<td>L · l</td>
+</tr>
+<tr>
+<td>pătrat</td>
+<td>4 · l</td>
+<td>l² = d² : 2</td>
+</tr>
+<tr>
+<td>paralelogram</td>
+<td>2 · (a + b)</td>
+<td>b · h</td>
+</tr>
+<tr>
+<td>romb</td>
+<td>4 · l</td>
+<td>l · h = d₁ · d₂ : 2</td>
+</tr>
+<tr>
+<td>trapez</td>
+<td>B + b + cele două laturi neparalele</td>
+<td>(B + b) · h : 2 = linia mijlocie · h</td>
+</tr>
+</tbody>
+</table>
+<p>Unghiurile de care ai nevoie des: în dreptunghic cu un unghi de <strong>30°</strong>, cateta opusă e <strong>jumătate din ipotenuză</strong>; cu un unghi de <strong>45°</strong>, triunghiul e <strong>isoscel</strong>; cu <strong>60°</strong> și două laturi egale, triunghiul e <strong>echilateral</strong>.</p>
+<div class="lab" id="lab-tabel">
+<h3>Laborator: tabelul proprietăților</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Completează tabelul</button><button data-m="sol" aria-pressed="false">Vezi soluția</button></div>
+<p style="font-size:15px;margin:.2em 0 .6em">Atinge căsuțele figurilor care au proprietatea de pe rând, apoi apasă „Verifică”. <b>Par.</b> = paralelogram oarecare, <b>Dr.</b> = dreptunghi, <b>Romb</b>, <b>Pătr.</b> = pătrat, <b>Tr. is.</b> = trapez isoscel.</p>
+<div style="overflow-x:auto"><table class="pt" style="border-collapse:collapse;width:100%;font-size:14px"></table></div>
+<div class="tabs" style="margin-top:10px"><button data-v>Verifică</button><button data-r>Golește</button></div>
+<div class="out" aria-live="polite"></div>
+</div>
+<style>#lab-tabel .pt th,#lab-tabel .pt td{border:1px solid var(--line);padding:4px;text-align:center}#lab-tabel .pt td:first-child{text-align:left;min-width:9em}#lab-tabel .pt td button{min-height:40px;min-width:40px;padding:0;font-size:20px;font-weight:700}#lab-tabel .pt td button.ok{border-color:var(--good);border-width:3px}#lab-tabel .pt td button.ko{border-color:var(--bad);border-width:3px}</style>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const dist = (P, Q) => Math.hypot(P[0] - Q[0], P[1] - Q[1]);
+const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
+const angAt = (P, Q, R) => { let a = Math.abs(Math.atan2(P[1] - Q[1], P[0] - Q[0]) - Math.atan2(R[1] - Q[1], R[0] - Q[0])) * 180 / Math.PI; return a > 180 ? 360 - a : a; };
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+function dragger(svg, pts, cb, lim) {
+  let act = -1;
+  const pos = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; };
+  svg.addEventListener('pointerdown', e => { const q = pos(e); let best = -1, bd = 36; pts.forEach((p, i) => { const d = dist(p, q); if (d < bd && (!lim || lim(i, q) !== null)) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; let q = pos(e); q = [Math.max(12, Math.min(388, q[0])), Math.max(12, Math.min(+svg.viewBox.baseVal.height - 12, q[1]))]; if (lim) q = lim(act, q); if (q) { pts[act] = q; cb(); } });
+  const up = () => { if (act >= 0) { act = -1; cb(true); } };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const lab = document.getElementById('lab-tabel'), tb = lab.querySelector('.pt'), out = lab.querySelector('.out');
+const F = ['Par.', 'Dr.', 'Romb', 'Pătr.', 'Tr. is.'];
+const ROWS = [
+  ['laturile opuse paralele', '11110'], ['laturile opuse congruente', '11110'], ['toate laturile congruente', '00110'], ['toate unghiurile drepte', '01010'],
+  ['unghiurile opuse congruente', '11110'], ['diagonalele se înjumătățesc', '11110'], ['diagonalele sunt congruente', '01011'], ['diagonalele sunt perpendiculare', '00110'],
+  ['diagonalele sunt bisectoarele unghiurilor', '00110'], ['are cel puțin o axă de simetrie', '01111'], ['are centru de simetrie', '11110']
+];
+let st = ROWS.map(() => [0, 0, 0, 0, 0]), mode = 'ex';
+function render() {
+  tb.innerHTML = '<tr><th></th>' + F.map(f => `<th>${f}</th>`).join('') + '</tr>' + ROWS.map((r, i) => `<tr><td>${r[0]}</td>` + F.map((f, j) => { const v = mode === 'sol' ? +r[1][j] : st[i][j]; return `<td><button data-i="${i}" data-j="${j}" aria-label="${r[0]}: ${f}" aria-pressed="${!!v}" ${mode === 'sol' ? 'disabled' : ''}>${v ? '✓' : ''}</button></td>`; }).join('') + '</tr>').join('');
+  tb.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { const i = +b.dataset.i, j = +b.dataset.j; st[i][j] ^= 1; b.textContent = st[i][j] ? '✓' : ''; b.setAttribute('aria-pressed', !!st[i][j]); b.classList.remove('ok', 'ko'); });
+}
+lab.querySelector('[data-v]').onclick = () => {
+  if (mode === 'sol') return;
+  let bad = 0;
+  tb.querySelectorAll('[data-i]').forEach(b => { const i = +b.dataset.i, j = +b.dataset.j, ok = st[i][j] === +ROWS[i][1][j]; b.classList.toggle('ok', ok); b.classList.toggle('ko', !ok); if (!ok) bad++; });
+  out.innerHTML = bad ? NO(`${bad} căsuțe greșite (cu chenar roșu).`) + ' Amintește-ți: pătratul le are pe ale dreptunghiului <b>și</b> pe ale rombului; trapezul isoscel nu e paralelogram, dar are diagonalele egale și o axă de simetrie.' : OK('Tabel perfect! Ai toată unitatea în cap.');
+};
+lab.querySelector('[data-r]').onclick = () => { st = ROWS.map(() => [0, 0, 0, 0, 0]); out.innerHTML = ''; render(); };
+modes(lab, m => { mode = m; out.innerHTML = m === 'sol' ? 'Pătratul are toate proprietățile din tabel. Trapezul isoscel are doar două dintre ele: diagonalele congruente și axa de simetrie.' : ''; render(); });
+render();
+}
+</script>
+
+
+<div class="mini" data-at="formule"></div>
+
+
+<h2 id="testul">Cum arată testul</h2>
+<p>Evaluarea unității din manual are întrebări <strong>cu variante</strong> (alegi răspunsul corect), <strong>adevărat/fals</strong>, <strong>asocieri</strong> (formula cu figura), <strong>completări</strong> cu numere și <strong>probleme</strong> cu rezolvare completă. Testele de pe site au aceeași structură: I. alegere (4 × 0,75 p), II. adevărat/fals (3 × 0,5 p), III. completare (1,5 p), IV. asociere (1,5 p), V. aplicație (1,5 p) și 1 punct din oficiu.</p>
+<div class="box"><h3>Exemplu rezolvat: arie dintr-un pătrat</h3><p>Pătratul ABCD are AB = 10 cm, iar M și P sunt mijloacele laturilor DC și BC. a) Află aria triunghiului ADM. b) Află aria patrulaterului AMPB.</p>
+<p><strong>Rezolvare.</strong></p>
+<ul>
+<li>a) △ADM e dreptunghic în D, cu catetele AD = 10 cm și DM = 5 cm: A(ADM) = 10 · 5 : 2 = <strong>25 cm²</strong>.</li>
+<li>b) A(AMPB) = A(ABCD) − A(ADM) − A(MCP). △MCP e dreptunghic în C, cu catetele de 5 cm: A(MCP) = 5 · 5 : 2 = 12,5 cm². Deci A(AMPB) = 100 − 25 − 12,5 = <strong>62,5 cm²</strong>.</li>
+</ul></div>
+
+<div class="box"><h3>Exemplu rezolvat: trapez cu un paralelogram ascuns</h3><p>În trapezul ABCD, AB ∥ CD, AB = 6 cm, DC = 14 cm, ∢C = 30° și AD ⊥ BC. E este pe latura CD, cu CE = 6 cm. a) Arată că ABCE este paralelogram. b) Află AD.</p>
+<p><strong>Rezolvare.</strong></p>
+<ul>
+<li>a) AB ∥ CE (sunt pe bazele trapezului) și AB = CE = 6 cm: o pereche de laturi opuse paralele și egale, deci <strong>ABCE este paralelogram</strong>.</li>
+<li>b) Atunci AE ∥ BC, iar AD ⊥ BC, deci AD ⊥ AE: △DAE este dreptunghic în A. DE = 14 − 6 = 8 cm, iar ∢AED = ∢BCD = 30° (unghiuri corespondente). Cateta opusă unghiului de 30° e jumătate din ipotenuză: <strong>AD = 8 : 2 = 4 cm</strong>.</li>
+</ul></div>
+
+<div class="box"><h3>Sfaturi pentru test</h3><ul>
+<li>Fă <strong>întotdeauna desenul</strong> și scrie pe el datele (unghiuri, lungimi, semnele ∥ și ⊥).</li>
+<li>Când ți se cere „Arătați că… este paralelogram/romb/…”, scrie explicit <strong>ce condiție</strong> folosești, ca în tabelul de mai sus.</li>
+<li>La arii, întreabă-te: <strong>care e baza și care e înălțimea corespunzătoare?</strong> Dacă nu știi înălțimea, caut-o cu un unghi de 30° sau 45°.</li>
+<li>Verifică rezultatul: suma unghiurilor 360°, înălțimea mai mică decât latura oblică.</li>
+</ul></div>
+<p>Gata? Dă un <a href="teste-u4.html">test recapitulativ cu notă</a>: 10 teste diferite, a câte 10 întrebări.</p>
+<div class="mini" data-at="testul"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li>Suma unghiurilor patrulaterului convex: <strong>360°</strong>.</li>
+<li><strong>Paralelogram</strong>: laturi opuse paralele și egale, unghiuri opuse egale, alăturate suplementare, diagonale care se înjumătățesc.</li>
+<li><strong>Dreptunghi</strong> (+ unghiuri drepte, diagonale egale), <strong>romb</strong> (+ laturi egale, diagonale perpendiculare și bisectoare), <strong>pătrat</strong> (toate).</li>
+<li><strong>Linia mijlocie</strong>: în triunghi = latura paralelă : 2; în trapez = (B + b) : 2. <strong>G</strong> pe mediană la 2/3 de vârf.</li>
+<li><strong>Trapez isoscel</strong>: unghiurile de la bază egale, diagonalele egale, o axă de simetrie.</li>
+<li><strong>Arii</strong>: triunghi b · h : 2, paralelogram b · h, romb d₁ · d₂ : 2, trapez (B + b) · h : 2.</li>
+</ol>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Diagonalele oricărui paralelogram sunt egale.”</s> <strong>Doar la dreptunghi și pătrat; în general doar se înjumătățesc.</strong></li>
+<li><s>„Un patrulater cu diagonalele perpendiculare este romb.”</s> <strong>Trebuie să fie <strong>paralelogram</strong> cu diagonalele perpendiculare.</strong></li>
+<li><s>„G este mijlocul medianei.”</s> <strong>G este la <strong>2/3</strong> de vârf.</strong></li>
+<li><s>„Aria rombului = d₁ · d₂.”</s> <strong>A = d₁ · d₂ <strong>: 2</strong>.</strong></li>
+<li><s>„Paralelogramul este un trapez (la test).”</s> <strong>După manual, trapezul are <strong>exact</strong> două laturi paralele.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u4.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 4).</p>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 4 „Patrulaterul”, lecțiile 1–8 și „Recapitulare și evaluare”.</li>
+<li>Sursele verificate pentru fiecare lecție sunt trecute în paginile lecțiilor.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>patrulater convex</dt><dd>dreapta prin două vârfuri alăturate nu separă celelalte două</dd>
+<dt>paralelogram</dt><dd>patrulater cu laturile opuse paralele</dd>
+<dt>linie mijlocie</dt><dd>segment care unește mijloacele a două laturi (triunghi) sau ale laturilor neparalele (trapez)</dd>
+<dt>centru de greutate</dt><dd>intersecția medianelor unui triunghi</dd>
+<dt>figuri echivalente</dt><dd>figuri cu aceeași arie</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="perimetre-arii.html">Lecția anterioară: Perimetre și arii</a> · <a href="teste-u4.html">Testele recapitulative ale unității</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+</body>
+</html>

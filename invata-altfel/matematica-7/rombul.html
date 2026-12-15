@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rombul. Proprietăți</title>
+<meta name="description" content="Rombul pentru clasa a VII-a: definiție (paralelogram cu două laturi consecutive congruente), toate laturile congruente, diagonalele perpendiculare, diagonalele bisectoare ale unghiurilor, reciprocele, axele și centrul de simetrie, construcția, probleme rezolvate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="rombul">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#definitie">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 4 · Lecția 5 din 8</p>
+<h1>Ce au în comun Coloana Infinită, zmeul și un covor oltenesc?</h1>
+<p>Afli ce este <strong>rombul</strong>, de ce are <strong>toate laturile egale</strong>, <strong>diagonalele perpendiculare</strong> și <strong>diagonale care sunt bisectoare</strong>, și cum demonstrezi că un patrulater este romb.</p>
+<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Un romb cu diagonalele perpendiculare și un unghi drept marcat în centru">
+<path d="M40 190 L200 320 L360 190 L200 60Z" fill="rgba(255,255,255,.15)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+<path d="M40 190 H360 M200 60 V320" stroke="#ffd166" stroke-width="4" stroke-dasharray="10 8"/>
+<path d="M216 190 V174 H200" fill="none" stroke="#fff" stroke-width="3"/>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24"><text x="10" y="198">A</text><text x="192" y="350">B</text><text x="368" y="198">C</text><text x="192" y="48">D</text></g>
+<text x="200" y="390" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle">AC ⊥ BD</text>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#definitie">Definiția</a><a href="#laturi">Laturile</a><a href="#diagonale">Diagonalele</a><a href="#simetrie">Simetria</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Patru bețe de aceeași lungime sunt prinse la capete ca să formeze un patrulater. Ce figură obții, oricum l-ai înclina?</p>
+<details><summary>a) Mereu un pătrat · b) Mereu un romb · c) Uneori un trapez. Vezi răspunsul</summary>
+<p><strong>b) Mereu un romb.</strong> Un patrulater convex cu <strong>toate laturile egale</strong> este romb. Pătratul e doar un caz particular, când unghiurile devin drepte. În laborator vezi ce se întâmplă cu diagonalele când îl înclini.</p>
+</details>
+
+<h2 id="definitie">Ce este rombul</h2>
+<div class="box"><h3>Definiția</h3><p><strong>Rombul</strong> este <strong>paralelogramul care are două laturi consecutive congruente</strong>.</p></div>
+<p>Fiind paralelogram, rombul are toate proprietățile paralelogramului: laturile opuse paralele și congruente, unghiurile opuse congruente, unghiurile alăturate suplementare, diagonalele se înjumătățesc. În plus, are trei proprietăți caracteristice, pe care le vezi mai jos.</p>
+<p>Cuvântul vine din grecescul <em>rhombos</em>, care însemna și „romb”, și „titirez” (sfârlează): o jucărie care se învârtea.</p>
+<div class="mini" data-at="definitie"></div>
+
+
+<h2 id="laturi">Toate laturile sunt egale</h2>
+<div class="box"><h3>Teorema 1</h3><p><strong>Toate laturile rombului sunt congruente</strong>: AB ≡ BC ≡ CD ≡ DA.</p></div>
+<p><strong>De ce?</strong> Din definiție, AB ≡ BC. Fiind paralelogram, AB ≡ CD și BC ≡ DA. Deci toate patru sunt egale. Perimetrul rombului cu latura l este <strong>P = 4 · l</strong>.</p>
+<p><strong>Reciproca:</strong> un patrulater convex cu <strong>toate laturile congruente</strong> este romb (laturile opuse congruente îl fac paralelogram, iar două laturi consecutive egale îl fac romb).</p>
+<div class="mini" data-at="laturi"></div>
+
+
+<h2 id="diagonale">Diagonalele: perpendiculare și bisectoare</h2>
+<div class="cards"><div><b>Teorema 2</b>diagonalele rombului sunt <strong>perpendiculare</strong>: AC ⊥ BD.</div><div><b>Teorema 3</b>diagonalele rombului sunt <strong>bisectoarele unghiurilor</strong> lui: ∢BAC ≡ ∢DAC, ∢ABD ≡ ∢CBD etc.</div></div>
+<p><strong>De ce perpendiculare?</strong> AB ≡ AD, deci △ABD este isoscel cu baza BD. O este mijlocul lui BD, deci AO este <strong>mediană</strong> în triunghiul isoscel, deci este și <strong>înălțime</strong>: AO ⊥ BD.</p>
+<p><strong>De ce bisectoare?</strong> △ABC ≡ △ADC (L.L.L.: AB ≡ AD, BC ≡ DC, AC comună), deci ∢BAC ≡ ∢DAC și ∢BCA ≡ ∢DCA.</p>
+<p><strong>Reciprocele</strong> (atenție: pornesc de la un <strong>paralelogram</strong>):</p>
+<ul>
+<li>un paralelogram cu <strong>diagonalele perpendiculare</strong> este romb;</li>
+<li>un paralelogram în care <strong>o diagonală este bisectoarea unui unghi</strong> este romb.</li>
+</ul>
+<p>Diagonalele împart rombul în <strong>patru triunghiuri dreptunghice congruente</strong> (AOB, BOC, COD, DOA). În multe probleme, de aici pornești.</p>
+<div class="lab" id="lab-romb">
+<h3>Laborator: rombul articulat</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: calculează</button></div>
+<svg viewBox="0 0 400 270" role="img" aria-label="Un romb ABCD cu diagonalele perpendiculare; unghiul A se poate schimba" style="max-width:560px;margin:0 auto"></svg>
+<div class="ctrl"><div class="tabs" style="margin-top:8px"><button data-d="-10" aria-label="micșorează mult unghiul A">∢A −10°</button><button data-d="-2" aria-label="micșorează unghiul A">∢A −2°</button><button data-d="2" aria-label="mărește unghiul A">∢A +2°</button><button data-d="10" aria-label="mărește mult unghiul A">∢A +10°</button></div></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Rombul are latura de 5 cm. Lungimile diagonalelor sunt rotunjite la zecimi.</p>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const dist = (P, Q) => Math.hypot(P[0] - Q[0], P[1] - Q[1]);
+const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
+const angAt = (P, Q, R) => { let a = Math.abs(Math.atan2(P[1] - Q[1], P[0] - Q[0]) - Math.atan2(R[1] - Q[1], R[0] - Q[0])) * 180 / Math.PI; return a > 180 ? 360 - a : a; };
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+function dragger(svg, pts, cb, lim) {
+  let act = -1;
+  const pos = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; };
+  svg.addEventListener('pointerdown', e => { const q = pos(e); let best = -1, bd = 36; pts.forEach((p, i) => { const d = dist(p, q); if (d < bd && (!lim || lim(i, q) !== null)) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; let q = pos(e); q = [Math.max(12, Math.min(388, q[0])), Math.max(12, Math.min(+svg.viewBox.baseVal.height - 12, q[1]))]; if (lim) q = lim(act, q); if (q) { pts[act] = q; cb(); } });
+  const up = () => { if (act >= 0) { act = -1; cb(true); } };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const lab = document.getElementById('lab-romb'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+let al = 60, mode = 'ex';
+function fig(a, L) {
+  L = L || {};
+  const s = 5, k = 34, h = a * Math.PI / 360, ao = s * Math.cos(h) * k, bo = s * Math.sin(h) * k, O = [200, 135];
+  const A = [O[0] - ao, O[1]], C = [O[0] + ao, O[1]], B = [O[0], O[1] + bo], D = [O[0], O[1] - bo];
+  let g = `<polygon points="${[A, B, C, D].map(p => p.join(',')).join(' ')}" fill="rgba(15,110,120,.15)" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>`;
+  g += `<g stroke="#d4a017" stroke-width="2.5" stroke-dasharray="7 5"><line x1="${A[0]}" y1="${A[1]}" x2="${C[0]}" y2="${C[1]}"/><line x1="${B[0]}" y1="${B[1]}" x2="${D[0]}" y2="${D[1]}"/></g>`;
+  if (L.right !== false) g += `<path d="M${O[0] + 12} ${O[1]} V${O[1] - 12} H${O[0]}" fill="none" stroke="#c1121f" stroke-width="2"/>`;
+  [[A, 'A', -16, 6], [B, 'B', 0, 24], [C, 'C', 16, 6], [D, 'D', 0, -10], [O, 'O', -12, 20]].forEach(([p, n, dx, dy]) => g += T(p[0] + dx, p[1] + dy, n, `font-size="${n === 'O' ? 15 : 18}" font-weight="700" text-anchor="middle" fill="${n === 'O' ? '#b8860b' : 'currentColor'}"`));
+  const lab2 = (p, dx, dy, t) => t ? T(p[0] + dx, p[1] + dy, t, 'font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"') : '';
+  g += lab2(A, 44, -6, L.a1 ?? (a / 2 + '°')) + lab2(A, 44, 16, L.a2 ?? (a / 2 + '°')) + lab2(D, -16, 44, L.d1 ?? ((180 - a) / 2 + '°')) + lab2(D, 18, 44, L.d2 ?? ((180 - a) / 2 + '°'));
+  return {g, ao, bo, k};
+}
+function draw() {
+  if (mode !== 'ex') return;
+  const F = fig(al); svg.innerHTML = F.g;
+  const d1 = 2 * F.ao / F.k, d2 = 2 * F.bo / F.k;
+  out.innerHTML = `Toate laturile: <b>5 cm</b> · ∢A = ∢C = <b>${al}°</b>, ∢B = ∢D = <b>${180 - al}°</b><br>Diagonalele sunt <b>perpendiculare</b> (pătrățelul roșu) și sunt <b>bisectoare</b>: ∢BAC = ∢DAC = ${al / 2}°, ∢ADB = ∢CDB = ${(180 - al) / 2}°.<br>AC = <b>${f1(d1)} cm</b>, BD = <b>${f1(d2)} cm</b>` + (al === 60 ? '<br>' + OK('Cu ∢A = 60°, triunghiul ABD e echilateral: BD = latura = 5 cm.') : al === 90 ? '<br>' + OK('Cu un unghi drept, rombul este <b>pătrat</b>: diagonalele au devenit și egale.') : al === 120 ? '<br>' + OK('Cu ∢A = 120°, triunghiul ABC e echilateral: AC = latura = 5 cm.') : '');
+}
+const R = n => Math.floor(Math.random() * n);
+function gen(i) {
+  const k = i % 5;
+  if (k === 0) { const h = 20 + 5 * R(9); const o = opts(2 * h + '°', [h + '°', 180 - 2 * h + '°', 90 - h + '°']); return {a: 2 * h, L: {a1: h + '°', a2: '', d1: '', d2: ''}, q: `În rombul ABCD, ∢BAC = ${h}°. Cât măsoară ∢BAD?`, ...o, e: `Diagonala AC este bisectoarea unghiului A: ∢BAD = 2 · ${h}° = ${2 * h}°.`}; }
+  if (k === 1) { const h = 20 + 5 * R(9); const o = opts(180 - 2 * h + '°', [2 * h + '°', 90 - h + '°', 180 - h + '°']); return {a: 2 * h, L: {a1: h + '°', a2: '', d1: '', d2: ''}, q: `În rombul ABCD, ∢BAC = ${h}°. Cât măsoară ∢ADC?`, ...o, e: `∢BAD = ${2 * h}°, iar ∢ADC este alăturat lui, deci ∢ADC = 180° − ${2 * h}° = ${180 - 2 * h}°.`}; }
+  if (k === 2) { const d = 30 + 5 * R(9); const o = opts(90 - d + '°', [d + '°', 2 * d + '°', 180 - d + '°']); return {a: 180 - 2 * d, L: {a1: '?', a2: '', d1: '', d2: d + '°'}, q: `În rombul ABCD, ∢BDC = ${d}°. Cât măsoară ∢BAC (sau ∢CAD)?`, ...o, e: `În △DOC, ∢DOC = 90° (diagonale perpendiculare), deci ∢DCO = 90° − ${d}° = ${90 - d}°; ∢BAC = ∢DCA = ${90 - d}° (alterne interne).`}; }
+  if (k === 3) { const s = 4 + R(9); const o = opts(s + ' cm', [2 * s + ' cm', s / 2 + ' cm', 3 * s + ' cm']); return {a: 60, L: {a1: '', a2: '', d1: '', d2: ''}, q: `Rombul ABCD are latura de ${s} cm și ∢ABC = 120°. Cât este diagonala BD?`, ...o, e: `∢BAD = 180° − 120° = 60°, iar AB = AD, deci △ABD este echilateral: BD = ${s} cm.`}; }
+  const d = 3 + R(7); const o = opts(2 * d + ' cm', [d + ' cm', 4 * d + ' cm', d + 2 + ' cm']); return {a: 70, L: {a1: '', a2: '', d1: '', d2: ''}, q: `În rombul ABCD, distanța de la O (intersecția diagonalelor) la dreapta AB este ${d} cm. Cât este distanța de la D la dreapta AB?`, ...o, e: `O este mijlocul lui BD. Perpendiculara din O pe AB este linie mijlocie în triunghiul format de perpendiculara din D, deci distanța de la D este dublă: 2 · ${d} = ${2 * d} cm.`};
+}
+lab.querySelectorAll('[data-d]').forEach(b => b.onclick = () => { al = Math.max(30, Math.min(150, al + +b.dataset.d)); draw(); });
+modes(lab, m => { mode = m; lab.querySelector('.ctrl').style.display = m === 'ex' ? '' : 'none'; if (m === 'ex') draw(); else quizRunner(out, gen, it => { svg.innerHTML = fig(it.a, it.L).g; }); });
+draw();
+}
+</script>
+
+
+<div class="mini" data-at="diagonale"></div>
+
+
+<h2 id="simetrie">Simetrie și construcție</h2>
+<div class="cards"><div><b>Două axe de simetrie</b>chiar <strong>diagonalele</strong> rombului (dreptele AC și BD).</div><div><b>Centrul de simetrie</b>punctul O, intersecția diagonalelor.</div><div><b>Comparație</b>la dreptunghi axele sunt mediatoarele laturilor; la romb sunt diagonalele.</div></div>
+<p><strong>Cum desenezi un romb:</strong></p>
+<ol class="chain"><li>Desenezi <strong>două segmente diferite ca lungime, care au același mijloc și sunt perpendiculare</strong>. Capetele lor sunt vârfurile rombului.</li><li>Pornești de la un <strong>triunghi isoscel</strong> (nedreptunghic) și construiești simetricul vârfului opus bazei față de bază.</li></ol>
+
+<div class="box"><h3>Exemplu rezolvat: pavele în formă de romb</h3><p>O curte este pavată cu pavele identice în formă de romb, așezate câte trei în jurul unui punct P, fără goluri. Cât măsoară unghiul fiecărui romb din P?</p>
+<p><strong>Rezolvare.</strong> Cele trei unghiuri congruente din jurul lui P acoperă un unghi complet: 3 · x = 360°, deci <strong>x = 120°</strong>. Celălalt unghi al fiecărui romb are 180° − 120° = 60°.</p></div>
+
+<div class="mini" data-at="simetrie"></div>
+
+
+<h2 id="probleme">Probleme ca la test</h2>
+<div class="box"><h3>Exemplu rezolvat: unghiurile rombului</h3><p>În rombul ABCD, AC ∩ BD = {O} și ∢BAC = 35°. Află ∢BAD, ∢ADC, ∢DBC și ∢DOC.</p>
+<p><strong>Rezolvare.</strong> AC este bisectoare: ∢BAD = 2 · 35° = <strong>70°</strong>. ∢ADC = 180° − 70° = <strong>110°</strong> (alăturate). BD este bisectoarea unghiului B, iar ∢ABC = 110°, deci ∢DBC = <strong>55°</strong>. Diagonalele sunt perpendiculare: ∢DOC = <strong>90°</strong>.</p></div>
+
+<div class="box"><h3>Exemplu rezolvat: rombul cu un unghi de 120°</h3><p>Rombul ABCD are latura de 9 cm și ∢ABC = 120°. Află diagonala BD.</p>
+<p><strong>Rezolvare.</strong> ∢BAD = 180° − 120° = 60°. În △ABD, AB = AD (laturi ale rombului) și unghiul dintre ele este 60°, deci △ABD este <strong>echilateral</strong>: <strong>BD = 9 cm</strong>.</p></div>
+
+<div class="box"><h3>Exemplu rezolvat: demonstrează că e romb</h3><p>În △ABC, bisectoarea unghiului A taie BC în D. Prin D se duc DE ∥ AC (E ∈ AB) și DF ∥ AB (F ∈ AC). Arată că AEDF este romb.</p>
+<p><strong>Rezolvare.</strong> DE ∥ AF și DF ∥ AE, deci AEDF este <strong>paralelogram</strong>. Diagonala AD a acestui paralelogram este bisectoarea unghiului EAF (ipoteză). Un paralelogram în care o diagonală este bisectoare este <strong>romb</strong>.</p></div>
+
+<div class="box ro" id="romania"><h3>Coloana Infinită, o stivă de „romburi”</h3><p><strong>Coloana Infinită</strong> a lui Constantin Brâncuși, de la Târgu Jiu, terminată în 1938, are 29,3 m înălțime și este formată din <strong>15 module romboidale</strong> suprapuse, plus câte o jumătate de modul jos și sus. Privit din față, fiecare modul are conturul unui romb alungit. Modulele sunt corpuri în spațiu, nu figuri plane, dar „rombul” se vede de departe.</p></div>
+
+<div class="mini" data-at="probleme"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Romb</strong> = paralelogram cu două laturi consecutive congruente. Are toate proprietățile paralelogramului.</li>
+<li><strong>Toate laturile sunt egale</strong>: P = 4 · l. Un patrulater convex cu toate laturile egale este romb.</li>
+<li><strong>Diagonalele sunt perpendiculare</strong>; un paralelogram cu diagonalele perpendiculare este romb.</li>
+<li><strong>Diagonalele sunt bisectoarele unghiurilor</strong>; un paralelogram cu o diagonală bisectoare este romb.</li>
+<li><strong>Axele de simetrie</strong> sunt diagonalele; <strong>centrul de simetrie</strong> este O.</li>
+<li>Truc de problemă: diagonalele împart rombul în 4 triunghiuri dreptunghice congruente; un unghi de 60° face din triunghiul ABD unul echilateral.</li>
+</ol>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Diagonalele rombului sunt egale.”</s> <strong>Sunt <strong>perpendiculare</strong> și se înjumătățesc; egale sunt doar la pătrat.</strong></li>
+<li><s>„Un patrulater cu diagonalele perpendiculare este romb.”</s> <strong>Trebuie să fie <strong>paralelogram</strong> cu diagonalele perpendiculare (un „zmeu” are diagonalele perpendiculare, dar nu e romb).</strong></li>
+<li><s>„Axele de simetrie ale rombului sunt mediatoarele laturilor.”</s> <strong>La romb, axele sunt <strong>diagonalele</strong>.</strong></li>
+<li><s>„Pătratul nu este romb.”</s> <strong>Pătratul <strong>este</strong> un romb (cu un unghi drept).</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u4.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 4).</p>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 4, Lecția 5 „Rombul. Proprietăți”.</li>
+<li><a href="https://en.wiktionary.org/wiki/rhombus">rhombus</a> (Wiktionary): grecescul <em>rhómbos</em> = „romb, titirez”.</li>
+<li><a href="https://en.wikipedia.org/wiki/Sculptural_Ensemble_of_Constantin_Br%C3%A2ncu%C8%99i_at_T%C3%A2rgu_Jiu">Sculptural Ensemble of Constantin Brâncuși at Târgu Jiu</a> (Wikipedia): 15 module romboidale plus două jumătăți, 29,3 m, terminată la 27 octombrie 1938.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>romb</dt><dd>paralelogram cu două laturi consecutive congruente</dd>
+<dt>bisectoare</dt><dd>semidreaptă care împarte un unghi în două unghiuri congruente</dd>
+<dt>diagonale perpendiculare</dt><dd>diagonale care formează între ele un unghi de 90°</dd>
+<dt>modul romboidal</dt><dd>element care, privit din față, are formă de romb</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="dreptunghiul.html">Lecția anterioară: Dreptunghiul</a> · <a href="patratul.html">Lecția următoare: Pătratul</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+</body>
+</html>

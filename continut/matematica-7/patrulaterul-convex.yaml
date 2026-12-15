@@ -1,0 +1,185 @@
+slug: patrulaterul-convex
+titlu: "Patrulaterul convex. Suma măsurilor unghiurilor unui patrulater convex"
+eticheta: "Matematică · Unitatea 4 · Lecția 1 din 8"
+intrebare: "De ce fac unghiurile oricărei foi rupte în patru colțuri tot 360°?"
+intro: "Afli ce este un **patrulater**, cum deosebești un patrulater **convex** de unul **concav**, cum se numesc laturile, unghiurile și diagonalele lui și de ce suma unghiurilor unui patrulater convex este **360°**."
+durata: cam 30 de minute
+descriere: "Patrulaterul convex pentru clasa a VII-a: definiție, vârfuri, laturi și unghiuri consecutive și opuse, diagonale, interior și exterior, patrulater concav, suma măsurilor unghiurilor = 360°, probleme rezolvate cu unghiuri proporționale."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un patrulater ABCD tăiat de diagonala AC în două triunghiuri; 180° plus 180° fac 360°">
+  <path d="M60 300 L330 320 L300 110 L110 80Z" fill="rgba(255,255,255,.15)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M60 300 L300 110" stroke="#ffd166" stroke-width="4" stroke-dasharray="10 8"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="26"><text x="30" y="320">A</text><text x="340" y="345">B</text><text x="310" y="100">C</text><text x="90" y="68">D</text></g>
+  <g font-family="Literata,Georgia,serif" fill="#ffd166" font-weight="700" font-size="24" text-anchor="middle"><text x="215" y="270">180°</text><text x="150" y="160">180°</text><text x="200" y="385" fill="#fff" font-size="30">180° + 180° = 360°</text></g>
+  </svg>
+ghiceste:
+  intrebare: "Ai un patrulater convex cu trei unghiuri de 70°, 80° și 100°. Cât măsoară al patrulea unghi?"
+  variante: "a) 90° · b) 110° · c) 290°"
+  raspuns: |
+    **b) 110°.** Suma unghiurilor unui patrulater convex este **360°**, deci al patrulea unghi are 360° − (70° + 80° + 100°) = 360° − 250° = **110°**. Afli de ce în secțiunea „Suma unghiurilor”.
+toc_extra:
+- [probleme, romania, În România]
+sectiuni:
+- id: ce-este
+  titlu: "Ce este un patrulater"
+  toc: Patrulaterul
+  md: |
+    Ia patru puncte A, B, C, D, astfel încât **oricare trei să fie necoliniare**, și unește-le în ordine: AB, BC, CD, DA. Dacă segmentele AB și CD nu au niciun punct comun și nici BC și DA nu au, figura formată se numește **patrulaterul ABCD**.
+
+    :::cards
+    **Vârfuri** punctele A, B, C, D.
+    **Notare** literele vârfurilor, scrise în ordine circulară: ABCD = BCDA = CDAB = DABC = ADCB = DCBA = …
+    **Nu e patrulater** dacă trei vârfuri sunt coliniare sau dacă două laturi se intersectează („fundița” de forma lui X).
+    :::
+
+    Atenție la ordinea literelor: cu aceleași patru puncte, ABCD poate să nu fie patrulater (laturile se taie), dar **ABDC** poate fi. Ordinea spune ce vârfuri unești.
+
+    Cuvântul vine din latină: *quattuor* înseamnă „patru”, iar *latus* înseamnă „latură”.
+
+    [[mini]]
+- id: convex
+  titlu: "Convex sau concav"
+  toc: Convex
+  md: |
+    Ia o latură a patrulaterului și prelungește-o până devine o dreaptă. Dacă, oricare latură ai lua, **celelalte două vârfuri rămân de aceeași parte a dreptei**, patrulaterul este **convex**.
+
+    :::box Definiția de la test
+    **Patrulaterul convex** este patrulaterul în care dreapta determinată de oricare două vârfuri alăturate **nu separă** celelalte două vârfuri.
+
+    Un patrulater care nu este convex se numește **patrulater concav**: există o latură a cărei dreaptă lasă un vârf de o parte și altul de cealaltă parte.
+    :::
+
+    Cum îl recunoști repede: patrulaterul concav are un colț „scobit” (*concavus* înseamnă în latină „scobit”, iar *convexus* înseamnă „bombat”). La un patrulater convex, **diagonalele se intersectează** într-un punct din interior; la unul concav, o diagonală iese în afara figurii.
+
+    :::cards
+    **Interiorul** Int(ABCD): punctele din plan „închise” de laturi.
+    **Exteriorul** Ext(ABCD): punctele care nu sunt nici pe laturi, nici în interior.
+    **Convex** oricare două puncte din interior pot fi unite cu un segment care rămâne în interior.
+    :::
+
+    [[lab varfuri]]
+
+    Ce ai văzut în laborator: oricât ai trage de vârfuri, cât timp patrulaterul rămâne convex, suma celor patru unghiuri afișate este 360°. Mai jos afli de ce. Patrulaterele din această unitate (paralelogram, dreptunghi, romb, pătrat, trapez) sunt toate **convexe**.
+
+    [[mini]]
+- id: elemente
+  titlu: "Laturi, unghiuri și diagonale"
+  toc: Elemente
+  md: |
+    În patrulaterul convex ABCD:
+
+    | Elementul | Ce înseamnă | În ABCD |
+    |---|---|---|
+    | **Laturi consecutive** | au un vârf comun | AB și BC, BC și CD, CD și DA, DA și AB |
+    | **Laturi opuse** | nu au niciun vârf comun | AB și CD; AD și BC |
+    | **Unghiuri consecutive** (alăturate) | au o latură comună | ∢A și ∢B, ∢B și ∢C, ∢C și ∢D, ∢D și ∢A |
+    | **Unghiuri opuse** | nu au latură comună | ∢A și ∢C; ∢B și ∢D |
+    | **Diagonale** | unesc două vârfuri opuse | AC și BD |
+
+    Un patrulater are **4 laturi, 4 unghiuri și 2 diagonale**. Unghiul ∢A este de fapt ∢DAB (sau ∢BAD): laturile lui sunt AD și AB.
+
+    *Diagonală* vine din greacă: *dia* = „prin”, *gonia* = „unghi”, adică segmentul care trece „de la un unghi la altul”.
+
+    [[mini]]
+- id: suma
+  titlu: "Suma unghiurilor: 360°"
+  toc: Suma unghiurilor
+  md: |
+    :::box Teorema
+    **Suma măsurilor unghiurilor unui patrulater convex este 360°:** ∢A + ∢B + ∢C + ∢D = 360°.
+    :::
+
+    **De ce?** Desenează diagonala AC. Ea taie patrulaterul în două triunghiuri, ABC și ADC. Suma unghiurilor fiecărui triunghi este 180°:
+
+    :::chain
+    - În △ABC: ∢BAC + ∢B + ∢BCA = 180°.
+    - În △ADC: ∢DAC + ∢D + ∢DCA = 180°.
+    - Adunăm: (∢BAC + ∢DAC) + ∢B + (∢BCA + ∢DCA) + ∢D = 360°.
+    - Dar ∢BAC + ∢DAC = ∢A și ∢BCA + ∢DCA = ∢C, deci **∢A + ∢B + ∢C + ∢D = 360°**.
+    :::
+
+    Poți verifica și cu o foaie: decupează cele patru colțuri ale unui patrulater și lipește-le cu vârfurile în același punct. Vor acoperi exact un „cerc întreg” de unghiuri în jurul punctului, adică 360°.
+
+    :::box Exemplu rezolvat: unghiuri direct proporționale
+    Unghiurile A, B, C, D ale unui patrulater convex sunt direct proporționale cu 2, 3, 3 și 4. Află-le.
+
+    **Rezolvare.** ∢A/2 = ∢B/3 = ∢C/3 = ∢D/4 = (∢A + ∢B + ∢C + ∢D)/(2 + 3 + 3 + 4) = 360°/12 = **30°**.
+
+    Deci ∢A = 2 · 30° = **60°**, ∢B = ∢C = 3 · 30° = **90°**, ∢D = 4 · 30° = **120°**. Verificare: 60 + 90 + 90 + 120 = 360. ✔
+    :::
+
+    :::box Exemplu rezolvat: cu necunoscută
+    Într-un patrulater convex, ∢A = x, ∢B = 2x, ∢C = x + 20° și ∢D = 2x − 20°. Află unghiurile.
+
+    **Rezolvare.** x + 2x + (x + 20°) + (2x − 20°) = 360°, adică 6x = 360°, deci **x = 60°**. Unghiurile sunt: 60°, 120°, 80° și 100°.
+    :::
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::box Exemplu rezolvat: perimetre și diagonală
+    În patrulaterul convex ABCD, perimetrul triunghiului ABD este 30 cm, perimetrul triunghiului BCD este 26 cm, iar perimetrul patrulaterului este 40 cm. Află lungimea diagonalei BD.
+
+    **Rezolvare.** P(ABD) + P(BCD) = (AB + AD + BD) + (BC + CD + BD) = (AB + BC + CD + DA) + 2 · BD.
+
+    Deci 30 + 26 = 40 + 2 · BD, adică 2 · BD = 16 cm și **BD = 8 cm**. Ideea: diagonala BD apare în **ambele** triunghiuri, deci o numeri de două ori.
+    :::
+
+    :::box Exemplu rezolvat: diagonale perpendiculare
+    În patrulaterul convex ABCD, AB = BC și CD = DA. Arată că AC ⊥ BD.
+
+    **Rezolvare.** B este la aceeași distanță de A și de C, deci B se află pe **mediatoarea** segmentului AC. La fel, D este la aceeași distanță de A și de C, deci și D se află pe mediatoarea lui AC. Două puncte diferite determină o singură dreaptă, deci BD **este** mediatoarea lui AC, adică **BD ⊥ AC**. (Un astfel de patrulater se numește „zmeu”, după forma lui.)
+    :::
+
+    Cum arată exercițiile de la test: adevărat/fals despre laturi și unghiuri opuse sau consecutive, calculul unui unghi când le știi pe celelalte trei, unghiuri proporționale cu niște numere și probleme cu perimetre în care apare o diagonală.
+
+    :::ro Prima Olimpiadă Internațională de Matematică a fost în România
+    În iulie 1959, România a organizat, la Brașov și București, **prima Olimpiadă Internațională de Matematică** (IMO), cu elevi din șapte țări: Bulgaria, Cehoslovacia, Germania de Est, Polonia, România, Ungaria și Uniunea Sovietică. Echipa României a ocupat primul loc. De atunci, olimpiada se ține în fiecare an în altă țară, iar România a mai găzduit-o de cinci ori, ultima dată la Cluj-Napoca, în 2018.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Patrulaterul ABCD**: patru puncte, oricare trei necoliniare, unite în ordine prin segmentele AB, BC, CD, DA, care nu se intersectează (AB cu CD, BC cu DA)."
+- "**Convex**: dreapta prin oricare două vârfuri alăturate nu separă celelalte două vârfuri. Altfel, patrulaterul este **concav**."
+- "**Consecutive** = au un vârf (laturile) sau o latură (unghiurile) în comun; **opuse** = nu au. Laturi opuse: AB și CD, AD și BC; unghiuri opuse: ∢A și ∢C, ∢B și ∢D."
+- "**Diagonalele** unesc vârfuri opuse: AC și BD. Orice patrulater are 2 diagonale."
+- "**∢A + ∢B + ∢C + ∢D = 360°** în orice patrulater convex (diagonala îl împarte în două triunghiuri de câte 180°)."
+- "Unghiuri proporționale cu a, b, c, d: fiecare parte valorează 360° : (a + b + c + d)."
+greseli:
+- ["Orice patru puncte formează un patrulater.", "Trebuie ca oricare trei să fie necoliniare și laturile să nu se intersecteze."]
+- ["Laturile AB și BC sunt opuse.", "AB și BC au vârful B comun, deci sunt **consecutive**. Opuse sunt AB și CD."]
+- ["Diagonala AB…", "AB este o **latură** (unește vârfuri alăturate). Diagonalele sunt AC și BD."]
+- ["Suma unghiurilor unui patrulater este 180°.", "180° este suma unghiurilor unui **triunghi**; la patrulaterul convex suma este **360°**."]
+- ["Patrulaterul ABCD se poate nota și ACBD.", "Literele se scriu în ordine circulară: ABCD, BCDA, DCBA… dar ACBD este alt „traseu”."]
+glosar:
+- [patrulater convex, "dreapta prin oricare două vârfuri alăturate nu separă celelalte două vârfuri"]
+- [patrulater concav, "patrulater care nu este convex (are un colț „scobit”)"]
+- [laturi opuse, "laturi fără vârf comun (AB și CD, AD și BC)"]
+- [unghiuri consecutive, "unghiuri cu o latură comună a patrulaterului (∢A și ∢B)"]
+- [diagonală, "segment care unește două vârfuri opuse (AC, BD)"]
+- [perimetru, "suma lungimilor laturilor: P = AB + BC + CD + DA"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 4, Lecția 1 „Patrulaterul convex. Suma măsurilor unghiurilor unui patrulater convex”."
+- "[List of International Mathematical Olympiads](https://en.wikipedia.org/wiki/List_of_International_Mathematical_Olympiads) (Wikipedia): prima ediție, 1959, Brașov și București, 7 țări, România pe primul loc; edițiile găzduite de România (1959, 1960, 1969, 1978, 1999, 2018)."
+- "[IMO 1959](https://www.imo-official.org/year_info.aspx?year=1959) (site-ul oficial al olimpiadei)."
+linkuri_subsol:
+- [paralelogramul.html, "Lecția următoare: Paralelogramul"]
+intrebari:
+- {id: "m4a-m1", at: ce-este, sec: ce-este, t: tf, q: "Punctele A, B, C, D, dintre care A, B, C sunt coliniare, pot forma patrulaterul ABCD.", a: false, e: "La un patrulater, oricare trei vârfuri trebuie să fie necoliniare."}
+- {id: "m4a-m2", at: ce-este, sec: ce-este, t: mcq, q: "Care dintre următoarele denumiri NU este a patrulaterului ABCD?", o: ["BCDA", "DCBA", "ACBD"], a: 2, e: "Literele se citesc în ordine circulară (într-un sens sau în celălalt). ACBD ar uni A cu C, adică un alt traseu."}
+- {id: "m4a-m3", at: convex, sec: convex, t: mcq, q: "Într-un patrulater, dreapta AB lasă vârful C de o parte și vârful D de cealaltă parte. Patrulaterul este:", o: ["convex", "concav", "nu se poate ști"], a: 1, e: "Dacă dreapta prin două vârfuri alăturate separă celelalte două vârfuri, patrulaterul este concav."}
+- {id: "m4a-m4", at: convex, sec: convex, t: tf, q: "La un patrulater convex, diagonalele se intersectează într-un punct din interiorul lui.", a: true, e: "Da. La un patrulater concav, o diagonală iese în afara figurii."}
+- {id: "m4a-m5", at: elemente, sec: elemente, t: match, q: "Potrivește, pentru patrulaterul ABCD.", pairs: [["AB și CD", "laturi opuse"], ["AB și BC", "laturi consecutive"], ["∢A și ∢C", "unghiuri opuse"], ["AC și BD", "diagonale"]], e: "Opuse = fără element comun; consecutive = cu un vârf (laturi) sau o latură (unghiuri) comune; diagonalele unesc vârfuri opuse."}
+- {id: "m4a-m6", at: suma, sec: suma, t: num, q: "Un patrulater convex are ∢A = 75°, ∢B = 95° și ∢C = 110°. Câte grade are ∢D?", a: 80, e: "∢D = 360° − (75° + 95° + 110°) = 360° − 280° = 80°."}
+- {id: "m4a-m7", at: suma, sec: suma, t: num, q: "Unghiurile unui patrulater convex sunt direct proporționale cu 1, 2, 3 și 4. Câte grade are cel mai mare unghi?", a: 144, e: "Partea = 360° : (1 + 2 + 3 + 4) = 36°; cel mai mare unghi = 4 · 36° = 144°."}
+- {id: "m4a-m8", at: probleme, sec: probleme, t: num, q: "În patrulaterul convex ABCD, P(ABC) = 20 cm, P(ACD) = 24 cm, iar P(ABCD) = 32 cm. Câți centimetri are diagonala AC?", a: 6, e: "P(ABC) + P(ACD) = P(ABCD) + 2 · AC, deci 44 = 32 + 2 · AC, AC = 6 cm."}
+- {id: "m4a-1", at: final, sec: elemente, t: tf, q: "În patrulaterul ABCD, unghiurile B și D sunt opuse.", a: true, e: "∢B și ∢D nu au nicio latură comună, deci sunt opuse."}
+- {id: "m4a-2", at: final, sec: suma, t: num, q: "Într-un patrulater convex, ∢A = ∢C = 70° și ∢B = 120°. Câte grade are ∢D?", a: 100, e: "∢D = 360° − 70° − 70° − 120° = 100°."}
+- {id: "m4a-3", at: final, sec: suma, t: num, q: "Un patrulater convex are toate unghiurile congruente. Câte grade are fiecare unghi?", a: 90, e: "4 · x = 360°, deci x = 90°: toate unghiurile sunt drepte."}
+- {id: "m4a-4", at: final, sec: suma, t: mcq, q: "Unghiurile unui patrulater convex sunt x, x + 10°, x + 20° și x + 30°. Cât este x?", o: ["75°", "80°", "90°", "85°"], a: 0, e: "4x + 60° = 360°, deci 4x = 300° și x = 75°. Unghiurile: 75°, 85°, 95°, 105°."}
+- {id: "m4a-5", at: final, sec: convex, t: tf, q: "Un patrulater concav are un unghi mai mare de 180°, măsurat în interiorul figurii.", a: true, e: "Colțul „scobit” al unui patrulater concav are, în interior, mai mult de 180°. De aceea teorema cu 360° și proprietățile din această unitate se referă la patrulatere convexe."}
+- {id: "m4a-6", at: final, sec: suma, t: mcq, q: "Într-un patrulater convex, ∢A = 90° și ∢C = 90°. Atunci unghiurile B și D sunt:", o: ["congruente", "suplementare", "complementare", "drepte"], a: 1, e: "∢B + ∢D = 360° − 180° = 180°, deci sunt suplementare (nu neapărat egale)."}
+- {id: "m4a-7", at: final, sec: probleme, t: num, q: "În patrulaterul convex ABCD, P(ABD) = 27 cm, P(BCD) = 25 cm și P(ABCD) = 36 cm. Câți centimetri are BD?", a: 8, e: "27 + 25 = 36 + 2 · BD, deci 2 · BD = 16 cm și BD = 8 cm."}
+- {id: "m4a-8", at: final, sec: elemente, t: match, q: "Potrivește, pentru patrulaterul ABCD.", pairs: [["numărul laturilor", "4"], ["numărul diagonalelor", "2"], ["perechile de laturi opuse", "AB–CD și AD–BC"], ["perechile de unghiuri opuse", "∢A–∢C și ∢B–∢D"]], e: "Un patrulater are 4 laturi, 4 unghiuri și 2 diagonale; are 2 perechi de laturi opuse și 2 perechi de unghiuri opuse."}
