@@ -1,6 +1,6 @@
 {
  "proba": false,
- "actualizat": "2026-12-16T02:28+02:00",
+ "actualizat": "2026-12-16T17:27+02:00",
  "ziua": "2026-12-15",
  "meciuri": [],
  "clasamente": {
@@ -1998,6 +1998,28 @@
    "stare": "TIMED"
   },
   {
+   "liga": "PD",
+   "data": "2027-01-08T22:00+02:00",
+   "gazde": "Elche",
+   "oaspeti": "Getafe",
+   "gazde_full": "Elche CF",
+   "oaspeti_full": "Getafe CF",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PD",
+   "data": "2027-01-09T15:00+02:00",
+   "gazde": "Atleti",
+   "oaspeti": "Santander",
+   "gazde_full": "Club Atlético de Madrid",
+   "oaspeti_full": "Real Racing Club de Santander",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
    "liga": "SA",
    "data": "2027-01-09T16:00+02:00",
    "gazde": "Monza",
@@ -2064,12 +2086,34 @@
    "stare": "TIMED"
   },
   {
+   "liga": "PD",
+   "data": "2027-01-09T17:15+02:00",
+   "gazde": "Deportivo",
+   "oaspeti": "Rayo Vallecano",
+   "gazde_full": "RC Deportivo La Coruña",
+   "oaspeti_full": "Rayo Vallecano de Madrid",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
    "liga": "SA",
    "data": "2027-01-09T19:00+02:00",
    "gazde": "Roma",
    "oaspeti": "Milan",
    "gazde_full": "AS Roma",
    "oaspeti_full": "AC Milan",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PD",
+   "data": "2027-01-09T19:30+02:00",
+   "gazde": "Valencia",
+   "oaspeti": "Málaga",
+   "gazde_full": "Valencia CF",
+   "oaspeti_full": "Málaga CF",
    "sg": null,
    "so": null,
    "stare": "TIMED"
@@ -2098,113 +2142,14 @@
   },
   {
    "liga": "PD",
-   "data": "2027-01-10T02:00+02:00",
-   "gazde": "Athletic",
-   "oaspeti": "Villarreal",
-   "gazde_full": "Athletic Club",
-   "oaspeti_full": "Villarreal CF",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "PD",
-   "data": "2027-01-10T02:00+02:00",
-   "gazde": "Elche",
-   "oaspeti": "Getafe",
-   "gazde_full": "Elche CF",
-   "oaspeti_full": "Getafe CF",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "PD",
-   "data": "2027-01-10T02:00+02:00",
+   "data": "2027-01-09T22:00+02:00",
    "gazde": "Real Madrid",
    "oaspeti": "Levante",
    "gazde_full": "Real Madrid CF",
    "oaspeti_full": "Levante UD",
    "sg": null,
    "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "PD",
-   "data": "2027-01-10T02:00+02:00",
-   "gazde": "Osasuna",
-   "oaspeti": "Barça",
-   "gazde_full": "CA Osasuna",
-   "oaspeti_full": "FC Barcelona",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "PD",
-   "data": "2027-01-10T02:00+02:00",
-   "gazde": "Deportivo",
-   "oaspeti": "Rayo Vallecano",
-   "gazde_full": "RC Deportivo La Coruña",
-   "oaspeti_full": "Rayo Vallecano de Madrid",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "PD",
-   "data": "2027-01-10T02:00+02:00",
-   "gazde": "Atleti",
-   "oaspeti": "Santander",
-   "gazde_full": "Club Atlético de Madrid",
-   "oaspeti_full": "Real Racing Club de Santander",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "PD",
-   "data": "2027-01-10T02:00+02:00",
-   "gazde": "Alavés",
-   "oaspeti": "Real Sociedad",
-   "gazde_full": "Deportivo Alavés",
-   "oaspeti_full": "Real Sociedad de Fútbol",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "PD",
-   "data": "2027-01-10T02:00+02:00",
-   "gazde": "Sevilla FC",
-   "oaspeti": "Celta",
-   "gazde_full": "Sevilla FC",
-   "oaspeti_full": "RC Celta de Vigo",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "PD",
-   "data": "2027-01-10T02:00+02:00",
-   "gazde": "Espanyol",
-   "oaspeti": "Real Betis",
-   "gazde_full": "RCD Espanyol de Barcelona",
-   "oaspeti_full": "Real Betis Balompié",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "PD",
-   "data": "2027-01-10T02:00+02:00",
-   "gazde": "Valencia",
-   "oaspeti": "Málaga",
-   "gazde_full": "Valencia CF",
-   "oaspeti_full": "Málaga CF",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
+   "stare": "TIMED"
   },
   {
    "liga": "SA",
@@ -2213,6 +2158,17 @@
    "oaspeti": "Lazio",
    "gazde_full": "Como 1907",
    "oaspeti_full": "SS Lazio",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PD",
+   "data": "2027-01-10T15:00+02:00",
+   "gazde": "Alavés",
+   "oaspeti": "Real Sociedad",
+   "gazde_full": "Deportivo Alavés",
+   "oaspeti_full": "Real Sociedad de Fútbol",
    "sg": null,
    "so": null,
    "stare": "TIMED"
@@ -2251,6 +2207,17 @@
    "stare": "TIMED"
   },
   {
+   "liga": "PD",
+   "data": "2027-01-10T17:15+02:00",
+   "gazde": "Espanyol",
+   "oaspeti": "Real Betis",
+   "gazde_full": "RCD Espanyol de Barcelona",
+   "oaspeti_full": "Real Betis Balompié",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
    "liga": "BL1",
    "data": "2027-01-10T18:30+02:00",
    "gazde": "HSV",
@@ -2273,12 +2240,34 @@
    "stare": "TIMED"
   },
   {
+   "liga": "PD",
+   "data": "2027-01-10T19:30+02:00",
+   "gazde": "Athletic",
+   "oaspeti": "Villarreal",
+   "gazde_full": "Athletic Club",
+   "oaspeti_full": "Villarreal CF",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
    "liga": "SA",
    "data": "2027-01-10T21:45+02:00",
    "gazde": "Inter",
    "oaspeti": "Juventus",
    "gazde_full": "FC Internazionale Milano",
    "oaspeti_full": "Juventus FC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PD",
+   "data": "2027-01-10T22:00+02:00",
+   "gazde": "Osasuna",
+   "oaspeti": "Barça",
+   "gazde_full": "CA Osasuna",
+   "oaspeti_full": "FC Barcelona",
    "sg": null,
    "so": null,
    "stare": "TIMED"
@@ -2301,6 +2290,17 @@
    "oaspeti": "Napoli",
    "gazde_full": "Udinese Calcio",
    "oaspeti_full": "SSC Napoli",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PD",
+   "data": "2027-01-11T22:00+02:00",
+   "gazde": "Sevilla FC",
+   "oaspeti": "Celta",
+   "gazde_full": "Sevilla FC",
+   "oaspeti_full": "RC Celta de Vigo",
    "sg": null,
    "so": null,
    "stare": "TIMED"
@@ -2405,6 +2405,17 @@
    "stare": "TIMED"
   },
   {
+   "liga": "SA",
+   "data": "2027-01-15T19:30+02:00",
+   "gazde": "Parma",
+   "oaspeti": "Inter",
+   "gazde_full": "Parma Calcio 1913",
+   "oaspeti_full": "FC Internazionale Milano",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
    "liga": "BL1",
    "data": "2027-01-15T21:30+02:00",
    "gazde": "Stuttgart",
@@ -2427,12 +2438,34 @@
    "stare": "TIMED"
   },
   {
+   "liga": "SA",
+   "data": "2027-01-15T21:45+02:00",
+   "gazde": "Atalanta",
+   "oaspeti": "Roma",
+   "gazde_full": "Atalanta BC",
+   "oaspeti_full": "AS Roma",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
    "liga": "PL",
    "data": "2027-01-16T14:30+02:00",
    "gazde": "Coventry City",
    "oaspeti": "Everton",
    "gazde_full": "Coventry City FC",
    "oaspeti_full": "Everton FC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "SA",
+   "data": "2027-01-16T16:00+02:00",
+   "gazde": "Cagliari",
+   "oaspeti": "Como 1907",
+   "gazde_full": "Cagliari Calcio",
+   "oaspeti_full": "Como 1907",
    "sg": null,
    "so": null,
    "stare": "TIMED"
@@ -2559,6 +2592,17 @@
    "stare": "TIMED"
   },
   {
+   "liga": "SA",
+   "data": "2027-01-16T19:00+02:00",
+   "gazde": "Lazio",
+   "oaspeti": "Bologna",
+   "gazde_full": "SS Lazio",
+   "oaspeti_full": "Bologna FC 1909",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
    "liga": "BL1",
    "data": "2027-01-16T19:30+02:00",
    "gazde": "Frankfurt",
@@ -2620,6 +2664,17 @@
    "oaspeti": "Le Mans",
    "gazde_full": "RC Strasbourg Alsace",
    "oaspeti_full": "Le Mans FC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "SA",
+   "data": "2027-01-16T21:45+02:00",
+   "gazde": "Napoli",
+   "oaspeti": "Fiorentina",
+   "gazde_full": "SSC Napoli",
+   "oaspeti_full": "ACF Fiorentina",
    "sg": null,
    "so": null,
    "stare": "TIMED"
@@ -2736,113 +2791,14 @@
   },
   {
    "liga": "SA",
-   "data": "2027-01-17T02:00+02:00",
-   "gazde": "Milan",
-   "oaspeti": "Torino",
-   "gazde_full": "AC Milan",
-   "oaspeti_full": "Torino FC",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "SA",
-   "data": "2027-01-17T02:00+02:00",
-   "gazde": "Parma",
-   "oaspeti": "Inter",
-   "gazde_full": "Parma Calcio 1913",
-   "oaspeti_full": "FC Internazionale Milano",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "SA",
-   "data": "2027-01-17T02:00+02:00",
-   "gazde": "Juventus",
-   "oaspeti": "Genoa",
-   "gazde_full": "Juventus FC",
-   "oaspeti_full": "Genoa CFC",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "SA",
-   "data": "2027-01-17T02:00+02:00",
+   "data": "2027-01-17T13:30+02:00",
    "gazde": "Lecce",
    "oaspeti": "Udinese",
    "gazde_full": "US Lecce",
    "oaspeti_full": "Udinese Calcio",
    "sg": null,
    "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "SA",
-   "data": "2027-01-17T02:00+02:00",
-   "gazde": "Cagliari",
-   "oaspeti": "Como 1907",
-   "gazde_full": "Cagliari Calcio",
-   "oaspeti_full": "Como 1907",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "SA",
-   "data": "2027-01-17T02:00+02:00",
-   "gazde": "Sassuolo",
-   "oaspeti": "Monza",
-   "gazde_full": "US Sassuolo Calcio",
-   "oaspeti_full": "AC Monza",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "SA",
-   "data": "2027-01-17T02:00+02:00",
-   "gazde": "Napoli",
-   "oaspeti": "Fiorentina",
-   "gazde_full": "SSC Napoli",
-   "oaspeti_full": "ACF Fiorentina",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "SA",
-   "data": "2027-01-17T02:00+02:00",
-   "gazde": "Lazio",
-   "oaspeti": "Bologna",
-   "gazde_full": "SS Lazio",
-   "oaspeti_full": "Bologna FC 1909",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "SA",
-   "data": "2027-01-17T02:00+02:00",
-   "gazde": "Venezia FC",
-   "oaspeti": "Frosinone",
-   "gazde_full": "Venezia FC",
-   "oaspeti_full": "Frosinone Calcio",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "SA",
-   "data": "2027-01-17T02:00+02:00",
-   "gazde": "Atalanta",
-   "oaspeti": "Roma",
-   "gazde_full": "Atalanta BC",
-   "oaspeti_full": "AS Roma",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
+   "stare": "TIMED"
   },
   {
    "liga": "FL1",
@@ -2851,6 +2807,17 @@
    "oaspeti": "Toulouse",
    "gazde_full": "Paris FC",
    "oaspeti_full": "Toulouse FC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "SA",
+   "data": "2027-01-17T16:00+02:00",
+   "gazde": "Sassuolo",
+   "oaspeti": "Monza",
+   "gazde_full": "US Sassuolo Calcio",
+   "oaspeti_full": "AC Monza",
    "sg": null,
    "so": null,
    "stare": "TIMED"
@@ -2911,12 +2878,45 @@
    "stare": "TIMED"
   },
   {
+   "liga": "SA",
+   "data": "2027-01-17T19:00+02:00",
+   "gazde": "Milan",
+   "oaspeti": "Torino",
+   "gazde_full": "AC Milan",
+   "oaspeti_full": "Torino FC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
    "liga": "FL1",
    "data": "2027-01-17T21:45+02:00",
    "gazde": "Olympique Lyon",
    "oaspeti": "Lorient",
    "gazde_full": "Olympique Lyonnais",
    "oaspeti_full": "FC Lorient",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "SA",
+   "data": "2027-01-17T21:45+02:00",
+   "gazde": "Juventus",
+   "oaspeti": "Genoa",
+   "gazde_full": "Juventus FC",
+   "oaspeti_full": "Genoa CFC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "SA",
+   "data": "2027-01-18T21:45+02:00",
+   "gazde": "Venezia FC",
+   "oaspeti": "Frosinone",
+   "gazde_full": "Venezia FC",
+   "oaspeti_full": "Frosinone Calcio",
    "sg": null,
    "so": null,
    "stare": "TIMED"
@@ -3153,6 +3153,39 @@
    "stare": "TIMED"
   },
   {
+   "liga": "SA",
+   "data": "2027-01-22T21:45+02:00",
+   "gazde": "Bologna",
+   "oaspeti": "Atalanta",
+   "gazde_full": "Bologna FC 1909",
+   "oaspeti_full": "Atalanta BC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "SA",
+   "data": "2027-01-23T16:00+02:00",
+   "gazde": "Lecce",
+   "oaspeti": "Torino",
+   "gazde_full": "US Lecce",
+   "oaspeti_full": "Torino FC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "SA",
+   "data": "2027-01-23T16:00+02:00",
+   "gazde": "Genoa",
+   "oaspeti": "Parma",
+   "gazde_full": "Genoa CFC",
+   "oaspeti_full": "Parma Calcio 1913",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
    "liga": "BL1",
    "data": "2027-01-23T16:30+02:00",
    "gazde": "SC Paderborn",
@@ -3230,6 +3263,17 @@
    "stare": "TIMED"
   },
   {
+   "liga": "SA",
+   "data": "2027-01-23T19:00+02:00",
+   "gazde": "Inter",
+   "oaspeti": "Venezia FC",
+   "gazde_full": "FC Internazionale Milano",
+   "oaspeti_full": "Venezia FC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
    "liga": "BL1",
    "data": "2027-01-23T19:30+02:00",
    "gazde": "HSV",
@@ -3291,6 +3335,17 @@
    "oaspeti": "Nice",
    "gazde_full": "Toulouse FC",
    "oaspeti_full": "OGC Nice",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "SA",
+   "data": "2027-01-23T21:45+02:00",
+   "gazde": "Roma",
+   "oaspeti": "Udinese",
+   "gazde_full": "AS Roma",
+   "oaspeti_full": "Udinese Calcio",
    "sg": null,
    "so": null,
    "stare": "TIMED"
@@ -3418,113 +3473,14 @@
   },
   {
    "liga": "SA",
-   "data": "2027-01-24T02:00+02:00",
-   "gazde": "Lecce",
-   "oaspeti": "Torino",
-   "gazde_full": "US Lecce",
-   "oaspeti_full": "Torino FC",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "SA",
-   "data": "2027-01-24T02:00+02:00",
-   "gazde": "Juventus",
-   "oaspeti": "Cagliari",
-   "gazde_full": "Juventus FC",
-   "oaspeti_full": "Cagliari Calcio",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "SA",
-   "data": "2027-01-24T02:00+02:00",
-   "gazde": "Inter",
-   "oaspeti": "Venezia FC",
-   "gazde_full": "FC Internazionale Milano",
-   "oaspeti_full": "Venezia FC",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "SA",
-   "data": "2027-01-24T02:00+02:00",
+   "data": "2027-01-24T13:30+02:00",
    "gazde": "Fiorentina",
    "oaspeti": "Sassuolo",
    "gazde_full": "ACF Fiorentina",
    "oaspeti_full": "US Sassuolo Calcio",
    "sg": null,
    "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "SA",
-   "data": "2027-01-24T02:00+02:00",
-   "gazde": "Frosinone",
-   "oaspeti": "Milan",
-   "gazde_full": "Frosinone Calcio",
-   "oaspeti_full": "AC Milan",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "SA",
-   "data": "2027-01-24T02:00+02:00",
-   "gazde": "Roma",
-   "oaspeti": "Udinese",
-   "gazde_full": "AS Roma",
-   "oaspeti_full": "Udinese Calcio",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "SA",
-   "data": "2027-01-24T02:00+02:00",
-   "gazde": "Bologna",
-   "oaspeti": "Atalanta",
-   "gazde_full": "Bologna FC 1909",
-   "oaspeti_full": "Atalanta BC",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "SA",
-   "data": "2027-01-24T02:00+02:00",
-   "gazde": "Genoa",
-   "oaspeti": "Parma",
-   "gazde_full": "Genoa CFC",
-   "oaspeti_full": "Parma Calcio 1913",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "SA",
-   "data": "2027-01-24T02:00+02:00",
-   "gazde": "Como 1907",
-   "oaspeti": "Napoli",
-   "gazde_full": "Como 1907",
-   "oaspeti_full": "SSC Napoli",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "SA",
-   "data": "2027-01-24T02:00+02:00",
-   "gazde": "Monza",
-   "oaspeti": "Lazio",
-   "gazde_full": "AC Monza",
-   "oaspeti_full": "SS Lazio",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
+   "stare": "TIMED"
   },
   {
    "liga": "FL1",
@@ -3533,6 +3489,17 @@
    "oaspeti": "Stade Rennais",
    "gazde_full": "Le Havre AC",
    "oaspeti_full": "Stade Rennais FC 1901",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "SA",
+   "data": "2027-01-24T16:00+02:00",
+   "gazde": "Como 1907",
+   "oaspeti": "Napoli",
+   "gazde_full": "Como 1907",
+   "oaspeti_full": "SSC Napoli",
    "sg": null,
    "so": null,
    "stare": "TIMED"
@@ -3626,6 +3593,17 @@
    "stare": "TIMED"
   },
   {
+   "liga": "SA",
+   "data": "2027-01-24T19:00+02:00",
+   "gazde": "Frosinone",
+   "oaspeti": "Milan",
+   "gazde_full": "Frosinone Calcio",
+   "oaspeti_full": "AC Milan",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
    "liga": "BL1",
    "data": "2027-01-24T20:30+02:00",
    "gazde": "Hoffenheim",
@@ -3643,6 +3621,28 @@
    "oaspeti": "Olympique Lyon",
    "gazde_full": "RC Strasbourg Alsace",
    "oaspeti_full": "Olympique Lyonnais",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "SA",
+   "data": "2027-01-24T21:45+02:00",
+   "gazde": "Juventus",
+   "oaspeti": "Cagliari",
+   "gazde_full": "Juventus FC",
+   "oaspeti_full": "Cagliari Calcio",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "SA",
+   "data": "2027-01-25T21:45+02:00",
+   "gazde": "Monza",
+   "oaspeti": "Lazio",
+   "gazde_full": "AC Monza",
+   "oaspeti_full": "SS Lazio",
    "sg": null,
    "so": null,
    "stare": "TIMED"
