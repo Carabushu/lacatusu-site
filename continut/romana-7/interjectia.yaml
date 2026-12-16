@@ -1,0 +1,125 @@
+slug: interjectia
+titlu: "Interjecția. Onomatopeele. Interjecția predicativă"
+eticheta: "Limba română · Unitatea 5 · Lecția 12 din 13"
+intrebare: "„Iepurele țuști! în tufiș.” Unde e verbul din propoziția asta?"
+intro: "Chiar **țuști!** ține locul verbului: e o **interjecție predicativă**. Înveți ce exprimă interjecțiile, cum se împart (**propriu-zise** și **onomatopee**, **simple** și **compuse**), ce sunt **locuțiunile interjecționale** și **interjecțiile de adresare**, și cum le despărți prin **virgulă**."
+durata: cam 25 de minute
+descriere: "Interjecția pentru clasa a VII-a: interjecții propriu-zise și onomatopee, simple, repetate și compuse, locuțiunea interjecțională, interjecțiile de adresare (apelative), interjecția predicativă cu funcția de predicat verbal, punctuația interjecției."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un balon de exclamare și unde de sunet">
+  <path d="M80 60 H320 Q345 60 345 85 V230 Q345 255 320 255 H170 L110 310 V255 H80 Q55 255 55 230 V85 Q55 60 80 60Z" fill="#fff"/>
+  <rect x="188" y="95" width="24" height="95" rx="10" fill="#1e6b3a"/><circle cx="200" cy="218" r="14" fill="#1e6b3a"/>
+  <g fill="none" stroke="#ffd166" stroke-width="8" stroke-linecap="round"><path d="M290 300 Q310 320 290 340"/><path d="M320 285 Q350 320 320 355"/></g></svg>
+ghiceste:
+  intrebare: "Unde se pune corect virgula?"
+  variante: "a) Măi, Radu unde ai fost? · b) Măi Radu, unde ai fost? · c) Măi Radu unde, ai fost?"
+  raspuns: |
+    **b)** Când interjecția e urmată de un **substantiv în vocativ**, virgula se pune **după tot grupul**: „Măi Radu, unde ai fost?”
+sectiuni:
+- id: ce-exprima
+  titlu: "Ce exprimă interjecția"
+  toc: Ce exprimă
+  md: |
+    **Interjecția** este partea de vorbire **neflexibilă** care exprimă **stări sufletești**, **reacții la senzații fizice**, **îndemnuri** sau care **imită sunete și zgomote** din natură.
+
+    :::cards
+    **Propriu-zise** exprimă stări, senzații, îndemnuri: *au* (durere), *of* (necaz), *uau* (uimire), *vai*, *ei*, *brr* (frig).
+    **Onomatopee** imită sunete sau sugerează mișcări: *miau, ham, hapciu, gâl-gâl, pleosc, țuști, zdrang*.
+    :::
+
+    | După formare | Exemple |
+    |---|---|
+    | **simple** | au, miau, pleosc |
+    | **simple repetate** | cioc-cioc, cuțu-cuțu, nani-nani (aceeași bucată de două ori) |
+    | **compuse** | hodoronc-tronc, ia uite, tic-tac (bucăți diferite) |
+
+    **Locuțiunea interjecțională** este un grup unitar de cuvinte care exprimă sentimente sau reacții: *ei bine, ia te uită, măi să fie, vai de mine, Doamne ferește*.
+
+    Din interjecții se pot forma **verbe** prin derivare: *bâz* → **a bâzâi**, *ham* → **a hămăi**, *cotcodac* → **a cotcodăci**, *ronț* → **a ronțăi**.
+
+    [[mini]]
+- id: adresare
+  titlu: "Interjecțiile de adresare"
+  toc: Adresare
+  md: |
+    **Interjecțiile de adresare** (**apelative**) se folosesc ca să te adresezi **direct** cuiva (*bă, băi, bre, mă, măi, fa*) sau ca să **atragi atenția** (*alo, hei, pst*).
+
+    În piesa lui Vișniec, Doinița strigă „**Hei**, unde este ieșirea?”: *hei* atrage atenția. La Caragiale, Nae spune „**Bre** femeilor…”, iar Iordache: „Ascultă-mă pe mine, **măi** omule.”
+
+    Unele interjecții de adresare (*mă, bă, fa*) sunt **familiare** sau chiar nepoliticoase: le folosești doar cu prietenii apropiați, niciodată cu profesorii sau cu persoane necunoscute.
+
+    [[mini]]
+- id: predicativa
+  titlu: "Interjecția predicativă"
+  toc: Predicativa
+  md: |
+    Unele interjecții se poartă **ca un verb**. Se numesc **interjecții predicative** și au funcția de **predicat verbal**:
+
+    :::cards
+    **Hai acasă!** = Mergi/Haideți acasă!
+    **Uite-l pe Radu!** = Privește-l pe Radu!
+    **Iată actorii!** = Vezi actorii!
+    **Piatra pleosc în lac.** = Piatra a căzut în lac.
+    :::
+
+    Truc: încearcă să înlocuiești interjecția cu un **verb**. Dacă propoziția are sens și nu mai are alt verb, interjecția e **predicativă**.
+
+    [[lab interjectii]]
+
+    [[mini]]
+- id: punctuatia
+  titlu: "Punctuația interjecției"
+  toc: Punctuația
+  md: |
+    De obicei, interjecțiile și locuțiunile interjecționale se despart de restul enunțului prin **virgulă** sau prin **semnul exclamării**: *Ei, asta e o veste bună!* / *Ei! Să vedem ce mai spune acum!* Dacă interjecția e urmată de un **vocativ**, virgula vine **după tot grupul**: *Măi Radu, unde ai fost?*
+
+    Interjecția **predicativă** NU se desparte prin virgulă de restul propoziției, pentru că e predicatul ei: *Hai acasă!*
+
+    :::box Exemplu rezolvat (din recapitularea manualului)
+    „Ei, bravo! Acum te văd modestă… Hai, scoală frumușel și începe. Ei, ce-i?” (V.I. Popa, *Răzbunarea sufleorului*)
+
+    Interjecții: **ei** (propriu-zisă, de două ori), **bravo** (propriu-zisă, de apreciere), **hai** (îndemn). Aici *hai* e urmat de virgulă și de verbul „scoală”: e doar un îndemn, **nu** e predicativ. În „**Hai** acasă!”, fără alt verb, *hai* ar fi predicativ.
+    :::
+
+    :::ro Interjecții la Caragiale
+    **I.L. Caragiale** e maestrul interjecțiilor în teatrul românesc. În *O scrisoare pierdută* (1884), Dandanache povestește drumul cu trăsura prin onomatopee compuse ca *hodoronc-hodoronc*, *zdronca-zdronca*, ca să imite hurducăturile și clopoțeii cailor de poștă.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Interjecția** = parte de vorbire **neflexibilă**: stări, senzații, îndemnuri sau imitarea sunetelor."
+- "**Propriu-zise** (au, vai, of) și **onomatopee** (miau, pleosc, țuști); **simple** (inclusiv repetate: cioc-cioc) și **compuse** (hodoronc-tronc)."
+- "**Locuțiuni interjecționale**: ei bine, ia te uită, vai de mine."
+- "**De adresare** (apelative): măi, bre, hei, alo, pst."
+- "**Interjecția predicativă** (hai, uite, iată, pleosc, țuști) are funcția de **predicat verbal**."
+- "Se desparte prin **virgulă** sau **!**; cu vocativ, virgula după tot grupul (Măi Radu, …)."
+greseli:
+- ["„Cioc-cioc” e interjecție compusă.", "E **simplă repetată**; compusă e din bucăți diferite (tic-tac)."]
+- ["„Măi, Radu unde ai fost?”", "Corect: „Măi Radu, unde ai fost?”"]
+- ["Interjecțiile nu au niciodată funcție sintactică.", "Cele **predicative** sunt **predicat verbal**."]
+- ["„Hai, acasă!”", "Corect: „Hai acasă!” (hai e predicat, nu se desparte prin virgulă)."]
+glosar:
+- [onomatopee, "cuvânt care imită un sunet sau un zgomot"]
+- [vocativ, "cazul în care chemi pe cineva: Radule!, Ana!"]
+- [apelativ, "care servește la chemare, la adresare"]
+- [locuțiune interjecțională, "grup de cuvinte care se poartă ca o interjecție"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea V, Lecția 12 (Repere și aplicații)."
+- "I.L. Caragiale, *O scrisoare pierdută* (1884), domeniu public."
+- "Victor Ion Popa, *Răzbunarea sufleorului* (domeniu public), fragment din recapitularea manualului."
+linkuri_subsol:
+- [adverbul.html, "Lecția anterioară: Adverbul"]
+- [cererea.html, "Lecția următoare: Tipare textuale. Cererea"]
+intrebari:
+- {id: "ro5l-m1", at: ce-exprima, sec: ce-exprima, t: mcq, q: "Care cuvânt este o onomatopee?", o: ["hapciu", "vai", "of", "uau"], a: 0, e: "Imită strănutul; celelalte exprimă stări sufletești."}
+- {id: "ro5l-m2", at: ce-exprima, sec: ce-exprima, t: tf, q: "„Tic-tac” este o interjecție compusă.", a: true, e: "E formată din bucăți diferite (tic + tac)."}
+- {id: "ro5l-m3", at: adresare, sec: adresare, t: mcq, q: "Care este o interjecție de adresare?", o: ["alo", "miau", "au", "pleosc"], a: 0, e: "Alo atrage atenția interlocutorului."}
+- {id: "ro5l-m4", at: predicativa, sec: predicativa, t: mcq, q: "„Iată actorii!” Funcția lui „iată”:", o: ["predicat verbal", "subiect", "complement direct", "nu are funcție"], a: 0, e: "Ține locul unui verb: interjecție predicativă."}
+- {id: "ro5l-m5", at: punctuatia, sec: punctuatia, t: mcq, q: "Care e scris corect?", o: ["Ei, asta e o veste bună!", "Ei asta, e o veste bună!", "Ei asta e, o veste bună!", "Ei asta e o veste, bună!"], a: 0, e: "Interjecția se desparte prin virgulă."}
+- {id: "ro5l-1", at: final, sec: ce-exprima, t: match, q: "Potrivește interjecția cu ce exprimă.", pairs: [["au", "durere"], ["brr", "senzație de frig"], ["uau", "uimire"]], e: "Interjecții propriu-zise."}
+- {id: "ro5l-2", at: final, sec: predicativa, t: tf, q: "În „Pasărea zvârr! dincolo de fereastră”, „zvârr” este interjecție predicativă.", a: true, e: "Ține locul verbului „a zburat”."}
+- {id: "ro5l-3", at: final, sec: ce-exprima, t: mcq, q: "„Vai de mine” este:", o: ["locuțiune interjecțională", "interjecție simplă", "onomatopee", "adverb"], a: 0, e: "Grup unitar care exprimă o reacție."}
+- {id: "ro5l-4", at: final, sec: ce-exprima, t: mcq, q: "Ce verb se formează de la interjecția „ham”?", o: ["a hămăi", "a hami", "a hămui", "a hamui"], a: 0, e: "Derivare: ham → a hămăi."}
+- {id: "ro5l-5", at: final, sec: punctuatia, t: tf, q: "În „Măi Radu, unde ai fost?”, virgula se pune după interjecție.", a: false, e: "Se pune după tot grupul interjecție + vocativ."}
+- {id: "ro5l-6", at: final, sec: ce-exprima, t: mcq, q: "„Cioc-cioc” este o interjecție:", o: ["simplă repetată", "compusă", "predicativă obligatoriu", "de adresare"], a: 0, e: "Aceeași bucată repetată."}
+- {id: "ro5l-7", at: final, sec: predicativa, t: mcq, q: "În care enunț interjecția este predicativă?", o: ["Hai la spectacol!", "Of, ce zi lungă!", "Au, m-am lovit!", "Ei, ce-i?"], a: 0, e: "Hai = mergi; nu există alt verb."}

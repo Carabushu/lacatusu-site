@@ -1,0 +1,124 @@
+slug: numeralul
+titlu: "Numeralul. Posibilități combinatorii ale numeralului"
+eticheta: "Limba română · Unitatea 5 · Lecția 10 din 13"
+intrebare: "„Trei copii”, „trei dintre copii”, „tramvaiul 3”: același cuvânt, trei roluri diferite?"
+intro: "Exact! Recapitulezi **numeralul cardinal** și **ordinal**, apoi înveți cele **trei valori morfologice** (adjectivală, pronominală, substantivală) și cum se combină numeralul în enunț: ca **adjunct** (atribut, complement, circumstanțial) sau ca **centru** de grup."
+durata: cam 30 de minute
+descriere: "Numeralul pentru clasa a VII-a: cardinal simplu și compus, genul numeralului, numeralul ordinal, valoarea adjectivală, pronominală și substantivală, numeralul adjunct și centru, funcțiile sintactice (atribut adjectival, genitival, prepozițional, subiect, nume predicativ, complemente, circumstanțiale), scrierea corectă."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Cifre și un podium cu locurile 1, 2, 3">
+  <rect x="150" y="160" width="100" height="170" fill="#fff"/><rect x="50" y="220" width="100" height="110" fill="#fff" opacity=".8"/><rect x="250" y="250" width="100" height="80" fill="#fff" opacity=".65"/>
+  <g font-family="Georgia,serif" font-weight="700" text-anchor="middle" fill="#1e6b3a"><text x="200" y="250" font-size="64">1</text><text x="100" y="295" font-size="54">2</text><text x="300" y="310" font-size="48">3</text></g>
+  <g fill="#ffd166"><circle cx="200" cy="110" r="26"/><circle cx="100" cy="180" r="20"/><circle cx="300" cy="215" r="18"/></g></svg>
+ghiceste:
+  intrebare: "Care formă este corectă?"
+  variante: "a) Am locuit la etajul al doilea, în camera a doua. · b) Am locuit la etajul a doilea, în camera al doua. · c) Am locuit la etajul al doua, în camera a doilea."
+  raspuns: |
+    **a)** Numeralul ordinal are forme de gen: **al doilea** (masculin și neutru: etajul) și **a doua** (feminin: camera). Greșeala „a doilea” amestecă cele două forme.
+sectiuni:
+- id: felurile
+  titlu: "Numeralul cardinal și ordinal"
+  toc: Felurile
+  md: |
+    **Numeralul** este partea de vorbire care exprimă un **număr** sau arată **ordinea** obiectelor prin numărare.
+
+    :::cards
+    **Cardinal** exprimă un număr: *trei, unsprezece, douăzeci și șapte*. Poate fi **simplu** (*doi, zece, sută*) sau **compus** (*unsprezece, douăzeci și unu, o sută doisprezece*).
+    **Ordinal** arată ordinea: *primul/prima, întâiul/întâia, al doilea/a doua, al treilea/a treia, al cincizecilea/a cincizecea*.
+    :::
+
+    **Genul.** Numeralele cardinale **nu au gen**, cu excepția lui **unu (un)/una (o)**, **doi/două** și a compuselor cu ele: *doisprezece băieți / douăsprezece fete*, *douăzeci și unu de elevi / douăzeci și una de eleve*. Numeralele **ordinale** au forme diferite pentru masculin (și neutru) și feminin: *al treilea act / a treia scenă*.
+
+    [[mini]]
+- id: valorile
+  titlu: "Trei valori morfologice"
+  toc: Valorile
+  md: |
+    | Valoarea | Când | Exemple |
+    |---|---|---|
+    | **adjectivală** | **determină un substantiv** și se acordă cu el | **trei** copii, **a doua** scenă, **douăzeci de** spectatori |
+    | **pronominală** | **înlocuiește un substantiv** | **Doi** dintre actori au întârziat. **A treia** a sosit la timp. |
+    | **substantivală** | **denumește numeric** un obiect sau apare în **matematică** | tramvaiul **36**, anul **1918**, **Doi** plus **trei** fac **cinci**. |
+
+    Truc: dacă după numeral vine (sau se subînțelege lângă el) un substantiv cu care se acordă, valoarea e **adjectivală**; dacă numeralul stă **în locul** substantivului, e **pronominală**; dacă e un număr „ca nume” (de cameră, de an, de calcul), e **substantivală**.
+
+    [[lab valori]]
+
+    [[mini]]
+- id: adjunct
+  titlu: "Numeralul adjunct"
+  toc: Adjunct
+  md: |
+    Numeralul e **adjunct** (determină alt cuvânt) când:
+
+    :::chain
+    - are **valoare adjectivală** și determină un substantiv: *doi copii, al doilea act, douăzeci de copii* (cu prepoziția **de**) → **atribut adjectival**;
+    - are **valoare pronominală** și determină un **substantiv**: *florile **de la doi*** → **atribut prepozițional**; *cartea **primului*** → **atribut genitival**;
+    - are **valoare pronominală** și determină un **verb**: *Am citit **trei** dintre poezii* (complement direct), *M-am adresat **primului*** (complement indirect), *S-a gândit **la al doilea*** (complement prepozițional), *Aleargă **ca al doilea*** (circumstanțial de mod), *A vorbit **după doi** mai timizi* (circumstanțial de timp), *L-a așezat **lângă trei*** (circumstanțial de loc), *M-a pedepsit **pentru doi** dintre ei* (circumstanțial de cauză), *Pentru **două** dintre teste mă pregătesc* (circumstanțial de scop);
+    - are **valoare substantivală** și determină: un substantiv, în matematică (*radicalul **lui nouă*** = atribut genitival; *radical **din nouă*** = atribut prepozițional), sau un verb, prin prepoziție (*Numără **până la zece*** = complement prepozițional).
+    :::
+
+    Numeralul **pronominal** poate fi și **subiect** (***Trei** vor primi mențiuni.*) sau **nume predicativ** (*Radu este **primul**.*).
+
+    [[mini]]
+- id: centru
+  titlu: "Numeralul centru"
+  toc: Centru
+  md: |
+    Numeralul e **centru** (are el un adjunct) când:
+
+    :::cards
+    **Pronominal + construcție prepozițională** ***doi** dintre ei*, ***primul** dintre concurenți* (numeralul e centrul grupului).
+    **Substantival, în matematică** ***cinci** plus cinci fac zece*.
+    **Substantival după un substantiv** *ora **14***, *kilometrul **29***, *camera **123*** → funcția: **atribut în nominativ**.
+    :::
+
+    :::box Exemplu rezolvat (după cerința din recapitulare)
+    „Sunt sufleor în teatrul ăsta **de treizeci de ani**.” → *treizeci*: numeral **cardinal**, valoare **adjectivală** (determină „ani”, legat prin *de*), funcția: **atribut adjectival**.
+
+    „**Trei** vor primi rolurile copiilor.” → numeral cardinal, valoare **pronominală**, **subiect**.
+    :::
+
+    :::ro Cum scrii corect numeralele
+    După **DOOM3** (2021) și normele gramaticale: se scrie **paisprezece** (nu „patrusprezece”), **șaisprezece**, **cincisprezece**; *ora **douăsprezece*** (ora e feminin); ordinalele cu cifre romane primesc cratimă: ***al II-lea**, **a VII-a***. Când un număr mai mare decât 19 însoțește un substantiv, apare **de**: *douăzeci **de** elevi*, *1238 **de** elevi*.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Numeralul** exprimă un număr (**cardinal**: simplu sau compus) sau ordinea (**ordinal**)."
+- "Cardinalele n-au gen, cu excepția lui *un/o, doi/două* și a compuselor; ordinalele au gen: *al doilea / a doua*."
+- "Valori: **adjectivală** (trei copii), **pronominală** (doi dintre actori), **substantivală** (tramvaiul 36, doi plus trei)."
+- "Adjunct: atribut adjectival, genitival, prepozițional; complement direct, indirect, prepozițional; circumstanțial de mod, timp, loc, cauză, scop."
+- "Pronominal: și **subiect** sau **nume predicativ**. Centru: *doi dintre ei*, *ora 14* (atribut în nominativ)."
+greseli:
+- ["„la etajul a doilea”", "Corect: **al doilea** etaj, **a doua** cameră."]
+- ["„patrusprezece”", "Corect: **paisprezece**."]
+- ["„ora doisprezece”", "Corect: **ora douăsprezece** (ora e feminin)."]
+- ["„douăzeci elevi”", "Corect: **douăzeci de elevi**."]
+- ["În „Doi dintre actori au întârziat”, „doi” e adjectival.", "E **pronominal**: înlocuiește substantivul (doi actori); funcția: subiect."]
+glosar:
+- [numeral cardinal, "numeral care exprimă un număr"]
+- [numeral ordinal, "numeral care arată ordinea"]
+- [adjunct, "cuvânt care determină alt cuvânt (centrul)"]
+- [centru, "cuvântul principal al unui grup, determinat de alții"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea V, Lecția 10 (Repere)."
+- "[DOOM3 pe dexonline: paisprezece](https://dexonline.ro/definitie/paisprezece)."
+linkuri_subsol:
+- [ascultarea-activa.html, "Lecția anterioară: Strategii de ascultare activă"]
+- [adverbul.html, "Lecția următoare: Adverbul"]
+intrebari:
+- {id: "ro5j-m1", at: felurile, sec: felurile, t: mcq, q: "Care numeral cardinal are forme de gen?", o: ["doi/două", "trei", "zece", "o sută"], a: 0, e: "Și unu/una, și compusele cu ele."}
+- {id: "ro5j-m2", at: felurile, sec: felurile, t: tf, q: "„Unsprezece” este un numeral cardinal compus.", a: true, e: "Unu + spre + zece."}
+- {id: "ro5j-m3", at: valorile, sec: valorile, t: mcq, q: "„Am luat tramvaiul 36.” Ce valoare are „36”?", o: ["substantivală", "adjectivală", "pronominală", "adverbială"], a: 0, e: "Denumește numeric un obiect."}
+- {id: "ro5j-m4", at: valorile, sec: valorile, t: mcq, q: "„A treia a întârziat.” Ce valoare are „a treia”?", o: ["pronominală", "adjectivală", "substantivală", "verbală"], a: 0, e: "Înlocuiește un substantiv (a treia actriță)."}
+- {id: "ro5j-m5", at: adjunct, sec: adjunct, t: mcq, q: "„Le dăruiesc celor trei cărți.” Funcția lui „celor trei”:", o: ["complement indirect", "complement direct", "subiect", "atribut adjectival"], a: 0, e: "Cui le dăruiesc? celor trei: dativ."}
+- {id: "ro5j-m6", at: centru, sec: centru, t: mcq, q: "„Ne vedem la ora 14.” Funcția lui „14”:", o: ["atribut în nominativ", "subiect", "complement direct", "circumstanțial de loc"], a: 0, e: "Numeral substantival după un substantiv: atribut în nominativ."}
+- {id: "ro5j-1", at: final, sec: valorile, t: match, q: "Potrivește numeralul cu valoarea lui.", pairs: [["trei copii", "adjectivală"], ["doi dintre ei", "pronominală"], ["anul 1918", "substantivală"]], e: "Adjectival determină, pronominal înlocuiește, substantival denumește."}
+- {id: "ro5j-2", at: final, sec: adjunct, t: mcq, q: "„Douăzeci de ochi ne priveau.” Funcția lui „douăzeci”:", o: ["atribut adjectival", "subiect", "complement direct", "nume predicativ"], a: 0, e: "Determină substantivul „ochi” (prin de); subiectul e „ochi”."}
+- {id: "ro5j-3", at: final, sec: adjunct, t: tf, q: "În „Radu este primul”, „primul” are funcția de nume predicativ.", a: true, e: "Numeral ordinal pronominal după verbul copulativ „este”."}
+- {id: "ro5j-4", at: final, sec: adjunct, t: mcq, q: "„Mă ascund de doi dintre ei.” Funcția lui „doi”:", o: ["complement prepozițional", "subiect", "atribut genitival", "complement indirect"], a: 0, e: "Mă ascund de cine? de doi: complement prepozițional."}
+- {id: "ro5j-5", at: final, sec: felurile, t: mcq, q: "Care formă este corectă?", o: ["a doua scenă", "a doilea scenă", "al doua scenă", "a doia scenă"], a: 0, e: "Feminin: a doua."}
+- {id: "ro5j-6", at: final, sec: adjunct, t: mcq, q: "„Rolurile celor doi sunt dificile.” Funcția lui „celor doi”:", o: ["atribut genitival", "complement indirect", "subiect", "complement direct"], a: 0, e: "Rolurile cui? celor doi: genitiv."}
+- {id: "ro5j-7", at: final, sec: adjunct, t: tf, q: "În „Am trei teste”, numeralul „trei” are valoare pronominală.", a: false, e: "Are valoare adjectivală: determină substantivul „teste”; atribut adjectival."}
+- {id: "ro5j-8", at: final, sec: adjunct, t: mcq, q: "„L-am întâlnit pe al doilea în curte.” Funcția lui „pe al doilea”:", o: ["complement direct", "complement indirect", "subiect", "circumstanțial de loc"], a: 0, e: "Pe cine am întâlnit? pe al doilea."}

@@ -1,0 +1,115 @@
+slug: arta-spectacolului
+titlu: "Arta spectacolului. Personajul dramatic"
+eticheta: "Limba română · Unitatea 5 · Lecția 3 din 13"
+intrebare: "Pe scenă vezi trei actori. Câți oameni au muncit, de fapt, ca să-i vezi acolo?"
+intro: "Mult mai mulți! Afli cine face un spectacol (**regizorul**, **actorii**, **scenograful**, **costumierul**, **machieurul**, **recuzitorul**, tehnicienii) și de ce **personajul dramatic** are o **natură dublă**: e o ființă inventată de autor, dar prinde viață prin actor."
+durata: cam 25 de minute
+descriere: "Arta spectacolului și personajul dramatic pentru clasa a VII-a: originea cuvântului teatru, oamenii care fac un spectacol (regizor, actori, scenograf, coregraf, costumier, machieur, recuzitor, tehnicieni de lumini și sunet), dubla natură a personajului dramatic, caracterizarea directă și indirectă."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Două măști de teatru">
+  <path d="M70 90 Q160 60 220 100 Q225 210 150 260 Q80 220 70 90Z" fill="#fff" opacity=".95"/>
+  <path d="M180 140 Q260 110 330 140 Q330 260 255 300 Q185 260 180 140Z" fill="#fff" opacity=".7"/>
+  <g fill="#1e6b3a"><ellipse cx="120" cy="140" rx="18" ry="10"/><ellipse cx="180" cy="135" rx="18" ry="10"/><path d="M110 190 Q150 230 195 185 Q150 205 110 190Z"/>
+  <ellipse cx="230" cy="185" rx="18" ry="10"/><ellipse cx="290" cy="185" rx="18" ry="10"/><path d="M225 255 Q260 220 300 255 Q260 240 225 255Z"/></g>
+  <path d="M40 340 H360" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Cine desenează decorul și costumele unui spectacol?"
+  variante: "a) regizorul · b) scenograful · c) recuzitorul"
+  raspuns: |
+    **b) Scenograful** le desenează, sub îndrumarea **regizorului**; costumele le realizează apoi **costumierul**, în atelierele teatrului. **Recuzitorul** se ocupă de obiectele folosite pe scenă (recuzita).
+sectiuni:
+- id: teatrul
+  titlu: "Teatrul: locul unde privești"
+  toc: Teatrul
+  md: |
+    **Textul dramatic**, numit și **piesă de teatru**, e scris ca să fie **reprezentat** (jucat) pe scenă. Cuvântul *teatru* a intrat în română din **franceză**; francezii îl au din latinescul *theatrum*, iar romanii, din grecescul *théatron*, „locul unde oamenii veneau să vadă spectacole”, de la verbul *theáomai*, „a privi, a observa”.
+
+    :::chain
+    - greacă: *théatron* (loc de privit)
+    - latină: *theatrum*
+    - franceză: *théâtre*
+    - română: **teatru**
+    :::
+
+    [[mini]]
+- id: oamenii
+  titlu: "Cine face un spectacol"
+  toc: Oamenii
+  md: |
+    | Cine | Ce face |
+    |---|---|
+    | **regizorul** | propune o interpretare a piesei, scrie scenariul regizoral, alege actorii, îi îndrumă la repetiții, aprobă decorul, costumele, sunetul, luminile |
+    | **actorii** | interpretează personajele |
+    | **scenograful** | desenează decorul și costumele, sub îndrumarea regizorului |
+    | **coregraful** | îi învață pe actori dansurile și mișcările ritmice, când e cazul |
+    | **costumierul** | realizează costumele după modelul scenografului |
+    | **machieurul** | se ocupă de machiaj |
+    | **recuzitorul** | procură și păstrează **recuzita**: mobilă, obiecte folosite pe scenă |
+    | **tehnicianul de lumini** | luminile din timpul reprezentației |
+    | **tehnicianul de sunet** | efectele sonore și muzica |
+
+    [[lab oamenii]]
+
+    :::box Exemplu rezolvat (ca în manual)
+    **Cerință:** Cine pune în aplicare indicația „*Lumina scade, parcă intrăm într-un vis… Acest moment de vis poate fi acompaniat cu muzică*”?
+
+    **Răspuns:** **tehnicianul de lumini** (lumina scade), **tehnicianul de sunet** (muzica), iar chipurile fantastice de la ferestre le pregătesc **scenograful** și **recuzitorul**. Toți lucrează după viziunea **regizorului**.
+    :::
+
+    [[mini]]
+- id: personajul
+  titlu: "Personajul dramatic"
+  toc: Personajul
+  md: |
+    **Personajul dramatic** seamănă cu personajul dintr-o poveste: e **inventat de autor**. Dar are o **natură dublă**: ființei imaginate i se alătură o **ființă reală**, **actorul**, care îi dă voce, chip și gesturi. Același personaj arată altfel în fiecare spectacol, după actorul care îl joacă.
+
+    Personajele **comunică** prin **dialog** și **monolog**. Ele sunt construite:
+
+    :::cards
+    **Direct** prin **indicațiile autorului** (lista personajelor: „RADU, 13 ani”) sau prin ce spun **alte personaje** despre ele („Doinița este deșteapta clasei”, spune Radu).
+    **Indirect** trăsăturile le **deduci tu** din comportament, gesturi, limbaj, relațiile cu ceilalți (Radu își cere scuze: e sincer și știe să recunoască o greșeală).
+    :::
+
+    Cei trei copii sunt **prieteni și colegi**, egali: niciunul nu e șeful celorlalți. Au mici **conflicte** (cearta despre poezii), dar și le rezolvă. Doinița are rolul cel mai important în rezolvarea problemei, dar toți trei povestesc la fel de mult.
+
+    :::ro Teatrul la Iași
+    Primul spectacol de teatru în limba română a fost jucat la **Iași**, în **1816**: pastorala *Mirtil și Hloe*, pregătită de **Gheorghe Asachi**. Azi, Teatrul Național din Iași funcționează într-o clădire construită între 1894 și 1896 de arhitecții vienezi Fellner și Helmer.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "*Teatru* vine, prin franceză și latină, din grecescul *théatron*, „locul unde privești”."
+- "La un spectacol lucrează **regizorul**, **actorii**, **scenograful**, **coregraful**, **costumierul**, **machieurul**, **recuzitorul**, **tehnicienii de lumini și de sunet**."
+- "**Regizorul** propune interpretarea piesei și îi coordonează pe toți."
+- "**Personajul dramatic** are o **natură dublă**: ființă ficțională + actorul real."
+- "Personajul e construit **direct** (indicații ale autorului, alte personaje) și **indirect** (comportament, gesturi, limbaj, relații)."
+greseli:
+- ["Scenograful coase costumele.", "Scenograful le **desenează**; costumierul le **realizează**."]
+- ["Recuzita înseamnă costumele.", "Recuzita = mobila și obiectele folosite pe scenă."]
+- ["Personajul dramatic e chiar actorul.", "Personajul e inventat de autor; actorul îl interpretează (natura dublă)."]
+- ["Ce spune Radu despre Doinița e caracterizare indirectă.", "E caracterizare **directă**, făcută de alt personaj."]
+glosar:
+- [regizor, "cel care pune în scenă o piesă și coordonează spectacolul"]
+- [scenograf, "cel care desenează decorul și costumele"]
+- [recuzită, "obiectele și mobila folosite pe scenă"]
+- [machieur, "specialist în machiaj"]
+- [reprezentație, "spectacolul jucat în fața publicului"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea V, Lecția 3."
+- "[Etimologia cuvântului theatre, Online Etymology Dictionary](https://www.etymonline.com/word/theater)."
+- "[Iași National Theatre, Wikipedia (engleză)](https://en.wikipedia.org/wiki/Ia%C8%99i_National_Theatre): 27 decembrie 1816, Mirtil și Hloe, clădirea Fellner și Helmer (1894–1896)."
+linkuri_subsol:
+- [structura-dramatic.html, "Lecția anterioară: Structura textului dramatic"]
+- [rolul-dialogului.html, "Lecția următoare: Rolul dialogului"]
+intrebari:
+- {id: "ro5c-m1", at: teatrul, sec: teatrul, t: mcq, q: "Ce înseamnă grecescul „théatron”?", o: ["locul unde oamenii veneau să vadă spectacole", "masca actorului", "cortina", "corul"], a: 0, e: "Vine de la „theáomai”, a privi."}
+- {id: "ro5c-m2", at: oamenii, sec: oamenii, t: mcq, q: "Cine alege actorii și îi îndrumă la repetiții?", o: ["regizorul", "scenograful", "recuzitorul", "dramaturgul"], a: 0, e: "Regizorul conduce montarea piesei."}
+- {id: "ro5c-m3", at: oamenii, sec: oamenii, t: tf, q: "Recuzitorul procură și păstrează obiectele necesare pe scenă.", a: true, e: "Mobila, obiectele mărunte: recuzita."}
+- {id: "ro5c-m4", at: personajul, sec: personajul, t: mcq, q: "De ce spunem că personajul dramatic are o natură dublă?", o: ["e inventat de autor și interpretat de un actor real", "are două nume", "apare în două acte", "e bun și rău"], a: 0, e: "Ființa ficțională + ființa reală (actorul)."}
+- {id: "ro5c-1", at: final, sec: oamenii, t: match, q: "Potrivește meseria cu ce face.", pairs: [["costumierul", "realizează costumele"], ["coregraful", "îndrumă dansurile"], ["machieurul", "se ocupă de machiaj"]], e: "Fiecare lucrează după viziunea regizorului."}
+- {id: "ro5c-2", at: final, sec: personajul, t: mcq, q: "„RADU, 13 ani” din lista personajelor îl caracterizează pe Radu:", o: ["direct, prin indicațiile autorului", "indirect, prin gesturi", "prin monolog", "nu îl caracterizează"], a: 0, e: "Lista personajelor e o caracterizare directă."}
+- {id: "ro5c-3", at: final, sec: personajul, t: tf, q: "Din faptul că Radu își cere scuze deducem singuri o trăsătură: e caracterizare indirectă.", a: true, e: "Trăsătura reiese din comportament."}
+- {id: "ro5c-4", at: final, sec: teatrul, t: mcq, q: "Pe ce cale a intrat cuvântul „teatru” în limba română?", o: ["pe filieră franceză", "direct din greacă", "din engleză", "din slavă"], a: 0, e: "Greacă → latină → franceză → română."}
+- {id: "ro5c-5", at: final, sec: oamenii, t: mcq, q: "Cine se ocupă de efectele sonore dintr-un spectacol?", o: ["tehnicianul de sunet", "tehnicianul de lumini", "coregraful", "costumierul"], a: 0, e: "Muzica și zgomotele de scenă țin de tehnicianul de sunet."}
+- {id: "ro5c-6", at: final, sec: personajul, t: tf, q: "Personajele dramatice comunică doar prin narator.", a: false, e: "Comunică prin dialog și monolog; nu există narator."}
+- {id: "ro5c-7", at: final, sec: personajul, t: mcq, q: "Ce relație există între Radu, Eliza și Doinița?", o: ["prietenie, egalitate", "rudenie", "subordonare", "rivalitate"], a: 0, e: "Sunt colegi și prieteni; au mici certuri, dar se împacă."}

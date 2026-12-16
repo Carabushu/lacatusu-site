@@ -1,0 +1,30 @@
+<style>#lab-r5m .txt2{font-size:17px;line-height:2.5;background:var(--bg);border-radius:8px;padding:10px 14px;margin:0 0 10px}#lab-r5m .tw{font:inherit;font-size:17px;min-height:38px;line-height:1.45;text-align:left;padding:4px 6px;margin:0 1px;border-radius:6px;border:2px dashed var(--acc);background:transparent;color:var(--ink);cursor:pointer}#lab-r5m .list .tw{display:block;width:100%;margin:6px 0;min-height:44px}#lab-r5m .tw.cur{background:#ffd166;color:#10131a;border-style:solid}#lab-r5m .tw.ok{border:2px solid var(--good);background:transparent}#lab-r5m .tw.sel{background:var(--acc);color:#fff}#lab-r5m .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}#lab-r5m .ord li{margin:6px 0}</style><div class="lab" id="lab-r5m">
+<h3>Laborator: ce fel de text este?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: recunoaște tiparul</button></div>
+<div class="list"><button class="tw">Vino la teatru! O poveste te așteaptă! De unde vine nevoia noastră de povești?</button><button class="tw">Teatrul Metropolis a fost înființat la 1 ianuarie 2007 și are două săli.</button><button class="tw">Prezentați-vă cu cel puțin 30 de minute înainte de spectacol. Biletele trebuie preschimbate la casă.</button><button class="tw">Sala e o explozie de roșu, cu foaiere elegante și o cafenea cu aer englezesc.</button><button class="tw">ÎNSCRIE-TE ACUM în clubul de teatru! Nu vrei să urci și tu pe scenă?</button><button class="tw">Pentru a scrie o cerere: 1. Scrie adresarea. 2. Completează datele. 3. Semnează.</button></div><div class="ctrl"></div>
+<div class="out" aria-live="polite">Atinge un text ca să afli ce tipar are și după ce îl recunoști.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Textele despre Teatrul Metropolis sunt rezumate după manual, care le-a adaptat de pe site-ul teatrului.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-r5m'), out = lab.querySelector('.out'), C = {"pe": "persuasiv", "in": "informativ", "pr": "procedural", "de": "descriptiv"}, T = [["pe", "Exclamații, întrebare retorică, apel la emoție: persuasiv."], ["in", "Fapte, dată, numerale, nume propriu: informativ."], ["pr", "Instrucțiuni, „trebuie”, imperativ: procedural."], ["de", "Substantive și adjective care arată cum arată locul: descriptiv."], ["pe", "Majuscule, exclamație, întrebare retorică: persuasiv."], ["pr", "Pași numerotați: procedural."]], START = "Atinge un text ca să afli ce tipar are și după ce îl recunoști.";
+const tw = [...lab.querySelectorAll('.tw')], ctrl = lab.querySelector('.ctrl');
+let mode = 'ex', i = 0, score = 0, miss = false;
+ctrl.innerHTML = Object.keys(C).map(k => `<button data-c="${k}">${C[k]}</button>`).join('');
+const say = (k, pre) => { const t = T[k]; out.innerHTML = (pre || '') + `<b>${tw[k].textContent}</b> → <b>${C[t[0]]}</b>. ${t[1]}`; };
+const setCur = () => { tw.forEach((b, k) => b.classList.toggle('cur', mode === 'joc' && k === i));
+  if (mode === 'joc' && i < tw.length) { tw[i].scrollIntoView({block: 'nearest'}); out.innerHTML = `Marcat cu galben: <b>${tw[i].textContent}</b>. Ce este? Alege de pe butoane.`; } };
+tw.forEach((b, k) => b.addEventListener('click', () => { if (mode === 'ex') { tw.forEach(x => x.classList.remove('sel')); b.classList.add('sel'); say(k); } }));
+ctrl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+  if (mode === 'ex') { const ks = tw.map((x, k) => k).filter(k => T[k][0] === b.dataset.c); tw.forEach((x, k) => x.classList.toggle('sel', ks.includes(k)));
+    out.innerHTML = ks.length ? `<b>${C[b.dataset.c]}</b>: ${ks.map(k => tw[k].textContent).join(' · ')}` : `Nu există <b>${C[b.dataset.c]}</b> aici.`; return; }
+  if (i >= tw.length) return;
+  if (T[i][0] === b.dataset.c) { if (!miss) score++; miss = false; tw[i].classList.add('ok'); say(i, '<span style="color:var(--good)">✔ Corect.</span> '); i++;
+    if (i === tw.length) { tw.forEach(x => x.classList.remove('cur')); out.innerHTML += `<br><b>Gata: ${score} din ${tw.length} din prima încercare.</b>`; } else { const msg = out.innerHTML; setCur(); out.innerHTML = msg + `<br>Următorul: <b>${tw[i].textContent}</b>.`; } }
+  else { miss = true; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${tw[i].textContent}</b> nu este „${C[b.dataset.c]}”. Mai încearcă.`; } }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  i = 0; score = 0; miss = false; tw.forEach(x => x.classList.remove('ok', 'sel', 'cur'));
+  if (mode === 'joc') setCur(); else out.innerHTML = START; }));
+}
+</script>

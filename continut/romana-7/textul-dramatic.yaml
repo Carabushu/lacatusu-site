@@ -1,0 +1,117 @@
+slug: textul-dramatic
+titlu: "Textul dramatic: „Vrem să vă dăruim câte o fereastră” de Matei Vișniec"
+eticheta: "Limba română · Unitatea 5 · Lecția 1 din 13"
+intrebare: "Te poți rătăci într-o bibliotecă? Trei copii zic că da, și vin pe scenă să-ți povestească."
+intro: "Citești primul tău **text dramatic** din unitate: o piesă scurtă a lui **Matei Vișniec**, scrisă ca să fie **jucată pe scenă**. Afli cine sunt personajele, ce li se întâmplă în fiecare dintre cele **patru scene** și cum ies din „labirint”."
+durata: cam 25 de minute
+descriere: "Vrem să vă dăruim câte o fereastră de Matei Vișniec pentru clasa a VII-a: autorul, personajele Radu, Eliza și Doinița, rezumatul pe scene, biblioteca-labirint, revelația Doiniței și soluția: cărțile deschise ca ferestre."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Rafturi cu cărți și un labirint">
+  <g fill="#fff"><rect x="60" y="80" width="280" height="10"/><rect x="60" y="190" width="280" height="10"/><rect x="60" y="300" width="280" height="10"/></g>
+  <g fill="#fff" opacity=".8"><rect x="75" y="30" width="22" height="50"/><rect x="102" y="40" width="18" height="40"/><rect x="125" y="25" width="26" height="55"/><rect x="210" y="35" width="20" height="45"/><rect x="235" y="28" width="24" height="52"/><rect x="85" y="140" width="22" height="50"/><rect x="112" y="130" width="26" height="60"/><rect x="250" y="135" width="22" height="55"/><rect x="280" y="145" width="18" height="45"/><rect x="90" y="250" width="24" height="50"/><rect x="200" y="245" width="20" height="55"/><rect x="225" y="255" width="26" height="45"/></g>
+  <rect x="160" y="120" width="70" height="70" fill="none" stroke="#ffd166" stroke-width="8"/><path d="M195 120 V190 M160 155 H230" stroke="#ffd166" stroke-width="5"/></svg>
+ghiceste:
+  intrebare: "Prin ce se deosebește un text dramatic de o poveste (text narativ)?"
+  variante: "a) Are mereu un narator care povestește. · b) E scris ca să fie jucat pe scenă: personajele vorbesc direct, fără narator. · c) E scris în versuri."
+  raspuns: |
+    **b)** În textul dramatic **nu există narator**. Află totul din **replicile personajelor** și din **indicațiile autorului**. Piesa lui Vișniec are o surpriză: personajele joacă rolul de povestitori, dar o fac tot prin replici, adresându-se spectatorilor.
+sectiuni:
+- id: autorul
+  titlu: "Autorul: Matei Vișniec"
+  toc: Autorul
+  md: |
+    **Matei Vișniec** s-a născut în **1956**, la **Rădăuți** (județul Suceava). E cel mai cunoscut **dramaturg** român de azi, dar și poet și romancier. În anii comunismului, cenzura i-a respins piesele. În **1987** a plecat în **Franța** și s-a stabilit la **Paris**, unde a scris multe piese în limba franceză, jucate în numeroase țări.
+
+    A scris și **piese pentru copii**, de exemplu *Omul de zăpadă care voia să întâlnească soarele* sau *Povestea regelui supărat pe clovn*. Textul pe care îl studiezi, *Vrem să vă dăruim câte o fereastră*, este o **piesă într-un act**, publicată pentru prima dată în manualul tău.
+
+    :::cards
+    **Dramaturg** autorul unui text dramatic (al unei piese de teatru).
+    **Piesă într-un act** text dramatic scurt, jucat fără pauză.
+    **Cenzură** controlul autorităților asupra a ce se publică sau se joacă; în comunism, multe opere erau interzise.
+    :::
+
+    [[mini]]
+- id: personajele
+  titlu: "Personajele și decorul"
+  toc: Personajele
+  md: |
+    La începutul piesei, autorul dă **lista personajelor**: **Radu** (13 ani), **Doinița** (13 ani) și **Eliza** (12 ani), trei colegi care locuiesc în același cartier. Apoi descrie **decorul**: cărți atârnate de tavan cu fire invizibile și rame de ferestre care „plutesc” printre ele.
+
+    :::cards
+    **Doinița** „deșteapta clasei”: îi plac istoria și cărțile, scrie poezii pentru ea însăși, știe ce sunt faunul și inorogul. Ea are ideea salvatoare.
+    **Radu** grăbit, vrea să „avanseze” și să nu-i plictisească pe spectatori; spune ce gândește (o supără pe Doinița), apoi își cere scuze; se sperie și strigă „Ajutor!”.
+    **Eliza** atentă la detalii („Nu te grăbi”), vrea să facă un selfie, are umbrelă; plânge când se simt pierduți.
+    :::
+
+    Personajele **nu doar trăiesc** întâmplarea: o **povestesc publicului** și o **rejoacă** („jucând momentul”). De aceea, piesa are două timpuri: **azi**, pe scenă, și **vinerea trecută**, când s-a întâmplat totul.
+
+    [[mini]]
+- id: scenele
+  titlu: "Ce se întâmplă, scenă cu scenă"
+  toc: Scenele
+  md: |
+    :::chain
+    - **Scena 1.** Copiii vin în fața spectatorilor și le propun să le povestească o întâmplare. Ieșiseră de la școală, începuse să plouă și au intrat într-o bibliotecă nouă, plină de cărți, fără calculatoare și, se pare, fără ferestre. Doinița admiră tavanele pictate; luminile scad și apar, ca într-un vis, un faun, o nimfă, un inorog și îngerași.
+    - **Scena 2.** Radu bate din palme și „gonește” visul. Spune publicului că Doinița scrie poezii; ea se supără, el își cere scuze. Apoi copiii trec dintr-o încăpere în alta, numărându-le, și își dau seama că se învârt în cerc: biblioteca e un **labirint**. Telefoanele nu au semnal.
+    - **Scena 3.** Copiii coboară în sală, printre spectatori, și strigă după ajutor. Se sperie: Eliza plânge, lui Radu i se usucă gura. Când Eliza spune că sunt pierduți, Doinița are o **revelație**: *nimeni nu se pierde într-o bibliotecă*.
+    - **Scena 4.** Doinița propune ca fiecare să deschidă o carte. Citind, copiii descoperă că biblioteca are **ferestre**, nevăzute până atunci, spre oraș, spre lume, spre trecut și viitor, spre ei înșiși. Ies citind. La final le „dăruiesc” spectatorilor câte o fereastră: cărți sau foi cu poezii.
+    :::
+
+    [[lab ordinea]]
+
+    [[mini]]
+- id: solutia
+  titlu: "Ieșirea din labirint"
+  toc: Soluția
+  md: |
+    Soluția nu e o ușă, ci **lectura**. Copiii nu găsesc ieșirea alergând, ci **deschizând cărți**. „Ferestrele” bibliotecii sunt cărțile: când citești, vezi lumi pe care nu le-ai văzut. Labirintul se transformă într-un **spațiu al deschiderilor**.
+
+    :::box Exemplu rezolvat (ca în manual)
+    **Cerință:** Completează două coloane pentru scena 3: *Ce s-a întâmplat?* / *De ce s-a întâmplat?*
+
+    **Răspuns:** *Ce s-a întâmplat?* Copiii au coborât în sală și au strigat după ajutor. *De ce?* Pentru că nu mai găseau ieșirea și se simțeau pierduți. *Ce s-a întâmplat?* Doinița a avut o idee. *De ce?* Pentru că vorbele Elizei („suntem pierduți”) au făcut-o să se gândească la ce e de fapt o bibliotecă.
+    :::
+
+    :::ro Unde poți vedea teatru pentru copii
+    Aproape fiecare oraș mare din România are un **teatru de păpuși** sau un **teatru pentru copii și tineret**: de exemplu Teatrul „Țăndărică” din București sau Teatrul „Luceafărul” din Iași. Matei Vișniec povestește că s-a „hrănit” cu teatru de păpuși în copilărie, la Rădăuți.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "*Vrem să vă dăruim câte o fereastră* este un **text dramatic** (piesă într-un act, patru scene) de **Matei Vișniec** (n. 1956, Rădăuți)."
+- "Personaje: **Radu**, **Doinița**, **Eliza**, trei colegi de 12–13 ani."
+- "Copiii povestesc publicului cum s-au rătăcit într-o **bibliotecă-labirint** și rejoacă momentele."
+- "**Doinița** are revelația: „nimeni nu se pierde într-o bibliotecă”; propune să deschidă cărți."
+- "Cărțile deschise devin **ferestre**; copiii ies citind și dăruiesc spectatorilor câte o fereastră."
+greseli:
+- ["Piesa are un narator care povestește.", "În textul dramatic nu există narator; personajele povestesc chiar ele, prin replici adresate publicului."]
+- ["Copiii ies din bibliotecă găsind o ușă.", "Ies **citind**: cărțile deschise sunt ferestrele bibliotecii."]
+- ["Radu are ideea salvatoare.", "**Doinița** are revelația și propune să deschidă cărțile."]
+glosar:
+- [text dramatic, "text scris ca să fie jucat pe scenă, alcătuit din replici și indicații ale autorului"]
+- [dramaturg, "autorul unei piese de teatru"]
+- [labirint, "loc cu multe drumuri încâlcite, din care ieși greu"]
+- [revelație, "înțelegere bruscă, idee care îți apare dintr-odată"]
+- [faun, "în mitologia romană, divinitate a câmpurilor, cu coarne și picioare de țap"]
+- [inorog, "animal fabulos cu un corn în frunte (licorn)"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea V, Lecția 1 (textul lui Matei Vișniec și aplicațiile)."
+- "[Matei Vișniec, Wikipedia (engleză)](https://en.wikipedia.org/wiki/Matei_Vi%C8%99niec): naștere, plecarea în Franța în 1987, cenzura."
+- "[visniec.com, biografie](https://visniec.com/biography.html)."
+linkuri_subsol:
+- [cu-noroc-fara-noroc.html, "Unitatea anterioară: Recapitulare, Cu noroc, fără noroc"]
+- [structura-dramatic.html, "Lecția următoare: Structura textului dramatic. Indicațiile scenice"]
+intrebari:
+- {id: "ro5a-m1", at: autorul, sec: autorul, t: mcq, q: "Cum se numește autorul unui text dramatic?", o: ["dramaturg", "narator", "regizor", "actor"], a: 0, e: "Dramaturgul scrie piesa; regizorul o pune în scenă."}
+- {id: "ro5a-m2", at: autorul, sec: autorul, t: tf, q: "Matei Vișniec s-a născut la Rădăuți și s-a stabilit la Paris.", a: true, e: "Născut în 1956 la Rădăuți, a plecat în Franța în 1987."}
+- {id: "ro5a-m3", at: personajele, sec: personajele, t: mcq, q: "Care personaj scrie poezii?", o: ["Doinița", "Eliza", "Radu", "niciunul"], a: 0, e: "Radu le spune spectatorilor că Doinița scrie poezii, iar ea se supără."}
+- {id: "ro5a-m4", at: scenele, sec: scenele, t: mcq, q: "De ce intră copiii în bibliotecă?", o: ["începuse să plouă", "aveau temă la istorie", "îi chemase bibliotecarul", "căutau o carte anume"], a: 0, e: "Ploaia i-a prins chiar în fața bibliotecii noi a orașului."}
+- {id: "ro5a-m5", at: scenele, sec: scenele, t: tf, q: "În scena 2, copiii își dau seama că se învârt în cerc, ca într-un labirint.", a: true, e: "Numără încăperile, care par toate la fel, și recunosc faunul de pe tavan."}
+- {id: "ro5a-m6", at: solutia, sec: solutia, t: mcq, q: "Care sunt „ferestrele” bibliotecii?", o: ["cărțile deschise", "ușile secrete", "telefoanele", "tavanele pictate"], a: 0, e: "Citind, copiii văd lumi noi: cărțile sunt ferestre."}
+- {id: "ro5a-1", at: final, sec: autorul, t: mcq, q: "Câte acte are piesa „Vrem să vă dăruim câte o fereastră”?", o: ["unul", "două", "trei", "patru"], a: 0, e: "E o piesă într-un act, cu patru scene."}
+- {id: "ro5a-2", at: final, sec: personajele, t: match, q: "Potrivește personajul cu replica sau fapta lui.", pairs: [["Radu", "strigă „Ajutor!”"], ["Eliza", "vrea să facă un selfie"], ["Doinița", "propune să deschidă câte o carte"]], e: "Faptele și vorbele arată trăsăturile personajelor."}
+- {id: "ro5a-3", at: final, sec: scenele, t: tf, q: "Copiii povestesc spectatorilor o întâmplare petrecută cu o zi înainte.", a: false, e: "Întâmplarea s-a petrecut vinerea trecută, după ore."}
+- {id: "ro5a-4", at: final, sec: scenele, t: mcq, q: "Ce face Radu ca să „gonească” visul de la începutul scenei 2?", o: ["bate din palme", "aprinde lumina", "strigă", "deschide o carte"], a: 0, e: "Gestul marchează trecerea de la scena 1 la scena 2."}
+- {id: "ro5a-5", at: final, sec: scenele, t: mcq, q: "Ce o face pe Doinița să aibă revelația?", o: ["Eliza spune „suntem pierduți”", "vede o fereastră", "găsește o hartă", "aude un zgomot afară"], a: 0, e: "Vorbele Elizei îi aduc ideea: nimeni nu se pierde într-o bibliotecă."}
+- {id: "ro5a-6", at: final, sec: personajele, t: tf, q: "Personajele doar trăiesc întâmplarea, fără să vorbească publicului.", a: false, e: "Se adresează des spectatorilor și rejoacă momentele."}
+- {id: "ro5a-7", at: final, sec: solutia, t: mcq, q: "Ce le dăruiesc copiii spectatorilor la final?", o: ["câte o fereastră: cărți sau foi cu poezii", "bilete la teatru", "flori", "hărți ale bibliotecii"], a: 0, e: "De aici vine titlul piesei."}

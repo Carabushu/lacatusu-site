@@ -1,0 +1,29 @@
+<style>#lab-r5k .txt2{font-size:17px;line-height:2.5;background:var(--bg);border-radius:8px;padding:10px 14px;margin:0 0 10px}#lab-r5k .tw{font:inherit;font-size:17px;min-height:38px;line-height:1.45;text-align:left;padding:4px 6px;margin:0 1px;border-radius:6px;border:2px dashed var(--acc);background:transparent;color:var(--ink);cursor:pointer}#lab-r5k .list .tw{display:block;width:100%;margin:6px 0;min-height:44px}#lab-r5k .tw.cur{background:#ffd166;color:#10131a;border-style:solid}#lab-r5k .tw.ok{border:2px solid var(--good);background:transparent}#lab-r5k .tw.sel{background:var(--acc);color:#fff}#lab-r5k .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}#lab-r5k .ord li{margin:6px 0}</style><div class="lab" id="lab-r5k">
+<h3>Laborator: ce fel de adverb e?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: clasifică adverbele</button></div>
+<p class="txt2"><button class="tw">Mâine</button> are loc selecția pentru trupa de teatru, <button class="tw">acolo</button>, în sala festivă.</p><p class="txt2">Am citit <button class="tw">chiar</button> <button class="tw">astăzi</button> anunțul. Te sfătuiesc <button class="tw">prietenește</button>: stăpânește-ți emoțiile!</p><p class="txt2">Colegii repetau <button class="tw">pe furiș</button>, iar emoțiile <button class="tw">de atunci</button> nu le-am uitat.</p><p class="txt2">Nu am <button class="tw">decât</button> un rol mic, dar îl joc <button class="tw">foarte bine</button>.</p><p class="txt2">Ne-am <button class="tw">mai</button> întâlnit <button class="tw">acasă</button> la Ana, iar hainele <button class="tw">de acasă</button> ne-au prins bine la repetiție.</p><div class="ctrl"></div>
+<div class="out" aria-live="polite">Atinge un adverb încadrat ca să afli felul și funcția lui.</div>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-r5k'), out = lab.querySelector('.out'), C = {"loc": "adverb de loc", "tim": "adverb de timp", "mod": "adverb de mod", "semi": "semiadverb (fără funcție)"}, T = [["tim", "Adverb de timp, circumstanțial de timp: când are loc selecția?"], ["loc", "Adverb de loc, circumstanțial de loc: unde?"], ["semi", "Semiadverb: întărește verbul, nu are funcție."], ["tim", "Adverb de timp, compus, circumstanțial de timp."], ["mod", "Adverb de mod derivat (prieten + -ește), circumstanțial de mod."], ["mod", "Locuțiune adverbială de mod: circumstanțial de mod."], ["tim", "Adverb de timp care determină substantivul „emoțiile”: atribut adverbial."], ["semi", "Semiadverb, folosit corect: în enunț negativ."], ["mod", "Adverb de mod la superlativ absolut, circumstanțial de mod."], ["semi", "Semiadverb, așezat corect între pronume și verb."], ["loc", "Adverb de loc compus, fără grad de comparație, circumstanțial de loc."], ["loc", "Adverb de loc care determină substantivul „hainele”: atribut adverbial."]], START = "Atinge un adverb încadrat ca să afli felul și funcția lui.";
+const tw = [...lab.querySelectorAll('.tw')], ctrl = lab.querySelector('.ctrl');
+let mode = 'ex', i = 0, score = 0, miss = false;
+ctrl.innerHTML = Object.keys(C).map(k => `<button data-c="${k}">${C[k]}</button>`).join('');
+const say = (k, pre) => { const t = T[k]; out.innerHTML = (pre || '') + `<b>${tw[k].textContent}</b> → <b>${C[t[0]]}</b>. ${t[1]}`; };
+const setCur = () => { tw.forEach((b, k) => b.classList.toggle('cur', mode === 'joc' && k === i));
+  if (mode === 'joc' && i < tw.length) { tw[i].scrollIntoView({block: 'nearest'}); out.innerHTML = `Marcat cu galben: <b>${tw[i].textContent}</b>. Ce este? Alege de pe butoane.`; } };
+tw.forEach((b, k) => b.addEventListener('click', () => { if (mode === 'ex') { tw.forEach(x => x.classList.remove('sel')); b.classList.add('sel'); say(k); } }));
+ctrl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+  if (mode === 'ex') { const ks = tw.map((x, k) => k).filter(k => T[k][0] === b.dataset.c); tw.forEach((x, k) => x.classList.toggle('sel', ks.includes(k)));
+    out.innerHTML = ks.length ? `<b>${C[b.dataset.c]}</b>: ${ks.map(k => tw[k].textContent).join(' · ')}` : `Nu există <b>${C[b.dataset.c]}</b> aici.`; return; }
+  if (i >= tw.length) return;
+  if (T[i][0] === b.dataset.c) { if (!miss) score++; miss = false; tw[i].classList.add('ok'); say(i, '<span style="color:var(--good)">✔ Corect.</span> '); i++;
+    if (i === tw.length) { tw.forEach(x => x.classList.remove('cur')); out.innerHTML += `<br><b>Gata: ${score} din ${tw.length} din prima încercare.</b>`; } else { const msg = out.innerHTML; setCur(); out.innerHTML = msg + `<br>Următorul: <b>${tw[i].textContent}</b>.`; } }
+  else { miss = true; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${tw[i].textContent}</b> nu este „${C[b.dataset.c]}”. Mai încearcă.`; } }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  i = 0; score = 0; miss = false; tw.forEach(x => x.classList.remove('ok', 'sel', 'cur'));
+  if (mode === 'joc') setCur(); else out.innerHTML = START; }));
+}
+</script>

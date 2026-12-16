@@ -1,0 +1,122 @@
+slug: rolul-dialogului
+titlu: "Rolul dialogului. Dialogul în textul scris și în spectacol"
+eticheta: "Limba română · Unitatea 5 · Lecția 4 din 13"
+intrebare: "Când un personaj se întoarce spre sală și îți vorbește, tu ce rol ai: spectator sau personaj?"
+intro: "Afli de ce **dialogul** e „motorul” textului dramatic: prin el aflăm întâmplările, timpul, locul și cum sunt personajele. Vezi cele **două planuri ale comunicării** (actor–actor și actor–spectatori), ce e **monologul** și ce tipuri de **replici** există."
+durata: cam 25 de minute
+descriere: "Rolul dialogului în textul dramatic pentru clasa a VII-a: dialog, replică, monolog, planurile comunicării în spectacol, tipuri de replici (întrebare–răspuns, completare, continuare, confirmare, conflict), dialogul ca mijloc de caracterizare, actul de limbaj."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un microfon și două baloane de dialog">
+  <rect x="170" y="90" width="60" height="120" rx="30" fill="#fff"/>
+  <path d="M140 180 Q140 250 200 250 Q260 250 260 180" fill="none" stroke="#fff" stroke-width="12"/>
+  <path d="M200 250 V320 M150 320 H250" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+  <path d="M40 60 H140 Q150 60 150 70 V120 Q150 130 140 130 H80 L60 150 V130 H40 Q30 130 30 120 V70 Q30 60 40 60Z" fill="#fff" opacity=".7"/>
+  <path d="M260 40 H360 Q370 40 370 50 V100 Q370 110 360 110 H340 V130 L320 110 H260 Q250 110 250 100 V50 Q250 40 260 40Z" fill="#ffd166"/></svg>
+ghiceste:
+  intrebare: "Un personaj vorbește singur, mult, pe scenă, iar celălalt personaj de lângă el tace. Cum se numește intervenția lui?"
+  variante: "a) replică scurtă · b) monolog · c) didascalie"
+  raspuns: |
+    **b) Monologul** e o intervenție **amplă** a unui personaj, în **absența** altuia sau în **prezența** unui personaj care **nu folosește dreptul la replică**. Manualul îl numește o **varietate a dialogului**.
+sectiuni:
+- id: dialogul
+  titlu: "Dialogul și monologul"
+  toc: Dialogul
+  md: |
+    **Dialogul** este modul principal de comunicare în textul dramatic: un **schimb de replici** între două sau mai multe personaje. Prin dialog:
+
+    :::cards
+    **Afli întâmplările** copiii povestesc cum s-au rătăcit.
+    **Afli timpul și spațiul** „vinerea trecută”, „pe la ora două”, „în fața noii biblioteci a orașului”.
+    **Cunoști personajele** ce spun și cum spun arată cum sunt.
+    :::
+
+    Într-un text dramatic contează **și replicile, și didascaliile**: împreună dau toate informațiile.
+
+    **Monologul dramatic** e o **varietate a dialogului**: o intervenție lungă a unui personaj, singur sau în fața altuia care nu-i răspunde.
+
+    [[mini]]
+- id: planurile
+  titlu: "Două planuri ale comunicării"
+  toc: Planurile
+  md: |
+    Într-un spectacol, comunicarea se face pe **două planuri**:
+
+    :::chain
+    - **actor ↔ actor**: dialogul dintre personaje („ELIZA (*către Radu*) – Radu…”);
+    - **actor → spectatori**: adresarea către public („RADU (*către spectatori*) – Iată ce vă propun…”).
+    :::
+
+    În piesa lui Vișniec, spectatorii sunt chemați să **asculte** și, la final, să-și spună **părerea**. În timpul reprezentației însă ei nu intervin cu replici: sunt **receptori activi** (râd, aplaudă, se emoționează), nu personaje care vorbesc.
+
+    Piesa are și **două timpuri**: timpul **reprezentației** (azi, pe scenă) și timpul **întâmplărilor** (vinerea trecută, după ora 14). Când personajele „joacă momentul”, trecutul devine prezent pe scenă: povestea e **mai vie** decât o simplă narațiune.
+
+    [[mini]]
+- id: replicile
+  titlu: "Tipuri de replici"
+  toc: Replicile
+  md: |
+    | Tipul | Ce face a doua replică | Exemplu (din piesă) |
+    |---|---|---|
+    | **întrebare – răspuns** | răspunde | „Ce este un inorog?” – „I se mai spune și licorn.” |
+    | **confirmare** | întărește ce s-a spus | „Noi ne întorceam de la școală…” – „Da, pe la ora două și ceva…” |
+    | **continuare** | duce povestea mai departe | „Am intrat toți trei în bibliotecă…” – „Și nu ne-a venit să credem…” |
+    | **completare** | adaugă detalii la aceeași idee | „Numai rafturi de cărți.” – „Nu tu DVD-uri, nu tu computere…” |
+    | **conflict** | se opune | „Să mergem în parc?” – „Nu, nu, mai bine la cinema…” |
+
+    [[lab replici]]
+
+    [[mini]]
+- id: caracterizare
+  titlu: "Dialogul caracterizează"
+  toc: Caracterizare
+  md: |
+    Dialogul ne arată personajele **prin ce spun** și **prin felul în care vorbesc**. Radu repetă „Gata, gata, gata…”, „Deci, deci, deci…”: e **grăbit**, vrea să nu-i plictisească pe spectatori. Când mărturisește că îi transpirau palmele și voia să fugă, se arată **sincer**, chiar cu umor.
+
+    Orice replică e un **act de limbaj**: vorbitorul spune ceva **cu o intenție** și vrea un **efect** asupra celuilalt. Când Radu le spune spectatorilor că Doinița scrie poezii, intenția lui e să o laude, dar efectul e că ea **se supără**, pentru că își scrie poeziile „pentru ea”.
+
+    :::box Exemplu rezolvat
+    **Cerință:** Ce trăsătură a lui Radu reiese din replica „Gata, gata, gata… Haideți să rezumăm. E foarte important să nu abuzăm de timpul spectatorilor…”?
+
+    **Răspuns:** Radu e **grăbit** și **organizat**: repetiția lui „gata” arată nerăbdarea, iar grija față de timpul spectatorilor arată că îi respectă. Trăsătura reiese **indirect**, din limbaj.
+    :::
+
+    :::ro Teatrul radiofonic
+    În România, **Radio România** are o tradiție lungă de **teatru radiofonic**: piese jucate doar din voci, muzică și zgomote. Acolo dialogul face totul: nu vezi decorul, așa că replicile și sunetele îți construiesc scena în minte. Multe înregistrări se pot asculta pe site-ul Radio România Cultural.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Dialogul** = schimb de replici; e modul principal de comunicare în textul dramatic."
+- "Prin dialog afli **întâmplările**, **timpul**, **spațiul** și **trăsăturile personajelor**."
+- "**Monologul** = intervenție amplă a unui personaj, fără răspuns; varietate a dialogului."
+- "În spectacol: **actor ↔ actor** și **actor → spectatori**."
+- "Tipuri de replici: întrebare–răspuns, confirmare, continuare, completare, conflict."
+- "Orice replică e un **act de limbaj**: are o intenție și produce un efect."
+greseli:
+- ["Monologul nu are legătură cu dialogul.", "Manualul îl numește o **varietate a dialogului**."]
+- ["Spectatorii devin personaje care răspund cu replici.", "Ei sunt receptori: ascultă, reacționează, dar nu primesc replici în text."]
+- ["Doar replicile contează, didascaliile se pot sări.", "Informațiile vin și din replici, și din didascalii."]
+glosar:
+- [dialog, "schimb de replici între două sau mai multe personaje"]
+- [monolog, "intervenție amplă a unui singur personaj"]
+- [act de limbaj, "o replică spusă cu o intenție, care produce un efect asupra celuilalt"]
+- [receptor, "cel care primește mesajul"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea V, Lecția 4 (Repere și aplicațiile 4, 7, 8)."
+- "[Radio România Cultural, teatru radiofonic](https://www.radioromaniacultural.ro/)."
+linkuri_subsol:
+- [arta-spectacolului.html, "Lecția anterioară: Arta spectacolului. Personajul dramatic"]
+- [semnificatii-ferestre.html, "Lecția următoare: Semnificațiile textului"]
+intrebari:
+- {id: "ro5d-m1", at: dialogul, sec: dialogul, t: mcq, q: "Care este modalitatea predominantă de comunicare în textul dramatic?", o: ["dialogul", "narațiunea", "descrierea", "scrisoarea"], a: 0, e: "Textul dramatic e construit din replici."}
+- {id: "ro5d-m2", at: dialogul, sec: dialogul, t: tf, q: "Monologul este o varietate a dialogului.", a: true, e: "Așa îl definește manualul."}
+- {id: "ro5d-m3", at: planurile, sec: planurile, t: mcq, q: "Câte planuri ale comunicării există într-un spectacol?", o: ["două: actor–actor și actor–spectatori", "unul", "trei", "patru"], a: 0, e: "Personajele vorbesc între ele și cu publicul."}
+- {id: "ro5d-m4", at: replicile, sec: replicile, t: mcq, q: "„Să mergem în parc?” – „Nu, nu, mai bine la cinema…” Ce tip de replici sunt?", o: ["conflict", "confirmare", "continuare", "completare"], a: 0, e: "A doua replică se opune propunerii."}
+- {id: "ro5d-m5", at: caracterizare, sec: caracterizare, t: mcq, q: "„Gata, gata, gata… Haideți să rezumăm.” Ce arată despre Radu?", o: ["că e grăbit", "că e trist", "că e leneș", "că e timid"], a: 0, e: "Repetiția arată nerăbdarea."}
+- {id: "ro5d-1", at: final, sec: replicile, t: match, q: "Potrivește perechea de replici cu tipul ei.", pairs: [["„Ce este un inorog?” – „I se mai spune și licorn.”", "întrebare – răspuns"], ["„Am intrat toți trei…” – „Și nu ne-a venit să credem…”", "continuare"], ["„Ne întorceam de la școală…” – „Da, pe la ora două…”", "confirmare"]], e: "Uită-te la ce face a doua replică față de prima."}
+- {id: "ro5d-2", at: final, sec: dialogul, t: tf, q: "Dialogul dramatic ajută la conturarea timpului și a spațiului acțiunii.", a: true, e: "„Vinerea trecută”, „în fața bibliotecii” apar în replici."}
+- {id: "ro5d-3", at: final, sec: planurile, t: mcq, q: "„RADU (către spectatori)” arată comunicarea pe planul:", o: ["actor – spectatori", "actor – actor", "autor – regizor", "regizor – actor"], a: 0, e: "Replica e adresată publicului."}
+- {id: "ro5d-4", at: final, sec: caracterizare, t: mcq, q: "Ce efect are asupra Doiniței replica lui Radu despre poeziile ei?", o: ["se supără", "se bucură", "plânge de fericire", "nu o aude"], a: 0, e: "Își scrie poeziile pentru ea și nu vrea să afle toată lumea."}
+- {id: "ro5d-5", at: final, sec: dialogul, t: tf, q: "Monologul presupune obligatoriu absența altor personaje de pe scenă.", a: false, e: "Poate fi rostit și în prezența unui personaj care nu răspunde."}
+- {id: "ro5d-6", at: final, sec: planurile, t: mcq, q: "Între timpul reprezentației și timpul întâmplărilor din piesă este:", o: ["o distanță: întâmplarea a avut loc vinerea trecută", "nicio diferență", "o distanță de un an", "o distanță de un secol"], a: 0, e: "Copiii povestesc azi ce au trăit vinerea trecută."}
+- {id: "ro5d-7", at: final, sec: caracterizare, t: mcq, q: "Cum se numește o replică rostită cu o intenție, care produce un efect asupra interlocutorului?", o: ["act de limbaj", "didascalie", "monolog", "tablou"], a: 0, e: "Orice schimb de replici e un act de limbaj."}

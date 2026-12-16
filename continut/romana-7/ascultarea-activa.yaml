@@ -1,0 +1,112 @@
+slug: ascultarea-activa
+titlu: "Strategii de ascultare activă"
+eticheta: "Limba română · Unitatea 5 · Lecția 9 din 13"
+intrebare: "Poți să auzi tot ce spune un prieten și totuși să nu-l asculți?"
+intro: "Da! A **auzi** e ușor; a **asculta activ** cere efort. Înveți cele **trei comportamente** ale ascultării active (**atenție**, **neîntrerupere**, **feedback**) și **tehnicile** prin care îi arăți celuilalt că îl asculți."
+durata: cam 20 de minute
+descriere: "Ascultarea activă pentru clasa a VII-a: atenția acordată vorbitorului, neîntreruperea, feedbackul prin reformulare și întrebări, tehnici: susținere verbală, întrebări de clarificare, reformulare, evocarea unor situații similare."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O ureche și unde sonore">
+  <path d="M170 90 Q260 70 270 170 Q275 230 220 260 Q200 275 205 310 Q200 340 170 335 Q140 330 150 300" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round"/>
+  <path d="M200 150 Q235 150 230 190 Q225 215 205 220" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+  <g fill="none" stroke="#ffd166" stroke-width="8" stroke-linecap="round"><path d="M90 160 Q70 200 90 240"/><path d="M60 140 Q30 200 60 260"/></g></svg>
+ghiceste:
+  intrebare: "Prietenul tău îți povestește despre un spectacol. Ce răspuns arată cel mai bine că l-ai ascultat?"
+  variante: "a) „Aha, bine. Știi ce am mâncat azi?” · b) „Vrei să spui că ți-a plăcut că decorul era simplu?” · c) „Lasă, că nici eu nu merg la teatru.”"
+  raspuns: |
+    **b)** E o **reformulare**: spui cu cuvintele tale ce ai înțeles, ca să verifici. E una dintre cele mai puternice tehnici de **ascultare activă**. Varianta a) schimbă subiectul, iar c) nu ține cont de ce a spus celălalt.
+sectiuni:
+- id: ce-este
+  titlu: "Ce este ascultarea activă"
+  toc: Ce este
+  md: |
+    **Ascultarea activă** este un **efort conștient** pe care îl faci ca să-l **auzi** și să-l **înțelegi** pe celălalt, astfel încât să-i primești mesajul întreg. Când asculți activ, partenerul se simte **ascultat și prețuit**, iar conversația se bazează pe **respect reciproc**.
+
+    Ascultarea activă se vede în **trei comportamente**:
+
+    | Comportamentul | Ce înseamnă |
+    |---|---|
+    | **atenția** acordată vorbitorului | contact vizual; ignori ce te distrage (zgomote, alte persoane); semnale verbale („da”, „înțeleg”, „aha”) sau gesturi de încurajare; urmărești ideile și limbajul nonverbal; nu-ți construiești răspunsul până nu termină |
+    | **neîntreruperea** vorbitorului | îți amâni intervenția până își termină ideea; îți arăți politicos dorința de a interveni |
+    | **feedbackul** | **reformulezi** sau **rezumi** ideile („Dacă am înțeles bine…”, „Vrei să spui că…”, „Asta înseamnă că…”); pui **întrebări** ca să ceri lămuriri |
+
+    [[mini]]
+- id: tehnici
+  titlu: "Tehnici de ascultare activă"
+  toc: Tehnici
+  md: |
+    :::cards
+    **Susținere verbală** cuvinte scurte care îl încurajează pe vorbitor: „da”, „înțeleg”, „aha”.
+    **Întrebări de clarificare** „Chiar? Cum a fost?”, „Ce vrei să spui prin…?”
+    **Reformulare** spui cu cuvintele tale ce ai înțeles: „Vrei să spui că ți-a plăcut simplitatea decorului?”
+    **Evocarea unor situații similare** povestești ceva asemănător: „Și eu am fost la teatru săptămâna trecută…”
+    :::
+
+    [[lab tehnici]]
+
+    :::box Exemplu rezolvat
+    **Cerință:** Ce tehnică folosește personajul care răspunde?
+
+    — Am văzut o piesă unde „palatul” regelui era doar un poliedru gri.
+    — **Vrei să spui că ți-a plăcut simplitatea decorului?**
+
+    **Răspuns:** **reformularea**: ascultătorul repetă ideea cu alte cuvinte, ca să verifice că a înțeles și să-l încurajeze pe vorbitor să continue.
+    :::
+
+    [[mini]]
+- id: autoevaluare
+  titlu: "Ești un ascultător activ?"
+  toc: Autoevaluare
+  md: |
+    Întreabă-te cât de des (**rar**, **uneori**, **frecvent**):
+
+    :::chain
+    - pun întrebări ca să-l încurajez pe vorbitor să-mi spună mai mult;
+    - mă uit la interlocutor și ascult ce spune;
+    - sunt atent și la gesturile, mimica și vocea lui;
+    - reformulez ce a spus, ca să fiu sigur că am înțeles;
+    - îl încurajez să continue, prin cuvinte sau gesturi;
+    - țin cont de punctul lui de vedere înainte să-i răspund sau să nu fiu de acord.
+    :::
+
+    Atenție la o capcană: dacă te lași influențat de **cum arată** un vorbitor ca să decizi dacă îl asculți, nu asculți activ.
+
+    :::ro Apolodor, pinguinul care a ajuns pe scenă
+    Dialogul din manual pomenește spectacolul *Apolodor* de la Teatrul Național din Cluj-Napoca, cu muzica Adei Milea. El pornește de la **Cartea cu Apolodor** de **Gellu Naum** (1915–2001): povestea în versuri a unui pinguin de la circ, din București, care pleacă până în **Labrador** ca să-și regăsească familia.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Ascultarea activă** = efort conștient de a-l auzi și a-l înțelege pe celălalt."
+- "Trei comportamente: **atenția** acordată vorbitorului, **neîntreruperea** lui, **feedbackul**."
+- "Atenția: contact vizual, ignori distragerile, semnale verbale, nu-ți pregătești răspunsul cât vorbește."
+- "Feedback: **reformulare/rezumare** („Vrei să spui că…”) și **întrebări** de lămurire."
+- "Tehnici: susținere verbală, întrebări de clarificare, reformulare, evocarea unor situații similare."
+greseli:
+- ["Ascultarea activă înseamnă să taci tot timpul.", "Înseamnă și să dai **feedback**: întrebări, reformulări, semnale verbale."]
+- ["Îți pregătești răspunsul cât vorbește celălalt.", "Aștepți să termine; altfel pierzi o parte din mesaj."]
+- ["„Aha” e un cuvânt nepoliticos.", "E un semnal de **susținere verbală**: arată că urmărești."]
+glosar:
+- [feedback, "răspunsul prin care arăți ce ai înțeles"]
+- [reformulare, "spunerea aceleiași idei cu alte cuvinte"]
+- [limbaj nonverbal, "gesturi, mimică, privire, poziția corpului"]
+- [interlocutor, "partenerul de dialog"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea V, Lecția 9."
+- "[Gellu Naum, Wikipedia (engleză)](https://en.wikipedia.org/wiki/Gellu_Naum): 1915–2001, Cartea cu Apolodor."
+linkuri_subsol:
+- [textul-dialogat.html, "Lecția anterioară: Textul dialogat. Tracul comunicativ"]
+- [numeralul.html, "Lecția următoare: Numeralul"]
+intrebari:
+- {id: "ro5i-m1", at: ce-este, sec: ce-este, t: mcq, q: "Care NU este un comportament al ascultării active?", o: ["construirea răspunsului în timp ce celălalt vorbește", "atenția acordată vorbitorului", "neîntreruperea vorbitorului", "oferirea unui feedback"], a: 0, e: "Răspunsul se construiește după ce partenerul a terminat."}
+- {id: "ro5i-m2", at: ce-este, sec: ce-este, t: tf, q: "Contactul vizual face parte din atenția acordată vorbitorului.", a: true, e: "Privești interlocutorul cât vorbește."}
+- {id: "ro5i-m3", at: tehnici, sec: tehnici, t: mcq, q: "„Și eu am fost la teatru săptămâna trecută…” este:", o: ["evocarea unei situații similare", "reformulare", "susținere verbală", "întrebare de clarificare"], a: 0, e: "Ascultătorul povestește ceva asemănător."}
+- {id: "ro5i-m4", at: tehnici, sec: tehnici, t: mcq, q: "„Da”, „înțeleg”, „aha” sunt exemple de:", o: ["susținere verbală", "reformulare", "întrerupere", "rezumare"], a: 0, e: "Semnale verbale de încurajare."}
+- {id: "ro5i-m5", at: autoevaluare, sec: autoevaluare, t: tf, q: "Un ascultător activ decide dacă ascultă pe cineva după cum arată.", a: false, e: "Aspectul vorbitorului nu trebuie să conteze."}
+- {id: "ro5i-1", at: final, sec: tehnici, t: match, q: "Potrivește replica cu tehnica.", pairs: [["„Chiar? Cum a fost?”", "întrebare de clarificare"], ["„Vrei să spui că decorul era simplu?”", "reformulare"], ["„Aha…”", "susținere verbală"]], e: "Fiecare arată, altfel, că asculți."}
+- {id: "ro5i-2", at: final, sec: ce-este, t: mcq, q: "Cum se simte partenerul când îl asculți activ?", o: ["ascultat și prețuit", "ignorat", "grăbit", "certat"], a: 0, e: "Conversația se bazează pe respect reciproc."}
+- {id: "ro5i-3", at: final, sec: ce-este, t: tf, q: "Semnalarea politicoasă a dorinței de a interveni ține de neîntreruperea vorbitorului.", a: true, e: "Îți arăți dorința fără să-l întrerupi."}
+- {id: "ro5i-4", at: final, sec: ce-este, t: mcq, q: "„Dacă am înțeles eu bine, vrei să…” este un exemplu de:", o: ["feedback prin reformulare", "întrerupere", "susținere nonverbală", "monolog"], a: 0, e: "Rezumi ce ai înțeles."}
+- {id: "ro5i-5", at: final, sec: ce-este, t: mcq, q: "Ce trebuie să faci cu zgomotele și persoanele care te distrag?", o: ["să le ignori", "să le comentezi", "să le privești", "să le imiți"], a: 0, e: "Îți păstrezi atenția pe vorbitor."}
+- {id: "ro5i-6", at: final, sec: autoevaluare, t: tf, q: "Ascultarea activă este un efort conștient.", a: true, e: "Nu e doar auzit; e efort de înțelegere."}
+- {id: "ro5i-7", at: final, sec: autoevaluare, t: mcq, q: "Cine a scris „Cartea cu Apolodor”?", o: ["Gellu Naum", "Matei Vișniec", "Vasile Alecsandri", "I.L. Caragiale"], a: 0, e: "Gellu Naum, poveste în versuri despre pinguinul Apolodor."}

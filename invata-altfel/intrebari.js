@@ -14851,6 +14851,513 @@ window.BANK = {
    }
   ]
  },
+ "adverbul": {
+  "title": "Adverbul. Posibilități combinatorii ale adverbului",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/adverbul.html",
+  "q": [
+   {
+    "id": "ro5k-m1",
+    "at": "felurile",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "„Ne întâlnim zi de zi.” „Zi de zi” este:",
+    "o": [
+     "locuțiune adverbială de timp",
+     "substantiv",
+     "adverb de loc",
+     "interjecție"
+    ],
+    "a": 0,
+    "e": "Sinonim cu „zilnic”."
+   },
+   {
+    "id": "ro5k-m2",
+    "at": "felurile",
+    "sec": "felurile",
+    "t": "tf",
+    "q": "Adverbul „acasă” are grade de comparație.",
+    "a": false,
+    "e": "Acasă, aici, afară, mereu nu au grade de comparație."
+   },
+   {
+    "id": "ro5k-m3",
+    "at": "functiile",
+    "sec": "functiile",
+    "t": "mcq",
+    "q": "„Am retrăit emoțiile de atunci.” Funcția lui „de atunci”:",
+    "o": [
+     "atribut adverbial",
+     "circumstanțial de timp",
+     "complement direct",
+     "subiect"
+    ],
+    "a": 0,
+    "e": "Determină substantivul „emoțiile”."
+   },
+   {
+    "id": "ro5k-m4",
+    "at": "functiile",
+    "sec": "functiile",
+    "t": "mcq",
+    "q": "„Actorii au fost primiți regește.” Funcția lui „regește”:",
+    "o": [
+     "circumstanțial de mod",
+     "circumstanțial de loc",
+     "atribut adverbial",
+     "nume predicativ"
+    ],
+    "a": 0,
+    "e": "Cum au fost primiți? regește."
+   },
+   {
+    "id": "ro5k-m5",
+    "at": "semiadverbe",
+    "sec": "semiadverbe",
+    "t": "mcq",
+    "q": "Care enunț este corect?",
+    "o": [
+     "Nu a venit decât Ana.",
+     "A venit decât Ana.",
+     "Decât Ana a venit.",
+     "Ana a venit decât."
+    ],
+    "a": 0,
+    "e": "Decât apare în enunțuri negative."
+   },
+   {
+    "id": "ro5k-1",
+    "at": "final",
+    "sec": "felurile",
+    "t": "match",
+    "q": "Potrivește adverbul cu felul lui.",
+    "pairs": [
+     [
+      "curând",
+      "de timp"
+     ],
+     [
+      "deasupra",
+      "de loc"
+     ],
+     [
+      "prietenește",
+      "de mod"
+     ]
+    ],
+    "e": "Întrebările: când? unde? cum?"
+   },
+   {
+    "id": "ro5k-2",
+    "at": "final",
+    "sec": "semiadverbe",
+    "t": "tf",
+    "q": "Semiadverbele nu au funcție sintactică.",
+    "a": true,
+    "e": "Chiar, doar, decât, mai, numai, nu, tot…"
+   },
+   {
+    "id": "ro5k-3",
+    "at": "final",
+    "sec": "semiadverbe",
+    "t": "mcq",
+    "q": "Unde se pune corect „mai”?",
+    "o": [
+     "Am mai citit piesa.",
+     "Mai am citit piesa.",
+     "Am citit mai piesa.",
+     "Am citit piesa mai."
+    ],
+    "a": 0,
+    "e": "Între auxiliar și participiu."
+   },
+   {
+    "id": "ro5k-4",
+    "at": "final",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "„Am învățat foarte ușor replicile.” Gradul lui „ușor”:",
+    "o": [
+     "superlativ absolut",
+     "pozitiv",
+     "comparativ de superioritate",
+     "superlativ relativ"
+    ],
+    "a": 0,
+    "e": "Foarte + adverb = superlativ absolut."
+   },
+   {
+    "id": "ro5k-5",
+    "at": "final",
+    "sec": "felurile",
+    "t": "tf",
+    "q": "„Prietenește” este un adverb format prin derivare.",
+    "a": true,
+    "e": "Prieten + sufixul -ește."
+   },
+   {
+    "id": "ro5k-6",
+    "at": "final",
+    "sec": "functiile",
+    "t": "mcq",
+    "q": "„Îmi voi împlini dorința de a juca pe scena de aici.” Funcția lui „de aici”:",
+    "o": [
+     "atribut adverbial",
+     "circumstanțial de loc",
+     "complement prepozițional",
+     "subiect"
+    ],
+    "a": 0,
+    "e": "Determină substantivul „scena”."
+   },
+   {
+    "id": "ro5k-7",
+    "at": "final",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "Care este un adverb compus?",
+    "o": [
+     "astă-seară",
+     "azi",
+     "bine",
+     "sus"
+    ],
+    "a": 0,
+    "e": "Astă + seară: compus."
+   }
+  ]
+ },
+ "arta-spectacolului": {
+  "title": "Arta spectacolului. Personajul dramatic",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/arta-spectacolului.html",
+  "q": [
+   {
+    "id": "ro5c-m1",
+    "at": "teatrul",
+    "sec": "teatrul",
+    "t": "mcq",
+    "q": "Ce înseamnă grecescul „théatron”?",
+    "o": [
+     "locul unde oamenii veneau să vadă spectacole",
+     "masca actorului",
+     "cortina",
+     "corul"
+    ],
+    "a": 0,
+    "e": "Vine de la „theáomai”, a privi."
+   },
+   {
+    "id": "ro5c-m2",
+    "at": "oamenii",
+    "sec": "oamenii",
+    "t": "mcq",
+    "q": "Cine alege actorii și îi îndrumă la repetiții?",
+    "o": [
+     "regizorul",
+     "scenograful",
+     "recuzitorul",
+     "dramaturgul"
+    ],
+    "a": 0,
+    "e": "Regizorul conduce montarea piesei."
+   },
+   {
+    "id": "ro5c-m3",
+    "at": "oamenii",
+    "sec": "oamenii",
+    "t": "tf",
+    "q": "Recuzitorul procură și păstrează obiectele necesare pe scenă.",
+    "a": true,
+    "e": "Mobila, obiectele mărunte: recuzita."
+   },
+   {
+    "id": "ro5c-m4",
+    "at": "personajul",
+    "sec": "personajul",
+    "t": "mcq",
+    "q": "De ce spunem că personajul dramatic are o natură dublă?",
+    "o": [
+     "e inventat de autor și interpretat de un actor real",
+     "are două nume",
+     "apare în două acte",
+     "e bun și rău"
+    ],
+    "a": 0,
+    "e": "Ființa ficțională + ființa reală (actorul)."
+   },
+   {
+    "id": "ro5c-1",
+    "at": "final",
+    "sec": "oamenii",
+    "t": "match",
+    "q": "Potrivește meseria cu ce face.",
+    "pairs": [
+     [
+      "costumierul",
+      "realizează costumele"
+     ],
+     [
+      "coregraful",
+      "îndrumă dansurile"
+     ],
+     [
+      "machieurul",
+      "se ocupă de machiaj"
+     ]
+    ],
+    "e": "Fiecare lucrează după viziunea regizorului."
+   },
+   {
+    "id": "ro5c-2",
+    "at": "final",
+    "sec": "personajul",
+    "t": "mcq",
+    "q": "„RADU, 13 ani” din lista personajelor îl caracterizează pe Radu:",
+    "o": [
+     "direct, prin indicațiile autorului",
+     "indirect, prin gesturi",
+     "prin monolog",
+     "nu îl caracterizează"
+    ],
+    "a": 0,
+    "e": "Lista personajelor e o caracterizare directă."
+   },
+   {
+    "id": "ro5c-3",
+    "at": "final",
+    "sec": "personajul",
+    "t": "tf",
+    "q": "Din faptul că Radu își cere scuze deducem singuri o trăsătură: e caracterizare indirectă.",
+    "a": true,
+    "e": "Trăsătura reiese din comportament."
+   },
+   {
+    "id": "ro5c-4",
+    "at": "final",
+    "sec": "teatrul",
+    "t": "mcq",
+    "q": "Pe ce cale a intrat cuvântul „teatru” în limba română?",
+    "o": [
+     "pe filieră franceză",
+     "direct din greacă",
+     "din engleză",
+     "din slavă"
+    ],
+    "a": 0,
+    "e": "Greacă → latină → franceză → română."
+   },
+   {
+    "id": "ro5c-5",
+    "at": "final",
+    "sec": "oamenii",
+    "t": "mcq",
+    "q": "Cine se ocupă de efectele sonore dintr-un spectacol?",
+    "o": [
+     "tehnicianul de sunet",
+     "tehnicianul de lumini",
+     "coregraful",
+     "costumierul"
+    ],
+    "a": 0,
+    "e": "Muzica și zgomotele de scenă țin de tehnicianul de sunet."
+   },
+   {
+    "id": "ro5c-6",
+    "at": "final",
+    "sec": "personajul",
+    "t": "tf",
+    "q": "Personajele dramatice comunică doar prin narator.",
+    "a": false,
+    "e": "Comunică prin dialog și monolog; nu există narator."
+   },
+   {
+    "id": "ro5c-7",
+    "at": "final",
+    "sec": "personajul",
+    "t": "mcq",
+    "q": "Ce relație există între Radu, Eliza și Doinița?",
+    "o": [
+     "prietenie, egalitate",
+     "rudenie",
+     "subordonare",
+     "rivalitate"
+    ],
+    "a": 0,
+    "e": "Sunt colegi și prieteni; au mici certuri, dar se împacă."
+   }
+  ]
+ },
+ "ascultarea-activa": {
+  "title": "Strategii de ascultare activă",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/ascultarea-activa.html",
+  "q": [
+   {
+    "id": "ro5i-m1",
+    "at": "ce-este",
+    "sec": "ce-este",
+    "t": "mcq",
+    "q": "Care NU este un comportament al ascultării active?",
+    "o": [
+     "construirea răspunsului în timp ce celălalt vorbește",
+     "atenția acordată vorbitorului",
+     "neîntreruperea vorbitorului",
+     "oferirea unui feedback"
+    ],
+    "a": 0,
+    "e": "Răspunsul se construiește după ce partenerul a terminat."
+   },
+   {
+    "id": "ro5i-m2",
+    "at": "ce-este",
+    "sec": "ce-este",
+    "t": "tf",
+    "q": "Contactul vizual face parte din atenția acordată vorbitorului.",
+    "a": true,
+    "e": "Privești interlocutorul cât vorbește."
+   },
+   {
+    "id": "ro5i-m3",
+    "at": "tehnici",
+    "sec": "tehnici",
+    "t": "mcq",
+    "q": "„Și eu am fost la teatru săptămâna trecută…” este:",
+    "o": [
+     "evocarea unei situații similare",
+     "reformulare",
+     "susținere verbală",
+     "întrebare de clarificare"
+    ],
+    "a": 0,
+    "e": "Ascultătorul povestește ceva asemănător."
+   },
+   {
+    "id": "ro5i-m4",
+    "at": "tehnici",
+    "sec": "tehnici",
+    "t": "mcq",
+    "q": "„Da”, „înțeleg”, „aha” sunt exemple de:",
+    "o": [
+     "susținere verbală",
+     "reformulare",
+     "întrerupere",
+     "rezumare"
+    ],
+    "a": 0,
+    "e": "Semnale verbale de încurajare."
+   },
+   {
+    "id": "ro5i-m5",
+    "at": "autoevaluare",
+    "sec": "autoevaluare",
+    "t": "tf",
+    "q": "Un ascultător activ decide dacă ascultă pe cineva după cum arată.",
+    "a": false,
+    "e": "Aspectul vorbitorului nu trebuie să conteze."
+   },
+   {
+    "id": "ro5i-1",
+    "at": "final",
+    "sec": "tehnici",
+    "t": "match",
+    "q": "Potrivește replica cu tehnica.",
+    "pairs": [
+     [
+      "„Chiar? Cum a fost?”",
+      "întrebare de clarificare"
+     ],
+     [
+      "„Vrei să spui că decorul era simplu?”",
+      "reformulare"
+     ],
+     [
+      "„Aha…”",
+      "susținere verbală"
+     ]
+    ],
+    "e": "Fiecare arată, altfel, că asculți."
+   },
+   {
+    "id": "ro5i-2",
+    "at": "final",
+    "sec": "ce-este",
+    "t": "mcq",
+    "q": "Cum se simte partenerul când îl asculți activ?",
+    "o": [
+     "ascultat și prețuit",
+     "ignorat",
+     "grăbit",
+     "certat"
+    ],
+    "a": 0,
+    "e": "Conversația se bazează pe respect reciproc."
+   },
+   {
+    "id": "ro5i-3",
+    "at": "final",
+    "sec": "ce-este",
+    "t": "tf",
+    "q": "Semnalarea politicoasă a dorinței de a interveni ține de neîntreruperea vorbitorului.",
+    "a": true,
+    "e": "Îți arăți dorința fără să-l întrerupi."
+   },
+   {
+    "id": "ro5i-4",
+    "at": "final",
+    "sec": "ce-este",
+    "t": "mcq",
+    "q": "„Dacă am înțeles eu bine, vrei să…” este un exemplu de:",
+    "o": [
+     "feedback prin reformulare",
+     "întrerupere",
+     "susținere nonverbală",
+     "monolog"
+    ],
+    "a": 0,
+    "e": "Rezumi ce ai înțeles."
+   },
+   {
+    "id": "ro5i-5",
+    "at": "final",
+    "sec": "ce-este",
+    "t": "mcq",
+    "q": "Ce trebuie să faci cu zgomotele și persoanele care te distrag?",
+    "o": [
+     "să le ignori",
+     "să le comentezi",
+     "să le privești",
+     "să le imiți"
+    ],
+    "a": 0,
+    "e": "Îți păstrezi atenția pe vorbitor."
+   },
+   {
+    "id": "ro5i-6",
+    "at": "final",
+    "sec": "autoevaluare",
+    "t": "tf",
+    "q": "Ascultarea activă este un efort conștient.",
+    "a": true,
+    "e": "Nu e doar auzit; e efort de înțelegere."
+   },
+   {
+    "id": "ro5i-7",
+    "at": "final",
+    "sec": "autoevaluare",
+    "t": "mcq",
+    "q": "Cine a scris „Cartea cu Apolodor”?",
+    "o": [
+     "Gellu Naum",
+     "Matei Vișniec",
+     "Vasile Alecsandri",
+     "I.L. Caragiale"
+    ],
+    "a": 0,
+    "e": "Gellu Naum, poveste în versuri despre pinguinul Apolodor."
+   }
+  ]
+ },
  "baba-dochia": {
   "title": "Elemente de mitologie românească: Baba-Dochia și mărțișorul",
   "subject": "Limba și literatura română",
@@ -15031,6 +15538,176 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Martie + sufixul diminutival -ișor; martie vine de la zeul roman Marte."
+   }
+  ]
+ },
+ "cererea": {
+  "title": "Tipare textuale de structurare a ideilor. Cererea",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/cererea.html",
+  "q": [
+   {
+    "id": "ro5m-m1",
+    "at": "tiparele",
+    "sec": "tiparele",
+    "t": "mcq",
+    "q": "Ce text folosește verbe precum „trebuie” și modul imperativ?",
+    "o": [
+     "procedural",
+     "descriptiv",
+     "persuasiv",
+     "informativ"
+    ],
+    "a": 0,
+    "e": "Arată cum să acționezi."
+   },
+   {
+    "id": "ro5m-m2",
+    "at": "tiparele",
+    "sec": "tiparele",
+    "t": "tf",
+    "q": "Textul informativ se bazează pe fapte observabile și măsurabile.",
+    "a": true,
+    "e": "Folosește prezentul, numerale, nume proprii."
+   },
+   {
+    "id": "ro5m-m3",
+    "at": "cererea",
+    "sec": "cererea",
+    "t": "mcq",
+    "q": "Unde se scrie destinatarul cererii?",
+    "o": [
+     "jos, în stânga",
+     "sus, centrat",
+     "jos, în dreapta",
+     "în primul paragraf"
+    ],
+    "a": 0,
+    "e": "„Domnului Director al Școlii…” jos, în stânga."
+   },
+   {
+    "id": "ro5m-m4",
+    "at": "cererea",
+    "sec": "cererea",
+    "t": "mcq",
+    "q": "Ce cuprinde al doilea paragraf al cererii?",
+    "o": [
+     "motivația solicitării",
+     "numele solicitantului",
+     "data",
+     "adresarea"
+    ],
+    "a": 0,
+    "e": "„Menționez că… îmi este necesar(ă) pentru…”"
+   },
+   {
+    "id": "ro5m-m5",
+    "at": "model",
+    "sec": "model",
+    "t": "tf",
+    "q": "Data și semnătura se scriu pe același rând, data în stânga și semnătura în dreapta.",
+    "a": true,
+    "e": "Așa cere forma cererii."
+   },
+   {
+    "id": "ro5m-1",
+    "at": "final",
+    "sec": "tiparele",
+    "t": "match",
+    "q": "Potrivește textul cu tiparul.",
+    "pairs": [
+     [
+      "„Teatrul a fost înființat la 1 ianuarie 2007.”",
+      "informativ"
+     ],
+     [
+      "„Prezentați-vă cu 30 de minute înainte!”",
+      "procedural"
+     ],
+     [
+      "„Explozia de roșu și foaierele art déco…”",
+      "descriptiv"
+     ]
+    ],
+    "e": "Fapte = informativ; instrucțiuni = procedural; detalii = descriptiv."
+   },
+   {
+    "id": "ro5m-2",
+    "at": "final",
+    "sec": "cererea",
+    "t": "tf",
+    "q": "Adresarea se scrie la aproximativ 10 cm de marginea de sus a paginii.",
+    "a": true,
+    "e": "Spațiul de deasupra e rezervat rezoluției."
+   },
+   {
+    "id": "ro5m-3",
+    "at": "final",
+    "sec": "cererea",
+    "t": "mcq",
+    "q": "Cu ce formulă începe primul paragraf al cererii?",
+    "o": [
+     "Subsemnatul / Subsemnata, …",
+     "Dragă domnule director,",
+     "Bună ziua,",
+     "Vă scriu pentru că…"
+    ],
+    "a": 0,
+    "e": "Urmează numele, statutul și scopul."
+   },
+   {
+    "id": "ro5m-4",
+    "at": "final",
+    "sec": "tiparele",
+    "t": "mcq",
+    "q": "Ce este o întrebare retorică?",
+    "o": [
+     "o întrebare care nu așteaptă răspuns",
+     "o întrebare închisă",
+     "o întrebare de clarificare",
+     "o întrebare la test"
+    ],
+    "a": 0,
+    "e": "E un mijloc persuasiv."
+   },
+   {
+    "id": "ro5m-5",
+    "at": "final",
+    "sec": "cererea",
+    "t": "mcq",
+    "q": "Care este scrierea corectă?",
+    "o": [
+     "Subsemnata, Ana Pop, elevă în clasa a VII-a,",
+     "Subsemnata Ana Pop elevă în clasa a VII-a",
+     "Subsemnata, Ana Pop elevă, în clasa a VII-a",
+     "Subsemnata: Ana Pop, elevă"
+    ],
+    "a": 0,
+    "e": "Numele se izolează prin virgule."
+   },
+   {
+    "id": "ro5m-6",
+    "at": "final",
+    "sec": "tiparele",
+    "t": "tf",
+    "q": "Textul descriptiv folosește mai ales verbe la imperativ.",
+    "a": false,
+    "e": "Folosește mai ales substantive și adjective."
+   },
+   {
+    "id": "ro5m-7",
+    "at": "final",
+    "sec": "cererea",
+    "t": "mcq",
+    "q": "Cererea este adresată:",
+    "o": [
+     "oficial, unei persoane dintr-o instituție",
+     "unui prieten",
+     "publicului larg",
+     "unui personaj"
+    ],
+    "a": 0,
+    "e": "E un text oficial."
    }
   ]
  },
@@ -15946,6 +16623,534 @@ window.BANK = {
    }
   ]
  },
+ "interjectia": {
+  "title": "Interjecția. Onomatopeele. Interjecția predicativă",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/interjectia.html",
+  "q": [
+   {
+    "id": "ro5l-m1",
+    "at": "ce-exprima",
+    "sec": "ce-exprima",
+    "t": "mcq",
+    "q": "Care cuvânt este o onomatopee?",
+    "o": [
+     "hapciu",
+     "vai",
+     "of",
+     "uau"
+    ],
+    "a": 0,
+    "e": "Imită strănutul; celelalte exprimă stări sufletești."
+   },
+   {
+    "id": "ro5l-m2",
+    "at": "ce-exprima",
+    "sec": "ce-exprima",
+    "t": "tf",
+    "q": "„Tic-tac” este o interjecție compusă.",
+    "a": true,
+    "e": "E formată din bucăți diferite (tic + tac)."
+   },
+   {
+    "id": "ro5l-m3",
+    "at": "adresare",
+    "sec": "adresare",
+    "t": "mcq",
+    "q": "Care este o interjecție de adresare?",
+    "o": [
+     "alo",
+     "miau",
+     "au",
+     "pleosc"
+    ],
+    "a": 0,
+    "e": "Alo atrage atenția interlocutorului."
+   },
+   {
+    "id": "ro5l-m4",
+    "at": "predicativa",
+    "sec": "predicativa",
+    "t": "mcq",
+    "q": "„Iată actorii!” Funcția lui „iată”:",
+    "o": [
+     "predicat verbal",
+     "subiect",
+     "complement direct",
+     "nu are funcție"
+    ],
+    "a": 0,
+    "e": "Ține locul unui verb: interjecție predicativă."
+   },
+   {
+    "id": "ro5l-m5",
+    "at": "punctuatia",
+    "sec": "punctuatia",
+    "t": "mcq",
+    "q": "Care e scris corect?",
+    "o": [
+     "Ei, asta e o veste bună!",
+     "Ei asta, e o veste bună!",
+     "Ei asta e, o veste bună!",
+     "Ei asta e o veste, bună!"
+    ],
+    "a": 0,
+    "e": "Interjecția se desparte prin virgulă."
+   },
+   {
+    "id": "ro5l-1",
+    "at": "final",
+    "sec": "ce-exprima",
+    "t": "match",
+    "q": "Potrivește interjecția cu ce exprimă.",
+    "pairs": [
+     [
+      "au",
+      "durere"
+     ],
+     [
+      "brr",
+      "senzație de frig"
+     ],
+     [
+      "uau",
+      "uimire"
+     ]
+    ],
+    "e": "Interjecții propriu-zise."
+   },
+   {
+    "id": "ro5l-2",
+    "at": "final",
+    "sec": "predicativa",
+    "t": "tf",
+    "q": "În „Pasărea zvârr! dincolo de fereastră”, „zvârr” este interjecție predicativă.",
+    "a": true,
+    "e": "Ține locul verbului „a zburat”."
+   },
+   {
+    "id": "ro5l-3",
+    "at": "final",
+    "sec": "ce-exprima",
+    "t": "mcq",
+    "q": "„Vai de mine” este:",
+    "o": [
+     "locuțiune interjecțională",
+     "interjecție simplă",
+     "onomatopee",
+     "adverb"
+    ],
+    "a": 0,
+    "e": "Grup unitar care exprimă o reacție."
+   },
+   {
+    "id": "ro5l-4",
+    "at": "final",
+    "sec": "ce-exprima",
+    "t": "mcq",
+    "q": "Ce verb se formează de la interjecția „ham”?",
+    "o": [
+     "a hămăi",
+     "a hami",
+     "a hămui",
+     "a hamui"
+    ],
+    "a": 0,
+    "e": "Derivare: ham → a hămăi."
+   },
+   {
+    "id": "ro5l-5",
+    "at": "final",
+    "sec": "punctuatia",
+    "t": "tf",
+    "q": "În „Măi Radu, unde ai fost?”, virgula se pune după interjecție.",
+    "a": false,
+    "e": "Se pune după tot grupul interjecție + vocativ."
+   },
+   {
+    "id": "ro5l-6",
+    "at": "final",
+    "sec": "ce-exprima",
+    "t": "mcq",
+    "q": "„Cioc-cioc” este o interjecție:",
+    "o": [
+     "simplă repetată",
+     "compusă",
+     "predicativă obligatoriu",
+     "de adresare"
+    ],
+    "a": 0,
+    "e": "Aceeași bucată repetată."
+   },
+   {
+    "id": "ro5l-7",
+    "at": "final",
+    "sec": "predicativa",
+    "t": "mcq",
+    "q": "În care enunț interjecția este predicativă?",
+    "o": [
+     "Hai la spectacol!",
+     "Of, ce zi lungă!",
+     "Au, m-am lovit!",
+     "Ei, ce-i?"
+    ],
+    "a": 0,
+    "e": "Hai = mergi; nu există alt verb."
+   }
+  ]
+ },
+ "interviul": {
+  "title": "Dialogul în textul nonliterar. Interviul",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/interviul.html",
+  "q": [
+   {
+    "id": "ro5f-m1",
+    "at": "textul",
+    "sec": "textul",
+    "t": "mcq",
+    "q": "Cine pune întrebările în interviul studiat?",
+    "o": [
+     "Miruna",
+     "Matei Vișniec",
+     "un regizor",
+     "Peter Brook"
+    ],
+    "a": 0,
+    "e": "Miruna este reporterul; Vișniec, intervievatul."
+   },
+   {
+    "id": "ro5f-m2",
+    "at": "textul",
+    "sec": "textul",
+    "t": "tf",
+    "q": "Matei Vișniec le recomandă copiilor să stea cât mai mult în fața ecranelor.",
+    "a": false,
+    "e": "Dimpotrivă: cât mai puține ecrane, viață trăită direct."
+   },
+   {
+    "id": "ro5f-m3",
+    "at": "repere",
+    "sec": "repere",
+    "t": "mcq",
+    "q": "Care este scopul unui interviu?",
+    "o": [
+     "schimbul de opinii și informații",
+     "a distra prin rime",
+     "a convinge cu orice preț",
+     "a descrie un peisaj"
+    ],
+    "a": 0,
+    "e": "Manualul alege varianta d: a schimba opinii și informații."
+   },
+   {
+    "id": "ro5f-m4",
+    "at": "repere",
+    "sec": "repere",
+    "t": "mcq",
+    "q": "Care întrebare este deschisă?",
+    "o": [
+     "Cum v-a inspirat circul?",
+     "Ați fost la circ?",
+     "Vă plac clovnii?",
+     "Locuiți la Paris?"
+    ],
+    "a": 0,
+    "e": "La „cum” nu se poate răspunde cu da/nu."
+   },
+   {
+    "id": "ro5f-m5",
+    "at": "etapele",
+    "sec": "etapele",
+    "t": "mcq",
+    "q": "Care este ultima etapă a unui interviu?",
+    "o": [
+     "transcrierea",
+     "alegerea temei",
+     "documentarea",
+     "pregătirea întrebărilor"
+    ],
+    "a": 0,
+    "e": "După realizare, interviul se transcrie."
+   },
+   {
+    "id": "ro5f-1",
+    "at": "final",
+    "sec": "repere",
+    "t": "tf",
+    "q": "Interviul este un text nonliterar, jurnalistic, de tip informativ.",
+    "a": true,
+    "e": "Așa îl definește manualul."
+   },
+   {
+    "id": "ro5f-2",
+    "at": "final",
+    "sec": "etapele",
+    "t": "match",
+    "q": "Potrivește etapa cu ce faci.",
+    "pairs": [
+     [
+      "documentarea",
+      "cauți informații despre persoană"
+     ],
+     [
+      "realizarea",
+      "pui întrebările"
+     ],
+     [
+      "transcrierea",
+      "scrii convorbirea"
+     ]
+    ],
+    "e": "Etapele merg în ordinea: temă, întrebări, realizare, transcriere."
+   },
+   {
+    "id": "ro5f-3",
+    "at": "final",
+    "sec": "textul",
+    "t": "mcq",
+    "q": "Ce rol are prima intervenție a Mirunei, care nu e o întrebare?",
+    "o": [
+     "creează o atmosferă caldă, de încredere",
+     "încheie interviul",
+     "îl contrazice pe scriitor",
+     "prezintă știrile"
+    ],
+    "a": 0,
+    "e": "Mărturisirea emoției îl apropie pe interlocutor."
+   },
+   {
+    "id": "ro5f-4",
+    "at": "final",
+    "sec": "textul",
+    "t": "mcq",
+    "q": "Ce carte l-a impresionat pe Vișniec în copilărie?",
+    "o": [
+     "Habarnam în Orașul Soarelui",
+     "Insula misterioasă",
+     "Harry Potter",
+     "Cireșarii"
+    ],
+    "a": 0,
+    "e": "Cartea lui Nikolai Nosov, citită pe la clasa a doua-a treia."
+   },
+   {
+    "id": "ro5f-5",
+    "at": "final",
+    "sec": "repere",
+    "t": "tf",
+    "q": "În interviu se recomandă mai ales întrebările închise.",
+    "a": false,
+    "e": "Se recomandă întrebările deschise."
+   },
+   {
+    "id": "ro5f-6",
+    "at": "final",
+    "sec": "textul",
+    "t": "mcq",
+    "q": "De ce sunt copiii un public „extraordinar”, după Vișniec?",
+    "o": [
+     "reacționează spontan la adevăr și nu se prefac",
+     "aplaudă orice",
+     "stau liniștiți până la final",
+     "plătesc bilete scumpe"
+    ],
+    "a": 0,
+    "e": "Dacă nu le place, nu se prefac că le place."
+   },
+   {
+    "id": "ro5f-7",
+    "at": "final",
+    "sec": "repere",
+    "t": "mcq",
+    "q": "Din ce limbi a intrat cuvântul „interviu” în română?",
+    "o": [
+     "engleză și franceză",
+     "latină",
+     "greacă",
+     "germană"
+    ],
+    "a": 0,
+    "e": "Din engl. și fr. interview."
+   }
+  ]
+ },
+ "lumea-de-pe-scena": {
+  "title": "Recapitulare: Lumea de pe scenă",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/lumea-de-pe-scena.html",
+  "q": [
+   {
+    "id": "ro5z-m1",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește noțiunea cu lecția ei.",
+    "pairs": [
+     [
+      "didascalii externe și interne",
+      "structura textului dramatic"
+     ],
+     [
+      "întrebări deschise și închise",
+      "interviul"
+     ],
+     [
+      "atribut adverbial",
+      "adverbul"
+     ]
+    ],
+    "e": "Tabelul de recapitulare te trimite la lecția potrivită."
+   },
+   {
+    "id": "ro5z-m2",
+    "at": "fragmentul",
+    "sec": "fragmentul",
+    "t": "mcq",
+    "q": "Unde se petrece acțiunea din actul I al piesei „Răzbunarea sufleorului”?",
+    "o": [
+     "pe scena goală a unui teatru, înainte de spectacol",
+     "într-o bibliotecă",
+     "la o pensiune de munte",
+     "în casa meșterului Gutuie"
+    ],
+    "a": 0,
+    "e": "Scena goală, cortina ridicată, un singur bec aprins."
+   },
+   {
+    "id": "ro5z-m3",
+    "at": "fragmentul",
+    "sec": "fragmentul",
+    "t": "mcq",
+    "q": "„Sunt eu sufleor în teatrul ăsta de treizeci de ani?” Numeralul „treizeci” are funcția de:",
+    "o": [
+     "atribut adjectival",
+     "subiect",
+     "complement direct",
+     "circumstanțial de timp"
+    ],
+    "a": 0,
+    "e": "Determină substantivul „ani”, prin de."
+   },
+   {
+    "id": "ro5z-m4",
+    "at": "evaluarea",
+    "sec": "evaluarea",
+    "t": "mcq",
+    "q": "„De unde-i mai repede.” Gradul de comparație al adverbului „repede”:",
+    "o": [
+     "comparativ de superioritate",
+     "pozitiv",
+     "superlativ absolut",
+     "superlativ relativ"
+    ],
+    "a": 0,
+    "e": "Mai + adverb."
+   },
+   {
+    "id": "ro5z-m5",
+    "at": "proiect",
+    "sec": "proiect",
+    "t": "tf",
+    "q": "În proiectul „De la text la spectacol”, asistentul regizorului ține jurnalul proiectului.",
+    "a": true,
+    "e": "Notează întâlnirile, repetițiile și impresiile."
+   },
+   {
+    "id": "ro5z-1",
+    "at": "final",
+    "sec": "fragmentul",
+    "t": "mcq",
+    "q": "Care este tema discuției dintre nenea Costică și fetiță?",
+    "o": [
+     "încrederea în sine și emoțiile dinaintea premierei",
+     "o călătorie",
+     "o ceartă de familie",
+     "un concurs de matematică"
+    ],
+    "a": 0,
+    "e": "Sufleorul o încurajează să joace."
+   },
+   {
+    "id": "ro5z-2",
+    "at": "final",
+    "sec": "fragmentul",
+    "t": "tf",
+    "q": "„(Pauză.)” este o indicație scenică ce marchează un moment de tăcere.",
+    "a": true,
+    "e": "Didascalie internă."
+   },
+   {
+    "id": "ro5z-3",
+    "at": "final",
+    "sec": "fragmentul",
+    "t": "mcq",
+    "q": "„Ei, bravo! … Hai, scoală frumușel și începe.” Câte interjecții sunt?",
+    "o": [
+     "trei: ei, bravo, hai",
+     "una",
+     "două",
+     "patru"
+    ],
+    "a": 0,
+    "e": "Ei, bravo, hai; „hai” nu e predicativ aici."
+   },
+   {
+    "id": "ro5z-4",
+    "at": "final",
+    "sec": "evaluarea",
+    "t": "mcq",
+    "q": "„În față” din „Un singur bec arde pe undeva, în față.” este:",
+    "o": [
+     "o locuțiune adverbială",
+     "o locuțiune adjectivală",
+     "o locuțiune prepozițională",
+     "un substantiv fără prepoziție"
+    ],
+    "a": 0,
+    "e": "Înseamnă „înainte”, unde? → locuțiune adverbială de loc."
+   },
+   {
+    "id": "ro5z-5",
+    "at": "final",
+    "sec": "evaluarea",
+    "t": "mcq",
+    "q": "„Diseară nu e un spectacol obișnuit.” Funcția adverbului „diseară”:",
+    "o": [
+     "circumstanțial de timp",
+     "circumstanțial de loc",
+     "atribut adverbial",
+     "subiect"
+    ],
+    "a": 0,
+    "e": "Adverb de timp, compus."
+   },
+   {
+    "id": "ro5z-6",
+    "at": "final",
+    "sec": "evaluarea",
+    "t": "tf",
+    "q": "La evaluarea din manual, partea B cere un text persuasiv de cel puțin 80 de cuvinte.",
+    "a": true,
+    "e": "Cu introducere, cuprins, încheiere și două mijloace persuasive."
+   },
+   {
+    "id": "ro5z-7",
+    "at": "final",
+    "sec": "fragmentul",
+    "t": "mcq",
+    "q": "Ce trăsătură a fetiței reiese din fragment?",
+    "o": [
+     "emotivitatea",
+     "aroganța",
+     "indiferența",
+     "lenea"
+    ],
+    "a": 0,
+    "e": "Îi e „îndoită inima”: e emoționată înaintea premierei."
+   }
+  ]
+ },
  "narativ-oral": {
   "title": "Structura textului narativ oral",
   "subject": "Limba și literatura română",
@@ -16260,6 +17465,212 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Nu verifică listele înainte de demisie; abia la bancă le compară."
+   }
+  ]
+ },
+ "numeralul": {
+  "title": "Numeralul. Posibilități combinatorii ale numeralului",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/numeralul.html",
+  "q": [
+   {
+    "id": "ro5j-m1",
+    "at": "felurile",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "Care numeral cardinal are forme de gen?",
+    "o": [
+     "doi/două",
+     "trei",
+     "zece",
+     "o sută"
+    ],
+    "a": 0,
+    "e": "Și unu/una, și compusele cu ele."
+   },
+   {
+    "id": "ro5j-m2",
+    "at": "felurile",
+    "sec": "felurile",
+    "t": "tf",
+    "q": "„Unsprezece” este un numeral cardinal compus.",
+    "a": true,
+    "e": "Unu + spre + zece."
+   },
+   {
+    "id": "ro5j-m3",
+    "at": "valorile",
+    "sec": "valorile",
+    "t": "mcq",
+    "q": "„Am luat tramvaiul 36.” Ce valoare are „36”?",
+    "o": [
+     "substantivală",
+     "adjectivală",
+     "pronominală",
+     "adverbială"
+    ],
+    "a": 0,
+    "e": "Denumește numeric un obiect."
+   },
+   {
+    "id": "ro5j-m4",
+    "at": "valorile",
+    "sec": "valorile",
+    "t": "mcq",
+    "q": "„A treia a întârziat.” Ce valoare are „a treia”?",
+    "o": [
+     "pronominală",
+     "adjectivală",
+     "substantivală",
+     "verbală"
+    ],
+    "a": 0,
+    "e": "Înlocuiește un substantiv (a treia actriță)."
+   },
+   {
+    "id": "ro5j-m5",
+    "at": "adjunct",
+    "sec": "adjunct",
+    "t": "mcq",
+    "q": "„Le dăruiesc celor trei cărți.” Funcția lui „celor trei”:",
+    "o": [
+     "complement indirect",
+     "complement direct",
+     "subiect",
+     "atribut adjectival"
+    ],
+    "a": 0,
+    "e": "Cui le dăruiesc? celor trei: dativ."
+   },
+   {
+    "id": "ro5j-m6",
+    "at": "centru",
+    "sec": "centru",
+    "t": "mcq",
+    "q": "„Ne vedem la ora 14.” Funcția lui „14”:",
+    "o": [
+     "atribut în nominativ",
+     "subiect",
+     "complement direct",
+     "circumstanțial de loc"
+    ],
+    "a": 0,
+    "e": "Numeral substantival după un substantiv: atribut în nominativ."
+   },
+   {
+    "id": "ro5j-1",
+    "at": "final",
+    "sec": "valorile",
+    "t": "match",
+    "q": "Potrivește numeralul cu valoarea lui.",
+    "pairs": [
+     [
+      "trei copii",
+      "adjectivală"
+     ],
+     [
+      "doi dintre ei",
+      "pronominală"
+     ],
+     [
+      "anul 1918",
+      "substantivală"
+     ]
+    ],
+    "e": "Adjectival determină, pronominal înlocuiește, substantival denumește."
+   },
+   {
+    "id": "ro5j-2",
+    "at": "final",
+    "sec": "adjunct",
+    "t": "mcq",
+    "q": "„Douăzeci de ochi ne priveau.” Funcția lui „douăzeci”:",
+    "o": [
+     "atribut adjectival",
+     "subiect",
+     "complement direct",
+     "nume predicativ"
+    ],
+    "a": 0,
+    "e": "Determină substantivul „ochi” (prin de); subiectul e „ochi”."
+   },
+   {
+    "id": "ro5j-3",
+    "at": "final",
+    "sec": "adjunct",
+    "t": "tf",
+    "q": "În „Radu este primul”, „primul” are funcția de nume predicativ.",
+    "a": true,
+    "e": "Numeral ordinal pronominal după verbul copulativ „este”."
+   },
+   {
+    "id": "ro5j-4",
+    "at": "final",
+    "sec": "adjunct",
+    "t": "mcq",
+    "q": "„Mă ascund de doi dintre ei.” Funcția lui „doi”:",
+    "o": [
+     "complement prepozițional",
+     "subiect",
+     "atribut genitival",
+     "complement indirect"
+    ],
+    "a": 0,
+    "e": "Mă ascund de cine? de doi: complement prepozițional."
+   },
+   {
+    "id": "ro5j-5",
+    "at": "final",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "Care formă este corectă?",
+    "o": [
+     "a doua scenă",
+     "a doilea scenă",
+     "al doua scenă",
+     "a doia scenă"
+    ],
+    "a": 0,
+    "e": "Feminin: a doua."
+   },
+   {
+    "id": "ro5j-6",
+    "at": "final",
+    "sec": "adjunct",
+    "t": "mcq",
+    "q": "„Rolurile celor doi sunt dificile.” Funcția lui „celor doi”:",
+    "o": [
+     "atribut genitival",
+     "complement indirect",
+     "subiect",
+     "complement direct"
+    ],
+    "a": 0,
+    "e": "Rolurile cui? celor doi: genitiv."
+   },
+   {
+    "id": "ro5j-7",
+    "at": "final",
+    "sec": "adjunct",
+    "t": "tf",
+    "q": "În „Am trei teste”, numeralul „trei” are valoare pronominală.",
+    "a": false,
+    "e": "Are valoare adjectivală: determină substantivul „teste”; atribut adjectival."
+   },
+   {
+    "id": "ro5j-8",
+    "at": "final",
+    "sec": "adjunct",
+    "t": "mcq",
+    "q": "„L-am întâlnit pe al doilea în curte.” Funcția lui „pe al doilea”:",
+    "o": [
+     "complement direct",
+     "complement indirect",
+     "subiect",
+     "circumstanțial de loc"
+    ],
+    "a": 0,
+    "e": "Pe cine am întâlnit? pe al doilea."
    }
   ]
  },
@@ -17525,6 +18936,182 @@ window.BANK = {
    }
   ]
  },
+ "rolul-dialogului": {
+  "title": "Rolul dialogului. Dialogul în textul scris și în spectacol",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/rolul-dialogului.html",
+  "q": [
+   {
+    "id": "ro5d-m1",
+    "at": "dialogul",
+    "sec": "dialogul",
+    "t": "mcq",
+    "q": "Care este modalitatea predominantă de comunicare în textul dramatic?",
+    "o": [
+     "dialogul",
+     "narațiunea",
+     "descrierea",
+     "scrisoarea"
+    ],
+    "a": 0,
+    "e": "Textul dramatic e construit din replici."
+   },
+   {
+    "id": "ro5d-m2",
+    "at": "dialogul",
+    "sec": "dialogul",
+    "t": "tf",
+    "q": "Monologul este o varietate a dialogului.",
+    "a": true,
+    "e": "Așa îl definește manualul."
+   },
+   {
+    "id": "ro5d-m3",
+    "at": "planurile",
+    "sec": "planurile",
+    "t": "mcq",
+    "q": "Câte planuri ale comunicării există într-un spectacol?",
+    "o": [
+     "două: actor–actor și actor–spectatori",
+     "unul",
+     "trei",
+     "patru"
+    ],
+    "a": 0,
+    "e": "Personajele vorbesc între ele și cu publicul."
+   },
+   {
+    "id": "ro5d-m4",
+    "at": "replicile",
+    "sec": "replicile",
+    "t": "mcq",
+    "q": "„Să mergem în parc?” – „Nu, nu, mai bine la cinema…” Ce tip de replici sunt?",
+    "o": [
+     "conflict",
+     "confirmare",
+     "continuare",
+     "completare"
+    ],
+    "a": 0,
+    "e": "A doua replică se opune propunerii."
+   },
+   {
+    "id": "ro5d-m5",
+    "at": "caracterizare",
+    "sec": "caracterizare",
+    "t": "mcq",
+    "q": "„Gata, gata, gata… Haideți să rezumăm.” Ce arată despre Radu?",
+    "o": [
+     "că e grăbit",
+     "că e trist",
+     "că e leneș",
+     "că e timid"
+    ],
+    "a": 0,
+    "e": "Repetiția arată nerăbdarea."
+   },
+   {
+    "id": "ro5d-1",
+    "at": "final",
+    "sec": "replicile",
+    "t": "match",
+    "q": "Potrivește perechea de replici cu tipul ei.",
+    "pairs": [
+     [
+      "„Ce este un inorog?” – „I se mai spune și licorn.”",
+      "întrebare – răspuns"
+     ],
+     [
+      "„Am intrat toți trei…” – „Și nu ne-a venit să credem…”",
+      "continuare"
+     ],
+     [
+      "„Ne întorceam de la școală…” – „Da, pe la ora două…”",
+      "confirmare"
+     ]
+    ],
+    "e": "Uită-te la ce face a doua replică față de prima."
+   },
+   {
+    "id": "ro5d-2",
+    "at": "final",
+    "sec": "dialogul",
+    "t": "tf",
+    "q": "Dialogul dramatic ajută la conturarea timpului și a spațiului acțiunii.",
+    "a": true,
+    "e": "„Vinerea trecută”, „în fața bibliotecii” apar în replici."
+   },
+   {
+    "id": "ro5d-3",
+    "at": "final",
+    "sec": "planurile",
+    "t": "mcq",
+    "q": "„RADU (către spectatori)” arată comunicarea pe planul:",
+    "o": [
+     "actor – spectatori",
+     "actor – actor",
+     "autor – regizor",
+     "regizor – actor"
+    ],
+    "a": 0,
+    "e": "Replica e adresată publicului."
+   },
+   {
+    "id": "ro5d-4",
+    "at": "final",
+    "sec": "caracterizare",
+    "t": "mcq",
+    "q": "Ce efect are asupra Doiniței replica lui Radu despre poeziile ei?",
+    "o": [
+     "se supără",
+     "se bucură",
+     "plânge de fericire",
+     "nu o aude"
+    ],
+    "a": 0,
+    "e": "Își scrie poeziile pentru ea și nu vrea să afle toată lumea."
+   },
+   {
+    "id": "ro5d-5",
+    "at": "final",
+    "sec": "dialogul",
+    "t": "tf",
+    "q": "Monologul presupune obligatoriu absența altor personaje de pe scenă.",
+    "a": false,
+    "e": "Poate fi rostit și în prezența unui personaj care nu răspunde."
+   },
+   {
+    "id": "ro5d-6",
+    "at": "final",
+    "sec": "planurile",
+    "t": "mcq",
+    "q": "Între timpul reprezentației și timpul întâmplărilor din piesă este:",
+    "o": [
+     "o distanță: întâmplarea a avut loc vinerea trecută",
+     "nicio diferență",
+     "o distanță de un an",
+     "o distanță de un secol"
+    ],
+    "a": 0,
+    "e": "Copiii povestesc azi ce au trăit vinerea trecută."
+   },
+   {
+    "id": "ro5d-7",
+    "at": "final",
+    "sec": "caracterizare",
+    "t": "mcq",
+    "q": "Cum se numește o replică rostită cu o intenție, care produce un efect asupra interlocutorului?",
+    "o": [
+     "act de limbaj",
+     "didascalie",
+     "monolog",
+     "tablou"
+    ],
+    "a": 0,
+    "e": "Orice schimb de replici e un act de limbaj."
+   }
+  ]
+ },
  "secvente-textuale": {
   "title": "Structuri textuale: secvențe narative, descriptive, dialogate, explicative",
   "subject": "Limba și literatura română",
@@ -17683,6 +19270,167 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Grila cere structură narativă, descriere, dialog, explicație, legătura părților, titlu, corectitudine."
+   }
+  ]
+ },
+ "semnificatii-ferestre": {
+  "title": "Semnificațiile textului „Vrem să vă dăruim câte o fereastră”",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/semnificatii-ferestre.html",
+  "q": [
+   {
+    "id": "ro5e-m1",
+    "at": "titlul",
+    "sec": "titlul",
+    "t": "mcq",
+    "q": "Titlul piesei repetă replica cui?",
+    "o": [
+     "a Doiniței",
+     "a lui Radu",
+     "a Elizei",
+     "a autorului, din didascalii"
+    ],
+    "a": 0,
+    "e": "E ultima replică a Doiniței."
+   },
+   {
+    "id": "ro5e-m2",
+    "at": "labirintul",
+    "sec": "labirintul",
+    "t": "mcq",
+    "q": "Ce se schimbă, de fapt, între scena 3 și scena 4?",
+    "o": [
+     "copiii încep să citească",
+     "biblioteca primește ferestre noi",
+     "vine bibliotecarul",
+     "se oprește ploaia"
+    ],
+    "a": 0,
+    "e": "Se schimbă felul în care copiii privesc cărțile."
+   },
+   {
+    "id": "ro5e-m3",
+    "at": "ferestrele",
+    "sec": "ferestrele",
+    "t": "mcq",
+    "q": "„Spre gara centrală, spre propriile noastre locuințe” arată o fereastră spre:",
+    "o": [
+     "realitatea imediată",
+     "lumea îndepărtată",
+     "sine",
+     "viitor"
+    ],
+    "a": 0,
+    "e": "Locuri apropiate, din orașul copiilor."
+   },
+   {
+    "id": "ro5e-m4",
+    "at": "finalul",
+    "sec": "finalul",
+    "t": "tf",
+    "q": "Cântecul de la final este obligatoriu în orice spectacol.",
+    "a": false,
+    "e": "Autorul îl notează ca opțional."
+   },
+   {
+    "id": "ro5e-1",
+    "at": "final",
+    "sec": "ferestrele",
+    "t": "match",
+    "q": "Potrivește ce văd copiii cu tipul ferestrei.",
+    "pairs": [
+     [
+      "munți, mări, nori",
+      "lumea îndepărtată"
+     ],
+     [
+      "strada, școala, parcul",
+      "realitatea imediată"
+     ],
+     [
+      "„noi înșine”",
+      "sine"
+     ]
+    ],
+    "e": "Cartea deschide ferestre în toate direcțiile."
+   },
+   {
+    "id": "ro5e-2",
+    "at": "final",
+    "sec": "labirintul",
+    "t": "tf",
+    "q": "Replica „Nimeni nu se pierde într-o bibliotecă” are și un înțeles figurat.",
+    "a": true,
+    "e": "Cine citește își găsește drumul."
+   },
+   {
+    "id": "ro5e-3",
+    "at": "final",
+    "sec": "finalul",
+    "t": "mcq",
+    "q": "Care este tema piesei?",
+    "o": [
+     "lectura, care deschide lumi",
+     "prietenia dintre animale",
+     "ploaia",
+     "tehnologia"
+    ],
+    "a": 0,
+    "e": "Piesa e o pledoarie pentru lectură."
+   },
+   {
+    "id": "ro5e-4",
+    "at": "final",
+    "sec": "titlul",
+    "t": "mcq",
+    "q": "Titlul piesei este un enunț:",
+    "o": [
+     "asertiv",
+     "interogativ",
+     "imperativ",
+     "exclamativ"
+    ],
+    "a": 0,
+    "e": "Afirmă o intenție: vrem să vă dăruim."
+   },
+   {
+    "id": "ro5e-5",
+    "at": "final",
+    "sec": "finalul",
+    "t": "mcq",
+    "q": "Ce arată indicațiile cu „pot” și „opțional” de la final?",
+    "o": [
+     "autorul își imaginează spectacolul și lasă libertate regizorului",
+     "autorul n-a terminat piesa",
+     "actorii pot schimba replicile",
+     "spectacolul se poate opri oricând"
+    ],
+    "a": 0,
+    "e": "Autorul oferă sugestii, ținând cont de dificultatea punerii în scenă."
+   },
+   {
+    "id": "ro5e-6",
+    "at": "final",
+    "sec": "finalul",
+    "t": "tf",
+    "q": "În versurile finale, cartea este numită un mijloc de călătorie.",
+    "a": true,
+    "e": "Lectura te poartă oriunde."
+   },
+   {
+    "id": "ro5e-7",
+    "at": "final",
+    "sec": "labirintul",
+    "t": "mcq",
+    "q": "Cum este biblioteca la începutul întâmplării?",
+    "o": [
+     "un labirint fără ferestre",
+     "o sală luminoasă",
+     "un loc plin de calculatoare",
+     "o grădină"
+    ],
+    "a": 0,
+    "e": "Încăperile erau la fel și nu găseau ieșirea."
    }
   ]
  },
@@ -18026,6 +19774,516 @@ window.BANK = {
    }
   ]
  },
+ "structura-dramatic": {
+  "title": "Structura textului dramatic. Rolul indicațiilor scenice. Autorul",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/structura-dramatic.html",
+  "q": [
+   {
+    "id": "ro5b-m1",
+    "at": "actul",
+    "sec": "actul",
+    "t": "mcq",
+    "q": "Ce se întâmplă de obicei între două acte?",
+    "o": [
+     "o pauză: se lasă cortina",
+     "intră un personaj nou",
+     "se schimbă autorul",
+     "nimic"
+    ],
+    "a": 0,
+    "e": "Actele sunt separate prin pauză; spectatorii pot ieși din sală."
+   },
+   {
+    "id": "ro5b-m2",
+    "at": "actul",
+    "sec": "actul",
+    "t": "tf",
+    "q": "În piesa lui Vișniec, scenele se schimbă pentru că intră sau ies personaje.",
+    "a": false,
+    "e": "Cei trei sunt mereu pe scenă; scenele se schimbă după locul și momentul acțiunii."
+   },
+   {
+    "id": "ro5b-m3",
+    "at": "componente",
+    "sec": "componente",
+    "t": "mcq",
+    "q": "Fiecare intervenție a unui personaj se numește:",
+    "o": [
+     "replică",
+     "didascalie",
+     "act",
+     "tablou"
+    ],
+    "a": 0,
+    "e": "Replicile formează textul dialogat."
+   },
+   {
+    "id": "ro5b-m4",
+    "at": "componente",
+    "sec": "componente",
+    "t": "tf",
+    "q": "Indicațiile autorului sunt partea nonliterară a textului dramatic.",
+    "a": true,
+    "e": "Textul dialogat e partea literară; didascaliile sunt nonliterare."
+   },
+   {
+    "id": "ro5b-m5",
+    "at": "didascalii",
+    "sec": "didascalii",
+    "t": "mcq",
+    "q": "Care este o indicație externă?",
+    "o": [
+     "lista personajelor",
+     "„(către spectatori)”",
+     "„SCENA 3”",
+     "„(strigând)”"
+    ],
+    "a": 0,
+    "e": "Externe: titlul, lista personajelor, spațiul, timpul, decorul."
+   },
+   {
+    "id": "ro5b-1",
+    "at": "final",
+    "sec": "didascalii",
+    "t": "match",
+    "q": "Potrivește indicația cu ce arată.",
+    "pairs": [
+     [
+      "(către cele două fete)",
+      "destinatarul replicii"
+     ],
+     [
+      "(strigând)",
+      "tonul vocii"
+     ],
+     [
+      "Cei trei coboară în sală",
+      "deplasarea personajelor"
+     ]
+    ],
+    "e": "Toate sunt indicații interne."
+   },
+   {
+    "id": "ro5b-2",
+    "at": "final",
+    "sec": "componente",
+    "t": "tf",
+    "q": "Didascaliile apar doar înaintea textului dialogat.",
+    "a": false,
+    "e": "Apar și în interiorul lui, de regulă între paranteze."
+   },
+   {
+    "id": "ro5b-3",
+    "at": "final",
+    "sec": "didascalii",
+    "t": "mcq",
+    "q": "Numele personajului scris cu majuscule în fața replicii este:",
+    "o": [
+     "indicație internă",
+     "indicație externă",
+     "parte a replicii",
+     "titlu"
+    ],
+    "a": 0,
+    "e": "Manualul îl trece la indicațiile interne."
+   },
+   {
+    "id": "ro5b-4",
+    "at": "final",
+    "sec": "actul",
+    "t": "mcq",
+    "q": "Din câte acte și scene e alcătuită piesa lui Vișniec?",
+    "o": [
+     "1 act, 4 scene",
+     "2 acte, 4 scene",
+     "4 acte, 1 scenă",
+     "1 act, 2 scene"
+    ],
+    "a": 0,
+    "e": "Piesă într-un act, cu scenele 1–4."
+   },
+   {
+    "id": "ro5b-5",
+    "at": "final",
+    "sec": "componente",
+    "t": "mcq",
+    "q": "De unde vine cuvântul „didascalie”?",
+    "o": [
+     "din greacă: caietele cu indicații pentru actori",
+     "din latină: cortina",
+     "din franceză: decorul",
+     "din engleză: scenariul"
+    ],
+    "a": 0,
+    "e": "Așa se numeau caietele date actorilor înaintea reprezentației."
+   },
+   {
+    "id": "ro5b-6",
+    "at": "final",
+    "sec": "didascalii",
+    "t": "tf",
+    "q": "„Decor: câteva cadre de ferestre care plutesc în aer” este o indicație externă.",
+    "a": true,
+    "e": "Informațiile despre decor sunt indicații externe."
+   },
+   {
+    "id": "ro5b-7",
+    "at": "final",
+    "sec": "componente",
+    "t": "mcq",
+    "q": "Cum sunt marcate de obicei indicațiile autorului în interiorul textului?",
+    "o": [
+     "între paranteze, cu italice",
+     "între ghilimele",
+     "cu majuscule",
+     "cu linie de dialog"
+    ],
+    "a": 0,
+    "e": "Parantezele rotunde și italicele le deosebesc de replici."
+   }
+  ]
+ },
+ "textul-dialogat": {
+  "title": "Textul dialogat. Tracul comunicativ",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/textul-dialogat.html",
+  "q": [
+   {
+    "id": "ro5h-m1",
+    "at": "dialogul",
+    "sec": "dialogul",
+    "t": "mcq",
+    "q": "Care este cea mai frecventă formă a dialogului oral?",
+    "o": [
+     "conversația",
+     "monologul",
+     "scrisoarea",
+     "interviul"
+    ],
+    "a": 0,
+    "e": "Așa spune manualul."
+   },
+   {
+    "id": "ro5h-m2",
+    "at": "dialogul",
+    "sec": "dialogul",
+    "t": "tf",
+    "q": "O discuție pe o aplicație de mesagerie este un dialog mediat.",
+    "a": true,
+    "e": "Folosește un mijloc tehnic între parteneri."
+   },
+   {
+    "id": "ro5h-m3",
+    "at": "tracul",
+    "sec": "tracul",
+    "t": "mcq",
+    "q": "Care NU este o strategie pentru stăpânirea tracului?",
+    "o": [
+     "să vorbești cât mai repede ca să termini",
+     "să respiri adânc",
+     "să repeți în oglindă",
+     "să privești câteva persoane cunoscute"
+    ],
+    "a": 0,
+    "e": "Se recomandă un ritm firesc."
+   },
+   {
+    "id": "ro5h-m4",
+    "at": "actori",
+    "sec": "actori",
+    "t": "mcq",
+    "q": "Ce i-ar fi răspuns Sarah Bernhardt actriței fără trac?",
+    "o": [
+     "că tracul vine odată cu talentul",
+     "că tracul trebuie ascuns",
+     "că actorii buni nu au trac",
+     "că tracul trece la 30 de ani"
+    ],
+    "a": 0,
+    "e": "Anecdota sugerează că emoțiile însoțesc talentul."
+   },
+   {
+    "id": "ro5h-1",
+    "at": "final",
+    "sec": "dialogul",
+    "t": "tf",
+    "q": "Un dialog presupune cel puțin două replici succesive, legate logic.",
+    "a": true,
+    "e": "Altfel nu e dialog."
+   },
+   {
+    "id": "ro5h-2",
+    "at": "final",
+    "sec": "tracul",
+    "t": "match",
+    "q": "Potrivește situația cu strategia potrivită.",
+    "pairs": [
+     [
+      "ai prezentarea mâine",
+      "te pregătești cu seriozitate"
+     ],
+     [
+      "inima bate tare",
+      "te concentrezi asupra respirației"
+     ],
+     [
+      "nu știi unde să te uiți",
+      "privești câteva persoane cunoscute"
+     ]
+    ],
+    "e": "Fiecare strategie ajută într-un alt moment."
+   },
+   {
+    "id": "ro5h-3",
+    "at": "final",
+    "sec": "dialogul",
+    "t": "mcq",
+    "q": "Modul de adresare într-un dialog se adaptează:",
+    "o": [
+     "relației dintre interlocutori și vârstei lor",
+     "culorii hainelor",
+     "vremii",
+     "numărului de replici"
+    ],
+    "a": 0,
+    "e": "Și locului în care are loc dialogul."
+   },
+   {
+    "id": "ro5h-4",
+    "at": "final",
+    "sec": "tracul",
+    "t": "tf",
+    "q": "Tracul este o stare emotivă firească.",
+    "a": true,
+    "e": "E una dintre cele mai întâlnite emoții la vorbitul în public."
+   },
+   {
+    "id": "ro5h-5",
+    "at": "final",
+    "sec": "dialogul",
+    "t": "mcq",
+    "q": "Cum se numește intervenția unui partener într-un dialog?",
+    "o": [
+     "replică",
+     "didascalie",
+     "strofă",
+     "titlu"
+    ],
+    "a": 0,
+    "e": "La fel ca în textul dramatic."
+   },
+   {
+    "id": "ro5h-6",
+    "at": "final",
+    "sec": "dialogul",
+    "t": "mcq",
+    "q": "Ce faci într-un dialog politicos când vrei să intervii?",
+    "o": [
+     "aștepți să termine celălalt sau ceri cuvântul",
+     "vorbești peste el",
+     "pleci",
+     "ridici vocea"
+    ],
+    "a": 0,
+    "e": "Neîntreruperea partenerului e o regulă de bază."
+   },
+   {
+    "id": "ro5h-7",
+    "at": "final",
+    "sec": "tracul",
+    "t": "tf",
+    "q": "Mărturisirea emoțiilor în fața publicului face tracul mai mare.",
+    "a": false,
+    "e": "E chiar una dintre strategiile recomandate."
+   }
+  ]
+ },
+ "textul-dramatic": {
+  "title": "Textul dramatic: „Vrem să vă dăruim câte o fereastră” de Matei Vișniec",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/textul-dramatic.html",
+  "q": [
+   {
+    "id": "ro5a-m1",
+    "at": "autorul",
+    "sec": "autorul",
+    "t": "mcq",
+    "q": "Cum se numește autorul unui text dramatic?",
+    "o": [
+     "dramaturg",
+     "narator",
+     "regizor",
+     "actor"
+    ],
+    "a": 0,
+    "e": "Dramaturgul scrie piesa; regizorul o pune în scenă."
+   },
+   {
+    "id": "ro5a-m2",
+    "at": "autorul",
+    "sec": "autorul",
+    "t": "tf",
+    "q": "Matei Vișniec s-a născut la Rădăuți și s-a stabilit la Paris.",
+    "a": true,
+    "e": "Născut în 1956 la Rădăuți, a plecat în Franța în 1987."
+   },
+   {
+    "id": "ro5a-m3",
+    "at": "personajele",
+    "sec": "personajele",
+    "t": "mcq",
+    "q": "Care personaj scrie poezii?",
+    "o": [
+     "Doinița",
+     "Eliza",
+     "Radu",
+     "niciunul"
+    ],
+    "a": 0,
+    "e": "Radu le spune spectatorilor că Doinița scrie poezii, iar ea se supără."
+   },
+   {
+    "id": "ro5a-m4",
+    "at": "scenele",
+    "sec": "scenele",
+    "t": "mcq",
+    "q": "De ce intră copiii în bibliotecă?",
+    "o": [
+     "începuse să plouă",
+     "aveau temă la istorie",
+     "îi chemase bibliotecarul",
+     "căutau o carte anume"
+    ],
+    "a": 0,
+    "e": "Ploaia i-a prins chiar în fața bibliotecii noi a orașului."
+   },
+   {
+    "id": "ro5a-m5",
+    "at": "scenele",
+    "sec": "scenele",
+    "t": "tf",
+    "q": "În scena 2, copiii își dau seama că se învârt în cerc, ca într-un labirint.",
+    "a": true,
+    "e": "Numără încăperile, care par toate la fel, și recunosc faunul de pe tavan."
+   },
+   {
+    "id": "ro5a-m6",
+    "at": "solutia",
+    "sec": "solutia",
+    "t": "mcq",
+    "q": "Care sunt „ferestrele” bibliotecii?",
+    "o": [
+     "cărțile deschise",
+     "ușile secrete",
+     "telefoanele",
+     "tavanele pictate"
+    ],
+    "a": 0,
+    "e": "Citind, copiii văd lumi noi: cărțile sunt ferestre."
+   },
+   {
+    "id": "ro5a-1",
+    "at": "final",
+    "sec": "autorul",
+    "t": "mcq",
+    "q": "Câte acte are piesa „Vrem să vă dăruim câte o fereastră”?",
+    "o": [
+     "unul",
+     "două",
+     "trei",
+     "patru"
+    ],
+    "a": 0,
+    "e": "E o piesă într-un act, cu patru scene."
+   },
+   {
+    "id": "ro5a-2",
+    "at": "final",
+    "sec": "personajele",
+    "t": "match",
+    "q": "Potrivește personajul cu replica sau fapta lui.",
+    "pairs": [
+     [
+      "Radu",
+      "strigă „Ajutor!”"
+     ],
+     [
+      "Eliza",
+      "vrea să facă un selfie"
+     ],
+     [
+      "Doinița",
+      "propune să deschidă câte o carte"
+     ]
+    ],
+    "e": "Faptele și vorbele arată trăsăturile personajelor."
+   },
+   {
+    "id": "ro5a-3",
+    "at": "final",
+    "sec": "scenele",
+    "t": "tf",
+    "q": "Copiii povestesc spectatorilor o întâmplare petrecută cu o zi înainte.",
+    "a": false,
+    "e": "Întâmplarea s-a petrecut vinerea trecută, după ore."
+   },
+   {
+    "id": "ro5a-4",
+    "at": "final",
+    "sec": "scenele",
+    "t": "mcq",
+    "q": "Ce face Radu ca să „gonească” visul de la începutul scenei 2?",
+    "o": [
+     "bate din palme",
+     "aprinde lumina",
+     "strigă",
+     "deschide o carte"
+    ],
+    "a": 0,
+    "e": "Gestul marchează trecerea de la scena 1 la scena 2."
+   },
+   {
+    "id": "ro5a-5",
+    "at": "final",
+    "sec": "scenele",
+    "t": "mcq",
+    "q": "Ce o face pe Doinița să aibă revelația?",
+    "o": [
+     "Eliza spune „suntem pierduți”",
+     "vede o fereastră",
+     "găsește o hartă",
+     "aude un zgomot afară"
+    ],
+    "a": 0,
+    "e": "Vorbele Elizei îi aduc ideea: nimeni nu se pierde într-o bibliotecă."
+   },
+   {
+    "id": "ro5a-6",
+    "at": "final",
+    "sec": "personajele",
+    "t": "tf",
+    "q": "Personajele doar trăiesc întâmplarea, fără să vorbească publicului.",
+    "a": false,
+    "e": "Se adresează des spectatorilor și rejoacă momentele."
+   },
+   {
+    "id": "ro5a-7",
+    "at": "final",
+    "sec": "solutia",
+    "t": "mcq",
+    "q": "Ce le dăruiesc copiii spectatorilor la final?",
+    "o": [
+     "câte o fereastră: cărți sau foi cu poezii",
+     "bilete la teatru",
+     "flori",
+     "hărți ale bibliotecii"
+    ],
+    "a": 0,
+    "e": "De aici vine titlul piesei."
+   }
+  ]
+ },
  "textul-oral": {
   "title": "Strategii de concepere și de înțelegere a textului oral",
   "subject": "Limba și literatura română",
@@ -18195,6 +20453,182 @@ window.BANK = {
     "e": "Reformularea spune același conținut, în altă formă."
    }
   ]
+ },
+ "visul-noptii": {
+  "title": "Noi pagini, alte idei: „Visul unei nopți de vară” de William Shakespeare",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/visul-noptii.html",
+  "q": [
+   {
+    "id": "ro5g-m1",
+    "at": "autorul",
+    "sec": "autorul",
+    "t": "mcq",
+    "q": "Pentru ce eveniment pregătesc meșteșugarii o piesă?",
+    "o": [
+     "nunta ducelui Theseu",
+     "ziua orașului",
+     "un concurs",
+     "înmormântarea regelui"
+    ],
+    "a": 0,
+    "e": "Vor să joace la nunta ducelui și a ducesei."
+   },
+   {
+    "id": "ro5g-m2",
+    "at": "autorul",
+    "sec": "autorul",
+    "t": "tf",
+    "q": "„Visul unei nopți de vară” este o tragedie.",
+    "a": false,
+    "e": "E o comedie în cinci acte."
+   },
+   {
+    "id": "ro5g-m3",
+    "at": "scena",
+    "sec": "scena",
+    "t": "mcq",
+    "q": "Cine își asumă rolul regizorului?",
+    "o": [
+     "Gutuie",
+     "Jurubiță",
+     "Flaut",
+     "Blându"
+    ],
+    "a": 0,
+    "e": "Strigă actorii, împarte rolurile, dă indicații."
+   },
+   {
+    "id": "ro5g-m4",
+    "at": "scena",
+    "sec": "scena",
+    "t": "mcq",
+    "q": "Ce rol primește Blându tâmplarul?",
+    "o": [
+     "Leul",
+     "Pyram",
+     "Thisbe",
+     "tatăl lui Pyram"
+    ],
+    "a": 0,
+    "e": "Și cere rolul scris, deși doar răcnește."
+   },
+   {
+    "id": "ro5g-m5",
+    "at": "comicul",
+    "sec": "comicul",
+    "t": "mcq",
+    "q": "Din ce vine comicul lui Jurubiță?",
+    "o": [
+     "exagerarea încrederii în propriul talent",
+     "tristețea lui",
+     "tăcerea lui",
+     "răutatea lui"
+    ],
+    "a": 0,
+    "e": "Vrea toate rolurile și promite efecte uriașe."
+   },
+   {
+    "id": "ro5g-1",
+    "at": "final",
+    "sec": "scena",
+    "t": "match",
+    "q": "Potrivește meșteșugarul cu rolul primit.",
+    "pairs": [
+     [
+      "Jurubiță",
+      "Pyram"
+     ],
+     [
+      "Flaut",
+      "Thisbe"
+     ],
+     [
+      "Subțirelu",
+      "mama lui Thisbe"
+     ]
+    ],
+    "e": "Rolurile sunt împărțite de Gutuie."
+   },
+   {
+    "id": "ro5g-2",
+    "at": "final",
+    "sec": "scena",
+    "t": "tf",
+    "q": "Acțiunea scenei se petrece în casa meșterului Gutuie, la Atena.",
+    "a": true,
+    "e": "O spune didascalia de la începutul scenei."
+   },
+   {
+    "id": "ro5g-3",
+    "at": "final",
+    "sec": "scena",
+    "t": "mcq",
+    "q": "De ce nu vrea Flaut să joace rolul lui Thisbe?",
+    "o": [
+     "e rol de femeie și îi cresc tuleiele",
+     "rolul e prea scurt",
+     "nu-i place Pyram",
+     "vrea să fie regizor"
+    ],
+    "a": 0,
+    "e": "Gutuie îi spune că va purta mască."
+   },
+   {
+    "id": "ro5g-4",
+    "at": "final",
+    "sec": "autorul",
+    "t": "mcq",
+    "q": "În ce an a fost tipărită comedia „Visul unei nopți de vară”?",
+    "o": [
+     "1600",
+     "1500",
+     "1660",
+     "1700"
+    ],
+    "a": 0,
+    "e": "Prima ediție: 1600."
+   },
+   {
+    "id": "ro5g-5",
+    "at": "final",
+    "sec": "comicul",
+    "t": "tf",
+    "q": "Numele „Subțirelu” sugerează o trăsătură fizică: personajul e slab.",
+    "a": true,
+    "e": "În original: Starveling (slăbănog)."
+   },
+   {
+    "id": "ro5g-6",
+    "at": "final",
+    "sec": "comicul",
+    "t": "mcq",
+    "q": "Cum îl convinge Gutuie pe Jurubiță să rămână Pyram?",
+    "o": [
+     "îi spune că Pyram e un bărbat frumos, ca el",
+     "îl amenință",
+     "îi dă bani",
+     "îi promite și rolul Leului"
+    ],
+    "a": 0,
+    "e": "Îl laudă: Pyram are obraz frumos, e un cavaler încântător."
+   },
+   {
+    "id": "ro5g-7",
+    "at": "final",
+    "sec": "comicul",
+    "t": "mcq",
+    "q": "Până în ce an au jucat bărbați în rolurile feminine pe scena engleză?",
+    "o": [
+     "1660",
+     "1600",
+     "1564",
+     "1800"
+    ],
+    "a": 0,
+    "e": "Prima actriță profesionistă a apărut la Londra pe 8 decembrie 1660."
+   }
+  ]
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

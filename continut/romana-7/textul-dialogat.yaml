@@ -1,0 +1,110 @@
+slug: textul-dialogat
+titlu: "Textul dialogat. Tracul comunicativ"
+eticheta: "Limba română · Unitatea 5 · Lecția 8 din 13"
+intrebare: "Ți-au tremurat vreodată genunchii înainte să spui o poezie în fața clasei?"
+intro: "Nu ești singur: chiar și marii actori au **trac**. Înveți ce este **dialogul** (replică, conversație, dialog **direct** și **mediat**), cum îl faci reușit și **opt strategii** pentru a-ți stăpâni emoțiile când vorbești în public."
+durata: cam 20 de minute
+descriere: "Textul dialogat și tracul comunicativ pentru clasa a VII-a: dialogul, replica, conversația, dialogul direct și mediat, reguli ale dialogului, adaptarea la interlocutor, tracul și strategiile de gestionare, anecdota Sarah Bernhardt."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un microfon și două baloane de dialog">
+  <rect x="170" y="90" width="60" height="120" rx="30" fill="#fff"/>
+  <path d="M140 180 Q140 250 200 250 Q260 250 260 180" fill="none" stroke="#fff" stroke-width="12"/>
+  <path d="M200 250 V320 M150 320 H250" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+  <path d="M40 60 H140 Q150 60 150 70 V120 Q150 130 140 130 H80 L60 150 V130 H40 Q30 130 30 120 V70 Q30 60 40 60Z" fill="#fff" opacity=".7"/>
+  <path d="M260 40 H360 Q370 40 370 50 V100 Q370 110 360 110 H340 V130 L320 110 H260 Q250 110 250 100 V50 Q250 40 260 40Z" fill="#ffd166"/></svg>
+ghiceste:
+  intrebare: "Vorbești cu bunica la telefon. Ce fel de dialog este?"
+  variante: "a) direct · b) mediat · c) monolog"
+  raspuns: |
+    **b) Mediat**: între voi stă un mijloc tehnic (telefonul, o aplicație de mesagerie sau de video). Dialogul **direct** are loc **față în față**.
+sectiuni:
+- id: dialogul
+  titlu: "Dialogul"
+  toc: Dialogul
+  md: |
+    **Dialogul** este o formă de comunicare între **două sau mai multe persoane**. Prin dialog, **interlocutorii** schimbă informații, idei, opinii, sentimente, își exprimă **acordul** sau **dezacordul**. Cea mai frecventă formă a dialogului oral este **conversația**.
+
+    :::cards
+    **Replica** intervenția unui partener în dialog. Dialogul are cel puțin **două replici** succesive, legate logic.
+    **Direct** interlocutorii sunt **față în față**.
+    **Mediat** partenerii folosesc **telefonul** sau **aplicațiile digitale** (apel video, mesagerie).
+    :::
+
+    Un dialog reușit cere **respect** și **toleranță** față de interlocutori și de ideile lor. Iată ce urmăresc observatorii unui dialog: **interesul** față de subiect, **participarea activă**, **exprimarea clară**, **neîntreruperea** celuilalt și **lungimea potrivită** a replicilor.
+
+    Felul în care te adresezi se **adaptează**: locului, **relației** dintre voi, **vârstei** partenerilor. Te adaptezi și prin cuvinte **pe înțelesul** celuilalt, prin gesturi și mimică, prin formule de **politețe** și prin tonul vocii, care subliniază ce e important.
+
+    [[mini]]
+- id: tracul
+  titlu: "Tracul comunicativ"
+  toc: Tracul
+  md: |
+    **Tracul** este o **stare emotivă firească**, o neliniște care îi cuprinde pe unii oameni când trebuie să vorbească **în public**. Semnele lui: voce tremurată, mâini agitate, roșeață, privirea în pământ, vorbit prea repede.
+
+    **Strategii** pentru a-l stăpâni:
+
+    :::chain
+    - **mărturisește-ți emoțiile** („Sunt puțin emoționat…”);
+    - **pregătește-te serios** (textul, rolul);
+    - **repetă în oglindă**;
+    - **imaginează-ți** că în sală sunt doar oameni apropiați (colegi, prieteni, familie);
+    - **privește câteva persoane cunoscute** din sală;
+    - **controlează-ți mimica și postura**;
+    - **concentrează-te pe respirație**;
+    - **vorbește într-un ritm firesc**, nu în grabă.
+    :::
+
+    [[lab trac]]
+
+    [[mini]]
+- id: actori
+  titlu: "Și marii actori au trac"
+  toc: Actorii
+  md: |
+    **Sarah Bernhardt** (1844–1923) a fost una dintre cele mai celebre actrițe din istoria teatrului francez. Se povestește că o tânără actriță i-a spus că ea nu a avut niciodată trac, iar Sarah Bernhardt i-a răspuns, cu umor, că tracul **vine odată cu talentul**. Cu alte cuvinte: emoțiile arată că îți pasă de ce faci.
+
+    :::box Exemplu rezolvat
+    **Cerință:** Un coleg trebuie să prezinte un text de două minute și îi tremură vocea. Dă-i trei sfaturi.
+
+    **Răspuns:** 1. Respiră adânc de câteva ori înainte să începi. 2. Uită-te la doi-trei colegi prietenoși, nu la toată clasa. 3. Vorbește rar și spune deschis „sunt emoționat”: de obicei, publicul devine mai înțelegător.
+    :::
+
+    :::ro Festivalul de la Sibiu
+    **Festivalul Internațional de Teatru de la Sibiu**, fondat în **1993** de actorul **Constantin Chiriac**, are loc în fiecare iunie. Este descris drept al treilea mare festival de arte ale spectacolului din lume, după cele de la Avignon și Edinburgh, cu sute de spectacole, multe gratuite, pe străzile orașului.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Dialogul** = comunicare între două sau mai multe persoane; forma orală cea mai frecventă: **conversația**."
+- "**Replica** = intervenția unui partener; un dialog are cel puțin două replici legate logic."
+- "Dialog **direct** (față în față) și **mediat** (telefon, aplicații)."
+- "Regulile dialogului: respect, ascultare, fără întreruperi, exprimare clară, replici de lungime potrivită."
+- "**Tracul** = neliniște firească la vorbitul în public; se stăpânește prin pregătire, respirație, contact vizual, ritm firesc."
+greseli:
+- ["Într-un dialog bun vorbești cât mai mult.", "Replicile trebuie să aibă o **lungime potrivită**; îi lași și pe ceilalți să vorbească."]
+- ["Tracul e un semn că nu ai talent.", "E o stare **firească**; o au și marii actori."]
+- ["Un apel video e dialog direct.", "E **mediat**: între voi e un mijloc tehnic."]
+glosar:
+- [interlocutor, "persoana cu care vorbești"]
+- [conversație, "dialog oral obișnuit"]
+- [trac, "neliniștea dinaintea unei apariții în public"]
+- [postură, "felul în care îți ții corpul"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea V, Lecția 8."
+- "[Sarah Bernhardt, Wikipedia (engleză)](https://en.wikipedia.org/wiki/Sarah_Bernhardt): 1844–1923."
+- "[Sibiu International Theatre Festival, Wikipedia (engleză)](https://en.wikipedia.org/wiki/Sibiu_International_Theatre_Festival)."
+linkuri_subsol:
+- [visul-noptii.html, "Lecția anterioară: Visul unei nopți de vară"]
+- [ascultarea-activa.html, "Lecția următoare: Strategii de ascultare activă"]
+intrebari:
+- {id: "ro5h-m1", at: dialogul, sec: dialogul, t: mcq, q: "Care este cea mai frecventă formă a dialogului oral?", o: ["conversația", "monologul", "scrisoarea", "interviul"], a: 0, e: "Așa spune manualul."}
+- {id: "ro5h-m2", at: dialogul, sec: dialogul, t: tf, q: "O discuție pe o aplicație de mesagerie este un dialog mediat.", a: true, e: "Folosește un mijloc tehnic între parteneri."}
+- {id: "ro5h-m3", at: tracul, sec: tracul, t: mcq, q: "Care NU este o strategie pentru stăpânirea tracului?", o: ["să vorbești cât mai repede ca să termini", "să respiri adânc", "să repeți în oglindă", "să privești câteva persoane cunoscute"], a: 0, e: "Se recomandă un ritm firesc."}
+- {id: "ro5h-m4", at: actori, sec: actori, t: mcq, q: "Ce i-ar fi răspuns Sarah Bernhardt actriței fără trac?", o: ["că tracul vine odată cu talentul", "că tracul trebuie ascuns", "că actorii buni nu au trac", "că tracul trece la 30 de ani"], a: 0, e: "Anecdota sugerează că emoțiile însoțesc talentul."}
+- {id: "ro5h-1", at: final, sec: dialogul, t: tf, q: "Un dialog presupune cel puțin două replici succesive, legate logic.", a: true, e: "Altfel nu e dialog."}
+- {id: "ro5h-2", at: final, sec: tracul, t: match, q: "Potrivește situația cu strategia potrivită.", pairs: [["ai prezentarea mâine", "te pregătești cu seriozitate"], ["inima bate tare", "te concentrezi asupra respirației"], ["nu știi unde să te uiți", "privești câteva persoane cunoscute"]], e: "Fiecare strategie ajută într-un alt moment."}
+- {id: "ro5h-3", at: final, sec: dialogul, t: mcq, q: "Modul de adresare într-un dialog se adaptează:", o: ["relației dintre interlocutori și vârstei lor", "culorii hainelor", "vremii", "numărului de replici"], a: 0, e: "Și locului în care are loc dialogul."}
+- {id: "ro5h-4", at: final, sec: tracul, t: tf, q: "Tracul este o stare emotivă firească.", a: true, e: "E una dintre cele mai întâlnite emoții la vorbitul în public."}
+- {id: "ro5h-5", at: final, sec: dialogul, t: mcq, q: "Cum se numește intervenția unui partener într-un dialog?", o: ["replică", "didascalie", "strofă", "titlu"], a: 0, e: "La fel ca în textul dramatic."}
+- {id: "ro5h-6", at: final, sec: dialogul, t: mcq, q: "Ce faci într-un dialog politicos când vrei să intervii?", o: ["aștepți să termine celălalt sau ceri cuvântul", "vorbești peste el", "pleci", "ridici vocea"], a: 0, e: "Neîntreruperea partenerului e o regulă de bază."}
+- {id: "ro5h-7", at: final, sec: tracul, t: tf, q: "Mărturisirea emoțiilor în fața publicului face tracul mai mare.", a: false, e: "E chiar una dintre strategiile recomandate."}

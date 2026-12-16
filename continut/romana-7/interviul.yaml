@@ -1,0 +1,116 @@
+slug: interviul
+titlu: "Dialogul în textul nonliterar. Interviul"
+eticheta: "Limba română · Unitatea 5 · Lecția 6 din 13"
+intrebare: "Dacă ai putea pune o singură întrebare unui scriitor celebru, cum ai formula-o ca să afli cât mai mult?"
+intro: "Citești un **interviu** real: o elevă, Miruna, stă de vorbă cu **Matei Vișniec**. Afli ce este interviul (text **nonliterar**, **jurnalistic**, **informativ**), ce sunt întrebările **deschise** și **închise** și care sunt **etapele** unui interviu."
+durata: cam 25 de minute
+descriere: "Interviul pentru clasa a VII-a: textul nonliterar, jurnalistic, informativ, dialogul reporter–intervievat, întrebări deschise și închise, etapele interviului, interviul Mirunei cu Matei Vișniec (Digi24, 2016)."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un microfon și două baloane de dialog">
+  <rect x="170" y="90" width="60" height="120" rx="30" fill="#fff"/>
+  <path d="M140 180 Q140 250 200 250 Q260 250 260 180" fill="none" stroke="#fff" stroke-width="12"/>
+  <path d="M200 250 V320 M150 320 H250" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+  <path d="M40 60 H140 Q150 60 150 70 V120 Q150 130 140 130 H80 L60 150 V130 H40 Q30 130 30 120 V70 Q30 60 40 60Z" fill="#fff" opacity=".7"/>
+  <path d="M260 40 H360 Q370 40 370 50 V100 Q370 110 360 110 H340 V130 L320 110 H260 Q250 110 250 100 V50 Q250 40 260 40Z" fill="#ffd166"/></svg>
+ghiceste:
+  intrebare: "Care întrebare îl lasă pe scriitor să povestească cel mai mult?"
+  variante: "a) Vă place să scrieți? · b) Ați fost copil la Rădăuți? · c) Ce ați face dacă mâine ați fi din nou copil?"
+  raspuns: |
+    **c)** E o **întrebare deschisă**: nu se poate răspunde doar cu „da” sau „nu”. Primele două sunt **închise**. Miruna chiar i-a pus lui Matei Vișniec o întrebare ca **c)**, iar el a vorbit despre joacă, grădini și cărți.
+sectiuni:
+- id: textul
+  titlu: "Interviul Mirunei cu Matei Vișniec"
+  toc: Textul
+  md: |
+    În **2016**, pentru postul de televiziune **Digi24**, o fetiță, **Miruna**, i-a luat un interviu lui Matei Vișniec. Textul e o succesiune de **întrebări** (Miruna, **reporterul**) și **răspunsuri** (scriitorul, **intervievatul**). Ideile principale:
+
+    :::chain
+    - Miruna mărturisește că e emoționată; Vișniec spune că și el e, pentru că rar a avut un reporter atât de tânăr.
+    - „A fi în cărți”: e o senzație ciudată și o bucurie; ca să te impui ca scriitor, trebuie **să ai ceva de spus**.
+    - Dacă ar fi din nou copil, **s-ar juca foarte mult** și ar reciti autorii preferați (Jules Verne, Alexandre Dumas).
+    - Fiecare copil ar trebui să aibă **cartea lui preferată**; a lui a fost *Habarnam în Orașul Soarelui* de Nikolai Nosov.
+    - În copilărie, la Rădăuți, îl fascina **circul**; din el au rămas azi **clovnii**.
+    - Copiii au nevoie de **teatru**: de povești, de adevăr, de râs, de miracole.
+    - Copiii sunt un **public exigent**: reacționează sincer, nu se prefac.
+    - Sfatul pentru copii: să se joace, să creeze și să stea **cât mai puțin în fața ecranelor**.
+    :::
+
+    Prima intervenție a Mirunei **nu e o întrebare**: e o mărturisire care creează o atmosferă caldă și îl face pe interlocutor să se simtă apreciat.
+
+    [[mini]]
+- id: repere
+  titlu: "Ce este interviul"
+  toc: Interviul
+  md: |
+    **Interviul** este un **text nonliterar**, **jurnalistic**, de tip **informativ**. E un **dialog** (scris sau oral) între un **reporter/jurnalist** și o persoană, despre o temă de **interes public sau personal**. Poate apărea în **ziare și reviste**, la **radio**, la **televizor** sau **online**, înregistrat ori **în direct**.
+
+    **Scopul** interviului: **schimbul de opinii și informații**. Baza lui este **întrebarea**: cu cât întrebările sunt mai bune, cu atât răspunsurile sunt mai bogate.
+
+    :::cards
+    **Întrebări deschise** îl lasă pe intervievat să-și spună punctul de vedere: „De ce suntem noi, copiii, un public atât de exigent?” **Se recomandă** în interviu.
+    **Întrebări închise** permit doar răspunsuri de tipul „da” sau „nu”: „Ați citit Jules Verne?”
+    :::
+
+    Cuvântul *interviu* a intrat în română din **engleză** și **franceză** (*interview*).
+
+    [[lab intrebari]]
+
+    [[mini]]
+- id: etapele
+  titlu: "Etapele unui interviu"
+  toc: Etapele
+  md: |
+    :::chain
+    - **alegerea temei** și a **persoanei** intervievate;
+    - **pregătirea întrebărilor**, pe baza unei **documentări**;
+    - **realizarea** interviului;
+    - **transcrierea** interviului (scrierea lui, pentru publicare).
+    :::
+
+    :::box Exemplu rezolvat
+    **Cerință:** Transformă întrebarea închisă „V-a plăcut circul în copilărie?” într-o întrebare deschisă.
+
+    **Răspuns:** „**De ce** v-a marcat atât de mult circul în copilărie?” sau „**Ce** vă amintiți despre circul care venea la Rădăuți?” Întrebările cu *de ce, cum, ce* sunt de obicei deschise.
+    :::
+
+    :::ro Un teatru cu numele lui
+    Din **decembrie 2016**, la **Suceava**, în județul în care s-a născut scriitorul, funcționează **Teatrul Municipal „Matei Vișniec”**, un teatru de stat care îi poartă numele. Primul lui spectacol a avut premiera pe 9 decembrie 2016.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Interviul** = text **nonliterar**, **jurnalistic**, **informativ**, sub formă de **dialog** reporter–intervievat."
+- "Scopul: **schimbul de opinii și informații**; apare în presă, la radio, TV, online."
+- "Baza interviului e **întrebarea**: calitatea întrebărilor dă calitatea răspunsurilor."
+- "Întrebări **deschise** (recomandate) și **închise** (da/nu)."
+- "Etape: tema și persoana → întrebări pregătite prin documentare → realizarea → transcrierea."
+greseli:
+- ["Interviul e un text literar, ca piesa de teatru.", "E un text **nonliterar**, jurnalistic: persoanele și informațiile sunt reale."]
+- ["„Vă place teatrul?” e o întrebare deschisă.", "E **închisă**: se poate răspunde cu da/nu."]
+- ["Întrebările se inventează pe loc.", "Se pregătesc dinainte, după o **documentare**."]
+glosar:
+- [interviu, "convorbire între un jurnalist și o persoană, publicată sau transmisă"]
+- [intervievat, "persoana care răspunde la întrebări"]
+- [documentare, "căutarea de informații înainte de a scrie sau de a întreba"]
+- [transcriere, "scrierea exactă a unei convorbiri"]
+- [complezent, "amabil, care face pe plac"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea V, Lecția 6 (interviul acordat de Matei Vișniec Mirunei, Digi24, 1 mai 2016)."
+- "[HotNews: cel mai nou teatru de stat se deschide la Suceava (2016)](https://hotnews.ro/cel-mai-nou-teatru-de-stat-se-deschide-la-suceava-si-se-va-numi-matei-visniec-primul-spectacol-va-fi-pus-in-scena-pe-8-decembrie-447197)."
+- "[Digi24: mesajul scriitorului Matei Vișniec pentru copiii din România](https://www.digi24.ro/magazin/timp-liber/cultura/mesajul-scriitorului-matei-visniec-pentru-copiii-din-romania-512819)."
+linkuri_subsol:
+- [semnificatii-ferestre.html, "Lecția anterioară: Semnificațiile textului"]
+- [visul-noptii.html, "Lecția următoare: Noi pagini, alte idei (Shakespeare)"]
+intrebari:
+- {id: "ro5f-m1", at: textul, sec: textul, t: mcq, q: "Cine pune întrebările în interviul studiat?", o: ["Miruna", "Matei Vișniec", "un regizor", "Peter Brook"], a: 0, e: "Miruna este reporterul; Vișniec, intervievatul."}
+- {id: "ro5f-m2", at: textul, sec: textul, t: tf, q: "Matei Vișniec le recomandă copiilor să stea cât mai mult în fața ecranelor.", a: false, e: "Dimpotrivă: cât mai puține ecrane, viață trăită direct."}
+- {id: "ro5f-m3", at: repere, sec: repere, t: mcq, q: "Care este scopul unui interviu?", o: ["schimbul de opinii și informații", "a distra prin rime", "a convinge cu orice preț", "a descrie un peisaj"], a: 0, e: "Manualul alege varianta d: a schimba opinii și informații."}
+- {id: "ro5f-m4", at: repere, sec: repere, t: mcq, q: "Care întrebare este deschisă?", o: ["Cum v-a inspirat circul?", "Ați fost la circ?", "Vă plac clovnii?", "Locuiți la Paris?"], a: 0, e: "La „cum” nu se poate răspunde cu da/nu."}
+- {id: "ro5f-m5", at: etapele, sec: etapele, t: mcq, q: "Care este ultima etapă a unui interviu?", o: ["transcrierea", "alegerea temei", "documentarea", "pregătirea întrebărilor"], a: 0, e: "După realizare, interviul se transcrie."}
+- {id: "ro5f-1", at: final, sec: repere, t: tf, q: "Interviul este un text nonliterar, jurnalistic, de tip informativ.", a: true, e: "Așa îl definește manualul."}
+- {id: "ro5f-2", at: final, sec: etapele, t: match, q: "Potrivește etapa cu ce faci.", pairs: [["documentarea", "cauți informații despre persoană"], ["realizarea", "pui întrebările"], ["transcrierea", "scrii convorbirea"]], e: "Etapele merg în ordinea: temă, întrebări, realizare, transcriere."}
+- {id: "ro5f-3", at: final, sec: textul, t: mcq, q: "Ce rol are prima intervenție a Mirunei, care nu e o întrebare?", o: ["creează o atmosferă caldă, de încredere", "încheie interviul", "îl contrazice pe scriitor", "prezintă știrile"], a: 0, e: "Mărturisirea emoției îl apropie pe interlocutor."}
+- {id: "ro5f-4", at: final, sec: textul, t: mcq, q: "Ce carte l-a impresionat pe Vișniec în copilărie?", o: ["Habarnam în Orașul Soarelui", "Insula misterioasă", "Harry Potter", "Cireșarii"], a: 0, e: "Cartea lui Nikolai Nosov, citită pe la clasa a doua-a treia."}
+- {id: "ro5f-5", at: final, sec: repere, t: tf, q: "În interviu se recomandă mai ales întrebările închise.", a: false, e: "Se recomandă întrebările deschise."}
+- {id: "ro5f-6", at: final, sec: textul, t: mcq, q: "De ce sunt copiii un public „extraordinar”, după Vișniec?", o: ["reacționează spontan la adevăr și nu se prefac", "aplaudă orice", "stau liniștiți până la final", "plătesc bilete scumpe"], a: 0, e: "Dacă nu le place, nu se prefac că le place."}
+- {id: "ro5f-7", at: final, sec: repere, t: mcq, q: "Din ce limbi a intrat cuvântul „interviu” în română?", o: ["engleză și franceză", "latină", "greacă", "germană"], a: 0, e: "Din engl. și fr. interview."}

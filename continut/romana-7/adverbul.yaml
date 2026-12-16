@@ -1,0 +1,123 @@
+slug: adverbul
+titlu: "Adverbul. Posibilități combinatorii ale adverbului"
+eticheta: "Limba română · Unitatea 5 · Lecția 11 din 13"
+intrebare: "„Mâine”, „acolo”, „bine”: cuvintele care răspund la când, unde și cum. Pot ele să determine și un substantiv?"
+intro: "Da: în „emoțiile **de atunci**”, adverbul e **atribut adverbial**. Recapitulezi felurile adverbului (de **loc**, de **timp**, de **mod**), alcătuirea, gradele de comparație și **locuțiunile adverbiale**, apoi funcțiile lui și **semiadverbele**, care nu au funcție."
+durata: cam 30 de minute
+descriere: "Adverbul pentru clasa a VII-a: adverbe de loc, timp, mod, simple și compuse, derivate, grade de comparație, locuțiunea adverbială, funcțiile sintactice (circumstanțial de loc, timp, mod, atribut adverbial), semiadverbele (chiar, doar, decât, mai, numai, nu), folosirea corectă a lui decât și a lui mai."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un ceas, o săgeată și o casă">
+  <circle cx="150" cy="170" r="100" fill="none" stroke="#fff" stroke-width="14"/>
+  <path d="M150 170 V105 M150 170 L200 200" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+  <path d="M260 300 L310 255 L360 300 V350 H260Z" fill="#fff" opacity=".85"/>
+  <path d="M40 330 Q120 290 220 320" fill="none" stroke="#ffd166" stroke-width="10" stroke-linecap="round"/><path d="M205 300 L225 322 L198 335" fill="none" stroke="#ffd166" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Care bilet este scris corect?"
+  variante: "a) „Lipsim decât zece minute. Mai ne aștepți?” · b) „Lipsim doar zece minute. Ne mai aștepți?” · c) „Nu lipsim decât zece minute. Mai ne aștepți?”"
+  raspuns: |
+    **b)** **Decât** (cu sensul „numai”) se folosește doar în enunțuri **negative**: „Nu lipsim decât zece minute”. În enunțuri afirmative folosești **doar** sau **numai**. Iar **mai** stă între pronume și verb: „Ne **mai** aștepți?”, nu „Mai ne aștepți?”.
+sectiuni:
+- id: felurile
+  titlu: "Felurile adverbului"
+  toc: Felurile
+  md: |
+    **Adverbul** este partea de vorbire **neflexibilă** care arată **circumstanțele** în care se petrece acțiunea.
+
+    | După înțeles | Exemple |
+    |---|---|
+    | **de loc** | acolo, aici, deasupra, jos, sus, acasă |
+    | **de timp** | acum, curând, ieri, mâine, mereu, întotdeauna |
+    | **de mod** | astfel, bine, negreșit, românește, prietenește |
+
+    | După alcătuire | Exemple |
+    |---|---|
+    | **simple** | așa, azi, sus |
+    | **compuse** | acasă, altădată, deloc, dedesubt, astă-seară |
+
+    Unele adverbe sunt **derivate** cu sufixe sau prefixe (*prieten + -ește* → **prietenește**; *rege + -ește* → **regește**), altele sunt **compuse** (*a + casă* → **acasă**; *de + loc* → **deloc**).
+
+    **Gradele de comparație** sunt aceleași ca la adjectiv: *bine*, *mai bine*, *cel mai bine*, *foarte bine*. Unele adverbe **nu au grade**: *acasă, aici, afară, împreună, mereu*.
+
+    **Locuțiunea adverbială** este un grup de cuvinte care se poartă ca un adverb: *an de an*, *pe furiș*, *pe neașteptate*, *zi de zi*, *cât ai bate din palme*, *la paștele cailor*.
+
+    [[mini]]
+- id: functiile
+  titlu: "Funcțiile adverbului"
+  toc: Funcțiile
+  md: |
+    :::cards
+    **Circumstanțial de mod** Actorii au jucat **bine** scena 1.
+    **Circumstanțial de timp** Selecția va avea loc **mâine**.
+    **Circumstanțial de loc** Anunțul a fost afișat **acolo**.
+    **Atribut adverbial** determină un **substantiv**, de obicei prin prepoziția **de**: Am retrăit emoțiile **de atunci**. Scena **de aici** e mică.
+    :::
+
+    Același adverb poate avea funcții diferite: *Stau **acasă*** (circumstanțial de loc), dar *Hainele **de acasă** sunt comode* (atribut adverbial).
+
+    [[lab adverbe]]
+
+    [[mini]]
+- id: semiadverbe
+  titlu: "Semiadverbele"
+  toc: Semiadverbe
+  md: |
+    Unele adverbe **nu au funcție sintactică**; se numesc **semiadverbe**: *chiar, doar, decât, mai, măcar, nu, numai, tot, și* (cu sensul „chiar”).
+
+    :::cards
+    **Numai / doar** în enunțuri **afirmative**: **Doar** tu ai participat.
+    **Decât** în enunțuri **negative**: **Nu** a participat **decât** el.
+    **Mai** la perfectul compus, **între auxiliar și participiu**: Am **mai** văzut spectacolul. Cu pronume: **între pronume și verb**: Îmi **mai** dai o carte?
+    :::
+
+    :::box Exemplu rezolvat (modelul din manual)
+    „**Ieri**, când am plecat de **acasă**…” → *ieri*: adverb de **timp**, fără grad de comparație, **circumstanțial de timp**; *acasă*: adverb de **loc**, compus, fără grad de comparație, **circumstanțial de loc**.
+
+    „Am învățat **foarte ușor** replicile.” → *ușor*: adverb de **mod**, la gradul **superlativ absolut** (foarte ușor), **circumstanțial de mod**.
+    :::
+
+    :::sci Cât de des folosesc scriitorii adverbe?
+    Manualul spune că Ernest Hemingway folosea cam **80 de adverbe la 10 000 de cuvinte**, iar J.K. Rowling, în seria *Harry Potter*, cam **140**. Cifrele vin din cartea lui Ben Blatt (2017) și se referă doar la adverbele englezești terminate în **-ly** (cum ar fi *quickly*, „repede”), nu la toate adverbele. Ideea rămâne: unii scriitori folosesc puține adverbe de mod, ca stilul să fie mai direct.
+    :::
+
+    :::ro Adverbe din nume de popoare
+    Româna formează ușor adverbe de mod cu sufixul **-ește**: *românește, englezește, frățește, ostășește*. „A vorbi **românește**” înseamnă a vorbi în limba română; în expresia populară „a spune **pe românește**” înseamnă a spune pe față, pe înțeles.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Adverbul** = parte de vorbire **neflexibilă** care arată circumstanțele acțiunii: de **loc**, de **timp**, de **mod**."
+- "Adverbe **simple** și **compuse**; unele **derivate** (prietenește); grade de comparație ca la adjectiv; unele fără grade (acasă, mereu)."
+- "**Locuțiunea adverbială**: an de an, pe furiș, zi de zi."
+- "Funcții: **circumstanțial** de loc, timp, mod; **atribut adverbial** (emoțiile **de atunci**)."
+- "**Semiadverbele** (chiar, doar, decât, mai, numai, nu, tot) **nu au funcție**; *decât* doar în enunțuri negative; *mai* între auxiliar și participiu."
+greseli:
+- ["„Am decât zece lei.”", "Corect: „**Nu** am **decât** zece lei.” sau „Am **doar** zece lei.”"]
+- ["„Mai ne aștepți?”", "Corect: „Ne **mai** aștepți?”"]
+- ["„Am văzut mai spectacolul.”", "Corect: „Am **mai** văzut spectacolul.”"]
+- ["Adverbul determină doar verbe.", "Poate determina și substantive: **atribut adverbial** (casa **de acolo**)."]
+- ["„Chiar” e circumstanțial de mod.", "E **semiadverb**: nu are funcție sintactică."]
+glosar:
+- [neflexibil, "care nu își schimbă forma"]
+- [locuțiune adverbială, "grup de cuvinte cu înțeles unitar, sinonim cu un adverb"]
+- [semiadverb, "adverb fără funcție sintactică"]
+- [atribut adverbial, "adverb care determină un substantiv"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea V, Lecția 11 (Repere și aplicații)."
+- "[Marginal Revolution: numărul de adverbe în -ly la 10 000 de cuvinte (după Ben Blatt)](https://marginalrevolution.com/marginalrevolution/2017/05/number-ly-adverbs-per-10000-words.html)."
+- "[NPR: Nabokov's Favorite Word Is Mauve](https://www.npr.org/2017/03/31/521836700/nabokovs-favorite-word-is-mauve-crunches-the-literary-numbers)."
+linkuri_subsol:
+- [numeralul.html, "Lecția anterioară: Numeralul"]
+- [interjectia.html, "Lecția următoare: Interjecția"]
+intrebari:
+- {id: "ro5k-m1", at: felurile, sec: felurile, t: mcq, q: "„Ne întâlnim zi de zi.” „Zi de zi” este:", o: ["locuțiune adverbială de timp", "substantiv", "adverb de loc", "interjecție"], a: 0, e: "Sinonim cu „zilnic”."}
+- {id: "ro5k-m2", at: felurile, sec: felurile, t: tf, q: "Adverbul „acasă” are grade de comparație.", a: false, e: "Acasă, aici, afară, mereu nu au grade de comparație."}
+- {id: "ro5k-m3", at: functiile, sec: functiile, t: mcq, q: "„Am retrăit emoțiile de atunci.” Funcția lui „de atunci”:", o: ["atribut adverbial", "circumstanțial de timp", "complement direct", "subiect"], a: 0, e: "Determină substantivul „emoțiile”."}
+- {id: "ro5k-m4", at: functiile, sec: functiile, t: mcq, q: "„Actorii au fost primiți regește.” Funcția lui „regește”:", o: ["circumstanțial de mod", "circumstanțial de loc", "atribut adverbial", "nume predicativ"], a: 0, e: "Cum au fost primiți? regește."}
+- {id: "ro5k-m5", at: semiadverbe, sec: semiadverbe, t: mcq, q: "Care enunț este corect?", o: ["Nu a venit decât Ana.", "A venit decât Ana.", "Decât Ana a venit.", "Ana a venit decât."], a: 0, e: "Decât apare în enunțuri negative."}
+- {id: "ro5k-1", at: final, sec: felurile, t: match, q: "Potrivește adverbul cu felul lui.", pairs: [["curând", "de timp"], ["deasupra", "de loc"], ["prietenește", "de mod"]], e: "Întrebările: când? unde? cum?"}
+- {id: "ro5k-2", at: final, sec: semiadverbe, t: tf, q: "Semiadverbele nu au funcție sintactică.", a: true, e: "Chiar, doar, decât, mai, numai, nu, tot…"}
+- {id: "ro5k-3", at: final, sec: semiadverbe, t: mcq, q: "Unde se pune corect „mai”?", o: ["Am mai citit piesa.", "Mai am citit piesa.", "Am citit mai piesa.", "Am citit piesa mai."], a: 0, e: "Între auxiliar și participiu."}
+- {id: "ro5k-4", at: final, sec: felurile, t: mcq, q: "„Am învățat foarte ușor replicile.” Gradul lui „ușor”:", o: ["superlativ absolut", "pozitiv", "comparativ de superioritate", "superlativ relativ"], a: 0, e: "Foarte + adverb = superlativ absolut."}
+- {id: "ro5k-5", at: final, sec: felurile, t: tf, q: "„Prietenește” este un adverb format prin derivare.", a: true, e: "Prieten + sufixul -ește."}
+- {id: "ro5k-6", at: final, sec: functiile, t: mcq, q: "„Îmi voi împlini dorința de a juca pe scena de aici.” Funcția lui „de aici”:", o: ["atribut adverbial", "circumstanțial de loc", "complement prepozițional", "subiect"], a: 0, e: "Determină substantivul „scena”."}
+- {id: "ro5k-7", at: final, sec: felurile, t: mcq, q: "Care este un adverb compus?", o: ["astă-seară", "azi", "bine", "sus"], a: 0, e: "Astă + seară: compus."}

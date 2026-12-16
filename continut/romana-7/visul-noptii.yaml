@@ -1,0 +1,104 @@
+slug: visul-noptii
+titlu: "Noi pagini, alte idei: „Visul unei nopți de vară” de William Shakespeare"
+eticheta: "Limba română · Unitatea 5 · Lecția 7 din 13"
+intrebare: "Un țesător vrea să joace, deodată, îndrăgostitul, iubita și leul. Cine îl oprește?"
+intro: "Faci cunoștință cu **William Shakespeare** și cu o scenă din comedia *Visul unei nopți de vară*: niște **meșteșugari din Atena** împart rolurile unei piese pe care vor s-o joace la nunta ducelui. E teatru **despre teatru**."
+durata: cam 25 de minute
+descriere: "Visul unei nopți de vară de William Shakespeare pentru clasa a VII-a: actul I, scena II, meșteșugarii-actori (Gutuie, Jurubiță, Flaut, Subțirelu, Botișor, Blându), împărțirea rolurilor din Pyram și Thisbe, regizorul, numele traduse, actorii bărbați în roluri feminine."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O pană de scris, o lună și o mască de leu">
+  <circle cx="300" cy="90" r="45" fill="#fff"/><circle cx="320" cy="78" r="40" fill="#1e6b3a"/>
+  <path d="M80 330 Q120 200 250 120 Q190 230 100 320Z" fill="#fff"/>
+  <circle cx="250" cy="270" r="60" fill="#ffd166"/><circle cx="250" cy="270" r="38" fill="#fff"/>
+  <g fill="#1e6b3a"><circle cx="236" cy="262" r="6"/><circle cx="264" cy="262" r="6"/><path d="M240 285 Q250 295 260 285Z"/></g></svg>
+ghiceste:
+  intrebare: "Pe vremea lui Shakespeare, cine juca rolurile de femei pe scenele din Anglia?"
+  variante: "a) actrițe · b) băieți și bărbați, uneori cu măști · c) nimeni: piesele nu aveau personaje feminine"
+  raspuns: |
+    **b)** Femeile nu aveau voie pe scena profesionistă engleză. Prima actriță profesionistă a jucat la Londra abia pe **8 decembrie 1660** (rolul Desdemonei). De aceea, în scena de azi, Flaut, un tânăr cu tuleie, trebuie s-o joace pe Thisbe.
+sectiuni:
+- id: autorul
+  titlu: "Shakespeare și comedia lui"
+  toc: Autorul
+  md: |
+    **William Shakespeare** (1564–1616) este socotit cel mai mare dramaturg al lumii. Comedia în **cinci acte** *Visul unei nopți de vară* a fost **tipărită în 1600**. Ea împletește aventurile a **patru tineri** din Atena cu povestea unui grup de **actori amatori**, meșteșugari simpli, care pregătesc o reprezentație pentru **nunta lui Theseu**, ducele Atenei.
+
+    Piesa lor se numește, cu un titlu caraghios, *Prea trista comedie și prea tragica moarte a lui Pyram și-a Thisbei*: o „comedie tristă” și „tragică” în același timp, semn că meșteșugarii nu prea se pricep la teatru.
+
+    [[mini]]
+- id: scena
+  titlu: "Scena: împărțirea rolurilor"
+  toc: Scena
+  md: |
+    **Locul**: Atena, **casa meșterului Gutuie** (o aflăm din didascalia de la începutul scenei). Cei șase s-au adunat ca să primească rolurile.
+
+    | Meșteșugarul | Meseria | Rolul primit | Cum reacționează |
+    |---|---|---|---|
+    | **Gutuie** | meșter (dulgher) | tatăl Thisbei | împarte rolurile, conduce trupa |
+    | **Jurubiță** | țesător | **Pyram**, îndrăgostitul | vrea să joace și pe Thisbe, și Leul; îi plac rolurile de tiran |
+    | **Flaut** | cârpaci de foale | **Thisbe**, iubita | nu vrea rol de femeie: îi cresc tuleiele |
+    | **Subțirelu** | croitor | mama lui Thisbe | acceptă |
+    | **Botișor** | căldărar | tatăl lui Pyram | acceptă |
+    | **Blându** | tâmplar | **Leul** | cere rolul scris, are memorie slabă |
+
+    **Gutuie** își asumă rolul de **regizor**: strigă actorii după listă, împarte rolurile, îl convinge pe Jurubiță să rămână Pyram (lăudându-i chipul frumos) și le cere tuturor să-și învețe rolurile până a doua zi seara.
+
+    [[lab roluri]]
+
+    [[mini]]
+- id: comicul
+  titlu: "Personaje comice"
+  toc: Comicul
+  md: |
+    **Jurubiță** e personajul cel mai amuzant: are **o încredere uriașă** în talentul lui. Promite că publicul va plânge la Pyram, că va juca grozav un tiran, că va vorbi subțire ca Thisbe și că va rage ca leul încât ducele va striga „Bis!”. Apoi, ca să nu le sperie pe doamne, promite să rage „dulce, ca un porumbel”. Comicul vine din **exagerare** și din **contradicție**.
+
+    **Flaut** se teme de rolul feminin, iar Gutuie îl liniștește: va purta **mască** și își va subția vocea. **Blându** cere rolul scris, deși leul doar **răcnește**.
+
+    :::box Exemplu rezolvat (ca în manual)
+    **Cerință:** Cum a tradus traducătorul numele personajelor?
+
+    **Răspuns:** În engleză, numele spun ceva despre personaj: *Quince* = gutuie, *Flute* = flaut, *Snout* = bot, *Starveling* = slăbănog, *Bottom* = (aici) ghemul pe care se înfășoară firul țesătorului, *Snug* = strâns, potrivit. Traducătorul a ales cuvinte românești cu același efect: **Gutuie**, **Flaut**, **Botișor**, **Subțirelu**, **Jurubiță** (jurubița e un scul de fire), **Blându**. Numele sugerează și **trăsături fizice**: Subțirelu e slab, Botișor are un nas (bot) mare.
+    :::
+
+    :::ro Shakespeare la Craiova
+    Din **1994**, la **Craiova** are loc **Festivalul Internațional Shakespeare**, fondat de **Emil Boroghină**. Aici au venit trupe și regizori celebri din toată lumea, iar festivalul a devenit unul dintre cele mai importante festivaluri Shakespeare din Europa.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**William Shakespeare** (1564–1616): *Visul unei nopți de vară*, comedie în 5 acte, tipărită în 1600."
+- "În actul I, scena II, **șase meșteșugari** din Atena primesc rolurile piesei *Pyram și Thisbe*, pentru nunta ducelui Theseu."
+- "**Gutuie** e „regizorul”; **Jurubiță** (țesătorul) primește rolul lui Pyram și ar vrea să le joace pe toate."
+- "**Flaut** o joacă pe Thisbe: până în 1660, rolurile de femei erau jucate de bărbați."
+- "Comicul vine din **exagerare** și din **naivitatea** actorilor amatori; e teatru despre teatru."
+greseli:
+- ["Jurubiță e regizorul trupei.", "Regizorul e **Gutuie**; Jurubiță e actorul care vrea toate rolurile."]
+- ["Flaut refuză rolul pentru că nu știe să cânte.", "Nu vrea rol de femeie, pentru că i-au crescut tuleiele."]
+- ["Acțiunea scenei are loc la palatul ducelui.", "Are loc în **casa meșterului Gutuie**, la Atena."]
+glosar:
+- [comedie, "operă dramatică cu întâmplări și personaje care stârnesc râsul"]
+- [amator, "care face ceva din plăcere, nu ca meserie"]
+- [tuleie, "fire de mustață sau barbă abia crescute"]
+- [căldărar, "meșter care face sau repară vase de aramă"]
+- [travesti, "rol jucat de un actor îmbrăcat ca persoană de alt sex"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea V, Lecția 7 (fragment în traducerea lui Dan Grigorescu)."
+- "[A Midsummer Night's Dream, Wikipedia (engleză)](https://en.wikipedia.org/wiki/A_Midsummer_Night%27s_Dream): datare, prima ediție 1600, numele meșteșugarilor."
+- "[Folger Shakespeare Library: primele actrițe engleze](https://www.folger.edu/blogs/shakespeare-and-beyond/the-first-english-actresses): 8 decembrie 1660."
+- "[New Theatre Quarterly: Craiova International Shakespeare Festival la 30 de ani](https://www.cambridge.org/core/journals/new-theatre-quarterly/article/craiova-international-shakespeare-festival-celebrates-thirty-years/4BBA0902CDA97248128B2C7EC9434F94)."
+linkuri_subsol:
+- [interviul.html, "Lecția anterioară: Interviul"]
+- [textul-dialogat.html, "Lecția următoare: Textul dialogat. Tracul comunicativ"]
+intrebari:
+- {id: "ro5g-m1", at: autorul, sec: autorul, t: mcq, q: "Pentru ce eveniment pregătesc meșteșugarii o piesă?", o: ["nunta ducelui Theseu", "ziua orașului", "un concurs", "înmormântarea regelui"], a: 0, e: "Vor să joace la nunta ducelui și a ducesei."}
+- {id: "ro5g-m2", at: autorul, sec: autorul, t: tf, q: "„Visul unei nopți de vară” este o tragedie.", a: false, e: "E o comedie în cinci acte."}
+- {id: "ro5g-m3", at: scena, sec: scena, t: mcq, q: "Cine își asumă rolul regizorului?", o: ["Gutuie", "Jurubiță", "Flaut", "Blându"], a: 0, e: "Strigă actorii, împarte rolurile, dă indicații."}
+- {id: "ro5g-m4", at: scena, sec: scena, t: mcq, q: "Ce rol primește Blându tâmplarul?", o: ["Leul", "Pyram", "Thisbe", "tatăl lui Pyram"], a: 0, e: "Și cere rolul scris, deși doar răcnește."}
+- {id: "ro5g-m5", at: comicul, sec: comicul, t: mcq, q: "Din ce vine comicul lui Jurubiță?", o: ["exagerarea încrederii în propriul talent", "tristețea lui", "tăcerea lui", "răutatea lui"], a: 0, e: "Vrea toate rolurile și promite efecte uriașe."}
+- {id: "ro5g-1", at: final, sec: scena, t: match, q: "Potrivește meșteșugarul cu rolul primit.", pairs: [["Jurubiță", "Pyram"], ["Flaut", "Thisbe"], ["Subțirelu", "mama lui Thisbe"]], e: "Rolurile sunt împărțite de Gutuie."}
+- {id: "ro5g-2", at: final, sec: scena, t: tf, q: "Acțiunea scenei se petrece în casa meșterului Gutuie, la Atena.", a: true, e: "O spune didascalia de la începutul scenei."}
+- {id: "ro5g-3", at: final, sec: scena, t: mcq, q: "De ce nu vrea Flaut să joace rolul lui Thisbe?", o: ["e rol de femeie și îi cresc tuleiele", "rolul e prea scurt", "nu-i place Pyram", "vrea să fie regizor"], a: 0, e: "Gutuie îi spune că va purta mască."}
+- {id: "ro5g-4", at: final, sec: autorul, t: mcq, q: "În ce an a fost tipărită comedia „Visul unei nopți de vară”?", o: ["1600", "1500", "1660", "1700"], a: 0, e: "Prima ediție: 1600."}
+- {id: "ro5g-5", at: final, sec: comicul, t: tf, q: "Numele „Subțirelu” sugerează o trăsătură fizică: personajul e slab.", a: true, e: "În original: Starveling (slăbănog)."}
+- {id: "ro5g-6", at: final, sec: comicul, t: mcq, q: "Cum îl convinge Gutuie pe Jurubiță să rămână Pyram?", o: ["îi spune că Pyram e un bărbat frumos, ca el", "îl amenință", "îi dă bani", "îi promite și rolul Leului"], a: 0, e: "Îl laudă: Pyram are obraz frumos, e un cavaler încântător."}
+- {id: "ro5g-7", at: final, sec: comicul, t: mcq, q: "Până în ce an au jucat bărbați în rolurile feminine pe scena engleză?", o: ["1660", "1600", "1564", "1800"], a: 0, e: "Prima actriță profesionistă a apărut la Londra pe 8 decembrie 1660."}

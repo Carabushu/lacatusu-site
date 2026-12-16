@@ -1,0 +1,30 @@
+<style>#lab-r5l .txt2{font-size:17px;line-height:2.5;background:var(--bg);border-radius:8px;padding:10px 14px;margin:0 0 10px}#lab-r5l .tw{font:inherit;font-size:17px;min-height:38px;line-height:1.45;text-align:left;padding:4px 6px;margin:0 1px;border-radius:6px;border:2px dashed var(--acc);background:transparent;color:var(--ink);cursor:pointer}#lab-r5l .list .tw{display:block;width:100%;margin:6px 0;min-height:44px}#lab-r5l .tw.cur{background:#ffd166;color:#10131a;border-style:solid}#lab-r5l .tw.ok{border:2px solid var(--good);background:transparent}#lab-r5l .tw.sel{background:var(--acc);color:#fff}#lab-r5l .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}#lab-r5l .ord li{margin:6px 0}</style><div class="lab" id="lab-r5l">
+<h3>Laborator: ce fel de interjecție?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: clasifică interjecțiile</button></div>
+<p class="txt2"><button class="tw">Vai</button>, am uitat replica! <button class="tw">Of</button>, ce rușine!</p><p class="txt2"><button class="tw">Hei</button>, unde este ieșirea? <button class="tw">Pst</button>, vino încoace!</p><p class="txt2">Pe scenă, ceasul făcea <button class="tw">tic-tac</button>, iar pisica din decor: <button class="tw">miau</button>.</p><p class="txt2"><button class="tw">Hai</button> la repetiție! <button class="tw">Uite</button> decorul nou!</p><p class="txt2">Iepurele <button class="tw">țuști</button> în tufiș. Piatra <button class="tw">pleosc</button> în lac.</p><p class="txt2"><button class="tw">Măi</button> Radu, vino aici! <button class="tw">Brr</button>, ce frig e în culise!</p><p class="txt2">Cineva a strănutat în sală: <button class="tw">hapciu</button>! <button class="tw">Ia te uită</button>, au venit și părinții!</p><div class="ctrl"></div>
+<div class="out" aria-live="polite">Atinge o interjecție încadrată ca să afli ce fel este.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Unele onomatopee pot fi și predicative (țuști, pleosc): aici contează că țin locul verbului.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-r5l'), out = lab.querySelector('.out'), C = {"pz": "propriu-zisă", "on": "onomatopee", "ad": "de adresare", "pr": "predicativă (predicat verbal)"}, T = [["pz", "Propriu-zisă, simplă: exprimă spaimă."], ["pz", "Propriu-zisă: necaz."], ["ad", "De adresare: atrage atenția."], ["ad", "De adresare: cheamă pe cineva în șoaptă."], ["on", "Onomatopee compusă: imită sunetul ceasului."], ["on", "Onomatopee simplă."], ["pr", "Predicativă: ține locul verbului „mergi”; predicat verbal."], ["pr", "Predicativă: „privește”; predicat verbal."], ["pr", "Onomatopee folosită ca verb („a sărit”): interjecție predicativă, predicat verbal."], ["pr", "Onomatopee cu rol de verb („a căzut”): predicat verbal."], ["ad", "De adresare, urmată de vocativ: virgula vine după „Măi Radu”."], ["pz", "Propriu-zisă: senzație de frig."], ["on", "Onomatopee: imită strănutul."], ["pz", "Locuțiune interjecțională: exprimă mirarea."]], START = "Atinge o interjecție încadrată ca să afli ce fel este.";
+const tw = [...lab.querySelectorAll('.tw')], ctrl = lab.querySelector('.ctrl');
+let mode = 'ex', i = 0, score = 0, miss = false;
+ctrl.innerHTML = Object.keys(C).map(k => `<button data-c="${k}">${C[k]}</button>`).join('');
+const say = (k, pre) => { const t = T[k]; out.innerHTML = (pre || '') + `<b>${tw[k].textContent}</b> → <b>${C[t[0]]}</b>. ${t[1]}`; };
+const setCur = () => { tw.forEach((b, k) => b.classList.toggle('cur', mode === 'joc' && k === i));
+  if (mode === 'joc' && i < tw.length) { tw[i].scrollIntoView({block: 'nearest'}); out.innerHTML = `Marcat cu galben: <b>${tw[i].textContent}</b>. Ce este? Alege de pe butoane.`; } };
+tw.forEach((b, k) => b.addEventListener('click', () => { if (mode === 'ex') { tw.forEach(x => x.classList.remove('sel')); b.classList.add('sel'); say(k); } }));
+ctrl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+  if (mode === 'ex') { const ks = tw.map((x, k) => k).filter(k => T[k][0] === b.dataset.c); tw.forEach((x, k) => x.classList.toggle('sel', ks.includes(k)));
+    out.innerHTML = ks.length ? `<b>${C[b.dataset.c]}</b>: ${ks.map(k => tw[k].textContent).join(' · ')}` : `Nu există <b>${C[b.dataset.c]}</b> aici.`; return; }
+  if (i >= tw.length) return;
+  if (T[i][0] === b.dataset.c) { if (!miss) score++; miss = false; tw[i].classList.add('ok'); say(i, '<span style="color:var(--good)">✔ Corect.</span> '); i++;
+    if (i === tw.length) { tw.forEach(x => x.classList.remove('cur')); out.innerHTML += `<br><b>Gata: ${score} din ${tw.length} din prima încercare.</b>`; } else { const msg = out.innerHTML; setCur(); out.innerHTML = msg + `<br>Următorul: <b>${tw[i].textContent}</b>.`; } }
+  else { miss = true; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${tw[i].textContent}</b> nu este „${C[b.dataset.c]}”. Mai încearcă.`; } }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  i = 0; score = 0; miss = false; tw.forEach(x => x.classList.remove('ok', 'sel', 'cur'));
+  if (mode === 'joc') setCur(); else out.innerHTML = START; }));
+}
+</script>

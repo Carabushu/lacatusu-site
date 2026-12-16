@@ -1,0 +1,112 @@
+slug: semnificatii-ferestre
+titlu: "Semnificațiile textului „Vrem să vă dăruim câte o fereastră”"
+eticheta: "Limba română · Unitatea 5 · Lecția 5 din 13"
+intrebare: "Cum poate o carte să fie o fereastră? Și spre ce dă ea?"
+intro: "Treci de la „ce se întâmplă” la „ce înseamnă”. Interpretezi **titlul**, transformarea bibliotecii din **labirint** în **spațiu al deschiderilor**, **ferestrele** pe care le deschid cărțile, **didascaliile** de la final și **versurile** cântecului."
+durata: cam 25 de minute
+descriere: "Semnificațiile piesei Vrem să vă dăruim câte o fereastră de Matei Vișniec pentru clasa a VII-a: titlul, biblioteca-labirint, cartea ca fereastră spre sine, spre realitatea imediată, spre lumea îndepărtată, spre trecut și viitor, didascaliile opționale, versurile finale, pledoaria pentru lectură."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O carte deschisă care devine fereastră">
+  <rect x="110" y="60" width="180" height="170" rx="8" fill="none" stroke="#fff" stroke-width="12"/>
+  <path d="M200 60 V230 M110 145 H290" stroke="#fff" stroke-width="8"/>
+  <circle cx="250" cy="105" r="18" fill="#ffd166"/>
+  <path d="M60 300 Q130 260 200 300 Q270 260 340 300 V350 Q270 310 200 350 Q130 310 60 350Z" fill="#fff"/>
+  <path d="M200 300 V350" stroke="#1e6b3a" stroke-width="5"/></svg>
+ghiceste:
+  intrebare: "De ce spun copiii că biblioteca „nu avea ferestre”, iar la final că „avea totuși ferestre”?"
+  variante: "a) Bibliotecarul a deschis obloanele. · b) Ferestrele sunt cărțile: le vezi doar când începi să citești. · c) Copiii au greșit numărătoarea."
+  raspuns: |
+    **b)** „Ferestrele” sunt **simbolice**: o carte deschisă îți arată lumi noi, așa cum o fereastră îți arată ce e afară. Copiii nu le vedeau pentru că **nu citeau**, doar **priveau** cărțile.
+sectiuni:
+- id: titlul
+  titlu: "Titlul"
+  toc: Titlul
+  md: |
+    Titlul este un **enunț asertiv** (o afirmație) și repetă **ultima replică a Doiniței**: *Vrem să vă dăruim câte o fereastră…* El poate fi citit în mai multe feluri, toate susținute de text:
+
+    :::cards
+    **Doinița e cea mai importantă** ea e cea mai apropiată de literatură și are revelația care îi salvează.
+    **Cărțile sunt daruri** copiii le oferă cu drag celor pe care îi socotesc prieteni („inegalabili prieteni”).
+    **Bucuria se împarte** cine a descoperit lumi noi prin lectură vrea să le arate și altora.
+    :::
+
+    [[mini]]
+- id: labirintul
+  titlu: "De la labirint la deschidere"
+  toc: Labirintul
+  md: |
+    La început, biblioteca e un **labirint**: încăperi la fel, fără ferestre, fără ieșire. În scena 3, Radu spune că *nicio încăpere nu avea ferestre*. În scena 4, aceiași copii descoperă ferestre *pe care nu le văzuseră până atunci* și pornesc spre ieșire **citind**.
+
+    Ce s-a schimbat? **Nu biblioteca, ci copiii.** Au trecut de la a **privi** cărțile ca pe niște obiecte la a le **citi**. Replica Doiniței, *nimeni nu se pierde într-o bibliotecă*, are deci două înțelesuri: la propriu, într-o bibliotecă reală găsești mereu ieșirea; la figurat, cine citește **își găsește drumul**.
+
+    [[mini]]
+- id: ferestrele
+  titlu: "Spre ce dau ferestrele"
+  toc: Ferestrele
+  md: |
+    În scena 4, copiii enumeră ce văd prin ferestre. Cărțile deschise devin ferestre:
+
+    | Fereastră spre… | Ce văd copiii |
+    |---|---|
+    | **realitatea imediată** | strada, piața mare, parcul, școala, gara, casele lor, birourile părinților |
+    | **lumea îndepărtată** | munți, mări, nori |
+    | **trecut și viitor** | citind, cunoști trecutul și îți imaginezi viitorul |
+    | **sine** | iubiri, întrebări și răspunsuri, „noi înșine” |
+
+    [[lab ferestre]]
+
+    [[mini]]
+- id: finalul
+  titlu: "Didascaliile și versurile de la final"
+  toc: Finalul
+  md: |
+    Spre final, autorul scrie că **pot** să se aprindă beculețe, că actorii **pot** împărți cărți **sau** foi cu poezii și că un cântec **opțional** poate încheia spectacolul. Ce înseamnă aceste variante? Autorul **își imaginează spectacolul** în timp ce scrie, dar **lasă libertate regizorului**, ținând cont că nu orice teatru are aceleași mijloace.
+
+    Versurile cântecului sunt, în piesă, „ale Doiniței”. Încep cu o **inversiune în oglindă**: *Visele se nasc din cărți, / Cărțile se nasc din vise* (cărțile și visele se nasc unele din altele). Apoi **cuvântul** e lăudat prin **comparații**: e mai rapid, mai puternic, mai luminos decât orice; cartea e **vie** și e un **mijloc de călătorie**; fiecare carte nouă e o dimineață nouă, o fereastră spre viață.
+
+    :::box Exemplu rezolvat
+    **Cerință:** Explică replica Doiniței „Nimeni nu se pierde într-o bibliotecă”.
+
+    **Răspuns:** La propriu, Doinița vrea s-o liniștească pe Eliza. La figurat, replica arată **tema** piesei: lectura te ajută să te orientezi în lume și în tine însuți. Copiii ies din „labirint” chiar **citind**. Piesa este o **pledoarie pentru lectură**.
+    :::
+
+    :::ro Codex Aureus din Alba Iulia
+    Biblioteca **Batthyaneum** din Alba Iulia păstrează o parte din **Codex Aureus** (Evangheliarul de la Lorsch), un manuscris din secolul al IX-lea, scris cu litere de aur. Episcopul **Ignác Batthyány** l-a cumpărat în 1782, iar în **2023** manuscrisul a fost înscris în registrul UNESCO **Memoria Lumii**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Titlul (enunț asertiv) repetă **ultima replică a Doiniței**: cărțile sunt **daruri** pentru prieteni."
+- "Biblioteca e la început un **labirint**, apoi devine un **spațiu al deschiderilor**."
+- "Ferestrele sunt **cărțile deschise**: spre **sine**, spre **realitatea imediată**, spre **lumea îndepărtată**, spre **trecut și viitor**."
+- "„Nimeni nu se pierde într-o bibliotecă”: cine citește își găsește drumul."
+- "Didascaliile opționale arată că autorul **își imaginează spectacolul** și lasă libertate regizorului."
+- "Piesa este o **pledoarie pentru lectură**."
+greseli:
+- ["Biblioteca își schimbă forma la final.", "Se schimbă **privirea** copiilor: încep să citească."]
+- ["„Ferestrele” sunt ferestre de sticlă.", "Sunt **simbolice**: cărțile deschise."]
+- ["Didascaliile opționale arată că autorul nu știe ce vrea.", "Arată că își imaginează spectacolul și lasă loc deciziei regizorului."]
+glosar:
+- [enunț asertiv, "enunț care afirmă ceva"]
+- [simbol, "obiect sau imagine care are un înțeles mai adânc decât cel obișnuit"]
+- [pledoarie, "susținere caldă a unei idei"]
+- [catren, "strofă de patru versuri"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea V, Lecția 5 (Interpretare)."
+- "[Romania Insider: Codex Aureus inclus în registrul UNESCO](https://www.romania-insider.com/life/romania-oldest-manuscript-included-unesco-heritage-list-2023)."
+- "[Codex Aureus of Lorsch, Wikipedia (engleză)](https://en.wikipedia.org/wiki/Lorsch_Gospels)."
+linkuri_subsol:
+- [rolul-dialogului.html, "Lecția anterioară: Rolul dialogului"]
+- [interviul.html, "Lecția următoare: Interviul"]
+intrebari:
+- {id: "ro5e-m1", at: titlul, sec: titlul, t: mcq, q: "Titlul piesei repetă replica cui?", o: ["a Doiniței", "a lui Radu", "a Elizei", "a autorului, din didascalii"], a: 0, e: "E ultima replică a Doiniței."}
+- {id: "ro5e-m2", at: labirintul, sec: labirintul, t: mcq, q: "Ce se schimbă, de fapt, între scena 3 și scena 4?", o: ["copiii încep să citească", "biblioteca primește ferestre noi", "vine bibliotecarul", "se oprește ploaia"], a: 0, e: "Se schimbă felul în care copiii privesc cărțile."}
+- {id: "ro5e-m3", at: ferestrele, sec: ferestrele, t: mcq, q: "„Spre gara centrală, spre propriile noastre locuințe” arată o fereastră spre:", o: ["realitatea imediată", "lumea îndepărtată", "sine", "viitor"], a: 0, e: "Locuri apropiate, din orașul copiilor."}
+- {id: "ro5e-m4", at: finalul, sec: finalul, t: tf, q: "Cântecul de la final este obligatoriu în orice spectacol.", a: false, e: "Autorul îl notează ca opțional."}
+- {id: "ro5e-1", at: final, sec: ferestrele, t: match, q: "Potrivește ce văd copiii cu tipul ferestrei.", pairs: [["munți, mări, nori", "lumea îndepărtată"], ["strada, școala, parcul", "realitatea imediată"], ["„noi înșine”", "sine"]], e: "Cartea deschide ferestre în toate direcțiile."}
+- {id: "ro5e-2", at: final, sec: labirintul, t: tf, q: "Replica „Nimeni nu se pierde într-o bibliotecă” are și un înțeles figurat.", a: true, e: "Cine citește își găsește drumul."}
+- {id: "ro5e-3", at: final, sec: finalul, t: mcq, q: "Care este tema piesei?", o: ["lectura, care deschide lumi", "prietenia dintre animale", "ploaia", "tehnologia"], a: 0, e: "Piesa e o pledoarie pentru lectură."}
+- {id: "ro5e-4", at: final, sec: titlul, t: mcq, q: "Titlul piesei este un enunț:", o: ["asertiv", "interogativ", "imperativ", "exclamativ"], a: 0, e: "Afirmă o intenție: vrem să vă dăruim."}
+- {id: "ro5e-5", at: final, sec: finalul, t: mcq, q: "Ce arată indicațiile cu „pot” și „opțional” de la final?", o: ["autorul își imaginează spectacolul și lasă libertate regizorului", "autorul n-a terminat piesa", "actorii pot schimba replicile", "spectacolul se poate opri oricând"], a: 0, e: "Autorul oferă sugestii, ținând cont de dificultatea punerii în scenă."}
+- {id: "ro5e-6", at: final, sec: finalul, t: tf, q: "În versurile finale, cartea este numită un mijloc de călătorie.", a: true, e: "Lectura te poartă oriunde."}
+- {id: "ro5e-7", at: final, sec: labirintul, t: mcq, q: "Cum este biblioteca la începutul întâmplării?", o: ["un labirint fără ferestre", "o sală luminoasă", "un loc plin de calculatoare", "o grădină"], a: 0, e: "Încăperile erau la fel și nu găseau ieșirea."}

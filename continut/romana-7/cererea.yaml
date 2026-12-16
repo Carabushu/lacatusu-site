@@ -1,0 +1,112 @@
+slug: cererea
+titlu: "Tipare textuale de structurare a ideilor. Cererea"
+eticheta: "Limba română · Unitatea 5 · Lecția 13 din 13"
+intrebare: "Vrei să te înscrii la clubul de teatru. Cum îi scrii directorului ca cererea ta să fie luată în serios?"
+intro: "Înveți cele **patru tipare textuale** (text **persuasiv**, **informativ**, **procedural**, **descriptiv**) și cum se scrie o **cerere**: adresarea, cele două paragrafe, data și semnătura, destinatarul."
+durata: cam 25 de minute
+descriere: "Tipare textuale și cererea pentru clasa a VII-a: textul persuasiv, informativ, procedural și descriptiv, mijloacele lor, structura cererii (formula de adresare, Subsemnatul, scopul, motivația, data, semnătura, destinatarul), model de cerere."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O foaie de cerere și un stilou">
+  <rect x="100" y="40" width="200" height="300" rx="10" fill="#fff"/>
+  <g stroke="#1e6b3a" stroke-width="7" stroke-linecap="round"><path d="M150 110 H250"/><path d="M130 160 H270"/><path d="M130 185 H270"/><path d="M130 210 H230"/><path d="M130 260 H180"/><path d="M220 260 H270"/><path d="M130 310 H220"/></g>
+  <path d="M300 220 L350 120 L366 128 L316 228 L296 240Z" fill="#ffd166"/></svg>
+ghiceste:
+  intrebare: "„Vino la clubul de teatru! E CEL MAI TARE club din școală! Nu vrei să fii și tu pe scenă?” Ce fel de text este?"
+  variante: "a) informativ · b) persuasiv · c) procedural"
+  raspuns: |
+    **b) Persuasiv**: vrea să te **convingă**. Are argumente emoționale, majuscule, semnul exclamării și o **întrebare retorică** (nu așteaptă răspuns).
+sectiuni:
+- id: tiparele
+  titlu: "Patru tipare textuale"
+  toc: Tiparele
+  md: |
+    După **scopul comunicării**, există patru tipuri de texte; în fiecare, ideile se așază după alt **tipar**:
+
+    | Textul | Scopul | Mijloace specifice |
+    |---|---|---|
+    | **persuasiv** | te **convinge** să faci ceva | argumente **emoționale, subiective**; repetarea cuvintelor-cheie; **majuscule**; semnul **exclamării**; **întrebări retorice** |
+    | **informativ** | îți dă **informații** despre ceva sau cineva, bazate pe fapte observabile și măsurabile | **prezentul indicativ**, **numerale**, **substantive proprii** |
+    | **procedural** | îți arată **cum să acționezi** | exprimare directă, concisă; *trebuie, nu trebuie*; **imperativ** sau prezent; uneori desene, diagrame |
+    | **descriptiv** | **descrie în detaliu** obiecte, persoane, interioare | multe **substantive** (ce descrii) și **adjective** (cum e) |
+
+    [[lab tipare]]
+
+    [[mini]]
+- id: cererea
+  titlu: "Cererea"
+  toc: Cererea
+  md: |
+    **Cererea** este un text prin care cineva adresează **oficial** o **solicitare** unei persoane dintr-o **instituție**. Are o formă fixă:
+
+    :::chain
+    - **Adresarea** (partea inițială): funcția persoanei căreia îi scrii, de exemplu *Domnule Director,* / *Doamnă Directoare,*. Se scrie **centrat**, la aproximativ **10 cm** de marginea de sus; spațiul de deasupra rămâne pentru **rezoluție** (răspunsul scris al conducerii).
+    - **Primul paragraf**: *Subsemnatul / Subsemnata, prenume + nume,* statutul tău (elev în clasa…, la Școala…) și **scopul**: *vă rog să-mi aprobați…*
+    - **Al doilea paragraf**: **motivația**: *Menționez că… îmi este necesar(ă) pentru…*
+    - **Data** (în stânga) și **semnătura** (în dreapta), pe același rând, după text.
+    - **Destinatarul**, jos, în stânga: *Domnului Director al Școlii…*
+    :::
+
+    Observă punctuația: după *Subsemnatul* și după numele tău se pune **virgulă**: *Subsemnata, Ana Popescu, elevă în clasa a VII-a…*
+
+    [[lab cerere]]
+
+    [[mini]]
+- id: model
+  titlu: "Model de cerere"
+  toc: Model
+  md: |
+    :::box Exemplu rezolvat: cerere către directorul unui teatru
+    <p style="text-align:center"><b>Domnule Director,</b></p>
+
+    Subsemnata, **Ana Popescu**, elevă în clasa a VII-a la Școala Gimnazială nr. 1 din localitate, în numele trupei de teatru a școlii, vă rog să ne aprobați **împrumutul a cinci costume** pentru spectacolul de sfârșit de an.
+
+    Menționez că spectacolul va avea loc pe 12 iunie, în sala festivă a școlii, iar costumele vor fi returnate a doua zi, în starea în care le-am primit.
+
+    **Data:** 10 mai &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Semnătura:** ……
+
+    *Domnului Director al Teatrului pentru Copii și Tineret din localitate*
+    :::
+
+    Numele, școala și datele din model sunt inventate. Într-o cerere reală pui datele tale.
+
+    :::ro Cererea în viața de zi cu zi
+    În România, multe lucruri se cer oficial printr-o cerere: înscrierea la școală sau la un club, eliberarea unei adeverințe, un certificat. Azi, multe instituții primesc cereri și **online** (pe e-mail sau prin platforma **ghiseul.ro** ori prin site-urile primăriilor), dar structura rămâne aceeași.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Patru tipare: **persuasiv** (convinge), **informativ** (informează), **procedural** (arată cum să faci), **descriptiv** (descrie)."
+- "Persuasiv: argumente emoționale, majuscule, exclamații, întrebări retorice. Informativ: prezent, numerale, nume proprii."
+- "Procedural: *trebuie*, imperativ, pași. Descriptiv: substantive și adjective."
+- "**Cererea** = solicitare **oficială** către o persoană dintr-o instituție."
+- "Părți: **adresarea** (centrat, ~10 cm de sus), **Subsemnatul + scopul**, **motivația**, **data** și **semnătura**, **destinatarul** (jos, stânga)."
+greseli:
+- ["Cererea începe cu „Bună ziua, doamna directoare!”", "Începe cu formula oficială: „Doamnă Directoare,” / „Domnule Director,”"]
+- ["„Subsemnatul Ion Pop elev în clasa…” fără virgule", "Corect: „Subsemnatul, Ion Pop, elev în clasa…”"]
+- ["Destinatarul se scrie sus, lângă adresare.", "Se scrie **jos, în stânga** foii."]
+- ["Textul informativ e plin de exclamații.", "Exclamațiile și întrebările retorice sunt mijloace ale textului **persuasiv**."]
+glosar:
+- [persuasiv, "care convinge"]
+- [procedural, "care arată pașii unei acțiuni"]
+- [întrebare retorică, "întrebare care nu așteaptă răspuns"]
+- [rezoluție, "răspunsul scris al conducerii pe o cerere"]
+- [petiționar, "cel care face o cerere"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea V, Lecția 13 (Repere)."
+- "[ghiseul.ro](https://www.ghiseul.ro/): platforma națională pentru plăți și servicii online ale instituțiilor."
+linkuri_subsol:
+- [interjectia.html, "Lecția anterioară: Interjecția"]
+- [lumea-de-pe-scena.html, "Lecția următoare: Recapitulare, Lumea de pe scenă"]
+intrebari:
+- {id: "ro5m-m1", at: tiparele, sec: tiparele, t: mcq, q: "Ce text folosește verbe precum „trebuie” și modul imperativ?", o: ["procedural", "descriptiv", "persuasiv", "informativ"], a: 0, e: "Arată cum să acționezi."}
+- {id: "ro5m-m2", at: tiparele, sec: tiparele, t: tf, q: "Textul informativ se bazează pe fapte observabile și măsurabile.", a: true, e: "Folosește prezentul, numerale, nume proprii."}
+- {id: "ro5m-m3", at: cererea, sec: cererea, t: mcq, q: "Unde se scrie destinatarul cererii?", o: ["jos, în stânga", "sus, centrat", "jos, în dreapta", "în primul paragraf"], a: 0, e: "„Domnului Director al Școlii…” jos, în stânga."}
+- {id: "ro5m-m4", at: cererea, sec: cererea, t: mcq, q: "Ce cuprinde al doilea paragraf al cererii?", o: ["motivația solicitării", "numele solicitantului", "data", "adresarea"], a: 0, e: "„Menționez că… îmi este necesar(ă) pentru…”"}
+- {id: "ro5m-m5", at: model, sec: model, t: tf, q: "Data și semnătura se scriu pe același rând, data în stânga și semnătura în dreapta.", a: true, e: "Așa cere forma cererii."}
+- {id: "ro5m-1", at: final, sec: tiparele, t: match, q: "Potrivește textul cu tiparul.", pairs: [["„Teatrul a fost înființat la 1 ianuarie 2007.”", "informativ"], ["„Prezentați-vă cu 30 de minute înainte!”", "procedural"], ["„Explozia de roșu și foaierele art déco…”", "descriptiv"]], e: "Fapte = informativ; instrucțiuni = procedural; detalii = descriptiv."}
+- {id: "ro5m-2", at: final, sec: cererea, t: tf, q: "Adresarea se scrie la aproximativ 10 cm de marginea de sus a paginii.", a: true, e: "Spațiul de deasupra e rezervat rezoluției."}
+- {id: "ro5m-3", at: final, sec: cererea, t: mcq, q: "Cu ce formulă începe primul paragraf al cererii?", o: ["Subsemnatul / Subsemnata, …", "Dragă domnule director,", "Bună ziua,", "Vă scriu pentru că…"], a: 0, e: "Urmează numele, statutul și scopul."}
+- {id: "ro5m-4", at: final, sec: tiparele, t: mcq, q: "Ce este o întrebare retorică?", o: ["o întrebare care nu așteaptă răspuns", "o întrebare închisă", "o întrebare de clarificare", "o întrebare la test"], a: 0, e: "E un mijloc persuasiv."}
+- {id: "ro5m-5", at: final, sec: cererea, t: mcq, q: "Care este scrierea corectă?", o: ["Subsemnata, Ana Pop, elevă în clasa a VII-a,", "Subsemnata Ana Pop elevă în clasa a VII-a", "Subsemnata, Ana Pop elevă, în clasa a VII-a", "Subsemnata: Ana Pop, elevă"], a: 0, e: "Numele se izolează prin virgule."}
+- {id: "ro5m-6", at: final, sec: tiparele, t: tf, q: "Textul descriptiv folosește mai ales verbe la imperativ.", a: false, e: "Folosește mai ales substantive și adjective."}
+- {id: "ro5m-7", at: final, sec: cererea, t: mcq, q: "Cererea este adresată:", o: ["oficial, unei persoane dintr-o instituție", "unui prieten", "publicului larg", "unui personaj"], a: 0, e: "E un text oficial."}

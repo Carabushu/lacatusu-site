@@ -103,6 +103,7 @@ surse:
 linkuri_subsol:
 - [secvente-textuale.html, "Lecția anterioară: Secvențe textuale"]
 - [teste-u4.html, "Teste recapitulative cu notă"]
+- [textul-dramatic.html, "Unitatea următoare: Lumea de pe scenă (Textul dramatic)"]
 intrebari:
 - {id: "ro4z-m1", at: lectura, sec: lectura, t: mcq, q: "Cu ce moment al subiectului începe „Două loturi”?", o: ["intriga", "expozițiunea", "punctul culminant", "deznodământul"], a: 0, e: "Începe cu căutarea biletelor; expozițiunea vine după."}
 - {id: "ro4z-m2", at: lectura, sec: lectura, t: tf, q: "În fragmentul din „Cireșarii”, jocul de la roata norocului pare aranjat, astfel încât premiile să fie mărunte.", a: true, e: "„Niciun număr nu pierdea”, dar se câștigau doar bucăți de ghips sau ceșcuțe ieftine."}

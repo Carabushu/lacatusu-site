@@ -1,0 +1,107 @@
+slug: structura-dramatic
+titlu: "Structura textului dramatic. Rolul indicațiilor scenice. Autorul"
+eticheta: "Limba română · Unitatea 5 · Lecția 2 din 13"
+intrebare: "Ce cuvinte dintr-o piesă nu le aude niciodată publicul, deși sunt scrise chiar de autor?"
+intro: "Indicațiile scenice! Înveți cum e împărțit un text dramatic (**acte** și **scene**), ce sunt **replicile** și cum se împart **indicațiile autorului** (didascaliile) în **externe** și **interne**."
+durata: cam 25 de minute
+descriere: "Structura textului dramatic pentru clasa a VII-a: act, scenă, tablou, replică, textul dialogat și indicațiile autorului (didascalii), indicații externe și interne, cu exemple din piesa lui Matei Vișniec."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O scenă cu cortină">
+  <rect x="40" y="50" width="320" height="24" rx="6" fill="#fff"/>
+  <path d="M50 74 Q90 200 60 330 H150 Q120 200 170 74Z" fill="#fff" opacity=".85"/>
+  <path d="M350 74 Q310 200 340 330 H250 Q280 200 230 74Z" fill="#fff" opacity=".85"/>
+  <rect x="40" y="330" width="320" height="22" rx="4" fill="#fff" opacity=".6"/>
+  <circle cx="200" cy="250" r="22" fill="#ffd166"/><path d="M200 272 V320 M178 295 H222" stroke="#ffd166" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Într-o piesă citești: „RADU (către spectatori) – Iată ce vă propun…”. Ce va rosti actorul pe scenă?"
+  variante: "a) Tot rândul. · b) Doar „Iată ce vă propun…”. · c) „Radu, către spectatori”."
+  raspuns: |
+    **b)** Numele personajului (**RADU**) și ce e în paranteză (**către spectatori**) sunt **indicații ale autorului**: actorul nu le rostește, ci le **respectă** (se întoarce spre public). Doar **replica** se aude.
+sectiuni:
+- id: actul
+  titlu: "Actul și scena"
+  toc: Act și scenă
+  md: |
+    **Textul dramatic** este scris ca să fie **jucat pe scenă**. Pentru că devine spectacol, acțiunea trebuie să încapă într-un timp și un spațiu limitate (un spectacol durează de obicei între o oră și trei ore). De aceea, textul e împărțit în **acte** și **scene** (sau **tablouri**).
+
+    | Actul | Scena (tabloul) |
+    |---|---|
+    | diviziune mare a piesei | subdiviziune a unui act |
+    | între acte e o **pauză**: se lasă cortina, spectatorii pot ieși | se delimitează de obicei prin **intrarea sau ieșirea unui personaj**, ori prin **schimbarea locului și a timpului** |
+    | poate avea mai multe scene | uneori, scena urmărește o idee a acțiunii, chiar dacă personajele rămân aceleași |
+
+    Piesa lui Matei Vișniec are **un act** și **patru scene**. Personajele sunt tot timpul aceleași trei, deci scenele **nu** se schimbă după intrarea personajelor, ci după **schimbarea locului și a momentului acțiunii** (vis, rătăcire, coborârea în sală, ferestrele).
+
+    [[mini]]
+- id: componente
+  titlu: "Textul dialogat și indicațiile autorului"
+  toc: Componente
+  md: |
+    Textul dramatic are **două componente**:
+
+    :::cards
+    **Textul dialogat** e format din **replicile** personajelor. **Replica** = fiecare intervenție a unui personaj. E **partea literară** a textului; se aude pe scenă.
+    **Indicațiile autorului** numite și **indicații scenice** sau **didascalii**; **nu sunt rostite** de actori. Apar înaintea textului dialogat sau în interiorul lui, de regulă **între paranteze** și scrise **cu italice**. E **partea nonliterară** a textului.
+    :::
+
+    **Autorul** textului dramatic (**dramaturgul**) imaginează acțiunea, construiește schimbul de replici și dă indicații despre cum trebuie jucate. Cuvântul *didascalie* vine din greacă: așa se numeau caietele cu indicații date actorilor înainte de reprezentație.
+
+    [[mini]]
+- id: didascalii
+  titlu: "Indicații externe și interne"
+  toc: Didascalii
+  md: |
+    :::cards
+    **Externe** **titlul**, **lista personajelor**, datele despre **spațiul și timpul** acțiunii, inclusiv **decorul**. Exemplu: „Decor: câteva cărți agățate de plafon…”
+    **Interne** anunță **actele și scenele** („SCENA 2”); arată **intrările și ieșirile** personajelor, **deplasarea** pe scenă, **intonația și mimica**, **gesturile și acțiunile**, **tăcerile**, cui îi e adresată replica. Și **numele personajului** scris cu majuscule în fața replicii e o indicație internă.
+    :::
+
+    [[lab didascalii]]
+
+    :::box Exemplu rezolvat
+    „ELIZA (*către Radu*) – Radu…” → *ELIZA* = indicație internă (numele personajului); *către Radu* = indicație internă (arată **destinatarul replicii**); *Radu…* = **replică**.
+
+    „*Cei trei se grupează pentru un selfie pe care îl face Eliza.*” → indicație internă: arată **acțiunile** personajelor.
+    :::
+
+    :::ro Primul Teatru Național
+    Clădirea **Teatrului cel Mare din București** (azi Teatrul Național „I.L. Caragiale”) s-a inaugurat la **31 decembrie 1852**, iar unul dintre primii directori a fost actorul **Costache Caragiale**, unchiul lui I.L. Caragiale. Clădirea veche a fost distrusă de bombardamentele din **august 1944**; teatrul de azi a fost inaugurat în **1973**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Textul dramatic e scris ca să fie **jucat pe scenă**; se împarte în **acte** și **scene/tablouri**."
+- "**Actul**: diviziune mare, separată de pauză (cortina). **Scena**: subdiviziune, marcată de intrări/ieșiri sau de schimbarea locului și timpului."
+- "Două componente: **textul dialogat** (replicile, partea literară) și **indicațiile autorului** (didascalii, partea nonliterară, nerostite)."
+- "**Replica** = fiecare intervenție a unui personaj."
+- "**Indicații externe**: titlu, lista personajelor, spațiu, timp, decor. **Interne**: acte/scene, intrări/ieșiri, gesturi, ton, mimică, tăceri, numele personajului."
+greseli:
+- ["Actorul rostește și ce scrie în paranteze.", "Indicațiile din paranteze nu se rostesc: se joacă (gest, ton, mișcare)."]
+- ["Lista personajelor e indicație internă.", "Lista personajelor, titlul și decorul sunt indicații **externe**."]
+- ["Numele personajului din fața replicii face parte din replică.", "E o **indicație internă** a autorului."]
+- ["O scenă nouă începe doar când intră un personaj.", "Poate începe și când se schimbă locul sau timpul acțiunii."]
+glosar:
+- [act, "diviziune mare a unei piese, separată de altele printr-o pauză"]
+- [scenă (tablou), "subdiviziune a unui act"]
+- [replică, "intervenția unui personaj în dialog"]
+- [didascalii, "indicațiile scenice ale autorului, care nu se rostesc"]
+- [decor, "amenajarea scenei: obiecte, fundal, mobilier"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea V, Lecția 2 (Repere și aplicații)."
+- "[National Theatre Bucharest, Wikipedia (engleză)](https://en.wikipedia.org/wiki/National_Theatre_Bucharest): inaugurarea din 1852, Costache Caragiale, 1944, 1973."
+linkuri_subsol:
+- [textul-dramatic.html, "Lecția anterioară: Textul dramatic (Matei Vișniec)"]
+- [arta-spectacolului.html, "Lecția următoare: Arta spectacolului. Personajul dramatic"]
+intrebari:
+- {id: "ro5b-m1", at: actul, sec: actul, t: mcq, q: "Ce se întâmplă de obicei între două acte?", o: ["o pauză: se lasă cortina", "intră un personaj nou", "se schimbă autorul", "nimic"], a: 0, e: "Actele sunt separate prin pauză; spectatorii pot ieși din sală."}
+- {id: "ro5b-m2", at: actul, sec: actul, t: tf, q: "În piesa lui Vișniec, scenele se schimbă pentru că intră sau ies personaje.", a: false, e: "Cei trei sunt mereu pe scenă; scenele se schimbă după locul și momentul acțiunii."}
+- {id: "ro5b-m3", at: componente, sec: componente, t: mcq, q: "Fiecare intervenție a unui personaj se numește:", o: ["replică", "didascalie", "act", "tablou"], a: 0, e: "Replicile formează textul dialogat."}
+- {id: "ro5b-m4", at: componente, sec: componente, t: tf, q: "Indicațiile autorului sunt partea nonliterară a textului dramatic.", a: true, e: "Textul dialogat e partea literară; didascaliile sunt nonliterare."}
+- {id: "ro5b-m5", at: didascalii, sec: didascalii, t: mcq, q: "Care este o indicație externă?", o: ["lista personajelor", "„(către spectatori)”", "„SCENA 3”", "„(strigând)”"], a: 0, e: "Externe: titlul, lista personajelor, spațiul, timpul, decorul."}
+- {id: "ro5b-1", at: final, sec: didascalii, t: match, q: "Potrivește indicația cu ce arată.", pairs: [["(către cele două fete)", "destinatarul replicii"], ["(strigând)", "tonul vocii"], ["Cei trei coboară în sală", "deplasarea personajelor"]], e: "Toate sunt indicații interne."}
+- {id: "ro5b-2", at: final, sec: componente, t: tf, q: "Didascaliile apar doar înaintea textului dialogat.", a: false, e: "Apar și în interiorul lui, de regulă între paranteze."}
+- {id: "ro5b-3", at: final, sec: didascalii, t: mcq, q: "Numele personajului scris cu majuscule în fața replicii este:", o: ["indicație internă", "indicație externă", "parte a replicii", "titlu"], a: 0, e: "Manualul îl trece la indicațiile interne."}
+- {id: "ro5b-4", at: final, sec: actul, t: mcq, q: "Din câte acte și scene e alcătuită piesa lui Vișniec?", o: ["1 act, 4 scene", "2 acte, 4 scene", "4 acte, 1 scenă", "1 act, 2 scene"], a: 0, e: "Piesă într-un act, cu scenele 1–4."}
+- {id: "ro5b-5", at: final, sec: componente, t: mcq, q: "De unde vine cuvântul „didascalie”?", o: ["din greacă: caietele cu indicații pentru actori", "din latină: cortina", "din franceză: decorul", "din engleză: scenariul"], a: 0, e: "Așa se numeau caietele date actorilor înaintea reprezentației."}
+- {id: "ro5b-6", at: final, sec: didascalii, t: tf, q: "„Decor: câteva cadre de ferestre care plutesc în aer” este o indicație externă.", a: true, e: "Informațiile despre decor sunt indicații externe."}
+- {id: "ro5b-7", at: final, sec: componente, t: mcq, q: "Cum sunt marcate de obicei indicațiile autorului în interiorul textului?", o: ["între paranteze, cu italice", "între ghilimele", "cu majuscule", "cu linie de dialog"], a: 0, e: "Parantezele rotunde și italicele le deosebesc de replici."}
