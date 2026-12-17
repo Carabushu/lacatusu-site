@@ -209,6 +209,140 @@ draw();
 }
 </script>
 
+<div class="lab" id="lab-atom3d">
+<h3>Laborator 3D: rotește atomul</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="prov" aria-pressed="false">Provocare: ce element e?</button></div>
+<div class="grid">
+<div class="scena3d" role="img" aria-label="Model 3D al atomului: nucleul cu protoni și neutroni în centru, electronii pe straturi în jurul lui"></div>
+<div>
+<div class="ctl ctl-ex"><span>Element (Z)</span><button data-d="-1" aria-label="elementul anterior">−</button><b data-v="z">6</b><button data-d="1" aria-label="elementul următor">+</button></div>
+<div class="alege" hidden></div>
+<div class="out" aria-live="polite"></div>
+<p style="margin:10px 0 0"><button data-pauza aria-pressed="false">Oprește mișcarea</button></p>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Trage cu degetul sau cu mouse-ul peste atom ca să-l rotești. Roșu = protoni, gri = neutroni, galben = electroni. Model simplificat, nu la scară: nucleul ar trebui să fie de circa 100 000 de ori mai mic decât atomul, deci nu s-ar vedea deloc. Electronii sunt desenați ca bile pe straturi (sferele transparente K, L, M, N), așa cum cere manualul; vei învăța despre straturi în lecția „Învelișul electronic”. Pentru numărul de neutroni am ales izotopul cel mai răspândit în natură al fiecărui element.</p>
+</div>
+<script type="module">
+import { scena3d, eticheta } from '../lab3d.js';
+const lab = document.getElementById('lab-atom3d'), out = lab.querySelector('.out'), alege = lab.querySelector('.alege');
+// [simbol, nume, A al izotopului celui mai răspândit]
+const EL = [null, ['H', 'hidrogen', 1], ['He', 'heliu', 4], ['Li', 'litiu', 7], ['Be', 'beriliu', 9], ['B', 'bor', 11], ['C', 'carbon', 12], ['N', 'azot', 14], ['O', 'oxigen', 16], ['F', 'fluor', 19], ['Ne', 'neon', 20], ['Na', 'sodiu', 23], ['Mg', 'magneziu', 24], ['Al', 'aluminiu', 27], ['Si', 'siliciu', 28], ['P', 'fosfor', 31], ['S', 'sulf', 32], ['Cl', 'clor', 35], ['Ar', 'argon', 40], ['K', 'potasiu', 39], ['Ca', 'calciu', 40]];
+const CAP = [2, 8, 8, 2], STRAT = ['K', 'L', 'M', 'N'], RAZA = [2.1, 3.1, 4.1, 5.1];
+const conf = z => { const s = []; let l = z; for (const c of CAP) { if (l <= 0) break; s.push(Math.min(c, l)); l -= c; } return s; };
+const sup = n => String(n).split('').map(c => '⁰¹²³⁴⁵⁶⁷⁸⁹'[c]).join('');
+const sub = n => String(n).split('').map(c => '₀₁₂₃₄₅₆₇₈₉'[c]).join('');
+// puncte așezate uniform pe o sferă (spirala de aur)
+const fib = (i, n) => { const y = n === 1 ? 0 : 1 - 2 * (i + 0.5) / n, r = Math.sqrt(1 - y * y), a = i * 2.39996; return [r * Math.cos(a), y, r * Math.sin(a)]; };
+
+let z = 6, mode = 'ex', goal = 0, round = 0, gresit = 0;
+let atom = null, straturi = [];
+const pz = lab.querySelector('[data-pauza]');
+let s = null;
+scena3d(lab.querySelector('.scena3d'), {
+  distanta: 14,
+  setup(sc) { construieste(sc, z); },
+  frame(sc, dt) { straturi.forEach((g, i) => { g.rotation.y += dt * (0.9 - i * 0.15); g.rotation.x += dt * 0.12 * (i % 2 ? -1 : 1); }); },
+}).then(x => {
+  s = x;
+  if (!s) { pz.hidden = true; return; }
+  if (!s.misca) { pz.textContent = 'Pornește mișcarea'; pz.setAttribute('aria-pressed', 'true'); }
+});
+
+function construieste(sc, Z) {
+  const { THREE, root } = sc;
+  if (atom) { root.remove(atom); atom.traverse(o => { if (o.geometry) o.geometry.dispose(); if (o.material) { if (o.material.map) o.material.map.dispose(); o.material.dispose(); } }); }
+  atom = new THREE.Group(); straturi = [];
+  const A = EL[Z][2], N = A - Z;
+  // nucleul: protoni și neutroni amestecați, strânși într-o bilă
+  const bila = new THREE.SphereGeometry(0.3, 24, 16);
+  const mP = new THREE.MeshStandardMaterial({ color: 0xc1121f, roughness: 0.45 });
+  const mN = new THREE.MeshStandardMaterial({ color: 0xdfe6ee, roughness: 0.55 });
+  const mix = []; let p = Z, n = N;
+  while (p || n) { if (p) { mix.push(mP); p--; } if (n) { mix.push(mN); n--; } }
+  const R = A === 1 ? 0 : 0.3 * Math.cbrt(A) * 1.2;
+  mix.forEach((m, i) => {
+    const b = new THREE.Mesh(bila, m), d = fib(i, A), r = R * Math.cbrt((i + 0.5) / A);
+    b.position.set(d[0] * r, d[1] * r, d[2] * r);
+    atom.add(b);
+  });
+  // straturile cu electroni
+  const mE = new THREE.MeshStandardMaterial({ color: 0xffd166, emissive: 0x7a5a00, emissiveIntensity: 0.5, roughness: 0.3 });
+  const bE = new THREE.SphereGeometry(0.2, 20, 14);
+  conf(Z).forEach((k, i) => {
+    const r = RAZA[i];
+    const coaja = new THREE.Mesh(new THREE.SphereGeometry(r, 40, 24), new THREE.MeshBasicMaterial({ color: 0x4d7fb5, transparent: true, opacity: 0.07, depthWrite: false }));
+    const cerc = new THREE.Mesh(new THREE.TorusGeometry(r, 0.018, 8, 120), new THREE.MeshBasicMaterial({ color: 0x4d7fb5, transparent: true, opacity: 0.45 }));
+    cerc.rotation.x = Math.PI / 2;
+    atom.add(coaja, cerc);
+    const lit = eticheta(THREE, STRAT[i], { marime: 0.55 });
+    lit.position.set(r * 0.72 + 0.25, r * 0.72 + 0.25, 0);
+    atom.add(lit);
+    const g = new THREE.Group();
+    g.rotation.set(i * 0.7, i * 1.1, 0);
+    for (let j = 0; j < k; j++) { const e = new THREE.Mesh(bE, mE), d = fib(j, k); e.position.set(d[0] * r, d[1] * r, d[2] * r); g.add(e); }
+    atom.add(g); straturi.push(g);
+  });
+  root.add(atom);
+  sc.distanta = (RAZA[conf(Z).length - 1] + 1.2) / Math.sin(sc.camera.fov * Math.PI / 360);
+}
+
+function arata() {
+  if (s) construieste(s, z);
+  lab.querySelector('[data-v="z"]').textContent = z;
+  const [sim, nume, A] = EL[z], c = conf(z), ult = c[c.length - 1];
+  out.innerHTML = `<div class="big">${sup(A)}${sub(z)}${sim}</div><b>${nume}</b>, Z = ${z}, A = ${A}<br>` +
+    `<b>${z}</b> protoni (roșu) · <b>${A - z}</b> neutroni (gri) · <b>${z}</b> electroni (galben)<br>` +
+    `Neutroni = A − Z = ${A} − ${z} = ${A - z}<br>` +
+    `Straturi: ${c.map((k, i) => `${STRAT[i]}: ${k}e⁻`).join(', ')} · pe ultimul strat: <b>${ult}</b>`;
+}
+
+function provocare() {
+  let g; do { g = 3 + Math.floor(Math.random() * 18); } while (g === goal);
+  goal = g; z = g; round++; gresit = 0;
+  if (s) construieste(s, z);
+  const opt = new Set([goal]);
+  while (opt.size < 4) { const x = goal + Math.floor(Math.random() * 7) - 3; if (x >= 1 && x <= 20) opt.add(x); }
+  alege.innerHTML = [...opt].sort((a, b) => a - b).map(x => `<button data-z="${x}">${EL[x][0]} · ${EL[x][1]}</button>`).join('');
+  out.innerHTML = `<b>Runda ${round}.</b> Rotește atomul și numără. Ce element e?<br><span style="color:var(--mute)">Indiciu: numărul atomic Z = numărul de protoni = numărul de electroni. Electronii, pe straturi, se numără mai ușor.</span>`;
+}
+
+alege.addEventListener('click', e => {
+  const b = e.target.closest('button[data-z]'); if (!b || b.disabled) return;
+  const x = +b.dataset.z, [sim, nume, A] = EL[goal], c = conf(goal);
+  if (x === goal) {
+    alege.querySelectorAll('button').forEach(y => y.disabled = true);
+    b.classList.add('ok');
+    out.innerHTML = `<b style="color:var(--good)">Corect${gresit ? '' : ' din prima'}!</b> Este <b>${nume} (${sim})</b>, Z = ${goal}: ${goal} electroni (${c.map((k, i) => `${STRAT[i]}: ${k}`).join(', ')}), deci și ${goal} protoni. Are ${A - goal} neutroni, deci A = ${A}.<br><button data-next style="margin-top:8px">Următorul atom</button>`;
+    out.querySelector('[data-next]').onclick = provocare;
+  } else {
+    gresit++; b.disabled = true;
+    out.innerHTML = `<b style="color:var(--bad)">Nu e ${EL[x][1]}:</b> ${EL[x][1]} are Z = ${x}, adică ${x} electroni. Numără din nou electronii galbeni, strat cu strat: K are cel mult 2, L cel mult 8, M cel mult 8 (la primele 20 de elemente).`;
+  }
+});
+
+lab.querySelector('.ctl-ex').addEventListener('click', e => {
+  const b = e.target.closest('button[data-d]'); if (!b) return;
+  z = Math.max(1, Math.min(20, z + +b.dataset.d)); arata();
+});
+lab.querySelector('.tabs').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  mode = b.dataset.m;
+  lab.querySelectorAll('.tabs button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  lab.querySelector('.ctl-ex').hidden = mode !== 'ex';
+  alege.hidden = mode !== 'prov';
+  if (mode === 'prov') provocare(); else { z = 6; arata(); }
+});
+pz.addEventListener('click', () => {
+  if (!s) return;
+  s.misca = !s.misca;
+  pz.textContent = s.misca ? 'Oprește mișcarea' : 'Pornește mișcarea';
+  pz.setAttribute('aria-pressed', String(!s.misca));
+});
+arata();
+</script>
+
+
 <div class="mini" data-at="za"></div>
 
 

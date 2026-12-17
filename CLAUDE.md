@@ -31,7 +31,15 @@ python3 tools/build.py
 - `continut/<materie>-<clasa>/<slug>.<nume>.html`: laboratorul interactiv al lecției, inclus cu `[[lab nume]]`.
 - `continut/<materie>-<clasa>/teste-u<N>.yaml`: banca testelor recapitulative ale unității N (model: `continut/MODEL-teste.yaml`). Generatorul face `invata-altfel/<materie>-<clasa>/teste-u<N>.html`: 10 teste a câte 10 întrebări (I. 4 alegere, II. 3 A/F, III. completare, IV. asociere, V. aplicație), 9 p + 1 p din oficiu, notă rotunjită; linkurile din cuprins, lecții și Exersează apar singure. Motorul: `invata-altfel/teste.js` (generic, nu-l modifica pentru o unitate).
 - **Nu edita direct** fișierele generate (`invata-altfel/<materie>-<clasa>/*.html`, `invata-altfel/intrebari.js`, `teste-u*.html`): se suprascriu. Editează YAML-ul și rulează generatorul. Commit atât sursa, cât și fișierele generate (GitHub Pages servește HTML-ul).
-- Fișierele scrise de mână: `invata-altfel/index.html`, `exerseaza.html`, `quiz.js`, `teste.js`, `style.css`.
+- Fișierele scrise de mână: `invata-altfel/index.html`, `exerseaza.html`, `quiz.js`, `teste.js`, `style.css`, `lab3d.js`.
+
+## Modele 3D în laboratoare (three.js)
+
+- three.js r187 (MIT) stă în `invata-altfel/lib/three/` (build oficial micșorat, fără CDN; vezi `CITESTE.md` acolo). Nu-l modifica și nu-l încărca direct.
+- Helperul comun `invata-altfel/lab3d.js` (`scena3d`, `eticheta`): aduce three.js abia când laboratorul ajunge pe ecran (celelalte pagini nu-l încarcă deloc), rotire cu degetul/mouse-ul (pe telefon, tragerea sus/jos derulează pagina), rotire automată lentă (oprită la „mișcare redusă”), pauză când nu e pe ecran, mesaj dacă nu există WebGL. Instrucțiunile de folosire sunt în capul fișierului.
+- Un laborator 3D e un fișier `continut/<materie>-<clasa>/<slug>.<nume>.html` cu `<div class="scena3d" role="img" aria-label="...">` și `<script type="module">import { scena3d } from '../lab3d.js'; ...</script>`, inclus cu `[[lab nume]]` (merge și în secțiunile cu cheia `html`, pe rând separat). Interfața (butoane, texte, provocare) se pornește imediat, fără să aștepte modelul; tot ce ține de model verifică dacă scena există (`null` = fără WebGL), ca laboratorul să meargă și fără 3D.
+- Exemplu complet: `continut/chimie-7/atomul.atom3d.html` (atomul primelor 20 de elemente, cu mod Explorează și Provocare). Folosește 3D doar unde ajută la înțelegere (atomi, molecule, cristale, corpuri geometrice, organe), cel mult un model 3D pe pagină, cu forme simple (sfere, cilindri), fără fișiere de modele mari.
+- Verificare: în Chromium headless WebGL merge cu `--enable-unsafe-swiftshader --use-angle=swiftshader`; testează și cu `--disable-3d-apis` (trebuie să apară mesajul, iar restul laboratorului să meargă).
 
 ## Structură
 

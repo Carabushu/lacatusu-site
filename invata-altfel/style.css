@@ -152,3 +152,9 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0;font-size
 @media (max-width:520px){.res{flex-direction:column}}
 .tests-link{background:var(--soft);border-left:4px solid var(--acc);padding:12px 16px;border-radius:0 8px 8px 0}
 @media (max-width:520px){.tpaper .mt .mh{display:none}}
+.scena3d{position:relative;width:100%;aspect-ratio:1;border-radius:10px;background:radial-gradient(circle at 50% 45%,color-mix(in srgb,var(--acc) 10%,var(--bg)),var(--bg) 70%);touch-action:pan-y;cursor:grab;overflow:hidden;user-select:none;-webkit-user-select:none}
+.scena3d.trage{cursor:grabbing}
+.scena3d canvas{display:block;width:100%;height:100%}
+.scena3d>p{position:absolute;inset:0;margin:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:var(--mute);font-size:15px}
+.lab .alege{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.lab [hidden]{display:none!important}
