@@ -1,0 +1,181 @@
+<div class="lab" id="lab-os3d">
+<h3>Laborator 3D: un os lung, tăiat pe lung</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="prov" aria-pressed="false">Provocare: găsește locul</button></div>
+<div class="grid">
+<div>
+<div class="scena3d" role="img" aria-label="Model 3D al unui os lung tăiat în două pe lungime: în tăietură se vede țesutul compact la exterior, țesutul spongios roșu în capete și canalul cu măduvă din mijloc"></div>
+<p style="margin:8px 0 0;font-size:14px;display:flex;flex-wrap:wrap;gap:4px 12px"><span><span style="display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;background:#efe3c6;border:1px solid #b9a27a"></span> țesut compact</span><span><span style="display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;background:#d9776f"></span> țesut spongios cu măduvă roșie</span><span class="leg-canal"></span></p>
+</div>
+<div>
+<label style="display:block;margin-bottom:10px;font-size:15px">Deschide osul: <input type="range" min="0" max="100" value="100" data-deschide style="width:100%;accent-color:var(--acc)"></label>
+<div class="tabs" data-k="varsta"><button data-v="adult" aria-pressed="true">Os de adult</button><button data-v="copil" aria-pressed="false">Os de copil</button></div>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Trage peste model ca să-l rotești; atinge tăietura ca să afli ce e acolo. Model simplificat al unui os lung (ca femurul), fără cartilajele de la capete; desenul cu bucata de os de mai sus arată aceleași țesuturi de aproape. Punctele roșii din țesutul compact sunt canalele cu vase de sânge și nervi. În realitate, porii țesutului spongios sunt mult mai mici.</p>
+</div>
+<script type="module">
+import { scena3d, eticheta, areWebGL } from '../lab3d.js';
+const lab = document.getElementById('lab-os3d'), out = lab.querySelector('.out'), sl = lab.querySelector('[data-deschide]');
+const tabVarsta = lab.querySelector('[data-k="varsta"]'), legCanal = lab.querySelector('.leg-canal');
+const W = 1.3, H = 5;                  // tăietura ocupă x ∈ [-W, W], y ∈ [-H, H]
+const ss = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
+// raza osului la înălțimea y: mijloc subțire, capete îngroșate și rotunjite (capătul de jos puțin mai lat)
+function R(y) {
+  const a = Math.abs(y), cap = y > 0 ? 1.05 : 1.2;
+  if (a >= H) return 0;
+  const corp = 0.55 + (cap - 0.55) * ss(2.5, 3.9, a);
+  return a < 4 ? corp : cap * Math.sqrt(Math.max(0, 1 - ((a - 4) / 1) ** 2));
+}
+const C = y => 0.24 - 0.19 * ss(2.4, 3.6, Math.abs(y));   // grosimea țesutului compact
+function zona(x, y) {
+  const r = R(y), ax = Math.abs(x);
+  if (ax > r) return null;
+  if (ax > r - C(y)) return 'compact';
+  return Math.abs(y) < 2.9 ? 'canal' : 'spongios';
+}
+let varsta = 'adult', mode = 'ex', k = 1, s = null, fete = [], jum = [], tex = null, tinta = null, runda = 0, bune = 0;
+const CULORI = { adult: '#f2cf5b', copil: '#c9473f' };
+
+function deseneaza(cv) {
+  const ctx = cv.getContext('2d'), w = cv.width, h = cv.height;
+  ctx.fillStyle = '#efe3c6'; ctx.fillRect(0, 0, w, h);
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const img = ctx.getImageData(0, 0, w, h), d = img.data;
+  const col = { compact: [239, 227, 198], spongios: [217, 119, 111], canal: varsta === 'adult' ? [242, 207, 91] : [201, 71, 63] };
+  for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) {
+    const x = (i / w) * 2 * W - W, y = H - (j / h) * 2 * H, z = zona(x, y), p = (j * w + i) * 4;
+    const c = z ? col[z] : [239, 227, 198];
+    d[p] = c[0]; d[p + 1] = c[1]; d[p + 2] = c[2]; d[p + 3] = 255;
+  }
+  ctx.putImageData(img, 0, 0);
+  // lamele țesutului spongios: bețișoare care se întretaie
+  ctx.strokeStyle = '#f3e7cc'; ctx.lineCap = 'round';
+  for (let n = 0; n < 2600; n++) {
+    const x = (rnd() * 2 - 1) * W, y = (rnd() * 2 - 1) * H;
+    if (zona(x, y) !== 'spongios') continue;
+    const a = rnd() * Math.PI, L = 4 + rnd() * 10, i = (x + W) / (2 * W) * w, j = (H - y) / (2 * H) * h;
+    ctx.lineWidth = 1.5 + rnd() * 1.5;
+    ctx.beginPath(); ctx.moveTo(i - Math.cos(a) * L, j - Math.sin(a) * L); ctx.lineTo(i + Math.cos(a) * L, j + Math.sin(a) * L); ctx.stroke();
+  }
+  // canalele cu vase de sânge din țesutul compact
+  ctx.fillStyle = '#b3262d';
+  for (let n = 0; n < 6000; n++) {
+    const x = (rnd() * 2 - 1) * W, y = (rnd() * 2 - 1) * H;
+    if (zona(x, y) !== 'compact' || Math.abs(y) > 3.2 || rnd() > 0.5) continue;
+    const r = R(y), c = C(y);
+    if (Math.abs(Math.abs(x) - (r - c / 2)) > c * 0.25) continue;
+    ctx.beginPath(); ctx.arc((x + W) / (2 * W) * w, (H - y) / (2 * H) * h, 1.6, 0, 7); ctx.fill();
+  }
+}
+function construieste(sc) {
+  const { THREE, root } = sc;
+  root.rotation.set(0.12, -0.3, 0);
+  const cv = document.createElement('canvas'); cv.width = 256; cv.height = 1024;
+  deseneaza(cv);
+  tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4;
+  const pts = []; for (let i = 0; i <= 120; i++) { const y = -H + (2 * H * i) / 120; pts.push(new THREE.Vector2(Math.max(R(y), 0.001), y)); }
+  // conturul tăieturii (x de la -R la R)
+  const sh = new THREE.Shape();
+  pts.forEach((p, i) => i ? sh.lineTo(p.x, p.y) : sh.moveTo(p.x, p.y));
+  for (let i = pts.length - 1; i >= 0; i--) sh.lineTo(-pts[i].x, pts[i].y);
+  const geoFata = new THREE.ShapeGeometry(sh, 24);
+  const pos = geoFata.attributes.position, uv = geoFata.attributes.uv;
+  for (let i = 0; i < pos.count; i++) uv.setXY(i, (pos.getX(i) + W) / (2 * W), (pos.getY(i) + H) / (2 * H));
+  const os = new THREE.MeshStandardMaterial({ color: 0xece0c2, roughness: 0.75 });
+  const matFata = new THREE.MeshStandardMaterial({ map: tex, roughness: 0.9 });
+  // jumătatea din spate (z ≤ 0) și cea din față (z ≥ 0), fiecare cu tăietura ei
+  [[Math.PI / 2, 0], [-Math.PI / 2, Math.PI]].forEach(([phi, rot]) => {
+    const g = new THREE.Group();
+    g.add(new THREE.Mesh(new THREE.LatheGeometry(pts, 40, phi, Math.PI), os));
+    const f = new THREE.Mesh(geoFata, matFata); f.rotation.y = rot; f.position.z = rot ? -0.002 : 0.002;
+    g.add(f); fete.push(f); jum.push(g); root.add(g);
+  });
+  const e1 = eticheta(THREE, 'capăt', { culoare: '#555c6b', marime: 0.5 }), e2 = eticheta(THREE, 'mijloc', { culoare: '#555c6b', marime: 0.5 }), e3 = eticheta(THREE, 'capăt', { culoare: '#555c6b', marime: 0.5 });
+  e1.position.set(0, 5.45, 0); e2.position.set(0, 0, 0); e3.position.set(0, -5.45, 0);
+  sc.etichete = [e1, e2, e3]; sc.etichete.forEach(e => root.add(e));
+  aseaza();
+}
+function aseaza() {
+  if (!jum.length) return;
+  const sep = 1.45 * k;
+  jum[0].position.x = -sep; jum[1].position.x = sep; jum[1].rotation.y = Math.PI * k;
+  // eticheta „mijloc” stă între jumătăți doar când osul e deschis
+  if (s && s.etichete) { s.etichete[1].visible = k > 0.6; s.etichete[1].position.y = 0; }
+}
+function textZona(z, y) {
+  if (z === 'compact') return `<b>Țesut osos compact.</b> Lamele osoase stau în cercuri în jurul unor canale cu <b>vase de sânge și nervi</b> (punctele roșii). E dens și tare. ${Math.abs(y) < 2.6 ? 'Aici, la <b>mijlocul</b> osului lung, stratul compact e gros.' : 'În <b>capete</b> e doar o coajă subțire, la exterior.'}`;
+  if (z === 'spongios') return '<b>Țesut osos spongios</b>, în <b>capetele</b> osului lung. Lamele se întretaie ca un burete, iar cămăruțele sunt pline cu <b>măduvă roșie</b>, care <b>produce celulele sângelui</b>. Buretele face osul ușor, dar rezistent.';
+  if (varsta === 'adult') return 'Canalul din <b>mijlocul</b> osului lung, cu <b>măduvă galbenă</b>: la adult conține mai ales celule cu grăsime, o <b>rezervă hrănitoare</b>. Apasă „Os de copil” ca să vezi diferența.';
+  return 'La <b>copii</b>, canalul din mijlocul osului lung are tot <b>măduvă roșie</b>: corpul în creștere are nevoie de multe celule noi ale sângelui. Cu anii, ea e înlocuită de măduvă galbenă.';
+}
+function intro() {
+  out.innerHTML = 'Osul e tăiat în două pe lungime, ca o carte deschisă. <b>Atinge</b> tăietura: la exterior, la capete sau la mijloc.' +
+    (areWebGL() ? '' : '<br>Pe scurt, pentru osul lung: țesutul <b>compact</b> e la exterior și gros la mijloc; țesutul <b>spongios</b>, cu măduvă roșie, e în capete; la mijloc, la adult, e un canal cu <b>măduvă galbenă</b>.');
+}
+function setVarsta(v) {
+  varsta = v;
+  tabVarsta.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === v));
+  legCanal.innerHTML = `<span style="display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;background:${CULORI[v]}"></span> măduvă ${v === 'adult' ? 'galbenă' : 'roșie'} (canalul din mijloc)`;
+  if (tex) { deseneaza(tex.image); tex.needsUpdate = true; }
+}
+const RUNDE = [
+  ['adult', 'Atinge <b>țesutul compact de la mijlocul</b> osului.', (z, y) => z === 'compact' && Math.abs(y) < 2.6],
+  ['adult', 'Atinge <b>țesutul spongios</b>.', z => z === 'spongios'],
+  ['adult', 'La un adult: atinge un loc unde se <b>produc celulele sângelui</b>.', z => z === 'spongios'],
+  ['adult', 'Atinge locul cu <b>măduvă galbenă</b> (rezerva de grăsime).', z => z === 'canal'],
+  ['copil', 'Acum e un os de copil. Atinge <b>măduva roșie de la mijlocul</b> osului.', z => z === 'canal'],
+];
+function provocare() {
+  runda++;
+  if (runda > RUNDE.length) { out.innerHTML = `<b>Gata!</b> Ai nimerit ${bune} din ${RUNDE.length} din prima.<br><button data-next style="margin-top:8px">Ia-o de la capăt</button>`; out.querySelector('[data-next]').onclick = () => { runda = 0; bune = 0; provocare(); }; tinta = null; return; }
+  tinta = RUNDE[runda - 1]; tinta.gresit = 0;
+  setVarsta(tinta[0]);
+  out.innerHTML = `<b>${runda} din ${RUNDE.length}.</b> ${tinta[1]}` + (areWebGL() ? '' : '<br>Fără model 3D nu poți juca; uită-te la tabelul de mai jos.');
+}
+function atinge(z, y) {
+  if (!z) return;
+  if (mode === 'ex') { out.innerHTML = textZona(z, y); return; }
+  if (!tinta) return;
+  if (tinta[2](z, y)) {
+    if (!tinta.gresit) bune++;
+    out.innerHTML = `<b style="color:var(--good)">Da!</b> ${textZona(z, y)}<br><button data-next style="margin-top:8px">Mai departe</button>`;
+    tinta = null;
+    out.querySelector('[data-next]').onclick = provocare;
+  } else {
+    tinta.gresit++;
+    out.innerHTML = `<b style="color:var(--bad)">Nu încă.</b> Ai atins: ${{ compact: 'țesut compact', spongios: 'țesut spongios', canal: 'canalul din mijloc' }[z]}${z === 'compact' && Math.abs(y) >= 2.6 ? ', dar din capăt' : ''}.<br>${tinta[1]}`;
+  }
+}
+let start = null;
+function legaAtingere(sc) {
+  const cv = sc.renderer.domElement, ray = new sc.THREE.Raycaster(), p = new sc.THREE.Vector2();
+  cv.addEventListener('pointerdown', e => { start = [e.clientX, e.clientY]; });
+  cv.addEventListener('pointerup', e => {
+    if (!start || Math.hypot(e.clientX - start[0], e.clientY - start[1]) > 6) return;
+    const r = cv.getBoundingClientRect();
+    p.set((e.clientX - r.left) / r.width * 2 - 1, -(e.clientY - r.top) / r.height * 2 + 1);
+    ray.setFromCamera(p, sc.camera);
+    const hit = ray.intersectObjects([...fete, ...jum.map(g => g.children[0])])[0];
+    if (!hit || !fete.includes(hit.object)) return;
+    const l = hit.object.worldToLocal(hit.point.clone());
+    atinge(zona(l.x, l.y), l.y);
+  });
+}
+sl.addEventListener('input', () => { k = sl.value / 100; aseaza(); });
+tabVarsta.addEventListener('click', e => { const b = e.target.closest('button'); if (b && mode === 'ex') { setVarsta(b.dataset.v); out.innerHTML = textZona('canal', 0); } });
+lab.querySelector('.tabs.mod').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  mode = b.dataset.m;
+  b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  tabVarsta.hidden = mode !== 'ex';
+  k = 1; sl.value = 100; aseaza();
+  if (mode === 'prov') { runda = 0; bune = 0; provocare(); } else { tinta = null; setVarsta('adult'); intro(); }
+});
+setVarsta('adult'); intro();
+scena3d(lab.querySelector('.scena3d'), {
+  distanta: 16,
+  autoRotire: 0,
+  setup(sc) { s = sc; construieste(sc); legaAtingere(sc); },
+}).then(x => { s = x; if (!s) sl.parentNode.hidden = true; });
+</script>

@@ -153,6 +153,173 @@ out.innerHTML = start;
 <h2 id="alcatuire">Cum e construit un mușchi</h2>
 <p>Un mușchi scheletic are <strong>corpul mușchiului</strong> (partea groasă, din mijloc) și <strong>tendoane</strong> la capete. Tendoanele sunt din <strong>țesut conjunctiv fibros</strong> și leagă mușchiul de os.</p>
 <p>Gândește-te la un cablu electric: corpul mușchiului e învelit de o <strong>teacă conjunctivă</strong>, care intră și în interior și împarte mușchiul în <strong>fascicule</strong> (mănunchiuri). Fiecare fascicul are multe <strong>fibre musculare</strong> (celulele mușchiului), iar fiecare fibră are în ea <strong>miofibrile</strong>, firele care se scurtează la contracție.</p>
+<div class="lab" id="lab-cablu3d">
+<h3>Laborator 3D: mușchiul desfăcut ca un cablu</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="prov" aria-pressed="false">Provocare: atinge piesa</button></div>
+<div class="grid">
+<div>
+<div class="scena3d" role="img" aria-label="Model 3D al unui mușchi prins de os prin tendon, desfăcut la capăt ca un cablu: din mușchi ies fascicule, dintr-un fascicul ies fibre musculare, iar dintr-o fibră ies miofibrile"></div>
+</div>
+<div>
+<div class="tabs" data-k="zoom"><button data-v="0" aria-pressed="true">Tot mușchiul</button><button data-v="1" aria-pressed="false">Fasciculele</button><button data-v="2" aria-pressed="false">Fibrele</button><button data-v="3" aria-pressed="false">Miofibrilele</button></div>
+<p style="margin:0 0 10px"><button data-contract aria-pressed="false">Contractă mușchiul</button></p>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Trage peste model ca să-l rotești; atinge o piesă ca să afli ce e. Butoanele de sus te duc tot mai aproape, ca la microscop. Modelul nu e la scară: un mușchi adevărat are sute de fascicule, fiecare cu sute de fibre, iar o fibră e cam cât un fir de păr de subțire, dar poate fi lungă de câțiva centimetri. Dungile de pe fibre și miofibrile se văd și la microscop; de aceea mușchii scheletici se mai numesc „striați”.</p>
+</div>
+<script type="module">
+import { scena3d, eticheta, areWebGL } from '../lab3d.js';
+const lab = document.getElementById('lab-cablu3d'), out = lab.querySelector('.out'), tabZoom = lab.querySelector('[data-k="zoom"]'), btC = lab.querySelector('[data-contract]');
+const PIESE = {
+  os: ['osul', 'Osul de care e prins mușchiul. Când mușchiul se contractă, tendonul trage de os și îl mișcă.'],
+  tendon: ['tendonul', '<b>Tendonul</b>, la capătul mușchiului, e din <b>țesut conjunctiv fibros</b> și leagă mușchiul de os. Transmite osului forța mușchiului.'],
+  corp: ['corpul mușchiului', '<b>Corpul mușchiului</b> e partea groasă, din mijloc, făcută din fascicule de fibre musculare.'],
+  teaca: ['teaca conjunctivă', '<b>Teaca conjunctivă</b> învelește tot mușchiul și intră și în interior, unde împarte mușchiul în fascicule. Învelișurile (ale mușchiului, ale fasciculelor și ale fiecărei fibre) sunt <b>componenta elastică</b> a mușchiului.'],
+  fascicul: ['un fascicul', 'Un <b>fascicul</b> e un mănunchi de <b>fibre musculare</b>, învelit și el într-o teacă subțire. Ca firele de cupru dintr-un cablu, strânse în mănunchiuri.'],
+  fibra: ['o fibră musculară', 'O <b>fibră musculară</b> e o <b>celulă</b> a mușchiului: lungă, subțire, cu mai mulți nuclei. Are în ea miofibrile.'],
+  miofibrila: ['miofibrilele', '<b>Miofibrilele</b> sunt firele din interiorul fibrei care <b>se scurtează</b> la contracție. Ele sunt <b>componenta contractilă</b> a mușchiului.'],
+};
+const ZOOM = [[-0.6, 15.5], [1.2, 7.5], [3.0, 3], [4.4, 1.1]];
+let s = null, mod = null, contr = null, prins = null, piese = [], zoom = 0, strans = 0, tinta = null, runda = 0, bune = 0, ordine = [];
+let fx = ZOOM[0][0], mode = 'ex';
+
+function dungi(THREE, c1, c2, rep) {
+  const cv = document.createElement('canvas'); cv.width = 4; cv.height = 32;
+  const ctx = cv.getContext('2d');
+  ctx.fillStyle = c1; ctx.fillRect(0, 0, 4, 32); ctx.fillStyle = c2; ctx.fillRect(0, 0, 4, 12);
+  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace;
+  t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(1, rep); t.magFilter = THREE.NearestFilter;
+  return t;
+}
+function construieste(sc) {
+  const { THREE, root } = sc;
+  root.rotation.set(0.35, -0.5, 0);
+  mod = new THREE.Group(); root.add(mod);
+  contr = new THREE.Group(); prins = new THREE.Group(); mod.add(contr, prins);
+  const M = (c, o = {}) => new THREE.MeshStandardMaterial({ color: c, roughness: 0.6, ...o });
+  // cilindru culcat pe axa x, de la x0 la x1
+  const cil = (r, x0, x1, mat, parte, y = 0, z = 0, grup = contr, r2 = r, seg = 24) => {
+    const g = new THREE.CylinderGeometry(r2, r, x1 - x0, seg); g.rotateZ(-Math.PI / 2);
+    const m = new THREE.Mesh(g, mat); m.position.set((x0 + x1) / 2, y, z); m.userData.p = parte;
+    grup.add(m); if (parte) piese.push(m); return m;
+  };
+  const hex = (n, d) => [[0, 0], ...Array.from({ length: n - 1 }, (_, i) => [Math.cos(i * Math.PI / 3) * d, Math.sin(i * Math.PI / 3) * d])];
+  // osul și tendonul (se mută împreună când mușchiul se contractă)
+  const os = new THREE.Mesh(new THREE.CylinderGeometry(0.55, 0.55, 5, 24), M(0xece0c2, { roughness: 0.8 }));
+  os.position.set(-6.4, 0, 0); os.userData.p = 'os'; prins.add(os); piese.push(os);
+  cil(0.22, -6.1, -4.1, M(0xf5f1e8, { roughness: 0.4 }), 'tendon', 0, 0, prins, 0.45);
+  // corpul mușchiului: fus, tăiat la x = 0
+  const pr = []; for (let i = 0; i <= 30; i++) { const t = i / 30; pr.push(new THREE.Vector2(0.45 + 0.85 * Math.sin(Math.min(1, t * 1.6) * Math.PI / 2), -4.2 + 4.2 * t)); }
+  const gb = new THREE.LatheGeometry(pr, 32); gb.rotateZ(-Math.PI / 2);
+  const corp = new THREE.Mesh(gb, M(0xb3262d)); corp.userData.p = 'corp'; contr.add(corp); piese.push(corp);
+  const pt = pr.filter(p => p.y < -0.35).map(p => new THREE.Vector2(p.x * 1.05, p.y));
+  const gt = new THREE.LatheGeometry(pt, 32); gt.rotateZ(-Math.PI / 2);
+  const teaca = new THREE.Mesh(gt, M(0xf4e4dc, { transparent: true, opacity: 0.55, depthWrite: false, side: THREE.DoubleSide }));
+  teaca.userData.p = 'teaca'; contr.add(teaca); piese.push(teaca);
+  const cap = new THREE.Mesh(new THREE.CircleGeometry(1.3, 32), M(0xf0d2c8, { side: THREE.DoubleSide }));
+  cap.rotation.y = Math.PI / 2; cap.position.x = -0.01; cap.userData.p = 'teaca'; contr.add(cap); piese.push(cap);
+  // fasciculele ies din mușchi (până la x = 2); fiecare are teaca lui
+  const matF = M(0xc8343a), matT = M(0xf4e4dc, { transparent: true, opacity: 0.6, depthWrite: false });
+  hex(7, 0.76).forEach(([y, z], i) => {
+    cil(0.35, -0.3, 2, matF, 'fascicul', y, z);
+    cil(0.37, -0.3, 1.75, matT, 'teaca', y, z);
+  });
+  // din fasciculul din mijloc ies fibrele (până la x = 3.8)
+  const matFib = M(0xffffff, { map: dungi(THREE, '#d9535a', '#a8222b', 18) });
+  hex(7, 0.23).forEach(([y, z]) => {
+    cil(0.105, 1.9, 3.8, matFib, 'fibra', y, z);
+    cil(0.112, 1.9, 3.55, matT, 'teaca', y, z, contr, 0.112, 12);
+  });
+  // din fibra din mijloc ies miofibrilele (până la x = 5)
+  const matMio = M(0xffffff, { map: dungi(THREE, '#f19aa0', '#8e1b24', 22) });
+  hex(7, 0.068).forEach(([y, z]) => cil(0.03, 3.7, 5.0, matMio, 'miofibrila', y, z, contr, 0.03, 10));
+  // etichete, fiecare cât de mare trebuie la „microscopul” ei
+  [['tendon', -5.1, 0.75, 0.5], ['os', -6.4, 2.9, 0.5], ['mușchi', -2.2, 1.75, 0.55], ['fascicule', 1.0, 1.45, 0.3], ['fibre', 2.9, 0.52, 0.11], ['miofibrile', 4.4, 0.16, 0.045]]
+    .forEach(([t, x, y, m]) => { const e = eticheta(THREE, t, { culoare: '#555c6b', marime: m }); e.position.set(x, y, 0); (t === 'tendon' || t === 'os' ? prins : contr).add(e); });
+}
+function setZoom(z) {
+  zoom = z;
+  tabZoom.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.v === z));
+  if (s) s.distanta = ZOOM[z][1];
+}
+function setStrans(v) {
+  strans = v;
+  btC.textContent = v ? 'Relaxează mușchiul' : 'Contractă mușchiul';
+  btC.setAttribute('aria-pressed', String(!!v));
+  if (mode === 'ex') out.innerHTML = v
+    ? '<b>Contracție:</b> miofibrilele se scurtează, deci se scurtează fiecare fibră, iar mușchiul devine <b>mai scurt și mai gros</b>. El trage de <b>tendon</b>, iar tendonul trage de <b>os</b>: uită-te cum s-a mutat osul. Mușchiul poate doar să tragă, nu și să împingă.'
+    : '<b>Relaxare:</b> mușchiul revine la lungimea lui, ajutat de componenta elastică (învelișurile). Așa e și un mușchi antagonist: se relaxează când celălalt se contractă.';
+}
+function intro() {
+  out.innerHTML = 'Mușchiul e „dezvelit” la capăt, ca un cablu electric: <b>mușchi → fascicule → fibre musculare → miofibrile</b>. Atinge o piesă sau apasă butoanele ca să te apropii.' +
+    (areWebGL() ? '' : '<br>Pe scurt: teaca conjunctivă împarte mușchiul în fascicule; un fascicul are multe fibre musculare (celulele mușchiului); fiecare fibră are miofibrile, care se scurtează la contracție. Tendoanele leagă mușchiul de os.');
+}
+function provocare() {
+  if (!ordine.length) ordine = ['tendon', 'teaca', 'fascicul', 'fibra', 'miofibrila', 'corp'];
+  runda++;
+  if (runda > ordine.length) { out.innerHTML = `<b>Gata!</b> Ai nimerit ${bune} din ${ordine.length} din prima.<br><button data-next style="margin-top:8px">Ia-o de la capăt</button>`; out.querySelector('[data-next]').onclick = () => { runda = 0; bune = 0; provocare(); }; tinta = null; return; }
+  tinta = ordine[runda - 1]; gresit = 0;
+  out.innerHTML = `<b>${runda} din ${ordine.length}.</b> Atinge <b>${PIESE[tinta][0]}</b>.${tinta === 'fibra' || tinta === 'miofibrila' ? ' Apropie-te cu butoanele de sus.' : tinta === 'teaca' ? ' Indiciu: e albicioasă și se vede bine în tăietură, printre fascicule.' : ''}` +
+    (areWebGL() ? '' : '<br>Fără model 3D nu poți juca; citește textul de mai sus.');
+}
+let gresit = 0;
+function atinge(p) {
+  if (mode === 'ex') { out.innerHTML = PIESE[p][1]; return; }
+  if (!tinta) return;
+  if (p === tinta) {
+    if (!gresit) bune++;
+    out.innerHTML = `<b style="color:var(--good)">Da!</b> ${PIESE[p][1]}<br><button data-next style="margin-top:8px">Mai departe</button>`;
+    tinta = null; out.querySelector('[data-next]').onclick = provocare;
+  } else {
+    gresit++;
+    out.innerHTML = `<b style="color:var(--bad)">Nu:</b> ai atins ${PIESE[p][0]}. Caută <b>${PIESE[tinta][0]}</b>.`;
+  }
+}
+let start = null;
+function legaAtingere(sc) {
+  const cv = sc.renderer.domElement, ray = new sc.THREE.Raycaster(), p = new sc.THREE.Vector2();
+  cv.addEventListener('pointerdown', e => { start = [e.clientX, e.clientY]; });
+  cv.addEventListener('pointerup', e => {
+    if (!start || Math.hypot(e.clientX - start[0], e.clientY - start[1]) > 6) return;
+    const r = cv.getBoundingClientRect();
+    p.set((e.clientX - r.left) / r.width * 2 - 1, -(e.clientY - r.top) / r.height * 2 + 1);
+    ray.setFromCamera(p, sc.camera);
+    const hits = ray.intersectObjects(piese);
+    // teaca transparentă nu ascunde ce e sub ea, decât dacă e singura atinsă
+    const h = hits.find(x => x.object.userData.p !== 'teaca' || x.object.geometry.type === 'CircleGeometry') || hits[0];
+    if (h) atinge(h.object.userData.p);
+  });
+}
+tabZoom.addEventListener('click', e => { const b = e.target.closest('button'); if (b) setZoom(+b.dataset.v); });
+btC.addEventListener('click', () => setStrans(strans ? 0 : 1));
+lab.querySelector('.tabs.mod').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  mode = b.dataset.m;
+  b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  btC.hidden = mode !== 'ex';
+  setStrans(0); setZoom(0);
+  if (mode === 'prov') { runda = 0; bune = 0; provocare(); } else { tinta = null; intro(); }
+});
+intro();
+let sx = 1;
+scena3d(lab.querySelector('.scena3d'), {
+  distanta: ZOOM[0][1],
+  autoRotire: 0.15,
+  setup(sc) { s = sc; construieste(sc); legaAtingere(sc); },
+  frame(sc, dt) {
+    const a = Math.min(1, (dt || 0.016) * 4);
+    fx += (ZOOM[zoom][0] - fx) * a;
+    mod.position.x = -fx;
+    // contracția: totul se strânge spre capătul din dreapta, iar osul și tendonul sunt trase spre mușchi
+    const tinta = strans ? 0.8 : 1;
+    sx += (tinta - sx) * a;
+    contr.scale.set(sx, 1 + (1 - sx) * 0.6, 1 + (1 - sx) * 0.6);
+    prins.position.x = 4.2 * (1 - sx);
+  },
+}).then(x => { s = x; if (!s) { btC.hidden = true; tabZoom.hidden = true; } });
+</script>
+
 <p>Mușchiul are două componente: una <strong>elastică</strong> (învelișurile: al mușchiului, al fasciculelor și al fiecărei fibre) și una <strong>contractilă</strong> (miofibrilele).</p>
 <div class="test"><div><h3>Ce cere testul (după manual)</h3><p>Tendoanele <strong>nu sunt elastice</strong>, așa că, atunci când mușchiul se contractă, forța lui se transmite pe de-a-ntregul osului și îl mișcă.</p></div><div><h3>Ce știe știința azi</h3><p>Tendoanele sunt <strong>foarte puțin</strong> elastice, nu deloc. Măsurătorile arată că <strong>tendonul lui Ahile</strong> se întinde cu cam <strong>4–5%</strong> la fiecare pas de alergare, stochează energie și o dă înapoi, ca un arc. Pentru test, reține ideea manualului: tendonul transmite forța mușchiului la os.</p></div></div>
 

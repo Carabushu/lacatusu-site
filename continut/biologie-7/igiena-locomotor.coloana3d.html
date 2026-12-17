@@ -1,0 +1,181 @@
+<div class="lab" id="lab-coloana3d">
+<h3>Laborator 3D: coloana vertebrală, din toate părțile</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="prov" aria-pressed="false">Provocare: ce deviere are?</button></div>
+<div class="grid">
+<div>
+<div class="scena3d" role="img" aria-label="Model 3D al coloanei vertebrale, din vertebre colorate pe regiuni și discuri intervertebrale albastre; forma se schimbă după devierea aleasă"></div>
+<p style="margin:8px 0 0;font-size:14px;display:flex;flex-wrap:wrap;gap:4px 12px" class="leg"></p>
+</div>
+<div>
+<div class="tabs" data-k="stare"><button data-v="normal" aria-pressed="true">Normală</button><button data-v="cifoza" aria-pressed="false">Cifoză</button><button data-v="lordoza" aria-pressed="false">Lordoză</button><button data-v="scolioza" aria-pressed="false">Scolioză</button></div>
+<div class="alege" hidden></div>
+<div class="tabs" data-k="vedere"><button data-v="lat">Din lateral</button><button data-v="fata">Din față</button><button data-v="spate">Din spate</button></div>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Trage peste model ca să rotești coloana, sau folosește butoanele de vedere. Model simplificat: corpul fiecărei vertebre e un cilindru, iar în spate se vede ghimpele vertebrei (apofiza spinoasă), pe care îl simți cu degetele pe spatele tău. Cele 33 de vertebre sunt la locul lor: 7 cervicale, 12 toracale, 5 lombare, 5 sacrale unite (sacrul) și 4 coccigiene unite (coccisul). Devierile sunt exagerate puțin, ca să se vadă clar.</p>
+</div>
+<script type="module">
+import { scena3d, eticheta, areWebGL } from '../lab3d.js';
+const lab = document.getElementById('lab-coloana3d'), out = lab.querySelector('.out'), alege = lab.querySelector('.alege');
+const tabStare = lab.querySelector('[data-k="stare"]'), tabVedere = lab.querySelector('[data-k="vedere"]');
+// regiunile: nume, câte vertebre, înălțimea corpului vertebrei, raza, culoarea
+const REG = [
+  ['cervicală', 7, 0.17, 0.22, 0x4d9de0],
+  ['toracală', 12, 0.22, 0.28, 0xe8a33d],
+  ['lombară', 5, 0.30, 0.38, 0x2a9d6f],
+  ['sacrală', 5, 0.25, 0.34, 0x9b6bd6],
+  ['coccigiană', 4, 0.11, 0.14, 0xd65f8a],
+];
+lab.querySelector('.leg').innerHTML = REG.map(r => `<span><span style="display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;background:#${r[4].toString(16).padStart(6, '0')}"></span> ${r[0]}</span>`).join('') +
+  '<span><span style="display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;background:#bfe6ff;border:1px solid #7fb8dd"></span> disc intervertebral</span>';
+// linia coloanei, din lateral (z = spre față) și din față (x = spre dreapta): puncte de control de sus în jos
+// [y, z normal, x]; curburile naturale: cervicală și lombară spre față, toracală și sacrală spre spate
+const Y = [10, 9.25, 8.4, 6.3, 4.4, 3.3, 2.35, 1.5, 0.75];
+const FORME = {
+  normal:   { z: [0.25, 0.5, 0.15, -0.5, 0.0, 0.45, 0.15, -0.45, -0.2], x: [0, 0, 0, 0, 0, 0, 0, 0, 0] },
+  cifoza:   { z: [0.6, 0.95, 0.35, -1.45, -0.2, 0.4, 0.15, -0.45, -0.2], x: [0, 0, 0, 0, 0, 0, 0, 0, 0] },
+  lordoza:  { z: [0.25, 0.5, 0.1, -0.6, 0.15, 1.25, 0.35, -0.75, -0.35], x: [0, 0, 0, 0, 0, 0, 0, 0, 0] },
+  scolioza: { z: [0.25, 0.5, 0.15, -0.5, 0.0, 0.45, 0.15, -0.45, -0.2], x: [0, 0.05, 0.25, 0.95, 0.15, -0.55, -0.1, 0, 0] },
+};
+const TEXT = {
+  normal: '<b>Coloana sănătoasă nu e dreaptă ca un băț.</b> Rotește-o din lateral: are <b>4 curburi naturale</b>, două spre față (cervicală și lombară) și două spre spate (toracală și sacrală). Ele lucrează ca un arc și amortizează șocurile la mers și la sărit, împreună cu discurile intervertebrale (albastre). Privită <b>din față sau din spate</b>, coloana sănătoasă e <b>dreaptă</b>.',
+  cifoza: '<b>Cifoza</b>: se accentuează curbura <b>toracală</b> (a spatelui), spre spate: spatele „cu cocoașă”, umerii lăsați în față. Se vede <b>din lateral</b>. Cauza: statul aplecat, mult timp (în bancă, la birou, cu telefonul).',
+  lordoza: '<b>Lordoza</b>: se accentuează curbura <b>lombară</b> (a taliei), spre față: burta împinsă în față, bazinul înclinat. Se vede <b>din lateral</b>.',
+  scolioza: '<b>Scolioza</b>: coloana se <b>deviază lateral</b>, ca un S. Din lateral aproape nu observi nimic: trebuie să o privești <b>din față sau din spate</b>. Poate apărea când porți ghiozdanul greu mereu în aceeași mână; corect e pe spate, pe ambii umeri.',
+};
+const NUME = { normal: 'normală', cifoza: 'cifoză', lordoza: 'lordoză', scolioza: 'scolioză' };
+let stare = 'normal', mode = 'ex', tinta = null, runda = 0, bune = 0;
+let s = null, segm = [], cur = null, roty = null;
+
+function curba(THREE, f) {
+  return new THREE.CatmullRomCurve3(Y.map((y, i) => new THREE.Vector3(f.x[i], y, f.z[i])), false, 'centripetal');
+}
+function construieste(sc) {
+  const { THREE, root } = sc;
+  const mod = new THREE.Group(); mod.position.y = -6.3; root.add(mod);
+  root.rotation.x = 0.12;
+  const mat = c => new THREE.MeshStandardMaterial({ color: c, roughness: 0.55 });
+  const disc = new THREE.MeshStandardMaterial({ color: 0xbfe6ff, roughness: 0.3, transparent: true, opacity: 0.85 });
+  let tot = 0;
+  // fiecare segment: vertebră (corp + ghimpe spre spate + apofize laterale) sau disc
+  REG.forEach(([nume, n, h, r, c], ri) => {
+    const m = mat(c), unit = ri >= 3;
+    for (let k = 0; k < n; k++) {
+      const v = new THREE.Group();
+      const hh = unit ? h * 1.06 : h;  // la sacru și coccis vertebrele sunt unite: fără discuri
+      const rr = ri === 3 ? r * (1 - k * 0.13) : ri === 4 ? r * (1 - k * 0.15) : r * (1 + k * 0.012);
+      v.add(new THREE.Mesh(new THREE.CylinderGeometry(rr, rr, hh, 20), m));
+      if (ri < 3) {
+        const sp = new THREE.Mesh(new THREE.BoxGeometry(rr * 0.35, hh * 0.55, rr * (ri === 1 ? 2.1 : 1.6)), m);
+        sp.position.set(0, -hh * (ri === 1 ? 0.35 : 0.1), -rr * (ri === 1 ? 1.9 : 1.6)); sp.rotation.x = ri === 1 ? -0.55 : -0.2;
+        v.add(sp);
+        const tr = new THREE.Mesh(new THREE.BoxGeometry(rr * 3.2, hh * 0.4, rr * 0.4), m);
+        tr.position.set(0, 0, -rr * 1.05); v.add(tr);
+      }
+      segm.push({ o: v, h: hh }); tot += hh; mod.add(v);
+      if (!unit) {
+        const dh = ri === 0 ? 0.07 : ri === 1 ? 0.075 : 0.11;
+        const d = new THREE.Mesh(new THREE.CylinderGeometry(rr * 0.97, rr * 0.97, dh, 20), disc);
+        segm.push({ o: d, h: dh }); tot += dh; mod.add(d);
+      }
+    }
+    if (ri === 3) { const g = 0.04; segm.push({ o: null, h: g }); tot += g; }
+  });
+  segm.tot = tot;
+  // craniu (bază, de orientare) și repere față / spate
+  const cap = new THREE.Mesh(new THREE.SphereGeometry(1.15, 32, 20), new THREE.MeshStandardMaterial({ color: 0xf1e3c8, roughness: 0.7, transparent: true, opacity: 0.35, depthWrite: false }));
+  cap.position.set(0, 11.05, 0.45); mod.add(cap);
+  const fata = eticheta(THREE, 'față', { culoare: '#c1121f', marime: 0.55 }); fata.position.set(0, 1.0, 2.3); mod.add(fata);
+  const spate = eticheta(THREE, 'spate', { culoare: '#555c6b', marime: 0.55 }); spate.position.set(0, 1.0, -2.3); mod.add(spate);
+  const sag = new THREE.Mesh(new THREE.ConeGeometry(0.18, 0.5, 16), new THREE.MeshStandardMaterial({ color: 0xc1121f }));
+  sag.rotation.x = Math.PI / 2; sag.position.set(0, 0.45, 2.3); mod.add(sag);
+  cur = { x: FORME.normal.x.slice(), z: FORME.normal.z.slice() };
+  aseaza(THREE);
+}
+function aseaza(THREE) {
+  const c = curba(THREE, cur), L = c.getLength(), k = L / segm.tot;
+  const up = new THREE.Vector3(0, 1, 0);
+  let acc = 0;
+  // de sus în jos: segmentul i ocupă [acc, acc+h] din lungime
+  segm.forEach(sg => {
+    const t = Math.min(1, Math.max(0, (acc + sg.h / 2) / segm.tot)); acc += sg.h;
+    if (!sg.o) return;
+    sg.o.position.copy(c.getPointAt(t));
+    // curba merge de sus în jos, deci tangenta e întoarsă ca vertebra să stea „în sus”
+    sg.o.quaternion.setFromUnitVectors(up, c.getTangentAt(t).normalize().negate());
+    sg.o.scale.y = k;
+  });
+}
+function vedere(v) {
+  roty = { lat: -Math.PI / 2, fata: 0, spate: Math.PI }[v];
+  if (s) s.misca = false;
+  tabVedere.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === v));
+}
+function arata(st) {
+  stare = st;
+  tabStare.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === st));
+  if (mode === 'ex') out.innerHTML = TEXT[st] + (areWebGL() ? '' : '<br><span style="color:var(--mute)">Fără model 3D, uită-te la laboratorul desenat mai jos, la secțiunea despre accidente.</span>');
+}
+function provocare() {
+  runda++;
+  const opt = ['normal', 'cifoza', 'lordoza', 'scolioza'].filter(x => x !== tinta);
+  tinta = opt[Math.floor(Math.random() * opt.length)];
+  stare = tinta;
+  // pornește dintr-o vedere care NU arată devierea, ca elevul să rotească singur
+  vedere(tinta === 'scolioza' ? 'lat' : 'fata');
+  tabVedere.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', 'false'));
+  alege.hidden = false;
+  alege.innerHTML = ['normal', 'cifoza', 'lordoza', 'scolioza'].map(k => `<button data-r="${k}">${k === 'normal' ? 'Normală' : NUME[k][0].toUpperCase() + NUME[k].slice(1)}</button>`).join('');
+  out.innerHTML = `<b>Coloana ${runda}.</b> Ce are această coloană? Atenție: din vederea în care pornește s-ar putea să nu se vadă nimic. <b>Rotește-o</b> (sau folosește butoanele de vedere) înainte să răspunzi.` +
+    (areWebGL() ? '' : '<br>Fără model 3D nu poți juca; regula e: cifoza și lordoza se văd din lateral, scolioza din față sau din spate.');
+}
+alege.addEventListener('click', e => {
+  const b = e.target.closest('button[data-r]'); if (!b || !tinta) return;
+  const r = b.dataset.r, ok = r === tinta;
+  if (ok) bune++;
+  const unde = tinta === 'scolioza' ? 'se vede din față sau din spate (deviere laterală)' : tinta === 'normal' ? 'are doar curburile naturale și e dreaptă privită din față' : tinta === 'cifoza' ? 'are curbura toracală accentuată, spre spate (se vede din lateral)' : 'are curbura lombară accentuată, spre față (se vede din lateral)';
+  out.innerHTML = (ok ? '<b style="color:var(--good)">Corect!</b> ' : `<b style="color:var(--bad)">Nu:</b> era <b>${NUME[tinta]}</b>. `) + `Coloana ${unde}.<br>Scor: ${bune} din ${runda}.<br><button data-next style="margin-top:8px">Altă coloană</button>`;
+  vedere(tinta === 'scolioza' ? 'spate' : 'lat');
+  alege.innerHTML = '';
+  out.querySelector('[data-next]').onclick = provocare;
+});
+tabStare.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b || mode !== 'ex') return;
+  arata(b.dataset.v);
+  vedere(b.dataset.v === 'scolioza' ? 'spate' : 'lat');
+});
+tabVedere.addEventListener('click', e => { const b = e.target.closest('button'); if (b) vedere(b.dataset.v); });
+lab.querySelector('.tabs.mod').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  mode = b.dataset.m;
+  b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  tabStare.hidden = mode !== 'ex';
+  if (mode === 'prov') { runda = 0; bune = 0; tinta = null; provocare(); }
+  else { alege.hidden = true; tinta = null; arata('normal'); vedere('lat'); }
+});
+arata('normal');
+scena3d(lab.querySelector('.scena3d'), {
+  distanta: 19,
+  autoRotire: 0.3,
+  setup(sc) { s = sc; construieste(sc); if (roty !== null) sc.misca = false; },
+  frame(sc, dt, t) {
+    const f = FORME[stare]; let schimb = false;
+    const a = Math.min(1, (dt || 0.016) * 4);
+    for (const k of ['x', 'z']) for (let i = 0; i < Y.length; i++) {
+      const d = f[k][i] - cur[k][i];
+      if (Math.abs(d) > 1e-4) { cur[k][i] += d * a; schimb = true; }
+    }
+    if (schimb) aseaza(sc.THREE);
+    if (roty !== null) {
+      // rotire lină spre vederea cerută, pe drumul cel mai scurt
+      let d = roty - sc.root.rotation.y; d = Math.atan2(Math.sin(d), Math.cos(d));
+      sc.root.rotation.y += d * Math.min(1, (dt || 0.016) * 5);
+      sc.root.rotation.x += (0.05 - sc.root.rotation.x) * Math.min(1, (dt || 0.016) * 5);
+      if (Math.abs(d) < 0.002) roty = null;
+    }
+  },
+}).then(x => { s = x; if (s && roty !== null) s.misca = false; });
+// tragerea cu degetul anulează rotirea automată spre o vedere
+lab.querySelector('.scena3d').addEventListener('pointerdown', () => { roty = null; });
+</script>
