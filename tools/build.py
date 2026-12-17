@@ -14,7 +14,7 @@ Citește continut/<materie>-<clasa>/materie.yaml și continut/<materie>-<clasa>/
   [[mini]]            locul mini-întrebărilor secțiunii (implicit: la finalul secțiunii)
   [[lab nume]]        include continut/<materie>-<clasa>/<slug>.<nume>.html (laborator interactiv)
   [[fig fisier.webp | text alternativ | legendă cu autor și licență]]
-Cheia html în loc de md pune HTML-ul exact cum e (folosit pentru lecțiile vechi).
+Cheia html în loc de md pune HTML-ul exact cum e (folosit pentru lecțiile vechi); acolo merge doar [[lab nume]] pe rând separat.
 
 Teste recapitulative: continut/<materie>-<clasa>/teste-u<N>.yaml (model: continut/MODEL-teste.yaml)
 devine invata-altfel/<materie>-<clasa>/teste-u<N>.html: 10 teste a câte 10 întrebări, alese
@@ -81,7 +81,10 @@ def blocks(text, lesson_dir, slug):
     return '\n'.join(out)
 
 def section_html(sec, lesson_dir, slug, has_mini):
-    body = sec['html'] if 'html' in sec else blocks(sec.get('md', ''), lesson_dir, slug)
+    if 'html' in sec:  # și în secțiunile scrise în HTML merge [[lab nume]] pe un rând separat
+        body = re.sub(r'^[ \t]*\[\[lab\s+([\w-]+)\]\][ \t]*$', lambda m: (lesson_dir / f'{slug}.{m.group(1)}.html').read_text(), sec['html'], flags=re.M)
+    else:
+        body = blocks(sec.get('md', ''), lesson_dir, slug)
     mini = f'<div class="mini" data-at="{esc(sec["id"])}"></div>' if has_mini else ''
     body = body.replace('[[mini]]', mini) if '[[mini]]' in body else body + ('\n' + mini if mini else '')
     return f'<h2 id="{esc(sec["id"])}">{inline(sec["titlu"])}</h2>\n{body}\n'
