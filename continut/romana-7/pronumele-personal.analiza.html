@@ -1,0 +1,47 @@
+<div class="lab" id="lab-an-pers">
+<h3>Laborator: analiza pronumelui, pas cu pas</h3>
+<p style="margin:0 0 6px">Atinge un pronume: săgeata pleacă de la cuvântul de care depinde și poartă întrebarea pe care o pui. Apoi apare fișa, rând cu rând, cum o scrii la test.</p>
+</div>
+<script type="module">
+import { analiza } from '../analiza.js';
+analiza(document.getElementById('lab-an-pers'), {
+  propozitii: [
+    { text: 'Le-|am dat dumnealor mărțișoarele, iar ei și-|au pus câte unul în piept.', analize: [
+      { w: ['Le-', 'dumnealor'], cap: 'am dat', q: 'cui?', fisa: [['Felul', '<i>dumnealor</i>: pronume de politețe; <i>le-</i>: pronume personal (formă neaccentuată) care îl dublează'], ['Persoana', 'a III-a'], ['Numărul', 'plural'], ['Cazul', 'dativ'], ['Funcția', 'complement indirect']], nota: '„Le-” anticipează complementul „dumnealor”: împreună au <b>o singură</b> funcție.' },
+      { w: 'ei', cap: 'au pus', tip: 'inter', q: 'cine?', fisa: [['Felul', 'pronume personal'], ['Persoana', 'a III-a'], ['Numărul', 'plural'], ['Genul', 'masculin'], ['Cazul', 'nominativ'], ['Funcția', 'subiect']] },
+      { w: 'și-', cap: null, vezi: 'au pus', pas: 'Compari persoana lui <b>și-</b> cu a verbului <b>au pus</b>: amândouă sunt la persoana a III-a plural, deci pronumele e <b>reflexiv</b> (își pun ei înșiși).', fisa: [['Felul', 'pronume reflexiv (formă proprie)'], ['Persoana', 'a III-a'], ['Numărul', 'plural'], ['Cazul', 'dativ'], ['Forma', 'neaccentuată']] },
+    ] },
+    { text: 'Ana se privește în oglindă și îmi zâmbește.', analize: [
+      { w: 'se', cap: 'privește', q: 'pe cine? (pe sine)', fisa: [['Felul', 'pronume reflexiv'], ['Persoana', 'a III-a'], ['Numărul', 'singular'], ['Cazul', 'acuzativ'], ['Forma', 'neaccentuată'], ['Funcția', 'complement direct']], nota: 'Ana o privește pe Ana însăși: subiectul și complementul sunt aceeași persoană.' },
+      { w: 'îmi', cap: 'zâmbește', q: 'cui?', fisa: [['Felul', 'pronume personal'], ['Persoana', 'I'], ['Numărul', 'singular'], ['Cazul', 'dativ'], ['Forma', 'neaccentuată'], ['Funcția', 'complement indirect']], nota: 'Pronumele e la persoana I, verbul la a III-a: nu e reflexiv.' },
+    ] },
+    { text: 'Dumneavoastră ne-|ați ajutat mult; vă mulțumim!', analize: [
+      { w: 'Dumneavoastră', cap: 'ați ajutat', tip: 'inter', q: 'cine?', fisa: [['Felul', 'pronume de politețe'], ['Persoana', 'a II-a'], ['Numărul', 'singular sau plural (după context)'], ['Cazul', 'nominativ'], ['Funcția', 'subiect']] },
+      { w: 'ne-', cap: 'ați ajutat', q: 'pe cine?', fisa: [['Felul', 'pronume personal'], ['Persoana', 'I'], ['Numărul', 'plural'], ['Cazul', 'acuzativ'], ['Forma', 'neaccentuată'], ['Funcția', 'complement direct']] },
+      { w: 'vă', cap: 'mulțumim', q: 'cui?', fisa: [['Felul', 'pronume personal'], ['Persoana', 'a II-a'], ['Numărul', 'plural'], ['Cazul', 'dativ'], ['Forma', 'neaccentuată'], ['Funcția', 'complement indirect']] },
+    ] },
+    { text: 'Casa lui e chiar lângă noi.', analize: [
+      { w: 'lui', cap: 'Casa', q: 'a cui?', fisa: [['Felul', 'pronume personal'], ['Persoana', 'a III-a'], ['Numărul', 'singular'], ['Genul', 'masculin'], ['Cazul', 'genitiv'], ['Funcția', 'atribut pronominal genitival']], nota: 'Aici pronumele depinde de un <b>substantiv</b>, nu de un verb.' },
+      { w: 'noi', cap: 'e', q: 'unde?', fisa: [['Felul', 'pronume personal'], ['Persoana', 'I'], ['Numărul', 'plural'], ['Cazul', 'acuzativ (cu prepoziția „lângă”)'], ['Funcția', 'circumstanțial de loc']] },
+    ] },
+  ],
+  provocare: [
+    { text: 'Eu i-|am scris ei o felicitare.', analize: [
+      { w: 'Eu', cap: 'am scris', tip: 'inter', q: 'cine?', fisa: [['Felul', 'pronume personal'], ['Persoana', 'I'], ['Numărul', 'singular'], ['Cazul', 'nominativ'], ['Funcția', 'subiect']] },
+      { w: ['i-', 'ei'], cap: 'am scris', q: 'cui?', fisa: [['Felul', 'pronume personal (<i>i-</i> dublează pe <i>ei</i>)'], ['Persoana', 'a III-a'], ['Numărul', 'singular'], ['Genul', 'feminin'], ['Cazul', 'dativ'], ['Funcția', 'complement indirect']] },
+    ] },
+    { text: 'Profesorul ne-|a lăudat pe noi.', analize: [
+      { w: ['ne-', 'pe noi'], cap: 'a lăudat', q: 'pe cine?', fisa: [['Felul', 'pronume personal (<i>ne-</i> dublează pe <i>pe noi</i>)'], ['Persoana', 'I'], ['Numărul', 'plural'], ['Cazul', 'acuzativ'], ['Funcția', 'complement direct']] },
+    ] },
+    { text: 'Am vorbit despre dumneata.', analize: [
+      { w: 'despre dumneata', cap: 'Am vorbit', q: 'despre cine?', fisa: [['Felul', 'pronume de politețe'], ['Persoana', 'a II-a'], ['Numărul', 'singular'], ['Cazul', 'acuzativ'], ['Funcția', 'complement prepozițional']] },
+    ] },
+    { text: 'Cartea lor stă lângă tine.', analize: [
+      { w: 'lor', cap: 'Cartea', q: 'a cui?', fisa: [['Felul', 'pronume personal'], ['Persoana', 'a III-a'], ['Numărul', 'plural'], ['Cazul', 'genitiv'], ['Funcția', 'atribut pronominal genitival']] },
+      { w: 'tine', cap: 'stă', q: 'unde?', fisa: [['Felul', 'pronume personal'], ['Persoana', 'a II-a'], ['Numărul', 'singular'], ['Cazul', 'acuzativ'], ['Funcția', 'circumstanțial de loc']] },
+    ] },
+  ],
+  functii: ['subiect', 'complement direct', 'complement indirect', 'complement prepozițional', 'atribut pronominal genitival', 'circumstanțial de loc'],
+  nota: 'Săgețile sunt doar un ajutor ca să vezi legăturile. La test scrii felul, persoana, numărul, cazul și funcția, ca în fișă.',
+});
+</script>

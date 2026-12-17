@@ -1,0 +1,49 @@
+<div class="lab" id="lab-an-comb">
+<h3>Laborator: analiza completă, pas cu pas</h3>
+<p style="margin:0 0 6px">Atinge un cuvânt încadrat: vezi dacă pronumele e <b>centru</b> (are el un cuvânt care îl determină) sau <b>adjunct</b> (depinde de un verb sau de un substantiv), ce întrebare pui și fișa lui.</p>
+</div>
+<script type="module">
+import { analiza } from '../analiza.js';
+analiza(document.getElementById('lab-an-comb'), {
+  propozitii: [
+    { text: '„Cine-|or mai fi și ăștia? Sunt un popor care nu mai este?!”', analize: [
+      { w: 'Cine-', cap: ['fi', 'ăștia'], tip: 'ternar', q: 'cine sunt ăștia?', fisa: [['Felul', 'pronume interogativ'], ['Cazul', 'nominativ'], ['Funcția', 'nume predicativ']], nota: 'Subiectul e „ăștia”; „cine” întreabă despre el, prin verbul copulativ „a fi”.' },
+      { w: 'ăștia', cap: 'fi', tip: 'inter', q: 'cine?', fisa: [['Felul', 'pronume demonstrativ de apropiere, formă vorbită'], ['Cazul', 'nominativ'], ['Funcția', 'subiect']] },
+      { w: 'care', cap: 'este', tip: 'inter', q: 'cine nu mai este?', fisa: [['Felul', 'pronume relativ'], ['Cazul', 'nominativ'], ['Funcția', 'subiect (în propoziția „care nu mai este”)']] },
+    ] },
+    { text: 'Fiecăruia dintre noi i-|a plăcut ceva frumos din spectacol.', analize: [
+      { w: ['Fiecăruia', 'i-'], cap: 'a plăcut', q: 'cui?', fisa: [['Felul', '<i>fiecăruia</i>: pronume nehotărât; <i>i-</i>: pronume personal care îl reia'], ['Cazul', 'dativ'], ['Funcția', 'complement indirect']] },
+      { w: 'dintre noi', cap: 'Fiecăruia', q: 'care dintre cine?', fisa: [['Felul', 'pronume personal'], ['Cazul', 'acuzativ (cu prepoziția „dintre”)'], ['Funcția', 'atribut pronominal prepozițional']], nota: 'Aici pronumele <b>fiecăruia</b> e <b>centru</b>: îl determină „dintre noi”.' },
+      { w: 'ceva', cap: 'a plăcut', tip: 'inter', q: 'ce?', fisa: [['Felul', 'pronume nehotărât'], ['Cazul', 'nominativ'], ['Funcția', 'subiect']] },
+      { w: 'frumos', cap: 'ceva', q: 'ce fel de ceva?', fisa: [['Partea de vorbire', 'adjectiv'], ['Funcția', 'atribut adjectival']], nota: 'Pronumele <b>ceva</b> e centru de grup nominal, ca un substantiv.' },
+    ] },
+    { text: 'Caietul este al meu, iar acela de alături e al tău.', analize: [
+      { w: 'al meu', cap: ['este', 'Caietul'], tip: 'ternar', q: 'al cui este caietul?', fisa: [['Felul', 'pronume posesiv'], ['Cazul', 'nominativ'], ['Funcția', 'nume predicativ']] },
+      { w: 'acela', cap: 'e', tip: 'inter', q: 'cine?', fisa: [['Felul', 'pronume demonstrativ de depărtare'], ['Cazul', 'nominativ'], ['Funcția', 'subiect']] },
+      { w: 'de alături', cap: 'acela', q: 'care?', fisa: [['Partea de vorbire', 'adverb (cu prepoziția „de”)'], ['Funcția', 'atribut adverbial']], nota: 'Încă un pronume-centru: „acela” e determinat de „de alături”.' },
+    ] },
+  ],
+  provocare: [
+    { text: 'Nimeni n-|a răspuns la întrebarea aceluia.', analize: [
+      { w: 'Nimeni', cap: 'a răspuns', tip: 'inter', q: 'cine?', fisa: [['Felul', 'pronume negativ'], ['Cazul', 'nominativ'], ['Funcția', 'subiect']] },
+      { w: 'aceluia', cap: 'întrebarea', q: 'a cui?', fisa: [['Felul', 'pronume demonstrativ'], ['Cazul', 'genitiv'], ['Funcția', 'atribut pronominal genitival']] },
+    ] },
+    { text: 'Ce ai văzut? Discutăm despre voi.', analize: [
+      { w: 'Ce', cap: 'ai văzut', q: 'ce?', fisa: [['Felul', 'pronume interogativ'], ['Cazul', 'acuzativ'], ['Funcția', 'complement direct']] },
+      { w: 'despre voi', cap: 'Discutăm', q: 'despre cine?', fisa: [['Felul', 'pronume personal'], ['Cazul', 'acuzativ'], ['Funcția', 'complement prepozițional']] },
+    ] },
+    { text: 'Actorul pare același.', analize: [
+      { w: 'același', cap: ['pare', 'Actorul'], tip: 'ternar', q: 'cum pare actorul?', fisa: [['Felul', 'pronume demonstrativ de identitate'], ['Cazul', 'nominativ'], ['Funcția', 'nume predicativ']] },
+    ] },
+    { text: 'Le-|am dat alor săi biletele, iar ea stă lângă oricine.', analize: [
+      { w: ['Le-', 'alor săi'], cap: 'am dat', q: 'cui?', fisa: [['Felul', 'pronume posesiv (dublat de <i>le-</i>)'], ['Cazul', 'dativ'], ['Funcția', 'complement indirect']] },
+      { w: 'oricine', cap: 'stă', q: 'unde?', fisa: [['Felul', 'pronume nehotărât'], ['Cazul', 'acuzativ (cu prepoziția „lângă”)'], ['Funcția', 'circumstanțial de loc']] },
+    ] },
+    { text: 'Unul dintre ei a întârziat.', analize: [
+      { w: 'dintre ei', cap: 'Unul', q: 'unul dintre cine?', fisa: [['Felul', 'pronume personal'], ['Cazul', 'acuzativ'], ['Funcția', 'atribut pronominal prepozițional']] },
+    ] },
+  ],
+  functii: ['subiect', 'nume predicativ', 'complement direct', 'complement indirect', 'complement prepozițional', 'atribut pronominal genitival', 'atribut pronominal prepozițional', 'circumstanțial de loc'],
+  nota: 'Săgeți cu vârf la ambele capete: subiectul și predicatul se cer unul pe altul. Două săgeți spre același cuvânt: numele predicativ depinde și de verb, și de subiect. Desenul e doar un ajutor; la test scrii felul, cazul și funcția.',
+});
+</script>
