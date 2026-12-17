@@ -63,4 +63,4 @@ După fiecare salvare, GitHub reface pagina singur. Ca să vezi dacă a mers, de
 
 ## Câte vizite are site-ul
 
-Vizitele se numără cu GoatCounter (gratuit, fără cookie-uri, deci fără bannerul „Acceptați cookie-urile”). Le vezi la https://lacatudu.goatcounter.com după ce intri în cont: câte vizite au fost pe zi și ce pagini s-au deschis. Nu trebuie să faci nimic pentru paginile noi: generatorul pune singur codul GoatCounter în fiecare pagină, inclusiv în proiectele noi.
+Vizitele se numără cu GoatCounter (gratuit, fără cookie-uri, deci fără bannerul „Acceptați cookie-urile”). Le vezi la https://lacatusu.goatcounter.com după ce intri în cont: câte vizite au fost pe zi și ce pagini s-au deschis. Nu trebuie să faci nimic pentru paginile noi: generatorul pune singur codul GoatCounter în fiecare pagină, inclusiv în proiectele noi.

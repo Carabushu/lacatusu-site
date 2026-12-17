@@ -11,7 +11,7 @@ scriptul vechi e înlocuit peste tot. Panoul cu vizitele: https://<COD>.goatcoun
 import re
 from pathlib import Path
 
-COD = 'lacatudu'
+COD = 'lacatusu'
 SCRIPT = f'<script data-goatcounter="https://{COD}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
 VECHI = re.compile(r'<script data-goatcounter="[^"]*" async src="//gc\.zgo\.at/count\.js"></script>\n?')
 ROOT = Path(__file__).resolve().parent.parent
