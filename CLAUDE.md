@@ -52,6 +52,7 @@ python3 tools/build.py
 
 - Motorul comun `invata-altfel/analiza.js` (`analiza(lab, cfg)`): propoziții cu cuvinte atingibile; la atingere apar săgeata de la cuvântul de care depinde (cu întrebarea pe ea) și fișa de analiză rând cu rând (felul, persoana, numărul, cazul, funcția). Mod „Provocare”: elevul atinge cuvântul de care depinde, apoi alege funcția. Instrucțiunile sunt în capul fișierului (`|` = cuvinte lipite cu cratimă, `tip: 'inter'` subiect ↔ predicat, `tip: 'ternar'` nume predicativ, `cap: null` fără funcție).
 - Exemple: `continut/romana-7/pronumele-personal.analiza.html`, `combinatii-pronume.analiza.html`, `numeralul.analiza.html`, `adverbul.analiza.html`. Propozițiile sunt create pentru exercițiu (sau citate scurte deja folosite în lecție).
+- Alte animații la română (SVG simplu, script inline): `structura-dramatic.scena.html` (didascaliile jucate pe o scenă), `spatiul-timpul.muntele.html` (momentele subiectului, ordinea povestirii), `textul-dramatic.labirint.html`, `semnificatii-loturi.roata.html` (roata Fortunei); 3D: `arta-spectacolului.teatru3d.html` (teatrul, cine lucrează unde; listă de butoane ca rezervă fără WebGL).
 
 ## Structură
 

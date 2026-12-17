@@ -1,0 +1,69 @@
+<style>#lab-roata .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}#lab-roata svg text{font-family:system-ui,sans-serif}#lab-roata .rot{transition:transform 1.2s cubic-bezier(.3,.1,.2,1)}#lab-roata .sec{cursor:pointer}#lab-roata .sec:focus{outline:none}#lab-roata .sec:focus-visible path{stroke-width:3;stroke-opacity:1}#lab-roata .sec:hover path,#lab-roata .sec.on path{fill-opacity:.35}@media(prefers-reduced-motion:reduce){#lab-roata .rot{transition:none}}</style>
+<div class="lab" id="lab-roata" style="clear:both">
+<h3>Laborator: Lefter pe roata norocului</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: unde e Lefter pe roată?</button></div>
+<svg viewBox="0 0 400 320" role="img" aria-label="Roata norocului, care se învârte în sensul acelor de ceasornic: în stânga urcă, sus e cel norocos, în dreapta coboară, jos e cel fără noroc; Lefter stă pe marginea roții">
+<rect x="0" y="0" width="400" height="320" rx="10" fill="var(--bg)"/>
+<g class="secs"></g>
+<g class="rot" style="transform-origin:200px 160px"><g transform="translate(200 160) scale(.84) translate(-200 -160)">
+<circle cx="200" cy="160" r="92" fill="none" stroke="#8b5a2b" stroke-width="10"/>
+<g stroke="#8b5a2b" stroke-width="5"><line x1="200" y1="68" x2="200" y2="252"/><line x1="108" y1="160" x2="292" y2="160"/><line x1="135" y1="95" x2="265" y2="225"/><line x1="265" y1="95" x2="135" y2="225"/></g>
+<g class="rot" data-el="drept" style="transform-origin:108px 160px"><circle cx="108" cy="143" r="9" fill="#e8c39e" stroke="#333" stroke-width="1.5"/><rect x="100" y="151" width="16" height="18" rx="5" fill="#333"/><path d="M97 136H119M101 136V126H115V136" stroke="#111" stroke-width="3" fill="#111"/></g>
+</g></g>
+<g><circle cx="200" cy="160" r="26" fill="#e9dcc3" stroke="#8b5a2b" stroke-width="3"/><circle cx="200" cy="155" r="13" fill="#e8c39e" stroke="#333"/><rect x="186" y="149" width="28" height="6" fill="#b3261e"/><text x="200" y="182" text-anchor="middle" font-size="9" fill="#6b4a2f">Fortuna</text></g>
+</svg>
+<div class="ctrl"><button data-roteste>Învârte roata ↻</button><button data-reset>Din nou</button></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Lefter e omulețul cu joben. Desen făcut pentru lecție, după roțile norocului din cărțile medievale. Inscripțiile latine (<i>regnabo</i> = voi domni, <i>regno</i> = domnesc, <i>regnavi</i> = am domnit, <i>sum sine regno</i> = sunt fără domnie) <b>nu se cer la test</b>; sursa: <a href="https://en.wikipedia.org/wiki/Rota_Fortunae">Rota Fortunae, Wikipedia</a>. La test se cere ce simbolizează roata: cine e sus azi poate fi jos mâine.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-roata'), out = lab.querySelector('.out'), rot = lab.querySelector('svg > .rot'), drept = lab.querySelector('[data-el="drept"]');
+// sectoarele: 0 urcă (stânga), 1 sus, 2 coboară (dreapta), 3 jos
+const S = [['urcă', 'regnabo', 180], ['sus', 'regno', 270], ['coboară', 'regnavi', 0], ['jos', 'sum sine regno', 90]];
+const cx = 200, cy = 160, r1 = 86, r2 = 142, rad = g => g * Math.PI / 180;
+lab.querySelector('.secs').innerHTML = S.map((s, i) => { const a = s[2], a0 = rad(a - 45), a1 = rad(a + 45), p = (r, t) => `${cx + r * Math.cos(t)} ${cy + r * Math.sin(t)}`;
+  const lx = cx + 116 * Math.cos(rad(a)), ly = cy + 128 * Math.sin(rad(a));
+  return `<g class="sec" data-s="${i}" role="button" tabindex="0" aria-label="${s[0]}"><path d="M${p(r1, a0)}A${r1} ${r1} 0 0 1 ${p(r1, a1)}L${p(r2, a1)}A${r2} ${r2} 0 0 0 ${p(r2, a0)}Z" fill="var(--acc)" fill-opacity=".12" stroke="var(--acc)" stroke-opacity=".3"/><text x="${lx}" y="${ly - (a === 90 ? -4 : 2)}" text-anchor="middle" font-size="14" font-weight="800" fill="var(--acc)">${s[0].toUpperCase()}</text><text x="${lx}" y="${ly + (a === 90 ? 14 : 15)}" text-anchor="middle" font-size="10" font-style="italic" fill="var(--mute)">${s[1]}</text></g>`; }).join('');
+// pașii poveștii: unde e Lefter (sectorul) și ce se întâmplă
+const P = [
+  [3, 'La început, Lefter e <b>jos</b>: funcționar mărunt, „fără noroc”. Trei zile caută biletele câștigătoare și nu le găsește.'],
+  [0, 'Roata <b>urcă</b>: Lefter găsește biletele în sertar. Bogăția pare sigură.'],
+  [1, 'Lefter e <b>sus</b>: se vede bogat și liber și își dă demisia.'],
+  [2, 'Roata <b>coboară</b>: la bancă află că numerele au câștigat „viceversa”, fiecare la cealaltă loterie.'],
+  [3, 'Din nou <b>jos</b>: fără bani, fără slujbă, scos din bancă de poliție. Fortuna e <b>oarbă</b>: nu se uită cui dă și cui ia.'],
+];
+let pas = 0, unghi = -90, mode = 'ex';
+// Lefter stă pe roată în stânga (180°) când roata e la 0; sectorul s cere unghiul roții = S[s][2] - 180
+function pune(s, anim = true) {
+  let tinta = S[s][2] - 180; while (tinta < unghi - 1) tinta += 360;
+  if (!anim) unghi = tinta;
+  unghi = tinta;
+  rot.style.transform = `rotate(${unghi}deg)`; drept.style.transform = `rotate(${-unghi}deg)`;
+  lab.querySelectorAll('.sec').forEach(g => g.classList.toggle('on', +g.dataset.s === s));
+}
+function arataPas() { pune(P[pas][0]); out.innerHTML = `<b>${pas + 1}/${P.length}.</b> ${P[pas][1]}`; }
+lab.querySelector('[data-roteste]').addEventListener('click', () => { if (mode !== 'ex') return; if (pas < P.length - 1) { pas++; arataPas(); } else out.innerHTML += '<br>Roata s-a învârtit o dată, într-o singură dimineață: <b>cine e sus azi poate fi jos mâine</b>.'; });
+lab.querySelector('[data-reset]').addEventListener('click', () => { if (mode === 'ex') { pas = 0; arataPas(); } else porneste(); });
+// Provocare
+const Q = [['Lefter își dă demisia, sigur că e bogat.', 1], ['Lefter găsește biletele în sertar.', 0], ['La bancă află că numerele au câștigat „viceversa”.', 2], ['Lefter e scos din bancă de poliție, fără bani și fără slujbă.', 3], ['Soții Popescu caută trei zile biletele și nu le găsesc.', 3]];
+let qi = 0, scor = 0, miss = false;
+function porneste() { qi = 0; scor = 0; pune(3); lab.querySelectorAll('.sec').forEach(g => g.classList.remove('on')); intreaba(); }
+function intreaba() { miss = false; out.innerHTML = qi >= Q.length ? `<b>Gata: ${scor} din ${Q.length} din prima încercare.</b>` : `${qi + 1}/${Q.length}. <b>${Q[qi][0]}</b><br>Unde e Lefter pe roată? Atinge partea potrivită.`; }
+function atinge(s) {
+  if (mode === 'ex') { out.innerHTML = { 0: '<b>Urcă</b> (stânga): norocul vine. Lefter, când găsește biletele.', 1: '<b>Sus</b>: norocosul. Lefter, când își dă demisia.', 2: '<b>Coboară</b> (dreapta): norocul pleacă. Lefter, la bancă.', 3: '<b>Jos</b>: fără noroc. Lefter, la început și la final.' }[s]; lab.querySelectorAll('.sec').forEach(g => g.classList.toggle('on', +g.dataset.s === s)); return; }
+  if (qi >= Q.length) return;
+  if (Q[qi][1] === s) { if (!miss) scor++; pune(s); qi++; const m = `<span style="color:var(--good)">✔ Corect:</span> ${S[s][0]}.<br>`; intreaba(); out.innerHTML = m + out.innerHTML; }
+  else { miss = true; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> Gândește-te: în momentul acesta, norocul lui Lefter crește, e la maximum, scade sau e la minimum? <b>${Q[qi][0]}</b>`; }
+}
+const secs = lab.querySelector('.secs');
+secs.addEventListener('click', e => { const g = e.target.closest('.sec'); if (g) atinge(+g.dataset.s); });
+secs.addEventListener('keydown', e => { const g = e.target.closest('.sec'); if (g && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); atinge(+g.dataset.s); } });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  mode = b.dataset.m; lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  lab.querySelector('[data-roteste]').disabled = mode !== 'ex';
+  if (mode === 'joc') porneste(); else { pas = 0; arataPas(); }
+}));
+arataPas();
+}
+</script>

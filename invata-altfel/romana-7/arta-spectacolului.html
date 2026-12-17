@@ -123,6 +123,188 @@ lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => 
 }
 </script>
 
+<div class="lab" id="lab-teatru3d">
+<h3>Laborator 3D: în culisele spectacolului</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="prov" aria-pressed="false">Provocare: cine face asta?</button></div>
+<div class="grid">
+<div>
+<div class="scena3d" role="img" aria-label="Model 3D al unui teatru: scena cu decor de rafturi cu cărți, cortina roșie, reflectoarele de deasupra, boxele, masa cu recuzită, doi actori, culisele cu costume și oglinda de machiaj, sala cu scaune, masa regizorului și cabina tehnică din spatele sălii"></div>
+<p style="margin:8px 0 0"><button data-cortina>Lasă cortina</button> <button data-lumina>Lumina scade</button></p>
+</div>
+<div>
+<div class="out" aria-live="polite"></div>
+<p style="margin:10px 0 4px;font-size:14px;color:var(--mute)">Atinge un loc pe model sau alege de aici:</p>
+<div class="locuri" style="display:flex;flex-wrap:wrap;gap:6px"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Trage peste model ca să-l rotești. Teatru simplificat, desenat pentru această lecție, cu decorul piesei lui Vișniec. Ce cere testul: <b>oamenii</b> care fac spectacolul și ce face fiecare (tabelul de mai sus). Cuvintele <i>culise</i>, <i>reflector</i>, <i>cabină tehnică</i> nu se cer la test.</p>
+</div>
+<script type="module">
+import { scena3d } from '../lab3d.js';
+const lab = document.getElementById('lab-teatru3d'), out = lab.querySelector('.out'), loc = lab.querySelector('.locuri');
+const btC = lab.querySelector('[data-cortina]'), btL = lab.querySelector('[data-lumina]');
+const Z = {
+  act: ['actorii', '<b>Actorii</b> interpretează personajele: le dau voce, chip și gesturi. Același personaj arată altfel cu fiecare actor care îl joacă.'],
+  sce: ['decorul', 'Decorul (aici: rafturile cu cărți și ferestrele care plutesc) îl desenează <b>scenograful</b>, sub îndrumarea regizorului. Tot el desenează și costumele.'],
+  lum: ['reflectoarele', 'Reflectoarele de deasupra scenei sunt treaba <b>tehnicianului de lumini</b>: el aprinde, stinge și colorează luminile în timpul reprezentației.'],
+  sun: ['boxele', 'Prin boxe se aud muzica și efectele sonore (ploaie, tunet, pași). De ele se ocupă <b>tehnicianul de sunet</b>.'],
+  cab: ['cabina tehnică', 'Din cabina din spatele sălii, <b>tehnicianul de lumini</b> și <b>tehnicianul de sunet</b> urmăresc spectacolul și dau comenzile la momentul potrivit.'],
+  rec: ['masa cu obiecte', 'Masa, scaunul, cărțile, umbrela: toate obiectele folosite pe scenă sunt <b>recuzita</b>. Le procură și le păstrează <b>recuzitorul</b>.'],
+  cos: ['costumele', 'În culise stau costumele. Le realizează <b>costumierul</b>, după modelul desenat de scenograf.'],
+  mac: ['oglinda de machiaj', 'La oglinda cu becuri, <b>machieurul</b> îi machiază pe actori înainte să intre în scenă.'],
+  reg: ['masa regizorului', 'La repetiții, <b>regizorul</b> stă de obicei în sală, ca să vadă spectacolul așa cum îl vor vedea spectatorii. El propune interpretarea piesei, alege actorii, îi îndrumă și aprobă decorul, costumele, sunetul și luminile.'],
+  spe: ['sala', 'În sală stau <b>spectatorii</b>. Nu spun replici, dar sunt <b>receptori activi</b>: râd, aplaudă, se emoționează. Uneori personajele li se adresează direct („către spectatori”).'],
+  scn: ['scena', '<b>Scena</b> e locul unde joacă actorii. Când spectacolul are dansuri sau mișcări ritmice, <b>coregraful</b> îi învață aici pe actori.'],
+  cor: ['cortina', 'Cortina se deschide la început și se lasă la final. Într-o piesă cu mai multe acte, între acte se lasă cortina și e pauză.'],
+  cul: ['culisele', 'Culisele sunt părțile scenei pe care publicul nu le vede. Aici actorii așteaptă să intre în scenă.'],
+};
+const START = 'Atinge un loc din teatru: afli ce este și <b>cine</b> lucrează acolo.';
+let s = null, mode = 'ex', grupuri = {}, cortina = { t: 0, tinta: 0 }, lumina = { t: 1, tinta: 1 }, con = null, spoturi = [];
+loc.innerHTML = Object.keys(Z).map(k => `<button data-k="${k}" style="min-height:38px;padding:4px 10px;font-size:14px">${Z[k][0]}</button>`).join('');
+
+const PROV = [
+  ['„<i>Lumina scade, parcă intrăm într-un vis…</i>”', ['lum', 'cab'], 'Lumina o schimbă <b>tehnicianul de lumini</b> (de la reflectoare, cu comenzi din cabina tehnică).'],
+  ['„<i>Acest moment de vis poate fi acompaniat cu muzică.</i>”', ['sun', 'cab'], 'Muzica o pornește <b>tehnicianul de sunet</b>; se aude prin boxe.'],
+  ['„<i>Decor: câteva cărți agățate cu fire invizibile de plafon…</i>”', ['sce'], 'Decorul îl desenează <b>scenograful</b>.'],
+  ['„<i>Eliza scoate umbrela, o deschide.</i>” De unde vine umbrela?', ['rec'], 'Umbrela e un obiect de recuzită: o pregătește <b>recuzitorul</b>.'],
+  ['„<i>Radu intră îmbrăcat cu o pelerină udă de ploaie.</i>”', ['cos'], 'Pelerina e un costum: o face <b>costumierul</b>, după desenul scenografului.'],
+  ['„<i>Faunul are barbă și sprâncene groase.</i>”', ['mac'], 'Barba și sprâncenele se fac la oglindă, de către <b>machieur</b>.'],
+  ['Cine hotărăște cum se joacă toată piesa și îi alege pe actori?', ['reg'], '<b>Regizorul</b>: el are viziunea întregului spectacol.'],
+  ['„<i>RADU (către spectatori) – Iată ce vă propun…</i>” Cui îi vorbește Radu?', ['spe'], 'Replica e adresată <b>spectatorilor</b>, din sală: al doilea plan al comunicării, actor → public.'],
+  ['„<i>Sfârșitul spectacolului.</i>” Ce se lasă la final?', ['cor'], '<b>Cortina</b> se lasă la sfârșitul spectacolului (și între acte).'],
+];
+let pi = 0, scor = 0, gresit = false;
+
+function marcheaza(k) {
+  loc.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === k));
+  for (const g in grupuri) grupuri[g].traverse(o => { if (o.material && o.material.emissive) o.material.emissive.setHex(g === k ? 0x8a5a00 : 0x000000); });
+}
+function alege(k) {
+  if (!Z[k]) return;
+  marcheaza(k);
+  if (mode === 'ex') { out.innerHTML = `<b style="text-transform:capitalize">${Z[k][0]}</b>. ${Z[k][1]}`; return; }
+  if (pi >= PROV.length) return;
+  const P = PROV[pi];
+  if (P[1].includes(k)) {
+    if (!gresit) scor++;
+    out.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${P[2]}<br><button data-urm style="margin-top:8px">${pi + 1 < PROV.length ? 'Următoarea indicație →' : 'Vezi scorul'}</button>`;
+    out.querySelector('[data-urm]').onclick = () => { pi++; arataProv(); };
+  } else { gresit = true; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> La ${Z[k][0]} nu se face asta. Citește din nou: ${P[0]}`; }
+}
+function arataProv() {
+  marcheaza(null);
+  if (pi >= PROV.length) { out.innerHTML = `<b>Gata: ${scor} din ${PROV.length} din prima încercare.</b> Apasă din nou „Provocare” ca să reiei.`; return; }
+  gresit = false;
+  out.innerHTML = `<b>${pi + 1}/${PROV.length}.</b> ${PROV[pi][0]}<br>Atinge locul unde lucrează omul care se ocupă de asta.`;
+}
+loc.addEventListener('click', e => { const b = e.target.closest('[data-k]'); if (b) alege(b.dataset.k); });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  mode = b.dataset.m; lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (mode === 'prov') { pi = 0; scor = 0; arataProv(); } else { marcheaza(null); out.innerHTML = START; }
+}));
+btC.addEventListener('click', () => { cortina.tinta = cortina.tinta ? 0 : 1; btC.textContent = cortina.tinta ? 'Ridică cortina' : 'Lasă cortina'; if (!s) cortina.t = cortina.tinta; });
+btL.addEventListener('click', () => { lumina.tinta = lumina.tinta ? 0.15 : 1; btL.textContent = lumina.tinta < 1 ? 'Lumina crește' : 'Lumina scade'; if (!s) lumina.t = lumina.tinta;
+  if (mode === 'ex') { marcheaza('lum'); out.innerHTML = (lumina.tinta < 1 ? 'Lumina scade.' : 'Lumina crește.') + ' ' + Z.lum[1]; } });
+out.innerHTML = START;
+
+function construieste(sc) {
+  const { THREE, root } = sc;
+  root.rotation.set(0.55, -0.5, 0);
+  const M = (c, o = {}) => new THREE.MeshStandardMaterial({ color: c, roughness: 0.75, ...o });
+  const box = (g, w, h, d, x, y, z, c) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), M(c)); m.position.set(x, y, z); g.add(m); return m; };
+  const cil = (g, r, h, x, y, z, c, r2 = r) => { const m = new THREE.Mesh(new THREE.CylinderGeometry(r2, r, h, 16), M(c)); m.position.set(x, y, z); g.add(m); return m; };
+  const grup = k => { const g = new THREE.Group(); g.userData.k = k; root.add(g); grupuri[k] = g; return g; };
+  const lume = new THREE.Group(); root.add(lume); lume.position.set(0, -1.5, -2.5);
+  // ca să rămână totul centrat, mutăm grupurile în lume
+  const G = k => { const g = grup(k); root.remove(g); lume.add(g); return g; };
+
+  // scena (podeaua) și culisele
+  const scn = G('scn');
+  box(scn, 16, 0.6, 7, 0, 0, -0.5, 0x6b4a2f);
+  const sc0 = G('cul');
+  [-6.6, 6.6].forEach(x => [-2.8, 0.2].forEach(z => box(sc0, 0.15, 5, 1.4, x, 2.8, z, 0x22252b)));
+  // decorul: rafturi cu cărți și rame de ferestre
+  const dec = G('sce');
+  [-3.2, 0, 3.2].forEach(x => {
+    box(dec, 2.6, 4.6, 0.5, x, 2.6, -3.6, 0x8b5a2b);
+    for (let r = 0; r < 4; r++) for (let i = 0; i < 6; i++) box(dec, 0.3, 0.75, 0.3, x - 1 + i * 0.4, 0.95 + r * 1.1, -3.3, [0xc1121f, 0x0b4f8a, 0x1e6b3a, 0xe0a800, 0x5a2d91][(i + r) % 5]);
+  });
+  [[-1.6, 5.4], [1.8, 5.8]].forEach(([x, y]) => { const f = new THREE.Mesh(new THREE.TorusGeometry(0.55, 0.07, 6, 4), M(0xf2f2f2)); f.rotation.z = Math.PI / 4; f.position.set(x, y, -2.4); dec.add(f); });
+  // recuzita: masă, scaun, cărți
+  const rec = G('rec');
+  box(rec, 1.8, 0.12, 1, -3.4, 1.4, 0.4, 0x9c6b3e); [[-4.1, 0], [-2.7, 0], [-4.1, 0.8], [-2.7, 0.8]].forEach(([x, z]) => box(rec, 0.1, 1.1, 0.1, x, 0.85, z, 0x9c6b3e));
+  box(rec, 0.5, 0.15, 0.4, -3.6, 1.55, 0.4, 0xc1121f); box(rec, 0.45, 0.12, 0.35, -3.0, 1.52, 0.5, 0x0b4f8a);
+  box(rec, 0.7, 0.08, 0.7, -2.1, 0.95, 0.5, 0x9c6b3e); box(rec, 0.7, 0.8, 0.08, -2.1, 1.35, 0.85, 0x9c6b3e);
+  // actorii
+  const act = G('act');
+  [[0.8, 0xe0a800], [2.4, 0x2f7d6d]].forEach(([x, c]) => { cil(act, 0.38, 1.6, x, 1.1, 0.4, c, 0.25); const h = new THREE.Mesh(new THREE.SphereGeometry(0.3, 16, 12), M(0xe8c39e)); h.position.set(x, 2.25, 0.4); act.add(h); });
+  // cortina și cadrul ei
+  const cor = G('cor');
+  box(cor, 0.5, 7, 0.5, -7.6, 3.5, 3, 0x7a1d1d); box(cor, 0.5, 7, 0.5, 7.6, 3.5, 3, 0x7a1d1d); box(cor, 15.7, 0.8, 0.5, 0, 6.8, 3, 0x7a1d1d);
+  const pS = new THREE.Group(), pD = new THREE.Group(); pS.position.set(-7.3, 0, 3.3); pD.position.set(7.3, 0, 3.3); cor.add(pS, pD);
+  const pnz = (g, sgn) => { const m = new THREE.Mesh(new THREE.BoxGeometry(7.3, 6.3, 0.12), M(0xb3261e)); m.position.set(sgn * 3.65, 3.45, 0); g.add(m); return m; };
+  const cS = pnz(pS, 1), cD = pnz(pD, -1);
+  sc.cort = t => { const w = 1 - 0.86 * (1 - t); pS.scale.x = w; pD.scale.x = w; };
+  // reflectoarele și lumina
+  const lum = G('lum');
+  const bara = cil(lum, 0.1, 15, 0, 7.8, 1.6, 0x333333); bara.rotation.z = Math.PI / 2;
+  [-4.5, -1.5, 1.5, 4.5].forEach(x => { const sp = cil(lum, 0.35, 0.7, x, 7.3, 1.6, 0x222222, 0.22); sp.rotation.x = 0.5; const l = new THREE.Mesh(new THREE.CircleGeometry(0.3, 16), new THREE.MeshBasicMaterial({ color: 0xffe9a8 })); l.position.set(x, 7.0, 1.78); l.rotation.x = Math.PI / 2 + 0.5; lum.add(l); spoturi.push(l); });
+  con = new THREE.Mesh(new THREE.ConeGeometry(2.4, 6.6, 24, 1, true), new THREE.MeshBasicMaterial({ color: 0xffe9a8, transparent: true, opacity: 0.16, depthWrite: false, side: THREE.DoubleSide }));
+  con.position.set(1.5, 3.9, 0.6); lume.add(con);
+  // boxele
+  const sun = G('sun');
+  [-8.6, 8.6].forEach(x => { box(sun, 0.9, 1.6, 0.8, x, 1.1, 2.4, 0x15171c); const m = new THREE.Mesh(new THREE.CircleGeometry(0.28, 16), M(0x555a66)); m.position.set(x, 1.2, 2.81); sun.add(m); });
+  // culise: costume și oglinda de machiaj
+  const cos = G('cos');
+  cil(cos, 0.05, 2.6, 7.6, 1.6, -2.6, 0x888888); cil(cos, 0.05, 2.6, 7.6, 1.6, -0.6, 0x888888);
+  const tb = cil(cos, 0.05, 2, 7.6, 2.9, -1.6, 0x888888); tb.rotation.x = Math.PI / 2;
+  [0xc1121f, 0x0b4f8a, 0x1e6b3a, 0xe0a800].forEach((c, i) => box(cos, 0.15, 1.3, 0.38, 7.6, 2.15, -2.3 + i * 0.47, c));
+  const mac = G('mac');
+  box(mac, 0.15, 1.5, 1.6, -7.8, 2.4, -1.6, 0xdfe7ee);
+  for (let i = 0; i < 5; i++) [-2.5, -0.7].forEach(z => { const b = new THREE.Mesh(new THREE.SphereGeometry(0.09, 8, 6), new THREE.MeshBasicMaterial({ color: 0xfff1b8 })); b.position.set(-7.7, 1.75 + i * 0.33, z); mac.add(b); });
+  box(mac, 0.8, 0.1, 1.6, -7.5, 1.4, -1.6, 0x9c6b3e);
+  // sala: scaune
+  const spe = G('spe');
+  box(spe, 16, 0.2, 9, 0, -0.35, 8.5, 0x3d2a2a);
+  for (let r = 0; r < 4; r++) for (let i = 0; i < 9; i++) { if (r === 1 && (i === 4)) continue; const x = -6 + i * 1.5, z = 6 + r * 1.6, y = r * 0.25;
+    box(spe, 1.1, 0.5, 0.9, x, y, z, 0x9b1c2c); box(spe, 1.1, 0.8, 0.2, x, y + 0.5, z + 0.45, 0x9b1c2c); }
+  // masa regizorului (în sală, între rânduri)
+  const reg = G('reg');
+  box(reg, 1.8, 0.12, 0.9, 0, 0.95, 7.6, 0x2b2b2b); box(reg, 0.12, 0.9, 0.12, -0.8, 0.5, 7.6, 0x2b2b2b); box(reg, 0.12, 0.9, 0.12, 0.8, 0.5, 7.6, 0x2b2b2b);
+  cil(reg, 0.05, 0.6, 0.6, 1.3, 7.6, 0x444444); const lamp = new THREE.Mesh(new THREE.SphereGeometry(0.14, 10, 8), new THREE.MeshBasicMaterial({ color: 0xfff1b8 })); lamp.position.set(0.6, 1.62, 7.6); reg.add(lamp);
+  // cabina tehnică (în spatele sălii)
+  const cab = G('cab');
+  box(cab, 4, 2.2, 1.6, 0, 2.6, 13.4, 0x2a2f3a);
+  const geam = new THREE.Mesh(new THREE.PlaneGeometry(3.2, 0.9), new THREE.MeshBasicMaterial({ color: 0x7fb8dd })); geam.position.set(0, 2.9, 12.59); geam.rotation.y = Math.PI; cab.add(geam);
+  // userData pe fiecare mesh pentru atingere
+  for (const k in grupuri) grupuri[k].traverse(o => { o.userData.k = k; });
+}
+
+s = await scena3d(lab.querySelector('.scena3d'), {
+  distanta: 26, fov: 40, autoRotire: 0, setup: construieste,
+  frame(sc, dt) {
+    const v = Math.min(1, (dt || 0.05) * 3);
+    cortina.t += (cortina.tinta - cortina.t) * v; lumina.t += (lumina.tinta - lumina.t) * v;
+    sc.cort(cortina.t);
+    if (con) { con.material.opacity = 0.16 * lumina.t; spoturi.forEach(l => l.material.color.setScalar(0.3 + 0.7 * lumina.t)); }
+  },
+});
+if (!s) btC.parentNode.style.display = 'none';
+if (s) {
+  const { THREE, camera, renderer } = s, ray = new THREE.Raycaster(), cv = renderer.domElement;
+  let jos = null;
+  cv.addEventListener('pointerdown', e => { jos = [e.clientX, e.clientY]; });
+  cv.addEventListener('pointerup', e => {
+    if (!jos || Math.hypot(e.clientX - jos[0], e.clientY - jos[1]) > 6) return;
+    const r = cv.getBoundingClientRect();
+    ray.setFromCamera(new THREE.Vector2((e.clientX - r.left) / r.width * 2 - 1, -(e.clientY - r.top) / r.height * 2 + 1), camera);
+    const h = ray.intersectObjects(Object.values(grupuri), true).find(x => x.object.userData.k && x.object.visible);
+    if (h) alege(h.object.userData.k);
+  });
+}
+</script>
+
+
 <div class="box"><h3>Exemplu rezolvat (ca în manual)</h3><p><strong>Cerință:</strong> Cine pune în aplicare indicația „<em>Lumina scade, parcă intrăm într-un vis… Acest moment de vis poate fi acompaniat cu muzică</em>”?</p>
 <p><strong>Răspuns:</strong> <strong>tehnicianul de lumini</strong> (lumina scade), <strong>tehnicianul de sunet</strong> (muzica), iar chipurile fantastice de la ferestre le pregătesc <strong>scenograful</strong> și <strong>recuzitorul</strong>. Toți lucrează după viziunea <strong>regizorului</strong>.</p></div>
 

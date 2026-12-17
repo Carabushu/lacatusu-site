@@ -108,6 +108,115 @@ lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => 
 }
 </script>
 
+<style>#lab-scena .scr{background:var(--bg);border-radius:8px;padding:8px 12px;margin:8px 0;font-size:16px;line-height:1.5}#lab-scena .scr span{border-radius:5px;padding:1px 3px;cursor:pointer}#lab-scena .scr .d{font-style:italic;color:var(--mute)}#lab-scena .scr .n{font-weight:700;letter-spacing:.03em}#lab-scena .scr .cur{background:#ffd166;color:#10131a}#lab-scena .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}#lab-scena svg text{font-family:system-ui,sans-serif}#lab-scena .fig{transition:transform .9s ease-in-out,opacity .5s}#lab-scena .an{transition:all .8s ease-in-out}@media(prefers-reduced-motion:reduce){#lab-scena .fig,#lab-scena .an{transition:none}}</style>
+<div class="lab" id="lab-scena">
+<h3>Laborator: didascaliile, jucate pe scenă</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: ce arată indicația?</button></div>
+<svg viewBox="0 0 400 230" role="img" aria-label="O scenă mică: o cameră cu o fereastră, două personaje, Ana și Vlad, și cortina roșie">
+<rect x="0" y="0" width="400" height="230" rx="10" fill="#2a1d18"/>
+<rect x="20" y="20" width="360" height="170" fill="#e9dcc3"/><rect x="20" y="170" width="360" height="40" fill="#8b5a2b"/>
+<g data-el="fer" opacity="0" class="an"><rect x="220" y="40" width="90" height="90" fill="#27406b" stroke="#fff" stroke-width="6"/><path d="M265 40V130M220 85H310" stroke="#fff" stroke-width="4"/><circle cx="292" cy="60" r="9" fill="#f5e6a8"/></g>
+<rect data-el="seara" x="20" y="20" width="360" height="190" fill="#0b1a3a" opacity="0" class="an" pointer-events="none"/>
+<polygon data-el="fascicul" points="0,0 120,-26 120,26" fill="#fff6c2" opacity="0" class="an" transform="translate(-200 140)"/>
+<g data-el="vlad" class="fig" style="transform:translate(265px,150px)" opacity="0"><rect x="-13" y="-36" width="26" height="40" rx="8" fill="#2f7d6d"/><circle cx="0" cy="-48" r="13" fill="#e8c39e"/><circle cx="-4" cy="-50" r="1.6"/><circle cx="4" cy="-50" r="1.6"/><path data-el="gv" d="M-5 -43Q0 -38 5 -43" stroke="#222" stroke-width="1.6" fill="none"/></g>
+<rect x="220" y="122" width="90" height="10" fill="#e9dcc3" opacity="0" data-el="pervaz"/>
+<g data-el="ana" class="fig" style="transform:translate(-40px,168px)"><rect x="-13" y="-40" width="26" height="42" rx="8" fill="#e0a800"/><circle cx="0" cy="-53" r="13" fill="#e8c39e"/><path d="M-13 -60Q0 -74 13 -60" stroke="#6b3b1b" stroke-width="5" fill="none"/><circle cx="-4" cy="-55" r="1.6"/><circle cx="4" cy="-55" r="1.6"/><path data-el="ga" d="M-5 -47Q0 -44 5 -47" stroke="#222" stroke-width="1.6" fill="none"/><path data-el="brate" d="M-13 -30L-22 -12M13 -30L22 -12" stroke="#e0a800" stroke-width="6" stroke-linecap="round" class="an"/></g>
+<g data-el="bula" opacity="0" class="an"><rect x="0" y="0" width="130" height="30" rx="12" fill="#fff" stroke="#222"/><text x="65" y="20" text-anchor="middle" font-size="13" fill="#111" data-el="bt">…</text></g>
+<text data-el="tunet" x="120" y="70" font-size="30" font-weight="800" fill="#ffd166" opacity="0" class="an">BUBUIE!</text>
+<g data-el="titlu" opacity="0" class="an"><rect x="140" y="88" width="120" height="36" rx="6" fill="#111" opacity=".85"/><text x="200" y="112" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">SCENA 1</text></g>
+<rect data-el="cs" x="20" y="10" width="0" height="200" fill="#b3261e" class="an"/><rect data-el="cd" x="380" y="10" width="0" height="200" fill="#b3261e" class="an"/>
+<rect x="10" y="4" width="380" height="14" rx="4" fill="#7a1d1d"/>
+<text x="200" y="224" text-anchor="middle" font-size="11" fill="#d9c9b5">spectatorii (sala)</text>
+</svg>
+<div class="ctrl"><button data-pas="-1" aria-label="Pasul anterior">◀</button><button data-tot>▶ Joacă tot</button><button data-pas="1">Pasul următor ▶</button><button data-reset>↻ De la început</button></div>
+<div class="scr"></div>
+<div class="out" aria-live="polite"></div>
+<div class="ctrl cat"></div>
+<p class="src" style="margin-bottom:0">Fragment scris pentru acest laborator, după modelul pieselor din manual. Ce cere testul: deosebirea dintre <b>replici</b> (se rostesc) și <b>didascalii</b> (nu se rostesc; le vezi și le auzi în spectacol), externe și interne.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-scena'), out = lab.querySelector('.out'), scr = lab.querySelector('.scr'), cat = lab.querySelector('.cat');
+const E = n => lab.querySelector(`[data-el="${n}"]`);
+const C = { decor: 'decorul (spațiul, timpul)', scena: 'actul sau scena', intrare: 'intrarea sau ieșirea', destinatar: 'cui îi vorbește personajul', lumina: 'sunetul și lumina', gest: 'gesturile și acțiunile', mimica: 'intonația și mimica', tacere: 'tăcerea' };
+const poz = (n, x, y) => E(n).style.transform = `translate(${x}px,${y}px)`;
+const bula = (x, y, t) => { E('bt').textContent = t; E('bula').setAttribute('transform', `translate(${x} ${y})`); E('bula').setAttribute('opacity', 1); };
+// [tip, text, categorie, explicație, acțiune]
+const L = [
+  ['d', 'Decor: o cameră cu o fereastră mare. E seară.', 'decor', 'Didascalie <b>externă</b>: arată spațiul și timpul. Scenograful face decorul, tehnicianul de lumini face „seara”.', () => { E('fer').setAttribute('opacity', 1); E('seara').setAttribute('opacity', .25); }],
+  ['d', 'SCENA 1', 'scena', 'Didascalie <b>internă</b>: anunță scena. Nu o spune nimeni; în spectacol, o vezi din schimbarea jocului.', () => { E('titlu').setAttribute('opacity', 1); setTimeout(() => E('titlu').setAttribute('opacity', 0), 1400); }],
+  ['d', '(Ana intră din stânga, cu o lanternă.)', 'intrare', 'Didascalie <b>internă</b>: arată <b>intrarea</b> personajului. Lanterna e recuzită.', () => { poz('ana', 110, 168); E('fascicul').setAttribute('transform', 'translate(122 140)'); E('fascicul').setAttribute('opacity', .55); }],
+  ['n', 'ANA'],
+  ['d', '(către spectatori)', 'destinatar', 'Didascalie <b>internă</b>: arată <b>cui îi e adresată</b> replica: publicului, din sală.', () => { poz('ana', 150, 178); E('fascicul').setAttribute('opacity', 0); }],
+  ['r', '– E cineva aici?', null, '<b>Replică</b>: e singurul lucru pe care actrița îl rostește aici. Se aude.', () => bula(90, 70, 'E cineva aici?')],
+  ['d', '(Se aude un tunet. Lumina scade.)', 'lumina', 'Didascalie <b>internă</b>: <b>sunetul</b> (tehnicianul de sunet) și <b>lumina</b> (tehnicianul de lumini).', () => { E('bula').setAttribute('opacity', 0); E('tunet').setAttribute('opacity', 1); E('seara').setAttribute('opacity', .5); setTimeout(() => E('tunet').setAttribute('opacity', 0), 1000); }],
+  ['d', '(Vlad sare de după fereastră.)', 'gest', 'Didascalie <b>internă</b>: arată o <b>acțiune</b> a personajului, o mișcare pe scenă.', () => { E('vlad').setAttribute('opacity', 1); poz('vlad', 265, 120); E('pervaz').setAttribute('opacity', 1); }],
+  ['n', 'VLAD'],
+  ['d', '(râzând)', 'mimica', 'Didascalie <b>internă</b>: arată <b>mimica</b> și tonul cu care se spune replica.', () => E('gv').setAttribute('d', 'M-6 -44Q0 -36 6 -44')],
+  ['r', '– Te-am speriat!', null, '<b>Replică</b>: se aude.', () => bula(170, 40, 'Te-am speriat!')],
+  ['d', '(Pauză. Ana tace și își încrucișează brațele.)', 'tacere', 'Didascalie <b>internă</b>: o <b>tăcere</b> și un <b>gest</b>. Și tăcerea „spune” ceva: Ana e supărată.', () => { E('bula').setAttribute('opacity', 0); E('brate').setAttribute('d', 'M-13 -30L10 -22M13 -30L-10 -22'); E('ga').setAttribute('d', 'M-5 -45Q0 -48 5 -45'); }],
+  ['n', 'ANA'],
+  ['d', '(se uită la el și zâmbește)', 'mimica', 'Didascalie <b>internă</b>: <b>mimica</b>. Supărarea a trecut.', () => { E('ga').setAttribute('d', 'M-5 -47Q0 -42 5 -47'); poz('ana', 190, 168); }],
+  ['r', '– Deloc.', null, '<b>Replică</b>. Combinată cu zâmbetul din didascalie, înțelegi că Ana glumește.', () => bula(140, 80, 'Deloc.')],
+  ['d', '(Ies amândoi prin dreapta, râzând. Cortina cade.)', 'intrare', 'Didascalie <b>internă</b>: arată <b>ieșirea</b> personajelor. Apoi cortina se lasă: sfârșitul.', () => { E('bula').setAttribute('opacity', 0); E('vlad').setAttribute('opacity', 0); poz('ana', 440, 168); setTimeout(() => { E('cs').setAttribute('width', 180); E('cd').setAttribute('width', 180); E('cd').setAttribute('x', 200); }, 700); }],
+];
+const RAND = [1, 2, 3, 6, 7, 8, 11, 12, 15];
+scr.innerHTML = L.map((l, i) => `${RAND.includes(i) ? '<br>' : ' '}<span data-i="${i}" class="${l[0]}">${l[1]}</span>`).join('').slice(1);
+const sp = [...scr.querySelectorAll('span')];
+let k = -1, mode = 'ex', tot = null, jk = 0, scor = 0, miss = false;
+function reset() {
+  clearInterval(tot); tot = null; k = -1;
+  E('fer').setAttribute('opacity', 0); E('seara').setAttribute('opacity', 0); E('fascicul').setAttribute('opacity', 0); E('fascicul').setAttribute('transform', 'translate(-200 140)');
+  E('vlad').setAttribute('opacity', 0); poz('vlad', 265, 150); E('pervaz').setAttribute('opacity', 0); poz('ana', -40, 168);
+  E('bula').setAttribute('opacity', 0); E('tunet').setAttribute('opacity', 0); E('titlu').setAttribute('opacity', 0);
+  E('cs').setAttribute('width', 0); E('cd').setAttribute('width', 0); E('cd').setAttribute('x', 380);
+  E('gv').setAttribute('d', 'M-5 -43Q0 -38 5 -43'); E('ga').setAttribute('d', 'M-5 -47Q0 -44 5 -47'); E('brate').setAttribute('d', 'M-13 -30L-22 -12M13 -30L22 -12');
+  sp.forEach(s => s.classList.remove('cur'));
+}
+function joaca(i) {
+  const l = L[i]; sp.forEach(s => s.classList.toggle('cur', +s.dataset.i === i));
+  if (l[4]) l[4]();
+  if (mode === 'ex') out.innerHTML = l[0] === 'n' ? `<b>${l[1]}</b>: numele personajului, scris cu majuscule. E tot o indicație internă: arată cine vorbește.` : l[3];
+}
+function pas(d) {
+  const t = k + d; if (t < 0 || t >= L.length) return;
+  if (d < 0) { const c = t; reset(); for (let i = 0; i <= c; i++) { k = i; if (L[i][4]) L[i][4](); } joaca(c); return; }
+  k = t; joaca(k);
+}
+lab.querySelectorAll('[data-pas]').forEach(b => b.addEventListener('click', () => { if (mode === 'ex') { clearInterval(tot); tot = null; pas(+b.dataset.pas); } }));
+lab.querySelector('[data-reset]').addEventListener('click', () => { reset(); if (mode === 'ex') out.innerHTML = START; else porneste(); });
+lab.querySelector('[data-tot]').addEventListener('click', () => { if (mode !== 'ex') return; reset(); pas(1); tot = setInterval(() => { if (k >= L.length - 1) { clearInterval(tot); tot = null; } else pas(1); }, 1900); });
+scr.addEventListener('click', e => { const s = e.target.closest('span'); if (!s || mode !== 'ex') return; clearInterval(tot); tot = null; const t = +s.dataset.i; reset(); for (let i = 0; i < t; i++) { k = i; if (L[i][4]) L[i][4](); } k = t; joaca(t); });
+const START = 'Apasă „Pasul următor” sau „Joacă tot”: fiecare <i>didascalie</i> (cu gri, între paranteze) se vede pe scenă, iar fiecare <b>replică</b> apare în balon, pentru că se aude. Poți atinge și un rând din text.';
+// Provocare: pentru fiecare didascalie, ce arată?
+const DD = L.map((l, i) => i).filter(i => L[i][2]);
+function porneste() {
+  reset(); jk = 0; scor = 0; miss = false;
+  cat.innerHTML = Object.keys(C).map(c => `<button data-c="${c}">${C[c]}</button>`).join('');
+  intreaba();
+}
+function intreaba() {
+  if (jk >= DD.length) { cat.innerHTML = ''; out.innerHTML = `<b>Gata: ${scor} din ${DD.length} din prima încercare.</b> Ai jucat toată scena doar din didascalii.`; return; }
+  const i = DD[jk]; while (k < i - 1) { k++; if (L[k][4]) L[k][4](); }
+  sp.forEach(s => s.classList.toggle('cur', +s.dataset.i === i));
+  out.innerHTML = `${jk + 1}/${DD.length}. Indicația marcată: <i>${L[i][1]}</i>. Ce arată ea? Alege de jos.`; miss = false;
+}
+cat.addEventListener('click', e => {
+  const b = e.target.closest('[data-c]'); if (!b || jk >= DD.length) return;
+  const i = DD[jk];
+  if (b.dataset.c === L[i][2]) { if (!miss) scor++; k = i; joaca(i); out.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${L[i][3]}`; jk++; setTimeout(() => { if (mode === 'joc') { const m = out.innerHTML; intreaba(); out.innerHTML = m + '<br>' + out.innerHTML; } }, 900); }
+  else { miss = true; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <i>${L[i][1]}</i> nu arată „${C[b.dataset.c]}”. Mai încearcă.`; }
+});
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  mode = b.dataset.m; lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  lab.querySelectorAll('[data-pas],[data-tot]').forEach(x => x.disabled = mode !== 'ex');
+  if (mode === 'joc') porneste(); else { cat.innerHTML = ''; reset(); out.innerHTML = START; }
+}));
+out.innerHTML = START;
+}
+</script>
+
+
 <div class="box"><h3>Exemplu rezolvat</h3><p>„ELIZA (<em>către Radu</em>) – Radu…” → <em>ELIZA</em> = indicație internă (numele personajului); <em>către Radu</em> = indicație internă (arată <strong>destinatarul replicii</strong>); <em>Radu…</em> = <strong>replică</strong>.</p>
 <p>„<em>Cei trei se grupează pentru un selfie pe care îl face Eliza.</em>” → indicație internă: arată <strong>acțiunile</strong> personajelor.</p></div>
 
