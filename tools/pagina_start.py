@@ -100,3 +100,5 @@ def build():
 
 if __name__ == '__main__':
     build()
+    import statistici
+    statistici.adauga()  # scriptul GoatCounter în toate paginile publicate

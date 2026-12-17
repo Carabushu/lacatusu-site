@@ -60,3 +60,7 @@ Exemplu de bloc:
 ### Dacă ceva nu merge
 
 După fiecare salvare, GitHub reface pagina singur. Ca să vezi dacă a mers, deschide https://github.com/Carabushu/lacatusu-site/actions : bifa verde înseamnă gata, X roșu înseamnă o greșeală în fișier. Apasă pe X și apoi pe „build”: mesajul e în română și spune ce lipsește (de exemplu „culoare trebuie să fie un cod ca "#1b7f3b", între ghilimele”). Cât timp e X roșu, site-ul rămâne cum era înainte, nu se strică. Corectează fișierul și salvează din nou, sau trimite-i lui Claude mesajul de eroare.
+
+## Câte vizite are site-ul
+
+Vizitele se numără cu GoatCounter (gratuit, fără cookie-uri, deci fără bannerul „Acceptați cookie-urile”). Le vezi la https://lacatusu.goatcounter.com după ce intri în cont: câte vizite au fost pe zi și ce pagini s-au deschis. Nu trebuie să faci nimic pentru paginile noi: generatorul pune singur codul GoatCounter în fiecare pagină, inclusiv în proiectele noi.

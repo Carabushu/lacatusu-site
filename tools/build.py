@@ -304,6 +304,8 @@ def main():
         print('materie:', mdir.name)
     (OUT / 'intrebari.js').write_text('/* Generat de tools/build.py din fișierele YAML din continut. Nu edita direct.\n   Id-urile întrebărilor nu se schimbă niciodată: de ele depinde repetarea salvată pe dispozitivele elevilor. */\nwindow.BANK = ' + json.dumps(bank, ensure_ascii=False, indent=1) + ';\nwindow.TESTE = ' + json.dumps(alltests, ensure_ascii=False) + ';\n')
     print('intrebari.js:', len(ids), 'întrebări')
+    import statistici
+    statistici.adauga()  # scriptul GoatCounter în toate paginile publicate
 
 if __name__ == '__main__':
     main()
