@@ -1,7 +1,7 @@
 {
  "proba": false,
- "actualizat": "2026-12-16T17:27+02:00",
- "ziua": "2026-12-15",
+ "actualizat": "2026-12-17T13:01+02:00",
+ "ziua": "2026-12-16",
  "meciuri": [],
  "clasamente": {
   "PD": [
@@ -4284,6 +4284,94 @@
    "sg": null,
    "so": null,
    "stare": "SCHEDULED"
+  },
+  {
+   "liga": "FL1",
+   "data": "2027-01-31T16:00+02:00",
+   "gazde": "Stade Rennais",
+   "oaspeti": "Lorient",
+   "gazde_full": "Stade Rennais FC 1901",
+   "oaspeti_full": "FC Lorient",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PL",
+   "data": "2027-01-31T16:00+02:00",
+   "gazde": "Tottenham",
+   "oaspeti": "Sunderland",
+   "gazde_full": "Tottenham Hotspur FC",
+   "oaspeti_full": "Sunderland AFC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PL",
+   "data": "2027-01-31T16:00+02:00",
+   "gazde": "Hull City",
+   "oaspeti": "Crystal Palace",
+   "gazde_full": "Hull City AFC",
+   "oaspeti_full": "Crystal Palace FC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PL",
+   "data": "2027-01-31T16:00+02:00",
+   "gazde": "Coventry City",
+   "oaspeti": "Leeds United",
+   "gazde_full": "Coventry City FC",
+   "oaspeti_full": "Leeds United FC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PL",
+   "data": "2027-01-31T16:00+02:00",
+   "gazde": "Bournemouth",
+   "oaspeti": "Fulham",
+   "gazde_full": "AFC Bournemouth",
+   "oaspeti_full": "Fulham FC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "FL1",
+   "data": "2027-01-31T18:15+02:00",
+   "gazde": "Marseille",
+   "oaspeti": "Troyes",
+   "gazde_full": "Olympique de Marseille",
+   "oaspeti_full": "ES Troyes AC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PL",
+   "data": "2027-01-31T18:30+02:00",
+   "gazde": "Man City",
+   "oaspeti": "Arsenal",
+   "gazde_full": "Manchester City FC",
+   "oaspeti_full": "Arsenal FC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "FL1",
+   "data": "2027-01-31T21:45+02:00",
+   "gazde": "Olympique Lyon",
+   "oaspeti": "Lille",
+   "gazde_full": "Olympique Lyonnais",
+   "oaspeti_full": "Lille OSC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
   }
  ]
 }
