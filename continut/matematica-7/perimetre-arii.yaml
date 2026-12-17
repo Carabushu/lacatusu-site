@@ -125,6 +125,10 @@ sectiuni:
 
     **Poligoane:** aria oricărui poligon convex se află tăindu-l în triunghiuri (de exemplu cu diagonalele dintr-un vârf) și adunând ariile lor. La fel, aria unui patrulater convex ABCD = A(ABC) + A(ACD).
 
+    Vezi cum se transformă figurile, bucată cu bucată:
+
+    [[lab decupare]]
+
     [[lab caroiaj]]
 
     [[mini]]

@@ -149,6 +149,156 @@ draw();
 }
 </script>
 
+<p>Și fără raportor: rupe cele patru colțuri ale foii și lipește-le în jurul unui punct.</p>
+<div class="lab" id="lab-colturi">
+<h3>Laborator: rupe colțurile foii</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: colțul care lipsește</button></div>
+<svg viewBox="0 0 420 260" role="img" aria-label="Animație: cele patru colțuri ale unui patrulater convex se rup și se lipesc în jurul unui punct, unde acoperă o tură completă, 360 de grade" style="max-width:600px;margin:0 auto;display:block;touch-action:none"></svg>
+<div data-ctl>
+<label style="display:block;font-size:15px">Animația: <input type="range" min="0" max="100" value="0" data-t style="width:100%;accent-color:var(--acc)"></label>
+<p style="margin:6px 0"><button data-play>▶ Rupe colțurile</button> <button data-zero>↺ Pune-le la loc</button></p>
+</div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">În Explorează poți trage de vârfurile A, B, C, D (patrulaterul rămâne convex). Unghiurile sunt măsurate de program și rotunjite la grad.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-colturi'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const sl = lab.querySelector('[data-t]'), bPlay = lab.querySelector('[data-play]');
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const redus = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+const COL = ['#c1121f', '#0f6e78', '#e9a23b', '#5a2d91'], NUME = ['A', 'B', 'C', 'D'], P = [335, 130];
+let V = [[40, 205], [205, 220], [240, 70], [85, 45]], mode = 'ex', anim = null;
+const deg = r => r * 180 / Math.PI;
+function colturi(V) {
+  const c = V.map((p, i) => {
+    const nx = V[(i + 1) % 4], pv = V[(i + 3) % 4];
+    const u = [nx[0] - p[0], nx[1] - p[1]], v = [pv[0] - p[0], pv[1] - p[1]];
+    const lu = Math.hypot(...u), lv = Math.hypot(...v);
+    const al = Math.acos(Math.max(-1, Math.min(1, (u[0] * v[0] + u[1] * v[1]) / lu / lv)));
+    const cr = u[0] * v[1] - u[1] * v[0];
+    const s0 = cr > 0 ? Math.atan2(u[1], u[0]) : Math.atan2(v[1], v[0]);
+    return { p, al, s0, min: Math.min(lu, lv) };
+  });
+  // grade rotunjite care adunate dau exact suma reală (360°)
+  const g = c.map(x => Math.round(deg(x.al))); g[3] = 360 - g[0] - g[1] - g[2];
+  c.forEach((x, i) => x.g = g[i]);
+  return c;
+}
+function convex(V) {
+  let semn = 0;
+  for (let i = 0; i < 4; i++) {
+    const a = V[i], b = V[(i + 1) % 4], c = V[(i + 2) % 4];
+    const cr = (b[0] - a[0]) * (c[1] - b[1]) - (b[1] - a[1]) * (c[0] - b[0]);
+    if (Math.abs(cr) < 800) return false;
+    if (semn && Math.sign(cr) !== semn) return false;
+    semn = Math.sign(cr);
+  }
+  return true;
+}
+const felie = (r, al) => `M0 0 L${r} 0 A${r} ${r} 0 ${al > Math.PI ? 1 : 0} 1 ${r * Math.cos(al)} ${r * Math.sin(al)} Z`;
+const usor = x => x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2;
+function desen(tt, ascuns = -1) {
+  const c = colturi(V), r = Math.max(16, Math.min(38, ...c.map(x => 0.42 * x.min)));
+  let h = `<polygon points="${V.map(p => p.join(',')).join(' ')}" fill="rgba(15,110,120,.07)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>`;
+  let cum = -90, g = '';
+  c.forEach((x, i) => {
+    const e = usor(Math.max(0, Math.min(1, tt * 4 - i)));
+    const a1 = cum; cum += deg(x.al);
+    if (i === ascuns) {
+      g += `<path d="${felie(r, x.al)}" transform="translate(${P[0]} ${P[1]}) rotate(${a1})" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/>`;
+      const m = (a1 + deg(x.al) / 2) * Math.PI / 180;
+      g += `<text x="${P[0] + (r + 16) * Math.cos(m)}" y="${P[1] + (r + 16) * Math.sin(m) + 6}" font-size="18" font-weight="700" text-anchor="middle" fill="currentColor">?</text>`;
+      return;
+    }
+    if (e > 0) h += `<path d="${felie(r, x.al)}" transform="translate(${x.p[0]} ${x.p[1]}) rotate(${deg(x.s0)})" fill="none" stroke="${COL[i]}" stroke-width="1.5" stroke-dasharray="4 4"/>`;
+    const a0 = deg(x.s0);
+    let d = ((a1 - a0) % 360 + 540) % 360 - 180;
+    const px = x.p[0] + (P[0] - x.p[0]) * e, py = x.p[1] + (P[1] - x.p[1]) * e, th = a0 + d * e;
+    g += `<path d="${felie(r, x.al)}" transform="translate(${px} ${py}) rotate(${th})" fill="${COL[i]}" fill-opacity=".8" stroke="var(--bg)" stroke-width="1.5"/>`;
+    const m = (th + deg(x.al) / 2) * Math.PI / 180;
+    g += `<text x="${px + (r * 0.62) * Math.cos(m)}" y="${py + (r * 0.62) * Math.sin(m) + 5}" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">${NUME[i]}</text>`;
+  });
+  V.forEach((p, i) => {
+    const q = V.reduce((s, v) => [s[0] + v[0] / 4, s[1] + v[1] / 4], [0, 0]), dx = p[0] - q[0], dy = p[1] - q[1], l = Math.hypot(dx, dy);
+    h += `<text x="${p[0] + dx / l * 16}" y="${p[1] + dy / l * 16 + 6}" font-size="16" font-weight="700" text-anchor="middle" fill="currentColor">${NUME[i]}</text>`;
+    if (mode === 'ex' && tt === 0) h += `<circle cx="${p[0]}" cy="${p[1]}" r="7" fill="currentColor" opacity=".55"/>`;
+  });
+  h += `<circle cx="${P[0]}" cy="${P[1]}" r="3" fill="currentColor"/>`;
+  svg.innerHTML = h + g;
+  return c;
+}
+function deseneaza() {
+  const tt = +sl.value / 100, c = desen(tt);
+  const lista = c.map((x, i) => `<span style="color:${COL[i]};font-weight:700">∢${NUME[i]} = ${x.g}°</span>`).join(' + ');
+  if (tt === 0) out.innerHTML = `${lista}. Trage de vârfuri ca să schimbi patrulaterul, apoi rupe-i colțurile.`;
+  else if (tt < 1) out.innerHTML = 'Colțurile se rup pe rând și se lipesc unul lângă altul, în jurul aceluiași punct…';
+  else out.innerHTML = `${lista} = <b>360°</b>. Cele patru colțuri acoperă exact <b>o tură completă</b> în jurul punctului, fără goluri și fără să se suprapună. Încearcă și cu alt patrulater convex: rezultatul e mereu 360°. Demonstrația e mai jos: o diagonală taie patrulaterul în două triunghiuri, 180° + 180°.`;
+}
+function opreste() { if (anim) cancelAnimationFrame(anim); anim = null; bPlay.textContent = '▶ Rupe colțurile'; }
+bPlay.addEventListener('click', () => {
+  if (anim) return opreste();
+  if (redus) { sl.value = 100; deseneaza(); return; }
+  if (+sl.value >= 100) sl.value = 0;
+  let ult = 0; bPlay.textContent = '⏸ Pauză';
+  const pas = ts => { const dt = ult ? (ts - ult) / 1000 : 0; ult = ts; sl.value = Math.min(100, +sl.value + dt * 22); deseneaza(); if (+sl.value < 100) anim = requestAnimationFrame(pas); else opreste(); };
+  anim = requestAnimationFrame(pas);
+});
+sl.addEventListener('input', () => { opreste(); deseneaza(); });
+lab.querySelector('[data-zero]').addEventListener('click', () => { opreste(); sl.value = 0; deseneaza(); });
+// tragerea vârfurilor (doar în Explorează, cu colțurile la locul lor)
+function svgPos(e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+let act = -1;
+svg.addEventListener('pointerdown', e => {
+  if (mode !== 'ex') return;
+  const q = svgPos(e); let best = -1, bd = 34;
+  V.forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } });
+  if (best < 0) return;
+  act = best; opreste(); sl.value = 0; svg.setPointerCapture(e.pointerId); e.preventDefault();
+});
+svg.addEventListener('pointermove', e => {
+  if (act < 0) return;
+  const q = svgPos(e), nou = V.slice(); nou[act] = [Math.max(15, Math.min(265, q[0])), Math.max(20, Math.min(245, q[1]))];
+  if (convex(nou)) { V = nou; deseneaza(); }
+});
+svg.addEventListener('pointerup', () => { act = -1; });
+svg.addEventListener('pointercancel', () => { act = -1; });
+// --- provocarea ---
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const rnd = (a, b) => a + Math.random() * (b - a);
+function patrulaterNou() {
+  for (;;) {
+    const W = [[rnd(25, 110), rnd(160, 240)], [rnd(160, 255), rnd(170, 240)], [rnd(170, 255), rnd(25, 110)], [rnd(25, 110), rnd(25, 100)]].map(p => p.map(Math.round));
+    if (!convex(W)) continue;
+    const c = colturi(W);
+    if (c.every(x => x.g >= 40 && x.g <= 150 && x.min > 60)) return W;
+  }
+}
+let qi = 0;
+function intreaba() {
+  V = patrulaterNou();
+  const c = desen(1, 3), d = c[3].g, a = c.slice(0, 3).map(x => x.g);
+  const o = shuffle([d, ...[d + 20, d - 20, 180 - d, 360 - d].filter((x, i, s) => x > 0 && x !== d && s.indexOf(x) === i).slice(0, 3)]);
+  out.innerHTML = `<b>Întrebarea ${qi + 1}.</b> Ai rupt trei colțuri și le-ai lipit în jurul punctului: <span style="color:${COL[0]};font-weight:700">∢A = ${a[0]}°</span>, <span style="color:${COL[1]};font-weight:700">∢B = ${a[1]}°</span>, <span style="color:${COL[2]};font-weight:700">∢C = ${a[2]}°</span>. Câte grade are colțul D, cel care umple golul?<div class="tabs" style="margin-top:8px">${o.map((x, i) => `<button data-k="${i}">${x}°</button>`).join('')}</div><div class="fb"></div>`;
+  out.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+    const fb = out.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+    const ok = o[+b.dataset.k] === d; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+    desen(1);
+    fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${d}°.`)) + ` Golul se închide doar când cele patru colțuri fac împreună o tură completă: ∢D = 360° − (${a[0]}° + ${a[1]}° + ${a[2]}°) = ${d}°. <button data-nx>Următoarea</button>`;
+    fb.querySelector('[data-nx]').onclick = () => { qi++; intreaba(); };
+  });
+}
+lab.querySelector('.tabs.mod').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  opreste(); mode = b.dataset.m;
+  b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  lab.querySelector('[data-ctl]').hidden = mode === 'pr';
+  if (mode === 'pr') intreaba(); else { V = [[40, 205], [205, 220], [240, 70], [85, 45]]; sl.value = 0; deseneaza(); }
+});
+deseneaza();
+}
+</script>
+
 <p>Ce ai văzut în laborator: oricât ai trage de vârfuri, cât timp patrulaterul rămâne convex, suma celor patru unghiuri afișate este 360°. Mai jos afli de ce. Patrulaterele din această unitate (paralelogram, dreptunghi, romb, pătrat, trapez) sunt toate <strong>convexe</strong>.</p>
 <div class="mini" data-at="convex"></div>
 

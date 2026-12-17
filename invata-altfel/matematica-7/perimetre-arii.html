@@ -123,6 +123,136 @@
 <div class="box"><h3>Teorema</h3><p><strong>Aria trapezului</strong> este produsul dintre <strong>semisuma bazelor</strong> și <strong>înălțime</strong>: <strong>A = (B + b) · h : 2</strong>.</p></div>
 <p><strong>De ce?</strong> Două trapeze identice, unul întors cu susul în jos și lipit de celălalt, formează un paralelogram cu baza B + b și înălțimea h. Trapezul este jumătate din el. Cum (B + b) : 2 este <strong>linia mijlocie</strong>, mai poți scrie: <strong>A = linia mijlocie · h</strong>.</p>
 <p><strong>Poligoane:</strong> aria oricărui poligon convex se află tăindu-l în triunghiuri (de exemplu cu diagonalele dintr-un vârf) și adunând ariile lor. La fel, aria unui patrulater convex ABCD = A(ABC) + A(ACD).</p>
+<p>Vezi cum se transformă figurile, bucată cu bucată:</p>
+<div class="lab" id="lab-decupare">
+<h3>Laborator: decupează și mută</h3>
+<div class="tabs mod"><button data-m="par" aria-pressed="true">Paralelogram</button><button data-m="tri" aria-pressed="false">Triunghi</button><button data-m="trap" aria-pressed="false">Trapez</button><button data-m="romb" aria-pressed="false">Romb</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 420 210" role="img" aria-label="Animație pe caroiaj: o figură este tăiată și o bucată se mută sau se rotește, ca să se vadă de unde vine formula ariei" style="max-width:600px;margin:0 auto;display:block"></svg>
+<div data-ctl>
+<label style="display:block;font-size:15px">Animația: <input type="range" min="0" max="100" value="0" data-t style="width:100%;accent-color:var(--acc)"></label>
+<p style="margin:6px 0"><button data-play>▶ Pornește</button> <button data-zero>↺ De la început</button></p>
+</div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Fiecare pătrățel are latura de 1 cm (aria 1 cm²).</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-decupare'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const sl = lab.querySelector('[data-t]'), bPlay = lab.querySelector('[data-play]');
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const redus = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+const U = 26, OX = 40, OY = 170; // 1 cm = 26 de puncte; originea caroiajului
+const X = x => OX + x * U, Y = y => OY - y * U;
+const pts = P => P.map(([x, y]) => `${X(x)},${Y(y)}`).join(' ');
+const VERDE = 'rgba(15,110,120,.55)', GALBEN = 'rgba(233,162,59,.85)';
+// fiecare figură: bucăți fixe și bucăți care se mută (tr) sau se rotesc cu 180° în jurul unui punct (rot)
+const FIG = {
+  par: {
+    fix: [[[2, 0], [6, 0], [8, 4], [2, 4]]], mut: [{ p: [[0, 0], [2, 0], [2, 4]], tr: [6, 0] }],
+    cote: [['baza b = 6 cm', [2, 0], [8, 0]], ['înălțimea h = 4 cm', [8, 0], [8, 4]]],
+    start: 'Paralelogramul ABCD are baza de 6 cm și înălțimea de 4 cm. Tăiem triunghiul din stânga de-a lungul înălțimii…',
+    gata: 'Triunghiul mutat în dreapta a făcut din paralelogram un <b>dreptunghi</b> cu aceeași bază și aceeași înălțime. Aria nu s-a schimbat (nu am pierdut și nu am adăugat nimic): <b>A = b · h = 6 · 4 = 24 cm²</b>. Atenție: înălțimea, nu latura oblică!',
+  },
+  tri: {
+    fix: [[[0, 0], [6, 0], [2, 4]]], rot: [{ p: [[0, 0], [6, 0], [2, 4]], c: [4, 2] }],
+    cote: [['baza b = 6 cm', [0, 0], [6, 0]], ['h = 4 cm', [8, 0], [8, 4]]],
+    start: 'Triunghiul are baza de 6 cm și înălțimea de 4 cm. Luăm o copie identică și o rotim cu 180° în jurul mijlocului unei laturi…',
+    gata: 'Cele două triunghiuri identice formează un <b>paralelogram</b> cu baza 6 cm și înălțimea 4 cm, deci cu aria 24 cm². Triunghiul este <b>jumătate</b> din el: <b>A = b · h : 2 = 6 · 4 : 2 = 12 cm²</b>.',
+  },
+  trap: {
+    fix: [[[0, 0], [7, 0], [5, 4], [2, 4]]], rot: [{ p: [[0, 0], [7, 0], [5, 4], [2, 4]], c: [6, 2] }],
+    cote: [['B + b = 7 + 3 = 10 cm', [0, 0], [10, 0]], ['h = 4 cm', [12, 0], [12, 4]]],
+    start: 'Trapezul are baza mare B = 7 cm, baza mică b = 3 cm și înălțimea h = 4 cm. Luăm o copie identică, întoarsă cu susul în jos…',
+    gata: 'Cele două trapeze formează un <b>paralelogram</b> cu baza <b>B + b = 10 cm</b> și înălțimea 4 cm (aria 40 cm²). Trapezul e jumătate: <b>A = (B + b) · h : 2 = 10 · 4 : 2 = 20 cm²</b>.',
+  },
+  romb: {
+    fix: [[[0, 2], [4, 0], [8, 2], [4, 4]]], cadru: [[0, 0], [8, 0], [8, 4], [0, 4]],
+    rot: [{ p: [[0, 0], [4, 0], [0, 2]], c: [2, 1] }, { p: [[4, 0], [8, 0], [8, 2]], c: [6, 1] }, { p: [[8, 2], [8, 4], [4, 4]], c: [6, 3] }, { p: [[4, 4], [0, 4], [0, 2]], c: [2, 3] }],
+    cote: [['d₁ = 8 cm', [0, 0], [8, 0]], ['d₂ = 4 cm', [8, 0], [8, 4]]], diag: [[[0, 2], [8, 2]], [[4, 0], [4, 4]]],
+    start: 'Rombul are diagonalele d₁ = 8 cm și d₂ = 4 cm. În jurul lui desenăm dreptunghiul 8 × 4 cm. Cele patru colțuri ale dreptunghiului rămân în afara rombului…',
+    gata: 'Fiecare colț se rotește exact peste un triunghi din romb: colțurile și rombul au aceeași arie. Deci rombul este <b>jumătate</b> din dreptunghiul d₁ × d₂: <b>A = d₁ · d₂ : 2 = 8 · 4 : 2 = 16 cm²</b>.',
+  },
+};
+let mode = 'par', anim = null;
+const usor = x => x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2;
+function caroiaj() {
+  let h = '';
+  for (let x = -1; x <= 13; x++) h += `<line x1="${X(x)}" y1="${Y(-1)}" x2="${X(x)}" y2="${Y(6)}" stroke="currentColor" stroke-width=".5" opacity=".18"/>`;
+  for (let y = -1; y <= 6; y++) h += `<line x1="${X(-1)}" y1="${Y(y)}" x2="${X(13)}" y2="${Y(y)}" stroke="currentColor" stroke-width=".5" opacity=".18"/>`;
+  return h;
+}
+function cota(txt, A, B) {
+  const vert = A[0] === B[0];
+  const a = [X(A[0]), Y(A[1])], b = [X(B[0]), Y(B[1])];
+  const o = vert ? [10, 0] : [0, 14];
+  return `<path d="M${a[0] + o[0]} ${a[1] + o[1]} L${b[0] + o[0]} ${b[1] + o[1]}" stroke="#c1121f" stroke-width="2"/>` +
+    (vert ? `<text x="${a[0] + 16}" y="${(a[1] + b[1]) / 2 + 5}" font-size="13" font-weight="700" fill="#c1121f">${txt}</text>`
+      : `<text x="${(a[0] + b[0]) / 2}" y="${a[1] + 32}" font-size="13" font-weight="700" text-anchor="middle" fill="#c1121f">${txt}</text>`);
+}
+function deseneaza() {
+  const F = FIG[mode], tt = +sl.value / 100, e = usor(tt);
+  let h = caroiaj();
+  if (F.cadru) h += `<polygon points="${pts(F.cadru)}" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4"/>`;
+  F.fix.forEach(p => h += `<polygon points="${pts(p)}" fill="${VERDE}" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>`);
+  (F.mut || []).forEach(m => {
+    h += `<polygon points="${pts(m.p)}" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 4" opacity="${tt > 0 ? 0.7 : 0}"/>`;
+    h += `<polygon points="${pts(m.p)}" transform="translate(${m.tr[0] * U * e} ${-m.tr[1] * U * e})" fill="${GALBEN}" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>`;
+  });
+  (F.rot || []).forEach(m => {
+    if (tt === 0 && !F.cadru) return; // copia stă exact peste figură până pornește animația
+    h += `<polygon points="${pts(m.p)}" transform="rotate(${180 * e} ${X(m.c[0])} ${Y(m.c[1])})" fill="${GALBEN}" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>`;
+    h += `<circle cx="${X(m.c[0])}" cy="${Y(m.c[1])}" r="3" fill="#c1121f"/>`;
+  });
+  (F.diag || []).forEach(([A, B]) => h += `<line x1="${X(A[0])}" y1="${Y(A[1])}" x2="${X(B[0])}" y2="${Y(B[1])}" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/>`);
+  if (tt >= 1) F.cote.forEach(c => h += cota(...c));
+  svg.innerHTML = h;
+  out.innerHTML = tt >= 1 ? F.gata : tt > 0 ? 'Urmărește bucata galbenă…' : F.start + ' Apasă „Pornește”.';
+}
+function opreste() { if (anim) cancelAnimationFrame(anim); anim = null; bPlay.textContent = '▶ Pornește'; }
+bPlay.addEventListener('click', () => {
+  if (anim) return opreste();
+  if (redus) { sl.value = 100; deseneaza(); return; }
+  if (+sl.value >= 100) sl.value = 0;
+  let ult = 0; bPlay.textContent = '⏸ Pauză';
+  const pas = ts => { const dt = ult ? (ts - ult) / 1000 : 0; ult = ts; sl.value = Math.min(100, +sl.value + dt * 40); deseneaza(); if (+sl.value < 100) anim = requestAnimationFrame(pas); else opreste(); };
+  anim = requestAnimationFrame(pas);
+});
+sl.addEventListener('input', () => { opreste(); deseneaza(); });
+lab.querySelector('[data-zero]').addEventListener('click', () => { opreste(); sl.value = 0; deseneaza(); });
+// --- provocarea ---
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const R = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+function intrebare(i) {
+  const k = i % 4;
+  if (k === 0) { const b = R(5, 12), h = R(2, 9), l = h + R(1, 4); return { q: `Un paralelogram are baza de ${b} cm, latura oblică de ${l} cm și înălțimea pe bază de ${h} cm. Mutând un triunghi, devine un dreptunghi. Ce arie are?`, a: b * h, w: [b * l, b * h / 2, 2 * (b + l)], e: `Dreptunghiul are baza ${b} cm și înălțimea ${h} cm (nu latura oblică): ${b} · ${h} = ${b * h} cm².` }; }
+  if (k === 1) { const b = 2 * R(3, 8), h = R(3, 9); return { q: `Două triunghiuri identice, cu baza ${b} cm și înălțimea ${h} cm, formează un paralelogram. Ce arie are un triunghi?`, a: b * h / 2, w: [b * h, b + h, b * h / 4], e: `Paralelogramul are ${b} · ${h} = ${b * h} cm², iar triunghiul e jumătate: ${b * h / 2} cm².` }; }
+  if (k === 2) { const B = R(7, 14), b = R(2, B - 2), h = 2 * R(2, 5); return { q: `Două trapeze identice (B = ${B} cm, b = ${b} cm, h = ${h} cm) formează un paralelogram. Ce bază are paralelogramul?`, a: B + b, w: [B, B - b, 2 * B], e: `Baza paralelogramului e formată din baza mare a unui trapez și baza mică a celuilalt: ${B} + ${b} = ${B + b} cm. Aria trapezului: ${B + b} · ${h} : 2 = ${(B + b) * h / 2} cm².` }; }
+  const d1 = 2 * R(3, 8), d2 = R(3, 10); return { q: `Un romb are diagonalele de ${d1} cm și ${d2} cm. Dreptunghiul desenat în jurul lui are aria ${d1 * d2} cm². Ce arie are rombul?`, a: d1 * d2 / 2, w: [d1 * d2, d1 * d2 / 4, d1 + d2], e: `Colțurile dreptunghiului acoperă exact rombul, deci rombul e jumătate: ${d1} · ${d2} : 2 = ${d1 * d2 / 2} cm².` };
+}
+let qi = 0;
+function intreaba() {
+  const it = intrebare(qi), o = shuffle([it.a, ...it.w.filter((x, i, s) => x !== it.a && s.indexOf(x) === i)]);
+  out.innerHTML = `<b>Întrebarea ${qi + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${o.map((x, i) => `<button data-k="${i}">${String(x).replace('.', ',')} ${qi % 4 === 2 ? 'cm' : 'cm²'}</button>`).join('')}</div><div class="fb"></div>`;
+  out.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+    const fb = out.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+    const ok = o[+b.dataset.k] === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+    fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${String(it.a).replace('.', ',')}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+    fb.querySelector('[data-nx]').onclick = () => { qi++; intreaba(); };
+  });
+}
+lab.querySelector('.tabs.mod').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  opreste(); mode = b.dataset.m;
+  b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  lab.querySelector('[data-ctl]').hidden = mode === 'pr';
+  svg.style.display = mode === 'pr' ? 'none' : 'block';
+  if (mode === 'pr') intreaba(); else { sl.value = 0; deseneaza(); }
+});
+deseneaza();
+}
+</script>
+
+
 <div class="lab" id="lab-arii">
 <h3>Laborator: arii pe caroiaj</h3>
 <div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: calculează aria</button></div>

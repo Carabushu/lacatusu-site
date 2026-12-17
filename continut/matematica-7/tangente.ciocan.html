@@ -1,0 +1,111 @@
+<div class="lab" id="lab-ciocan">
+<h3>Laborator: în ce direcție pleacă ciocanul?</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: nimerește steagul</button></div>
+<svg viewBox="0 0 400 320" role="img" aria-label="Animație privită de sus: bila ciocanului se rotește pe un cerc în jurul atletului O, legată de cablu; când îi dai drumul, pleacă în linie dreaptă pe tangenta la cerc, perpendiculară pe cablu" style="max-width:560px;margin:0 auto;display:block;background:var(--soft);border-radius:10px"></svg>
+<label style="display:block;font-size:15px;margin-top:8px">Poziția bilei pe cerc (mută glisorul ca să oprești rotirea): <input type="range" min="0" max="359" value="0" data-a style="width:100%;accent-color:var(--acc)"></label>
+<p style="margin:6px 0"><button data-drum>🔨 Dă-i drumul!</button> <button data-rot>⟳ Învârte din nou</button></p>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Privit de sus, model simplificat: atletul O stă pe loc și învârte bila pe un cerc (în sens invers acelor de ceasornic, ca majoritatea aruncătorilor); cablul ține locul razei. Nu ținem seama de rezistența aerului și de căderea bilei.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-ciocan'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const sl = lab.querySelector('[data-a]'), bDrum = lab.querySelector('[data-drum]');
+const redus = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+const O = [150, 175], r = 55, OMEGA = 3.6, V = 260, rad = d => d * Math.PI / 180;
+// unghiul θ e măsurat ca la matematică (în sens trigonometric); pe ecran y crește în jos
+const pe = th => [O[0] + r * Math.cos(th), O[1] - r * Math.sin(th)];
+const dir = th => [-Math.sin(th), -Math.cos(th)]; // direcția de mers (tangenta), în sens trigonometric
+let th = 0, rot = !redus, zbor = null, mode = 'ex', tinta = null, runda = 0, incercari = 0, gata = false, ult = 0, peEcran = true, ruleaza = false;
+function sageata(P, d, L, cul) {
+  const Q = [P[0] + d[0] * L, P[1] + d[1] * L], n = [-d[1], d[0]];
+  return `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" stroke="${cul}" stroke-width="3"/><path d="M${Q[0] + d[0] * 10} ${Q[1] + d[1] * 10} L${Q[0] + n[0] * 6} ${Q[1] + n[1] * 6} L${Q[0] - n[0] * 6} ${Q[1] - n[1] * 6} Z" fill="${cul}"/>`;
+}
+function unghiDrept(T, a, b, s = 11) {
+  const p1 = [T[0] + a[0] * s, T[1] + a[1] * s], p2 = [T[0] + b[0] * s, T[1] + b[1] * s], p3 = [p1[0] + b[0] * s, p1[1] + b[1] * s];
+  return `<path d="M${p1[0]} ${p1[1]} L${p3[0]} ${p3[1]} L${p2[0]} ${p2[1]}" fill="none" stroke="#c1121f" stroke-width="2"/>`;
+}
+function deseneaza() {
+  let h = '';
+  if (tinta) h += `<line x1="${tinta[0]}" y1="${tinta[1] + 14}" x2="${tinta[0]}" y2="${tinta[1] - 16}" stroke="currentColor" stroke-width="2.5"/><path d="M${tinta[0]} ${tinta[1] - 16} l18 6 l-18 6 Z" fill="#c1121f"/><circle cx="${tinta[0]}" cy="${tinta[1]}" r="14" fill="none" stroke="#c1121f" stroke-width="1.5" stroke-dasharray="3 3"/>`;
+  h += `<circle cx="${O[0]}" cy="${O[1]}" r="${r}" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 5" opacity=".6"/>`;
+  h += `<circle cx="${O[0]}" cy="${O[1]}" r="11" fill="#0f6e78"/><text x="${O[0] - 18}" y="${O[1] + 26}" font-size="15" font-weight="700" fill="#0f6e78">O</text>`;
+  if (zbor) {
+    const T = zbor.T, d = zbor.d, Ox = [(T[0] - O[0]) / r, (T[1] - O[1]) / r];
+    h += `<line x1="${T[0] - d[0] * 400}" y1="${T[1] - d[1] * 400}" x2="${T[0] + d[0] * 600}" y2="${T[1] + d[1] * 600}" stroke="#c1121f" stroke-width="1.5" stroke-dasharray="7 5" opacity=".8"/>`;
+    h += `<line x1="${O[0]}" y1="${O[1]}" x2="${T[0]}" y2="${T[1]}" stroke="#0f6e78" stroke-width="2" stroke-dasharray="3 3"/>`;
+    h += unghiDrept(T, [-Ox[0], -Ox[1]], d);
+    h += `<text x="${T[0] - Ox[0] * 18 - 4}" y="${T[1] - Ox[1] * 18 + 18}" font-size="14" font-weight="700" fill="#c1121f">T</text>`;
+    h += `<path d="M${T[0]} ${T[1]} L${zbor.B[0]} ${zbor.B[1]}" stroke="currentColor" stroke-width="2" opacity=".5"/>`;
+    h += `<circle cx="${zbor.B[0]}" cy="${zbor.B[1]}" r="8" fill="#555c6b"/>`;
+  } else {
+    const B = pe(th);
+    h += `<line x1="${O[0]}" y1="${O[1]}" x2="${B[0]}" y2="${B[1]}" stroke="currentColor" stroke-width="2.5"/><circle cx="${B[0]}" cy="${B[1]}" r="8" fill="#555c6b"/>`;
+    if (!rot) h += sageata(B, dir(th), 34, '#c1121f');
+  }
+  svg.innerHTML = h;
+}
+function text() {
+  if (zbor) return 'Bila a plecat <b>în linie dreaptă</b>, pe <b>tangenta</b> la cerc în punctul T în care i-ai dat drumul. Tangenta este <b>perpendiculară pe rază</b> (aici, pe cablul OT). Bila nu zboară „în afară”, pe direcția cablului, și nici nu mai merge pe cerc: cât timp o ține cablul, e trasă mereu spre O; fără cablu, merge drept înainte.';
+  return rot ? 'Atletul învârte bila. Apasă „Dă-i drumul!” sau mută glisorul ca să oprești bila într-un punct.' : 'Săgeata roșie arată încotro se mișcă bila chiar acum: e perpendiculară pe cablu. Apasă „Dă-i drumul!”.';
+}
+function elibereaza() {
+  if (zbor || gata) return;
+  const T = pe(th);
+  zbor = { T, d: dir(th), B: T.slice(), s: 0 };
+  if (redus) { zbor.s = 600; zbor.B = [T[0] + zbor.d[0] * 600, T[1] + zbor.d[1] * 600]; final(); }
+  else porneste();
+  if (mode === 'ex') out.innerHTML = text();
+}
+function dTinta() { // distanța de la steag la drumul bilei (semidreapta din T pe tangentă)
+  const { T, d } = zbor, w = [tinta[0] - T[0], tinta[1] - T[1]], p = w[0] * d[0] + w[1] * d[1];
+  return p < 0 ? Infinity : Math.abs(w[0] * d[1] - w[1] * d[0]);
+}
+function final() {
+  deseneaza();
+  if (mode !== 'pr' || gata) return;
+  incercari++;
+  if (dTinta() <= 16) {
+    gata = true;
+    out.innerHTML = `<span style="color:var(--good)"><b>Ai nimerit steagul!</b></span> Ai dat drumul bilei <b>înainte</b> ca ea să ajungă în dreptul steagului: în punctul T în care <b>tangenta</b> trece prin steag. Cablul OT era atunci perpendicular pe direcția spre steag.<br><button data-next style="margin-top:8px">${runda < 3 ? 'Alt steag' : 'De la capăt'}</button>`;
+    out.querySelector('[data-next]').onclick = provocare;
+  } else out.innerHTML = `<b>Runda ${runda} din 3.</b> Ai ratat. ${incercari >= 2 ? 'Indiciu: bila pleacă pe tangentă, deci trebuie să-i dai drumul cu un sfert de tură <b>înainte</b> ca ea să fie pe direcția steagului. Caută punctul T în care cablul OT e perpendicular pe drumul spre steag.' : 'Uită-te pe ce dreaptă a plecat bila.'} Apasă „Învârte din nou”.`;
+}
+function tick(ts) {
+  const dt = ult ? Math.min(0.05, (ts - ult) / 1000) : 0; ult = ts;
+  if (zbor) {
+    zbor.s += V * dt; zbor.B = [zbor.T[0] + zbor.d[0] * zbor.s, zbor.T[1] + zbor.d[1] * zbor.s];
+    if (zbor.s > 600) { ruleaza = false; final(); return; }
+  } else if (rot) { th = (th + OMEGA * dt) % (2 * Math.PI); sl.value = Math.round(th * 180 / Math.PI) % 360; }
+  deseneaza();
+  if ((rot || zbor) && peEcran && !document.hidden) requestAnimationFrame(tick); else ruleaza = false;
+}
+function porneste() { if (!ruleaza && peEcran && !document.hidden && (rot || zbor)) { ruleaza = true; ult = 0; requestAnimationFrame(tick); } }
+if ('IntersectionObserver' in window) new IntersectionObserver(es => { peEcran = es[0].isIntersecting; porneste(); }).observe(svg);
+document.addEventListener('visibilitychange', porneste);
+sl.addEventListener('input', () => { if (zbor) return; rot = false; th = rad(+sl.value); deseneaza(); if (mode === 'ex') out.innerHTML = text(); });
+bDrum.addEventListener('click', elibereaza);
+lab.querySelector('[data-rot]').addEventListener('click', () => {
+  if (gata) return;
+  zbor = null; rot = !redus; deseneaza(); porneste();
+  out.innerHTML = mode === 'ex' ? text() : `<b>Runda ${runda} din 3.</b> Dă-i drumul bilei astfel încât să zboare <b>prin steag</b>.` + (redus ? ' Alege poziția bilei din glisor.' : '');
+});
+const rnd = (a, b) => a + Math.random() * (b - a);
+function provocare() {
+  runda = runda % 3 + 1; gata = false; incercari = 0; zbor = null; rot = !redus;
+  const a = rnd(0, 2 * Math.PI), dd = rnd(150, 200);
+  tinta = [O[0] + dd * Math.cos(a), O[1] - dd * Math.sin(a)];
+  if (tinta[0] < 30 || tinta[0] > 380 || tinta[1] < 35 || tinta[1] > 300) return (runda--, provocare());
+  out.innerHTML = `<b>Runda ${runda} din 3.</b> Dă-i drumul bilei astfel încât să zboare <b>prin steag</b>.` + (redus ? ' Alege poziția bilei din glisor, apoi apasă „Dă-i drumul!”.' : ' Poți să oprești bila cu glisorul ca să alegi punctul cu grijă.');
+  deseneaza(); porneste();
+}
+lab.querySelector('.tabs.mod').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  mode = b.dataset.m;
+  b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (mode === 'pr') { runda = 0; provocare(); }
+  else { tinta = null; gata = false; zbor = null; rot = !redus; deseneaza(); out.innerHTML = text(); porneste(); }
+});
+deseneaza(); out.innerHTML = text(); porneste();
+}
+</script>

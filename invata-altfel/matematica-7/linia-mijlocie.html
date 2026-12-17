@@ -161,6 +161,198 @@ draw();
 }
 </script>
 
+<p>Acum pune triunghiul pe vârful creionului, ca în întrebarea de la început:</p>
+<div class="lab" id="lab-creion3d">
+<h3>Laborator 3D: triunghiul pe vârful creionului</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="prov" aria-pressed="false">Provocare: găsește punctul de echilibru</button></div>
+<div class="grid">
+<div class="scena3d" role="img" aria-label="Model 3D: un triunghi de carton așezat pe vârful unui creion; dacă nu e sprijinit în centrul de greutate, se înclină spre partea mai grea"></div>
+<div>
+<p style="margin:0 0 6px;font-size:15px"><b>Privit de sus:</b> trage punctul roșu (vârful creionului) pe sub triunghi.</p>
+<svg viewBox="0 0 300 230" role="img" aria-label="Triunghiul privit de sus; punctul roșu arată unde e vârful creionului și se poate trage" style="touch-action:none;width:100%;max-width:420px;display:block;margin:0 auto;background:var(--soft);border-radius:10px"></svg>
+<div class="tabs" data-k="tr" style="margin-top:8px"></div>
+<p style="margin:0 0 8px"><button data-med aria-pressed="false">Arată medianele</button></p>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Trage peste model ca să-l rotești. Model simplificat: un carton subțire, de grosime peste tot aceeași. Triunghiul stă în echilibru doar dacă vârful creionului e (aproape) exact sub centrul de greutate G; altfel se înclină spre partea în care e G și alunecă de pe creion. Lungimile sunt măsurate pe desen (1 cm = 20 de puncte ale desenului) și rotunjite la zecimi.</p>
+</div>
+<script type="module">
+import { scena3d, areWebGL } from '../lab3d.js';
+const lab = document.getElementById('lab-creion3d'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const TR = [
+  { nume: 'oarecare', v: [[70, 190], [250, 175], [120, 40]] },
+  { nume: 'dreptunghic', v: [[60, 195], [240, 195], [60, 55]] },
+  { nume: 'obtuzunghic', v: [[40, 180], [180, 185], [270, 70]] },
+];
+const TOL = 9, K = 1 / 40, CM = 1 / 20; // 40 de puncte = 1 unitate în 3D; 20 de puncte = 1 cm
+let ti = 0, V = TR[0].v, P = [150, 120], mode = 'ex', arataMed = false, s = null, M = {}, unghi = 0, runda = 0, gata = false;
+const mid = (A, B) => [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2];
+const G = () => [(V[0][0] + V[1][0] + V[2][0]) / 3, (V[0][1] + V[1][1] + V[2][1]) / 3];
+const dist = (A, B) => Math.hypot(A[0] - B[0], A[1] - B[1]);
+function inTri(p) {
+  const c = (a, b) => (b[0] - a[0]) * (p[1] - a[1]) - (b[1] - a[1]) * (p[0] - a[0]);
+  const d1 = c(V[0], V[1]), d2 = c(V[1], V[2]), d3 = c(V[2], V[0]);
+  return !((d1 < 0 || d2 < 0 || d3 < 0) && (d1 > 0 || d2 > 0 || d3 > 0));
+}
+const echilibru = () => dist(P, G()) <= TOL;
+// --- desenul de sus ---
+function deseneaza() {
+  const g = G(), L = ['A', 'B', 'C'];
+  let h = `<polygon points="${V.map(p => p.join(',')).join(' ')}" fill="rgba(194,154,108,.55)" stroke="currentColor" stroke-width="2.5"/>`;
+  if (arataMed || (mode === 'prov' && gata)) {
+    for (let i = 0; i < 3; i++) {
+      const D = mid(V[(i + 1) % 3], V[(i + 2) % 3]);
+      h += `<line x1="${V[i][0]}" y1="${V[i][1]}" x2="${D[0]}" y2="${D[1]}" stroke="#0f6e78" stroke-width="2" stroke-dasharray="6 4"/><circle cx="${D[0]}" cy="${D[1]}" r="3.5" fill="#0f6e78"/>`;
+    }
+    h += `<circle cx="${g[0]}" cy="${g[1]}" r="5" fill="#b8860b"/><text x="${g[0] + 8}" y="${g[1] - 7}" font-size="15" font-weight="700" fill="#b8860b">G</text>`;
+  }
+  V.forEach((p, i) => {
+    const dx = p[0] - g[0], dy = p[1] - g[1], l = Math.hypot(dx, dy);
+    h += `<text x="${p[0] + dx / l * 14}" y="${p[1] + dy / l * 14 + 5}" font-size="15" font-weight="700" text-anchor="middle" fill="currentColor">${L[i]}</text>`;
+  });
+  h += `<circle cx="${P[0]}" cy="${P[1]}" r="14" fill="rgba(193,18,31,.15)"/><circle cx="${P[0]}" cy="${P[1]}" r="6" fill="#c1121f"/>`;
+  svg.innerHTML = h;
+}
+function svgPos(e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+let trage = false;
+svg.addEventListener('pointerdown', e => { trage = true; svg.setPointerCapture(e.pointerId); muta(svgPos(e)); e.preventDefault(); });
+svg.addEventListener('pointermove', e => { if (trage) muta(svgPos(e)); });
+svg.addEventListener('pointerup', () => { trage = false; if (mode === 'prov') verifica(); });
+svg.addEventListener('pointercancel', () => { trage = false; });
+function muta(q) {
+  if (gata) return;
+  // creionul rămâne sub carton: un punct din afara triunghiului nu e acceptat
+  const vechi = P; P = q;
+  if (!inTri(P)) { P = vechi; return; }
+  actualizeaza();
+}
+// --- textul ---
+function text() {
+  const g = G(), d = dist(P, g);
+  if (!inTri(P)) return 'Creionul nu e sub carton: mută punctul roșu pe sub triunghi.';
+  if (echilibru()) {
+    const A = V[0], D = mid(V[1], V[2]), AD = dist(A, D) * CM;
+    return `<b style="color:var(--good)">Triunghiul stă în echilibru!</b> Creionul e sub <b>centrul de greutate G</b>, punctul în care se întâlnesc cele trei <b>mediane</b>.` +
+      (arataMed ? `<br>Pe mediana AD (${f1(AD)} cm): AG = ${f1(AD * 2 / 3)} cm și GD = ${f1(AD / 3)} cm, deci <b>AG = 2 · GD</b>, adică G e la 2/3 de vârf.` : '<br>Apasă „Arată medianele” ca să vezi de ce.');
+  }
+  return `Creionul e la <b>${f1(d * CM)} cm</b> de punctul de echilibru: triunghiul se înclină spre partea mai grea și cade. ` +
+    (arataMed ? 'Du punctul roșu spre punctul în care se întâlnesc medianele.' : 'Caută punctul în care nu se mai înclină deloc.');
+}
+function actualizeaza() {
+  deseneaza();
+  if (mode === 'ex') out.innerHTML = text() + (areWebGL() ? '' : '<br><i>Modelul 3D nu merge pe acest dispozitiv, dar desenul de sus și verdictul funcționează.</i>');
+  else if (!gata) out.innerHTML = `<b>Runda ${runda} din 3.</b> Medianele sunt ascunse. Mută creionul până când triunghiul (${TR[ti].nume}) stă în echilibru.` + (inTri(P) ? (echilibru() ? '' : ` Acum e la ${f1(dist(P, G()) * CM)} cm de punctul căutat.`) : ' Creionul nu e sub carton.');
+  pune();
+}
+function alege(i) {
+  ti = i; V = TR[i].v; P = mid(V[0], mid(V[0], V[1])); P = mid(P, G());
+  lab.querySelectorAll('[data-k="tr"] button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.i === i));
+  if (s) construiesteCarton();
+}
+lab.querySelector('[data-k="tr"]').innerHTML = TR.map((t, i) => `<button data-i="${i}" aria-pressed="${i === 0}">${t.nume}</button>`).join('');
+lab.querySelector('[data-k="tr"]').addEventListener('click', e => { const b = e.target.closest('button'); if (!b || mode !== 'ex') return; alege(+b.dataset.i); actualizeaza(); });
+const bMed = lab.querySelector('[data-med]');
+bMed.addEventListener('click', () => { if (mode !== 'ex') return; arataMed = !arataMed; bMed.setAttribute('aria-pressed', arataMed); bMed.textContent = arataMed ? 'Ascunde medianele' : 'Arată medianele'; if (s) M.med.visible = arataMed; actualizeaza(); });
+// --- provocarea ---
+function rnd(a, b) { return a + Math.random() * (b - a); }
+function triunghiNou() {
+  for (;;) {
+    const v = [[rnd(30, 120), rnd(150, 210)], [rnd(180, 275), rnd(140, 210)], [rnd(60, 240), rnd(20, 80)]].map(p => p.map(Math.round));
+    const a = Math.abs((v[1][0] - v[0][0]) * (v[2][1] - v[0][1]) - (v[2][0] - v[0][0]) * (v[1][1] - v[0][1])) / 2;
+    if (a > 9000) return v;
+  }
+}
+function provocare() {
+  runda = runda % 3 + 1; gata = false; ti = (runda - 1) % 3;
+  V = triunghiNou(); P = [V[0][0] + 25, V[0][1] - 12];
+  if (!inTri(P)) P = mid(V[0], mid(V[1], V[2]));
+  lab.querySelectorAll('[data-k="tr"] button').forEach(b => b.setAttribute('aria-pressed', 'false'));
+  if (s) { construiesteCarton(); M.med.visible = false; }
+  actualizeaza();
+}
+function verifica() {
+  if (mode !== 'prov' || gata || !inTri(P) || !echilibru()) return;
+  gata = true; P = G();
+  if (s) M.med.visible = true;
+  deseneaza(); pune();
+  const D = mid(V[1], V[2]), AD = dist(V[0], D) * CM;
+  out.innerHTML = `<b style="color:var(--good)">Ai găsit centrul de greutate!</b> Uite medianele: toate trei trec prin punctul găsit de tine. Pe mediana AD (${f1(AD)} cm), G este la ${f1(AD * 2 / 3)} cm de A și la ${f1(AD / 3)} cm de D: <b>AG = 2 · GD</b>.<br><button data-next style="margin-top:8px">${runda < 3 ? 'Alt triunghi' : 'De la capăt'}</button>`;
+  out.querySelector('[data-next]').onclick = provocare;
+}
+lab.querySelector('.tabs.mod').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  mode = b.dataset.m;
+  b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  lab.querySelector('[data-k="tr"]').style.opacity = bMed.style.opacity = mode === 'prov' ? '0.5' : '';
+  if (mode === 'prov') { runda = 0; provocare(); }
+  else { gata = false; alege(0); if (s) M.med.visible = arataMed; actualizeaza(); }
+});
+// --- scena 3D ---
+const in3d = p => [(p[0] - 150) * K, (p[1] - 120) * K]; // (x, z)
+const GROS = 0.06;
+function construiesteCarton() {
+  const { THREE } = s;
+  if (M.carton) M.inner.remove(M.carton);
+  const c = new THREE.Group();
+  const sh = new THREE.Shape(V.map(p => { const [x, z] = in3d(p); return new THREE.Vector2(x, -z); }));
+  const geo = new THREE.ExtrudeGeometry(sh, { depth: GROS, bevelEnabled: false });
+  const m = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: 0xc29a6c, roughness: 0.85 }));
+  m.rotation.x = -Math.PI / 2; c.add(m);
+  const mat = new THREE.LineDashedMaterial({ color: 0x0f6e78, dashSize: 0.12, gapSize: 0.08 });
+  M.med = new THREE.Group();
+  for (let i = 0; i < 3; i++) {
+    const A = in3d(V[i]), D = in3d(mid(V[(i + 1) % 3], V[(i + 2) % 3]));
+    const l = new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(A[0], GROS + 0.005, A[1]), new THREE.Vector3(D[0], GROS + 0.005, D[1])]), mat);
+    l.computeLineDistances(); M.med.add(l);
+  }
+  const g = in3d(G()), gm = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.08, 0.01, 20), new THREE.MeshBasicMaterial({ color: 0xb8860b }));
+  gm.position.set(g[0], GROS + 0.006, g[1]); M.med.add(gm);
+  M.med.visible = arataMed; c.add(M.med);
+  M.carton = c; M.inner.add(c);
+}
+function construieste(sc) {
+  const { THREE, root } = sc;
+  root.rotation.set(0.28, -0.4, 0);
+  const lume = new THREE.Group(); lume.position.y = 0.6; root.add(lume);
+  // creionul: corp hexagonal galben, con de lemn, vârf de grafit; vârful e în (0, 0, 0)
+  M.creion = new THREE.Group(); lume.add(M.creion);
+  const corp = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.16, 3, 6), new THREE.MeshStandardMaterial({ color: 0xf2c230, roughness: 0.6 }));
+  corp.position.y = -0.4 - 1.5; M.creion.add(corp);
+  const lemn = new THREE.Mesh(new THREE.ConeGeometry(0.16, 0.32, 6), new THREE.MeshStandardMaterial({ color: 0xe8c49a, roughness: 0.8 }));
+  lemn.rotation.x = Math.PI; lemn.position.y = -0.24; M.creion.add(lemn);
+  const grafit = new THREE.Mesh(new THREE.ConeGeometry(0.05, 0.1, 12), new THREE.MeshStandardMaterial({ color: 0x333333 }));
+  grafit.rotation.x = Math.PI; grafit.position.y = -0.05; M.creion.add(grafit);
+  const guma = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.16, 0.3, 12), new THREE.MeshStandardMaterial({ color: 0xe07a8a, roughness: 0.9 }));
+  guma.position.y = -0.4 - 3 - 0.15; M.creion.add(guma);
+  M.piv = new THREE.Group(); lume.add(M.piv);
+  M.inner = new THREE.Group(); M.piv.add(M.inner);
+  construiesteCarton();
+}
+function pune() {
+  if (!s) return;
+  const p = in3d(P);
+  M.creion.position.set(p[0], 0, p[1]);
+  M.piv.position.set(p[0], 0, p[1]);
+  M.inner.position.set(-p[0], 0, -p[1]);
+}
+scena3d(lab.querySelector('.scena3d'), {
+  distanta: 10,
+  autoRotire: 0.15,
+  setup(sc) { s = sc; construieste(sc); pune(); },
+  frame(sc, dt) {
+    const { THREE } = sc, g = in3d(G()), p = in3d(P), dx = g[0] - p[0], dz = g[1] - p[1], d = Math.hypot(dx, dz);
+    const tinta = !inTri(P) ? 0 : echilibru() ? 0 : 0.6; // carton înclinat cam 35° (alunecă de pe creion)
+    const pas = dt || 0.016;
+    unghi += (tinta - unghi) * Math.min(1, pas * 3);
+    if (d > 1e-6) M.piv.quaternion.setFromAxisAngle(new THREE.Vector3(dz / d, 0, -dx / d), unghi);
+    else M.piv.quaternion.identity();
+  },
+});
+actualizeaza();
+</script>
+
 
 <div class="mini" data-at="centrul"></div>
 
