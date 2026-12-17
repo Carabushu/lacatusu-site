@@ -1,0 +1,142 @@
+<div class="lab" id="lab-usa3d">
+<h3>Laborator 3D: deschide ușa</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="prov" aria-pressed="false">Provocare: forța cea mai mică</button></div>
+<div class="grid">
+<div class="scena3d" role="img" aria-label="Model 3D al unei uși văzute de sus și din față: săgeata roșie este forța, linia punctată este dreapta ei suport, segmentul verde este brațul forței, măsurat de la axa balamalelor"></div>
+<div>
+<label style="display:block;font-size:15px">Unde apeși (distanța de la balamale): <b data-o="d">80 cm</b><input type="range" min="5" max="90" step="5" value="80" data-g="d" style="width:100%;accent-color:var(--acc)"></label>
+<label style="display:block;font-size:15px">Unghiul dintre forță și ușă: <b data-o="u">90°</b><input type="range" min="0" max="90" step="5" value="90" data-g="u" style="width:100%;accent-color:var(--acc)"></label>
+<label style="display:block;font-size:15px">Forța: <b data-o="f">20 N</b><input type="range" min="1" max="100" value="20" data-g="f" style="width:100%;accent-color:var(--acc)"></label>
+<p style="margin:8px 0"><button data-impinge>Împinge ușa</button></p>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Trage peste model ca să-l rotești. Model simplificat: ușa are 90 cm lățime și un amortizor care o ține închisă; în model, ușa pornește doar dacă momentul forței față de axa balamalelor este de cel puțin <b>6 N · m</b> (valoare aleasă pentru exercițiu). Forța acționează orizontal, la înălțimea clanței.</p>
+</div>
+<script type="module">
+import { scena3d, eticheta, areWebGL } from '../lab3d.js';
+const lab = document.getElementById('lab-usa3d'), out = lab.querySelector('.out');
+const G = {}; lab.querySelectorAll('[data-g]').forEach(i => G[i.dataset.g] = i);
+const MMIN = 6, LAT = 0.9, Y = 1.0, K = 2.2;  // K: metri → unități în scenă
+let mode = 'ex', s = null, M = {}, fi = 0, tinta = 0, asteapta = 0, runda = 0, R = null, gata = false;
+const fv = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const val = () => ({ d: +G.d.value / 100, u: +G.u.value, F: +G.f.value });
+function calc() { const v = val(), b = Math.round(v.d * Math.sin(v.u * Math.PI / 180) * 100) / 100; return { ...v, b, Mo: v.F * b }; }
+function arataValori() { lab.querySelector('[data-o="d"]').textContent = G.d.value + ' cm'; lab.querySelector('[data-o="u"]').textContent = G.u.value + '°'; lab.querySelector('[data-o="f"]').textContent = G.f.value + ' N'; }
+function descriere(c) {
+  let t = `Brațul forței: <b>b = ${fv(c.b)} m</b>` + (c.u === 90 ? ' (forța e perpendiculară pe ușă, deci brațul e chiar distanța până la balamale).' : c.u === 0 ? ' (dreapta suport trece prin axa balamalelor!).' : ` (mai mic decât ${fv(c.d)} m, pentru că forța e oblică: brațul se măsoară pe perpendiculară).`);
+  t += `<br>Momentul: <b>M = F · b = ${c.F} · ${fv(c.b)} = ${fv(c.Mo)} N · m</b>.`;
+  return t;
+}
+function explica() {
+  const c = calc();
+  out.innerHTML = descriere(c) + '<br>' + (c.u === 0 ? 'Oricât de tare ai împinge <b>în planul ușii</b>, spre balamale, momentul e zero: ușa nu se rotește.' : c.Mo >= MMIN - 1e-9 ? 'Ajunge ca să deschidă ușa. Apasă „Împinge ușa”.' : `Nu ajunge: îți trebuie cel puțin ${MMIN} N · m. Apasă mai departe de balamale, mai perpendicular sau mai tare.`) +
+    (areWebGL() ? '' : '<br><i>Modelul 3D nu merge pe acest dispozitiv, dar calculele sunt corecte.</i>');
+}
+// --- scena ---
+function construieste(sc) {
+  const { THREE, root } = sc;
+  root.rotation.set(0.85, Math.PI - 0.5, 0);
+  const lume = new THREE.Group(); lume.position.set(-LAT * K / 2, -Y * K + 0.2, 0); lume.scale.setScalar(K); root.add(lume);
+  const zid = new THREE.MeshStandardMaterial({ color: 0xe9e4da, roughness: 0.95 });
+  for (const [w, x] of [[0.6, -0.33], [0.6, LAT + 0.33]]) { const m = new THREE.Mesh(new THREE.BoxGeometry(w, 2.3, 0.15), zid); m.position.set(x, 1.15, 0.075); lume.add(m); }
+  const sus = new THREE.Mesh(new THREE.BoxGeometry(LAT + 1.26, 0.3, 0.15), zid); sus.position.set(LAT / 2, 2.15, 0.075); lume.add(sus);
+  const podea = new THREE.Mesh(new THREE.BoxGeometry(2.6, 0.03, 2.2), new THREE.MeshStandardMaterial({ color: 0xbfa37a, roughness: 0.9 })); podea.position.set(LAT / 2, -0.015, 0.4); lume.add(podea);
+  const axa = new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(0, -0.05, 0), new THREE.Vector3(0, 2.15, 0)]), new THREE.LineDashedMaterial({ color: 0x5a2d91, dashSize: 0.06, gapSize: 0.04 }));
+  axa.computeLineDistances(); lume.add(axa);
+  const ea = eticheta(THREE, 'axa de rotație (balamalele)', { culoare: '#5a2d91', marime: 0.1 }); ea.position.set(0, 2.38, 0); lume.add(ea);
+  M.usa = new THREE.Group(); lume.add(M.usa);
+  const foaie = new THREE.Mesh(new THREE.BoxGeometry(LAT, 2.0, 0.04), new THREE.MeshStandardMaterial({ color: 0x9c6644, roughness: 0.6 })); foaie.position.set(LAT / 2, 1.0, 0.02); M.usa.add(foaie);
+  const clanta = new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.03, 0.03), new THREE.MeshStandardMaterial({ color: 0xcccccc, metalness: 0.8, roughness: 0.3 })); clanta.position.set(0.8, Y, -0.05); M.usa.add(clanta);
+  for (const y of [0.25, 1.75]) { const b = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.015, 0.12, 10), new THREE.MeshStandardMaterial({ color: 0x777777, metalness: 0.7 })); b.position.set(0, y, 0); M.usa.add(b); }
+  { // săgeata forței: tijă + vârf, orientată după direcția forței
+    const mat = new THREE.MeshBasicMaterial({ color: 0xc1121f, depthTest: false });
+    const tija = new THREE.Mesh(new THREE.CylinderGeometry(0.018, 0.018, 1, 10), mat), varf = new THREE.Mesh(new THREE.ConeGeometry(0.05, 0.12, 14), mat);
+    tija.renderOrder = varf.renderOrder = 5;
+    M.sag = new THREE.Group(); M.sag.add(tija, varf); M.usa.add(M.sag);
+    M.sag.setDirection = d => M.sag.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d);
+    M.sag.setLength = L => { const t = Math.max(0.01, L - 0.12); tija.scale.y = t; tija.position.y = t / 2; varf.position.y = t + 0.06; };
+  }
+  M.suport = new THREE.Line(new THREE.BufferGeometry(), new THREE.LineDashedMaterial({ color: 0xc1121f, dashSize: 0.05, gapSize: 0.035, depthTest: false })); M.suport.renderOrder = 4; M.usa.add(M.suport);
+  M.brat = new THREE.Line(new THREE.BufferGeometry(), new THREE.LineBasicMaterial({ color: 0x2a9d8f, depthTest: false })); M.brat.renderOrder = 4; M.usa.add(M.brat);
+  M.bratGros = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.02, 1, 8), new THREE.MeshBasicMaterial({ color: 0x2a9d8f, depthTest: false })); M.bratGros.renderOrder = 4; M.usa.add(M.bratGros);
+  M.eF = eticheta(THREE, 'F', { culoare: '#c1121f', marime: 0.13 }); M.eB = eticheta(THREE, 'b', { culoare: '#1b6b61', marime: 0.13 });
+  [M.eF, M.eB].forEach(e => { e.material.depthTest = false; e.renderOrder = 6; M.usa.add(e); });
+  deseneaza();
+}
+function deseneaza() {
+  if (!s) return;
+  const { THREE } = s, c = calc(), r = c.u * Math.PI / 180;
+  const P = new THREE.Vector3(c.d, Y, -0.045), dir = new THREE.Vector3(-Math.cos(r), 0, Math.sin(r)).normalize();
+  const L = 0.25 + 0.5 * c.F / 100;
+  M.sag.position.copy(P).addScaledVector(dir, -L); M.sag.setDirection(dir); M.sag.setLength(L);
+  M.eF.position.copy(P).addScaledVector(dir, -L - 0.08).add(new THREE.Vector3(0, 0.08, 0));
+  const H = new THREE.Vector3(0, Y, 0), t = H.clone().sub(P).dot(dir), picior = P.clone().addScaledVector(dir, t);
+  M.suport.geometry.setFromPoints([P.clone().addScaledVector(dir, Math.min(-L, t - 0.2) - 0.1), P.clone().addScaledVector(dir, Math.max(0.3, t + 0.2))]); M.suport.computeLineDistances();
+  const bl = H.distanceTo(picior);
+  M.bratGros.visible = M.eB.visible = bl > 0.01;
+  if (bl > 0.01) {
+    M.bratGros.scale.y = bl; M.bratGros.position.copy(H).add(picior).multiplyScalar(0.5);
+    M.bratGros.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), picior.clone().sub(H).normalize());
+    M.eB.position.copy(M.bratGros.position).add(new THREE.Vector3(0, 0.09, 0));
+  }
+  M.brat.visible = false;
+}
+// --- interfață ---
+function impinge() {
+  const c = calc();
+  if (c.Mo >= MMIN - 1e-9) { tinta = Math.min(1.3, 0.5 + (c.Mo - MMIN) * 0.08); asteapta = 2.2; }
+  else { tinta = 0; M.tremur = 0.5; }
+  if (mode === 'ex') explica(); else verifica(true);
+  if (c.Mo < MMIN && mode === 'ex') out.innerHTML += '<br><b>Ușa nu s-a mișcat.</b>';
+  if (c.Mo >= MMIN - 1e-9 && mode === 'ex') out.innerHTML += '<br><b>Ușa se deschide!</b>';
+}
+const RUNDE = [
+  { txt: 'Ai doar <b>10 N</b>. Alege <b>unde</b> și <b>cum</b> apeși ca să deschizi ușa.', fix: { f: 10 }, liber: ['d', 'u'],
+    ok: c => c.Mo >= MMIN - 1e-9, fin: c => `Cu 10 N, brațul trebuie să fie de cel puțin 0,6 m: apeși departe de balamale și cât mai perpendicular.` },
+  { txt: 'Apeși la <b>15 cm</b> de balamale, perpendicular pe ușă. Care e <b>cea mai mică forță</b> cu care deschizi ușa?', fix: { d: 15, u: 90, f: 1 }, liber: ['f'],
+    ok: c => c.Mo >= MMIN - 1e-9 && c.F <= 40, fin: () => 'F = M / b = 6 / 0,15 = <b>40 N</b>. Ține minte cifra pentru runda următoare.' },
+  { txt: 'Acum apeși la clanță, la <b>80 cm</b> de balamale, perpendicular. Care e <b>cea mai mică forță</b> acum?', fix: { d: 80, u: 90, f: 1 }, liber: ['f'],
+    ok: c => c.Mo >= MMIN - 1e-9 && c.F <= 8, fin: () => 'F = 6 / 0,8 = 7,5 N, deci <b>8 N</b> din glisor. Lângă balamale ți-au trebuit <b>40 N</b>, de peste 5 ori mai mult! De aceea clanța se pune <b>departe de balamale</b>.' },
+];
+function provocare() {
+  runda = runda % RUNDE.length + 1; R = RUNDE[runda - 1]; gata = false; tinta = 0;
+  for (const k in G) { G[k].disabled = !R.liber.includes(k); if (R.fix[k] !== undefined) G[k].value = R.fix[k]; }
+  if (runda === 1) { G.d.value = 30; G.u.value = 30; }
+  arataValori(); deseneaza();
+  out.innerHTML = `<b>Runda ${runda} din ${RUNDE.length}.</b> ${R.txt} Apoi apasă „Împinge ușa”.`;
+}
+function verifica(apasat) {
+  if (!R || gata || !apasat) return;
+  const c = calc();
+  if (R.ok(c)) {
+    gata = true;
+    out.innerHTML = `<b style="color:var(--good)">Reușit!</b> M = ${c.F} · ${fv(c.b)} = ${fv(c.Mo)} N · m ≥ 6 N · m. ${R.fin(c)}<br><button data-next style="margin-top:8px">${runda < RUNDE.length ? 'Runda următoare' : 'De la capăt'}</button>`;
+    out.querySelector('[data-next]').onclick = provocare;
+  } else if (c.Mo >= MMIN - 1e-9) out.innerHTML = `Ușa s-a deschis (M = ${fv(c.Mo)} N · m), dar se poate și cu o forță <b>mai mică</b>. Încearcă din nou.`;
+  else out.innerHTML = `M = ${c.F} · ${fv(c.b)} = ${fv(c.Mo)} N · m, mai puțin de 6 N · m: <b>ușa nu se mișcă</b>. Mai încearcă.`;
+}
+lab.querySelectorAll('[data-g]').forEach(i => i.addEventListener('input', () => { arataValori(); tinta = 0; deseneaza(); if (mode === 'ex') explica(); }));
+lab.querySelector('[data-impinge]').addEventListener('click', impinge);
+lab.querySelector('.tabs.mod').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  mode = b.dataset.m;
+  b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (mode === 'prov') { runda = 0; provocare(); }
+  else { R = null; for (const k in G) G[k].disabled = false; G.d.value = 80; G.u.value = 90; G.f.value = 20; arataValori(); deseneaza(); explica(); }
+});
+arataValori(); explica();
+scena3d(lab.querySelector('.scena3d'), {
+  distanta: 11,
+  autoRotire: 0,
+  setup(sc) { s = sc; construieste(sc); },
+  frame(sc, dt) {
+    const d = dt || 0.016;
+    if (asteapta > 0 && fi >= tinta - 0.01) { asteapta -= d; if (asteapta <= 0) tinta = 0; }
+    fi += (tinta - fi) * Math.min(1, d * 3);
+    let tr = 0;
+    if (M.tremur > 0) { M.tremur -= d; tr = Math.sin(M.tremur * 60) * 0.004 * M.tremur; }
+    M.usa.rotation.y = -fi + tr;
+  },
+});
+</script>

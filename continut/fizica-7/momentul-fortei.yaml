@@ -58,6 +58,10 @@ sectiuni:
     Momentul unei forțe a cărei dreaptă suport **trece prin centrul de rotație** este **zero** (brațul e zero). De aceea nu poți deschide o ușă împingând-o spre balamale, în planul ei.
     :::
 
+    Încearcă pe o ușă 3D: schimbă locul în care apeși, direcția și mărimea forței, și urmărește brațul forței (segmentul verde).
+
+    [[lab usa3d]]
+
     :::box Exemplu rezolvat: bara orizontală
     O bară lungă de **2 m** se poate roti în jurul capătului O. La celălalt capăt acționează o forță de **100 N**, **perpendiculară** pe bară.
 

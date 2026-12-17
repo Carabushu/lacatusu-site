@@ -1,0 +1,166 @@
+<div class="lab" id="lab-vase3d">
+<h3>Laborator 3D: vasele comunicante</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="prov" aria-pressed="false">Provocare: ghicește întâi</button></div>
+<div class="grid">
+<div class="scena3d" role="img" aria-label="Model 3D: patru vase de sticlă de forme diferite (cilindru, pâlnie, vas bombat și un tub scurt), legate jos printr-o țeavă cu robinete; apa din ele urcă la același nivel când robinetele sunt deschise"></div>
+<div>
+<div class="p-ex">
+<p style="margin:0 0 4px;font-weight:700">Torn apă în:</p>
+<div class="tabs" data-k="vas"></div>
+<div class="tabs"><button data-toarna>💧 Toarnă apă</button><button data-scoate>Scoate apă</button></div>
+<div class="tabs"><button data-robinet aria-pressed="true">Robinete: deschise</button></div>
+</div>
+<div class="p-prov" hidden><div class="tabs" data-k="var"></div></div>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Trage peste model ca să-l rotești. Model simplificat: vasele au 30 cm înălțime (tubul scurt, 22 cm), g = 10 N/kg; presiunea afișată este doar cea hidrostatică (p = ρ · g · h, fără presiunea atmosferică), măsurată la fundul fiecărui vas.</p>
+</div>
+<script type="module">
+import { scena3d, eticheta, areWebGL } from '../lab3d.js';
+const lab = document.getElementById('lab-vase3d'), out = lab.querySelector('.out');
+// vasele: nume, raza la înălțimea y (unități de 1 cm × 10), înălțimea, poziția
+const VASE = [
+  { nume: 'cilindru', r: () => 0.55, top: 3.0, x: -3.3 },
+  { nume: 'pâlnie', r: y => 0.18 + 0.22 * y, top: 3.0, x: -1.1 },
+  { nume: 'vas bombat', r: y => 0.2 + 0.55 * Math.sin(Math.PI * Math.min(y, 3) / 3), top: 3.0, x: 1.1 },
+  { nume: 'tub scurt', r: () => 0.16, top: 2.2, x: 3.0 },
+];
+const N = 300;
+VASE.forEach(v => { v.tab = [0]; let s = 0; for (let i = 1; i <= N; i++) { const y = v.top * (i - 0.5) / N; s += Math.PI * v.r(y) ** 2 * v.top / N; v.tab.push(s); } v.max = s; v.V = 0; v.h = 0; });
+const volLa = (v, h) => { h = Math.max(0, Math.min(v.top, h)); const k = h / v.top * N, i = Math.floor(k); return i >= N ? v.max : v.tab[i] + (v.tab[i + 1] - v.tab[i]) * (k - i); };
+const nivel = (v, V) => { if (V <= 0) return 0; if (V >= v.max) return v.top; let a = 0, b = N; while (b - a > 1) { const m = (a + b) >> 1; if (v.tab[m] < V) a = m; else b = m; } return v.top * (a + (V - v.tab[a]) / (v.tab[b] - v.tab[a])) / N; };
+const minTop = Math.min(...VASE.map(v => v.top));
+let revT = 0, deschis = true, sel = 0, mode = 'ex', s = null, runda = 0, R = null, raspuns = false, revarsat = false, curge = 0;
+const fv = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const pa = h => String(Math.round(h * 1000 / 10) * 10).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+function total() { return VASE.reduce((a, v) => a + v.V, 0); }
+function nivelComun(T) { let a = 0, b = minTop; if (VASE.reduce((x, v) => x + volLa(v, b), 0) <= T) return b; for (let i = 0; i < 40; i++) { const m = (a + b) / 2; if (VASE.reduce((x, v) => x + volLa(v, m), 0) < T) a = m; else b = m; } return (a + b) / 2; }
+function seteaza(nivele) { VASE.forEach((v, i) => { v.V = volLa(v, nivele[i]); v.h = nivele[i]; }); }
+function pas(dt) {
+  revarsat = false;
+  VASE.forEach(v => { if (v.V > v.max) { v.V = v.max; revarsat = true; } });
+  if (deschis) {
+    const T = total(), H = nivelComun(T);
+    if (VASE.reduce((x, v) => x + volLa(v, H), 0) < T - 1e-6) { revarsat = true; }
+    const k = Math.min(1, dt * 2.5);
+    VASE.forEach(v => { v.V += (volLa(v, H) - v.V) * k; });
+  }
+  VASE.forEach(v => { v.h = nivel(v, v.V); });
+  if (revarsat) revT = 2; else revT = Math.max(0, revT - dt);
+}
+function text() {
+  const egale = VASE.every(v => Math.abs(v.h - VASE[0].h) < 0.03);
+  let t = VASE.map(v => `${v.nume}: h = ${fv(v.h * 10)} cm, p = <b>${pa(v.h)} Pa</b>`).join('<br>');
+  t += '<br>' + (deschis ? (egale ? 'Robinetele sunt deschise: apa stă la <b>același nivel</b> în toate vasele, oricât de diferite ar fi. La fund, în același plan orizontal, presiunea e aceeași, deci și înălțimea apei e aceeași.' : 'Apa curge prin țeavă până când nivelurile se egalează…')
+    : 'Robinetele sunt închise: fiecare vas își păstrează apa. Toarnă în vase diferite, apoi deschide robinetele.');
+  if (revT > 0) t += '<br><b>Apa curge pe la gura tubului scurt!</b> Nivelul în toate vasele nu poate trece de gura celui mai scund, ca la ceainic: nu-l poți umple mai sus de gura ciocului.';
+  return t;
+}
+// --- scena ---
+const M = { apa: [] };
+function construieste(sc) {
+  const { THREE, root } = sc;
+  root.rotation.set(0.25, -0.35, 0);
+  const lume = new THREE.Group(); lume.position.y = -1.3; root.add(lume);
+  const sticla = new THREE.MeshStandardMaterial({ color: 0xdfeefa, transparent: true, opacity: 0.22, roughness: 0.1, side: THREE.DoubleSide, depthWrite: false });
+  const margine = new THREE.MeshStandardMaterial({ color: 0x9fb4c8, roughness: 0.3 });
+  M.matApa = new THREE.MeshStandardMaterial({ color: 0x2f8fd8, transparent: true, opacity: 0.7, roughness: 0.2 });
+  VASE.forEach((v, i) => {
+    const pts = []; for (let k = 0; k <= 40; k++) { const y = v.top * k / 40; pts.push(new THREE.Vector2(v.r(y) + 0.03, y)); }
+    const g = new THREE.Mesh(new THREE.LatheGeometry(pts, 32), sticla); g.position.x = v.x; g.renderOrder = 3; lume.add(g);
+    const inel = new THREE.Mesh(new THREE.TorusGeometry(v.r(v.top) + 0.03, 0.03, 8, 32), margine); inel.rotation.x = Math.PI / 2; inel.position.set(v.x, v.top, 0); lume.add(inel);
+    const apa = new THREE.Mesh(new THREE.BufferGeometry(), M.matApa); apa.position.x = v.x; lume.add(apa); M.apa.push({ mesh: apa, h: -1 });
+    const leg = new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.13, 0.3, 14), M.matApa); leg.position.set(v.x, -0.15, 0); lume.add(leg);
+    const et = eticheta(THREE, v.nume, { culoare: '#555c6b', marime: 0.32 }); et.position.set(v.x, v.top + 0.35, 0); lume.add(et);
+  });
+  const x0 = VASE[0].x, x1 = VASE[VASE.length - 1].x;
+  const teava = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.14, x1 - x0 + 0.28, 16), M.matApa); teava.rotation.z = Math.PI / 2; teava.position.set((x0 + x1) / 2, -0.35, 0); lume.add(teava);
+  const tg = new THREE.Mesh(new THREE.CylinderGeometry(0.17, 0.17, x1 - x0 + 0.34, 16, 1, true), sticla); tg.rotation.z = Math.PI / 2; tg.position.copy(teava.position); lume.add(tg);
+  M.robinete = [];
+  for (let i = 0; i < VASE.length - 1; i++) {
+    const x = (VASE[i].x + VASE[i + 1].x) / 2, rg = new THREE.Group(); rg.position.set(x, -0.35, 0);
+    rg.add(new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.2, 0.25, 16), new THREE.MeshStandardMaterial({ color: 0x8a8f98, metalness: 0.6, roughness: 0.4 })).rotateZ(Math.PI / 2));
+    const maner = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.5, 0.08), new THREE.MeshStandardMaterial({ color: 0xc1121f })); maner.position.y = 0.4; rg.add(maner);
+    lume.add(rg); M.robinete.push(rg);
+  }
+  const masa = new THREE.Mesh(new THREE.BoxGeometry(8.6, 0.1, 2), new THREE.MeshStandardMaterial({ color: 0xcdb891, roughness: 0.9 })); masa.position.y = -0.6; lume.add(masa);
+  M.cap = new THREE.Mesh(new THREE.PlaneGeometry(8.4, 0.012), new THREE.MeshBasicMaterial({ color: 0x1d4ed8, transparent: true, opacity: 0.6, depthTest: false })); M.cap.renderOrder = 6; lume.add(M.cap);
+  robinete();
+}
+function apaGeo(THREE, v, h) {
+  const pts = [new THREE.Vector2(0, 0)]; const n = Math.max(2, Math.ceil(h / v.top * 30));
+  for (let k = 0; k <= n; k++) { const y = h * k / n; pts.push(new THREE.Vector2(v.r(y), y)); }
+  pts.push(new THREE.Vector2(0, h));
+  return new THREE.LatheGeometry(pts, 28);
+}
+function robinete() { if (M.robinete) M.robinete.forEach(r => { r.rotation.x = deschis ? 0 : Math.PI / 2; }); }
+function deseneaza() {
+  if (!s) return;
+  VASE.forEach((v, i) => {
+    const a = M.apa[i]; if (Math.abs(a.h - v.h) < 0.004) return;
+    a.h = v.h; a.mesh.geometry.dispose(); a.mesh.visible = v.h > 0.01; if (v.h > 0.01) a.mesh.geometry = apaGeo(s.THREE, v, v.h);
+  });
+  const egale = deschis && VASE.every(v => Math.abs(v.h - VASE[0].h) < 0.03);
+  M.cap.visible = egale && VASE[0].h > 0.05; M.cap.position.set(0, VASE[0].h, 0.9);
+}
+// --- interfață ---
+function alegeVas(i) { sel = i; lab.querySelectorAll('[data-k="vas"] button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.i === i)); }
+lab.querySelector('[data-k="vas"]').innerHTML = VASE.map((v, i) => `<button data-i="${i}" aria-pressed="${i === 0}">${v.nume}</button>`).join('');
+lab.querySelector('[data-k="vas"]').addEventListener('click', e => { const b = e.target.closest('button'); if (b) alegeVas(+b.dataset.i); });
+lab.querySelector('[data-toarna]').addEventListener('click', () => { VASE[sel].V += 0.5; curge = 0.6; if (!s) { pas(1); pas(1); pas(1); } aratText(); });
+lab.querySelector('[data-scoate]').addEventListener('click', () => { VASE[sel].V = Math.max(0, VASE[sel].V - 0.5); if (!s) { pas(1); pas(1); pas(1); } aratText(); });
+const btR = lab.querySelector('[data-robinet]');
+function setRobinet(d) { deschis = d; btR.setAttribute('aria-pressed', d); btR.textContent = 'Robinete: ' + (d ? 'deschise' : 'închise'); robinete(); }
+btR.addEventListener('click', () => { setRobinet(!deschis); if (!s) { for (let i = 0; i < 6; i++) pas(1); } aratText(); });
+let ultimText = 0;
+let ultimHtml = '';
+function aratText() { if (mode !== 'ex') return; const h = text() + (areWebGL() ? '' : '<br><i>Modelul 3D nu merge pe acest dispozitiv, dar valorile de mai sus sunt calculate.</i>'); if (h !== ultimHtml) { ultimHtml = h; out.innerHTML = h; } }
+// --- provocarea ---
+const RUNDE = [
+  { q: 'Robinetele sunt închise. Cilindrul e aproape plin, celelalte vase au puțină apă. <b>Deschid robinetele.</b> În ce vas va urca apa cel mai sus?', o: ['în cilindru', 'în tubul scurt (e cel mai subțire)', 'în pâlnie', 'la fel de sus în toate'], a: 3,
+    start() { setRobinet(false); seteaza([2.6, 0.3, 0.3, 0.3]); }, dupa() { setRobinet(true); },
+    e: 'Apa curge până când nivelul e <b>același</b> în toate vasele. Forma și grosimea vasului nu contează.' },
+  { q: 'Acum apa stă la același nivel. Pe fundul cărui vas este <b>presiunea hidrostatică</b> cea mai mare?', o: ['pâlnia (are cea mai multă apă)', 'tubul scurt (are cea mai puțină apă)', 'vasul bombat', 'e la fel în toate'], a: 3,
+    start() { setRobinet(true); seteaza(VASE.map(() => 1.8)); }, dupa() {},
+    e: 'p = ρ · g · h depinde doar de <b>înălțimea</b> apei, nu de cantitatea ei sau de forma vasului: la h = 18 cm, p = 1 000 · 10 · 0,18 = <b>1 800 Pa</b> în fiecare vas. Acesta e „paradoxul hidrostatic”.' },
+  { q: 'Torn apă în cilindru, fără oprire. Până unde se poate umple <b>cilindrul</b> (înalt de 30 cm)?', o: ['până sus, la 30 cm', 'până la nivelul gurii tubului scurt (22 cm)', 'până la jumătate'], a: 1,
+    start() { setRobinet(true); seteaza(VASE.map(() => 1.2)); }, dupa() { curge = 6; },
+    e: 'Când apa ajunge la gura tubului scurt, se revarsă pe acolo: nivelul nu poate urca mai sus în niciun vas. Așa e făcut <b>ceainicul</b>: gura ciocului trebuie să fie cel puțin la fel de sus ca marginea vasului, altfel nu-l poți umple.' },
+];
+function provocare() {
+  runda = runda % RUNDE.length + 1; R = RUNDE[runda - 1]; raspuns = false; curge = 0;
+  R.start(); if (!s) VASE.forEach(v => { v.h = nivel(v, v.V); });
+  const t = lab.querySelector('[data-k="var"]');
+  t.innerHTML = R.o.map((o, i) => `<button data-i="${i}">${o}</button>`).join('');
+  out.innerHTML = `<b>Runda ${runda} din ${RUNDE.length}.</b> ${R.q}`;
+}
+lab.querySelector('[data-k="var"]').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b || raspuns) return;
+  raspuns = true; const ok = +b.dataset.i === R.a; R.dupa();
+  if (!s) { if (runda === 3) { VASE[0].V += 20; } for (let i = 0; i < 8; i++) pas(1); }
+  out.innerHTML = (ok ? '<b style="color:var(--good)">Corect!</b> ' : `<b>Nu chiar.</b> Răspunsul corect: <b>${R.o[R.a]}</b>. `) + R.e + ' Uită-te la model.' +
+    `<br><button data-next style="margin-top:8px">${runda < RUNDE.length ? 'Runda următoare' : 'De la capăt'}</button>`;
+  out.querySelector('[data-next]').onclick = provocare;
+});
+lab.querySelector('.tabs.mod').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  mode = b.dataset.m;
+  b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  lab.querySelector('.p-ex').hidden = mode !== 'ex'; lab.querySelector('.p-prov').hidden = mode !== 'prov';
+  if (mode === 'prov') { runda = 0; provocare(); } else { R = null; curge = 0; ultimHtml = ''; setRobinet(true); seteaza(VASE.map(() => 1.0)); aratText(); }
+});
+seteaza(VASE.map(() => 1.0));
+aratText();
+scena3d(lab.querySelector('.scena3d'), {
+  distanta: 12,
+  autoRotire: 0,
+  setup(sc) { s = sc; construieste(sc); deseneaza(); },
+  frame(sc, dt) {
+    const d = dt || 0.016;
+    if (curge > 0) { curge -= d; if (mode === 'prov' && R === RUNDE[2] && raspuns) VASE[0].V += d * 1.5; }
+    pas(d); deseneaza();
+    const t = performance.now(); if (mode === 'ex' && t - ultimText > 250) { ultimText = t; aratText(); }
+  },
+});
+</script>
