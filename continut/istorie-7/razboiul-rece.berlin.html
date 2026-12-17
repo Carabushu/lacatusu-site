@@ -1,0 +1,143 @@
+<div class="lab" id="lab-berlin">
+<h3>Laborator: Berlinul, un oraș împărțit</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<div data-an style="font-weight:700;font-size:20px;margin:6px 0 2px"></div>
+<svg viewBox="0 0 600 330" role="img" aria-label="Schemă: Germania împărțită, cu Berlinul în mijlocul Germaniei de Est, și orașul Berlin împărțit în patru sectoare" style="max-width:660px;margin:0 auto;display:block;border-radius:10px;background:#d6e6ef;touch-action:manipulation"></svg>
+<div data-ctl>
+<label style="display:block;font-size:15px">Anii: <input type="range" min="0" max="4" value="0" step="1" data-t style="width:100%;accent-color:var(--acc)"></label>
+<p style="margin:4px 0"><button data-play>▶ Pornește</button></p>
+</div>
+<div data-text style="margin:6px 0"></div>
+<div class="out" aria-live="polite">Atinge un sector al orașului.</div>
+<p class="src" style="margin-bottom:0">Schemă, nu la scară: formele Germaniei și ale Berlinului sunt simplificate. Datele: <a href="https://en.wikipedia.org/wiki/Berlin_Blockade">Berlin Blockade</a> și <a href="https://en.wikipedia.org/wiki/Berlin_Wall">Berlin Wall</a> (Wikipedia); <a href="https://www.berliner-mauer-gedenkstaette.de/en/">Memorialul Zidului Berlinului</a>.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-berlin'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const sl = lab.querySelector('[data-t]'), bPlay = lab.querySelector('[data-play]');
+const redus = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const ANI = ['1945', '1948–1949', '1961', '1989', '1990'];
+const TXT = [
+  'După război, Germania e împărțită în <b>patru zone de ocupație</b> (americană, britanică, franceză, sovietică). <b>Berlinul</b>, aflat în mijlocul zonei sovietice, e împărțit și el în <b>patru sectoare</b>.',
+  '<b>Blocada Berlinului</b>: URSS închide drumurile și căile ferate spre Berlinul de Vest. Americanii și britanicii aduc hrană și cărbune <b>cu avioanele</b>, pe trei culoare aeriene (<b>podul aerian</b>), aproape un an. În mai 1949, sovieticii renunță.',
+  '13 august 1961: Germania de Est ridică <b>Zidul Berlinului</b>, ca să-și oprească cetățenii să fugă în Vest. Zidul înconjoară tot Berlinul de Vest (circa 155 km). Cel puțin 140 de oameni au murit încercând să-l treacă.',
+  '9 noiembrie 1989: granița se deschide și <b>Zidul cade</b>. Berlinezii din Est și din Vest trec liberi și sparg zidul.',
+  '3 octombrie 1990: <b>Germania se reunifică</b>, iar Berlinul redevine un singur oraș, capitala Germaniei unite.',
+];
+// orașul: un cerc deformat, tăiat în sectoare (unghiuri în grade, 0 = est, sensul acelor de ceas)
+const CX = 445, CY = 170, R = (a) => 118 + 14 * Math.sin(a * 3 * Math.PI / 180) + 8 * Math.cos(a * 5 * Math.PI / 180);
+const pt = (a, f = 1) => [CX + R(a) * f * Math.cos(a * Math.PI / 180), CY + R(a) * f * Math.sin(a * Math.PI / 180) * 0.92];
+const felie = (a0, a1) => { let d = `M${CX} ${CY}`; for (let a = a0; a <= a1; a += 3) d += 'L' + pt(a).map(v => v.toFixed(1)).join(' '); return d + 'Z'; };
+const arc = (a0, a1) => { let d = ''; for (let a = a0; a <= a1; a += 3) d += (d ? 'L' : 'M') + pt(a).map(v => v.toFixed(1)).join(' '); return d; };
+const S = {
+  sov: ['Sectorul sovietic (Berlinul de Est)', -85, 80, '#d0646f'],
+  us: ['Sectorul american', 80, 170, '#2f6db5'],
+  uk: ['Sectorul britanic', 170, 218, '#5a8fd0'],
+  fr: ['Sectorul francez', 218, 275, '#8fb6e3'],
+};
+const VEST = '#4f86c6';
+// Germania, schematic: vest și est
+const RFG = 'M30 40 L120 28 L128 70 L112 110 L130 150 L118 200 L132 250 L108 300 L40 300 L22 250 L35 190 L20 130 L36 90Z';
+const RDG = 'M120 28 L175 22 L230 40 L236 90 L228 140 L238 180 L200 215 L150 222 L130 150 L112 110 L128 70Z';
+const BER = [196, 105], ORASE = { Hamburg: [105, 55], Hanovra: [100, 118], Frankfurt: [70, 230] };
+let i = 0, mode = 'ex', timer = null, raf = null, pq = 0, scor = 0, gresit = false;
+function desen() {
+  const blocada = i === 1, zid = i === 2, cade = i === 3, unit = i === 4;
+  let h = `<path d="${RFG}" fill="${unit ? VEST : '#9cc3e6'}" stroke="#fff" stroke-width="2"/><path d="${RDG}" fill="${unit ? VEST : '#e8a7ad'}" stroke="#fff" stroke-width="2"/>`;
+  if (!unit) h += `<text x="62" y="170" font-size="15" font-weight="700" fill="#1d3f66">${i === 0 ? 'zonele' : 'RFG'}</text><text x="56" y="186" font-size="12" fill="#1d3f66">${i === 0 ? 'occidentale' : '(Vest)'}</text><text x="160" y="175" font-size="15" font-weight="700" fill="#7a1f2b">${i === 0 ? 'zona' : 'RDG'}</text><text x="155" y="191" font-size="12" fill="#7a1f2b">${i === 0 ? 'sovietică' : '(Est)'}</text>`;
+  else h += `<text x="90" y="175" font-size="16" font-weight="700" fill="#fff">Germania</text>`;
+  if (blocada) {
+    for (const [n, [x, y]] of Object.entries(ORASE)) {
+      h += `<path d="M${x} ${y} L${BER[0]} ${BER[1]}" stroke="#1d3f66" stroke-width="2.5" stroke-dasharray="6 5" fill="none"/><circle cx="${x}" cy="${y}" r="4" fill="#1d3f66"/><text x="${x - 6}" y="${y - 8}" font-size="12" text-anchor="end" fill="#1d3f66">${n}</text>`;
+    }
+    h += `<g data-avioane></g>`;
+    h += `<g stroke="#c00" stroke-width="4" stroke-linecap="round"><path d="M140 136 L156 152 M156 136 L140 152"/><path d="M150 70 L166 86 M166 70 L150 86"/></g><text x="148" y="250" font-size="12" fill="#c00" font-weight="700">drumuri blocate</text>`;
+  }
+  h += `<circle cx="${BER[0]}" cy="${BER[1]}" r="7" fill="#ffd166" stroke="#222" stroke-width="2"/><text x="${BER[0] + 10}" y="${BER[1] - 9}" font-size="13" font-weight="700">Berlin</text>`;
+  h += `<path d="M${BER[0] + 8} ${BER[1] - 2} L${CX - 130} ${CY - 70}" stroke="#555" stroke-dasharray="3 4"/><path d="M${BER[0] + 8} ${BER[1] + 4} L${CX - 125} ${CY + 70}" stroke="#555" stroke-dasharray="3 4"/>`;
+  // orașul
+  h += `<rect x="${CX - 156}" y="10" width="308" height="312" rx="14" fill="#efe9dc"/>`;
+  for (const [k, [n, a0, a1, c]] of Object.entries(S)) {
+    const fill = unit ? VEST : (cade && k === 'sov') ? '#e7a5ab' : c;
+    h += `<path data-s="${k}" d="${felie(a0, a1)}" fill="${fill}" stroke="${unit ? VEST : '#fff'}" stroke-width="2" style="cursor:pointer"/>`;
+  }
+  if (!unit) {
+    h += `<text x="${CX + 52}" y="${CY + 5}" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" pointer-events="none">sovietic</text>`;
+    h += `<text x="${CX - 58}" y="${CY + 70}" font-size="13" font-weight="700" fill="#fff" text-anchor="middle" pointer-events="none">american</text>`;
+    h += `<text x="${CX - 80}" y="${CY + 12}" font-size="13" font-weight="700" fill="#fff" text-anchor="middle" pointer-events="none">britanic</text>`;
+    h += `<text x="${CX - 45}" y="${CY - 62}" font-size="13" font-weight="700" fill="#1d3f66" text-anchor="middle" pointer-events="none">francez</text>`;
+  } else h += `<text x="${CX}" y="${CY + 5}" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" pointer-events="none">Berlin</text>`;
+  if (blocada || i === 0) h += `<g data-s="tempelhof" style="cursor:pointer"><circle cx="${CX - 12}" cy="${CY + 40}" r="9" fill="#fff" stroke="#1d3f66" stroke-width="2"/><text x="${CX - 12}" y="${CY + 45}" font-size="12" text-anchor="middle">✈</text></g>`;
+  if (zid || cade) {
+    const wall = arc(80, 275) + ' ' + `M${pt(275).join(' ')} L${CX} ${CY} L${pt(80).join(' ')}`;
+    h += `<path d="${wall}" fill="none" stroke="#333" stroke-width="7" stroke-linejoin="round" ${cade ? 'stroke-dasharray="14 10"' : ''}/>`;
+    h += `<path d="${wall}" fill="none" stroke="#bbb" stroke-width="3" stroke-linejoin="round" ${cade ? 'stroke-dasharray="14 10"' : ''}/>`;
+    h += `<text x="${CX + 8}" y="${CY - 105}" font-size="13" font-weight="700" fill="#222">${cade ? 'Zidul cade' : 'Zidul'}</text>`;
+  }
+  if (cade) h += `<g data-oameni></g>`;
+  svg.innerHTML = h;
+  svg.querySelectorAll('[data-s]').forEach(e => e.addEventListener('click', () => atinge(e.dataset.s)));
+  lab.querySelector('[data-an]').textContent = ANI[i];
+  lab.querySelector('[data-text]').innerHTML = TXT[i];
+  anim();
+}
+function anim() {
+  cancelAnimationFrame(raf);
+  const g = svg.querySelector('[data-avioane]'), o = svg.querySelector('[data-oameni]');
+  if (!g && !o) return;
+  const t0 = performance.now();
+  const pas = (t) => {
+    const s = redus ? 0.5 : ((t - t0) / 3200) % 1;
+    if (g) g.innerHTML = Object.values(ORASE).map(([x, y], k) => {
+      const f = (s + k / 3) % 1, X = x + (BER[0] - x) * f, Y = y + (BER[1] - y) * f;
+      return `<text x="${X}" y="${Y + 5}" font-size="16" text-anchor="middle">✈</text>`;
+    }).join('');
+    if (o) o.innerHTML = [0, 1, 2, 3].map(k => {
+      const f = (s + k / 4) % 1, y = CY - 60 + k * 38, X = CX + 30 - 70 * f;
+      return `<circle cx="${X}" cy="${y}" r="5" fill="#222"/><circle cx="${X + 70 * f * 2 - 30}" cy="${y + 15}" r="5" fill="#555"/>`;
+    }).join('');
+    if (!redus) raf = requestAnimationFrame(pas);
+  };
+  raf = requestAnimationFrame(pas);
+}
+const INFO = {
+  sov: () => i === 4 ? 'Berlinul unit, capitala Germaniei.' : i >= 3 ? '<b>Berlinul de Est</b>: în 1989, berlinezii trec liber în Vest.' : '<b>Sectorul sovietic</b> (Berlinul de Est). Din 1949, capitala Germaniei de Est (RDG), stat comunist.',
+  us: () => '<b>Sectorul american</b>, parte din Berlinul de Vest' + (i === 1 ? '. Aici era aeroportul <b>Tempelhof</b>, unde aterizau avioanele podului aerian.' : '.'),
+  uk: () => '<b>Sectorul britanic</b>, parte din Berlinul de Vest.',
+  fr: () => '<b>Sectorul francez</b>, parte din Berlinul de Vest.',
+  tempelhof: () => '<b>Aeroportul Tempelhof</b>, în sectorul american: aici aterizau avioanele podului aerian (1948–1949).',
+};
+const P = [
+  { an: 0, q: 'Atinge sectorul care a devenit Berlinul de Est.', ok: ['sov'], e: 'Sectorul sovietic.' },
+  { an: 1, q: 'Unde aterizau avioanele podului aerian? Atinge aeroportul.', ok: ['tempelhof', 'us'], e: 'Tempelhof, în sectorul american.' },
+  { an: 2, q: 'Zidul înconjura o parte a orașului. Atinge un sector din interiorul lui.', ok: ['us', 'uk', 'fr'], e: 'Zidul înconjura Berlinul de Vest (sectoarele american, britanic și francez), ca o insulă în mijlocul RDG.' },
+];
+function atinge(k) {
+  if (mode === 'ex') { out.innerHTML = INFO[k](); return; }
+  const q = P[pq]; if (!q) return;
+  if (q.ok.includes(k)) { if (!gresit) scor++; out.innerHTML = `${OK('Corect.')} ${q.e} <button data-urm>Mai departe</button>`; out.querySelector('[data-urm]').addEventListener('click', () => { pq++; intrebare(); }); }
+  else { gresit = true; out.innerHTML = `${NO('Nu încă.')} Mai încearcă. <br><b>${q.q}</b>`; }
+}
+function intrebare() {
+  const q = P[pq];
+  if (!q) { out.innerHTML = `<b>Gata: ${scor} din ${P.length} din prima încercare.</b>`; return; }
+  gresit = false; i = q.an; sl.value = i; desen(); out.innerHTML = `<b>Întrebarea ${pq + 1} din ${P.length}:</b> ${q.q}`;
+}
+const stop = () => { clearInterval(timer); timer = null; bPlay.textContent = '▶ Pornește'; };
+bPlay.addEventListener('click', () => {
+  if (timer) return stop();
+  if (i >= 4) { i = 0; sl.value = 0; desen(); }
+  bPlay.textContent = '⏸ Oprește';
+  timer = setInterval(() => { if (i >= 4) return stop(); i++; sl.value = i; desen(); }, 3500);
+});
+sl.addEventListener('input', () => { stop(); i = +sl.value; desen(); });
+lab.querySelectorAll('.tabs button').forEach(b => b.addEventListener('click', () => {
+  mode = b.dataset.m; stop();
+  lab.querySelectorAll('.tabs button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  lab.querySelector('[data-ctl]').style.display = mode === 'ex' ? '' : 'none';
+  if (mode === 'pr') { pq = 0; scor = 0; intrebare(); } else out.innerHTML = 'Atinge un sector al orașului.';
+}));
+desen();
+}
+</script>

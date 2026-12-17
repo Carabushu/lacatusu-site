@@ -31,7 +31,7 @@ python3 tools/build.py
 - `continut/<materie>-<clasa>/<slug>.<nume>.html`: laboratorul interactiv al lecției, inclus cu `[[lab nume]]`.
 - `continut/<materie>-<clasa>/teste-u<N>.yaml`: banca testelor recapitulative ale unității N (model: `continut/MODEL-teste.yaml`). Generatorul face `invata-altfel/<materie>-<clasa>/teste-u<N>.html`: 10 teste a câte 10 întrebări (I. 4 alegere, II. 3 A/F, III. completare, IV. asociere, V. aplicație), 9 p + 1 p din oficiu, notă rotunjită; linkurile din cuprins, lecții și Exersează apar singure. Motorul: `invata-altfel/teste.js` (generic, nu-l modifica pentru o unitate).
 - **Nu edita direct** fișierele generate (`invata-altfel/<materie>-<clasa>/*.html`, `invata-altfel/intrebari.js`, `teste-u*.html`): se suprascriu. Editează YAML-ul și rulează generatorul. Commit atât sursa, cât și fișierele generate (GitHub Pages servește HTML-ul).
-- Fișierele scrise de mână: `invata-altfel/index.html`, `exerseaza.html`, `quiz.js`, `teste.js`, `style.css`, `lab3d.js`.
+- Fișierele scrise de mână: `invata-altfel/index.html`, `exerseaza.html`, `quiz.js`, `teste.js`, `style.css`, `lab3d.js`, `harta.js` (hărțile din `harti/` se fac cu `tools/harti.py`).
 
 ## Modele 3D în laboratoare (three.js)
 
@@ -40,6 +40,13 @@ python3 tools/build.py
 - Un laborator 3D e un fișier `continut/<materie>-<clasa>/<slug>.<nume>.html` cu `<div class="scena3d" role="img" aria-label="...">` și `<script type="module">import { scena3d } from '../lab3d.js'; ...</script>`, inclus cu `[[lab nume]]` (merge și în secțiunile cu cheia `html`, pe rând separat). Interfața (butoane, texte, provocare) se pornește imediat, fără să aștepte modelul; tot ce ține de model verifică dacă scena există (`null` = fără WebGL), ca laboratorul să meargă și fără 3D.
 - Exemplu complet: `continut/chimie-7/atomul.atom3d.html` (atomul primelor 20 de elemente, cu mod Explorează și Provocare). Folosește 3D doar unde ajută la înțelegere (atomi, molecule, cristale, corpuri geometrice, organe), cel mult un model 3D pe pagină, cu forme simple (sfere, cilindri), fără fișiere de modele mari.
 - Verificare: în Chromium headless WebGL merge cu `--enable-unsafe-swiftshader --use-angle=swiftshader`; testează și cu `--disable-3d-apis` (trebuie să apară mesajul, iar restul laboratorului să meargă).
+
+## Hărți animate în laboratoare (istorie, geografie)
+
+- Motorul comun `invata-altfel/harta.js` (`harta(lab, cfg)`): hartă SVG cu cadre pe ani (cursor, ▶, ◀/▶|), culori și legendă pe cadru, săgeți, puncte, linii, etichete, „atinge o țară” (Explorează) și provocări „atinge pe hartă”. Instrucțiunile sunt în capul fișierului. Harta se încarcă abia când laboratorul ajunge pe ecran.
+- Hărțile sunt JSON-uri în `invata-altfel/harti/` (piese = regiuni, `b` = granițele pe „ere”), făcute cu `python3 tools/harti.py` (rulat de mână, nu de build; are nevoie de `pip install shapely`). Nu edita JSON-urile de mână: schimbă `tools/harti.py` și rulează-l.
+- Surse: Natural Earth (domeniu public) pentru granițele de azi, județe, landuri, râuri; historical-basemaps (A. Ourednik, GPL-3.0) pentru granițele din 1930 și 1938. Sursa și „hartă simplificată / aproximativ” se scriu sub fiecare hartă.
+- Exemple: `continut/istorie-7/relatii-internationale.harta.html` (Europa 1933–1939), `democratie-totalitarism.regimuri.html`, `razboiul-rece.cortina.html`, `al-doilea-razboi.harta.html`, `uniunea-europeana.extindere.html`. Schemele care nu sunt hărți (ex. `razboiul-rece.berlin.html`) se desenează direct în SVG, cu nota „schemă, nu la scară”.
 
 ## Structură
 

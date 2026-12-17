@@ -1,0 +1,76 @@
+<div class="lab" id="lab-harta3339">
+<h3>Laborator: harta Europei, 1933–1939</h3>
+<p style="margin:0 0 6px">Mută cursorul (sau apasă ▶) și urmărește cum se schimbă granițele, pas cu pas, până la război. Atinge o regiune ca să afli ce s-a întâmplat acolo.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0"><b>La test</b> (Evaluarea 3 din manual, subiectul IV) primești hărți ale Europei din 1933 și din 1939 și trebuie să numești trei modificări teritoriale: Anschluss-ul (Austria), regiunea sudetă, ocuparea Cehiei, Albania, împărțirea Poloniei.<br>Hartă simplificată. Granițele din 1930 și 1938: <a href="https://github.com/aourednik/historical-basemaps">historical-basemaps</a> (A. Ourednik, licență GPL-3.0); granițele de azi, landurile germane și Rinul: <a href="https://www.naturalearthdata.com/">Natural Earth</a> (domeniu public). Zona Renaniei și linia care a împărțit Polonia în 1939 sunt desenate aproximativ. Saar: <a href="https://en.wikipedia.org/wiki/1935_Saar_status_referendum">plebiscitul din 1935</a> (Wikipedia); sudul Slovaciei: <a href="https://en.wikipedia.org/wiki/First_Vienna_Award">primul arbitraj de la Viena</a> (Wikipedia).</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const DE = ['germania', 'renania', 'saar', 'austria', 'sudeti', 'boemia', 'danzig', 'polonia-v'];
+const pas = [0, 1, 2, 3, 4, 5, 6];
+// ce culoare primește fiecare piesă în fiecare cadru
+function culori(k) {
+  const c = { germania: 'de', renania: k >= 2 ? 'de' : 'dem', saar: k >= 1 ? 'de' : 'sn', italia: 'it', urss: 'urss', ungaria: 'hu' };
+  if (k >= 3) c.austria = 'de';
+  if (k >= 4) { c.sudeti = 'de'; c['slovacia-sud'] = 'hu'; }
+  if (k >= 5) { c.boemia = 'de'; c.slovacia = 'dep'; c.rutenia = 'hu'; c.albania = 'it'; }
+  if (k >= 6) { c.danzig = 'de'; c['polonia-v'] = 'de'; c['polonia-e'] = 'urss'; }
+  return c;
+}
+function etichete(k) {
+  const e = [[10.3, 51.6, 'Germania'], [12.6, 43.2, 'Italia'], [30.5, 55.5, 'URSS'], [19.4, 47.0, 'Ungaria'], [25.3, 45.9, 'România'],
+    [19.2, 44.2, 'Iugoslavia'], [3.6, 47.2, 'Franța'], [24.0, 55.5, 'Lituania'], [25.4, 43.0, 'Bulgaria']];
+  if (k < 6) e.push([19.8, 52.3, 'Polonia']);
+  if (k < 5) e.push([15.6, 49.7, 'Cehoslovacia']);
+  if (k < 3) e.push([14.3, 47.5, 'Austria']);
+  if (k < 5) e.push([20.0, 41.0, 'Albania']);
+  return e;
+}
+const T = [
+  ['1933', 'Ianuarie: <b>Hitler</b> ajunge cancelar. Octombrie: Germania <b>iese din Societatea Națiunilor</b>. Renania (hașurat) e zonă <b>demilitarizată</b>: Germania nu are voie să țină armată acolo. Teritoriul Saar e administrat de Societatea Națiunilor.', []],
+  ['1935', 'Ianuarie: locuitorii din <b>Saar</b> votă (plebiscit) revenirea la Germania. Martie: Hitler reintroduce <b>serviciul militar obligatoriu</b>, încălcând Tratatul de la Versailles.', ['saar']],
+  ['martie 1936', '7 martie: armata germană intră în <b>Renania</b> (remilitarizarea), încălcând tratatele de la Versailles și Locarno. Franța și Marea Britanie nu reacționează.', ['renania']],
+  ['martie 1938', '12–13 martie: Germania anexează <b>Austria</b> (<b>Anschluss</b>). Nimeni nu o oprește.', ['austria']],
+  ['toamna 1938', '30 septembrie, <b>Acordul de la München</b>: Marea Britanie și Franța îi dau lui Hitler <b>regiunea sudetă</b> din Cehoslovacia. 2 noiembrie: <b>Ungaria</b> primește sudul Slovaciei.', ['sudeti', 'slovacia-sud']],
+  ['martie–aprilie 1939', '15 martie: Germania ocupă restul <b>Cehiei</b> (Boemia și Moravia), deși promisese pace la München. <b>Slovacia</b> devine un stat dependent de Germania, iar Ungaria ocupă Rutenia Subcarpatică. 7 aprilie: <b>Italia</b> ocupă <b>Albania</b>.', ['boemia', 'slovacia', 'rutenia', 'albania']],
+  ['septembrie 1939', '1 septembrie: Germania atacă <b>Polonia</b>; începe <b>Al Doilea Război Mondial</b>. 17 septembrie: armata sovietică intră în Polonia din est. Polonia e împărțită între Germania și URSS, după <b>protocolul secret</b> al Pactului Ribbentrop-Molotov.', ['polonia-v', 'polonia-e', 'danzig']],
+];
+const ERA = ['1933', '1935', '1935', '1938a', '1938b', '1939a', '1939b'];
+const INFO = {
+  renania: k => k < 2 ? '<b>Renania</b>: zonă demilitarizată din 1919. Germania nu avea voie să țină armată aici, ca Franța să fie în siguranță.' : '<b>Renania</b>: remilitarizată de Hitler pe 7 martie 1936, fără ca Franța sau Marea Britanie să reacționeze.',
+  saar: k => k < 1 ? '<b>Teritoriul Saar</b>: administrat de Societatea Națiunilor din 1920, cu minele de cărbune date Franței.' : '<b>Saar</b>: revine la Germania în 1935, după un plebiscit (vot al locuitorilor).',
+  austria: k => k < 3 ? '<b>Austria</b>: stat independent. Tratatele de pace interziceau unirea ei cu Germania.' : '<b>Austria</b>: anexată de Germania în martie 1938 (<b>Anschluss</b>).',
+  sudeti: k => k < 4 ? '<b>Regiunea sudetă</b>: zona de graniță a Cehoslovaciei, cu mulți locuitori vorbitori de germană. Hitler o cere în 1938.' : '<b>Regiunea sudetă</b>: dată Germaniei prin <b>Acordul de la München</b> (septembrie 1938). Cehoslovacia nu a fost nici măcar invitată.',
+  boemia: k => k < 5 ? '<b>Cehia</b> (Boemia și Moravia), parte a Cehoslovaciei, o democrație.' : '<b>Boemia și Moravia</b>: ocupate de Germania pe 15 martie 1939 („Protectoratul Boemiei și Moraviei”).',
+  slovacia: k => k < 5 ? '<b>Slovacia</b>, parte a Cehoslovaciei.' : '<b>Slovacia</b>: din martie 1939, stat separat, dependent de Germania.',
+  'slovacia-sud': k => k < 4 ? '<b>Sudul Slovaciei</b>, parte a Cehoslovaciei, cu mulți locuitori maghiari.' : '<b>Sudul Slovaciei</b>: dat Ungariei în noiembrie 1938 (primul arbitraj de la Viena, decis de Germania și Italia).',
+  rutenia: k => k < 5 ? '<b>Rutenia Subcarpatică</b>, cea mai estică parte a Cehoslovaciei, vecină cu România.' : '<b>Rutenia Subcarpatică</b>: ocupată de Ungaria în martie 1939.',
+  albania: k => k < 5 ? '<b>Albania</b>: regat condus de Zogu I, tot mai dependent de Italia.' : '<b>Albania</b>: ocupată de Italia lui Mussolini pe 7 aprilie 1939.',
+  danzig: k => k < 6 ? '<b>Orașul liber Danzig</b> (azi Gdańsk), sub protecția Societății Națiunilor. Hitler îl cerea de la Polonia.' : '<b>Danzig</b>: anexat de Germania în septembrie 1939.',
+  'polonia-v': k => k < 6 ? '<b>Polonia</b>. Marea Britanie și Franța promit în martie 1939 că o vor apăra.' : '<b>Vestul Poloniei</b>: ocupat de Germania din 1 septembrie 1939.',
+  'polonia-e': k => k < 6 ? '<b>Polonia</b>. Estul ei fusese promis în secret URSS prin Pactul Ribbentrop-Molotov (august 1939).' : '<b>Estul Poloniei</b>: ocupat de URSS din 17 septembrie 1939, cum stabilea protocolul secret.',
+  germania: () => '<b>Germania</b> lui Hitler (stat totalitar nazist): vrea să anuleze Tratatul de la Versailles, „diktatul”.',
+  italia: () => '<b>Italia</b> lui Mussolini (stat totalitar fascist); în 1936 formează cu Germania Axa Roma-Berlin.',
+  urss: () => '<b>URSS</b> lui Stalin (stat totalitar comunist).',
+  ungaria: () => '<b>Ungaria</b>: stat revizionist, voia înapoi teritoriile pierdute în 1920 (Tratatul de la Trianon).',
+  romania: () => '<b>România</b>: voia păstrarea granițelor; aliată în Mica Înțelegere cu Cehoslovacia și Iugoslavia.',
+};
+harta(document.getElementById('lab-harta3339'), {
+  date: '../harti/europa-1933-1939.json',
+  culori: {
+    de: ['#8e2c38', 'Germania'], dem: ['#8e2c38', 'Renania: zonă demilitarizată', true], sn: ['#5f93b8', 'administrat de Societatea Națiunilor'],
+    dep: ['#d39aa2', 'stat dependent de Germania'], it: ['#4e8a3e', 'Italia'], hu: ['#d9952b', 'Ungaria'], urss: ['#7b4f9e', 'URSS'],
+  },
+  cadre: T.map(([an, text, nou], k) => ({ an, era: ERA[k], text, nou, c: culori(k), etichete: etichete(k),
+    sageti: k === 6 ? [[13.5, 52.6, 19.2, 52.3, '#222'], [29.5, 52.8, 24.6, 52.2, '#222']] : [] })),
+  info: (id, k) => INFO[id] ? INFO[id](k) : null,
+  provocari: [
+    { cadru: 2, q: 'Atinge zona în care Hitler a trimis armata în martie 1936, încălcând tratatele.', ok: ['renania'], e: 'Remilitarizarea Renaniei.' },
+    { cadru: 3, q: 'Atinge statul anexat de Germania în martie 1938.', ok: ['austria'], e: 'Anschluss-ul.' },
+    { cadru: 4, q: 'Atinge regiunea dată lui Hitler prin Acordul de la München.', ok: ['sudeti'], e: 'Regiunea sudetă, din Cehoslovacia.' },
+    { cadru: 5, q: 'Atinge teritoriul ocupat de Germania în martie 1939, deși Hitler promisese pace.', ok: ['boemia'], e: 'Boemia și Moravia (Cehia).' },
+    { cadru: 5, q: 'Atinge statul ocupat de Italia în aprilie 1939.', ok: ['albania'], e: 'Albania.' },
+    { cadru: 6, q: 'Atinge partea Poloniei ocupată de URSS în septembrie 1939.', ok: ['polonia-e'], e: 'Estul Poloniei, după protocolul secret.' },
+  ],
+});
+</script>
