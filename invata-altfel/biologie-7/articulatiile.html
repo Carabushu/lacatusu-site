@@ -58,6 +58,176 @@
 <ol class="chain"><li><strong>Cartilajele articulare</strong> acoperă capetele oaselor, netede și alunecoase.</li><li><strong>Capsula articulară</strong> învelește articulația, ține oasele în contact și împiedică ieșirea lor din loc.</li><li>O <strong>membrană subțire</strong> căptușește capsula și produce un <strong>lichid</strong> care hrănește cartilajele și ușurează mișcarea.</li><li><strong>Ligamentele</strong> (benzi rezistente) țin oasele în poziția corectă.</li></ol>
 <p><strong>Genunchiul</strong> e <strong>cea mai complexă articulație</strong>: are în plus <strong>meniscuri</strong> (pernuțe de cartilaj între femur și tibie) și <strong>rotula (patela)</strong>, prinsă în tendonul mușchiului cvadriceps femural.</p>
 <p>La umăr se articulează <strong>humerusul cu omoplatul</strong>; la cot, humerusul cu radiusul și ulna; la genunchi, <strong>femurul cu tibia</strong>.</p>
+<p>Umărul și cotul sunt amândouă articulații mobile, dar nu se mișcă la fel. Încearcă:</p>
+<div class="lab" id="lab-umarcot3d">
+<h3>Laborator 3D: umărul și cotul</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="prov" aria-pressed="false">Provocare: potrivește brațul</button></div>
+<div class="grid">
+<div>
+<div class="scena3d" role="img" aria-label="Model 3D al scheletului brațului: omoplatul și clavicula, humerusul cu capul sferic în cavitatea omoplatului, apoi cotul, radiusul, ulna și mâna; brațul se mișcă din glisoare"></div>
+<div class="tabs" data-k="focus" style="margin:8px 0 0"><button data-v="tot" aria-pressed="true">Tot brațul</button><button data-v="umar" aria-pressed="false">Umărul</button><button data-v="cot" aria-pressed="false">Cotul</button></div>
+</div>
+<div>
+<p style="margin:0 0 4px;font-weight:700">Umărul</p>
+<label class="gl" style="display:block;font-size:15px">Înainte / înapoi: <b data-o="flex">0°</b><input type="range" min="-45" max="170" value="0" data-g="flex" style="width:100%;accent-color:var(--acc)"></label>
+<label class="gl" style="display:block;font-size:15px">În lateral: <b data-o="abd">0°</b><input type="range" min="0" max="120" value="0" data-g="abd" style="width:100%;accent-color:var(--acc)"></label>
+<label class="gl" style="display:block;font-size:15px">Răsucire: <b data-o="rot">0°</b><input type="range" min="-80" max="70" value="0" data-g="rot" style="width:100%;accent-color:var(--acc)"></label>
+<p style="margin:10px 0 4px;font-weight:700">Cotul</p>
+<label class="gl" style="display:block;font-size:15px">Îndoire: <b data-o="cot">0°</b><input type="range" min="0" max="145" value="0" data-g="cot" style="width:100%;accent-color:var(--acc)"></label>
+<p style="margin:6px 0 10px"><button data-lateral>Încearcă să miști cotul în lateral</button></p>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Trage peste model ca să-l rotești. Model simplificat al brațului stâng, văzut din față, în poziția în care îl desenează atlasele de anatomie: brațul pe lângă corp, palma înainte. Albastru: cartilajele articulare (capul humerusului în cavitatea omoplatului; capătul humerusului în scobitura ulnei). Unghiurile maxime sunt cele obișnuite la un om sănătos; când ridici brațul sus, deasupra umărului, se rotește și omoplatul.</p>
+</div>
+<script type="module">
+import { scena3d, eticheta, areWebGL } from '../lab3d.js';
+const lab = document.getElementById('lab-umarcot3d'), out = lab.querySelector('.out'), tabF = lab.querySelector('[data-k="focus"]'), btL = lab.querySelector('[data-lateral]');
+const G = {}; lab.querySelectorAll('[data-g]').forEach(i => G[i.dataset.g] = i);
+const val = () => ({ flex: +G.flex.value, abd: +G.abd.value, rot: +G.rot.value, cot: +G.cot.value });
+const rad = g => g * Math.PI / 180;
+let s = null, mod = null, brat = null, fantoma = null, focus = 'tot', fy = -2.4, tremur = 0, mode = 'ex', tinta = null, runda = 0;
+const FOC = { tot: [-2.6, 14.5], umar: [0, 5.5], cot: [null, 6] };
+const GEN = '<b>Umărul</b>: capul humerusului e o <b>sferă</b> așezată într-o scobitură a omoplatului, deci brațul se mișcă <b>în toate direcțiile</b> (3 glisoare). <b>Cotul</b>: humerusul și ulna se potrivesc ca o <b>balama</b>, deci antebrațul doar se <b>îndoaie</b> și se <b>întinde</b> (1 glisor).';
+
+function intre(THREE, a, b, r, mat, r2 = r) {
+  const A = new THREE.Vector3(...a), B = new THREE.Vector3(...b), d = B.clone().sub(A);
+  const m = new THREE.Mesh(new THREE.CylinderGeometry(r2, r, d.length(), 18), mat);
+  m.position.copy(A).addScaledVector(d, 0.5);
+  m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize());
+  return m;
+}
+// brațul: umăr (pivot în centrul capului humeral) → humerus → cot (pivot) → antebraț și mână
+function construiesteBrat(THREE, os, cart) {
+  const umar = new THREE.Group(); umar.rotation.order = 'XZY';
+  umar.add(new THREE.Mesh(new THREE.SphereGeometry(0.5, 28, 18), cart));
+  umar.add(intre(THREE, [0.12, -0.3, 0], [0, -3.2, 0], 0.2, os, 0.24));
+  const troh = new THREE.Mesh(new THREE.CylinderGeometry(0.25, 0.25, 0.8, 20), cart);
+  troh.rotation.z = Math.PI / 2; troh.position.y = -3.45; umar.add(troh);
+  umar.add(intre(THREE, [-0.45, -3.4, 0], [0.45, -3.4, 0], 0.17, os));
+  const cot = new THREE.Group(); cot.position.y = -3.45; umar.add(cot);
+  const scob = new THREE.Mesh(new THREE.CylinderGeometry(0.33, 0.33, 0.45, 20, 1, true, Math.PI / 2, Math.PI), cart);
+  scob.geometry.rotateZ(Math.PI / 2); scob.rotation.x = -0.5; scob.position.x = -0.12; cot.add(scob);
+  cot.add(intre(THREE, [-0.14, -0.3, -0.12], [-0.12, -2.95, 0], 0.17, os, 0.1));   // ulna (spre corp)
+  cot.add(intre(THREE, [0.22, -0.2, 0.02], [0.2, -2.95, 0], 0.09, os, 0.16));     // radius (spre degetul mare)
+  const mana = new THREE.Mesh(new THREE.BoxGeometry(0.75, 0.95, 0.18), os); mana.position.y = -3.55; cot.add(mana);
+  const deget = new THREE.Mesh(new THREE.BoxGeometry(0.17, 0.5, 0.17), os);
+  deget.position.set(0.5, -3.35, 0.08); deget.rotation.z = 0.45; cot.add(deget);
+  return { umar, cot };
+}
+function pune(b, v) {
+  b.umar.rotation.set(-rad(v.flex), rad(v.rot), rad(v.abd));
+  b.cot.rotation.set(-rad(v.cot), 0, 0);
+}
+function construieste(sc) {
+  const { THREE, root } = sc;
+  root.rotation.set(0.15, -0.45, 0);
+  mod = new THREE.Group(); root.add(mod);
+  const os = new THREE.MeshStandardMaterial({ color: 0xece0c2, roughness: 0.7 });
+  const cart = new THREE.MeshStandardMaterial({ color: 0x7fb8dd, roughness: 0.35, side: THREE.DoubleSide });
+  // omoplatul (în spate) cu scobitura lui, și clavicula (în față)
+  const sh = new THREE.Shape(); sh.moveTo(-0.6, 0.35); sh.lineTo(-2.5, 0.55); sh.lineTo(-2.2, -2.5); sh.lineTo(-0.7, -0.4); sh.closePath();
+  const pl = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, { depth: 0.08, bevelEnabled: false }), os);
+  pl.position.z = -0.55; pl.rotation.y = 0.35; mod.add(pl);
+  mod.add(intre(THREE, [-0.6, 0, -0.35], [-0.95, 0.05, -0.55], 0.25, os));
+  const glen = new THREE.Mesh(new THREE.SphereGeometry(0.58, 24, 8, 0, Math.PI * 2, 0, 0.85), cart);
+  glen.rotation.z = Math.PI / 2; mod.add(glen);
+  mod.add(intre(THREE, [-0.1, 0.62, 0.15], [-2.7, 0.5, 0.75], 0.1, os));
+  const e1 = eticheta(THREE, 'omoplat', { culoare: '#555c6b', marime: 0.32 }); e1.position.set(-1.6, -1.3, 0.1); mod.add(e1);
+  const e2 = eticheta(THREE, 'claviculă', { culoare: '#555c6b', marime: 0.32 }); e2.position.set(-1.8, 0.95, 0.6); mod.add(e2);
+  brat = construiesteBrat(THREE, os, cart); mod.add(brat.umar);
+  const eh = eticheta(THREE, 'humerus', { culoare: '#555c6b', marime: 0.32 }); eh.position.set(0.75, -1.8, 0); brat.umar.add(eh);
+  const er = eticheta(THREE, 'radius', { culoare: '#555c6b', marime: 0.28 }); er.position.set(0.75, -1.5, 0); brat.cot.add(er);
+  const eu = eticheta(THREE, 'ulna', { culoare: '#555c6b', marime: 0.28 }); eu.position.set(-0.7, -1.5, 0); brat.cot.add(eu);
+  const fm = new THREE.MeshBasicMaterial({ color: 0xc1121f, transparent: true, opacity: 0.22, depthWrite: false });
+  fantoma = construiesteBrat(THREE, fm, fm); fantoma.umar.visible = false; mod.add(fantoma.umar);
+  pune(brat, val());
+}
+function aratValori() { for (const k in G) lab.querySelector(`[data-o="${k}"]`).textContent = G[k].value + '°'; }
+function descrie(k) {
+  const v = val(); let t = '';
+  if (k === 'flex') t = v.flex > 5 ? `<b>Flexie în umăr</b>: brațul se ridică în față (${v.flex}°).` : v.flex < -5 ? `<b>Extensie în umăr</b>: brațul merge înapoi (${-v.flex}°). Înapoi merge mult mai puțin decât în față.` : 'Brațul stă pe lângă corp.';
+  if (k === 'abd') t = v.abd > 5 ? `Brațul se <b>ridică în lateral</b> (${v.abd}°): a doua direcție în care se mișcă umărul.` : 'Brațul stă pe lângă corp.';
+  if (k === 'rot') t = v.rot ? `<b>Rotație</b>: humerusul se răsucește în jurul lui, cu capul sferic în scobitură${v.cot < 30 ? '. Îndoaie cotul ca să vezi mai bine răsucirea' : ''}.` : 'Fără răsucire.';
+  if (k === 'cot') t = v.cot > 5 ? `<b>Flexie în cot</b>: antebrațul se îndoaie (${v.cot}°). Când îl readuci la 0°, faci <b>extensie</b>.` : 'Cotul e întins (extensie).';
+  out.innerHTML = t + '<br>' + GEN;
+}
+const POZE = [
+  [{ flex: 0, abd: 0, rot: 0, cot: 90 }, 'Ai ridicat o cană: doar <b>cotul</b> s-a îndoit (flexie), ca o balama.'],
+  [{ flex: 90, abd: 0, rot: 0, cot: 0 }, 'Brațul întins în față: <b>flexie în umăr</b>.'],
+  [{ flex: 0, abd: 90, rot: 0, cot: 0 }, 'Brațul ridicat în lateral, ca o aripă: umărul se mișcă și în această direcție.'],
+  [{ flex: 0, abd: 0, rot: -70, cot: 90 }, 'Mâna pe burtă: cotul îndoit și humerusul <b>răsucit</b> spre corp, în umăr.'],
+  [{ flex: 150, abd: 0, rot: 0, cot: 40 }, 'Mâna ridicată în clasă: <b>flexie mare în umăr</b> și cotul puțin îndoit.'],
+  [{ flex: -30, abd: 0, rot: 0, cot: 100 }, 'Brațul dus înapoi (<b>extensie în umăr</b>) și cotul îndoit, ca atunci când tragi de o vâslă.'],
+];
+function provocare() {
+  runda = runda % POZE.length + 1;
+  tinta = POZE[runda - 1];
+  for (const k in G) G[k].value = 0;
+  aratValori(); if (brat) pune(brat, val());
+  if (fantoma) { pune(fantoma, tinta[0]); fantoma.umar.visible = true; }
+  setFocus('tot');
+  out.innerHTML = `<b>Poziția ${runda} din ${POZE.length}.</b> Mișcă glisoarele până când brațul tău se suprapune peste <b>brațul roșu transparent</b>. Rotește modelul ca să verifici din mai multe părți.` +
+    (areWebGL() ? '' : '<br>Fără model 3D nu poți juca; încearcă pe brațul tău: umărul se mișcă în toate direcțiile, cotul doar se îndoaie și se întinde.');
+}
+function verifica() {
+  if (!tinta) return;
+  const v = val(), t = tinta[0];
+  const ok = Object.keys(t).every(k => Math.abs(v[k] - t[k]) <= 15);
+  if (!ok) return;
+  out.innerHTML = `<b style="color:var(--good)">Potrivit!</b> ${tinta[1]}<br><button data-next style="margin-top:8px">Altă poziție</button>`;
+  tinta = null; if (fantoma) fantoma.umar.visible = false;
+  out.querySelector('[data-next]').onclick = provocare;
+}
+function setFocus(f) {
+  focus = f;
+  tabF.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === f));
+  if (s) s.distanta = FOC[f][1];
+}
+lab.querySelectorAll('[data-g]').forEach(i => i.addEventListener('input', () => {
+  aratValori(); if (brat) pune(brat, val());
+  if (mode === 'ex') descrie(i.dataset.g); else verifica();
+}));
+btL.addEventListener('click', () => {
+  tremur = 1;
+  out.innerHTML = '<b>Nu merge!</b> Capătul humerusului e un cilindru care stă într-o scobitură a ulnei, ca balamaua unei uși: se poate roti doar într-un plan, deci antebrațul doar se îndoaie și se întinde. Ligamentele de pe laturi îl țin să nu iasă în lateral.<br>Palma o poți totuși întoarce în sus și în jos: atunci radiusul se răsucește pe lângă ulnă.';
+});
+tabF.addEventListener('click', e => { const b = e.target.closest('button'); if (b) setFocus(b.dataset.v); });
+lab.querySelector('.tabs.mod').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  mode = b.dataset.m;
+  b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  btL.hidden = mode !== 'ex';
+  if (mode === 'prov') { runda = 0; provocare(); }
+  else { tinta = null; if (fantoma) fantoma.umar.visible = false; for (const k in G) G[k].value = 0; aratValori(); if (brat) pune(brat, val()); out.innerHTML = GEN; }
+});
+out.innerHTML = GEN + '<br>Mișcă glisoarele și uită-te cum se mișcă oasele.';
+aratValori();
+const v3 = [];
+scena3d(lab.querySelector('.scena3d'), {
+  distanta: FOC.tot[1],
+  autoRotire: 0,
+  setup(sc) { s = sc; construieste(sc); },
+  frame(sc, dt) {
+    const a = Math.min(1, (dt || 0.016) * 4);
+    // punctul pe care stă camera: umărul, cotul (oriunde ar fi ajuns) sau mijlocul brațului
+    let ty = FOC[focus][0], tx = 0, tz = 0;
+    if (focus === 'cot') {
+      if (!v3.length) v3.push(new sc.THREE.Vector3());
+      brat.cot.getWorldPosition(v3[0]); mod.worldToLocal(v3[0]);
+      tx = v3[0].x; ty = v3[0].y; tz = v3[0].z;
+    }
+    mod.userData.f = mod.userData.f || { x: 0, y: fy, z: 0 };
+    const f = mod.userData.f;
+    f.x += (tx - f.x) * a; f.y += (ty - f.y) * a; f.z += (tz - f.z) * a;
+    mod.position.set(-f.x, -f.y, -f.z);
+    // „încercarea” de a mișca cotul în lateral: tremură puțin și revine
+    if (tremur > 0) { tremur = Math.max(0, tremur - (dt || 0.016) * 1.2); brat.cot.rotation.z = Math.sin(tremur * 40) * 0.05 * tremur; }
+  },
+}).then(x => { s = x; if (!s) { tabF.hidden = true; btL.hidden = true; } });
+</script>
+
+
 <div class="mini" data-at="mobila"></div>
 
 <h2 id="parghii">Corpul tău e plin de pârghii</h2>
