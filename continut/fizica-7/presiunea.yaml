@@ -130,6 +130,10 @@ sectiuni:
     Manualul numește acest fenomen „paradoxul hidrostatic”. În cărțile de fizică, paradoxul hidrostatic se referă de obicei la faptul înrudit din „Tu ce crezi?”: presiunea pe fundul vasului depinde doar de înălțimea lichidului, nu de cantitatea lui sau de forma vasului.
     :::
 
+    Vezi în 3D: patru vase de forme diferite, legate jos printr-o țeavă cu robinete.
+
+    [[lab vase3d]]
+
     :::ro Barajul Vidraru
     Barajul de pe **Argeș**, terminat în **1966**, are **166 m** înălțime. Peretele lui de beton este mult mai gros jos decât sus, pentru că presiunea apei crește cu adâncimea. La **100 m** sub suprafața lacului, presiunea hidrostatică este p = 1 000 · 10 · 100 = **1 000 000 Pa** (1 MPa), de aproape **10 ori** presiunea atmosferică. Fiecare metru pătrat de baraj de acolo e împins cu o forță de un milion de newtoni, cât greutatea a circa 100 de mașini.
     :::

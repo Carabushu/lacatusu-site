@@ -1,0 +1,122 @@
+<div class="lab" id="lab-particule">
+<h3>Laborator: de ce apasă aerul?</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="prov" aria-pressed="false">Provocare: mută membrana</button></div>
+<canvas width="800" height="480" style="width:100%;height:auto;display:block;border-radius:10px;background:var(--bg)" role="img" aria-label="Animație: puncte care se mișcă repede în două încăperi despărțite de o membrană mobilă; stânga este aerul dintr-o sticlă, dreapta aerul de afară"></canvas>
+<div class="tabs"><button data-t="1">🔥 Încălzește aerul din sticlă</button><button data-t="-1">❄ Răcește aerul din sticlă</button></div>
+<div class="tabs"><button data-n="-1">Scoate aer din sticlă (pompă)</button><button data-n="1">Bagă aer în sticlă</button><button data-reset>↺ De la capăt</button></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Model simplificat, desenat în plan: fiecare punct ține locul unui număr uriaș de molecule de aer (într-un centimetru cub de aer sunt cam 25 de miliarde de miliarde de molecule). Moleculele nu se ciocnesc aici între ele; viteza lor crește cu temperatura. Membrana se oprește acolo unde aerul o apasă la fel de tare din ambele părți.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-particule'), cv = lab.querySelector('canvas'), ctx = cv.getContext('2d'), out = lab.querySelector('.out');
+const W = 800, H = 480, X0 = 20, X1 = 780, Y0 = 96, Y1 = 440, R = 5, V0 = 170, MID = (X0 + X1) / 2;
+const TEMP = { 200: 'rece', 300: 'ca afară', 400: 'cald', 500: 'foarte cald', 600: 'fierbinte' };
+let ruleaza = false, st, mode = 'ex', runda = 0, gata = false, peEcran = true, ultim = 0, ultimHtml = '';
+const viteza = T => V0 * Math.sqrt(T / 300);
+function part(stanga, T) {
+  const a = Math.random() * 2 * Math.PI, v = viteza(T) * (0.6 + 0.8 * Math.random());
+  const xa = stanga ? X0 + R : st.xm + 8, xb = stanga ? st.xm - 8 : X1 - R;
+  return { x: xa + Math.random() * (xb - xa), y: Y0 + R + Math.random() * (Y1 - Y0 - 2 * R), vx: v * Math.cos(a), vy: v * Math.sin(a), s: stanga };
+}
+function initial(nL = 60, TL = 300, xm = MID) {
+  st = { xm, TL, TR: 300, p: [], aL: 0, aR: 0 };
+  for (let i = 0; i < nL; i++) st.p.push(part(true, TL));
+  for (let i = 0; i < 60; i++) st.p.push(part(false, 300));
+}
+const nL = () => st.p.filter(q => q.s).length;
+function tinta() {
+  const a = nL() * st.TL, b = 60 * st.TR;
+  return Math.max(X0 + 60, Math.min(X1 - 60, (a * X1 + b * X0) / (a + b)));
+}
+function schimbaT(dir) {
+  const T = Math.max(200, Math.min(600, st.TL + 100 * dir));
+  if (T === st.TL) return;
+  const k = Math.sqrt(T / st.TL); st.TL = T;
+  st.p.forEach(q => { if (q.s) { q.vx *= k; q.vy *= k; } });
+}
+function schimbaN(dir) {
+  const st_ = st.p.filter(q => q.s);
+  if (dir < 0) { const scot = Math.floor(st_.length / 3); if (st_.length - scot < 8) return; let k = 0; st.p = st.p.filter(q => !(q.s && k++ < scot)); }
+  else { if (st_.length >= 150) return; for (let i = 0; i < 20; i++) st.p.push(part(true, st.TL)); }
+}
+function pas(dt) {
+  st.xm += (tinta() - st.xm) * Math.min(1, dt * 1.2);
+  let iL = 0, iR = 0;
+  for (const q of st.p) {
+    q.x += q.vx * dt; q.y += q.vy * dt;
+    if (q.y < Y0 + R) { q.y = Y0 + R; q.vy = Math.abs(q.vy); }
+    if (q.y > Y1 - R) { q.y = Y1 - R; q.vy = -Math.abs(q.vy); }
+    if (q.s) {
+      if (q.x < X0 + R) { q.x = X0 + R; q.vx = Math.abs(q.vx); }
+      if (q.x > st.xm - 4 - R) { q.x = st.xm - 4 - R; if (q.vx > 0) { iL += 2 * q.vx; q.vx = -q.vx; } }
+    } else {
+      if (q.x > X1 - R) { q.x = X1 - R; q.vx = -Math.abs(q.vx); }
+      if (q.x < st.xm + 4 + R) { q.x = st.xm + 4 + R; if (q.vx < 0) { iR += -2 * q.vx; q.vx = -q.vx; } }
+    }
+  }
+  if (dt > 0) { const k = Math.min(1, dt / 1.2); st.aL += (iL / dt - st.aL) * k; st.aR += (iR / dt - st.aR) * k; }
+}
+function deseneaza() {
+  const css = getComputedStyle(lab), acc = css.getPropertyValue('--acc').trim() || '#5a2d91', txt = css.color;
+  ctx.clearRect(0, 0, W, H);
+  ctx.fillStyle = 'rgba(78,168,222,0.10)'; ctx.fillRect(X0, Y0, st.xm - X0, Y1 - Y0);
+  ctx.fillStyle = 'rgba(120,120,120,0.07)'; ctx.fillRect(st.xm, Y0, X1 - st.xm, Y1 - Y0);
+  ctx.strokeStyle = txt; ctx.globalAlpha = 0.5; ctx.lineWidth = 3; ctx.strokeRect(X0, Y0, X1 - X0, Y1 - Y0); ctx.globalAlpha = 1;
+  ctx.fillStyle = acc; ctx.fillRect(st.xm - 4, Y0, 8, Y1 - Y0);
+  for (const q of st.p) { ctx.beginPath(); ctx.arc(q.x, q.y, R, 0, 2 * Math.PI); ctx.fillStyle = q.s ? '#1d70b8' : '#6b7280'; ctx.fill(); }
+  ctx.fillStyle = txt; ctx.font = '700 30px system-ui, sans-serif'; ctx.textBaseline = 'middle';
+  ctx.textAlign = 'left'; ctx.fillText('în sticlă: ' + TEMP[st.TL], X0, 24);
+  ctx.textAlign = 'right'; ctx.fillText('afară', X1, 24);
+  // cât de tare apasă fiecare parte pe membrană
+  const ref = Math.max(st.aL, st.aR, 1), lw = 150;
+  ctx.font = '26px system-ui, sans-serif';
+  ctx.textAlign = 'left'; ctx.fillText('apasă:', X0, 66); ctx.fillStyle = '#1d70b8'; ctx.fillRect(X0 + 90, 56, lw * st.aL / ref, 18);
+  ctx.fillStyle = txt; ctx.textAlign = 'right'; ctx.fillText('apasă:', X1 - lw - 10, 66); ctx.fillStyle = '#6b7280'; ctx.fillRect(X1 - lw * st.aR / ref, 56, lw * st.aR / ref, 18);
+}
+function text() {
+  const n = nL(), dif = st.xm - MID;
+  let t = `În sticlă: <b>${n}</b> molecule, aer <b>${TEMP[st.TL]}</b>. Afară: 60 de molecule, aer la temperatura obișnuită.<br>`;
+  t += 'Fiecare lovitură a unei molecule împinge puțin membrana. <b>Presiunea</b> aerului vine din aceste lovituri: cu cât sunt <b>mai multe molecule</b> și cu cât se mișcă <b>mai repede</b> (aer mai cald), cu atât aerul apasă mai tare.';
+  if (dif < -25) t += '<br>Aerul de afară apasă mai tare și a împins membrana <b>în sticlă</b>, ca pe oul din experiment.';
+  else if (dif > 25) t += '<br>Aerul din sticlă apasă mai tare și a împins membrana <b>spre afară</b>.';
+  else t += '<br>Membrana stă la mijloc: aerul apasă la fel de tare din ambele părți.';
+  return t;
+}
+function scrie(h) { if (h !== ultimHtml) { ultimHtml = h; out.innerHTML = h; } }
+const RUNDE = [
+  { txt: 'Fă ca aerul de afară să împingă membrana <b>în sticlă</b>, ca pe oul din experiment. Pompa e oprită: nu poți scoate aer.', start() { initial(); }, n: false,
+    ok: () => st.xm < MID - 60, fin: 'Ai răcit aerul din sticlă: moleculele s-au mișcat mai încet, au lovit membrana mai rar și mai slab, iar aerul de afară a împins-o înăuntru. Așa intră oul în sticlă: aerul încălzit de flacără se răcește.' },
+  { txt: 'Am scos o parte din aerul din sticlă, iar membrana a intrat. <b>Adu-o înapoi la mijloc</b> fără să bagi aer.', start() { initial(30, 300, X0 + (X1 - X0) / 3); }, n: false,
+    ok: () => Math.abs(st.xm - MID) < 10 && st.TL === 600, fin: 'Cu jumătate din molecule, aerul din sticlă apasă la fel de tare doar dacă moleculele se mișcă mult mai repede: l-ai încălzit mult (în model, temperatura absolută s-a dublat: de la 300 K, cam 27 °C, la 600 K, cam 327 °C). Presiunea depinde și de <b>numărul</b> moleculelor, și de <b>temperatură</b>.' },
+];
+function provocare() {
+  runda = runda % RUNDE.length + 1; gata = false; const Rr = RUNDE[runda - 1]; Rr.start();
+  lab.querySelectorAll('[data-n]').forEach(b => b.disabled = !Rr.n);
+  scrie(`<b>Runda ${runda} din ${RUNDE.length}.</b> ${Rr.txt}`);
+}
+function verifica() {
+  if (mode !== 'prov' || gata) return; const Rr = RUNDE[runda - 1];
+  if (Rr.ok()) { gata = true; scrie(`<b style="color:var(--good)">Reușit!</b> ${Rr.fin}<br><button data-next style="margin-top:8px">${runda < RUNDE.length ? 'Runda următoare' : 'De la capăt'}</button>`); out.querySelector('[data-next]').onclick = provocare; }
+}
+lab.querySelectorAll('[data-t]').forEach(b => b.addEventListener('click', () => schimbaT(+b.dataset.t)));
+lab.querySelectorAll('[data-n]').forEach(b => b.addEventListener('click', () => schimbaN(+b.dataset.n)));
+lab.querySelector('[data-reset]').addEventListener('click', () => { if (mode === 'prov') { runda--; provocare(); } else initial(); });
+lab.querySelector('.tabs.mod').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return; mode = b.dataset.m;
+  b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (mode === 'prov') { runda = 0; provocare(); } else { lab.querySelectorAll('[data-n]').forEach(x => x.disabled = false); initial(); ultimHtml = ''; scrie(text()); }
+});
+let tx = 0;
+function tick(t) {
+  const dt = ultim ? Math.min(0.05, (t - ultim) / 1000) : 0; ultim = t;
+  pas(dt); deseneaza(); verifica();
+  if (mode === 'ex' && t - tx > 400) { tx = t; scrie(text()); }
+  if (peEcran && !document.hidden) requestAnimationFrame(tick); else ruleaza = false;
+}
+function porneste() { if (!ruleaza && peEcran && !document.hidden) { ruleaza = true; ultim = 0; requestAnimationFrame(tick); } }
+if ('IntersectionObserver' in window) new IntersectionObserver(es => { peEcran = es[0].isIntersecting; porneste(); }).observe(cv);
+document.addEventListener('visibilitychange', porneste);
+initial(); scrie(text()); deseneaza(); porneste();
+}
+</script>

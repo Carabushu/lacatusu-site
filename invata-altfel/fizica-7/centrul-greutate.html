@@ -176,6 +176,251 @@ tabs(); draw();
 }
 </script>
 
+<p>Pe o pantă adevărată, corpul se poate răsturna în orice direcție, iar suprafața de sprijin nu e o linie, ci o <strong>suprafață</strong>: dreptunghiul dintre roți sau triunghiul dintre picioare. Încearcă în 3D:</p>
+<div class="lab" id="lab-rasturnare3d">
+<h3>Laborator 3D: suprafața de sprijin</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="prov" aria-pressed="false">Provocare: să nu se răstoarne</button></div>
+<div class="grid">
+<div class="scena3d" role="img" aria-label="Model 3D: un corp pe o pantă; bila galbenă este centrul de greutate C, linia punctată este verticala prin C, zona verde de pe pantă este suprafața de sprijin"></div>
+<div>
+<div class="tabs" data-k="corp"></div>
+<label style="display:block;font-size:15px">Înclinarea pantei: <b data-o="a">0°</b><input type="range" min="0" max="45" value="0" data-g="a" style="width:100%;accent-color:var(--acc)"></label>
+<label style="display:block;font-size:15px">Rotește corpul pe pantă: <b data-o="p">0°</b><input type="range" min="0" max="360" step="5" value="0" data-g="p" style="width:100%;accent-color:var(--acc)"></label>
+<label style="display:block;font-size:15px" data-camion>Straturi de baloți în camion: <b data-o="n">0</b><input type="range" min="0" max="6" value="0" data-g="n" style="width:100%;accent-color:var(--acc)"></label>
+<p style="margin:8px 0"><button data-repune>↺ Ridică-l la loc</button> <button data-porneste hidden>Pornește camionul</button></p>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Trage peste model ca să-l rotești. Model simplificat: corpurile nu alunecă pe pantă, doar se pot răsturna. Zona verde este suprafața de sprijin (poligonul format de punctele de contact cu panta). Camionul: 8 t, cu centrul de greutate la 1 m; fiecare strat de baloți are 2 t și 50 cm înălțime. Dimensiunile sunt rotunjite.</p>
+</div>
+<script type="module">
+import { scena3d, eticheta, areWebGL } from '../lab3d.js';
+const lab = document.getElementById('lab-rasturnare3d'), out = lab.querySelector('.out');
+const G = {}; lab.querySelectorAll('[data-g]').forEach(i => G[i.dataset.g] = i);
+const rad = g => g * Math.PI / 180, grd = r => r * 180 / Math.PI;
+const poligon = (n, r, f = 0) => Array.from({ length: n }, (_, i) => [r * Math.cos(f + i * 2 * Math.PI / n), r * Math.sin(f + i * 2 * Math.PI / n)]);
+// corp: nume, poligonul de sprijin [x,z] în metri, scara în scenă
+const CORP = [
+  { nume: 'dulap', sprijin: [[-0.5, -0.25], [0.5, -0.25], [0.5, 0.25], [-0.5, 0.25]], k: 1.7, dist: 10 },
+  { nume: 'camion', sprijin: [[-1.7, -1], [1.7, -1], [1.7, 1], [-1.7, 1]], k: 0.8, dist: 13 },
+  { nume: 'suport cu 3 picioare', sprijin: poligon(3, 0.35, Math.PI), k: 2.6, dist: 9 },
+  { nume: 'suport cu 4 picioare', sprijin: poligon(4, 0.35, Math.PI / 4), k: 2.6, dist: 9 },
+];
+const hC = () => {
+  if (ci === 0) return 1.0;
+  if (ci === 1) { const n = +G.n.value; let m = 8, mom = 8 * 1.0; for (let i = 0; i < n; i++) { m += 2; mom += 2 * (1.4 + 0.5 * i); } return mom / m; }
+  return 0.9;
+};
+let ci = 0, mode = 'ex', s = null, M = {}, teta = 0, omega = 0, cade = null, runda = 0, tinta = null, gata = false;
+const fv = x => String(Math.round(x * 100) / 100).replace('.', ',');
+// verticala prin C, în sistemul corpului: gravitația g = (−sinα·sinψ, −cosα, sinα·cosψ)
+function analiza() {
+  const a = rad(+G.a.value), p = rad(+G.p.value), h = hC();
+  const g = [-Math.sin(a) * Math.sin(p), -Math.cos(a), Math.sin(a) * Math.cos(p)];
+  const t = h / Math.cos(a), P = [g[0] * t, g[2] * t];
+  const pol = CORP[ci].sprijin; let rau = -Infinity, muchie = 0;
+  for (let i = 0; i < pol.length; i++) {
+    const A = pol[i], B = pol[(i + 1) % pol.length], ex = B[0] - A[0], ez = B[1] - A[1], L = Math.hypot(ex, ez);
+    let nx = ez / L, nz = -ex / L; if (nx * A[0] + nz * A[1] < 0) { nx = -nx; nz = -nz; }
+    const d = (P[0] - A[0]) * nx + (P[1] - A[1]) * nz;
+    if (d > rau) { rau = d; muchie = i; }
+  }
+  return { P, h, inauntru: rau <= 1e-9, muchie };
+}
+function text(r) {
+  const c = CORP[ci];
+  let t = `Centrul de greutate al corpului (${c.nume}) e la <b>${fv(r.h)} m</b> înălțime. `;
+  t += r.inauntru ? '<b style="color:var(--good)">Verticala prin C cade în interiorul suprafeței de sprijin</b> (punctul verde), deci corpul rămâne în echilibru.'
+    : '<b style="color:var(--bad,#c1121f)">Verticala prin C iese din suprafața de sprijin</b>: momentul greutății nu mai poate fi echilibrat și corpul <b>se răstoarnă</b> peste muchia de jos.';
+  if (+G.a.value === 0) t += '<br>Înclină panta din glisor.';
+  else if (ci >= 2) t += '<br>Rotește suportul: e mai stabil cu <b>un picior spre vale</b> decât cu o latură spre vale, pentru că piciorul e mai departe de centru decât latura.';
+  else if (ci === 1) t += '<br>Adaugă sau scoate baloți: cu cât încărcătura e mai sus, cu atât C urcă și camionul se răstoarnă la o pantă mai mică.';
+  else t += '<br>Rotește dulapul: are o bază lungă (1 m) și una îngustă (50 cm). Spre care parte rezistă la o pantă mai mare?';
+  return t;
+}
+// --- scena ---
+function intre(THREE, a, b, r, mat) {
+  const A = new THREE.Vector3(...a), B = new THREE.Vector3(...b), d = B.clone().sub(A);
+  const m = new THREE.Mesh(new THREE.CylinderGeometry(r, r, d.length(), 10), mat);
+  m.position.copy(A).addScaledVector(d, 0.5); m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize());
+  return m;
+}
+function model(THREE) {
+  const g = new THREE.Group();
+  const box = (w, h, d, x, y, z, col, opt = {}) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), new THREE.MeshStandardMaterial({ color: col, roughness: 0.7, ...opt })); m.position.set(x, y, z); g.add(m); return m; };
+  if (ci === 0) { box(1, 2, 0.5, 0, 1, 0, 0xb08968); box(0.02, 1.9, 0.02, 0, 1, 0.26, 0x6b4f3a); box(0.05, 0.25, 0.05, 0.08, 1.1, 0.27, 0x333333); box(0.05, 0.25, 0.05, -0.08, 1.1, 0.27, 0x333333); }
+  if (ci === 1) {
+    box(5, 0.5, 1.8, 0, 0.9, 0, 0x37474f);
+    box(1.3, 1.6, 2, 2.0, 1.95, 0, 0x2a9d8f); box(0.05, 0.6, 1.6, 2.66, 2.2, 0, 0xbfe6ff);
+    const roata = new THREE.MeshStandardMaterial({ color: 0x222222, roughness: 0.9 });
+    for (const x of [-1.7, 1.7]) for (const z of [-0.85, 0.85]) { const w = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.5, 0.3, 18), roata); w.rotation.x = Math.PI / 2; w.position.set(x, 0.5, z); g.add(w); }
+    for (let i = 0; i < +G.n.value; i++) box(3.4, 0.48, 1.9, -0.6, 1.4 + 0.5 * i, 0, i % 2 ? 0xe9c46a : 0xd4a94e);
+  }
+  if (ci >= 2) {
+    const lemn = new THREE.MeshStandardMaterial({ color: 0x8d6e63, roughness: 0.7 });
+    const pol = CORP[ci].sprijin;
+    for (const [x, z] of pol) g.add(intre(THREE, [x, 0, z], [x * 0.55, 0.6, z * 0.55], 0.03, lemn));
+    const blat = new THREE.Mesh(new THREE.CylinderGeometry(0.25, 0.25, 0.04, 24), lemn); blat.position.y = 0.62; g.add(blat);
+    const ghiveci = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.14, 0.35, 20), new THREE.MeshStandardMaterial({ color: 0xc2643b, roughness: 0.8 })); ghiveci.position.y = 0.82; g.add(ghiveci);
+    const planta = new THREE.Mesh(new THREE.SphereGeometry(0.22, 16, 12), new THREE.MeshStandardMaterial({ color: 0x2d6a4f })); planta.position.y = 1.12; g.add(planta);
+  }
+  return g;
+}
+function construiesteCorp() {
+  const { THREE } = s;
+  if (M.yaw) M.panta.remove(M.yaw);
+  const c = CORP[ci];
+  M.yaw = new THREE.Group(); M.yaw.scale.setScalar(c.k); M.panta.add(M.yaw);
+  s.distanta = c.dist;
+  const sh = new THREE.Shape(c.sprijin.map(([x, z]) => new THREE.Vector2(x, -z)));
+  const zona = new THREE.Mesh(new THREE.ShapeGeometry(sh), new THREE.MeshBasicMaterial({ color: 0x2a9d8f, transparent: true, opacity: 0.55, side: THREE.DoubleSide, depthWrite: false }));
+  zona.rotation.x = -Math.PI / 2; zona.position.y = 0.01; M.yaw.add(zona);
+  const contur = new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(c.sprijin.map(([x, z]) => new THREE.Vector3(x, 0.012, z))), new THREE.LineBasicMaterial({ color: 0x1b6b61 }));
+  M.yaw.add(contur);
+  M.piv = new THREE.Group(); M.yaw.add(M.piv);
+  M.inner = new THREE.Group(); M.piv.add(M.inner);
+  M.corp = model(THREE); M.inner.add(M.corp);
+  M.C = new THREE.Mesh(new THREE.SphereGeometry(0.09 / c.k * 1.6, 16, 12), new THREE.MeshBasicMaterial({ color: 0xffc300, depthTest: false })); M.C.renderOrder = 5; M.inner.add(M.C);
+  M.et = eticheta(THREE, 'C', { culoare: '#5a2d91', marime: 0.35 / c.k * 1.6 }); M.et.material.depthTest = false; M.et.renderOrder = 6; M.inner.add(M.et);
+  M.linie = new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3()]), new THREE.LineDashedMaterial({ color: 0xc1121f, dashSize: 0.08, gapSize: 0.06, depthTest: false }));
+  M.linie.renderOrder = 4; M.yaw.add(M.linie);
+  M.punct = new THREE.Mesh(new THREE.CircleGeometry(0.06 / c.k * 1.6, 20), new THREE.MeshBasicMaterial({ color: 0x2a9d8f, depthTest: false, side: THREE.DoubleSide }));
+  M.punct.rotation.x = -Math.PI / 2; M.punct.renderOrder = 5; M.yaw.add(M.punct);
+}
+function construieste(sc) {
+  const { THREE, root } = sc;
+  root.rotation.set(0.35, -0.7, 0);
+  const lume = new THREE.Group(); lume.position.y = -1.2; root.add(lume);
+  M.panta = new THREE.Group(); lume.add(M.panta);
+  const placa = new THREE.Mesh(new THREE.BoxGeometry(8, 0.25, 8), new THREE.MeshStandardMaterial({ color: 0x9aa5b1, roughness: 0.9 }));
+  placa.position.y = -0.125; M.panta.add(placa);
+  const sag = new THREE.ArrowHelper(new THREE.Vector3(0, 0, 1), new THREE.Vector3(-1.9, 0.02, 0.4), 1.8, 0x555c6b, 0.35, 0.25); M.panta.add(sag);
+  const ev = eticheta(THREE, 'spre vale', { culoare: '#555c6b', marime: 0.35 }); ev.position.set(-1.9, 0.35, 1.7); M.panta.add(ev);
+  construiesteCorp();
+}
+function pune() {
+  if (!s) return;
+  const { THREE } = s, a = rad(+G.a.value), p = rad(+G.p.value), r = analiza();
+  M.panta.rotation.x = a; M.yaw.rotation.y = p;
+  M.C.position.set(0, r.h, 0); M.et.position.set(0, r.h + 0.22 / CORP[ci].k * 1.6, 0);
+  const pts = [new THREE.Vector3(0, r.h, 0), new THREE.Vector3(r.P[0], 0.015, r.P[1])];
+  M.linie.geometry.setFromPoints(pts); M.linie.computeLineDistances();
+  M.punct.position.set(r.P[0], 0.02, r.P[1]);
+  M.punct.material.color.setHex(r.inauntru ? 0x2a9d8f : 0xc1121f);
+  M.linie.visible = M.punct.visible = !cade;
+  if (!r.inauntru && !cade) incepeCaderea(r);
+}
+function incepeCaderea(r) {
+  const { THREE } = s, pol = CORP[ci].sprijin, A = pol[r.muchie], B = pol[(r.muchie + 1) % pol.length];
+  const ax = new THREE.Vector3(B[0] - A[0], 0, B[1] - A[1]).normalize();
+  M.piv.position.set(A[0], 0, A[1]); M.inner.position.set(-A[0], 0, -A[1]);
+  // sensul: C trebuie să plece spre exteriorul muchiei (spre punctul în care verticala a ieșit din suprafață)
+  const n = new THREE.Vector3(r.P[0] - (A[0] + B[0]) / 2, 0, r.P[1] - (A[1] + B[1]) / 2);
+  const c1 = new THREE.Vector3(-A[0], r.h, -A[1]).applyAxisAngle(ax, 0.05), c0 = new THREE.Vector3(-A[0], r.h, -A[1]);
+  const proj = (c1.x - c0.x) * n.x + (c1.z - c0.z) * n.z;
+  cade = { ax, semn: proj > 0 ? 1 : -1, max: ci >= 2 ? rad(70) : rad(90) };
+  teta = 0; omega = 0.4;
+  M.linie.visible = M.punct.visible = false;
+}
+function ridica() {
+  cade = null; teta = 0; omega = 0;
+  if (s) { M.piv.position.set(0, 0, 0); M.inner.position.set(0, 0, 0); M.piv.quaternion.identity(); }
+}
+// --- interfață ---
+function arataValori() { lab.querySelector('[data-o="a"]').textContent = G.a.value + '°'; lab.querySelector('[data-o="p"]').textContent = G.p.value + '°'; lab.querySelector('[data-o="n"]').textContent = G.n.value; }
+function actualizeaza(dinGlisor) {
+  arataValori();
+  lab.querySelector('[data-camion]').hidden = ci !== 1;
+  const r = analiza();
+  if (mode === 'ex') out.innerHTML = text(r) + (areWebGL() ? '' : '<br><i>Modelul 3D nu merge pe acest dispozitiv, dar verdictul de mai sus e calculat corect.</i>');
+  else verifica(r, false);
+  pune();
+}
+function alegeCorp(i, refa = true) {
+  ci = i; ridica();
+  lab.querySelectorAll('[data-k="corp"] button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.i === i));
+  if (s && refa) construiesteCorp();
+}
+lab.querySelector('[data-k="corp"]').innerHTML = CORP.map((c, i) => `<button data-i="${i}" aria-pressed="${i === 0}">${c.nume}</button>`).join('');
+lab.querySelector('[data-k="corp"]').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b || mode !== 'ex') return;
+  alegeCorp(+b.dataset.i); actualizeaza();
+});
+lab.querySelectorAll('[data-g]').forEach(i => i.addEventListener('input', () => {
+  if (i.dataset.g === 'n' && s) construiesteCorp();
+  if (cade) ridica();
+  actualizeaza(true);
+}));
+lab.querySelector('[data-repune]').addEventListener('click', () => {
+  ridica();
+  if (mode === 'ex') G.a.value = 0;
+  else if (tinta) tinta.start();
+  actualizeaza();
+});
+// --- provocarea ---
+function nMax() { let best = 0; const v = G.n.value; for (let n = 0; n <= 6; n++) { G.n.value = n; if (analiza().inauntru) best = n; } G.n.value = v; return best; }
+const RUNDE = [
+  { corp: 1, txt: 'Drumul e înclinat <b>lateral</b>, la 30°. Pune în camion <b>cât mai mulți baloți</b>, dar fără să se răstoarne, apoi apasă „Pornește camionul”.', blocat: ['a', 'p'],
+    start() { G.a.value = 30; G.p.value = 0; G.n.value = 0; } },
+  { corp: 2, txt: 'Suportul de flori cu 3 picioare stă pe o pantă de 15° și se răstoarnă. <b>Rotește-l</b> astfel încât să rămână în picioare.', blocat: ['a', 'n'],
+    start() { G.a.value = 15; G.p.value = 180; } },
+  { corp: 0, txt: 'Dulapul trebuie să stea pe o rampă de 20°. Așezat cu fața spre vale, se răstoarnă. <b>Rotește-l</b> ca să rămână în picioare.', blocat: ['a', 'n'],
+    start() { G.a.value = 20; G.p.value = 0; } },
+];
+const FINAL = [
+  'Cu fiecare strat, centrul de greutate urcă. La 30°, verticala prin C iese dintre roți de la al 5-lea strat. De aceea încărcătura grea se pune <b>jos</b>.',
+  'Cu <b>un picior spre vale</b>, verticala prin C are mai mult loc până la marginea suprafeței de sprijin decât cu o latură spre vale.',
+  'Cu partea lată de 1 m de-a lungul pantei, baza de sprijin e mai mare în direcția în care trage greutatea, deci verticala prin C rămâne înăuntru.',
+];
+function provocare() {
+  runda = runda % RUNDE.length + 1; tinta = RUNDE[runda - 1]; gata = false;
+  alegeCorp(tinta.corp); tinta.start();
+  for (const k in G) G[k].disabled = tinta.blocat.includes(k);
+  lab.querySelector('[data-porneste]').hidden = tinta.corp !== 1;
+  out.innerHTML = `<b>Runda ${runda} din ${RUNDE.length}.</b> ${tinta.txt}`;
+  arataValori(); lab.querySelector('[data-camion]').hidden = ci !== 1;
+  if (s) construiesteCorp();
+  pune();
+}
+function castig() {
+  gata = true;
+  out.innerHTML = `<b style="color:var(--good)">Reușit!</b> ${FINAL[runda - 1]}<br><button data-next style="margin-top:8px">${runda < RUNDE.length ? 'Runda următoare' : 'De la capăt'}</button>`;
+  out.querySelector('[data-next]').onclick = provocare;
+}
+function verifica(r, apasat) {
+  if (!tinta || gata) return;
+  if (tinta.corp === 1) {
+    if (!apasat) { out.innerHTML = `<b>Runda ${runda} din ${RUNDE.length}.</b> ${tinta.txt}<br>Baloți: ${G.n.value} straturi.` + (r.inauntru ? '' : ' <b>Camionul s-a răsturnat!</b> Scoate din baloți.'); return; }
+    if (!r.inauntru) out.innerHTML = '<b>S-a răsturnat.</b> Scoate câțiva baloți.';
+    else if (+G.n.value < nMax()) out.innerHTML = `Merge, dar mai încape <b>încă un strat</b> fără să se răstoarne. Mai încearcă.`;
+    else castig();
+    return;
+  }
+  if (r.inauntru) castig();
+  else out.innerHTML = `<b>Runda ${runda} din ${RUNDE.length}.</b> ${tinta.txt}<br>Încă se răstoarnă: verticala prin C cade în afara zonei verzi.`;
+}
+lab.querySelector('[data-porneste]').addEventListener('click', () => verifica(analiza(), true));
+lab.querySelector('.tabs.mod').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  mode = b.dataset.m;
+  b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  lab.querySelector('[data-k="corp"]').style.opacity = mode === 'prov' ? '0.6' : '';
+  if (mode === 'prov') { runda = 0; provocare(); }
+  else { tinta = null; for (const k in G) G[k].disabled = false; lab.querySelector('[data-porneste]').hidden = true; G.a.value = 0; G.p.value = 0; G.n.value = 0; alegeCorp(0); actualizeaza(); }
+});
+actualizeaza();
+scena3d(lab.querySelector('.scena3d'), {
+  distanta: CORP[0].dist,
+  autoRotire: 0,
+  setup(sc) { s = sc; construieste(sc); pune(); },
+  frame(sc, dt) {
+    if (!cade) return;
+    const d = dt || 0.016;
+    if (teta < cade.max) { omega += 6 * d; teta = Math.min(cade.max, teta + omega * d); M.piv.quaternion.setFromAxisAngle(cade.ax, cade.semn * teta); }
+  },
+});
+</script>
+
 
 <div class="box ro" id="romania"><h3>Nadia Comăneci pe bârnă</h3><p>La Olimpiada de la <strong>Montreal, 1976</strong>, <strong>Nadia Comăneci</strong> a primit primul 10 din istoria gimnasticii olimpice. Pe <strong>22 iulie</strong> a câștigat finala de la <strong>bârnă</strong>, tot cu nota 10. Bârna are, după normele de azi ale Federației Internaționale de Gimnastică, <strong>10 cm</strong> lățime, 5 m lungime și 1,25 m înălțime. Ca să nu cadă, gimnasta trebuie să-și țină centrul de greutate tot timpul pe verticala unei suprafețe de sprijin lată de numai 10 cm.</p></div>
 

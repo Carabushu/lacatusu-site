@@ -1,0 +1,204 @@
+<div class="lab" id="lab-plutire3d">
+<h3>Laborator 3D: corpuri care plutesc și submarinul</h3>
+<div class="tabs mod"><button data-m="corp" aria-pressed="true">Explorează: corpuri</button><button data-m="sub" aria-pressed="false">Explorează: submarinul</button><button data-m="prov" aria-pressed="false">Provocare: oprește submarinul</button></div>
+<div class="grid">
+<div class="scena3d" role="img" aria-label="Model 3D: un acvariu cu lichid în care un corp plutește, se scufundă sau un submarin urcă și coboară; săgeata roșie e greutatea, săgeata albastră e forța arhimedică"></div>
+<div>
+<div class="p-corp">
+<p style="margin:0 0 4px;font-weight:700">Corpul</p>
+<div class="tabs" data-k="corp"></div>
+</div>
+<p style="margin:10px 0 4px;font-weight:700">Lichidul</p>
+<div class="tabs" data-k="lich"></div>
+<div class="p-sub" hidden>
+<label style="display:block;font-size:15px;margin-top:10px">Apă în rezervoarele submarinului: <b data-o="fill">0%</b><input type="range" min="0" max="100" step="5" value="0" data-fill style="width:100%;accent-color:var(--acc)"></label>
+</div>
+<p style="margin:8px 0"><button data-repune>↺ Pune corpul din nou la suprafață</button></p>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Trage peste model ca să-l rotești. Model simplificat: g = 10 N/kg, corpuri omogene cu volumul de 1 L (cubul are latura de 10 cm), densități rotunjite; pentru plutire, submarinul e socotit ca un corp de înălțime constantă. Barca de oțel are pereți subțiri: densitatea ei medie (oțel + aerul dinăuntru, împărțit la tot volumul cuprins de carenă) este de circa 400 kg/m³. Submarinul (volum 1 L în model) cântărește gol 0,85 kg; rezervoarele lui au 0,25 L.</p>
+</div>
+<script type="module">
+import { scena3d, eticheta, areWebGL } from '../lab3d.js';
+const lab = document.getElementById('lab-plutire3d'), out = lab.querySelector('.out'), inFill = lab.querySelector('[data-fill]');
+const CORP = [['lemn', 600, 0xb07d48], ['gheață', 917, 0xdff3ff], ['plută', 250, 0xd4a373], ['fier', 7800, 0x7a8696], ['barcă de oțel', 400, 0x8a97a8]];
+const LICH = [['apă dulce', 1000, 0x4ea8de, 0.4], ['apă de mare', 1025, 0x2a9d8f, 0.42], ['ulei', 800, 0xe9c46a, 0.45], ['mercur', 13600, 0xb8bec7, 0.85]];
+const SUB0 = 850, TANC = 250;      // kg/m³: submarinul gol; apa din rezervoare pline (0,25 L din 1 L)
+const H = 1.2, FUND = -3.3;         // înălțimea corpului în scenă; fundul acvariului (suprafața lichidului e y = 0)
+let mode = 'corp', ci = 0, li = 0, y = H / 2, v = 0, s = null, runda = 0, tinta = null, gata = false;
+let M = {}, sagG = null, sagA = null, etG = null, etA = null, lichid = null, sup = null;
+const fv = x => String(x).replace('.', ',').replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const proc = x => Math.round(x * 100) + '%';
+const rhoSub = () => SUB0 + TANC * (+inFill.value) / 100;
+const rhoCorp = () => mode === 'corp' ? CORP[ci][1] : rhoSub();
+const rhoL = () => LICH[li][1];
+const scufundat = yy => Math.max(0, Math.min(1, (0 - (yy - H / 2)) / H));
+function butoane(k, lista, sel) {
+  const t = lab.querySelector(`[data-k="${k}"]`);
+  t.innerHTML = lista.map((x, i) => `<button data-i="${i}" aria-pressed="${i === sel}">${x[0]}</button>`).join('');
+  t.onclick = e => { const b = e.target.closest('button'); if (!b) return; alege(k, +b.dataset.i); };
+}
+function alege(k, i) {
+  if (k === 'corp') ci = i; else li = i;
+  lab.querySelectorAll(`[data-k="${k}"] button`).forEach(b => b.setAttribute('aria-pressed', +b.dataset.i === i));
+  repune(); arata();
+}
+function repune() { y = mode === 'corp' ? H / 2 + 0.05 : H / 2 - 0.15; v = 0; gata = false; }
+function verdict(rc, rl) {
+  if (rc < rl) return `ρ<sub>corp</sub> < ρ<sub>lichid</sub>, deci corpul <b>plutește la suprafață</b>. Se oprește când partea scufundată dezlocuiește lichid cu greutatea lui: <b>FA = G</b>, cu <b>${proc(rc / rl)}</b> din volum sub lichid (f = ${fv(rc)} / ${fv(rl)}).`;
+  if (rc === rl) return `ρ<sub>corp</sub> = ρ<sub>lichid</sub>: <b>FA = G</b> doar când e scufundat complet, deci corpul <b>plutește în interiorul lichidului</b> („între două ape”).`;
+  return `ρ<sub>corp</sub> > ρ<sub>lichid</sub>: chiar scufundat complet, <b>FA < G</b>, deci corpul <b>se scufundă</b> până la fund.`;
+}
+function arata() {
+  const rc = rhoCorp(), rl = rhoL(), G = rc * 0.001 * 10, FAmax = rl * 0.001 * 10;
+  let t = '';
+  if (mode === 'corp') {
+    t = `<b>${CORP[ci][0]}</b> (ρ = ${fv(rc)} kg/m³) în <b>${LICH[li][0]}</b> (ρ = ${fv(rl)} kg/m³). G = ${f2(G)} N.<br>` + verdict(rc, rl);
+    if (ci === 4) t += '<br>Aceeași masă de oțel, topită într-un bloc plin, ar avea 7 800 kg/m³ și s-ar duce la fund. Barca plutește pentru că dezlocuiește mult lichid: contează <b>densitatea medie</b>.';
+    if (li === 3 && ci === 3) t += '<br>Da, <b>fierul plutește pe mercur</b>: mercurul e mai dens decât fierul.';
+  } else {
+    lab.querySelector('[data-o="fill"]').textContent = inFill.value + '%';
+    t = `Submarinul cântărește acum ${f2(G)} N; densitatea lui medie e <b>${fv(rc)} kg/m³</b>, lichidul are ${fv(rl)} kg/m³.<br>` + verdict(rc, rl) +
+      '<br>Mai multă apă în rezervoare = greutate mai mare, la același volum. Ca să urce, submarinul scoate apa cu <b>aer comprimat</b>.';
+  }
+  if (mode !== 'prov') out.innerHTML = t + (areWebGL() ? '' : '<br><i>Modelul 3D nu merge pe acest dispozitiv, dar calculul de mai sus e corect.</i>');
+  if (s) construiesteCorp();
+}
+// --- scena ---
+function construiesteCorp() {
+  const { THREE } = s;
+  if (M.corp) { M.grup.remove(M.corp); M.corp.traverse(o => o.geometry && o.geometry.dispose()); }
+  const g = new THREE.Group(); let mat;
+  if (mode !== 'corp') {
+    mat = new THREE.MeshStandardMaterial({ color: 0x3b4252, roughness: 0.45, metalness: 0.3 });
+    const c = new THREE.Mesh(new THREE.CapsuleGeometry(0.5, 2.2, 8, 20), mat); c.rotation.z = Math.PI / 2; g.add(c);
+    const turn = new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.55, 0.3), mat); turn.position.set(0.2, 0.7, 0); g.add(turn);
+    const tm = new THREE.MeshStandardMaterial({ color: 0xffffff, transparent: true, opacity: 0.35, depthWrite: false });
+    M.apaT = [];
+    for (const z of [-0.55, 0.55]) {
+      const tanc = new THREE.Mesh(new THREE.CylinderGeometry(0.17, 0.17, 1.6, 16), tm); tanc.rotation.z = Math.PI / 2; tanc.position.set(-0.1, -0.15, z); g.add(tanc);
+      const ap = new THREE.Mesh(new THREE.BoxGeometry(1.5, 0.3, 0.26), new THREE.MeshStandardMaterial({ color: 0x4ea8de }));
+      ap.position.set(-0.1, -0.3, z); g.add(ap); M.apaT.push(ap);
+    }
+    const f = (+inFill.value) / 100;
+    M.apaT.forEach(a => { a.scale.y = Math.max(0.001, f); a.position.y = -0.3 + 0.15 * (f - 1); a.visible = f > 0; });
+  } else if (ci === 4) {
+    mat = new THREE.MeshStandardMaterial({ color: CORP[4][2], roughness: 0.5, metalness: 0.4 });
+    const t = 0.06, L = 2.2, W = 1.3;
+    const parti = [[L, t, W, 0, -H / 2 + t / 2, 0], [L, H, t, 0, 0, W / 2 - t / 2], [L, H, t, 0, 0, -W / 2 + t / 2], [t, H, W, L / 2 - t / 2, 0, 0], [t, H, W, -L / 2 + t / 2, 0, 0]];
+    for (const p of parti) { const m = new THREE.Mesh(new THREE.BoxGeometry(p[0], p[1], p[2]), mat); m.position.set(p[3], p[4], p[5]); g.add(m); }
+  } else {
+    mat = new THREE.MeshStandardMaterial({ color: CORP[ci][2], roughness: ci === 1 ? 0.15 : 0.75, transparent: ci === 1, opacity: ci === 1 ? 0.85 : 1 });
+    g.add(new THREE.Mesh(new THREE.BoxGeometry(H, H, H), mat));
+  }
+  M.corp = g; M.grup.add(g);
+  lichid.material.color.setHex(LICH[li][2]); lichid.material.opacity = LICH[li][3];
+  sup.material.color.setHex(LICH[li][2]);
+}
+// săgeată groasă, verticală (sens = 1 în sus, −1 în jos), cu lungimea schimbată din setLength
+function sageata(THREE, col, sens) {
+  const g = new THREE.Group(), mat = new THREE.MeshBasicMaterial({ color: col, depthTest: false });
+  const tija = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 1, 10), mat), varf = new THREE.Mesh(new THREE.ConeGeometry(0.13, 0.28, 14), mat);
+  tija.renderOrder = varf.renderOrder = 5; g.add(tija, varf);
+  if (sens < 0) varf.rotation.x = Math.PI;
+  g.setLength = L => { const t = Math.max(0.01, L - 0.28); tija.scale.y = t; tija.position.y = sens * t / 2; varf.position.y = sens * (t + 0.14); };
+  return g;
+}
+function construieste(sc) {
+  const { THREE, root } = sc;
+  root.rotation.set(0.3, -0.5, 0);
+  const mod = new THREE.Group(); mod.position.y = 1.1; root.add(mod); M.grup = mod;
+  const W = 6, D = 3.2, sus = 1.3;
+  const sticla = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(W, sus - FUND, D)), new THREE.LineBasicMaterial({ color: 0x8899aa }));
+  sticla.position.y = (sus + FUND) / 2; mod.add(sticla);
+  const fund = new THREE.Mesh(new THREE.BoxGeometry(W, 0.08, D), new THREE.MeshStandardMaterial({ color: 0xc9b99a })); fund.position.y = FUND - 0.04; mod.add(fund);
+  lichid = new THREE.Mesh(new THREE.BoxGeometry(W - 0.04, -FUND, D - 0.04), new THREE.MeshStandardMaterial({ color: 0x4ea8de, transparent: true, opacity: 0.4, depthWrite: false, roughness: 0.2 }));
+  lichid.position.y = FUND / 2; lichid.renderOrder = 2; mod.add(lichid);
+  sup = new THREE.Mesh(new THREE.PlaneGeometry(W - 0.04, D - 0.04), new THREE.MeshBasicMaterial({ color: 0x4ea8de, transparent: true, opacity: 0.25, side: THREE.DoubleSide, depthWrite: false }));
+  sup.rotation.x = -Math.PI / 2; sup.renderOrder = 3; mod.add(sup);
+  sagG = sageata(THREE, 0xc1121f, -1); sagA = sageata(THREE, 0x1d4ed8, 1);
+  mod.add(sagG, sagA);
+  etG = eticheta(THREE, 'G', { culoare: '#c1121f', marime: 0.45 }); etA = eticheta(THREE, 'FA', { culoare: '#1d4ed8', marime: 0.45 });
+  [etG, etA].forEach(e => { e.material.depthTest = false; e.renderOrder = 6; mod.add(e); });
+  construiesteCorp();
+}
+function pas(dt) {
+  const rc = rhoCorp(), rl = rhoL(), Hs = mode === 'corp' ? H : 1.0;
+  for (let k = 0; k < 4; k++) {
+    const h = dt / 4, f = Math.max(0, Math.min(1, (0 - (y - Hs / 2)) / Hs));
+    const a = 6 * (rl * f - rc) / (rc + 0.5 * rl * Math.max(f, 0.2)) - 2.2 * v - 1.5 * v * Math.abs(v);
+    v += a * h; y += v * h;
+    const jos = FUND + Hs / 2 + (mode === 'corp' ? 0 : 0.05);
+    if (y < jos) { y = jos; if (v < 0) v = 0; }
+  }
+}
+function actualizeaza() {
+  const rc = rhoCorp(), rl = rhoL(), Hs = mode === 'corp' ? H : 1.0;
+  const f = Math.max(0, Math.min(1, (0 - (y - Hs / 2)) / Hs));
+  M.corp.position.y = y;
+  const G = rc, FA = rl * f, ref = Math.max(rc, rl, 1) / 1.6;
+  const lg = Math.max(0.35, G / ref), la = Math.max(0.35, FA / ref);
+  sagG.position.set(0.3, y, 1.0); sagG.setLength(lg);
+  sagA.position.set(-0.3, y - Hs / 2 + f * Hs / 2, 1.0); sagA.setLength(la);
+  sagA.visible = etA.visible = FA > 1;
+  etG.position.set(0.65, y - lg + 0.1, 1.0); etA.position.set(-0.75, sagA.position.y + la - 0.1, 1.0);
+}
+// --- provocarea ---
+const RUNDE = [
+  [0, 'Ești în <b>apă dulce</b>. Umple rezervoarele cât trebuie ca submarinul să se oprească <b>între două ape</b>: complet sub apă, dar fără să atingă fundul.'],
+  [1, 'Acum ești în <b>apă de mare</b>, mai densă. Oprește din nou submarinul între două ape. Îți trebuie aceeași cantitate de apă în rezervoare?'],
+];
+function provocare() {
+  runda = runda % RUNDE.length + 1; tinta = RUNDE[runda - 1];
+  alege('lich', tinta[0]); inFill.value = 0; arata(); repune();
+  out.innerHTML = `<b>Runda ${runda} din ${RUNDE.length}.</b> ${tinta[1]}<br>Indiciu: întâi lasă-l să coboare puțin, apoi potrivește rezervoarele.` +
+    (areWebGL() ? '' : '<br>Fără model 3D, socotește: submarinul gol are 850 kg/m³, iar rezervoarele pline adaugă 250 kg/m³. Ce procent dă exact densitatea lichidului?');
+  if (!areWebGL()) out.innerHTML += ' <button data-ver>Verifică procentul ales</button>';
+  const bv = out.querySelector('[data-ver]'); if (bv) bv.onclick = () => { if (Math.abs(rhoSub() - rhoL()) < 1) castig(); else out.querySelector('[data-ver]').textContent = 'Nu încă: încearcă alt procent'; };
+}
+function castig() {
+  if (gata) return; gata = true;
+  const p = inFill.value;
+  out.innerHTML = `<b style="color:var(--good)">Reușit!</b> Cu ${p}% apă în rezervoare, densitatea medie a submarinului este ${fv(rhoSub())} kg/m³, egală cu a lichidului. Atunci <b>FA = G</b> oriunde în interior, deci submarinul stă pe loc.` +
+    (runda === 2 ? ' În apa de mare, mai densă, a trebuit <b>mai multă</b> apă în rezervoare (70%, față de 60% în apa dulce).' : '') +
+    `<br><button data-next style="margin-top:8px">${runda < RUNDE.length ? 'Runda următoare' : 'De la capăt'}</button>`;
+  out.querySelector('[data-next]').onclick = provocare;
+}
+function verificaProv() {
+  if (mode !== 'prov' || gata) return;
+  const peste = y + 0.5 < -0.1, deasupraFund = y - 0.5 > FUND + 0.2;
+  if (Math.abs(rhoSub() - rhoL()) < 1 && peste && deasupraFund && Math.abs(v) < 0.03) castig();
+}
+// --- interfața ---
+function setMode(m) {
+  mode = m;
+  lab.querySelectorAll('.tabs.mod button').forEach(b => b.setAttribute('aria-pressed', b.dataset.m === m));
+  lab.querySelector('.p-corp').hidden = m !== 'corp';
+  lab.querySelector('.p-sub').hidden = m === 'corp';
+  lab.querySelector('[data-k="lich"]').style.pointerEvents = m === 'prov' ? 'none' : '';
+  lab.querySelector('[data-k="lich"]').style.opacity = m === 'prov' ? '0.6' : '';
+  inFill.value = 0;
+  if (m === 'prov') { runda = 0; provocare(); } else { repune(); arata(); }
+  if (s) construiesteCorp();
+}
+lab.querySelector('.tabs.mod').addEventListener('click', e => { const b = e.target.closest('button'); if (b) setMode(b.dataset.m); });
+inFill.addEventListener('input', () => {
+  lab.querySelector('[data-o="fill"]').textContent = inFill.value + '%';
+  if (M.apaT) { const f = (+inFill.value) / 100; M.apaT.forEach(a => { a.scale.y = Math.max(0.001, f); a.position.y = -0.3 + 0.15 * (f - 1); a.visible = f > 0; }); }
+  if (mode === 'sub') arata();
+  else if (mode === 'prov') { gata = false; if (!areWebGL()) return; }
+});
+lab.querySelector('[data-repune]').addEventListener('click', () => { repune(); if (mode === 'prov') gata = false; });
+butoane('corp', CORP, 0); butoane('lich', LICH, 0);
+arata();
+scena3d(lab.querySelector('.scena3d'), {
+  distanta: 11.5,
+  autoRotire: 0,
+  setup(sc) { s = sc; construieste(sc); actualizeaza(); },
+  frame(sc, dt) {
+    pas(dt || 0.016); actualizeaza(); verificaProv();
+  },
+});
+</script>
