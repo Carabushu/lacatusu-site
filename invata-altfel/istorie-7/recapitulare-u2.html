@@ -194,6 +194,102 @@ lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => 
 </tbody>
 </table>
 <p>România a fost <strong>democrație</strong> după Constituția din 1923 și a devenit <strong>regim autoritar</strong> în 1938, sub Carol al II-lea.</p>
+<div class="lab" id="lab-regimuri-recap">
+<h3>Laborator: harta regimurilor politice, 1922–1938</h3>
+<p style="margin:0 0 6px">Mută cursorul pe ani și urmărește cum dispar democrațiile. Atinge o țară ca să afli ce regim avea, o caracteristică și o personalitate.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0"><b>La test</b> (Evaluarea 2 din manual, subiectul II) primești o hartă a Europei interbelice și numești două state totalitare și două democratice, cu tipul regimului, o caracteristică și o personalitate.<br>Hartă simplificată: culoarea arată regimul de la sfârșitul fiecărui an; granițele sunt cele din 1930 (Germania primește Austria în 1938). Granițe: <a href="https://github.com/aourednik/historical-basemaps">historical-basemaps</a> (A. Ourednik, licență GPL-3.0) și <a href="https://www.naturalearthdata.com/">Natural Earth</a> (domeniu public). Anii loviturilor de stat: <a href="https://en.wikipedia.org/wiki/Interwar_period">Interwar period</a> și paginile fiecărei țări (Wikipedia).</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const ANI = []; for (let a = 1922; a <= 1938; a++) ANI.push(a);
+// [regim, de la anul] în ordine; regim: dem, aut, tot, civ, null (fără culoare)
+const R = {
+  urss: [['tot', 1922]], italia: [['tot', 1922]], germania: [['dem', 1922], ['tot', 1933]],
+  austria: [['dem', 1922], ['aut', 1933], ['tot', 1938]], ungaria: [['aut', 1922]],
+  'polonia-v': [['dem', 1922], ['aut', 1926]], lituania: [['dem', 1922], ['aut', 1926]],
+  letonia: [['dem', 1922], ['aut', 1934]], estonia: [['dem', 1922], ['aut', 1934]],
+  iugoslavia: [['dem', 1922], ['aut', 1929]], bulgaria: [['dem', 1922], ['aut', 1934]],
+  albania: [[null, 1922], ['aut', 1925]], grecia: [['dem', 1922], ['aut', 1925], ['dem', 1926], ['aut', 1936]],
+  turcia: [[null, 1922], ['aut', 1923]], portugalia: [['dem', 1922], ['aut', 1926]],
+  spania: [['dem', 1922], ['aut', 1923], ['dem', 1931], ['civ', 1936]], romania: [['dem', 1922], ['aut', 1938]],
+  boemia: [['dem', 1922]], sudeti: [['dem', 1922], ['tot', 1938]], danzig: [[null, 1922]],
+};
+['franta', 'marea-britanie', 'irlanda', 'belgia', 'olanda', 'luxemburg', 'elvetia', 'danemarca', 'norvegia', 'suedia', 'finlanda'].forEach(t => R[t] = [['dem', 1922]]);
+const ACELASI = { renania: 'germania', saar: 'germania', 'polonia-e': 'polonia-v', slovacia: 'boemia', rutenia: 'boemia', 'slovacia-sud': 'boemia' };
+const reg = (t, an) => { const L = R[ACELASI[t] || t]; if (!L) return undefined; let r = null; L.forEach(([x, a]) => { if (an >= a) r = x; }); return r; };
+const NUME = { dem: 'democrație', aut: 'regim autoritar (dictatură)', tot: 'regim totalitar', civ: 'război civil' };
+// [caracteristică, personalitate] pentru fiecare regim al țării
+const D = {
+  urss: { tot: ['totalitar comunist: partid unic, colectivizare, Gulag', 'Lenin (până în 1924), apoi Stalin'] },
+  italia: { tot: ['totalitar fascist: partid unic, cultul liderului', 'Benito Mussolini (din 1922)'] },
+  germania: { dem: ['Republica de la Weimar: parlament ales, mai multe partide', 'președinții Friedrich Ebert, apoi Paul von Hindenburg (din 1925)'], tot: ['totalitar nazist: partid unic, antisemitism, Gestapo, propagandă', 'Adolf Hitler (din 1933)'] },
+  austria: { dem: ['republică parlamentară', ''], aut: ['dictatură: parlamentul suspendat în 1933', 'Engelbert Dollfuss'], tot: ['anexată de Germania nazistă (Anschluss, 1938)', 'Adolf Hitler'] },
+  ungaria: { aut: ['regat fără rege, condus de un regent; alegeri controlate', 'amiralul Miklós Horthy'] },
+  'polonia-v': { dem: ['republică parlamentară', ''], aut: ['regim autoritar după lovitura de stat din mai 1926', 'mareșalul Józef Piłsudski'] },
+  lituania: { dem: ['republică parlamentară', ''], aut: ['regim autoritar după lovitura de stat din 1926', 'Antanas Smetona'] },
+  letonia: { dem: ['republică parlamentară', ''], aut: ['regim autoritar după lovitura de stat din 1934', 'Kārlis Ulmanis'] },
+  estonia: { dem: ['republică parlamentară', ''], aut: ['regim autoritar din 1934', 'Konstantin Päts'] },
+  iugoslavia: { dem: ['monarhie constituțională', ''], aut: ['dictatura regală din 1929', 'regele Alexandru I'] },
+  bulgaria: { dem: ['monarhie constituțională, cu viață politică violentă', ''], aut: ['regim autoritar după lovitura de stat din 1934', 'țarul Boris al III-lea'] },
+  albania: { aut: ['regim autoritar; din 1928, regat', 'Ahmet Zogu (regele Zog I)'] },
+  grecia: { dem: ['republică (din 1924)', ''], aut: ['dictatură militară', 'Theodoros Pangalos (1925–1926), Ioannis Metaxas (din 1936)'] },
+  turcia: { aut: ['republică cu partid unic', 'Mustafa Kemal Atatürk'] },
+  portugalia: { dem: ['republică parlamentară', ''], aut: ['dictatură; din 1933, „Statul Nou”', 'António de Oliveira Salazar'] },
+  spania: { dem: ['monarhie constituțională, apoi republică (din 1931)', ''], aut: ['dictatura generalului Miguel Primo de Rivera (1923–1930)', 'Miguel Primo de Rivera'], civ: ['războiul civil (1936–1939), câștigat de generalul Franco', 'Francisco Franco'] },
+  romania: { dem: ['monarhie constituțională, Constituția din 1923, separarea puterilor', 'regele Ferdinand (până în 1927); din 1930, Carol al II-lea'], aut: ['dictatura regală: Constituția din februarie 1938, partid unic', 'regele Carol al II-lea'] },
+  boemia: { dem: ['Cehoslovacia: republică democratică, singura din Europa Centrală care a rezistat', 'Tomáš Masaryk, Edvard Beneš'] },
+  sudeti: { dem: ['regiunea sudetă a Cehoslovaciei (democrație)', 'Tomáš Masaryk, Edvard Beneš'], tot: ['dată Germaniei naziste prin Acordul de la München (1938)', 'Adolf Hitler'] },
+  franta: { dem: ['republică; guvernul răspunde în fața Camerei Deputaților', ''] },
+  'marea-britanie': { dem: ['monarhie parlamentară; guvernul răspunde în fața Parlamentului', 'Neville Chamberlain (prim-ministru din 1937)'] },
+};
+const info = (id, k, nm) => {
+  const an = ANI[k], t = ACELASI[id] || id, r = reg(id, an), nume = { boemia: 'Cehoslovacia', slovacia: 'Cehoslovacia', rutenia: 'Cehoslovacia', 'slovacia-sud': 'Cehoslovacia', renania: 'Germania', saar: 'Germania', 'polonia-e': 'Polonia', 'polonia-v': 'Polonia', urss: an < 1923 ? 'Rusia sovietică' : 'URSS' }[id];
+  if (id === 'danzig') return '<b>Orașul liber Danzig</b>: sub protecția Societății Națiunilor.';
+  if (id === 'saar' && an < 1935) return '<b>Teritoriul Saar</b>: administrat de Societatea Națiunilor (până în 1935).';
+  if (r === undefined) return null;
+  if (r === null) return `<b>${nume || nm}</b>: guverne instabile, încă fără un regim clar în ${an}.`;
+  const [car, pers] = (D[t] && D[t][r]) || ['', ''];
+  return `<b>${an}: ${nume || nm}</b> → <b>${NUME[r]}</b>${car ? '. ' + car : ''}${pers ? '. Personalitate: ' + pers : ''}.`;
+};
+const TXT = {
+  1922: 'Octombrie: <b>Marșul asupra Romei</b>, Mussolini ia puterea în Italia. Decembrie: se formează <b>URSS</b>.',
+  1923: 'România adoptă o constituție democratică. În Spania, generalul Primo de Rivera instaurează o dictatură.',
+  1926: 'Lovituri de stat în <b>Polonia</b> (Piłsudski), <b>Portugalia</b> și <b>Lituania</b>.',
+  1929: 'Regele Alexandru I instaurează dictatura în <b>Iugoslavia</b>. Începe <b>Marea Criză</b>.',
+  1931: '<b>Spania</b> devine republică.',
+  1933: 'Ianuarie: <b>Hitler</b> devine cancelar; Germania devine stat <b>totalitar nazist</b>. Austria devine dictatură.',
+  1934: 'Regimuri autoritare în <b>Estonia</b>, <b>Letonia</b> și <b>Bulgaria</b>.',
+  1936: 'Începe <b>războiul civil din Spania</b>. În Grecia, Metaxas instaurează dictatura.',
+  1938: 'Februarie: Carol al II-lea instaurează <b>dictatura regală</b> în România. Martie: Germania anexează Austria. Septembrie: regiunea sudetă trece la Germania.',
+};
+const ET = [[30.5, 56, 'URSS'], [10.3, 51.6, 'Germania'], [12.6, 43.2, 'Italia'], [2.5, 46.8, 'Franța'], [-3.8, 40.2, 'Spania'], [-1.8, 52.8, 'Marea Britanie'],
+  [19.8, 52.3, 'Polonia'], [25.2, 45.9, 'România'], [19.4, 47.0, 'Ungaria'], [15.6, 49.7, 'Cehoslovacia']];
+const lab = document.getElementById('lab-regimuri-recap');
+harta(lab, {
+  date: '../harti/europa-interbelica.json',
+  culori: { dem: ['#2f6db5', 'democrație'], aut: ['#e0a43a', 'regim autoritar (dictatură)'], tot: ['#8e2c38', 'regim totalitar'], civ: ['#8e2c38', 'război civil', '#e0a43a'] },
+  cadre: ANI.map(an => {
+    const c = {};
+    for (const id of ['urss', 'italia', 'germania', 'renania', 'saar', 'austria', 'ungaria', 'polonia-v', 'polonia-e', 'lituania', 'letonia', 'estonia', 'iugoslavia', 'bulgaria', 'albania', 'grecia', 'turcia', 'portugalia', 'spania', 'romania', 'boemia', 'slovacia', 'rutenia', 'slovacia-sud', 'sudeti', 'franta', 'marea-britanie', 'irlanda', 'belgia', 'olanda', 'luxemburg', 'elvetia', 'danemarca', 'norvegia', 'suedia', 'finlanda']) {
+      const r = (id === 'saar' && an < 1935) ? null : reg(id, an); if (r) c[id] = r;
+    }
+    return { an: String(an), era: an >= 1938 ? '1938' : an >= 1935 ? '1935' : '1922', c, text: TXT[an] || '', etichete: an >= 1938 ? ET : ET.concat([[14.3, 47.5, 'Austria']]) };
+  }),
+  info,
+  provocari: [
+    { cadru: 15, q: 'Anul 1937. Atinge un stat totalitar comunist.', ok: ['urss'], e: 'URSS lui Stalin.' },
+    { cadru: 15, q: 'Atinge statul în care Mussolini a instaurat fascismul.', ok: ['italia'], e: 'Italia, din 1922.' },
+    { cadru: 15, q: 'Atinge statul condus de Hitler.', ok: ['germania', 'renania', 'saar'], e: 'Germania nazistă, din 1933.' },
+    { cadru: 15, q: 'Atinge o democrație din vestul Europei.', ok: ['franta', 'marea-britanie', 'irlanda', 'belgia', 'olanda', 'luxemburg', 'elvetia'], e: 'De exemplu Franța (republică) sau Marea Britanie (monarhie parlamentară).' },
+    { cadru: 15, q: 'Atinge democrația din Europa Centrală care a rezistat până la Acordul de la München.', ok: ['boemia', 'slovacia', 'rutenia', 'slovacia-sud', 'sudeti'], e: 'Cehoslovacia.' },
+    { cadru: 15, q: 'Atinge un stat cu regim autoritar (dictatură) din Europa de Est.', ok: ['polonia-v', 'polonia-e', 'ungaria', 'lituania', 'letonia', 'estonia', 'iugoslavia', 'bulgaria', 'albania', 'grecia'], e: 'De exemplu Polonia (Piłsudski) sau Ungaria (Horthy).' },
+    { cadru: 16, q: 'Anul 1938. Atinge statul în care regele Carol al II-lea a instaurat un regim autoritar.', ok: ['romania'], e: 'România, Constituția din februarie 1938.' },
+  ],
+});
+</script>
+
+
 <div class="mini" data-at="regimuri"></div>
 
 <h2 id="testul">Cum arată testul din manual</h2>

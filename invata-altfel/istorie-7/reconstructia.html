@@ -159,6 +159,158 @@ draw();
 </tr>
 </tbody>
 </table>
+<style>#lab-spatiu3d .scena3d>p{color:#cfd8e3}</style>
+<div class="lab" id="lab-spatiu3d">
+<h3>Laborator 3D: cursa spre spațiu</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: pune în ordine</button></div>
+<div class="grid">
+<div class="scena3d" role="img" aria-label="Model 3D: Pământul, Luna și drumul navelor spațiale din cursa spre spațiu" style="background:radial-gradient(circle at 50% 45%,#1b2a4a,#070b16 75%)"></div>
+<div>
+<div class="alege" style="display:flex;flex-wrap:wrap;gap:8px"></div>
+<div class="out" aria-live="polite" style="margin-top:10px"></div>
+<p style="margin:10px 0 0"><button data-pauza aria-pressed="false">Oprește mișcarea</button></p>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Trage cu degetul sau cu mouse-ul ca să rotești modelul. <b>Nu e la scară</b>: navele sunt desenate de mii de ori mai mari, orbitele lor sunt mai departe de Pământ decât în realitate, iar Luna e adusă mult mai aproape (în realitate e la circa 384 000 km, de 30 de ori diametrul Pământului). Date: NASA, <a href="https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1957-001B">Sputnik 1</a>, <a href="https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1961-012A">Vostok 1</a>, <a href="https://www.nasa.gov/mission/apollo-11/">Apollo 11</a>; <a href="https://en.wikipedia.org/wiki/Soyuz_40">Soyuz 40</a> (Wikipedia).</p>
+</div>
+<script type="module">
+import { scena3d, eticheta } from '../lab3d.js';
+const lab = document.getElementById('lab-spatiu3d'), out = lab.querySelector('.out'), alege = lab.querySelector('.alege'), pz = lab.querySelector('[data-pauza]');
+const M = [
+  { k: 'sputnik', an: 1957, titlu: 'Sputnik 1 (URSS)', text: '<b>4 octombrie 1957</b>: URSS lansează <b>Sputnik 1</b>, <b>primul satelit artificial</b> al Pământului: o sferă de metal de 58 cm, cu patru antene, care trimitea semnale radio („bip-bip”). Făcea înconjurul Pământului în circa 96 de minute. Americanii au fost șocați: începe <b>cursa spațială</b>.' },
+  { k: 'gagarin', an: 1961, titlu: 'Iuri Gagarin (URSS)', text: '<b>12 aprilie 1961</b>: <b>Iuri Gagarin</b>, cu nava <b>Vostok 1</b>, devine <b>primul om în spațiu</b>. A făcut <b>o singură orbită</b> în jurul Pământului, în 108 minute, apoi a aterizat în URSS.' },
+  { k: 'apollo', an: 1969, titlu: 'Apollo 11 (SUA)', text: '<b>16–24 iulie 1969</b>: misiunea americană <b>Apollo 11</b>. După trei zile de drum, pe <b>20 iulie</b>, <b>Neil Armstrong</b> devine <b>primul om pe Lună</b>, urmat de Buzz Aldrin; Michael Collins îi aștepta pe orbita Lunii. SUA câștigă cursa spre Lună.' },
+  { k: 'prunariu', an: 1981, titlu: 'Dumitru Prunariu (România)', text: '<b>14 mai 1981</b>: <b>Dumitru Prunariu</b>, primul român în spațiu, zboară cu nava sovietică <b>Soiuz 40</b>, împreună cu Leonid Popov, până la stația spațială <b>Saliut 6</b>, unde stă aproape 8 zile.' },
+];
+let mode = 'ex', cur = 'sputnik', ordine = [], gres = false, s = null, G = {};
+const RT = 1.6; // raza Pământului în model
+scena3d(lab.querySelector('.scena3d'), {
+  distanta: 9,
+  autoRotire: 0.08,
+  setup(sc) { s = sc; construieste(sc); arata(cur); },
+  frame(sc, dt, t) {
+    if (!G.p) return;
+    G.p.rotation.y += dt * 0.25;
+    G.u += dt;
+    const m = G.m[cur];
+    if (m && m.misca) m.misca(G.u);
+  },
+}).then(x => {
+  s = x;
+  if (!s) { pz.hidden = true; return; }
+  if (!s.misca) { pz.textContent = 'Pornește mișcarea'; pz.setAttribute('aria-pressed', 'true'); }
+});
+pz.addEventListener('click', () => { if (!s) return; s.misca = !s.misca; pz.textContent = s.misca ? 'Oprește mișcarea' : 'Pornește mișcarea'; pz.setAttribute('aria-pressed', String(!s.misca)); });
+
+function construieste(sc) {
+  const { THREE, root } = sc;
+  G.u = 0; G.m = {};
+  const mod = new THREE.Group(); root.add(mod); G.mod = mod;
+  // Pământul: albastru, cu calotele polare albe și câteva paralele, ca să se vadă cum se rotește
+  const p = new THREE.Group(); mod.add(p); G.p = p;
+  p.add(new THREE.Mesh(new THREE.SphereGeometry(RT, 48, 32), new THREE.MeshStandardMaterial({ color: 0x2b6cb0, roughness: 0.7 })));
+  const cal = new THREE.MeshStandardMaterial({ color: 0xf4f7fb, roughness: 0.9 });
+  [1, -1].forEach(sg => { const c = new THREE.Mesh(new THREE.SphereGeometry(RT * 1.005, 32, 8, 0, Math.PI * 2, sg > 0 ? 0 : Math.PI * 0.86, Math.PI * 0.14), cal); p.add(c); });
+  const lin = new THREE.LineBasicMaterial({ color: 0x9cc3e6, transparent: true, opacity: 0.45 });
+  for (let k = 0; k < 6; k++) {
+    const a = k * Math.PI / 6, pts = [];
+    for (let j = 0; j <= 64; j++) { const b = j / 64 * Math.PI * 2; pts.push(new THREE.Vector3(RT * 1.01 * Math.sin(b) * Math.cos(a), RT * 1.01 * Math.cos(b), RT * 1.01 * Math.sin(b) * Math.sin(a))); }
+    p.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), lin));
+  }
+  const ep = eticheta(THREE, 'Pământul', { culoare: '#cfe3ff', marime: 0.42 }); ep.position.set(0, RT + 0.45, 0); mod.add(ep);
+  // Luna, adusă mult mai aproape decât în realitate
+  const L = new THREE.Group(); L.position.set(9, 0, 0); mod.add(L); G.L = L;
+  L.add(new THREE.Mesh(new THREE.SphereGeometry(RT * 0.27, 32, 24), new THREE.MeshStandardMaterial({ color: 0xb8b8b8, roughness: 1 })));
+  const el = eticheta(THREE, 'Luna', { culoare: '#e5e5e5', marime: 0.42 }); el.position.set(0, RT * 0.27 + 0.4, 0); L.add(el);
+  L.visible = false;
+
+  const metal = new THREE.MeshStandardMaterial({ color: 0xd9dde3, metalness: 0.8, roughness: 0.25 });
+  const alb = new THREE.MeshStandardMaterial({ color: 0xf2f2f2, roughness: 0.6 });
+  const verde = new THREE.MeshStandardMaterial({ color: 0x6f7f5a, roughness: 0.6 });
+  const panou = new THREE.MeshStandardMaterial({ color: 0x23407a, roughness: 0.4, metalness: 0.3, side: THREE.DoubleSide });
+  const orbita = (r, inc, cul = 0xffd166) => {
+    const pts = []; for (let j = 0; j <= 128; j++) { const b = j / 128 * Math.PI * 2; pts.push(new THREE.Vector3(r * Math.cos(b), 0, r * Math.sin(b))); }
+    const o = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineBasicMaterial({ color: cul }));
+    o.rotation.x = inc; return o;
+  };
+  const pe = (grup, nava, r, inc, viteza) => (u) => { const b = u * viteza; nava.position.set(r * Math.cos(b), 0, -r * Math.sin(b)); nava.rotation.y = b + Math.PI; };
+
+  // Sputnik 1: sferă cu patru antene lungi îndreptate spre spate
+  { const g = new THREE.Group(), n = new THREE.Group(); g.rotation.x = 0.35;
+    n.add(new THREE.Mesh(new THREE.SphereGeometry(0.11, 24, 16), metal));
+    for (let k = 0; k < 4; k++) {
+      const f = (k * 90 + 45) * Math.PI / 180, d = new THREE.Vector3(-1, 0.28 * Math.cos(f), 0.28 * Math.sin(f)).normalize();
+      const a = new THREE.Mesh(new THREE.CylinderGeometry(0.006, 0.006, 0.5, 6), metal);
+      a.position.copy(d.clone().multiplyScalar(0.33)); a.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d); n.add(a);
+    }
+    g.add(orbita(2.35, 0), n); G.m.sputnik = { g, misca: pe(g, n, 2.35, 0, 0.9) }; }
+  // Vostok 1: capsula sferică și modulul de serviciu (două conuri lipite)
+  { const g = new THREE.Group(), n = new THREE.Group(); g.rotation.x = 0.5;
+    const cap = new THREE.Mesh(new THREE.SphereGeometry(0.1, 24, 16), alb); cap.position.x = -0.1; n.add(cap);
+    const c1 = new THREE.Mesh(new THREE.ConeGeometry(0.09, 0.12, 20), verde); c1.rotation.z = Math.PI / 2; c1.position.x = 0.02; n.add(c1);
+    const c2 = new THREE.Mesh(new THREE.ConeGeometry(0.09, 0.12, 20), verde); c2.rotation.z = -Math.PI / 2; c2.position.x = 0.14; n.add(c2);
+    n.rotation.y = Math.PI / 2;
+    const o = orbita(2.25, 0); g.add(o, n);
+    G.m.gagarin = { g, misca: (u) => { const b = Math.min(u * 0.7, Math.PI * 2) ; n.position.set(2.25 * Math.cos(b), 0, -2.25 * Math.sin(b)); n.rotation.y = b; if (u * 0.7 > Math.PI * 2 + 1.5) G.u = 0; } }; }
+  // Apollo 11: drumul Pământ → Lună → Pământ (o buclă în jurul Lunii)
+  { const g = new THREE.Group(), n = new THREE.Group();
+    const cm = new THREE.Mesh(new THREE.ConeGeometry(0.09, 0.12, 20), alb); cm.position.y = 0.11; n.add(cm);
+    n.add(new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.16, 20), metal));
+    const drum = new THREE.CatmullRomCurve3([
+      new THREE.Vector3(RT + 0.4, 0, 0), new THREE.Vector3(3.5, 0, 1.2), new THREE.Vector3(7, 0, 1.0), new THREE.Vector3(9, 0, 0.75),
+      new THREE.Vector3(9.75, 0, 0), new THREE.Vector3(9, 0, -0.75), new THREE.Vector3(7, 0, -1.0), new THREE.Vector3(3.5, 0, -1.2), new THREE.Vector3(RT + 0.3, 0, -0.2)]);
+    g.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(drum.getPoints(200)), new THREE.LineBasicMaterial({ color: 0xffd166 })), n);
+    G.m.apollo = { g, misca: (u) => { const f = (u * 0.07) % 1; n.position.copy(drum.getPointAt(f)); const d = drum.getTangentAt(f); n.lookAt(n.position.clone().add(d)); n.rotateX(Math.PI / 2); } }; }
+  // Soiuz 40 și stația Saliut 6 (cilindri cu panouri solare)
+  { const g = new THREE.Group(), st = new THREE.Group(), so = new THREE.Group(); g.rotation.x = -0.4;
+    const corp = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.1, 0.45, 20), metal); corp.rotation.z = Math.PI / 2; st.add(corp);
+    [-1, 1].forEach(sg => { const pn = new THREE.Mesh(new THREE.PlaneGeometry(0.1, 0.3), panou); pn.position.set(0, 0, sg * 0.22); pn.rotation.x = Math.PI / 2; st.add(pn); });
+    const sc2 = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.2, 16), verde); sc2.rotation.z = Math.PI / 2; so.add(sc2);
+    [-1, 1].forEach(sg => { const pn = new THREE.Mesh(new THREE.PlaneGeometry(0.06, 0.16), panou); pn.position.set(0, 0, sg * 0.12); pn.rotation.x = Math.PI / 2; so.add(pn); });
+    g.add(orbita(2.2, 0), st, so);
+    G.m.prunariu = { g, misca: (u) => { const b = u * 0.6; st.position.set(2.2 * Math.cos(b), 0, 2.2 * Math.sin(b)); st.rotation.y = -b;
+      const dist = Math.max(0, 0.6 - (u % 12) * 0.08) + 0.32, b2 = b - dist / 2.2; so.position.set(2.2 * Math.cos(b2), 0, 2.2 * Math.sin(b2)); so.rotation.y = -b2; } }; }
+  for (const k in G.m) { G.m[k].g.visible = false; mod.add(G.m[k].g); }
+}
+
+function arata(k) {
+  cur = k;
+  const m = M.find(x => x.k === k);
+  if (mode === 'ex') out.innerHTML = m.text;
+  desenButoane();
+  if (!s || !G.m) return;
+  for (const x in G.m) G.m[x].g.visible = x === k;
+  G.u = 0;
+  const apollo = k === 'apollo';
+  G.L.visible = apollo;
+  G.mod.position.x = apollo ? -4.6 : 0;
+  s.distanta = apollo ? 18 : 9;
+}
+
+function desenButoane() {
+  const lista = mode === 'ex' ? M : amestec;
+  alege.innerHTML = lista.map(m => `<button data-k="${m.k}" aria-pressed="${mode === 'ex' && m.k === cur}" ${mode === 'pr' && ordine.includes(m.k) ? 'disabled style="opacity:.5"' : ''}>${mode === 'ex' ? m.an + ': ' : ''}${m.titlu}</button>`).join('');
+  alege.querySelectorAll('button').forEach(b => b.addEventListener('click', () => mode === 'ex' ? arata(b.dataset.k) : pune(b.dataset.k)));
+}
+let amestec = M.slice();
+function pune(k) {
+  const urm = M[ordine.length];
+  if (k === urm.k) {
+    ordine.push(k); arata(k);
+    out.innerHTML = `<span style="color:var(--good)">✔ ${ordine.length}. ${urm.titlu}, ${urm.an}.</span> ` + (ordine.length === M.length ? `<br><b>Gata${gres ? '' : ', din prima încercare'}!</b> Ordinea: Sputnik (1957) → Gagarin (1961) → Apollo 11 (1969) → Prunariu (1981). <button data-iar>Încă o dată</button>` : 'Care urmează?');
+    const b = out.querySelector('[data-iar]'); if (b) b.addEventListener('click', start);
+  } else { gres = true; const m = M.find(x => x.k === k); out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă:</span> ${m.titlu} a fost în ${m.an}. Ce a fost înainte?`; }
+}
+function start() { ordine = []; gres = false; amestec = M.slice().sort(() => Math.random() - 0.5); out.innerHTML = 'Atinge momentele cursei spațiale <b>în ordine cronologică</b>, de la primul la ultimul.'; desenButoane(); }
+lab.querySelectorAll('.tabs button').forEach(b => b.addEventListener('click', () => {
+  mode = b.dataset.m;
+  lab.querySelectorAll('.tabs button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (mode === 'pr') start(); else arata(cur);
+}));
+arata('sputnik');
+</script>
+
+
 <figure><img src="../img/aldrin-luna.webp" alt="Un astronaut în costum alb stă pe solul cenușiu al Lunii; în viziera căștii se reflectă fotograful și modulul lunar" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>Buzz Aldrin pe Lună, 20 iulie 1969 (misiunea Apollo 11). Foto: Neil Armstrong (NASA), domeniu public, <a href="https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg">Wikimedia Commons</a>.</figcaption></figure>
 
 <div class="box ro"><h3>Un român în spațiu</h3><p>Pe <strong>14 mai 1981</strong>, <strong>Dumitru Prunariu</strong> a devenit primul (și până acum singurul) român care a zburat în spațiu, cu nava sovietică <strong>Soiuz 40</strong>. A stat aproape 8 zile pe stația spațială Saliut 6.</p></div>

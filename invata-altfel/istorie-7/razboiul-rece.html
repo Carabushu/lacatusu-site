@@ -105,6 +105,82 @@
 
 <div class="test"><div><h3>Ce cere testul (după manual)</h3><p><strong>Manualul</strong> dă mai multe date de început: titlul lecției spune 1945–1991, titlul paginii 1947–1991.</p></div><div><h3>Ce știu istoricii azi</h3><p>Istoricii <strong>nu au o dată unică</strong> de început. Cel mai des se folosește <strong>1947</strong>, anul în care președintele american Truman a anunțat că SUA vor ajuta statele amenințate de comunism (<strong>doctrina Truman</strong>). Alții pornesc din 1945 sau 1946 (discursul lui Churchill). Sfârșitul e clar: <strong>1991</strong>, destrămarea URSS.</p></div></div>
 
+<div class="lab" id="lab-cortina">
+<h3>Laborator: Europa împărțită, 1946–1991</h3>
+<p style="margin:0 0 6px">Mută cursorul pe ani: vezi cum se formează cele două blocuri, cum se schimbă și cum dispare Cortina de Fier. Atinge o țară ca să afli în ce tabără era.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată, cu granițele de azi (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public); Germania de Est e refăcută din landurile ei. Islanda (NATO, 1949), SUA și Canada nu încap pe hartă. Datele aderărilor: <a href="https://www.nato.int/cps/en/natohq/topics_52044.htm">NATO, „Member countries”</a>; <a href="https://en.wikipedia.org/wiki/Warsaw_Pact">Warsaw Pact</a> (Wikipedia).</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const URSS = ['rusia', 'ucraina', 'belarus', 'republica-moldova', 'estonia', 'letonia', 'lituania', 'georgia', 'armenia', 'azerbaidjan', 'kazahstan'];
+const EST = ['polonia', 'rdg', 'cehia', 'slovacia', 'ungaria', 'romania', 'bulgaria', 'albania'];
+const IUG = ['slovenia', 'croatia', 'bosnia-si-hertegovina', 'serbia', 'muntenegru', 'macedonia-de-nord', 'kosovo'];
+const NATO49 = ['marea-britanie', 'franta', 'belgia', 'olanda', 'luxemburg', 'italia', 'portugalia', 'norvegia', 'danemarca'];
+const set = (c, ids, k) => ids.forEach(i => c[i] = k);
+const ANI = ['1946', '1949', '1952', '1955', '1961', '1968', '1982', '1989', '1990', '1991'];
+function culori(an) {
+  const c = {}, a = +an;
+  set(c, URSS, 'urss');
+  if (a === 1946) { set(c, EST.concat(IUG), 'est'); return c; }
+  set(c, NATO49, 'nato');
+  set(c, EST, a >= 1955 ? 'pv' : 'est');
+  set(c, IUG, 'ind');
+  if (a >= 1952) set(c, ['grecia', 'turcia'], 'nato');
+  if (a >= 1955) c.rfg = 'nato';
+  if (a >= 1968) c.albania = 'ind';
+  if (a >= 1982) c.spania = 'nato';
+  if (a >= 1989) set(c, ['polonia', 'rdg', 'cehia', 'slovacia', 'ungaria', 'romania', 'bulgaria'], 'cade');
+  if (a >= 1990) set(c, ['rfg', 'rdg'], 'nato');
+  if (a >= 1991) { set(c, URSS, 'fost'); set(c, ['polonia', 'cehia', 'slovacia', 'ungaria', 'romania', 'bulgaria'], 'liber'); }
+  return c;
+}
+const TXT = {
+  1946: '5 martie 1946, la Fulton (SUA): <b>Churchill</b> spune că o „<b>Cortină de Fier</b>” a căzut peste Europa, <b>de la Stettin la Trieste</b>. La est de ea, partidele comuniste preiau puterea, cele mai multe cu ajutorul armatei sovietice.',
+  1949: 'Aprilie: se înființează <b>NATO</b>. Se formează două state germane: <b>RFG</b> (Vest) și <b>RDG</b> (Est, comunistă). Iugoslavia lui Tito rupsese legăturile cu Stalin în 1948.',
+  1952: '<b>Grecia</b> și <b>Turcia</b> intră în NATO.',
+  1955: 'Mai: <b>Germania de Vest</b> intră în NATO. Ca răspuns, URSS și statele comuniste formează <b>Tratatul de la Varșovia</b>, inclusiv România. Austria devine neutră.',
+  1961: 'August: Germania de Est construiește <b>Zidul Berlinului</b>.',
+  1968: 'August: armatele Tratatului de la Varșovia invadează <b>Cehoslovacia</b> (Primăvara de la Praga). <b>România refuză să participe</b>. Albania iese din Tratat.',
+  1982: '<b>Spania</b>, democrație din 1977, intră în NATO.',
+  1989: '<b>Regimurile comuniste cad</b>, unul după altul. 9 noiembrie: cade <b>Zidul Berlinului</b>. Decembrie: <b>Revoluția română</b>, singura sângeroasă.',
+  1990: '3 octombrie: <b>Germania se reunifică</b> și rămâne în NATO.',
+  1991: 'Iulie: <b>Tratatul de la Varșovia</b> se desființează. Decembrie: <b>URSS se destramă</b> în 15 state. Războiul Rece s-a încheiat.',
+};
+const PCT = { 1961: [[13.4, 52.52, 'Berlin']], 1968: [[14.42, 50.08, 'Praga']], 1989: [[13.4, 52.52, 'Berlin'], [26.1, 44.43, 'București']] };
+const ET = [[38, 56.5, 'URSS'], [-2, 52.5, 'Marea Britanie'], [2.5, 46.8, 'Franța'], [-3.8, 40.2, 'Spania'], [12.6, 43, 'Italia'],
+  [19.4, 52.2, 'Polonia'], [25, 45.8, 'România'], [20, 44.2, 'Iugoslavia']];
+const INFO = {
+  urss: a => a >= 1991 ? 'fostă republică a URSS, stat independent din 1991' : 'republică a <b>URSS</b>, statul comunist condus de la Moscova',
+};
+const nume = { urss: 'URSS', est: 'sub influența URSS (comuniștii preiau puterea)', pv: 'Tratatul de la Varșovia (comunist)', nato: 'NATO', ind: 'comunist, dar independent de URSS', cade: 'regimul comunist cade (1989)', liber: 'stat democratic, fost comunist', fost: 'fostă republică sovietică (stat nou)' };
+harta(document.getElementById('lab-cortina'), {
+  date: '../harti/europa-razboiul-rece.json',
+  culori: { urss: ['#7a1f2b', 'URSS'], est: ['#d0646f', 'sub influența URSS'], pv: ['#d0646f', 'Tratatul de la Varșovia'], ind: ['#e8a598', 'comunist, independent de URSS'],
+    nato: ['#2f6db5', 'NATO'], cade: ['#d0646f', 'regimul comunist cade', '#ffffff'], liber: ['#9cc3e6', 'democrație, fost stat comunist'], fost: ['#c9a0c9', 'fostă republică sovietică'] },
+  cadre: ANI.map(an => ({ an, era: +an >= 1991 ? '1991' : +an >= 1990 ? '1990' : '1949', c: culori(an), text: TXT[an], puncte: PCT[an] || (an === '1946' ? [[14.55, 53.43, 'Stettin'], [13.77, 45.65, 'Trieste']] : []),
+    linii: an === '1946' ? [[[[14.55, 53.43], [13.77, 45.65]], '#111', '10 7']] : [], etichete: ET })),
+  info: (id, k, nm) => {
+    const an = ANI[k], c = culori(an)[id];
+    if (URSS.includes(id) && +an < 1991) return `<b>${nm}</b> (${an}): ${INFO.urss(+an)}.`;
+    if (id === 'rfg' && +an < 1990) return `<b>Germania de Vest (RFG)</b>, democrație${+an >= 1955 ? ', în NATO din 1955' : +an >= 1949 ? ' (din 1949)' : ': în 1946, zonele de ocupație americană, britanică și franceză'}.`;
+    if (id === 'rdg' && +an < 1990) return `<b>Germania de Est (RDG)</b>, comunistă${+an >= 1949 ? ' (din 1949)' : ': în 1946, zona de ocupație sovietică'}.`;
+    if (IUG.includes(id)) return `<b>Iugoslavia</b> (${an}): comunistă, condusă de Tito, dar independentă de URSS din 1948; nu a intrat în niciun bloc.`;
+    if (id === 'romania' && +an >= 1955 && +an < 1989) return `<b>România</b> (${an}): în Tratatul de la Varșovia. Din anii 1960, conducătorii comuniști (Gheorghiu-Dej, apoi Ceaușescu) iau distanță față de Moscova; în 1968 România refuză invadarea Cehoslovaciei.`;
+    return `<b>${nm}</b> (${an}): ${c ? nume[c] : 'neutru, în afara blocurilor militare'}.`;
+  },
+  provocari: [
+    { cadru: 3, q: 'Anul 1955. Atinge un stat membru NATO.', ok: NATO49.concat(['grecia', 'turcia', 'rfg']), e: 'NATO: alianța statelor democratice, cu SUA și Canada.' },
+    { cadru: 3, q: 'Atinge un stat din Tratatul de la Varșovia, în afară de URSS.', ok: EST, e: 'Statele comuniste din Europa Centrală și de Est.' },
+    { cadru: 3, q: 'Atinge statul comunist care nu a intrat în niciunul dintre blocuri.', ok: IUG, e: 'Iugoslavia lui Tito.' },
+    { cadru: 4, q: 'Atinge statul în care s-a ridicat Zidul Berlinului.', ok: ['rdg'], e: 'Germania de Est (RDG), în 1961. Berlinul era în mijlocul ei.' },
+    { cadru: 5, q: 'Anul 1968. Atinge statul invadat de armatele Tratatului de la Varșovia.', ok: ['cehia', 'slovacia'], e: 'Cehoslovacia (Primăvara de la Praga).' },
+    { cadru: 8, q: 'Anul 1990. Atinge statul care s-a reunificat.', ok: ['rfg', 'rdg'], e: 'Germania, pe 3 octombrie 1990.' },
+  ],
+});
+</script>
+
+
 <div class="mini" data-at="rece"></div>
 
 
@@ -160,6 +236,151 @@ lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => 
 <figure><img src="../img/berlin-pod-aerian.webp" alt="Copii și adulți privesc de pe o movilă un avion cu patru motoare care trece jos deasupra lor" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>Berlinezi privesc un avion american C-54 care aterizează pe aeroportul Tempelhof, în timpul podului aerian, 1948. Foto: Henry Ries (forțele aeriene ale SUA), domeniu public, <a href="https://commons.wikimedia.org/wiki/File:C-54_landing_at_Tempelhof.jpg">Wikimedia Commons</a>.</figcaption></figure>
 
 <ol class="chain"><li><strong>Blocada Berlinului (1948–1949):</strong> URSS a blocat drumurile spre Berlinul de Vest. Americanii și britanicii au adus hrană și cărbune <strong>cu avioanele</strong>, aproape un an (podul aerian), până când sovieticii au renunțat.</li><li><strong>Criza Suezului (1956):</strong> Egiptul (Nasser) a naționalizat <strong>Canalul de Suez</strong>, controlat de Marea Britanie și Franța, care au atacat împreună cu Israelul; SUA și URSS i-au obligat să se retragă.</li><li><strong>Zidul Berlinului (1961):</strong> ca să-și oprească cetățenii să fugă în Vest, Germania de Est a construit un zid prin mijlocul orașului.</li><li><strong>Criza rachetelor din Cuba (octombrie 1962):</strong> URSS a instalat rachete nucleare în Cuba, la 150 km de SUA. Timp de 13 zile, lumea a fost la un pas de un război nuclear. Hrușciov a retras rachetele, iar SUA au promis că nu vor invada Cuba (și și-au retras în secret rachetele din Turcia).</li></ol>
+
+<div class="lab" id="lab-berlin">
+<h3>Laborator: Berlinul, un oraș împărțit</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<div data-an style="font-weight:700;font-size:20px;margin:6px 0 2px"></div>
+<svg viewBox="0 0 600 330" role="img" aria-label="Schemă: Germania împărțită, cu Berlinul în mijlocul Germaniei de Est, și orașul Berlin împărțit în patru sectoare" style="max-width:660px;margin:0 auto;display:block;border-radius:10px;background:#d6e6ef;touch-action:manipulation"></svg>
+<div data-ctl>
+<label style="display:block;font-size:15px">Anii: <input type="range" min="0" max="4" value="0" step="1" data-t style="width:100%;accent-color:var(--acc)"></label>
+<p style="margin:4px 0"><button data-play>▶ Pornește</button></p>
+</div>
+<div data-text style="margin:6px 0"></div>
+<div class="out" aria-live="polite">Atinge un sector al orașului.</div>
+<p class="src" style="margin-bottom:0">Schemă, nu la scară: formele Germaniei și ale Berlinului sunt simplificate. Datele: <a href="https://en.wikipedia.org/wiki/Berlin_Blockade">Berlin Blockade</a> și <a href="https://en.wikipedia.org/wiki/Berlin_Wall">Berlin Wall</a> (Wikipedia); <a href="https://www.berliner-mauer-gedenkstaette.de/en/">Memorialul Zidului Berlinului</a>.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-berlin'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const sl = lab.querySelector('[data-t]'), bPlay = lab.querySelector('[data-play]');
+const redus = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const ANI = ['1945', '1948–1949', '1961', '1989', '1990'];
+const TXT = [
+  'După război, Germania e împărțită în <b>patru zone de ocupație</b> (americană, britanică, franceză, sovietică). <b>Berlinul</b>, aflat în mijlocul zonei sovietice, e împărțit și el în <b>patru sectoare</b>.',
+  '<b>Blocada Berlinului</b>: URSS închide drumurile și căile ferate spre Berlinul de Vest. Americanii și britanicii aduc hrană și cărbune <b>cu avioanele</b>, pe trei culoare aeriene (<b>podul aerian</b>), aproape un an. În mai 1949, sovieticii renunță.',
+  '13 august 1961: Germania de Est ridică <b>Zidul Berlinului</b>, ca să-și oprească cetățenii să fugă în Vest. Zidul înconjoară tot Berlinul de Vest (circa 155 km). Cel puțin 140 de oameni au murit încercând să-l treacă.',
+  '9 noiembrie 1989: granița se deschide și <b>Zidul cade</b>. Berlinezii din Est și din Vest trec liberi și sparg zidul.',
+  '3 octombrie 1990: <b>Germania se reunifică</b>, iar Berlinul redevine un singur oraș, capitala Germaniei unite.',
+];
+// orașul: un cerc deformat, tăiat în sectoare (unghiuri în grade, 0 = est, sensul acelor de ceas)
+const CX = 445, CY = 170, R = (a) => 118 + 14 * Math.sin(a * 3 * Math.PI / 180) + 8 * Math.cos(a * 5 * Math.PI / 180);
+const pt = (a, f = 1) => [CX + R(a) * f * Math.cos(a * Math.PI / 180), CY + R(a) * f * Math.sin(a * Math.PI / 180) * 0.92];
+const felie = (a0, a1) => { let d = `M${CX} ${CY}`; for (let a = a0; a <= a1; a += 3) d += 'L' + pt(a).map(v => v.toFixed(1)).join(' '); return d + 'Z'; };
+const arc = (a0, a1) => { let d = ''; for (let a = a0; a <= a1; a += 3) d += (d ? 'L' : 'M') + pt(a).map(v => v.toFixed(1)).join(' '); return d; };
+const S = {
+  sov: ['Sectorul sovietic (Berlinul de Est)', -85, 80, '#d0646f'],
+  us: ['Sectorul american', 80, 170, '#2f6db5'],
+  uk: ['Sectorul britanic', 170, 218, '#5a8fd0'],
+  fr: ['Sectorul francez', 218, 275, '#8fb6e3'],
+};
+const VEST = '#4f86c6';
+// Germania, schematic: vest și est
+const RFG = 'M30 40 L120 28 L128 70 L112 110 L130 150 L118 200 L132 250 L108 300 L40 300 L22 250 L35 190 L20 130 L36 90Z';
+const RDG = 'M120 28 L175 22 L230 40 L236 90 L228 140 L238 180 L200 215 L150 222 L130 150 L112 110 L128 70Z';
+const BER = [196, 105], ORASE = { Hamburg: [105, 55], Hanovra: [100, 118], Frankfurt: [70, 230] };
+let i = 0, mode = 'ex', timer = null, raf = null, pq = 0, scor = 0, gresit = false;
+function desen() {
+  const blocada = i === 1, zid = i === 2, cade = i === 3, unit = i === 4;
+  let h = `<path d="${RFG}" fill="${unit ? VEST : '#9cc3e6'}" stroke="#fff" stroke-width="2"/><path d="${RDG}" fill="${unit ? VEST : '#e8a7ad'}" stroke="#fff" stroke-width="2"/>`;
+  if (!unit) h += `<text x="62" y="170" font-size="15" font-weight="700" fill="#1d3f66">${i === 0 ? 'zonele' : 'RFG'}</text><text x="56" y="186" font-size="12" fill="#1d3f66">${i === 0 ? 'occidentale' : '(Vest)'}</text><text x="160" y="175" font-size="15" font-weight="700" fill="#7a1f2b">${i === 0 ? 'zona' : 'RDG'}</text><text x="155" y="191" font-size="12" fill="#7a1f2b">${i === 0 ? 'sovietică' : '(Est)'}</text>`;
+  else h += `<text x="90" y="175" font-size="16" font-weight="700" fill="#fff">Germania</text>`;
+  if (blocada) {
+    for (const [n, [x, y]] of Object.entries(ORASE)) {
+      h += `<path d="M${x} ${y} L${BER[0]} ${BER[1]}" stroke="#1d3f66" stroke-width="2.5" stroke-dasharray="6 5" fill="none"/><circle cx="${x}" cy="${y}" r="4" fill="#1d3f66"/><text x="${x - 6}" y="${y - 8}" font-size="12" text-anchor="end" fill="#1d3f66">${n}</text>`;
+    }
+    h += `<g data-avioane></g>`;
+    h += `<g stroke="#c00" stroke-width="4" stroke-linecap="round"><path d="M140 136 L156 152 M156 136 L140 152"/><path d="M150 70 L166 86 M166 70 L150 86"/></g><text x="148" y="250" font-size="12" fill="#c00" font-weight="700">drumuri blocate</text>`;
+  }
+  h += `<circle cx="${BER[0]}" cy="${BER[1]}" r="7" fill="#ffd166" stroke="#222" stroke-width="2"/><text x="${BER[0] + 10}" y="${BER[1] - 9}" font-size="13" font-weight="700">Berlin</text>`;
+  h += `<path d="M${BER[0] + 8} ${BER[1] - 2} L${CX - 130} ${CY - 70}" stroke="#555" stroke-dasharray="3 4"/><path d="M${BER[0] + 8} ${BER[1] + 4} L${CX - 125} ${CY + 70}" stroke="#555" stroke-dasharray="3 4"/>`;
+  // orașul
+  h += `<rect x="${CX - 156}" y="10" width="308" height="312" rx="14" fill="#efe9dc"/>`;
+  for (const [k, [n, a0, a1, c]] of Object.entries(S)) {
+    const fill = unit ? VEST : (cade && k === 'sov') ? '#e7a5ab' : c;
+    h += `<path data-s="${k}" d="${felie(a0, a1)}" fill="${fill}" stroke="${unit ? VEST : '#fff'}" stroke-width="2" style="cursor:pointer"/>`;
+  }
+  if (!unit) {
+    h += `<text x="${CX + 52}" y="${CY + 5}" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" pointer-events="none">sovietic</text>`;
+    h += `<text x="${CX - 58}" y="${CY + 70}" font-size="13" font-weight="700" fill="#fff" text-anchor="middle" pointer-events="none">american</text>`;
+    h += `<text x="${CX - 80}" y="${CY + 12}" font-size="13" font-weight="700" fill="#fff" text-anchor="middle" pointer-events="none">britanic</text>`;
+    h += `<text x="${CX - 45}" y="${CY - 62}" font-size="13" font-weight="700" fill="#1d3f66" text-anchor="middle" pointer-events="none">francez</text>`;
+  } else h += `<text x="${CX}" y="${CY + 5}" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" pointer-events="none">Berlin</text>`;
+  if (blocada || i === 0) h += `<g data-s="tempelhof" style="cursor:pointer"><circle cx="${CX - 12}" cy="${CY + 40}" r="9" fill="#fff" stroke="#1d3f66" stroke-width="2"/><text x="${CX - 12}" y="${CY + 45}" font-size="12" text-anchor="middle">✈</text></g>`;
+  if (zid || cade) {
+    const wall = arc(80, 275) + ' ' + `M${pt(275).join(' ')} L${CX} ${CY} L${pt(80).join(' ')}`;
+    h += `<path d="${wall}" fill="none" stroke="#333" stroke-width="7" stroke-linejoin="round" ${cade ? 'stroke-dasharray="14 10"' : ''}/>`;
+    h += `<path d="${wall}" fill="none" stroke="#bbb" stroke-width="3" stroke-linejoin="round" ${cade ? 'stroke-dasharray="14 10"' : ''}/>`;
+    h += `<text x="${CX + 8}" y="${CY - 105}" font-size="13" font-weight="700" fill="#222">${cade ? 'Zidul cade' : 'Zidul'}</text>`;
+  }
+  if (cade) h += `<g data-oameni></g>`;
+  svg.innerHTML = h;
+  svg.querySelectorAll('[data-s]').forEach(e => e.addEventListener('click', () => atinge(e.dataset.s)));
+  lab.querySelector('[data-an]').textContent = ANI[i];
+  lab.querySelector('[data-text]').innerHTML = TXT[i];
+  anim();
+}
+function anim() {
+  cancelAnimationFrame(raf);
+  const g = svg.querySelector('[data-avioane]'), o = svg.querySelector('[data-oameni]');
+  if (!g && !o) return;
+  const t0 = performance.now();
+  const pas = (t) => {
+    const s = redus ? 0.5 : ((t - t0) / 3200) % 1;
+    if (g) g.innerHTML = Object.values(ORASE).map(([x, y], k) => {
+      const f = (s + k / 3) % 1, X = x + (BER[0] - x) * f, Y = y + (BER[1] - y) * f;
+      return `<text x="${X}" y="${Y + 5}" font-size="16" text-anchor="middle">✈</text>`;
+    }).join('');
+    if (o) o.innerHTML = [0, 1, 2, 3].map(k => {
+      const f = (s + k / 4) % 1, y = CY - 60 + k * 38, X = CX + 30 - 70 * f;
+      return `<circle cx="${X}" cy="${y}" r="5" fill="#222"/><circle cx="${X + 70 * f * 2 - 30}" cy="${y + 15}" r="5" fill="#555"/>`;
+    }).join('');
+    if (!redus) raf = requestAnimationFrame(pas);
+  };
+  raf = requestAnimationFrame(pas);
+}
+const INFO = {
+  sov: () => i === 4 ? 'Berlinul unit, capitala Germaniei.' : i >= 3 ? '<b>Berlinul de Est</b>: în 1989, berlinezii trec liber în Vest.' : '<b>Sectorul sovietic</b> (Berlinul de Est). Din 1949, capitala Germaniei de Est (RDG), stat comunist.',
+  us: () => '<b>Sectorul american</b>, parte din Berlinul de Vest' + (i === 1 ? '. Aici era aeroportul <b>Tempelhof</b>, unde aterizau avioanele podului aerian.' : '.'),
+  uk: () => '<b>Sectorul britanic</b>, parte din Berlinul de Vest.',
+  fr: () => '<b>Sectorul francez</b>, parte din Berlinul de Vest.',
+  tempelhof: () => '<b>Aeroportul Tempelhof</b>, în sectorul american: aici aterizau avioanele podului aerian (1948–1949).',
+};
+const P = [
+  { an: 0, q: 'Atinge sectorul care a devenit Berlinul de Est.', ok: ['sov'], e: 'Sectorul sovietic.' },
+  { an: 1, q: 'Unde aterizau avioanele podului aerian? Atinge aeroportul.', ok: ['tempelhof', 'us'], e: 'Tempelhof, în sectorul american.' },
+  { an: 2, q: 'Zidul înconjura o parte a orașului. Atinge un sector din interiorul lui.', ok: ['us', 'uk', 'fr'], e: 'Zidul înconjura Berlinul de Vest (sectoarele american, britanic și francez), ca o insulă în mijlocul RDG.' },
+];
+function atinge(k) {
+  if (mode === 'ex') { out.innerHTML = INFO[k](); return; }
+  const q = P[pq]; if (!q) return;
+  if (q.ok.includes(k)) { if (!gresit) scor++; out.innerHTML = `${OK('Corect.')} ${q.e} <button data-urm>Mai departe</button>`; out.querySelector('[data-urm]').addEventListener('click', () => { pq++; intrebare(); }); }
+  else { gresit = true; out.innerHTML = `${NO('Nu încă.')} Mai încearcă. <br><b>${q.q}</b>`; }
+}
+function intrebare() {
+  const q = P[pq];
+  if (!q) { out.innerHTML = `<b>Gata: ${scor} din ${P.length} din prima încercare.</b>`; return; }
+  gresit = false; i = q.an; sl.value = i; desen(); out.innerHTML = `<b>Întrebarea ${pq + 1} din ${P.length}:</b> ${q.q}`;
+}
+const stop = () => { clearInterval(timer); timer = null; bPlay.textContent = '▶ Pornește'; };
+bPlay.addEventListener('click', () => {
+  if (timer) return stop();
+  if (i >= 4) { i = 0; sl.value = 0; desen(); }
+  bPlay.textContent = '⏸ Oprește';
+  timer = setInterval(() => { if (i >= 4) return stop(); i++; sl.value = i; desen(); }, 3500);
+});
+sl.addEventListener('input', () => { stop(); i = +sl.value; desen(); });
+lab.querySelectorAll('.tabs button').forEach(b => b.addEventListener('click', () => {
+  mode = b.dataset.m; stop();
+  lab.querySelectorAll('.tabs button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  lab.querySelector('[data-ctl]').style.display = mode === 'ex' ? '' : 'none';
+  if (mode === 'pr') { pq = 0; scor = 0; intrebare(); } else out.innerHTML = 'Atinge un sector al orașului.';
+}));
+desen();
+}
+</script>
+
 
 <div class="box sci"><h3>Ce știu istoricii azi</h3><p>Manualul spune că în <strong>1983</strong> NATO și URSS au fost „la un pas” de războiul nuclear. Atunci, un exercițiu militar al NATO (<strong>Able Archer 83</strong>) a fost luat de unii conducători sovietici drept pregătirea unui atac real. Documentele deschise după 1990 arată că pericolul a fost mai mare decât se știa, dar istoricii încă discută <strong>cât de aproape</strong> a fost lumea de război.</p></div>
 

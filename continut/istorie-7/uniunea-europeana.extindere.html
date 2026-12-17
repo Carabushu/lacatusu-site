@@ -1,0 +1,54 @@
+<div class="lab" id="lab-extindere">
+<h3>Laborator: cum a crescut Uniunea Europeană</h3>
+<p style="margin:0 0 6px">Mută cursorul (sau apasă ▶) și urmărește, val cu val, cum au intrat statele. Atinge o țară ca să afli când a intrat.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată, cu granițele de azi (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public); Germania de Est e refăcută din landurile ei. Anii aderării: <a href="https://european-union.europa.eu/principles-countries-history/country-profiles_ro">Uniunea Europeană, „Țările UE”</a>; <a href="https://en.wikipedia.org/wiki/Enlargement_of_the_European_Union">Enlargement of the European Union</a> (Wikipedia).</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const AN = { belgia: 1957, franta: 1957, rfg: 1957, italia: 1957, luxemburg: 1957, olanda: 1957, danemarca: 1973, irlanda: 1973, 'marea-britanie': 1973,
+  grecia: 1981, spania: 1986, portugalia: 1986, rdg: 1990, austria: 1995, finlanda: 1995, suedia: 1995,
+  cipru: 2004, cehia: 2004, estonia: 2004, ungaria: 2004, letonia: 2004, lituania: 2004, malta: 2004, polonia: 2004, slovacia: 2004, slovenia: 2004,
+  bulgaria: 2007, romania: 2007, croatia: 2013 };
+const VAL = [1957, 1973, 1981, 1986, 1990, 1995, 2004, 2007, 2013, 2020];
+const TXT = {
+  1957: '<b>Tratatul de la Roma</b>: cei <b>6 fondatori</b> (Franța, Germania de Vest, Italia, Belgia, Olanda, Luxemburg) creează <b>Comunitatea Economică Europeană</b> (Piața Comună). Aceleași 6 state formaseră CECO în 1951.',
+  1973: 'Intră <b>Marea Britanie</b>, <b>Irlanda</b> și <b>Danemarca</b>: 9 state.',
+  1981: 'Intră <b>Grecia</b>: 10 state.',
+  1986: 'Intră <b>Spania</b> și <b>Portugalia</b>, democrații după căderea dictaturilor: 12 state.',
+  1990: 'Germania se reunifică, iar fosta <b>Germanie de Est</b> intră odată cu ea. În 1992, <b>Tratatul de la Maastricht</b> creează <b>Uniunea Europeană</b>.',
+  1995: 'Intră <b>Austria</b>, <b>Finlanda</b> și <b>Suedia</b>: 15 state.',
+  2004: 'Cea mai mare extindere: <b>10 state</b>, cele mai multe foste comuniste (Polonia, Cehia, Slovacia, Ungaria, Slovenia, Estonia, Letonia, Lituania), plus Cipru și Malta: 25 de state.',
+  2007: '1 ianuarie 2007: intră <b>România</b> și <b>Bulgaria</b>: 27 de state.',
+  2013: 'Intră <b>Croația</b>: <b>28</b> de state, cel mai mare număr.',
+  2020: '31 ianuarie 2020: <b>Marea Britanie iese</b> din Uniune (<b>Brexit</b>, votat la referendumul din 2016). Rămân <b>27</b> de state.',
+};
+function culori(v) {
+  const c = {};
+  for (const [t, a] of Object.entries(AN)) if (a <= v) c[t] = a === v ? 'nou' : 'ue';
+  if (v >= 1990) c.rdg = v === 1990 ? 'nou' : 'ue';
+  if (v >= 2020) c['marea-britanie'] = 'iesit';
+  return c;
+}
+harta(document.getElementById('lab-extindere'), {
+  date: '../harti/europa-ue.json',
+  culori: { ue: ['#2f6db5', 'deja în Comunitate / Uniune'], nou: ['#f2c14e', 'intră acum'], iesit: ['#2f6db5', 'a ieșit (Brexit)', '#ffffff'] },
+  cadre: VAL.map(v => ({ an: String(v), era: v < 1990 ? '1957' : v === 1990 ? '1990' : 'azi', c: culori(v), text: TXT[v],
+    nou: Object.keys(AN).filter(t => AN[t] === v).concat(v === 2020 ? ['marea-britanie'] : []),
+    puncte: v === 2007 ? [[26.1, 44.43, 'București']] : v === 1957 ? [[12.5, 41.9, 'Roma']] : [] })),
+  info: (id, k, nm) => {
+    const v = VAL[k], a = AN[id];
+    if (id === 'marea-britanie') return `<b>Marea Britanie</b>: a intrat în 1973 și a ieșit pe 31 ianuarie 2020 (Brexit).`;
+    if (id === 'rfg') return '<b>Germania de Vest</b>: stat fondator (1957).';
+    if (id === 'rdg') return '<b>Germania de Est</b>: comunistă până în 1989; intră în 1990, prin reunificarea Germaniei.';
+    if (!a) return `<b>${nm}</b>: nu este membru al Uniunii Europene.`;
+    return `<b>${nm}</b>: ${a === 1957 ? 'stat fondator (Tratatul de la Roma, 1957)' : 'a intrat în ' + a}${a > v ? ' (încă nu, în ' + v + ')' : ''}.`;
+  },
+  provocari: [
+    { cadru: 0, q: 'Atinge un stat fondator al Comunității Economice Europene.', ok: ['belgia', 'franta', 'rfg', 'italia', 'luxemburg', 'olanda'], e: 'Cei 6 fondatori: Franța, RFG, Italia, Belgia, Olanda, Luxemburg.' },
+    { cadru: 6, q: 'Atinge un stat din marea extindere din 2004.', ok: Object.keys(AN).filter(t => AN[t] === 2004), e: '10 state au intrat atunci.' },
+    { cadru: 7, q: 'Atinge statul care a intrat în UE în aceeași zi cu România.', ok: ['bulgaria'], e: 'Bulgaria, 1 ianuarie 2007.' },
+    { cadru: 9, q: 'Atinge statul care a ieșit din UE.', ok: ['marea-britanie'], e: 'Marea Britanie, 31 ianuarie 2020. La test, manualul scrie 2019; răspunsul cerut e tot Marea Britanie.' },
+  ],
+});
+</script>

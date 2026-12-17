@@ -1,0 +1,74 @@
+<div class="lab" id="lab-cortina">
+<h3>Laborator: Europa împărțită, 1946–1991</h3>
+<p style="margin:0 0 6px">Mută cursorul pe ani: vezi cum se formează cele două blocuri, cum se schimbă și cum dispare Cortina de Fier. Atinge o țară ca să afli în ce tabără era.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată, cu granițele de azi (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public); Germania de Est e refăcută din landurile ei. Islanda (NATO, 1949), SUA și Canada nu încap pe hartă. Datele aderărilor: <a href="https://www.nato.int/cps/en/natohq/topics_52044.htm">NATO, „Member countries”</a>; <a href="https://en.wikipedia.org/wiki/Warsaw_Pact">Warsaw Pact</a> (Wikipedia).</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const URSS = ['rusia', 'ucraina', 'belarus', 'republica-moldova', 'estonia', 'letonia', 'lituania', 'georgia', 'armenia', 'azerbaidjan', 'kazahstan'];
+const EST = ['polonia', 'rdg', 'cehia', 'slovacia', 'ungaria', 'romania', 'bulgaria', 'albania'];
+const IUG = ['slovenia', 'croatia', 'bosnia-si-hertegovina', 'serbia', 'muntenegru', 'macedonia-de-nord', 'kosovo'];
+const NATO49 = ['marea-britanie', 'franta', 'belgia', 'olanda', 'luxemburg', 'italia', 'portugalia', 'norvegia', 'danemarca'];
+const set = (c, ids, k) => ids.forEach(i => c[i] = k);
+const ANI = ['1946', '1949', '1952', '1955', '1961', '1968', '1982', '1989', '1990', '1991'];
+function culori(an) {
+  const c = {}, a = +an;
+  set(c, URSS, 'urss');
+  if (a === 1946) { set(c, EST.concat(IUG), 'est'); return c; }
+  set(c, NATO49, 'nato');
+  set(c, EST, a >= 1955 ? 'pv' : 'est');
+  set(c, IUG, 'ind');
+  if (a >= 1952) set(c, ['grecia', 'turcia'], 'nato');
+  if (a >= 1955) c.rfg = 'nato';
+  if (a >= 1968) c.albania = 'ind';
+  if (a >= 1982) c.spania = 'nato';
+  if (a >= 1989) set(c, ['polonia', 'rdg', 'cehia', 'slovacia', 'ungaria', 'romania', 'bulgaria'], 'cade');
+  if (a >= 1990) set(c, ['rfg', 'rdg'], 'nato');
+  if (a >= 1991) { set(c, URSS, 'fost'); set(c, ['polonia', 'cehia', 'slovacia', 'ungaria', 'romania', 'bulgaria'], 'liber'); }
+  return c;
+}
+const TXT = {
+  1946: '5 martie 1946, la Fulton (SUA): <b>Churchill</b> spune că o „<b>Cortină de Fier</b>” a căzut peste Europa, <b>de la Stettin la Trieste</b>. La est de ea, partidele comuniste preiau puterea, cele mai multe cu ajutorul armatei sovietice.',
+  1949: 'Aprilie: se înființează <b>NATO</b>. Se formează două state germane: <b>RFG</b> (Vest) și <b>RDG</b> (Est, comunistă). Iugoslavia lui Tito rupsese legăturile cu Stalin în 1948.',
+  1952: '<b>Grecia</b> și <b>Turcia</b> intră în NATO.',
+  1955: 'Mai: <b>Germania de Vest</b> intră în NATO. Ca răspuns, URSS și statele comuniste formează <b>Tratatul de la Varșovia</b>, inclusiv România. Austria devine neutră.',
+  1961: 'August: Germania de Est construiește <b>Zidul Berlinului</b>.',
+  1968: 'August: armatele Tratatului de la Varșovia invadează <b>Cehoslovacia</b> (Primăvara de la Praga). <b>România refuză să participe</b>. Albania iese din Tratat.',
+  1982: '<b>Spania</b>, democrație din 1977, intră în NATO.',
+  1989: '<b>Regimurile comuniste cad</b>, unul după altul. 9 noiembrie: cade <b>Zidul Berlinului</b>. Decembrie: <b>Revoluția română</b>, singura sângeroasă.',
+  1990: '3 octombrie: <b>Germania se reunifică</b> și rămâne în NATO.',
+  1991: 'Iulie: <b>Tratatul de la Varșovia</b> se desființează. Decembrie: <b>URSS se destramă</b> în 15 state. Războiul Rece s-a încheiat.',
+};
+const PCT = { 1961: [[13.4, 52.52, 'Berlin']], 1968: [[14.42, 50.08, 'Praga']], 1989: [[13.4, 52.52, 'Berlin'], [26.1, 44.43, 'București']] };
+const ET = [[38, 56.5, 'URSS'], [-2, 52.5, 'Marea Britanie'], [2.5, 46.8, 'Franța'], [-3.8, 40.2, 'Spania'], [12.6, 43, 'Italia'],
+  [19.4, 52.2, 'Polonia'], [25, 45.8, 'România'], [20, 44.2, 'Iugoslavia']];
+const INFO = {
+  urss: a => a >= 1991 ? 'fostă republică a URSS, stat independent din 1991' : 'republică a <b>URSS</b>, statul comunist condus de la Moscova',
+};
+const nume = { urss: 'URSS', est: 'sub influența URSS (comuniștii preiau puterea)', pv: 'Tratatul de la Varșovia (comunist)', nato: 'NATO', ind: 'comunist, dar independent de URSS', cade: 'regimul comunist cade (1989)', liber: 'stat democratic, fost comunist', fost: 'fostă republică sovietică (stat nou)' };
+harta(document.getElementById('lab-cortina'), {
+  date: '../harti/europa-razboiul-rece.json',
+  culori: { urss: ['#7a1f2b', 'URSS'], est: ['#d0646f', 'sub influența URSS'], pv: ['#d0646f', 'Tratatul de la Varșovia'], ind: ['#e8a598', 'comunist, independent de URSS'],
+    nato: ['#2f6db5', 'NATO'], cade: ['#d0646f', 'regimul comunist cade', '#ffffff'], liber: ['#9cc3e6', 'democrație, fost stat comunist'], fost: ['#c9a0c9', 'fostă republică sovietică'] },
+  cadre: ANI.map(an => ({ an, era: +an >= 1991 ? '1991' : +an >= 1990 ? '1990' : '1949', c: culori(an), text: TXT[an], puncte: PCT[an] || (an === '1946' ? [[14.55, 53.43, 'Stettin'], [13.77, 45.65, 'Trieste']] : []),
+    linii: an === '1946' ? [[[[14.55, 53.43], [13.77, 45.65]], '#111', '10 7']] : [], etichete: ET })),
+  info: (id, k, nm) => {
+    const an = ANI[k], c = culori(an)[id];
+    if (URSS.includes(id) && +an < 1991) return `<b>${nm}</b> (${an}): ${INFO.urss(+an)}.`;
+    if (id === 'rfg' && +an < 1990) return `<b>Germania de Vest (RFG)</b>, democrație${+an >= 1955 ? ', în NATO din 1955' : +an >= 1949 ? ' (din 1949)' : ': în 1946, zonele de ocupație americană, britanică și franceză'}.`;
+    if (id === 'rdg' && +an < 1990) return `<b>Germania de Est (RDG)</b>, comunistă${+an >= 1949 ? ' (din 1949)' : ': în 1946, zona de ocupație sovietică'}.`;
+    if (IUG.includes(id)) return `<b>Iugoslavia</b> (${an}): comunistă, condusă de Tito, dar independentă de URSS din 1948; nu a intrat în niciun bloc.`;
+    if (id === 'romania' && +an >= 1955 && +an < 1989) return `<b>România</b> (${an}): în Tratatul de la Varșovia. Din anii 1960, conducătorii comuniști (Gheorghiu-Dej, apoi Ceaușescu) iau distanță față de Moscova; în 1968 România refuză invadarea Cehoslovaciei.`;
+    return `<b>${nm}</b> (${an}): ${c ? nume[c] : 'neutru, în afara blocurilor militare'}.`;
+  },
+  provocari: [
+    { cadru: 3, q: 'Anul 1955. Atinge un stat membru NATO.', ok: NATO49.concat(['grecia', 'turcia', 'rfg']), e: 'NATO: alianța statelor democratice, cu SUA și Canada.' },
+    { cadru: 3, q: 'Atinge un stat din Tratatul de la Varșovia, în afară de URSS.', ok: EST, e: 'Statele comuniste din Europa Centrală și de Est.' },
+    { cadru: 3, q: 'Atinge statul comunist care nu a intrat în niciunul dintre blocuri.', ok: IUG, e: 'Iugoslavia lui Tito.' },
+    { cadru: 4, q: 'Atinge statul în care s-a ridicat Zidul Berlinului.', ok: ['rdg'], e: 'Germania de Est (RDG), în 1961. Berlinul era în mijlocul ei.' },
+    { cadru: 5, q: 'Anul 1968. Atinge statul invadat de armatele Tratatului de la Varșovia.', ok: ['cehia', 'slovacia'], e: 'Cehoslovacia (Primăvara de la Praga).' },
+    { cadru: 8, q: 'Anul 1990. Atinge statul care s-a reunificat.', ok: ['rfg', 'rdg'], e: 'Germania, pe 3 octombrie 1990.' },
+  ],
+});
+</script>

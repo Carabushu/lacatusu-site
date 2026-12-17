@@ -1,0 +1,76 @@
+<div class="lab" id="lab-harta-razboi">
+<h3>Laborator: harta războiului în Europa, 1939–1945</h3>
+<p style="margin:0 0 6px">Mută cursorul (sau apasă ▶): săgețile arată marile ofensive, iar culorile, cine controla fiecare țară. Oprește-te la „vara 1940” ca să vezi ce a pierdut România.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată: o țară ocupată doar în parte apare hașurată, iar săgețile arată doar direcția ofensivelor. Granițele din 1930 și 1938: <a href="https://github.com/aourednik/historical-basemaps">historical-basemaps</a> (A. Ourednik, licență GPL-3.0); granițele de azi și județele României: <a href="https://www.naturalearthdata.com/">Natural Earth</a> (domeniu public). Linia Dictatului de la Viena e desenată aproximativ, după <a href="https://en.wikipedia.org/wiki/Second_Vienna_Award">Second Vienna Award</a> (Wikipedia).</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const DE = ['germania', 'renania', 'saar', 'austria', 'sudeti', 'boemia'];
+const VEST = ['olanda', 'belgia', 'luxemburg', 'danemarca', 'norvegia'];
+const BALT = ['estonia', 'letonia', 'lituania'];
+const set = (c, ids, k) => ids.forEach(i => c[i] = k);
+const ANI = ['1 septembrie 1939', 'septembrie 1939', 'aprilie–iunie 1940', 'vara 1940: România pierde', '22 iunie 1941', '1942–1943', '1944', 'mai 1945'];
+function culori(k) {
+  const c = { 'marea-britanie': 'al' };
+  set(c, DE, 'de'); set(c, ['italia', 'albania'], 'it'); c.urss = 'urss';
+  set(c, ['ungaria', 'slovacia-sud', 'rutenia', 'slovacia'], k >= 4 ? 'axa' : 'neu');
+  set(c, ['romania', 'ro-urss', 'ro-ungaria', 'ro-bulgaria'], 'ro');
+  if (k === 0) { set(c, ['polonia-v', 'polonia-e', 'danzig'], 'atac'); c.franta = 'al'; }
+  if (k >= 1) { set(c, ['polonia-v', 'danzig'], 'oc'); c['polonia-e'] = 'urss'; }
+  if (k >= 1 && k < 2) c.franta = 'al';
+  if (k >= 2) { set(c, VEST, 'oc'); c.franta = 'ocp'; }
+  if (k >= 3) { set(c, BALT, 'urss'); c['ro-urss'] = 'urss'; c['ro-ungaria'] = 'hu'; c['ro-bulgaria'] = 'bg'; c.ungaria = 'hu'; c.bulgaria = 'bg'; }
+  if (k >= 4) { set(c, ['ungaria', 'ro-ungaria', 'bulgaria', 'ro-bulgaria', 'romania', 'ro-urss', 'finlanda'], 'axa'); set(c, ['iugoslavia', 'grecia'], 'oc'); set(c, BALT, 'oc'); c['polonia-e'] = 'oc'; }
+  if (k >= 6) { set(c, ['romania', 'ro-urss'], 'al'); c['ro-ungaria'] = 'axa'; c.franta = 'al'; c.italia = 'ocp'; }
+  if (k >= 7) { set(c, VEST.concat(['franta', 'polonia-v', 'polonia-e', 'danzig', 'romania', 'ro-ungaria', 'ro-urss', 'bulgaria', 'ro-bulgaria', 'iugoslavia', 'grecia', 'albania', 'italia', 'finlanda', 'ungaria', 'slovacia', 'slovacia-sud', 'rutenia']), 'al'); set(c, BALT, 'urss'); c['ro-urss'] = 'urss'; c['polonia-e'] = 'urss'; c.boemia = 'ocp'; }
+  return c;
+}
+const TXT = [
+  '<b>1 septembrie 1939</b>: Germania atacă <b>Polonia</b> prin <b>războiul-fulger</b> (tancuri, avioane, camioane, legate prin radio). Pe 3 septembrie, Marea Britanie și Franța declară război Germaniei. Începe Al Doilea Război Mondial.',
+  '17 septembrie: armata sovietică intră în Polonia din est. Polonia e împărțită între Germania și URSS, după <b>protocolul secret</b>.',
+  'Germania ocupă <b>Danemarca</b> și <b>Norvegia</b> (aprilie), apoi <b>Olanda, Belgia, Luxemburg</b> și nordul <b>Franței</b> (mai–iunie). Sudul Franței rămâne sub regimul de la Vichy, care colaborează cu Germania. <b>Marea Britanie</b> rezistă (Bătălia Angliei).',
+  '<b>Iunie</b>: URSS ia <b>Basarabia, nordul Bucovinei și ținutul Herța</b> (ultimatumul sovietic). <b>30 august</b>: prin <b>Dictatul de la Viena</b>, Ungaria primește <b>nord-vestul Transilvaniei</b>. <b>Septembrie</b>: Bulgaria primește <b>Cadrilaterul</b>. România pierde o treime din teritoriu. Tot în 1940, URSS anexează țările baltice.',
+  '<b>Operațiunea Barbarossa</b>: Germania atacă URSS. <b>România</b> (Ion Antonescu) intră în război alături de Germania, ca să elibereze Basarabia și nordul Bucovinei. În aprilie, Germania și aliații ei ocupaseră Iugoslavia și Grecia.',
+  'Armata germană e oprită lângă <b>Moscova</b> (decembrie 1941). În 1942 pornește spre petrolul din <b>Caucaz</b>, dar e încercuită la <b>Stalingrad</b> și capitulează la începutul lui 1943: <b>cotitura războiului</b>. Iulie 1943: victoria sovietică de la Kursk; Aliații debarcă în Sicilia.',
+  '<b>6 iunie 1944</b>: Aliații debarcă în <b>Normandia</b> (Operațiunea Overlord); Parisul e eliberat în august. Din est înaintează Armata Roșie. <b>23 august 1944</b>: România trece de partea <b>Națiunilor Unite</b>.',
+  'Armatele americane și sovietice se întâlnesc pe <b>Elba</b> (aprilie). Armata Roșie cucerește <b>Berlinul</b>. <b>7–8 mai 1945</b>: Germania semnează <b>capitularea necondiționată</b>. Războiul din Europa s-a încheiat.',
+];
+const S = {
+  0: [[16.5, 54, 20.6, 52.3], [16.5, 51, 20.2, 51.9], [19.5, 49.2, 21.5, 50.6]],
+  1: [[29.5, 53, 25.3, 52.6], [29, 50.5, 25.5, 50.2]],
+  2: [[9.8, 54.4, 10.4, 59.3], [7.5, 51, 4.3, 50.8], [6.5, 49.7, 2.5, 48.9]],
+  4: [[21.5, 54.6, 29.8, 59.4], [23.5, 52.2, 36.8, 55.5], [24, 50.5, 30.2, 50.4], [27.2, 47.3, 30.5, 46.6]],
+  5: [[33, 49.5, 43.8, 48.7], [37.5, 47.5, 43.5, 44.4]],
+  6: [[-1.2, 50.7, -0.6, 49.3, '#1d4f91'], [30, 50, 23.5, 51.5, '#7a1f2b'], [29, 47.5, 26.3, 44.6, '#7a1f2b']],
+  7: [[6.5, 51.2, 12.2, 51.6, '#1d4f91'], [20.5, 52.2, 13.8, 52.5, '#7a1f2b'], [16.4, 48.3, 14.5, 50.0, '#7a1f2b']],
+};
+const PCT = { 0: [[21.0, 52.23, 'Varșovia']], 2: [[2.35, 48.86, 'Paris'], [-0.13, 51.5, 'Londra']], 4: [[37.6, 55.75, 'Moscova'], [30.3, 59.94, 'Leningrad']],
+  5: [[44.5, 48.7, 'Stalingrad'], [37.6, 55.75, 'Moscova']], 6: [[-0.6, 49.3, 'Normandia'], [26.1, 44.43, 'București']], 7: [[13.4, 52.52, 'Berlin'], [13.0, 51.56, 'Elba']] };
+const ET = [[10.3, 51.6, 'Germania'], [12.6, 43.2, 'Italia'], [2.2, 46.6, 'Franța'], [33, 57.5, 'URSS'], [25, 45.9, 'România'], [-1.6, 52.6, 'M. Britanie'], [19.6, 47, 'Ungaria'], [19.8, 52.3, 'Polonia']];
+const NOU = { 3: ['ro-urss', 'ro-ungaria', 'ro-bulgaria'], 1: ['polonia-e'], 2: VEST.concat(['franta']), 4: ['ro-urss'], 6: ['romania'] };
+const INFO = {
+  'ro-urss': k => k < 3 ? '<b>Basarabia și Bucovina</b>, parte a României din 1918.' : k === 3 ? '<b>Basarabia, nordul Bucovinei și ținutul Herța</b>: ocupate de URSS în iunie 1940, după ultimatumul sovietic.' : k < 6 ? '<b>Basarabia și nordul Bucovinei</b>: eliberate de armata română în vara lui 1941.' : '<b>Basarabia și nordul Bucovinei</b>: reocupate de URSS în 1944.',
+  'ro-ungaria': k => k < 3 ? '<b>Transilvania</b>, parte a României din 1918.' : k < 7 ? '<b>Nord-vestul Transilvaniei</b>: dat Ungariei prin <b>Dictatul de la Viena</b> (30 august 1940), decis de Germania și Italia.' : '<b>Nord-vestul Transilvaniei</b>: eliberat de armatele română și sovietică (octombrie 1944), revine României.',
+  'ro-bulgaria': k => k < 3 ? '<b>Cadrilaterul</b> (sudul Dobrogei), parte a României din 1913.' : '<b>Cadrilaterul</b>: cedat Bulgariei în septembrie 1940 (Tratatul de la Craiova). A rămas al Bulgariei și după război.',
+  romania: k => k < 3 ? '<b>România Mare</b>: neutră la începutul războiului.' : k === 3 ? '<b>România</b>, după pierderile din 1940: o treime din teritoriu și din populație.' : k < 6 ? '<b>România</b>, condusă de Ion Antonescu, luptă alături de Germania (1941–1944).' : '<b>România</b> trece de partea Națiunilor Unite pe 23 august 1944 (regele Mihai I).',
+  franta: k => k < 2 ? '<b>Franța</b>, aliata Marii Britanii.' : k < 6 ? '<b>Franța</b>: nordul ocupat de Germania (iunie 1940); sudul, regimul de la Vichy (ocupat și el din noiembrie 1942). Generalul de Gaulle conduce „Franța Liberă” de la Londra.' : '<b>Franța</b>: eliberată după debarcarea din Normandia (Parisul, august 1944).',
+  urss: k => k < 4 ? '<b>URSS</b>: aliată cu Germania prin Pactul Ribbentrop-Molotov.' : '<b>URSS</b>: atacată de Germania pe 22 iunie 1941, trece de partea Aliaților.',
+  'marea-britanie': () => '<b>Marea Britanie</b> (Winston Churchill): nu a fost ocupată niciodată.',
+};
+harta(document.getElementById('lab-harta-razboi'), {
+  date: '../harti/europa-1939-1945.json',
+  culori: { de: ['#8e2c38', 'Germania'], it: ['#4e8a3e', 'Italia'], axa: ['#d39aa2', 'aliații Germaniei (Axa)'], oc: ['#b9a59e', 'ocupat de Germania'], ocp: ['#b9a59e', 'ocupat în parte de Germania', true],
+    atac: ['#e07a5f', 'atacat de Germania'], urss: ['#7b4f9e', 'URSS'], al: ['#2f6db5', 'Aliații (Națiunile Unite)'], ro: ['#e6c84f', 'România'], hu: ['#d9952b', 'Ungaria'], bg: ['#6aa57a', 'Bulgaria'], neu: ['#e9e4d8', 'neutru'] },
+  cadre: ANI.map((an, k) => ({ an, era: k === 0 ? '1939' : k < 3 ? '1939b' : k === 3 ? '1940' : '1941', c: culori(k), text: TXT[k], sageti: S[k] || [], puncte: PCT[k] || [], nou: NOU[k] || [], etichete: ET })),
+  info: (id, k, nm) => INFO[id] ? INFO[id](k) : null,
+  provocari: [
+    { cadru: 0, q: 'Atinge statul atacat de Germania pe 1 septembrie 1939.', ok: ['polonia-v', 'polonia-e'], e: 'Polonia.' },
+    { cadru: 3, q: 'Atinge teritoriul luat de URSS de la România în iunie 1940.', ok: ['ro-urss'], e: 'Basarabia, nordul Bucovinei și ținutul Herța.' },
+    { cadru: 3, q: 'Atinge teritoriul dat Ungariei prin Dictatul de la Viena.', ok: ['ro-ungaria'], e: 'Nord-vestul Transilvaniei, 30 august 1940.' },
+    { cadru: 3, q: 'Atinge Cadrilaterul, cedat Bulgariei.', ok: ['ro-bulgaria'], e: 'Sudul Dobrogei, septembrie 1940.' },
+    { cadru: 5, q: 'Atinge statul în care a avut loc bătălia de la Stalingrad.', ok: ['urss'], e: 'URSS: cotitura războiului (1942–1943).' },
+    { cadru: 6, q: 'Atinge țara în care au debarcat Aliații pe 6 iunie 1944.', ok: ['franta'], e: 'Franța: debarcarea din Normandia.' },
+  ],
+});
+</script>

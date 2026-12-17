@@ -1,0 +1,140 @@
+<style>
+#lab-enigma3d .tast{display:flex;flex-direction:column;gap:5px;align-items:center;margin:8px 0}
+#lab-enigma3d .tast div{display:flex;gap:4px}
+#lab-enigma3d .tast button{min-width:30px;padding:6px 0;font-family:ui-monospace,monospace;font-weight:700}
+#lab-enigma3d .lampi div{display:flex;gap:4px;justify-content:center}
+#lab-enigma3d .lampi{display:flex;flex-direction:column;gap:4px;margin:6px 0}
+#lab-enigma3d .lampi span{display:inline-flex;width:24px;height:24px;border-radius:50%;align-items:center;justify-content:center;font:700 13px ui-monospace,monospace;background:#3a3a3a;color:#bbb}
+#lab-enigma3d .lampi span.aprins{background:#ffd166;color:#222;box-shadow:0 0 10px #ffd166}
+#lab-enigma3d .banda{font:700 17px ui-monospace,monospace;letter-spacing:2px;word-break:break-all}
+#lab-enigma3d .scena3d>p{color:#cfd8e3}
+</style>
+<div class="lab" id="lab-enigma3d" style="clear:both">
+<h3>Laborator 3D: cum cripta mașina Enigma</h3>
+<p style="margin:0 0 6px"><b>Nu se cere la test.</b> E aici ca să înțelegi de ce codul Enigma era atât de greu de spart. Apasă litere pe tastatură: se aprinde litera criptată, iar rotorul din dreapta se rotește la fiecare apăsare.</p>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: decriptează</button></div>
+<div class="grid">
+<div class="scena3d" role="img" aria-label="Model 3D: cele trei rotoare ale mașinii Enigma, cu literele de la A la Z pe margine, și reflectorul" style="background:radial-gradient(circle at 50% 45%,#3b3226,#15110c 75%)"></div>
+<div>
+<div class="lampi" aria-hidden="true"></div>
+<div class="tast"></div>
+<p style="margin:6px 0">Rotoarele arată: <b data-poz style="font:700 18px ui-monospace,monospace"></b> <button data-reset>↺ Pune rotoarele pe AAA</button></p>
+<p style="margin:4px 0">Ai tastat: <span class="banda" data-in></span><br>A ieșit: <span class="banda" data-out style="color:var(--acc)"></span></p>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Trage cu degetul sau cu mouse-ul ca să rotești modelul. Simularea folosește cablajul real al rotoarelor I, II și III și al reflectorului B ale armatei germane (inelele pe A, fără panoul de conexiuni din față, care mai amesteca o dată literele). Sursa: <a href="https://en.wikipedia.org/wiki/Enigma_rotor_details">Enigma rotor details</a> (Wikipedia). Modelul 3D e simplificat.</p>
+</div>
+<script type="module">
+import { scena3d } from '../lab3d.js';
+const lab = document.getElementById('lab-enigma3d'), out = lab.querySelector('.out');
+const A = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+// rotorul I (stânga), II (mijloc), III (dreapta): [cablaj, litera la care îl împinge pe vecin]
+const R = [['EKMFLGDQVZNTOWYHXUSPAIBRCJ', 'Q'], ['AJDKSIRUXBLHWTMCQGZNPYFVOE', 'E'], ['BDFHJLCPRTXVZNYEIWGAKMUSQO', 'V']];
+const UKW = 'YRUHQSLDPXNGOKMIEBFZCWVJAT';
+let poz = [0, 0, 0], intrat = '', iesit = '', mode = 'ex', s = null, rot = [], tinta = [0, 0, 0];
+function cripteaza(ch) {
+  const crt = i => A[poz[i]] === R[i][1];
+  if (crt(1)) { poz[1] = (poz[1] + 1) % 26; poz[0] = (poz[0] + 1) % 26; }
+  else if (crt(2)) poz[1] = (poz[1] + 1) % 26;
+  poz[2] = (poz[2] + 1) % 26;
+  const inainte = (i, c) => (A.indexOf(R[i][0][(c + poz[i]) % 26]) - poz[i] + 26) % 26;
+  const inapoi = (i, c) => (R[i][0].indexOf(A[(c + poz[i]) % 26]) - poz[i] + 26) % 26;
+  let c = A.indexOf(ch);
+  c = inainte(2, c); c = inainte(1, c); c = inainte(0, c);
+  c = A.indexOf(UKW[c]);
+  c = inapoi(0, c); c = inapoi(1, c); c = inapoi(2, c);
+  return A[c];
+}
+// tastatura și becurile, în ordinea de pe mașina germană
+const RANDURI = ['QWERTZUIO', 'ASDFGHJK', 'PYXCVBNML'];
+lab.querySelector('.lampi').innerHTML = RANDURI.map(r => `<div>${[...r].map(c => `<span data-l="${c}">${c}</span>`).join('')}</div>`).join('');
+lab.querySelector('.tast').innerHTML = RANDURI.map(r => `<div>${[...r].map(c => `<button data-c="${c}" aria-label="tasta ${c}">${c}</button>`).join('')}</div>`).join('');
+const P = [
+  { q: 'Apasă tasta <b>A</b> de cinci ori la rând. Iese de fiecare dată aceeași literă?', ok: () => intrat.endsWith('AAAAA'), e: 'Nu: a ieșit BDZGO. Rotorul se mișcă după fiecare literă, deci aceeași literă e criptată de fiecare dată altfel. De aceea nu puteai ghici codul numărând literele cele mai dese.' },
+  { q: 'Un spion german trimite mesajul <b>LDEW</b>, cu rotoarele pornite de la AAA. Pune rotoarele pe AAA și tastează LDEW: ce scrie în clar?', ok: () => iesit.endsWith('PACE') && intrat.endsWith('LDEW'), e: 'PACE. Enigma era „simetrică”: cu aceeași poziție de start, mesajul criptat tastat din nou îți dă textul în clar. De aceea germanii schimbau setările în fiecare zi.' },
+  { q: 'Tastează orice litere vrei (măcar 15). Se întâmplă vreodată ca o literă să iasă tot ea însăși (A → A)?', ok: () => intrat.length >= 15, e: 'Niciodată! Din cauza reflectorului, o literă nu putea fi criptată în ea însăși. Asta a fost un punct slab pe care Turing și colegii lui de la Bletchley Park l-au folosit ca să spargă codul.' },
+];
+let pq = 0;
+function afis() {
+  lab.querySelector('[data-poz]').textContent = poz.map(p => A[p]).join(' ');
+  lab.querySelector('[data-in]').textContent = intrat.slice(-24) || '–';
+  lab.querySelector('[data-out]').textContent = iesit.slice(-24) || '–';
+  tinta = poz.slice();
+}
+function verifica() {
+  if (mode !== 'pr') return;
+  const q = P[pq]; if (!q) return;
+  if (q.ok()) {
+    out.innerHTML = `<span style="color:var(--good)">✔</span> ${q.e} ${pq < P.length - 1 ? '<button data-urm>Mai departe</button>' : '<b>Gata!</b>'}`;
+    const b = out.querySelector('[data-urm]'); if (b) b.addEventListener('click', () => { pq++; intreaba(); });
+  }
+}
+function intreaba() { out.innerHTML = `<b>${pq + 1} din ${P.length}:</b> ${P[pq].q}`; }
+let stinge = null;
+lab.querySelectorAll('[data-c]').forEach(b => b.addEventListener('click', () => {
+  const c = b.dataset.c, e = cripteaza(c);
+  intrat += c; iesit += e;
+  lab.querySelectorAll('.lampi span').forEach(x => x.classList.toggle('aprins', x.dataset.l === e));
+  clearTimeout(stinge); stinge = setTimeout(() => lab.querySelectorAll('.lampi span').forEach(x => x.classList.remove('aprins')), 1200);
+  if (mode === 'ex') out.innerHTML = `${c} → <b>${e}</b>. Rotoarele au ajuns la ${poz.map(p => A[p]).join('')}.`;
+  afis(); verifica();
+}));
+lab.querySelector('[data-reset]').addEventListener('click', () => { poz = [0, 0, 0]; intrat = ''; iesit = ''; afis(); if (mode === 'ex') out.innerHTML = 'Rotoarele sunt pe AAA.'; else intreaba(); });
+lab.querySelectorAll('.tabs button').forEach(b => b.addEventListener('click', () => {
+  mode = b.dataset.m;
+  lab.querySelectorAll('.tabs button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  poz = [0, 0, 0]; intrat = ''; iesit = ''; afis();
+  if (mode === 'pr') { pq = 0; intreaba(); } else out.innerHTML = 'Apasă o literă.';
+}));
+afis(); out.innerHTML = 'Apasă o literă.';
+
+// litere pe marginea unui rotor (textură pe cilindru)
+function textura(THREE) {
+  const c = document.createElement('canvas'); c.width = 2048; c.height = 128;
+  const x = c.getContext('2d');
+  x.fillStyle = '#e8dcc0'; x.fillRect(0, 0, c.width, c.height);
+  x.fillStyle = '#2a2117'; x.font = '700 70px ui-monospace, monospace'; x.textAlign = 'center'; x.textBaseline = 'middle';
+  for (let i = 0; i < 26; i++) {
+    const cx = (i + 0.5) * c.width / 26;
+    x.save(); x.translate(cx, c.height / 2); x.rotate(Math.PI / 2); x.fillText(A[i], 0, 4); x.restore();
+    x.fillRect(i * c.width / 26, 0, 2, c.height);
+  }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
+  return t;
+}
+const PAS = Math.PI * 2 / 26;
+s = await scena3d(lab.querySelector('.scena3d'), {
+  distanta: 9, autoRotire: 0,
+  setup({ THREE, root }) {
+    root.rotation.set(1.0, -0.35, 0);
+    const tex = textura(THREE);
+    const lemn = new THREE.MeshStandardMaterial({ color: 0x6b4a2b, roughness: 0.8 });
+    const metal = new THREE.MeshStandardMaterial({ color: 0x9aa0a6, metalness: 0.7, roughness: 0.35 });
+    const ax = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.08, 5.6, 16), metal); ax.rotation.z = Math.PI / 2; root.add(ax);
+    // reflectorul (stânga) și roata de intrare (dreapta)
+    const refl = new THREE.Mesh(new THREE.CylinderGeometry(1.15, 1.15, 0.35, 48), metal); refl.rotation.z = Math.PI / 2; refl.position.x = -2.35; root.add(refl);
+    const intr = new THREE.Mesh(new THREE.CylinderGeometry(1.0, 1.0, 0.3, 48), metal); intr.rotation.z = Math.PI / 2; intr.position.x = 2.3; root.add(intr);
+    [-1.25, 0, 1.25].forEach((x, i) => {
+      const g = new THREE.Group(); g.position.x = x;
+      const roata = new THREE.Mesh(new THREE.CylinderGeometry(1.2, 1.2, 0.7, 52, 1, true), new THREE.MeshStandardMaterial({ map: tex, roughness: 0.6 }));
+      roata.rotation.z = Math.PI / 2; g.add(roata);
+      [-0.36, 0.36].forEach(d => { const f = new THREE.Mesh(new THREE.CylinderGeometry(1.25, 1.25, 0.06, 52), lemn); f.rotation.z = Math.PI / 2; f.position.x = d; g.add(f); });
+      // dinții cu care rotorul e împins
+      for (let k = 0; k < 26; k++) { const d = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.12, 0.12), metal); const a = k * PAS; d.position.set(0.42, 1.18 * Math.sin(a), 1.18 * Math.cos(a)); g.add(d); }
+      root.add(g); rot.push(g);
+    });
+    // fereastra: rama galbenă prin care se vede litera de sus
+    const rama = new THREE.Mesh(new THREE.TorusGeometry(0.28, 0.035, 8, 4), new THREE.MeshBasicMaterial({ color: 0xffd166 }));
+    [-1.25, 0, 1.25].forEach(x => { const r = rama.clone(); r.position.set(x, 1.32, 0.02); r.rotation.set(Math.PI / 2, 0, Math.PI / 4); root.add(r); });
+  },
+  frame(sc, dt) {
+    // fiecare rotor se rotește lin până la poziția lui: litera curentă sus, în fereastră
+    rot.forEach((g, i) => {
+      const t = (tinta[i] + 0.5) * PAS - Math.PI / 2;
+      let d = t - g.rotation.x; d = Math.atan2(Math.sin(d), Math.cos(d));
+      g.rotation.x += d * Math.min(1, (sc.misca ? dt : 1) * 10 || 1);
+    });
+  },
+});
+</script>
