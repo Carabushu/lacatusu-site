@@ -1,0 +1,44 @@
+<div class="lab" id="lab-an-num">
+<h3>Laborator: numeralul, centru sau adjunct?</h3>
+<p style="margin:0 0 6px">Atinge un cuvânt încadrat: vezi de cine depinde numeralul (adjunct) sau ce cuvânt depinde de el (centru), apoi felul, valoarea și funcția lui.</p>
+</div>
+<script type="module">
+import { analiza } from '../analiza.js';
+analiza(document.getElementById('lab-an-num'), {
+  propozitii: [
+    { text: '„Sunt sufleor în teatrul ăsta de treizeci de ani.”', analize: [
+      { w: 'treizeci', cap: 'ani', q: 'câți ani?', fisa: [['Felul', 'numeral cardinal'], ['Valoarea', 'adjectivală (determină substantivul „ani”, prin „de”)'], ['Rolul', 'adjunct'], ['Funcția', 'atribut adjectival']] },
+    ] },
+    { text: 'Doi dintre actori au întârziat, dar al treilea a sosit la ora 14.', analize: [
+      { w: 'Doi', cap: 'au întârziat', tip: 'inter', q: 'cine?', fisa: [['Felul', 'numeral cardinal'], ['Valoarea', 'pronominală (ține locul substantivului)'], ['Rolul', 'centru: îl determină „dintre actori”'], ['Cazul', 'nominativ'], ['Funcția', 'subiect']] },
+      { w: 'dintre actori', cap: 'Doi', q: 'care doi?', fisa: [['Partea de vorbire', 'substantiv, cu prepoziția „dintre”'], ['Funcția', 'atribut substantival prepozițional']], nota: 'Numeralul <b>doi</b> e <b>centru</b>: el are un cuvânt care îl determină.' },
+      { w: 'al treilea', cap: 'a sosit', tip: 'inter', q: 'cine?', fisa: [['Felul', 'numeral ordinal'], ['Valoarea', 'pronominală'], ['Cazul', 'nominativ'], ['Funcția', 'subiect']] },
+      { w: '14', cap: 'ora', q: 'care oră?', fisa: [['Felul', 'numeral cardinal'], ['Valoarea', 'substantivală (denumește numeric ora)'], ['Funcția', 'atribut în nominativ']] },
+    ] },
+    { text: 'Am citit trei dintre poezii și m-|am adresat primului.', analize: [
+      { w: 'trei', cap: 'Am citit', q: 'ce?', fisa: [['Felul', 'numeral cardinal'], ['Valoarea', 'pronominală'], ['Rolul', 'adjunct al verbului și centru pentru „dintre poezii”'], ['Cazul', 'acuzativ'], ['Funcția', 'complement direct']] },
+      { w: 'primului', cap: 'am adresat', q: 'cui?', fisa: [['Felul', 'numeral ordinal'], ['Valoarea', 'pronominală'], ['Cazul', 'dativ'], ['Funcția', 'complement indirect']] },
+    ] },
+  ],
+  provocare: [
+    { text: 'Trei vor primi rolurile copiilor.', analize: [
+      { w: 'Trei', cap: 'vor primi', tip: 'inter', q: 'cine?', fisa: [['Felul', 'numeral cardinal'], ['Valoarea', 'pronominală'], ['Funcția', 'subiect']] },
+    ] },
+    { text: 'Radu este primul.', analize: [
+      { w: 'primul', cap: ['este', 'Radu'], tip: 'ternar', q: 'cine este Radu?', fisa: [['Felul', 'numeral ordinal'], ['Valoarea', 'pronominală'], ['Funcția', 'nume predicativ']] },
+    ] },
+    { text: 'Am jucat două scene în sala 2.', analize: [
+      { w: 'două', cap: 'scene', q: 'câte scene?', fisa: [['Felul', 'numeral cardinal'], ['Valoarea', 'adjectivală'], ['Funcția', 'atribut adjectival']] },
+      { w: '2', cap: 'sala', q: 'care sală?', fisa: [['Felul', 'numeral cardinal'], ['Valoarea', 'substantivală'], ['Funcția', 'atribut în nominativ']] },
+    ] },
+    { text: 'Numără până la zece.', analize: [
+      { w: 'până la zece', cap: 'Numără', q: 'până la ce?', fisa: [['Felul', 'numeral cardinal'], ['Valoarea', 'substantivală'], ['Funcția', 'complement prepozițional']] },
+    ] },
+    { text: 'Cartea primului e pe raft.', analize: [
+      { w: 'primului', cap: 'Cartea', q: 'a cui?', fisa: [['Felul', 'numeral ordinal'], ['Valoarea', 'pronominală'], ['Cazul', 'genitiv'], ['Funcția', 'atribut genitival']] },
+    ] },
+  ],
+  functii: ['subiect', 'nume predicativ', 'complement direct', 'complement indirect', 'complement prepozițional', 'atribut adjectival', 'atribut genitival', 'atribut în nominativ'],
+  nota: 'Săgeata pleacă de la centru spre adjunct. La test scrii felul, valoarea și funcția numeralului.',
+});
+</script>

@@ -1,0 +1,45 @@
+<div class="lab" id="lab-an-adv">
+<h3>Laborator: analiza adverbului, pas cu pas</h3>
+<p style="margin:0 0 6px">Atinge un adverb încadrat: vezi de ce cuvânt depinde (un verb sau un substantiv), ce întrebare pui și fișa lui. Semiadverbele nu primesc săgeată: nu au funcție sintactică.</p>
+</div>
+<script type="module">
+import { analiza } from '../analiza.js';
+analiza(document.getElementById('lab-an-adv'), {
+  propozitii: [
+    { text: 'Ieri, când am plecat de acasă, am uitat cheile.', analize: [
+      { w: 'Ieri', cap: 'am uitat', q: 'când?', fisa: [['Felul', 'adverb de timp'], ['Alcătuirea', 'simplu'], ['Gradul de comparație', 'nu are'], ['Funcția', 'circumstanțial de timp']] },
+      { w: 'acasă', cap: 'am plecat', q: 'de unde?', fisa: [['Felul', 'adverb de loc'], ['Alcătuirea', 'compus (a + casă)'], ['Gradul de comparație', 'nu are'], ['Funcția', 'circumstanțial de loc']] },
+    ] },
+    { text: 'Actorii au jucat bine, iar eu am învățat foarte ușor replicile.', analize: [
+      { w: 'bine', cap: 'au jucat', q: 'cum?', fisa: [['Felul', 'adverb de mod'], ['Gradul de comparație', 'pozitiv'], ['Funcția', 'circumstanțial de mod']] },
+      { w: 'foarte ușor', cap: 'am învățat', q: 'cum?', fisa: [['Felul', 'adverb de mod'], ['Gradul de comparație', 'superlativ absolut (foarte ușor)'], ['Funcția', 'circumstanțial de mod']] },
+    ] },
+    { text: 'Am retrăit emoțiile de atunci.', analize: [
+      { w: 'de atunci', cap: 'emoțiile', q: 'care emoții?', fisa: [['Felul', 'adverb de timp (cu prepoziția „de”)'], ['Funcția', 'atribut adverbial']], nota: 'Adverbul determină un <b>substantiv</b>, nu un verb: de aceea e atribut.' },
+    ] },
+    { text: 'Doar tu ai mai văzut spectacolul.', analize: [
+      { w: 'Doar', cap: null, vezi: 'tu', pas: '<b>Doar</b> doar scoate în evidență cuvântul <b>tu</b>; nu răspunde la nicio întrebare.', fisa: [['Felul', 'semiadverb (în enunț afirmativ)'], ['Funcția', 'fără funcție sintactică']] },
+      { w: 'mai', cap: null, vezi: ['ai', 'văzut'], pas: '<b>Mai</b> stă între auxiliarul <b>ai</b> și participiul <b>văzut</b>; nu răspunde la nicio întrebare.', fisa: [['Felul', 'semiadverb'], ['Funcția', 'fără funcție sintactică']] },
+    ] },
+  ],
+  provocare: [
+    { text: 'Selecția va avea loc mâine.', analize: [
+      { w: 'mâine', cap: 'va avea loc', q: 'când?', fisa: [['Felul', 'adverb de timp'], ['Funcția', 'circumstanțial de timp']] },
+    ] },
+    { text: 'Anunțul a fost afișat acolo.', analize: [
+      { w: 'acolo', cap: 'a fost afișat', q: 'unde?', fisa: [['Felul', 'adverb de loc'], ['Funcția', 'circumstanțial de loc']] },
+    ] },
+    { text: 'Hainele de acasă sunt comode.', analize: [
+      { w: 'de acasă', cap: 'Hainele', q: 'care haine?', fisa: [['Felul', 'adverb de loc'], ['Funcția', 'atribut adverbial']] },
+    ] },
+    { text: 'Ea cântă cel mai frumos.', analize: [
+      { w: 'cel mai frumos', cap: 'cântă', q: 'cum?', fisa: [['Felul', 'adverb de mod'], ['Gradul de comparație', 'superlativ relativ'], ['Funcția', 'circumstanțial de mod']] },
+    ] },
+    { text: 'Nu a participat decât el.', analize: [
+      { w: 'decât', cap: null, vezi: 'el', fisa: [['Felul', 'semiadverb (în enunț negativ)'], ['Funcția', 'fără funcție sintactică']] },
+    ] },
+  ],
+  functii: ['circumstanțial de timp', 'circumstanțial de loc', 'circumstanțial de mod', 'atribut adverbial', 'fără funcție sintactică'],
+  nota: 'Săgeata e doar un ajutor ca să vezi legătura. La test scrii felul, gradul de comparație (dacă are) și funcția.',
+});
+</script>

@@ -114,6 +114,106 @@ shuffle(); draw();
 }
 </script>
 
+<style>#lab-munte .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}#lab-munte svg text{font-family:system-ui,sans-serif}#lab-munte .pt{cursor:pointer}#lab-munte .pt.on .c{fill:#ffd166}#lab-munte .pt:focus{outline:none}#lab-munte .pt:focus-visible .c{stroke-width:6}</style>
+<div class="lab" id="lab-munte">
+<h3>Laborator: muntele acțiunii</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: unde e întâmplarea?</button></div>
+<svg viewBox="0 0 400 250" role="img" aria-label="Schemă: un munte cu cele cinci momente ale subiectului din Două loturi; Lefter urcă de la expozițiune la punctul culminant și coboară la deznodământ">
+<rect x="0" y="0" width="400" height="250" rx="10" fill="var(--bg)"/>
+<path d="M20 205L60 205L120 160L210 110L300 50L370 195L390 205" fill="color-mix(in srgb,var(--acc) 12%,transparent)" stroke="none"/>
+<path data-el="drum" d="M60 205L120 160L210 110L300 50L370 195" fill="none" stroke="var(--acc)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path data-el="inapoi" d="M118 150Q90 105 64 195" fill="none" stroke="#b3261e" stroke-width="3" stroke-dasharray="6 5" opacity="0" marker-end="url(#munte-v)"/>
+<defs><marker id="munte-v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker></defs>
+<text data-el="inapoit" x="6" y="112" font-size="12" fill="#b3261e" opacity="0">întoarcere în timp</text>
+<g class="pts"></g>
+<g data-el="lefter"><circle cx="0" cy="-26" r="7" fill="#e8c39e" stroke="#333"/><rect x="-6" y="-19" width="12" height="15" rx="4" fill="#333"/><path d="M-9 -33H9M-6 -33V-40H6V-33" stroke="#111" stroke-width="3" fill="#111"/></g>
+</svg>
+<div class="ctrl"><button data-ord="cron">▶ Ordinea cronologică</button><button data-ord="pov">▶ Ordinea povestirii</button></div>
+<div class="out" aria-live="polite"></div>
+<div class="ctrl ev"></div>
+<p class="src" style="margin-bottom:0">Forma de munte e doar o schemă: tensiunea crește până la punctul culminant, apoi totul se rezolvă repede. La test se cer <b>numele momentelor</b> și <b>întâmplările</b> potrivite fiecăruia.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-munte'), out = lab.querySelector('.out'), ev = lab.querySelector('.ev'), svg = lab.querySelector('svg');
+const E = n => lab.querySelector(`[data-el="${n}"]`), drum = E('drum'), lef = E('lefter');
+const P = [[60, 205, 'Expozițiunea'], [120, 160, 'Intriga'], [210, 110, 'Desfășurarea'], [300, 50, 'Punctul culminant'], [370, 195, 'Deznodământul']];
+const T = [
+  'Lefter, funcționar „fără noroc”, cumpără două bilete de loterie cu bani de la căpitanul Pandele.',
+  'Căpitanul anunță că biletele au câștigat, iar soții Popescu le caută cu disperare.',
+  'Căutarea: jacheta dată chivuței, farfuriile sparte, drumul la Țâca, secția, berăria, scrisoarea de la minister.',
+  'Lefter găsește biletele în sertar și, sigur de bogăție, își dă demisia.',
+  'La bancă află că numerele au câștigat „viceversa”; face scandal și e scos de poliție.',
+];
+// lungimea drumului până la fiecare punct
+const LUN = [0]; for (let i = 1; i < P.length; i++) LUN.push(LUN[i - 1] + Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1]));
+const pts = lab.querySelector('.pts');
+pts.innerHTML = P.map((p, i) => `<g class="pt" data-i="${i}" tabindex="0" role="button" aria-label="${p[2]}"><circle cx="${p[0]}" cy="${p[1]}" r="20" fill="transparent"/><circle class="c" cx="${p[0]}" cy="${p[1]}" r="9" fill="#fff" stroke="var(--acc)" stroke-width="3"/><text x="${i === 3 ? p[0] - 14 : Math.min(338, Math.max(52, p[0]))}" y="${i === 3 ? p[1] - 8 : p[1] + 26}" text-anchor="${i === 3 ? 'end' : 'middle'}" font-size="14" font-weight="700" fill="var(--ink)">${p[2]}</text></g>`).join('');
+const redus = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+let L = 0, anim = null, coada = [], mode = 'ex';
+const pune = l => { const q = drum.getPointAtLength(l); lef.setAttribute('transform', `translate(${q.x} ${q.y})`); L = l; };
+function mergi(spre, dur, gata) {
+  cancelAnimationFrame(anim);
+  if (redus()) { pune(spre); gata && gata(); return; }
+  const de = L, t0 = performance.now();
+  const f = t => { const u = Math.min(1, (t - t0) / dur), e = u < .5 ? 2 * u * u : 1 - (-2 * u + 2) ** 2 / 2; pune(de + (spre - de) * e); if (u < 1) anim = requestAnimationFrame(f); else gata && gata(); };
+  anim = requestAnimationFrame(f);
+}
+const marcheaza = i => pts.querySelectorAll('.pt').forEach(g => g.classList.toggle('on', +g.dataset.i === i));
+function arata(i, pre) { marcheaza(i); out.innerHTML = (pre || '') + `<b>${P[i][2]}</b>: ${T[i]}`; }
+let timer = [];
+const opreste = () => { timer.forEach(clearTimeout); timer = []; cancelAnimationFrame(anim); };
+const dupa = (ms, f) => timer.push(setTimeout(f, redus() ? 0 : ms));
+function inapoi(v) { E('inapoi').setAttribute('opacity', v); E('inapoit').setAttribute('opacity', v); }
+function cronologic() {
+  opreste(); inapoi(0); pune(0); arata(0, 'Ordinea <b>cronologică</b> (a faptelor). ');
+  [1, 2, 3, 4].forEach((i, n) => dupa(2600 * (n + 1), () => mergi(LUN[i], 1400, () => arata(i, 'Ordinea <b>cronologică</b>. '))));
+}
+function povestire() {
+  opreste(); inapoi(0); pune(LUN[1]);
+  arata(1, '<b>Textul începe aici</b>, cu intriga: căutarea biletelor. ');
+  dupa(3000, () => { inapoi(1); mergi(0, 900, () => arata(0, '<span style="color:#b3261e">Întoarcere în timp:</span> abia acum aflăm cum a cumpărat Lefter biletele. ')); });
+  dupa(6500, () => { mergi(LUN[1], 900, () => arata(1, 'Înapoi la căutare. De aici, faptele urmează <b>ordinea cronologică</b>. ')); });
+  [2, 3, 4].forEach((i, n) => dupa(9200 + 2600 * n, () => mergi(LUN[i], 1400, () => arata(i))));
+}
+lab.querySelector('[data-ord="cron"]').addEventListener('click', () => { if (mode === 'ex') cronologic(); });
+lab.querySelector('[data-ord="pov"]').addEventListener('click', () => { if (mode === 'ex') povestire(); });
+const START = 'Apasă un buton: Lefter urcă pe „muntele” acțiunii. <b>Ordinea povestirii</b> îți arată unde începe, de fapt, textul lui Caragiale. Poți atinge și un punct de pe munte.';
+// Provocare
+const Q = [
+  ['Lefter cumpără două bilete cu bani de la căpitanul Pandele.', 0],
+  ['Căpitanul îi spune că biletele au câștigat; Lefter și soția lui nu le mai găsesc.', 1],
+  ['Doamna Popescu dăduse jacheta lui Lefter unei chivuțe.', 2],
+  ['Lefter sparge zece farfurii.', 2],
+  ['Lefter merge la Țâca, la secția de poliție și la berărie.', 2],
+  ['Lefter găsește biletele în sertar și își dă demisia.', 3],
+  ['La bancă află că numerele au câștigat „viceversa” și e scos de poliție.', 4],
+];
+let qk = 0, scor = 0, miss = false, ord = [];
+function porneste() { opreste(); inapoi(0); pune(0); marcheaza(-1); ord = Q.map((q, i) => i).sort(() => Math.random() - .5); qk = 0; scor = 0; intreaba(); }
+function intreaba() {
+  if (qk >= ord.length) { out.innerHTML = `<b>Gata: ${scor} din ${Q.length} din prima încercare.</b>`; return; }
+  miss = false; out.innerHTML = `${qk + 1}/${Q.length}. <b>${Q[ord[qk]][0]}</b><br>Atinge pe munte momentul subiectului.`;
+}
+function atinge(i) {
+  if (mode === 'ex') { opreste(); inapoi(0); mergi(LUN[i], 700, () => arata(i)); arata(i); return; }
+  if (qk >= ord.length) return;
+  const q = Q[ord[qk]];
+  if (q[1] === i) { if (!miss) scor++; mergi(LUN[i], 700); marcheaza(i); qk++; const m = `<span style="color:var(--good)">✔ Corect:</span> ${P[i][2].toLowerCase()}.<br>`; intreaba(); out.innerHTML = m + out.innerHTML; }
+  else { miss = true; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> „${q[0]}” nu ține de <b>${P[i][2].toLowerCase()}</b>. Mai încearcă.`; }
+}
+pts.addEventListener('click', e => { const g = e.target.closest('.pt'); if (g) atinge(+g.dataset.i); });
+pts.addEventListener('keydown', e => { const g = e.target.closest('.pt'); if (g && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); atinge(+g.dataset.i); } });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  mode = b.dataset.m; lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  lab.querySelectorAll('[data-ord]').forEach(x => x.disabled = mode !== 'ex');
+  if (mode === 'joc') porneste(); else { opreste(); pune(0); marcheaza(-1); out.innerHTML = START; }
+}));
+pune(0); out.innerHTML = START;
+}
+</script>
+
+
 <div class="mini" data-at="momentele"></div>
 
 

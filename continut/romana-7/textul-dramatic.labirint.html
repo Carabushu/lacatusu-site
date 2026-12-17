@@ -1,0 +1,89 @@
+<style>#lab-labirint .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}#lab-labirint svg text{font-family:system-ui,sans-serif}#lab-labirint .an{transition:all .8s ease-in-out}#lab-labirint .qz button{display:block;width:100%;text-align:left;margin:6px 0}@media(prefers-reduced-motion:reduce){#lab-labirint .an{transition:none}}</style>
+<div class="lab" id="lab-labirint">
+<h3>Laborator: ieșirea din labirint</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: ce înseamnă?</button></div>
+<svg viewBox="0 0 400 310" role="img" aria-label="Planul imaginat al bibliotecii: cinci încăperi legate în cerc, fără ferestre; trei copii trec dintr-o încăpere în alta">
+<rect x="0" y="0" width="400" height="310" rx="10" fill="var(--bg)"/>
+<g class="hol" stroke="#8b5a2b" stroke-width="14" stroke-linecap="round" opacity=".35"></g>
+<g class="cam"></g>
+<g class="fer"></g>
+<g data-el="copii" class="an"><circle cx="-9" cy="0" r="7" fill="#e0a800" stroke="#333"/><circle cx="9" cy="0" r="7" fill="#2f7d6d" stroke="#333"/><circle cx="0" cy="-13" r="7" fill="#b3261e" stroke="#333"/></g>
+<text data-el="semnal" x="200" y="302" text-anchor="middle" font-size="12" fill="var(--mute)" opacity="0" class="an">📵 telefoanele: fără semnal</text>
+</svg>
+<div class="ctrl ex"></div>
+<div class="out" aria-live="polite"></div>
+<div class="qz"></div>
+<p class="src" style="margin-bottom:0">Planul bibliotecii e imaginat pentru acest laborator: în piesă nu e desenat. Ferestrele și ce văd copiii prin ele sunt cele din scena 4.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-labirint'), out = lab.querySelector('.out'), ex = lab.querySelector('.ex'), qz = lab.querySelector('.qz');
+const E = n => lab.querySelector(`[data-el="${n}"]`), NS = 'http://www.w3.org/2000/svg';
+const N = 5, R = 100, cx = 200, cy = 168;
+const C = [...Array(N)].map((_, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / N; return [cx + R * Math.cos(a), cy + R * Math.sin(a), a]; });
+const F = [['spre oraș', 'strada, piața, parcul, școala, casele lor'], ['spre lumea îndepărtată', 'munți, mări, nori'], ['spre trecut', 'citind, cunoști trecutul'], ['spre viitor', 'citind, îți imaginezi viitorul'], ['spre noi înșine', 'iubiri, întrebări și răspunsuri']];
+lab.querySelector('.hol').innerHTML = C.map((c, i) => { const d = C[(i + 1) % N]; return `<line x1="${c[0]}" y1="${c[1]}" x2="${d[0]}" y2="${d[1]}"/>`; }).join('');
+lab.querySelector('.cam').innerHTML = C.map((c, i) => `<g transform="translate(${c[0]} ${c[1]})"><rect data-cam="${i}" x="-44" y="-28" width="88" height="56" rx="8" fill="#f3e8d2" stroke="#8b5a2b" stroke-width="4" class="an"/>${[-28, -14, 0, 14].map((x, j) => `<rect x="${x}" y="-22" width="10" height="16" fill="${['#c1121f', '#0b4f8a', '#1e6b3a', '#e0a800'][(i + j) % 4]}" opacity=".7"/>`).join('')}${i === 0 ? '<text y="22" text-anchor="middle" font-size="10" fill="#6b4a2f">aici au intrat</text>' : ''}</g>`).join('');
+lab.querySelector('.fer').innerHTML = C.map((c, i) => `<g data-f="${i}" opacity="0" class="an"><rect x="${c[0] + 14}" y="${c[1] - 38}" width="26" height="18" fill="#9fd3f5" stroke="#fff" stroke-width="3"/><text x="${c[0]}" y="${c[1] - 40}" text-anchor="${i === 1 ? 'middle' : 'middle'}" font-size="13" font-weight="700" fill="var(--acc)" stroke="var(--bg)" stroke-width="3" paint-order="stroke">${F[i][0]}</text></g>`).join('');
+const copii = E('copii');
+let unde = 0, numarate = 1, deschise = 0, faza = 'rataciri', mode = 'ex';
+const muta = i => copii.setAttribute('transform', `translate(${C[i][0]} ${C[i][1] + 6})`);
+function butoane() {
+  if (faza === 'rataciri') ex.innerHTML = '<button data-a="next">Treci în încăperea următoare</button><button data-a="iesire">Caută o ușă spre afară</button>';
+  else if (faza === 'idee') ex.innerHTML = '<button data-a="idee">Doinița are o idee</button>';
+  else if (faza === 'carti') ex.innerHTML = `<button data-a="carte">Deschide o carte (${deschise}/${N})</button>`;
+  else ex.innerHTML = '<button data-a="reset">↻ Din nou</button>';
+}
+function reset() {
+  unde = 0; numarate = 1; deschise = 0; faza = 'rataciri'; muta(0); copii.style.opacity = 1;
+  lab.querySelectorAll('[data-f]').forEach(f => f.setAttribute('opacity', 0)); lab.querySelectorAll('[data-cam]').forEach(r => { r.setAttribute('stroke-dasharray', ''); r.setAttribute('fill', '#f3e8d2'); });
+  E('semnal').setAttribute('opacity', 0); butoane();
+  out.innerHTML = 'Afară plouă, iar Radu, Doinița și Eliza intră într-o bibliotecă nouă. Mută-i dintr-o încăpere în alta și numără încăperile, ca ei.';
+}
+ex.addEventListener('click', e => {
+  const a = (e.target.closest('[data-a]') || {}).dataset?.a; if (!a) return;
+  if (a === 'next') {
+    unde = (unde + 1) % N; numarate++; muta(unde);
+    if (unde === 0) { E('semnal').setAttribute('opacity', 1); faza = 'idee'; butoane();
+      out.innerHTML = `Au numărat <b>${numarate} încăperi</b>, dar sunt din nou acolo de unde au plecat: <b>se învârt în cerc</b>. Biblioteca e un <b>labirint</b>, iar telefoanele nu au semnal. Eliza: suntem pierduți!`; }
+    else out.innerHTML = `Încăperi numărate: <b>${numarate}</b>. Rafturi, cărți, nicio fereastră.`;
+  }
+  if (a === 'iesire') out.innerHTML = 'Nicio ușă spre afară, nicio fereastră: pereții sunt plini de rafturi. Alergând, nu găsești ieșirea.';
+  if (a === 'idee') { faza = 'carti'; butoane(); out.innerHTML = 'Doinița are o <b>revelație</b>: <i>nimeni nu se pierde într-o bibliotecă</i>. Propune ca fiecare să deschidă o carte.'; }
+  if (a === 'carte') {
+    lab.querySelector(`[data-f="${deschise}"]`).setAttribute('opacity', 1); muta(deschise);
+    lab.querySelector(`[data-cam="${deschise}"]`).setAttribute('fill', '#e3f3fc');
+    out.innerHTML = `O carte deschisă e o <b>fereastră ${F[deschise][0]}</b>: ${F[deschise][1]}.`;
+    deschise++;
+    if (deschise === N) { faza = 'gata'; butoane(); lab.querySelectorAll('[data-cam]').forEach(r => r.setAttribute('stroke-dasharray', '6 8')); E('semnal').setAttribute('opacity', 0);
+      setTimeout(() => { copii.setAttribute('transform', `translate(${cx} 300)`); }, 600);
+      out.innerHTML += '<br><b>Biblioteca nu s-a schimbat; copiii s-au schimbat.</b> Labirintul a devenit un spațiu al deschiderilor, iar ei ies <b>citind</b>.'; }
+    else butoane();
+  }
+  if (a === 'reset') reset();
+});
+const Q = [
+  ['Ce înseamnă labirintul din piesă?', ['sentimentul că ești pierdut și nu știi încotro', 'o bibliotecă foarte mare, nimic altceva', 'o capcană pusă de bibliotecar'], 0, 'Copiii se învârt în cerc: labirintul arată rătăcirea, nu doar o clădire.'],
+  ['Ce sunt „ferestrele” bibliotecii?', ['cărțile deschise, citite', 'ferestrele uitate de constructori', 'ecranele telefoanelor'], 0, 'Când citești, vezi lumi pe care nu le-ai văzut: cartea e o fereastră.'],
+  ['Cum ies copiii din labirint?', ['citind', 'găsind o ușă ascunsă', 'cu ajutorul spectatorilor'], 0, 'Soluția nu e o ușă, ci lectura: ies citind.'],
+  ['Ce înseamnă, la figurat, „nimeni nu se pierde într-o bibliotecă”?', ['cine citește își găsește drumul', 'bibliotecile au mereu hărți', 'bibliotecarii te găsesc mereu'], 0, 'La propriu, găsești ieșirea; la figurat, lectura te orientează.'],
+];
+let qi = 0, scor = 0, miss = false;
+function intreaba() {
+  if (qi >= Q.length) { qz.innerHTML = ''; out.innerHTML = `<b>Gata: ${scor} din ${Q.length} din prima încercare.</b>`; return; }
+  const q = Q[qi], ord = q[1].map((t, i) => i).sort(() => Math.random() - .5); miss = false;
+  out.innerHTML = `${qi + 1}/${Q.length}. <b>${q[0]}</b>`;
+  qz.innerHTML = ord.map(i => `<button data-o="${i}">${q[1][i]}</button>`).join('');
+}
+qz.addEventListener('click', e => {
+  const b = e.target.closest('[data-o]'); if (!b) return; const q = Q[qi];
+  if (+b.dataset.o === q[2]) { if (!miss) scor++; qi++; const m = `<span style="color:var(--good)">✔ Corect.</span> ${q[3]}<br>`; intreaba(); out.innerHTML = m + out.innerHTML; }
+  else { miss = true; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> ${q[0]}`; }
+});
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  mode = b.dataset.m; lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (mode === 'joc') { ex.innerHTML = ''; qi = 0; scor = 0; intreaba(); } else { qz.innerHTML = ''; reset(); }
+}));
+reset();
+}
+</script>
