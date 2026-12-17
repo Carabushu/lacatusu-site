@@ -1,0 +1,124 @@
+<div class="lab" id="lab-formule">
+<h3>Laborator: de unde vin formulele cercului</h3>
+<p class="src" style="margin:0 0 8px"><b>De unde vin formulele (nu se cere la test).</b> La test folosești doar formulele L = 2πR și A = πR²; aici vezi de ce sunt adevărate.</p>
+<div class="tabs mod"><button data-m="L" aria-pressed="true">Lungimea: desfășoară cercul</button><button data-m="A" aria-pressed="false">Aria: taie discul în felii</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 420 250" role="img" aria-label="Animație: un cerc care se rostogolește și se desfășoară pe o dreaptă, sau un disc tăiat în felii care se așază într-o figură aproape dreptunghiulară" style="max-width:600px;margin:0 auto;display:block"></svg>
+<div data-ctl>
+<div class="tabs" data-felii hidden><button data-n="8" aria-pressed="false">8 felii</button><button data-n="16" aria-pressed="true">16 felii</button><button data-n="32" aria-pressed="false">32 de felii</button></div>
+<label style="display:block;font-size:15px">Animația: <input type="range" min="0" max="100" value="0" data-t style="width:100%;accent-color:var(--acc)"></label>
+<p style="margin:6px 0"><button data-play>▶ Pornește</button> <button data-zero>↺ De la început</button></p>
+</div>
+<div class="out" aria-live="polite"></div>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-formule'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const sl = lab.querySelector('[data-t]'), bPlay = lab.querySelector('[data-play]');
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const redus = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+let mode = 'L', n = 16, anim = null;
+const t = () => +sl.value / 100;
+// --- Lungimea: cercul se rostogolește fără să alunece; partea atinsă de sol se „lipește” pe dreaptă ---
+function desenL(tt) {
+  const R = 36, X0 = 40, Y = 190, d = 2 * R, phi = tt * 2 * Math.PI, cx = X0 + R * phi, cy = Y - R;
+  let h = `<line x1="10" y1="${Y}" x2="410" y2="${Y}" stroke="currentColor" stroke-width="2" opacity=".5"/>`;
+  for (let k = 0; k <= 3; k++) {
+    const x = X0 + k * d;
+    h += `<line x1="${x}" y1="${Y + 4}" x2="${x}" y2="${Y + 16}" stroke="#0f6e78" stroke-width="2"/>`;
+    if (k) h += `<text x="${x - d / 2}" y="${Y + 30}" font-size="13" text-anchor="middle" fill="#0f6e78">d</text><path d="M${x - d + 3} ${Y + 12} H${x - 3}" stroke="#0f6e78" stroke-width="1.5"/>`;
+  }
+  // partea desfășurată (roșie) pe dreaptă
+  h += `<line x1="${X0}" y1="${Y}" x2="${cx}" y2="${Y}" stroke="#c1121f" stroke-width="5" stroke-linecap="round"/>`;
+  // cercul: partea încă neatinsă de sol e roșie, restul gri
+  h += `<circle cx="${cx}" cy="${cy}" r="${R}" fill="rgba(15,110,120,.08)" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 4" opacity=".6"/>`;
+  if (tt < 1) {
+    // punctul de contact e jos (unghi 90° în SVG); arcul rămas merge de la contact, în sens trigonometric pe ecran, încă (2π − φ)
+    const a0 = Math.PI / 2, a1 = a0 - (2 * Math.PI - phi) + 1e-4;
+    const p0 = [cx + R * Math.cos(a0), cy + R * Math.sin(a0)], p1 = [cx + R * Math.cos(a1), cy + R * Math.sin(a1)];
+    h += `<path d="M${p0[0]} ${p0[1]} A${R} ${R} 0 ${2 * Math.PI - phi > Math.PI ? 1 : 0} 0 ${p1[0]} ${p1[1]}" fill="none" stroke="#c1121f" stroke-width="5" stroke-linecap="round"/>`;
+  }
+  // diametrul, care se rotește odată cu roata
+  const ua = phi;
+  h += `<line x1="${cx - R * Math.cos(ua)}" y1="${cy - R * Math.sin(ua)}" x2="${cx + R * Math.cos(ua)}" y2="${cy + R * Math.sin(ua)}" stroke="#0f6e78" stroke-width="2"/><circle cx="${cx}" cy="${cy}" r="3" fill="#0f6e78"/>`;
+  const lung = phi * R / d;
+  h += `<text x="210" y="28" font-size="17" font-weight="700" text-anchor="middle" fill="currentColor">desfășurat: ${f2(lung)} · d</text>`;
+  if (tt >= 1) h += `<text x="${X0 + Math.PI * d}" y="${Y - 2 * R - 10}" font-size="14" font-weight="700" text-anchor="middle" fill="#c1121f">π · d</text>`;
+  svg.innerHTML = h;
+  out.innerHTML = tt < 1 ? 'Roata se rostogolește fără să alunece: fiecare bucată din cerc (roșu) se așază pe dreaptă. Diametrul d e marcat dedesubt.'
+    : 'O tură completă: cercul desfășurat are <b>puțin peste 3 diametre</b>, adică <b>π · d ≈ 3,14 · d</b>. Cum d = 2R, <b>L = π · d = 2πR</b>. Raportul L : d e același la orice cerc, mare sau mic: el este numărul π.';
+}
+// --- Aria: feliile se așază alternativ, cu vârful în jos și în sus ---
+function desenA(tt) {
+  const R = 58, C = [80, 125], w = 2 * Math.PI / n, b = Math.PI * R / (n / 2), X0 = 205 - b / 2, YS = 95;
+  const e = tt < 0.5 ? 2 * tt * tt : 1 - Math.pow(-2 * tt + 2, 2) / 2;
+  const fx = R * Math.cos(w / 2), fy = R * Math.sin(w / 2);
+  const felie = `M0 0 L${fx} ${-fy} A${R} ${R} 0 0 1 ${fx} ${fy} Z`;
+  let h = '';
+  for (let i = 0; i < n; i++) {
+    const th0 = (i + 0.5) * w * 180 / Math.PI;                          // bisectoarea în disc (grade, SVG)
+    const j = Math.floor(i / 2), sus = i % 2 === 0;
+    // felia „în sus”: vârful jos, arcul sus; felia „în jos”: vârful sus, arcul jos, între două felii „în sus”
+    const A = sus ? [X0 + j * b + b / 2, YS + R] : [X0 + j * b + b, YS];
+    const th1 = sus ? -90 : 90;
+    let d = ((th1 - th0) % 360 + 540) % 360 - 180;
+    const x = C[0] + (A[0] - C[0]) * e, y = C[1] + (A[1] - C[1]) * e, th = th0 + d * e;
+    h += `<path d="${felie}" transform="translate(${x} ${y}) rotate(${th})" fill="${sus ? 'rgba(15,110,120,.75)' : 'rgba(233,196,106,.9)'}" stroke="var(--bg)" stroke-width="1"/>`;
+  }
+  if (tt >= 1) {
+    const xa = X0 + b / 2, xb = X0 + b / 2 + Math.PI * R;
+    h += `<path d="M${xa} ${YS - 14} H${xb}" stroke="#c1121f" stroke-width="2"/><text x="${(xa + xb) / 2}" y="${YS - 20}" font-size="14" font-weight="700" text-anchor="middle" fill="#c1121f">πR (jumătate din cerc)</text>`;
+    h += `<path d="M${xb + 14} ${YS} V${YS + R}" stroke="#c1121f" stroke-width="2"/><text x="${xb + 20}" y="${YS + R / 2 + 5}" font-size="14" font-weight="700" fill="#c1121f">R</text>`;
+  } else h += `<text x="${C[0]}" y="${C[1] + R + 24}" font-size="14" text-anchor="middle" fill="currentColor">discul de rază R</text>`;
+  svg.innerHTML = h;
+  out.innerHTML = tt < 1 ? `Discul e tăiat în ${n} felii egale. Jumătate dintre ele (verzi) vin cu vârful în jos, cealaltă jumătate (galbene) cu vârful în sus.`
+    : `Feliile formează <b>aproape un dreptunghi</b>: lungimea lui e jumătate din lungimea cercului, <b>πR</b> (arcele verzi de sus fac o jumătate de cerc), iar lățimea e <b>R</b>. Deci <b>A = πR · R = πR²</b>. ` +
+      (n < 32 ? 'Alege mai multe felii: marginile se îndreaptă tot mai mult.' : 'Cu cât sunt mai multe felii, cu atât figura seamănă mai bine cu un dreptunghi.');
+}
+function deseneaza() { if (mode === 'L') desenL(t()); else if (mode === 'A') desenA(t()); }
+function opreste() { if (anim) cancelAnimationFrame(anim); anim = null; bPlay.textContent = '▶ Pornește'; }
+bPlay.addEventListener('click', () => {
+  if (anim) return opreste();
+  if (redus) { sl.value = 100; deseneaza(); return; }
+  if (+sl.value >= 100) sl.value = 0;
+  let ult = 0; bPlay.textContent = '⏸ Pauză';
+  const pas = ts => { const dt = ult ? (ts - ult) / 1000 : 0; ult = ts; sl.value = Math.min(100, +sl.value + dt * 25); deseneaza(); if (+sl.value < 100) anim = requestAnimationFrame(pas); else opreste(); };
+  anim = requestAnimationFrame(pas);
+});
+sl.addEventListener('input', () => { opreste(); deseneaza(); });
+lab.querySelector('[data-zero]').addEventListener('click', () => { opreste(); sl.value = 0; deseneaza(); });
+lab.querySelectorAll('[data-n]').forEach(b => b.addEventListener('click', () => { n = +b.dataset.n; lab.querySelectorAll('[data-n]').forEach(x => x.setAttribute('aria-pressed', x === b)); deseneaza(); }));
+// --- provocarea ---
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const R = k => Math.floor(Math.random() * k);
+function intrebare(i) {
+  const k = i % 4, r = 2 + R(8);
+  if (k === 0) return { q: `Un cerc cu diametrul de ${2 * r} cm se desfășoară pe o dreaptă. Ce lungime are segmentul obținut?`, a: `${2 * r}π cm`, w: [`${2 * r} cm`, `${r}π cm`, `${r * r}π cm`], e: `L = π · d = ${2 * r}π cm ≈ ${f2(2 * r * 3.14)} cm: puțin peste 3 diametre.` };
+  if (k === 1) return { q: `Discul cu raza de ${r} cm, tăiat în multe felii, se așază „aproape dreptunghi”. Ce dimensiuni are acest dreptunghi?`, a: `${r}π cm și ${r} cm`, w: [`${2 * r}π cm și ${r} cm`, `${r} cm și ${r} cm`, `${2 * r}π cm și ${2 * r} cm`], e: `Lungimea e jumătate din cerc, πR = ${r}π cm, iar lățimea e raza, ${r} cm. Aria: ${r}π · ${r} = ${r * r}π cm².` };
+  if (k === 2) return { q: 'O roată face o rotație completă fără să alunece. Cu cât înaintează?', a: 'cu lungimea cercului roții', w: ['cu diametrul roții', 'cu raza roții', 'cu aria roții'], e: 'La o rotație, tot cercul roții se „desfășoară” pe drum, deci roata înaintează cu L = π · d.' };
+  return { q: `Dublezi raza unui disc. Ce se întâmplă cu aria lui?`, a: 'devine de 4 ori mai mare', w: ['se dublează', 'devine de 3 ori mai mare', 'rămâne la fel'], e: 'Dreptunghiul din felii are ambele dimensiuni de 2 ori mai mari (πR și R), deci aria crește de 2 · 2 = 4 ori: π(2R)² = 4πR².' };
+}
+let qi = 0;
+function intreaba() {
+  const it = intrebare(qi), o = shuffle([it.a, ...it.w]);
+  svg.innerHTML = '';
+  out.innerHTML = `<b>Întrebarea ${qi + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${o.map((x, i) => `<button data-k="${i}">${x}</button>`).join('')}</div><div class="fb"></div>`;
+  out.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+    const fb = out.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+    const ok = o[+b.dataset.k] === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+    fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.a}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+    fb.querySelector('[data-nx]').onclick = () => { qi++; intreaba(); };
+  });
+}
+lab.querySelector('.tabs.mod').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  opreste(); mode = b.dataset.m;
+  b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  lab.querySelector('[data-ctl]').hidden = mode === 'pr';
+  svg.style.display = mode === 'pr' ? 'none' : 'block';
+  lab.querySelector('[data-felii]').hidden = mode !== 'A';
+  if (mode === 'pr') intreaba(); else { sl.value = 0; deseneaza(); }
+});
+deseneaza();
+}
+</script>
