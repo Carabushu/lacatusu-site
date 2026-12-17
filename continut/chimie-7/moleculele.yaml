@@ -87,6 +87,16 @@ sectiuni:
     **Modelul deschis** (bile și bețișoare) bilele sunt legate prin bețișoare: arată care atomi sunt legați între ei.
     :::
 
+    Pe hârtie scriem moleculele „pe plat”, de exemplu H–O–H. În realitate ele au formă în spațiu. Încearcă singur, cu trusa de modele de mai jos:
+
+    [[lab modele3d]]
+
+    :::test
+    La test scrii formula cu liniuțe, așa cum cere manualul: **H–O–H**, **H–Cl**, patru liniuțe C–H la metan.
+    ---
+    Molecula de apă e **îndoită** (unghi de circa 104,5°), amoniacul e o **piramidă**, iar metanul e un **tetraedru**, cu unghiuri de circa 109,5° între legături.
+    :::
+
     :::box Exemplu rezolvat: metanul
     **Problema:** Metanul (gazul de la aragaz) e format dintr-un atom de carbon și atomi de hidrogen. Câți atomi de hidrogen are molecula?
 
@@ -146,6 +156,8 @@ surse:
 - "[Hydrogen chloride](https://en.wikipedia.org/wiki/Hydrogen_chloride) (Wikipedia): gazul HCl se numește clorură de hidrogen; acidul clorhidric e soluția lui în apă."
 - "[Molecule](https://en.wikipedia.org/wiki/Molecule) (Wikipedia): proprietăți ale moleculelor și ale substanțelor."
 - "[OMV Petrom, Romgaz confirm production at Neptun Deep](https://www.romania-insider.com/omv-petrom-romgaz-confirm-production-neptun-deep-offshore) (Romania Insider): primul gaz în 2027, platou de 8 miliarde m³ pe an."
+- "[Molecular geometry](https://en.wikipedia.org/wiki/Molecular_geometry) (Wikipedia): forma apei (unghi de circa 104,5°), a amoniacului (piramidă, circa 107°) și a metanului (tetraedru, 109,5°)."
+- "[Van der Waals radius](https://en.wikipedia.org/wiki/Van_der_Waals_radius) și [Bond length](https://en.wikipedia.org/wiki/Bond_length) (Wikipedia): mărimea atomilor și distanțele dintre ei, folosite în modelele 3D."
 - "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
 linkuri_subsol:
 - [compusii-ionici.html, "Lecția anterioară: Formarea compușilor ionici"]

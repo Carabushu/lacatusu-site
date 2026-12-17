@@ -189,6 +189,184 @@ show();
 <h2 id="modele">Modele de molecule</h2>
 <p>Atomii și moleculele sunt prea mici ca să fie văzute cu ochiul liber, așa că chimiștii folosesc <strong>modele</strong>. Cu o <strong>trusă de modele</strong> reprezinți atomii prin bile colorate:</p>
 <div class="cards"><div><b>Modelul compact</b>bilele se ating, ca în desenul de sus: arată forma și cât loc ocupă molecula.</div><div><b>Modelul deschis</b>(bile și bețișoare) bilele sunt legate prin bețișoare: arată care atomi sunt legați între ei.</div></div>
+<p>Pe hârtie scriem moleculele „pe plat”, de exemplu H–O–H. În realitate ele au formă în spațiu. Încearcă singur, cu trusa de modele de mai jos:</p>
+<div class="lab" id="lab-modele3d">
+<h3>Laborator 3D: trusa de modele</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="prov" aria-pressed="false">Provocare: ce moleculă e?</button></div>
+<div class="grid">
+<div>
+<div class="scena3d" role="img" aria-label="Model 3D al moleculei alese, din bile colorate: fiecare bilă e un atom"></div>
+<p class="leg" style="margin:8px 0 0;font-size:14px;display:flex;flex-wrap:wrap;gap:4px 12px"></p>
+</div>
+<div>
+<div class="tabs" data-k="model"><button data-v="deschis" aria-pressed="true">Bile și bețișoare</button><button data-v="compact" aria-pressed="false">Compact</button></div>
+<div class="alege alege-ex"></div>
+<div class="alege alege-prov" hidden></div>
+<div class="out" aria-live="polite"></div>
+<p style="margin:10px 0 0"><button data-pauza aria-pressed="false">Oprește mișcarea</button></p>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Trage cu degetul sau cu mouse-ul peste moleculă ca să o rotești. Culorile sunt cele folosite de obicei în trusele de modele: alb = hidrogen, negru = carbon, albastru = azot, roșu = oxigen, verde = clor. Distanțele dintre atomi și unghiurile sunt cele măsurate de chimiști, iar mărimea bilelor din modelul compact e mărimea reală a atomilor, la aceeași scară. Bețișoarele arată perechile de electroni puse în comun: unul pentru o pereche, două pentru două perechi, trei pentru trei.</p>
+</div>
+<script type="module">
+import { scena3d } from '../lab3d.js';
+const lab = document.getElementById('lab-modele3d'), out = lab.querySelector('.out');
+const alegeEx = lab.querySelector('.alege-ex'), alegeProv = lab.querySelector('.alege-prov');
+// elemente: nume, culoare, raza atomului (pm, raza van der Waals)
+const EL = {
+  H: ['hidrogen', 0xf4f4f4, 120], C: ['carbon', 0x333333, 170], N: ['azot', 0x3050f8, 155],
+  O: ['oxigen', 0xe63946, 152], Cl: ['clor', 0x2fbf4a, 175],
+};
+const rad = g => g * Math.PI / 180;
+// direcții pentru moleculele cu un atom central (unghiurile reale)
+const apa = rad(104.5 / 2);
+const tAm = Math.acos(Math.sqrt((1 + 2 * Math.cos(rad(107))) / 3)); // unghiul N–H față de axă, pt. H–N–H = 107°
+const t3 = 1 / Math.sqrt(3);
+// fiecare moleculă: atomi [element, x, y, z] în picometri; legături [i, j, câte perechi]
+const M = {
+  H2: { f: 'H₂', nume: 'hidrogen', lin: 'H–H', at: [['H', -37, 0, 0], ['H', 37, 0, 0]], leg: [[0, 1, 1]],
+    forma: 'Doi atomi, deci molecula e o „ganteră”: <b>liniară</b>. Este cea mai mică moleculă.' },
+  Cl2: { f: 'Cl₂', nume: 'clor', lin: 'Cl–Cl', at: [['Cl', -99.5, 0, 0], ['Cl', 99.5, 0, 0]], leg: [[0, 1, 1]],
+    forma: 'Doi atomi, deci <b>liniară</b>. Atomii de clor sunt mult mai mari decât cei de hidrogen: compară cu H₂.' },
+  HCl: { f: 'HCl', nume: 'acid clorhidric (clorură de hidrogen)', lin: 'H–Cl', at: [['H', -64, 0, 0], ['Cl', 64, 0, 0]], leg: [[0, 1, 1]],
+    forma: 'Doi atomi diferiți, deci <b>liniară</b>, cu un capăt mic (H) și unul mare (Cl).' },
+  O2: { f: 'O₂', nume: 'oxigen', lin: 'O=O', at: [['O', -60.5, 0, 0], ['O', 60.5, 0, 0]], leg: [[0, 1, 2]],
+    forma: 'Doi atomi, deci <b>liniară</b>. Cei doi atomi de oxigen pun în comun <b>două perechi</b> de electroni: două bețișoare.' },
+  N2: { f: 'N₂', nume: 'azot', lin: 'N≡N', at: [['N', -55, 0, 0], ['N', 55, 0, 0]], leg: [[0, 1, 3]],
+    forma: 'Doi atomi, deci <b>liniară</b>. Atomii de azot pun în comun <b>trei perechi</b> de electroni: trei bețișoare, o legătură foarte puternică.' },
+  H2O: { f: 'H₂O', nume: 'apă', lin: 'H–O–H', at: [['O', 0, 0, 0], ['H', -96 * Math.sin(apa), -96 * Math.cos(apa), 0], ['H', 96 * Math.sin(apa), -96 * Math.cos(apa), 0]], leg: [[0, 1, 1], [0, 2, 1]],
+    forma: 'Molecula de apă e <b>îndoită</b>, ca un V: unghiul dintre cele două legături O–H e de circa <b>104,5°</b>.' },
+  NH3: { f: 'NH₃', nume: 'amoniac', lin: 'trei liniuțe N–H', at: [['N', 0, 0, 0], ...[0, 120, 240].map(a => ['H', 101 * Math.sin(tAm) * Math.cos(rad(a)), -101 * Math.cos(tAm), 101 * Math.sin(tAm) * Math.sin(rad(a))])], leg: [[0, 1, 1], [0, 2, 1], [0, 3, 1]],
+    forma: 'Molecula de amoniac e o <b>piramidă</b>: azotul în vârf, cei trei atomi de hidrogen la bază (unghiul H–N–H e de circa <b>107°</b>).' },
+  CH4: { f: 'CH₄', nume: 'metan', lin: 'patru liniuțe C–H', at: [['C', 0, 0, 0], ...[[1, 1, 1], [1, -1, -1], [-1, 1, -1], [-1, -1, 1]].map(v => ['H', 109 * t3 * v[0], 109 * t3 * v[1], 109 * t3 * v[2]])], leg: [[0, 1, 1], [0, 2, 1], [0, 3, 1], [0, 4, 1]],
+    forma: 'Molecula de metan e un <b>tetraedru</b> (o piramidă cu toate fețele triunghiuri): carbonul în mijloc, hidrogenii în cele 4 vârfuri, toți la unghiuri egale de circa <b>109,5°</b>. Nu e o cruce plată, cum pare pe hârtie.' },
+};
+const LISTA = Object.keys(M);
+const SC = 0.02; // 1 pm = 0.02 unități (100 pm = 2)
+
+let mol = 'H2O', model = 'deschis', mode = 'ex', goal = null, round = 0, gresit = 0;
+let s = null, grup = null;
+const pz = lab.querySelector('[data-pauza]');
+
+function curata(o) { o.traverse(x => { if (x.geometry) x.geometry.dispose(); if (x.material) x.material.dispose(); }); }
+
+function construieste(sc) {
+  const { THREE, root } = sc;
+  if (grup) { root.remove(grup); curata(grup); }
+  grup = new THREE.Group();
+  const m = M[mol];
+  const cx = m.at.reduce((a, x) => a + x[1], 0) / m.at.length, cy = m.at.reduce((a, x) => a + x[2], 0) / m.at.length, cz = m.at.reduce((a, x) => a + x[3], 0) / m.at.length;
+  const P = m.at.map(a => new THREE.Vector3((a[1] - cx) * SC, (a[2] - cy) * SC, (a[3] - cz) * SC));
+  const k = model === 'compact' ? 1 : 0.22;
+  let R = 0;
+  m.at.forEach((a, i) => {
+    const r = EL[a[0]][2] * SC * k;
+    const b = new THREE.Mesh(new THREE.SphereGeometry(r, 40, 28), new THREE.MeshStandardMaterial({ color: EL[a[0]][1], roughness: 0.35, metalness: 0.05 }));
+    b.position.copy(P[i]); grup.add(b);
+    R = Math.max(R, P[i].length() + r);
+  });
+  if (model === 'deschis') {
+    const mat = new THREE.MeshStandardMaterial({ color: 0xb8bec6, roughness: 0.5 });
+    m.leg.forEach(([i, j, n]) => {
+      const a = P[i], b = P[j], d = b.clone().sub(a), L = d.length();
+      // direcție perpendiculară pe legătură, pentru legăturile duble și triple
+      const perp = new THREE.Vector3(0, 1, 0).cross(d).lengthSq() > 1e-6 ? new THREE.Vector3(0, 0, 1).cross(d).normalize() : new THREE.Vector3(1, 0, 0);
+      const pas = n === 1 ? 0 : 0.2, raza = n === 1 ? 0.09 : 0.065;
+      for (let q = 0; q < n; q++) {
+        const off = perp.clone().multiplyScalar((q - (n - 1) / 2) * pas);
+        const c = new THREE.Mesh(new THREE.CylinderGeometry(raza, raza, L, 16), mat);
+        c.position.copy(a).add(b).multiplyScalar(0.5).add(off);
+        c.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.clone().normalize());
+        grup.add(c);
+      }
+    });
+  }
+  sc.root.add(grup);
+  sc.distanta = Math.max(4.5, (R + 0.6) / Math.sin(sc.camera.fov * Math.PI / 360));
+}
+
+function legenda() {
+  const els = [...new Set(M[mol].at.map(a => a[0]))];
+  lab.querySelector('.leg').innerHTML = els.map(e => `<span><span style="display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:-2px;border:1px solid #888;background:#${EL[e][1].toString(16).padStart(6, '0')}"></span> ${EL[e][0]}</span>`).join('');
+}
+
+function numara(m) {
+  const c = {}; m.at.forEach(a => c[a[0]] = (c[a[0]] || 0) + 1);
+  return Object.entries(c).map(([e, n]) => `${n} ${n === 1 ? 'atom' : 'atomi'} de ${EL[e][0]}`).join(' și ');
+}
+
+function arata() {
+  if (s) construieste(s);
+  legenda();
+  alegeEx.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.mol === mol));
+  const m = M[mol], n = m.at.length;
+  out.innerHTML = `<div class="big">${m.f}</div><b>${m.nume}</b>: ${numara(m)}, deci <b>${n} atomi</b>, moleculă <b>${n === 2 ? 'diatomică' : 'poliatomică'}</b>.<br>` +
+    `Formula scrisă cu liniuțe (cum o scrii la test): <b>${m.lin}</b><br>` +
+    `<span style="color:var(--mute)">Forma reală:</span> ${m.forma}` +
+    (model === 'compact' ? '<br><span style="color:var(--mute)">Modelul compact: bilele se ating și arată cât loc ocupă molecula.</span>' : '<br><span style="color:var(--mute)">Bile și bețișoare: vezi care atomi sunt legați între ei.</span>');
+}
+
+function provocare() {
+  let g; do { g = LISTA[Math.floor(Math.random() * LISTA.length)]; } while (g === goal);
+  goal = g; mol = g; round++; gresit = 0;
+  if (s) construieste(s);
+  legenda();
+  const opt = new Set([goal]);
+  while (opt.size < 4) opt.add(LISTA[Math.floor(Math.random() * LISTA.length)]);
+  alegeProv.innerHTML = [...opt].sort(() => Math.random() - 0.5).map(x => `<button data-mol="${x}">${M[x].f}</button>`).join('');
+  out.innerHTML = `<b>Runda ${round}.</b> Rotește molecula, uită-te la culori (legenda de sub model) și numără bilele. Ce moleculă e?`;
+}
+
+alegeEx.innerHTML = LISTA.map(x => `<button data-mol="${x}" aria-pressed="false">${M[x].f}</button>`).join('');
+alegeEx.addEventListener('click', e => {
+  const b = e.target.closest('button[data-mol]'); if (!b) return;
+  mol = b.dataset.mol; arata();
+});
+alegeProv.addEventListener('click', e => {
+  const b = e.target.closest('button[data-mol]'); if (!b || b.disabled) return;
+  const x = b.dataset.mol, m = M[goal];
+  if (x === goal) {
+    alegeProv.querySelectorAll('button').forEach(y => y.disabled = true);
+    out.innerHTML = `<b style="color:var(--good)">Corect${gresit ? '' : ' din prima'}!</b> Este <b>${m.f}</b>, ${m.nume}: ${numara(m)}. ${m.forma}<br><button data-next style="margin-top:8px">Următoarea moleculă</button>`;
+    out.querySelector('[data-next]').onclick = provocare;
+  } else {
+    gresit++; b.disabled = true;
+    out.innerHTML = `<b style="color:var(--bad)">Nu e ${M[x].f}:</b> ${M[x].f} are ${numara(M[x])}. Numără din nou bilele de fiecare culoare.`;
+  }
+});
+lab.querySelector('[data-k="model"]').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  model = b.dataset.v;
+  b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (mode === 'ex') arata(); else if (s) construieste(s);
+});
+lab.querySelector('.tabs.mod').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  mode = b.dataset.m;
+  b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  alegeEx.hidden = mode !== 'ex'; alegeProv.hidden = mode !== 'prov';
+  if (mode === 'prov') provocare(); else { mol = 'H2O'; arata(); }
+});
+pz.addEventListener('click', () => {
+  if (!s) return;
+  s.misca = !s.misca;
+  pz.textContent = s.misca ? 'Oprește mișcarea' : 'Pornește mișcarea';
+  pz.setAttribute('aria-pressed', String(!s.misca));
+});
+arata();
+scena3d(lab.querySelector('.scena3d'), {
+  distanta: 6,
+  autoRotire: 0.35,
+  setup(sc) { construieste(sc); },
+}).then(x => {
+  s = x;
+  if (!s) { pz.hidden = true; return; }
+  if (!s.misca) { pz.textContent = 'Pornește mișcarea'; pz.setAttribute('aria-pressed', 'true'); }
+});
+</script>
+
+
+<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>La test scrii formula cu liniuțe, așa cum cere manualul: <strong>H–O–H</strong>, <strong>H–Cl</strong>, patru liniuțe C–H la metan.</p></div><div><h3>Ce știe știința azi</h3><p>Molecula de apă e <strong>îndoită</strong> (unghi de circa 104,5°), amoniacul e o <strong>piramidă</strong>, iar metanul e un <strong>tetraedru</strong>, cu unghiuri de circa 109,5° între legături.</p></div></div>
 
 <div class="box"><h3>Exemplu rezolvat: metanul</h3><p><strong>Problema:</strong> Metanul (gazul de la aragaz) e format dintr-un atom de carbon și atomi de hidrogen. Câți atomi de hidrogen are molecula?</p>
 <p>Carbonul (Z = 6): K 2, L 4 → <strong>4 electroni de valență</strong>, îi lipsesc 4 până la octet. Fiecare atom de H pune în comun 1 electron. Deci trebuie <strong>4 atomi de H</strong>: molecula <strong>CH₄</strong>, cu 4 perechi puse în comun. Carbonul are octet, fiecare H are dublet.</p></div>
@@ -266,6 +444,8 @@ show();
 <li><a href="https://en.wikipedia.org/wiki/Hydrogen_chloride">Hydrogen chloride</a> (Wikipedia): gazul HCl se numește clorură de hidrogen; acidul clorhidric e soluția lui în apă.</li>
 <li><a href="https://en.wikipedia.org/wiki/Molecule">Molecule</a> (Wikipedia): proprietăți ale moleculelor și ale substanțelor.</li>
 <li><a href="https://www.romania-insider.com/omv-petrom-romgaz-confirm-production-neptun-deep-offshore">OMV Petrom, Romgaz confirm production at Neptun Deep</a> (Romania Insider): primul gaz în 2027, platou de 8 miliarde m³ pe an.</li>
+<li><a href="https://en.wikipedia.org/wiki/Molecular_geometry">Molecular geometry</a> (Wikipedia): forma apei (unghi de circa 104,5°), a amoniacului (piramidă, circa 107°) și a metanului (tetraedru, 109,5°).</li>
+<li><a href="https://en.wikipedia.org/wiki/Van_der_Waals_radius">Van der Waals radius</a> și <a href="https://en.wikipedia.org/wiki/Bond_length">Bond length</a> (Wikipedia): mărimea atomilor și distanțele dintre ei, folosite în modelele 3D.</li>
 <li>Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice.</li>
 </ul>
 </article>

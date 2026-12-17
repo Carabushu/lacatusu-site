@@ -76,7 +76,9 @@ sectiuni:
 
     Clorura de sodiu este un compus ionic **solid, cristalin**. În cristal, ionii Na⁺ și Cl⁻ sunt așezați **ordonat**: fiecare ion pozitiv e înconjurat de ioni negativi și invers.
 
-    [[fig nacl-retea.webp | Model 3D al rețelei de clorură de sodiu: bile verzi mari și bile mov mici, alternând într-un cub | Modelul cristalului de NaCl: verde = ioni Cl⁻, mov = ioni Na⁺ (mai mici). Desen Benjah-bmm27, domeniu public, prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sodium-chloride-3D-ionic.png).]]
+    Rotește singur cristalul și vezi cine pe cine atinge:
+
+    [[lab retea3d]]
 
     Cristalul este **neutru din punct de vedere electric**: numărul sarcinilor pozitive este egal cu numărul sarcinilor negative. În NaCl, raportul ionilor este **Na⁺ : Cl⁻ = 1 : 1**.
 
@@ -120,6 +122,7 @@ glosar:
 surse:
 - "Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Formarea compușilor ionici” (experimentul cu saramura, cristalul de NaCl, exercițiile)."
 - "[Ion](https://en.wikipedia.org/wiki/Ion) (Wikipedia): Faraday a introdus termenul în 1834, la sugestia lui William Whewell, care a propus și anod, catod, anion, cation."
+- "[Ionic radius](https://en.wikipedia.org/wiki/Ionic_radius) (Wikipedia): razele ionilor Na⁺ (circa 102 pm) și Cl⁻ (circa 181 pm), folosite în modelul 3D; distanța Na⁺–Cl⁻ în cristal e de circa 282 pm."
 - "[Lattice energy](https://en.wikipedia.org/wiki/Lattice_energy) (Wikipedia): energia eliberată la formarea cristalului ionic."
 - "[Sodium chloride](https://en.wikipedia.org/wiki/Sodium_chloride) (Wikipedia): se topește la circa 801 °C; cristal cubic."
 - "[Slănic mine](https://en.wikipedia.org/wiki/Sl%C4%83nic_mine) (Wikipedia): salina Unirea, exploatată 1943–1970, 208 m, 12 °C."

@@ -1,0 +1,189 @@
+<div class="lab" id="lab-retea3d">
+<h3>Laborator 3D: cristalul de sare</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="prov" aria-pressed="false">Provocare: găsește vecinii</button></div>
+<div class="grid">
+<div>
+<div class="scena3d" role="img" aria-label="Model 3D al cristalului de clorură de sodiu: bile verzi mari (ioni de clor) și bile mov mici (ioni de sodiu), alternând într-un cub"></div>
+<p style="margin:8px 0 0;font-size:14px"><span style="display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:-2px;background:#2fbf4a"></span> Cl⁻ &nbsp; <span style="display:inline-block;width:11px;height:11px;border-radius:50%;vertical-align:-1px;background:#8e5bd6"></span> Na⁺ &nbsp; <span style="display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:-2px;background:#ffb703"></span> ionul ales</p>
+</div>
+<div>
+<div class="ctl ctl-ex"><span>Ioni pe muchie</span><button data-d="-1" aria-label="cristal mai mic">−</button><b data-v="n">3</b><button data-d="1" aria-label="cristal mai mare">+</button></div>
+<div class="tabs" data-k="model"><button data-v="deschis" aria-pressed="true">Deschis</button><button data-v="compact" aria-pressed="false">Compact</button></div>
+<div class="alege" hidden></div>
+<div class="out" aria-live="polite"></div>
+<p style="margin:10px 0 0"><button data-pauza aria-pressed="false">Oprește mișcarea</button></p>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Trage peste cristal ca să-l rotești; atinge (sau dă clic pe) o bilă ca să vezi ce ioni o ating. Modelul compact arată ionii la mărimea lor reală, la aceeași scară: ionul Cl⁻ e cam de 1,8 ori mai mare decât Na⁺, iar ionii vecini se ating. Modelul deschis îi micșorează ca să se vadă și ionii din interior. Un cristal adevărat de sare, cât un bob, are pe fiecare muchie câteva milioane de ioni.</p>
+</div>
+<script type="module">
+import { scena3d } from '../lab3d.js';
+const lab = document.getElementById('lab-retea3d'), out = lab.querySelector('.out'), alege = lab.querySelector('.alege');
+const D = 1.0;                       // distanța Na⁺–Cl⁻ (282 pm în realitate)
+const R_NA = 102 / 282, R_CL = 181 / 282; // razele ionilor, la aceeași scară
+const ION = { na: ['Na⁺', 'ion de sodiu', 0x8e5bd6, R_NA], cl: ['Cl⁻', 'ion de clor', 0x2fbf4a, R_CL] };
+let n = 3, model = 'deschis', mode = 'ex', ales = null;
+let s = null, cristal = null, bile = [], ionLista = [];
+let tinta = null, gasite = new Set(), runda = 0, gresit = 0, tipuri = [];
+const pz = lab.querySelector('[data-pauza]');
+
+// ionii cristalului n×n×n: tipul alternează (suma coordonatelor pară = Cl⁻)
+function ioni(n) {
+  const L = [];
+  for (let x = 0; x < n; x++) for (let y = 0; y < n; y++) for (let z = 0; z < n; z++)
+    L.push({ x, y, z, t: (x + y + z) % 2 ? 'na' : 'cl' });
+  return L;
+}
+const vecini = (L, a) => L.filter(b => Math.abs(a.x - b.x) + Math.abs(a.y - b.y) + Math.abs(a.z - b.z) === 1);
+const loc = a => { const e = [a.x, a.y, a.z].filter(v => v === 0 || v === n - 1).length; return ['în interiorul cristalului', 'pe o față a cubului', 'pe o muchie a cubului', 'într-un colț al cubului'][e]; };
+
+function curata(o) { o.traverse(x => { if (x.geometry) x.geometry.dispose(); if (x.material) x.material.dispose(); }); }
+
+function construieste(sc) {
+  const { THREE, root } = sc;
+  if (cristal) { root.remove(cristal); curata(cristal); }
+  cristal = new THREE.Group(); bile = [];
+  const k = model === 'compact' ? 1 : 0.42, h = (n - 1) / 2;
+  const geo = { na: new THREE.SphereGeometry(R_NA * k, 28, 18), cl: new THREE.SphereGeometry(R_CL * k, 28, 18) };
+  ionLista.forEach((a, i) => {
+    const m = new THREE.Mesh(geo[a.t], new THREE.MeshStandardMaterial({ color: ION[a.t][2], roughness: 0.4 }));
+    m.position.set((a.x - h) * D, (a.y - h) * D, (a.z - h) * D);
+    m.userData.i = i;
+    cristal.add(m); bile.push(m);
+  });
+  if (model === 'deschis') {
+    // liniile subțiri arată cine pe cine atinge
+    const pts = [];
+    ionLista.forEach(a => vecini(ionLista, a).forEach(b => { if (b.x + b.y + b.z > a.x + a.y + a.z) pts.push((a.x - h) * D, (a.y - h) * D, (a.z - h) * D, (b.x - h) * D, (b.y - h) * D, (b.z - h) * D); }));
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pts, 3));
+    cristal.add(new THREE.LineSegments(g, new THREE.LineBasicMaterial({ color: 0x8899aa, transparent: true, opacity: 0.5 })));
+  }
+  root.add(cristal);
+  sc.distanta = Math.max(5, ((n - 1) * D * 0.87 + 1) / Math.sin(sc.camera.fov * Math.PI / 360));
+  coloreaza();
+}
+
+function coloreaza() {
+  if (!s) return;
+  const pe = mode === 'ex' ? ales : tinta;
+  const vec = pe == null ? [] : vecini(ionLista, ionLista[pe]).map(b => ionLista.indexOf(b));
+  bile.forEach((m, i) => {
+    const a = ionLista[i];
+    let c = ION[a.t][2], o = 1;
+    if (pe != null) {
+      if (i === pe) c = 0xffb703;
+      else if (mode === 'ex' ? vec.includes(i) : gasite.has(i)) c = ION[a.t][2];
+      else o = model === 'compact' ? 0.25 : 0.18;
+    }
+    m.material.color.setHex(c);
+    m.material.transparent = o < 1; m.material.opacity = o; m.material.depthWrite = o === 1; m.material.needsUpdate = true;
+    m.scale.setScalar(i === pe ? 1.15 : 1);
+  });
+}
+
+function numarare() {
+  const na = ionLista.filter(a => a.t === 'na').length, cl = ionLista.length - na;
+  return `În acest cristal: <b>${cl}</b> ioni Cl⁻ și <b>${na}</b> ioni Na⁺ (${ionLista.length} în total).`;
+}
+
+function arata() {
+  lab.querySelector('[data-v="n"]').textContent = n;
+  ionLista = ioni(n); ales = null;
+  if (s) construieste(s);
+  out.innerHTML = `${numarare()}<br>${n % 2 ? 'Numerele diferă cu 1 doar pentru că bucata e mică. ' : ''}Într-un cristal adevărat sunt miliarde de miliarde de ioni, iar raportul e exact <b>Na⁺ : Cl⁻ = 1 : 1</b>, deci cristalul e neutru.<br><span style="color:var(--mute)">Atinge o bilă din model ca să vezi câți ioni de semn opus o ating.</span>`;
+}
+
+function alegeIon(i) {
+  ales = i; coloreaza();
+  const a = ionLista[i], v = vecini(ionLista, a), alt = a.t === 'na' ? 'cl' : 'na';
+  out.innerHTML = `Ai ales un <b>${ION[a.t][1]} (${ION[a.t][0]})</b>, ${loc(a)}. Îl ating <b>${v.length}</b> ioni, toți <b>${ION[alt][0]}</b>, de semn opus.<br>` +
+    (v.length === 6 ? 'Așa e în interiorul cristalului: <b>fiecare ion e înconjurat de 6 ioni de semn opus</b> (sus, jos, stânga, dreapta, față, spate). De aceea nu poți spune care Cl⁻ „aparține” unui Na⁺: <b>nu există molecule de NaCl</b>, doar ioni așezați ordonat.'
+      : `Are mai puțin de 6 vecini doar pentru că stă la margine. Mărește cristalul și alege un ion din mijloc: va avea 6.`);
+}
+
+// Provocarea: patru runde, de la colț spre interior
+function provocare() {
+  runda++; gresit = 0; gasite = new Set();
+  if (runda > 4) runda = 1;
+  n = 3; ionLista = ioni(3);
+  const tip = ['colț', 'muchie', 'față', 'interior'][runda - 1];
+  const cand = ionLista.map((a, i) => i).filter(i => loc(ionLista[i]).includes(tip));
+  tinta = cand[Math.floor(Math.random() * cand.length)];
+  if (s) construieste(s); else coloreaza();
+  const a = ionLista[tinta];
+  alege.hidden = true;
+  out.innerHTML = `<b>Runda ${runda} din 4.</b> Ionul galben e un ${ION[a.t][0]} ${loc(a)}. Rotește cristalul și <b>atinge toți ionii care îl ating</b> (vecinii lui).` +
+    (s ? '' : '<br>Fără modelul 3D nu poți juca, dar regula e: un ion din interior e atins de 6 ioni de semn opus.');
+}
+
+function incercare(i) {
+  if (tinta == null || i === tinta || gasite.has(i)) return;
+  const v = vecini(ionLista, ionLista[tinta]).map(b => ionLista.indexOf(b));
+  if (gasite.size === v.length) return;
+  if (v.includes(i)) {
+    gasite.add(i); coloreaza();
+    if (gasite.size === v.length) {
+      const fin = runda === 4;
+      out.innerHTML = `<b style="color:var(--good)">Gata${gresit ? '' : ', fără greșeli'}!</b> Ionul ${loc(ionLista[tinta])} are <b>${v.length}</b> vecini, toți de semn opus.` +
+        (fin ? '<br>Ai văzut: colț 3, muchie 4, față 5, interior <b>6</b>. Aproape toți ionii unui cristal adevărat sunt în interior, deci fiecare e înconjurat de 6 ioni de semn opus.' : '') +
+        `<br><button data-next style="margin-top:8px">${fin ? 'Ia-o de la capăt' : 'Runda următoare'}</button>`;
+      out.querySelector('[data-next]').onclick = provocare;
+    } else out.innerHTML = `<b style="color:var(--good)">Da!</b> Ai găsit ${gasite.size} vecini. Mai caută (rotește cristalul, unii se ascund în spate).`;
+  } else {
+    gresit++;
+    const b = ionLista[i], a = ionLista[tinta];
+    out.innerHTML = `<b style="color:var(--bad)">Nu:</b> ${b.t === a.t ? `acesta e tot un ${ION[a.t][0]}, de același semn; ionii de același semn se resping și nu stau lipiți.` : 'acesta e de semn opus, dar e mai departe, nu atinge ionul galben.'} Ai găsit ${gasite.size} vecini până acum.`;
+  }
+}
+
+// atingere fără tragere = alegere
+let start = null;
+function legaAtingere(sc) {
+  const cv = sc.renderer.domElement, ray = new sc.THREE.Raycaster(), p = new sc.THREE.Vector2();
+  cv.addEventListener('pointerdown', e => { start = [e.clientX, e.clientY]; });
+  cv.addEventListener('pointerup', e => {
+    if (!start || Math.hypot(e.clientX - start[0], e.clientY - start[1]) > 6) return;
+    const r = cv.getBoundingClientRect();
+    p.set((e.clientX - r.left) / r.width * 2 - 1, -(e.clientY - r.top) / r.height * 2 + 1);
+    ray.setFromCamera(p, sc.camera);
+    const hit = ray.intersectObjects(bile)[0];
+    if (!hit) return;
+    const i = hit.object.userData.i;
+    if (mode === 'ex') alegeIon(i); else incercare(i);
+  });
+}
+
+lab.querySelector('.ctl-ex').addEventListener('click', e => {
+  const b = e.target.closest('button[data-d]'); if (!b) return;
+  n = Math.max(2, Math.min(6, n + +b.dataset.d)); arata();
+});
+lab.querySelector('[data-k="model"]').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  model = b.dataset.v;
+  b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (s) construieste(s);
+});
+lab.querySelector('.tabs.mod').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  mode = b.dataset.m;
+  b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  lab.querySelector('.ctl-ex').hidden = mode !== 'ex';
+  if (mode === 'prov') { runda = 0; provocare(); } else { tinta = null; n = 3; arata(); }
+});
+pz.addEventListener('click', () => {
+  if (!s) return;
+  s.misca = !s.misca;
+  pz.textContent = s.misca ? 'Oprește mișcarea' : 'Pornește mișcarea';
+  pz.setAttribute('aria-pressed', String(!s.misca));
+});
+arata();
+scena3d(lab.querySelector('.scena3d'), {
+  distanta: 7,
+  autoRotire: 0.2,
+  setup(sc) { s = sc; construieste(sc); legaAtingere(sc); },
+}).then(x => {
+  s = x;
+  if (!s) { pz.hidden = true; out.insertAdjacentHTML('beforeend', '<br>Pe scurt: în cristalul de NaCl, fiecare ion e înconjurat de 6 ioni de semn opus, iar raportul Na⁺ : Cl⁻ este 1 : 1.'); return; }
+  if (!s.misca) { pz.textContent = 'Pornește mișcarea'; pz.setAttribute('aria-pressed', 'true'); }
+});
+</script>
