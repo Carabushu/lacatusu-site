@@ -1,0 +1,102 @@
+slug: lire-la-mode
+titlu: "Je lis et je comprends : la mode des ados"
+eticheta: "Limba franceză · Unitatea 4 · Lecția 9 din 12"
+intrebare: "Adevărat, fals sau… textul nu spune? Cum citești ca la test un text despre modă"
+intro: "Două texte scurte: o zi de cumpărături la Paris și părerile a doi adolescenți despre modă. Exersezi strategiile de citire cerute la test: **ce știi din text**, **ce e fals** și **ce nu se poate ști** (*on ne sait pas*)."
+durata: cam 25 de minute
+descriere: "Lectură și înțelegere în franceză pentru clasa a VII-a: texte despre modă, cumpărături și haine second-hand, exerciții vrai / faux / on ne sait pas, Qui…?, cuvinte noi cu traducere și audio."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desene: sac, tshirt, casquette, sandales"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><g transform="translate(30 30) scale(1.6)"><path d="M30 40q0-24 20-24t20 24" stroke="#6d2f1e" stroke-width="5" fill="none"/><path d="M16 40h68l-6 48H22z" fill="#a0522d"/><rect x="44" y="48" width="12" height="8" rx="2" fill="#c9a227"/></g><g transform="translate(210 30) scale(1.6)"><path d="M34 14l-22 12 8 16 10-5v50h40V37l10 5 8-16-22-12c-2 6-8 10-16 10s-14-4-16-10z" fill="#2fa36b"/></g><g transform="translate(30 210) scale(1.6)"><path d="M22 62q0-36 28-36t28 36z" fill="#d35400"/><path d="M68 60q24 0 28 8-14 4-30 2z" fill="#a04000"/><circle cx="50" cy="27" r="3" fill="#a04000"/></g><g transform="translate(210 210) scale(1.6)"><path d="M8 76q6-8 30-8h44q10 0 12 8z" fill="#c68642"/><rect x="8" y="76" width="86" height="7" rx="3" fill="#8d5a2b"/><path d="M40 68q8-24 22-24M58 68q-2-16 6-24M70 68q6-12 0-20" stroke="#8d5a2b" stroke-width="5" fill="none"/></g></svg>
+ghiceste:
+  intrebare: "Textul spune: „Mara achète une casquette blanche.” Afirmația: „Mara achète une casquette chère.” Ce răspunzi?"
+  variante: "a) Vrai · b) Faux · c) On ne sait pas"
+  raspuns: |
+    **c) On ne sait pas.** Textul spune culoarea șepcii, nu prețul ei. **Faux** alegi doar când textul spune **altceva**; când nu spune nimic despre lucrul respectiv, răspunsul e *on ne sait pas* (nu se știe).
+sectiuni:
+- id: strategie
+  titlu: "Avant de lire : la stratégie"
+  toc: Strategia
+  md: |
+    :::chain
+    - Citește **întrebările înainte** de text: știi ce cauți.
+    - Prima lectură: **ideea generală** (cine? unde? ce face?).
+    - A doua lectură: cauți **cuvintele-cheie** din întrebare (nume, cifre, culori).
+    - **Vrai** = textul spune la fel (poate cu alte cuvinte). **Faux** = textul spune altceva. **On ne sait pas** = textul nu spune nimic despre asta.
+    - Cuvintele noi: ghicește-le din **context** sau din **română** (*immense, magnifique, original*).
+    :::
+
+    [[mini]]
+- id: texte-a
+  titlu: "Texte A : Une journée aux Galeries Lafayette"
+  toc: Textul A
+  md: |
+    Textul e scris pentru această lecție. Atinge-l în laborator ca să-l auzi și să vezi traducerea cuvintelor noi.
+
+    > *Aujourd'hui, je suis à Paris avec mon père. Nous visitons les Galeries Lafayette, boulevard Haussmann. Le magasin est immense : il a sept étages et une coupole de verre magnifique. Avec mon argent de poche, cinquante euros, j'achète un T-shirt à rayures bleues et une casquette blanche. Mon père essaie trois vestes, mais il n'achète rien : il trouve que les prix sont trop élevés ! Moi, j'adore faire du shopping, mais je préfère les petites boutiques de seconde main : c'est moins cher et plus original.* (Mara, 13 ans)
+
+    [[lab lecture]]
+
+    [[mini]]
+- id: texte-b
+  titlu: "Texte B : La mode et vous ?"
+  toc: Textul B
+  md: |
+    O revistă pentru adolescenți întreabă: *Quels sont vos vêtements préférés ? Les marques, c'est important pour vous ?*
+
+    > **Inès, 14 ans** : *Je suis toujours à la mode. Mon vêtement préféré, c'est ma jupe plissée avec un pull court. Les marques sont importantes pour moi, parce que la qualité est souvent meilleure. Je n'aime pas les vêtements trop larges.*
+
+    > **Mathis, 13 ans** : *Moi, je préfère le confort : un sweat large et un jogging. La marque ? Ça m'est égal. J'achète souvent des vêtements d'occasion sur Internet et je porte aussi les pulls de mon grand frère. Comme Inès, j'aime les vêtements de bonne qualité.*
+
+    Cuvinte utile: *une marque* = o marcă (un brand); *d'occasion* / *de seconde main* = la mâna a doua; *une friperie* = un magazin de haine la mâna a doua; *Ça m'est égal* = Mi-e indiferent.
+
+    :::box Exemplu rezolvat: „Qui…?”
+    *Qui achète des vêtements d'occasion ?* → **Mathis** (*J'achète souvent des vêtements d'occasion*).
+
+    *Qui aime les vêtements de bonne qualité ?* → **Les deux**: Inès (*la qualité est souvent meilleure*) și Mathis (*Comme Inès, j'aime…*).
+
+    *Qui suit toujours la mode ?* → **Inès** (*Je suis toujours à la mode*).
+    :::
+
+    :::ro Diploma DELF, și în România
+    Evaluările din manual se numesc *Entraînement au DELF A2*. **DELF** este diploma oficială de limba franceză a Ministerului Educației din Franța; în România, sesiunile (inclusiv *DELF junior*, pentru elevi) sunt organizate de **Institutul Francez** (de exemplu la București, Cluj-Napoca și Timișoara).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Citește întrebările întâi, apoi textul de două ori."
+- "**Vrai**: textul spune la fel · **Faux**: textul spune altceva · **On ne sait pas**: textul nu spune."
+- "**une marque** = un brand · **d'occasion / de seconde main** = la mâna a doua · **une friperie** = magazin de haine second-hand."
+- "**Ça m'est égal** = mi-e indiferent · **trop élevé** = prea mare (prețul)."
+- "La „Qui…?”, verifică ambii vorbitori: răspunsul poate fi **les deux**."
+greseli:
+- ["Textul nu spune, deci e Faux.", "Când textul nu spune nimic: **On ne sait pas**."]
+- ["une marque = un semn", "Aici: o **marcă**, un brand"]
+- ["d'occasion = de ocazie (pentru petreceri)", "**la mâna a doua** (folosit)"]
+- ["Il n'achète rien = cumpără ceva", "**nu cumpără nimic** (ne … rien)"]
+glosar:
+- [l'argent de poche, "banii de buzunar"]
+- [un étage, "un etaj"]
+- [essayer, "a proba (o haină)"]
+- [d'occasion, "la mâna a doua, folosit"]
+- [une friperie, "magazin de haine second-hand"]
+- [Ça m'est égal, "Mi-e indiferent"]
+surse:
+- "Manualul de limba franceză pentru clasa a VII-a, Editura Booklet, Unitatea 4, „Je lis et je comprends”. Textele din lecție sunt scrise independent, nu copiate din manual; au aceeași temă și același tip de exerciții."
+- "[Institutul Francez din România – DELF/DALF](https://institutfrancais.ro/cluj-napoca/wp-content/uploads/sites/3/2023/01/Regulament-DELF-DALF-IFC.pdf) (regulamentul centrului de examen de la Cluj-Napoca) și [rezultatele DELF junior de la Timișoara](https://institutfrancais.ro/timisoara/wp-content/uploads/sites/5/2024/09/Liste-admis_DELF-J_mars_2026_Timisoara-2.pdf)."
+- "[The Tale of Galeries Lafayette](https://haussmann.galerieslafayette.com/en/culture-and-heritage/) (site-ul magazinului): cupola și clădirea de pe boulevard Haussmann."
+linkuri_subsol:
+- [degres-comparaison.html, "Lecția anterioară: Les degrés de comparaison"]
+- [grands-magasins.html, "Lecția următoare: Le chic à la française"]
+intrebari:
+- {id: "f4i-m1", at: strategie, sec: strategie, t: mcq, q: "Textul nu spune nimic despre un lucru. Răspunsul corect e:", o: ["Vrai", "Faux", "On ne sait pas"], a: 2, e: "On ne sait pas = nu se știe din text."}
+- {id: "f4i-m2", at: texte-a, sec: texte-a, t: tf, q: "Tatăl Marei cumpără trei sacouri.", a: false, e: "Le probează (essaie), dar nu cumpără nimic."}
+- {id: "f4i-m3", at: texte-a, sec: texte-a, t: mcq, q: "De ce preferă Mara magazinele second-hand?", o: ["Sunt mai aproape.", "Sunt mai ieftine și mai originale.", "Au haine noi.", "Sunt deschise duminica."], a: 1, e: "C'est moins cher et plus original."}
+- {id: "f4i-m4", at: texte-b, sec: texte-b, t: mcq, q: "„Ça m'est égal” înseamnă:", o: ["Sunt egal cu el.", "Mi-e indiferent.", "Îmi place la fel.", "E corect."], a: 1, e: "Expresie pentru indiferență."}
+- {id: "f4i-1", at: final, sec: texte-a, t: mcq, q: "Câte etaje are magazinul, după textul A?", o: ["trei", "cinci", "șapte", "zece"], a: 2, e: "Il a sept étages."}
+- {id: "f4i-2", at: final, sec: texte-a, t: mcq, q: "„Mara achète des sandales.”", o: ["Vrai", "Faux", "On ne sait pas"], a: 1, e: "Faux: cumpără un tricou și o șapcă; textul spune ce cumpără."}
+- {id: "f4i-3", at: final, sec: texte-a, t: mcq, q: "„Le père de Mara aime faire du shopping.”", o: ["Vrai", "Faux", "On ne sait pas"], a: 2, e: "Textul spune doar că găsește prețurile prea mari."}
+- {id: "f4i-4", at: final, sec: texte-b, t: match, q: "Qui…?", pairs: [["porte les pulls de son frère", "Mathis"], ["suit toujours la mode", "Inès"], ["aime la bonne qualité", "les deux"]], e: "Verifică ambii vorbitori."}
+- {id: "f4i-5", at: final, sec: texte-b, t: tf, q: "Inès adoră hainele foarte largi.", a: false, e: "Je n'aime pas les vêtements trop larges."}
+- {id: "f4i-6", at: final, sec: texte-b, t: mcq, q: "„Des vêtements d'occasion” sunt haine:", o: ["pentru ocazii speciale", "la mâna a doua", "de firmă", "foarte scumpe"], a: 1, e: "D'occasion = folosite, second-hand."}
+- {id: "f4i-7", at: final, sec: texte-a, t: mcq, q: "„Il n'achète rien” înseamnă:", o: ["Cumpără totul.", "Nu cumpără nimic.", "Cumpără puțin.", "Cumpără din nou."], a: 1, e: "Ne … rien = nimic."}
+- {id: "f4i-8", at: final, sec: strategie, t: tf, q: "La „Qui…?”, răspunsul poate fi „les deux”.", a: true, e: "Când ambii vorbitori spun același lucru."}

@@ -15,6 +15,9 @@ body.rom{--acc:#1e6b3a;--acc2:#7a4410}
 body.mate{--acc:#0f6e78;--acc2:#c1121f}
 @media (prefers-color-scheme:dark){body.mate{--acc:#5fd0d9}}
 :root[data-theme=dark] body.mate{--acc:#5fd0d9}
+body.fra{--acc:#8e1b5c;--acc2:#0b4f8a}
+@media (prefers-color-scheme:dark){body.fra{--acc:#f28dc5}}
+:root[data-theme=dark] body.fra{--acc:#f28dc5}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Literata,Georgia,serif;overflow-x:clip}

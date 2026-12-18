@@ -1,0 +1,105 @@
+slug: defile-de-mode
+titlu: "Projet de classe : le défilé de mode"
+eticheta: "Limba franceză · Unitatea 4 · Lecția 11 din 12"
+intrebare: "Urci pe podium și ai 30 de secunde: cum îți prezinți ținuta în franceză?"
+intro: "Proiectul unității: un **défilé de mode** în clasă. Înveți cum se construiește o prezentare a ținutei (stil, piese, culori, încălțăminte, accesorii, motiv), unde se pun **adjectivele** și cum le acorzi. În laborator îți compui ținuta și îți auzi prezentarea."
+durata: cam 30 de minute
+descriere: "Proiect de franceză pentru clasa a VII-a: organizarea unei parade de modă și prezentarea ținutei preferate (Ma tenue préférée), locul și acordul adjectivelor de culoare, conectori (comme chaussures, pour compléter mon look, parce que), cu generator audio."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desene: veste, chemise, jean, souliers"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><g transform="translate(30 30) scale(1.6)"><path d="M34 10L12 20 6 86h14l8-48v54h44V38l8 48h14l-6-66-22-10-16 40z" fill="#2c3e6b"/><path d="M34 10l16 40-10-8-12-24zM66 10L50 50l10-8 12-24z" fill="#3f5591"/><circle cx="50" cy="62" r="3" fill="#c9a227"/><circle cx="50" cy="76" r="3" fill="#c9a227"/></g><g transform="translate(210 30) scale(1.6)"><path d="M34 12L14 22 8 80h12l6-44v58h48V36l6 44h12l-6-58-20-10-16 10z" fill="#9cc7ee"/><path d="M34 12l16 12 16-12-4 14-12-4-12 4z" fill="#fff" stroke="#6a9cc8"/><g fill="#456"><circle cx="50" cy="38" r="2.5"/><circle cx="50" cy="52" r="2.5"/><circle cx="50" cy="66" r="2.5"/><circle cx="50" cy="80" r="2.5"/></g></g><g transform="translate(30 210) scale(1.6)"><path d="M28 8h44l6 86H56L50 36 44 94H22z" fill="#2f5fa7"/><rect x="28" y="8" width="44" height="7" fill="#1f467f"/><path d="M50 15v20M34 18q6 8 12 2M66 18q-6 8-12 2" stroke="#9cc3ff" stroke-width="2" fill="none"/></g><g transform="translate(210 210) scale(1.6)"><path d="M8 62q10-4 22-4l14-10q10 0 16 10l30 6q6 2 6 10v6H8z" fill="#3e2723"/><rect x="8" y="78" width="88" height="6" fill="#1b0f0b"/></g></svg>
+ghiceste:
+  intrebare: "Care e ordinea corectă?"
+  variante: "a) un bleu pull · b) un pull bleu · c) un pull bleue"
+  raspuns: |
+    **b)** Culorile stau **după** substantiv și se acordă cu el: *un pull bleu*, *une jupe bleue*, *des baskets bleues*.
+sectiuni:
+- id: projet
+  titlu: "Organiser le défilé"
+  toc: Proiectul
+  md: |
+    :::chain
+    - Fiecare alege o **ținută** care arată stilul preferat (haine + accesorii).
+    - Clasa amenajează un **podium** (*un podium*), un culoar liber între bănci.
+    - Alegeți împreună **muzica de fond** (*la musique de fond*).
+    - Fiecare **defilează** (*défiler*) și își prezintă stilul și ținuta.
+    - Faceți **fotografii** și le expuneți în clasă.
+    :::
+
+    Cuvinte de proiect: *un défilé de mode* (o paradă de modă), *un mannequin* (un model, chiar și pentru fete), *défiler* (a defila), *présenter sa tenue*.
+
+    [[mini]]
+- id: presenter
+  titlu: "Présenter sa tenue"
+  toc: Prezentarea
+  md: |
+    O prezentare bună are cinci părți, fiecare cu „formula” ei:
+
+    | Partea | Formula |
+    |---|---|
+    | stilul | *Je préfère le style décontracté, parfait pour aller au collège.* |
+    | hainele | *Je porte un pull bleu et un jean taille haute.* |
+    | încălțămintea | *Comme chaussures, j'adore les baskets blanches.* |
+    | motivul | *… parce qu'elles sont très confortables.* |
+    | accesoriile | *Pour compléter mon look, j'ai un gros sac à bandoulière et une montre.* |
+
+    **Locul adjectivului**: culorile și majoritatea adjectivelor stau **după** substantiv (*un pull bleu, une robe élégante*). Câteva adjective scurte și foarte folosite stau **înainte**: *petit, grand, joli, beau, gros, bon, nouveau*: *un petit sac, une jolie robe, un gros sac, une nouvelle veste*.
+
+    **Acordul**: adjectivul ia genul și numărul substantivului: *un sac noir → une veste noire → des souliers noirs → des bottes noires*. *Marron* și *orange* rămân la fel.
+
+    [[lab tenue]]
+
+    [[mini]]
+- id: portfolio
+  titlu: "Mon portfolio : ma tenue préférée"
+  toc: Portofoliul
+  md: |
+    Pentru portofoliu (*Ma tenue préférée*) și pentru mini-proiect (un colaj cu vedetele preferate), scrii 5–6 propoziții după aceeași schemă și adaugi **ocazia** (*pour aller à une fête, pour faire du sport, pour sortir en ville*).
+
+    :::box Exemplu rezolvat: prezentarea, pas cu pas
+    *Je préfère le style élégant, parfait pour aller à une fête. Je porte une robe longue et verte avec une petite veste noire. Comme chaussures, je mets des ballerines noires, parce qu'elles sont confortables et élégantes. Pour compléter mon look, j'ai un collier et un joli sac rouge.*
+
+    Verifică: *robe* (f) → *longue, verte*; *veste* (f) → *petite* (înainte), *noire* (după); *ballerines* (f, pl) → *noires*, *elles*; *sac* (m) → *joli* (înainte), *rouge* (la fel la ambele genuri).
+    :::
+
+    :::ro Ia românească, la Paris și la UNESCO
+    Pictorul francez **Henri Matisse** a pictat în **1940** tabloul ***La Blouse roumaine*** („Bluza românească”), azi la Muzeul Național de Artă Modernă (Centre Pompidou) din Paris. În **2022**, UNESCO a inclus **„Arta cămășii cu altiță”**, propusă de **România și Republica Moldova**, în Patrimoniul cultural imaterial al umanității. Dacă la manual te întreabă de creatori din țara ta, ia e un bun punct de plecare.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Défilé: ținută aleasă, podium, muzică, prezentare, fotografii."
+- "Schema: **Je préfère le style…** · **Je porte…** · **Comme chaussures…** · **parce que…** · **Pour compléter mon look…**"
+- "Culorile **după** substantiv și acordate: *une jupe bleue, des bottes noires*."
+- "**Înainte**: petit, grand, joli, beau, gros, bon, nouveau (*un petit sac, une jolie robe*)."
+- "*marron, orange* nu se schimbă."
+greseli:
+- ["un bleu pull", "*un pull bleu*"]
+- ["des bottes noirs", "*des bottes noires* (bottes = feminin)"]
+- ["un sac petit", "*un petit sac*"]
+- ["Comme chaussures, j'adore les baskets parce qu'ils sont confortables.", "*… parce qu'**elles** sont…* (les baskets = feminin)"]
+glosar:
+- [un défilé de mode, "paradă de modă"]
+- [un podium, "podium, scena paradei"]
+- [défiler, "a defila"]
+- [compléter mon look, "a-mi completa ținuta"]
+- [taille haute, "cu talie înaltă"]
+surse:
+- "Manualul de limba franceză pentru clasa a VII-a, Editura Booklet, Unitatea 4, „Projet de classe”, „Mini-projet” și „Mon portfolio du français”."
+- "[La Blouse roumaine](https://www.centrepompidou.fr/en/ressources/oeuvre/cLrja8b) (Centre Pompidou): tabloul lui Henri Matisse, 1940."
+- "[The art of the traditional blouse with embroidery on the shoulder (altiţa)](https://ich.unesco.org/en/RL/the-art-of-the-traditional-blouse-with-embroidery-on-the-shoulder-altita-an-element-of-cultural-identity-in-romania-and-the-republic-of-moldova-01861) (UNESCO): înscris în 2022, România și Republica Moldova."
+linkuri_subsol:
+- [grands-magasins.html, "Lecția anterioară: Le chic à la française"]
+- [a-chacun-son-style.html, "Lecția următoare: Recapitulare"]
+intrebari:
+- {id: "f4k-m1", at: projet, sec: projet, t: mcq, q: "„Un défilé de mode” este:", o: ["o paradă de modă", "un magazin de haine", "un model de rochie", "o revistă"], a: 0, e: "Défiler = a defila."}
+- {id: "f4k-m2", at: presenter, sec: presenter, t: mcq, q: "Care e corect?", o: ["une noire veste", "une veste noire", "une veste noir", "un veste noire"], a: 1, e: "Culoarea după substantiv, acordată."}
+- {id: "f4k-m3", at: presenter, sec: presenter, t: mcq, q: "Care adjectiv stă ÎNAINTEA substantivului?", o: ["bleu", "élégant", "petit", "confortable"], a: 2, e: "Un petit sac."}
+- {id: "f4k-m4", at: portfolio, sec: portfolio, t: mcq, q: "„Comme chaussures, je mets des ballerines, parce qu'___ sont confortables.”", o: ["ils", "elles", "il", "elle"], a: 1, e: "Les ballerines: feminin plural → elles."}
+- {id: "f4k-1", at: final, sec: presenter, t: mcq, q: "„Des bottes ___” (negre)", o: ["noir", "noirs", "noires", "noire"], a: 2, e: "Bottes: feminin plural."}
+- {id: "f4k-2", at: final, sec: presenter, t: mcq, q: "„Des sandales ___” (portocalii)", o: ["oranges", "orange", "orangées", "orangeuses"], a: 1, e: "Orange nu se schimbă."}
+- {id: "f4k-3", at: final, sec: presenter, t: mcq, q: "Cum continui: „Pour compléter mon look, …”", o: ["j'ai une montre et un bracelet.", "je préfère le style classique.", "je porte un jean.", "il fait froid."], a: 0, e: "Formula pentru accesorii."}
+- {id: "f4k-4", at: final, sec: presenter, t: tf, q: "„Une jolie robe” are adjectivul pus corect înainte.", a: true, e: "Joli stă înainte."}
+- {id: "f4k-5", at: final, sec: presenter, t: match, q: "Potrivește partea prezentării cu formula.", pairs: [["stilul", "Je préfère le style…"], ["încălțămintea", "Comme chaussures…"], ["accesoriile", "Pour compléter mon look…"]], e: "Schema prezentării."}
+- {id: "f4k-6", at: final, sec: portfolio, t: tf, q: "UNESCO a inclus arta cămășii cu altiță în patrimoniul imaterial în 2022.", a: true, e: "Propunere comună România – Republica Moldova."}
+- {id: "f4k-7", at: final, sec: presenter, t: mcq, q: "„Un ___ sac à bandoulière” (mare, gros)", o: ["gros", "grosse", "gras", "grand-gros"], a: 0, e: "Sac: masculin, gros înainte."}
+- {id: "f4k-8", at: final, sec: projet, t: mcq, q: "„La musique de fond” este:", o: ["muzica de fundal", "muzica tare", "fondul clasei", "un instrument"], a: 0, e: "Muzica ce se aude în timpul paradei."}

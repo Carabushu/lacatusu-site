@@ -1,0 +1,108 @@
+slug: les-accessoires
+titlu: "Les accessoires"
+eticheta: "Limba franceză · Unitatea 4 · Lecția 5 din 12"
+intrebare: "Pălărie, ceas, eșarfă, inel: unde le porți, în franceză?"
+intro: "Accesoriile completează o ținută: **coiffures** (ce porți pe cap), **chaussures** (încălțăminte), **bijoux** (bijuterii) și altele, de la ochelari la curea. Afli și **unde** le porți: *autour du cou*, *au poignet*, *sur la tête*."
+durata: cam 25 de minute
+descriere: "Les accessoires: accesoriile în franceză pentru clasa a VII-a (le chapeau, la casquette, les bottes, les baskets, la bague, le collier, l'écharpe, la ceinture, la montre…), grupate pe categorii, cu audio, laborator și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desene: chapeau, lunettes, montre, sac"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><g transform="translate(30 30) scale(1.6)"><ellipse cx="50" cy="66" rx="44" ry="12" fill="#7b5e3b"/><path d="M28 64V38q0-14 22-14t22 14v26z" fill="#8d6e48"/><rect x="28" y="52" width="44" height="7" fill="#c0392b"/></g><g transform="translate(210 30) scale(1.6)"><circle cx="30" cy="52" r="16" fill="#cfe8ff" stroke="#222" stroke-width="4"/><circle cx="70" cy="52" r="16" fill="#cfe8ff" stroke="#222" stroke-width="4"/><path d="M46 50q4-5 8 0M14 50L4 42M86 50l10-8" stroke="#222" stroke-width="4" fill="none"/></g><g transform="translate(30 210) scale(1.6)"><rect x="40" y="6" width="20" height="88" rx="5" fill="#34495e"/><circle cx="50" cy="50" r="20" fill="#ecf0f1" stroke="#7f8c8d" stroke-width="5"/><path d="M50 50V38M50 50l9 5" stroke="#222" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(210 210) scale(1.6)"><path d="M30 40q0-24 20-24t20 24" stroke="#6d2f1e" stroke-width="5" fill="none"/><path d="M16 40h68l-6 48H22z" fill="#a0522d"/><rect x="44" y="48" width="12" height="8" rx="2" fill="#c9a227"/></g></svg>
+ghiceste:
+  intrebare: "Ce pui *autour du cou* când e frig?"
+  variante: "a) des gants · b) une écharpe · c) une ceinture"
+  raspuns: |
+    **b)** *Une écharpe* (fular, eșarfă) se pune **în jurul gâtului** (*autour du cou*). Mănușile (*des gants*) se pun pe mâini, iar cureaua (*une ceinture*) în jurul taliei.
+sectiuni:
+- id: categories
+  titlu: "Coiffures, chaussures, bijoux"
+  toc: Categoriile
+  md: |
+    | Catégorie | Les mots |
+    |---|---|
+    | **les coiffures** (pe cap) | *le chapeau* (pălăria), *le bonnet* (căciula), *la casquette* (șapca), *le béret* (bereta) |
+    | **les chaussures** (încălțăminte) | *les souliers* (pantofii), *les bottes* (cizmele), *les baskets* (adidașii), *les sandales*, *les ballerines* (balerinii) |
+    | **les bijoux** (bijuterii) | *la bague* (inelul), *le bracelet* (brățara), *le collier* (colierul, lănțișorul), *les boucles d'oreilles* (cerceii), *la broche* (broșa) |
+    | **les autres accessoires** | *les lunettes* (ochelarii), *l'écharpe* (fularul), *le foulard* (eșarfa subțire), *le châle* (șalul), *les gants* (mănușile), *la ceinture* (cureaua), *le sac* (geanta), *le sac à dos* (rucsacul), *la montre* (ceasul de mână), *la cravate* |
+    | **sous les vêtements** (pe picioare) | *les chaussettes* (șosetele), *les collants* (ciorapii cu chilot), *les bas* (ciorapii lungi) |
+
+    Atenție: *les lunettes* și *les baskets* sunt la **plural**, ca în română (ochelarii, adidașii). *Un bijou → des bijoux* (plural cu **-x**).
+
+    [[lab accessoires]]
+
+    [[mini]]
+- id: ou
+  titlu: "Où on les porte ?"
+  toc: Unde
+  md: |
+    :::cards
+    **sur la tête** pe cap · *un chapeau, une casquette, un bonnet*
+    **autour du cou** în jurul gâtului · *une écharpe, un collier, un foulard*
+    **au poignet / au bras** la încheietură / pe braț · *une montre, un bracelet*
+    **au doigt** pe deget · *une bague*
+    **aux oreilles** la urechi · *des boucles d'oreilles*
+    **autour de la taille** în jurul taliei · *une ceinture*
+    **aux mains** pe mâini · *des gants*
+    **aux pieds** în picioare · *des bottes, des baskets, des chaussettes*
+    :::
+
+    Un truc de vocabular: *une montre* e ceasul **de mână**; ceasul de perete e *une horloge*. Ca să afli ora, *il regarde sa montre*.
+
+    [[mini]]
+- id: decrire
+  titlu: "Décrire une tenue avec ses accessoires"
+  toc: Descrie
+  md: |
+    Ca să descrii pe cineva (jocul „Ghicește cine e!”), spui ce **poartă** (*il / elle porte*) și ce **are** (*il / elle a*):
+
+    *Elle porte un jean bleu et un T-shirt vert à rayures blanches. Elle a une montre noire, un bracelet et des baskets grises.*
+
+    :::box Exemplu rezolvat: intrusul
+    *chapeau – bonnet – casquette – **ceinture***: primele trei se poartă pe cap, cureaua nu.
+
+    *bracelet – collier – boucles d'oreilles – **sac***: primele trei sunt bijuterii.
+
+    *baskets – **broche** – ballerines – sandales*: broșa e bijuterie, celelalte sunt încălțăminte.
+    :::
+
+    :::ro Accesorii cu nume franțuzești
+    După DEX, cuvintele românești **bijuterie** (din *bijouterie*), **fular** (din *foulard*) și **eșarfă** (din *écharpe*) vin din franceză. Atenție însă: *le foulard* francez e o eșarfă subțire, de mătase, iar *l'écharpe* e fularul gros, de iarnă.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Coiffures**: le chapeau, le bonnet, la casquette, le béret."
+- "**Chaussures**: les souliers, les bottes, les baskets, les sandales, les ballerines."
+- "**Bijoux**: la bague, le bracelet, le collier, les boucles d'oreilles, la broche (un bijou → des bijoux)."
+- "Altele: les lunettes, l'écharpe, le foulard, les gants, la ceinture, le sac, la montre, la cravate."
+- "Unde: **sur la tête, autour du cou, au poignet, au doigt, autour de la taille, aux pieds**."
+greseli:
+- ["une montre = un ceas de perete", "*une montre* = ceas de mână; ceasul de perete = *une horloge*"]
+- ["des bijous", "*des bijoux*"]
+- ["la lunette (ochelarii)", "*les lunettes* (plural)"]
+- ["Elle met sa ceinture autour du cou.", "*autour de la taille*; în jurul gâtului: *une écharpe, un collier*"]
+glosar:
+- [les bijoux, "bijuteriile"]
+- [une bague, "inel"]
+- [des boucles d'oreilles, "cercei"]
+- [une écharpe, "fular, eșarfă groasă"]
+- [autour du cou, "în jurul gâtului"]
+- [le poignet, "încheietura mâinii"]
+surse:
+- "Manualul de limba franceză pentru clasa a VII-a, Editura Booklet, Unitatea 4, „Je découvre les mots: les accessoires”."
+- "Etimologii din dexonline: [bijuterie](https://dexonline.ro/definitie/bijuterie), [fular](https://dexonline.ro/definitie/fular), [eșarfă](https://dexonline.ro/definitie/e%C8%99arf%C4%83)."
+linkuri_subsol:
+- [les-vetements.html, "Lecția anterioară: Les vêtements"]
+- [verbe-mettre.html, "Lecția următoare: Le verbe mettre"]
+intrebari:
+- {id: "f4e-m1", at: categories, sec: categories, t: match, q: "Potrivește cuvântul cu categoria.", pairs: [["la casquette", "coiffure"], ["les bottes", "chaussures"], ["la bague", "bijou"]], e: "Pe cap, în picioare, pe deget."}
+- {id: "f4e-m2", at: categories, sec: categories, t: mcq, q: "Care NU este bijuterie?", o: ["le collier", "le bracelet", "la ceinture", "la broche"], a: 2, e: "La ceinture = cureaua."}
+- {id: "f4e-m3", at: ou, sec: ou, t: mcq, q: "„Il regarde ___ pour savoir l'heure.”", o: ["sa bague", "sa montre", "son bonnet", "sa cravate"], a: 1, e: "Une montre = ceas de mână."}
+- {id: "f4e-m4", at: decrire, sec: decrire, t: mcq, q: "Intrusul: écharpe – foulard – lunettes – châle", o: ["écharpe", "foulard", "lunettes", "châle"], a: 2, e: "Celelalte se poartă în jurul gâtului/umerilor."}
+- {id: "f4e-1", at: final, sec: ou, t: mcq, q: "„Elle porte ___ autour de la taille.”", o: ["un chapeau", "une ceinture", "un collier", "des gants"], a: 1, e: "Cureaua, în jurul taliei."}
+- {id: "f4e-2", at: final, sec: ou, t: mcq, q: "„Comme il fait très froid, elle met ___.”", o: ["ses gants", "ses sandales", "ses lunettes de soleil", "son maillot"], a: 0, e: "Mănușile, pe frig."}
+- {id: "f4e-3", at: final, sec: categories, t: tf, q: "„Les baskets” sunt încălțăminte.", a: true, e: "Adidași: chaussures."}
+- {id: "f4e-4", at: final, sec: categories, t: mcq, q: "Pluralul lui „un bijou”:", o: ["des bijous", "des bijoux", "des bijou", "des bijeaux"], a: 1, e: "Bijou → bijoux, cu x."}
+- {id: "f4e-5", at: final, sec: ou, t: match, q: "Unde porți?", pairs: [["une bague", "au doigt"], ["un collier", "autour du cou"], ["un bonnet", "sur la tête"]], e: "Deget, gât, cap."}
+- {id: "f4e-6", at: final, sec: decrire, t: mcq, q: "Intrusul: gants – collants – bas – chaussettes", o: ["gants", "collants", "bas", "chaussettes"], a: 0, e: "Mănușile se pun pe mâini; restul pe picioare."}
+- {id: "f4e-7", at: final, sec: ou, t: tf, q: "„Une montre” este un ceas de perete.", a: false, e: "Ceas de mână; cel de perete e une horloge."}
+- {id: "f4e-8", at: final, sec: categories, t: mcq, q: "„Il assortit ___ à son costume noir.”", o: ["une casquette", "une cravate", "des ballerines", "un bonnet"], a: 1, e: "Cravata merge cu costumul."}

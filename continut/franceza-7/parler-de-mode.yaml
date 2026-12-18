@@ -1,0 +1,130 @@
+slug: parler-de-mode
+titlu: "Je repère : parler de mode et de style"
+eticheta: "Limba franceză · Unitatea 4 · Lecția 1 din 12"
+intrebare: "Blugi și hanorac sau cămașă și pantofi: cum îți descrii stilul în franceză?"
+intro: "Doi elevi francezi vorbesc despre ce poartă la școală. Afli cuvintele de bază pentru **la mode** și **le style**, cum spui ce porți **de obicei** și cum răspunzi la un sondaj despre haine. Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 20 de minute
+descriere: "Parler de mode en français pentru clasa a VII-a: dialog despre stilul vestimentar (classique, décontracté, élégant, sportif), porter, mettre, une tenue, à la mode, cu pronunție audio și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desene: tshirt, jean, baskets, casquette"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><g transform="translate(30 30) scale(1.6)"><path d="M34 14l-22 12 8 16 10-5v50h40V37l10 5 8-16-22-12c-2 6-8 10-16 10s-14-4-16-10z" fill="#2fa36b"/></g><g transform="translate(210 30) scale(1.6)"><path d="M28 8h44l6 86H56L50 36 44 94H22z" fill="#2f5fa7"/><rect x="28" y="8" width="44" height="7" fill="#1f467f"/><path d="M50 15v20M34 18q6 8 12 2M66 18q-6 8-12 2" stroke="#9cc3ff" stroke-width="2" fill="none"/></g><g transform="translate(30 210) scale(1.6)"><path d="M8 66q4-18 20-20l12 2q10 10 22 12l26 6q8 2 8 10v4H8z" fill="#ecf0f1" stroke="#555" stroke-width="2"/><rect x="8" y="78" width="88" height="8" rx="2" fill="#e74c3c"/><path d="M34 52l10 6M30 58l10 6" stroke="#555" stroke-width="2.5"/></g><g transform="translate(210 210) scale(1.6)"><path d="M22 62q0-36 28-36t28 36z" fill="#d35400"/><path d="M68 60q24 0 28 8-14 4-30 2z" fill="#a04000"/><circle cx="50" cy="27" r="3" fill="#a04000"/></g></svg>
+ghiceste:
+  intrebare: "Un coleg francez îți spune: „*Moi, je suis plutôt décontracté.*” Ce fel de haine poartă probabil?"
+  variante: "a) costum și cravată · b) blugi, tricou și adidași · c) rochie de seară"
+  raspuns: |
+    **b)** Stilul **décontracté** înseamnă lejer, comod: blugi, tricou, adidași. Costumul și cravata țin de stilul **élégant** sau **classique**.
+sectiuni:
+- id: dialogue
+  titlu: "Le dialogue : un sondage sur le style"
+  toc: Dialogul
+  md: |
+    Revista școlii face un sondaj: ce le place adolescenților să poarte? Léa și Hugo răspund. Atinge fiecare replică din laborator ca s-o auzi; în tabel ai traducerea.
+
+    | Qui ? | En français | În română |
+    |---|---|---|
+    | Léa | *Tu t'intéresses à la mode, Hugo ?* | Te interesează moda, Hugo? |
+    | Hugo | *Pas vraiment. Je porte ce qui est confortable.* | Nu prea. Port ce e comod. |
+    | Léa | *Moi, j'aime être à la mode, mais à ma façon.* | Mie îmi place să fiu în pas cu moda, dar în felul meu. |
+    | Hugo | *Ma tenue préférée ? Un jean, un sweat et des baskets.* | Ținuta mea preferată? Blugi, un hanorac și adidași. |
+    | Léa | *Pour choisir, je m'inspire des magazines et d'Internet.* | Ca să aleg, mă inspir din reviste și de pe internet. |
+    | Hugo | *Je déteste les chemises à carreaux !* | Nu suport cămășile în carouri! |
+
+    [[lab dialogue]]
+
+    [[mini]]
+- id: mots
+  titlu: "Les mots du style"
+  toc: Cuvintele
+  md: |
+    :::cards
+    **la mode** moda · *être à la mode* = a fi în pas cu moda
+    **le style** stilul · *mon style vestimentaire* = felul meu de a mă îmbrăca
+    **une tenue** o ținută (toate hainele purtate împreună)
+    **un look** un stil, o înfățișare · *un look branché* = un stil la modă, „cool”
+    **porter** a purta · *je porte un jean*
+    **mettre** a pune pe tine, a îmbrăca · *je mets un pull*
+    **être à l'aise** a te simți bine, comod (în haine)
+    **les accessoires** accesoriile: bijuterii, eșarfe, genți
+    :::
+
+    Cele patru stiluri pe care le întâlnești cel mai des în unitate:
+
+    | Le style | Ce înseamnă | Exemplu de ținută |
+    |---|---|---|
+    | *classique* | clasic, sobru | cămașă, pantalon, pulover |
+    | *décontracté* | lejer, comod | blugi, tricou, adidași |
+    | *élégant* | elegant, pentru ocazii | rochie, costum, pantofi |
+    | *sportif* | sportiv | trening, hanorac, adidași |
+
+    [[mini]]
+- id: exprimer
+  titlu: "Parler de son style"
+  toc: Vorbești tu
+  md: |
+    Ca să spui cât de des porți ceva, folosește adverbe de frecvență, de la „mereu” la „niciodată”:
+
+    :::chain
+    - *toujours* = mereu
+    - *d'habitude* / *le plus souvent* = de obicei / cel mai des
+    - *parfois* = uneori
+    - *presque jamais* = aproape niciodată
+    - *ne … jamais* = niciodată · *Je ne mets jamais de cravate.*
+    :::
+
+    Modele de propoziții pe care le poți folosi la oral:
+
+    - *Mon style est plutôt décontracté.* = Stilul meu e mai degrabă lejer.
+    - *D'habitude, je porte un jean et un T-shirt.*
+    - *Pour aller au collège, je mets un pantalon et un pull.* (*le collège* = școala gimnazială în Franța)
+    - *Ma pièce préférée, c'est mon sweat.* (*une pièce* = o piesă vestimentară)
+
+    :::box Exemplu rezolvat: răspunsul la sondaj
+    Întrebarea: *Quel style vestimentaire aimes-tu ? Quelle est ta tenue préférée pour aller au collège ?*
+
+    Răspuns model: *J'aime le style décontracté, parce que je suis à l'aise. Pour aller au collège, je porte le plus souvent un jean, un sweat et des baskets. Je ne mets presque jamais de chemise.*
+
+    De ce e bun: spune **stilul**, dă **un motiv** (*parce que…*), descrie **ținuta** și folosește **un adverb de frecvență**.
+    :::
+
+    :::ro Franceza și România
+    România este **membru deplin al Organizației Internaționale a Francofoniei din 1993** (observator din 1991), iar în **2006** Bucureștiul a găzduit **Summitul Francofoniei**, prima reuniune de acest fel într-o țară din Europa Centrală și de Est.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**la mode** = moda; **être à la mode** = a fi în pas cu moda; **le style** = stilul; **une tenue** = ținuta."
+- "Stiluri: **classique**, **décontracté** (lejer), **élégant**, **sportif**."
+- "**porter** = a purta; **mettre** = a pune pe tine; **être à l'aise** = a te simți comod."
+- "Frecvența: **toujours**, **d'habitude / le plus souvent**, **parfois**, **presque jamais**, **ne … jamais**."
+- "Un răspuns bun la oral: stilul + motivul (**parce que**) + ținuta + cât de des."
+greseli:
+- ["Je suis à la mode = îmi place moda.", "Înseamnă **sunt în pas cu moda**; „îmi place moda” = *J'aime la mode*."]
+- ["Le collège = colegiul (liceul).", "În Franța, **le collège** e școala gimnazială (clasele 6–9 la noi); liceul = *le lycée*."]
+- ["Je ne mets jamais une cravate.", "După negație: **de** → *Je ne mets jamais **de** cravate.*"]
+- ["Décontracté = elegant.", "**Décontracté** = lejer, comod."]
+glosar:
+- [la mode, "moda"]
+- [une tenue, "ținută, ce porți într-o zi"]
+- [décontracté, "lejer, comod"]
+- [branché, "la modă, „cool”"]
+- [le collège, "școala gimnazială în Franța"]
+- [d'habitude, "de obicei"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 4 „À chacun son style”, „Je repère”. Dialogul din lecție este scris independent, nu copiat din manual."
+- "[OIF : la Roumanie et la Francophonie](https://lepetitjournal.com/bucarest/communaute/oif-la-roumanie-et-la-francophonie-223171) (Le Petit Journal Bucarest): România, membru deplin din 1993, Summitul de la București din 2006."
+- "Pronunția din pagină vine de la vocea în franceză a dispozitivului tău (sinteză vocală), nu de la un vorbitor nativ."
+linkuri_subsol:
+- [gouts-preferences.html, "Lecția următoare: Exprimer ses goûts et ses préférences"]
+intrebari:
+- {id: "f4a-m1", at: dialogue, sec: dialogue, t: tf, q: "Hugo spune că îl interesează foarte mult moda.", a: false, e: "„Pas vraiment”: nu prea; el poartă ce e comod."}
+- {id: "f4a-m2", at: dialogue, sec: dialogue, t: mcq, q: "„Je déteste les chemises à carreaux.” Ce nu îi place lui Hugo?", o: ["adidașii", "cămășile în carouri", "blugii", "hanoracele"], a: 1, e: "Une chemise = o cămașă; à carreaux = în carouri."}
+- {id: "f4a-m3", at: mots, sec: mots, t: match, q: "Potrivește stilul cu ținuta.", pairs: [["décontracté", "blugi, tricou, adidași"], ["élégant", "rochie de seară, costum"], ["sportif", "trening, hanorac"]], e: "Décontracté = lejer; élégant = pentru ocazii; sportif = pentru mișcare."}
+- {id: "f4a-m4", at: mots, sec: mots, t: mcq, q: "„Une tenue” înseamnă:", o: ["o ținută", "o tunică", "o întâlnire", "un magazin"], a: 0, e: "Une tenue = toate hainele purtate împreună."}
+- {id: "f4a-m5", at: exprimer, sec: exprimer, t: mcq, q: "Care adverb înseamnă „uneori”?", o: ["toujours", "jamais", "parfois", "d'habitude"], a: 2, e: "Parfois = uneori."}
+- {id: "f4a-1", at: final, sec: mots, t: mcq, q: "„Être à l'aise dans ses vêtements” înseamnă:", o: ["a fi la modă", "a te simți comod în haine", "a avea multe haine", "a-ți schimba hainele"], a: 1, e: "À l'aise = comod, bine."}
+- {id: "f4a-2", at: final, sec: mots, t: tf, q: "„Un look branché” este un stil la modă.", a: true, e: "Branché = la modă, „cool”."}
+- {id: "f4a-3", at: final, sec: exprimer, t: mcq, q: "Completează: „Je ne mets jamais ___ jupe.”", o: ["une", "de", "la", "des"], a: 1, e: "După negație, articolul nehotărât devine de."}
+- {id: "f4a-4", at: final, sec: exprimer, t: match, q: "Potrivește adverbul cu sensul.", pairs: [["toujours", "mereu"], ["d'habitude", "de obicei"], ["presque jamais", "aproape niciodată"]], e: "Adverbele de frecvență, de la mereu la niciodată."}
+- {id: "f4a-5", at: final, sec: mots, t: mcq, q: "Ce verb folosești în „Je ___ un pull parce qu'il fait froid”?", o: ["mets", "aime", "suis", "vais"], a: 0, e: "Mettre = a pune pe tine: je mets un pull."}
+- {id: "f4a-6", at: final, sec: exprimer, t: tf, q: "În Franța, „le collège” este liceul.", a: false, e: "Le collège = gimnaziul; liceul = le lycée."}
+- {id: "f4a-7", at: final, sec: dialogue, t: mcq, q: "„Pour choisir, je m'inspire des magazines.” Ce face Léa?", o: ["cumpără reviste", "se inspiră din reviste", "scrie în reviste", "nu citește reviste"], a: 1, e: "S'inspirer de = a se inspira din."}
+- {id: "f4a-8", at: final, sec: dialogue, t: mcq, q: "Cum spui „Ținuta mea preferată”?", o: ["Ma tenue préférée", "Mon tenu préféré", "Ma préférée tenue", "Mes tenues préférés"], a: 0, e: "Tenue e feminin: ma tenue préférée (adjectivul după substantiv)."}

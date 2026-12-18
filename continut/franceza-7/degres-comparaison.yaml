@@ -1,0 +1,128 @@
+slug: degres-comparaison
+titlu: "Les degrés de comparaison de l'adjectif"
+eticheta: "Limba franceză · Unitatea 4 · Lecția 8 din 12"
+intrebare: "Cel mai lung fluviu, cel mai înalt munte: cum spui „cel mai” în franceză?"
+intro: "Adjectivul are **trei grade**: **pozitiv** (*joli*), **comparativ** (*plus joli que*) și **superlativ**: **relativ** (*le plus joli de tous*) și **absolut** (*très joli*). Le exersezi pe date reale: fluvii, munți, viteze."
+durata: cam 30 de minute
+descriere: "Gradele de comparație ale adjectivului în franceză pentru clasa a VII-a: pozitiv, comparativ (plus, aussi, moins … que), superlativ relativ (le plus … de, le moins … de) și absolut (très, bien, extrêmement), le meilleur, cu laborator pe date reale."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei munți de înălțimi diferite pe un podium"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M40 330l70-120 70 120z" fill="#7fa6e8"/><path d="M130 330l90-210 90 210z" fill="#3b6fd8"/><path d="M220 330l60-90 60 90z" fill="#a9c6f5"/><path d="M196 176l24-56 24 56-12-8-12 10-12-10z" fill="#fff"/><text x="220" y="100" text-anchor="middle" font-size="40" font-weight="700" fill="#8e1b5c">+++</text></svg>
+ghiceste:
+  intrebare: "Cum spui „Everestul este cel mai înalt munte din lume”?"
+  variante: "a) L'Everest est le plus haut sommet du monde. · b) L'Everest est plus haut du monde. · c) L'Everest est très haut que le monde."
+  raspuns: |
+    **a)** Superlativul relativ: **le / la / les + plus + adjectiv + de** (*du monde* = de + le monde). Fără articol (*plus haut*) ar fi doar comparativ.
+sectiuni:
+- id: tableau
+  titlu: "Le tableau des degrés"
+  toc: Tabelul
+  md: |
+    | Gradul | | Exemplu |
+    |---|---|---|
+    | **pozitiv** | adjectivul simplu | *Ce pull est joli.* |
+    | **comparativ** de superioritate | *plus … que* | *Ce pull est plus joli que cette veste.* |
+    | comparativ de egalitate | *aussi … que* | *Ce pull est aussi joli que cette veste.* |
+    | comparativ de inferioritate | *moins … que* | *Ce pull est moins joli que cette veste.* |
+    | **superlativ relativ** de superioritate | *le / la / les plus … de* | *Cette robe est la plus jolie de toutes.* |
+    | superlativ relativ de inferioritate | *le / la / les moins … de* | *Ces robes sont les moins jolies de toutes.* |
+    | **superlativ absolut** | *très / bien / extrêmement* | *Ce pull est très joli. Cette robe est bien jolie.* |
+
+    La superlativul relativ, **articolul** și **adjectivul** se acordă cu substantivul: *le plus grand*, *la plus grande*, *les plus grands*, *les plus grandes*. „Din” se spune **de**: *de la classe, du monde* (de + le), *des six continents* (de + les).
+
+    [[lab podium]]
+
+    [[mini]]
+- id: superlatif
+  titlu: "Le superlatif avec un nom"
+  toc: Superlativul
+  md: |
+    Când adjectivul stă **după** substantiv (cum stau cele mai multe), articolul apare de două ori:
+
+    - *Le Nil est **le** fleuve **le plus long** du globe.*
+    - *L'Everest est **le** sommet **le plus haut** du monde.*
+    - *L'hiver est **la** saison **la moins chaude** de l'année.*
+
+    Adjectivele scurte care stau **înainte** (*grand, petit, beau, bon*) fac superlativul înaintea substantivului: *la plus grande ville*, *le plus petit continent*.
+
+    **bon** are forme speciale: *bon → meilleur (que) → **le meilleur** (de)*: *C'est **le meilleur** film de l'année.* *Elle est **la meilleure** élève de la classe.*
+
+    :::test
+    Manualul dă ca exemplu: *Tokyo est la ville la plus peuplée du monde.* Pentru exercițiu, această variantă e cea așteptată.
+    ---
+    După raportul ONU *World Urbanization Prospects 2025* (noiembrie 2025), care a schimbat felul în care se măsoară orașele, cea mai populată aglomerare urbană a lumii este acum **Jakarta** (aproximativ 42 de milioane de locuitori), urmată de Dhaka; **Tokyo** a coborât pe locul trei.
+    :::
+
+    :::sci Nilul sau Amazonul?
+    Majoritatea enciclopediilor dau **Nilul** (circa 6 650 km) drept cel mai lung fluviu, dar unii geografi susțin că **Amazonul** e mai lung, după cum se alege izvorul. Pentru test, *Le Nil est le fleuve le plus long du globe* e răspunsul din manual.
+    :::
+
+    [[mini]]
+- id: absolu
+  titlu: "Le superlatif absolu"
+  toc: Absolut
+  md: |
+    Superlativul absolut nu compară, ci spune că o calitate e **foarte** mare: *très, bien, extrêmement* + adjectiv.
+
+    Unele adjective au deja sensul de „foarte”, iar manualul îți cere să le „traduci” cu *très*:
+
+    | Adjectivul | = *très* + |
+    |---|---|
+    | *excellent* | *très bon* |
+    | *magnifique* | *très beau* |
+    | *immense* | *très grand* |
+    | *minuscule* | *très petit* |
+    | *interminable* | *très long* |
+    | *brûlant* | *très chaud* |
+    | *glacial* | *très froid* |
+
+    :::box Exemplu rezolvat (cu cifre)
+    Datele: *la Seine – 777 km, la Loire – 1 006 km*. Scrie o comparație și un superlativ.
+
+    *La Seine est **moins longue que** la Loire.* (777 < 1 006; *longue*, pentru că *la Seine* e feminin)
+
+    Cu Dunărea (circa 2 850 km): *Des trois, le Danube est **le plus long**.*
+    :::
+
+    :::ro Dunărea și Moldoveanu
+    **Dunărea**, care se varsă în Marea Neagră prin România, are circa **2 850 km**: e de aproape trei ori mai lungă decât Loira. Cel mai înalt vârf din România, **Moldoveanu** (2 544 m), e mult mai jos decât Mont Blanc (circa 4 805 m): *Le Moldoveanu est moins haut que le mont Blanc.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Pozitiv**: joli · **comparativ**: plus / aussi / moins joli **que**."
+- "**Superlativ relativ**: **le / la / les plus** (sau **moins**) + adjectiv + **de** (*du monde, de la classe*)."
+- "Cu substantivul înainte: *le fleuve **le plus long***; articolul de două ori."
+- "**Superlativ absolut**: **très, bien, extrêmement** + adjectiv (*très joli*)."
+- "**bon → meilleur → le meilleur**."
+greseli:
+- ["le plus bon élève", "*le **meilleur** élève*"]
+- ["la plus haute montagne dans le monde", "*… **du** monde* (de + le)"]
+- ["L'hiver est la saison la moins chaud.", "*la moins **chaude*** (acord cu *la saison*)"]
+- ["Ce pull est très plus joli.", "Ori *très joli* (absolut), ori *plus joli que* (comparativ)."]
+glosar:
+- [le superlatif, "superlativul"]
+- [du monde, "din lume"]
+- [peuplé, "populat"]
+- [un sommet, "un vârf de munte"]
+- [extrêmement, "extrem de"]
+surse:
+- "Manualul de limba franceză pentru clasa a VII-a, Editura Booklet, Unitatea 4, „Les degrés de comparaison de l'adjectif”; lungimile Senei (776,6 km) și Loirei (1 006 km) sunt din exercițiul manualului."
+- "[Cities are home to 45 per cent of the global population](https://www.un.org/sustainabledevelopment/blog/2025/11/press-release-wup2025/) (ONU, noiembrie 2025): Jakarta, cel mai mare oraș; Tokyo pe locul trei."
+- "[List of rivers of Europe](https://wikiwand.com/en/articles/Rivers_in_Europe) (Wikipedia): Dunărea circa 2 850 km, Ronul circa 810 km; valorile diferă puțin de la o sursă la alta."
+linkuri_subsol:
+- [feminin-adjectifs.html, "Lecția anterioară: Le féminin des adjectifs"]
+- [lire-la-mode.html, "Lecția următoare: Je lis et je comprends"]
+intrebari:
+- {id: "f4h-m1", at: tableau, sec: tableau, t: mcq, q: "„Cette robe est ___ jolie de toutes.”", o: ["plus", "la plus", "le plus", "très plus"], a: 1, e: "Superlativ relativ: la plus … de (robe = feminin)."}
+- {id: "f4h-m2", at: tableau, sec: tableau, t: match, q: "Potrivește exemplul cu gradul.", pairs: [["très joli", "superlativ absolut"], ["plus joli que", "comparativ de superioritate"], ["le moins joli de", "superlativ relativ de inferioritate"]], e: "Tabelul gradelor."}
+- {id: "f4h-m3", at: superlatif, sec: superlatif, t: mcq, q: "„L'hiver est la saison ___ de l'année.” (− chaude)", o: ["la moins chaude", "le moins chaud", "moins chaude", "la plus chaude"], a: 0, e: "La saison: feminin → la moins chaude."}
+- {id: "f4h-m4", at: superlatif, sec: superlatif, t: mcq, q: "„C'est ___ film de l'année.” (cel mai bun)", o: ["le plus bon", "le meilleur", "la meilleure", "très bon"], a: 1, e: "Bon → le meilleur."}
+- {id: "f4h-m5", at: absolu, sec: absolu, t: mcq, q: "„Un vent glacial” = un vent…", o: ["très froid", "très chaud", "très long", "très fort"], a: 0, e: "Glacial = foarte rece."}
+- {id: "f4h-1", at: final, sec: superlatif, t: mcq, q: "„Le Louvre est le musée ___ du monde.” (+ visité)", o: ["plus visité", "le plus visité", "la plus visitée", "très visité"], a: 1, e: "Le musée … le plus visité."}
+- {id: "f4h-2", at: final, sec: superlatif, t: mcq, q: "„La baleine bleue est l'animal ___ de la planète.” (+ gros)", o: ["le plus gros", "la plus grosse", "plus gros", "le moins gros"], a: 0, e: "L'animal e masculin: le plus gros."}
+- {id: "f4h-3", at: final, sec: absolu, t: mcq, q: "„Un pays immense” = un pays…", o: ["très petit", "très grand", "très beau", "très peuplé"], a: 1, e: "Immense = foarte mare."}
+- {id: "f4h-4", at: final, sec: absolu, t: tf, q: "„Bien jolie” este un superlativ absolut.", a: true, e: "Bien, ca și très, întărește adjectivul."}
+- {id: "f4h-5", at: final, sec: tableau, t: mcq, q: "Mont Blanc 4 805 m, Kilimandjaro 5 895 m. „Le mont Blanc est ___ haut que le Kilimandjaro.”", o: ["plus", "aussi", "moins", "le plus"], a: 2, e: "4 805 < 5 895: moins haut."}
+- {id: "f4h-6", at: final, sec: tableau, t: mcq, q: "Avion 900 km/h, TGV 320 km/h. „L'avion est ___ rapide que le TGV.”", o: ["moins", "aussi", "plus", "très"], a: 2, e: "900 > 320: plus rapide."}
+- {id: "f4h-7", at: final, sec: superlatif, t: tf, q: "„L'Océanie est le plus petit des six continents” e un superlativ relativ.", a: true, e: "Le plus + adjectiv + de."}
+- {id: "f4h-8", at: final, sec: tableau, t: mcq, q: "Scooter 1 000 €, moto 4 000 €. „Le scooter est ___ cher que la moto.”", o: ["plus", "moins", "aussi", "le moins"], a: 1, e: "1 000 < 4 000: moins cher."}

@@ -1,0 +1,33 @@
+<div class="lab" id="lab-f4j">
+<h3>Laborator: cinci stiluri</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: alege un stil</button><button data-m="joc" aria-pressed="false">Provocare: ce stil e?</button></div>
+<div data-mod="ex">
+<div class="fr-bar st"></div>
+<div class="gal"></div>
+<div class="out" aria-live="polite">Alege un stil: vezi piesele lui și le auzi.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+<p class="fr-nota">Desene simple: arată tipul piesei, nu modelul exact.</p>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f4j'), out = lab.querySelector('[data-mod=ex] .out'), D = FR.desene;
+const S = [
+  {n: "le style urbain", d: "Haine foarte largi, din cultura străzii.", p: [["un sweat extralarge", "pull"], ["un pantalon cargo", "pantalon"], ["une casquette", "casquette"], ["des baskets", "baskets"], ["une salopette", "salopette"]]},
+  {n: "le bohème chic", d: "Inspirat de anii '70: lejer, cu flori și franjuri.", p: [["une robe longue", "robe"], ["un gilet ample", "gilet"], ["un bandeau fleuri", "foulard"], ["un sac à franges", "sac"], ["des sandales", "sandales"]]},
+  {n: "le style écolier", d: "Preppy: ca uniforma școlilor britanice.", p: [["une jupe à carreaux", "jupe"], ["une chemise", "chemise"], ["un blazer", "veste"], ["une cravate à rayures", "cravate"], ["des mocassins", "souliers"]]},
+  {n: "le style décontracté", d: "Simplu, comod, modern.", p: [["un T-shirt uni", "tshirt"], ["un jean", "jean"], ["des baskets blanches", "baskets"], ["un sac à bandoulière", "sac"]]},
+  {n: "le style Y2K", d: "Moda anilor 2000.", p: [["un jean taille basse", "jean"], ["un top court", "debardeur"], ["des lunettes de soleil fumées", "lunettes"], ["une grosse ceinture", "ceinture"]]}];
+const st = lab.querySelector('.st'), gal = lab.querySelector('.gal');
+st.innerHTML = S.map((s, k) => `<button data-k="${k}" aria-pressed="false">${s.n}</button>`).join('');
+st.querySelectorAll('button').forEach(b => b.onclick = () => { const s = S[+b.dataset.k];
+  st.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.galerie(gal, s.p.map(p => ({fr: p[0], svg: D[p[1]]})), {laAtingere(it) { FR.spune(it.fr); out.innerHTML = `<b><i>${FR.esc(it.fr)}</i></b> · ${s.n}`; }});
+  FR.spune(s.n + ' : ' + s.p.map(p => p[0]).join(', '));
+  out.innerHTML = `<b><i>${s.n}</i></b>: ${s.d}<br>Atinge o piesă ca s-o auzi.`; });
+const Q = [];
+S.forEach((s, k) => s.p.forEach(p => Q.push({q: `<svg viewBox="0 0 100 100" width="64" height="64" aria-hidden="true" style="vertical-align:middle">${D[p[1]]}</svg> <i>${FR.esc(p[0])}</i>`, o: S.map(x => x.n), a: k, fix: 1, spune: p[0], e: `<i>${FR.esc(p[0])}</i> → <b>${s.n}</b>. ${s.d}`, indiciu: 'Gândește-te: largă (urbain), anii \'70 (bohème), școală (écolier), comod (décontracté) sau anii 2000 (Y2K)?'})));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q.filter(q => !/des baskets|un jean<|une chemise/.test(q.q)), {n: 10})});
+}
+</script>

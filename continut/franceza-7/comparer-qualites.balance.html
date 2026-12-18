@@ -1,0 +1,58 @@
+<style>#lab-f4c .st,#lab-f4c .dr,#lab-f4c .bara{transition:transform .5s;transform-box:view-box}#lab-f4c .bara{transform-origin:200px 60px}</style><div class="lab" id="lab-f4c">
+<h3>Laborator: cântarul comparațiilor</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: compară două haine</button><button data-m="joc" aria-pressed="false">Provocare: plus, aussi sau moins?</button></div>
+<div data-mod="ex">
+<svg viewBox="0 0 400 230" aria-hidden="true"><path d="M200 60V220M150 220h100" stroke="var(--mute)" stroke-width="6"/><path class="bara" d="M70 60h260" stroke="var(--ink)" stroke-width="6" stroke-linecap="round"/><g class="st"><path d="M70 60L30 150M70 60l40 90" stroke="var(--mute)" stroke-width="2"/><path d="M22 150h96q-6 14-48 14t-48-14z" fill="var(--mute)"/><g class="ia" transform="translate(34 72) scale(.74)"></g><text class="ta" x="70" y="186" text-anchor="middle" font-size="16" fill="currentColor"></text></g><g class="dr"><path d="M330 60l-40 90M330 60l40 90" stroke="var(--mute)" stroke-width="2"/><path d="M282 150h96q-6 14-48 14t-48-14z" fill="var(--mute)"/><g class="ib" transform="translate(294 72) scale(.74)"></g><text class="tb" x="330" y="186" text-anchor="middle" font-size="16" fill="currentColor"></text></g><circle cx="200" cy="60" r="8" fill="var(--acc)"/></svg>
+<div class="alege"><label>Stânga <select class="sa" style="width:100%;min-height:44px"></select></label><label>Dreapta <select class="sb" style="width:100%;min-height:44px"></select></label></div>
+<div class="fr-bar adj"></div>
+<div class="out" aria-live="polite">Alege două haine și o calitate.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+<p class="fr-nota">Prețurile și notele (1–5) sunt inventate pentru exercițiu. Cântarul se înclină spre haina care are „mai mult” din calitatea aleasă.</p>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f4c'), out = lab.querySelector('[data-mod=ex] .out'), D = FR.desene;
+// [nume, gen, desen, preț €, confortable, élégant, chaud, pratique]
+const H = [["la robe", "f", "robe", 60, 3, 5, 2, 2], ["le jean", "m", "jean", 45, 4, 2, 3, 5], ["le pull", "m", "pull", 45, 5, 3, 5, 4], ["la veste", "f", "veste", 80, 3, 5, 3, 3], ["le manteau", "m", "manteau", 120, 3, 4, 5, 3], ["les baskets", "pl", "baskets", 70, 5, 1, 2, 5], ["la jupe", "f", "jupe", 35, 3, 4, 1, 3]];
+const A = [["cher", "chère", "chers", "chères", 3, "scump"], ["confortable", "confortable", "confortables", "confortables", 4, "comod"], ["élégant", "élégante", "élégants", "élégantes", 5, "elegant"], ["chaud", "chaude", "chauds", "chaudes", 6, "călduros"], ["pratique", "pratique", "pratiques", "pratiques", 7, "practic"]];
+const sa = lab.querySelector('.sa'), sb = lab.querySelector('.sb');
+[sa, sb].forEach((s, j) => { s.innerHTML = H.map((h, k) => `<option value="${k}">${h[0]}</option>`).join(''); s.value = j ? 1 : 0; });
+let ai = 0;
+const adj = lab.querySelector('.adj');
+adj.innerHTML = A.map((a, k) => `<button data-k="${k}" aria-pressed="${k === 0}">${a[0]} (${a[5]})</button>`).join('');
+const verb = g => g === 'pl' ? 'sont' : 'est';
+const forma = (a, g) => a[{m: 0, f: 1, pl: 2}[g]];
+const que = n => /^[aeiouéèh]/i.test(n) ? "qu'" : 'que ';
+const cap = s => s[0].toUpperCase() + s.slice(1);
+const fraza = (x, y, a) => { const v = x[a[4]], w = y[a[4]], c = v > w ? 'plus' : v < w ? 'moins' : 'aussi';
+  return [c, `${cap(x[0])} ${verb(x[1])} ${c} ${forma(a, x[1])} ${que(y[0])}${y[0]}.`]; };
+const arata = (tacut) => {
+  const x = H[+sa.value], y = H[+sb.value], a = A[ai];
+  lab.querySelector('.ia').innerHTML = D[x[2]]; lab.querySelector('.ib').innerHTML = D[y[2]];
+  lab.querySelector('.ta').textContent = a[4] === 3 ? x[3] + ' €' : '★'.repeat(x[a[4]]);
+  lab.querySelector('.tb').textContent = a[4] === 3 ? y[3] + ' €' : '★'.repeat(y[a[4]]);
+  const v = x[a[4]], w = y[a[4]], ung = v > w ? -10 : v < w ? 10 : 0, dy = 130 * Math.sin(ung * Math.PI / 180);
+  lab.querySelector('.bara').style.transform = `rotate(${ung}deg)`;
+  lab.querySelector('.st').style.transform = `translateY(${-dy}px)`; lab.querySelector('.dr').style.transform = `translateY(${dy}px)`;
+  if (x === y) { out.innerHTML = 'Alege două haine diferite.'; return; }
+  const [c, f] = fraza(x, y, a);
+  out.innerHTML = `<b><i>${FR.esc(f)}</i></b><br>${c === 'plus' ? '+ supériorité: <b>plus … que</b>' : c === 'aussi' ? '= égalité: <b>aussi … que</b>' : '− infériorité: <b>moins … que</b>'} · adjectivul <b>${forma(a, x[1])}</b> se acordă cu <b>${x[0]}</b> (${{m: 'masculin', f: 'feminin', pl: 'plural'}[x[1]]}).`;
+  if (!tacut) FR.spune(f);
+};
+sa.onchange = sb.onchange = () => arata();
+adj.querySelectorAll('button').forEach(b => b.onclick = () => { ai = +b.dataset.k; adj.querySelectorAll('button').forEach(z => z.setAttribute('aria-pressed', z === b)); arata(); });
+const joc = () => {
+  const Q = [];
+  for (let n = 0; Q.length < 8 && n < 200; n++) {
+    const i = Math.floor(Math.random() * H.length), j = Math.floor(Math.random() * H.length), a = A[Math.floor(Math.random() * A.length)];
+    if (i === j || Q.some(q => q.k === `${i}-${j}-${a[0]}`)) continue;
+    const x = H[i], y = H[j], [c, f] = fraza(x, y, a), vx = a[4] === 3 ? x[3] + ' €' : '★'.repeat(x[a[4]]), vy = a[4] === 3 ? y[3] + ' €' : '★'.repeat(y[a[4]]);
+    Q.push({k: `${i}-${j}-${a[0]}`, q: `${x[0]} (${vx}) · ${y[0]} (${vy}) · <b>${a[0]}</b><br>${cap(x[0])} ${verb(x[1])} ___ ${forma(a, x[1])} ${que(y[0])}${y[0]}.`, o: ['plus', 'aussi', 'moins'], a: ['plus', 'aussi', 'moins'].indexOf(c), fix: 1, e: `<i>${FR.esc(f)}</i>`, dupa: f});
+  }
+  FR.provocare(lab.querySelector('.joc'), Q);
+};
+FR.moduri(lab, {ex: init => arata(init), joc});
+}
+</script>

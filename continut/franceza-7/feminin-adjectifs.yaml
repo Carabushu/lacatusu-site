@@ -1,0 +1,102 @@
+slug: feminin-adjectifs
+titlu: "Le féminin des adjectifs"
+eticheta: "Limba franceză · Unitatea 4 · Lecția 7 din 12"
+intrebare: "Un pull neuf, o rochie… „neufe”? Cum se transformă adjectivele la feminin?"
+intro: "Regula generală e simplă (**+ e**), dar unele terminații se schimbă: **-f → -ve**, **-x → -se**, **-er → -ère**, consoana se **dublează** (*bon → bonne*). Le auzi diferit, nu doar le scrii diferit."
+durata: cam 25 de minute
+descriere: "Femininul adjectivelor în franceză pentru clasa a VII-a: + e, consoana dublă (bon → bonne), -f → -ve, -x → -se, -er → -ère, adjective care nu se schimbă, excepții (beau → belle, gros → grosse), cu pronunție și laborator."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desene: pull, robe"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><g transform="translate(20 110) scale(1.6)"><path d="M36 12L14 22 6 84h14l8-46v52h44V38l8 46h14l-8-62-22-10c-2 6-7 9-14 9s-12-3-14-9z" fill="#c0392b"/><rect x="28" y="84" width="44" height="6" fill="#922b21"/><rect x="6" y="80" width="14" height="6" fill="#922b21"/><rect x="80" y="80" width="14" height="6" fill="#922b21"/></g><g transform="translate(220 110) scale(1.6)"><path d="M40 8h20v14l-3 8 21 62H22l21-62-3-8z" fill="#e05297"/><path d="M40 30h20" stroke="#a3326a" stroke-width="4"/></g></svg>
+ghiceste:
+  intrebare: "„Un pull neuf” (un pulover nou). Cum spui „o cămașă nouă”?"
+  variante: "a) une chemise neufe · b) une chemise neuve · c) une chemise neuf"
+  raspuns: |
+    **b)** Adjectivele terminate în **-f** fac femininul în **-ve**: *neuf → neuve*, *sportif → sportive*, *actif → active*.
+sectiuni:
+- id: regle
+  titlu: "La règle générale : + e"
+  toc: Regula
+  md: |
+    Adjectivul se acordă cu substantivul. La feminin adaugi, de obicei, un **-e**:
+
+    *un pantalon court → une jupe court**e***
+    *un sac noir → une veste noir**e***
+    *un garçon intelligent → une fille intelligent**e***
+
+    **Ce se aude**: la masculin consoana finală e de obicei mută (*court* [kuʁ]); la feminin, datorită lui *-e*, consoana **se aude** (*courte* [kuʁt]). La fel: *petit / petite*, *grand / grande*, *gris / grise*.
+
+    Adjectivele care se termină deja în **-e** nu se schimbă: *un T-shirt large → une robe large*, *simple, rouge, jaune, sincère, facile, belge*.
+
+    [[lab feminin]]
+
+    [[mini]]
+- id: particuliers
+  titlu: "Les cas particuliers"
+  toc: Cazuri speciale
+  md: |
+    | Masculin | Feminin | Exemple |
+    |---|---|---|
+    | consoană dublată: **-on, -en, -el, -il** | **-onne, -enne, -elle, -ille** | *bon → bonne, italien → italienne, cruel → cruelle, gentil → gentille* |
+    | **-f** | **-ve** | *neuf → neuve, sportif → sportive, actif → active, bref → brève* |
+    | **-x** | **-se** | *précieux → précieuse, généreux → généreuse, jaloux → jalouse, sérieux → sérieuse* |
+    | **-er** | **-ère** | *léger → légère, cher → chère, premier → première, fier → fière, étranger → étrangère* |
+    | **-e** | la fel | *large, simple, sincère, timide* |
+
+    Câteva adjective foarte folosite au forme speciale, bune de știut: *beau → **belle***, *nouveau → **nouvelle***, *vieux → **vieille***, *blanc → **blanche***, *long → **longue***, *gros → **grosse***, *doux → **douce***.
+
+    [[mini]]
+- id: accord
+  titlu: "Accorder dans une phrase"
+  toc: În propoziție
+  md: |
+    Găsești substantivul, vezi dacă e feminin, apoi aplici regula potrivită.
+
+    :::box Exemplu rezolvat (ca în manual)
+    „Marianne est une (bon) ___ amie. Elle est (gentil) ___, (généreux) ___ et toujours la (premier) ___ de sa classe.”
+
+    Rezolvare: *Marianne* e fată, deci feminin: *une **bonne** amie* (consoană dublă), ***gentille*** (-il → -ille), *(généreux) **généreuse*** (-x → -se), *la **première*** (-er → -ère).
+    :::
+
+    Atenție la intrus: în *une robe : légère / élégant / simple*, intrusul e **élégant** (forma de masculin; corect: *une robe élégante*).
+
+    :::ro Și în română adjectivul are gen
+    Ca în română (*frumos → frumoasă*, *nou → nouă*), adjectivul francez se schimbă după genul substantivului. Diferența: în franceză schimbarea se vede mai ales la **final** și, de multe ori, se **aude** doar la feminin (consoana de la sfârșit).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Regula generală: **+ e** (*court → courte*); consoana finală se aude la feminin."
+- "Se termină în **-e** → nu se schimbă (*large, simple, sincère*)."
+- "**bon → bonne, italien → italienne, gentil → gentille** (consoana se dublează)."
+- "**-f → -ve** (*neuf → neuve*), **-x → -se** (*généreux → généreuse*), **-er → -ère** (*léger → légère*)."
+- "Speciale: **beau → belle, nouveau → nouvelle, blanc → blanche, long → longue, gros → grosse**."
+greseli:
+- ["une chemise neufe", "*une chemise **neuve***"]
+- ["une fille gentile", "*une fille **gentille***"]
+- ["une veste léger", "*une veste **légère***"]
+- ["une robe belle → une robe beau", "*beau* e masculin; *une **belle** robe*"]
+glosar:
+- [léger / légère, "ușor / ușoară"]
+- [neuf / neuve, "nou / nouă (abia cumpărat)"]
+- [précieux / précieuse, "prețios / prețioasă"]
+- [gentil / gentille, "drăguț / drăguță, amabil(ă)"]
+- [fier / fière, "mândru / mândră"]
+surse:
+- "Manualul de limba franceză pentru clasa a VII-a, Editura Booklet, Unitatea 4, „Je m'entraîne en grammaire: le féminin des adjectifs” și „Je vérifie mes savoir-faire”, exercițiul 5."
+linkuri_subsol:
+- [verbe-mettre.html, "Lecția anterioară: Le verbe mettre"]
+- [degres-comparaison.html, "Lecția următoare: Les degrés de comparaison"]
+intrebari:
+- {id: "f4g-m1", at: regle, sec: regle, t: mcq, q: "„un pantalon court” → „une jupe ___”", o: ["court", "courte", "courtte", "courtes"], a: 1, e: "Regula generală: + e."}
+- {id: "f4g-m2", at: regle, sec: regle, t: tf, q: "„Large” are aceeași formă la masculin și la feminin.", a: true, e: "Se termină deja în -e."}
+- {id: "f4g-m3", at: particuliers, sec: particuliers, t: match, q: "Potrivește masculinul cu femininul.", pairs: [["sportif", "sportive"], ["précieux", "précieuse"], ["léger", "légère"]], e: "-f → -ve, -x → -se, -er → -ère."}
+- {id: "f4g-m4", at: particuliers, sec: particuliers, t: mcq, q: "Femininul lui „bon”:", o: ["bone", "bonne", "bonte", "bonnée"], a: 1, e: "Consoana n se dublează: bonne."}
+- {id: "f4g-m5", at: accord, sec: accord, t: mcq, q: "Intrusul: „une boisson : sucré / délicieuse / amère”", o: ["sucré", "délicieuse", "amère"], a: 0, e: "Forma de feminin e sucrée."}
+- {id: "f4g-1", at: final, sec: particuliers, t: mcq, q: "„Ma copine Sandrine est une fille ___.” (gentil)", o: ["gentile", "gentille", "gentil", "gentilles"], a: 1, e: "-il → -ille."}
+- {id: "f4g-2", at: final, sec: particuliers, t: mcq, q: "„Marie est très ___.” (généreux)", o: ["généreuxe", "généreuse", "généreusse", "généreux"], a: 1, e: "-x → -se."}
+- {id: "f4g-3", at: final, sec: particuliers, t: mcq, q: "„Cette robe est ___, mais elle est très chère.” (beau)", o: ["beaue", "belle", "bele", "beau"], a: 1, e: "Beau → belle (formă specială)."}
+- {id: "f4g-4", at: final, sec: particuliers, t: mcq, q: "„Luc porte une ___ écharpe en laine.” (gros)", o: ["grose", "grosse", "gros", "grosses"], a: 1, e: "Gros → grosse."}
+- {id: "f4g-5", at: final, sec: particuliers, t: tf, q: "„Compréhensif” face femininul „compréhensive”.", a: true, e: "-f → -ve."}
+- {id: "f4g-6", at: final, sec: particuliers, t: mcq, q: "„un pays étranger” → „une langue ___”", o: ["étrangère", "étrangere", "étrangèrre", "étranger"], a: 0, e: "-er → -ère, cu accent grav."}
+- {id: "f4g-7", at: final, sec: regle, t: tf, q: "La „petit / petite”, consoana t se aude doar la feminin.", a: true, e: "La masculin, t-ul final e mut."}
+- {id: "f4g-8", at: final, sec: particuliers, t: match, q: "Potrivește.", pairs: [["blanc", "blanche"], ["long", "longue"], ["nouveau", "nouvelle"]], e: "Forme speciale, de învățat pe de rost."}

@@ -1,0 +1,58 @@
+<div class="lab" id="lab-f4k">
+<h3>Laborator: compune-ți ținuta și prezentarea</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: creează ținuta</button><button data-m="joc" aria-pressed="false">Provocare: corectează acordul</button></div>
+<div data-mod="ex">
+<div class="alege" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))"></div>
+<div class="vit fr-mic" style="display:flex;gap:6px;justify-content:center;flex-wrap:wrap;background:var(--bg);border-radius:8px;padding:8px;margin:0 0 10px"></div>
+<div class="fr-bar"><button class="asc">▶ Ascultă prezentarea</button></div>
+<div class="out" aria-live="polite"></div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+<p class="fr-nota">Desenele arată tipul piesei; culoarea aleasă e în banda de sub fiecare. Adjectivele marcate cu galben s-au acordat singure: uită-te cum se schimbă când alegi altă piesă.</p>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f4k'), out = lab.querySelector('[data-mod=ex] .out'), D = FR.desene;
+const STY = [["décontracté", "parfait pour aller au collège"], ["élégant", "parfait pour aller à une fête"], ["sportif", "parfait pour faire du sport"], ["bohème chic", "parfait pour sortir en ville"]];
+const HAUT = [["pull", "m", "pull"], ["chemise", "f", "chemise"], ["T-shirt", "m", "tshirt"], ["veste", "f", "veste"], ["sweat", "m", "anorak"]];
+const BAS = [["jean", "m", "jean"], ["jupe", "f", "jupe"], ["pantalon", "m", "pantalon"], ["short", "m", "short"], ["robe longue", "f", "robe"]];
+const CH = [["baskets", "f", "baskets", "confortables"], ["bottes", "f", "bottes", "chaudes"], ["sandales", "f", "sandales", "légères"], ["ballerines", "f", "ballerines", "élégantes"], ["souliers", "m", "souliers", "élégants"]];
+const ACC = [["montre", "f", "montre", "une"], ["sac à bandoulière", "m", "sac", "un gros"], ["casquette", "f", "casquette", "une"], ["collier", "m", "collier", "un joli"], ["écharpe", "f", "echarpe", "une"]];
+const COL = {bleu: ["bleu", "bleue", "bleus", "bleues", "albastru"], blanc: ["blanc", "blanche", "blancs", "blanches", "alb"], noir: ["noir", "noire", "noirs", "noires", "negru"], rouge: ["rouge", "rouge", "rouges", "rouges", "roșu"], vert: ["vert", "verte", "verts", "vertes", "verde"], gris: ["gris", "grise", "gris", "grises", "gri"], orange: ["orange", "orange", "orange", "orange", "portocaliu"]};
+const al = lab.querySelector('.alege');
+const sel = (cls, et, opts) => `<label>${et}<select class="${cls}" style="width:100%;min-height:44px">${opts}</select></label>`;
+const colOpts = Object.keys(COL).map(c => `<option value="${c}">${COL[c][4]}</option>`).join('');
+al.innerHTML = sel('s', 'Stilul', STY.map((x, k) => `<option value="${k}">${x[0]}</option>`).join('')) + sel('h', 'Sus', HAUT.map((x, k) => `<option value="${k}">${x[0]}</option>`).join('')) + sel('hc', 'Culoarea (sus)', colOpts) + sel('b', 'Jos', BAS.map((x, k) => `<option value="${k}">${x[0]}</option>`).join('')) + sel('bc', 'Culoarea (jos)', colOpts) + sel('c', 'Încălțăminte', CH.map((x, k) => `<option value="${k}">${x[0]}</option>`).join('')) + sel('cc', 'Culoarea (încălțăminte)', colOpts) + sel('a', 'Accesoriu', ACC.map((x, k) => `<option value="${k}">${x[0]}</option>`).join(''));
+const v = c => al.querySelector('.' + c).value;
+al.querySelector('.hc').value = 'bleu'; al.querySelector('.bc').value = 'noir'; al.querySelector('.cc').value = 'blanc';
+const art = g => g === 'f' ? 'une' : 'un';
+const col = (c, g, pl) => COL[c][(g === 'f' ? 1 : 0) + (pl ? 2 : 0)];
+let text = '';
+const arata = tacut => {
+  const s = STY[+v('s')], h = HAUT[+v('h')], b = BAS[+v('b')], c = CH[+v('c')], a = ACC[+v('a')];
+  const hc = col(v('hc'), h[1]), bc = col(v('bc'), b[1]), cc = col(v('cc'), c[1], true), pr = c[1] === 'f' ? 'elles' : 'ils';
+  const parts = [`Je préfère le style ${s[0]}, ${s[1]}.`, `Je porte ${art(h[1])} ${h[0]} [${hc}] et ${art(b[1])} ${b[0] === 'robe longue' ? `robe [longue] et [${bc}]` : `${b[0]} [${bc}]`}.`, `Comme chaussures, j'adore les ${c[0]} [${cc}], parce qu'${pr} sont [${c[3]}].`, `Pour compléter mon look, j'ai ${a[3]} ${a[0]}.`];
+  text = parts.join(' ').replace(/[\[\]]/g, '');
+  out.innerHTML = parts.map(p => FR.esc(p).replace(/\[([^\]]+)\]/g, '<mark style="background:#ffd166;color:#10131a;border-radius:3px;padding:0 2px">$1</mark>')).join(' ');
+  const HEX = {bleu: '#3b6fd8', blanc: '#f4f4f4', noir: '#222', rouge: '#d62828', vert: '#2fa36b', gris: '#8a8f98', orange: '#ef7d22'};
+  lab.querySelector('.vit').innerHTML = [[h[2], v('hc')], [b[2], v('bc')], [c[2], v('cc')], [a[2], '']].map(([k, cl]) => `<span style="display:inline-flex;flex-direction:column;align-items:center"><svg viewBox="0 0 100 100" aria-hidden="true">${D[k]}</svg>${cl ? `<span title="${cl}" style="width:40px;height:10px;border-radius:5px;border:1px solid var(--line);background:${HEX[cl]}"></span>` : ''}</span>`).join('');
+  if (!tacut) FR.spune(text);
+};
+al.querySelectorAll('select').forEach(s => s.onchange = () => arata(true));
+lab.querySelector('.asc').onclick = () => FR.spune(text);
+const Q = [
+  {q: "Je porte une jupe ___.", o: ["bleu", "bleue", "bleus"], a: 1, e: "Jupe: feminin singular → bleue.", dupa: "Je porte une jupe bleue."},
+  {q: "Comme chaussures, j'adore les bottes ___.", o: ["noirs", "noire", "noires"], a: 2, e: "Bottes: feminin plural → noires.", dupa: "J'adore les bottes noires."},
+  {q: "J'ai ___ sac à bandoulière.", o: ["un gros", "un grosse", "une grosse"], a: 0, e: "Sac: masculin; gros stă înainte.", dupa: "J'ai un gros sac à bandoulière."},
+  {q: "Je porte une chemise ___.", o: ["blanc", "blanche", "blanches"], a: 1, e: "Blanc → blanche.", dupa: "Je porte une chemise blanche."},
+  {q: "Les baskets, j'adore, parce qu'___ sont confortables.", o: ["ils", "elles", "il"], a: 1, e: "Les baskets: feminin plural → elles.", dupa: "parce qu'elles sont confortables"},
+  {q: "Je mets des sandales ___.", o: ["oranges", "orange", "orangées"], a: 1, e: "Orange nu se schimbă.", dupa: "Je mets des sandales orange."},
+  {q: "J'ai une ___ robe pour la fête.", o: ["joli", "jolie", "jolies"], a: 1, e: "Joli stă înainte și se acordă: jolie.", dupa: "J'ai une jolie robe."},
+  {q: "Je porte un pull ___ .", o: ["verte", "vert", "verts"], a: 1, e: "Pull: masculin → vert.", dupa: "Je porte un pull vert."},
+  {q: "Les souliers ___ vont avec mon costume.", o: ["noirs", "noires", "noir"], a: 0, e: "Souliers: masculin plural → noirs.", dupa: "Les souliers noirs vont avec mon costume."},
+  {q: "Pour compléter mon look, j'ai une ___ veste.", o: ["petit", "petite", "petites"], a: 1, e: "Veste: feminin; petit stă înainte → petite.", dupa: "une petite veste"},
+];
+FR.moduri(lab, {ex: init => arata(init), joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
+}
+</script>

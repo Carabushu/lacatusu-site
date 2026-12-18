@@ -1,0 +1,42 @@
+<div class="lab" id="lab-f4z">
+<h3>Laborator: maratonul unității</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: harta unității</button><button data-m="joc" aria-pressed="false">Provocare: 12 întrebări din toată unitatea</button></div>
+<div data-mod="ex">
+<div class="gal"></div>
+<div class="out" aria-live="polite">Atinge o temă: auzi un exemplu și vezi regula pe scurt.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f4z'), out = lab.querySelector('[data-mod=ex] .out'), D = FR.desene;
+const T = [
+  {fr: "J'adore cette robe.", t: "Gusturi", svg: D.robe, r: "j'adore > j'aime beaucoup > j'aime > je n'aime pas > je déteste; după ele: le, la, les."},
+  {fr: "Le pull est plus chaud que la veste.", t: "Comparativ", svg: D.pull, r: "plus / aussi / moins + adjectiv + que; bon → meilleur."},
+  {fr: "une chemise, un pantalon", t: "Haine", svg: D.chemise, r: "Învață fiecare haină cu articolul: une chemise, un pantalon."},
+  {fr: "la montre, la bague, les bottes", t: "Accesorii", svg: D.montre, r: "Coiffures, chaussures, bijoux și alte accesorii."},
+  {fr: "Je mets mes gants.", t: "Mettre", svg: D.gants, r: "mets, mets, met, mettons, mettez, mettent."},
+  {fr: "un pull neuf, une chemise neuve", t: "Feminin", svg: D.gilet, r: "+e; bonne; -f → -ve; -x → -se; -er → -ère; beau → belle."},
+  {fr: "L'Everest est le sommet le plus haut du monde.", t: "Superlativ", svg: '<path d="M10 90L50 15L90 90z" fill="#3b6fd8"/><path d="M38 38L50 15L62 38L56 34L50 40L44 34z" fill="#fff"/>', r: "le / la / les plus (moins) … de; très, bien, extrêmement."},
+  {fr: "les Galeries Lafayette", t: "Cultură", svg: '<path d="M14 80Q14 26 50 20Q86 26 86 80z" fill="#f2c94c"/><path d="M50 20V80M50 20Q30 40 28 80M50 20Q70 40 72 80" stroke="#8e1b5c" stroke-width="3" fill="none"/><rect x="8" y="80" width="84" height="8" fill="#8e1b5c"/>', r: "Galeries Lafayette (1893) și Printemps (1865), boulevard Haussmann."}];
+FR.galerie(lab.querySelector('.gal'), T.map(x => ({fr: x.t, svg: x.svg})), {laAtingere(it, b, k) { const x = T[k]; lab.querySelectorAll('.gal button').forEach(z => z.classList.toggle('sel', z === b)); FR.spune(x.fr); out.innerHTML = `<b>${x.t}</b>: <i>${FR.esc(x.fr)}</i><br>${FR.esc(x.r)}`; }});
+const Q = [
+  {q: "„J'aime beaucoup sortir, …”", o: ["j'adore aller aux spectacles.", "je déteste sortir.", "je n'aime pas le cinéma."], a: 0, e: "Continuarea logică: tot o activitate plăcută."},
+  {q: "„J'adore lire.” →", o: ["J'adore la lecture.", "J'adore le lire.", "J'adore la lire."], a: 0, e: "Lire → la lecture."},
+  {q: "„Je n'aime pas du tout dessiner.” →", o: ["… le dessin.", "… la dessine.", "… de dessin."], a: 0, e: "Dessiner → le dessin."},
+  {q: "Pentru birou, el poartă un pantalon, o ___ și o cămașă.", o: ["veste", "jupe", "maillot"], a: 0, e: "Un pantalon, une veste, une chemise."},
+  {q: "Când e cald, ea pune ___ în picioare.", o: ["des sandales", "des bottes", "des gants"], a: 0, e: "Sandalele, vara."},
+  {q: "„La voiture est ___ rapide que le train, mais elle est moins rapide que l'avion.”", o: ["moins", "aussi", "très"], a: 0, e: "Mașina e mai lentă decât trenul (TGV)."},
+  {q: "„En termes de superficie, la Russie est le pays ___ grand du monde.”", o: ["le plus", "plus", "la plus"], a: 0, e: "Le pays: masculin → le plus grand."},
+  {q: "„Cette robe est (beau) ___.”", o: ["belle", "beaue", "bele"], a: 0, e: "Beau → belle."},
+  {q: "„Sandrine est une fille (intelligent) ___.”", o: ["intelligente", "intelligent", "intelligentte"], a: 0, e: "Regula generală: + e."},
+  {q: "„Je vais à la piscine, je ___ mon maillot de bain.”", o: ["mets", "met", "mettons"], a: 0, e: "Je mets."},
+  {q: "„Les enfants ___ trop de temps.”", o: ["mettent", "mettons", "met"], a: 0, e: "Ils mettent."},
+  {q: "Galeries Lafayette și Printemps sunt amândouă pe…", o: ["boulevard Haussmann", "les Champs-Élysées", "rue de Rivoli"], a: 0, e: "Lângă Opera Garnier."},
+  {q: "„Un excellent gâteau” = un gâteau…", o: ["très bon", "très long", "le plus cher"], a: 0, e: "Superlativ absolut."},
+  {q: "„Il assortit ___ à son costume noir.”", o: ["une cravate", "une casquette", "des ballerines"], a: 0, e: "Cravata merge la costum."},
+];
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 12})});
+}
+</script>

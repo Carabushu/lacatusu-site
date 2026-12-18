@@ -1,0 +1,110 @@
+slug: verbe-mettre
+titlu: "Le présent du verbe mettre"
+eticheta: "Limba franceză · Unitatea 4 · Lecția 6 din 12"
+intrebare: "„Je mets”, „tu mets”, „il met”: de ce sună la fel trei forme scrise diferit?"
+intro: "Verbul **mettre** (a pune, a îmbrăca) e neregulat. Înveți prezentul, forma negativă și interogativă, ce înseamnă în expresii ca *mettre la table* sau *mettre une heure* și de ce trei forme se pronunță identic."
+durata: cam 20 de minute
+descriere: "Verbul mettre la prezent pentru clasa a VII-a: je mets, tu mets, il met, nous mettons, vous mettez, ils mettent, forma negativă și interogativă, sensurile (a pune, a îmbrăca, a-i lua timp), cu pronunție audio și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desene: pull, bonnet, gants"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><g transform="translate(120 20) scale(1.6)"><path d="M36 12L14 22 6 84h14l8-46v52h44V38l8 46h14l-8-62-22-10c-2 6-7 9-14 9s-12-3-14-9z" fill="#c0392b"/><rect x="28" y="84" width="44" height="6" fill="#922b21"/><rect x="6" y="80" width="14" height="6" fill="#922b21"/><rect x="80" y="80" width="14" height="6" fill="#922b21"/></g><g transform="translate(20 210) scale(1.6)"><path d="M20 70q0-44 30-44t30 44z" fill="#8e44ad"/><rect x="18" y="66" width="64" height="14" rx="4" fill="#6c3483"/><circle cx="50" cy="22" r="9" fill="#f1c40f"/></g><g transform="translate(220 210) scale(1.6)"><path d="M22 90V54l-8-12 6-4 8 8V22q0-4 4-4t4 4v20-28q0-4 4-4t4 4v28-24q0-4 4-4t4 4v26-18q0-4 4-4t4 4v42l-6 16z" fill="#16a085"/><rect x="22" y="82" width="36" height="10" fill="#117a65"/></g></svg>
+ghiceste:
+  intrebare: "Care formă e corectă: „Les enfants ___ leurs bottes.”"
+  variante: "a) mettons · b) mettent · c) met"
+  raspuns: |
+    **b)** *Les enfants* = *ils*, deci *ils **mettent***. *Mettons* merge cu *nous*, iar *met* cu *il/elle*.
+sectiuni:
+- id: conjugaison
+  titlu: "La conjugaison"
+  toc: Conjugarea
+  md: |
+    | Pronume | Forma | Exemplu |
+    |---|---|---|
+    | je | *mets* | *Je mets ma robe blanche.* |
+    | tu | *mets* | *Tu mets tes lunettes.* |
+    | il / elle / on | *met* | *Elle met la table.* |
+    | nous | *mettons* | *Nous mettons du sucre dans le café.* |
+    | vous | *mettez* | *Vous mettez vos livres dans le sac.* |
+    | ils / elles | *mettent* | *Ils mettent leurs vêtements.* |
+
+    **Pronunția**: *je mets, tu mets, il met* se pronunță la fel, [mɛ] (ca „me” din „mere”): **t**-ul și **s**-ul de la final nu se aud. La *ils mettent* se aude **t**-ul ([mɛt]), dar **-ent** rămâne mut. Asta e capcana de la test: le auzi la fel, dar le scrii diferit, după pronume.
+
+    [[lab conjugaison]]
+
+    [[mini]]
+- id: formes
+  titlu: "Négation et question"
+  toc: Negativ, întrebare
+  md: |
+    :::cards
+    **forma negativă** *Je **ne** mets **pas** de sel.* După negație, *du, de la, des, un, une* devin **de**.
+    **întrebare cu inversiune** *Mets-tu du sel ?*
+    **întrebare cu est-ce que** *Est-ce que tu mets du sel ?*
+    **întrebare cu intonație** *Tu mets du sel ?* (vocea urcă la final)
+    :::
+
+    [[mini]]
+- id: sens
+  titlu: "Les sens de mettre"
+  toc: Sensurile
+  md: |
+    | Expresia | Ce înseamnă |
+    |---|---|
+    | *mettre un pull, mettre ses gants* | a îmbrăca, a pune pe tine |
+    | *mettre la table* | a pune masa |
+    | *mettre du sucre dans le café* | a pune (a adăuga) |
+    | *mettre une lettre à la poste* | a pune la poștă |
+    | *mettre la télé* | a da drumul la televizor |
+    | *On met deux heures de Paris à Strasbourg.* | facem două ore (a-ți lua timp) |
+
+    Din aceeași familie, cu aceeași conjugare: *permettre* (a permite), *promettre* (a promite), *remettre* (a pune la loc): *je promets, nous promettons, ils permettent*.
+
+    :::box Exemplu rezolvat: înlocuiește cu mettre
+    „Ils **posent** leur sac sous le pupitre.” → *Ils **mettent** leur sac sous le pupitre.*
+
+    „Tu **enfiles** ton manteau.” → *Tu **mets** ton manteau.*
+
+    „Nous **allumons** la télé.” → *Nous **mettons** la télé.*
+
+    Păstrezi persoana (ils, tu, nous) și schimbi doar verbul.
+    :::
+
+    :::ro Mettre în română
+    Româna nu are un singur verb pentru toate sensurile lui *mettre*: spui „a pune” (masa, zahărul), „a îmbrăca” (puloverul) sau „a face” (două ore până la Strasbourg). Când traduci, alegi verbul după context, nu cuvânt cu cuvânt.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**je mets, tu mets, il/elle/on met, nous mettons, vous mettez, ils/elles mettent**."
+- "*mets, mets, met* se pronunță la fel [mɛ]; la *mettent* se aude t-ul, **-ent** e mut."
+- "Negativ: **ne … pas** + **de**: *Je ne mets pas de sel.*"
+- "Întrebare: **Mets-tu…?** / **Est-ce que tu mets…?**"
+- "Sensuri: a îmbrăca, a pune (masa), a adăuga, a-ți lua timp (*mettre une heure*)."
+greseli:
+- ["je met", "*je met**s***"]
+- ["nous metons", "*nous me**tt**ons* (doi t)"]
+- ["ils mettont", "*ils mettent*"]
+- ["Je ne mets pas du sel.", "*Je ne mets pas **de** sel.*"]
+glosar:
+- [mettre, "a pune, a îmbrăca"]
+- [mettre la table, "a pune masa"]
+- [mettre une heure, "a-ți lua o oră (drumul)"]
+- [promettre, "a promite"]
+- [permettre, "a permite"]
+surse:
+- "Manualul de limba franceză pentru clasa a VII-a, Editura Booklet, Unitatea 4, „Je m'entraîne en grammaire: le présent du verbe mettre”."
+linkuri_subsol:
+- [les-accessoires.html, "Lecția anterioară: Les accessoires"]
+- [feminin-adjectifs.html, "Lecția următoare: Le féminin des adjectifs"]
+intrebari:
+- {id: "f4f-m1", at: conjugaison, sec: conjugaison, t: mcq, q: "„Nous ___ nos gants.”", o: ["mettez", "mettons", "metons", "mettent"], a: 1, e: "Nous mettons, cu doi t."}
+- {id: "f4f-m2", at: conjugaison, sec: conjugaison, t: tf, q: "„Je mets” și „il met” se pronunță la fel.", a: true, e: "Consoanele finale t și s nu se aud: [mɛ]."}
+- {id: "f4f-m3", at: formes, sec: formes, t: mcq, q: "Forma negativă corectă:", o: ["Je ne mets pas du sel.", "Je ne mets pas de sel.", "Je mets ne pas de sel.", "Je ne pas mets de sel."], a: 1, e: "Ne … pas, iar du devine de."}
+- {id: "f4f-m4", at: sens, sec: sens, t: mcq, q: "„On met deux heures de Paris à Strasbourg.” Ce înseamnă?", o: ["Punem două ore.", "Facem două ore (drumul durează două ore).", "Plecăm la ora două.", "Avem două ore libere."], a: 1, e: "Mettre + durată = a-ți lua timp."}
+- {id: "f4f-1", at: final, sec: conjugaison, t: match, q: "Asociază subiectul cu verbul.", pairs: [["Vous", "mettez vos chaussures."], ["Elle", "met une nappe sur la table."], ["Ils", "mettent la lettre à la poste."]], e: "Vous mettez, elle met, ils mettent."}
+- {id: "f4f-2", at: final, sec: conjugaison, t: mcq, q: "„Je vais à la piscine, je ___ mon maillot de bain.”", o: ["met", "mets", "mettons", "mettez"], a: 1, e: "Je mets."}
+- {id: "f4f-3", at: final, sec: conjugaison, t: mcq, q: "„En hiver, nous ___ des vêtements chauds.”", o: ["mettent", "mettons", "mettez", "mets"], a: 1, e: "Nous mettons."}
+- {id: "f4f-4", at: final, sec: conjugaison, t: mcq, q: "„En TGV, on ___ deux heures.”", o: ["mets", "met", "mettent", "mettons"], a: 1, e: "On = il: on met."}
+- {id: "f4f-5", at: final, sec: sens, t: mcq, q: "Înlocuiește: „Tu enfiles ton manteau.”", o: ["Tu mets ton manteau.", "Tu met ton manteau.", "Tu mettez ton manteau.", "Tu mettes ton manteau."], a: 0, e: "Tu mets."}
+- {id: "f4f-6", at: final, sec: formes, t: tf, q: "„Est-ce que tu mets du sucre ?” este o întrebare corectă.", a: true, e: "Est-ce que + propoziția obișnuită."}
+- {id: "f4f-7", at: final, sec: sens, t: tf, q: "„Promettre” se conjugă ca „mettre”: nous promettons.", a: true, e: "Aceeași familie, aceeași conjugare."}
+- {id: "f4f-8", at: final, sec: conjugaison, t: mcq, q: "„Les enfants ___ trop de temps pour écrire leurs devoirs.”", o: ["mettons", "mettent", "met", "mettez"], a: 1, e: "Les enfants = ils → mettent."}

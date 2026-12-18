@@ -7759,6 +7759,2255 @@ window.BANK = {
    }
   ]
  },
+ "a-chacun-son-style": {
+  "title": "Recapitulare : À chacun son style",
+  "subject": "Limba franceză",
+  "url": "franceza-7/a-chacun-son-style.html",
+  "q": [
+   {
+    "id": "f4z-m1",
+    "at": "notions",
+    "sec": "notions",
+    "t": "mcq",
+    "q": "Care e corectă?",
+    "o": [
+     "Ce gâteau est plus bon.",
+     "Ce gâteau est meilleur.",
+     "Ce gâteau est le plus bon.",
+     "Ce gâteau est très meilleur."
+    ],
+    "a": 1,
+    "e": "Bon → meilleur."
+   },
+   {
+    "id": "f4z-m2",
+    "at": "notions",
+    "sec": "notions",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "je",
+      "mets"
+     ],
+     [
+      "nous",
+      "mettons"
+     ],
+     [
+      "ils",
+      "mettent"
+     ]
+    ],
+    "e": "Prezentul lui mettre."
+   },
+   {
+    "id": "f4z-m3",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„J'aime jardiner.” → „J'aime ___.”",
+    "o": [
+     "le jardin",
+     "le jardinage",
+     "la jardinière",
+     "jardiner le"
+    ],
+    "a": 1,
+    "e": "Jardiner → le jardinage."
+   },
+   {
+    "id": "f4z-m4",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„Marie est très (compréhensif) ___.”",
+    "o": [
+     "compréhensife",
+     "compréhensive",
+     "compréhensifve",
+     "compréhensif"
+    ],
+    "a": 1,
+    "e": "-f → -ve."
+   },
+   {
+    "id": "f4z-1",
+    "at": "final",
+    "sec": "notions",
+    "t": "mcq",
+    "q": "„Quand il fait froid, je mets un ___ et des ___.”",
+    "o": [
+     "pull … gants",
+     "short … sandales",
+     "débardeur … lunettes de soleil",
+     "maillot … ballerines"
+    ],
+    "a": 0,
+    "e": "Pe frig: pulover și mănuși."
+   },
+   {
+    "id": "f4z-2",
+    "at": "final",
+    "sec": "notions",
+    "t": "mcq",
+    "q": "„Elle adore les bijoux : elle porte toujours des ___.”",
+    "o": [
+     "boucles d'oreilles",
+     "bottes",
+     "gants",
+     "chaussettes"
+    ],
+    "a": 0,
+    "e": "Cerceii sunt bijuterii."
+   },
+   {
+    "id": "f4z-3",
+    "at": "final",
+    "sec": "notions",
+    "t": "mcq",
+    "q": "„Le diamant est la pierre ___ précieuse.”",
+    "o": [
+     "plus",
+     "la plus",
+     "le plus",
+     "très plus"
+    ],
+    "a": 1,
+    "e": "Superlativ relativ: la plus précieuse."
+   },
+   {
+    "id": "f4z-4",
+    "at": "final",
+    "sec": "notions",
+    "t": "mcq",
+    "q": "„La Belgique est ___ grande ___ la France.”",
+    "o": [
+     "plus … que",
+     "moins … que",
+     "aussi … que",
+     "la plus … de"
+    ],
+    "a": 1,
+    "e": "Belgia e mult mai mică decât Franța."
+   },
+   {
+    "id": "f4z-5",
+    "at": "final",
+    "sec": "notions",
+    "t": "mcq",
+    "q": "„Un kilo d'oranges est ___ lourd ___ un kilo de sucre.”",
+    "o": [
+     "plus … que",
+     "aussi … qu'",
+     "moins … que",
+     "très … que"
+    ],
+    "a": 1,
+    "e": "Un kilogram e tot un kilogram: aussi lourd qu'un kilo."
+   },
+   {
+    "id": "f4z-6",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„Vous faites une randonnée, vous ___ vos chaussures de marche.”",
+    "o": [
+     "mettons",
+     "mettez",
+     "mettent",
+     "met"
+    ],
+    "a": 1,
+    "e": "Vous mettez."
+   },
+   {
+    "id": "f4z-7",
+    "at": "final",
+    "sec": "notions",
+    "t": "tf",
+    "q": "„Je n'aime pas les robes” este corect.",
+    "a": true,
+    "e": "După aimer rămâne articolul hotărât."
+   },
+   {
+    "id": "f4z-8",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Sub 80 de puncte, testul din manual spune „Bravo, bon travail !”.",
+    "a": false,
+    "e": "Sub 80: Tu dois améliorer ton travail."
+   }
+  ]
+ },
+ "comparer-qualites": {
+  "title": "Comparer des qualités : plus, aussi, moins … que",
+  "subject": "Limba franceză",
+  "url": "franceza-7/comparer-qualites.html",
+  "q": [
+   {
+    "id": "f4c-m1",
+    "at": "schema",
+    "sec": "schema",
+    "t": "mcq",
+    "q": "„Ce pantalon est ___ cher que ce pull” (=, același preț).",
+    "o": [
+     "plus",
+     "aussi",
+     "moins",
+     "très"
+    ],
+    "a": 1,
+    "e": "Egalitate: aussi … que."
+   },
+   {
+    "id": "f4c-m2",
+    "at": "schema",
+    "sec": "schema",
+    "t": "mcq",
+    "q": "Care e corectă?",
+    "o": [
+     "La jupe est plus court que la robe.",
+     "La jupe est plus courte que la robe.",
+     "La jupe est plus courte comme la robe.",
+     "La jupe est courte plus que la robe."
+    ],
+    "a": 1,
+    "e": "Plus + adj. acordat (courte) + que."
+   },
+   {
+    "id": "f4c-m3",
+    "at": "meilleur",
+    "sec": "meilleur",
+    "t": "mcq",
+    "q": "„Cette pizza est ___ que l'autre.” (mai bună)",
+    "o": [
+     "plus bonne",
+     "meilleur",
+     "meilleure",
+     "plus bon"
+    ],
+    "a": 2,
+    "e": "La pizza: feminin → meilleure."
+   },
+   {
+    "id": "f4c-m4",
+    "at": "exprimer",
+    "sec": "exprimer",
+    "t": "mcq",
+    "q": "Robe 65 €, jean 42 €. „La robe est ___ chère que le jean.”",
+    "o": [
+     "moins",
+     "aussi",
+     "plus",
+     "meilleure"
+    ],
+    "a": 2,
+    "e": "65 > 42: plus chère."
+   },
+   {
+    "id": "f4c-1",
+    "at": "final",
+    "sec": "schema",
+    "t": "tf",
+    "q": "„Moins … que” înseamnă „mai puțin … decât”.",
+    "a": true,
+    "e": "Comparativul de inferioritate."
+   },
+   {
+    "id": "f4c-2",
+    "at": "final",
+    "sec": "schema",
+    "t": "mcq",
+    "q": "„Le pull est aussi chaud ___ anorak.”",
+    "o": [
+     "que un",
+     "qu'un",
+     "comme un",
+     "de un"
+    ],
+    "a": 1,
+    "e": "Que → qu' înainte de vocală."
+   },
+   {
+    "id": "f4c-3",
+    "at": "final",
+    "sec": "meilleur",
+    "t": "tf",
+    "q": "„Plus bon” este o formă corectă.",
+    "a": false,
+    "e": "Se spune meilleur (mai bun)."
+   },
+   {
+    "id": "f4c-4",
+    "at": "final",
+    "sec": "schema",
+    "t": "match",
+    "q": "Potrivește semnul cu structura.",
+    "pairs": [
+     [
+      "+",
+      "plus … que"
+     ],
+     [
+      "=",
+      "aussi … que"
+     ],
+     [
+      "−",
+      "moins … que"
+     ]
+    ],
+    "e": "Cele trei grade ale comparativului."
+   },
+   {
+    "id": "f4c-5",
+    "at": "final",
+    "sec": "schema",
+    "t": "mcq",
+    "q": "„Les baskets sont plus ___ que les souliers.”",
+    "o": [
+     "confortable",
+     "confortables",
+     "confortablement",
+     "confort"
+    ],
+    "a": 1,
+    "e": "Les baskets: plural → confortables."
+   },
+   {
+    "id": "f4c-6",
+    "at": "final",
+    "sec": "exprimer",
+    "t": "mcq",
+    "q": "Veste 80 €, manteau 80 €:",
+    "o": [
+     "La veste est plus chère que le manteau.",
+     "La veste est aussi chère que le manteau.",
+     "La veste est moins chère que le manteau.",
+     "La veste est meilleure que le manteau."
+    ],
+    "a": 1,
+    "e": "Același preț: aussi … que."
+   },
+   {
+    "id": "f4c-7",
+    "at": "final",
+    "sec": "meilleur",
+    "t": "mcq",
+    "q": "„Ce gâteau est ___ bon que tes crêpes.” (mai puțin bun)",
+    "o": [
+     "moins",
+     "meilleur",
+     "plus",
+     "aussi"
+    ],
+    "a": 0,
+    "e": "La inferioritate bon e regulat: moins bon que."
+   },
+   {
+    "id": "f4c-8",
+    "at": "final",
+    "sec": "exprimer",
+    "t": "mcq",
+    "q": "„Je trouve que…” înseamnă:",
+    "o": [
+     "Găsesc că…",
+     "Cred că… / Mi se pare că…",
+     "Caut ceva…",
+     "Am găsit…"
+    ],
+    "a": 1,
+    "e": "Trouver que = a considera, a crede."
+   }
+  ]
+ },
+ "defile-de-mode": {
+  "title": "Projet de classe : le défilé de mode",
+  "subject": "Limba franceză",
+  "url": "franceza-7/defile-de-mode.html",
+  "q": [
+   {
+    "id": "f4k-m1",
+    "at": "projet",
+    "sec": "projet",
+    "t": "mcq",
+    "q": "„Un défilé de mode” este:",
+    "o": [
+     "o paradă de modă",
+     "un magazin de haine",
+     "un model de rochie",
+     "o revistă"
+    ],
+    "a": 0,
+    "e": "Défiler = a defila."
+   },
+   {
+    "id": "f4k-m2",
+    "at": "presenter",
+    "sec": "presenter",
+    "t": "mcq",
+    "q": "Care e corect?",
+    "o": [
+     "une noire veste",
+     "une veste noire",
+     "une veste noir",
+     "un veste noire"
+    ],
+    "a": 1,
+    "e": "Culoarea după substantiv, acordată."
+   },
+   {
+    "id": "f4k-m3",
+    "at": "presenter",
+    "sec": "presenter",
+    "t": "mcq",
+    "q": "Care adjectiv stă ÎNAINTEA substantivului?",
+    "o": [
+     "bleu",
+     "élégant",
+     "petit",
+     "confortable"
+    ],
+    "a": 2,
+    "e": "Un petit sac."
+   },
+   {
+    "id": "f4k-m4",
+    "at": "portfolio",
+    "sec": "portfolio",
+    "t": "mcq",
+    "q": "„Comme chaussures, je mets des ballerines, parce qu'___ sont confortables.”",
+    "o": [
+     "ils",
+     "elles",
+     "il",
+     "elle"
+    ],
+    "a": 1,
+    "e": "Les ballerines: feminin plural → elles."
+   },
+   {
+    "id": "f4k-1",
+    "at": "final",
+    "sec": "presenter",
+    "t": "mcq",
+    "q": "„Des bottes ___” (negre)",
+    "o": [
+     "noir",
+     "noirs",
+     "noires",
+     "noire"
+    ],
+    "a": 2,
+    "e": "Bottes: feminin plural."
+   },
+   {
+    "id": "f4k-2",
+    "at": "final",
+    "sec": "presenter",
+    "t": "mcq",
+    "q": "„Des sandales ___” (portocalii)",
+    "o": [
+     "oranges",
+     "orange",
+     "orangées",
+     "orangeuses"
+    ],
+    "a": 1,
+    "e": "Orange nu se schimbă."
+   },
+   {
+    "id": "f4k-3",
+    "at": "final",
+    "sec": "presenter",
+    "t": "mcq",
+    "q": "Cum continui: „Pour compléter mon look, …”",
+    "o": [
+     "j'ai une montre et un bracelet.",
+     "je préfère le style classique.",
+     "je porte un jean.",
+     "il fait froid."
+    ],
+    "a": 0,
+    "e": "Formula pentru accesorii."
+   },
+   {
+    "id": "f4k-4",
+    "at": "final",
+    "sec": "presenter",
+    "t": "tf",
+    "q": "„Une jolie robe” are adjectivul pus corect înainte.",
+    "a": true,
+    "e": "Joli stă înainte."
+   },
+   {
+    "id": "f4k-5",
+    "at": "final",
+    "sec": "presenter",
+    "t": "match",
+    "q": "Potrivește partea prezentării cu formula.",
+    "pairs": [
+     [
+      "stilul",
+      "Je préfère le style…"
+     ],
+     [
+      "încălțămintea",
+      "Comme chaussures…"
+     ],
+     [
+      "accesoriile",
+      "Pour compléter mon look…"
+     ]
+    ],
+    "e": "Schema prezentării."
+   },
+   {
+    "id": "f4k-6",
+    "at": "final",
+    "sec": "portfolio",
+    "t": "tf",
+    "q": "UNESCO a inclus arta cămășii cu altiță în patrimoniul imaterial în 2022.",
+    "a": true,
+    "e": "Propunere comună România – Republica Moldova."
+   },
+   {
+    "id": "f4k-7",
+    "at": "final",
+    "sec": "presenter",
+    "t": "mcq",
+    "q": "„Un ___ sac à bandoulière” (mare, gros)",
+    "o": [
+     "gros",
+     "grosse",
+     "gras",
+     "grand-gros"
+    ],
+    "a": 0,
+    "e": "Sac: masculin, gros înainte."
+   },
+   {
+    "id": "f4k-8",
+    "at": "final",
+    "sec": "projet",
+    "t": "mcq",
+    "q": "„La musique de fond” este:",
+    "o": [
+     "muzica de fundal",
+     "muzica tare",
+     "fondul clasei",
+     "un instrument"
+    ],
+    "a": 0,
+    "e": "Muzica ce se aude în timpul paradei."
+   }
+  ]
+ },
+ "degres-comparaison": {
+  "title": "Les degrés de comparaison de l'adjectif",
+  "subject": "Limba franceză",
+  "url": "franceza-7/degres-comparaison.html",
+  "q": [
+   {
+    "id": "f4h-m1",
+    "at": "tableau",
+    "sec": "tableau",
+    "t": "mcq",
+    "q": "„Cette robe est ___ jolie de toutes.”",
+    "o": [
+     "plus",
+     "la plus",
+     "le plus",
+     "très plus"
+    ],
+    "a": 1,
+    "e": "Superlativ relativ: la plus … de (robe = feminin)."
+   },
+   {
+    "id": "f4h-m2",
+    "at": "tableau",
+    "sec": "tableau",
+    "t": "match",
+    "q": "Potrivește exemplul cu gradul.",
+    "pairs": [
+     [
+      "très joli",
+      "superlativ absolut"
+     ],
+     [
+      "plus joli que",
+      "comparativ de superioritate"
+     ],
+     [
+      "le moins joli de",
+      "superlativ relativ de inferioritate"
+     ]
+    ],
+    "e": "Tabelul gradelor."
+   },
+   {
+    "id": "f4h-m3",
+    "at": "superlatif",
+    "sec": "superlatif",
+    "t": "mcq",
+    "q": "„L'hiver est la saison ___ de l'année.” (− chaude)",
+    "o": [
+     "la moins chaude",
+     "le moins chaud",
+     "moins chaude",
+     "la plus chaude"
+    ],
+    "a": 0,
+    "e": "La saison: feminin → la moins chaude."
+   },
+   {
+    "id": "f4h-m4",
+    "at": "superlatif",
+    "sec": "superlatif",
+    "t": "mcq",
+    "q": "„C'est ___ film de l'année.” (cel mai bun)",
+    "o": [
+     "le plus bon",
+     "le meilleur",
+     "la meilleure",
+     "très bon"
+    ],
+    "a": 1,
+    "e": "Bon → le meilleur."
+   },
+   {
+    "id": "f4h-m5",
+    "at": "absolu",
+    "sec": "absolu",
+    "t": "mcq",
+    "q": "„Un vent glacial” = un vent…",
+    "o": [
+     "très froid",
+     "très chaud",
+     "très long",
+     "très fort"
+    ],
+    "a": 0,
+    "e": "Glacial = foarte rece."
+   },
+   {
+    "id": "f4h-1",
+    "at": "final",
+    "sec": "superlatif",
+    "t": "mcq",
+    "q": "„Le Louvre est le musée ___ du monde.” (+ visité)",
+    "o": [
+     "plus visité",
+     "le plus visité",
+     "la plus visitée",
+     "très visité"
+    ],
+    "a": 1,
+    "e": "Le musée … le plus visité."
+   },
+   {
+    "id": "f4h-2",
+    "at": "final",
+    "sec": "superlatif",
+    "t": "mcq",
+    "q": "„La baleine bleue est l'animal ___ de la planète.” (+ gros)",
+    "o": [
+     "le plus gros",
+     "la plus grosse",
+     "plus gros",
+     "le moins gros"
+    ],
+    "a": 0,
+    "e": "L'animal e masculin: le plus gros."
+   },
+   {
+    "id": "f4h-3",
+    "at": "final",
+    "sec": "absolu",
+    "t": "mcq",
+    "q": "„Un pays immense” = un pays…",
+    "o": [
+     "très petit",
+     "très grand",
+     "très beau",
+     "très peuplé"
+    ],
+    "a": 1,
+    "e": "Immense = foarte mare."
+   },
+   {
+    "id": "f4h-4",
+    "at": "final",
+    "sec": "absolu",
+    "t": "tf",
+    "q": "„Bien jolie” este un superlativ absolut.",
+    "a": true,
+    "e": "Bien, ca și très, întărește adjectivul."
+   },
+   {
+    "id": "f4h-5",
+    "at": "final",
+    "sec": "tableau",
+    "t": "mcq",
+    "q": "Mont Blanc 4 805 m, Kilimandjaro 5 895 m. „Le mont Blanc est ___ haut que le Kilimandjaro.”",
+    "o": [
+     "plus",
+     "aussi",
+     "moins",
+     "le plus"
+    ],
+    "a": 2,
+    "e": "4 805 < 5 895: moins haut."
+   },
+   {
+    "id": "f4h-6",
+    "at": "final",
+    "sec": "tableau",
+    "t": "mcq",
+    "q": "Avion 900 km/h, TGV 320 km/h. „L'avion est ___ rapide que le TGV.”",
+    "o": [
+     "moins",
+     "aussi",
+     "plus",
+     "très"
+    ],
+    "a": 2,
+    "e": "900 > 320: plus rapide."
+   },
+   {
+    "id": "f4h-7",
+    "at": "final",
+    "sec": "superlatif",
+    "t": "tf",
+    "q": "„L'Océanie est le plus petit des six continents” e un superlativ relativ.",
+    "a": true,
+    "e": "Le plus + adjectiv + de."
+   },
+   {
+    "id": "f4h-8",
+    "at": "final",
+    "sec": "tableau",
+    "t": "mcq",
+    "q": "Scooter 1 000 €, moto 4 000 €. „Le scooter est ___ cher que la moto.”",
+    "o": [
+     "plus",
+     "moins",
+     "aussi",
+     "le moins"
+    ],
+    "a": 1,
+    "e": "1 000 < 4 000: moins cher."
+   }
+  ]
+ },
+ "feminin-adjectifs": {
+  "title": "Le féminin des adjectifs",
+  "subject": "Limba franceză",
+  "url": "franceza-7/feminin-adjectifs.html",
+  "q": [
+   {
+    "id": "f4g-m1",
+    "at": "regle",
+    "sec": "regle",
+    "t": "mcq",
+    "q": "„un pantalon court” → „une jupe ___”",
+    "o": [
+     "court",
+     "courte",
+     "courtte",
+     "courtes"
+    ],
+    "a": 1,
+    "e": "Regula generală: + e."
+   },
+   {
+    "id": "f4g-m2",
+    "at": "regle",
+    "sec": "regle",
+    "t": "tf",
+    "q": "„Large” are aceeași formă la masculin și la feminin.",
+    "a": true,
+    "e": "Se termină deja în -e."
+   },
+   {
+    "id": "f4g-m3",
+    "at": "particuliers",
+    "sec": "particuliers",
+    "t": "match",
+    "q": "Potrivește masculinul cu femininul.",
+    "pairs": [
+     [
+      "sportif",
+      "sportive"
+     ],
+     [
+      "précieux",
+      "précieuse"
+     ],
+     [
+      "léger",
+      "légère"
+     ]
+    ],
+    "e": "-f → -ve, -x → -se, -er → -ère."
+   },
+   {
+    "id": "f4g-m4",
+    "at": "particuliers",
+    "sec": "particuliers",
+    "t": "mcq",
+    "q": "Femininul lui „bon”:",
+    "o": [
+     "bone",
+     "bonne",
+     "bonte",
+     "bonnée"
+    ],
+    "a": 1,
+    "e": "Consoana n se dublează: bonne."
+   },
+   {
+    "id": "f4g-m5",
+    "at": "accord",
+    "sec": "accord",
+    "t": "mcq",
+    "q": "Intrusul: „une boisson : sucré / délicieuse / amère”",
+    "o": [
+     "sucré",
+     "délicieuse",
+     "amère"
+    ],
+    "a": 0,
+    "e": "Forma de feminin e sucrée."
+   },
+   {
+    "id": "f4g-1",
+    "at": "final",
+    "sec": "particuliers",
+    "t": "mcq",
+    "q": "„Ma copine Sandrine est une fille ___.” (gentil)",
+    "o": [
+     "gentile",
+     "gentille",
+     "gentil",
+     "gentilles"
+    ],
+    "a": 1,
+    "e": "-il → -ille."
+   },
+   {
+    "id": "f4g-2",
+    "at": "final",
+    "sec": "particuliers",
+    "t": "mcq",
+    "q": "„Marie est très ___.” (généreux)",
+    "o": [
+     "généreuxe",
+     "généreuse",
+     "généreusse",
+     "généreux"
+    ],
+    "a": 1,
+    "e": "-x → -se."
+   },
+   {
+    "id": "f4g-3",
+    "at": "final",
+    "sec": "particuliers",
+    "t": "mcq",
+    "q": "„Cette robe est ___, mais elle est très chère.” (beau)",
+    "o": [
+     "beaue",
+     "belle",
+     "bele",
+     "beau"
+    ],
+    "a": 1,
+    "e": "Beau → belle (formă specială)."
+   },
+   {
+    "id": "f4g-4",
+    "at": "final",
+    "sec": "particuliers",
+    "t": "mcq",
+    "q": "„Luc porte une ___ écharpe en laine.” (gros)",
+    "o": [
+     "grose",
+     "grosse",
+     "gros",
+     "grosses"
+    ],
+    "a": 1,
+    "e": "Gros → grosse."
+   },
+   {
+    "id": "f4g-5",
+    "at": "final",
+    "sec": "particuliers",
+    "t": "tf",
+    "q": "„Compréhensif” face femininul „compréhensive”.",
+    "a": true,
+    "e": "-f → -ve."
+   },
+   {
+    "id": "f4g-6",
+    "at": "final",
+    "sec": "particuliers",
+    "t": "mcq",
+    "q": "„un pays étranger” → „une langue ___”",
+    "o": [
+     "étrangère",
+     "étrangere",
+     "étrangèrre",
+     "étranger"
+    ],
+    "a": 0,
+    "e": "-er → -ère, cu accent grav."
+   },
+   {
+    "id": "f4g-7",
+    "at": "final",
+    "sec": "regle",
+    "t": "tf",
+    "q": "La „petit / petite”, consoana t se aude doar la feminin.",
+    "a": true,
+    "e": "La masculin, t-ul final e mut."
+   },
+   {
+    "id": "f4g-8",
+    "at": "final",
+    "sec": "particuliers",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "blanc",
+      "blanche"
+     ],
+     [
+      "long",
+      "longue"
+     ],
+     [
+      "nouveau",
+      "nouvelle"
+     ]
+    ],
+    "e": "Forme speciale, de învățat pe de rost."
+   }
+  ]
+ },
+ "gouts-preferences": {
+  "title": "Exprimer ses goûts et ses préférences",
+  "subject": "Limba franceză",
+  "url": "franceza-7/gouts-preferences.html",
+  "q": [
+   {
+    "id": "f4b-m1",
+    "at": "echelle",
+    "sec": "echelle",
+    "t": "mcq",
+    "q": "Care exprimă cel mai puternic că îți place ceva?",
+    "o": [
+     "J'aime bien",
+     "J'adore",
+     "J'aime beaucoup",
+     "Je n'aime pas beaucoup"
+    ],
+    "a": 1,
+    "e": "J'adore e treapta cea mai de sus."
+   },
+   {
+    "id": "f4b-m2",
+    "at": "echelle",
+    "sec": "echelle",
+    "t": "mcq",
+    "q": "„Nu-mi plac deloc” se spune:",
+    "o": [
+     "Je n'aime pas beaucoup",
+     "Je n'aime pas du tout",
+     "Je n'aime du tout pas",
+     "J'aime pas tout"
+    ],
+    "a": 1,
+    "e": "Ne … pas du tout = deloc."
+   },
+   {
+    "id": "f4b-m3",
+    "at": "preferer",
+    "sec": "preferer",
+    "t": "mcq",
+    "q": "Completează: „Tu ___ le bleu ou le vert ?”",
+    "o": [
+     "préférez",
+     "préfères",
+     "préferes",
+     "préfère"
+    ],
+    "a": 1,
+    "e": "Tu préfères, cu è."
+   },
+   {
+    "id": "f4b-m4",
+    "at": "article",
+    "sec": "article",
+    "t": "mcq",
+    "q": "Care propoziție e corectă?",
+    "o": [
+     "Je n'aime pas de bottes.",
+     "Je n'aime pas les bottes.",
+     "Je n'aime pas des bottes.",
+     "Je n'aime pas bottes."
+    ],
+    "a": 1,
+    "e": "După aimer, articolul hotărât rămâne la negativ."
+   },
+   {
+    "id": "f4b-m5",
+    "at": "article",
+    "sec": "article",
+    "t": "match",
+    "q": "Potrivește verbul cu substantivul.",
+    "pairs": [
+     [
+      "lire",
+      "la lecture"
+     ],
+     [
+      "peindre",
+      "la peinture"
+     ],
+     [
+      "jardiner",
+      "le jardinage"
+     ]
+    ],
+    "e": "Substantivele-pereche din exercițiul manualului."
+   },
+   {
+    "id": "f4b-1",
+    "at": "final",
+    "sec": "echelle",
+    "t": "tf",
+    "q": "„Je déteste les cravates” înseamnă că îți plac mult cravatele.",
+    "a": false,
+    "e": "Je déteste = nu suport."
+   },
+   {
+    "id": "f4b-2",
+    "at": "final",
+    "sec": "article",
+    "t": "mcq",
+    "q": "Transformă: „J'adore danser.”",
+    "o": [
+     "J'adore la danse.",
+     "J'adore le danseur.",
+     "J'adore danse.",
+     "J'adore de danser."
+    ],
+    "a": 0,
+    "e": "Danser → la danse."
+   },
+   {
+    "id": "f4b-3",
+    "at": "final",
+    "sec": "article",
+    "t": "mcq",
+    "q": "Transformă: „Je n'aime pas du tout dessiner.”",
+    "o": [
+     "… le dessin.",
+     "… la dessine.",
+     "… de dessin.",
+     "… le dessinateur."
+    ],
+    "a": 0,
+    "e": "Dessiner → le dessin."
+   },
+   {
+    "id": "f4b-4",
+    "at": "final",
+    "sec": "preferer",
+    "t": "mcq",
+    "q": "„Ma couleur ___, c'est le vert.”",
+    "o": [
+     "préféré",
+     "préférée",
+     "préfère",
+     "préférer"
+    ],
+    "a": 1,
+    "e": "La couleur e feminin: préférée."
+   },
+   {
+    "id": "f4b-5",
+    "at": "final",
+    "sec": "echelle",
+    "t": "match",
+    "q": "Potrivește expresia cu traducerea.",
+    "pairs": [
+     [
+      "J'aime beaucoup",
+      "Îmi place mult"
+     ],
+     [
+      "Je n'aime pas beaucoup",
+      "Nu prea îmi place"
+     ],
+     [
+      "Je déteste",
+      "Nu suport"
+     ]
+    ],
+    "e": "Treptele scării gusturilor."
+   },
+   {
+    "id": "f4b-6",
+    "at": "final",
+    "sec": "preferer",
+    "t": "tf",
+    "q": "„Elle te va très bien” înseamnă „Îți vine foarte bine”.",
+    "a": true,
+    "e": "Aller bien à quelqu'un = a-i veni bine (o haină)."
+   },
+   {
+    "id": "f4b-7",
+    "at": "final",
+    "sec": "article",
+    "t": "mcq",
+    "q": "Care e corectă?",
+    "o": [
+     "J'aime la lire.",
+     "J'aime lire.",
+     "J'aime de lire.",
+     "J'aime à lecture."
+    ],
+    "a": 1,
+    "e": "Aimer + infinitiv fără articol."
+   },
+   {
+    "id": "f4b-8",
+    "at": "final",
+    "sec": "echelle",
+    "t": "tf",
+    "q": "La negativ, „ne” se scrie „n'” înaintea unei vocale: „Je n'aime pas”.",
+    "a": true,
+    "e": "Ne → n' înainte de vocală (aime)."
+   }
+  ]
+ },
+ "grands-magasins": {
+  "title": "Je m'informe : le chic à la française",
+  "subject": "Limba franceză",
+  "url": "franceza-7/grands-magasins.html",
+  "q": [
+   {
+    "id": "f4j-m1",
+    "at": "galeries",
+    "sec": "galeries",
+    "t": "mcq",
+    "q": "Pe ce bulevard se află Galeries Lafayette?",
+    "o": [
+     "boulevard Saint-Germain",
+     "boulevard Haussmann",
+     "avenue des Champs-Élysées",
+     "rue de Rivoli"
+    ],
+    "a": 1,
+    "e": "Boulevard Haussmann, lângă Operă."
+   },
+   {
+    "id": "f4j-m2",
+    "at": "galeries",
+    "sec": "galeries",
+    "t": "tf",
+    "q": "Cupola Galeriilor Lafayette a fost inaugurată în 1912.",
+    "a": true,
+    "e": "Înaltă de 43 m."
+   },
+   {
+    "id": "f4j-m3",
+    "at": "printemps",
+    "sec": "printemps",
+    "t": "mcq",
+    "q": "Pentru ce e celebru Printemps?",
+    "o": [
+     "parcarea subterană",
+     "vitrinele animate de Crăciun",
+     "cinematograful",
+     "terenul de sport"
+    ],
+    "a": 1,
+    "e": "Les vitrines animées."
+   },
+   {
+    "id": "f4j-m4",
+    "at": "styles",
+    "sec": "styles",
+    "t": "mcq",
+    "q": "Ce stil e inspirat de moda anilor 2000?",
+    "o": [
+     "bohème chic",
+     "Y2K",
+     "preppy",
+     "urbain"
+    ],
+    "a": 1,
+    "e": "Y2K = Year 2000."
+   },
+   {
+    "id": "f4j-m5",
+    "at": "createurs",
+    "sec": "createurs",
+    "t": "mcq",
+    "q": "Cine a creat „la petite robe noire”?",
+    "o": [
+     "Christian Dior",
+     "Coco Chanel",
+     "Yves Saint Laurent",
+     "Théophile Bader"
+    ],
+    "a": 1,
+    "e": "Coco Chanel, 1926."
+   },
+   {
+    "id": "f4j-1",
+    "at": "final",
+    "sec": "printemps",
+    "t": "tf",
+    "q": "Ambele magazine au fost fondate în secolul al XIX-lea.",
+    "a": true,
+    "e": "Printemps 1865, Galeries Lafayette 1893."
+   },
+   {
+    "id": "f4j-2",
+    "at": "final",
+    "sec": "printemps",
+    "t": "tf",
+    "q": "Ambele magazine sunt monumente istorice.",
+    "a": true,
+    "e": "Caracteristică comună din exercițiul manualului."
+   },
+   {
+    "id": "f4j-3",
+    "at": "final",
+    "sec": "styles",
+    "t": "match",
+    "q": "Asociază piesa cu stilul.",
+    "pairs": [
+     [
+      "jupe à carreaux",
+      "le style écolier"
+     ],
+     [
+      "sweat extralarge",
+      "le style urbain"
+     ],
+     [
+      "robe longue",
+      "le bohème chic"
+     ]
+    ],
+    "e": "Piese tipice fiecărui stil."
+   },
+   {
+    "id": "f4j-4",
+    "at": "final",
+    "sec": "styles",
+    "t": "mcq",
+    "q": "„Un T-shirt uni, un jean et des baskets” descrie stilul:",
+    "o": [
+     "décontracté",
+     "Y2K",
+     "bohème chic",
+     "preppy"
+    ],
+    "a": 0,
+    "e": "Simplu și comod: décontracté."
+   },
+   {
+    "id": "f4j-5",
+    "at": "final",
+    "sec": "styles",
+    "t": "mcq",
+    "q": "„Une cravate à rayures” ține de stilul:",
+    "o": [
+     "urbain",
+     "écolier / preppy",
+     "bohème chic",
+     "Y2K"
+    ],
+    "a": 1,
+    "e": "Ca la uniforma școlară."
+   },
+   {
+    "id": "f4j-6",
+    "at": "final",
+    "sec": "createurs",
+    "t": "match",
+    "q": "Potrivește creatorul cu piesa.",
+    "pairs": [
+     [
+      "Christian Dior",
+      "le New Look (1947)"
+     ],
+     [
+      "Yves Saint Laurent",
+      "le smoking pour femmes (1966)"
+     ],
+     [
+      "Coco Chanel",
+      "la petite robe noire (1926)"
+     ]
+    ],
+    "e": "Trei momente din istoria modei."
+   },
+   {
+    "id": "f4j-7",
+    "at": "final",
+    "sec": "galeries",
+    "t": "mcq",
+    "q": "Ce se vinde la Galeries Lafayette?",
+    "o": [
+     "doar mobilă",
+     "modă, accesorii, produse de frumusețe",
+     "doar cărți",
+     "mașini"
+    ],
+    "a": 1,
+    "e": "Mode et accessoires, produits de beauté…"
+   },
+   {
+    "id": "f4j-8",
+    "at": "final",
+    "sec": "styles",
+    "t": "tf",
+    "q": "„Lunettes de soleil fumées” sunt un accesoriu tipic stilului Y2K.",
+    "a": true,
+    "e": "Ochelarii fumurii, moda anilor 2000."
+   }
+  ]
+ },
+ "les-accessoires": {
+  "title": "Les accessoires",
+  "subject": "Limba franceză",
+  "url": "franceza-7/les-accessoires.html",
+  "q": [
+   {
+    "id": "f4e-m1",
+    "at": "categories",
+    "sec": "categories",
+    "t": "match",
+    "q": "Potrivește cuvântul cu categoria.",
+    "pairs": [
+     [
+      "la casquette",
+      "coiffure"
+     ],
+     [
+      "les bottes",
+      "chaussures"
+     ],
+     [
+      "la bague",
+      "bijou"
+     ]
+    ],
+    "e": "Pe cap, în picioare, pe deget."
+   },
+   {
+    "id": "f4e-m2",
+    "at": "categories",
+    "sec": "categories",
+    "t": "mcq",
+    "q": "Care NU este bijuterie?",
+    "o": [
+     "le collier",
+     "le bracelet",
+     "la ceinture",
+     "la broche"
+    ],
+    "a": 2,
+    "e": "La ceinture = cureaua."
+   },
+   {
+    "id": "f4e-m3",
+    "at": "ou",
+    "sec": "ou",
+    "t": "mcq",
+    "q": "„Il regarde ___ pour savoir l'heure.”",
+    "o": [
+     "sa bague",
+     "sa montre",
+     "son bonnet",
+     "sa cravate"
+    ],
+    "a": 1,
+    "e": "Une montre = ceas de mână."
+   },
+   {
+    "id": "f4e-m4",
+    "at": "decrire",
+    "sec": "decrire",
+    "t": "mcq",
+    "q": "Intrusul: écharpe – foulard – lunettes – châle",
+    "o": [
+     "écharpe",
+     "foulard",
+     "lunettes",
+     "châle"
+    ],
+    "a": 2,
+    "e": "Celelalte se poartă în jurul gâtului/umerilor."
+   },
+   {
+    "id": "f4e-1",
+    "at": "final",
+    "sec": "ou",
+    "t": "mcq",
+    "q": "„Elle porte ___ autour de la taille.”",
+    "o": [
+     "un chapeau",
+     "une ceinture",
+     "un collier",
+     "des gants"
+    ],
+    "a": 1,
+    "e": "Cureaua, în jurul taliei."
+   },
+   {
+    "id": "f4e-2",
+    "at": "final",
+    "sec": "ou",
+    "t": "mcq",
+    "q": "„Comme il fait très froid, elle met ___.”",
+    "o": [
+     "ses gants",
+     "ses sandales",
+     "ses lunettes de soleil",
+     "son maillot"
+    ],
+    "a": 0,
+    "e": "Mănușile, pe frig."
+   },
+   {
+    "id": "f4e-3",
+    "at": "final",
+    "sec": "categories",
+    "t": "tf",
+    "q": "„Les baskets” sunt încălțăminte.",
+    "a": true,
+    "e": "Adidași: chaussures."
+   },
+   {
+    "id": "f4e-4",
+    "at": "final",
+    "sec": "categories",
+    "t": "mcq",
+    "q": "Pluralul lui „un bijou”:",
+    "o": [
+     "des bijous",
+     "des bijoux",
+     "des bijou",
+     "des bijeaux"
+    ],
+    "a": 1,
+    "e": "Bijou → bijoux, cu x."
+   },
+   {
+    "id": "f4e-5",
+    "at": "final",
+    "sec": "ou",
+    "t": "match",
+    "q": "Unde porți?",
+    "pairs": [
+     [
+      "une bague",
+      "au doigt"
+     ],
+     [
+      "un collier",
+      "autour du cou"
+     ],
+     [
+      "un bonnet",
+      "sur la tête"
+     ]
+    ],
+    "e": "Deget, gât, cap."
+   },
+   {
+    "id": "f4e-6",
+    "at": "final",
+    "sec": "decrire",
+    "t": "mcq",
+    "q": "Intrusul: gants – collants – bas – chaussettes",
+    "o": [
+     "gants",
+     "collants",
+     "bas",
+     "chaussettes"
+    ],
+    "a": 0,
+    "e": "Mănușile se pun pe mâini; restul pe picioare."
+   },
+   {
+    "id": "f4e-7",
+    "at": "final",
+    "sec": "ou",
+    "t": "tf",
+    "q": "„Une montre” este un ceas de perete.",
+    "a": false,
+    "e": "Ceas de mână; cel de perete e une horloge."
+   },
+   {
+    "id": "f4e-8",
+    "at": "final",
+    "sec": "categories",
+    "t": "mcq",
+    "q": "„Il assortit ___ à son costume noir.”",
+    "o": [
+     "une casquette",
+     "une cravate",
+     "des ballerines",
+     "un bonnet"
+    ],
+    "a": 1,
+    "e": "Cravata merge cu costumul."
+   }
+  ]
+ },
+ "les-vetements": {
+  "title": "Les vêtements",
+  "subject": "Limba franceză",
+  "url": "franceza-7/les-vetements.html",
+  "q": [
+   {
+    "id": "f4d-m1",
+    "at": "noms",
+    "sec": "noms",
+    "t": "mcq",
+    "q": "Care articol e corect?",
+    "o": [
+     "un robe",
+     "une pantalon",
+     "une jupe",
+     "un veste"
+    ],
+    "a": 2,
+    "e": "Une jupe; corect și: une robe, un pantalon, une veste."
+   },
+   {
+    "id": "f4d-m2",
+    "at": "noms",
+    "sec": "noms",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "un manteau",
+      "palton"
+     ],
+     [
+      "un pull",
+      "pulover"
+     ],
+     [
+      "une chemise",
+      "cămașă"
+     ]
+    ],
+    "e": "Vocabularul de bază."
+   },
+   {
+    "id": "f4d-m3",
+    "at": "details",
+    "sec": "details",
+    "t": "mcq",
+    "q": "„Une jupe à rayures” este o fustă:",
+    "o": [
+     "cu flori",
+     "în carouri",
+     "cu dungi",
+     "plisată"
+    ],
+    "a": 2,
+    "e": "À rayures = cu dungi."
+   },
+   {
+    "id": "f4d-m4",
+    "at": "occasions",
+    "sec": "occasions",
+    "t": "mcq",
+    "q": "„Il fait chaud.” Ce pui?",
+    "o": [
+     "un manteau",
+     "un débardeur",
+     "un anorak",
+     "un pull à col roulé"
+    ],
+    "a": 1,
+    "e": "Maieul e pentru zile calde."
+   },
+   {
+    "id": "f4d-1",
+    "at": "final",
+    "sec": "noms",
+    "t": "tf",
+    "q": "„Le costume est un vêtement d'homme.”",
+    "a": true,
+    "e": "Costumul e bărbătesc; taiorul e pentru femei."
+   },
+   {
+    "id": "f4d-2",
+    "at": "final",
+    "sec": "occasions",
+    "t": "tf",
+    "q": "„Le débardeur a des manches longues.”",
+    "a": false,
+    "e": "Maieul nu are mâneci."
+   },
+   {
+    "id": "f4d-3",
+    "at": "final",
+    "sec": "noms",
+    "t": "tf",
+    "q": "„Le jogging est un survêtement.”",
+    "a": true,
+    "e": "Ambele înseamnă trening."
+   },
+   {
+    "id": "f4d-4",
+    "at": "final",
+    "sec": "details",
+    "t": "mcq",
+    "q": "„Des souliers à talons hauts” sunt:",
+    "o": [
+     "pantofi cu toc înalt",
+     "pantofi fără toc",
+     "cizme înalte",
+     "papuci"
+    ],
+    "a": 0,
+    "e": "Talon = toc; haut = înalt."
+   },
+   {
+    "id": "f4d-5",
+    "at": "final",
+    "sec": "details",
+    "t": "mcq",
+    "q": "Care e corect?",
+    "o": [
+     "une robe blanc",
+     "une robe blanche",
+     "une blanche robe",
+     "un robe blanc"
+    ],
+    "a": 1,
+    "e": "Culoarea după substantiv, acordată: blanche."
+   },
+   {
+    "id": "f4d-6",
+    "at": "final",
+    "sec": "occasions",
+    "t": "mcq",
+    "q": "„Clara va à la plage.” Ce ia?",
+    "o": [
+     "son maillot de bain",
+     "son manteau",
+     "son tailleur",
+     "son pull-over"
+    ],
+    "a": 0,
+    "e": "La plajă: costumul de baie."
+   },
+   {
+    "id": "f4d-7",
+    "at": "final",
+    "sec": "details",
+    "t": "match",
+    "q": "Potrivește detaliul.",
+    "pairs": [
+     [
+      "à col roulé",
+      "cu guler înalt"
+     ],
+     [
+      "à manches courtes",
+      "cu mâneci scurte"
+     ],
+     [
+      "à plis",
+      "plisată"
+     ]
+    ],
+    "e": "Detaliile se leagă cu à."
+   },
+   {
+    "id": "f4d-8",
+    "at": "final",
+    "sec": "noms",
+    "t": "mcq",
+    "q": "„Un jean” înseamnă:",
+    "o": [
+     "o pereche de blugi",
+     "o geacă de blugi",
+     "un tricou",
+     "o salopetă"
+    ],
+    "a": 0,
+    "e": "În franceză e singular: un jean."
+   }
+  ]
+ },
+ "lire-la-mode": {
+  "title": "Je lis et je comprends : la mode des ados",
+  "subject": "Limba franceză",
+  "url": "franceza-7/lire-la-mode.html",
+  "q": [
+   {
+    "id": "f4i-m1",
+    "at": "strategie",
+    "sec": "strategie",
+    "t": "mcq",
+    "q": "Textul nu spune nimic despre un lucru. Răspunsul corect e:",
+    "o": [
+     "Vrai",
+     "Faux",
+     "On ne sait pas"
+    ],
+    "a": 2,
+    "e": "On ne sait pas = nu se știe din text."
+   },
+   {
+    "id": "f4i-m2",
+    "at": "texte-a",
+    "sec": "texte-a",
+    "t": "tf",
+    "q": "Tatăl Marei cumpără trei sacouri.",
+    "a": false,
+    "e": "Le probează (essaie), dar nu cumpără nimic."
+   },
+   {
+    "id": "f4i-m3",
+    "at": "texte-a",
+    "sec": "texte-a",
+    "t": "mcq",
+    "q": "De ce preferă Mara magazinele second-hand?",
+    "o": [
+     "Sunt mai aproape.",
+     "Sunt mai ieftine și mai originale.",
+     "Au haine noi.",
+     "Sunt deschise duminica."
+    ],
+    "a": 1,
+    "e": "C'est moins cher et plus original."
+   },
+   {
+    "id": "f4i-m4",
+    "at": "texte-b",
+    "sec": "texte-b",
+    "t": "mcq",
+    "q": "„Ça m'est égal” înseamnă:",
+    "o": [
+     "Sunt egal cu el.",
+     "Mi-e indiferent.",
+     "Îmi place la fel.",
+     "E corect."
+    ],
+    "a": 1,
+    "e": "Expresie pentru indiferență."
+   },
+   {
+    "id": "f4i-1",
+    "at": "final",
+    "sec": "texte-a",
+    "t": "mcq",
+    "q": "Câte etaje are magazinul, după textul A?",
+    "o": [
+     "trei",
+     "cinci",
+     "șapte",
+     "zece"
+    ],
+    "a": 2,
+    "e": "Il a sept étages."
+   },
+   {
+    "id": "f4i-2",
+    "at": "final",
+    "sec": "texte-a",
+    "t": "mcq",
+    "q": "„Mara achète des sandales.”",
+    "o": [
+     "Vrai",
+     "Faux",
+     "On ne sait pas"
+    ],
+    "a": 1,
+    "e": "Faux: cumpără un tricou și o șapcă; textul spune ce cumpără."
+   },
+   {
+    "id": "f4i-3",
+    "at": "final",
+    "sec": "texte-a",
+    "t": "mcq",
+    "q": "„Le père de Mara aime faire du shopping.”",
+    "o": [
+     "Vrai",
+     "Faux",
+     "On ne sait pas"
+    ],
+    "a": 2,
+    "e": "Textul spune doar că găsește prețurile prea mari."
+   },
+   {
+    "id": "f4i-4",
+    "at": "final",
+    "sec": "texte-b",
+    "t": "match",
+    "q": "Qui…?",
+    "pairs": [
+     [
+      "porte les pulls de son frère",
+      "Mathis"
+     ],
+     [
+      "suit toujours la mode",
+      "Inès"
+     ],
+     [
+      "aime la bonne qualité",
+      "les deux"
+     ]
+    ],
+    "e": "Verifică ambii vorbitori."
+   },
+   {
+    "id": "f4i-5",
+    "at": "final",
+    "sec": "texte-b",
+    "t": "tf",
+    "q": "Inès adoră hainele foarte largi.",
+    "a": false,
+    "e": "Je n'aime pas les vêtements trop larges."
+   },
+   {
+    "id": "f4i-6",
+    "at": "final",
+    "sec": "texte-b",
+    "t": "mcq",
+    "q": "„Des vêtements d'occasion” sunt haine:",
+    "o": [
+     "pentru ocazii speciale",
+     "la mâna a doua",
+     "de firmă",
+     "foarte scumpe"
+    ],
+    "a": 1,
+    "e": "D'occasion = folosite, second-hand."
+   },
+   {
+    "id": "f4i-7",
+    "at": "final",
+    "sec": "texte-a",
+    "t": "mcq",
+    "q": "„Il n'achète rien” înseamnă:",
+    "o": [
+     "Cumpără totul.",
+     "Nu cumpără nimic.",
+     "Cumpără puțin.",
+     "Cumpără din nou."
+    ],
+    "a": 1,
+    "e": "Ne … rien = nimic."
+   },
+   {
+    "id": "f4i-8",
+    "at": "final",
+    "sec": "strategie",
+    "t": "tf",
+    "q": "La „Qui…?”, răspunsul poate fi „les deux”.",
+    "a": true,
+    "e": "Când ambii vorbitori spun același lucru."
+   }
+  ]
+ },
+ "parler-de-mode": {
+  "title": "Je repère : parler de mode et de style",
+  "subject": "Limba franceză",
+  "url": "franceza-7/parler-de-mode.html",
+  "q": [
+   {
+    "id": "f4a-m1",
+    "at": "dialogue",
+    "sec": "dialogue",
+    "t": "tf",
+    "q": "Hugo spune că îl interesează foarte mult moda.",
+    "a": false,
+    "e": "„Pas vraiment”: nu prea; el poartă ce e comod."
+   },
+   {
+    "id": "f4a-m2",
+    "at": "dialogue",
+    "sec": "dialogue",
+    "t": "mcq",
+    "q": "„Je déteste les chemises à carreaux.” Ce nu îi place lui Hugo?",
+    "o": [
+     "adidașii",
+     "cămășile în carouri",
+     "blugii",
+     "hanoracele"
+    ],
+    "a": 1,
+    "e": "Une chemise = o cămașă; à carreaux = în carouri."
+   },
+   {
+    "id": "f4a-m3",
+    "at": "mots",
+    "sec": "mots",
+    "t": "match",
+    "q": "Potrivește stilul cu ținuta.",
+    "pairs": [
+     [
+      "décontracté",
+      "blugi, tricou, adidași"
+     ],
+     [
+      "élégant",
+      "rochie de seară, costum"
+     ],
+     [
+      "sportif",
+      "trening, hanorac"
+     ]
+    ],
+    "e": "Décontracté = lejer; élégant = pentru ocazii; sportif = pentru mișcare."
+   },
+   {
+    "id": "f4a-m4",
+    "at": "mots",
+    "sec": "mots",
+    "t": "mcq",
+    "q": "„Une tenue” înseamnă:",
+    "o": [
+     "o ținută",
+     "o tunică",
+     "o întâlnire",
+     "un magazin"
+    ],
+    "a": 0,
+    "e": "Une tenue = toate hainele purtate împreună."
+   },
+   {
+    "id": "f4a-m5",
+    "at": "exprimer",
+    "sec": "exprimer",
+    "t": "mcq",
+    "q": "Care adverb înseamnă „uneori”?",
+    "o": [
+     "toujours",
+     "jamais",
+     "parfois",
+     "d'habitude"
+    ],
+    "a": 2,
+    "e": "Parfois = uneori."
+   },
+   {
+    "id": "f4a-1",
+    "at": "final",
+    "sec": "mots",
+    "t": "mcq",
+    "q": "„Être à l'aise dans ses vêtements” înseamnă:",
+    "o": [
+     "a fi la modă",
+     "a te simți comod în haine",
+     "a avea multe haine",
+     "a-ți schimba hainele"
+    ],
+    "a": 1,
+    "e": "À l'aise = comod, bine."
+   },
+   {
+    "id": "f4a-2",
+    "at": "final",
+    "sec": "mots",
+    "t": "tf",
+    "q": "„Un look branché” este un stil la modă.",
+    "a": true,
+    "e": "Branché = la modă, „cool”."
+   },
+   {
+    "id": "f4a-3",
+    "at": "final",
+    "sec": "exprimer",
+    "t": "mcq",
+    "q": "Completează: „Je ne mets jamais ___ jupe.”",
+    "o": [
+     "une",
+     "de",
+     "la",
+     "des"
+    ],
+    "a": 1,
+    "e": "După negație, articolul nehotărât devine de."
+   },
+   {
+    "id": "f4a-4",
+    "at": "final",
+    "sec": "exprimer",
+    "t": "match",
+    "q": "Potrivește adverbul cu sensul.",
+    "pairs": [
+     [
+      "toujours",
+      "mereu"
+     ],
+     [
+      "d'habitude",
+      "de obicei"
+     ],
+     [
+      "presque jamais",
+      "aproape niciodată"
+     ]
+    ],
+    "e": "Adverbele de frecvență, de la mereu la niciodată."
+   },
+   {
+    "id": "f4a-5",
+    "at": "final",
+    "sec": "mots",
+    "t": "mcq",
+    "q": "Ce verb folosești în „Je ___ un pull parce qu'il fait froid”?",
+    "o": [
+     "mets",
+     "aime",
+     "suis",
+     "vais"
+    ],
+    "a": 0,
+    "e": "Mettre = a pune pe tine: je mets un pull."
+   },
+   {
+    "id": "f4a-6",
+    "at": "final",
+    "sec": "exprimer",
+    "t": "tf",
+    "q": "În Franța, „le collège” este liceul.",
+    "a": false,
+    "e": "Le collège = gimnaziul; liceul = le lycée."
+   },
+   {
+    "id": "f4a-7",
+    "at": "final",
+    "sec": "dialogue",
+    "t": "mcq",
+    "q": "„Pour choisir, je m'inspire des magazines.” Ce face Léa?",
+    "o": [
+     "cumpără reviste",
+     "se inspiră din reviste",
+     "scrie în reviste",
+     "nu citește reviste"
+    ],
+    "a": 1,
+    "e": "S'inspirer de = a se inspira din."
+   },
+   {
+    "id": "f4a-8",
+    "at": "final",
+    "sec": "dialogue",
+    "t": "mcq",
+    "q": "Cum spui „Ținuta mea preferată”?",
+    "o": [
+     "Ma tenue préférée",
+     "Mon tenu préféré",
+     "Ma préférée tenue",
+     "Mes tenues préférés"
+    ],
+    "a": 0,
+    "e": "Tenue e feminin: ma tenue préférée (adjectivul după substantiv)."
+   }
+  ]
+ },
+ "verbe-mettre": {
+  "title": "Le présent du verbe mettre",
+  "subject": "Limba franceză",
+  "url": "franceza-7/verbe-mettre.html",
+  "q": [
+   {
+    "id": "f4f-m1",
+    "at": "conjugaison",
+    "sec": "conjugaison",
+    "t": "mcq",
+    "q": "„Nous ___ nos gants.”",
+    "o": [
+     "mettez",
+     "mettons",
+     "metons",
+     "mettent"
+    ],
+    "a": 1,
+    "e": "Nous mettons, cu doi t."
+   },
+   {
+    "id": "f4f-m2",
+    "at": "conjugaison",
+    "sec": "conjugaison",
+    "t": "tf",
+    "q": "„Je mets” și „il met” se pronunță la fel.",
+    "a": true,
+    "e": "Consoanele finale t și s nu se aud: [mɛ]."
+   },
+   {
+    "id": "f4f-m3",
+    "at": "formes",
+    "sec": "formes",
+    "t": "mcq",
+    "q": "Forma negativă corectă:",
+    "o": [
+     "Je ne mets pas du sel.",
+     "Je ne mets pas de sel.",
+     "Je mets ne pas de sel.",
+     "Je ne pas mets de sel."
+    ],
+    "a": 1,
+    "e": "Ne … pas, iar du devine de."
+   },
+   {
+    "id": "f4f-m4",
+    "at": "sens",
+    "sec": "sens",
+    "t": "mcq",
+    "q": "„On met deux heures de Paris à Strasbourg.” Ce înseamnă?",
+    "o": [
+     "Punem două ore.",
+     "Facem două ore (drumul durează două ore).",
+     "Plecăm la ora două.",
+     "Avem două ore libere."
+    ],
+    "a": 1,
+    "e": "Mettre + durată = a-ți lua timp."
+   },
+   {
+    "id": "f4f-1",
+    "at": "final",
+    "sec": "conjugaison",
+    "t": "match",
+    "q": "Asociază subiectul cu verbul.",
+    "pairs": [
+     [
+      "Vous",
+      "mettez vos chaussures."
+     ],
+     [
+      "Elle",
+      "met une nappe sur la table."
+     ],
+     [
+      "Ils",
+      "mettent la lettre à la poste."
+     ]
+    ],
+    "e": "Vous mettez, elle met, ils mettent."
+   },
+   {
+    "id": "f4f-2",
+    "at": "final",
+    "sec": "conjugaison",
+    "t": "mcq",
+    "q": "„Je vais à la piscine, je ___ mon maillot de bain.”",
+    "o": [
+     "met",
+     "mets",
+     "mettons",
+     "mettez"
+    ],
+    "a": 1,
+    "e": "Je mets."
+   },
+   {
+    "id": "f4f-3",
+    "at": "final",
+    "sec": "conjugaison",
+    "t": "mcq",
+    "q": "„En hiver, nous ___ des vêtements chauds.”",
+    "o": [
+     "mettent",
+     "mettons",
+     "mettez",
+     "mets"
+    ],
+    "a": 1,
+    "e": "Nous mettons."
+   },
+   {
+    "id": "f4f-4",
+    "at": "final",
+    "sec": "conjugaison",
+    "t": "mcq",
+    "q": "„En TGV, on ___ deux heures.”",
+    "o": [
+     "mets",
+     "met",
+     "mettent",
+     "mettons"
+    ],
+    "a": 1,
+    "e": "On = il: on met."
+   },
+   {
+    "id": "f4f-5",
+    "at": "final",
+    "sec": "sens",
+    "t": "mcq",
+    "q": "Înlocuiește: „Tu enfiles ton manteau.”",
+    "o": [
+     "Tu mets ton manteau.",
+     "Tu met ton manteau.",
+     "Tu mettez ton manteau.",
+     "Tu mettes ton manteau."
+    ],
+    "a": 0,
+    "e": "Tu mets."
+   },
+   {
+    "id": "f4f-6",
+    "at": "final",
+    "sec": "formes",
+    "t": "tf",
+    "q": "„Est-ce que tu mets du sucre ?” este o întrebare corectă.",
+    "a": true,
+    "e": "Est-ce que + propoziția obișnuită."
+   },
+   {
+    "id": "f4f-7",
+    "at": "final",
+    "sec": "sens",
+    "t": "tf",
+    "q": "„Promettre” se conjugă ca „mettre”: nous promettons.",
+    "a": true,
+    "e": "Aceeași familie, aceeași conjugare."
+   },
+   {
+    "id": "f4f-8",
+    "at": "final",
+    "sec": "conjugaison",
+    "t": "mcq",
+    "q": "„Les enfants ___ trop de temps pour écrire leurs devoirs.”",
+    "o": [
+     "mettons",
+     "mettent",
+     "met",
+     "mettez"
+    ],
+    "a": 1,
+    "e": "Les enfants = ils → mettent."
+   }
+  ]
+ },
  "al-doilea-razboi": {
   "title": "Al Doilea Război Mondial: alianțe militare și fronturile de luptă (1939–1945). România și Al Doilea Război Mondial. Conferința de Pace",
   "subject": "Istorie",
@@ -20631,4 +22880,4 @@ window.BANK = {
   ]
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

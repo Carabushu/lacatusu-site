@@ -1,0 +1,55 @@
+<div class="lab" id="lab-f4h">
+<h3>Laborator: podiumul cifrelor</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: compară bare</button><button data-m="joc" aria-pressed="false">Provocare: comparativ sau superlativ?</button></div>
+<div data-mod="ex">
+<div class="fr-bar set"></div>
+<svg class="gr" viewBox="0 0 400 230" role="img" aria-label="Grafic cu bare"></svg>
+<div class="fr-bar"><button class="sup">Superlativul: cel mai / cel mai puțin</button></div>
+<div class="out" aria-live="polite">Atinge două bare ca să le compari.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+<p class="fr-nota">Valori aproximative, rotunjite (lungimi după Wikipedia și manual; înălțimi după măsurătorile recente; vitezele, valori obișnuite de croazieră).</p>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f4h'), out = lab.querySelector('[data-mod=ex] .out'), svg = lab.querySelector('.gr');
+const S = [
+  {t: 'Fluvii', nume: 'le fleuve', adj: ['long', 'longue'], u: 'km', d: [["le Danube", "m", 2850], ["la Loire", "f", 1006], ["le Rhône", "m", 812], ["la Seine", "f", 777]]},
+  {t: 'Munți', nume: 'le sommet', adj: ['haut', 'haute'], u: 'm', d: [["l'Everest", "m", 8849], ["le Kilimandjaro", "m", 5895], ["le mont Blanc", "m", 4805], ["le Moldoveanu", "m", 2544]]},
+  {t: 'Viteze', nume: 'le moyen de transport', adj: ['rapide', 'rapide'], u: 'km/h', d: [["l'avion", "m", 900], ["le TGV", "m", 320], ["la voiture", "f", 130], ["le vélo", "m", 20]]}];
+let si = 0, sel = [];
+const cap = s => s[0].toUpperCase() + s.slice(1);
+const que = n => /^[aeiouéèh]/i.test(n) ? "qu'" : 'que ';
+const af = (s, x) => s.adj[x[1] === 'f' ? 1 : 0];
+const comp = (s, x, y) => { const c = x[2] > y[2] ? 'plus' : x[2] < y[2] ? 'moins' : 'aussi'; return `${cap(x[0])} est ${c} ${af(s, x)} ${que(y[0])}${y[0]}.`; };
+const sup = (s, x, max) => `${cap(x[0])} est ${s.nume} ${s.nume.startsWith('la ') ? 'la' : 'le'} ${max ? 'plus' : 'moins'} ${s.adj[s.nume.startsWith('la ') ? 1 : 0]} des quatre.`;
+const set = lab.querySelector('.set');
+set.innerHTML = S.map((s, k) => `<button data-k="${k}" aria-pressed="${k === 0}">${s.t}</button>`).join('');
+const desen = () => { const s = S[si], mx = Math.max(...s.d.map(x => x[2]));
+  svg.innerHTML = s.d.map((x, k) => { const h = Math.max(6, 160 * x[2] / mx), X = 20 + k * 95; const on = sel.includes(k);
+    return `<g class="zone" data-k="${k}" tabindex="0" role="button" aria-label="${x[0]} ${x[2]} ${s.u}"><rect x="${X}" y="${190 - h}" width="76" height="${h}" rx="6" fill="${on ? 'var(--acc)' : '#9db4e0'}"/><text x="${X + 38}" y="${182 - h}" text-anchor="middle" font-size="14" fill="currentColor">${x[2].toLocaleString('fr-FR')} ${s.u}</text><text x="${X + 38}" y="212" text-anchor="middle" font-size="13" fill="currentColor">${x[0]}</text></g>`; }).join('');
+  svg.querySelectorAll('.zone').forEach(g => { const f = () => alege(+g.dataset.k); g.onclick = f; g.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); f(); } }; }); };
+const alege = k => { const s = S[si];
+  if (sel.length >= 2 || sel.includes(k)) sel = [];
+  sel.push(k); desen();
+  if (sel.length === 1) { out.innerHTML = `Ai ales <b>${s.d[k][0]}</b>. Atinge încă o bară.`; return; }
+  const [x, y] = sel.map(i => s.d[i]), f = comp(s, x, y); FR.spune(f);
+  out.innerHTML = `<b><i>${FR.esc(f)}</i></b><br>${x[2].toLocaleString('fr-FR')} ${s.u} ${x[2] > y[2] ? '>' : x[2] < y[2] ? '<' : '='} ${y[2].toLocaleString('fr-FR')} ${s.u} · adjectivul <b>${af(s, x)}</b> se acordă cu <b>${x[0]}</b>.`; };
+set.querySelectorAll('button').forEach(b => b.onclick = () => { si = +b.dataset.k; sel = []; set.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); desen(); out.innerHTML = 'Atinge două bare ca să le compari.'; });
+lab.querySelector('.sup').onclick = () => { const s = S[si], d = s.d.slice().sort((a, b) => b[2] - a[2]), a = sup(s, d[0], true), b = sup(s, d[3], false);
+  sel = [s.d.indexOf(d[0])]; desen(); FR.spune(a + ' … ' + b);
+  out.innerHTML = `<b><i>${FR.esc(a)}</i></b><br><b><i>${FR.esc(b)}</i></b><br>Superlativ relativ: <b>le plus / le moins + adjectiv + de</b> (aici <i>des quatre</i> = dintre cele patru). Articolul se acordă cu <i>${s.nume}</i>.`; };
+desen();
+const joc = () => { const Q = [];
+  S.forEach(s => { for (let n = 0; n < 3; n++) { const i = Math.floor(Math.random() * 4); let j = Math.floor(Math.random() * 4); if (j === i) j = (i + 1) % 4; const x = s.d[i], y = s.d[j];
+    const c = x[2] > y[2] ? 'plus' : 'moins';
+    Q.push({q: `${x[0]} (${x[2].toLocaleString('fr-FR')} ${s.u}) · ${y[0]} (${y[2].toLocaleString('fr-FR')} ${s.u})<br>${cap(x[0])} est ___ ${af(s, x)} ${que(y[0])}${y[0]}.`, o: ['plus', 'aussi', 'moins', 'le plus'], a: ['plus', 'aussi', 'moins'].indexOf(c), fix: 1, e: `<i>${FR.esc(comp(s, x, y))}</i>`, dupa: comp(s, x, y)}); } });
+  Q.push({q: "Le Nil est ___ du globe.", o: ["le fleuve le plus long", "le fleuve plus long", "le plus fleuve long"], a: 0, e: "Substantiv + articol + plus + adjectiv.", dupa: "Le Nil est le fleuve le plus long du globe."});
+  Q.push({q: "L'Everest est ___ du monde.", o: ["le sommet le plus haut", "le sommet très haut", "plus haut sommet"], a: 0, e: "Superlativ relativ: le … le plus haut du monde.", dupa: "L'Everest est le sommet le plus haut du monde."});
+  Q.push({q: "Un film interminable = un film…", o: ["très long", "très court", "le plus long"], a: 0, e: "Superlativ absolut: très long.", dupa: "un film très long"});
+  Q.push({q: "Un café brûlant = un café…", o: ["très chaud", "très froid", "très bon"], a: 0, e: "Brûlant = foarte fierbinte.", dupa: "un café très chaud"});
+  FR.provocare(lab.querySelector('.joc'), Q, {n: 10}); };
+FR.moduri(lab, {joc});
+}
+</script>

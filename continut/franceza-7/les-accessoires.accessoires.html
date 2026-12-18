@@ -1,0 +1,21 @@
+<div class="lab" id="lab-f4e">
+<h3>Laborator: accesoriile pe categorii</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: ascultă și găsește</button><button data-m="cat" aria-pressed="false">Provocare: sortează pe categorii</button></div>
+<div data-mod="ex"><div class="fr-bar filt"></div><div class="gal"></div><div class="out" aria-live="polite">Atinge un accesoriu: îl auzi și afli unde se poartă. Butoanele de sus arată o singură categorie.</div></div>
+<div data-mod="joc" hidden><div class="gal2"></div><div class="out o2" aria-live="polite"></div></div>
+<div data-mod="cat" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f4e'), D = FR.desene, out = lab.querySelector('[data-mod=ex] .out');
+const C = {co: 'coiffure (pe cap)', ch: 'chaussures', bi: 'bijou', au: 'autre accessoire'};
+const I = [["le chapeau", "pălărie", "m", "chapeau", "co", "sur la tête"], ["le bonnet", "căciulă", "m", "bonnet", "co", "sur la tête"], ["la casquette", "șapcă", "f", "casquette", "co", "sur la tête"], ["les souliers", "pantofi", "pl", "souliers", "ch", "aux pieds"], ["les bottes", "cizme", "pl", "bottes", "ch", "aux pieds"], ["les baskets", "adidași", "pl", "baskets", "ch", "aux pieds"], ["les sandales", "sandale", "pl", "sandales", "ch", "aux pieds"], ["les ballerines", "balerini", "pl", "ballerines", "ch", "aux pieds"], ["la bague", "inel", "f", "bague", "bi", "au doigt"], ["le bracelet", "brățară", "m", "bracelet", "bi", "au poignet"], ["le collier", "colier, lănțișor", "m", "collier", "bi", "autour du cou"], ["les boucles d'oreilles", "cercei", "pl", "boucles", "bi", "aux oreilles"], ["les lunettes", "ochelari", "pl", "lunettes", "au", "sur le nez"], ["l'écharpe", "fular", "f", "echarpe", "au", "autour du cou"], ["le foulard", "eșarfă subțire", "m", "foulard", "au", "autour du cou ou sur la tête"], ["les gants", "mănuși", "pl", "gants", "au", "aux mains"], ["la ceinture", "curea", "f", "ceinture", "au", "autour de la taille"], ["le sac", "geantă", "m", "sac", "au", "à la main ou à l'épaule"], ["le sac à dos", "rucsac", "m", "sacados", "au", "sur le dos"], ["la montre", "ceas de mână", "f", "montre", "au", "au poignet"], ["la cravate", "cravată", "f", "cravate", "au", "autour du cou"]].map(x => ({fr: x[0], ro: x[1], g: x[2], svg: D[x[3]], c: x[4], ou: x[5]}));
+const gal = lab.querySelector('.gal'), filt = lab.querySelector('.filt');
+const bs = FR.galerie(gal, I, {laAtingere(it, b) { bs.forEach(x => x.classList.toggle('sel', x === b)); FR.spune(it.fr); out.innerHTML = `<b><i>${FR.esc(it.fr)}</i></b> ${FR.gen(it.g)} = ${FR.esc(it.ro)}<br>Categoria: <b>${C[it.c]}</b> · se poartă: <i>${FR.esc(it.ou)}</i>`; }});
+filt.innerHTML = '<button data-c="" aria-pressed="true">toate</button>' + Object.keys(C).map(k => `<button data-c="${k}" aria-pressed="false">${C[k]}</button>`).join('');
+filt.querySelectorAll('button').forEach(b => b.onclick = () => { filt.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); bs.forEach((x, k) => x.hidden = !!b.dataset.c && I[k].c !== b.dataset.c); });
+const Q = I.map(it => ({q: `<svg viewBox="0 0 100 100" width="70" height="70" aria-hidden="true" style="vertical-align:middle">${it.svg}</svg> <i>${FR.esc(it.fr)}</i>`, o: Object.values(C), a: Object.keys(C).indexOf(it.c), fix: 1, spune: it.fr, e: `<i>${FR.esc(it.fr)}</i> (${FR.esc(it.ro)}) → <b>${C[it.c]}</b>.`}));
+FR.moduri(lab, {joc: () => FR.gaseste(lab.querySelector('.gal2'), I, lab.querySelector('.o2'), {n: 10}), cat: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})});
+}
+</script>

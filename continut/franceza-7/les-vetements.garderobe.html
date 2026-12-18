@@ -1,0 +1,18 @@
+<div class="lab" id="lab-f4d">
+<h3>Laborator: dulapul cu haine</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge o haină</button><button data-m="joc" aria-pressed="false">Provocare: ascultă și găsește</button><button data-m="gen" aria-pressed="false">Provocare: un sau une?</button></div>
+<div data-mod="ex"><div class="gal"></div><div class="out" aria-live="polite">Atinge o haină: o auzi și vezi genul și traducerea.</div></div>
+<div data-mod="joc" hidden><div class="gal2"></div><div class="out o2" aria-live="polite"></div></div>
+<div data-mod="gen" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f4d'), D = FR.desene;
+const I = [["une robe", "rochie", "f", "robe"], ["une jupe", "fustă", "f", "jupe"], ["un pantalon", "pantalon", "m", "pantalon"], ["un jean", "blugi (o pereche)", "m", "jean"], ["un short", "pantaloni scurți", "m", "short"], ["un T-shirt", "tricou", "m", "tshirt"], ["une chemise", "cămașă", "f", "chemise"], ["un pull", "pulover", "m", "pull"], ["un gilet", "cardigan, vestă tricotată", "m", "gilet"], ["une veste", "sacou, jachetă", "f", "veste"], ["un blouson", "geacă scurtă", "m", "blouson"], ["un manteau", "palton", "m", "manteau"], ["un anorak", "hanorac impermeabil cu glugă", "m", "anorak"], ["un débardeur", "maiou", "m", "debardeur"], ["un maillot de bain", "costum de baie", "m", "maillot"], ["une salopette", "salopetă", "f", "salopette"], ["un jogging", "trening", "m", "jogging"], ["un costume", "costum (bărbătesc)", "m", "costume"], ["un pyjama", "pijama", "m", "pyjama"]].map(x => ({fr: x[0], ro: x[1], g: x[2], svg: D[x[3]]}));
+const out = lab.querySelector('[data-mod=ex] .out');
+FR.galerie(lab.querySelector('.gal'), I, {laAtingere(it, b) { lab.querySelectorAll('.gal button').forEach(x => x.classList.toggle('sel', x === b)); FR.spune(it.fr); out.innerHTML = `<b><i>${FR.esc(it.fr)}</i></b> ${FR.gen(it.g)} = ${FR.esc(it.ro)}`; }});
+const G = I.map(it => { const n = it.fr.replace(/^une? /, ''); return {q: `<svg viewBox="0 0 100 100" width="70" height="70" aria-hidden="true" style="vertical-align:middle">${it.svg}</svg> ___ ${FR.esc(n)} <small>(${FR.esc(it.ro)})</small>`, o: ['un', 'une'], a: it.g === 'f' ? 1 : 0, fix: 1, e: `<i>${FR.esc(it.fr)}</i> e ${it.g === 'f' ? 'feminin' : 'masculin'}.`, dupa: it.fr}; });
+FR.moduri(lab, {joc: () => FR.gaseste(lab.querySelector('.gal2'), I, lab.querySelector('.o2'), {n: 10}), gen: () => FR.provocare(lab.querySelector('.joc'), G, {n: 10})});
+}
+</script>

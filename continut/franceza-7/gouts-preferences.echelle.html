@@ -1,0 +1,37 @@
+<div class="lab" id="lab-f4b">
+<h3>Laborator: termometrul gusturilor</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: urcă și coboară pe scară</button><button data-m="joc" aria-pressed="false">Provocare: alege expresia</button></div>
+<div data-mod="ex">
+<div class="sc" style="display:grid;grid-template-columns:64px 1fr;gap:10px;align-items:stretch">
+<svg viewBox="0 0 60 360" aria-hidden="true" style="width:60px;height:auto"><defs><linearGradient id="f4b-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0245e"/><stop offset=".5" stop-color="#f2c94c"/><stop offset="1" stop-color="#3b6fd8"/></linearGradient></defs><rect x="20" y="6" width="20" height="320" rx="10" fill="url(#f4b-g)"/><circle cx="30" cy="336" r="20" fill="#3b6fd8"/><circle class="ind" cx="30" cy="30" r="12" fill="#fff" stroke="#222" stroke-width="3"/></svg>
+<div class="trepte" style="display:grid;gap:6px"></div>
+</div>
+<div class="out" aria-live="polite" style="margin-top:10px">Atinge o treaptă: auzi expresia și vezi ce înseamnă.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f4b'), out = lab.querySelector('[data-mod=ex] .out'), ind = lab.querySelector('.ind');
+const T = [["J'adore", "Ador", "😍", "J'adore cette robe."], ["J'aime beaucoup", "Îmi place mult", "😃", "J'aime beaucoup ce pull."], ["J'aime bien", "Îmi place", "🙂", "J'aime bien les baskets."], ["Je n'aime pas beaucoup", "Nu prea îmi place", "😐", "Je n'aime pas beaucoup les jupes longues."], ["Je n'aime pas", "Nu-mi place", "🙁", "Je n'aime pas les robes roses."], ["Je n'aime pas du tout", "Nu-mi place deloc", "😖", "Je n'aime pas du tout les cravates."], ["Je déteste", "Nu suport", "😡", "Je déteste les chemises à carreaux."]];
+const tr = lab.querySelector('.trepte');
+tr.innerHTML = T.map((t, k) => `<button data-k="${k}" style="text-align:left"><span aria-hidden="true">${t[2]}</span> <b>${t[0]}</b></button>`).join('');
+tr.querySelectorAll('button').forEach(b => b.onclick = () => { const k = +b.dataset.k, t = T[k];
+  tr.querySelectorAll('button').forEach(x => x.classList.toggle('sel', x === b)); b.style.borderColor = 'var(--acc)';
+  ind.setAttribute('cy', 30 + k * 46); FR.spune(t[3]);
+  out.innerHTML = `<b>${t[0]}</b> = ${t[1]}.<br>Exemplu: <i>${FR.esc(t[3])}</i>${k >= 3 && k <= 5 ? '<br><small>La negativ: <b>ne (n\')</b> înainte de verb, <b>pas</b> după el; articolul rămâne <b>le, la, les</b>.</small>' : ''}`; });
+const Q = [
+  {q: "😍 + la robe rouge", o: ["J'adore la robe rouge.", "Je déteste la robe rouge.", "Je n'aime pas la robe rouge."], a: 0, e: "Inimioarele: treapta cea mai de sus, j'adore.", dupa: "J'adore la robe rouge."},
+  {q: "😡 + les bottes", o: ["J'aime bien les bottes.", "Je déteste les bottes.", "J'aime beaucoup les bottes."], a: 1, e: "Furia: je déteste.", dupa: "Je déteste les bottes."},
+  {q: "😖 (deloc) + le jaune", o: ["Je n'aime pas du tout le jaune.", "Je n'aime du tout pas le jaune.", "Je n'aime pas de jaune."], a: 0, e: "Ne … pas du tout; articolul rămâne le.", dupa: "Je n'aime pas du tout le jaune."},
+  {q: "🙁 + les jupes", o: ["Je n'aime pas de jupes.", "Je n'aime pas les jupes.", "Je ne pas aime les jupes."], a: 1, e: "După aimer rămâne les, chiar la negativ.", dupa: "Je n'aime pas les jupes."},
+  {q: "Alegi pantalonii în loc de fustă:", o: ["Je préfère les pantalons.", "Je déteste les pantalons.", "Je n'aime pas les pantalons."], a: 0, e: "Préférer = a prefera.", dupa: "Je préfère les pantalons."},
+  {q: "„Îmi place mult să citesc.” Variante cu substantiv:", o: ["J'aime beaucoup la lecture.", "J'aime beaucoup la lire.", "J'aime beaucoup de lecture."], a: 0, e: "Lire → la lecture.", dupa: "J'aime beaucoup la lecture."},
+  {q: "„Prefer să înot.” Varianta cu substantiv:", o: ["Je préfère la nage.", "Je préfère le nageur.", "Je préfère de nager."], a: 0, e: "Nager → la nage (sau la natation, sportul).", dupa: "Je préfère la nage."},
+  {q: "😐 + la danse", o: ["Je n'aime pas beaucoup la danse.", "J'adore la danse.", "Je déteste la danse."], a: 0, e: "La mijlocul scării: nu prea îmi place.", dupa: "Je n'aime pas beaucoup la danse."},
+  {q: "Culoarea preferată: verdele.", o: ["Ma couleur préférée, c'est le vert.", "Mon couleur préféré, c'est le vert.", "Ma couleur préféré, c'est vert."], a: 0, e: "La couleur e feminin: ma couleur préférée.", dupa: "Ma couleur préférée, c'est le vert."},
+];
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
+}
+</script>
