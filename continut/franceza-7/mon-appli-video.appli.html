@@ -1,0 +1,46 @@
+<div class="lab" id="lab-f5k">
+<h3>Laborator: scrie-ți textul pentru clip</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Construiește textul</button><button data-m="joc" aria-pressed="false">Provocare: propoziția corectă</button></div>
+<div data-mod="ex">
+<div class="pasi"></div>
+<div class="txt" style="background:color-mix(in srgb,var(--acc) 7%,transparent);border-radius:12px;padding:12px;margin:10px 0;font-size:17px;line-height:1.6"></div>
+<div class="fr-bar"><button class="cit">▶ Ascultă textul</button><button class="rar">🐢 Mai rar</button></div>
+<div class="out" aria-live="polite"></div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f5k');
+// fiecare pas: [titlu, [[franceză, română]]]
+const P = [
+  ["1. Ce aplicație?", [["un dictionnaire en ligne", "un dicționar online"], ["une appli de cartes", "o aplicație de hărți"], ["une appli de musique", "o aplicație de muzică"], ["une appli de dessin", "o aplicație de desen"]]],
+  ["2. De ce?", [["elle m'aide pour mes devoirs", "mă ajută la teme"], ["je l'utilise tous les jours", "o folosesc zilnic"], ["elle est gratuite et facile", "e gratuită și ușoară"]]],
+  ["3. La ce folosește?", [["Elle sert à trouver le sens des mots.", "Folosește la găsirea sensului cuvintelor."], ["Elle sert à trouver le chemin.", "Folosește ca să găsești drumul."], ["Elle permet d'écouter des chansons.", "Îți permite să asculți cântece."], ["Elle permet de dessiner avec le doigt.", "Îți permite să desenezi cu degetul."]]],
+  ["4. Cum o folosești?", [["Pour l'utiliser, il faut taper un mot.", "Ca s-o folosești, trebuie să tastezi un cuvânt."], ["Pour l'utiliser, il faut s'inscrire.", "Ca s-o folosești, trebuie să te înscrii."], ["Pour l'utiliser, il faut se connecter au Wi-Fi.", "Ca s-o folosești, trebuie să te conectezi la Wi-Fi."]]],
+  ["5. Ce îți place?", [["Ce que j'aime, c'est qu'on peut l'utiliser hors ligne.", "Îmi place că o poți folosi fără internet."], ["Ce que j'aime, c'est qu'on peut faire des listes.", "Îmi place că poți face liste."], ["Ce que j'aime, c'est qu'on peut partager avec ses amis.", "Îmi place că poți împărtăși cu prietenii."]]],
+];
+const sel = P.map(() => 0);
+const pasi = lab.querySelector('.pasi'), txt = lab.querySelector('.txt'), out = lab.querySelector('.out');
+pasi.innerHTML = P.map((p, i) => `<p style="margin:8px 0 4px"><b>${p[0]}</b></p><div class="fr-bar" data-i="${i}">${p[1].map((o, k) => `<button data-k="${k}" aria-pressed="${k === 0}">${FR.esc(o[0])}</button>`).join('')}</div>`).join('');
+const text = () => { const v = P.map((p, i) => p[1][sel[i]][0]); return `Bonjour ! Mon appli préférée est ${v[0]}, car ${v[1]}. ${v[2]} ${v[3]} ${v[4]} Je vous la conseille ! Merci de m'avoir regardé !`; };
+const arata = () => { const t = text(), n = t.split(/\s+/).length; txt.innerHTML = `<i>${FR.esc(t)}</i>`;
+  out.innerHTML = `${n} cuvinte ≈ ${Math.round(n / 2)} secunde citite rar. Pentru 1–2 minute, adaugă cu vocea ta încă 2–3 propoziții: cum arată aplicația, de când o folosești, cui o recomanzi.<br><small>${P.map((p, i) => FR.esc(p[1][sel[i]][1])).join(' · ')}</small>`; };
+pasi.querySelectorAll('.fr-bar').forEach(bar => bar.querySelectorAll('button').forEach(b => b.onclick = () => { sel[+bar.dataset.i] = +b.dataset.k; bar.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); arata(); FR.spune(P[+bar.dataset.i][1][+b.dataset.k][0]); }));
+lab.querySelector('.cit').onclick = () => FR.spune(text());
+lab.querySelector('.rar').onclick = () => FR.spune(text(), 0.7);
+arata();
+const Q = [
+  {q: "Alege propoziția corectă:", o: ["Elle sert à trouver le chemin.", "Elle sert de trouver le chemin.", "Elle sert trouver le chemin."], a: 0, e: "Servir à + infinitiv."},
+  {q: "Alege propoziția corectă:", o: ["Pour l'utiliser, il faut s'inscrire.", "Pour l'utiliser, il faut de s'inscrire.", "Pour l'utiliser, il faut à s'inscrire."], a: 0, e: "Il faut + infinitiv direct."},
+  {q: "Alege propoziția corectă:", o: ["Elle permet d'écouter de la musique.", "Elle permet à écouter de la musique.", "Elle permet écouter de la musique."], a: 0, e: "Permettre de (d' înainte de vocală)."},
+  {q: "Alege propoziția corectă:", o: ["Mon appli préférée est gratuite.", "Ma appli préférée est gratuite.", "Mon appli préféré est gratuit."], a: 0, e: "Mon (în fața vocalei) + préférée (feminin)."},
+  {q: "Ce faci întâi?", o: ["Tu choisis l'application.", "Tu te filmes.", "Tu présentes ta vidéo."], a: 0, e: "Alegi aplicația, apoi pregătești textul."},
+  {q: "Unde filmezi?", o: ["dans une pièce tranquille et lumineuse", "dans la rue, à midi", "dans le noir"], a: 0, e: "Liniște și lumină."},
+  {q: "Cât durează clipul?", o: ["une à deux minutes", "dix secondes", "une heure"], a: 0, e: "Une à deux minutes, c'est suffisant."},
+  {q: "Cum închei prezentarea?", o: ["Je vous la conseille ! Merci !", "Au revoir le chemin !", "Je ne sais pas."], a: 0, e: "O recomandare și un mulțumesc."},
+].map(x => ({...x, dupa: x.o[x.a]}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q)});
+}
+</script>

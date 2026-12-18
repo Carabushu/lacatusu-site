@@ -1,0 +1,53 @@
+<div class="lab" id="lab-f5b">
+<h3>Laborator: mașina de planuri</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: construiește o propoziție</button><button data-m="joc" aria-pressed="false">Provocare: alege expresia</button></div>
+<div data-mod="ex">
+<p style="margin:0 0 4px"><b>1. Alege expresia:</b></p>
+<div class="fr-bar ex1"></div>
+<p style="margin:8px 0 4px"><b>2. Alege planul:</b></p>
+<div class="fr-bar ex2"></div>
+<div class="fraza" style="font-size:20px;margin:12px 0;min-height:2.4em"></div>
+<div class="out" aria-live="polite"></div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f5b');
+// [expresia, cere de?, traducere]
+const E = [["Je veux", 0, "Vreau să"], ["Je voudrais", 0, "Aș vrea să"], ["J'aimerais", 0, "Mi-ar plăcea să"], ["J'espère", 0, "Sper să"], ["J'ai envie", 1, "Am chef să"], ["J'ai l'intention", 1, "Am de gând să"], ["J'envisage", 1, "Plănuiesc să"]];
+const P = [["sortir à vélo", "ies cu bicicleta"], ["apprendre l'espagnol", "învăț spaniola"], ["inviter mes amis", "îmi invit prietenii"], ["devenir pilote", "devin pilot"], ["acheter une tablette", "cumpăr o tabletă"], ["aller au théâtre", "merg la teatru"], ["faire le tour du monde", "fac înconjurul lumii"], ["écrire un roman", "scriu un roman"]];
+let e = 0, p = 0;
+const b1 = lab.querySelector('.ex1'), b2 = lab.querySelector('.ex2'), fr = lab.querySelector('.fraza'), out = lab.querySelector('.out');
+b1.innerHTML = E.map((x, k) => `<button data-k="${k}" aria-pressed="${k === 0}">${FR.esc(x[0])}${x[1] ? ' de' : ''}</button>`).join('');
+b2.innerHTML = P.map((x, k) => `<button data-k="${k}" aria-pressed="${k === 0}">${FR.esc(x[0])}</button>`).join('');
+const voc = s => /^[aeiouéèêh]/i.test(s);
+const arata = (vorbeste) => {
+  const [ex, de, ro] = E[e], [pl, plro] = P[p];
+  const leg = de ? (voc(pl) ? "d'" : 'de ') : '';
+  const txt = `${ex} ${leg}${pl}.`;
+  fr.innerHTML = `<span>${FR.esc(ex)}</span> ${leg ? `<b style="color:var(--acc)">${FR.esc(leg.trim())}</b>${leg === "d'" ? '' : ' '}` : ''}<span>${FR.esc(pl)}</span>.`;
+  out.innerHTML = `${FR.esc(ro)} ${FR.esc(plro)}.<br>` + (de ? (leg === "d'" ? `<b>de → d'</b>: urmează o vocală (${FR.esc(pl[0])}).` : `După <i>${FR.esc(ex.replace(/^J'ai |^J'/, ''))}</i> vine <b>de</b>.`) : `După <i>${FR.esc(ex)}</i> infinitivul vine <b>direct</b>, fără „de”.`);
+  if (vorbeste) FR.spune(txt);
+};
+b1.querySelectorAll('button').forEach(b => b.onclick = () => { e = +b.dataset.k; b1.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); arata(1); });
+b2.querySelectorAll('button').forEach(b => b.onclick = () => { p = +b.dataset.k; b2.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); arata(1); });
+arata(0);
+const Q = [
+  {q: "« Mon frère veut aller au théâtre. » Intention ?", o: ["Oui", "Non"], a: 0, fix: 1, e: "Vouloir + infinitif = intention."},
+  {q: "« Ils ont besoin d'une carte. » Intention ?", o: ["Oui", "Non"], a: 1, fix: 1, e: "Avoir besoin de = nevoie, nu plan."},
+  {q: "« Je vous souhaite de bonnes vacances. » Intention ?", o: ["Oui", "Non"], a: 1, fix: 1, e: "C'est un souhait (o urare)."},
+  {q: "« Il envisage de prendre des cours d'art. » Intention ?", o: ["Oui", "Non"], a: 0, fix: 1, e: "Envisager de = a plănui."},
+  {q: "« Tu lis un roman d'aventures. » Intention ?", o: ["Oui", "Non"], a: 1, fix: 1, e: "Ce faci acum, nu un plan."},
+  {q: "Je suis rigoureux. Je ___ devenir comptable.", o: ["voudrais", "ai envie", "envisage"], a: 0, e: "Je voudrais + infinitiv, fără „de”.", dupa: "Je suis rigoureux. Je voudrais devenir comptable."},
+  {q: "Ils ont ___ d'étudier le japonais.", o: ["l'intention", "voudrais", "espèrent"], a: 0, e: "Ils ont l'intention d'étudier.", dupa: "Ils ont l'intention d'étudier le japonais."},
+  {q: "J'___ de travailler dans l'informatique.", o: ["envisage", "espère", "veux"], a: 0, e: "J'envisage de travailler.", dupa: "J'envisage de travailler dans l'informatique."},
+  {q: "J'___ être un écrivain très connu.", o: ["espère", "ai envie", "ai l'intention"], a: 0, e: "Espérer + infinitif direct.", dupa: "J'espère être un écrivain très connu."},
+  {q: "J'ai ___ de manger du chocolat.", o: ["envie", "voudrais", "veux"], a: 0, e: "Avoir envie de.", dupa: "J'ai envie de manger du chocolat."},
+  {q: "Qu'est-ce que tu veux faire avec ton portable ?", o: ["Je voudrais prendre quelques photos.", "Je voudrais passer une semaine à la mer.", "J'aimerais faire du sport chaque jour."], a: 0, e: "Fotografiile se fac cu telefonul."},
+  {q: "Tu vas faire partie de ce club sportif ?", o: ["Oui, j'espère bien, j'adore le foot.", "Oui, je voudrais regarder ce match.", "Oui, j'ai besoin d'une carte."], a: 0, e: "Clubul sportif → îți place fotbalul."},
+];
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})});
+}
+</script>

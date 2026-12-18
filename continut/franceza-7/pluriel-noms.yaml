@@ -1,0 +1,101 @@
+slug: pluriel-noms
+titlu: "Le pluriel des noms"
+eticheta: "Limba franceză · Unitatea 5 · Lecția 6 din 12"
+intrebare: "Un cheval, des chevaux, dar un festival, des festivals: cum știi când pui -x?"
+intro: "Cum faci pluralul substantivelor: regula generală (**+s**, care nu se aude), cuvintele în **-eau** și **-al** care iau **-x**, excepțiile *bal, carnaval, festival* și cuvintele care rămân la fel (*un cours, des cours*)."
+durata: cam 20 de minute
+descriere: "Pluralul substantivelor în franceză pentru clasa a VII-a: un enfant – des enfants, un bureau – des bureaux, un journal – des journaux, un bal – des bals, un cours – des cours, une noix – des noix, un nez – des nez, cu exerciții și pronunție."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desene: mesaje, video, fotografii, distribuire"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><g transform="translate(30 30) scale(1.6)"><path d="M10 16h80q6 0 6 6v42q0 6-6 6H38l-18 16v-16H10q-6 0-6-6V22q0-6 6-6z" fill="#3498db"/><g fill="#fff"><circle cx="30" cy="43" r="6"/><circle cx="50" cy="43" r="6"/><circle cx="70" cy="43" r="6"/></g></g><g transform="translate(210 30) scale(1.6)"><rect x="6" y="18" width="88" height="64" rx="16" fill="#e74c3c"/><path d="M40 34v32l28-16z" fill="#fff"/></g><g transform="translate(30 210) scale(1.6)"><rect x="8" y="28" width="84" height="56" rx="8" fill="#34495e"/><rect x="34" y="18" width="30" height="14" rx="3" fill="#34495e"/><circle cx="50" cy="56" r="20" fill="#d6eaf8" stroke="#1b2631" stroke-width="5"/><circle cx="50" cy="56" r="9" fill="#2e86c1"/><circle cx="80" cy="38" r="4" fill="#f4d03f"/></g><g transform="translate(210 210) scale(1.6)"><g stroke="#16a085" stroke-width="6"><path d="M28 50L72 24M28 50l44 26"/></g><g fill="#16a085"><circle cx="28" cy="50" r="13"/><circle cx="72" cy="24" r="13"/><circle cx="72" cy="76" r="13"/></g></g></svg>
+ghiceste:
+  intrebare: "Care este pluralul lui ***un journal*** (un ziar)?"
+  variante: "a) des journals · b) des journaux · c) des journales"
+  raspuns: |
+    **b) des journaux.** Substantivele în **-al** fac pluralul în **-aux**: *un animal → des animaux, un cheval → des chevaux*. Doar câteva excepții iau **-s**: *des bals, des carnavals, des festivals*.
+sectiuni:
+- id: general
+  titlu: "La règle générale : + s"
+  toc: Regula generală
+  md: |
+    De obicei adaugi un **-s**: *un enfant → des enfants, un ami → des amis, un écran → des écrans, un écrivain → des écrivains*.
+
+    **Pronunția**: **-s**-ul de plural **nu se aude**. *Un ami* și *des amis* se aud la fel, [ami]; pluralul îl recunoști după **articol**: *le / la / un / une* → *les / des* [le], [de]. Un caz rar: *un œuf* [œf] → *des œufs* [ø], unde f-ul dispare la plural.
+
+    [[mini]]
+- id: particuliers
+  titlu: "Les cas particuliers"
+  toc: Cazurile speciale
+  md: |
+    | Terminația | Pluralul | Exemple |
+    |---|---|---|
+    | *-eau* | **-eaux** | *un bureau → des bureaux*, *un tableau → des tableaux*, *un cadeau → des cadeaux*, *un château → des châteaux* |
+    | *-al* | **-aux** | *un journal → des journaux*, *un animal → des animaux*, *un cheval → des chevaux*, *un hôpital → des hôpitaux* |
+    | excepții *-al* | **-als** | *un bal → des bals*, *un carnaval → des carnavals*, *un festival → des festivals* |
+    | *-s, -x, -z* | **la fel** | *un cours → des cours*, *une noix → des noix*, *un nez → des nez*, *le bras → les bras*, *la voix → les voix* |
+
+    La *-al → -aux* se aude diferența: *un cheval* [ʃəval] → *des chevaux* [ʃəvo].
+
+    Bonus (nu e în manual, dar îl vei întâlni): și cuvintele în **-eu** iau **-x**: *un jeu → des jeux*, *un cheveu → des cheveux*.
+
+    [[lab pluriel]]
+
+    [[mini]]
+- id: exercices
+  titlu: "Mets au pluriel"
+  toc: Exersează
+  md: |
+    :::box Exemplu rezolvat: pune la plural cuvintele din paranteză
+    *Ses (animal) préférés sont les (cheval) et les (ours).* → *Ses **animaux** préférés sont les **chevaux** et les **ours**.* (*ours* se termină în -s: rămâne la fel)
+
+    *Les (bateau) glissent sur les (canal).* → *Les **bateaux** glissent sur les **canaux**.*
+
+    *Vous participez à tous ces (festival) ?* → *ces **festivals*** (excepție).
+
+    Pași: 1. uită-te la **ultimele litere**; 2. verifică dacă e una dintre **excepții**; 3. pune și articolul la plural (*le → les, un → des*).
+    :::
+
+    Găsește intrusul, ca la test: *cadeau – manteau – télévision – bureau* → **télévision** (singurul care nu e în -eau și face pluralul cu -s).
+
+    :::ro Jurnal, jurnale
+    Româna a luat cuvântul **jurnal** din franceza *journal* (după DEX), dar îl pune la plural după regulile ei: **jurnale**. Franceza spune *des journaux*. Un cuvânt, două limbi, două pluraluri.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Regula generală: **+ s**, care **nu se aude** (*des amis*)."
+- "**-eau → -eaux** (*des bureaux, des cadeaux, des châteaux*)."
+- "**-al → -aux** (*des journaux, des chevaux, des hôpitaux*), dar **des bals, des carnavals, des festivals**."
+- "Cuvintele în **-s, -x, -z** rămân la fel: *des cours, des noix, des nez, les bras*."
+- "Pluralul se aude în **articol**: *le / un → les / des*."
+greseli:
+- ["des chevals", "*des cheva**ux***"]
+- ["des festivaux", "*des festiva**ls*** (excepție)"]
+- ["des tableaus", "*des tablea**ux***"]
+- ["des nezs", "*des **nez*** (rămâne la fel)"]
+glosar:
+- [un bureau, "un birou"]
+- [un hôpital, "un spital"]
+- [un cheval, "un cal"]
+- [une noix, "o nucă"]
+- [un nez, "un nas"]
+- [un corbeau, "un corb"]
+- [un canal, "un canal"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 5, „Je m'entraîne en grammaire : le pluriel du nom”. Exemplele sunt rescrise."
+- "[dexonline: jurnal](https://dexonline.ro/definitie/jurnal): din franceza journal, plural jurnale."
+linkuri_subsol:
+- [feminin-noms.html, "Lecția anterioară: Le féminin des noms"]
+- [futur-simple.html, "Lecția următoare: Le futur simple"]
+intrebari:
+- {id: "f5f-m1", at: general, sec: general, t: tf, q: "-s-ul de plural din „des amis” se pronunță.", a: false, e: "Nu se aude; pluralul se aude în articol."}
+- {id: "f5f-m2", at: particuliers, sec: particuliers, t: mcq, q: "„Un chapeau” → „des ___”", o: ["chapeaus", "chapeaux", "chapeaues", "chapeau"], a: 1, e: "-eau → -eaux."}
+- {id: "f5f-m3", at: particuliers, sec: particuliers, t: mcq, q: "„Un carnaval” → „des ___”", o: ["carnavaux", "carnavals", "carnavales", "carnaval"], a: 1, e: "Excepție: -als."}
+- {id: "f5f-m4", at: exercices, sec: exercices, t: mcq, q: "Intrusul: cheval – journal – animal – carnaval", o: ["cheval", "journal", "animal", "carnaval"], a: 3, e: "Carnavals; celelalte fac -aux."}
+- {id: "f5f-1", at: final, sec: particuliers, t: mcq, q: "„Un hôpital” → „des ___”", o: ["hôpitals", "hôpitaux", "hôpitales", "hôpitaus"], a: 1, e: "-al → -aux."}
+- {id: "f5f-2", at: final, sec: particuliers, t: mcq, q: "„La voix” → „les ___”", o: ["voixs", "voix", "voixes", "voiaux"], a: 1, e: "-x rămâne la fel."}
+- {id: "f5f-3", at: final, sec: particuliers, t: match, q: "Singular → plural.", pairs: [["un cheval", "des chevaux"], ["un bal", "des bals"], ["un cours", "des cours"]], e: "-aux; excepție -als; -s rămâne."}
+- {id: "f5f-4", at: final, sec: exercices, t: mcq, q: "„Les (corbeau) sont des (oiseau).”", o: ["corbeaus … oiseaus", "corbeaux … oiseaux", "corbeaux … oiseaus", "corbeau … oiseau"], a: 1, e: "-eau → -eaux, de două ori."}
+- {id: "f5f-5", at: final, sec: exercices, t: mcq, q: "Intrusul: bateau – photo – chapeau – château", o: ["bateau", "photo", "chapeau", "château"], a: 1, e: "Photo → photos; celelalte -eaux."}
+- {id: "f5f-6", at: final, sec: particuliers, t: tf, q: "„Un festival” → „des festivals”.", a: true, e: "Excepție de la -al → -aux."}
+- {id: "f5f-7", at: final, sec: general, t: mcq, q: "„Le poisson” → „les ___”", o: ["poissons", "poissaux", "poisson", "poissonx"], a: 0, e: "Regula generală: + s."}
+- {id: "f5f-8", at: final, sec: particuliers, t: tf, q: "„Un nez” → „des nezs”.", a: false, e: "-z rămâne: des nez."}

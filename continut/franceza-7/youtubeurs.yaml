@@ -1,0 +1,124 @@
+slug: youtubeurs
+titlu: "Je m'informe : les youtubeurs préférés des ados français"
+eticheta: "Limba franceză · Unitatea 5 · Lecția 10 din 12"
+intrebare: "De unde află știrile un adolescent francez? Mai des de la un youtuber decât de la televizor"
+intro: "Un sondaj din 2022 arată că adolescenții francezi preferă **videoclipurile** ca să se informeze. Îi cunoști pe cei trei youtuberi preferați (**Squeezie**, **Michou**, **Cyprien**), afli ce s-a schimbat de atunci și ce riscuri are YouTube pentru cei de vârsta ta."
+durata: cam 20 de minute
+descriere: "Les youtubeurs préférés des ados français, lecție de franceză pentru clasa a VII-a: sondajul CSA 2022 (84% preferă videoclipurile), Squeezie, Michou și Cyprien, riscurile YouTube și vârsta minimă pentru cont, cu pronunție audio și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desene: video, tabletă, distribuire, ceas"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><g transform="translate(30 30) scale(1.6)"><rect x="6" y="18" width="88" height="64" rx="16" fill="#e74c3c"/><path d="M40 34v32l28-16z" fill="#fff"/></g><g transform="translate(210 30) scale(1.6)"><rect x="10" y="14" width="80" height="72" rx="8" fill="#1c2833"/><rect x="16" y="20" width="68" height="60" rx="2" fill="#f5cba7"/><circle cx="50" cy="50" r="14" fill="#e67e22"/><path d="M46 43v14l12-7z" fill="#fff"/></g><g transform="translate(30 210) scale(1.6)"><g stroke="#16a085" stroke-width="6"><path d="M28 50L72 24M28 50l44 26"/></g><g fill="#16a085"><circle cx="28" cy="50" r="13"/><circle cx="72" cy="24" r="13"/><circle cx="72" cy="76" r="13"/></g></g><g transform="translate(210 210) scale(1.6)"><circle cx="50" cy="50" r="40" fill="#fff" stroke="#2c3e50" stroke-width="6"/><path d="M50 50V24M50 50l18 10" stroke="#e74c3c" stroke-width="6" stroke-linecap="round"/></g></svg>
+ghiceste:
+  intrebare: "Într-un sondaj din 2022, câți dintre adolescenții francezi de 13–17 ani au spus că preferă **videoclipurile** ca să se informeze?"
+  variante: "a) 24% · b) 54% · c) 84%"
+  raspuns: |
+    **c) 84%**. Sondajul a fost făcut de institutul **CSA** în octombrie 2022, pe 1.003 adolescenți francezi de 13–17 ani. Rețelele sociale au fost sursa preferată de informații, înaintea televiziunii.
+sectiuni:
+- id: etude
+  titlu: "L'étude : comment s'informent les ados ?"
+  toc: Sondajul
+  md: |
+    :::cards
+    **qui ?** institutul de sondare **CSA**, în **octombrie 2022**, pentru grupul de presă Milan și YouTube
+    **combien ?** **1.003** adolescenți francezi de **13–17 ani**
+    **les vidéos** **84%** preferă videoclipurile ca să se informeze (*s'informer*)
+    **YouTube** preferat de aproximativ **20%** dintre cei de 13–14 ani și **15%** dintre cei de 15–17 ani
+    **les youtubeurs** **Squeezie 22%**, **Michou 17%**, **Cyprien 9%**
+    :::
+
+    Cuvinte din articol: *une étude* (un studiu), *les sondés* (cei întrebați), *s'informer* (a se informa), *privilégier* (a prefera), *surpasser* (a depăși), *un abonné* (un abonat), *une chaîne* (un canal).
+
+    [[mini]]
+- id: portraits
+  titlu: "Trois portraits"
+  toc: Cei trei
+  md: |
+    | | Squeezie | Michou | Cyprien |
+    |---|---|---|---|
+    | Numele real | *Lucas Hauchard* | *Miguel Mattioli* | *Cyprien Iov* |
+    | Începutul | canalul în **2011**, la **15 ani** | prima filmare la **14 ani** (2015) | (manualul nu spune) |
+    | Cunoscut pentru | umor, clipuri muzicale, jocuri video, povești ciudate | jocurile *Fortnite* și *Clash Royale*, umor | umor, desen, benzi desenate |
+    | Detalii | primul album în **2020**; pasionat de **Japonia** | născut la **2 octombrie 2001**, **mezinul** din 10 copii; primul clip muzical în 2020 | prima bandă desenată în **2015**; actor, scenarist, prezentator |
+
+    [[lab portraits]]
+
+    :::test
+    Manualul (după date mai vechi) spune că Squeezie are **17,6 milioane** de abonați și că Cyprien **a fost mult timp** cel mai urmărit youtuber din Franța. La exercițiul „*C'est le youtubeur français le plus suivi*” răspunzi după text.
+    ---
+    Cifrele se schimbă mereu. În ianuarie 2025, Squeezie avea **19,3 milioane** de abonați, Cyprien **14,5** și Michou **10,2**. Squeezie a fost pe primul loc în Franța din 2019, dar din **mai 2024** primul loc îl ocupă **Tibo InShape** (25,7 milioane).
+    :::
+
+    [[mini]]
+- id: risques
+  titlu: "YouTube : attention aux risques"
+  toc: Riscurile
+  md: |
+    În materialul video din manual se vorbește despre YouTube, unul dintre cele mai vizitate site-uri din lume. Ideile principale, cu cuvintele noastre:
+
+    :::chain
+    - *Tout est ouvert* : site-ul publică videoclipurile fără să le verifice înainte, așa că poți da peste **conținut șocant** (*des contenus choquants*).
+    - *On ne voit pas le temps passer* : îți propune mereu alt clip și 2 minute devin 2 ore.
+    - *Les suggestions ne sont pas toujours adaptées à ton âge.*
+    - Contul: YouTube cere **cel puțin 13 ani**; în Franța, sub **15 ani**, e nevoie și de **acordul părinților** (*l'accord de tes parents*).
+    :::
+
+    :::box Exemplu rezolvat: Squeezie, Michou ou Cyprien ?
+    *Il publie sa première vidéo à 14 ans.* → **Michou** (Squeezie a început la 15).
+
+    *Il se passionne pour le dessin.* → **Cyprien** (a publicat benzi desenate).
+
+    *Il est le plus jeune de sa famille.* → **Michou** (*le cadet* = mezinul).
+
+    *Il aime la culture japonaise.* → **Squeezie**.
+
+    Metoda: caută în text **cuvântul-cheie** (*14 ans, dessin, cadet, japonaise*) și vezi în ce paragraf apare.
+    :::
+
+    :::ro Și în România
+    Programul **Ora de Net** al organizației **Salvați Copiii** marchează în fiecare februarie **Ziua Siguranței pe Internet** (*Safer Internet Day*). Un sondaj al lor arată că videoclipurile și jocurile sunt principalele activități online ale copiilor, iar la adolescenți vizionarea de clipuri ajunge la circa **jumătate** din timpul petrecut online, după spusele părinților.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Sondajul **CSA 2022**: **84%** dintre adolescenții francezi preferă **videoclipurile** ca să se informeze."
+- "Preferații: **Squeezie (22%)**, **Michou (17%)**, **Cyprien (9%)**."
+- "**Squeezie** (Lucas Hauchard): canal din 2011, la 15 ani; album în 2020; iubește Japonia."
+- "**Michou** (Miguel Mattioli): primul video la 14 ani, mezinul din 10 copii; **Cyprien** (Cyprien Iov): umor, benzi desenate, actor."
+- "YouTube: **contenus choquants**, timp pierdut, sugestii nepotrivite; cont de la **13 ani**, acordul părinților până la **15** (Franța)."
+greseli:
+- ["un abonné = un abonament", "*Un abonné* = un **abonat** (o persoană); abonamentul = *un abonnement*."]
+- ["le cadet = cel mai mare", "*Le cadet* = **mezinul**, cel mai mic."]
+- ["une chaîne YouTube = un lanț", "Aici *une chaîne* = un **canal** (TV, YouTube)."]
+- ["Squeezie e și azi cel mai urmărit youtuber francez.", "Din mai 2024 primul e **Tibo InShape**."]
+glosar:
+- [s'informer, "a se informa"]
+- [un abonné, "un abonat"]
+- [une chaîne, "un canal (YouTube, TV)"]
+- [le cadet, "mezinul"]
+- [une fratrie, "frații dintr-o familie"]
+- [une BD (bande dessinée), "o bandă desenată"]
+- [choquant, "șocant"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 5, „Je m'informe : les youtubeurs préférés des ados français”. Textul lecției e scris independent."
+- "[CSA, Étude Adolescents, noiembrie 2022](https://csa.eu/wp-content/uploads/2022/11/2200079-CSA-Etude-Adolescents.pdf): 1.003 adolescenți, 84% preferă videoclipurile; Squeezie 22%, Michou 17%, Cyprien 9%."
+- "[Les chaînes YouTube les plus suivies en France](https://www.blogdumoderateur.com/chaines-youtube-suivies-france-monde/) (Blog du Modérateur, actualizat 9 ianuarie 2025): abonații și primul loc al lui Tibo InShape."
+- "[Squeezie](https://en.wikipedia.org/wiki/Squeezie) (Wikipedia): canalul din 2011, albumul Oxyz din 2020; [Yoko Shop, inspirat de Japonia](https://gensdinternet.fr/2019/07/04/pour-yoko-shop-squeezie-et-son-frere-se-sont-inspires-du-japon/) (Les Gens d'Internet)."
+- "[Michou](https://fr.vikidia.org/wiki/Michou) (Vikidia) și [Michou, petit dernier d'une famille XXL](https://www.75secondes.fr/actualites/michou-24-ans-et-petit-dernier-dune-famille-xxl) (75secondes)."
+- "[Roger et ses humains, une BD signée Cyprien](https://leclaireur.fnac.com/article/cp28926-roger-et-ses-humains-une-bd-signee-cyprien/) (Fnac L'Éclaireur)."
+- "[Salvați Copiii, Ziua Siguranței pe Internet 2024](https://spotmedia.ro/stiri/social/salvati-copiii-marcheaza-ziua-sigurantei-pe-internet-2024-prin-actiuni-menite-sa-combata-abuzurile-online) (Spotmedia)."
+linkuri_subsol:
+- [lire-le-numerique.html, "Lecția anterioară: Je lis et je comprends"]
+- [mon-appli-video.html, "Lecția următoare: Projet : mon appli préférée"]
+intrebari:
+- {id: "f5j-m1", at: etude, sec: etude, t: mcq, q: "Cât la sută dintre adolescenți preferă videoclipurile ca să se informeze?", o: ["22%", "48%", "84%", "100%"], a: 2, e: "84% (CSA, 2022)."}
+- {id: "f5j-m2", at: etude, sec: etude, t: mcq, q: "Youtuberul preferat de cei mai mulți (22%):", o: ["Michou", "Cyprien", "Squeezie", "Tibo InShape"], a: 2, e: "Squeezie, 22%."}
+- {id: "f5j-m3", at: portraits, sec: portraits, t: mcq, q: "„Il se passionne pour le dessin.”", o: ["Squeezie", "Michou", "Cyprien", "niciunul"], a: 2, e: "Cyprien a publicat benzi desenate."}
+- {id: "f5j-m4", at: portraits, sec: portraits, t: tf, q: "Michou este mezinul unei familii cu 10 copii.", a: true, e: "Le cadet d'une fratrie de dix enfants."}
+- {id: "f5j-m5", at: risques, sec: risques, t: mcq, q: "De la ce vârstă cere YouTube să ai cont?", o: ["10 ani", "13 ani", "16 ani", "18 ani"], a: 1, e: "13 ani; în Franța, cu acordul părinților până la 15."}
+- {id: "f5j-1", at: final, sec: portraits, t: match, q: "Youtuberul și numele real.", pairs: [["Squeezie", "Lucas Hauchard"], ["Michou", "Miguel Mattioli"], ["Cyprien", "Cyprien Iov"]], e: "Pseudonimele și numele reale."}
+- {id: "f5j-2", at: final, sec: portraits, t: mcq, q: "„Il publie sa première vidéo à 14 ans.”", o: ["Squeezie", "Michou", "Cyprien", "toți trei"], a: 1, e: "Michou; Squeezie a început la 15."}
+- {id: "f5j-3", at: final, sec: portraits, t: mcq, q: "„Il aime la culture japonaise.”", o: ["Squeezie", "Michou", "Cyprien", "niciunul"], a: 0, e: "Squeezie."}
+- {id: "f5j-4", at: final, sec: etude, t: mcq, q: "„Un abonné” înseamnă:", o: ["un abonament", "un abonat", "o reclamă", "un canal"], a: 1, e: "Persoana care urmărește canalul."}
+- {id: "f5j-5", at: final, sec: risques, t: tf, q: "YouTube verifică toate videoclipurile înainte de publicare.", a: false, e: "Tout est ouvert: le publică fără să le verifice înainte."}
+- {id: "f5j-6", at: final, sec: portraits, t: tf, q: "Din mai 2024, Tibo InShape are cei mai mulți abonați dintre youtuberii francezi.", a: true, e: "L-a depășit pe Squeezie."}
+- {id: "f5j-7", at: final, sec: risques, t: mcq, q: "„On ne voit pas le temps passer” înseamnă:", o: ["nu vezi ceasul", "nu-ți dai seama cât timp trece", "nu ai timp", "timpul stă pe loc"], a: 1, e: "Două minute devin două ore."}
+- {id: "f5j-8", at: final, sec: etude, t: mcq, q: "„Les sondés” sunt:", o: ["cei care au făcut sondajul", "cei întrebați în sondaj", "youtuberii", "părinții"], a: 1, e: "Persoanele întrebate."}

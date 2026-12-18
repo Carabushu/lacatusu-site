@@ -1,0 +1,104 @@
+slug: futur-simple
+titlu: "Le futur simple : avoir et être"
+eticheta: "Limba franceză · Unitatea 5 · Lecția 7 din 12"
+intrebare: "„Quand je serai grand, j'aurai un robot”: cum vorbești despre viitor în franceză?"
+intro: "Viitorul simplu (**le futur simple**) al verbelor **avoir** și **être**: rădăcinile *aur-* și *ser-*, cele șase terminații care sunt aceleași pentru toate verbele, forma negativă și interogativă și cum îți povestești planurile."
+durata: cam 20 de minute
+descriere: "Le futur simple al verbelor avoir și être pentru clasa a VII-a: j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront; je serai, tu seras, il sera, nous serons, vous serez, ils seront; forma negativă și interogativă, cu pronunție audio și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desene: ceas, un elev care vorbește, laptop, joc"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><g transform="translate(30 30) scale(1.6)"><circle cx="50" cy="50" r="40" fill="#fff" stroke="#2c3e50" stroke-width="6"/><path d="M50 50V24M50 50l18 10" stroke="#e74c3c" stroke-width="6" stroke-linecap="round"/></g><g transform="translate(210 30) scale(1.6)"><circle cx="32" cy="36" r="14" fill="#f0b27a"/><path d="M8 90q0-30 24-30t24 30z" fill="#8e1b5c"/><path d="M58 14h32q6 0 6 6v20q0 6-6 6H74l-10 10V46h-6q-6 0-6-6V20q0-6 6-6z" fill="#2ecc71"/><path d="M64 26h20M64 34h14" stroke="#fff" stroke-width="4"/></g><g transform="translate(30 210) scale(1.6)"><rect x="16" y="16" width="68" height="46" rx="4" fill="#2c3e50"/><rect x="21" y="21" width="58" height="36" fill="#85c1e9"/><path d="M6 66h88l-6 14H12z" fill="#aab7b8"/><rect x="40" y="68" width="20" height="4" rx="2" fill="#7f8c8d"/></g><g transform="translate(210 210) scale(1.6)"><path d="M22 34h56q16 0 18 26 2 22-12 22-8 0-14-12H30q-6 12-14 12-14 0-12-22 2-26 18-26z" fill="#5b2c6f"/><path d="M26 48h14M33 41v14" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="66" cy="44" r="4" fill="#f4d03f"/><circle cx="74" cy="52" r="4" fill="#e74c3c"/><circle cx="58" cy="52" r="4" fill="#2ecc71"/><circle cx="66" cy="60" r="4" fill="#3498db"/></g></svg>
+ghiceste:
+  intrebare: "Ce terminație lipsește? „*Nous aur___ un chien.*”"
+  variante: "a) -ez · b) -ons · c) -ont"
+  raspuns: |
+    **b) -ons**: *nous aurons*. Terminațiile viitorului sunt aceleași ca prezentul lui *avoir*, fără „av-” la *nous* și *vous*: *-ai, -as, -a, -ons, -ez, -ont*.
+sectiuni:
+- id: formation
+  titlu: "La formation"
+  toc: Formarea
+  md: |
+    **Futur simple = rădăcina viitorului + terminația.** Terminațiile sunt aceleași pentru **toate** verbele:
+
+    | Pronume | Terminația | AVOIR (rădăcina **aur-**) | ÊTRE (rădăcina **ser-**) |
+    |---|---|---|---|
+    | je (j') | **-ai** | *j'aurai* | *je serai* |
+    | tu | **-as** | *tu auras* | *tu seras* |
+    | il / elle / on | **-a** | *il aura* | *elle sera* |
+    | nous | **-ons** | *nous aurons* | *nous serons* |
+    | vous | **-ez** | *vous aurez* | *vous serez* |
+    | ils / elles | **-ont** | *ils auront* | *elles seront* |
+
+    Truc de memorare: terminațiile seamănă cu prezentul lui *avoir*: (j')**ai**, (tu) **as**, (il) **a**, (ils) **ont**.
+
+    **Pronunția**: *j'aurai* [ʒɔʁe] și *tu auras* [ty ɔʁa] se aud aproape ca *je serai* [ʒə səʁe], dar cu alt început. Literele **-s** de la *tu auras* și **-t** de la *ils auront* nu se aud.
+
+    [[lab machine]]
+
+    [[mini]]
+- id: formes
+  titlu: "Négation et question"
+  toc: Negativ, întrebare
+  md: |
+    :::cards
+    **forma negativă** *ne* înainte, *pas* după verb: *Tu **n'**auras **pas** cette voiture.* *Il **ne** sera **pas** attentif.*
+    **întrebare cu inversiune** *Aura-**t**-il envie de sortir ?* *Sera-t-il champion ?* (la *il/elle*, între două vocale apare **-t-**)
+    **întrebare cu est-ce que** *Est-ce qu'il aura envie de sortir ?* *Est-ce qu'il sera champion ?*
+    :::
+
+    De ce *aura-**t**-il*? Ca să nu se lovească două vocale (*a* și *il*); *-t-* nu înseamnă nimic, doar ajută pronunția.
+
+    [[mini]]
+- id: projets
+  titlu: "Parler de ses projets d'avenir"
+  toc: Viitorul tău
+  md: |
+    Cu *être* și *avoir* la viitor poți spune cum îți imaginezi viața peste ani. Expresia de pornire: ***Quand je serai grand(e), …*** (când voi fi mare).
+
+    :::box Exemplu rezolvat: completează cu être sau avoir la viitor
+    *Quand je **serai** grand, je **serai** créateur de jeux vidéo. J'**aurai** une belle maison. Mes amis et moi, nous **aurons** notre propre studio. Nous **serons** très heureux.*
+
+    Cum ai ales: *grand, créateur, heureux* sunt **cum ești** → *être*; *une maison, un studio* sunt **ce ai** → *avoir*. Apoi pui terminația după pronume.
+    :::
+
+    Planurile apropiate le spui de obicei cu **le futur proche** (*aller* + infinitiv): *Ce soir, je **vais regarder** un film.* Viitorul simplu e mai potrivit pentru planuri mai îndepărtate sau mai sigure: *L'année prochaine, j'**aurai** 14 ans.*
+
+    :::ro Viitorul în română și în franceză
+    Româna face viitorul din **două cuvinte**: *voi fi, vei avea* (sau *o să fiu*). Franceza îl face dintr-**un singur cuvânt**, cu terminația lipită: *je serai* = voi fi, *tu auras* = vei avea. Când traduci, nu căuta un cuvânt pentru „voi”: e deja în *-ai*.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Futur simple = **rădăcină + -ai, -as, -a, -ons, -ez, -ont**."
+- "**avoir → aur-**: j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront."
+- "**être → ser-**: je serai, tu seras, il sera, nous serons, vous serez, ils seront."
+- "Negativ: **ne … pas** în jurul verbului: *Il ne sera pas là.*"
+- "Întrebare: **Sera-t-il… ? / Est-ce qu'il sera… ?**"
+greseli:
+- ["je serais (pentru „voi fi”)", "*je **serai*** (fără s: *serais* e condițional, „aș fi”)"]
+- ["ils seront → ils serons", "*ils sero**nt*** (-ont la ils, -ons la nous)"]
+- ["Aura il envie ?", "*Aura**-t-**il envie ?*"]
+- ["Je ne serai attentif pas.", "*Je **ne** serai **pas** attentif.*"]
+glosar:
+- [le futur simple, "viitorul simplu"]
+- [quand je serai grand, "când voi fi mare"]
+- [un créateur de jeux vidéo, "un creator de jocuri video"]
+- [heureux, "fericit"]
+- [l'année prochaine, "anul viitor"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 5, „Je m'entraîne en grammaire : le futur simple”. Exemplele sunt rescrise."
+linkuri_subsol:
+- [pluriel-noms.html, "Lecția anterioară: Le pluriel des noms"]
+- [verbe-pouvoir.html, "Lecția următoare: Le verbe pouvoir"]
+intrebari:
+- {id: "f5g-m1", at: formation, sec: formation, t: mcq, q: "„Tu ___ bientôt 14 ans.”", o: ["aurai", "auras", "aura", "aurez"], a: 1, e: "Tu auras."}
+- {id: "f5g-m2", at: formation, sec: formation, t: mcq, q: "Rădăcina viitorului lui être:", o: ["êt-", "ét-", "ser-", "sui-"], a: 2, e: "Je serai, tu seras…"}
+- {id: "f5g-m3", at: formes, sec: formes, t: mcq, q: "Întrebarea corectă:", o: ["Sera il champion ?", "Sera-t-il champion ?", "Il sera-t-il champion ?", "Est-ce il sera champion ?"], a: 1, e: "-t- între două vocale."}
+- {id: "f5g-m4", at: projets, sec: projets, t: mcq, q: "„Quand je ___ grand, je ___ pilote.”", o: ["serai … serai", "aurai … serai", "suis … serai", "serai … aurai"], a: 0, e: "Être de două ori."}
+- {id: "f5g-1", at: final, sec: formation, t: mcq, q: "„Elle ___ médecin.”", o: ["serai", "sera", "seras", "seront"], a: 1, e: "Elle sera."}
+- {id: "f5g-2", at: final, sec: formation, t: mcq, q: "„Vous ___ une belle journée.”", o: ["aurez", "aurons", "auront", "aurai"], a: 0, e: "Vous aurez."}
+- {id: "f5g-3", at: final, sec: formation, t: mcq, q: "„Ils ___ au zoo.”", o: ["serons", "seront", "serez", "sera"], a: 1, e: "Ils seront."}
+- {id: "f5g-4", at: final, sec: formation, t: match, q: "Prezent → viitor.", pairs: [["vous avez", "vous aurez"], ["nous sommes", "nous serons"], ["il est", "il sera"]], e: "Avoir → aur-, être → ser-."}
+- {id: "f5g-5", at: final, sec: formes, t: tf, q: "„Tu n'auras pas cette voiture” este forma negativă corectă.", a: true, e: "N' înainte de vocală, pas după verb."}
+- {id: "f5g-6", at: final, sec: formation, t: mcq, q: "„J'ai un nouvel ordinateur.” → viitor:", o: ["J'aurai un nouvel ordinateur.", "J'aurais un nouvel ordinateur.", "Je serai un nouvel ordinateur.", "J'aura un nouvel ordinateur."], a: 0, e: "J'aurai (fără s)."}
+- {id: "f5g-7", at: final, sec: formation, t: tf, q: "Terminațiile viitorului sunt aceleași pentru toate verbele.", a: true, e: "-ai, -as, -a, -ons, -ez, -ont."}
+- {id: "f5g-8", at: final, sec: projets, t: mcq, q: "„Ma sœur ___ les yeux de sa mère.”", o: ["sera", "aura", "serai", "aurons"], a: 1, e: "Ochii îi ai: avoir → elle aura."}

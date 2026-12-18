@@ -1,0 +1,111 @@
+slug: accro-a-mon-portable
+titlu: "Recapitulare : Accro à mon portable"
+eticheta: "Limba franceză · Unitatea 5 · Recapitulare"
+intrebare: "Ești gata de test? Toată unitatea „Accro à mon portable” pe o pagină"
+intro: "Tot ce ai învățat în unitate, adunat: **intenția și planurile**, cuvintele **computerului, telefonului și internetului**, **femininul** și **pluralul** substantivelor, **viitorul** lui *avoir* și *être* și verbul **pouvoir**. Vezi cum arată testul din manual și exersează pe teste cu notă."
+durata: cam 30 de minute
+descriere: "Recapitulare franceză clasa a VII-a, unitatea 5 Accro à mon portable: exprimer l'intention, vocabularul tehnologiei, femininul și pluralul substantivelor, futur simple (avoir, être), verbul pouvoir, structura testului Je vérifie mes savoir-faire și teste cu notă."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desene: telefon, tastatură, mesaj, emoticon"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><g transform="translate(30 30) scale(1.6)"><rect x="28" y="6" width="44" height="88" rx="8" fill="#1c2833"/><rect x="32" y="14" width="36" height="66" rx="2" fill="#a9cce3"/><g fill="#fff"><rect x="36" y="20" width="12" height="12" rx="3"/><rect x="52" y="20" width="12" height="12" rx="3"/><rect x="36" y="36" width="12" height="12" rx="3"/><rect x="52" y="36" width="12" height="12" rx="3"/></g><circle cx="50" cy="87" r="3.5" fill="#566573"/></g><g transform="translate(210 30) scale(1.6)"><rect x="4" y="30" width="92" height="40" rx="6" fill="#566573"/><g fill="#ecf0f1"><rect x="10" y="36" width="10" height="8" rx="1.5"/><rect x="23" y="36" width="10" height="8" rx="1.5"/><rect x="36" y="36" width="10" height="8" rx="1.5"/><rect x="49" y="36" width="10" height="8" rx="1.5"/><rect x="62" y="36" width="10" height="8" rx="1.5"/><rect x="75" y="36" width="15" height="8" rx="1.5"/><rect x="14" y="47" width="10" height="8" rx="1.5"/><rect x="27" y="47" width="10" height="8" rx="1.5"/><rect x="40" y="47" width="10" height="8" rx="1.5"/><rect x="53" y="47" width="10" height="8" rx="1.5"/><rect x="66" y="47" width="10" height="8" rx="1.5"/><rect x="79" y="47" width="11" height="8" rx="1.5"/><rect x="24" y="58" width="52" height="7" rx="1.5"/></g></g><g transform="translate(30 210) scale(1.6)"><path d="M10 16h80q6 0 6 6v42q0 6-6 6H38l-18 16v-16H10q-6 0-6-6V22q0-6 6-6z" fill="#3498db"/><g fill="#fff"><circle cx="30" cy="43" r="6"/><circle cx="50" cy="43" r="6"/><circle cx="70" cy="43" r="6"/></g></g><g transform="translate(210 210) scale(1.6)"><circle cx="50" cy="50" r="42" fill="#f7dc6f" stroke="#b9770e" stroke-width="3"/><path d="M30 30q-8 0-8 8 0 6 14 16 14-10 14-16 0-8-8-8-4 0-6 4-2-4-6-4zM58 30q-8 0-8 8 0 6 14 16 14-10 14-16 0-8-8-8-4 0-6 4-2-4-6-4z" fill="#e74c3c" transform="translate(-4 0) scale(1)"/><path d="M30 64q20 20 40 0z" fill="#6e2c00"/></g></svg>
+ghiceste:
+  intrebare: "Câte puncte are testul „Je vérifie mes savoir-faire” din manual?"
+  variante: "a) 10 · b) 50 · c) 100"
+  raspuns: |
+    **c) 100 de puncte**, în 6 exerciții. Între 90 și 100: *Bravo, bon travail !*; între 80 și 89: *Assez bien !*; sub 80: *Tu dois améliorer ton travail.*
+sectiuni:
+- id: notions
+  titlu: "Tout ce qu'il faut savoir"
+  toc: Noțiunile
+  md: |
+    | Tema | Ce trebuie să știi | Lecția |
+    |---|---|---|
+    | Telefonul | *le portable, une appli, un texto, surfer, en ligne, le temps d'écran* | [Accro à mon portable](accro-portable.html) |
+    | Intenția | *je veux / voudrais / aimerais / espère* + inf.; *avoir envie de, avoir l'intention de, envisager de* | [Exprimer l'intention](exprimer-intention.html) |
+    | Computerul | *l'écran, le clavier, la souris, la webcam, l'imprimante, la clé USB*; *il / elle sert à* | [L'ordinateur](ordinateur-internet.html) |
+    | Internet, SMS | *un internaute, un réseau social, un virus, un spam, télécharger, poster; slt, stp, A+* | [Les textos](portable-textos.html) |
+    | Feminin | *+e; -enne, -ette; -ière; -euse; -trice; -ve; architecte = la fel* | [Le féminin](feminin-noms.html) |
+    | Plural | *+s; -eaux; -aux (dar bals, carnavals, festivals); -s, -x, -z la fel* | [Le pluriel](pluriel-noms.html) |
+    | Viitorul | *aur- / ser-* + *-ai, -as, -a, -ons, -ez, -ont* | [Le futur simple](futur-simple.html) |
+    | Pouvoir | *peux, peux, peut, pouvons, pouvez, peuvent*; e mut [ə] | [Pouvoir](verbe-pouvoir.html) |
+    | Lectură, cultură | Paxo Phone, siguranța online, youtuberii, proiectul video | [Je lis](lire-le-numerique.html), [Youtubeurs](youtubeurs.html), [Projet](mon-appli-video.html) |
+
+    [[lab recapitulare]]
+
+    [[mini]]
+- id: test
+  titlu: "Le test du manuel : Je vérifie mes savoir-faire"
+  toc: Testul
+  md: |
+    Testul de la sfârșitul unității are **6 exerciții** și **100 de puncte**:
+
+    :::chain
+    - **Lectură** (20 p): un text despre un obiect (în manual, despre **emoji**), cu 5 afirmații *vrai / faux*.
+    - **Vocabular** (20 p): asociezi obiectul cu folosirea lui (*Avec le clavier, on tape les lettres*).
+    - **Femininul** (10 p): *un écolier → une écolière*, și invers.
+    - **Pluralul** (20 p): găsești intrusul și pui la plural (*le bras → les bras*).
+    - **Viitorul** (20 p): treci *avoir* și *être* de la prezent la viitor.
+    - **Pouvoir** (10 p): completezi cu forma potrivită, și la negativ.
+    :::
+
+    :::box Exemplu rezolvat (cu alte exemple decât în manual)
+    **2. Asociază:** *On utilise l'imprimante…* → *… pour imprimer des documents.*
+
+    **3. Feminin:** *un boulanger → une **boulangère***; *une lectrice → un **lecteur***.
+
+    **4. Intrusul:** *gâteau – rideau – radio – oiseau* → **radio** (*des radios*, nu -eaux). **Plural:** *le prix → les **prix***.
+
+    **5. Viitor:** *Tu es en vacances.* → *Tu **seras** en vacances.* *Nous avons un chat.* → *Nous **aurons** un chat.*
+
+    **6. Pouvoir:** *Vous ne ___ pas entrer.* → ***pouvez***.
+    :::
+
+    :::test
+    Textul despre emoji din test spune că japonezul **Shigetaka Kurita** le-a inventat în **1998** și că primele 176 erau **în alb-negru**. La test răspunzi după text: *vrai* pentru „à leur apparition, les emojis sont en noir et blanc”.
+    ---
+    Muzeul de Artă Modernă din New York (MoMA), care are setul original din **2016**, datează emoji-urile **1998–1999** și spune că au fost lansate de compania NTT DOCOMO în **1999**. Desenele aveau doar 12 × 12 pixeli, dar **multe erau colorate** (de exemplu, inima roșie).
+    :::
+
+    :::ro Cuvinte venite din franceză
+    Multe cuvinte din unitate au intrat în română din franceză, după DEX: **ecran** (*écran*), **imprimantă** (*imprimante*), **sonerie** (*sonnerie*), **coafeză** (*coiffeuse*), **jurnal** (*journal*). Folosește-le ca „punți” când înveți.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Intenția: **je veux / voudrais / aimerais / espère** + infinitiv; **avoir envie de, avoir l'intention de, envisager de**."
+- "Tehnologia: **l'écran, le clavier, la souris, la webcam, l'imprimante, la clé USB**; **sert à** + infinitiv."
+- "Feminin: **+e, -enne, -ière, -euse, -trice, -ve**; plural: **+s, -eaux, -aux** (excepții **bals, carnavals, festivals**)."
+- "Viitorul: **j'aurai… / je serai…** (-ai, -as, -a, -ons, -ez, -ont)."
+- "**pouvoir**: peux, peux, peut, pouvons, pouvez, peuvent."
+- "Siguranța online: date personale, pseudo, respect, vorbește cu un adult, timp de ecran, somn."
+greseli:
+- ["une chantrice", "*une **chanteuse***"]
+- ["des festivaux", "*des **festivals***"]
+- ["je serais (voi fi)", "*je **serai***"]
+- ["ils pouvent", "*ils **peuvent***"]
+- ["Je veux de sortir.", "*Je veux sortir.*"]
+glosar:
+- [Je vérifie mes savoir-faire, "Îmi verific ce știu să fac (testul unității)"]
+- ["Bravo, bon travail !", "Bravo, ai lucrat bine!"]
+- [Assez bien, "Destul de bine"]
+- [un emoji / une émoticône, "un emoji, un emoticon"]
+- [un intrus, "un intrus"]
+surse:
+- "Manualul de limba franceză pentru clasa a VII-a, Editura Booklet, Unitatea 5, „Je vérifie mes savoir-faire” (pagina 82) și soluțiile de la pagina 136; exemplele din lecție sunt scrise independent."
+- "[Shigetaka Kurita, Emoji, 1998–1999](https://www.moma.org/collection/works/196070) (MoMA): 176 de emoji, 12 × 12 pixeli, lansate de NTT DOCOMO în 1999; [Shigetaka Kurita](https://en.wikipedia.org/wiki/Shigetaka_Kurita) (Wikipedia): majoritatea erau colorate, intrate în colecția MoMA în 2016."
+- "dexonline: [ecran](https://dexonline.ro/definitie/ecran), [imprimantă](https://dexonline.ro/definitie/imprimant%C4%83), [sonerie](https://dexonline.ro/definitie/sonerie), [coafeză](https://dexonline.ro/definitie/coafez%C4%83), [jurnal](https://dexonline.ro/definitie/jurnal)."
+linkuri_subsol:
+- [mon-appli-video.html, "Lecția anterioară: Projet : mon appli préférée"]
+- [teste-u5.html, "Teste recapitulative cu notă"]
+intrebari:
+- {id: "f5z-m1", at: notions, sec: notions, t: mcq, q: "Care e corectă?", o: ["J'ai l'intention de apprendre.", "J'ai l'intention d'apprendre.", "J'ai intention apprendre.", "J'ai l'intention à apprendre."], a: 1, e: "De → d' înainte de vocală."}
+- {id: "f5z-m2", at: notions, sec: notions, t: match, q: "Potrivește.", pairs: [["nous", "pouvons"], ["ils", "seront"], ["tu", "auras"]], e: "Pouvoir, être, avoir."}
+- {id: "f5z-m3", at: test, sec: test, t: mcq, q: "Intrusul: nez – prix – livres – bras", o: ["nez", "prix", "livres", "bras"], a: 2, e: "Livres e plural cu +s; celelalte rămân la fel la plural."}
+- {id: "f5z-m4", at: test, sec: test, t: mcq, q: "„Un magicien” → „une ___”", o: ["magicienne", "magiciene", "magicière", "magicienine"], a: 0, e: "-en → -enne."}
+- {id: "f5z-1", at: final, sec: notions, t: mcq, q: "„À l'aide de la souris, …”", o: ["on fait défiler les pages.", "on stocke des données.", "on réalise un appel vidéo.", "on tape les lettres."], a: 0, e: "Derulezi paginile."}
+- {id: "f5z-2", at: final, sec: notions, t: mcq, q: "„Le drapeau” → „les ___”", o: ["drapeaus", "drapeaux", "drapeau", "drapeals"], a: 1, e: "-eau → -eaux."}
+- {id: "f5z-3", at: final, sec: notions, t: mcq, q: "„Nous sommes drôles.” → viitor:", o: ["Nous serons drôles.", "Nous serrons drôles.", "Nous aurons drôles.", "Nous serez drôles."], a: 0, e: "Être → nous serons."}
+- {id: "f5z-4", at: final, sec: notions, t: mcq, q: "„Un vendeur” → „une ___”", o: ["vendrice", "vendeuse", "vendeure", "vendère"], a: 1, e: "-eur → -euse."}
+- {id: "f5z-5", at: final, sec: notions, t: mcq, q: "„___-vous venir à huit heures ?”", o: ["Pouvez", "Peuvez", "Peut", "Pouvons"], a: 0, e: "Vous pouvez."}
+- {id: "f5z-6", at: final, sec: test, t: tf, q: "„Le bal” → „les baux”.", a: false, e: "Excepție: les bals."}
+- {id: "f5z-7", at: final, sec: test, t: tf, q: "Între 80 și 89 de puncte, testul din manual spune „Assez bien !”.", a: true, e: "Destul de bine."}
+- {id: "f5z-8", at: final, sec: notions, t: mcq, q: "„Je voudrais ___ informaticien.”", o: ["devenir", "de devenir", "un devenir", "devenir un"], a: 0, e: "Devenir + meserie, fără articol."}

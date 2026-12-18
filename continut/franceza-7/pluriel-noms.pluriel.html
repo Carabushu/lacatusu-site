@@ -1,0 +1,39 @@
+<div class="lab" id="lab-f5f">
+<h3>Laborator: cutiile pluralului</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: întoarce cartonașele</button><button data-m="sort" aria-pressed="false">Sortează: -s, -x sau la fel?</button><button data-m="joc" aria-pressed="false">Provocare: pune la plural</button></div>
+<div data-mod="ex"><div class="carti" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px"></div><div class="out" aria-live="polite">Atinge un cartonaș: se întoarce la plural și auzi ambele forme.</div></div>
+<div data-mod="sort" hidden>
+<p class="fr-q cuv" style="font-size:26px;text-align:center"></p>
+<div class="fr-bar cut" style="justify-content:center"><button data-c="s" style="min-width:110px">Plural în -s</button><button data-c="x" style="min-width:110px">Plural în -x</button><button data-c="=" style="min-width:110px">Rămâne la fel</button></div>
+<div class="out2" aria-live="polite"></div>
+<div class="cutii" style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;font-size:14px;margin-top:8px"></div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f5f');
+// [singular, plural, regula, cutia]
+const W = [["un enfant", "des enfants", "+ s", "s"], ["un écran", "des écrans", "+ s", "s"], ["un œuf", "des œufs", "+ s (f-ul nu se mai aude)", "s"], ["un copain", "des copains", "+ s", "s"], ["un gant", "des gants", "+ s", "s"], ["un exercice", "des exercices", "+ s", "s"], ["une photo", "des photos", "+ s", "s"], ["un bureau", "des bureaux", "-eau → -eaux", "x"], ["un cadeau", "des cadeaux", "-eau → -eaux", "x"], ["un agneau", "des agneaux", "-eau → -eaux", "x"], ["un drapeau", "des drapeaux", "-eau → -eaux", "x"], ["un château", "des châteaux", "-eau → -eaux", "x"], ["un journal", "des journaux", "-al → -aux", "x"], ["un animal", "des animaux", "-al → -aux", "x"], ["un cheval", "des chevaux", "-al → -aux", "x"], ["un signal", "des signaux", "-al → -aux", "x"], ["un canal", "des canaux", "-al → -aux", "x"], ["un bal", "des bals", "excepție: -al → -als", "s"], ["un carnaval", "des carnavals", "excepție: -al → -als", "s"], ["un festival", "des festivals", "excepție: -al → -als", "s"], ["un cours", "des cours", "-s rămâne la fel", "="], ["une souris", "des souris", "-s rămâne la fel", "="], ["une noix", "des noix", "-x rămâne la fel", "="], ["un nez", "des nez", "-z rămâne la fel", "="], ["un ours", "des ours", "-s rămâne la fel", "="]];
+const carti = lab.querySelector('.carti'), out = lab.querySelector('.out');
+carti.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false" style="min-height:56px">${FR.esc(w[0])}</button>`).join('');
+carti.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k], intors = b.getAttribute('aria-pressed') !== 'true';
+  b.setAttribute('aria-pressed', intors); b.textContent = intors ? w[1] : w[0];
+  FR.spune(w[0] + ', ' + w[1]); out.innerHTML = `<i>${FR.esc(w[0])}</i> → <i>${FR.esc(w[1])}</i>: <b>${FR.esc(w[2])}</b>`; });
+const N = {s: 'Plural în -s', x: 'Plural în -x', '=': 'Rămâne la fel'};
+const sort = () => {
+  const ord = FR.amesteca(W.map((w, k) => k)).slice(0, 12), cuv = lab.querySelector('.cuv'), o2 = lab.querySelector('.out2'), cut = lab.querySelector('.cutii');
+  let i = 0, scor = 0, gres = false;
+  cut.innerHTML = Object.keys(N).map(c => `<div data-c="${c}" style="border:2px dashed var(--line,#ccc);border-radius:10px;padding:6px;min-height:60px"><b>${N[c]}</b><br></div>`).join('');
+  const arata = () => { cuv.textContent = i < ord.length ? W[ord[i]][0] : '✔'; if (i >= ord.length) o2.innerHTML = `<b>Gata: ${scor} din ${ord.length} din prima încercare.</b> <button class="iar">Încă o dată</button>`, o2.querySelector('.iar').onclick = sort; };
+  lab.querySelectorAll('.cut button').forEach(b => b.onclick = () => { if (i >= ord.length) return; const w = W[ord[i]];
+    if (b.dataset.c === w[3]) { if (!gres) scor++; gres = false; FR.spune(w[1]); cut.querySelector(`[data-c="${w[3]}"]`).insertAdjacentHTML('beforeend', `<span style="display:inline-block;margin:2px 4px">${FR.esc(w[1])}</span>`); o2.innerHTML = `<span style="color:var(--good)">✔</span> <i>${FR.esc(w[1])}</i> (${FR.esc(w[2])})`; i++; arata(); }
+    else { gres = true; o2.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> Uită-te la ultimele litere și gândește-te la excepții.`; } });
+  o2.textContent = 'În ce cutie intră?'; arata();
+};
+const greseste = p => { const w = p.split(' ').slice(1).join(' '); return [w.replace(/x$/, 's'), w.replace(/aux$/, 'als').replace(/eaux$/, 'eaus'), w.replace(/s$/, 'x'), w + 's', w.replace(/als$/, 'aux')]; };
+const Q = W.map(w => { const art = w[1].split(' ')[0], cor = w[1].split(' ').slice(1).join(' '); const g = FR.amesteca([...new Set(greseste(w[1]))].filter(x => x !== cor)).slice(0, 2); const o = FR.amesteca([cor, ...g]).map(x => art + ' ' + x); return {q: `<i>${FR.esc(w[0])}</i> → ?`, o, a: o.indexOf(w[1]), e: `${FR.esc(w[2])}: <i>${FR.esc(w[1])}</i>.`, dupa: w[1]}; });
+FR.moduri(lab, {sort, joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})});
+}
+</script>

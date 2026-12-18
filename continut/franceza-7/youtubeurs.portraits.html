@@ -1,0 +1,38 @@
+<div class="lab" id="lab-f5j">
+<h3>Laborator: Squeezie, Michou sau Cyprien?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: graficul sondajului</button><button data-m="joc" aria-pressed="false">Provocare: cine e?</button></div>
+<div data-mod="ex">
+<svg viewBox="0 0 400 210" role="img" aria-label="Grafic: Squeezie 22%, Michou 17%, Cyprien 9%"><g class="bare"></g><line x1="110" y1="20" x2="110" y2="180" stroke="var(--mute)"/><text x="110" y="200" font-size="12" fill="var(--mute)">0%</text><text x="352" y="200" font-size="12" fill="var(--mute)" text-anchor="end">22%</text></svg>
+<div class="out" aria-live="polite">Atinge o bară: afli cine e youtuberul și auzi o propoziție despre el.</div>
+<p class="fr-nota">Sursa: CSA, octombrie 2022, 1.003 adolescenți francezi de 13–17 ani; procentul celor care au numit youtuberul ca sursă de informație.</p>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f5j'), out = lab.querySelector('[data-mod=ex] .out');
+const Y = [
+  ["Squeezie", 22, "#e74c3c", "Squeezie, de son vrai nom Lucas Hauchard, crée sa chaîne en 2011, à quinze ans.", "Lucas Hauchard, născut în 1996. Umor, clipuri muzicale, jocuri video, povești ciudate. Primul album: 2020. Pasionat de Japonia."],
+  ["Michou", 17, "#2e86c1", "Michou, de son vrai nom Miguel Mattioli, est le cadet d'une fratrie de dix enfants.", "Miguel Mattioli, născut la 2 octombrie 2001. Primul video la 14 ani; Fortnite, Clash Royale, umor. Primul clip muzical: 2020."],
+  ["Cyprien", 9, "#27ae60", "Cyprien adore le dessin. Il publie sa première BD en 2015.", "Cyprien Iov. Umor, desen, benzi desenate (2015); actor, scenarist, prezentator TV. Multă vreme cel mai urmărit youtuber din Franța."],
+];
+const g = lab.querySelector('.bare');
+g.innerHTML = Y.map((y, k) => { const w = y[1] / 22 * 240, yy = 30 + k * 52; return `<g data-k="${k}" style="cursor:pointer" tabindex="0" role="button" aria-label="${y[0]} ${y[1]}%"><rect x="0" y="${yy - 6}" width="400" height="48" fill="transparent"/><text x="102" y="${yy + 24}" text-anchor="end" font-size="16" font-weight="700" fill="currentColor">${y[0]}</text><rect x="110" y="${yy}" width="${w}" height="36" rx="6" fill="${y[2]}"/><text x="${116 + w}" y="${yy + 24}" font-size="16" fill="currentColor">${y[1]}%</text></g>`; }).join('');
+g.querySelectorAll('g[data-k]').forEach(b => { const go = () => { const y = Y[+b.dataset.k]; FR.spune(y[3]); out.innerHTML = `<b>${y[0]} (${y[1]}%)</b><br><i>${FR.esc(y[3])}</i><br>${FR.esc(y[4])}`; }; b.onclick = go; b.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } }; });
+const N = ['Squeezie', 'Michou', 'Cyprien'];
+const Q = [
+  ["Il publie sa première vidéo à 14 ans.", 1, "Michou (Squeezie a început la 15)."],
+  ["Il se passionne pour le dessin.", 2, "Cyprien, autor de benzi desenate."],
+  ["Il est le plus jeune de sa famille.", 1, "Michou, le cadet d'une fratrie de dix enfants."],
+  ["Il a longtemps été le youtubeur le plus suivi de France.", 2, "Cyprien, după textul manualului."],
+  ["Il joue dans des films.", 2, "Cyprien e și actor."],
+  ["Il aime la culture japonaise.", 0, "Squeezie."],
+  ["Il sort son premier album de musique en 2020.", 0, "Squeezie (Oxyz)."],
+  ["Il est connu grâce à ses vidéos sur Fortnite et Clash Royale.", 1, "Michou."],
+  ["Son vrai nom est Lucas Hauchard.", 0, "Squeezie."],
+  ["Il est né le 2 octobre 2001.", 1, "Michou."],
+].map(([q, a, e]) => ({q: FR.esc(q), o: N, a, fix: 1, e, spune: q}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q)});
+}
+</script>

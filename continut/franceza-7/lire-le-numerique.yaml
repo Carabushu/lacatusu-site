@@ -1,0 +1,117 @@
+slug: lire-le-numerique
+titlu: "Je lis et je comprends : un téléphone fait maison, six conseils"
+eticheta: "Limba franceză · Unitatea 5 · Lecția 9 din 12"
+intrebare: "La 15 ani, un elev francez și-a construit singur telefonul. Tu ce ai face cu un telefon „făcut acasă”?"
+intro: "Două texte scurte: povestea lui **Gabriel Rochet** și a telefonului **Paxo**, pe care oricine îl poate asambla, și **șase sfaturi** ca să fii în siguranță pe internet. Exersezi strategia de citire pentru întrebările de tip *vrai / faux* și asocierea titlurilor."
+durata: cam 25 de minute
+descriere: "Lectură în franceză pentru clasa a VII-a: Paxo Phone, telefonul open source construit de Gabriel Rochet la 15 ani, și șase sfaturi pentru siguranța pe internet (date personale, pseudo, respect, cyberharcèlement, temps d'écran, sommeil), cu exerciții vrai/faux și pronunție."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desene: telefon, lacăt, avatar, lună"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><g transform="translate(30 30) scale(1.6)"><rect x="28" y="6" width="44" height="88" rx="8" fill="#1c2833"/><rect x="32" y="14" width="36" height="66" rx="2" fill="#a9cce3"/><g fill="#fff"><rect x="36" y="20" width="12" height="12" rx="3"/><rect x="52" y="20" width="12" height="12" rx="3"/><rect x="36" y="36" width="12" height="12" rx="3"/><rect x="52" y="36" width="12" height="12" rx="3"/></g><circle cx="50" cy="87" r="3.5" fill="#566573"/></g><g transform="translate(210 30) scale(1.6)"><path d="M30 44V30q0-20 20-20t20 20v14" stroke="#566573" stroke-width="8" fill="none"/><rect x="18" y="42" width="64" height="48" rx="8" fill="#f1c40f"/><circle cx="50" cy="62" r="7" fill="#7d6608"/><rect x="47" y="64" width="6" height="14" fill="#7d6608"/></g><g transform="translate(30 210) scale(1.6)"><circle cx="50" cy="44" r="22" fill="#f0b27a"/><path d="M14 94q0-32 36-32t36 32z" fill="#5dade2"/><rect x="22" y="34" width="56" height="16" rx="8" fill="#1c2833"/></g><g transform="translate(210 210) scale(1.6)"><path d="M62 10a40 40 0 1 0 28 66A34 34 0 1 1 62 10z" fill="#5d6d7e"/><path d="M76 22l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="#f4d03f"/></g></svg>
+ghiceste:
+  intrebare: "Ce înseamnă un telefon ***open source***?"
+  variante: "a) un telefon fără ecran · b) planurile și programele lui sunt publice, oricine le poate folosi · c) un telefon care stă mereu deschis"
+  raspuns: |
+    **b)** *Open source* (sursă deschisă) înseamnă că **planurile, codul și programele** sunt publicate gratuit: oricine poate să le citească, să le copieze și să le îmbunătățească.
+sectiuni:
+- id: texte-a
+  titlu: "Texte A : le Paxo Phone"
+  toc: Textul A
+  md: |
+    Citește textul (scris pentru această lecție, după articole de presă din 2023). Atinge-l ca să-l auzi.
+
+    *En 2023, Gabriel Rochet, un collégien français de quinze ans, présente le Paxo Phone, un téléphone mobile à monter soi-même. Les pièces coûtent environ trente euros. Le projet est open source : Gabriel partage les plans et le code sur son site, paxo.fr. Le Paxo Phone a un écran tactile et son propre système. Il permet d'appeler, d'envoyer des messages, de garder ses contacts, de calculer et de s'orienter avec le GPS. Il y a même deux jeux : Snake et 2048. Ce n'est pas un smartphone moderne, mais un appareil simple et utile. Gabriel veut des objets que chacun peut fabriquer, avec peu de composants, pour préserver la planète.*
+
+    | Cuvânt | În română |
+    |---|---|
+    | *monter soi-même* | a asambla singur |
+    | *les pièces / les composants* | piesele, componentele |
+    | *partager les plans et le code* | a pune la dispoziție planurile și codul |
+    | *un écran tactile* | un ecran tactil |
+    | *préserver la planète* | a proteja planeta |
+
+    [[mini]]
+- id: strategie
+  titlu: "Vrai ou faux ? La stratégie"
+  toc: Strategia
+  md: |
+    :::chain
+    - Citește întâi **întrebările**, ca să știi ce cauți.
+    - Găsește în text **cuvântul-cheie** al fiecărei afirmații (numele, un număr, un preț).
+    - Compară **exact**: o singură cifră sau un cuvânt (*très cher*, *16 ans*) poate face afirmația falsă.
+    - Dacă afirmația e falsă, spune și **varianta corectă**.
+    :::
+
+    :::box Exemplu rezolvat: Vrai ou faux ?
+    *Le téléphone de Gabriel s'appelle Snake.* → **Faux**: se numește *Paxo Phone*; *Snake* e unul dintre jocuri.
+
+    *C'est un portable qui coûte très cher.* → **Faux**: piesele costă cam **30 de euro**.
+
+    *C'est un téléphone de dernière génération.* → **Faux**: *ce n'est pas un smartphone moderne*.
+
+    *On trouve plus d'informations sur son site.* → **Vrai**: *paxo.fr*.
+    :::
+
+    [[mini]]
+- id: texte-b
+  titlu: "Texte B : le mémo du collégien connecté"
+  toc: Textul B
+  md: |
+    Internetul e un loc **public**: nu tot ce faci acolo e privat. Iată șase sfaturi, scrise pe scurt, după ghidurile programului francez *Internet Sans Crainte*:
+
+    1. *Protège tes données personnelles : désactive la géolocalisation et mets tes comptes en mode privé.*
+    2. *Utilise un pseudo et un avatar sur les réseaux sociaux : ne montre pas ton vrai visage.*
+    3. *Parle aux autres avec respect : pas d'insultes, pas de moqueries. La loi punit aussi les mauvais comportements en ligne.*
+    4. *Si quelqu'un te harcèle en ligne, parles-en à un adulte de confiance. Il n'y a pas de honte.*
+    5. *Regarde l'heure et programme des alertes pour te déconnecter. Garde du temps pour tes amis et ta famille.*
+    6. *Avant de dormir, active le mode avion ou éteins ton portable : ton sommeil est précieux.*
+
+    Fiecare sfat are un titlu (asocierea e un exercițiu de test): *Sur Internet, protège-toi !* (1), *Apprends à bien utiliser les réseaux sociaux !* (2), *Respecte les autres !* (3), *En cas de cyberharcèlement, parle à quelqu'un !* (4), *Gère ton temps d'écran !* (5), *Pour bien dormir, coupe ton téléphone !* (6).
+
+    [[lab memo]]
+
+    :::ro Cui spui în România
+    Dacă ceva te supără pe internet, programul **Ora de Net** al organizației **Salvați Copiii** are o linie de ajutor pentru copii și părinți: **0744 360 446**, e-mail **ajutor@oradenet.ro** și chat pe **oradenet.ro**. Un sondaj Salvați Copiii a arătat că doar **3 din 10** copii hărțuiți online au vorbit cu cineva: sfatul 4 chiar contează.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Paxo Phone**: telefon **open source**, asamblat singur, piese de ~30 €, creat de **Gabriel Rochet** la 15 ani (2023)."
+- "Funcții: apeluri, mesaje, contacte, ceas, calculator, GPS; jocuri **Snake** și **2048**."
+- "Vrai / faux: caută cuvântul-cheie și compară **exact** (prețuri, vârste, nume)."
+- "Siguranța: **données personnelles**, **pseudo / avatar**, **respect**, **cyberharcèlement → parle à un adulte**."
+- "**temps d'écran** limitat, **mode avion** seara: *ton sommeil est précieux*."
+greseli:
+- ["Gabriel a fabriqué son premier téléphone à 16 ans.", "**La 15 ani** (avea 16 când a dat interviul)."]
+- ["un pseudo = un nume fals ca să minți", "*Un pseudo* = un nume de utilizator care nu-ți arată identitatea, ca să te protejezi."]
+- ["le harcèlement = o ceartă", "*Le (cyber)harcèlement* = hărțuire repetată (online)."]
+- ["la géolocalisation = harta", "*La géolocalisation* = funcția care arată unde te afli."]
+glosar:
+- [monter soi-même, "a asambla singur"]
+- [open source, "cu sursa deschisă, publică"]
+- [un pseudo, "un nume de utilizator"]
+- [le harcèlement, "hărțuirea"]
+- [la géolocalisation, "localizarea"]
+- [le mode avion, "modul avion"]
+- [le sommeil, "somnul"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 5, „Je lis et je comprends” (după Geek Junior nr. 36, 2023, și internetsanscrainte.fr). Textele din lecție sunt scrise independent."
+- "[À 15 ans, il crée un téléphone open source, à monter soi-même, pour 30 euros](https://www.futura-sciences.com/tech/actualites/telephonie-mobile-15-ans-il-cree-telephone-open-source-monter-soi-meme-30-euros-106830/) (Futura, 1 august 2023)."
+- "[Ora de Net, Centrul Safer Internet România](https://better-internet-for-kids.europa.eu/en/sic/romania) (Better Internet for Kids, Comisia Europeană): linia de ajutor."
+- "[Salvați Copiii, Ziua Siguranței pe Internet 2024](https://spotmedia.ro/stiri/social/salvati-copiii-marcheaza-ziua-sigurantei-pe-internet-2024-prin-actiuni-menite-sa-combata-abuzurile-online) (Spotmedia): 3 din 10 victime au vorbit cu cineva."
+linkuri_subsol:
+- [verbe-pouvoir.html, "Lecția anterioară: Le verbe pouvoir"]
+- [youtubeurs.html, "Lecția următoare: Les youtubeurs préférés des ados"]
+intrebari:
+- {id: "f5i-m1", at: texte-a, sec: texte-a, t: mcq, q: "Cât costă piesele pentru Paxo Phone?", o: ["300 €", "cam 30 €", "3 €", "nu se spune"], a: 1, e: "Environ trente euros."}
+- {id: "f5i-m2", at: texte-a, sec: texte-a, t: tf, q: "Gabriel ține planurile secrete.", a: false, e: "Proiectul e open source: le partajează pe paxo.fr."}
+- {id: "f5i-m3", at: strategie, sec: strategie, t: tf, q: "„C'est un téléphone de dernière génération.”", a: false, e: "Ce n'est pas un smartphone moderne."}
+- {id: "f5i-m4", at: texte-b, sec: texte-b, t: mcq, q: "„Utilise un pseudo et un avatar” se potrivește cu titlul:", o: ["Respecte les autres !", "Apprends à bien utiliser les réseaux sociaux !", "Gère ton temps d'écran !", "Pour bien dormir, coupe ton téléphone !"], a: 1, e: "Sfatul 2."}
+- {id: "f5i-m5", at: texte-b, sec: texte-b, t: mcq, q: "Ce faci dacă cineva te hărțuiește online?", o: ["Nu spui nimănui.", "Răspunzi cu insulte.", "Vorbești cu un adult de încredere.", "Îți schimbi telefonul."], a: 2, e: "Parles-en à un adulte de confiance."}
+- {id: "f5i-1", at: final, sec: texte-a, t: mcq, q: "Ce jocuri are Paxo Phone?", o: ["Fortnite și Minecraft", "Snake și 2048", "Tetris și Pac-Man", "Niciunul"], a: 1, e: "Snake et 2048."}
+- {id: "f5i-2", at: final, sec: texte-a, t: mcq, q: "De ce vrea Gabriel puține componente?", o: ["ca să fie mai frumos", "ca să protejeze planeta", "ca să fie mai greu de făcut", "ca să-l vândă scump"], a: 1, e: "Préserver la planète."}
+- {id: "f5i-3", at: final, sec: texte-a, t: tf, q: "Paxo Phone are ecran tactil.", a: true, e: "Un écran tactile."}
+- {id: "f5i-4", at: final, sec: texte-b, t: match, q: "Sfatul și titlul.", pairs: [["Active le mode avion le soir.", "Pour bien dormir, coupe ton téléphone !"], ["Pas d'insultes, pas de moqueries.", "Respecte les autres !"], ["Programme des alertes pour te déconnecter.", "Gère ton temps d'écran !"]], e: "Sfaturile 6, 3 și 5."}
+- {id: "f5i-5", at: final, sec: texte-b, t: mcq, q: "„Désactive la géolocalisation” înseamnă:", o: ["oprește funcția care arată unde ești", "șterge harta", "pornește GPS-ul", "schimbă parola"], a: 0, e: "Géolocalisation = localizarea."}
+- {id: "f5i-6", at: final, sec: texte-b, t: tf, q: "Textul spune că legea nu pedepsește comportamentele rele de pe internet.", a: false, e: "La loi punit aussi les mauvais comportements en ligne."}
+- {id: "f5i-7", at: final, sec: strategie, t: tf, q: "La vrai/faux, dacă o singură cifră diferă de text, afirmația e falsă.", a: true, e: "Compară exact."}
+- {id: "f5i-8", at: final, sec: texte-b, t: mcq, q: "„Ton sommeil est précieux” înseamnă:", o: ["somnul tău e prețios", "visul tău e scump", "camera ta e frumoasă", "telefonul tău e scump"], a: 0, e: "Le sommeil = somnul."}

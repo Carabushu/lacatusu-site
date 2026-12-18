@@ -1,0 +1,34 @@
+<div class="lab" id="lab-f5i">
+<h3>Laborator: memo-ul elevului conectat</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: cele 6 sfaturi</button><button data-m="joc" aria-pressed="false">Provocare: pune titlul potrivit</button><button data-m="vf" aria-pressed="false">Paxo Phone: vrai ou faux ?</button></div>
+<div data-mod="ex"><div class="gal"></div><div class="out" aria-live="polite">Atinge un desen: auzi sfatul și vezi traducerea.</div></div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+<div data-mod="vf" hidden><div class="vfj"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f5i'), T = FR.tech, out = lab.querySelector('[data-mod=ex] .out');
+const S = [
+  {fr: "1", svg: T.cadenas, t: "Sur Internet, protège-toi !", s: "Protège tes données personnelles : désactive la géolocalisation et mets tes comptes en mode privé.", ro: "Protejează-ți datele personale: oprește localizarea și pune-ți conturile pe privat."},
+  {fr: "2", svg: T.masque, t: "Apprends à bien utiliser les réseaux sociaux !", s: "Utilise un pseudo et un avatar sur les réseaux sociaux : ne montre pas ton vrai visage.", ro: "Folosește un nume de utilizator și un avatar: nu-ți arăta fața adevărată."},
+  {fr: "3", svg: T.bulle, t: "Respecte les autres !", s: "Parle aux autres avec respect : pas d'insultes, pas de moqueries.", ro: "Vorbește cu ceilalți cu respect: fără insulte, fără batjocură."},
+  {fr: "4", svg: T.parler, t: "En cas de cyberharcèlement, parle à quelqu'un !", s: "Si quelqu'un te harcèle en ligne, parles-en à un adulte de confiance.", ro: "Dacă cineva te hărțuiește online, vorbește cu un adult în care ai încredere."},
+  {fr: "5", svg: T.horloge, t: "Gère ton temps d'écran !", s: "Regarde l'heure et programme des alertes pour te déconnecter.", ro: "Uită-te la ceas și pune alarme ca să te deconectezi."},
+  {fr: "6", svg: T.lune, t: "Pour bien dormir, coupe ton téléphone !", s: "Avant de dormir, active le mode avion ou éteins ton portable.", ro: "Înainte de culcare, pune modul avion sau închide telefonul."},
+];
+FR.galerie(lab.querySelector('.gal'), S, {laAtingere(it, b) { lab.querySelectorAll('.gal button').forEach(z => z.classList.toggle('sel', z === b)); FR.spune(it.t + ' ' + it.s); out.innerHTML = `<b>${FR.esc(it.t)}</b><br><i>${FR.esc(it.s)}</i><br>${FR.esc(it.ro)}`; }});
+const titluri = S.map(x => x.t);
+const Q = S.map((x, k) => { const g = FR.amesteca(titluri.filter((t, j) => j !== k)).slice(0, 2); const o = FR.amesteca([x.t, ...g]); return {q: `Conseil ${k + 1} : « ${FR.esc(x.s)} »`, o, a: o.indexOf(x.t), e: `<i>${FR.esc(x.t)}</i>`, dupa: x.t}; });
+const V = ['Vrai', 'Faux'];
+const VF = [
+  {q: "Le téléphone créé par Gabriel s'appelle Snake.", a: 1, e: "Faux: il s'appelle Paxo Phone; Snake est un jeu."},
+  {q: "C'est un portable qui coûte très cher.", a: 1, e: "Faux: les pièces coûtent environ trente euros."},
+  {q: "C'est un téléphone de dernière génération.", a: 1, e: "Faux: ce n'est pas un smartphone moderne."},
+  {q: "Gabriel partage les plans et le code sur son site.", a: 0, e: "Vrai: c'est un projet open source (paxo.fr)."},
+  {q: "Le Paxo Phone a un écran tactile.", a: 0, e: "Vrai."},
+  {q: "Gabriel veut préserver la planète.", a: 0, e: "Vrai: peu de composants, des objets que chacun peut fabriquer."},
+].map(x => ({...x, o: V, fix: 1, spune: x.q}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q), vf: () => FR.provocare(lab.querySelector('.vfj'), VF)});
+}
+</script>

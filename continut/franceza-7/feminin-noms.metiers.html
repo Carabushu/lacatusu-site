@@ -1,0 +1,57 @@
+<div class="lab" id="lab-f5e">
+<h3>Laborator: atelierul de feminine</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: alege o meserie</button><button data-m="joc" aria-pressed="false">Provocare: masculin ↔ feminin</button></div>
+<div data-mod="ex">
+<div class="fr-bar reg"></div>
+<div class="fr-bar cuv"></div>
+<svg viewBox="0 0 400 130" aria-hidden="true"><text class="m" x="200" y="50" text-anchor="middle" font-size="30" font-weight="700" fill="#0b4f8a"></text><text x="200" y="78" text-anchor="middle" font-size="20" fill="var(--mute)">↓</text><text class="f" x="200" y="115" text-anchor="middle" font-size="30" font-weight="700" fill="#a4134d"></text></svg>
+<div class="out" aria-live="polite"></div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f5e'), NS = 'http://www.w3.org/2000/svg';
+// [regula, explicație, [[masculin, feminin, rădăcina comună, română]]]
+const R = [
+  ["+ e", "Regula generală: adaugi -e.", [["un ami", "une amie", "un ami", "un prieten"], ["un avocat", "une avocate", "un avocat", "un avocat"], ["un employé", "une employée", "un employé", "un angajat"], ["le voisin", "la voisine", "le voisin", "vecinul"]]],
+  ["-en → -enne", "Consoana finală se dublează, apoi + e.", [["un gardien", "une gardienne", "un gardien", "un paznic"], ["un Italien", "une Italienne", "un Italien", "un italian"], ["un magicien", "une magicienne", "un magicien", "un magician"], ["un cadet", "une cadette", "un cadet", "mezinul"]]],
+  ["-ier → -ière", "Adaugi -e și pui accent grav pe e: -ière.", [["un épicier", "une épicière", "un épici", "un băcan"], ["un cuisinier", "une cuisinière", "un cuisini", "un bucătar"], ["un sorcier", "une sorcière", "un sorci", "un vrăjitor"], ["un écolier", "une écolière", "un écoli", "un școlar"]]],
+  ["-eur → -euse", "Există un verb cu aceeași rădăcină (danser, coiffer, servir, vendre).", [["un danseur", "une danseuse", "un danse", "un dansator"], ["un coiffeur", "une coiffeuse", "un coiffe", "un coafor"], ["un serveur", "une serveuse", "un serve", "un chelner"], ["un vendeur", "une vendeuse", "un vende", "un vânzător"]]],
+  ["-teur → -trice", "Nu există verbul „acter”, „directer”: femininul e în -trice.", [["un acteur", "une actrice", "un ac", "un actor"], ["un animateur", "une animatrice", "un anima", "un animator"], ["un directeur", "une directrice", "un direc", "un director"], ["un instituteur", "une institutrice", "un institu", "un învățător"]]],
+  ["capcana -teur", "Aici există verbul (chanter, acheter), deci -teuse, nu -trice.", [["un chanteur", "une chanteuse", "un chante", "un cântăreț"], ["un acheteur", "une acheteuse", "un achete", "un cumpărător"]]],
+  ["-f → -ve", "F-ul final devine v, apoi + e.", [["un veuf", "une veuve", "un veu", "un văduv"], ["un sportif", "une sportive", "un sporti", "un sportiv"]]],
+  ["la fel", "Se termină deja în -e: se schimbă doar articolul.", [["un architecte", "une architecte", "", "un arhitect"], ["un journaliste", "une journaliste", "", "un jurnalist"], ["un élève", "une élève", "", "un elev"]]],
+];
+let r = 0;
+const br = lab.querySelector('.reg'), bc = lab.querySelector('.cuv'), tm = lab.querySelector('.m'), tf = lab.querySelector('.f'), out = lab.querySelector('.out');
+br.innerHTML = R.map((x, k) => `<button data-k="${k}" aria-pressed="${k === 0}">${FR.esc(x[0])}</button>`).join('');
+const scrie = (el, txt, alt, cul) => { el.textContent = '';
+  const w = txt.split(' ').slice(1).join(' '), v = alt.split(' ').slice(1).join(' ');
+  let i = 0; while (i < w.length && i < v.length && w[i] === v[i]) i++;
+  if (w === v) i = w.length;
+  const a = document.createElementNS(NS, 'tspan'); a.textContent = txt.split(' ')[0] + ' ' + w.slice(0, i); el.appendChild(a);
+  if (i < w.length) { const b = document.createElementNS(NS, 'tspan'); b.textContent = w.slice(i); b.setAttribute('fill', cul); b.setAttribute('text-decoration', 'underline'); el.appendChild(b); } };
+const arata = (k, voce) => { const [m, f, rad, ro] = R[r][2][k];
+  bc.querySelectorAll('button').forEach((x, j) => x.setAttribute('aria-pressed', j === k));
+  scrie(tm, m, f, '#e67e22'); scrie(tf, f, m, '#e67e22');
+  out.innerHTML = `<b>${FR.esc(R[r][0])}</b>: ${FR.esc(R[r][1])}<br><i>${FR.esc(m)}</i> → <i>${FR.esc(f)}</i> (${FR.esc(ro)})`;
+  if (voce) FR.spune(m + ', ' + f); };
+const alege = (k, voce) => { r = k; br.querySelectorAll('button').forEach((x, j) => x.setAttribute('aria-pressed', j === k));
+  bc.innerHTML = R[r][2].map((x, j) => `<button data-k="${j}">${FR.esc(x[0])}</button>`).join('');
+  bc.querySelectorAll('button').forEach(b => b.onclick = () => arata(+b.dataset.k, 1)); arata(0, voce); };
+br.querySelectorAll('button').forEach(b => b.onclick = () => alege(+b.dataset.k, 1));
+alege(0, 0);
+const opt = (m, f) => { // variante greșite: aplici altă regulă
+  const art = f.split(' ')[0], mw = m.split(' ').slice(1).join(' '), fw = f.split(' ').slice(1).join(' ');
+  const c = [mw + 'e', mw.replace(/eur$/, 'euse'), mw.replace(/teur$/, 'trice'), mw.replace(/ier$/, 'ière'), mw.replace(/([eo])([nt])$/, '$1$2$2e'), mw.replace(/f$/, 've'), mw, mw.replace(/eur$/, 'eure')];
+  const g = FR.amesteca([...new Set(c)].filter(x => x !== fw)).slice(0, 2);
+  return FR.amesteca([fw, ...g]).map(x => art + ' ' + x);
+};
+const Q = [];
+R.forEach(([reg, ex, L]) => L.forEach(([m, f]) => { const o = opt(m, f); Q.push({q: `<i>${FR.esc(m)}</i> → ?`, o, a: o.indexOf(f), e: `${FR.esc(reg)}: <i>${FR.esc(f)}</i>.`, dupa: f}); }));
+[["Il est serveur.", "Elle est serveuse.", ["Elle est servrice.", "Elle est serveure."]], ["Il est dessinateur.", "Elle est dessinatrice.", ["Elle est dessinateuse.", "Elle est dessinatrie."]], ["Maria est informaticienne.", "Christian est informaticien.", ["Christian est informaticienn.", "Christian est informatique."]], ["Maria est caissière.", "Christian est caissier.", ["Christian est caissièr.", "Christian est caisseur."]]].forEach(([q, a, g]) => { const o = FR.amesteca([a, ...g]); Q.push({q: FR.esc(q), o, a: o.indexOf(a), e: `<i>${FR.esc(a)}</i>`, dupa: a}); });
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})});
+}
+</script>
