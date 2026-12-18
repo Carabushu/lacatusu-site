@@ -1,0 +1,113 @@
+slug: verbe-pouvoir
+titlu: "Le présent du verbe pouvoir. Le « e » muet"
+eticheta: "Limba franceză · Unitatea 5 · Lecția 8 din 12"
+intrebare: "„Tu peux m'aider ?”: cum ceri ceva, cum spui ce poți și ce nu poți în franceză?"
+intro: "Verbul **pouvoir** (a putea) e neregulat și foarte des folosit: *je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent*. Înveți forma negativă, întrebarea politicoasă și, în colțul de fonetică, sunetul **e mut** [ə] din *je, le, fenêtre*."
+durata: cam 20 de minute
+descriere: "Verbul pouvoir la prezent pentru clasa a VII-a: je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent, forma negativă și interogativă (Peux-tu m'aider ?), plus sunetul e mut [ə] (ce, me, fenêtre, monsieur, nous faisons), cu pronunție audio și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desene: telefon, mesaj, wi-fi, lacăt"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><g transform="translate(30 30) scale(1.6)"><circle cx="50" cy="50" r="42" fill="#27ae60"/><path d="M34 28q-6 2-6 10 2 18 16 32t32 16q8 0 10-6l-2-8-12-4-6 6q-12-6-18-18l6-6-4-12z" fill="#fff"/></g><g transform="translate(210 30) scale(1.6)"><path d="M10 16h80q6 0 6 6v42q0 6-6 6H38l-18 16v-16H10q-6 0-6-6V22q0-6 6-6z" fill="#3498db"/><g fill="#fff"><circle cx="30" cy="43" r="6"/><circle cx="50" cy="43" r="6"/><circle cx="70" cy="43" r="6"/></g></g><g transform="translate(30 210) scale(1.6)"><g fill="none" stroke="#2e86c1" stroke-width="8" stroke-linecap="round"><path d="M12 42q38-34 76 0"/><path d="M26 56q24-22 48 0"/><path d="M40 70q10-9 20 0"/></g><circle cx="50" cy="82" r="6" fill="#2e86c1"/></g><g transform="translate(210 210) scale(1.6)"><path d="M30 44V30q0-20 20-20t20 20v14" stroke="#566573" stroke-width="8" fill="none"/><rect x="18" y="42" width="64" height="48" rx="8" fill="#f1c40f"/><circle cx="50" cy="62" r="7" fill="#7d6608"/><rect x="47" y="64" width="6" height="14" fill="#7d6608"/></g></svg>
+ghiceste:
+  intrebare: "Care formă e corectă: „*Ils ___ arriver à l'heure.*”"
+  variante: "a) peut · b) pouvent · c) peuvent"
+  raspuns: |
+    **c) peuvent.** La *ils / elles* rădăcina este **peuv-**: *ils peuvent* [il pœv]. La *nous* și *vous* rădăcina se schimbă în **pouv-**: *nous pouvons, vous pouvez*.
+sectiuni:
+- id: conjugaison
+  titlu: "La conjugaison"
+  toc: Conjugarea
+  md: |
+    | Pronume | Forma | Exemplu |
+    |---|---|---|
+    | je | *peux* | *Je peux prendre un taxi.* |
+    | tu | *peux* | *Tu peux me prêter ton stylo ?* |
+    | il / elle / on | *peut* | *Il peut venir demain.* |
+    | nous | *pouvons* | *Nous pouvons faire du vélo.* |
+    | vous | *pouvez* | *Vous pouvez me téléphoner ce soir.* |
+    | ils / elles | *peuvent* | *Elles peuvent y arriver.* |
+
+    **Trei rădăcini**: **peu-** (je, tu, il), **pouv-** (nous, vous), **peuv-** (ils). *Je peux, tu peux, il peut* se pronunță la fel, [pø]; **x**-ul și **t**-ul de la final nu se aud. La *ils peuvent* se aude **v**-ul ([pœv]), dar **-ent** e mut.
+
+    După *pouvoir* vine un verb la **infinitiv**: *Je peux **venir**.*
+
+    [[lab pouvoir]]
+
+    [[mini]]
+- id: formes
+  titlu: "Négation, question, politesse"
+  toc: Negativ, întrebare
+  md: |
+    :::cards
+    **forma negativă** *Tu **ne** peux **pas** travailler samedi.* · *ne … plus* = nu mai: *Ils ne peuvent plus attendre.* · *ne … rien* = nimic: *Nous ne pouvons rien faire.*
+    **întrebare cu inversiune** *Peux-tu m'aider ?* *Pouvez-vous venir ?*
+    **întrebare cu est-ce que** *Est-ce que tu peux m'aider ?*
+    **politețe** *Vous pouvez parler moins fort ?* · *Je peux poser une question ?*
+    :::
+
+    La inversiune cu *je* se folosește o formă veche, **puis-je**: *Puis-je entrer ?* (pot să intru?). E foarte politicoasă și o auzi des la școală.
+
+    :::box Exemplu rezolvat: forma negativă potrivită
+    *Elle ne sait pas nager : elle **ne peut pas** aller à la piscine.*
+
+    *Il n'y a pas d'internet ici : tu **ne peux pas** lire tes mails.*
+
+    *Vous avez mal au genou : vous **ne pouvez pas** marcher.*
+
+    Pași: găsești **subiectul** (elle, tu, vous), alegi forma lui *pouvoir* (*peut, peux, pouvez*) și o pui între **ne** și **pas**.
+    :::
+
+    [[mini]]
+- id: phonetique
+  titlu: "Coin phonétique : le « e » muet"
+  toc: E mut
+  md: |
+    Sunetul [ə], „e-ul mut” sau „e-ul căzător”, e un sunet scurt și slab, cu buzele ușor rotunjite, cam ca „ă” rostit cu buze de „o”. Se scrie **e**:
+
+    - în cuvintele de **o silabă**: *ce, me, je, le, se, ne, que*;
+    - la **sfârșitul unei silabe**: *fe-nêtre* (fereastră), *de-voir* (temă), *re-nard* (vulpe), *pe-tit* (mic); în *mer-credi* însă e-ul e urmat de r în aceeași silabă și se citește [ɛ];
+    - **cazuri speciale**: *ai* din ***nous faisons*** [nu fəzɔ̃] și *on* din ***monsieur*** [məsjø] se citesc tot [ə].
+
+    În vorbirea rapidă, e-ul mut **cade** des: *je ne sais pas* devine [ʒən se pa], iar *samedi* se aude [samdi].
+
+    :::ro A putea și pouvoir
+    După DEX, verbul românesc **a putea** vine din latina populară *potere*, aceeași formă din care s-a născut și franțuzescul *pouvoir*. De aceea *nous pouvons* și „noi putem” încep amândouă cu **p** și au același înțeles.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent**."
+- "Trei rădăcini: **peu-** / **pouv-** / **peuv-**; *peux, peux, peut* se aud la fel [pø]."
+- "**pouvoir + infinitiv**: *Je peux venir.*"
+- "Negativ: **ne peux pas**, **ne peuvent plus**, **ne pouvons rien**; întrebare: **Peux-tu…? / Est-ce que tu peux…?**"
+- "E mut [ə]: *je, le, ce, que, fenêtre, devoir*; și *nous faisons*, *monsieur*."
+greseli:
+- ["je peut", "*je peu**x***"]
+- ["nous peuvons", "*nous **pouv**ons*"]
+- ["ils pouvent", "*ils **peuv**ent*"]
+- ["Je peux de venir.", "*Je peux venir.* (fără de)"]
+glosar:
+- [pouvoir, "a putea"]
+- [prêter, "a împrumuta (cuiva)"]
+- ["Puis-je… ?", "Pot să… ? (foarte politicos)"]
+- [une fenêtre, "o fereastră"]
+- [un renard, "o vulpe"]
+- [le genou, "genunchiul"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 5, „Le présent du verbe pouvoir” și „Coin phonétique – le « e » muet”. Exemplele sunt rescrise."
+- "[dexonline: a putea](https://dexonline.ro/definitie/putea): din latina potere (= posse)."
+linkuri_subsol:
+- [futur-simple.html, "Lecția anterioară: Le futur simple"]
+- [lire-le-numerique.html, "Lecția următoare: Je lis et je comprends"]
+intrebari:
+- {id: "f5h-m1", at: conjugaison, sec: conjugaison, t: mcq, q: "„Nous ___ faire ce voyage en été.”", o: ["peuvons", "pouvons", "pouvez", "peuvent"], a: 1, e: "Nous pouvons."}
+- {id: "f5h-m2", at: conjugaison, sec: conjugaison, t: tf, q: "„Je peux”, „tu peux” și „il peut” se pronunță la fel.", a: true, e: "[pø]: x și t nu se aud."}
+- {id: "f5h-m3", at: formes, sec: formes, t: mcq, q: "„Il a peur de l'avion : il ___ devenir pilote.”", o: ["ne peut pas", "ne peux pas", "ne pouvez pas", "peut ne pas"], a: 0, e: "Il → peut, între ne și pas."}
+- {id: "f5h-m4", at: phonetique, sec: phonetique, t: mcq, q: "În care cuvânt e scris un e mut [ə]?", o: ["fenêtre", "mère", "été", "fête"], a: 0, e: "Fe-nêtre: e la sfârșit de silabă."}
+- {id: "f5h-1", at: final, sec: conjugaison, t: match, q: "Asociază subiectul cu restul.", pairs: [["Ils", "peuvent vous donner un conseil."], ["Vous", "pouvez parler moins fort ?"], ["Elle", "peut écouter la radio."]], e: "Ils peuvent, vous pouvez, elle peut."}
+- {id: "f5h-2", at: final, sec: formes, t: mcq, q: "„À quelle heure ___ venir ?”", o: ["pouvez-vous", "peuvez-vous", "pouvons-vous", "peut-vous"], a: 0, e: "Pouvez-vous."}
+- {id: "f5h-3", at: final, sec: formes, t: mcq, q: "„Ils sont en retard, ils ___ plus attendre.”", o: ["ne peuvent", "ne pouvent", "ne peut", "peuvent ne"], a: 0, e: "Ils ne peuvent plus."}
+- {id: "f5h-4", at: final, sec: formes, t: mcq, q: "„Nous ___ rien faire.”", o: ["ne pouvons", "ne peuvons", "pouvons ne", "ne pouvez"], a: 0, e: "Nous ne pouvons rien."}
+- {id: "f5h-5", at: final, sec: conjugaison, t: mcq, q: "„Tu ___ me dire la vérité.”", o: ["peut", "peux", "pouvez", "peuvent"], a: 1, e: "Tu peux."}
+- {id: "f5h-6", at: final, sec: phonetique, t: tf, q: "În „monsieur”, grupul „on” se citește [ə].", a: true, e: "[məsjø]."}
+- {id: "f5h-7", at: final, sec: conjugaison, t: tf, q: "După pouvoir vine verbul la infinitiv, fără „de”.", a: true, e: "Je peux venir."}
+- {id: "f5h-8", at: final, sec: formes, t: mcq, q: "Cea mai politicoasă întrebare:", o: ["Puis-je entrer ?", "Je entre ?", "Peux entrer ?", "Je peut entrer ?"], a: 0, e: "Puis-je = pot să…? (formal)."}

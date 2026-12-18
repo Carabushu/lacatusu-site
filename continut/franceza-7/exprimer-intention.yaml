@@ -1,0 +1,114 @@
+slug: exprimer-intention
+titlu: "Exprimer l'intention, faire des projets d'avenir"
+eticheta: "Limba franceză · Unitatea 5 · Lecția 2 din 12"
+intrebare: "„Vreau”, „aș vrea”, „am de gând”, „sper”: cum îți spui planurile în franceză?"
+intro: "Înveți șapte feluri de a spune ce **vrei** să faci, azi, la weekend sau „când vei fi mare”: *je veux, je voudrais, j'aimerais, j'ai envie de, j'ai l'intention de, j'envisage de, j'espère*. Afli după care vine **de** și după care nu."
+durata: cam 20 de minute
+descriere: "Exprimer l'intention în franceză pentru clasa a VII-a: je veux, je voudrais, j'aimerais, avoir envie de, avoir l'intention de, envisager de, espérer + infinitiv, proiecte de viitor (devenir pilote), cu pronunție audio și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desene: un elev care vorbește, video, joc, laptop"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><g transform="translate(30 30) scale(1.6)"><circle cx="32" cy="36" r="14" fill="#f0b27a"/><path d="M8 90q0-30 24-30t24 30z" fill="#8e1b5c"/><path d="M58 14h32q6 0 6 6v20q0 6-6 6H74l-10 10V46h-6q-6 0-6-6V20q0-6 6-6z" fill="#2ecc71"/><path d="M64 26h20M64 34h14" stroke="#fff" stroke-width="4"/></g><g transform="translate(210 30) scale(1.6)"><rect x="6" y="18" width="88" height="64" rx="16" fill="#e74c3c"/><path d="M40 34v32l28-16z" fill="#fff"/></g><g transform="translate(30 210) scale(1.6)"><path d="M22 34h56q16 0 18 26 2 22-12 22-8 0-14-12H30q-6 12-14 12-14 0-12-22 2-26 18-26z" fill="#5b2c6f"/><path d="M26 48h14M33 41v14" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="66" cy="44" r="4" fill="#f4d03f"/><circle cx="74" cy="52" r="4" fill="#e74c3c"/><circle cx="58" cy="52" r="4" fill="#2ecc71"/><circle cx="66" cy="60" r="4" fill="#3498db"/></g><g transform="translate(210 210) scale(1.6)"><rect x="16" y="16" width="68" height="46" rx="4" fill="#2c3e50"/><rect x="21" y="21" width="58" height="36" fill="#85c1e9"/><path d="M6 66h88l-6 14H12z" fill="#aab7b8"/><rect x="40" y="68" width="20" height="4" rx="2" fill="#7f8c8d"/></g></svg>
+ghiceste:
+  intrebare: "Care propoziție exprimă o **intenție** (ce ai de gând să faci)?"
+  variante: "a) Ils ont besoin d'une carte. · b) Elle a l'intention de faire un grand voyage. · c) Tu lis un roman."
+  raspuns: |
+    **b)** *Avoir l'intention de* = a avea de gând să. *Avoir besoin de* (a avea nevoie de) arată o nevoie, nu un plan, iar *tu lis un roman* spune doar ce faci acum.
+sectiuni:
+- id: expressions
+  titlu: "Sept façons de dire ce qu'on veut faire"
+  toc: Expresiile
+  md: |
+    Toate aceste expresii sunt urmate de un verb la **infinitiv** (*sortir, voir, devenir, faire*):
+
+    | Expresia | În română | Exemplu |
+    |---|---|---|
+    | *je veux* | vreau | *Il fait beau. Je veux sortir à vélo.* |
+    | *je voudrais* | aș vrea (politicos) | *Je voudrais faire du tennis.* |
+    | *j'aimerais* | mi-ar plăcea | *J'aimerais visiter Paris.* |
+    | *j'ai envie de* | am chef să, îmi vine să | *J'ai soif. J'ai envie de prendre un jus d'orange.* |
+    | *j'ai l'intention de* | am de gând să | *C'est samedi. J'ai l'intention de voir un film.* |
+    | *j'envisage de* | plănuiesc să, mă gândesc să | *Il envisage de faire le tour du monde.* |
+    | *j'espère* | sper să | *J'espère devenir un bon architecte.* |
+
+    **Regula lui „de”**: după *avoir envie*, *avoir l'intention* și *envisager* vine **de**, care devine **d'** în fața unei vocale sau a lui h mut: *J'ai l'intention **d'**apprendre l'espagnol.* După *vouloir*, *voudrais*, *aimerais* și *espérer* infinitivul vine **direct**, fără *de*.
+
+    [[lab intentions]]
+
+    [[mini]]
+- id: intention
+  titlu: "Intention ou pas ?"
+  toc: Intenție sau nu?
+  md: |
+    Nu orice propoziție cu un verb „de dorință” arată un plan. Uită-te la sens:
+
+    :::cards
+    **intenție** *Mon frère veut aller au théâtre.* *Il voudrait devenir pompier.* *J'espère visiter les châteaux de la Loire.*
+    **nu e intenție: nevoie** *Ils ont besoin d'une carte.* (au nevoie de o hartă)
+    **nu e intenție: urare** *Je vous souhaite de bonnes vacances.* (vă urez vacanță plăcută)
+    **nu e intenție: ce faci acum** *Tu lis un roman d'aventures.*
+    :::
+
+    La întrebarea *Qu'est-ce que tu veux faire ?* răspunzi cu un **verb**: *Je veux inviter mes amis.* La întrebarea *Qu'est-ce que tu voudrais acheter ?* răspunsul trebuie să conțină un **lucru de cumpărat**: *J'aimerais acheter une tablette.* (nu *jouer sur l'ordinateur*).
+
+    [[mini]]
+- id: avenir
+  titlu: "Mes projets d'avenir"
+  toc: Planurile tale
+  md: |
+    Pentru ce vrei să devii, folosești **devenir** + meseria, **fără articol**:
+
+    - *Je suis rigoureux. Je voudrais devenir **comptable**.* (contabil)
+    - *J'aime les avions. Je veux devenir **pilote**.*
+    - *J'envisage de travailler dans **l'informatique**.*
+    - *J'espère être un **écrivain** très connu.* (cu *être* + adjectiv, articolul rămâne)
+
+    Când vorbești despre planuri, pune și **când**: *aujourd'hui, après les cours* (azi, după ore), *le week-end prochain* (weekendul viitor), *pour mon anniversaire* (de ziua mea), *cet été* (vara aceasta), *plus tard* (mai târziu).
+
+    :::box Exemplu rezolvat: trei intenții, trei expresii
+    Sarcina: *Qu'est-ce que tu vas faire aujourd'hui, le week-end prochain et pour ton anniversaire ?* Folosește trei expresii diferite.
+
+    Răspuns model: *Aujourd'hui, après les cours, **j'ai envie de** jouer au foot. Le week-end prochain, **j'ai l'intention d'**aller chez mes grands-parents. Pour mon anniversaire, **je voudrais** inviter mes amis au cinéma.*
+
+    De ce e bun: trei expresii diferite, fiecare cu **infinitiv**, și **d'** înainte de *aller* (vocală).
+    :::
+
+    :::ro Planurile tale de viitor
+    În România, la sfârșitul clasei a VIII-a dai **Evaluarea Națională**, iar media te ajută să intri la liceul pe care ți-l dorești. Așa că o propoziție ca *J'ai l'intention d'aller dans un bon lycée* (am de gând să merg la un liceu bun) e un proiect foarte real pentru tine. Atenție: în Franța, *le lycée* e liceul, iar *le collège* e gimnaziul.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Intenția: **je veux, je voudrais, j'aimerais, j'espère** + infinitiv (fără *de*)."
+- "**avoir envie de, avoir l'intention de, envisager de** + infinitiv; **de → d'** înainte de vocală."
+- "**devenir** + meserie fără articol: *Je veux devenir pilote.*"
+- "Nu sunt intenții: **avoir besoin de** (nevoie), **souhaiter** cuiva ceva (urare), ce faci acum."
+- "Spune și când: **aujourd'hui, le week-end prochain, cet été, plus tard**."
+greseli:
+- ["Je veux de sortir.", "*Je veux sortir.* (fără de)"]
+- ["J'ai l'intention de apprendre.", "*J'ai l'intention **d'**apprendre.*"]
+- ["Je voudrais devenir un pilote.", "*Je voudrais devenir **pilote**.* (fără articol)"]
+- ["J'espère de visiter Paris.", "*J'espère visiter Paris.*"]
+glosar:
+- [avoir envie de, "a avea chef să"]
+- [avoir l'intention de, "a avea de gând să"]
+- [envisager de, "a plănui să"]
+- [espérer, "a spera"]
+- [devenir, "a deveni"]
+- [plus tard, "mai târziu"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 5, „Je pratique : exprimer l'intention, faire des projets d'avenir”. Exemplele sunt rescrise."
+linkuri_subsol:
+- [accro-portable.html, "Lecția anterioară: Accro à mon portable"]
+- [ordinateur-internet.html, "Lecția următoare: L'ordinateur et Internet"]
+intrebari:
+- {id: "f5b-m1", at: expressions, sec: expressions, t: mcq, q: "„J'ai ___ de voir un film.”", o: ["l'intention", "intention", "l'intentions", "intentionné"], a: 0, e: "Avoir l'intention de."}
+- {id: "f5b-m2", at: expressions, sec: expressions, t: mcq, q: "Care e corectă?", o: ["Je veux de jouer.", "Je veux jouer.", "Je veux d'jouer.", "Je veux à jouer."], a: 1, e: "Vouloir + infinitiv direct."}
+- {id: "f5b-m3", at: intention, sec: intention, t: tf, q: "„Ils ont besoin d'une carte” exprimă o intenție.", a: false, e: "Avoir besoin de = a avea nevoie."}
+- {id: "f5b-m4", at: avenir, sec: avenir, t: mcq, q: "„J'aime les avions. Je veux devenir ___.”", o: ["un pilote", "pilote", "le pilote", "de pilote"], a: 1, e: "Devenir + meserie fără articol."}
+- {id: "f5b-1", at: final, sec: expressions, t: mcq, q: "„J'ai soif. J'ai ___ de prendre un jus d'orange.”", o: ["envie", "besoin", "l'envie", "intention"], a: 0, e: "Avoir envie de = a avea chef să."}
+- {id: "f5b-2", at: final, sec: expressions, t: mcq, q: "„Il ___ de faire le tour du monde.”", o: ["envisage", "espère", "veut", "voudrait"], a: 0, e: "Envisager de; celelalte nu cer de."}
+- {id: "f5b-3", at: final, sec: expressions, t: tf, q: "„J'espère visiter les châteaux de la Loire” este corect.", a: true, e: "Espérer + infinitiv, fără de."}
+- {id: "f5b-4", at: final, sec: intention, t: mcq, q: "„Qu'est-ce que tu voudrais acheter ?” Răspunsul potrivit:", o: ["Je voudrais jouer sur l'ordinateur.", "J'aimerais acheter une tablette.", "Je voudrais passer une semaine à la mer.", "J'ai envie de dormir."], a: 1, e: "Întrebarea e despre ce cumperi."}
+- {id: "f5b-5", at: final, sec: expressions, t: match, q: "Potrivește expresia cu sensul.", pairs: [["je voudrais", "aș vrea"], ["j'ai envie de", "am chef să"], ["j'envisage de", "plănuiesc să"]], e: "Trei feluri de a exprima intenția."}
+- {id: "f5b-6", at: final, sec: intention, t: mcq, q: "Care NU exprimă o intenție?", o: ["Il voudrait devenir pompier.", "Je vous souhaite de bonnes vacances.", "Les filles ont envie de jouer.", "Elle a l'intention de partir."], a: 1, e: "Souhaiter ceva cuiva e o urare."}
+- {id: "f5b-7", at: final, sec: expressions, t: mcq, q: "„J'ai l'intention ___ étudier le japonais.”", o: ["de", "d'", "à", "–"], a: 1, e: "De → d' înainte de vocală."}
+- {id: "f5b-8", at: final, sec: avenir, t: tf, q: "„Plus tard” înseamnă „mai devreme”.", a: false, e: "Plus tard = mai târziu."}

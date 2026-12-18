@@ -1,0 +1,45 @@
+<div class="lab" id="lab-f5z">
+<h3>Laborator: maratonul unității</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: harta unității</button><button data-m="joc" aria-pressed="false">Provocare: 12 întrebări din toată unitatea</button></div>
+<div data-mod="ex">
+<div class="gal"></div>
+<div class="out" aria-live="polite">Atinge o temă: auzi un exemplu și vezi regula pe scurt.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f5z'), out = lab.querySelector('[data-mod=ex] .out'), T = FR.tech, E = FR.emo;
+const R = [
+  {fr: "Je suis accro à mon portable.", t: "Telefonul", svg: T.portable, r: "le portable, une appli, un texto, surfer sur Internet, en ligne, le temps d'écran."},
+  {fr: "J'ai l'intention d'apprendre l'espagnol.", t: "Intenția", svg: T.parler, r: "je veux / voudrais / aimerais / espère + infinitiv; avoir envie de, avoir l'intention de, envisager de."},
+  {fr: "La souris sert à sélectionner une icône.", t: "Computerul", svg: T.souris, r: "l'écran, le clavier, la souris, la webcam, l'imprimante, la clé USB; il / elle sert à + infinitiv."},
+  {fr: "Salut ! Tu es où ? À plus tard !", t: "SMS", svg: T.texto, r: "slt = salut, stp = s'il te plaît, A+ = à plus tard; la test scrii franceza standard."},
+  {fr: "un acteur, une actrice; un danseur, une danseuse", t: "Feminin", svg: T.photo, r: "+e; -enne; -ière; -euse; -trice (dar chanteuse); -ve; architecte = la fel."},
+  {fr: "un cheval, des chevaux; un bal, des bals", t: "Plural", svg: T.partager, r: "+s; -eau → -eaux; -al → -aux (dar bals, carnavals, festivals); -s, -x, -z la fel."},
+  {fr: "Quand je serai grand, j'aurai un robot.", t: "Viitorul", svg: T.horloge, r: "aur- / ser- + -ai, -as, -a, -ons, -ez, -ont."},
+  {fr: "Tu peux m'aider ? Nous ne pouvons pas venir.", t: "Pouvoir", svg: T.appel, r: "peux, peux, peut, pouvons, pouvez, peuvent."},
+  {fr: "Utilise un pseudo et protège tes données.", t: "Siguranța", svg: T.cadenas, r: "date personale, pseudo, respect, vorbește cu un adult, timp de ecran, mod avion seara."},
+  {fr: "J'adore ! Je suis étonné !", t: "Emoji", svg: E.adore, r: "Primele 176 de emoji: Shigetaka Kurita, NTT DOCOMO, 1999 (manualul: 1998)."},
+];
+FR.galerie(lab.querySelector('.gal'), R.map(x => ({fr: x.t, svg: x.svg})), {laAtingere(it, b, k) { const x = R[k]; lab.querySelectorAll('.gal button').forEach(z => z.classList.toggle('sel', z === b)); FR.spune(x.fr); out.innerHTML = `<b>${x.t}</b>: <i>${FR.esc(x.fr)}</i><br>${FR.esc(x.r)}`; }});
+const Q = [
+  {q: "« Il fait beau. Je ___ sortir à vélo. »", o: ["veux", "ai envie", "envisage"], a: 0},
+  {q: "« Elle a l'intention ___ faire un grand voyage. »", o: ["de", "d'", "à"], a: 0},
+  {q: "Avec le clavier, …", o: ["on tape les lettres.", "on imprime.", "on stocke des données."], a: 0},
+  {q: "On utilise la clé USB…", o: ["pour stocker des données.", "pour réaliser un appel vidéo.", "pour taper l'adresse."], a: 0},
+  {q: "« bjr » =", o: ["bonjour", "bonsoir", "bravo"], a: 0},
+  {q: "« un écolier » → « une ___ »", o: ["écolière", "écolieuse", "écolrice"], a: 0},
+  {q: "« un directeur » → « une ___ »", o: ["directrice", "directeuse", "directière"], a: 0},
+  {q: "Intrus : journal – animal – bal – signal", o: ["bal", "animal", "signal"], a: 0, e: "Des bals; les autres font -aux."},
+  {q: "« la voix » → « les ___ »", o: ["voix", "voixs", "voies"], a: 0},
+  {q: "« J'ai un nouvel ordinateur. » → viitor", o: ["J'aurai un nouvel ordinateur.", "J'aurais un nouvel ordinateur.", "Je serai un nouvel ordinateur."], a: 0},
+  {q: "« Il est à la montagne. » → viitor", o: ["Il sera à la montagne.", "Il aura à la montagne.", "Il serai à la montagne."], a: 0},
+  {q: "« Ils sont en retard, ils ne ___ plus attendre. »", o: ["peuvent", "pouvent", "peut"], a: 0},
+  {q: "« Je ___ vous parler une minute ? »", o: ["peux", "peut", "pouvons"], a: 0},
+  {q: "« Avant de dormir, active le mode avion. » Titre :", o: ["Pour bien dormir, coupe ton téléphone !", "Respecte les autres !", "Sur Internet, protège-toi !"], a: 0},
+].map(x => ({...x, e: x.e || `<i>${FR.esc(x.q.includes('___') ? x.q.replace(/[«»]/g, '').replace('___', x.o[0]).trim() : x.o[0])}</i>`, dupa: x.q.includes('___') ? x.q.replace(/[«»]/g, '').replace('___', x.o[0]) : x.o[0]}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 12})});
+}
+</script>

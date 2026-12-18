@@ -1,0 +1,46 @@
+<div class="lab" id="lab-f5h">
+<h3>Laborator: ce auzi, ce scrii</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un pronume</button><button data-m="e" aria-pressed="false">E-ul mut</button><button data-m="joc" aria-pressed="false">Provocare: completează</button></div>
+<div data-mod="ex">
+<div class="fr-bar pr"></div>
+<svg viewBox="0 0 400 150" aria-hidden="true"><text class="w" x="200" y="70" text-anchor="middle" font-size="44" font-weight="700" fill="currentColor"></text><text class="ipa" x="200" y="118" text-anchor="middle" font-size="22" fill="var(--mute)"></text></svg>
+<div class="out" aria-live="polite">Atinge un pronume. Literele <span style="color:#9aa0aa;text-decoration:line-through">tăiate</span> se scriu, dar nu se aud.</div>
+</div>
+<div data-mod="e" hidden>
+<p style="margin:0 0 8px">Atinge un cuvânt: e-ul mut [ə] e colorat. Apoi ascultă propozițiile dictării.</p>
+<div class="fr-bar cuv"></div>
+<div class="fr-bar dict"></div>
+<div class="out2" aria-live="polite"></div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f5h'), out = lab.querySelector('[data-mod=ex] .out'), w = lab.querySelector('.w'), ipa = lab.querySelector('.ipa'), NS = 'http://www.w3.org/2000/svg';
+// [pronume, partea auzită, literele mute, IPA, exemplu, traducere]
+const F = [["je", "peu", "x", "[ʒə pø]", "Je peux prendre un taxi.", "Pot să iau un taxi."], ["tu", "peu", "x", "[ty pø]", "Tu peux me prêter ton stylo ?", "Poți să-mi împrumuți pixul?"], ["il / elle / on", "peu", "t", "[il pø]", "Il peut venir demain.", "Poate să vină mâine."], ["nous", "pouvons", "", "[nu puvɔ̃]", "Nous pouvons faire du vélo.", "Putem merge cu bicicleta."], ["vous", "pouvez", "", "[vu puve]", "Vous pouvez me téléphoner ce soir.", "Puteți să mă sunați diseară."], ["ils / elles", "peuv", "ent", "[il pœv]", "Elles peuvent y arriver.", "Ele pot reuși."]];
+const pr = lab.querySelector('.pr');
+pr.innerHTML = F.map((f, k) => `<button data-k="${k}" aria-pressed="false">${f[0]}</button>`).join('');
+pr.querySelectorAll('button').forEach(b => b.onclick = () => { const f = F[+b.dataset.k];
+  pr.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  w.textContent = ''; const t1 = document.createElementNS(NS, 'tspan'); t1.textContent = f[0].split(' / ')[0] + ' ' + f[1]; w.appendChild(t1);
+  if (f[2]) { const t2 = document.createElementNS(NS, 'tspan'); t2.textContent = f[2]; t2.setAttribute('fill', '#9aa0aa'); t2.setAttribute('text-decoration', 'line-through'); w.appendChild(t2); }
+  ipa.textContent = 'se aude: ' + f[3]; FR.spune(f[4]);
+  out.innerHTML = `<i>${FR.esc(f[4])}</i> = ${FR.esc(f[5])}` + (f[2] ? `<br>Literele <b>${f[2]}</b> nu se aud.` : '<br>Aici se aude și terminația.'); });
+// e mut: [cuvânt cu e-ul marcat între paranteze drepte, explicație]
+const C = [["j[e]", "cuvânt de o silabă"], ["l[e]", "cuvânt de o silabă"], ["c[e]", "cuvânt de o silabă"], ["qu[e]", "cuvânt de o silabă"], ["f[e]nêtre", "e la sfârșit de silabă: fe-nêtre"], ["d[e]voir", "e la sfârșit de silabă: de-voir"], ["r[e]nard", "e la sfârșit de silabă: re-nard"], ["p[e]tit", "e la sfârșit de silabă: pe-tit"], ["nous f[ai]sons", "caz special: ai se citește [ə]"], ["m[on]sieur", "caz special: on se citește [ə]"]];
+const o2 = lab.querySelector('.out2'), cuv = lab.querySelector('.cuv');
+cuv.innerHTML = C.map((c, k) => `<button data-k="${k}">${FR.esc(c[0].replace(/[\[\]]/g, ''))}</button>`).join('');
+cuv.querySelectorAll('button').forEach(b => b.onclick = () => { const c = C[+b.dataset.k]; FR.spune(c[0].replace(/[\[\]]/g, ''), 0.7);
+  o2.innerHTML = `<span style="font-size:26px">${FR.esc(c[0]).replace('[', '<b style="color:#e67e22;text-decoration:underline">').replace(']', '</b>')}</span><br>${FR.esc(c[1])}`; });
+const D = ["Je te regarde de la fenêtre.", "Bonjour, monsieur !", "Le petit renard se cache.", "Ce soir, je fais mes devoirs.", "Le samedi, nous faisons du vélo."];
+const dict = lab.querySelector('.dict');
+dict.innerHTML = D.map((d, k) => `<button data-k="${k}">▶ Propoziția ${k + 1}</button>`).join('');
+dict.querySelectorAll('button').forEach(b => b.onclick = () => { const d = D[+b.dataset.k]; FR.spune(d, 0.75); o2.innerHTML = `Scrie în caiet ce auzi, apoi verifică: <details><summary>Arată propoziția</summary><i>${FR.esc(d)}</i></details>`; });
+const O = ['peux', 'peut', 'pouvons', 'pouvez', 'peuvent'];
+const S = [["Je ___ poser une question ?", 0], ["Tu ___ me donner ton e-mail ?", 0], ["Elle ___ écouter la radio dans la voiture.", 1], ["On ___ y aller à pied.", 1], ["Nous ___ faire ce voyage en été.", 2], ["Vous ___ parler moins fort ?", 3], ["Ils ___ vous donner un conseil.", 4], ["À quelle heure ___-vous venir ?", 3], ["Je n'ai pas de montre : je ne ___ pas te dire l'heure.", 0], ["Nous sommes fatigués, nous ne ___ pas venir.", 2], ["Ils sont en retard, ils ne ___ plus attendre.", 4], ["Elle ne sait pas nager : elle ne ___ pas aller à la piscine.", 1]];
+const Q = S.map(([q, a]) => ({q: FR.esc(q), o: O, a, fix: 1, e: `<i>${FR.esc(q.replace('___', O[a]))}</i>`, dupa: q.replace('___', O[a]), indiciu: 'Uită-te la subiect: je/tu → peux, il/elle/on → peut, nous → pouvons, vous → pouvez, ils → peuvent.'}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})});
+}
+</script>

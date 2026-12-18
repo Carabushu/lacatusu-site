@@ -1,0 +1,59 @@
+<div class="lab" id="lab-f5d">
+<h3>Laborator: telefonul cu mesaje</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: traduce SMS-urile</button><button data-m="ico" aria-pressed="false">Pictogramele</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div data-mod="ex">
+<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start">
+<div class="tel" style="flex:0 0 240px;max-width:100%;background:#1c2833;border-radius:28px;padding:22px 12px 30px"><div class="ecr" style="background:#eaf2f8;border-radius:10px;padding:10px;display:grid;gap:8px;min-height:300px"></div></div>
+<div class="out" aria-live="polite" style="flex:1 1 220px">Atinge un mesaj de pe telefon: îl vezi scris în franceza standard și îl auzi.</div>
+</div>
+<div class="fr-bar"><button class="emo-b">Emoticoanele</button></div>
+<div class="emo" hidden></div>
+</div>
+<div data-mod="ico" hidden><div class="gal"></div><div class="out2" aria-live="polite"></div></div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f5d'), T = FR.tech, E = FR.emo;
+const M = [
+  ["Léo", "Slt ! T ou ? Tu px répondre, stp ? A+", "Salut ! Tu es où ? Tu peux répondre, s'il te plaît ? À plus tard !", "Salut! Unde ești? Poți să-mi răspunzi, te rog? Pe mai târziu!"],
+  ["Emma", "Bjr ! On C voit qd C soir ? Biz", "Bonjour ! On se voit quand, ce soir ? Bises.", "Bună! Când ne vedem diseară? Pupici."],
+  ["Hugo", "Jsp encore. Mrc !", "Je ne sais pas encore. Merci !", "Încă nu știu. Mersi!"],
+  ["Léa", "Pk tu réponds pa ? Mdr", "Pourquoi tu ne réponds pas ? (mort de rire)", "De ce nu răspunzi? (mor de râs, adică „haha”)"],
+];
+const ecr = lab.querySelector('.ecr'), out = lab.querySelector('[data-mod=ex] .out');
+ecr.innerHTML = M.map((m, k) => `<button data-k="${k}" style="text-align:left;background:#fff;border-radius:14px;min-height:44px"><small style="color:var(--mute)">${m[0]}</small><br>${FR.esc(m[1])}</button>`).join('');
+ecr.querySelectorAll('button').forEach(b => b.onclick = () => { const m = M[+b.dataset.k]; FR.spune(m[2]); out.innerHTML = `<b>SMS:</b> ${FR.esc(m[1])}<br><b>Français standard:</b> <i>${FR.esc(m[2])}</i><br><b>Română:</b> ${FR.esc(m[3])}`; });
+const EM = [["J'adore", E.adore, "ador"], ["Je souris", E.sourire, "zâmbesc"], ["J'aime", E.aime, "îmi place"], ["Je suis en colère", E.colere, "sunt furios"], ["Je suis étonné", E.etonne, "sunt uimit"], ["Je suis triste", E.triste, "sunt trist"]];
+const emo = lab.querySelector('.emo');
+lab.querySelector('.emo-b').onclick = () => { emo.hidden = !emo.hidden; };
+FR.galerie(emo, EM.map(x => ({fr: x[0], svg: x[1]})), {laAtingere(it, b, k) { FR.spune(it.fr); out.innerHTML = `<i>${FR.esc(it.fr)}</i> = ${EM[k][2]}`; }});
+const I = [
+  {fr: "regarder une vidéo", ro: "a privi un clip", svg: T.video},
+  {fr: "lire un texto", ro: "a citi un mesaj", svg: T.texto},
+  {fr: "jouer en ligne", ro: "a juca online", svg: T.manette},
+  {fr: "effectuer des réglages", ro: "a face setări", svg: T.reglages},
+  {fr: "partager des photos", ro: "a distribui fotografii", svg: T.partager},
+  {fr: "se connecter au Wi-Fi", ro: "a se conecta la Wi-Fi", svg: T.wifi},
+  {fr: "faire un selfie", ro: "a face un selfie", svg: T.selfie},
+  {fr: "recharger la batterie", ro: "a încărca bateria", svg: T.batterie},
+  {fr: "répondre au téléphone", ro: "a răspunde la telefon", svg: T.appel},
+  {fr: "raccrocher", ro: "a închide (apelul)", svg: T.raccrocher},
+];
+FR.moduri(lab, {ico: () => FR.gaseste(lab.querySelector('.gal'), I, lab.querySelector('.out2'), {n: 8}), joc: () => FR.provocare(lab.querySelector('.joc'), [
+  {q: "« slt » =", o: ["salut", "s'il te plaît", "seulement"], a: 0},
+  {q: "« stp » =", o: ["s'il te plaît", "stop", "c'est tout"], a: 0},
+  {q: "« qd » =", o: ["quand", "quoi", "qui"], a: 0},
+  {q: "« biz » =", o: ["bises", "business", "bisous de rien"], a: 0},
+  {q: "J'appuie sur la touche ___ pour répondre au téléphone.", o: ["verte", "rouge", "bleue"], a: 0},
+  {q: "Mon ami ne répond pas, je lui envoie un ___.", o: ["SMS", "appel", "son"], a: 0},
+  {q: "Je n'entends pas toujours ___ de mon téléphone.", o: ["la sonnerie", "la batterie", "la touche"], a: 0},
+  {q: "Dans ___, j'ai les numéros de tous mes contacts.", o: ["mon agenda", "mon spam", "mon virus"], a: 0},
+  {q: "Mon ami n'aime pas envoyer des mails, il préfère ___ sur la messagerie instantanée.", o: ["chatter", "télécharger", "imprimer"], a: 0},
+  {q: "Grâce à Internet, on peut ___ avec des personnes de toute la planète.", o: ["communiquer", "recharger", "éteindre"], a: 0},
+  {q: "Site de socialisation sur Internet :", o: ["un réseau social", "un profil", "un compte"], a: 0},
+  {q: "Dispositif qui affiche les informations :", o: ["un écran", "une webcam", "une touche"], a: 0},
+].map(x => ({...x, e: `<i>${FR.esc(x.q.includes('___') ? x.q.replace('___', x.o[0]) : x.q + ' ' + x.o[0])}</i>`, dupa: x.q.includes('___') ? x.q.replace('___', x.o[0]) : x.o[0]})), {n: 10})});
+}
+</script>

@@ -7941,6 +7941,379 @@ window.BANK = {
    }
   ]
  },
+ "accro-a-mon-portable": {
+  "title": "Recapitulare : Accro à mon portable",
+  "subject": "Limba franceză",
+  "url": "franceza-7/accro-a-mon-portable.html",
+  "q": [
+   {
+    "id": "f5z-m1",
+    "at": "notions",
+    "sec": "notions",
+    "t": "mcq",
+    "q": "Care e corectă?",
+    "o": [
+     "J'ai l'intention de apprendre.",
+     "J'ai l'intention d'apprendre.",
+     "J'ai intention apprendre.",
+     "J'ai l'intention à apprendre."
+    ],
+    "a": 1,
+    "e": "De → d' înainte de vocală."
+   },
+   {
+    "id": "f5z-m2",
+    "at": "notions",
+    "sec": "notions",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "nous",
+      "pouvons"
+     ],
+     [
+      "ils",
+      "seront"
+     ],
+     [
+      "tu",
+      "auras"
+     ]
+    ],
+    "e": "Pouvoir, être, avoir."
+   },
+   {
+    "id": "f5z-m3",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Intrusul: nez – prix – livres – bras",
+    "o": [
+     "nez",
+     "prix",
+     "livres",
+     "bras"
+    ],
+    "a": 2,
+    "e": "Livres e plural cu +s; celelalte rămân la fel la plural."
+   },
+   {
+    "id": "f5z-m4",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„Un magicien” → „une ___”",
+    "o": [
+     "magicienne",
+     "magiciene",
+     "magicière",
+     "magicienine"
+    ],
+    "a": 0,
+    "e": "-en → -enne."
+   },
+   {
+    "id": "f5z-1",
+    "at": "final",
+    "sec": "notions",
+    "t": "mcq",
+    "q": "„À l'aide de la souris, …”",
+    "o": [
+     "on fait défiler les pages.",
+     "on stocke des données.",
+     "on réalise un appel vidéo.",
+     "on tape les lettres."
+    ],
+    "a": 0,
+    "e": "Derulezi paginile."
+   },
+   {
+    "id": "f5z-2",
+    "at": "final",
+    "sec": "notions",
+    "t": "mcq",
+    "q": "„Le drapeau” → „les ___”",
+    "o": [
+     "drapeaus",
+     "drapeaux",
+     "drapeau",
+     "drapeals"
+    ],
+    "a": 1,
+    "e": "-eau → -eaux."
+   },
+   {
+    "id": "f5z-3",
+    "at": "final",
+    "sec": "notions",
+    "t": "mcq",
+    "q": "„Nous sommes drôles.” → viitor:",
+    "o": [
+     "Nous serons drôles.",
+     "Nous serrons drôles.",
+     "Nous aurons drôles.",
+     "Nous serez drôles."
+    ],
+    "a": 0,
+    "e": "Être → nous serons."
+   },
+   {
+    "id": "f5z-4",
+    "at": "final",
+    "sec": "notions",
+    "t": "mcq",
+    "q": "„Un vendeur” → „une ___”",
+    "o": [
+     "vendrice",
+     "vendeuse",
+     "vendeure",
+     "vendère"
+    ],
+    "a": 1,
+    "e": "-eur → -euse."
+   },
+   {
+    "id": "f5z-5",
+    "at": "final",
+    "sec": "notions",
+    "t": "mcq",
+    "q": "„___-vous venir à huit heures ?”",
+    "o": [
+     "Pouvez",
+     "Peuvez",
+     "Peut",
+     "Pouvons"
+    ],
+    "a": 0,
+    "e": "Vous pouvez."
+   },
+   {
+    "id": "f5z-6",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "„Le bal” → „les baux”.",
+    "a": false,
+    "e": "Excepție: les bals."
+   },
+   {
+    "id": "f5z-7",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Între 80 și 89 de puncte, testul din manual spune „Assez bien !”.",
+    "a": true,
+    "e": "Destul de bine."
+   },
+   {
+    "id": "f5z-8",
+    "at": "final",
+    "sec": "notions",
+    "t": "mcq",
+    "q": "„Je voudrais ___ informaticien.”",
+    "o": [
+     "devenir",
+     "de devenir",
+     "un devenir",
+     "devenir un"
+    ],
+    "a": 0,
+    "e": "Devenir + meserie, fără articol."
+   }
+  ]
+ },
+ "accro-portable": {
+  "title": "Je repère : accro à mon portable",
+  "subject": "Limba franceză",
+  "url": "franceza-7/accro-portable.html",
+  "q": [
+   {
+    "id": "f5a-m1",
+    "at": "dialogue",
+    "sec": "dialogue",
+    "t": "mcq",
+    "q": "Unde sunt Inès și Malik?",
+    "o": [
+     "în autobuz",
+     "la școală",
+     "în sala de așteptare a dentistului",
+     "la cinema"
+    ],
+    "a": 2,
+    "e": "Malik își așteaptă rândul la dentist."
+   },
+   {
+    "id": "f5a-m2",
+    "at": "dialogue",
+    "sec": "dialogue",
+    "t": "tf",
+    "q": "Inès spune că nu folosește niciodată rețelele sociale.",
+    "a": false,
+    "e": "Le adoră, dar are grijă la timpul pe ecran."
+   },
+   {
+    "id": "f5a-m3",
+    "at": "mots",
+    "sec": "mots",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "le réveil",
+      "ceasul deșteptător"
+     ],
+     [
+      "la météo",
+      "prognoza meteo"
+     ],
+     [
+      "les infos",
+      "știrile"
+     ]
+    ],
+    "e": "Funcțiile unui smartphone."
+   },
+   {
+    "id": "f5a-m4",
+    "at": "mots",
+    "sec": "mots",
+    "t": "mcq",
+    "q": "„Un texto” este:",
+    "o": [
+     "un manual",
+     "un mesaj scris (SMS)",
+     "un text lung",
+     "un apel video"
+    ],
+    "a": 1,
+    "e": "Un texto = un SMS."
+   },
+   {
+    "id": "f5a-m5",
+    "at": "exprimer",
+    "sec": "exprimer",
+    "t": "mcq",
+    "q": "„Je fais attention au temps d'écran” înseamnă:",
+    "o": [
+     "Mă uit la ceas pe ecran.",
+     "Am grijă cât timp stau pe ecran.",
+     "Îmi schimb ecranul.",
+     "Nu am timp de ecran."
+    ],
+    "a": 1,
+    "e": "Faire attention = a avea grijă."
+   },
+   {
+    "id": "f5a-1",
+    "at": "final",
+    "sec": "mots",
+    "t": "mcq",
+    "q": "Ce înseamnă „le portable” în franceza de zi cu zi?",
+    "o": [
+     "laptopul",
+     "telefonul mobil",
+     "poșeta",
+     "televizorul"
+    ],
+    "a": 1,
+    "e": "Le portable = le téléphone portable."
+   },
+   {
+    "id": "f5a-2",
+    "at": "final",
+    "sec": "mots",
+    "t": "tf",
+    "q": "„Surfer sur Internet” înseamnă a naviga pe internet.",
+    "a": true,
+    "e": "Surfer = a naviga (pe web)."
+   },
+   {
+    "id": "f5a-3",
+    "at": "final",
+    "sec": "dialogue",
+    "t": "mcq",
+    "q": "„Le smartphone, c'est un petit ordinateur de poche.” Ce crede Malik?",
+    "o": [
+     "Telefonul e prea mare.",
+     "Telefonul e ca un mic computer de buzunar.",
+     "Preferă computerul.",
+     "Nu are buzunare."
+    ],
+    "a": 1,
+    "e": "De poche = de buzunar."
+   },
+   {
+    "id": "f5a-4",
+    "at": "final",
+    "sec": "mots",
+    "t": "mcq",
+    "q": "Cum spui „aparatul foto”?",
+    "o": [
+     "la photo",
+     "l'appareil photo",
+     "le photographe",
+     "la caméra photo"
+    ],
+    "a": 1,
+    "e": "L'appareil photo."
+   },
+   {
+    "id": "f5a-5",
+    "at": "final",
+    "sec": "dialogue",
+    "t": "mcq",
+    "q": "Ce vrea să devină Malik?",
+    "o": [
+     "pilot",
+     "dentist",
+     "programator (développeur)",
+     "fotograf"
+    ],
+    "a": 2,
+    "e": "Il voudrait devenir développeur et créer des applications."
+   },
+   {
+    "id": "f5a-6",
+    "at": "final",
+    "sec": "exprimer",
+    "t": "mcq",
+    "q": "Completează: „Je communique avec mes copains ___ textos.”",
+    "o": [
+     "par",
+     "sur",
+     "à",
+     "de"
+    ],
+    "a": 0,
+    "e": "Par textos = prin mesaje."
+   },
+   {
+    "id": "f5a-7",
+    "at": "final",
+    "sec": "mots",
+    "t": "tf",
+    "q": "„Accro” înseamnă că nu te poți lipsi de ceva.",
+    "a": true,
+    "e": "Accro = dependent."
+   },
+   {
+    "id": "f5a-8",
+    "at": "final",
+    "sec": "greseli",
+    "t": "mcq",
+    "q": "Care e corect?",
+    "o": [
+     "Je joue sur un jeu.",
+     "Je joue à un jeu.",
+     "Je joue de un jeu.",
+     "Je joue un à jeu."
+    ],
+    "a": 1,
+    "e": "Jouer à un jeu."
+   }
+  ]
+ },
  "comparer-qualites": {
   "title": "Comparer des qualités : plus, aussi, moins … que",
   "subject": "Limba franceză",
@@ -8502,6 +8875,182 @@ window.BANK = {
    }
   ]
  },
+ "exprimer-intention": {
+  "title": "Exprimer l'intention, faire des projets d'avenir",
+  "subject": "Limba franceză",
+  "url": "franceza-7/exprimer-intention.html",
+  "q": [
+   {
+    "id": "f5b-m1",
+    "at": "expressions",
+    "sec": "expressions",
+    "t": "mcq",
+    "q": "„J'ai ___ de voir un film.”",
+    "o": [
+     "l'intention",
+     "intention",
+     "l'intentions",
+     "intentionné"
+    ],
+    "a": 0,
+    "e": "Avoir l'intention de."
+   },
+   {
+    "id": "f5b-m2",
+    "at": "expressions",
+    "sec": "expressions",
+    "t": "mcq",
+    "q": "Care e corectă?",
+    "o": [
+     "Je veux de jouer.",
+     "Je veux jouer.",
+     "Je veux d'jouer.",
+     "Je veux à jouer."
+    ],
+    "a": 1,
+    "e": "Vouloir + infinitiv direct."
+   },
+   {
+    "id": "f5b-m3",
+    "at": "intention",
+    "sec": "intention",
+    "t": "tf",
+    "q": "„Ils ont besoin d'une carte” exprimă o intenție.",
+    "a": false,
+    "e": "Avoir besoin de = a avea nevoie."
+   },
+   {
+    "id": "f5b-m4",
+    "at": "avenir",
+    "sec": "avenir",
+    "t": "mcq",
+    "q": "„J'aime les avions. Je veux devenir ___.”",
+    "o": [
+     "un pilote",
+     "pilote",
+     "le pilote",
+     "de pilote"
+    ],
+    "a": 1,
+    "e": "Devenir + meserie fără articol."
+   },
+   {
+    "id": "f5b-1",
+    "at": "final",
+    "sec": "expressions",
+    "t": "mcq",
+    "q": "„J'ai soif. J'ai ___ de prendre un jus d'orange.”",
+    "o": [
+     "envie",
+     "besoin",
+     "l'envie",
+     "intention"
+    ],
+    "a": 0,
+    "e": "Avoir envie de = a avea chef să."
+   },
+   {
+    "id": "f5b-2",
+    "at": "final",
+    "sec": "expressions",
+    "t": "mcq",
+    "q": "„Il ___ de faire le tour du monde.”",
+    "o": [
+     "envisage",
+     "espère",
+     "veut",
+     "voudrait"
+    ],
+    "a": 0,
+    "e": "Envisager de; celelalte nu cer de."
+   },
+   {
+    "id": "f5b-3",
+    "at": "final",
+    "sec": "expressions",
+    "t": "tf",
+    "q": "„J'espère visiter les châteaux de la Loire” este corect.",
+    "a": true,
+    "e": "Espérer + infinitiv, fără de."
+   },
+   {
+    "id": "f5b-4",
+    "at": "final",
+    "sec": "intention",
+    "t": "mcq",
+    "q": "„Qu'est-ce que tu voudrais acheter ?” Răspunsul potrivit:",
+    "o": [
+     "Je voudrais jouer sur l'ordinateur.",
+     "J'aimerais acheter une tablette.",
+     "Je voudrais passer une semaine à la mer.",
+     "J'ai envie de dormir."
+    ],
+    "a": 1,
+    "e": "Întrebarea e despre ce cumperi."
+   },
+   {
+    "id": "f5b-5",
+    "at": "final",
+    "sec": "expressions",
+    "t": "match",
+    "q": "Potrivește expresia cu sensul.",
+    "pairs": [
+     [
+      "je voudrais",
+      "aș vrea"
+     ],
+     [
+      "j'ai envie de",
+      "am chef să"
+     ],
+     [
+      "j'envisage de",
+      "plănuiesc să"
+     ]
+    ],
+    "e": "Trei feluri de a exprima intenția."
+   },
+   {
+    "id": "f5b-6",
+    "at": "final",
+    "sec": "intention",
+    "t": "mcq",
+    "q": "Care NU exprimă o intenție?",
+    "o": [
+     "Il voudrait devenir pompier.",
+     "Je vous souhaite de bonnes vacances.",
+     "Les filles ont envie de jouer.",
+     "Elle a l'intention de partir."
+    ],
+    "a": 1,
+    "e": "Souhaiter ceva cuiva e o urare."
+   },
+   {
+    "id": "f5b-7",
+    "at": "final",
+    "sec": "expressions",
+    "t": "mcq",
+    "q": "„J'ai l'intention ___ étudier le japonais.”",
+    "o": [
+     "de",
+     "d'",
+     "à",
+     "–"
+    ],
+    "a": 1,
+    "e": "De → d' înainte de vocală."
+   },
+   {
+    "id": "f5b-8",
+    "at": "final",
+    "sec": "avenir",
+    "t": "tf",
+    "q": "„Plus tard” înseamnă „mai devreme”.",
+    "a": false,
+    "e": "Plus tard = mai târziu."
+   }
+  ]
+ },
  "feminin-adjectifs": {
   "title": "Le féminin des adjectifs",
   "subject": "Limba franceză",
@@ -8696,6 +9245,379 @@ window.BANK = {
      ]
     ],
     "e": "Forme speciale, de învățat pe de rost."
+   }
+  ]
+ },
+ "feminin-noms": {
+  "title": "Le féminin des noms",
+  "subject": "Limba franceză",
+  "url": "franceza-7/feminin-noms.html",
+  "q": [
+   {
+    "id": "f5e-m1",
+    "at": "general",
+    "sec": "general",
+    "t": "mcq",
+    "q": "Femininul lui „un avocat”:",
+    "o": [
+     "une avocatte",
+     "une avocate",
+     "une avocatrice",
+     "une avocat"
+    ],
+    "a": 1,
+    "e": "Regula generală: + e."
+   },
+   {
+    "id": "f5e-m2",
+    "at": "general",
+    "sec": "general",
+    "t": "tf",
+    "q": "„Un journaliste” are femininul „une journaliste”.",
+    "a": true,
+    "e": "Se termină deja în -e."
+   },
+   {
+    "id": "f5e-m3",
+    "at": "particuliers",
+    "sec": "particuliers",
+    "t": "mcq",
+    "q": "„Un gardien” → „une ___”",
+    "o": [
+     "gardiene",
+     "gardienne",
+     "gardieuse",
+     "gardière"
+    ],
+    "a": 1,
+    "e": "-en → -enne."
+   },
+   {
+    "id": "f5e-m4",
+    "at": "particuliers",
+    "sec": "particuliers",
+    "t": "mcq",
+    "q": "„Un acteur” → „une ___”",
+    "o": [
+     "acteuse",
+     "actrice",
+     "acteure",
+     "actresse"
+    ],
+    "a": 1,
+    "e": "-teur → -trice."
+   },
+   {
+    "id": "f5e-m5",
+    "at": "exercices",
+    "sec": "exercices",
+    "t": "mcq",
+    "q": "„Il est cuisinier.” → „Elle est ___.”",
+    "o": [
+     "cuisinière",
+     "cuisinierre",
+     "cuisineuse",
+     "cuisinier"
+    ],
+    "a": 0,
+    "e": "-ier → -ière."
+   },
+   {
+    "id": "f5e-1",
+    "at": "final",
+    "sec": "particuliers",
+    "t": "mcq",
+    "q": "„Un chanteur” → „une ___”",
+    "o": [
+     "chantrice",
+     "chanteuse",
+     "chanteure",
+     "chantière"
+    ],
+    "a": 1,
+    "e": "Excepție: chanteuse (există chanter)."
+   },
+   {
+    "id": "f5e-2",
+    "at": "final",
+    "sec": "particuliers",
+    "t": "mcq",
+    "q": "„Un veuf” → „une ___”",
+    "o": [
+     "veufe",
+     "veuve",
+     "veuse",
+     "veuffe"
+    ],
+    "a": 1,
+    "e": "-f → -ve."
+   },
+   {
+    "id": "f5e-3",
+    "at": "final",
+    "sec": "particuliers",
+    "t": "match",
+    "q": "Masculin → feminin.",
+    "pairs": [
+     [
+      "un patineur",
+      "une patineuse"
+     ],
+     [
+      "un animateur",
+      "une animatrice"
+     ],
+     [
+      "un sorcier",
+      "une sorcière"
+     ]
+    ],
+    "e": "-eur → -euse; -teur → -trice; -ier → -ière."
+   },
+   {
+    "id": "f5e-4",
+    "at": "final",
+    "sec": "exercices",
+    "t": "mcq",
+    "q": "„Maria est rédactrice.” → „Christian est ___.”",
+    "o": [
+     "rédacteur",
+     "rédacteuse",
+     "rédactreur",
+     "rédactif"
+    ],
+    "a": 0,
+    "e": "-trice → -teur."
+   },
+   {
+    "id": "f5e-5",
+    "at": "final",
+    "sec": "particuliers",
+    "t": "mcq",
+    "q": "„Un Italien” → „une ___”",
+    "o": [
+     "Italiene",
+     "Italienne",
+     "Italiane",
+     "Italiense"
+    ],
+    "a": 1,
+    "e": "N dublat."
+   },
+   {
+    "id": "f5e-6",
+    "at": "final",
+    "sec": "general",
+    "t": "tf",
+    "q": "„Un employé” → „une employée”.",
+    "a": true,
+    "e": "Regula generală: + e."
+   },
+   {
+    "id": "f5e-7",
+    "at": "final",
+    "sec": "particuliers",
+    "t": "mcq",
+    "q": "„Un directeur” → „une ___”",
+    "o": [
+     "directeuse",
+     "directrice",
+     "directeure",
+     "directière"
+    ],
+    "a": 1,
+    "e": "-teur → -trice."
+   },
+   {
+    "id": "f5e-8",
+    "at": "final",
+    "sec": "exercices",
+    "t": "tf",
+    "q": "„Elle est une danseuse” este forma corectă pentru meserie.",
+    "a": false,
+    "e": "Fără articol: Elle est danseuse."
+   }
+  ]
+ },
+ "futur-simple": {
+  "title": "Le futur simple : avoir et être",
+  "subject": "Limba franceză",
+  "url": "franceza-7/futur-simple.html",
+  "q": [
+   {
+    "id": "f5g-m1",
+    "at": "formation",
+    "sec": "formation",
+    "t": "mcq",
+    "q": "„Tu ___ bientôt 14 ans.”",
+    "o": [
+     "aurai",
+     "auras",
+     "aura",
+     "aurez"
+    ],
+    "a": 1,
+    "e": "Tu auras."
+   },
+   {
+    "id": "f5g-m2",
+    "at": "formation",
+    "sec": "formation",
+    "t": "mcq",
+    "q": "Rădăcina viitorului lui être:",
+    "o": [
+     "êt-",
+     "ét-",
+     "ser-",
+     "sui-"
+    ],
+    "a": 2,
+    "e": "Je serai, tu seras…"
+   },
+   {
+    "id": "f5g-m3",
+    "at": "formes",
+    "sec": "formes",
+    "t": "mcq",
+    "q": "Întrebarea corectă:",
+    "o": [
+     "Sera il champion ?",
+     "Sera-t-il champion ?",
+     "Il sera-t-il champion ?",
+     "Est-ce il sera champion ?"
+    ],
+    "a": 1,
+    "e": "-t- între două vocale."
+   },
+   {
+    "id": "f5g-m4",
+    "at": "projets",
+    "sec": "projets",
+    "t": "mcq",
+    "q": "„Quand je ___ grand, je ___ pilote.”",
+    "o": [
+     "serai … serai",
+     "aurai … serai",
+     "suis … serai",
+     "serai … aurai"
+    ],
+    "a": 0,
+    "e": "Être de două ori."
+   },
+   {
+    "id": "f5g-1",
+    "at": "final",
+    "sec": "formation",
+    "t": "mcq",
+    "q": "„Elle ___ médecin.”",
+    "o": [
+     "serai",
+     "sera",
+     "seras",
+     "seront"
+    ],
+    "a": 1,
+    "e": "Elle sera."
+   },
+   {
+    "id": "f5g-2",
+    "at": "final",
+    "sec": "formation",
+    "t": "mcq",
+    "q": "„Vous ___ une belle journée.”",
+    "o": [
+     "aurez",
+     "aurons",
+     "auront",
+     "aurai"
+    ],
+    "a": 0,
+    "e": "Vous aurez."
+   },
+   {
+    "id": "f5g-3",
+    "at": "final",
+    "sec": "formation",
+    "t": "mcq",
+    "q": "„Ils ___ au zoo.”",
+    "o": [
+     "serons",
+     "seront",
+     "serez",
+     "sera"
+    ],
+    "a": 1,
+    "e": "Ils seront."
+   },
+   {
+    "id": "f5g-4",
+    "at": "final",
+    "sec": "formation",
+    "t": "match",
+    "q": "Prezent → viitor.",
+    "pairs": [
+     [
+      "vous avez",
+      "vous aurez"
+     ],
+     [
+      "nous sommes",
+      "nous serons"
+     ],
+     [
+      "il est",
+      "il sera"
+     ]
+    ],
+    "e": "Avoir → aur-, être → ser-."
+   },
+   {
+    "id": "f5g-5",
+    "at": "final",
+    "sec": "formes",
+    "t": "tf",
+    "q": "„Tu n'auras pas cette voiture” este forma negativă corectă.",
+    "a": true,
+    "e": "N' înainte de vocală, pas după verb."
+   },
+   {
+    "id": "f5g-6",
+    "at": "final",
+    "sec": "formation",
+    "t": "mcq",
+    "q": "„J'ai un nouvel ordinateur.” → viitor:",
+    "o": [
+     "J'aurai un nouvel ordinateur.",
+     "J'aurais un nouvel ordinateur.",
+     "Je serai un nouvel ordinateur.",
+     "J'aura un nouvel ordinateur."
+    ],
+    "a": 0,
+    "e": "J'aurai (fără s)."
+   },
+   {
+    "id": "f5g-7",
+    "at": "final",
+    "sec": "formation",
+    "t": "tf",
+    "q": "Terminațiile viitorului sunt aceleași pentru toate verbele.",
+    "a": true,
+    "e": "-ai, -as, -a, -ons, -ez, -ont."
+   },
+   {
+    "id": "f5g-8",
+    "at": "final",
+    "sec": "projets",
+    "t": "mcq",
+    "q": "„Ma sœur ___ les yeux de sa mère.”",
+    "o": [
+     "sera",
+     "aura",
+     "serai",
+     "aurons"
+    ],
+    "a": 1,
+    "e": "Ochii îi ai: avoir → elle aura."
    }
   ]
  },
@@ -9634,6 +10556,565 @@ window.BANK = {
    }
   ]
  },
+ "lire-le-numerique": {
+  "title": "Je lis et je comprends : un téléphone fait maison, six conseils",
+  "subject": "Limba franceză",
+  "url": "franceza-7/lire-le-numerique.html",
+  "q": [
+   {
+    "id": "f5i-m1",
+    "at": "texte-a",
+    "sec": "texte-a",
+    "t": "mcq",
+    "q": "Cât costă piesele pentru Paxo Phone?",
+    "o": [
+     "300 €",
+     "cam 30 €",
+     "3 €",
+     "nu se spune"
+    ],
+    "a": 1,
+    "e": "Environ trente euros."
+   },
+   {
+    "id": "f5i-m2",
+    "at": "texte-a",
+    "sec": "texte-a",
+    "t": "tf",
+    "q": "Gabriel ține planurile secrete.",
+    "a": false,
+    "e": "Proiectul e open source: le partajează pe paxo.fr."
+   },
+   {
+    "id": "f5i-m3",
+    "at": "strategie",
+    "sec": "strategie",
+    "t": "tf",
+    "q": "„C'est un téléphone de dernière génération.”",
+    "a": false,
+    "e": "Ce n'est pas un smartphone moderne."
+   },
+   {
+    "id": "f5i-m4",
+    "at": "texte-b",
+    "sec": "texte-b",
+    "t": "mcq",
+    "q": "„Utilise un pseudo et un avatar” se potrivește cu titlul:",
+    "o": [
+     "Respecte les autres !",
+     "Apprends à bien utiliser les réseaux sociaux !",
+     "Gère ton temps d'écran !",
+     "Pour bien dormir, coupe ton téléphone !"
+    ],
+    "a": 1,
+    "e": "Sfatul 2."
+   },
+   {
+    "id": "f5i-m5",
+    "at": "texte-b",
+    "sec": "texte-b",
+    "t": "mcq",
+    "q": "Ce faci dacă cineva te hărțuiește online?",
+    "o": [
+     "Nu spui nimănui.",
+     "Răspunzi cu insulte.",
+     "Vorbești cu un adult de încredere.",
+     "Îți schimbi telefonul."
+    ],
+    "a": 2,
+    "e": "Parles-en à un adulte de confiance."
+   },
+   {
+    "id": "f5i-1",
+    "at": "final",
+    "sec": "texte-a",
+    "t": "mcq",
+    "q": "Ce jocuri are Paxo Phone?",
+    "o": [
+     "Fortnite și Minecraft",
+     "Snake și 2048",
+     "Tetris și Pac-Man",
+     "Niciunul"
+    ],
+    "a": 1,
+    "e": "Snake et 2048."
+   },
+   {
+    "id": "f5i-2",
+    "at": "final",
+    "sec": "texte-a",
+    "t": "mcq",
+    "q": "De ce vrea Gabriel puține componente?",
+    "o": [
+     "ca să fie mai frumos",
+     "ca să protejeze planeta",
+     "ca să fie mai greu de făcut",
+     "ca să-l vândă scump"
+    ],
+    "a": 1,
+    "e": "Préserver la planète."
+   },
+   {
+    "id": "f5i-3",
+    "at": "final",
+    "sec": "texte-a",
+    "t": "tf",
+    "q": "Paxo Phone are ecran tactil.",
+    "a": true,
+    "e": "Un écran tactile."
+   },
+   {
+    "id": "f5i-4",
+    "at": "final",
+    "sec": "texte-b",
+    "t": "match",
+    "q": "Sfatul și titlul.",
+    "pairs": [
+     [
+      "Active le mode avion le soir.",
+      "Pour bien dormir, coupe ton téléphone !"
+     ],
+     [
+      "Pas d'insultes, pas de moqueries.",
+      "Respecte les autres !"
+     ],
+     [
+      "Programme des alertes pour te déconnecter.",
+      "Gère ton temps d'écran !"
+     ]
+    ],
+    "e": "Sfaturile 6, 3 și 5."
+   },
+   {
+    "id": "f5i-5",
+    "at": "final",
+    "sec": "texte-b",
+    "t": "mcq",
+    "q": "„Désactive la géolocalisation” înseamnă:",
+    "o": [
+     "oprește funcția care arată unde ești",
+     "șterge harta",
+     "pornește GPS-ul",
+     "schimbă parola"
+    ],
+    "a": 0,
+    "e": "Géolocalisation = localizarea."
+   },
+   {
+    "id": "f5i-6",
+    "at": "final",
+    "sec": "texte-b",
+    "t": "tf",
+    "q": "Textul spune că legea nu pedepsește comportamentele rele de pe internet.",
+    "a": false,
+    "e": "La loi punit aussi les mauvais comportements en ligne."
+   },
+   {
+    "id": "f5i-7",
+    "at": "final",
+    "sec": "strategie",
+    "t": "tf",
+    "q": "La vrai/faux, dacă o singură cifră diferă de text, afirmația e falsă.",
+    "a": true,
+    "e": "Compară exact."
+   },
+   {
+    "id": "f5i-8",
+    "at": "final",
+    "sec": "texte-b",
+    "t": "mcq",
+    "q": "„Ton sommeil est précieux” înseamnă:",
+    "o": [
+     "somnul tău e prețios",
+     "visul tău e scump",
+     "camera ta e frumoasă",
+     "telefonul tău e scump"
+    ],
+    "a": 0,
+    "e": "Le sommeil = somnul."
+   }
+  ]
+ },
+ "mon-appli-video": {
+  "title": "Projet : une vidéo sur mon appli préférée",
+  "subject": "Limba franceză",
+  "url": "franceza-7/mon-appli-video.html",
+  "q": [
+   {
+    "id": "f5k-m1",
+    "at": "phrases",
+    "sec": "phrases",
+    "t": "mcq",
+    "q": "„Elle ___ à trouver le sens des mots.”",
+    "o": [
+     "sert",
+     "permet",
+     "faut",
+     "aime"
+    ],
+    "a": 0,
+    "e": "Servir à + infinitiv."
+   },
+   {
+    "id": "f5k-m2",
+    "at": "phrases",
+    "sec": "phrases",
+    "t": "mcq",
+    "q": "„Hors ligne” înseamnă:",
+    "o": [
+     "online",
+     "fără internet",
+     "în afara orei",
+     "pe hârtie"
+    ],
+    "a": 1,
+    "e": "Offline."
+   },
+   {
+    "id": "f5k-m3",
+    "at": "etapes",
+    "sec": "etapes",
+    "t": "tf",
+    "q": "Clipul din proiect trebuie să dureze cel puțin 10 minute.",
+    "a": false,
+    "e": "Une à deux minutes, c'est suffisant."
+   },
+   {
+    "id": "f5k-m4",
+    "at": "etapes",
+    "sec": "etapes",
+    "t": "mcq",
+    "q": "„Pour l'utiliser, il faut ___ un compte.”",
+    "o": [
+     "de créer",
+     "créer",
+     "à créer",
+     "créé"
+    ],
+    "a": 1,
+    "e": "Il faut + infinitiv direct."
+   },
+   {
+    "id": "f5k-m5",
+    "at": "explore",
+    "sec": "explore",
+    "t": "mcq",
+    "q": "UiPath a pornit în 2005 în orașul:",
+    "o": [
+     "Cluj-Napoca",
+     "București",
+     "Iași",
+     "Paris"
+    ],
+    "a": 1,
+    "e": "La București."
+   },
+   {
+    "id": "f5k-1",
+    "at": "final",
+    "sec": "phrases",
+    "t": "mcq",
+    "q": "„Elle permet ___ écouter de la musique.”",
+    "o": [
+     "à",
+     "d'",
+     "de",
+     "pour"
+    ],
+    "a": 1,
+    "e": "Permettre de, d' înainte de vocală."
+   },
+   {
+    "id": "f5k-2",
+    "at": "final",
+    "sec": "phrases",
+    "t": "mcq",
+    "q": "Cum spui „Ce îmi place e că…”?",
+    "o": [
+     "Ce que j'aime, c'est que…",
+     "Que j'aime ce…",
+     "J'aime que ce…",
+     "Ce qui j'aime…"
+    ],
+    "a": 0,
+    "e": "Ce que j'aime, c'est que…"
+   },
+   {
+    "id": "f5k-3",
+    "at": "final",
+    "sec": "etapes",
+    "t": "mcq",
+    "q": "Unde e bine să filmezi?",
+    "o": [
+     "într-un loc zgomotos",
+     "într-o cameră liniștită și luminoasă",
+     "noaptea, pe întuneric",
+     "în autobuz"
+    ],
+    "a": 1,
+    "e": "Un endroit tranquille, une pièce lumineuse."
+   },
+   {
+    "id": "f5k-4",
+    "at": "final",
+    "sec": "etapes",
+    "t": "match",
+    "q": "Pașii proiectului.",
+    "pairs": [
+     [
+      "1",
+      "Tu choisis l'application."
+     ],
+     [
+      "2",
+      "Tu prépares et tu répètes."
+     ],
+     [
+      "3",
+      "Tu te filmes."
+     ]
+    ],
+    "e": "Apoi prezinți clipul."
+   },
+   {
+    "id": "f5k-5",
+    "at": "final",
+    "sec": "phrases",
+    "t": "tf",
+    "q": "„Je vous la conseille” înseamnă „V-o recomand”.",
+    "a": true,
+    "e": "Conseiller = a recomanda."
+   },
+   {
+    "id": "f5k-6",
+    "at": "final",
+    "sec": "phrases",
+    "t": "mcq",
+    "q": "„S'inscrire” înseamnă:",
+    "o": [
+     "a scrie",
+     "a se înscrie",
+     "a șterge",
+     "a descărca"
+    ],
+    "a": 1,
+    "e": "S'inscrire sur un site."
+   },
+   {
+    "id": "f5k-7",
+    "at": "final",
+    "sec": "etapes",
+    "t": "tf",
+    "q": "E o idee bună să spui în clip adresa și numărul tău de telefon.",
+    "a": false,
+    "e": "Datele personale nu se arată."
+   },
+   {
+    "id": "f5k-8",
+    "at": "final",
+    "sec": "etapes",
+    "t": "mcq",
+    "q": "Clasa votează clipul cel mai…",
+    "o": [
+     "lung",
+     "original, amuzant sau util",
+     "scump",
+     "vechi"
+    ],
+    "a": 1,
+    "e": "Le plus original / amusant / utile."
+   }
+  ]
+ },
+ "ordinateur-internet": {
+  "title": "Je découvre les mots : l'ordinateur et Internet",
+  "subject": "Limba franceză",
+  "url": "franceza-7/ordinateur-internet.html",
+  "q": [
+   {
+    "id": "f5c-m1",
+    "at": "objets",
+    "sec": "objets",
+    "t": "mcq",
+    "q": "Care articol e corect?",
+    "o": [
+     "le souris",
+     "la souris",
+     "les souris (un singur mouse)",
+     "un souris"
+    ],
+    "a": 1,
+    "e": "La souris, feminin."
+   },
+   {
+    "id": "f5c-m2",
+    "at": "objets",
+    "sec": "objets",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "le clavier",
+      "tastatura"
+     ],
+     [
+      "l'écran",
+      "ecranul"
+     ],
+     [
+      "l'imprimante",
+      "imprimanta"
+     ]
+    ],
+    "e": "Obiectele computerului."
+   },
+   {
+    "id": "f5c-m3",
+    "at": "usages",
+    "sec": "usages",
+    "t": "mcq",
+    "q": "Ce obiect folosești ca să faci un apel video?",
+    "o": [
+     "la clé USB",
+     "la webcam",
+     "l'imprimante",
+     "la manette"
+    ],
+    "a": 1,
+    "e": "La webcam sert à réaliser un appel vidéo."
+   },
+   {
+    "id": "f5c-m4",
+    "at": "courriel",
+    "sec": "courriel",
+    "t": "mcq",
+    "q": "Primul pas pentru un e-mail:",
+    "o": [
+     "Il clique sur « Envoyer ».",
+     "Il allume l'ordinateur.",
+     "Il rédige le contenu.",
+     "Il écrit l'adresse."
+    ],
+    "a": 1,
+    "e": "Întâi pornești computerul."
+   },
+   {
+    "id": "f5c-1",
+    "at": "final",
+    "sec": "usages",
+    "t": "mcq",
+    "q": "„On utilise la clé USB pour ___ des données.”",
+    "o": [
+     "imprimer",
+     "stocker",
+     "taper",
+     "appeler"
+    ],
+    "a": 1,
+    "e": "Stocker = a păstra, a stoca."
+   },
+   {
+    "id": "f5c-2",
+    "at": "final",
+    "sec": "usages",
+    "t": "mcq",
+    "q": "„Avec le clavier, …”",
+    "o": [
+     "on tape les lettres.",
+     "on fait un selfie.",
+     "on imprime.",
+     "on recharge la batterie."
+    ],
+    "a": 0,
+    "e": "Taper = a tasta."
+   },
+   {
+    "id": "f5c-3",
+    "at": "final",
+    "sec": "usages",
+    "t": "tf",
+    "q": "„La souris sert à sélectionner une icône.”",
+    "a": true,
+    "e": "Și la derularea paginilor."
+   },
+   {
+    "id": "f5c-4",
+    "at": "final",
+    "sec": "courriel",
+    "t": "mcq",
+    "q": "„Le mot de passe” înseamnă:",
+    "o": [
+     "parola",
+     "pașaportul",
+     "mesajul",
+     "adresa"
+    ],
+    "a": 0,
+    "e": "Mot de passe = parolă."
+   },
+   {
+    "id": "f5c-5",
+    "at": "final",
+    "sec": "courriel",
+    "t": "mcq",
+    "q": "Ultimul pas: „Il clique sur le bouton ___.”",
+    "o": [
+     "« Envoyer »",
+     "« Allumer »",
+     "« Imprimer »",
+     "« Éteindre »"
+    ],
+    "a": 0,
+    "e": "Envoyer = a trimite."
+   },
+   {
+    "id": "f5c-6",
+    "at": "final",
+    "sec": "objets",
+    "t": "tf",
+    "q": "„Un ordinateur portable” este un laptop.",
+    "a": true,
+    "e": "Portable = care se poate purta cu tine."
+   },
+   {
+    "id": "f5c-7",
+    "at": "final",
+    "sec": "courriel",
+    "t": "mcq",
+    "q": "„Le destinataire” este:",
+    "o": [
+     "cel care trimite",
+     "cel care primește",
+     "parola",
+     "browserul"
+    ],
+    "a": 1,
+    "e": "Destinatarul primește mesajul."
+   },
+   {
+    "id": "f5c-8",
+    "at": "final",
+    "sec": "usages",
+    "t": "match",
+    "q": "Obiectul și folosirea lui.",
+    "pairs": [
+     [
+      "l'imprimante",
+      "imprimer des documents"
+     ],
+     [
+      "la manette",
+      "jouer à des jeux vidéo"
+     ],
+     [
+      "la webcam",
+      "réaliser un appel vidéo"
+     ]
+    ],
+    "e": "Il / Elle sert à + infinitiv."
+   }
+  ]
+ },
  "parler-de-mode": {
   "title": "Je repère : parler de mode et de style",
   "subject": "Limba franceză",
@@ -9832,6 +11313,373 @@ window.BANK = {
    }
   ]
  },
+ "pluriel-noms": {
+  "title": "Le pluriel des noms",
+  "subject": "Limba franceză",
+  "url": "franceza-7/pluriel-noms.html",
+  "q": [
+   {
+    "id": "f5f-m1",
+    "at": "general",
+    "sec": "general",
+    "t": "tf",
+    "q": "-s-ul de plural din „des amis” se pronunță.",
+    "a": false,
+    "e": "Nu se aude; pluralul se aude în articol."
+   },
+   {
+    "id": "f5f-m2",
+    "at": "particuliers",
+    "sec": "particuliers",
+    "t": "mcq",
+    "q": "„Un chapeau” → „des ___”",
+    "o": [
+     "chapeaus",
+     "chapeaux",
+     "chapeaues",
+     "chapeau"
+    ],
+    "a": 1,
+    "e": "-eau → -eaux."
+   },
+   {
+    "id": "f5f-m3",
+    "at": "particuliers",
+    "sec": "particuliers",
+    "t": "mcq",
+    "q": "„Un carnaval” → „des ___”",
+    "o": [
+     "carnavaux",
+     "carnavals",
+     "carnavales",
+     "carnaval"
+    ],
+    "a": 1,
+    "e": "Excepție: -als."
+   },
+   {
+    "id": "f5f-m4",
+    "at": "exercices",
+    "sec": "exercices",
+    "t": "mcq",
+    "q": "Intrusul: cheval – journal – animal – carnaval",
+    "o": [
+     "cheval",
+     "journal",
+     "animal",
+     "carnaval"
+    ],
+    "a": 3,
+    "e": "Carnavals; celelalte fac -aux."
+   },
+   {
+    "id": "f5f-1",
+    "at": "final",
+    "sec": "particuliers",
+    "t": "mcq",
+    "q": "„Un hôpital” → „des ___”",
+    "o": [
+     "hôpitals",
+     "hôpitaux",
+     "hôpitales",
+     "hôpitaus"
+    ],
+    "a": 1,
+    "e": "-al → -aux."
+   },
+   {
+    "id": "f5f-2",
+    "at": "final",
+    "sec": "particuliers",
+    "t": "mcq",
+    "q": "„La voix” → „les ___”",
+    "o": [
+     "voixs",
+     "voix",
+     "voixes",
+     "voiaux"
+    ],
+    "a": 1,
+    "e": "-x rămâne la fel."
+   },
+   {
+    "id": "f5f-3",
+    "at": "final",
+    "sec": "particuliers",
+    "t": "match",
+    "q": "Singular → plural.",
+    "pairs": [
+     [
+      "un cheval",
+      "des chevaux"
+     ],
+     [
+      "un bal",
+      "des bals"
+     ],
+     [
+      "un cours",
+      "des cours"
+     ]
+    ],
+    "e": "-aux; excepție -als; -s rămâne."
+   },
+   {
+    "id": "f5f-4",
+    "at": "final",
+    "sec": "exercices",
+    "t": "mcq",
+    "q": "„Les (corbeau) sont des (oiseau).”",
+    "o": [
+     "corbeaus … oiseaus",
+     "corbeaux … oiseaux",
+     "corbeaux … oiseaus",
+     "corbeau … oiseau"
+    ],
+    "a": 1,
+    "e": "-eau → -eaux, de două ori."
+   },
+   {
+    "id": "f5f-5",
+    "at": "final",
+    "sec": "exercices",
+    "t": "mcq",
+    "q": "Intrusul: bateau – photo – chapeau – château",
+    "o": [
+     "bateau",
+     "photo",
+     "chapeau",
+     "château"
+    ],
+    "a": 1,
+    "e": "Photo → photos; celelalte -eaux."
+   },
+   {
+    "id": "f5f-6",
+    "at": "final",
+    "sec": "particuliers",
+    "t": "tf",
+    "q": "„Un festival” → „des festivals”.",
+    "a": true,
+    "e": "Excepție de la -al → -aux."
+   },
+   {
+    "id": "f5f-7",
+    "at": "final",
+    "sec": "general",
+    "t": "mcq",
+    "q": "„Le poisson” → „les ___”",
+    "o": [
+     "poissons",
+     "poissaux",
+     "poisson",
+     "poissonx"
+    ],
+    "a": 0,
+    "e": "Regula generală: + s."
+   },
+   {
+    "id": "f5f-8",
+    "at": "final",
+    "sec": "particuliers",
+    "t": "tf",
+    "q": "„Un nez” → „des nezs”.",
+    "a": false,
+    "e": "-z rămâne: des nez."
+   }
+  ]
+ },
+ "portable-textos": {
+  "title": "Je découvre les mots : le portable, Internet et les textos",
+  "subject": "Limba franceză",
+  "url": "franceza-7/portable-textos.html",
+  "q": [
+   {
+    "id": "f5d-m1",
+    "at": "telephone",
+    "sec": "telephone",
+    "t": "mcq",
+    "q": "„Il n'a plus de batterie. Il doit ___ son portable.”",
+    "o": [
+     "éteindre",
+     "recharger",
+     "composer",
+     "rappeler"
+    ],
+    "a": 1,
+    "e": "Recharger = a încărca."
+   },
+   {
+    "id": "f5d-m2",
+    "at": "telephone",
+    "sec": "telephone",
+    "t": "tf",
+    "q": "Pentru a răspunde la telefon apeși „la touche rouge”.",
+    "a": false,
+    "e": "Tasta verde răspunde, cea roșie închide."
+   },
+   {
+    "id": "f5d-m3",
+    "at": "internet",
+    "sec": "internet",
+    "t": "mcq",
+    "q": "„Message publicitaire non souhaité”:",
+    "o": [
+     "un spot",
+     "un spam",
+     "une promo",
+     "un profil"
+    ],
+    "a": 1,
+    "e": "Un spam."
+   },
+   {
+    "id": "f5d-m4",
+    "at": "internet",
+    "sec": "internet",
+    "t": "mcq",
+    "q": "„Logiciel utilisé pour surfer sur Internet”:",
+    "o": [
+     "un navigateur",
+     "un marin",
+     "un matelot",
+     "un internaute"
+    ],
+    "a": 0,
+    "e": "Un navigateur = browserul."
+   },
+   {
+    "id": "f5d-m5",
+    "at": "textos",
+    "sec": "textos",
+    "t": "match",
+    "q": "SMS → franceza standard.",
+    "pairs": [
+     [
+      "slt",
+      "salut"
+     ],
+     [
+      "stp",
+      "s'il te plaît"
+     ],
+     [
+      "A+",
+      "à plus tard"
+     ]
+    ],
+    "e": "Prescurtări după sunet."
+   },
+   {
+    "id": "f5d-1",
+    "at": "final",
+    "sec": "telephone",
+    "t": "mcq",
+    "q": "„Mon ami ne répond pas, je lui envoie ___.”",
+    "o": [
+     "un SMS",
+     "un appel",
+     "une sonnerie",
+     "une batterie"
+    ],
+    "a": 0,
+    "e": "Îi trimiți un mesaj."
+   },
+   {
+    "id": "f5d-2",
+    "at": "final",
+    "sec": "telephone",
+    "t": "mcq",
+    "q": "„Un SMS est appelé aussi ___.”",
+    "o": [
+     "un texte",
+     "un texto",
+     "un mail",
+     "un appel"
+    ],
+    "a": 1,
+    "e": "Un texto."
+   },
+   {
+    "id": "f5d-3",
+    "at": "final",
+    "sec": "internet",
+    "t": "mcq",
+    "q": "„Personne qui utilise Internet”:",
+    "o": [
+     "un visiteur",
+     "un navigateur",
+     "un internaute",
+     "un correspondant"
+    ],
+    "a": 2,
+    "e": "Un internaute."
+   },
+   {
+    "id": "f5d-4",
+    "at": "final",
+    "sec": "internet",
+    "t": "mcq",
+    "q": "„Pour enregistrer une pièce jointe dans son ordinateur, il faut la ___.”",
+    "o": [
+     "poster",
+     "télécharger",
+     "chatter",
+     "communiquer"
+    ],
+    "a": 1,
+    "e": "Télécharger = a descărca."
+   },
+   {
+    "id": "f5d-5",
+    "at": "final",
+    "sec": "internet",
+    "t": "mcq",
+    "q": "„Programme qui peut attaquer un ordinateur”:",
+    "o": [
+     "un microbe",
+     "une bactérie",
+     "un virus",
+     "un spam"
+    ],
+    "a": 2,
+    "e": "Un virus (informatique)."
+   },
+   {
+    "id": "f5d-6",
+    "at": "final",
+    "sec": "textos",
+    "t": "mcq",
+    "q": "„T ou ?” în franceza standard:",
+    "o": [
+     "Tu es où ?",
+     "Tout ou rien ?",
+     "Tu as où ?",
+     "Tu ouvres ?"
+    ],
+    "a": 0,
+    "e": "Unde ești?"
+   },
+   {
+    "id": "f5d-7",
+    "at": "final",
+    "sec": "textos",
+    "t": "tf",
+    "q": "Emoticonul 😢 se citește „je suis triste”.",
+    "a": true,
+    "e": "Triste = trist."
+   },
+   {
+    "id": "f5d-8",
+    "at": "final",
+    "sec": "internet",
+    "t": "tf",
+    "q": "„Poster des photos” înseamnă a le publica pe un blog sau o rețea.",
+    "a": true,
+    "e": "Poster = a posta."
+   }
+  ]
+ },
  "verbe-mettre": {
   "title": "Le présent du verbe mettre",
   "subject": "Limba franceză",
@@ -10005,6 +11853,373 @@ window.BANK = {
     ],
     "a": 1,
     "e": "Les enfants = ils → mettent."
+   }
+  ]
+ },
+ "verbe-pouvoir": {
+  "title": "Le présent du verbe pouvoir. Le « e » muet",
+  "subject": "Limba franceză",
+  "url": "franceza-7/verbe-pouvoir.html",
+  "q": [
+   {
+    "id": "f5h-m1",
+    "at": "conjugaison",
+    "sec": "conjugaison",
+    "t": "mcq",
+    "q": "„Nous ___ faire ce voyage en été.”",
+    "o": [
+     "peuvons",
+     "pouvons",
+     "pouvez",
+     "peuvent"
+    ],
+    "a": 1,
+    "e": "Nous pouvons."
+   },
+   {
+    "id": "f5h-m2",
+    "at": "conjugaison",
+    "sec": "conjugaison",
+    "t": "tf",
+    "q": "„Je peux”, „tu peux” și „il peut” se pronunță la fel.",
+    "a": true,
+    "e": "[pø]: x și t nu se aud."
+   },
+   {
+    "id": "f5h-m3",
+    "at": "formes",
+    "sec": "formes",
+    "t": "mcq",
+    "q": "„Il a peur de l'avion : il ___ devenir pilote.”",
+    "o": [
+     "ne peut pas",
+     "ne peux pas",
+     "ne pouvez pas",
+     "peut ne pas"
+    ],
+    "a": 0,
+    "e": "Il → peut, între ne și pas."
+   },
+   {
+    "id": "f5h-m4",
+    "at": "phonetique",
+    "sec": "phonetique",
+    "t": "mcq",
+    "q": "În care cuvânt e scris un e mut [ə]?",
+    "o": [
+     "fenêtre",
+     "mère",
+     "été",
+     "fête"
+    ],
+    "a": 0,
+    "e": "Fe-nêtre: e la sfârșit de silabă."
+   },
+   {
+    "id": "f5h-1",
+    "at": "final",
+    "sec": "conjugaison",
+    "t": "match",
+    "q": "Asociază subiectul cu restul.",
+    "pairs": [
+     [
+      "Ils",
+      "peuvent vous donner un conseil."
+     ],
+     [
+      "Vous",
+      "pouvez parler moins fort ?"
+     ],
+     [
+      "Elle",
+      "peut écouter la radio."
+     ]
+    ],
+    "e": "Ils peuvent, vous pouvez, elle peut."
+   },
+   {
+    "id": "f5h-2",
+    "at": "final",
+    "sec": "formes",
+    "t": "mcq",
+    "q": "„À quelle heure ___ venir ?”",
+    "o": [
+     "pouvez-vous",
+     "peuvez-vous",
+     "pouvons-vous",
+     "peut-vous"
+    ],
+    "a": 0,
+    "e": "Pouvez-vous."
+   },
+   {
+    "id": "f5h-3",
+    "at": "final",
+    "sec": "formes",
+    "t": "mcq",
+    "q": "„Ils sont en retard, ils ___ plus attendre.”",
+    "o": [
+     "ne peuvent",
+     "ne pouvent",
+     "ne peut",
+     "peuvent ne"
+    ],
+    "a": 0,
+    "e": "Ils ne peuvent plus."
+   },
+   {
+    "id": "f5h-4",
+    "at": "final",
+    "sec": "formes",
+    "t": "mcq",
+    "q": "„Nous ___ rien faire.”",
+    "o": [
+     "ne pouvons",
+     "ne peuvons",
+     "pouvons ne",
+     "ne pouvez"
+    ],
+    "a": 0,
+    "e": "Nous ne pouvons rien."
+   },
+   {
+    "id": "f5h-5",
+    "at": "final",
+    "sec": "conjugaison",
+    "t": "mcq",
+    "q": "„Tu ___ me dire la vérité.”",
+    "o": [
+     "peut",
+     "peux",
+     "pouvez",
+     "peuvent"
+    ],
+    "a": 1,
+    "e": "Tu peux."
+   },
+   {
+    "id": "f5h-6",
+    "at": "final",
+    "sec": "phonetique",
+    "t": "tf",
+    "q": "În „monsieur”, grupul „on” se citește [ə].",
+    "a": true,
+    "e": "[məsjø]."
+   },
+   {
+    "id": "f5h-7",
+    "at": "final",
+    "sec": "conjugaison",
+    "t": "tf",
+    "q": "După pouvoir vine verbul la infinitiv, fără „de”.",
+    "a": true,
+    "e": "Je peux venir."
+   },
+   {
+    "id": "f5h-8",
+    "at": "final",
+    "sec": "formes",
+    "t": "mcq",
+    "q": "Cea mai politicoasă întrebare:",
+    "o": [
+     "Puis-je entrer ?",
+     "Je entre ?",
+     "Peux entrer ?",
+     "Je peut entrer ?"
+    ],
+    "a": 0,
+    "e": "Puis-je = pot să…? (formal)."
+   }
+  ]
+ },
+ "youtubeurs": {
+  "title": "Je m'informe : les youtubeurs préférés des ados français",
+  "subject": "Limba franceză",
+  "url": "franceza-7/youtubeurs.html",
+  "q": [
+   {
+    "id": "f5j-m1",
+    "at": "etude",
+    "sec": "etude",
+    "t": "mcq",
+    "q": "Cât la sută dintre adolescenți preferă videoclipurile ca să se informeze?",
+    "o": [
+     "22%",
+     "48%",
+     "84%",
+     "100%"
+    ],
+    "a": 2,
+    "e": "84% (CSA, 2022)."
+   },
+   {
+    "id": "f5j-m2",
+    "at": "etude",
+    "sec": "etude",
+    "t": "mcq",
+    "q": "Youtuberul preferat de cei mai mulți (22%):",
+    "o": [
+     "Michou",
+     "Cyprien",
+     "Squeezie",
+     "Tibo InShape"
+    ],
+    "a": 2,
+    "e": "Squeezie, 22%."
+   },
+   {
+    "id": "f5j-m3",
+    "at": "portraits",
+    "sec": "portraits",
+    "t": "mcq",
+    "q": "„Il se passionne pour le dessin.”",
+    "o": [
+     "Squeezie",
+     "Michou",
+     "Cyprien",
+     "niciunul"
+    ],
+    "a": 2,
+    "e": "Cyprien a publicat benzi desenate."
+   },
+   {
+    "id": "f5j-m4",
+    "at": "portraits",
+    "sec": "portraits",
+    "t": "tf",
+    "q": "Michou este mezinul unei familii cu 10 copii.",
+    "a": true,
+    "e": "Le cadet d'une fratrie de dix enfants."
+   },
+   {
+    "id": "f5j-m5",
+    "at": "risques",
+    "sec": "risques",
+    "t": "mcq",
+    "q": "De la ce vârstă cere YouTube să ai cont?",
+    "o": [
+     "10 ani",
+     "13 ani",
+     "16 ani",
+     "18 ani"
+    ],
+    "a": 1,
+    "e": "13 ani; în Franța, cu acordul părinților până la 15."
+   },
+   {
+    "id": "f5j-1",
+    "at": "final",
+    "sec": "portraits",
+    "t": "match",
+    "q": "Youtuberul și numele real.",
+    "pairs": [
+     [
+      "Squeezie",
+      "Lucas Hauchard"
+     ],
+     [
+      "Michou",
+      "Miguel Mattioli"
+     ],
+     [
+      "Cyprien",
+      "Cyprien Iov"
+     ]
+    ],
+    "e": "Pseudonimele și numele reale."
+   },
+   {
+    "id": "f5j-2",
+    "at": "final",
+    "sec": "portraits",
+    "t": "mcq",
+    "q": "„Il publie sa première vidéo à 14 ans.”",
+    "o": [
+     "Squeezie",
+     "Michou",
+     "Cyprien",
+     "toți trei"
+    ],
+    "a": 1,
+    "e": "Michou; Squeezie a început la 15."
+   },
+   {
+    "id": "f5j-3",
+    "at": "final",
+    "sec": "portraits",
+    "t": "mcq",
+    "q": "„Il aime la culture japonaise.”",
+    "o": [
+     "Squeezie",
+     "Michou",
+     "Cyprien",
+     "niciunul"
+    ],
+    "a": 0,
+    "e": "Squeezie."
+   },
+   {
+    "id": "f5j-4",
+    "at": "final",
+    "sec": "etude",
+    "t": "mcq",
+    "q": "„Un abonné” înseamnă:",
+    "o": [
+     "un abonament",
+     "un abonat",
+     "o reclamă",
+     "un canal"
+    ],
+    "a": 1,
+    "e": "Persoana care urmărește canalul."
+   },
+   {
+    "id": "f5j-5",
+    "at": "final",
+    "sec": "risques",
+    "t": "tf",
+    "q": "YouTube verifică toate videoclipurile înainte de publicare.",
+    "a": false,
+    "e": "Tout est ouvert: le publică fără să le verifice înainte."
+   },
+   {
+    "id": "f5j-6",
+    "at": "final",
+    "sec": "portraits",
+    "t": "tf",
+    "q": "Din mai 2024, Tibo InShape are cei mai mulți abonați dintre youtuberii francezi.",
+    "a": true,
+    "e": "L-a depășit pe Squeezie."
+   },
+   {
+    "id": "f5j-7",
+    "at": "final",
+    "sec": "risques",
+    "t": "mcq",
+    "q": "„On ne voit pas le temps passer” înseamnă:",
+    "o": [
+     "nu vezi ceasul",
+     "nu-ți dai seama cât timp trece",
+     "nu ai timp",
+     "timpul stă pe loc"
+    ],
+    "a": 1,
+    "e": "Două minute devin două ore."
+   },
+   {
+    "id": "f5j-8",
+    "at": "final",
+    "sec": "etude",
+    "t": "mcq",
+    "q": "„Les sondés” sunt:",
+    "o": [
+     "cei care au făcut sondajul",
+     "cei întrebați în sondaj",
+     "youtuberii",
+     "părinții"
+    ],
+    "a": 1,
+    "e": "Persoanele întrebate."
    }
   ]
  },
@@ -22880,4 +25095,4 @@ window.BANK = {
   ]
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

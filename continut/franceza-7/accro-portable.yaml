@@ -1,0 +1,126 @@
+slug: accro-portable
+titlu: "Je repère : accro à mon portable"
+eticheta: "Limba franceză · Unitatea 5 · Lecția 1 din 12"
+intrebare: "Ceas, aparat foto, hartă și cinema într-un singur obiect: cum spui în franceză ce faci cu telefonul?"
+intro: "Doi adolescenți francezi așteaptă la dentist și vorbesc despre telefoanele lor. Afli cuvintele de bază despre **le portable** și **le smartphone**, ce poți face cu ele și cum spui ce îți place. Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 20 de minute
+descriere: "Le portable et le smartphone în franceză pentru clasa a VII-a: dialog despre telefonul mobil, jocuri, textos, vidéos en ligne, réseaux sociaux, applications, cu pronunție audio și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desene: telefon, mesaj, aparat foto, video"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><g transform="translate(30 30) scale(1.6)"><rect x="28" y="6" width="44" height="88" rx="8" fill="#1c2833"/><rect x="32" y="14" width="36" height="66" rx="2" fill="#a9cce3"/><g fill="#fff"><rect x="36" y="20" width="12" height="12" rx="3"/><rect x="52" y="20" width="12" height="12" rx="3"/><rect x="36" y="36" width="12" height="12" rx="3"/><rect x="52" y="36" width="12" height="12" rx="3"/></g><circle cx="50" cy="87" r="3.5" fill="#566573"/></g><g transform="translate(210 30) scale(1.6)"><path d="M10 16h80q6 0 6 6v42q0 6-6 6H38l-18 16v-16H10q-6 0-6-6V22q0-6 6-6z" fill="#3498db"/><g fill="#fff"><circle cx="30" cy="43" r="6"/><circle cx="50" cy="43" r="6"/><circle cx="70" cy="43" r="6"/></g></g><g transform="translate(30 210) scale(1.6)"><rect x="8" y="28" width="84" height="56" rx="8" fill="#34495e"/><rect x="34" y="18" width="30" height="14" rx="3" fill="#34495e"/><circle cx="50" cy="56" r="20" fill="#d6eaf8" stroke="#1b2631" stroke-width="5"/><circle cx="50" cy="56" r="9" fill="#2e86c1"/><circle cx="80" cy="38" r="4" fill="#f4d03f"/></g><g transform="translate(210 210) scale(1.6)"><rect x="6" y="18" width="88" height="64" rx="16" fill="#e74c3c"/><path d="M40 34v32l28-16z" fill="#fff"/></g></svg>
+ghiceste:
+  intrebare: "Un prieten francez îți spune: „*Je suis accro à mon portable !*” Ce vrea să spună?"
+  variante: "a) și-a pierdut telefonul · b) nu se poate dezlipi de telefon · c) are un telefon nou"
+  raspuns: |
+    **b)** *Accro* (de la *accroché*, „agățat”) înseamnă **dependent, care nu se poate lipsi de ceva**. *Le portable* este telefonul mobil (pe scurt, de la *le téléphone portable*).
+sectiuni:
+- id: dialogue
+  titlu: "Le dialogue : dans la salle d'attente"
+  toc: Dialogul
+  md: |
+    Inès și Malik se întâlnesc în sala de așteptare a dentistului. Malik se joacă pe telefon. Atinge fiecare replică din laborator ca s-o auzi; în tabel ai traducerea.
+
+    | Qui ? | En français | În română |
+    |---|---|---|
+    | Inès | *Salut, Malik ! Tu attends ton tour, toi aussi ?* | Salut, Malik! Îți aștepți și tu rândul? |
+    | Malik | *Oui. Et je joue à un jeu de stratégie sur mon portable.* | Da. Și joc un joc de strategie pe telefon. |
+    | Inès | *Moi, j'écoute de la musique : le temps passe plus vite !* | Eu ascult muzică: timpul trece mai repede! |
+    | Malik | *Pour moi, le smartphone, c'est un petit ordinateur de poche.* | Pentru mine, smartphone-ul e un mic computer de buzunar. |
+    | Malik | *J'ai le réveil, l'appareil photo, la météo, les infos…* | Am ceasul deșteptător, aparatul foto, vremea, știrile… |
+    | Inès | *Moi, j'adore les réseaux sociaux, mais je fais attention au temps d'écran.* | Eu ador rețelele sociale, dar am grijă la timpul petrecut pe ecran. |
+    | Malik | *Plus tard, je voudrais devenir développeur et créer des applications.* | Mai târziu, aș vrea să devin programator și să creez aplicații. |
+
+    [[lab dialogue]]
+
+    [[mini]]
+- id: mots
+  titlu: "Les mots du portable"
+  toc: Cuvintele
+  md: |
+    :::cards
+    **le portable** telefonul mobil (în Franța); *le mobile* înseamnă același lucru
+    **le smartphone** telefonul „inteligent”, cu ecran tactil și internet
+    **une application (une appli)** o aplicație
+    **un texto / un SMS** un mesaj scris
+    **surfer sur Internet** a naviga pe internet
+    **regarder des vidéos en ligne** a privi clipuri online
+    **les réseaux sociaux** rețelele sociale
+    **le temps d'écran** timpul petrecut în fața ecranului
+    :::
+
+    Ce are un smartphone „în el”, după Malik:
+
+    | En français | În română |
+    |---|---|
+    | *le réveil* | ceasul deșteptător |
+    | *la montre* | ceasul (de mână) |
+    | *l'appareil photo* | aparatul foto |
+    | *la météo* | prognoza meteo |
+    | *les infos* | știrile |
+    | *le GPS, le plan de la ville* | GPS-ul, harta orașului |
+    | *le calendrier, les notes* | calendarul, notițele |
+
+    [[mini]]
+- id: exprimer
+  titlu: "Parler de son portable"
+  toc: Vorbești tu
+  md: |
+    Modele de propoziții pe care le poți folosi la oral:
+
+    - *Je passe une heure par jour sur mon portable.* = Stau o oră pe zi pe telefon.
+    - *Je communique avec mes copains par textos.* = Vorbesc cu prietenii prin mesaje.
+    - *Ce qui me plaît, c'est qu'on peut tout faire avec.* = Ce îmi place e că poți face orice cu el.
+    - *Je fais attention au temps d'écran.* = Am grijă la timpul petrecut pe ecran.
+    - *Je ne suis pas accro : j'éteins mon portable le soir.* = Nu sunt dependent: îmi închid telefonul seara.
+
+    :::box Exemplu rezolvat: răspunde la întrebări
+    Întrebările: *Quel appareil utilises-tu ? Qu'est-ce que tu fais avec ? Comment communiques-tu avec tes amis ?*
+
+    Răspuns model: *J'utilise un smartphone. J'écoute de la musique dans le bus et je regarde des vidéos en ligne. Je communique avec mes amis par textos. Mais je fais attention : je n'y passe pas plus d'une heure par jour.*
+
+    De ce e bun: spune **aparatul**, **două activități**, **cum comunici** și arată că știi să **ai grijă** (*je fais attention*).
+    :::
+
+    :::ro Și copiii din România
+    Un sondaj al organizației **Salvați Copiii** (2023, copii de 8–17 ani) a arătat că **77%** petrec **cel puțin 3 ore pe zi** pe internet. Părinții adolescenților au spus că **Instagram** și **WhatsApp** sunt folosite de **86%** dintre ei.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**le portable / le mobile** = telefonul mobil; **le smartphone** = telefonul cu ecran tactil și internet."
+- "**accro (à)** = dependent de ceva: *Je suis accro à mon portable.*"
+- "Ce faci: **jouer**, **écouter de la musique**, **regarder des vidéos en ligne**, **surfer sur Internet**, **envoyer des textos**."
+- "Funcții: **le réveil, l'appareil photo, la météo, les infos, le GPS, les applications**."
+- "**le temps d'écran** = timpul pe ecran; **faire attention** = a avea grijă."
+greseli:
+- ["Le portable = laptopul.", "În franceză, **le portable** e de obicei **telefonul**; laptopul = *un ordinateur portable*."]
+- ["Je joue sur le jeu.", "*Je joue **à** un jeu* (jouer à + joc)."]
+- ["Je regarde des vidéos sur ligne.", "*des vidéos **en ligne*** (online)."]
+- ["Un application", "***Une** application* (feminin)."]
+glosar:
+- [le portable, "telefonul mobil"]
+- [accro, "dependent, care nu se poate lipsi de ceva"]
+- [une appli, "o aplicație (de la application)"]
+- [en ligne, "online"]
+- [le temps d'écran, "timpul petrecut pe ecran"]
+- [un développeur, "un programator"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 5 „Accro à mon portable”, „Je repère”. Dialogul din lecție este scris independent, nu copiat din manual."
+- "[Salvați Copiii marchează Ziua Siguranței pe Internet 2024](https://spotmedia.ro/stiri/social/salvati-copiii-marcheaza-ziua-sigurantei-pe-internet-2024-prin-actiuni-menite-sa-combata-abuzurile-online) (Spotmedia, 7 februarie 2024): datele sondajelor Salvați Copiii."
+- "Pronunția din pagină vine de la vocea în franceză a dispozitivului tău (sinteză vocală), nu de la un vorbitor nativ."
+linkuri_subsol:
+- [a-chacun-son-style.html, "Unitatea anterioară: À chacun son style"]
+- [exprimer-intention.html, "Lecția următoare: Exprimer l'intention"]
+intrebari:
+- {id: "f5a-m1", at: dialogue, sec: dialogue, t: mcq, q: "Unde sunt Inès și Malik?", o: ["în autobuz", "la școală", "în sala de așteptare a dentistului", "la cinema"], a: 2, e: "Malik își așteaptă rândul la dentist."}
+- {id: "f5a-m2", at: dialogue, sec: dialogue, t: tf, q: "Inès spune că nu folosește niciodată rețelele sociale.", a: false, e: "Le adoră, dar are grijă la timpul pe ecran."}
+- {id: "f5a-m3", at: mots, sec: mots, t: match, q: "Potrivește.", pairs: [["le réveil", "ceasul deșteptător"], ["la météo", "prognoza meteo"], ["les infos", "știrile"]], e: "Funcțiile unui smartphone."}
+- {id: "f5a-m4", at: mots, sec: mots, t: mcq, q: "„Un texto” este:", o: ["un manual", "un mesaj scris (SMS)", "un text lung", "un apel video"], a: 1, e: "Un texto = un SMS."}
+- {id: "f5a-m5", at: exprimer, sec: exprimer, t: mcq, q: "„Je fais attention au temps d'écran” înseamnă:", o: ["Mă uit la ceas pe ecran.", "Am grijă cât timp stau pe ecran.", "Îmi schimb ecranul.", "Nu am timp de ecran."], a: 1, e: "Faire attention = a avea grijă."}
+- {id: "f5a-1", at: final, sec: mots, t: mcq, q: "Ce înseamnă „le portable” în franceza de zi cu zi?", o: ["laptopul", "telefonul mobil", "poșeta", "televizorul"], a: 1, e: "Le portable = le téléphone portable."}
+- {id: "f5a-2", at: final, sec: mots, t: tf, q: "„Surfer sur Internet” înseamnă a naviga pe internet.", a: true, e: "Surfer = a naviga (pe web)."}
+- {id: "f5a-3", at: final, sec: dialogue, t: mcq, q: "„Le smartphone, c'est un petit ordinateur de poche.” Ce crede Malik?", o: ["Telefonul e prea mare.", "Telefonul e ca un mic computer de buzunar.", "Preferă computerul.", "Nu are buzunare."], a: 1, e: "De poche = de buzunar."}
+- {id: "f5a-4", at: final, sec: mots, t: mcq, q: "Cum spui „aparatul foto”?", o: ["la photo", "l'appareil photo", "le photographe", "la caméra photo"], a: 1, e: "L'appareil photo."}
+- {id: "f5a-5", at: final, sec: dialogue, t: mcq, q: "Ce vrea să devină Malik?", o: ["pilot", "dentist", "programator (développeur)", "fotograf"], a: 2, e: "Il voudrait devenir développeur et créer des applications."}
+- {id: "f5a-6", at: final, sec: exprimer, t: mcq, q: "Completează: „Je communique avec mes copains ___ textos.”", o: ["par", "sur", "à", "de"], a: 0, e: "Par textos = prin mesaje."}
+- {id: "f5a-7", at: final, sec: mots, t: tf, q: "„Accro” înseamnă că nu te poți lipsi de ceva.", a: true, e: "Accro = dependent."}
+- {id: "f5a-8", at: final, sec: greseli, t: mcq, q: "Care e corect?", o: ["Je joue sur un jeu.", "Je joue à un jeu.", "Je joue de un jeu.", "Je joue un à jeu."], a: 1, e: "Jouer à un jeu."}

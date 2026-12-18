@@ -88,6 +88,7 @@ surse:
 linkuri_subsol:
 - [defile-de-mode.html, "Lecția anterioară: Le défilé de mode"]
 - [teste-u4.html, "Teste recapitulative cu notă"]
+- [accro-portable.html, "Unitatea următoare: Accro à mon portable"]
 intrebari:
 - {id: "f4z-m1", at: notions, sec: notions, t: mcq, q: "Care e corectă?", o: ["Ce gâteau est plus bon.", "Ce gâteau est meilleur.", "Ce gâteau est le plus bon.", "Ce gâteau est très meilleur."], a: 1, e: "Bon → meilleur."}
 - {id: "f4z-m2", at: notions, sec: notions, t: match, q: "Potrivește.", pairs: [["je", "mets"], ["nous", "mettons"], ["ils", "mettent"]], e: "Prezentul lui mettre."}

@@ -1,0 +1,54 @@
+<div class="lab" id="lab-f5a">
+<h3>Laborator: ascultă dialogul din sala de așteptare</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: ascultă replicile</button><button data-m="app" aria-pressed="false">Telefonul lui Malik</button><button data-m="joc" aria-pressed="false">Provocare: vrai ou faux ?</button></div>
+<div data-mod="ex">
+<div class="replici" style="display:grid;gap:8px;margin-bottom:10px"></div>
+<div class="fr-bar"><button class="tot">▶ Ascultă tot dialogul</button><button class="trad" aria-pressed="false">Arată traducerea</button></div>
+<div class="out" aria-live="polite">Atinge o replică: o auzi în franceză.</div>
+</div>
+<div data-mod="app" hidden>
+<p style="margin:0 0 8px">Atinge o aplicație de pe ecranul telefonului: auzi cuvântul francez și afli la ce folosește.</p>
+<div class="gal"></div>
+<div class="out2" aria-live="polite"></div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+<p class="fr-nota">Vocea este sinteza vocală a dispozitivului tău. Dacă nu auzi nimic, verifică sunetul sau instalează o voce franceză din setările telefonului.</p>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f5a'), out = lab.querySelector('[data-mod=ex] .out'), T = FR.tech;
+const D = [["Inès", "Salut, Malik ! Tu attends ton tour, toi aussi ?", "Salut, Malik! Îți aștepți și tu rândul?"], ["Malik", "Oui. Et je joue à un jeu de stratégie sur mon portable.", "Da. Și joc un joc de strategie pe telefon."], ["Inès", "Moi, j'écoute de la musique : le temps passe plus vite !", "Eu ascult muzică: timpul trece mai repede!"], ["Malik", "Pour moi, le smartphone, c'est un petit ordinateur de poche.", "Pentru mine, smartphone-ul e un mic computer de buzunar."], ["Malik", "J'ai le réveil, l'appareil photo, la météo, les infos…", "Am ceasul deșteptător, aparatul foto, vremea, știrile…"], ["Inès", "Moi, j'adore les réseaux sociaux, mais je fais attention au temps d'écran.", "Eu ador rețelele sociale, dar am grijă la timpul petrecut pe ecran."], ["Malik", "Plus tard, je voudrais devenir développeur et créer des applications.", "Mai târziu, aș vrea să devin programator și să creez aplicații."]];
+const box = lab.querySelector('.replici');
+let trad = false;
+const desen = () => { box.innerHTML = D.map((d, k) => `<button data-k="${k}" style="text-align:left;justify-self:${d[0] === 'Inès' ? 'start' : 'end'};max-width:88%;border-left:4px solid ${d[0] === 'Inès' ? 'var(--acc)' : 'var(--acc2)'}"><b>${d[0]} :</b> ${FR.esc(d[1])}${trad ? `<br><small style="color:var(--mute)">${FR.esc(d[2])}</small>` : ''}</button>`).join('');
+  box.querySelectorAll('button').forEach(b => b.onclick = () => { const d = D[+b.dataset.k]; FR.spune(d[1]); out.innerHTML = `<b>${d[0]}</b>: <i>${FR.esc(d[1])}</i><br>${FR.esc(d[2])}`; }); };
+desen();
+lab.querySelector('.trad').onclick = e => { trad = !trad; e.target.setAttribute('aria-pressed', trad); desen(); };
+lab.querySelector('.tot').onclick = () => FR.spune(D.map(d => d[1]).join(' … '));
+const A = [
+  {fr: "le réveil", ro: "ceasul deșteptător", svg: T.horloge, ex: "Le réveil sonne à sept heures."},
+  {fr: "l'appareil photo", ro: "aparatul foto", svg: T.photo, ex: "Je prends des photos avec mon portable."},
+  {fr: "les textos", ro: "mesajele (SMS)", svg: T.texto, ex: "J'envoie des textos à mes copains."},
+  {fr: "les vidéos en ligne", ro: "clipurile online", svg: T.video, ex: "Je regarde des vidéos en ligne."},
+  {fr: "le GPS", ro: "GPS-ul, harta", svg: '<path d="M50 6q-24 0-24 24 0 18 24 60 24-42 24-60 0-24-24-24z" fill="#e74c3c"/><circle cx="50" cy="30" r="10" fill="#fff"/>', ex: "Avec le GPS, je m'oriente dans la ville."},
+  {fr: "la météo", ro: "prognoza meteo", svg: '<circle cx="36" cy="38" r="18" fill="#f4d03f"/><path d="M30 84q-16 0-16-14t16-14q4-16 22-16t22 16q14 0 14 14t-14 14z" fill="#d6eaf8" stroke="#85929e" stroke-width="2"/>', ex: "Je consulte la météo avant de sortir."},
+  {fr: "les jeux", ro: "jocurile", svg: T.manette, ex: "Je joue à un jeu de stratégie."},
+  {fr: "les réglages", ro: "setările", svg: T.reglages, ex: "Je change les réglages de mon portable."},
+];
+const out2 = lab.querySelector('.out2');
+FR.galerie(lab.querySelector('.gal'), A, {laAtingere(it, b) { lab.querySelectorAll('.gal button').forEach(z => z.classList.toggle('sel', z === b)); FR.spune(it.fr + '. ' + it.ex); out2.innerHTML = `<b>${FR.esc(it.fr)}</b> = ${FR.esc(it.ro)}<br><i>${FR.esc(it.ex)}</i>`; }});
+out2.textContent = 'Opt aplicații: atinge-le pe rând.';
+const V = ['Vrai', 'Faux'];
+const Q = [
+  {q: "Inès et Malik sont chez le dentiste.", a: 0, e: "Vrai: ils attendent leur tour."},
+  {q: "Malik joue à un jeu de stratégie sur sa tablette.", a: 1, e: "Faux: il joue sur son portable."},
+  {q: "Inès écoute de la musique : le temps passe plus vite.", a: 0, e: "Vrai."},
+  {q: "Pour Malik, le smartphone est un petit ordinateur de poche.", a: 0, e: "Vrai."},
+  {q: "Inès déteste les réseaux sociaux.", a: 1, e: "Faux: elle les adore, mais elle fait attention au temps d'écran."},
+  {q: "Malik voudrait devenir pilote.", a: 1, e: "Faux: il voudrait devenir développeur."},
+  {q: "Sur son portable, Malik a le réveil et la météo.", a: 0, e: "Vrai."},
+].map(x => ({...x, o: V, fix: 1, spune: x.q}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q)});
+}
+</script>

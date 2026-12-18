@@ -1,0 +1,114 @@
+slug: feminin-noms
+titlu: "Le féminin des noms"
+eticheta: "Limba franceză · Unitatea 5 · Lecția 5 din 12"
+intrebare: "Un acteur devine une actrice, dar un chanteur nu devine „une chantrice”. De ce?"
+intro: "Cum faci femininul substantivelor care denumesc **persoane** și **meserii**: regula generală (*+e*), consoana dublată, *-ier → -ière*, *-eur → -euse*, *-teur → -trice*, *-f → -ve* și cuvintele care rămân la fel."
+durata: cam 20 de minute
+descriere: "Femininul substantivelor în franceză pentru clasa a VII-a: un ami – une amie, un gardien – une gardienne, un épicier – une épicière, un danseur – une danseuse, un acteur – une actrice, un veuf – une veuve, un architecte – une architecte, cu exerciții și pronunție."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desene: o persoană, aparat foto, imprimantă, ecran"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><g transform="translate(30 30) scale(1.6)"><circle cx="32" cy="36" r="14" fill="#f0b27a"/><path d="M8 90q0-30 24-30t24 30z" fill="#8e1b5c"/><path d="M58 14h32q6 0 6 6v20q0 6-6 6H74l-10 10V46h-6q-6 0-6-6V20q0-6 6-6z" fill="#2ecc71"/><path d="M64 26h20M64 34h14" stroke="#fff" stroke-width="4"/></g><g transform="translate(210 30) scale(1.6)"><rect x="8" y="28" width="84" height="56" rx="8" fill="#34495e"/><rect x="34" y="18" width="30" height="14" rx="3" fill="#34495e"/><circle cx="50" cy="56" r="20" fill="#d6eaf8" stroke="#1b2631" stroke-width="5"/><circle cx="50" cy="56" r="9" fill="#2e86c1"/><circle cx="80" cy="38" r="4" fill="#f4d03f"/></g><g transform="translate(30 210) scale(1.6)"><rect x="26" y="8" width="48" height="26" fill="#fff" stroke="#999" stroke-width="2"/><rect x="8" y="30" width="84" height="38" rx="6" fill="#7f8c8d"/><circle cx="80" cy="40" r="3.5" fill="#2ecc71"/><rect x="24" y="58" width="52" height="34" fill="#fff" stroke="#999" stroke-width="2"/><path d="M32 68h36M32 76h36M32 84h24" stroke="#5dade2" stroke-width="3"/></g><g transform="translate(210 210) scale(1.6)"><rect x="8" y="12" width="84" height="56" rx="5" fill="#2c3e50"/><rect x="14" y="18" width="72" height="44" fill="#5dade2"/><path d="M14 52l18-16 14 12 12-10 28 20v4H14z" fill="#27ae60"/><circle cx="70" cy="28" r="5" fill="#f4d03f"/><rect x="44" y="68" width="12" height="12" fill="#7f8c8d"/><rect x="30" y="80" width="40" height="6" rx="3" fill="#566573"/></g></svg>
+ghiceste:
+  intrebare: "Care este femininul lui ***un serveur*** (un chelner)?"
+  variante: "a) une servrice · b) une serveuse · c) une serveure"
+  raspuns: |
+    **b) une serveuse.** Substantivele în **-eur** fac de obicei femininul în **-euse**: *un danseur → une danseuse, un coiffeur → une coiffeuse*. Terminația **-trice** apare la multe cuvinte în **-teur**: *un acteur → une actrice*.
+sectiuni:
+- id: general
+  titlu: "La règle générale : + e"
+  toc: Regula generală
+  md: |
+    De obicei, adaugi un **-e** la forma de masculin:
+
+    | Masculin | Feminin | În română |
+    |---|---|---|
+    | *un ami* | *une amie* | un prieten, o prietenă |
+    | *un marié* | *une mariée* | mirele, mireasa |
+    | *un avocat* | *une avocate* | un avocat, o avocată |
+    | *un employé* | *une employée* | un angajat, o angajată |
+    | *le voisin* | *la voisine* | vecinul, vecina |
+
+    **Pronunția**: la *ami/amie* și *employé/employée* nu se aude nicio diferență. La *avocat → avocate* și *voisin → voisine* se aude consoana de la final: [avɔka] → [avɔkat], [vwazɛ̃] → [vwazin].
+
+    Substantivele terminate deja în **-e** rămân **la fel**; se schimbă doar articolul: *un architecte → une architecte, un journaliste → une journaliste, un élève → une élève*.
+
+    [[mini]]
+- id: particuliers
+  titlu: "Les cas particuliers"
+  toc: Cazurile speciale
+  md: |
+    | Terminația | Femininul | Exemple |
+    |---|---|---|
+    | *-en, -on, -et* | consoana se **dublează** + e | *un gardien → une gardienne*, *un Italien → une Italienne*, *un cadet → une cadette* |
+    | *-ier, -er* | **-ière, -ère** | *un épicier → une épicière*, *un cuisinier → une cuisinière*, *un sorcier → une sorcière* |
+    | *-eur* | **-euse** | *un danseur → une danseuse*, *un coiffeur → une coiffeuse*, *un patineur → une patineuse* |
+    | *-teur* | **-trice** | *un acteur → une actrice*, *un animateur → une animatrice*, *un instituteur → une institutrice* |
+    | *-f* | **-ve** | *un veuf → une veuve*, *un sportif → une sportive* |
+
+    **Capcana -teur**: unele cuvinte în *-teur* fac totuși **-teuse**: *un chanteur → une chanteuse*, *un acheteur → une acheteuse*. Un truc care merge des: dacă există un verb cu aceeași rădăcină (*chant-er → chant-eur*, *achet-er → achet-eur*), femininul e în **-euse**. Pentru *acteur, directeur, dessinateur* nu există verbul „acter”, „directer”, „dessinater”, deci: **-trice**.
+
+    [[lab metiers]]
+
+    [[mini]]
+- id: exercices
+  titlu: "Il est… Elle est…"
+  toc: Exersează
+  md: |
+    Când spui meseria cuiva cu *il est / elle est*, **nu** pui articol: *Il est coiffeur. Elle est coiffeuse.*
+
+    :::box Exemplu rezolvat: completează cu femininul
+    *Il est cuisinier.* → *Elle est **cuisinière**.* (-ier → -ière)
+
+    *Il est serveur.* → *Elle est **serveuse**.* (-eur → -euse; există *servir*)
+
+    *Il est dessinateur.* → *Elle est **dessinatrice**.* (-teur → -trice)
+
+    *Il est instituteur.* → *Elle est **institutrice**.*
+
+    *Il est journaliste.* → *Elle est **journaliste**.* (deja în -e)
+
+    Și invers, de la feminin la masculin: *Maria est informaticienne* → *Christian est **informaticien***; *rédactrice → **rédacteur***; *caissière → **caissier***.
+    :::
+
+    :::ro Meserii venite din franceză
+    Româna a împrumutat din franceză și forma de feminin a unor meserii: după DEX, **coafeză** vine din *coiffeuse*. Și tu poți face la fel: *une coiffeuse* și „o coafeză” au aceeași terminație, venită din franceză.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Regula generală: **masculin + e** (*un ami → une amie*); cuvintele în **-e** rămân la fel (*un / une architecte*)."
+- "**-en, -on, -et → -enne, -onne, -ette** (*gardienne, cadette*)."
+- "**-ier → -ière**, **-eur → -euse**, **-f → -ve**."
+- "**-teur → -trice** (*actrice, directrice*), dar **chanteur → chanteuse**, **acheteur → acheteuse**."
+- "*Il est coiffeur. Elle est coiffeuse.*: fără articol după *il est / elle est*."
+greseli:
+- ["une chantrice", "*une **chanteuse***"]
+- ["une architectee", "*une architecte* (rămâne la fel)"]
+- ["une gardiene", "*une gardie**nne*** (n dublat)"]
+- ["Elle est une coiffeuse.", "*Elle est coiffeuse.*"]
+glosar:
+- [un gardien, "un paznic"]
+- [un épicier, "un băcan"]
+- [un sorcier, "un vrăjitor"]
+- [un veuf, "un văduv"]
+- [un cadet, "un mezin, fratele mai mic"]
+- [un instituteur, "un învățător"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 5, „Je m'entraîne en grammaire : le féminin du nom”. Exemplele sunt rescrise."
+- "[dexonline: coafeză](https://dexonline.ro/definitie/coafez%C4%83): din franceza coiffeuse."
+linkuri_subsol:
+- [portable-textos.html, "Lecția anterioară: Le portable et les textos"]
+- [pluriel-noms.html, "Lecția următoare: Le pluriel des noms"]
+intrebari:
+- {id: "f5e-m1", at: general, sec: general, t: mcq, q: "Femininul lui „un avocat”:", o: ["une avocatte", "une avocate", "une avocatrice", "une avocat"], a: 1, e: "Regula generală: + e."}
+- {id: "f5e-m2", at: general, sec: general, t: tf, q: "„Un journaliste” are femininul „une journaliste”.", a: true, e: "Se termină deja în -e."}
+- {id: "f5e-m3", at: particuliers, sec: particuliers, t: mcq, q: "„Un gardien” → „une ___”", o: ["gardiene", "gardienne", "gardieuse", "gardière"], a: 1, e: "-en → -enne."}
+- {id: "f5e-m4", at: particuliers, sec: particuliers, t: mcq, q: "„Un acteur” → „une ___”", o: ["acteuse", "actrice", "acteure", "actresse"], a: 1, e: "-teur → -trice."}
+- {id: "f5e-m5", at: exercices, sec: exercices, t: mcq, q: "„Il est cuisinier.” → „Elle est ___.”", o: ["cuisinière", "cuisinierre", "cuisineuse", "cuisinier"], a: 0, e: "-ier → -ière."}
+- {id: "f5e-1", at: final, sec: particuliers, t: mcq, q: "„Un chanteur” → „une ___”", o: ["chantrice", "chanteuse", "chanteure", "chantière"], a: 1, e: "Excepție: chanteuse (există chanter)."}
+- {id: "f5e-2", at: final, sec: particuliers, t: mcq, q: "„Un veuf” → „une ___”", o: ["veufe", "veuve", "veuse", "veuffe"], a: 1, e: "-f → -ve."}
+- {id: "f5e-3", at: final, sec: particuliers, t: match, q: "Masculin → feminin.", pairs: [["un patineur", "une patineuse"], ["un animateur", "une animatrice"], ["un sorcier", "une sorcière"]], e: "-eur → -euse; -teur → -trice; -ier → -ière."}
+- {id: "f5e-4", at: final, sec: exercices, t: mcq, q: "„Maria est rédactrice.” → „Christian est ___.”", o: ["rédacteur", "rédacteuse", "rédactreur", "rédactif"], a: 0, e: "-trice → -teur."}
+- {id: "f5e-5", at: final, sec: particuliers, t: mcq, q: "„Un Italien” → „une ___”", o: ["Italiene", "Italienne", "Italiane", "Italiense"], a: 1, e: "N dublat."}
+- {id: "f5e-6", at: final, sec: general, t: tf, q: "„Un employé” → „une employée”.", a: true, e: "Regula generală: + e."}
+- {id: "f5e-7", at: final, sec: particuliers, t: mcq, q: "„Un directeur” → „une ___”", o: ["directeuse", "directrice", "directeure", "directière"], a: 1, e: "-teur → -trice."}
+- {id: "f5e-8", at: final, sec: exercices, t: tf, q: "„Elle est une danseuse” este forma corectă pentru meserie.", a: false, e: "Fără articol: Elle est danseuse."}

@@ -1,0 +1,135 @@
+slug: portable-textos
+titlu: "Je découvre les mots : le portable, Internet et les textos"
+eticheta: "Limba franceză · Unitatea 5 · Lecția 4 din 12"
+intrebare: "„Slt ! T ou ? A+”: poți citi un SMS scris de un adolescent francez?"
+intro: "Cuvintele telefonului (*la sonnerie, la batterie, rappeler, un texto*), ale internetului (*un internaute, un réseau social, télécharger, poster*), emoticoanele și **limbajul SMS** al francezilor, pe care îl transformi în franceză corectă."
+durata: cam 25 de minute
+descriere: "Vocabularul telefonului mobil și al internetului în franceză pentru clasa a VII-a: la sonnerie, la batterie, rappeler, un texto, un internaute, un réseau social, un virus, un spam, télécharger, poster, émoticônes și langage SMS (slt, A+, stp), cu pronunție audio și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desene: mesaj, baterie, wi-fi, emoticon zâmbitor"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><g transform="translate(30 30) scale(1.6)"><path d="M10 16h80q6 0 6 6v42q0 6-6 6H38l-18 16v-16H10q-6 0-6-6V22q0-6 6-6z" fill="#3498db"/><g fill="#fff"><circle cx="30" cy="43" r="6"/><circle cx="50" cy="43" r="6"/><circle cx="70" cy="43" r="6"/></g></g><g transform="translate(210 30) scale(1.6)"><rect x="10" y="30" width="72" height="40" rx="6" fill="none" stroke="#2c3e50" stroke-width="6"/><rect x="82" y="42" width="8" height="16" rx="2" fill="#2c3e50"/><rect x="18" y="38" width="16" height="24" fill="#e74c3c"/><path d="M52 36l-10 16h10l-6 14 16-20H52l6-10z" fill="#f1c40f"/></g><g transform="translate(30 210) scale(1.6)"><g fill="none" stroke="#2e86c1" stroke-width="8" stroke-linecap="round"><path d="M12 42q38-34 76 0"/><path d="M26 56q24-22 48 0"/><path d="M40 70q10-9 20 0"/></g><circle cx="50" cy="82" r="6" fill="#2e86c1"/></g><g transform="translate(210 210) scale(1.6)"><circle cx="50" cy="50" r="42" fill="#f7dc6f" stroke="#b9770e" stroke-width="3"/><circle cx="36" cy="40" r="5" fill="#4d2600"/><circle cx="64" cy="40" r="5" fill="#4d2600"/><path d="M30 60q20 18 40 0" stroke="#4d2600" stroke-width="5" fill="none" stroke-linecap="round"/></g></svg>
+ghiceste:
+  intrebare: "Un prieten francez îți scrie: „*A+*”. Ce înseamnă?"
+  variante: "a) nota 10 · b) pe mai târziu (à plus tard) · c) adaugă-mă"
+  raspuns: |
+    **b)** *A+* se citește „à plus” și e prescurtarea lui ***à plus tard*** (pe mai târziu, pa). În SMS-uri, francezii scriu cuvintele după cum **sună**: *slt* = *salut*, *stp* = *s'il te plaît*.
+sectiuni:
+- id: telephone
+  titlu: "Le téléphone portable"
+  toc: Telefonul
+  md: |
+    :::cards
+    **la sonnerie** soneria (sunetul când te sună cineva)
+    **un appel** un apel · *J'ai un appel.* · *l'appel est perdu* = apelul s-a întrerupt
+    **rappeler** a suna înapoi · *Je dois le rappeler.*
+    **composer le numéro** a forma numărul
+    **la batterie** bateria · *Il n'a plus de batterie.* · **recharger** = a încărca
+    **éteindre** a închide (telefonul) · contrariul: *allumer*
+    **un texto / un SMS** un mesaj scris · *Je lui envoie un texto.*
+    **les contacts, la messagerie** lista de contacte, aplicația de mesaje
+    :::
+
+    Ca să răspunzi la telefon, apeși **la touche verte** (tasta verde); ca să închizi, **la touche rouge**. Pe ecranul telefonului vezi pictograme pentru: *regarder une vidéo, lire un texto, jouer en ligne, effectuer des réglages, partager des photos, se connecter au Wi-Fi, faire un selfie*.
+
+    [[mini]]
+- id: internet
+  titlu: "Les mots d'Internet"
+  toc: Internetul
+  md: |
+    | En français | În română |
+    |---|---|
+    | *un internaute* | un utilizator de internet |
+    | *un réseau social* | o rețea socială |
+    | *un navigateur* | un browser (programul cu care navighezi) |
+    | *un virus* | un virus (program care atacă computerul) |
+    | *un spam* | un mesaj publicitar nedorit |
+    | *un profil, un compte* | un profil, un cont |
+
+    Verbele internetului:
+
+    :::cards
+    **envoyer des mails** a trimite e-mailuri
+    **chatter** a vorbi pe chat, pe mesageria instantanee
+    **télécharger** a descărca · *télécharger une pièce jointe* = a descărca un atașament
+    **joindre un fichier** a atașa un fișier (*une pièce jointe* = un atașament)
+    **poster des photos** a posta fotografii (pe un blog, pe o rețea)
+    **communiquer** a comunica · *communiquer avec des personnes de toute la planète*
+    :::
+
+    Atenție la capcana din manual: *un navigateur* înseamnă și „navigator” (pe mare), dar pe internet e **browserul**. *Un marin* și *un matelot* sunt doar marinari.
+
+    [[mini]]
+- id: textos
+  titlu: "Les émoticônes et le langage SMS"
+  toc: Limbajul SMS
+  md: |
+    Emoticoanele (*les émoticônes*, *les emojis*) se „citesc” așa: 😍 *j'adore*, 🙂 *je souris*, ❤️ *j'aime*, 😠 *je suis en colère*, 😮 *je suis étonné*, 😢 *je suis triste*.
+
+    În SMS-uri, francezii scurtează cuvintele după **sunet**:
+
+    | Langage SMS | Français standard | În română |
+    |---|---|---|
+    | *slt* | *salut* | salut |
+    | *bjr* | *bonjour* | bună ziua |
+    | *T ou ?* | *Tu es où ?* | Unde ești? |
+    | *px* | *peux* | poți |
+    | *stp* | *s'il te plaît* | te rog |
+    | *qd* | *quand* | când |
+    | *C* | *ce / se* | (se citește la fel ca litera C) |
+    | *A+* | *à plus tard* | pe mai târziu |
+    | *biz* | *bises* | pupici |
+
+    [[lab textos]]
+
+    :::box Exemplu rezolvat: rescrie SMS-ul corect
+    *Bjr ! On C voit qd C soir ? Biz*
+
+    → *Bonjour ! On **se** voit **quand**, **ce** soir ? Bises.*
+
+    Cum ai făcut: *C* poate fi *se* (verbul *se voir*, a se vedea) sau *ce* (*ce soir* = în seara asta), după sens. La test, scrie **întotdeauna** în franceza standard.
+    :::
+
+    :::ro Un antivirus românesc
+    Programul care te apără de *un virus* poate fi românesc: **Bitdefender** a fost fondat în **2001** de **Florin Talpeș** și are sediul la **București** (și unul în California). Cuvântul românesc **sonerie** vine, după DEX, din franceza *sonnerie*.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Telefonul: **la sonnerie, un appel, rappeler, composer le numéro, la batterie, recharger, éteindre, un texto**."
+- "Internetul: **un internaute, un réseau social, un navigateur, un virus, un spam**."
+- "Verbe: **envoyer, chatter, télécharger, joindre, poster, communiquer**."
+- "Emoticoane: **j'adore, je souris, j'aime, je suis en colère / étonné / triste**."
+- "SMS: **slt** = salut, **stp** = s'il te plaît, **A+** = à plus tard, **qd** = quand; la test scrii în franceza standard."
+greseli:
+- ["un navigateur = un marinar (pe internet)", "Pe internet, ***un navigateur*** = browserul."]
+- ["Je télécharge mes photos sur mon blog.", "*Je **poste** mes photos sur mon blog.* (télécharger = a descărca)"]
+- ["Je lui envoie un appel.", "*Je lui envoie un **SMS**.* (un apel se dă: *j'appelle*)"]
+- ["T ou ? (la test)", "*Tu es où ?*"]
+glosar:
+- [la sonnerie, "soneria"]
+- [rappeler, "a suna înapoi"]
+- [recharger, "a reîncărca"]
+- [un internaute, "un utilizator de internet"]
+- [une pièce jointe, "un atașament"]
+- [télécharger, "a descărca"]
+- [A+, "à plus tard, pe mai târziu"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 5, „Je découvre les mots”, exercițiile 5–11. SMS-urile și exemplele sunt rescrise."
+- "[Bitdefender](https://www.wikiwand.com/en/articles/Bitdefender) (Wikipedia, prin Wikiwand): fondat în 2001 de Florin Talpeș, sediu la București și Santa Clara."
+- "[dexonline: sonerie](https://dexonline.ro/definitie/sonerie): din franceza sonnerie."
+linkuri_subsol:
+- [ordinateur-internet.html, "Lecția anterioară: L'ordinateur et Internet"]
+- [feminin-noms.html, "Lecția următoare: Le féminin des noms"]
+intrebari:
+- {id: "f5d-m1", at: telephone, sec: telephone, t: mcq, q: "„Il n'a plus de batterie. Il doit ___ son portable.”", o: ["éteindre", "recharger", "composer", "rappeler"], a: 1, e: "Recharger = a încărca."}
+- {id: "f5d-m2", at: telephone, sec: telephone, t: tf, q: "Pentru a răspunde la telefon apeși „la touche rouge”.", a: false, e: "Tasta verde răspunde, cea roșie închide."}
+- {id: "f5d-m3", at: internet, sec: internet, t: mcq, q: "„Message publicitaire non souhaité”:", o: ["un spot", "un spam", "une promo", "un profil"], a: 1, e: "Un spam."}
+- {id: "f5d-m4", at: internet, sec: internet, t: mcq, q: "„Logiciel utilisé pour surfer sur Internet”:", o: ["un navigateur", "un marin", "un matelot", "un internaute"], a: 0, e: "Un navigateur = browserul."}
+- {id: "f5d-m5", at: textos, sec: textos, t: match, q: "SMS → franceza standard.", pairs: [["slt", "salut"], ["stp", "s'il te plaît"], ["A+", "à plus tard"]], e: "Prescurtări după sunet."}
+- {id: "f5d-1", at: final, sec: telephone, t: mcq, q: "„Mon ami ne répond pas, je lui envoie ___.”", o: ["un SMS", "un appel", "une sonnerie", "une batterie"], a: 0, e: "Îi trimiți un mesaj."}
+- {id: "f5d-2", at: final, sec: telephone, t: mcq, q: "„Un SMS est appelé aussi ___.”", o: ["un texte", "un texto", "un mail", "un appel"], a: 1, e: "Un texto."}
+- {id: "f5d-3", at: final, sec: internet, t: mcq, q: "„Personne qui utilise Internet”:", o: ["un visiteur", "un navigateur", "un internaute", "un correspondant"], a: 2, e: "Un internaute."}
+- {id: "f5d-4", at: final, sec: internet, t: mcq, q: "„Pour enregistrer une pièce jointe dans son ordinateur, il faut la ___.”", o: ["poster", "télécharger", "chatter", "communiquer"], a: 1, e: "Télécharger = a descărca."}
+- {id: "f5d-5", at: final, sec: internet, t: mcq, q: "„Programme qui peut attaquer un ordinateur”:", o: ["un microbe", "une bactérie", "un virus", "un spam"], a: 2, e: "Un virus (informatique)."}
+- {id: "f5d-6", at: final, sec: textos, t: mcq, q: "„T ou ?” în franceza standard:", o: ["Tu es où ?", "Tout ou rien ?", "Tu as où ?", "Tu ouvres ?"], a: 0, e: "Unde ești?"}
+- {id: "f5d-7", at: final, sec: textos, t: tf, q: "Emoticonul 😢 se citește „je suis triste”.", a: true, e: "Triste = trist."}
+- {id: "f5d-8", at: final, sec: internet, t: tf, q: "„Poster des photos” înseamnă a le publica pe un blog sau o rețea.", a: true, e: "Poster = a posta."}
