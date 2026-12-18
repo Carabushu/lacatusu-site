@@ -64,3 +64,21 @@ După fiecare salvare, GitHub reface pagina singur. Ca să vezi dacă a mers, de
 ## Câte vizite are site-ul
 
 Vizitele se numără cu GoatCounter (gratuit, fără cookie-uri, deci fără bannerul „Acceptați cookie-urile”). Le vezi la https://lacatusu.goatcounter.com după ce intri în cont: câte vizite au fost pe zi și ce pagini s-au deschis. Nu trebuie să faci nimic pentru paginile noi: generatorul pune singur codul GoatCounter în fiecare pagină, inclusiv în proiectele noi.
+
+## Google (Search Console)
+
+Search Console îi arată lui Google toate paginile site-ului și îți spune ce caută oamenii când ajung la tine. Partea din site e gata și se ține singură la zi: la fiecare publicare, generatorul refă **lacatusu.com/sitemap.xml** (lista tuturor paginilor) și **lacatusu.com/robots.txt**, iar fiecare lecție are titlu și descriere pentru Google.
+
+Ce faci tu, o singură dată:
+
+1. Intră pe https://search.google.com/search-console cu contul Google și apasă **Add property**. Alege caseta din stânga, **Domain**, scrie `lacatusu.com` și apasă **Continue**.
+2. Google îți arată un text care începe cu `google-site-verification=`. Apasă **Copy**.
+3. În GoDaddy: **My Products → lacatusu.com → DNS → Add New Record**. Type: **TXT**, Name: **@**, Value: lipește textul copiat, TTL: lasă cum e. Apasă **Save**. Nu șterge înregistrările existente (cele pentru GitHub Pages).
+4. Înapoi în Search Console apasă **Verify**. Dacă spune că nu a găsit înregistrarea, mai așteaptă (de la câteva minute la câteva ore) și apasă din nou.
+5. După verificare, din meniul din stânga: **Sitemaps** → scrie `sitemap.xml` în căsuță → **Submit**. Trebuie să apară „Success” și numărul de pagini găsite.
+6. Opțional, ca Google să vină mai repede: în bara de sus (**URL inspection**) lipește `https://lacatusu.com/invata-altfel/` și apasă **Request indexing**. Poți face la fel pentru paginile materiilor (de exemplu `https://lacatusu.com/invata-altfel/chimie-7/`). Google acceptă doar câteva cereri pe zi.
+
+Ce urmărești apoi:
+
+- **Pages** (după câteva zile): câte pagini sunt în Google și, pentru cele care nu sunt, de ce. „Discovered – currently not indexed” e normal la un site nou; se rezolvă cu timpul.
+- **Performance** (după 2–3 săptămâni): ce au căutat oamenii (de exemplu „atomul clasa 7”), de câte ori a apărut site-ul și pe ce loc. Trimite-i lui Claude ce vezi acolo și ajustează titlurile lecțiilor după cuvintele pe care le folosesc copiii.

@@ -82,7 +82,7 @@ def build():
     out = ('<!DOCTYPE html>\n<html lang="ro">\n<head>\n<meta charset="utf-8">\n'
            '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
            '<!-- Generat de tools/pagina_start.py din proiecte.yaml. Nu edita direct: editează proiecte.yaml. -->\n'
-           '<title>lacatusu.com</title>\n'
+           f'<title>lacatusu.com · {esc(names)}</title>\n'
            f'<meta name="description" content="Proiecte personale: {esc(names)}.">\n'
            '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
            '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">\n'
@@ -100,5 +100,6 @@ def build():
 
 if __name__ == '__main__':
     build()
-    import statistici
+    import seo, statistici
+    seo.ruleaza()
     statistici.adauga()  # scriptul GoatCounter în toate paginile publicate

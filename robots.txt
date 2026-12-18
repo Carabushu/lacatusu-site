@@ -1,0 +1,5 @@
+# Generat de tools/seo.py. Toate paginile sunt deschise motoarelor de căutare.
+User-agent: *
+Allow: /
+
+Sitemap: https://lacatusu.com/sitemap.xml
