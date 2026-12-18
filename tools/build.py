@@ -114,7 +114,7 @@ def lesson_page(M, L, lesson_dir, tests_link=None):
         toc += [(x[1], x[2]) for x in L.get('toc_extra', []) if x[0] == s['id']]
     toc += [('pescurt', 'Pe scurt'), ('greseli', 'Greșeli frecvente'), ('test', 'Verifică-te')]
     g = L['ghiceste']
-    p = [HEAD.format(title=esc(L['titlu']), desc=esc(L.get('descriere', L['intro'])), extra=''), GEN,
+    p = [HEAD.format(title=esc(f'{L["titlu"]} – {M.get("nume_scurt", M["nume"])} clasa {M["clasa_text"]}, lecție interactivă'), desc=esc(L.get('descriere', L['intro'])), extra=''), GEN,
          f'<body class="{M["clasa_css"]}" data-lesson="{slug}">\n',
          f'<header class="top"><div class="wrap"><a href="index.html">Învață altfel · {esc(M["nume"])} {M["clasa"]}</a><nav><a href="#{secs[0]["id"]}">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>\n',
          f'<section class="hero" style="background:{M["culoare"]}"><div class="wrap">\n<div>\n<p style="font-size:15px;margin-bottom:.4em">{esc(L["eticheta"])}</p>\n<h1>{esc(L["intrebare"])}</h1>\n<p>{inline(L["intro"])}</p>\n',
@@ -152,7 +152,7 @@ def subject_page(M, lessons, tests=None):
             rows += f'<div class="unit off"><p class="un">Unitatea {n}</p><h2>{esc(u["titlu"])}</h2><p style="color:var(--mute);margin:0">În lucru</p></div>'
     style = '<style>\n.units{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:28px 0}\n.unit{background:var(--soft);border-radius:10px;padding:18px 20px;border-top:4px solid var(--acc)}\n.unit.off{border-top-color:var(--line)}\n.unit h2{font-size:22px;margin:0 0 .5em}\n.unit .un{margin:0 0 4px;font-size:14px;color:var(--mute)}\n.unit ul{list-style:none;padding:0;margin:0}\n.unit li{margin-bottom:.6em}\n.unit li a{font-size:17px}\n.unit li.tl{border-top:1px solid var(--line);padding-top:.6em;margin-top:.8em}\n</style>\n'
     t = f'{M["nume"]} clasa {M["clasa_text"]}'
-    return (HEAD.format(title=esc(t + ' · Învață altfel'), desc=esc(f'Lecții de {M["nume"].lower()} pentru clasa {M["clasa_text"]}, explicate pe înțeles, după programa școlară.'), extra=style) + GEN +
+    return (HEAD.format(title=esc(t + ' – lecții interactive după manual | Învață altfel'), desc=esc(f'Lecții de {M["nume"].lower()} pentru clasa {M["clasa_text"]}, explicate pe înțeles, după programa școlară.'), extra=style) + GEN +
             f'<body class="{M["clasa_css"]}">\n<header class="top"><div class="wrap"><a href="../index.html">Învață altfel</a><nav><a href="../exerseaza.html">Exersează</a><a href="../index.html">Alte materii</a></nav></div></header>\n'
             f'<section class="hero" style="background:{M["culoare"]}"><div class="wrap" style="grid-template-columns:minmax(0,1fr)">\n<div><p style="font-size:15px;margin-bottom:.4em">Învață altfel · clasa {esc(M["clasa_text"])}</p><h1>{esc(M["nume"])}</h1><p style="margin:0">{esc(M["descriere"])}</p></div>\n</div></section>\n'
             '<main><div class="wrap" style="display:block">\n<div class="due-banner" hidden><span>Ai <b></b> de repetat azi.</span><a href="../exerseaza.html">Exersează acum</a></div>\n'
@@ -247,8 +247,9 @@ def tests_page(M, T, lessons, mdir):
             'lessons': {s: {'title': lessons[s]['titlu'], 'url': f'{s}.html'} for s in unit.get('lectii', []) if s in lessons}}
     n = len(tests)
     title = f'Teste recapitulative · {M["nume"]} {M["clasa"]} · Unitatea {n_unit}'
+    titlu_google = f'Teste cu notă: {unit["titlu"]} – {M.get("nume_scurt", M["nume"])} clasa {M["clasa_text"]}, unitatea {n_unit}'
     ls = ''.join(f'<li><a href="{esc(v["url"])}">{esc(v["title"])}</a></li>' for v in data['lessons'].values())
-    return (HEAD.format(title=esc(title), desc=esc(f'{n} teste recapitulative cu notă pentru unitatea „{unit["titlu"]}”, {M["nume"].lower()} clasa {M["clasa_text"]}.'), extra='') + GEN +
+    return (HEAD.format(title=esc(titlu_google), desc=esc(f'{n} teste recapitulative cu notă pentru unitatea „{unit["titlu"]}”, {M["nume"].lower()} clasa {M["clasa_text"]}.'), extra='') + GEN +
             f'<body class="{M["clasa_css"]}">\n<header class="top"><div class="wrap"><a href="index.html">Învață altfel · {esc(M["nume"])} {M["clasa"]}</a><nav><a href="#alege">Teste</a><a href="../exerseaza.html">Exersează</a><a href="index.html">Lecții</a></nav></div></header>\n'
             f'<section class="hero" style="background:{M["culoare"]}"><div class="wrap" style="grid-template-columns:minmax(0,1fr)">\n<div><p style="font-size:15px;margin-bottom:.4em">{esc(M["nume"])} · Unitatea {n_unit} · {esc(unit["titlu"])}</p><h1>Teste recapitulative</h1>\n'
             f'<p>{n} teste a câte 10 întrebări, construite ca testul de la sfârșitul unității din manual. Răspunzi la tot, predai, apoi primești nota și explicația fiecărei întrebări.</p>\n'
@@ -308,6 +309,8 @@ def main():
     (OUT / 'intrebari.js').write_text('/* Generat de tools/build.py din fișierele YAML din continut. Nu edita direct.\n   Id-urile întrebărilor nu se schimbă niciodată: de ele depinde repetarea salvată pe dispozitivele elevilor. */\nwindow.BANK = ' + json.dumps(bank, ensure_ascii=False, indent=1) + ';\nwindow.TESTE = ' + json.dumps(alltests, ensure_ascii=False) + ';\n')
     print('intrebari.js:', len(ids), 'întrebări')
     import statistici
+    import seo
+    seo.ruleaza()  # sitemap.xml, robots.txt, canonical + Open Graph (pentru Google Search Console)
     statistici.adauga()  # scriptul GoatCounter în toate paginile publicate
 
 if __name__ == '__main__':
