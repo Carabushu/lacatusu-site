@@ -1,0 +1,103 @@
+slug: a-chacun-son-style
+titlu: "Recapitulare : À chacun son style"
+eticheta: "Limba franceză · Unitatea 4 · Recapitulare"
+intrebare: "Ești gata de test? Toată unitatea „À chacun son style” pe o pagină"
+intro: "Tot ce ai învățat în unitate, adunat: **gusturi și preferințe**, **comparații**, **haine și accesorii**, verbul **mettre**, **femininul** și **gradele de comparație** ale adjectivelor. Vezi cum arată testul din manual și exersează pe teste cu notă."
+durata: cam 30 de minute
+descriere: "Recapitulare franceză clasa a VII-a, unitatea 4 À chacun son style: vocabularul hainelor și accesoriilor, j'aime / je préfère, comparativ și superlativ, verbul mettre, femininul adjectivelor, structura testului Je vérifie mes savoir-faire și teste cu notă."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desene: robe, veste, baskets, lunettes"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><g transform="translate(30 30) scale(1.6)"><path d="M40 8h20v14l-3 8 21 62H22l21-62-3-8z" fill="#e05297"/><path d="M40 30h20" stroke="#a3326a" stroke-width="4"/></g><g transform="translate(210 30) scale(1.6)"><path d="M34 10L12 20 6 86h14l8-48v54h44V38l8 48h14l-6-66-22-10-16 40z" fill="#2c3e6b"/><path d="M34 10l16 40-10-8-12-24zM66 10L50 50l10-8 12-24z" fill="#3f5591"/><circle cx="50" cy="62" r="3" fill="#c9a227"/><circle cx="50" cy="76" r="3" fill="#c9a227"/></g><g transform="translate(30 210) scale(1.6)"><path d="M8 66q4-18 20-20l12 2q10 10 22 12l26 6q8 2 8 10v4H8z" fill="#ecf0f1" stroke="#555" stroke-width="2"/><rect x="8" y="78" width="88" height="8" rx="2" fill="#e74c3c"/><path d="M34 52l10 6M30 58l10 6" stroke="#555" stroke-width="2.5"/></g><g transform="translate(210 210) scale(1.6)"><circle cx="30" cy="52" r="16" fill="#cfe8ff" stroke="#222" stroke-width="4"/><circle cx="70" cy="52" r="16" fill="#cfe8ff" stroke="#222" stroke-width="4"/><path d="M46 50q4-5 8 0M14 50L4 42M86 50l10-8" stroke="#222" stroke-width="4" fill="none"/></g></svg>
+ghiceste:
+  intrebare: "Câte puncte are testul „Je vérifie mes savoir-faire” din manual?"
+  variante: "a) 10 · b) 50 · c) 100"
+  raspuns: |
+    **c) 100 de puncte**, în 6 exerciții. Peste 90 de puncte: *Bravo, bon travail !*; între 80 și 89: *Assez bien !*; sub 80: *Tu dois améliorer ton travail.*
+sectiuni:
+- id: notions
+  titlu: "Tout ce qu'il faut savoir"
+  toc: Noțiunile
+  md: |
+    | Tema | Ce trebuie să știi | Lecția |
+    |---|---|---|
+    | Gusturi | *j'adore, j'aime beaucoup, je n'aime pas (du tout), je déteste, je préfère* + **le, la, les** sau infinitiv | [Goûts et préférences](gouts-preferences.html) |
+    | Verb → substantiv | *lire → la lecture, nager → la nage, jardiner → le jardinage, danser → la danse, dessiner → le dessin* | [Goûts et préférences](gouts-preferences.html#article) |
+    | Comparativ | *plus / aussi / moins + adj. + que*; **bon → meilleur** | [Comparer](comparer-qualites.html) |
+    | Haine | *un pantalon, un pull, un manteau, une robe, une jupe, une chemise, une veste…* | [Les vêtements](les-vetements.html) |
+    | Accesorii | *coiffures, chaussures, bijoux; la montre, la ceinture, l'écharpe, les gants…* | [Les accessoires](les-accessoires.html) |
+    | Mettre | *je mets, tu mets, il met, nous mettons, vous mettez, ils mettent* | [Mettre](verbe-mettre.html) |
+    | Feminin | *+e; bon → bonne; -f → -ve; -x → -se; -er → -ère; beau → belle* | [Le féminin](feminin-adjectifs.html) |
+    | Superlativ | *le / la / les plus (moins) … de*; *très, bien, extrêmement* | [Les degrés](degres-comparaison.html) |
+    | Cultură | Galeries Lafayette, Printemps, stilurile, creatorii | [Le chic à la française](grands-magasins.html) |
+
+    [[lab recapitulare]]
+
+    [[mini]]
+- id: test
+  titlu: "Le test du manuel : Je vérifie mes savoir-faire"
+  toc: Testul
+  md: |
+    Testul de la sfârșitul unității are **6 exerciții** și **100 de puncte**:
+
+    :::chain
+    - **Gusturi** (10 p): asociezi începutul unei propoziții cu continuarea logică.
+    - **Verb → substantiv** (20 p): *J'aime peindre → J'aime la peinture.*
+    - **Vocabularul hainelor** (20 p): completezi propoziții cu haine și accesorii.
+    - **Comparativ și superlativ** (20 p): *plus … que, moins … que, la plus …*
+    - **Femininul adjectivelor** (20 p): *(gentil) → gentille*.
+    - **Verbul mettre** (10 p): alegi forma corectă (*met / mets*).
+    :::
+
+    :::box Exemplu rezolvat (cu alte exemple decât în manual)
+    **1. Asociază:** „Je déteste l'été, …” → „… je n'aime pas du tout la chaleur.” (aceeași idee, negativă).
+
+    **2. Transformă:** „Je préfère chanter.” → *Je préfère **le chant**.*
+
+    **4. Completează:** „Le vélo est ___ rapide ___ la moto.” → ***moins** rapide **que***; „L'Everest est le sommet ___ haut du monde.” → ***le plus** haut*.
+
+    **5. Feminin:** „Ma sœur est (sportif) ___ et (sérieux) ___.” → ***sportive**, **sérieuse***.
+
+    **6. Mettre:** „Nous mettons / mettent nos gants.” → ***mettons***.
+    :::
+
+    :::ro Știai deja câteva cuvinte
+    Multe cuvinte din unitate au intrat în română din franceză, după DEX: **taior** (*tailleur*), **mantou** (*manteau*), **salopetă** (*salopette*), **bijuterie** (*bijouterie*), **fular** (*foulard*), **eșarfă** (*écharpe*), **a detesta** (*détester*). Folosește-le ca „punți” când înveți.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Gusturi: **j'adore > j'aime beaucoup > j'aime > je n'aime pas > je déteste**; după ele: **le, la, les** sau infinitiv."
+- "Comparativ: **plus / aussi / moins … que**; **meilleur**; superlativ: **le plus … de**, **très …**."
+- "Haine și accesorii: învață-le **cu articolul** (*une chemise, un pull, la montre, les gants*)."
+- "**mettre**: mets, mets, met, mettons, mettez, mettent."
+- "Feminin: **+e**, **bonne**, **-ve**, **-se**, **-ère**, **belle**; culorile după substantiv și acordate."
+- "Cultură: **Galeries Lafayette** (1893) și **Printemps** (1865), boulevard Haussmann."
+greseli:
+- ["Je n'aime pas de jupes.", "*Je n'aime pas **les** jupes.*"]
+- ["plus bon", "***meilleur***"]
+- ["je met", "*je **mets***"]
+- ["une robe blanc", "*une robe **blanche***"]
+- ["la plus haute montagne dans le monde", "*… **du** monde*"]
+glosar:
+- [Je vérifie mes savoir-faire, "Îmi verific ce știu să fac (testul unității)"]
+- ["Bravo, bon travail !", "Bravo, ai lucrat bine!"]
+- [Assez bien, "Destul de bine"]
+- [améliorer, "a îmbunătăți"]
+surse:
+- "Manualul de limba franceză pentru clasa a VII-a, Editura Booklet, Unitatea 4, „Je vérifie mes savoir-faire” (pagina 64) și soluțiile de la pagina 136; exemplele din lecție sunt scrise independent."
+- "Etimologii din [dexonline](https://dexonline.ro): taior, mantou, salopetă, bijuterie, fular, eșarfă, detesta."
+linkuri_subsol:
+- [defile-de-mode.html, "Lecția anterioară: Le défilé de mode"]
+- [teste-u4.html, "Teste recapitulative cu notă"]
+intrebari:
+- {id: "f4z-m1", at: notions, sec: notions, t: mcq, q: "Care e corectă?", o: ["Ce gâteau est plus bon.", "Ce gâteau est meilleur.", "Ce gâteau est le plus bon.", "Ce gâteau est très meilleur."], a: 1, e: "Bon → meilleur."}
+- {id: "f4z-m2", at: notions, sec: notions, t: match, q: "Potrivește.", pairs: [["je", "mets"], ["nous", "mettons"], ["ils", "mettent"]], e: "Prezentul lui mettre."}
+- {id: "f4z-m3", at: test, sec: test, t: mcq, q: "„J'aime jardiner.” → „J'aime ___.”", o: ["le jardin", "le jardinage", "la jardinière", "jardiner le"], a: 1, e: "Jardiner → le jardinage."}
+- {id: "f4z-m4", at: test, sec: test, t: mcq, q: "„Marie est très (compréhensif) ___.”", o: ["compréhensife", "compréhensive", "compréhensifve", "compréhensif"], a: 1, e: "-f → -ve."}
+- {id: "f4z-1", at: final, sec: notions, t: mcq, q: "„Quand il fait froid, je mets un ___ et des ___.”", o: ["pull … gants", "short … sandales", "débardeur … lunettes de soleil", "maillot … ballerines"], a: 0, e: "Pe frig: pulover și mănuși."}
+- {id: "f4z-2", at: final, sec: notions, t: mcq, q: "„Elle adore les bijoux : elle porte toujours des ___.”", o: ["boucles d'oreilles", "bottes", "gants", "chaussettes"], a: 0, e: "Cerceii sunt bijuterii."}
+- {id: "f4z-3", at: final, sec: notions, t: mcq, q: "„Le diamant est la pierre ___ précieuse.”", o: ["plus", "la plus", "le plus", "très plus"], a: 1, e: "Superlativ relativ: la plus précieuse."}
+- {id: "f4z-4", at: final, sec: notions, t: mcq, q: "„La Belgique est ___ grande ___ la France.”", o: ["plus … que", "moins … que", "aussi … que", "la plus … de"], a: 1, e: "Belgia e mult mai mică decât Franța."}
+- {id: "f4z-5", at: final, sec: notions, t: mcq, q: "„Un kilo d'oranges est ___ lourd ___ un kilo de sucre.”", o: ["plus … que", "aussi … qu'", "moins … que", "très … que"], a: 1, e: "Un kilogram e tot un kilogram: aussi lourd qu'un kilo."}
+- {id: "f4z-6", at: final, sec: test, t: mcq, q: "„Vous faites une randonnée, vous ___ vos chaussures de marche.”", o: ["mettons", "mettez", "mettent", "met"], a: 1, e: "Vous mettez."}
+- {id: "f4z-7", at: final, sec: notions, t: tf, q: "„Je n'aime pas les robes” este corect.", a: true, e: "După aimer rămâne articolul hotărât."}
+- {id: "f4z-8", at: final, sec: test, t: tf, q: "Sub 80 de puncte, testul din manual spune „Bravo, bon travail !”.", a: false, e: "Sub 80: Tu dois améliorer ton travail."}

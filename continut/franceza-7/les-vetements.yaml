@@ -1,0 +1,121 @@
+slug: les-vetements
+titlu: "Les vêtements"
+eticheta: "Limba franceză · Unitatea 4 · Lecția 4 din 12"
+intrebare: "Taior, mantou, salopetă: știai că vorbești deja franceză când te îmbraci?"
+intro: "Numele hainelor, cu **genul** lor (*un* sau *une*), detaliile care le descriu (**à manches longues**, **à rayures**) și ce porți după vreme și ocazie. Atinge desenele din laborator ca să auzi fiecare cuvânt."
+durata: cam 25 de minute
+descriere: "Les vêtements: numele hainelor în franceză pentru clasa a VII-a (une robe, une jupe, un pantalon, un pull, un manteau…), genul, detalii (à manches longues, à rayures), culori și ținute după ocazie, cu audio și laborator."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desene: manteau, jupe, chemise, pantalon"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><g transform="translate(30 30) scale(1.6)"><path d="M34 8L14 18 8 70h12l6-30v58h48V40l6 30h12l-6-52-20-10-16 26z" fill="#b5874f"/><path d="M50 34v64" stroke="#8a6233" stroke-width="2"/><g fill="#5a3d1c"><circle cx="44" cy="46" r="3"/><circle cx="44" cy="62" r="3"/><circle cx="44" cy="78" r="3"/></g><rect x="26" y="56" width="48" height="5" fill="#8a6233"/></g><g transform="translate(210 30) scale(1.6)"><rect x="30" y="18" width="40" height="8" fill="#2a4f9e"/><path d="M30 26h40l16 58H14z" fill="#3b6fd8"/><path d="M42 26l-8 58M58 26l8 58M50 26v58" stroke="#2a4f9e" stroke-width="2"/></g><g transform="translate(30 210) scale(1.6)"><path d="M34 12L14 22 8 80h12l6-44v58h48V36l6 44h12l-6-58-20-10-16 10z" fill="#9cc7ee"/><path d="M34 12l16 12 16-12-4 14-12-4-12 4z" fill="#fff" stroke="#6a9cc8"/><g fill="#456"><circle cx="50" cy="38" r="2.5"/><circle cx="50" cy="52" r="2.5"/><circle cx="50" cy="66" r="2.5"/><circle cx="50" cy="80" r="2.5"/></g></g><g transform="translate(210 210) scale(1.6)"><path d="M28 8h44l6 86H56L50 36 44 94H22z" fill="#8a6d4b"/><rect x="28" y="8" width="44" height="7" fill="#6b5235"/></g></svg>
+ghiceste:
+  intrebare: "Care dintre aceste haine este **feminină** în franceză?"
+  variante: "a) pantalon · b) chemise · c) pull"
+  raspuns: |
+    **b)** *une chemise* (cămașa). Celelalte sunt masculine: *un pantalon, un pull*. Genul nu se ghicește după română: învață fiecare cuvânt **cu articolul**.
+sectiuni:
+- id: noms
+  titlu: "Les noms des vêtements"
+  toc: Hainele
+  md: |
+    | masculin (*un*) | | feminin (*une*) | |
+    |---|---|---|---|
+    | *un pantalon* | pantalon | *une robe* | rochie |
+    | *un jean* | blugi | *une jupe* | fustă |
+    | *un short* | pantaloni scurți | *une chemise* | cămașă |
+    | *un T-shirt* | tricou | *une blouse* / *un chemisier* | bluză |
+    | *un pull* | pulover | *une veste* | sacou, jachetă |
+    | *un gilet* | vestă tricotată, cardigan | *une salopette* | salopetă |
+    | *un manteau* | palton, mantou | *une jupe-culotte* | fustă-pantalon |
+    | *un blouson* | geacă scurtă | | |
+    | *un anorak* | hanorac impermeabil cu glugă | | |
+    | *un costume* | costum (bărbătesc) | | |
+    | *un tailleur* | taior (pentru femei) | | |
+    | *un débardeur* | maiou | | |
+    | *un jogging* / *un survêtement* | trening | | |
+    | *un maillot de bain* | costum de baie | | |
+    | *un pyjama* | pijama | | |
+
+    Atenție: *un jean* e la singular în franceză, deși în română spui „blugi”. *Un sweat* (pronunțat „suit”) e un hanorac de bumbac.
+
+    [[lab garderobe]]
+
+    [[mini]]
+- id: details
+  titlu: "Décrire un vêtement"
+  toc: Detalii
+  md: |
+    Detaliile se leagă cu **à** (cu):
+
+    :::cards
+    **les manches** *une blouse à manches longues / courtes* (cu mâneci lungi / scurte)
+    **le col** *un pull à col roulé* (pulover cu guler înalt, pe gât)
+    **les talons** *des souliers à talons hauts / plats* (pantofi cu toc înalt / fără toc)
+    **les plis** *une jupe à plis* (fustă plisată)
+    **les bretelles** *une robe à bretelles* (rochie cu bretele)
+    **les motifs** *à rayures* (cu dungi), *à carreaux* (în carouri), *à fleurs* (cu flori), *uni* (dintr-o singură culoare)
+    :::
+
+    **Culorile** stau după substantiv și se acordă: *un pull blanc → une robe blanche*, *des chaussures noires*. Câteva nu se schimbă niciodată: *marron, orange* (*des sandales orange*).
+
+    [[mini]]
+- id: occasions
+  titlu: "Que mettre ? Selon le temps et l'occasion"
+  toc: Ocazii
+  md: |
+    | Situația | Ce pui pe tine |
+    |---|---|
+    | *Il fait froid.* (E frig.) | *un manteau, un pull, un anorak* |
+    | *Il fait chaud.* (E cald.) | *un T-shirt, un débardeur, un short* |
+    | *Je vais à la plage.* | *mon maillot de bain, un short* |
+    | *Je vais à une soirée.* (la o petrecere) | *une robe élégante, un costume* |
+    | *Je vais au bureau.* (la birou) | *un tailleur, un costume, un chemisier* |
+    | *Je fais du sport.* | *un jogging, un T-shirt* |
+
+    :::box Exemplu rezolvat: tăiem intrusul
+    „Il fait froid : Noémie met un pull / un manteau / **un short**.” Intrusul e *un short*: pantalonii scurți nu se poartă pe frig.
+
+    „Le débardeur a des manches longues.” **Faux**: maieul nu are mâneci deloc.
+    :::
+
+    :::ro Haine cu nume franțuzești
+    Multe haine își au numele românesc din franceză (după DEX): **taior** vine din *tailleur*, **mantou** din *manteau*, **salopetă** din *salopette*. Când le auzi, recunoști imediat cuvântul francez.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Învață fiecare haină **cu articolul**: *un pantalon, un pull, un manteau; une robe, une jupe, une chemise, une veste*."
+- "*un jean* (singular) = blugi; *un costume* = costum bărbătesc; *un tailleur* = taior."
+- "Detaliile cu **à**: *à manches longues, à col roulé, à talons hauts, à plis, à rayures, à carreaux, à fleurs*."
+- "Culorile după substantiv, acordate: *une robe blanche*; *marron, orange* nu se schimbă."
+- "**Il fait froid** → manteau, pull; **il fait chaud** → T-shirt, short, débardeur."
+greseli:
+- ["un chemise", "*une chemise* (feminin)"]
+- ["des jeans = o pereche de blugi", "*un jean* = o pereche de blugi"]
+- ["une robe blanc", "*une robe blanche*"]
+- ["Le tailleur est un ensemble pour hommes.", "Pentru femei; bărbații poartă *un costume*."]
+glosar:
+- [une manche, "mânecă"]
+- [un col roulé, "guler înalt, pe gât"]
+- [à rayures, "cu dungi"]
+- [à carreaux, "în carouri"]
+- [uni, "dintr-o singură culoare"]
+- [il fait froid, "e frig"]
+surse:
+- "Manualul de limba franceză pentru clasa a VII-a, Editura Booklet, Unitatea 4, „Je découvre les mots: les vêtements”."
+- "Etimologii din [dexonline](https://dexonline.ro): [taior](https://dexonline.ro/definitie/taior), [mantou](https://dexonline.ro/definitie/mantou), [salopetă](https://dexonline.ro/definitie/salopet%C4%83)."
+linkuri_subsol:
+- [comparer-qualites.html, "Lecția anterioară: Comparer des qualités"]
+- [les-accessoires.html, "Lecția următoare: Les accessoires"]
+intrebari:
+- {id: "f4d-m1", at: noms, sec: noms, t: mcq, q: "Care articol e corect?", o: ["un robe", "une pantalon", "une jupe", "un veste"], a: 2, e: "Une jupe; corect și: une robe, un pantalon, une veste."}
+- {id: "f4d-m2", at: noms, sec: noms, t: match, q: "Potrivește.", pairs: [["un manteau", "palton"], ["un pull", "pulover"], ["une chemise", "cămașă"]], e: "Vocabularul de bază."}
+- {id: "f4d-m3", at: details, sec: details, t: mcq, q: "„Une jupe à rayures” este o fustă:", o: ["cu flori", "în carouri", "cu dungi", "plisată"], a: 2, e: "À rayures = cu dungi."}
+- {id: "f4d-m4", at: occasions, sec: occasions, t: mcq, q: "„Il fait chaud.” Ce pui?", o: ["un manteau", "un débardeur", "un anorak", "un pull à col roulé"], a: 1, e: "Maieul e pentru zile calde."}
+- {id: "f4d-1", at: final, sec: noms, t: tf, q: "„Le costume est un vêtement d'homme.”", a: true, e: "Costumul e bărbătesc; taiorul e pentru femei."}
+- {id: "f4d-2", at: final, sec: occasions, t: tf, q: "„Le débardeur a des manches longues.”", a: false, e: "Maieul nu are mâneci."}
+- {id: "f4d-3", at: final, sec: noms, t: tf, q: "„Le jogging est un survêtement.”", a: true, e: "Ambele înseamnă trening."}
+- {id: "f4d-4", at: final, sec: details, t: mcq, q: "„Des souliers à talons hauts” sunt:", o: ["pantofi cu toc înalt", "pantofi fără toc", "cizme înalte", "papuci"], a: 0, e: "Talon = toc; haut = înalt."}
+- {id: "f4d-5", at: final, sec: details, t: mcq, q: "Care e corect?", o: ["une robe blanc", "une robe blanche", "une blanche robe", "un robe blanc"], a: 1, e: "Culoarea după substantiv, acordată: blanche."}
+- {id: "f4d-6", at: final, sec: occasions, t: mcq, q: "„Clara va à la plage.” Ce ia?", o: ["son maillot de bain", "son manteau", "son tailleur", "son pull-over"], a: 0, e: "La plajă: costumul de baie."}
+- {id: "f4d-7", at: final, sec: details, t: match, q: "Potrivește detaliul.", pairs: [["à col roulé", "cu guler înalt"], ["à manches courtes", "cu mâneci scurte"], ["à plis", "plisată"]], e: "Detaliile se leagă cu à."}
+- {id: "f4d-8", at: final, sec: noms, t: mcq, q: "„Un jean” înseamnă:", o: ["o pereche de blugi", "o geacă de blugi", "un tricou", "o salopetă"], a: 0, e: "În franceză e singular: un jean."}

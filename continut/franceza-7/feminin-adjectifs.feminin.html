@@ -1,0 +1,31 @@
+<div class="lab" id="lab-f4g">
+<h3>Laborator: mașina de feminin</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: trece un adjectiv prin mașină</button><button data-m="joc" aria-pressed="false">Provocare: alege femininul</button></div>
+<div data-mod="ex">
+<div class="fr-bar adj"></div>
+<svg viewBox="0 0 400 170" aria-hidden="true"><rect x="140" y="40" width="120" height="80" rx="12" fill="var(--acc)"/><text x="200" y="74" text-anchor="middle" font-size="15" fill="#fff">regula</text><text class="reg" x="200" y="100" text-anchor="middle" font-size="18" font-weight="700" fill="#fff"></text><path d="M100 80h36M264 80h36" stroke="var(--mute)" stroke-width="4" marker-end="url(#f4g-s)"/><defs><marker id="f4g-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--mute)"/></marker></defs><text class="m" x="60" y="88" text-anchor="middle" font-size="22" fill="currentColor"></text><text class="f" x="345" y="88" text-anchor="middle" font-size="22" font-weight="700" fill="var(--acc)"></text><text x="60" y="140" text-anchor="middle" font-size="13" fill="var(--mute)">masculin</text><text x="345" y="140" text-anchor="middle" font-size="13" fill="var(--mute)">feminin</text></svg>
+<div class="out" aria-live="polite">Alege un adjectiv: vezi regula, auzi ambele forme.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f4g'), out = lab.querySelector('[data-mod=ex] .out');
+// [masculin, feminin, regula, exemplu]
+const A = [["court", "courte", "+ e", "une jupe courte"], ["noir", "noire", "+ e", "une veste noire"], ["large", "large", "-e: la fel", "une robe large"], ["bon", "bonne", "-on → -onne", "une bonne nouvelle"], ["italien", "italienne", "-en → -enne", "une touriste italienne"], ["gentil", "gentille", "-il → -ille", "une fille gentille"], ["neuf", "neuve", "-f → -ve", "une chemise neuve"], ["sportif", "sportive", "-f → -ve", "une allure sportive"], ["précieux", "précieuse", "-x → -se", "une broche précieuse"], ["délicieux", "délicieuse", "-x → -se", "une tarte délicieuse"], ["léger", "légère", "-er → -ère", "une veste légère"], ["cher", "chère", "-er → -ère", "une robe chère"], ["beau", "belle", "formă specială", "une belle robe"], ["blanc", "blanche", "formă specială", "une blouse blanche"], ["long", "longue", "formă specială", "une robe longue"], ["gros", "grosse", "formă specială", "une grosse écharpe"]];
+const adj = lab.querySelector('.adj'), m = lab.querySelector('.m'), f = lab.querySelector('.f'), reg = lab.querySelector('.reg');
+adj.innerHTML = A.map((a, k) => `<button data-k="${k}" aria-pressed="false">${a[0]}</button>`).join('');
+const red = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+adj.querySelectorAll('button').forEach(b => b.onclick = () => { const a = A[+b.dataset.k];
+  adj.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  m.textContent = a[0]; reg.textContent = ''; f.textContent = '';
+  FR.spune(a[0] + ' … ' + a[1]);
+  const fin = () => { reg.textContent = a[2]; f.textContent = a[1]; out.innerHTML = `<i>${a[0]}</i> → <b><i>${a[1]}</i></b> (${a[2]}) · exemplu: <i>${FR.esc(a[3])}</i>`; };
+  if (red) fin(); else { setTimeout(() => { reg.textContent = a[2]; }, 350); setTimeout(fin, 800); } });
+const Q = A.map(a => { const gr = [a[1], a[0] === a[1] ? a[0] + 'e' : a[0], a[0] + (a[0].endsWith('e') ? 's' : 'e')].filter((x, i, s) => s.indexOf(x) === i);
+  while (gr.length < 3) gr.push(a[1] + 's');
+  return {q: `Femininul lui <b><i>${a[0]}</i></b>:`, o: gr, a: 0, e: `${a[2]}: <i>${FR.esc(a[3])}</i>`, dupa: a[3]}; });
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})});
+}
+</script>

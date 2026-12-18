@@ -32,7 +32,7 @@ python3 tools/build.py
 - `continut/<materie>-<clasa>/<slug>.<nume>.html`: laboratorul interactiv al lecției, inclus cu `[[lab nume]]`.
 - `continut/<materie>-<clasa>/teste-u<N>.yaml`: banca testelor recapitulative ale unității N (model: `continut/MODEL-teste.yaml`). Generatorul face `invata-altfel/<materie>-<clasa>/teste-u<N>.html`: 10 teste a câte 10 întrebări (I. 4 alegere, II. 3 A/F, III. completare, IV. asociere, V. aplicație), 9 p + 1 p din oficiu, notă rotunjită; linkurile din cuprins, lecții și Exersează apar singure. Motorul: `invata-altfel/teste.js` (generic, nu-l modifica pentru o unitate).
 - **Nu edita direct** fișierele generate (`invata-altfel/<materie>-<clasa>/*.html`, `invata-altfel/intrebari.js`, `teste-u*.html`): se suprascriu. Editează YAML-ul și rulează generatorul. Commit atât sursa, cât și fișierele generate (GitHub Pages servește HTML-ul).
-- Fișierele scrise de mână: `invata-altfel/index.html`, `exerseaza.html`, `quiz.js`, `teste.js`, `style.css`, `lab3d.js`, `harta.js`, `analiza.js` (hărțile din `harti/` se fac cu `tools/harti.py`).
+- Fișierele scrise de mână: `invata-altfel/index.html`, `exerseaza.html`, `quiz.js`, `teste.js`, `style.css`, `lab3d.js`, `harta.js`, `analiza.js`, `franceza.js` (hărțile din `harti/` se fac cu `tools/harti.py`).
 
 ## Modele 3D în laboratoare (three.js)
 
@@ -48,6 +48,12 @@ python3 tools/build.py
 - Hărțile sunt JSON-uri în `invata-altfel/harti/` (piese = regiuni, `b` = granițele pe „ere”), făcute cu `python3 tools/harti.py` (rulat de mână, nu de build; are nevoie de `pip install shapely`). Nu edita JSON-urile de mână: schimbă `tools/harti.py` și rulează-l.
 - Surse: Natural Earth (domeniu public) pentru granițele de azi, județe, landuri, râuri; historical-basemaps (A. Ourednik, GPL-3.0) pentru granițele din 1930 și 1938. Sursa și „hartă simplificată / aproximativ” se scriu sub fiecare hartă.
 - Exemple: `continut/istorie-7/relatii-internationale.harta.html` (Europa 1933–1939), `democratie-totalitarism.regimuri.html`, `razboiul-rece.cortina.html`, `al-doilea-razboi.harta.html`, `uniunea-europeana.extindere.html`. Schemele care nu sunt hărți (ex. `razboiul-rece.berlin.html`) se desenează direct în SVG, cu nota „schemă, nu la scară”.
+
+## Limbi străine (franceză): pronunție și laboratoare
+
+- Ajutorul comun `invata-altfel/franceza.js` (script clasic, `window.FR`): în lecțiile de franceză, orice text în *italic* din articol, hero, glosar (`dt`) și orice element `.fr` se poate atinge ca să fie citit cu vocea franceză a dispozitivului (Web Speech API, gratuit, fără server). De aceea, în YAML-urile de franceză, italicul se folosește **doar pentru text francez**.
+- Laboratoarele îl includ cu `<script src="../franceza.js"></script>` înaintea scriptului lor: `FR.spune`, `FR.moduri` (tab-urile `[data-m]` + blocuri `[data-mod]`), `FR.galerie` / `FR.gaseste` (desene atingibile, „ascultă și găsește”), `FR.provocare` (întrebări cu variante, scor) și `FR.desene` (desene SVG de haine și accesorii). Instrucțiunile sunt în capul fișierului.
+- Exemple: `continut/franceza-7/les-vetements.garderobe.html`, `comparer-qualites.balance.html`, `defile-de-mode.tenue.html`. Textele din manual (dialoguri, lecturi) nu se copiază: se scriu altele, pe aceeași temă.
 
 ## Analiza gramaticală animată (română)
 

@@ -1,0 +1,20 @@
+nume: Limba franceză
+nume_scurt: Franceză   # (opțional) numele scurt din titlurile pentru Google
+clasa: 7
+clasa_text: a VII-a
+clasa_css: fra
+culoare: "#8e1b5c"
+profesor: franceză
+azi: Ce se știe azi
+descriere: Vocabular, gramatică și comunicare în limba franceză (limba modernă 2), cu pronunție pe care o asculți atingând cuvintele și exerciții ca la test.
+manual: E:\AI_Work\Manuale_Alternative\Input\Franceza_7 (pe calculatorul lui Ciprian)
+unitati:
+  - titlu: On fait les courses !
+  - titlu: Ma journée
+  - titlu: On va faire la fête !
+  - titlu: À chacun son style
+    lectii: [parler-de-mode, gouts-preferences, comparer-qualites, les-vetements, les-accessoires, verbe-mettre, feminin-adjectifs, degres-comparaison, lire-la-mode, grands-magasins, defile-de-mode, a-chacun-son-style]
+  - titlu: Accro à mon portable
+  - titlu: Nos amis, les animaux
+  - titlu: Mes vacances à la campagne
+  - titlu: J'adore les voyages

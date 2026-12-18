@@ -1,0 +1,107 @@
+slug: comparer-qualites
+titlu: "Comparer des qualités : plus, aussi, moins … que"
+eticheta: "Limba franceză · Unitatea 4 · Lecția 3 din 12"
+intrebare: "Rochia sau blugii: care e mai scumpă, mai comodă, mai elegantă?"
+intro: "Compari două lucruri cu **plus … que** (mai … decât), **aussi … que** (la fel de … ca) și **moins … que** (mai puțin … decât). Adjectivul se acordă, iar **bon** are o formă specială: **meilleur**."
+durata: cam 25 de minute
+descriere: "Comparativul în franceză pentru clasa a VII-a: plus … que, aussi … que, moins … que, acordul adjectivului, meilleur, que → qu', comparații între haine, cu laborator audio și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desene: robe, jean"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><g transform="translate(20 110) scale(1.6)"><path d="M40 8h20v14l-3 8 21 62H22l21-62-3-8z" fill="#e05297"/><path d="M40 30h20" stroke="#a3326a" stroke-width="4"/></g><g transform="translate(220 110) scale(1.6)"><path d="M28 8h44l6 86H56L50 36 44 94H22z" fill="#2f5fa7"/><rect x="28" y="8" width="44" height="7" fill="#1f467f"/><path d="M50 15v20M34 18q6 8 12 2M66 18q-6 8-12 2" stroke="#9cc3ff" stroke-width="2" fill="none"/></g></svg>
+ghiceste:
+  intrebare: "Cum spui „Rochia este mai frumoasă decât fusta”?"
+  variante: "a) La robe est plus joli que la jupe. · b) La robe est plus jolie que la jupe. · c) La robe est jolie plus que la jupe."
+  raspuns: |
+    **b)** Schema e **plus + adjectiv + que**, iar adjectivul se acordă cu primul substantiv: *la robe* e feminin, deci *jolie*.
+sectiuni:
+- id: schema
+  titlu: "Les trois comparatifs"
+  toc: Schema
+  md: |
+    :::cards
+    **+ supériorité** *plus + adjectif + que* · *Cette robe est plus jolie que cette jupe.* (mai … decât)
+    **= égalité** *aussi + adjectif + que* · *Ce pantalon est aussi cher que ce pull.* (la fel de … ca)
+    **− infériorité** *moins + adjectif + que* · *Le T-shirt est moins élégant que la blouse.* (mai puțin … decât)
+    :::
+
+    Trei lucruri de reținut:
+
+    1. **Adjectivul se acordă** cu substantivul pe care îl descrie (primul): *La veste est plus **chère** que le pull. Les baskets sont plus **confortables** que les souliers.*
+    2. **que** devine **qu'** înaintea unei vocale: *Le pull est aussi chaud **qu'**un manteau.* *Il est plus grand **qu'**elle.*
+    3. Pe românește spui tot „mai … decât”, „la fel de … ca”: schema e asemănătoare, deci ușor de ținut minte.
+
+    [[lab balance]]
+
+    [[mini]]
+- id: meilleur
+  titlu: "Bon → meilleur"
+  toc: Meilleur
+  md: |
+    Adjectivul **bon** (bun) nu face „plus bon”. Comparativul lui de superioritate e **meilleur**:
+
+    | | masculin | feminin |
+    |---|---|---|
+    | singular | *meilleur* | *meilleure* |
+    | plural | *meilleurs* | *meilleures* |
+
+    - *Ce gâteau est **meilleur** que tes crêpes.* (mai bun)
+    - *Ta note est **meilleure** que ma note.*
+    - Dar la egalitate și inferioritate e regulat: *aussi bon que*, *moins bon que*: *Ce gâteau est **moins bon** que tes crêpes.*
+
+    [[mini]]
+- id: exprimer
+  titlu: "Comparer à l'oral"
+  toc: La oral
+  md: |
+    Ca să dai o părere, pornești cu *Je trouve que…* (Cred că…, Mi se pare că…):
+
+    - *Je trouve que les films d'aventures sont plus amusants que les films romantiques.*
+    - *Je trouve que les maths sont aussi intéressantes que la physique.*
+    - *Pour moi, le jean est plus pratique que la robe, mais il est moins élégant.*
+
+    :::box Exemplu rezolvat (ca în manual)
+    Prețuri: robe 65 €, pull 78 €, jean 42 €. Completează: „Le jean est ___ cher ___ le pull.” și „Le pull est ___ cher ___ la robe.”
+
+    Rezolvare: 42 < 78, deci *Le jean est **moins** cher **que** le pull.* 78 > 65, deci *Le pull est **plus** cher **que** la robe.* Verifică acordul: *le jean* și *le pull* sunt masculine, deci *cher* rămâne fără -e.
+    :::
+
+    :::ro La fel ca în română
+    Româna construiește comparativul tot cu adverbe puse înaintea adjectivului: **mai** frumos **decât**, **la fel de** frumos **ca**, **mai puțin** frumos **decât**. Diferența: în franceză nu există „mai bun”, ci **meilleur**, la fel cum în engleză nu spui „more good”, ci „better”.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**plus + adj. + que** (mai … decât) · **aussi + adj. + que** (la fel de … ca) · **moins + adj. + que** (mai puțin … decât)."
+- "Adjectivul se **acordă** cu primul substantiv: *La veste est plus chère que le pull.*"
+- "**que → qu'** înaintea unei vocale: *aussi chaud qu'un manteau*."
+- "**bon → meilleur / meilleure / meilleurs / meilleures**; niciodată *plus bon*."
+- "Părerea: **Je trouve que…**"
+greseli:
+- ["Ce gâteau est plus bon.", "*Ce gâteau est **meilleur**.*"]
+- ["La robe est plus cher que le jean.", "*La robe est plus **chère**…* (acord cu *la robe*)"]
+- ["Il est aussi grand que elle.", "*Il est aussi grand **qu'**elle.*"]
+- ["Le pull est aussi chaud comme le manteau.", "*aussi … **que*** (nu *comme*)."]
+glosar:
+- [plus … que, "mai … decât"]
+- [aussi … que, "la fel de … ca"]
+- [moins … que, "mai puțin … decât"]
+- [meilleur, "mai bun"]
+- [cher, "scump"]
+- [Je trouve que…, "Cred că…, Mi se pare că…"]
+surse:
+- "Manualul de limba franceză pentru clasa a VII-a, Editura Booklet, Unitatea 4, „Je pratique: comparer des qualités”."
+linkuri_subsol:
+- [gouts-preferences.html, "Lecția anterioară: Goûts et préférences"]
+- [les-vetements.html, "Lecția următoare: Les vêtements"]
+intrebari:
+- {id: "f4c-m1", at: schema, sec: schema, t: mcq, q: "„Ce pantalon est ___ cher que ce pull” (=, același preț).", o: ["plus", "aussi", "moins", "très"], a: 1, e: "Egalitate: aussi … que."}
+- {id: "f4c-m2", at: schema, sec: schema, t: mcq, q: "Care e corectă?", o: ["La jupe est plus court que la robe.", "La jupe est plus courte que la robe.", "La jupe est plus courte comme la robe.", "La jupe est courte plus que la robe."], a: 1, e: "Plus + adj. acordat (courte) + que."}
+- {id: "f4c-m3", at: meilleur, sec: meilleur, t: mcq, q: "„Cette pizza est ___ que l'autre.” (mai bună)", o: ["plus bonne", "meilleur", "meilleure", "plus bon"], a: 2, e: "La pizza: feminin → meilleure."}
+- {id: "f4c-m4", at: exprimer, sec: exprimer, t: mcq, q: "Robe 65 €, jean 42 €. „La robe est ___ chère que le jean.”", o: ["moins", "aussi", "plus", "meilleure"], a: 2, e: "65 > 42: plus chère."}
+- {id: "f4c-1", at: final, sec: schema, t: tf, q: "„Moins … que” înseamnă „mai puțin … decât”.", a: true, e: "Comparativul de inferioritate."}
+- {id: "f4c-2", at: final, sec: schema, t: mcq, q: "„Le pull est aussi chaud ___ anorak.”", o: ["que un", "qu'un", "comme un", "de un"], a: 1, e: "Que → qu' înainte de vocală."}
+- {id: "f4c-3", at: final, sec: meilleur, t: tf, q: "„Plus bon” este o formă corectă.", a: false, e: "Se spune meilleur (mai bun)."}
+- {id: "f4c-4", at: final, sec: schema, t: match, q: "Potrivește semnul cu structura.", pairs: [["+", "plus … que"], ["=", "aussi … que"], ["−", "moins … que"]], e: "Cele trei grade ale comparativului."}
+- {id: "f4c-5", at: final, sec: schema, t: mcq, q: "„Les baskets sont plus ___ que les souliers.”", o: ["confortable", "confortables", "confortablement", "confort"], a: 1, e: "Les baskets: plural → confortables."}
+- {id: "f4c-6", at: final, sec: exprimer, t: mcq, q: "Veste 80 €, manteau 80 €:", o: ["La veste est plus chère que le manteau.", "La veste est aussi chère que le manteau.", "La veste est moins chère que le manteau.", "La veste est meilleure que le manteau."], a: 1, e: "Același preț: aussi … que."}
+- {id: "f4c-7", at: final, sec: meilleur, t: mcq, q: "„Ce gâteau est ___ bon que tes crêpes.” (mai puțin bun)", o: ["moins", "meilleur", "plus", "aussi"], a: 0, e: "La inferioritate bon e regulat: moins bon que."}
+- {id: "f4c-8", at: final, sec: exprimer, t: mcq, q: "„Je trouve que…” înseamnă:", o: ["Găsesc că…", "Cred că… / Mi se pare că…", "Caut ceva…", "Am găsit…"], a: 1, e: "Trouver que = a considera, a crede."}

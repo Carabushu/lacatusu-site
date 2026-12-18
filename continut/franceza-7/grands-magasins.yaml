@@ -1,0 +1,119 @@
+slug: grands-magasins
+titlu: "Je m'informe : le chic à la française"
+eticheta: "Limba franceză · Unitatea 4 · Lecția 10 din 12"
+intrebare: "Un magazin cu cupolă de catedrală și vitrine care se mișcă: ce sunt „les grands magasins” din Paris?"
+intro: "Descoperi **Galeries Lafayette** și **Printemps**, marile magazine de pe boulevard Haussmann, cele cinci **stiluri** preferate de adolescenții de azi și trei creatori francezi care au schimbat moda."
+durata: cam 25 de minute
+descriere: "Marile magazine din Paris (Galeries Lafayette, Printemps), stilurile vestimentare ale adolescenților (urbain, bohème chic, preppy, décontracté, Y2K) și creatori francezi (Chanel, Dior, Yves Saint Laurent), lecție de franceză pentru clasa a VII-a."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O cupolă de sticlă colorată"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M60 300Q60 110 200 90Q340 110 340 300z" fill="#f2c94c"/><g fill="none" stroke="#8e1b5c" stroke-width="5"><path d="M200 90V300M200 90Q120 150 110 300M200 90Q280 150 290 300M200 90Q80 120 62 290M200 90Q320 120 338 290"/><path d="M75 220Q200 180 325 220M66 260Q200 230 334 260M100 160Q200 130 300 160"/></g><rect x="40" y="300" width="320" height="30" fill="#8e1b5c"/><g fill="#3b6fd8" opacity=".55"><path d="M200 90L160 160H240z"/></g></svg>
+ghiceste:
+  intrebare: "Ce atrage, în fiecare decembrie, mulțimi de oameni în fața magazinului Printemps din Paris?"
+  variante: "a) reducerile de 90% · b) vitrinele animate de Crăciun · c) un concert pe acoperiș"
+  raspuns: |
+    **b)** Vitrinele de Crăciun, cu automate și păpuși care se mișcă. Tradiția a început cu automatele din 1910, iar vitrinele au devenit un mic teatru în 1922, după istoria publicată de grupul Printemps.
+sectiuni:
+- id: galeries
+  titlu: "Les Galeries Lafayette"
+  toc: Galeries Lafayette
+  md: |
+    *Les grands magasins* (magazinele universale mari) fac parte din patrimoniul Parisului. Cel mai cunoscut e pe **boulevard Haussmann**, lângă Opera Garnier.
+
+    :::cards
+    **1893** doi veri, Théophile Bader și Alphonse Kahn, deschid un mic magazin de mărunțișuri (*mercerie*) de 70 m² la colțul străzii La Fayette.
+    **1912** se inaugurează magazinul cu **cupola** înaltă de 43 m, cu vitralii în stil neobizantin; decorul e în stil **Art Nouveau**.
+    **azi** e unul dintre cele mai vizitate locuri din Paris; găsești aici *mode, accessoires, produits de beauté, chaussures, épicerie fine*.
+    :::
+
+    :::test
+    Manualul scrie că magazinul *charme par son architecture de style art-déco* și îl numește *le plus grand magasin d'Europe*. La test, răspunzi după text: *l'architecture de style art-déco*.
+    ---
+    Site-ul magazinului și enciclopediile descriu cupola din 1912 ca **Art Nouveau**; stilul **Art Déco** a venit abia la renovarea din 1932. Titlul de „cel mai mare magazin din Europa” e disputat (de exemplu cu KaDeWe din Berlin sau Harrods din Londra), după cum se măsoară suprafața.
+    :::
+
+    [[mini]]
+- id: printemps
+  titlu: "Le Printemps et ses vitrines animées"
+  toc: Printemps
+  md: |
+    **Le Printemps** a fost deschis în **1865**, tot pe boulevard Haussmann, de Jules și Augustine Jaluzot. Azi are **trei clădiri** legate între ele și peste 40 000 m² de spații de vânzare. Fațadele și acoperișurile clădirilor vechi sunt **monument istoric din 1975**.
+
+    Magazinul e celebru pentru **vitrinele animate de Crăciun** (*les vitrines animées*): în fiecare an, câteva săptămâni, păpuși și automate joacă povești în spatele geamurilor.
+
+    Ce au **în comun** cele două magazine (exercițiul din manual): amândouă sunt pe *boulevard Haussmann*, au fost fondate în **secolul al XIX-lea** (1865 și 1893), sunt **monumente istorice** și vând **modă și produse de frumusețe**. Doar stilul arhitectural diferă.
+
+    [[mini]]
+- id: styles
+  titlu: "Les styles des ados"
+  toc: Stilurile
+  md: |
+    | Le style | Ce îl recunoști | Piese tipice |
+    |---|---|---|
+    | *le style urbain* | haine foarte largi, din cultura străzii | *sweat extralarge, pantalon baggy ou cargo, casquette, baskets* |
+    | *le bohème chic* (*boho*) | inspirat de anii '70, lejer, cu motive florale | *robe longue, jupe longue, gilet ample, bandeau fleuri, sac à franges* |
+    | *le style preppy* / *écolier* | ca uniforma școlilor britanice și americane | *jupe plissée ou à carreaux, chemise, pull en V, blazer, cravate à rayures, mocassins* |
+    | *le style décontracté* | simplu, comod, modern | *T-shirt uni, jean, baskets, sac à bandoulière* |
+    | *le style Y2K* | moda anilor 2000 (*Y2K* = anul 2000) | *jean taille basse, top court, mini-jupe, lunettes de soleil fumées* |
+
+    [[lab styles]]
+
+    [[mini]]
+- id: createurs
+  titlu: "Trois créateurs qui ont changé la mode"
+  toc: Creatorii
+  md: |
+    Rubrica *J'explore Internet* din manual îți cere să cauți creatori francezi celebri. Iată trei piese care au „revoluționat” moda:
+
+    :::cards
+    **Coco Chanel** *la petite robe noire* (rochia mică neagră), prezentată în revista Vogue în **1926**: simplă, comodă, purtabilă de oricine.
+    **Christian Dior** *le New Look* (**1947**): talie strânsă și fustă amplă, după anii grei ai războiului.
+    **Yves Saint Laurent** *le smoking* pentru femei (**1966**): costumul de seară, până atunci doar bărbătesc.
+    :::
+
+    :::ro Galeriile Lafayette de pe Calea Victoriei
+    Bucureștiul a avut și el un mare magazin în stil parizian: clădirea de pe **Calea Victoriei**, ridicată în **1928** după planurile arhitectului **Herman Clejan**, a găzduit în perioada interbelică magazinul **Galeries Lafayette**. După naționalizarea din 1948 a primit numele **Magazinul Victoria**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Galeries Lafayette** (1893, boulevard Haussmann): cupola din 1912, înaltă de 43 m."
+- "**Printemps** (1865, boulevard Haussmann): celebru pentru **vitrinele animate** de Crăciun; monument istoric din 1975."
+- "În comun: boulevard Haussmann, secolul al XIX-lea, monumente istorice, modă și frumusețe."
+- "Stiluri: **urbain, bohème chic, preppy / écolier, décontracté, Y2K**."
+- "Creatori: **Chanel** (petite robe noire, 1926), **Dior** (New Look, 1947), **Yves Saint Laurent** (smoking pentru femei, 1966)."
+greseli:
+- ["Galeries Lafayette au fost fondate în secolul XX.", "În **1893** (secolul al XIX-lea); cupola e din 1912."]
+- ["Le style Y2K = stilul anilor '70.", "**Y2K** = anii 2000; anii '70 = *bohème chic*."]
+- ["Le style écolier = haine sport.", "Stilul **preppy**: fustă plisată, cămașă, pulover în V, cravată."]
+- ["Un grand magasin = un magazin înalt.", "Un **magazin universal** mare, cu multe raioane."]
+glosar:
+- [un grand magasin, "magazin universal mare"]
+- [une coupole, "cupolă"]
+- [une vitrine animée, "vitrină cu figuri care se mișcă"]
+- [un créateur de mode, "creator de modă, designer"]
+- [un monument historique, "monument istoric"]
+surse:
+- "Manualul de limba franceză pentru clasa a VII-a, Editura Booklet, Unitatea 4, „Je m'informe: le chic à la française”."
+- "[The Tale of Galeries Lafayette](https://haussmann.galerieslafayette.com/en/culture-and-heritage/) (site-ul magazinului): 1893, cupola din 1912, 43 m, Art Nouveau, vitralii neobizantine."
+- "[Galeries Lafayette](https://en.wikipedia.org/wiki/Galeries_Lafayette) (Wikipedia): renovarea Art Déco din 1932."
+- "[160 Years of History](https://groupe-printemps.com/en/160-years-history) (grupul Printemps): fondarea din 1865, automatele din 1910, vitrinele din 1922, monument istoric 1975."
+- "[Magasin du Printemps, notice Mérimée PA00088988](https://pop.culture.gouv.fr/notice/merimee/PA00088988) (Ministerul Culturii din Franța): fațade și acoperișuri inscrise în 1975."
+- "[Ce a mai rămas din Magazinul Victoria](https://www.wall-street.ro/articol/fashion/ce-a-mai-ramas-din-magazinul-victoria-locul-care-dadea-moda-acum-100-de-ani) (Wall-Street.ro): 1928, Herman Clejan, Galeries Lafayette din București, naționalizarea din 1948."
+- "Chanel 1926: [Time, Style Staple](https://style.time.com/2012/10/15/style-staple-11-iconic-little-black-dresses-through-history/slide/1926-chanel/); Dior 1947: [Dior, The New Look](https://www.dior.com/en_sg/one/the-new-look); Yves Saint Laurent 1966: [Le Smoking](https://en.wikipedia.org/wiki/Le_Smoking) (Wikipedia)."
+linkuri_subsol:
+- [lire-la-mode.html, "Lecția anterioară: Je lis et je comprends"]
+- [defile-de-mode.html, "Lecția următoare: Projet : le défilé de mode"]
+intrebari:
+- {id: "f4j-m1", at: galeries, sec: galeries, t: mcq, q: "Pe ce bulevard se află Galeries Lafayette?", o: ["boulevard Saint-Germain", "boulevard Haussmann", "avenue des Champs-Élysées", "rue de Rivoli"], a: 1, e: "Boulevard Haussmann, lângă Operă."}
+- {id: "f4j-m2", at: galeries, sec: galeries, t: tf, q: "Cupola Galeriilor Lafayette a fost inaugurată în 1912.", a: true, e: "Înaltă de 43 m."}
+- {id: "f4j-m3", at: printemps, sec: printemps, t: mcq, q: "Pentru ce e celebru Printemps?", o: ["parcarea subterană", "vitrinele animate de Crăciun", "cinematograful", "terenul de sport"], a: 1, e: "Les vitrines animées."}
+- {id: "f4j-m4", at: styles, sec: styles, t: mcq, q: "Ce stil e inspirat de moda anilor 2000?", o: ["bohème chic", "Y2K", "preppy", "urbain"], a: 1, e: "Y2K = Year 2000."}
+- {id: "f4j-m5", at: createurs, sec: createurs, t: mcq, q: "Cine a creat „la petite robe noire”?", o: ["Christian Dior", "Coco Chanel", "Yves Saint Laurent", "Théophile Bader"], a: 1, e: "Coco Chanel, 1926."}
+- {id: "f4j-1", at: final, sec: printemps, t: tf, q: "Ambele magazine au fost fondate în secolul al XIX-lea.", a: true, e: "Printemps 1865, Galeries Lafayette 1893."}
+- {id: "f4j-2", at: final, sec: printemps, t: tf, q: "Ambele magazine sunt monumente istorice.", a: true, e: "Caracteristică comună din exercițiul manualului."}
+- {id: "f4j-3", at: final, sec: styles, t: match, q: "Asociază piesa cu stilul.", pairs: [["jupe à carreaux", "le style écolier"], ["sweat extralarge", "le style urbain"], ["robe longue", "le bohème chic"]], e: "Piese tipice fiecărui stil."}
+- {id: "f4j-4", at: final, sec: styles, t: mcq, q: "„Un T-shirt uni, un jean et des baskets” descrie stilul:", o: ["décontracté", "Y2K", "bohème chic", "preppy"], a: 0, e: "Simplu și comod: décontracté."}
+- {id: "f4j-5", at: final, sec: styles, t: mcq, q: "„Une cravate à rayures” ține de stilul:", o: ["urbain", "écolier / preppy", "bohème chic", "Y2K"], a: 1, e: "Ca la uniforma școlară."}
+- {id: "f4j-6", at: final, sec: createurs, t: match, q: "Potrivește creatorul cu piesa.", pairs: [["Christian Dior", "le New Look (1947)"], ["Yves Saint Laurent", "le smoking pour femmes (1966)"], ["Coco Chanel", "la petite robe noire (1926)"]], e: "Trei momente din istoria modei."}
+- {id: "f4j-7", at: final, sec: galeries, t: mcq, q: "Ce se vinde la Galeries Lafayette?", o: ["doar mobilă", "modă, accesorii, produse de frumusețe", "doar cărți", "mașini"], a: 1, e: "Mode et accessoires, produits de beauté…"}
+- {id: "f4j-8", at: final, sec: styles, t: tf, q: "„Lunettes de soleil fumées” sunt un accesoriu tipic stilului Y2K.", a: true, e: "Ochelarii fumurii, moda anilor 2000."}

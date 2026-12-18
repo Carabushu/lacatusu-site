@@ -1,0 +1,40 @@
+<style>#lab-f4i .txt3{font-size:17px;line-height:2.1;background:var(--bg);border-radius:8px;padding:10px 14px;margin:0 0 10px}#lab-f4i .w{font:inherit;font-size:17px;min-height:0;line-height:1.45;padding:0 1px;margin:0;border:0;border-bottom:2px dotted var(--acc);border-radius:3px;background:transparent;color:var(--ink);cursor:pointer}#lab-f4i .w.sel{background:#ffd166;color:#10131a}</style>
+<div class="lab" id="lab-f4i">
+<h3>Laborator: citește, ascultă, verifică</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: textul A</button><button data-m="joc" aria-pressed="false">Provocare: vrai, faux ou on ne sait pas ?</button></div>
+<div data-mod="ex">
+<p class="txt3"></p>
+<div class="fr-bar"><button class="tot">▶ Ascultă tot textul</button><button class="incet">▶ Mai rar</button></div>
+<div class="out" aria-live="polite">Atinge un cuvânt subliniat: îl auzi și vezi traducerea.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f4i'), out = lab.querySelector('[data-mod=ex] .out');
+const T = "Aujourd'hui, je suis à Paris avec mon père. Nous {visitons|vizităm} les Galeries Lafayette, boulevard Haussmann. Le magasin est {immense|imens, foarte mare} : il a sept {étages|etaje} et une {coupole|cupolă} de {verre|sticlă} {magnifique|minunată}. Avec mon {argent de poche|banii de buzunar}, cinquante euros, j'{achète|cumpăr} un T-shirt {à rayures|cu dungi} bleues et une {casquette|șapcă} blanche. Mon père {essaie|probează} trois vestes, mais il {n'achète rien|nu cumpără nimic} : il trouve que les prix sont {trop élevés|prea mari} ! Moi, j'adore faire du shopping, mais je préfère les petites {boutiques|magazine} {de seconde main|la mâna a doua} : c'est {moins cher|mai ieftin} et plus original.";
+const plain = T.replace(/\{([^|}]+)\|[^}]+\}/g, '$1');
+const p = lab.querySelector('.txt3');
+p.innerHTML = FR.esc(T).replace(/\{([^|}]+)\|([^}]+)\}/g, (m, a, b) => `<button class="w" data-t="${b}">${a}</button>`);
+p.querySelectorAll('.w').forEach(b => b.onclick = () => { p.querySelectorAll('.w').forEach(x => x.classList.toggle('sel', x === b)); FR.spune(b.textContent); out.innerHTML = `<b><i>${b.innerHTML}</i></b> = ${b.dataset.t}`; });
+lab.querySelector('.tot').onclick = () => FR.spune(plain);
+lab.querySelector('.incet').onclick = () => FR.spune(plain, 0.7);
+const V = ['Vrai', 'Faux', 'On ne sait pas'];
+const Q = [
+  ["Mara est à Paris avec sa mère.", 1, "Faux: avec son père."],
+  ["Le magasin a sept étages.", 0, "Vrai: il a sept étages."],
+  ["La coupole est en verre.", 0, "Vrai: une coupole de verre."],
+  ["Mara a cent euros.", 1, "Faux: cinquante euros."],
+  ["La casquette coûte dix euros.", 2, "On ne sait pas: le texte ne donne pas le prix."],
+  ["Le père achète une veste.", 1, "Faux: il essaie trois vestes, mais il n'achète rien."],
+  ["Le père trouve les prix trop élevés.", 0, "Vrai."],
+  ["Mara déteste faire du shopping.", 1, "Faux: elle adore faire du shopping."],
+  ["Mara va souvent dans les friperies avec ses copines.", 2, "On ne sait pas: elle préfère les boutiques de seconde main, mais le texte ne parle pas de ses copines."],
+  ["Les boutiques de seconde main sont moins chères.", 0, "Vrai: c'est moins cher."],
+  ["Le T-shirt de Mara est rouge.", 1, "Faux: à rayures bleues."],
+  ["Mara visite aussi la tour Eiffel.", 2, "On ne sait pas: le texte n'en parle pas."]
+].map(([q, a, e]) => ({q: FR.esc(q), o: V, a, fix: 1, e, spune: q}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})});
+}
+</script>

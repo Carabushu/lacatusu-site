@@ -1,0 +1,123 @@
+slug: gouts-preferences
+titlu: "Exprimer ses goûts et ses préférences"
+eticheta: "Limba franceză · Unitatea 4 · Lecția 2 din 12"
+intrebare: "„Îmi place”, „ador”, „nu suport”: câte trepte are gustul în franceză?"
+intro: "Înveți scara gusturilor, de la **J'adore** la **Je déteste**, cum spui ce **preferi** și de ce după aceste verbe vine mereu **le, la, les**, chiar și la negativ."
+durata: cam 25 de minute
+descriere: "J'aime, j'adore, je n'aime pas, je déteste, je préfère pentru clasa a VII-a: exprimarea gusturilor și preferințelor în franceză, articolul hotărât după aimer, verbe transformate în substantive (lire → la lecture), cu audio și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desene: robe, baskets"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><g transform="translate(20 110) scale(1.6)"><path d="M40 8h20v14l-3 8 21 62H22l21-62-3-8z" fill="#e05297"/><path d="M40 30h20" stroke="#a3326a" stroke-width="4"/></g><g transform="translate(220 110) scale(1.6)"><path d="M8 66q4-18 20-20l12 2q10 10 22 12l26 6q8 2 8 10v4H8z" fill="#ecf0f1" stroke="#555" stroke-width="2"/><rect x="8" y="78" width="88" height="8" rx="2" fill="#e74c3c"/><path d="M34 52l10 6M30 58l10 6" stroke="#555" stroke-width="2.5"/></g></svg>
+ghiceste:
+  intrebare: "Cum spui corect „Nu-mi plac fustele”?"
+  variante: "a) Je n'aime pas de jupes. · b) Je n'aime pas les jupes. · c) Je n'aime les jupes pas."
+  raspuns: |
+    **b)** După *aimer, adorer, détester, préférer* folosești articolul **hotărât** (*le, la, les*), chiar și la negativ: *Je n'aime pas **les** jupes.* Regula cu „de” după negație e pentru *avoir, porter, mettre*, nu pentru verbele de gust.
+sectiuni:
+- id: echelle
+  titlu: "L'échelle des goûts"
+  toc: Scara gusturilor
+  md: |
+    De la cel mai mult la cel mai puțin:
+
+    | Expresia | În română |
+    |---|---|
+    | *J'adore cette robe.* | Ador rochia asta. |
+    | *J'aime beaucoup ce pull.* | Îmi place mult puloverul ăsta. |
+    | *J'aime bien les baskets.* | Îmi plac adidașii. |
+    | *Je n'aime pas beaucoup les jupes longues.* | Nu prea îmi plac fustele lungi. |
+    | *Je n'aime pas les robes roses.* | Nu-mi plac rochiile roz. |
+    | *Je n'aime pas du tout les cravates.* | Nu-mi plac deloc cravatele. |
+    | *Je déteste les chemises à carreaux.* | Nu suport cămășile în carouri. |
+
+    Atenție la ordinea cuvintelor la negativ: **ne** stă înaintea verbului, **pas** după el: *Je **n'**aime **pas** du tout…* (ne → **n'** înainte de vocală).
+
+    [[lab echelle]]
+
+    [[mini]]
+- id: preferer
+  titlu: "Je préfère… Ma couleur préférée…"
+  toc: Preferințele
+  md: |
+    Când alegi între două lucruri, folosești verbul *préférer* (a prefera):
+
+    - *Je n'aime pas beaucoup les pantalons, je préfère les jupes.*
+    - *Tu préfères le bleu ou le vert ?* – *Je préfère le vert.*
+    - *Ma couleur préférée, c'est le vert.* / *Mon vêtement préféré, c'est le jean.*
+
+    La *préférer*, accentul se schimbă: *je préf**è**re, tu préf**è**res, il préf**è**re, ils préf**è**rent*, dar *nous préf**é**rons, vous préf**é**rez*.
+
+    Ca să dai și o părere, adaugi *Je trouve que…* (Cred că…) sau întrebi *Qu'en penses-tu ?* (Ce părere ai?). Ca să lauzi o haină pe cineva: *Elle te va très bien !* (Îți vine foarte bine!).
+
+    [[mini]]
+- id: article
+  titlu: "Après aimer : le, la, les ou un verbe"
+  toc: Articolul
+  md: |
+    După verbele de gust (*aimer, adorer, détester, préférer*) urmează:
+
+    :::cards
+    **un substantiv cu le, la, les** *J'aime la musique. Je déteste les bottes.* Chiar și la negativ: *Je n'aime pas le rose.*
+    **un verb la infinitiv** *J'aime lire. Je préfère nager. Je déteste attendre.*
+    :::
+
+    Multe verbe au un **substantiv-pereche**. Exercițiul din manual îți cere să transformi verbul în substantiv:
+
+    | Verbul | Substantivul |
+    |---|---|
+    | *J'aime lire.* | *J'aime la lecture.* |
+    | *J'adore danser.* | *J'adore la danse.* |
+    | *Je préfère nager.* | *Je préfère la nage* (sau *la natation*, sportul). |
+    | *Je n'aime pas jardiner.* | *Je n'aime pas le jardinage.* |
+    | *J'aime peindre.* | *J'aime la peinture.* |
+    | *Je n'aime pas du tout dessiner.* | *Je n'aime pas du tout le dessin.* |
+    | *J'aime chanter.* | *J'aime le chant.* |
+
+    :::box Exemplu rezolvat
+    Completează cu verbul potrivit: „— Regarde la robe grise dans la vitrine. Je l'___ ! — Moi, je n'___ pas le gris, je ___ les couleurs vives.”
+
+    Rezolvare: *Je l'**adore** ! — Moi, je n'**aime** pas le gris, je **préfère** les couleurs vives.* Indiciile: semnul exclamării arată entuziasm (*adorer*); „pas” cere *aimer* la negativ; „les couleurs vives” e alternativa aleasă (*préférer*).
+    :::
+
+    :::ro Cuvinte românești venite din franceză
+    Verbul românesc **a detesta** vine din franceză, din *détester* (și, mai departe, din latină), după DEX. Când înveți *je déteste*, ai deja un „prieten” în română: îl recunoști ușor.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Scara: **j'adore** > **j'aime beaucoup** > **j'aime (bien)** > **je n'aime pas beaucoup** > **je n'aime pas** > **je n'aime pas du tout** > **je déteste**."
+- "**Je préfère** + ce alegi; **Ma couleur préférée, c'est…**"
+- "După aimer, adorer, détester, préférer: **le, la, les** (și la negativ) sau un **infinitiv**."
+- "Verb → substantiv: lire → **la lecture**, danser → **la danse**, nager → **la nage**, jardiner → **le jardinage**, peindre → **la peinture**, dessiner → **le dessin**."
+- "Negația: **ne (n') + verb + pas**."
+greseli:
+- ["Je n'aime pas de robes.", "*Je n'aime pas **les** robes.* (după aimer rămâne articolul hotărât)"]
+- ["Je préfére.", "*Je préf**è**re* (accent grav); doar *nous préférons, vous préférez* păstrează é."]
+- ["J'aime beaucoup = ador.", "*J'aime beaucoup* = îmi place mult; *j'adore* e mai puternic."]
+- ["J'aime la lire.", "*J'aime lire* (infinitiv, fără articol) sau *J'aime la lecture*."]
+glosar:
+- [adorer, "a adora, a-ți plăcea foarte mult"]
+- [détester, "a detesta, a nu suporta"]
+- [préférer, "a prefera"]
+- [ne … pas du tout, "deloc"]
+- [la lecture, "cititul, lectura"]
+- [une vitrine, "o vitrină"]
+surse:
+- "Manualul de limba franceză pentru clasa a VII-a, Editura Booklet, Unitatea 4, „Je pratique: exprimer ses goûts / ses préférences” și „Je vérifie mes savoir-faire”, exercițiul 2."
+- "[Detesta](https://dexonline.ro/definitie/detesta) (dexonline): etimologia din fr. détester."
+linkuri_subsol:
+- [parler-de-mode.html, "Lecția anterioară: Parler de mode"]
+- [comparer-qualites.html, "Lecția următoare: Comparer des qualités"]
+intrebari:
+- {id: "f4b-m1", at: echelle, sec: echelle, t: mcq, q: "Care exprimă cel mai puternic că îți place ceva?", o: ["J'aime bien", "J'adore", "J'aime beaucoup", "Je n'aime pas beaucoup"], a: 1, e: "J'adore e treapta cea mai de sus."}
+- {id: "f4b-m2", at: echelle, sec: echelle, t: mcq, q: "„Nu-mi plac deloc” se spune:", o: ["Je n'aime pas beaucoup", "Je n'aime pas du tout", "Je n'aime du tout pas", "J'aime pas tout"], a: 1, e: "Ne … pas du tout = deloc."}
+- {id: "f4b-m3", at: preferer, sec: preferer, t: mcq, q: "Completează: „Tu ___ le bleu ou le vert ?”", o: ["préférez", "préfères", "préferes", "préfère"], a: 1, e: "Tu préfères, cu è."}
+- {id: "f4b-m4", at: article, sec: article, t: mcq, q: "Care propoziție e corectă?", o: ["Je n'aime pas de bottes.", "Je n'aime pas les bottes.", "Je n'aime pas des bottes.", "Je n'aime pas bottes."], a: 1, e: "După aimer, articolul hotărât rămâne la negativ."}
+- {id: "f4b-m5", at: article, sec: article, t: match, q: "Potrivește verbul cu substantivul.", pairs: [["lire", "la lecture"], ["peindre", "la peinture"], ["jardiner", "le jardinage"]], e: "Substantivele-pereche din exercițiul manualului."}
+- {id: "f4b-1", at: final, sec: echelle, t: tf, q: "„Je déteste les cravates” înseamnă că îți plac mult cravatele.", a: false, e: "Je déteste = nu suport."}
+- {id: "f4b-2", at: final, sec: article, t: mcq, q: "Transformă: „J'adore danser.”", o: ["J'adore la danse.", "J'adore le danseur.", "J'adore danse.", "J'adore de danser."], a: 0, e: "Danser → la danse."}
+- {id: "f4b-3", at: final, sec: article, t: mcq, q: "Transformă: „Je n'aime pas du tout dessiner.”", o: ["… le dessin.", "… la dessine.", "… de dessin.", "… le dessinateur."], a: 0, e: "Dessiner → le dessin."}
+- {id: "f4b-4", at: final, sec: preferer, t: mcq, q: "„Ma couleur ___, c'est le vert.”", o: ["préféré", "préférée", "préfère", "préférer"], a: 1, e: "La couleur e feminin: préférée."}
+- {id: "f4b-5", at: final, sec: echelle, t: match, q: "Potrivește expresia cu traducerea.", pairs: [["J'aime beaucoup", "Îmi place mult"], ["Je n'aime pas beaucoup", "Nu prea îmi place"], ["Je déteste", "Nu suport"]], e: "Treptele scării gusturilor."}
+- {id: "f4b-6", at: final, sec: preferer, t: tf, q: "„Elle te va très bien” înseamnă „Îți vine foarte bine”.", a: true, e: "Aller bien à quelqu'un = a-i veni bine (o haină)."}
+- {id: "f4b-7", at: final, sec: article, t: mcq, q: "Care e corectă?", o: ["J'aime la lire.", "J'aime lire.", "J'aime de lire.", "J'aime à lecture."], a: 1, e: "Aimer + infinitiv fără articol."}
+- {id: "f4b-8", at: final, sec: echelle, t: tf, q: "La negativ, „ne” se scrie „n'” înaintea unei vocale: „Je n'aime pas”.", a: true, e: "Ne → n' înainte de vocală (aime)."}
