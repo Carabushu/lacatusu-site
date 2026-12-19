@@ -94,6 +94,8 @@ sectiuni:
 
     De unde vine formula? Gândește-te la coloana de lichid aflată deasupra unei suprafețe orizontale de arie S, la adâncimea h. Volumul coloanei este V = S · h, masa ei m = ρ · S · h, iar greutatea G = ρ · S · h · g. Împarți greutatea la arie: **p = G / S = ρ · g · h**. Aria se simplifică: de aceea nu contează cât de lat e vasul.
 
+    [[lab coloana]]
+
     :::box Diferența de presiune
     Între două plane orizontale din același lichid, aflate la distanța **Δh** unul de altul: **Δp = ρ · g · Δh**. Diferența de presiune este greutatea „păturii” de lichid dintre ele, împărțită la arie.
     :::

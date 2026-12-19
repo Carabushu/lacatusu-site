@@ -1,0 +1,35 @@
+<div class="lab pasi" id="anim-tub">
+<h3>Animație: experimentul lui Torricelli, pas cu pas</h3>
+<svg viewBox="0 0 400 290" role="img" aria-label="Tubul plin cu mercur e astupat, răsturnat în cuvă, iar coloana coboară până la 76 cm; deasupra rămâne vid, iar aerul care apasă pe cuvă ține coloana">
+<g id="tb-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină, la scară pentru tub (tubul are aproximativ 1 m). Nu repeta experimentul: vaporii de mercur sunt toxici.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('tb-desen'), u = Pasi.unelte(g);
+const t = Pasi.unelte(u.el('g', {'data-p': 'tub', 'data-o': '200 144'}));
+t.el('rect', {x: 189, y: 33, width: 22, height: 225, fill: '#9aa0a8', 'data-p': 'hg', 'data-o': '200 258'});
+t.el('path', {d: 'M186,258 L186,40 Q186,30 200,30 Q214,30 214,40 L214,258', fill: 'none', stroke: '#5b6270', 'stroke-width': 3});
+t.el('rect', {x: 180, y: 255, width: 40, height: 16, rx: 7, fill: '#e0ac69', stroke: '#8a5a2b', 'stroke-width': 2, 'data-p': 'deget'});
+u.el('rect', {x: 112, y: 248, width: 176, height: 30, fill: '#b8bcc4'});
+u.el('path', {d: 'M110,232 L110,280 L290,280 L290,232', fill: 'none', stroke: '#5b6270', 'stroke-width': 3});
+u.el('text', {x: 222, y: 60, 'font-size': 15, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'vid'}, 'vid');
+u.el('line', {x1: 240, y1: 75, x2: 240, y2: 248, stroke: 'currentColor', 'stroke-width': 2, 'data-p': 'h'});
+u.el('line', {x1: 234, y1: 75, x2: 246, y2: 75, stroke: 'currentColor', 'stroke-width': 2, 'data-p': 'h'});
+u.el('text', {x: 250, y: 168, 'font-size': 15, 'font-weight': 700, fill: 'currentColor', 'data-p': 'h'}, 'h = 76 cm');
+[132, 268].forEach(x => u.sageata(x, 192, x, 244, {c: '#0b4f8a', p: 'aer'}));
+u.el('text', {x: 300, y: 214, 'font-size': 14, fill: '#0b4f8a', 'data-p': 'aer'}, 'aerul apasă');
+u.el('text', {x: 20, y: 22, 'font-size': 15, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'f'}, 'p₀ = ρHg · g · h ≈ 101 300 Pa');
+Pasi.porneste(document.getElementById('anim-tub'), {
+  start: {tub: {x: -140, r: 180}, deget: {o: 0}, vid: {o: 0}, h: {o: 0}, aer: {o: 0}, f: {o: 0}},
+  pasi: [
+    { titlu: 'Tubul plin', text: 'Un tub de sticlă lung de aproximativ <b>1 m</b>, închis la un capăt, e umplut complet cu <b>mercur</b>.' },
+    { titlu: 'Astupi și răstorni', text: 'Astupi capătul deschis cu degetul, răstorni tubul și îl bagi cu gura în jos într-o <b>cuvă cu mercur</b>.', fa: {deget: {o: 1}, tub: {x: 0, r: 0, d: 500}} },
+    { titlu: 'Iei degetul', text: 'O parte din mercur curge în cuvă, dar în tub rămâne o coloană de aproximativ <b>76 cm</b>. Deasupra ei e <b>vid</b> (camera barometrică).', fa: {deget: {o: 0}, hg: {sy: 183 / 225, d: 300}, vid: {o: 1, d: 900}, h: {o: 1, d: 900}} },
+    { titlu: 'De ce nu curge tot', text: 'Aerul apasă pe mercurul din cuvă. La baza coloanei, presiunea mercurului e egală cu presiunea aerului: <b>p₀ = ρHg · g · h</b>, cam <b>101 300 Pa</b>.', fa: {aer: {o: 1}, f: {o: 1, d: 300}} },
+  ]
+});
+}
+</script>

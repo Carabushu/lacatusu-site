@@ -1,0 +1,43 @@
+<div class="lab pasi" id="anim-cub">
+<h3>Animație: piatra, dinamometrul și apa dezlocuită</h3>
+<svg viewBox="0 0 400 300" role="img" aria-label="O piatră de 25 N, scufundată într-un vas plin ochi, dezlocuiește 1 litru de apă; dinamometrul arată 15 N, deci forța arhimedică e 10 N, cât greutatea apei dezlocuite">
+<g id="cu-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină. Valorile sunt cele din exemplul rezolvat (cub cu latura de 10 cm, g = 10 N/kg).</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('cu-desen'), u = Pasi.unelte(g);
+u.el('line', {x1: 70, y1: 6, x2: 190, y2: 6, stroke: '#5b6270', 'stroke-width': 5});
+const d = Pasi.unelte(u.el('g', {'data-p': 'jos'}));
+d.el('line', {x1: 130, y1: 6, x2: 130, y2: 14, stroke: '#5b6270', 'stroke-width': 3});
+d.el('rect', {x: 116, y: 14, width: 28, height: 62, rx: 5, fill: '#eef0f3', stroke: '#5b6270', 'stroke-width': 2});
+for (let k = 0; k < 6; k++) d.el('line', {x1: 122, y1: 22 + k * 9, x2: 130, y2: 22 + k * 9, stroke: '#5b6270', 'stroke-width': 1});
+d.el('text', {x: 150, y: 50, 'font-size': 16, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'val'}, '25 N');
+d.el('line', {x1: 130, y1: 76, x2: 130, y2: 100, stroke: '#333', 'stroke-width': 2});
+d.el('rect', {x: 105, y: 100, width: 50, height: 50, fill: '#8a8f99', stroke: '#5b6270', 'stroke-width': 2});
+// vasul plin ochi, cu gura de scurgere
+u.el('rect', {x: 72, y: 170, width: 156, height: 108, fill: '#9ecbea', opacity: .85});
+u.el('path', {d: 'M70,140 L70,280 L230,280 L230,140', fill: 'none', stroke: 'currentColor', 'stroke-width': 3});
+u.el('path', {d: 'M230,166 L264,178 M230,176 L262,186', fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5});
+u.el('path', {d: 'M262,182 Q278,186 286,252', fill: 'none', stroke: '#4a90c2', 'stroke-width': 4, 'stroke-linecap': 'round', 'data-p': 'jet'});
+u.el('rect', {x: 262, y: 236, width: 66, height: 42, fill: '#9ecbea', 'data-p': 'cana', 'data-o': '295 278'});
+u.el('path', {d: 'M258,220 L258,280 L332,280 L332,220', fill: 'none', stroke: 'currentColor', 'stroke-width': 3});
+u.el('text', {x: 295, y: 212, 'text-anchor': 'middle', 'font-size': 14, fill: 'currentColor', 'data-p': 'litru'}, '1 L apă = 10 N');
+u.sageata(162, 228, 162, 188, {c: '#0b4f8a', p: 'FA'});
+u.el('text', {x: 168, y: 214, 'font-size': 15, 'font-weight': 700, fill: '#0b4f8a', 'data-p': 'FA'}, 'FA');
+u.el('text', {x: 222, y: 40, 'font-size': 15, fill: 'currentColor', 'data-p': 'e1'}, 'în aer: G = 25 N');
+u.el('text', {x: 222, y: 64, 'font-size': 15, fill: 'currentColor', 'data-p': 'e2'}, 'în apă: Ga = 15 N');
+u.el('text', {x: 222, y: 92, 'font-size': 15, 'font-weight': 700, fill: '#0b4f8a', 'data-p': 'e3'}, 'FA = 25 − 15 = 10 N');
+Pasi.porneste(document.getElementById('anim-cub'), {
+  start: {jet: {o: 0}, cana: {sy: 0}, litru: {o: 0}, FA: {o: 0}, e2: {o: 0}, e3: {o: 0}},
+  pasi: [
+    { titlu: 'În aer', text: 'Piatra (un cub cu latura de <b>10 cm</b>) atârnă de dinamometru, care arată <b>25 N</b>. Vasul e plin ochi, până la gura de scurgere.' },
+    { titlu: 'O scufunzi', text: 'Cobori piatra în apă. Ea ocupă <b>1 litru</b>, așa că exact 1 litru de apă se varsă în cană: <b>apa dezlocuită</b>.', fa: {jos: {y: 80}, jet: {o: 1, d: 400}, cana: {sy: 1, d: 600}} },
+    { titlu: 'Dinamometrul arată mai puțin', text: 'Sub apă, dinamometrul arată <b>15 N</b>: greutatea aparentă. Apa împinge piatra în sus.', fa: {val: {t: '15 N'}, e2: {o: 1}} },
+    { titlu: 'Legea lui Arhimede', text: 'Forța arhimedică: <b>FA = 25 − 15 = 10 N</b>. Apa din cană: 1 litru, adică 1 kg, deci <b>10 N</b>. Sunt egale: FA = greutatea lichidului dezlocuit.', fa: {FA: {o: 1}, e3: {o: 1, d: 300}, litru: {o: 1, d: 600}} },
+  ]
+});
+}
+</script>

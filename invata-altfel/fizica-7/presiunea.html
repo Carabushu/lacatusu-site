@@ -111,6 +111,48 @@
 <p>Când te scufunzi într-o piscină, simți apăsarea apei pe timpane, din ce în ce mai tare pe măsură ce cobori. De unde vine?</p>
 <div class="cards"><div><b>Presiunea hidrostatică</b>presiunea dintr-un punct al unui lichid aflat în echilibru, datorată <strong>atracției gravitaționale</strong> a Pământului asupra lichidului (la gaze se numește presiune <strong>aerostatică</strong>).</div><div><b>Formula</b>pentru lichide cu densitate constantă: <strong>p = ρ · g · h</strong>, unde ρ = densitatea lichidului, g = accelerația gravitațională, h = adâncimea față de suprafața liberă.</div></div>
 <p>De unde vine formula? Gândește-te la coloana de lichid aflată deasupra unei suprafețe orizontale de arie S, la adâncimea h. Volumul coloanei este V = S · h, masa ei m = ρ · S · h, iar greutatea G = ρ · S · h · g. Împarți greutatea la arie: <strong>p = G / S = ρ · g · h</strong>. Aria se simplifică: de aceea nu contează cât de lat e vasul.</p>
+<div class="lab pasi" id="anim-coloana">
+<h3>Animație: de unde vine p = ρ · g · h</h3>
+<svg viewBox="0 0 400 280" role="img" aria-label="Coloana de lichid de deasupra unei suprafețe S, la adâncimea h, are greutatea ρ · S · h · g; împărțită la S dă presiunea ρ · g · h, care nu depinde de aria aleasă">
+<g id="co-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină, nu la scară.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('co-desen'), u = Pasi.unelte(g);
+u.el('rect', {x: 32, y: 50, width: 176, height: 198, fill: '#bfe0f5'});
+u.el('path', {d: 'M30,30 L30,250 L210,250 L210,30', fill: 'none', stroke: 'currentColor', 'stroke-width': 3});
+u.el('rect', {x: 45, y: 50, width: 150, height: 150, fill: '#0b4f8a', opacity: .18, stroke: '#0b4f8a', 'stroke-width': 1.5, 'stroke-dasharray': '5 4', 'data-p': 'lat'});
+u.el('rect', {x: 95, y: 50, width: 50, height: 150, fill: '#0b4f8a', opacity: .35, stroke: '#0b4f8a', 'stroke-width': 2, 'data-p': 'col'});
+u.el('line', {x1: 95, y1: 200, x2: 145, y2: 200, stroke: '#c1121f', 'stroke-width': 5, 'data-p': 'S'});
+u.el('text', {x: 150, y: 216, 'font-size': 15, 'font-weight': 700, fill: '#c1121f', 'data-p': 'S'}, 'S');
+u.el('circle', {cx: 120, cy: 200, r: 5, fill: '#c1121f', 'data-p': 'pt'});
+u.el('line', {x1: 82, y1: 50, x2: 82, y2: 200, stroke: 'currentColor', 'stroke-width': 2, 'data-p': 'h'});
+u.el('line', {x1: 76, y1: 50, x2: 88, y2: 50, stroke: 'currentColor', 'stroke-width': 2, 'data-p': 'h'});
+u.el('line', {x1: 76, y1: 200, x2: 88, y2: 200, stroke: 'currentColor', 'stroke-width': 2, 'data-p': 'h'});
+u.el('text', {x: 66, y: 130, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'currentColor', 'data-p': 'h'}, 'h');
+u.sageata(120, 120, 120, 186, {c: '#c1121f', p: 'G'});
+u.el('text', {x: 128, y: 160, 'font-size': 15, 'font-weight': 700, fill: '#c1121f', 'data-p': 'G'}, 'G');
+const L = [['f1', 'V = S · h'], ['f2', 'm = ρ · S · h'], ['f3', 'G = ρ · S · h · g'], ['f4', 'p = G / S'], ['f5', 'p = ρ · g · h']];
+L.forEach(([p, t], i) => u.el('text', {x: 226, y: 72 + i * 30, 'font-size': 16, 'font-weight': i === 4 ? 700 : 400, fill: i === 4 ? 'var(--acc)' : 'currentColor', 'data-p': p}, t));
+u.el('text', {x: 226, y: 236, 'font-size': 14, fill: 'currentColor', 'data-p': 'w'}, 'S de 3 ori mai mare:');
+u.el('text', {x: 226, y: 256, 'font-size': 14, fill: 'currentColor', 'data-p': 'w'}, 'G de 3 ori, p la fel');
+Pasi.porneste(document.getElementById('anim-coloana'), {
+  start: {lat: {o: 0}, col: {o: 0}, S: {o: 0}, h: {o: 0}, G: {o: 0}, f1: {o: 0}, f2: {o: 0}, f3: {o: 0}, f4: {o: 0}, f5: {o: 0}, w: {o: 0}},
+  pasi: [
+    { titlu: 'Un punct în lichid', text: 'Cât de tare apasă lichidul în punctul roșu, aflat la adâncimea <b>h</b> sub suprafață?', fa: {h: {o: 1}} },
+    { titlu: 'Coloana de deasupra', text: 'Alegi o suprafață mică <b>S</b> în jurul punctului. Deasupra ei stă o coloană de lichid cu volumul <b>V = S · h</b>.', fa: {col: {o: 1}, S: {o: 1}, f1: {o: 1, d: 300}} },
+    { titlu: 'Greutatea coloanei', text: 'Masa coloanei: <b>m = ρ · V = ρ · S · h</b>. Greutatea ei: <b>G = m · g = ρ · S · h · g</b>. Ea apasă pe suprafața S.', fa: {G: {o: 1}, f2: {o: 1, d: 200}, f3: {o: 1, d: 500}} },
+    { titlu: 'Împarți la arie', text: 'Presiunea e forța împărțită la arie: <b>p = G / S</b>. S apare sus și jos și se simplifică: <b>p = ρ · g · h</b>.', fa: {f4: {o: 1}, f5: {o: 1, d: 500}} },
+    { titlu: 'Aria nu contează', text: 'Cu o suprafață de 3 ori mai mare, coloana are greutatea de 3 ori mai mare, iar presiunea iese <b>la fel</b>. De aceea p depinde doar de ρ, g și h, nu de lățimea vasului.', fa: {lat: {o: 1}, w: {o: 1, d: 300}} },
+  ]
+});
+}
+</script>
+
+
 <div class="box"><h3>Diferența de presiune</h3><p>Între două plane orizontale din același lichid, aflate la distanța <strong>Δh</strong> unul de altul: <strong>Δp = ρ · g · Δh</strong>. Diferența de presiune este greutatea „păturii” de lichid dintre ele, împărțită la arie.</p></div>
 
 <div class="box"><h3>Exemplu rezolvat</h3><p>Un acvariu are apă până la <strong>50 cm</strong>. Cât este presiunea hidrostatică pe fundul lui? (ρ = 1 000 kg/m³, g = 10 N/kg)</p>

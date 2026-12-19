@@ -1,0 +1,42 @@
+<div class="lab pasi" id="anim-ep">
+<h3>Animație: echilibrul și energia potențială</h3>
+<svg viewBox="0 0 400 300" role="img" aria-label="Bila A în fundul unei gropi revine după ce o împingi (echilibru stabil, energie potențială minimă); bila B de pe vârful dealului se rostogolește jos (echilibru instabil, energie potențială maximă)">
+<g id="ep-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină. Energia potențială e măsurată față de cel mai jos nivel (Ep = 0).</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('ep-desen'), u = Pasi.unelte(g);
+const y = x => 160 + 50 * Math.cos(2 * Math.PI * (x - 110) / 180);
+let d = 'M10,300 ';
+for (let x = 10; x <= 390; x += 5) d += `L${x},${y(x).toFixed(1)} `;
+u.el('path', {d: d + 'L390,300 Z', fill: '#8fbf7f', stroke: '#4f7f3f', 'stroke-width': 3});
+u.el('line', {x1: 10, y1: 210, x2: 390, y2: 210, stroke: '#2f4f2f', 'stroke-width': 1.5, 'stroke-dasharray': '6 5'});
+u.el('text', {x: 200, y: 232, 'text-anchor': 'middle', 'font-size': 14, fill: '#1f3f1f'}, 'nivelul cel mai jos: Ep = 0');
+function bila(x, c, n, p) {
+  const b = Pasi.unelte(u.el('g', {'data-p': p}));
+  b.el('circle', {cx: x, cy: y(x) - 13, r: 13, fill: c, stroke: '#fff', 'stroke-width': 2});
+  b.el('text', {x, y: y(x) - 8, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 700, fill: '#fff'}, n);
+}
+bila(110, '#0b4f8a', 'A', 'a');
+bila(200, '#c1121f', 'B', 'b');
+u.el('text', {x: 110, y: 60, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: '#0b4f8a', 'data-p': 'ta'}, 'Ep minimă');
+u.el('text', {x: 110, y: 82, 'text-anchor': 'middle', 'font-size': 14, fill: '#0b4f8a', 'data-p': 'sa'}, 'echilibru stabil');
+u.el('text', {x: 290, y: 60, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: '#c1121f', 'data-p': 'tb'}, 'Ep maximă');
+u.el('text', {x: 290, y: 82, 'text-anchor': 'middle', 'font-size': 14, fill: '#c1121f', 'data-p': 'sb'}, 'echilibru instabil');
+u.el('text', {x: 200, y: 272, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: '#fff', 'data-p': 'regula'}, 'Corpurile ajung singure la Ep minimă.');
+const pa = {x: 80 - 110, y: y(80) - y(110)}, pb = {x: 290 - 200, y: y(290) - y(200)};
+Pasi.porneste(document.getElementById('anim-ep'), {
+  start: {sa: {o: 0}, sb: {o: 0}, regula: {o: 0}},
+  pasi: [
+    { titlu: 'Două echilibre', text: 'Bila <b>A</b> stă în fundul unei gropi, bila <b>B</b> pe vârful unui deal. Amândouă sunt în echilibru: forțele se anulează.' },
+    { titlu: 'Împingi bila A', text: 'Bila A urcă pe marginea gropii: centrul ei de greutate se ridică, deci <b>energia potențială crește</b>.', fa: {a: pa, ta: {t: 'urcă: Ep crește'}} },
+    { titlu: 'A revine', text: 'Bila se întoarce singură în fundul gropii, unde energia potențială e <b>minimă</b>: <b>echilibru stabil</b>.', fa: {a: {x: 0, y: 0}, ta: {t: 'revine: Ep minimă'}, sa: {o: 1}} },
+    { titlu: 'Împingi bila B', text: 'Bila B coboară de pe vârf și nu se mai întoarce: energia ei potențială <b>scade</b>. Pe vârf era <b>maximă</b>: <b>echilibru instabil</b>.', fa: {b: pb, tb: {t: 'coboară: Ep scade'}, sb: {o: 1}} },
+    { titlu: 'Regula', text: 'Amândouă bilele au ajuns jos. Corpurile ajung <b>de la sine</b> în poziția cu <b>energie potențială minimă</b>, adică în echilibru stabil.', fa: {regula: {o: 1}, tb: {t: 'Ep minimă'}} },
+  ]
+});
+}
+</script>

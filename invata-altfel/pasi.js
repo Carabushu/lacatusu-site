@@ -22,6 +22,10 @@
      </script>
    Cheile din start/fa sunt valorile data-p din SVG (același data-p pe mai multe elemente = toate odată).
    Proprietăți: o (opacitate 0–1), x, y (deplasare în unitățile desenului), s (mărire, 1 = normal),
+   sx, sy (mărire doar pe orizontală / verticală: bare care cresc, coloane de lichid, fire care se scurtează;
+   cu data-o la capătul fix; pune vector-effect="non-scaling-stroke" pe linii ca să nu se îngroașe),
+   r (rotire în grade, sens orar; în jurul centrului elementului sau, dacă elementul are data-o="x y",
+   în jurul punctului (x, y) din desen: ex. o pârghie care se rotește în jurul sprijinului),
    f (fill), st (stroke), w (stroke-width), t (textul elementului), d (întârziere în ms, pentru „pe rând”).
    Stările se adună: pasul 3 = start + pasul 1 + pasul 2 + pasul 3. Înapoi și sărituri merg corect oricând.
    Unelte pentru desen (opțional): const u = Pasi.unelte(g) pentru un <g> din SVG; apoi
@@ -32,6 +36,8 @@
      u.puncte({x, y, n: 7, p: 'cl'})  electronii de valență ca puncte în jurul unui simbol (scris Lewis):
         câte unul pe fiecare latură (dreapta, sus, stânga, jos), apoi perechi; numele p-d0…p-d7;
         start: 1…3 rotește ordinea laturilor (ex. start: 3 pune electronul singur al clorului în stânga).
+     u.sageata(x1, y1, x2, y2, {c: '#c1121f', p: 'G', w: 4, o: 'x y'})  săgeată (forță, viteză), ca <g>.
+   Pentru desene în grupuri: Pasi.unelte(alt <g>) desenează în acel grup (ex. un grup care se rotește).
    La „mișcare redusă” schimbările se fac pe loc, fără animație. Fără JavaScript se vede desenul final
    doar dacă autorul îl lasă vizibil în SVG; de aceea pune explicația pașilor și în textul lecției. */
 (function () {
@@ -54,12 +60,14 @@
     el.style.opacity = s.o == null ? '' : s.o;
     const tr = [];
     if (s.x || s.y) tr.push(`translate(${s.x || 0}px,${s.y || 0}px)`);
+    if (s.r) tr.push(`rotate(${s.r}deg)`);
     if (s.s != null && s.s !== 1) tr.push(`scale(${s.s})`);
+    if (s.sx != null || s.sy != null) tr.push(`scale(${s.sx == null ? 1 : s.sx},${s.sy == null ? 1 : s.sy})`);
     el.style.transform = tr.join(' ');
     el.style.fill = s.f || '';
     el.style.stroke = s.st || '';
     el.style.strokeWidth = s.w == null ? '' : s.w;
-    if (s.t != null && el.textContent !== String(s.t)) el.textContent = s.t;
+    if (s.t != null && !el.childElementCount && el.textContent !== String(s.t)) el.textContent = s.t; // doar pe elemente fără copii (un <g> nu-și pierde desenul)
   }
 
   function porneste(lab, cfg) {
@@ -71,6 +79,11 @@
       '<button type="button" data-a="1" aria-label="Pasul următor">▶</button><span class="sp"></span><button type="button" data-play>▶ Redă tot</button>';
     svg.after(txt, nav);
     // valorile inițiale ale textelor schimbate de pași, ca să se poată reveni
+    // pivotul rotirii: data-o="x y" în unitățile desenului
+    svg.querySelectorAll('[data-o]').forEach(el => {
+      const [ox, oy] = el.dataset.o.trim().split(/[\s,]+/);
+      el.style.transformBox = 'view-box'; el.style.transformOrigin = `${ox}px ${oy}px`;
+    });
     const orig = {};
     const chei = new Set([...Object.keys(cfg.start || {}), ...pasi.flatMap(p => Object.keys(p.fa || {}))]);
     chei.forEach(k => svg.querySelectorAll(`[data-p="${k}"]`).forEach((el, j) => { orig[k + '#' + j] = el.textContent; }));
@@ -155,7 +168,18 @@
       }
       return out;
     }
-    return { el, atom, puncte };
+    // săgeată (forță, viteză): u.sageata(x1, y1, x2, y2, {c: culoare, p: 'nume', w: grosime, o: 'x y'}) → <g>
+    function sageata(x1, y1, x2, y2, o = {}) {
+      const c = o.c || 'currentColor', w = o.w || 4, h = 3 * w + 2, lat = 1.8 * w;
+      const a = el('g', { 'data-p': o.p, 'data-o': o.o });
+      const L = Math.hypot(x2 - x1, y2 - y1) || 1, ux = (x2 - x1) / L, uy = (y2 - y1) / L;
+      const bx = x2 - ux * h, by = y2 - uy * h, f = n => n.toFixed(1);
+      const sub = (tag, at) => { const e = el(tag, at); a.appendChild(e); return e; };
+      sub('line', { x1, y1, x2: f(bx), y2: f(by), stroke: c, 'stroke-width': w, 'stroke-linecap': 'round' });
+      sub('polygon', { points: `${x2},${y2} ${f(bx - uy * lat)},${f(by + ux * lat)} ${f(bx + uy * lat)},${f(by - ux * lat)}`, fill: c });
+      return a;
+    }
+    return { el, atom, puncte, sageata };
   }
   window.Pasi = { porneste, unelte };
 })();

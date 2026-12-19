@@ -165,6 +165,49 @@ out.textContent = 'Atinge o noțiune ca să vezi relația ei.'; render();
 <p>G = 250 · 0,002 · 10 = 5 N. FA = 1 000 · 0,002 · 10 = 20 N. Pluta e trasă în sus cu FA și în jos cu G și cu forța resortului: F = FA − G = 20 − 5 = <strong>15 N</strong>.</p>
 <p>Dacă înlocuiești apa cu alcool (790 kg/m³): FA = 790 · 0,002 · 10 = 15,8 N, F = 10,8 N. Raportul alungirilor: 15 / 10,8 ≈ <strong>1,39</strong>.</p></div>
 
+<div class="lab pasi" id="anim-pluta">
+<h3>Animație: pluta ținută sub apă de un resort</h3>
+<svg viewBox="0 0 400 290" role="img" aria-label="O plută de 0,002 m³ sub apă: greutatea 5 N, forța arhimedică 20 N, resortul trage cu 15 N; în alcool forța arhimedică e 15,8 N, iar resortul trage cu 10,8 N">
+<g id="pl-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină; săgețile sunt la scară între ele (3 px = 1 N). Valorile sunt cele din problema combinată.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('pl-desen'), u = Pasi.unelte(g);
+u.el('rect', {x: 62, y: 40, width: 186, height: 228, fill: '#9ecbea', 'data-p': 'lichid'});
+u.el('path', {d: 'M60,20 L60,270 L250,270 L250,20', fill: 'none', stroke: 'currentColor', 'stroke-width': 3});
+u.el('text', {x: 72, y: 258, 'font-size': 15, 'font-weight': 700, fill: '#0b3f6a', 'data-p': 'nume'}, 'apă');
+let z = 'M155,170 ';
+for (let k = 0; k < 8; k++) z += `L${k % 2 ? 143 : 167},${178 + k * 11} `;
+u.el('path', {d: z + 'L155,268', fill: 'none', stroke: '#5b6270', 'stroke-width': 2.5});
+u.el('rect', {x: 115, y: 110, width: 80, height: 60, rx: 4, fill: '#c9a26b', stroke: '#7a5a2b', 'stroke-width': 2});
+u.el('text', {x: 155, y: 145, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 700, fill: '#3b2a10'}, 'plută');
+u.sageata(155, 110, 155, 50, {c: '#0b4f8a', p: 'FA', o: '155 110'});
+u.el('text', {x: 165, y: 66, 'font-size': 15, 'font-weight': 700, fill: '#0b4f8a', 'data-p': 'FAt'}, 'FA');
+u.sageata(125, 170, 125, 185, {c: '#c1121f', p: 'G', w: 3});
+u.el('text', {x: 117, y: 192, 'text-anchor': 'end', 'font-size': 15, 'font-weight': 700, fill: '#c1121f', 'data-p': 'G'}, 'G');
+u.sageata(185, 170, 185, 215, {c: '#2a8a3e', p: 'Fr', o: '185 170'});
+u.el('text', {x: 193, y: 208, 'font-size': 15, 'font-weight': 700, fill: '#2a8a3e', 'data-p': 'Frt'}, 'F');
+u.el('text', {x: 262, y: 80, 'font-size': 15, fill: '#c1121f', 'data-p': 'tG'}, 'G = 5 N');
+u.el('text', {x: 262, y: 108, 'font-size': 15, fill: '#0b4f8a', 'data-p': 'tA'}, 'FA = 20 N');
+u.el('text', {x: 262, y: 136, 'font-size': 15, fill: 'currentColor', 'data-p': 'tR'}, 'F = FA − G');
+u.el('text', {x: 262, y: 160, 'font-size': 15, 'font-weight': 700, fill: '#2a8a3e', 'data-p': 'tR2'}, 'F = 15 N');
+Pasi.porneste(document.getElementById('anim-pluta'), {
+  start: {FA: {o: 0}, FAt: {o: 0}, G: {o: 0}, Fr: {o: 0}, Frt: {o: 0}, tG: {o: 0}, tA: {o: 0}, tR: {o: 0}, tR2: {o: 0}},
+  pasi: [
+    { titlu: 'Pluta', text: 'O bucată de plută (ρ = 250 kg/m³, V = <b>0,002 m³</b>) e legată de fundul vasului cu un resort și ținută complet sub apă.' },
+    { titlu: 'Greutatea', text: '<b>G = ρplută · V · g = 250 · 0,002 · 10 = 5 N</b>, în jos.', fa: {G: {o: 1}, tG: {o: 1}} },
+    { titlu: 'Forța arhimedică', text: 'Pluta dezlocuiește 0,002 m³ de apă: <b>FA = ρapă · V · g = 1 000 · 0,002 · 10 = 20 N</b>, în sus. E de 4 ori mai mare decât greutatea.', fa: {FA: {o: 1}, FAt: {o: 1}, tA: {o: 1}} },
+    { titlu: 'Resortul', text: 'Pluta stă pe loc, deci forțele se echilibrează: FA = G + F. Resortul o trage în jos cu <b>F = FA − G = 20 − 5 = 15 N</b>.', fa: {Fr: {o: 1}, Frt: {o: 1}, tR: {o: 1}, tR2: {o: 1, d: 300}} },
+    { titlu: 'În alcool', text: 'În alcool (790 kg/m³): <b>FA = 790 · 0,002 · 10 = 15,8 N</b>, iar resortul trage cu <b>F = 15,8 − 5 = 10,8 N</b>. Greutatea plutei nu se schimbă.', fa: {lichid: {f: '#dceef8'}, nume: {t: 'alcool'}, FA: {sy: 15.8 / 20}, Fr: {sy: 10.8 / 15}, tA: {t: 'FA = 15,8 N'}, tR2: {t: 'F = 10,8 N'}} },
+  ]
+});
+}
+</script>
+
+
 <div class="mini" data-at="test"></div>
 
 
