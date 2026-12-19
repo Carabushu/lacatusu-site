@@ -84,6 +84,21 @@ sectiuni:
     | elementul are caracter | electropozitiv | electronegativ |
     | elementul este | metal | nemetal |
 
+    :::sortare cedează sau acceptă electroni?
+    nota: Uită-te la electronii de valență: 1, 2 sau 3 se cedează (metal), 5, 6 sau 7 se acceptă (nemetal).
+    cutii: Metal: cedează electroni, ion pozitiv | Nemetal: acceptă electroni, ion negativ
+    - Na (1 e⁻ de valență) | 1 | Cedează 1 electron: Na⁺.
+    - K (1 e⁻ de valență) | 1 | Cedează 1 electron: K⁺.
+    - Mg (2 e⁻ de valență) | 1 | Cedează 2 electroni: Mg²⁺.
+    - Ca (2 e⁻ de valență) | 1 | Cedează 2 electroni: Ca²⁺.
+    - Al (3 e⁻ de valență) | 1 | Cedează 3 electroni: Al³⁺.
+    - Cl (7 e⁻ de valență) | 2 | Acceptă 1 electron: Cl⁻.
+    - F (7 e⁻ de valență) | 2 | Acceptă 1 electron: F⁻.
+    - O (6 e⁻ de valență) | 2 | Acceptă 2 electroni: O²⁻.
+    - S (6 e⁻ de valență) | 2 | Acceptă 2 electroni: S²⁻.
+    - N (5 e⁻ de valență) | 2 | Acceptă 3 electroni: N³⁻.
+    :::
+
     :::test
     Ionii negativi din aer (de pe lângă cascade, după furtună) apar în manual la rubrica „Știai că… ionii negativi te fac pozitiv?”, care te trimite să cauți pe internet efectele lor asupra sănătății.
     ---

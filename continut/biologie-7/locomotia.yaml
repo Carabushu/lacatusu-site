@@ -42,7 +42,52 @@ sectiuni:
   titlu: "Laborator: sortează tot ce ai învățat"
   toc: Laboratorul
   md: |
-    [[lab sortare]]
+    :::sortare pune fiecare lucru la locul lui
+    runda: 12
+    ## Ce fel de os este?
+    cutii: os lung | os lat | os scurt
+    - humerusul | 1
+    - femurul | 1
+    - tibia | 1
+    - omoplatul | 2
+    - sternul | 2
+    - frontalul | 2
+    - vertebra toracală | 3
+    - oasele carpiene | 3
+    ## Ce fel de articulație este?
+    cutii: fixă | semimobilă | mobilă
+    - între oasele cutiei craniene | 1
+    - între corpurile vertebrelor | 2
+    - umărul | 3
+    - cotul | 3
+    - genunchiul | 3
+    ## Ce fel de mușchi este?
+    cutii: striat scheletic | neted | cardiac
+    - bicepsul | 1
+    - croitorul | 1
+    - deltoidul | 1
+    - mușchiul din peretele stomacului | 2
+    - mușchiul din pereții vaselor de sânge | 2
+    - miocardul | 3
+    ## Ce pârghie este?
+    cutii: ordinul I | ordinul II | ordinul III
+    - capul pe coloana vertebrală | 1
+    - ridicarea pe vârfuri | 2
+    - ridicarea unei greutăți în palmă | 3
+    ## Ce fel de mers are?
+    cutii: plantigrad | digitigrad | unguligrad
+    - omul | 1
+    - ursul | 1
+    - câinele | 2
+    - pisica | 2
+    - calul | 3
+    - porcul | 3
+    ## Ce este?
+    cutii: entorsă | luxație | fractură
+    - ligamente întinse forțat, osul rămâne în articulație | 1
+    - capetele osoase ies din articulație | 2
+    - osul e fisurat sau rupt | 3
+    :::
 - id: testul
   titlu: "Cum arată testul din manual"
   toc: Testul
