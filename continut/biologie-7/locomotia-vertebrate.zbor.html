@@ -1,0 +1,55 @@
+<div class="lab pasi" id="anim-lv-zbor">
+<h3>Animație: cum bate o pasăre din aripi</h3>
+<svg viewBox="0 0 400 284" role="img" aria-label="Pasăre văzută din față: oase pneumatice, carena sternală pe care se prind mușchii pectorali, care coboară aripile; zborul ramat și zborul planat">
+<g id="lv-zbor-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Schemă simplificată a unei păsări văzute din față, nu la scară.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('lv-zbor-desen'), u = Pasi.unelte(g);
+const aripa = (k, p) => { // k = -1 stânga, 1 dreapta; pivotul e la umăr
+  const x0 = 200 + k * 26, gr = Pasi.unelte(u.el('g', {'data-p': p, 'data-o': `${x0} 112`}));
+  const X = d => x0 + k * d;
+  gr.el('path', {d: `M${x0} 104 L${X(150)} 96 L${X(170)} 106 L${X(150)} 116 L${X(130)} 128 L${X(100)} 132 L${X(70)} 130 L${X(40)} 126 L${x0} 122Z`, fill: '#d9dde3', stroke: '#5b6270', 'stroke-width': 1.5});
+  [40, 70, 100, 130].forEach(d => gr.el('line', {x1: X(d), y1: 108, x2: X(d), y2: 128, stroke: '#9aa0a6'}));
+  gr.el('line', {x1: x0, y1: 108, x2: X(120), y2: 104, stroke: '#efe6d2', 'stroke-width': 5, 'stroke-linecap': 'round', 'data-p': 'oase'});
+};
+aripa(-1, 'aS'); aripa(1, 'aD');
+u.el('ellipse', {cx: 200, cy: 140, rx: 34, ry: 52, fill: '#e9ecef', stroke: '#5b6270', 'stroke-width': 2});
+u.el('circle', {cx: 200, cy: 72, r: 22, fill: '#e9ecef', stroke: '#5b6270', 'stroke-width': 2});
+u.el('path', {d: 'M194 80 L200 94 L206 80Z', fill: '#e0a800'});
+u.el('circle', {cx: 192, cy: 68, r: 3, fill: '#333'}); u.el('circle', {cx: 208, cy: 68, r: 3, fill: '#333'});
+// mușchii pectorali și carena
+u.el('path', {d: 'M200 120 C180 124 172 112 176 110 C188 112 196 116 200 120Z M200 120 C220 124 228 112 224 110 C212 112 204 116 200 120Z', fill: '#c9524f', 'data-p': 'pect'});
+u.el('path', {d: 'M200 120 C184 140 180 168 196 186 L200 190 L204 186 C220 168 216 140 200 120Z', fill: '#c9524f', 'fill-opacity': .85, 'data-p': 'pect'});
+u.el('path', {d: 'M200 118 L193 150 L200 196 L207 150Z', fill: '#efe6d2', stroke: '#8a7a5a', 'stroke-width': 1.5, 'data-p': 'carena'});
+u.el('text', {x: 200, y: 222, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 700, fill: '#8a7a5a', 'data-p': 'carT'}, 'carena sternală');
+u.el('text', {x: 262, y: 206, 'font-size': 13, 'font-weight': 700, fill: '#c1121f', 'data-p': 'pectT'}, 'mușchii pectorali');
+u.el('line', {x1: 260, y1: 200, x2: 212, y2: 164, stroke: '#c1121f', 'data-p': 'pectT'});
+// secțiune prin os
+const sec = Pasi.unelte(u.el('g', {'data-p': 'sec'}));
+sec.el('circle', {cx: 58, cy: 222, r: 24, fill: '#efe6d2', stroke: '#8a7a5a', 'stroke-width': 2});
+sec.el('circle', {cx: 58, cy: 222, r: 18, fill: '#d7ecf7'});
+[[-6, -5], [7, 4], [-2, 9]].forEach(([dx, dy]) => sec.el('line', {x1: 58 + dx - 8, y1: 222 + dy, x2: 58 + dx + 8, y2: 222 - dy, stroke: '#c9b98a', 'stroke-width': 2}));
+sec.el('text', {x: 58, y: 260, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, 'os de pasăre:');
+sec.el('text', {x: 58, y: 275, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, 'gol, cu aer');
+sec.el('circle', {cx: 342, cy: 222, r: 24, fill: '#efe6d2', stroke: '#8a7a5a', 'stroke-width': 2});
+sec.el('circle', {cx: 342, cy: 222, r: 14, fill: '#e0a050'});
+sec.el('text', {x: 342, y: 260, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, 'os de mamifer:');
+sec.el('text', {x: 342, y: 275, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, 'cu măduvă');
+u.el('text', {x: 200, y: 26, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'zbor'}, '');
+Pasi.porneste(document.getElementById('anim-lv-zbor'), {
+  start: {sec: {o: 0}, carT: {o: 0}, pectT: {o: 0}, pect: {o: .25}},
+  pasi: [
+    { titlu: 'Aripile', text: 'La păsări, <b>membrele anterioare s-au transformat în aripi</b>. <b>Penele</b> formează o suprafață mare de contact cu aerul.', fa: {zbor: {t: ''}} },
+    { titlu: 'Oase pneumatice', text: 'Oasele lungi ale păsării <b>n-au măduvă</b>: sunt umplute cu aer de <b>sacii aerieni</b>, legați de plămâni. Sunt <b>oase pneumatice</b>, iar scheletul e ușor.', fa: {sec: {o: 1}, oase: {st: '#e0a800'}} },
+    { titlu: 'Carena', text: 'Pe stern e o creastă ca o lamă de topor: <b>carena sternală</b>. Pe ea se prind <b>mușchii pectorali</b>, foarte puternici.', fa: {sec: {o: 0}, oase: {st: ''}, carT: {o: 1}, pectT: {o: 1}, pect: {o: 1}, carena: {f: '#ffd166'}} },
+    { titlu: 'Bătaia în jos', text: 'Mușchii pectorali se contractă și <b>coboară aripile</b> cu putere: aerul împinge pasărea în sus și înainte.', fa: {carena: {f: ''}, aS: {r: -28}, aD: {r: 28}, pect: {f: '#a8322f'}, zbor: {t: 'zbor ramat'}} },
+    { titlu: 'Și iar sus', text: 'Aripile urcă, apoi coboară din nou. Zborul cu bătăi din aripi e <b>zborul ramat</b>.', fa: {aS: {r: 30}, aD: {r: -30}, pect: {f: ''}} },
+    { titlu: 'Zborul planat', text: 'Cu <b>aripile întinse și nemișcate</b>, pasărea alunecă prin aer: <b>zborul planat</b> (pelicanii planează mult). Penele cozii sunt <b>cârma</b>.', fa: {aS: {r: 0}, aD: {r: 0}, zbor: {t: 'zbor planat'}} },
+  ]
+});
+}
+</script>

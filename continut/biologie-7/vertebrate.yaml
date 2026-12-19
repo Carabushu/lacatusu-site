@@ -108,15 +108,7 @@ sectiuni:
 
     **Ecolocația** este un mod de **orientare** și de găsire a obiectelor folosit de unele animale (**lilieci, delfini**, câteva păsări). Animalul emite sunete de **frecvență înaltă**, care se lovesc de obiecte și se întorc ca **ecou** (**ultrasunete**), prinse de urechi sau de alți receptori. Așa își găsește drumul și hrana și ocolește obstacolele.
 
-    <figure style="margin:1em 0"><svg viewBox="0 0 400 150" role="img" aria-label="Schema ecolocației: liliacul trimite unde, insecta le reflectă înapoi ca ecou" style="width:100%;height:auto;max-width:560px;display:block;margin:auto">
-    <rect width="400" height="150" rx="10" fill="#1d2b44"/>
-    <path d="M60 75 C46 55 26 52 12 60 C26 66 30 76 26 86 C40 80 50 82 60 90 C66 82 74 80 80 82 C86 80 94 82 100 90 C110 82 120 80 134 86 C130 76 134 66 148 60 C134 52 114 55 100 75 C96 68 90 66 80 66 C70 66 64 68 60 75Z" fill="#e9ecef"/>
-    <g fill="none" stroke="#ffd166" stroke-width="3" stroke-linecap="round"><path d="M160 55 q12 20 0 40"/><path d="M182 48 q16 27 0 54"/><path d="M204 41 q20 34 0 68"/></g>
-    <g fill="none" stroke="#8ecae6" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 6"><path d="M300 60 q-10 15 0 30"/><path d="M278 54 q-14 21 0 42"/></g>
-    <g fill="#e9ecef"><ellipse cx="340" cy="75" rx="12" ry="6"/><path d="M334 71 l-8 -12 l10 8Z M346 71 l8 -12 l-10 8Z"/></g>
-    <text x="190" y="135" fill="#ffd166" font-size="13" text-anchor="middle">strigăt (ultrasunete)</text>
-    <text x="300" y="135" fill="#8ecae6" font-size="13" text-anchor="middle">ecou</text>
-    </svg><figcaption>Desen propriu, simplificat. Cu cât ecoul se întoarce mai repede, cu atât prada e mai aproape.</figcaption></figure>
+    [[lab ecou]]
 
     Strigătele de ecolocație ale liliecilor au frecvențe de la vreo **11 kHz** până peste **200 kHz**, majoritatea peste limita de **20.000 Hz** (20 kHz) a urechii omului: de aceea nu le auzi. Pe lângă lilieci și cetaceele cu dinți (delfini, cașaloți), ecolocația o mai folosesc unele păsări de peșteră și chiar unii **oameni nevăzători**, care fac clicuri cu limba și ascultă ecoul.
 

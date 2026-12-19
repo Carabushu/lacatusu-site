@@ -176,6 +176,51 @@ lab.querySelectorAll('.mod button').forEach(b => b.addEventListener('click', () 
 <p>Mirosul te ajută să <strong>apreciezi calitatea alimentelor și a aerului</strong>, să simți substanțele <strong>urât mirositoare, uneori periculoase</strong>, și pornește <strong>secrețiile digestive</strong> (salivă, suc gastric): de aceea ți se face poftă când miroase a mâncare.</p>
 <p><strong>Excitantul</strong> mirosului este <strong>chimic</strong>: o <strong>substanță odorantă</strong>, adică <strong>volatilă</strong> (în stare de gaz), care ajunge la receptori odată cu <strong>aerul inspirat</strong>. Ca să excite receptorii, ea trebuie mai întâi să <strong>se dizolve în mucus</strong>.</p>
 <ol class="chain"><li>Substanța odorantă intră cu aerul și <strong>se dizolvă în mucus</strong>.</li><li>Excită <strong>celulele receptoare olfactive</strong> (neuronii bipolari), care produc <strong>impulsul nervos</strong>.</li><li><strong>Nervii olfactivi</strong> duc impulsul în <strong>bulbul olfactiv</strong>.</li><li><strong>Tractul olfactiv</strong> îl duce în <strong>aria olfactivă din lobul temporal</strong>.</li><li>Acolo se formează <strong>senzația de miros</strong>.</li></ol>
+
+<div class="lab pasi" id="anim-nas-drum">
+<h3>Animație: drumul unui miros, de la nas la creier</h3>
+<svg viewBox="0 0 400 294" role="img" aria-label="Schemă în pași: substanța odorantă, mucusul, celulele receptoare olfactive, nervii olfactivi, bulbul olfactiv, tractul olfactiv, aria olfactivă din lobul temporal.">
+<g id="nas-drum-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Schemă simplificată, nu la scară. Pașii sunt aceiași cu lista de mai sus.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('nas-drum-desen'), u = Pasi.unelte(g);
+const P = [[68, 70], [200, 70], [332, 70], [332, 162], [200, 162], [68, 162], [68, 254]], S = [["substanța", "odorantă"], ["se dizolvă", "în mucus"], ["celulele", "receptoare"], ["nervii", "olfactivi"], ["bulbul", "olfactiv"], ["tractul", "olfactiv"], ["aria olfactivă", "lobul temporal"]];
+if ("Miroase a pâine caldă…") u.el('text', {x: 200, y: 22, 'text-anchor': 'middle', 'font-size': 14, fill: 'currentColor', 'font-style': 'italic'}, "Miroase a pâine caldă…");
+for (let i = 1; i < P.length; i++) {
+  const [a, b] = [P[i - 1], P[i]];
+  if (a[1] === b[1]) { const s = Math.sign(b[0] - a[0]); u.sageata(a[0] + s * 56, a[1], b[0] - s * 58, b[1], {c: 'var(--acc)', p: 'a' + i, w: 3}); }
+  else u.sageata(a[0], a[1] + 25, b[0], b[1] - 27, {c: 'var(--acc)', p: 'a' + i, w: 3});
+}
+P.forEach(([x, y], i) => {
+  u.el('rect', {x: x - 54, y: y - 24, width: 108, height: 48, rx: 10, fill: 'var(--bg)', stroke: 'var(--acc)', 'stroke-width': 2, 'data-p': 'b' + i});
+  const [r1, r2] = S[i];
+  u.el('text', {x, y: r2 ? y - 3 : y + 5, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 700, fill: 'currentColor', 'data-p': 't' + i}, r1);
+  if (r2) u.el('text', {x, y: y + 14, 'text-anchor': 'middle', 'font-size': 13, fill: 'currentColor', 'data-p': 't' + i}, r2);
+});
+const punct = u.el('circle', {cx: P[0][0], cy: P[0][1] - 24, r: 7, fill: '#e0a800', stroke: '#7a5a00', 'stroke-width': 1.5, 'data-p': 'pt'});
+if ("senzația|de miros!") { const a = P[P.length - 1], b = [200, 254];
+  if (a[1] === b[1]) { const s = Math.sign(b[0] - a[0]); u.sageata(a[0] + s * 56, a[1], b[0] - s * 40, b[1], {c: 'var(--acc)', p: 'jos', w: 3}); }
+  else u.sageata(a[0], a[1] + 25, b[0], b[1] - 20, {c: 'var(--acc)', p: 'jos', w: 3});
+  "senzația|de miros!".split('|').forEach((r, k, all) => u.el('text', {x: b[0], y: b[1] + 6 + (k - (all.length - 1) / 2) * 19, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'jos'}, r)); }
+const start = {pt: {o: 0}, jos: {o: 0}};
+P.forEach((_, i) => { start['b' + i] = {o: .3}; start['t' + i] = {o: .3}; if (i) start['a' + i] = {o: 0}; });
+const pasi = [["Substanța odorantă", "Moleculele <b>volatile</b> ale pâinii intră în nas odată cu <b>aerul inspirat</b>."], ["Se dizolvă în mucus", "Ca să poată excita receptorii, substanța trebuie mai întâi să <b>se dizolve în mucus</b>. De aceea, la guturai, când mucoasa e prea umedă, nu mai simți mirosurile."], ["Celulele receptoare olfactive", "Substanța excită <b>celulele receptoare olfactive</b> (neuroni bipolari), care transformă excitația în <b>impuls nervos</b>."], ["Nervii olfactivi", "Axonii celulelor receptoare formează <b>nervii olfactivi</b>, care trec prin osul etmoid și duc impulsul mai departe."], ["Bulbul olfactiv", "Impulsul ajunge în <b>bulbul olfactiv</b>, chiar deasupra fosei nazale."], ["Tractul olfactiv", "<b>Tractul olfactiv</b> duce impulsul spre scoarța cerebrală."], ["Aria olfactivă", "Impulsul ajunge în <b>aria olfactivă din lobul temporal</b>."], ["Senzația de miros", "Abia aici, în creier, se formează <b>senzația de miros</b>: „Miroase a pâine!” Nasul primește substanța, dar creierul „simte” mirosul."]].map(([titlu, text], k) => {
+  const fa = {};
+  if (k < P.length) {
+    fa['b' + k] = {o: 1, w: 4.5}; fa['t' + k] = {o: 1}; if (k) fa['a' + k] = {o: 1};
+    if (k) fa['b' + (k - 1)] = {w: 2};
+    fa.pt = {o: 1, x: P[k][0] - P[0][0], y: P[k][1] - P[0][1]};
+  } else { fa.jos = {o: 1}; fa.pt = {o: 0}; fa['b' + (P.length - 1)] = {w: 2}; }
+  return {titlu, text, fa};
+});
+Pasi.porneste(document.getElementById("anim-nas-drum"), {start, pasi});
+}
+</script>
+
 <p><strong>Intensitatea</strong> senzației depinde de: <strong>concentrația</strong> substanței, cât de <strong>solubilă</strong> este, <strong>umiditatea</strong> mucoasei, <strong>vârsta</strong> și <strong>starea</strong> organismului. La guturai, mucoasa e prea umedă și nu mai simți mirosurile.</p>
 <p><strong>Adaptarea:</strong> simțul mirosului se adaptează <strong>rapid</strong>: senzația dispare, chiar dacă stimulul rămâne.</p>
 <h3>Tipurile de mirosuri (după manual)</h3>

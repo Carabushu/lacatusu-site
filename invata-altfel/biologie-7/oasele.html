@@ -75,6 +75,59 @@
 <div class="cards"><div><b>Substanțe organice</b>în special <strong>oseina</strong> (cu fibre de <strong>colagen</strong>). Dau oaselor <strong>flexibilitate</strong> (elasticitate).</div><div><b>Substanțe anorganice (minerale)</b><strong>săruri de calciu și de fosfor</strong>. Dau oaselor <strong>duritate</strong>.</div></div>
 <p>Cifrele cerute la test: osul are <strong>20% apă</strong> și <strong>80% substanță uscată</strong>; din substanța uscată, cam <strong>35%</strong> e organică și <strong>65%</strong> anorganică (minerală).</p>
 <div class="box"><h3>Experiment pe care îl faci doar cu un adult: osul ars</h3><p>În manual, un os subțire de pasăre se arde în flacăra unei spirtiere. Oseina (organică) arde cu fum și miros, iar la final rămâne doar partea minerală: un os cenușiu, care se <strong>sfărâmă ușor</strong>. Concluzie: fără oseină, osul își pierde flexibilitatea și devine casant. Varianta fără foc: un os de pui lăsat câteva zile în <strong>oțet</strong> pierde o parte din săruri și devine moale, se poate îndoi. Oțetul dizolvă sărurile minerale; rămâne oseina.</p></div>
+
+<div class="lab pasi" id="anim-os-exp">
+<h3>Animație: osul în oțet și osul ars</h3>
+<svg viewBox="0 0 400 260" role="img" aria-label="Un os lăsat în oțet pierde sărurile minerale, rămâne oseina și se îndoaie; un os ars pierde oseina, rămân sărurile și se sfărâmă">
+<g id="os-exp-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Schemă simplificată. Experimentul cu focul se face doar cu un adult; varianta cu oțetul durează câteva zile.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('os-exp-desen'), u = Pasi.unelte(g);
+const C = '#efe6d2', S = '#8a7a5a';
+const jumatate = (gr, cx, cy, k, pc) => { // jumătatea stângă (k = -1) sau dreaptă (k = 1) a unui os lung
+  const b = Pasi.unelte(gr);
+  b.el('rect', {x: k < 0 ? cx - 46 : cx, y: cy - 7, width: 46, height: 14, fill: C, stroke: S, 'stroke-width': 1.5, 'data-p': pc});
+  b.el('circle', {cx: cx + k * 50, cy: cy - 8, r: 10, fill: C, stroke: S, 'stroke-width': 1.5, 'data-p': pc});
+  b.el('circle', {cx: cx + k * 50, cy: cy + 8, r: 10, fill: C, stroke: S, 'stroke-width': 1.5, 'data-p': pc});
+  b.el('rect', {x: k < 0 ? cx - 46 : cx, y: cy - 5.5, width: 46, height: 11, fill: C, 'data-p': pc});
+};
+// stânga: oțetul
+u.el('rect', {x: 28, y: 46, width: 144, height: 96, rx: 8, fill: '#e8f0d0', 'fill-opacity': .8, stroke: '#7a8a50', 'stroke-width': 2, 'data-p': 'borcan'});
+u.el('text', {x: 100, y: 40, 'text-anchor': 'middle', 'font-size': 12, fill: '#5a6a30', 'data-p': 'borcan'}, 'oțet, câteva zile');
+[[-1, 'osS1'], [1, 'osS2']].forEach(([k, p]) => jumatate(u.el('g', {'data-p': p, 'data-o': '100 96'}), 100, 96, k, p + 'c'));
+// dreapta: focul
+u.el('path', {d: 'M276 150 C266 136 280 128 278 116 C290 124 292 106 300 100 C304 114 318 118 312 134 C322 128 324 140 318 150 Z', fill: '#f4a020', stroke: '#c1121f', 'stroke-width': 1.5, 'data-p': 'foc'});
+[[-1, 'osD1', 0], [1, 'osD2', 0]].forEach(([k, p]) => jumatate(u.el('g', {'data-p': p}), 300, 86, k, 'osDc'));
+u.el('text', {x: 300, y: 40, 'text-anchor': 'middle', 'font-size': 12, fill: '#c1121f', 'data-p': 'foc'}, 'ars în flacără');
+// barele de compoziție (substanța uscată): 35% organice, 65% minerale
+const bara = (x, p) => {
+  u.el('rect', {x: x - 70, y: 168, width: 49, height: 20, fill: '#4a7fd1', 'data-p': p + 'o', 'data-o': `${x - 70} 178`});
+  u.el('rect', {x: x - 21, y: 168, width: 91, height: 20, fill: '#9aa0a6', 'data-p': p + 'm', 'data-o': `${x + 70} 178`});
+};
+bara(100, 'bS'); bara(300, 'bD');
+u.el('text', {x: 200, y: 208, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, 'substanța uscată a osului:');
+u.el('text', {x: 120, y: 226, 'text-anchor': 'end', 'font-size': 12, fill: '#4a7fd1', 'font-weight': 700}, 'oseină ~35%');
+u.el('text', {x: 140, y: 226, 'font-size': 12, fill: '#5b6270', 'font-weight': 700}, 'săruri minerale ~65%');
+u.el('text', {x: 100, y: 250, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 700, fill: '#4a7fd1', 'data-p': 'rezS'}, 'se îndoaie');
+u.el('text', {x: 300, y: 250, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 700, fill: '#5b6270', 'data-p': 'rezD'}, 'se sfărâmă');
+Pasi.porneste(document.getElementById('anim-os-exp'), {
+  start: {borcan: {o: 0}, foc: {o: 0}, rezS: {o: 0}, rezD: {o: 0}},
+  pasi: [
+    { titlu: 'Două oase la fel', text: 'Două oase subțiri, la fel. Substanța lor uscată are cam <b>35% substanțe organice</b> (mai ales <b>oseina</b>, cu fibre de colagen) și <b>65% săruri minerale</b> (de calciu și fosfor).' },
+    { titlu: 'În oțet', text: 'Lași primul os câteva zile în <b>oțet</b>. Oțetul <b>dizolvă sărurile minerale</b>.', fa: {borcan: {o: 1}, bSm: {sx: .05}} },
+    { titlu: 'Se îndoaie', text: 'Rămâne mai ales <b>oseina</b>: osul devine moale și <b>se îndoaie</b>. Deci oseina dă <b>flexibilitate</b>.', fa: {osS1: {r: -22}, osS2: {r: 22}, rezS: {o: 1}} },
+    { titlu: 'În flacără', text: 'Al doilea os e ars de un adult în flacăra unei spirtiere. <b>Oseina arde</b> cu fum și miros; osul devine cenușiu.', fa: {foc: {o: 1}, bDo: {sx: .05}, osDc: {f: '#b8b8b8'}} },
+    { titlu: 'Se sfărâmă', text: 'Rămân doar <b>sărurile minerale</b>: osul e tare, dar <b>casant</b> și se sfărâmă ușor. Deci sărurile dau <b>duritate</b>.', fa: {foc: {o: 0}, osD1: {x: -12, y: 34, r: -35}, osD2: {x: 14, y: 40, r: 50, d: 150}, rezD: {o: 1}} },
+    { titlu: 'Împreună', text: 'Un os viu are <b>amândouă</b>: e și <b>flexibil</b> (oseina), și <b>dur</b> (sărurile). De aceea rezistă la lovituri fără să se rupă ușor.', fa: {osS1: {r: 0}, osS2: {r: 0}, borcan: {o: 0}, bSm: {sx: 1}, bDo: {sx: 1}, osD1: {x: 0, y: 0, r: 0}, osD2: {x: 0, y: 0, r: 0}, osDc: {f: ''}} },
+  ]
+});
+}
+</script>
+
 <p><strong>Oasele sunt organe vii</strong>: au <strong>vase de sânge</strong> și <strong>nervi</strong>, cresc și se refac după o fractură. Exact asta trebuie să scrii la test când ți se cere „de ce oasele sunt organe vii”.</p>
 <div class="mini" data-at="compozitie"></div>
 

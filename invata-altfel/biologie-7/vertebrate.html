@@ -109,15 +109,42 @@
 <p><strong>Rezolvare:</strong> Balena e un mamifer care s-a adaptat la <strong>viața în apă</strong>, la fel ca peștii. Apa ține ochiul umed, deci <strong>glandele lacrimale lipsesc</strong>. În apă corneea nu mai ajută la strângerea razelor, așa că, la fel ca la pești, <strong>cristalinul e rotund</strong> și face aproape toată treaba, iar <strong>corneea e turtită</strong>. Mediu asemănător → organe asemănătoare.</p></div>
 <h3>Ecolocația</h3>
 <p><strong>Ecolocația</strong> este un mod de <strong>orientare</strong> și de găsire a obiectelor folosit de unele animale (<strong>lilieci, delfini</strong>, câteva păsări). Animalul emite sunete de <strong>frecvență înaltă</strong>, care se lovesc de obiecte și se întorc ca <strong>ecou</strong> (<strong>ultrasunete</strong>), prinse de urechi sau de alți receptori. Așa își găsește drumul și hrana și ocolește obstacolele.</p>
-<figure style="margin:1em 0"><svg viewBox="0 0 400 150" role="img" aria-label="Schema ecolocației: liliacul trimite unde, insecta le reflectă înapoi ca ecou" style="width:100%;height:auto;max-width:560px;display:block;margin:auto">
-<rect width="400" height="150" rx="10" fill="#1d2b44"/>
-<path d="M60 75 C46 55 26 52 12 60 C26 66 30 76 26 86 C40 80 50 82 60 90 C66 82 74 80 80 82 C86 80 94 82 100 90 C110 82 120 80 134 86 C130 76 134 66 148 60 C134 52 114 55 100 75 C96 68 90 66 80 66 C70 66 64 68 60 75Z" fill="#e9ecef"/>
-<g fill="none" stroke="#ffd166" stroke-width="3" stroke-linecap="round"><path d="M160 55 q12 20 0 40"/><path d="M182 48 q16 27 0 54"/><path d="M204 41 q20 34 0 68"/></g>
-<g fill="none" stroke="#8ecae6" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 6"><path d="M300 60 q-10 15 0 30"/><path d="M278 54 q-14 21 0 42"/></g>
-<g fill="#e9ecef"><ellipse cx="340" cy="75" rx="12" ry="6"/><path d="M334 71 l-8 -12 l10 8Z M346 71 l8 -12 l-10 8Z"/></g>
-<text x="190" y="135" fill="#ffd166" font-size="13" text-anchor="middle">strigăt (ultrasunete)</text>
-<text x="300" y="135" fill="#8ecae6" font-size="13" text-anchor="middle">ecou</text>
-</svg><figcaption>Desen propriu, simplificat. Cu cât ecoul se întoarce mai repede, cu atât prada e mai aproape.</figcaption></figure>
+<div class="lab pasi" id="anim-ve-ecou">
+<h3>Animație: ecolocația liliacului</h3>
+<svg viewBox="0 0 400 170" role="img" aria-label="Liliacul trimite ultrasunete, ele se lovesc de o insectă și se întorc ca ecou; cu cât insecta e mai aproape, cu atât ecoul se întoarce mai repede">
+<g id="ve-ecou-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen propriu, simplificat, nu la scară. Cu cât ecoul se întoarce mai repede, cu atât prada e mai aproape.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('ve-ecou-desen'), u = Pasi.unelte(g);
+u.el('rect', {width: 400, height: 170, rx: 10, fill: '#1d2b44'});
+u.el('path', {d: 'M60 75 C46 55 26 52 12 60 C26 66 30 76 26 86 C40 80 50 82 60 90 C66 82 74 80 80 82 C86 80 94 82 100 90 C110 82 120 80 134 86 C130 76 134 66 148 60 C134 52 114 55 100 75 C96 68 90 66 80 66 C70 66 64 68 60 75Z', fill: '#e9ecef'});
+const unda = Pasi.unelte(u.el('g', {'data-p': 'unda', fill: 'none', stroke: '#ffd166', 'stroke-width': 3, 'stroke-linecap': 'round'}));
+['M160 55 q12 20 0 40', 'M176 49 q16 26 0 52'].forEach(d => unda.el('path', {d}));
+const ecou = Pasi.unelte(u.el('g', {'data-p': 'ecou', fill: 'none', stroke: '#8ecae6', 'stroke-width': 3, 'stroke-linecap': 'round', 'stroke-dasharray': '4 6'}));
+['M318 60 q-10 15 0 30', 'M302 54 q-14 21 0 42'].forEach(d => ecou.el('path', {d}));
+const ins = Pasi.unelte(u.el('g', {'data-p': 'ins', fill: '#e9ecef'}));
+ins.el('ellipse', {cx: 340, cy: 75, rx: 12, ry: 6}); ins.el('path', {d: 'M334 71 l-8 -12 l10 8Z M346 71 l8 -12 l-10 8Z'});
+const ecou2 = Pasi.unelte(u.el('g', {'data-p': 'ecou2', fill: 'none', stroke: '#8ecae6', 'stroke-width': 3, 'stroke-linecap': 'round', 'stroke-dasharray': '4 6'}));
+['M200 60 q-10 15 0 30', 'M184 54 q-14 21 0 42'].forEach(d => ecou2.el('path', {d}));
+u.el('text', {x: 200, y: 130, 'text-anchor': 'middle', 'font-size': 14, fill: '#ffd166', 'data-p': 't1'}, 'strigăt: ultrasunete');
+u.el('text', {x: 200, y: 130, 'text-anchor': 'middle', 'font-size': 14, fill: '#8ecae6', 'data-p': 't2'}, 'ecoul se întoarce: insecta e departe');
+u.el('text', {x: 200, y: 130, 'text-anchor': 'middle', 'font-size': 14, fill: '#8ecae6', 'data-p': 't3'}, 'ecou mai rapid: insecta e aproape!');
+u.el('text', {x: 200, y: 156, 'text-anchor': 'middle', 'font-size': 12, fill: '#e9ecef', 'data-p': 't4'}, 'cele mai multe sunt peste 20 000 Hz: tu nu le auzi');
+Pasi.porneste(document.getElementById('anim-ve-ecou'), {
+  start: {unda: {o: 0}, ecou: {o: 0}, ecou2: {o: 0}, t1: {o: 0}, t2: {o: 0}, t3: {o: 0}, t4: {o: 0}},
+  pasi: [
+    { titlu: 'Strigătul', text: 'Liliacul zboară noaptea și emite sunete de <b>frecvență foarte înaltă</b>: <b>ultrasunete</b>.', fa: {unda: {o: 1}, t1: {o: 1}, t4: {o: 1}} },
+    { titlu: 'Spre insectă', text: 'Undele pleacă prin aer și <b>se lovesc de obiectele</b> din cale: aici, o insectă.', fa: {unda: {x: 130, o: .9}} },
+    { titlu: 'Ecoul', text: 'Undele se întorc ca <b>ecou</b> spre liliac, care îl prinde cu <b>pavilioanele mari</b> ale urechilor.', fa: {unda: {o: 0}, ecou: {o: 1, x: -90}, t1: {o: 0}, t2: {o: 1}, t4: {o: 0}} },
+    { titlu: 'Prada se apropie', text: 'După cât de repede vine ecoul, liliacul își dă seama <b>cât de departe</b> e insecta. Când e mai aproape, ecoul se întoarce <b>mai repede</b>. Așa își găsește hrana și ocolește obstacolele.', fa: {ecou: {o: 0}, ins: {x: -110}, ecou2: {o: 1, x: -16}, t2: {o: 0}, t3: {o: 1}} },
+  ]
+});
+}
+</script>
 
 <p>Strigătele de ecolocație ale liliecilor au frecvențe de la vreo <strong>11 kHz</strong> până peste <strong>200 kHz</strong>, majoritatea peste limita de <strong>20.000 Hz</strong> (20 kHz) a urechii omului: de aceea nu le auzi. Pe lângă lilieci și cetaceele cu dinți (delfini, cașaloți), ecolocația o mai folosesc unele păsări de peșteră și chiar unii <strong>oameni nevăzători</strong>, care fac clicuri cu limba și ascultă ecoul.</p>
 <div class="mini" data-at="mamifere"></div>

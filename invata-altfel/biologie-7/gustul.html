@@ -193,6 +193,58 @@ lab.querySelectorAll('.zone').forEach(g => {
 <li>Impulsul trece în <b>dendritele neuronilor</b>. Prelungirile lor formează <b>nervii gustativi</b>.</li>
 <li>Nervii gustativi duc impulsul la <b>aria gustativă din lobul parietal</b>, unde se formează <b>senzația de gust</b>.</li>
 </ol>
+
+<div class="lab pasi" id="anim-g-mugure">
+<h3>Animație: zahărul, de pe limbă până în nervul gustativ</h3>
+<svg viewBox="0 0 400 280" role="img" aria-label="Moleculele de zahăr se dizolvă în salivă, intră prin porul gustativ, ating cilii celulelor receptoare, iar impulsul nervos pleacă pe nervii gustativi spre creier">
+<g id="g-mug-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Schemă simplificată, nu la scară: un singur mugure gustativ, mult mărit; moleculele sunt desenate uriaș.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('g-mug-desen'), u = Pasi.unelte(g);
+u.el('rect', {x: 0, y: 44, width: 400, height: 26, fill: '#d7ecf7'});
+u.el('text', {x: 394, y: 62, 'text-anchor': 'end', 'font-size': 12, fill: '#0b4f8a'}, 'salivă');
+u.el('path', {d: 'M0 70 H190 V96 H210 V70 H400 V100 H0Z', fill: '#f6c9ce'});
+u.el('text', {x: 8, y: 90, 'font-size': 12, fill: '#8a1c26'}, 'suprafața limbii');
+u.el('text', {x: 262, y: 90, 'font-size': 12, fill: '#8a1c26', 'data-p': 'porT'}, '← porul gustativ');
+// mugurele
+u.el('path', {d: 'M150 100 C130 150 140 210 200 230 C260 210 270 150 250 100Z', fill: '#fde2e4', stroke: '#c1121f', 'stroke-width': 2});
+u.el('path', {d: 'M156 108 C150 160 160 200 190 220 L194 214 C172 190 166 150 172 108Z M244 108 C250 160 240 200 210 220 L206 214 C228 190 234 150 228 108Z', fill: '#e9eef5', stroke: '#0b4f8a', 'stroke-width': 1.2});
+[[184, 'c1'], [216, 'c2']].forEach(([x]) => u.el('path', {d: `M${x - 10} 112 C${x - 12} 160 ${x - 6} 200 ${x} 216 C${x + 6} 200 ${x + 12} 160 ${x + 10} 112Z`, fill: '#f8b4bc', stroke: '#c1121f', 'stroke-width': 1.5, 'data-p': 'rec'}));
+u.el('path', {d: 'M180 112 L194 80 M188 112 L198 80 M212 112 L206 80 M220 112 L202 80', stroke: '#0b4f8a', 'stroke-width': 2, 'data-p': 'cili'});
+u.el('text', {x: 262, y: 150, 'font-size': 12, fill: '#c1121f'}, 'celule receptoare');
+u.el('text', {x: 8, y: 150, 'font-size': 12, fill: '#0b4f8a'}, 'celule de susținere');
+// fibrele nervoase
+u.el('path', {d: 'M184 216 C184 240 196 246 200 268 M216 216 C216 240 204 246 200 268', fill: 'none', stroke: '#d4a017', 'stroke-width': 3});
+u.el('text', {x: 212, y: 262, 'font-size': 12, fill: '#a07800', 'font-weight': 700}, 'nervii gustativi → creier');
+// moleculele de zahăr
+const M = [[60, 22], [74, 14], [86, 24], [100, 14], [112, 24], [126, 16]];
+const diz = [[40, 57], [96, 52], [150, 60], [250, 54], [300, 60], [330, 52]];
+const por = [[40, 57], [194, 66], [200, 84], [206, 66], [300, 60], [330, 52]];
+u.el('rect', {x: 52, y: 4, width: 84, height: 30, rx: 4, fill: 'none', stroke: '#8a6d00', 'stroke-dasharray': '3 3', 'data-p': 'cub'});
+u.el('text', {x: 146, y: 24, 'font-size': 12, fill: 'currentColor', 'data-p': 'cub'}, 'zahăr');
+M.forEach(([x, y], i) => u.el('circle', {cx: x, cy: y, r: 5.5, fill: '#8a5a2b', stroke: '#fff', 'stroke-width': 1, 'data-p': 'm' + i}));
+u.el('circle', {cx: 200, cy: 222, r: 7, fill: '#ffd23f', stroke: '#8a6d00', 'stroke-width': 1.5, 'data-p': 'imp'});
+u.el('text', {x: 330, y: 230, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'dulce'}, '„Dulce!”');
+const mut = pos => Object.fromEntries(M.map(([x, y], i) => ['m' + i, {x: pos[i][0] - x, y: pos[i][1] - y, d: i * 80}]));
+Pasi.porneste(document.getElementById('anim-g-mugure'), {
+  start: {imp: {o: 0}, dulce: {o: 0}},
+  pasi: [
+    { titlu: 'Substanța sapidă', text: 'Pui pe limbă un pic de <b>zahăr</b>: o <b>substanță sapidă</b> (cu gust). Stimulul gustului e <b>chimic</b>.' },
+    { titlu: 'Se dizolvă în salivă', text: 'Zahărul <b>se dizolvă în salivă</b>: moleculele lui se împrăștie. Pe o limbă complet uscată, zahărul abia s-ar simți.', fa: {...mut(diz), cub: {o: 0}} },
+    { titlu: 'Prin porul gustativ', text: 'Câteva molecule intră prin <b>porul gustativ</b> și ating <b>cilii</b> celulelor receptoare.', fa: mut(por) },
+    { titlu: 'Impulsul nervos', text: 'Apare <b>excitația</b>, iar celula receptoare produce <b>impulsul nervos</b>.', fa: {rec: {f: '#f07a8a'}, cili: {w: 3}, imp: {o: 1}} },
+    { titlu: 'Nervii gustativi', text: 'Impulsul trece în <b>dendritele neuronilor</b>, ale căror prelungiri formează <b>nervii gustativi</b>.', fa: {rec: {f: ''}, cili: {w: 2}, imp: {y: 42, o: 0}} },
+    { titlu: 'Aria gustativă', text: 'Nervii duc impulsul la <b>aria gustativă din lobul parietal</b>. Abia acolo se formează <b>senzația de gust</b>: dulce!', fa: {dulce: {o: 1}} },
+  ]
+});
+}
+</script>
+
+
 <div class="box"><h3>Exemplu rezolvat: unde e problema?</h3>
 <p><i>Un om are mugurii gustativi sănătoși, dar aria gustativă îi este lezată. Simte gustul?</i></p>
 <p><b>Nu.</b> Receptorii produc impulsul nervos, iar nervii îl transmit, dar senzația de gust se formează doar în creier, în aria gustativă. Fără ea, mesajul ajunge, dar nu e „citit”. La test, gândește lanțul pas cu pas și caută veriga ruptă.</p></div>

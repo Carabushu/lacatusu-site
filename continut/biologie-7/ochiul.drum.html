@@ -1,0 +1,63 @@
+<div class="lab pasi" id="anim-oc-drum">
+<h3>Animație: de la lumină la senzația de văz</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Lumina de la un copac trece prin mediile transparente ale ochiului, formează pe retină o imagine răsturnată și mai mică, iar impulsul nervos merge pe nervul optic până la aria vizuală din lobul occipital">
+<g id="oc-drum-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Schemă simplificată, nu la scară: ochiul și creierul sunt văzute din profil (privirea spre stânga).</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('oc-drum-desen'), u = Pasi.unelte(g);
+const copac = (x, y, h, sus, p) => { // copac cu vârful în sus (sus = 1) sau răsturnat (sus = -1); y = baza
+  const k = h / 60, gr = u.el('g', {'data-p': p});
+  Pasi.unelte(gr).el('rect', {x: x - 3 * k, y: sus > 0 ? y - 24 * k : y, width: 6 * k, height: 24 * k, fill: '#7a5a2b'});
+  Pasi.unelte(gr).el('circle', {cx: x, cy: y - sus * 40 * k, r: 20 * k, fill: '#2a8a3e'});
+  return gr;
+};
+// creierul (sus, dreapta) cu lobul occipital în spate
+u.el('path', {d: 'M222 92 C222 46 270 30 310 32 C350 34 388 54 388 92 C388 128 356 142 316 140 C280 140 262 146 244 134 C228 124 222 110 222 92Z', fill: 'var(--bg)', stroke: '#b0627a', 'stroke-width': 2});
+u.el('path', {d: 'M346 38 C372 48 388 66 388 92 C388 116 372 132 350 138 C360 106 360 72 346 38Z', fill: '#f4c2cf', stroke: '#b0627a', 'stroke-width': 2, 'data-p': 'occ'});
+u.el('text', {x: 286, y: 70, 'text-anchor': 'middle', 'font-size': 14, fill: 'currentColor'}, 'creierul');
+u.el('text', {x: 396, y: 20, 'text-anchor': 'end', 'font-size': 13, fill: '#b0627a', 'font-weight': 700, 'data-p': 'occT'}, 'aria vizuală (lobul occipital)');
+// nervul optic
+u.el('line', {x1: 200, y1: 188, x2: 352, y2: 112, stroke: '#d4a017', 'stroke-width': 5, 'stroke-linecap': 'round', 'data-p': 'nerv'});
+u.el('text', {x: 262, y: 194, 'font-size': 13, fill: '#a07800', 'font-weight': 700, 'data-p': 'nervT'}, 'nervul optic');
+// globul ocular
+const C = [142, 188], R = 58;
+u.el('circle', {cx: C[0], cy: C[1], r: R, fill: '#eef3f8', stroke: '#5b6270', 'stroke-width': 2});
+u.el('path', {d: `M${C[0] - 50} ${C[1] - 30} Q${C[0] - 76} ${C[1]} ${C[0] - 50} ${C[1] + 30}`, fill: '#d8ecf7', stroke: '#5b6270', 'stroke-width': 2});
+u.el('ellipse', {cx: 104, cy: C[1], rx: 8, ry: 24, fill: '#cfe6f5', stroke: '#0b4f8a', 'stroke-width': 1.5});
+const ret = (a) => [C[0] + R * Math.cos(a), C[1] + R * Math.sin(a)];
+const [r1, r2] = [ret(-1.0), ret(1.0)];
+u.el('path', {d: `M${r1[0].toFixed(1)} ${r1[1].toFixed(1)} A${R} ${R} 0 0 1 ${r2[0].toFixed(1)} ${r2[1].toFixed(1)}`, fill: 'none', stroke: '#c1121f', 'stroke-width': 4, 'data-p': 'ret'});
+u.el('text', {x: 142, y: 122, 'text-anchor': 'middle', 'font-size': 13, fill: 'currentColor'}, 'ochiul');
+u.el('text', {x: 196, y: 250, 'font-size': 13, fill: '#c1121f', 'font-weight': 700, 'data-p': 'retT'}, 'retina');
+// copacul și razele
+copac(34, 218, 62, 1, 'obj');
+const raze = [[[34, 157], [84, 170], [104, 178], [197, 207]], [[34, 214], [84, 205], [104, 198], [197, 170]]];
+raze.forEach((r, i) => {
+  u.el('polyline', {points: r.slice(0, 2).map(p => p.join(',')).join(' '), fill: 'none', stroke: '#e0a800', 'stroke-width': 2, 'data-p': 'raza1'});
+  u.el('polyline', {points: r.slice(1).map(p => p.join(',')).join(' '), fill: 'none', stroke: '#e0a800', 'stroke-width': 2, 'data-p': 'raza2'});
+});
+u.el('text', {x: 6, y: 140, 'font-size': 12, fill: 'currentColor', 'data-p': 'objT'}, 'obiectul');
+copac(188, 174, 30, -1, 'img');
+u.el('text', {x: 104, y: 264, 'text-anchor': 'middle', 'font-size': 12, fill: '#0b4f8a', 'data-p': 'medT'}, 'medii transparente');
+// impulsul și imaginea „întoarsă”
+u.el('circle', {cx: 200, cy: 188, r: 8, fill: '#ffd23f', stroke: '#8a6d00', 'stroke-width': 1.5, 'data-p': 'imp'});
+copac(300, 124, 40, 1, 'final');
+u.el('text', {x: 300, y: 236, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'finT'}, 'Văd un copac, drept!');
+Pasi.porneste(document.getElementById('anim-oc-drum'), {
+  start: {raza1: {o: 0}, raza2: {o: 0}, img: {o: 0}, imp: {o: 0}, final: {o: 0}, finT: {o: 0}, medT: {o: 0}, retT: {o: 0}, nervT: {o: .25}, nerv: {o: .25}, occT: {o: .25}, occ: {f: 'var(--bg)'}},
+  pasi: [
+    { titlu: 'Lumina', text: 'Lumina pleacă de la <b>obiect</b> (un copac) și ajunge la ochi, mai întâi la <b>cornee</b>.', fa: {raza1: {o: 1}} },
+    { titlu: 'Mediile transparente', text: 'Razele trec prin <b>cornee, umoarea apoasă, cristalin și umoarea sticloasă</b>. La fiecare trecere se <b>refractă</b> (își schimbă direcția) și se strâng spre retină.', fa: {raza2: {o: 1}, medT: {o: 1}} },
+    { titlu: 'Imaginea pe retină', text: 'Pe retină, în <b>pata galbenă</b>, apare o imagine <b>reală, răsturnată și mai mică</b> decât obiectul. Copacul stă acum cu vârful în jos!', fa: {img: {o: 1}, retT: {o: 1}} },
+    { titlu: 'Impulsul nervos', text: 'Pigmenții din <b>conuri și bastonașe</b> absorb lumina, iar fotoreceptorii transformă excitația în <b>impuls nervos</b>.', fa: {imp: {o: 1}, ret: {w: 7}} },
+    { titlu: 'Nervul optic', text: 'Axonii neuronilor din retină formează <b>nervul optic</b>, care duce impulsul spre creier.', fa: {nerv: {o: 1}, nervT: {o: 1}, imp: {x: 152, y: -76}, ret: {w: 4}} },
+    { titlu: 'Aria vizuală', text: 'Impulsul ajunge în <b>aria vizuală din lobul occipital</b>, în spatele creierului (nu în frunte, cum ai crede).', fa: {occ: {f: ''}, occT: {o: 1}, imp: {o: 0}} },
+    { titlu: 'Senzația de văz', text: 'Aici se formează <b>senzația de văz</b>. Imaginile celor doi ochi se unesc într-una singură, iar creierul o „întoarce”: vezi copacul <b>drept</b>.', fa: {final: {o: 1}, finT: {o: 1}} },
+  ]
+});
+}
+</script>

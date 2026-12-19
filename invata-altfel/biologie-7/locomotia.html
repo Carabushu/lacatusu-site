@@ -144,6 +144,51 @@ lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => 
 4. Substanța organică: 35% din 9,6 kg = 9,6 × 35 : 100 = <strong>3,36 kg</strong> (iar sărurile minerale: 9,6 − 3,36 = <strong>6,24 kg</strong>).</p>
 <p><strong>O cerință în plus, ca în manual:</strong> câtă apă e în schelet? 12 − 9,6 = <strong>2,4 kg</strong>.</p></div>
 
+<div class="lab pasi" id="anim-rl-problema">
+<h3>Animație: problema cu oasele, desenată</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Benzi care se împart: corpul de 60 kg, scheletul de 12 kg, substanța uscată de 9,6 kg și apa de 2,4 kg, substanța organică de 3,36 kg și sărurile minerale de 6,24 kg">
+<g id="rl-pr-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Prima bandă e la altă scară decât celelalte (scheletul e „mărit” ca să se vadă împărțirile). Datele sunt cele din exemplul rezolvat.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('rl-pr-desen'), u = Pasi.unelte(g);
+const X = 70, W = 320; // banda întreagă
+const banda = (x, y, w, c, t1, p, alb) => {
+  u.el('rect', {x, y, width: w, height: 32, rx: 4, fill: c, stroke: '#fff', 'stroke-width': 1.5, 'data-p': p, 'data-o': `${x} ${y + 16}`});
+  u.el('text', {x: x + w / 2, y: y + 21, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 700, fill: alb ? '#fff' : '#222', 'data-p': p + 'T'}, t1);
+};
+const et = (y, t, p) => u.el('text', {x: X - 6, y: y + 21, 'text-anchor': 'end', 'font-size': 12, fill: 'currentColor', 'data-p': p}, t);
+et(20, 'corpul', 'e0'); banda(X, 20, W, '#d9c7b0', '60 kg', 'b0');
+u.el('rect', {x: X, y: 20, width: W * .2, height: 32, rx: 4, fill: '#8a7a5a', 'data-p': 'b0s', 'data-o': `${X} 36`});
+u.el('text', {x: X + W * .1, y: 41, 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 700, fill: '#fff', 'data-p': 'b0sT'}, '20%');
+u.el('path', {d: `M${X} 52 L${X} 84 M${X + W * .2} 52 L${X + W} 84`, stroke: 'currentColor', 'stroke-dasharray': '3 4', fill: 'none', 'data-p': 'z1'});
+et(84, 'scheletul', 'e1'); banda(X, 84, W, '#8a7a5a', '12 kg', 'b1', 1);
+et(148, '', 'e2'); banda(X, 148, W * .8, '#efe6d2', 'uscată 80%: 9,6 kg', 'b2'); banda(X + W * .8, 148, W * .2, '#7fb8e0', 'apă', 'b2a');
+u.el('text', {x: X + W * .9, y: 198, 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 700, fill: '#1f5fbf', 'data-p': 'apa'}, '2,4 kg');
+u.el('path', {d: `M${X} 180 L${X} 212 M${X + W * .8} 180 L${X + W * .8} 212`, stroke: 'currentColor', 'stroke-dasharray': '3 4', fill: 'none', 'data-p': 'z3'});
+banda(X, 212, W * .8 * .35, '#4a7fd1', '3,36 kg', 'b3o', 1); banda(X + W * .8 * .35, 212, W * .8 * .65, '#9aa0a6', 'minerale 65%: 6,24 kg', 'b3m', 1);
+u.el('text', {x: X + W * .14, y: 262, 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 700, fill: '#4a7fd1', 'data-p': 'org'}, 'organică 35%');
+const ascuns = {};
+['e1', 'b1', 'b1T', 'z1', 'e2', 'b2', 'b2T', 'b2a', 'b2aT', 'apa', 'z3', 'b3o', 'b3oT', 'b3m', 'b3mT', 'org', 'b0s', 'b0sT'].forEach(p => ascuns[p] = {o: 0});
+['b1', 'b2', 'b2a', 'b3o', 'b3m', 'b0s'].forEach(p => ascuns[p].sx = 0.01);
+const arata = (...ps) => Object.fromEntries(ps.map(p => [p, {o: 1, sx: 1}]));
+Pasi.porneste(document.getElementById('anim-rl-problema'), {
+  start: ascuns,
+  pasi: [
+    { titlu: 'Corpul', text: 'Persoana are <b>60 kg</b>. Scheletul este <b>20%</b> din greutatea corpului.' },
+    { titlu: 'Scheletul', text: '<b>Pasul 1:</b> 20% din 60 kg = 60 × 20 : 100 = <b>12 kg</b> (masa scheletului).', fa: arata('b0s', 'b0sT', 'z1', 'e1', 'b1', 'b1T') },
+    { titlu: 'Substanța uscată', text: '<b>Pasul 2:</b> oasele au 80% substanță uscată: 80% din 12 kg = 12 × 80 : 100 = <b>9,6 kg</b>.', fa: arata('b2', 'b2T') },
+    { titlu: 'Organică și minerală', text: '<b>Pasul 3–4:</b> din substanța uscată, 65% sunt săruri minerale, deci organica e 100% − 65% = <b>35%</b>: 9,6 × 35 : 100 = <b>3,36 kg</b>. Minerale: 9,6 − 3,36 = <b>6,24 kg</b>.', fa: arata('z3', 'b3o', 'b3oT', 'b3m', 'b3mT', 'org') },
+    { titlu: 'Și apa', text: '<b>Cerința în plus:</b> apa din schelet = restul de 20%: 12 − 9,6 = <b>2,4 kg</b>. Verificare: 3,36 + 6,24 + 2,4 = 12 kg.', fa: arata('b2a', 'b2aT', 'apa') },
+  ]
+});
+}
+</script>
+
+
 <div class="box"><h3>Mini-eseu: „Rolul mișcării pentru organismul uman”</h3><p>Alegi patru noțiuni (de exemplu: <strong>mușchi scheletici</strong>, <strong>oase</strong>, <strong>inimă</strong>, <strong>coloană vertebrală</strong>) și scrii un text legat: „Mișcarea zilnică întărește <strong>mușchii scheletici</strong> și face <strong>oasele</strong> mai rezistente, pentru că ajută la fixarea calciului. Efortul fizic îmbunătățește activitatea <strong>inimii</strong> și a plămânilor. O ținută corectă în timpul mișcării protejează <strong>coloana vertebrală</strong> de cifoză și scolioză.”</p></div>
 
 <figure><img src="../img/urs-pesteri.webp" alt="Schelet de urs de peșteră întins pe podeaua unei peșteri, luminat, cu vizitatori în spate" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>Schelet de <strong>urs de peșteră</strong> (<em>Ursus spelaeus</em>) în Peștera Urșilor de la Chișcău. Ursul are mers <strong>plantigrad</strong>, ca omul: calcă pe toată talpa. Fotografie de Zátonyi Sándor (ifj.), CC BY 3.0, prin <a href="https://commons.wikimedia.org/wiki/File:Medvebarlang20.jpg">Wikimedia Commons</a>.</figcaption></figure>
