@@ -182,3 +182,9 @@ a,button,summary,input,select,label,[role=button]{touch-action:manipulation}
 .urm small{font-size:14px;opacity:.9}
 .urm b{font-size:20px;line-height:1.25}
 .urm:hover{filter:brightness(1.08)}
+/* Termenii din glosar, atingibili în text (pagina.js) */
+.term{text-decoration:underline dotted var(--acc);text-decoration-thickness:2px;text-underline-offset:3px;cursor:help;border-radius:3px}
+.term:hover,.term[aria-expanded=true]{background:color-mix(in srgb,var(--acc) 12%,transparent)}
+.gl-tip{position:absolute;z-index:60;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:10px;padding:10px 14px;font-size:15px;line-height:1.45;box-shadow:0 6px 24px rgba(0,0,0,.18)}
+.gl-tip[hidden]{display:none}
+.gl-tip b{color:var(--acc)}
