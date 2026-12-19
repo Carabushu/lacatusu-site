@@ -1,0 +1,40 @@
+<div class="lab pasi" id="anim-diag">
+<h3>Animație: de ce suma unghiurilor e 360°</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Diagonala AC împarte patrulaterul în două triunghiuri, fiecare cu suma unghiurilor 180°, deci în total 360°">
+<g id="diag-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('diag-desen'), u = Pasi.unelte(g);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0].toFixed(1), y1: A[1].toFixed(1), x2: B[0].toFixed(1), y2: B[1].toFixed(1), stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round'}, at));
+const et = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: (P[0] + dx).toFixed(1), y: (P[1] + dy).toFixed(1), 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.map(n => n.toFixed(1)).join(',')).join(' ')}, at));
+const mij = (A, B) => [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2];
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 15, fill: 'currentColor'}, at), t);
+const A = [50, 220], B = [300, 244], C = [352, 92], D = [118, 48];
+poli([A, B, C], {fill: '#0b4f8a', 'fill-opacity': .14, 'data-p': 't1'});
+poli([A, C, D], {fill: '#d4730a', 'fill-opacity': .16, 'data-p': 't2'});
+poli([A, B, C, D], {fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5});
+seg(A, C, {stroke: 'var(--acc)', 'stroke-dasharray': '7 5', 'data-p': 'ac'});
+const BL = '#0b4f8a', OR = '#d4730a';
+u.unghi(A, B, C, {c: BL, p: 'a1', r: 34}); u.unghi(B, C, A, {c: BL, p: 'a1'}); u.unghi(C, A, B, {c: BL, p: 'a1', r: 34});
+u.unghi(A, C, D, {c: OR, p: 'a2', r: 26}); u.unghi(D, A, C, {c: OR, p: 'a2'}); u.unghi(C, D, A, {c: OR, p: 'a2', r: 26});
+et(A, 'A', -14, 10); et(B, 'B', 6, 20); et(C, 'C', 16, 0); et(D, 'D', -8, -10);
+et([234, 186], '180°', 0, 0, {fill: BL, 'data-p': 's1'});
+et([166, 112], '180°', 0, 0, {fill: OR, 'data-p': 's2'});
+txt(170, 24, '180° + 180° = 360°', {'font-weight': 700, fill: 'var(--acc)', 'data-p': 'tot'});
+Pasi.porneste(document.getElementById('anim-diag'), {
+  start: {t1: {o: 0}, t2: {o: 0}, ac: {o: 0}, a1: {o: 0}, a2: {o: 0}, s1: {o: 0}, s2: {o: 0}, tot: {o: 0}},
+  pasi: [
+    { titlu: 'Patrulaterul', text: 'Un patrulater convex ABCD. Vrei să afli cât fac împreună ∢A, ∢B, ∢C și ∢D.' },
+    { titlu: 'Diagonala', text: 'Desenezi diagonala <b>AC</b>. Ea taie patrulaterul în două triunghiuri: <b>ABC</b> și <b>ADC</b>.', fa: {ac: {o: 1}} },
+    { titlu: 'Primul triunghi', text: 'În △ABC, unghiurile fac <b>180°</b>: ∢BAC + ∢B + ∢BCA = 180°.', fa: {t1: {o: 1}, a1: {o: 1}, s1: {o: 1}} },
+    { titlu: 'Al doilea triunghi', text: 'În △ADC, tot <b>180°</b>: ∢DAC + ∢D + ∢DCA = 180°.', fa: {t2: {o: 1}, a2: {o: 1}, s2: {o: 1}} },
+    { titlu: 'Împreună', text: 'Unghiul A e format din ∢BAC și ∢DAC, iar unghiul C din ∢BCA și ∢DCA. Toate cele șase bucăți sunt exact unghiurile patrulaterului: <b>∢A + ∢B + ∢C + ∢D = 360°</b>.', fa: {tot: {o: 1}} },
+  ]
+});
+}
+</script>

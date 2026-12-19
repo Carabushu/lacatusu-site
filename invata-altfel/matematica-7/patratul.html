@@ -103,6 +103,54 @@
 </tr>
 </tbody>
 </table>
+<div class="lab pasi" id="anim-pt">
+<h3>Animație: pătratul, și dreptunghi, și romb</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Un dreptunghi cu laturile egale și un romb cu unghiurile drepte devin amândouă pătrate">
+<g id="pt-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('pt-desen'), u = Pasi.unelte(g);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0].toFixed(1), y1: A[1].toFixed(1), x2: B[0].toFixed(1), y2: B[1].toFixed(1), stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round'}, at));
+const et = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: (P[0] + dx).toFixed(1), y: (P[1] + dy).toFixed(1), 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.map(n => n.toFixed(1)).join(',')).join(' ')}, at));
+const mij = (A, B) => [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2];
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 15, fill: 'currentColor'}, at), t);
+const NS = {'vector-effect': 'non-scaling-stroke'};
+const d = Pasi.unelte(u.el('g', {'data-p': 'dr'}));
+d.el('rect', Object.assign({x: 25, y: 75, width: 150, height: 90, fill: '#0b4f8a', 'fill-opacity': .12, stroke: 'currentColor', 'stroke-width': 2.5}, NS));
+d.el('line', Object.assign({x1: 25, y1: 75, x2: 175, y2: 165, stroke: '#0b4f8a', 'stroke-width': 2.5}, NS));
+d.el('line', Object.assign({x1: 175, y1: 75, x2: 25, y2: 165, stroke: '#0b4f8a', 'stroke-width': 2.5}, NS));
+[[25, 75, 1, 1], [175, 75, -1, 1], [175, 165, -1, -1], [25, 165, 1, -1]].forEach(([x, y, a, b]) => d.el('path', Object.assign({d: `M${x + 11 * a},${y} l0,${11 * b} l${-11 * a},0`, fill: 'none', stroke: 'currentColor', 'stroke-width': 1.8}, NS)));
+const r = Pasi.unelte(u.el('g', {'data-p': 'rb'}));
+const ri = Pasi.unelte(r.el('g', {transform: 'rotate(45 300 120)'}));
+ri.el('rect', Object.assign({x: 255, y: 75, width: 90, height: 90, fill: '#d4730a', 'fill-opacity': .14, stroke: 'currentColor', 'stroke-width': 2.5}, NS));
+ri.el('line', Object.assign({x1: 255, y1: 75, x2: 345, y2: 165, stroke: '#d4730a', 'stroke-width': 2.5}, NS));
+ri.el('line', Object.assign({x1: 345, y1: 75, x2: 255, y2: 165, stroke: '#d4730a', 'stroke-width': 2.5}, NS));
+r.el('path', Object.assign({d: 'M310,120 l0,-10 l-10,0', fill: 'none', stroke: 'currentColor', 'stroke-width': 1.8}, NS));
+txt(100, 205, 'dreptunghi', {'text-anchor': 'middle', 'font-weight': 700, fill: '#0b4f8a', 'data-p': 'n1'});
+txt(100, 226, 'unghiuri drepte', {'text-anchor': 'middle', 'font-size': 14, 'data-p': 'n1b'});
+txt(100, 246, 'diagonale egale', {'text-anchor': 'middle', 'font-size': 14, 'data-p': 'n1b'});
+txt(300, 205, 'romb', {'text-anchor': 'middle', 'font-weight': 700, fill: '#d4730a', 'data-p': 'n2'});
+txt(300, 226, 'laturi egale', {'text-anchor': 'middle', 'font-size': 14, 'data-p': 'n2b'});
+txt(300, 246, 'diagonale ⊥', {'text-anchor': 'middle', 'font-size': 14, 'data-p': 'n2b'});
+txt(200, 30, 'Pătratul are tot: e și dreptunghi, și romb.', {'text-anchor': 'middle', 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'fin'});
+Pasi.porneste(document.getElementById('anim-pt'), {
+  start: {rb: {o: 0, sx: 1.4}, n2: {o: 0}, n2b: {o: 0}, fin: {o: 0}},
+  pasi: [
+    { titlu: 'Dreptunghiul', text: 'Un dreptunghi are <b>toate unghiurile drepte</b> și <b>diagonalele egale</b>, dar laturile lui alăturate pot fi diferite.' },
+    { titlu: 'Laturi egale', text: 'Strângi dreptunghiul până când două laturi alăturate devin egale: obții un <b>pătrat</b>. Unghiurile au rămas drepte.', fa: {dr: {sx: 0.6}, n1: {t: 'pătrat'}} },
+    { titlu: 'Rombul', text: 'Un romb are <b>toate laturile egale</b> și <b>diagonalele perpendiculare</b>, dar unghiurile lui pot să nu fie drepte.', fa: {rb: {o: 1}, n2: {o: 1}, n2b: {o: 1}} },
+    { titlu: 'Unghiuri drepte', text: 'Îndrepți rombul până când un unghi devine drept: toate devin drepte și obții tot un <b>pătrat</b>. Laturile au rămas egale.', fa: {rb: {sx: 1}, n2: {t: 'pătrat'}} },
+    { titlu: 'Moștenirea', text: 'Pătratul e <b>și dreptunghi, și romb</b>: diagonalele lui sunt <b>egale</b>, <b>perpendiculare</b>, se <b>înjumătățesc</b> și sunt <b>bisectoare</b> (unghiuri de 45°).', fa: {fin: {o: 1}} },
+  ]
+});
+}
+</script>
+
 <p>Consecință utilă: diagonalele împart pătratul în <strong>patru triunghiuri dreptunghice isoscele</strong> congruente (AOB, BOC, COD, DOA), cu unghiurile de 45°, 45°, 90°.</p>
 <div class="mini" data-at="proprietati"></div>
 

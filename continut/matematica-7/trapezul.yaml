@@ -99,6 +99,8 @@ sectiuni:
 
     **De ce?** Fie F mijlocul lui BC și DF ∩ AB = {G}. △DCF ≡ △GBF (U.L.U.), deci DF = FG și DC = BG. În △DAG, EF este linie mijlocie, deci EF ∥ AG și EF = AG : 2 = (AB + BG) : 2 = **(AB + CD) : 2**.
 
+    [[lab linia]]
+
     :::cards
     **Mijloacele diagonalelor** M (al lui AC) și N (al lui BD) se află **pe linia mijlocie**.
     **MN = (B − b) : 2** segmentul dintre ele este **semidiferența** bazelor.

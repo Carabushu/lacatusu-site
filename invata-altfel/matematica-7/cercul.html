@@ -331,6 +331,52 @@ draw();
 <div class="box"><h3>Exemplu rezolvat: tangente și unghi înscris</h3><p>AB și AC sunt tangente din A la cercul C(O, r), iar ∢BAC = 60°. Semidreapta CO taie cercul în P. Află ∢OPB.</p>
 <p><strong>Rezolvare.</strong> ∢BOC = 180° − 60° = 120°. CP este diametru, deci ∢BOP = 180° − 120° = 60°. Triunghiul OBP are OB = OP (raze) și un unghi de 60°, deci este <strong>echilateral</strong>: <strong>∢OPB = 60°</strong>.</p></div>
 
+<div class="lab pasi" id="anim-ct">
+<h3>Animație: tangente, diametru și triunghi echilateral</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Din tangentele cu unghiul de 60° rezultă unghiul la centru de 120°, apoi 60° și triunghiul echilateral OBP">
+<g id="ct-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('ct-desen'), u = Pasi.unelte(g);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0].toFixed(1), y1: A[1].toFixed(1), x2: B[0].toFixed(1), y2: B[1].toFixed(1), stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round'}, at));
+const et = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: (P[0] + dx).toFixed(1), y: (P[1] + dy).toFixed(1), 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.map(n => n.toFixed(1)).join(',')).join(' ')}, at));
+const mij = (A, B) => [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2];
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 15, fill: 'currentColor'}, at), t);
+const O = [120, 140], R = 80, A = [280, 140], pt = a => [O[0] + R * Math.cos(a * Math.PI / 180), O[1] + R * Math.sin(a * Math.PI / 180)];
+const B = pt(-60), C = pt(60), P = [2 * O[0] - C[0], 2 * O[1] - C[1]];
+u.el('circle', {cx: O[0], cy: O[1], r: R, fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5});
+poli([O, B, P], {fill: '#d4730a', 'fill-opacity': .3, 'data-p': 'tri'});
+seg(A, B, {'stroke-width': 3}); seg(A, C, {'stroke-width': 3});
+seg(O, B, {stroke: '#0b4f8a', 'data-p': 'raze'}); seg(O, C, {stroke: '#0b4f8a', 'data-p': 'raze'});
+u.drept(B, O, A, {p: 'raze'}); u.drept(C, A, O, {p: 'raze'});
+seg(C, P, {stroke: 'var(--acc)', 'stroke-width': 2.5, 'data-p': 'diam'}); seg(B, P, {stroke: '#d4730a', 'stroke-width': 2.5, 'data-p': 'tri'});
+u.unghi(A, B, C, {r: 34, text: '60°', dt: 16, c: '#c1121f'});
+u.unghi(O, B, C, {r: 22, text: '120°', dt: 18, c: '#0b4f8a', p: 'u120'});
+u.unghi(O, P, B, {r: 22, text: '60°', dt: 12, c: '#d4730a', p: 'u60'});
+u.unghi(P, B, O, {r: 18, text: '60°', dt: 10, c: '#d4730a', p: 'up'});
+u.el('circle', {cx: O[0], cy: O[1], r: 4, fill: 'currentColor'});
+et(O, 'O', 2, 20); et(A, 'A', 14, 5); et(B, 'B', 6, -10); et(C, 'C', 6, 22); et(P, 'P', -12, -6, {'data-p': 'diam'});
+txt(270, 40, '∢BOC = 120°', {'font-size': 14, 'data-p': 'e1'});
+txt(270, 64, '∢BOP = 60°', {'font-size': 14, 'data-p': 'e2'});
+txt(270, 92, '∢OPB = 60°', {'font-weight': 700, fill: 'var(--acc)', 'data-p': 'e3'});
+Pasi.porneste(document.getElementById('anim-ct'), {
+  start: {tri: {o: 0}, raze: {o: 0}, diam: {o: 0}, u120: {o: 0}, u60: {o: 0}, up: {o: 0}, e1: {o: 0}, e2: {o: 0}, e3: {o: 0}},
+  pasi: [
+    { titlu: 'Datele', text: '<b>AB</b> și <b>AC</b> sunt tangente din A, iar <b>∢BAC = 60°</b>. Semidreapta CO taie cercul în P. Cât e ∢OPB?' },
+    { titlu: 'Unghiul la centru', text: 'OB ⊥ AB și OC ⊥ AC. În patrulaterul ABOC suma unghiurilor e 360°: <b>∢BOC = 360° − 90° − 90° − 60° = 120°</b>.', fa: {raze: {o: 1}, u120: {o: 1}, e1: {o: 1}} },
+    { titlu: 'Diametrul', text: 'CP e diametru, deci ∢BOP și ∢BOC sunt suplementare: <b>∢BOP = 180° − 120° = 60°</b>.', fa: {diam: {o: 1}, u60: {o: 1}, e2: {o: 1}} },
+    { titlu: 'Triunghi echilateral', text: 'OB = OP (raze) și ∢BOP = 60°: <b>△OBP e echilateral</b>, deci <b>∢OPB = 60°</b>.', fa: {tri: {o: 1}, up: {o: 1}, e3: {o: 1}} },
+  ]
+});
+}
+</script>
+
+
 <div class="box"><h3>Exemplu rezolvat: arce și triunghi dreptunghic</h3><p>A, B, C sunt pe un cerc, în această ordine; arcele mici AB, BC și arcul AC care nu conține B sunt proporționale cu 2, 1 și 3. Află arcele și arată că triunghiul ABC este dreptunghic.</p>
 <p><strong>Rezolvare.</strong> 2k + k + 3k = 360°, deci k = 60°: ◠AB = 120°, ◠BC = 60°, ◠AC = 180°. ∢ABC subîntinde arcul AC de 180°, deci <strong>∢ABC = 90°</strong>: triunghiul este dreptunghic în B (AC e diametru).</p></div>
 

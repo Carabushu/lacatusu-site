@@ -1,0 +1,41 @@
+<div class="lab pasi" id="anim-tg">
+<h3>Animație: de ce cele două tangente sunt egale</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Triunghiurile dreptunghice OT1M și OT2M sunt congruente, deci tangentele MT1 și MT2 sunt egale, iar MO e bisectoare">
+<g id="tg-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('tg-desen'), u = Pasi.unelte(g);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0].toFixed(1), y1: A[1].toFixed(1), x2: B[0].toFixed(1), y2: B[1].toFixed(1), stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round'}, at));
+const et = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: (P[0] + dx).toFixed(1), y: (P[1] + dy).toFixed(1), 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.map(n => n.toFixed(1)).join(',')).join(' ')}, at));
+const mij = (A, B) => [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2];
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 15, fill: 'currentColor'}, at), t);
+const O = [110, 135], R = 70, M = [340, 135], d = M[0] - O[0], al = Math.acos(R / d);
+const T1 = [O[0] + R * Math.cos(-al), O[1] + R * Math.sin(-al)], T2 = [O[0] + R * Math.cos(al), O[1] + R * Math.sin(al)];
+u.el('circle', {cx: O[0], cy: O[1], r: R, fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5});
+poli([O, T1, M], {fill: '#0b4f8a', 'fill-opacity': .2, 'data-p': 't1'});
+poli([O, T1, M], {fill: '#0b4f8a', 'fill-opacity': .3, 'data-p': 'oglinda', 'data-o': `200 ${O[1]}`});
+poli([O, T2, M], {fill: 'none', stroke: '#d4730a', 'stroke-width': 2, 'stroke-dasharray': '5 4', 'data-p': 't2'});
+seg(M, T1, {'stroke-width': 3}); seg(M, T2, {'stroke-width': 3});
+seg(O, T1, {stroke: '#0b4f8a', 'data-p': 'raze'}); seg(O, T2, {stroke: '#0b4f8a', 'data-p': 'raze'});
+seg(O, M, {stroke: 'var(--acc)', 'stroke-dasharray': '7 5', 'data-p': 'om'});
+u.drept(T1, O, M, {p: 'raze'}); u.drept(T2, O, M, {p: 'raze'});
+u.unghi(M, T1, O, {r: 50, c: '#c1121f', p: 'bis'}); u.unghi(M, O, T2, {r: 44, c: '#c1121f', p: 'bis'});
+u.el('circle', {cx: O[0], cy: O[1], r: 4, fill: 'currentColor'}); u.el('circle', {cx: M[0], cy: M[1], r: 4, fill: 'currentColor'});
+et(O, 'O', -14, 5); et(M, 'M', 14, 5); et(T1, 'T₁', -4, -10); et(T2, 'T₂', -4, 22);
+txt(200, 262, 'MT₁ = MT₂', {'text-anchor': 'middle', 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'fin'});
+Pasi.porneste(document.getElementById('anim-tg'), {
+  start: {t1: {o: 0}, oglinda: {o: 0}, t2: {o: 0}, raze: {o: 0}, om: {o: 0}, bis: {o: 0}, fin: {o: 0}},
+  pasi: [
+    { titlu: 'Două tangente', text: 'Din punctul <b>M</b>, aflat în afara cercului, duci cele două tangente, <b>MT₁</b> și <b>MT₂</b>. Sunt egale?' },
+    { titlu: 'Razele', text: 'Tangenta e perpendiculară pe raza din punctul de contact: <b>OT₁ ⊥ MT₁</b> și <b>OT₂ ⊥ MT₂</b>. Duci și <b>OM</b>.', fa: {raze: {o: 1}, om: {o: 1}} },
+    { titlu: 'Triunghiuri congruente', text: '△OT₁M și △OT₂M sunt dreptunghice, au ipotenuza <b>OM</b> comună și catetele <b>OT₁ = OT₂</b> (raze): cazul <b>I.C.</b> Oglindit față de OM, primul triunghi cade exact peste al doilea.', fa: {t1: {o: 1}, t2: {o: 1}, oglinda: {o: 1, sy: -1, d: 300}} },
+    { titlu: '„Ciocul de cioară”', text: 'De aici: <b>MT₁ = MT₂</b>, iar <b>MO e bisectoarea</b> unghiului T₁MT₂ (unghiurile roșii sunt egale).', fa: {t1: {o: 0}, oglinda: {o: 0}, t2: {o: 0}, bis: {o: 1}, fin: {o: 1}} },
+  ]
+});
+}
+</script>

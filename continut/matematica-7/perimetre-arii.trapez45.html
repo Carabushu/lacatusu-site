@@ -1,0 +1,42 @@
+<div class="lab pasi" id="anim-t45">
+<h3>Animație: aria trapezului isoscel cu unghi de 45°</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Trapezul isoscel cu bazele de 12 cm și 4 cm și unghiul de 45° are înălțimea 4 cm și aria 32 cm²">
+<g id="t45-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen la scară (20 px = 1 cm), făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('t45-desen'), u = Pasi.unelte(g);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0].toFixed(1), y1: A[1].toFixed(1), x2: B[0].toFixed(1), y2: B[1].toFixed(1), stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round'}, at));
+const et = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: (P[0] + dx).toFixed(1), y: (P[1] + dy).toFixed(1), 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.map(n => n.toFixed(1)).join(',')).join(' ')}, at));
+const mij = (A, B) => [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2];
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 15, fill: 'currentColor'}, at), t);
+const A = [60, 220], B = [300, 220], C = [220, 140], D = [140, 140], P = [140, 220], Q = [220, 220];
+poli([A, B, C, D], {fill: 'var(--acc)', 'fill-opacity': .18, 'data-p': 'arie'});
+poli([A, P, D], {fill: '#d4730a', 'fill-opacity': .3, 'data-p': 'tri'});
+poli([A, B, C, D], {fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5});
+seg(D, P, {stroke: '#0b4f8a', 'stroke-width': 2.5, 'stroke-dasharray': '6 4', 'data-p': 'h'}); seg(C, Q, {stroke: '#0b4f8a', 'stroke-width': 2.5, 'stroke-dasharray': '6 4', 'data-p': 'h'});
+u.drept(P, A, D, {p: 'h'}); u.drept(Q, B, C, {p: 'h'});
+u.unghi(A, B, D, {r: 30, p: 'u'});
+u.unghi(D, A, P, {r: 22, c: '#d4730a', p: 'u2', text: '45°', dt: 14});
+et(A, 'A', -12, 14); et(B, 'B', 12, 14); et(C, 'C', 10, -8); et(D, 'D', -10, -8); et(P, 'P', 0, 20, {'data-p': 'h'}); et(Q, 'Q', 0, 20, {'data-p': 'h'});
+et(mij(A, B), 'AB = 12 cm', 0, 44, {'font-weight': 400}); et(mij(C, D), 'CD = 4 cm', 0, -12, {'font-weight': 400});
+et(mij(A, P), '4', 0, 18, {fill: '#d4730a', 'data-p': 'ap'}); et(mij(Q, B), '4', 0, 18, {fill: '#d4730a', 'data-p': 'ap'});
+et(mij(D, P), '4', 12, 5, {fill: '#0b4f8a', 'data-p': 'dp'});
+txt(20, 30, 'AP = (12 − 4) : 2 = 4 cm', {'data-p': 'e1'});
+txt(20, 54, 'DP = AP = 4 cm', {'data-p': 'e2'});
+txt(20, 80, 'A = (12 + 4) · 4 : 2 = 32 cm²', {'font-weight': 700, fill: 'var(--acc)', 'data-p': 'e3'});
+Pasi.porneste(document.getElementById('anim-t45'), {
+  start: {arie: {o: 0}, tri: {o: 0}, h: {o: 0}, u2: {o: 0}, ap: {o: 0}, dp: {o: 0}, e1: {o: 0}, e2: {o: 0}, e3: {o: 0}},
+  pasi: [
+    { titlu: 'Datele', text: 'Trapez isoscel cu <b>AB = 12 cm</b>, <b>CD = 4 cm</b> și <b>∢A = 45°</b>. Pentru arie îți lipsește înălțimea.' },
+    { titlu: 'Înălțimile', text: 'Duci <b>DP ⊥ AB</b> și <b>CQ ⊥ AB</b>. PQ = CD = 4 cm, iar trapezul fiind isoscel, <b>AP = QB = (12 − 4) : 2 = 4 cm</b>.', fa: {h: {o: 1}, ap: {o: 1}, e1: {o: 1}} },
+    { titlu: 'Triunghiul cu 45°', text: '△APD e dreptunghic în P și are ∢A = 45°, deci și ∢ADP = 45°: e <b>isoscel</b>. Atunci <b>DP = AP = 4 cm</b>.', fa: {tri: {o: 1}, u2: {o: 1}, dp: {o: 1}, e2: {o: 1}} },
+    { titlu: 'Aria', text: '<b>A = (B + b) · h : 2 = (12 + 4) · 4 : 2 = 32 cm²</b>.', fa: {tri: {o: 0}, arie: {o: 1}, e3: {o: 1}} },
+  ]
+});
+}
+</script>

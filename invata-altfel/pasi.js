@@ -37,6 +37,7 @@
         câte unul pe fiecare latură (dreapta, sus, stânga, jos), apoi perechi; numele p-d0…p-d7;
         start: 1…3 rotește ordinea laturilor (ex. start: 3 pune electronul singur al clorului în stânga).
      u.sageata(x1, y1, x2, y2, {c: '#c1121f', p: 'G', w: 4, o: 'x y'})  săgeată (forță, viteză), ca <g>.
+     u.unghi(V, A, B, {r, c, p, text})  arcul unghiului AVB, cu text (ex. '60°'); u.drept(V, A, B, {p})  unghi drept.
    Pentru desene în grupuri: Pasi.unelte(alt <g>) desenează în acel grup (ex. un grup care se rotește).
    La „mișcare redusă” schimbările se fac pe loc, fără animație. Fără JavaScript se vede desenul final
    doar dacă autorul îl lasă vizibil în SVG; de aceea pune explicația pașilor și în textul lecției. */
@@ -179,7 +180,28 @@
       sub('polygon', { points: `${x2},${y2} ${f(bx - uy * lat)},${f(by + ux * lat)} ${f(bx + uy * lat)},${f(by - ux * lat)}`, fill: c });
       return a;
     }
-    return { el, atom, puncte, sageata };
+    // geometrie: punctele sunt [x, y]
+    // u.unghi(V, A, B, {r, c, p, text, dt})  arcul unghiului AVB (cel mai mic), umplut ușor, cu text opțional pe bisectoare
+    function unghi(V, A, B, o = {}) {
+      const r = o.r || 22, c = o.c || 'var(--acc)';
+      const a1 = Math.atan2(A[1] - V[1], A[0] - V[0]);
+      let d = Math.atan2(B[1] - V[1], B[0] - V[0]) - a1;
+      while (d <= -Math.PI) d += 2 * Math.PI; while (d > Math.PI) d -= 2 * Math.PI;
+      const f = n => n.toFixed(1), pt = (u, R) => [V[0] + R * Math.cos(u), V[1] + R * Math.sin(u)];
+      const p1 = pt(a1, r), p2 = pt(a1 + d, r);
+      const g = el('g', { 'data-p': o.p });
+      const sub = (tag, at, t) => { const e = el(tag, at, t); g.appendChild(e); return e; };
+      sub('path', { d: `M${V[0]},${V[1]} L${f(p1[0])},${f(p1[1])} A${r},${r} 0 0 ${d > 0 ? 1 : 0} ${f(p2[0])},${f(p2[1])} Z`, fill: c, 'fill-opacity': .22, stroke: c, 'stroke-width': 2 });
+      if (o.text) { const q = pt(a1 + d / 2, r + (o.dt || 15)); sub('text', { x: f(q[0]), y: f(q[1] + 5), 'text-anchor': 'middle', 'font-size': o.fs || 14, 'font-weight': 700, fill: c }, o.text); }
+      return g;
+    }
+    // u.drept(V, A, B, {l, c, p})  semnul de unghi drept în V, între VA și VB
+    function drept(V, A, B, o = {}) {
+      const l = o.l || 11, u1 = [A[0] - V[0], A[1] - V[1]], u2 = [B[0] - V[0], B[1] - V[1]];
+      const n1 = Math.hypot(...u1), n2 = Math.hypot(...u2), a = [u1[0] / n1 * l, u1[1] / n1 * l], b = [u2[0] / n2 * l, u2[1] / n2 * l], f = n => n.toFixed(1);
+      return el('path', { d: `M${f(V[0] + a[0])},${f(V[1] + a[1])} l${f(b[0])},${f(b[1])} l${f(-a[0])},${f(-a[1])}`, fill: 'none', stroke: o.c || 'currentColor', 'stroke-width': 1.8, 'data-p': o.p });
+    }
+    return { el, atom, puncte, sageata, unghi, drept };
   }
   window.Pasi = { porneste, unelte };
 })();

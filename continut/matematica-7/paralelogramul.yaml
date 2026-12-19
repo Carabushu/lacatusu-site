@@ -50,6 +50,8 @@ sectiuni:
 
     **De ce?** Desenează diagonala BD. Unghiurile ∢ADB și ∢CBD sunt **alterne interne** (AD ∥ BC, secanta BD), deci congruente; la fel ∢ABD ≡ ∢CDB (AB ∥ CD). BD este latură comună. După cazul **U.L.U.**, △ADB ≡ △CBD, deci AB ≡ CD și AD ≡ BC.
 
+    [[lab laturi]]
+
     **Reciproca:** dacă într-un patrulater convex laturile opuse sunt congruente două câte două, atunci el este paralelogram (cazul **L.L.L.** dă unghiuri alterne interne congruente, deci laturi paralele).
 
     :::box Teorema 2 (foarte folosită la probleme)
