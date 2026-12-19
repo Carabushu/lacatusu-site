@@ -65,6 +65,48 @@
 <h2 id="laturi">Laturile opuse sunt congruente</h2>
 <div class="box"><h3>Teorema 1</h3><p>Într-un paralelogram, <strong>laturile opuse sunt congruente</strong> două câte două: AB ≡ CD și AD ≡ BC.</p></div>
 <p><strong>De ce?</strong> Desenează diagonala BD. Unghiurile ∢ADB și ∢CBD sunt <strong>alterne interne</strong> (AD ∥ BC, secanta BD), deci congruente; la fel ∢ABD ≡ ∢CDB (AB ∥ CD). BD este latură comună. După cazul <strong>U.L.U.</strong>, △ADB ≡ △CBD, deci AB ≡ CD și AD ≡ BC.</p>
+<div class="lab pasi" id="anim-lat">
+<h3>Animație: de ce laturile opuse sunt egale</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Diagonala BD și unghiurile alterne interne arată că triunghiurile ADB și CBD sunt congruente, deci laturile opuse ale paralelogramului sunt egale">
+<g id="lat-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('lat-desen'), u = Pasi.unelte(g);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0].toFixed(1), y1: A[1].toFixed(1), x2: B[0].toFixed(1), y2: B[1].toFixed(1), stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round'}, at));
+const et = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: (P[0] + dx).toFixed(1), y: (P[1] + dy).toFixed(1), 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.map(n => n.toFixed(1)).join(',')).join(' ')}, at));
+const mij = (A, B) => [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2];
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 15, fill: 'currentColor'}, at), t);
+const A = [40, 222], B = [262, 222], C = [360, 70], D = [138, 70], O = mij(B, D);
+poli([A, B, D], {fill: '#0b4f8a', 'fill-opacity': .15, 'data-p': 't1'});
+poli([C, D, B], {fill: '#d4730a', 'fill-opacity': .35, 'data-p': 't2', 'data-o': `${O[0]} ${O[1]}`});
+poli([A, B, C, D], {fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5});
+seg(B, D, {stroke: 'var(--acc)', 'data-p': 'bd'});
+u.unghi(D, A, B, {c: '#0b4f8a', p: 'u1', r: 30}); u.unghi(B, C, D, {c: '#0b4f8a', p: 'u1', r: 30});
+u.unghi(B, D, A, {c: '#c1121f', p: 'u2', r: 22}); u.unghi(D, B, C, {c: '#c1121f', p: 'u2', r: 22});
+// liniuțe de congruență
+const tic = (P, Q, n, c, p) => { const M = mij(P, Q), dx = Q[0] - P[0], dy = Q[1] - P[1], L = Math.hypot(dx, dy), nx = -dy / L * 7, ny = dx / L * 7; for (let i = 0; i < n; i++) { const o = (i - (n - 1) / 2) * 6, cx = M[0] + dx / L * o, cy = M[1] + dy / L * o; seg([cx - nx, cy - ny], [cx + nx, cy + ny], {stroke: c, 'stroke-width': 3, 'data-p': p}); } };
+tic(A, B, 1, '#2a8a3e', 'tk'); tic(D, C, 1, '#2a8a3e', 'tk'); tic(A, D, 2, '#2a8a3e', 'tk'); tic(B, C, 2, '#2a8a3e', 'tk');
+et(A, 'A', -12, 14); et(B, 'B', 4, 20); et(C, 'C', 14, -2); et(D, 'D', -6, -10);
+txt(20, 26, 'AB ∥ CD, AD ∥ BC', {'data-p': 'par'});
+txt(20, 26, 'AB ≡ CD și AD ≡ BC', {'font-weight': 700, fill: '#2a8a3e', 'data-p': 'con'});
+Pasi.porneste(document.getElementById('anim-lat'), {
+  start: {bd: {o: 0}, u1: {o: 0}, u2: {o: 0}, t1: {o: 0}, t2: {o: 0}, tk: {o: 0}, con: {o: 0}},
+  pasi: [
+    { titlu: 'Paralelogramul', text: 'ABCD are laturile opuse paralele: <b>AB ∥ CD</b> și <b>AD ∥ BC</b>. Vrei să arăți că sunt și egale.' },
+    { titlu: 'Diagonala BD', text: 'Desenezi diagonala <b>BD</b>. Ea e latură comună pentru △ADB și △CBD.', fa: {bd: {o: 1}} },
+    { titlu: 'Unghiuri alterne interne', text: 'AD ∥ BC, cu secanta BD: <b>∢ADB ≡ ∢CBD</b> (albastru). AB ∥ CD: <b>∢ABD ≡ ∢CDB</b> (roșu).', fa: {u1: {o: 1}, u2: {o: 1, d: 400}} },
+    { titlu: 'Triunghiuri congruente', text: 'Un unghi, latura BD, un unghi: cazul <b>U.L.U.</b>, deci <b>△ADB ≡ △CBD</b>. Rotit cu 180° în jurul mijlocului lui BD, △CBD cade exact peste △ADB.', fa: {t1: {o: 1}, t2: {o: 1, r: 180, d: 300}} },
+    { titlu: 'Concluzia', text: 'Laturile corespunzătoare sunt egale: <b>AB ≡ CD</b> și <b>AD ≡ BC</b>. Laturile opuse ale unui paralelogram sunt congruente.', fa: {t2: {o: 0}, t1: {o: 0}, tk: {o: 1}, par: {o: 0}, con: {o: 1}} },
+  ]
+});
+}
+</script>
+
 <p><strong>Reciproca:</strong> dacă într-un patrulater convex laturile opuse sunt congruente două câte două, atunci el este paralelogram (cazul <strong>L.L.L.</strong> dă unghiuri alterne interne congruente, deci laturi paralele).</p>
 <div class="box"><h3>Teorema 2 (foarte folosită la probleme)</h3><p>Dacă într-un patrulater convex <strong>două laturi opuse sunt și paralele, și congruente</strong>, atunci patrulaterul este paralelogram.</p></div>
 <p>Atenție: trebuie <strong>aceeași</strong> pereche de laturi să fie paralelă și congruentă. „AB ∥ CD și AD ≡ BC” <strong>nu</strong> ajunge: așa arată și un trapez isoscel.</p>

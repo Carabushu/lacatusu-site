@@ -1,0 +1,42 @@
+<div class="lab pasi" id="anim-rz">
+<h3>Animație: raza din distanța până la coardă</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Coarda AB cu arcul de 120° și distanța de 5 cm până la centru: triunghiul OAP e echilateral, deci raza e 10 cm">
+<g id="rz-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen la scară (10 px = 1 cm), făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('rz-desen'), u = Pasi.unelte(g);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0].toFixed(1), y1: A[1].toFixed(1), x2: B[0].toFixed(1), y2: B[1].toFixed(1), stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round'}, at));
+const et = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: (P[0] + dx).toFixed(1), y: (P[1] + dy).toFixed(1), 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.map(n => n.toFixed(1)).join(',')).join(' ')}, at));
+const mij = (A, B) => [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2];
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 15, fill: 'currentColor'}, at), t);
+const O = [200, 140], R = 100, pt = a => [O[0] + R * Math.cos(a * Math.PI / 180), O[1] + R * Math.sin(a * Math.PI / 180)];
+const A = pt(150), B = pt(30), P = pt(90), M = mij(A, B);
+u.el('circle', {cx: O[0], cy: O[1], r: R, fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5});
+u.el('path', {d: `M${A[0].toFixed(1)},${A[1]} A${R},${R} 0 0 0 ${B[0].toFixed(1)},${B[1]}`, fill: 'none', stroke: 'var(--acc)', 'stroke-width': 6, 'stroke-opacity': .5});
+poli([O, A, P], {fill: '#d4730a', 'fill-opacity': .25, 'data-p': 'tri'});
+seg(A, B, {'stroke-width': 3}); seg(O, A, {stroke: '#0b4f8a', 'data-p': 'oa'}); seg(O, B, {stroke: '#0b4f8a', 'stroke-width': 1.5}); seg(O, M, {stroke: 'var(--acc)', 'stroke-width': 3});
+seg(M, P, {stroke: 'var(--acc)', 'stroke-width': 3, 'stroke-dasharray': '6 4', 'data-p': 'mp'}); seg(A, P, {stroke: '#d4730a', 'stroke-width': 2.5, 'data-p': 'tri'});
+u.drept(M, B, O, {l: 10});
+u.unghi(O, A, P, {r: 28, text: '60°', dt: 14, c: '#d4730a', p: 'u'});
+[O, M].forEach(Q => u.el('circle', {cx: Q[0], cy: Q[1], r: 4, fill: 'currentColor'}));
+u.el('circle', {cx: P[0], cy: P[1], r: 4.5, fill: 'var(--acc)', 'data-p': 'mp'});
+et(O, 'O', 0, -10); et(A, 'A', -14, 6); et(B, 'B', 14, 6); et(M, 'M', 12, 18); et(P, 'P', 0, 20, {'data-p': 'mp'});
+et(mij(O, M), '5', 10, 6, {fill: 'var(--acc)'});
+txt(10, 24, '◠AB = 120°, OM = 5 cm');
+txt(390, 262, 'r = OP = 2 · 5 = 10 cm', {'text-anchor': 'end', 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'fin'});
+Pasi.porneste(document.getElementById('anim-rz'), {
+  start: {tri: {o: 0}, mp: {o: 0}, u: {o: 0}, fin: {o: 0}},
+  pasi: [
+    { titlu: 'Datele', text: 'Coarda AB prinde un arc de <b>120°</b>. Distanța de la centru la coardă e <b>OM = 5 cm</b> (OM ⊥ AB). Cât e raza?' },
+    { titlu: 'Mijlocul arcului', text: 'Prelungești OM până la cerc, în P. Diametrul perpendicular pe coardă taie arcul în două (<b>teorema 2</b>), deci <b>∢AOP = 120° : 2 = 60°</b>.', fa: {mp: {o: 1}, u: {o: 1, d: 300}} },
+    { titlu: 'Triunghi echilateral', text: 'OA = OP (raze) și ∢AOP = 60°: <b>△OAP e echilateral</b>.', fa: {tri: {o: 1}} },
+    { titlu: 'Raza', text: 'AM ⊥ OP, deci AM e înălțime în triunghiul echilateral, deci și <b>mediană</b>: M e mijlocul lui OP. <b>r = OP = 2 · OM = 10 cm</b>.', fa: {fin: {o: 1}} },
+  ]
+});
+}
+</script>

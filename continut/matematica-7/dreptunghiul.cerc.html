@@ -1,0 +1,41 @@
+<div class="lab pasi" id="anim-dr">
+<h3>Animație: diagonalele egale și cercul dreptunghiului</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Triunghiurile dreptunghice ABC și BAD sunt congruente, deci diagonalele sunt egale; centrul O e la aceeași distanță de toate vârfurile">
+<g id="dr-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('dr-desen'), u = Pasi.unelte(g);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0].toFixed(1), y1: A[1].toFixed(1), x2: B[0].toFixed(1), y2: B[1].toFixed(1), stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round'}, at));
+const et = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: (P[0] + dx).toFixed(1), y: (P[1] + dy).toFixed(1), 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.map(n => n.toFixed(1)).join(',')).join(' ')}, at));
+const mij = (A, B) => [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2];
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 15, fill: 'currentColor'}, at), t);
+const A = [110, 200], B = [290, 200], C = [290, 100], D = [110, 100], O = mij(A, C), R = Math.hypot(C[0] - O[0], C[1] - O[1]);
+u.el('circle', {cx: O[0], cy: O[1], r: R.toFixed(1), fill: 'none', stroke: 'var(--acc)', 'stroke-width': 2.5, 'data-p': 'cerc'});
+poli([A, B, C], {fill: '#0b4f8a', 'fill-opacity': .18, 'data-p': 't1'});
+poli([B, A, D], {fill: '#d4730a', 'fill-opacity': .2, 'data-p': 't2'});
+poli([A, B, C, D], {fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5});
+seg(A, C, {stroke: '#0b4f8a', 'stroke-width': 3, 'data-p': 'ac'});
+seg(B, D, {stroke: '#d4730a', 'stroke-width': 3, 'data-p': 'bd'});
+u.drept(B, A, C, {p: 'd1'}); u.drept(A, B, D, {p: 'd2'});
+u.el('circle', {cx: O[0], cy: O[1], r: 4.5, fill: 'var(--acc)', 'data-p': 'o'});
+et(O, 'O', 0, -10, {'data-p': 'o'});
+et(A, 'A', -12, 14); et(B, 'B', 12, 14); et(C, 'C', 12, -6); et(D, 'D', -12, -6);
+txt(200, 267, 'OA = OB = OC = OD', {'text-anchor': 'middle', 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'egal'});
+txt(200, 28, 'AC = BD', {'text-anchor': 'middle', 'font-weight': 700, fill: 'currentColor', 'data-p': 'diag'});
+Pasi.porneste(document.getElementById('anim-dr'), {
+  start: {cerc: {o: 0}, t1: {o: 0}, t2: {o: 0}, ac: {o: 0}, bd: {o: 0}, d1: {o: 0}, d2: {o: 0}, o: {o: 0}, egal: {o: 0}, diag: {o: 0}},
+  pasi: [
+    { titlu: 'Dreptunghiul', text: 'ABCD are toate unghiurile drepte. Sunt diagonalele egale?' },
+    { titlu: 'Triunghiul ABC', text: '△ABC e dreptunghic în B, cu catetele <b>AB</b> și <b>BC</b>. Ipotenuza lui e diagonala <b>AC</b>.', fa: {t1: {o: 1}, ac: {o: 1}, d1: {o: 1}} },
+    { titlu: 'Triunghiul BAD', text: '△BAD e dreptunghic în A, cu catetele <b>AB</b> (aceeași) și <b>AD = BC</b>. Ipotenuza lui e <b>BD</b>.', fa: {t1: {o: .35}, t2: {o: 1}, bd: {o: 1}, d2: {o: 1}} },
+    { titlu: 'Diagonalele egale', text: 'Catetele sunt egale două câte două: cazul <b>C.C.</b>, deci △ABC ≡ △BAD și <b>AC = BD</b>.', fa: {t1: {o: 0}, t2: {o: 0}, diag: {o: 1}} },
+    { titlu: 'Cercul', text: 'Diagonalele se înjumătățesc în O și sunt egale, deci <b>OA = OB = OC = OD</b>. Cercul cu centrul O trece prin toate cele patru vârfuri.', fa: {o: {o: 1}, egal: {o: 1}, cerc: {o: 1, d: 300}} },
+  ]
+});
+}
+</script>

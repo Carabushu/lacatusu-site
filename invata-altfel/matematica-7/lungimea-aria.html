@@ -317,6 +317,50 @@ deseneaza();
 <li>b) Aria cerută = aria pătratului − aria sectorului AOC de 90°: 16 − π · 16 · 90 : 360 = <strong>16 − 4π = 4(4 − π) cm²</strong> (cam 3,44 cm²).</li>
 </ul></div>
 
+<div class="lab pasi" id="anim-hs">
+<h3>Animație: pătratul minus sfertul de disc</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Tangentele formează cu razele un pătrat de latură 4 cm; aria dintre pătrat și cerc este 16 − 4π">
+<g id="hs-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen la scară, făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('hs-desen'), u = Pasi.unelte(g);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0].toFixed(1), y1: A[1].toFixed(1), x2: B[0].toFixed(1), y2: B[1].toFixed(1), stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round'}, at));
+const et = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: (P[0] + dx).toFixed(1), y: (P[1] + dy).toFixed(1), 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.map(n => n.toFixed(1)).join(',')).join(' ')}, at));
+const mij = (A, B) => [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2];
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 15, fill: 'currentColor'}, at), t);
+const O = [80, 226], s = 150, A = [O[0], O[1] - s], B = [O[0] + s, O[1] - s], C = [O[0] + s, O[1]];
+u.el('circle', {cx: O[0], cy: O[1], r: s, fill: 'none', stroke: 'currentColor', 'stroke-width': 1.5, 'stroke-dasharray': '5 5', opacity: .6});
+poli([O, A, B, C], {fill: '#0b4f8a', 'fill-opacity': .18, 'data-p': 'pat'});
+u.el('path', {d: `M${O[0]},${O[1]} L${A[0]},${A[1]} A${s},${s} 0 0 1 ${C[0]},${C[1]} Z`, fill: '#d4730a', 'fill-opacity': .3, 'data-p': 'sec'});
+u.el('path', {d: `M${A[0]},${A[1]} L${B[0]},${B[1]} L${C[0]},${C[1]} A${s},${s} 0 0 0 ${A[0]},${A[1]} Z`, fill: 'var(--acc)', 'fill-opacity': .55, 'data-p': 'has'});
+u.el('path', {d: `M${A[0]},${A[1]} A${s},${s} 0 0 1 ${C[0]},${C[1]}`, fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5});
+seg(A, B, {'stroke-width': 3}); seg(B, C, {'stroke-width': 3});
+seg(O, A, {stroke: '#0b4f8a', 'data-p': 'raze'}); seg(O, C, {stroke: '#0b4f8a', 'data-p': 'raze'});
+u.drept(B, A, C); u.drept(A, O, B, {p: 'raze'}); u.drept(C, B, O, {p: 'raze'}); u.drept(O, C, A, {p: 'raze'});
+u.el('circle', {cx: O[0], cy: O[1], r: 4, fill: 'currentColor'});
+et(O, 'O', -12, 16); et(A, 'A', -12, -2); et(B, 'B', 10, -6); et(C, 'C', 12, 16); et(mij(O, A), '4', -12, 5, {fill: '#0b4f8a', 'data-p': 'raze'});
+txt(250, 100, 'pătratul: 4 · 4 = 16', {'font-size': 14, 'data-p': 'e1'});
+txt(250, 124, 'sfertul: π · 16 : 4 = 4π', {'font-size': 14, 'data-p': 'e2'});
+txt(250, 154, '16 − 4π ≈ 3,44 cm²', {'font-weight': 700, fill: 'var(--acc)', 'data-p': 'e3'});
+Pasi.porneste(document.getElementById('anim-hs'), {
+  start: {pat: {o: 0}, sec: {o: 0}, has: {o: 0}, raze: {o: 0}, e1: {o: 0}, e2: {o: 0}, e3: {o: 0}},
+  pasi: [
+    { titlu: 'Datele', text: '<b>BA</b> și <b>BC</b> sunt tangente la cercul de centru O și rază <b>4 cm</b>, iar <b>∢ABC = 90°</b>.' },
+    { titlu: 'Pătratul', text: 'Razele OA și OC sunt perpendiculare pe tangente. ABCO are trei unghiuri drepte (deci și al patrulea): e dreptunghi, iar <b>OA = OC = 4 cm</b>, deci e <b>pătrat</b>.', fa: {raze: {o: 1}, pat: {o: 1}} },
+    { titlu: 'Aria pătratului', text: 'Aria pătratului ABCO: <b>4 · 4 = 16 cm²</b>.', fa: {e1: {o: 1}} },
+    { titlu: 'Sfertul de disc', text: 'Sectorul AOC are 90°, adică un sfert de disc: <b>π · 4² · 90 : 360 = 4π cm²</b>.', fa: {pat: {o: .35}, sec: {o: 1}, e2: {o: 1}} },
+    { titlu: 'Diferența', text: 'Suprafața dintre pătrat și cerc e pătratul minus sfertul de disc: <b>16 − 4π = 4(4 − π) ≈ 3,44 cm²</b>.', fa: {pat: {o: 0}, sec: {o: 0}, has: {o: 1}, e3: {o: 1}} },
+  ]
+});
+}
+</script>
+
+
 <div class="box"><h3>Exemplu rezolvat: pătrat înscris</h3><p>Pătratul ABCD este înscris într-un cerc de rază 4 cm. Află aria părții din disc care nu e acoperită de pătrat.</p>
 <p><strong>Rezolvare.</strong> Diagonala pătratului = diametrul = 8 cm, deci aria pătratului = 8² : 2 = 32 cm². Aria discului = π · 4² = 16π cm². Rămâne <strong>16π − 32 = 16(π − 2) cm²</strong> (cam 18,2 cm²).</p></div>
 

@@ -70,6 +70,50 @@
 <h2 id="diagonale">Diagonalele: perpendiculare și bisectoare</h2>
 <div class="cards"><div><b>Teorema 2</b>diagonalele rombului sunt <strong>perpendiculare</strong>: AC ⊥ BD.</div><div><b>Teorema 3</b>diagonalele rombului sunt <strong>bisectoarele unghiurilor</strong> lui: ∢BAC ≡ ∢DAC, ∢ABD ≡ ∢CBD etc.</div></div>
 <p><strong>De ce perpendiculare?</strong> AB ≡ AD, deci △ABD este isoscel cu baza BD. O este mijlocul lui BD, deci AO este <strong>mediană</strong> în triunghiul isoscel, deci este și <strong>înălțime</strong>: AO ⊥ BD.</p>
+<div class="lab pasi" id="anim-romb">
+<h3>Animație: de ce diagonalele rombului sunt perpendiculare</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="În triunghiul isoscel ABD, mediana AO e și înălțime, deci diagonalele rombului sunt perpendiculare">
+<g id="romb-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('romb-desen'), u = Pasi.unelte(g);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0].toFixed(1), y1: A[1].toFixed(1), x2: B[0].toFixed(1), y2: B[1].toFixed(1), stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round'}, at));
+const et = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: (P[0] + dx).toFixed(1), y: (P[1] + dy).toFixed(1), 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.map(n => n.toFixed(1)).join(',')).join(' ')}, at));
+const mij = (A, B) => [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2];
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 15, fill: 'currentColor'}, at), t);
+const s = 150, a1 = -20 * Math.PI / 180, a2 = 50 * Math.PI / 180;
+const A = [40, 130], B = [A[0] + s * Math.cos(a1), A[1] + s * Math.sin(a1)], D = [A[0] + s * Math.cos(a2), A[1] + s * Math.sin(a2)], C = [B[0] + D[0] - A[0], B[1] + D[1] - A[1]], O = mij(B, D);
+[[A, B, O], [B, C, O], [C, D, O], [D, A, O]].forEach((t, i) => poli(t, {fill: i % 2 ? '#2a8a3e' : '#0b4f8a', 'fill-opacity': .16, 'data-p': 'patru'}));
+poli([A, B, D], {fill: '#d4730a', 'fill-opacity': .22, 'data-p': 'iso'});
+poli([A, B, C, D], {fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5});
+seg(B, D, {stroke: '#d4730a', 'stroke-width': 3, 'data-p': 'bd'});
+seg(A, O, {stroke: 'var(--acc)', 'stroke-width': 3.5, 'data-p': 'ao'});
+seg(O, C, {stroke: 'var(--acc)', 'stroke-width': 3.5, 'data-p': 'oc'});
+u.drept(O, A, B, {p: 'dr', l: 12, c: 'var(--acc)'});
+const tic = (P, Q, n, c, p) => { const M = mij(P, Q), dx = Q[0] - P[0], dy = Q[1] - P[1], L = Math.hypot(dx, dy), nx = -dy / L * 7, ny = dx / L * 7; for (let i = 0; i < n; i++) { const o = (i - (n - 1) / 2) * 6, cx = M[0] + dx / L * o, cy = M[1] + dy / L * o; seg([cx - nx, cy - ny], [cx + nx, cy + ny], {stroke: c, 'stroke-width': 3, 'data-p': p}); } };
+[[A, B], [B, C], [C, D], [D, A]].forEach(([P, Q]) => tic(P, Q, 1, 'currentColor', 'lat'));
+tic(B, O, 2, '#d4730a', 'mij'); tic(O, D, 2, '#d4730a', 'mij');
+u.el('circle', {cx: O[0].toFixed(1), cy: O[1].toFixed(1), r: 4.5, fill: 'var(--acc)', 'data-p': 'o'});
+et(A, 'A', -12, 6); et(B, 'B', 4, -10); et(C, 'C', 14, 6); et(D, 'D', -6, 18); et(O, 'O', 14, 18, {'data-p': 'o'});
+txt(390, 40, 'AC ⊥ BD', {'text-anchor': 'end', 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'fin'});
+Pasi.porneste(document.getElementById('anim-romb'), {
+  start: {patru: {o: 0}, iso: {o: 0}, bd: {o: 0}, ao: {o: 0}, oc: {o: 0}, dr: {o: 0}, mij: {o: 0}, o: {o: 0}, fin: {o: 0}},
+  pasi: [
+    { titlu: 'Rombul', text: 'Rombul ABCD are <b>toate laturile egale</b>. De ce sunt diagonalele lui perpendiculare?', fa: {lat: {o: 1}} },
+    { titlu: 'Triunghiul isoscel', text: 'AB = AD, deci <b>△ABD e isoscel</b>, cu baza <b>BD</b> (diagonala).', fa: {iso: {o: 1}, bd: {o: 1}} },
+    { titlu: 'Mediana', text: 'Diagonalele unui paralelogram se înjumătățesc: <b>O e mijlocul lui BD</b>. Atunci AO e <b>mediană</b> în △ABD.', fa: {mij: {o: 1}, o: {o: 1}, ao: {o: 1}} },
+    { titlu: 'Și înălțime', text: 'Într-un triunghi isoscel, mediana dusă pe bază e și <b>înălțime</b>: <b>AO ⊥ BD</b>. A, O și C sunt pe diagonala AC, deci <b>AC ⊥ BD</b>.', fa: {dr: {o: 1}, oc: {o: 1, d: 300}, fin: {o: 1, d: 300}} },
+    { titlu: 'Patru triunghiuri', text: 'Diagonalele împart rombul în <b>patru triunghiuri dreptunghice congruente</b>. Din ele pornești în multe probleme.', fa: {iso: {o: 0}, patru: {o: 1}} },
+  ]
+});
+}
+</script>
+
 <p><strong>De ce bisectoare?</strong> △ABC ≡ △ADC (L.L.L.: AB ≡ AD, BC ≡ DC, AC comună), deci ∢BAC ≡ ∢DAC și ∢BCA ≡ ∢DCA.</p>
 <p><strong>Reciprocele</strong> (atenție: pornesc de la un <strong>paralelogram</strong>):</p>
 <ul>

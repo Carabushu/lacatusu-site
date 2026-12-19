@@ -69,6 +69,8 @@ sectiuni:
 
     Diagonalele dreptunghiului se înjumătățesc și sunt egale, deci **cele patru jumătăți sunt egale**: OA = OB = OC = OD. De aceea triunghiurile AOB, BOC, COD, DOA sunt **isoscele**.
 
+    [[lab cerc]]
+
     :::test
     Reciproca este pentru **paralelogram**: „dacă un patrulater oarecare are diagonalele egale, e dreptunghi” este **fals**.
     ---
