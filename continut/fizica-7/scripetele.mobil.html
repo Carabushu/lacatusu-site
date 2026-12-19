@@ -1,0 +1,49 @@
+<div class="lab pasi" id="anim-mobil">
+<h3>Animație: scripetele mobil, jumătate din forță</h3>
+<svg viewBox="0 0 400 320" role="img" aria-label="Un scripete mobil ține un corp de 400 N pe două fire de câte 200 N; când mâna trage firul 2 m, corpul urcă 1 m">
+<g id="mb-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Scripete ideal (fără frecări, cu roata și firul ușoare). Desen făcut pentru această pagină, la scară pentru deplasări (40 px = 1 m).</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('mb-desen'), u = Pasi.unelte(g);
+const fir = {stroke: '#7a5a2b', 'stroke-width': 3, 'vector-effect': 'non-scaling-stroke'};
+u.el('line', Object.assign({x1: 150, y1: 16, x2: 150, y2: 200, 'data-p': 'f1', 'data-o': '150 16'}, fir));
+u.el('line', Object.assign({x1: 210, y1: 110, x2: 210, y2: 200, 'data-p': 'f2', 'data-o': '210 200'}, fir));
+const j = Pasi.unelte(u.el('g', {'data-p': 'jos'}));
+j.el('path', Object.assign({d: 'M150,200 A30,30 0 0 0 210,200', fill: 'none'}, fir));
+j.el('circle', {cx: 180, cy: 200, r: 26, fill: '#d0d4da', stroke: '#5b6270', 'stroke-width': 3});
+j.el('line', {x1: 180, y1: 200, x2: 180, y2: 250, stroke: '#5b6270', 'stroke-width': 3});
+j.el('circle', {cx: 180, cy: 200, r: 4, fill: '#5b6270'});
+j.el('rect', {x: 145, y: 250, width: 70, height: 50, rx: 4, fill: '#c9a26b', stroke: '#7a5a2b', 'stroke-width': 2});
+j.el('text', {x: 180, y: 280, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 700, fill: '#3b2a10'}, '400 N');
+u.el('rect', {x: 100, y: 0, width: 90, height: 16, fill: '#5b6270'});
+const m = Pasi.unelte(u.el('g', {'data-p': 'mana'}));
+m.el('rect', {x: 198, y: 86, width: 24, height: 26, rx: 8, fill: '#e0ac69', stroke: '#8a5a2b', 'stroke-width': 2});
+m.el('text', {x: 230, y: 104, 'font-size': 14, fill: 'currentColor'}, 'mâna');
+u.sageata(138, 185, 138, 135, {c: '#0b4f8a', p: 'T'});
+u.sageata(222, 185, 222, 135, {c: '#0b4f8a', p: 'T'});
+u.el('text', {x: 112, y: 150, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: '#0b4f8a', 'data-p': 'T'}, 'T');
+u.el('text', {x: 236, y: 160, 'font-size': 15, 'font-weight': 700, fill: '#0b4f8a', 'data-p': 'T'}, 'T');
+u.sageata(210, 84, 210, 40, {c: '#2a8a3e', p: 'Fa'});
+u.el('text', {x: 196, y: 58, 'text-anchor': 'end', 'font-size': 15, 'font-weight': 700, fill: '#2a8a3e', 'data-p': 'Fa'}, 'Fa');
+u.el('text', {x: 250, y: 196, 'font-size': 15, fill: 'currentColor', 'data-p': 'e1'}, '2T = R = 400 N');
+u.el('text', {x: 250, y: 220, 'font-size': 15, fill: 'currentColor', 'data-p': 'e1'}, 'T = 200 N');
+u.el('text', {x: 250, y: 244, 'font-size': 15, 'font-weight': 700, fill: '#2a8a3e', 'data-p': 'e2'}, 'Fa = R/2 = 200 N');
+u.sageata(236, 300, 236, 262, {c: 'var(--acc)', p: 'dr', w: 3});
+u.el('text', {x: 244, y: 290, 'font-size': 15, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'dr'}, 'corpul: 1 m');
+u.sageata(270, 110, 270, 32, {c: 'var(--acc)', p: 'da', w: 3});
+u.el('text', {x: 278, y: 76, 'font-size': 15, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'da'}, 'mâna: 2 m');
+Pasi.porneste(document.getElementById('anim-mobil'), {
+  start: {T: {o: 0}, Fa: {o: 0}, e1: {o: 0}, e2: {o: 0}, dr: {o: 0}, da: {o: 0}},
+  pasi: [
+    { titlu: 'Scripetele mobil', text: 'Corpul de <b>400 N</b> atârnă de axul roții. Firul e prins de tavan, trece pe sub roată, iar de capătul celălalt tragi tu.' },
+    { titlu: 'Două fire', text: 'Roata e ținută de <b>două fire</b>, fiecare cu tensiunea <b>T</b>. În echilibru: <b>2T = R</b>, deci <b>T = 200 N</b>.', fa: {T: {o: 1}, e1: {o: 1, d: 300}} },
+    { titlu: 'Forța ta', text: 'Tu ții doar unul dintre fire: <b>Fa = T = R / 2 = 200 N</b>, jumătate din greutate.', fa: {Fa: {o: 1}, e2: {o: 1, d: 300}} },
+    { titlu: 'Prețul', text: 'Tragi firul <b>2 m</b>, iar corpul urcă doar <b>1 m</b>: amândouă firele de lângă roată trebuie să se scurteze. <b>da = 2 · dr</b>. Lucrul mecanic e același: 200 N · 2 m = 400 N · 1 m.', fa: {T: {o: 0}, Fa: {o: 0}, jos: {y: -40}, f1: {sy: 144 / 184}, f2: {y: -40, sy: 130 / 90}, mana: {y: -80}, dr: {o: 1, d: 500}, da: {o: 1, d: 500}} },
+  ]
+});
+}
+</script>

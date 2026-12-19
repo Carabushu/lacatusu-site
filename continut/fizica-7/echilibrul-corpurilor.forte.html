@@ -1,0 +1,43 @@
+<div class="lab pasi" id="anim-forte">
+<h3>Animație: aceeași ladă, patru forțe diferite</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Lada de 600 N: cu scripete mobil ideal 300 N, cu scripete cu randament 75% 400 N, cu ranga cu brațele 1,5 m și 0,5 m 200 N">
+<g id="fo-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Barele sunt la scară (forța de ridicare). Valorile sunt cele din problema combinată; g = 10 N/kg.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('fo-desen'), u = Pasi.unelte(g);
+const X = 172, K = 170 / 600;
+u.el('text', {x: 20, y: 28, 'font-size': 15, 'font-weight': 700, fill: 'currentColor'}, 'Cu ce forță ridici lada de 60 kg?');
+u.el('line', {x1: X, y1: 46, x2: X, y2: 250, stroke: 'currentColor', 'stroke-width': 1.5});
+const rand = [
+  ['r0', 'direct (greutatea)', [[600, '#8a8f99']], '600 N'],
+  ['r1', 'scripete mobil ideal', [[300, '#0b4f8a']], '300 N'],
+  ['r2', 'scripete, η = 75%', [[300, '#0b4f8a'], [100, '#d4730a']], '400 N'],
+  ['r3', 'rangă 1,5 m / 0,5 m', [[200, '#2a8a3e']], '200 N'],
+];
+rand.forEach(([p, et, bucati, val], i) => {
+  const yy = 66 + i * 48;
+  u.el('text', {x: X - 8, y: yy + 19, 'text-anchor': 'end', 'font-size': 14, fill: 'currentColor', 'data-p': p + 't'}, et);
+  let x = X;
+  bucati.forEach(([f, c], j) => { u.el('rect', {x, y: yy, width: f * K, height: 28, fill: c, 'data-p': p + 'b' + j, 'data-o': `${X} ${yy}`}); x += f * K; });
+  u.el('text', {x: x + 8, y: yy + 20, 'font-size': 15, 'font-weight': 700, fill: 'currentColor', 'data-p': p + 'v'}, val);
+});
+u.el('text', {x: X + 86, y: 158, 'font-size': 13, fill: '#d4730a', 'data-p': 'frec'}, '+100 N frecări');
+const ascuns = {};
+rand.forEach(([p, , bucati]) => { ascuns[p + 'v'] = {o: 0}; ascuns[p + 't'] = {o: 0}; bucati.forEach((_, j) => { ascuns[p + 'b' + j] = {sx: 0}; }); });
+ascuns.frec = {o: 0};
+const arata = (p, n) => { const o = {}; o[p + 't'] = {o: 1}; o[p + 'v'] = {o: 1, d: 600}; for (let j = 0; j < n; j++) o[p + 'b' + j] = {sx: 1, d: j * 500}; return o; };
+Pasi.porneste(document.getElementById('anim-forte'), {
+  start: ascuns,
+  pasi: [
+    { titlu: 'Fără mecanism', text: 'Lada are 60 kg: o ridici uniform direct cu <b>G = m · g = 600 N</b>.', fa: arata('r0', 1) },
+    { titlu: 'Scripete mobil ideal', text: 'Fără frecări, scripetele mobil înjumătățește forța: <b>Fa = R / 2 = 300 N</b>.', fa: arata('r1', 1) },
+    { titlu: 'Cu frecări', text: 'Cu randamentul <b>η = 75%</b>: Fa = R / (2 · η) = 600 / 1,5 = <b>400 N</b>. Cei 100 N în plus înving frecările.', fa: Object.assign(arata('r2', 2), {frec: {o: 1, d: 900}}) },
+    { titlu: 'Cu ranga', text: 'Brațele de 1,5 m și 0,5 m: <b>Fa = R · bR / bF = 600 · 0,5 / 1,5 = 200 N</b>, cea mai mică forță dintre toate.', fa: arata('r3', 1) },
+  ]
+});
+}
+</script>

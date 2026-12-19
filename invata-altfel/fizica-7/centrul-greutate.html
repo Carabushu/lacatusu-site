@@ -118,6 +118,69 @@
 <li>Verifică: sprijină cartonul orizontal pe vârful unui creion, exact în acel punct. Rămâne în echilibru.</li>
 </ol></div>
 
+<div class="lab pasi" id="anim-carton">
+<h3>Animație: găsești centrul de greutate cu firul cu plumb</h3>
+<svg viewBox="0 0 400 300" role="img" aria-label="Un carton neregulat agățat pe rând din două găuri; liniile firului cu plumb se intersectează în centrul de greutate">
+<g id="ct-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină; centrul de greutate al formei e calculat exact în script.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('ct-desen'), u = Pasi.unelte(g);
+const P = [[140, 80], [240, 62], [290, 110], [268, 190], [185, 205], [130, 160]];
+// centrul de greutate al unei plăci omogene (centroidul poligonului)
+let A2 = 0, cx = 0, cy = 0;
+P.forEach(([x1, y1], i) => { const [x2, y2] = P[(i + 1) % P.length], c = x1 * y2 - x2 * y1; A2 += c; cx += (x1 + x2) * c; cy += (y1 + y2) * c; });
+const G = [cx / (3 * A2), cy / (3 * A2)];
+const A = [152, 90], B = [272, 122], pin = [200, 28];
+// linia firului: de la gaură, prin G, până la marginea opusă
+function linie(h) {
+  const dx = G[0] - h[0], dy = G[1] - h[1]; let tmax = 1;
+  P.forEach((p, i) => {
+    const q = P[(i + 1) % P.length], ex = q[0] - p[0], ey = q[1] - p[1], den = dx * ey - dy * ex;
+    if (Math.abs(den) < 1e-9) return;
+    const t = ((p[0] - h[0]) * ey - (p[1] - h[1]) * ex) / den, s = ((p[0] - h[0]) * dy - (p[1] - h[1]) * dx) / den;
+    if (t > 1 && s >= 0 && s <= 1) tmax = Math.max(tmax, t);
+  });
+  return {x1: h[0], y1: h[1], x2: (h[0] + dx * tmax).toFixed(1), y2: (h[1] + dy * tmax).toFixed(1)};
+}
+const unghi = h => 90 - Math.atan2(G[1] - h[1], G[0] - h[0]) * 180 / Math.PI;
+const LA = {stroke: '#0b4f8a', 'stroke-width': 2.5, 'stroke-dasharray': '7 4'}, LB = {stroke: '#c1121f', 'stroke-width': 2.5, 'stroke-dasharray': '7 4'};
+function carton(at, linii) {
+  const c = Pasi.unelte(u.el('g', at));
+  c.el('polygon', {points: P.map(p => p.join(',')).join(' '), fill: '#d9b77e', stroke: '#8a6d3b', 'stroke-width': 2.5});
+  linii.forEach(([h, stil, p]) => c.el('line', Object.assign({'data-p': p}, linie(h), stil)));
+  [[A, 'A'], [B, 'B']].forEach(([h, n]) => { c.el('circle', {cx: h[0], cy: h[1], r: 4.5, fill: 'var(--card, #fff)', stroke: '#5b3d12', 'stroke-width': 2}); c.el('text', {x: h[0] + 9, y: h[1] + 18, 'font-size': 15, 'font-weight': 700, fill: '#5b3d12'}, n); });
+  return c;
+}
+const f = carton({'data-p': 'plat'}, [[A, LA, 'pla'], [B, LB, 'plb']]);
+f.el('circle', {cx: G[0].toFixed(1), cy: G[1].toFixed(1), r: 7, fill: 'var(--acc)', 'data-p': 'cg'});
+f.el('text', {x: (G[0] + 10).toFixed(1), y: (G[1] - 8).toFixed(1), 'font-size': 16, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'cg'}, 'G');
+carton({'data-p': 'ha', 'data-o': A.join(' ')}, [[A, LA, 'la']]);
+carton({'data-p': 'hb', 'data-o': B.join(' ')}, [[A, LA, 'la2'], [B, LB, 'lb']]);
+// cuiul și firul cu plumb (fixe)
+u.el('line', {x1: pin[0], y1: pin[1], x2: pin[0], y2: 268, stroke: '#333', 'stroke-width': 1.5, 'data-p': 'fir'});
+u.el('polygon', {points: `${pin[0] - 8},268 ${pin[0] + 8},268 ${pin[0] + 5},282 ${pin[0] - 5},282`, fill: '#5b6270', 'data-p': 'fir'});
+u.el('circle', {cx: pin[0], cy: pin[1], r: 5, fill: '#333', 'data-p': 'cui'});
+u.el('text', {x: pin[0] + 12, y: pin[1] - 6, 'font-size': 14, fill: 'currentColor', 'data-p': 'cui'}, 'cui');
+u.el('text', {x: pin[0] + 10, y: 282, 'font-size': 14, fill: 'currentColor', 'data-p': 'fir'}, 'fir cu plumb');
+const da = {x: pin[0] - A[0], y: pin[1] - A[1], r: unghi(A)}, db = {x: pin[0] - B[0], y: pin[1] - B[1], r: unghi(B)};
+Pasi.porneste(document.getElementById('anim-carton'), {
+  start: {ha: {o: 0}, hb: {o: 0}, la: {o: 0}, lb: {o: 0}, pla: {o: 0}, plb: {o: 0}, cg: {o: 0}, fir: {o: 0}, cui: {o: 0}},
+  pasi: [
+    { titlu: 'Cartonul', text: 'O bucată de carton neregulată, cu două găuri, <b>A</b> și <b>B</b>. Unde e centrul ei de greutate? Nu se vede.' },
+    { titlu: 'Agățat de A', text: 'Agăți cartonul de cui prin gaura A, alături de firul cu plumb. Cartonul se rotește până se oprește: atunci <b>centrul de greutate e pe verticala</b> dusă prin A.', fa: {plat: {o: 0}, ha: Object.assign({o: 1}, da), fir: {o: 1, d: 500}, cui: {o: 1}} },
+    { titlu: 'Prima linie', text: 'Trasezi pe carton linia firului. Centrul de greutate e <b>undeva pe ea</b>.', fa: {la: {o: 1}} },
+    { titlu: 'Agățat de B', text: 'Repeți din gaura B și trasezi a doua linie. Centrul de greutate e și pe ea.', fa: {ha: {o: 0}, hb: Object.assign({o: 1}, db), lb: {o: 1, d: 900}} },
+    { titlu: 'Intersecția', text: 'Așezi cartonul cum era: cele două linii se taie <b>într-un singur punct</b>. Acela e <b>centrul de greutate G</b>. Sprijinit exact acolo pe vârful unui creion, cartonul stă în echilibru.', fa: {hb: {o: 0}, fir: {o: 0}, cui: {o: 0}, plat: {o: 1}, pla: {o: 1}, plb: {o: 1}, cg: {o: 1, d: 500}} },
+  ]
+});
+}
+</script>
+
+
 <div class="mini" data-at="suspendat"></div>
 
 

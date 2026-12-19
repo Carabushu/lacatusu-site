@@ -219,6 +219,54 @@ scena3d(lab.querySelector('.scena3d'), {
 <p>Brațul este chiar lungimea barei: b = 2 m. <strong>M = F · b = 100 N · 2 m = 200 N · m</strong>.</p>
 <p>Dacă aceeași forță ar face un unghi cu perpendiculara pe bară, brațul ar fi mai mic decât 2 m (manualul calculează b ≈ 1,73 m pentru un unghi de 30°), deci și momentul ar fi mai mic: aproximativ 173 N · m. <strong>Momentul este maxim când forța este perpendiculară pe bară.</strong></p></div>
 
+<div class="lab pasi" id="anim-brat">
+<h3>Animație: brațul forței când împingi oblic</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="O bară de 2 m rotită în jurul capătului O: forța perpendiculară are brațul 2 m; forța înclinată cu 30° are brațul 1,73 m; forța de-a lungul barei are brațul zero">
+<g id="br-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină, la scară (130 px = 1 m). Valorile sunt cele din exemplul rezolvat.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('br-desen'), u = Pasi.unelte(g);
+const O = [60, 110], P = [320, 110];
+// dreapta suport și brațul pentru forța înclinată cu 30° față de perpendiculară
+const d = [Math.sin(Math.PI / 6), -Math.cos(Math.PI / 6)];
+const tt = (O[0] - P[0]) * d[0] + (O[1] - P[1]) * d[1];
+const H = [P[0] + tt * d[0], P[1] + tt * d[1]];
+u.el('line', {x1: P[0] + 95 * d[0], y1: P[1] + 95 * d[1], x2: P[0] - 160 * d[0], y2: P[1] - 160 * d[1], stroke: 'currentColor', 'stroke-width': 1.5, 'stroke-dasharray': '6 5', 'data-p': 'dr'});
+u.el('line', {x1: O[0], y1: O[1], x2: H[0].toFixed(1), y2: H[1].toFixed(1), stroke: '#2a8a3e', 'stroke-width': 4, 'data-p': 'b2'});
+// unghiul drept la piciorul perpendicularei
+const n = [(O[0] - H[0]), (O[1] - H[1])], ln = Math.hypot(...n), nn = [n[0] / ln * 12, n[1] / ln * 12];
+u.el('path', {d: `M${(H[0] + nn[0]).toFixed(1)},${(H[1] + nn[1]).toFixed(1)} l${(-d[0] * 12).toFixed(1)},${(-d[1] * 12).toFixed(1)} l${(-nn[0]).toFixed(1)},${(-nn[1]).toFixed(1)}`, fill: 'none', stroke: '#2a8a3e', 'stroke-width': 2, 'data-p': 'b2'});
+u.el('text', {x: 118, y: 200, 'font-size': 15, 'font-weight': 700, fill: '#2a8a3e', 'data-p': 'b2'}, 'b = 1,73 m');
+// bara
+u.el('rect', {x: O[0], y: O[1] - 7, width: 260, height: 14, rx: 4, fill: '#8a8f99'});
+u.el('circle', {cx: O[0], cy: O[1], r: 9, fill: 'var(--card, #fff)', stroke: 'currentColor', 'stroke-width': 3});
+u.el('text', {x: O[0] - 8, y: O[1] + 32, 'font-size': 15, 'font-weight': 700, fill: 'currentColor'}, 'O');
+u.el('text', {x: 190, y: O[1] + 30, 'text-anchor': 'middle', 'font-size': 14, fill: 'currentColor'}, '2 m');
+u.el('line', {x1: O[0], y1: O[1] - 16, x2: P[0], y2: P[1] - 16, stroke: '#2a8a3e', 'stroke-width': 4, 'data-p': 'b1'});
+u.el('text', {x: 150, y: O[1] - 24, 'font-size': 15, 'font-weight': 700, fill: '#2a8a3e', 'data-p': 'b1'}, 'b = 2 m');
+// forța: se rotește în jurul punctului de aplicație
+u.sageata(P[0], P[1], P[0], P[1] - 70, {c: '#c1121f', p: 'F', o: `${P[0]} ${P[1]}`});
+u.el('text', {x: 310, y: 52, 'text-anchor': 'end', 'font-size': 15, 'font-weight': 700, fill: '#c1121f', 'data-p': 'Ft'}, 'F = 100 N');
+u.el('line', {x1: 20, y1: P[1], x2: 390, y2: P[1], stroke: 'currentColor', 'stroke-width': 1.5, 'stroke-dasharray': '6 5', 'data-p': 'dr0'});
+u.el('text', {x: 20, y: 250, 'font-size': 16, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'M'}, 'M = 100 · 2 = 200 N · m');
+Pasi.porneste(document.getElementById('anim-brat'), {
+  start: {F: {o: 0}, Ft: {o: 0}, b1: {o: 0}, b2: {o: 0}, dr: {o: 0}, dr0: {o: 0}, M: {o: 0}},
+  pasi: [
+    { titlu: 'Bara', text: 'O bară de <b>2 m</b> se poate roti în jurul capătului <b>O</b>.' },
+    { titlu: 'Forța perpendiculară', text: 'La capăt apeși cu <b>100 N</b>, perpendicular pe bară. Brațul e chiar lungimea barei: <b>b = 2 m</b>, deci <b>M = 200 N · m</b>.', fa: {F: {o: 1}, Ft: {o: 1}, b1: {o: 1, d: 300}, M: {o: 1, d: 300}} },
+    { titlu: 'Forța înclinată', text: 'Înclini forța cu 30°. Prelungești <b>dreapta suport</b> (linia punctată) și cobori din O o <b>perpendiculară</b> pe ea: brațul e acum <b>1,73 m</b>, mai mic decât bara.', fa: {F: {r: 30}, b1: {o: 0}, dr: {o: 1, d: 400}, b2: {o: 1, d: 800}, M: {o: 0}} },
+    { titlu: 'Momentul scade', text: 'Aceeași forță, braț mai mic: <b>M = 100 · 1,73 ≈ 173 N · m</b>. Momentul e <b>maxim</b> când forța e perpendiculară pe bară.', fa: {M: {o: 1, t: 'M = 100 · 1,73 ≈ 173 N · m'}} },
+    { titlu: 'De-a lungul barei', text: 'Dacă împingi chiar de-a lungul barei, dreapta suport trece prin O: brațul e <b>zero</b>, deci <b>M = 0</b> și bara nu se rotește (ca ușa împinsă spre balamale).', fa: {F: {r: 90}, dr: {o: 0}, b2: {o: 0}, dr0: {o: 1, d: 400}, M: {t: 'b = 0, deci M = 0'}} },
+  ]
+});
+}
+</script>
+
+
 <div class="lab" id="lab-cheia">
 <h3>Laborator: cheia și piulița</h3>
 <div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: atinge momentul cerut</button></div>

@@ -103,6 +103,46 @@
 <div class="box"><h3>Exemplu rezolvat: ranga</h3><p>Un bloc de piatră de <strong>240 kg</strong> (G = 2 400 N) este ridicat cu o rangă lungă de <strong>2,8 m</strong>, sprijinită la <strong>2,2 m</strong> de capătul unde apasă omul. Brațul forței active este bF = 2,2 m, iar al rezistenței bR = 2,8 − 2,2 = 0,6 m.</p>
 <p>Fa = R · bR / bF = 2 400 · 0,6 / 2,2 ≈ <strong>655 N</strong>. Omul apasă cu o forță de aproape patru ori mai mică decât greutatea pietrei.</p></div>
 
+<div class="lab pasi" id="anim-ranga">
+<h3>Animație: ranga ridică piatra</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="O rangă de 2,8 m sprijinită la 2,2 m de mână ridică o piatră de 2 400 N cu o forță de aproximativ 655 N">
+<g id="rg-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Schemă, la scară pentru rangă (120 px = 1 m); săgețile nu sunt la scară. Valorile sunt cele din exemplul rezolvat.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('rg-desen'), u = Pasi.unelte(g);
+const S = [294, 150];
+u.el('line', {x1: 240, y1: 178, x2: 350, y2: 178, stroke: 'currentColor', 'stroke-width': 2});
+u.el('polygon', {points: `${S[0]},${S[1] + 5} ${S[0] - 15},178 ${S[0] + 15},178`, fill: '#5b6270'});
+const b = Pasi.unelte(u.el('g', {'data-p': 'bara', 'data-o': `${S[0]} ${S[1]}`}));
+b.el('rect', {x: 320, y: 92, width: 72, height: 53, rx: 10, fill: '#9aa0a6', stroke: '#5b6270', 'stroke-width': 2});
+b.el('text', {x: 356, y: 124, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 700, fill: '#fff'}, '240 kg');
+b.el('rect', {x: 30, y: 145, width: 336, height: 10, rx: 4, fill: '#7a5a2b'});
+b.el('line', {x1: 30, y1: 128, x2: S[0], y2: 128, stroke: '#2a8a3e', 'stroke-width': 3, 'data-p': 'bf'});
+b.el('text', {x: 150, y: 120, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: '#2a8a3e', 'data-p': 'bf'}, 'bF = 2,2 m');
+b.el('line', {x1: S[0], y1: 194, x2: 366, y2: 194, stroke: '#d4730a', 'stroke-width': 3, 'data-p': 'br'});
+b.el('text', {x: 318, y: 216, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: '#d4730a', 'data-p': 'br'}, 'bR = 0,6 m');
+b.sageata(382, 155, 382, 262, {c: '#c1121f', p: 'R'});
+b.el('text', {x: 374, y: 262, 'text-anchor': 'end', 'font-size': 15, 'font-weight': 700, fill: '#c1121f', 'data-p': 'R'}, 'R = 2 400 N');
+b.sageata(40, 108, 40, 143, {c: '#0b4f8a', p: 'Fa'});
+b.el('text', {x: 52, y: 100, 'font-size': 15, 'font-weight': 700, fill: '#0b4f8a', 'data-p': 'Fa'}, 'Fa ≈ 655 N');
+u.el('text', {x: 20, y: 28, 'font-size': 15, fill: 'currentColor', 'data-p': 'eq'}, 'Fa · 2,2 = 2 400 · 0,6 → Fa ≈ 655 N');
+Pasi.porneste(document.getElementById('anim-ranga'), {
+  start: {bf: {o: 0}, br: {o: 0}, R: {o: 0}, Fa: {o: 0}, eq: {o: 0}},
+  pasi: [
+    { titlu: 'Ranga', text: 'O rangă lungă de <b>2,8 m</b> e sprijinită pe o piatră mică, la <b>2,2 m</b> de capătul unde apeși. Pe celălalt capăt e blocul de <b>240 kg</b>.' },
+    { titlu: 'Brațele', text: 'Brațul forței active: <b>bF = 2,2 m</b>. Brațul rezistenței: <b>bR = 2,8 − 2,2 = 0,6 m</b>. Se măsoară de la punctul de sprijin.', fa: {bf: {o: 1}, br: {o: 1, d: 300}} },
+    { titlu: 'Legea pârghiilor', text: 'Piatra apasă cu <b>R = 2 400 N</b>. Echilibru de rotație: <b>Fa · bF = R · bR</b>, deci <b>Fa = 2 400 · 0,6 / 2,2 ≈ 655 N</b>, de aproape 4 ori mai puțin.', fa: {R: {o: 1}, Fa: {o: 1, d: 400}, eq: {o: 1, d: 400}} },
+    { titlu: 'Ridicarea', text: 'Apeși puțin peste 655 N și ranga se rotește în jurul sprijinului. Mâna coboară <b>de aproape 4 ori mai mult</b> decât urcă piatra: câștigi la forță, pierzi la drum.', fa: {bara: {r: -8}, R: {o: 0}, Fa: {o: 0}} },
+  ]
+});
+}
+</script>
+
+
 <div class="box"><h3>Exemplu rezolvat: cleștele</h3><p>Un clește taie un cui aflat la <strong>3 cm</strong> de articulație, iar mâna strânge la <strong>15 cm</strong> de articulație, cu <strong>600 N</strong>.</p>
 <p>R = Fa · bF / bR = 600 · 15 / 3 = <strong>3 000 N</strong>. Brațul de cinci ori mai lung înmulțește forța de cinci ori.</p></div>
 

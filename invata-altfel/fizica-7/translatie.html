@@ -173,6 +173,48 @@ tabs(); draw();
 <div class="box"><h3>Exemplu rezolvat: scândura trasă uniform</h3><p>O scândură de <strong>20 kg</strong> este trasă orizontal, <strong>cu viteză constantă</strong>, pe o podea orizontală. Coeficientul de frecare este <strong>μ = 0,3</strong> (g = 10 N/kg). Cât este forța de tracțiune F?</p>
 <p><strong>Pe Oy</strong> (scândura nu urcă și nu coboară): N = G = m · g = 20 · 10 = <strong>200 N</strong>.</p>
 <p><strong>Pe Ox</strong> (viteză constantă, deci echilibru): F = F_f = μ · N = 0,3 · 200 = <strong>60 N</strong>.</p></div>
+
+<div class="lab pasi" id="anim-scandura">
+<h3>Animație: forțele pe scândura trasă uniform</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Scândura de 20 kg trasă uniform: greutatea de 200 N e echilibrată de normală, iar tracțiunea de 60 N e echilibrată de frecare">
+<g id="sc-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină; lungimile săgeților nu sunt la scară. g = 10 N/kg.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('sc-desen'), u = Pasi.unelte(g);
+u.el('line', {x1: 10, y1: 200, x2: 390, y2: 200, stroke: 'currentColor', 'stroke-width': 2});
+for (let x = 20; x < 390; x += 18) u.el('line', {x1: x, y1: 200, x2: x - 10, y2: 212, stroke: 'currentColor', 'stroke-width': 1, opacity: .5});
+u.el('text', {x: 20, y: 30, 'font-size': 15, fill: 'currentColor', 'data-p': 'ey'}, 'Oy: N = G = 20 · 10 = 200 N');
+u.el('text', {x: 20, y: 54, 'font-size': 15, fill: 'currentColor', 'data-p': 'ex'}, 'Ox: F = Ff = 0,3 · 200 = 60 N');
+// tot ce se mișcă împreună cu scândura
+const t = Pasi.unelte(u.el('g', {'data-p': 'tot'}));
+t.el('rect', {x: 140, y: 172, width: 120, height: 28, rx: 3, fill: '#c9a26b', stroke: '#7a5a2b', 'stroke-width': 2});
+t.el('text', {x: 234, y: 192, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 700, fill: '#3b2a10'}, '20 kg');
+t.sageata(200, 186, 200, 252, {c: '#c1121f', p: 'G'});
+t.el('text', {x: 210, y: 250, 'font-size': 15, 'font-weight': 700, fill: '#c1121f', 'data-p': 'G'}, 'G');
+t.sageata(200, 172, 200, 106, {c: '#0b4f8a', p: 'N'});
+t.el('text', {x: 210, y: 116, 'font-size': 15, 'font-weight': 700, fill: '#0b4f8a', 'data-p': 'N'}, 'N');
+t.sageata(260, 186, 330, 186, {c: '#2a8a3e', p: 'F'});
+t.el('text', {x: 300, y: 176, 'font-size': 15, 'font-weight': 700, fill: '#2a8a3e', 'data-p': 'F'}, 'F');
+t.sageata(140, 198, 72, 198, {c: '#d4730a', p: 'Ff'});
+t.el('text', {x: 92, y: 188, 'font-size': 15, 'font-weight': 700, fill: '#d4730a', 'data-p': 'Ff'}, 'Ff');
+t.sageata(170, 150, 230, 150, {c: 'var(--acc)', p: 'v', w: 3});
+t.el('text', {x: 200, y: 140, 'text-anchor': 'middle', 'font-size': 14, fill: 'var(--acc)', 'data-p': 'v'}, 'v constantă');
+Pasi.porneste(document.getElementById('anim-scandura'), {
+  start: {G: {o: 0}, N: {o: 0}, F: {o: 0}, Ff: {o: 0}, v: {o: 0}, ey: {o: 0}, ex: {o: 0}},
+  pasi: [
+    { titlu: 'Corpul', text: 'Desenezi scândura (<b>20 kg</b>) pe podea. Coeficientul de frecare este <b>μ = 0,3</b>.' },
+    { titlu: 'Pe verticală (Oy)', text: 'Greutatea <b>G = m · g = 200 N</b> trage în jos, iar podeaua împinge în sus cu normala <b>N</b>. Scândura nu urcă și nu coboară, deci <b>N = G = 200 N</b>.', fa: {G: {o: 1}, N: {o: 1, d: 300}, ey: {o: 1, d: 300}} },
+    { titlu: 'Pe orizontală (Ox)', text: 'Tragi cu forța <b>F</b> spre dreapta. Frecarea <b>Ff = μ · N = 0,3 · 200 = 60 N</b> se opune mișcării.', fa: {Ff: {o: 1}, F: {o: 1, d: 300}, ex: {o: 1, d: 300}} },
+    { titlu: 'R = 0', text: 'Viteza e <b>constantă</b>, deci forțele se anulează pe fiecare axă: <b>F = Ff = 60 N</b>. Scândura alunecă uniform, iar forțele merg odată cu ea.', fa: {v: {o: 1}, tot: {x: 40}} },
+  ]
+});
+}
+</script>
+
 <p>Observă: „cu viteză constantă” sau „uniform” în enunț îți spune că poți folosi <strong>R = 0</strong>. La fel, dinamometrul care trage uniform un corp arată exact <strong>forța de frecare</strong>.</p>
 <div class="box ro"><h3>Podul de la Cernavodă și cele 15 locomotive</h3><p>Podul construit de inginerul <strong>Anghel Saligny</strong> peste Dunăre, la Cernavodă, a fost inaugurat în <strong>1895</strong>. Cu viaductele lui, avea aproape <strong>4,1 km</strong>, cel mai lung pod din Europa la vremea aceea. La recepție, un convoi de <strong>15 locomotive</strong> l-a traversat cu <strong>60 km/h</strong>. Fiecare parte a podului a rămas în echilibru: greutatea podului și a trenului a fost anulată de forțele cu care pilele au împins în sus.</p></div>
 
