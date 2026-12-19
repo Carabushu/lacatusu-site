@@ -62,6 +62,51 @@
 <h2 id="razboi">Războiul schimbă totul</h2>
 <p>În <strong>Primul Război Mondial</strong>, bărbații au fost trimiși pe front. Femeile le-au luat locul în <strong>fabrici și uzine</strong>, în birouri și în transporturi, adică în domenii economice care până atunci le erau interzise. Au organizat <strong>asistența socială și sanitară</strong>: au îngrijit răniții, au deschis cantine pentru săraci și orfelinate; unele au fost chiar spioane sau au luptat.</p>
 <p>După război, nu mai puteai spune că femeile „nu sunt în stare” să muncească sau să conducă. <strong>Modelele tradiționale de viață</strong> s-au schimbat, iar statutul femeii în viața publică a crescut.</p>
+<div class="lab pasi" id="anim-fe-razboi">
+<h3>Animație: cum a schimbat războiul viața femeilor</h3>
+<svg viewBox="0 0 400 202" role="img" aria-label="Schemă în pași: bărbații pleacă pe front, femeile le iau locul în fabrici, birouri și transporturi, îngrijesc răniții, iar după război statutul lor crește.">
+<g id="fe-razboi-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Schemă simplificată a schimbărilor din Primul Război Mondial (1914–1918).</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('fe-razboi-desen'), u = Pasi.unelte(g);
+const P = [[68, 70], [200, 70], [332, 70], [332, 162], [200, 162]], S = [["bărbații", "pleacă pe front"], ["femeile", "în fabrici"], ["birouri", "și transporturi"], ["îngrijesc", "răniții"], ["după război:", "„sunt în stare!”"]];
+if ("Primul Război Mondial, 1914–1918") u.el('text', {x: 200, y: 22, 'text-anchor': 'middle', 'font-size': 14, fill: 'currentColor', 'font-style': 'italic'}, "Primul Război Mondial, 1914–1918");
+for (let i = 1; i < P.length; i++) {
+  const [a, b] = [P[i - 1], P[i]];
+  if (a[1] === b[1]) { const s = Math.sign(b[0] - a[0]); u.sageata(a[0] + s * 56, a[1], b[0] - s * 58, b[1], {c: 'var(--acc)', p: 'a' + i, w: 3}); }
+  else u.sageata(a[0], a[1] + 25, b[0], b[1] - 27, {c: 'var(--acc)', p: 'a' + i, w: 3});
+}
+P.forEach(([x, y], i) => {
+  u.el('rect', {x: x - 54, y: y - 24, width: 108, height: 48, rx: 10, fill: 'var(--bg)', stroke: 'var(--acc)', 'stroke-width': 2, 'data-p': 'b' + i});
+  const [r1, r2] = S[i];
+  u.el('text', {x, y: r2 ? y - 3 : y + 5, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 700, fill: 'currentColor', 'data-p': 't' + i}, r1);
+  if (r2) u.el('text', {x, y: y + 14, 'text-anchor': 'middle', 'font-size': 13, fill: 'currentColor', 'data-p': 't' + i}, r2);
+});
+const punct = u.el('circle', {cx: P[0][0], cy: P[0][1] - 24, r: 7, fill: '#e0a800', stroke: '#7a5a00', 'stroke-width': 1.5, 'data-p': 'pt'});
+if ("dreptul|de vot?") { const a = P[P.length - 1], b = [68, 162];
+  if (a[1] === b[1]) { const s = Math.sign(b[0] - a[0]); u.sageata(a[0] + s * 56, a[1], b[0] - s * 40, b[1], {c: 'var(--acc)', p: 'jos', w: 3}); }
+  else u.sageata(a[0], a[1] + 25, b[0], b[1] - 20, {c: 'var(--acc)', p: 'jos', w: 3});
+  "dreptul|de vot?".split('|').forEach((r, k, all) => u.el('text', {x: b[0], y: b[1] + 6 + (k - (all.length - 1) / 2) * 19, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'jos'}, r)); }
+const start = {pt: {o: 0}, jos: {o: 0}};
+P.forEach((_, i) => { start['b' + i] = {o: .3}; start['t' + i] = {o: .3}; if (i) start['a' + i] = {o: 0}; });
+const pasi = [["Frontul", "Milioane de <b>bărbați</b> sunt trimiși pe front. Cine mai lucrează acasă?"], ["Fabricile", "Femeile le iau locul în <b>fabrici și uzine</b>: domenii care până atunci le erau interzise."], ["Birourile", "Lucrează și în <b>birouri</b> și în <b>transporturi</b>."], ["Asistența", "Organizează <b>asistența socială și sanitară</b>: îngrijesc răniții, deschid cantine pentru săraci și orfelinate. Unele sunt chiar spioane sau luptă."], ["După război", "Nimeni nu mai poate spune că femeile „nu sunt în stare” să muncească sau să conducă. <b>Modelele tradiționale de viață</b> se schimbă."], ["Statutul femeii crește", "Statutul femeii în viața publică <b>crește</b>. Următorul pas: <b>dreptul de vot</b>, despre care citești mai jos."]].map(([titlu, text], k) => {
+  const fa = {};
+  if (k < P.length) {
+    fa['b' + k] = {o: 1, w: 4.5}; fa['t' + k] = {o: 1}; if (k) fa['a' + k] = {o: 1};
+    if (k) fa['b' + (k - 1)] = {w: 2};
+    fa.pt = {o: 1, x: P[k][0] - P[0][0], y: P[k][1] - P[0][1]};
+  } else { fa.jos = {o: 1}; fa.pt = {o: 0}; fa['b' + (P.length - 1)] = {w: 2}; }
+  return {titlu, text, fa};
+});
+Pasi.porneste(document.getElementById("anim-fe-razboi"), {start, pasi});
+}
+</script>
+
+
 <div class="mini" data-at="razboi"></div>
 
 <h2 id="vot">Lupta pentru dreptul de vot</h2>

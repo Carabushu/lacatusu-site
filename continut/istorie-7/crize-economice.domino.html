@@ -1,0 +1,36 @@
+<div class="lab pasi" id="anim-cr-domino">
+<h3>Animație: falimentele în lanț, ca piesele de domino</h3>
+<svg viewBox="0 0 400 240" role="img" aria-label="Piese de domino care cad una după alta: bursa, băncile, fabricile, magazinele, apoi șomajul și nemulțumirea">
+<g id="cr-dom-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Schemă simplificată: în realitate, falimentele s-au petrecut în paralel, în multe țări, pe parcursul a câțiva ani (1929–1933).</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('cr-dom-desen'), u = Pasi.unelte(g);
+const N = ['bursa', 'băncile', 'fabricile', 'magazinele', 'șomajul', 'nemulțumirea'];
+u.el('line', {x1: 10, y1: 180, x2: 390, y2: 180, stroke: 'currentColor', 'stroke-width': 2});
+N.forEach((a, i) => {
+  const x = 14 + i * 58;
+  const d = Pasi.unelte(u.el('g', {'data-p': 'd' + i, 'data-o': `${x + 16} 180`}));
+  d.el('rect', {x, y: 96, width: 16, height: 84, rx: 3, fill: i < 4 ? '#7a4410' : '#c1121f', stroke: '#3a2008', 'stroke-width': 1.5});
+  d.el('circle', {cx: x + 8, cy: 118, r: 3, fill: '#fff'}); d.el('circle', {cx: x + 8, cy: 156, r: 3, fill: '#fff'});
+  u.el('text', {x: x + 8, y: 200 + (i % 2) * 20, 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 700, fill: 'currentColor', 'data-p': 't' + i}, a);
+});
+u.el('text', {x: 200, y: 40, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'sus'}, '24 octombrie 1929, „Joia Neagră”');
+const cade = i => ({['d' + i]: {r: i < 5 ? 30 : 70}, ['t' + i]: {o: 1}});
+const st = {}; N.forEach((_, i) => st['t' + i] = {o: .35});
+Pasi.porneste(document.getElementById('anim-cr-domino'), {
+  start: {...st, sus: {o: 0}},
+  pasi: [
+    { titlu: 'Bursa', text: '<b>24 octombrie 1929</b>, „Joia Neagră”: la <b>bursa din New York</b> prețul acțiunilor se prăbușește. Mulți oameni pierd tot.', fa: {sus: {o: 1}, ...cade(0)} },
+    { titlu: 'Băncile', text: 'Oamenii ruinați nu-și mai pot da înapoi împrumuturile, iar alții își retrag economiile: <b>băncile dau faliment</b>.', fa: cade(1) },
+    { titlu: 'Fabricile', text: 'Fără bani și credite, se produce mai mult decât se poate cumpăra (<b>supraproducție și subconsum</b>): <b>fabricile se închid</b>.', fa: cade(2) },
+    { titlu: 'Magazinele', text: 'Oamenii cumpără tot mai puțin, așa că și <b>magazinele</b> se închid. Acestea sunt <b>falimentele în lanț</b>.', fa: cade(3) },
+    { titlu: 'Șomajul', text: '<b>Șomaj de masă</b>: în SUA, un sfert din populația activă a rămas fără lucru în 1932–1933. Salariile și nivelul de trai scad.', fa: cade(4) },
+    { titlu: 'Nemulțumirea', text: 'Apar greve și „marșuri ale foamei”. În unele state, nemulțumirea ajută <b>regimurile autoritare și totalitare</b> să ajungă la putere, de exemplu <b>naziștii în Germania</b>.', fa: cade(5) },
+  ]
+});
+}
+</script>
