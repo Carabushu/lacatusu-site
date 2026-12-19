@@ -32,7 +32,8 @@ python3 tools/build.py
 - `continut/<materie>-<clasa>/<slug>.<nume>.html`: laboratorul interactiv al lecției, inclus cu `[[lab nume]]`.
 - `continut/<materie>-<clasa>/teste-u<N>.yaml`: banca testelor recapitulative ale unității N (model: `continut/MODEL-teste.yaml`). Generatorul face `invata-altfel/<materie>-<clasa>/teste-u<N>.html`: 10 teste a câte 10 întrebări (I. 4 alegere, II. 3 A/F, III. completare, IV. asociere, V. aplicație), 9 p + 1 p din oficiu, notă rotunjită; linkurile din cuprins, lecții și Exersează apar singure. Motorul: `invata-altfel/teste.js` (generic, nu-l modifica pentru o unitate).
 - **Nu edita direct** fișierele generate (`invata-altfel/<materie>-<clasa>/*.html`, `invata-altfel/intrebari.js`, `teste-u*.html`): se suprascriu. Editează YAML-ul și rulează generatorul. Commit atât sursa, cât și fișierele generate (GitHub Pages servește HTML-ul).
-- Fișierele scrise de mână: `invata-altfel/index.html`, `exerseaza.html`, `quiz.js`, `teste.js`, `style.css`, `lab3d.js`, `harta.js`, `analiza.js`, `franceza.js` (hărțile din `harti/` se fac cu `tools/harti.py`).
+- Fișierele scrise de mână: `invata-altfel/index.html`, `exerseaza.html`, `quiz.js`, `teste.js`, `style.css`, `lab3d.js`, `harta.js`, `analiza.js`, `franceza.js`, `pagina.js` (hărțile din `harti/` se fac cu `tools/harti.py`).
+- `invata-altfel/pagina.js` (inclus de generator în fiecare lecție): bara de progres a citirii, secțiunea curentă luminată în bara de secțiuni, „Tu ce crezi?” cu butoane și textul din desenele SVG mărit spre 12 px pe telefon (cel mult +25%, doar dacă etichetele nu se suprapun). Butonul „Lecția următoare” îl pune generatorul, după ordinea din `materie.yaml`.
 
 ## Modele 3D în laboratoare (three.js)
 
@@ -89,7 +90,7 @@ Lecțiile de referință: `continut/biologie-7/gustul.yaml` și `continut/chimie
 
 1. Hero colorat: materia · unitatea, titlu-întrebare captivant, 1–2 propoziții, etichete (durată, nr. întrebări), un desen SVG.
 2. Bara de secțiuni (`.toc`), cu ancore.
-3. „Înainte să citești: tu ce crezi?” cu `<details>` (3 variante + răspuns explicat).
+3. „Înainte să citești: tu ce crezi?”: cheia `ghiceste`, cu `variante` scrise „a) … · b) … · c) …” (devin butoane) și `raspuns` care începe cu litera corectă (ex. `**b)**`); generatorul oprește build-ul dacă nu le găsește.
 4. Secțiuni scurte (`<h2 id="...">`), fiecare urmată de `<div class="mini" data-at="<id>"></div>` (1–2 întrebări „Verifică rapid”).
 5. Cel puțin un „Laborator” interactiv (`<div class="lab">`): desen SVG pe care elevul îl atinge sau îl modifică, cu mod „explorează” și mod „provocare/găsește”. Script inline, vanilla JS, în bloc `{ }`.
 6. „Exemplu rezolvat” (casetă `.box`), „În România” (casetă `.box.ro`) cu un fapt românesc verificat, experiment acasă sigur (dacă se potrivește).

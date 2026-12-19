@@ -12,9 +12,9 @@ hero_svg: |
   <svg viewBox="0 0 400 400" role="img" aria-label="Ce arată desenul">…</svg>
 ghiceste:
   intrebare: "Situația din viața de zi cu zi + întrebarea."
-  variante: "a) … · b) … · c) …"
+  variante: "a) … · b) … · c) …"   # devin butoane; despărțite de „ · ”
   raspuns: |
-    **b) …** Explicația, legată de lecție.
+    **b) …** Explicația, legată de lecție. (Începe cu litera variantei corecte: așa știe pagina dacă elevul a ghicit.)
 toc_extra:                    # opțional: ancore din interiorul secțiunilor, în bara de sus
 - [id_secțiune, ancora, Eticheta]
 sectiuni:

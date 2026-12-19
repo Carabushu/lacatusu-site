@@ -39,9 +39,13 @@
 
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Câte puncte are testul „Je vérifie mes savoir-faire” din manual?</p>
-<details><summary>a) 10 · b) 50 · c) 100. Vezi răspunsul</summary>
+<div class="ghici" data-ok="c">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>10</span></button><button type="button" data-k="b"><span class="k">b</span><span>50</span></button><button type="button" data-k="c"><span class="k">c</span><span>100</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
 <p><strong>c) 100 de puncte</strong>, în 6 exerciții. Între 90 și 100: <em>Bravo, bon travail !</em>; între 80 și 89: <em>Assez bien !</em>; sub 80: <em>Tu dois améliorer ton travail.</em></p>
 </details>
+</div>
 
 <h2 id="notions">Tout ce qu'il faut savoir</h2>
 <table>
@@ -191,6 +195,8 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 12})})
 <div id="quiz"></div>
 <p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u5.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 5).</p>
 
+<a class="urm" href="index.html"><small>Ai ajuns la ultima lecție gata</small><b>Toate lecțiile de limba franceză →</b></a>
+
 <h2 id="surse">Surse</h2>
 <ul class="src">
 <li>Manualul de limba franceză pentru clasa a VII-a, Editura Booklet, Unitatea 5, „Je vérifie mes savoir-faire” (pagina 82) și soluțiile de la pagina 136; exemplele din lecție sunt scrise independent.</li>
@@ -216,5 +222,6 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 12})})
 
 <script src="../intrebari.js"></script>
 <script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
 </body>
 </html>
