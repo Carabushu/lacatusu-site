@@ -60,6 +60,48 @@
 <p>Pe <strong>10 decembrie 1948</strong>, la <strong>Paris</strong>, Adunarea Generală a ONU a adoptat <strong>Declarația Universală a Drepturilor Omului</strong> (Rezoluția 217). De aceea, <strong>10 decembrie</strong> este <strong>Ziua internațională a drepturilor omului</strong>.</p>
 <div class="test"><div><h3>Ce cere testul (după manual)</h3><p><strong>Manualul:</strong> Declarația a fost semnată de 58 de state; multe s-au abținut, între ele URSS și statele din Estul Europei.</p></div><div><h3>Ce știu istoricii azi</h3><p>ONU avea atunci <strong>58 de membri</strong>. La vot, <strong>48</strong> au fost pentru, <strong>0</strong> împotrivă, <strong>8</strong> s-au abținut (URSS, RSS Ucraineană, RSS Bielorusă, Polonia, Cehoslovacia, Iugoslavia, Africa de Sud, Arabia Saudită), iar 2 n-au votat. Declarația nu se „semnează” ca un tratat: se adoptă prin vot.</p></div></div>
 
+<div class="lab pasi" id="anim-dr-vot">
+<h3>Animație: votul din 10 decembrie 1948</h3>
+<svg viewBox="0 0 400 250" role="img" aria-label="Cei 58 de membri ai ONU la votul Declarației: 48 pentru, 0 împotrivă, 8 abțineri, 2 n-au votat">
+<g id="dr-vot-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Un punct = un stat membru al ONU în 1948. Cifrele sunt cele din caseta „Ce știu istoricii azi” de mai sus.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('dr-vot-desen'), u = Pasi.unelte(g);
+u.el('text', {x: 200, y: 22, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 700, fill: 'currentColor'}, 'Adunarea Generală a ONU, Paris');
+for (let i = 0; i < 58; i++) {
+  const r = Math.floor(i / 12), c = i % 12;
+  u.el('circle', {cx: 46 + c * 28, cy: 50 + r * 28, r: 10, fill: 'var(--bg)', stroke: '#5b6270', 'stroke-width': 1.5, 'data-p': 'd' + i});
+}
+const L = [['#2a8a3e', 'pentru', 'pt'], ['#c1121f', 'împotrivă', 'im'], ['#e0a800', 'abțineri', 'ab'], ['var(--bg)', 'n-au votat', 'nv']];
+L.forEach(([c, t, p], i) => {
+  const x = 20 + i * 96;
+  u.el('circle', {cx: x + 8, cy: 206, r: 8, fill: c, stroke: '#5b6270', 'data-p': p});
+  u.el('text', {x: x + 22, y: 211, 'font-size': 13, fill: 'currentColor', 'data-p': p}, t);
+  u.el('text', {x: x + 22, y: 232, 'font-size': 18, 'font-weight': 700, fill: c === 'var(--bg)' ? 'currentColor' : c, 'data-p': p}, ['48', '0', '8', '2'][i]);
+});
+const st = {pt: {o: 0}, im: {o: 0}, ab: {o: 0}, nv: {o: 0}}, pentru = {}, abt = {};
+for (let i = 0; i < 58; i++) st['d' + i] = {o: 0};
+const apar = {}; for (let i = 0; i < 58; i++) apar['d' + i] = {o: 1, d: i * 15};
+for (let i = 0; i < 48; i++) pentru['d' + i] = {o: 1, f: '#2a8a3e', d: i * 20};
+for (let i = 48; i < 56; i++) abt['d' + i] = {o: 1, f: '#e0a800', d: (i - 48) * 60};
+Pasi.porneste(document.getElementById('anim-dr-vot'), {
+  start: st,
+  pasi: [
+    { titlu: '58 de membri', text: 'Pe <b>10 decembrie 1948</b>, la <b>Paris</b>, Adunarea Generală a ONU votează Declarația. ONU avea atunci <b>58 de membri</b>.', fa: apar },
+    { titlu: 'Pentru', text: '<b>48</b> de state votează <b>pentru</b>.', fa: {...pentru, pt: {o: 1}} },
+    { titlu: 'Împotrivă: niciunul', text: '<b>Niciun stat</b> nu votează împotrivă.', fa: {im: {o: 1}} },
+    { titlu: 'Abțineri', text: '<b>8 state se abțin</b>: URSS, RSS Ucraineană, RSS Bielorusă, Polonia, Cehoslovacia, Iugoslavia (statele comuniste), Africa de Sud și Arabia Saudită. <b>2</b> n-au votat.', fa: {...abt, ab: {o: 1}, nv: {o: 1}} },
+    { titlu: 'Adoptată', text: 'Declarația e <b>adoptată prin vot</b> (nu „semnată” ca un tratat). De aceea, <b>10 decembrie</b> este <b>Ziua internațională a drepturilor omului</b>. La test scrii ce spune manualul: 58 de state, multe abțineri, între ele URSS și statele din Est.' },
+  ]
+});
+}
+</script>
+
+
 <div class="mini" data-at="nasterea"></div>
 
 

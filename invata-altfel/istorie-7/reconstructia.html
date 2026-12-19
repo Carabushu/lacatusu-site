@@ -87,6 +87,47 @@
 </tbody>
 </table>
 <p><strong>De ce n-a primit Estul?</strong> Planul a fost oferit și statelor din Est, dar <strong>URSS le-a interzis</strong> să-l accepte, ca să nu ajungă sub influența americană. În locul lui, în <strong>1949</strong> a creat <strong>CAER</strong> (Consiliul de Ajutor Economic Reciproc), organizația economică a statelor comuniste. România a fost membru fondator.</p>
+<div class="lab pasi" id="anim-re-marshall">
+<h3>Animație: unde au ajuns banii Planului Marshall</h3>
+<svg viewBox="0 0 400 280" role="img" aria-label="SUA trimit ajutor Europei de Vest prin Planul Marshall: Marea Britanie 3 297, Franța 2 296, Germania de Vest 1 448, Italia 1 204 milioane de dolari; URSS interzice statelor din Est să-l primească și creează CAER în 1949">
+<g id="re-ma-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Sumele sunt cele din tabelul de mai sus (milioane de dolari); lungimea barelor e la scară. Doar 4 din cele 16 țări sunt desenate.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('re-ma-desen'), u = Pasi.unelte(g);
+u.el('rect', {x: 120, y: 6, width: 160, height: 30, rx: 8, fill: '#1f3f7a'});
+u.el('text', {x: 200, y: 27, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 700, fill: '#fff'}, 'SUA, 1948–1951');
+const T = [['Marea Britanie', 3297], ['Franța', 2296], ['Germania de Vest', 1448], ['Italia', 1204]], X = 130, K = 200 / 3297;
+T.forEach(([n, v], i) => {
+  const y = 56 + i * 34;
+  u.el('text', {x: X - 6, y: y + 15, 'text-anchor': 'end', 'font-size': 12, fill: 'currentColor'}, n);
+  u.el('rect', {x: X, y, width: v * K, height: 22, rx: 3, fill: '#2a8a3e', 'data-p': 'b' + i, 'data-o': `${X} ${y + 11}`});
+  u.el('text', {x: X + v * K + 6, y: y + 16, 'font-size': 13, 'font-weight': 700, fill: 'currentColor', 'data-p': 'v' + i}, String(v).replace(/\B(?=(\d{3})+(?!\d))/g, ' '));
+});
+u.el('text', {x: 20, y: 208, 'font-size': 12, fill: 'currentColor', 'data-p': 'tot'}, '+ încă 12 țări: în total, cam 13 miliarde de dolari');
+u.el('rect', {x: 10, y: 222, width: 380, height: 50, rx: 8, fill: '#9aa0a6', 'fill-opacity': .2, stroke: '#5b6270', 'data-p': 'est'});
+u.el('text', {x: 22, y: 243, 'font-size': 13, 'font-weight': 700, fill: 'currentColor', 'data-p': 'est'}, 'Estul (statele comuniste)');
+u.el('text', {x: 22, y: 262, 'font-size': 12, fill: '#c1121f', 'font-weight': 700, 'data-p': 'nu'}, '✕ URSS interzice ajutorul');
+u.el('text', {x: 378, y: 256, 'text-anchor': 'end', 'font-size': 15, 'font-weight': 700, fill: '#c1121f', 'data-p': 'caer'}, '1949: CAER');
+const st = {tot: {o: 0}, est: {o: 0}, nu: {o: 0}, caer: {o: 0}}, cresc = {};
+T.forEach((_, i) => { st['b' + i] = {sx: 0.01}; st['v' + i] = {o: 0}; cresc['b' + i] = {sx: 1, d: i * 200}; cresc['v' + i] = {o: 1, d: 500 + i * 200}; });
+Pasi.porneste(document.getElementById('anim-re-marshall'), {
+  start: st,
+  pasi: [
+    { titlu: 'Propunerea', text: 'În <b>1947</b>, secretarul de stat american <b>George Marshall</b> propune un plan de ajutor pentru refacerea Europei, ieșită din război în ruine.' },
+    { titlu: 'Ajutorul', text: 'Între <b>1948 și 1951</b>, SUA trimit bani, alimente, mașini și combustibil. Cel mai mult primesc <b>Marea Britanie</b> și <b>Franța</b>.', fa: cresc },
+    { titlu: '16 țări', text: 'În total, cam <b>13 miliarde de dolari</b>, pentru <b>16 țări</b> din vestul și sudul Europei.', fa: {tot: {o: 1}} },
+    { titlu: 'Estul refuză', text: 'Planul a fost oferit și statelor din Est, dar <b>URSS le-a interzis</b> să-l accepte, ca să nu ajungă sub influența americană.', fa: {est: {o: 1}, nu: {o: 1}} },
+    { titlu: 'CAER', text: 'În locul lui, în <b>1949</b> URSS creează <b>CAER</b> (Consiliul de Ajutor Economic Reciproc), organizația economică a statelor comuniste. <b>România</b> a fost membru fondator.', fa: {caer: {o: 1}} },
+  ]
+});
+}
+</script>
+
+
 <div class="box sci"><h3>Ce știu istoricii azi</h3><p>Planul Marshall nu a fost doar generozitate: SUA voiau o Europă de Vest prosperă, care să cumpere produse americane și să nu fie atrasă de comunism. Și economiștii azi spun că ajutorul a contat, dar că refacerea s-a datorat mai ales muncii europenilor și cooperării dintre ei.</p></div>
 
 <div class="mini" data-at="marshall"></div>

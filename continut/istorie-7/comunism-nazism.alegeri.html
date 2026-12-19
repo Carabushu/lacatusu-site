@@ -1,0 +1,45 @@
+<div class="lab pasi" id="anim-cn-alegeri">
+<h3>Animație: cum au ajuns naziștii la putere</h3>
+<svg viewBox="0 0 400 290" role="img" aria-label="Locurile naziștilor în Reichstag: 12 în 1928, 107 în 1930, 230 în iulie 1932, 196 în noiembrie 1932; Hitler cancelar în 1933 și Führer în 1934">
+<g id="cn-al-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Datele sunt cele din tabelul de mai sus (locuri ale NSDAP în Reichstag). Înălțimea barelor e la scară.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('cn-al-desen'), u = Pasi.unelte(g);
+const B = [['1928', 12, 'locul IX'], ['1930', 107, 'locul II'], ['iul. 1932', 230, 'locul I'], ['nov. 1932', 196, 'locul I']];
+const Y = 220, K = 0.68; // 0,68 px pe loc
+u.el('line', {x1: 20, y1: Y, x2: 300, y2: Y, stroke: 'currentColor', 'stroke-width': 2});
+u.el('text', {x: 160, y: 24, 'text-anchor': 'middle', 'font-size': 13, fill: 'currentColor'}, 'locuri ale naziștilor în Reichstag');
+B.forEach(([an, n, loc], i) => {
+  const x = 34 + i * 68, h = n * K;
+  u.el('rect', {x, y: Y - h, width: 46, height: h, fill: '#5b3a1a', 'data-p': 'b' + i, 'data-o': `${x + 23} ${Y}`});
+  u.el('text', {x: x + 23, y: Y - h - 8, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'currentColor', 'data-p': 'n' + i}, String(n));
+  u.el('text', {x: x + 23, y: Y + 18, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, an);
+  u.el('text', {x: x + 23, y: Y + 34, 'text-anchor': 'middle', 'font-size': 11, fill: 'var(--acc)', 'data-p': 'n' + i}, loc);
+});
+u.el('rect', {x: 100, y: 262, width: 190, height: 24, rx: 6, fill: '#c1121f', 'fill-opacity': .12, 'data-p': 'criza'});
+u.el('text', {x: 195, y: 279, 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 700, fill: '#c1121f', 'data-p': 'criza'}, 'Marea Criză (1929–1933)');
+u.el('text', {x: 352, y: 110, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'c33'}, 'ian. 1933');
+u.el('text', {x: 352, y: 128, 'text-anchor': 'middle', 'font-size': 13, fill: 'currentColor', 'data-p': 'c33'}, 'Hitler cancelar');
+u.el('text', {x: 352, y: 168, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'c34'}, '1934');
+u.el('text', {x: 352, y: 186, 'text-anchor': 'middle', 'font-size': 13, fill: 'currentColor', 'data-p': 'c34'}, 'Führer: control');
+u.el('text', {x: 352, y: 202, 'text-anchor': 'middle', 'font-size': 13, fill: 'currentColor', 'data-p': 'c34'}, 'total');
+const st = {criza: {o: 0}, c33: {o: 0}, c34: {o: 0}};
+B.forEach((_, i) => { st['b' + i] = {sy: 0.01}; st['n' + i] = {o: 0}; });
+const bara = i => ({['b' + i]: {sy: 1}, ['n' + i]: {o: 1, d: 400}});
+Pasi.porneste(document.getElementById('anim-cn-alegeri'), {
+  start: st,
+  pasi: [
+    { titlu: '1928', text: 'În <b>1928</b>, partidul nazist (NSDAP) era mic: <b>12 locuri</b> în Reichstag (parlamentul Germaniei), abia pe locul al IX-lea.', fa: bara(0) },
+    { titlu: '1930', text: 'Vine <b>Marea Criză</b> (1929–1933): șomaj, sărăcie, frică. Naziștii profită de nemulțumire: în <b>1930</b> au <b>107 locuri</b>, al doilea partid.', fa: {...bara(1), criza: {o: 1}} },
+    { titlu: 'Iulie 1932', text: 'În <b>iulie 1932</b>, naziștii ajung <b>primul partid</b>: <b>230 de locuri</b>.', fa: bara(2) },
+    { titlu: 'Noiembrie 1932', text: 'La alegerile din <b>noiembrie 1932</b> pierd câteva locuri (<b>196</b>), dar rămân primul partid.', fa: bara(3) },
+    { titlu: 'Cancelar', text: 'În <b>ianuarie 1933</b>, Hitler devine <b>cancelar</b> (șeful guvernului).', fa: {c33: {o: 1}} },
+    { titlu: 'Führer', text: 'În <b>1934</b> preia <b>controlul total</b>, ca <b>Führer</b>: partid unic, propagandă, Gestapo, lagăre de concentrare.', fa: {c34: {o: 1}} },
+  ]
+});
+}
+</script>

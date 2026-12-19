@@ -55,6 +55,47 @@
 
 <h2 id="poli">Bipolar, unipolar, multipolar</h2>
 <ol class="chain"><li><strong>1945–1991, lumea bipolară:</strong> două superputeri cu forță militară și economică asemănătoare, <strong>SUA</strong> și <strong>URSS</strong>. Celelalte state se aliau cu una dintre ele.</li><li><strong>Anii 1990, lumea unipolară:</strong> după destrămarea URSS (1991), <strong>SUA</strong> rămân singura superputere.</li><li><strong>Secolul XXI, lumea multipolară:</strong> apar noi centre de putere care pot contesta deciziile americane: <strong>China</strong>, <strong>Uniunea Europeană</strong>, <strong>Federația Rusă</strong>, <strong>Japonia</strong> (și, tot mai mult, <strong>India</strong>). Deciziile mari se iau din mai multe centre.</li></ol>
+
+<div class="lab pasi" id="anim-lc-poli">
+<h3>Animație: bipolar, unipolar, multipolar</h3>
+<svg viewBox="0 0 400 260" role="img" aria-label="1945–1991 lumea bipolară, cu SUA și URSS; după 1991 lumea unipolară, cu SUA singura superputere; în secolul XXI lumea multipolară, cu China, Uniunea Europeană, Rusia, Japonia și India">
+<g id="lc-poli-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Schemă, nu hartă: mărimea cercurilor arată doar ideea de „centru de putere”, nu o măsurătoare.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('lc-poli-desen'), u = Pasi.unelte(g);
+const pol = (x, y, r, c, t, p) => {
+  u.el('circle', {cx: x, cy: y, r, fill: c, 'fill-opacity': .85, 'data-p': p});
+  u.el('text', {x, y: y + 5, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 700, fill: '#fff', 'data-p': p + 'T'}, t);
+};
+const aliati = (x, y, p, c) => [[-70, -40], [-78, 20], [-40, 66], [40, 66], [70, -48]].forEach(([dx, dy]) => {
+  if ((p === 'aS' && dx > 60) || (p === 'aU' && dx < -60)) return;
+  u.el('line', {x1: x, y1: y, x2: x + dx, y2: y + dy, stroke: c, 'stroke-width': 1.5, 'stroke-dasharray': '3 3', 'data-p': p});
+  u.el('circle', {cx: x + dx, cy: y + dy, r: 8, fill: '#9aa0a6', stroke: c, 'stroke-width': 2, 'data-p': p});
+});
+aliati(130, 120, 'aS', '#1f5fbf'); aliati(280, 120, 'aU', '#c1121f');
+pol(130, 120, 46, '#1f5fbf', 'SUA', 'sua'); pol(280, 120, 46, '#c1121f', 'URSS', 'urss');
+[[184, 226], [206, 216], [226, 230], [198, 240]].forEach(([x, y]) => u.el('circle', {cx: x, cy: y, r: 7, fill: '#2a8a3e', 'data-p': 'nea'}));
+u.el('text', {x: 244, y: 236, 'font-size': 12, fill: '#2a8a3e', 'font-weight': 700, 'data-p': 'nea'}, 'nealiniații (1961)');
+pol(58, 52, 32, '#003399', 'UE', 'ue'); pol(330, 44, 30, '#b8860b', 'China', 'ch'); pol(338, 196, 28, '#7a4fa0', 'Japonia', 'jp'); pol(50, 186, 26, '#d4730a', 'India', 'in');
+u.el('text', {x: 200, y: 24, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'era'}, '1945–1991: lumea bipolară');
+const noi = ['ue', 'ch', 'jp', 'in'], st = {nea: {o: 0}}, apar = {};
+noi.forEach(p => { st[p] = {o: 0, s: .3}; st[p + 'T'] = {o: 0}; apar[p] = {o: 1, s: 1}; apar[p + 'T'] = {o: 1, d: 400}; });
+Pasi.porneste(document.getElementById('anim-lc-poli'), {
+  start: st,
+  pasi: [
+    { titlu: 'Bipolară', text: '<b>1945–1991, lumea bipolară:</b> două superputeri, <b>SUA</b> și <b>URSS</b>, cu forță militară și economică asemănătoare. Celelalte state se aliau cu una dintre ele.', fa: {era: {t: '1945–1991: lumea bipolară'}} },
+    { titlu: 'Nealinierea', text: 'Multe state din <b>Lumea a Treia</b> n-au vrut să aleagă nicio tabără: au format <b>Mișcarea de Nealiniere</b> (Belgrad, <b>1961</b>; Nehru, Nasser, Tito).', fa: {nea: {o: 1}} },
+    { titlu: 'Unipolară', text: '<b>1991:</b> URSS se destramă. În anii 1990 lumea e <b>unipolară</b>: <b>SUA</b> rămân singura superputere.', fa: {era: {t: 'anii 1990: lumea unipolară'}, urss: {s: .5}, urssT: {t: 'Rusia', s: .8}, aU: {o: 0}, sua: {s: 1.15}} },
+    { titlu: 'Multipolară', text: '<b>Secolul XXI, lumea multipolară:</b> apar noi centre de putere: <b>China</b>, <b>Uniunea Europeană</b>, <b>Federația Rusă</b>, <b>Japonia</b> și tot mai mult <b>India</b>. Deciziile mari se iau din mai multe centre.', fa: {era: {t: 'secolul XXI: lumea multipolară'}, ...apar, sua: {s: 1}, urss: {s: .62}, aS: {o: .3}} },
+  ]
+});
+}
+</script>
+
 <p><strong>A treia cale:</strong> în Războiul Rece, multe state din <strong>Lumea a Treia</strong> (Asia, Africa, America Latină) n-au vrut să aleagă nicio tabără. Ele au format <strong>Mișcarea de Nealiniere</strong> (prima conferință: <strong>Belgrad, 1961</strong>). Fondatorii: <strong>Jawaharlal Nehru</strong> (primul prim-ministru al Indiei independente, 1947–1964), <strong>Gamal Abdel Nasser</strong> (președintele Egiptului) și <strong>Iosip Broz Tito</strong> (președintele Iugoslaviei comuniste).</p>
 <div class="mini" data-at="poli"></div>
 
