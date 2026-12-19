@@ -2,7 +2,11 @@
    1. bara de progres a citirii (sus, în culoarea materiei);
    2. secțiunea curentă luminată în bara de secțiuni (.toc);
    3. „Tu ce crezi?” cu butoane: alegi, vezi dacă ai ghicit, apoi explicația (fără JS rămâne „Vezi răspunsul”);
-   4. pe ecrane înguste, textul din desenele SVG se mărește spre 12 px (cel mult +25%; dacă etichetele s-ar suprapune, mai puțin sau deloc).
+   4. pe ecrane înguste, textul din desenele SVG se mărește spre 12 px (cel mult +25%; dacă etichetele s-ar suprapune, mai puțin sau deloc);
+   5. termenii din glosarul lecției („Cuvinte de știut”) devin atingibili în text: prima apariție din fiecare secțiune
+      arată definiția la atingere (pe calculator și la hover). Recunoaște și formele cu articol sau de plural (doar terminațiile obișnuite)
+      (atom → atomul, atomii; glandă → glandele). Nu atinge titlurile, laboratoarele, întrebările, linkurile și sursele.
+      La franceză nu se aplică: acolo atingerea textului în italic îl citește cu voce.
    Funcționează și cu desenele redesenate de laboratoare (le urmărește cu MutationObserver). */
 {
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -93,4 +97,86 @@ new MutationObserver(ms => {
 let ceas = 0;
 addEventListener('resize', () => { clearTimeout(ceas); ceas = setTimeout(toate, 150); });
 if (document.readyState === 'complete') toate(); else addEventListener('load', toate);
+// 5. Explicații la atingere, din glosarul lecției
+{
+const dl = document.querySelector('aside dl.gl'), art = document.querySelector('article.txt');
+if (dl && art && !document.body.classList.contains('fra')) {
+  const termeni = [], FINAL = '(?:a|ă|e|i|ii|ei|ea|ia|ie|iei|ua|aua|ul|ului|uri|urile|urilor|ele|elor|elui|le|lor|ile|ilor)?';
+  dl.querySelectorAll('dt').forEach(dt => {
+    const dd = dt.nextElementSibling;
+    if (!dd || dd.tagName !== 'DD') return;
+    const nume = dt.textContent.trim();
+    const forme = [nume.replace(/\s*\(.*?\)\s*/g, ' ').trim()];
+    (nume.match(/\((.*?)\)/g) || []).forEach(x => forme.push(x.slice(1, -1).trim()));
+    forme.flatMap(f => f.split(/\s*[\/;]\s*/)).filter(f => f.replace(/[^\p{L}]/gu, '').length >= 3).forEach(f => {
+      // fiecare cuvânt poate primi o terminație de articol sau de plural (atomul, glandele, receptorilor); vocala finală cade
+      const cuv = f.split(/\s+/).map(w => {
+        const e = w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        return /\p{L}$/u.test(w) ? (w.length >= 5 && /[aăeiuo]$/i.test(w) ? e.slice(0, -1) : e) + FINAL : e;
+      });
+      // un termen cu majusculă (Securitatea, Holocaust) se caută doar cu majusculă
+      termeni.push({ re: new RegExp('(?<!\\p{L})' + cuv.join('\\s+') + '(?!\\p{L})', /^\p{Lu}/u.test(f) ? 'u' : 'iu'), dt: nume, dd: dd.innerHTML, n: f.length });
+    });
+  });
+  termeni.sort((a, b) => b.n - a.n);
+  const SARI = 'h1,h2,h3,h4,a,button,summary,.lab,.mini,#quiz,.ghici .opts,svg,figure,.src,script,style,code,.urm,.tests-link,.term,.scena3d';
+  const vazut = new Set();
+  const walker = document.createTreeWalker(art, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+    acceptNode: n => n.nodeType === 1 ? (n.matches(SARI) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_SKIP) : NodeFilter.FILTER_ACCEPT
+  });
+  const noduri = [];
+  for (let n = walker.nextNode(); n; n = walker.nextNode()) noduri.push(n);
+  // secțiunea = câte titluri h2 sunt înaintea textului; termenul apare atingibil o dată pe secțiune
+  const h2 = [...art.querySelectorAll('h2')];
+  const secDe = nod => { let i = 0; while (i < h2.length && h2[i].compareDocumentPosition(nod) & Node.DOCUMENT_POSITION_FOLLOWING) i++; return i; };
+  const coada = noduri.map(n => [n, secDe(n)]);  // în ordinea din pagină
+  for (let i = 0; i < coada.length; i++) {
+    const [text, sec] = coada[i];
+    // cel mai devreme termen încă nefolosit în secțiune
+    let best = null;
+    for (const t of termeni) {
+      if (vazut.has(sec + '|' + t.dt)) continue;
+      const m = text.nodeValue.match(t.re);
+      if (m && (!best || m.index < best.m.index)) best = { t, m };
+    }
+    if (!best) continue;
+    vazut.add(sec + '|' + best.t.dt);
+    const cuv = text.splitText(best.m.index), dupa = cuv.splitText(best.m[0].length);
+    const sp = document.createElement('span');
+    sp.className = 'term'; sp.tabIndex = 0; sp.setAttribute('role', 'button'); sp.setAttribute('aria-expanded', 'false');
+    sp.dataset.dt = best.t.dt; sp.dataset.dd = best.t.dd; sp.textContent = cuv.nodeValue;
+    cuv.replaceWith(sp);
+    coada.splice(i + 1, 0, [dupa, sec]);  // restul textului poate avea alți termeni (înainte nu mai are: am luat cel mai devreme)
+  }
+  const tip = document.createElement('div');
+  tip.className = 'gl-tip'; tip.setAttribute('role', 'tooltip'); tip.id = 'gl-tip'; tip.hidden = true;
+  document.body.append(tip);
+  let activ = null, ceasTip = 0;
+  const ascunde = () => { if (!activ) return; activ.setAttribute('aria-expanded', 'false'); activ.removeAttribute('aria-describedby'); activ = null; tip.hidden = true; };
+  const arata = sp => {
+    if (activ === sp) return;
+    ascunde(); activ = sp;
+    sp.setAttribute('aria-expanded', 'true'); sp.setAttribute('aria-describedby', 'gl-tip');
+    tip.innerHTML = '<b></b> ' + sp.dataset.dd; tip.firstChild.textContent = sp.dataset.dt + ':';
+    tip.hidden = false;
+    const r = sp.getBoundingClientRect(), w = Math.min(320, innerWidth - 24);
+    tip.style.width = w + 'px';
+    tip.style.left = Math.max(12, Math.min(r.left + r.width / 2 - w / 2, innerWidth - w - 12)) + scrollX + 'px';
+    const h = tip.offsetHeight, sus = r.top - h - 10 > 0 && r.bottom + h + 10 > innerHeight;
+    tip.style.top = (sus ? r.top - h - 8 : r.bottom + 8) + scrollY + 'px';
+  };
+  const fin = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  art.addEventListener('click', e => { const sp = e.target.closest('.term'); if (!sp) return; activ === sp ? ascunde() : arata(sp); });
+  art.addEventListener('keydown', e => { const sp = e.target.closest('.term'); if (sp && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); activ === sp ? ascunde() : arata(sp); } });
+  if (fin) {
+    art.addEventListener('mouseover', e => { const sp = e.target.closest('.term'); if (sp) { clearTimeout(ceasTip); arata(sp); } });
+    art.addEventListener('mouseout', e => { if (e.target.closest('.term')) ceasTip = setTimeout(ascunde, 250); });
+    tip.addEventListener('mouseenter', () => clearTimeout(ceasTip));
+    tip.addEventListener('mouseleave', () => { ceasTip = setTimeout(ascunde, 250); });
+  }
+  document.addEventListener('click', e => { if (activ && !e.target.closest('.term, .gl-tip')) ascunde(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') ascunde(); });
+  addEventListener('resize', ascunde);
+}
+}
 }
