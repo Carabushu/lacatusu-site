@@ -1,8 +1,42 @@
 {
  "proba": false,
- "actualizat": "2026-12-18T12:37+02:00",
- "ziua": "2026-12-17",
- "meciuri": [],
+ "actualizat": "2026-12-19T12:07+02:00",
+ "ziua": "2026-12-18",
+ "meciuri": [
+  {
+   "liga": "SA",
+   "data": "2026-12-18T19:30+02:00",
+   "gazde": "Frosinone",
+   "oaspeti": "Lazio",
+   "gazde_full": "Frosinone Calcio",
+   "oaspeti_full": "SS Lazio",
+   "sg": 2,
+   "so": 6,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "BL1",
+   "data": "2026-12-18T21:30+02:00",
+   "gazde": "Bayern",
+   "oaspeti": "Bremen",
+   "gazde_full": "FC Bayern München",
+   "oaspeti_full": "SV Werder Bremen",
+   "sg": 2,
+   "so": 0,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "SA",
+   "data": "2026-12-18T21:45+02:00",
+   "gazde": "Lecce",
+   "oaspeti": "Inter",
+   "gazde_full": "US Lecce",
+   "oaspeti_full": "FC Internazionale Milano",
+   "sg": 1,
+   "so": 5,
+   "stare": "FINISHED"
+  }
+ ],
  "clasamente": {
   "PD": [
    {
@@ -279,15 +313,15 @@
     "loc": 1,
     "echipa": "Lazio",
     "full": "SS Lazio",
-    "meciuri": 15,
-    "puncte": 39
+    "meciuri": 16,
+    "puncte": 42
    },
    {
     "loc": 2,
     "echipa": "Inter",
     "full": "FC Internazionale Milano",
-    "meciuri": 15,
-    "puncte": 34
+    "meciuri": 16,
+    "puncte": 37
    },
    {
     "loc": 3,
@@ -314,7 +348,7 @@
     "loc": 6,
     "echipa": "Frosinone",
     "full": "Frosinone Calcio",
-    "meciuri": 15,
+    "meciuri": 16,
     "puncte": 27
    },
    {
@@ -377,7 +411,7 @@
     "loc": 15,
     "echipa": "Lecce",
     "full": "US Lecce",
-    "meciuri": 15,
+    "meciuri": 16,
     "puncte": 13
    },
    {
@@ -426,24 +460,24 @@
    },
    {
     "loc": 2,
+    "echipa": "Bayern",
+    "full": "FC Bayern München",
+    "meciuri": 14,
+    "puncte": 29
+   },
+   {
+    "loc": 3,
     "echipa": "Leverkusen",
     "full": "Bayer 04 Leverkusen",
     "meciuri": 13,
     "puncte": 28
    },
    {
-    "loc": 3,
+    "loc": 4,
     "echipa": "Freiburg",
     "full": "SC Freiburg",
     "meciuri": 13,
     "puncte": 27
-   },
-   {
-    "loc": 4,
-    "echipa": "Bayern",
-    "full": "FC Bayern München",
-    "meciuri": 13,
-    "puncte": 26
    },
    {
     "loc": 5,
@@ -463,7 +497,7 @@
     "loc": 7,
     "echipa": "Bremen",
     "full": "SV Werder Bremen",
-    "meciuri": 13,
+    "meciuri": 14,
     "puncte": 19
    },
    {
@@ -688,39 +722,6 @@
   ]
  },
  "urmatoare": [
-  {
-   "liga": "SA",
-   "data": "2026-12-18T19:30+02:00",
-   "gazde": "Frosinone",
-   "oaspeti": "Lazio",
-   "gazde_full": "Frosinone Calcio",
-   "oaspeti_full": "SS Lazio",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
-  {
-   "liga": "BL1",
-   "data": "2026-12-18T21:30+02:00",
-   "gazde": "Bayern",
-   "oaspeti": "Bremen",
-   "gazde_full": "FC Bayern München",
-   "oaspeti_full": "SV Werder Bremen",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
-  {
-   "liga": "SA",
-   "data": "2026-12-18T21:45+02:00",
-   "gazde": "Lecce",
-   "oaspeti": "Inter",
-   "gazde_full": "US Lecce",
-   "oaspeti_full": "FC Internazionale Milano",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
   {
    "liga": "PL",
    "data": "2026-12-19T14:30+02:00",
