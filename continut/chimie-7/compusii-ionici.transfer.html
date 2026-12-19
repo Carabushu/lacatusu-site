@@ -1,0 +1,36 @@
+<div class="lab pasi" id="anim-nacl">
+<h3>Animație: electronul trece de la sodiu la clor</h3>
+<svg viewBox="0 0 400 250" role="img" aria-label="Sodiul cu un electron de valență și clorul cu 7; electronul sodiului trece la clor; se formează ionii Na⁺ și Cl⁻, care se atrag: clorura de sodiu, NaCl">
+<g id="nacl-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Scrierea cu puncte: doar electronii de pe ultimul strat. Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('nacl-desen'), u = Pasi.unelte(g);
+const NA = [100, 110], CL = [290, 110];
+u.el('text', {x: NA[0], y: NA[1] + 15, 'text-anchor': 'middle', 'font-size': 42, 'font-weight': 700, fill: 'currentColor'}, 'Na');
+u.el('text', {x: CL[0], y: CL[1] + 15, 'text-anchor': 'middle', 'font-size': 42, 'font-weight': 700, fill: 'currentColor'}, 'Cl');
+u.puncte({x: NA[0], y: NA[1], n: 1, p: 'na', dist: 38});
+u.puncte({x: CL[0], y: CL[1], n: 7, p: 'cl', dist: 34, start: 3});
+// parantezele și sarcinile ionilor
+u.el('text', {x: NA[0] + 34, y: NA[1] - 16, 'font-size': 26, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'q'}, '+');
+u.el('text', {x: CL[0] - 54, y: CL[1] + 22, 'font-size': 62, fill: 'var(--acc2)', 'data-p': 'q'}, '[');
+u.el('text', {x: CL[0] + 40, y: CL[1] + 22, 'font-size': 62, fill: 'var(--acc2)', 'data-p': 'q'}, ']');
+u.el('text', {x: CL[0] + 62, y: CL[1] - 20, 'font-size': 26, 'font-weight': 700, fill: 'var(--acc2)', 'data-p': 'q'}, '−');
+u.el('path', {d: 'M150 60 C 190 20, 220 20, 250 60', fill: 'none', stroke: 'var(--acc)', 'stroke-width': 2.5, 'stroke-dasharray': '6 5', 'data-p': 'drum'});
+u.el('path', {d: 'M250 60 l-12 -3 m12 3 l-2 -12', fill: 'none', stroke: 'var(--acc)', 'stroke-width': 2.5, 'data-p': 'drum'});
+u.el('text', {x: 195, y: 205, 'text-anchor': 'middle', 'font-size': 22, 'font-weight': 700, fill: 'var(--good)', 'data-p': 'atr'}, '+  ⟷  −');
+u.el('text', {x: 195, y: 236, 'text-anchor': 'middle', 'font-size': 17, 'font-weight': 700, fill: 'currentColor', 'data-p': 'f'}, 'Na⁺ Cl⁻ = NaCl, clorură de sodiu');
+Pasi.porneste(document.getElementById('anim-nacl'), {
+  start: {q: {o: 0}, drum: {o: 0}, atr: {o: 0}, f: {o: 0}},
+  pasi: [
+    { titlu: 'Electronii de valență', text: 'Sodiul are <b>1 electron</b> pe ultimul strat, clorul are <b>7</b>. Sodiul vrea să-l cedeze, clorului îi lipsește unul până la octet.' },
+    { titlu: 'Transferul', text: 'Electronul sodiului <b>trece la clor</b> și îi completează perechea: clorul are acum 8 electroni pe ultimul strat.', fa: {drum: {o: 1}, 'na-d0': {x: 118, y: 6, f: 'var(--acc2)'}, 'cl-d3': {y: -6}} },
+    { titlu: 'Ionii', text: 'Sodiul a pierdut un electron: <b>Na⁺</b>. Clorul a primit unul: <b>Cl⁻</b> (parantezele arată că sarcina e a întregului ion).', fa: {drum: {o: 0}, q: {o: 1}} },
+    { titlu: 'Atracția', text: 'Ionii cu semne contrare se atrag prin <b>forțe electrostatice</b>. Rezultă <b>clorura de sodiu, NaCl</b>, un compus ionic.', fa: {atr: {o: 1}, f: {o: 1}} }
+  ]
+});
+}
+</script>

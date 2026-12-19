@@ -1,0 +1,31 @@
+<div class="lab pasi" id="anim-mol">
+<h3>Animație: câți moli sunt în 36 g de apă?</h3>
+<svg viewBox="0 0 400 260" role="img" aria-label="36 g de apă se împart în pachete de câte 18 g, adică câte un mol: 2 pachete, deci 2 moli, cu 2 · 6,022 · 10²³ molecule">
+<g id="mol-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină. Mase atomice rotunjite, ca în probleme: H = 1, O = 16.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('mol-desen'), u = Pasi.unelte(g);
+u.el('text', {x: 200, y: 32, 'text-anchor': 'middle', 'font-size': 18, 'font-weight': 700, fill: 'currentColor', 'data-p': 'm'}, 'M(H₂O) = 2 · 1 + 16 = 18 g/mol');
+[0, 1].forEach(i => {
+  u.el('rect', {x: 60 + i * 140, y: 70, width: 140, height: 80, fill: '#4d9be6', stroke: '#0b4f8a', 'stroke-width': 2, 'data-p': 'b' + i});
+  u.el('text', {x: 130 + i * 140, y: 106, 'text-anchor': 'middle', 'font-size': 18, 'font-weight': 700, fill: '#fff', 'data-p': 'l' + i}, '18 g');
+  u.el('text', {x: 130 + i * 140, y: 130, 'text-anchor': 'middle', 'font-size': 15, fill: '#fff', 'data-p': 'l' + i}, '= 1 mol');
+});
+u.el('text', {x: 200, y: 118, 'text-anchor': 'middle', 'font-size': 24, 'font-weight': 700, fill: '#fff', 'data-p': 'tot'}, '36 g de apă');
+u.el('text', {x: 200, y: 186, 'text-anchor': 'middle', 'font-size': 17, fill: 'currentColor', 'data-p': 'n'}, 'n = m / M = 36 / 18 = 2 mol');
+u.el('text', {x: 200, y: 218, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor', 'data-p': 'nn'}, 'N = 2 · 6,022 · 10²³ = 12,044 · 10²³ molecule');
+Pasi.porneste(document.getElementById('anim-mol'), {
+  start: {m: {o: 0}, l0: {o: 0}, l1: {o: 0}, n: {o: 0}, nn: {o: 0}},
+  pasi: [
+    { titlu: 'Proba', text: 'Ai <b>36 g de apă</b>. Câți moli înseamnă asta?' },
+    { titlu: 'Masa molară', text: 'Întâi afli cât cântărește un mol: <b>M(H₂O) = 2 · 1 + 16 = 18 g/mol</b>. Un „pachet” de 1 mol de apă are 18 g și 6,022 · 10²³ molecule.', fa: {m: {o: 1}} },
+    { titlu: 'Pachetele', text: 'Împarți proba în pachete de câte 18 g: îți ies <b>2 pachete</b>.', fa: {tot: {o: 0}, b0: {x: -14}, b1: {x: 14}, l0: {o: 1, x: -14}, l1: {o: 1, x: 14}} },
+    { titlu: 'Calculul', text: 'Exact asta face formula: <b>n = m / M = 36 / 18 = 2 mol</b>. Și, pentru că fiecare mol are 6,022 · 10²³ molecule: <b>N = 12,044 · 10²³ molecule</b>.', fa: {n: {o: 1}, nn: {o: 1}} }
+  ]
+});
+}
+</script>

@@ -108,6 +108,45 @@
 </table>
 <div class="cards"><div><b>Specii izoelectronice</b>au același număr de electroni: Na⁺, Mg²⁺, Al³⁺, O²⁻, F⁻ și Ne au câte 10.</div><div><b>Ion pozitiv</b>mai puțini electroni decât protoni. <strong>Ion negativ</strong>: mai mulți.</div><div><b>Compus ionic</b>metal + nemetal (NaCl). <strong>Compus molecular</strong>: nemetale (H₂O).</div></div>
 
+<div class="lab pasi" id="anim-cai">
+<h3>Animație: clorul își completează octetul pe două căi</h3>
+<svg viewBox="0 0 400 280" role="img" aria-label="Clorul, cu 7 electroni de valență, are două căi: cu sodiul primește un electron și se formează compusul ionic NaCl; cu hidrogenul pune în comun o pereche și se formează molecula H–Cl">
+<g id="cai-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Scrierea cu puncte: doar electronii de pe ultimul strat. Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('cai-desen'), u = Pasi.unelte(g);
+u.el('text', {x: 200, y: 62, 'text-anchor': 'middle', 'font-size': 34, 'font-weight': 700, fill: 'currentColor'}, 'Cl');
+u.puncte({x: 200, y: 50, n: 7, p: 'c', dist: 28, start: 3});
+u.el('text', {x: 200, y: 106, 'text-anchor': 'middle', 'font-size': 14, fill: 'currentColor', 'data-p': 'lip'}, '7 electroni de valență: îi lipsește 1');
+u.el('path', {d: 'M170 116 L105 150', stroke: 'var(--acc2)', 'stroke-width': 3, fill: 'none', 'data-p': 's1'});
+u.el('path', {d: 'M230 116 L295 150', stroke: 'var(--acc)', 'stroke-width': 3, fill: 'none', 'data-p': 's2'});
+// calea 1: cu un metal
+u.el('text', {x: 100, y: 172, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 700, fill: 'var(--acc2)', 'data-p': 'c1'}, 'cu sodiul (metal)');
+u.el('text', {x: 100, y: 204, 'text-anchor': 'middle', 'font-size': 19, 'font-weight': 700, fill: 'currentColor', 'data-p': 'c1'}, 'Na· + ·Cl → Na⁺ Cl⁻');
+u.el('text', {x: 100, y: 228, 'text-anchor': 'middle', 'font-size': 14, fill: 'currentColor', 'data-p': 'c1'}, 'primește 1 electron');
+u.el('text', {x: 100, y: 256, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'var(--acc2)', 'data-p': 'r1'}, 'compus ionic');
+// calea 2: cu un nemetal
+u.el('text', {x: 300, y: 172, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'c2'}, 'cu hidrogenul (nemetal)');
+u.el('text', {x: 300, y: 204, 'text-anchor': 'middle', 'font-size': 19, 'font-weight': 700, fill: 'currentColor', 'data-p': 'c2'}, 'H· + ·Cl → H–Cl');
+u.el('text', {x: 300, y: 228, 'text-anchor': 'middle', 'font-size': 14, fill: 'currentColor', 'data-p': 'c2'}, 'pune în comun o pereche');
+u.el('text', {x: 300, y: 256, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'r2'}, 'moleculă');
+Pasi.porneste(document.getElementById('anim-cai'), {
+  start: {s1: {o: 0}, s2: {o: 0}, c1: {o: 0}, c2: {o: 0}, r1: {o: 0}, r2: {o: 0}},
+  pasi: [
+    { titlu: 'Clorul', text: 'Clorul are <b>7 electroni de valență</b>. Ca să ajungă la octet, ca argonul, îi mai trebuie <b>unul</b>.' },
+    { titlu: 'Cu un metal', text: 'Lângă <b>sodiu</b>, clorul <b>primește</b> electronul acestuia: se formează ionii Na⁺ și Cl⁻, care se atrag. Transfer de electroni.', fa: {s1: {o: 1}, c1: {o: 1}, 'c-d3': {f: 'var(--acc2)'}} },
+    { titlu: 'Cu un nemetal', text: 'Lângă <b>hidrogen</b>, care nu cedează electronul, cei doi <b>pun în comun</b> o pereche: H–Cl. Punere în comun de electroni.', fa: {s2: {o: 1}, c2: {o: 1}, 'c-d3': {f: 'var(--acc)'}} },
+    { titlu: 'Regula', text: '<b>Metal + nemetal → compus ionic</b> (NaCl). <b>Nemetal + nemetal → moleculă</b> (HCl, Cl₂, H₂O). Așa recunoști la test ce fel de substanță e.', fa: {r1: {o: 1}, r2: {o: 1}, 'c-d3': {f: ''}} }
+  ]
+});
+}
+</script>
+
+
 <div class="lab" id="lab-sortare">
 <h3>Laborator de recapitulare: ion, moleculă sau compus ionic?</h3>
 <div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: sortează 12</button></div>
