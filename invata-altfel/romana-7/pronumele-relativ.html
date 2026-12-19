@@ -81,6 +81,55 @@
 </tr>
 </tbody>
 </table>
+<div class="lab pasi" id="anim-pr-relativ">
+<h3>Animație: pronumele relativ leagă două propoziții</h3>
+<svg viewBox="0 0 400 240" role="img" aria-label="Două propoziții, „Am citit cartea.” și „Cartea mi-a plăcut mult.”, devin o frază: „Am citit cartea care mi-a plăcut mult.”; pronumele relativ „care” ține locul cuvântului „cartea” și leagă propozițiile">
+<g id="pr-rel-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Propoziții create pentru exercițiu.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('pr-rel-desen'), u = Pasi.unelte(g);
+// așază cuvintele pe un rând, măsurându-le; parts = [[text, p, {stil}]]; întoarce {p: {x, w}}
+const sir = (y, parts, x0 = 16, fs = 18) => {
+  const poz = {}; let x = x0;
+  parts.forEach(([t, p, st]) => {
+    const e = u.el('text', Object.assign({x, y, 'font-size': fs, fill: 'currentColor', 'data-p': p, style: 'white-space:pre'}, st || {}), t);
+    const w = e.getComputedTextLength(); if (p) poz[p] = {x, w}; x += w;
+  });
+  return poz;
+};
+const sub = (pz, y, c, p) => u.el('line', {x1: pz.x, y1: y + 4, x2: pz.x + pz.w, y2: y + 4, stroke: c, 'stroke-width': 3, 'data-p': p});
+
+const B = {fill: '#0b4f8a', 'font-weight': 700}, R = {fill: '#c1121f', 'font-weight': 700};
+const r1 = sir(34, [['Am citit ', ''], ['cartea', 'c1'], ['.', '']]);
+const r2 = sir(66, [['Cartea', 'c2'], [' mi-a plăcut mult.', '']]);
+sub(r1.c1, 34, '#0b4f8a', 'sb'); sub(r2.c2, 66, '#0b4f8a', 'sb');
+u.el('line', {x1: r2.c2.x - 2, y1: 60, x2: r2.c2.x + r2.c2.w + 2, y2: 60, stroke: '#c1121f', 'stroke-width': 2.5, 'data-p': 'taie'});
+const r3 = sir(150, [['Am citit ', 'f1'], ['cartea', 'c3', B], [' 1/', 'n1', {fill: 'var(--acc)', 'font-size': 14}], [' ', ''], ['care', 'care', R], [' mi-a plăcut mult.', 'f2'], [' 2/', 'n2', {fill: 'var(--acc)', 'font-size': 14}]], 12, 19);
+const a = r3.c3.x + r3.c3.w / 2, b = r3.care.x + r3.care.w / 2;
+u.el('path', {d: `M${b} 130 C${b} 100 ${a} 100 ${a} 128`, fill: 'none', stroke: '#c1121f', 'stroke-width': 2, 'data-p': 'arc'});
+u.el('polygon', {points: `${a - 5},122 ${a + 5},122 ${a},131`, fill: '#c1121f', 'data-p': 'arc'});
+u.el('text', {x: (a + b) / 2, y: 98, 'text-anchor': 'middle', 'font-size': 13, fill: '#c1121f', 'font-weight': 700, 'data-p': 'arc'}, 'care = cartea');
+u.el('text', {x: 12, y: 192, 'font-size': 14, fill: 'currentColor', 'data-p': 'fct'}, 'Ce mi-a plăcut mult? → care: subiect');
+u.el('text', {x: 12, y: 212, 'font-size': 14, fill: 'currentColor', 'data-p': 'fct'}, 'în propoziția pe care o introduce (2/)');
+const st = {sb: {o: 0}, taie: {o: 0}, care: {o: 0}, n1: {o: 0}, n2: {o: 0}, arc: {o: 0}, fct: {o: 0}, f1: {o: 0}, c3: {o: 0}, f2: {o: 0}};
+Pasi.porneste(document.getElementById('anim-pr-relativ'), {
+  start: st,
+  pasi: [
+    { titlu: 'Două propoziții', text: 'Două propoziții separate despre același obiect.' },
+    { titlu: 'Același cuvânt', text: '<b>Cartea</b> apare de două ori: în prima propoziție și la începutul celei de-a doua.', fa: {sb: {o: 1}} },
+    { titlu: 'Vine „care”', text: 'Tai al doilea „cartea” și pui în locul lui pronumele relativ <b>care</b>. Cele două propoziții devin o singură <b>frază</b>.', fa: {taie: {o: 1}, f1: {o: 1}, c3: {o: 1}, care: {o: 1, d: 300}, f2: {o: 1, d: 300}} },
+    { titlu: 'Legătura', text: '<b>Care</b> ține locul lui „cartea” și <b>leagă</b> propoziția secundară (2/) de propoziția de care depinde (1/). Asta face orice pronume relativ.', fa: {arc: {o: 1}, n1: {o: 1}, n2: {o: 1}} },
+    { titlu: 'Funcția', text: 'Funcția relativului o cauți <b>în propoziția pe care o introduce</b>: „Ce mi-a plăcut mult?” <b>care</b> (adică cartea): <b>subiect</b>. Atenție: în „Care ți-a plăcut?” nu leagă nimic: acolo e interogativ.', fa: {fct: {o: 1}} },
+  ]
+});
+}
+</script>
+
+
 <div class="mini" data-at="rolul"></div>
 
 

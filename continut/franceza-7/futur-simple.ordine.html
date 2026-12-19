@@ -1,0 +1,43 @@
+<div class="lab pasi" id="anim-fs-ordine">
+<h3>Animație: aceeași propoziție, negativă și întrebare</h3>
+<svg viewBox="0 0 400 150" role="img" aria-label="Il aura quatorze ans devine Il n'aura pas quatorze ans, apoi Est-ce qu'il aura quatorze ans, apoi Aura-t-il quatorze ans">
+<g id="fs-ord-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Propoziție creată pentru exercițiu. Cuvintele colorate se mută sau apar.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('fs-ord-desen'), u = Pasi.unelte(g);
+const Y = 64, FS = 22, GAP = 7;
+const W = {est: "Est-ce qu'", il: 'Il', ne: "n'", aura: 'aura', t: '-t-', il2: 'il', pas: 'pas', q: 'quatorze ans', fin: '.'};
+const C = {est: '#c1121f', ne: '#c1121f', pas: '#c1121f', t: '#c1121f', aura: '#0b4f8a', il: 'currentColor', il2: 'currentColor', q: 'currentColor', fin: 'currentColor'};
+const L = {};
+Object.entries(W).forEach(([p, t]) => { const e = u.el('text', {x: 0, y: Y, 'font-size': FS, 'font-weight': p === 'aura' || C[p] === '#c1121f' ? 700 : 400, fill: C[p], 'data-p': p}, t); L[p] = e.getComputedTextLength(); });
+const asaza = (ordine, extra = {}) => { // ordine: [[p, lipitDeUrmatorul]]
+  const st = {}; Object.keys(W).forEach(p => st[p] = {o: 0});
+  const tot = ordine.reduce((s, [p, l]) => s + L[p] + (l ? 0 : GAP), 0) - GAP;
+  let x = (400 - tot) / 2;
+  ordine.forEach(([p, l]) => { st[p] = {o: 1, x}; x += L[p] + (l ? 0 : GAP); });
+  Object.entries(extra).forEach(([k, v]) => st[k] = Object.assign(st[k] || {}, v));
+  return st;
+};
+u.el('text', {x: 200, y: 118, 'text-anchor': 'middle', 'font-size': 15, fill: 'currentColor', 'data-p': 'ro'}, '');
+const af = asaza([['il'], ['aura'], ['q', 1], ['fin']], {ro: {t: 'forma afirmativă: El va avea paisprezece ani.'}});
+const neg = asaza([['il'], ['ne', 1], ['aura'], ['pas'], ['q', 1], ['fin']], {ro: {t: 'ne … pas „îmbracă” verbul (n’ înainte de vocală)'}});
+const est = asaza([['est', 1], ['il2'], ['aura'], ['q'], ['fin']], {fin: {t: '?'}, ro: {t: 'est-ce que + ordinea obișnuită + ?'}});
+const tmp = u.el('text', {'font-size': FS, 'font-weight': 700}, 'Aura'), La = L.aura; L.aura = tmp.getComputedTextLength(); tmp.remove();
+const inv = asaza([['aura', 1], ['t', 1], ['il2'], ['q'], ['fin']], {fin: {t: '?'}, ro: {t: 'verbul trece în fața lui il; -t- între două vocale'}});
+L.aura = La;
+af.fin.t = '.'; neg.fin.t = '.';
+Pasi.porneste(document.getElementById('anim-fs-ordine'), {
+  start: af,
+  pasi: [
+    { titlu: 'Afirmativ', text: '<b>Il aura quatorze ans.</b> Viitorul lui <i>avoir</i> la persoana a III-a: <i>il aura</i>.', fa: af },
+    { titlu: 'Negativ', text: '<b>Forma negativă:</b> <i>ne</i> înainte de verb, <i>pas</i> după. Înaintea unei vocale, <i>ne</i> devine <i>n’</i>: <i>Il n’aura pas quatorze ans.</i>', fa: neg },
+    { titlu: 'Est-ce que', text: '<b>Întrebarea cu est-ce que:</b> pui <i>Est-ce que</i> în față (<i>qu’</i> înainte de vocală) și păstrezi ordinea: <i>Est-ce qu’il aura quatorze ans ?</i>', fa: est },
+    { titlu: 'Inversiunea', text: '<b>Întrebarea cu inversiune:</b> verbul trece înaintea pronumelui. Între două vocale (<i>a</i> și <i>il</i>) apare <b>-t-</b>, doar pentru pronunție: <i>Aura-t-il quatorze ans ?</i>', fa: Object.assign(inv, {aura: Object.assign(inv.aura, {t: 'Aura'})}) },
+  ]
+});
+}
+</script>

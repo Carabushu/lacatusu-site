@@ -123,6 +123,56 @@
 </tbody>
 </table>
 <p><strong>Pași</strong> ca să alegi forma: 1) la ce <strong>persoană</strong> e cuvântul determinat (eu → I, tu → a II-a, el / un substantiv → a III-a); 2) ce <strong>gen</strong> și <strong>număr</strong> are; 3) în ce <strong>caz</strong> este.</p>
+<div class="lab pasi" id="anim-ai-trei">
+<h3>Animație: trei întrebări și găsești forma</h3>
+<svg viewBox="0 0 400 260" role="img" aria-label="Ca să alegi forma adjectivului de întărire în „Am vorbit cu directoarea însăși”, afli persoana, genul și numărul, apoi cazul">
+<g id="ai-trei-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Propoziții create pentru exercițiu; formele sunt cele din tabelul de mai sus.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('ai-trei-desen'), u = Pasi.unelte(g);
+// așază cuvintele pe un rând, măsurându-le; parts = [[text, p, {stil}]]; întoarce {p: {x, w}}
+const sir = (y, parts, x0 = 16, fs = 18) => {
+  const poz = {}; let x = x0;
+  parts.forEach(([t, p, st]) => {
+    const e = u.el('text', Object.assign({x, y, 'font-size': fs, fill: 'currentColor', 'data-p': p, style: 'white-space:pre'}, st || {}), t);
+    const w = e.getComputedTextLength(); if (p) poz[p] = {x, w}; x += w;
+  });
+  return poz;
+};
+const sub = (pz, y, c, p) => u.el('line', {x1: pz.x, y1: y + 4, x2: pz.x + pz.w, y2: y + 4, stroke: c, 'stroke-width': 3, 'data-p': p});
+
+const r = sir(34, [['Am vorbit cu ', ''], ['directoarea', 'det', {'font-weight': 700}], [' ', ''], ['……', 'gol', {fill: 'var(--acc)', 'font-weight': 700}], ['.', '']]);
+sub(r.det, 34, '#0b4f8a', 'sb');
+const pas = (y, n, a, b, p) => {
+  u.el('rect', {x: 12, y: y - 22, width: 376, height: 40, rx: 8, fill: 'var(--bg)', stroke: 'var(--acc)', 'stroke-width': 1.5, 'data-p': p});
+  u.el('text', {x: 26, y: y + 4, 'font-size': 15, 'font-weight': 700, fill: 'var(--acc)', 'data-p': p}, n);
+  u.el('text', {x: 50, y: y - 3, 'font-size': 14, 'font-weight': 700, fill: 'currentColor', 'data-p': p}, a);
+  u.el('text', {x: 50, y: y + 13, 'font-size': 13, fill: 'currentColor', 'data-p': p}, b);
+};
+pas(80, '1', 'Persoana?', 'un substantiv (ca „ea”) → persoana a III-a', 'p1');
+pas(126, '2', 'Genul și numărul?', 'directoarea → feminin, singular', 'p2');
+pas(172, '3', 'Cazul?', 'cu cine? → acuzativ → coloana N.-Ac.', 'p3');
+u.el('text', {x: 200, y: 214, 'text-anchor': 'middle', 'font-size': 15, fill: 'currentColor', 'data-p': 'rez'}, 'a III-a + fem. sg. + N.-Ac. = însăși');
+u.el('text', {x: 200, y: 246, 'text-anchor': 'middle', 'font-size': 14, fill: '#0b4f8a', 'data-p': 'alte'}, 'eu însumi · eu însămi · tu însuți · noi înșine');
+Pasi.porneste(document.getElementById('anim-ai-trei'), {
+  start: {sb: {o: 0}, p1: {o: 0}, p2: {o: 0}, p3: {o: 0}, rez: {o: 0}, alte: {o: 0}},
+  pasi: [
+    { titlu: 'Cuvântul determinat', text: 'Adjectivul de întărire se acordă cu cuvântul pe care îl întărește. Întâi îl găsești: <b>directoarea</b>.', fa: {sb: {o: 1}} },
+    { titlu: 'Persoana', text: '<b>Pasul 1:</b> un substantiv se poate înlocui cu „ea”, deci e la <b>persoana a III-a</b>.', fa: {p1: {o: 1}} },
+    { titlu: 'Genul și numărul', text: '<b>Pasul 2:</b> „directoarea” este <b>feminin, singular</b>.', fa: {p2: {o: 1}} },
+    { titlu: 'Cazul', text: '<b>Pasul 3:</b> „cu cine am vorbit?” → <b>acuzativ</b>, deci cauți în rândul <b>N.-Ac.</b> al tabelului.', fa: {p3: {o: 1}} },
+    { titlu: 'Forma', text: 'Persoana a III-a, feminin singular, N.-Ac.: <b>însăși</b>. „Am vorbit cu directoarea <b>însăși</b>” = chiar cu ea, personal. Funcția: <b>atribut adjectival</b>.', fa: {gol: {t: 'însăși'}, rez: {o: 1}} },
+    { titlu: 'Și persoana contează', text: 'Spre deosebire de alte adjective, acesta se acordă și în <b>persoană</b>: <b>eu însumi</b> (băiat), <b>eu însămi</b> (fată), <b>tu însuți</b>, <b>noi înșine</b>. O fată scrie „eu <b>însămi</b>”, nu „eu însumi”.', fa: {alte: {o: 1}} },
+  ]
+});
+}
+</script>
+
+
 <style>#lab-intar .txt2{font-size:17px;line-height:2.5;background:var(--bg);border-radius:8px;padding:10px 14px;margin:0 0 10px}#lab-intar .tw{font:inherit;font-size:17px;min-height:38px;line-height:1.45;text-align:left;padding:4px 6px;margin:0 1px;border-radius:6px;border:2px dashed var(--acc);background:transparent;color:var(--ink);cursor:pointer}#lab-intar .tw.cur{background:#ffd166;color:#10131a;border-style:solid}#lab-intar .tw.ok{border:2px solid var(--good);background:transparent}#lab-intar .tw.sel{background:var(--acc);color:#fff}#lab-intar .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}#lab-intar .zones{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-intar .zones button{min-height:64px;font-weight:700;border:2px solid var(--acc)}#lab-intar .ord li{margin:6px 0}</style><div class="lab" id="lab-intar">
 <h3>Laborator: alege forma potrivită</h3>
 <div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: completează</button></div>
