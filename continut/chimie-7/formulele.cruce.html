@@ -1,0 +1,35 @@
+<div class="lab pasi" id="anim-cruce">
+<h3>Animație: regula în cruce, pas cu pas (Al₂O₃)</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Simbolurile Al și O; deasupra lor valențele III și II; săgeți în cruce duc valența fiecăruia ca indice la celălalt; rezultă formula Al₂O₃">
+<g font-family="Georgia,serif" text-anchor="middle">
+<text data-p="val" x="130" y="72" font-size="30" font-weight="700" fill="var(--acc2)">III</text>
+<text data-p="val" x="265" y="72" font-size="30" font-weight="700" fill="var(--acc2)">II</text>
+<g data-p="sageti" stroke="var(--acc)" stroke-width="3" fill="none" stroke-linecap="round">
+<path d="M150 84 L282 178"/><path d="M282 178 l-14 -1 m14 1 l-5 -13"/>
+<path d="M248 84 L160 178"/><path d="M160 178 l3 -14 m-3 14 l12 -6"/>
+</g>
+<text x="130" y="170" font-size="72" font-weight="700" fill="currentColor">Al</text>
+<text x="265" y="170" font-size="72" font-weight="700" fill="currentColor">O</text>
+<!-- indicii pornesc de la valența celuilalt element și „zboară” în cruce -->
+<text data-p="ind-al" x="265" y="72" font-size="34" font-weight="700" fill="var(--acc)">2</text>
+<text data-p="ind-o" x="130" y="72" font-size="34" font-weight="700" fill="var(--acc)">3</text>
+<text data-p="verif" x="200" y="232" font-size="20" fill="currentColor">verificare: 3 · 2 = 6 și 2 · 3 = 6 ✔</text>
+<text data-p="final" x="200" y="262" font-size="22" font-weight="700" fill="var(--good)">formula: Al₂O₃</text>
+</g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină. Același drum îl faci cu orice două elemente; dacă indicii se pot simplifica (C₂O₄ → CO₂), îi simplifici. Încearcă și alte perechi în laboratorul de mai jos.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+Pasi.porneste(document.getElementById('anim-cruce'), {
+  start: { val: {o: 0}, sageti: {o: 0}, 'ind-al': {o: 0}, 'ind-o': {o: 0}, verif: {o: 0}, final: {o: 0} },
+  pasi: [
+    { titlu: 'Simbolurile', text: 'Scrii simbolurile celor două elemente: <b>Al</b> (aluminiu) și <b>O</b> (oxigen).' },
+    { titlu: 'Valențele', text: 'Deasupra fiecărui simbol scrii valența lui: aluminiul are valența <b>III</b>, oxigenul are valența <b>II</b>.', fa: { val: {o: 1} } },
+    { titlu: 'În cruce', text: 'Valența unui element devine <b>indicele celuilalt</b>. Săgețile arată drumul: III merge la O, II merge la Al.', fa: { sageti: {o: 1} } },
+    { titlu: 'Indicii', text: 'Aluminiul primește indicele <b>2</b>, oxigenul primește indicele <b>3</b>. Indicii se scriu jos, în dreapta simbolului: Al₂O₃.',
+      fa: { 'ind-al': {o: 1, x: -88, y: 118}, 'ind-o': {o: 1, x: 162, y: 118}, sageti: {o: 0.12}, val: {o: 0.45} } },
+    { titlu: 'Verificarea', text: 'Valența × indicele trebuie să dea același număr la amândouă: aluminiu 3 · 2 = 6, oxigen 2 · 3 = 6. Sunt egale, deci formula <b>Al₂O₃</b> e corectă.', fa: { verif: {o: 1}, final: {o: 1} } }
+  ]
+});
+</script>

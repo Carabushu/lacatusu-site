@@ -1,0 +1,50 @@
+<div class="lab pasi" id="anim-umplere">
+<h3>Animație: calciul își umple straturile, pas cu pas</h3>
+<svg viewBox="0 0 400 400" role="img" aria-label="Atomul de calciu: nucleul cu 20 de protoni și straturile K, L, M, N; electronii se așază pe rând: 2 pe K, 8 pe L, 8 pe M, 2 pe N">
+<g id="umplere-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Model simplificat, desenat pentru această pagină: straturile sunt cercuri, iar electronii sunt puncte. Ordinea de umplere 2, 8, 8, 2 e cea pentru primele 20 de elemente, ca în manual.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('umplere-desen'), NS = 'http://www.w3.org/2000/svg';
+const el = (tag, at, txt) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); if (txt != null) e.textContent = txt; g.appendChild(e); return e; };
+const R = [58, 98, 138, 178], N = [2, 8, 8, 2], NUME = ['K', 'L', 'M', 'N'];
+R.forEach((r, i) => {
+  el('circle', {cx: 200, cy: 200, r, fill: 'none', stroke: 'var(--line)', 'stroke-width': 2, 'data-p': 'inel' + i});
+  el('text', {x: 200, y: 200 - r - 6, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'var(--mute)', 'data-p': 'nume' + i}, NUME[i]);
+});
+el('circle', {cx: 200, cy: 200, r: 30, fill: '#c1121f'});
+el('text', {x: 200, y: 197, 'text-anchor': 'middle', 'font-size': 20, 'font-weight': 700, fill: '#fff'}, 'Ca');
+el('text', {x: 200, y: 215, 'text-anchor': 'middle', 'font-size': 13, fill: '#fff'}, '20 p⁺');
+N.forEach((n, i) => {
+  for (let j = 0; j < n; j++) {
+    const a = -Math.PI / 2 + (j + 0.5) * 2 * Math.PI / n;  // niciun electron chiar sus, unde e numele stratului
+    el('circle', {cx: (200 + R[i] * Math.cos(a)).toFixed(1), cy: (200 + R[i] * Math.sin(a)).toFixed(1), r: 8, fill: '#ffd23f', stroke: '#8a6d00', 'stroke-width': 1.5, 'data-p': 'e' + i + '-' + j});
+  }
+});
+el('text', {x: 12, y: 390, 'font-size': 15, fill: 'currentColor', 'data-p': 'cfg'}, '');
+el('text', {x: 388, y: 390, 'text-anchor': 'end', 'font-size': 15, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'cnt'}, '0 / 20 electroni');
+
+// pentru fiecare strat: electronii apar pe rând, stratul se colorează când e gata
+const start = {}, strat = i => {
+  const fa = {['inel' + i]: {st: 'var(--acc)', w: 3}, ['nume' + i]: {f: 'var(--acc)'}};
+  for (let j = 0; j < N[i]; j++) fa['e' + i + '-' + j] = {o: 1, s: 1, d: j * 140};
+  return fa;
+};
+N.forEach((n, i) => { for (let j = 0; j < n; j++) start['e' + i + '-' + j] = {o: 0, s: 0.2}; });
+const cfg = s => ({cfg: {t: s}});
+const tot = (n, extra) => Object.assign({cnt: {t: n + ' / 20 electroni'}}, extra);
+Pasi.porneste(document.getElementById('anim-umplere'), {
+  start,
+  pasi: [
+    { titlu: 'Nucleul', text: 'Calciul are <b>Z = 20</b>: 20 de protoni în nucleu, deci <b>20 de electroni</b> de așezat pe straturi, începând cu cel mai apropiat de nucleu.' },
+    { titlu: 'Stratul K', text: 'Primul strat, <b>K</b>, primește cel mult <b>2</b> electroni. Îi pune pe amândoi: K e plin.', fa: Object.assign(strat(0), tot(2), cfg('K 2')) },
+    { titlu: 'Stratul L', text: 'Urmează <b>L</b>, care primește cel mult <b>8</b>. Calciul mai are 18 electroni, deci L se umple: 8.', fa: Object.assign(strat(1), tot(10), cfg('K 2, L 8')) },
+    { titlu: 'Stratul M', text: 'Pe <b>M</b> merg încă <b>8</b> electroni. La primele 20 de elemente, M se oprește la 8 și electronii următori trec mai departe.', fa: Object.assign(strat(2), tot(18), cfg('K 2, L 8, M 8')) },
+    { titlu: 'Stratul N', text: 'Ultimii <b>2</b> electroni ajung pe <b>N</b>. Configurația calciului: <b>K 2, L 8, M 8, N 2</b>. Pe ultimul strat are 2 electroni, iar al 20-lea e electronul distinctiv.', fa: Object.assign(strat(3), tot(20), cfg('K 2, L 8, M 8, N 2')) }
+  ]
+});
+}
+</script>
