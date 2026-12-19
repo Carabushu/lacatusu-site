@@ -1,0 +1,37 @@
+<div class="lab pasi" id="anim-loc">
+<h3>Animație: unde stă aluminiul în tabel</h3>
+<svg viewBox="0 0 400 260" role="img" aria-label="Atomul de aluminiu cu 3 straturi (2, 8, 3) și un tabel periodic simplificat: perioada 3 și grupa 13 se întâlnesc în căsuța aluminiului">
+<g id="loc-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Tabel simplificat: doar grupele principale (1, 2, 13–18) și primele 4 perioade, ca în laboratorul de mai jos.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('loc-desen'), u = Pasi.unelte(g);
+const G = [1, 2, 13, 14, 15, 16, 17, 18], X0 = 182, Y0 = 52, W = 26, H = 30;
+u.el('rect', {x: X0 - 2, y: Y0 + 2 * H, width: G.length * W + 4, height: H, rx: 4, fill: 'var(--acc)', opacity: 0, 'data-p': 'rand'});
+u.el('rect', {x: X0 + 2 * W, y: Y0 - 2, width: W, height: 4 * H + 4, rx: 4, fill: 'var(--acc2)', opacity: 0, 'data-p': 'col'});
+G.forEach((n, c) => u.el('text', {x: X0 + c * W + W / 2, y: Y0 - 8, 'text-anchor': 'middle', 'font-size': 11, fill: 'var(--mute)', 'data-p': n === 13 ? 'g13' : null}, n));
+for (let r = 0; r < 4; r++) {
+  u.el('text', {x: X0 - 8, y: Y0 + r * H + 20, 'text-anchor': 'end', 'font-size': 11, fill: 'var(--mute)', 'data-p': r === 2 ? 'p3' : null}, r + 1);
+  G.forEach((n, c) => { if (r === 0 && c > 0 && c < 7) return; u.el('rect', {x: X0 + c * W + 2, y: Y0 + r * H + 3, width: W - 4, height: H - 6, rx: 3, fill: 'var(--bg)', stroke: 'var(--line)'}); });
+}
+u.el('rect', {x: X0 + 2 * W + 2, y: Y0 + 2 * H + 3, width: W - 4, height: H - 6, rx: 3, fill: 'var(--acc)', 'data-p': 'cel'});
+u.el('text', {x: X0 + 2 * W + W / 2, y: Y0 + 2 * H + 20, 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 700, fill: '#fff', 'data-p': 'cel'}, 'Al');
+u.atom({x: 85, y: 120, simbol: 'Al', text: '13 p⁺', straturi: [2, 8, 3], p: 'al', r0: 30, dr: 20, rn: 18, fs: 13});
+u.el('text', {x: 85, y: 222, 'text-anchor': 'middle', 'font-size': 14, fill: 'currentColor', 'data-p': 'cfg'}, 'K 2, L 8, M 3');
+u.el('text', {x: 290, y: 200, 'text-anchor': 'middle', 'font-size': 14.5, fill: 'currentColor', 'data-p': 't1'}, '3 straturi → perioada 3');
+u.el('text', {x: 290, y: 224, 'text-anchor': 'middle', 'font-size': 14.5, fill: 'currentColor', 'data-p': 't2'}, '3 e⁻ pe ultimul strat → grupa 13');
+const ult = {}; for (let j = 0; j < 3; j++) ult[`al-e2-${j}`] = {f: 'var(--acc2)', s: 1.35};
+Pasi.porneste(document.getElementById('anim-loc'), {
+  start: {rand: {o: 0}, col: {o: 0}, cel: {o: 0}, t1: {o: 0}, t2: {o: 0}},
+  pasi: [
+    { titlu: 'Configurația', text: 'Aluminiul are <b>Z = 13</b>, deci 13 electroni: <b>K 2, L 8, M 3</b>.' },
+    { titlu: 'Perioada', text: 'Electronii ocupă <b>3 straturi</b> (K, L, M). Numărul de straturi ocupate e numărul perioadei: <b>perioada 3</b>, al treilea rând.', fa: {'al-s0': {st: 'var(--acc)', w: 3}, 'al-s1': {st: 'var(--acc)', w: 3}, 'al-s2': {st: 'var(--acc)', w: 3}, rand: {o: 0.22}, p3: {f: 'var(--acc)'}, t1: {o: 1}} },
+    { titlu: 'Grupa', text: 'Pe ultimul strat sunt <b>3 electroni</b>. În numerotarea 1–18, la 3…8 electroni aduni 10: 3 + 10 = <b>grupa 13</b>.', fa: Object.assign({col: {o: 0.22}, g13: {f: 'var(--acc2)'}, t2: {o: 1}}, ult) },
+    { titlu: 'Locul', text: 'Rândul și coloana se întâlnesc într-o singură căsuță: <b>perioada 3, grupa 13</b>. Acolo stă aluminiul.', fa: {cel: {o: 1}} }
+  ]
+});
+}
+</script>

@@ -62,6 +62,53 @@
 <p><strong>Valența unui element este egală cu numărul de electroni din stratul de valență cu care atomul participă la formarea compușilor ionici sau moleculari.</strong> Se notează cu <strong>cifre romane</strong> (I, II, III…) sau cu cifre arabe.</p>
 <div class="cards"><div><b>Monovalent</b>valența I (H, Na, Cl)</div><div><b>Divalent</b>valența II (O, Mg, Ca)</div><div><b>Trivalent</b>valența III (Al)</div><div><b>Tetravalent</b>valența IV (C, Si)</div></div>
 
+<div class="lab pasi" id="anim-apa">
+<h3>Animație: „mâinile” atomilor și molecula de apă</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Oxigenul are două mâini (valența II), fiecare hidrogen are una (valența I); se dau mâna și formează molecula de apă H–O–H, desenată îndoită">
+<g id="apa-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Model de joacă: „mâinile” sunt legăturile pe care le poate face un atom (valența). Molecula e desenată îndoită, cum e în realitate (vezi lecția Molecule).</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const root = document.getElementById('apa-desen'), u = Pasi.unelte(root);
+const O = [200, 110], D = [[-62, 48], [62, 48]];   // H față de O: unghi de circa 104,5° între legături
+// legăturile finale
+D.forEach(([dx, dy], i) => u.el('line', {x1: O[0], y1: O[1], x2: O[0] + dx, y2: O[1] + dy, stroke: 'currentColor', 'stroke-width': 5, 'stroke-linecap': 'round', 'data-p': 'leg'}));
+// mâinile oxigenului
+D.forEach(([dx, dy]) => {
+  u.el('line', {x1: O[0], y1: O[1], x2: O[0] + dx * 0.62, y2: O[1] + dy * 0.62, stroke: '#c1121f', 'stroke-width': 4, 'stroke-linecap': 'round', 'data-p': 'mo'});
+  u.el('circle', {cx: O[0] + dx * 0.62, cy: O[1] + dy * 0.62, r: 6, fill: '#c1121f', 'data-p': 'mo'});
+});
+u.el('circle', {cx: O[0], cy: O[1], r: 30, fill: '#c1121f'});
+u.el('text', {x: O[0], y: O[1] + 9, 'text-anchor': 'middle', 'font-size': 26, 'font-weight': 700, fill: '#fff'}, 'O');
+u.el('text', {x: O[0], y: O[1] - 44, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: '#c1121f', 'data-p': 'vo'}, 'valența II: 2 mâini');
+// hidrogenii pornesc de departe
+const START = [[-100, 40], [100, 40]];
+D.forEach(([dx, dy], i) => {
+  const gh = u.el('g', {'data-p': 'h' + i}), uh = Pasi.unelte(gh), hx = O[0] + dx, hy = O[1] + dy;
+  uh.el('line', {x1: hx, y1: hy, x2: hx - dx * 0.38, y2: hy - dy * 0.38, stroke: '#5a6478', 'stroke-width': 4, 'stroke-linecap': 'round', 'data-p': 'mh'});
+  uh.el('circle', {cx: hx - dx * 0.38, cy: hy - dy * 0.38, r: 5, fill: '#5a6478', 'data-p': 'mh'});
+  uh.el('circle', {cx: hx, cy: hy, r: 20, fill: '#e8ebf1', stroke: '#5a6478', 'stroke-width': 2});
+  uh.el('text', {x: hx, y: hy + 7, 'text-anchor': 'middle', 'font-size': 20, 'font-weight': 700, fill: '#10131a'}, 'H');
+});
+u.el('text', {x: 200, y: 214, 'text-anchor': 'middle', 'font-size': 15, fill: 'currentColor', 'data-p': 'vh'}, 'fiecare H: valența I, 1 mână');
+u.el('text', {x: 200, y: 250, 'text-anchor': 'middle', 'font-size': 19, 'font-weight': 700, fill: 'var(--good)', 'data-p': 'f'}, 'H–O–H, adică H₂O');
+const st = {vh: {o: 0}, h0: {o: 0, x: -100, y: 40}, h1: {o: 0, x: 100, y: 40}, leg: {o: 0}, f: {o: 0}, vo: {o: 0}, mo: {o: 0}};
+Pasi.porneste(document.getElementById('anim-apa'), {
+  start: st,
+  pasi: [
+    { titlu: 'Oxigenul', text: 'Oxigenul are <b>6 electroni de valență</b> (grupa 16). Îi lipsesc 2 până la octet, deci poate face <b>2 legături</b>: valența <b>II</b>, „două mâini”.', fa: {vo: {o: 1}, mo: {o: 1}} },
+    { titlu: 'Hidrogenul', text: 'Fiecare atom de hidrogen are <b>1 electron</b> și poate face o singură legătură: valența <b>I</b>, „o mână”. Pentru cele două mâini ale oxigenului trebuie <b>doi</b> atomi de H.', fa: {h0: {o: 1, x: -40, y: 22}, h1: {o: 1, x: 40, y: 22}, vh: {o: 1}} },
+    { titlu: 'Se dau mâna', text: 'Fiecare mână a oxigenului prinde mâna unui hidrogen. Fiecare legătură e o <b>pereche de electroni pusă în comun</b>.', fa: {h0: {x: 0, y: 0}, h1: {x: 0, y: 0}} },
+    { titlu: 'Molecula', text: 'Toate mâinile sunt ocupate: <b>H–O–H</b>, adică H₂O. Oxigenul are 2 liniuțe (valența II), fiecare hidrogen are una (valența I).', fa: {mo: {o: 0}, mh: {o: 0}, leg: {o: 1}, f: {o: 1}} }
+  ]
+});
+}
+</script>
+
+
 <div class="mini" data-at="definitie"></div>
 
 

@@ -24,6 +24,14 @@
    Proprietăți: o (opacitate 0–1), x, y (deplasare în unitățile desenului), s (mărire, 1 = normal),
    f (fill), st (stroke), w (stroke-width), t (textul elementului), d (întârziere în ms, pentru „pe rând”).
    Stările se adună: pasul 3 = start + pasul 1 + pasul 2 + pasul 3. Înapoi și sărituri merg corect oricând.
+   Unelte pentru desen (opțional): const u = Pasi.unelte(g) pentru un <g> din SVG; apoi
+     u.el(tag, atribute, text)  creează un element SVG în g;
+     u.atom({x, y, simbol, straturi: [2, 8, 1], p: 'na'})  atom cu nucleu și straturi (cercuri);
+        numele: p (tot atomul), p-n (nucleul), p-s0… (straturile), p-e0-0… (electronii, strat-index);
+        opțional r0 (raza lui K), dr (distanța dintre straturi), nucleu (culoare), text (sub simbol);
+     u.puncte({x, y, n: 7, p: 'cl'})  electronii de valență ca puncte în jurul unui simbol (scris Lewis):
+        câte unul pe fiecare latură (dreapta, sus, stânga, jos), apoi perechi; numele p-d0…p-d7;
+        start: 1…3 rotește ordinea laturilor (ex. start: 3 pune electronul singur al clorului în stânga).
    La „mișcare redusă” schimbările se fac pe loc, fără animație. Fără JavaScript se vede desenul final
    doar dacă autorul îl lasă vizibil în SVG; de aceea pune explicația pașilor și în textul lecției. */
 (function () {
@@ -107,5 +115,47 @@
     requestAnimationFrame(() => requestAnimationFrame(() => lab.querySelectorAll('[data-p]').forEach(el => { el.style.transition = ''; })));
     return { mergi, get pas() { return cur; } };
   }
-  window.Pasi = { porneste };
+  function unelte(g) {
+    const NS = 'http://www.w3.org/2000/svg';
+    const el = (tag, at = {}, txt) => {
+      const e = document.createElementNS(NS, tag);
+      for (const k in at) if (at[k] != null) e.setAttribute(k, at[k]);
+      if (txt != null) e.textContent = txt;
+      g.appendChild(e); return e;
+    };
+    const ELECTRON = { fill: '#ffd23f', stroke: '#8a6d00', 'stroke-width': 1.5 };
+    function atom(o) {
+      const r0 = o.r0 || 30, dr = o.dr || 20, er = o.er || 5.5, p = o.p;
+      const a = el('g', { 'data-p': p });
+      const sub = (tag, at, txt) => { const e = el(tag, at, txt); a.appendChild(e); return e; };
+      o.straturi.forEach((n, i) => {
+        const r = r0 + i * dr;
+        sub('circle', { cx: o.x, cy: o.y, r, fill: 'none', stroke: 'var(--line)', 'stroke-width': 2, 'data-p': `${p}-s${i}` });
+      });
+      const nr = o.rn || Math.max(14, r0 - 12);
+      sub('circle', { cx: o.x, cy: o.y, r: nr, fill: o.nucleu || '#c1121f', 'data-p': `${p}-n` });
+      sub('text', { x: o.x, y: o.y + (o.text ? 2 : 6), 'text-anchor': 'middle', 'font-size': o.fs || 17, 'font-weight': 700, fill: '#fff' }, o.simbol);
+      if (o.text) sub('text', { x: o.x, y: o.y + 14, 'text-anchor': 'middle', 'font-size': 10, fill: '#fff' }, o.text);
+      o.straturi.forEach((n, i) => {
+        const r = r0 + i * dr;
+        for (let j = 0; j < n; j++) {
+          const u = -Math.PI / 2 + (j + 0.5) * 2 * Math.PI / n + (o.rot || 0);
+          sub('circle', Object.assign({ cx: (o.x + r * Math.cos(u)).toFixed(1), cy: (o.y + r * Math.sin(u)).toFixed(1), r: er, 'data-p': `${p}-e${i}-${j}` }, ELECTRON));
+        }
+      });
+      return a;
+    }
+    function puncte(o) {
+      const d = o.dist || 24, off = o.off || 6, r = o.r || 3.6, out = [];
+      const laturi = [[1, 0], [0, -1], [-1, 0], [0, 1]];
+      for (let k = 0; k < o.n; k++) {
+        const [dx, dy] = laturi[(k + (o.start || 0)) % 4], pereche = o.n > 4 + (k % 4) || k >= 4;
+        const sh = pereche ? (k < 4 ? -off : off) : 0;
+        out.push(el('circle', Object.assign({ cx: o.x + dx * d + (dy ? sh : 0), cy: o.y + dy * d + (dx ? sh : 0), r, 'data-p': `${o.p}-d${k}` }, ELECTRON)));
+      }
+      return out;
+    }
+    return { el, atom, puncte };
+  }
+  window.Pasi = { porneste, unelte };
 })();

@@ -1,0 +1,31 @@
+<div class="lab pasi" id="anim-na">
+<h3>Animație: sodiul devine ion și ajunge ca neonul</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Atomul de sodiu (2, 8, 1) cedează electronul de pe ultimul strat și devine ionul Na⁺ (2, 8), cu aceeași configurație ca neonul">
+<g id="na-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Model simplificat, desenat pentru această pagină: straturile sunt cercuri, electronii sunt puncte.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('na-desen'), u = Pasi.unelte(g);
+u.atom({x: 105, y: 120, simbol: 'Na', text: '11 p⁺', straturi: [2, 8, 1], p: 'na', r0: 32, dr: 24, rn: 20, fs: 14});
+u.atom({x: 300, y: 120, simbol: 'Ne', text: '10 p⁺', straturi: [2, 8], p: 'ne', r0: 32, dr: 24, rn: 20, fs: 14, nucleu: '#5a6478'});
+u.el('text', {x: 105, y: 222, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'currentColor', 'data-p': 'lna'}, 'atomul Na: 11 e⁻');
+u.el('text', {x: 105, y: 244, 'text-anchor': 'middle', 'font-size': 14, fill: 'currentColor', 'data-p': 'cna'}, 'K 2, L 8, M 1');
+u.el('text', {x: 300, y: 222, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'currentColor', 'data-p': 'ne'}, 'atomul Ne: 10 e⁻');
+u.el('text', {x: 300, y: 244, 'text-anchor': 'middle', 'font-size': 14, fill: 'currentColor', 'data-p': 'ne'}, 'K 2, L 8');
+u.el('text', {x: 200, y: 124, 'text-anchor': 'middle', 'font-size': 30, 'font-weight': 700, fill: 'var(--good)', 'data-p': 'eg'}, '=');
+u.el('text', {x: 200, y: 22, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'ec'}, 'Na → Na⁺ + e⁻');
+Pasi.porneste(document.getElementById('anim-na'), {
+  start: {ne: {o: 0}, eg: {o: 0}, ec: {o: 0}},
+  pasi: [
+    { titlu: 'Atomul de sodiu', text: 'Sodiul are <b>11 protoni</b> și <b>11 electroni</b>: K 2, L 8, M 1. Pe ultimul strat are un singur electron.' },
+    { titlu: 'Cedează electronul', text: 'Electronul de pe stratul M pleacă. Rămân 11 protoni și <b>10 electroni</b>, deci o sarcină pozitivă: ionul <b>Na⁺</b>.',
+      fa: {'na-e2-0': {o: 0, x: 120, y: -90}, 'na-s2': {o: 0}, lna: {t: 'ionul Na⁺: 10 e⁻', f: 'var(--acc)'}, cna: {t: 'K 2, L 8'}, ec: {o: 1}} },
+    { titlu: 'Ca neonul', text: 'Neonul, gazul nobil vecin, are tot <b>10 electroni</b>, K 2, L 8. Na⁺ și Ne sunt <b>specii izoelectronice</b>.', fa: {ne: {o: 1}, eg: {o: 1}} },
+    { titlu: 'Ce rămâne diferit', text: 'Nucleele diferă: Na⁺ are <b>11 protoni</b>, Ne are 10. De aceea Na⁺ e tot sodiu, cu sarcina +1, iar neonul e neutru.', fa: {'na-n': {s: 1.25}, 'ne-n': {s: 1.25}} }
+  ]
+});
+}
+</script>

@@ -1,0 +1,40 @@
+<div class="lab pasi" id="anim-media">
+<h3>Animație: de unde vine masa atomică 35,5 a clorului</h3>
+<svg viewBox="0 0 400 300" role="img" aria-label="100 de atomi de clor: aproape 76 sunt clor-35 și 24 sunt clor-37; media ponderată este 35,48, adică circa 35,5">
+<g id="media-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Abundențele (75,77% și 24,23%) sunt cele din exemplul rezolvat; în desen, 100 de atomi, rotunjit: 76 și 24.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('media-desen'), u = Pasi.unelte(g);
+for (let i = 0; i < 100; i++) {
+  const r = Math.floor(i / 10), c = i % 10;
+  u.el('circle', {cx: 26 + c * 18, cy: 30 + r * 18, r: 7, fill: '#9aa3b2', 'data-p': i < 76 ? 'c35' : 'c37'});
+}
+u.el('text', {x: 105, y: 222, 'text-anchor': 'middle', 'font-size': 14, fill: 'currentColor', 'data-p': 'l0'}, '100 de atomi de clor');
+u.el('circle', {cx: 222, cy: 40, r: 7, fill: 'var(--acc)', 'data-p': 'k35'});
+u.el('text', {x: 236, y: 45, 'font-size': 15, fill: 'currentColor', 'data-p': 'k35'}, '³⁵Cl: 75,77%');
+u.el('circle', {cx: 222, cy: 68, r: 7, fill: 'var(--acc2)', 'data-p': 'k37'});
+u.el('text', {x: 236, y: 73, 'font-size': 15, fill: 'currentColor', 'data-p': 'k37'}, '³⁷Cl: 24,23%');
+u.el('text', {x: 214, y: 112, 'font-size': 14.5, fill: 'currentColor', 'data-p': 'c1'}, '75,77/100 · 35 = 26,52');
+u.el('text', {x: 214, y: 136, 'font-size': 14.5, fill: 'currentColor', 'data-p': 'c2'}, '24,23/100 · 37 = 8,97');
+u.el('text', {x: 214, y: 168, 'font-size': 17, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'c3'}, 'mₐ = 35,48 ≈ 35,5');
+// axa 35 … 37
+u.el('line', {x1: 40, y1: 262, x2: 360, y2: 262, stroke: 'currentColor', 'stroke-width': 2, 'data-p': 'ax'});
+[[35, 40], [36, 200], [37, 360]].forEach(([v, x]) => { u.el('line', {x1: x, y1: 255, x2: x, y2: 269, stroke: 'currentColor', 'stroke-width': 2, 'data-p': 'ax'}); u.el('text', {x, y: 290, 'text-anchor': 'middle', 'font-size': 14, fill: 'currentColor', 'data-p': 'ax'}, v); });
+u.el('path', {d: 'M40 250 l-8 -14 h16 z', fill: 'var(--acc)', 'data-p': 'mk'});
+u.el('text', {x: 40, y: 232, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'mk'}, '35,48');
+Pasi.porneste(document.getElementById('anim-media'), {
+  start: {k35: {o: 0}, k37: {o: 0}, c1: {o: 0}, c2: {o: 0}, c3: {o: 0}, ax: {o: 0}, mk: {o: 0}},
+  pasi: [
+    { titlu: '100 de atomi', text: 'Luăm la întâmplare <b>100 de atomi de clor</b>. Toți au 17 protoni, dar nu toți au aceeași masă.' },
+    { titlu: 'Clor-35', text: 'Aproape <b>76</b> dintre ei (75,77%) sunt <b>³⁵Cl</b>, cu numărul de masă 35.', fa: {c35: {f: 'var(--acc)'}, k35: {o: 1}} },
+    { titlu: 'Clor-37', text: 'Ceilalți <b>24</b> (24,23%) sunt <b>³⁷Cl</b>, cu 2 neutroni în plus.', fa: {c37: {f: 'var(--acc2)'}, k37: {o: 1}} },
+    { titlu: 'Media ponderată', text: 'Fiecare număr de masă contează după cât de des apare: 75,77/100 · 35 + 24,23/100 · 37 = 26,52 + 8,97 = <b>35,48</b>.', fa: {c1: {o: 1}, c2: {o: 1}, c3: {o: 1}} },
+    { titlu: 'Pe axă', text: 'Rezultatul e între 35 și 37, <b>mai aproape de 35</b>, izotopul cu procentul mai mare. În probleme folosești <b>35,5</b>.', fa: {l0: {o: 0}, ax: {o: 1}, mk: {o: 1, x: 77}} }
+  ]
+});
+}
+</script>

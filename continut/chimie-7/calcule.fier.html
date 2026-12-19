@@ -1,0 +1,35 @@
+<div class="lab pasi" id="anim-fe">
+<h3>Animație: cât fier e în Fe₂O₃?</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Formula Fe₂O₃: 2 atomi de fier (112) și 3 de oxigen (48) dau 160; fierul e 70% din masă, deci în 80 g sunt 56 g de fier">
+<g id="fe-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină. Mase atomice rotunjite, ca în probleme: Fe = 56, O = 16.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('fe-desen'), u = Pasi.unelte(g);
+[0, 1].forEach(i => { u.el('circle', {cx: 80 + i * 46, cy: 50, r: 20, fill: '#8a8f99', 'data-p': 'fe'}); u.el('text', {x: 80 + i * 46, y: 56, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: '#fff', 'data-p': 'fe'}, 'Fe'); });
+[0, 1, 2].forEach(i => { u.el('circle', {cx: 230 + i * 40, cy: 50, r: 16, fill: '#c1121f', 'data-p': 'ox'}); u.el('text', {x: 230 + i * 40, y: 55, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 700, fill: '#fff', 'data-p': 'ox'}, 'O'); });
+u.el('text', {x: 103, y: 96, 'text-anchor': 'middle', 'font-size': 15, fill: 'currentColor', 'data-p': 'mfe'}, '2 · 56 = 112');
+u.el('text', {x: 270, y: 96, 'text-anchor': 'middle', 'font-size': 15, fill: 'currentColor', 'data-p': 'mo'}, '3 · 16 = 48');
+// bara de 160: 112 + 48, la scară (320 px = 160)
+u.el('rect', {x: 40, y: 120, width: 224, height: 40, fill: '#8a8f99', 'data-p': 'bfe'});
+u.el('rect', {x: 264, y: 120, width: 96, height: 40, fill: '#c1121f', 'data-p': 'bo'});
+u.el('text', {x: 152, y: 146, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: '#fff', 'data-p': 'pfe'}, '112 g Fe · 70%');
+u.el('text', {x: 312, y: 146, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: '#fff', 'data-p': 'po'}, '48 g O · 30%');
+u.el('text', {x: 200, y: 186, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor', 'data-p': 'm'}, 'M(Fe₂O₃) = 112 + 48 = 160 g/mol');
+u.el('text', {x: 200, y: 214, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor', 'data-p': 'p'}, '% Fe = 112 / 160 · 100 = 70%');
+u.el('text', {x: 200, y: 248, 'text-anchor': 'middle', 'font-size': 17, 'font-weight': 700, fill: 'var(--good)', 'data-p': 'r'}, 'în 80 g de Fe₂O₃: 70% din 80 = 56 g Fe');
+Pasi.porneste(document.getElementById('anim-fe'), {
+  start: {mfe: {o: 0}, mo: {o: 0}, bfe: {o: 0}, bo: {o: 0}, pfe: {o: 0}, po: {o: 0}, m: {o: 0}, p: {o: 0}, r: {o: 0}},
+  pasi: [
+    { titlu: 'Formula', text: '<b>Fe₂O₃</b> înseamnă 2 atomi de fier și 3 atomi de oxigen în fiecare unitate.' },
+    { titlu: 'Masele', text: 'Fierul: 2 · 56 = <b>112</b>. Oxigenul: 3 · 16 = <b>48</b>.', fa: {mfe: {o: 1}, mo: {o: 1}} },
+    { titlu: 'Masa molară', text: 'Împreună: <b>M = 112 + 48 = 160 g/mol</b>. Bara arată cât din masă e fier și cât e oxigen, la scară.', fa: {bfe: {o: 1}, bo: {o: 1}, m: {o: 1}} },
+    { titlu: 'Procentul', text: 'Fierul e 112 din 160: <b>112 / 160 · 100 = 70%</b>. Restul de 30% e oxigen.', fa: {pfe: {o: 1}, po: {o: 1}, p: {o: 1}} },
+    { titlu: 'Într-o probă', text: 'Într-o probă de <b>80 g</b> de Fe₂O₃, fierul e tot 70%: 70 / 100 · 80 = <b>56 g de fier</b>. La fel iese și cu regula de trei simplă: 160 g … 112 g Fe; 80 g … x.', fa: {r: {o: 1}} }
+  ]
+});
+}
+</script>

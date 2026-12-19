@@ -96,6 +96,40 @@
 </table>
 <div class="cards"><div><b>La fel</b>numărul de <strong>protoni</strong> (17): rămâne tot clor.</div><div><b>Diferit</b>numărul de <strong>electroni</strong>: 18 în loc de 17.</div><div><b>Sarcina</b>18 electroni &gt; 17 protoni: o sarcină <strong>negativă</strong>, −1.</div></div>
 <p><strong>În procesul de acceptare de electroni se formează ioni negativi.</strong> Sarcina negativă este egală cu <strong>numărul electronilor acceptați</strong>. Ionul de clor se notează <strong>Cl⁻</strong> și este <strong>izoelectronic cu argonul</strong>.</p>
+<div class="lab pasi" id="anim-cl">
+<h3>Animație: clorul primește un electron și ajunge ca argonul</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Atomul de clor (2, 8, 7) acceptă un electron și devine ionul Cl⁻ (2, 8, 8), cu aceeași configurație ca argonul">
+<g id="cl-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Model simplificat, desenat pentru această pagină: straturile sunt cercuri, electronii sunt puncte.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('cl-desen'), u = Pasi.unelte(g);
+u.atom({x: 105, y: 120, simbol: 'Cl', text: '17 p⁺', straturi: [2, 8, 8], p: 'cl', r0: 30, dr: 21, rn: 19, fs: 14, er: 5});
+u.atom({x: 300, y: 120, simbol: 'Ar', text: '18 p⁺', straturi: [2, 8, 8], p: 'ar', r0: 30, dr: 21, rn: 19, fs: 14, er: 5, nucleu: '#5a6478'});
+u.el('text', {x: 105, y: 222, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'currentColor', 'data-p': 'lcl'}, 'atomul Cl: 17 e⁻');
+u.el('text', {x: 105, y: 244, 'text-anchor': 'middle', 'font-size': 14, fill: 'currentColor', 'data-p': 'ccl'}, 'K 2, L 8, M 7');
+u.el('text', {x: 300, y: 222, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'currentColor', 'data-p': 'ar'}, 'atomul Ar: 18 e⁻');
+u.el('text', {x: 300, y: 244, 'text-anchor': 'middle', 'font-size': 14, fill: 'currentColor', 'data-p': 'ar'}, 'K 2, L 8, M 8');
+u.el('text', {x: 200, y: 124, 'text-anchor': 'middle', 'font-size': 30, 'font-weight': 700, fill: 'var(--good)', 'data-p': 'eg'}, '=');
+u.el('text', {x: 200, y: 22, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'ec'}, 'Cl + e⁻ → Cl⁻');
+// al 8-lea loc de pe M e gol la început: electronul vine din afară
+Pasi.porneste(document.getElementById('anim-cl'), {
+  start: {'cl-e2-7': {o: 0, x: -70, y: -60}, ar: {o: 0}, eg: {o: 0}, ec: {o: 0}},
+  pasi: [
+    { titlu: 'Atomul de clor', text: 'Clorul are <b>17 protoni</b> și <b>17 electroni</b>: K 2, L 8, M 7. Pe ultimul strat îi lipsește un electron până la 8.' },
+    { titlu: 'Acceptă un electron', text: 'Un electron vine din afară și completează stratul M. Acum sunt 17 protoni și <b>18 electroni</b>: ionul negativ <b>Cl⁻</b>.',
+      fa: {'cl-e2-7': {o: 1, x: 0, y: 0, f: 'var(--acc2)'}, lcl: {t: 'ionul Cl⁻: 18 e⁻', f: 'var(--acc)'}, ccl: {t: 'K 2, L 8, M 8'}, ec: {o: 1}} },
+    { titlu: 'Ca argonul', text: 'Argonul, gazul nobil vecin, are tot <b>18 electroni</b>, K 2, L 8, M 8. Cl⁻ e <b>izoelectronic cu argonul</b>.', fa: {ar: {o: 1}, eg: {o: 1}} },
+    { titlu: 'Ce rămâne diferit', text: 'Nucleele diferă: Cl⁻ are <b>17 protoni</b>, Ar are 18. Cl⁻ e tot clor, cu sarcina −1.', fa: {'cl-n': {s: 1.25}, 'ar-n': {s: 1.25}} }
+  ]
+});
+}
+</script>
+
+
 <div class="box"><h3>Cum se scrie</h3><p>Cei 7 electroni de valență ai clorului se desenează ca puncte în jurul simbolului (3 perechi și unul singur). Electronul primit completează perechea:</p>
 <p><strong>:Cl· + e⁻ → [:Cl:]⁻</strong> (8 puncte în jurul lui Cl)</p>
 <p>Oxigenul (6 electroni de valență) primește 2: <strong>O + 2e⁻ → O²⁻</strong>. Azotul (5) primește 3: <strong>N + 3e⁻ → N³⁻</strong>.</p></div>

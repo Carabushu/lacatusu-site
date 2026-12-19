@@ -66,6 +66,40 @@
 <h2 id="exemple">De la H₂ la CH₄</h2>
 <p><strong>Molecula de hidrogen</strong>, cea mai mică moleculă: doi atomi de hidrogen pun în comun electronii lor. Fiecare ajunge la <strong>dublet</strong>, ca heliul. <strong>H· + ·H → H:H</strong>, scris <strong>H–H</strong>.</p>
 <p><strong>Perechea de electroni pusă în comun se reprezintă printr-o liniuță</strong> între simbolurile celor doi atomi.</p>
+<div class="lab pasi" id="anim-hcl">
+<h3>Animație: hidrogenul și clorul pun în comun o pereche de electroni</h3>
+<svg viewBox="0 0 400 250" role="img" aria-label="Atomul de hidrogen cu un electron și atomul de clor cu șapte; se apropie, electronii lor singuri formează o pereche comună; hidrogenul ajunge la dublet, clorul la octet; molecula se scrie H–Cl">
+<g id="hcl-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Scrierea cu puncte: doar electronii de pe ultimul strat. Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const root = document.getElementById('hcl-desen'), u = Pasi.unelte(root);
+const gh = u.el('g', {'data-p': 'h'}), gc = u.el('g', {'data-p': 'c'}), uh = Pasi.unelte(gh), uc = Pasi.unelte(gc);
+// dublet în jurul lui H, octet în jurul lui Cl (apar la pasul 3)
+uh.el('circle', {cx: 110, cy: 110, r: 46, fill: 'none', stroke: 'var(--acc)', 'stroke-width': 2.5, 'stroke-dasharray': '5 5', 'data-p': 'dub'});
+uc.el('circle', {cx: 290, cy: 110, r: 54, fill: 'none', stroke: 'var(--acc2)', 'stroke-width': 2.5, 'stroke-dasharray': '5 5', 'data-p': 'oct'});
+uh.el('text', {x: 110, y: 125, 'text-anchor': 'middle', 'font-size': 42, 'font-weight': 700, fill: 'currentColor'}, 'H');
+uc.el('text', {x: 290, y: 125, 'text-anchor': 'middle', 'font-size': 42, 'font-weight': 700, fill: 'currentColor'}, 'Cl');
+uh.puncte({x: 110, y: 110, n: 1, p: 'h', dist: 30});
+uc.puncte({x: 290, y: 110, n: 7, p: 'cl', dist: 34, start: 3});
+u.el('line', {x1: 182, y1: 110, x2: 226, y2: 110, stroke: 'currentColor', 'stroke-width': 4, 'data-p': 'leg'});
+u.el('text', {x: 200, y: 200, 'text-anchor': 'middle', 'font-size': 15, fill: 'currentColor', 'data-p': 'nd'}, 'H: 2 electroni (dublet) · Cl: 8 electroni (octet)');
+u.el('text', {x: 200, y: 232, 'text-anchor': 'middle', 'font-size': 18, 'font-weight': 700, fill: 'var(--good)', 'data-p': 'f'}, 'H· + ·Cl → H:Cl = H–Cl');
+Pasi.porneste(document.getElementById('anim-hcl'), {
+  start: {dub: {o: 0}, oct: {o: 0}, leg: {o: 0}, nd: {o: 0}, f: {o: 0}},
+  pasi: [
+    { titlu: 'Doi atomi de nemetal', text: 'Hidrogenul are <b>1 electron</b>, clorul are <b>7</b> pe ultimul strat. Niciunul nu vrea să cedeze: amândoi vor să primească.' },
+    { titlu: 'Se apropie', text: 'Atomii se apropie, iar electronii lor singuri se întâlnesc între ei.', fa: {h: {x: 52}, c: {x: -42}, 'cl-d3': {y: 0}} },
+    { titlu: 'Perechea comună', text: 'Cei doi electroni formează o <b>pereche pusă în comun</b>, care aparține ambilor atomi. Hidrogenul are acum 2 electroni (<b>dublet</b>, ca heliul), clorul 8 (<b>octet</b>, ca argonul).', fa: {dub: {o: 1}, oct: {o: 1}, nd: {o: 1}} },
+    { titlu: 'Liniuța', text: 'Perechea comună se desenează ca o <b>liniuță</b>: H–Cl. Așa se formează molecula de acid clorhidric (gazul clorură de hidrogen).', fa: {dub: {o: 0}, oct: {o: 0}, 'h-d0': {o: 0}, 'cl-d3': {o: 0}, leg: {o: 1}, f: {o: 1}} }
+  ]
+});
+}
+</script>
+
 <table>
 <thead>
 <tr>
