@@ -103,7 +103,18 @@ HEAD = '''<!DOCTYPE html>
 '''
 GEN = '<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->\n'
 
-def lesson_page(M, L, lesson_dir, tests_link=None):
+def ghiceste_html(g, slug):
+    """„Tu ce crezi?”: variantele devin butoane (pagina.js); răspunsul corect e litera de la începutul lui raspuns.
+    Fără JavaScript rămâne caseta care se deschide cu „Vezi răspunsul”."""
+    parts = re.split(r'\s+·\s+', g['variante'].strip())
+    opts = [re.match(r'^([a-e])\)\s+(.*)$', x, re.S) for x in parts]
+    ok = re.match(r'^\W*(?:<[^>]+>)*\W*([a-e])\)', g['raspuns'].strip())
+    assert all(opts) and ok and ok.group(1) in [m.group(1) for m in opts], f'{slug}: ghiceste.variante trebuie să fie „a) … · b) … · c) …”, iar raspuns să înceapă cu litera corectă (ex. **b)**)'
+    bs = ''.join(f'<button type="button" data-k="{m.group(1)}"><span class="k">{m.group(1)}</span><span>{inline(m.group(2))}</span></button>' for m in opts)
+    return (f'<div class="ghici" data-ok="{ok.group(1)}">\n<div class="opts" role="group" aria-label="Alege răspunsul tău">{bs}</div>\n'
+            f'<p class="ghici-fb" aria-live="polite"></p>\n<details><summary>Vezi răspunsul</summary>\n{md(g["raspuns"])}\n</details>\n</div>')
+
+def lesson_page(M, L, lesson_dir, tests_link=None, next_link=None):
     slug, qs = L['slug'], L.get('intrebari', [])
     finals = [q for q in qs if q.get('at') == 'final']
     with_mini = {q['at'] for q in qs if q.get('at') != 'final'}
@@ -121,18 +132,20 @@ def lesson_page(M, L, lesson_dir, tests_link=None):
          f'<div class="meta"><span>{esc(L["durata"])}</span><span>{len(finals)} întrebări de verificare</span><span>după programa și manualul de clasa {esc(M["clasa_text"])}</span></div>\n</div>\n{L.get("hero_svg", "").strip()}\n</div></section>\n\n',
          '<div class="toc"><div class="scroll">' + ''.join(f'<a href="#{esc(i)}">{esc(t)}</a>' for i, t in toc) + '</div></div>\n\n',
          '<main><div class="wrap">\n<article class="txt">\n\n',
-         f'<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>\n{md(g["intrebare"])}\n<details><summary>{esc(g["variante"])}. Vezi răspunsul</summary>\n{md(g["raspuns"])}\n</details>\n\n']
+         f'<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>\n{md(g["intrebare"])}\n{ghiceste_html(g, slug)}\n\n']
     for s in secs:
         p.append(section_html(s, lesson_dir, slug, s['id'] in with_mini) + '\n')
     p.append('<h2 id="pescurt">Pe scurt</h2>\n<ol class="sum">\n' + ''.join(f'<li>{inline(x)}</li>\n' for x in L['pe_scurt']) + '</ol>\n\n')
     p.append('<h2 id="greseli">Greșeli frecvente</h2>\n<ul class="err">\n' + ''.join(f'<li><s>„{inline(a)}”</s> <strong>{inline(b)}</strong></li>\n' for a, b in L['greseli']) + '</ul>\n\n')
     p.append('<h2 id="test">Verifică-te</h2>\n<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>\n<div id="quiz"></div>\n' + (f'<p class="tests-link">Gata cu toată unitatea? Dă un <a href="{tests_link[0]}">test recapitulativ cu notă</a> ({esc(tests_link[1])}).</p>\n' if tests_link else '') + '\n')
+    if next_link:
+        p.append(f'<a class="urm" href="{esc(next_link[0])}"><small>{esc(next_link[2])}</small><b>{esc(next_link[1])} →</b></a>\n\n')
     p.append('<h2 id="surse">Surse</h2>\n<ul class="src">\n' + ''.join(f'<li>{inline(x)}</li>\n' for x in L['surse']) + '</ul>\n</article>\n\n')
     p.append('<aside>\n<div class="side"><h3>Cuvinte de știut</h3>\n<dl class="gl">\n' + ''.join(f'<dt>{esc(a)}</dt><dd>{inline(b)}</dd>\n' for a, b in L['glosar']) + '</dl></div>\n')
     p.append(f'<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa {esc(M["clasa_text"])}. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de {esc(M["profesor"])}.</p></div>\n</aside>\n</div></main>\n\n')
     nxt = ''.join(f' · <a href="{esc(h)}">{esc(t)}</a>' for h, t in L.get('linkuri_subsol', []))
     p.append(f'<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de {esc(M["nume"].lower())}</a> · <a href="../index.html">Învață altfel</a>{nxt}</div></footer>\n\n')
-    p.append('<script src="../intrebari.js"></script>\n<script src="../quiz.js"></script>\n</body>\n</html>\n')
+    p.append('<script src="../intrebari.js"></script>\n<script src="../quiz.js"></script>\n<script src="../pagina.js"></script>\n</body>\n</html>\n')
     page = ''.join(p)
     # ancora #romania din bara de sus: dacă nu există deja, o primește prima casetă „În România”
     if 'href="#romania"' in page and 'id="romania"' not in page:
@@ -295,12 +308,19 @@ def main():
             alltests.append({'title': f'{M["nume"]} {M["clasa"]}, unitatea {T["unitate"]}: {M["unitati"][T["unitate"] - 1]["titlu"]}', 'url': f'{mdir.name}/{f.stem}.html', 'n': n})
             print('teste:', out.relative_to(ROOT), f'({n} teste, {len(T["intrebari"])} întrebări în bancă)')
         unit_of = {s: i for i, u in enumerate(M['unitati'], 1) for s in u.get('lectii', [])}
+        order = [s for u in M['unitati'] for s in u.get('lectii', []) if s in lessons]  # ordinea din manual, pentru „Lecția următoare”
         for slug, L in lessons.items():
             u = unit_of.get(slug)
             link = (f'teste-u{u}.html', f'{tests[u]} teste pentru unitatea {u}') if u in tests else None
+            i = order.index(slug) if slug in order else -1
+            if 0 <= i < len(order) - 1:
+                n = order[i + 1]
+                nxt = (f'{n}.html', lessons[n]['titlu'], 'Lecția următoare' if unit_of[n] == u else f'Lecția următoare · unitatea {unit_of[n]}')
+            else:
+                nxt = ('index.html', f'Toate lecțiile de {M["nume"].lower()}', 'Ai ajuns la ultima lecție gata' if i >= 0 else 'Înapoi la cuprins')
             out = OUT / mdir.name / f'{slug}.html'
             out.parent.mkdir(parents=True, exist_ok=True)
-            out.write_text(lesson_page(M, L, mdir, link))
+            out.write_text(lesson_page(M, L, mdir, link, nxt))
             if slug in bank: sys.exit(f'EROARE: slug-ul „{slug}” există deja în {bank[slug]["url"]}. Slug-urile trebuie să fie unice în toate materiile (banca de întrebări e indexată după slug).')
             bank[slug] = {'title': L['titlu'], 'subject': M['nume'], 'url': f'{mdir.name}/{slug}.html', 'q': L.get('intrebari', [])}
             print('lecție:', out.relative_to(ROOT))

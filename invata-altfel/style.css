@@ -161,3 +161,24 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0;font-size
 .scena3d>p{position:absolute;inset:0;margin:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:var(--mute);font-size:15px}
 .lab .alege{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
 .lab [hidden]{display:none!important}
+/* Pagina lecției (pagina.js): progresul citirii, secțiunea curentă, „Tu ce crezi?” cu butoane, lecția următoare */
+a,button,summary,input,select,label,[role=button]{touch-action:manipulation}
+.citire{position:fixed;top:0;left:0;right:0;height:4px;background:var(--acc);transform:scaleX(0);transform-origin:0 50%;z-index:50;pointer-events:none}
+.toc .scroll a.on{color:var(--acc);box-shadow:inset 0 -2px 0 var(--acc)}
+.ghici .opts{display:grid;gap:8px;margin:1em 0}
+.ghici .opts button{font:inherit;font-size:16px;text-align:left;padding:10px 14px;min-height:48px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;display:flex;gap:12px;align-items:center}
+.ghici .opts button .k{flex:none;width:30px;height:30px;border-radius:50%;background:var(--soft);color:var(--acc);font-weight:700;display:grid;place-items:center;text-transform:uppercase}
+.ghici:not(.gata) .opts button:hover{border-color:var(--acc)}
+.ghici.gata .opts button{cursor:default}
+.ghici .opts button.ok{border-color:var(--good);background:color-mix(in srgb,var(--good) 14%,transparent)}
+.ghici .opts button.ok .k{background:var(--good);color:#fff}
+.ghici .opts button.no{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,transparent)}
+.ghici .opts button.no .k{background:var(--bad);color:#fff}
+.ghici-fb{font-weight:700;margin:.6em 0 0;min-height:0}
+.ghici-fb.bine{color:var(--good)}.ghici-fb.gresit{color:var(--bad)}
+.ghici.js:not(.gata) details,.ghici.js summary{display:none}
+.ghici.js details{margin-top:.4em}
+.urm{display:flex;flex-direction:column;gap:2px;margin:2em 0 1em;padding:16px 20px;border-radius:12px;background:var(--acc);color:#fff;text-decoration:none;max-width:720px}
+.urm small{font-size:14px;opacity:.9}
+.urm b{font-size:20px;line-height:1.25}
+.urm:hover{filter:brightness(1.08)}
