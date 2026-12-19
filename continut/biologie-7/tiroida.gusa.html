@@ -1,0 +1,48 @@
+<div class="lab pasi" id="anim-ti-gusa">
+<h3>Animație: de ce face gușă cine are prea puțin iod</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Fără destul iod, tiroida face prea puțini hormoni; hipofiza îi cere mai mult, iar tiroida crește: apare gușa. Sarea iodată aduce iodul înapoi">
+<g id="ti-gusa-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Schemă simplificată, nu la scară.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('ti-gusa-desen'), u = Pasi.unelte(g);
+u.el('rect', {x: 130, y: 12, width: 140, height: 40, rx: 10, fill: 'var(--bg)', stroke: 'var(--acc)', 'stroke-width': 2});
+u.el('text', {x: 200, y: 38, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'currentColor'}, 'hipofiza');
+u.sageata(200, 54, 200, 124, {c: '#9aa0a6', p: 'cmd', w: 3});
+u.sageata(200, 54, 200, 124, {c: '#c1121f', p: 'cer', w: 6});
+u.el('text', {x: 212, y: 84, 'font-size': 13, fill: '#c1121f', 'font-weight': 700, 'data-p': 'cer'}, '„Mai mult hormon!”');
+// tiroida: fluture
+const t = Pasi.unelte(u.el('g', {'data-p': 'tir', 'data-o': '200 168'}));
+t.el('path', {d: 'M200 160 C190 140 158 134 152 152 C146 172 156 196 176 198 C190 198 196 186 200 176 C204 186 210 198 224 198 C244 196 254 172 248 152 C242 134 210 140 200 160Z', fill: '#e07a5f', stroke: '#8a3b25', 'stroke-width': 2});
+u.el('text', {x: 200, y: 226, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 700, fill: 'currentColor'}, 'tiroida');
+u.el('text', {x: 200, y: 244, 'text-anchor': 'middle', 'font-size': 13, fill: '#c1121f', 'font-weight': 700, 'data-p': 'gusa'}, 'mărită = gușă');
+// iodul
+u.el('text', {x: 44, y: 120, 'text-anchor': 'middle', 'font-size': 13, fill: 'currentColor'}, 'iod din apă');
+u.el('text', {x: 44, y: 136, 'text-anchor': 'middle', 'font-size': 13, fill: 'currentColor'}, 'și alimente');
+u.sageata(84, 170, 140, 170, {c: '#6b4fa0', p: 'ia', w: 3});
+[[24, 160], [48, 156], [30, 184], [58, 180]].forEach(([x, y], i) => { u.el('circle', {cx: x, cy: y, r: 9, fill: '#6b4fa0', 'data-p': 'i' + i}); u.el('text', {x, y: y + 4, 'text-anchor': 'middle', 'font-size': 11, 'font-weight': 700, fill: '#fff', 'data-p': 'i' + i}, 'I'); });
+u.el('text', {x: 44, y: 220, 'text-anchor': 'middle', 'font-size': 13, fill: '#6b4fa0', 'font-weight': 700, 'data-p': 'sare'}, '+ sare iodată');
+// hormonii
+u.sageata(262, 170, 330, 170, {c: '#e0a800', p: 'ha', w: 3});
+u.el('text', {x: 340, y: 130, 'text-anchor': 'middle', 'font-size': 13, fill: 'currentColor'}, 'hormoni');
+u.el('text', {x: 340, y: 146, 'text-anchor': 'middle', 'font-size': 13, fill: 'currentColor'}, 'tiroidieni');
+[[350, 164], [370, 176], [356, 190]].forEach(([x, y], i) => u.el('circle', {cx: x, cy: y, r: 7, fill: '#ffd23f', stroke: '#8a6d00', 'data-p': 'h' + i}));
+u.el('text', {x: 340, y: 222, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, 'metabolism,');
+u.el('text', {x: 340, y: 238, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, 'căldură');
+const putin = {i1: {o: .12}, i2: {o: .12}, i3: {o: .12}, h1: {o: .12}, h2: {o: .12}};
+const plin = {i1: {o: 1}, i2: {o: 1}, i3: {o: 1}, h1: {o: 1}, h2: {o: 1}};
+Pasi.porneste(document.getElementById('anim-ti-gusa'), {
+  start: {cer: {o: 0}, gusa: {o: 0}, sare: {o: 0}},
+  pasi: [
+    { titlu: 'Iod destul', text: 'Tiroida ia <b>iod</b> din apă și alimente și face <b>hormonii tiroidieni</b>, care grăbesc „arderile” din celule. Hipofiza îi cere atât cât trebuie.' },
+    { titlu: 'Prea puțin iod', text: 'În zonele în care apa și solul au <b>puțin iod</b>, tiroida nu are din ce să facă destui hormoni: hormonii scad.', fa: putin },
+    { titlu: 'Hipofiza cere', text: 'Tiroida e reglată „de sus”: <b>hipofiza</b> (comandată de hipotalamus) observă lipsa și îi cere <b>mai mult hormon</b>.', fa: {cmd: {o: 0}, cer: {o: 1}} },
+    { titlu: 'Gușa', text: 'Tiroida <b>crește ca să compenseze</b>, dar tot n-are iod. Apare <b>gușa</b> (tiroida mărită). Când o au mulți oameni din aceeași zonă, e <b>gușă endemică</b>.', fa: {tir: {s: 1.45}, gusa: {o: 1}} },
+    { titlu: 'Sare iodată', text: 'Se previne cu <b>sare iodată</b> (în România, obligatorie pentru sarea de consum din 2003) sau tablete cu iod. Iodul revine, hormonii la fel, iar hipofiza nu mai „strigă”.', fa: {...plin, sare: {o: 1}, cer: {o: 0}, cmd: {o: 1}, tir: {s: 1}, gusa: {o: 0}} },
+  ]
+});
+}
+</script>

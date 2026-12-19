@@ -253,6 +253,51 @@ lab.querySelectorAll('.mod button').forEach(b => b.addEventListener('click', () 
 </table>
 <h3>Sensibilitatea cutanată</h3>
 <ol class="chain"><li><strong>Receptorii</strong> din piele primesc excitațiile (atingere, presiune, cald, rece, durere).</li><li>Le transformă în <strong>impuls nervos</strong> (influx nervos).</li><li>Impulsul merge prin <strong>nervi</strong> la <strong>măduva spinării</strong>.</li><li>De acolo urcă la <strong>creier</strong>, în <strong>lobul parietal</strong>.</li><li>Aici se formează <strong>senzațiile</strong> tactile, termice, dureroase și de presiune.</li></ol>
+
+<div class="lab pasi" id="anim-pi-drum">
+<h3>Animație: o atingere, de la piele la creier</h3>
+<svg viewBox="0 0 400 202" role="img" aria-label="Schemă în pași: receptorii din piele, impulsul nervos, nervii, măduva spinării, creierul (lobul parietal), senzația.">
+<g id="pi-drum-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Schemă simplificată. Pașii sunt aceiași cu lista de mai sus.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('pi-drum-desen'), u = Pasi.unelte(g);
+const P = [[68, 70], [200, 70], [332, 70], [332, 162], [200, 162]], S = [["receptorii", "din piele"], ["impulsul", "nervos"], ["nervii", ""], ["măduva", "spinării"], ["lobul", "parietal"]];
+if ("Pui mâna pe o cană rece…") u.el('text', {x: 200, y: 22, 'text-anchor': 'middle', 'font-size': 14, fill: 'currentColor', 'font-style': 'italic'}, "Pui mâna pe o cană rece…");
+for (let i = 1; i < P.length; i++) {
+  const [a, b] = [P[i - 1], P[i]];
+  if (a[1] === b[1]) { const s = Math.sign(b[0] - a[0]); u.sageata(a[0] + s * 56, a[1], b[0] - s * 58, b[1], {c: 'var(--acc)', p: 'a' + i, w: 3}); }
+  else u.sageata(a[0], a[1] + 25, b[0], b[1] - 27, {c: 'var(--acc)', p: 'a' + i, w: 3});
+}
+P.forEach(([x, y], i) => {
+  u.el('rect', {x: x - 54, y: y - 24, width: 108, height: 48, rx: 10, fill: 'var(--bg)', stroke: 'var(--acc)', 'stroke-width': 2, 'data-p': 'b' + i});
+  const [r1, r2] = S[i];
+  u.el('text', {x, y: r2 ? y - 3 : y + 5, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 700, fill: 'currentColor', 'data-p': 't' + i}, r1);
+  if (r2) u.el('text', {x, y: y + 14, 'text-anchor': 'middle', 'font-size': 13, fill: 'currentColor', 'data-p': 't' + i}, r2);
+});
+const punct = u.el('circle', {cx: P[0][0], cy: P[0][1] - 24, r: 7, fill: '#e0a800', stroke: '#7a5a00', 'stroke-width': 1.5, 'data-p': 'pt'});
+if ("„E rece!”") { const a = P[P.length - 1], b = [68, 162];
+  if (a[1] === b[1]) { const s = Math.sign(b[0] - a[0]); u.sageata(a[0] + s * 56, a[1], b[0] - s * 40, b[1], {c: 'var(--acc)', p: 'jos', w: 3}); }
+  else u.sageata(a[0], a[1] + 25, b[0], b[1] - 20, {c: 'var(--acc)', p: 'jos', w: 3});
+  "„E rece!”".split('|').forEach((r, k, all) => u.el('text', {x: b[0], y: b[1] + 6 + (k - (all.length - 1) / 2) * 19, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'jos'}, r)); }
+const start = {pt: {o: 0}, jos: {o: 0}};
+P.forEach((_, i) => { start['b' + i] = {o: .3}; start['t' + i] = {o: .3}; if (i) start['a' + i] = {o: 0}; });
+const pasi = [["Receptorii", "<b>Receptorii</b> din piele primesc excitația. Pentru o cană rece lucrează receptorii <b>termici</b> (pentru rece) și cei <b>tactili</b>."], ["Impulsul nervos", "Receptorii transformă excitația în <b>impuls nervos</b> (influx nervos)."], ["Nervii", "Impulsul merge prin <b>nervi</b>, din mână spre măduva spinării."], ["Măduva spinării", "Impulsul ajunge în <b>măduva spinării</b>, de unde urcă spre creier."], ["Lobul parietal", "Impulsul ajunge la creier, în <b>lobul parietal</b>."], ["Senzațiile", "Aici se formează <b>senzațiile</b> tactile, termice, dureroase și de presiune: „E rece și netedă!” Pielea primește excitația, dar creierul o „simte”."]].map(([titlu, text], k) => {
+  const fa = {};
+  if (k < P.length) {
+    fa['b' + k] = {o: 1, w: 4.5}; fa['t' + k] = {o: 1}; if (k) fa['a' + k] = {o: 1};
+    if (k) fa['b' + (k - 1)] = {w: 2};
+    fa.pt = {o: 1, x: P[k][0] - P[0][0], y: P[k][1] - P[0][1]};
+  } else { fa.jos = {o: 1}; fa.pt = {o: 0}; fa['b' + (P.length - 1)] = {w: 2}; }
+  return {titlu, text, fa};
+});
+Pasi.porneste(document.getElementById("anim-pi-drum"), {start, pasi});
+}
+</script>
+
 <h3>Ce arată lucrările practice</h3>
 <p><strong>Sensibilitatea termică.</strong> Ții în mâini un obiect de <strong>lemn</strong> și unul de <strong>metal</strong>, apoi le răcești pe amândouă. <strong>Metalul răcit</strong> dă o senzație de rece <strong>mai puternică</strong> decât lemnul, pentru că <strong>conduce mai bine căldura</strong>.</p>
 <div class="test"><div><h3>Ce cere testul (după manual)</h3><p>Manualul scrie că, la aceeași temperatură, metalul dă o senzație de temperatură <strong>mai ridicată</strong> decât lemnul, iar după răcire, una de rece mai puternică. Concluzia de reținut: <strong>contează cât de bun conducător de căldură este obiectul</strong>.</p></div><div><h3>Ce știe știința azi</h3><p>Concluzia e corectă, dar prima observație depinde de temperatură. La <strong>temperatura camerei</strong> (mai mică decât a pielii), <strong>metalul pare mai rece</strong> decât lemnul, pentru că ia căldura din mână mai repede. Metalul pare <strong>mai cald</strong> decât lemnul doar dacă obiectele sunt <strong>mai calde decât pielea</strong>: atunci el îți dă căldura mai repede.</p></div></div>

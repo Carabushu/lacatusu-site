@@ -214,6 +214,51 @@ lab.querySelectorAll('.tabs button').forEach(b => b.addEventListener('click', ()
 
 <div class="cards"><div><b>Sistemul nervos</b>mesaje electrice prin nervi; acțiune <strong>rapidă</strong> și <strong>scurtă</strong>.</div><div><b>Sistemul endocrin</b>mesageri chimici (hormoni) prin sânge; acțiune <strong>lentă</strong> și <strong>de lungă durată</strong>.</div><div><b>Împreună</b>asigură creșterea, dezvoltarea și echilibrul corpului (homeostazia).</div></div>
 
+<div class="lab pasi" id="anim-gr-mesaje">
+<h3>Animație: telefonul (nervii) și scrisoarea (hormonii)</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Impulsul nervos ajunge rapid, pe un nerv, la un singur mușchi și are efect scurt; hormonul merge încet prin sânge la tot corpul, dar acționează doar pe organul-țintă, cu efect de lungă durată">
+<g id="gr-mes-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Schemă simplificată; timpii nu sunt la scară (impulsul nervos durează fracțiuni de secundă, un hormon de la minute la ore).</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('gr-mes-desen'), u = Pasi.unelte(g);
+u.el('text', {x: 8, y: 22, 'font-size': 14, 'font-weight': 700, fill: '#0b4f8a'}, 'Sistemul nervos: impuls pe nerv');
+u.el('rect', {x: 8, y: 40, width: 70, height: 40, rx: 10, fill: '#f4c2cf', stroke: '#b0627a', 'stroke-width': 2});
+u.el('text', {x: 43, y: 65, 'text-anchor': 'middle', 'font-size': 13, fill: '#5a1a2e'}, 'creier');
+u.el('line', {x1: 78, y1: 60, x2: 318, y2: 60, stroke: '#d4a017', 'stroke-width': 4});
+u.el('ellipse', {cx: 352, cy: 60, rx: 34, ry: 16, fill: '#d97a7a', stroke: '#8a2a2a', 'stroke-width': 2, 'data-p': 'mus', 'data-o': '318 60'});
+u.el('text', {x: 352, y: 96, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, 'un mușchi');
+u.el('circle', {cx: 84, cy: 60, r: 7, fill: '#ffd23f', stroke: '#8a6d00', 'data-p': 'imp'});
+u.el('text', {x: 200, y: 50, 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 700, fill: '#0b4f8a', 'data-p': 'rapid'}, 'rapid, efect scurt');
+u.el('text', {x: 8, y: 132, 'font-size': 14, 'font-weight': 700, fill: '#c1121f'}, 'Sistemul endocrin: hormon prin sânge');
+u.el('rect', {x: 8, y: 150, width: 70, height: 40, rx: 10, fill: '#ffd166', stroke: '#8a6d00', 'stroke-width': 2});
+u.el('text', {x: 43, y: 175, 'text-anchor': 'middle', 'font-size': 13, fill: '#5a4a00'}, 'glandă');
+u.el('path', {d: 'M78 170 H220 M220 170 C240 170 240 152 262 152 M220 170 H262 M220 170 C240 170 240 214 262 214', fill: 'none', stroke: '#e5989b', 'stroke-width': 8, 'stroke-linecap': 'round'});
+const O = [[290, 152, 'stomac', 0], [290, 194, 'organ-țintă', 1], [290, 236, 'piele', 0]];
+u.el('path', {d: 'M220 170 C240 170 240 236 262 236', fill: 'none', stroke: '#e5989b', 'stroke-width': 8, 'stroke-linecap': 'round'});
+O.forEach(([x, y, n, t], i) => { u.el('circle', {cx: x, cy: y, r: 17, fill: t ? '#cfe8d4' : 'var(--bg)', stroke: t ? '#2a8a3e' : '#9aa0a6', 'stroke-width': 2, 'data-p': t ? 'tinta' : 'alt'});
+  u.el('text', {x: x + 24, y: y + 5, 'font-size': 12, fill: t ? '#2a8a3e' : 'currentColor', 'font-weight': t ? 700 : 400}, t ? 'are receptori!' : 'fără receptori'); });
+u.el('path', {d: 'M220 170 C240 170 240 194 262 194', fill: 'none', stroke: '#e5989b', 'stroke-width': 8, 'stroke-linecap': 'round'});
+[0, 1, 2].forEach(i => u.el('circle', {cx: 84, cy: 170, r: 6, fill: '#c1121f', stroke: '#fff', 'data-p': 'h' + i}));
+u.el('text', {x: 150, y: 214, 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 700, fill: '#c1121f', 'data-p': 'lent'}, 'lent, efect lung');
+const hEnd = O.map(([x, y]) => [x - 84 - 22, y - 170]);
+Pasi.porneste(document.getElementById('anim-gr-mesaje'), {
+  start: {rapid: {o: 0}, lent: {o: 0}},
+  pasi: [
+    { titlu: 'Două mesaje', text: 'Corpul trimite mesaje în două feluri: prin <b>nervi</b> (sistemul nervos) și prin <b>hormoni</b> (sistemul endocrin). Pornesc amândouă deodată.' },
+    { titlu: 'Telefonul', text: 'Impulsul nervos zboară pe nerv până la <b>un singur mușchi</b>, care se contractă imediat: acțiune <b>rapidă</b>. Hormonul abia a pornit prin sânge.', fa: {imp: {x: 230}, mus: {sx: .8, sy: 1.4, d: 500}, rapid: {o: 1}, h0: {x: 60}, h1: {x: 40}, h2: {x: 20}} },
+    { titlu: 'Efect scurt', text: 'Mușchiul s-a relaxat deja: efectul nervos e <b>scurt</b>. Hormonul încă înaintează.', fa: {imp: {o: 0}, mus: {sx: 1, sy: 1}, h0: {x: 120}, h1: {x: 100}, h2: {x: 80}} },
+    { titlu: 'Scrisoarea', text: 'Hormonul ajunge prin sânge la <b>multe organe</b>, dar acționează doar pe <b>organul-țintă</b>, care are <b>receptori</b> potriviți (cheia și broasca). Acțiunea e <b>lentă</b>, dar <b>de lungă durată</b>.', fa: Object.assign({lent: {o: 1}, tinta: {f: '#7fd18f', d: 700}}, ...hEnd.map(([x, y], i) => ({['h' + i]: {x, y, d: i * 120}}))) },
+    { titlu: 'Împreună', text: 'Cele două sisteme lucrează în echipă (vezi hipotalamus → hipofiză) și asigură creșterea, dezvoltarea și echilibrul corpului (<b>homeostazia</b>).' },
+  ]
+});
+}
+</script>
+
+
 <div class="mini" data-at="harta"></div>
 
 <h2 id="teste">Cum arată testul</h2>
