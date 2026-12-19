@@ -1,0 +1,48 @@
+<div class="lab pasi" id="anim-pp-posesiv">
+<h3>Animație: cum se naște pronumele posesiv</h3>
+<svg viewBox="0 0 400 250" role="img" aria-label="Din „bicicleta mea” rămâne „a mea”: articolul posesiv „a” ține locul obiectului posedat, iar „mea” arată posesorul">
+<g id="pp-pos-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Propoziții create pentru exercițiu.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('pp-pos-desen'), u = Pasi.unelte(g);
+// așază cuvintele pe un rând, măsurându-le; parts = [[text, p, {stil}]]; întoarce {p: {x, w}}
+const sir = (y, parts, x0 = 16, fs = 18) => {
+  const poz = {}; let x = x0;
+  parts.forEach(([t, p, st]) => {
+    const e = u.el('text', Object.assign({x, y, 'font-size': fs, fill: 'currentColor', 'data-p': p, style: 'white-space:pre'}, st || {}), t);
+    const w = e.getComputedTextLength(); if (p) poz[p] = {x, w}; x += w;
+  });
+  return poz;
+};
+const sub = (pz, y, c, p) => u.el('line', {x1: pz.x, y1: y + 4, x2: pz.x + pz.w, y2: y + 4, stroke: c, 'stroke-width': 3, 'data-p': p});
+
+const B = {fill: '#0b4f8a', 'font-weight': 700}, R = {fill: '#c1121f', 'font-weight': 700};
+const r1 = sir(36, [['Bicicleta', 'b1'], [' Anei e nouă,', '']]);
+const r2 = sir(70, [['iar ', ''], ['bicicleta', 'b2'], [' ', ''], ['mea', 'm1'], [' e veche.', '']]);
+sub(r1.b1, 36, '#0b4f8a', 'sb'); sub(r2.b2, 70, '#0b4f8a', 'sb');
+u.el('line', {x1: r2.b2.x - 2, y1: 64, x2: r2.b2.x + r2.b2.w + 2, y2: 64, stroke: '#c1121f', 'stroke-width': 2.5, 'data-p': 'taie'});
+const r3 = sir(130, [['iar ', ''], ['a', 'art', B], [' ', ''], ['mea', 'm2', R], [' e veche.', 'fin']], 16, 22);
+u.el('text', {x: r3.fin.x + r3.fin.w + 8, y: 130, 'font-size': 14, fill: 'var(--acc)', 'font-weight': 700, 'data-p': 'nume'}, '← pronume posesiv');
+u.el('line', {x1: r3.art.x + 5, y1: 138, x2: 40, y2: 172, stroke: '#0b4f8a', 'data-p': 'eA'});
+u.el('text', {x: 16, y: 188, 'font-size': 13, fill: '#0b4f8a', 'font-weight': 700, 'data-p': 'eA'}, 'a = obiectul posedat');
+u.el('text', {x: 16, y: 205, 'font-size': 12, fill: 'currentColor', 'data-p': 'eA'}, '(bicicleta: fem., singular)');
+u.el('line', {x1: r3.m2.x + r3.m2.w / 2, y1: 138, x2: 250, y2: 172, stroke: '#c1121f', 'data-p': 'eM'});
+u.el('text', {x: 220, y: 188, 'font-size': 13, fill: '#c1121f', 'font-weight': 700, 'data-p': 'eM'}, 'mea = posesorul');
+u.el('text', {x: 220, y: 205, 'font-size': 12, fill: 'currentColor', 'data-p': 'eM'}, '(eu: persoana I, sg.)');
+u.el('text', {x: 200, y: 240, 'text-anchor': 'middle', 'font-size': 15, fill: 'currentColor', 'data-p': 'forme'}, 'al meu · a mea · ai mei · ale mele');
+Pasi.porneste(document.getElementById('anim-pp-posesiv'), {
+  start: {sb: {o: 0}, taie: {o: 0}, art: {o: 0}, m2: {o: 0}, nume: {o: 0}, eA: {o: 0}, eM: {o: 0}, forme: {o: 0}},
+  pasi: [
+    { titlu: 'Două obiecte', text: 'Două propoziții despre două biciclete. În a doua, <b>mea</b> stă lângă substantiv: aici e <b>adjectiv pronominal posesiv</b>.' },
+    { titlu: 'Repetiția', text: 'Cuvântul <b>bicicleta</b> se repetă. Ca să nu-l spui de două ori, îl poți scoate.', fa: {sb: {o: 1}} },
+    { titlu: 'Pronumele', text: 'Substantivul dispare, iar în locul lui apare <b>articolul posesiv</b>: <b>a mea</b>. Grupul „a mea” este <b>pronumele posesiv</b>: înlocuiește și obiectul, și posesorul.', fa: {taie: {o: 1}, art: {o: 1}, m2: {o: 1, d: 200}, nume: {o: 1, d: 400}} },
+    { titlu: 'Cele două părți', text: '<b>Articolul posesiv</b> (al, a, ai, ale) se schimbă după <b>obiectul posedat</b>: bicicleta e feminin, singular, deci „a”. <b>Forma specifică</b> (meu, tău, său, nostru, vostru) se schimbă după <b>posesor</b>: eu, deci „mea”.', fa: {eA: {o: 1}, eM: {o: 1, d: 300}} },
+    { titlu: 'Formele', text: 'Pentru posesorul „eu”: <b>al meu</b> (un obiect, masc.), <b>a mea</b> (un obiect, fem.), <b>ai mei</b>, <b>ale mele</b> (mai multe obiecte). Verifică totdeauna: dacă lângă „mea” stă un substantiv, e <b>adjectiv</b>; dacă stă singur cu al/a/ai/ale, e <b>pronume</b>.', fa: {forme: {o: 1}} },
+  ]
+});
+}
+</script>
