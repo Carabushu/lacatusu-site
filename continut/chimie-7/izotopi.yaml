@@ -101,6 +101,10 @@ sectiuni:
     :::
 
     [[lab media]]
+
+    Încearcă și invers: mută procentele și urmărește unde ajunge media.
+
+    [[lab balanta]]
 - id: mol
   titlu: "Molul: un pachet uriaș de atomi"
   toc: Molul
@@ -156,6 +160,7 @@ surse:
 - "[Nuclearelectrica preia Uzina de Apă Grea Severin](https://www.capital.ro/nuclearelectrica-preia-uzina-de-apa-grea-severin-acum-in-faliment-va-fi-necesara-pentru-reactoarele-3-si-4.html) (Capital): producție 1987–2015, una dintre cele mai mari capacități din lume."
 - "[SI Brochure, Appendix 2: the mole](https://www.bipm.org/documents/20126/41489679/SI-App2-mole.pdf) (BIPM): definiția molului din 2019."
 - "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+- "[Isotopic Abundances](https://www.ciaaw.org/isotopic-abundances.htm) (CIAAW, IUPAC): abundențele izotopilor clorului și borului."
 linkuri_subsol:
 - [atomul.html, "Lecția anterioară: Atom. Element chimic. Simbol chimic"]
 - [invelisul.html, "Lecția următoare: Învelișul de electroni. Configurații electronice"]

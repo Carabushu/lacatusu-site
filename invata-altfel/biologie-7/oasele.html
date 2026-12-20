@@ -342,6 +342,98 @@ scena3d(lab.querySelector('.scena3d'), {
 </tbody>
 </table>
 <p><strong>Măduva roșie</strong> stă în țesutul spongios și <strong>produce celulele sângelui</strong>. <strong>Măduva galbenă</strong> apare la adulți, la mijlocul oaselor lungi, și conține mai ales celule cu grăsime (rol de rezervă hrănitoare). La copii, și mijlocul oaselor lungi are măduvă roșie.</p>
+<p>Intră acum în os, de la femurul întreg până la celule, pe la mijloc sau pe la capăt:</p>
+<div class="lab" id="lab-oszoom">
+<h3>Laborator: intră în os, cu lupa și cu microscopul</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="grid">
+<svg viewBox="0 0 320 320" role="img" aria-label="Desenul nivelului de mărire ales"></svg>
+<div>
+<div class="ctl-ex">
+<div class="tabs drum"><button data-dr="0" aria-pressed="true">Mijlocul osului</button><button data-dr="1" aria-pressed="false">Capătul osului</button></div>
+<div class="z-mar" aria-live="polite"><span class="z-cat"></span><b class="z-nume"></b></div>
+<input type="range" min="0" max="3" step="1" value="0" aria-label="Cât de mult mărim" style="width:100%">
+<div class="z-capete"><span>osul întreg</span><span>microscop</span></div>
+<div class="tabs z-pas"><button data-d="-1">− Micșorează</button><button data-d="1">Mărește +</button></div>
+</div>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Desene schematice, nu la scară; mărimile sunt aproximative și diferă de la un os la altul.</p>
+</div>
+<style>
+#lab-oszoom .z-mar{display:flex;flex-direction:column;gap:2px;margin:4px 0 8px}
+#lab-oszoom .z-cat{font-size:28px;font-weight:700;color:var(--acc);line-height:1.15}
+#lab-oszoom .z-nume{font-size:18px}
+#lab-oszoom .z-capete{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin:-2px 0 10px}
+#lab-oszoom .z-g{transform-origin:160px 160px;transform-box:view-box}
+#lab-oszoom .z-var{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+</style>
+<script>
+{
+const lab = document.getElementById('lab-oszoom'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const rng = lab.querySelector('input[type=range]');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const box = (x, y, w, h) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="#1d3557" stroke-width="2.5" stroke-dasharray="6 4"/><text x="${x + w / 2}" y="${y + h + 16}" text-anchor="middle" font-size="13" fill="#1d3557" stroke="#fff" stroke-width="3" paint-order="stroke">mărim aici</text>`;
+const OS = (bx) => `<path d="M118 40 q-30 -22 -40 6 q-8 26 24 30 L136 278 q-34 6 -26 30 q12 22 40 4 q10 -8 20 0 q28 18 40 -4 q8 -24 -26 -30 L218 76 q32 -4 24 -30 q-10 -28 -40 -6 q-12 10 -24 8 q-12 2 -24 -8z" fill="#f1e6cf" stroke="#9c8a63" stroke-width="3"/><text x="270" y="170" font-size="14" fill="currentColor" text-anchor="middle">femurul</text>` + bx;
+const lame = (cx, cy, n, r0, dr) => Array.from({length: n}, (_, i) => `<circle cx="${cx}" cy="${cy}" r="${r0 + i * dr}" fill="none" stroke="#c9b48a" stroke-width="2"/>`).join('');
+const os0 = ['≈ 45 cm', 'Femurul, osul coapsei', 'Cel mai lung os din corp: cam un sfert din înălțimea ta. E un <b>os lung</b>, cu un mijloc (corpul osului) și două capete.'];
+const DRUM = [
+  [ [...os0, OS(box(122, 140, 76, 50))],
+    ['≈ 3 cm', 'Mijlocul osului, tăiat', 'La mijloc, osul e un tub: la exterior <b>țesut osos compact</b>, dens și tare, iar în canalul din centru <b>măduva</b> (galbenă la adulți, roșie la copii).',
+      '<circle cx="160" cy="160" r="130" fill="#ede0c4" stroke="#9c8a63" stroke-width="3"/><circle cx="160" cy="160" r="70" fill="#f3d36b"/><text x="160" y="165" text-anchor="middle" font-size="14" fill="#5c4a1a">măduvă</text><text x="160" y="56" text-anchor="middle" font-size="14" fill="#5c4a1a">țesut compact</text>' + box(232, 136, 50, 50)],
+    ['≈ 0,2 mm', 'Țesutul compact, la microscop', 'Lamele osoase sunt așezate în <b>cercuri</b>, unul în jurul altuia, ca inelele unui trunchi. În centrul fiecărui grup de cercuri e un <b>canal cu vase de sânge și nervi</b>.',
+      '<rect width="320" height="320" fill="#ede0c4"/>' + lame(160, 160, 7, 22, 16) + lame(40, 40, 4, 14, 14) + lame(290, 300, 4, 14, 14) + '<circle cx="160" cy="160" r="16" fill="#fff"/><circle cx="154" cy="156" r="5" fill="#c1121f"/><circle cx="167" cy="164" r="4" fill="#3a6ea5"/><path d="M160 150 v20" stroke="#e0a800" stroke-width="2.5"/><text x="160" y="312" text-anchor="middle" font-size="13" fill="currentColor">canal: vas de sânge (roșu, albastru) și nerv (galben)</text>' + box(196, 108, 36, 30)],
+    ['≈ 0,01 mm', 'O celulă osoasă', 'Între lame stau <b>celulele osoase</b>, în mici cămăruțe. Sunt vii: se hrănesc prin canalicule subțiri, din vasele de sânge. Osul nu e o piatră, ci un țesut viu.',
+      '<rect width="320" height="320" fill="#ede0c4"/><path d="M0 70 q160 -40 320 0 M0 250 q160 40 320 0" stroke="#c9b48a" stroke-width="8" fill="none"/><ellipse cx="160" cy="160" rx="70" ry="38" fill="#e8a0a0" stroke="#a8545c" stroke-width="3"/><circle cx="160" cy="160" r="16" fill="#7b3b4c"/>' + Array.from({length: 10}, (_, i) => { const a = i * Math.PI / 5, x1 = 160 + Math.cos(a) * 66, y1 = 160 + Math.sin(a) * 34; return `<path d="M${x1} ${y1} q${Math.cos(a) * 30} ${Math.sin(a) * 30} ${Math.cos(a) * 70} ${Math.sin(a) * 60}" stroke="#a8545c" stroke-width="3" fill="none"/>`; }).join('') + '<text x="160" y="300" text-anchor="middle" font-size="13" fill="currentColor">celula, cu prelungirile ei</text>'] ],
+  [ [...os0, OS(box(124, 34, 76, 56))],
+    ['≈ 5 cm', 'Capătul osului, tăiat', 'În capete, sub un strat subțire de țesut compact, e <b>țesutul osos spongios</b>: arată ca un burete.',
+      '<defs><clipPath id="os-cap"><path d="M40 300 V140 q0 -110 120 -110 q120 0 120 110 V300z"/></clipPath></defs><path d="M40 300 V140 q0 -110 120 -110 q120 0 120 110 V300z" fill="#d9534f"/><g clip-path="url(#os-cap)">' + Array.from({length: 60}, (_, i) => { const x = 40 + (i * 53) % 240, y = 30 + (i * 89) % 270, a = i * 47; return `<rect x="${x - 34}" y="${y - 3.5}" width="68" height="7" rx="3.5" fill="#f1e6cf" transform="rotate(${a} ${x} ${y})"/>`; }).join('') + '</g><path d="M40 300 V140 q0 -110 120 -110 q120 0 120 110 V300" fill="none" stroke="#e8dcc0" stroke-width="12"/><path d="M34 300 V140 q0 -116 126 -116 q126 0 126 116 V300" fill="none" stroke="#9c8a63" stroke-width="2"/>' + '<text x="160" y="318" text-anchor="middle" font-size="13" fill="currentColor">țesut spongios, cu măduvă roșie</text>' + box(130, 150, 60, 50)],
+    ['≈ 1 mm', 'Țesutul spongios, cu lupa', 'Lamele osoase se <b>întretaie</b> și lasă între ele <b>cămăruțe</b>. Cămăruțele sunt pline cu <b>măduvă roșie</b>.',
+      '<rect width="320" height="320" fill="#d9534f"/>' + Array.from({length: 18}, (_, i) => { const x = (i * 71) % 320, y = (i * 113) % 320, a = i * 47; return `<rect x="${x - 70}" y="${y - 9}" width="140" height="18" rx="9" fill="#f1e6cf" stroke="#9c8a63" transform="rotate(${a} ${x} ${y})"/>`; }).join('') + box(196, 196, 44, 40)],
+    ['≈ 0,007 mm', 'Măduva roșie: aici se nasc celulele sângelui', 'Măduva roșie <b>produce celulele sângelui</b>. Un glob roșu are doar vreo 7 miimi de milimetru. Măduva ta face, în fiecare secundă, milioane de globule roșii noi.',
+      '<rect width="320" height="320" fill="#f6d6d6"/>' + [[90, 100], [210, 90], [150, 190], [260, 210], [70, 240], [180, 280]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="44" ry="40" fill="#c1121f"/><ellipse cx="${x}" cy="${y}" rx="18" ry="15" fill="#8e0d17" opacity=".6"/>`).join('') + '<circle cx="270" cy="60" r="34" fill="#f8f9fa" stroke="#9aa5b1" stroke-width="3"/><circle cx="276" cy="62" r="16" fill="#6c63a8"/><text x="160" y="22" text-anchor="middle" font-size="13" fill="currentColor">globule roșii și un glob alb</text>'] ]
+];
+let dr = 0, niv = 0;
+function arata(anim) {
+  const [cat, nume, txt, art] = DRUM[dr][niv];
+  svg.innerHTML = `<g class="z-g">${art}</g>`;
+  svg.setAttribute('aria-label', `${nume}, cam ${cat.replace('≈ ', '')}`);
+  lab.querySelector('.z-cat').textContent = cat;
+  lab.querySelector('.z-nume').textContent = nume;
+  rng.value = niv; out.innerHTML = txt;
+  lab.querySelectorAll('[data-dr]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.dr === dr));
+  if (anim && !reduce && svg.firstChild.animate) svg.firstChild.animate([{transform: 'scale(.25)', opacity: 0}, {transform: 'scale(1)', opacity: 1}], {duration: 550, easing: 'cubic-bezier(.16,1,.3,1)'});
+}
+rng.addEventListener('input', () => { niv = +rng.value; arata(true); });
+lab.querySelectorAll('[data-d]').forEach(b => b.addEventListener('click', () => { const v = Math.max(0, Math.min(3, niv + +b.dataset.d)); if (v !== niv) { niv = v; arata(true); } }));
+lab.querySelectorAll('[data-dr]').forEach(b => b.addEventListener('click', () => { dr = +b.dataset.dr; niv = 0; arata(true); }));
+
+// Provocare: arăt un desen, elevul spune ce este
+const Q = [[0, 2, 'Țesut compact: lame în cercuri, cu un canal în mijloc'], [1, 2, 'Țesut spongios: lame care se întretaie, cu măduvă roșie'], [0, 3, 'O celulă osoasă'], [1, 3, 'Celule ale sângelui, făcute de măduva roșie'], [0, 1, 'Mijlocul unui os lung, tăiat: compact și măduvă']];
+let qs = [], k = 0, ok = 0, prima = true;
+function intreaba() {
+  if (k >= qs.length) { out.innerHTML = `<b>Gata: ${ok} din ${qs.length} din prima încercare.</b> Apasă din nou „Provocare” pentru altă ordine.`; return; }
+  const [d, n, bun] = qs[k], art = DRUM[d][n][3];
+  svg.innerHTML = `<g class="z-g">${art.replace(/<rect x="[\d.]+" y="[\d.]+" width="[\d.]+" height="[\d.]+" fill="none" stroke="#1d3557"[^>]*\/><text[^>]*>mărim aici<\/text>/, '').replace(/<text[^>]*>[^<]*<\/text>/g, '')}</g>`;
+  const opt = Q.map(q => q[2]).sort(() => Math.random() - .5);
+  out.innerHTML = `<b>Desenul ${k + 1} din ${qs.length}: ce vezi?</b><div class="z-var">${opt.map(t => `<button>${t}</button>`).join('')}</div><div class="fb"></div>`;
+  out.querySelectorAll('.z-var button').forEach(b => b.addEventListener('click', () => {
+    const fb = out.querySelector('.fb');
+    if (b.textContent === bun) { if (prima) ok++; prima = true; out.querySelectorAll('.z-var button').forEach(x => x.disabled = true); fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${DRUM[d][n][1]}, cam ${DRUM[d][n][0].replace('≈ ', '')}.`; k++; setTimeout(intreaba, 2400); }
+    else { prima = false; fb.innerHTML = '<span style="color:var(--bad)">✘ Nu încă.</span> Cercuri în jurul unui canal = compact; rețea ca un burete = spongios.'; }
+  }));
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const j = b.dataset.m === 'joc';
+  lab.querySelector('.ctl-ex').style.display = j ? 'none' : 'block';
+  if (j) { qs = Q.slice().sort(() => Math.random() - .5); k = 0; ok = 0; prima = true; intreaba(); } else arata(false);
+}));
+arata(false);
+}
+</script>
+
 <p>Oasele lungi cresc în lungime <strong>până pe la 20–25 de ani</strong>; în grosime cresc aproape toată viața. Creșterea depinde de hormoni (de creștere, tiroidieni, sexuali), de proteine, de vitaminele A, C, D și de calciu, magneziu și fosfor. <strong>Soarele și mișcarea în aer liber</strong> ajută: pielea face vitamina D, care fixează calciul în oase.</p>
 <div class="mini" data-at="structura"></div>
 
@@ -457,6 +549,7 @@ out.innerHTML = 'Atinge un os ca să afli cum se numește, ce tip de os este și
 <li><a href="https://my.clevelandclinic.org/health/articles/25176-bones">Bones</a> (Cleveland Clinic): 206–213 oase la adult, cam 270 la naștere; femurul cel mai lung, scărița cea mai mică.</li>
 <li><a href="https://bionumbers.hms.harvard.edu/bionumber.aspx?id=107236">Percent of skeleton out of total body weight</a> (BioNumbers, Harvard): scheletul ≈ 14,8% din greutatea corpului (Mitchell și colab., 1945).</li>
 <li><a href="https://en.wikipedia.org/wiki/Pe%C8%99tera_cu_Oase">Peștera cu Oase</a> (Wikipedia, în engleză): descoperită în 2002 lângă Anina; mandibula Oase 1, cam 40 000 de ani; strămoș neanderthalian apropiat.</li>
+<li><a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure">Bone Structure</a> (OpenStax, Anatomy and Physiology 2e): țesutul compact cu lame în cercuri în jurul canalelor cu vase și nervi, țesutul spongios cu măduvă roșie, celulele osoase din cămăruțe. <a href="https://en.wikipedia.org/wiki/Osteon">Osteon</a> (Wikipedia): diametrul de câteva zecimi de milimetru.</li>
 </ul>
 </article>
 

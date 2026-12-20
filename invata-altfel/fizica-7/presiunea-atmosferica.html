@@ -346,6 +346,91 @@ draw();
 <figure><img src="../img/perier-puy-de-dome.webp" alt="Gravură veche: un om în haine de secol XVII citește nivelul mercurului într-un tub barometric pe vârful unui munte, înconjurat de însoțitori" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>Florin Périer măsoară coloana de mercur pe Puy de Dôme (gravură de Yan Dargent, din Louis Figuier, secolul al XIX-lea). Domeniu public, prin <a href="https://commons.wikimedia.org/wiki/File:Florin_P%C3%A9rier_measuring_the_mercury_level_in_a_Torricelli_barometer_near_the_top_of_the_Puy_de_D%C3%B4me.jpg">Wikimedia Commons</a>.</figcaption></figure>
 <p>Valoarea medie la nivelul mării se consideră <strong>101,325 kPa</strong>. Recordurile, la nivelul mării: <strong>1 083,8 hPa</strong>, la Agata, în Siberia (31 decembrie 1968, într-o masă de aer foarte rece), și <strong>870 hPa</strong>, în ochiul taifunului <strong>Tip</strong> (12 octombrie 1979).</p>
 <p>Presiunea se schimbă și cu <strong>vremea</strong>. În general, o presiune care <strong>scade</strong> anunță vânt și ploaie, iar una care <strong>crește</strong> anunță vreme mai bună. Pentru prognoză contează mai mult <strong>tendința</strong> (crește sau scade) decât valoarea însăși.</p>
+<p>Urcă și tu, cu un barometru cu mercur în rucsac:</p>
+<div class="lab" id="lab-munte">
+<h3>Laborator: urcă pe munte cu barometrul</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="grid">
+<svg viewBox="0 0 320 300" role="img" aria-label="Un munte cu un marcaj de altitudine și un barometru cu mercur alături"></svg>
+<div>
+<div class="ctl-ex">
+<label style="display:block;font-size:15px;margin-bottom:4px">Altitudinea: <b class="m-h">0 m</b></label>
+<input type="range" min="0" max="10000" step="50" value="0" aria-label="Altitudinea, în metri" style="width:100%">
+<div class="tabs locuri" style="margin-top:8px"></div>
+</div>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Valorile vin din modelul „atmosferei standard” folosit de meteorologi (o medie): în realitate, presiunea de la o anumită altitudine se schimbă și cu vremea. Desen schematic, nu la scară.</p>
+</div>
+<style>
+#lab-munte .locuri button{font-size:14px;padding:6px 10px}
+#lab-munte .m-var{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+</style>
+<script>
+{
+const lab = document.getElementById('lab-munte'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), rng = lab.querySelector('input');
+const LOC = [[0, 'Malul mării', 'la Constanța, de exemplu'], [1465, 'Puy de Dôme', 'muntele pe care a urcat Périer în 1648'], [2504, 'Vârful Omu', 'stația meteo din Bucegi'], [4800, 'Mont Blanc', 'cel mai înalt munte din Alpi'], [8849, 'Everest', 'cel mai înalt munte de pe Pământ'], [10000, 'Avionul de linie', 'cam pe aici zboară avioanele mari']];
+const p = h => 101.325 * Math.pow(1 - 2.25577e-5 * h, 5.25588);
+const mm = h => Math.round(p(h) * 1000 / 133.322);
+const f = (x, d = 1) => x.toFixed(d).replace('.', ',');
+const sp = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+const Y0 = 270, Y1 = 30, yh = h => Y0 - (Y0 - Y1) * h / 10000;
+const TB = 270, TH = 220; // tubul: 760 mm = 220 px
+let h = 0;
+const munte = `<path d="M0 ${Y0} L40 ${yh(1465)} L70 ${yh(1000)} L110 ${yh(4800)} L140 ${yh(3500)} L175 ${yh(8849)} L215 ${Y0}z" fill="#d8cfe8" stroke="#5a2d91" stroke-width="2"/><path d="M160 ${yh(7600)} L175 ${yh(8849)} L190 ${yh(7600)}z" fill="#fff"/><path d="M98 ${yh(4200)} L110 ${yh(4800)} L122 ${yh(4200)}z" fill="#fff"/>`;
+const axa = [0, 2000, 4000, 6000, 8000, 10000].map(v => `<line x1="0" y1="${yh(v)}" x2="6" y2="${yh(v)}" stroke="currentColor"/><text x="9" y="${yh(v) + 4}" font-size="11" fill="currentColor" opacity=".75">${v / 1000} km</text>`).join('');
+function desen(hh, ascunde) {
+  const y = yh(hh), col = TH * mm(hh) / 760;
+  svg.innerHTML = `<rect x="0" y="0" width="320" height="300" fill="var(--bg)"/>
+  ${munte}${axa}
+  ${ascunde ? '' : `<line x1="0" y1="${y}" x2="232" y2="${y}" stroke="#c1121f" stroke-dasharray="5 4" stroke-width="2"/>
+  <circle cx="${hh > 8849 ? 230 : 215 - 40 * hh / 8849}" cy="${y - 7}" r="7" fill="#c1121f"/>`}
+  <g font-size="13" fill="currentColor" text-anchor="middle">
+  <rect x="262" y="${TB - TH - 18}" width="26" height="${TH + 18}" rx="8" fill="#fff" stroke="#7a8899" stroke-width="2"/>
+  <rect x="268" y="${TB - col}" width="14" height="${col}" fill="#8a96a8" style="transition:${matchMedia('(prefers-reduced-motion: reduce)').matches ? 'none' : 'y .4s, height .4s'}"/>
+  <rect x="248" y="${TB}" width="54" height="18" rx="4" fill="#8a96a8"/>
+  <text x="275" y="${TB - TH - 26}">${mm(hh)} mm</text>
+  <text x="275" y="296" font-size="12">mercur</text></g>`;
+}
+function arata() {
+  desen(h);
+  lab.querySelector('.m-h').textContent = `${sp(h)} m`;
+  const loc = LOC.find(l => Math.abs(l[0] - h) <= 60);
+  const fr = p(h) / 101.325;
+  out.innerHTML = (loc ? `<b>${loc[1]}</b> (${loc[2]}).<br>` : '') +
+    `Presiunea: <b>${f(p(h))} kPa</b>, adică <b>${mm(h)} mm col. Hg</b> (${f(fr * 100, 0)}% din cea de la malul mării).` +
+    (h >= 8000 ? ' Aerul e atât de rarefiat încât aproape toți alpiniștii folosesc butelii cu oxigen.' : h >= 5900 ? ' Sub pragul din manual (0,47 atm): de aici în sus nu mai respiri normal fără butelii.' : h === 0 ? ' Valoarea medie de la malul mării: 101,325 kPa = 760 mm col. Hg.' : '');
+  lab.querySelectorAll('[data-h]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.h === h));
+}
+lab.querySelector('.locuri').innerHTML = LOC.map(l => `<button data-h="${l[0]}" aria-pressed="false">${l[1]}</button>`).join('');
+lab.querySelectorAll('[data-h]').forEach(b => b.addEventListener('click', () => { h = +b.dataset.h; rng.value = h; arata(); }));
+rng.addEventListener('input', () => { h = +rng.value; arata(); });
+
+// Provocare: barometrul arată ceva; unde ești?
+let qs = [], k = 0, ok = 0, prima = true;
+function intreaba() {
+  if (k >= qs.length) { out.innerHTML = `<b>Gata: ${ok} din ${qs.length} din prima încercare.</b> Apasă din nou „Provocare” pentru altă ordine.`; desen(h); return; }
+  const L = qs[k]; desen(L[0], true);
+  const opt = LOC.slice(0, 5).map(l => l[1]).sort(() => Math.random() - .5);
+  out.innerHTML = `<b>${k + 1} din ${qs.length}:</b> Barometrul tău arată <b>${mm(L[0])} mm col. Hg</b>. Unde ești?<div class="m-var">${opt.map(t => `<button>${t}</button>`).join('')}</div><div class="fb"></div>`;
+  out.querySelectorAll('.m-var button').forEach(b => b.addEventListener('click', () => {
+    const fb = out.querySelector('.fb');
+    if (b.textContent === L[1]) { if (prima) ok++; prima = true; out.querySelectorAll('.m-var button').forEach(x => x.disabled = true); desen(L[0]); fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${L[1]}, la ${sp(L[0])} m: ${f(p(L[0]))} kPa.`; k++; setTimeout(intreaba, 2600); }
+    else { prima = false; fb.innerHTML = '<span style="color:var(--bad)">✘ Nu încă.</span> Cu cât urci mai sus, cu atât coloana de mercur e mai scurtă.'; }
+  }));
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const j = b.dataset.m === 'joc';
+  lab.querySelector('.ctl-ex').style.display = j ? 'none' : 'block';
+  if (j) { qs = LOC.slice(0, 5).sort(() => Math.random() - .5).slice(0, 4); k = 0; ok = 0; prima = true; intreaba(); } else arata();
+}));
+arata();
+}
+</script>
+
+
 <div class="box ro"><h3>Vârful Omu</h3><p>Stația meteorologică de pe <strong>Vârful Omu</strong> din Munții Bucegi se află la <strong>2 504 m</strong>. La această altitudine, după modelul atmosferei standard folosit de meteorologi, presiunea medie este de aproximativ <strong>75 kPa</strong> (750 hPa), adică doar trei sferturi din presiunea de la malul mării. Un barometru cu mercur ar arăta acolo în jur de <strong>560 mm</strong>.</p></div>
 
 <div class="box sci"><h3>Se poate urca pe Everest fără butelii de oxigen?</h3><p>În testul din manual, pragul pentru respirat fără butelii este 0,47 atm, iar pe vârful Everestului (8 849 m) presiunea e cam o treime din cea de la mare. Pentru majoritatea oamenilor, peste 8 000 m aerul e prea rarefiat: corpul primește prea puțin oxigen. Totuși, alpiniști foarte bine antrenați și aclimatizați au reușit: <strong>Reinhold Messner</strong> și <strong>Peter Habeler</strong> au urcat pe Everest <strong>fără oxigen suplimentar</strong> la <strong>8 mai 1978</strong>. La test folosești pragul dat în problemă.</p></div>
@@ -401,6 +486,7 @@ draw();
 <li><a href="https://en.wikipedia.org/wiki/Omu_Peak">Omu Peak</a> (Wikipedia): stația meteorologică de la 2 504 m. Presiunea de acolo este calculată cu formula atmosferei standard (<a href="https://en.wikipedia.org/wiki/Barometric_formula">Barometric formula</a>).</li>
 <li><a href="https://en.wikipedia.org/wiki/Reinhold_Messner">Reinhold Messner</a> (Wikipedia): prima urcare pe Everest fără oxigen suplimentar, cu Peter Habeler, 8 mai 1978.</li>
 <li>Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice.</li>
+<li><a href="https://en.wikipedia.org/wiki/Barometric_formula">Barometric formula</a> (Wikipedia): formula atmosferei standard folosită în laboratorul „urcă pe munte”. Altitudinile: <a href="https://en.wikipedia.org/wiki/Puy_de_D%C3%B4me">Puy de Dôme</a> 1 465 m, <a href="https://en.wikipedia.org/wiki/Mont_Blanc">Mont Blanc</a> ≈ 4 800 m.</li>
 </ul>
 </article>
 

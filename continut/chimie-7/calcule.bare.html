@@ -1,0 +1,89 @@
+<div class="lab" id="lab-bare">
+<h3>Laborator: după atomi sau după masă?</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="tabs sub" role="group" aria-label="Alege substanța"></div>
+<svg viewBox="0 0 320 210" role="img" aria-label="Două bare: împărțirea după numărul de atomi și împărțirea după masă"></svg>
+<div class="ctl-ex"><button class="b-schimba" style="margin:6px 0">Arată după masă ▶</button></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Mase atomice rotunjite, ca la clasă: H 1, C 12, N 14, O 16, Al 27, S 32, Fe 56.</p>
+</div>
+<style>
+#lab-bare .b-bar{transition:x .8s ease,width .8s ease}
+@media (prefers-reduced-motion:reduce){#lab-bare .b-bar{transition:none}}
+#lab-bare .b-var{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+</style>
+<script>
+{
+const lab = document.getElementById('lab-bare'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const M = {H: 1, C: 12, N: 14, O: 16, Al: 27, S: 32, Fe: 56};
+const CUL = {H: '#9aa5b1', C: '#3d3d3d', N: '#3a6ea5', O: '#c1121f', Al: '#a0a7b4', S: '#e0a800', Fe: '#8b5a2b'};
+const SUB = [['H₂O', [['H', 2], ['O', 1]]], ['CH₄', [['C', 1], ['H', 4]]], ['NH₃', [['N', 1], ['H', 3]]], ['CO₂', [['C', 1], ['O', 2]]], ['Fe₂O₃', [['Fe', 2], ['O', 3]]], ['Al₂S₃', [['Al', 2], ['S', 3]]]];
+const X = 20, W = 280, f = x => (Math.round(x * 10) / 10).toString().replace('.', ',');
+let s = 4, masa = false, joc = false;
+const tabs = lab.querySelector('.sub');
+tabs.innerHTML = SUB.map((x, i) => `<button data-s="${i}" aria-pressed="${i === s}">${x[0]}</button>`).join('');
+function calc(i) {
+  const [n, el] = SUB[i], at = el.reduce((t, [, k]) => t + k, 0), ms = el.reduce((t, [e, k]) => t + k * M[e], 0);
+  return {n, el, at, ms};
+}
+function desen() {
+  const {n, el, at, ms} = calc(s);
+  let xa = X, xm = X, g = '';
+  el.forEach(([e, k], j) => {
+    const wa = W * k / at, wm = W * k * M[e] / ms, w = masa ? wm : wa, x = masa ? xm : xa;
+    const lbl = masa ? `${e}: ${k}·${M[e]} = ${k * M[e]}` : `${k} ${e}`;
+    g += `<rect class="b-bar" x="${x}" y="60" width="${w}" height="50" fill="${CUL[e]}" stroke="#fff" stroke-width="2"/>`;
+    g += `<text x="${x + w / 2}" y="${j % 2 ? 154 : 132}" text-anchor="middle" font-size="14" fill="currentColor" style="transition:x .8s">${w > 34 || masa ? lbl : e}</text>`;
+    g += `<text x="${x + w / 2}" y="91" text-anchor="middle" font-size="14" fill="#fff" font-weight="700">${w > 50 ? f(100 * (masa ? k * M[e] / ms : k / at)) + '%' : ''}</text>`;
+    xa += wa; xm += wm;
+  });
+  svg.innerHTML = `<g font-family="inherit"><text x="160" y="30" text-anchor="middle" font-size="22" font-weight="700" fill="currentColor">${n}</text>
+  <text x="${X}" y="52" font-size="14" fill="currentColor">${masa ? `după masă (${ms} g într-un mol)` : `după numărul de atomi (${at} atomi)`}</text>${g}
+  <text x="160" y="190" text-anchor="middle" font-size="14" fill="currentColor">${masa ? 'Fiecare element, cu cât cântărește' : 'Fiecare element, cu câți atomi are'}</text></g>`;
+  tabs.querySelectorAll('[data-s]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.s === s));
+  lab.querySelector('.b-schimba').textContent = masa ? '◀ Arată după atomi' : 'Arată după masă ▶';
+}
+function text() {
+  const {n, el, at, ms} = calc(s), [e1, k1] = el[0], [e2, k2] = el[1];
+  out.innerHTML = `Raport atomic ${e1} : ${e2} = ${k1} : ${k2}. Raport de masă ${e1} : ${e2} = ${k1 * M[e1]} : ${k2 * M[e2]}.<br>` +
+    (masa ? (k1 > k2) !== (k1 * M[e1] > k2 * M[e2]) ? `<b>Surpriză:</b> ${(k1 > k2) ? e1 : e2} are mai mulți atomi, dar ${(k1 * M[e1] > k2 * M[e2]) ? e1 : e2} cântărește mai mult, pentru că atomii lui sunt mai grei.` : `Aici același element câștigă și la atomi, și la masă.` : 'Apasă „Arată după masă” și vezi cum se schimbă barele.');
+}
+function arata() { desen(); text(); }
+lab.querySelector('.b-schimba').addEventListener('click', () => {
+  // întâi desenăm starea veche, apoi schimbăm, ca barele să alunece
+  masa = !masa; const {el, at, ms} = calc(s); let xa = X, xm = X;
+  const bars = svg.querySelectorAll('.b-bar');
+  if (bars.length === el.length) {
+    el.forEach(([e, k], j) => { const wa = W * k / at, wm = W * k * M[e] / ms; bars[j].setAttribute('x', masa ? xm : xa); bars[j].setAttribute('width', masa ? wm : wa); xa += wa; xm += wm; });
+    setTimeout(() => joc ? desen() : arata(), matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 820);
+  } else joc ? desen() : arata();
+});
+tabs.querySelectorAll('[data-s]').forEach(b => b.addEventListener('click', () => { s = +b.dataset.s; if (joc) return; masa = false; arata(); }));
+
+// Provocare: vezi bara după atomi, ghicește cine cântărește mai mult
+let ord = [], k = 0, ok = 0, prima = true;
+function intreaba() {
+  if (k >= ord.length) { joc = false; out.innerHTML = `<b>Gata: ${ok} din ${ord.length} din prima încercare.</b> Apasă din nou „Provocare” pentru altă ordine.`; return; }
+  s = ord[k]; masa = false; desen();
+  const {n, el} = calc(s), bun = el[0][1] * M[el[0][0]] > el[1][1] * M[el[1][0]] ? 0 : 1;
+  out.innerHTML = `<b>${k + 1} din ${ord.length}:</b> În ${n}, care element cântărește mai mult, în total?<div class="b-var">${el.map(([e], i) => `<button data-a="${i}">${e}</button>`).join('')}</div><div class="fb"></div>`;
+  out.querySelectorAll('[data-a]').forEach(b => b.addEventListener('click', () => {
+    const fb = out.querySelector('.fb'), [e1, k1] = el[0], [e2, k2] = el[1];
+    if (+b.dataset.a === bun) {
+      if (prima) ok++; prima = true; out.querySelectorAll('[data-a]').forEach(x => x.disabled = true);
+      lab.querySelector('.b-schimba').click();
+      fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${e1}: ${k1}·${M[e1]} = ${k1 * M[e1]}; ${e2}: ${k2}·${M[e2]} = ${k2 * M[e2]}.`;
+      k++; setTimeout(intreaba, 3200);
+    } else { prima = false; fb.innerHTML = '<span style="color:var(--bad)">✘ Nu încă.</span> Nu număra doar atomii: înmulțește fiecare indice cu masa atomică.'; }
+  }));
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  joc = b.dataset.m === 'joc';
+  lab.querySelector('.ctl-ex').style.visibility = joc ? 'hidden' : 'visible';
+  tabs.style.display = joc ? 'none' : 'flex';
+  if (joc) { ord = SUB.map((x, i) => i).sort(() => Math.random() - .5); k = 0; ok = 0; prima = true; intreaba(); } else { masa = false; arata(); }
+}));
+arata();
+}
+</script>
