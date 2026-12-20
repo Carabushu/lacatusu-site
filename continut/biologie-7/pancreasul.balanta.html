@@ -10,34 +10,34 @@
 {
 const g = document.getElementById('pa-bal-desen'), u = Pasi.unelte(g);
 // termometrul glicemiei: 100 px = 1 g/l, 0 la y = 240
-u.el('text', {x: 44, y: 18, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, 'glicemia');
+u.el('text', {x: 44, y: 18, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, 'glicemia');
 u.el('rect', {x: 30, y: 40, width: 28, height: 200, rx: 6, fill: 'var(--bg)', stroke: 'currentColor', 'stroke-width': 1.5});
 u.el('rect', {x: 30, y: 140, width: 28, height: 20, fill: '#2a8a3e', 'fill-opacity': .18});
 u.el('rect', {x: 34, y: 150, width: 20, height: 90, fill: '#e07a20', 'data-p': 'niv', 'data-o': '44 240'});
-u.el('text', {x: 62, y: 144, 'font-size': 11, fill: '#2a8a3e'}, '1');
-u.el('text', {x: 62, y: 164, 'font-size': 11, fill: '#2a8a3e'}, '0,8');
-u.el('text', {x: 44, y: 260, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 700, fill: '#e07a20', 'data-p': 'val'}, '0,9 g/l');
+u.el('text', {x: 62, y: 144, 'font-size': 16, fill: '#2a8a3e'}, '1');
+u.el('text', {x: 62, y: 164, 'font-size': 16, fill: '#2a8a3e'}, '0,8');
+u.el('text', {x: 44, y: 260, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: '#e07a20', 'data-p': 'val'}, '0,9 g/l');
 // sângele
 u.el('rect', {x: 92, y: 118, width: 300, height: 34, rx: 17, fill: '#f8d7da', stroke: '#c1121f', 'stroke-width': 1.5});
-u.el('text', {x: 384, y: 112, 'text-anchor': 'end', 'font-size': 12, fill: '#c1121f'}, 'sânge');
+u.el('text', {x: 384, y: 112, 'text-anchor': 'end', 'font-size': 16, fill: '#c1121f'}, 'sânge');
 // pancreasul, ficatul, celulele
 u.el('path', {d: 'M120 70 C130 40 190 36 230 46 C262 54 272 70 256 78 C236 86 200 74 176 82 C152 90 116 92 120 70Z', fill: '#f2c48d', stroke: '#9a6a2a', 'stroke-width': 2});
-u.el('text', {x: 190, y: 28, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 700, fill: 'currentColor'}, 'pancreasul');
+u.el('text', {x: 190, y: 28, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'currentColor'}, 'pancreasul');
 u.el('path', {d: 'M104 186 C110 168 190 166 214 178 C232 188 222 222 196 226 C160 232 98 214 104 186Z', fill: '#8c3b33', stroke: '#5a2420', 'stroke-width': 2});
-u.el('text', {x: 160, y: 205, 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 700, fill: '#fff'}, 'ficatul');
-u.el('text', {x: 160, y: 246, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, '(rezervă de glucoză)');
+u.el('text', {x: 160, y: 205, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: '#fff'}, 'ficatul');
+u.el('text', {x: 160, y: 246, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, '(rezervă de glucoză)');
 u.el('rect', {x: 262, y: 172, width: 126, height: 60, rx: 10, fill: 'var(--bg)', stroke: '#5b6270', 'stroke-width': 1.5});
-u.el('text', {x: 325, y: 198, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 700, fill: 'currentColor'}, 'celulele');
-u.el('text', {x: 325, y: 216, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, '(mușchi și altele)');
+u.el('text', {x: 325, y: 198, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'currentColor'}, 'celulele');
+u.el('text', {x: 325, y: 216, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, '(mușchi și altele)');
 // glucoza (portocaliu), insulina (albastru), glucagonul (roșu)
 const G = [[120, 135], [176, 135], [232, 135], [288, 135], [344, 135], [196, 184]];
 G.forEach(([x, y], i) => u.el('polygon', {points: [0, 1, 2, 3, 4, 5].map(k => `${(x + 8 * Math.cos(k * Math.PI / 3)).toFixed(1)},${(y + 8 * Math.sin(k * Math.PI / 3)).toFixed(1)}`).join(' '), fill: '#e07a20', 'data-p': 'g' + i}));
 [[160, 62], [190, 58], [220, 62]].forEach(([x, y], i) => u.el('circle', {cx: x, cy: y, r: 6, fill: '#1f5fbf', stroke: '#fff', 'data-p': 'ins'}));
 [[160, 62], [190, 58], [220, 62]].forEach(([x, y], i) => u.el('circle', {cx: x, cy: y, r: 6, fill: '#c1121f', stroke: '#fff', 'data-p': 'glc'}));
-u.el('text', {x: 330, y: 64, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 700, fill: '#1f5fbf', 'data-p': 'insT'}, 'insulină');
-u.el('text', {x: 330, y: 64, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 700, fill: '#c1121f', 'data-p': 'glcT'}, 'glucagon');
-u.el('text', {x: 330, y: 84, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor', 'data-p': 'insT'}, '(scade glicemia)');
-u.el('text', {x: 330, y: 84, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor', 'data-p': 'glcT'}, '(crește glicemia)');
+u.el('text', {x: 330, y: 64, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: '#1f5fbf', 'data-p': 'insT'}, 'insulină');
+u.el('text', {x: 330, y: 64, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: '#c1121f', 'data-p': 'glcT'}, 'glucagon');
+u.el('text', {x: 330, y: 84, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor', 'data-p': 'insT'}, '(scade glicemia)');
+u.el('text', {x: 330, y: 84, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor', 'data-p': 'glcT'}, '(crește glicemia)');
 const spreCelule = (i, d) => ({o: 0, x: 325 - G[i][0], y: 60, d});
 Pasi.porneste(document.getElementById('anim-pa-balanta'), {
   start: {g5: {o: 0}, g2: {o: 0}, g3: {o: 0}, g4: {o: 0}, ins: {o: 0}, glc: {o: 0}, insT: {o: 0}, glcT: {o: 0}},

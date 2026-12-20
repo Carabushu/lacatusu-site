@@ -101,7 +101,7 @@
 <div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
 <div class="grid">
 <div>
-<svg viewBox="0 0 360 240" role="img" aria-label="Trei picioare desenate din lateral: de om, de câine și de cal, cu oasele și linia solului">
+<svg viewBox="0 0 360 246" role="img" aria-label="Trei picioare desenate din lateral: de om, de câine și de cal, cu oasele și linia solului">
 <line x1="0" y1="196" x2="360" y2="196" stroke="#6c757d" stroke-width="3"/>
 <g class="picioare" fill="none" stroke-linecap="round" stroke-linejoin="round"></g>
 </svg>
@@ -119,7 +119,7 @@
 const lab = document.getElementById('lab-medii'), out = lab.querySelector('.out'), ctrl = lab.querySelector('.ctrl'), pg = lab.querySelector('.picioare'), sc = lab.querySelector('.scor');
 const leg = (x, pts, name, hoof) => { const seg = (a, b, c) => `<path d="M${a[0] + x} ${a[1]} L${b[0] + x} ${b[1]}" stroke="${c}" stroke-width="8"/>`;
   return `<g data-p="${name}">` + seg(pts[0], pts[1], '#457b9d') + seg(pts[1], pts[2], '#e76f51') + seg(pts[2], pts[3], '#2a9d8f') + seg(pts[3], pts[4], '#c1121f') + (hoof ? `<path d="M${pts[4][0] + x - 9} 196 L${pts[4][0] + x + 9} 196 L${pts[4][0] + x + 5} 182 L${pts[4][0] + x - 5} 182Z" fill="#343a40" stroke="none"/>` : '') +
-    `<text x="${x + 60}" y="216" text-anchor="middle" font-size="15" font-weight="700" fill="#343a40" stroke="none">${{ plant: 'om', digit: 'câine', ungul: 'cal' }[name]}</text><text x="${x + 60}" y="234" text-anchor="middle" font-size="14" fill="#c1121f" stroke="none">${{ plant: 'plantigrad', digit: 'digitigrad', ungul: 'unguligrad' }[name]}</text></g>`; };
+    `<text x="${x + 60}" y="213" text-anchor="middle" font-size="16" font-weight="700" fill="#343a40" stroke="none">${{ plant: 'om', digit: 'câine', ungul: 'cal' }[name]}</text><text x="${x + 60}" y="236" text-anchor="middle" font-size="16" fill="#c1121f" stroke="none">${{ plant: 'plantigrad', digit: 'digitigrad', ungul: 'unguligrad' }[name]}</text></g>`; };
 pg.innerHTML = leg(0, [[40, 30], [40, 160], [36, 192], [70, 194], [94, 194]], 'plant') + leg(120, [[40, 30], [44, 110], [56, 150], [66, 190], [86, 194]], 'digit') + leg(240, [[40, 30], [46, 90], [52, 120], [54, 176], [56, 188]], 'ungul', true);
 const glow = p => pg.querySelectorAll('[data-p]').forEach(g => g.style.opacity = !p || g.dataset.p === p ? '1' : '.25');
 const A = {
@@ -196,20 +196,20 @@ u.el('circle', {cx: 192, cy: 68, r: 3, fill: '#333'}); u.el('circle', {cx: 208, 
 u.el('path', {d: 'M200 120 C180 124 172 112 176 110 C188 112 196 116 200 120Z M200 120 C220 124 228 112 224 110 C212 112 204 116 200 120Z', fill: '#c9524f', 'data-p': 'pect'});
 u.el('path', {d: 'M200 120 C184 140 180 168 196 186 L200 190 L204 186 C220 168 216 140 200 120Z', fill: '#c9524f', 'fill-opacity': .85, 'data-p': 'pect'});
 u.el('path', {d: 'M200 118 L193 150 L200 196 L207 150Z', fill: '#efe6d2', stroke: '#8a7a5a', 'stroke-width': 1.5, 'data-p': 'carena'});
-u.el('text', {x: 200, y: 222, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 700, fill: '#8a7a5a', 'data-p': 'carT'}, 'carena sternală');
-u.el('text', {x: 262, y: 206, 'font-size': 13, 'font-weight': 700, fill: '#c1121f', 'data-p': 'pectT'}, 'mușchii pectorali');
+u.el('text', {x: 200, y: 222, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: '#8a7a5a', 'data-p': 'carT'}, 'carena sternală');
+u.el('text', {x: 262, y: 206, 'font-size': 16, 'font-weight': 700, fill: '#c1121f', 'data-p': 'pectT'}, 'mușchii pectorali');
 u.el('line', {x1: 260, y1: 200, x2: 212, y2: 164, stroke: '#c1121f', 'data-p': 'pectT'});
 // secțiune prin os
 const sec = Pasi.unelte(u.el('g', {'data-p': 'sec'}));
 sec.el('circle', {cx: 58, cy: 222, r: 24, fill: '#efe6d2', stroke: '#8a7a5a', 'stroke-width': 2});
 sec.el('circle', {cx: 58, cy: 222, r: 18, fill: '#d7ecf7'});
 [[-6, -5], [7, 4], [-2, 9]].forEach(([dx, dy]) => sec.el('line', {x1: 58 + dx - 8, y1: 222 + dy, x2: 58 + dx + 8, y2: 222 - dy, stroke: '#c9b98a', 'stroke-width': 2}));
-sec.el('text', {x: 58, y: 260, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, 'os de pasăre:');
-sec.el('text', {x: 58, y: 275, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, 'gol, cu aer');
+sec.el('text', {x: 58, y: 260, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, 'os de pasăre:');
+sec.el('text', {x: 58, y: 275, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, 'gol, cu aer');
 sec.el('circle', {cx: 342, cy: 222, r: 24, fill: '#efe6d2', stroke: '#8a7a5a', 'stroke-width': 2});
 sec.el('circle', {cx: 342, cy: 222, r: 14, fill: '#e0a050'});
-sec.el('text', {x: 342, y: 260, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, 'os de mamifer:');
-sec.el('text', {x: 342, y: 275, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, 'cu măduvă');
+sec.el('text', {x: 342, y: 260, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, 'os de mamifer:');
+sec.el('text', {x: 342, y: 275, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, 'cu măduvă');
 u.el('text', {x: 200, y: 26, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'zbor'}, '');
 Pasi.porneste(document.getElementById('anim-lv-zbor'), {
   start: {sec: {o: 0}, carT: {o: 0}, pectT: {o: 0}, pect: {o: .25}},

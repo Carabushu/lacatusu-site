@@ -25,20 +25,20 @@ u.el('circle', {cx: 192, cy: 68, r: 3, fill: '#333'}); u.el('circle', {cx: 208, 
 u.el('path', {d: 'M200 120 C180 124 172 112 176 110 C188 112 196 116 200 120Z M200 120 C220 124 228 112 224 110 C212 112 204 116 200 120Z', fill: '#c9524f', 'data-p': 'pect'});
 u.el('path', {d: 'M200 120 C184 140 180 168 196 186 L200 190 L204 186 C220 168 216 140 200 120Z', fill: '#c9524f', 'fill-opacity': .85, 'data-p': 'pect'});
 u.el('path', {d: 'M200 118 L193 150 L200 196 L207 150Z', fill: '#efe6d2', stroke: '#8a7a5a', 'stroke-width': 1.5, 'data-p': 'carena'});
-u.el('text', {x: 200, y: 222, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 700, fill: '#8a7a5a', 'data-p': 'carT'}, 'carena sternală');
-u.el('text', {x: 262, y: 206, 'font-size': 13, 'font-weight': 700, fill: '#c1121f', 'data-p': 'pectT'}, 'mușchii pectorali');
+u.el('text', {x: 200, y: 222, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: '#8a7a5a', 'data-p': 'carT'}, 'carena sternală');
+u.el('text', {x: 262, y: 206, 'font-size': 16, 'font-weight': 700, fill: '#c1121f', 'data-p': 'pectT'}, 'mușchii pectorali');
 u.el('line', {x1: 260, y1: 200, x2: 212, y2: 164, stroke: '#c1121f', 'data-p': 'pectT'});
 // secțiune prin os
 const sec = Pasi.unelte(u.el('g', {'data-p': 'sec'}));
 sec.el('circle', {cx: 58, cy: 222, r: 24, fill: '#efe6d2', stroke: '#8a7a5a', 'stroke-width': 2});
 sec.el('circle', {cx: 58, cy: 222, r: 18, fill: '#d7ecf7'});
 [[-6, -5], [7, 4], [-2, 9]].forEach(([dx, dy]) => sec.el('line', {x1: 58 + dx - 8, y1: 222 + dy, x2: 58 + dx + 8, y2: 222 - dy, stroke: '#c9b98a', 'stroke-width': 2}));
-sec.el('text', {x: 58, y: 260, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, 'os de pasăre:');
-sec.el('text', {x: 58, y: 275, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, 'gol, cu aer');
+sec.el('text', {x: 58, y: 260, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, 'os de pasăre:');
+sec.el('text', {x: 58, y: 275, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, 'gol, cu aer');
 sec.el('circle', {cx: 342, cy: 222, r: 24, fill: '#efe6d2', stroke: '#8a7a5a', 'stroke-width': 2});
 sec.el('circle', {cx: 342, cy: 222, r: 14, fill: '#e0a050'});
-sec.el('text', {x: 342, y: 260, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, 'os de mamifer:');
-sec.el('text', {x: 342, y: 275, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, 'cu măduvă');
+sec.el('text', {x: 342, y: 260, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, 'os de mamifer:');
+sec.el('text', {x: 342, y: 275, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, 'cu măduvă');
 u.el('text', {x: 200, y: 26, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'zbor'}, '');
 Pasi.porneste(document.getElementById('anim-lv-zbor'), {
   start: {sec: {o: 0}, carT: {o: 0}, pectT: {o: 0}, pect: {o: .25}},

@@ -1,6 +1,6 @@
 <div class="lab pasi" id="anim-ve-ecou">
 <h3>Animație: ecolocația liliacului</h3>
-<svg viewBox="0 0 400 170" role="img" aria-label="Liliacul trimite ultrasunete, ele se lovesc de o insectă și se întorc ca ecou; cu cât insecta e mai aproape, cu atât ecoul se întoarce mai repede">
+<svg viewBox="0 0 400 184" role="img" aria-label="Liliacul trimite ultrasunete, ele se lovesc de o insectă și se întorc ca ecou; cu cât insecta e mai aproape, cu atât ecoul se întoarce mai repede">
 <g id="ve-ecou-desen" font-family="Georgia,serif"></g>
 </svg>
 <p class="src" style="margin-bottom:0">Desen propriu, simplificat, nu la scară. Cu cât ecoul se întoarce mai repede, cu atât prada e mai aproape.</p>
@@ -19,10 +19,11 @@ const ins = Pasi.unelte(u.el('g', {'data-p': 'ins', fill: '#e9ecef'}));
 ins.el('ellipse', {cx: 340, cy: 75, rx: 12, ry: 6}); ins.el('path', {d: 'M334 71 l-8 -12 l10 8Z M346 71 l8 -12 l-10 8Z'});
 const ecou2 = Pasi.unelte(u.el('g', {'data-p': 'ecou2', fill: 'none', stroke: '#8ecae6', 'stroke-width': 3, 'stroke-linecap': 'round', 'stroke-dasharray': '4 6'}));
 ['M200 60 q-10 15 0 30', 'M184 54 q-14 21 0 42'].forEach(d => ecou2.el('path', {d}));
-u.el('text', {x: 200, y: 130, 'text-anchor': 'middle', 'font-size': 14, fill: '#ffd166', 'data-p': 't1'}, 'strigăt: ultrasunete');
-u.el('text', {x: 200, y: 130, 'text-anchor': 'middle', 'font-size': 14, fill: '#8ecae6', 'data-p': 't2'}, 'ecoul se întoarce: insecta e departe');
-u.el('text', {x: 200, y: 130, 'text-anchor': 'middle', 'font-size': 14, fill: '#8ecae6', 'data-p': 't3'}, 'ecou mai rapid: insecta e aproape!');
-u.el('text', {x: 200, y: 156, 'text-anchor': 'middle', 'font-size': 12, fill: '#e9ecef', 'data-p': 't4'}, 'cele mai multe sunt peste 20 000 Hz: tu nu le auzi');
+u.el('text', {x: 200, y: 130, 'text-anchor': 'middle', 'font-size': 16, fill: '#ffd166', 'data-p': 't1'}, 'strigăt: ultrasunete');
+u.el('text', {x: 200, y: 130, 'text-anchor': 'middle', 'font-size': 16, fill: '#8ecae6', 'data-p': 't2'}, 'ecoul se întoarce: insecta e departe');
+u.el('text', {x: 200, y: 130, 'text-anchor': 'middle', 'font-size': 16, fill: '#8ecae6', 'data-p': 't3'}, 'ecou mai rapid: insecta e aproape!');
+u.el('text', {x: 200, y: 154, 'text-anchor': 'middle', 'font-size': 16, fill: '#e9ecef', 'data-p': 't4'}, 'cele mai multe sunt peste 20 000 Hz:');
+u.el('text', {x: 200, y: 174, 'text-anchor': 'middle', 'font-size': 16, fill: '#e9ecef', 'data-p': 't4'}, 'tu nu le auzi');
 Pasi.porneste(document.getElementById('anim-ve-ecou'), {
   start: {unda: {o: 0}, ecou: {o: 0}, ecou2: {o: 0}, t1: {o: 0}, t2: {o: 0}, t3: {o: 0}, t4: {o: 0}},
   pasi: [

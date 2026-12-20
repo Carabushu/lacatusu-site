@@ -278,17 +278,16 @@ arata(false);
 <figure><img src="../img/atomi-aur-stm.webp" width="500" height="480" alt="Imagine galben-maronie cu dungi oblice, alcătuită din puncte mici aranjate regulat: atomi de aur" loading="lazy" style="width:100%;max-width:500px;height:auto;border-radius:8px">
 <figcaption><b>Atomi de aur, „fotografiați” cu microscopul cu efect de tunel.</b> Fiecare punct mic din imagine este un singur atom. Dungile apar pentru că atomii de la suprafață se așază în rânduri. Imaginea acoperă o bucățică de suprafață de câțiva nanometri. Imagine: utilizatorul Erwinrossen, domeniu public, prin <a href="https://commons.wikimedia.org/wiki/File:Atomic_resolution_Au100.JPG">Wikimedia Commons</a>.</figcaption></figure>
 <figure>
-<svg viewBox="0 0 640 220" role="img" aria-label="Comparație: dacă atomul ar fi un stadion de 100 de metri, nucleul ar fi o gămălie de ac de 1 milimetru">
-<ellipse cx="200" cy="110" rx="180" ry="90" fill="#e9f3e9" stroke="#2f7d32" stroke-width="3"/>
-<ellipse cx="200" cy="110" rx="130" ry="55" fill="none" stroke="#2f7d32" stroke-width="2"/>
-<path d="M200 55 V165" stroke="#2f7d32" stroke-width="2"/>
-<circle cx="200" cy="110" r="3" fill="#c1121f"/>
-<g fill="#d4a017"><circle cx="40" cy="80" r="4"/><circle cx="350" cy="150" r="4"/><circle cx="300" cy="35" r="4"/></g>
-<g font-family="Literata,Georgia,serif" font-size="15" fill="currentColor">
-<text x="410" y="70">atomul = un stadion</text><text x="410" y="88">de circa 100 m</text>
-<text x="410" y="125" fill="#c1121f">nucleul = gămălia unui ac,</text><text x="410" y="143" fill="#c1121f">de circa 1 mm, în centru</text>
-<text x="410" y="180">electronii = pe la tribune</text>
-<path d="M404 130 L206 110" stroke="#c1121f" stroke-width="1"/>
+<svg viewBox="0 0 400 330" role="img" aria-label="Comparație: dacă atomul ar fi un stadion de 100 de metri, nucleul ar fi o gămălie de ac de 1 milimetru">
+<ellipse cx="200" cy="100" rx="180" ry="85" fill="#e9f3e9" stroke="#2f7d32" stroke-width="3"/>
+<ellipse cx="200" cy="100" rx="130" ry="50" fill="none" stroke="#2f7d32" stroke-width="2"/>
+<path d="M200 50 V150" stroke="#2f7d32" stroke-width="2"/>
+<circle cx="200" cy="100" r="3" fill="#c1121f"/>
+<g fill="#d4a017"><circle cx="40" cy="70" r="4"/><circle cx="350" cy="140" r="4"/><circle cx="300" cy="30" r="4"/></g>
+<g font-family="Literata,Georgia,serif" font-size="16" fill="currentColor" text-anchor="middle">
+<text x="200" y="218">atomul = un stadion de circa 100 m</text>
+<text x="200" y="248" fill="#c1121f">nucleul = gămălia unui ac,</text><text x="200" y="268" fill="#c1121f">de circa 1 mm, în centru</text>
+<text x="200" y="298">electronii = pe la tribune</text>
 </g>
 </svg>
 <figcaption>Raportul real: nucleul are în jur de 10⁻¹⁵ m, iar atomul în jur de 10⁻¹⁰ m, adică de circa 100 000 de ori mai mult. Chiar și punctul roșu din desen e prea mare!</figcaption>
@@ -335,8 +334,8 @@ arata(false);
 {
 const g = document.getElementById('atom-desen'), u = Pasi.unelte(g);
 u.atom({x: 115, y: 150, simbol: '', straturi: [2, 8, 1], p: 'na', r0: 40, dr: 24, rn: 26});
-u.el('text', {x: 115, y: 146, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 700, fill: '#fff', 'data-p': 'np'}, '11 p⁺');
-u.el('text', {x: 115, y: 162, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 700, fill: '#fff', 'data-p': 'nn'}, '12 n⁰');
+u.el('text', {x: 115, y: 146, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: '#fff', 'data-p': 'np'}, '11 p⁺');
+u.el('text', {x: 115, y: 162, 'text-anchor': 'middle', 'font-size': 15.5, 'font-weight': 700, fill: '#fff', 'data-p': 'nn'}, '12 n⁰');
 // scrierea atomului: A sus, Z jos, în stânga simbolului
 u.el('text', {x: 300, y: 150, 'text-anchor': 'middle', 'font-size': 64, 'font-weight': 700, fill: 'currentColor', 'data-p': 'sim'}, 'Na');
 u.el('text', {x: 258, y: 112, 'text-anchor': 'end', 'font-size': 26, 'font-weight': 700, fill: 'var(--acc2)', 'data-p': 'a'}, '23');

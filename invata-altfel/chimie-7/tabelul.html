@@ -149,17 +149,18 @@ const g = document.getElementById('loc-desen'), u = Pasi.unelte(g);
 const G = [1, 2, 13, 14, 15, 16, 17, 18], X0 = 182, Y0 = 52, W = 26, H = 30;
 u.el('rect', {x: X0 - 2, y: Y0 + 2 * H, width: G.length * W + 4, height: H, rx: 4, fill: 'var(--acc)', opacity: 0, 'data-p': 'rand'});
 u.el('rect', {x: X0 + 2 * W, y: Y0 - 2, width: W, height: 4 * H + 4, rx: 4, fill: 'var(--acc2)', opacity: 0, 'data-p': 'col'});
-G.forEach((n, c) => u.el('text', {x: X0 + c * W + W / 2, y: Y0 - 8, 'text-anchor': 'middle', 'font-size': 11, fill: 'var(--mute)', 'data-p': n === 13 ? 'g13' : null}, n));
+G.forEach((n, c) => u.el('text', {x: X0 + c * W + W / 2, y: Y0 - 8, 'text-anchor': 'middle', 'font-size': 16, fill: 'var(--mute)', 'data-p': n === 13 ? 'g13' : null}, n));
 for (let r = 0; r < 4; r++) {
-  u.el('text', {x: X0 - 8, y: Y0 + r * H + 20, 'text-anchor': 'end', 'font-size': 11, fill: 'var(--mute)', 'data-p': r === 2 ? 'p3' : null}, r + 1);
+  u.el('text', {x: X0 - 8, y: Y0 + r * H + 20, 'text-anchor': 'end', 'font-size': 16, fill: 'var(--mute)', 'data-p': r === 2 ? 'p3' : null}, r + 1);
   G.forEach((n, c) => { if (r === 0 && c > 0 && c < 7) return; u.el('rect', {x: X0 + c * W + 2, y: Y0 + r * H + 3, width: W - 4, height: H - 6, rx: 3, fill: 'var(--bg)', stroke: 'var(--line)'}); });
 }
 u.el('rect', {x: X0 + 2 * W + 2, y: Y0 + 2 * H + 3, width: W - 4, height: H - 6, rx: 3, fill: 'var(--acc)', 'data-p': 'cel'});
-u.el('text', {x: X0 + 2 * W + W / 2, y: Y0 + 2 * H + 20, 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 700, fill: '#fff', 'data-p': 'cel'}, 'Al');
-u.atom({x: 85, y: 120, simbol: 'Al', text: '13 p⁺', straturi: [2, 8, 3], p: 'al', r0: 30, dr: 20, rn: 18, fs: 13});
-u.el('text', {x: 85, y: 222, 'text-anchor': 'middle', 'font-size': 14, fill: 'currentColor', 'data-p': 'cfg'}, 'K 2, L 8, M 3');
-u.el('text', {x: 290, y: 200, 'text-anchor': 'middle', 'font-size': 14.5, fill: 'currentColor', 'data-p': 't1'}, '3 straturi → perioada 3');
-u.el('text', {x: 290, y: 224, 'text-anchor': 'middle', 'font-size': 14.5, fill: 'currentColor', 'data-p': 't2'}, '3 e⁻ pe ultimul strat → grupa 13');
+u.el('text', {x: X0 + 2 * W + W / 2, y: Y0 + 2 * H + 20, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: '#fff', 'data-p': 'cel'}, 'Al');
+u.atom({x: 80, y: 115, simbol: 'Al', text: '13 p⁺', straturi: [2, 8, 3], p: 'al', r0: 36, dr: 20, rn: 26, fs: 17});
+u.el('text', {x: 80, y: 222, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor', 'data-p': 'cfg'}, 'K 2, L 8, M 3');
+u.el('text', {x: 290, y: 190, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor', 'data-p': 't1'}, '3 straturi → perioada 3');
+u.el('text', {x: 290, y: 218, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor', 'data-p': 't2'}, '3 e⁻ pe ultimul strat');
+u.el('text', {x: 290, y: 238, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor', 'data-p': 't2'}, '→ grupa 13');
 const ult = {}; for (let j = 0; j < 3; j++) ult[`al-e2-${j}`] = {f: 'var(--acc2)', s: 1.35};
 Pasi.porneste(document.getElementById('anim-loc'), {
   start: {rand: {o: 0}, col: {o: 0}, cel: {o: 0}, t1: {o: 0}, t2: {o: 0}},
@@ -178,7 +179,7 @@ Pasi.porneste(document.getElementById('anim-loc'), {
 <h3>Laborator: harta primelor 20 de elemente</h3>
 <div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește elementul</button></div>
 <div style="overflow-x:auto">
-<svg viewBox="0 0 470 300" role="img" aria-label="Primele patru perioade din Tabelul periodic, grupele principale 1, 2 și 13–18"></svg>
+<svg viewBox="0 0 470 318" role="img" aria-label="Primele patru perioade din Tabelul periodic, grupele principale 1, 2 și 13–18"></svg>
 </div>
 <div class="out" aria-live="polite"></div>
 <p class="src" style="margin-bottom:0">Sunt desenate doar grupele principale (1, 2, 13–18) și primele 4 perioade. În tabelul complet, între grupele 2 și 13 apar, din perioada 4, cele 10 grupe secundare (elementele tranziționale), de la Z = 21 încolo.</p>
@@ -195,7 +196,7 @@ const lab = document.getElementById('lab-harta'), svg = lab.querySelector('svg')
 const X = g => 40 + G.indexOf(g) * 54, Y = p => 30 + (p - 1) * 66;
 let sel = 0, mode = 'ex', goal = null, score = 0, tries = 0, first = true;
 function draw() {
-  let s = '<g font-size="13" fill="currentColor" text-anchor="middle">';
+  let s = '<g font-size="17" fill="currentColor" text-anchor="middle">';
   G.forEach(g => s += `<text x="${X(g) + 24}" y="20">${g}</text>`);
   for (let p = 1; p <= 4; p++) s += `<text x="16" y="${Y(p) + 36}">${p}</text>`;
   s += '</g>';
@@ -203,10 +204,10 @@ function draw() {
   for (let z = 1; z <= 20; z++) {
     const [p, g] = pos(z), x = X(g), y = Y(p), on = z === sel, rel = mode === 'ex' && sel && !on && (p === sp || g === sg);
     s += `<g class="zone" data-z="${z}" tabindex="0" role="button" aria-label="${D[z][1]}"><rect x="${x}" y="${y}" width="50" height="60" rx="6" fill="${COL[D[z][2]]}" stroke="${on ? '#0b4f8a' : (rel ? '#e85d04' : '#999')}" stroke-width="${on ? 4 : (rel ? 3 : 1)}"/>
-    <text x="${x + 6}" y="${y + 15}" font-size="11" fill="#333">${z}</text><text x="${x + 25}" y="${y + 41}" font-size="20" font-weight="600" fill="#10131a" text-anchor="middle">${D[z][0]}</text></g>`;
+    <text x="${x + 6}" y="${y + 17}" font-size="16" fill="#333">${z}</text><text x="${x + 25}" y="${y + 41}" font-size="20" font-weight="600" fill="#10131a" text-anchor="middle">${D[z][0]}</text></g>`;
   }
   s += `<path d="M${X(13)} ${Y(2)} H${X(14)} V${Y(3)} H${X(15)} V${Y(4)} H${X(16)} V${Y(4) + 62}" fill="none" stroke="#c1121f" stroke-width="3"/>`;
-  s += `<g font-size="12" fill="currentColor"><text x="40" y="292">metale ←</text><text x="${X(16) + 6}" y="292">→ nemetale</text></g>`;
+  s += `<g font-size="17" fill="currentColor"><text x="40" y="312">metale ←</text><text x="${X(16) + 6}" y="312">→ nemetale</text></g>`;
   svg.innerHTML = s;
   svg.querySelectorAll('[data-z]').forEach(e => { e.addEventListener('click', () => pick(+e.dataset.z)); e.addEventListener('keydown', k => { if (k.key === 'Enter' || k.key === ' ') { k.preventDefault(); pick(+e.dataset.z); } }); });
 }

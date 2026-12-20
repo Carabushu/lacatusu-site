@@ -365,8 +365,8 @@ u.el('line', {x1: 112, y1: 20, x2: 228, y2: 20, stroke: '#5b6270', 'stroke-width
 // riglă: lungimea inițială
 u.el('line', {x1: 96, y1: 34, x2: 96, y2: 204, stroke: 'currentColor', 'stroke-dasharray': '3 4'});
 u.el('line', {x1: 90, y1: 204, x2: 102, y2: 204, stroke: 'currentColor'});
-u.el('text', {x: 90, y: 222, 'text-anchor': 'middle', 'font-size': 11, fill: 'currentColor'}, 'lungimea');
-u.el('text', {x: 90, y: 235, 'text-anchor': 'middle', 'font-size': 11, fill: 'currentColor'}, 'inițială');
+u.el('text', {x: 90, y: 219, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, 'lungimea');
+u.el('text', {x: 90, y: 239, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, 'inițială');
 const m = Pasi.unelte(u.el('g', {'data-p': 'mus', 'data-o': '170 34'}));
 m.el('rect', {x: 164, y: 34, width: 12, height: 26, fill: '#f1ead8', stroke: '#9a8a6a'});
 m.el('path', {d: 'M170 56 C206 80 210 160 170 184 C130 160 134 80 170 56Z', fill: '#c9524f', stroke: '#7a2a28', 'stroke-width': 2, 'data-p': 'burta'});
@@ -375,14 +375,14 @@ m.el('rect', {x: 164, y: 180, width: 12, height: 24, fill: '#f1ead8', stroke: '#
 const gr = Pasi.unelte(u.el('g', {'data-p': 'gr'}));
 gr.el('line', {x1: 170, y1: 204, x2: 170, y2: 222, stroke: '#333', 'stroke-width': 2});
 gr.el('rect', {x: 148, y: 222, width: 44, height: 34, rx: 4, fill: '#5b6270'});
-gr.el('text', {x: 170, y: 244, 'text-anchor': 'middle', 'font-size': 12, fill: '#fff', 'font-weight': 700}, 'greutate');
+gr.el('text', {x: 170, y: 244, 'text-anchor': 'middle', 'font-size': 16, fill: '#fff', 'font-weight': 700}, 'greutate');
 // nervul
 u.el('path', {d: 'M20 110 C70 110 110 116 150 120', fill: 'none', stroke: '#d4a017', 'stroke-width': 3});
-u.el('text', {x: 20, y: 100, 'font-size': 12, fill: '#a07800'}, 'impuls nervos');
+u.el('text', {x: 20, y: 100, 'font-size': 16, fill: '#a07800'}, 'impuls nervos');
 u.el('circle', {cx: 22, cy: 110, r: 7, fill: '#ffd23f', stroke: '#8a6d00', 'data-p': 'imp'});
 // lista proprietăților
 const P = ['1. excitabilitate', '2. contractilitate', '3. extensibilitate', '4. elasticitate'];
-P.forEach((t, i) => u.el('text', {x: 250, y: 90 + i * 30, 'font-size': 14, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'p' + i}, t));
+P.forEach((t, i) => u.el('text', {x: 250, y: 90 + i * 30, 'font-size': 16, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'p' + i}, t));
 const L = f => ({mus: {sy: f[0], sx: f[1]}, gr: {y: 170 * (f[0] - 1)}});
 const lista = k => Object.fromEntries(P.map((_, i) => ['p' + i, {o: i === k ? 1 : .3}]));
 Pasi.porneste(document.getElementById('anim-ms-puteri'), {

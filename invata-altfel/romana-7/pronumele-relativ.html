@@ -83,7 +83,7 @@
 </table>
 <div class="lab pasi" id="anim-pr-relativ">
 <h3>Animație: pronumele relativ leagă două propoziții</h3>
-<svg viewBox="0 0 400 240" role="img" aria-label="Două propoziții, „Am citit cartea.” și „Cartea mi-a plăcut mult.”, devin o frază: „Am citit cartea care mi-a plăcut mult.”; pronumele relativ „care” ține locul cuvântului „cartea” și leagă propozițiile">
+<svg viewBox="0 0 400 246" role="img" aria-label="Două propoziții, „Am citit cartea.” și „Cartea mi-a plăcut mult.”, devin o frază: „Am citit cartea care mi-a plăcut mult.”; pronumele relativ „care” ține locul cuvântului „cartea” și leagă propozițiile">
 <g id="pr-rel-desen" font-family="Georgia,serif"></g>
 </svg>
 <p class="src" style="margin-bottom:0">Propoziții create pentru exercițiu.</p>
@@ -108,13 +108,13 @@ const r1 = sir(34, [['Am citit ', ''], ['cartea', 'c1'], ['.', '']]);
 const r2 = sir(66, [['Cartea', 'c2'], [' mi-a plăcut mult.', '']]);
 sub(r1.c1, 34, '#0b4f8a', 'sb'); sub(r2.c2, 66, '#0b4f8a', 'sb');
 u.el('line', {x1: r2.c2.x - 2, y1: 60, x2: r2.c2.x + r2.c2.w + 2, y2: 60, stroke: '#c1121f', 'stroke-width': 2.5, 'data-p': 'taie'});
-const r3 = sir(150, [['Am citit ', 'f1'], ['cartea', 'c3', B], [' 1/', 'n1', {fill: 'var(--acc)', 'font-size': 14}], [' ', ''], ['care', 'care', R], [' mi-a plăcut mult.', 'f2'], [' 2/', 'n2', {fill: 'var(--acc)', 'font-size': 14}]], 12, 19);
+const r3 = sir(150, [['Am citit ', 'f1'], ['cartea', 'c3', B], [' 1/', 'n1', {fill: 'var(--acc)', 'font-size': 15.5}], [' ', ''], ['care', 'care', R], [' mi-a plăcut mult.', 'f2'], [' 2/', 'n2', {fill: 'var(--acc)', 'font-size': 15.5}]], 12, 19);
 const a = r3.c3.x + r3.c3.w / 2, b = r3.care.x + r3.care.w / 2;
 u.el('path', {d: `M${b} 130 C${b} 100 ${a} 100 ${a} 128`, fill: 'none', stroke: '#c1121f', 'stroke-width': 2, 'data-p': 'arc'});
 u.el('polygon', {points: `${a - 5},122 ${a + 5},122 ${a},131`, fill: '#c1121f', 'data-p': 'arc'});
-u.el('text', {x: (a + b) / 2, y: 98, 'text-anchor': 'middle', 'font-size': 13, fill: '#c1121f', 'font-weight': 700, 'data-p': 'arc'}, 'care = cartea');
-u.el('text', {x: 12, y: 192, 'font-size': 14, fill: 'currentColor', 'data-p': 'fct'}, 'Ce mi-a plăcut mult? → care: subiect');
-u.el('text', {x: 12, y: 212, 'font-size': 14, fill: 'currentColor', 'data-p': 'fct'}, 'în propoziția pe care o introduce (2/)');
+u.el('text', {x: (a + b) / 2, y: 98, 'text-anchor': 'middle', 'font-size': 15.5, fill: '#c1121f', 'font-weight': 700, 'data-p': 'arc'}, 'care = cartea');
+u.el('text', {x: 12, y: 192, 'font-size': 15.5, fill: 'currentColor', 'data-p': 'fct'}, 'Ce mi-a plăcut mult? → care: subiect');
+u.el('text', {x: 12, y: 215, 'font-size': 15.5, fill: 'currentColor', 'data-p': 'fct'}, 'în propoziția pe care o introduce (2/)');
 const st = {sb: {o: 0}, taie: {o: 0}, care: {o: 0}, n1: {o: 0}, n2: {o: 0}, arc: {o: 0}, fct: {o: 0}, f1: {o: 0}, c3: {o: 0}, f2: {o: 0}};
 Pasi.porneste(document.getElementById('anim-pr-relativ'), {
   start: st,

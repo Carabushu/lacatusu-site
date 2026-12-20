@@ -3,7 +3,7 @@
 <div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
 <div class="grid">
 <div>
-<svg viewBox="0 0 360 240" role="img" aria-label="Trei picioare desenate din lateral: de om, de câine și de cal, cu oasele și linia solului">
+<svg viewBox="0 0 360 246" role="img" aria-label="Trei picioare desenate din lateral: de om, de câine și de cal, cu oasele și linia solului">
 <line x1="0" y1="196" x2="360" y2="196" stroke="#6c757d" stroke-width="3"/>
 <g class="picioare" fill="none" stroke-linecap="round" stroke-linejoin="round"></g>
 </svg>
@@ -21,7 +21,7 @@
 const lab = document.getElementById('lab-medii'), out = lab.querySelector('.out'), ctrl = lab.querySelector('.ctrl'), pg = lab.querySelector('.picioare'), sc = lab.querySelector('.scor');
 const leg = (x, pts, name, hoof) => { const seg = (a, b, c) => `<path d="M${a[0] + x} ${a[1]} L${b[0] + x} ${b[1]}" stroke="${c}" stroke-width="8"/>`;
   return `<g data-p="${name}">` + seg(pts[0], pts[1], '#457b9d') + seg(pts[1], pts[2], '#e76f51') + seg(pts[2], pts[3], '#2a9d8f') + seg(pts[3], pts[4], '#c1121f') + (hoof ? `<path d="M${pts[4][0] + x - 9} 196 L${pts[4][0] + x + 9} 196 L${pts[4][0] + x + 5} 182 L${pts[4][0] + x - 5} 182Z" fill="#343a40" stroke="none"/>` : '') +
-    `<text x="${x + 60}" y="216" text-anchor="middle" font-size="15" font-weight="700" fill="#343a40" stroke="none">${{ plant: 'om', digit: 'câine', ungul: 'cal' }[name]}</text><text x="${x + 60}" y="234" text-anchor="middle" font-size="14" fill="#c1121f" stroke="none">${{ plant: 'plantigrad', digit: 'digitigrad', ungul: 'unguligrad' }[name]}</text></g>`; };
+    `<text x="${x + 60}" y="213" text-anchor="middle" font-size="16" font-weight="700" fill="#343a40" stroke="none">${{ plant: 'om', digit: 'câine', ungul: 'cal' }[name]}</text><text x="${x + 60}" y="236" text-anchor="middle" font-size="16" fill="#c1121f" stroke="none">${{ plant: 'plantigrad', digit: 'digitigrad', ungul: 'unguligrad' }[name]}</text></g>`; };
 pg.innerHTML = leg(0, [[40, 30], [40, 160], [36, 192], [70, 194], [94, 194]], 'plant') + leg(120, [[40, 30], [44, 110], [56, 150], [66, 190], [86, 194]], 'digit') + leg(240, [[40, 30], [46, 90], [52, 120], [54, 176], [56, 188]], 'ungul', true);
 const glow = p => pg.querySelectorAll('[data-p]').forEach(g => g.style.opacity = !p || g.dataset.p === p ? '1' : '.25');
 const A = {

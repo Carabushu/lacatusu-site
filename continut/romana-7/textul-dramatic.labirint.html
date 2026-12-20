@@ -8,7 +8,7 @@
 <g class="cam"></g>
 <g class="fer"></g>
 <g data-el="copii" class="an"><circle cx="-9" cy="0" r="7" fill="#e0a800" stroke="#333"/><circle cx="9" cy="0" r="7" fill="#2f7d6d" stroke="#333"/><circle cx="0" cy="-13" r="7" fill="#b3261e" stroke="#333"/></g>
-<text data-el="semnal" x="200" y="302" text-anchor="middle" font-size="12" fill="var(--mute)" opacity="0" class="an">📵 telefoanele: fără semnal</text>
+<text data-el="semnal" x="200" y="301" text-anchor="middle" font-size="15.5" fill="var(--mute)" opacity="0" class="an">📵 telefoanele: fără semnal</text>
 </svg>
 <div class="ctrl ex"></div>
 <div class="out" aria-live="polite"></div>
@@ -23,8 +23,8 @@ const N = 5, R = 100, cx = 200, cy = 168;
 const C = [...Array(N)].map((_, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / N; return [cx + R * Math.cos(a), cy + R * Math.sin(a), a]; });
 const F = [['spre oraș', 'strada, piața, parcul, școala, casele lor'], ['spre lumea îndepărtată', 'munți, mări, nori'], ['spre trecut', 'citind, cunoști trecutul'], ['spre viitor', 'citind, îți imaginezi viitorul'], ['spre noi înșine', 'iubiri, întrebări și răspunsuri']];
 lab.querySelector('.hol').innerHTML = C.map((c, i) => { const d = C[(i + 1) % N]; return `<line x1="${c[0]}" y1="${c[1]}" x2="${d[0]}" y2="${d[1]}"/>`; }).join('');
-lab.querySelector('.cam').innerHTML = C.map((c, i) => `<g transform="translate(${c[0]} ${c[1]})"><rect data-cam="${i}" x="-44" y="-28" width="88" height="56" rx="8" fill="#f3e8d2" stroke="#8b5a2b" stroke-width="4" class="an"/>${[-28, -14, 0, 14].map((x, j) => `<rect x="${x}" y="-22" width="10" height="16" fill="${['#c1121f', '#0b4f8a', '#1e6b3a', '#e0a800'][(i + j) % 4]}" opacity=".7"/>`).join('')}${i === 0 ? '<text y="22" text-anchor="middle" font-size="10" fill="#6b4a2f">aici au intrat</text>' : ''}</g>`).join('');
-lab.querySelector('.fer').innerHTML = C.map((c, i) => `<g data-f="${i}" opacity="0" class="an"><rect x="${c[0] + 14}" y="${c[1] - 38}" width="26" height="18" fill="#9fd3f5" stroke="#fff" stroke-width="3"/><text x="${c[0]}" y="${c[1] - 40}" text-anchor="${i === 1 ? 'middle' : 'middle'}" font-size="13" font-weight="700" fill="var(--acc)" stroke="var(--bg)" stroke-width="3" paint-order="stroke">${F[i][0]}</text></g>`).join('');
+lab.querySelector('.cam').innerHTML = C.map((c, i) => `<g transform="translate(${c[0]} ${c[1]})"><rect data-cam="${i}" x="-44" y="-28" width="88" height="56" rx="8" fill="#f3e8d2" stroke="#8b5a2b" stroke-width="4" class="an"/>${[-28, -14, 0, 14].map((x, j) => `<rect x="${x}" y="-22" width="10" height="16" fill="${['#c1121f', '#0b4f8a', '#1e6b3a', '#e0a800'][(i + j) % 4]}" opacity=".7"/>`).join('')}${i === 0 ? '<text x="-52" y="6" text-anchor="end" font-size="15.5" fill="#6b4a2f">aici au intrat →</text>' : ''}</g>`).join('');
+lab.querySelector('.fer').innerHTML = C.map((c, i) => `<g data-f="${i}" opacity="0" class="an"><rect x="${c[0] + 14}" y="${c[1] - 38}" width="26" height="18" fill="#9fd3f5" stroke="#fff" stroke-width="3"/><text x="${c[0]}" y="${c[1] - 40}" text-anchor="${i === 1 ? 'middle' : 'middle'}" font-size="15.5" font-weight="700" fill="var(--acc)" stroke="var(--bg)" stroke-width="3" paint-order="stroke">${F[i][0]}</text></g>`).join('');
 const copii = E('copii');
 let unde = 0, numarate = 1, deschise = 0, faza = 'rataciri', mode = 'ex';
 const muta = i => copii.setAttribute('transform', `translate(${C[i][0]} ${C[i][1] + 6})`);

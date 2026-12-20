@@ -97,7 +97,7 @@
 <path class="pt" data-p="mucus" d="M0 236 L400 236 L400 262 L0 262 Z" fill="#d8eefa" stroke="#7fb3d5" stroke-width="1" opacity=".9"/>
 <g class="pt" data-p="cili" fill="none" stroke="#9c4f16" stroke-width="2"><path d="M100 236 l-10 20 M100 236 l0 22 M100 236 l10 20 M180 236 l-10 20 M180 236 l0 22 M180 236 l10 20 M260 236 l-10 20 M260 236 l0 22 M260 236 l10 20 M340 236 l-10 20 M340 236 l0 22 M340 236 l10 20"/></g>
 <g class="pt" data-p="odor" fill="#e76f51"><circle cx="70" cy="282" r="4"/><circle cx="150" cy="276" r="4"/><circle cx="230" cy="286" r="4"/><circle cx="310" cy="278" r="4"/><circle cx="196" cy="252" r="4"/></g>
-<text x="396" y="298" font-size="11" fill="#555c6b" text-anchor="end">aer inspirat ↓ desen simplificat</text>
+<text x="396" y="292" font-size="15.5" fill="#555c6b" text-anchor="end">aer inspirat ↓ desen simplificat</text>
 </svg>
 <div class="tabs nume" style="margin-top:10px"></div>
 <div class="out" aria-live="polite"><b>Atinge un nume</b> ca să vezi partea pe desen și să afli rolul ei.</div>
@@ -195,7 +195,7 @@ lab.querySelectorAll('.mod button').forEach(b => b.addEventListener('click', () 
 {
 const g = document.getElementById('nas-drum-desen'), u = Pasi.unelte(g);
 const P = [[68, 70], [200, 70], [332, 70], [332, 162], [200, 162], [68, 162], [68, 254]], S = [["substanța", "odorantă"], ["se dizolvă", "în mucus"], ["celulele", "receptoare"], ["nervii", "olfactivi"], ["bulbul", "olfactiv"], ["tractul", "olfactiv"], ["aria olfactivă", "lobul temporal"]];
-if ("Miroase a pâine caldă…") u.el('text', {x: 200, y: 22, 'text-anchor': 'middle', 'font-size': 14, fill: 'currentColor', 'font-style': 'italic'}, "Miroase a pâine caldă…");
+if ("Miroase a pâine caldă…") u.el('text', {x: 200, y: 22, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor', 'font-style': 'italic'}, "Miroase a pâine caldă…");
 for (let i = 1; i < P.length; i++) {
   const [a, b] = [P[i - 1], P[i]];
   if (a[1] === b[1]) { const s = Math.sign(b[0] - a[0]); u.sageata(a[0] + s * 56, a[1], b[0] - s * 58, b[1], {c: 'var(--acc)', p: 'a' + i, w: 3}); }
@@ -204,8 +204,8 @@ for (let i = 1; i < P.length; i++) {
 P.forEach(([x, y], i) => {
   u.el('rect', {x: x - 54, y: y - 24, width: 108, height: 48, rx: 10, fill: 'var(--bg)', stroke: 'var(--acc)', 'stroke-width': 2, 'data-p': 'b' + i});
   const [r1, r2] = S[i];
-  u.el('text', {x, y: r2 ? y - 3 : y + 5, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 700, fill: 'currentColor', 'data-p': 't' + i}, r1);
-  if (r2) u.el('text', {x, y: y + 14, 'text-anchor': 'middle', 'font-size': 13, fill: 'currentColor', 'data-p': 't' + i}, r2);
+  u.el('text', {x, y: r2 ? y - 3 : y + 5, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'currentColor', 'data-p': 't' + i}, r1);
+  if (r2) u.el('text', {x, y: y + 14, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor', 'data-p': 't' + i}, r2);
 });
 const punct = u.el('circle', {cx: P[0][0], cy: P[0][1] - 24, r: 7, fill: '#e0a800', stroke: '#7a5a00', 'stroke-width': 1.5, 'data-p': 'pt'});
 if ("senzația|de miros!") { const a = P[P.length - 1], b = [200, 254];
