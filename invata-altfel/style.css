@@ -238,3 +238,20 @@ a,button,summary,input,select,label,[role=button]{touch-action:manipulation}
 .stare .sc{margin-left:6px;font-size:13px;color:var(--mute);border:1px solid var(--line);border-radius:10px;padding:0 6px}
 .pick .prg{display:block;font-style:normal;font-size:14px;opacity:.95;margin:2px 0 8px}
 .pick .prg:empty{display:none}
+
+/* Cartonașe „Testează-te” din „Pe scurt” (pagina.js le face vizibile) */
+.flipcards{display:none;margin:1.4em 0 .5em}
+.flipcards.js{display:block}
+.flipcards h3{margin:0 0 .5em;font-size:1.05rem}
+.flipgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.flip{display:grid;font:inherit;color:inherit;text-align:left;background:none;border:0;padding:0;cursor:pointer;perspective:900px;min-height:44px;-webkit-tap-highlight-color:transparent}
+.flip .fata,.flip .spate{grid-area:1/1;padding:14px 14px 12px;border-radius:12px;border:2px solid var(--acc);backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform .45s,visibility 0s .22s;line-height:1.45;font-size:.97rem}
+.flip .fata{background:#fff}
+.flip .spate{background:var(--acc);color:#fff;transform:rotateY(180deg);visibility:hidden}
+.flip .spate strong{color:#fff;text-decoration:underline}
+.flip small{display:block;font-size:.75rem;opacity:.7;margin-bottom:.35em;text-transform:uppercase;letter-spacing:.03em}
+.flip .gol{display:inline-block;min-width:4.5em;border-bottom:2px dashed var(--acc);vertical-align:baseline}
+.flip[aria-pressed=true] .fata{transform:rotateY(-180deg);visibility:hidden}
+.flip[aria-pressed=true] .spate{transform:none;visibility:visible}
+.flip:focus-visible{outline:3px solid #f5a623;outline-offset:3px;border-radius:12px}
+@media (prefers-reduced-motion:reduce){.flip .fata,.flip .spate{transition:none}}

@@ -308,3 +308,20 @@ document.querySelectorAll('.randul').forEach(box => {
 });
 }
 }
+
+// 8. Cartonașe „Testează-te” din „Pe scurt”: atingi cardul și se întoarce (față = termenii ascunși, spate = punctul întreg).
+// Generate de build.py din punctele „Pe scurt”; fără JavaScript rămân ascunse, lista rămâne vizibilă.
+{
+document.querySelectorAll('.flipcards').forEach(box => {
+  box.classList.add('js');
+  box.querySelectorAll('.flip').forEach(c => {
+    const spate = c.querySelector('.spate');
+    c.addEventListener('click', () => {
+      const pe = c.getAttribute('aria-pressed') !== 'true';
+      c.setAttribute('aria-pressed', pe);
+      spate.setAttribute('aria-hidden', !pe);
+      c.querySelector('.fata').setAttribute('aria-hidden', pe);
+    });
+  });
+});
+}

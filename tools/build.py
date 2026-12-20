@@ -188,6 +188,18 @@ def ghiceste_html(g, slug):
     return (f'<div class="ghici" data-ok="{ok.group(1)}">\n<div class="opts" role="group" aria-label="Alege răspunsul tău">{bs}</div>\n'
             f'<p class="ghici-fb" aria-live="polite"></p>\n<details><summary>Vezi răspunsul</summary>\n{md(g["raspuns"])}\n</details>\n</div>')
 
+def carduri_html(puncte):
+    """Cartonașe „Testează-te” din „Pe scurt”: fiecare punct cu 1–4 termeni **îngroșați** devine un card; fața = punctul cu termenii ascunși, spatele = punctul întreg (pagina.js le întoarce). Doar fapte din lecție."""
+    carduri = []
+    for x in puncte:
+        n = len(re.findall(r'\*\*(.+?)\*\*', x))
+        if not 1 <= n <= 4: continue
+        fata = re.sub(r'\*\*(.+?)\*\*', '@@GOL@@', x)
+        fata = inline(fata).replace('@@GOL@@', '<span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>')
+        carduri.append(f'<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>{fata}</span><span class="spate" aria-hidden="true"><small>Răspuns</small>{inline(x)}</span></button>\n')
+    if len(carduri) < 2: return ''
+    return '<div class="flipcards" aria-label="Cartonașe de autotestare">\n<h3>Testează-te: ce lipsește?</h3>\n<div class="flipgrid">\n' + ''.join(carduri) + '</div>\n</div>\n\n'
+
 def lesson_page(M, L, lesson_dir, tests_link=None, next_link=None):
     slug, qs = L['slug'], L.get('intrebari', [])
     finals = [q for q in qs if q.get('at') == 'final']
@@ -210,6 +222,7 @@ def lesson_page(M, L, lesson_dir, tests_link=None, next_link=None):
     for s in secs:
         p.append(section_html(s, lesson_dir, slug, s['id'] in with_mini) + '\n')
     p.append('<h2 id="pescurt">Pe scurt</h2>\n<ol class="sum">\n' + ''.join(f'<li>{inline(x)}</li>\n' for x in L['pe_scurt']) + '</ol>\n\n')
+    p.append(carduri_html(L['pe_scurt']))
     p.append('<h2 id="greseli">Greșeli frecvente</h2>\n<ul class="err">\n' + ''.join(f'<li><s>„{inline(a)}”</s> <strong>{inline(b)}</strong></li>\n' for a, b in L['greseli']) + '</ul>\n\n')
     p.append('<h2 id="test">Verifică-te</h2>\n<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>\n<div id="quiz"></div>\n' + (f'<p class="tests-link">Gata cu toată unitatea? Dă un <a href="{tests_link[0]}">test recapitulativ cu notă</a> ({esc(tests_link[1])}).</p>\n' if tests_link else '') + '\n')
     if next_link:
