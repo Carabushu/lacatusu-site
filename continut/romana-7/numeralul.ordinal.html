@@ -1,0 +1,50 @@
+<div class="lab pasi" id="anim-num-ordinal">
+<h3>Animație: cum se naște numeralul ordinal</h3>
+<svg viewBox="0 0 400 290" role="img" aria-label="Din doi se face al doilea și a doua; din trei, al treilea și a treia; unu are forme speciale: primul, prima, întâiul, întâia; cu cifre romane: al II-lea, a VII-a">
+<g id="num-ord-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Albastru: articolul (al, a). Roșu: terminația (-lea, -a).</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('num-ord-desen'), u = Pasi.unelte(g);
+const B = {fill: '#0b4f8a', 'font-weight': 700}, R = {fill: '#c1121f', 'font-weight': 700};
+// așază cuvintele pe un rând, măsurându-le; parts = [[text, p, stil]]; întoarce {p: {x, w}}
+const sir = (y, parts, x0 = 16, fs = 20) => {
+  const poz = {}; let x = x0;
+  parts.forEach(([t, p, st]) => {
+    const e = u.el('text', Object.assign({x, y, 'font-size': fs, fill: 'currentColor', style: 'white-space:pre'}, p ? {'data-p': p} : {}, st || {}), t);
+    const w = e.getComputedTextLength(); if (p) poz[p] = {x, w}; x += w;
+  });
+  return poz;
+};
+const eticheta = (x, y, t, p) => u.el('text', {x, y, 'font-size': 13, fill: 'currentColor', opacity: .8, 'data-p': p}, t);
+// rândul 1: doi → al doilea (masculin/neutru)
+u.el('text', {x: 16, y: 24, 'font-size': 13, fill: 'currentColor', opacity: .8, 'data-p': 'c0'}, 'cardinal:');
+sir(50, [['doi', 'd0']], 16, 22);
+sir(50, [['etajul ', 'm1'], ['al', 'm1a', B], [' doi', 'm1d'], ['lea', 'm1s', R]], 130, 22);
+eticheta(130, 72, 'masculin și neutru: al … -lea', 'm1e');
+// rândul 2: a doua (feminin)
+sir(112, [['camera ', 'f1'], ['a', 'f1a', B], [' dou', 'f1d'], ['a', 'f1s', R]], 130, 22);
+eticheta(130, 134, 'feminin: a … -a  (doi → două → a doua)', 'f1e');
+// rândul 3: trei
+sir(172, [['trei → ', 't0'], ['al', 't1a', B], [' trei', 't1d'], ['lea', 't1s', R], ['  /  ', 't1/'], ['a', 't2a', B], [' trei', 't2d'], ['a', 't2s', R]], 16, 20);
+// rândul 4: unu
+sir(214, [['unu → ', 'u0'], ['primul', 'u1', R], [' / ', 'u1/'], ['prima', 'u2', R], ['  sau  ', 'u3/'], ['întâiul', 'u3', R], [' / ', 'u4/'], ['întâia', 'u4', R]], 16, 20);
+// rândul 5: cifre romane
+sir(262, [['cu cifre: ', 'r0'], ['al II-lea', 'r1', B], ['  ·  ', 'r2'], ['a VII-a', 'r3', B]], 16, 20);
+const ascuns = {o: 0}, cu = (o) => { const s = {}; o.forEach(k => s[k] = ascuns); return s; };
+Pasi.porneste(document.getElementById('anim-num-ordinal'), {
+  start: Object.assign(cu(['m1', 'm1a', 'm1d', 'm1s', 'm1e', 'f1', 'f1a', 'f1d', 'f1s', 'f1e', 't0', 't1a', 't1d', 't1s', 't1/', 't2a', 't2d', 't2s', 'u0', 'u1', 'u1/', 'u2', 'u3/', 'u3', 'u4/', 'u4', 'r0', 'r1', 'r2', 'r3']), {m1d: {o: 0, x: -20}}),
+  pasi: [
+    { titlu: 'Cardinalul', text: '<b>Doi</b> este numeral <b>cardinal</b>: arată un număr. Ca să arăți <b>ordinea</b> (primul, al doilea…), îl transformi.' },
+    { titlu: 'Al … -lea', text: 'Pentru un substantiv <b>masculin sau neutru</b> (etajul): pui articolul <b>al</b> în față și terminația <b>-lea</b> la sfârșit: <b>al doilea</b>.', fa: {m1: {o: 1}, m1d: {o: 1, x: 0}, m1a: {o: 1, d: 300}, m1s: {o: 1, d: 600}, m1e: {o: 1, d: 800}} },
+    { titlu: 'A … -a', text: 'Pentru un substantiv <b>feminin</b> (camera): pui <b>a</b> în față și terminația <b>-a</b>: <b>a doua</b> (pornind de la forma de feminin „două”). Greșeala „a doilea” amestecă cele două forme.', fa: {f1: {o: 1}, f1d: {o: 1}, f1a: {o: 1, d: 300}, f1s: {o: 1, d: 600}, f1e: {o: 1, d: 800}} },
+    { titlu: 'La fel: trei', text: 'Același tipar merge pentru toate: <b>al treilea</b> act, <b>a treia</b> scenă; <b>al cincizecilea</b>, <b>a cincizecea</b>.', fa: {t0: {o: 1}, t1a: {o: 1, d: 200}, t1d: {o: 1, d: 200}, t1s: {o: 1, d: 400}, 't1/': {o: 1, d: 500}, t2a: {o: 1, d: 600}, t2d: {o: 1, d: 600}, t2s: {o: 1, d: 800}} },
+    { titlu: 'Excepția: unu', text: 'Doar <b>unu</b> are forme speciale: <b>primul / prima</b> sau <b>întâiul / întâia</b>. Nu se spune „al unulea” (decât în compuse: al douăzeci și unulea).', fa: {u0: {o: 1}, u1: {o: 1, d: 200}, 'u1/': {o: 1, d: 200}, u2: {o: 1, d: 400}, 'u3/': {o: 1, d: 600}, u3: {o: 1, d: 600}, 'u4/': {o: 1, d: 800}, u4: {o: 1, d: 800}} },
+    { titlu: 'Cu cifre romane', text: 'Cu cifre romane, terminația se leagă cu <b>cratimă</b>: <b>al II-lea</b>, <b>a VII-a</b> (de exemplu „clasa a VII-a”).', fa: {r0: {o: 1}, r1: {o: 1, d: 200}, r2: {o: 1, d: 300}, r3: {o: 1, d: 400}} },
+  ]
+});
+}
+</script>

@@ -95,6 +95,64 @@
 </tbody>
 </table>
 <p>La superlativul relativ, <strong>articolul</strong> și <strong>adjectivul</strong> se acordă cu substantivul: <em>le plus grand</em>, <em>la plus grande</em>, <em>les plus grands</em>, <em>les plus grandes</em>. „Din” se spune <strong>de</strong>: <em>de la classe, du monde</em> (de + le), <em>des six continents</em> (de + les).</p>
+<div class="lab pasi" id="anim-dc-fleuves">
+<h3>Animație: plus, aussi, moins … que, pe fluvii adevărate</h3>
+<svg viewBox="0 0 400 300" role="img" aria-label="Bare cu lungimea Loarei (1 006 km), a Senei (777 km) și a Dunării (circa 2 850 km), cu propozițiile de comparație în franceză">
+<g id="dc-fl-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Lungimi rotunjite: Loara 1 006 km, Sena 777 km, Dunărea circa 2 850 km. Ultima comparație (Ana și Maria) e inventată.</p>
+</div>
+<style>#anim-dc-fleuves [style*="opacity: 0"]{pointer-events:none}</style>
+<script src="../franceza.js"></script>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('dc-fl-desen'), u = Pasi.unelte(g);
+const X0 = 90, MAXW = 230, MAXK = 2850, wk = k => MAXW * k / MAXK;
+const bara = (y, nume, km, c, p) => {
+  u.el('text', {x: X0 - 8, y: y + 15, 'text-anchor': 'end', 'font-size': 15, fill: 'currentColor', 'font-style': 'italic', 'data-p': p + 'n'}, nume);
+  u.el('rect', {x: X0, y, width: wk(km), height: 22, rx: 4, fill: c, 'data-p': p, 'data-o': `${X0} ${y + 11}`});
+  u.el('text', {x: X0 + wk(km) + 6, y: y + 16, 'font-size': 13, fill: 'currentColor', 'data-p': p + 'k'}, String(km).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' km');
+};
+bara(20, 'la Loire', 1006, '#0b4f8a', 'lo');
+bara(54, 'la Seine', 777, '#6fa8dc', 'se');
+bara(88, 'le Danube', 2850, '#2f7d32', 'da');
+// propoziția (cuvinte colorate)
+const prop = (y, parts, p) => { let x = 16; const gr = u.el('g', {'data-p': p, class: 'fr'}), ug = Pasi.unelte(gr);
+  parts.forEach(([t, c]) => { const e = ug.el('text', {x, y, 'font-size': 19, fill: c || 'currentColor', 'font-weight': c ? 700 : 400, 'font-style': 'italic', style: 'white-space:pre'}, t); x += e.getComputedTextLength(); }); };
+const R = '#c1121f';
+prop(160, [['La Loire est '], ['longue', '#0b4f8a'], ['.']], 'p0');
+prop(160, [['La Loire est '], ['plus', R], [' longue '], ['que', R], [' la Seine.']], 'p1');
+prop(160, [['La Seine est '], ['moins', R], [' longue '], ['que', R], [' la Loire.']], 'p2');
+prop(160, [['Le Danube est '], ['le plus', R], [' long '], ['des', R], [' trois.']], 'p3');
+prop(160, [['Ana est '], ['aussi', R], [' grande '], ['que', R], [' Maria.']], 'p4');
+u.el('text', {x: 16, y: 190, 'font-size': 14, fill: 'currentColor', 'data-p': 'ro0'}, 'pozitiv: adjectivul simplu');
+u.el('text', {x: 16, y: 190, 'font-size': 14, fill: 'currentColor', 'data-p': 'ro1'}, 'comparativ de superioritate: plus … que (1 006 > 777)');
+u.el('text', {x: 16, y: 190, 'font-size': 14, fill: 'currentColor', 'data-p': 'ro2'}, 'comparativ de inferioritate: moins … que (777 < 1 006)');
+u.el('text', {x: 16, y: 190, 'font-size': 14, fill: 'currentColor', 'data-p': 'ro3'}, 'superlativ relativ: le plus … de (de + les = des)');
+u.el('text', {x: 16, y: 190, 'font-size': 14, fill: 'currentColor', 'data-p': 'ro4'}, 'comparativ de egalitate: aussi … que (1,60 m = 1,60 m)');
+// Ana și Maria
+const om = (x, nume, p) => { const gr = u.el('g', {'data-p': p}), ug = Pasi.unelte(gr);
+  ug.el('circle', {cx: x, cy: 222, r: 9, fill: '#e0a800'}); ug.el('rect', {x: x - 9, y: 233, width: 18, height: 38, rx: 6, fill: '#e0a800'});
+  ug.el('text', {x, y: 290, 'text-anchor': 'middle', 'font-size': 13, fill: 'currentColor'}, nume); };
+om(250, 'Ana', 'oameni'); om(300, 'Maria', 'oameni');
+u.el('line', {x1: 230, y1: 213, x2: 320, y2: 213, stroke: R, 'stroke-dasharray': '4 3', 'data-p': 'oameni'});
+const h = {o: 0};
+Pasi.porneste(document.getElementById('anim-dc-fleuves'), {
+  start: {lo: {sx: 0}, se: {sx: 0}, da: {sx: 0}, lok: h, sek: h, dak: h, sen: h, dan: h, p1: h, p2: h, p3: h, p4: h, ro1: h, ro2: h, ro3: h, ro4: h, oameni: h},
+  pasi: [
+    { titlu: 'Pozitivul', text: '<i>La Loire est longue.</i> Adjectivul la <b>gradul pozitiv</b>: arată însușirea, fără comparație. Atenție: <i>longue</i>, pentru că <i>la Loire</i> e feminin.', fa: {lo: {sx: 1}, lok: {o: 1, d: 500}} },
+    { titlu: 'Plus … que', text: '<i>La Loire est <b>plus</b> longue <b>que</b> la Seine.</i> <b>Comparativ de superioritate</b>: <i>plus</i> + adjectiv + <i>que</i>.', fa: {sen: {o: 1}, se: {sx: 1}, sek: {o: 1, d: 500}, p0: h, ro0: h, p1: {o: 1}, ro1: {o: 1}} },
+    { titlu: 'Moins … que', text: '<i>La Seine est <b>moins</b> longue <b>que</b> la Loire.</i> Aceleași fluvii, privite invers: <b>comparativ de inferioritate</b>, cu <i>moins … que</i>.', fa: {p1: h, ro1: h, p2: {o: 1}, ro2: {o: 1}} },
+    { titlu: 'Le plus … de', text: '<i>Le Danube est <b>le plus</b> long <b>des</b> trois.</i> Dunărea, care curge și prin România, e de aproape trei ori mai lungă decât Loara: <b>superlativ relativ</b>, cu <i>le / la / les plus … de</i>.', fa: {dan: {o: 1}, da: {sx: 1}, dak: {o: 1, d: 600}, p2: h, ro2: h, p3: {o: 1}, ro3: {o: 1}} },
+    { titlu: 'Aussi … que', text: '<i>Ana est <b>aussi</b> grande <b>que</b> Maria.</i> Când însușirea e la fel: <b>comparativ de egalitate</b>, cu <i>aussi … que</i>. Atinge propozițiile ca să le auzi.', fa: {p3: h, ro3: h, p4: {o: 1}, ro4: {o: 1}, oameni: {o: 1}} },
+  ]
+});
+if (window.FR && FR.activeaza) FR.activeaza(document.getElementById('anim-dc-fleuves'));
+}
+</script>
+
+
 <div class="lab" id="lab-f4h">
 <h3>Laborator: podiumul cifrelor</h3>
 <div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: compară bare</button><button data-m="joc" aria-pressed="false">Provocare: comparativ sau superlativ?</button></div>
