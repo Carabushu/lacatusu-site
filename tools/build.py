@@ -475,6 +475,7 @@ def main():
             out.write_text(lesson_page(M, L, mdir, link, nxt))
             if slug in bank: sys.exit(f'EROARE: slug-ul „{slug}” există deja în {bank[slug]["url"]}. Slug-urile trebuie să fie unice în toate materiile (banca de întrebări e indexată după slug).')
             bank[slug] = {'title': L['titlu'], 'subject': M['nume'], 'url': f'{mdir.name}/{slug}.html', 'q': L.get('intrebari', [])}
+            if unit_of.get(slug): bank[slug]['unit'] = f'{mdir.name}-u{unit_of[slug]}'
             print('lecție:', out.relative_to(ROOT))
         (OUT / mdir.name / 'index.html').write_text(subject_page(M, lessons, tests, mdir.name))
         subjects.append((mdir.name, M, lessons, unit_of))

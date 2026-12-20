@@ -26,8 +26,8 @@ if (slug) {
   } else citita();
   document.addEventListener('quiz-final', e => {
     const x = load(); x.l = x.l || {}; const r = x.l[slug] = x.l[slug] || {};
-    const [g, n] = r.q || [-1, 0];
-    if (e.detail.good > g) r.q = [e.detail.good, e.detail.total];
+    const [g, n] = r.q || [-1, 1];
+    if (e.detail.good / e.detail.total > g / n) r.q = [e.detail.good, e.detail.total];
     r.c = 1; save(x);
   });
 }
