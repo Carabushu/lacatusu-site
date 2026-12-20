@@ -10,6 +10,9 @@
    6. indicii care „cheamă” copilul: un „Tu ce crezi?”, o „Verifică rapid” sau un laborator care stă pe ecran
       neatins aproape 2 secunde primește o etichetă („👆 Alege un răspuns”, „↔ Trage cursorul” …) și pulsează de câteva ori.
       Prima atingere în grup îl oprește de tot. La „mișcare redusă” eticheta apare fără pulsare.
+   7. exemplele rezolvate pas cu pas (.rez, din :::rezolvat): pașii apar pe rând, la apăsare, sau toți cu „Arată tot”;
+      „Rândul tău” (.randul, din :::randul): elevul scrie răspunsul (număr cu virgulă sau text, ex. Na2S = Na₂S)
+      și îl verifică pe loc; după o greșeală e îndemnat spre indiciu, după două poate vedea rezolvarea.
    Funcționează și cu desenele redesenate de laboratoare (le urmărește cu MutationObserver). */
 {
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -194,6 +197,8 @@ const textLab = lab =>
 const grupuri = [];
 document.querySelectorAll('.ghici').forEach(g => grupuri.push([g, '👆 Alege un răspuns']));
 document.querySelectorAll('.mini[data-at]').forEach(g => grupuri.push([g, '👆 Răspunde aici']));
+document.querySelectorAll('.rez').forEach(g => grupuri.push([g, '👇 Apasă pentru pasul următor']));
+document.querySelectorAll('.randul').forEach(g => grupuri.push([g, '✍️ Scrie răspunsul tău']));
 document.querySelectorAll('main .lab, article .lab').forEach(g => grupuri.push([g, textLab(g)]));
 if (grupuri.length && 'IntersectionObserver' in window) {
   const ASTEAPTA = 1800;
@@ -221,5 +226,70 @@ if (grupuri.length && 'IntersectionObserver' in window) {
     io.observe(g);
   });
 }
+}
+// 7. Exemple rezolvate pas cu pas și „Rândul tău”
+document.querySelectorAll('.rez').forEach(box => {
+  const li = [...box.querySelectorAll('.rez-pasi > li')], fin = box.querySelector('.rez-final'), n = li.length;
+  if (n < 2) return;
+  box.classList.add('js');
+  box.querySelector('.rez-pasi').setAttribute('aria-live', 'polite');
+  const nav = document.createElement('div'); nav.className = 'rez-nav';
+  const urm = document.createElement('button'), tot = document.createElement('button');
+  urm.type = tot.type = 'button'; tot.className = 'rez-tot'; tot.textContent = 'Arată tot';
+  nav.append(urm, tot); box.append(nav);
+  const arata = k => {
+    li.forEach((x, i) => x.classList.toggle('on', i <= k));
+    if (k === n - 1) { if (fin) fin.classList.add('on'); nav.remove(); return; }
+    urm.textContent = `Pasul următor (${k + 2} din ${n}) ▸`;
+  };
+  let k = 0; arata(0);
+  urm.addEventListener('click', () => arata(++k));
+  tot.addEventListener('click', () => { k = n - 1; arata(k); });
+});
+{
+const norm = s => s.normalize('NFKC').replace(/\s+/g, '');
+const numar = s => {
+  let t = s.trim().replace(/\s+/g, '');
+  if (/^-?\d{1,3}(\.\d{3})+$/.test(t)) t = t.replace(/\./g, '');  // 5.000 = cinci mii
+  t = t.replace(',', '.');
+  return /^-?\d+(\.\d+)?$/.test(t) ? +t : NaN;
+};
+document.querySelectorAll('.randul').forEach(box => {
+  const inp = box.querySelector('.r-in input'), btn = box.querySelector('.r-in button'), fb = box.querySelector('.r-fb');
+  const ind = box.querySelector('.r-ind'), rez = box.querySelector('.r-rez');
+  if (!inp || !btn) return;
+  box.classList.add('js');
+  const ok = box.dataset.ok, eNum = box.dataset.tip === 'num';
+  let gresite = 0;
+  const spune = (t, cls) => { fb.textContent = t; fb.className = 'r-fb ' + cls; };
+  const verifica = () => {
+    if (box.classList.contains('bine') || !inp.value.trim()) return;
+    let bine, aproape = false;
+    if (eNum) {
+      const v = numar(inp.value), a = numar(ok);
+      if (isNaN(v)) { spune('Scrie doar numărul (cu virgulă, dacă e nevoie), fără unitate.', 'gresit'); return; }
+      bine = Math.abs(v - a) <= (box.dataset.tol ? +box.dataset.tol : Math.max(1e-9, Math.abs(a) * 0.005));
+    } else {
+      bine = norm(inp.value) === norm(ok);
+      aproape = !bine && norm(inp.value).toLowerCase() === norm(ok).toLowerCase();
+    }
+    if (bine) {
+      box.classList.add('bine', 'deschis'); inp.readOnly = true; btn.disabled = true;
+      spune('Corect! ✓ Uite și rezolvarea, ca să verifici drumul.', 'bine');
+      if (rez) rez.open = true;
+      if (ind) ind.classList.remove('cheama');
+      return;
+    }
+    gresite++;
+    if (aproape) spune('Aproape: atenție la literele mari și mici.', 'gresit');
+    else if (gresite === 1) spune(ind ? 'Nu încă. Deschide indiciul și mai încearcă.' : 'Nu încă. Mai verifică o dată calculul.', 'gresit');
+    else { box.classList.add('deschis'); spune('Nu încă. Poți încerca din nou sau poți deschide rezolvarea.', 'gresit'); }
+    if (ind && gresite === 1) ind.classList.add('cheama');
+  };
+  btn.addEventListener('click', verifica);
+  inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); verifica(); } });
+  inp.addEventListener('input', () => { if (fb.classList.contains('gresit')) spune('', ''); });
+  if (ind) ind.addEventListener('toggle', () => ind.classList.remove('cheama'));
+});
 }
 }

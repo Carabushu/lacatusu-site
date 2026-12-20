@@ -30,8 +30,18 @@ sectiuni:
 
     [[mini]]
 
-    :::box Exemplu rezolvat
-    …
+    :::rezolvat Exemplu rezolvat: …
+    Cerința problemei.
+    - Pasul 1 (apare primul)
+    - Pasul 2 (apare la „Pasul următor”)
+    - Pasul 3, cu **rezultatul**
+    :::
+
+    :::randul Rândul tău: …
+    O problemă nouă, asemănătoare, cu un singur răspuns.
+    raspuns: 2,5 | mol        # număr (cu virgulă) sau text (ex. Na2S); după | unitatea, opțional
+    indiciu: Ce formulă folosești?
+    rezolvare: n = m / M = … = **2,5 mol**
     :::
 
     [[lab nume]]              # include continut/<materie>-<clasa>/<slug>.nume.html

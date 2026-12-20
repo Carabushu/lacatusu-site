@@ -13,6 +13,11 @@ Citește continut/<materie>-<clasa>/materie.yaml și continut/<materie>-<clasa>/
   :::sortare Titlu    joc de sortare (motorul invata-altfel/sortare.js): rând „cutii: A | B | C”, apoi câte
                       un rând „- carte | numărul cutiei | explicație”; opțional „nota: …”, mai multe seturi
                       cu „## Întrebarea setului” + „cutii:”, „runda: 12” (câte cărți în Provocare)
+  :::rezolvat Titlu   exemplu rezolvat pas cu pas: textul de la început = cerința; apoi câte un rând „- pas”
+                      (pașii apar pe rând, la apăsare); după pași, alt text (opțional) = concluzia, arătată la final
+  :::randul Titlu     „Rândul tău”: problema, apoi rândurile „raspuns: 2,5 | mol” (număr cu virgulă sau text,
+                      ex. „Na2S”; după | unitatea, opțional), opțional „toleranta: 0,1”, „indiciu: …”, „rezolvare: …”
+                      Elevul scrie răspunsul și îl verifică pe loc (pagina.js); fără JavaScript rămân indiciul și rezolvarea.
   :::                 închide blocul
   [[mini]]            locul mini-întrebărilor secțiunii (implicit: la finalul secțiunii)
   [[lab nume]]        include continut/<materie>-<clasa>/<slug>.<nume>.html (laborator interactiv)
@@ -47,7 +52,7 @@ def blocks(text, lesson_dir, slug):
     while i < len(lines):
         ln = lines[i]
         m = re.match(r'^:::(\w+)\s*(.*)$', ln)
-        if m and m.group(1) in ('box', 'sci', 'ro', 'cards', 'test', 'chain', 'sortare'):
+        if m and m.group(1) in ('box', 'sci', 'ro', 'cards', 'test', 'chain', 'sortare', 'rezolvat', 'randul'):
             flush()
             kind, title, body = m.group(1), m.group(2).strip(), []
             i += 1
@@ -67,6 +72,10 @@ def blocks(text, lesson_dir, slug):
                 out.append('<ol class="chain">' + ''.join(f'<li>{inline(r.strip()[1:].strip())}</li>' for r in body if r.strip().startswith('-')) + '</ol>')
             elif kind == 'sortare':
                 out.append(sortare_html(title, body, slug))
+            elif kind == 'rezolvat':
+                out.append(rezolvat_html(title, body, slug))
+            elif kind == 'randul':
+                out.append(randul_html(title, body, slug))
             elif kind == 'test':
                 a, _, c = b.partition('\n---\n')
                 out.append(f'<div class="test"><div><h3>Ce cere testul (după manual)</h3>{md(a)}</div><div><h3>{AZI[0]}</h3>{md(c)}</div></div>')
@@ -86,6 +95,41 @@ def blocks(text, lesson_dir, slug):
     return '\n'.join(out)
 
 SORT_N = {}
+def rezolvat_html(title, body, slug):
+    """Blocul :::rezolvat → exemplu rezolvat cu pașii arătați pe rând (pagina.js); fără JavaScript se văd toți."""
+    cerinta, pasi, final = [], [], []
+    for row in body:
+        r = row.strip()
+        if r.startswith('- ') and not final: pasi.append(r[2:].strip())
+        elif pasi: final.append(row)
+        else: cerinta.append(row)
+    assert len(pasi) >= 2, f'{slug}: :::rezolvat are nevoie de cel puțin 2 pași (rânduri „- pas”)'
+    return ('<div class="box rez">' + (f'<h3>{inline(title)}</h3>' if title else '') + md('\n'.join(cerinta)) +
+            '<ol class="rez-pasi">' + ''.join(f'<li>{inline(x)}</li>' for x in pasi) + '</ol>' +
+            (f'<div class="rez-final">{md(chr(10).join(final))}</div>' if ''.join(final).strip() else '') + '</div>')
+
+def randul_html(title, body, slug):
+    """Blocul :::randul → „Rândul tău”: căsuța de răspuns se verifică în pagina.js."""
+    text, cfg = [], {}
+    for row in body:
+        m = re.match(r'^\s*(raspuns|toleranta|indiciu|rezolvare):\s*(.*)$', row)
+        if m: cfg[m.group(1)] = m.group(2).strip()
+        elif not cfg: text.append(row)
+        else: raise AssertionError(f'{slug}: în :::randul, după „raspuns:” vin doar rânduri „cheie: …”: {row}')
+    assert cfg.get('raspuns'), f'{slug}: :::randul are nevoie de „raspuns: …”'
+    val, _, unit = (x.strip() for x in cfg['raspuns'].partition('|'))
+    num = re.fullmatch(r'-?\d+(?:[.,]\d+)?', val.replace(' ', ''))
+    tol = cfg.get('toleranta', '')
+    assert not tol or re.fullmatch(r'\d+(?:[.,]\d+)?', tol), f'{slug}: toleranta trebuie să fie un număr: {tol}'
+    attrs = f' data-ok="{esc(val)}" data-tip="{"num" if num else "text"}"' + (f' data-tol="{esc(tol.replace(",", "."))}"' if tol else '')
+    rasp = f'<p><b>Răspuns: {esc(val)}{" " + esc(unit) if unit else ""}</b></p>'
+    return (f'<div class="box randul"{attrs}><h3>{inline(title or "Rândul tău")}</h3>{md(chr(10).join(text))}'
+            f'<div class="r-in"><input type="text" inputmode="{"decimal" if num else "text"}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău">'
+            + (f'<span class="r-u">{esc(unit)}</span>' if unit else '') + '<button type="button">Verifică</button></div>'
+            '<p class="r-fb" aria-live="polite"></p>'
+            + (f'<details class="r-ind"><summary>Un indiciu</summary>{md(cfg["indiciu"])}</details>' if cfg.get('indiciu') else '')
+            + f'<details class="r-rez"><summary>Vezi rezolvarea</summary>{md(cfg.get("rezolvare", ""))}{rasp}</details></div>')
+
 def sortare_html(title, body, slug):
     """Blocul :::sortare → laborator pentru invata-altfel/sortare.js, cu fișa în HTML (merge și fără JavaScript)."""
     seturi, nota, runda = [], '', None
