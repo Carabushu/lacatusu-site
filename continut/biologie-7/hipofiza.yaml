@@ -91,10 +91,18 @@ sectiuni:
 
     [[lab crestere]]
 
-    :::box Exemplu rezolvat (ca la test)
+    :::rezolvat Exemplu rezolvat (ca la test)
     **Cerința:** Stabilește dacă enunțul e adevărat (A) sau fals (F): „Hipersecreția hormonului de creștere produce la copil nanism hipofizar.”
+    - „Hiper” = prea mult. Prea mult hormon de creștere la copil dă **gigantism**, nu nanism.
+    - Deci enunțul e **F**.
+    - Ca să-l corectezi, schimbi un singur cuvânt: „**Hiposecreția** hormonului de creștere produce la copil nanism hipofizar.”
+    :::
 
-    **Rezolvare:** „Hiper” = prea mult. Prea mult hormon de creștere la copil dă **gigantism**, nu nanism. Enunțul e **F**. Ca să-l corectezi, schimbi un singur cuvânt: „**Hiposecreția** hormonului de creștere produce la copil nanism hipofizar.”
+    :::randul Rândul tău: hormonul de creștere la adult
+    Cum se numește boala produsă la **adult** de hipersecreția hormonului de creștere?
+    raspuns: acromegalie / acromegalia
+    indiciu: La adult oasele nu mai cresc în lungime; se îngroașă oasele mâinilor, picioarelor și ale feței.
+    rezolvare: **Acromegalia**: la adult cresc în grosime oasele mâinilor, ale picioarelor și ale feței.
     :::
 - id: vasopresina
   titlu: "Doi hormoni „împrumutați” de la hipotalamus"
