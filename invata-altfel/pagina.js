@@ -210,6 +210,7 @@ const textLab = lab =>
   lab.querySelector('.scena3d') ? '↻ Trage ca să rotești' :
   lab.classList.contains('pasi') ? '▶ Apasă pașii, pe rând' :
   lab.classList.contains('sortare') ? '👆 Încearcă să sortezi' :
+  lab.classList.contains('ordine') ? '👆 Pune în ordine' :
   /^lab-an-/.test(lab.id) ? '👆 Atinge un cuvânt' :
   lab.querySelector('.harta') ? '👆 Atinge harta' :
   lab.querySelector('input[type=range]') ? '↔ Trage cursorul' : '👆 Atinge și încearcă';

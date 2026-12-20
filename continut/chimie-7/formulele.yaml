@@ -65,6 +65,13 @@ sectiuni:
     - Pui **indicii** astfel încât **valența × indicele** să fie la fel pentru amândouă: indicele unui element e valența celuilalt („în cruce”), simplificat dacă se poate. Al₂O₃: 3 · 2 = 2 · 3 = 6 ✔
     :::
 
+    :::ordine Scrierea formulei Al₂O₃
+    intrebare: Pune în ordine pașii regulii „în cruce”.
+    - Scrii simbolurile elementelor | Al și O.
+    - Scrii deasupra valența fiecăruia | Al cu valența III, O cu valența II.
+    - Pui indicii „în cruce” | Indicele unui element e valența celuilalt: 3 · 2 = 2 · 3 = 6, deci Al₂O₃.
+    :::
+
     [[lab cruce]]
 
     Regula, scrisă cu litere: pentru A<sub>n</sub>B<sub>m</sub>, cu valențele x (pentru A) și y (pentru B): **n · x = m · y**.
