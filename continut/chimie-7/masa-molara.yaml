@@ -12,6 +12,9 @@ hero_svg: |
   <g fill="#fff" opacity=".85"><circle cx="170" cy="240" r="6"/><circle cx="200" cy="280" r="6"/><circle cx="230" cy="230" r="6"/><circle cx="215" cy="305" r="6"/><circle cx="180" cy="300" r="6"/><circle cx="245" cy="270" r="6"/></g>
   <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle"><text x="200" y="80" font-size="34" font-weight="700">18 g H₂O = 1 mol</text><text x="200" y="375" font-size="22">6,022 · 10²³ molecule</text></g>
   </svg>
+desen_note:
+  "18 g H₂O = 1 mol": "Masa molară a apei: M(H₂O) = 2 · 1 + 16 = 18 g/mol. Deci 18 g de apă sunt 1 mol."
+  "6,022 · 10²³ molecule": "Un mol de orice substanță are 6,022 · 10²³ particule (numărul lui Avogadro), dar mase diferite de la o substanță la alta."
 ghiceste:
   intrebare: "Un mol de fier și un mol de apă. Ce au la fel?"
   variante: "a) Aceeași masă · b) Același număr de particule · c) Același volum"

@@ -10,6 +10,8 @@ durata: cam 25 de minute
 descriere: "Opțional: descrierea pentru motoarele de căutare (altfel se folosește intro)."
 hero_svg: |
   <svg viewBox="0 0 400 400" role="img" aria-label="Ce arată desenul">…</svg>
+desen_note:   # opțional: textele din hero_svg devin atingibile (exact textul din <text> -> explicație de 1-2 propoziții, doar fapte din lecție)
+  "Ce arată desenul": "Explicația care apare la atingere."
 ghiceste:
   intrebare: "Situația din viața de zi cu zi + întrebarea."
   variante: "a) … · b) … · c) …"   # devin butoane; despărțite de „ · ”

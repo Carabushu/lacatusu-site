@@ -13,6 +13,10 @@ hero_svg: |
   <g font-family="Literata,Georgia,serif" text-anchor="middle"><text x="200" y="200" font-size="40" fill="#fff">O</text><text x="118" y="283" font-size="34" fill="#333">H</text><text x="282" y="283" font-size="34" fill="#333">H</text>
   <text x="200" y="60" font-size="30" fill="#fff">H–O–H</text><text x="200" y="380" font-size="14" fill="#fff">modelul compact al moleculei de apă</text></g>
   </svg>
+desen_note:
+  "O": "Atomul de oxigen pune în comun electroni cu doi atomi de hidrogen și ajunge la octet."
+  "H": "Atomul de hidrogen pune în comun un electron și ajunge la dublet."
+  "H–O–H": "Fiecare liniuță este o pereche de electroni pusă în comun. Molecula de apă e poliatomică: are 3 atomi."
 ghiceste:
   intrebare: "Gazul clor e format din atomi de clor legați câte doi. Fiecare atom de clor are 7 electroni pe ultimul strat. Cum ajung amândoi la octet?"
   variante: "a) Unul îi dă celuilalt un electron · b) Fiecare pune în comun câte un electron, iar perechea e a amândurora · c) Nu se pot lega, fiindcă sunt la fel"

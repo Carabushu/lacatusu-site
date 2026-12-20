@@ -14,6 +14,10 @@ hero_svg: |
   <g fill="#fff"><path d="M205 165 V140 Q215 115 245 112 H265 Q290 115 298 140 V165Z"/><circle cx="222" cy="166" r="9" fill="#3c1f63"/><circle cx="282" cy="166" r="9" fill="#3c1f63"/></g>
   <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-weight="700"><text x="75" y="105" font-size="20">F₁</text><text x="250" y="95" font-size="20">F₂</text><text x="200" y="385" font-size="26">F₁ / S₁ = F₂ / S₂</text></g>
   </svg>
+desen_note:
+  "F₁": "Forța mică, aplicată pe pistonul mic, de arie S₁."
+  "F₂": "Forța mare, obținută pe pistonul mare, de arie S₂: F₂ = F₁ · S₂ / S₁."
+  "F₁ / S₁ = F₂ / S₂": "Presiunea se transmite cu aceeași intensitate în tot lichidul, deci presa amplifică forța de S₂ / S₁ ori."
 ghiceste:
   intrebare: "O sticlă de plastic plină cu apă are șase găuri mici, toate la aceeași înălțime, de jur împrejur. O strângi cu mâna. Cum țâșnesc jeturile?"
   variante: "a) Mai tare cele din partea pe care apeși · b) Toate la fel de departe · c) Doar cele de jos"

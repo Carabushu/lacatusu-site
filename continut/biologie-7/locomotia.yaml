@@ -18,6 +18,10 @@ hero_svg: |
   <text x="280" y="250" fill="#fff" font-size="18" font-family="Georgia,serif">mușchi</text>
   <text x="40" y="260" fill="#fff" font-size="18" font-family="Georgia,serif">articulații</text>
   </svg>
+desen_note:
+  "oase": "Oasele sunt organele pasive ale locomoției."
+  "mușchi": "Mușchii sunt organele active: prin contracție mișcă oasele."
+  "articulații": "Articulațiile sunt punctele de sprijin ale pârghiilor din corp; după mobilitate pot fi fixe, semimobile sau mobile."
 ghiceste:
   intrebare: "Când ridici o cană de ceai, cine face fiecare lucru: oasele, mușchii sau articulațiile?"
   variante: "a) oasele trag, mușchii stau · b) mușchiul (biceps) trage, oasele antebrațului sunt mișcate, articulația cotului e punctul de sprijin · c) doar articulația lucrează"

@@ -16,6 +16,11 @@ hero_svg: |
   <text x="250" y="378">electron (−1)</text><circle cx="240" cy="373" r="6" fill="#ffd166" stroke="#fff"/>
   </g>
   </svg>
+desen_note:
+  "⁷₃Li · atomul de litiu": "În simbol, jos stă Z = 3 (protoni, deci și electroni), sus A = 7 (protoni + neutroni). Neutronii: N = A − Z = 4."
+  "proton (+1)": "Protonul are sarcina +1 și stă în nucleu; masa lui e aproape egală cu a neutronului."
+  "neutron (0)": "Neutronul n-are sarcină electrică și stă în nucleu, împreună cu protonii."
+  "electron (−1)": "Electronul are sarcina −1 și se mișcă în jurul nucleului; masa lui e neglijabilă."
 ghiceste:
   intrebare: Un atom de aur și un atom de plumb sunt amândoi făcuți din protoni, neutroni și electroni. Atunci ce îi face diferiți?
   variante: a) Culoarea particulelor · b) Numărul de protoni din nucleu · c) Cât de repede se mișcă electronii

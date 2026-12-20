@@ -19,6 +19,9 @@ hero_svg: |
   <text x="200" y="360" fill="#fff" font-size="17" text-anchor="middle" font-family="Georgia,serif">suprarenalele, deasupra rinichilor</text>
   <text x="250" y="70" fill="#fff" font-size="15" font-family="Georgia,serif">adrenalină!</text>
   </svg>
+desen_note:
+  "suprarenalele, deasupra rinichilor": "Suprarenalele sunt o pereche de glande triunghiulare, așezate deasupra rinichilor; fac cortizol și adrenalină."
+  "adrenalină!": "Adrenalina pornește reacția „luptă sau fugi” (frică, emoție, frig): inima și respirația se accelerează, pupilele se dilată, crește glucoza din sânge."
 ghiceste:
   intrebare: "Mergi seara pe o stradă și un câine sare brusc la gard, lătrând. În câteva secunde inima îți bate tare, respiri repede și tremuri. Iar după ce câinele a rămas în urmă, inima tot nu se liniștește câteva minute. Ce a pornit și ce a prelungit reacția?"
   variante: "a) doar nervii, care se opresc imediat · b) nervii au dat alarma, iar un hormon din sânge, adrenalina, a ținut corpul în alertă · c) insulina, care îți dă energie"

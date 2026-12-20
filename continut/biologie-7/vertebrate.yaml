@@ -18,6 +18,8 @@ hero_svg: |
   <g fill="#fff"><ellipse cx="340" cy="200" rx="12" ry="6"/><path d="M334 196 l-8 -12 l10 8Z M346 196 l8 -12 l-10 8Z"/></g>
   <text x="200" y="320" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">strigăt → ecou = ecolocație</text>
   </svg>
+desen_note:
+  "strigăt → ecou = ecolocație": "Ecolocația e orientarea prin emiterea de sunete înalte și ascultarea ecoului."
 ghiceste:
   intrebare: "Un delfin vânează noaptea, în apă tulbure, unde nu vede aproape nimic. Totuși prinde peștii fără greș. Cum?"
   variante: "a) după miros, pentru că delfinii au mirosul foarte dezvoltat · b) emite sunete înalte și ascultă ecoul care se întoarce de la pești · c) are ochi telescopici, ca peștii abisali"

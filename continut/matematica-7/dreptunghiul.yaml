@@ -13,6 +13,8 @@ hero_svg: |
   <g fill="none" stroke="#fff" stroke-width="3"><path d="M50 255 h25 v25"/><path d="M350 255 h-25 v25"/></g>
   <text x="200" y="350" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="30" text-anchor="middle">AC = BD</text>
   </svg>
+desen_note:
+  "AC = BD": "Diagonalele dreptunghiului sunt congruente și se înjumătățesc: OA = OB = OC = OD."
 ghiceste:
   intrebare: "Un tâmplar a făcut o ramă cu laturile opuse egale. Ce măsoară ca să fie sigur că rama are colțuri drepte?"
   variante: "a) Doar cele patru laturi, încă o dată · b) Cele două diagonale · c) Greutatea ramei"

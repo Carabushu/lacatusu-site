@@ -12,6 +12,11 @@ hero_svg: |
   <g fill="#fff"><circle cx="190" cy="250" r="6"/><circle cx="205" cy="225" r="4"/><circle cx="198" cy="205" r="3"/></g>
   <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="110" y="70" font-size="28">p = F / S</text><text x="290" y="70" font-size="28">p = ρgh</text><text x="110" y="125" font-size="24">F₁/S₁ = F₂/S₂</text><text x="290" y="125" font-size="24">FA = ρVg</text><text x="200" y="375" font-size="22">Statica fluidelor</text></g>
   </svg>
+desen_note:
+  "p = F / S": "Presiunea: arie mică → presiune mare."
+  "p = ρgh": "Presiunea hidrostatică: crește cu adâncimea și e aceeași în tot planul orizontal, indiferent de forma vasului."
+  "F₁/S₁ = F₂/S₂": "Legea lui Pascal: presiunea exterioară se transmite integral; presa hidraulică amplifică forța."
+  "FA = ρVg": "Forța arhimedică: depinde de densitatea fluidului și de volumul dezlocuit."
 ghiceste:
   intrebare: "Care dintre aceste afirmații este FALSĂ?"
   variante: "a) Presiunea hidrostatică nu depinde de forma vasului · b) Presiunea atmosferică crește cu altitudinea · c) Forța arhimedică depinde de volumul de fluid dezlocuit"

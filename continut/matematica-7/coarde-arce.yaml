@@ -14,6 +14,9 @@ hero_svg: |
   <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24"><text x="212" y="200">O</text><text x="62" y="104">A</text><text x="320" y="104">B</text><text x="62" y="290">C</text><text x="320" y="290">D</text></g>
   <text x="200" y="385" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle">AB ≡ CD ⇔ ◠AB ≡ ◠CD</text>
   </svg>
+desen_note:
+  "O": "Centrul cercului: toate punctele cercului sunt la distanța r de el."
+  "AB ≡ CD ⇔ ◠AB ≡ ◠CD": "Teorema 1: coardele congruente determină arce congruente, și invers. Coardele congruente sunt și egal depărtate de centru."
 ghiceste:
   intrebare: "Pe un cerc de rază 5 cm desenezi o coardă AB lungă de 5 cm. Cât măsoară unghiul AOB, unde O este centrul?"
   variante: "a) 30° · b) 60° · c) 90°"

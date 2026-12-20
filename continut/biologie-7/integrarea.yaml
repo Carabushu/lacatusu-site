@@ -17,6 +17,11 @@ hero_svg: |
   <text x="200" y="86">simț</text><text x="320" y="206">nervos</text><text x="200" y="326">mușchi</text><text x="80" y="206">hormoni</text>
   </g>
   </svg>
+desen_note:
+  "simț": "Receptorii din organele de simț transformă energia stimulilor în impuls nervos; în creier se formează senzațiile."
+  "nervos": "Sistemul nervos răspunde rapid și scurt (reflexe)."
+  "mușchi": "Mușchii sunt organele active ale locomoției: se contractă și mișcă oasele, la comanda unui reflex sau a creierului."
+  "hormoni": "Sistemul endocrin răspunde lent și pentru mult timp; glandele sunt controlate prin hipotalamus."
 ghiceste:
   intrebare: "Ai atins o farfurie fierbinte și ai tras mâna înainte să simți durerea. Cine a „decis” mișcarea?"
   variante: "a) creierul, după ce s-a gândit · b) un reflex: o legătură directă prin măduva spinării, între receptor și mușchi · c) mușchiul singur, fără nervi"

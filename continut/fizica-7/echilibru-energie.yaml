@@ -11,6 +11,13 @@ hero_svg: |
   <g fill="#e9c46a"><circle cx="70" cy="176" r="14"/><circle cx="200" cy="166" r="14"/><circle cx="330" cy="186" r="14"/></g>
   <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle" font-size="19"><text x="70" y="275">stabil</text><text x="200" y="275">instabil</text><text x="330" y="275">indiferent</text><text x="70" y="305" font-size="16">Ep minimă</text><text x="200" y="305" font-size="16">Ep maximă</text><text x="330" y="305" font-size="16">Ep constantă</text></g>
   </svg>
+desen_note:
+  "stabil": "Echilibru stabil: la mici deviații corpul revine (tabloul pe cui, pendulul jos)."
+  "instabil": "Echilibru instabil: la mici deviații corpul nu mai revine (creionul pe vârf)."
+  "indiferent": "Echilibru indiferent: corpul rămâne în echilibru în orice poziție (bila pe masă orizontală)."
+  "Ep minimă": "La echilibrul stabil energia potențială gravitațională este minimă; corpurile tind de la sine spre ea."
+  "Ep maximă": "La echilibrul instabil energia potențială este maximă."
+  "Ep constantă": "La echilibrul indiferent energia potențială rămâne aceeași în orice poziție."
 ghiceste:
   intrebare: "Un pendul de ceas oprit poate sta, teoretic, în echilibru în două poziții: drept în jos sau drept în sus. Care e poziția stabilă?"
   variante: "a) Drept în sus · b) Drept în jos · c) Amândouă la fel"

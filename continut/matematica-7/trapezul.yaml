@@ -11,6 +11,11 @@ hero_svg: |
   <path d="M80 200 L320 200" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
   <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="200" y="334" font-size="22">B (baza mare)</text><text x="200" y="88" font-size="22">b (baza mică)</text><text x="200" y="190" font-size="22" fill="#ffd166">(B + b) : 2</text><text x="200" y="385" font-size="26">linia mijlocie = media bazelor</text></g>
   </svg>
+desen_note:
+  "B (baza mare)": "Baza mare B: una din cele două laturi paralele ale trapezului."
+  "b (baza mică)": "Baza mică b: cealaltă latură paralelă."
+  "(B + b) : 2": "Lungimea liniei mijlocii: media bazelor."
+  "linia mijlocie = media bazelor": "Linia mijlocie unește mijloacele laturilor neparalele, e paralelă cu bazele și are EF = (B + b) : 2."
 ghiceste:
   intrebare: "Un trapez are bazele de 18 cm și 12 cm. Unești mijloacele laturilor neparalele. Cât de lung este segmentul?"
   variante: "a) 6 cm · b) 15 cm · c) 30 cm"

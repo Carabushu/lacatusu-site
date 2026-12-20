@@ -14,6 +14,10 @@ hero_svg: |
   <path d="M230 225 V150" stroke="#2a9d8f" stroke-width="6"/><path d="M218 160 L230 138 L242 160Z" fill="#2a9d8f"/>
   <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700"><text x="250" y="160" font-size="22">FA</text><text x="150" y="320" font-size="22">G</text><text x="200" y="385" font-size="26" text-anchor="middle">FA = ρf · Vf · g</text></g>
   </svg>
+desen_note:
+  "FA": "Forța arhimedică împinge corpul de jos în sus; e egală cu greutatea fluidului dezlocuit."
+  "G": "Greutatea corpului, îndreptată în jos. Corpul plutește când FA echilibrează G."
+  "FA = ρf · Vf · g": "Depinde de densitatea fluidului și de volumul dezlocuit, nu de masa corpului."
 ghiceste:
   intrebare: "Atârni o bilă de fier de un dinamometru, care arată 10 N. Apoi scufunzi bila, tot atârnată, într-un pahar cu apă. Ce arată dinamometrul?"
   variante: "a) Tot 10 N · b) Mai puțin de 10 N · c) Mai mult de 10 N"

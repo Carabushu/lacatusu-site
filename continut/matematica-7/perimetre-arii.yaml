@@ -14,6 +14,8 @@ hero_svg: |
   <path d="M190 200 C 230 165, 270 175, 290 215" fill="none" stroke="#ffd166" stroke-width="3"/><path d="M290 215 l-12 -4 l8 -10z" fill="#ffd166"/>
   <text x="200" y="350" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="34" text-anchor="middle">A = b · h</text>
   </svg>
+desen_note:
+  "A = b · h": "Aria paralelogramului: baza înmulțită cu înălțimea; mutând triunghiul obții un dreptunghi cu aceeași arie."
 ghiceste:
   intrebare: "Un dreptunghi și un paralelogram au aceeași bază, 8 cm, și aceeași înălțime, 5 cm. Paralelogramul are laturile oblice de 6 cm. Care are aria mai mare?"
   variante: "a) Dreptunghiul · b) Paralelogramul, pentru că laturile oblice sunt mai lungi · c) Au aceeași arie, 40 cm²"

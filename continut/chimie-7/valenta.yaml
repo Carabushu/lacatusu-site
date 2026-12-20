@@ -14,6 +14,15 @@ hero_svg: |
   <path d="M322 293 H366 M278 293 H234 M300 260 V222 M300 318 V360"/></g>
   <g font-family="Literata,Georgia,serif" fill="#fff" font-size="18"><text x="60" y="165">valența I</text><text x="255" y="165">valența II</text><text x="55" y="350">valența III</text><text x="210" y="390">valența IV</text></g>
   </svg>
+desen_note:
+  "H": "Hidrogenul are valența I: formează o singură legătură."
+  "O": "Oxigenul are valența II: formează două legături."
+  "N": "Azotul are valența III: formează trei legături."
+  "C": "Carbonul are valența IV: formează patru legături."
+  "valența I": "Valența = capacitatea de combinare a unui atom cu alți atomi. Valența I = monovalent (H, Cl)."
+  "valența II": "Valența II = divalent (O)."
+  "valența III": "Valența III = trivalent (N)."
+  "valența IV": "Valența IV = tetravalent (C)."
 ghiceste:
   intrebare: "Apa este H₂O, amoniacul NH₃, metanul CH₄. Ce îți spune numărul de atomi de hidrogen legați de O, N și C?"
   variante: "a) Nimic, e întâmplător · b) Câți electroni pune în comun fiecare atom, adică „capacitatea lui de combinare” · c) Câți protoni are atomul"

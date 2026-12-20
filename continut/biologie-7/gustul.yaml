@@ -20,6 +20,11 @@ hero_svg: |
   <text x="272" y="420">fungiforme</text><text x="272" y="436">(vârf, margini)</text><path d="M270 414 L228 380" stroke="#fff"/>
   </g>
   </svg>
+desen_note:
+  "caliciforme (în „V”, la bază)": "Papilele caliciforme (în formă de cupă) stau la baza limbii, așezate în „V”, și au muguri gustativi."
+  "foliate": "Papilele foliate (ca filele unei cărți) stau lateral-posterior pe limbă și au muguri gustativi."
+  "filiforme": "Papilele filiforme (ca niște fire) sunt peste tot pe limbă, dar n-au receptori gustativi."
+  "fungiforme": "Papilele fungiforme (în formă de ciupercă) stau la vârful și pe marginile limbii și au muguri gustativi."
 ghiceste:
   intrebare: Strângi nasul cu degetele, închizi ochii și cineva îți pune pe limbă o bomboană cu aromă de căpșuni. Ce vei simți?
   variante: a) Gust de căpșuni, ca de obicei · b) Doar „dulce”, fără căpșuni · c) Nimic

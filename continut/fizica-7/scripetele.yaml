@@ -14,6 +14,10 @@ hero_svg: |
   <rect x="160" y="300" width="80" height="60" rx="8" fill="#fff"/>
   <g font-family="Literata,Georgia,serif" font-weight="700" text-anchor="middle"><text x="200" y="338" font-size="20" fill="#5a2d91">1000 N</text><text x="300" y="120" font-size="22" fill="#fff">500 N</text><text x="300" y="250" font-size="20" fill="#fff">Fa = R/2</text></g>
   </svg>
+desen_note:
+  "1000 N": "Rezistența R: greutatea sacului."
+  "500 N": "Forța activă: jumătate din R. Câștigi la forță, dar pierzi la distanță: da = 2 · dr."
+  "Fa = R/2": "La scripetele mobil ideal forța activă este jumătate din rezistență."
 ghiceste:
   intrebare: "Patru muncitori ridică uniform un corp de 100 kg cu o frânghie trecută peste un scripete fix. Trag toți la fel, vertical, în jos. Cu ce forță trage fiecare? (g = 10 N/kg)"
   variante: "a) 1 000 N · b) 500 N · c) 250 N"

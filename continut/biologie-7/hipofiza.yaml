@@ -19,6 +19,9 @@ hero_svg: |
   <text x="250" y="262" fill="#fff" font-size="17" font-family="Georgia,serif">hipofiza</text>
   <text x="175" y="160" fill="#fff" font-size="14" font-family="Georgia,serif" opacity=".85">encefal</text>
   </svg>
+desen_note:
+  "hipofiza": "Stă la baza encefalului, e cât un bob de mazăre și conduce celelalte glande endocrine („dirijorul”). Ea însăși e controlată de hipotalamus."
+  "encefal": "Encefalul e partea sistemului nervos din cutia craniană. La baza lui stă hipofiza, controlată de hipotalamus."
 ghiceste:
   intrebare: "Un baschetbalist are 2,20 m. Un actor are 1,30 m și e perfect proporționat. Amândoi sunt la fel de inteligenți ca oricine. Ce au în comun?"
   variante: "a) au mâncat mult, respectiv puțin în copilărie · b) la amândoi, în copilărie, hipofiza a făcut prea mult, respectiv prea puțin hormon de creștere · c) au o boală a tiroidei"

@@ -15,6 +15,11 @@ hero_svg: |
   <circle cx="200" cy="200" r="18" fill="none" stroke="#fff" stroke-width="6"/>
   <g font-family="Literata,Georgia,serif" fill="#fff" font-size="24" font-weight="700" text-anchor="middle"><text x="232" y="96">F₁</text><text x="330" y="238">F₂</text><text x="70" y="238">F₃</text><text x="200" y="350">R = 0</text></g>
   </svg>
+desen_note:
+  "F₁": "Trei forțe care se echilibrează: rezultanta a două dintre ele e egală și opusă celei de-a treia."
+  "F₂": "Trei forțe care se echilibrează: rezultanta a două dintre ele e egală și opusă celei de-a treia."
+  "F₃": "Trei forțe care se echilibrează: rezultanta a două dintre ele e egală și opusă celei de-a treia."
+  "R = 0": "Rezultanta nulă înseamnă echilibru de translație: corpul rămâne în repaus sau merge rectiliniu uniform."
 ghiceste:
   intrebare: "Un vagon de metrou merge în linie dreaptă cu viteza constantă de 60 km/h. Ce poți spune despre forțele care acționează asupra lui?"
   variante: "a) Forța de tracțiune e mai mare decât frecarea, altfel s-ar opri · b) Forțele se anulează: rezultanta lor este zero · c) Asupra lui nu acționează nicio forță"

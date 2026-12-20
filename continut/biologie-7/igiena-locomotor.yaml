@@ -19,6 +19,9 @@ hero_svg: |
   <path d="M300 300 l20 -20 l20 20 l-20 20Z" fill="#ff6b6b" stroke="#fff" stroke-width="2"/>
   <text x="290" y="350" fill="#fff" font-size="16" font-family="Georgia,serif">112</text>
   </svg>
+desen_note:
+  "stai drept!": "Ținuta corectă previne deformarea coloanei: cifoza, lordoza și scolioza apar din statul aplecat sau din ghiozdanul purtat pe un singur umăr."
+  "112": "La o lovitură serioasă nu mișca membrul lovit, ține zona nemișcată și sună la 112. Doar medicul poate spune, cu o radiografie, dacă e entorsă, luxație sau fractură."
 ghiceste:
   intrebare: "Ai alergat mult ieri, iar azi te dor picioarele. De ce?"
   variante: "a) s-a strâns acid lactic în mușchi și a rămas acolo · b) fibrele musculare au suferit mici leziuni, iar corpul le repară, ceea ce produce inflamație și durere · c) oasele s-au fisurat"

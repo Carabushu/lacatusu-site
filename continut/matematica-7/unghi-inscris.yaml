@@ -14,6 +14,8 @@ hero_svg: |
   <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24"><text x="70" y="306">B</text><text x="306" y="310">C</text></g>
   <text x="200" y="385" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle">∢BAC = ◠BC : 2</text>
   </svg>
+desen_note:
+  "∢BAC = ◠BC : 2": "Unghiul înscris e jumătate din arcul pe care îl subîntinde (jumătate din unghiul la centru). Unghiurile înscrise pe același arc sunt congruente."
 ghiceste:
   intrebare: "BC este diametrul unui cerc, iar A este un punct oarecare al cercului (diferit de B și C). Cât măsoară unghiul BAC?"
   variante: "a) depinde de unde e A · b) mereu 90° · c) mereu 60°"

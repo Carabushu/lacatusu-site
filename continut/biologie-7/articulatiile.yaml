@@ -18,6 +18,9 @@ hero_svg: |
   <text x="262" y="160" fill="#fff" font-size="18" font-family="Georgia,serif">rotula</text>
   <text x="262" y="236" fill="#fff" font-size="18" font-family="Georgia,serif">menisc</text>
   </svg>
+desen_note:
+  "rotula": "Rotula (patela) e prinsă în tendonul mușchiului cvadriceps femural și face din genunchi cea mai complexă articulație."
+  "menisc": "Meniscurile sunt pernuțe de cartilaj între femur și tibie."
 ghiceste:
   intrebare: "Cum poate trece capul unui bebeluș prin canalul nașterii, dacă e mai mare decât deschiderea?"
   variante: "a) craniul bebelușului e moale de tot, fără oase · b) oasele craniului nu sunt încă sudate: între ele sunt spații membranoase (fontanele), așa că pot aluneca puțin unele peste altele · c) capul se micșorează la naștere"

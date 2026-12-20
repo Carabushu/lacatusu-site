@@ -17,6 +17,11 @@ hero_svg: |
   <g fill="#fff"><rect x="238" y="130" width="44" height="12"/><rect x="238" y="146" width="44" height="12"/><rect x="238" y="162" width="20" height="12"/></g>
   <g fill="#ffd166"><circle cx="350" cy="140" r="5"/><circle cx="372" cy="150" r="5"/><circle cx="380" cy="172" r="5"/><circle cx="328" cy="150" r="5"/><circle cx="320" cy="172" r="5"/><circle cx="350" cy="198" r="5"/></g>
   </svg>
+desen_note:
+  "1945": "Sfârșitul războiului și începutul Războiului Rece."
+  "1961": "Gagarin în spațiu și construirea Zidului Berlinului."
+  "1989": "Cade comunismul în Europa de Est."
+  "2007": "România intră în Uniunea Europeană."
 ghiceste:
   intrebare: "Care dintre aceste evenimente s-a petrecut **primul**?"
   variante: "a) Tratatul de la Roma · b) Declarația Universală a Drepturilor Omului · c) lansarea lui Gagarin în spațiu"

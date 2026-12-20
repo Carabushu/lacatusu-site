@@ -16,6 +16,11 @@ hero_svg: |
   <text x="120" y="390" fill="#fff" font-size="13" text-anchor="middle" font-family="Georgia,serif">insulină ↓</text>
   <text x="280" y="378" fill="#fff" font-size="13" text-anchor="middle" font-family="Georgia,serif">glucagon ↑</text>
   </svg>
+desen_note:
+  "stomac": "Pancreasul e în abdomen, în spatele stomacului, între duoden și splină."
+  "pancreasul": "Glandă mixtă: 98% exocrină (suc digestiv, prin canale în duoden) și 2% endocrină (hormoni în sânge)."
+  "insulină ↓": "Insulina scade glicemia; e eliberată după masă. Prea puțină insulină duce la diabet zaharat."
+  "glucagon ↑": "Glucagonul crește glicemia; e eliberat când n-ai mâncat de mult."
 ghiceste:
   intrebare: "Ai mâncat la prânz o porție mare de paste, iar seara n-ai mai mâncat nimic până a doua zi. Cum crezi că s-a schimbat cantitatea de glucoză din sângele tău?"
   variante: "a) a crescut mult și a rămas sus până dimineața · b) a crescut după masă, apoi a revenit aproape de normal și a rămas stabilă peste noapte · c) a scăzut la zero peste noapte"

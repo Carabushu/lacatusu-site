@@ -16,6 +16,9 @@ hero_svg: |
   <text x="40" y="100" fill="#fff" font-size="18" font-family="Georgia,serif">impuls nervos</text>
   <text x="196" y="360" fill="#fff" font-size="20" font-family="Georgia,serif">bicepsul</text>
   </svg>
+desen_note:
+  "impuls nervos": "Neuronul răspunde producând un impuls nervos; el ajunge la mușchi, care se contractă și mișcă osul de care e prins."
+  "bicepsul": "Bicepsul brahial e mușchiul din fața brațului; el face flexia antebrațului, iar tricepsul, mușchiul antagonist, face extensia."
 ghiceste:
   intrebare: "Care este cel mai lung mușchi din corpul tău?"
   variante: "a) bicepsul brațului · b) croitorul, care traversează coapsa în diagonală · c) mușchiul inimii"

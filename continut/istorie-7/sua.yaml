@@ -19,6 +19,10 @@ hero_svg: |
   <text x="112" y="265" transform="rotate(-90 112 265)">LEGISLATIV</text><text x="200" y="265" transform="rotate(-90 200 265)">EXECUTIV</text><text x="288" y="265" transform="rotate(-90 288 265)">JUDECĂTORESC</text>
   </g>
   </svg>
+desen_note:
+  "LEGISLATIV": "Puterea legislativă: Congresul (Senatul și Camera Reprezentanților)."
+  "EXECUTIV": "Puterea executivă: președintele, ales la 4 ani, cu drept de veto; nu poate fi demis de Congres."
+  "JUDECĂTORESC": "Puterea judecătorească: Curtea Supremă, cu 9 judecători numiți pe viață."
 ghiceste:
   intrebare: "Congresul SUA votează o lege, dar președintelui nu-i place. Ce poate face președintele?"
   variante: "a) să dizolve Congresul · b) să se opună legii prin drept de veto · c) nimic, legea intră automat în vigoare"

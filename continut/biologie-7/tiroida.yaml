@@ -18,6 +18,10 @@ hero_svg: |
   <text x="250" y="230" fill="#fff" font-size="17" font-family="Georgia,serif">tiroida</text>
   <text x="100" y="300" fill="#fff" font-size="14" font-family="Georgia,serif" opacity=".85">trahee</text>
   </svg>
+desen_note:
+  "mărul lui Adam": "Mărul lui Adam e cartilajul tiroid; tiroida stă sub el."
+  "tiroida": "Stă la baza gâtului, în fața traheii. Face hormonii tiroidieni, care stimulează metabolismul; are nevoie de iod."
+  "trahee": "Traheea e tubul pe care îl acoperă tiroida, în fața lui."
 ghiceste:
   intrebare: "Două persoane au gușă (gâtul umflat din cauza tiroidei mărite). Una slăbește și transpiră, cealaltă se îngrașă și îi e mereu frig. Ce poți spune?"
   variante: "a) amândouă au prea mult hormon tiroidian · b) prima are prea mult, a doua prea puțin: gușa apare în ambele cazuri · c) gușa nu are legătură cu hormonii"

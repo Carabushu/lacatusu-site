@@ -20,6 +20,12 @@ hero_svg: |
   <text x="265" y="155" font-size="17" text-anchor="middle" fill="#0b4f8a" font-weight="700">?</text>
   <g fill="#fff" font-family="Literata,Georgia,serif"><text x="100" y="196" font-size="14">tranziționale</text><text x="20" y="300" font-size="17">7 perioade (rânduri)</text><text x="20" y="326" font-size="17">18 grupe (coloane)</text><text x="230" y="370" font-size="14">„eka-siliciu” → germaniu</text></g>
   </svg>
+desen_note:
+  "?": "Mendeleev a lăsat locuri goale pentru elemente nedescoperite și le-a prezis proprietățile."
+  "tranziționale": "Elementele tranziționale sunt în perioadele mari (4–7), între grupele 2 și 13."
+  "7 perioade (rânduri)": "Perioadele sunt rândurile orizontale, numerotate de la 1 la 7. Perioada 1 are 2 elemente, perioadele 2 și 3 câte 8."
+  "18 grupe (coloane)": "Grupele sunt coloanele: 8 principale (A) și 10 secundare (B). Grupa 1: metale alcaline; 17: halogeni; 18: gaze nobile."
+  "„eka-siliciu” → germaniu": "Mendeleev a numit „eka-siliciu” elementul prezis; germaniul, descoperit în 1886 de Clemens Winkler, are proprietăți foarte apropiate de cele prezise."
 ghiceste:
   intrebare: "Sodiul și potasiul sunt două metale moi care reacționează violent cu apa. Clorul este un gaz galben-verzui. Unde crezi că stau sodiul și potasiul în Tabelul periodic?"
   variante: "a) Unul lângă altul, pe același rând · b) Unul sub altul, în aceeași coloană · c) Cât mai departe unul de altul"

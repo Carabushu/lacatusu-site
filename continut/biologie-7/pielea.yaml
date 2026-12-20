@@ -17,6 +17,8 @@ hero_svg: |
   <path d="M296 311 L360 375" stroke="#ffd166" stroke-width="16" stroke-linecap="round"/>
   <text x="200" y="60" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">creste papilare = amprente</text>
   </svg>
+desen_note:
+  "creste papilare = amprente": "Papilele dermice de pe degete formează crestele papilare, adică amprentele, diferite la fiecare om."
 ghiceste:
   intrebare: "Dimineața, în baie, calci desculț pe gresie și pe un preș de lână. Amândouă stau în aceeași cameră, deci au aceeași temperatură. Totuși gresia pare mult mai rece. De ce?"
   variante: "a) gresia e de fapt mai rece · b) gresia ia căldura din talpă mult mai repede decât lâna, iar receptorii termici simt pierderea de căldură · c) lâna produce căldură"

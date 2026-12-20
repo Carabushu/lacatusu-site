@@ -18,6 +18,10 @@ hero_svg: |
   <text x="138" y="292" fill="#fff" font-size="16" text-anchor="middle">VOT</text><circle cx="318" cy="282" r="12" fill="#fff"/>
   <g stroke="#fff" stroke-width="2"><path d="M98 150 V200 M178 150 V200 M258 150 V200 M138 260 V200 M318 260 V200"/></g>
   </svg>
+desen_note:
+  "1918": "Începutul perioadei interbelice, anii dintre cele două războaie mondiale (1918–1939)."
+  "1939": "Sfârșitul perioadei interbelice."
+  "VOT": "Dreptul de vot al femeilor: Noua Zeelandă 1893 … România 1938."
 ghiceste:
   intrebare: "Care dintre aceste evenimente s-a petrecut **primul**?"
   variante: "a) Hitler devine cancelar · b) Marșul asupra Romei · c) Crahul bursei din New York"

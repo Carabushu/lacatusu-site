@@ -13,6 +13,12 @@ hero_svg: |
   <g stroke="#fff" stroke-width="3"><path d="M50 322 H194 M206 322 H294" stroke-dasharray="7 6"/><path d="M50 312 V332 M200 312 V332 M294 312 V332"/></g>
   <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-weight="700"><text x="50" y="125" font-size="20">25 kg</text><text x="294" y="105" font-size="20">40 kg</text><text x="125" y="352" font-size="18">2 m</text><text x="247" y="352" font-size="18">1,25 m</text><text x="200" y="390" font-size="24">Fa · bF = R · bR</text></g>
   </svg>
+desen_note:
+  "25 kg": "Copilul mai ușor stă departe de sprijin."
+  "40 kg": "Adultul mai greu stă aproape de sprijin."
+  "2 m": "Brațul copilului: 25 · 2 = 50."
+  "1,25 m": "Brațul adultului: 40 · 1,25 = 50. Momentele sunt egale, deci balansoarul stă orizontal."
+  "Fa · bF = R · bR": "Legea pârghiilor, valabilă pentru orice gen de pârghie."
 ghiceste:
   intrebare: "Ana (25 kg) stă la capătul unui balansoar lung de 4 m, adică la 2 m de mijloc. Unde trebuie să stea Vlad (40 kg) ca balansoarul să rămână orizontal?"
   variante: "a) Tot la 2 m de mijloc, la celălalt capăt · b) La 1,25 m de mijloc · c) Chiar pe punctul de sprijin"
