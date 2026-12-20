@@ -88,6 +88,8 @@ sectiuni:
 
     [[lab harta]]
 
+    [[lab model3d]]
+
     :::cards
     **Sistemul nervos** mesaje electrice prin nervi; acțiune **rapidă** și **scurtă**.
     **Sistemul endocrin** mesageri chimici (hormoni) prin sânge; acțiune **lentă** și **de lungă durată**.
@@ -136,6 +138,7 @@ glosar:
 surse:
 - "Manualul de biologie pentru clasa a VII-a, Unitatea IV „Glandele endocrine la om”: recapitularea și testul de evaluare."
 - "Faptele verificate pe web sunt citate în lecțiile unității: [Hipofiza](hipofiza.html), [Tiroida](tiroida.html), [Suprarenalele](suprarenalele.html), [Pancreasul endocrin](pancreasul.html)."
+- "[BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html) (© The Database Center for Life Science, licență CC BY 4.0): sursa modelului 3D; piesele au fost alese, simplificate și colorate de noi. Tiroida nu există în baza de date și e desenată schematic de noi."
 linkuri_subsol:
 - [pancreasul.html, "Lecția anterioară: Pancreasul endocrin"]
 - [teste-u4.html, "Teste recapitulative pentru Unitatea 4"]

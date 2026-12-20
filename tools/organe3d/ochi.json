@@ -1,0 +1,10 @@
+{"scala": 0.1, "centreaza_pe": ["sclera"], "piese": [
+ {"id": "sclera", "fisiere": ["FJ1317"], "fete": 2500},
+ {"id": "cornee", "fisiere": ["FJ1289"], "fete": 1200},
+ {"id": "coroida", "fisiere": ["FJ1285","FJ1286"], "fete": 2000},
+ {"id": "retina", "fisiere": ["FJ1316"], "fete": 2000},
+ {"id": "iris", "fisiere": ["FJ1297"], "fete": 800},
+ {"id": "cristalin", "fisiere": ["FJ1305"], "fete": 1200},
+ {"id": "corp-vitros", "fisiere": ["FJ1331"], "fete": 2000},
+ {"id": "nerv-optic", "fisiere": ["FJ1313"], "fete": 800}
+]}

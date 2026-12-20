@@ -216,6 +216,44 @@ lab.querySelectorAll('.tabs button').forEach(b => b.addEventListener('click', ()
 </script>
 
 
+<div class="lab" id="lab-glande3d">
+<h3>Laborator 3D: glandele endocrine la locul lor, în corp</h3>
+</div>
+<script type="module">
+import { organ3d } from '../organ3d.js';
+organ3d(document.getElementById('lab-glande3d'), {
+  glb: './modele3d/glande.glb',
+  eticheta: 'Model 3D al unui corp omenesc, transparent, în care se văd hipofiza și hipotalamusul în cap, tiroida în gât, suprarenalele deasupra rinichilor, pancreasul în spatele stomacului și testiculele',
+  aspect: '4/5', distanta: 24, vedere: [0.05, -0.35],
+  vederi: [{ nume: 'Tot corpul', piesa: 'corp', d: 24 }, { nume: 'Capul', piesa: 'hipofiza', d: 4.5 }, { nume: 'Gâtul', piesa: 'tiroida', d: 3.2 }, { nume: 'Abdomenul', piesa: 'pancreas', d: 7 }],
+  parti: [
+    { id: 'corp', context: true, culoare: '#e8b4a0', opac: 0.09 },
+    { id: 'creier', context: true, culoare: '#d99aa6', opac: 0.22 },
+    { id: 'trahee', context: true, culoare: '#9db8c9', opac: 0.35 },
+    { id: 'cartilaj-tiroid', context: true, culoare: '#b9c6d0', opac: 0.35 },
+    { id: 'rinichi', context: true, culoare: '#b5655a', opac: 0.3 },
+    { id: 'stomac', context: true, culoare: '#d9a78a', opac: 0.3 },
+    { id: 'hipotalamus', nume: 'hipotalamusul', culoare: '#f2a33a', vedere: 'Capul', text: 'Zona din creier care <b>conduce hipofiza</b>: produce vasopresina și oxitocina, pe care hipofiza le depozitează și le eliberează.' },
+    { id: 'hipofiza', nume: 'hipofiza', culoare: '#7b2cbf', vedere: 'Capul', text: '<b>Unde:</b> la baza encefalului, în cutia craniană; cât un bob de mazăre. <b>Rol:</b> hormonul de creștere și hormonii care comandă tiroida, suprarenalele și glandele sexuale. E „dirijorul” sistemului endocrin și e condusă de hipotalamus.' },
+    { id: 'tiroida', nume: 'tiroida (schemă)', culoare: '#2a9d8f', vedere: 'Gâtul', text: '<b>Unde:</b> la baza gâtului, în fața traheii, sub cartilajul tiroid („mărul lui Adam”); are formă de fluture. <b>Rol:</b> hormonii tiroidieni (au nevoie de iod) grăbesc metabolismul. <i>Atenție:</i> baza de date folosită nu conține tiroida, așa că forma ei e <b>desenată de noi, schematic</b>, la locul potrivit.' },
+    { id: 'suprarenale', nume: 'suprarenalele', culoare: '#ffb703', vedere: 'Abdomenul', text: '<b>Unde:</b> deasupra rinichilor, ca niște „căciulițe” triunghiulare (rinichii sunt desenați transparent). <b>Rol:</b> cortizol (stres, glucoză, tensiune) și adrenalină („luptă sau fugi”).' },
+    { id: 'pancreas', nume: 'pancreasul', culoare: '#e76f51', vedere: 'Abdomenul', text: '<b>Unde:</b> în abdomen, în spatele stomacului (transparent aici), între duoden și splină. <b>Rol:</b> glandă mixtă: sucul digestiv ajunge în duoden, iar <b>insulina</b> (scade glicemia) și <b>glucagonul</b> (o crește) ajung în sânge.' },
+    { id: 'testicule', nume: 'testiculele (glande sexuale)', culoare: '#577590', vedere: 'Tot corpul', text: 'Glande <b>mixte</b>: produc celule sexuale și hormoni sexuali. La fete, glandele sexuale sunt <b>ovarele</b>; ele nu apar aici, pentru că nu există în baza de date folosită. Le studiezi la capitolul Reproducere.' },
+  ],
+  provocari: [
+    { q: 'Atinge glanda de mărimea unui bob de mazăre, „dirijorul” celorlalte.', ok: ['hipofiza'], e: 'Hipofiza, la baza encefalului, comandă alte glande.' },
+    { q: 'Atinge glanda care are nevoie de iod.', ok: ['tiroida'], e: 'Tiroida face hormonii tiroidieni, care conțin iod.' },
+    { q: 'Atinge glandele care secretă adrenalină.', ok: ['suprarenale'], e: 'Suprarenalele stau deasupra rinichilor.' },
+    { q: 'Atinge glanda care produce insulină și glucagon.', ok: ['pancreas'], e: 'Pancreasul, în spatele stomacului.' },
+    { q: 'Diabetul insipid: vasopresina e depozitată și eliberată de…', ok: ['hipofiza'], e: 'Hipotalamusul o produce, iar hipofiza o depozitează și o eliberează.' },
+    { q: 'Mixedemul apare când e prea puțin hormon de la…', ok: ['tiroida'], e: 'Insuficiența hormonilor tiroidieni la adult dă mixedem.' },
+  ],
+  runda: 5,
+  nota: 'Trage peste model ca să-l rotești; butoanele de sub model apropie camera de cap, gât sau abdomen. Corpul și organele-reper sunt transparente. Glandele mici (hipofiza) se aleg mai ușor din listă.',
+});
+</script>
+
+
 <div class="cards"><div><b>Sistemul nervos</b>mesaje electrice prin nervi; acțiune <strong>rapidă</strong> și <strong>scurtă</strong>.</div><div><b>Sistemul endocrin</b>mesageri chimici (hormoni) prin sânge; acțiune <strong>lentă</strong> și <strong>de lungă durată</strong>.</div><div><b>Împreună</b>asigură creșterea, dezvoltarea și echilibrul corpului (homeostazia).</div></div>
 
 <div class="lab pasi" id="anim-gr-mesaje">
@@ -311,6 +349,7 @@ Pasi.porneste(document.getElementById('anim-gr-mesaje'), {
 <ul class="src">
 <li>Manualul de biologie pentru clasa a VII-a, Unitatea IV „Glandele endocrine la om”: recapitularea și testul de evaluare.</li>
 <li>Faptele verificate pe web sunt citate în lecțiile unității: <a href="hipofiza.html">Hipofiza</a>, <a href="tiroida.html">Tiroida</a>, <a href="suprarenalele.html">Suprarenalele</a>, <a href="pancreasul.html">Pancreasul endocrin</a>.</li>
+<li><a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html">BodyParts3D</a> (© The Database Center for Life Science, licență CC BY 4.0): sursa modelului 3D; piesele au fost alese, simplificate și colorate de noi. Tiroida nu există în baza de date și e desenată schematic de noi.</li>
 </ul>
 </article>
 

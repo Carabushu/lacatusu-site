@@ -65,6 +65,8 @@ sectiuni:
     [[mini]]
 
     [[lab harta]]
+
+    [[lab model3d]]
 - id: retina
   titlu: "Retina, ecranul viu din fundul ochiului"
   toc: Retina
@@ -272,6 +274,7 @@ surse:
 - "[John Dalton](https://en.wikipedia.org/wiki/John_Dalton) (Wikipedia): lucrarea din 1794 despre vederea culorilor; analiza din 1995 a ochiului păstrat a arătat deuteranopie."
 - "[Ishihara test](https://en.wikipedia.org/wiki/Ishihara_test) (Wikipedia): planșa cu 74, citită 21 de persoanele cu daltonism roșu-verde."
 - "[Solar eclipse of August 11, 1999](https://en.wikipedia.org/wiki/Solar_eclipse_of_August_11,_1999) (Wikipedia): maximul eclipsei lângă Râmnicu Vâlcea (Ocnele Mari), totalitate 2 min 23 s; 14 cazuri de leziuni oculare raportate în Marea Britanie."
+- "[BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html) (© The Database Center for Life Science, licență CC BY 4.0): sursa modelului 3D al ochiului; piesele au fost alese, simplificate și colorate de noi."
 linkuri_subsol:
 - [index.html, "Cuprinsul materiei"]
 - [urechea.html, "Lecția următoare: Urechea, auzul și echilibrul"]

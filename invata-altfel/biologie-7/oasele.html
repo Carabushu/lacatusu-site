@@ -446,65 +446,54 @@ arata(false);
 <p><strong>Scheletul</strong> înseamnă așezarea oaselor în corp, în poziția lor naturală. Se împarte după regiunile corpului:</p>
 <div class="cards"><div><b>Scheletul capului (craniul)</b><strong>cutia craniană</strong> (frontal, parietale, temporale, occipital) protejează encefalul; <strong>oasele feței</strong> (maxilă, <strong>mandibulă</strong>, nazale, zigomatice) protejează organele capului. Mandibula e singurul os <strong>mobil</strong> al craniului.</div><div><b>Scheletul trunchiului</b><strong>coloana vertebrală</strong> (33–34 de vertebre, în 5 regiuni: cervicală, toracală, lombară, sacrală, coccigiană), <strong>coastele</strong> și <strong>sternul</strong>. Vertebrele toracale, coastele și sternul formează <strong>cutia toracică</strong>.</div><div><b>Scheletul membrului superior</b><strong>centura scapulară</strong> (omoplat, claviculă) îl leagă de trunchi; apoi <strong>humerusul</strong> (brațul), <strong>radiusul și ulna/cubitusul</strong> (antebrațul), <strong>carpiene, metacarpiene, falange</strong> (mâna).</div><div><b>Scheletul membrului inferior</b><strong>centura pelviană</strong> (ilion, ischion, pubis) îl leagă de trunchi; apoi <strong>femurul</strong> (coapsa, cel mai lung os), <strong>tibia și fibula/peroneul</strong> (gamba), <strong>tarsiene, metatarsiene, falange</strong> (piciorul). Calcaneul e osul călcâiului.</div></div>
 
-<div class="lab" id="lab-schelet">
-<h3>Laborator: scheletul pe care îl atingi</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește osul</button></div>
-<div class="grid">
-<svg viewBox="0 0 240 470" role="img" aria-label="Schelet uman văzut din față; fiecare os sau grup de oase se poate atinge">
-<g class="oase" fill="#fdf6ec" stroke="#8a6d4b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></g>
-</svg>
-<div>
-<div class="out" aria-live="polite"></div>
-<p class="scor" style="font-size:14px;color:var(--mute);margin:8px 0 0"></p>
+<div class="lab" id="lab-schelet3d">
+<h3>Laborator 3D: scheletul pe regiuni</h3>
 </div>
-</div>
-<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Desen simplificat, din față: omoplatul este de fapt în spate, de aceea apare mai palid. Oasele din același grup (de exemplu coastele) se aprind împreună.</p>
-</div>
-<script>
-{
-const lab = document.getElementById('lab-schelet'), g = lab.querySelector('.oase'), out = lab.querySelector('.out'), sc = lab.querySelector('.scor');
-// fiecare os: [id, nume, tip, regiune, rol, desene (svg)]
-const mir = s => s.replace(/([ML]|C|Q|A)?\s*(\d+(?:\.\d+)?)[ ,](\d+(?:\.\d+)?)/g, (m, c, x, y) => (c || ' ') + (240 - x) + ' ' + y);
-const both = d => `<path d="${d}"/><path d="${mir(d)}"/>`;
-const B = [
- ['craniu', 'cutia craniană (frontal, parietale, temporale)', 'oase late', 'scheletul capului', 'Protejează <b>encefalul</b>. Frontalul e în frunte; parietalele sunt sus, pe laterale. Frontalul are în interior o cavitate cu aer (sinus).', '<path d="M120 8 C92 8 84 30 86 50 C87 60 90 66 94 70 L146 70 C150 66 153 60 154 50 C156 30 148 8 120 8Z"/><path d="M98 44 C104 40 112 40 116 46 M124 46 C128 40 136 40 142 44" fill="none"/>'],
- ['fata', 'oasele feței (maxilă, nazale, zigomatice)', 'oase mici, de forme diferite', 'scheletul capului', 'Protejează organele capului: ochii stau în <b>orbite</b>, iar maxila (falca de sus) poartă dinții de sus.', '<path d="M96 70 L144 70 L140 84 L100 84Z"/><circle cx="108" cy="58" r="7" fill="#e9dcc6"/><circle cx="132" cy="58" r="7" fill="#e9dcc6"/><path d="M120 62 L116 72 L124 72Z" fill="#e9dcc6"/>'],
- ['mandibula', 'mandibula', 'os de formă neregulată', 'scheletul capului', 'Falca de jos: singurul <b>os mobil</b> al craniului. Fără ea n-ai putea mesteca sau vorbi.', '<path d="M100 84 L140 84 L138 96 C132 104 108 104 102 96Z"/>'],
- ['cervicale', 'vertebrele cervicale', 'oase scurte', 'scheletul trunchiului (coloana)', 'Cele 7 vertebre ale gâtului. Prima poartă craniul: aici e <b>pârghia de ordinul I</b> care îți ține capul în echilibru.', '<rect x="114" y="104" width="12" height="7" rx="2"/><rect x="114" y="113" width="12" height="7" rx="2"/><rect x="114" y="122" width="12" height="6" rx="2"/>'],
- ['clavicula', 'clavicula', 'os lung', 'centura scapulară', 'Leagă sternul de umăr. Împreună cu omoplatul formează <b>centura scapulară</b>, care prinde membrul superior de trunchi.', both('M118 132 C104 126 92 128 78 132')],
- ['omoplat', 'omoplatul', 'os lat', 'centura scapulară', 'Os lat, în spate (aici e desenat palid). Pe el se prind mulți mușchi ai umărului. Cu humerusul formează <b>articulația umărului</b>.', both('M80 138 L100 136 L98 176 Z').replace(/<path/g, '<path opacity=".5"')],
- ['stern', 'sternul', 'os lat', 'scheletul trunchiului', 'Osul plat din mijlocul pieptului. Coastele se prind de el: împreună cu vertebrele toracale formează <b>cutia toracică</b>.', '<path d="M115 136 L125 136 L126 190 L120 198 L114 190Z"/>'],
- ['coaste', 'coastele', 'oase late (curbate)', 'scheletul trunchiului', 'Douăsprezece perechi. Cu sternul și vertebrele toracale formează <b>cutia toracică</b>, care apără inima și plămânii.', [0, 1, 2, 3, 4, 5].map(i => both(`M114 ${142 + i * 10} C${96 - i} ${136 + i * 10} ${84 - i} ${150 + i * 11} ${92 + i} ${164 + i * 10}`)).join('').replace(/<path/g, '<path fill="none" stroke-width="4"')],
- ['lombare', 'vertebrele lombare', 'oase scurte', 'scheletul trunchiului (coloana)', 'Cele 5 vertebre ale taliei, cele mai mari, pentru că poartă greutatea corpului. Între vertebre sunt <b>discuri intervertebrale</b> (articulații semimobile).', '<rect x="113" y="206" width="14" height="9" rx="2"/><rect x="113" y="217" width="14" height="9" rx="2"/><rect x="113" y="228" width="14" height="9" rx="2"/>'],
- ['bazin', 'bazinul (ilion, ischion, pubis)', 'oase late', 'centura pelviană', 'Ilionul, ischionul și pubisul formează <b>centura pelviană</b>, care leagă membrele inferioare de trunchi și adăpostește organe digestive, excretoare și reproducătoare.', both('M112 240 C100 236 84 236 80 248 C78 262 88 274 100 280 L112 282 C110 270 112 256 112 240Z')],
- ['sacrum', 'sacrumul și coccisul', 'oase sudate', 'scheletul trunchiului (coloana)', 'Vertebrele sacrale (5) sunt sudate în <b>sacrum</b>; ultimele 4–5 formează <b>coccisul</b>, „coada” rămasă.', '<path d="M113 240 L127 240 L124 272 L120 280 L116 272Z"/>'],
- ['humerus', 'humerusul', 'os lung', 'membrul superior: brațul', 'Osul <b>brațului</b>, exemplul clasic de os lung. Sus formează umărul, jos cotul.', both('M78 140 L66 222').replace(/<path/g, '<path stroke="#c8a77d" stroke-width="10"')],
- ['antebrat', 'radiusul și ulna (cubitusul)', 'oase lungi', 'membrul superior: antebrațul', 'Două oase lungi, paralele. Radiusul e pe partea degetului mare și se poate roti în jurul ulnei: așa întorci palma.', both('M64 228 L52 302 M70 228 L62 304').replace(/<path/g, '<path stroke="#c8a77d" stroke-width="6"')],
- ['carpiene', 'oasele carpiene', 'oase scurte', 'membrul superior: mâna', '8 oase mici, scurte, la încheietura mâinii. Datorită lor încheietura e foarte mobilă.', both('M50 308 L64 308 L64 318 L48 318Z')],
- ['degetemana', 'metacarpienele și falangele', 'oase lungi (mici)', 'membrul superior: mâna', 'Metacarpienele formează palma, falangele formează degetele (degetul mare are 2, celelalte câte 3).', both('M48 320 L42 346 M53 320 L50 350 M58 320 L58 351 M63 320 L65 347 M66 314 L76 334').replace(/<path/g, '<path fill="none" stroke-width="3"')],
- ['femur', 'femurul', 'os lung', 'membrul inferior: coapsa', 'Osul <b>coapsei</b>, <b>cel mai lung os</b> din corp (cam un sfert din înălțimea ta). Sus intră în bazin, jos formează genunchiul.', both('M104 282 L102 372').replace(/<path/g, '<path stroke="#c8a77d" stroke-width="12"')],
- ['rotula', 'rotula (patela)', 'os mic, scurt', 'membrul inferior: genunchiul', 'Os mic în fața genunchiului, prins în tendonul mușchiului cvadriceps. Apără articulația genunchiului.', '<circle cx="103" cy="380" r="6"/><circle cx="137" cy="380" r="6"/>'],
- ['tibie', 'tibia', 'os lung', 'membrul inferior: gamba', 'Osul gros al <b>gambei</b>, în față (îl simți sub piele, pe „fluierul piciorului”).', both('M102 390 L104 446').replace(/<path/g, '<path stroke="#c8a77d" stroke-width="9"')],
- ['fibula', 'fibula (peroneul)', 'os lung', 'membrul inferior: gamba', 'Osul subțire al gambei, pe partea din afară, lângă tibie.', both('M90 390 L94 444').replace(/<path/g, '<path stroke="#c8a77d" stroke-width="4"')],
- ['tarsiene', 'oasele tarsiene (cu calcaneul)', 'oase scurte', 'membrul inferior: piciorul', '7 oase scurte ale gleznei și călcâiului. <b>Calcaneul</b> e osul călcâiului, cel mai mare dintre ele.', both('M94 448 L110 448 L110 458 L94 458Z')],
- ['degetepicior', 'metatarsienele și falangele', 'oase lungi (mici)', 'membrul inferior: piciorul', 'Metatarsienele formează talpa, falangele formează degetele. Când te ridici pe vârfuri, sprijinul e aici: <b>pârghie de ordinul II</b>.', both('M96 458 L84 466 M101 458 L92 468 M106 458 L100 468').replace(/<path/g, '<path fill="none" stroke-width="3"')]
-];
-g.innerHTML = B.map(b => `<g class="zone" data-id="${b[0]}" tabindex="0" role="button" aria-label="${b[1]}">${b[5]}</g>`).join('');
-const info = b => `<b style="font-size:17px">${b[1]}</b><br>Tip: <b>${b[2]}</b> · ${b[3]}<br>${b[4]}`;
-const light = id => g.querySelectorAll('.zone').forEach(z => z.querySelectorAll('*').forEach(e => { e.style.fill = z.dataset.id === id && e.getAttribute('fill') !== 'none' ? '#f4a261' : ''; e.style.stroke = z.dataset.id === id ? '#c1121f' : ''; }));
-let mode = 'ex', goal = null, round = 0, score = 0, first = true;
-const Q = [['femur', 'cel mai lung os din corp'], ['mandibula', 'singurul os mobil al craniului'], ['humerus', 'osul brațului'], ['stern', 'osul din mijlocul pieptului, de care se prind coastele'], ['omoplat', 'un os lat al centurii scapulare'], ['carpiene', 'oasele scurte de la încheietura mâinii'], ['tibie', 'osul gros al gambei'], ['bazin', 'oasele centurii pelviene'], ['clavicula', 'osul care leagă sternul de umăr'], ['lombare', 'vertebrele care poartă cea mai mare greutate']];
-let order = [];
-const ask = () => { if (round >= 6) { out.innerHTML = `<b>Gata! ${score} din 6 din prima încercare.</b> Apasă din nou „Provocare” pentru alte oase.`; goal = null; return; } goal = order[round]; out.innerHTML = `<b>Osul ${round + 1} din 6:</b> atinge <b>${goal[1]}</b>.`; };
-const pick = id => { const b = B.find(x => x[0] === id); light(id);
-  if (mode === 'ex' || !goal) { out.innerHTML = info(b); return; }
-  if (id === goal[0]) { if (first) score++; first = true; out.innerHTML = '<span style="color:var(--good)">✔ Corect!</span> ' + info(b); round++; sc.textContent = `Scor: ${score}`; setTimeout(ask, 2200); }
-  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Ai atins: ${b[1]}.</span> Caută <b>${goal[1]}</b>.`; } };
-g.querySelectorAll('.zone').forEach(z => { z.addEventListener('click', () => pick(z.dataset.id)); z.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(z.dataset.id); } }); });
-lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m; lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); light(null); sc.textContent = '';
-  if (mode === 'joc') { order = Q.slice().sort(() => Math.random() - 0.5); round = 0; score = 0; first = true; ask(); } else out.innerHTML = 'Atinge un os ca să afli cum se numește, ce tip de os este și la ce folosește.'; }));
-out.innerHTML = 'Atinge un os ca să afli cum se numește, ce tip de os este și la ce folosește.';
-}
+<script type="module">
+import { organ3d } from '../organ3d.js';
+organ3d(document.getElementById('lab-schelet3d'), {
+  glb: './modele3d/schelet.glb',
+  eticheta: 'Model 3D al scheletului uman întreg, cu oasele colorate pe regiuni: cap, coloană, cutia toracică, centuri și membre',
+  aspect: '4/5', distanta: 24, vedere: [0.05, -0.3],
+  parti: [
+    { id: 'craniu', grup: 'Capul', nume: 'cutia craniană (frontal, parietale, temporale, occipital)', culoare: '#ead9b8', text: '<b>Tip:</b> oase late · scheletul capului.<br>Protejează <b>encefalul</b>. Frontalul e în frunte; parietalele sunt sus, pe laterale. Frontalul are în interior o cavitate cu aer (sinus).' },
+    { id: 'fata', grup: 'Capul', nume: 'oasele feței (maxilă, nazale, zigomatice)', culoare: '#ead9b8', text: '<b>Tip:</b> oase mici, de forme diferite · scheletul capului.<br>Protejează organele capului: ochii stau în <b>orbite</b>, iar maxila (falca de sus) poartă dinții de sus.' },
+    { id: 'mandibula', grup: 'Capul', nume: 'mandibula', culoare: '#ead9b8', text: '<b>Tip:</b> os de formă neregulată · scheletul capului.<br>Falca de jos: singurul <b>os mobil</b> al craniului. Fără ea n-ai putea mesteca sau vorbi.' },
+    { id: 'cervicale', grup: 'Coloana vertebrală', nume: 'vertebrele cervicale', culoare: '#d9b77a', text: '<b>Tip:</b> oase scurte · scheletul trunchiului (coloana).<br>Cele 7 vertebre ale gâtului. Prima poartă craniul: aici e <b>pârghia de ordinul I</b> care îți ține capul în echilibru.' },
+    { id: 'toracale', grup: 'Coloana vertebrală', nume: 'vertebrele toracale', culoare: '#d9b77a', text: '<b>Tip:</b> oase scurte · scheletul trunchiului (coloana).<br>Cele 12 vertebre ale spatelui, de care se prind <b>coastele</b>. Împreună cu coastele și sternul formează <b>cutia toracică</b>.' },
+    { id: 'lombare', grup: 'Coloana vertebrală', nume: 'vertebrele lombare', culoare: '#d9b77a', text: '<b>Tip:</b> oase scurte · scheletul trunchiului (coloana).<br>Cele 5 vertebre ale taliei, cele mai mari, pentru că poartă greutatea corpului. Între vertebre sunt <b>discuri intervertebrale</b> (articulații semimobile).' },
+    { id: 'sacrum', grup: 'Coloana vertebrală', nume: 'sacrumul și coccisul', culoare: '#d9b77a', text: '<b>Tip:</b> oase sudate · scheletul trunchiului (coloana).<br>Vertebrele sacrale (5) sunt sudate în <b>sacrum</b>; ultimele 4–5 formează <b>coccisul</b>, „coada” rămasă.' },
+    { id: 'coaste', grup: 'Cutia toracică', nume: 'coastele', culoare: '#bcd0e3', text: '<b>Tip:</b> oase late (curbate) · scheletul trunchiului.<br>Douăsprezece perechi. Cu sternul și vertebrele toracale formează <b>cutia toracică</b>, care apără inima și plămânii.' },
+    { id: 'stern', grup: 'Cutia toracică', nume: 'sternul', culoare: '#bcd0e3', text: '<b>Tip:</b> os lat · scheletul trunchiului.<br>Osul plat din mijlocul pieptului. Coastele se prind de el: împreună cu vertebrele toracale formează <b>cutia toracică</b>.' },
+    { id: 'clavicula', grup: 'Centura scapulară', nume: 'clavicula', culoare: '#eaa98c', text: '<b>Tip:</b> os lung · centura scapulară.<br>Leagă sternul de umăr. Împreună cu omoplatul formează <b>centura scapulară</b>, care prinde membrul superior de trunchi.' },
+    { id: 'omoplat', grup: 'Centura scapulară', nume: 'omoplatul', culoare: '#eaa98c', text: '<b>Tip:</b> os lat · centura scapulară.<br>Os lat, în spate (aici e desenat palid). Pe el se prind mulți mușchi ai umărului. Cu humerusul formează <b>articulația umărului</b>.' },
+    { id: 'bazin', grup: 'Centura pelviană', nume: 'bazinul (ilion, ischion, pubis)', culoare: '#e7a6c6', text: '<b>Tip:</b> oase late · centura pelviană.<br>Ilionul, ischionul și pubisul formează <b>centura pelviană</b>, care leagă membrele inferioare de trunchi și adăpostește organe digestive, excretoare și reproducătoare.' },
+    { id: 'humerus', grup: 'Membrul superior', nume: 'humerusul', culoare: '#c6d98a', text: '<b>Tip:</b> os lung · membrul superior: brațul.<br>Osul <b>brațului</b>, exemplul clasic de os lung. Sus formează umărul, jos cotul.' },
+    { id: 'antebrat', grup: 'Membrul superior', nume: 'radiusul și ulna (cubitusul)', culoare: '#c6d98a', text: '<b>Tip:</b> oase lungi · membrul superior: antebrațul.<br>Două oase lungi, paralele. Radiusul e pe partea degetului mare și se poate roti în jurul ulnei: așa întorci palma.' },
+    { id: 'carpiene', grup: 'Membrul superior', nume: 'oasele carpiene', culoare: '#c6d98a', text: '<b>Tip:</b> oase scurte · membrul superior: mâna.<br>8 oase mici, scurte, la încheietura mâinii. Datorită lor încheietura e foarte mobilă.' },
+    { id: 'degetemana', grup: 'Membrul superior', nume: 'metacarpienele și falangele', culoare: '#c6d98a', text: '<b>Tip:</b> oase lungi (mici) · membrul superior: mâna.<br>Metacarpienele formează palma, falangele formează degetele (degetul mare are 2, celelalte câte 3).' },
+    { id: 'femur', grup: 'Membrul inferior', nume: 'femurul', culoare: '#8fd1c4', text: '<b>Tip:</b> os lung · membrul inferior: coapsa.<br>Osul <b>coapsei</b>, <b>cel mai lung os</b> din corp (cam un sfert din înălțimea ta). Sus intră în bazin, jos formează genunchiul.' },
+    { id: 'rotula', grup: 'Membrul inferior', nume: 'rotula (patela)', culoare: '#8fd1c4', text: '<b>Tip:</b> os mic, scurt · membrul inferior: genunchiul.<br>Os mic în fața genunchiului, prins în tendonul mușchiului cvadriceps. Apără articulația genunchiului.' },
+    { id: 'tibia', grup: 'Membrul inferior', nume: 'tibia', culoare: '#8fd1c4', text: '<b>Tip:</b> os lung · membrul inferior: gamba.<br>Osul gros al <b>gambei</b>, în față (îl simți sub piele, pe „fluierul piciorului”).' },
+    { id: 'fibula', grup: 'Membrul inferior', nume: 'fibula (peroneul)', culoare: '#8fd1c4', text: '<b>Tip:</b> os lung · membrul inferior: gamba.<br>Osul subțire al gambei, pe partea din afară, lângă tibie.' },
+    { id: 'tarsiene', grup: 'Membrul inferior', nume: 'oasele tarsiene (cu calcaneul)', culoare: '#8fd1c4', text: '<b>Tip:</b> oase scurte · membrul inferior: piciorul.<br>7 oase scurte ale gleznei și călcâiului. <b>Calcaneul</b> e osul călcâiului, cel mai mare dintre ele.' },
+    { id: 'degetepicior', grup: 'Membrul inferior', nume: 'metatarsienele și falangele', culoare: '#8fd1c4', text: '<b>Tip:</b> oase lungi (mici) · membrul inferior: piciorul.<br>Metatarsienele formează talpa, falangele formează degetele. Când te ridici pe vârfuri, sprijinul e aici: <b>pârghie de ordinul II</b>.' },
+  ],
+  runda: 6,
+  provocari: [
+    { q: 'Atinge <b>cel mai lung os din corp</b>.', ok: ['femur'], e: '<b>Femurul</b>: Osul <b>coapsei</b>, <b>cel mai lung os</b> din corp (cam un sfert din înălțimea ta). Sus intră în bazin, jos formează genunchiul.' },
+    { q: 'Atinge <b>singurul os mobil al craniului</b>.', ok: ['mandibula'], e: '<b>Mandibula</b>: Falca de jos: singurul <b>os mobil</b> al craniului. Fără ea n-ai putea mesteca sau vorbi.' },
+    { q: 'Atinge <b>osul brațului</b>.', ok: ['humerus'], e: '<b>Humerusul</b>: Osul <b>brațului</b>, exemplul clasic de os lung. Sus formează umărul, jos cotul.' },
+    { q: 'Atinge <b>osul din mijlocul pieptului, de care se prind coastele</b>.', ok: ['stern'], e: '<b>Sternul</b>: Osul plat din mijlocul pieptului. Coastele se prind de el: împreună cu vertebrele toracale formează <b>cutia toracică</b>.' },
+    { q: 'Atinge <b>un os lat al centurii scapulare</b>.', ok: ['omoplat'], e: '<b>Omoplatul</b>: Os lat, în spate (aici e desenat palid). Pe el se prind mulți mușchi ai umărului. Cu humerusul formează <b>articulația umărului</b>.' },
+    { q: 'Atinge <b>oasele scurte de la încheietura mâinii</b>.', ok: ['carpiene'], e: '<b>Oasele carpiene</b>: 8 oase mici, scurte, la încheietura mâinii. Datorită lor încheietura e foarte mobilă.' },
+    { q: 'Atinge <b>osul gros al gambei</b>.', ok: ['tibia'], e: '<b>Tibia</b>: Osul gros al <b>gambei</b>, în față (îl simți sub piele, pe „fluierul piciorului”).' },
+    { q: 'Atinge <b>oasele centurii pelviene</b>.', ok: ['bazin'], e: '<b>Bazinul (ilion, ischion, pubis)</b>: Ilionul, ischionul și pubisul formează <b>centura pelviană</b>, care leagă membrele inferioare de trunchi și adăpostește organe digestive, excretoare și reproducătoare.' },
+    { q: 'Atinge <b>osul care leagă sternul de umăr</b>.', ok: ['clavicula'], e: '<b>Clavicula</b>: Leagă sternul de umăr. Împreună cu omoplatul formează <b>centura scapulară</b>, care prinde membrul superior de trunchi.' },
+    { q: 'Atinge <b>vertebrele care poartă cea mai mare greutate</b>.', ok: ['lombare'], e: '<b>Vertebrele lombare</b>: Cele 5 vertebre ale taliei, cele mai mari, pentru că poartă greutatea corpului. Între vertebre sunt <b>discuri intervertebrale</b> (articulații semimobile).' },
+  ],
+  nota: 'Trage peste model ca să-l rotești; atinge un os sau o grupă de oase (colorate pe regiuni). Oasele de pe ambele părți ale corpului fac parte din aceeași grupă. Model real, simplificat; coccisul nu apare în model, iar cartilajele lipsesc.',
+});
 </script>
 
 
@@ -562,6 +551,7 @@ out.innerHTML = 'Atinge un os ca să afli cum se numește, ce tip de os este și
 <li><a href="https://bionumbers.hms.harvard.edu/bionumber.aspx?id=107236">Percent of skeleton out of total body weight</a> (BioNumbers, Harvard): scheletul ≈ 14,8% din greutatea corpului (Mitchell și colab., 1945).</li>
 <li><a href="https://en.wikipedia.org/wiki/Pe%C8%99tera_cu_Oase">Peștera cu Oase</a> (Wikipedia, în engleză): descoperită în 2002 lângă Anina; mandibula Oase 1, cam 40 000 de ani; strămoș neanderthalian apropiat.</li>
 <li><a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure">Bone Structure</a> (OpenStax, Anatomy and Physiology 2e): țesutul compact cu lame în cercuri în jurul canalelor cu vase și nervi, țesutul spongios cu măduvă roșie, celulele osoase din cămăruțe. <a href="https://en.wikipedia.org/wiki/Osteon">Osteon</a> (Wikipedia): diametrul de câteva zecimi de milimetru.</li>
+<li><a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html">BodyParts3D</a> (© The Database Center for Life Science, licență CC BY 4.0): sursa modelului 3D al scheletului; oasele au fost alese, grupate, simplificate și colorate de noi.</li>
 </ul>
 </article>
 

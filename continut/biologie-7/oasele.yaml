@@ -127,7 +127,7 @@ sectiuni:
     **Scheletul membrului inferior** **centura pelviană** (ilion, ischion, pubis) îl leagă de trunchi; apoi **femurul** (coapsa, cel mai lung os), **tibia și fibula/peroneul** (gamba), **tarsiene, metatarsiene, falange** (piciorul). Calcaneul e osul călcâiului.
     :::
 
-    [[lab schelet]]
+    [[lab schelet3d]]
 
     :::test
     Scheletul reprezintă cam **20%** din greutatea corpului. Folosește această cifră în probleme.
@@ -180,6 +180,7 @@ surse:
 - "[Percent of skeleton out of total body weight](https://bionumbers.hms.harvard.edu/bionumber.aspx?id=107236) (BioNumbers, Harvard): scheletul ≈ 14,8% din greutatea corpului (Mitchell și colab., 1945)."
 - "[Peștera cu Oase](https://en.wikipedia.org/wiki/Pe%C8%99tera_cu_Oase) (Wikipedia, în engleză): descoperită în 2002 lângă Anina; mandibula Oase 1, cam 40 000 de ani; strămoș neanderthalian apropiat."
 - "[Bone Structure](https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure) (OpenStax, Anatomy and Physiology 2e): țesutul compact cu lame în cercuri în jurul canalelor cu vase și nervi, țesutul spongios cu măduvă roșie, celulele osoase din cămăruțe. [Osteon](https://en.wikipedia.org/wiki/Osteon) (Wikipedia): diametrul de câteva zecimi de milimetru."
+- "[BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html) (© The Database Center for Life Science, licență CC BY 4.0): sursa modelului 3D al scheletului; oasele au fost alese, grupate, simplificate și colorate de noi."
 linkuri_subsol:
 - [glandele.html, "Unitatea anterioară: Recapitulare, glandele endocrine"]
 - [muschii.html, "Lecția următoare: Sistemul muscular la om"]
