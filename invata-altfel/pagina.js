@@ -253,7 +253,7 @@ const norm = s => s.normalize('NFKC').replace(/\s+/g, '');
 const cuvant = s => s.normalize('NFC').toLowerCase().replace(/[ş]/g, 'ș').replace(/[ţ]/g, 'ț').replace(/[’`´]/g, "'")
   .replace(/[.,;:!?„”"«»()]/g, ' ').replace(/\s+/g, ' ').trim();
 const faraDiacritice = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-const eFormula = a => /\d/.test(a) || /\p{Lu}.*\p{Lu}/u.test(a);  // Na2S, NaCl: literele mari contează
+const eFormula = a => !/\s/.test(a) && (/\d/.test(a) || /\p{Lu}.*\p{Lu}/u.test(a));  // Na2S, NaCl: literele mari contează
 const numar = s => {
   let t = s.trim().replace(/\s+/g, '');
   if (/^-?\d{1,3}(\.\d{3})+$/.test(t)) t = t.replace(/\./g, '');  // 5.000 = cinci mii
@@ -274,7 +274,7 @@ document.querySelectorAll('.randul').forEach(box => {
     if (eNum) {
       const v = numar(inp.value), a = numar(ok);
       if (isNaN(v)) { spune('Scrie doar numărul (cu virgulă, dacă e nevoie), fără unitate.', 'gresit'); return; }
-      bine = Math.abs(v - a) <= (box.dataset.tol ? +box.dataset.tol : Math.max(1e-9, Math.abs(a) * 0.005));
+      bine = Math.abs(v - a) <= (box.dataset.tol ? +box.dataset.tol : 1e-9);
     } else {
       // mai multe răspunsuri bune, despărțite de „ / ”
       for (const a of ok.split(' / ')) {

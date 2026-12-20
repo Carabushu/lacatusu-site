@@ -62,10 +62,20 @@ sectiuni:
 
     [[lab productie]]
 
-    :::box Exemplu rezolvat (ca la test)
+    :::rezolvat Exemplu rezolvat (ca la test)
     **Cerința:** Pe baza tabelului producției industriale (1929 = 100), precizează o asemănare între evoluția a două state și explic-o.
+    - Compari două rânduri: **SUA** (100 → 54 în 1932) și **Germania** (100 → 58 în 1932).
+    - Asemănarea: au avut **cea mai mare scădere**.
+    - **Explicația:** criza a pornit din SUA, iar economia Germaniei depindea de împrumuturile americane, retrase după crah.
 
-    **Rezolvare:** Compari două rânduri: **SUA** (100 → 54 în 1932) și **Germania** (100 → 58 în 1932) au avut cea mai mare scădere. **Explicația:** criza a pornit din SUA, iar economia Germaniei depindea de împrumuturile americane, retrase după crah. Răspunsul are deci trei părți: cele două state, asemănarea, argumentul.
+    Răspunsul are deci trei părți: cele două state, asemănarea, argumentul.
+    :::
+
+    :::randul Rândul tău: cât a scăzut producția
+    În SUA, producția industrială a scăzut de la 100 (în 1929) la 54 (în 1932). Cu câte procente a scăzut?
+    raspuns: 46 | %
+    indiciu: Pornești de la 100: diferența dintre 100 și 54 e chiar procentul.
+    rezolvare: 100 − 54 = **46%**: aproape jumătate din producție a dispărut în trei ani.
     :::
 - id: solutii
   titlu: "Cum s-a ieșit din criză"

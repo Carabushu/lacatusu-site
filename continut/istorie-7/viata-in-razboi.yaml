@@ -98,10 +98,18 @@ sectiuni:
 
     Prin aceste măsuri, ocupanții voiau să-i descurajeze pe cei care li se opuneau. **Rețelele de rezistență** aruncau în aer căi ferate și poduri și atacau trupele Axei.
 
-    :::box Exemplu rezolvat (ca la test)
+    :::rezolvat Exemplu rezolvat (ca la test)
     **Cerința:** Pe baza sursei: „Încă din 1942, dintre cei 600 000 de muncitori ai concernului german Reichswerke, 80–90% erau muncitori străini sau prizonieri de război.” Explicați de ce Germania folosea muncitori străini.
+    - Bărbații germani erau mobilizați în armată.
+    - Fabricile de armament aveau nevoie de **forță de muncă**.
+    - Germania a adus, de multe ori cu forța, muncitori din țările ocupate și prizonieri de război: asta era **munca forțată**.
+    :::
 
-    **Rezolvare:** Bărbații germani erau mobilizați în armată, iar fabricile de armament aveau nevoie de **forță de muncă**. Germania a adus, de multe ori cu forța, muncitori din țările ocupate și prizonieri de război: asta era **munca forțată**.
+    :::randul Rândul tău: câți muncitori străini
+    Din cei 600 000 de muncitori ai concernului, cel puțin **80%** erau străini sau prizonieri. Câți muncitori înseamnă asta?
+    raspuns: 480000 | de muncitori
+    indiciu: 80% din 600 000 = 600 000 × 80 : 100.
+    rezolvare: 600 000 × 80 : 100 = **480 000** de muncitori (și până la 540 000, dacă erau 90%).
     :::
 - id: romania
   titlu: "Războiul ajunge la București"
