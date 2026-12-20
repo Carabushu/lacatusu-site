@@ -89,10 +89,17 @@ sectiuni:
     - Pornești de la un **triunghi isoscel** (nedreptunghic) și construiești simetricul vârfului opus bazei față de bază.
     :::
 
-    :::box Exemplu rezolvat: pavele în formă de romb
+    :::rezolvat Exemplu rezolvat: pavele în formă de romb
     O curte este pavată cu pavele identice în formă de romb, așezate câte trei în jurul unui punct P, fără goluri. Cât măsoară unghiul fiecărui romb din P?
+    - Cele trei unghiuri congruente din jurul lui P acoperă un unghi complet: 3 · x = 360°, deci **x = 120°**.
+    - Celălalt unghi al fiecărui romb (alăturat) are 180° − 120° = **60°**.
+    :::
 
-    **Rezolvare.** Cele trei unghiuri congruente din jurul lui P acoperă un unghi complet: 3 · x = 360°, deci **x = 120°**. Celălalt unghi al fiecărui romb are 180° − 120° = 60°.
+    :::randul Rândul tău: unghiurile rombului
+    Un unghi al unui romb are **70°**. Câte grade are unghiul alăturat lui?
+    raspuns: 110 | °
+    indiciu: Rombul e un paralelogram: unghiurile alăturate sunt suplementare.
+    rezolvare: 180° − 70° = **110°**.
     :::
 
     [[mini]]

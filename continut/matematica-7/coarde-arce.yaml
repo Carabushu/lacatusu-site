@@ -91,10 +91,18 @@ sectiuni:
 
     De aici răspunsul la întrebarea din titlu: când tai pizza prin centru, cu toate unghiurile la centru egale, **arcele de crustă sunt egale**, deci și **coardele** care le unesc capetele sunt egale: feliile sunt triunghiuri „rotunjite” congruente.
 
-    :::box Exemplu rezolvat: coarde egale cu raza
+    :::rezolvat Exemplu rezolvat: coarde egale cu raza
     Pe un cerc de centru O și rază 4 cm se iau punctele A, B, C, D, în această ordine, cu AB = BC = CD = 4 cm. Arată că A, O, D sunt coliniare.
+    - Triunghiurile AOB, BOC, COD au toate laturile de 4 cm (două raze și o coardă), deci sunt **echilaterale**.
+    - Fiecare unghi la centru are deci **60°**.
+    - ∢AOD = 60° + 60° + 60° = **180°**, deci A, O, D sunt coliniare (AD este diametru).
+    :::
 
-    **Rezolvare.** Triunghiurile AOB, BOC, COD au toate laturile de 4 cm, deci sunt **echilaterale**: fiecare unghi la centru are 60°. ∢AOD = 60° + 60° + 60° = **180°**, deci A, O, D sunt coliniare (AD este diametru).
+    :::randul Rândul tău: coarda cât raza
+    Într-un cerc de centru O, coarda AB are lungimea egală cu raza. Câte grade are unghiul la centru ∢AOB?
+    raspuns: 60 | °
+    indiciu: Ce fel de triunghi este AOB, dacă OA, OB și AB sunt egale?
+    rezolvare: △AOB are toate laturile egale, deci e echilateral: **∢AOB = 60°**.
     :::
 
     [[mini]]

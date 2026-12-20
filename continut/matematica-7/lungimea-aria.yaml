@@ -75,10 +75,18 @@ sectiuni:
 
     Atenție la **unități**: lungimea se dă în cm, aria în **cm²**. Și atenție la **pătrat**: dacă dublezi raza, lungimea cercului se dublează, dar aria se face de **4 ori** mai mare.
 
-    :::box Exemplu rezolvat: două sectoare
+    :::rezolvat Exemplu rezolvat: două sectoare
     Pe un cerc de centru O și rază 6 cm sunt A, B, C, în această ordine, cu ∢AOB = 120° și ◠BC = 90°. Află aria sectorului AOB (arcul mic AB) și aria sectorului corespunzător arcului mic AC.
+    - Aria sectorului de n°: π · r² · n : 360. Aici r² = 36.
+    - A₁ = π · 36 · 120 : 360 = **12π cm²**.
+    - Arcul mic AC = 360° − 120° − 90° = 150°, deci A₂ = π · 36 · 150 : 360 = **15π cm²**.
+    :::
 
-    **Rezolvare.** A₁ = π · 36 · 120 : 360 = **12π cm²**. Arcul mic AC = 360° − 120° − 90° = 150°, deci A₂ = π · 36 · 150 : 360 = **15π cm²**.
+    :::randul Rândul tău: aria discului
+    Aria unui disc cu raza de **3 cm** se scrie k · π cm². Cât este k?
+    raspuns: 9
+    indiciu: Aria discului este π · r².
+    rezolvare: A = π · 3² = **9π cm²**, deci k = 9.
     :::
 
     [[lab sector]]

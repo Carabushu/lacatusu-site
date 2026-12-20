@@ -118,10 +118,18 @@ sectiuni:
   titlu: "Probleme ca la test"
   toc: Probleme
   md: |
-    :::box Exemplu rezolvat: tangente perpendiculare
+    :::rezolvat Exemplu rezolvat: tangente perpendiculare
     Tangentele din M la un cerc de centru O formează un unghi de 90°, iar OM = 6√2 cm. Află raza.
+    - Fie A, B punctele de tangență. ∢OAM = ∢OBM = 90° (raza ⊥ tangenta) și ∢AMB = 90°, deci OAMB este **dreptunghi**.
+    - Cum OA = OB (raze), dreptunghiul este **pătrat**, cu diagonala OM = 6√2 cm.
+    - Diagonala pătratului este latura · √2, deci **r = OA = 6 cm**.
+    :::
 
-    **Rezolvare.** Fie A, B punctele de tangență. ∢OAM = ∢OBM = ∢AMB = 90°, deci OAMB este dreptunghi; cum OA = OB, este **pătrat**, cu diagonala OM = 6√2 cm. Diagonala pătratului este latura · √2, deci **r = OA = 6 cm**.
+    :::randul Rândul tău: tangentele egale
+    Din punctul M se duc tangentele MA și MB la un cerc. Dacă MA = **5 cm**, cât are MB?
+    raspuns: 5 | cm
+    indiciu: Ce știi despre segmentele tangente duse dintr-un punct exterior?
+    rezolvare: Segmentele tangente duse dintr-un punct exterior sunt congruente: **MB = MA = 5 cm**.
     :::
 
     :::box Exemplu rezolvat: perimetrul din tangente

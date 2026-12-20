@@ -97,12 +97,20 @@ sectiuni:
   titlu: "Probleme ca la test"
   toc: Probleme
   md: |
-    :::box Exemplu rezolvat: unghi la centru din unghi înscris
+    :::rezolvat Exemplu rezolvat: unghi la centru din unghi înscris
     A, B, C sunt pe cerc și ∢ACB = 64°. Află ∢AOB. Apoi, dacă ◠BC = 50°, află ∢BOC și ∢BAC (cu A pe arcul mare BC).
-
-    **Rezolvare.** ◠AB = 2 · 64° = 128°, deci **∢AOB = 128°**. ∢BOC = ◠BC = **50°**, iar ∢BAC = 50° : 2 = **25°**.
+    - Unghiul înscris e jumătate din arc: ◠AB = 2 · 64° = 128°, deci **∢AOB = 128°**.
+    - Unghiul la centru are măsura arcului: ∢BOC = ◠BC = **50°**.
+    - ∢BAC e înscris în același arc: 50° : 2 = **25°**.
 
     **Atenție:** dacă A ar fi pe **arcul mic** BC, unghiul BAC ar subîntinde arcul mare: (360° − 50°) : 2 = 155°. De aceea, la astfel de probleme, întreabă-te **pe ce arc e vârful**.
+    :::
+
+    :::randul Rândul tău: unghiul înscris
+    Un unghi înscris în cerc cuprinde între laturi un arc de **110°**. Câte grade are unghiul?
+    raspuns: 55 | °
+    indiciu: Unghiul înscris are jumătate din măsura arcului cuprins între laturi.
+    rezolvare: 110° : 2 = **55°**.
     :::
 
     :::box Exemplu rezolvat: arce proporționale
