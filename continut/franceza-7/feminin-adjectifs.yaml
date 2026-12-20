@@ -51,10 +51,19 @@ sectiuni:
   md: |
     Găsești substantivul, vezi dacă e feminin, apoi aplici regula potrivită.
 
-    :::box Exemplu rezolvat (ca în manual)
-    „Marianne est une (bon) ___ amie. Elle est (gentil) ___, (généreux) ___ et toujours la (premier) ___ de sa classe.”
+    :::rezolvat Exemplu rezolvat (ca în manual)
+    „*Marianne est une (bon) ___ amie. Elle est (gentil) ___, (généreux) ___ et toujours la (premier) ___ de sa classe.*”
+    - *Marianne* e fată, deci toate adjectivele trec la feminin.
+    - *une **bonne** amie* (consoana se dublează).
+    - ***gentille*** (-il → -ille) și ***généreuse*** (-x → -se).
+    - *la **première*** (-er → -ère).
+    :::
 
-    Rezolvare: *Marianne* e fată, deci feminin: *une **bonne** amie* (consoană dublă), ***gentille*** (-il → -ille), *(généreux) **généreuse*** (-x → -se), *la **première*** (-er → -ère).
+    :::randul Rândul tău: femininul
+    Pune la feminin: *Ma grand-mère est très (heureux) ___.*
+    raspuns: heureuse
+    indiciu: Adjectivele în -eux fac femininul în -euse.
+    rezolvare: *heureux* → ***heureuse*** (-x → -se).
     :::
 
     Atenție la intrus: în *une robe : légère / élégant / simple*, intrusul e **élégant** (forma de masculin; corect: *une robe élégante*).
