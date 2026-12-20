@@ -1,0 +1,74 @@
+<div class="lab" id="lab-cantar-pne">
+<h3>Laborator: pune particulele pe cântar</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="grid">
+<svg viewBox="0 0 320 300" role="img" aria-label="Trei bare desenate la scară: masa unui proton, a unui neutron și a electronilor aleși"></svg>
+<div>
+<div class="ctl-ex">
+<p style="margin:0 0 6px">Câți electroni pui pe cântar?</p>
+<div class="tabs nr"><button data-n="1" aria-pressed="true">1</button><button data-n="10" aria-pressed="false">10</button><button data-n="100" aria-pressed="false">100</button><button data-n="1000" aria-pressed="false">1000</button><button data-n="1836" aria-pressed="false">1836</button></div>
+</div>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Barele sunt desenate la scară: protonul și neutronul au aproape aceeași masă (neutronul e cu doar 0,14% mai greu), iar electronul are cam a 1836-a parte din masa protonului.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-cantar-pne'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const H = 200, BAZA = 250, P = 1836;
+svg.innerHTML = `<g font-size="15" fill="currentColor" text-anchor="middle">
+<line x1="20" y1="${BAZA}" x2="300" y2="${BAZA}" stroke="currentColor" stroke-width="2"/>
+<rect x="40" y="${BAZA - H}" width="60" height="${H}" fill="#c1121f"/><text x="70" y="${BAZA + 22}">1 proton</text>
+<rect x="130" y="${BAZA - H}" width="60" height="${H}" fill="#b8c2cf"/><text x="160" y="${BAZA + 22}">1 neutron</text>
+<rect class="bar-e" x="220" y="${BAZA}" width="60" height="0" fill="#e0a800" style="transition:${reduce ? 'none' : 'y .6s ease, height .6s ease'}"/>
+<text class="lab-e" x="250" y="${BAZA + 22}">1 electron</text>
+<text class="val-e" x="250" y="${BAZA - 8}" font-size="13"></text>
+<line x1="20" y1="${BAZA - H}" x2="300" y2="${BAZA - H}" stroke="currentColor" stroke-dasharray="4 4" opacity=".45"/>
+<text x="20" y="${BAZA - H - 8}" text-anchor="start" font-size="13" opacity=".8">≈ 1 u.a.m.</text></g>`;
+const bar = svg.querySelector('.bar-e');
+function pune(n) {
+  const h = H * n / P;
+  bar.setAttribute('y', BAZA - h); bar.setAttribute('height', h);
+  svg.querySelector('.lab-e').textContent = n === 1 ? '1 electron' : `${n} electroni`;
+  svg.querySelector('.val-e').setAttribute('y', BAZA - h - 8);
+  svg.querySelector('.val-e').textContent = h < 1 ? 'aproape 0' : '';
+  lab.querySelectorAll('[data-n]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.n === n));
+  out.innerHTML = {
+    1: 'Un singur electron: bara lui are o înălțime de nici a zecea parte dintr-un pixel. Nu se vede. De aceea spunem că masa electronului e <b>neglijabilă</b>.',
+    10: 'Nici 10 electroni nu se văd încă: cântăresc cam a 184-a parte dintr-un proton.',
+    100: 'Abia acum apare o linie subțire. 100 de electroni cântăresc cam cât o optsprezecime de proton.',
+    1000: '1000 de electroni ajung cam la jumătatea protonului. Un atom obișnuit are doar câțiva electroni, nu o mie!',
+    1836: 'Abia <b>1836 de electroni</b> cântăresc cât un singur proton. Așa că aproape toată masa atomului stă în <b>nucleu</b>, în protoni și neutroni.'
+  }[n];
+}
+lab.querySelectorAll('[data-n]').forEach(b => b.addEventListener('click', () => pune(+b.dataset.n)));
+
+// Provocare
+const Q = [
+  {q: 'Câți electroni cântăresc, împreună, cam cât un proton?', o: ['2', '100', 'circa 1836'], a: 2, e: 'Electronul e de circa 1836 de ori mai ușor decât protonul.'},
+  {q: 'Unde se află aproape toată masa atomului?', o: ['În electroni', 'În nucleu', 'Împărțită egal'], a: 1, e: 'Protonii și neutronii, din nucleu, au câte ≈ 1 u.a.m.; electronii au o masă neglijabilă.'},
+  {q: 'Un atom de heliu are 2 protoni, 2 neutroni și 2 electroni. Cam cât cântărește?', o: ['≈ 2 u.a.m.', '≈ 4 u.a.m.', '≈ 6 u.a.m.'], a: 1, e: '2 protoni + 2 neutroni = 4 nucleoni, câte ≈ 1 u.a.m. Electronii aproape nu contează. De aceea A (numărul de masă) = p + n.'},
+  {q: 'Ce particule au mase aproape egale?', o: ['Protonul și electronul', 'Protonul și neutronul', 'Neutronul și electronul'], a: 1, e: 'Protonul și neutronul au amândoi ≈ 1 u.a.m.'}
+];
+let k = 0, ok = 0, prima = true, qs = [];
+function intreaba() {
+  if (k >= qs.length) { out.innerHTML = `<b>Gata: ${ok} din ${qs.length} din prima încercare.</b> Apasă din nou „Provocare” pentru altă ordine.`; return; }
+  const q = qs[k];
+  out.innerHTML = `<b>Întrebarea ${k + 1} din ${qs.length}:</b> ${q.q}<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">${q.o.map((t, i) => `<button data-a="${i}">${t}</button>`).join('')}</div><div class="fb"></div>`;
+  out.querySelectorAll('[data-a]').forEach(b => b.addEventListener('click', () => {
+    const fb = out.querySelector('.fb');
+    if (+b.dataset.a === q.a) { if (prima) ok++; prima = true; fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q.e}`; out.querySelectorAll('[data-a]').forEach(x => x.disabled = true); k++; setTimeout(intreaba, 2600); }
+    else { prima = false; fb.innerHTML = '<span style="color:var(--bad)">✘ Nu încă.</span> Uită-te la bare: cine e înalt și cine aproape nu se vede?'; }
+  }));
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const j = b.dataset.m === 'joc';
+  lab.querySelector('.ctl-ex').style.display = j ? 'none' : 'block';
+  if (j) { pune(1836); qs = Q.slice().sort(() => Math.random() - .5); k = 0; ok = 0; prima = true; intreaba(); } else pune(1);
+}));
+pune(1);
+}
+</script>
