@@ -61,6 +61,8 @@ sectiuni:
     <li><b>u.a.m.</b> = unitate atomică de masă. Kilogramul e mult prea mare pentru atomi, așa că folosim o unitate potrivită lor.</li>
     </ul>
 
+    [[lab cantar]]
+
     [[mini]]
 - id: marime
   titlu: Cât de mic e un atom?
@@ -69,8 +71,11 @@ sectiuni:
     <div class="cards">
     <div><b>≈ 0,1 nanometri</b>este mărimea unui atom (o zecime de miliardime de metru).</div>
     <div><b>de ≈ 100 000 de ori mai mic</b>este nucleul decât atomul.</div>
-    <div><b>≈ 10 micrometri</b>este cel mai mic lucru pe care îl vede ochiul liber, cam grosimea unui fir de păr subțire.</div>
+    <div><b>≈ 0,1 milimetri</b>este cel mai mic lucru pe care îl vede ochiul liber, cam grosimea unui fir de păr.</div>
     </div>
+    <p>Mărimile acestea sunt greu de imaginat. Pornește de la vârful unui creion și mărește, pas cu pas, până ajungi la nucleu.</p>
+
+    [[lab zoom]]
     <figure><img src="../img/atomi-aur-stm.webp" width="500" height="480" alt="Imagine galben-maronie cu dungi oblice, alcătuită din puncte mici aranjate regulat: atomi de aur" loading="lazy" style="width:100%;max-width:500px;height:auto;border-radius:8px">
     <figcaption><b>Atomi de aur, „fotografiați” cu microscopul cu efect de tunel.</b> Fiecare punct mic din imagine este un singur atom. Dungile apar pentru că atomii de la suprafață se așază în rânduri. Imaginea acoperă o bucățică de suprafață de câțiva nanometri. Imagine: utilizatorul Erwinrossen, domeniu public, prin <a href="https://commons.wikimedia.org/wiki/File:Atomic_resolution_Au100.JPG">Wikimedia Commons</a>.</figcaption></figure>
     <figure>
@@ -278,6 +283,8 @@ surse:
 - '<a href="https://openstax.org/books/college-physics/pages/30-2-discovery-of-the-parts-of-the-atom-electrons-and-nuclei">Discovery of the Parts of the Atom</a> (OpenStax College Physics): mărimea nucleului față de atom.'
 - '<a href="https://www.britannica.com/topic/chemical-symbol">Chemical symbol</a> (Britannica): Berzelius, 1813.'
 - '<a href="https://en.wikipedia.org/wiki/Tellurium">Tellurium</a> (Wikipedia): descoperirea telurului în 1782, la Zlatna.'
+- '<a href="https://www.sciencefocus.com/the-human-body/how-small-can-the-naked-eye-see">How small can the naked eye see?</a> (BBC Science Focus): cam 0,1 mm, grosimea unui fir de păr.'
+- '<a href="https://www.hhmi.org/beautifulbiology/scroll-and-tell/scale-biology">Scale in Biology</a> (HHMI BioInteractive): mărimea bacteriilor și a virusurilor.'
 - Desenele sunt făcute special pentru această pagină și sunt schematice, nu la scară.
 linkuri_subsol:
 - - izotopi.html

@@ -90,6 +90,82 @@
 <li><b>u.a.m.</b> = unitate atomică de masă. Kilogramul e mult prea mare pentru atomi, așa că folosim o unitate potrivită lor.</li>
 </ul>
 
+<div class="lab" id="lab-cantar-pne">
+<h3>Laborator: pune particulele pe cântar</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="grid">
+<svg viewBox="0 0 320 300" role="img" aria-label="Trei bare desenate la scară: masa unui proton, a unui neutron și a electronilor aleși"></svg>
+<div>
+<div class="ctl-ex">
+<p style="margin:0 0 6px">Câți electroni pui pe cântar?</p>
+<div class="tabs nr"><button data-n="1" aria-pressed="true">1</button><button data-n="10" aria-pressed="false">10</button><button data-n="100" aria-pressed="false">100</button><button data-n="1000" aria-pressed="false">1000</button><button data-n="1836" aria-pressed="false">1836</button></div>
+</div>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Barele sunt desenate la scară: protonul și neutronul au aproape aceeași masă (neutronul e cu doar 0,14% mai greu), iar electronul are cam a 1836-a parte din masa protonului.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-cantar-pne'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const H = 200, BAZA = 250, P = 1836;
+svg.innerHTML = `<g font-size="15" fill="currentColor" text-anchor="middle">
+<line x1="20" y1="${BAZA}" x2="300" y2="${BAZA}" stroke="currentColor" stroke-width="2"/>
+<rect x="40" y="${BAZA - H}" width="60" height="${H}" fill="#c1121f"/><text x="70" y="${BAZA + 22}">1 proton</text>
+<rect x="130" y="${BAZA - H}" width="60" height="${H}" fill="#b8c2cf"/><text x="160" y="${BAZA + 22}">1 neutron</text>
+<rect class="bar-e" x="220" y="${BAZA}" width="60" height="0" fill="#e0a800" style="transition:${reduce ? 'none' : 'y .6s ease, height .6s ease'}"/>
+<text class="lab-e" x="250" y="${BAZA + 22}">1 electron</text>
+<text class="val-e" x="250" y="${BAZA - 8}" font-size="13"></text>
+<line x1="20" y1="${BAZA - H}" x2="300" y2="${BAZA - H}" stroke="currentColor" stroke-dasharray="4 4" opacity=".45"/>
+<text x="20" y="${BAZA - H - 8}" text-anchor="start" font-size="13" opacity=".8">≈ 1 u.a.m.</text></g>`;
+const bar = svg.querySelector('.bar-e');
+function pune(n) {
+  const h = H * n / P;
+  bar.setAttribute('y', BAZA - h); bar.setAttribute('height', h);
+  svg.querySelector('.lab-e').textContent = n === 1 ? '1 electron' : `${n} electroni`;
+  svg.querySelector('.val-e').setAttribute('y', BAZA - h - 8);
+  svg.querySelector('.val-e').textContent = h < 1 ? 'aproape 0' : '';
+  lab.querySelectorAll('[data-n]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.n === n));
+  out.innerHTML = {
+    1: 'Un singur electron: bara lui are o înălțime de nici a zecea parte dintr-un pixel. Nu se vede. De aceea spunem că masa electronului e <b>neglijabilă</b>.',
+    10: 'Nici 10 electroni nu se văd încă: cântăresc cam a 184-a parte dintr-un proton.',
+    100: 'Abia acum apare o linie subțire. 100 de electroni cântăresc cam cât o optsprezecime de proton.',
+    1000: '1000 de electroni ajung cam la jumătatea protonului. Un atom obișnuit are doar câțiva electroni, nu o mie!',
+    1836: 'Abia <b>1836 de electroni</b> cântăresc cât un singur proton. Așa că aproape toată masa atomului stă în <b>nucleu</b>, în protoni și neutroni.'
+  }[n];
+}
+lab.querySelectorAll('[data-n]').forEach(b => b.addEventListener('click', () => pune(+b.dataset.n)));
+
+// Provocare
+const Q = [
+  {q: 'Câți electroni cântăresc, împreună, cam cât un proton?', o: ['2', '100', 'circa 1836'], a: 2, e: 'Electronul e de circa 1836 de ori mai ușor decât protonul.'},
+  {q: 'Unde se află aproape toată masa atomului?', o: ['În electroni', 'În nucleu', 'Împărțită egal'], a: 1, e: 'Protonii și neutronii, din nucleu, au câte ≈ 1 u.a.m.; electronii au o masă neglijabilă.'},
+  {q: 'Un atom de heliu are 2 protoni, 2 neutroni și 2 electroni. Cam cât cântărește?', o: ['≈ 2 u.a.m.', '≈ 4 u.a.m.', '≈ 6 u.a.m.'], a: 1, e: '2 protoni + 2 neutroni = 4 nucleoni, câte ≈ 1 u.a.m. Electronii aproape nu contează. De aceea A (numărul de masă) = p + n.'},
+  {q: 'Ce particule au mase aproape egale?', o: ['Protonul și electronul', 'Protonul și neutronul', 'Neutronul și electronul'], a: 1, e: 'Protonul și neutronul au amândoi ≈ 1 u.a.m.'}
+];
+let k = 0, ok = 0, prima = true, qs = [];
+function intreaba() {
+  if (k >= qs.length) { out.innerHTML = `<b>Gata: ${ok} din ${qs.length} din prima încercare.</b> Apasă din nou „Provocare” pentru altă ordine.`; return; }
+  const q = qs[k];
+  out.innerHTML = `<b>Întrebarea ${k + 1} din ${qs.length}:</b> ${q.q}<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">${q.o.map((t, i) => `<button data-a="${i}">${t}</button>`).join('')}</div><div class="fb"></div>`;
+  out.querySelectorAll('[data-a]').forEach(b => b.addEventListener('click', () => {
+    const fb = out.querySelector('.fb');
+    if (+b.dataset.a === q.a) { if (prima) ok++; prima = true; fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q.e}`; out.querySelectorAll('[data-a]').forEach(x => x.disabled = true); k++; setTimeout(intreaba, 2600); }
+    else { prima = false; fb.innerHTML = '<span style="color:var(--bad)">✘ Nu încă.</span> Uită-te la bare: cine e înalt și cine aproape nu se vede?'; }
+  }));
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const j = b.dataset.m === 'joc';
+  lab.querySelector('.ctl-ex').style.display = j ? 'none' : 'block';
+  if (j) { pune(1836); qs = Q.slice().sort(() => Math.random() - .5); k = 0; ok = 0; prima = true; intreaba(); } else pune(1);
+}));
+pune(1);
+}
+</script>
+
+
 <div class="mini" data-at="particule"></div>
 
 
@@ -97,8 +173,108 @@
 <div class="cards">
 <div><b>≈ 0,1 nanometri</b>este mărimea unui atom (o zecime de miliardime de metru).</div>
 <div><b>de ≈ 100 000 de ori mai mic</b>este nucleul decât atomul.</div>
-<div><b>≈ 10 micrometri</b>este cel mai mic lucru pe care îl vede ochiul liber, cam grosimea unui fir de păr subțire.</div>
+<div><b>≈ 0,1 milimetri</b>este cel mai mic lucru pe care îl vede ochiul liber, cam grosimea unui fir de păr.</div>
 </div>
+<p>Mărimile acestea sunt greu de imaginat. Pornește de la vârful unui creion și mărește, pas cu pas, până ajungi la nucleu.</p>
+
+<div class="lab" id="lab-zoom">
+<h3>Laborator: de la vârful creionului la nucleu</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="grid">
+<svg viewBox="0 0 320 320" role="img" aria-label="Desenul nivelului de mărire ales"></svg>
+<div>
+<div class="ctl-ex">
+<div class="z-mar" aria-live="polite"><span class="z-cat">0,5 mm</span><b class="z-nume"></b></div>
+<input type="range" min="0" max="5" step="1" value="0" aria-label="Cât de mult mărim" style="width:100%">
+<div class="z-capete"><span>creion</span><span>nucleu</span></div>
+<div class="tabs z-pas"><button data-d="-1" aria-label="micșorează">− Micșorează</button><button data-d="1" aria-label="mărește">Mărește +</button></div>
+</div>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Desene schematice, nu la scară. Mărimile sunt aproximative: firele de păr, bacteriile și virusurile au mărimi diferite de la caz la caz. La fiecare pas mărim de câteva ori sau de mult mai multe; ultimul salt, de la atom la nucleu, e de zeci de mii de ori.</p>
+</div>
+<style>
+#lab-zoom .z-mar{display:flex;flex-direction:column;gap:2px;margin-bottom:8px}
+#lab-zoom .z-cat{font-size:28px;font-weight:700;color:var(--acc);font-variant-numeric:tabular-nums;line-height:1.15;overflow-wrap:anywhere}
+#lab-zoom .z-nume{font-size:18px}
+#lab-zoom .z-capete{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin:-2px 0 10px}
+#lab-zoom .z-ord{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+#lab-zoom .z-ord button.pus{opacity:.45}
+#lab-zoom .z-ord button.gresit{animation:z-nu .35s}
+@keyframes z-nu{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+@media (prefers-reduced-motion:reduce){#lab-zoom .z-ord button.gresit{animation:none;outline:2px solid var(--bad)}}
+</style>
+<script>
+{
+const lab = document.getElementById('lab-zoom'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const rng = lab.querySelector('input[type=range]');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+// [mărimea, numele, explicația, desenul]
+const C = '<rect x="135" y="135" width="50" height="50" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="5 4"/><text x="160" y="205" text-anchor="middle" font-size="13" fill="#fff" stroke="#333" stroke-width="3" paint-order="stroke">mărim aici</text>';
+const NIV = [
+  ['0,5 mm', 'Vârful minei de creion', 'Mina este din <b>grafit</b>, adică din atomi de <b>carbon</b>. Pe lățimea unei mine de 0,5 mm încap câteva milioane de atomi de carbon, unul lângă altul.',
+    '<polygon points="60,300 160,40 260,300" fill="#e9c98f"/><polygon points="122,140 160,40 198,140" fill="#4a4f5c"/><path d="M60 300 L260 300" stroke="#c99a52" stroke-width="6"/><circle cx="160" cy="58" r="6" fill="none" stroke="#c1121f" stroke-width="2"/><path d="M168 54 L230 30" stroke="#c1121f"/><text x="234" y="32" font-size="14" fill="#c1121f">aici</text>'],
+  ['≈ 0,1 mm', 'Un fir de păr', 'Firul de păr are cam 0,05–0,1 mm grosime. Asta e cam cel mai mic lucru pe care îl mai vezi cu ochiul liber. De aici în jos ai nevoie de microscop.',
+    '<rect x="0" y="100" width="320" height="120" rx="20" fill="#8a6440"/>' + Array.from({length: 9}, (_, i) => `<path d="M${i * 38 + 10} 100 q14 60 0 120" stroke="#6b4b2e" stroke-width="3" fill="none"/>`).join('') + C],
+  ['≈ 0,001 mm', 'O bacterie', 'O bacterie obișnuită are în jur de 1–2 micrometri (milimetrul împărțit în 1000). Pe grosimea unui fir de păr încap zeci de bacterii, una lângă alta.',
+    '<rect x="70" y="120" width="180" height="80" rx="40" fill="#5bb974" stroke="#2f7d32" stroke-width="3"/><path d="M250 160 C275 140 285 185 310 165" stroke="#2f7d32" stroke-width="3" fill="none"/><path d="M70 160 C45 140 35 185 10 165" stroke="#2f7d32" stroke-width="3" fill="none"/>' + C],
+  ['≈ 0,0001 mm', 'Un virus', 'Multe virusuri, ca cel al gripei, au în jur de 100 de nanometri: de vreo 10 ori mai mici decât o bacterie. Le vezi doar cu <b>microscopul electronic</b>.',
+    Array.from({length: 14}, (_, i) => { const a = i * Math.PI / 7, x = 160 + Math.cos(a) * 112, y = 160 + Math.sin(a) * 112; return `<line x1="${160 + Math.cos(a) * 85}" y1="${160 + Math.sin(a) * 85}" x2="${x}" y2="${y}" stroke="#7b4fa8" stroke-width="5"/><circle cx="${x}" cy="${y}" r="9" fill="#b794e6"/>`; }).join('') + '<circle cx="160" cy="160" r="88" fill="#9b6fd0"/>' + C],
+  ['≈ 0,0000001 mm', 'Un atom', 'Un atom are în jur de 0,1 nanometri. Ca să „vadă” atomii, cercetătorii folosesc <b>microscopul cu efect de tunel</b>, inventat în 1981. Aproape tot atomul e spațiu gol, cu electronii în jurul nucleului.',
+    '<defs><radialGradient id="z-nor"><stop offset="0" stop-color="#ffd166" stop-opacity=".15"/><stop offset=".75" stop-color="#ffd166" stop-opacity=".55"/><stop offset="1" stop-color="#ffd166" stop-opacity="0"/></radialGradient></defs><circle cx="160" cy="160" r="150" fill="url(#z-nor)"/><circle cx="160" cy="160" r="2.5" fill="#c1121f"/><path d="M164 156 L230 110" stroke="#c1121f"/><text x="232" y="106" font-size="14" fill="#c1121f">nucleul</text><text x="160" y="300" text-anchor="middle" font-size="14" fill="currentColor">norul de electroni</text>'],
+  ['≈ 0,000000000001 mm', 'Nucleul atomului', 'Nucleul e de zeci de mii de ori (cam 100 000) mai mic decât atomul. Totuși, aproape toată <b>masa</b> atomului e aici, în protoni (roșii) și neutroni (gri).',
+    Array.from({length: 12}, (_, i) => { const t = (i + .5) / 12, ph = Math.acos(1 - 2 * t), th = i * 2.39996; return [Math.sin(ph) * Math.cos(th), Math.cos(ph), Math.sin(ph) * Math.sin(th), i]; }).sort((a, b) => a[2] - b[2]).map(([x, y, , i]) => `<circle cx="${160 + 62 * x}" cy="${160 + 62 * y}" r="40" fill="${i % 2 ? '#dfe6ee' : '#c1121f'}" stroke="#fff" stroke-width="2"/>`).join('')]
+];
+let niv = 0;
+function arata(anim) {
+  const [cat, nume, txt, art] = NIV[niv];
+  svg.innerHTML = `<g class="z-g">${art}</g>`;
+  svg.setAttribute('aria-label', `${nume}, cam ${cat.replace('≈ ', '')}`);
+  lab.querySelector('.z-cat').textContent = cat;
+  lab.querySelector('.z-nume').textContent = nume;
+  rng.value = niv;
+  out.innerHTML = txt;
+  if (anim && !reduce && svg.firstChild.animate) svg.firstChild.animate([{transform: 'scale(.25)', opacity: 0}, {transform: 'scale(1)', opacity: 1}], {duration: 550, easing: 'cubic-bezier(.16,1,.3,1)'});
+}
+svg.style.overflow = 'hidden';
+const st = document.createElement('style'); st.textContent = '#lab-zoom .z-g{transform-origin:160px 160px;transform-box:view-box}'; lab.append(st);
+rng.addEventListener('input', () => { niv = +rng.value; arata(true); });
+lab.querySelectorAll('[data-d]').forEach(b => b.addEventListener('click', () => { const v = Math.max(0, Math.min(5, niv + +b.dataset.d)); if (v !== niv) { niv = v; arata(true); } }));
+
+// Provocare: pune lucrurile în ordine, de la cel mai mare la cel mai mic
+let urm = 0, gres = 0;
+function joc() {
+  urm = 0; gres = 0;
+  const ord = NIV.map((x, i) => i).sort(() => Math.random() - .5);
+  svg.innerHTML = '<g font-size="15" fill="currentColor"><text x="160" y="40" text-anchor="middle">De la cel mai mare</text><text x="160" y="300" text-anchor="middle">la cel mai mic</text><path d="M160 55 V275" stroke="currentColor" stroke-width="2"/><path d="M152 265 L160 280 L168 265" fill="none" stroke="currentColor" stroke-width="2"/></g><g class="z-lista" font-size="14"></g>';
+  out.innerHTML = '<b>Atinge-le în ordine, de la cel mai mare la cel mai mic.</b><div class="z-ord">' + ord.map(i => `<button data-i="${i}">${NIV[i][1]}</button>`).join('') + '</div><div class="fb"></div>';
+  out.querySelectorAll('[data-i]').forEach(b => b.addEventListener('click', () => {
+    if (b.classList.contains('pus')) return;
+    const i = +b.dataset.i, fb = out.querySelector('.fb');
+    if (i === urm) {
+      b.classList.add('pus'); b.disabled = true;
+      const g = svg.querySelector('.z-lista'), y = 72 + urm * 38;
+      g.insertAdjacentHTML('beforeend', `<rect x="12" y="${y - 17}" width="296" height="28" rx="8" fill="var(--bg)" stroke="var(--acc)"/><text x="160" y="${y + 2}" text-anchor="middle" fill="currentColor">${urm + 1}. ${NIV[i][1]} (${NIV[i][0].replace('≈ ', '')})</text>`);
+      urm++;
+      fb.innerHTML = urm === NIV.length ? `<span style="color:var(--good)">✔ Gata${gres ? `, cu ${gres} ${gres === 1 ? 'greșeală' : 'greșeli'}` : ', fără nicio greșeală'}!</span> Ultimul salt, de la atom la nucleu, e cel mai mare: de zeci de mii de ori. <button class="z-iar">Încă o dată</button>` : `<span style="color:var(--good)">✔ Corect.</span> Care urmează?`;
+      const iar = fb.querySelector('.z-iar'); if (iar) iar.addEventListener('click', joc);
+    } else {
+      gres++; b.classList.remove('gresit'); void b.offsetWidth; b.classList.add('gresit');
+      fb.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> ${i < urm ? '' : `${NIV[i][1]} e mai mic decât altceva rămas pe listă.`}`;
+    }
+  }));
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const j = b.dataset.m === 'joc';
+  lab.querySelector('.ctl-ex').style.display = j ? 'none' : 'block';
+  if (j) joc(); else arata(false);
+}));
+arata(false);
+}
+</script>
+
 <figure><img src="../img/atomi-aur-stm.webp" width="500" height="480" alt="Imagine galben-maronie cu dungi oblice, alcătuită din puncte mici aranjate regulat: atomi de aur" loading="lazy" style="width:100%;max-width:500px;height:auto;border-radius:8px">
 <figcaption><b>Atomi de aur, „fotografiați” cu microscopul cu efect de tunel.</b> Fiecare punct mic din imagine este un singur atom. Dungile apar pentru că atomii de la suprafață se așază în rânduri. Imaginea acoperă o bucățică de suprafață de câțiva nanometri. Imagine: utilizatorul Erwinrossen, domeniu public, prin <a href="https://commons.wikimedia.org/wiki/File:Atomic_resolution_Au100.JPG">Wikimedia Commons</a>.</figcaption></figure>
 <figure>
@@ -469,6 +645,8 @@ arata();
 <li><a href="https://openstax.org/books/college-physics/pages/30-2-discovery-of-the-parts-of-the-atom-electrons-and-nuclei">Discovery of the Parts of the Atom</a> (OpenStax College Physics): mărimea nucleului față de atom.</li>
 <li><a href="https://www.britannica.com/topic/chemical-symbol">Chemical symbol</a> (Britannica): Berzelius, 1813.</li>
 <li><a href="https://en.wikipedia.org/wiki/Tellurium">Tellurium</a> (Wikipedia): descoperirea telurului în 1782, la Zlatna.</li>
+<li><a href="https://www.sciencefocus.com/the-human-body/how-small-can-the-naked-eye-see">How small can the naked eye see?</a> (BBC Science Focus): cam 0,1 mm, grosimea unui fir de păr.</li>
+<li><a href="https://www.hhmi.org/beautifulbiology/scroll-and-tell/scale-biology">Scale in Biology</a> (HHMI BioInteractive): mărimea bacteriilor și a virusurilor.</li>
 <li>Desenele sunt făcute special pentru această pagină și sunt schematice, nu la scară.</li>
 </ul>
 </article>
