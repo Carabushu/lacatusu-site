@@ -12,6 +12,8 @@ hero_svg: |
   <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24"><text x="108" y="292">A</text><text x="272" y="292">B</text><text x="326" y="138">C</text><text x="160" y="138">D</text></g>
   <text x="200" y="390" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="26" text-anchor="middle">AB ∥ CD și AD ∥ BC</text>
   </svg>
+desen_note:
+  "AB ∥ CD și AD ∥ BC": "Paralelogramul are laturile opuse paralele, deci și congruente; unghiurile opuse sunt congruente, iar diagonalele se înjumătățesc."
 ghiceste:
   intrebare: "Într-un paralelogram, un unghi are 50°. Ce măsuri au celelalte trei unghiuri?"
   variante: "a) 50°, 50°, 50° · b) 130°, 50°, 130° · c) 40°, 50°, 40°"

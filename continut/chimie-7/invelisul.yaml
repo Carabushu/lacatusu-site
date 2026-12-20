@@ -17,6 +17,9 @@ hero_svg: |
   <circle cx="200" cy="46" r="10" fill="#e85d04" stroke="#fff" stroke-width="2"/>
   <g fill="#fff" font-family="Literata,Georgia,serif" font-size="16"><text x="10" y="28">₁₁Na · sodiu</text><text x="246" y="60">K 2 · L 8 · M 1</text><text x="220" y="390" font-size="14">nu la scară</text></g>
   </svg>
+desen_note:
+  "+11": "Nucleul are 11 protoni (Z = 11), deci sarcina +11. Atrage cei 11 electroni din înveliș."
+  "K 2 · L 8 · M 1": "Configurația electronică: 2 electroni pe stratul K, 8 pe L și 1 pe M. Un strat primește cel mult 2n² electroni."
 ghiceste:
   intrebare: "Atomul de sodiu are 11 electroni. Cum crezi că stau ei în jurul nucleului?"
   variante: "a) Toți 11 la aceeași distanță de nucleu · b) Pe straturi: 2 aproape de nucleu, 8 mai departe, 1 și mai departe · c) Cum se nimerește, de fiecare dată altfel"

@@ -20,6 +20,8 @@ hero_svg: |
   <path d="M275 295 H345" stroke="#fff" stroke-width="4"/>
   <path d="M280 190 L320 140" stroke="#fff" stroke-width="3"/>
   </svg>
+desen_note:
+  "CARTELĂ": "Cartela: document cu tichete pe baza căruia primeai o rație de alimente; face parte din economia de război (raționalizare)."
 ghiceste:
   intrebare: "În timpul războiului, în Marea Britanie și în SUA, oamenii erau rugați să păstreze chiar și grăsimea rămasă de la gătit. De ce?"
   variante: "a) pentru săpun pentru soldați · b) pentru că din ea se putea obține glicerină, folosită la explozivi · c) ca să hrănească animalele"

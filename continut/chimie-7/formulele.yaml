@@ -12,6 +12,10 @@ hero_svg: |
   <g stroke="#fff" stroke-width="3" fill="none"><path d="M120 100 L130 140 M200 100 L215 140"/></g>
   <path d="M318 290 L300 322" stroke="#ffd166" stroke-width="3"/>
   </svg>
+desen_note:
+  "4": "Indicele numeric arată numărul de atomi ai elementului din fața lui. Indicele 1 nu se scrie."
+  "simbolurile elementelor": "Simbolurile arată din ce elemente e făcută substanța: aici C (carbon) și H (hidrogen)."
+  "indice: 4 atomi de H": "Indicele 4 arată că în formulă sunt 4 atomi de hidrogen."
 ghiceste:
   intrebare: "Formula sulfurii de aluminiu este Al₂S₃. Ce îți spune ea?"
   variante: "a) 2 grame de aluminiu și 3 grame de sulf · b) 2 atomi de aluminiu la 3 atomi de sulf · c) aluminiul are valența 2 și sulful valența 3"

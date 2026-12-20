@@ -14,6 +14,10 @@ hero_svg: |
   <text x="160" y="85" font-size="11">Na⁺</text><text x="320" y="85" font-size="11">Na⁺</text><text x="80" y="165" font-size="11">Na⁺</text><text x="240" y="165" font-size="11">Na⁺</text><text x="160" y="245" font-size="11">Na⁺</text><text x="320" y="245" font-size="11">Na⁺</text><text x="80" y="325" font-size="11">Na⁺</text><text x="240" y="325" font-size="11">Na⁺</text></g>
   <text x="20" y="34" fill="#fff" font-size="24" font-family="Literata,Georgia,serif">Na⁺Cl⁻</text>
   </svg>
+desen_note:
+  "Cl⁻": "Ionul clorură: atomul de clor a primit un electron și are sarcină negativă. În cristal, ionii cu semne contrare se atrag prin forțe electrostatice."
+  "Na⁺": "Ionul de sodiu: atomul de sodiu a cedat un electron și are sarcină pozitivă. În cristal e înconjurat de ioni Cl⁻."
+  "Na⁺Cl⁻": "Formula unui compus ionic arată perechi de ioni, nu molecule. În NaCl raportul Na⁺ : Cl⁻ este 1 : 1, iar cristalul e neutru."
 ghiceste:
   intrebare: "Pui doi electrozi într-un pahar cu apă distilată și în altul cu apă în care ai dizolvat sare, legați la o baterie și un bec. Ce se întâmplă?"
   variante: "a) Becul se aprinde la amândouă · b) Becul se aprinde doar la saramură · c) Nu se aprinde la niciunul: apa nu conduce curentul"

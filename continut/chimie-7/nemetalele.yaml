@@ -18,6 +18,10 @@ hero_svg: |
   <circle cx="34" cy="70" r="11" fill="#e85d04" stroke="#fff" stroke-width="2"/>
   <g fill="#fff" font-family="Literata,Georgia,serif"><text x="22" y="108" font-size="18">e⁻</text><text x="180" y="40" font-size="26">Cl + e⁻ → Cl⁻</text><text x="20" y="385" font-size="14">nu la scară</text></g>
   </svg>
+desen_note:
+  "+17": "Nucleul clorului are 17 protoni. Protonii nu se schimbă la ionizare."
+  "e⁻": "Atomul de clor acceptă un electron pe ultimul strat."
+  "Cl + e⁻ → Cl⁻": "Ionul negativ se formează prin acceptare de electroni: Cl⁻ are 18 electroni și 17 protoni și e izoelectronic cu argonul."
 ghiceste:
   intrebare: "Atomul de clor (Z = 17) are K 2, L 8, M 7. Gazul nobil cel mai apropiat este argonul (Z = 18): K 2, L 8, M 8. Ce face clorul?"
   variante: "a) Cedează 7 electroni · b) Acceptă 1 electron · c) Rămâne cum e, fiindcă 7 e aproape de 8"

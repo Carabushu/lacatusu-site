@@ -24,6 +24,9 @@ Citește continut/<materie>-<clasa>/materie.yaml și continut/<materie>-<clasa>/
   [[fig fisier.webp | text alternativ | legendă cu autor și licență]]
 Cheia html în loc de md pune HTML-ul exact cum e (folosit pentru lecțiile vechi); acolo merge doar [[lab nume]] pe rând separat.
 
+Desenul din hero: cheia desen_note (în YAML-ul lecției) = „text din desen: explicație de 1–2 propoziții”. Fiecare cheie trebuie
+să fie exact un text (<text>) din hero_svg (altfel build-ul se oprește); textul devine atingibil (pagina.js, secțiunea 5).
+
 Teste recapitulative: continut/<materie>-<clasa>/teste-u<N>.yaml (model: continut/MODEL-teste.yaml)
 devine invata-altfel/<materie>-<clasa>/teste-u<N>.html: 10 teste a câte 10 întrebări, alese
 determinist din banca unității, notate ca la școală (9 puncte + 1 din oficiu). Motorul: invata-altfel/teste.js.
@@ -44,6 +47,26 @@ def md(text):
 def inline(text):
     h = md(text).strip()
     return h[3:-4] if h.startswith('<p>') and h.endswith('</p>') and h.count('<p>') == 1 else h
+
+def desen_atingibil(svg, note, slug):
+    """Pune pe textele din hero_svg numite în desen_note atributele pentru „atinge ca să afli” (class parte, data-dt, data-dd)."""
+    if not note: return svg
+    ramas = {re.sub(r'\s+', ' ', str(k)).strip().lower(): (str(k), v) for k, v in note.items()}
+    gasite = set()
+    def pune(m):
+        atr, corp = m.group(1), m.group(2)
+        eticheta = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', corp))).strip()
+        cheie = eticheta.lower()
+        if cheie not in ramas or 'class="parte"' in atr: return m.group(0)
+        gasite.add(cheie)
+        nume, expl = ramas[cheie]
+        return (f'<text{atr} class="parte" tabindex="0" role="button" aria-expanded="false" '
+                f'data-dt="{esc(eticheta)}" data-dd="{esc(inline(expl))}">{corp}</text>')
+    svg = re.sub(r'<text\b([^>]*)>(.*?)</text>', pune, svg, flags=re.S)
+    lipsa = [ramas[k][0] for k in ramas if k not in gasite]
+    if lipsa: sys.exit(f'{slug}: desen_note are chei care nu sunt texte din hero_svg: {lipsa}')
+    # role="img" ascunde copiii față de cititoarele de ecran: desenul devine grup cu aceeași etichetă
+    return re.sub(r'(<svg\b[^>]*?)\brole="img"', r'\1role="group"', svg, count=1)
 
 def blocks(text, lesson_dir, slug):
     out, buf, i, lines = [], [], 0, (text or '').split('\n')
@@ -215,7 +238,7 @@ def lesson_page(M, L, lesson_dir, tests_link=None, next_link=None):
          f'<body class="{M["clasa_css"]}" data-lesson="{slug}">\n',
          f'<header class="top"><div class="wrap"><a href="index.html">Învață altfel · {esc(M["nume"])} {M["clasa"]}</a><nav><a href="#{secs[0]["id"]}">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>\n',
          f'<section class="hero" style="background:{M["culoare"]}"><div class="wrap">\n<div>\n<p style="font-size:15px;margin-bottom:.4em">{esc(L["eticheta"])}</p>\n<h1>{esc(L["intrebare"])}</h1>\n<p>{inline(L["intro"])}</p>\n',
-         f'<div class="meta"><span>{esc(L["durata"])}</span><span>{len(finals)} întrebări de verificare</span><span>după programa și manualul de clasa {esc(M["clasa_text"])}</span></div>\n</div>\n{L.get("hero_svg", "").strip()}\n</div></section>\n\n',
+         f'<div class="meta"><span>{esc(L["durata"])}</span><span>{len(finals)} întrebări de verificare</span><span>după programa și manualul de clasa {esc(M["clasa_text"])}</span></div>\n</div>\n{desen_atingibil(L.get("hero_svg", "").strip(), L.get("desen_note"), slug)}\n</div></section>\n\n',
          '<div class="toc"><div class="scroll">' + ''.join(f'<a href="#{esc(i)}">{esc(t)}</a>' for i, t in toc) + '</div></div>\n\n',
          '<main><div class="wrap">\n<article class="txt">\n\n',
          f'<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>\n{md(g["intrebare"])}\n{ghiceste_html(g, slug)}\n\n']

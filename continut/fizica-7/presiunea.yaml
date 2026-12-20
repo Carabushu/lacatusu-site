@@ -13,6 +13,10 @@ hero_svg: |
   <rect x="220" y="232" width="140" height="10" rx="5" fill="#e9c46a"/>
   <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-weight="700"><text x="110" y="70" font-size="20">bocanci</text><text x="290" y="70" font-size="20">schiuri</text><text x="200" y="385" font-size="30">p = F / S</text></g>
   </svg>
+desen_note:
+  "bocanci": "Aria de sprijin mică dă presiune mare: omul se afundă în zăpadă."
+  "schiuri": "Aria de sprijin mare dă presiune mică: omul rămâne la suprafață, deși are aceeași greutate."
+  "p = F / S": "Presiunea e forța normală împărțită la arie; 1 Pa = 1 N/m²."
 ghiceste:
   intrebare: "Un vas înalt și îngust și un vas lat, ca o farfurie adâncă, sunt umplute cu apă până la aceeași înălțime, 20 cm. Pe fundul cărui vas presiunea apei este mai mare?"
   variante: "a) În vasul lat, pentru că are mai multă apă · b) În vasul îngust · c) La fel în amândouă"

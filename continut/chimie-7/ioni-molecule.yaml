@@ -14,6 +14,15 @@ hero_svg: |
   <text x="110" y="285" font-size="30" font-weight="700">Al₂O₃</text><text x="110" y="320" font-size="16">formule</text>
   <text x="290" y="285" font-size="26" font-weight="700">n = m / M</text><text x="290" y="320" font-size="16">calcule</text></g>
   </svg>
+desen_note:
+  "Na⁺ Cl⁻": "Compușii ionici (NaCl) sunt formați din ioni, ținuți de forțe electrostatice; sunt solizi și conduc curentul în soluție și în topitură."
+  "ioni": "Ionii sunt specii cu sarcină electrică, formate prin cedare (metale → ioni pozitivi) sau acceptare (nemetale → ioni negativi) de electroni."
+  "H–O–H": "În molecula de apă, liniuțele sunt perechi de electroni puși în comun între atomi."
+  "molecule": "Compușii moleculari (H₂O) au electroni puși în comun, se găsesc în toate stările de agregare și nu conduc curentul în stare pură."
+  "Al₂O₃": "Formula din valențe se face în cruce, apoi se simplifică. Verificare: valență × indice e la fel pentru ambele elemente (3 · 2 = 2 · 3)."
+  "formule": "Formula din valențe: scrii simbolurile, valențele, apoi le treci în cruce ca indici și simplifici."
+  "n = m / M": "Numărul de moli n = masa m împărțită la masa molară M."
+  "calcule": "Cu molul faci calcule: n = m / M, iar numărul de particule N = n · 6,022 · 10²³."
 ghiceste:
   intrebare: "Care dintre aceste trei substanțe conduce curentul electric când e dizolvată în apă: zahărul, sarea de bucătărie sau alcoolul?"
   variante: "a) Zahărul · b) Sarea de bucătărie · c) Alcoolul"

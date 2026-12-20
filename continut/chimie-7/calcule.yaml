@@ -12,6 +12,12 @@ hero_svg: |
   <g font-family="Literata,Georgia,serif" text-anchor="middle" font-weight="700"><text x="97" y="213" font-size="22" fill="#222">Al 36%</text><text x="257" y="213" font-size="22" fill="#222">S 64%</text></g>
   <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle"><text x="200" y="110" font-size="40" font-weight="700">Al₂S₃</text><text x="200" y="300" font-size="20">Al : S = 2 : 3 (atomi)</text><text x="200" y="335" font-size="20">Al : S = 9 : 16 (masă)</text></g>
   </svg>
+desen_note:
+  "Al 36%": "Compoziția procentuală: % = 100 · masa elementului dintr-un mol / M. Pentru Al₂S₃: 54 g Al din 150 g de substanță, adică 36%."
+  "S 64%": "Pentru Al₂S₃: 96 g S din 150 g de substanță, adică 64%. Cele două procente dau împreună 100%."
+  "Al₂S₃": "Sulfura de aluminiu. Indicii 2 și 3 arată câți atomi de Al și de S sunt în formulă."
+  "Al : S = 2 : 3 (atomi)": "Raportul atomic se citește direct din indicii formulei."
+  "Al : S = 9 : 16 (masă)": "Raportul de masă = indice × masă atomică, simplificat: 54 : 96 = 9 : 16."
 ghiceste:
   intrebare: "În apă (H₂O) sunt de două ori mai mulți atomi de hidrogen decât de oxigen. Ce parte din masa apei este hidrogen?"
   variante: "a) Două treimi · b) Jumătate · c) Doar o noime (aproximativ 11%)"

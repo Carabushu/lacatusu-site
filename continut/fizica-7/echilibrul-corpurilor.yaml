@@ -11,6 +11,9 @@ hero_svg: |
   <path d="M40 220 H180" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="M110 224 L94 256 H126Z" fill="#fff"/><rect x="44" y="196" width="22" height="22" rx="3" fill="#e9c46a"/><rect x="128" y="186" width="26" height="32" rx="3" fill="#e9c46a"/>
   <g fill="none" stroke="#fff" stroke-width="5"><path d="M230 150 H350"/><path d="M290 150 V170"/><circle cx="290" cy="195" r="25"/><path d="M265 195 V280 M315 195 V240"/></g><rect x="250" y="280" width="30" height="30" rx="4" fill="#e9c46a"/>
   </svg>
+desen_note:
+  "R = 0": "Echilibru de translație: rezultanta forțelor este nulă."
+  "M = 0": "Echilibru de rotație: momentele dintr-un sens sunt egale cu cele din sensul opus. Un corp care se poate roti are nevoie de R = 0 și M = 0."
 ghiceste:
   intrebare: "Care dintre aceste afirmații este FALSĂ?"
   variante: "a) Un corp care merge rectiliniu uniform este în echilibru de translație · b) Scripetele fix ideal înjumătățește forța · c) Centrul de greutate al unui inel este în afara materialului"

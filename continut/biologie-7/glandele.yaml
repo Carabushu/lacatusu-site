@@ -27,6 +27,9 @@ hero_svg: |
   <text x="300" y="110" fill="#fff" font-size="18" font-family="Georgia,serif">hormoni</text>
   <text x="300" y="132" fill="#fff" font-size="14" font-family="Georgia,serif" opacity=".85">prin sânge</text>
   </svg>
+desen_note:
+  "hormoni": "Hormonii sunt mesageri chimici, produși în cantități mici de glandele endocrine; acționează la distanță pe organele-țintă."
+  "prin sânge": "Glandele endocrine n-au canal: își varsă hormonii direct în sânge, iar sângele îi duce la organele-țintă."
 ghiceste:
   intrebare: "Un elev spune: „Toate bolile glandelor endocrine vin din prea mult hormon.” Are dreptate?"
   variante: "a) da · b) nu: unele vin din prea puțin hormon (hiposecreție), altele din prea mult (hipersecreție) · c) nu: bolile glandelor vin doar din infecții"

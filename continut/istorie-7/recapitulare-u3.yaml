@@ -17,6 +17,11 @@ hero_svg: |
   <path d="M140 160 Q140 115 170 115 Q200 115 200 160Z" fill="#fff"/><path d="M132 160 H208" stroke="#fff" stroke-width="6"/>
   <path d="M282 170 V140" stroke="#fff" stroke-width="10"/><ellipse cx="282" cy="125" rx="30" ry="20" fill="#fff"/>
   </svg>
+desen_note:
+  "1928": "Pactul Briand–Kellogg."
+  "1939": "Pactul sovieto-german și atacul asupra Poloniei, începutul celui de-al Doilea Război Mondial."
+  "1945": "Capitulările Germaniei și Japoniei; bombele atomice de la Hiroshima și Nagasaki."
+  "1947": "Tratatele de pace."
 ghiceste:
   intrebare: "Care dintre aceste evenimente s-a petrecut **primul**?"
   variante: "a) Pactul Tripartit · b) Acordul de la München · c) atacul de la Pearl Harbor"

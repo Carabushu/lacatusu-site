@@ -20,6 +20,8 @@ hero_svg: |
   </g>
   <text x="200" y="360" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">undă → oscioare → melc → impuls</text>
   </svg>
+desen_note:
+  "undă → oscioare → melc → impuls": "Unda sonoră face timpanul să vibreze; vibrația trece prin ciocan, nicovală și scăriță la fereastra ovală, apoi în melc (organul Corti), unde se naște impulsul nervos."
 ghiceste:
   intrebare: "Când avionul coboară sau urci repede cu mașina pe munte, urechile ți se „înfundă”. Dacă înghiți sau caști, se desfundă cu un mic „poc”. Ce s-a întâmplat?"
   variante: "a) s-a mișcat timpanul spre exterior și înapoi · b) aerul din urechea medie și-a egalat presiunea cu cel de afară, prin trompa lui Eustachio · c) s-a mișcat lichidul din melc"

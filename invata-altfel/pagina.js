@@ -104,7 +104,7 @@ new MutationObserver(ms => {
 let ceas = 0;
 addEventListener('resize', () => { clearTimeout(ceas); ceas = setTimeout(toate, 150); });
 if (document.readyState === 'complete') toate(); else addEventListener('load', toate);
-// 5. Explicații la atingere, din glosarul lecției
+// 5. Explicații la atingere: termenii din glosar (în text) și părțile desenului din hero (.parte, puse de build.py din desen_note)
 {
 const dl = document.querySelector('aside dl.gl'), art = document.querySelector('article.txt');
 if (dl && art && !document.body.classList.contains('fra')) {
@@ -155,6 +155,8 @@ if (dl && art && !document.body.classList.contains('fra')) {
     cuv.replaceWith(sp);
     coada.splice(i + 1, 0, [dupa, sec]);  // restul textului poate avea alți termeni (înainte nu mai are: am luat cel mai devreme)
   }
+}
+if (document.querySelector('.term, .parte')) {
   const tip = document.createElement('div');
   tip.className = 'gl-tip'; tip.setAttribute('role', 'tooltip'); tip.id = 'gl-tip'; tip.hidden = true;
   document.body.append(tip);
@@ -173,15 +175,31 @@ if (dl && art && !document.body.classList.contains('fra')) {
     tip.style.top = (sus ? r.top - h - 8 : r.bottom + 8) + scrollY + 'px';
   };
   const fin = matchMedia('(hover: hover) and (pointer: fine)').matches;
-  art.addEventListener('click', e => { const sp = e.target.closest('.term'); if (!sp) return; activ === sp ? ascunde() : arata(sp); });
-  art.addEventListener('keydown', e => { const sp = e.target.closest('.term'); if (sp && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); activ === sp ? ascunde() : arata(sp); } });
+  // textul din desen e mic: un dreptunghi transparent în jurul lui dă o zonă de atingere de cel puțin 44 px
+  const alvo = e => { const x = e.target.closest('.term, .parte, .parte-hit'); return x && x._t ? x._t : x; };
+  const zone = () => document.querySelectorAll('svg .parte').forEach(t => {
+    const svg = t.ownerSVGElement, m = svg.getScreenCTM();
+    if (!m || !m.a || !t.getClientRects().length) return;
+    const b = t.getBBox(), sc = m.a, px = Math.max(0, (44 / sc - b.width) / 2), py = Math.max(0, (44 / sc - b.height) / 2);
+    let r = t._hit;
+    if (!r) { r = t._hit = document.createElementNS('http://www.w3.org/2000/svg', 'rect'); r.setAttribute('class', 'parte-hit'); r._t = t; t.before(r); }
+    const tr = t.getAttribute('transform'); if (tr) r.setAttribute('transform', tr); else r.removeAttribute('transform');
+    r.setAttribute('x', b.x - px - 4); r.setAttribute('y', b.y - py - 2); r.setAttribute('width', b.width + 2 * px + 8); r.setAttribute('height', b.height + 2 * py + 4);
+  });
+  if (document.querySelector('svg .parte')) {
+    let cz = 0; const plan = () => { clearTimeout(cz); cz = setTimeout(zone, 350); };
+    if (document.readyState === 'complete') plan(); else addEventListener('load', plan);
+    addEventListener('resize', plan);
+  }
+  document.addEventListener('click', e => { const sp = alvo(e); if (!sp) return; activ === sp && !fin ? ascunde() : arata(sp); });
+  document.addEventListener('keydown', e => { const sp = alvo(e); if (sp && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); activ === sp ? ascunde() : arata(sp); } });
   if (fin) {
-    art.addEventListener('mouseover', e => { const sp = e.target.closest('.term'); if (sp) { clearTimeout(ceasTip); arata(sp); } });
-    art.addEventListener('mouseout', e => { if (e.target.closest('.term')) ceasTip = setTimeout(ascunde, 250); });
+    document.addEventListener('mouseover', e => { const sp = alvo(e); if (sp) { clearTimeout(ceasTip); arata(sp); } });
+    document.addEventListener('mouseout', e => { if (alvo(e)) ceasTip = setTimeout(ascunde, 250); });
     tip.addEventListener('mouseenter', () => clearTimeout(ceasTip));
     tip.addEventListener('mouseleave', () => { ceasTip = setTimeout(ascunde, 250); });
   }
-  document.addEventListener('click', e => { if (activ && !e.target.closest('.term, .gl-tip')) ascunde(); });
+  document.addEventListener('click', e => { if (activ && !(alvo(e) || e.target.closest('.gl-tip'))) ascunde(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') ascunde(); });
   addEventListener('resize', ascunde);
 }

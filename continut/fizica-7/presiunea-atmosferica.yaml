@@ -13,6 +13,10 @@ hero_svg: |
   <g stroke="#fff" stroke-width="3"><path d="M240 110 H262 M240 318 H262 M251 110 V318"/></g>
   <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700"><text x="270" y="220" font-size="22">760 mm</text><text x="120" y="80" font-size="18">vid</text><text x="200" y="388" font-size="26" text-anchor="middle">p₀ = ρ · g · h</text></g>
   </svg>
+desen_note:
+  "760 mm": "Înălțimea coloanei de mercur la presiunea normală: 760 mmHg = 1 atm ≈ 101 325 Pa."
+  "vid": "Deasupra mercurului din tubul lui Torricelli rămâne vid (camera barometrică)."
+  "p₀ = ρ · g · h": "Presiunea atmosferică este egală cu presiunea coloanei de mercur care o echilibrează."
 ghiceste:
   intrebare: "Torricelli a folosit mercur. Dacă ar fi folosit apă, cam cât de lung ar fi trebuit să fie tubul?"
   variante: "a) Tot cam 76 cm · b) Cam 1,5 m · c) Peste 10 m"

@@ -15,6 +15,12 @@ hero_svg: |
   <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24"><text x="118" y="200">O</text><text x="368" y="182">M</text><text x="170" y="82">T₁</text><text x="170" y="318">T₂</text></g>
   <text x="200" y="385" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle">MT₁ = MT₂</text>
   </svg>
+desen_note:
+  "O": "Centrul cercului. Tangenta e perpendiculară pe raza dusă în punctul de tangență."
+  "M": "Punct exterior: din el pleacă exact două tangente."
+  "T₁": "Punct de tangență: raza OT₁ este perpendiculară pe tangentă."
+  "T₂": "Punct de tangență: raza OT₂ este perpendiculară pe tangentă."
+  "MT₁ = MT₂": "Tangentele duse dintr-un punct exterior sunt egale; MO este bisectoarea unghiului T₁MT₂."
 ghiceste:
   intrebare: "O dreaptă atinge un cerc într-un singur punct T. Ce unghi face ea cu raza OT?"
   variante: "a) 45° · b) 90° · c) depinde de dreaptă"

@@ -17,6 +17,9 @@ hero_svg: |
   <text x="100" y="360" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">molecule</text>
   <text x="100" y="382" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">mirositoare</text>
   </svg>
+desen_note:
+  "molecule": "Excitantul olfactiv e chimic: substanța odorantă e volatilă și trebuie să se dizolve în mucusul de pe mucoasa olfactivă."
+  "mirositoare": "Substanța odorantă e volatilă; ca să fie simțită, trebuie să se dizolve în mucus și să excite celulele receptoare olfactive."
 ghiceste:
   intrebare: "Intri dimineața în bucătărie și simți imediat mirosul de cafea. După zece minute în aceeași cameră, nu-l mai simți, deși cafeaua e tot acolo. Ce s-a întâmplat?"
   variante: "a) cafeaua s-a răcit și nu mai miroase · b) receptorii olfactivi s-au adaptat și trimit tot mai puține semnale · c) ți s-a înfundat nasul"

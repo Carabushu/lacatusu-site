@@ -13,6 +13,8 @@ hero_svg: |
   <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24"><text x="10" y="198">A</text><text x="192" y="350">B</text><text x="368" y="198">C</text><text x="192" y="48">D</text></g>
   <text x="200" y="390" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle">AC ⊥ BD</text>
   </svg>
+desen_note:
+  "AC ⊥ BD": "Diagonalele rombului sunt perpendiculare și sunt bisectoarele unghiurilor; ele împart rombul în 4 triunghiuri dreptunghice congruente."
 ghiceste:
   intrebare: "Patru bețe de aceeași lungime sunt prinse la capete ca să formeze un patrulater. Ce figură obții, oricum l-ai înclina?"
   variante: "a) Mereu un pătrat · b) Mereu un romb · c) Uneori un trapez"

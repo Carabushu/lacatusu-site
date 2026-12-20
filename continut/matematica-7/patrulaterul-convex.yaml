@@ -12,6 +12,9 @@ hero_svg: |
   <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="26"><text x="30" y="320">A</text><text x="340" y="345">B</text><text x="310" y="100">C</text><text x="90" y="68">D</text></g>
   <g font-family="Literata,Georgia,serif" fill="#ffd166" font-weight="700" font-size="24" text-anchor="middle"><text x="215" y="270">180°</text><text x="150" y="160">180°</text><text x="200" y="385" fill="#fff" font-size="30">180° + 180° = 360°</text></g>
   </svg>
+desen_note:
+  "180°": "Un triunghi are suma unghiurilor 180°."
+  "180° + 180° = 360°": "Diagonala împarte patrulaterul în două triunghiuri, deci ∢A + ∢B + ∢C + ∢D = 360°."
 ghiceste:
   intrebare: "Ai un patrulater convex cu trei unghiuri de 70°, 80° și 100°. Cât măsoară al patrulea unghi?"
   variante: "a) 90° · b) 110° · c) 290°"

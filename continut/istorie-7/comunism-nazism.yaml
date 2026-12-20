@@ -17,6 +17,11 @@ hero_svg: |
   <path d="M60 322 l8 16 l-8 16 M140 322 l8 16 l-8 16 M220 322 l8 16 l-8 16 M300 322 l8 16 l-8 16"/></g>
   <g fill="#fff"><rect x="30" y="300" width="8" height="80"/><rect x="190" y="300" width="8" height="80"/><rect x="360" y="300" width="8" height="80"/></g>
   </svg>
+desen_note:
+  "comunism": "Ideologie marxistă, adaptată de Lenin; bolșevicii iau puterea în Rusia în 1917, iar URSS apare în 1922. Cu Stalin: planuri cincinale, colectivizare forțată, Marea Teroare, Gulag."
+  "nazism": "Ideologia lui Hitler (Mein Kampf, 1924): rasism, antisemitism, „spațiu vital”, revanșă și anticomunism. Hitler devine cancelar în 1933 și Führer în 1934."
+  "partid": "Ambele regimuri au un partid unic."
+  "unic": "Partidul unic e prima trăsătură comună; mai sunt cultul personalității, propaganda, cenzura, teroarea și lagărele."
 ghiceste:
   intrebare: "În 1932 naziștii au devenit cel mai mare partid din parlamentul Germaniei. Cum au ajuns acolo?"
   variante: "a) printr-o lovitură de stat · b) prin voturi, în timpul crizei economice · c) au fost numiți de alte state"

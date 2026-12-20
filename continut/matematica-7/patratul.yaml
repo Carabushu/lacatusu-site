@@ -12,6 +12,8 @@ hero_svg: |
   <g stroke="#0f6e78" stroke-width="3" stroke-dasharray="9 7"><path d="M200 20 V380"/><path d="M20 200 H380"/><path d="M80 80 L320 320"/><path d="M320 80 L80 320"/></g>
   <text x="200" y="392" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="22" text-anchor="middle">4 axe de simetrie</text>
   </svg>
+desen_note:
+  "4 axe de simetrie": "Două sunt mediatoarele laturilor și două sunt diagonalele; mai are centrul de simetrie O."
 ghiceste:
   intrebare: "Indicatorul „Drum cu prioritate” are toate laturile egale și este așezat „pe vârf”. Ce figură este conturul lui?"
   variante: "a) Un romb care nu e pătrat · b) Un pătrat rotit · c) Un trapez"

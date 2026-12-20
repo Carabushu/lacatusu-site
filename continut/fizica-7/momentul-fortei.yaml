@@ -16,6 +16,10 @@ hero_svg: |
   <circle cx="70" cy="200" r="7" fill="#fff"/>
   <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="345" y="100" font-size="26">F</text><text x="195" y="295" font-size="24">b</text><text x="200" y="350" font-size="28">M = F · b</text></g>
   </svg>
+desen_note:
+  "F": "Forța perpendiculară pe bară dă momentul maxim."
+  "b": "Brațul forței: distanța perpendiculară de la centrul de rotație la dreapta suport a forței."
+  "M = F · b": "Momentul forței se măsoară în N · m. Dacă dreapta forței trece prin centrul de rotație, momentul este zero."
 ghiceste:
   intrebare: "Vrei să deșurubezi o piuliță foarte strânsă cu o cheie. Unde și cum apeși ca să-ți fie cel mai ușor?"
   variante: "a) Aproape de piuliță, perpendicular pe cheie · b) La capătul cheii, perpendicular pe ea · c) La capătul cheii, trăgând de-a lungul ei"

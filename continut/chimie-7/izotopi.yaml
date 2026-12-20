@@ -20,6 +20,14 @@ hero_svg: |
   <text x="200" y="60" font-size="17">același element, mase diferite</text>
   </g>
   </svg>
+desen_note:
+  "¹₁H": "Protiul: Z = 1, A = 1, deci niciun neutron."
+  "²₁H": "Deuteriul (D): Z = 1, A = 2, deci un neutron."
+  "³₁H": "Tritiul (T): Z = 1, A = 3, deci doi neutroni."
+  "protiu": "Protiul, ¹₁H, nu are neutroni."
+  "deuteriu": "Deuteriul, ²₁H (D), are un neutron."
+  "tritiu": "Tritiul, ³₁H (T), are doi neutroni."
+  "același element, mase diferite": "Izotopii au același Z (aceiași protoni și electroni), dar A diferit, fiindcă au alt număr de neutroni. Ocupă același loc în Tabelul periodic."
 ghiceste:
   intrebare: "Tabelul periodic scrie că masa atomică a clorului este 35,5. Dar un atom are un număr întreg de protoni și neutroni. Cum e posibil?"
   variante: "a) Clorul are jumătăți de neutroni · b) Clorul din natură e un amestec de atomi cu mase diferite, iar 35,5 e o medie · c) E o greșeală de tipar"

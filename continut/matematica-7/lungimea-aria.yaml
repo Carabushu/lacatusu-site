@@ -15,6 +15,9 @@ hero_svg: |
   <text x="270" y="190" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="34" text-anchor="middle">L = π · d</text>
   <text x="200" y="385" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="26" text-anchor="middle">π ≈ 3,14</text>
   </svg>
+desen_note:
+  "L = π · d": "Lungimea cercului: L = π · d = 2πR; semicercul are πR."
+  "π ≈ 3,14": "π = lungimea cercului împărțită la diametru, număr irațional: 3,14 < π < 3,15."
 ghiceste:
   intrebare: "O pizza mică are diametrul de 24 cm și costă 28 de lei; una mare are diametrul de 40 cm și costă 64 de lei. Diametrul celei mari e de 40 : 24 ≈ 1,7 ori mai mare. De câte ori mai multă pizza primești?"
   variante: "a) tot de cam 1,7 ori · b) de cam 2,8 ori · c) de 2 ori"

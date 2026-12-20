@@ -15,6 +15,11 @@ hero_svg: |
   <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24"><text x="160" y="38">A</text><text x="12" y="318">B</text><text x="366" y="318">C</text><text x="72" y="172">M</text><text x="276" y="172">N</text><text x="210" y="225" fill="#ffd166">G</text></g>
   <text x="300" y="370" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24" text-anchor="middle">MN = BC : 2</text>
   </svg>
+desen_note:
+  "G": "Centrul de greutate: punctul unde se taie medianele. AG = 2/3 · AD, adică AG = 2 · GD."
+  "M": "Mijlocul laturii AB."
+  "N": "Mijlocul laturii AC. Segmentul MN este linia mijlocie."
+  "MN = BC : 2": "Linia mijlocie e paralelă cu latura a treia (MN ∥ BC) și egală cu jumătate din ea."
 ghiceste:
   intrebare: "În triunghiul ABC, BC = 12 cm. Unești mijlocul lui AB cu mijlocul lui AC. Cât de lung este segmentul obținut?"
   variante: "a) 4 cm · b) 6 cm · c) depinde de forma triunghiului"

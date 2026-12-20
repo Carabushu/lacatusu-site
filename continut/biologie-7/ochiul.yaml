@@ -25,6 +25,8 @@ hero_svg: |
   </g>
   <text x="250" y="355" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">imagine răsturnată pe retină</text>
   </svg>
+desen_note:
+  "imagine răsturnată pe retină": "Razele de lumină se refractă în mediile transparente și se strâng pe retină, unde apare o imagine reală, răsturnată și mai mică decât obiectul."
 ghiceste:
   intrebare: "Ții un creion la un braț distanță și te uiți la el doar cu ochiul stâng, apoi doar cu cel drept. Creionul pare că „sare” într-o parte. Și totuși, cu ambii ochi deschiși, vezi un singur creion. De ce?"
   variante: "a) un ochi nu lucrează când îl ai pe celălalt deschis · b) fiecare retină face propria imagine, iar creierul le unește într-una singură · c) cristalinele celor doi ochi se unesc într-o singură lentilă"
