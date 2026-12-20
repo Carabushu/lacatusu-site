@@ -1,0 +1,49 @@
+<div class="lab pasi" id="anim-adv-adj">
+<h3>Animație: adjectiv sau adverb? Întreabă de cine depinde</h3>
+<svg viewBox="0 0 400 260" role="img" aria-label="Frumos lângă un substantiv e adjectiv și se acordă (cântec frumos, melodie frumoasă); lângă un verb e adverb și nu se schimbă (cântă frumos)">
+<g id="adv-adj-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Propoziții create pentru exercițiu. Săgeata pleacă de la cuvântul de care depinde „frumos”.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('adv-adj-desen'), u = Pasi.unelte(g);
+const B = {fill: '#0b4f8a', 'font-weight': 700}, R = {fill: '#c1121f', 'font-weight': 700};
+const sir = (y, parts, x0 = 16, fs = 20) => {
+  const poz = {}; let x = x0;
+  parts.forEach(([t, p, st]) => {
+    const e = u.el('text', Object.assign({x, y, 'font-size': fs, fill: 'currentColor', style: 'white-space:pre'}, p ? {'data-p': p} : {}, st || {}), t);
+    const w = e.getComputedTextLength(); if (p) poz[p] = {x, w}; x += w;
+  });
+  return poz;
+};
+// arc de la cuvântul regent la „frumos”, cu întrebarea
+const arc = (a, b, y, q, p, c) => {
+  const x1 = a.x + a.w / 2, x2 = b.x + b.w / 2, h = 26;
+  u.el('path', {d: `M${x1} ${y - 20} C${x1} ${y - 20 - h} ${x2} ${y - 20 - h} ${x2} ${y - 22}`, fill: 'none', stroke: c, 'stroke-width': 2, 'data-p': p});
+  u.el('path', {d: `M${x2 - 5} ${y - 30} L${x2} ${y - 21} L${x2 + 5} ${y - 30}`, fill: 'none', stroke: c, 'stroke-width': 2, 'data-p': p});
+  u.el('text', {x: (x1 + x2) / 2, y: y - 46, 'text-anchor': 'middle', 'font-size': 13, fill: c, 'font-style': 'italic', 'data-p': p}, q);
+};
+const a1 = sir(60, [['Am auzit un ', 'r1'], ['cântec', 's1', B], [' ', 'r1'], ['frumos', 'f1', R], ['.', 'r1']]);
+arc(a1.s1, a1.f1, 60, 'ce fel de cântec?', 'q1', '#0b4f8a');
+const a2 = sir(100, [['Am auzit o ', 'r2'], ['melodie', 's2', B], [' ', 'r2'], ['frumoasă', 'f2', R], ['.', 'r2']]);
+u.el('text', {x: 16, y: 124, 'font-size': 13, fill: '#0b4f8a', 'data-p': 'e1'}, '→ adjectiv: se acordă cu substantivul; atribut adjectival');
+const a3 = sir(186, [['Ana ', 'r3'], ['cântă', 'v1', B], [' ', 'r3'], ['frumos', 'f3', R], ['.', 'r3']]);
+arc(a3.v1, a3.f3, 186, 'cum cântă?', 'q2', '#2f7d32');
+const a4 = sir(186, [['  Ei ', 'r4'], ['cântă', 'v2', B], [' ', 'r4'], ['frumos', 'f4', R], ['.', 'r4']], a3.f3.x + a3.f3.w + 18);
+u.el('text', {x: 16, y: 212, 'font-size': 13, fill: '#2f7d32', 'data-p': 'e2'}, '→ adverb de mod: nu se schimbă; circumstanțial de mod');
+u.el('text', {x: 16, y: 248, 'font-size': 15, fill: 'currentColor', 'data-p': 'deriv'}, 'Adverbe derivate: prieten + -ește → prietenește');
+const h = {o: 0};
+Pasi.porneste(document.getElementById('anim-adv-adj'), {
+  start: {q1: h, r2: h, s2: h, f2: h, e1: h, r3: h, v1: h, f3: h, q2: h, r4: h, v2: h, f4: h, e2: h, deriv: h},
+  pasi: [
+    { titlu: 'Lângă un substantiv', text: '<b>Un cântec frumos.</b> „Frumos” lămurește substantivul „cântec”: răspunde la întrebarea <b>ce fel de cântec?</b>', fa: {q1: {o: 1}} },
+    { titlu: 'Se acordă', text: 'Schimbă substantivul cu unul feminin: <b>o melodie frumoasă</b>. Cuvântul se schimbă și el: e <b>adjectiv</b> (parte de vorbire flexibilă), cu funcția de <b>atribut adjectival</b>.', fa: {r2: {o: 1}, s2: {o: 1}, f2: {o: 1, d: 300}, e1: {o: 1, d: 500}} },
+    { titlu: 'Lângă un verb', text: '<b>Ana cântă frumos.</b> Acum „frumos” lămurește verbul „cântă”: răspunde la întrebarea <b>cum cântă?</b>', fa: {r3: {o: 1}, v1: {o: 1}, f3: {o: 1}, q2: {o: 1, d: 300}} },
+    { titlu: 'Nu se schimbă', text: 'Oricine ar cânta (Ana, ei, ele), cuvântul rămâne <b>frumos</b>: e <b>adverb de mod</b> (parte de vorbire neflexibilă), cu funcția de <b>circumstanțial de mod</b>.', fa: {r4: {o: 1}, v2: {o: 1}, f4: {o: 1, d: 200}, e2: {o: 1, d: 400}} },
+    { titlu: 'Adverbe derivate', text: 'Unele adverbe de mod se fac cu sufixul <b>-ește</b>: <b>prietenește</b>, <b>regește</b>, <b>românește</b>. Testul rămâne același: dacă lămurește un verb și nu se schimbă, e adverb.', fa: {deriv: {o: 1}} },
+  ]
+});
+}
+</script>

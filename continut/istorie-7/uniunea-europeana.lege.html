@@ -1,0 +1,43 @@
+<div class="lab pasi" id="anim-ue-lege">
+<h3>Animație: drumul unei legi europene</h3>
+<svg viewBox="0 0 400 294" role="img" aria-label="Comisia Europeană propune legea, Parlamentul European și Consiliul UE o votează, statele o aplică, iar Curtea de Justiție veghează">
+<g id="ue-lege-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Schemă simplificată a procedurii legislative obișnuite a UE. Uneori Parlamentul și Consiliul au nevoie de mai multe „lecturi” până cad de acord.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('ue-lege-desen'), u = Pasi.unelte(g);
+const P = [[68, 70], [200, 70], [332, 70], [332, 162], [200, 162], [68, 162]], S = [["Comisia", "Europeană"], ["Parlamentul", "European"], ["Consiliul UE", "(miniștrii)"], ["Legea", "e adoptată"], ["Statele", "membre"], ["Curtea", "de Justiție"]];
+if ("procedura obișnuită, simplificat") u.el('text', {x: 200, y: 22, 'text-anchor': 'middle', 'font-size': 14, fill: 'currentColor', 'font-style': 'italic'}, "procedura obișnuită, simplificat");
+for (let i = 1; i < P.length; i++) {
+  const [a, b] = [P[i - 1], P[i]];
+  if (a[1] === b[1]) { const s = Math.sign(b[0] - a[0]); u.sageata(a[0] + s * 56, a[1], b[0] - s * 58, b[1], {c: 'var(--acc)', p: 'a' + i, w: 3}); }
+  else u.sageata(a[0], a[1] + 25, b[0], b[1] - 27, {c: 'var(--acc)', p: 'a' + i, w: 3});
+}
+P.forEach(([x, y], i) => {
+  u.el('rect', {x: x - 54, y: y - 24, width: 108, height: 48, rx: 10, fill: 'var(--bg)', stroke: 'var(--acc)', 'stroke-width': 2, 'data-p': 'b' + i});
+  const [r1, r2] = S[i];
+  u.el('text', {x, y: r2 ? y - 3 : y + 5, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 700, fill: 'currentColor', 'data-p': 't' + i}, r1);
+  if (r2) u.el('text', {x, y: y + 14, 'text-anchor': 'middle', 'font-size': 13, fill: 'currentColor', 'data-p': 't' + i}, r2);
+});
+const punct = u.el('circle', {cx: P[0][0], cy: P[0][1] - 24, r: 7, fill: '#e0a800', stroke: '#7a5a00', 'stroke-width': 1.5, 'data-p': 'pt'});
+if ("Și în România") { const a = P[P.length - 1], b = [68, 254];
+  if (a[1] === b[1]) { const s = Math.sign(b[0] - a[0]); u.sageata(a[0] + s * 56, a[1], b[0] - s * 40, b[1], {c: 'var(--acc)', p: 'jos', w: 3}); }
+  else u.sageata(a[0], a[1] + 25, b[0], b[1] - 20, {c: 'var(--acc)', p: 'jos', w: 3});
+  "Și în România".split('|').forEach((r, k, all) => u.el('text', {x: b[0], y: b[1] + 6 + (k - (all.length - 1) / 2) * 19, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'jos'}, r)); }
+const start = {pt: {o: 0}, jos: {o: 0}};
+P.forEach((_, i) => { start['b' + i] = {o: .3}; start['t' + i] = {o: .3}; if (i) start['a' + i] = {o: 0}; });
+const pasi = [["Propunerea", "<b>Comisia Europeană</b>, executivul Uniunii, <b>propune</b> legea. De exemplu: o regulă comună pentru încărcătoarele de telefon."], ["Parlamentul", "<b>Parlamentul European</b>, cu deputați aleși direct de cetățeni, <b>dezbate</b> propunerea și o <b>votează</b>. Poate cere modificări."], ["Consiliul UE", "<b>Consiliul Uniunii Europene</b>, format din <b>miniștrii</b> statelor membre, votează și el. Legea trece doar dacă Parlamentul și Consiliul sunt de acord pe același text: <b>adoptă legile împreună</b>."], ["Adoptarea", "Când cele două instituții au votat același text, legea este <b>adoptată</b> și publicată."], ["Aplicarea", "Cele <b>27 de state</b> o aplică. Unele legi (regulamentele) se aplică direct; altele (directivele) trebuie trecute întâi în legile fiecărei țări."], ["Controlul", "<b>Curtea de Justiție a UE</b> verifică dacă legea e respectată și o interpretează la fel pentru toți. Așa arată <b>separarea puterilor</b> în UE."], ["Și în România", "Legea se aplică și în <b>România</b>, membră a UE din 2007. Comisia propune, Parlamentul și Consiliul votează, Curtea veghează."]].map(([titlu, text], k) => {
+  const fa = {};
+  if (k < P.length) {
+    fa['b' + k] = {o: 1, w: 4.5}; fa['t' + k] = {o: 1}; if (k) fa['a' + k] = {o: 1};
+    if (k) fa['b' + (k - 1)] = {w: 2};
+    fa.pt = {o: 1, x: P[k][0] - P[0][0], y: P[k][1] - P[0][1]};
+  } else { fa.jos = {o: 1}; fa.pt = {o: 0}; fa['b' + (P.length - 1)] = {w: 2}; }
+  return {titlu, text, fa};
+});
+Pasi.porneste(document.getElementById("anim-ue-lege"), {start, pasi});
+}
+</script>

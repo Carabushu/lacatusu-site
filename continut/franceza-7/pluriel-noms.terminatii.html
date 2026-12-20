@@ -1,0 +1,54 @@
+<div class="lab pasi" id="anim-pl-term">
+<h3>Animație: ce se întâmplă cu terminația la plural</h3>
+<svg viewBox="0 0 400 260" role="img" aria-label="un enfant devine des enfants, un bureau devine des bureaux, un journal devine des journaux, un festival devine des festivals, un cours rămâne des cours">
+<g id="pl-term-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Roșu: terminația care se schimbă la plural. Atinge un cuvânt ca să-l auzi.</p>
+</div>
+<style>#anim-pl-term .fr{cursor:pointer}</style>
+<script src="../franceza.js"></script>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('pl-term-desen'), u = Pasi.unelte(g);
+const R = '#c1121f';
+// [articol, rădăcină, terminația la singular, terminația la plural, nota]
+const C = [
+  ['un', 'enfant', '', 's', '+ s (nu se aude)'],
+  ['un', 'bureau', '', 'x', '-eau → -eaux'],
+  ['un', 'journ', 'al', 'aux', '-al → -aux'],
+  ['un', 'festival', '', 's', 'excepție: + s'],
+  ['un', 'cours', '', '', 'în -s: rămâne la fel'],
+];
+const start = {}, fa = [];
+C.forEach(([art, rad, s1, s2, nota], i) => {
+  const y = 42 + i * 46, gr = u.el('g', {class: 'fr', 'data-fr': `${art} ${rad}${s1}`, 'data-p': 'c' + i}), ug = Pasi.unelte(gr);
+  ug.el('text', {x: 16, y, 'font-size': 22, fill: 'currentColor', 'font-style': 'italic', 'data-p': 'a' + i}, art);
+  const r = ug.el('text', {x: 62, y, 'font-size': 22, fill: 'currentColor', 'font-style': 'italic', style: 'white-space:pre'}, rad);
+  const w = r.getComputedTextLength();
+  ug.el('text', {x: 62 + w, y, 'font-size': 22, fill: R, 'font-weight': 700, 'font-style': 'italic', 'data-p': 't' + i}, s1);
+  u.el('text', {x: 240, y, 'font-size': 14, fill: R, 'font-weight': 700, 'data-p': 'n' + i}, nota);
+  start['n' + i] = {o: 0};
+  fa.push({['a' + i]: {t: 'des'}, ['t' + i]: {t: s2}, ['n' + i]: {o: 1}, ['c' + i]: {x: 0}});
+  gr.dataset.pl = `des ${rad}${s2}`;
+});
+const TX = [
+  ['Singularul', 'Cinci substantive la singular. Fiecare face pluralul în alt fel. Urmărește <b>terminația</b>.'],
+  ['Regula generală', '<i>un enfant → des enfants</i>: regula generală e <b>+ s</b>. Atenție: <b>s</b>-ul de la plural <b>nu se aude</b>; pluralul se aude doar în articol (<i>un</i> → <i>des</i>).'],
+  ['-eau → -eaux', '<i>un bureau → des bureaux</i>: cuvintele în <b>-eau</b> primesc <b>x</b>, nu s. La fel: <i>des tableaux, des cadeaux, des châteaux</i>.'],
+  ['-al → -aux', '<i>un journal → des journaux</i>: <b>-al</b> devine <b>-aux</b>. Aici diferența <b>se aude</b>: [ʒuʁnal] → [ʒuʁno]. La fel: <i>des animaux, des chevaux</i>.'],
+  ['Excepțiile', '<i>un festival → des festivals</i>: câteva cuvinte în -al iau doar <b>s</b>: <i>des bals, des carnavals, des festivals</i>.'],
+  ['Rămâne la fel', '<i>un cours → des cours</i>: cuvintele terminate deja în <b>-s, -x, -z</b> nu se schimbă: <i>des noix, des nez</i>. Numai articolul arată pluralul.'],
+];
+const pasi = TX.map(([titlu, text], k) => {
+  const f = {};
+  for (let j = 0; j < k; j++) Object.assign(f, fa[j]);
+  if (k) { const i = k - 1; f['t' + i] = Object.assign({}, fa[i]['t' + i]); f['t' + i].d = 250; }
+    return {titlu, text, fa: f};
+});
+Pasi.porneste(document.getElementById('anim-pl-term'), {start, pasi});
+// la atingere: forma pe care o vezi acum (singular sau plural)
+const lab = document.getElementById('anim-pl-term');
+lab.querySelectorAll('g.fr').forEach(gr => gr.addEventListener('click', () => { if (window.FR) FR.spune(gr.querySelector('[data-p^="a"]').textContent === 'des' ? gr.dataset.pl : gr.dataset.fr); }));
+}
+</script>

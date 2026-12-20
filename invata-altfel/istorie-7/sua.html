@@ -110,6 +110,69 @@ lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => 
 }
 </script>
 
+<p>Cum lucrează cele trei puteri împreună când se face o lege:</p>
+<div class="lab pasi" id="anim-sua-lege">
+<h3>Animație: cum devine o propunere lege în SUA</h3>
+<svg viewBox="0 0 400 330" role="img" aria-label="Propunerea trece prin Camera Reprezentanților și Senat, ajunge la Președinte, care semnează sau pune veto; Congresul poate trece peste veto cu două treimi din voturi">
+<g id="sua-lege-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Schemă simplificată. Exemplul: Legea securității sociale (pensiile pentru bătrâni), semnată de Roosevelt pe 14 august 1935.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('sua-lege-desen'), u = Pasi.unelte(g);
+const cutie = (x, y, w, r1, r2, p, c) => {
+  u.el('rect', {x: x - w / 2, y: y - 24, width: w, height: 48, rx: 10, fill: 'var(--bg)', stroke: c || 'var(--acc)', 'stroke-width': 2.5, 'data-p': p});
+  u.el('text', {x, y: r2 ? y - 3 : y + 5, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 700, fill: 'currentColor', 'data-p': p}, r1);
+  if (r2) u.el('text', {x, y: y + 14, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor', 'data-p': p}, r2);
+};
+// Congresul: cele două camere
+u.el('rect', {x: 10, y: 14, width: 250, height: 92, rx: 12, fill: 'none', stroke: '#7a4410', 'stroke-dasharray': '5 4', 'data-p': 'congres'});
+u.el('text', {x: 135, y: 30, 'text-anchor': 'middle', 'font-size': 13, fill: '#7a4410', 'font-weight': 700, 'data-p': 'congres'}, 'CONGRESUL (puterea legislativă)');
+cutie(72, 68, 110, 'Camera', 'Reprezentanților', 'camera');
+cutie(198, 68, 104, 'Senatul', '', 'senat');
+u.sageata(128, 68, 144, 68, {c: 'var(--acc)', p: 'a1', w: 3});
+cutie(330, 68, 120, 'Președintele', '(puterea executivă)', 'pres', '#7a4410');
+u.sageata(251, 68, 268, 68, {c: 'var(--acc)', p: 'a2', w: 3});
+// doc care circulă
+const dg = u.el('g', {'data-p': 'doc'}), ud = Pasi.unelte(dg);
+ud.el('rect', {x: 52, y: 118, width: 40, height: 50, rx: 3, fill: '#fff', stroke: '#7a8899', 'stroke-width': 1.5});
+[128, 136, 144, 152].forEach(y => ud.el('line', {x1: 58, y1: y, x2: 86, y2: y, stroke: '#9aa5b1'}));
+ud.el('text', {x: 72, y: 186, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, 'propunerea');
+// ramura: semnează
+u.sageata(300, 94, 250, 200, {c: '#2f7d32', p: 'semn', w: 3});
+u.el('text', {x: 236, y: 150, 'text-anchor': 'end', 'font-size': 13, fill: '#2f7d32', 'font-weight': 700, 'data-p': 'semn'}, 'semnează');
+cutie(220, 230, 110, 'LEGE', '', 'lege', '#2f7d32');
+// ramura: veto
+u.sageata(360, 94, 360, 196, {c: '#c1121f', p: 'veto', w: 3});
+u.el('text', {x: 366, y: 150, 'font-size': 13, fill: '#c1121f', 'font-weight': 700, 'data-p': 'veto'}, 'veto');
+cutie(340, 230, 104, 'înapoi la', 'Congres', 'inapoi', '#c1121f');
+u.el('text', {x: 340, y: 274, 'text-anchor': 'middle', 'font-size': 12, fill: '#c1121f', 'data-p': 'doi'}, '2/3 din voturi');
+u.el('text', {x: 340, y: 289, 'text-anchor': 'middle', 'font-size': 12, fill: '#c1121f', 'data-p': 'doi'}, 'în ambele camere');
+u.sageata(286, 236, 278, 236, {c: '#c1121f', p: 'doi', w: 3});
+// Curtea Supremă
+cutie(80, 290, 140, 'Curtea Supremă', '(puterea judecătorească)', 'curte', '#7a4410');
+u.el('text', {x: 80, y: 250, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor', 'data-p': 'curte'}, 'verifică dacă legea');
+u.el('text', {x: 80, y: 264, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor', 'data-p': 'curte'}, 'respectă Constituția');
+u.sageata(166, 234, 156, 264, {c: '#7a4410', p: 'curte', w: 2.5});
+const ascuns = {o: 0};
+Pasi.porneste(document.getElementById('anim-sua-lege'), {
+  start: {a1: ascuns, a2: ascuns, semn: ascuns, lege: ascuns, veto: ascuns, inapoi: ascuns, doi: ascuns, curte: ascuns, senat: {o: .35}, pres: {o: .35}, doc: {o: 0}},
+  pasi: [
+    { titlu: 'Propunerea', text: 'O propunere de lege pornește din <b>Congres</b>, puterea legislativă, cu cele două camere. În 1935, de exemplu, Congresul a discutat legea pensiilor pentru bătrâni, din programul <b>New Deal</b>.', fa: {doc: {o: 1}} },
+    { titlu: 'Camera Reprezentanților', text: '<b>Camera Reprezentanților</b> dezbate propunerea și o votează.', fa: {doc: {o: 0}, camera: {w: 4.5}} },
+    { titlu: 'Senatul', text: 'Apoi <b>Senatul</b> votează același text. Legea trece doar dacă o votează <b>ambele camere</b>.', fa: {a1: {o: 1}, senat: {o: 1, w: 4.5}, camera: {w: 2.5}, doc: {o: 0}} },
+    { titlu: 'Președintele', text: 'Propunerea votată ajunge la <b>Președinte</b>, puterea executivă.', fa: {a2: {o: 1}, pres: {o: 1, w: 4.5}, senat: {w: 2.5}, doc: {o: 0}} },
+    { titlu: 'Semnătura', text: 'Dacă Președintele o <b>semnează</b>, propunerea devine <b>lege</b>. Așa a făcut Roosevelt cu legea pensiilor, pe 14 august 1935.', fa: {semn: {o: 1}, lege: {o: 1, w: 4.5}, pres: {w: 2.5}, doc: {o: 0}} },
+    { titlu: 'Dreptul de veto', text: 'Dar Președintele poate și <b>refuza</b>: are <b>drept de veto</b>. Atunci propunerea se întoarce la Congres.', fa: {semn: {o: .25}, lege: {o: .35, w: 2.5}, veto: {o: 1}, inapoi: {o: 1, w: 4.5}, doc: {o: 0}} },
+    { titlu: 'Peste veto', text: 'Congresul poate trece peste veto dacă <b>două treimi</b> din membrii fiecărei camere votează din nou pentru. Atunci propunerea devine lege și fără semnătura Președintelui.', fa: {doi: {o: 1}, lege: {o: 1, w: 4.5}, inapoi: {w: 2.5}, doc: {o: 0}} },
+    { titlu: 'Curtea Supremă', text: 'La final, <b>Curtea Supremă</b> poate verifica dacă o lege respectă <b>Constituția</b>. Fiecare putere o controlează pe cealaltă: asta înseamnă <b>separarea puterilor</b>.', fa: {curte: {o: 1}} },
+  ]
+});
+}
+</script>
+
 
 <div class="test"><div><h3>Ce cere testul (după manual)</h3><p><strong>Schema din manual:</strong> Senatul are 100 de membri aleși pe 6 ani, Camera Reprezentanților 453 de membri aleși pe 2 ani; votul era universal din 1920.</p></div><div><h3>Ce știu istoricii azi</h3><p><strong>În perioada interbelică</strong>, Senatul avea <strong>96</strong> de membri (2 din fiecare din cele 48 de state); 100 sunt abia din 1959. Camera Reprezentanților are <strong>435</strong> de membri din 1913 (453 e o greșeală de tipar). Iar „vot universal” era mai mult pe hârtie: în statele din sud, majoritatea <strong>afro-americanilor</strong> erau împiedicați să voteze, prin taxe și teste nedrepte, până în anii 1960.</p></div></div>
 
@@ -203,6 +266,7 @@ lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => 
 <li><a href="https://www.britannica.com/biography/Franklin-D-Roosevelt">Franklin D. Roosevelt</a> (Britannica): ales de patru ori, „fireside chats”, mort în aprilie 1945.</li>
 <li><a href="https://www.ssa.gov/history/35act.html">Social Security Act (1935)</a> (Social Security Administration): asigurările sociale din august 1935.</li>
 <li><a href="https://en.wikipedia.org/wiki/1923_Constitution_of_Romania">1923 Constitution of Romania</a> (Wikipedia): monarhie constituțională, separarea puterilor.</li>
+<li><a href="https://en.wikipedia.org/wiki/Article_One_of_the_United_States_Constitution">Article One of the U.S. Constitution</a> (Wikipedia): legile trec prin ambele camere, dreptul de veto și votul de două treimi. <a href="https://en.wikipedia.org/wiki/Social_Security_Act">Social Security Act</a> (Wikipedia): semnată de Roosevelt pe 14 august 1935.</li>
 </ul>
 </article>
 
