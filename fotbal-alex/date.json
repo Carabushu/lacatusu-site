@@ -1,6 +1,6 @@
 {
  "proba": false,
- "actualizat": "2026-12-20T12:13+02:00",
+ "actualizat": "2026-12-20T17:13+02:00",
  "ziua": "2026-12-19",
  "meciuri": [
   {
@@ -50,17 +50,6 @@
   {
    "liga": "BL1",
    "data": "2026-12-19T16:30+02:00",
-   "gazde": "Augsburg",
-   "oaspeti": "SC Paderborn",
-   "gazde_full": "FC Augsburg",
-   "oaspeti_full": "SC Paderborn 07",
-   "sg": 3,
-   "so": 2,
-   "stare": "FINISHED"
-  },
-  {
-   "liga": "BL1",
-   "data": "2026-12-19T16:30+02:00",
    "gazde": "Mainz",
    "oaspeti": "1. FC Köln",
    "gazde_full": "1. FSV Mainz 05",
@@ -78,6 +67,17 @@
    "oaspeti_full": "Hamburger SV",
    "sg": 1,
    "so": 1,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "BL1",
+   "data": "2026-12-19T16:30+02:00",
+   "gazde": "Augsburg",
+   "oaspeti": "SC Paderborn",
+   "gazde_full": "FC Augsburg",
+   "oaspeti_full": "SC Paderborn 07",
+   "sg": 3,
+   "so": 2,
    "stare": "FINISHED"
   },
   {
@@ -136,17 +136,6 @@
    "stare": "FINISHED"
   },
   {
-   "liga": "BL1",
-   "data": "2026-12-19T19:30+02:00",
-   "gazde": "RB Leipzig",
-   "oaspeti": "Dortmund",
-   "gazde_full": "RB Leipzig",
-   "oaspeti_full": "Borussia Dortmund",
-   "sg": 2,
-   "so": 0,
-   "stare": "FINISHED"
-  },
-  {
    "liga": "PL",
    "data": "2026-12-19T19:30+02:00",
    "gazde": "Liverpool",
@@ -155,6 +144,17 @@
    "oaspeti_full": "Tottenham Hotspur FC",
    "sg": 2,
    "so": 1,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "BL1",
+   "data": "2026-12-19T19:30+02:00",
+   "gazde": "RB Leipzig",
+   "oaspeti": "Dortmund",
+   "gazde_full": "RB Leipzig",
+   "oaspeti_full": "Borussia Dortmund",
+   "sg": 2,
+   "so": 0,
    "stare": "FINISHED"
   },
   {
@@ -265,31 +265,31 @@
    },
    {
     "loc": 11,
+    "echipa": "Rayo Vallecano",
+    "full": "Rayo Vallecano de Madrid",
+    "meciuri": 17,
+    "puncte": 21
+   },
+   {
+    "loc": 12,
     "echipa": "Santander",
     "full": "Real Racing Club de Santander",
     "meciuri": 17,
     "puncte": 21
    },
    {
-    "loc": 12,
+    "loc": 13,
     "echipa": "Deportivo",
     "full": "RC Deportivo La Coruña",
     "meciuri": 16,
     "puncte": 19
    },
    {
-    "loc": 13,
+    "loc": 14,
     "echipa": "Osasuna",
     "full": "CA Osasuna",
     "meciuri": 17,
     "puncte": 19
-   },
-   {
-    "loc": 14,
-    "echipa": "Rayo Vallecano",
-    "full": "Rayo Vallecano de Madrid",
-    "meciuri": 16,
-    "puncte": 18
    },
    {
     "loc": 15,
@@ -330,7 +330,7 @@
     "loc": 20,
     "echipa": "Málaga",
     "full": "Málaga CF",
-    "meciuri": 16,
+    "meciuri": 17,
     "puncte": 5
    }
   ],
@@ -516,8 +516,8 @@
     "loc": 8,
     "echipa": "Bologna",
     "full": "Bologna FC 1909",
-    "meciuri": 15,
-    "puncte": 22
+    "meciuri": 16,
+    "puncte": 25
    },
    {
     "loc": 9,
@@ -535,31 +535,31 @@
    },
    {
     "loc": 11,
+    "echipa": "Torino",
+    "full": "Torino FC",
+    "meciuri": 16,
+    "puncte": 19
+   },
+   {
+    "loc": 12,
+    "echipa": "Monza",
+    "full": "AC Monza",
+    "meciuri": 16,
+    "puncte": 17
+   },
+   {
+    "loc": 13,
     "echipa": "Genoa",
     "full": "Genoa CFC",
     "meciuri": 15,
     "puncte": 17
    },
    {
-    "loc": 12,
+    "loc": 14,
     "echipa": "Cagliari",
     "full": "Cagliari Calcio",
-    "meciuri": 15,
+    "meciuri": 16,
     "puncte": 17
-   },
-   {
-    "loc": 13,
-    "echipa": "Torino",
-    "full": "Torino FC",
-    "meciuri": 15,
-    "puncte": 16
-   },
-   {
-    "loc": 14,
-    "echipa": "Monza",
-    "full": "AC Monza",
-    "meciuri": 15,
-    "puncte": 16
    },
    {
     "loc": 15,
@@ -579,15 +579,15 @@
     "loc": 17,
     "echipa": "Fiorentina",
     "full": "ACF Fiorentina",
-    "meciuri": 15,
+    "meciuri": 16,
     "puncte": 12
    },
    {
     "loc": 18,
     "echipa": "Venezia FC",
     "full": "Venezia FC",
-    "meciuri": 15,
-    "puncte": 11
+    "meciuri": 16,
+    "puncte": 12
    },
    {
     "loc": 19,
@@ -614,24 +614,24 @@
    },
    {
     "loc": 2,
+    "echipa": "Freiburg",
+    "full": "SC Freiburg",
+    "meciuri": 14,
+    "puncte": 30
+   },
+   {
+    "loc": 3,
     "echipa": "Dortmund",
     "full": "Borussia Dortmund",
     "meciuri": 14,
     "puncte": 30
    },
    {
-    "loc": 3,
+    "loc": 4,
     "echipa": "Bayern",
     "full": "FC Bayern München",
     "meciuri": 14,
     "puncte": 29
-   },
-   {
-    "loc": 4,
-    "echipa": "Freiburg",
-    "full": "SC Freiburg",
-    "meciuri": 13,
-    "puncte": 27
    },
    {
     "loc": 5,
@@ -677,15 +677,15 @@
    },
    {
     "loc": 11,
-    "echipa": "Stuttgart",
-    "full": "VfB Stuttgart",
-    "meciuri": 13,
+    "echipa": "Mainz",
+    "full": "1. FSV Mainz 05",
+    "meciuri": 14,
     "puncte": 17
    },
    {
     "loc": 12,
-    "echipa": "Mainz",
-    "full": "1. FSV Mainz 05",
+    "echipa": "Stuttgart",
+    "full": "VfB Stuttgart",
     "meciuri": 14,
     "puncte": 17
    },
@@ -749,17 +749,17 @@
    },
    {
     "loc": 3,
+    "echipa": "Brighton Hove",
+    "full": "Brighton & Hove Albion FC",
+    "meciuri": 16,
+    "puncte": 30
+   },
+   {
+    "loc": 4,
     "echipa": "Liverpool",
     "full": "Liverpool FC",
     "meciuri": 16,
     "puncte": 29
-   },
-   {
-    "loc": 4,
-    "echipa": "Brighton Hove",
-    "full": "Brighton & Hove Albion FC",
-    "meciuri": 15,
-    "puncte": 27
    },
    {
     "loc": 5,
@@ -819,151 +819,63 @@
    },
    {
     "loc": 13,
-    "echipa": "Everton",
-    "full": "Everton FC",
-    "meciuri": 15,
+    "echipa": "Nottingham",
+    "full": "Nottingham Forest FC",
+    "meciuri": 16,
     "puncte": 18
    },
    {
     "loc": 14,
+    "echipa": "Everton",
+    "full": "Everton FC",
+    "meciuri": 16,
+    "puncte": 18
+   },
+   {
+    "loc": 15,
     "echipa": "Coventry City",
     "full": "Coventry City FC",
     "meciuri": 16,
     "puncte": 16
    },
    {
-    "loc": 15,
-    "echipa": "Nottingham",
-    "full": "Nottingham Forest FC",
-    "meciuri": 15,
-    "puncte": 15
+    "loc": 16,
+    "echipa": "Crystal Palace",
+    "full": "Crystal Palace FC",
+    "meciuri": 16,
+    "puncte": 14
    },
    {
-    "loc": 16,
+    "loc": 17,
     "echipa": "Fulham",
     "full": "Fulham FC",
     "meciuri": 16,
     "puncte": 13
    },
    {
-    "loc": 17,
+    "loc": 18,
     "echipa": "Sunderland",
     "full": "Sunderland AFC",
-    "meciuri": 15,
+    "meciuri": 16,
     "puncte": 13
    },
    {
-    "loc": 18,
+    "loc": 19,
     "echipa": "Ipswich Town",
     "full": "Ipswich Town FC",
-    "meciuri": 15,
+    "meciuri": 16,
     "puncte": 12
    },
    {
-    "loc": 19,
+    "loc": 20,
     "echipa": "Man United",
     "full": "Manchester United FC",
-    "meciuri": 15,
-    "puncte": 11
-   },
-   {
-    "loc": 20,
-    "echipa": "Crystal Palace",
-    "full": "Crystal Palace FC",
     "meciuri": 15,
     "puncte": 11
    }
   ]
  },
  "urmatoare": [
-  {
-   "liga": "SA",
-   "data": "2026-12-20T13:30+02:00",
-   "gazde": "Fiorentina",
-   "oaspeti": "Bologna",
-   "gazde_full": "ACF Fiorentina",
-   "oaspeti_full": "Bologna FC 1909",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
-  {
-   "liga": "PD",
-   "data": "2026-12-20T15:00+02:00",
-   "gazde": "Rayo Vallecano",
-   "oaspeti": "Málaga",
-   "gazde_full": "Rayo Vallecano de Madrid",
-   "oaspeti_full": "Málaga CF",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
-  {
-   "liga": "SA",
-   "data": "2026-12-20T16:00+02:00",
-   "gazde": "Torino",
-   "oaspeti": "Cagliari",
-   "gazde_full": "Torino FC",
-   "oaspeti_full": "Cagliari Calcio",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
-  {
-   "liga": "SA",
-   "data": "2026-12-20T16:00+02:00",
-   "gazde": "Venezia FC",
-   "oaspeti": "Monza",
-   "gazde_full": "Venezia FC",
-   "oaspeti_full": "AC Monza",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
-  {
-   "liga": "PL",
-   "data": "2026-12-20T16:00+02:00",
-   "gazde": "Brighton Hove",
-   "oaspeti": "Ipswich Town",
-   "gazde_full": "Brighton & Hove Albion FC",
-   "oaspeti_full": "Ipswich Town FC",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
-  {
-   "liga": "PL",
-   "data": "2026-12-20T16:00+02:00",
-   "gazde": "Nottingham",
-   "oaspeti": "Everton",
-   "gazde_full": "Nottingham Forest FC",
-   "oaspeti_full": "Everton FC",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
-  {
-   "liga": "PL",
-   "data": "2026-12-20T16:00+02:00",
-   "gazde": "Sunderland",
-   "oaspeti": "Crystal Palace",
-   "gazde_full": "Sunderland AFC",
-   "oaspeti_full": "Crystal Palace FC",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
-  {
-   "liga": "BL1",
-   "data": "2026-12-20T16:30+02:00",
-   "gazde": "Freiburg",
-   "oaspeti": "Stuttgart",
-   "gazde_full": "SC Freiburg",
-   "oaspeti_full": "VfB Stuttgart",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
   {
    "liga": "PD",
    "data": "2026-12-20T17:15+02:00",
