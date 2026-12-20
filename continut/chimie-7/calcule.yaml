@@ -121,6 +121,13 @@ sectiuni:
     - Împarți toate rezultatele la **cel mai mic** dintre ele: obții raportul atomic, adică indicii.
     :::
 
+    :::ordine Formula din procente
+    intrebare: Pune în ordine pașii prin care afli formula unei substanțe din compoziția procentuală.
+    - Consideri 100 g de substanță | Procentele devin grame.
+    - Împarți fiecare masă la masa atomică a elementului | Afli molii de atomi.
+    - Împarți toate rezultatele la cel mai mic dintre ele | Obții raportul atomic, adică indicii.
+    :::
+
     :::box Problemă rezolvată: 40% Ca, 12% C, 48% O
     În 100 g: 40 g Ca, 12 g C, 48 g O.
 

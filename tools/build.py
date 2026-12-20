@@ -13,6 +13,8 @@ Citește continut/<materie>-<clasa>/materie.yaml și continut/<materie>-<clasa>/
   :::sortare Titlu    joc de sortare (motorul invata-altfel/sortare.js): rând „cutii: A | B | C”, apoi câte
                       un rând „- carte | numărul cutiei | explicație”; opțional „nota: …”, mai multe seturi
                       cu „## Întrebarea setului” + „cutii:”, „runda: 12” (câte cărți în Provocare)
+  :::ordine Titlu     joc „Pune în ordine” (invata-altfel/ordine.js): rânduri „- pas | explicație | etichetă (an, dată; opțional)”
+                      scrise în ORDINEA CORECTĂ (4–8 pași); opțional „intrebare: …” și „nota: …”. Jocul le amestecă.
   :::rezolvat Titlu   exemplu rezolvat pas cu pas: textul de la început = cerința; apoi câte un rând „- pas”
                       (pașii apar pe rând, la apăsare); după pași, alt text (opțional) = concluzia, arătată la final
   :::randul Titlu     „Rândul tău”: problema, apoi rândurile „raspuns: 2,5 | mol” (număr cu virgulă sau text,
@@ -75,7 +77,7 @@ def blocks(text, lesson_dir, slug):
     while i < len(lines):
         ln = lines[i]
         m = re.match(r'^:::(\w+)\s*(.*)$', ln)
-        if m and m.group(1) in ('box', 'sci', 'ro', 'cards', 'test', 'chain', 'sortare', 'rezolvat', 'randul'):
+        if m and m.group(1) in ('box', 'sci', 'ro', 'cards', 'test', 'chain', 'sortare', 'ordine', 'rezolvat', 'randul'):
             flush()
             kind, title, body = m.group(1), m.group(2).strip(), []
             i += 1
@@ -95,6 +97,8 @@ def blocks(text, lesson_dir, slug):
                 out.append('<ol class="chain">' + ''.join(f'<li>{inline(r.strip()[1:].strip())}</li>' for r in body if r.strip().startswith('-')) + '</ol>')
             elif kind == 'sortare':
                 out.append(sortare_html(title, body, slug))
+            elif kind == 'ordine':
+                out.append(ordine_html(title, body, slug))
             elif kind == 'rezolvat':
                 out.append(rezolvat_html(title, body, slug))
             elif kind == 'randul':
@@ -152,6 +156,27 @@ def randul_html(title, body, slug):
             '<p class="r-fb" aria-live="polite"></p>'
             + (f'<details class="r-ind"><summary>Un indiciu</summary>{md(cfg["indiciu"])}</details>' if cfg.get('indiciu') else '')
             + f'<details class="r-rez"><summary>Vezi rezolvarea</summary>{md(cfg.get("rezolvare", ""))}{rasp}</details></div>')
+
+ORD_N = {}
+def ordine_html(title, body, slug):
+    """Blocul :::ordine → laborator pentru invata-altfel/ordine.js; lista corectă e în HTML (se vede și fără JavaScript)."""
+    pasi, nota, intrebare = [], '', ''
+    for row in [r.strip() for r in body if r.strip()]:
+        if row.startswith('nota:'): nota = row[5:].strip()
+        elif row.startswith('intrebare:'): intrebare = row[10:].strip()
+        elif row.startswith('- '):
+            p = [x.strip() for x in row[2:].split('|')]
+            assert p[0], f'{slug}: pas gol în :::ordine: {row}'
+            pasi.append([inline(p[0]), inline(p[1]) if len(p) > 1 else '', esc(p[2]) if len(p) > 2 else ''])
+        else: raise AssertionError(f'{slug}: rând necunoscut în :::ordine: {row}')
+    assert 3 <= len(pasi) <= 8, f'{slug}: :::ordine are nevoie de 3–8 pași (acum {len(pasi)})'
+    assert len({bool(p[2]) for p in pasi}) == 1, f'{slug}: în :::ordine fie toți pașii au etichetă, fie niciunul'
+    ORD_N[slug] = ORD_N.get(slug, 0) + 1
+    cfg = esc(json.dumps({'pasi': pasi, 'intrebare': inline(intrebare) if intrebare else ''}, ensure_ascii=False))
+    fisa = ''.join('<li>' + (f'<b class="o-data">{p[2]}</b>' if p[2] else '') + p[0] + (f'<span class="o-ex">{p[1]}</span>' if p[1] else '') + '</li>' for p in pasi)
+    return (f'<div class="lab ordine" id="ord-{slug}-{ORD_N[slug]}" data-cfg="{cfg}">\n<h3>Laborator: {inline(title)}</h3>\n'
+            + (f'<p class="o-q">{inline(intrebare)}</p>\n' if intrebare else '') + f'<ol class="o-fisa">{fisa}</ol>\n'
+            + (f'<p class="src" style="margin:8px 0 0">{inline(nota)}</p>\n' if nota else '') + '</div>')
 
 def sortare_html(title, body, slug):
     """Blocul :::sortare → laborator pentru invata-altfel/sortare.js, cu fișa în HTML (merge și fără JavaScript)."""
@@ -256,6 +281,7 @@ def lesson_page(M, L, lesson_dir, tests_link=None, next_link=None):
     nxt = ''.join(f' · <a href="{esc(h)}">{esc(t)}</a>' for h, t in L.get('linkuri_subsol', []))
     p.append(f'<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de {esc(M["nume"].lower())}</a> · <a href="../index.html">Învață altfel</a>{nxt}</div></footer>\n\n')
     if any('class="lab sortare"' in x for x in p): p.append('<script src="../sortare.js"></script>\n')
+    if any('class="lab ordine"' in x for x in p): p.append('<script src="../ordine.js"></script>\n')
     p.append('<script src="../intrebari.js"></script>\n<script src="../quiz.js"></script>\n<script src="../pagina.js"></script>\n<script src="../progres.js"></script>\n</body>\n</html>\n')
     page = ''.join(p)
     # ancora #romania din bara de sus: dacă nu există deja, o primește prima casetă „În România”
