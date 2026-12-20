@@ -104,10 +104,17 @@ sectiuni:
     **Scripete mobil** da = 2 · dr, deci **η = R / (2 · Fa)**.
     :::
 
-    :::box Exemple rezolvate
-    **Fix:** un corp de **1 000 N** este ridicat uniform cu **Fa = 1 250 N**. η = 1 000 / 1 250 = **0,8 = 80%**.
+    :::rezolvat Exemple rezolvate: randamentul scripeților
+    **Fix:** un corp de **1 000 N** este ridicat uniform cu **Fa = 1 250 N**. **Mobil:** un corp de **1 400 N** este ridicat uniform cu **Fa = 1 000 N**. Cât e randamentul fiecăruia?
+    - Scripetele fix: η = G / Fa = 1 000 / 1 250 = **0,8 = 80%**.
+    - Scripetele mobil: firul se trage pe o distanță dublă, deci η = G / (2 · Fa) = 1 400 / (2 · 1 000) = **0,7 = 70%**.
+    :::
 
-    **Mobil:** un corp de **1 400 N** este ridicat uniform cu **Fa = 1 000 N**. η = 1 400 / (2 · 1 000) = **0,7 = 70%**.
+    :::randul Rândul tău: randamentul unui scripete fix
+    Cu un scripete fix ridici uniform un corp de **900 N**, trăgând cu **1 000 N**. Cât este randamentul, în procente?
+    raspuns: 90 | %
+    indiciu: La scripetele fix, η = G / Fa.
+    rezolvare: η = 900 / 1 000 = 0,9 = **90%**.
     :::
 
     Randamentul unui scripete **ideal** (fix sau mobil) este **1**, adică 100%: nu se pierde nimic.

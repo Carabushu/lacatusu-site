@@ -56,12 +56,20 @@ sectiuni:
     → p = 1 000 · 10 · 0,4 = **4 000 Pa**. Presiunea totală: 100 000 + 4 000 = 104 000 Pa, adică de **26 de ori** mai mare.
     :::
 
-    :::box Exemplu rezolvat: problemă combinată
+    :::rezolvat Exemplu rezolvat: problemă combinată
     Un corp de plută (ρ = 250 kg/m³), cu volumul de **0,002 m³**, este legat de fundul unui vas cu un resort și ținut complet sub apă (ρ = 1 000 kg/m³, g = 10 N/kg). Cu ce forță este întins resortul?
-
-    G = 250 · 0,002 · 10 = 5 N. FA = 1 000 · 0,002 · 10 = 20 N. Pluta e trasă în sus cu FA și în jos cu G și cu forța resortului: F = FA − G = 20 − 5 = **15 N**.
+    - Greutatea plutei: G = 250 · 0,002 · 10 = **5 N**.
+    - Forța arhimedică: FA = 1 000 · 0,002 · 10 = **20 N**.
+    - Pluta e trasă în sus cu FA și în jos cu G și cu forța resortului: F = FA − G = 20 − 5 = **15 N**.
 
     Dacă înlocuiești apa cu alcool (790 kg/m³): FA = 790 · 0,002 · 10 = 15,8 N, F = 10,8 N. Raportul alungirilor: 15 / 10,8 ≈ **1,39**.
+    :::
+
+    :::randul Rândul tău: presiunea pe fundul vasului
+    Un vas are apă până la **30 cm** (ρ = 1 000 kg/m³, g = 10 N/kg). Cât este presiunea hidrostatică pe fund?
+    raspuns: 3000 | Pa
+    indiciu: p = ρ · g · h, cu h în metri.
+    rezolvare: p = 1 000 · 10 · 0,3 = **3 000 Pa**.
     :::
 
     [[lab pluta]]

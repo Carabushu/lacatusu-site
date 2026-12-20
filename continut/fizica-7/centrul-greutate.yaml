@@ -122,14 +122,20 @@ sectiuni:
   md: |
     Pentru mai multe corpuri prinse împreună, greutatea totală se aplică în centrul de greutate al sistemului. Îl găsești cu **momentele**: momentul greutății totale față de un punct O este egal cu **suma momentelor** greutăților componente.
 
-    :::box Exemplu rezolvat: bara cu un cub la capăt
+    :::rezolvat Exemplu rezolvat: bara cu un cub la capăt
     La capătul din dreapta al unei bare lungi de **L₁ = 12 cm** este prins un cub cu latura de **L₂ = 6 cm**. Masa cubului este **dublul** masei barei (m₂ = 2m₁). Unde este centrul de greutate față de capătul liber al barei (O)?
-
     - Centrul barei: la L₁ / 2 = **6 cm** de O. Centrul cubului: la L₁ + L₂ / 2 = 12 + 3 = **15 cm** de O.
     - Momentele față de O: (m₁ + m₂) · g · x = m₁ · g · 6 + m₂ · g · 15.
     - Cu m₂ = 2m₁: 3m₁ · x = 6m₁ + 30m₁ = 36m₁ → **x = 12 cm**.
 
     Centrul de greutate al sistemului este exact în punctul în care cubul se lipește de bară, mai aproape de corpul mai greu.
+    :::
+
+    :::randul Rândul tău: două bile pe o bară
+    O bară ușoară (masa ei se neglijează) are **60 cm**. La capătul A atârnă o bilă de **1 kg**, iar la capătul B una de **2 kg**. La ce distanță de A este centrul de greutate?
+    raspuns: 40 | cm
+    indiciu: Scrie momentele față de A: (m₁ + m₂) · x = m₁ · 0 + m₂ · 60.
+    rezolvare: 3 · x = 1 · 0 + 2 · 60 = 120, deci **x = 40 cm** de A (mai aproape de bila mai grea).
     :::
 
     [[mini]]
