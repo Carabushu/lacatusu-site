@@ -31,6 +31,16 @@ sectiuni:
 
     [[lab balance]]
 
+    :::ordine Pune în ordine: comparativul
+    mod: cuvinte
+    limba: fr
+    intrebare: Așază cuvintele ca să obții comparația. Propoziția începe cu cuvântul scris cu majusculă.
+    - La robe / est / plus jolie / que / la jupe. || *plus* + adjectiv + *que*; adjectivul se acordă cu *la robe* (feminin). || Rochia este mai frumoasă decât fusta.
+    - Ce pantalon / est / aussi cher / que / ce pull. || *aussi* + adjectiv + *que* arată egalitatea. || Pantalonul acesta e la fel de scump ca puloverul acesta.
+    - Le pull / est / aussi chaud / qu' / un manteau. || *que* devine *qu'* înaintea unei vocale. || Puloverul este la fel de cald ca un palton.
+    - Ce gâteau / est / meilleur / que / tes crêpes. || *bon* nu face „plus bon”: comparativul de superioritate este *meilleur*. || Prăjitura aceasta e mai bună decât clătitele tale.
+    :::
+
     [[mini]]
 - id: meilleur
   titlu: "Bon → meilleur"

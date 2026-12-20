@@ -41,6 +41,14 @@ sectiuni:
     - Dacă afirmația e falsă, spune și **varianta corectă**.
     :::
 
+    :::ordine Pune în ordine: Vrai ou faux ?
+    intrebare: Pune în ordine pașii metodei pentru exercițiul „Vrai ou faux ?”.
+    - Citești întrebările, ca să știi ce cauți în text. | Citești întâi întrebările, nu textul.
+    - Găsești în text cuvântul-cheie al fiecărei afirmații (un nume, un număr, un preț). | Cuvântul-cheie te duce la fraza potrivită.
+    - Compari exact afirmația cu textul. | O singură cifră sau un cuvânt (*très cher*, *16 ans*) poate face afirmația falsă.
+    - Dacă afirmația e falsă, spui și varianta corectă. | La final.
+    :::
+
     :::rezolvat Exemplu rezolvat: Vrai ou faux ?
     Spune dacă afirmațiile despre telefonul lui Gabriel sunt adevărate și dovedește din text.
     - *Le téléphone de Gabriel s'appelle Snake.* → **Faux**: se numește *Paxo Phone*; *Snake* e unul dintre jocuri.

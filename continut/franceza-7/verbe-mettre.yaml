@@ -42,6 +42,16 @@ sectiuni:
     **întrebare cu intonație** *Tu mets du sel ?* (vocea urcă la final)
     :::
 
+    :::ordine Pune în ordine: mettre
+    mod: cuvinte
+    limba: fr
+    intrebare: Așază cuvintele ca să obții propoziția. Propoziția începe cu cuvântul scris cu majusculă.
+    - Je / ne / mets / pas / de sel. || *ne* … *pas* încadrează verbul; după negație *du* devine *de*. || Nu pun sare.
+    - Est-ce que / tu / mets / du sel ? || Întrebarea cu *est-ce que* păstrează ordinea obișnuită. || Pui sare?
+    - Nous / mettons / du sucre / dans le café. || La *nous*, terminația este *-ons*. || Punem zahăr în cafea.
+    - Vous / mettez / vos livres / dans le sac. || La *vous*, terminația este *-ez*. || Puneți cărțile în ghiozdan.
+    :::
+
     [[mini]]
 - id: sens
   titlu: "Les sens de mettre"

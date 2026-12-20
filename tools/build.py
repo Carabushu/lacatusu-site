@@ -13,7 +13,8 @@ Citește continut/<materie>-<clasa>/materie.yaml și continut/<materie>-<clasa>/
   :::sortare Titlu    joc de sortare (motorul invata-altfel/sortare.js): rând „cutii: A | B | C”, apoi câte
                       un rând „- carte | numărul cutiei | explicație”; opțional „nota: …”, mai multe seturi
                       cu „## Întrebarea setului” + „cutii:”, „runda: 12” (câte cărți în Provocare)
-  :::ordine Titlu     joc „Pune în ordine” (invata-altfel/ordine.js): rânduri „- pas | explicație | etichetă (an, dată; opțional)”
+  :::ordine Titlu     joc „Pune în ordine” (invata-altfel/ordine.js): rânduri „- pas | explicație | etichetă (an, dată; opțional)”;
+                      cu „mod: cuvinte” (+ „limba: fr”) rândurile sunt propoziții: „- Je / ne / mangerai / pas || explicație || cerința în română”
                       scrise în ORDINEA CORECTĂ (4–8 pași); opțional „intrebare: …” și „nota: …”. Jocul le amestecă.
   :::rezolvat Titlu   exemplu rezolvat pas cu pas: textul de la început = cerința; apoi câte un rând „- pas”
                       (pașii apar pe rând, la apăsare); după pași, alt text (opțional) = concluzia, arătată la final
@@ -160,19 +161,39 @@ def randul_html(title, body, slug):
 ORD_N = {}
 def ordine_html(title, body, slug):
     """Blocul :::ordine → laborator pentru invata-altfel/ordine.js; lista corectă e în HTML (se vede și fără JavaScript)."""
-    pasi, nota, intrebare = [], '', ''
+    pasi, nota, intrebare, mod, limba = [], '', '', '', ''
     for row in [r.strip() for r in body if r.strip()]:
         if row.startswith('nota:'): nota = row[5:].strip()
         elif row.startswith('intrebare:'): intrebare = row[10:].strip()
+        elif row.startswith('mod:'): mod = row[4:].strip()
+        elif row.startswith('limba:'): limba = row[6:].strip()
+        elif row.startswith('- ') and mod == 'cuvinte':
+            c, *rest = row[2:].split('||')
+            e = rest[0].strip() if rest else ''
+            t = rest[1].strip() if len(rest) > 1 else ''
+            chunks = [x.strip() for x in c.split(' / ')]
+            assert 3 <= len(chunks) <= 9 and all(chunks), f'{slug}: o propoziție din :::ordine (mod cuvinte) are 3–9 grupuri separate prin " / ": {row}'
+            pasi.append([chunks, e, t])
         elif row.startswith('- '):
             p = [x.strip() for x in row[2:].split('|')]
             assert p[0], f'{slug}: pas gol în :::ordine: {row}'
             pasi.append([inline(p[0]), inline(p[1]) if len(p) > 1 else '', esc(p[2]) if len(p) > 2 else ''])
         else: raise AssertionError(f'{slug}: rând necunoscut în :::ordine: {row}')
+    if mod == 'cuvinte':
+        assert 1 <= len(pasi) <= 5, f'{slug}: :::ordine (mod cuvinte) are 1–5 propoziții (acum {len(pasi)})'
+        fr = limba == 'fr'
+        ORD_N[slug] = ORD_N.get(slug, 0) + 1
+        cfg = esc(json.dumps({'mod': 'cuvinte', 'fr': fr, 'intrebare': inline(intrebare) if intrebare else '',
+                              'fraze': [{'c': c, 'e': inline(e) if e else '', 't': inline(t) if t else ''} for c, e, t in pasi]}, ensure_ascii=False))
+        def lipit(c): return ''.join((' ' if i and not c[i-1].endswith(("'", '’')) else '') + w for i, w in enumerate(c))
+        fisa = ''.join('<li>' + (f'<em>{esc(lipit(c))}</em>' if fr else esc(lipit(c))) + (f' ({inline(t)})' if t else '') + (f'<span class="o-ex">{inline(e)}</span>' if e else '') + '</li>' for c, e, t in pasi)
+        return (f'<div class="lab ordine" id="ord-{slug}-{ORD_N[slug]}" data-cfg="{cfg}">\n<h3>Laborator: {inline(title)}</h3>\n'
+                + (f'<p class="o-q">{inline(intrebare)}</p>\n' if intrebare else '') + f'<ol class="o-fisa">{fisa}</ol>\n'
+                + (f'<p class="src" style="margin:8px 0 0">{inline(nota)}</p>\n' if nota else '') + '</div>')
     assert 3 <= len(pasi) <= 8, f'{slug}: :::ordine are nevoie de 3–8 pași (acum {len(pasi)})'
     assert len({bool(p[2]) for p in pasi}) == 1, f'{slug}: în :::ordine fie toți pașii au etichetă, fie niciunul'
     ORD_N[slug] = ORD_N.get(slug, 0) + 1
-    cfg = esc(json.dumps({'pasi': pasi, 'intrebare': inline(intrebare) if intrebare else ''}, ensure_ascii=False))
+    cfg = esc(json.dumps({'pasi': pasi, 'intrebare': inline(intrebare) if intrebare else '', **({'fr': True} if limba == 'fr' else {})}, ensure_ascii=False))
     fisa = ''.join('<li>' + (f'<b class="o-data">{p[2]}</b>' if p[2] else '') + p[0] + (f'<span class="o-ex">{p[1]}</span>' if p[1] else '') + '</li>' for p in pasi)
     return (f'<div class="lab ordine" id="ord-{slug}-{ORD_N[slug]}" data-cfg="{cfg}">\n<h3>Laborator: {inline(title)}</h3>\n'
             + (f'<p class="o-q">{inline(intrebare)}</p>\n' if intrebare else '') + f'<ol class="o-fisa">{fisa}</ol>\n'

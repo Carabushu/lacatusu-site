@@ -33,6 +33,16 @@ sectiuni:
 
     [[lab intentions]]
 
+    :::ordine Pune în ordine: ce vrei să faci
+    mod: cuvinte
+    limba: fr
+    intrebare: Așază cuvintele ca să spui ce intenție ai. Propoziția începe cu cuvântul scris cu majusculă.
+    - J'ai / l'intention / d'apprendre / l'espagnol. || După *avoir l'intention* vine *de* (*d'* înaintea unei vocale) și infinitivul. || Am de gând să învăț spaniola.
+    - J'ai envie / de prendre / un jus d'orange. || După *avoir envie* vine *de* + infinitiv. || Am chef să iau un suc de portocale.
+    - Je voudrais / faire / du tennis. || După *voudrais* infinitivul vine direct, fără *de*. || Aș vrea să joc tenis.
+    - Il envisage / de faire / le tour du monde. || După *envisager* vine *de* + infinitiv. || El plănuiește să facă înconjurul lumii.
+    :::
+
     [[mini]]
 - id: intention
   titlu: "Intention ou pas ?"

@@ -85,6 +85,14 @@ sectiuni:
     - Scrie funcția.
     :::
 
+    :::ordine Pune în ordine: analiza unui pronume
+    intrebare: Pune în ordine pașii analizei unui pronume.
+    - Felul pronumelui (personal, reflexiv, posesiv, demonstrativ, nehotărât, interogativ, relativ, negativ) sau adjectiv pronominal, dacă însoțește un substantiv. | Primul pas.
+    - Întrebarea potrivită: cine? pe cine? cui? al cui? unde? când? cum? | Întrebarea te duce la caz și la funcție.
+    - Cazul, din întrebare și din prepoziție. | Pas intermediar.
+    - Funcția sintactică. | Ultimul pas.
+    :::
+
     :::rezolvat Exemplu rezolvat (ca la evaluarea din manual)
     Analizează pronumele din „**Cine**-or mai fi și **ăștia**? Sunt un popor **care** nu mai este?!”
     - *cine*: pronume **interogativ**, N., **nume predicativ** (subiectul e „ăștia”: cine sunt ăștia?).
