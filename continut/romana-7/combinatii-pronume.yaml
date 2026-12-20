@@ -85,11 +85,18 @@ sectiuni:
     - Scrie funcția.
     :::
 
-    :::box Exemplu rezolvat (ca la evaluarea din manual)
-    „**Cine**-or mai fi și **ăștia**? Sunt un popor **care** nu mai este?!”
-    - *cine*: pronume **interogativ**, N., **nume predicativ** (subiectul e „ăștia”: cine sunt ăștia?);
-    - *ăștia*: pronume **demonstrativ** de apropiere, **formă vorbită**, N., **subiect**;
+    :::rezolvat Exemplu rezolvat (ca la evaluarea din manual)
+    Analizează pronumele din „**Cine**-or mai fi și **ăștia**? Sunt un popor **care** nu mai este?!”
+    - *cine*: pronume **interogativ**, N., **nume predicativ** (subiectul e „ăștia”: cine sunt ăștia?).
+    - *ăștia*: pronume **demonstrativ** de apropiere, **formă vorbită**, N., **subiect**.
     - *care*: pronume **relativ**, N., **subiect** în propoziția „care nu mai este”.
+    :::
+
+    :::randul Rândul tău: pronumele interogativ
+    „**Cine** a venit la repetiție?” Ce funcție sintactică are „cine”?
+    raspuns: subiect
+    indiciu: Cine face acțiunea „a venit”?
+    rezolvare: *cine* e pronume interogativ, N., **subiect** (cine a venit?).
     :::
 
     [[lab analiza]]

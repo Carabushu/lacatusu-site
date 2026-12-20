@@ -103,8 +103,13 @@ sectiuni:
     **Articol de revistă** Prenume Nume, „Titlul articolului”, în *Numele revistei*, volum, număr, an, pagina.
     :::
 
-    :::box Exemplu rezolvat
-    Ai folosit un articol online fără autor despre porțelan, citit pe 5 martie 2026. Nota arată așa: „Porțelan”, https://ro.wikipedia.org/wiki/Porțelan, accesat la data de 5 martie 2026. Lipsa autorului e un motiv în plus să verifici informația și în altă sursă.
+    :::rezolvat Exemplu rezolvat
+    **Cerința:** Ai folosit un articol online fără autor despre porțelan, citit pe 5 martie 2026. Cum scrii nota?
+    - Titlul articolului, între ghilimele: „Porțelan”.
+    - Adresa: https://ro.wikipedia.org/wiki/Porțelan.
+    - Data accesării: accesat la data de 5 martie 2026.
+
+    Lipsa autorului e un motiv în plus să verifici informația și în altă sursă.
     :::
 
     [[mini]]
