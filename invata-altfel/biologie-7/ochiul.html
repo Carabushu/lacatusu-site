@@ -80,7 +80,7 @@
 <div class="lab" id="lab-ochi">
 <h3>Laborator: harta globului ocular</h3>
 <div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Recunoaște partea</button></div>
-<svg style="max-width:560px;margin:0 auto" viewBox="0 0 400 300" role="img" aria-label="Secțiune prin globul ocular, văzut din lateral; lumina vine din stânga">
+<svg style="max-width:560px;margin:0 auto" viewBox="0 0 400 308" role="img" aria-label="Secțiune prin globul ocular, văzut din lateral; lumina vine din stânga">
 <style>
 #lab-ochi .pt{transition:stroke .2s,fill .2s,stroke-width .2s}
 #lab-ochi .hl{stroke:#f4a100!important;stroke-width:9!important}
@@ -102,7 +102,7 @@
 <g stroke="#e9c46a" stroke-width="1.6" stroke-dasharray="4 4" fill="none" opacity=".9"><path d="M8 135 L140 150 L300 168"/><path d="M8 165 L140 150 L300 132"/></g>
 <path d="M8 165 L8 135 M3 141 L8 135 L13 141" stroke="#333" stroke-width="3" fill="none"/>
 <path d="M300 132 L300 168 M296 162 L300 168 L304 162" stroke="#333" stroke-width="2" fill="none"/>
-<text x="4" y="278" font-size="12" fill="#555c6b">Desen simplificat, nu la scară.</text><text x="4" y="294" font-size="12" fill="#555c6b">Săgeata din stânga apare răsturnată pe retină.</text>
+<text x="4" y="278" font-size="15.5" fill="#555c6b">Desen simplificat, nu la scară.</text><text x="4" y="300" font-size="15.5" fill="#555c6b">Săgeata din stânga apare răsturnată pe retină.</text>
 </svg>
 <div class="tabs nume" style="margin-top:10px"></div>
 <div class="out" aria-live="polite"><b>Atinge un nume</b> ca să vezi partea pe desen și să afli rolul ei.</div>
@@ -275,11 +275,11 @@ const copac = (x, y, h, sus, p) => { // copac cu vârful în sus (sus = 1) sau r
 // creierul (sus, dreapta) cu lobul occipital în spate
 u.el('path', {d: 'M222 92 C222 46 270 30 310 32 C350 34 388 54 388 92 C388 128 356 142 316 140 C280 140 262 146 244 134 C228 124 222 110 222 92Z', fill: 'var(--bg)', stroke: '#b0627a', 'stroke-width': 2});
 u.el('path', {d: 'M346 38 C372 48 388 66 388 92 C388 116 372 132 350 138 C360 106 360 72 346 38Z', fill: '#f4c2cf', stroke: '#b0627a', 'stroke-width': 2, 'data-p': 'occ'});
-u.el('text', {x: 286, y: 70, 'text-anchor': 'middle', 'font-size': 14, fill: 'currentColor'}, 'creierul');
-u.el('text', {x: 396, y: 20, 'text-anchor': 'end', 'font-size': 13, fill: '#b0627a', 'font-weight': 700, 'data-p': 'occT'}, 'aria vizuală (lobul occipital)');
+u.el('text', {x: 286, y: 70, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, 'creierul');
+u.el('text', {x: 396, y: 20, 'text-anchor': 'end', 'font-size': 16, fill: '#b0627a', 'font-weight': 700, 'data-p': 'occT'}, 'aria vizuală (lobul occipital)');
 // nervul optic
 u.el('line', {x1: 200, y1: 188, x2: 352, y2: 112, stroke: '#d4a017', 'stroke-width': 5, 'stroke-linecap': 'round', 'data-p': 'nerv'});
-u.el('text', {x: 262, y: 194, 'font-size': 13, fill: '#a07800', 'font-weight': 700, 'data-p': 'nervT'}, 'nervul optic');
+u.el('text', {x: 262, y: 194, 'font-size': 16, fill: '#a07800', 'font-weight': 700, 'data-p': 'nervT'}, 'nervul optic');
 // globul ocular
 const C = [142, 188], R = 58;
 u.el('circle', {cx: C[0], cy: C[1], r: R, fill: '#eef3f8', stroke: '#5b6270', 'stroke-width': 2});
@@ -288,8 +288,8 @@ u.el('ellipse', {cx: 104, cy: C[1], rx: 8, ry: 24, fill: '#cfe6f5', stroke: '#0b
 const ret = (a) => [C[0] + R * Math.cos(a), C[1] + R * Math.sin(a)];
 const [r1, r2] = [ret(-1.0), ret(1.0)];
 u.el('path', {d: `M${r1[0].toFixed(1)} ${r1[1].toFixed(1)} A${R} ${R} 0 0 1 ${r2[0].toFixed(1)} ${r2[1].toFixed(1)}`, fill: 'none', stroke: '#c1121f', 'stroke-width': 4, 'data-p': 'ret'});
-u.el('text', {x: 142, y: 122, 'text-anchor': 'middle', 'font-size': 13, fill: 'currentColor'}, 'ochiul');
-u.el('text', {x: 196, y: 250, 'font-size': 13, fill: '#c1121f', 'font-weight': 700, 'data-p': 'retT'}, 'retina');
+u.el('text', {x: 142, y: 122, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, 'ochiul');
+u.el('text', {x: 196, y: 250, 'font-size': 16, fill: '#c1121f', 'font-weight': 700, 'data-p': 'retT'}, 'retina');
 // copacul și razele
 copac(34, 218, 62, 1, 'obj');
 const raze = [[[34, 157], [84, 170], [104, 178], [197, 207]], [[34, 214], [84, 205], [104, 198], [197, 170]]];
@@ -297,13 +297,13 @@ raze.forEach((r, i) => {
   u.el('polyline', {points: r.slice(0, 2).map(p => p.join(',')).join(' '), fill: 'none', stroke: '#e0a800', 'stroke-width': 2, 'data-p': 'raza1'});
   u.el('polyline', {points: r.slice(1).map(p => p.join(',')).join(' '), fill: 'none', stroke: '#e0a800', 'stroke-width': 2, 'data-p': 'raza2'});
 });
-u.el('text', {x: 6, y: 140, 'font-size': 12, fill: 'currentColor', 'data-p': 'objT'}, 'obiectul');
+u.el('text', {x: 6, y: 140, 'font-size': 16, fill: 'currentColor', 'data-p': 'objT'}, 'obiectul');
 copac(188, 174, 30, -1, 'img');
-u.el('text', {x: 104, y: 264, 'text-anchor': 'middle', 'font-size': 12, fill: '#0b4f8a', 'data-p': 'medT'}, 'medii transparente');
+u.el('text', {x: 104, y: 264, 'text-anchor': 'middle', 'font-size': 16, fill: '#0b4f8a', 'data-p': 'medT'}, 'medii transparente');
 // impulsul și imaginea „întoarsă”
 u.el('circle', {cx: 200, cy: 188, r: 8, fill: '#ffd23f', stroke: '#8a6d00', 'stroke-width': 1.5, 'data-p': 'imp'});
 copac(300, 124, 40, 1, 'final');
-u.el('text', {x: 300, y: 236, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'finT'}, 'Văd un copac, drept!');
+u.el('text', {x: 300, y: 236, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'finT'}, 'Văd un copac, drept!');
 Pasi.porneste(document.getElementById('anim-oc-drum'), {
   start: {raza1: {o: 0}, raza2: {o: 0}, img: {o: 0}, imp: {o: 0}, final: {o: 0}, finT: {o: 0}, medT: {o: 0}, retT: {o: 0}, nervT: {o: .25}, nerv: {o: .25}, occT: {o: .25}, occ: {f: 'var(--bg)'}},
   pasi: [
@@ -334,7 +334,7 @@ Pasi.porneste(document.getElementById('anim-oc-drum'), {
 <div class="lab" id="lab-focus">
 <h3>Laborator: acomodarea, miopia și hipermetropia</h3>
 <div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocări</button></div>
-<svg style="max-width:560px;margin:0 auto" viewBox="0 0 400 238" role="img" aria-label="Ochi văzut din lateral; razele de la o lampă trec prin cristalin și se strâng pe retină, în fața ei sau în spatele ei">
+<svg style="max-width:560px;margin:0 auto" viewBox="0 0 400 248" role="img" aria-label="Ochi văzut din lateral; razele de la o lampă trec prin cristalin și se strâng pe retină, în fața ei sau în spatele ei">
 <line x1="0" y1="110" x2="400" y2="110" stroke="#ccc" stroke-dasharray="3 5"/>
 <ellipse class="glob" cx="219" cy="110" rx="101" ry="82" fill="#eef6fb" stroke="#999" stroke-width="2"/>
 <path class="ret" d="" fill="none" stroke="#e76f51" stroke-width="5"/>
@@ -343,7 +343,7 @@ Pasi.porneste(document.getElementById('anim-oc-drum'), {
 <path class="ochel" d="" fill="#cfe8ff" stroke="#3a7bd5" stroke-width="2"/>
 <circle class="pata" cx="320" cy="110" r="3" fill="#c1121f"/>
 <g class="lampa"><circle cx="0" cy="110" r="7" fill="#ffd166" stroke="#b07d00" stroke-width="2"/><path d="M-12 110 h-5 M12 110 h5 M0 98 v-5 M0 122 v5" stroke="#b07d00" stroke-width="2"/></g>
-<text x="4" y="216" font-size="12" fill="#555c6b">Desen simplificat: distanțele nu sunt la scară,</text><text x="4" y="232" font-size="12" fill="#555c6b">iar diferențele de lungime a ochiului sunt exagerate.</text>
+<text x="4" y="216" font-size="15.5" fill="#555c6b">Desen simplificat: distanțele nu sunt la scară,</text><text x="4" y="240" font-size="15.5" fill="#555c6b">iar diferențele de lungime a ochiului sunt exagerate.</text>
 </svg>
 <div class="tabs ochi"><button data-o="n" aria-pressed="true">Ochi normal</button><button data-o="m" aria-pressed="false">Ochi miop</button><button data-o="h" aria-pressed="false">Ochi hipermetrop</button></div>
 <div class="tabs lent"><button data-g="0" aria-pressed="true">Fără ochelari</button><button data-g="-2.5" aria-pressed="false">Lentile divergente</button><button data-g="2.5" aria-pressed="false">Lentile convergente</button></div>

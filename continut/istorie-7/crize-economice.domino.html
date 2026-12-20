@@ -16,7 +16,7 @@ N.forEach((a, i) => {
   const d = Pasi.unelte(u.el('g', {'data-p': 'd' + i, 'data-o': `${x + 16} 180`}));
   d.el('rect', {x, y: 96, width: 16, height: 84, rx: 3, fill: i < 4 ? '#7a4410' : '#c1121f', stroke: '#3a2008', 'stroke-width': 1.5});
   d.el('circle', {cx: x + 8, cy: 118, r: 3, fill: '#fff'}); d.el('circle', {cx: x + 8, cy: 156, r: 3, fill: '#fff'});
-  u.el('text', {x: x + 8, y: 200 + (i % 2) * 20, 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 700, fill: 'currentColor', 'data-p': 't' + i}, a);
+  u.el('text', {x: x + 8, y: 200 + (i % 2) * 20, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'currentColor', 'data-p': 't' + i}, a);
 });
 u.el('text', {x: 200, y: 40, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'sus'}, '24 octombrie 1929, „Joia Neagră”');
 const cade = i => ({['d' + i]: {r: i < 5 ? 30 : 70}, ['t' + i]: {o: 1}});

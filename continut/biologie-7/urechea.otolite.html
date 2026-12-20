@@ -20,7 +20,7 @@ u.el('line', {x1: 108, y1: 106, x2: 170, y2: 60, stroke: 'currentColor', 'stroke
 u.el('line', {x1: 108, y1: 110, x2: 170, y2: 230, stroke: 'currentColor', 'stroke-width': 1, 'stroke-dasharray': '4 4', 'data-p': 'zl'});
 // fereastra mărită
 u.el('rect', {x: 170, y: 20, width: 224, height: 240, rx: 10, fill: 'var(--bg)', stroke: 'currentColor', 'stroke-width': 1.5});
-u.el('text', {x: 282, y: 40, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, 'otolite (carbonat de calciu)');
+u.el('text', {x: 282, y: 40, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, 'otolite (carbonat de calciu)');
 const cel = [204, 244, 284, 324];
 // cilii (fiecare se rotește în jurul bazei)
 cel.forEach(cx => [-7, 0, 7].forEach(dx => u.el('line', {x1: cx + dx, y1: 150, x2: cx + dx, y2: 96, stroke: '#0b4f8a', 'stroke-width': 2, 'data-p': 'cil', 'data-o': `${cx + dx} 150`})));
@@ -28,15 +28,15 @@ cel.forEach(cx => [-7, 0, 7].forEach(dx => u.el('line', {x1: cx + dx, y1: 150, x
 const gel = Pasi.unelte(u.el('g', {'data-p': 'gel'}));
 gel.el('rect', {x: 184, y: 56, width: 196, height: 52, rx: 6, fill: '#bcdff2', 'fill-opacity': .75, stroke: '#0b4f8a', 'stroke-width': 1});
 for (let i = 0; i < 12; i++) { const x = 194 + i * 16, y = 60 + (i % 2) * 6; gel.el('rect', {x, y, width: 9, height: 9, fill: '#fff', stroke: '#5b6270', 'stroke-width': 1.2, transform: `rotate(45 ${x + 4.5} ${y + 4.5})`}); }
-gel.el('text', {x: 282, y: 100, 'text-anchor': 'middle', 'font-size': 12, fill: '#0b4f8a'}, 'gelatină');
+gel.el('text', {x: 282, y: 100, 'text-anchor': 'middle', 'font-size': 16, fill: '#0b4f8a'}, 'gelatină');
 // celulele ciliate și nervul
 cel.forEach(cx => { u.el('rect', {x: cx - 15, y: 150, width: 30, height: 48, rx: 10, fill: '#fde2e4', stroke: '#c1121f', 'stroke-width': 1.5, 'data-p': 'cel'}); u.el('line', {x1: cx, y1: 198, x2: 264, y2: 226, stroke: '#d4a017', 'stroke-width': 2.5}); });
-u.el('text', {x: 388, y: 170, 'text-anchor': 'end', 'font-size': 12, fill: '#c1121f'}, 'celule');
-u.el('text', {x: 388, y: 185, 'text-anchor': 'end', 'font-size': 12, fill: '#c1121f'}, 'ciliate');
-u.el('text', {x: 282, y: 248, 'text-anchor': 'middle', 'font-size': 12, fill: '#a07800', 'font-weight': 700}, 'nervul vestibular → creier');
+u.el('text', {x: 388, y: 170, 'text-anchor': 'end', 'font-size': 16, fill: '#c1121f'}, 'celule');
+u.el('text', {x: 388, y: 185, 'text-anchor': 'end', 'font-size': 16, fill: '#c1121f'}, 'ciliate');
+u.el('text', {x: 282, y: 248, 'text-anchor': 'middle', 'font-size': 16, fill: '#a07800', 'font-weight': 700}, 'nervul vestibular → creier');
 u.el('circle', {cx: 264, cy: 206, r: 7, fill: '#ffd23f', stroke: '#8a6d00', 'stroke-width': 1.5, 'data-p': 'imp'});
-u.el('text', {x: 84, y: 228, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'msg'}, 'Creierul află:');
-u.el('text', {x: 84, y: 248, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'msg'}, 'capul e aplecat!');
+u.el('text', {x: 84, y: 228, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'msg'}, 'Creierul află:');
+u.el('text', {x: 84, y: 248, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'msg'}, 'capul e aplecat!');
 Pasi.porneste(document.getElementById('anim-ur-otolite'), {
   start: {imp: {o: 0}, msg: {o: 0}},
   pasi: [

@@ -70,6 +70,8 @@ const MIN = 12, MARIRI = [1.25, 1.12], ingust = matchMedia('(max-width: 760px)')
 function suprapuneri(ts) {
   const r = ts.map(t => t.getBoundingClientRect()).filter(b => b.width && b.height);
   let n = 0;
+  const sv = ts.length && ts[0].ownerSVGElement && ts[0].ownerSVGElement.getBoundingClientRect();
+  if (sv) r.forEach(b => { if (b.left < sv.left - 1 || b.right > sv.right + 1 || b.top < sv.top - 1 || b.bottom > sv.bottom + 1) n++; }); // text tăiat de marginea desenului
   for (let i = 0; i < r.length; i++) for (let j = i + 1; j < r.length; j++)
     if (r[i].left < r[j].right - 1 && r[j].left < r[i].right - 1 && r[i].top < r[j].bottom - 1 && r[j].top < r[i].bottom - 1) n++;
   return n;

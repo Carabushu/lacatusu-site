@@ -148,8 +148,8 @@
       });
       const nr = o.rn || Math.max(14, r0 - 12);
       sub('circle', { cx: o.x, cy: o.y, r: nr, fill: o.nucleu || '#c1121f', 'data-p': `${p}-n` });
-      sub('text', { x: o.x, y: o.y + (o.text ? 2 : 6), 'text-anchor': 'middle', 'font-size': o.fs || 17, 'font-weight': 700, fill: '#fff' }, o.simbol);
-      if (o.text) sub('text', { x: o.x, y: o.y + 14, 'text-anchor': 'middle', 'font-size': 10, fill: '#fff' }, o.text);
+      sub('text', { x: o.x, y: o.y + (o.text ? -2 : 6), 'text-anchor': 'middle', 'font-size': o.fs || 17, 'font-weight': 700, fill: '#fff' }, o.simbol);
+      if (o.text) sub('text', { x: o.x, y: o.y + 15, 'text-anchor': 'middle', 'font-size': o.fst || 15, fill: '#fff' }, o.text);
       o.straturi.forEach((n, i) => {
         const r = r0 + i * dr;
         for (let j = 0; j < n; j++) {

@@ -10,7 +10,7 @@
 {
 const g = document.getElementById('nas-drum-desen'), u = Pasi.unelte(g);
 const P = [[68, 70], [200, 70], [332, 70], [332, 162], [200, 162], [68, 162], [68, 254]], S = [["substanța", "odorantă"], ["se dizolvă", "în mucus"], ["celulele", "receptoare"], ["nervii", "olfactivi"], ["bulbul", "olfactiv"], ["tractul", "olfactiv"], ["aria olfactivă", "lobul temporal"]];
-if ("Miroase a pâine caldă…") u.el('text', {x: 200, y: 22, 'text-anchor': 'middle', 'font-size': 14, fill: 'currentColor', 'font-style': 'italic'}, "Miroase a pâine caldă…");
+if ("Miroase a pâine caldă…") u.el('text', {x: 200, y: 22, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor', 'font-style': 'italic'}, "Miroase a pâine caldă…");
 for (let i = 1; i < P.length; i++) {
   const [a, b] = [P[i - 1], P[i]];
   if (a[1] === b[1]) { const s = Math.sign(b[0] - a[0]); u.sageata(a[0] + s * 56, a[1], b[0] - s * 58, b[1], {c: 'var(--acc)', p: 'a' + i, w: 3}); }
@@ -19,8 +19,8 @@ for (let i = 1; i < P.length; i++) {
 P.forEach(([x, y], i) => {
   u.el('rect', {x: x - 54, y: y - 24, width: 108, height: 48, rx: 10, fill: 'var(--bg)', stroke: 'var(--acc)', 'stroke-width': 2, 'data-p': 'b' + i});
   const [r1, r2] = S[i];
-  u.el('text', {x, y: r2 ? y - 3 : y + 5, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 700, fill: 'currentColor', 'data-p': 't' + i}, r1);
-  if (r2) u.el('text', {x, y: y + 14, 'text-anchor': 'middle', 'font-size': 13, fill: 'currentColor', 'data-p': 't' + i}, r2);
+  u.el('text', {x, y: r2 ? y - 3 : y + 5, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'currentColor', 'data-p': 't' + i}, r1);
+  if (r2) u.el('text', {x, y: y + 14, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor', 'data-p': 't' + i}, r2);
 });
 const punct = u.el('circle', {cx: P[0][0], cy: P[0][1] - 24, r: 7, fill: '#e0a800', stroke: '#7a5a00', 'stroke-width': 1.5, 'data-p': 'pt'});
 if ("senzația|de miros!") { const a = P[P.length - 1], b = [200, 254];

@@ -104,7 +104,7 @@
 <p>Același adverb poate avea funcții diferite: <em>Stau <strong>acasă</strong></em> (circumstanțial de loc), dar <em>Hainele <strong>de acasă</strong> sunt comode</em> (atribut adverbial).</p>
 <div class="lab pasi" id="anim-adv-adj">
 <h3>Animație: adjectiv sau adverb? Întreabă de cine depinde</h3>
-<svg viewBox="0 0 400 260" role="img" aria-label="Frumos lângă un substantiv e adjectiv și se acordă (cântec frumos, melodie frumoasă); lângă un verb e adverb și nu se schimbă (cântă frumos)">
+<svg viewBox="0 0 400 276" role="img" aria-label="Frumos lângă un substantiv e adjectiv și se acordă (cântec frumos, melodie frumoasă); lângă un verb e adverb și nu se schimbă (cântă frumos)">
 <g id="adv-adj-desen" font-family="Georgia,serif"></g>
 </svg>
 <p class="src" style="margin-bottom:0">Propoziții create pentru exercițiu. Săgeata pleacă de la cuvântul de care depinde „frumos”.</p>
@@ -127,17 +127,19 @@ const arc = (a, b, y, q, p, c) => {
   const x1 = a.x + a.w / 2, x2 = b.x + b.w / 2, h = 26;
   u.el('path', {d: `M${x1} ${y - 20} C${x1} ${y - 20 - h} ${x2} ${y - 20 - h} ${x2} ${y - 22}`, fill: 'none', stroke: c, 'stroke-width': 2, 'data-p': p});
   u.el('path', {d: `M${x2 - 5} ${y - 30} L${x2} ${y - 21} L${x2 + 5} ${y - 30}`, fill: 'none', stroke: c, 'stroke-width': 2, 'data-p': p});
-  u.el('text', {x: (x1 + x2) / 2, y: y - 46, 'text-anchor': 'middle', 'font-size': 13, fill: c, 'font-style': 'italic', 'data-p': p}, q);
+  u.el('text', {x: (x1 + x2) / 2, y: y - 46, 'text-anchor': 'middle', 'font-size': 15.5, fill: c, 'font-style': 'italic', 'data-p': p}, q);
 };
 const a1 = sir(60, [['Am auzit un ', 'r1'], ['cântec', 's1', B], [' ', 'r1'], ['frumos', 'f1', R], ['.', 'r1']]);
 arc(a1.s1, a1.f1, 60, 'ce fel de cântec?', 'q1', '#0b4f8a');
 const a2 = sir(100, [['Am auzit o ', 'r2'], ['melodie', 's2', B], [' ', 'r2'], ['frumoasă', 'f2', R], ['.', 'r2']]);
-u.el('text', {x: 16, y: 124, 'font-size': 13, fill: '#0b4f8a', 'data-p': 'e1'}, '→ adjectiv: se acordă cu substantivul; atribut adjectival');
+u.el('text', {x: 16, y: 126, 'font-size': 15.5, fill: '#0b4f8a', 'data-p': 'e1'}, '→ adjectiv: se acordă cu substantivul;');
+u.el('text', {x: 16, y: 146, 'font-size': 15.5, fill: '#0b4f8a', 'data-p': 'e1'}, 'atribut adjectival');
 const a3 = sir(186, [['Ana ', 'r3'], ['cântă', 'v1', B], [' ', 'r3'], ['frumos', 'f3', R], ['.', 'r3']]);
 arc(a3.v1, a3.f3, 186, 'cum cântă?', 'q2', '#2f7d32');
 const a4 = sir(186, [['  Ei ', 'r4'], ['cântă', 'v2', B], [' ', 'r4'], ['frumos', 'f4', R], ['.', 'r4']], a3.f3.x + a3.f3.w + 18);
-u.el('text', {x: 16, y: 212, 'font-size': 13, fill: '#2f7d32', 'data-p': 'e2'}, '→ adverb de mod: nu se schimbă; circumstanțial de mod');
-u.el('text', {x: 16, y: 248, 'font-size': 15, fill: 'currentColor', 'data-p': 'deriv'}, 'Adverbe derivate: prieten + -ește → prietenește');
+u.el('text', {x: 16, y: 214, 'font-size': 15.5, fill: '#2f7d32', 'data-p': 'e2'}, '→ adverb de mod: nu se schimbă;');
+u.el('text', {x: 16, y: 234, 'font-size': 15.5, fill: '#2f7d32', 'data-p': 'e2'}, 'circumstanțial de mod');
+u.el('text', {x: 16, y: 266, 'font-size': 15.5, fill: 'currentColor', 'data-p': 'deriv'}, 'Adverbe derivate: prieten + -ește → prietenește');
 const h = {o: 0};
 Pasi.porneste(document.getElementById('anim-adv-adj'), {
   start: {q1: h, r2: h, s2: h, f2: h, e1: h, r3: h, v1: h, f3: h, q2: h, r4: h, v2: h, f4: h, e2: h, deriv: h},

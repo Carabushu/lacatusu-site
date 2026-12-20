@@ -158,28 +158,28 @@ draw();
 {
 const g = document.getElementById('ti-gusa-desen'), u = Pasi.unelte(g);
 u.el('rect', {x: 130, y: 12, width: 140, height: 40, rx: 10, fill: 'var(--bg)', stroke: 'var(--acc)', 'stroke-width': 2});
-u.el('text', {x: 200, y: 38, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'currentColor'}, 'hipofiza');
+u.el('text', {x: 200, y: 38, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'currentColor'}, 'hipofiza');
 u.sageata(200, 54, 200, 124, {c: '#9aa0a6', p: 'cmd', w: 3});
 u.sageata(200, 54, 200, 124, {c: '#c1121f', p: 'cer', w: 6});
-u.el('text', {x: 212, y: 84, 'font-size': 13, fill: '#c1121f', 'font-weight': 700, 'data-p': 'cer'}, '„Mai mult hormon!”');
+u.el('text', {x: 212, y: 84, 'font-size': 16, fill: '#c1121f', 'font-weight': 700, 'data-p': 'cer'}, '„Mai mult hormon!”');
 // tiroida: fluture
 const t = Pasi.unelte(u.el('g', {'data-p': 'tir', 'data-o': '200 168'}));
 t.el('path', {d: 'M200 160 C190 140 158 134 152 152 C146 172 156 196 176 198 C190 198 196 186 200 176 C204 186 210 198 224 198 C244 196 254 172 248 152 C242 134 210 140 200 160Z', fill: '#e07a5f', stroke: '#8a3b25', 'stroke-width': 2});
-u.el('text', {x: 200, y: 226, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 700, fill: 'currentColor'}, 'tiroida');
-u.el('text', {x: 200, y: 244, 'text-anchor': 'middle', 'font-size': 13, fill: '#c1121f', 'font-weight': 700, 'data-p': 'gusa'}, 'mărită = gușă');
+u.el('text', {x: 200, y: 226, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'currentColor'}, 'tiroida');
+u.el('text', {x: 200, y: 244, 'text-anchor': 'middle', 'font-size': 16, fill: '#c1121f', 'font-weight': 700, 'data-p': 'gusa'}, 'mărită = gușă');
 // iodul
-u.el('text', {x: 44, y: 120, 'text-anchor': 'middle', 'font-size': 13, fill: 'currentColor'}, 'iod din apă');
-u.el('text', {x: 44, y: 136, 'text-anchor': 'middle', 'font-size': 13, fill: 'currentColor'}, 'și alimente');
+u.el('text', {x: 44, y: 120, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, 'iod din apă');
+u.el('text', {x: 44, y: 136, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, 'și alimente');
 u.sageata(84, 170, 140, 170, {c: '#6b4fa0', p: 'ia', w: 3});
-[[24, 160], [48, 156], [30, 184], [58, 180]].forEach(([x, y], i) => { u.el('circle', {cx: x, cy: y, r: 9, fill: '#6b4fa0', 'data-p': 'i' + i}); u.el('text', {x, y: y + 4, 'text-anchor': 'middle', 'font-size': 11, 'font-weight': 700, fill: '#fff', 'data-p': 'i' + i}, 'I'); });
-u.el('text', {x: 44, y: 220, 'text-anchor': 'middle', 'font-size': 13, fill: '#6b4fa0', 'font-weight': 700, 'data-p': 'sare'}, '+ sare iodată');
+[[24, 160], [48, 156], [30, 184], [58, 180]].forEach(([x, y], i) => { u.el('circle', {cx: x, cy: y, r: 9, fill: '#6b4fa0', 'data-p': 'i' + i}); u.el('text', {x, y: y + 4, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: '#fff', 'data-p': 'i' + i}, 'I'); });
+u.el('text', {x: 44, y: 220, 'text-anchor': 'middle', 'font-size': 16, fill: '#6b4fa0', 'font-weight': 700, 'data-p': 'sare'}, '+ sare iodată');
 // hormonii
 u.sageata(262, 170, 330, 170, {c: '#e0a800', p: 'ha', w: 3});
-u.el('text', {x: 340, y: 130, 'text-anchor': 'middle', 'font-size': 13, fill: 'currentColor'}, 'hormoni');
-u.el('text', {x: 340, y: 146, 'text-anchor': 'middle', 'font-size': 13, fill: 'currentColor'}, 'tiroidieni');
+u.el('text', {x: 340, y: 130, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, 'hormoni');
+u.el('text', {x: 340, y: 146, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, 'tiroidieni');
 [[350, 164], [370, 176], [356, 190]].forEach(([x, y], i) => u.el('circle', {cx: x, cy: y, r: 7, fill: '#ffd23f', stroke: '#8a6d00', 'data-p': 'h' + i}));
-u.el('text', {x: 340, y: 222, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, 'metabolism,');
-u.el('text', {x: 340, y: 238, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, 'căldură');
+u.el('text', {x: 340, y: 222, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, 'metabolism,');
+u.el('text', {x: 340, y: 238, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, 'căldură');
 const putin = {i1: {o: .12}, i2: {o: .12}, i3: {o: .12}, h1: {o: .12}, h2: {o: .12}};
 const plin = {i1: {o: 1}, i2: {o: 1}, i3: {o: 1}, h1: {o: 1}, h2: {o: 1}};
 Pasi.porneste(document.getElementById('anim-ti-gusa'), {

@@ -93,7 +93,7 @@ N.forEach((a, i) => {
   const d = Pasi.unelte(u.el('g', {'data-p': 'd' + i, 'data-o': `${x + 16} 180`}));
   d.el('rect', {x, y: 96, width: 16, height: 84, rx: 3, fill: i < 4 ? '#7a4410' : '#c1121f', stroke: '#3a2008', 'stroke-width': 1.5});
   d.el('circle', {cx: x + 8, cy: 118, r: 3, fill: '#fff'}); d.el('circle', {cx: x + 8, cy: 156, r: 3, fill: '#fff'});
-  u.el('text', {x: x + 8, y: 200 + (i % 2) * 20, 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 700, fill: 'currentColor', 'data-p': 't' + i}, a);
+  u.el('text', {x: x + 8, y: 200 + (i % 2) * 20, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'currentColor', 'data-p': 't' + i}, a);
 });
 u.el('text', {x: 200, y: 40, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'sus'}, '24 octombrie 1929, „Joia Neagră”');
 const cade = i => ({['d' + i]: {r: i < 5 ? 30 : 70}, ['t' + i]: {o: 1}});
@@ -117,8 +117,8 @@ Pasi.porneste(document.getElementById('anim-cr-domino'), {
 <h3>Laborator: producția industrială în anii crizei</h3>
 <div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: citește graficul</button></div>
 <div class="tabs ani"><button data-a="0" aria-pressed="true">1929</button><button data-a="1" aria-pressed="false">1930</button><button data-a="2" aria-pressed="false">1932</button><button data-a="3" aria-pressed="false">1938</button></div>
-<svg viewBox="0 0 420 330" style="max-width:640px;margin:0 auto" role="img" aria-label="Grafic cu bare: producția industrială a șapte țări în anul ales, față de 1929 (100)">
-<g class="ax" font-size="15" fill="currentColor"></g>
+<svg viewBox="0 0 420 358" style="max-width:640px;margin:0 auto" role="img" aria-label="Grafic cu bare: producția industrială a șapte țări în anul ales, față de 1929 (100)">
+<g class="ax" font-size="16" fill="currentColor"></g>
 <g class="bars"></g>
 </svg>
 <div class="out" aria-live="polite">Alege un an. Fiecare bară arată producția industrială a țării față de 1929, când a fost 100. Atinge o bară ca să afli de ce a crescut sau a scăzut.</div>
@@ -143,7 +143,7 @@ const C = Object.keys(D), H = 250, top = 30, max = 200, X0 = 44, DX = 53, BW = 4
 ax.innerHTML = [0, 50, 100, 150, 200].map(v => `<line x1="${X0}" x2="414" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${X0 - 4}" y="${y(v) + 4}" text-anchor="end">${v}</text>`).join('') + `<line x1="${X0}" x2="414" y1="${y(100)}" y2="${y(100)}" stroke="currentColor" stroke-dasharray="6 4"/>`;
 const draw = (sel) => { bars.innerHTML = C.map((c, i) => { const v = D[c][a], x = X0 + 6 + i * DX;
   return `<g class="bar" data-c="${c}" tabindex="0" role="button" aria-label="${c}: ${v}" style="cursor:pointer"><rect x="${x}" y="${y(v)}" width="${BW}" height="${top + H - y(v)}" rx="4" fill="${c === sel ? '#ffd166' : 'var(--acc)'}"/>` +
-   `<text x="${x + BW / 2}" y="${y(v) - 6}" text-anchor="middle" font-size="15" font-weight="700" fill="currentColor">${v}${v > max ? ' ↑' : ''}</text><text x="${x + BW / 2}" y="${top + H + 22}" text-anchor="middle" font-size="12" fill="currentColor">${c}</text></g>`; }).join('');
+   `<text x="${x + BW / 2}" y="${y(v) - 6}" text-anchor="middle" font-size="16" font-weight="700" fill="currentColor">${v}${v > max ? ' ↑' : ''}</text><text x="${x + BW / 2}" y="${top + H + 22 + (i % 2) * 22}" text-anchor="middle" font-size="16" fill="currentColor">${c}</text></g>`; }).join('');
   bars.querySelectorAll('.bar').forEach(g => { g.addEventListener('click', () => tap(g.dataset.c)); g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tap(g.dataset.c); } }); }); };
 const setA = i => { a = i; lab.querySelectorAll('[data-a]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.a === a)); draw(); };
 lab.querySelectorAll('[data-a]').forEach(b => b.addEventListener('click', () => { setA(+b.dataset.a); if (mode === 'ex') out.innerHTML = `Anul ${ANI[a]}: atinge o bară ca să afli ce s-a întâmplat în țara aceea.`; }));

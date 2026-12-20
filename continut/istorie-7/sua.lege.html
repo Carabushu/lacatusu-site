@@ -11,12 +11,12 @@
 const g = document.getElementById('sua-lege-desen'), u = Pasi.unelte(g);
 const cutie = (x, y, w, r1, r2, p, c) => {
   u.el('rect', {x: x - w / 2, y: y - 24, width: w, height: 48, rx: 10, fill: 'var(--bg)', stroke: c || 'var(--acc)', 'stroke-width': 2.5, 'data-p': p});
-  u.el('text', {x, y: r2 ? y - 3 : y + 5, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 700, fill: 'currentColor', 'data-p': p}, r1);
-  if (r2) u.el('text', {x, y: y + 14, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor', 'data-p': p}, r2);
+  u.el('text', {x, y: r2 ? y - 3 : y + 5, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'currentColor', 'data-p': p}, r1);
+  if (r2) u.el('text', {x, y: y + 14, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor', 'data-p': p}, r2);
 };
 // Congresul: cele două camere
 u.el('rect', {x: 10, y: 14, width: 250, height: 92, rx: 12, fill: 'none', stroke: '#7a4410', 'stroke-dasharray': '5 4', 'data-p': 'congres'});
-u.el('text', {x: 135, y: 30, 'text-anchor': 'middle', 'font-size': 13, fill: '#7a4410', 'font-weight': 700, 'data-p': 'congres'}, 'CONGRESUL (puterea legislativă)');
+u.el('text', {x: 135, y: 30, 'text-anchor': 'middle', 'font-size': 16, fill: '#7a4410', 'font-weight': 700, 'data-p': 'congres'}, 'CONGRESUL (puterea legislativă)');
 cutie(72, 68, 110, 'Camera', 'Reprezentanților', 'camera');
 cutie(198, 68, 104, 'Senatul', '', 'senat');
 u.sageata(128, 68, 144, 68, {c: 'var(--acc)', p: 'a1', w: 3});
@@ -26,22 +26,22 @@ u.sageata(251, 68, 268, 68, {c: 'var(--acc)', p: 'a2', w: 3});
 const dg = u.el('g', {'data-p': 'doc'}), ud = Pasi.unelte(dg);
 ud.el('rect', {x: 52, y: 118, width: 40, height: 50, rx: 3, fill: '#fff', stroke: '#7a8899', 'stroke-width': 1.5});
 [128, 136, 144, 152].forEach(y => ud.el('line', {x1: 58, y1: y, x2: 86, y2: y, stroke: '#9aa5b1'}));
-ud.el('text', {x: 72, y: 186, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor'}, 'propunerea');
+ud.el('text', {x: 72, y: 186, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, 'propunerea');
 // ramura: semnează
 u.sageata(300, 94, 250, 200, {c: '#2f7d32', p: 'semn', w: 3});
-u.el('text', {x: 236, y: 150, 'text-anchor': 'end', 'font-size': 13, fill: '#2f7d32', 'font-weight': 700, 'data-p': 'semn'}, 'semnează');
+u.el('text', {x: 236, y: 150, 'text-anchor': 'end', 'font-size': 16, fill: '#2f7d32', 'font-weight': 700, 'data-p': 'semn'}, 'semnează');
 cutie(220, 230, 110, 'LEGE', '', 'lege', '#2f7d32');
 // ramura: veto
 u.sageata(360, 94, 360, 196, {c: '#c1121f', p: 'veto', w: 3});
-u.el('text', {x: 366, y: 150, 'font-size': 13, fill: '#c1121f', 'font-weight': 700, 'data-p': 'veto'}, 'veto');
+u.el('text', {x: 366, y: 150, 'font-size': 16, fill: '#c1121f', 'font-weight': 700, 'data-p': 'veto'}, 'veto');
 cutie(340, 230, 104, 'înapoi la', 'Congres', 'inapoi', '#c1121f');
-u.el('text', {x: 340, y: 274, 'text-anchor': 'middle', 'font-size': 12, fill: '#c1121f', 'data-p': 'doi'}, '2/3 din voturi');
-u.el('text', {x: 340, y: 289, 'text-anchor': 'middle', 'font-size': 12, fill: '#c1121f', 'data-p': 'doi'}, 'în ambele camere');
+u.el('text', {x: 340, y: 274, 'text-anchor': 'middle', 'font-size': 16, fill: '#c1121f', 'data-p': 'doi'}, '2/3 din voturi');
+u.el('text', {x: 340, y: 289, 'text-anchor': 'middle', 'font-size': 16, fill: '#c1121f', 'data-p': 'doi'}, 'în ambele camere');
 u.sageata(286, 236, 278, 236, {c: '#c1121f', p: 'doi', w: 3});
 // Curtea Supremă
 cutie(80, 290, 140, 'Curtea Supremă', '(puterea judecătorească)', 'curte', '#7a4410');
-u.el('text', {x: 80, y: 250, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor', 'data-p': 'curte'}, 'verifică dacă legea');
-u.el('text', {x: 80, y: 264, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor', 'data-p': 'curte'}, 'respectă Constituția');
+u.el('text', {x: 80, y: 250, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor', 'data-p': 'curte'}, 'verifică dacă legea');
+u.el('text', {x: 80, y: 264, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor', 'data-p': 'curte'}, 'respectă Constituția');
 u.sageata(166, 234, 156, 264, {c: '#7a4410', p: 'curte', w: 2.5});
 const ascuns = {o: 0};
 Pasi.porneste(document.getElementById('anim-sua-lege'), {

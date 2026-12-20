@@ -2,7 +2,7 @@
 <h3>Laborator: harta primelor 20 de elemente</h3>
 <div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește elementul</button></div>
 <div style="overflow-x:auto">
-<svg viewBox="0 0 470 300" role="img" aria-label="Primele patru perioade din Tabelul periodic, grupele principale 1, 2 și 13–18"></svg>
+<svg viewBox="0 0 470 318" role="img" aria-label="Primele patru perioade din Tabelul periodic, grupele principale 1, 2 și 13–18"></svg>
 </div>
 <div class="out" aria-live="polite"></div>
 <p class="src" style="margin-bottom:0">Sunt desenate doar grupele principale (1, 2, 13–18) și primele 4 perioade. În tabelul complet, între grupele 2 și 13 apar, din perioada 4, cele 10 grupe secundare (elementele tranziționale), de la Z = 21 încolo.</p>
@@ -19,7 +19,7 @@ const lab = document.getElementById('lab-harta'), svg = lab.querySelector('svg')
 const X = g => 40 + G.indexOf(g) * 54, Y = p => 30 + (p - 1) * 66;
 let sel = 0, mode = 'ex', goal = null, score = 0, tries = 0, first = true;
 function draw() {
-  let s = '<g font-size="13" fill="currentColor" text-anchor="middle">';
+  let s = '<g font-size="17" fill="currentColor" text-anchor="middle">';
   G.forEach(g => s += `<text x="${X(g) + 24}" y="20">${g}</text>`);
   for (let p = 1; p <= 4; p++) s += `<text x="16" y="${Y(p) + 36}">${p}</text>`;
   s += '</g>';
@@ -27,10 +27,10 @@ function draw() {
   for (let z = 1; z <= 20; z++) {
     const [p, g] = pos(z), x = X(g), y = Y(p), on = z === sel, rel = mode === 'ex' && sel && !on && (p === sp || g === sg);
     s += `<g class="zone" data-z="${z}" tabindex="0" role="button" aria-label="${D[z][1]}"><rect x="${x}" y="${y}" width="50" height="60" rx="6" fill="${COL[D[z][2]]}" stroke="${on ? '#0b4f8a' : (rel ? '#e85d04' : '#999')}" stroke-width="${on ? 4 : (rel ? 3 : 1)}"/>
-    <text x="${x + 6}" y="${y + 15}" font-size="11" fill="#333">${z}</text><text x="${x + 25}" y="${y + 41}" font-size="20" font-weight="600" fill="#10131a" text-anchor="middle">${D[z][0]}</text></g>`;
+    <text x="${x + 6}" y="${y + 17}" font-size="16" fill="#333">${z}</text><text x="${x + 25}" y="${y + 41}" font-size="20" font-weight="600" fill="#10131a" text-anchor="middle">${D[z][0]}</text></g>`;
   }
   s += `<path d="M${X(13)} ${Y(2)} H${X(14)} V${Y(3)} H${X(15)} V${Y(4)} H${X(16)} V${Y(4) + 62}" fill="none" stroke="#c1121f" stroke-width="3"/>`;
-  s += `<g font-size="12" fill="currentColor"><text x="40" y="292">metale ←</text><text x="${X(16) + 6}" y="292">→ nemetale</text></g>`;
+  s += `<g font-size="17" fill="currentColor"><text x="40" y="312">metale ←</text><text x="${X(16) + 6}" y="312">→ nemetale</text></g>`;
   svg.innerHTML = s;
   svg.querySelectorAll('[data-z]').forEach(e => { e.addEventListener('click', () => pick(+e.dataset.z)); e.addEventListener('keydown', k => { if (k.key === 'Enter' || k.key === ' ') { k.preventDefault(); pick(+e.dataset.z); } }); });
 }

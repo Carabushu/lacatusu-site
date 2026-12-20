@@ -10,7 +10,7 @@
 <g stroke="#8b5a2b" stroke-width="5"><line x1="200" y1="68" x2="200" y2="252"/><line x1="108" y1="160" x2="292" y2="160"/><line x1="135" y1="95" x2="265" y2="225"/><line x1="265" y1="95" x2="135" y2="225"/></g>
 <g class="rot" data-el="drept" style="transform-origin:108px 160px"><circle cx="108" cy="143" r="9" fill="#e8c39e" stroke="#333" stroke-width="1.5"/><rect x="100" y="151" width="16" height="18" rx="5" fill="#333"/><path d="M97 136H119M101 136V126H115V136" stroke="#111" stroke-width="3" fill="#111"/></g>
 </g></g>
-<g><circle cx="200" cy="160" r="26" fill="#e9dcc3" stroke="#8b5a2b" stroke-width="3"/><circle cx="200" cy="155" r="13" fill="#e8c39e" stroke="#333"/><rect x="186" y="149" width="28" height="6" fill="#b3261e"/><text x="200" y="182" text-anchor="middle" font-size="9" fill="#6b4a2f">Fortuna</text></g>
+<g><circle cx="200" cy="160" r="35" fill="#e9dcc3" stroke="#8b5a2b" stroke-width="3"/><circle cx="200" cy="145" r="12" fill="#e8c39e" stroke="#333"/><rect x="187" y="139" width="26" height="6" fill="#b3261e"/><text x="200" y="176" text-anchor="middle" font-size="15.5" fill="#6b4a2f">Fortuna</text></g>
 </svg>
 <div class="ctrl"><button data-roteste>Învârte roata ↻</button><button data-reset>Din nou</button></div>
 <div class="out" aria-live="polite"></div>
@@ -24,7 +24,7 @@ const S = [['urcă', 'regnabo', 180], ['sus', 'regno', 270], ['coboară', 'regna
 const cx = 200, cy = 160, r1 = 86, r2 = 142, rad = g => g * Math.PI / 180;
 lab.querySelector('.secs').innerHTML = S.map((s, i) => { const a = s[2], a0 = rad(a - 45), a1 = rad(a + 45), p = (r, t) => `${cx + r * Math.cos(t)} ${cy + r * Math.sin(t)}`;
   const lx = cx + 116 * Math.cos(rad(a)), ly = cy + 128 * Math.sin(rad(a));
-  return `<g class="sec" data-s="${i}" role="button" tabindex="0" aria-label="${s[0]}"><path d="M${p(r1, a0)}A${r1} ${r1} 0 0 1 ${p(r1, a1)}L${p(r2, a1)}A${r2} ${r2} 0 0 0 ${p(r2, a0)}Z" fill="var(--acc)" fill-opacity=".12" stroke="var(--acc)" stroke-opacity=".3"/><text x="${lx}" y="${ly - (a === 90 ? -4 : 2)}" text-anchor="middle" font-size="14" font-weight="800" fill="var(--acc)">${s[0].toUpperCase()}</text><text x="${lx}" y="${ly + (a === 90 ? 14 : 15)}" text-anchor="middle" font-size="10" font-style="italic" fill="var(--mute)">${s[1]}</text></g>`; }).join('');
+  return `<g class="sec" data-s="${i}" role="button" tabindex="0" aria-label="${s[0]}"><path d="M${p(r1, a0)}A${r1} ${r1} 0 0 1 ${p(r1, a1)}L${p(r2, a1)}A${r2} ${r2} 0 0 0 ${p(r2, a0)}Z" fill="var(--acc)" fill-opacity=".12" stroke="var(--acc)" stroke-opacity=".3"/><text x="${lx}" y="${ly - (a === 90 ? -4 : 2)}" text-anchor="middle" font-size="16" font-weight="800" fill="var(--acc)">${s[0]}</text></g>`; }).join('');
 // pașii poveștii: unde e Lefter (sectorul) și ce se întâmplă
 const P = [
   [3, 'La început, Lefter e <b>jos</b>: funcționar mărunt, „fără noroc”. Trei zile caută biletele câștigătoare și nu le găsește.'],

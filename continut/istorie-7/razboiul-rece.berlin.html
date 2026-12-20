@@ -2,7 +2,7 @@
 <h3>Laborator: Berlinul, un oraș împărțit</h3>
 <div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
 <div data-an style="font-weight:700;font-size:20px;margin:6px 0 2px"></div>
-<svg viewBox="0 0 600 330" role="img" aria-label="Schemă: Germania împărțită, cu Berlinul în mijlocul Germaniei de Est, și orașul Berlin împărțit în patru sectoare" style="max-width:660px;margin:0 auto;display:block;border-radius:10px;background:#d6e6ef;touch-action:manipulation"></svg>
+<svg viewBox="0 0 320 590" role="img" aria-label="Schemă: Germania împărțită, cu Berlinul în mijlocul Germaniei de Est, și orașul Berlin împărțit în patru sectoare" style="max-width:380px;margin:0 auto;display:block;border-radius:10px;background:#d6e6ef;touch-action:manipulation"></svg>
 <div data-ctl>
 <label style="display:block;font-size:15px">Anii: <input type="range" min="0" max="4" value="0" step="1" data-t style="width:100%;accent-color:var(--acc)"></label>
 <p style="margin:4px 0"><button data-play>▶ Pornește</button></p>
@@ -44,18 +44,19 @@ const BER = [196, 105], ORASE = { Hamburg: [105, 55], Hanovra: [100, 118], Frank
 let i = 0, mode = 'ex', timer = null, raf = null, pq = 0, scor = 0, gresit = false;
 function desen() {
   const blocada = i === 1, zid = i === 2, cade = i === 3, unit = i === 4;
-  let h = `<path d="${RFG}" fill="${unit ? VEST : '#9cc3e6'}" stroke="#fff" stroke-width="2"/><path d="${RDG}" fill="${unit ? VEST : '#e8a7ad'}" stroke="#fff" stroke-width="2"/>`;
-  if (!unit) h += `<text x="62" y="170" font-size="15" font-weight="700" fill="#1d3f66">${i === 0 ? 'zonele' : 'RFG'}</text><text x="56" y="186" font-size="12" fill="#1d3f66">${i === 0 ? 'occidentale' : '(Vest)'}</text><text x="160" y="175" font-size="15" font-weight="700" fill="#7a1f2b">${i === 0 ? 'zona' : 'RDG'}</text><text x="155" y="191" font-size="12" fill="#7a1f2b">${i === 0 ? 'sovietică' : '(Est)'}</text>`;
-  else h += `<text x="90" y="175" font-size="16" font-weight="700" fill="#fff">Germania</text>`;
+  let h = `<g transform="translate(55 0) scale(.85)"><path d="${RFG}" fill="${unit ? VEST : '#9cc3e6'}" stroke="#fff" stroke-width="2"/><path d="${RDG}" fill="${unit ? VEST : '#e8a7ad'}" stroke="#fff" stroke-width="2"/>`;
+  if (!unit) h += `<text x="56" y="168" font-size="16" font-weight="700" fill="#1d3f66">${i === 0 ? 'zonele' : 'RFG'}</text><text x="40" y="192" font-size="16" fill="#1d3f66">${i === 0 ? 'occidentale' : '(Vest)'}</text><text x="150" y="168" font-size="16" font-weight="700" fill="#7a1f2b">${i === 0 ? 'zona' : 'RDG'}</text><text x="143" y="192" font-size="16" fill="#7a1f2b">${i === 0 ? 'sovietică' : '(Est)'}</text>`;
+  else h += `<text x="80" y="175" font-size="18" font-weight="700" fill="#fff">Germania</text>`;
   if (blocada) {
     for (const [n, [x, y]] of Object.entries(ORASE)) {
-      h += `<path d="M${x} ${y} L${BER[0]} ${BER[1]}" stroke="#1d3f66" stroke-width="2.5" stroke-dasharray="6 5" fill="none"/><circle cx="${x}" cy="${y}" r="4" fill="#1d3f66"/><text x="${x - 6}" y="${y - 8}" font-size="12" text-anchor="end" fill="#1d3f66">${n}</text>`;
+      h += `<path d="M${x} ${y} L${BER[0]} ${BER[1]}" stroke="#1d3f66" stroke-width="2.5" stroke-dasharray="6 5" fill="none"/><circle cx="${x}" cy="${y}" r="4" fill="#1d3f66"/><text x="${x - 6}" y="${y - 8}" font-size="16" text-anchor="end" fill="#1d3f66">${n}</text>`;
     }
     h += `<g data-avioane></g>`;
-    h += `<g stroke="#c00" stroke-width="4" stroke-linecap="round"><path d="M140 136 L156 152 M156 136 L140 152"/><path d="M150 70 L166 86 M166 70 L150 86"/></g><text x="148" y="250" font-size="12" fill="#c00" font-weight="700">drumuri blocate</text>`;
+    h += `<g stroke="#c00" stroke-width="4" stroke-linecap="round"><path d="M140 136 L156 152 M156 136 L140 152"/><path d="M150 70 L166 86 M166 70 L150 86"/></g><text x="148" y="262" font-size="16" fill="#c00" font-weight="700">drumuri blocate</text>`;
   }
-  h += `<circle cx="${BER[0]}" cy="${BER[1]}" r="7" fill="#ffd166" stroke="#222" stroke-width="2"/><text x="${BER[0] + 10}" y="${BER[1] - 9}" font-size="13" font-weight="700">Berlin</text>`;
-  h += `<path d="M${BER[0] + 8} ${BER[1] - 2} L${CX - 130} ${CY - 70}" stroke="#555" stroke-dasharray="3 4"/><path d="M${BER[0] + 8} ${BER[1] + 4} L${CX - 125} ${CY + 70}" stroke="#555" stroke-dasharray="3 4"/>`;
+  h += `<circle cx="${BER[0]}" cy="${BER[1]}" r="7" fill="#ffd166" stroke="#222" stroke-width="2"/><text x="${BER[0] + 10}" y="${BER[1] - 9}" font-size="18" font-weight="700">Berlin</text></g>`;
+  h += `<path d="M${55 + BER[0] * .85} ${BER[1] * .85 + 6} L10 268" stroke="#555" stroke-dasharray="3 4"/><path d="M${55 + BER[0] * .85} ${BER[1] * .85 + 6} L310 268" stroke="#555" stroke-dasharray="3 4"/>`;
+  h += `<g transform="translate(-283 262)">`;
   // orașul
   h += `<rect x="${CX - 156}" y="10" width="308" height="312" rx="14" fill="#efe9dc"/>`;
   for (const [k, [n, a0, a1, c]] of Object.entries(S)) {
@@ -63,19 +64,20 @@ function desen() {
     h += `<path data-s="${k}" d="${felie(a0, a1)}" fill="${fill}" stroke="${unit ? VEST : '#fff'}" stroke-width="2" style="cursor:pointer"/>`;
   }
   if (!unit) {
-    h += `<text x="${CX + 52}" y="${CY + 5}" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" pointer-events="none">sovietic</text>`;
-    h += `<text x="${CX - 58}" y="${CY + 70}" font-size="13" font-weight="700" fill="#fff" text-anchor="middle" pointer-events="none">american</text>`;
-    h += `<text x="${CX - 80}" y="${CY + 12}" font-size="13" font-weight="700" fill="#fff" text-anchor="middle" pointer-events="none">britanic</text>`;
-    h += `<text x="${CX - 45}" y="${CY - 62}" font-size="13" font-weight="700" fill="#1d3f66" text-anchor="middle" pointer-events="none">francez</text>`;
+    h += `<text x="${CX + 52}" y="${CY + 5}" font-size="16" font-weight="700" fill="#fff" text-anchor="middle" pointer-events="none">sovietic</text>`;
+    h += `<text x="${CX - 58}" y="${CY + 70}" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" pointer-events="none">american</text>`;
+    h += `<text x="${CX - 70}" y="${CY - 14}" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" pointer-events="none">britanic</text>`;
+    h += `<text x="${CX - 45}" y="${CY - 62}" font-size="15" font-weight="700" fill="#1d3f66" text-anchor="middle" pointer-events="none">francez</text>`;
   } else h += `<text x="${CX}" y="${CY + 5}" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" pointer-events="none">Berlin</text>`;
-  if (blocada || i === 0) h += `<g data-s="tempelhof" style="cursor:pointer"><circle cx="${CX - 12}" cy="${CY + 40}" r="9" fill="#fff" stroke="#1d3f66" stroke-width="2"/><text x="${CX - 12}" y="${CY + 45}" font-size="12" text-anchor="middle">✈</text></g>`;
+  if (blocada || i === 0) h += `<g data-s="tempelhof" style="cursor:pointer"><circle cx="${CX - 12}" cy="${CY + 40}" r="11" fill="#fff" stroke="#1d3f66" stroke-width="2"/><text x="${CX - 12}" y="${CY + 46}" font-size="15" text-anchor="middle">✈</text></g>`;
   if (zid || cade) {
     const wall = arc(80, 275) + ' ' + `M${pt(275).join(' ')} L${CX} ${CY} L${pt(80).join(' ')}`;
     h += `<path d="${wall}" fill="none" stroke="#333" stroke-width="7" stroke-linejoin="round" ${cade ? 'stroke-dasharray="14 10"' : ''}/>`;
     h += `<path d="${wall}" fill="none" stroke="#bbb" stroke-width="3" stroke-linejoin="round" ${cade ? 'stroke-dasharray="14 10"' : ''}/>`;
-    h += `<text x="${CX + 8}" y="${CY - 105}" font-size="13" font-weight="700" fill="#222">${cade ? 'Zidul cade' : 'Zidul'}</text>`;
+    h += `<text x="${CX + 8}" y="${CY - 105}" font-size="15" font-weight="700" fill="#222">${cade ? 'Zidul cade' : 'Zidul'}</text>`;
   }
   if (cade) h += `<g data-oameni></g>`;
+  h += `</g>`;
   svg.innerHTML = h;
   svg.querySelectorAll('[data-s]').forEach(e => e.addEventListener('click', () => atinge(e.dataset.s)));
   lab.querySelector('[data-an]').textContent = ANI[i];
