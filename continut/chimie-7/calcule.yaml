@@ -83,10 +83,19 @@ sectiuni:
 
     **Masa de substanță care conține o masă dată dintr-un element** se face invers:
 
-    :::box Problemă rezolvată: ce masă de Al₂S₃ conține 27 mg de aluminiu?
-    M(Al₂S₃) = 2 · 27 + 3 · 32 = 150 g/mol (adică 150 mg/mmol). În 150 mg de Al₂S₃ sunt 54 mg Al.
+    :::rezolvat Problemă rezolvată: ce masă de Al₂S₃ conține 27 mg de aluminiu?
+    Masele atomice: Al = 27, S = 32.
+    - Masa molară: M(Al₂S₃) = 2 · 27 + 3 · 32 = **150 g/mol** (adică 150 mg/mmol).
+    - Cât aluminiu e într-un mol: 2 atomi Al, deci 2 · 27 = **54 g Al** în 150 g de Al₂S₃ (54 mg Al în 150 mg).
+    - Regula de trei simplă: 150 mg Al₂S₃ … 54 mg Al; x … 27 mg Al.
+    - x = 27 · 150 / 54 = **75 mg Al₂S₃**.
+    :::
 
-    150 mg Al₂S₃ … 54 mg Al; x … 27 mg Al → x = 27 · 150 / 54 = **75 mg Al₂S₃**.
+    :::randul Rândul tău: calciul din calcar
+    Câte grame de **calciu** sunt în **50 g** de carbonat de calciu, CaCO₃? (Ca = 40, C = 12, O = 16)
+    raspuns: 20 | g
+    indiciu: Calculează întâi M(CaCO₃). Câte grame de calciu sunt într-un mol? Apoi regula de trei simplă.
+    rezolvare: M(CaCO₃) = 40 + 12 + 3 · 16 = 100 g/mol. În 100 g sunt 40 g Ca; în 50 g sunt x = 50 · 40 / 100 = **20 g Ca**.
     :::
 
     :::ro Aluminiu din alumină, la Tulcea

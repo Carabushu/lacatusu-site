@@ -122,10 +122,18 @@ sectiuni:
     **Rezolvare.** ∢A + ∢D = 180° (alăturate laturii neparalele AD), deci 5 · ∢D = 180°, **∢D = 36°**, **∢A = 144°**. Fiind isoscel, ∢B = ∢A = 144° și ∢C = ∢D = 36°.
     :::
 
-    :::box Exemplu rezolvat: baza mică din linia mijlocie
+    :::rezolvat Exemplu rezolvat: baza mică din linia mijlocie
     Într-un trapez, linia mijlocie are 20 cm, iar baza mare 28 cm. Află baza mică.
+    - Scrii teorema liniei mijlocii: (B + b) : 2 = EF, adică (28 + b) : 2 = 20.
+    - Înmulțești cu 2: 28 + b = 40.
+    - Scazi 28: **b = 12 cm**.
+    :::
 
-    **Rezolvare.** (28 + b) : 2 = 20, deci 28 + b = 40 și **b = 12 cm**.
+    :::randul Rândul tău: linia mijlocie
+    Un trapez are bazele de **18 cm** și **10 cm**. Cât are linia mijlocie?
+    raspuns: 14 | cm
+    indiciu: Linia mijlocie e semisuma bazelor: (B + b) : 2.
+    rezolvare: EF = (18 + 10) : 2 = 28 : 2 = **14 cm**.
     :::
 
     :::box Exemplu rezolvat: trapez cu trei laturi egale
