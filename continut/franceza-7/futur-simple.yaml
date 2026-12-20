@@ -49,6 +49,16 @@ sectiuni:
 
     [[lab ordine]]
 
+    :::ordine Pune în ordine: viitorul la negativ și la întrebare
+    mod: cuvinte
+    limba: fr
+    intrebare: Așază cuvintele ca să obții propoziția din română. Propoziția începe cu cuvântul scris cu majusculă.
+    - Il / ne / sera / pas / attentif. || *ne* stă înaintea verbului, *pas* după el. || El nu va fi atent.
+    - Tu / n'auras / pas / cette voiture. || *ne* devine *n'* înaintea unei vocale; *pas* vine după verb. || Nu vei avea mașina asta.
+    - Aura-t-il / envie / de sortir ? || Întrebarea cu inversiune: verbul stă înaintea lui *il*, cu *-t-* între ele. || Va avea chef să iasă?
+    - Est-ce qu' / il / aura / envie / de sortir ? || Cu *est-ce que*, ordinea rămâne ca la propoziția obișnuită. || Va avea chef să iasă?
+    :::
+
     [[mini]]
 - id: projets
   titlu: "Parler de ses projets d'avenir"
