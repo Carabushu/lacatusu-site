@@ -3,7 +3,11 @@ name: Rezultate fotbal
 
 on:
   schedule:
+    # GitHub întârzie uneori rulările programate (chiar ore), așa că rulăm de 3 ori pe dimineață.
+    # Fiecare rulare salvează doar dacă s-a schimbat ceva în rezultate.
     - cron: '23 4 * * *'   # UTC: 06:23 iarna, 07:23 vara, ora României
+    - cron: '47 6 * * *'
+    - cron: '13 9 * * *'
   workflow_dispatch:
 
 permissions:
