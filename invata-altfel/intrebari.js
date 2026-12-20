@@ -179,7 +179,8 @@ window.BANK = {
     "a": 1,
     "e": "Fontanelele permit creșterea craniului și a encefalului; apoi se închid."
    }
-  ]
+  ],
+  "unit": "biologie-7-u5"
  },
  "glandele": {
   "title": "Recapitulare: glandele endocrine la om",
@@ -336,7 +337,8 @@ window.BANK = {
     "a": 2,
     "e": "Hipofiza produce hormoni care controlează alte glande endocrine."
    }
-  ]
+  ],
+  "unit": "biologie-7-u4"
  },
  "gustul": {
   "title": "Limba și simțul gustului",
@@ -536,7 +538,8 @@ window.BANK = {
     "a": 2,
     "e": "Celulele bazale se divid și se diferențiază în celule receptoare și de susținere."
    }
-  ]
+  ],
+  "unit": "biologie-7-u3"
  },
  "hipofiza": {
   "title": "Glandele endocrine la om. Hipofiza",
@@ -726,7 +729,8 @@ window.BANK = {
     "a": true,
     "e": "Hipotalamusul, parte a creierului, trimite hormoni prin tijă și pornește sau oprește hipofiza."
    }
-  ]
+  ],
+  "unit": "biologie-7-u4"
  },
  "igiena-locomotor": {
   "title": "Igiena și prevenirea îmbolnăvirii sistemului locomotor la om",
@@ -892,7 +896,8 @@ window.BANK = {
     "a": false,
     "e": "Lordoza privește curbura lombară; accentuarea curburii toracale este cifoza."
    }
-  ]
+  ],
+  "unit": "biologie-7-u5"
  },
  "integrarea": {
   "title": "Integrarea funcțiilor de relație",
@@ -1054,7 +1059,8 @@ window.BANK = {
     "a": 0,
     "e": "Sistemul locomotor face mișcarea; sistemul nervos o comandă."
    }
-  ]
+  ],
+  "unit": "biologie-7-u5"
  },
  "locomotia-vertebrate": {
   "title": "Adaptări ale locomoției vertebratelor la diferite medii de viață",
@@ -1229,7 +1235,8 @@ window.BANK = {
     "a": true,
     "e": "Ca la iepure și la broasca de lac: membrele posterioare funcționează ca niște resorturi la salt."
    }
-  ]
+  ],
+  "unit": "biologie-7-u5"
  },
  "locomotia": {
   "title": "Recapitulare: locomoția și sistemul locomotor",
@@ -1365,7 +1372,8 @@ window.BANK = {
     "a": true,
     "e": "Mandibula e singurul os mobil al craniului."
    }
-  ]
+  ],
+  "unit": "biologie-7-u5"
  },
  "muschii": {
   "title": "Sistemul muscular la om",
@@ -1545,7 +1553,8 @@ window.BANK = {
     "a": 1,
     "e": "Diafragma, între torace și abdomen, se contractă în inspirație și se relaxează în expirație."
    }
-  ]
+  ],
+  "unit": "biologie-7-u5"
  },
  "nasul": {
   "title": "Nasul și simțul mirosului la om",
@@ -1748,7 +1757,8 @@ window.BANK = {
     "a": 2,
     "e": "Contează concentrația, solubilitatea, umiditatea mucoasei, vârsta și starea organismului, nu culoarea."
    }
-  ]
+  ],
+  "unit": "biologie-7-u3"
  },
  "oasele": {
   "title": "Sistemul osos la om",
@@ -1951,7 +1961,8 @@ window.BANK = {
     "a": 1,
     "e": "33–34 de vertebre: cervicale, toracale, lombare, sacrale, coccigiene."
    }
-  ]
+  ],
+  "unit": "biologie-7-u5"
  },
  "ochiul": {
   "title": "Ochiul și simțul văzului la om",
@@ -2219,7 +2230,8 @@ window.BANK = {
     "a": true,
     "e": "Fără unii pigmenți, anumite culori nu se văd sau se confundă. Numele vine de la John Dalton, care avea un astfel de defect."
    }
-  ]
+  ],
+  "unit": "biologie-7-u3"
  },
  "pancreasul": {
   "title": "Pancreasul endocrin",
@@ -2358,7 +2370,8 @@ window.BANK = {
     "a": false,
     "e": "Diabetul zaharat vine din lipsa insulinei (pancreas), diabetul insipid din lipsa vasopresinei (hipotalamus–hipofiză)."
    }
-  ]
+  ],
+  "unit": "biologie-7-u4"
  },
  "pielea": {
   "title": "Pielea și sensibilitatea cutanată la om",
@@ -2605,7 +2618,8 @@ window.BANK = {
     "a": 1,
     "e": "Fără pigmenți și cu aer în celule, firul de păr pare alb."
    }
-  ]
+  ],
+  "unit": "biologie-7-u3"
  },
  "suprarenalele": {
   "title": "Glandele suprarenale",
@@ -2748,7 +2762,8 @@ window.BANK = {
     "a": 1,
     "e": "Mușchii au nevoie de glucoză și oxigen ca să producă rapid energie."
    }
-  ]
+  ],
+  "unit": "biologie-7-u4"
  },
  "tiroida": {
   "title": "Glanda tiroidă",
@@ -2895,7 +2910,8 @@ window.BANK = {
     "a": 1,
     "e": "Gușa endemică vine din lipsa iodului din apă și sol; sarea iodată aduce iodul necesar."
    }
-  ]
+  ],
+  "unit": "biologie-7-u4"
  },
  "urechea": {
   "title": "Urechea și simțul auzului și al echilibrului la om",
@@ -3125,7 +3141,8 @@ window.BANK = {
     "a": 2,
     "e": "Artificiile, motorul cu reacție și focul de armă depășesc 120 dB și pot produce efecte permanente."
    }
-  ]
+  ],
+  "unit": "biologie-7-u3"
  },
  "vertebrate": {
   "title": "Particularități ale sensibilității la vertebrate",
@@ -3337,7 +3354,8 @@ window.BANK = {
     "a": 1,
     "e": "Exemplu: cârtița. În subteran, văzul contează puțin."
    }
-  ]
+  ],
+  "unit": "biologie-7-u3"
  },
  "atomul": {
   "title": "Atom. Element chimic. Simbol chimic",
@@ -3529,7 +3547,8 @@ window.BANK = {
     "a": 2,
     "e": "Prima literă e mare, a doua mică: Co. CO ar însemna carbon și oxigen."
    }
-  ]
+  ],
+  "unit": "chimie-7-u3"
  },
  "calcule": {
   "title": "Calcule pe baza formulei chimice",
@@ -3694,7 +3713,8 @@ window.BANK = {
     "a": true,
     "e": "Definiția compoziției procentuale elementale de masă."
    }
-  ]
+  ],
+  "unit": "chimie-7-u4"
  },
  "compusii-ionici": {
   "title": "Formarea compușilor ionici",
@@ -3871,7 +3891,8 @@ window.BANK = {
     "a": false,
     "e": "Apa distilată practic nu are ioni; becul se aprinde la saramură."
    }
-  ]
+  ],
+  "unit": "chimie-7-u4"
  },
  "formulele": {
   "title": "Formule chimice",
@@ -4042,7 +4063,8 @@ window.BANK = {
     "a": true,
     "e": "De aceea scriem CO₂, nu C₁O₂."
    }
-  ]
+  ],
+  "unit": "chimie-7-u4"
  },
  "invelisul": {
   "title": "Învelișul de electroni. Configurații electronice",
@@ -4212,7 +4234,8 @@ window.BANK = {
     "a": 1,
     "e": "Fluorul: K 2, L 7, deci 7 electroni pe ultimul strat. Dublul: 14 electroni → siliciul, Z = 14 (K 2, L 8, M 4)."
    }
-  ]
+  ],
+  "unit": "chimie-7-u3"
  },
  "ioni-molecule": {
   "title": "Recapitulare: Ioni. Molecule. Calcule pe baza formulei chimice",
@@ -4359,7 +4382,8 @@ window.BANK = {
     "a": false,
     "e": "Pentru metale: cifra unităților din numărul grupei. 18 − grupa e regula nemetalelor față de hidrogen."
    }
-  ]
+  ],
+  "unit": "chimie-7-u4"
  },
  "izotopi": {
   "title": "Izotopi. Masa atomică relativă. Mol de atomi",
@@ -4533,7 +4557,8 @@ window.BANK = {
     "a": 2,
     "e": "n = 54 / 27 = 2 mol."
    }
-  ]
+  ],
+  "unit": "chimie-7-u3"
  },
  "masa-molara": {
   "title": "Masă molară. Calcule pe baza masei molare",
@@ -4701,7 +4726,8 @@ window.BANK = {
     "a": false,
     "e": "Conține același număr de moli din fiecare componentă; masele diferă."
    }
-  ]
+  ],
+  "unit": "chimie-7-u4"
  },
  "metalele": {
   "title": "Metale. Formarea ionilor pozitivi",
@@ -4887,7 +4913,8 @@ window.BANK = {
     "a": 12,
     "e": "Y²⁺ are 10 electroni; atomul avea cu 2 mai mult: 12. Y este magneziul."
    }
-  ]
+  ],
+  "unit": "chimie-7-u4"
  },
  "moleculele": {
   "title": "Molecule. Proprietăți fizice ale unor compuși moleculari",
@@ -5073,7 +5100,8 @@ window.BANK = {
     "a": 4,
     "e": "2 atomi de H + 2 atomi de O = 4."
    }
-  ]
+  ],
+  "unit": "chimie-7-u4"
  },
  "nemetalele": {
   "title": "Nemetale. Formarea ionilor negativi",
@@ -5250,7 +5278,8 @@ window.BANK = {
     "a": 16,
     "e": "La ionizare protonii nu se schimbă: 16. Electronii sunt 18."
    }
-  ]
+  ],
+  "unit": "chimie-7-u4"
  },
  "tabelul": {
   "title": "Tabelul periodic al elementelor. Relația dintre structura învelișului de electroni și poziția ocupată de element în Tabelul periodic",
@@ -5430,7 +5459,8 @@ window.BANK = {
     "a": 1,
     "e": "K 2, L 8, M 5 = 15 electroni, deci Z = 15 (fosforul), grupa 15, perioada 3."
    }
-  ]
+  ],
+  "unit": "chimie-7-u3"
  },
  "valenta": {
   "title": "Valența",
@@ -5639,7 +5669,8 @@ window.BANK = {
     "a": false,
     "e": "Oxigenul este o excepție: are numai valența II."
    }
-  ]
+  ],
+  "unit": "chimie-7-u4"
  },
  "centrul-greutate": {
   "title": "Centrul de greutate",
@@ -5810,7 +5841,8 @@ window.BANK = {
     "a": 1,
     "e": "Firul cu plumb arată verticala, care trece de fiecare dată prin centrul de greutate."
    }
-  ]
+  ],
+  "unit": "fizica-7-u4"
  },
  "echilibru-energie": {
   "title": "Echilibrul corpurilor și energia potențială",
@@ -5980,7 +6012,8 @@ window.BANK = {
     "a": 1,
     "e": "Echilibru instabil: energia potențială era maximă, iar bila coboară spre energie mai mică."
    }
-  ]
+  ],
+  "unit": "fizica-7-u4"
  },
  "echilibrul-corpurilor": {
   "title": "Recapitulare: Echilibrul corpurilor",
@@ -6127,7 +6160,8 @@ window.BANK = {
     "a": 0,
     "e": "Atunci momentul greutății nu mai poate fi echilibrat de momentele normalelor."
    }
-  ]
+  ],
+  "unit": "fizica-7-u4"
  },
  "legea-arhimede": {
   "title": "Legea lui Arhimede. Aplicații",
@@ -6321,7 +6355,8 @@ window.BANK = {
     "a": 20,
     "e": "G = 30 N; FA = 1 000 · 0,001 · 10 = 10 N; Ga = 30 − 10 = 20 N."
    }
-  ]
+  ],
+  "unit": "fizica-7-u5"
  },
  "legea-pascal": {
   "title": "Legea lui Pascal. Aplicații",
@@ -6491,7 +6526,8 @@ window.BANK = {
     "a": 1,
     "e": "F₂ = F₁ · S₂ / S₁: cu cât raportul ariilor e mai mare, cu atât forța e mai mare."
    }
-  ]
+  ],
+  "unit": "fizica-7-u5"
  },
  "momentul-fortei": {
   "title": "Momentul forței. Unitate de măsură. Echilibrul de rotație",
@@ -6677,7 +6713,8 @@ window.BANK = {
     ],
     "e": "Noțiunile de bază ale lecției."
    }
-  ]
+  ],
+  "unit": "fizica-7-u4"
  },
  "parghia": {
   "title": "Pârghia (pârghii în sistemul locomotor)",
@@ -6862,7 +6899,8 @@ window.BANK = {
     "a": 30,
     "e": "Fa = R · bR / bF = 120 · 20 / 80 = 30 N."
    }
-  ]
+  ],
+  "unit": "fizica-7-u4"
  },
  "presiunea-atmosferica": {
   "title": "Presiunea atmosferică",
@@ -7048,7 +7086,8 @@ window.BANK = {
     "a": 2400,
     "e": "F = (90 000 − 30 000) · 0,04 = 60 000 · 0,04 = 2 400 N."
    }
-  ]
+  ],
+  "unit": "fizica-7-u5"
  },
  "presiunea": {
   "title": "Presiunea. Presiunea hidrostatică",
@@ -7248,7 +7287,8 @@ window.BANK = {
     "a": 3,
     "e": "La aceeași adâncime, presiunea e proporțională cu densitatea, iar mercurul e cel mai dens."
    }
-  ]
+  ],
+  "unit": "fizica-7-u5"
  },
  "scripetele": {
   "title": "Scripetele",
@@ -7412,7 +7452,8 @@ window.BANK = {
     "a": 300,
     "e": "2F = m · g = 600 N → F = 300 N."
    }
-  ]
+  ],
+  "unit": "fizica-7-u4"
  },
  "statica-fluidelor": {
   "title": "Recapitulare: Statica fluidelor",
@@ -7553,7 +7594,8 @@ window.BANK = {
     "a": 1,
     "e": "Presiunea atmosferică (≈ 100 kPa) e mult mai mare decât presiunea hidrostatică a apei din pahar."
    }
-  ]
+  ],
+  "unit": "fizica-7-u5"
  },
  "translatie": {
   "title": "Echilibrul de translație",
@@ -7757,7 +7799,8 @@ window.BANK = {
     "a": 25,
     "e": "Δℓ = m · g / k = 20 / 400 = 0,05 m = 5 cm; lungimea: 20 + 5 = 25 cm."
    }
-  ]
+  ],
+  "unit": "fizica-7-u4"
  },
  "a-chacun-son-style": {
   "title": "Recapitulare : À chacun son style",
@@ -7939,7 +7982,8 @@ window.BANK = {
     "a": false,
     "e": "Sub 80: Tu dois améliorer ton travail."
    }
-  ]
+  ],
+  "unit": "franceza-7-u4"
  },
  "accro-a-mon-portable": {
   "title": "Recapitulare : Accro à mon portable",
@@ -8121,7 +8165,8 @@ window.BANK = {
     "a": 0,
     "e": "Devenir + meserie, fără articol."
    }
-  ]
+  ],
+  "unit": "franceza-7-u5"
  },
  "accro-portable": {
   "title": "Je repère : accro à mon portable",
@@ -8312,7 +8357,8 @@ window.BANK = {
     "a": 1,
     "e": "Jouer à un jeu."
    }
-  ]
+  ],
+  "unit": "franceza-7-u5"
  },
  "comparer-qualites": {
   "title": "Comparer des qualités : plus, aussi, moins … que",
@@ -8494,7 +8540,8 @@ window.BANK = {
     "a": 1,
     "e": "Trouver que = a considera, a crede."
    }
-  ]
+  ],
+  "unit": "franceza-7-u4"
  },
  "defile-de-mode": {
   "title": "Projet de classe : le défilé de mode",
@@ -8676,7 +8723,8 @@ window.BANK = {
     "a": 0,
     "e": "Muzica ce se aude în timpul paradei."
    }
-  ]
+  ],
+  "unit": "franceza-7-u4"
  },
  "degres-comparaison": {
   "title": "Les degrés de comparaison de l'adjectif",
@@ -8873,7 +8921,8 @@ window.BANK = {
     "a": 1,
     "e": "1 000 < 4 000: moins cher."
    }
-  ]
+  ],
+  "unit": "franceza-7-u4"
  },
  "exprimer-intention": {
   "title": "Exprimer l'intention, faire des projets d'avenir",
@@ -9049,7 +9098,8 @@ window.BANK = {
     "a": false,
     "e": "Plus tard = mai târziu."
    }
-  ]
+  ],
+  "unit": "franceza-7-u5"
  },
  "feminin-adjectifs": {
   "title": "Le féminin des adjectifs",
@@ -9246,7 +9296,8 @@ window.BANK = {
     ],
     "e": "Forme speciale, de învățat pe de rost."
    }
-  ]
+  ],
+  "unit": "franceza-7-u4"
  },
  "feminin-noms": {
   "title": "Le féminin des noms",
@@ -9437,7 +9488,8 @@ window.BANK = {
     "a": false,
     "e": "Fără articol: Elle est danseuse."
    }
-  ]
+  ],
+  "unit": "franceza-7-u5"
  },
  "futur-simple": {
   "title": "Le futur simple : avoir et être",
@@ -9619,7 +9671,8 @@ window.BANK = {
     "a": 1,
     "e": "Ochii îi ai: avoir → elle aura."
    }
-  ]
+  ],
+  "unit": "franceza-7-u5"
  },
  "gouts-preferences": {
   "title": "Exprimer ses goûts et ses préférences",
@@ -9817,7 +9870,8 @@ window.BANK = {
     "a": true,
     "e": "Ne → n' înainte de vocală (aime)."
    }
-  ]
+  ],
+  "unit": "franceza-7-u4"
  },
  "grands-magasins": {
   "title": "Je m'informe : le chic à la française",
@@ -10009,7 +10063,8 @@ window.BANK = {
     "a": true,
     "e": "Ochelarii fumurii, moda anilor 2000."
    }
-  ]
+  ],
+  "unit": "franceza-7-u4"
  },
  "les-accessoires": {
   "title": "Les accessoires",
@@ -10198,7 +10253,8 @@ window.BANK = {
     "a": 1,
     "e": "Cravata merge cu costumul."
    }
-  ]
+  ],
+  "unit": "franceza-7-u4"
  },
  "les-vetements": {
   "title": "Les vêtements",
@@ -10381,7 +10437,8 @@ window.BANK = {
     "a": 0,
     "e": "În franceză e singular: un jean."
    }
-  ]
+  ],
+  "unit": "franceza-7-u4"
  },
  "lire-la-mode": {
   "title": "Je lis et je comprends : la mode des ados",
@@ -10554,7 +10611,8 @@ window.BANK = {
     "a": true,
     "e": "Când ambii vorbitori spun același lucru."
    }
-  ]
+  ],
+  "unit": "franceza-7-u4"
  },
  "lire-le-numerique": {
   "title": "Je lis et je comprends : un téléphone fait maison, six conseils",
@@ -10733,7 +10791,8 @@ window.BANK = {
     "a": 0,
     "e": "Le sommeil = somnul."
    }
-  ]
+  ],
+  "unit": "franceza-7-u5"
  },
  "mon-appli-video": {
   "title": "Projet : une vidéo sur mon appli préférée",
@@ -10924,7 +10983,8 @@ window.BANK = {
     "a": 1,
     "e": "Le plus original / amusant / utile."
    }
-  ]
+  ],
+  "unit": "franceza-7-u5"
  },
  "ordinateur-internet": {
   "title": "Je découvre les mots : l'ordinateur et Internet",
@@ -11113,7 +11173,8 @@ window.BANK = {
     ],
     "e": "Il / Elle sert à + infinitiv."
    }
-  ]
+  ],
+  "unit": "franceza-7-u5"
  },
  "parler-de-mode": {
   "title": "Je repère : parler de mode et de style",
@@ -11311,7 +11372,8 @@ window.BANK = {
     "a": 0,
     "e": "Tenue e feminin: ma tenue préférée (adjectivul după substantiv)."
    }
-  ]
+  ],
+  "unit": "franceza-7-u4"
  },
  "pluriel-noms": {
   "title": "Le pluriel des noms",
@@ -11487,7 +11549,8 @@ window.BANK = {
     "a": false,
     "e": "-z rămâne: des nez."
    }
-  ]
+  ],
+  "unit": "franceza-7-u5"
  },
  "portable-textos": {
   "title": "Je découvre les mots : le portable, Internet et les textos",
@@ -11678,7 +11741,8 @@ window.BANK = {
     "a": true,
     "e": "Poster = a posta."
    }
-  ]
+  ],
+  "unit": "franceza-7-u5"
  },
  "verbe-mettre": {
   "title": "Le présent du verbe mettre",
@@ -11854,7 +11918,8 @@ window.BANK = {
     "a": 1,
     "e": "Les enfants = ils → mettent."
    }
-  ]
+  ],
+  "unit": "franceza-7-u4"
  },
  "verbe-pouvoir": {
   "title": "Le présent du verbe pouvoir. Le « e » muet",
@@ -12030,7 +12095,8 @@ window.BANK = {
     "a": 0,
     "e": "Puis-je = pot să…? (formal)."
    }
-  ]
+  ],
+  "unit": "franceza-7-u5"
  },
  "youtubeurs": {
   "title": "Je m'informe : les youtubeurs préférés des ados français",
@@ -12221,7 +12287,8 @@ window.BANK = {
     "a": 1,
     "e": "Persoanele întrebate."
    }
-  ]
+  ],
+  "unit": "franceza-7-u5"
  },
  "al-doilea-razboi": {
   "title": "Al Doilea Război Mondial: alianțe militare și fronturile de luptă (1939–1945). România și Al Doilea Război Mondial. Conferința de Pace",
@@ -12444,7 +12511,8 @@ window.BANK = {
     "a": 0,
     "e": "Blitzkrieg: tancuri, avioane și infanterie motorizată, legate prin radio."
    }
-  ]
+  ],
+  "unit": "istorie-7-u3"
  },
  "arme-distrugere": {
   "title": "Studiu de caz: Noile mijloace de distrugere în masă",
@@ -12634,7 +12702,8 @@ window.BANK = {
     "a": 0,
     "e": "Economie, știință, oameni: totul pus în slujba războiului."
    }
-  ]
+  ],
+  "unit": "istorie-7-u3"
  },
  "cinematograful": {
   "title": "Studiu de caz: Cinematograful – artă și industrie",
@@ -12805,7 +12874,8 @@ window.BANK = {
     "a": 0,
     "e": "Manualul dă două motive: costurile de producție și gusturile publicului."
    }
-  ]
+  ],
+  "unit": "istorie-7-u2"
  },
  "comunism-nazism": {
   "title": "Studiu de caz: Comunismul. Nazismul",
@@ -12999,7 +13069,8 @@ window.BANK = {
     "a": true,
     "e": "A durat din 1928 până la sfârșitul lui 1932; propaganda a lăudat „îndeplinirea planului înainte de termen”, chiar dacă multe ținte nu fuseseră atinse."
    }
-  ]
+  ],
+  "unit": "istorie-7-u2"
  },
  "crize-economice": {
   "title": "Studiu de caz: Crize economice",
@@ -13165,7 +13236,8 @@ window.BANK = {
     "a": 2,
     "e": "New York, datorită bogăției SUA și datoriilor de război ale Aliaților față de americani."
    }
-  ]
+  ],
+  "unit": "istorie-7-u2"
  },
  "democratie-totalitarism": {
   "title": "Cetățean și stat în democrație și în totalitarism",
@@ -13331,7 +13403,8 @@ window.BANK = {
     "a": 1,
     "e": "Constituția din februarie 1938 a concentrat puterea în mâinile regelui."
    }
-  ]
+  ],
+  "unit": "istorie-7-u2"
  },
  "drepturile-omului": {
   "title": "Studiu de caz: Declarația Universală a Drepturilor Omului",
@@ -13514,7 +13587,8 @@ window.BANK = {
     "a": 0,
     "e": "14 decembrie 1955."
    }
-  ]
+  ],
+  "unit": "istorie-7-u4"
  },
  "femeia": {
   "title": "Studiu de caz: Femeia în viața publică",
@@ -13666,7 +13740,8 @@ window.BANK = {
     "a": true,
     "e": "Sursele din manual leagă direct electrocasnicele de timpul liber nou al femeilor."
    }
-  ]
+  ],
+  "unit": "istorie-7-u2"
  },
  "holocaustul": {
   "title": "Studiu de caz: Holocaustul",
@@ -13860,7 +13935,8 @@ window.BANK = {
     "a": 0,
     "e": "Tribunalul Militar Internațional de la Nürnberg, 1945–1946."
    }
-  ]
+  ],
+  "unit": "istorie-7-u3"
  },
  "jocurile-video": {
   "title": "Studiu de caz: Noile forme de divertisment. Jocurile și tehnologia. Consecințe",
@@ -14006,7 +14082,8 @@ window.BANK = {
     "a": true,
     "e": "Odată cu extinderea internetului în toată lumea."
    }
-  ]
+  ],
+  "unit": "istorie-7-u4"
  },
  "lumea-contemporana": {
   "title": "Lumea contemporană: o lume multipolară. Globalizarea, diversitatea culturală și revoluția informațională",
@@ -14187,7 +14264,8 @@ window.BANK = {
     "a": true,
     "e": "A schimbat radical comunicarea."
    }
-  ]
+  ],
+  "unit": "istorie-7-u4"
  },
  "migratiile": {
   "title": "Studiu de caz: Migrații în lumea contemporană",
@@ -14357,7 +14435,8 @@ window.BANK = {
     "a": 72,
     "e": "1973 − 1901 = 72 de ani; apoi Australia a renunțat la ea."
    }
-  ]
+  ],
+  "unit": "istorie-7-u4"
  },
  "protestul-tinerilor": {
   "title": "Studiu de caz: Protestul tinerei generații",
@@ -14517,7 +14596,8 @@ window.BANK = {
     "a": true,
     "e": "Exemple: organizația „Avram Iancu”, studenții din 1956."
    }
-  ]
+  ],
+  "unit": "istorie-7-u4"
  },
  "razboiul-rece": {
   "title": "Democrație versus comunism. Războiul Rece (1947–1991)",
@@ -14732,7 +14812,8 @@ window.BANK = {
     "a": 0,
     "e": "Decembrie 1991."
    }
-  ]
+  ],
+  "unit": "istorie-7-u4"
  },
  "recapitulare-u2": {
   "title": "Recapitulare: Perioada interbelică, o lume în schimbare",
@@ -14900,7 +14981,8 @@ window.BANK = {
     "a": false,
     "e": "Fals: Gestapo era poliția secretă a Germaniei naziste; în URSS lagărele formau Gulagul."
    }
-  ]
+  ],
+  "unit": "istorie-7-u2"
  },
  "recapitulare-u3": {
   "title": "Recapitulare: Lumea în război",
@@ -15069,7 +15151,8 @@ window.BANK = {
     "a": false,
     "e": "Fals: piloții-sinucigași (kamikaze) erau japonezi; SUA au câștigat prin victoriile navale (Midway) și puterea economică."
    }
-  ]
+  ],
+  "unit": "istorie-7-u3"
  },
  "recapitulare-u4": {
   "title": "Recapitulare: Lumea postbelică",
@@ -15238,7 +15321,8 @@ window.BANK = {
     "a": 1961,
     "e": "Iuri Gagarin, 12 aprilie 1961."
    }
-  ]
+  ],
+  "unit": "istorie-7-u4"
  },
  "reconstructia": {
   "title": "Reconstrucție și modele ale dezvoltării economice. Viața cotidiană",
@@ -15421,7 +15505,8 @@ window.BANK = {
     "a": 0,
     "e": "14 mai 1981, cu Soiuz 40."
    }
-  ]
+  ],
+  "unit": "istorie-7-u4"
  },
  "relatii-internationale": {
   "title": "Relațiile internaționale. Agresiunea statelor totalitare",
@@ -15623,7 +15708,8 @@ window.BANK = {
     "a": false,
     "e": "Dimpotrivă: s-au reînarmat și au folosit armata ca să reducă șomajul."
    }
-  ]
+  ],
+  "unit": "istorie-7-u3"
  },
  "sua": {
   "title": "Studiu de caz: Un model democratic – SUA",
@@ -15790,7 +15876,8 @@ window.BANK = {
     "a": 0,
     "e": "Măsurile sociale costau, iar banii veneau din impozitele celor mai bogați."
    }
-  ]
+  ],
+  "unit": "istorie-7-u2"
  },
  "terorismul": {
   "title": "Studiu de caz: Terorismul",
@@ -15972,7 +16059,8 @@ window.BANK = {
     ],
     "e": "Atentate împotriva oamenilor politici."
    }
-  ]
+  ],
+  "unit": "istorie-7-u4"
  },
  "uniunea-europeana": {
   "title": "Uniunea Europeană: principii de organizare și funcționare",
@@ -16160,7 +16248,8 @@ window.BANK = {
     "a": 35,
     "e": "1992 − 1957 = 35 de ani."
    }
-  ]
+  ],
+  "unit": "istorie-7-u4"
  },
  "viata-cotidiana": {
   "title": "Viața cotidiană în perioada interbelică",
@@ -16367,7 +16456,8 @@ window.BANK = {
     "a": 0,
     "e": "Firma Ford a produs automobile în serie, pe bandă rulantă, ceea ce a scăzut mult prețul."
    }
-  ]
+  ],
+  "unit": "istorie-7-u2"
  },
  "viata-in-razboi": {
   "title": "Studiu de caz: Viața pe front și în frontul de acasă",
@@ -16538,7 +16628,8 @@ window.BANK = {
     "a": 0,
     "e": "Peste 5 000 de oameni au fost uciși sau răniți."
    }
-  ]
+  ],
+  "unit": "istorie-7-u3"
  },
  "cercul": {
   "title": "Recapitulare: Cercul",
@@ -16703,7 +16794,8 @@ window.BANK = {
     ],
     "e": "2π · 5 = 10π; π · 25 = 25π; π · 5 = 5π; 25π · 72 : 360 = 5π."
    }
-  ]
+  ],
+  "unit": "matematica-7-u5"
  },
  "coarde-arce": {
   "title": "Cercul. Coarde și arce în cerc. Proprietăți",
@@ -16907,7 +16999,8 @@ window.BANK = {
     ],
     "e": "Arcul mic = unghiul la centru; arcul mare = 360° minus el; semicercul = 180°; cercul = 360°."
    }
-  ]
+  ],
+  "unit": "matematica-7-u5"
  },
  "dreptunghiul": {
   "title": "Dreptunghiul. Proprietăți",
@@ -17075,7 +17168,8 @@ window.BANK = {
     ],
     "e": "O e centrul de simetrie, axele sunt mediatoarele laturilor, jumătățile diagonalelor sunt egale, toate unghiurile sunt drepte."
    }
-  ]
+  ],
+  "unit": "matematica-7-u4"
  },
  "linia-mijlocie": {
   "title": "Aplicații ale paralelogramului în geometria triunghiului. Linia mijlocie în triunghi, centrul de greutate al unui triunghi",
@@ -17234,7 +17328,8 @@ window.BANK = {
     ],
     "e": "AG = 2/3 · 18 = 12, GD = 18 : 3 = 6; linia mijlocie = 18 : 2 = 9; perimetrul se înjumătățește: 15."
    }
-  ]
+  ],
+  "unit": "matematica-7-u4"
  },
  "lungimea-aria": {
   "title": "Lungimea cercului și aria discului",
@@ -17420,7 +17515,8 @@ window.BANK = {
     ],
     "e": "Formulele lecției."
    }
-  ]
+  ],
+  "unit": "matematica-7-u5"
  },
  "paralelogramul": {
   "title": "Paralelogramul. Proprietăți",
@@ -17605,7 +17701,8 @@ window.BANK = {
     "a": 1,
     "e": "Capetele a două segmente care au același mijloc sunt vârfurile unui paralelogram (reciproca teoremei 5)."
    }
-  ]
+  ],
+  "unit": "matematica-7-u4"
  },
  "patratul": {
   "title": "Pătratul. Proprietăți",
@@ -17776,7 +17873,8 @@ window.BANK = {
     "a": 90,
     "e": "Triunghiurile AMQ, BNM, CPN, DQP sunt congruente, deci MNPQ e romb; ∢AMQ + ∢BMN = 90°, deci ∢QMN = 90°: MNPQ este pătrat."
    }
-  ]
+  ],
+  "unit": "matematica-7-u4"
  },
  "patrulaterul-convex": {
   "title": "Patrulaterul convex. Suma măsurilor unghiurilor unui patrulater convex",
@@ -17983,7 +18081,8 @@ window.BANK = {
     ],
     "e": "Un patrulater are 4 laturi, 4 unghiuri și 2 diagonale; are 2 perechi de laturi opuse și 2 perechi de unghiuri opuse."
    }
-  ]
+  ],
+  "unit": "matematica-7-u4"
  },
  "patrulaterul": {
   "title": "Recapitulare: Patrulaterul",
@@ -18130,7 +18229,8 @@ window.BANK = {
     ],
     "e": "Formulele din tabelul de mai sus."
    }
-  ]
+  ],
+  "unit": "matematica-7-u4"
  },
  "perimetre-arii": {
   "title": "Perimetre și arii",
@@ -18304,7 +18404,8 @@ window.BANK = {
     ],
     "e": "Toate vin din aria dreptunghiului, L · l."
    }
-  ]
+  ],
+  "unit": "matematica-7-u4"
  },
  "poligoane-regulate": {
   "title": "Poligoane regulate înscrise într-un cerc",
@@ -18475,7 +18576,8 @@ window.BANK = {
     ],
     "e": "(n − 2) · 180° : n, sau 180° − 360° : n: 180 − 18 = 162; 180 − 12 = 168; 180 − 4 = 176; 180 − 60 = 120."
    }
-  ]
+  ],
+  "unit": "matematica-7-u5"
  },
  "rombul": {
   "title": "Rombul. Proprietăți",
@@ -18637,7 +18739,8 @@ window.BANK = {
     ],
     "e": "Orice paralelogram are diagonalele cu același mijloc; dreptunghiul le are și egale, rombul și perpendiculare, pătratul și egale, și perpendiculare."
    }
-  ]
+  ],
+  "unit": "matematica-7-u4"
  },
  "tangente": {
   "title": "Tangente la cerc",
@@ -18813,7 +18916,8 @@ window.BANK = {
     ],
     "e": "Mai mică decât raza: secantă; egală: tangentă; mai mare: exterioară."
    }
-  ]
+  ],
+  "unit": "matematica-7-u5"
  },
  "trapezul": {
   "title": "Trapezul: clasificare, proprietăți. Linia mijlocie în trapez",
@@ -18969,7 +19073,8 @@ window.BANK = {
     ],
     "e": "(14 + 6) : 2 = 10; (14 − 6) : 2 = 4; 14 + 6 = 20; perimetrul: 14 + 6 + 5 + 5 = 30 cm."
    }
-  ]
+  ],
+  "unit": "matematica-7-u4"
  },
  "unghi-inscris": {
   "title": "Unghi înscris în cerc",
@@ -19152,7 +19257,8 @@ window.BANK = {
     ],
     "e": "∢BOC = arcul; ∢BAC = arcul : 2; semicerc: 90°; D pe arcul mic vede arcul mare: (360° − 80°) : 2 = 140°."
    }
-  ]
+  ],
+  "unit": "matematica-7-u5"
  },
  "adjectivul-de-intarire": {
   "title": "Adjectivul pronominal de întărire",
@@ -19313,7 +19419,8 @@ window.BANK = {
     "a": 0,
     "e": "La D.-G. feminin singular, persoana a III-a: înseși."
    }
-  ]
+  ],
+  "unit": "romana-7-u4"
  },
  "adverbul": {
   "title": "Adverbul. Posibilități combinatorii ale adverbului",
@@ -19489,7 +19596,8 @@ window.BANK = {
     "a": 0,
     "e": "Astă + seară: compus."
    }
-  ]
+  ],
+  "unit": "romana-7-u5"
  },
  "arta-spectacolului": {
   "title": "Arta spectacolului. Personajul dramatic",
@@ -19650,7 +19758,8 @@ window.BANK = {
     "a": 0,
     "e": "Sunt colegi și prieteni; au mici certuri, dar se împacă."
    }
-  ]
+  ],
+  "unit": "romana-7-u5"
  },
  "ascultarea-activa": {
   "title": "Strategii de ascultare activă",
@@ -19820,7 +19929,8 @@ window.BANK = {
     "a": 0,
     "e": "Gellu Naum, poveste în versuri despre pinguinul Apolodor."
    }
-  ]
+  ],
+  "unit": "romana-7-u5"
  },
  "baba-dochia": {
   "title": "Elemente de mitologie românească: Baba-Dochia și mărțișorul",
@@ -20003,7 +20113,8 @@ window.BANK = {
     "a": 0,
     "e": "Martie + sufixul diminutival -ișor; martie vine de la zeul roman Marte."
    }
-  ]
+  ],
+  "unit": "romana-7-u4"
  },
  "cererea": {
   "title": "Tipare textuale de structurare a ideilor. Cererea",
@@ -20173,7 +20284,8 @@ window.BANK = {
     "a": 0,
     "e": "E un text oficial."
    }
-  ]
+  ],
+  "unit": "romana-7-u5"
  },
  "cersetorul-si-regele": {
   "title": "Noi pagini: „Cerșetorul și regele”",
@@ -20358,7 +20470,8 @@ window.BANK = {
     "a": 0,
     "e": "Întâmplarea e urmărită prin gândurile și faptele cerșetorului."
    }
-  ]
+  ],
+  "unit": "romana-7-u4"
  },
  "combinatii-pronume": {
   "title": "Posibilități combinatorii ale pronumelui și ale adjectivului pronominal",
@@ -20534,7 +20647,8 @@ window.BANK = {
     "a": 0,
     "e": "Leagă propoziția „care nu mai este” de „Sunt un popor”."
    }
-  ]
+  ],
+  "unit": "romana-7-u4"
  },
  "cu-noroc-fara-noroc": {
   "title": "Recapitulare: Cu noroc, fără noroc",
@@ -20717,7 +20831,8 @@ window.BANK = {
     "a": 0,
     "e": "Feminin singular, persoana a III-a, N.: însăși."
    }
-  ]
+  ],
+  "unit": "romana-7-u4"
  },
  "doua-loturi": {
   "title": "Textul narativ literar: „Două loturi” de I.L. Caragiale",
@@ -20915,7 +21030,8 @@ window.BANK = {
     "a": 0,
     "e": "Forma literară: vreau să văd."
    }
-  ]
+  ],
+  "unit": "romana-7-u4"
  },
  "enciclopedia": {
   "title": "Textul multimodal. Enciclopedia",
@@ -21085,7 +21201,8 @@ window.BANK = {
     "a": 0,
     "e": "Wikipedia a pornit în 2001; varianta în limba română, în 2003."
    }
-  ]
+  ],
+  "unit": "romana-7-u4"
  },
  "interjectia": {
   "title": "Interjecția. Onomatopeele. Interjecția predicativă",
@@ -21261,7 +21378,8 @@ window.BANK = {
     "a": 0,
     "e": "Hai = mergi; nu există alt verb."
    }
-  ]
+  ],
+  "unit": "romana-7-u5"
  },
  "interviul": {
   "title": "Dialogul în textul nonliterar. Interviul",
@@ -21437,7 +21555,8 @@ window.BANK = {
     "a": 0,
     "e": "Din engl. și fr. interview."
    }
-  ]
+  ],
+  "unit": "romana-7-u5"
  },
  "lumea-de-pe-scena": {
   "title": "Recapitulare: Lumea de pe scenă",
@@ -21613,7 +21732,8 @@ window.BANK = {
     "a": 0,
     "e": "Îi e „îndoită inima”: e emoționată înaintea premierei."
    }
-  ]
+  ],
+  "unit": "romana-7-u5"
  },
  "narativ-oral": {
   "title": "Structura textului narativ oral",
@@ -21753,7 +21873,8 @@ window.BANK = {
     "a": false,
     "e": "Fac povestirea expresivă și păstrează interesul ascultătorului."
    }
-  ]
+  ],
+  "unit": "romana-7-u4"
  },
  "naratorul-personajele": {
   "title": "Naratorul și personajele în „Două loturi”",
@@ -21930,7 +22051,8 @@ window.BANK = {
     "a": 0,
     "e": "Nu verifică listele înainte de demisie; abia la bancă le compară."
    }
-  ]
+  ],
+  "unit": "romana-7-u4"
  },
  "numeralul": {
   "title": "Numeralul. Posibilități combinatorii ale numeralului",
@@ -22136,7 +22258,8 @@ window.BANK = {
     "a": 0,
     "e": "Pe cine am întâlnit? pe al doilea."
    }
-  ]
+  ],
+  "unit": "romana-7-u5"
  },
  "pronumele-demonstrativ": {
   "title": "Pronumele și adjectivul pronominal demonstrativ",
@@ -22312,7 +22435,8 @@ window.BANK = {
     "a": 0,
     "e": "Masculin plural, după substantiv: aceia."
    }
-  ]
+  ],
+  "unit": "romana-7-u4"
  },
  "pronumele-interogativ": {
   "title": "Pronumele și adjectivul pronominal interogativ",
@@ -22488,7 +22612,8 @@ window.BANK = {
     "a": 0,
     "e": "Cine → G.-D. cui."
    }
-  ]
+  ],
+  "unit": "romana-7-u4"
  },
  "pronumele-negativ": {
   "title": "Pronumele și adjectivul pronominal negativ",
@@ -22664,7 +22789,8 @@ window.BANK = {
     "a": 0,
     "e": "Ce nu înseamnă? nimic: Ac., complement direct."
    }
-  ]
+  ],
+  "unit": "romana-7-u4"
  },
  "pronumele-nehotarat": {
   "title": "Pronumele și adjectivul pronominal nehotărât",
@@ -22840,7 +22966,8 @@ window.BANK = {
     "a": 0,
     "e": "Se acordă cu „lumea” (feminin, singular, N.): atribut adjectival."
    }
-  ]
+  ],
+  "unit": "romana-7-u4"
  },
  "pronumele-personal": {
   "title": "Pronumele personal. Pronumele de politețe. Pronumele reflexiv",
@@ -23025,7 +23152,8 @@ window.BANK = {
     "a": 0,
     "e": "Formă proprie reflexivă de dativ (își, și-), aceeași persoană ca verbul."
    }
-  ]
+  ],
+  "unit": "romana-7-u4"
  },
  "pronumele-posesiv": {
   "title": "Pronumele și adjectivul pronominal posesiv",
@@ -23216,7 +23344,8 @@ window.BANK = {
     "a": 0,
     "e": "mea (nu mia), i-a (cu cratimă), voștri (un singur i)."
    }
-  ]
+  ],
+  "unit": "romana-7-u4"
  },
  "pronumele-relativ": {
   "title": "Pronumele și adjectivul pronominal relativ",
@@ -23398,7 +23527,8 @@ window.BANK = {
     "a": 0,
     "e": "A procedat cum? în care (în acel fel): mod."
    }
-  ]
+  ],
+  "unit": "romana-7-u4"
  },
  "rolul-dialogului": {
   "title": "Rolul dialogului. Dialogul în textul scris și în spectacol",
@@ -23574,7 +23704,8 @@ window.BANK = {
     "a": 0,
     "e": "Orice schimb de replici e un act de limbaj."
    }
-  ]
+  ],
+  "unit": "romana-7-u5"
  },
  "secvente-textuale": {
   "title": "Structuri textuale: secvențe narative, descriptive, dialogate, explicative",
@@ -23735,7 +23866,8 @@ window.BANK = {
     "a": 0,
     "e": "Grila cere structură narativă, descriere, dialog, explicație, legătura părților, titlu, corectitudine."
    }
-  ]
+  ],
+  "unit": "romana-7-u4"
  },
  "semnificatii-ferestre": {
   "title": "Semnificațiile textului „Vrem să vă dăruim câte o fereastră”",
@@ -23896,7 +24028,8 @@ window.BANK = {
     "a": 0,
     "e": "Încăperile erau la fel și nu găseau ieșirea."
    }
-  ]
+  ],
+  "unit": "romana-7-u5"
  },
  "semnificatii-loturi": {
   "title": "Semnificațiile textului „Două loturi”",
@@ -24066,7 +24199,8 @@ window.BANK = {
     "a": 0,
     "e": "Comicul ascunde drama unui om pe care soarta pare să-l bată joc."
    }
-  ]
+  ],
+  "unit": "romana-7-u4"
  },
  "spatiul-timpul": {
   "title": "Spațiul, timpul, acțiunea în „Două loturi”",
@@ -24236,7 +24370,8 @@ window.BANK = {
     "a": 0,
     "e": "Birjele, sergenții, „lotăriile” și francii arată sfârșitul secolului al XIX-lea."
    }
-  ]
+  ],
+  "unit": "romana-7-u4"
  },
  "structura-dramatic": {
   "title": "Structura textului dramatic. Rolul indicațiilor scenice. Autorul",
@@ -24406,7 +24541,8 @@ window.BANK = {
     "a": 0,
     "e": "Parantezele rotunde și italicele le deosebesc de replici."
    }
-  ]
+  ],
+  "unit": "romana-7-u5"
  },
  "textul-dialogat": {
   "title": "Textul dialogat. Tracul comunicativ",
@@ -24561,7 +24697,8 @@ window.BANK = {
     "a": false,
     "e": "E chiar una dintre strategiile recomandate."
    }
-  ]
+  ],
+  "unit": "romana-7-u5"
  },
  "textul-dramatic": {
   "title": "Textul dramatic: „Vrem să vă dăruim câte o fereastră” de Matei Vișniec",
@@ -24746,7 +24883,8 @@ window.BANK = {
     "a": 0,
     "e": "De aici vine titlul piesei."
    }
-  ]
+  ],
+  "unit": "romana-7-u5"
  },
  "textul-oral": {
   "title": "Strategii de concepere și de înțelegere a textului oral",
@@ -24916,7 +25054,8 @@ window.BANK = {
     "a": false,
     "e": "Reformularea spune același conținut, în altă formă."
    }
-  ]
+  ],
+  "unit": "romana-7-u4"
  },
  "visul-noptii": {
   "title": "Noi pagini, alte idei: „Visul unei nopți de vară” de William Shakespeare",
@@ -25092,7 +25231,8 @@ window.BANK = {
     "a": 0,
     "e": "Prima actriță profesionistă a apărut la Londra pe 8 decembrie 1660."
    }
-  ]
+  ],
+  "unit": "romana-7-u5"
  }
 };
 window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

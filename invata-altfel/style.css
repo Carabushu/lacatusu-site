@@ -261,3 +261,35 @@ a,button,summary,input,select,label,[role=button]{touch-action:manipulation}
 .flip[aria-pressed=true] .spate{transform:none;visibility:visible}
 .flip:focus-visible{outline:3px solid #f5a623;outline-offset:3px;border-radius:12px}
 @media (prefers-reduced-motion:reduce){.flip .fata,.flip .spate{transition:none}}
+
+/* Misiunea „Verifică-te”: seif cu lăcate (quiz.js, mission) */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.mis{background:var(--soft);border-radius:14px;padding:16px 16px 18px;border-top:4px solid var(--acc)}
+.mis-top{position:relative;display:flex;gap:16px;align-items:center;overflow:hidden}
+.seif{flex:none;width:120px;color:var(--acc)}
+.seif-svg{width:100%;height:auto;display:block;color:var(--ink)}
+.seif-svg .usa{transform-box:fill-box;transform-origin:left center;transition:transform .9s cubic-bezier(.5,0,.2,1)}
+.seif-svg .roata{transform-box:fill-box;transform-origin:center;transition:transform .9s}
+.mis-top.deschis .usa{transform:scaleX(.12)}
+.mis-top.deschis .roata{transform:rotate(180deg)}
+.seif-svg .comoara{opacity:.25;transition:opacity .6s .3s}
+.mis-top.deschis .comoara{opacity:1}
+.mis-h{margin:0 0 .3em;font-weight:700;color:var(--acc);font-size:18px}
+.mis-s{margin:0;font-size:15px}
+.lacate{list-style:none;display:flex;flex-wrap:wrap;gap:6px 10px;padding:0;margin:14px 0 6px}
+.lc{color:var(--mute);opacity:.45;transition:color .3s,opacity .3s,transform .3s}
+.lc .sh{transform-box:fill-box;transform-origin:right bottom;transition:transform .35s}
+.lc.cur{opacity:1;outline:2px dashed var(--acc);outline-offset:2px;border-radius:6px}
+.lc.on{color:var(--good);opacity:1;transform:translateY(-2px)}
+.lc.on .sh{transform:rotate(-35deg) translate(1px,-1px)}
+.lc.miss{color:var(--bad);opacity:.7}
+.mis-st{margin:4px 0 8px;font-size:14px;color:var(--mute)}
+.mis-q .q{background:var(--bg);border-radius:10px;padding:14px 14px 12px}
+.mis-act{margin-top:10px}
+.mis-act .btn{font:inherit;font-size:16px;min-height:44px;padding:10px 16px;border-radius:8px;border:0;background:var(--acc);color:#fff;cursor:pointer}
+.mis-fin{margin:.2em 0 .6em}
+.conf{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.conf i{position:absolute;top:-12px;width:8px;height:12px;border-radius:2px;animation:conf 2.4s ease-in forwards}
+@keyframes conf{to{transform:translate(var(--dx),220px) rotate(540deg);opacity:0}}
+@media (max-width:480px){.seif{width:88px}.mis-h{font-size:16px}}
+@media (prefers-reduced-motion:reduce){.conf{display:none}}

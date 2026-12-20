@@ -41,6 +41,34 @@ function html(item, k) {
   return `<div class="q" data-k="${k}"><p class="qt">${item.n ? item.n + '. ' : ''}${esc(q.q)}</p>${body}<div class="ex"></div></div>`;
 }
 
+/* Verifică răspunsul dat prin butonul b în caseta box; întoarce {ok, note} sau null (nimic de verificat încă) */
+function grade(box, it, b) {
+  const q = it.q;
+  let ok, note = '';
+  if (b.dataset.j !== undefined) {
+    const right = q.t === 'tf' ? (q.a ? 0 : 1) : q.a, j = +b.dataset.j;
+    box.querySelectorAll('button.o')[right].classList.add('ok');
+    if (j !== right) b.classList.add('no');
+    ok = j === right;
+  } else if (b.hasAttribute('data-num')) {
+    const v = parseFloat(box.querySelector('input').value);
+    if (isNaN(v)) return null;
+    ok = v === q.a; if (!ok) note = `Răspunsul corect este ${q.a}.`;
+  } else if (b.hasAttribute('data-match')) {
+    const sel = [...box.querySelectorAll('select')];
+    let g = 0;
+    q.pairs.forEach((p, j) => { const okj = sel[j].value === p[1]; if (okj) g++; sel[j].style.borderColor = okj ? 'var(--good)' : 'var(--bad)'; });
+    ok = g === q.pairs.length;
+    if (!ok) note = `Ai ${g} din ${q.pairs.length} perechi bune. Corect: ` + q.pairs.map(p => p[0] + ' → ' + p[1]).join('; ') + '.';
+  } else return null;
+  return {ok, note};
+}
+function explain(box, it, r, href) {
+  const days = record(it.q.id, r.ok);
+  box.classList.add('done');
+  box.querySelector('.ex').innerHTML = `<b style="color:var(${r.ok ? '--good' : '--bad'})">${r.ok ? 'Corect.' : 'Nu chiar.'}</b> ${esc(r.note)} ${esc(it.q.e)} <a href="${esc(href)}">Recitește paragraful</a>. <span class="nx">Revine la repetare ${days === 1 ? 'mâine' : 'peste ' + days + ' zile'}.</span>`;
+}
+
 /* items: [{q, lid}]; opts: {score, number, external (link to the lesson page instead of #section)} */
 function render(el, items, opts = {}) {
   let n = 0, good = 0;
@@ -50,28 +78,10 @@ function render(el, items, opts = {}) {
     const b = ev.target.closest('button'); if (!b) return;
     const box = b.closest('.q'); if (!box || box.classList.contains('done')) return;
     const it = items[+box.dataset.k], q = it.q;
-    let ok, note = '';
-    if (b.dataset.j !== undefined) {
-      const right = q.t === 'tf' ? (q.a ? 0 : 1) : q.a, j = +b.dataset.j;
-      box.querySelectorAll('button.o')[right].classList.add('ok');
-      if (j !== right) b.classList.add('no');
-      ok = j === right;
-    } else if (b.hasAttribute('data-num')) {
-      const v = parseFloat(box.querySelector('input').value);
-      if (isNaN(v)) return;
-      ok = v === q.a; if (!ok) note = `Răspunsul corect este ${q.a}.`;
-    } else if (b.hasAttribute('data-match')) {
-      const sel = [...box.querySelectorAll('select')];
-      let g = 0;
-      q.pairs.forEach((p, j) => { const okj = sel[j].value === p[1]; if (okj) g++; sel[j].style.borderColor = okj ? 'var(--good)' : 'var(--bad)'; });
-      ok = g === q.pairs.length;
-      if (!ok) note = `Ai ${g} din ${q.pairs.length} perechi bune. Corect: ` + q.pairs.map(p => p[0] + ' → ' + p[1]).join('; ') + '.';
-    } else return;
-    box.classList.add('done');
-    const days = record(q.id, ok);
+    const r = grade(box, it, b); if (!r) return;
     const L = window.BANK[it.lid];
-    const href = opts.external ? `${L.url}#${q.sec}` : `#${q.sec}`;
-    box.querySelector('.ex').innerHTML = `<b style="color:var(${ok ? '--good' : '--bad'})">${ok ? 'Corect.' : 'Nu chiar.'}</b> ${esc(note)} ${esc(q.e)} <a href="${esc(href)}">Recitește paragraful</a>. <span class="nx">Revine la repetare ${days === 1 ? 'mâine' : 'peste ' + days + ' zile'}.</span>`;
+    explain(box, it, r, opts.external ? `${L.url}#${q.sec}` : `#${q.sec}`);
+    const ok = r.ok;
     n++; if (ok) good++;
     const sc = el.querySelector('.score');
     if (sc) sc.textContent = `Ai răspuns la ${n} din ${items.length}. Corecte: ${good}.` + (n === items.length ? (good === n ? ' Excelent!' : ' Întrebările greșite revin mâine la „Exersează”.') : '');
@@ -79,7 +89,124 @@ function render(el, items, opts = {}) {
   };
 }
 
-window.Q = {render, due, load, day, shuffle};
+
+/* Misiunea „Verifică-te”: întrebările finale sunt lăcate ale unui seif. Răspuns corect = lăcat deschis; greșit = lăcatul rămâne
+   stins (explicația se vede, iar întrebarea revine la repetare). Seiful se deschide la cel puțin 3/4 din lăcate, iar la toate apare sărbătoarea.
+   „Altă rundă”: întrebări noi din aceeași lecție (cele de la „Verifică rapid”), apoi din alte lecții ale aceleiași unități, apoi, dacă nu mai sunt,
+   cele văzute deja; niciodată aceeași întrebare de două ori într-o rundă. Cel mai bun scor: localStorage 'la7-misiune' = {slug: {b: [corecte, total], r: runde, s: 1 dacă a avut seiful complet}}. */
+const MKEY = 'la7-misiune';
+const mload = () => { try { return JSON.parse(localStorage.getItem(MKEY) || '{}'); } catch (e) { return {}; } };
+const msave = s => { try { localStorage.setItem(MKEY, JSON.stringify(s)); } catch (e) {} };
+const lacat = '<svg viewBox="0 0 24 28" width="30" height="34" aria-hidden="true" focusable="false"><path class="sh" d="M7 12V8a5 5 0 0 1 10 0v4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><rect x="3.5" y="12" width="17" height="13" rx="3" fill="currentColor"/><circle cx="12" cy="18" r="1.8" fill="var(--bg)"/></svg>';
+const seifSvg = '<svg class="seif-svg" viewBox="0 0 160 130" role="img" aria-label="Seiful misiunii"><rect x="8" y="8" width="144" height="114" rx="14" fill="var(--soft)" stroke="currentColor" stroke-width="4"/><g class="comoara"><circle cx="80" cy="72" r="26" fill="#f4b400"/><path d="M80 52l6 13 14 2-10 10 3 14-13-7-13 7 3-14-10-10 14-2z" fill="#fff6c9"/></g><g class="usa"><rect x="16" y="16" width="128" height="98" rx="10" fill="var(--acc)"/><circle cx="80" cy="65" r="30" fill="none" stroke="#fff" stroke-width="5" opacity=".9"/><g class="roata"><path d="M80 41v48M56 65h48M63 48l34 34M97 48L63 82" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="80" cy="65" r="7" fill="#fff"/></g></g></svg>';
+function mission(el, lid) {
+  const L0 = window.BANK[lid];
+  const finals = L0.q.filter(q => q.at === 'final');
+  if (!finals.length) return;
+  const size = finals.length;
+  const unit = L0.unit;
+  const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const seen = new Set();
+  let round = 0, items = [], idx = 0, res = [];
+  const slug = lid;
+  const best = () => (mload()[slug] || {}).b;
+
+  function pick() {
+    round++;
+    let out;
+    if (round === 1) out = finals.map(q => ({q, lid}));
+    else {
+      const own = L0.q.filter(q => !seen.has(q.id)).map(q => ({q, lid}));
+      const same = [];
+      if (unit) for (const [id, L] of Object.entries(window.BANK)) if (id !== lid && L.unit === unit) for (const q of L.q) if (!seen.has(q.id)) same.push({q, lid: id});
+      const old = L0.q.filter(q => seen.has(q.id)).map(q => ({q, lid}));
+      // întâi întrebările lecției (nevăzute), apoi ale unității, apoi cele deja văzute
+      out = [...shuffle(own), ...shuffle(same), ...shuffle(old)].slice(0, size);
+      out = shuffle(out).map(it => it.q.t === 'mcq' ? {...it, q: mcqMix(it.q)} : it);
+    }
+    out.forEach(it => seen.add(it.q.id));
+    return out;
+  }
+  function mcqMix(q) {
+    const order = shuffle(q.o.map((_, i) => i));
+    return {...q, o: order.map(i => q.o[i]), a: order.indexOf(q.a)};
+  }
+  function lock(i) { return `<li class="lc" data-i="${i}"><span class="lc-i">${lacat}</span><span class="sr"> lăcatul ${i + 1}</span></li>`; }
+
+  function start() {
+    items = pick(); idx = 0; res = [];
+    items.forEach((it, i) => { it.n = i + 1; });
+    const b = best();
+    el.className = 'mis';
+    el.innerHTML = `<div class="mis-top"><div class="seif">${seifSvg}</div><div class="mis-info"><p class="mis-h">${round > 1 ? 'Altă rundă' : 'Misiune'}: deschide seiful</p><p class="mis-s">Fiecare răspuns corect deschide un lăcat. Deschide cel puțin ${Math.ceil(size * 0.75)} din ${size} și seiful se deschide.${b ? ` Cel mai bun scor al tău: <b>${b[0]}/${b[1]}</b>.` : ''}</p></div></div>
+      <ol class="lacate" aria-label="Lăcatele misiunii">${items.map((_, i) => lock(i)).join('')}</ol>
+      <p class="mis-st" aria-live="polite"></p><div class="mis-q"></div><div class="mis-act"></div>`;
+    show();
+  }
+  function lcs() { return el.querySelectorAll('.lc'); }
+  function show() {
+    lcs().forEach((l, i) => l.classList.toggle('cur', i === idx));
+    el.querySelector('.mis-st').textContent = `Lăcatul ${idx + 1} din ${items.length}`;
+    const mq = el.querySelector('.mis-q');
+    mq.innerHTML = html(items[idx], idx);
+    el.querySelector('.mis-act').innerHTML = '';
+    mq.querySelector('.q').onclick = ev => {
+      const b = ev.target.closest('button'); if (!b) return;
+      const box = b.closest('.q'); if (box.classList.contains('done')) return;
+      const it = items[idx], r = grade(box, it, b); if (!r) return;
+      const L = window.BANK[it.lid];
+      explain(box, it, r, it.lid === lid ? `#${it.q.sec}` : `../${L.url}#${it.q.sec}`);
+      if (it.lid !== lid) box.querySelector('.ex').insertAdjacentHTML('beforeend', ` <span class="nx">(Întrebare din lecția „${esc(L.title)}”.)</span>`);
+      res[idx] = r.ok;
+      const l = lcs()[idx]; l.classList.remove('cur'); l.classList.add(r.ok ? 'on' : 'miss');
+      l.querySelector('.sr').textContent = ` lăcatul ${idx + 1}: ${r.ok ? 'deschis' : 'ratat'}`;
+      const last = idx === items.length - 1;
+      const act = el.querySelector('.mis-act');
+      act.innerHTML = `<button class="btn mis-next" type="button">${last ? 'Vezi rezultatul ▸' : 'Următorul lăcat ▸'}</button>`;
+      const nb = act.firstChild; nb.focus({preventScroll: true});
+      nb.onclick = () => { if (last) fin(); else { idx++; show(); mq.scrollIntoView({block: 'nearest', behavior: reduce ? 'auto' : 'smooth'}); } };
+    };
+  }
+  function fin() {
+    const good = res.filter(Boolean).length, n = items.length;
+    const opened = good >= Math.ceil(n * 0.75), full = good === n;
+    const s = mload(), r = s[slug] = s[slug] || {};
+    const b = r.b || [-1, 1];
+    const wasBest = good / n > b[0] / b[1];
+    if (wasBest) r.b = [good, n];
+    r.r = (r.r || 0) + 1; if (full) r.s = 1;
+    msave(s);
+    const mq = el.querySelector('.mis-q');
+    mq.innerHTML = '';
+    el.querySelector('.mis-st').textContent = '';
+    el.querySelector('.mis-top').classList.toggle('deschis', opened);
+    const msg = full ? 'Seiful e deschis complet! Toate lăcatele sunt deschise. Excelent!'
+      : opened ? `Seiful s-a deschis! Ai deschis ${good} din ${n} lăcate.`
+      : `Ai deschis ${good} din ${n} lăcate. Mai încearcă: seiful se deschide la cel puțin ${Math.ceil(n * 0.75)}.`;
+    const miss = n - good;
+    mq.innerHTML = `<p class="score mis-fin">${msg}<span class="nx"> ${wasBest ? 'Scor nou, cel mai bun până acum' : 'Cel mai bun scor'}: ${r.b[0]}/${r.b[1]}.</span></p>${miss ? '<p class="nx">Întrebările greșite revin mâine la „Exersează”; poți și să recitești lecția.</p>' : ''}`;
+    el.querySelector('.mis-act').innerHTML = '<button class="btn mis-again" type="button">Altă rundă, cu alte întrebări ↻</button>';
+    const ab = el.querySelector('.mis-again');
+    ab.onclick = () => { start(); el.scrollIntoView({block: 'start', behavior: reduce ? 'auto' : 'smooth'}); };
+    ab.focus({preventScroll: true});
+    if (full && !reduce) confetti();
+    document.dispatchEvent(new CustomEvent('quiz-final', {detail: {good, total: n}}));
+  }
+  function confetti() {
+    const c = document.createElement('div'); c.className = 'conf'; c.setAttribute('aria-hidden', 'true');
+    const cols = ['#f4b400', '#c1121f', '#0b4f8a', '#1d7a3a', '#7a4410'];
+    for (let i = 0; i < 26; i++) {
+      const p = document.createElement('i');
+      p.style.cssText = `left:${Math.random() * 100}%;background:${cols[i % cols.length]};animation-delay:${(Math.random() * .5).toFixed(2)}s;--dx:${Math.round(Math.random() * 80 - 40)}px`;
+      c.appendChild(p);
+    }
+    el.querySelector('.mis-top').appendChild(c);
+    setTimeout(() => c.remove(), 3200);
+  }
+  start();
+}
+
+window.Q = {render, mission, due, load, day, shuffle};
 
 /* Pe o pagină de lecție: <body data-lesson="...">, mini-întrebări în .mini[data-at], testul final în #quiz */
 const lid = document.body.dataset.lesson;
@@ -91,7 +218,7 @@ if (lid && window.BANK && window.BANK[lid]) {
     render(m.lastChild, list);
   });
   const f = document.getElementById('quiz');
-  if (f) render(f, all.filter(x => x.q.at === 'final'), {score: true, number: true});
+  if (f) { if (all.some(x => x.q.at === 'final')) mission(f, lid); }
 }
 
 /* Pe orice pagină: un banner cu întrebările de repetat azi, dacă există .due-banner */
