@@ -212,3 +212,29 @@ a,button,summary,input,select,label,[role=button]{touch-action:manipulation}
 .randul details{margin:.5em 0}.randul summary{cursor:pointer;color:var(--acc);font-weight:700;min-height:32px}
 .r-ind.cheama>summary{text-decoration:underline wavy;text-underline-offset:4px}
 @media (prefers-reduced-motion:reduce){.rez.js .rez-pasi>li.on,.rez.js .rez-final.on{animation:none}}
+/* Căutare și progres pe cuprinsuri (progres.js) */
+.cauta{margin:18px 0;position:relative}
+.cauta label{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+.cauta input{width:100%;box-sizing:border-box;font:inherit;font-size:17px;min-height:48px;padding:10px 14px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.cauta input:focus{outline:none;border-color:var(--acc)}
+.cauta .rez{list-style:none;margin:8px 0 0;padding:0;border:1px solid var(--line);border-radius:10px;background:var(--bg);overflow:hidden}
+.cauta .rez[hidden]{display:none}
+.cauta .rez li{border-top:1px solid var(--line)}
+.cauta .rez li:first-child{border-top:0}
+.cauta .rez a{display:block;padding:10px 14px;text-decoration:none;color:var(--ink);min-height:44px;box-sizing:border-box}
+.cauta .rez a:hover,.cauta .rez a:focus{background:var(--soft)}
+.cauta .rez b{display:block}
+.cauta .rez small{color:var(--mute);font-size:14px}
+.cauta .rez .nimic{padding:12px 14px;color:var(--mute)}
+.continua[hidden]{display:none}
+.continua a{display:block;text-decoration:none;color:var(--ink);background:var(--soft);border-left:5px solid var(--acc);border-radius:10px;padding:12px 16px;margin:16px 0}
+.continua small{display:block;color:var(--mute);font-size:14px}
+.continua b{font-size:18px}
+.u-prg{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--mute);margin:0 0 .8em}
+.u-prg .bara{flex:1;height:8px;border-radius:4px;background:var(--line);overflow:hidden}
+.u-prg .bara i{display:block;height:100%;background:var(--acc)}
+.stare{margin-left:8px;white-space:nowrap}
+.stare .ck{color:var(--good,#1e7a3c);font-weight:700}
+.stare .sc{margin-left:6px;font-size:13px;color:var(--mute);border:1px solid var(--line);border-radius:10px;padding:0 6px}
+.pick .prg{display:block;font-style:normal;font-size:14px;opacity:.95;margin:2px 0 8px}
+.pick .prg:empty{display:none}

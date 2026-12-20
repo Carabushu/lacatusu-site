@@ -220,32 +220,47 @@ def lesson_page(M, L, lesson_dir, tests_link=None, next_link=None):
     nxt = ''.join(f' · <a href="{esc(h)}">{esc(t)}</a>' for h, t in L.get('linkuri_subsol', []))
     p.append(f'<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de {esc(M["nume"].lower())}</a> · <a href="../index.html">Învață altfel</a>{nxt}</div></footer>\n\n')
     if any('class="lab sortare"' in x for x in p): p.append('<script src="../sortare.js"></script>\n')
-    p.append('<script src="../intrebari.js"></script>\n<script src="../quiz.js"></script>\n<script src="../pagina.js"></script>\n</body>\n</html>\n')
+    p.append('<script src="../intrebari.js"></script>\n<script src="../quiz.js"></script>\n<script src="../pagina.js"></script>\n<script src="../progres.js"></script>\n</body>\n</html>\n')
     page = ''.join(p)
     # ancora #romania din bara de sus: dacă nu există deja, o primește prima casetă „În România”
     if 'href="#romania"' in page and 'id="romania"' not in page:
         page = page.replace('<div class="box ro">', '<div class="box ro" id="romania">', 1)
     return page
 
-def subject_page(M, lessons, tests=None):
-    rows, tests = '', tests or {}
+def subject_page(M, lessons, tests=None, mdir_name=''):
+    rows, tests, lucru = '', tests or {}, []
     for n, u in enumerate(M['unitati'], 1):
         ls = [lessons[s] for s in u.get('lectii', []) if s in lessons]
-        if ls:
-            items = ''.join(f'<li><a href="{L["slug"]}.html"><b>{esc(L["titlu"])}</b></a><br><span style="color:var(--mute)">{esc(L["intrebare"])}</span></li>' for L in ls)
-            if n in tests:
-                items += f'<li class="tl"><a href="teste-u{n}.html"><b>Teste recapitulative</b></a><br><span style="color:var(--mute)">{tests[n]} teste a câte 10 întrebări, cu notă, ca la sfârșitul unității</span></li>'
-            rows += f'<div class="unit"><p class="un">Unitatea {n}</p><h2>{esc(u["titlu"])}</h2><ul>{items}</ul></div>'
-        else:
-            rows += f'<div class="unit off"><p class="un">Unitatea {n}</p><h2>{esc(u["titlu"])}</h2><p style="color:var(--mute);margin:0">În lucru</p></div>'
-    style = '<style>\n.units{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:28px 0}\n.unit{background:var(--soft);border-radius:10px;padding:18px 20px;border-top:4px solid var(--acc)}\n.unit.off{border-top-color:var(--line)}\n.unit h2{font-size:22px;margin:0 0 .5em}\n.unit .un{margin:0 0 4px;font-size:14px;color:var(--mute)}\n.unit ul{list-style:none;padding:0;margin:0}\n.unit li{margin-bottom:.6em}\n.unit li a{font-size:17px}\n.unit li.tl{border-top:1px solid var(--line);padding-top:.6em;margin-top:.8em}\n</style>\n'
+        if not ls:
+            lucru.append(n); continue
+        items = ''.join(f'<li data-slug="{L["slug"]}"><a href="{L["slug"]}.html"><b>{esc(L["titlu"])}</b></a><br><span style="color:var(--mute)">{esc(L["intrebare"])}</span></li>' for L in ls)
+        if n in tests:
+            items += f'<li class="tl" data-test="{esc(mdir_name)}-u{n}"><a href="teste-u{n}.html"><b>Teste recapitulative</b></a><br><span style="color:var(--mute)"><span class="tn"></span>{tests[n]} teste a câte 10 întrebări, cu notă, ca la sfârșitul unității</span></li>'
+        rows += f'<div class="unit" data-u="{n}"><p class="un">Unitatea {n}</p><h2>{esc(u["titlu"])}</h2><div class="u-prg"></div><ul>{items}</ul></div>'
+    if lucru:  # unitățile fără lecții se strâng pe un singur rând, la final
+        nr = ', '.join(str(n) for n in lucru)
+        rows += f'<p class="lucru">În lucru: {"unitatea" if len(lucru) == 1 else "unitățile"} {nr}.</p>'
+    style = '<style>\n.units{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:28px 0}\n.unit{background:var(--soft);border-radius:10px;padding:18px 20px;border-top:4px solid var(--acc)}\n.unit h2{font-size:22px;margin:0 0 .5em}\n.unit .un{margin:0 0 4px;font-size:14px;color:var(--mute)}\n.unit ul{list-style:none;padding:0;margin:0}\n.unit li{margin-bottom:.6em}\n.unit li a{font-size:17px}\n.unit li.tl{border-top:1px solid var(--line);padding-top:.6em;margin-top:.8em}\n.lucru{grid-column:1/-1;color:var(--mute);margin:0}\n</style>\n'
     t = f'{M["nume"]} clasa {M["clasa_text"]}'
     return (HEAD.format(title=esc(t + ' – lecții interactive după manual | Învață altfel'), desc=esc(f'Lecții de {M["nume"].lower()} pentru clasa {M["clasa_text"]}, explicate pe înțeles, după programa școlară.'), extra=style) + GEN +
             f'<body class="{M["clasa_css"]}">\n<header class="top"><div class="wrap"><a href="../index.html">Învață altfel</a><nav><a href="../exerseaza.html">Exersează</a><a href="../index.html">Alte materii</a></nav></div></header>\n'
             f'<section class="hero" style="background:{M["culoare"]}"><div class="wrap" style="grid-template-columns:minmax(0,1fr)">\n<div><p style="font-size:15px;margin-bottom:.4em">Învață altfel · clasa {esc(M["clasa_text"])}</p><h1>{esc(M["nume"])}</h1><p style="margin:0">{esc(M["descriere"])}</p></div>\n</div></section>\n'
-            '<main><div class="wrap" style="display:block">\n<div class="due-banner" hidden><span>Ai <b></b> de repetat azi.</span><a href="../exerseaza.html">Exersează acum</a></div>\n'
-            f'<div class="units">{rows}</div>\n<p class="src">Unitățile urmează ordinea din manualul de clasa {esc(M["clasa_text"])}. Lecțiile noi apar aici pe măsură ce sunt gata.</p>\n</div></main>\n'
-            '<footer><div class="wrap">Învață altfel · <a href="../index.html">Toate materiile</a> · <a href="../../index.html">lacatusu.com</a></div></footer>\n<script src="../intrebari.js"></script>\n<script src="../quiz.js"></script>\n</body>\n</html>\n')
+            f'<main><div class="wrap" style="display:block" data-indice="{esc(mdir_name)}" data-baza="../">\n<div class="due-banner" hidden><span>Ai <b></b> de repetat azi.</span><a href="../exerseaza.html">Exersează acum</a></div>\n'
+            f'<div class="continua" hidden></div>\n{CAUTA_HTML.format(ex=esc(M["nume"].lower()))}'
+            f'<div class="units">{rows}</div>\n<p class="src">Unitățile urmează ordinea din manualul de clasa {esc(M["clasa_text"])}. Lecțiile noi apar aici pe măsură ce sunt gata. Bifele și notele rămân doar pe acest dispozitiv.</p>\n</div></main>\n'
+            '<footer><div class="wrap">Învață altfel · <a href="../index.html">Toate materiile</a> · <a href="../../index.html">lacatusu.com</a></div></footer>\n<script src="../intrebari.js"></script>\n<script src="../quiz.js"></script>\n<script src="../cautare.js"></script>\n<script src="../progres.js"></script>\n</body>\n</html>\n')
+
+CAUTA_HTML = '''<form class="cauta" role="search"><label for="cauta-q">Caută o lecție sau un termen</label><input id="cauta-q" type="search" placeholder="de ex. {ex}" autocomplete="off" enterkeyhint="search"><ul class="rez" hidden aria-live="polite"></ul></form>\n'''
+
+def cautare_index(subjects):
+    """invata-altfel/cautare.js: indexul static pentru căutare și progres (lecții: titlu, întrebarea „Tu ce crezi?”, termenii din glosar)."""
+    clean = lambda t: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>|[*_`]', '', html.unescape(str(t)))).strip()
+    lect = []
+    for dname, M, lessons, unit_of in subjects:
+        for slug, L in lessons.items():
+            lect.append({'s': slug, 'm': dname, 'n': M['nume'], 'u': unit_of.get(slug, 0), 't': clean(L['titlu']),
+                         'i': clean(L['intrebare']), 'c': clean(L['ghiceste']['intrebare']), 'g': [clean(a) for a, _ in L['glosar']]})
+    return 'window.INDEX = ' + json.dumps({'lectii': lect}, ensure_ascii=False, separators=(',', ':')) + ';\n'
 
 # ---------- Teste recapitulative ----------
 # (parte, cifra romană, cerința, câte întrebări într-un test, puncte pe întrebare): 4·0,75 + 3·0,5 + 1,5 + 1,5 + 1,5 = 9 p, plus 1 p din oficiu
@@ -354,7 +369,7 @@ def tests_page(M, T, lessons, mdir):
 def main():
     import pagina_start
     pagina_start.build()  # pagina de start (index.html) din proiecte.yaml
-    bank, ids, alltests = {}, set(), []
+    bank, ids, alltests, subjects = {}, set(), [], []
     for mdir in sorted(p for p in SRC.iterdir() if (p / 'materie.yaml').exists()):
         M = yaml.safe_load((mdir / 'materie.yaml').read_text())
         AZI[0] = M.get('azi', 'Ce știe știința azi')
@@ -399,10 +414,12 @@ def main():
             if slug in bank: sys.exit(f'EROARE: slug-ul „{slug}” există deja în {bank[slug]["url"]}. Slug-urile trebuie să fie unice în toate materiile (banca de întrebări e indexată după slug).')
             bank[slug] = {'title': L['titlu'], 'subject': M['nume'], 'url': f'{mdir.name}/{slug}.html', 'q': L.get('intrebari', [])}
             print('lecție:', out.relative_to(ROOT))
-        (OUT / mdir.name / 'index.html').write_text(subject_page(M, lessons, tests))
+        (OUT / mdir.name / 'index.html').write_text(subject_page(M, lessons, tests, mdir.name))
+        subjects.append((mdir.name, M, lessons, unit_of))
         print('materie:', mdir.name)
     (OUT / 'intrebari.js').write_text('/* Generat de tools/build.py din fișierele YAML din continut. Nu edita direct.\n   Id-urile întrebărilor nu se schimbă niciodată: de ele depinde repetarea salvată pe dispozitivele elevilor. */\nwindow.BANK = ' + json.dumps(bank, ensure_ascii=False, indent=1) + ';\nwindow.TESTE = ' + json.dumps(alltests, ensure_ascii=False) + ';\n')
     print('intrebari.js:', len(ids), 'întrebări')
+    (OUT / 'cautare.js').write_text('/* Generat de tools/build.py. Index pentru căutare și progres. Nu edita direct. */\n' + cautare_index(subjects))
     import statistici
     import seo
     seo.ruleaza()  # sitemap.xml, robots.txt, canonical + Open Graph (pentru Google Search Console)
