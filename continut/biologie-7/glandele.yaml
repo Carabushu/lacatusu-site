@@ -49,6 +49,33 @@ sectiuni:
 
     Truc de memorie: **„Hipo” la copil = mic** (nanism), **„hiper” la copil = mare** (gigantism). Pentru tiroidă gândește-te la un cuptor: prea puțin hormon = frig și încetineală, prea mult = căldură și grabă.
 
+    :::sortare A cărei glande?
+    runda: 12
+    ## Ce glandă face hormonul?
+    cutii: Hipofiza | Tiroida | Suprarenalele | Pancreasul
+    - hormonul de creștere | 1 | Hipofiza, la baza encefalului.
+    - hormoni care comandă alte glande | 1 | Hipofiza e „șefa” altor glande endocrine.
+    - vasopresina | 1 | Făcută de hipotalamus și eliberată prin hipofiză.
+    - oxitocina | 1 | Tot de la hipotalamus, eliberată prin hipofiză.
+    - hormonii cu iod | 2 | Hormonii tiroidieni conțin iod.
+    - cortizolul | 3 | Suprarenalele, deasupra rinichilor.
+    - adrenalina | 3 | Hormonul situațiilor de stres, făcut de suprarenale.
+    - insulina | 4 | Pancreasul endocrin; scade glicemia.
+    - glucagonul | 4 | Tot pancreasul endocrin; crește glicemia.
+    ## Ce glandă lucrează prea puțin sau prea mult?
+    cutii: Hipofiza | Tiroida | Suprarenalele | Pancreasul
+    - nanism hipofizar | 1 | Prea puțin hormon de creștere, la copil.
+    - gigantism | 1 | Prea mult hormon de creștere, la copil.
+    - acromegalie | 1 | Prea mult hormon de creștere, la adult.
+    - diabet insipid | 1 | Prea puțină vasopresină (hipotalamus → hipofiză).
+    - cretinism | 2 | Prea puțini hormoni tiroidieni la copil (cu nanism tiroidian).
+    - mixedem | 2 | Prea puțini hormoni tiroidieni la adult.
+    - boala Basedow–Graves | 2 | Prea mulți hormoni tiroidieni.
+    - boala Addison | 3 | Suprarenalele lucrează prea puțin.
+    - boala Cushing | 3 | Suprarenalele lucrează prea mult.
+    - diabet zaharat | 4 | Prea puțină insulină.
+    :::
+
     Ai uitat ceva? Fiecare rând te trimite la lecția lui: [Hipofiza](hipofiza.html), [Tiroida](tiroida.html), [Suprarenalele](suprarenalele.html), [Pancreasul endocrin](pancreasul.html).
 - id: harta
   titlu: "Harta glandelor endocrine"

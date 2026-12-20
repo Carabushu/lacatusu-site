@@ -85,6 +85,32 @@ sectiuni:
     Istoricii **nu au o dată unică** de început. Cel mai des se folosește **1947**, anul în care președintele american Truman a anunțat că SUA vor ajuta statele amenințate de comunism (**doctrina Truman**). Alții pornesc din 1945 sau 1946 (discursul lui Churchill). Sfârșitul e clar: **1991**, destrămarea URSS.
     :::
 
+    :::sortare Două lumi
+    runda: 12
+    ## Stat democratic sau stat comunist?
+    cutii: stat democratic | stat comunist
+    - pluralism politic | 1 | Multe partide care concurează între ele.
+    - partid unic | 2 | Doar Partidul Comunist.
+    - alegeri libere | 1 | Cetățenii aleg cu adevărat.
+    - alegeri fără opțiuni reale | 2 | Votul nu putea schimba nimic.
+    - proprietate privată | 1 | Oamenii își păstrează casele, pământul, afacerile.
+    - naționalizare și colectivizare | 2 | Fabricile au fost luate de stat, pământul adunat în colective.
+    - cultul personalității | 2 | Liderul era lăudat ca un erou fără greșeli.
+    - liderul ales și controlat | 1 | Poate fi schimbat la alegeri.
+    - teroare prin poliția politică | 2 | Drepturile erau încălcate.
+    - drepturi apărate de justiție | 1 | Tribunalele apără drepturile oamenilor.
+    ## Blocul de Vest sau blocul de Est?
+    cutii: blocul de Vest (SUA) | blocul de Est (URSS)
+    - NATO (1949) | 1 | Alianța SUA, Canadei și a statelor din vestul Europei.
+    - Tratatul de la Varșovia (1955) | 2 | Alianța militară a URSS cu statele comuniste.
+    - Planul Marshall | 1 | Ajutorul american pentru refacerea Europei.
+    - CAER | 2 | Răspunsul economic al URSS la Planul Marshall.
+    - economia de piață | 1 | Prețurile și producția le stabilesc piața și firmele.
+    - economia centralizată | 2 | Statul planifică tot.
+    - Canada | 1 | Membră fondatoare NATO.
+    - România comunistă | 2 | Membră a Tratatului de la Varșovia.
+    :::
+
     [[lab cortina]]
 
     [[mini]]
