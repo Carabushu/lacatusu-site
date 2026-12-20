@@ -96,12 +96,17 @@ sectiuni:
 
     [[lab tabel]]
 
-    :::box Exemplu rezolvat
+    :::rezolvat Exemplu rezolvat
     **Problema:** Reprezintă ionizarea atomilor de oxigen și de calciu. Ce valență are fiecare?
+    - **O + 2e⁻ → O²⁻**: oxigenul acceptă 2 electroni → **valența II** (18 − 16 = 2).
+    - **Ca → Ca²⁺ + 2e⁻**: calciul cedează 2 electroni → **valența II** (grupa 2).
+    :::
 
-    **O + 2e⁻ → O²⁻**: oxigenul acceptă 2 electroni → **valența II** (18 − 16 = 2).
-
-    **Ca → Ca²⁺ + 2e⁻**: calciul cedează 2 electroni → **valența II** (grupa 2).
+    :::randul Rândul tău: valența clorului
+    Clorul (Z = 17) acceptă un electron și devine ion Cl⁻. Ce valență are? (Scrie cifra romană sau numărul.)
+    raspuns: I / 1
+    indiciu: Valența e numărul de electroni cedați sau acceptați.
+    rezolvare: Cl: K 2, L 8, M 7 → acceptă **1 electron**: Cl + e⁻ → Cl⁻, deci **valența I** (grupa 17: 18 − 17 = 1).
     :::
 
     <details><summary>Încearcă singur: ce valență are sulful în acidul sulfhidric, H₂S? Vezi rezolvarea</summary><p>Sulful (grupa 16, 6 electroni de valență) pune în comun 2 electroni, câte unul cu fiecare atom de H: <b>valența II</b> (18 − 16 = 2). Molecula: H–S–H.</p></details>

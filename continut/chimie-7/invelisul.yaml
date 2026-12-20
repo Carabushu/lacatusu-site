@@ -103,14 +103,19 @@ sectiuni:
 
     Heliul are stratul K plin. Următorul element, litiul, își pune electronul distinctiv pe un strat nou, L. Neonul are L plin (octet), iar sodiul începe stratul M. Atomii cu dublet sau octet sunt foarte stabili: de aceea heliul, neonul și argonul aproape că nu reacționează cu nimic.
 
-    :::box Exemplu rezolvat (ca în manual): siliciul
+    :::rezolvat Exemplu rezolvat (ca în manual): siliciul
     **Problema:** Siliciul are în nucleu 14 protoni și 14 neutroni. a) Scrie simbolul atomului. b) Repartizează electronii pe straturi. c) Câți electroni sunt în 0,56 g de siliciu?
+    - **a)** Z = 14, A = 14 + 14 = 28 → **²⁸₁₄Si**.
+    - **b)** 14 electroni: **K: 2e⁻, L: 8e⁻, M: 4e⁻**. Ultimul strat (M) e în curs de completare.
+    - **c)** Masa atomică ≈ 28, deci 0,56 g = 0,56 / 28 = **0,02 mol** de atomi = 0,02 · 6,022 · 10²³ = 1,2044 · 10²² atomi.
+    - Fiecare atom are 14 electroni: 14 · 1,2044 · 10²² = **1,686 · 10²³ electroni**.
+    :::
 
-    **a)** Z = 14, A = 14 + 14 = 28 → **²⁸₁₄Si**.
-
-    **b)** 14 electroni: **K: 2e⁻, L: 8e⁻, M: 4e⁻**. Ultimul strat (M) e în curs de completare.
-
-    **c)** Masa atomică ≈ 28, deci 0,56 g = 0,56 / 28 = 0,02 mol de atomi = 0,02 · 6,022 · 10²³ = 1,2044 · 10²² atomi. Fiecare atom are 14 electroni: 14 · 1,2044 · 10²² = **1,686 · 10²³ electroni**.
+    :::randul Rândul tău: fosforul
+    Fosforul are Z = 15. Câți electroni are pe ultimul strat?
+    raspuns: 5 | electroni
+    indiciu: Umple straturile pe rând: K ia cel mult 2 electroni, L cel mult 8, iar restul merg pe M.
+    rezolvare: 15 electroni: K 2, L 8, M 15 − 10 = **5 electroni** pe ultimul strat.
     :::
 
     <details><summary>Încearcă singur: elementul care are cu 2 electroni mai mult decât cel cu 2 electroni pe stratul L. Vezi rezolvarea</summary><p>Elementul cu L: 2 are K 2 + L 2 = 4 electroni (beriliu). Cu 2 mai mult: 6 electroni, adică <b>carbonul</b>: K: 2e⁻, L: 4e⁻.</p></details>

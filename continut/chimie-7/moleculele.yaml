@@ -99,10 +99,18 @@ sectiuni:
     Molecula de apă e **îndoită** (unghi de circa 104,5°), amoniacul e o **piramidă**, iar metanul e un **tetraedru**, cu unghiuri de circa 109,5° între legături.
     :::
 
-    :::box Exemplu rezolvat: metanul
+    :::rezolvat Exemplu rezolvat: metanul
     **Problema:** Metanul (gazul de la aragaz) e format dintr-un atom de carbon și atomi de hidrogen. Câți atomi de hidrogen are molecula?
+    - Carbonul (Z = 6): K 2, L 4 → **4 electroni de valență**; îi lipsesc 4 până la octet.
+    - Fiecare atom de H pune în comun 1 electron, deci trebuie **4 atomi de H**, cu 4 perechi puse în comun.
+    - Molecula e **CH₄**: carbonul are octet, iar fiecare H are dublet.
+    :::
 
-    Carbonul (Z = 6): K 2, L 4 → **4 electroni de valență**, îi lipsesc 4 până la octet. Fiecare atom de H pune în comun 1 electron. Deci trebuie **4 atomi de H**: molecula **CH₄**, cu 4 perechi puse în comun. Carbonul are octet, fiecare H are dublet.
+    :::randul Rândul tău: amoniacul
+    Amoniacul e format dintr-un atom de azot (Z = 7) și atomi de hidrogen. Câți atomi de hidrogen are molecula?
+    raspuns: 3 | atomi
+    indiciu: Câți electroni are azotul pe ultimul strat? Câți îi lipsesc până la 8?
+    rezolvare: Azotul: K 2, L 5 → îi lipsesc 3 electroni până la octet. Fiecare H pune în comun unul, deci **3 atomi de H**: NH₃.
     :::
 
     <details><summary>Încearcă singur: câți atomi sunt în 6 molecule de amoniac? Vezi rezolvarea</summary><p>O moleculă NH₃ are 1 + 3 = 4 atomi. 6 molecule: 6 · 4 = <b>24 de atomi</b> (dintre care 18 atomi de hidrogen).</p></details>

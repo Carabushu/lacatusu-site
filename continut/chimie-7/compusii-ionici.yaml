@@ -84,14 +84,18 @@ sectiuni:
 
     Cristalul este **neutru din punct de vedere electric**: numărul sarcinilor pozitive este egal cu numărul sarcinilor negative. În NaCl, raportul ionilor este **Na⁺ : Cl⁻ = 1 : 1**.
 
-    :::box Exemplu rezolvat: clorura de calciu
+    :::rezolvat Exemplu rezolvat: clorura de calciu
     **Problema:** Clorura de calciu e formată din ioni de calciu și ioni de clor. Reprezintă formarea ionilor și găsește raportul lor în cristal.
+    - Calciul cedează 2 electroni: **·Ca· → Ca²⁺ + 2e⁻**.
+    - Fiecare atom de clor acceptă un singur electron: **Cl + e⁻ → Cl⁻**. Ca să ia ambii electroni ai calciului, trebuie **2 atomi de clor**: 2Cl + 2e⁻ → 2Cl⁻.
+    - Neutralitate: un Ca²⁺ (+2) are nevoie de doi Cl⁻ (−1 −1). Raportul **Ca²⁺ : Cl⁻ = 1 : 2**, formula **CaCl₂**.
+    :::
 
-    **·Ca· → Ca²⁺ + 2e⁻** (calciul cedează 2 electroni)
-
-    **Cl + e⁻ → Cl⁻** (fiecare atom de clor acceptă unul), deci trebuie **2 atomi de clor**: 2Cl + 2e⁻ → 2Cl⁻.
-
-    Neutralitate: un Ca²⁺ (+2) are nevoie de doi Cl⁻ (−1 −1). Raportul **Ca²⁺ : Cl⁻ = 1 : 2**, formula **CaCl₂**.
+    :::randul Rândul tău: oxidul de sodiu
+    Oxidul de sodiu e format din ioni Na⁺ și ioni O²⁻. Scrie formula lui (cifrele le poți scrie normal, de exemplu H2O).
+    raspuns: Na2O
+    indiciu: Câți ioni Na⁺ (+1) îți trebuie ca să echilibrezi sarcina unui ion O²⁻ (−2)?
+    rezolvare: Un O²⁻ are sarcina −2, deci îi trebuie doi Na⁺ (+1 +1). Raportul Na⁺ : O²⁻ = 2 : 1, formula **Na₂O**.
     :::
 
     [[fig salina-slanic.webp | Sală uriașă, înaltă, săpată în sare, luminată de becuri | Salina Slănic Prahova: pereții sunt de sare gemă. Foto Andrei Stroe, CC BY-SA 2.5, prin [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Slanic_Salt_Mine.jpg).]]

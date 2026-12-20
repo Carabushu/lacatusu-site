@@ -75,10 +75,11 @@ sectiuni:
 
     [[lab valente]]
 
-    :::box Exemplu rezolvat (invers): valența din formulă
+    :::rezolvat Exemplu rezolvat (invers): valența din formulă
     **Problema:** Ce valență are sulful în SO₂ și în SO₃?
-
-    Oxigenul are valența II. În **SO₂**: 2 atomi O · II = 4 → sulful (1 atom) are valența **IV**. În **SO₃**: 3 · 2 = 6 → sulful are valența **VI**.
+    - Oxigenul are valența **II**.
+    - În **SO₂**: 2 atomi O · II = 4. Sulful are un singur atom, deci valența lui e **IV**.
+    - În **SO₃**: 3 atomi O · II = 6, deci sulful are valența **VI**.
     :::
 
     :::randul Rândul tău: scrie formula
