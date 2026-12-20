@@ -7,6 +7,9 @@
       arată definiția la atingere (pe calculator și la hover). Recunoaște și formele cu articol sau de plural (doar terminațiile obișnuite)
       (atom → atomul, atomii; glandă → glandele). Nu atinge titlurile, laboratoarele, întrebările, linkurile și sursele.
       La franceză nu se aplică: acolo atingerea textului în italic îl citește cu voce.
+   6. indicii care „cheamă” copilul: un „Tu ce crezi?”, o „Verifică rapid” sau un laborator care stă pe ecran
+      neatins aproape 2 secunde primește o etichetă („👆 Alege un răspuns”, „↔ Trage cursorul” …) și pulsează de câteva ori.
+      Prima atingere în grup îl oprește de tot. La „mișcare redusă” eticheta apare fără pulsare.
    Funcționează și cu desenele redesenate de laboratoare (le urmărește cu MutationObserver). */
 {
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -177,6 +180,46 @@ if (dl && art && !document.body.classList.contains('fra')) {
   document.addEventListener('click', e => { if (activ && !e.target.closest('.term, .gl-tip')) ascunde(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') ascunde(); });
   addEventListener('resize', ascunde);
+}
+}
+// 6. Indicii care „cheamă” copilul spre ce se poate atinge
+{
+const textLab = lab =>
+  lab.querySelector('.scena3d') ? '↻ Trage ca să rotești' :
+  lab.classList.contains('pasi') ? '▶ Apasă pașii, pe rând' :
+  lab.classList.contains('sortare') ? '👆 Încearcă să sortezi' :
+  /^lab-an-/.test(lab.id) ? '👆 Atinge un cuvânt' :
+  lab.querySelector('.harta') ? '👆 Atinge harta' :
+  lab.querySelector('input[type=range]') ? '↔ Trage cursorul' : '👆 Atinge și încearcă';
+const grupuri = [];
+document.querySelectorAll('.ghici').forEach(g => grupuri.push([g, '👆 Alege un răspuns']));
+document.querySelectorAll('.mini[data-at]').forEach(g => grupuri.push([g, '👆 Răspunde aici']));
+document.querySelectorAll('main .lab, article .lab').forEach(g => grupuri.push([g, textLab(g)]));
+if (grupuri.length && 'IntersectionObserver' in window) {
+  const ASTEAPTA = 1800;
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    const g = e.target;
+    // destul de vizibil: jumătate din grup sau, la unul înalt, jumătate din ecran
+    const vede = e.isIntersecting && (e.intersectionRatio >= 0.5 || e.intersectionRect.height >= innerHeight * 0.5);
+    clearTimeout(g._ind);
+    if (vede) g._ind = setTimeout(() => {
+      if (g.classList.contains('ind-atins') || (g.classList.contains('ghici') && g.classList.contains('gata'))) return;
+      g.classList.add('ind-on');
+    }, ASTEAPTA);
+    else g.classList.remove('ind-on');
+  }), { threshold: [0, 0.25, 0.5, 0.75, 1] });
+  grupuri.forEach(([g, text]) => {
+    if (g.closest('.ind')) return;  // un laborator în alt grup primește un singur indiciu
+    const et = document.createElement('span');
+    et.className = 'ind-et'; et.setAttribute('aria-hidden', 'true'); et.textContent = text;
+    g.classList.add('ind'); g.prepend(et);
+    const atins = () => {
+      g.classList.add('ind-atins'); g.classList.remove('ind-on'); clearTimeout(g._ind); io.unobserve(g);
+      ['pointerdown', 'keydown', 'input'].forEach(t => g.removeEventListener(t, atins));
+    };
+    ['pointerdown', 'keydown', 'input'].forEach(t => g.addEventListener(t, atins));
+    io.observe(g);
+  });
 }
 }
 }

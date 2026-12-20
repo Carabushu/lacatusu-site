@@ -188,3 +188,10 @@ a,button,summary,input,select,label,[role=button]{touch-action:manipulation}
 .gl-tip{position:absolute;z-index:60;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:10px;padding:10px 14px;font-size:15px;line-height:1.45;box-shadow:0 6px 24px rgba(0,0,0,.18)}
 .gl-tip[hidden]{display:none}
 .gl-tip b{color:var(--acc)}
+.ind{position:relative}
+.ind-et{position:absolute;top:-13px;right:12px;z-index:2;pointer-events:none;font-size:14px;font-weight:700;line-height:1;padding:6px 11px;border-radius:999px;background:var(--acc);color:#fff;white-space:nowrap;opacity:0;transform:translateY(4px);transition:opacity .3s,transform .3s}
+.ind.ind-on>.ind-et{opacity:1;transform:none}
+.ind.ind-atins>.ind-et{display:none}
+.ind.ind-on{animation:ind-puls 1.4s ease-out 3}
+@keyframes ind-puls{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--acc) 45%,transparent)}100%{box-shadow:0 0 0 12px transparent}}
+@media (prefers-reduced-motion:reduce){.ind.ind-on{animation:none;outline:2px solid var(--acc);outline-offset:2px}.ind-et{transition:none}}
