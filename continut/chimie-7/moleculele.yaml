@@ -71,6 +71,30 @@ sectiuni:
 
     Moleculele pot fi formate din atomi ai **aceluiași element** (H₂, Cl₂) sau din atomi ai **unor elemente diferite** (HCl, H₂O).
 
+    :::sortare Cum arată molecula?
+    ## Din câți atomi e formată?
+    cutii: diatomică (2 atomi) | poliatomică (mai mulți atomi)
+    - H₂ | 1 | 2 atomi de hidrogen.
+    - Cl₂ | 1 | 2 atomi de clor.
+    - O₂ | 1 | 2 atomi de oxigen.
+    - N₂ | 1 | 2 atomi de azot.
+    - HCl | 1 | 1 H + 1 Cl = 2 atomi.
+    - H₂O | 2 | 2 H + 1 O = 3 atomi.
+    - NH₃ | 2 | 1 N + 3 H = 4 atomi.
+    - CH₄ | 2 | 1 C + 4 H = 5 atomi.
+    - H₂O₂ | 2 | 2 H + 2 O = 4 atomi (apa oxigenată).
+    ## Din ce fel de atomi?
+    cutii: atomi ai aceluiași element | atomi ai unor elemente diferite
+    - H₂ | 1 | Doar hidrogen.
+    - Cl₂ | 1 | Doar clor.
+    - O₂ | 1 | Doar oxigen.
+    - N₂ | 1 | Doar azot.
+    - HCl | 2 | Hidrogen și clor.
+    - H₂O | 2 | Hidrogen și oxigen.
+    - NH₃ | 2 | Azot și hidrogen.
+    - CH₄ | 2 | Carbon și hidrogen.
+    :::
+
     :::sci Numele lui HCl
     Manualul numește molecula HCl „acid clorhidric” și așa scrii la test. Chimiștii fac o diferență: **gazul** HCl se numește **clorură de hidrogen**, iar **acidul clorhidric** este soluția lui în apă (cea din sticlele de laborator).
     :::
@@ -126,6 +150,22 @@ sectiuni:
     **Gaze** hidrogenul, oxigenul, azotul, clorul, acidul clorhidric (HCl), metanul, amoniacul.
     **Lichide** bromul, apa.
     **Solide** sulful, iodul.
+    :::
+
+    :::sortare Gaz, lichid sau solid la temperatura camerei?
+    nota: Compușii ionici sunt toți solizi; substanțele din molecule pot fi în oricare dintre cele trei stări.
+    cutii: gaz | lichid | solid
+    - hidrogenul | 1 | H₂ e gaz.
+    - oxigenul | 1 | O₂ e gaz.
+    - azotul | 1 | N₂ e gaz; e cea mai mare parte a aerului.
+    - clorul | 1 | Cl₂ e un gaz galben-verzui.
+    - acidul clorhidric (HCl) | 1 | HCl pur e gaz.
+    - metanul | 1 | CH₄ e gaz (gazul natural).
+    - amoniacul | 1 | NH₃ e gaz.
+    - bromul | 2 | Unul dintre puținele elemente lichide la temperatura camerei.
+    - apa | 2 | H₂O e lichidă.
+    - sulful | 3 | Solid galben.
+    - iodul | 3 | Solid violet-închis.
     :::
 
     **În stare pură, compușii moleculari nu conduc curentul electric** (nu au ioni care să se miște).

@@ -98,6 +98,28 @@ sectiuni:
 
     Un corp **gol pe dinăuntru** plutește chiar dacă materialul lui e dens: contează densitatea medie (masa totală împărțită la volumul total). Așa plutește vaporul de oțel: carena lui dezlocuiește un volum uriaș de apă, iar înăuntru e mult aer.
 
+    :::sortare Urcă, plutește între două ape sau se scufundă?
+    nota: Compară densitatea corpului cu a lichidului: mai mică → urcă la suprafață; egală → stă între două ape; mai mare → se scufundă. Densitățile sunt aproximative.
+    ## Lăsat liber în apă (1 000 kg/m³)
+    cutii: urcă și plutește la suprafață | plutește între două ape | se scufundă
+    - plută (250 kg/m³) | 1 | 250 < 1 000: abia se afundă un sfert din ea.
+    - lemn (800 kg/m³) | 1 | 800 < 1 000: 80% din el stă sub apă.
+    - gheață (917 kg/m³) | 1 | 917 < 1 000: plutește, dar aproape toată e sub apă.
+    - vaporul de oțel | 1 | Gol pe dinăuntru: densitatea lui medie e mai mică decât a apei.
+    - un corp cu 1 000 kg/m³ | 2 | Densități egale: FA = G, stă în orice punct.
+    - un corp cu 1 200 kg/m³ | 3 | 1 200 > 1 000: se scufundă.
+    - aluminiu (2 700 kg/m³) | 3 | Mult mai dens decât apa.
+    - fier (cam 7 900 kg/m³) | 3 | Un cui de fier se duce la fund.
+    - aur (19 300 kg/m³) | 3 | Aproape de 20 de ori mai dens decât apa.
+    ## Lăsat liber în mercur (13 600 kg/m³)
+    cutii: urcă și plutește la suprafață | se scufundă
+    - plută (250 kg/m³) | 1 | Mult mai puțin densă decât mercurul.
+    - aluminiu (2 700 kg/m³) | 1 | 2 700 < 13 600: plutește pe mercur.
+    - fier (cam 7 900 kg/m³) | 1 | Surpriză: fierul plutește pe mercur, fiindcă 7 900 < 13 600.
+    - argint (10 500 kg/m³) | 1 | Tot mai puțin dens decât mercurul.
+    - aur (19 300 kg/m³) | 2 | 19 300 > 13 600: aurul se scufundă chiar și în mercur.
+    :::
+
     [[lab dinamometru]]
 
     [[mini]]
@@ -165,6 +187,7 @@ glosar:
 - [densimetru, "instrument care plutește în lichid și arată densitatea lui"]
 surse:
 - "Manualul de fizică pentru clasa a VII-a, Capitolul V, lecția „Legea lui Arhimede. Aplicații” și „Pentru curioși. Despre fluide” (enunțul legii, cele trei cazuri, aplicațiile, problemele)."
+- "[Iron](https://en.wikipedia.org/wiki/Iron) (Wikipedia): densitatea fierului, 7,874 g/cm³ (cam 7 900 kg/m³)."
 - "[Archimedes' principle](https://en.wikipedia.org/wiki/Archimedes%27_principle) și [Buoyancy](https://en.wikipedia.org/wiki/Buoyancy) (Wikipedia): legea, plutirea, densitatea medie, metacentrul."
 - "[The Golden Crown](https://math.nyu.edu/Archimedes/Crown/CrownIntro.html) și [Galileo, La Bilancetta](https://math.nyu.edu/Archimedes/Crown/bilancetta.html) (Chris Rorres, New York University): povestea lui Vitruviu, calculul diferenței de nivel, metoda balanței propusă de Galilei în 1586."
 - "[Neutral Buoyancy Laboratory](https://en.wikipedia.org/wiki/Neutral_Buoyancy_Laboratory) (Wikipedia) și [pagina NASA](https://www.nasa.gov/johnson/neutral-buoyancy-laboratory/): dimensiunile bazinului (62 × 31 × 12 m, 23 000 m³)."

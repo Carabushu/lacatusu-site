@@ -144,6 +144,11 @@ Pasi.porneste(document.getElementById('anim-hcl'), {
 <p>În toate, atomul de hidrogen ajunge la <strong>dublet</strong>, iar ceilalți la <strong>octet</strong>.</p>
 <div class="cards"><div><b>Molecule diatomice</b>formate din 2 atomi: H₂, Cl₂, O₂, N₂, HCl.</div><div><b>Molecule poliatomice</b>formate din mai mulți atomi: H₂O (3), NH₃ (4), CH₄ (5), H₂O₂ (4, apa oxigenată).</div></div>
 <p>Moleculele pot fi formate din atomi ai <strong>aceluiași element</strong> (H₂, Cl₂) sau din atomi ai <strong>unor elemente diferite</strong> (HCl, H₂O).</p>
+<div class="lab sortare" id="sort-moleculele-1" data-cfg="{&quot;seturi&quot;: [{&quot;titlu&quot;: &quot;Din câți atomi e formată?&quot;, &quot;cutii&quot;: [&quot;diatomică (2 atomi)&quot;, &quot;poliatomică (mai mulți atomi)&quot;], &quot;carti&quot;: [[&quot;H₂&quot;, 0, &quot;2 atomi de hidrogen.&quot;], [&quot;Cl₂&quot;, 0, &quot;2 atomi de clor.&quot;], [&quot;O₂&quot;, 0, &quot;2 atomi de oxigen.&quot;], [&quot;N₂&quot;, 0, &quot;2 atomi de azot.&quot;], [&quot;HCl&quot;, 0, &quot;1 H + 1 Cl = 2 atomi.&quot;], [&quot;H₂O&quot;, 1, &quot;2 H + 1 O = 3 atomi.&quot;], [&quot;NH₃&quot;, 1, &quot;1 N + 3 H = 4 atomi.&quot;], [&quot;CH₄&quot;, 1, &quot;1 C + 4 H = 5 atomi.&quot;], [&quot;H₂O₂&quot;, 1, &quot;2 H + 2 O = 4 atomi (apa oxigenată).&quot;]]}, {&quot;titlu&quot;: &quot;Din ce fel de atomi?&quot;, &quot;cutii&quot;: [&quot;atomi ai aceluiași element&quot;, &quot;atomi ai unor elemente diferite&quot;], &quot;carti&quot;: [[&quot;H₂&quot;, 0, &quot;Doar hidrogen.&quot;], [&quot;Cl₂&quot;, 0, &quot;Doar clor.&quot;], [&quot;O₂&quot;, 0, &quot;Doar oxigen.&quot;], [&quot;N₂&quot;, 0, &quot;Doar azot.&quot;], [&quot;HCl&quot;, 1, &quot;Hidrogen și clor.&quot;], [&quot;H₂O&quot;, 1, &quot;Hidrogen și oxigen.&quot;], [&quot;NH₃&quot;, 1, &quot;Azot și hidrogen.&quot;], [&quot;CH₄&quot;, 1, &quot;Carbon și hidrogen.&quot;]]}], &quot;runda&quot;: null}">
+<h3>Laborator: Cum arată molecula?</h3>
+<div class="s-fisa"><p class="s-q">Din câți atomi e formată?</p><div class="cards"><div><b>diatomică (2 atomi)</b><span data-e="2 atomi de hidrogen.">H₂</span><br><span data-e="2 atomi de clor.">Cl₂</span><br><span data-e="2 atomi de oxigen.">O₂</span><br><span data-e="2 atomi de azot.">N₂</span><br><span data-e="1 H + 1 Cl = 2 atomi.">HCl</span></div><div><b>poliatomică (mai mulți atomi)</b><span data-e="2 H + 1 O = 3 atomi.">H₂O</span><br><span data-e="1 N + 3 H = 4 atomi.">NH₃</span><br><span data-e="1 C + 4 H = 5 atomi.">CH₄</span><br><span data-e="2 H + 2 O = 4 atomi (apa oxigenată).">H₂O₂</span></div></div><p class="s-q">Din ce fel de atomi?</p><div class="cards"><div><b>atomi ai aceluiași element</b><span data-e="Doar hidrogen.">H₂</span><br><span data-e="Doar clor.">Cl₂</span><br><span data-e="Doar oxigen.">O₂</span><br><span data-e="Doar azot.">N₂</span></div><div><b>atomi ai unor elemente diferite</b><span data-e="Hidrogen și clor.">HCl</span><br><span data-e="Hidrogen și oxigen.">H₂O</span><br><span data-e="Azot și hidrogen.">NH₃</span><br><span data-e="Carbon și hidrogen.">CH₄</span></div></div></div>
+</div>
+
 <div class="box sci"><h3>Numele lui HCl</h3><p>Manualul numește molecula HCl „acid clorhidric” și așa scrii la test. Chimiștii fac o diferență: <strong>gazul</strong> HCl se numește <strong>clorură de hidrogen</strong>, iar <strong>acidul clorhidric</strong> este soluția lui în apă (cea din sticlele de laborator).</p></div>
 
 <div class="lab" id="lab-molecule">
@@ -425,6 +430,12 @@ scena3d(lab.querySelector('.scena3d'), {
 <h2 id="proprietati">Proprietăți fizice ale compușilor moleculari</h2>
 <p>Spre deosebire de compușii ionici (care sunt solizi), <strong>substanțele formate din molecule se găsesc în toate cele trei stări de agregare</strong> la temperatura camerei:</p>
 <div class="cards"><div><b>Gaze</b>hidrogenul, oxigenul, azotul, clorul, acidul clorhidric (HCl), metanul, amoniacul.</div><div><b>Lichide</b>bromul, apa.</div><div><b>Solide</b>sulful, iodul.</div></div>
+
+<div class="lab sortare" id="sort-moleculele-2" data-cfg="{&quot;seturi&quot;: [{&quot;titlu&quot;: &quot;&quot;, &quot;cutii&quot;: [&quot;gaz&quot;, &quot;lichid&quot;, &quot;solid&quot;], &quot;carti&quot;: [[&quot;hidrogenul&quot;, 0, &quot;H₂ e gaz.&quot;], [&quot;oxigenul&quot;, 0, &quot;O₂ e gaz.&quot;], [&quot;azotul&quot;, 0, &quot;N₂ e gaz; e cea mai mare parte a aerului.&quot;], [&quot;clorul&quot;, 0, &quot;Cl₂ e un gaz galben-verzui.&quot;], [&quot;acidul clorhidric (HCl)&quot;, 0, &quot;HCl pur e gaz.&quot;], [&quot;metanul&quot;, 0, &quot;CH₄ e gaz (gazul natural).&quot;], [&quot;amoniacul&quot;, 0, &quot;NH₃ e gaz.&quot;], [&quot;bromul&quot;, 1, &quot;Unul dintre puținele elemente lichide la temperatura camerei.&quot;], [&quot;apa&quot;, 1, &quot;H₂O e lichidă.&quot;], [&quot;sulful&quot;, 2, &quot;Solid galben.&quot;], [&quot;iodul&quot;, 2, &quot;Solid violet-închis.&quot;]]}], &quot;runda&quot;: null}">
+<h3>Laborator: Gaz, lichid sau solid la temperatura camerei?</h3>
+<div class="s-fisa"><div class="cards"><div><b>gaz</b><span data-e="H₂ e gaz.">hidrogenul</span><br><span data-e="O₂ e gaz.">oxigenul</span><br><span data-e="N₂ e gaz; e cea mai mare parte a aerului.">azotul</span><br><span data-e="Cl₂ e un gaz galben-verzui.">clorul</span><br><span data-e="HCl pur e gaz.">acidul clorhidric (HCl)</span><br><span data-e="CH₄ e gaz (gazul natural).">metanul</span><br><span data-e="NH₃ e gaz.">amoniacul</span></div><div><b>lichid</b><span data-e="Unul dintre puținele elemente lichide la temperatura camerei.">bromul</span><br><span data-e="H₂O e lichidă.">apa</span></div><div><b>solid</b><span data-e="Solid galben.">sulful</span><br><span data-e="Solid violet-închis.">iodul</span></div></div></div>
+<p class="src" style="margin:8px 0 0">Compușii ionici sunt toți solizi; substanțele din molecule pot fi în oricare dintre cele trei stări.</p>
+</div>
 <p><strong>În stare pură, compușii moleculari nu conduc curentul electric</strong> (nu au ioni care să se miște).</p>
 <table>
 <thead>
@@ -515,6 +526,7 @@ scena3d(lab.querySelector('.scena3d'), {
 
 <footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de chimie</a> · <a href="../index.html">Învață altfel</a> · <a href="compusii-ionici.html">Lecția anterioară: Formarea compușilor ionici</a> · <a href="valenta.html">Lecția următoare: Valența</a></div></footer>
 
+<script src="../sortare.js"></script>
 <script src="../intrebari.js"></script>
 <script src="../quiz.js"></script>
 <script src="../pagina.js"></script>

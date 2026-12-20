@@ -57,6 +57,12 @@
 
 <div class="test"><div><h3>Ce cere testul (după manual)</h3><p>Manualul dă ca exemplu de echilibru indiferent <strong>o carte care stă pe masă</strong>: oriunde ai muta-o pe masă, rămâne în echilibru.</p></div><div><h3>Ce știe știința azi</h3><p>Asta e adevărat doar dacă <strong>o glisezi</strong> pe masă. Dacă o <strong>înclini</strong> puțin (ridici o margine), cartea cade înapoi: față de înclinare este în echilibru <strong>stabil</strong>. Exemplul cel mai curat de echilibru indiferent este <strong>o bilă pe o suprafață orizontală</strong>: oricum o rostogolești, centrul ei de greutate rămâne la aceeași înălțime.</p></div></div>
 
+<div class="lab sortare" id="sort-echilibru-energie-1" data-cfg="{&quot;seturi&quot;: [{&quot;titlu&quot;: &quot;&quot;, &quot;cutii&quot;: [&quot;stabil&quot;, &quot;instabil&quot;, &quot;indiferent&quot;], &quot;carti&quot;: [[&quot;tabloul atârnat de un cui&quot;, 0, &quot;Deviat puțin, se leagănă și revine.&quot;], [&quot;lustra&quot;, 0, &quot;Atârnă și revine la verticală.&quot;], [&quot;leagănul&quot;, 0, &quot;Revine mereu în poziția de jos.&quot;], [&quot;bila în fundul unui castron&quot;, 0, &quot;Se rostogolește înapoi în fund.&quot;], [&quot;creionul pus pe vârf&quot;, 1, &quot;La cea mai mică abatere, cade.&quot;], [&quot;turnul din pietre&quot;, 1, &quot;O mică deviație îl dărâmă.&quot;], [&quot;gimnasta în echilibru pe paralele&quot;, 1, &quot;Trebuie să se corecteze tot timpul.&quot;], [&quot;bila pe un castron întors&quot;, 1, &quot;Împinsă puțin, se rostogolește jos.&quot;], [&quot;bila pe o masă orizontală&quot;, 2, &quot;Oriunde o rostogolești, rămâne în echilibru.&quot;], [&quot;roata care se învârte în jurul axului din centrul ei&quot;, 2, &quot;Stă în echilibru în orice poziție.&quot;]]}], &quot;runda&quot;: null}">
+<h3>Laborator: Ce fel de echilibru?</h3>
+<div class="s-fisa"><div class="cards"><div><b>stabil</b><span data-e="Deviat puțin, se leagănă și revine.">tabloul atârnat de un cui</span><br><span data-e="Atârnă și revine la verticală.">lustra</span><br><span data-e="Revine mereu în poziția de jos.">leagănul</span><br><span data-e="Se rostogolește înapoi în fund.">bila în fundul unui castron</span></div><div><b>instabil</b><span data-e="La cea mai mică abatere, cade.">creionul pus pe vârf</span><br><span data-e="O mică deviație îl dărâmă.">turnul din pietre</span><br><span data-e="Trebuie să se corecteze tot timpul.">gimnasta în echilibru pe paralele</span><br><span data-e="Împinsă puțin, se rostogolește jos.">bila pe un castron întors</span></div><div><b>indiferent</b><span data-e="Oriunde o rostogolești, rămâne în echilibru.">bila pe o masă orizontală</span><br><span data-e="Stă în echilibru în orice poziție.">roata care se învârte în jurul axului din centrul ei</span></div></div></div>
+<p class="src" style="margin:8px 0 0">Împinge-l puțin în gând: revine (stabil), cade sau pleacă (instabil), ori rămâne în echilibru unde l-ai lăsat (indiferent)?</p>
+</div>
+
 <div class="lab" id="lab-bila">
 <h3>Laborator: împinge bila</h3>
 <div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: ce echilibru e?</button></div>
@@ -268,6 +274,7 @@ Pasi.porneste(document.getElementById('anim-ep'), {
 
 <footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de fizică</a> · <a href="../index.html">Învață altfel</a> · <a href="centrul-greutate.html">Lecția anterioară: Centrul de greutate</a> · <a href="echilibrul-corpurilor.html">Recapitulare: Echilibrul corpurilor</a></div></footer>
 
+<script src="../sortare.js"></script>
 <script src="../intrebari.js"></script>
 <script src="../quiz.js"></script>
 <script src="../pagina.js"></script>
