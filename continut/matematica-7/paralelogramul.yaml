@@ -77,10 +77,19 @@ sectiuni:
     - dacă un unghi este suplementar cu **ambele** unghiuri alăturate lui, patrulaterul este paralelogram;
     - dacă unghiurile opuse sunt congruente două câte două, patrulaterul este paralelogram.
 
-    :::box Exemplu rezolvat
+    :::rezolvat Exemplu rezolvat
     În paralelogramul ABCD, ∢A = 2x + 10° și ∢B = 3x + 20°. Află unghiurile paralelogramului.
+    - ∢A și ∢B sunt alăturate, deci suplementare: 2x + 10° + 3x + 20° = 180°.
+    - 5x = 150°, deci **x = 30°**.
+    - ∢A = 2 · 30° + 10° = **70°** și ∢B = 3 · 30° + 20° = **110°**.
+    - Unghiurile opuse sunt egale: **∢C = 70°**, **∢D = 110°**. Verificare: 70 + 110 + 70 + 110 = 360. ✔
+    :::
 
-    **Rezolvare.** ∢A și ∢B sunt alăturate, deci suplementare: 2x + 10° + 3x + 20° = 180°, adică 5x = 150° și **x = 30°**. Atunci ∢A = 2 · 30° + 10° = **70°** și ∢B = 3 · 30° + 20° = **110°**. Unghiurile opuse sunt egale: **∢C = 70°**, **∢D = 110°**. Verificare: 70 + 110 + 70 + 110 = 360. ✔
+    :::randul Rândul tău: unghiul alăturat
+    În paralelogramul ABCD, ∢A = **65°**. Câte grade are ∢B?
+    raspuns: 115 | °
+    indiciu: Două unghiuri alăturate ale unui paralelogram sunt suplementare (au suma 180°).
+    rezolvare: ∢B = 180° − 65° = **115°**.
     :::
 
     [[mini]]

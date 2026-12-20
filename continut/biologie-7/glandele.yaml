@@ -71,8 +71,19 @@ sectiuni:
   md: |
     Testul de la sfârșitul unității din manual are cinci tipuri de cerințe: **alegi varianta corectă**, **asociezi** disfuncții și cauze, **completezi** propoziții, stabilești dacă un enunț e **adevărat sau fals** și **recunoști o glandă** într-o imagine. Mai cere un **minieseu** despre diabetul zaharat, cu patru termeni specifici (de exemplu: insulină, glicemie, pancreas, sete exagerată).
 
-    :::box Exemplu rezolvat: minieseul
-    **Diabetul zaharat** apare când **pancreasul** produce prea puțină **insulină**. Insulina scade **glicemia**, adică cantitatea de glucoză din sânge, așa că fără ea glicemia rămâne mare. Bolnavul elimină multă urină care conține glucoză, are **sete exagerată**, îi e foame și obosește repede.
+    :::rezolvat Exemplu rezolvat: minieseul despre diabet
+    **Cerința:** Scrie un minieseu despre diabetul zaharat. Un plan bun: glanda, hormonul, ce face hormonul, ce se întâmplă fără el.
+    - **Glanda:** diabetul zaharat apare când **pancreasul** produce prea puțină **insulină**.
+    - **Rolul hormonului:** insulina scade **glicemia**, adică cantitatea de glucoză din sânge.
+    - **Fără insulină:** glicemia rămâne mare.
+    - **Semnele:** bolnavul elimină multă urină care conține glucoză, are **sete exagerată**, îi e foame și obosește repede.
+    :::
+
+    :::randul Rândul tău: hormonul care lipsește
+    Ce hormon lipsește sau e prea puțin în diabetul zaharat?
+    raspuns: insulina / insulină
+    indiciu: E hormonul pancreatic care scade glicemia.
+    rezolvare: **Insulina**, produsă de pancreas. Fără ea, glicemia rămâne mare.
     :::
 
     Exersează cu cele **10 teste recapitulative cu notă** din [Teste recapitulative pentru Unitatea 4](teste-u4.html): fiecare are 10 întrebări, ca la școală.

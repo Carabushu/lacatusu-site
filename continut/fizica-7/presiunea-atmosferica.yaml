@@ -80,10 +80,18 @@ sectiuni:
     | **torr** = **mm coloană de mercur (mmHg)** | presiunea unei coloane de 1 mm de mercur ≈ 133 Pa | tensiunea arterială (ex. 120 mmHg) |
     | **bar** | 100 000 Pa | presiunea din roțile mașinii (cam 2–2,5 bar) |
 
-    :::box Exemplu rezolvat: cât face un torr?
-    1 torr este presiunea unei coloane de mercur înalte de **1 mm** (ρ = 13 600 kg/m³, g = 9,8 N/kg).
+    :::rezolvat Exemplu rezolvat: cât face un torr?
+    1 torr este presiunea unei coloane de mercur înalte de **1 mm** (ρ = 13 600 kg/m³, g = 9,8 N/kg). Câți pascali are?
+    - Transformi înălțimea în metri: h = 1 mm = **0,001 m**.
+    - p = ρ · g · h = 13 600 · 9,8 · 0,001 ≈ **133 Pa**.
+    - Verificare: 760 · 133 ≈ 101 000 Pa, cât presiunea normală.
+    :::
 
-    p = ρ · g · h = 13 600 · 9,8 · 0,001 ≈ **133 Pa**. Verificare: 760 · 133 ≈ 101 000 Pa, cât presiunea normală.
+    :::randul Rândul tău: aerul de pe o foaie
+    Presiunea atmosferică este de aproximativ **100 000 Pa**. Cu ce forță apasă aerul pe o foaie A4 așezată pe masă, cu aria de **0,06 m²**?
+    raspuns: 6000 | N
+    indiciu: Din p = F / S scoți F = p · S.
+    rezolvare: F = p · S = 100 000 · 0,06 = **6 000 N**, cât greutatea unui corp de 600 kg. Foaia nu e strivită pentru că aerul apasă la fel și de dedesubt.
     :::
 
     [[mini]]

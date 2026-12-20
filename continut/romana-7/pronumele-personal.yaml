@@ -91,12 +91,18 @@ sectiuni:
   titlu: "Exemplu de analiză"
   toc: Analiza
   md: |
-    :::box Exemplu rezolvat
+    :::rezolvat Exemplu rezolvat
     *Enunțul*: „Le-am dat **dumnealor** mărțișoarele, iar **ei** **și**-au pus câte unul în piept.”
-
-    - **le** (anticipează pe „dumnealor”) + **dumnealor**: pronume personal de politețe, pers. a III-a, plural, D., **complement indirect** (cui am dat?);
-    - **ei**: pronume personal, pers. a III-a, plural, masculin, N., **subiect**;
+    - **le** (anticipează pe „dumnealor”) + **dumnealor**: pronume personal de politețe, pers. a III-a, plural, D., **complement indirect** (cui am dat?).
+    - **ei**: pronume personal, pers. a III-a, plural, masculin, N., **subiect**.
     - **și-**: pronume reflexiv, pers. a III-a, plural, D., formă neaccentuată (aceeași persoană ca verbul „au pus”).
+    :::
+
+    :::randul Rândul tău: cazul pronumelui personal
+    „Îl aștept **pe el**.” În ce caz este pronumele „el”?
+    raspuns: acuzativ / Ac / Ac.
+    indiciu: Pe cine aștept? Prepoziția „pe” e un semn al acestui caz.
+    rezolvare: Pe cine aștept? **pe el**: pronume personal în **acuzativ**, complement direct.
     :::
 
     [[lab analiza]]

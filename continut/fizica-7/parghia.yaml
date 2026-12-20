@@ -72,10 +72,18 @@ sectiuni:
     **Fa / R = bR / bF**: forțele sunt **invers proporționale** cu brațele lor. Forța cu brațul mai mare poate fi mai mică. Legea se aplică **la orice gen** de pârghie.
     :::
 
-    :::box Exemplu rezolvat: ranga
-    Un bloc de piatră de **240 kg** (G = 2 400 N) este ridicat cu o rangă lungă de **2,8 m**, sprijinită la **2,2 m** de capătul unde apasă omul. Brațul forței active este bF = 2,2 m, iar al rezistenței bR = 2,8 − 2,2 = 0,6 m.
+    :::rezolvat Exemplu rezolvat: ranga
+    Un bloc de piatră de **240 kg** (G = 2 400 N) este ridicat cu o rangă lungă de **2,8 m**, sprijinită la **2,2 m** de capătul unde apasă omul. Cu ce forță apasă omul?
+    - Brațul forței active: bF = **2,2 m**. Brațul rezistenței: bR = 2,8 − 2,2 = **0,6 m**.
+    - Echilibrul pârghiei: Fa · bF = R · bR, deci Fa = R · bR / bF.
+    - Fa = 2 400 · 0,6 / 2,2 ≈ **655 N**. Omul apasă cu o forță de aproape patru ori mai mică decât greutatea pietrei.
+    :::
 
-    Fa = R · bR / bF = 2 400 · 0,6 / 2,2 ≈ **655 N**. Omul apasă cu o forță de aproape patru ori mai mică decât greutatea pietrei.
+    :::randul Rândul tău: pârghia cu brațe date
+    O pârghie are brațul rezistenței de **0,5 m** și brațul forței active de **2 m**. Ce forță activă ține în echilibru o rezistență de **800 N**?
+    raspuns: 200 | N
+    indiciu: Fa · bF = R · bR.
+    rezolvare: Fa = R · bR / bF = 800 · 0,5 / 2 = **200 N**.
     :::
 
     [[lab ranga]]

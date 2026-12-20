@@ -101,17 +101,21 @@ sectiuni:
   titlu: "Probleme ca la test"
   toc: Probleme
   md: |
-    :::box Exemplu rezolvat: triunghi echilateral în pătrat
+    :::rezolvat Exemplu rezolvat: triunghi echilateral în pătrat
     ABCD este pătrat, iar ABM este un triunghi echilateral cu M în interiorul pătratului. Află ∢MCD.
-
-    **Rezolvare.**
-
     - BM = AB = BC, deci △BMC este isoscel cu baza MC.
     - ∢CBM = ∢ABC − ∢ABM = 90° − 60° = 30°.
     - ∢BCM = (180° − 30°) : 2 = 75°.
     - ∢MCD = 90° − 75° = **15°**.
 
     Dacă M ar fi în **exteriorul** pătratului (de cealaltă parte a lui AB), ∢CBM = 90° + 60° = 150°, deci ∢BCM = (180° − 150°) : 2 = 15°. Semidreapta CM trece prin interiorul unghiului BCD, deci ∢MCD = 90° − 15° = **75°**. Fă desenul de fiecare dată: poziția lui M schimbă rezultatul.
+    :::
+
+    :::randul Rândul tău: diagonala pătratului
+    În pătratul ABCD, câte grade are unghiul dintre diagonala AC și latura AB (∢BAC)?
+    raspuns: 45 | °
+    indiciu: Diagonala pătratului este și bisectoarea unghiurilor lui.
+    rezolvare: ∢BAD = 90°, iar AC îl împarte în două unghiuri egale: ∢BAC = 90° : 2 = **45°**.
     :::
 
     :::box Exemplu rezolvat: puncte egal depărtate de vârfuri

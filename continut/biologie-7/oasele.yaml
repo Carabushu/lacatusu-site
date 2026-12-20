@@ -136,10 +136,18 @@ sectiuni:
     În **2002**, niște speologi au găsit în **Peștera cu Oase**, lângă **Anina** (județul Caraș-Severin), o **mandibulă** de om. Datarea cu carbon a arătat că are cam **40 000 de ani**: e una dintre cele mai vechi fosile de om modern (_Homo sapiens_) din Europa. Analiza ADN a arătat că omul acesta avea un strămoș neanderthalian cu doar câteva generații în urmă. Vezi că mandibula, un os dur și mineralizat, poate rezista zeci de mii de ani.
     :::
 
-    :::box Exemplu rezolvat (ca la test)
+    :::rezolvat Exemplu rezolvat (ca la test)
     **Cerința:** Ce cantitate de apă conține scheletul unei persoane de 60 kg? (scheletul = 20% din greutatea corpului; osul = 20% apă)
+    - Masa scheletului: 20% din 60 kg = 60 × 20 : 100 = **12 kg**.
+    - Apa din schelet: 20% din 12 kg = 12 × 20 : 100 = **2,4 kg**.
+    - Substanța uscată ar fi restul: 12 − 2,4 = **9,6 kg**.
+    :::
 
-    **Rezolvare:** Masa scheletului: 20% din 60 kg = 60 × 20 : 100 = **12 kg**. Apa din schelet: 20% din 12 kg = 12 × 20 : 100 = **2,4 kg**. Substanța uscată ar fi restul: 12 − 2,4 = **9,6 kg**.
+    :::randul Rândul tău: apa din schelet
+    Ce cantitate de apă conține scheletul unei persoane de **70 kg**? (scheletul = 20% din greutatea corpului; osul = 20% apă)
+    raspuns: 2,8 | kg
+    indiciu: Întâi masa scheletului (20% din 70 kg), apoi 20% din ea.
+    rezolvare: Scheletul: 70 × 20 : 100 = 14 kg. Apa: 14 × 20 : 100 = **2,8 kg**.
     :::
 pe_scurt:
 - "**Sistemul locomotor** = sistemul osos (cam 200 de oase, **organe pasive**) + sistemul muscular (cam 600 de mușchi, **organe active**)."

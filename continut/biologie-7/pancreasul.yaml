@@ -52,10 +52,18 @@ sectiuni:
 
     [[lab glicemie]]
 
-    :::box Exemplu rezolvat (ca la test)
+    :::rezolvat Exemplu rezolvat (ca la test)
     **Cerința:** Completează: „Insulina este un hormon care ... glicemia.” Apoi explică ce se întâmplă cu glicemia unui om la două ore după prânz.
+    - Insulina **scade** glicemia.
+    - La prânz, glucoza din mâncare intră în sânge și glicemia **crește**.
+    - Pancreasul eliberează insulină, iar după aproximativ două ore glicemia a revenit aproape de normal (0,8–1 g/l, după manual).
+    :::
 
-    **Rezolvare:** Insulina **scade** glicemia. La prânz glucoza din mâncare intră în sânge și glicemia crește; pancreasul eliberează insulină, iar după aproximativ două ore glicemia a revenit aproape de normal (0,8–1 g/l, după manual).
+    :::randul Rândul tău: hormonul care crește glicemia
+    Ce hormon al pancreasului **crește** glicemia (când n-ai mai mâncat de mult)?
+    raspuns: glucagon / glucagonul
+    indiciu: E „perechea” insulinei, cu efect opus.
+    rezolvare: **Glucagonul** crește glicemia; insulina o scade.
     :::
 
 - id: diabet

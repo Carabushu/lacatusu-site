@@ -87,14 +87,18 @@ sectiuni:
 
     [[lab cantar]]
 
-    :::box Problemă rezolvată (ca în manual, cu alte numere)
+    :::rezolvat Problemă rezolvată (ca în manual, cu alte numere)
     **Problema:** Câți moli de oxigen sunt în 640 g de oxigen (O₂)? Câte molecule? Câți atomi?
+    - **Moli:** M(O₂) = 2 · 16 = 32 g/mol. n = 640 / 32 = **20 mol O₂**.
+    - **Molecule:** N = 20 · 6,022 · 10²³ = **120,44 · 10²³ molecule** (= 1,2044 · 10²⁵).
+    - **Atomi:** fiecare moleculă are 2 atomi: 2 · 120,44 · 10²³ = **240,88 · 10²³ atomi de oxigen**.
+    :::
 
-    **I.** M(O₂) = 2 · 16 = 32 g/mol. n = 640 / 32 = **20 mol O₂**.
-
-    **II.** N = 20 · 6,022 · 10²³ = **120,44 · 10²³ molecule** (= 1,2044 · 10²⁵).
-
-    **III.** Fiecare moleculă are 2 atomi: 2 · 120,44 · 10²³ = **240,88 · 10²³ atomi de oxigen**.
+    :::randul Rândul tău: dioxidul de carbon
+    Câți moli sunt în **88 g** de dioxid de carbon, CO₂? (C = 12, O = 16)
+    raspuns: 2 | mol
+    indiciu: Calculează întâi masa molară M(CO₂), apoi n = m / M.
+    rezolvare: M(CO₂) = 12 + 2 · 16 = 44 g/mol. n = 88 / 44 = **2 mol**.
     :::
 
     :::box Problemă rezolvată: amestec echimolar

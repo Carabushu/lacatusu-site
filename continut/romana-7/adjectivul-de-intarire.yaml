@@ -57,10 +57,17 @@ sectiuni:
   titlu: "Analiză și greșeli frecvente"
   toc: Analiza
   md: |
-    :::box Exemplu rezolvat
-    „Am scris eu **însămi** scrisoarea.” (spune o fată) → *însămi*: **adjectiv pronominal de întărire**, se acordă cu pronumele „eu” (persoana I, feminin, singular, N.), **atribut adjectival**.
+    :::rezolvat Exemplu rezolvat
+    Analizează cuvintele îngroșate: „Am scris eu **însămi** scrisoarea.” (spune o fată) și „I-am dat-o profesoarei **înseși**.”
+    - *însămi*: **adjectiv pronominal de întărire**, se acordă cu pronumele „eu” (persoana I, feminin, singular, N.), **atribut adjectival**.
+    - *înseși*: adjectiv de întărire, persoana a III-a, feminin, singular, **D.**, se acordă cu „profesoarei”, **atribut adjectival**.
+    :::
 
-    „I-am dat-o profesoarei **înseși**.” → *înseși*: adjectiv de întărire, persoana a III-a, feminin, singular, **D.**, se acordă cu „profesoarei”, **atribut adjectival**.
+    :::randul Rândul tău: funcția adjectivului de întărire
+    „Directorul **însuși** a venit la spectacol.” Ce funcție sintactică are „însuși”?
+    raspuns: atribut adjectival / atribut
+    indiciu: Adjectivul de întărire determină un substantiv sau un pronume și se acordă cu el.
+    rezolvare: *însuși* determină substantivul „directorul”, deci e **atribut adjectival**.
     :::
 
     | Greșit | Corect | De ce |

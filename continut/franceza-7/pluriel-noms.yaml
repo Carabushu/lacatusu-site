@@ -46,14 +46,19 @@ sectiuni:
   titlu: "Mets au pluriel"
   toc: Exersează
   md: |
-    :::box Exemplu rezolvat: pune la plural cuvintele din paranteză
-    *Ses (animal) préférés sont les (cheval) et les (ours).* → *Ses **animaux** préférés sont les **chevaux** et les **ours**.* (*ours* se termină în -s: rămâne la fel)
+    :::rezolvat Exemplu rezolvat: pune la plural cuvintele din paranteză
+    Pune la plural: *Ses (animal) préférés sont les (cheval) et les (ours). Les (bateau) glissent sur les (canal). Vous participez à tous ces (festival) ?*
+    - Te uiți la **ultimele litere**: -al → -aux (*animaux, chevaux, canaux*), -eau → -eaux (*bateaux*).
+    - Cuvântul terminat deja în -s rămâne la fel: *les **ours***.
+    - Verifici **excepțiile**: *festival* face ***festivals***.
+    - Pui și articolul la plural (*le → les, un → des*).
+    :::
 
-    *Les (bateau) glissent sur les (canal).* → *Les **bateaux** glissent sur les **canaux**.*
-
-    *Vous participez à tous ces (festival) ?* → *ces **festivals*** (excepție).
-
-    Pași: 1. uită-te la **ultimele litere**; 2. verifică dacă e una dintre **excepții**; 3. pune și articolul la plural (*le → les, un → des*).
+    :::randul Rândul tău: pluralul
+    Pune la plural: *un journal* → *des ___*
+    raspuns: journaux
+    indiciu: Cuvintele în -al fac de obicei pluralul în -aux.
+    rezolvare: *journal* → ***journaux*** (-al → -aux; nu e printre excepții).
     :::
 
     Găsește intrusul, ca la test: *cadeau – manteau – télévision – bureau* → **télévision** (singurul care nu e în -eau și face pluralul cu -s).

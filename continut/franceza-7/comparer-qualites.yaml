@@ -58,10 +58,18 @@ sectiuni:
     - *Je trouve que les maths sont aussi intéressantes que la physique.*
     - *Pour moi, le jean est plus pratique que la robe, mais il est moins élégant.*
 
-    :::box Exemplu rezolvat (ca în manual)
-    Prețuri: robe 65 €, pull 78 €, jean 42 €. Completează: „Le jean est ___ cher ___ le pull.” și „Le pull est ___ cher ___ la robe.”
+    :::rezolvat Exemplu rezolvat (ca în manual)
+    Prețuri: robe 65 €, pull 78 €, jean 42 €. Completează: „*Le jean est ___ cher ___ le pull.*” și „*Le pull est ___ cher ___ la robe.*”
+    - Compari: 42 < 78, deci *Le jean est **moins** cher **que** le pull.*
+    - 78 > 65, deci *Le pull est **plus** cher **que** la robe.*
+    - Verifici acordul: *le jean* și *le pull* sunt masculine, deci *cher* rămâne fără -e.
+    :::
 
-    Rezolvare: 42 < 78, deci *Le jean est **moins** cher **que** le pull.* 78 > 65, deci *Le pull est **plus** cher **que** la robe.* Verifică acordul: *le jean* și *le pull* sunt masculine, deci *cher* rămâne fără -e.
+    :::randul Rândul tău: comparativul
+    Un tricou costă 20 €, o cămașă costă 20 €. Completează: *Le tee-shirt est ___ cher que la chemise.*
+    raspuns: aussi
+    indiciu: Prețurile sunt egale: comparativul de egalitate.
+    rezolvare: Prețuri egale → ***aussi** cher que* (la fel de scump ca).
     :::
 
     :::ro La fel ca în română

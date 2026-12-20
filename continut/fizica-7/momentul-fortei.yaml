@@ -62,12 +62,19 @@ sectiuni:
 
     [[lab usa3d]]
 
-    :::box Exemplu rezolvat: bara orizontală
+    :::rezolvat Exemplu rezolvat: bara orizontală
     O bară lungă de **2 m** se poate roti în jurul capătului O. La celălalt capăt acționează o forță de **100 N**, **perpendiculară** pe bară.
-
-    Brațul este chiar lungimea barei: b = 2 m. **M = F · b = 100 N · 2 m = 200 N · m**.
+    - Forța e perpendiculară pe bară, deci brațul este chiar lungimea barei: **b = 2 m**.
+    - **M = F · b = 100 N · 2 m = 200 N · m**.
 
     Dacă aceeași forță ar face un unghi cu perpendiculara pe bară, brațul ar fi mai mic decât 2 m (manualul calculează b ≈ 1,73 m pentru un unghi de 30°), deci și momentul ar fi mai mic: aproximativ 173 N · m. **Momentul este maxim când forța este perpendiculară pe bară.**
+    :::
+
+    :::randul Rândul tău: cheia fixă
+    Strângi un șurub cu o cheie lungă de **0,25 m**, apăsând la capătul ei cu **40 N**, perpendicular pe cheie. Cât este momentul forței?
+    raspuns: 10 | N · m
+    indiciu: M = F · b, iar brațul e distanța de la șurub la mână, măsurată perpendicular pe forță.
+    rezolvare: M = 40 N · 0,25 m = **10 N · m**.
     :::
 
     [[lab brat]]

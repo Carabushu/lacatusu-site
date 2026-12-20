@@ -78,12 +78,18 @@ sectiuni:
 
     Exemple: un corp atârnat de un resort (greutatea în jos, forța elastică în sus); o carte pe masă (greutatea în jos, normala în sus); două echipe egale la „trasul frânghiei”.
 
-    :::box Problemă rezolvată: resortul
+    :::rezolvat Problemă rezolvată: resortul
     Un resort cu constanta elastică **k = 200 N/m** are, nedeformat, lungimea de **30 cm**. Agăți de el un corp cu masa de **2 kg** (g = 10 N/kg). Cât devine lungimea resortului?
+    - La echilibru, forța elastică anulează greutatea: **k · Δℓ = m · g**.
+    - Δℓ = m · g / k = 2 · 10 / 200 = **0,1 m = 10 cm**.
+    - Lungimea finală: 30 cm + 10 cm = **40 cm**.
+    :::
 
-    La echilibru, forța elastică anulează greutatea: **k · Δℓ = m · g**, deci Δℓ = 2 · 10 / 200 = **0,1 m = 10 cm**.
-
-    Lungimea finală: 30 cm + 10 cm = **40 cm**.
+    :::randul Rândul tău: alt resort
+    Un resort cu **k = 100 N/m** ține în echilibru un corp de **0,5 kg** (g = 10 N/kg). Cu câți centimetri se alungește?
+    raspuns: 5 | cm
+    indiciu: k · Δℓ = m · g; rezultatul iese în metri, apoi îl transformi în centimetri.
+    rezolvare: Δℓ = 0,5 · 10 / 100 = 0,05 m = **5 cm**.
     :::
 
     [[mini]]

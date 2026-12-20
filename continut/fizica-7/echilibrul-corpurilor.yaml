@@ -51,12 +51,18 @@ sectiuni:
     → **b)** Fără frecări, lucrul mecanic util este egal cu cel consumat.
     :::
 
-    :::box Exemplu rezolvat: problemă combinată
-    Un muncitor ridică uniform o ladă de **60 kg** cu un **scripete mobil** cu randamentul de **75%** (g = 10 N/kg). Cu ce forță trage?
+    :::rezolvat Exemplu rezolvat: problemă combinată
+    Un muncitor ridică uniform o ladă de **60 kg** cu un **scripete mobil** cu randamentul de **75%** (g = 10 N/kg). Cu ce forță trage? Apoi ridică aceeași ladă cu o **rangă** cu brațele de **1,5 m** (al lui) și **0,5 m** (al lăzii). Ce forță îi trebuie acum?
+    - Greutatea lăzii: R = m · g = 60 · 10 = **600 N**.
+    - Scripetele mobil: η = R / (2 · Fa) → Fa = R / (2 · η) = 600 / (2 · 0,75) = 600 / 1,5 = **400 N**. Un scripete ideal ar fi cerut doar 300 N; diferența de 100 N învinge frecările.
+    - Ranga (pârghie de genul I, fără frecări): Fa = R · bR / bF = 600 · 0,5 / 1,5 = **200 N**.
+    :::
 
-    η = R / (2 · Fa) → Fa = R / (2 · η) = 600 / (2 · 0,75) = 600 / 1,5 = **400 N**. Un scripete ideal ar fi cerut doar 300 N; diferența de 100 N învinge frecările.
-
-    Apoi ridică aceeași ladă cu o **rangă** (pârghie de genul I) cu brațele de **1,5 m** (al lui) și **0,5 m** (al lăzii). Fa = R · bR / bF = 600 · 0,5 / 1,5 = **200 N** (dacă neglijăm frecările).
+    :::randul Rândul tău: scripetele mobil ideal
+    Cu un scripete mobil ideal (fără frecări) ridici uniform un corp cu greutatea de **500 N**. Cu ce forță tragi?
+    raspuns: 250 | N
+    indiciu: Scripetele mobil ideal împarte greutatea la cele două ramuri ale firului.
+    rezolvare: F = G / 2 = 500 / 2 = **250 N**.
     :::
 
     [[lab forte]]

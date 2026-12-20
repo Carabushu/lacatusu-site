@@ -92,14 +92,18 @@ sectiuni:
 
     Atenție: Na⁺ și Ne au același înveliș, dar **nuclee diferite** (11 protoni, respectiv 10). Na⁺ e tot sodiu, nu „a devenit neon”.
 
-    :::box Exemplu rezolvat
+    :::rezolvat Exemplu rezolvat
     **Problema:** Reprezintă ionizarea atomilor de potasiu (Z = 19) și calciu (Z = 20). Cu ce gaz nobil sunt izoelectronici ionii?
+    - **Potasiul:** K 2, L 8, M 8, N 1 → cedează 1 electron: **K· → K⁺ + e⁻**. K⁺ are 18 electroni.
+    - **Calciul:** K 2, L 8, M 8, N 2 → cedează 2 electroni: **·Ca· → Ca²⁺ + 2e⁻**. Ca²⁺ are 18 electroni.
+    - Amândoi au 18 electroni, deci sunt **izoelectronici cu argonul** (Z = 18) și între ei.
+    :::
 
-    **Potasiul:** K 2, L 8, M 8, N 1 → cedează 1 electron: **K· → K⁺ + e⁻**. K⁺ are 18 electroni.
-
-    **Calciul:** K 2, L 8, M 8, N 2 → cedează 2 electroni: **·Ca· → Ca²⁺ + 2e⁻**. Ca²⁺ are 18 electroni.
-
-    Amândoi sunt **izoelectronici cu argonul** (Z = 18), deci și între ei.
+    :::randul Rândul tău: ionul de magneziu
+    Magneziul are Z = 12. Câți electroni are ionul Mg²⁺?
+    raspuns: 10 | electroni
+    indiciu: Atomul neutru are tot atâția electroni cât protoni. Sarcina 2+ înseamnă că a cedat 2 electroni.
+    rezolvare: Atomul Mg are 12 electroni (K 2, L 8, M 2). Cedează cei 2 de pe stratul M: Mg²⁺ are 12 − 2 = **10 electroni**, ca neonul.
     :::
 
     <details><summary>Încearcă singur: aluminiul (Z = 13). Vezi rezolvarea</summary><p>K 2, L 8, M 3 → cedează 3 electroni: <b>Al → Al³⁺ + 3e⁻</b>. Al³⁺ are 10 electroni, ca neonul, deci e izoelectronic cu Ne (și cu Na⁺, Mg²⁺).</p></details>

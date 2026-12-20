@@ -48,10 +48,18 @@ sectiuni:
 
     **Reciproca:** dacă un patrulater are **trei unghiuri drepte**, el este dreptunghi. Al patrulea unghi are 360° − 270° = 90°, deci unghiurile opuse sunt egale (paralelogram), iar unul e drept.
 
-    :::box Exemplu rezolvat
+    :::rezolvat Exemplu rezolvat
     În △ABC, dreptunghic în A, M este mijlocul ipotenuzei BC, MN ⊥ AB (N ∈ AB) și MP ⊥ AC (P ∈ AC). Arată că NP = AM.
+    - Patrulaterul ANMP are ∢A = 90°, ∢ANM = 90° și ∢APM = 90°.
+    - Un patrulater cu trei unghiuri drepte este **dreptunghi**.
+    - Diagonalele unui dreptunghi sunt egale (vezi mai jos), deci **NP = AM**.
+    :::
 
-    **Rezolvare.** Patrulaterul ANMP are ∢A = 90°, ∢ANM = 90° și ∢APM = 90°: trei unghiuri drepte, deci este **dreptunghi**. Diagonalele unui dreptunghi sunt egale (vezi mai jos), deci **NP = AM**.
+    :::randul Rândul tău: jumătate de diagonală
+    În dreptunghiul ABCD, diagonala AC are **14 cm**, iar O este punctul de intersecție al diagonalelor. Cât are OB?
+    raspuns: 7 | cm
+    indiciu: Diagonalele dreptunghiului sunt egale și se înjumătățesc.
+    rezolvare: BD = AC = 14 cm, iar O e mijlocul lui BD, deci OB = 14 : 2 = **7 cm**.
     :::
 
     [[mini]]

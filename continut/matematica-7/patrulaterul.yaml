@@ -72,13 +72,18 @@ sectiuni:
   md: |
     Evaluarea unității din manual are întrebări **cu variante** (alegi răspunsul corect), **adevărat/fals**, **asocieri** (formula cu figura), **completări** cu numere și **probleme** cu rezolvare completă. Testele de pe site au aceeași structură: I. alegere (4 × 0,75 p), II. adevărat/fals (3 × 0,5 p), III. completare (1,5 p), IV. asociere (1,5 p), V. aplicație (1,5 p) și 1 punct din oficiu.
 
-    :::box Exemplu rezolvat: arie dintr-un pătrat
+    :::rezolvat Exemplu rezolvat: arie dintr-un pătrat
     Pătratul ABCD are AB = 10 cm, iar M și P sunt mijloacele laturilor DC și BC. a) Află aria triunghiului ADM. b) Află aria patrulaterului AMPB.
-
-    **Rezolvare.**
-
     - a) △ADM e dreptunghic în D, cu catetele AD = 10 cm și DM = 5 cm: A(ADM) = 10 · 5 : 2 = **25 cm²**.
-    - b) A(AMPB) = A(ABCD) − A(ADM) − A(MCP). △MCP e dreptunghic în C, cu catetele de 5 cm: A(MCP) = 5 · 5 : 2 = 12,5 cm². Deci A(AMPB) = 100 − 25 − 12,5 = **62,5 cm²**.
+    - b) △MCP e dreptunghic în C, cu catetele de 5 cm: A(MCP) = 5 · 5 : 2 = 12,5 cm².
+    - A(AMPB) = A(ABCD) − A(ADM) − A(MCP) = 100 − 25 − 12,5 = **62,5 cm²**.
+    :::
+
+    :::randul Rândul tău: aria dreptunghiului
+    Un dreptunghi are laturile de **8 cm** și **5 cm**. Ce arie are?
+    raspuns: 40 | cm²
+    indiciu: Aria dreptunghiului = lungimea · lățimea.
+    rezolvare: A = 8 · 5 = **40 cm²**.
     :::
 
     :::box Exemplu rezolvat: trapez cu un paralelogram ascuns

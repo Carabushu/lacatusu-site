@@ -11,7 +11,8 @@
       neatins aproape 2 secunde primește o etichetă („👆 Alege un răspuns”, „↔ Trage cursorul” …) și pulsează de câteva ori.
       Prima atingere în grup îl oprește de tot. La „mișcare redusă” eticheta apare fără pulsare.
    7. exemplele rezolvate pas cu pas (.rez, din :::rezolvat): pașii apar pe rând, la apăsare, sau toți cu „Arată tot”;
-      „Rândul tău” (.randul, din :::randul): elevul scrie răspunsul (număr cu virgulă sau text, ex. Na2S = Na₂S)
+      „Rândul tău” (.randul, din :::randul): elevul scrie răspunsul (număr cu virgulă sau text, ex. Na2S = Na₂S;
+      la cuvinte nu contează literele mari, punctuația și, cu o notă, diacriticele; mai multe răspunsuri bune: „a / b”)
       și îl verifică pe loc; după o greșeală e îndemnat spre indiciu, după două poate vedea rezolvarea.
    Funcționează și cu desenele redesenate de laboratoare (le urmărește cu MutationObserver). */
 {
@@ -248,6 +249,11 @@ document.querySelectorAll('.rez').forEach(box => {
 });
 {
 const norm = s => s.normalize('NFKC').replace(/\s+/g, '');
+// cuvinte: fără majuscule, semne de punctuație și spații în plus; ş/ţ cu sedilă = ș/ț; ’ = '
+const cuvant = s => s.normalize('NFC').toLowerCase().replace(/[ş]/g, 'ș').replace(/[ţ]/g, 'ț').replace(/[’`´]/g, "'")
+  .replace(/[.,;:!?„”"«»()]/g, ' ').replace(/\s+/g, ' ').trim();
+const faraDiacritice = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+const eFormula = a => !/\s/.test(a) && (/\d/.test(a) || /\p{Lu}.*\p{Lu}/u.test(a));  // Na2S, NaCl: literele mari contează
 const numar = s => {
   let t = s.trim().replace(/\s+/g, '');
   if (/^-?\d{1,3}(\.\d{3})+$/.test(t)) t = t.replace(/\./g, '');  // 5.000 = cinci mii
@@ -264,18 +270,27 @@ document.querySelectorAll('.randul').forEach(box => {
   const spune = (t, cls) => { fb.textContent = t; fb.className = 'r-fb ' + cls; };
   const verifica = () => {
     if (box.classList.contains('bine') || !inp.value.trim()) return;
-    let bine, aproape = false;
+    let bine = false, aproape = false, diacritice = '';
     if (eNum) {
       const v = numar(inp.value), a = numar(ok);
       if (isNaN(v)) { spune('Scrie doar numărul (cu virgulă, dacă e nevoie), fără unitate.', 'gresit'); return; }
-      bine = Math.abs(v - a) <= (box.dataset.tol ? +box.dataset.tol : Math.max(1e-9, Math.abs(a) * 0.005));
+      bine = Math.abs(v - a) <= (box.dataset.tol ? +box.dataset.tol : 1e-9);
     } else {
-      bine = norm(inp.value) === norm(ok);
-      aproape = !bine && norm(inp.value).toLowerCase() === norm(ok).toLowerCase();
+      // mai multe răspunsuri bune, despărțite de „ / ”
+      for (const a of ok.split(' / ')) {
+        if (eFormula(a)) {
+          if (norm(inp.value) === norm(a)) { bine = true; break; }
+          if (norm(inp.value).toLowerCase() === norm(a).toLowerCase()) aproape = true;
+        } else {
+          if (cuvant(inp.value) === cuvant(a)) { bine = true; break; }
+          if (faraDiacritice(cuvant(inp.value)) === faraDiacritice(cuvant(a))) { bine = true; diacritice = a; break; }
+        }
+      }
+      if (bine) aproape = false;
     }
     if (bine) {
       box.classList.add('bine', 'deschis'); inp.readOnly = true; btn.disabled = true;
-      spune('Corect! ✓ Uite și rezolvarea, ca să verifici drumul.', 'bine');
+      spune(diacritice ? `Corect! ✓ Cu diacritice se scrie: ${diacritice}.` : 'Corect! ✓ Uite și rezolvarea, ca să verifici drumul.', 'bine');
       if (rez) rez.open = true;
       if (ind) ind.classList.remove('cheama');
       return;

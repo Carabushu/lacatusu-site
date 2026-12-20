@@ -112,14 +112,18 @@ sectiuni:
   md: |
     Uneori testul îți cere câți electroni au fost acceptați de o anumită masă de atomi. Folosești ce ai învățat la **mol** (Unitatea 3): 1 mol de atomi are masa atomică în grame și conține **6,022 · 10²³** atomi.
 
-    :::box Exemplu rezolvat (ca în manual, cu alte numere)
+    :::rezolvat Exemplu rezolvat (ca în manual, cu alte numere)
     **Problema:** Iodul (I = 127) este un halogen. a) Reprezintă ionizarea atomului de iod. b) Câți electroni acceptă 25,4 mg de atomi de iod?
+    - **a)** Halogen → 7 electroni de valență → acceptă 1: **I + e⁻ → I⁻**.
+    - **b)** 1 mmol de iod = 127 mg. Deci 25,4 mg / 127 mg = **0,2 mmol** = 0,0002 mol de atomi.
+    - Fiecare atom acceptă 1 electron, deci numărul de electroni = numărul de atomi: 0,0002 · 6,022 · 10²³ = **1,2044 · 10²⁰ electroni**.
+    :::
 
-    **a)** Halogen → 7 electroni de valență → acceptă 1: **I + e⁻ → I⁻**.
-
-    **b)** 1 mmol de iod = 127 mg. Deci 25,4 mg / 127 mg = **0,2 mmol** = 0,0002 mol de atomi.
-
-    Fiecare atom acceptă 1 electron, deci numărul de electroni = numărul de atomi: 0,0002 · 6,022 · 10²³ = **1,2044 · 10²⁰ electroni**.
+    :::randul Rândul tău: ionul de sulf
+    Sulful are Z = 16. Câți electroni acceptă un atom de sulf ca să devină ion?
+    raspuns: 2 | electroni
+    indiciu: Repartizează cei 16 electroni pe straturi. Câți îi lipsesc ultimului strat până la 8?
+    rezolvare: Sulful: K 2, L 8, M 6. Îi lipsesc 8 − 6 = **2 electroni**: S + 2e⁻ → S²⁻.
     :::
 
     :::box Găsește greșeala

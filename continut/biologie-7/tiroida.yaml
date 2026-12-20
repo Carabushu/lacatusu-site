@@ -56,10 +56,18 @@ sectiuni:
 
     [[lab termostat]]
 
-    :::box Exemplu rezolvat (ca la test)
+    :::rezolvat Exemplu rezolvat (ca la test)
     **Cerința:** Selectează manifestările deficitului de hormoni tiroidieni la adult: creștere în greutate, gușă, senzație de frig, iritabilitate, căderea părului, ritm cardiac crescut, ochi proeminenți, ritm cardiac scăzut.
+    - Deficitul de hormoni tiroidieni **încetinește metabolismul**.
+    - Se potrivesc: **creștere în greutate, gușă, senzație de frig, căderea părului, ritm cardiac scăzut**.
+    - Iritabilitatea, ritmul cardiac crescut și ochii proeminenți sunt semne ale **excesului** (Basedow–Graves).
+    :::
 
-    **Rezolvare:** Deficitul încetinește metabolismul. Se potrivesc: **creștere în greutate, gușă, senzație de frig, căderea părului, ritm cardiac scăzut**. Iritabilitatea, ritmul cardiac crescut și ochii proeminenți sunt semne ale **excesului** (Basedow–Graves).
+    :::randul Rândul tău: elementul din sare
+    Ce element chimic, adăugat în sarea de bucătărie, îi trebuie tiroidei ca să-și facă hormonii?
+    raspuns: iod / iodul
+    indiciu: Lipsa lui din alimentație produce gușa endemică. Pe pachetul de sare scrie „sare iodată”.
+    rezolvare: **Iodul**; de aceea se vinde sare iodată.
     :::
 - id: iod
   titlu: "Iodul și paratiroidele"

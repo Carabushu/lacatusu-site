@@ -74,10 +74,19 @@ sectiuni:
     **Latură și înălțime** a · hₐ = b · h_b = c · h_c = 2 · A: laturile sunt invers proporționale cu înălțimile lor.
     :::
 
-    :::box Exemplu rezolvat: triunghiul dreptunghic 6–8–10
+    :::rezolvat Exemplu rezolvat: triunghiul dreptunghic 6–8–10
     În △ABC dreptunghic în A, AB = 6 cm, AC = 8 cm și BC = 10 cm. Află aria și distanța de la A la BC.
+    - Catetele sunt și bază, și înălțime: A = 6 · 8 : 2 = **24 cm²**.
+    - Aceeași arie, cu baza BC: BC · h : 2 = 24, deci h = 6 · 8 : 10 = **4,8 cm** (distanța de la A la BC).
 
-    **Rezolvare.** A = 6 · 8 : 2 = **24 cm²**. Distanța de la A la BC este înălțimea pe ipotenuză: h = 6 · 8 : 10 = **4,8 cm**. (Ipotenuza de 10 cm se poate afla cu teorema lui Pitagora, pe care o vei studia în unitatea 7: 6² + 8² = 100 = 10².)
+    (Ipotenuza de 10 cm se poate afla cu teorema lui Pitagora, pe care o vei studia în unitatea 7: 6² + 8² = 100 = 10².)
+    :::
+
+    :::randul Rândul tău: triunghiul dreptunghic
+    Un triunghi dreptunghic are catetele de **5 cm** și **12 cm**. Ce arie are?
+    raspuns: 30 | cm²
+    indiciu: La triunghiul dreptunghic, o catetă e înălțimea corespunzătoare celeilalte.
+    rezolvare: A = 5 · 12 : 2 = **30 cm²**.
     :::
 
     [[mini]]

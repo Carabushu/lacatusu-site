@@ -109,14 +109,19 @@ sectiuni:
 
     [[lab harta]]
 
-    :::box Exemplu rezolvat (ca în manual)
-    **1. Aluminiul** e în perioada 3, grupa 13. Scrie configurația.
+    :::rezolvat Exemplu rezolvat (ca în manual)
+    **1. Aluminiul** e în perioada 3, grupa 13. Scrie configurația. **2. Elementul Y** e în perioada 3 și are 8 electroni pe ultimul strat. Elementul X are Z cu o unitate mai mic. Ce sunt X și Y?
+    - **1.** Perioada 3 → **3 straturi** (K, L, M). Grupa 13 → 13 − 10 = **3 electroni** pe ultimul strat.
+    - Configurația aluminiului: **K: 2e⁻, L: 8e⁻, M: 3e⁻**, deci Z = 13.
+    - **2.** Y: K 2, L 8, M 8 → Z = 18, **argonul**, grupa 18.
+    - X: Z = 17, K 2, L 8, M 7 → **clorul**, perioada 3, grupa 17.
+    :::
 
-    Perioada 3 → **3 straturi** (K, L, M). Grupa 13 → 13 − 10 = **3 electroni** pe ultimul strat. Configurația: **K: 2e⁻, L: 8e⁻, M: 3e⁻**, deci Z = 13.
-
-    **2. Elementul Y** e în perioada 3 și are 8 electroni pe ultimul strat. Elementul X are Z cu o unitate mai mic. Ce sunt X și Y?
-
-    Y: K 2, L 8, M 8 → Z = 18, **argonul**, grupa 18. X: Z = 17, K 2, L 8, M 7 → **clorul**, perioada 3, grupa 17.
+    :::randul Rândul tău: perioada 2, grupa 15
+    Un element e în **perioada 2, grupa 15**. Ce număr atomic Z are?
+    raspuns: 7
+    indiciu: Perioada îți spune câte straturi are, iar grupa (minus 10) câți electroni are pe ultimul strat.
+    rezolvare: Perioada 2 → 2 straturi (K, L). Grupa 15 → 15 − 10 = 5 electroni pe L. K 2 + L 5 = 7, deci **Z = 7**: azotul.
     :::
 
     [[mini]]

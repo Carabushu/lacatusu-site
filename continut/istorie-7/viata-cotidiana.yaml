@@ -80,10 +80,21 @@ sectiuni:
 
     **Alexander Fleming** (1881–1955), bacteriolog scoțian, a observat **din întâmplare** că un mucegai omorâse bacteriile dintr-un vas uitat în laborator. Substanța făcută de mucegai a fost numită **penicilină**. A devenit medicament folosit pe scară largă abia în anii celui de-Al Doilea Război Mondial.
 
-    :::box Exemplu rezolvat (ca la test)
+    :::rezolvat Exemplu rezolvat (ca la test)
     **Cerința:** Pe baza unui tabel cu cheltuielile pentru sănătate în 1935 (România: 85 lei de locuitor; SUA: 250; Italia: 261), precizează un domeniu în care România era în urma altor state.
+    - Citești cifrele și compari: România cheltuia **85 lei** de locuitor, SUA **250**.
+    - Adică de aproape **trei ori mai puțin**.
+    - Răspuns: **sănătatea** (cheltuielile pentru sănătate pe locuitor).
 
-    **Rezolvare:** Citești cifrele și compari: România cheltuia de aproape trei ori mai puțin pe locuitor decât SUA. Răspuns: **sănătatea** (cheltuielile pentru sănătate pe locuitor). La test, dai răspunsul scurt și îl sprijini pe o informație din sursă.
+    La test, dai răspunsul scurt și îl sprijini pe o informație din sursă.
+    :::
+
+    :::randul Rândul tău: de câte ori mai mult
+    Italia cheltuia pentru sănătate **261 lei** pe locuitor, iar România **85 lei**. De câte ori mai mult cheltuia Italia? (rotunjit la întreg)
+    raspuns: 3 | ori
+    toleranta: 0,1
+    indiciu: Împarți suma mai mare la cea mai mică.
+    rezolvare: 261 : 85 ≈ 3,07, deci de aproape **3 ori** mai mult.
     :::
 - id: cultura
   titlu: "Cultura: artiști care sparg regulile și cultura de masă"

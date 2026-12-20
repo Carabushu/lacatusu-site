@@ -106,12 +106,18 @@ sectiuni:
 
     Poți verifica și cu o foaie: decupează cele patru colțuri ale unui patrulater și lipește-le cu vârfurile în același punct. Vor acoperi exact un „cerc întreg” de unghiuri în jurul punctului, adică 360°.
 
-    :::box Exemplu rezolvat: unghiuri direct proporționale
+    :::rezolvat Exemplu rezolvat: unghiuri direct proporționale
     Unghiurile A, B, C, D ale unui patrulater convex sunt direct proporționale cu 2, 3, 3 și 4. Află-le.
+    - Suma unghiurilor unui patrulater convex este 360°.
+    - ∢A/2 = ∢B/3 = ∢C/3 = ∢D/4 = 360°/(2 + 3 + 3 + 4) = 360°/12 = **30°**.
+    - ∢A = 2 · 30° = **60°**, ∢B = ∢C = 3 · 30° = **90°**, ∢D = 4 · 30° = **120°**. Verificare: 60 + 90 + 90 + 120 = 360. ✔
+    :::
 
-    **Rezolvare.** ∢A/2 = ∢B/3 = ∢C/3 = ∢D/4 = (∢A + ∢B + ∢C + ∢D)/(2 + 3 + 3 + 4) = 360°/12 = **30°**.
-
-    Deci ∢A = 2 · 30° = **60°**, ∢B = ∢C = 3 · 30° = **90°**, ∢D = 4 · 30° = **120°**. Verificare: 60 + 90 + 90 + 120 = 360. ✔
+    :::randul Rândul tău: al patrulea unghi
+    Trei unghiuri ale unui patrulater convex au **80°**, **95°** și **105°**. Câte grade are al patrulea?
+    raspuns: 80 | °
+    indiciu: Suma unghiurilor unui patrulater convex este 360°.
+    rezolvare: 360° − (80° + 95° + 105°) = 360° − 280° = **80°**.
     :::
 
     :::box Exemplu rezolvat: cu necunoscută

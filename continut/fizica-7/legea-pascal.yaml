@@ -61,10 +61,18 @@ sectiuni:
 
     Dar nimic nu e gratis. Volumul de lichid care pleacă din cilindrul mic ajunge în cel mare: S₁ · l₁ = S₂ · l₂. Pistonul mic coboară mult (**l₁**), pistonul mare urcă puțin (**l₂**). **Deplasările sunt invers proporționale cu forțele**: F₁ / F₂ = l₂ / l₁. Lucrul mecanic este același la ambele pistoane (dacă neglijezi frecările), exact ca la pârghie.
 
-    :::box Exemplu rezolvat: elevatorul din service
+    :::rezolvat Exemplu rezolvat: elevatorul din service
     Pistonul mic are **10 cm²**, pistonul mare **1 000 cm²**. Pe pistonul mare stă o mașină de **1 000 kg** (G = 10 000 N). Ce forță trebuie pe pistonul mic?
+    - Presiunea se transmite la fel peste tot: F₁ / S₁ = F₂ / S₂.
+    - F₁ = F₂ · S₁ / S₂ = 10 000 · 10 / 1 000 = **100 N**, cât greutatea unui corp de 10 kg.
+    - Prețul plătit: ca mașina să urce **1 cm**, pistonul mic trebuie să coboare **100 cm**; de aceea, la cric pompezi de multe ori.
+    :::
 
-    F₁ = F₂ · S₁ / S₂ = 10 000 · 10 / 1 000 = **100 N**, cât greutatea unui corp de 10 kg. Ca mașina să urce **1 cm**, pistonul mic trebuie să coboare **100 cm**; de aceea, la cric pompezi de multe ori.
+    :::randul Rândul tău: presa hidraulică
+    O presă are pistonul mic de **5 cm²** și pistonul mare de **500 cm²**. Pe cel mic apeși cu **40 N**. Ce forță apare pe pistonul mare?
+    raspuns: 4000 | N
+    indiciu: De câte ori e mai mare aria pistonului mare? De atâtea ori e mai mare și forța.
+    rezolvare: S₂ / S₁ = 500 / 5 = 100, deci F₂ = 40 · 100 = **4 000 N**.
     :::
 
     [[lab pistoane]]

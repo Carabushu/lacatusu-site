@@ -32,7 +32,7 @@ FR.spune = (text, rata) => {
   if (!areVoce || !text) return;
   try {
     speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(String(text).replace(/[«»*]/g, '').replace(/\s*\/\s*/g, ', '));
+    const u = new SpeechSynthesisUtterance(String(text).replace(/[«»*_]/g, '').replace(/\s*\/\s*/g, ', '));
     u.lang = 'fr-FR'; if (voce) u.voice = voce; u.rate = rata || 0.9;
     speechSynthesis.speak(u);
   } catch (e) {}

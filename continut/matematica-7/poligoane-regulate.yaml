@@ -95,14 +95,18 @@ sectiuni:
   titlu: "Probleme ca la test"
   toc: Probleme
   md: |
-    :::box Exemplu rezolvat: hexagonul regulat
+    :::rezolvat Exemplu rezolvat: hexagonul regulat
     Hexagonul regulat ABCDEF este înscris într-un cerc de centru O și rază 6 cm. a) Află perimetrul. b) Arată că BCEF este dreptunghi. c) Află ∢ACD, ∢ACE și ∢ACF.
-
-    **Rezolvare.**
-
-    - a) Latura = raza = 6 cm, deci **P = 36 cm**.
+    - a) Latura hexagonului regulat = raza = 6 cm, deci **P = 6 · 6 = 36 cm**.
     - b) Arcul BCDE = 3 · 60° = 180°, deci **BE este diametru**; la fel CF. Diagonalele lui BCEF sunt congruente (diametre) și se înjumătățesc (în O), deci BCEF este **dreptunghi**.
     - c) Unghiuri înscrise, fiecare jumătate din arcul prins: ∢ACD vede arcul AFED = 180°, deci **90°**; ∢ACE vede arcul AFE = 120°, deci **60°**; ∢ACF vede arcul AF = 60°, deci **30°**.
+    :::
+
+    :::randul Rândul tău: perimetrul hexagonului
+    Un hexagon regulat este înscris într-un cerc cu raza de **5 cm**. Ce perimetru are?
+    raspuns: 30 | cm
+    indiciu: La hexagonul regulat, latura este egală cu raza cercului circumscris.
+    rezolvare: Latura = 5 cm, deci P = 6 · 5 = **30 cm**.
     :::
 
     [[lab hexagon]]

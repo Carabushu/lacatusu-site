@@ -55,18 +55,21 @@ sectiuni:
   md: |
     Când spui meseria cuiva cu *il est / elle est*, **nu** pui articol: *Il est coiffeur. Elle est coiffeuse.*
 
-    :::box Exemplu rezolvat: completează cu femininul
-    *Il est cuisinier.* → *Elle est **cuisinière**.* (-ier → -ière)
+    :::rezolvat Exemplu rezolvat: completează cu femininul
+    Trece meseriile de la masculin la feminin, uitându-te la terminație.
+    - *Il est cuisinier.* → *Elle est **cuisinière**.* (-ier → -ière)
+    - *Il est serveur.* → *Elle est **serveuse**.* (-eur → -euse; există verbul *servir*)
+    - *Il est dessinateur.* → *Elle est **dessinatrice**.* (-teur → -trice); la fel *instituteur → **institutrice***.
+    - *Il est journaliste.* → *Elle est **journaliste**.* (deja în -e)
 
-    *Il est serveur.* → *Elle est **serveuse**.* (-eur → -euse; există *servir*)
+    Și invers, de la feminin la masculin: *informaticienne → **informaticien***; *rédactrice → **rédacteur***; *caissière → **caissier***.
+    :::
 
-    *Il est dessinateur.* → *Elle est **dessinatrice**.* (-teur → -trice)
-
-    *Il est instituteur.* → *Elle est **institutrice**.*
-
-    *Il est journaliste.* → *Elle est **journaliste**.* (deja în -e)
-
-    Și invers, de la feminin la masculin: *Maria est informaticienne* → *Christian est **informaticien***; *rédactrice → **rédacteur***; *caissière → **caissier***.
+    :::randul Rândul tău: femininul meseriei
+    Scrie femininul: *Il est boulanger.* → *Elle est ___.*
+    raspuns: boulangère
+    indiciu: Meseriile în -er fac femininul în -ère.
+    rezolvare: *boulanger* → ***boulangère*** (-er → -ère).
     :::
 
     :::ro Meserii venite din franceză

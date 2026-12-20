@@ -59,10 +59,18 @@ sectiuni:
 
     De ce e adevărată? Gândește-te la o bucată de apă, de forma corpului, în mijlocul unui lac. Ea stă în echilibru, deci apa din jur o împinge în sus exact cu greutatea ei. Dacă pui un corp în locul ei, apa din jur îl împinge **la fel**.
 
-    :::box Exemplu rezolvat
-    Un cub de piatră cu latura de **10 cm** este scufundat complet în apă (ρ = 1 000 kg/m³, g = 10 N/kg). Volumul lui este V = 0,1 · 0,1 · 0,1 = **0,001 m³** (1 litru).
+    :::rezolvat Exemplu rezolvat
+    Un cub de piatră cu latura de **10 cm** este scufundat complet în apă (ρ = 1 000 kg/m³, g = 10 N/kg). În aer, dinamometrul arată 25 N. Cât arată sub apă?
+    - Volumul: V = 0,1 m · 0,1 m · 0,1 m = **0,001 m³** (1 litru).
+    - Forța arhimedică: FA = ρ · V · g = 1 000 · 0,001 · 10 = **10 N**.
+    - Greutatea aparentă: Ga = G − FA = 25 − 10 = **15 N**.
+    :::
 
-    FA = ρ · V · g = 1 000 · 0,001 · 10 = **10 N**. Dacă piatra cântărește în aer 25 N, sub apă dinamometrul arată Ga = 25 − 10 = **15 N**.
+    :::randul Rândul tău: sticla scufundată
+    Un corp cu volumul de **0,002 m³** este ținut complet sub apă (ρ = 1 000 kg/m³, g = 10 N/kg). Cât este forța arhimedică?
+    raspuns: 20 | N
+    indiciu: FA = ρ(lichid) · V(scufundat) · g.
+    rezolvare: FA = 1 000 · 0,002 · 10 = **20 N**.
     :::
 
     [[lab cub]]

@@ -61,10 +61,18 @@ sectiuni:
     **Reciproca 2** dacă M ∈ AB, N ∈ AC, **MN ∥ BC și MN = BC : 2**, atunci MN este linie mijlocie.
     :::
 
-    :::box Exemplu rezolvat
+    :::rezolvat Exemplu rezolvat
     În △ABC, punctele M, P, Q sunt mijloacele laturilor AB, BC, CA. Perimetrul △ABC este 28 cm. Află perimetrul △MPQ.
+    - Fiecare latură a △MPQ este linie mijlocie, deci jumătate dintr-o latură a △ABC: MQ = BC : 2, MP = AC : 2, PQ = AB : 2.
+    - Adunând: P(MPQ) = (BC + AC + AB) : 2 = P(ABC) : 2.
+    - P(MPQ) = 28 : 2 = **14 cm**.
+    :::
 
-    **Rezolvare.** Fiecare latură a △MPQ este linie mijlocie, deci jumătate dintr-o latură a △ABC: MQ = BC : 2, MP = AC : 2, PQ = AB : 2. Adunând, P(MPQ) = P(ABC) : 2 = **14 cm**.
+    :::randul Rândul tău: linia mijlocie
+    În △ABC, M și N sunt mijloacele laturilor AB și AC, iar BC = **18 cm**. Cât are MN?
+    raspuns: 9 | cm
+    indiciu: Linia mijlocie e jumătate din latura cu care e paralelă.
+    rezolvare: MN = BC : 2 = 18 : 2 = **9 cm**.
     :::
 
     [[mini]]

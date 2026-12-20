@@ -117,14 +117,20 @@ sectiuni:
     **1 mol de atomi** cântărește **masa atomică a elementului, exprimată în grame**: 1 mol de H = 1 g; 1 mol de Fe = 56 g.
     :::
 
-    :::box Exemplu rezolvat: câți atomi are un cui?
+    :::rezolvat Exemplu rezolvat: câți atomi are un cui?
     **Problema:** Un cui de fier are 1,68 g. Câți atomi de fier conține? (Fe = 56)
-
-    **1. Câți moli?** 1 mol Fe ……… 56 g; x mol ……… 1,68 g → x = 1,68 / 56 = **0,03 mol**.
-
-    **2. Câți atomi?** 1 mol ……… 6,022 · 10²³ atomi; 0,03 mol ……… y → y = 0,03 · 6,022 · 10²³ = **1,8066 · 10²² atomi**.
+    - **Câți moli?** 1 mol Fe ……… 56 g; x mol ……… 1,68 g → x = 1,68 / 56 = **0,03 mol**.
+    - **Câți atomi?** 1 mol ……… 6,022 · 10²³ atomi; 0,03 mol ……… y → y = 0,03 · 6,022 · 10²³ = **1,8066 · 10²² atomi**.
 
     **Pe scurt:** grame → (împarți la masa atomică) → moli → (înmulțești cu Nₐ) → atomi.
+    :::
+
+    :::randul Rândul tău: masa atomică a cuprului
+    Cuprul are doi izotopi: ⁶³Cu, cu abundența **69%**, și ⁶⁵Cu, cu **31%**. Calculează masa atomică a cuprului, cu o zecimală.
+    raspuns: 63,6
+    toleranta: 0,1
+    indiciu: Ca la clor: înmulțești fiecare masă cu procentul ei împărțit la 100, apoi aduni.
+    rezolvare: mₐ = 69/100 · 63 + 31/100 · 65 = 43,47 + 20,15 = **63,62 ≈ 63,6**. E între 63 și 65, mai aproape de 63, izotopul cu procentul mai mare.
     :::
 
     <details><summary>Încearcă singur: câți atomi sunt în 4 g de sulf (S = 32)? Vezi rezolvarea</summary><p>n = 4 / 32 = 0,125 mol; atomi = 0,125 · 6,022 · 10²³ = 7,5275 · 10²² atomi.</p></details>
