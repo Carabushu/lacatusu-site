@@ -151,6 +151,39 @@ lab.querySelectorAll('.tabs:not(.nume) button').forEach(b => b.addEventListener(
 </script>
 
 
+<div class="lab" id="lab-ochi3d">
+<h3>Laborator 3D: ochiul tăiat în două</h3>
+</div>
+<script type="module">
+import { organ3d } from '../organ3d.js';
+organ3d(document.getElementById('lab-ochi3d'), {
+  glb: './modele3d/ochi.glb',
+  eticheta: 'Model 3D al unui glob ocular real, cu tunicile, cristalinul, corpul vitros și nervul optic; poate fi tăiat pe mijloc',
+  distanta: 7.5, vedere: [0.12, -0.5],
+  taie: { axa: 'x', eticheta: 'Taie ochiul pe mijloc', min: -0.9, max: 0.1, vedere: [0.1, -1.35] },
+  parti: [
+    { id: 'sclera', nume: 'sclerotica', culoare: '#f1ece2', ascunde: true, text: '<b>Tunica externă</b>: albul ochiului, opacă, tare, cu rol de <b>apărare</b>. Pe ea se prind <b>mușchii externi</b> ai ochiului.' },
+    { id: 'cornee', nume: 'corneea', culoare: '#cfe8f5', opac: 0.28, text: 'Partea din față, <b>transparentă</b>, a tunicii externe. Prin ea intră lumina; e primul mediu transparent al ochiului.' },
+    { id: 'coroida', nume: 'coroida', culoare: '#6b3d2a', ascunde: true, text: '<b>Tunica medie</b> din spate: brun-închisă, plină de <b>vase de sânge</b> care hrănesc ochiul.' },
+    { id: 'iris', nume: 'irisul și pupila', culoare: '#3f7f9e', text: 'Discul colorat din fața cristalinului. Orificiul din mijloc e <b>pupila</b>, prin care intră lumina. La lumină puternică se contractă mușchii circulari și pupila se micșorează; la întuneric, cei radiari o măresc.' },
+    { id: 'cristalin', nume: 'cristalinul', culoare: '#f6e7a0', opac: 0.8, text: 'Lentilă <b>biconvexă</b>, transparentă. Se <b>bombează</b> pentru obiecte apropiate și se <b>aplatizează</b> pentru cele îndepărtate: asta e acomodarea.' },
+    { id: 'corp-vitros', nume: 'corpul vitros', culoare: '#bfe3ee', opac: 0.35, text: '<b>Umoarea sticloasă</b>: o masă gelatinoasă, transparentă, care umple ochiul în spatele cristalinului.' },
+    { id: 'retina', nume: 'retina', culoare: '#e5826f', ascunde: true, text: '<b>Tunica internă</b>: nervoasă, cu <b>celulele fotoreceptoare</b> (conuri și bastonașe), care transformă lumina în impuls nervos. Aici se formează imaginea reală, răsturnată și mai mică.' },
+    { id: 'nerv-optic', nume: 'nervul optic', culoare: '#f3d36b', text: 'Format din <b>axonii neuronilor retinei</b>. Duce impulsul spre <b>aria vizuală</b> din lobul occipital, unde apare senzația de văz. Locul unde iese din ochi e <b>pata oarbă</b>.' },
+  ],
+  provocari: [
+    { q: 'Atinge partea care <b>hrănește ochiul</b> prin vasele ei de sânge.', ok: ['coroida'], e: 'Coroida, tunica medie, are vase de sânge care hrănesc ochiul.' },
+    { q: 'Atinge <b>tunica nervoasă</b> care conține conurile și bastonașele.', ok: ['retina'], e: 'Retina e tunica internă, cu celulele fotoreceptoare.' },
+    { q: 'Atinge <b>lentila</b> care se bombează sau se aplatizează la acomodare.', ok: ['cristalin'], e: 'Cristalinul își schimbă forma cu ajutorul mușchilor ciliari.' },
+    { q: 'Atinge discul colorat care <b>reglează mărimea pupilei</b>.', ok: ['iris'], e: 'Mușchii circulari și radiari din iris schimbă diametrul pupilei.' },
+    { q: 'Atinge partea care duce impulsul de la retină spre <b>lobul occipital</b>.', ok: ['nerv-optic'], e: 'Nervul optic duce impulsul spre aria vizuală din lobul occipital.' },
+    { q: 'Atinge <b>albul ochiului</b>, tunica de apărare pe care se prind mușchii externi.', ok: ['sclera'], e: 'Sclerotica e tunica externă, opacă și tare.' },
+  ],
+  nota: 'Trage peste model ca să-l rotești; cu cursorul tai ochiul pe mijloc și vezi straturile. Ochiul e un ochi stâng real, reconstruit din scanări; mușchii și anexele nu sunt arătate.',
+});
+</script>
+
+
 
 <h2 id="retina">Retina, ecranul viu din fundul ochiului</h2>
 <p>Retina are două feluri de <strong>celule fotoreceptoare</strong>, numite după forma lor:</p>
@@ -492,6 +525,7 @@ draw();
 <li><a href="https://en.wikipedia.org/wiki/John_Dalton">John Dalton</a> (Wikipedia): lucrarea din 1794 despre vederea culorilor; analiza din 1995 a ochiului păstrat a arătat deuteranopie.</li>
 <li><a href="https://en.wikipedia.org/wiki/Ishihara_test">Ishihara test</a> (Wikipedia): planșa cu 74, citită 21 de persoanele cu daltonism roșu-verde.</li>
 <li><a href="https://en.wikipedia.org/wiki/Solar_eclipse_of_August_11,_1999">Solar eclipse of August 11, 1999</a> (Wikipedia): maximul eclipsei lângă Râmnicu Vâlcea (Ocnele Mari), totalitate 2 min 23 s; 14 cazuri de leziuni oculare raportate în Marea Britanie.</li>
+<li><a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html">BodyParts3D</a> (© The Database Center for Life Science, licență CC BY 4.0): sursa modelului 3D al ochiului; piesele au fost alese, simplificate și colorate de noi.</li>
 </ul>
 </article>
 
