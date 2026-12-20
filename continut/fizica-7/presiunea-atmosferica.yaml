@@ -101,6 +101,10 @@ sectiuni:
 
     Presiunea se schimbă și cu **vremea**. În general, o presiune care **scade** anunță vânt și ploaie, iar una care **crește** anunță vreme mai bună. Pentru prognoză contează mai mult **tendința** (crește sau scade) decât valoarea însăși.
 
+    Urcă și tu, cu un barometru cu mercur în rucsac:
+
+    [[lab munte]]
+
     :::ro Vârful Omu
     Stația meteorologică de pe **Vârful Omu** din Munții Bucegi se află la **2 504 m**. La această altitudine, după modelul atmosferei standard folosit de meteorologi, presiunea medie este de aproximativ **75 kPa** (750 hPa), adică doar trei sferturi din presiunea de la malul mării. Un barometru cu mercur ar arăta acolo în jur de **560 mm**.
     :::
@@ -163,6 +167,7 @@ surse:
 - "[Omu Peak](https://en.wikipedia.org/wiki/Omu_Peak) (Wikipedia): stația meteorologică de la 2 504 m. Presiunea de acolo este calculată cu formula atmosferei standard ([Barometric formula](https://en.wikipedia.org/wiki/Barometric_formula))."
 - "[Reinhold Messner](https://en.wikipedia.org/wiki/Reinhold_Messner) (Wikipedia): prima urcare pe Everest fără oxigen suplimentar, cu Peter Habeler, 8 mai 1978."
 - "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+- "[Barometric formula](https://en.wikipedia.org/wiki/Barometric_formula) (Wikipedia): formula atmosferei standard folosită în laboratorul „urcă pe munte”. Altitudinile: [Puy de Dôme](https://en.wikipedia.org/wiki/Puy_de_D%C3%B4me) 1 465 m, [Mont Blanc](https://en.wikipedia.org/wiki/Mont_Blanc) ≈ 4 800 m."
 linkuri_subsol:
 - [presiunea.html, "Lecția anterioară: Presiunea. Presiunea hidrostatică"]
 - [legea-pascal.html, "Lecția următoare: Legea lui Pascal"]

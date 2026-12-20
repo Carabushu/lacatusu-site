@@ -263,6 +263,88 @@ Pasi.porneste(document.getElementById('anim-media'), {
 }
 </script>
 
+<p>Încearcă și invers: mută procentele și urmărește unde ajunge media.</p>
+<div class="lab" id="lab-balanta-iz">
+<h3>Laborator: balanța masei atomice</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="grid">
+<svg viewBox="0 0 320 250" role="img" aria-label="O riglă între numerele de masă ale celor doi izotopi; un ac arată masa atomică medie"></svg>
+<div>
+<div class="tabs el"><button data-e="Cl" aria-pressed="true">Clor</button><button data-e="B" aria-pressed="false">Bor</button></div>
+<label class="b-lab"><span class="b-txt"></span><input type="range" min="0" max="100" step="1" style="width:100%"></label>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Calculul folosește numerele de masă (35 și 37, 10 și 11), ca la clasă. Abundențele din natură sunt valorile IUPAC rotunjite: ³⁵Cl 75,8%, ³⁷Cl 24,2%; ¹⁰B 19,9%, ¹¹B 80,1%.</p>
+</div>
+<style>
+#lab-balanta-iz .b-lab{display:block;margin:6px 0 10px;font-size:15px}
+#lab-balanta-iz .b-txt{display:block;margin-bottom:4px}
+</style>
+<script>
+{
+const lab = document.getElementById('lab-balanta-iz'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), rng = lab.querySelector('input');
+const EL = {Cl: {nume: 'clor', Z: 17, A: [35, 37], nat: 75.8}, B: {nume: 'bor', Z: 5, A: [10, 11], nat: 19.9}};
+const sup = n => String(n).split('').map(c => '⁰¹²³⁴⁵⁶⁷⁸⁹'[c]).join('');
+const f = (x, d = 2) => x.toFixed(d).replace('.', ',');
+let e = 'Cl', a = 75.8, joc = null;
+const X0 = 50, X1 = 270, xm = m => { const [A1, A2] = EL[e].A; return X0 + (m - A1) / (A2 - A1) * (X1 - X0); };
+function desen() {
+  const el = EL[e], [A1, A2] = el.A, m = a / 100 * A1 + (100 - a) / 100 * A2;
+  const r1 = 8 + a / 4, r2 = 8 + (100 - a) / 4, s = el.nume === 'clor' ? 'Cl' : 'B';
+  const tinta = joc ? `<g><line x1="${xm(joc.m)}" y1="96" x2="${xm(joc.m)}" y2="150" stroke="#2f7d32" stroke-width="2.5" stroke-dasharray="5 4"/><text x="${xm(joc.m)}" y="166" text-anchor="middle" font-size="14" fill="#2f7d32">ținta: ${f(joc.m)}</text></g>` :
+    `<g><line x1="${xm(el.nat / 100 * A1 + (100 - el.nat) / 100 * A2)}" y1="104" x2="${xm(el.nat / 100 * A1 + (100 - el.nat) / 100 * A2)}" y2="146" stroke="#2f7d32" stroke-width="2" stroke-dasharray="4 4"/><text x="${xm(el.nat / 100 * A1 + (100 - el.nat) / 100 * A2)}" y="164" text-anchor="middle" font-size="13" fill="#2f7d32">în natură</text></g>`;
+  svg.innerHTML = `<g font-size="15" fill="currentColor" text-anchor="middle">
+  <line x1="${X0}" y1="125" x2="${X1}" y2="125" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="${X0}" cy="${125 - r1 - 3}" r="${r1}" fill="#0b4f8a" opacity=".85"/><circle cx="${X1}" cy="${125 - r2 - 3}" r="${r2}" fill="#6fa8dc" opacity=".9"/>
+  <text x="${X0}" y="150">${sup(A1)}${s}</text><text x="${X1}" y="150">${sup(A2)}${s}</text>
+  <text x="${X0}" y="170" font-size="13">${f(a, 0)}%</text><text x="${X1}" y="170" font-size="13">${f(100 - a, 0)}%</text>
+  ${tinta}
+  <polygon points="${xm(m) - 11},196 ${xm(m) + 11},196 ${xm(m)},176" fill="#c1121f"/>
+  <text x="${xm(m)}" y="220" font-weight="700" fill="#c1121f" font-size="17">${f(m)}</text>
+  <text x="160" y="244" font-size="13">masa atomică medie (u.a.m.)</text></g>`;
+  lab.querySelector('.b-txt').innerHTML = `Câți la sută din atomi sunt <b>${sup(A1)}${s}</b>? <b>${f(a, 0)}%</b>`;
+  return m;
+}
+function arata() {
+  const el = EL[e], [A1, A2] = el.A, m = desen();
+  const s = e;
+  out.innerHTML = `m = ${f(a, 0)}/100 · ${A1} + ${f(100 - a, 0)}/100 · ${A2} = <b>${f(m)} u.a.m.</b><br>` +
+    (a > 50 ? `Acul stă mai aproape de ${A1}: izotopul ${sup(A1)}${s} e mai des întâlnit.` : a < 50 ? `Acul stă mai aproape de ${A2}: izotopul ${sup(A2)}${s} e mai des întâlnit.` : 'La 50% – 50%, acul stă fix la mijloc.') +
+    (Math.abs(a - el.nat) < 0.6 ? ` <b>Acesta e amestecul din natură:</b> de aceea masa atomică a ${el.nume}ului e ${e === 'Cl' ? '35,5' : '10,8'}.` : '');
+}
+rng.addEventListener('input', () => { a = +rng.value; joc ? verifica() : arata(); });
+lab.querySelectorAll('[data-e]').forEach(b => b.addEventListener('click', () => {
+  e = b.dataset.e; a = Math.round(EL[e].nat); rng.value = a;
+  lab.querySelectorAll('[data-e]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  joc ? (joc = null, start()) : arata();
+}));
+// Provocare: ajunge la ținta dată mutând procentul
+let runda = 0, gata = 0;
+function start() {
+  if (runda >= 3) { joc = null; out.innerHTML = `<b>Gata: ai nimerit ${gata} din 3 ținte.</b> Apasă din nou „Provocare” pentru altele.`; desen(); return; }
+  const [A1, A2] = EL[e].A, p = [10, 20, 30, 40, 60, 70, 80, 90][Math.floor(Math.random() * 8)];
+  joc = {p, m: p / 100 * A1 + (100 - p) / 100 * A2};
+  a = 50; rng.value = 50; desen();
+  out.innerHTML = `<b>Ținta ${runda + 1} din 3:</b> un amestec de izotopi are masa medie <b>${f(joc.m)}</b>. Mută cursorul până când acul ajunge pe linia verde.<div class="fb"></div>`;
+}
+function verifica() {
+  const m = desen(), fb = out.querySelector('.fb');
+  if (fb && !joc.gata && a === joc.p) {
+    const [A1, A2] = EL[e].A;
+    fb.innerHTML = `<span style="color:var(--good)">✔ Nimerit:</span> ${joc.p}% ${sup(A1)}${e} și ${100 - joc.p}% ${sup(A2)}${e}. Verificare: ${joc.p}/100 · ${A1} + ${100 - joc.p}/100 · ${A2} = ${f(m)}.`;
+    gata++; runda++; const j = joc; joc = {...j, gata: true};
+    setTimeout(() => { if (joc && joc.gata) start(); }, 2600);
+  } else if (fb && !joc.gata) fb.innerHTML = m > joc.m ? 'Acul e prea la dreapta: pune mai mulți atomi ușori.' : 'Acul e prea la stânga: pune mai mulți atomi grei.';
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (b.dataset.m === 'joc') { runda = 0; gata = 0; start(); } else { joc = null; a = Math.round(EL[e].nat); rng.value = a; arata(); }
+}));
+a = 76; rng.value = 76; arata();
+}
+</script>
+
 
 <div class="mini" data-at="masa"></div>
 
@@ -314,6 +396,7 @@ Pasi.porneste(document.getElementById('anim-media'), {
 <li><a href="https://www.capital.ro/nuclearelectrica-preia-uzina-de-apa-grea-severin-acum-in-faliment-va-fi-necesara-pentru-reactoarele-3-si-4.html">Nuclearelectrica preia Uzina de Apă Grea Severin</a> (Capital): producție 1987–2015, una dintre cele mai mari capacități din lume.</li>
 <li><a href="https://www.bipm.org/documents/20126/41489679/SI-App2-mole.pdf">SI Brochure, Appendix 2: the mole</a> (BIPM): definiția molului din 2019.</li>
 <li>Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice.</li>
+<li><a href="https://www.ciaaw.org/isotopic-abundances.htm">Isotopic Abundances</a> (CIAAW, IUPAC): abundențele izotopilor clorului și borului.</li>
 </ul>
 </article>
 
