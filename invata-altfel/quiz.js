@@ -75,6 +75,7 @@ function render(el, items, opts = {}) {
     n++; if (ok) good++;
     const sc = el.querySelector('.score');
     if (sc) sc.textContent = `Ai răspuns la ${n} din ${items.length}. Corecte: ${good}.` + (n === items.length ? (good === n ? ' Excelent!' : ' Întrebările greșite revin mâine la „Exersează”.') : '');
+    if (opts.score && n === items.length) document.dispatchEvent(new CustomEvent('quiz-final', {detail: {good, total: n}}));
   };
 }
 
