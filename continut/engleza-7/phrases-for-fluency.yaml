@@ -1,0 +1,145 @@
+slug: phrases-for-fluency
+titlu: "Photostory and Developing speaking: Phrases for fluency, WordWise (just)"
+eticheta: "Limba engleză · Unitatea 5 · Lecția 8 din 12"
+intrebare: "Cum vorbești mai natural în engleză: cu „Let's face it”, „I don't think so”, „Know what?” și cu cuvântul mic „just”, care are trei sensuri?"
+intro: "Rubricile *Photostory*, *Developing speaking* și *WordWise*: un dialog scurt (scris de noi, cu personaje inventate) cu **șase expresii pentru fluență** (*that sort of thing, Let's face it, I don't think so, and that's that, Are you sure?, Know what?*) și cele **trei sensuri ale lui *just*** (*doar, de curând, chiar*). Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 25 de minute
+descriere: "Expresii pentru fluență în engleză, clasa a VII-a: Let's face it, I don't think so, Know what?, that sort of thing și sensurile lui just (doar, de curând, chiar), cu dialog și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: două baloane de dialog, unul cu semn de întrebare și unul cu semn de exclamare"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M50 90h170q20 0 20 20v70q0 20-20 20H120l-36 32v-32H70q-20 0-20-20v-70q0-20 0-20z" fill="#b4530a"/><text x="145" y="168" font-size="70" text-anchor="middle" fill="#fff" font-weight="700" font-family="Georgia,serif">?</text><path d="M180 230h170q20 0 20 20v70q0 20-20 20h-14v32l-36-32H180q-20 0-20-20v-70q0-20 20-20z" fill="#f0a05a"/><text x="270" y="308" font-size="70" text-anchor="middle" fill="#fff" font-weight="700" font-family="Georgia,serif">!</text></svg>
+ghiceste:
+  intrebare: "Prietenul tău te întreabă ceva și tu nu ești de acord. Care e răspunsul politicos și scurt?"
+  variante: "a) I don't think so. · b) No, you are stupid. · c) Never!"
+  raspuns: |
+    **a)** *I don't think so* = „nu cred”. E un mod politicos de a spune că nu ești de acord, fără să fii nepoliticos.
+sectiuni:
+- id: dialog
+  titlu: "Dialogul"
+  toc: Dialog
+  md: |
+    În manual, în *Photostory* patru prieteni discută cine ar trebui să deschidă un loc nou din oraș. Noi am scris alt dialog, pe aceeași idee. Cu un ton relaxat, vorbitorii folosesc **expresii de fluență**.
+
+    > **SAM:** *They're opening a new library in the park on Saturday.*
+    >
+    > **ZOE:** *Great! Who's going to cut the ribbon?*
+    >
+    > **DAN:** *The mayor, probably. She always opens libraries, parks, **that sort of thing**.*
+    >
+    > **ELLA:** ***Let's face it**, that's boring. Why not someone more fun?*
+    >
+    > **SAM:** *Like who? A famous singer?*
+    >
+    > **DAN:** *No, **I don't think so**. Singers don't come to our town.*
+    >
+    > **ZOE:** *The mayor opens it, **and that's that**.*
+    >
+    > **ELLA:** ***Are you sure?** **Know what?** I've just thought of someone perfect.*
+
+    **Developing speaking:** în pereche, spuneți ce credeți că se întâmplă mai departe (*We think they go and talk to …*). Folosește **we think** + verbul la prezent: *We think Ella's idea is great.*
+
+    [[lab expresii]]
+
+    [[mini]]
+- id: expresii
+  titlu: "Șase expresii pentru fluență"
+  toc: Expresii
+  md: |
+    Rubrica *Phrases for fluency* cere să găsești expresiile în dialog și să spui ce înseamnă în română:
+
+    :::cards
+    **… that sort of thing** = „și altele de felul ăsta”, „așa ceva”: *She opens parks, libraries, that sort of thing.*
+    **Let's face it, …** = „hai să fim sinceri, …”: *Let's face it, I'm no good at computer games.*
+    **I don't think so.** = „nu cred”: răspuns politicos când nu ești de acord.
+    **… and that's that.** = „și gata”, „punct”: *The mayor opens it, and that's that.*
+    **Are you sure?** = „ești sigur?”: ceri o confirmare.
+    **Know what?** = „știi ceva?”: atragi atenția înainte să spui o idee.
+    :::
+
+    :::test
+    La test completezi un dialog cu aceste expresii, ca în manual (*Complete the conversations with the expressions*). Potrivește **sensul**: *No, I don't think so* răspunde la o propunere; *Are you sure?* pune la îndoială ceva; *Let's face it* introduce o părere sinceră.
+    ---
+    Aceste expresii sună **natural** în vorbire, dar nu se folosesc în texte foarte formale (de exemplu într-o scrisoare oficială). Așa cum în română nu scrii „păi, să fim serioși” într-o cerere, în engleză *Let's face it* rămâne pentru conversație.
+    :::
+
+    :::rezolvat Exemplu rezolvat: completează dialogul
+    A: *Do you think she'll win?* B: *___, she's the best player in the school.* (Let's face it / I don't think so)
+    - B spune o **părere sinceră** despre jucătoare, apoi dă motivul.
+    - *Let's face it* introduce o astfel de părere.
+    - Răspuns: ***Let's face it***.
+    :::
+
+    :::randul Rândul tău: ce expresie lipsește?
+    A: *Shall we go to the cinema?* B: *No, ___.* A: *OK.* (răspuns politicos de dezacord)
+    raspuns: I don't think so
+    indiciu: Spui „nu cred”, politicos.
+    rezolvare: ***I don't think so***: răspuns politicos de refuz.
+    :::
+
+    [[mini]]
+- id: just
+  titlu: "WordWise: cele trei sensuri ale lui just"
+  toc: just
+  md: |
+    Cuvântul **just** are, în manual, trei sensuri importante:
+
+    :::cards
+    **just** = **doar**: *It's just a joke. He was just five.*
+    **just** = **de curând**, „tocmai” (cu present perfect): *She's just arrived. I've just seen a film.*
+    **just** = **chiar, într-adevăr**: *The weather is just awful. She looks just amazing.*
+    :::
+
+    :::sortare Ce înseamnă „just”?
+    nota: Verifică timpul: cu present perfect (have just) e de obicei „tocmai”.
+    cutii: doar | de curând (tocmai) | chiar
+    - Don't be angry, it's just a joke. | 1 | Doar o glumă.
+    - No food, thanks, just a drink. | 1 | Doar o băutură.
+    - He wrote his first book when he was just five. | 1 | Abia cinci ani.
+    - She's just arrived. | 2 | Tocmai a sosit.
+    - I've just seen a fantastic film. | 2 | Tocmai am văzut.
+    - They have just left. | 2 | Tocmai au plecat.
+    - It's cold today. The weather is just awful. | 3 | Chiar îngrozitor.
+    - She's 78 and looks just amazing. | 3 | Chiar uimitoare.
+    - What do you think of Beyoncé? She's just great. | 3 | Chiar grozavă.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Let's face it** = hai să fim sinceri; **I don't think so** = nu cred."
+- "**… that sort of thing** = și altele de felul ăsta; **and that's that** = și gata."
+- "**Are you sure?** = ești sigur?; **Know what?** = știi ceva?"
+- "**just** = **doar** (*just a joke*)."
+- "**just** = **tocmai** (*She's just arrived*) sau **chiar** (*just great*)."
+greseli:
+- ["I not think so.", "I **don't** think so."]
+- ["She's just arrive.", "She's just **arrived** (present perfect: have + participiu)."]
+- ["just = doar, mereu.", "**just** are trei sensuri: doar, tocmai, chiar."]
+- ["Let's to face it.", "Let's **face** it. (după let's: forma de bază)"]
+glosar:
+- [Let's face it, "hai să fim sinceri"]
+- [I don't think so, "nu cred"]
+- [that sort of thing, "și altele de felul ăsta"]
+- [Know what, "știi ceva (introducere)"]
+- [just, "doar / tocmai / chiar"]
+- [fluency, "fluență"]
+- [mayor, "primar"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 5, rubricile „Photostory”, „Developing speaking”, „Phrases for fluency” și „WordWise”. Dialogul și exemplele sunt scrise de noi, cu personaje inventate."
+- "[Cambridge Dictionary: just](https://dictionary.cambridge.org/dictionary/english/just): sensurile „only”, „a short time ago” și „really”."
+linkuri_subsol:
+- [phrasal-verbs.html, "Lecția anterioară: Phrasal verbs"]
+- [offering-encouragement.html, "Lecția următoare: Functions, Offering encouragement"]
+intrebari:
+- {id: "e5h-m1", at: dialog, sec: dialog, t: mcq, q: "Cine spune că primarul deschide locul, „and that's that”?", o: ["Zoe", "Sam", "Dan", "Ella"], a: 0, e: "Zoe încheie discuția cu and that's that."}
+- {id: "e5h-m2", at: dialog, sec: dialog, t: tf, q: "În dialog, Ella cere confirmare cu „Are you sure?”.", a: true, e: "Ea pune la îndoială concluzia."}
+- {id: "e5h-m3", at: expresii, sec: expresii, t: mcq, q: "„Let's face it” înseamnă…", o: ["hai să fim sinceri", "hai să mergem", "să ne întâlnim", "nu cred"], a: 0, e: "Introduce o părere sinceră."}
+- {id: "e5h-m4", at: expresii, sec: expresii, t: mcq, q: "Cum răspunzi politicos „nu cred”?", o: ["I don't think so.", "I think so.", "Know what?", "Are you sure?"], a: 0, e: "I don't think so."}
+- {id: "e5h-m5", at: just, sec: just, t: mcq, q: "„She's just arrived.” Ce înseamnă „just”?", o: ["tocmai, de curând", "doar", "chiar", "greu"], a: 0, e: "Present perfect + just = tocmai."}
+- {id: "e5h-m6", at: just, sec: just, t: mcq, q: "„It's just a joke.” Ce înseamnă „just”?", o: ["doar", "tocmai", "chiar", "poate"], a: 0, e: "Just a joke = doar o glumă."}
+- {id: "e5h-1", at: final, sec: expresii, t: match, q: "Potrivește expresia cu sensul.", pairs: [["Let's face it", "hai să fim sinceri"], ["Are you sure?", "ești sigur?"], ["and that's that", "și gata"], ["Know what?", "știi ceva?"]], e: "Expresii pentru fluență."}
+- {id: "e5h-2", at: final, sec: just, t: mcq, q: "„The weather is just awful.” Ce înseamnă „just”?", o: ["chiar, cu adevărat", "doar", "tocmai", "puțin"], a: 0, e: "Just = chiar (intensifică)."}
+- {id: "e5h-3", at: final, sec: just, t: mcq, q: "„He was just five.” înseamnă că el avea…", o: ["doar cinci ani", "tocmai cinci ani", "chiar cinci ani buni", "peste cinci ani"], a: 0, e: "Just = doar."}
+- {id: "e5h-4", at: final, sec: expresii, t: mcq, q: "„She opens parks, libraries, that sort of thing.” Ce înseamnă „that sort of thing”?", o: ["și altele de felul ăsta", "doar parcuri", "o regulă", "nimic"], a: 0, e: "Și lucruri asemănătoare."}
+- {id: "e5h-5", at: final, sec: expresii, t: tf, q: "„Know what?” introduce o idee sau o veste.", a: true, e: "Atrage atenția."}
+- {id: "e5h-6", at: final, sec: just, t: mcq, q: "„I've just seen a fantastic film.” înseamnă că ai văzut filmul…", o: ["de curând", "doar o parte", "chiar de două ori", "niciodată"], a: 0, e: "Have just + participiu = tocmai."}
+- {id: "e5h-7", at: final, sec: expresii, t: tf, q: "„Let's face it” se folosește în scrisori oficiale.", a: false, e: "E pentru conversație."}
+- {id: "e5h-8", at: final, sec: just, t: mcq, q: "Care propoziție e corectă?", o: ["She has just arrived.", "She has just arrive.", "She just has arrive.", "She are just arrived."], a: 0, e: "Has just + participiu."}

@@ -1,0 +1,135 @@
+slug: it-terms
+titlu: "Vocabulary: IT terms, modern technology"
+eticheta: "Limba engleză · Unitatea 5 · Lecția 3 din 12"
+intrebare: "Ce faci când „se blochează calculatorul” și cum spui asta în engleză: „freezes”, „crashes” sau „goes blank”?"
+intro: "**Vocabularul unității 5**: acțiuni pe calculator și telefon (*key in a password, install a programme, upload, download, delete, buy an app*) și **probleme tehnice** (*get an error message, a programme freezes, the screen goes blank, the hard disk crashes*). Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 25 de minute
+descriere: "Vocabular IT în engleză, clasa a VII-a: key in, install, upload, download, delete, buy an app, error message, freeze, crash, cu pronunție și exerciții ca la test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un laptop cu o săgeată în sus și una în jos, simbol pentru upload și download"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="90" y="110" width="220" height="150" rx="12" fill="#2b2b2b"/><rect x="104" y="124" width="192" height="122" rx="6" fill="#dcecf7"/><path d="M60 272h280l-20 28H80z" fill="#9a9a9a"/><path d="M160 210v-62M138 168l22-24 22 24" stroke="#1e6b3a" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M240 148v62M218 190l22 24 22-24" stroke="#b4530a" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Ai o poză pe telefon și vrei s-o pui pe un site, ca s-o vadă și alții. Ce faci?"
+  variante: "a) download the photo · b) upload the photo · c) delete the photo"
+  raspuns: |
+    **b)** *To upload* = a încărca pe internet (de la tine spre site). Opusul e *to download* = a descărca de pe internet pe calculator sau telefon.
+sectiuni:
+- id: actiuni
+  titlu: "Ce faci pe calculator și pe telefon"
+  toc: Acțiuni
+  md: |
+    Șase expresii din manual, cu sensul lor, în cuvintele noastre:
+
+    :::cards
+    **to key in your password** = a **tasta** (a scrie) parola ca să intri în cont. Se folosește și *type in*.
+    **to install a programme** = a **instala** un program pe calculator. Programul rămâne apoi în calculatorul tău.
+    **to upload a photo** = a **încărca** o poză pe internet, ca să fie disponibilă și altora.
+    **to delete a message** = a **șterge** un mesaj, ca să nu se mai vadă.
+    **to buy an app** = a **cumpăra** o aplicație (*app*, *application*) pentru telefon sau tabletă.
+    **to download a file** = a **descărca** un fișier de pe internet pe calculator (pe *hard disk*).
+    :::
+
+    **Upload sau download?** Gândește-te la direcție: *up* = de la tine **în sus**, spre internet; *down* = de pe internet **jos**, la tine.
+
+    :::sortare Upload sau download?
+    nota: Dacă fișierul pleacă de la tine spre internet, e upload; dacă vine la tine, e download.
+    cutii: upload | download
+    - put your holiday photo on a website | 1 | Pleacă de la tine.
+    - send your school project to the class page | 1 | Pleacă de la tine.
+    - share a video on social media | 1 | Pleacă de la tine.
+    - save a game to your phone from an app store | 2 | Vine la tine.
+    - get a music file onto your computer | 2 | Vine la tine.
+    - save a PDF from the school site | 2 | Vine la tine.
+    :::
+
+    [[lab it]]
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme cu calculatorul"
+  toc: Probleme
+  md: |
+    Rubrica de ascultare din manual cere să potrivești șase situații cu explicația lor. Iată-le, cu sensul în română:
+
+    | Expresie | Ce se întâmplă |
+    |---|---|
+    | *you get an error message* | apare pe ecran un **mesaj de eroare** care te anunță despre o problemă |
+    | *an application closes down* | o **aplicație se închide** singură |
+    | *your screen goes blank* | **ecranul rămâne gol**, nu mai arată nicio informație |
+    | *you close a file without saving it first* | **pierzi modificările** făcute, pentru că nu ai salvat |
+    | *a programme freezes* | **programul îngheață**, ecranul nu se mai schimbă |
+    | *your hard disk crashes* | **hard disk-ul se strică** brusc, informațiile nu mai pot fi citite |
+
+    Alte cuvinte din unitate: ***monitor*** (ecran), ***account*** (cont), ***update*** (actualizare), ***social media***, ***go online*** (te conectezi la internet), ***post a message*** (publici un mesaj).
+
+    :::test
+    La test potrivești fiecare expresie cu explicația ei (de la 1 la 6 cu de la a la f). Citește cuvântul-cheie: *blank* = gol, *freeze* = îngheață, *crash* = se strică de tot, *error* = eroare, *without saving* = fără salvare, *closes down* = se închide.
+    ---
+    Cuvintele din tehnologie se schimbă repede: de exemplu *app* e prescurtarea lui *application* și azi se folosește mult mai des. Pentru *to key in* poți spune și *to type in* sau *to enter*, cu același sens.
+    :::
+
+    [[mini]]
+- id: exercitiu
+  titlu: "Exersează"
+  toc: Exersează
+  md: |
+    :::rezolvat Exemplu rezolvat: alege expresia
+    *You are writing your homework, but the programme stops working and the screen no longer changes.* Ce se întâmplă?
+    - Programul nu mai răspunde, iar ecranul nu mai se schimbă.
+    - Asta se spune pentru un program care **îngheață**: *a programme freezes*.
+    - Dacă ecranul ar fi fost complet gol, am fi spus *the screen goes blank*.
+    - Răspuns: ***freezes***.
+    :::
+
+    :::randul Rândul tău: completează
+    *Be careful: if you close the file without saving it first, you will lose all the ___ you have just made.* Ce cuvânt lipsește (în română: „modificările”)?
+    raspuns: changes
+    indiciu: Cuvântul e și în explicația din manual: „you lose all the ___ you've just made”.
+    rezolvare: ***changes*** (modificările).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Upload** = încarci pe internet; **download** = descarci de pe internet."
+- "**Key in a password** = tastezi parola; **install a programme** = instalezi un program; **delete** = ștergi."
+- "**Buy an app** = cumperi o aplicație pentru telefon sau tabletă."
+- "**A programme freezes** = îngheață; **the screen goes blank** = ecranul rămâne gol; **the hard disk crashes** = hard disk-ul se strică."
+- "**Get an error message** = apare un mesaj de eroare; **close a file without saving** = pierzi modificările."
+greseli:
+- ["I downloaded my photo on the website.", "I **uploaded** my photo to the website. (spre internet)"]
+- ["I must installing the programme.", "I must **install** the programme. (după must: forma de bază)"]
+- ["Freeze = ecranul gol", "**Freezes** = îngheață; **goes blank** = rămâne gol"]
+- ["a error message", "**an** error message (error începe cu vocală)"]
+glosar:
+- [upload, "a încărca pe internet"]
+- [download, "a descărca de pe internet"]
+- [install, "a instala"]
+- [delete, "a șterge"]
+- [app, "aplicație"]
+- [password, "parolă"]
+- [error message, "mesaj de eroare"]
+- [freeze, "a îngheța (despre un program)"]
+- [crash, "a se strica brusc"]
+- [hard disk, "disc dur"]
+- [monitor, "ecran, monitor"]
+- [account, "cont"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 5, „Vocabulary: IT terms, modern technology” și rubrica de ascultare „Listening” (doar vocabularul; fără audio). Explicațiile sunt rescrise."
+- "[Cambridge Dictionary: upload și download](https://dictionary.cambridge.org/dictionary/english/upload): sensul și direcția celor două verbe."
+linkuri_subsol:
+- [indefinite-pronouns.html, "Lecția anterioară: Indefinite pronouns"]
+- [all-some-none-of-them.html, "Lecția următoare: all / some / none / any of them"]
+intrebari:
+- {id: "e5c-m1", at: actiuni, sec: actiuni, t: mcq, q: "„To upload a photo” înseamnă…", o: ["a încărca o poză pe internet", "a descărca o poză", "a șterge o poză", "a tipări o poză"], a: 0, e: "Upload = spre internet."}
+- {id: "e5c-m2", at: actiuni, sec: actiuni, t: mcq, q: "„To download a file” înseamnă…", o: ["a descărca un fișier", "a trimite un fișier", "a instala un joc", "a cumpăra o aplicație"], a: 0, e: "Download = de pe internet la tine."}
+- {id: "e5c-m3", at: actiuni, sec: actiuni, t: tf, q: "„To key in your password” înseamnă să tastezi parola.", a: true, e: "Key in = a introduce, a tasta."}
+- {id: "e5c-m4", at: probleme, sec: probleme, t: mcq, q: "„A programme freezes” înseamnă că…", o: ["programul îngheață și ecranul nu se mai schimbă", "ecranul e gol", "hard disk-ul se strică", "apare o eroare"], a: 0, e: "Freezes = îngheață."}
+- {id: "e5c-m5", at: probleme, sec: probleme, t: mcq, q: "„Your screen goes blank” înseamnă că…", o: ["ecranul nu mai arată nimic", "ecranul are alte culori", "calculatorul e nou", "programul se închide"], a: 0, e: "Blank = gol."}
+- {id: "e5c-m6", at: exercitiu, sec: exercitiu, t: tf, q: "Dacă închizi un fișier fără să-l salvezi, îți pierzi modificările.", a: true, e: "Close a file without saving it first."}
+- {id: "e5c-1", at: final, sec: actiuni, t: match, q: "Potrivește expresia cu sensul.", pairs: [["to install a programme", "a pune un program pe calculator"], ["to delete a message", "a șterge un mesaj"], ["to buy an app", "a plăti o aplicație"], ["to upload a photo", "a pune o poză pe internet"]], e: "Acțiuni din unitate."}
+- {id: "e5c-2", at: final, sec: probleme, t: match, q: "Potrivește problema cu explicația.", pairs: [["error message", "informație despre o problemă"], ["screen goes blank", "ecranul nu mai arată nimic"], ["hard disk crashes", "sistemul de salvare se strică brusc"], ["programme freezes", "programul nu mai răspunde"]], e: "Situațiile din rubrica Listening."}
+- {id: "e5c-3", at: final, sec: actiuni, t: mcq, q: "„I want to ___ a photo to my school's website.”", o: ["upload", "download", "install", "freeze"], a: 0, e: "Pleacă de la tine spre site."}
+- {id: "e5c-4", at: final, sec: actiuni, t: mcq, q: "Cum spui „a descărca un fișier”?", o: ["to download a file", "to upload a file", "to install a file", "to freeze a file"], a: 0, e: "Download."}
+- {id: "e5c-5", at: final, sec: probleme, t: tf, q: "„Hard disk” e partea unde calculatorul salvează informațiile.", a: true, e: "Hard disk = disc dur."}
+- {id: "e5c-6", at: final, sec: probleme, t: mcq, q: "Cum scrii corect?", o: ["an error message", "a error message", "an errors message", "the errors message"], a: 0, e: "Error începe cu vocală: an."}
+- {id: "e5c-7", at: final, sec: probleme, t: mcq, q: "„An application closes down” înseamnă că…", o: ["aplicația se închide singură", "aplicația se instalează", "aplicația e gratuită", "aplicația se cumpără"], a: 0, e: "Closes down = se închide."}
+- {id: "e5c-8", at: final, sec: actiuni, t: tf, q: "„App” este o prescurtare pentru „application”.", a: true, e: "App = application."}

@@ -5672,6 +5672,211 @@ window.BANK = {
   ],
   "unit": "chimie-7-u4"
  },
+ "all-some-none-of-them": {
+  "title": "Grammar: all / some / none / any of them",
+  "subject": "Limba engleză",
+  "url": "engleza-7/all-some-none-of-them.html",
+  "q": [
+   {
+    "id": "e5d-m1",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "„___ of them were too small.” (unele)",
+    "o": [
+     "Some",
+     "None",
+     "Any",
+     "Nobody"
+    ],
+    "a": 0,
+    "e": "Unele, nu toate → some."
+   },
+   {
+    "id": "e5d-m2",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "tf",
+    "q": "„None of them” înseamnă „niciunul”.",
+    "a": true,
+    "e": "None = niciunul."
+   },
+   {
+    "id": "e5d-m3",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "Care e corectă?",
+    "o": [
+     "I couldn't answer any of them.",
+     "I couldn't answer none of them.",
+     "I couldn't answer all none.",
+     "I couldn't answer no of them."
+    ],
+    "a": 0,
+    "e": "Couldn't + any, fără dublă negație."
+   },
+   {
+    "id": "e5d-m4",
+    "at": "sortare",
+    "sec": "sortare",
+    "t": "mcq",
+    "q": "Sunt 20 de elevi și toți au trecut. Spui:",
+    "o": [
+     "All of them passed.",
+     "None of them passed.",
+     "Some of them failed.",
+     "Any of them passed."
+    ],
+    "a": 0,
+    "e": "Toți → all of them."
+   },
+   {
+    "id": "e5d-m5",
+    "at": "sortare",
+    "sec": "sortare",
+    "t": "mcq",
+    "q": "Sunt 6 întrebări și n-ai răspuns la niciuna. Spui:",
+    "o": [
+     "I answered none of them.",
+     "I answered all of them.",
+     "I answered some of them.",
+     "I answered any of them."
+    ],
+    "a": 0,
+    "e": "Niciuna → none."
+   },
+   {
+    "id": "e5d-m6",
+    "at": "exercitiu",
+    "sec": "exercitiu",
+    "t": "tf",
+    "q": "După „of” poți pune „them”.",
+    "a": true,
+    "e": "All of them, some of them."
+   },
+   {
+    "id": "e5d-1",
+    "at": "final",
+    "sec": "reguli",
+    "t": "match",
+    "q": "Potrivește expresia cu sensul.",
+    "pairs": [
+     [
+      "all of them",
+      "toți"
+     ],
+     [
+      "some of them",
+      "unii"
+     ],
+     [
+      "none of them",
+      "niciunul"
+     ],
+     [
+      "any of them",
+      "vreunul (în negative și întrebări)"
+     ]
+    ],
+    "e": "Cele patru expresii."
+   },
+   {
+    "id": "e5d-2",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "„My friends had a great time. ___ of them wanted to leave.” (nimeni nu voia)",
+    "o": [
+     "None",
+     "All",
+     "Some",
+     "Any"
+    ],
+    "a": 0,
+    "e": "Nimeni → none."
+   },
+   {
+    "id": "e5d-3",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "„I like some of her songs, but ___ of them are my favourites.” (nu toate)",
+    "o": [
+     "not all",
+     "not any",
+     "no",
+     "none the"
+    ],
+    "a": 0,
+    "e": "Nu toate: not all."
+   },
+   {
+    "id": "e5d-4",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "„All the questions were hard. I couldn't answer ___ of them.”",
+    "o": [
+     "any",
+     "none",
+     "some",
+     "all"
+    ],
+    "a": 0,
+    "e": "Couldn't + any."
+   },
+   {
+    "id": "e5d-5",
+    "at": "final",
+    "sec": "exercitiu",
+    "t": "tf",
+    "q": "„All of they came.” este corectă.",
+    "a": false,
+    "e": "După of: them → all of them."
+   },
+   {
+    "id": "e5d-6",
+    "at": "final",
+    "sec": "sortare",
+    "t": "mcq",
+    "q": "Sunt 8 camere. 3 sunt ieftine. Spui:",
+    "o": [
+     "Some of them are cheap.",
+     "All of them are cheap.",
+     "None of them is cheap.",
+     "Any of them are cheap."
+    ],
+    "a": 0,
+    "e": "Doar o parte → some."
+   },
+   {
+    "id": "e5d-7",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "„___ of the questions” înseamnă „niciuna dintre întrebări”.",
+    "o": [
+     "None",
+     "All",
+     "Some",
+     "Each"
+    ],
+    "a": 0,
+    "e": "None of the questions."
+   },
+   {
+    "id": "e5d-8",
+    "at": "final",
+    "sec": "reguli",
+    "t": "tf",
+    "q": "„Did you like any of them?” este o întrebare corectă.",
+    "a": true,
+    "e": "În întrebări se folosește any."
+   }
+  ],
+  "unit": "engleza-7-u5"
+ },
  "articles": {
   "title": "Grammar: Countable and uncountable nouns; a, an, the or no article",
   "subject": "Limba engleză",
@@ -6284,6 +6489,211 @@ window.BANK = {
   ],
   "unit": "engleza-7-u4"
  },
+ "communication-history": {
+  "title": "Culture: Communication through history",
+  "subject": "Limba engleză",
+  "url": "engleza-7/communication-history.html",
+  "q": [
+   {
+    "id": "e5j-m1",
+    "at": "articol",
+    "sec": "articol",
+    "t": "mcq",
+    "q": "Picturile din peșteri arată de obicei…",
+    "o": [
+     "animale și scene de vânătoare",
+     "cuvinte scrise",
+     "cărți",
+     "telefoane"
+    ],
+    "a": 0,
+    "e": "Animale și vânătoare, fără cuvinte."
+   },
+   {
+    "id": "e5j-m2",
+    "at": "articol",
+    "sec": "articol",
+    "t": "tf",
+    "q": "Cea mai veche carte tipărită datată e din China (868).",
+    "a": true,
+    "e": "Diamond Sutra, 11 mai 868."
+   },
+   {
+    "id": "e5j-m3",
+    "at": "vocabular",
+    "sec": "vocabular",
+    "t": "mcq",
+    "q": "„Scribe” înseamnă…",
+    "o": [
+     "copist",
+     "pictor",
+     "tipograf",
+     "povestitor"
+    ],
+    "a": 0,
+    "e": "Scribe = copist."
+   },
+   {
+    "id": "e5j-m4",
+    "at": "vocabular",
+    "sec": "vocabular",
+    "t": "mcq",
+    "q": "„Papyrus” este…",
+    "o": [
+     "„hârtie” dintr-o plantă",
+     "o piatră",
+     "o piele de animal",
+     "o carte electronică"
+    ],
+    "a": 0,
+    "e": "Papirus."
+   },
+   {
+    "id": "e5j-m5",
+    "at": "axa",
+    "sec": "axa",
+    "t": "mcq",
+    "q": "Care eveniment e cel mai recent?",
+    "o": [
+     "Gutenberg tipărește în Europa",
+     "Apare scrisul",
+     "Se face hârtie în China",
+     "Diamond Sutra"
+    ],
+    "a": 0,
+    "e": "Cca 1440–1450."
+   },
+   {
+    "id": "e5j-m6",
+    "at": "vorbire",
+    "sec": "vorbire",
+    "t": "mcq",
+    "q": "„I prefer e-books ___ I can carry many of them.”",
+    "o": [
+     "because",
+     "but",
+     "so",
+     "although"
+    ],
+    "a": 0,
+    "e": "Because = pentru că."
+   },
+   {
+    "id": "e5j-1",
+    "at": "final",
+    "sec": "vocabular",
+    "t": "match",
+    "q": "Potrivește cuvântul cu sensul.",
+    "pairs": [
+     [
+      "cave",
+      "peșteră"
+     ],
+     [
+      "engrave",
+      "a grava"
+     ],
+     [
+      "browse",
+      "a răsfoi"
+     ],
+     [
+      "publish",
+      "a publica"
+     ]
+    ],
+    "e": "Cuvintele din rubrica Vocabulary."
+   },
+   {
+    "id": "e5j-2",
+    "at": "final",
+    "sec": "vocabular",
+    "t": "mcq",
+    "q": "Cuvântul „emotions” se potrivește cu…",
+    "o": [
+     "happiness, love and anger",
+     "stone and clay",
+     "paper and ink",
+     "books and e-books"
+    ],
+    "a": 0,
+    "e": "Emoții = bucurie, iubire, furie."
+   },
+   {
+    "id": "e5j-3",
+    "at": "final",
+    "sec": "articol",
+    "t": "tf",
+    "q": "Gutenberg a inventat hârtia.",
+    "a": false,
+    "e": "Hârtia: China. Gutenberg: tiparul din Europa."
+   },
+   {
+    "id": "e5j-4",
+    "at": "final",
+    "sec": "articol",
+    "t": "mcq",
+    "q": "Scribii egipteni își corectau greșelile…",
+    "o": [
+     "cu vopsea albă",
+     "ștergând cu mâna",
+     "tăind papirusul",
+     "scriind iar pe piatră"
+    ],
+    "a": 0,
+    "e": "Corecturi cu pigment alb, dovedite pe papirusul lui Ramose."
+   },
+   {
+    "id": "e5j-5",
+    "at": "final",
+    "sec": "axa",
+    "t": "mcq",
+    "q": "Care e ordinea corectă?",
+    "o": [
+     "cave paintings, writing, paper, Gutenberg",
+     "Gutenberg, writing, paper, cave paintings",
+     "paper, cave paintings, Gutenberg, writing",
+     "writing, Gutenberg, cave paintings, paper"
+    ],
+    "a": 0,
+    "e": "De la cele mai vechi la cele mai noi."
+   },
+   {
+    "id": "e5j-6",
+    "at": "final",
+    "sec": "vocabular",
+    "t": "mcq",
+    "q": "Titlul pentru paragraful despre e-books e…",
+    "o": [
+     "Books in their most modern form",
+     "The invention of the telephone",
+     "Communication without reading and writing",
+     "The history of book making"
+    ],
+    "a": 0,
+    "e": "Cărți în forma lor modernă."
+   },
+   {
+    "id": "e5j-7",
+    "at": "final",
+    "sec": "axa",
+    "t": "tf",
+    "q": "Sunetul /ʌ/ se aude în „cut” și „love”.",
+    "a": true,
+    "e": "/kʌt/, /lʌv/."
+   },
+   {
+    "id": "e5j-8",
+    "at": "final",
+    "sec": "vorbire",
+    "t": "tf",
+    "q": "La o întrebare cu „Give reasons”, răspunzi și cu un motiv.",
+    "a": true,
+    "e": "Ex.: because …"
+   }
+  ],
+  "unit": "engleza-7-u5"
+ },
  "day-in-the-life": {
   "title": "Culture: A day in the life of…",
   "subject": "Limba engleză",
@@ -6700,6 +7110,211 @@ window.BANK = {
   ],
   "unit": "engleza-7-u4"
  },
+ "indefinite-pronouns": {
+  "title": "Grammar: Indefinite pronouns (everyone, no one, someone…)",
+  "subject": "Limba engleză",
+  "url": "engleza-7/indefinite-pronouns.html",
+  "q": [
+   {
+    "id": "e5b-m1",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "„Everyone” înseamnă…",
+    "o": [
+     "toată lumea",
+     "cineva",
+     "nimeni",
+     "oricine, dar nu toți"
+    ],
+    "a": 0,
+    "e": "Every- = toți / tot."
+   },
+   {
+    "id": "e5b-m2",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Care cuvânt înseamnă „nicăieri”?",
+    "o": [
+     "nowhere",
+     "somewhere",
+     "anywhere",
+     "everywhere"
+    ],
+    "a": 0,
+    "e": "No- + -where."
+   },
+   {
+    "id": "e5b-m3",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "După „everyone” verbul se pune la plural.",
+    "a": false,
+    "e": "Verbul e la singular: Everyone is here."
+   },
+   {
+    "id": "e5b-m4",
+    "at": "some-any",
+    "sec": "some-any",
+    "t": "mcq",
+    "q": "„I can't see ___ in the room.”",
+    "o": [
+     "anyone",
+     "someone",
+     "everyone",
+     "no one are"
+    ],
+    "a": 0,
+    "e": "Negativ + persoană: anyone."
+   },
+   {
+    "id": "e5b-m5",
+    "at": "some-any",
+    "sec": "some-any",
+    "t": "tf",
+    "q": "Cu „nothing” propoziția poate avea și „don't” (nothing don't).",
+    "a": false,
+    "e": "No- face deja negația."
+   },
+   {
+    "id": "e5b-m6",
+    "at": "exercitiu",
+    "sec": "exercitiu",
+    "t": "mcq",
+    "q": "„Would you like ___ to drink?” (ofertă politicoasă)",
+    "o": [
+     "something",
+     "anything",
+     "nothing",
+     "everything"
+    ],
+    "a": 0,
+    "e": "În oferte se folosește some-."
+   },
+   {
+    "id": "e5b-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Potrivește pronumele cu sensul.",
+    "pairs": [
+     [
+      "everything",
+      "totul"
+     ],
+     [
+      "someone",
+      "cineva"
+     ],
+     [
+      "nobody",
+      "nimeni"
+     ],
+     [
+      "anywhere",
+      "oriunde"
+     ]
+    ],
+    "e": "Grupele every-, some-, no-, any-."
+   },
+   {
+    "id": "e5b-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "„___ likes it when you shout in your messages.” (nimeni)",
+    "o": [
+     "No one",
+     "Someone",
+     "Everyone",
+     "Anyone"
+    ],
+    "a": 0,
+    "e": "Nimeni → no one (verb afirmativ)."
+   },
+   {
+    "id": "e5b-3",
+    "at": "final",
+    "sec": "some-any",
+    "t": "mcq",
+    "q": "„Is there ___ in the box?” (întrebare)",
+    "o": [
+     "anything",
+     "something",
+     "nothing",
+     "everything"
+    ],
+    "a": 0,
+    "e": "În întrebări: any-."
+   },
+   {
+    "id": "e5b-4",
+    "at": "final",
+    "sec": "some-any",
+    "t": "tf",
+    "q": "„Nobody doesn't know the answer.” este corectă.",
+    "a": false,
+    "e": "Corect: Nobody knows the answer."
+   },
+   {
+    "id": "e5b-5",
+    "at": "final",
+    "sec": "exercitiu",
+    "t": "mcq",
+    "q": "„The teacher asked a question, but ___ knew the answer.”",
+    "o": [
+     "no one",
+     "anyone",
+     "someone are",
+     "everyone aren't"
+    ],
+    "a": 0,
+    "e": "Nimeni nu știa → no one knew."
+   },
+   {
+    "id": "e5b-6",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "„Take ___ you like.” (nu contează ce)",
+    "o": [
+     "anything",
+     "nothing",
+     "something not",
+     "nowhere"
+    ],
+    "a": 0,
+    "e": "Orice → anything."
+   },
+   {
+    "id": "e5b-7",
+    "at": "final",
+    "sec": "some-any",
+    "t": "mcq",
+    "q": "Care propoziție e corectă?",
+    "o": [
+     "There is nothing to do.",
+     "There isn't nothing to do.",
+     "There aren't nothing to do.",
+     "There don't nothing to do."
+    ],
+    "a": 0,
+    "e": "Nothing + verb afirmativ."
+   },
+   {
+    "id": "e5b-8",
+    "at": "final",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "„Everywhere” se referă la locuri.",
+    "a": true,
+    "e": "-where = locuri."
+   }
+  ],
+  "unit": "engleza-7-u5"
+ },
  "irregular-plurals": {
   "title": "Grammar: Irregular plurals",
   "subject": "Limba engleză",
@@ -6921,6 +7536,1460 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u4"
+ },
+ "it-terms": {
+  "title": "Vocabulary: IT terms, modern technology",
+  "subject": "Limba engleză",
+  "url": "engleza-7/it-terms.html",
+  "q": [
+   {
+    "id": "e5c-m1",
+    "at": "actiuni",
+    "sec": "actiuni",
+    "t": "mcq",
+    "q": "„To upload a photo” înseamnă…",
+    "o": [
+     "a încărca o poză pe internet",
+     "a descărca o poză",
+     "a șterge o poză",
+     "a tipări o poză"
+    ],
+    "a": 0,
+    "e": "Upload = spre internet."
+   },
+   {
+    "id": "e5c-m2",
+    "at": "actiuni",
+    "sec": "actiuni",
+    "t": "mcq",
+    "q": "„To download a file” înseamnă…",
+    "o": [
+     "a descărca un fișier",
+     "a trimite un fișier",
+     "a instala un joc",
+     "a cumpăra o aplicație"
+    ],
+    "a": 0,
+    "e": "Download = de pe internet la tine."
+   },
+   {
+    "id": "e5c-m3",
+    "at": "actiuni",
+    "sec": "actiuni",
+    "t": "tf",
+    "q": "„To key in your password” înseamnă să tastezi parola.",
+    "a": true,
+    "e": "Key in = a introduce, a tasta."
+   },
+   {
+    "id": "e5c-m4",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "„A programme freezes” înseamnă că…",
+    "o": [
+     "programul îngheață și ecranul nu se mai schimbă",
+     "ecranul e gol",
+     "hard disk-ul se strică",
+     "apare o eroare"
+    ],
+    "a": 0,
+    "e": "Freezes = îngheață."
+   },
+   {
+    "id": "e5c-m5",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "„Your screen goes blank” înseamnă că…",
+    "o": [
+     "ecranul nu mai arată nimic",
+     "ecranul are alte culori",
+     "calculatorul e nou",
+     "programul se închide"
+    ],
+    "a": 0,
+    "e": "Blank = gol."
+   },
+   {
+    "id": "e5c-m6",
+    "at": "exercitiu",
+    "sec": "exercitiu",
+    "t": "tf",
+    "q": "Dacă închizi un fișier fără să-l salvezi, îți pierzi modificările.",
+    "a": true,
+    "e": "Close a file without saving it first."
+   },
+   {
+    "id": "e5c-1",
+    "at": "final",
+    "sec": "actiuni",
+    "t": "match",
+    "q": "Potrivește expresia cu sensul.",
+    "pairs": [
+     [
+      "to install a programme",
+      "a pune un program pe calculator"
+     ],
+     [
+      "to delete a message",
+      "a șterge un mesaj"
+     ],
+     [
+      "to buy an app",
+      "a plăti o aplicație"
+     ],
+     [
+      "to upload a photo",
+      "a pune o poză pe internet"
+     ]
+    ],
+    "e": "Acțiuni din unitate."
+   },
+   {
+    "id": "e5c-2",
+    "at": "final",
+    "sec": "probleme",
+    "t": "match",
+    "q": "Potrivește problema cu explicația.",
+    "pairs": [
+     [
+      "error message",
+      "informație despre o problemă"
+     ],
+     [
+      "screen goes blank",
+      "ecranul nu mai arată nimic"
+     ],
+     [
+      "hard disk crashes",
+      "sistemul de salvare se strică brusc"
+     ],
+     [
+      "programme freezes",
+      "programul nu mai răspunde"
+     ]
+    ],
+    "e": "Situațiile din rubrica Listening."
+   },
+   {
+    "id": "e5c-3",
+    "at": "final",
+    "sec": "actiuni",
+    "t": "mcq",
+    "q": "„I want to ___ a photo to my school's website.”",
+    "o": [
+     "upload",
+     "download",
+     "install",
+     "freeze"
+    ],
+    "a": 0,
+    "e": "Pleacă de la tine spre site."
+   },
+   {
+    "id": "e5c-4",
+    "at": "final",
+    "sec": "actiuni",
+    "t": "mcq",
+    "q": "Cum spui „a descărca un fișier”?",
+    "o": [
+     "to download a file",
+     "to upload a file",
+     "to install a file",
+     "to freeze a file"
+    ],
+    "a": 0,
+    "e": "Download."
+   },
+   {
+    "id": "e5c-5",
+    "at": "final",
+    "sec": "probleme",
+    "t": "tf",
+    "q": "„Hard disk” e partea unde calculatorul salvează informațiile.",
+    "a": true,
+    "e": "Hard disk = disc dur."
+   },
+   {
+    "id": "e5c-6",
+    "at": "final",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "Cum scrii corect?",
+    "o": [
+     "an error message",
+     "a error message",
+     "an errors message",
+     "the errors message"
+    ],
+    "a": 0,
+    "e": "Error începe cu vocală: an."
+   },
+   {
+    "id": "e5c-7",
+    "at": "final",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "„An application closes down” înseamnă că…",
+    "o": [
+     "aplicația se închide singură",
+     "aplicația se instalează",
+     "aplicația e gratuită",
+     "aplicația se cumpără"
+    ],
+    "a": 0,
+    "e": "Closes down = se închide."
+   },
+   {
+    "id": "e5c-8",
+    "at": "final",
+    "sec": "actiuni",
+    "t": "tf",
+    "q": "„App” este o prescurtare pentru „application”.",
+    "a": true,
+    "e": "App = application."
+   }
+  ],
+  "unit": "engleza-7-u5"
+ },
+ "messages": {
+  "title": "Reading: Messages, notes, posts and emails",
+  "subject": "Limba engleză",
+  "url": "engleza-7/messages.html",
+  "q": [
+   {
+    "id": "e5e-m1",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Un mesaj afișat public, cu preț și telefon, este…",
+    "o": [
+     "un anunț (notice)",
+     "un email",
+     "o notă personală",
+     "un text message"
+    ],
+    "a": 0,
+    "e": "Anunțul e public."
+   },
+   {
+    "id": "e5e-m2",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "Un email are, de obicei, salut și încheiere.",
+    "a": true,
+    "e": "Hi Leo, … Best wishes."
+   },
+   {
+    "id": "e5e-m3",
+    "at": "povestea",
+    "sec": "povestea",
+    "t": "mcq",
+    "q": "Cine vinde skateboard-ul?",
+    "o": [
+     "Leo",
+     "Kim",
+     "Mama lui Kim",
+     "Un profesor"
+    ],
+    "a": 0,
+    "e": "Notice-ul e al lui Leo."
+   },
+   {
+    "id": "e5e-m4",
+    "at": "povestea",
+    "sec": "povestea",
+    "t": "mcq",
+    "q": "Mesajul „Hi Leo, saw your notice at school” este…",
+    "o": [
+     "un text message",
+     "un anunț",
+     "un email",
+     "o notă"
+    ],
+    "a": 0,
+    "e": "Kim îi scrie pe telefon."
+   },
+   {
+    "id": "e5e-m5",
+    "at": "ordine",
+    "sec": "ordine",
+    "t": "mcq",
+    "q": "Care mesaj vine ultimul?",
+    "o": [
+     "Leo: OK for £25.",
+     "Leo: skateboard for sale.",
+     "Kim: Is it still for sale?",
+     "Kim: I tried a skateboard."
+    ],
+    "a": 0,
+    "e": "Leo acceptă oferta."
+   },
+   {
+    "id": "e5e-m6",
+    "at": "intrebari",
+    "sec": "intrebari",
+    "t": "mcq",
+    "q": "Scopul emailului lui Kim este…",
+    "o": [
+     "să negocieze prețul",
+     "să vândă ceva",
+     "să-l invite la film",
+     "să-i mulțumească"
+    ],
+    "a": 0,
+    "e": "Would you take £25?"
+   },
+   {
+    "id": "e5e-1",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "match",
+    "q": "Potrivește mesajul cu tipul.",
+    "pairs": [
+     [
+      "Skateboard, £35, phone Leo.",
+      "notice"
+     ],
+     [
+      "Hi Leo, saw your notice…",
+      "text message"
+     ],
+     [
+      "Hi Leo, I've thought about it…",
+      "email"
+     ],
+     [
+      "Kim, OK for £25. Leo",
+      "note"
+     ]
+    ],
+    "e": "Forma arată tipul."
+   },
+   {
+    "id": "e5e-2",
+    "at": "final",
+    "sec": "povestea",
+    "t": "tf",
+    "q": "Kim a plătit 35 de lire.",
+    "a": false,
+    "e": "Kim a cerut 25, Leo a acceptat 25."
+   },
+   {
+    "id": "e5e-3",
+    "at": "final",
+    "sec": "povestea",
+    "t": "mcq",
+    "q": "Unde se întâlnesc Kim și Leo?",
+    "o": [
+     "la skate park",
+     "la școală",
+     "acasă la Leo",
+     "la magazin"
+    ],
+    "a": 0,
+    "e": "Come to the skate park at 4."
+   },
+   {
+    "id": "e5e-4",
+    "at": "final",
+    "sec": "ordine",
+    "t": "mcq",
+    "q": "„Saw your notice” trebuie să vină…",
+    "o": [
+     "după anunț",
+     "înaintea anunțului",
+     "după ultimul mesaj",
+     "fără legătură cu anunțul"
+    ],
+    "a": 0,
+    "e": "Kim a văzut deja anunțul."
+   },
+   {
+    "id": "e5e-5",
+    "at": "final",
+    "sec": "intrebari",
+    "t": "mcq",
+    "q": "„Would you take £25?” este o…",
+    "o": [
+     "cerere politicoasă de preț mai mic",
+     "refuzul categoric",
+     "o invitație",
+     "o glumă"
+    ],
+    "a": 0,
+    "e": "Negociere politicoasă."
+   },
+   {
+    "id": "e5e-6",
+    "at": "final",
+    "sec": "intrebari",
+    "t": "tf",
+    "q": "La întrebările A, B, C, cuvintele ca „always” și „never” pot fi capcane.",
+    "a": true,
+    "e": "Spun mai mult decât textul."
+   },
+   {
+    "id": "e5e-7",
+    "at": "final",
+    "sec": "intrebari",
+    "t": "mcq",
+    "q": "Self-esteem înseamnă…",
+    "o": [
+     "încredere în sine",
+     "un tip de mesaj",
+     "o aplicație",
+     "un cuvânt rar"
+    ],
+    "a": 0,
+    "e": "Stimă de sine."
+   },
+   {
+    "id": "e5e-8",
+    "at": "final",
+    "sec": "ordine",
+    "t": "mcq",
+    "q": "Cum alegi ordinea logică?",
+    "o": [
+     "După sens și legături între mesaje",
+     "După lungime",
+     "Alfabetic",
+     "După semnătură"
+    ],
+    "a": 0,
+    "e": "Logical sequencing = sens."
+   }
+  ],
+  "unit": "engleza-7-u5"
+ },
+ "offering-encouragement": {
+  "title": "Functions: Offering encouragement",
+  "subject": "Limba engleză",
+  "url": "engleza-7/offering-encouragement.html",
+  "q": [
+   {
+    "id": "e5i-m1",
+    "at": "expresii",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "Care replică e de încurajare?",
+    "o": [
+     "Go for it!",
+     "Forget it.",
+     "Don't bother.",
+     "You'll never manage it."
+    ],
+    "a": 0,
+    "e": "Go for it! = încearcă!"
+   },
+   {
+    "id": "e5i-m2",
+    "at": "expresii",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "„I'll help you if you want.” este…",
+    "o": [
+     "o ofertă de ajutor",
+     "un refuz",
+     "o întrebare",
+     "o scuză"
+    ],
+    "a": 0,
+    "e": "Oferi ajutor."
+   },
+   {
+    "id": "e5i-m3",
+    "at": "expresii",
+    "sec": "expresii",
+    "t": "tf",
+    "q": "„Forget it!” este o replică de încurajare.",
+    "a": false,
+    "e": "E descurajare."
+   },
+   {
+    "id": "e5i-m4",
+    "at": "dialoguri",
+    "sec": "dialoguri",
+    "t": "mcq",
+    "q": "„Don't ___ up!” (a renunța)",
+    "o": [
+     "give",
+     "take",
+     "look",
+     "put"
+    ],
+    "a": 0,
+    "e": "Give up = a renunța."
+   },
+   {
+    "id": "e5i-m5",
+    "at": "dialoguri",
+    "sec": "dialoguri",
+    "t": "tf",
+    "q": "După „should” verbul e la forma de bază: „You should do it”.",
+    "a": true,
+    "e": "Should + verb fără to."
+   },
+   {
+    "id": "e5i-m6",
+    "at": "dialoguri",
+    "sec": "dialoguri",
+    "t": "mcq",
+    "q": "„Let's go and speak to some people.” înseamnă…",
+    "o": [
+     "propui un prim pas, împreună",
+     "refuzi",
+     "te plângi",
+     "ceri scuze"
+    ],
+    "a": 0,
+    "e": "Let's = propunere."
+   },
+   {
+    "id": "e5i-1",
+    "at": "final",
+    "sec": "expresii",
+    "t": "match",
+    "q": "Potrivește replica cu rolul ei.",
+    "pairs": [
+     [
+      "That's a great idea!",
+      "încurajare"
+     ],
+     [
+      "I'll help you if you want.",
+      "ofertă de ajutor"
+     ],
+     [
+      "Don't bother.",
+      "descurajare"
+     ],
+     [
+      "Let's go and speak to someone.",
+      "propunere"
+     ]
+    ],
+    "e": "Cine ce face."
+   },
+   {
+    "id": "e5i-2",
+    "at": "final",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "Prietenul tău e nervos înainte de un test. Ce spui?",
+    "o": [
+     "I'm sure you'll do well.",
+     "Forget it.",
+     "It's too hard.",
+     "Don't try."
+    ],
+    "a": 0,
+    "e": "Încurajare."
+   },
+   {
+    "id": "e5i-3",
+    "at": "final",
+    "sec": "dialoguri",
+    "t": "mcq",
+    "q": "Cum încurajezi puternic?",
+    "o": [
+     "You've got to make this happen.",
+     "You've got to give up.",
+     "You've got to forget it.",
+     "You've got to stay home."
+    ],
+    "a": 0,
+    "e": "Încurajare puternică."
+   },
+   {
+    "id": "e5i-4",
+    "at": "final",
+    "sec": "dialoguri",
+    "t": "tf",
+    "q": "„Let's going.” este corectă.",
+    "a": false,
+    "e": "Let's go."
+   },
+   {
+    "id": "e5i-5",
+    "at": "final",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "„Definitely” înseamnă…",
+    "o": [
+     "cu siguranță",
+     "poate",
+     "niciodată",
+     "rar"
+    ],
+    "a": 0,
+    "e": "Definitely = cu siguranță."
+   },
+   {
+    "id": "e5i-6",
+    "at": "final",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "Care e o replică de descurajare?",
+    "o": [
+     "You'll never manage it.",
+     "Go for it!",
+     "Don't give up!",
+     "It's worth a try."
+    ],
+    "a": 0,
+    "e": "Descurajare."
+   },
+   {
+    "id": "e5i-7",
+    "at": "final",
+    "sec": "dialoguri",
+    "t": "mcq",
+    "q": "Cum ceri politicos unui coleg să încerce?",
+    "o": [
+     "It's worth a try.",
+     "Forget it.",
+     "Nobody cares.",
+     "You can't."
+    ],
+    "a": 0,
+    "e": "Încurajare."
+   },
+   {
+    "id": "e5i-8",
+    "at": "final",
+    "sec": "expresii",
+    "t": "tf",
+    "q": "Încurajarea se face de obicei cu un ton pozitiv.",
+    "a": true,
+    "e": "Great, definitely, I'll help you."
+   }
+  ],
+  "unit": "engleza-7-u5"
+ },
+ "online-behaviour": {
+  "title": "Reading: Think before you act online",
+  "subject": "Limba engleză",
+  "url": "engleza-7/online-behaviour.html",
+  "q": [
+   {
+    "id": "e5a-m1",
+    "at": "povesti",
+    "sec": "povesti",
+    "t": "mcq",
+    "q": "„Ben wrote the post when he was angry.” Ce înseamnă „angry”?",
+    "o": [
+     "supărat",
+     "obosit",
+     "fericit",
+     "singur"
+    ],
+    "a": 0,
+    "e": "Angry = supărat, furios."
+   },
+   {
+    "id": "e5a-m2",
+    "at": "povesti",
+    "sec": "povesti",
+    "t": "tf",
+    "q": "Poți controla complet cine vede ce ai postat online.",
+    "a": false,
+    "e": "Textul spune că nu poți controla complet cine vede profilul, textele și pozele tale."
+   },
+   {
+    "id": "e5a-m3",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "Care regulă spune să nu dai parola nimănui?",
+    "o": [
+     "Rule 1: Share with care",
+     "Rule 2: Be polite",
+     "Rule 3: Protect and respect",
+     "Niciuna"
+    ],
+    "a": 2,
+    "e": "Rule 3: Protect and respect: parola și adresa rămân private."
+   },
+   {
+    "id": "e5a-m4",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "tf",
+    "q": "Să scrii un mesaj cu MAJUSCULE înseamnă, online, că „țipi”.",
+    "a": true,
+    "e": "Rule 2: nu scrie totul cu majuscule."
+   },
+   {
+    "id": "e5a-m5",
+    "at": "values",
+    "sec": "values",
+    "t": "mcq",
+    "q": "Care e un „Don't”?",
+    "o": [
+     "Post your home address.",
+     "Keep your password secret.",
+     "Be polite.",
+     "Tell an adult about bullying."
+    ],
+    "a": 0,
+    "e": "Adresa de acasă nu se postează."
+   },
+   {
+    "id": "e5a-m6",
+    "at": "exercitiu",
+    "sec": "exercitiu",
+    "t": "tf",
+    "q": "Dacă o afirmație contrazice textul, o marchezi B și o corectezi.",
+    "a": true,
+    "e": "A = corect, B = incorect (și se corectează)."
+   },
+   {
+    "id": "e5a-1",
+    "at": "final",
+    "sec": "povesti",
+    "t": "mcq",
+    "q": "Ce a făcut Mia care a fost riscant?",
+    "o": [
+     "A scris că aveau casa goală și profilul era public.",
+     "A șters postarea.",
+     "A vorbit cu unchiul ei.",
+     "A scris cu majuscule."
+    ],
+    "a": 0,
+    "e": "A dat informații pe care un străin le poate folosi."
+   },
+   {
+    "id": "e5a-2",
+    "at": "final",
+    "sec": "reguli",
+    "t": "match",
+    "q": "Potrivește regula cu ideea ei.",
+    "pairs": [
+     [
+      "Share with care",
+      "gândește-te înainte să postezi"
+     ],
+     [
+      "Be polite",
+      "nu scrie cu majuscule"
+     ],
+     [
+      "Protect and respect",
+      "nu dai parola"
+     ]
+    ],
+    "e": "Cele trei reguli din text."
+   },
+   {
+    "id": "e5a-3",
+    "at": "final",
+    "sec": "reguli",
+    "t": "tf",
+    "q": "„Cyberbullying” înseamnă hărțuire online.",
+    "a": true,
+    "e": "Cyber = online, bullying = hărțuire."
+   },
+   {
+    "id": "e5a-4",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "Ce faci dacă primești mesaje urâte?",
+    "o": [
+     "Vorbești cu un adult.",
+     "Răspunzi la fel.",
+     "Le trimiți mai departe.",
+     "Ștergi contul prietenilor."
+    ],
+    "a": 0,
+    "e": "Textul: talk to an adult you know."
+   },
+   {
+    "id": "e5a-5",
+    "at": "final",
+    "sec": "values",
+    "t": "mcq",
+    "q": "„Don't write a post about someone when you are angry with them.” Care e motivul?",
+    "o": [
+     "La nervi scrii lucruri pe care le regreți.",
+     "Nu ai voie să scrii despre nimeni.",
+     "Postările nu pot fi șterse.",
+     "Nu ai suficiente prieteni."
+    ],
+    "a": 0,
+    "e": "Gândește înainte; nervii dau postări regretate."
+   },
+   {
+    "id": "e5a-6",
+    "at": "final",
+    "sec": "exercitiu",
+    "t": "tf",
+    "q": "O afirmație marcată B se lasă așa, fără corectare.",
+    "a": false,
+    "e": "La B se corectează afirmația."
+   },
+   {
+    "id": "e5a-7",
+    "at": "final",
+    "sec": "values",
+    "t": "mcq",
+    "q": "Care e un „Do”?",
+    "o": [
+     "Think before you post a photo.",
+     "Forward rumours.",
+     "Share your password.",
+     "Say bad things about others."
+    ],
+    "a": 0,
+    "e": "Gândești înainte să postezi o poză."
+   },
+   {
+    "id": "e5a-8",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "Cuvântul „polite” înseamnă…",
+    "o": [
+     "politicos",
+     "public",
+     "periculos",
+     "puternic"
+    ],
+    "a": 0,
+    "e": "Polite = politicos, amabil."
+   }
+  ],
+  "unit": "engleza-7-u5"
+ },
+ "phrasal-verbs": {
+  "title": "Grammar: Phrasal verbs",
+  "subject": "Limba engleză",
+  "url": "engleza-7/phrasal-verbs.html",
+  "q": [
+   {
+    "id": "e5g-m1",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„Wake up” înseamnă…",
+    "o": [
+     "a (se) trezi",
+     "a adormi",
+     "a se îmbrăca",
+     "a mânca"
+    ],
+    "a": 0,
+    "e": "Wake up = a (se) trezi."
+   },
+   {
+    "id": "e5g-m2",
+    "at": "regula",
+    "sec": "regula",
+    "t": "tf",
+    "q": "Particula unui verb frazal poate schimba sensul verbului.",
+    "a": true,
+    "e": "Look ≠ look up."
+   },
+   {
+    "id": "e5g-m3",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„My computer ___ so I can't do my homework.”",
+    "o": [
+     "broke down",
+     "turned off it",
+     "gave back",
+     "looked after"
+    ],
+    "a": 0,
+    "e": "Break down = se strică."
+   },
+   {
+    "id": "e5g-m4",
+    "at": "separare",
+    "sec": "separare",
+    "t": "mcq",
+    "q": "Cum spui corect „Oprește-l!” despre televizor?",
+    "o": [
+     "Turn it off!",
+     "Turn off it!",
+     "Off turn it!",
+     "Turn it of!"
+    ],
+    "a": 0,
+    "e": "Pronumele între părți."
+   },
+   {
+    "id": "e5g-m5",
+    "at": "separare",
+    "sec": "separare",
+    "t": "tf",
+    "q": "„Look forward to” se poate despărți: „look it forward to”.",
+    "a": false,
+    "e": "Rămâne împreună."
+   },
+   {
+    "id": "e5g-m6",
+    "at": "comparatie",
+    "sec": "comparatie",
+    "t": "mcq",
+    "q": "La un verb prepozițional, obiectul vine…",
+    "o": [
+     "după prepoziție",
+     "înainte de verb",
+     "între verb și prepoziție",
+     "oriunde"
+    ],
+    "a": 0,
+    "e": "Look after my bag."
+   },
+   {
+    "id": "e5g-1",
+    "at": "final",
+    "sec": "regula",
+    "t": "match",
+    "q": "Potrivește verbul frazal cu sensul.",
+    "pairs": [
+     [
+      "give back",
+      "a da înapoi"
+     ],
+     [
+      "get out",
+      "a ieși"
+     ],
+     [
+      "turn off",
+      "a opri"
+     ],
+     [
+      "look forward to",
+      "a aștepta cu nerăbdare"
+     ]
+    ],
+    "e": "Verbe frazale din manual."
+   },
+   {
+    "id": "e5g-2",
+    "at": "final",
+    "sec": "separare",
+    "t": "mcq",
+    "q": "„He threw the box away.” cu pronumele „it”:",
+    "o": [
+     "He threw it away.",
+     "He threw away it.",
+     "He threw away the it.",
+     "He away threw it."
+    ],
+    "a": 0,
+    "e": "Pronumele între părți."
+   },
+   {
+    "id": "e5g-3",
+    "at": "final",
+    "sec": "separare",
+    "t": "mcq",
+    "q": "Care propoziție e corectă?",
+    "o": [
+     "Please turn off your mobile phones.",
+     "Please turn off it your phones.",
+     "Please off turn your phones.",
+     "Please turn your off phones."
+    ],
+    "a": 0,
+    "e": "Turn off + substantiv."
+   },
+   {
+    "id": "e5g-4",
+    "at": "final",
+    "sec": "comparatie",
+    "t": "tf",
+    "q": "La verbul frazal, obiectul poate veni înainte sau după particulă.",
+    "a": true,
+    "e": "Turn the TV off / turn off the TV."
+   },
+   {
+    "id": "e5g-5",
+    "at": "final",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„We ___ the bus; it was full.”",
+    "o": [
+     "couldn't get on",
+     "couldn't give back",
+     "couldn't turn off",
+     "couldn't wake up it"
+    ],
+    "a": 0,
+    "e": "Get on the bus."
+   },
+   {
+    "id": "e5g-6",
+    "at": "final",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Trecutul lui „wake up”:",
+    "o": [
+     "woke up",
+     "waked up",
+     "wakes up",
+     "woken up (trecut simplu)"
+    ],
+    "a": 0,
+    "e": "Wake – woke – woken."
+   },
+   {
+    "id": "e5g-7",
+    "at": "final",
+    "sec": "regula",
+    "t": "tf",
+    "q": "„Key in” înseamnă „a tasta”.",
+    "a": true,
+    "e": "Key in your password."
+   },
+   {
+    "id": "e5g-8",
+    "at": "final",
+    "sec": "comparatie",
+    "t": "mcq",
+    "q": "Care e un verb prepozițional (nu frazal)?",
+    "o": [
+     "look after",
+     "turn off",
+     "give back",
+     "wake up"
+    ],
+    "a": 0,
+    "e": "Look after + obiect, mereu după."
+   }
+  ],
+  "unit": "engleza-7-u5"
+ },
+ "phrases-for-fluency": {
+  "title": "Photostory and Developing speaking: Phrases for fluency, WordWise (just)",
+  "subject": "Limba engleză",
+  "url": "engleza-7/phrases-for-fluency.html",
+  "q": [
+   {
+    "id": "e5h-m1",
+    "at": "dialog",
+    "sec": "dialog",
+    "t": "mcq",
+    "q": "Cine spune că primarul deschide locul, „and that's that”?",
+    "o": [
+     "Zoe",
+     "Sam",
+     "Dan",
+     "Ella"
+    ],
+    "a": 0,
+    "e": "Zoe încheie discuția cu and that's that."
+   },
+   {
+    "id": "e5h-m2",
+    "at": "dialog",
+    "sec": "dialog",
+    "t": "tf",
+    "q": "În dialog, Ella cere confirmare cu „Are you sure?”.",
+    "a": true,
+    "e": "Ea pune la îndoială concluzia."
+   },
+   {
+    "id": "e5h-m3",
+    "at": "expresii",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "„Let's face it” înseamnă…",
+    "o": [
+     "hai să fim sinceri",
+     "hai să mergem",
+     "să ne întâlnim",
+     "nu cred"
+    ],
+    "a": 0,
+    "e": "Introduce o părere sinceră."
+   },
+   {
+    "id": "e5h-m4",
+    "at": "expresii",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "Cum răspunzi politicos „nu cred”?",
+    "o": [
+     "I don't think so.",
+     "I think so.",
+     "Know what?",
+     "Are you sure?"
+    ],
+    "a": 0,
+    "e": "I don't think so."
+   },
+   {
+    "id": "e5h-m5",
+    "at": "just",
+    "sec": "just",
+    "t": "mcq",
+    "q": "„She's just arrived.” Ce înseamnă „just”?",
+    "o": [
+     "tocmai, de curând",
+     "doar",
+     "chiar",
+     "greu"
+    ],
+    "a": 0,
+    "e": "Present perfect + just = tocmai."
+   },
+   {
+    "id": "e5h-m6",
+    "at": "just",
+    "sec": "just",
+    "t": "mcq",
+    "q": "„It's just a joke.” Ce înseamnă „just”?",
+    "o": [
+     "doar",
+     "tocmai",
+     "chiar",
+     "poate"
+    ],
+    "a": 0,
+    "e": "Just a joke = doar o glumă."
+   },
+   {
+    "id": "e5h-1",
+    "at": "final",
+    "sec": "expresii",
+    "t": "match",
+    "q": "Potrivește expresia cu sensul.",
+    "pairs": [
+     [
+      "Let's face it",
+      "hai să fim sinceri"
+     ],
+     [
+      "Are you sure?",
+      "ești sigur?"
+     ],
+     [
+      "and that's that",
+      "și gata"
+     ],
+     [
+      "Know what?",
+      "știi ceva?"
+     ]
+    ],
+    "e": "Expresii pentru fluență."
+   },
+   {
+    "id": "e5h-2",
+    "at": "final",
+    "sec": "just",
+    "t": "mcq",
+    "q": "„The weather is just awful.” Ce înseamnă „just”?",
+    "o": [
+     "chiar, cu adevărat",
+     "doar",
+     "tocmai",
+     "puțin"
+    ],
+    "a": 0,
+    "e": "Just = chiar (intensifică)."
+   },
+   {
+    "id": "e5h-3",
+    "at": "final",
+    "sec": "just",
+    "t": "mcq",
+    "q": "„He was just five.” înseamnă că el avea…",
+    "o": [
+     "doar cinci ani",
+     "tocmai cinci ani",
+     "chiar cinci ani buni",
+     "peste cinci ani"
+    ],
+    "a": 0,
+    "e": "Just = doar."
+   },
+   {
+    "id": "e5h-4",
+    "at": "final",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "„She opens parks, libraries, that sort of thing.” Ce înseamnă „that sort of thing”?",
+    "o": [
+     "și altele de felul ăsta",
+     "doar parcuri",
+     "o regulă",
+     "nimic"
+    ],
+    "a": 0,
+    "e": "Și lucruri asemănătoare."
+   },
+   {
+    "id": "e5h-5",
+    "at": "final",
+    "sec": "expresii",
+    "t": "tf",
+    "q": "„Know what?” introduce o idee sau o veste.",
+    "a": true,
+    "e": "Atrage atenția."
+   },
+   {
+    "id": "e5h-6",
+    "at": "final",
+    "sec": "just",
+    "t": "mcq",
+    "q": "„I've just seen a fantastic film.” înseamnă că ai văzut filmul…",
+    "o": [
+     "de curând",
+     "doar o parte",
+     "chiar de două ori",
+     "niciodată"
+    ],
+    "a": 0,
+    "e": "Have just + participiu = tocmai."
+   },
+   {
+    "id": "e5h-7",
+    "at": "final",
+    "sec": "expresii",
+    "t": "tf",
+    "q": "„Let's face it” se folosește în scrisori oficiale.",
+    "a": false,
+    "e": "E pentru conversație."
+   },
+   {
+    "id": "e5h-8",
+    "at": "final",
+    "sec": "just",
+    "t": "mcq",
+    "q": "Care propoziție e corectă?",
+    "o": [
+     "She has just arrived.",
+     "She has just arrive.",
+     "She just has arrive.",
+     "She are just arrived."
+    ],
+    "a": 0,
+    "e": "Has just + participiu."
+   }
+  ],
+  "unit": "engleza-7-u5"
+ },
+ "prepositional-verbs": {
+  "title": "Grammar: Prepositional verbs",
+  "subject": "Limba engleză",
+  "url": "engleza-7/prepositional-verbs.html",
+  "q": [
+   {
+    "id": "e5f-m1",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„I listen ___ music.”",
+    "o": [
+     "to",
+     "at",
+     "of",
+     "on"
+    ],
+    "a": 0,
+    "e": "Listen to."
+   },
+   {
+    "id": "e5f-m2",
+    "at": "regula",
+    "sec": "regula",
+    "t": "tf",
+    "q": "Într-un verb prepozițional, cele două părți se pot despărți.",
+    "a": false,
+    "e": "Nu se despart."
+   },
+   {
+    "id": "e5f-m3",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„Look after” înseamnă…",
+    "o": [
+     "a avea grijă de",
+     "a căuta",
+     "a asculta",
+     "a privi în urmă"
+    ],
+    "a": 0,
+    "e": "Look after = a avea grijă."
+   },
+   {
+    "id": "e5f-m4",
+    "at": "obiect",
+    "sec": "obiect",
+    "t": "mcq",
+    "q": "„She is thinking of ___ to Canada.”",
+    "o": [
+     "going",
+     "go",
+     "went",
+     "goes"
+    ],
+    "a": 0,
+    "e": "După prepoziție: -ing."
+   },
+   {
+    "id": "e5f-m5",
+    "at": "obiect",
+    "sec": "obiect",
+    "t": "mcq",
+    "q": "„I'm waiting ___ the bus.”",
+    "o": [
+     "for",
+     "to",
+     "of",
+     "at"
+    ],
+    "a": 0,
+    "e": "Wait for."
+   },
+   {
+    "id": "e5f-m6",
+    "at": "exercitiu",
+    "sec": "exercitiu",
+    "t": "mcq",
+    "q": "„I agree ___ you.”",
+    "o": [
+     "with",
+     "to",
+     "of",
+     "for"
+    ],
+    "a": 0,
+    "e": "Agree with."
+   },
+   {
+    "id": "e5f-1",
+    "at": "final",
+    "sec": "regula",
+    "t": "match",
+    "q": "Potrivește verbul cu sensul.",
+    "pairs": [
+     [
+      "believe in",
+      "a crede în"
+     ],
+     [
+      "look for",
+      "a căuta"
+     ],
+     [
+      "wait for",
+      "a aștepta"
+     ],
+     [
+      "talk about",
+      "a vorbi despre"
+     ]
+    ],
+    "e": "Verbe prepoziționale."
+   },
+   {
+    "id": "e5f-2",
+    "at": "final",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„Can you explain this word ___ me?”",
+    "o": [
+     "to",
+     "for",
+     "with",
+     "of"
+    ],
+    "a": 0,
+    "e": "Explain to."
+   },
+   {
+    "id": "e5f-3",
+    "at": "final",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„He reminds me ___ you.”",
+    "o": [
+     "of",
+     "for",
+     "to",
+     "by"
+    ],
+    "a": 0,
+    "e": "Remind of."
+   },
+   {
+    "id": "e5f-4",
+    "at": "final",
+    "sec": "obiect",
+    "t": "tf",
+    "q": "Prepoziția este urmată de un obiect.",
+    "a": true,
+    "e": "Regula din manual."
+   },
+   {
+    "id": "e5f-5",
+    "at": "final",
+    "sec": "obiect",
+    "t": "mcq",
+    "q": "Care propoziție e corectă?",
+    "o": [
+     "I don't want to listen to it.",
+     "I don't want to listen it to.",
+     "I don't want listen to it.",
+     "I don't want to listen at it."
+    ],
+    "a": 0,
+    "e": "Listen to + it."
+   },
+   {
+    "id": "e5f-6",
+    "at": "final",
+    "sec": "exercitiu",
+    "t": "mcq",
+    "q": "„I thanked him ___ the flowers.”",
+    "o": [
+     "for",
+     "to",
+     "about",
+     "in"
+    ],
+    "a": 0,
+    "e": "Thank … for."
+   },
+   {
+    "id": "e5f-7",
+    "at": "final",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„How can we protect children ___ dangerous material?”",
+    "o": [
+     "from",
+     "to",
+     "of",
+     "with"
+    ],
+    "a": 0,
+    "e": "Protect from."
+   },
+   {
+    "id": "e5f-8",
+    "at": "final",
+    "sec": "exercitiu",
+    "t": "tf",
+    "q": "„I believe on ghosts” este corectă.",
+    "a": false,
+    "e": "Corect: believe in."
+   }
+  ],
+  "unit": "engleza-7-u5"
  },
  "school-email": {
   "title": "Writing: An email describing your school routine",
@@ -7337,6 +9406,202 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u4"
+ },
+ "social-networking": {
+  "title": "Recapitulare: Social networking",
+  "subject": "Limba engleză",
+  "url": "engleza-7/social-networking.html",
+  "q": [
+   {
+    "id": "e5z-m1",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "„Everyone” cere verbul la…",
+    "o": [
+     "singular",
+     "plural",
+     "doar trecut",
+     "infinitiv cu to"
+    ],
+    "a": 0,
+    "e": "Everyone is here."
+   },
+   {
+    "id": "e5z-m2",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "„To upload” înseamnă…",
+    "o": [
+     "a încărca pe internet",
+     "a descărca",
+     "a șterge",
+     "a instala"
+    ],
+    "a": 0,
+    "e": "Upload = spre internet."
+   },
+   {
+    "id": "e5z-m3",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Un verb prepozițional se poate despărți: „wait the bus for”.",
+    "a": false,
+    "e": "Nu se desparte: wait for the bus."
+   },
+   {
+    "id": "e5z-m4",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Cum corectezi „Please turn off it”?",
+    "o": [
+     "Please turn it off.",
+     "Please off turn it.",
+     "Please turn off it please.",
+     "Please turned off it."
+    ],
+    "a": 0,
+    "e": "Pronumele între părți."
+   },
+   {
+    "id": "e5z-m5",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„I phoned, but ___ answered.”",
+    "o": [
+     "no one",
+     "anyone",
+     "everything",
+     "nowhere"
+    ],
+    "a": 0,
+    "e": "Nimeni → no one."
+   },
+   {
+    "id": "e5z-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "„___ of them were the right size.” (niciunul)",
+    "o": [
+     "None",
+     "All",
+     "Any",
+     "Some of them none"
+    ],
+    "a": 0,
+    "e": "None of them."
+   },
+   {
+    "id": "e5z-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Cuvântul „just” în „She's just arrived” înseamnă…",
+    "o": [
+     "tocmai",
+     "doar",
+     "chiar",
+     "poate"
+    ],
+    "a": 0,
+    "e": "Present perfect + just = tocmai."
+   },
+   {
+    "id": "e5z-3",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "„I ___ music every day.”",
+    "o": [
+     "listen to",
+     "listen",
+     "hear at",
+     "look for"
+    ],
+    "a": 0,
+    "e": "Listen to."
+   },
+   {
+    "id": "e5z-4",
+    "at": "final",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Un anunț (notice) e afișat public.",
+    "a": true,
+    "e": "Notice."
+   },
+   {
+    "id": "e5z-5",
+    "at": "final",
+    "sec": "test",
+    "t": "match",
+    "q": "Potrivește cuvântul cu sensul.",
+    "pairs": [
+     [
+      "password",
+      "parolă"
+     ],
+     [
+      "download",
+      "a descărca"
+     ],
+     [
+      "scribe",
+      "copist"
+     ],
+     [
+      "advice",
+      "sfat"
+     ]
+    ],
+    "e": "Cuvinte din unitate."
+   },
+   {
+    "id": "e5z-6",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Cum încurajezi un prieten?",
+    "o": [
+     "Go for it!",
+     "Forget it.",
+     "Don't bother.",
+     "It's too difficult."
+    ],
+    "a": 0,
+    "e": "Încurajare."
+   },
+   {
+    "id": "e5z-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Cuvântul „advise” este…",
+    "o": [
+     "un verb",
+     "un substantiv",
+     "o prepoziție",
+     "un adverb"
+    ],
+    "a": 0,
+    "e": "Advise (cu s) = a sfătui."
+   },
+   {
+    "id": "e5z-8",
+    "at": "final",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Gutenberg a inventat tiparul în Europa, în jurul anilor 1440–1450.",
+    "a": true,
+    "e": "Strasbourg, Mainz."
+   }
+  ],
+  "unit": "engleza-7-u5"
  },
  "subject-verb": {
   "title": "Grammar: Subject–verb agreement",
@@ -8163,6 +10428,247 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u4"
+ },
+ "web-page-advice": {
+  "title": "Writing: A web page giving advice",
+  "subject": "Limba engleză",
+  "url": "engleza-7/web-page-advice.html",
+  "q": [
+   {
+    "id": "e5k-m1",
+    "at": "model",
+    "sec": "model",
+    "t": "mcq",
+    "q": "O pagină web cu sfaturi are, de obicei…",
+    "o": [
+     "introducere și puncte cu titluri scurte",
+     "doar o poveste",
+     "doar poze",
+     "un singur cuvânt"
+    ],
+    "a": 0,
+    "e": "Introducere + bullet points."
+   },
+   {
+    "id": "e5k-m2",
+    "at": "model",
+    "sec": "model",
+    "t": "tf",
+    "q": "Un sfat începe adesea cu un verb la imperativ.",
+    "a": true,
+    "e": "Use, Keep, Be, Take."
+   },
+   {
+    "id": "e5k-m3",
+    "at": "sfaturi",
+    "sec": "sfaturi",
+    "t": "mcq",
+    "q": "Care propoziție e un sfat?",
+    "o": [
+     "Make sure you log out.",
+     "I think games are fun.",
+     "He logs out.",
+     "It was a nice day."
+    ],
+    "a": 0,
+    "e": "Make sure you + verb = sfat."
+   },
+   {
+    "id": "e5k-m4",
+    "at": "sfaturi",
+    "sec": "sfaturi",
+    "t": "mcq",
+    "q": "„You ___ close the window.” (sfat; fără to)",
+    "o": [
+     "should",
+     "should to",
+     "ought",
+     "had"
+    ],
+    "a": 0,
+    "e": "Should + verb."
+   },
+   {
+    "id": "e5k-m5",
+    "at": "adverbe",
+    "sec": "adverbe",
+    "t": "mcq",
+    "q": "Unde stă „carefully”: „Read the rules ___.”",
+    "o": [
+     "carefully (la sfârșit)",
+     "carefully read",
+     "read carefully the",
+     "the carefully rules"
+    ],
+    "a": 0,
+    "e": "Adverb de mod: la sfârșit."
+   },
+   {
+    "id": "e5k-m6",
+    "at": "scrie",
+    "sec": "scrie",
+    "t": "tf",
+    "q": "Textul din manual cere cca 100 de cuvinte.",
+    "a": true,
+    "e": "About 100 words."
+   },
+   {
+    "id": "e5k-1",
+    "at": "final",
+    "sec": "sfaturi",
+    "t": "match",
+    "q": "Potrivește expresia cu rolul ei.",
+    "pairs": [
+     [
+      "Never …",
+      "interdicție puternică"
+     ],
+     [
+      "Make sure you …",
+      "ai grijă să …"
+     ],
+     [
+      "You should …",
+      "sfat"
+     ],
+     [
+      "Don't …",
+      "interdicție"
+     ]
+    ],
+    "e": "Limbajul sfaturilor."
+   },
+   {
+    "id": "e5k-2",
+    "at": "final",
+    "sec": "sfaturi",
+    "t": "mcq",
+    "q": "„You ought ___ ask an adult.”",
+    "o": [
+     "to",
+     "-",
+     "of",
+     "for"
+    ],
+    "a": 0,
+    "e": "Ought to."
+   },
+   {
+    "id": "e5k-3",
+    "at": "final",
+    "sec": "adverbe",
+    "t": "mcq",
+    "q": "Cum pui „always” în „You should log out”?",
+    "o": [
+     "You should always log out.",
+     "Always you should log out.",
+     "You should log always out.",
+     "You should log out always."
+    ],
+    "a": 0,
+    "e": "Înaintea verbului principal."
+   },
+   {
+    "id": "e5k-4",
+    "at": "final",
+    "sec": "adverbe",
+    "t": "mcq",
+    "q": "Cum pui „politely” în „Ask them to go somewhere else”?",
+    "o": [
+     "Ask them to go somewhere else politely.",
+     "Politely ask them to go somewhere else.",
+     "Ask politely them to go somewhere else.",
+     "Ask them politely to somewhere go else."
+    ],
+    "a": 0,
+    "e": "Adverbul de mod, la sfârșit."
+   },
+   {
+    "id": "e5k-5",
+    "at": "final",
+    "sec": "sfaturi",
+    "t": "tf",
+    "q": "„You should to log out.” este corectă.",
+    "a": false,
+    "e": "Should + verb fără to."
+   },
+   {
+    "id": "e5k-6",
+    "at": "final",
+    "sec": "model",
+    "t": "mcq",
+    "q": "Primul punct din modelul nostru are titlul…",
+    "o": [
+     "Use a nickname!",
+     "Take breaks!",
+     "Be polite!",
+     "Keep your password secret!"
+    ],
+    "a": 0,
+    "e": "Primul punct din model."
+   },
+   {
+    "id": "e5k-7",
+    "at": "final",
+    "sec": "scrie",
+    "t": "mcq",
+    "q": "Ce pui în introducere?",
+    "o": [
+     "de ce contează siguranța și cui îi sunt sfaturile",
+     "o glumă",
+     "toate sfaturile",
+     "semnătura"
+    ],
+    "a": 0,
+    "e": "Scopul textului."
+   },
+   {
+    "id": "e5k-9",
+    "at": "final",
+    "sec": "sfaturi",
+    "t": "mcq",
+    "q": "„Let me give you some ___.” (substantiv)",
+    "o": [
+     "advice",
+     "advise",
+     "advices",
+     "an advise"
+    ],
+    "a": 0,
+    "e": "Advice (cu c) e substantivul; advise (cu s) e verbul."
+   },
+   {
+    "id": "e5k-10",
+    "at": "final",
+    "sec": "sfaturi",
+    "t": "mcq",
+    "q": "„I'd ___ against it, to be honest.” (verb)",
+    "o": [
+     "advise",
+     "advice",
+     "advices",
+     "advisor"
+    ],
+    "a": 0,
+    "e": "Advise against = a sfătui să nu faci ceva."
+   },
+   {
+    "id": "e5k-8",
+    "at": "final",
+    "sec": "sfaturi",
+    "t": "mcq",
+    "q": "„Had better” se folosește pentru…",
+    "o": [
+     "sfat puternic",
+     "trecut",
+     "întrebare",
+     "comparație"
+    ],
+    "a": 0,
+    "e": "Had better = ar fi mai bine să."
+   }
+  ],
+  "unit": "engleza-7-u5"
  },
  "centrul-greutate": {
   "title": "Centrul de greutate",
@@ -27727,4 +30233,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

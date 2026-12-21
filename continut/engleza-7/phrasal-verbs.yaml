@@ -1,0 +1,142 @@
+slug: phrasal-verbs
+titlu: "Grammar: Phrasal verbs"
+eticheta: "Limba engleză · Unitatea 5 · Lecția 7 din 12"
+intrebare: "De ce „turn off the TV” și „turn the TV off” sunt amândouă corecte, dar „turn off it” nu?"
+intro: "**Verbele frazale** (*phrasal verbs*): verb + **particulă adverbială** (*up, off, on, out, away, back, down…*) care schimbă sensul verbului. Care se pot **despărți** și care nu, unde pui pronumele, lista din manual (*key in, break down, turn off, wake up, get on, get out, give back, look forward to*) și cum le deosebești de verbele prepoziționale. Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 30 de minute
+descriere: "Phrasal verbs în engleză, clasa a VII-a: turn off, wake up, give back, break down, get on, look forward to, cu reguli de separare, pronume și exerciții ca la test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un întrerupător care se închide și o lampă care se stinge"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="130" y="80" width="140" height="240" rx="20" fill="#e9e1d6" stroke="#b4530a" stroke-width="8"/><rect x="170" y="130" width="60" height="140" rx="12" fill="#b4530a"/><rect x="176" y="198" width="48" height="66" rx="8" fill="#fff"/><path d="M300 150l30-30M300 190h44M300 230l30 30" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Care propoziție e corectă?"
+  variante: "a) Please turn off it. · b) Please turn it off. · c) Please turn it of."
+  raspuns: |
+    **b)** Când obiectul este un **pronume** (*it, them, him, her*), el se pune **între** cele două părți ale verbului frazal: *turn **it** off*. *Turn off it* nu e corect.
+sectiuni:
+- id: regula
+  titlu: "Ce e un verb frazal"
+  toc: Regula
+  md: |
+    Un **verb frazal** are **două părți**: un **verb principal** și o **particulă adverbială** (*up, off, on, out, away, back, down, in, over, around…*). Particula **schimbă sensul** verbului: *look* = a privi, dar *look up* = a căuta (într-un dicționar), iar *look after* = a avea grijă.
+
+    :::cards
+    **key in** = a tasta, a introduce (*key in your password*)
+    **break down** = a se strica (*My computer broke down.*)
+    **turn off** = a opri, a stinge (*Please turn off your mobile phones.*)
+    **wake up** = a (se) trezi (*He woke up the baby.*)
+    **get on** = a urca (într-un autobuz, tren) (*We couldn't get on the bus.*)
+    **get out** = a ieși, a pleca (*He told him to get out.*)
+    **give back** = a da înapoi (*I have to give the books back to Lisa.*)
+    **look forward to** = a aștepta cu nerăbdare (*What are you looking forward to?*)
+    :::
+
+    Câteva particule frecvente: *around, at, away, down, in, off, on, out, over, round, up*. Exemple: *bring in, go around, look up, put away, take off*.
+
+    :::test
+    La test completezi propoziții cu verbul frazal potrivit, la forma corectă (*turned off, broke down, looking forward to*). Citește **sensul** propoziției și verifică timpul verbului: la trecut, *break down* devine *broke down*, *wake up* devine *woke up*, *give back* devine *gave back*.
+    ---
+    Mulți vorbitori de română caută o traducere cuvânt cu cuvânt. Nu merge: *give up* nu înseamnă „a da sus”, ci „a renunța”. Verbele frazale se învață ca **expresii întregi**, împreună cu sensul lor.
+    :::
+
+    [[lab frazale]]
+
+    [[mini]]
+- id: separare
+  titlu: "Se pot despărți sau nu?"
+  toc: Separare
+  md: |
+    Cele două părți ale unui verb frazal pot fi **împreună** sau **despărțite**, în funcție de verb:
+
+    - Unele verbe frazale **nu se pot despărți**: ele rămân împreună. *They're looking forward **to it**.* (nu *looking it forward to*)
+    - Altele **se pot despărți**: obiectul stă **între** cele două părți sau **după** particulă. *He threw **the box** away.* sau *He threw away **the box**.*
+    - Dacă obiectul e un **pronume** (*it, them, him, her*), el stă **între** părți: *He threw **it** away.* (nu *threw away it*).
+
+    :::sortare Se poate despărți?
+    nota: Dacă poți pune obiectul între părți (turn the TV off), e separabil. Dacă verbul nu are obiect sau obiectul stă mereu după, nu.
+    cutii: se poate despărți | nu se poate despărți
+    - turn off (the TV) | 1 | Turn the TV off.
+    - give back (the book) | 1 | Give the book back.
+    - throw away (the box) | 1 | Throw the box away.
+    - put away (the toys) | 1 | Put the toys away.
+    - wake up (the baby) | 1 | Wake the baby up.
+    - look forward to (the party) | 2 | Mereu împreună: look forward to the party.
+    - get on (the bus) | 2 | Nu spui get the bus on.
+    - break down (a computer) | 2 | Fără obiect: My computer broke down.
+    - get out | 2 | Fără obiect.
+    :::
+
+    :::ro Verbele frazale în română
+    Româna are și ea verbe cu mici cuvinte care schimbă sensul (*a se da jos, a da înapoi, a pune deoparte*), dar nu le pune în aceeași ordine. În engleză, pronumele **între** părți (*turn it off*) este cea mai frecventă capcană.
+    :::
+
+    [[mini]]
+- id: comparatie
+  titlu: "Verbe frazale sau prepoziționale?"
+  toc: Comparație
+  md: |
+    Cele două tipuri arată la fel (verb + cuvânt scurt), dar diferența e **unde stă obiectul**:
+
+    | | Verb prepozițional | Verb frazal |
+    |---|---|---|
+    | **Obiectul** | mereu **după** prepoziție | **înainte sau după** particulă |
+    | **Exemplu** | *look **after** my bag* (nu *look my bag after*) | *look **up** a word* / *look a word **up*** |
+
+    :::rezolvat Exemplu rezolvat: unde pui pronumele?
+    *Please turn off the lights.* Rescrie propoziția cu *them*.
+    - *Them* este un pronume, deci stă **între** cele două părți.
+    - *Turn off* e frazal separabil.
+    - Răspuns: ***Please turn them off.*** (nu *turn off them*).
+    :::
+
+    :::randul Rândul tău: completează
+    Completează cu un singur cuvânt: *Please turn it ___.* (a opri)
+    raspuns: off
+    indiciu: Verbul frazal e *turn off*, iar pronumele stă între cele două părți.
+    rezolvare: ***off***: *Please turn it off.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Phrasal verb** = verb + **particulă adverbială** (*up, off, on, out, away, back, down*)."
+- "Particula **schimbă sensul**: *look* ≠ *look up* ≠ *look after*."
+- "Unele verbe frazale **nu se despart** (*look forward to*); altele **se despart** (*turn the TV off*)."
+- "Pronumele (**it, them, him**) stă **între** cele două părți: *turn it off*."
+- "**Prepozițional**: obiect doar **după**; **frazal**: obiect **înainte sau după** particulă."
+greseli:
+- ["Turn off it.", "Turn **it off**."]
+- ["She woke up him.", "She woke **him up**."]
+- ["I'm looking it forward to.", "I'm looking forward **to it**."]
+- ["The bus was full, we couldn't get the bus on.", "We couldn't **get on** the bus."]
+glosar:
+- [phrasal verb, "verb frazal"]
+- [particle, "particulă (adverbială)"]
+- [turn off, "a opri, a stinge"]
+- [wake up, "a (se) trezi"]
+- [give back, "a da înapoi"]
+- [break down, "a se strica"]
+- [get on, "a urca (în mijloc de transport)"]
+- [get out, "a ieși"]
+- [look forward to, "a aștepta cu nerăbdare"]
+- [key in, "a tasta"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 5, „Grammar: Phrasal verbs”. Lista și exemplele sunt rescrise."
+- "[Cambridge Dictionary: Phrasal verbs and multi-word verbs](https://dictionary.cambridge.org/grammar/british-grammar/phrasal-verbs-and-multi-word-verbs): ordinea obiectului la verbele frazale."
+- "[Wikipedia: Phrasal verb](https://en.wikipedia.org/wiki/Phrasal_verb): particula se pune după pronume (*She handed it in*)."
+linkuri_subsol:
+- [prepositional-verbs.html, "Lecția anterioară: Prepositional verbs"]
+- [phrases-for-fluency.html, "Lecția următoare: Photostory, phrases for fluency"]
+intrebari:
+- {id: "e5g-m1", at: regula, sec: regula, t: mcq, q: "„Wake up” înseamnă…", o: ["a (se) trezi", "a adormi", "a se îmbrăca", "a mânca"], a: 0, e: "Wake up = a (se) trezi."}
+- {id: "e5g-m2", at: regula, sec: regula, t: tf, q: "Particula unui verb frazal poate schimba sensul verbului.", a: true, e: "Look ≠ look up."}
+- {id: "e5g-m3", at: regula, sec: regula, t: mcq, q: "„My computer ___ so I can't do my homework.”", o: ["broke down", "turned off it", "gave back", "looked after"], a: 0, e: "Break down = se strică."}
+- {id: "e5g-m4", at: separare, sec: separare, t: mcq, q: "Cum spui corect „Oprește-l!” despre televizor?", o: ["Turn it off!", "Turn off it!", "Off turn it!", "Turn it of!"], a: 0, e: "Pronumele între părți."}
+- {id: "e5g-m5", at: separare, sec: separare, t: tf, q: "„Look forward to” se poate despărți: „look it forward to”.", a: false, e: "Rămâne împreună."}
+- {id: "e5g-m6", at: comparatie, sec: comparatie, t: mcq, q: "La un verb prepozițional, obiectul vine…", o: ["după prepoziție", "înainte de verb", "între verb și prepoziție", "oriunde"], a: 0, e: "Look after my bag."}
+- {id: "e5g-1", at: final, sec: regula, t: match, q: "Potrivește verbul frazal cu sensul.", pairs: [["give back", "a da înapoi"], ["get out", "a ieși"], ["turn off", "a opri"], ["look forward to", "a aștepta cu nerăbdare"]], e: "Verbe frazale din manual."}
+- {id: "e5g-2", at: final, sec: separare, t: mcq, q: "„He threw the box away.” cu pronumele „it”:", o: ["He threw it away.", "He threw away it.", "He threw away the it.", "He away threw it."], a: 0, e: "Pronumele între părți."}
+- {id: "e5g-3", at: final, sec: separare, t: mcq, q: "Care propoziție e corectă?", o: ["Please turn off your mobile phones.", "Please turn off it your phones.", "Please off turn your phones.", "Please turn your off phones."], a: 0, e: "Turn off + substantiv."}
+- {id: "e5g-4", at: final, sec: comparatie, t: tf, q: "La verbul frazal, obiectul poate veni înainte sau după particulă.", a: true, e: "Turn the TV off / turn off the TV."}
+- {id: "e5g-5", at: final, sec: regula, t: mcq, q: "„We ___ the bus; it was full.”", o: ["couldn't get on", "couldn't give back", "couldn't turn off", "couldn't wake up it"], a: 0, e: "Get on the bus."}
+- {id: "e5g-6", at: final, sec: regula, t: mcq, q: "Trecutul lui „wake up”:", o: ["woke up", "waked up", "wakes up", "woken up (trecut simplu)"], a: 0, e: "Wake – woke – woken."}
+- {id: "e5g-7", at: final, sec: regula, t: tf, q: "„Key in” înseamnă „a tasta”.", a: true, e: "Key in your password."}
+- {id: "e5g-8", at: final, sec: comparatie, t: mcq, q: "Care e un verb prepozițional (nu frazal)?", o: ["look after", "turn off", "give back", "wake up"], a: 0, e: "Look after + obiect, mereu după."}

@@ -1,0 +1,147 @@
+slug: prepositional-verbs
+titlu: "Grammar: Prepositional verbs"
+eticheta: "Limba engleză · Unitatea 5 · Lecția 6 din 12"
+intrebare: "De ce zici „I listen to music” (cu to), „I look for my keys” (cu for) și „I believe in ghosts” (cu in), nu doar „listen music”?"
+intro: "**Verbele prepoziționale** (*prepositional verbs*): verb + prepoziție care **nu se despart** și sunt urmate de un obiect. Lista din manual (*believe in, look for, look after, listen to, wait for, think of, thank for, explain to, remind of, agree with, protect from, talk about*), regula și exerciții ca la test. Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 30 de minute
+descriere: "Verbe prepoziționale în engleză, clasa a VII-a: believe in, look for, look after, listen to, wait for, think of, thank for, explain to, agree with, protect from, cu reguli și exerciții ca la test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: două piese de puzzle prinse una de alta, verbul și prepoziția"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M60 150h110v-20a22 22 0 1144 0v20h20v110H60z" fill="#b4530a"/><path d="M234 150h106v110H234v-30a22 22 0 100-44z" fill="#f0a05a"/></svg>
+ghiceste:
+  intrebare: "Care propoziție e corectă?"
+  variante: "a) I listen music every day. · b) I listen to music every day. · c) I listen at music every day."
+  raspuns: |
+    **b)** *Listen* se folosește cu **to**: *listen to* este un **verb prepozițional**. Prepoziția face parte din verb și nu se poate lăsa deoparte.
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    Un **verb prepozițional** are **două părți**: un **verb** și o **prepoziție** (*to, for, in, of, about, with, from, after…*). Regula din manual:
+
+    - Cele două părți **nu se despart**. Obiectul vine **după** prepoziție: *I'm waiting **for** the bus.* (nu *I'm waiting the bus for*).
+    - Prepoziția este **întotdeauna** urmată de un obiect.
+    - Obiectul poate fi un **substantiv** (*the bus*), un **pronume** (*it, him, them*) sau o formă în **-ing** (*thinking of going*).
+
+    **Lista din manual**, cu sensul în română:
+
+    :::cards
+    **believe in** = a crede în (*I believe in ghosts.*)
+    **look for** = a căuta (*I'm looking for my keys.*)
+    **look after** = a avea grijă de (*Could you look after my cat?*)
+    **listen to** = a asculta (*She listens to the radio.*)
+    **wait for** = a aștepta (*They're waiting for the bus.*)
+    **think of** = a se gândi la (*She's thinking of going to Canada.*)
+    **thank for** = a mulțumi pentru (*I thanked him for the flowers.*)
+    **explain to** = a explica cuiva (*Can you explain this word to me?*)
+    **remind of** = a aminti de (*He reminds me of you.*)
+    **agree with** = a fi de acord cu (*I agree with Mike.*)
+    **protect from** = a proteja de (*How can we protect children from dangerous material?*)
+    **talk about** = a vorbi despre (*We talked about a lot of things.*)
+    :::
+
+    :::test
+    La test completezi propoziții cu un verb prepozițional din listă (*believe in, look for, wait for…*) și cu forma lui corectă (*looking, waits, thanked*). Verifică **timpul** și persoana: *She listens to…* (cu -s la el/ea), *I thanked him for…* (trecut).
+    ---
+    Cu ce prepoziție se folosește un verb nu se poate deduce din română: în engleză trebuie **învățat împreună**. De exemplu, *a asculta* se spune cu **to** (*listen to*), dar *a căuta* cu **for** (*look for*), iar *a mulțumi cuiva pentru ceva* cu **for** (*thank … for*). Se învață ca o expresie întreagă.
+    :::
+
+    [[lab prepozitionale]]
+
+    [[mini]]
+- id: obiect
+  titlu: "Obiectul și forma -ing"
+  toc: Obiect
+  md: |
+    Obiectul care vine imediat **după** prepoziție poate fi:
+
+    - un **substantiv**: *Somebody broke **into** his car.*
+    - un **pronume**: *I don't like this CD. I don't want to listen **to** it any more.*
+    - o formă în **-ing**: *Getting to the final depends **on** winning the semi-final.*
+
+    Dacă vine un verb după prepoziție, el are mereu forma **-ing**: *I'm thinking **of going** to Canada.* Nu spune *thinking of go*.
+
+    :::rezolvat Exemplu rezolvat: completează cu verbul prepozițional
+    *You can borrow this book, but please ___ it.* (verbe: look after / listen to)
+    - Cartea e împrumutată, deci ai grijă de ea.
+    - *Look after* = a avea grijă de.
+    - Răspuns: ***look after*** (*please look after it*).
+    :::
+
+    :::randul Rândul tău: completează
+    *My sister is ___ going to Canada.* (se gândește la; verbul: think of)
+    raspuns: thinking of
+    indiciu: Verbul e la prezent continuu: -ing.
+    rezolvare: ***thinking of***: *is thinking of going*.
+    :::
+
+    [[mini]]
+- id: exercitiu
+  titlu: "Exersează"
+  toc: Exersează
+  md: |
+    :::sortare Ce prepoziție?
+    nota: Fiecare verb se învață cu prepoziția lui.
+    cutii: to | for | of | in | with
+    - listen ___ music | 1 | listen to
+    - explain it ___ me | 1 | explain to me
+    - look ___ my keys | 2 | look for
+    - wait ___ the bus | 2 | wait for
+    - thank him ___ the flowers | 2 | thank for
+    - think ___ you | 3 | think of
+    - remind me ___ my brother | 3 | remind of
+    - believe ___ ghosts | 4 | believe in
+    - agree ___ my friend | 5 | agree with
+    :::
+
+    :::rezolvat Exemplu rezolvat: care prepoziție?
+    *She ___ the radio a lot.* (listens to / listens at)
+    - Verbul *listen* se leagă de obiect prin **to**.
+    - La el/ea prezentul cere -s la verb: *listens*.
+    - Răspuns: ***listens to*** (*She listens to the radio a lot*).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Prepositional verb** = **verb + prepoziție**, care **nu se despart**."
+- "Prepoziția e urmată de un **obiect**: substantiv, pronume (*it, him*) sau **-ing**."
+- "**listen to, wait for, look for, look after, believe in, talk about, agree with**."
+- "**think of / remind of / protect from / thank … for / explain … to**."
+- "Verb după prepoziție: **-ing** (*thinking of going*)."
+greseli:
+- ["I listen music.", "I listen **to** music."]
+- ["I'm waiting the bus for.", "I'm waiting **for** the bus."]
+- ["thinking of go", "thinking of **going** (după prepoziție: -ing)"]
+- ["agree to him", "agree **with** him"]
+glosar:
+- [prepositional verb, "verb prepozițional"]
+- [preposition, "prepoziție"]
+- [object, "obiect (complement)"]
+- [believe in, "a crede în"]
+- [look for, "a căuta"]
+- [look after, "a avea grijă de"]
+- [listen to, "a asculta"]
+- [wait for, "a aștepta"]
+- [agree with, "a fi de acord cu"]
+- [protect from, "a proteja de"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 5, „Grammar: Prepositional verbs”. Lista și exemplele sunt rescrise."
+- "[Cambridge Dictionary: Phrasal verbs and multi-word verbs](https://dictionary.cambridge.org/grammar/british-grammar/phrasal-verbs-and-multi-word-verbs): verbe prepoziționale și verbe cu particulă."
+linkuri_subsol:
+- [messages.html, "Lecția anterioară: Reading: Messages"]
+- [phrasal-verbs.html, "Lecția următoare: Phrasal verbs"]
+intrebari:
+- {id: "e5f-m1", at: regula, sec: regula, t: mcq, q: "„I listen ___ music.”", o: ["to", "at", "of", "on"], a: 0, e: "Listen to."}
+- {id: "e5f-m2", at: regula, sec: regula, t: tf, q: "Într-un verb prepozițional, cele două părți se pot despărți.", a: false, e: "Nu se despart."}
+- {id: "e5f-m3", at: regula, sec: regula, t: mcq, q: "„Look after” înseamnă…", o: ["a avea grijă de", "a căuta", "a asculta", "a privi în urmă"], a: 0, e: "Look after = a avea grijă."}
+- {id: "e5f-m4", at: obiect, sec: obiect, t: mcq, q: "„She is thinking of ___ to Canada.”", o: ["going", "go", "went", "goes"], a: 0, e: "După prepoziție: -ing."}
+- {id: "e5f-m5", at: obiect, sec: obiect, t: mcq, q: "„I'm waiting ___ the bus.”", o: ["for", "to", "of", "at"], a: 0, e: "Wait for."}
+- {id: "e5f-m6", at: exercitiu, sec: exercitiu, t: mcq, q: "„I agree ___ you.”", o: ["with", "to", "of", "for"], a: 0, e: "Agree with."}
+- {id: "e5f-1", at: final, sec: regula, t: match, q: "Potrivește verbul cu sensul.", pairs: [["believe in", "a crede în"], ["look for", "a căuta"], ["wait for", "a aștepta"], ["talk about", "a vorbi despre"]], e: "Verbe prepoziționale."}
+- {id: "e5f-2", at: final, sec: regula, t: mcq, q: "„Can you explain this word ___ me?”", o: ["to", "for", "with", "of"], a: 0, e: "Explain to."}
+- {id: "e5f-3", at: final, sec: regula, t: mcq, q: "„He reminds me ___ you.”", o: ["of", "for", "to", "by"], a: 0, e: "Remind of."}
+- {id: "e5f-4", at: final, sec: obiect, t: tf, q: "Prepoziția este urmată de un obiect.", a: true, e: "Regula din manual."}
+- {id: "e5f-5", at: final, sec: obiect, t: mcq, q: "Care propoziție e corectă?", o: ["I don't want to listen to it.", "I don't want to listen it to.", "I don't want listen to it.", "I don't want to listen at it."], a: 0, e: "Listen to + it."}
+- {id: "e5f-6", at: final, sec: exercitiu, t: mcq, q: "„I thanked him ___ the flowers.”", o: ["for", "to", "about", "in"], a: 0, e: "Thank … for."}
+- {id: "e5f-7", at: final, sec: regula, t: mcq, q: "„How can we protect children ___ dangerous material?”", o: ["from", "to", "of", "with"], a: 0, e: "Protect from."}
+- {id: "e5f-8", at: final, sec: exercitiu, t: tf, q: "„I believe on ghosts” este corectă.", a: false, e: "Corect: believe in."}

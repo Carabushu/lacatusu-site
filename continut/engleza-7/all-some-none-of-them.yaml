@@ -1,0 +1,120 @@
+slug: all-some-none-of-them
+titlu: "Grammar: all / some / none / any of them"
+eticheta: "Limba engleză · Unitatea 5 · Lecția 4 din 12"
+intrebare: "Cum spui, în engleză, că „toți”, „unii”, „niciunul” sau „vreunul” dintr-un grup au făcut ceva?"
+intro: "Expresiile **all of them, some of them, none of them, any of them**: cum **te întorci la un grup** (de persoane sau lucruri) și spui ceva despre el. Reguli, exemple, un joc de sortare și exerciții ca la test. Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 20 de minute
+descriere: "all of them, some of them, none of them, any of them în engleză, clasa a VII-a: regula, diferențele, exemple și exerciții ca la test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: zece cercuri, câteva colorate și câteva goale, ca să arate toți, unii sau niciunul"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><g fill="#b4530a"><circle cx="90" cy="150" r="24"/><circle cx="150" cy="150" r="24"/><circle cx="210" cy="150" r="24"/><circle cx="270" cy="150" r="24"/><circle cx="330" cy="150" r="24"/></g><g fill="#b4530a"><circle cx="90" cy="250" r="24"/><circle cx="150" cy="250" r="24"/><circle cx="210" cy="250" r="24"/></g><g fill="none" stroke="#b4530a" stroke-width="6"><circle cx="270" cy="250" r="24"/><circle cx="330" cy="250" r="24"/></g></svg>
+ghiceste:
+  intrebare: "În clasă sunt 30 de elevi. Toți au venit la excursie. Cum spui?"
+  variante: "a) None of them came. · b) All of them came. · c) Some of them came."
+  raspuns: |
+    **b)** *All of them* = toți dintr-un grup. *None of them* ar însemna că nu a venit niciunul, iar *some of them* că au venit doar unii.
+sectiuni:
+- id: reguli
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    Expresiile **all / some / none / any + of them** se folosesc când **te întorci la un grup** deja amintit (de persoane sau de lucruri) și spui **cât din el** face sau are ceva.
+
+    :::cards
+    **all of them** = **toți** (sau toate) din grup. *There were 30 students. All of them came.*
+    **some of them** = **unii** (sau unele). *We tried six T-shirts. Some of them were too small.*
+    **none of them** = **niciunul**. *We tried six T-shirts. None of them was the right size.*
+    **any of them** = **vreunul**, cu sens de „oricare”, în negative și întrebări. *I couldn't answer any of them. Did you like any of them?*
+    :::
+
+    **Atenție la forma negativă:** *none of them* = *not … any of them*. *None of them can swim* = *I don't know any of them who can swim*. Nu pune două negații: nu spune *I couldn't answer none of them*. Spune *I couldn't answer **any** of them* sau *I answered **none** of them*.
+
+    **După „of” vine un pronume sau un substantiv cu „the”:** *all of them, all of the students, some of my friends, none of the questions*.
+
+    :::test
+    La test alegi între *all, some, none, any* în propoziții ca „My friends had a great time at my birthday party. ___ of them wanted to leave.” Citește **sensul**: dacă a plecat nimeni → *none*, dacă au vrut să plece unii → *some*. Cuvintele-cheie sunt alte cantități din context (*lots of, a few, no, not any*).
+    ---
+    După *none of them* poți folosi verbul la singular (*none of them **is***) sau la plural (*none of them **are***). Amândouă se acceptă, iar în vorbire se aude mai des pluralul. Manualul dă exemple la fel ca în lecție (*none of them can guarantee*), unde verbul nu arată diferența.
+    :::
+
+    [[lab grup]]
+
+    [[mini]]
+- id: sortare
+  titlu: "Cât din grup?"
+  toc: Sortează
+  md: |
+    Citește situația și spune cât din grup e vorba.
+
+    :::sortare Toți, unii sau niciunul?
+    nota: Număr total, apoi câți au făcut acțiunea.
+    cutii: all of them | some of them | none of them
+    - There are 20 students. 20 passed the test. | 1 | Toți au trecut.
+    - We bought 10 cakes. 10 were fresh. | 1 | Toate erau proaspete.
+    - I read 5 books. 5 were great. | 1 | Toate cinci.
+    - There are 8 cameras. 3 are cheap. | 2 | Doar unele.
+    - Max has 12 songs. 6 are in English. | 2 | Unele sunt în engleză.
+    - The shop has 15 caps. 4 are red. | 2 | Doar câteva.
+    - I tried on 7 jeans. 0 fitted. | 3 | Niciuna.
+    - There were 6 questions. I answered 0. | 3 | Niciuna.
+    - I have 4 brothers. 0 are good with computers. | 3 | Niciunul.
+    :::
+
+    [[mini]]
+- id: exercitiu
+  titlu: "Exersează"
+  toc: Exersează
+  md: |
+    :::rezolvat Exemplu rezolvat: alege cuvântul
+    *These caps weren't expensive. I got ___ of them for £12.* (all / none)
+    - Capsele nu au fost scumpe, iar eu le-am luat **pe toate** pentru 12 lire.
+    - „None of them for £12” nu are sens (nu le-am luat deloc).
+    - Răspuns: ***all*** (*I got all of them for £12*).
+    :::
+
+    :::randul Rândul tău: completează
+    *We tried a lot of jeans, but ___ of them were the right size for me.* (niciunul)
+    raspuns: none
+    indiciu: Dacă „niciunul” era al potrivit, zici *none*.
+    rezolvare: ***none*** (*none of them were the right size*).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**all of them** = toți / toate; **some of them** = unii / unele; **none of them** = niciunul."
+- "Te referi la **un grup deja amintit**: *there were 500 people… some of them…*"
+- "**any of them** se folosește în **negative** și **întrebări** (*I couldn't answer any of them*)."
+- "Nu pune dublă negație: **nu** *none* după *couldn't*."
+- "După *of* vine **them** sau **the** + substantiv (*all of the students*)."
+greseli:
+- ["I couldn't answer none of them.", "I couldn't answer **any** of them. / I answered **none** of them."]
+- ["All of they came.", "All of **them** came. (după of: them)"]
+- ["Some from them.", "Some **of** them. (of, nu from)"]
+- ["None of them don't like it.", "**None** of them **like** it. (o singură negație)"]
+glosar:
+- [all of them, "toți / toate"]
+- [some of them, "unii / unele"]
+- [none of them, "niciunul"]
+- [any of them, "vreunul, oricare"]
+- [group, "grup"]
+- [refer back, "a face trimitere la ceva spus deja"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 5, „Grammar: all / some / none / any of them”. Exemplele sunt rescrise."
+- "[Cambridge Dictionary: Quantifiers (all, some, none)](https://dictionary.cambridge.org/grammar/british-grammar/all-and-all-of): all (of), some (of), none (of); acordul cu verbul."
+linkuri_subsol:
+- [it-terms.html, "Lecția anterioară: IT terms, modern technology"]
+- [messages.html, "Lecția următoare: Reading: Messages"]
+intrebari:
+- {id: "e5d-m1", at: reguli, sec: reguli, t: mcq, q: "„___ of them were too small.” (unele)", o: ["Some", "None", "Any", "Nobody"], a: 0, e: "Unele, nu toate → some."}
+- {id: "e5d-m2", at: reguli, sec: reguli, t: tf, q: "„None of them” înseamnă „niciunul”.", a: true, e: "None = niciunul."}
+- {id: "e5d-m3", at: reguli, sec: reguli, t: mcq, q: "Care e corectă?", o: ["I couldn't answer any of them.", "I couldn't answer none of them.", "I couldn't answer all none.", "I couldn't answer no of them."], a: 0, e: "Couldn't + any, fără dublă negație."}
+- {id: "e5d-m4", at: sortare, sec: sortare, t: mcq, q: "Sunt 20 de elevi și toți au trecut. Spui:", o: ["All of them passed.", "None of them passed.", "Some of them failed.", "Any of them passed."], a: 0, e: "Toți → all of them."}
+- {id: "e5d-m5", at: sortare, sec: sortare, t: mcq, q: "Sunt 6 întrebări și n-ai răspuns la niciuna. Spui:", o: ["I answered none of them.", "I answered all of them.", "I answered some of them.", "I answered any of them."], a: 0, e: "Niciuna → none."}
+- {id: "e5d-m6", at: exercitiu, sec: exercitiu, t: tf, q: "După „of” poți pune „them”.", a: true, e: "All of them, some of them."}
+- {id: "e5d-1", at: final, sec: reguli, t: match, q: "Potrivește expresia cu sensul.", pairs: [["all of them", "toți"], ["some of them", "unii"], ["none of them", "niciunul"], ["any of them", "vreunul (în negative și întrebări)"]], e: "Cele patru expresii."}
+- {id: "e5d-2", at: final, sec: reguli, t: mcq, q: "„My friends had a great time. ___ of them wanted to leave.” (nimeni nu voia)", o: ["None", "All", "Some", "Any"], a: 0, e: "Nimeni → none."}
+- {id: "e5d-3", at: final, sec: reguli, t: mcq, q: "„I like some of her songs, but ___ of them are my favourites.” (nu toate)", o: ["not all", "not any", "no", "none the"], a: 0, e: "Nu toate: not all."}
+- {id: "e5d-4", at: final, sec: reguli, t: mcq, q: "„All the questions were hard. I couldn't answer ___ of them.”", o: ["any", "none", "some", "all"], a: 0, e: "Couldn't + any."}
+- {id: "e5d-5", at: final, sec: exercitiu, t: tf, q: "„All of they came.” este corectă.", a: false, e: "După of: them → all of them."}
+- {id: "e5d-6", at: final, sec: sortare, t: mcq, q: "Sunt 8 camere. 3 sunt ieftine. Spui:", o: ["Some of them are cheap.", "All of them are cheap.", "None of them is cheap.", "Any of them are cheap."], a: 0, e: "Doar o parte → some."}
+- {id: "e5d-7", at: final, sec: reguli, t: mcq, q: "„___ of the questions” înseamnă „niciuna dintre întrebări”.", o: ["None", "All", "Some", "Each"], a: 0, e: "None of the questions."}
+- {id: "e5d-8", at: final, sec: reguli, t: tf, q: "„Did you like any of them?” este o întrebare corectă.", a: true, e: "În întrebări se folosește any."}

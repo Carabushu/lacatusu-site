@@ -1,0 +1,139 @@
+slug: online-behaviour
+titlu: "Reading: Think before you act online"
+eticheta: "Limba engleză · Unitatea 5 · Lecția 1 din 12"
+intrebare: "Ce se poate întâmpla cu o postare scrisă în doar zece secunde, când ești supărat?"
+intro: "Un text despre **comportamentul online**: două povești (cu personaje inventate de noi, pe aceeași temă ca în manual), cele **trei reguli** pentru siguranță pe internet și rubrica *Values*: ce faci (*Do*) și ce nu faci (*Don't*). Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 25 de minute
+descriere: "Reading în engleză pentru clasa a VII-a, unitatea 5 Social networking: comportament online, reguli de siguranță pe rețelele sociale (post, password, cyberbullying) și exerciții true / false ca la test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un telefon cu un balon de mesaj și o lupă, simbol pentru gândește înainte să postezi"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="120" y="60" width="160" height="280" rx="26" fill="#2b2b2b"/><rect x="134" y="84" width="132" height="226" rx="10" fill="#fff"/><rect x="146" y="102" width="108" height="34" rx="12" fill="#b4530a"/><rect x="146" y="148" width="84" height="30" rx="12" fill="#f0a05a"/><rect x="146" y="190" width="108" height="30" rx="12" fill="#b4530a" opacity=".7"/><circle cx="296" cy="250" r="46" fill="none" stroke="#c1121f" stroke-width="12"/><path d="M328 284l38 40" stroke="#c1121f" stroke-width="14" stroke-linecap="round"/><path d="M280 250h32M296 234v32" stroke="#c1121f" stroke-width="8" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Ai scris o postare când erai foarte supărat. Ce e cel mai înțelept să faci înainte de „post”?"
+  variante: "a) O postez repede, ca să mă simt mai bine. · b) Aștept și mă întreb: cum m-aș simți dacă ar citi-o familia sau profesorii? · c) O trimit doar prietenilor, deci nu contează."
+  raspuns: |
+    **b)** Textul din manual dă exact acest sfat: **gândește-te la reacții înainte să postezi**. Nu poți controla niciodată complet cine vede ce ai pus pe internet, nici dacă ai setat „doar prieteni”.
+sectiuni:
+- id: povesti
+  titlu: "Două povești"
+  toc: Povești
+  md: |
+    Manualul începe cu două întâmplări (prezentate ca reale) despre postări care au avut urmări neașteptate. Noi folosim aceleași idei, dar cu personaje inventate, ca să le poți citi și învăța ușor.
+
+    > *Ben is 16. One evening he was very angry with his teacher, so he wrote a rude joke about her on a social network. The next morning half the school had seen it, and the teacher too. Ben had to say sorry in front of the class.*
+    >
+    > *Mia is 14. She posted lots of holiday photos with the words ‘Two weeks in Greece – our house is empty!’ Her profile was public, so everyone could read it. Luckily her uncle saw the post and told her to delete it.*
+
+    Ce învățăm din ele:
+
+    - **Ben**: o postare scrisă la nervi *(an angry post)* poate fi citită de oricine, chiar dacă o ștergi mai târziu.
+    - **Mia**: nu dai informații personale *(personal information)* pe care le poate folosi un străin.
+    - Manualul spune că milioane de tineri au probleme în fiecare an din cauza activității lor online.
+
+    :::test
+    La test primești un text și câteva afirmații pe care le marchezi **A** (*correct*) sau **B** (*incorrect*), apoi le **corectezi** pe cele marcate B. Capcana e cuvântul care schimbă sensul: *always, never, all, only*. Verifică exact ce spune textul, nu ce crezi tu.
+    ---
+    Poveștile din manual (un tânăr dat afară după o postare, o petrecere la care apar sute de necunoscuți) sunt exemple folosite des în lecțiile despre siguranța online. Ideea e reală: oricine poate face captură de ecran sau redistribui o postare, deci ceea ce ai publicat poate rămâne vizibil și după ce o ștergi.
+    :::
+
+    [[lab postari]]
+
+    [[mini]]
+- id: reguli
+  titlu: "Cele trei reguli"
+  toc: Reguli
+  md: |
+    Textul din manual dă trei reguli pentru siguranță online (niciuna nu garantează 100% siguranță, dar toate ajută). Le spunem cu cuvintele noastre:
+
+    :::cards
+    **Rule 1: Share with care!** *Think before you post.* Nu poți controla cine vede profilul, pozele sau filmările tale. Întreabă-te: *How will I feel if my family or teachers see this?*
+    **Rule 2: Be polite!** *Politeness matters.* Fii amabil și în scris. Nu scrie cu **majuscule** (*ALL CAPITALS*): online înseamnă că „țipi”.
+    **Rule 3: Protect and respect!** Nu dai nimănui parola (*password*), nici adresa (*address*). Nu răspândești zvonuri (*rumours*) despre alții. Dacă primești mesaje urâte, vorbești cu un adult (*cyberbullying*).
+    :::
+
+    :::ro Dacă te lovești de bullying online
+    În România, copiii și adolescenții pot suna gratuit la **Telefonul Copilului, 116 111**, o linie la care poți vorbi despre orice problemă, inclusiv despre bullying și cyberbullying. Poți discuta și cu un profesor, cu părinții sau cu consilierul școlar.
+    :::
+
+    [[mini]]
+- id: values
+  titlu: "Values: Do și Don't"
+  toc: Do / Don't
+  md: |
+    Rubrica *Values* cere să împarți afirmațiile în două liste: ce faci (**Do**) și ce nu faci (**Don't**). Încearcă și tu, cu afirmații scrise de noi.
+
+    :::sortare Do sau Don't?
+    nota: Dacă te-ai simți prost să fii în locul celui despre care se vorbește, e un Don't.
+    cutii: Do | Don't
+    - Think carefully before you post a photo. | 1 | Gândești înainte să postezi.
+    - Tell an adult if someone bullies you online. | 1 | Ceri ajutor.
+    - Keep your passwords secret. | 1 | Parola e doar a ta.
+    - Be polite in your comments. | 1 | Politețea contează și online.
+    - Write a post when you are angry with someone. | 2 | La nervi scrii lucruri care te pot răni.
+    - Say bad things about other people online. | 2 | Asta e cyberbullying.
+    - Post your home address. | 2 | Informație personală.
+    - Forward rumours about a classmate. | 2 | Răspândești zvonuri.
+    - Ask before you post a photo of a friend. | 1 | Respecți și ceilalți.
+    - Share your password with a friend. | 2 | Nici prietenilor nu le-o dai.
+    :::
+
+    [[mini]]
+- id: exercitiu
+  titlu: "Exersează"
+  toc: Exersează
+  md: |
+    :::rezolvat Exemplu rezolvat: A sau B?
+    Textul spune: *Mia posted her holiday photos with a public profile.* Afirmația: *Mia had a private profile.* Marchează A (adevărat) sau B (fals) și corectează.
+    - Citești în text: profilul era **public** (*public*), nu privat.
+    - Afirmația contrazice textul, deci e **B**.
+    - Corectarea: ***Mia had a public profile.***
+    :::
+
+    :::randul Rândul tău: A sau B?
+    Afirmația: *Ben wrote the joke when he was calm.* Scrie A sau B, după povestea lui Ben.
+    raspuns: B
+    indiciu: Citește cum se simțea Ben în seara aceea.
+    rezolvare: **B**: Ben era *very angry*, nu calm. Corect: *Ben wrote the joke when he was angry.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Think before you post**: gândește-te la reacții înainte să publici."
+- "Nu poți controla complet **cine vede** ce ai pus online, nici cu setări private."
+- "**Rule 2**: fii **politicos**; nu scrie cu **majuscule** (e ca și cum ai striga)."
+- "**Rule 3**: nu dai **parola** (*password*) și **adresa**; nu răspândești **zvonuri**."
+- "Dacă primești mesaje urâte (**cyberbullying**), vorbești cu un **adult**."
+greseli:
+- ["Think before you posting.", "Think before you **post**. (după before, verbul rămâne la forma de bază)"]
+- ["Everyone are polite.", "Everyone **is** polite. (everyone + singular)"]
+- ["I gave my password to my best friend, it's safe.", "Parola nu se dă nimănui, nici celui mai bun prieten."]
+- ["Marchez B și nu corectez nimic.", "La B **corectezi** afirmația, după text."]
+glosar:
+- [post, "a publica / postare"]
+- [password, "parolă"]
+- [cyberbullying, "hărțuire online"]
+- [rumour, "zvon"]
+- [address, "adresă"]
+- [polite, "politicos"]
+- [profile, "profil"]
+- [consequences, "consecințe, urmări"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 5, „Reading: Think before you act online” și rubrica „Values”. Poveștile și exemplele din lecție sunt rescrise de noi."
+- "[Better Internet for Kids (Comisia Europeană): Cyberbullying and 116 111 helplines](https://better-internet-for-kids.europa.eu/): 116 111 e numărul european armonizat al liniilor de ajutor pentru copii; în România îl operează Asociația Telefonul Copilului."
+linkuri_subsol:
+- [school-email.html, "Unitatea anterioară (4): An email about your school routine"]
+- [indefinite-pronouns.html, "Lecția următoare: Indefinite pronouns"]
+intrebari:
+- {id: "e5a-m1", at: povesti, sec: povesti, t: mcq, q: "„Ben wrote the post when he was angry.” Ce înseamnă „angry”?", o: ["supărat", "obosit", "fericit", "singur"], a: 0, e: "Angry = supărat, furios."}
+- {id: "e5a-m2", at: povesti, sec: povesti, t: tf, q: "Poți controla complet cine vede ce ai postat online.", a: false, e: "Textul spune că nu poți controla complet cine vede profilul, textele și pozele tale."}
+- {id: "e5a-m3", at: reguli, sec: reguli, t: mcq, q: "Care regulă spune să nu dai parola nimănui?", o: ["Rule 1: Share with care", "Rule 2: Be polite", "Rule 3: Protect and respect", "Niciuna"], a: 2, e: "Rule 3: Protect and respect: parola și adresa rămân private."}
+- {id: "e5a-m4", at: reguli, sec: reguli, t: tf, q: "Să scrii un mesaj cu MAJUSCULE înseamnă, online, că „țipi”.", a: true, e: "Rule 2: nu scrie totul cu majuscule."}
+- {id: "e5a-m5", at: values, sec: values, t: mcq, q: "Care e un „Don't”?", o: ["Post your home address.", "Keep your password secret.", "Be polite.", "Tell an adult about bullying."], a: 0, e: "Adresa de acasă nu se postează."}
+- {id: "e5a-m6", at: exercitiu, sec: exercitiu, t: tf, q: "Dacă o afirmație contrazice textul, o marchezi B și o corectezi.", a: true, e: "A = corect, B = incorect (și se corectează)."}
+- {id: "e5a-1", at: final, sec: povesti, t: mcq, q: "Ce a făcut Mia care a fost riscant?", o: ["A scris că aveau casa goală și profilul era public.", "A șters postarea.", "A vorbit cu unchiul ei.", "A scris cu majuscule."], a: 0, e: "A dat informații pe care un străin le poate folosi."}
+- {id: "e5a-2", at: final, sec: reguli, t: match, q: "Potrivește regula cu ideea ei.", pairs: [["Share with care", "gândește-te înainte să postezi"], ["Be polite", "nu scrie cu majuscule"], ["Protect and respect", "nu dai parola"]], e: "Cele trei reguli din text."}
+- {id: "e5a-3", at: final, sec: reguli, t: tf, q: "„Cyberbullying” înseamnă hărțuire online.", a: true, e: "Cyber = online, bullying = hărțuire."}
+- {id: "e5a-4", at: final, sec: reguli, t: mcq, q: "Ce faci dacă primești mesaje urâte?", o: ["Vorbești cu un adult.", "Răspunzi la fel.", "Le trimiți mai departe.", "Ștergi contul prietenilor."], a: 0, e: "Textul: talk to an adult you know."}
+- {id: "e5a-5", at: final, sec: values, t: mcq, q: "„Don't write a post about someone when you are angry with them.” Care e motivul?", o: ["La nervi scrii lucruri pe care le regreți.", "Nu ai voie să scrii despre nimeni.", "Postările nu pot fi șterse.", "Nu ai suficiente prieteni."], a: 0, e: "Gândește înainte; nervii dau postări regretate."}
+- {id: "e5a-6", at: final, sec: exercitiu, t: tf, q: "O afirmație marcată B se lasă așa, fără corectare.", a: false, e: "La B se corectează afirmația."}
+- {id: "e5a-7", at: final, sec: values, t: mcq, q: "Care e un „Do”?", o: ["Think before you post a photo.", "Forward rumours.", "Share your password.", "Say bad things about others."], a: 0, e: "Gândești înainte să postezi o poză."}
+- {id: "e5a-8", at: final, sec: reguli, t: mcq, q: "Cuvântul „polite” înseamnă…", o: ["politicos", "public", "periculos", "puternic"], a: 0, e: "Polite = politicos, amabil."}

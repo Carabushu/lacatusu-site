@@ -1,0 +1,120 @@
+slug: social-networking
+titlu: "Recapitulare: Social networking"
+eticheta: "Limba engleză · Unitatea 5 · Recapitulare"
+intrebare: "Ce trebuie să știi din unitatea 5 ca să iei o notă mare la test?"
+intro: "**Recapitularea unității 5**: tabelul noțiunilor (comportament online, pronume nehotărâte, vocabular IT, *all / some / none / any of them*, verbe prepoziționale și frazale, expresii pentru fluență și *just*, încurajare, istoria comunicării, sfaturi scrise), cum arată testul din manual și un laborator de recapitulare. La final, testele cu notă. Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 30 de minute
+descriere: "Recapitulare în engleză pentru clasa a VII-a, unitatea 5 Social networking: pronume nehotărâte, vocabular IT, verbe prepoziționale și frazale, încurajare, sfaturi scrise, cu exerciții ca la test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: trei persoane legate între ele prin linii, ca o rețea, cu o bifă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M110 150L290 150M110 150L200 290M290 150L200 290" stroke="#b4530a" stroke-width="8"/><circle cx="110" cy="150" r="42" fill="#f0a05a" stroke="#b4530a" stroke-width="8"/><circle cx="290" cy="150" r="42" fill="#f0a05a" stroke="#b4530a" stroke-width="8"/><circle cx="200" cy="290" r="42" fill="#f0a05a" stroke="#b4530a" stroke-width="8"/><path d="M180 290l14 14 28-32" stroke="#1e6b3a" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Care propoziție e corectă?"
+  variante: "a) Nobody don't know the password. · b) Nobody knows the password. · c) Anybody know nothing."
+  raspuns: |
+    **b)** Cu **nobody** verbul rămâne **afirmativ** și la **singular**: *Nobody knows*. Negația se spune o singură dată.
+sectiuni:
+- id: tabel
+  titlu: "Tabelul noțiunilor"
+  toc: Tabel
+  md: |
+    | Lecția | Ce trebuie să știi | Exemplu |
+    |---|---|---|
+    | Think before you act online | trei reguli: share with care, be polite, protect and respect; cyberbullying | *Think before you post.* |
+    | Indefinite pronouns | every-, some-, no-, any- + -thing / -one / -where; *some* în afirmative, *any* în negative și întrebări | *Everyone is here. I can't see anyone.* |
+    | IT terms | upload, download, install, delete, key in, buy an app; error message, freeze, crash, blank | *I uploaded a photo.* |
+    | all / some / none / any of them | toți, unii, niciunul, vreunul | *None of them was the right size.* |
+    | Messages | text message, notice, online post, email, note; ordine logică; A / B / C | *Saw your notice at school.* |
+    | Prepositional verbs | verb + prepoziție, nu se despart; obiect după; -ing | *I'm waiting for the bus.* |
+    | Phrasal verbs | verb + particulă; pronumele între părți | *Turn it off.* |
+    | Phrases for fluency; just | Let's face it, I don't think so, Know what?; just = doar / tocmai / chiar | *She's just arrived.* |
+    | Offering encouragement | That's a great idea, Go for it, I'll help you | *You should definitely do it.* |
+    | Communication through history | cave paintings, papyrus, scribe, Gutenberg, e-books; /ʌ/ | *Gutenberg: cca 1440–1450.* |
+    | A web page giving advice | titlu, introducere, 4 puncte; should, make sure you; adverbe; advice / advise | *You should always log out.* |
+
+    [[lab recapitulare]]
+
+    [[mini]]
+- id: test
+  titlu: "Cum arată testul"
+  toc: Testul
+  md: |
+    Testul din manual (*Test yourself, Units 5 & 6*) are exerciții de aceste tipuri, pe care le-ai întâlnit (partea de la unitatea 5):
+
+    1. **Vocabulary**: completezi zece propoziții cu cuvinte dintr-o listă (cu **două cuvinte în plus**): *password, upload, download, post, email, text message, advice, advise, ignore*.
+    2. **Grammar**: completezi propoziții cu pronume nehotărâte (*someone, no one, everyone*) sau **găsești și corectezi greșeala** dintr-o propoziție.
+    3. **Writing**: un text scurt de aproximativ 100 de cuvinte.
+    4. **Speaking**: discuți câteva minute pe întrebări simple.
+
+    :::rezolvat Exemplu rezolvat: completează cu cuvântul din listă
+    Lista: *upload | advice | ignore | password | download*. *I forgot my ___ and now I can't log into my account.*
+    - Ca să intri în cont ai nevoie de ceva secret.
+    - *Password* = parolă.
+    - Răspuns: ***password***.
+    :::
+
+    :::randul Rândul tău: pronumele potrivit
+    *I phoned, but ___ answered.* (nimeni)
+    raspuns: no one / nobody
+    indiciu: Verbul *answered* e afirmativ, deci pronumele e negativ.
+    rezolvare: ***no one*** (sau *nobody*): *I phoned, but no one answered.*
+    :::
+
+    :::rezolvat Exemplu rezolvat: găsește și corectează greșeala
+    *Please turn off it.*
+    - *It* e un pronume: stă între cele două părți ale verbului frazal.
+    - Corect: ***Please turn it off.***
+    :::
+
+    :::ro Trei capcane pentru vorbitorii de română
+    1) **Negația dublă**: în română „Nu știe nimeni”, în engleză *Nobody knows* (o singură negație). 2) **Pronumele între părți**: *turn it off*, nu *turn off it*. 3) **Prepoziția după verb**: *listen to music*, nu *listen music*; *wait for*, nu *wait the bus*.
+    :::
+
+    [[mini]]
+- id: teste
+  titlu: "Testele cu notă"
+  toc: Teste
+  md: |
+    Gata cu recapitularea? Acum încearcă **zece teste cu notă** (de la 1 la 10), ca la școală, cu explicația fiecărui răspuns: [Teste recapitulative, unitatea 5](teste-u5.html). Dacă greșești ceva, pagina îți spune ce lecție să recitești.
+
+    [[mini]]
+pe_scurt:
+- "**Think before you post**; nu dai **parola** și **adresa**; la bullying vorbești cu un **adult**."
+- "**every-** toți, **some-** necunoscut, **no-** nimeni, **any-** oricare; verb la **singular**; o singură **negație**."
+- "**Upload** = încarci; **download** = descarci; **freezes** = îngheață; **goes blank** = ecran gol."
+- "**Prepositional verbs** nu se despart (*wait for*); la **phrasal verbs**, pronumele stă **între**: *turn it off*."
+- "**just** = doar / tocmai / chiar; **should / make sure you / Don't + verb** = sfaturi; **advice** (substantiv), **advise** (verb)."
+greseli:
+- ["Nobody don't know.", "**Nobody knows.**"]
+- ["Please turn off it.", "Please turn **it off**."]
+- ["I listen music.", "I listen **to** music."]
+- ["Let me give you some advise.", "Let me give you some **advice**. (substantiv cu c)"]
+glosar:
+- [indefinite pronoun, "pronume nehotărât"]
+- [prepositional verb, "verb prepozițional"]
+- [phrasal verb, "verb frazal"]
+- [upload, "a încărca"]
+- [download, "a descărca"]
+- [cyberbullying, "hărțuire online"]
+- [advice, "sfat (substantiv)"]
+- [advise, "a sfătui (verb)"]
+- [scribe, "copist"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 5 și „Test yourself, Units 5 & 6”. Tipurile de exerciții sunt descrise de noi; exemplele sunt rescrise."
+- "[Cambridge Dictionary: Indefinite pronouns](https://dictionary.cambridge.org/grammar/british-grammar/indefinite-pronouns): every-, some-, any-, no-."
+linkuri_subsol:
+- [web-page-advice.html, "Lecția anterioară: A web page giving advice"]
+- [teste-u5.html, "Teste recapitulative cu notă, unitatea 5"]
+intrebari:
+- {id: "e5z-m1", at: tabel, sec: tabel, t: mcq, q: "„Everyone” cere verbul la…", o: ["singular", "plural", "doar trecut", "infinitiv cu to"], a: 0, e: "Everyone is here."}
+- {id: "e5z-m2", at: tabel, sec: tabel, t: mcq, q: "„To upload” înseamnă…", o: ["a încărca pe internet", "a descărca", "a șterge", "a instala"], a: 0, e: "Upload = spre internet."}
+- {id: "e5z-m3", at: tabel, sec: tabel, t: tf, q: "Un verb prepozițional se poate despărți: „wait the bus for”.", a: false, e: "Nu se desparte: wait for the bus."}
+- {id: "e5z-m4", at: test, sec: test, t: mcq, q: "Cum corectezi „Please turn off it”?", o: ["Please turn it off.", "Please off turn it.", "Please turn off it please.", "Please turned off it."], a: 0, e: "Pronumele între părți."}
+- {id: "e5z-m5", at: test, sec: test, t: mcq, q: "„I phoned, but ___ answered.”", o: ["no one", "anyone", "everything", "nowhere"], a: 0, e: "Nimeni → no one."}
+- {id: "e5z-1", at: final, sec: tabel, t: mcq, q: "„___ of them were the right size.” (niciunul)", o: ["None", "All", "Any", "Some of them none"], a: 0, e: "None of them."}
+- {id: "e5z-2", at: final, sec: tabel, t: mcq, q: "Cuvântul „just” în „She's just arrived” înseamnă…", o: ["tocmai", "doar", "chiar", "poate"], a: 0, e: "Present perfect + just = tocmai."}
+- {id: "e5z-3", at: final, sec: tabel, t: mcq, q: "„I ___ music every day.”", o: ["listen to", "listen", "hear at", "look for"], a: 0, e: "Listen to."}
+- {id: "e5z-4", at: final, sec: tabel, t: tf, q: "Un anunț (notice) e afișat public.", a: true, e: "Notice."}
+- {id: "e5z-5", at: final, sec: test, t: match, q: "Potrivește cuvântul cu sensul.", pairs: [["password", "parolă"], ["download", "a descărca"], ["scribe", "copist"], ["advice", "sfat"]], e: "Cuvinte din unitate."}
+- {id: "e5z-6", at: final, sec: tabel, t: mcq, q: "Cum încurajezi un prieten?", o: ["Go for it!", "Forget it.", "Don't bother.", "It's too difficult."], a: 0, e: "Încurajare."}
+- {id: "e5z-7", at: final, sec: test, t: mcq, q: "Cuvântul „advise” este…", o: ["un verb", "un substantiv", "o prepoziție", "un adverb"], a: 0, e: "Advise (cu s) = a sfătui."}
+- {id: "e5z-8", at: final, sec: tabel, t: tf, q: "Gutenberg a inventat tiparul în Europa, în jurul anilor 1440–1450.", a: true, e: "Strasbourg, Mainz."}
