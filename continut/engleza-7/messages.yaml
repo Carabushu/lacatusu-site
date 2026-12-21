@@ -1,0 +1,152 @@
+slug: messages
+titlu: "Reading: Messages, notes, posts and emails"
+eticheta: "Limba engleză · Unitatea 5 · Lecția 5 din 12"
+intrebare: "Cum recunoști un mesaj, o notă, un anunț, o postare și un email, și cum pui șase mesaje amestecate în ordinea corectă?"
+intro: "**Șase tipuri de comunicare** (*text message, notice, online post, email, note*), șase mesaje scrise de noi care spun împreună o poveste, un exercițiu de **ordine logică** (*logical sequencing*), întrebări ca la test cu variantele A, B, C și rubrica *Self-esteem*. Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 30 de minute
+descriere: "Reading în engleză pentru clasa a VII-a: tipuri de mesaje (text message, notice, online post, email, note), ordine logică, întrebări cu variante A B C și exerciții ca la test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un plic, un balon de mesaj și o notă lipită"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="60" y="110" width="170" height="120" rx="10" fill="#f0a05a"/><path d="M60 120l85 62 85-62" stroke="#fff" stroke-width="8" fill="none"/><path d="M200 220h120q14 0 14 14v52q0 14-14 14h-70l-34 28v-28h-16q-14 0-14-14v-52q0-14 14-14z" fill="#b4530a"/><rect x="250" y="70" width="90" height="80" fill="#f4e27a" transform="rotate(8 295 110)"/></svg>
+ghiceste:
+  intrebare: "Ai găsit pe un panou din școală o foaie: „Skateboard for sale, £35, call Leo”. Ce fel de comunicare este?"
+  variante: "a) un email · b) un anunț (notice) · c) o notă personală"
+  raspuns: |
+    **b)** Un **anunț** (*notice*, sau *advert* când vinde ceva) e afișat public, pentru oricine îl citește. O **notă** (*note*) e lăsată cuiva anume, un **email** se trimite pe adresă.
+sectiuni:
+- id: tipuri
+  titlu: "Tipuri de comunicare"
+  toc: Tipuri
+  md: |
+    Manualul îți cere să recunoști **tipul** fiecărui mesaj. Iată cum se deosebesc:
+
+    :::cards
+    **text message** (SMS): scurt, informal, adesea fără majuscule sau cu emoticoane; merge între două persoane.
+    **online post**: scris pe rețele sociale, poate fi văzut de mai mulți; adesea cu poze și cu un ton liber.
+    **email**: are **subiect**, un salut (*Hi Leo,*), un text mai lung și încheiere (*Best wishes, Kim*).
+    **notice / advert** (anunț): afișat public, spune clar ce se oferă și cum contactezi autorul.
+    **note**: bilet scurt lăsat cuiva anume (*Kim, Leo phoned.*), de obicei cu semnătură.
+    :::
+
+    :::test
+    La test potrivești fiecare mesaj cu tipul lui (1–6). Caută **indicii**: *From / To / Subject* → email; telefon și preț → anunț; „Hi…” și cuvinte scurte, fără încheiere → text message; „Love, …” sau „Dear…” cu un nume → notă.
+    ---
+    Tipurile se amestecă azi: un email poate fi scurt ca un SMS, iar o postare poate fi mesaj privat. De aceea la test contează **forma** mesajului (cine îl primește și cum arată), nu doar cuvintele.
+    :::
+
+    [[mini]]
+- id: povestea
+  titlu: "Cele șase mesaje"
+  toc: Mesajele
+  md: |
+    Manualul dă șase mesaje amestecate, care spun o poveste despre o bicicletă. Noi am scris altele, pe aceeași idee: **Kim** vrea să cumpere un skateboard de la **Leo**.
+
+    > **a. Notice** *(FOR SALE)* — *Skateboard, two months old, hardly used. £35. Phone Leo: 555 0143.*
+    >
+    > **b. Text message** *(Kim → Leo)* — *Hi Leo, saw your notice at school. Is the skateboard still for sale? Could I try it after school?*
+    >
+    > **c. Text message** *(Leo → Kim)* — *Yes, it is! Come to the skate park at 4. I'll bring it.*
+    >
+    > **d. Online post** *(Kim)* — *Just tried a skateboard at the skate park! Falling is not fun, but I love it.*
+    >
+    > **e. Email** *(Kim → Leo)* — *Hi Leo, I've thought about it. It's a cool board, but £35 is more than I can spend. Sorry! Would you take £25?*
+    >
+    > **f. Note** *(Leo → Kim)* — *Kim, OK for £25. Bring the money on Monday. Leo*
+
+    [[lab mesaje]]
+
+    [[mini]]
+- id: ordine
+  titlu: "Ordinea logică"
+  toc: Ordine
+  md: |
+    Rubrica *Train to exams: logical sequencing* cere să pui mesajele în **ordine logică**. Te ajută cuvintele care leagă: *saw your notice* (a văzut anunțul) vine după anunț, *Yes, it is* răspunde unei întrebări, *I've thought about it* vine după ce a încercat skateboard-ul.
+
+    :::ordine Pune mesajele în ordine
+    limba: en
+    intrebare: Leo și Kim își scriu în mai multe feluri. Aranjează mesajele în ordinea în care apar.
+    - Leo puts up a notice: skateboard for sale. | Anunțul pornește totul.
+    - Kim texts Leo and asks if it is still for sale. | Kim a văzut anunțul.
+    - Leo answers and invites Kim to the skate park. | Răspunde la întrebare.
+    - Kim posts online that she tried a skateboard. | După ce l-a încercat.
+    - Kim emails Leo and asks for a lower price. | A gândit prețul.
+    - Leo leaves Kim a note: OK for £25. | Acceptă oferta.
+    :::
+
+    :::rezolvat Exemplu rezolvat: care mesaj vine primul?
+    Mesajele: **b)** *Hi Leo, saw your notice…* și **a)** *Skateboard, £35, phone Leo.* Care e primul?
+    - În **b)** Kim spune că a *văzut anunțul* (*saw your notice*), deci anunțul exista deja.
+    - **a)** e anunțul însuși.
+    - Ordine: **a, apoi b**.
+    :::
+
+    [[mini]]
+- id: intrebari
+  titlu: "Întrebări A, B, C"
+  toc: A / B / C
+  md: |
+    La test primești **întrebări cu trei variante** (*A, B, C*), ca în manual: *Who is…? What’s the purpose of…? What should … do?* Citești mesajul, apoi verifici fiecare variantă. Pașii:
+
+    1. Subliniază **cuvintele-cheie** din întrebare (*purpose*, *who*, *price*).
+    2. Caută în text **cuvintele sau ideile** care răspund.
+    3. Elimină variantele care spun **altceva** sau **prea mult** (*always, never, all*).
+
+    :::rezolvat Exemplu rezolvat: care e scopul?
+    Mesajul e: *Hi Leo, I've thought about it. It's a cool board, but £35 is more than I can spend. Sorry! Would you take £25?* Care e scopul emailului? **A** să îi mulțumească lui Leo. **B** să negocieze prețul. **C** să-i spună lui Leo să vină.
+    - Kim spune că 35 de lire e prea mult (*more than I can spend*).
+    - Apoi întreabă dacă ar accepta 25 (*Would you take £25?*).
+    - Scopul e să **negocieze prețul**: ***B***.
+    :::
+
+    :::randul Rândul tău: alege A, B sau C
+    Din mesajul lui Leo „*Come to the skate park at 4. I'll bring it.*”: ce aduce Leo? **A** o bicicletă. **B** skateboard-ul. **C** banii.
+    raspuns: B
+    indiciu: Ce vinde Leo?
+    rezolvare: ***B***: *it* se referă la skateboard.
+    :::
+
+    :::box Values: Self-esteem
+    Kim spune politicos „e o ofertă bună, dar nu pot plăti atât”. A refuza sau a negocia **politicos** înseamnă să ai **încredere în tine** (*self-esteem*): nu trebuie să spui „da” la tot, dar o poți face frumos (*Sorry!*, *Would you take…?*).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**text message** = scurt și informal; **email** = salut, text și încheiere; **notice** = afișat public."
+- "**online post** = pe rețele, poate fi văzut de mai mulți; **note** = bilet pentru cineva anume."
+- "**Logical sequencing** = ordonezi după legături: *saw your notice* vine după anunț."
+- "La A / B / C: cuvintele-cheie, apoi **elimini** variantele greșite; atenție la *always* și *never*."
+- "*Would you take …?* = ceri politicos un preț mai mic."
+greseli:
+- ["Emailul „Hi Leo,” e un anunț.", "Un email are salut și semnătură; un **anunț** e afișat public."]
+- ["Aleg varianta care sună cunoscută.", "Verific **textul** și aleg varianta care chiar e acolo."]
+- ["Pun mesajele după lungime.", "Le pun după **sens** și legături între ele."]
+- ["Would you to take £25?", "Would you **take** £25? (fără to)"]
+glosar:
+- [text message, "mesaj text (SMS)"]
+- [notice, "anunț"]
+- [online post, "postare online"]
+- [email, "email, mesaj electronic"]
+- [note, "notă, bilet"]
+- [purpose, "scop"]
+- [logical sequencing, "ordine logică"]
+- [self-esteem, "stimă de sine, încredere în sine"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 5, „Reading: messages (text, note, post, email, advert)”, „Train to exams: logical sequencing” și rubrica „Values: Self-esteem”. Mesajele și exemplele din lecție sunt scrise de noi, cu personaje inventate (Kim, Leo)."
+- "[Cambridge English: sample Reading tests (Key for Schools)](https://www.cambridgeenglish.org/exams-and-tests/key-for-schools/preparation/): tipurile de exerciții cu mesaje scurte și întrebări A, B, C."
+linkuri_subsol:
+- [all-some-none-of-them.html, "Lecția anterioară: all / some / none / any of them"]
+- [prepositional-verbs.html, "Lecția următoare: Prepositional verbs"]
+intrebari:
+- {id: "e5e-m1", at: tipuri, sec: tipuri, t: mcq, q: "Un mesaj afișat public, cu preț și telefon, este…", o: ["un anunț (notice)", "un email", "o notă personală", "un text message"], a: 0, e: "Anunțul e public."}
+- {id: "e5e-m2", at: tipuri, sec: tipuri, t: tf, q: "Un email are, de obicei, salut și încheiere.", a: true, e: "Hi Leo, … Best wishes."}
+- {id: "e5e-m3", at: povestea, sec: povestea, t: mcq, q: "Cine vinde skateboard-ul?", o: ["Leo", "Kim", "Mama lui Kim", "Un profesor"], a: 0, e: "Notice-ul e al lui Leo."}
+- {id: "e5e-m4", at: povestea, sec: povestea, t: mcq, q: "Mesajul „Hi Leo, saw your notice at school” este…", o: ["un text message", "un anunț", "un email", "o notă"], a: 0, e: "Kim îi scrie pe telefon."}
+- {id: "e5e-m5", at: ordine, sec: ordine, t: mcq, q: "Care mesaj vine ultimul?", o: ["Leo: OK for £25.", "Leo: skateboard for sale.", "Kim: Is it still for sale?", "Kim: I tried a skateboard."], a: 0, e: "Leo acceptă oferta."}
+- {id: "e5e-m6", at: intrebari, sec: intrebari, t: mcq, q: "Scopul emailului lui Kim este…", o: ["să negocieze prețul", "să vândă ceva", "să-l invite la film", "să-i mulțumească"], a: 0, e: "Would you take £25?"}
+- {id: "e5e-1", at: final, sec: tipuri, t: match, q: "Potrivește mesajul cu tipul.", pairs: [["Skateboard, £35, phone Leo.", "notice"], ["Hi Leo, saw your notice…", "text message"], ["Hi Leo, I've thought about it…", "email"], ["Kim, OK for £25. Leo", "note"]], e: "Forma arată tipul."}
+- {id: "e5e-2", at: final, sec: povestea, t: tf, q: "Kim a plătit 35 de lire.", a: false, e: "Kim a cerut 25, Leo a acceptat 25."}
+- {id: "e5e-3", at: final, sec: povestea, t: mcq, q: "Unde se întâlnesc Kim și Leo?", o: ["la skate park", "la școală", "acasă la Leo", "la magazin"], a: 0, e: "Come to the skate park at 4."}
+- {id: "e5e-4", at: final, sec: ordine, t: mcq, q: "„Saw your notice” trebuie să vină…", o: ["după anunț", "înaintea anunțului", "după ultimul mesaj", "fără legătură cu anunțul"], a: 0, e: "Kim a văzut deja anunțul."}
+- {id: "e5e-5", at: final, sec: intrebari, t: mcq, q: "„Would you take £25?” este o…", o: ["cerere politicoasă de preț mai mic", "refuzul categoric", "o invitație", "o glumă"], a: 0, e: "Negociere politicoasă."}
+- {id: "e5e-6", at: final, sec: intrebari, t: tf, q: "La întrebările A, B, C, cuvintele ca „always” și „never” pot fi capcane.", a: true, e: "Spun mai mult decât textul."}
+- {id: "e5e-7", at: final, sec: intrebari, t: mcq, q: "Self-esteem înseamnă…", o: ["încredere în sine", "un tip de mesaj", "o aplicație", "un cuvânt rar"], a: 0, e: "Stimă de sine."}
+- {id: "e5e-8", at: final, sec: ordine, t: mcq, q: "Cum alegi ordinea logică?", o: ["După sens și legături între mesaje", "După lungime", "Alfabetic", "După semnătură"], a: 0, e: "Logical sequencing = sens."}

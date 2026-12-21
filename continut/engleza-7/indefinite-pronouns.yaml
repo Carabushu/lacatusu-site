@@ -1,0 +1,154 @@
+slug: indefinite-pronouns
+titlu: "Grammar: Indefinite pronouns (everyone, no one, someone…)"
+eticheta: "Limba engleză · Unitatea 5 · Lecția 2 din 12"
+intrebare: "Care e diferența dintre „someone”, „anyone” și „no one”, și când zici „I can't see anything”?"
+intro: "**Pronumele nehotărâte** (*indefinite pronouns*): tabelul cu **every-, some-, no-, any-** + *-thing, -one, -where*, regula fiecărui grup, *some* față de *any* în propoziții și întrebări și acordul cu verbul. Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 25 de minute
+descriere: "Pronume nehotărâte în engleză, clasa a VII-a: everyone, someone, no one, anything, anywhere, nowhere, cu tabel, reguli, some vs any și exerciții ca la test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un grup de siluete, una luminată, cu un semn de întrebare"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><g fill="#d9d2c8"><circle cx="100" cy="190" r="26"/><path d="M60 300q0-70 40-70t40 70z"/><circle cx="300" cy="190" r="26"/><path d="M260 300q0-70 40-70t40 70z"/></g><g fill="#b4530a"><circle cx="200" cy="170" r="32"/><path d="M150 310q0-84 50-84t50 84z"/></g><text x="200" y="110" font-size="48" text-anchor="middle" font-weight="700" fill="#b4530a" font-family="Georgia,serif">?</text></svg>
+ghiceste:
+  intrebare: "Care propoziție e corectă?"
+  variante: "a) Nobody don't know the answer. · b) Nobody knows the answer. · c) Anybody knows nothing."
+  raspuns: |
+    **b)** În engleză, **negația se spune o singură dată**: *Nobody knows* (nu *nobody don't know*). Iar pronumele cu **-body / -one / -thing** se acordă cu verbul la **singular**: *knows*.
+sectiuni:
+- id: tabel
+  titlu: "Tabelul: every-, some-, no-, any-"
+  toc: Tabelul
+  md: |
+    Pronumele nehotărâte se formează dintr-un început (**every-, some-, no-, any-**) și un sfârșit (**-thing** pentru lucruri, **-one** sau **-body** pentru persoane, **-where** pentru locuri).
+
+    | | -thing (lucruri) | -one / -body (persoane) | -where (locuri) |
+    |---|---|---|---|
+    | **every-** (toți / tot) | *everything* | *everyone, everybody* | *everywhere* |
+    | **some-** (nu știu / nu contează care) | *something* | *someone, somebody* | *somewhere* |
+    | **no-** (nu … deloc) | *nothing* | *no one, nobody* | *nowhere* |
+    | **any-** (oricare, nu contează care) | *anything* | *anyone, anybody* | *anywhere* |
+
+    **Regula** (din manual, pe înțelesul tău):
+
+    :::cards
+    **every-** înseamnă „**toți / tot**”: *Everyone is here. Everything is ready.*
+    **some-** înseamnă că **nu știm exact care** (persoană, lucru, loc) sau nu contează: *Someone called you. I want to go somewhere quiet.*
+    **no-** înseamnă „**nu … niciun**”: *Nobody knows. There's nothing in the box.*
+    **any-** înseamnă „**oricare**, nu contează care”: *Anyone can learn to swim. You can sit anywhere.*
+    :::
+
+    :::test
+    La test completezi propoziții cu un cuvânt din tabel. Citește sensul: „toți” → *every-*, „cineva necunoscut” → *some-*, „nimeni” → *no-*, „oricine” → *any-*. Verifică și **verbul**: după un pronume din tabel verbul e la **singular** (*Everyone **is** here*).
+    ---
+    Manualul folosește mai ales formele cu **-one** și **-thing**, dar în limba vorbită întâlnești des și **-body** (*somebody, nobody, everybody, anybody*). Au **același sens** cu formele cu **-one**; *-body* sună un pic mai informal. Amândouă sunt corecte la test.
+    :::
+
+    :::sortare Ce înseamnă pronumele?
+    nota: Cuvântul din fraza dată arată grupul.
+    cutii: every- (toți) | some- (necunoscut) | no- (nimeni) | any- (oricare)
+    - Everyone is here. | 1 | Toată lumea e aici.
+    - Everything is ready. | 1 | Totul e gata.
+    - Everywhere I looked there were flowers. | 1 | Peste tot.
+    - Someone left a message. | 2 | Cineva necunoscut.
+    - I'd like something to drink. | 2 | Ceva, nespecificat.
+    - Let's go somewhere quiet. | 2 | Undeva, nu contează unde.
+    - Nobody answered the phone. | 3 | Nimeni.
+    - There is nothing in the fridge. | 3 | Nimic.
+    - There is nowhere to sit. | 3 | Nicăieri.
+    - Anyone can learn to read music. | 4 | Oricine.
+    - You can sit anywhere. | 4 | Oriunde.
+    - Take anything you like. | 4 | Orice.
+    :::
+
+    [[lab pronume]]
+
+    [[mini]]
+- id: some-any
+  titlu: "Some- sau any-? Și acordul cu verbul"
+  toc: Some / any
+  md: |
+    Pe lângă sensul din tabel, mai există o regulă de gramatică:
+
+    - **some-** se folosește de obicei în propoziții **afirmative**: *Someone is at the door.*
+    - **any-** apare în propoziții **negative** și în **întrebări**: *I can't see anyone. Is there anything to eat?*
+    - În **oferte și cereri politicoase** se folosește tot **some-**: *Would you like something to drink?*
+    - Cu **no-** propoziția e deja negativă, deci verbul rămâne **afirmativ**: *There is nothing to do* (nu *There isn't nothing*).
+    - Verbul după orice pronume din tabel e la **singular**: *Everyone **knows**. Somebody **has** my pen.*
+    - Cu persoane în plural se folosește *they* pentru a nu spune „he” sau „she”: *Someone left their bag here.*
+
+    :::ro Românește spunem altfel
+    În română scriem „Nu a venit **nimeni**” (negație dublă). În engleză spui *Nobody came* (o singură negație), niciodată *Nobody didn't come*. Cu **any-** în negativ, ca în română „nu … niciun”: *I didn't see anyone* = „Nu am văzut pe nimeni”.
+    :::
+
+    [[mini]]
+- id: exercitiu
+  titlu: "Exersează"
+  toc: Exersează
+  md: |
+    :::rezolvat Exemplu rezolvat: completează cu un pronume
+    *Where's my pen? I've looked ___, but I can't find it.*
+    - Cauți în **toate** locurile și nu găsești: sens de „peste tot”.
+    - Locuri înseamnă **-where**; „toate” înseamnă **every-**.
+    - Răspuns: ***everywhere*** (*I've looked everywhere*).
+    :::
+
+    :::randul Rândul tău: completează
+    *Ouch! There is ___ in my eye!* (un lucru nespecificat, într-o propoziție afirmativă)
+    raspuns: something
+    indiciu: Afirmativ, lucru necunoscut: some- + -thing.
+    rezolvare: ***something***: *There is something in my eye.*
+    :::
+
+    :::rezolvat Exemplu rezolvat: some- sau any-?
+    *I can't find ___ here.* (persoană, propoziție negativă)
+    - Propoziția e **negativă** (*can't*).
+    - Persoană → **-one**; în negativ → **any-**.
+    - Răspuns: ***anyone*** (sau *anybody*).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**every-** = toți / tot (*everyone, everything, everywhere*)."
+- "**some-** = necunoscut (*someone, something, somewhere*), de obicei în propoziții **afirmative**."
+- "**no-** = nimeni / nimic (*no one, nothing, nowhere*); verbul rămâne **afirmativ**."
+- "**any-** = oricare; în **negativ** și **întrebări** (*anyone, anything, anywhere*)."
+- "După pronumele din tabel verbul e la **singular** (*Everyone is here*)."
+greseli:
+- ["Nobody don't know.", "**Nobody knows.** (o singură negație)"]
+- ["Everyone are here.", "Everyone **is** here. (singular)"]
+- ["I didn't see no one.", "I didn't see **anyone**. / I saw **no one**."]
+- ["Someone didn't call? (în întrebare)", "Did **anyone** call? (în întrebare: any-)"]
+glosar:
+- [indefinite pronoun, "pronume nehotărât"]
+- [everyone, "toată lumea"]
+- [everything, "totul"]
+- [everywhere, "peste tot"]
+- [someone, "cineva"]
+- [something, "ceva"]
+- [somewhere, "undeva"]
+- [nobody, "nimeni"]
+- [nothing, "nimic"]
+- [nowhere, "nicăieri"]
+- [anyone, "oricine"]
+- [anything, "orice"]
+- [anywhere, "oriunde"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 5, „Grammar: Indefinite pronouns (everyone, no one, someone, etc.)”. Tabelul și exemplele sunt rescrise."
+- "[Cambridge Dictionary: Indefinite pronouns](https://dictionary.cambridge.org/grammar/british-grammar/indefinite-pronouns): every-, some-, any-, no- cu -body / -one / -thing / -where."
+- "[Cambridge Dictionary: Some and any](https://dictionary.cambridge.org/grammar/british-grammar/some-and-any): some în afirmative și oferte, any în negative și întrebări."
+linkuri_subsol:
+- [online-behaviour.html, "Lecția anterioară: Think before you act online"]
+- [it-terms.html, "Lecția următoare: IT terms and modern technology"]
+intrebari:
+- {id: "e5b-m1", at: tabel, sec: tabel, t: mcq, q: "„Everyone” înseamnă…", o: ["toată lumea", "cineva", "nimeni", "oricine, dar nu toți"], a: 0, e: "Every- = toți / tot."}
+- {id: "e5b-m2", at: tabel, sec: tabel, t: mcq, q: "Care cuvânt înseamnă „nicăieri”?", o: ["nowhere", "somewhere", "anywhere", "everywhere"], a: 0, e: "No- + -where."}
+- {id: "e5b-m3", at: tabel, sec: tabel, t: tf, q: "După „everyone” verbul se pune la plural.", a: false, e: "Verbul e la singular: Everyone is here."}
+- {id: "e5b-m4", at: some-any, sec: some-any, t: mcq, q: "„I can't see ___ in the room.”", o: ["anyone", "someone", "everyone", "no one are"], a: 0, e: "Negativ + persoană: anyone."}
+- {id: "e5b-m5", at: some-any, sec: some-any, t: tf, q: "Cu „nothing” propoziția poate avea și „don't” (nothing don't).", a: false, e: "No- face deja negația."}
+- {id: "e5b-m6", at: exercitiu, sec: exercitiu, t: mcq, q: "„Would you like ___ to drink?” (ofertă politicoasă)", o: ["something", "anything", "nothing", "everything"], a: 0, e: "În oferte se folosește some-."}
+- {id: "e5b-1", at: final, sec: tabel, t: match, q: "Potrivește pronumele cu sensul.", pairs: [["everything", "totul"], ["someone", "cineva"], ["nobody", "nimeni"], ["anywhere", "oriunde"]], e: "Grupele every-, some-, no-, any-."}
+- {id: "e5b-2", at: final, sec: tabel, t: mcq, q: "„___ likes it when you shout in your messages.” (nimeni)", o: ["No one", "Someone", "Everyone", "Anyone"], a: 0, e: "Nimeni → no one (verb afirmativ)."}
+- {id: "e5b-3", at: final, sec: some-any, t: mcq, q: "„Is there ___ in the box?” (întrebare)", o: ["anything", "something", "nothing", "everything"], a: 0, e: "În întrebări: any-."}
+- {id: "e5b-4", at: final, sec: some-any, t: tf, q: "„Nobody doesn't know the answer.” este corectă.", a: false, e: "Corect: Nobody knows the answer."}
+- {id: "e5b-5", at: final, sec: exercitiu, t: mcq, q: "„The teacher asked a question, but ___ knew the answer.”", o: ["no one", "anyone", "someone are", "everyone aren't"], a: 0, e: "Nimeni nu știa → no one knew."}
+- {id: "e5b-6", at: final, sec: tabel, t: mcq, q: "„Take ___ you like.” (nu contează ce)", o: ["anything", "nothing", "something not", "nowhere"], a: 0, e: "Orice → anything."}
+- {id: "e5b-7", at: final, sec: some-any, t: mcq, q: "Care propoziție e corectă?", o: ["There is nothing to do.", "There isn't nothing to do.", "There aren't nothing to do.", "There don't nothing to do."], a: 0, e: "Nothing + verb afirmativ."}
+- {id: "e5b-8", at: final, sec: tabel, t: tf, q: "„Everywhere” se referă la locuri.", a: true, e: "-where = locuri."}

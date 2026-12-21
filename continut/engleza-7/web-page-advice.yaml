@@ -1,0 +1,162 @@
+slug: web-page-advice
+titlu: "Writing: A web page giving advice"
+eticheta: "Limba engleză · Unitatea 5 · Lecția 11 din 12"
+intrebare: "Cum scrii o pagină web cu sfaturi, cu introducere și patru puncte, ca să te înțeleagă oricine?"
+intro: "Rubrica *Writing*: un **model de pagină web cu sfaturi** (scris de noi, despre jocurile online), **structura** (introducere + 4 puncte), **limbajul sfaturilor** (*Don't…, Make sure you…, You should always…*), **poziția adverbelor** (*carefully, always, politely*) și un plan pentru textul tău de aproximativ 100 de cuvinte. Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 35 de minute
+descriere: "Writing în engleză, clasa a VII-a: pagină web cu sfaturi (introducere, bullet points), limbajul sfaturilor, poziția adverbelor (always, carefully, politely) și plan pentru un text de 100 de cuvinte."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o fereastră de browser cu un titlu și patru puncte, cu o creion alături"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="60" y="80" width="250" height="220" rx="14" fill="#fff" stroke="#b4530a" stroke-width="8"/><rect x="60" y="80" width="250" height="36" rx="14" fill="#b4530a"/><rect x="82" y="134" width="150" height="14" rx="4" fill="#b4530a"/><circle cx="90" cy="172" r="6" fill="#f0a05a"/><rect x="104" y="166" width="170" height="10" rx="4" fill="#d9d2c8"/><circle cx="90" cy="198" r="6" fill="#f0a05a"/><rect x="104" y="192" width="150" height="10" rx="4" fill="#d9d2c8"/><circle cx="90" cy="224" r="6" fill="#f0a05a"/><rect x="104" y="218" width="170" height="10" rx="4" fill="#d9d2c8"/><circle cx="90" cy="250" r="6" fill="#f0a05a"/><rect x="104" y="244" width="130" height="10" rx="4" fill="#d9d2c8"/><path d="M290 330l60-100 22 14-60 100-30 6z" fill="#f2c94c" stroke="#8a6d1c" stroke-width="6" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Vrei să dai un sfat despre parole. Care propoziție e un sfat bine formulat?"
+  variante: "a) Never share your password. · b) Your password is a word. · c) Passwords were invented long ago."
+  raspuns: |
+    **a)** Un **sfat** spune ce **să faci** sau **să nu faci**, de obicei cu un verb la imperativ (*Never share…, Don't…, Make sure you…*). Celelalte două propoziții doar spun un fapt.
+sectiuni:
+- id: model
+  titlu: "Modelul: o pagină web cu sfaturi"
+  toc: Model
+  md: |
+    Textul din manual dă sfaturi pentru folosirea unui calculator public. Noi am scris alt model, pe aceeași structură, despre **jocurile online**:
+
+    > **Online games: safety tips**
+    >
+    > *Playing online games with friends is fun, but you need to be smart and safe. Here are four tips.*
+    >
+    > - **Use a nickname!** *Never use your real name. Choose a nickname instead.*
+    > - **Keep your password secret!** *Don't share it with anyone, not even your best friend.*
+    > - **Be polite!** *Don't write rude messages. If somebody is rude to you, tell an adult.*
+    > - **Take breaks!** *You should always stop playing and rest for a while.*
+
+    **Structura:** un **titlu**, o **introducere** (*introduction*) care spune de ce e textul important și cui i se adresează, apoi **patru puncte** (*bullet points*): fiecare are un **titlu scurt cu semnul exclamării** și una-două propoziții cu **sfatul** și motivul lui.
+
+    :::test
+    La test potrivești fiecare punct cu **scopul** lui (*What is the purpose of this text?* pentru introducere; *Don't save information* pentru un punct). Citește primul cuvânt al fiecărui punct: imperativul (*Use, Keep, Be, Take, Don't, Log out*) spune ce trebuie să faci.
+    ---
+    Sfaturile din texte ca acestea se bazează pe reguli de bun-simț pentru siguranța online: nu spui nimănui parola, nu dai informații personale, ești politicos și ceri ajutor unui adult la nevoie. Aceleași reguli apar și în lecția *Think before you act online*.
+    :::
+
+    [[lab sfaturi]]
+
+    [[mini]]
+- id: sfaturi
+  titlu: "Limbajul sfaturilor"
+  toc: Sfaturi
+  md: |
+    Cum dai un sfat în engleză:
+
+    :::cards
+    **Imperativ:** *Keep your password secret! Be polite! Close all windows.*
+    **Don't + verb:** *Don't share your password. Don't save it.*
+    **Make sure you + verb:** *Make sure you log out.*
+    **should / ought to / had better + verb:** *You should always log out. You had better close the window.*
+    **always / never:** *Always log out. Never share your password.*
+    :::
+
+    După **should, ought to** și **had better** verbul rămâne la **forma de bază**, fără *to*: *You should **go*** (nu *should to go*). La **ought** vine **to**: *You ought **to** go*.
+
+    **Advice și advise** (de la test, la rubrica de vocabular): ***advice*** (substantiv, nenumărabil, cu **c**, /ədˈvaɪs/) = sfat(uri): *good advice, bad advice, practical advice, follow someone's advice* (a urma sfatul cuiva), *ignore someone's advice* (a nu ține cont de sfat). ***advise*** (verb, cu **s**, /ədˈvaɪz/) = a sfătui: *advise someone to do something* (a sfătui pe cineva să facă ceva), *advise against something* (a sfătui să nu faci ceva). Nu spui *an advice* sau *advices*; spui *some advice* sau *a piece of advice*.
+
+    :::sortare Sfat sau părere?
+    nota: Un sfat spune ce să faci; o părere spune ce crezi.
+    cutii: sfat | părere
+    - Never share your password. | 1 | Imperativ negativ.
+    - Make sure you log out. | 1 | Make sure you + verb.
+    - You should close all the windows. | 1 | Should dă un sfat.
+    - You had better ask an adult. | 1 | Had better dă un sfat.
+    - Don't write rude messages. | 1 | Don't + verb.
+    - I think online games are fun. | 2 | Pur și simplu spui ce crezi.
+    - In my opinion, public computers are useful. | 2 | Opinie.
+    - I like chatting with my friends. | 2 | Părere personală.
+    :::
+
+    [[mini]]
+- id: adverbe
+  titlu: "Unde pui adverbul?"
+  toc: Adverbe
+  md: |
+    Rubrica *Writing* te pune să aranjezi cuvinte în propoziții. Regulile principale:
+
+    - **Adverbele de mod** (*carefully, politely, quickly*) merg de obicei **la sfârșit**, după verb și obiect: *Read the rules **carefully**.*
+    - **Adverbele de frecvență** (*always, never, often*) merg **înaintea verbului principal**: *You should **always** log out.* (după *should*, înaintea lui *log*)
+    - **Don't** începe propoziția și se pune înaintea verbului: ***Don't** click ‘Yes’.*
+    - **Make sure you** începe propoziția: ***Make sure you** close the window.*
+
+    :::rezolvat Exemplu rezolvat: pune cuvântul din paranteză la locul lui
+    *Read our advice.* (carefully)
+    - *carefully* e adverb de mod: merge la sfârșit, după obiect.
+    - Răspuns: ***Read our advice carefully.***
+    :::
+
+    :::randul Rândul tău: pune cuvântul din paranteză la locul lui
+    *You should log out.* (always)
+    raspuns: You should always log out
+    indiciu: Adverbul de frecvență merge înaintea verbului principal.
+    rezolvare: ***You should always log out.***
+    :::
+
+    [[mini]]
+- id: scrie
+  titlu: "Scrie-ți textul"
+  toc: Scrie
+  md: |
+    Manualul cere o pagină web cu sfaturi despre **comportamentul online bun** (cca 100 de cuvinte), cu introducere și puncte. Plan în cinci pași:
+
+    1. **Titlu**: *Online behaviour: top tips*.
+    2. **Introducere** (1–2 propoziții): de ce contează siguranța online și cui îi sunt sfaturile.
+    3. **Patru puncte**: ce postezi, parole sigure, mesaje urâte (cyberbullying), poze încărcate.
+    4. Pentru fiecare punct: **titlu cu „!”** + sfat (imperativ, *Don't, Make sure you, should*) + motiv.
+    5. **Verifică**: adverbele, *to* după *ought*, o formă de bază după *should*, majuscule și punctuație.
+
+    :::ro Un reflex util
+    Când scrii în engleză, scrie propoziții **scurte** și verifică fiecare **verb**. Mai bine 6 propoziții corecte, decât 12 pline de greșeli.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Structură**: titlu, **introducere**, **4 bullet points** cu titluri scurte."
+- "**Sfat**: imperativ, **Don't + verb**, **Make sure you + verb**, **should / ought to / had better + verb**."
+- "**always / never** cu sfaturi: *Always log out. Never share your password.*"
+- "**Adverb de mod** (carefully, politely) la sfârșit; **de frecvență** (always) înaintea verbului."
+- "După **should** și **had better** — verb fără *to*; după **ought** — **to**."
+greseli:
+- ["You should to log out.", "You should **log** out."]
+- ["You ought log out.", "You ought **to** log out."]
+- ["Always you should log out.", "You should **always** log out."]
+- ["Read carefully our advice.", "Read our advice **carefully**."]
+glosar:
+- [advice, "sfat(uri), substantiv"]
+- [advise, "a sfătui, verb"]
+- [tip, "sfat scurt, pont"]
+- [bullet point, "punct dintr-o listă"]
+- [introduction, "introducere"]
+- [nickname, "poreclă, nume de utilizator"]
+- [should, "ar trebui (sfat)"]
+- [had better, "mai bine să (sfat puternic)"]
+- [ought to, "ar trebui (sfat)"]
+- [carefully, "cu grijă"]
+- [politely, "politicos"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 5, „Writing: A web page giving advice”. Modelul și exercițiile sunt scrise de noi."
+- "[Cambridge Dictionary: should](https://dictionary.cambridge.org/grammar/british-grammar/should): sfaturi cu should, ought to și had better."
+- "[Cambridge Dictionary: Adverbs, position](https://dictionary.cambridge.org/grammar/british-grammar/adverbs-and-adverb-phrases-position): adverbe de mod și de frecvență."
+linkuri_subsol:
+- [communication-history.html, "Lecția anterioară: Culture, Communication through history"]
+- [social-networking.html, "Lecția următoare: Recapitulare, Social networking"]
+intrebari:
+- {id: "e5k-m1", at: model, sec: model, t: mcq, q: "O pagină web cu sfaturi are, de obicei…", o: ["introducere și puncte cu titluri scurte", "doar o poveste", "doar poze", "un singur cuvânt"], a: 0, e: "Introducere + bullet points."}
+- {id: "e5k-m2", at: model, sec: model, t: tf, q: "Un sfat începe adesea cu un verb la imperativ.", a: true, e: "Use, Keep, Be, Take."}
+- {id: "e5k-m3", at: sfaturi, sec: sfaturi, t: mcq, q: "Care propoziție e un sfat?", o: ["Make sure you log out.", "I think games are fun.", "He logs out.", "It was a nice day."], a: 0, e: "Make sure you + verb = sfat."}
+- {id: "e5k-m4", at: sfaturi, sec: sfaturi, t: mcq, q: "„You ___ close the window.” (sfat; fără to)", o: ["should", "should to", "ought", "had"], a: 0, e: "Should + verb."}
+- {id: "e5k-m5", at: adverbe, sec: adverbe, t: mcq, q: "Unde stă „carefully”: „Read the rules ___.”", o: ["carefully (la sfârșit)", "carefully read", "read carefully the", "the carefully rules"], a: 0, e: "Adverb de mod: la sfârșit."}
+- {id: "e5k-m6", at: scrie, sec: scrie, t: tf, q: "Textul din manual cere cca 100 de cuvinte.", a: true, e: "About 100 words."}
+- {id: "e5k-1", at: final, sec: sfaturi, t: match, q: "Potrivește expresia cu rolul ei.", pairs: [["Never …", "interdicție puternică"], ["Make sure you …", "ai grijă să …"], ["You should …", "sfat"], ["Don't …", "interdicție"]], e: "Limbajul sfaturilor."}
+- {id: "e5k-2", at: final, sec: sfaturi, t: mcq, q: "„You ought ___ ask an adult.”", o: ["to", "-", "of", "for"], a: 0, e: "Ought to."}
+- {id: "e5k-3", at: final, sec: adverbe, t: mcq, q: "Cum pui „always” în „You should log out”?", o: ["You should always log out.", "Always you should log out.", "You should log always out.", "You should log out always."], a: 0, e: "Înaintea verbului principal."}
+- {id: "e5k-4", at: final, sec: adverbe, t: mcq, q: "Cum pui „politely” în „Ask them to go somewhere else”?", o: ["Ask them to go somewhere else politely.", "Politely ask them to go somewhere else.", "Ask politely them to go somewhere else.", "Ask them politely to somewhere go else."], a: 0, e: "Adverbul de mod, la sfârșit."}
+- {id: "e5k-5", at: final, sec: sfaturi, t: tf, q: "„You should to log out.” este corectă.", a: false, e: "Should + verb fără to."}
+- {id: "e5k-6", at: final, sec: model, t: mcq, q: "Primul punct din modelul nostru are titlul…", o: ["Use a nickname!", "Take breaks!", "Be polite!", "Keep your password secret!"], a: 0, e: "Primul punct din model."}
+- {id: "e5k-7", at: final, sec: scrie, t: mcq, q: "Ce pui în introducere?", o: ["de ce contează siguranța și cui îi sunt sfaturile", "o glumă", "toate sfaturile", "semnătura"], a: 0, e: "Scopul textului."}
+- {id: "e5k-9", at: final, sec: sfaturi, t: mcq, q: "„Let me give you some ___.” (substantiv)", o: ["advice", "advise", "advices", "an advise"], a: 0, e: "Advice (cu c) e substantivul; advise (cu s) e verbul."}
+- {id: "e5k-10", at: final, sec: sfaturi, t: mcq, q: "„I'd ___ against it, to be honest.” (verb)", o: ["advise", "advice", "advices", "advisor"], a: 0, e: "Advise against = a sfătui să nu faci ceva."}
+- {id: "e5k-8", at: final, sec: sfaturi, t: mcq, q: "„Had better” se folosește pentru…", o: ["sfat puternic", "trecut", "întrebare", "comparație"], a: 0, e: "Had better = ar fi mai bine să."}

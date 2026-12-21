@@ -1,0 +1,158 @@
+slug: communication-history
+titlu: "Culture: Communication through history"
+eticheta: "Limba engleză · Unitatea 5 · Lecția 10 din 12"
+intrebare: "De la pictura din peșteră la cărțile electronice: cum s-a schimbat felul în care oamenii își transmit ideile?"
+intro: "Un articol scris de noi despre **istoria comunicării** (picturi rupestre, scrisul, papirusul, hârtia, tiparul și e-book-urile), cu cuvintele pe care le cere manualul (*cave, emotions, engrave, papyrus, scribe, printing press, browse*), potrivirea titlurilor cu paragrafele, o axă a timpului și rubrica de pronunție */ʌ/*. Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 35 de minute
+descriere: "Culture în engleză, clasa a VII-a: istoria comunicării (picturi rupestre, papirus, hârtie, Gutenberg, e-books), vocabular, potrivire titluri-paragrafe, axă cronologică și sunetul /ʌ/."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o carte deschisă, un sul de papirus și un telefon cu un e-book"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M50 240q50-20 100 0V120q-50-20-100 0z" fill="#fff" stroke="#b4530a" stroke-width="8"/><path d="M150 240q50-20 100 0V120q-50-20-100 0z" fill="#f4e4c0" stroke="#b4530a" stroke-width="8"/><rect x="270" y="110" width="80" height="150" rx="12" fill="#2b2b2b"/><rect x="278" y="124" width="64" height="122" rx="4" fill="#dcecf7"/><path d="M286 146h48M286 166h48M286 186h36" stroke="#b4530a" stroke-width="6"/><path d="M80 290h240" stroke="#b4530a" stroke-width="6"/></svg>
+ghiceste:
+  intrebare: "Cum se numește persoana care, în vechime, scria documente de mână?"
+  variante: "a) a scribe · b) a printer · c) an artist"
+  raspuns: |
+    **a)** *Scribe* = copist, persoana care scria documente. *Printer* e cel care tipărește, iar *artist* e cel care pictează sau desenează.
+sectiuni:
+- id: articol
+  titlu: "Articolul"
+  toc: Articolul
+  md: |
+    Manualul are un articol despre istoria comunicării. Noi l-am scris din nou, cu aceleași teme, în patru paragrafe:
+
+    > **1.** *The oldest pictures are cave paintings. Some of them, like the ones in the Altamira cave in Spain, are many thousands of years old. They show animals and hunting scenes, but they have no written words. Even so, when we look at them, we can guess what the artists felt.*
+    >
+    > **2.** *Between about 3400 and 3100 BC, people in Egypt and Mesopotamia started to write. In Mesopotamia they pressed signs into clay tablets, and in Egypt they used papyrus, a paper-like material made from a plant. A scribe was a person who wrote documents. If a scribe made a mistake, they could paint over it with white paint.*
+    >
+    > **3.** *The first books were made from papyrus and from thin animal skins. The Chinese invented paper (the textbook gives the year AD 105), and the world's oldest dated printed book is from China too: it was printed on 11 May 868. In Europe, people wrote books by hand until the middle of the 15th century, when Johannes Gutenberg built the printing press in Germany. Today, there are about 130 million different books in the world.*
+    >
+    > **4.** *Books will be around for many years, but more and more people read e-books. You can carry them easily and download them from the internet in seconds.*
+
+    :::test
+    La test potrivești **titluri** cu paragrafele (**Note that there is one heading you don't need**: un titlu e în plus). Citește prima propoziție a fiecărui paragraf și caută cuvinte care se repetă (*cave paintings, papyrus, printing press, e-books*).
+    ---
+    **Ce spune manualul și ce știm azi:** manualul spune că picturile din peștera Altamira au „aproape 30 000 de ani”. Datările făcute în 2012 cu metoda uraniu-toriu arată că cel mai vechi semn din peșteră are cca **36 000 de ani**, iar cele mai noi picturi sunt cu zeci de mii de ani mai tinere: pictarea a durat mult. Manualul mai spune că scribii „lingeau” cerneala ca să-și corecteze greșelile; dovezile arheologice arată corecturi făcute **cu vopsea albă**, de exemplu pe o *Carte a morților* egipteană veche de circa 3 300 de ani (British Museum). Iar numărul „aproape 140 de milioane de cărți” e o estimare: Google a numărat în 2010 aproximativ **130 de milioane** de titluri diferite.
+    :::
+
+    [[lab comunicare]]
+
+    [[mini]]
+- id: vocabular
+  titlu: "Vocabular și titluri"
+  toc: Vocabular
+  md: |
+    :::cards
+    **cave** = peșteră: *cave paintings*.
+    **emotions** = emoții, sentimente (bucurie, iubire, furie).
+    **engrave** = a grava, a săpa text într-o piatră.
+    **papyrus** = papirus, „hârtie” din tulpina unei plante care crește în apă.
+    **scribe** = copist, persoana care scria documente.
+    **printing press** = mașină de tipărit cărți și ziare.
+    **browse** = a răsfoi, a te uita fără grabă printr-o carte sau un magazin.
+    **publish** = a publica (o carte, un articol).
+    :::
+
+    **Potrivește titlurile cu paragrafele** (un titlu e în plus). Titluri: **a.** *The invention of the telephone* · **b.** *Early forms of written communication* · **c.** *Books in their most modern form* · **d.** *Communication without reading and writing* · **e.** *The history of book making*.
+
+    :::rezolvat Exemplu rezolvat: ce titlu are paragraful 1?
+    Paragraful 1 vorbește despre picturi din peșteri, fără cuvinte scrise.
+    - Titlul trebuie să spună că e o comunicare **fără citit și scris**.
+    - Titlul potrivit: **d. Communication without reading and writing**.
+    - Titlul **a** e cel în plus: telefonul nu apare în text.
+    :::
+
+    :::randul Rândul tău: ce titlu are paragraful 4?
+    Paragraful 4 vorbește despre e-books. Scrie litera titlului (a–e).
+    raspuns: c
+    indiciu: Caută „modern” în titluri.
+    rezolvare: ***c***: *Books in their most modern form* (e-books).
+    :::
+
+    [[mini]]
+- id: axa
+  titlu: "Axa timpului"
+  toc: Axa timpului
+  md: |
+    :::ordine De la pictură la tipar
+    limba: en
+    intrebare: Pune cele cinci momente în ordine cronologică.
+    - Cave paintings are made in Altamira. | Cele mai vechi semne din peșteră au cca 36 000 de ani. | cca 36 000 de ani în urmă
+    - People in Egypt and Mesopotamia start to write. | Hieroglife și scrierea cuneiformă. | cca 3400–3100 î.Hr.
+    - Paper is invented in China. | Anul dat de manual. | 105 d.Hr.
+    - The Diamond Sutra is printed in China. | Cea mai veche carte tipărită datată. | 868 d.Hr.
+    - Gutenberg starts printing with movable type in Europe. | Mainz, Germania. | cca 1440–1450
+    :::
+
+    **Pronunție: sunetul scurt /ʌ/** (rubrica din manual). Se aude în *bus, cut, love, come, uncle, jump, one, mother*. E un sunet scurt, nu lung: *cut* se pronunță /kʌt/. Atinge cuvintele în italic ca să le auzi.
+
+    :::ro Cărțile în România
+    Diaconul **Coresi** s-a mutat la Brașov în 1559 și a început să tipărească acolo cărți în limba română, printre cele mai vechi cărți tipărite în română. Tiparul inventat în Europa cu un secol înainte ajunsese deci și la noi.
+    :::
+
+    [[mini]]
+- id: vorbire
+  titlu: "Speaking: cărți sau e-books?"
+  toc: Speaking
+  md: |
+    Manualul cere să discuți în pereche trei întrebări. Iată propoziții utile:
+
+    - *Books are important for me because …*
+    - *I've read … recently. I liked / didn't like it because …*
+    - *I prefer books / e-books because …*
+
+    :::rezolvat Exemplu rezolvat: un răspuns scurt
+    *Do you prefer books or e-books? Give reasons.*
+    - Alegi o variantă: *I prefer e-books.*
+    - Dai un motiv: *because I can carry many of them in my bag.*
+    - Răspuns: ***I prefer e-books because I can carry many of them in my bag.***
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Cave paintings** = comunicare **fără cuvinte scrise**; **emotions** = emoții."
+- "**Papyrus** (Egipt) și **clay tablets** (Mesopotamia); **scribe** = copist."
+- "**Paper**: China (AD 105, după manual); **Diamond Sutra**, 868; **printing press**, Gutenberg, cca 1440–1450."
+- "**e-books**: se descarcă (*download*) și se duc ușor la tine."
+- "Sunetul **/ʌ/**: *bus, cut, love, come, one*."
+greseli:
+- ["A scribe prints books.", "A scribe **writes** documents by hand; the **printing press** prints books."]
+- ["Gutenberg invented paper.", "**Chinese** invented paper; **Gutenberg** invented the printing press in Europe."]
+- ["A cave is a large building.", "A **cave** is a large hole in a hill or underground."]
+- ["Aleg mereu titlul care apare în text.", "Alege titlul care spune **ideea paragrafului**; unul e în plus."]
+glosar:
+- [cave, "peșteră"]
+- [emotion, "emoție"]
+- [engrave, "a grava"]
+- [papyrus, "papirus"]
+- [scribe, "copist"]
+- [printing press, "mașină de tipărit"]
+- [browse, "a răsfoi"]
+- [publish, "a publica"]
+- [e-book, "carte electronică"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 5, „Culture: Communication through history” și rubrica „Pronunciation”. Articolul din lecție este scris de noi."
+- "[Wikipedia: Cave of Altamira](https://en.wikipedia.org/wiki/Cave_of_Altamira): datările din 2012 (cca 36 000 de ani pentru cel mai vechi semn)."
+- "[Wikipedia: History of writing](https://en.wikipedia.org/wiki/History_of_writing): scrierea apare între 3400 și 3100 î.Hr. în Mesopotamia și Egipt."
+- "[Wikipedia: Papyrus](https://en.wikipedia.org/wiki/Papyrus): papirusul se face din tulpina plantei *Cyperus papyrus*; era folosit în Egipt cu peste 2 500 de ani î.Hr."
+- "[Smithsonian Magazine: corecturi cu vopsea albă pe papirusul lui Ramose](https://www.smithsonianmag.com/smart-news/the-egyptians-used-an-ancient-version-of-wite-out-to-correct-their-mistakes-on-this-papyrus-scroll-3300-years-ago-180988331/): scribii corectau greșelile cu pigment alb."
+- "[Oxford (Cabinet): The Diamond Sutra, 868](https://www.cabinet.ox.ac.uk/worlds-earliest-dated-printed-book-diamond-sutra-868-ce): cea mai veche carte tipărită datată, 11 mai 868."
+- "[Wikipedia: Coresi](https://en.wikipedia.org/wiki/Coresi): s-a mutat la Brașov în 1559 și a început să tipărească în limba română."
+- "[Wikipedia: Johannes Gutenberg](https://en.wikipedia.org/wiki/Johannes_Gutenberg): metoda tiparului, cca 1440–1450 (Strasbourg, Mainz); Biblia, 1455."
+- "[NPR: Google a numărat 129 864 880 de cărți (2010)](https://www.npr.org/sections/thetwo-way/2010/08/06/129027628/google-tallies-129-864-880-titles): estimarea numărului de cărți din lume."
+linkuri_subsol:
+- [offering-encouragement.html, "Lecția anterioară: Functions, Offering encouragement"]
+- [web-page-advice.html, "Lecția următoare: Writing, A web page giving advice"]
+intrebari:
+- {id: "e5j-m1", at: articol, sec: articol, t: mcq, q: "Picturile din peșteri arată de obicei…", o: ["animale și scene de vânătoare", "cuvinte scrise", "cărți", "telefoane"], a: 0, e: "Animale și vânătoare, fără cuvinte."}
+- {id: "e5j-m2", at: articol, sec: articol, t: tf, q: "Cea mai veche carte tipărită datată e din China (868).", a: true, e: "Diamond Sutra, 11 mai 868."}
+- {id: "e5j-m3", at: vocabular, sec: vocabular, t: mcq, q: "„Scribe” înseamnă…", o: ["copist", "pictor", "tipograf", "povestitor"], a: 0, e: "Scribe = copist."}
+- {id: "e5j-m4", at: vocabular, sec: vocabular, t: mcq, q: "„Papyrus” este…", o: ["„hârtie” dintr-o plantă", "o piatră", "o piele de animal", "o carte electronică"], a: 0, e: "Papirus."}
+- {id: "e5j-m5", at: axa, sec: axa, t: mcq, q: "Care eveniment e cel mai recent?", o: ["Gutenberg tipărește în Europa", "Apare scrisul", "Se face hârtie în China", "Diamond Sutra"], a: 0, e: "Cca 1440–1450."}
+- {id: "e5j-m6", at: vorbire, sec: vorbire, t: mcq, q: "„I prefer e-books ___ I can carry many of them.”", o: ["because", "but", "so", "although"], a: 0, e: "Because = pentru că."}
+- {id: "e5j-1", at: final, sec: vocabular, t: match, q: "Potrivește cuvântul cu sensul.", pairs: [["cave", "peșteră"], ["engrave", "a grava"], ["browse", "a răsfoi"], ["publish", "a publica"]], e: "Cuvintele din rubrica Vocabulary."}
+- {id: "e5j-2", at: final, sec: vocabular, t: mcq, q: "Cuvântul „emotions” se potrivește cu…", o: ["happiness, love and anger", "stone and clay", "paper and ink", "books and e-books"], a: 0, e: "Emoții = bucurie, iubire, furie."}
+- {id: "e5j-3", at: final, sec: articol, t: tf, q: "Gutenberg a inventat hârtia.", a: false, e: "Hârtia: China. Gutenberg: tiparul din Europa."}
+- {id: "e5j-4", at: final, sec: articol, t: mcq, q: "Scribii egipteni își corectau greșelile…", o: ["cu vopsea albă", "ștergând cu mâna", "tăind papirusul", "scriind iar pe piatră"], a: 0, e: "Corecturi cu pigment alb, dovedite pe papirusul lui Ramose."}
+- {id: "e5j-5", at: final, sec: axa, t: mcq, q: "Care e ordinea corectă?", o: ["cave paintings, writing, paper, Gutenberg", "Gutenberg, writing, paper, cave paintings", "paper, cave paintings, Gutenberg, writing", "writing, Gutenberg, cave paintings, paper"], a: 0, e: "De la cele mai vechi la cele mai noi."}
+- {id: "e5j-6", at: final, sec: vocabular, t: mcq, q: "Titlul pentru paragraful despre e-books e…", o: ["Books in their most modern form", "The invention of the telephone", "Communication without reading and writing", "The history of book making"], a: 0, e: "Cărți în forma lor modernă."}
+- {id: "e5j-7", at: final, sec: axa, t: tf, q: "Sunetul /ʌ/ se aude în „cut” și „love”.", a: true, e: "/kʌt/, /lʌv/."}
+- {id: "e5j-8", at: final, sec: vorbire, t: tf, q: "La o întrebare cu „Give reasons”, răspunzi și cu un motiv.", a: true, e: "Ex.: because …"}
