@@ -1,6 +1,6 @@
 {
  "proba": false,
- "actualizat": "2026-12-21T18:16+02:00",
+ "actualizat": "2026-12-21T20:52+02:00",
  "ziua": "2026-12-20",
  "meciuri": [
   {
@@ -48,17 +48,6 @@
    "stare": "FINISHED"
   },
   {
-   "liga": "SA",
-   "data": "2026-12-20T16:00+02:00",
-   "gazde": "Venezia FC",
-   "oaspeti": "Monza",
-   "gazde_full": "Venezia FC",
-   "oaspeti_full": "AC Monza",
-   "sg": 1,
-   "so": 2,
-   "stare": "FINISHED"
-  },
-  {
    "liga": "PL",
    "data": "2026-12-20T16:00+02:00",
    "gazde": "Sunderland",
@@ -78,6 +67,17 @@
    "oaspeti_full": "Ipswich Town FC",
    "sg": 4,
    "so": 0,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "SA",
+   "data": "2026-12-20T16:00+02:00",
+   "gazde": "Venezia FC",
+   "oaspeti": "Monza",
+   "gazde_full": "Venezia FC",
+   "oaspeti_full": "AC Monza",
+   "sg": 1,
+   "so": 2,
    "stare": "FINISHED"
   },
   {
