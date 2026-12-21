@@ -181,9 +181,9 @@ def ordine_html(title, body, slug):
         else: raise AssertionError(f'{slug}: rând necunoscut în :::ordine: {row}')
     if mod == 'cuvinte':
         assert 1 <= len(pasi) <= 5, f'{slug}: :::ordine (mod cuvinte) are 1–5 propoziții (acum {len(pasi)})'
-        fr = limba == 'fr'
+        fr = limba in ('fr', 'en')
         ORD_N[slug] = ORD_N.get(slug, 0) + 1
-        cfg = esc(json.dumps({'mod': 'cuvinte', 'fr': fr, 'intrebare': inline(intrebare) if intrebare else '',
+        cfg = esc(json.dumps({'mod': 'cuvinte', 'fr': fr, **({'lang': 'en'} if limba == 'en' else {}), 'intrebare': inline(intrebare) if intrebare else '',
                               'fraze': [{'c': c, 'e': inline(e) if e else '', 't': inline(t) if t else ''} for c, e, t in pasi]}, ensure_ascii=False))
         def lipit(c): return ''.join((' ' if i and not c[i-1].endswith(("'", '’')) else '') + w for i, w in enumerate(c))
         fisa = ''.join('<li>' + (f'<em>{esc(lipit(c))}</em>' if fr else esc(lipit(c))) + (f' ({inline(t)})' if t else '') + (f'<span class="o-ex">{inline(e)}</span>' if e else '') + '</li>' for c, e, t in pasi)
@@ -193,7 +193,7 @@ def ordine_html(title, body, slug):
     assert 3 <= len(pasi) <= 8, f'{slug}: :::ordine are nevoie de 3–8 pași (acum {len(pasi)})'
     assert len({bool(p[2]) for p in pasi}) == 1, f'{slug}: în :::ordine fie toți pașii au etichetă, fie niciunul'
     ORD_N[slug] = ORD_N.get(slug, 0) + 1
-    cfg = esc(json.dumps({'pasi': pasi, 'intrebare': inline(intrebare) if intrebare else '', **({'fr': True} if limba == 'fr' else {})}, ensure_ascii=False))
+    cfg = esc(json.dumps({'pasi': pasi, 'intrebare': inline(intrebare) if intrebare else '', **({'fr': True} if limba in ('fr', 'en') else {}), **({'lang': 'en'} if limba == 'en' else {})}, ensure_ascii=False))
     fisa = ''.join('<li>' + (f'<b class="o-data">{p[2]}</b>' if p[2] else '') + p[0] + (f'<span class="o-ex">{p[1]}</span>' if p[1] else '') + '</li>' for p in pasi)
     return (f'<div class="lab ordine" id="ord-{slug}-{ORD_N[slug]}" data-cfg="{cfg}">\n<h3>Laborator: {inline(title)}</h3>\n'
             + (f'<p class="o-q">{inline(intrebare)}</p>\n' if intrebare else '') + f'<ol class="o-fisa">{fisa}</ol>\n'

@@ -1,0 +1,142 @@
+slug: irregular-plurals
+titlu: "Grammar: Irregular plurals"
+eticheta: "Limba engleză · Unitatea 4 · Lecția 8 din 12"
+intrebare: "Un șoarece, doi... „mouses”? Cum faci pluralul cuvintelor care nu iau „-s”?"
+intro: "Pluralele neregulate din engleză: **man → men**, **child → children**, **foot → feet**, **sheep → sheep**, **half → halves**, **tomato → tomatoes**, plus cuvinte de origine latină (**criterion → criteria**). Le grupăm pe tipuri ca să le ții minte. Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 20 de minute
+descriere: "Pluralul neregulat în engleză pentru clasa a VII-a: man–men, woman–women, child–children, mouse–mice, foot–feet, sheep–sheep, half–halves, tomato–tomatoes, tooth–teeth, phenomenon–phenomena, cu pronunție și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un șoarece, doi șoareci, un picior și două picioare"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><g fill="#b0b7c0"><ellipse cx="110" cy="190" rx="44" ry="30"/><circle cx="76" cy="170" r="14"/><circle cx="96" cy="162" r="14"/></g><path d="M150 195q40 20 70 0" stroke="#b0b7c0" stroke-width="6" fill="none"/><circle cx="92" cy="190" r="5" fill="#222"/><g fill="#b0b7c0" transform="translate(180 230)"><ellipse cx="60" cy="40" rx="36" ry="26"/><circle cx="32" cy="24" r="12"/><circle cx="48" cy="18" r="12"/></g><g fill="#f0b27a" transform="translate(60 270)"><path d="M0 40q20-30 60-30l30 30q10 20-10 26H10q-14-4-10-26z"/></g><g fill="#f0b27a" transform="translate(230 280)"><path d="M0 40q20-30 60-30l30 30q10 20-10 26H10q-14-4-10-26z"/></g><g fill="#f0b27a" transform="translate(290 250) scale(.7)"><path d="M0 40q20-30 60-30l30 30q10 20-10 26H10q-14-4-10-26z"/></g></svg>
+ghiceste:
+  intrebare: "Care e pluralul corect al cuvântului „child”?"
+  variante: "a) childs · b) children · c) childes"
+  raspuns: |
+    **b) children.** Este unul dintre puținele plurale cu terminația **-en** (mai e *ox → oxen*). Nu se adaugă **-s**.
+sectiuni:
+- id: schimbari
+  titlu: "Vocala se schimbă"
+  toc: Vocala
+  md: |
+    La câteva cuvinte foarte folosite, pluralul se face **schimbând vocala**, fără terminație:
+
+    | Singular | Plural | Notă |
+    |---|---|---|
+    | *man* | *men* | |
+    | *woman* /ˈwʊmən/ | *women* /ˈwɪmɪn/ | pronunția primei silabe se schimbă |
+    | *foot* | *feet* | |
+    | *tooth* | *teeth* | |
+    | *mouse* | *mice* | |
+    | *goose* | *geese* | |
+    | *child* | *children* | ca terminație **-en** |
+    | *ox* | *oxen* | **-en** |
+
+    **Atenție:** *person* are pluralul obișnuit **people** (*two people*), nu *persons*.
+
+    [[lab schimbare]]
+
+    [[mini]]
+- id: terminatii
+  titlu: "-ves, -oes și cuvintele care nu se schimbă"
+  toc: Terminații
+  md: |
+    :::cards
+    **-f / -fe → -ves** *half → halves, knife → knives, leaf → leaves, wolf → wolves, life → lives* (excepții: *roof → roofs*)
+    **-o → -oes** (după consoană) *tomato → tomatoes, potato → potatoes* (excepții: *photo → photos, piano → pianos*)
+    **la fel** *sheep → sheep, fish → fish, deer → deer*
+    **-um / -on / -is (latină, greacă)** *phenomenon → phenomena, criterion → criteria, analysis → analyses*
+    :::
+
+    :::sortare Ce fel de plural?
+    nota: Alege tipul de plural al fiecărui cuvânt.
+    cutii: schimbă vocala | -ves | -oes | rămâne la fel
+    - man | 1 | men.
+    - foot | 1 | feet.
+    - tooth | 1 | teeth.
+    - mouse | 1 | mice.
+    - woman | 1 | women.
+    - half | 2 | halves.
+    - knife | 2 | knives.
+    - leaf | 2 | leaves.
+    - wolf | 2 | wolves.
+    - tomato | 3 | tomatoes.
+    - potato | 3 | potatoes.
+    - sheep | 4 | sheep.
+    - fish | 4 | fish.
+    - deer | 4 | deer.
+    :::
+
+    :::test
+    La test ți se cer, ca în manual, perechile *man – men, woman – women, child – children, mouse – mice, foot – feet, sheep – sheep, half – halves, tomato – tomatoes, tooth – teeth*. La „find more nouns”, manualul sugerează *phenomenon – phenomena, criterion – criteria, ox – oxen, louse – lice*.
+    ---
+    **Louse** (păduche) are pluralul **lice**; *lice* și *mice* sunt singurele cuvinte din engleza modernă care păstrează acest tip vechi de plural (la fel ca *geese*, *teeth*, *feet*). Despre *fish* ai de știut că *fishes* există, dar rar (pentru specii diferite).
+    :::
+
+    [[lab pasi]]
+
+    [[mini]]
+- id: exercitiu
+  titlu: "Exersează"
+  toc: Exersează
+  md: |
+    :::rezolvat Exemplu rezolvat: pluralul lui „half”
+    Scrie pluralul: *half → ?*
+    - *Half* se termină în **-f**.
+    - La -f / -fe se schimbă **f → v** și se adaugă **-es**.
+    - Rezultat: ***halves*** (/hɑːvz/, cu **l** mut).
+    :::
+
+    :::randul Rândul tău: pluralul
+    Scrie pluralul lui *tooth*.
+    raspuns: teeth
+    indiciu: La *foot → feet* vocalele „oo” devin „ee”.
+    rezolvare: ***teeth*** (/tiːθ/): *oo → ee*.
+    :::
+
+    :::ro Plural la români și la englezi
+    Româna are și ea plurale neregulate: *un om → oameni, un copil → copii, un ochi → ochi*. Ca în engleză, unele cuvinte foarte vechi „își păstrează forma” de odinioară.
+    :::
+
+    Joc în pereche (ca în manual): un elev spune un substantiv la singular, celălalt spune un număr și pluralul: *a man → twenty men*.
+
+    [[mini]]
+pe_scurt:
+- "**man → men**, **woman → women**, **foot → feet**, **tooth → teeth**, **mouse → mice**: se schimbă vocala."
+- "**child → children** (și **ox → oxen**): terminația **-en**."
+- "**sheep → sheep** (la fel); **half → halves**: f → v + es; **tomato → tomatoes**."
+- "**Person** → **people**."
+- "Cuvinte latine: **phenomenon → phenomena**, **criterion → criteria**."
+greseli:
+- ["childs, mouses, foots", "**children**, **mice**, **feet**"]
+- ["halfs, knifes", "**halves**, **knives**"]
+- ["sheeps", "**sheep** (la fel)"]
+- ["persons", "**people**"]
+glosar:
+- [plural, "plural"]
+- [singular, "singular"]
+- [irregular plural, "plural neregulat"]
+- [tomato, "roșie"]
+- [mouse, "șoarece"]
+- [tooth, "dinte"]
+- [sheep, "oaie"]
+- [half, "jumătate"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 4, „Irregular plurals” (cele nouă perechi și activitatea de pereche). Exemplele suplimentare sunt ale noastre."
+- "[Cambridge Dictionary: Nouns, plural](https://dictionary.cambridge.org/grammar/british-grammar/nouns-plural): plurale regulate și neregulate (-ves, -oes, vocală schimbată, plural identic)."
+linkuri_subsol:
+- [articles.html, "Lecția anterioară: a, an, the sau fără articol"]
+- [subject-verb.html, "Lecția următoare: Subject–verb agreement"]
+intrebari:
+- {id: "e4h-m1", at: schimbari, sec: schimbari, t: mcq, q: "Pluralul lui „foot”:", o: ["foots", "feet", "feets", "foot"], a: 1, e: "foot → feet."}
+- {id: "e4h-m2", at: schimbari, sec: schimbari, t: mcq, q: "Pluralul lui „child”:", o: ["childs", "childes", "children", "childrens"], a: 2, e: "Child → children."}
+- {id: "e4h-m3", at: terminatii, sec: terminatii, t: mcq, q: "Pluralul lui „tomato”:", o: ["tomatos", "tomatoes", "tomatoz", "tomati"], a: 1, e: "Consoană + o → -oes (tomatoes)."}
+- {id: "e4h-m4", at: terminatii, sec: terminatii, t: tf, q: "„Sheep” are același plural ca singularul.", a: true, e: "One sheep, two sheep."}
+- {id: "e4h-m5", at: exercitiu, sec: exercitiu, t: mcq, q: "Pluralul lui „half”:", o: ["halfs", "halves", "halfes", "halvs"], a: 1, e: "f → v + es."}
+- {id: "e4h-m6", at: exercitiu, sec: exercitiu, t: tf, q: "Pluralul lui „person” este „persons” în exprimarea curentă.", a: false, e: "Se folosește people."}
+- {id: "e4h-1", at: final, sec: schimbari, t: match, q: "Potrivește singularul cu pluralul.", pairs: [["man", "men"], ["mouse", "mice"], ["tooth", "teeth"], ["woman", "women"]], e: "Vocală schimbată."}
+- {id: "e4h-2", at: final, sec: terminatii, t: match, q: "Potrivește singularul cu pluralul.", pairs: [["half", "halves"], ["tomato", "tomatoes"], ["sheep", "sheep"], ["knife", "knives"]], e: "-ves, -oes, la fel."}
+- {id: "e4h-3", at: final, sec: schimbari, t: mcq, q: "„My ___ hurt.” (picioarele mele)", o: ["feet", "foots", "feets", "foot"], a: 0, e: "Plural: feet."}
+- {id: "e4h-4", at: final, sec: terminatii, t: mcq, q: "Care cuvânt are pluralul „criteria”?", o: ["criterion", "criteron", "crite", "criteria"], a: 0, e: "Criterion → criteria."}
+- {id: "e4h-5", at: final, sec: schimbari, t: tf, q: "„Woman” și „women” au aceeași pronunție la prima silabă.", a: false, e: "Woman /ˈwʊmən/, women /ˈwɪmɪn/."}
+- {id: "e4h-6", at: final, sec: terminatii, t: mcq, q: "Care plural e greșit?", o: ["wolves", "halves", "photoes", "tomatoes"], a: 2, e: "Photos (excepție)."}
+- {id: "e4h-7", at: final, sec: schimbari, t: mcq, q: "Cuvântul „oxen” este pluralul lui…", o: ["ox", "oxe", "oxens", "oxn"], a: 0, e: "Ox → oxen."}
+- {id: "e4h-8", at: final, sec: terminatii, t: mcq, q: "Pluralul lui „sheep” într-o propoziție: „There are five ___ in the field.”", o: ["sheep", "sheeps", "sheepes", "shee"], a: 0, e: "La fel."}

@@ -1,0 +1,141 @@
+slug: verbs-thinking
+titlu: "Vocabulary: Verbs about thinking"
+eticheta: "Limba engleză · Unitatea 4 · Lecția 6 din 12"
+intrebare: "Cum spui „mă întreb”, „îmi dau seama”, „bănuiesc” și „îmi imaginez” în engleză, fără să amesteci verbele?"
+intro: "Nouă verbe despre **gândire**: *concentrate, remember, think, imagine, wonder, believe in, guess, realise, suppose*, cu sensul fiecăruia, construcțiile potrivite și capcanele lor. Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 20 de minute
+descriere: "Verbele despre gândire în engleză pentru clasa a VII-a: concentrate, remember, think, imagine, wonder, believe in, guess, realise, suppose, cu sensuri, construcții, exemple și exerciții cu pronunție."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un chip de copil cu un balon de gânduri și un semn de întrebare"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="150" cy="270" r="48" fill="#f0b27a"/><path d="M110 250q40-50 80 0z" fill="#6d4c41"/><circle cx="135" cy="272" r="5" fill="#222"/><circle cx="165" cy="272" r="5" fill="#222"/><path d="M135 294q15 10 30 0" stroke="#222" stroke-width="4" fill="none"/><circle cx="215" cy="208" r="8" fill="#fff" stroke="#b4530a" stroke-width="4"/><circle cx="240" cy="178" r="12" fill="#fff" stroke="#b4530a" stroke-width="4"/><ellipse cx="290" cy="110" rx="86" ry="62" fill="#fff" stroke="#b4530a" stroke-width="6"/><text x="290" y="140" font-size="84" text-anchor="middle" fill="#b4530a" font-family="Georgia,serif" font-weight="700">?</text></svg>
+ghiceste:
+  intrebare: "Dacă răspunzi la o întrebare fără să știi toate faptele, doar „ghicești”, ce verb folosești?"
+  variante: "a) realise · b) guess · c) concentrate"
+  raspuns: |
+    **b)** *To guess* = a da un răspuns sau o părere **fără să ai toate faptele**. *Realise* e când înțelegi ceva (uneori brusc), iar *concentrate* e când te gândești foarte atent la un singur lucru.
+sectiuni:
+- id: verbe
+  titlu: "Cele nouă verbe"
+  toc: Verbele
+  md: |
+    :::cards
+    **to concentrate** *to think very carefully about what you are doing and nothing else* (a se concentra): *I can't concentrate when it's noisy.*
+    **to remember** *to keep a fact in your mind or bring it back* (a-și aminti, a ține minte): *Can you remember her name?*
+    **to think** *to use your brain to plan something or understand a situation* (a gândi, a crede): *I think you are right.*
+    **to imagine** *to have an idea of what something is like* (a-și imagina): *Imagine a house on Mars.*
+    **to wonder** *to ask yourself questions; to want to know* (a se întreba): *I wonder what time it is.*
+    **to believe in** *to feel certain that something exists* (a crede în): *Do you believe in ghosts?*
+    **to guess** *to give an answer without all the facts* (a ghici, a presupune): *Guess what happened!*
+    **to realise** *to understand a situation, sometimes suddenly* (a-și da seama): *I realised I had no money.*
+    **to suppose** *to think that something is likely to be true* (a presupune, a bănui): *I suppose you are right.*
+    :::
+
+    Pronunția verbelor mai grele: *concentrate* /ˈkɒnsəntreɪt/, *remember* /rɪˈmembə/, *imagine* /ɪˈmædʒɪn/, *wonder* /ˈwʌndə/, *realise* /ˈrɪəlaɪz/, *suppose* /səˈpəʊz/. **Realise** se poate scrie și **realize** (americană, dar și în unele dicționare britanice).
+
+    [[lab verbe]]
+
+    [[mini]]
+- id: constructii
+  titlu: "Cum se construiesc"
+  toc: Construcții
+  md: |
+    - **think / suppose / realise / believe / guess + (that)** + propoziție: *I think (that) it's difficult.* *I suppose he is late.* *She realised (that) she was wrong.*
+    - **wonder + if / what / why / how**: *I wonder if it will rain.* *I wonder why he is late.*
+    - **believe in** + substantiv: *She believes in ghosts / in herself.*
+    - **imagine** + substantiv sau -ing: *Imagine a rollercoaster! Imagine living on the Moon.*
+    - **concentrate on** + substantiv / -ing: *Concentrate on your homework.*
+
+    :::ordine Pune cuvintele în ordine
+    mod: cuvinte
+    limba: en
+    - I / wonder / if / it / will / rain / tomorrow. || *wonder if* + propoziție, la fel ca în română „mă întreb dacă…”. || Mă întreb dacă va ploua mâine.
+    - Do / you / believe / in / ghosts? || *Believe in* e un verb cu prepoziție: *in* rămâne lângă *believe*. || Crezi în fantome?
+    - Can / you / remember / her / name? || Întrebare cu *can* la început. || Îți amintești numele ei?
+    - I / suppose / you / are / right. || *Suppose* + propoziție. || Presupun că ai dreptate.
+    :::
+
+    [[mini]]
+- id: capcane
+  titlu: "Capcane și diferențe"
+  toc: Capcane
+  md: |
+    :::cards
+    **realise ≠ a realiza** în română, „a realiza” înseamnă mai ales „a duce la îndeplinire” (en: *to achieve*), iar *realise* = „a-și da seama”.
+    **believe ≠ believe in** *I believe you* = te cred; *I believe in you* = am încredere în tine / cred că există.
+    **think of / think about** *What do you think of this film?* = ce părere ai; *I'm thinking about my holiday.* = mă gândesc la.
+    **guess ≠ suppose** *guess* = răspunzi fără fapte; *suppose* = crezi că probabil e adevărat.
+    :::
+
+    :::sortare Care verb?
+    nota: Alege verbul care spune ce face persoana.
+    cutii: remember | imagine | wonder | guess
+    - You keep your friend's birthday in your mind. | 1 | Ții minte o informație.
+    - You bring back the name of a teacher from last year. | 1 | Îți amintești.
+    - You think about what you did yesterday. | 1 | Aduci din memorie.
+    - You picture a school on the Moon. | 2 | Îți imaginezi.
+    - You make a picture in your head of a rollercoaster. | 2 | Îți imaginezi un lucru care nu e în fața ta.
+    - You think "What would life be like with six legs?" | 2 | Îți imaginezi o situație.
+    - You ask yourself "Why is the sky blue?" | 3 | Te întrebi.
+    - You want to know why your friend is late. | 3 | Te întrebi, vrei să afli.
+    - You ask yourself if it will snow tomorrow. | 3 | Te întrebi.
+    - You say a number without knowing the facts. | 4 | Ghicești.
+    - You answer a quiz question you are not sure about. | 4 | Ghicești.
+    - You say who will win without any information. | 4 | Ghicești.
+    :::
+
+    :::rezolvat Exemplu rezolvat: alege verbul
+    *I ___ (a întreba ce se întâmplă) what is happening in the next room.*
+    - Spui că vrei să afli ceva și te întrebi: **wonder**.
+    - Cu *what* urmează o propoziție: *I wonder what is happening…*
+    - Răspuns: ***wonder***.
+    :::
+
+    :::randul Rândul tău: ce verb?
+    Completează cu un verb din lecție: *To give an answer without having all the facts is to ___.*
+    raspuns: guess
+    indiciu: Cuvântul are cinci litere și începe cu g.
+    rezolvare: ***guess***: răspuns fără toate faptele.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**concentrate** = a te concentra; **remember** = a ține minte; **think** = a gândi, a crede."
+- "**imagine** = a-ți imagina; **wonder** = a te întreba; **believe in** = a crede în."
+- "**guess** = a ghici (fără fapte); **realise** = a-ți da seama; **suppose** = a presupune."
+- "**wonder + if / what / why**; **believe in** + substantiv; **think / suppose + (that)** + propoziție."
+- "**Realise** ≠ românescul „a realiza” (a duce la îndeplinire)."
+greseli:
+- ["I realised my homework.", "I **finished / did** my homework. (realise = a-ți da seama)"]
+- ["I wonder to the answer.", "I wonder **what** the answer is."]
+- ["I believe on ghosts.", "I believe **in** ghosts."]
+- ["Concentrate to your homework.", "Concentrate **on** your homework."]
+glosar:
+- [concentrate, "a se concentra"]
+- [remember, "a-și aminti, a ține minte"]
+- [think, "a gândi, a crede"]
+- [imagine, "a-și imagina"]
+- [wonder, "a se întreba"]
+- [believe in, "a crede în"]
+- [guess, "a ghici"]
+- [realise, "a-și da seama"]
+- [suppose, "a presupune"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 4, rubrica de vocabular „Verbs about thinking”, cu lista de cuvinte de la finalul manualului (definiții și pronunție). Exemplele sunt scrise de noi."
+- "[Cambridge Dictionary: realise](https://dictionary.cambridge.org/dictionary/english/realize): realise / realize, a-și da seama."
+linkuri_subsol:
+- [brain-change.html, "Lecția anterioară: Learning is brain change"]
+- [articles.html, "Lecția următoare: a, an, the sau fără articol"]
+intrebari:
+- {id: "e4f-m1", at: verbe, sec: verbe, t: mcq, q: "„To guess” înseamnă…", o: ["a da un răspuns fără toate faptele", "a înțelege brusc", "a se concentra", "a-și aminti"], a: 0, e: "Guess = ghicești."}
+- {id: "e4f-m2", at: verbe, sec: verbe, t: mcq, q: "„To realise” înseamnă…", o: ["a-și da seama", "a ghici", "a-și imagina", "a se întreba"], a: 0, e: "Realise = a-ți da seama."}
+- {id: "e4f-m3", at: constructii, sec: constructii, t: mcq, q: "„I wonder ___ it will rain.”", o: ["if", "to", "for", "at"], a: 0, e: "Wonder if…"}
+- {id: "e4f-m4", at: constructii, sec: constructii, t: mcq, q: "„Do you believe ___ ghosts?”", o: ["on", "in", "at", "of"], a: 1, e: "Believe in."}
+- {id: "e4f-m5", at: capcane, sec: capcane, t: tf, q: "„Realise” are același sens cu „a realiza” din română („a duce la îndeplinire”).", a: false, e: "Realise = a-ți da seama."}
+- {id: "e4f-m6", at: capcane, sec: capcane, t: mcq, q: "Care verb: „Ceri unui prieten să-și amintească numele profesorului”?", o: ["remember", "wonder", "guess", "imagine"], a: 0, e: "Remember = a-ți aminti."}
+- {id: "e4f-1", at: final, sec: verbe, t: match, q: "Potrivește verbul cu traducerea.", pairs: [["wonder", "a se întreba"], ["suppose", "a presupune"], ["imagine", "a-și imagina"], ["concentrate", "a se concentra"]], e: "Verbele din lecție."}
+- {id: "e4f-2", at: final, sec: constructii, t: mcq, q: "„Concentrate ___ your homework.”", o: ["on", "in", "to", "for"], a: 0, e: "Concentrate on."}
+- {id: "e4f-3", at: final, sec: verbe, t: tf, q: "„Believe in” = „a crede în” (și a crede că există).", a: true, e: "Believe in ghosts."}
+- {id: "e4f-4", at: final, sec: constructii, t: mcq, q: "Care propoziție e corectă?", o: ["I wonder what time it is.", "I wonder what time is it.", "I wonder to the time.", "I wonder when time."], a: 0, e: "Ordine afirmativă după wonder."}
+- {id: "e4f-5", at: final, sec: capcane, t: mcq, q: "„I ___ you are right.” (cred că, probabil)", o: ["suppose", "concentrate", "wonder", "imagine"], a: 0, e: "Suppose = presupun."}
+- {id: "e4f-6", at: final, sec: verbe, t: mcq, q: "Cum se citește „realise”?", o: ["/ˈrɪəlaɪz/", "/rɪˈlɪs/", "/reɪˈlaɪz/", "/ˈrilis/"], a: 0, e: "Accent pe prima silabă."}
+- {id: "e4f-7", at: final, sec: capcane, t: tf, q: "„I believe you” și „I believe in you” înseamnă același lucru.", a: false, e: "Te cred / am încredere în tine."}
+- {id: "e4f-8", at: final, sec: verbe, t: mcq, q: "Cuvântul „imagine” are accent pe…", o: ["a doua silabă", "prima", "a treia", "nu are"], a: 0, e: "/ɪˈmædʒɪn/."}

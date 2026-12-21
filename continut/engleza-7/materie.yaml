@@ -1,0 +1,22 @@
+nume: Limba engleză
+nume_scurt: Engleză
+clasa: 7
+clasa_text: a VII-a
+clasa_css: eng
+culoare: "#b4530a"
+profesor: engleză
+azi: Ce se știe azi
+descriere: Vocabular, gramatică și comunicare în limba engleză (limba modernă 1), cu pronunție pe care o asculți atingând cuvintele și exerciții ca la test.
+manual: E:\AI_Work\Manuale_Alternative\Input\Engleza_7 (pe calculatorul lui Ciprian)
+unitati:
+  - titlu: Unit 1 · The easy life
+  - titlu: Unit 2 · Sporting moments
+  - titlu: Unit 3 · Travellers' tales
+  - titlu: Unit 4 · The ways we learn
+    lectii: [tinkering-school, for-since, school-subjects, asking-permission, brain-change, verbs-thinking, articles, irregular-plurals, subject-verb, day-in-the-life, school-email, the-ways-we-learn]
+  - titlu: Unit 5 · Social networking
+  - titlu: Unit 6 · My life in music
+  - titlu: Unit 7 · Future bodies
+  - titlu: Unit 8 · Making a difference
+  - titlu: Unit 9 · News from the future
+  - titlu: Unit 10 · Always look on the bright side

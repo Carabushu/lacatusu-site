@@ -1,0 +1,24 @@
+<div class="lab pasi" id="anim-sv">
+<h3>Animație: găsește subiectul adevărat</h3>
+<svg viewBox="0 0 400 260" role="img" aria-label="Propoziția The box of apples is on the table: subiectul este box, nu apples, deci verbul este is">
+<g font-family="Georgia,serif" font-size="24" fill="currentColor">
+<text x="14" y="100" style="white-space:pre"><tspan data-p="the">The </tspan><tspan data-p="box" font-weight="700">box </tspan><tspan data-p="of">of </tspan><tspan data-p="apples">apples </tspan><tspan data-p="v">??? </tspan><tspan data-p="rest">on the table.</tspan></text>
+<rect data-p="r1" x="64" y="68" width="62" height="42" rx="8" fill="none" stroke="#1e6b3a" stroke-width="4"/>
+<text data-p="t1" x="14" y="160" font-size="20" fill="#1e6b3a">subiect = box (singular)</text>
+<text data-p="t2" x="14" y="196" font-size="20" fill="#b4530a">apples = doar „complement”</text>
+<text data-p="t3" x="14" y="238" font-size="22" font-weight="700" fill="#0b4f8a">The box of apples is on the table.</text>
+</g>
+</svg>
+</div>
+<script src="../pasi.js"></script>
+<script>
+Pasi.porneste(document.getElementById('anim-sv'), {
+  start: {r1: {o: 0}, t1: {o: 0}, t2: {o: 0}, t3: {o: 0}},
+  pasi: [
+    { titlu: 'Propoziția', text: 'Care verb se potrivește: <b>is</b> sau <b>are</b>? Atenția se duce la <b>apples</b> (plural), dar asta e capcana.' },
+    { titlu: 'Găsește subiectul', text: 'Întreabă: <b>cine / ce</b> este pe masă? <b>The box</b>. Subiectul este <b>box</b>.', fa: {r1: {o: 1}, t1: {o: 1}} },
+    { titlu: 'Ignoră cuvântul din apropiere', text: '<b>Apples</b> spune doar ce e în cutie; nu e subiectul și nu decide verbul.', fa: {t2: {o: 1}, apples: {o: 0.35}} },
+    { titlu: 'Acordă verbul', text: 'Box este singular, deci verbul este <b>is</b>: <b>The box of apples is on the table.</b>', fa: {v: {t: 'is ', f: '#0b4f8a'}, t3: {o: 1}} },
+  ]
+});
+</script>

@@ -1,0 +1,120 @@
+slug: day-in-the-life
+titlu: "Culture: A day in the life of…"
+eticheta: "Limba engleză · Unitatea 4 · Lecția 10 din 12"
+intrebare: "Cum arată o zi la o școală de muzică sau de sport, de la ceasul deșteptător până la culcare?"
+intro: "Două zile din viața unor elevi de la școli speciale (personaje inventate de noi, pe aceeași temă ca în manual): **present simple** pentru rutină, **ore și program**, verbe de zi cu zi și cum răspunzi la întrebări de tip *Who…?*. Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 25 de minute
+descriere: "Culture în engleză pentru clasa a VII-a: ziua unui elev la o școală de muzică și la o școală de înot, verbe de rutină (get up, have breakfast, warm-up), ore, întrebări Who…? și ordonarea unei zile."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un ceas deșteptător, o vioară și un colac de înot"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="130" cy="150" r="64" fill="#fff" stroke="#c1121f" stroke-width="10"/><path d="M130 150V106M130 150l26 16" stroke="#222" stroke-width="8" stroke-linecap="round"/><circle cx="84" cy="96" r="18" fill="#c1121f"/><circle cx="176" cy="96" r="18" fill="#c1121f"/><path d="M260 170q40-50 70 0 20 50-30 70-40 14-50-10-10-30 10-60z" fill="#b4530a"/><path d="M290 170l30-70" stroke="#6b4220" stroke-width="6"/><circle cx="250" cy="290" r="50" fill="none" stroke="#0b4f8a" stroke-width="24"/><path d="M215 255l70 70M285 255l-70 70" stroke="#fff" stroke-width="12"/></svg>
+ghiceste:
+  intrebare: "Un elev spune „I get up at 6.00”. Ce înseamnă „get up”?"
+  variante: "a) mă culc · b) mă trezesc și mă dau jos din pat · c) mănânc micul dejun"
+  raspuns: |
+    **b)** *To get up* = a te da jos din pat, a te ridica dimineața. Opusul este *to go to bed* (a te duce la culcare).
+sectiuni:
+- id: nina
+  titlu: "Nina, music school"
+  toc: Nina
+  md: |
+    *Nina is 13 and she studies the violin at a music school.* Povestea ei, în cuvintele noastre:
+
+    > *I get up at 7.00 and have toast for breakfast. School starts at 8.30, but first I do 30 minutes of warm-up exercises for my fingers. In the morning I have Maths, English and History. Lunch is at 12.30: I have 45 minutes. From 1.30 to 4.00 I have violin lessons and orchestra practice. I do my homework at 5.00 and get home at 6.00, tired but happy. On Saturdays I only have one lesson, and on Sundays I'm free.*
+
+    Observă: **present simple** pentru rutină (*I get up, I have, I do*); **at** + oră (*at 7.00*); **from … to …** pentru interval (*from 1.30 to 4.00*); **on** + zi (*on Saturdays*).
+
+    [[lab rutina]]
+
+    [[mini]]
+- id: tom
+  titlu: "Tom, swimming school"
+  toc: Tom
+  md: |
+    > *My alarm rings at 5.45. At 6.30 I'm in the pool for training. Breakfast is at 8.00: porridge and fruit, and never fizzy drinks. Lessons are from 9.00 to 1.00. Lunch is only 25 minutes: pasta and chicken, because carbohydrates give me energy. At 2.00 I go to the gym, and at 4.00 I have a second swim. I do my homework at 7.00 and I go to bed at 9.30.*
+
+    Cuvinte noi: ***alarm*** (ceas deșteptător), ***training*** (antrenament), ***porridge*** (terci de ovăz), ***carbohydrates*** (hidrați de carbon: pâine, paste, orez).
+
+    :::ordine Ziua lui Tom
+    limba: en
+    intrebare: Pune activitățile lui Tom în ordine, după oră.
+    - Tom wakes up when his alarm rings. | Ceasul sună. | 5.45
+    - He trains in the pool. | Antrenament. | 6.30
+    - He eats porridge and fruit. | Micul dejun. | 8.00
+    - He has lessons. | Orele de la școală. | 9.00
+    - He goes to the gym. | După prânz. | 2.00
+    - He does his homework. | Seara. | 7.00
+    - He goes to bed. | Somnul. | 9.30
+    :::
+
+    :::test
+    La test se compară adesea două texte (*Who gets up the earliest? Whose life is more relaxed at weekends?*). Răspunzi cu **numele persoanei** și verifici în text ora sau ziua cerută: Tom se trezește la 5.45, iar Nina are duminica liberă.
+    ---
+    Cât ar trebui să dormi? Potrivit CDC (centrul american pentru controlul bolilor), copiii de **6–12 ani** au nevoie de **9–12 ore** de somn pe zi, iar adolescenții de **13–17 ani** de **8–10 ore**. Tom doarme în jur de **8 ore**, deci la limita de jos: un antrenament de dimineață devreme poate avea un cost.
+    :::
+
+    [[mini]]
+- id: intrebari
+  titlu: "Who…? și program"
+  toc: Who…?
+  md: |
+    La întrebările *Who…?* răspunzi cu **numele**, apoi verifici în text:
+
+    :::rezolvat Exemplu rezolvat: Who gets up the earliest?
+    Citește orele de trezire din ambele texte.
+    - Nina: *I get up at 7.00.*
+    - Tom: *My alarm rings at 5.45.*
+    - 5.45 vine **înaintea** lui 7.00, deci se trezește mai devreme Tom.
+    - Răspuns: ***Tom.***
+    :::
+
+    :::randul Rândul tău: Who…?
+    Who has the shorter lunch break, Nina (45 minutes) or Tom (25 minutes)?
+    raspuns: Tom
+    indiciu: Compară 45 și 25 de minute.
+    rezolvare: ***Tom***: 25 de minute < 45 de minute.
+    :::
+
+    :::ro Școli cu program special în România
+    Și în România există licee cu **program artistic** (muzică, arte plastice, coregrafie) și **sportiv**, unde elevii au lecții obișnuite dimineața și antrenamente sau repetiții după-amiaza, ca Nina și Tom.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Rutina se spune cu **present simple**: *I get up, I have breakfast, I do my homework*."
+- "**At** + oră (*at 7.00*); **from … to …** = interval; **on** + zi (*on Sundays*)."
+- "**Get up** = a te trezi; **go to bed** = a te culca; **warm-up** = încălzire."
+- "La **Who…?** răspunzi cu **numele** și verifici ora sau ziua în text."
+- "**Carbohydrates** = pâine, paste, orez; dau energie."
+greseli:
+- ["I am get up at 7.00.", "I **get up** at 7.00."]
+- ["I go to bed in 9.30.", "I go to bed **at** 9.30."]
+- ["My alarm ring at 5.45.", "My alarm **rings** at 5.45. (subiect singular → -s)"]
+glosar:
+- [get up, "a te trezi, a te da jos din pat"]
+- [warm-up, "încălzire înainte de efort"]
+- [alarm, "ceas deșteptător"]
+- [training, "antrenament"]
+- [carbohydrates, "hidrați de carbon"]
+- [homework, "teme"]
+- [lunch break, "pauza de prânz"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 4, „Culture: A day in the life of…”. Cele două texte din lecție (Nina și Tom, personaje inventate) sunt scrise de noi, pe aceeași temă."
+- "[CDC: How much sleep do I need?](https://www.cdc.gov/sleep/about/index.html): 9–12 ore pentru 6–12 ani, 8–10 ore pentru 13–17 ani."
+linkuri_subsol:
+- [subject-verb.html, "Lecția anterioară: Subject–verb agreement"]
+- [school-email.html, "Lecția următoare: An email about your school routine"]
+intrebari:
+- {id: "e4j-m1", at: nina, sec: nina, t: mcq, q: "„Warm-up exercises” sunt…", o: ["exerciții de încălzire", "teme", "pauze", "teste"], a: 0, e: "Warm-up = încălzire."}
+- {id: "e4j-m2", at: nina, sec: nina, t: mcq, q: "„I get home ___ 6.00.”", o: ["in", "at", "on", "for"], a: 1, e: "At + oră."}
+- {id: "e4j-m3", at: tom, sec: tom, t: tf, q: "Tom mănâncă paste și pui la prânz.", a: true, e: "Hidrații de carbon dau energie."}
+- {id: "e4j-m4", at: tom, sec: tom, t: mcq, q: "„Alarm” înseamnă…", o: ["ceas deșteptător", "masă", "școală", "tren"], a: 0, e: "My alarm rings."}
+- {id: "e4j-m5", at: intrebari, sec: intrebari, t: mcq, q: "Who has Sundays free?", o: ["Nina", "Tom", "both", "nobody"], a: 0, e: "Nina: on Sundays I'm free."}
+- {id: "e4j-m6", at: intrebari, sec: intrebari, t: mcq, q: "„From 9.00 ___ 1.00”", o: ["to", "at", "in", "of"], a: 0, e: "From … to …"}
+- {id: "e4j-1", at: final, sec: nina, t: match, q: "Potrivește expresia cu sensul.", pairs: [["get up", "a te trezi"], ["go to bed", "a te culca"], ["have breakfast", "a lua micul dejun"], ["do homework", "a-ți face temele"]], e: "Rutina zilnică."}
+- {id: "e4j-2", at: final, sec: tom, t: mcq, q: "La ce oră sună ceasul lui Tom?", o: ["5.45", "6.30", "7.00", "9.30"], a: 0, e: "5.45."}
+- {id: "e4j-3", at: final, sec: tom, t: mcq, q: "Cât durează pauza de prânz a lui Tom?", o: ["25 de minute", "45 de minute", "1 oră", "2 ore"], a: 0, e: "Lunch is only 25 minutes."}
+- {id: "e4j-4", at: final, sec: nina, t: tf, q: "Nina are sâmbătă o singură lecție.", a: true, e: "On Saturdays she only has one lesson."}
+- {id: "e4j-5", at: final, sec: intrebari, t: mcq, q: "Who gets home at 6.00?", o: ["Nina", "Tom", "both", "nobody"], a: 0, e: "Nina."}
+- {id: "e4j-6", at: final, sec: nina, t: mcq, q: "Care e forma corectă?", o: ["I get up at 7.00.", "I am get up at 7.00.", "I getting up at 7.00.", "I gets up at 7.00."], a: 0, e: "Present simple, persoana I."}
+- {id: "e4j-7", at: final, sec: tom, t: tf, q: "Conform CDC, adolescenții de 13–17 ani au nevoie de 8–10 ore de somn.", a: true, e: "CDC: 8–10 ore."}
+- {id: "e4j-8", at: final, sec: tom, t: mcq, q: "„Carbohydrates” sunt…", o: ["pâine, paste, orez", "legume", "dulciuri doar", "băuturi"], a: 0, e: "Hidrați de carbon."}

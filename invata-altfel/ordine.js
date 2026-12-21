@@ -14,7 +14,7 @@
    bine din prima verificare. tools/build.py face din bloc un <div class="lab ordine" data-cfg='…'> cu lista corectă în
    HTML (se vede și fără JavaScript) și adaugă scriptul în pagină.
 
-   La pașii obișnuiți, „limba: fr” adaugă butonul 🔊 „Ascultă pașii” (franceza.js).
+   La pașii obișnuiți, „limba: fr” sau „limba: en” adaugă butonul 🔊 „Ascultă pașii” (franceza.js).
 
    MODUL „CUVINTE” (română, franceză): elevul așază cuvintele (sau grupurile de cuvinte) unei propoziții în ordinea corectă.
 
@@ -29,6 +29,7 @@
    1–5 propoziții, câte 3–9 grupuri. Cuvintele stau pe rânduri, se mută cu ◀ ▶ (sau cu săgețile de la tastatură, pe
    cuvântul în focus) ori se ating două ca să se schimbe între ele; „Verifică” colorează verde/roșu; la final apare scorul. */
 (function () {
+  const LB = () => window.EN || window.FR;   // engleza.js (EN) sau franceza.js (FR)
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const CSS = `
 .lab.ordine .o-lista{list-style:none;margin:10px 0;padding:0;display:grid;gap:8px}
@@ -73,7 +74,7 @@
 
   // Modul „cuvinte”: propoziții de așezat în ordine (română, franceză)
   function pornesteCuvinte(lab, cfg) {
-    const F = cfg.fraze, fr = !!cfg.fr, lang = fr ? ' lang="fr"' : '';
+    const F = cfg.fraze, fr = !!cfg.fr, lang = fr ? ` lang="${cfg.lang || 'fr'}"` : '';
     const fisaVeche = lab.querySelector('.o-fisa');
     const qv = lab.querySelector(':scope > .o-q'); if (qv) qv.remove();
     const tabs = document.createElement('div'); tabs.className = 'tabs';
@@ -102,13 +103,13 @@
       }).join('') + '</div>';
       if (gata) {
         h += `<p class="o-fraza${fr ? ' fr' : ''}"${lang}>${esc(bun)}</p>` + (F[idx].e ? `<p class="o-ex" style="font-size:15px">${F[idx].e}</p>` : '');
-        h += '<div class="o-act">' + (fr && window.FR && FR.areVoce ? '<button type="button" data-a="asculta">🔊 Ascultă</button>' : '') +
+        h += '<div class="o-act">' + (fr && LB() && LB().areVoce ? '<button type="button" data-a="asculta">🔊 Ascultă</button>' : '') +
           `<button type="button" data-a="urm">${idx + 1 < F.length ? 'Propoziția următoare ›' : 'Vezi scorul'}</button></div>`;
       } else {
         h += `<div class="o-act"><button type="button" data-d="-1"${ales == null || ales === 0 ? ' disabled' : ''} aria-label="Mută cuvântul ales la stânga">◀</button><button type="button" data-d="1"${ales == null || ales === n() - 1 ? ' disabled' : ''} aria-label="Mută cuvântul ales la dreapta">▶</button><button type="button" data-a="verifica">Verifică</button>${incercari >= 2 ? '<button type="button" data-a="arata">Arată ordinea corectă</button>' : ''}</div>`;
       }
       joc.innerHTML = h;
-      if (fr && window.FR && FR.activeaza) FR.activeaza(joc);
+      if (fr && LB() && LB().activeaza) LB().activeaza(joc);
       if (focusK != null) { const b = joc.querySelector(`.o-w[data-k="${focusK}"]`); if (b) b.focus({preventScroll: true}); }
     };
     const muta = (de, la) => { [ord[de], ord[la]] = [ord[la], ord[de]]; };
@@ -118,7 +119,7 @@
       if (act) {
         const a = act.dataset.a;
         if (a === 'iar') { start(); return; }
-        if (a === 'asculta') { FR.spune(lipeste(C())); return; }
+        if (a === 'asculta') { LB().spune(lipeste(C())); return; }
         if (a === 'urm') { if (idx + 1 < F.length) { idx++; fraza(); } else { ultima = true; deseneaza(); out.innerHTML = 'Gata! Poți să o iei de la capăt.'; } return; }
         if (a === 'arata') { ord = C().map((_, i) => i); gata = true; stare = null; deseneaza(); out.innerHTML = 'Aceasta e ordinea corectă. Citește explicația și încearcă următoarea.'; return; }
         // verifică
@@ -193,7 +194,7 @@
           return `<li class="o-rand${cls}" data-k="${k}"><button type="button" class="o-item" aria-pressed="${ales === k}" aria-label="Pasul de pe locul ${k + 1}: ${P[i][0].replace(/<[^>]+>/g, '')}${stare ? (stare[k] ? ', la locul lui' : ', nu e la locul lui') : ''}"><span class="o-n">${k + 1}</span><span>${gata ? eticheta(i) : ''}${P[i][0]}${gata && P[i][1] ? `<span class="o-ex">${P[i][1]}</span>` : ''}</span></button>` +
             (gata ? '' : `<span class="o-mut"><button type="button" data-d="-1" aria-label="Mută mai sus"${k === 0 ? ' disabled' : ''}>▲</button><button type="button" data-d="1" aria-label="Mută mai jos"${k === n - 1 ? ' disabled' : ''}>▼</button></span>`) + '</li>';
         }).join('') + '</ol>' +
-        `<div class="o-act">${gata ? (cfg.fr && window.FR && FR.areVoce ? '<button type="button" data-a="asculta">🔊 Ascultă pașii</button>' : '') + '<button type="button" data-a="iar">Încă o dată</button>' : '<button type="button" data-a="verifica">Verifică</button>' + (incercari >= 2 ? '<button type="button" data-a="arata">Arată ordinea corectă</button>' : '')}</div>`;
+        `<div class="o-act">${gata ? (cfg.fr && LB() && LB().areVoce ? '<button type="button" data-a="asculta">🔊 Ascultă pașii</button>' : '') + '<button type="button" data-a="iar">Încă o dată</button>' : '<button type="button" data-a="verifica">Verifică</button>' + (incercari >= 2 ? '<button type="button" data-a="arata">Arată ordinea corectă</button>' : '')}</div>`;
     };
     const muta = (de, la) => { [ord[de], ord[la]] = [ord[la], ord[de]]; };
     joc.addEventListener('click', e => {
@@ -201,7 +202,7 @@
       const act = e.target.closest('[data-a]');
       if (act) {
         if (act.dataset.a === 'iar') { start(); return; }
-        if (act.dataset.a === 'asculta') { FR.spune(P.map(q => q[0].replace(/<[^>]+>/g, '')).join(' ')); return; }
+        if (act.dataset.a === 'asculta') { LB().spune(P.map(q => q[0].replace(/<[^>]+>/g, '')).join(' ')); return; }
         if (act.dataset.a === 'arata') { ord = P.map((_, i) => i); gata = true; stare = null; deseneaza(); out.innerHTML = `Aceasta e ordinea corectă. Citește explicațiile și încearcă iar.${scor != null ? ` Din prima verificare: ${scor} din ${n} la locul lor.` : ''}`; return; }
         // verifică
         stare = ord.map((v, k) => v === k);

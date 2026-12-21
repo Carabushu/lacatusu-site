@@ -1,0 +1,137 @@
+slug: for-since
+titlu: "Grammar: Present perfect with for and since"
+eticheta: "Limba engleză · Unitatea 4 · Lecția 2 din 12"
+intrebare: "„Locuiesc aici de trei ani”: cum spui asta în engleză, fără să folosești „I live”?"
+intro: "Present perfect (**have / has + participiu**) cu **for** (cât a durat) și **since** (de când). Înveți tiparul, cum alegi între **for** și **since** și de ce „I live here for three years” e greșit."
+durata: cam 25 de minute
+descriere: "Present perfect cu for și since în engleză, clasa a VII-a: forma have/has + participiu, diferența for / since, negativ și întrebări How long…?, cu exerciții și pronunție."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un calendar și un ceas, cu o săgeată de la trecut spre prezent"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="60" y="90" width="170" height="150" rx="14" fill="#fff" stroke="#b4530a" stroke-width="8"/><rect x="60" y="90" width="170" height="40" rx="14" fill="#b4530a"/><g fill="#b4530a"><rect x="86" y="154" width="22" height="22" rx="4"/><rect x="122" y="154" width="22" height="22" rx="4"/><rect x="158" y="154" width="22" height="22" rx="4"/><rect x="194" y="154" width="22" height="22" rx="4"/><rect x="86" y="196" width="22" height="22" rx="4"/><rect x="122" y="196" width="22" height="22" rx="4"/></g><circle cx="290" cy="270" r="62" fill="#fff" stroke="#0b4f8a" stroke-width="8"/><path d="M290 270v-36M290 270l28 16" stroke="#0b4f8a" stroke-width="8" stroke-linecap="round"/><path d="M60 330h250" stroke="#c1121f" stroke-width="8"/><path d="M296 312l24 18-24 18z" fill="#c1121f"/></svg>
+ghiceste:
+  intrebare: "Vrei să spui că locuiești în oraș din ianuarie și e încă adevărat acum. Care propoziție e corectă?"
+  variante: "a) I live here since January. · b) I have lived here since January. · c) I lived here since January."
+  raspuns: |
+    **b)** Acțiunea a început în trecut și **continuă până acum**, deci folosești **present perfect** (*have lived*) și **since** + momentul de început. Româna spune „locuiesc de ianuarie” (prezent), dar engleza **nu** folosește prezentul aici.
+sectiuni:
+- id: forma
+  titlu: "Forma: have / has + participiul"
+  toc: Forma
+  md: |
+    Present perfect se construiește cu **have / has** + **participiul trecut** (al treilea rând din tabelul verbelor neregulate):
+
+    | Afirmativ | Negativ | Întrebare |
+    |---|---|---|
+    | I / you / we / they **have lived** | **haven't** lived | **Have** you lived…? |
+    | he / she / it **has lived** | **hasn't** lived | **Has** she lived…? |
+
+    - La verbele **regulate**, participiul = verb + **-ed**: *live → lived, study → studied, play → played*.
+    - La cele **neregulate** îl înveți din listă: *be → **been**, have → **had**, make → **made**, build → **built**, see → **seen**, write → **written**, hear → **heard**.*
+    - Contractat: *I've, we've, she's (= she has), they haven't*. Atenție: *she's* poate fi și *she is*; după el vine participiu (*she's lived*) sau un adjectiv/verb în -ing.
+
+    Fragmentul din lecția 1 conține deja asemenea propoziții: *Children **have made** fantastic things.* *Nobody **has** ever **suffered** a serious injury.*
+
+    [[mini]]
+- id: for-since
+  titlu: "For sau since?"
+  toc: For / since
+  md: |
+    Amândouă răspund la întrebarea ***How long…?*** (de cât timp?), dar spun lucruri diferite:
+
+    :::cards
+    **for** + **perioadă de timp** (cât a durat): *for a month, for two years, for a long time, for three hours*
+    **since** + **momentul de început** (de când): *since Monday, since 2018, since last summer, since I was ten*
+    :::
+
+    Test rapid: dacă poți pune în față „**timp de**”, e **for**; dacă poți pune „**de la / începând cu**”, e **since**. Cu **since** apare un moment: o dată, o zi, un an, o propoziție (*since I phoned you*). Cu **for** apare o durată: un număr + unitate de timp.
+
+    [[lab cronologie]]
+
+    :::sortare For sau since?
+    nota: Dacă poți spune „timp de”, intră la **for**; dacă poți spune „de la”, intră la **since**.
+    cutii: for | since
+    - three hours | 1 | O durată: câte ore.
+    - a week | 1 | O durată: cât de lung.
+    - two years | 1 | Număr + unitate de timp: for two years.
+    - a long time | 1 | O durată nedefinită, dar tot durată.
+    - ten minutes | 1 | O durată scurtă.
+    - months | 1 | For months: de luni de zile.
+    - Monday | 2 | Un moment: de luni încoace.
+    - 2018 | 2 | Un an anume: un moment.
+    - last week | 2 | Un moment din trecut.
+    - breakfast | 2 | Momentul când a început micul dejun.
+    - my birthday | 2 | Un moment: ziua mea.
+    - I was ten | 2 | Un moment exprimat printr-o propoziție.
+    - Christmas | 2 | Un moment pe calendar.
+    - 8 o'clock | 2 | O oră exactă: un moment.
+    :::
+
+    [[mini]]
+- id: negativ
+  titlu: "Negativ, întrebări și un avertisment"
+  toc: Negativ și întrebări
+  md: |
+    - **Negativ**: *Hilary **hasn't seen** Michael **for** several weeks.* (nu l-a mai văzut de săptămâni)
+    - **Întrebare**: ***How long** have you studied English?* → *I've studied it **for** four years.* / *I've studied it **since** I was eight.*
+    - **Avertisment**: cu un moment **terminat** (*yesterday, last night, in 2019*) folosești **past simple**, nu present perfect: *I **saw** her yesterday* (nu *I have seen her yesterday*).
+
+    :::ro Prezent în română, present perfect în engleză
+    Româna spune la prezent: „**Locuiesc** aici **de trei ani**”, „**Îl cunosc de** mult timp”. Engleza cere **present perfect**: *I **have lived** here **for** three years*, *I **have known** him **for** a long time*. Dacă traduci cuvânt cu cuvânt („I live here for three years”), faci cea mai frecventă greșeală a elevilor români.
+    :::
+
+    :::rezolvat Exemplu rezolvat: transformă propoziția
+    *Rebecca doesn't live in Italy now.* (three years) → propoziție cu present perfect.
+    - Subiect singular (*Rebecca*): folosești **has**, la negativ **hasn't**.
+    - Participiul lui *live* este **lived**: *hasn't lived*.
+    - „Three years” este o **durată**, deci **for**.
+    - Rezultat: ***Rebecca hasn't lived in Italy for three years.***
+    :::
+
+    :::randul Rândul tău: completează
+    Completează cu forma corectă a verbului: *Mike ___ (live) in Bucharest for three years.*
+    raspuns: has lived / 's lived
+    indiciu: Mike = he, deci folosești *has* + participiul lui *live*.
+    rezolvare: ***Mike has lived in Bucharest for three years.*** (*has* + *lived*; *for* + durată)
+    :::
+
+    [[lab alege]]
+
+    [[mini]]
+pe_scurt:
+- "**Present perfect** = **have / has** + **participiul** (*I have lived, she has seen*)."
+- "**For** + **durată** (*for a month, for two years*); **since** + **momentul de început** (*since Monday, since 2018*)."
+- "Negativ: **haven't / hasn't** + participiu; întrebare: **How long have you…?**"
+- "Cu un moment **terminat** (*yesterday, last night*) folosești **past simple**."
+- "Româna spune „locuiesc de trei ani”; engleza: **I have lived here for three years**."
+greseli:
+- ["I live here for three years.", "I **have lived** here **for** three years."]
+- ["I have lived here for 2018.", "I have lived here **since** 2018."]
+- ["She has seen him yesterday.", "She **saw** him yesterday. (moment terminat: past simple)"]
+- ["He have lived here.", "He **has** lived here. (he / she / it → has)"]
+glosar:
+- [present perfect, "timp verbal: have / has + participiu"]
+- [for, "timp de (o durată)"]
+- [since, "de când (un moment de început)"]
+- [participle, "participiu: forma a treia a verbului"]
+- [period of time, "perioadă de timp"]
+- [irregular verb, "verb neregulat"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 4, „Grammar: Present perfect with for and since”. Exemplele sunt rescrise."
+- "[Cambridge Dictionary: Present perfect simple (for and since)](https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked): regula for / since."
+linkuri_subsol:
+- [tinkering-school.html, "Lecția anterioară: An education like no other"]
+- [school-subjects.html, "Lecția următoare: School subjects"]
+intrebari:
+- {id: "e4b-m1", at: forma, sec: forma, t: mcq, q: "„She ___ lived here for years.”", o: ["have", "has", "is", "do"], a: 1, e: "She → has + participiu."}
+- {id: "e4b-m2", at: forma, sec: forma, t: mcq, q: "Participiul lui „write” este…", o: ["wrote", "writed", "written", "writen"], a: 2, e: "write – wrote – written."}
+- {id: "e4b-m3", at: for-since, sec: for-since, t: mcq, q: "„I have known her ___ five years.”", o: ["for", "since", "from", "at"], a: 0, e: "Five years = durată: for."}
+- {id: "e4b-m4", at: for-since, sec: for-since, t: mcq, q: "„We have lived here ___ 2019.”", o: ["for", "since", "during", "in"], a: 1, e: "2019 = moment de început: since."}
+- {id: "e4b-m5", at: negativ, sec: negativ, t: mcq, q: "Care propoziție este corectă?", o: ["I have seen him yesterday.", "I saw him yesterday.", "I see him yesterday.", "I have saw him yesterday."], a: 1, e: "Moment terminat (yesterday): past simple."}
+- {id: "e4b-m6", at: negativ, sec: negativ, t: tf, q: "„I live here for three years” este corect în engleză.", a: false, e: "Corect: I have lived here for three years."}
+- {id: "e4b-1", at: final, sec: for-since, t: match, q: "Potrivește expresia cu for sau since.", pairs: [["a month", "for"], ["last summer", "since"], ["many years", "for"], ["Friday", "since"]], e: "Durată → for; moment → since."}
+- {id: "e4b-2", at: final, sec: forma, t: mcq, q: "„They ___ (not write) to us for months.”", o: ["haven't written", "hasn't written", "didn't written", "don't wrote"], a: 0, e: "They + haven't + written."}
+- {id: "e4b-3", at: final, sec: for-since, t: mcq, q: "„He has lived in this town ___ a long time.”", o: ["since", "for", "from", "of"], a: 1, e: "A long time = durată."}
+- {id: "e4b-4", at: final, sec: for-since, t: mcq, q: "„I have had this camera ___ I was ten.”", o: ["for", "during", "since", "while"], a: 2, e: "I was ten = moment: since."}
+- {id: "e4b-5", at: final, sec: negativ, t: tf, q: "„How long have you studied English?” se poate răspunde cu „since I was eight”.", a: true, e: "Since + moment de început."}
+- {id: "e4b-6", at: final, sec: negativ, t: mcq, q: "Cum traduci în engleză „Îl cunosc de doi ani”?", o: ["I know him for two years.", "I have known him for two years.", "I knew him for two years.", "I am knowing him since two years."], a: 1, e: "Present perfect + for."}
+- {id: "e4b-7", at: final, sec: forma, t: tf, q: "„She’s lived here for years” = „She has lived here for years”.", a: true, e: "’s = has după care urmează participiu."}
+- {id: "e4b-8", at: final, sec: for-since, t: num, q: "Locuiești aici din 2019 și acum e 2024. Câți ani completezi în „I have lived here for ___ years”?", a: 5, e: "2024 − 2019 = 5 ani; din 2019 → since 2019, iar durata = for five years."}

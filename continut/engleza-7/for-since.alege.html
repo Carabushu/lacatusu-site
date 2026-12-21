@@ -1,0 +1,34 @@
+<div class="lab" id="lab-fs2">
+<h3>Laborator: for sau since? Alege și compară cu româna</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: întoarce cartonașele</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div data-mod="ex"><div class="carti" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px"></div><div class="out" aria-live="polite">Atinge o propoziție: vezi cum se spune în română (prezent!) și o auzi în engleză.</div></div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../engleza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-fs2');
+// [engleză, română / regula, notă, cutia (opțional)]
+const W = [["I have lived here for three years.", "Locuiesc aici de trei ani.", "for + durată"], ["She has known him since 2019.", "Îl cunoaște din 2019.", "since + moment"], ["We have been friends for a long time.", "Suntem prieteni de mult timp.", "for + durată"], ["It has rained since morning.", "Plouă de dimineață.", "since + moment"], ["I haven't seen Tom for a week.", "Nu l-am mai văzut pe Tom de o săptămână.", "negativ: haven't + participiu"], ["How long have you studied English?", "De cât timp înveți engleza?", "întrebare cu How long"]];
+const CAT = [];
+const Q0 = [{"q": "I have had this bike <b>___</b> two years.", "o": ["for", "since"], "a": 0, "e": "Two years = durată: <i>for</i>.", "spune": "I have had this bike for two years."}, {"q": "She has lived here <b>___</b> 2015.", "o": ["for", "since"], "a": 1, "e": "2015 = moment: <i>since</i>.", "spune": "She has lived here since 2015."}, {"q": "We have been friends <b>___</b> a long time.", "o": ["for", "since"], "a": 0, "e": "A long time = durată.", "spune": "We have been friends for a long time."}, {"q": "They have played football <b>___</b> Monday.", "o": ["for", "since"], "a": 1, "e": "Monday = moment de început.", "spune": "They have played football since Monday."}, {"q": "He hasn't called us <b>___</b> three days.", "o": ["for", "since"], "a": 0, "e": "Three days = durată.", "spune": "He hasn't called us for three days."}, {"q": "I have studied English <b>___</b> I was eight.", "o": ["for", "since"], "a": 1, "e": "<i>I was eight</i> = moment (propoziție).", "spune": "I have studied English since I was eight."}, {"q": "Tom <b>___</b> lived here for years.", "o": ["have", "has"], "a": 1, "e": "Tom = he → <i>has</i>."}, {"q": "We <b>___</b> seen that film.", "o": ["have", "has"], "a": 0, "e": "We → <i>have</i>."}, {"q": "Participiul lui <i>see</i>:", "o": ["saw", "seen"], "a": 1, "e": "see – saw – <b>seen</b>."}, {"q": "Participiul lui <i>build</i>:", "o": ["builded", "built"], "a": 1, "e": "build – built – <b>built</b>."}];
+const carti = lab.querySelector('.carti'), out = lab.querySelector('.out');
+carti.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false" style="min-height:56px" lang="en">${EN.esc(w[0])}</button>`).join('');
+carti.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k], intors = b.getAttribute('aria-pressed') !== 'true';
+  b.setAttribute('aria-pressed', intors); b.textContent = intors ? w[1] : w[0]; if (intors) b.removeAttribute('lang'); else b.setAttribute('lang', 'en');
+  EN.spune(w[0]); out.innerHTML = `<i>${EN.esc(w[0])}</i> = <b>${EN.esc(w[1])}</b>${w[2] ? '. ' + w[2] : ''}`; });
+const sort = () => {
+  if (!CAT.length) return;
+  const ord = EN.amesteca(W.map((w, k) => k).filter(k => W[k][3] !== undefined)).slice(0, 12), cuv = lab.querySelector('.cuv'), o2 = lab.querySelector('.out2'), cut = lab.querySelector('.cutii');
+  let i = 0, scor = 0, gres = false;
+  cut.innerHTML = CAT.map((c, j) => `<div data-c="${j}" style="border:2px dashed var(--line,#ccc);border-radius:10px;padding:6px;min-height:60px"><b>${EN.esc(c)}</b><br></div>`).join('');
+  const arata = () => { cuv.textContent = i < ord.length ? W[ord[i]][0] : '✔'; if (i < ord.length) EN.spune(W[ord[i]][0]); else o2.innerHTML = `<b>Gata: ${scor} din ${ord.length} din prima încercare.</b> <button class="iar">Încă o dată</button>`, o2.querySelector('.iar').onclick = sort; };
+  lab.querySelectorAll('.cut button').forEach(b => b.onclick = () => { if (i >= ord.length) return; const w = W[ord[i]];
+    if (+b.dataset.c === w[3]) { if (!gres) scor++; gres = false; cut.querySelector(`[data-c="${w[3]}"]`).insertAdjacentHTML('beforeend', `<span lang="en" style="display:inline-block;margin:2px 4px">${EN.esc(w[0])}</span>`); o2.innerHTML = `<span style="color:var(--good)">✔</span> <i>${EN.esc(w[0])}</i>${w[2] ? ': ' + w[2] : ''}`; i++; arata(); }
+    else { gres = true; o2.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> ${'Gândește-te la regulă și încearcă din nou.'}`; } });
+  o2.textContent = 'În ce cutie intră?'; arata();
+};
+const Q = Q0.length ? Q0 : W.map((w, k) => { const alt = EN.amesteca(W.filter((x, j) => j !== k && x[1] !== w[1])).slice(0, 2).map(x => x[1]); const o = EN.amesteca([w[1], ...alt]); return {q: `<i lang="en">${EN.esc(w[0])}</i> înseamnă…`, o, a: o.indexOf(w[1]), e: `<i lang="en">${EN.esc(w[0])}</i> = ${EN.esc(w[1])}.${w[2] ? ' ' + w[2] : ''}`, spune: w[0]}; });
+EN.moduri(lab, {sort, joc: () => EN.provocare(lab.querySelector('.joc'), Q, {n: 10})});
+}
+</script>

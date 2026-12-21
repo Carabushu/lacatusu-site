@@ -1,0 +1,145 @@
+slug: brain-change
+titlu: "Reading: Learning is brain change"
+eticheta: "Limba engleză · Unitatea 4 · Lecția 5 din 12"
+intrebare: "Creierul tău e ca un hard disk sau ca un hățiș de buruieni?"
+intro: "Un text despre cum **se schimbă creierul** când înveți: ce sunt **neuronal networks**, de ce creierul nu e un hard disk și ce îl ajută să crească. Plus cuvintele din text și cum recunoști tipul textului și titlul fiecărui paragraf. Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 25 de minute
+descriere: "Reading în engleză pentru clasa a VII-a: textul „Learning is brain change” despre neuroni și rețele neuronale, cu vocabular (store, container, weed, nerve cell, concentrate), exerciții T/F și titluri pentru paragrafe."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un creier stilizat cu fire care se ramifică ca niște rădăcini"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M110 210q-30-20-10-60 20-40 70-30 30-30 70-10 50 10 50 60 10 40-30 60-10 30-50 30-20 20-50 10-40 0-50-60z" fill="#f4b6c2" stroke="#b4530a" stroke-width="6"/><g stroke="#b4530a" stroke-width="5" fill="none" stroke-linecap="round"><path d="M200 120q-10 30 10 50 20 20 0 60"/><path d="M150 160q30 10 40 40"/><path d="M270 170q-30 10-40 40"/><path d="M170 250q20-10 40-10"/></g><g fill="#c1121f"><circle cx="210" cy="170" r="9"/><circle cx="190" cy="200" r="9"/><circle cx="210" cy="232" r="9"/><circle cx="150" cy="160" r="9"/><circle cx="270" cy="170" r="9"/></g></svg>
+ghiceste:
+  intrebare: "Unii oameni spun că creierul e ca un hard disk. Ce spune textul din manual despre asta?"
+  variante: "a) Așa e, creierul stochează fișiere. · b) Nu e un hard disk și nici un dulap cu sertare, ci un sistem de rețele care crește. · c) Creierul nu se schimbă niciodată."
+  raspuns: |
+    **b)** Textul spune: *The brain is not a computer disk, and it isn't a container.* Creierul este o rețea de **neuroni** (celule nervoase) care **se schimbă și crește** pe măsură ce înveți.
+sectiuni:
+- id: idei
+  titlu: "Ce cred oamenii și ce e adevărat"
+  toc: Ideile
+  md: |
+    Textul ia trei idei, în ordine:
+
+    1. **Ce cred oamenii** (*what people believe*): că creierul e ca **hard disk-ul** unui computer (*stores files, images, words, sounds*) sau ca un **dulap uriaș** cu sertare, rafturi și cutii (*a huge container or cupboard*).
+    2. **Imaginea reală**: o parte din creierul unui copil arată ca niște **buruieni** (*weeds*) într-o grădină. Sunt **neuronal networks** care cresc în jurul **neuronilor**, adică **celulelor nervoase** (*nerve cells*). Pe măsură ce copilul crește, apar tot mai multe.
+    3. **Ce le face să crească**: **învățarea**. Zull: *Learning is brain change.* Fără învățare, nimic nu se schimbă în creier.
+
+    Ca exemplu, fiecare **cuvânt nou** de engleză, fiecare **problemă** de matematică, fiecare **cântec** nou face să crească o rețea neuronală. Cu cât ai mai multe, cu atât **gândești** și **ții minte** mai bine.
+
+    :::test
+    La test, o afirmație ca *The text says the brain looks a bit like weeds in a garden* este **True** (imaginea seamănă cu buruienile), iar *The brain is a computer disk* este **False**.
+    ---
+    Știința azi: nu cunoaștem un „sertar” pentru fiecare amintire. Informația este **răspândită** în mulți neuroni conectați între ei. Un creier uman adult are aproximativ **86 de miliarde de neuroni** (estimare din 2009), iar învățarea schimbă mai ales **conexiunile** (sinapsele) dintre ei: unele se întăresc, altele apar sau dispar.
+    :::
+
+    [[lab neuroni]]
+
+    [[mini]]
+- id: cum
+  titlu: "Cum crește rețeaua?"
+  toc: Cum crește
+  md: |
+    Profesorul **James Zull**, de la Case Western Reserve University din Cleveland (SUA), spune că schimbarea creierului este **cea mai puternică** atunci când:
+
+    :::cards
+    **a) interest** *you are interested in and like what you are learning* (te interesează și îți place)
+    **b) control** *you are in control of what you learn* (tu decizi ce înveți)
+    **c) hard thinking** *you get tasks that make you think hard and concentrate* (sarcini care te fac să te concentrezi)
+    :::
+
+    :::ordine Cum crește o rețea neuronală
+    limba: en
+    intrebare: Aranjează etapele, de la început la sfârșit.
+    - You learn a new English word. | Începe cu ceva nou.
+    - Nerve cells send signals to each other. | Neuronii comunică.
+    - A neuronal network grows. | Rețeaua crește.
+    - The brain changes. | Rezultatul: creierul s-a schimbat.
+    - You remember and think better. | Efectul pe termen lung.
+    :::
+
+    [[mini]]
+- id: vocab
+  titlu: "Words in the text"
+  toc: Cuvintele
+  md: |
+    :::cards
+    **to store** *to keep things for use in the future* (a păstra pentru mai târziu)
+    **a container** *an object used to carry or store things* (un recipient)
+    **a weed** *a wild plant that grows in a garden* (o buruiană)
+    **a nerve cell** *it carries information between the brain and the body* (celulă nervoasă = neuron)
+    **to concentrate** *to think very carefully about what you are doing* (a te concentra)
+    :::
+
+    :::rezolvat Exemplu rezolvat: True sau False?
+    Afirmația: *Whenever we learn something, a change happens in our brain.*
+    - Textul spune: *for every new word you learn … a neuronal network grows in your brain and the brain changes.*
+    - *Whenever* = „de fiecare dată când”: se potrivește cu *for every new word…*
+    - Răspuns: **True**.
+    :::
+
+    :::randul Rândul tău: ce înseamnă?
+    Cum se numește în engleză „celulă nervoasă”? (două cuvinte)
+    raspuns: nerve cell
+    indiciu: Prima parte e nerv.
+    rezolvare: ***nerve cell***, sau *neuron*.
+    :::
+
+    :::ro Neuronul, un cuvânt grecesc
+    Cuvântul **neuron** vine din greaca veche (*neuron* = nerv). Îl folosești la fel în română, engleză și franceză: **neuron / neuron / neurone**.
+    :::
+
+    [[mini]]
+- id: titluri
+  titlu: "Tipul textului și titlurile paragrafelor"
+  toc: Tip text
+  md: |
+    La test ți se poate cere: **ce fel de text e** (*Learning about texts*) și **ce titlu se potrivește fiecărui paragraf**.
+
+    - **Magazine article** (articol de revistă) = **dă informații**. Nu e o poveste de aventuri (*adventure story*), nici o reclamă (*ad*) care vrea să-ți vândă ceva. Textul despre creier e un articol.
+    - Titlul paragrafului spune **ideea principală**: paragraful 1 → *What people believe about the brain*; paragraful 2 → *Our brain is a growing system*; paragraful 3 → *How to make your brain stronger*. Titlul *The brain – a fantastic computer* **nu** se potrivește: textul spune că nu e un computer.
+
+    :::ro Același lucru în română
+    La româna de clasa a VII-a faci același exercițiu: identifici **tipul textului** (literar sau nonliterar) și **ideea principală**. Strategia e aceeași în orice limbă.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Creierul **nu e un hard disk** și **nu e un container**: e un sistem de **rețele neuronale** care crește."
+- "**Neuron** = **nerve cell**; rețelele cresc în jurul neuronilor."
+- "**Learning is brain change**: când înveți ceva, o rețea crește și creierul se schimbă."
+- "Schimbarea e mai puternică când te **interesează**, **ai control** și ai sarcini care te fac să te **concentrezi**."
+- "Textul e un **magazine article**: dă informații."
+greseli:
+- ["Creierul e ca un hard disk.", "Textul spune că creierul **nu e** un hard disk."]
+- ["Titlul paragrafului 2: „The brain – a fantastic computer”.", "Paragraful 2 = **Our brain is a growing system** (sistem care crește)."]
+- ["Neuronii apar doar la copii.", "Rețelele cresc **toată viața**, mai ales când înveți."]
+glosar:
+- [to store, "a păstra, a stoca"]
+- [container, "recipient"]
+- [weed, "buruiană"]
+- [nerve cell, "celulă nervoasă (neuron)"]
+- [to concentrate, "a se concentra"]
+- [neuronal network, "rețea neuronală"]
+- [brain, "creier"]
+- [article, "articol"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 4, „Reading: Learning is brain change” și „Train to exams: Learning about texts”. Textul din lecție este rescris."
+- "[The Art of Changing the Brain](https://www.routledge.com/The-Art-of-Changing-the-Brain-Enriching-the-Practice-of-Teaching-by-Exploring/Zull/p/book/9781579220549) (Routledge, James E. Zull): cartea profesorului despre cum învață creierul."
+- "[Studiu din 2009 (Journal of Comparative Neurology) pe PubMed](https://pubmed.ncbi.nlm.nih.gov/19226510/): creierul adult are în medie 86,1 ± 8,1 miliarde de neuroni."
+linkuri_subsol:
+- [asking-permission.html, "Lecția anterioară: Asking for permission"]
+- [verbs-thinking.html, "Lecția următoare: Verbs about thinking"]
+intrebari:
+- {id: "e4e-m1", at: idei, sec: idei, t: mcq, q: "Ce spune textul despre creier?", o: ["E un hard disk.", "Nu e un hard disk, ci un sistem de rețele care crește.", "E un container.", "Nu se schimbă."], a: 1, e: "The brain is not a computer disk."}
+- {id: "e4e-m2", at: idei, sec: idei, t: tf, q: "Neuronal networks cresc în jurul neuronilor (nerve cells).", a: true, e: "Textul spune exact asta."}
+- {id: "e4e-m3", at: cum, sec: cum, t: mcq, q: "Care NU e condiție pentru schimbarea puternică a creierului?", o: ["să te intereseze", "să ai control", "să înveți doar noaptea", "să te concentrezi la sarcini grele"], a: 2, e: "Zull nu spune nimic despre noapte."}
+- {id: "e4e-m4", at: cum, sec: cum, t: mcq, q: "„Learning is brain change” înseamnă…", o: ["învățarea schimbă creierul", "creierul învață singur", "învățarea e boală", "creierul e un hard disk"], a: 0, e: "Zull: fără învățare nu se schimbă nimic."}
+- {id: "e4e-m5", at: vocab, sec: vocab, t: mcq, q: "„A weed” este…", o: ["o buruiană", "un neuron", "un recipient", "o rețea"], a: 0, e: "A wild plant in a garden."}
+- {id: "e4e-m6", at: titluri, sec: titluri, t: mcq, q: "Ce fel de text este „Learning is brain change”?", o: ["un articol de revistă", "o poveste de aventuri", "o reclamă", "o poezie"], a: 0, e: "Dă informații despre creier."}
+- {id: "e4e-1", at: final, sec: vocab, t: match, q: "Potrivește cuvântul cu sensul.", pairs: [["to store", "a păstra"], ["a container", "un recipient"], ["a weed", "o buruiană"], ["to concentrate", "a se concentra"]], e: "Cuvintele din text."}
+- {id: "e4e-2", at: final, sec: idei, t: tf, q: "The brain is like a hard disk. (conform textului)", a: false, e: "Textul spune contrariul."}
+- {id: "e4e-3", at: final, sec: idei, t: tf, q: "Whenever we learn something, a change happens in our brain.", a: true, e: "Fiecare învățare = o rețea nouă."}
+- {id: "e4e-4", at: final, sec: idei, t: tf, q: "We can’t really make our brain stronger.", a: false, e: "Zull spune că putem, în trei feluri."}
+- {id: "e4e-5", at: final, sec: titluri, t: mcq, q: "Titlul potrivit paragrafului 3 este…", o: ["How to make your brain stronger", "The brain – a fantastic computer", "What people believe about the brain", "Where to buy a brain"], a: 0, e: "Paragraful 3 dă sfaturi."}
+- {id: "e4e-6", at: final, sec: cum, t: mcq, q: "Când e schimbarea creierului cea mai puternică?", o: ["când te plictisești", "când ești interesat și ai control", "când nu faci nimic", "când ți se spune ce să faci mereu"], a: 1, e: "Interes și control."}
+- {id: "e4e-7", at: final, sec: vocab, t: mcq, q: "„Nerve cell” este…", o: ["neuron", "mușchi", "os", "sânge"], a: 0, e: "Nerve cell = neuron."}
+- {id: "e4e-8", at: final, sec: idei, t: mcq, q: "Cine este James Zull în text?", o: ["un profesor de la Case Western Reserve University", "un elev", "un medic român", "un creator de computere"], a: 0, e: "Profesor la Case Western Reserve, Cleveland, SUA."}
