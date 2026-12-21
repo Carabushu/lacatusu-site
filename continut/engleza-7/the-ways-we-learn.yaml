@@ -1,0 +1,113 @@
+slug: the-ways-we-learn
+titlu: "Recapitulare: The ways we learn"
+eticheta: "Limba engleză · Unitatea 4 · Recapitulare"
+intrebare: "Ce trebuie să știi din unitatea 4 ca să iei o notă mare la test?"
+intro: "**Recapitularea unității 4**: tabelul noțiunilor (present perfect cu *for* și *since*, substantive numărabile, articole, plurale neregulate, acordul subiect–verb, materii școlare, verbe despre gândire, permisiuni), tipuri de exerciții ca la test și un laborator de recapitulare. La final, testele cu notă. Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 30 de minute
+descriere: "Recapitulare în engleză pentru clasa a VII-a, unitatea 4 The ways we learn: present perfect cu for și since, articole, plurale neregulate, acordul subiect–verb, materii școlare, verbe despre gândire, permisiuni, cu exerciții ca la test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o carte deschisă, un bec și o bifă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M60 280q70-30 140 0 70-30 140 0V150q-70-30-140 0-70-30-140 0z" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M200 150v130" stroke="#b4530a" stroke-width="8"/><circle cx="200" cy="100" r="34" fill="#f2c94c"/><path d="M186 140h28v14h-28z" fill="#8a6d1c"/><path d="M200 40v-16M150 62l-12-12M250 62l12-12" stroke="#f2c94c" stroke-width="8" stroke-linecap="round"/><path d="M120 220l24 24 40-50" stroke="#1e6b3a" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Care propoziție e corectă?"
+  variante: "a) I live here since 2019. · b) I have lived here since 2019. · c) I have lived here for 2019."
+  raspuns: |
+    **b)** Acțiunea a început în 2019 și continuă: **present perfect** + **since** + moment de început. Cu **for** ar trebui o durată (*for five years*).
+sectiuni:
+- id: tabel
+  titlu: "Tabelul noțiunilor"
+  toc: Tabel
+  md: |
+    | Lecția | Ce trebuie să știi | Exemplu |
+    |---|---|---|
+    | An education like no other | Tinkering School (2005, Gever Tulley), Brightworks (2011), reguli de siguranță, A / B / C | *No child has ever had a serious injury.* |
+    | Present perfect: for / since | have / has + participiu; **for** + durată, **since** + moment | *I've lived here **for** three years / **since** 2023.* |
+    | School subjects | Science, Maths, History, PE, ICT…; good at; how long | *I'm good at Maths.* |
+    | Asking permission | Can I…? May I…? Go ahead. I'm afraid not. | *May I use your laptop?* |
+    | Learning is brain change | brain, neuron, network; articol de revistă | *Learning is brain change.* |
+    | Verbs about thinking | concentrate, remember, think, imagine, wonder, believe in, guess, realise, suppose | *I wonder if it will rain.* |
+    | a, an, the or –; countable | numărabil / nenumărabil; articole | *Sugar tastes good. An apple.* |
+    | Irregular plurals | men, women, children, mice, feet, teeth, sheep, halves, tomatoes | *Two children, three sheep.* |
+    | Subject–verb agreement | singular → -s; plural fără -s | *Carrots contain vitamin C.* |
+    | A day in the life | present simple, ore, Who…? | *I get up at 7.00.* |
+    | Email | 4 paragrafe, present continuous | *I'm spending more time at school.* |
+
+    [[lab recapitulare]]
+
+    [[mini]]
+- id: test
+  titlu: "Cum arată testul"
+  toc: Testul
+  md: |
+    Testul din manual (*Test yourself*) are exerciții de aceste tipuri, pe care le-ai întâlnit:
+
+    1. **Vocabulary**: completezi propoziții cu cuvinte dintr-o listă (cu cuvinte în plus).
+    2. **Grammar**: pui cuvintele în ordine și **găsești greșeala** dintr-o propoziție.
+    3. **Reading**: *True / False* după un text și completezi un tabel (*information transfer*).
+    4. **Writing**: un text scurt (60–80 de cuvinte).
+    5. **Speaking**: răspunzi la întrebări despre școală.
+
+    :::rezolvat Exemplu rezolvat: găsește și corectează greșeala
+    *I live here since three years.*
+    - Acțiunea a început în trecut și continuă: **present perfect**, nu present simple.
+    - „Three years” este o **durată**, deci **for**, nu *since*.
+    - Corect: ***I have lived here for three years.***
+    :::
+
+    :::randul Rândul tău: pluralul
+    Scrie pluralul: *a child → two ___*
+    raspuns: children
+    indiciu: Plural cu terminația -en.
+    rezolvare: ***children***.
+    :::
+
+    :::ro Cele trei capcane pentru vorbitorii de română
+    1) **„Locuiesc aici de trei ani”** → *I have lived here for three years* (nu prezent). 2) **„Zahărul nu e sănătos”** → *Sugar isn't healthy* (fără articol, în general). 3) **Pluralul neregulat** nu ia -s: *children, mice, feet*.
+    :::
+
+    [[mini]]
+- id: teste
+  titlu: "Testele cu notă"
+  toc: Teste
+  md: |
+    Gata cu recapitularea? Acum încearcă **zece teste cu notă** (de la 1 la 10), ca la școală, cu explicația fiecărui răspuns: [Teste recapitulative, unitatea 4](teste-u4.html). Dacă greșești ceva, pagina îți spune ce lecție să recitești.
+
+    [[mini]]
+pe_scurt:
+- "**Present perfect**: **have / has** + participiu; **for** + durată, **since** + moment."
+- "**Articole**: **a / an** + singular numărabil; **the** = se știe care; **fără articol** în general."
+- "**Plurale neregulate**: **men, women, children, mice, feet, teeth, sheep, halves, tomatoes**."
+- "**Acord**: singular + **-s** (*she eats*), plural fără **-s** (*they eat*)."
+- "**Permisiune**: **Can I…? May I…?**; răspuns: **Go ahead / I'm afraid not**."
+greseli:
+- ["I live here for three years.", "I **have lived** here for three years."]
+- ["a sugar, two childs", "**sugar**, two **children**"]
+- ["Carrots contains vitamin C.", "Carrots **contain** vitamin C."]
+- ["Can I to use it?", "Can I **use** it?"]
+glosar:
+- [present perfect, "have / has + participiu"]
+- [for, "durată"]
+- [since, "moment de început"]
+- [article, "a, an, the"]
+- [irregular plural, "plural neregulat"]
+- [agreement, "acord"]
+- [permission, "permisiune"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 4 și „Test yourself, Units 3 & 4”. Tipurile de exerciții sunt descrise de noi; exemplele sunt rescrise."
+- "[Cambridge Dictionary: Present perfect](https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked): for și since."
+linkuri_subsol:
+- [school-email.html, "Lecția anterioară: An email about your school routine"]
+- [teste-u4.html, "Teste recapitulative cu notă, unitatea 4"]
+intrebari:
+- {id: "e4z-m1", at: tabel, sec: tabel, t: mcq, q: "Cum se numește forma „have lived”?", o: ["present perfect", "past simple", "present simple", "future"], a: 0, e: "have / has + participiu."}
+- {id: "e4z-m2", at: tabel, sec: tabel, t: mcq, q: "Cuvântul „sheep” la plural:", o: ["sheep", "sheeps", "sheepes", "shives"], a: 0, e: "Rămâne la fel."}
+- {id: "e4z-m3", at: tabel, sec: tabel, t: tf, q: "„Advice” este numărabil în engleză.", a: false, e: "Este nenumărabil."}
+- {id: "e4z-m4", at: test, sec: test, t: mcq, q: "Cum corectezi „She have lived here for years”?", o: ["She has lived here for years.", "She haves lived…", "She lived here since years.", "She is live…"], a: 0, e: "She → has."}
+- {id: "e4z-m5", at: test, sec: test, t: mcq, q: "Cum ceri politicos voie să ieși?", o: ["May I leave, please?", "I leave!", "Leave me.", "Go out."], a: 0, e: "May I… please."}
+- {id: "e4z-1", at: final, sec: tabel, t: mcq, q: "„He ___ in this town for ten years.”", o: ["has lived", "lives", "is living", "live"], a: 0, e: "For ten years + present perfect."}
+- {id: "e4z-2", at: final, sec: tabel, t: mcq, q: "„___ sugar is bad for your teeth.” (în general)", o: ["–", "The", "A", "An"], a: 0, e: "Fără articol."}
+- {id: "e4z-3", at: final, sec: tabel, t: tf, q: "„Mice” este pluralul lui „mouse”.", a: true, e: "Plural neregulat."}
+- {id: "e4z-4", at: final, sec: tabel, t: mcq, q: "„Children ___ sweets.”", o: ["love", "loves", "loving", "is love"], a: 0, e: "Plural."}
+- {id: "e4z-5", at: final, sec: test, t: match, q: "Potrivește cuvântul cu sensul.", pairs: [["guess", "a ghici"], ["wonder", "a se întreba"], ["realise", "a-și da seama"], ["store", "a păstra"]], e: "Verbe și cuvinte din unitate."}
+- {id: "e4z-6", at: final, sec: test, t: mcq, q: "„I'm good ___ Maths.”", o: ["at", "in", "on", "for"], a: 0, e: "Good at."}
+- {id: "e4z-7", at: final, sec: tabel, t: tf, q: "Tinkering School a fost începută de Gever Tulley.", a: true, e: "Computer scientist din California."}
+- {id: "e4z-8", at: final, sec: test, t: mcq, q: "Cum corectezi „I live here since three years”?", o: ["I have lived here for three years.", "I live here for three years.", "I lived here since three years.", "I am live here since three years."], a: 0, e: "Present perfect + for."}

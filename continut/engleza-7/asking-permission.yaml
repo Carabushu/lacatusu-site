@@ -1,0 +1,133 @@
+slug: asking-permission
+titlu: "Functions: Asking and giving / refusing permission"
+eticheta: "Limba engleză · Unitatea 4 · Lecția 4 din 12"
+intrebare: "Cum ceri voie să împrumuți bicicleta cuiva, politicos și pe înțeles, fără să sune a ordin?"
+intro: "Cum **ceri voie** (*Can I…? May I…? Will you let me…?*), cum **îți dau voie** alții (*Of course. Go ahead.*) și cum **refuză** politicos (*I'm afraid I need it myself.*). Plus un joc de dialog și un role play. Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 20 de minute
+descriere: "Cum ceri, dai și refuzi permisiunea în engleză, clasa a VII-a: Can I…?, May I…?, Will you let me…?, Of course, I'm afraid not, cu dialoguri, pronunție și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: două baloane de dialog, unul cu semnul întrebării, altul cu o bifă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M50 90h190q20 0 20 20v80q0 20-20 20H130l-40 36v-36H70q-20 0-20-20v-80q0-20 0-20z" fill="#b4530a"/><text x="155" y="180" font-size="90" text-anchor="middle" fill="#fff" font-family="Georgia,serif" font-weight="700">?</text><path d="M160 230h190q20 0 20 20v80q0 20-20 20h-20v36l-40-36H160q-20 0-20-20v-80q0-20 20-20z" fill="#1e6b3a"/><path d="M215 300l30 30 50-60" stroke="#fff" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Un prieten îți spune „Can I borrow your bike?”. Care răspuns refuză politicos?"
+  variante: "a) Yes, of course. · b) I'm afraid I need it myself. · c) Go ahead."
+  raspuns: |
+    **b)** *I'm afraid I need it myself* = „Mă tem că am nevoie de ea eu” — un refuz politicos, cu motiv. Celelalte două dau permisiunea.
+sectiuni:
+- id: cere
+  titlu: "Asking for permission"
+  toc: Cum ceri voie
+  md: |
+    Mai multe feluri de a cere voie, de la **prietenos** la **foarte politicos**:
+
+    :::cards
+    **Can I …?** cel mai obișnuit, între prieteni și în familie: *Can I borrow your bike?*
+    **Will you let me …?** *Will you let me use your laptop?* (mă lași să…?)
+    **Could I …?** mai politicos: *Could I ask you something?*
+    **May I …?** cel mai formal, cu profesorii sau adulții: *May I use your laptop?*
+    :::
+
+    După *can / could / may* verbul vine **la infinitiv fără „to”**: *Can I **use**…?* (nu *Can I to use*). După *let me*, la fel: *Will you let me **go**?*
+
+    [[mini]]
+- id: raspunsuri
+  titlu: "Giving or refusing permission"
+  toc: Răspunsuri
+  md: |
+    | Dai permisiunea | Refuzi |
+    |---|---|
+    | *Yes, of course (you can).* | *No, sorry.* |
+    | *Sure.* / *Yeah, sure.* | *I'm afraid I need it myself.* |
+    | *Go ahead.* | *I'm afraid not.* |
+    | *Yes, you can, but …* | *No, you can't.* (direct, mai tăios) |
+
+    **Refuzul politicos** are trei părți: *No, sorry* sau *I'm afraid…* + **motivul** (*I need it myself, I'm using it right now*). Poți da permisiunea și cu o condiție: *Yes, but be careful with it!* / *…but I want it back tomorrow.*
+
+    :::sortare Cere, dă sau refuză?
+    nota: Citește replica și alege ce face vorbitorul.
+    cutii: cere voie | dă voie | refuză
+    - Can I borrow this necklace? | 1 | Cere voie să împrumute.
+    - May I use your laptop? | 1 | Cerere formală.
+    - Could I ask you something? | 1 | Cerere politicoasă.
+    - Will you let me use your camera? | 1 | Cerere cu let me.
+    - Yeah, sure. Of course I will. | 2 | Acceptă.
+    - Go ahead. | 2 | Dă permisiunea.
+    - Yes, you can, but be careful. | 2 | Permisiune cu condiție.
+    - No, sorry. I need it. | 3 | Refuz cu motiv.
+    - I'm afraid not. | 3 | Refuz politicos.
+    - No, you can't. | 3 | Refuz direct.
+    :::
+
+    [[mini]]
+- id: dialog
+  titlu: "Dialoguri și role play"
+  toc: Dialog
+  md: |
+    :::ordine Pune dialogul în ordine
+    limba: en
+    intrebare: Annie vrea să afle ceva de la mama ei. Aranjează replicile.
+    - Can I ask you something, Mum? | Prima replică: Annie își cere permisiunea să întrebe.
+    - Go ahead. | Mama îi dă voie.
+    - Can I watch the football match tonight? | Acum vine cererea adevărată.
+    - Yes, of course you can. | Mama acceptă.
+    :::
+
+    :::rezolvat Exemplu rezolvat: ce face fiecare replică?
+    Marchează cu **AP** (asking permission), **GP** (giving) sau **RP** (refusing): *Can I borrow your bike?* — *No, sorry. I need it.*
+    - *Can I borrow your bike?* pornește cu *Can I…?*: cere voie → **AP**.
+    - *No, sorry. I need it.* începe cu *No, sorry* și dă un motiv → **RP**.
+    - Dacă răspunsul ar fi fost *Sure, go ahead*, ar fi fost **GP**.
+    :::
+
+    :::randul Rândul tău: ce fel de replică?
+    Marchează AP, GP sau RP: *Yes, you can, but I want it back tomorrow.*
+    raspuns: GP
+    indiciu: Spune „da” (cu o condiție), deci dă voie.
+    rezolvare: **GP**: *Yes, you can* dă permisiunea, chiar dacă adaugă o condiție.
+    :::
+
+    **Role play** (în pereche): ia pe rând rolul celui care cere și al celui care răspunde. Idei: *use his/her tablet, come with him/her, borrow £20, copy his/her homework, get some help with homework.* Dacă refuzi, dă un motiv: *I'm afraid I can't copy my homework: it's not allowed.*
+
+    :::ro Politețea în engleză
+    În română, „Pot să…?” merge peste tot. În engleză alegi **can / could / may** după cine ești față de cel pe care îl întrebi, și un „please” sau un „sorry” face diferența între o cerere și un ordin.
+    :::
+
+    [[lab dialog]]
+
+    [[mini]]
+pe_scurt:
+- "Ceri voie: **Can I…? / Could I…? / May I…? / Will you let me…?** + verb la infinitiv **fără to**."
+- "**May** e cel mai formal, **can** cel mai obișnuit."
+- "Dai voie: **Yes, of course. / Sure. / Go ahead.**"
+- "Refuzi politicos: **No, sorry. / I'm afraid not.** + **motivul**."
+- "Răspunsuri cu condiție: **Yes, but be careful with it.**"
+greseli:
+- ["Can I to use your laptop?", "Can I **use** your laptop? (fără to)"]
+- ["No, you don't can.", "No, you **can't**. / No, sorry."]
+- ["Can I borrow … ? — Yes, I can.", "Yes, **you can**. (răspunzi pentru celălalt)"]
+glosar:
+- [permission, "permisiune"]
+- [borrow, "a împrumuta (de la cineva)"]
+- [let, "a lăsa, a permite"]
+- [go ahead, "continuă, poți, dă-i drumul"]
+- [I'm afraid, "mă tem că (refuz politicos)"]
+- [of course, "desigur"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 4, „Functions: Asking and giving / refusing permission (review)” și „Role play”. Dialogurile din lecție sunt scrise de noi."
+- "[Cambridge Dictionary: Can, could, may (permission)](https://dictionary.cambridge.org/grammar/british-grammar/can-could-and-be-able-to): can pentru permisiune între apropiați; could și may mai politicos."
+linkuri_subsol:
+- [school-subjects.html, "Lecția anterioară: School subjects"]
+- [brain-change.html, "Lecția următoare: Learning is brain change"]
+intrebari:
+- {id: "e4d-m1", at: cere, sec: cere, t: mcq, q: "Care cerere e cea mai formală?", o: ["Can I use your laptop?", "May I use your laptop?", "Will you let me use your laptop?", "Use your laptop?"], a: 1, e: "May I… e cel mai formal."}
+- {id: "e4d-m2", at: cere, sec: cere, t: tf, q: "Se spune „Can I to borrow your bike?”.", a: false, e: "După can: infinitiv fără to."}
+- {id: "e4d-m3", at: raspunsuri, sec: raspunsuri, t: mcq, q: "Care replică dă permisiunea?", o: ["Go ahead.", "I'm afraid not.", "No, sorry.", "I need it."], a: 0, e: "Go ahead = poți."}
+- {id: "e4d-m4", at: raspunsuri, sec: raspunsuri, t: mcq, q: "Un refuz politicos conține de obicei…", o: ["doar „No”", "„No, sorry” + motivul", "o întrebare", "o glumă"], a: 1, e: "Sorry / I'm afraid + motiv."}
+- {id: "e4d-m5", at: dialog, sec: dialog, t: mcq, q: "„Can I borrow this necklace?” — „Yeah, but be really careful with it, OK?” Răspunsul este…", o: ["AP", "GP", "RP", "nimic"], a: 1, e: "Yeah, but… = dă voie cu condiție."}
+- {id: "e4d-1", at: final, sec: cere, t: match, q: "Potrivește replica cu rolul ei.", pairs: [["Can I borrow your bike?", "cere voie"], ["Go ahead.", "dă voie"], ["I'm afraid not.", "refuză"], ["May I use your laptop?", "cere voie politicos"]], e: "AP / GP / RP."}
+- {id: "e4d-2", at: final, sec: cere, t: mcq, q: "„___ you let me use your camera?”", o: ["Will", "Do", "Am", "Are"], a: 0, e: "Will you let me…?"}
+- {id: "e4d-3", at: final, sec: raspunsuri, t: tf, q: "„I'm afraid I need it myself” este un refuz politicos.", a: true, e: "Are „I'm afraid” + motiv."}
+- {id: "e4d-4", at: final, sec: raspunsuri, t: mcq, q: "Cum răspunzi politicos „Can I copy your homework?” dacă nu vrei?", o: ["I'm afraid not. It's my own work.", "Yes, I can.", "Go ahead.", "Copy, copy!"], a: 0, e: "Refuz + motiv."}
+- {id: "e4d-5", at: final, sec: dialog, t: mcq, q: "Care replică se potrivește la „Can I ask you something, Mum?”", o: ["Go ahead.", "I am hungry.", "No, you can't ask.", "It's raining."], a: 0, e: "Go ahead = Spune."}
+- {id: "e4d-6", at: final, sec: cere, t: mcq, q: "Cu un profesor, cel mai potrivit e să spui…", o: ["May I leave the room, please?", "Let me go.", "I go out.", "Can me leave?"], a: 0, e: "May I… please = formal."}
+- {id: "e4d-7", at: final, sec: dialog, t: tf, q: "„Yes, you can, but I want it back tomorrow” este un refuz.", a: false, e: "Este o permisiune cu condiție."}
+- {id: "e4d-8", at: final, sec: raspunsuri, t: mcq, q: "După „let me” verbul vine…", o: ["la infinitiv fără to", "cu to", "cu -ing", "la trecut"], a: 0, e: "Will you let me go?"}

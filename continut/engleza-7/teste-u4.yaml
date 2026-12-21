@@ -1,0 +1,76 @@
+# Teste recapitulative, Limba engleză 7, Unitatea 4: The ways we learn. Prefix id: ren4- (nu se schimbă).
+unitate: 4
+timp: 30
+nr_teste: 10
+intrebari:
+# ---------- I. alegere multiplă ----------
+- {id: ren4-a01, t: mcq, lectie: tinkering-school, sec: scoala, q: "Cine a început Tinkering School?", o: ["Gever Tulley", "Tina Cooper", "James Zull", "Kylie"], a: 0, e: "Gever Tulley, informatician din California."}
+- {id: ren4-a02, t: mcq, lectie: tinkering-school, sec: siguranta, q: "„There are strict health and safety regulations” înseamnă că…", o: ["există reguli stricte de siguranță", "școala e periculoasă", "nu există reguli", "copiii nu au voie să construiască"], a: 0, e: "Regulations = reguli."}
+- {id: ren4-a03, t: mcq, lectie: tinkering-school, sec: brightworks, q: "Brightworks a fost creată în…", o: ["2011, San Francisco", "2005, Londra", "2020, Paris", "1990, Cleveland"], a: 0, e: "2011, San Francisco."}
+- {id: ren4-a04, t: mcq, lectie: tinkering-school, sec: intrebari, q: "La întrebările A, B, C, cuvintele „always, never, too” sunt adesea…", o: ["capcane", "răspunsuri sigure", "inutile", "titluri"], a: 0, e: "Spun mai mult decât textul."}
+- {id: ren4-a05, t: mcq, lectie: for-since, sec: forma, q: "„They ___ lived here for years.”", o: ["have", "has", "is", "does"], a: 0, e: "They → have."}
+- {id: ren4-a06, t: mcq, lectie: for-since, sec: forma, q: "Participiul lui „write”:", o: ["wrote", "written", "writed", "writing"], a: 1, e: "write – wrote – written."}
+- {id: ren4-a07, t: mcq, lectie: for-since, sec: for-since, q: "„I have known her ___ I was ten.”", o: ["for", "since", "from", "at"], a: 1, e: "I was ten = moment."}
+- {id: ren4-a08, t: mcq, lectie: for-since, sec: negativ, q: "Care propoziție e corectă?", o: ["I saw her yesterday.", "I have seen her yesterday.", "I see her yesterday.", "I have saw her yesterday."], a: 0, e: "Yesterday: past simple."}
+- {id: ren4-a09, t: mcq, lectie: school-subjects, sec: lista, q: "„ICT” înseamnă…", o: ["Information and Communication Technology", "International Computer Test", "Interesting Class Time", "Internet and Cable TV"], a: 0, e: "Informatică / TIC."}
+- {id: ren4-a10, t: mcq, lectie: school-subjects, sec: preferinte, q: "„I'm not very good ___ PE.”", o: ["at", "in", "on", "to"], a: 0, e: "Good at."}
+- {id: ren4-a11, t: mcq, lectie: school-subjects, sec: cat-timp, q: "„How long have you studied English?” — „___ four years.”", o: ["For", "Since", "From", "During"], a: 0, e: "Four years = durată."}
+- {id: ren4-a12, t: mcq, lectie: asking-permission, sec: cere, q: "Care cerere e cea mai formală?", o: ["May I come in?", "Can I come in?", "Come in?", "Let me in!"], a: 0, e: "May I… e formal."}
+- {id: ren4-a13, t: mcq, lectie: asking-permission, sec: raspunsuri, q: "Care replică refuză politicos?", o: ["I'm afraid not.", "Go ahead.", "Sure.", "Of course."], a: 0, e: "I'm afraid not."}
+- {id: ren4-a14, t: mcq, lectie: brain-change, sec: idei, q: "Ce spune textul despre creier?", o: ["Nu e un hard disk.", "E un hard disk.", "Nu se schimbă.", "E un container."], a: 0, e: "The brain is not a computer disk."}
+- {id: ren4-a15, t: mcq, lectie: brain-change, sec: vocab, q: "„A weed” este…", o: ["o buruiană", "un neuron", "un recipient", "un titlu"], a: 0, e: "A wild plant."}
+- {id: ren4-a16, t: mcq, lectie: verbs-thinking, sec: verbe, q: "„To wonder” înseamnă…", o: ["a se întreba", "a ghici", "a-și da seama", "a se concentra"], a: 0, e: "Wonder = a te întreba."}
+- {id: ren4-a17, t: mcq, lectie: verbs-thinking, sec: constructii, q: "„Do you believe ___ ghosts?”", o: ["in", "on", "at", "of"], a: 0, e: "Believe in."}
+- {id: ren4-a18, t: mcq, lectie: articles, sec: articole, q: "„I ate ___ orange.”", o: ["a", "an", "the only", "–"], a: 1, e: "Vocală: an."}
+- {id: ren4-a19, t: mcq, lectie: irregular-plurals, sec: schimbari, q: "Pluralul lui „mouse”:", o: ["mice", "mouses", "mouse", "mices"], a: 0, e: "Plural neregulat."}
+- {id: ren4-a20, t: mcq, lectie: irregular-plurals, sec: terminatii, q: "Pluralul lui „knife”:", o: ["knives", "knifes", "knive", "knifs"], a: 0, e: "fe → ves."}
+- {id: ren4-a21, t: mcq, lectie: subject-verb, sec: regula, q: "„My brother ___ football every day.”", o: ["plays", "play", "playing", "to play"], a: 0, e: "Singular + -s."}
+- {id: ren4-a22, t: mcq, lectie: day-in-the-life, sec: nina, q: "„I get home ___ 6.00.”", o: ["at", "in", "on", "by of"], a: 0, e: "At + oră."}
+- {id: ren4-a23, t: mcq, lectie: school-email, sec: model, q: "Un salut potrivit într-un email către un prieten:", o: ["Hi there!", "Dear Sir or Madam,", "To whom it may concern,", "Yours faithfully,"], a: 0, e: "Informal."}
+- {id: ren4-a24, t: mcq, lectie: school-email, sec: timpuri, q: "„We're getting a lot more homework.” Timpul este…", o: ["present continuous", "present simple", "past simple", "present perfect"], a: 0, e: "Are + -ing."}
+# ---------- II. adevărat / fals ----------
+- {id: ren4-b01, t: tf, lectie: tinkering-school, sec: siguranta, q: "Nimeni nu a suferit vreodată o rană gravă la Tinkering School (conform textului).", a: true, e: "Never… serious injury."}
+- {id: ren4-b02, t: tf, lectie: tinkering-school, sec: scoala, q: "Tinkering School folosește doar unelte de plastic.", a: false, e: "Folosește unelte reale."}
+- {id: ren4-b03, t: tf, lectie: tinkering-school, sec: brightworks, q: "Tina Cooper a stat într-o clasă normală de la început.", a: false, e: "Nu a stat niciodată în clasă normală."}
+- {id: ren4-b04, t: tf, lectie: for-since, sec: forma, q: "După „she” folosești „has” la present perfect.", a: true, e: "She has lived."}
+- {id: ren4-b05, t: tf, lectie: for-since, sec: for-since, q: "„Since” se folosește cu o durată (de exemplu „three years”).", a: false, e: "Since + moment; for + durată."}
+- {id: ren4-b06, t: tf, lectie: school-subjects, sec: lista, q: "Numele limbilor (English, Spanish) se scriu cu majusculă.", a: true, e: "Mereu cu majusculă."}
+- {id: ren4-b07, t: tf, lectie: school-subjects, sec: preferinte, q: "Se spune „I'm good in Maths”.", a: false, e: "Corect: good at."}
+- {id: ren4-b08, t: tf, lectie: asking-permission, sec: cere, q: "După „can” verbul vine cu „to”.", a: false, e: "Fără to: Can I use…"}
+- {id: ren4-b09, t: tf, lectie: asking-permission, sec: raspunsuri, q: "„Go ahead” înseamnă „poți”, deci dă permisiunea.", a: true, e: "Go ahead = GP."}
+- {id: ren4-b10, t: tf, lectie: brain-change, sec: idei, q: "Neuronal networks cresc în jurul neuronilor.", a: true, e: "Exact așa spune textul."}
+- {id: ren4-b11, t: tf, lectie: brain-change, sec: cum, q: "Schimbarea creierului e mai puternică atunci când ești interesat de ce înveți.", a: true, e: "Prima condiție a lui Zull."}
+- {id: ren4-b12, t: tf, lectie: verbs-thinking, sec: capcane, q: "„Realise” înseamnă „a duce la îndeplinire” ca în română.", a: false, e: "Realise = a-ți da seama."}
+- {id: ren4-b13, t: tf, lectie: articles, sec: numarabil, q: "„Sugar” este un substantiv numărabil.", a: false, e: "Nenumărabil."}
+- {id: ren4-b14, t: tf, lectie: articles, sec: articole, q: "În general, „Bananas are sweet” se spune fără articol.", a: true, e: "Plural, în general: –."}
+- {id: ren4-b15, t: tf, lectie: irregular-plurals, sec: schimbari, q: "Pluralul lui „child” este „children”.", a: true, e: "Plural cu -en."}
+- {id: ren4-b16, t: tf, lectie: subject-verb, sec: capcane, q: "„Everyone” cere un verb la plural.", a: false, e: "Everyone = singular."}
+- {id: ren4-b17, t: tf, lectie: day-in-the-life, sec: tom, q: "Potrivit CDC, adolescenții de 13–17 ani au nevoie de 8–10 ore de somn.", a: true, e: "CDC."}
+- {id: ren4-b18, t: tf, lectie: school-email, sec: timpuri, q: "Present continuous se folosește pentru situații temporare, în desfășurare.", a: true, e: "Anul acesta, acum."}
+# ---------- III. completare ----------
+- {id: ren4-c01, t: fill, lectie: for-since, sec: for-since, q: "I have lived here ___ 2019. She has been my friend ___ ten years. They haven't called ___ Monday.", a: [since, for, since], o: [since, for, from, at], e: "Moment → since; durată → for."}
+- {id: ren4-c02, t: fill, lectie: school-subjects, sec: lista, q: "The ___ of numbers and shapes is called ___. The class where we run and play sport is ___.", a: [study, Maths, PE], o: [study, Maths, PE, Music, ICT], e: "Maths și PE."}
+- {id: ren4-c03, t: fill, lectie: asking-permission, sec: cere, q: "___ I use your laptop? — Yes, ___ ahead. — Can I borrow your bike? — No, sorry, I ___ it myself.", a: [May, go, need], o: [May, go, need, to, have], e: "May I…; go ahead; I need it."}
+- {id: ren4-c04, t: fill, lectie: brain-change, sec: vocab, q: "A nerve cell is also called a ___. To keep things for the future is to ___. A wild plant in a garden is a ___.", a: [neuron, store, weed], o: [neuron, store, weed, container, network], e: "Cuvintele din text."}
+- {id: ren4-c05, t: fill, lectie: verbs-thinking, sec: verbe, q: "I ___ if it will rain. Can you ___ her name? Don't ___ the answer: think!", a: [wonder, remember, guess], o: [wonder, remember, guess, imagine, believe], e: "Wonder / remember / guess."}
+- {id: ren4-c06, t: fill, lectie: articles, sec: articole, q: "I eat ___ apple every day. ___ sugar isn't healthy. ___ moon goes round the Earth.", a: [an, –, The], o: [an, –, The, a, A], e: "an; fără articol; the (unic)."}
+- {id: ren4-c07, t: fill, lectie: irregular-plurals, sec: schimbari, q: "One man, two ___. One foot, two ___. One sheep, two ___.", a: [men, feet, sheep], o: [men, feet, sheep, mans, foots], e: "Plurale neregulate."}
+- {id: ren4-c08, t: fill, lectie: subject-verb, sec: regula, q: "Sugar ___ good. Carrots ___ vitamin C. Some people ___ how the brain works.", a: [tastes, contain, know], o: [tastes, contain, know, taste, contains], e: "Singular -s / plural fără."}
+# ---------- IV. asociere ----------
+- {id: ren4-d01, t: match, lectie: tinkering-school, sec: scoala, q: "Asociază cuvântul cu sensul.", coloane: [Cuvânt, Sens], pairs: [["tool", "unealtă"], ["safety", "siguranță"], ["teamwork", "muncă în echipă"], ["injury", "rană"]], extra: ["fotbal"], e: "Fotbal nu e în listă."}
+- {id: ren4-d02, t: match, lectie: for-since, sec: for-since, q: "Asociază situația cu cuvântul sau forma potrivită.", coloane: [Situația, Cuvânt], pairs: [["durata unei acțiuni (three days)", "for"], ["momentul de început (Friday)", "since"], ["moment terminat (yesterday)", "past simple"], ["verbul auxiliar după she", "has"]], extra: ["during"], e: "During nu e în lecție."}
+- {id: ren4-d03, t: match, lectie: school-subjects, sec: lista, q: "Asociază materia cu traducerea.", coloane: [Engleză, Română], pairs: [["Geography", "geografie"], ["History", "istorie"], ["Spanish", "limba spaniolă"], ["Maths", "matematică"]], extra: ["fizică"], e: "Fizică = Physics (nu e în listă)."}
+- {id: ren4-d04, t: match, lectie: asking-permission, sec: raspunsuri, q: "Potrivește replica cu rolul.", coloane: [Replica, Rolul], pairs: [["Can I borrow your pen?", "cere voie"], ["Go ahead.", "dă voie"], ["I'm afraid not.", "refuză"]], extra: ["mulțumește"], e: "Nu apare nicio mulțumire."}
+- {id: ren4-d05, t: match, lectie: verbs-thinking, sec: verbe, q: "Asociază verbul cu traducerea.", coloane: [Verb, Traducere], pairs: [["imagine", "a-și imagina"], ["suppose", "a presupune"], ["realise", "a-și da seama"], ["concentrate", "a se concentra"]], extra: ["a mânca"], e: "Eat nu e verb despre gândire."}
+- {id: ren4-d06, t: match, lectie: irregular-plurals, sec: schimbari, q: "Potrivește singularul cu pluralul.", coloane: [Singular, Plural], pairs: [["woman", "women"], ["tooth", "teeth"], ["tomato", "tomatoes"], ["half", "halves"]], extra: ["childs"], e: "Pluralul lui child e children."}
+- {id: ren4-d07, t: match, lectie: articles, sec: numarabil, q: "Asociază substantivul cu forma potrivită de cantitate.", coloane: [Substantiv, Cantitate], pairs: [["banana", "two bananas"], ["water", "a glass of water"], ["advice", "a piece of advice"], ["carrot", "a carrot"]], extra: ["two advices"], e: "Advice e nenumărabil: nu are plural."}
+- {id: ren4-d08, t: match, lectie: school-email, sec: model, q: "Potrivește formula cu rolul.", coloane: [Formula, Rolul], pairs: [["Hi there!", "salut"], ["Write soon!", "cerere de răspuns"], ["Best wishes,", "încheiere"]], extra: ["titlu"], e: "Nu e un titlu."}
+# ---------- V. aplicație ----------
+- {id: ren4-e01, t: mcq, aplicatie: true, lectie: for-since, sec: forma, q: "Rebecca nu mai locuiește în Italia de trei ani. Care propoziție e corectă?", o: ["Rebecca hasn't lived in Italy for three years.", "Rebecca doesn't live in Italy for three years.", "Rebecca hasn't lived in Italy since three years.", "Rebecca haven't lived in Italy for three years."], a: 0, e: "Hasn't + lived + for + durată."}
+- {id: ren4-e02, t: num, aplicatie: true, lectie: for-since, sec: for-since, q: "Studiezi spaniola din 2021, acum e 2026. Completează „I have studied Spanish for ___ years.”", a: 5, e: "2026 − 2021 = 5."}
+- {id: ren4-e03, t: fill, aplicatie: true, lectie: articles, sec: exercitiu, q: "Orange juice contains ___ lot of sugar. The best drink for your brain is ___ . Water is ___ essential nutrient.", a: [a, water, an], o: [a, an, water, the], e: "A lot of; water; an essential."}
+- {id: ren4-e04, t: mcq, aplicatie: true, lectie: subject-verb, sec: capcane, q: "Alege propoziția corectă.", o: ["The box of apples is on the table.", "The box of apples are on the table.", "The box of apples am on the table.", "The box of apples be on the table."], a: 0, e: "Subiect: box."}
+- {id: ren4-e05, t: match, aplicatie: true, lectie: asking-permission, sec: dialog, q: "Marchează AP, GP sau RP.", coloane: [Replica, Tip], pairs: [["Can I watch the match tonight?", "AP"], ["Yes, of course you can.", "GP"], ["No, sorry. I need it myself.", "RP"]], e: "Cere / dă / refuză."}
+- {id: ren4-e06, t: mcq, aplicatie: true, lectie: day-in-the-life, sec: intrebari, q: "Nina: lunch 45 minutes. Tom: lunch 25 minutes. Who has the shorter lunch break?", o: ["Tom", "Nina", "both", "nobody"], a: 0, e: "25 < 45."}
+- {id: ren4-e07, t: mcq, aplicatie: true, lectie: school-email, sec: timpuri, q: "Pune în ordine: „new / kid / There's / a / my / in / class / too”.", o: ["There's a new kid in my class too.", "A new kid there's in my class too.", "There's a kid new in my class too.", "In my class there's too a new kid."], a: 0, e: "There's + a new kid + loc + too."}
+- {id: ren4-e08, t: mcq, aplicatie: true, lectie: brain-change, sec: titluri, q: "Titlul potrivit pentru un paragraf cu sfaturi pentru un creier mai puternic:", o: ["How to make your brain stronger", "What people believe", "Our brain is a computer", "Where to buy brains"], a: 0, e: "Paragraful 3."}

@@ -109,7 +109,7 @@ if (document.readyState === 'complete') toate(); else addEventListener('load', t
 // 5. Explicații la atingere: termenii din glosar (în text) și părțile desenului din hero (.parte, puse de build.py din desen_note)
 {
 const dl = document.querySelector('aside dl.gl'), art = document.querySelector('article.txt');
-if (dl && art && !document.body.classList.contains('fra')) {
+if (dl && art && !document.body.classList.contains('fra') && !document.body.classList.contains('eng')) {
   const termeni = [], FINAL = '(?:a|ă|e|i|ii|ei|ea|ia|ie|iei|ua|aua|ul|ului|uri|urile|urilor|ele|elor|elui|le|lor|ile|ilor)?';
   dl.querySelectorAll('dt').forEach(dt => {
     const dd = dt.nextElementSibling;

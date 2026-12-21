@@ -1,0 +1,147 @@
+slug: school-subjects
+titlu: "Vocabulary: School subjects"
+eticheta: "Limba engleză · Unitatea 4 · Lecția 3 din 12"
+intrebare: "Cum se numesc în engleză toate orele din orarul tău, și cum le pronunți fără să te încurci la „Biology” sau „Maths”?"
+intro: "Numele a **12 materii școlare** în engleză, pronunția lor, cum spui ce îți place și la ce ești bun, și cum spui **de cât timp** înveți o materie (cu *for* și *since*). Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 20 de minute
+descriere: "Vocabularul materiilor școlare în engleză pentru clasa a VII-a: Science, Physics, Biology, Chemistry, Maths, History, PE, ICT, Spanish, cu pronunție audio, exprimarea preferințelor și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un ghiozdan cu cărți colorate, o riglă și un creion"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="110" y="110" width="180" height="200" rx="30" fill="#b4530a"/><rect x="140" y="200" width="120" height="80" rx="14" fill="#8a3d05"/><path d="M150 110q0-50 50-50t50 50" stroke="#8a3d05" stroke-width="12" fill="none"/><rect x="132" y="150" width="30" height="130" fill="#0b4f8a" transform="rotate(-8 147 215)"/><rect x="236" y="150" width="30" height="130" fill="#1e6b3a" transform="rotate(8 251 215)"/><rect x="300" y="190" width="34" height="140" rx="4" fill="#f2c94c"/><path d="M300 190l17-30 17 30z" fill="#f0b27a"/></svg>
+ghiceste:
+  intrebare: "Cum se citește „Maths” (matematică în engleza britanică)?"
+  variante: "a) „mats” cu t · b) „mæθs” cu th ca în „think” · c) „mase”"
+  raspuns: |
+    **b)** *Maths* se termină cu sunetul **th** /θ/ (limba între dinți), apoi **s**: /mæθs/. În engleza americană spun *math*.
+sectiuni:
+- id: lista
+  titlu: "Cele 12 materii"
+  toc: Materiile
+  md: |
+    | Engleză | Română | Pronunție |
+    |---|---|---|
+    | *Science* (*Physics, Biology, Chemistry*) | Științe (Fizică, Biologie, Chimie) | /ˈsaɪəns/, /ˈfɪzɪks/, /baɪˈɒlədʒi/ |
+    | *Music* | Muzică | /ˈmjuːzɪk/ |
+    | *Art Education* | Educație plastică | |
+    | *Drama* | Teatru, artă dramatică | /ˈdrɑːmə/ |
+    | *Design and Technology* | Educație tehnologică și design | |
+    | *Geography* | Geografie | |
+    | *English* | Limba engleză | /ˈɪŋɡlɪʃ/ |
+    | *PE* (*Physical Education*) | Educație fizică | /ˌpiːˈiː/ |
+    | *ICT* (*Information and Communication Technology*) | Informatică și TIC | /ˌaɪ siː ˈtiː/ |
+    | *Maths* | Matematică | /mæθs/ |
+    | *History* | Istorie | /ˈhɪstəri/ |
+    | *Spanish* | Limba spaniolă | /ˈspænɪʃ/ |
+
+    Numele **limbilor** se scriu mereu cu majusculă (*English, Spanish, French*). Numele materiilor se scriu cu majusculă când sunt numele oficial al orei din orar.
+
+    [[lab materii]]
+
+    [[mini]]
+- id: preferinte
+  titlu: "Ce îți place și la ce ești bun"
+  toc: Preferințe
+  md: |
+    :::cards
+    **My favourite subject is …** *My favourite subject is Maths.* (materia mea preferată e…)
+    **I really like / love …** *I really like History.* (îmi place mult)
+    **I'm good at …** *I'm good at Music.* (sunt bun la…)
+    **I'm not very good at …** *I'm not very good at PE.* (nu sunt prea bun la…)
+    **I don't like … because …** *I don't like ICT because it's difficult.* (nu-mi place… pentru că)
+    :::
+
+    Adjective utile pentru *because it's …*: *interesting, boring, easy, difficult, useful, fun*. Atenție la **good at** (nu *good in*, ca în română „bun la”).
+
+    :::test
+    Manualul și testele cer **good at** + substantiv (*good at Maths*) sau + verb în **-ing** (*good at drawing*), nu *good in*.
+    ---
+    În engleza americană spui *math* (fără s) și *gym* pentru ora de sport; în engleza britanică din manual: *maths* și *PE*. Ambele sunt corecte, dar la test folosești formele din manual.
+    :::
+
+    [[mini]]
+- id: cat-timp
+  titlu: "De cât timp înveți o materie?"
+  toc: Cât timp
+  md: |
+    Aici folosești **present perfect** cu **for** / **since** din lecția anterioară:
+
+    - *How long have you studied Spanish?* (De cât timp înveți spaniola?)
+    - *I've studied it **for** two years.* (de doi ani) / *I've studied it **since** September.* (din septembrie)
+    - *I've never studied Physics.* (nu am studiat niciodată fizică)
+
+    :::ro Materiile de pe acest site
+    Elevii de clasa a VII-a din România au, printre altele, **Biology, Chemistry, Physics, History, Geography, Maths** și două limbi străine. Le ai aproape pe toate aici, pe lacatusu.com, în română, franceză și engleză.
+    :::
+
+    :::rezolvat Exemplu rezolvat: spune de cât timp înveți
+    Maria a început spaniola în septembrie. Acum e decembrie. *How long has she studied Spanish?*
+    - Subiectul e *she*, deci **has** + participiul **studied**.
+    - Septembrie e un **moment** de început → **since September**; din septembrie până în decembrie sunt trei luni → **for three months**.
+    - Răspuns: ***She has studied Spanish since September.*** (sau *for three months*).
+    :::
+
+    :::randul Rândul tău: forma scurtă
+    Cum se numește pe scurt *Physical Education* în engleză? (două litere)
+    raspuns: PE
+    indiciu: Prima literă de la *Physical*, a doua de la *Education*.
+    rezolvare: **PE** (se citește „pi-i”).
+    :::
+
+    :::sortare Ce învățăm la ora asta?
+    nota: Alege materia la care se potrivește activitatea.
+    cutii: Science | Music | History | PE
+    - do an experiment | 1 | Experimentele se fac la Science.
+    - look at a plant through a microscope | 1 | Microscopul: Science.
+    - learn about atoms | 1 | Atomii: Chemistry / Physics, parte din Science.
+    - sing in a choir | 2 | Corul: Music.
+    - play the guitar | 2 | Chitara: Music.
+    - read notes | 2 | Notele muzicale: Music.
+    - learn about the Roman Empire | 3 | Imperiul Roman: History.
+    - study the Second World War | 3 | Războiul: History.
+    - read about a king | 3 | Regii din trecut: History.
+    - play basketball | 4 | Baschetul: PE.
+    - run a race | 4 | Alergarea: PE.
+    - do gymnastics | 4 | Gimnastica: PE.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Science** (Physics, Biology, Chemistry), **Maths**, **History**, **Geography**, **English**, **Spanish**, **PE**, **ICT**, **Music**, **Drama**, **Art**, **Design and Technology**."
+- "**PE** = Physical Education; **ICT** = Information and Communication Technology."
+- "Preferințe: **My favourite subject is…**, **I'm good at…**, **I don't like … because …**."
+- "**How long have you studied…?** → **for** + durată / **since** + moment."
+- "**Maths** se citește /mæθs/ (th); limbile (**English, Spanish**) au mereu majusculă."
+greseli:
+- ["I'm good in Maths.", "I'm good **at** Maths."]
+- ["I study English since two years.", "I **have studied** English **for** two years."]
+- ["english, spanish", "**English**, **Spanish** (limbile au majusculă)"]
+- ["Maths se pronunță „mats”.", "Maths: **/mæθs/**, cu th."]
+glosar:
+- [Science, "științe (fizică, chimie, biologie)"]
+- [Maths, "matematică"]
+- [History, "istorie"]
+- [Geography, "geografie"]
+- [PE (Physical Education), "educație fizică"]
+- [ICT, "informatică și tehnologia informației"]
+- [favourite, "preferat"]
+- [subject, "materie școlară"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 4, „Vocabulary: School subjects” și lista de cuvinte de la finalul manualului (pronunție). Exemplele sunt rescrise."
+- "[Cambridge Dictionary: maths / math](https://dictionary.cambridge.org/dictionary/english/maths): maths în engleza britanică, math în engleza americană."
+linkuri_subsol:
+- [for-since.html, "Lecția anterioară: Present perfect cu for și since"]
+- [asking-permission.html, "Lecția următoare: Asking for permission"]
+intrebari:
+- {id: "e4c-m1", at: lista, sec: lista, t: mcq, q: "„PE” este prescurtarea pentru…", o: ["Physical Education", "Personal English", "Physics Experiment", "Public Education"], a: 0, e: "PE = Physical Education."}
+- {id: "e4c-m2", at: lista, sec: lista, t: mcq, q: "Cum se spune „matematică” în manual?", o: ["Math", "Maths", "Mathe", "Matematic"], a: 1, e: "Engleza britanică: Maths."}
+- {id: "e4c-m3", at: preferinte, sec: preferinte, t: mcq, q: "„I'm good ___ Music.”", o: ["in", "at", "on", "for"], a: 1, e: "Good at + substantiv."}
+- {id: "e4c-m4", at: preferinte, sec: preferinte, t: tf, q: "„Interesting” este opusul lui „boring”.", a: true, e: "Interesting = interesant; boring = plictisitor."}
+- {id: "e4c-m5", at: cat-timp, sec: cat-timp, t: mcq, q: "„I have studied Spanish ___ September.”", o: ["for", "since", "from", "at"], a: 1, e: "September = moment de început."}
+- {id: "e4c-m6", at: cat-timp, sec: cat-timp, t: mcq, q: "Care materie intră la Science?", o: ["Biology", "Drama", "Music", "History"], a: 0, e: "Biology, Physics, Chemistry = Science."}
+- {id: "e4c-1", at: final, sec: lista, t: match, q: "Potrivește materia cu traducerea.", pairs: [["Geography", "geografie"], ["History", "istorie"], ["Spanish", "limba spaniolă"], ["ICT", "informatică"]], e: "Materii din lecție."}
+- {id: "e4c-2", at: final, sec: lista, t: mcq, q: "Care numește ora în care alergi și joci baschet?", o: ["PE", "ICT", "Drama", "Art"], a: 0, e: "Physical Education."}
+- {id: "e4c-3", at: final, sec: preferinte, t: mcq, q: "Cum spui „Nu sunt prea bun la educație fizică”?", o: ["I'm not very good at PE.", "I don't good at PE.", "I'm not very good in PE.", "I not good PE."], a: 0, e: "I'm not very good at + materie."}
+- {id: "e4c-4", at: final, sec: preferinte, t: tf, q: "Numele limbilor (English, Spanish) se scriu cu majusculă.", a: true, e: "Mereu cu majusculă în engleză."}
+- {id: "e4c-5", at: final, sec: cat-timp, t: mcq, q: "„How long have you studied English?” Răspuns corect:", o: ["I study it for four years.", "I've studied it for four years.", "I studied it since four years.", "I've studied it four years."], a: 1, e: "Present perfect + for + durată."}
+- {id: "e4c-6", at: final, sec: lista, t: mcq, q: "Cum se pronunță „Maths”?", o: ["/mæθs/", "/mɑːts/", "/meɪs/", "/mæks/"], a: 0, e: "Cu th /θ/ la final."}
+- {id: "e4c-7", at: final, sec: cat-timp, t: tf, q: "„Sing in a choir” se potrivește la ora de Music.", a: true, e: "Corul = Music."}
+- {id: "e4c-8", at: final, sec: preferinte, t: mcq, q: "Completează: „I don't like ICT ___ it's difficult.”", o: ["because", "but", "so", "or"], a: 0, e: "Because = pentru că."}

@@ -1,0 +1,24 @@
+<div class="lab pasi" id="anim-ip">
+<h3>Animație: cum se schimbă cuvântul</h3>
+<svg viewBox="0 0 400 300" role="img" aria-label="Half devine halves, knife devine knives, tomato devine tomatoes, foot devine feet">
+<g font-family="Georgia,serif" font-size="28" fill="currentColor">
+<text x="30" y="60" data-p="w1">half</text><text x="200" y="60" data-p="a1" fill="#b4530a" font-size="26">f → v + es</text>
+<text x="30" y="125" data-p="w2">knife</text><text x="200" y="125" data-p="a2" fill="#b4530a" font-size="26">fe → v + es</text>
+<text x="30" y="190" data-p="w3">tomato</text><text x="200" y="190" data-p="a3" fill="#b4530a" font-size="26">o → oes</text>
+<text x="30" y="255" data-p="w4">foot</text><text x="200" y="255" data-p="a4" fill="#b4530a" font-size="26">oo → ee</text>
+</g>
+</svg>
+</div>
+<script src="../pasi.js"></script>
+<script>
+Pasi.porneste(document.getElementById('anim-ip'), {
+  start: {a1: {o: 0}, a2: {o: 0}, a3: {o: 0}, a4: {o: 0}, w2: {o: 0}, w3: {o: 0}, w4: {o: 0}},
+  pasi: [
+    { titlu: 'Half', text: 'Singularul <b>half</b> se termină în <b>-f</b>.' },
+    { titlu: 'f → v', text: 'La cuvintele în <b>-f</b> sau <b>-fe</b>, schimbi <b>f în v</b> și adaugi <b>-es</b>: <b>halves</b>.', fa: {w1: {t: 'halves', f: '#c1121f'}, a1: {o: 1}} },
+    { titlu: 'Knife', text: 'La fel: <b>knife → knives</b> (k nu se aude: /naɪvz/).', fa: {w2: {o: 1, t: 'knives', f: '#c1121f'}, a2: {o: 1}} },
+    { titlu: 'Tomato', text: 'Cuvintele în consoană + <b>o</b> primesc <b>-oes</b>: <b>tomatoes</b>.', fa: {w3: {o: 1, t: 'tomatoes', f: '#c1121f'}, a3: {o: 1}} },
+    { titlu: 'Foot', text: 'La unele cuvinte se schimbă <b>vocala</b>: <b>foot → feet</b>.', fa: {w4: {o: 1, t: 'feet', f: '#c1121f'}, a4: {o: 1}} },
+  ]
+});
+</script>

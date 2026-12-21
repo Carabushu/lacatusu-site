@@ -1,0 +1,119 @@
+slug: subject-verb
+titlu: "Grammar: Subject–verb agreement"
+eticheta: "Limba engleză · Unitatea 4 · Lecția 9 din 12"
+intrebare: "„Sugar tastes good”, dar „carrots contain vitamins”: de ce verbul își schimbă forma?"
+intro: "**Acordul dintre subiect și verb**: subiectul **singular** cere un verb la singular (*she eats*), subiectul **plural** unul la plural (*they eat*); ce faci cu **nenumărabilele**, cu *people*, *children* și cu *everyone*. Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 20 de minute
+descriere: "Acordul subiect–verb în engleză, clasa a VII-a: she eats / they eat, nenumărabile (sugar tastes), people și children, everyone, cu exerciții și pronunție."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o persoană sus și trei persoane jos, legate de săgeți către un cuvânt"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><g fill="#f0b27a"><circle cx="110" cy="130" r="28"/><circle cx="220" cy="130" r="28"/><circle cx="290" cy="130" r="28"/><circle cx="335" cy="130" r="22"/></g><g fill="#b4530a"><path d="M72 190q38-50 76 0z"/><path d="M182 190q38-50 76 0z"/><path d="M252 190q38-50 76 0z"/><path d="M305 190q30-40 60 0z"/></g><rect x="70" y="270" width="80" height="50" rx="10" fill="#0b4f8a"/><rect x="180" y="270" width="150" height="50" rx="10" fill="#1e6b3a"/><path d="M110 208v50M255 208v50" stroke="#555" stroke-width="5"/></svg>
+ghiceste:
+  intrebare: "Care propoziție e corectă?"
+  variante: "a) Carrots contains vitamin C. · b) Carrots contain vitamin C. · c) Carrot contain vitamin C."
+  raspuns: |
+    **b)** *Carrots* este **plural**, deci verbul rămâne la forma de bază: **contain** (fără -s). La singular ar fi: *A carrot contains vitamin C.*
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    **Subject–verb agreement** înseamnă că **subiectul și verbul** sunt **amândouă la singular** sau **amândouă la plural**.
+
+    :::cards
+    **subiect singular** he / she / it, un singur lucru sau o singură persoană, **verb cu -s** (present simple): *She **eats** a lot of vegetables.*
+    **subiect plural** I / you / we / they, mai multe lucruri, **verb fără -s**: *Carrots **contain** vitamin C.*
+    **nenumărabile** se tratează ca **singular**: *Sugar **tastes** good. Yoghurt **is** good for your bones.*
+    :::
+
+    **Atenție la verbul to be și la have**: singular → *is, was, has*; plural → *are, were, have*: *The brain **has** two halves. Neurons **have** long branches.*
+
+    [[lab acord]]
+
+    :::sortare Subiect singular sau plural?
+    nota: Alege ce formă de verb cere subiectul în present simple.
+    cutii: verb cu -s (singular) | verb fără -s (plural)
+    - sugar | 1 | Nenumărabil: sugar tastes.
+    - the brain | 1 | Un singur creier: the brain needs.
+    - my friend | 1 | Singular: my friend likes.
+    - yoghurt | 1 | Nenumărabil: yoghurt is.
+    - she | 1 | She eats.
+    - nobody | 1 | Nobody know**s**.
+    - carrots | 2 | Plural: carrots contain.
+    - children | 2 | Plural neregulat: children love.
+    - people | 2 | People know.
+    - we | 2 | We eat.
+    - the mice | 2 | Plural: the mice run.
+    - my parents | 2 | Plural: my parents work.
+    :::
+
+    [[mini]]
+- id: capcane
+  titlu: "Capcane"
+  toc: Capcane
+  md: |
+    - **Cuvântul din mijloc nu contează**: verbul se acordă cu **subiectul**, nu cu substantivul cel mai apropiat. *The box of apples **is** on the table.* (box = singular, nu apples).
+    - **People, children, men, women** sunt **plurale**: *People **are** …, children **love** …*
+    - **Everyone, everybody, nobody, someone** = **singular**: *Everyone **likes** music.*
+    - **Cuvinte care par plurale, dar sunt singular**: *news, maths, physics*: *The news **is** good. Maths **is** my favourite subject.*
+
+    :::ro Și în română verbul se acordă
+    Și în română verbul se acordă cu subiectul („copilul **mănâncă**”, „copiii **mănâncă**”), dar la persoana a treia forma e aceeași în ambele cazuri. În engleză singularul primește **-s** în plus: *he eats* / *they eat*. De aceea ai nevoie să identifici subiectul.
+    :::
+
+    [[lab pasi]]
+
+    :::rezolvat Exemplu rezolvat: alege verbul
+    *The brain (need / needs) healthy food.*
+    - Subiectul este **the brain**: un singur creier → **singular**.
+    - La present simple, singularul primește **-s**: *needs*.
+    - Răspuns: ***The brain needs healthy food.***
+    :::
+
+    :::randul Rândul tău: alege verbul
+    Alege forma corectă (*contains* sau *contain*): *Carrots ___ vitamin C.*
+    raspuns: contain
+    indiciu: *Carrots* este plural, deci verbul nu primește -s.
+    rezolvare: ***Carrots contain vitamin C.*** (plural → fără -s)
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Subiect **singular** → verb la singular (**-s** la present simple): *she eats*."
+- "Subiect **plural** → verb la plural (fără -s): *they eat*."
+- "**Nenumărabilele** sunt singular: *sugar tastes, yoghurt is*."
+- "**People, children** = plural; **everyone, nobody** = singular."
+- "Verbul se acordă cu **subiectul**, nu cu substantivul din apropiere."
+greseli:
+- ["Children loves sweets.", "Children **love** sweets."]
+- ["Yoghurt are good.", "Yoghurt **is** good."]
+- ["The box of apples are here.", "The box of apples **is** here."]
+- ["Everyone like music.", "Everyone **likes** music."]
+glosar:
+- [subject, "subiect"]
+- [verb, "verb"]
+- [agreement, "acord"]
+- [singular, "singular"]
+- [plural, "plural"]
+- [uncountable, "nenumărabil"]
+- [everyone, "toată lumea (singular)"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 4, „Subject–verb agreement”. Exemplele sunt rescrise."
+- "[Cambridge Dictionary: Subject-verb agreement](https://dictionary.cambridge.org/grammar/british-grammar/subject-verb-agreement): acordul singular / plural, nenumărabile, pronume nehotărâte."
+linkuri_subsol:
+- [irregular-plurals.html, "Lecția anterioară: Irregular plurals"]
+- [day-in-the-life.html, "Lecția următoare: A day in the life of…"]
+intrebari:
+- {id: "e4i-m1", at: regula, sec: regula, t: mcq, q: "„She ___ a lot of vegetables.”", o: ["eat", "eats", "eating", "eaten"], a: 1, e: "She → -s."}
+- {id: "e4i-m2", at: regula, sec: regula, t: mcq, q: "„Carrots ___ vitamin C.”", o: ["contains", "contain", "containing", "to contain"], a: 1, e: "Plural → fără -s."}
+- {id: "e4i-m3", at: regula, sec: regula, t: tf, q: "„Sugar tastes good.” — nenumărabilul cere verb la singular.", a: true, e: "Sugar = singular."}
+- {id: "e4i-m4", at: capcane, sec: capcane, t: mcq, q: "„The box of apples ___ on the table.”", o: ["is", "are", "be", "am"], a: 0, e: "Subiectul e box."}
+- {id: "e4i-m5", at: capcane, sec: capcane, t: mcq, q: "„Children ___ sweets.”", o: ["loves", "love", "loving", "is loving"], a: 1, e: "Children = plural."}
+- {id: "e4i-m6", at: capcane, sec: capcane, t: tf, q: "„Everyone” cere un verb la plural.", a: false, e: "Everyone = singular: everyone likes."}
+- {id: "e4i-1", at: final, sec: regula, t: mcq, q: "„Some people ___ how the brain works.”", o: ["know", "knows", "knowing", "known"], a: 0, e: "People = plural."}
+- {id: "e4i-2", at: final, sec: regula, t: mcq, q: "„The brain ___ healthy food.”", o: ["need", "needs", "needing", "to need"], a: 1, e: "Singular + -s."}
+- {id: "e4i-3", at: final, sec: regula, t: mcq, q: "„Yoghurt ___ good for your bones.”", o: ["is", "are", "am", "were"], a: 0, e: "Nenumărabil: is."}
+- {id: "e4i-4", at: final, sec: capcane, t: mcq, q: "„Maths ___ my favourite subject.”", o: ["is", "are", "am", "be"], a: 0, e: "Maths = singular."}
+- {id: "e4i-5", at: final, sec: regula, t: tf, q: "„They eats lunch at noon.” este corectă.", a: false, e: "They eat."}
+- {id: "e4i-6", at: final, sec: capcane, t: match, q: "Potrivește subiectul cu verbul.", pairs: [["Sugar", "tastes"], ["Carrots", "contain"], ["Nobody", "knows"], ["The mice", "run"]], e: "Singular -s / plural fără -s."}
+- {id: "e4i-7", at: final, sec: capcane, t: mcq, q: "„The news ___ good.”", o: ["is", "are", "were", "have"], a: 0, e: "News = singular."}
+- {id: "e4i-8", at: final, sec: regula, t: mcq, q: "„Neurons ___ long branches.”", o: ["has", "have", "is", "does"], a: 1, e: "Plural: have."}

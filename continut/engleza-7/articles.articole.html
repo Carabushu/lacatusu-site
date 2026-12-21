@@ -1,0 +1,34 @@
+<div class="lab" id="lab-ar">
+<h3>Laborator: a, an, the sau fără articol</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: întoarce cartonașele</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div data-mod="ex"><div class="carti" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px"></div><div class="out" aria-live="polite">Atinge un cartonaș: vezi traducerea și regula.</div></div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../engleza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-ar');
+// [engleză, română / regula, notă, cutia (opțional)]
+const W = [["an apple", "un măr", "Sunet de vocală: an."], ["a banana", "o banană", "Consoană: a."], ["an hour", "o oră", "H mut: an."], ["a university", "o universitate", "Începe cu /j/: a."], ["the sun", "soarele", "Unic: the."], ["sugar", "zahăr", "Nenumărabil: fără a / an."], ["a glass of water", "un pahar cu apă", "Unitate pentru un nenumărabil."], ["homework", "teme", "Nenumărabil: fără plural."], ["advice", "sfaturi", "A piece of advice."]];
+const CAT = [];
+const Q0 = [{"q": "___ banana is a fruit.", "o": ["A", "An", "The", "–"], "a": 0, "e": "Banana: consoană → a."}, {"q": "I eat ___ apple every day.", "o": ["a", "an", "the", "–"], "a": 1, "e": "Apple: vocală → an."}, {"q": "___ sugar is bad for your teeth. (în general)", "o": ["The", "A", "–", "An"], "a": 2, "e": "Nenumărabil, în general: –."}, {"q": "___ moon goes round the Earth.", "o": ["A", "An", "The", "–"], "a": 2, "e": "Unic: the."}, {"q": "She is ___ honest person.", "o": ["a", "an", "the", "–"], "a": 1, "e": "Honest: h mut → an."}, {"q": "___ children love sweets. (în general)", "o": ["The", "A", "–", "An"], "a": 2, "e": "Plural, în general: –."}, {"q": "The best drink is ___ water.", "o": ["a", "an", "the", "–"], "a": 3, "e": "Nenumărabil, în general: –."}, {"q": "Can I have ___ glass of water?", "o": ["a", "an", "the", "–"], "a": 0, "e": "A glass."}, {"q": "This is ___ useful book.", "o": ["a", "an", "the", "–"], "a": 0, "e": "Useful începe cu /j/: a."}, {"q": "What time is ___ lesson?", "o": ["a", "an", "the", "–"], "a": 2, "e": "Lecția știută: the."}];
+const carti = lab.querySelector('.carti'), out = lab.querySelector('.out');
+carti.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false" style="min-height:56px" lang="en">${EN.esc(w[0])}</button>`).join('');
+carti.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k], intors = b.getAttribute('aria-pressed') !== 'true';
+  b.setAttribute('aria-pressed', intors); b.textContent = intors ? w[1] : w[0]; if (intors) b.removeAttribute('lang'); else b.setAttribute('lang', 'en');
+  EN.spune(w[0]); out.innerHTML = `<i>${EN.esc(w[0])}</i> = <b>${EN.esc(w[1])}</b>${w[2] ? '. ' + w[2] : ''}`; });
+const sort = () => {
+  if (!CAT.length) return;
+  const ord = EN.amesteca(W.map((w, k) => k).filter(k => W[k][3] !== undefined)).slice(0, 12), cuv = lab.querySelector('.cuv'), o2 = lab.querySelector('.out2'), cut = lab.querySelector('.cutii');
+  let i = 0, scor = 0, gres = false;
+  cut.innerHTML = CAT.map((c, j) => `<div data-c="${j}" style="border:2px dashed var(--line,#ccc);border-radius:10px;padding:6px;min-height:60px"><b>${EN.esc(c)}</b><br></div>`).join('');
+  const arata = () => { cuv.textContent = i < ord.length ? W[ord[i]][0] : '✔'; if (i < ord.length) EN.spune(W[ord[i]][0]); else o2.innerHTML = `<b>Gata: ${scor} din ${ord.length} din prima încercare.</b> <button class="iar">Încă o dată</button>`, o2.querySelector('.iar').onclick = sort; };
+  lab.querySelectorAll('.cut button').forEach(b => b.onclick = () => { if (i >= ord.length) return; const w = W[ord[i]];
+    if (+b.dataset.c === w[3]) { if (!gres) scor++; gres = false; cut.querySelector(`[data-c="${w[3]}"]`).insertAdjacentHTML('beforeend', `<span lang="en" style="display:inline-block;margin:2px 4px">${EN.esc(w[0])}</span>`); o2.innerHTML = `<span style="color:var(--good)">✔</span> <i>${EN.esc(w[0])}</i>${w[2] ? ': ' + w[2] : ''}`; i++; arata(); }
+    else { gres = true; o2.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> ${'Gândește-te la regulă și încearcă din nou.'}`; } });
+  o2.textContent = 'În ce cutie intră?'; arata();
+};
+const Q = Q0.length ? Q0 : W.map((w, k) => { const alt = EN.amesteca(W.filter((x, j) => j !== k && x[1] !== w[1])).slice(0, 2).map(x => x[1]); const o = EN.amesteca([w[1], ...alt]); return {q: `<i lang="en">${EN.esc(w[0])}</i> înseamnă…`, o, a: o.indexOf(w[1]), e: `<i lang="en">${EN.esc(w[0])}</i> = ${EN.esc(w[1])}.${w[2] ? ' ' + w[2] : ''}`, spune: w[0]}; });
+EN.moduri(lab, {sort, joc: () => EN.provocare(lab.querySelector('.joc'), Q, {n: 10})});
+}
+</script>

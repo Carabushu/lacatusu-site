@@ -1,0 +1,158 @@
+slug: tinkering-school
+titlu: "Reading: An education like no other"
+eticheta: "Limba engleză · Unitatea 4 · Lecția 1 din 12"
+intrebare: "Ai lăsa niște copii să construiască o montagne russe cu unelte adevărate?"
+intro: "Despre Tinkering School, o școală de vară unde copiii învață construind: ce fac acolo, de ce nu se rănește nimeni grav și cum se răspunde la întrebările A, B, C de la test. Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 25 de minute
+descriere: "Reading în engleză pentru clasa a VII-a: textul „An education like no other” despre Tinkering School și Brightworks, vocabular (tool, safety, teamwork, achieve) și cum alegi răspunsul A, B sau C, cu pronunție."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un ciocan, o șurubelniță și un copil care construiește un pod de lemn"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="70" y="250" width="260" height="14" rx="3" fill="#8a5a2b"/><rect x="90" y="264" width="14" height="70" fill="#6b4220"/><rect x="296" y="264" width="14" height="70" fill="#6b4220"/><path d="M104 250q96-70 192 0" stroke="#c1121f" stroke-width="8" fill="none"/><g transform="translate(150 80) rotate(-25)"><rect x="-6" y="0" width="12" height="90" rx="3" fill="#8a5a2b"/><rect x="-34" y="-22" width="68" height="30" rx="5" fill="#5b6570"/></g><g transform="translate(270 100) rotate(30)"><rect x="-5" y="0" width="10" height="70" rx="3" fill="#d89a1d"/><rect x="-3" y="60" width="6" height="52" fill="#9aa4ae"/></g><circle cx="200" cy="205" r="22" fill="#f0b27a"/><path d="M178 198q22-30 44 0z" fill="#e0a030"/></svg>
+ghiceste:
+  intrebare: "La Tinkering School, copiii primesc ciocane, cuțite și burghie electrice adevărate. Ce crezi că se întâmplă cu siguranța lor?"
+  variante: "a) se rănesc grav în fiecare vară · b) nimeni nu s-a rănit grav, pentru că respectă reguli stricte · c) folosesc doar unelte de plastic"
+  raspuns: |
+    **b)** Unele copii s-au tăiat sau s-au lovit la degete, dar *nobody has ever suffered a serious injury*: există reguli stricte (*health and safety regulations*), iar copiii învață mai întâi să folosească uneltele.
+sectiuni:
+- id: scoala
+  titlu: "What is Tinkering School?"
+  toc: Școala
+  md: |
+    *Tinkering School* este un program de vară pentru copii, început în **2005** de **Gever Tulley**, un *computer scientist* din California. Ideea: copiii învață lucruri importante pentru viață **construind împreună**.
+
+    :::cards
+    **the idea** *children learn important skills for life by building things together* (copiii învață deprinderi pentru viață construind împreună)
+    **the materials** *wood, metal or plastic* (lemn, metal, plastic)
+    **the tools** *knives, hammers, screwdrivers, power drills* (cuțite, ciocane, șurubelnițe, burghie electrice)
+    **the results** *a rollercoaster, a rope bridge made of plastic shopping bags, tree houses, wooden motorbikes, boats*
+    :::
+
+    Observă timpul verbelor din text: *Children **have made** fantastic things **since** the school started.* Este **present perfect**, pe care îl înveți în lecția următoare.
+
+    :::test
+    Manualul spune că școala a început în **2005**; la test răspunzi cu acest an. Enciclopediile mai dau și **2004** pentru primele ateliere, deci dacă vezi alt an pe internet, nu e neapărat o greșeală.
+    ---
+    Faptul sigur: Gever Tulley a fondat Tinkering School în California și a devenit cunoscut pentru ideea că „copiii pot învăța din lucruri considerate periculoase”, dar făcute cu pregătire și supraveghere.
+    :::
+
+    [[lab cuvinte]]
+
+    [[mini]]
+- id: siguranta
+  titlu: "Safety first"
+  toc: Siguranța
+  md: |
+    Cuțitele și burghiele par periculoase. Textul explică de ce totuși **nimeni nu a suferit vreodată o rană gravă** (*a serious injury*):
+
+    - există **strict health and safety regulations** (reguli stricte de sănătate și siguranță);
+    - copiii **învață mai întâi** cum se folosește fiecare unealtă în siguranță;
+    - **poartă mereu** îmbrăcămintea și protecția potrivită (*the right clothing and protection*).
+
+    Se întâmplă totuși lucruri mici: unii copii *have cut themselves* cu cuțitul sau *have hurt their fingers* cu ciocanul. Observă diferența dintre *some children have cut themselves* (unii s-au tăiat) și *nobody has ever suffered…* (nimeni n-a suferit vreodată): textul **nu spune** că nu s-a întâmplat nimic, ci că nu s-a întâmplat nimic **grav**.
+
+    :::ro În România
+    Și la noi copiii învață prin construit: în multe școli există ateliere de robotică și tehnologie, unde unelte precum fierăstrăul sau letconul se folosesc doar cu echipament de protecție (ochelari, mănuși) și cu un adult alături, exact ideea textului.
+    :::
+
+    [[mini]]
+- id: brightworks
+  titlu: "From summer school to Brightworks"
+  toc: Brightworks
+  md: |
+    Ideile au mers bine, deci în **2011** Gever Tulley și un coleg au creat o școală „adevărată”, **Brightworks**, în **San Francisco**. Textul o descrie ca pe o școală foarte mică (20 de elevi, între 6 și 13 ani), cu aceleași principii.
+
+    O elevă de 12 ani, **Tina Cooper**, spune că de când a început (*since last October*) n-a stat niciodată într-o clasă „normală”, cu profesor în fața tablei, dar a fost *a very exciting experience*: *there hasn't been one single moment when I found it boring*. Înainte, se plictisea des (*Before, I was bored quite often*).
+
+    Observă: *She **has been** a student at the school **since** last October* (încă este elevă) față de *Before, **I was** bored* (în trecut, terminat).
+
+    :::test
+    Manualul dă **20** de elevi la Brightworks; la test folosești numărul din text. Școala însăși spune că a deschis în 2011 într-un depozit gol din San Francisco, cu **19** elevi, deci numărul real se schimbă de la an la an: nu e o contrazicere.
+    ---
+    Brightworks este o școală privată reală, fondată de Gever Tulley; se află și azi în San Francisco.
+    :::
+
+    [[mini]]
+- id: intrebari
+  titlu: "Cum răspunzi la întrebările A, B, C"
+  toc: Test A, B, C
+  md: |
+    La test primești un text și întrebări cu **trei variante**. Metoda sigură:
+
+    1. citește **întrebarea** înaintea textului;
+    2. găsește în text propoziția care răspunde;
+    3. elimină variantele care spun **mai mult sau altceva** decât textul (cuvinte ca *too, only, always, never* sunt capcane).
+
+    :::rezolvat Exemplu rezolvat: ce spune textul despre siguranță?
+    Întrebare: *What does the text say about safety at the school?* **A** The school is too dangerous for kids. **B** Children have never hurt themselves badly. **C** No child has ever had an accident.
+    - Caută în text cuvântul *injury* / *hurt*: „some children have cut themselves … but nobody has ever suffered a serious injury”.
+    - **A** spune că școala e *too dangerous*: textul spune contrariul (reguli stricte).
+    - **C** spune *no child has ever had an accident*, dar textul recunoaște tăieturi și degete lovite: e prea tare.
+    - **B** *have never hurt themselves badly* se potrivește cu *no serious injury*. Răspuns: **B**.
+    :::
+
+    :::randul Rândul tău: citește și răspunde
+    Textul spune: *In 2011, Gever Tulley and a colleague decided to create a ‘real’ school, called Brightworks.* În ce an a fost creată școala Brightworks?
+    raspuns: 2011
+    indiciu: Caută anul din propoziția *decided to create a ‘real’ school*.
+    rezolvare: **2011**: Gever Tulley și un coleg au creat școala Brightworks în San Francisco.
+    :::
+
+    [[mini]]
+- id: valori
+  titlu: "Values: Learning for life"
+  toc: Valori
+  md: |
+    Manualul te întreabă ce crezi că învață un copil acolo. Lista de la *Learning for life*, în cuvintele tale:
+
+    :::cards
+    **teamwork** *Teamwork is important to achieve things in life.* (munca în echipă te ajută să reușești)
+    **being careful** *When you use a tool, you must be careful.* (când folosești o unealtă, ești atent)
+    **learning from mistakes** *Mistakes are important. We learn from them.* (greșelile sunt importante, înveți din ele)
+    **being friendly** *It is important to be friendly and help others.* (să fii prietenos și să-i ajuți pe alții)
+    :::
+
+    Care nu se potrivește? *It is very important in life to eat healthy food* e adevărat în general, dar **textul despre Tinkering School nu vorbește despre mâncare**. La test se alege ce reiese **din text**, nu ce e adevărat în general.
+
+    Pentru discuție (speaking) poți folosi: *I think they learn … The text says … I agree with you. / I don't agree because …*
+
+    [[mini]]
+pe_scurt:
+- "**Tinkering School** a fost început în **2005** de **Gever Tulley**, în California; copiii **construiesc** lucruri împreună."
+- "Copiii primesc **unelte adevărate**, dar există **reguli stricte de siguranță** (*health and safety regulations*)."
+- "**Brightworks** a fost creată în **2011**, în **San Francisco**."
+- "La întrebările A, B, C: cauți propoziția din text și **elimini** variantele prea tari (*always, never, too*)."
+- "Valori: **teamwork**, **being careful**, **learning from mistakes**."
+greseli:
+- ["Nimeni nu s-a rănit niciodată.", "Nimeni nu s-a rănit **grav** (unii s-au tăiat sau s-au lovit la degete)."]
+- ["Brightworks a început în 2005.", "Tinkering School: 2005; **Brightworks: 2011**."]
+- ["Alegi varianta care e adevărată în general.", "Alegi varianta care **reiese din text**."]
+glosar:
+- [tool, "unealtă, ustensilă"]
+- [safety, "siguranță"]
+- [teamwork, "muncă în echipă"]
+- [achieve, "a reuși, a realiza ceva"]
+- [encourage, "a încuraja"]
+- [injury, "rană, vătămare"]
+- [strict, "strict, sever"]
+- [boring, "plictisitor"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 4, „Reading: An education like no other” și „Values: Learning for life”. Textul din lecție este rescris."
+- "[Tinkering School](https://en.wikipedia.org/wiki/Tinkering_School) (Wikipedia): Gever Tulley, informatician din California, a fondat programul în 2005 (unele surse dau 2004)."
+- "[Brightworks, povestea școlii](https://www.sfbrightworks.org/our-story): școala a deschis în 2011, în San Francisco, într-un depozit, cu 19 elevi; fondator: Gever Tulley."
+linkuri_subsol:
+- [for-since.html, "Lecția următoare: Present perfect cu for și since"]
+intrebari:
+- {id: "e4a-m1", at: scoala, sec: scoala, t: mcq, q: "Cine a început Tinkering School?", o: ["un profesor din Londra", "Gever Tulley, informatician din California", "un grup de elevi", "o firmă de unelte"], a: 1, e: "Gever Tulley, în 2005."}
+- {id: "e4a-m2", at: scoala, sec: scoala, t: tf, q: "La Tinkering School copiii învață construind lucruri împreună.", a: true, e: "Ideea: învățăm deprinderi pentru viață construind împreună."}
+- {id: "e4a-m3", at: siguranta, sec: siguranta, t: mcq, q: "De ce nu s-a rănit nimeni grav?", o: ["Folosesc doar jucării.", "Există reguli stricte și copiii poartă protecție.", "Profesorii fac toată munca.", "Nu folosesc unelte."], a: 1, e: "Reguli stricte de siguranță și echipament potrivit."}
+- {id: "e4a-m4", at: siguranta, sec: siguranta, t: tf, q: "Textul spune că niciun copil nu s-a tăiat vreodată.", a: false, e: "Unii copii s-au tăiat cu cuțitul; nimeni nu a suferit o rană gravă."}
+- {id: "e4a-m5", at: brightworks, sec: brightworks, t: num, q: "În ce an a fost creată școala Brightworks?", a: 2011, e: "În 2011, în San Francisco."}
+- {id: "e4a-m6", at: intrebari, sec: intrebari, t: mcq, q: "Care cuvinte din variante sunt capcane la întrebările A, B, C?", o: ["always, never, too", "the, a, an", "and, or", "in, on, at"], a: 0, e: "Cuvintele foarte tari spun adesea mai mult decât textul."}
+- {id: "e4a-m7", at: valori, sec: valori, t: mcq, q: "Care valoare NU apare în discuția despre Tinkering School?", o: ["teamwork", "being careful", "eating healthy food", "learning from mistakes"], a: 2, e: "Textul nu vorbește despre mâncare."}
+- {id: "e4a-1", at: final, sec: scoala, t: mcq, q: "Ce face Gever Tulley în text?", o: ["Descrie o școală de vară începută în 2005.", "Vorbește despre sistemul școlar american.", "Vinde unelte copiilor.", "Povestește despre vacanța lui."], a: 0, e: "Textul descrie Tinkering School."}
+- {id: "e4a-2", at: final, sec: siguranta, t: mcq, q: "„Nobody has ever suffered a serious injury.” înseamnă că…", o: ["nimeni nu s-a rănit grav niciodată", "toți s-au rănit grav", "nimeni nu s-a rănit deloc", "doar profesorii s-au rănit"], a: 0, e: "Serious injury = rană gravă; ever = vreodată."}
+- {id: "e4a-3", at: final, sec: brightworks, t: tf, q: "Tina Cooper a stat de la început într-o clasă normală, cu profesor.", a: false, e: "Ea spune că nu a stat niciodată într-o clasă „normală”."}
+- {id: "e4a-4", at: final, sec: brightworks, t: tf, q: "Brightworks se află în San Francisco.", a: true, e: "Școala a fost creată în San Francisco, în 2011."}
+- {id: "e4a-5", at: final, sec: scoala, t: match, q: "Potrivește cuvântul cu traducerea.", pairs: [["tool", "unealtă"], ["safety", "siguranță"], ["teamwork", "muncă în echipă"], ["boring", "plictisitor"]], e: "Cuvinte din lecție."}
+- {id: "e4a-6", at: final, sec: intrebari, t: mcq, q: "Prima întrebare Tulley ar spune într-o prezentare pentru părinți: „Kids can learn a lot by doing things in teams. We give them materials and tools.” Ce arată?", o: ["ideea școlii: învățare prin lucru în echipă", "o promisiune că vor construi o motocicletă", "un echilibru între ce le place și ce trebuie", "o reclamă la unelte"], a: 0, e: "Varianta C din manual: învățare prin echipă, materiale și unelte."}
+- {id: "e4a-7", at: final, sec: valori, t: tf, q: "La test alegi răspunsul care reiese din text, nu orice afirmație adevărată în general.", a: true, e: "Răspunsul trebuie susținut de text."}
+- {id: "e4a-8", at: final, sec: siguranta, t: mcq, q: "„They must wear the right clothing and protection.” Cine?", o: ["the children", "the teachers only", "the visitors only", "nobody"], a: 0, e: "They = copiii."}

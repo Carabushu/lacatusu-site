@@ -1,0 +1,140 @@
+slug: articles
+titlu: "Grammar: Countable and uncountable nouns; a, an, the or no article"
+eticheta: "Limba engleză · Unitatea 4 · Lecția 7 din 12"
+intrebare: "De ce zici „an apple”, dar „sugar” fără nimic, și când intervine „the”?"
+intro: "Substantivele **numărabile** (*a banana, two bananas*) și **nenumărabile** (*sugar, water*) și alegerea dintre **a / an**, **the** și **fără articol**. Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 25 de minute
+descriere: "Substantive numărabile și nenumărabile în engleză, clasa a VII-a: a, an, the sau fără articol, cu reguli, exemple (sugar, water, banana, juice) și exerciții cu pronunție."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un coș cu fructe numărabile, o carafă cu apă și un morman de zahăr"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M60 230h130l-12 100H72z" fill="#c68642"/><g><circle cx="90" cy="210" r="24" fill="#e74c3c"/><circle cx="140" cy="205" r="24" fill="#f1c40f"/><circle cx="115" cy="180" r="24" fill="#e67e22"/></g><path d="M250 120h70l-8 40q16 10 16 40v100h-86V200q0-30 16-40z" fill="#9fd3f0" stroke="#0b4f8a" stroke-width="6"/><path d="M240 250q30-14 70 0v50h-70z" fill="#5dade2"/><path d="M230 345q40-70 80 0z" fill="#fff" stroke="#999" stroke-width="3"/></svg>
+ghiceste:
+  intrebare: "Care propoziție e corectă?"
+  variante: "a) I like the sugar in general. · b) I like sugar. · c) I like a sugar."
+  raspuns: |
+    **b)** Când vorbești **în general** despre ceva **nenumărabil** (*sugar*) sau despre un plural (*bananas*), **nu pui articol**: *Sugar tastes good. Bananas are sweet.* *The sugar* ar însemna un anumit zahăr, deja știut.
+sectiuni:
+- id: numarabil
+  titlu: "Countable sau uncountable?"
+  toc: Numărabile
+  md: |
+    - **Countable** (numărabile): poți număra (*one banana, two bananas*); au **plural** și pot avea **a / an**.
+    - **Uncountable** (nenumărabile): nu le numeri (*sugar, water, juice*); **nu au plural** și nu primesc *a / an*. Pentru cantitate folosești *some* sau o unitate: *a glass of water, a spoonful of sugar, a piece of advice*.
+
+    | Countable | Uncountable |
+    |---|---|
+    | *a banana, two bananas* | *sugar, water, milk, rice, bread* |
+    | *a carrot, carrots* | *advice, information, homework* |
+    | *a bean, beans* | *chocolate, music, weather* |
+
+    Unele cuvinte sunt **ambele**, cu sens puțin diferit: *a coffee* (o ceașcă de cafea) față de *coffee* (cafeaua ca substanță); *a cake* față de *cake*. La test întâi verifică dacă propoziția vorbește despre **un obiect** sau despre **substanță, în general**.
+
+    Verbul după un nenumărabil e la **singular**: *Sugar **tastes** good. Water **is** essential.*
+
+    :::sortare Numărabil sau nenumărabil?
+    nota: Dacă poți spune „two ___s”, e numărabil.
+    cutii: countable | uncountable
+    - banana | 1 | Two bananas.
+    - carrot | 1 | Three carrots.
+    - bean | 1 | Beans: poți număra boabele.
+    - nut | 1 | Two nuts.
+    - egg | 1 | Six eggs.
+    - sugar | 2 | Nu spui two sugars (în sens de substanță).
+    - water | 2 | A glass of water, nu two waters.
+    - milk | 2 | A glass of milk.
+    - rice | 2 | Rice: un bob = a grain of rice.
+    - advice | 2 | A piece of advice.
+    - homework | 2 | Homework: fără plural.
+    - chocolate | 2 | Chocolate ca substanță.
+    :::
+
+    [[mini]]
+- id: articole
+  titlu: "A, an, the sau fără articol"
+  toc: Articolele
+  md: |
+    :::cards
+    **a / an** + substantiv numărabil **singular**, când ascultătorul **nu știe exact care**: *You can have **an** apple or **a** banana.*
+    **the** + orice substantiv când **se știe despre care e vorba**: *The apple I'm eating is from our garden.*
+    **fără articol (–)** + **plural** sau **nenumărabil**, vorbind **în general**: *Bananas are sweeter than apples. Chocolate isn't good for you.*
+    :::
+
+    **A sau an?** Contează **sunetul**, nu litera: *an apple, an hour* (h mut), *a university* (începe cu /j/), *a European*.
+
+    Exemplu din articolul din manual: *Sugar tastes good* (în general, fără articol), dar *the sugar from sweets can create problems* (zahărul **din dulciuri**, adică unul anume).
+
+    :::test
+    La test completezi articolele după regulile de mai sus: de exemplu *The best drink for your brain is **water*** (în general: fără articol); *Water is **an** essential nutrient* (singular numărabil: *a nutrient*, apoi *an* înaintea unei vocale).
+    ---
+    Manualul amintește sfatul „drink eight glasses of water a day”. Un studiu publicat în 2022 în revista *Science*, pe peste 5 600 de oameni din 26 de țări, arată că nevoia de apă diferă mult de la om la om (de exemplu după cât te miști) și că regula celor opt pahare nu se bazează pe știință. Mare parte din apă vine și din mâncare.
+    :::
+
+    :::ro Articolul în română și în engleză
+    Româna pune articolul la **sfârșitul** cuvântului (*băiatul, o carte*) și îl folosește și în general: „**Zahărul** nu e sănătos”. Engleza pune articolul **în față** și, în general, **nu** îl pune: *Sugar isn't healthy.* Asta e capcana cea mai frecventă.
+    :::
+
+    [[lab articole]]
+
+    [[mini]]
+- id: exercitiu
+  titlu: "Exersează"
+  toc: Exersează
+  md: |
+    :::rezolvat Exemplu rezolvat: a, an, the sau –
+    Completează: *___ orange juice and ___ apple juice are very popular.*
+    - *Orange juice* este **nenumărabil**, iar propoziția vorbește **în general**: **–** (fără articol).
+    - *Apple juice* la fel: **–**.
+    - Cu un numărabil singular ai pune *an orange* (vocală → *an*).
+    - Răspuns: ***– / –*** („Orange juice and apple juice are very popular.”).
+    :::
+
+    :::randul Rândul tău: a sau an?
+    Completează: *I eat ___ apple every day.*
+    raspuns: an
+    indiciu: *Apple* începe cu un sunet de vocală.
+    rezolvare: ***an*** apple: sunet vocalic /æ/.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Countable** = poți număra (*one banana, two bananas*); **uncountable** = nu poți (*sugar, water*), nu au plural și nu primesc a / an."
+- "**A / an** + numărabil singular, când nu se știe care; **an** înaintea sunetului de vocală."
+- "**The** când se știe despre care e vorba."
+- "**Fără articol** + plural sau nenumărabil, **în general** (*Bananas are sweet. Sugar tastes good.*)."
+- "Verbul după un nenumărabil: **singular** (*sugar tastes*)."
+greseli:
+- ["a sugar, an advice", "**sugar**, **advice** (nenumărabile: fără a / an)"]
+- ["The sugar is not good for you. (în general)", "**Sugar** isn't good for you."]
+- ["a apple, a hour", "**an** apple, **an** hour"]
+- ["two waters", "two **glasses of water**"]
+glosar:
+- [countable noun, "substantiv numărabil"]
+- [uncountable noun, "substantiv nenumărabil"]
+- [article, "articol (a, an, the)"]
+- [plural, "plural"]
+- [singular, "singular"]
+- [in general, "în general"]
+- [sugar, "zahăr"]
+- [water, "apă"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 4, „Grammar: Countable and uncountable nouns; a, an, the or no article (review)”. Exemplele sunt rescrise."
+- "[Cambridge Dictionary: Countable and uncountable nouns](https://dictionary.cambridge.org/grammar/british-grammar/countable-and-uncountable-nouns): regulile numărabile / nenumărabile."
+- "[Cum se aleg a, an și the](https://dictionary.cambridge.org/grammar/british-grammar/a-an-and-the): regulile pentru articole."
+- "[Rezumat ScienceDaily despre studiul din Science, 2022](https://www.sciencedaily.com/releases/2022/11/221125132035.htm): peste 5 600 de oameni din 26 de țări; nevoia de apă variază între 1 și 6 litri pe zi, iar regula celor opt pahare nu se sprijină pe știință."
+linkuri_subsol:
+- [verbs-thinking.html, "Lecția anterioară: Verbs about thinking"]
+- [irregular-plurals.html, "Lecția următoare: Irregular plurals"]
+intrebari:
+- {id: "e4g-m1", at: numarabil, sec: numarabil, t: mcq, q: "Care e numărabil?", o: ["sugar", "banana", "water", "advice"], a: 1, e: "A banana, two bananas."}
+- {id: "e4g-m2", at: numarabil, sec: numarabil, t: tf, q: "Substantivele nenumărabile au plural.", a: false, e: "Nu au plural."}
+- {id: "e4g-m3", at: articole, sec: articole, t: mcq, q: "„I'd like ___ apple.”", o: ["a", "an", "the", "–"], a: 1, e: "Apple începe cu vocală: an."}
+- {id: "e4g-m4", at: articole, sec: articole, t: mcq, q: "„___ chocolate isn't good for you.” (în general)", o: ["A", "The", "–", "An"], a: 2, e: "În general: fără articol."}
+- {id: "e4g-m5", at: exercitiu, sec: exercitiu, t: mcq, q: "Cuvântul „hour” cere…", o: ["a", "an", "the only", "–"], a: 1, e: "H mut: an hour."}
+- {id: "e4g-m6", at: exercitiu, sec: exercitiu, t: mcq, q: "„___ best drink for your brain is water.”", o: ["A", "An", "The", "–"], a: 2, e: "Superlativ: the best."}
+- {id: "e4g-1", at: final, sec: numarabil, t: match, q: "Potrivește cuvântul cu tipul lui.", pairs: [["carrot", "countable"], ["sugar", "uncountable"], ["bean", "countable"], ["advice", "uncountable"]], e: "Numărabil = îl numeri."}
+- {id: "e4g-2", at: final, sec: articole, t: mcq, q: "„The apple I'm eating is from our garden.” De ce „the”?", o: ["Se știe exact care măr.", "Merele sunt plural.", "E nenumărabil.", "E o greșeală."], a: 0, e: "Se știe care."}
+- {id: "e4g-3", at: final, sec: articole, t: tf, q: "„Sugar tastes good.” Verbul „tastes” e la singular.", a: true, e: "Nenumărabil → singular."}
+- {id: "e4g-4", at: final, sec: articole, t: mcq, q: "„___ bananas are sweeter than apples.” (în general)", o: ["A", "The", "–", "An"], a: 2, e: "Plural, în general: fără articol."}
+- {id: "e4g-5", at: final, sec: numarabil, t: mcq, q: "Cum ceri apă pentru cineva?", o: ["a glass of water", "two waters of glass", "a waters", "water glasses two"], a: 0, e: "A glass of water."}
+- {id: "e4g-6", at: final, sec: articole, t: tf, q: "Studiul din 2022 a arătat că toți oamenii au nevoie de exact opt pahare de apă pe zi.", a: false, e: "Nevoia diferă mult; regula celor opt pahare nu se sprijină pe știință."}
+- {id: "e4g-7", at: final, sec: numarabil, t: mcq, q: "Care propoziție e corectă?", o: ["She gave me some advice.", "She gave me an advice.", "She gave me advices.", "She gave me a advice."], a: 0, e: "Advice e nenumărabil: fără a / an și fără plural."}
+- {id: "e4g-8", at: final, sec: articole, t: mcq, q: "„___ university” se scrie cu…", o: ["a", "an", "the (obligatoriu)", "–"], a: 0, e: "University începe cu sunetul /j/."}

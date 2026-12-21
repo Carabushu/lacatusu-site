@@ -1,0 +1,29 @@
+<div class="lab pasi" id="anim-fs">
+<h3>Animație: since și for pe o axă a timpului</h3>
+<svg viewBox="0 0 400 340" role="img" aria-label="Axa timpului de la ianuarie până acum, aprilie: since January arată de unde începe acțiunea, for three months arată cât a durat">
+<g font-family="Georgia,serif" font-size="17" fill="currentColor">
+<path d="M30 130h350" stroke="currentColor" stroke-width="3" fill="none"/>
+<g stroke="currentColor" stroke-width="3"><path d="M60 120v20M150 120v20M240 120v20M330 120v20"/></g>
+<text x="60" y="162" text-anchor="middle">Jan</text><text x="150" y="162" text-anchor="middle">Feb</text><text x="240" y="162" text-anchor="middle">Mar</text><text x="330" y="162" text-anchor="middle" font-weight="700">NOW</text>
+<circle data-p="start" cx="60" cy="130" r="9" fill="#c1121f"/>
+<g data-p="since"><path d="M60 92h262" stroke="#0b4f8a" stroke-width="5" fill="none"/><path d="M322 82l14 10-14 10z" fill="#0b4f8a"/><text x="190" y="76" text-anchor="middle" fill="#0b4f8a" font-weight="700">since January</text></g>
+<g data-p="for"><path d="M60 196v14h270v-14" stroke="#1e6b3a" stroke-width="5" fill="none"/><text x="195" y="240" text-anchor="middle" fill="#1e6b3a" font-weight="700">for three months</text></g>
+<text data-p="fraza" x="200" y="300" text-anchor="middle" font-size="18">I have lived here since January.</text>
+<text data-p="fraza2" x="200" y="326" text-anchor="middle" font-size="18">I have lived here for three months.</text>
+</g>
+</svg>
+<p class="src" style="margin-bottom:0">Roșu: momentul în care a început acțiunea. Albastru: since. Verde: for.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+Pasi.porneste(document.getElementById('anim-fs'), {
+  start: {start: {o: 0}, since: {o: 0}, for: {o: 0}, fraza: {o: 0}, fraza2: {o: 0}},
+  pasi: [
+    { titlu: 'Axa timpului', text: 'Acum suntem în <b>aprilie (NOW)</b>. O acțiune a început în trecut și durează încă: asta cere <b>present perfect</b>.' },
+    { titlu: 'Momentul de început', text: 'Acțiunea (locuiești în oraș) a început în <b>ianuarie</b>. Punctul roșu este <b>momentul de început</b>.', fa: {start: {o: 1}} },
+    { titlu: 'Since = de când', text: '<b>Since</b> arată <b>punctul de început</b> și merge până acum: <b>since January</b>.', fa: {since: {o: 1}, fraza: {o: 1}} },
+    { titlu: 'For = cât timp', text: '<b>For</b> măsoară <b>durata</b> între început și acum: din ianuarie până în aprilie sunt <b>three months</b>.', fa: {for: {o: 1}, fraza2: {o: 1}} },
+    { titlu: 'Aceeași acțiune, două feluri', text: 'Cele două propoziții spun același lucru: <b>since</b> + moment, <b>for</b> + durată. Verbul rămâne <b>have lived</b>.' },
+  ]
+});
+</script>
