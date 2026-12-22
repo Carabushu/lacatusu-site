@@ -1,0 +1,51 @@
+<div class="lab" id="lab-metnem">
+<h3>Laborator: metal sau nemetal?</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="metnem-grid" role="group" aria-label="Substanțe simple"></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Metalele conduc curentul electric; nemetalele sunt izolatoare, cu excepția grafitului.</p>
+</div>
+<style>
+#lab-metnem .metnem-grid{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+#lab-metnem .metnem-grid button{min-height:48px;min-width:48px;padding:6px 12px;font-size:1rem;border-radius:12px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;text-align:center}
+#lab-metnem .metnem-grid button[aria-pressed="true"]{border-color:var(--acc,#0b4f8a);background:rgba(11,79,138,.12);font-weight:700}
+#lab-metnem .metnem-grid .em{display:block;font-size:1.5rem;line-height:1.2}
+#lab-metnem .metnem-opt{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+#lab-metnem .metnem-opt button{min-height:44px;padding:6px 12px;border-radius:10px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;font-size:1rem}
+#lab-metnem .out{margin-top:8px}
+</style>
+<script>
+{
+const lab = document.getElementById('lab-metnem'), grid = lab.querySelector('.metnem-grid'), out = lab.querySelector('.out');
+const IT = [["🥈", "Aluminiu", "<b>Metal</b>: conduce curentul, plastic, insolubil în apă, ușor (densitate sub 5 g/cm³)."], ["🟠", "Cupru", "<b>Metal</b>: arămiu, conduce bine căldura și curentul."], ["🥇", "Aur", "<b>Metal nobil</b>: galben, își păstrează luciul, foarte maleabil și ductil."], ["🌡️", "Mercur", "<b>Metal</b> lichid la temperatura camerei; punct de topire −39 °C."], ["🟡", "Sulf", "<b>Nemetal</b>: galben, sfărâmicios, nu conduce curentul, insolubil în apă."], ["🫁", "Oxigen", "<b>Nemetal</b> gazos, incolor."], ["🟣", "Iod", "<b>Nemetal</b> solid, violet."], ["⚫", "Grafit", "Carbon, <b>nemetal</b> care <b>conduce curentul</b>: singura excepție."], ["🟤", "Brom", "<b>Nemetal</b> lichid, brun-roșcat: singurul nemetal lichid."]];
+const Q = [["Care metal e lichid la temperatura camerei?", ["aluminiu", "mercur", "fier", "cupru"], 1, "Mercurul."], ["Care nemetal conduce curentul electric?", ["sulful", "iodul", "grafitul", "oxigenul"], 2, "Excepția: grafitul."], ["Metalele ușoare au densitatea:", ["sub 5 g/cm³", "peste 5 g/cm³", "exact 1 g/cm³", "nu au"], 0, "Litiu, magneziu, aluminiu."], ["Singurul nemetal lichid este:", ["iodul", "bromul", "sulful", "clorul"], 1, "Bromul."], ["Care e metal nobil?", ["sodiul", "aurul", "fierul", "zincul"], 1, "Aurul își păstrează luciul."], ["Metalele se folosesc des sub formă de:", ["aliaje", "gaze", "acizi", "soluții"], 0, "Aliajele au proprietăți mai bune."]];
+let joc = false;
+function esc(s){return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function explora(sel) {
+  grid.innerHTML = IT.map((x, i) => `<button data-i="${i}" aria-pressed="${i === sel}"><span class="em" aria-hidden="true">${x[0]}</span>${esc(x[1])}</button>`).join('');
+  grid.querySelectorAll('[data-i]').forEach(b => b.addEventListener('click', () => { const i = +b.dataset.i; explora(i); out.innerHTML = `<b>${esc(IT[i][1])}.</b> ${IT[i][2]}`; grid.querySelector(`[data-i="${i}"]`).focus(); }));
+  if (sel < 0) out.innerHTML = 'Atinge o substanță simplă și vezi proprietățile ei.';
+}
+let ord = [], k = 0, ok = 0, prima = true;
+function intreaba() {
+  grid.innerHTML = '';
+  if (k >= ord.length) { out.innerHTML = `<b>Gata: ${ok} din ${ord.length} din prima încercare.</b> Apasă din nou „Provocare” pentru altă ordine.`; return; }
+  const q = Q[ord[k]];
+  out.innerHTML = `<b>${k + 1} din ${ord.length}:</b> ${q[0]}<div class="metnem-opt">${q[1].map((o, i) => `<button data-a="${i}">${esc(o)}</button>`).join('')}</div><div class="fb" style="margin-top:8px"></div>`;
+  out.querySelectorAll('[data-a]').forEach(b => b.addEventListener('click', () => {
+    const fb = out.querySelector('.fb');
+    if (+b.dataset.a === q[2]) {
+      if (prima) ok++; prima = true; out.querySelectorAll('[data-a]').forEach(x => x.disabled = true);
+      fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q[3]} <button class="nxt" style="min-height:44px;margin-left:6px">${k + 1 < ord.length ? 'Următoarea ▸' : 'Vezi scorul ▸'}</button>`;
+      fb.querySelector('.nxt').addEventListener('click', () => { k++; intreaba(); }); fb.querySelector('.nxt').focus();
+    } else { prima = false; b.disabled = true; fb.innerHTML = '<span style="color:var(--bad)">✘ Nu încă.</span> Încearcă altă variantă.'; }
+  }));
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  joc = b.dataset.m === 'joc';
+  if (joc) { ord = Q.map((x, i) => i).sort(() => Math.random() - .5).slice(0, 6); k = 0; ok = 0; prima = true; intreaba(); } else explora(-1);
+}));
+explora(-1);
+}
+</script>
