@@ -373,6 +373,197 @@ window.BANK = {
   ],
   "unit": "biologie-7-u5"
  },
+ "bioritmuri": {
+  "title": "Bioritmuri",
+  "subject": "Biologie",
+  "url": "biologie-7/bioritmuri.html",
+  "q": [
+   {
+    "id": "bi-m1",
+    "at": "bioritmuri",
+    "sec": "bioritmuri",
+    "t": "mcq",
+    "q": "Bioritmul care durează 24 de ore este:",
+    "o": [
+     "circadian",
+     "lunar",
+     "anual",
+     "săptămânal"
+    ],
+    "a": 0,
+    "e": "Alternanța somn–veghe."
+   },
+   {
+    "id": "bi-m2",
+    "at": "bioritmuri",
+    "sec": "bioritmuri",
+    "t": "tf",
+    "q": "Bioritmurile sunt determinate genetic și influențate de factorii de mediu.",
+    "a": true,
+    "e": "Așa spune lecția."
+   },
+   {
+    "id": "bi-m3",
+    "at": "sezoane",
+    "sec": "sezoane",
+    "t": "mcq",
+    "q": "Sezonul de trecere de la iarnă la primăvară se numește:",
+    "o": [
+     "prevernal",
+     "estival",
+     "serotinal",
+     "hiemal"
+    ],
+    "a": 0,
+    "e": "Prevernal."
+   },
+   {
+    "id": "bi-m4",
+    "at": "sezoane",
+    "sec": "sezoane",
+    "t": "tf",
+    "q": "Toamna frunzele se îngălbenesc pentru că scade cantitatea de clorofilă.",
+    "a": true,
+    "e": "Lumina e mai puțină."
+   },
+   {
+    "id": "bi-m5",
+    "at": "adaptari",
+    "sec": "adaptari",
+    "t": "mcq",
+    "q": "Migrația verticală a lupilor înseamnă că:",
+    "o": [
+     "coboară iarna la altitudini mai mici",
+     "zboară spre sud",
+     "hibernează",
+     "se îngroapă în mâl"
+    ],
+    "a": 0,
+    "e": "Caută hrană."
+   },
+   {
+    "id": "bi-m6",
+    "at": "adaptari",
+    "sec": "adaptari",
+    "t": "tf",
+    "q": "Păsările și mamiferele sunt homeoterme.",
+    "a": true,
+    "e": "Își mențin constantă temperatura corpului."
+   },
+   {
+    "id": "bi-1",
+    "at": "final",
+    "sec": "bioritmuri",
+    "t": "match",
+    "q": "Potrivește bioritmul cu exemplul.",
+    "pairs": [
+     [
+      "circadian",
+      "somn–veghe"
+     ],
+     [
+      "lunar",
+      "ciclul ovarian"
+     ],
+     [
+      "anual",
+      "migrația păsărilor"
+     ]
+    ],
+    "e": "După durata ciclului."
+   },
+   {
+    "id": "bi-2",
+    "at": "final",
+    "sec": "bioritmuri",
+    "t": "tf",
+    "q": "Ciclurile de 23, 28 și 33 de zile („biorhythm”) sunt confirmate științific.",
+    "a": false,
+    "e": "Studiile controlate nu le-au confirmat."
+   },
+   {
+    "id": "bi-3",
+    "at": "final",
+    "sec": "sezoane",
+    "t": "mcq",
+    "q": "Câte sezoane are anul în zonele temperate, după manual?",
+    "o": [
+     "două",
+     "patru",
+     "șase",
+     "opt"
+    ],
+    "a": 2,
+    "e": "Hiemal, prevernal, vernal, estival, serotinal, autumnal (patru anotimpuri)."
+   },
+   {
+    "id": "bi-4",
+    "at": "final",
+    "sec": "sezoane",
+    "t": "mcq",
+    "q": "Căderea frunzelor toamna este o adaptare la:",
+    "o": [
+     "scăderea cantității de lumină",
+     "creșterea temperaturii",
+     "lipsa apei din sol",
+     "vânt"
+    ],
+    "a": 0,
+    "e": "Fotosinteza se reduce."
+   },
+   {
+    "id": "bi-5",
+    "at": "final",
+    "sec": "adaptari",
+    "t": "mcq",
+    "q": "Care animal intră în letargie (somn de iarnă)?",
+    "o": [
+     "ursul",
+     "ariciul",
+     "liliacul",
+     "cocorul"
+    ],
+    "a": 0,
+    "e": "Își face rezerve de grăsime și se trezește din când în când."
+   },
+   {
+    "id": "bi-6",
+    "at": "final",
+    "sec": "adaptari",
+    "t": "tf",
+    "q": "Estivația este somnul de vară al unor animale din zone tropicale secetoase.",
+    "a": true,
+    "e": "Durează 2–5 luni."
+   },
+   {
+    "id": "bi-7",
+    "at": "final",
+    "sec": "adaptari",
+    "t": "match",
+    "q": "Potrivește animalul cu adaptarea.",
+    "pairs": [
+     [
+      "barza",
+      "migrație orizontală"
+     ],
+     [
+      "lupul",
+      "migrație verticală"
+     ],
+     [
+      "ariciul",
+      "hibernare"
+     ],
+     [
+      "ursul",
+      "letargie"
+     ]
+    ],
+    "e": "Adaptări la iarnă."
+   }
+  ],
+  "unit": "biologie-7-u7"
+ },
  "encefalul": {
   "title": "Encefalul",
   "subject": "Biologie",
@@ -607,6 +798,201 @@ window.BANK = {
    }
   ],
   "unit": "biologie-7-u2"
+ },
+ "feedback-termoreglare": {
+  "title": "Feedback. Termoreglare",
+  "subject": "Biologie",
+  "url": "biologie-7/feedback-termoreglare.html",
+  "q": [
+   {
+    "id": "fbt-m1",
+    "at": "autoreglare",
+    "sec": "autoreglare",
+    "t": "mcq",
+    "q": "Menținerea parametrilor între o limită minimă și una maximă se numește:",
+    "o": [
+     "homeostazie",
+     "metamorfoză",
+     "migrație",
+     "nidație"
+    ],
+    "a": 0,
+    "e": "Rezultă din mecanismele de autoreglare."
+   },
+   {
+    "id": "fbt-m2",
+    "at": "autoreglare",
+    "sec": "autoreglare",
+    "t": "tf",
+    "q": "Mecanismele de autoreglare sunt conexiunea directă și conexiunea inversă.",
+    "a": true,
+    "e": "Reglarea poate fi nervoasă sau endocrină."
+   },
+   {
+    "id": "fbt-m3",
+    "at": "termoreglare",
+    "sec": "termoreglare",
+    "t": "mcq",
+    "q": "La frig, vasele de sânge din piele:",
+    "o": [
+     "se îngustează",
+     "se dilată",
+     "dispar",
+     "nu se modifică"
+    ],
+    "a": 0,
+    "e": "Vasoconstricție."
+   },
+   {
+    "id": "fbt-m4",
+    "at": "termoreglare",
+    "sec": "termoreglare",
+    "t": "tf",
+    "q": "Frisonul produce căldură.",
+    "a": true,
+    "e": "Contracții ale mușchilor scheletici."
+   },
+   {
+    "id": "fbt-m5",
+    "at": "feedback",
+    "sec": "feedback",
+    "t": "mcq",
+    "q": "Feedbackul negativ:",
+    "o": [
+     "scade valoarea parametrului",
+     "crește valoarea parametrului",
+     "oprește reglarea",
+     "apare doar la naștere"
+    ],
+    "a": 0,
+    "e": "Este cel mai frecvent."
+   },
+   {
+    "id": "fbt-m6",
+    "at": "glicemie",
+    "sec": "glicemie",
+    "t": "mcq",
+    "q": "Hormonul care crește glicemia este:",
+    "o": [
+     "insulina",
+     "glucagonul",
+     "oxitocina",
+     "tiroxina"
+    ],
+    "a": 1,
+    "e": "Efect hiperglicemiant."
+   },
+   {
+    "id": "fbt-1",
+    "at": "final",
+    "sec": "autoreglare",
+    "t": "tf",
+    "q": "Homeostazia rezultă din funcționarea mecanismelor de autoreglare.",
+    "a": true,
+    "e": "Conexiune directă sau inversă."
+   },
+   {
+    "id": "fbt-2",
+    "at": "final",
+    "sec": "termoreglare",
+    "t": "match",
+    "q": "Potrivește răspunsul cu efectul la frig.",
+    "pairs": [
+     [
+      "vasoconstricție",
+      "mai puțin sânge rece în corp"
+     ],
+     [
+      "transpirație redusă",
+      "pierdere mai mică de căldură"
+     ],
+     [
+      "hormoni tiroidieni",
+      "arderi mai rapide"
+     ],
+     [
+      "frison",
+      "contracții musculare care produc căldură"
+     ]
+    ],
+    "e": "Răspunsurile la frig."
+   },
+   {
+    "id": "fbt-3",
+    "at": "final",
+    "sec": "termoreglare",
+    "t": "mcq",
+    "q": "Centrul nervos al senzației de frig este:",
+    "o": [
+     "scoarța cerebrală",
+     "măduva",
+     "cerebelul",
+     "stomacul"
+    ],
+    "a": 0,
+    "e": "Aici se analizează influxurile și se emite comanda."
+   },
+   {
+    "id": "fbt-4",
+    "at": "final",
+    "sec": "feedback",
+    "t": "tf",
+    "q": "Oxitocina la naștere este un exemplu de feedback pozitiv.",
+    "a": true,
+    "e": "Contracțiile cresc secreția de oxitocină."
+   },
+   {
+    "id": "fbt-5",
+    "at": "final",
+    "sec": "feedback",
+    "t": "mcq",
+    "q": "Creșterea hormonilor sexuali scade secreția hipofizei prin:",
+    "o": [
+     "feedback negativ",
+     "feedback pozitiv",
+     "conexiune directă",
+     "reflex condiționat"
+    ],
+    "a": 0,
+    "e": "Efectul se opune schimbării."
+   },
+   {
+    "id": "fbt-6",
+    "at": "final",
+    "sec": "glicemie",
+    "t": "tf",
+    "q": "Hipoglicemia înseamnă glicemie sub limita minimă.",
+    "a": true,
+    "e": "Poate da slăbiciune, amețeală, leșin."
+   },
+   {
+    "id": "fbt-7",
+    "at": "final",
+    "sec": "glicemie",
+    "t": "match",
+    "q": "Potrivește termenul cu descrierea.",
+    "pairs": [
+     [
+      "hiperglicemie",
+      "glicemie peste maxim"
+     ],
+     [
+      "hipoglicemie",
+      "glicemie sub minim"
+     ],
+     [
+      "insulină",
+      "efect hipoglicemiant"
+     ],
+     [
+      "glucagon",
+      "efect hiperglicemiant"
+     ]
+    ],
+    "e": "Termeni din lecție."
+   }
+  ],
+  "unit": "biologie-7-u7"
  },
  "functiile-de-relatie": {
   "title": "Recapitulare: funcțiile de relație",
@@ -2333,6 +2719,175 @@ window.BANK = {
    }
   ],
   "unit": "biologie-7-u2"
+ },
+ "mecanisme-autoreglare": {
+  "title": "Recapitulare: mecanisme de autoreglare",
+  "subject": "Biologie",
+  "url": "biologie-7/mecanisme-autoreglare.html",
+  "q": [
+   {
+    "id": "ma-m1",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Care dintre acestea scade glicemia?",
+    "o": [
+     "insulina",
+     "glucagonul",
+     "oxitocina",
+     "cortizolul"
+    ],
+    "a": 0,
+    "e": "Insulina are efect hipoglicemiant."
+   },
+   {
+    "id": "ma-m2",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Feedbackul negativ este cel mai frecvent întâlnit în organism.",
+    "a": true,
+    "e": "Scade valoarea parametrului."
+   },
+   {
+    "id": "ma-m3",
+    "at": "joc",
+    "sec": "joc",
+    "t": "mcq",
+    "q": "Frisonul este un răspuns:",
+    "o": [
+     "nervos somatic",
+     "endocrin",
+     "al pancreasului",
+     "al tiroidei"
+    ],
+    "a": 0,
+    "e": "Comandat de sistemul nervos somatic."
+   },
+   {
+    "id": "ma-m4",
+    "at": "joc",
+    "sec": "joc",
+    "t": "tf",
+    "q": "Oxitocina este un hormon.",
+    "a": true,
+    "e": "Crește contracțiile uterine la naștere."
+   },
+   {
+    "id": "ma-m5",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "La 29 °C (peste temperatura de confort), corpul:",
+    "o": [
+     "dilată vasele din piele",
+     "îngustează vasele",
+     "oprește transpirația",
+     "face frison"
+    ],
+    "a": 0,
+    "e": "Pierde căldură."
+   },
+   {
+    "id": "ma-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Potrivește noțiunea cu descrierea.",
+    "pairs": [
+     [
+      "homeostazie",
+      "parametri între minim și maxim"
+     ],
+     [
+      "conexiune inversă",
+      "feedback"
+     ],
+     [
+      "termoreglare",
+      "temperatura corpului constantă"
+     ],
+     [
+      "glicemie",
+      "glucoza din sânge"
+     ]
+    ],
+    "e": "Noțiunile unității."
+   },
+   {
+    "id": "ma-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Conexiunea directă urmează:",
+    "o": [
+     "arcul reflex",
+     "curba lui Gauss",
+     "ciclul menstrual",
+     "metamorfoza"
+    ],
+    "a": 0,
+    "e": "De la receptor la efector."
+   },
+   {
+    "id": "ma-3",
+    "at": "final",
+    "sec": "joc",
+    "t": "tf",
+    "q": "Hormonii tiroidieni accelerează arderile din celule.",
+    "a": true,
+    "e": "Produc mai multă căldură la frig."
+   },
+   {
+    "id": "ma-4",
+    "at": "final",
+    "sec": "joc",
+    "t": "mcq",
+    "q": "Cine eliberează glucoza stocată când glicemia scade?",
+    "o": [
+     "ficatul",
+     "stomacul",
+     "plămânii",
+     "rinichii"
+    ],
+    "a": 0,
+    "e": "La comanda glucagonului."
+   },
+   {
+    "id": "ma-5",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Bioritmul circadian durează 24 de ore.",
+    "a": true,
+    "e": "Alternanța somn–veghe."
+   },
+   {
+    "id": "ma-6",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Homeotermele sunt:",
+    "o": [
+     "păsările și mamiferele",
+     "peștii și amfibienii",
+     "reptilele",
+     "nevertebratele"
+    ],
+    "a": 0,
+    "e": "Își mențin constantă temperatura corpului."
+   },
+   {
+    "id": "ma-7",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Frunzele cad toamna ca adaptare la scăderea cantității de lumină.",
+    "a": true,
+    "e": "Se reduce prepararea hranei."
+   }
+  ],
+  "unit": "biologie-7-u7"
  },
  "miscarile-plantelor": {
   "title": "Sensibilitatea și mișcarea la plante",
@@ -34837,4 +35392,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

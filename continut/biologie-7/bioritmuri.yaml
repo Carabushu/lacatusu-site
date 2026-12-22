@@ -1,0 +1,152 @@
+slug: bioritmuri
+titlu: "Bioritmuri"
+eticheta: "Biologie · Unitatea 7 · Lecția 2 din 3"
+intrebare: "De ce îți e somn seara, păsările pleacă toamna, iar copacii își pierd frunzele?"
+intro: "Corpul tău, plantele și animalele au „ceasuri” interne. Afli ce sunt **bioritmurile**, cum se numesc după durată și cum se adaptează viețuitoarele la **anotimpuri**."
+durata: cam 30 de minute
+descriere: "Bioritmuri, biologie clasa a VII-a: ritm circadian, ciclul ovarian, bioritm sezonier, migrație, hibernare, letargie și estivație; ce spune știința despre „biorhythm” de 23, 28 și 33 de zile."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un cadran de ceas cu soare și lună, pentru ziua și noaptea">
+  <circle cx="200" cy="200" r="130" fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="6"/>
+  <path d="M200 200 L200 110" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+  <path d="M200 200 L260 230" stroke="#ffd166" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="200" cy="200" r="9" fill="#fff"/>
+  <circle cx="200" cy="48" r="22" fill="#ffd166"/>
+  <path d="M190 352 C170 340 170 316 190 304 C182 322 186 340 206 348 C202 350 196 352 190 352Z" fill="#fff"/>
+  <text x="236" y="52" fill="#fff" font-size="17" font-family="Georgia,serif">zi</text>
+  <text x="236" y="342" fill="#fff" font-size="17" font-family="Georgia,serif">noapte</text>
+  </svg>
+desen_note:
+  "zi": "Partea activă a ritmului circadian: veghea, cu temperatura corpului și pulsul mai ridicate."
+  "noapte": "Somnul face parte din bioritmul circadian: alternanța somn–veghe, în 24 de ore."
+ghiceste:
+  intrebare: "Un ceas biologic are exact 24 de ore. Cum se numește acest ritm?"
+  variante: "a) circadian · b) lunar · c) anual"
+  raspuns: |
+    **a)** **Bioritmul circadian** (alternanța somn–veghe) variază în decurs de **24 de ore**: temperatura corpului, tensiunea, pulsul, frecvența respirației.
+sectiuni:
+- id: bioritmuri
+  titlu: "Ce sunt bioritmurile"
+  toc: Bioritmuri
+  md: |
+    **Bioritmurile** (ritmuri biologice, „ceasuri biologice”) sunt **cicluri naturale** care se repetă la anumite intervale: migrația păsărilor, înflorirea pomilor primăvara, deschiderea unor flori la o anumită oră. Sunt determinate **genetic** și influențate de **factorii de mediu**.
+
+    După durată, pot fi **circadiene** (24 de ore), **săptămânale**, **lunare**, **anuale** sau **multianuale**. În timpul unui bioritm, parametrii fiziologici cresc, apoi scad, după **curba lui Gauss**.
+
+    :::cards
+    **Circadian**: alternanța **somn–veghe**; în 24 de ore variază temperatura corpului, tensiunea arterială, pulsul, debitul cardiac, frecvența respirației.
+    **Lunar**: **ciclul ovarian** și **ciclul menstrual** (în medie 28 de zile).
+    **Anual**: **sezoanele**, înflorirea, migrațiile, hibernarea.
+    :::
+
+    :::test
+    **Ce cere testul (după manual)**
+    Manualul dă ca „alte exemple de bioritmuri umane” ciclurile de **23 de zile** (fizic), **28 de zile** (emoțional) și **33 de zile** (intelectual).
+    ---
+    **Ce știe știința azi**
+    Teoria „biorhythm” (ciclurile de 23, 28 și 33 de zile) a apărut la sfârșitul secolului al XIX-lea și e considerată **pseudoștiință**: studii controlate (un review din 1998 a analizat aproximativ 134) nu au găsit nicio legătură între aceste cicluri și performanță. Ritmurile reale, ca cel circadian, nu au durate fixe de 23, 28 sau 33 de zile.
+    :::
+
+    [[mini]]
+- id: sezoane
+  titlu: "Bioritmul sezonier"
+  toc: Sezoane
+  md: |
+    În zonele temperate, anul are **patru anotimpuri** sau **șase sezoane**:
+
+    :::ordine Sezoanele anului
+    intrebare: Pune în ordine sezoanele, începând cu iarna.
+    - Hiemal | Iarna.
+    - Prevernal | Trecerea de la iarnă la primăvară.
+    - Vernal | Primăvara.
+    - Estival | Vara.
+    - Serotinal | Trecerea de la vară la toamnă.
+    - Autumnal | Toamna.
+    :::
+
+    **Lumina** influențează puternic plantele. În frunze, cu ajutorul **clorofilei** (care dă culoarea verde), se prepară hrana plantei. Toamna razele sunt mai slabe și zilele mai scurte, deci lumina primită devine **insuficientă**: se face mai puțină clorofilă, frunzele se îngălbenesc, se usucă și **cad**, ca **adaptare** la scăderea luminii.
+
+    [[lab frunza]]
+
+    [[mini]]
+- id: adaptari
+  titlu: "Migrație, hibernare, estivație"
+  toc: Adaptări
+  md: |
+    Ca adaptări la variația anuală a factorilor în clima temperată apar **migrațiile**, **somnul de iarnă** și **hibernarea**.
+
+    :::cards
+    **Migrația orizontală**: cocorii, berzele.
+    **Migrația verticală**: lupii coboară iarna la altitudini mai mici; peștii petrec iarna pe fundul apelor dulci (unde sunt 4 °C); larvele de cărăbuș se ascund mai adânc în sol.
+    **Homeoterme**: păsările și mamiferele își mențin temperatura corpului constantă; nevertebratele și peștii, amfibienii, reptilele nu.
+    :::
+
+    **Hibernarea**: în sens strict, intrarea într-o stare de **imobilitate totală**, cu temperatura corpului, frecvența cardiacă și ritmul respirator foarte reduse (la animale cu temperatura variabilă, dar și la unele homeoterme: **ariciul**, **liliecii**). Speciile care își fac rezerve de grăsime și se trezesc din când în când (**ursul**, **bursucul**) intră în **letargie** (somn de iarnă). **Estivația** e somnul de vară al unor pești, amfibieni și reptile din zonele tropicale secetoase, îngropați în mâl 2–5 luni.
+
+    :::sortare Cum trece iarna?
+    nota: Gândește-te: pleacă, se mută pe verticală, hibernează sau doarme cu treziri?
+    cutii: Migrație orizontală | Migrație verticală | Hibernare | Letargie (somn de iarnă)
+    - cocorii | 1 | Zboară în altă zonă.
+    - berzele | 1 | Migrație orizontală.
+    - lupii | 2 | Coboară iarna la altitudini mai mici.
+    - larvele de cărăbuș | 2 | Se ascund mai adânc în sol.
+    - peștii de apă dulce | 2 | Petrec iarna pe fundul apei, la 4 °C.
+    - ariciul | 3 | Imobilitate totală, cu parametri reduși.
+    - liliecii | 3 | Hibernează, în sens strict.
+    - ursul | 4 | Își face rezerve de grăsime și se trezește din când în când.
+    - bursucul | 4 | Somn de iarnă.
+    :::
+
+    :::rezolvat Exemplu rezolvat: ce tip de bioritm?
+    **Cerința:** Berzele pleacă toamna spre zone mai calde și se întorc primăvara. Ce tip de bioritm și ce fel de migrație e?
+    - Fenomenul se repetă **o dată pe an**: bioritm **anual** (sezonier).
+    - Se deplasează în altă zonă geografică, nu pe înălțime: migrație **orizontală**.
+    :::
+
+    :::randul Rândul tău: ceasul de 24 de ore
+    Cum se numește bioritmul cu durata de 24 de ore (alternanța somn–veghe)?
+    raspuns: circadian / bioritm circadian / circadiene
+    indiciu: Începe cu „circa”.
+    rezolvare: **Circadian**: temperatura, pulsul și tensiunea variază în 24 de ore.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Bioritmurile** sunt cicluri naturale: **circadiene**, săptămânale, **lunare**, **anuale**, multianuale."
+- "**Circadian** = **somn–veghe**, 24 de ore; **ciclul ovarian** are în medie 28 de zile."
+- "Anul are **patru anotimpuri** sau **șase sezoane**; toamna, mai puțină lumină = mai puțină **clorofilă**."
+- "**Migrații**: orizontală (cocori, berze) și verticală (lupi, cărăbuși); **hibernare** (arici, lilieci) și **letargie** (urs, bursuc)."
+- "**Homeotermele** (păsări, mamifere) își mențin temperatura constantă; **estivația** = somn de vară."
+greseli:
+- ["Ursul hibernează, ca ariciul.", "După sensul strict, ursul intră în letargie (somn de iarnă); ariciul hibernează."]
+- ["Bioritmul circadian durează 28 de zile.", "Circadian = 24 de ore; 28 de zile e ciclul ovarian."]
+- ["Frunzele cad toamna pentru că se îmbolnăvesc.", "Cad ca adaptare la scăderea cantității de lumină."]
+glosar:
+- [bioritm, "ciclu natural care se repetă la intervale de timp"]
+- [circadian, "cu durata de 24 de ore"]
+- [migrație, "deplasare periodică a animalelor"]
+- [hibernare, "stare de imobilitate totală, cu parametri foarte reduși"]
+- [letargie, "somn de iarnă, cu treziri"]
+- [estivație, "somn de vară în zone tropicale secetoase"]
+- [homeoterm, "animal care își menține constantă temperatura corpului"]
+- [clorofilă, "substanța verde cu care frunzele prepară hrana"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea VII, lecția „Bioritmuri”."
+- "[Biorhythm (pseudoscience)](https://en.wikipedia.org/wiki/Biorhythm_(pseudoscience)) (Wikipedia): originea ciclurilor de 23, 28 și 33 de zile și concluziile studiilor, între care review-ul din 1998."
+linkuri_subsol:
+- [feedback-termoreglare.html, "Lecția anterioară: Feedback. Termoreglare"]
+- [mecanisme-autoreglare.html, "Lecția următoare: Recapitulare"]
+intrebari:
+- {id: "bi-m1", at: bioritmuri, sec: bioritmuri, t: mcq, q: "Bioritmul care durează 24 de ore este:", o: ["circadian", "lunar", "anual", "săptămânal"], a: 0, e: "Alternanța somn–veghe."}
+- {id: "bi-m2", at: bioritmuri, sec: bioritmuri, t: tf, q: "Bioritmurile sunt determinate genetic și influențate de factorii de mediu.", a: true, e: "Așa spune lecția."}
+- {id: "bi-m3", at: sezoane, sec: sezoane, t: mcq, q: "Sezonul de trecere de la iarnă la primăvară se numește:", o: ["prevernal", "estival", "serotinal", "hiemal"], a: 0, e: "Prevernal."}
+- {id: "bi-m4", at: sezoane, sec: sezoane, t: tf, q: "Toamna frunzele se îngălbenesc pentru că scade cantitatea de clorofilă.", a: true, e: "Lumina e mai puțină."}
+- {id: "bi-m5", at: adaptari, sec: adaptari, t: mcq, q: "Migrația verticală a lupilor înseamnă că:", o: ["coboară iarna la altitudini mai mici", "zboară spre sud", "hibernează", "se îngroapă în mâl"], a: 0, e: "Caută hrană."}
+- {id: "bi-m6", at: adaptari, sec: adaptari, t: tf, q: "Păsările și mamiferele sunt homeoterme.", a: true, e: "Își mențin constantă temperatura corpului."}
+- {id: "bi-1", at: final, sec: bioritmuri, t: match, q: "Potrivește bioritmul cu exemplul.", pairs: [["circadian", "somn–veghe"], ["lunar", "ciclul ovarian"], ["anual", "migrația păsărilor"]], e: "După durata ciclului."}
+- {id: "bi-2", at: final, sec: bioritmuri, t: tf, q: "Ciclurile de 23, 28 și 33 de zile („biorhythm”) sunt confirmate științific.", a: false, e: "Studiile controlate nu le-au confirmat."}
+- {id: "bi-3", at: final, sec: sezoane, t: mcq, q: "Câte sezoane are anul în zonele temperate, după manual?", o: ["două", "patru", "șase", "opt"], a: 2, e: "Hiemal, prevernal, vernal, estival, serotinal, autumnal (patru anotimpuri)."}
+- {id: "bi-4", at: final, sec: sezoane, t: mcq, q: "Căderea frunzelor toamna este o adaptare la:", o: ["scăderea cantității de lumină", "creșterea temperaturii", "lipsa apei din sol", "vânt"], a: 0, e: "Fotosinteza se reduce."}
+- {id: "bi-5", at: final, sec: adaptari, t: mcq, q: "Care animal intră în letargie (somn de iarnă)?", o: ["ursul", "ariciul", "liliacul", "cocorul"], a: 0, e: "Își face rezerve de grăsime și se trezește din când în când."}
+- {id: "bi-6", at: final, sec: adaptari, t: tf, q: "Estivația este somnul de vară al unor animale din zone tropicale secetoase.", a: true, e: "Durează 2–5 luni."}
+- {id: "bi-7", at: final, sec: adaptari, t: match, q: "Potrivește animalul cu adaptarea.", pairs: [["barza", "migrație orizontală"], ["lupul", "migrație verticală"], ["ariciul", "hibernare"], ["ursul", "letargie"]], e: "Adaptări la iarnă."}
