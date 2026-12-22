@@ -1,0 +1,119 @@
+slug: solutiile
+titlu: "Soluții"
+eticheta: "Chimie · Unitatea 2 · Lecția 4 din 5"
+intrebare: "De ce zahărul se dizolvă mai repede în ceai cald, dacă îl amesteci?"
+intro: "Ceaiul cu zahăr, saramura și apa carbogazoasă sunt **soluții**. Afli ce sunt **solventul** și **solvatul**, ce e **dizolvarea** și de ce depinde de **mărunțire**, **temperatură** și **agitare**."
+durata: cam 25 de minute
+descriere: "Soluții la chimie, clasa a VII-a: dizolvare, solvent și solvat, soluții apoase, factorii care influențează dizolvarea și experimente cu zahăr."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un pahar cu apă în care se dizolvă zahărul">
+  <path d="M130 100 L150 300 L250 300 L270 100" fill="#a5d8ff" fill-opacity=".4" stroke="#fff" stroke-width="5"/>
+  <path d="M138 160 L150 300 L250 300 L262 160 Z" fill="#74c0fc" fill-opacity=".8"/>
+  <rect x="180" y="250" width="30" height="30" fill="#fff" fill-opacity=".9" transform="rotate(12 195 265)"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-size="20" font-weight="700"><text x="200" y="60">soluție</text><text x="70" y="220">solvent</text><text x="330" y="270">solvat</text></g>
+  </svg>
+desen_note:
+  "solvent": "Solventul (dizolvantul) e substanța în care se face dizolvarea; în soluțiile apoase e apa."
+  "solvat": "Solvatul (dizolvatul) e substanța care se dizolvă în solvent."
+  "soluție": "Amestec omogen a două sau mai multe substanțe, obținut prin dizolvare."
+ghiceste:
+  intrebare: "Vrei să dizolvi cât mai repede o lingură de zahăr într-un pahar cu apă. Ce faci?"
+  variante: "a) Zahăr cubic, apă rece, fără agitare · b) Zahăr pudră, apă caldă, amesteci · c) Zahăr cubic, apă rece, amesteci"
+  raspuns: |
+    **b)** Toți cei trei factori ajută: **mărunțirea** (pudră), **temperatura** (apă caldă) și **agitarea**. Fiecare grăbește dizolvarea.
+sectiuni:
+- id: solutii
+  titlu: "Ce sunt soluțiile"
+  toc: Soluții
+  md: |
+    **Dizolvarea** e fenomenul prin care o substanță solidă, lichidă sau gazoasă se **răspândește în masa altei substanțe**, formând un amestec omogen. E un **fenomen fizic**: particulele unei substanțe se împrăștie printre particulele celeilalte.
+
+    **Soluția** = amestecul omogen obținut prin dizolvare. Are două componente:
+
+    :::cards
+    **Dizolvant (solvent)** substanța în care se face dizolvarea.
+    **Dizolvat (solvat)** substanța care se dizolvă în solvent.
+    :::
+
+    Dacă solventul e apa, soluția se numește **apoasă**. Exemple:
+
+    | Soluția | Dizolvat | Dizolvant |
+    |---|---|---|
+    | saramură | sare de bucătărie | apă |
+    | sirop | zahăr | apă |
+    | ser fiziologic | sare de bucătărie | apă |
+    | oțet | acid acetic | apă |
+    | apă carbogazoasă | dioxid de carbon | apă |
+    | tinctură de iod | iod | alcool etilic |
+    | spirt medicinal | alcool etilic | apă |
+
+    **Experimentul 1:** cerneala și permanganatul de potasiu se dizolvă în apă (amestec omogen), iodul se dizolvă în alcool, dar **iodul nu se dizolvă în apă** (amestec eterogen).
+
+    :::rezolvat Exemplu rezolvat: solvat și solvent
+    Care sunt solvatul și solventul în siropul de zahăr?
+    - Siropul e un amestec omogen: o soluție.
+    - Zahărul e substanța care se dizolvă: **solvat**.
+    - Apa e substanța în care se dizolvă zahărul: **solvent**; soluția e apoasă.
+    :::
+
+    :::randul Rândul tău: tinctura de iod
+    Care e solventul din tinctura de iod?
+    raspuns: alcool etilic / alcoolul etilic / alcool / alcoolul
+    indiciu: Iodul nu se dizolvă în apă.
+    rezolvare: Iodul (solvatul) se dizolvă în **alcool etilic** (solventul).
+    :::
+
+    [[mini]]
+- id: factori
+  titlu: "Factorii care influențează dizolvarea"
+  toc: Factori
+  md: |
+    Trei experimente cu zahăr în apă:
+
+    | Factorul | Ce schimbi | Rezultatul |
+    |---|---|---|
+    | gradul de **mărunțire** | cub de zahăr / zahăr pudră | pudra se dizolvă mai repede |
+    | **temperatura** | apă rece / apă caldă | în apă caldă se dizolvă mai repede |
+    | **agitarea** | cu / fără baghetă | cu agitare se dizolvă mai repede |
+
+    Agitarea mărește viteza de deplasare a particulelor și desprinderea lor din solidul dizolvat.
+
+    [[lab dizolvare]]
+
+    [[mini]]
+pe_scurt:
+- "**Dizolvarea** e un **fenomen fizic**: o substanță se răspândește printre particulele alteia."
+- "**Soluția** = amestec omogen din **dizolvat (solvat)** și **dizolvant (solvent)**."
+- "Soluțiile cu **apă** ca solvent se numesc **soluții apoase**."
+- "**Iodul** se dizolvă în **alcool**, nu în apă."
+- "Dizolvarea e grăbită de **mărunțire**, **temperatură** și **agitare**."
+greseli:
+- ["Solvatul e apa, iar sarea e solventul.", "Solvent = apa (în care se dizolvă); solvat = sarea (care se dizolvă)."]
+- ["Dizolvarea e un fenomen chimic.", "Dizolvarea e fenomen fizic."]
+- ["Zahărul cubic se dizolvă mai repede decât pudra.", "Pudra se dizolvă mai repede, fiind mărunțită."]
+glosar:
+- [soluție, "amestec omogen obținut prin dizolvare"]
+- [dizolvare, "răspândirea unei substanțe în masa altei substanțe"]
+- [solvent, "substanța în care se face dizolvarea; dizolvant"]
+- [solvat, "substanța care se dizolvă în solvent; dizolvat"]
+- [soluție apoasă, "soluție în care solventul este apa"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 2, lecția „Soluții”."
+- "Desenul și laboratorul sunt făcute special pentru această pagină."
+linkuri_subsol:
+- [apa.html, "Lecția anterioară: Apa în natură. Rolul apei în organism"]
+- [concentratia.html, "Lecția următoare: Concentrația soluțiilor"]
+intrebari:
+- {id: "u2d-m1", at: solutii, sec: solutii, t: mcq, q: "În saramură, solvatul este:", o: ["apa", "sarea", "aerul", "iodul"], a: 1, e: "Sarea se dizolvă în apă."}
+- {id: "u2d-m2", at: solutii, sec: solutii, t: tf, q: "Dizolvarea este un fenomen fizic.", a: true, e: "Compoziția substanțelor nu se schimbă."}
+- {id: "u2d-m3", at: solutii, sec: solutii, t: mcq, q: "Iodul se dizolvă în:", o: ["apă", "alcool etilic", "aer", "nisip"], a: 1, e: "Tinctura de iod: iod în alcool."}
+- {id: "u2d-m4", at: factori, sec: factori, t: tf, q: "Zahărul pudră se dizolvă mai repede decât zahărul cubic.", a: true, e: "Mărunțirea grăbește dizolvarea."}
+- {id: "u2d-m5", at: factori, sec: factori, t: mcq, q: "Care NU influențează viteza dizolvării?", o: ["agitarea", "temperatura", "culoarea paharului", "mărunțirea"], a: 2, e: "Cei trei factori sunt mărunțirea, temperatura, agitarea."}
+- {id: "u2d-1", at: final, sec: solutii, t: mcq, q: "Soluția este un amestec:", o: ["eterogen", "omogen", "pur", "organic"], a: 1, e: "Omogen."}
+- {id: "u2d-2", at: final, sec: solutii, t: match, q: "Asociază soluția cu solventul.", pairs: [["saramură", "apă"], ["tinctură de iod", "alcool etilic"], ["apă carbogazoasă", "apă (cu CO₂ dizolvat)"]], e: "Solventul e componenta în care se dizolvă celălalt."}
+- {id: "u2d-3", at: final, sec: solutii, t: tf, q: "Serul fiziologic este o soluție de sare în apă distilată.", a: true, e: "Concentrație 0,9%."}
+- {id: "u2d-4", at: final, sec: solutii, t: mcq, q: "Soluția apoasă are solventul:", o: ["alcoolul", "apa", "uleiul", "aerul"], a: 1, e: "Apoasă = apă."}
+- {id: "u2d-5", at: final, sec: factori, t: mcq, q: "În apă caldă zahărul se dizolvă:", o: ["mai greu", "mai repede", "la fel", "deloc"], a: 1, e: "Creșterea temperaturii grăbește dizolvarea solidelor."}
+- {id: "u2d-6", at: final, sec: factori, t: tf, q: "Agitarea mărește viteza de deplasare a particulelor.", a: true, e: "Și desprinderea lor din solid."}
+- {id: "u2d-7", at: final, sec: factori, t: mcq, q: "Apa și iodul formează un amestec:", o: ["omogen", "eterogen", "pur", "gazos"], a: 1, e: "Iodul nu se dizolvă în apă."}
+- {id: "u2d-8", at: final, sec: solutii, t: mcq, q: "Oțetul conține:", o: ["acid acetic și apă", "iod și alcool", "sare și apă", "zahăr și apă"], a: 0, e: "Acidul acetic e dizolvatul."}

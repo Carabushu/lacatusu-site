@@ -1,0 +1,143 @@
+slug: concentratia
+titlu: "Concentrația soluțiilor"
+eticheta: "Chimie · Unitatea 2 · Lecția 5 din 5"
+intrebare: "De ce ceaiul lui Vlad e mai dulce decât al Mariei, chiar dacă au aceeași ceașcă?"
+intro: "Aceeași apă, cantități diferite de zahăr. Afli ce sunt soluțiile **diluate**, **concentrate**, **saturate** și **nesaturate** și cum calculezi **concentrația procentuală masică**."
+durata: cam 35 de minute
+descriere: "Concentrația soluțiilor clasa a VII-a: soluții diluate, concentrate, saturate, nesaturate, concentrația procentuală masică, formule, diluare și amestecare, probleme rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Două pahare: unul cu soluție diluată și unul cu soluție concentrată">
+  <path d="M60 110 L72 290 L168 290 L180 110" fill="#a5d8ff" fill-opacity=".35" stroke="#fff" stroke-width="5"/>
+  <path d="M66 180 L72 290 L168 290 L174 180 Z" fill="#c5f6fa"/>
+  <path d="M220 110 L232 290 L328 290 L340 110" fill="#a5d8ff" fill-opacity=".35" stroke="#fff" stroke-width="5"/>
+  <path d="M226 180 L232 290 L328 290 L334 180 Z" fill="#ff922b"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-size="19" font-weight="700"><text x="120" y="335">diluată</text><text x="280" y="335">concentrată</text><text x="200" y="70" font-size="24">c = md / ms · 100</text></g>
+  </svg>
+desen_note:
+  "diluată": "Soluție diluată: conține o cantitate mică de substanță dizolvată."
+  "concentrată": "Soluție concentrată: conține o cantitate mare de substanță dizolvată."
+  "c = md / ms · 100": "Concentrația procentuală masică: masa dizolvatului (md) în 100 g de soluție (ms); ms = md + masa apei."
+ghiceste:
+  intrebare: "Dizolvi 10 g de sare în 90 g de apă. Câte grame de sare sunt în 100 g din soluție?"
+  variante: "a) 9 g · b) 10 g · c) 90 g"
+  raspuns: |
+    **b)** Soluția are 10 g + 90 g = 100 g, deci în 100 g de soluție sunt **10 g de sare**: concentrația e **10%**.
+sectiuni:
+- id: tipuri
+  titlu: "Diluate, concentrate, saturate"
+  toc: Tipuri
+  md: |
+    Într-o masă de solvent poți dizolva mase diferite de solvat, dar nu oricât: depinde de **substanță** și de **temperatură**. **Concentrația** arată cantitatea de substanță dizolvată într-o cantitate de soluție.
+
+    | După cantitatea de dizolvat | Înseamnă |
+    |---|---|
+    | soluție **diluată** | puțină substanță dizolvată (ceaiul Mariei) |
+    | soluție **concentrată** | multă substanță dizolvată (ceaiul lui Vlad) |
+
+    | După masa maximă | Înseamnă |
+    |---|---|
+    | soluție **saturată** | conține masa **maximă** de dizolvat, la o temperatură dată (ex. 36 g de sare în 100 g apă la 20 °C) |
+    | soluție **nesaturată** | mai poate dizolva solvat până la saturație |
+
+    **Cum modifici concentrația:** *concentrezi* prin îndepărtarea solventului, adăugarea de solvat sau adăugarea unei soluții mai concentrate; *diluezi* prin adăugarea de solvent sau a unei soluții mai diluate.
+
+    [[lab tipuri]]
+
+    [[mini]]
+- id: procent
+  titlu: "Concentrația procentuală masică"
+  toc: Procentul
+  md: |
+    **Concentrația procentuală masică** (c) = masa de dizolvat din **100 g de soluție**:
+
+    **c = md / ms · 100**, cu **ms = md + m(apă)**
+
+    :::rezolvat Exemplu rezolvat: concentrația unei soluții
+    Dizolvi 30 g de zahăr în 270 g de apă. Care e concentrația procentuală masică?
+    - Masa soluției: ms = 30 g + 270 g = **300 g**.
+    - Formula: c = md / ms · 100 = 30 / 300 · 100.
+    - Rezultat: **c = 10%**.
+    :::
+
+    :::rezolvat Exemplu rezolvat: masa de dizolvat
+    Câte grame de sare sunt în 400 g de saramură cu c = 5%?
+    - Din formulă: md = c · ms / 100.
+    - md = 5 · 400 / 100 = **20 g de sare**.
+    - Masa de apă: 400 g − 20 g = **380 g**.
+    :::
+
+    :::randul Rândul tău: ceai dulce
+    Dizolvi 15 g de zahăr în 235 g de apă. Care e concentrația procentuală masică (%)?
+    raspuns: 6 | %
+    indiciu: Mai întâi masa soluției: md + m(apă).
+    rezolvare: ms = 15 + 235 = 250 g; c = 15 / 250 · 100 = **6%**.
+    :::
+
+    :::box Serul fiziologic
+    **Serul fiziologic** folosit în medicină este o soluție de sare de bucătărie în apă distilată cu concentrația **0,9%**: în 100 g de ser sunt 0,9 g de sare.
+    :::
+
+    [[mini]]
+- id: formula
+  titlu: "Diluare și amestecare"
+  toc: Diluare
+  md: |
+    :::rezolvat Exemplu rezolvat: diluare cu apă
+    Peste 150 g de soluție de concentrație 20% se adaugă 50 g de apă. Care e noua concentrație?
+    - Dizolvatul nu se schimbă: md = 20 · 150 / 100 = **30 g**.
+    - Noua masă a soluției: 150 g + 50 g = **200 g**.
+    - c = 30 / 200 · 100 = **15%**. Soluția s-a **diluat** (15% < 20%).
+    :::
+
+    :::rezolvat Exemplu rezolvat: amestecarea a două soluții
+    Amesteci 100 g de soluție cu c = 10% și 100 g de soluție cu c = 20% (aceeași substanță). Care e concentrația finală?
+    - md₁ = 10 g; md₂ = 20 g; md final = **30 g**.
+    - ms final = 100 g + 100 g = **200 g**.
+    - c = 30 / 200 · 100 = **15%**.
+    :::
+
+    :::randul Rândul tău: diluare
+    Peste 100 g de soluție de concentrație 30% se adaugă 200 g de apă. Care e noua concentrație (%)?
+    raspuns: 10 | %
+    indiciu: Dizolvatul rămâne la fel; crește masa soluției.
+    rezolvare: md = 30 g; ms = 100 + 200 = 300 g; c = 30 / 300 · 100 = **10%**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Diluată** = puțin dizolvat; **concentrată** = mult dizolvat; **saturată** = masa **maximă** de dizolvat la o temperatură; **nesaturată** = mai poate dizolva."
+- "**Concentrația procentuală masică** c = md / ms · 100 = grame de dizolvat în **100 g de soluție**."
+- "**ms = md + m(apă)**."
+- "**Diluezi** adăugând solvent; **concentrezi** îndepărtând solvent sau adăugând solvat."
+- "La **amestecare**: md final = md₁ + md₂; ms final = ms₁ + ms₂."
+greseli:
+- ["Masa soluției = masa de apă.", "ms = md + masa de apă."]
+- ["La diluare scade masa de dizolvat.", "Masa de dizolvat rămâne aceeași; crește masa soluției."]
+- ["La amestecare, concentrația finală = media celor două, mereu.", "Calculezi md final / ms final · 100; media simplă merge doar la mase egale."]
+glosar:
+- [concentrație, "cantitatea de substanță dizolvată într-o cantitate de soluție"]
+- [soluție diluată, "soluție cu puțină substanță dizolvată"]
+- [soluție concentrată, "soluție cu multă substanță dizolvată"]
+- [soluție saturată, "soluție cu masa maximă de dizolvat la o temperatură dată"]
+- [soluție nesaturată, "soluție care mai poate dizolva substanță"]
+- [concentrație procentuală masică, "masa de dizolvat din 100 g de soluție"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 2, lecția „Concentrația soluțiilor”; problemele sunt scrise de noi."
+- "Desenul și laboratorul sunt făcute special pentru această pagină. Serul fiziologic 0,9% e din manual."
+linkuri_subsol:
+- [solutiile.html, "Lecția anterioară: Soluții"]
+- [aerul-apa-solul.html, "Recapitulare: Aerul. Apa. Solul"]
+intrebari:
+- {id: "u2e-m1", at: tipuri, sec: tipuri, t: mcq, q: "Soluția care conține masa maximă de dizolvat este:", o: ["diluată", "nesaturată", "saturată", "apoasă"], a: 2, e: "Saturată."}
+- {id: "u2e-m2", at: tipuri, sec: tipuri, t: tf, q: "O soluție se diluează adăugând solvent.", a: true, e: "Scade concentrația."}
+- {id: "u2e-m3", at: procent, sec: procent, t: num, q: "20 g de sare în 180 g de apă: concentrația (%)?", a: 10, e: "ms = 200 g; 20 / 200 · 100 = 10%."}
+- {id: "u2e-m4", at: procent, sec: procent, t: num, q: "Ce masă de sare (g) e în 200 g de soluție de 5%?", a: 10, e: "5 · 200 / 100 = 10 g."}
+- {id: "u2e-m5", at: formula, sec: formula, t: num, q: "Peste 100 g de soluție de 10% se adaugă 100 g de apă. Noua concentrație (%)?", a: 5, e: "md = 10 g; ms = 200 g; 5%."}
+- {id: "u2e-1", at: final, sec: tipuri, t: tf, q: "Soluția nesaturată mai poate dizolva substanță.", a: true, e: "Până la saturație."}
+- {id: "u2e-2", at: final, sec: tipuri, t: mcq, q: "Concentrăm o soluție prin:", o: ["adăugare de solvent", "evaporarea solventului", "răcirea ei", "agitare"], a: 1, e: "Îndepărtarea solventului."}
+- {id: "u2e-3", at: final, sec: procent, t: num, q: "40 g de zahăr în 160 g de apă: concentrația (%)?", a: 20, e: "ms = 200 g; 40 / 200 · 100 = 20%."}
+- {id: "u2e-4", at: final, sec: procent, t: num, q: "Ce masă de apă (g) conține 300 g de saramură cu 3% sare?", a: 291, e: "md = 9 g; m apă = 300 − 9 = 291 g."}
+- {id: "u2e-5", at: final, sec: procent, t: mcq, q: "Serul fiziologic are concentrația:", o: ["0,9%", "9%", "90%", "0,09%"], a: 0, e: "0,9% sare în apă distilată."}
+- {id: "u2e-6", at: final, sec: formula, t: num, q: "Amesteci 100 g soluție 10% cu 100 g soluție 30%. Concentrația finală (%)?", a: 20, e: "md = 10 + 30 = 40 g; ms = 200 g; 20%."}
+- {id: "u2e-7", at: final, sec: formula, t: tf, q: "La diluarea cu apă, masa de dizolvat rămâne aceeași.", a: true, e: "Crește doar masa soluției."}
+- {id: "u2e-8", at: final, sec: procent, t: mcq, q: "Formula concentrației procentuale masice este:", o: ["c = ms / md · 100", "c = md / ms · 100", "c = md · ms", "c = md + ms"], a: 1, e: "c = md / ms · 100."}

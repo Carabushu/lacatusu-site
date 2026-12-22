@@ -1,0 +1,51 @@
+<div class="lab" id="lab-hidro">
+<h3>Laborator: apa pe Pământ și în corp</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="hidro-grid" role="group" aria-label="Fapte despre apă"></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Procente aproximative, din manual. Unele cifre diferă puțin în alte surse.</p>
+</div>
+<style>
+#lab-hidro .hidro-grid{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+#lab-hidro .hidro-grid button{min-height:48px;min-width:48px;padding:6px 12px;font-size:1rem;border-radius:12px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;text-align:center}
+#lab-hidro .hidro-grid button[aria-pressed="true"]{border-color:var(--acc,#0b4f8a);background:rgba(11,79,138,.12);font-weight:700}
+#lab-hidro .hidro-grid .em{display:block;font-size:1.5rem;line-height:1.2}
+#lab-hidro .hidro-opt{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+#lab-hidro .hidro-opt button{min-height:44px;padding:6px 12px;border-radius:10px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;font-size:1rem}
+#lab-hidro .out{margin-top:8px}
+</style>
+<script>
+{
+const lab = document.getElementById('lab-hidro'), grid = lab.querySelector('.hidro-grid'), out = lab.querySelector('.out');
+const IT = [["🌊", "Hidrosfera", "Învelișul de apă al planetei: apă gazoasă, lichidă și solidă."], ["♻️", "Circuitul apei", "Energia solară face apa să treacă dintr-o stare în alta: vaporizare, condensare, precipitații."], ["🧊", "Apa dulce (≈ 3%)", "Cea mai mare parte e în ghețari (aprox. 70%), apoi în subsol (29%); râurile și lacurile < 1%."], ["🥤", "Apa potabilă", "Incoloră, inodoră, transparentă, gust plăcut, 7–15 °C, fără microorganisme și substanțe toxice. Se tratează fizic, chimic, biologic."], ["🧪", "Apa distilată", "Se obține prin distilare. Fierbe la 100 °C, îngheață la 0 °C, ρ = 1 g/cm³ (la 4 °C), nu conduce curentul electric."], ["🧍", "Apa în corp", "Organismul uman are aprox. 70% apă; sângele ≈ 90%. Un om are nevoie de aprox. 2 litri pe zi."], ["🧼", "Apa dură", "Are dizolvate săruri de calciu și magneziu; săpunul nu face clăbuc."]];
+const Q = [["Apa potabilă trebuie să fie:", ["colorată", "transparentă și inodoră", "cu gust sărat", "cu bacterii"], 1, "Și fără substanțe toxice."], ["Apa distilată fierbe la:", ["90 °C", "100 °C", "110 °C", "4 °C"], 1, "100 °C."], ["Apa distilată conduce curentul electric?", ["da, bine", "nu", "numai la rece", "numai la cald"], 1, "Nu conduce curentul."], ["Cât din apa dulce e în ghețari (aprox.)?", ["10%", "30%", "70%", "100%"], 2, "Aproximativ 70%."], ["Cât din organismul uman e apă (aprox.)?", ["5%", "20%", "70%", "98%"], 2, "Aproximativ 70%."], ["Apa care conține săruri de calciu și magneziu se numește:", ["distilată", "dură", "potabilă", "carbogazoasă"], 1, "Apa dură: săpunul nu face clăbuc."]];
+let joc = false;
+function esc(s){return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function explora(sel) {
+  grid.innerHTML = IT.map((x, i) => `<button data-i="${i}" aria-pressed="${i === sel}"><span class="em" aria-hidden="true">${x[0]}</span>${esc(x[1])}</button>`).join('');
+  grid.querySelectorAll('[data-i]').forEach(b => b.addEventListener('click', () => { const i = +b.dataset.i; explora(i); out.innerHTML = `<b>${esc(IT[i][1])}.</b> ${IT[i][2]}`; grid.querySelector(`[data-i="${i}"]`).focus(); }));
+  if (sel < 0) out.innerHTML = 'Atinge o idee și află ce rol are apa.';
+}
+let ord = [], k = 0, ok = 0, prima = true;
+function intreaba() {
+  grid.innerHTML = '';
+  if (k >= ord.length) { out.innerHTML = `<b>Gata: ${ok} din ${ord.length} din prima încercare.</b> Apasă din nou „Provocare” pentru altă ordine.`; return; }
+  const q = Q[ord[k]];
+  out.innerHTML = `<b>${k + 1} din ${ord.length}:</b> ${q[0]}<div class="hidro-opt">${q[1].map((o, i) => `<button data-a="${i}">${esc(o)}</button>`).join('')}</div><div class="fb" style="margin-top:8px"></div>`;
+  out.querySelectorAll('[data-a]').forEach(b => b.addEventListener('click', () => {
+    const fb = out.querySelector('.fb');
+    if (+b.dataset.a === q[2]) {
+      if (prima) ok++; prima = true; out.querySelectorAll('[data-a]').forEach(x => x.disabled = true);
+      fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q[3]} <button class="nxt" style="min-height:44px;margin-left:6px">${k + 1 < ord.length ? 'Următoarea ▸' : 'Vezi scorul ▸'}</button>`;
+      fb.querySelector('.nxt').addEventListener('click', () => { k++; intreaba(); }); fb.querySelector('.nxt').focus();
+    } else { prima = false; b.disabled = true; fb.innerHTML = '<span style="color:var(--bad)">✘ Nu încă.</span> Încearcă altă variantă.'; }
+  }));
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  joc = b.dataset.m === 'joc';
+  if (joc) { ord = Q.map((x, i) => i).sort(() => Math.random() - .5).slice(0, 6); k = 0; ok = 0; prima = true; intreaba(); } else explora(-1);
+}));
+explora(-1);
+}
+</script>
