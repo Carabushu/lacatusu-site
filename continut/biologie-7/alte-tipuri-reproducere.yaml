@@ -1,0 +1,134 @@
+slug: alte-tipuri-reproducere
+titlu: "Alte tipuri de reproducere"
+eticheta: "Biologie · Unitatea 6 · Lecția 2 din 6"
+intrebare: "De ce un cartof uitat în cămară face lăstari, iar un pom poate da fructe mai bune dacă îl „lipești” de altul?"
+intro: "Nu toate plantele au nevoie de flori ca să se înmulțească. Descoperi **înmulțirea asexuată**: din tulpini, butași, altoi, spori, muguri sau prin simpla împărțire a unei celule."
+durata: cam 25 de minute
+descriere: "Alte tipuri de reproducere, biologie clasa a VII-a: înmulțirea vegetativă (butășire, altoire, marcotaj), prin spori, înmugurire și diviziune celulară."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O plantă-mamă de căpșun cu stoloni din care cresc plante fiice">
+  <rect x="0" y="300" width="400" height="100" fill="rgba(0,0,0,.18)"/>
+  <g stroke="#7bdc8f" stroke-width="5" fill="none" stroke-linecap="round"><path d="M110 300 C150 260 190 270 230 300"/><path d="M230 300 C270 260 310 270 340 300"/></g>
+  <g fill="#7bdc8f"><ellipse cx="110" cy="270" rx="38" ry="22"/><ellipse cx="230" cy="272" rx="30" ry="18"/><ellipse cx="340" cy="274" rx="26" ry="16"/></g>
+  <g stroke="#fff" stroke-width="3"><path d="M110 300 L100 340 M110 300 L120 345 M230 300 L226 335 M340 300 L342 332"/></g>
+  <circle cx="110" cy="244" r="9" fill="#ff6b6b"/>
+  <text x="40" y="180" fill="#fff" font-size="17" font-family="Georgia,serif">planta-mamă</text>
+  <text x="196" y="236" fill="#fff" font-size="17" font-family="Georgia,serif">plante fiice</text>
+  </svg>
+desen_note:
+  "planta-mamă": "Planta din care pornește înmulțirea: din tulpinile ei se formează plante noi, identice cu ea."
+  "plante fiice": "Plante noi, formate din fragmente ale plantei-mamă, fără flori și fără fecundație."
+ghiceste:
+  intrebare: "Din ce poate crește un cartof nou?"
+  variante: "a) doar din semințe de cartof · b) dintr-un tubercul (cartof) pus în pământ · c) doar din flori"
+  raspuns: |
+    **b)** Cartoful e un **tubercul**, adică o tulpină subterană: pus în pământ, face lăstari și o plantă nouă. E **înmulțire vegetativă**, fără semințe.
+sectiuni:
+- id: vegetativa
+  titlu: "Înmulțirea vegetativă"
+  toc: Vegetativă
+  md: |
+    Plantele se pot înmulți **sexuat** (prin flori, fecundație, semințe) și **asexuat**. **Înmulțirea asexuată** se face prin **organe vegetative** și prin **spori**.
+
+    **Înmulțirea vegetativă** înseamnă refacerea unui organism pornind de la un **organ vegetativ**, de la un fragment de organ, de la un grup de țesuturi sau chiar de la o singură celulă. Se poate face **natural** sau **artificial** (de către om).
+
+    :::cards
+    **Tulpini subterane**: **rizomi** (căpșun), **bulbi** (ceapă), **tuberculi** (cartof).
+    **Butășirea**: **butași** = fragmente de rădăcini, tulpini sau frunze (mușcata, begonia, pomii fructiferi).
+    **Altoirea**: **altoiul** (o parte dintr-o plantă) se îmbină cu **portaltoiul** (planta fixată în pământ).
+    **Marcotajul**: lăstarii (**marcote**) se înrădăcinează fără să fie desprinși de planta-mamă (vița-de-vie).
+    :::
+
+    Altoirea ajută la **fructe mai bune** sau la plante **mai rezistente** la boli, secetă și îngheț.
+
+    [[lab metode]]
+
+    :::sortare Ce metodă e?
+    nota: Gândește-te: din ce parte a plantei se formează planta nouă?
+    cutii: Vegetativă | Prin spori | Înmugurire | Diviziune celulară
+    - cartofii puși la încolțit | 1 | Tuberculii sunt tulpini subterane.
+    - butașii de mușcată | 1 | Fragmente de organe vegetative.
+    - altoirea unui măr | 1 | Altoi pe portaltoi.
+    - vița-de-vie cu marcotaj | 1 | Lăstarul se înrădăcinează fără să fie desprins.
+    - ceapa cu bulb | 1 | Bulbul e o tulpină subterană.
+    - sorii de la ferigă | 2 | Conțin sporangi cu spori.
+    - capsula mușchiului | 2 | Aici se formează sporii.
+    - drojdia de bere | 3 | O celulă face un mugur.
+    - bacteriile | 4 | Celula se împarte în două celule-fiice.
+    :::
+
+    [[mini]]
+- id: spori
+  titlu: "Înmulțirea prin spori"
+  toc: Spori
+  md: |
+    **Sporii** sunt celule specializate, **germinative**, din care se poate forma un organism nou. Se formează din **celule sporogene**, într-o anumită etapă a dezvoltării organismului:
+
+    - la **alge**, pe diferite părți ale corpului;
+    - la **ciuperci**, sub **pălărie**;
+    - la **mușchi**, în **capsula** din vârful tulpiniței;
+    - la **ferigi**, pe fața inferioară a frunzelor, în **sori** (grupări de culoare ruginie de **sporangi** cu spori).
+
+    [[mini]]
+- id: inmugurire
+  titlu: "Înmugurirea și diviziunea celulară"
+  toc: Înmugurire
+  md: |
+    **Drojdiile** sunt **ciuperci microscopice**. Celula crește, formează o umflătură numită **mugur**, iar mugurul crește și formează la rândul lui un mugur. De multe ori mugurul nu se desprinde de celula-mamă și se formează **colonii**. Drojdia de bere se folosește la pâine și bere, iar drojdia de vin la vin: **fermentația** drojdiei e cea mai veche aplicație în industria alimentară.
+
+    **Bacteriile** se înmulțesc prin **diviziune celulară**: în condiții favorabile, celula matură se împarte în **două celule-fiice** la fiecare **20 de minute**, apoi fiecare se împarte din nou. Diviziunea celulară înmulțește organismele **unicelulare** (bacterii, protiste), dar asigură și **creșterea** organismelor pluricelulare și **înlocuirea celulelor moarte**.
+
+    :::rezolvat Exemplu rezolvat: câte bacterii în 2 ore?
+    **Cerința:** O bacterie se împarte la fiecare 20 de minute. Câte bacterii sunt după 2 ore, dacă toate se împart mereu?
+    - 2 ore = 120 de minute, deci sunt 120 : 20 = **6 diviziuni**.
+    - La fiecare diviziune numărul se dublează: 1 → 2 → 4 → 8 → 16 → 32 → **64**.
+    - După 2 ore sunt **64 de bacterii**.
+    :::
+
+    :::randul Rândul tău: o oră
+    La aceeași viteză (o diviziune la 20 de minute), câte bacterii sunt după **1 oră**, pornind de la o singură bacterie?
+    raspuns: 8 | bacterii
+    indiciu: 1 oră = 3 diviziuni; numărul se dublează de fiecare dată.
+    rezolvare: 60 : 20 = 3 diviziuni: 1 → 2 → 4 → **8** bacterii.
+    :::
+
+    **Lucrare practică (acasă, cu un adult):** dizolvi într-un pahar cu apă călduță o linguriță de zahăr și puțină drojdie de bere. Când apare spuma, la microscop se văd celulele ovale ale drojdiei, unele cu mugurași (celule-fiice).
+
+    [[mini]]
+pe_scurt:
+- "Înmulțirea **asexuată** a plantelor: prin organe **vegetative** și prin **spori**."
+- "Vegetativ: **tulpini subterane** (rizom, bulb, tubercul), **butășire**, **altoire**, **marcotaj**."
+- "**Altoirea** îmbină un **altoi** cu un **portaltoi**; dă fructe mai bune și plante mai rezistente."
+- "**Sporii** se formează la alge, ciuperci, **mușchi** (capsulă) și **ferigi** (sori)."
+- "**Drojdia** se înmulțește prin **înmugurire**, **bacteriile** prin **diviziune celulară** (la 20 min)."
+greseli:
+- ["Altoirea se face doar cu semințe.", "Altoirea îmbină un altoi cu un portaltoi, fără semințe."]
+- ["Ferigile au flori și semințe.", "Ferigile se înmulțesc prin spori, din sorii de pe fața inferioară a frunzelor."]
+- ["Drojdia se înmulțește prin spori.", "Drojdia se înmulțește prin înmugurire."]
+glosar:
+- [înmulțire vegetativă, "refacerea unei plante dintr-un organ vegetativ sau fragment"]
+- [butaș, "fragment de rădăcină, tulpină sau frunză care dă o plantă nouă"]
+- [altoire, "îmbinarea unui altoi cu un portaltoi"]
+- [marcotaj, "înrădăcinarea unui lăstar fără a-l desprinde de planta-mamă"]
+- [spor, "celulă specializată din care se formează un organism nou"]
+- [înmugurire, "înmulțire prin formarea unui mugur pe celula-mamă"]
+- [diviziune celulară, "împărțirea unei celule în două celule-fiice"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea VI, lecția „Alte tipuri de reproducere” și lucrarea practică cu drojdie."
+linkuri_subsol:
+- [plante-flori.html, "Lecția anterioară: Înmulțirea plantelor cu flori"]
+- [sistemul-reproducator-om.html, "Lecția următoare: Sistemul reproducător la om"]
+intrebari:
+- {id: "at-m1", at: vegetativa, sec: vegetativa, t: mcq, q: "Cartoful se înmulțește vegetativ prin:", o: ["bulbi", "tuberculi", "rizomi", "spori"], a: 1, e: "Tuberculii sunt tulpini subterane; ceapa are bulb, căpșunul rizom."}
+- {id: "at-m2", at: vegetativa, sec: vegetativa, t: tf, q: "La altoire, planta fixată în pământ se numește portaltoi.", a: true, e: "Altoiul e partea îmbinată."}
+- {id: "at-m3", at: spori, sec: spori, t: mcq, q: "La ferigi, sporii se află în:", o: ["capsula din vârful tulpiniței", "sub pălărie", "sori, pe fața inferioară a frunzelor", "flori"], a: 2, e: "Sorii sunt grupări ruginii de sporangi."}
+- {id: "at-m4", at: spori, sec: spori, t: tf, q: "Mușchii formează spori în capsula din vârful tulpiniței.", a: true, e: "Capsula e locul sporilor la mușchi."}
+- {id: "at-m5", at: inmugurire, sec: inmugurire, t: mcq, q: "Drojdia de bere se înmulțește prin:", o: ["înmugurire", "butășire", "altoire", "marcotaj"], a: 0, e: "Celula face un mugur."}
+- {id: "at-m6", at: inmugurire, sec: inmugurire, t: num, q: "O bacterie se împarte la fiecare 20 de minute. Câte diviziuni au loc în 40 de minute?", a: 2, e: "40 : 20 = 2."}
+- {id: "at-1", at: final, sec: vegetativa, t: match, q: "Potrivește metoda cu exemplul.", pairs: [["butășire", "mușcata"], ["marcotaj", "vița-de-vie"], ["tubercul", "cartoful"], ["bulb", "ceapa"]], e: "Exemple din lecție."}
+- {id: "at-2", at: final, sec: vegetativa, t: mcq, q: "Altoirea e folosită pentru:", o: ["a obține fructe mai bune sau plante mai rezistente", "a produce spori", "a face drojdie", "a face semințe"], a: 0, e: "Crește calitatea și rezistența."}
+- {id: "at-3", at: final, sec: vegetativa, t: tf, q: "Înmulțirea vegetativă poate fi și artificială, făcută de om.", a: true, e: "Butășirea și altoirea sunt exemple."}
+- {id: "at-4", at: final, sec: spori, t: mcq, q: "Sporii ciupercilor se formează:", o: ["sub pălărie", "în rădăcină", "în floare", "în fruct"], a: 0, e: "Sub pălăria ciupercilor."}
+- {id: "at-5", at: final, sec: inmugurire, t: tf, q: "Diviziunea celulară înlocuiește și celulele moarte la organismele pluricelulare.", a: true, e: "Asigură creșterea și înlocuirea celulelor."}
+- {id: "at-6", at: final, sec: inmugurire, t: match, q: "Potrivește organismul cu modul de înmulțire.", pairs: [["drojdia", "înmugurire"], ["bacteria", "diviziune celulară"], ["feriga", "spori"]], e: "Fiecare are modul ei."}
+- {id: "at-7", at: final, sec: inmugurire, t: mcq, q: "Fermentația drojdiei se folosește la:", o: ["pâine și bere", "altoire", "polenizare", "germinație"], a: 0, e: "Drojdia de bere la pâine și bere, cea de vin la vin."}

@@ -1,0 +1,187 @@
+slug: plante-flori
+titlu: "Înmulțirea plantelor cu flori"
+eticheta: "Biologie · Unitatea 6 · Lecția 1 din 6"
+intrebare: "Cum ajunge un grăunte de polen de pe o floare pe alta, și cum se face din ea un fruct?"
+intro: "Floarea e „fabrica de semințe” a plantei. Urmărești drumul de la **floare** la **polenizare**, **fecundație**, **fruct**, **sămânță** și **germinație**."
+durata: cam 30 de minute
+descriere: "Înmulțirea plantelor cu flori pentru clasa a VII-a: floarea, polenizarea și fecundația, fructul, sămânța, germinația și ciclul de viață al plantelor."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O floare cu petale, stamine și pistil, și o albină care se apropie">
+  <rect x="192" y="240" width="16" height="130" fill="#7bdc8f"/>
+  <path d="M200 240 C120 230 70 160 84 80 C130 120 180 170 200 240Z M200 240 C280 230 330 160 316 80 C270 120 220 170 200 240Z" fill="rgba(255,255,255,.28)" stroke="#fff" stroke-width="4"/>
+  <path d="M200 240 L200 140" stroke="#ffd166" stroke-width="8"/><ellipse cx="200" cy="130" rx="16" ry="10" fill="#ffd166"/>
+  <path d="M170 238 C150 200 146 170 146 150 M230 238 C250 200 254 170 254 150" stroke="#fff" stroke-width="4" fill="none"/>
+  <ellipse cx="146" cy="144" rx="10" ry="14" fill="#ffd166"/><ellipse cx="254" cy="144" rx="10" ry="14" fill="#ffd166"/>
+  <text x="270" y="70" fill="#fff" font-size="17" font-family="Georgia,serif">petală</text>
+  <text x="222" y="120" fill="#fff" font-size="17" font-family="Georgia,serif">stigmat</text>
+  <text x="40" y="210" fill="#fff" font-size="17" font-family="Georgia,serif">stamină</text>
+  </svg>
+desen_note:
+  "petală": "Petalele sunt de obicei viu colorate, ca să atragă insectele; toate petalele formează corola."
+  "stigmat": "Vârful lipicios al gineceului: pe el ajunge polenul la polenizare."
+  "stamină": "Partea bărbătească a florii: filament și antere cu polen."
+ghiceste:
+  intrebare: "O albină se plimbă dintr-o floare de măr în alta. Ce face, fără să știe, pentru măr?"
+  variante: "a) polenizează floarea (transportă polen) · b) mănâncă fructul · c) o ajută să facă nectar din apă"
+  raspuns: |
+    **a)** Albina duce **polen** de pe stamine pe stigmatul altei flori: asta e **polenizarea încrucișată**, făcută de insecte. Fără ea, floarea nu face fruct și semințe.
+sectiuni:
+- id: floare
+  titlu: "Floarea"
+  toc: Floarea
+  md: |
+    O floare formată pe deplin are: **pedicel**, **receptacul** (suport), **învelișuri florale** (**sepalele** = caliciul, **petalele** = corola; la unele, **tepale**) și **organele de reproducere sexuată**: **androceul** (staminele) și **gineceul** (pistilul).
+
+    :::cards
+    **Stamina** = partea **bărbătească**: **filament** + **anteră cu polen** (din care se formează **gameții bărbătești**).
+    **Gineceul** = partea **femeiască**: **ovar** (cu **ovule**, din care se formează **gameții femeiești**), **stil**, **stigmat** lipicios.
+    :::
+
+    [[lab floarea]]
+
+    Florile pot fi **hermafrodite** (și părți bărbătești, și femeiești: măceșul), **unisexuate monoice** (flori bărbătești și femeiești pe aceeași plantă: porumbul) sau **unisexuate dioice** (pe plante diferite: cânepa). Pot fi **solitare** (trandafir) sau grupate în **inflorescențe** (floarea-soarelui).
+
+    [[mini]]
+- id: polenizare
+  titlu: "Polenizarea și fecundația"
+  toc: Polenizare
+  md: |
+    Floarea face fructe și semințe doar după **polenizare** și apoi **fecundație**.
+
+    **Polenizarea** = transportul polenului de pe stamină pe **stigmatul** gineceului. Poate fi **directă** (aceeași floare: lalea, mazăre) sau **încrucișată** (polenul ajunge pe altă floare: măceș, rapiță). Se face natural (**vânt**, **animale**: insecte, păsări, mamifere) sau **artificial**, de către om.
+
+    **Fecundația:** grăuncioarele de polen „încolțesc” pe stigmat, formează un **tub polinic** care coboară prin stil la ovar. Un **gamet bărbătesc** se unește cu un **gamet femeiesc** din ovul și rezultă **celula-ou (zigotul)**, din care se formează **embrionul**. Apoi **ovulele devin semințe**, iar **ovarul devine fruct**.
+
+    **Gimnospermele** au semințe neînchise în fruct; **angiospermele**, semințe închise în fruct.
+
+    :::ordine De la polen la fruct
+    intrebare: Pune în ordine etapele.
+    - Polenul ajunge pe stigmat | Polenizarea.
+    - Se formează tubul polinic | Coboară prin stil spre ovar.
+    - Gametul bărbătesc se unește cu cel femeiesc din ovul | Fecundația: rezultă zigotul.
+    - Ovulele devin semințe, ovarul devine fruct | Zigotul formează embrionul din sămânță.
+    :::
+
+    :::ro Mierea de salcâm
+    Salcâmul (*Robinia pseudoacacia*) înflorește primăvara și atrage multe albine; **mierea de salcâm** e unul dintre tipurile de miere monoflorală produse în România. Salcâmul se bucură de polenizare, iar albina de nectar: o relație din care câștigă amândoi.
+    :::
+
+    [[mini]]
+- id: fruct
+  titlu: "Fructul"
+  toc: Fructul
+  md: |
+    **Fructul** se formează prin transformarea **ovarului** după fecundație. Protejează sămânța și ajută la răspândirea ei. Are **pericarp** (din peretele ovarului): **epicarp** (pieliță), **mezocarp** (mijlociu) și **endocarp** (intern; la prună, cais, cireașă, piersică devine **sâmburele** lemnos).
+
+    Fructele se împart, după consistența pericarpului, în **uscate** și **cărnoase**; cele care se deschid la maturitate sunt **dehiscente**, celelalte **indehiscente**.
+
+    :::cards
+    **Uscate indehiscente** nu se deschid: alun, stejar (pericarp tare), păpădie, floarea-soarelui, porumb, grâu, arțar și frasin (aripioare, pentru vânt).
+    **Uscate dehiscente** se deschid: păstaia (mazăre, fasole), rapița și varza (în trei), macul și crinul (prin pori sau valve).
+    **Cărnoase** simple (cireș, vișin), compuse (mur, zmeur), poame (bace) la vița-de-vie și tomate.
+    **Fructe false** formate din ovar și alte elemente florale: măceș, căpșun.
+    :::
+
+    :::sortare Cum e fructul?
+    nota: Gândește-te: se deschide la maturitate? E cărnos sau uscat?
+    cutii: Uscat indehiscent | Uscat dehiscent | Cărnos | Fruct fals
+    - alunul | 1 | Pericarp tare, nu se deschide.
+    - porumbul | 1 | Nu se deschide; sămânța e lipită de pereții fructului.
+    - arțarul | 1 | Are aripioare pentru transport cu vântul.
+    - păstaia de fasole | 2 | Se deschide în două.
+    - macul | 2 | Se deschide prin pori.
+    - cireașa | 3 | Fruct cărnos simplu.
+    - zmeura | 3 | Fruct cărnos compus.
+    - tomata | 3 | Bacă (poamă).
+    - măceșul | 4 | Se formează din ovar și alte elemente florale.
+    - căpșunul | 4 | Fruct fals.
+    :::
+
+    [[mini]]
+- id: samanta
+  titlu: "Sămânța și germinația"
+  toc: Sămânța
+  md: |
+    **Sămânța** provine din **ovul**, după fecundație. Are **tegument** (învelișul, protejează embrionul), **embrion** (din zigot: **rădăciniță**, **tulpiniță**, **mugurașul**, cu unul sau două **cotiledoane**) și, la unele, **endosperm** (albumen) cu **substanțe de rezervă**: amidon, proteine sau ulei.
+
+    După numărul de cotiledoane, angiospermele sunt **dicotiledonate** (fasole, cartof) și **monocotiledonate** (porumb, lalea).
+
+    **Germinația** e trecerea embrionului de la **viața latentă** la **viața activă**:
+
+    :::ordine Germinația fasolei
+    intrebare: Pune în ordine etapele germinației.
+    - Semințele se îmbibă cu apă și se umflă | Apa pornește procesul.
+    - Tegumentul crapă și iese rădăciniță | Se orientează în jos; formează rădăcina cu perișori absorbanți.
+    - Tulpinița crește în sus | Devine tulpină.
+    - Mugurașul formează primele frunze | Frunzele hrănesc planta.
+    - Cotiledoanele se usucă și cad | Rezervele s-au consumat.
+    :::
+
+    **Condițiile interne:** semințe sănătoase, nestrivite, mature și cu embrionul viu. **Condițiile externe:** **apă**, **aer** (oxigen, pentru respirație) și **căldură**. **Lumina nu e necesară** pentru încolțire, dar devine necesară când planta începe să crească.
+
+    :::rezolvat Exemplu rezolvat: ce condiții lipsesc?
+    **Cerința:** Niște semințe de fasole puse la uscat în pahar nu încolțesc. Ce condiție externă lipsește?
+    - Semințele au nevoie de **apă**, **aer** și **căldură**.
+    - Au aer și căldură (sunt în cameră), dar sunt **uscate**.
+    - Lipsește **apa**: ea umflă sămânța și pornește creșterea embrionului.
+    :::
+
+    :::randul Rândul tău: două cotiledoane
+    Fasolea are semințe cu două cotiledoane. Cum se numește grupa de angiosperme din care face parte?
+    raspuns: dicotiledonate / dicotiledonată
+    indiciu: Di = doi.
+    rezolvare: **Dicotiledonate** (fasole, cartof); porumbul și laleaua sunt monocotiledonate.
+    :::
+
+    [[mini]]
+- id: crestere
+  titlu: "Creșterea și dezvoltarea plantelor"
+  toc: Creștere
+  md: |
+    **Creșterea** e un proces **cantitativ, ireversibil**, prin sporirea numărului de celule. **Dezvoltarea** e un proces **calitativ**: zigot (celulă-ou) → embrion → plantulă → plantă tânără → plantă cu flori, fructe, semințe.
+
+    Factorii de mediu care influențează creșterea și dezvoltarea: **lumina**, **temperatura**, **apa**, **aerul** (CO₂ și O₂) și **substanțele minerale**.
+
+    **Ciclul de viață** începe de la sămânță și se termină cu formarea unei noi semințe. Se poate face într-un an (plante **anuale**: porumb, fasole, mazăre), în doi ani (**bienale**: morcov, sfeclă, varză) sau în mai mulți ani (**perene**: măceș, viță-de-vie, salcâm, ghiocel, lalea).
+
+    **Lucrări practice:** ții semințe de fasole în trei pahare (uscate, pe jumătate acoperite cu apă, acoperite complet): încolțesc cele cu apă și aer, nu cele necoperite complet sub apă (le lipsește aerul). Și poți compara încolțirea la 4–6 °C și la 20–22 °C: la temperatură mică încolțesc mai puține și mai încet.
+
+    [[mini]]
+pe_scurt:
+- "Floarea: **sepale** (caliciu), **petale** (corolă), **androceu** (stamine) și **gineceu** (ovar, stil, stigmat)."
+- "**Polenizarea** = polen pe **stigmat**: directă sau **încrucișată**; prin vânt, animale sau om."
+- "**Fecundația**: tub polinic, unirea gameților, **zigot**; ovulele devin **semințe**, ovarul devine **fruct**."
+- "Fructul are **pericarp**; poate fi **uscat** sau **cărnos**, **dehiscent** sau indehiscent; **măceșul** și căpșunul sunt fructe false."
+- "Sămânța: **tegument**, **embrion**, **endosperm**; plantele sunt **dicotiledonate** sau **monocotiledonate**."
+- "Germinația cere **apă**, **aer** și **căldură**; plantele sunt **anuale**, **bienale** sau **perene**."
+greseli:
+- ["Polenizarea și fecundația sunt același lucru.", "Polenizarea = polenul ajunge pe stigmat; fecundația = unirea gameților din ovul."]
+- ["Sămânța se formează din ovar, fructul din ovul.", "Ovulul devine sămânță, ovarul devine fruct."]
+- ["Sămânța are nevoie de lumină ca să încolțească.", "Încolțirea cere apă, aer și căldură; lumina e necesară mai târziu, la creștere."]
+glosar:
+- [polenizare, "transportul polenului pe stigmat"]
+- [fecundație, "unirea gametului bărbătesc cu cel femeiesc, rezultând zigotul"]
+- [gamet, "celulă sexuală"]
+- [zigot, "celula-ou rezultată din fecundație"]
+- [pericarp, "peretele fructului, din epicarp, mezocarp și endocarp"]
+- [germinație, "trecerea embrionului de la viața latentă la cea activă"]
+- [cotiledon, "frunză embrionară din sămânță, cu rezerve"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea VI, lecția „Înmulțirea plantelor cu flori” și lucrările practice."
+- "[Typicity of Romanian Robinia pseudoacacia honey](https://pmc.ncbi.nlm.nih.gov/articles/PMC6836064) (PMC, NIH): mierea de salcâm printre mierile românești."
+linkuri_subsol:
+- [alte-tipuri-reproducere.html, "Lecția următoare: Alte tipuri de reproducere"]
+intrebari:
+- {id: "pf-m1", at: floare, sec: floare, t: mcq, q: "Totalitatea petalelor formează:", o: ["caliciul", "corola", "androceul", "gineceul"], a: 1, e: "Sepalele formează caliciul, petalele corola."}
+- {id: "pf-m2", at: floare, sec: floare, t: tf, q: "Porumbul are flori unisexuate monoice.", a: true, e: "Flori bărbătești și femeiești pe aceeași plantă."}
+- {id: "pf-m3", at: polenizare, sec: polenizare, t: mcq, q: "Polenizarea încrucișată înseamnă că polenul ajunge:", o: ["pe stigmatul aceleiași flori", "pe stigmatul altei flori", "în ovul direct", "pe petale"], a: 1, e: "Directă = aceeași floare."}
+- {id: "pf-m4", at: polenizare, sec: polenizare, t: tf, q: "După fecundație, ovarul devine fruct.", a: true, e: "Ovulele devin semințe."}
+- {id: "pf-m5", at: fruct, sec: fruct, t: mcq, q: "Păstaia de fasole este un fruct:", o: ["uscat dehiscent", "uscat indehiscent", "cărnos", "fals"], a: 0, e: "Se deschide în două la maturitate."}
+- {id: "pf-m6", at: samanta, sec: samanta, t: mcq, q: "Porumbul face parte din angiospermele:", o: ["dicotiledonate", "monocotiledonate", "gimnosperme", "bienale"], a: 1, e: "Fasolea și cartoful sunt dicotiledonate."}
+- {id: "pf-1", at: final, sec: floare, t: match, q: "Potrivește partea florii cu rolul ei.", pairs: [["sepale", "protejează floarea"], ["petale", "atrag insectele"], ["stamine", "produc polen"], ["ovar", "conține ovulele"]], e: "Fiecare parte are rolul ei."}
+- {id: "pf-2", at: final, sec: polenizare, t: mcq, q: "Unirea gametului din polen cu cel din ovul se numește:", o: ["polenizare", "fecundație", "germinație", "altoire"], a: 1, e: "Rezultă zigotul."}
+- {id: "pf-3", at: final, sec: fruct, t: tf, q: "Măceșul și căpșunul sunt fructe false.", a: true, e: "Se formează din ovar și alte elemente florale."}
+- {id: "pf-4", at: final, sec: samanta, t: tf, q: "Sămânța se formează din ovul.", a: true, e: "Iar fructul din ovar."}
+- {id: "pf-5", at: final, sec: samanta, t: mcq, q: "Care nu e condiție externă a germinației?", o: ["apa", "aerul", "căldura", "embrionul viu"], a: 3, e: "Embrionul viu e o condiție internă."}
+- {id: "pf-6", at: final, sec: crestere, t: match, q: "Potrivește tipul de plantă cu exemplul.", pairs: [["anuală", "fasole"], ["bienală", "morcov"], ["perenă", "viță-de-vie"]], e: "După numărul de ani al ciclului de viață."}
+- {id: "pf-7", at: final, sec: crestere, t: tf, q: "Creșterea e un proces calitativ, iar dezvoltarea unul cantitativ.", a: false, e: "Invers: creșterea e cantitativă (mai multe celule), dezvoltarea e calitativă (stadii)."}

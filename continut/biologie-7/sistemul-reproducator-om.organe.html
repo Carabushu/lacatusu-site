@@ -1,0 +1,29 @@
+<div class="lab" id="lab-organe">
+<h3>Laborator: organele reproducătoare, pe rând</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="chips" style="display:flex;flex-wrap:wrap;gap:8px;margin:10px 0"><button class="chip" data-k="testicule">Testicule</button><button class="chip" data-k="canale">Canale spermatice</button><button class="chip" data-k="uretra">Uretra</button><button class="chip" data-k="prostata">Prostata</button><button class="chip" data-k="scrot">Scrot</button><button class="chip" data-k="ovare">Ovare</button><button class="chip" data-k="trompe">Trompe uterine</button><button class="chip" data-k="uter">Uter</button><button class="chip" data-k="vagin">Vagin</button><button class="chip" data-k="vulva">Vulvă</button><button class="chip" data-k="mamare">Glande mamare</button></div>
+<div class="out" aria-live="polite" style="min-height:4.5em">Atinge un organ ca să afli ce face.</div>
+<div class="ctl-joc" style="display:none;margin-top:8px"><button class="nxt">Altă întrebare</button></div>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-organe'), out = lab.querySelector('.out');
+const T = {"testicule": ["Testicule", "Glandele sexuale masculine, în scrot: produc spermatozoizi (funcție exocrină) și testosteron (funcție endocrină).", "Aici se produc spermatozoizii și hormonii sexuali masculini."], "canale": ["Canale spermatice", "Căile reproducătoare masculine: spermatozoizii părăsesc testiculele prin ele.", "Prin ele spermatozoizii pleacă din testicule."], "uretra": ["Uretra", "Ultima parte a căilor masculine; segment comun pentru urină și spermă.", "Organul care duce și urina, și sperma."], "prostata": ["Prostata", "Glandă anexă sub vezica urinară, în jurul începutului uretrei; secretă lichid spermatic.", "Glandă anexă care înconjoară începutul uretrei, sub vezica urinară."], "scrot": ["Scrot", "Prelungire a pielii care acoperă testiculele.", "Prelungirea pielii care acoperă testiculele."], "ovare": ["Ovare", "Glandele sexuale feminine, în bazin: produc ovule (exocrin) și estrogeni și progesteron (endocrin).", "Aici se produc ovulele și hormonii sexuali feminini."], "trompe": ["Trompe uterine", "Canale de 7–12 cm între ovar și uter, cu cili: captează ovulul; aici poate avea loc fecundația.", "Aici poate avea loc fecundația și captează ovulul."], "uter": ["Uter", "Organ cavitar și muscular, în formă de pară, de 6–7 cm; găzduiește sarcina; în mucoasa lui se formează placenta.", "Organul muscular în care se dezvoltă copilul în cele nouă luni de sarcină."], "vagin": ["Vagin", "Ultima parte a căilor genitale feminine, de la colul uterin spre exterior.", "Ultima parte a căilor genitale feminine."], "vulva": ["Vulvă", "Organele sexuale externe feminine: mărginește orificiul urinar și pe cel vaginal.", "Organele sexuale externe feminine."], "mamare": ["Glande mamare", "Glande anexe aflate pe torace, fără legătură directă cu organele genitale; secretă lapte.", "Glandele anexe care secretă lapte."]};
+const chips = lab.querySelectorAll('.chip');
+let joc = false, tgt = null, ok = 0, tot = 0, first = true;
+chips.forEach(c => c.style.cssText = 'min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid var(--acc);background:#fff;color:var(--acc);font:inherit;cursor:pointer');
+const mark = k => chips.forEach(c => { const on = c.dataset.k === k; c.style.background = on ? 'var(--acc)' : '#fff'; c.style.color = on ? '#fff' : 'var(--acc)'; });
+const show = k => { out.innerHTML = '<b>' + T[k][0] + '.</b> ' + T[k][1]; mark(k); };
+const ask = () => { const ks = Object.keys(T); tgt = ks[Math.floor(Math.random() * ks.length)]; first = true; mark(null);
+  out.innerHTML = '<b>Întrebarea ' + (tot + 1) + ':</b> ' + T[tgt][2]; };
+chips.forEach(c => c.addEventListener('click', () => { const k = c.dataset.k; if (!joc) return show(k);
+  if (!tgt) return;
+  if (k === tgt) { if (first) ok++; tot++; out.innerHTML = '<span style="color:var(--good)">✔ Corect!</span> ' + T[k][1] + ' <i>(' + ok + ' din ' + tot + ' din prima încercare)</i>'; mark(k); tgt = null; }
+  else { first = false; out.innerHTML = '<span style="color:var(--bad)">✘ Nu, „' + T[k][0].toLowerCase() + '” nu se potrivește.</span> Mai încearcă.'; } }));
+lab.querySelector('.nxt').addEventListener('click', ask);
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+ lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); joc = b.dataset.m === 'joc';
+ lab.querySelector('.ctl-joc').style.display = joc ? 'block' : 'none';
+ if (joc) { ok = 0; tot = 0; ask(); } else { mark(null); out.textContent = "Atinge un organ ca să afli ce face."; } }));
+}
+</script>

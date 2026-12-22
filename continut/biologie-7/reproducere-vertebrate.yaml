@@ -1,0 +1,160 @@
+slug: reproducere-vertebrate
+titlu: "Particularități ale reproducerii la vertebrate"
+eticheta: "Biologie · Unitatea 6 · Lecția 5 din 6"
+intrebare: "De ce un pește depune mii de icre, iar o pasăre doar câteva ouă pe care le clocește?"
+intro: "Compari cum se înmulțesc **peștii**, **amfibienii**, **reptilele**, **păsările** și **mamiferele**: unde are loc **fecundația**, cum arată **oul** și cât de mult se ocupă părinții de pui."
+durata: cam 30 de minute
+descriere: "Reproducerea la vertebrate, biologie clasa a VII-a: fecundația externă și internă, metamorfoza amfibienilor, oul reptilelor și păsărilor, mamifere ovipare, marsupiale și placentare."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Ciclul broaștei: ouă în apă, mormoloc și broască adultă">
+  <rect x="0" y="260" width="400" height="140" fill="rgba(255,255,255,.18)"/>
+  <g fill="#fff" opacity=".9"><circle cx="60" cy="300" r="12"/><circle cx="84" cy="312" r="12"/><circle cx="64" cy="328" r="12"/><circle cx="88" cy="336" r="12"/></g>
+  <circle cx="60" cy="300" r="4" fill="#1b4332"/><circle cx="84" cy="312" r="4" fill="#1b4332"/><circle cx="64" cy="328" r="4" fill="#1b4332"/><circle cx="88" cy="336" r="4" fill="#1b4332"/>
+  <ellipse cx="210" cy="310" rx="30" ry="18" fill="#ffd166"/><path d="M240 310 C270 300 280 322 300 312" stroke="#ffd166" stroke-width="6" fill="none"/>
+  <ellipse cx="320" cy="120" rx="44" ry="30" fill="#7bdc8f"/><circle cx="302" cy="98" r="10" fill="#fff"/><circle cx="338" cy="98" r="10" fill="#fff"/>
+  <path d="M280 138 L250 172 M360 138 L390 172" stroke="#7bdc8f" stroke-width="8" stroke-linecap="round"/>
+  <text x="26" y="378" fill="#fff" font-size="17" font-family="Georgia,serif">ouă</text>
+  <text x="168" y="360" fill="#fff" font-size="17" font-family="Georgia,serif">mormoloc</text>
+  <text x="280" y="190" fill="#fff" font-size="17" font-family="Georgia,serif">broască</text>
+  </svg>
+desen_note:
+  "ouă": "Ouăle amfibienilor sunt depuse în apă sau în locuri umede; în ele, zigotul se divide și formează embrionul."
+  "mormoloc": "Larva acvatică a amfibienilor, cu branhii externe; trece prin metamorfoză."
+  "broască": "Adultul amfibianului, după metamorfoză: apar membrele și dispare coada."
+ghiceste:
+  intrebare: "Care animal iese din ou ca o „versiune mică” a adultului, fără stadiu de larvă?"
+  variante: "a) broasca · b) șopârla · c) peștele"
+  raspuns: |
+    **b)** **Reptilele** (șopârla) au **dezvoltare directă**: din ou ies pui complet dezvoltați. Broasca trece printr-un **mormoloc** și prin **metamorfoză**.
+sectiuni:
+- id: fecundatia
+  titlu: "Fecundația externă și internă. Peștii"
+  toc: Fecundația
+  md: |
+    La toate vertebratele, sistemele reproducătoare au **glande sexuale** și **căi reproducătoare**. Fecundația poate fi **externă** sau **internă**.
+
+    :::cards
+    **Fecundația externă** (pești, unii amfibieni): femela depune ovulele în apă, masculul elimină spermatozoizii peste ele.
+    **Fecundația internă** (unii amfibieni, reptile, păsări, mamifere): apare odată cu adaptarea la mediul **terestru**; ovulele sunt protejate în corpul femelei, unde masculul depune spermatozoizii.
+    :::
+
+    La **pești** fecundația e de regulă externă. Ouăle (**icrele**) nu sunt protejate sau îngrijite, așa că **foarte puține** ajung la stadiul de adult; de aceea sunt atât de multe. Din ouă ies **larve**, apoi stadii tinere, apoi adulți.
+
+    Unii pești au fecundație **internă**: de exemplu rechinii. La **căluțul-de-mare**, femela depune icrele într-o pungă a masculului, care le păstrează până eclozează puii.
+
+    [[lab grupe]]
+
+    [[mini]]
+- id: amfibieni
+  titlu: "Amfibienii și metamorfoza"
+  toc: Amfibieni
+  md: |
+    Fecundația poate fi **externă** sau **internă**, în funcție de specie. Ouăle sunt depuse în **apă** sau în locuri **umede**. În ou, prin diviziunea zigotului, se formează **embrionul**; la ieșire e o **larvă acvatică**, **mormolocul**, asemănător peștilor, cu **branhii externe**.
+
+    Treptat branhiile sunt acoperite și dispar, apar **membrele posterioare**, apoi cele **anterioare**, iar la sfârșit coada se reduce și dispare. Toate aceste schimbări se numesc **metamorfoză**.
+
+    :::ordine Metamorfoza broaștei
+    intrebare: Pune în ordine schimbările mormolocului.
+    - Mormolocul are branhii externe | Seamănă cu un pește.
+    - Branhiile externe sunt acoperite și dispar | Se schimbă respirația.
+    - Apar membrele posterioare | Primele picioare.
+    - Apar membrele anterioare | Urmează membrele din față.
+    - Coada se reduce și dispare | Ultima schimbare.
+    :::
+
+    :::rezolvat Exemplu rezolvat: mai puține ouă, mai multă grijă
+    **Cerința:** De ce animalele cu fecundație internă depun mult mai puține ouă decât peștii?
+    - La pești ouăle nu sunt protejate, așa că aproape toate se pierd.
+    - La fecundația internă ovulele sunt **protejate** în corpul femelei, iar ouăle au coajă și părinții se ocupă de ele.
+    - Un număr mic de ouă ajunge deci să dea adulți.
+    :::
+
+    :::randul Rândul tău: schimbarea
+    Cum se numește totalitatea schimbărilor prin care mormolocul devine broască?
+    raspuns: metamorfoză / metamorfoza
+    indiciu: Cuvântul vine din „meta” = schimbare.
+    rezolvare: **Metamorfoza**: dispar branhiile și coada, apar membrele.
+    :::
+
+    [[mini]]
+- id: reptile-pasari
+  titlu: "Reptilele și păsările: oul"
+  toc: Reptile și păsări
+  md: |
+    La **reptile** fecundația este **internă**. **Oul** e o adaptare care le face independente de apă: are **coajă calcaroasă** sau **membrană pergamentoasă** ce protejează de uscăciune și lasă, prin pori, schimbul de gaze. Conține **albuș** (rezervă de apă și proteine) și **anexe**: **cavitatea amniotică**, cu **lichid amniotic** (protejează embrionul de șocuri), alte anexe pentru respirație și excreție. Din ou ies pui **complet dezvoltați**, fără larvă: **dezvoltare directă**.
+
+    **Păsările** au fecundație internă și ouă foarte asemănătoare celor de reptile: **coajă**, **albuș**, **gălbenuș** (rezervă de hrană), **cameră cu aer**, lichid amniotic, anexe. Au comportamente instinctuale mai complexe: **dansuri nupțiale**, **construirea cuibului**, **clocirea** și **grija față de pui**.
+
+    :::ro Pelicanii din Delta Dunării
+    În Delta Dunării, la Roșca-Buhaiova, se află cea mai mare colonie de **pelicani comuni** din Europa: în 2016 au fost numărați peste 18 600 de pelicani acolo. Sursă: [Romania Insider](https://www.romania-insider.com/society/romania-largest-colony-great-white-pelicans-europe).
+    :::
+
+    [[mini]]
+- id: mamifere
+  titlu: "Mamiferele"
+  toc: Mamifere
+  md: |
+    Fecundația este **internă**. Puii sug **lapte** din **glandele mamare**, răspândite în piele (câmpul mamar).
+
+    :::cards
+    **Ornitorincul** se înmulțește prin **ouă**: dovadă că mamiferele provin din reptile.
+    **Marsupialele** (cangurul, koala) nasc **embrioni**, pui incomplet dezvoltați; își continuă evoluția în **marsupiu** (pungă a pielii cu glande mamare). Cangurul părăsește marsupiul după circa **nouă luni**.
+    **Placentarele** (inclusiv omul) nasc pui **complet dezvoltați**; embrionul se dezvoltă în uter, cu ajutorul **placentei**.
+    :::
+
+    Specii **ovipare** depun ouă; **ovovivipare** păstrează ouăle în corp până când embrionii sunt dezvoltați, iar puii ies imediat; **vivipare** își dezvoltă embrionii în corp, cu ajutorul anexelor care formează **placenta** (sau o structură asemănătoare). Puii de mamifere învață de la adulți comportamente, prin **reflexe condiționate**.
+
+    :::sortare Cine se înmulțește cum?
+    nota: Gândește-te la fecundație, ou și îngrijirea puilor.
+    cutii: Pești | Amfibieni | Reptile | Păsări | Mamifere
+    - icre depuse în apă și puține grijă părintească | 1 | Fecundația e externă.
+    - mormoloc cu branhii externe | 2 | Larvă acvatică.
+    - metamorfoză | 2 | Amfibienii trec prin metamorfoză.
+    - ou cu coajă pergamentoasă, fără larvă | 3 | Dezvoltare directă.
+    - ou cu cameră cu aer și gălbenuș | 4 | Oul păsărilor.
+    - dansuri nupțiale și clocit | 4 | Comportamente instinctuale complexe.
+    - cangur cu marsupiu | 5 | Marsupialele.
+    - ornitorincul care face ouă | 5 | Mamifer ovipar.
+    - placentă | 5 | Mamiferele placentare.
+    - puii sug lapte | 5 | Glande mamare.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Fecundația externă** (pești, unii amfibieni) și **internă** (adaptare la mediul terestru)."
+- "**Peștii**: icre nefecundate depuse în apă, **puține** ajung adulți."
+- "**Amfibienii**: **mormoloc** cu branhii externe, **metamorfoză** în broască."
+- "**Reptilele** și **păsările** au **ou** cu coajă, albuș și anexe; **dezvoltare directă**."
+- "**Mamifere**: **ornitorinc** (ouă), **marsupiale** (marsupiu), **placentare** (om)."
+greseli:
+- ["Toate vertebratele au fecundație internă.", "Peștii și unii amfibieni au fecundație externă."]
+- ["Reptilele trec prin metamorfoză, ca amfibienii.", "Reptilele au dezvoltare directă, fără larvă."]
+- ["Toate mamiferele nasc pui complet dezvoltați.", "Ornitorincul face ouă, marsupialele nasc embrioni."]
+glosar:
+- [fecundație externă, "gameții se unesc în afara corpului femelei, în apă"]
+- [fecundație internă, "gameții se unesc în corpul femelei"]
+- [metamorfoză, "schimbările prin care o larvă devine adult"]
+- [mormoloc, "larva acvatică a amfibienilor"]
+- [marsupiu, "pungă a pielii în care se dezvoltă puii marsupialelor"]
+- [ovipar, "care depune ouă"]
+- [vivipar, "care își dezvoltă embrionii în corp, cu placentă"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea VI, lecția „Particularități ale reproducerii sexuate la vertebrate”."
+- "[Romania Insider](https://www.romania-insider.com/society/romania-largest-colony-great-white-pelicans-europe): colonia de pelicani comuni de la Roșca-Buhaiova, Delta Dunării (2016)."
+linkuri_subsol:
+- [reproducerea-om.html, "Lecția anterioară: Reproducerea la om"]
+- [reproducerea.html, "Lecția următoare: Recapitulare"]
+intrebari:
+- {id: "rv-m1", at: fecundatia, sec: fecundatia, t: mcq, q: "Fecundația externă apare la:", o: ["pești", "reptile", "păsări", "mamifere"], a: 0, e: "Și la unii amfibieni."}
+- {id: "rv-m2", at: fecundatia, sec: fecundatia, t: tf, q: "La pești, ouăle sunt, în general, îngrijite de părinți.", a: false, e: "De regulă nu; de aceea puține ajung adulți."}
+- {id: "rv-m3", at: amfibieni, sec: amfibieni, t: mcq, q: "Larva acvatică a amfibienilor se numește:", o: ["mormoloc", "pui", "embrion", "icră"], a: 0, e: "Are branhii externe."}
+- {id: "rv-m4", at: amfibieni, sec: amfibieni, t: tf, q: "Ultima modificare a metamorfozei este dispariția cozii.", a: true, e: "Apar mai întâi membrele posterioare, apoi cele anterioare."}
+- {id: "rv-m5", at: reptile-pasari, sec: reptile-pasari, t: mcq, q: "Gălbenușul oului de pasăre este:", o: ["rezervă de hrană", "rezervă de apă", "coajă", "cameră cu aer"], a: 0, e: "Albușul = rezervă de apă."}
+- {id: "rv-m6", at: mamifere, sec: mamifere, t: mcq, q: "Mamiferul care se înmulțește prin ouă este:", o: ["cangurul", "ornitorincul", "omul", "câinele"], a: 1, e: "Ornitorincul."}
+- {id: "rv-1", at: final, sec: fecundatia, t: match, q: "Potrivește tipul de fecundație cu grupa.", pairs: [["pești", "externă"], ["reptile", "internă"], ["păsări", "internă"], ["mamifere", "internă"]], e: "Fecundația internă e legată de viața terestră."}
+- {id: "rv-2", at: final, sec: amfibieni, t: tf, q: "Reptilele trec printr-un stadiu de larvă, ca amfibienii.", a: false, e: "Au dezvoltare directă."}
+- {id: "rv-3", at: final, sec: reptile-pasari, t: mcq, q: "Oul reptilelor le face independente de:", o: ["mediul acvatic", "aer", "temperatură", "hrană"], a: 0, e: "Coaja îl protejează de uscăciune."}
+- {id: "rv-4", at: final, sec: reptile-pasari, t: match, q: "Potrivește partea oului cu rolul ei.", pairs: [["coajă", "protejează de uscăciune"], ["albuș", "rezerva de apă și proteine"], ["gălbenuș", "rezerva de hrană"], ["lichid amniotic", "protejează embrionul"]], e: "Alcătuirea oului."}
+- {id: "rv-5", at: final, sec: reptile-pasari, t: tf, q: "Dansurile nupțiale și clocirea sunt comportamente ale păsărilor.", a: true, e: "Instincte complexe."}
+- {id: "rv-6", at: final, sec: mamifere, t: mcq, q: "Cangurul nou-născut își continuă dezvoltarea în:", o: ["marsupiu", "uter", "ou", "cuib"], a: 0, e: "Părăsește marsupiul după circa nouă luni."}
+- {id: "rv-7", at: final, sec: mamifere, t: tf, q: "Mamiferele placentare nasc pui complet dezvoltați.", a: true, e: "Include omul."}
