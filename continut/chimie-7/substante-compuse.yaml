@@ -1,0 +1,121 @@
+slug: substante-compuse
+titlu: "Substanțe compuse. Clasificare"
+eticheta: "Chimie · Unitatea 5 · Lecția 3 din 8"
+intrebare: "Cum pot ieși substanțe cu totul noi când arzi o panglică de magneziu?"
+intro: "Din puține elemente se pot face milioane de substanțe. Vezi cum se **obține o substanță compusă** și cum se împart ele în patru clase: **oxizi**, **baze**, **acizi**, **săruri**."
+durata: cam 20 de minute
+descriere: "Substanțe compuse, clasificare în oxizi, baze, acizi și săruri, chimie clasa a VII-a: formule generale, magneziul care arde, joc de sortare."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Patru casete: oxizi, baze, acizi, săruri">
+  <g stroke="#fff" stroke-width="4"><rect x="50" y="90" width="130" height="90" rx="12" fill="#e03131"/><rect x="220" y="90" width="130" height="90" rx="12" fill="#1971c2"/><rect x="50" y="210" width="130" height="90" rx="12" fill="#f08c00"/><rect x="220" y="210" width="130" height="90" rx="12" fill="#2f9e44"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-size="22" font-weight="700"><text x="115" y="143">oxizi</text><text x="285" y="143">baze</text><text x="115" y="263">acizi</text><text x="285" y="263">săruri</text></g>
+  </svg>
+desen_note:
+  "oxizi": "Compuși binari ai oxigenului cu alte elemente; formula generală E₂Oₙ."
+  "baze": "Substanțe alcătuite dintr-un metal și una sau mai multe grupe hidroxid; formula generală M(OH)ₙ."
+  "acizi": "Substanțe cu atomi de hidrogen și un radical acid; formula generală HₙA."
+  "săruri": "Substanțe alcătuite dintr-un metal și un radical acid; formula generală MₙAₘ."
+ghiceste:
+  intrebare: "Magneziul (solid alb-argintiu) arde cu flacără orbitoare într-un gaz din aer. Ce se formează?"
+  variante: "a) Un amestec de magneziu și oxigen · b) O substanță nouă, albă, oxidul de magneziu · c) Doar cenușă de carbon"
+  raspuns: |
+    **b)** Magneziul reacționează cu **oxigenul**: între atomii lor are loc un **transfer de electroni** și se formează ioni care se atrag. Rezultă **oxidul de magneziu**, un solid alb, pulbere: o **substanță compusă** cu proprietăți noi.
+sectiuni:
+- id: obtinere
+  titlu: "Cum se obține o substanță compusă"
+  toc: Obținere
+  md: |
+    **Experimentul** (făcut de profesor): bucata de **bandă de magneziu** se ține cu un clește metalic în flacără. Magneziul, solid **argintiu**, arde cu **flacără albă, orbitoare**; se formează o substanță solidă, **albă**.
+
+    Magneziul (Mg, solid alb-argintiu) reacționează cu oxigenul (O₂, gaz incolor, molecule diatomice). Între atomii lor are loc un **transfer de electroni**, rezultând **ioni cu sarcini opuse**, care se atrag și formează **oxidul de magneziu**, solid alb, pulbere. Proprietățile compusului sunt **diferite** de ale elementelor din care provine.
+
+    :::ordine Magneziul care arde
+    intrebare: Pune în ordine ce se întâmplă în experiment.
+    - Prinzi banda de magneziu cu un clește metalic | Siguranță: metalul nu se ține cu mâna.
+    - Ții banda în flacără | Se încălzește.
+    - Magneziul arde cu flacără albă, orbitoare | Reacționează cu oxigenul din aer.
+    - Se formează pulbere albă | Oxidul de magneziu.
+    - Culegi pulberea pe o sticlă de ceas | Observi produsul.
+    :::
+
+    [[mini]]
+- id: clase
+  titlu: "Cele patru clase"
+  toc: Clase
+  md: |
+    Pe baza asemănărilor dintre **formule**, substanțele compuse anorganice se împart în patru clase:
+
+    | Clasa | Cum e alcătuită | Formula generală | Exemple |
+    |---|---|---|---|
+    | **oxizi** | oxigen + alt element (metal sau nemetal) | E₂Oₙ | CuO, Fe₂O₃, CO₂ |
+    | **baze** | metal + una sau mai multe grupe hidroxid (OH) | M(OH)ₙ | NaOH, Ni(OH)₂ |
+    | **acizi** | hidrogen + radical acid | HₙA | HCl, H₂SO₄, HNO₃, H₃PO₄ |
+    | **săruri** | metal + radical acid | MₙAₘ | NaCl, CoCl₂, PbI₂ |
+
+    :::sortare Din ce clasă face parte?
+    cutii: oxizi | baze | acizi | săruri
+    - CuO | 1 | Cupru + oxigen.
+    - Fe₂O₃ | 1 | Fier + oxigen.
+    - CO₂ | 1 | Carbon + oxigen.
+    - NaOH | 2 | Sodiu + grupa OH.
+    - Ni(OH)₂ | 2 | Nichel + 2 grupe OH.
+    - Ca(OH)₂ | 2 | Calciu + 2 grupe OH.
+    - HCl | 3 | Hidrogen + radical Cl.
+    - H₂SO₄ | 3 | Hidrogen + radical SO₄.
+    - HNO₃ | 3 | Hidrogen + radical NO₃.
+    - NaCl | 4 | Metal + radical Cl.
+    - CoCl₂ | 4 | Cobalt + radical Cl.
+    - PbI₂ | 4 | Plumb + radical I.
+    :::
+
+    :::rezolvat Exemplu rezolvat: ce clasă e KNO₃?
+    Stabilește clasa substanței KNO₃.
+    - Nu conține grupa OH (deci nu e bază) și nu începe cu hidrogen (nu e acid).
+    - Nu e compus binar cu oxigen (nu e oxid): are K, N, O.
+    - Conține un metal (K) și radicalul acid NO₃: e **sare**, azotat de potasiu.
+    :::
+
+    :::randul Rândul tău: ce clasă e Ca(OH)₂?
+    Din ce clasă face parte Ca(OH)₂? (Răspunde cu un cuvânt: baze, oxizi, acizi sau săruri, la singular.)
+    raspuns: bază / baza
+    indiciu: Are un metal și grupa OH.
+    rezolvare: Metal (Ca) + două grupe hidroxid: **bază** (hidroxid de calciu).
+    :::
+
+    [[lab clase]]
+
+    [[mini]]
+pe_scurt:
+- "Substanțele compuse anorganice: **oxizi**, **baze**, **acizi**, **săruri**."
+- "**Oxizi**: E₂Oₙ; **baze**: M(OH)ₙ; **acizi**: HₙA; **săruri**: MₙAₘ."
+- "Proprietățile unei substanțe compuse **diferă** de ale elementelor componente."
+- "La arderea **magneziului** se formează **oxid de magneziu**, solid alb."
+greseli:
+- ["NaOH este o sare.", "NaOH este o bază (metal + OH)."]
+- ["Acizii nu conțin hidrogen.", "Acizii conțin atomi de hidrogen."]
+- ["Oxidul de magneziu e gaz.", "E un solid alb, pulbere."]
+glosar:
+- [oxid, "compus binar al oxigenului cu alt element"]
+- [bază, "substanță compusă dintr-un metal și grupe hidroxid"]
+- [acid, "substanță compusă din hidrogen și un radical acid"]
+- [sare, "substanță compusă dintr-un metal și un radical acid"]
+- [radical acid, "atomul sau grupul de atomi din acid, alături de hidrogen"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 5, lecția „Substanțe compuse”."
+- "Desenul și laboratorul sunt făcute special pentru această pagină."
+linkuri_subsol:
+- [metale-nemetale.html, "Lecția anterioară: Metale și nemetale. Aliaje"]
+- [oxizii.html, "Lecția următoare: Oxizi"]
+intrebari:
+- {id: "u5c-m1", at: obtinere, sec: obtinere, t: mcq, q: "Magneziul arde cu flacără:", o: ["roșie", "albă, orbitoare", "albastră", "verde"], a: 1, e: "Observația din experiment."}
+- {id: "u5c-m2", at: obtinere, sec: obtinere, t: tf, q: "Oxidul de magneziu este un solid alb.", a: true, e: "Pulbere albă."}
+- {id: "u5c-m3", at: clase, sec: clase, t: mcq, q: "Formula generală a acizilor este:", o: ["E₂Oₙ", "M(OH)ₙ", "HₙA", "MₙAₘ"], a: 2, e: "Hidrogen + radical acid."}
+- {id: "u5c-m4", at: clase, sec: clase, t: mcq, q: "NaCl este:", o: ["oxid", "bază", "acid", "sare"], a: 3, e: "Metal + radical Cl."}
+- {id: "u5c-1", at: final, sec: obtinere, t: tf, q: "Proprietățile unui compus diferă de ale elementelor lui.", a: true, e: "Oxidul de magneziu e alb, spre deosebire de magneziu și oxigen."}
+- {id: "u5c-2", at: final, sec: obtinere, t: mcq, q: "La arderea magneziului are loc:", o: ["doar topire", "reacție cu oxigenul", "dizolvare", "evaporare"], a: 1, e: "Reacție chimică."}
+- {id: "u5c-3", at: final, sec: clase, t: match, q: "Asociază formula generală cu clasa.", pairs: [["E₂Oₙ", "oxizi"], ["M(OH)ₙ", "baze"], ["HₙA", "acizi"], ["MₙAₘ", "săruri"]], e: "Cele patru clase."}
+- {id: "u5c-4", at: final, sec: clase, t: mcq, q: "Care e acid?", o: ["CuO", "NaOH", "H₂SO₄", "CoCl₂"], a: 2, e: "Hidrogen + radical SO₄."}
+- {id: "u5c-5", at: final, sec: clase, t: mcq, q: "Care e oxid?", o: ["Fe₂O₃", "Ni(OH)₂", "HCl", "PbI₂"], a: 0, e: "Fier + oxigen."}
+- {id: "u5c-6", at: final, sec: clase, t: tf, q: "Bazele conțin grupe hidroxid (OH).", a: true, e: "M(OH)ₙ."}
+- {id: "u5c-7", at: final, sec: clase, t: mcq, q: "PbI₂ este:", o: ["oxid", "bază", "acid", "sare"], a: 3, e: "Plumb + radical I."}
+- {id: "u5c-8", at: final, sec: clase, t: tf, q: "Toți oxizii conțin hidrogen.", a: false, e: "Corect: oxizii conțin oxigen și un alt element."}

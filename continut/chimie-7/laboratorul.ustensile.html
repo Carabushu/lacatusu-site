@@ -1,0 +1,51 @@
+<div class="lab" id="lab-ust">
+<h3>Laborator: ce folosești la ce?</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="ust-grid" role="group" aria-label="Ustensile de laborator"></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Desene simple, doar ca să le recunoști; la școală le vezi pe cele adevărate.</p>
+</div>
+<style>
+#lab-ust .ust-grid{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+#lab-ust .ust-grid button{min-height:48px;min-width:48px;padding:6px 12px;font-size:1rem;border-radius:12px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;text-align:center}
+#lab-ust .ust-grid button[aria-pressed="true"]{border-color:var(--acc,#0b4f8a);background:rgba(11,79,138,.12);font-weight:700}
+#lab-ust .ust-grid .em{display:block;font-size:1.5rem;line-height:1.2}
+#lab-ust .ust-opt{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+#lab-ust .ust-opt button{min-height:44px;padding:6px 12px;border-radius:10px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;font-size:1rem}
+#lab-ust .out{margin-top:8px}
+</style>
+<script>
+{
+const lab = document.getElementById('lab-ust'), grid = lab.querySelector('.ust-grid'), out = lab.querySelector('.out');
+const IT = [["🧪", "Eprubetă", "Experimente cu cantități mici de substanțe. Se încălzește ținută cu clește de lemn, înclinată, fără s-o îndrepți spre cineva."], ["🥃", "Pahar Berzelius", "Prepararea sau încălzirea soluțiilor."], ["🧴", "Pipetă", "Măsurarea volumului de lichid și picurarea lui în vasul de reacție."], ["📏", "Cilindru gradat", "Măsurarea volumelor de lichide."], ["🔻", "Pâlnie de sticlă", "Mutarea lichidelor dintr-un vas în altul și suport pentru hârtia de filtru."], ["🥄", "Spatulă", "Luarea și mutarea unor cantități mici de substanță solidă."], ["🔥", "Spirtieră / bec de gaz", "Încălzirea. Se aprinde cu atenție."], ["⛓️", "Trepied + sită cu strat ceramic", "Suport pe care se încălzesc vasele de sticlă, ca să nu se spargă."], ["⚗️", "Pâlnie de separare", "Separarea lichidelor care nu se amestecă (nemiscibile) și au densități diferite."], ["⚖️", "Sticlă de ceas", "Cântărirea substanțelor."], ["🍯", "Capsulă de porțelan", "Încălzirea substanțelor solide (și evaporarea lichidelor)."], ["🥣", "Mojar cu pistil", "Mărunțirea și amestecarea substanțelor solide."]];
+const Q = [["Cu ce măsori exact volumul unui lichid?", ["spatulă", "cilindru gradat", "trepied", "mojar"], 1, "Cilindrul gradat și pipeta măsoară volume de lichid."], ["Ce pui sub paharul pe care îl încălzești, pe trepied?", ["o sticlă de ceas", "o sită cu strat ceramic", "un mojar", "o pâlnie"], 1, "Sita cu strat ceramic răspândește căldura, iar vasul nu se sparge."], ["Cum încălzești corect o eprubetă?", ["cu mâna", "cu clește de lemn, înclinată, fără s-o îndrepți spre cineva", "pe trepied, fără clește", "în stativ, direct în flacără"], 1, "Clește de lemn, eprubeta înclinată, mișcări circulare, în partea de sus a flăcării."], ["Ce ustensilă separă apa de ulei?", ["pâlnia de separare", "spatula", "capsula", "pipeta"], 0, "Apa și uleiul sunt lichide nemiscibile cu densități diferite."], ["Ce faci cu resturile de substanțe după experiment?", ["le torni în chiuvetă", "le pui înapoi în sticlă", "le colectezi în vase speciale pentru deșeuri", "le arunci la coș"], 2, "Resturile se colectează în vase speciale, ca să protejezi mediul."], ["Ce ustensilă folosești ca să mărunțești o substanță solidă?", ["mojarul cu pistil", "pipeta", "biureta", "balonul cotat"], 0, "Mojarul cu pistil mărunțește și amestecă solidele."]];
+let joc = false;
+function esc(s){return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function explora(sel) {
+  grid.innerHTML = IT.map((x, i) => `<button data-i="${i}" aria-pressed="${i === sel}"><span class="em" aria-hidden="true">${x[0]}</span>${esc(x[1])}</button>`).join('');
+  grid.querySelectorAll('[data-i]').forEach(b => b.addEventListener('click', () => { const i = +b.dataset.i; explora(i); out.innerHTML = `<b>${esc(IT[i][1])}.</b> ${IT[i][2]}`; grid.querySelector(`[data-i="${i}"]`).focus(); }));
+  if (sel < 0) out.innerHTML = 'Atinge o ustensilă și află la ce se folosește.';
+}
+let ord = [], k = 0, ok = 0, prima = true;
+function intreaba() {
+  grid.innerHTML = '';
+  if (k >= ord.length) { out.innerHTML = `<b>Gata: ${ok} din ${ord.length} din prima încercare.</b> Apasă din nou „Provocare” pentru altă ordine.`; return; }
+  const q = Q[ord[k]];
+  out.innerHTML = `<b>${k + 1} din ${ord.length}:</b> ${q[0]}<div class="ust-opt">${q[1].map((o, i) => `<button data-a="${i}">${esc(o)}</button>`).join('')}</div><div class="fb" style="margin-top:8px"></div>`;
+  out.querySelectorAll('[data-a]').forEach(b => b.addEventListener('click', () => {
+    const fb = out.querySelector('.fb');
+    if (+b.dataset.a === q[2]) {
+      if (prima) ok++; prima = true; out.querySelectorAll('[data-a]').forEach(x => x.disabled = true);
+      fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q[3]} <button class="nxt" style="min-height:44px;margin-left:6px">${k + 1 < ord.length ? 'Următoarea ▸' : 'Vezi scorul ▸'}</button>`;
+      fb.querySelector('.nxt').addEventListener('click', () => { k++; intreaba(); }); fb.querySelector('.nxt').focus();
+    } else { prima = false; b.disabled = true; fb.innerHTML = '<span style="color:var(--bad)">✘ Nu încă.</span> Încearcă altă variantă.'; }
+  }));
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  joc = b.dataset.m === 'joc';
+  if (joc) { ord = Q.map((x, i) => i).sort(() => Math.random() - .5).slice(0, 6); k = 0; ok = 0; prima = true; intreaba(); } else explora(-1);
+}));
+explora(-1);
+}
+</script>

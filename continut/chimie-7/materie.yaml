@@ -8,6 +8,7 @@ descriere: Din ce sunt făcute lucrurile și cum se transformă.
 manual: /mnt/project-files/Chimie_7
 unitati:
   - titlu: Chimia și viața. Substanțele în natură
+    lectii: [materia, laboratorul, proprietatile, fenomenele, amestecurile, separarea, substantele-in-natura]
   - titlu: Aerul. Apa. Solul
   - titlu: Atomul. Tabelul periodic al elementelor
     lectii: [atomul, izotopi, invelisul, tabelul]

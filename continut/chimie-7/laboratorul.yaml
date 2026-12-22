@@ -1,0 +1,158 @@
+slug: laboratorul
+titlu: "Laboratorul de chimie"
+eticheta: "Chimie · Unitatea 1 · Lecția 2 din 6"
+intrebare: "Ce trebuie să știi înainte să atingi prima eprubetă?"
+intro: "Chimia se învață și cu experimente. Afli **ustensilele** din laborator, la ce folosește fiecare și **regulile de protecție** care te apără pe tine și mediul."
+durata: cam 20 de minute
+descriere: "Laboratorul de chimie clasa a VII-a: ustensile de laborator din sticlă și porțelan, la ce folosește fiecare, normele de protecție și încălzirea unei eprubete."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O eprubetă, un pahar Berzelius și o spirtieră pe un blat de laborator">
+  <rect x="30" y="300" width="340" height="14" rx="4" fill="#ced4da"/>
+  <path d="M90 120 L90 250 Q110 280 130 250 L130 120 Z" fill="#a5d8ff" fill-opacity=".5" stroke="#fff" stroke-width="4"/>
+  <path d="M90 190 L130 190 L130 250 Q110 280 90 250 Z" fill="#4dabf7"/>
+  <path d="M200 160 L200 295 L290 295 L290 160" fill="#a5d8ff" fill-opacity=".35" stroke="#fff" stroke-width="4"/>
+  <path d="M200 230 L290 230 L290 295 L200 295 Z" fill="#69db7c" fill-opacity=".8"/>
+  <path d="M330 260 Q310 225 330 205 Q350 225 330 260 Z" fill="#ffa94d"/>
+  <rect x="318" y="262" width="24" height="36" rx="5" fill="#e9ecef"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-size="16" font-weight="700"><text x="110" y="100">eprubetă</text><text x="245" y="140">pahar Berzelius</text><text x="330" y="190">spirtieră</text></g>
+  <text x="200" y="360" text-anchor="middle" font-family="Literata,Georgia,serif" fill="#fff" font-size="20">Halat pe tine, ochii pe ce faci!</text>
+  </svg>
+desen_note:
+  "eprubetă": "Se folosește pentru experimente cu cantități mici de substanțe; o încălzești ținută cu clește de lemn, înclinată."
+  "pahar Berzelius": "Se folosește la prepararea sau încălzirea soluțiilor; pe trepied îl încălzești așezat pe o sită cu strat ceramic."
+  "spirtieră": "Sursă de încălzire. Se aprinde cu atenție."
+ghiceste:
+  intrebare: "Ai terminat un experiment și a rămas lichid în eprubetă. Ce faci cu el?"
+  variante: "a) Îl torn în chiuvetă · b) Îl torn înapoi în sticla de unde l-am luat · c) Îl torn într-un vas special pentru resturi"
+  raspuns: |
+    **c)** Resturile de substanțe nu se pun înapoi în sticlă (strici reactivul curat) și nu se toarnă în chiuvetă (poluezi). Se colectează în **vase speciale pentru deșeuri**.
+sectiuni:
+- id: ustensile
+  titlu: "Ustensile și aparate"
+  toc: Ustensile
+  md: |
+    Chimia e o știință bazată pe **observație** și **experiment**. Experimentele se fac în **laboratorul de chimie**, dotat cu instalații, aparatură și ustensile. Ustensilele de uz general sunt din **sticlă** și din **porțelan**; cele auxiliare sunt din **lemn** sau **metal**.
+
+    | Ustensila | Cu ce o folosești |
+    |---|---|
+    | eprubetă | experimente cu cantități mici de substanțe |
+    | pahar Berzelius | prepararea sau încălzirea soluțiilor |
+    | pahar Erlenmeyer | depozitarea lichidelor, încălzirea lor |
+    | pipetă | măsurarea volumului și picurarea lichidului |
+    | cilindru gradat | măsurarea volumelor de lichide |
+    | balon cotat | prepararea soluțiilor cu concentrație exactă |
+    | baghetă de sticlă | agitarea și amestecarea soluțiilor |
+    | pâlnie de sticlă | mutarea lichidelor; suport pentru hârtia de filtru |
+    | pâlnie de separare | separarea lichidelor nemiscibile cu densități diferite |
+    | sticlă de ceas | cântărirea substanțelor |
+    | mojar cu pistil | mărunțirea și amestecarea solidelor |
+    | capsulă de porțelan | încălzirea substanțelor solide |
+    | spatulă | luarea și mutarea unor cantități mici de substanță |
+    | spirtieră, bec de gaz | încălzire |
+    | trepied și sită cu strat ceramic | suport pentru încălzirea vaselor |
+    | clește de lemn | prinderea eprubetei la încălzire |
+    | stativ pentru eprubete | suport pentru eprubete |
+
+    :::sortare Din ce e făcută ustensila?
+    cutii: sticlă | porțelan | materiale auxiliare (lemn, metal)
+    - eprubeta | 1 | Sticlă.
+    - paharul Berzelius | 1 | Sticlă.
+    - pipeta | 1 | Sticlă.
+    - cilindrul gradat | 1 | Sticlă.
+    - pâlnia de separare | 1 | Sticlă.
+    - bagheta | 1 | Sticlă.
+    - mojarul cu pistil | 2 | Porțelan.
+    - capsula | 2 | Porțelan.
+    - spatula | 3 | Material auxiliar.
+    - spirtiera | 3 | Material auxiliar.
+    - trepiedul de fier | 3 | Metal.
+    - clește de lemn | 3 | Lemn.
+    - stativul pentru eprubete | 3 | Material auxiliar.
+    :::
+
+    [[lab ustensile]]
+
+    [[mini]]
+- id: reguli
+  titlu: "Reguli de protecție"
+  toc: Reguli
+  md: |
+    Ca să lucrezi în siguranță, respectă normele de **protecție a ta și a mediului**:
+
+    - **Înainte**: îmbracă **halatul** și strânge-ți părul; la indicația profesorului folosește și ochelari, mănuși.
+    - Citește cu atenție **modul de lucru** și folosește doar substanțele și ustensilele precizate, în cantitățile indicate, după ce citești **etichetele**.
+    - **Verifică ustensilele**: nu folosi sticlărie spartă sau crăpată.
+    - **Nu guști și nu atinge cu mâna reactivii**; evită să-i mirosi.
+    - Ai grijă de dop: așază-l cu partea umedă în sus; nu schimba dopurile între sticle.
+    - **La încălzire**: prinde eprubeta cu clește de lemn, ține-o **înclinată**, nu o îndrepta spre tine sau spre colegi și introdu-o în partea de sus a flăcării, cu mișcări circulare. Vasele de sticlă se încălzesc pe sită cu strat ceramic, pe trepied.
+    - **După**: resturile merg în vase speciale (nu în chiuvetă, nu înapoi în sticlă); faci ordine și te speli pe mâini cu apă și săpun.
+
+    :::rezolvat Exemplu rezolvat: ce a greșit Vlad?
+    Vlad citește repede fișa și începe lucrul fără halat. Maria îi spune să aștepte. Mai târziu, Vlad varsă conținutul eprubetei în chiuvetă. Găsește greșelile.
+    - Fără halat: nu s-a protejat; regula: îmbraci halatul înainte de a începe.
+    - A citit repede fișa: regula: citești cu atenție modul de lucru.
+    - A vărsat resturile în chiuvetă: regula: resturile se colectează în vase speciale pentru deșeuri; altfel se poluează mediul.
+    - Maria a respectat regulile: și-a strâns părul, a citit atent fișa și a ținut eprubeta cu clește de lemn.
+    :::
+
+    :::randul Rândul tău: ustensila potrivită
+    Cu ce ustensilă de sticlă separi apa de ulei, amestecul fiind format din două lichide care nu se amestecă?
+    raspuns: pâlnie de separare / pâlnia de separare
+    indiciu: Lichidele nemiscibile cu densități diferite se așază în două straturi.
+    rezolvare: Folosești **pâlnia de separare**: deschizi robinetul și lași să curgă mai întâi lichidul din stratul de jos.
+    :::
+
+    [[mini]]
+- id: ordine
+  titlu: "Un experiment, în ordine"
+  toc: Ordinea
+  md: |
+    :::ordine Un experiment în siguranță
+    intrebare: Pune în ordine etapele unui experiment, de la pregătire la final.
+    - Îmbraci halatul și strângi părul | Protecția vine prima.
+    - Citești cu atenție modul de lucru | Folosești doar substanțele și ustensilele indicate.
+    - Verifici ustensilele | Nu folosești sticlărie spartă sau crăpată.
+    - Faci experimentul și notezi observațiile | Lucrezi cu cantitățile indicate.
+    - Colectezi resturile în vase speciale | Nu în chiuvetă, nu înapoi în sticlă.
+    - Faci ordine și te speli pe mâini | Apă și săpun.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Chimia e știință bazată pe **observație** și **experiment**, făcut în **laboratorul de chimie**."
+- "Ustensilele de uz general sunt din **sticlă** și **porțelan**; cele auxiliare din **lemn** sau **metal**."
+- "**Eprubeta** se încălzește cu **clește de lemn**, **înclinată**, fără s-o îndrepți spre cineva."
+- "Vasele de sticlă se încălzesc pe **sită cu strat ceramic**, așezată pe **trepied**."
+- "**Nu guști** și **nu atingi** reactivii; resturile se colectează în **vase speciale**."
+greseli:
+- ["Resturile le torn în chiuvetă.", "Se colectează în vase speciale pentru deșeuri."]
+- ["Resturile de reactiv le pun înapoi în sticlă.", "Nu: strici reactivul. Le pui în vasul colector sau le dai laborantului."]
+- ["Gust substanța ca să o recunosc.", "În laborator e strict interzis să guști substanțele."]
+- ["Încălzesc eprubeta în mână.", "O prinzi cu clește de lemn."]
+glosar:
+- [ustensilă, "obiect folosit în experimente (sticlă, porțelan, lemn sau metal)"]
+- [reactiv, "substanță chimică folosită într-un experiment"]
+- [eprubetă, "vas de sticlă pentru experimente cu cantități mici"]
+- [pâlnie de separare, "ustensilă pentru separarea lichidelor nemiscibile"]
+- [pipetă, "ustensilă pentru măsurarea volumului și picurarea lichidului"]
+- [spatulă, "ustensilă pentru luarea unor cantități mici de substanță solidă"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 1, lecția „Laboratorul de chimie”."
+- "Desenul și laboratorul sunt făcute special pentru această pagină; textele sunt rescrise."
+linkuri_subsol:
+- [materia.html, "Lecția anterioară: Materie. Substanță"]
+- [proprietatile.html, "Lecția următoare: Proprietăți ale substanțelor"]
+intrebari:
+- {id: "u1b-m1", at: ustensile, sec: ustensile, t: mcq, q: "Pentru încălzirea substanțelor solide folosești:", o: ["pipeta", "capsula de porțelan", "cilindrul gradat", "balonul cotat"], a: 1, e: "Capsula de porțelan se folosește la încălzirea solidelor."}
+- {id: "u1b-m2", at: ustensile, sec: ustensile, t: tf, q: "Pipeta se folosește la măsurarea volumului și picurarea unui lichid.", a: true, e: "Așa e în tabelul ustensilelor."}
+- {id: "u1b-m3", at: reguli, sec: reguli, t: mcq, q: "Înainte de experiment, mai întâi:", o: ["guști substanța", "îmbraci halatul și strângi părul", "torni resturile în chiuvetă", "aprinzi spirtiera"], a: 1, e: "Echipamentul de protecție vine primul."}
+- {id: "u1b-m4", at: reguli, sec: reguli, t: tf, q: "Eprubeta se ține înclinată, fără a fi îndreptată spre tine.", a: true, e: "Regula la încălzire."}
+- {id: "u1b-m5", at: ordine, sec: ordine, t: tf, q: "Colectarea resturilor în vase speciale se face după experiment.", a: true, e: "Apoi faci ordine și te speli pe mâini."}
+- {id: "u1b-1", at: final, sec: ustensile, t: mcq, q: "Ustensila pentru prepararea soluțiilor de concentrație exactă este:", o: ["paharul Berzelius", "balonul cotat", "capsula", "stativul"], a: 1, e: "Balonul cotat."}
+- {id: "u1b-2", at: final, sec: ustensile, t: match, q: "Asociază ustensila cu utilizarea.", pairs: [["cilindru gradat", "măsurarea volumului lichidelor"], ["mojar cu pistil", "mărunțirea solidelor"], ["sticlă de ceas", "cântărirea substanțelor"], ["clește de lemn", "prinderea eprubetei la încălzire"]], e: "Manualul le grupează după utilizare."}
+- {id: "u1b-3", at: final, sec: ustensile, t: tf, q: "Ustensilele de uz general sunt din sticlă și porțelan.", a: true, e: "Cele auxiliare sunt din lemn sau metal."}
+- {id: "u1b-4", at: final, sec: reguli, t: mcq, q: "Vasul de sticlă pe care îl încălzești se pune pe:", o: ["blat, direct", "sită cu strat ceramic pe trepied", "stativ pentru eprubete", "mojar"], a: 1, e: "Sita răspândește căldura."}
+- {id: "u1b-5", at: final, sec: reguli, t: tf, q: "Ai voie să guști substanțele din laborator dacă ai mănuși.", a: false, e: "Este strict interzis să guști substanțele din laborator."}
+- {id: "u1b-6", at: final, sec: reguli, t: mcq, q: "Resturile de reactivi:", o: ["se toarnă în chiuvetă", "se pun înapoi în sticlă", "se colectează în vase speciale pentru deșeuri", "se lasă pe masă"], a: 2, e: "Pentru protejarea mediului."}
+- {id: "u1b-7", at: final, sec: reguli, t: mcq, q: "Dopul sticlei cu reactiv se așază:", o: ["cu partea umedă în sus", "cu partea umedă în jos", "pe orice sticlă", "în buzunar"], a: 0, e: "Ca să nu murdărești masa și să nu schimbi dopurile."}
+- {id: "u1b-8", at: final, sec: ordine, t: mcq, q: "Primul pas al unui experiment este:", o: ["colectarea resturilor", "echiparea cu halat și strângerea părului", "notarea observațiilor", "spălarea mâinilor"], a: 1, e: "Echipamentul de protecție."}
