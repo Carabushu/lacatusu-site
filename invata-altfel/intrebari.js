@@ -6128,10 +6128,9 @@ window.BANK = {
     "at": "final",
     "sec": "densitate",
     "t": "num",
-    "q": "Un cub de fier are masa 78 g și volumul 10 cm³. Densitatea (g/cm³):",
-    "a": 7.8,
-    "tol": 0.05,
-    "e": "78 / 10 = 7,8 g/cm³."
+    "q": "Un cub de metal are masa 70 g și volumul 10 cm³. Densitatea (g/cm³):",
+    "a": 7,
+    "e": "70 / 10 = 7 g/cm³."
    },
    {
     "id": "u1c-5",

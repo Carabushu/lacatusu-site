@@ -120,7 +120,7 @@ intrebari:
 - {id: "u1c-1", at: final, sec: fizice, t: mcq, q: "Proprietățile fizice măsurabile sunt:", o: ["culoarea și mirosul", "densitatea și temperatura de fierbere", "arderea și ruginirea", "gustul și mirosul"], a: 1, e: "Se determină cu instrumente."}
 - {id: "u1c-2", at: final, sec: fizice, t: mcq, q: "Plasticitatea cuprului înseamnă că:", o: ["revine la forma inițială", "se deformează fără a reveni", "conduce curentul", "se dizolvă în apă"], a: 1, e: "Plasticitate = deformare fără revenire."}
 - {id: "u1c-3", at: final, sec: fizice, t: match, q: "Asociază proprietatea cu tipul ei.", pairs: [["culoarea", "fizică observabilă"], ["densitatea", "fizică măsurabilă"], ["ruginirea", "chimică"], ["duritatea", "proprietate mecanică"]], e: "Manualul le grupează așa."}
-- {id: "u1c-4", at: final, sec: densitate, t: num, q: "Un cub de fier are masa 78 g și volumul 10 cm³. Densitatea (g/cm³):", a: 7.8, tol: 0.05, e: "78 / 10 = 7,8 g/cm³."}
+- {id: "u1c-4", at: final, sec: densitate, t: num, q: "Un cub de metal are masa 70 g și volumul 10 cm³. Densitatea (g/cm³):", a: 7, e: "70 / 10 = 7 g/cm³."}
 - {id: "u1c-5", at: final, sec: densitate, t: tf, q: "Un corp cu densitatea mai mare decât a apei se scufundă în apă.", a: true, e: "Cuprul (8,96 g/cm³) ajunge la fundul eprubetei."}
 - {id: "u1c-6", at: final, sec: chimice, t: tf, q: "Fermentarea mustului în vin este o proprietate chimică.", a: true, e: "Se obțin alcool etilic și dioxid de carbon."}
 - {id: "u1c-7", at: final, sec: chimice, t: mcq, q: "La proprietățile chimice, compoziția substanței:", o: ["rămâne neschimbată", "se modifică", "nu contează", "se măsoară cu cântarul"], a: 1, e: "Se schimbă tipul atomilor și raportul dintre ei."}
