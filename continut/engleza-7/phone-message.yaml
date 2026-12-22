@@ -1,0 +1,110 @@
+slug: phone-message
+titlu: "Writing: A phone message"
+eticheta: "Limba engleză · Unitatea 7 · Lecția 10 din 15"
+intrebare: "Cum notezi un mesaj telefonic ca să nu uiți nimic?"
+intro: "**Listening and Writing**: cum iei un mesaj la telefon. Ce trebuie notat (cine sună, pentru cine, ce vrea, numărul de apel) și ce nu (numărul tău). Dialog scris de noi, formularul mesajului și expresii de politețe la telefon. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "A phone message în engleză, clasa a VII-a: ce notezi când iei un mesaj telefonic, formularul message from, for, număr de apel, expresii la telefon."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un telefon"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="130" y="50" width="140" height="300" rx="24" fill="#fff" stroke="#b4530a" stroke-width="12"/><circle cx="200" cy="315" r="14" fill="#b4530a"/><path d="M160 110h80M160 150h80M160 190h50" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Ce NU trebuie să scrii într-un mesaj telefonic?"
+  variante: "a) numele celui care sună · b) numărul de telefon al celui care ia mesajul · c) ce vrea cel care sună"
+  raspuns: |
+    **b)** Contează cine sună, pentru cine e mesajul, ce vrea și numărul la care să fie sunat. Numărul tău nu e util.
+sectiuni:
+- id: ce
+  titlu: "Ce notezi"
+  toc: Ce notezi
+  md: |
+    Un mesaj telefonic are cinci părți:
+
+    :::cards
+    ***Message from:*** = de la cine
+    ***For:*** = pentru cine
+    ***Message:*** = ce vrea (de exemplu *she needs a lift to school*)
+    ***Please:*** = ce se cere (*phone her back*)
+    ***Number to call:*** = numărul la care să fie sunat
+    :::
+
+    Nu notezi **numărul tău** (cel al persoanei care ia mesajul).
+
+    [[lab mesaj]]
+
+    [[mini]]
+- id: dialog
+  titlu: "Un dialog"
+  toc: Dialog
+  md: |
+    *Zoe: Hello, is Ben there?* — *Dad: No, I'm afraid he's out. Can I take a message?* — *Zoe: Yes, please. It's Zoe from his class. I need to borrow his maths book tomorrow.* — *Dad: OK. Can you spell your name?* — *Zoe: Z-O-E.* — *Dad: And your number?* — *Zoe: It's 0745 123 456.* — *Dad: Thanks. I'll tell him.*
+
+    :::box Mesajul notat
+    **Message from:** Zoe · **For:** Ben · **Message:** she needs his maths book tomorrow · **Please:** call her back · **Number to call:** 0745 123 456
+    :::
+
+    :::rezolvat Exemplu rezolvat: ce completezi la „For”?
+    Cine primește mesajul în dialog?
+    - Zoe a întrebat de Ben.
+    - Răspuns: ***Ben***.
+    :::
+
+    :::randul Rândul tău: cine sună?
+    *Message from: ___* (după dialog)
+    raspuns: Zoe
+    indiciu: Cine a sunat?
+    rezolvare: ***Zoe***
+    :::
+
+    [[mini]]
+- id: expresii
+  titlu: "Expresii la telefon"
+  toc: Expresii
+  md: |
+    ***Can I take a message?*** = Pot lua un mesaj? · ***Can you spell your name?*** = Poți să-ți silabisești numele? · ***Hold on, please.*** = Așteptați, vă rog. · ***I'll tell him.*** = Îi voi spune. · ***Please call me back.*** = Sună-mă înapoi, te rog. · ***Who's calling?*** = Cine sună?
+
+    În engleză spui **telephone number** sau doar **number**; cifrele se citesc una câte una: *0745* = *oh-seven-four-five*.
+
+    :::ro Din România
+    Prefixul de țară al României este **+40**. Pentru urgențe poți suna la **112**, numărul unic european.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Mesaj: **from, for, message, please, number to call**."
+- "Nu notezi numărul **tău**."
+- "**Can I take a message?**"
+- "**Spell your name** = silabisește numele."
+- "Cifrele se citesc **una câte una**."
+greseli:
+- ["Can I make a message?", "Can I **take** a message?"]
+- ["I will say to him.", "I'll **tell** him."]
+glosar:
+- ["Can I take a message", "Pot lua un mesaj?"]
+- ["Can you spell your name", "Poți să-ți silabisești numele?"]
+- ["Hold on, please", "Așteptați, vă rog."]
+- ["I'll tell him", "Îi voi spune."]
+- ["Please call me back", "Sună-mă înapoi, te rog."]
+- ["Message from", "de la cine"]
+- ["For", "pentru cine"]
+- ["Number to call", "numărul la care să fie sunat"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 7. Exemplele și textele sunt scrise de noi."
+- "112 este numărul european unic de urgență, valabil și în România."
+linkuri_subsol:
+- [when-and-if.html, "Lecția anterioară: Vocabulary: when and if"]
+- [photostory-phrases.html, "Lecția următoare: Photostory and Phrases for fluency"]
+intrebari:
+- {id: "e7j-m1", at: ce, sec: ce, t: mcq, q: "Ce NU notezi?", o: ["numărul celui care ia mesajul", "cine sună", "pentru cine e mesajul", "numărul de apel"], a: 0, e: "Numărul tău."}
+- {id: "e7j-m2", at: ce, sec: ce, t: mcq, q: "„Number to call” înseamnă…", o: ["numărul la care să fie sunat", "numărul tău", "numărul casei", "un cod"], a: 0, e: "Callback."}
+- {id: "e7j-m3", at: dialog, sec: dialog, t: mcq, q: "Cine a sunat?", o: ["Zoe", "Ben", "Dad", "Mum"], a: 0, e: "Zoe."}
+- {id: "e7j-m4", at: dialog, sec: dialog, t: mcq, q: "Ce are nevoie Zoe?", o: ["cartea de matematică", "un bilet", "o pizza", "un telefon"], a: 0, e: "Maths book."}
+- {id: "e7j-m5", at: expresii, sec: expresii, t: mcq, q: "„Hold on, please” înseamnă…", o: ["Așteptați, vă rog.", "Mergeți, vă rog.", "Plecați.", "Sunați."], a: 0, e: "Hold on."}
+- {id: "e7j-m6", at: expresii, sec: expresii, t: mcq, q: "Care e corectă?", o: ["Can I take a message?", "Can I make a message?", "Can I do a message?", "Can I give a message?"], a: 0, e: "Take a message."}
+- {id: "e7j-1", at: final, sec: ce, t: match, q: "Potrivește.", pairs: [["From", "de la cine"], ["For", "pentru cine"], ["Message", "ce vrea"], ["Number to call", "numărul de sunat"]], e: "Formularul."}
+- {id: "e7j-2", at: final, sec: ce, t: mcq, q: "„Message from” completează…", o: ["numele celui care sună", "numele tău", "data", "locul"], a: 0, e: "Caller."}
+- {id: "e7j-3", at: final, sec: dialog, t: tf, q: "În dialog, Ben a răspuns la telefon.", a: false, e: "Nu era acasă; tatăl a răspuns."}
+- {id: "e7j-4", at: final, sec: expresii, t: mcq, q: "„Can you spell your name?”", o: ["Poți să-ți silabisești numele?", "Cum te cheamă?", "Unde stai?", "Câți ani ai?"], a: 0, e: "Spell."}
+- {id: "e7j-5", at: final, sec: expresii, t: mcq, q: "Numărul unic european de urgență:", o: ["112", "911", "999", "100"], a: 0, e: "112."}
+- {id: "e7j-6", at: final, sec: expresii, t: tf, q: "Cifrele unui număr se citesc una câte una.", a: true, e: "Da."}
+- {id: "e7j-7", at: final, sec: ce, t: mcq, q: "„Please:” din mesaj indică…", o: ["ce se cere", "cine sună", "data", "numele"], a: 0, e: "Request."}
+- {id: "e7j-8", at: final, sec: dialog, t: mcq, q: "„I'll tell him.” înseamnă…", o: ["Îi voi spune.", "El mi-a spus.", "Nu-i spun.", "Spune-i tu."], a: 0, e: "Will tell."}

@@ -1,0 +1,111 @@
+slug: photostory-phrases
+titlu: "Photostory and Phrases for fluency"
+eticheta: "Limba engleză · Unitatea 7 · Lecția 11 din 15"
+intrebare: "Ce spui când vrei să zici „cred că da”, „nu-mi pasă” sau „abia aștept”?"
+intro: "**Photostory, episodul 4** și **Phrases for fluency**: o mică poveste scrisă de noi (un telefon în parc) și expresiile care fac engleza naturală: *I suppose so, I mean…, Whatever, I can't wait, Wait and see, Tell you what…*. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Photostory și Phrases for fluency în engleză, clasa a VII-a: I suppose so, I mean, whatever, I can't wait, wait and see, tell you what, cu dialog și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: două baloane de dialog"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="60" y="80" width="200" height="130" rx="22" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M110 210l-10 50 50-40" fill="#fff" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/><rect x="170" y="190" width="170" height="110" rx="22" fill="#b4530a"/><path d="M100 130h120M100 165h80" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Ce înseamnă „Wait and see”?"
+  variante: "a) Așteaptă și vei afla · b) Vezi și așteaptă · c) Nu aștepta"
+  raspuns: |
+    **a)** *Wait and see* = vei afla în viitor. Una dintre cele șase expresii din rubrica *Phrases for fluency*.
+sectiuni:
+- id: poveste
+  titlu: "Povestea: The phone call"
+  toc: Povestea
+  md: |
+    O poveste scrisă de noi, cu personaje inventate (Nora, Dan, Eli):
+
+    *Nora, Dan and Eli are in the park. Nora says: 'My dad is really stressed. He has a big business meeting tomorrow.' Dan says: 'I suppose he wants it to go well.' Nora says: 'Whatever. He shouts at me all the time.' Eli says: 'Tell you what, let's have an ice cream.' Suddenly Nora's phone rings. It's her dad. 'What? The hospital? My brother?'*
+
+    Întrebări: *Why is Nora's dad stressed?* (a big business meeting) *Who phones Nora in the park?* (her dad).
+
+    [[lab expresii]]
+
+    [[mini]]
+- id: expresii
+  titlu: "Phrases for fluency"
+  toc: Expresii
+  md: |
+    :::cards
+    ***I suppose so.*** = Cred că da. (aprobare nesigură)
+    ***I mean, …*** = Vreau să spun…
+    ***Whatever.*** = Nu-mi pasă. (neutru/obosit)
+    ***I can't wait.*** = Abia aștept.
+    ***Wait and see.*** = Vei afla în viitor.
+    ***Tell you what…*** = Uite ce (propun)…
+    :::
+
+    :::rezolvat Exemplu rezolvat: ce expresie?
+    *A: What are you going to give me for my birthday? B: ___. It's a surprise!*
+    - B nu vrea să spună acum.
+    - Răspuns: ***Wait and see.***
+    :::
+
+    :::randul Rândul tău: expresia
+    *I'm going to the concert on Saturday! I ___ wait!* (abia aștept)
+    raspuns: can't
+    indiciu: *I can't wait.*
+    rezolvare: ***can't***
+    :::
+
+    [[mini]]
+- id: dialog
+  titlu: "Completează conversațiile"
+  toc: Practică
+  md: |
+    La test completezi mici dialoguri cu aceste expresii:
+
+    :::sortare Ce vrea să spună?
+    nota: Alege sensul.
+    cutii: acord nesigur | nu-mi pasă | aștept cu nerăbdare | mai târziu vei afla
+    - I suppose so. | 1 | Acord nesigur.
+    - Whatever. | 2 | Nu-mi pasă.
+    - I can't wait! | 3 | Abia aștept.
+    - Wait and see. | 4 | Vei afla.
+    :::
+
+    :::ro De folosit cu grijă
+    *Whatever* poate suna nepoliticos dacă îl spui unui adult: folosește-l doar între prieteni.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**I suppose so** = cred că da."
+- "**I mean…** = vreau să spun."
+- "**Whatever** = nu-mi pasă."
+- "**I can't wait** = abia aștept."
+- "**Wait and see** = vei afla. **Tell you what…** = uite ce propun."
+greseli:
+- ["I can wait! (abia aștept)", "I **can't** wait!"]
+- ["Wait and look.", "Wait and **see**."]
+glosar:
+- ["I suppose so", "Cred că da."]
+- ["I mean, …", "Vreau să spun…"]
+- ["Whatever", "Nu-mi pasă."]
+- ["I can't wait", "Abia aștept!"]
+- ["Wait and see", "Vei afla în viitor."]
+- ["Tell you what, let's have an ice cream", "Uite ce propun: să luăm o înghețată."]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 7. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [phone-message.html, "Lecția anterioară: Writing: A phone message"]
+- [expressions-with-do.html, "Lecția următoare: WordWise: Expressions with do"]
+intrebari:
+- {id: "e7k-m1", at: poveste, sec: poveste, t: mcq, q: "De ce e stresat tatăl Norei?", o: ["are o ședință importantă", "a pierdut cheile", "e bolnav", "a uitat tema"], a: 0, e: "Business meeting."}
+- {id: "e7k-m2", at: poveste, sec: poveste, t: mcq, q: "Cine sună în parc?", o: ["tatăl Norei", "Dan", "Eli", "profesorul"], a: 0, e: "Her dad."}
+- {id: "e7k-m3", at: expresii, sec: expresii, t: mcq, q: "„I can't wait” înseamnă…", o: ["abia aștept", "nu pot aștepta", "nu vreau", "pot aștepta"], a: 0, e: "Abia aștept."}
+- {id: "e7k-m4", at: expresii, sec: expresii, t: mcq, q: "„Whatever” = …", o: ["nu-mi pasă", "mulțumesc", "bună", "bine"], a: 0, e: "Nu-mi pasă."}
+- {id: "e7k-m5", at: dialog, sec: dialog, t: mcq, q: "Cum răspunzi când nu vrei să spui o surpriză?", o: ["Wait and see.", "Tell me.", "I suppose so.", "Whatever."], a: 0, e: "Wait and see."}
+- {id: "e7k-m6", at: dialog, sec: dialog, t: mcq, q: "„Tell you what…” introduce…", o: ["o propunere", "o întrebare", "un salut", "o supărare"], a: 0, e: "Propunere."}
+- {id: "e7k-1", at: final, sec: expresii, t: match, q: "Potrivește.", pairs: [["I suppose so.", "cred că da"], ["I mean…", "vreau să spun"], ["Wait and see.", "vei afla"], ["I can't wait.", "abia aștept"]], e: "Expresii."}
+- {id: "e7k-2", at: final, sec: expresii, t: tf, q: "„I suppose so” e un acord nesigur.", a: true, e: "Da."}
+- {id: "e7k-3", at: final, sec: poveste, t: mcq, q: "„Business meeting” înseamnă…", o: ["ședință de afaceri", "petrecere", "concert", "joc"], a: 0, e: "Meeting."}
+- {id: "e7k-4", at: final, sec: dialog, t: mcq, q: "„___ you what, let's have an ice cream.”", o: ["Tell", "Say", "Speak", "Ask"], a: 0, e: "Tell you what."}
+- {id: "e7k-5", at: final, sec: dialog, t: mcq, q: "„I mean” introduce…", o: ["o explicație", "o ofertă", "un salut", "o plecare"], a: 0, e: "Explicație."}
+- {id: "e7k-6", at: final, sec: dialog, t: tf, q: "„Whatever” e mereu politicos.", a: false, e: "Poate suna rece."}
+- {id: "e7k-7", at: final, sec: expresii, t: mcq, q: "Care expresie arată nerăbdare?", o: ["I can't wait.", "I suppose so.", "Whatever.", "I mean."], a: 0, e: "Abia aștept."}
+- {id: "e7k-8", at: final, sec: poveste, t: mcq, q: "„Suddenly” înseamnă…", o: ["deodată", "încet", "mereu", "poate"], a: 0, e: "Suddenly."}

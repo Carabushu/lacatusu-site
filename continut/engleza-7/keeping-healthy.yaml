@@ -1,0 +1,111 @@
+slug: keeping-healthy
+titlu: "Culture: Keeping healthy"
+eticheta: "Limba engleză · Unitatea 7 · Lecția 14 din 15"
+intrebare: "Ai alerga într-un parc cu praf colorat aruncat peste tine?"
+intro: "**Rubrica Culture**: sănătate în lume: *Color Run* (alergare vesel colorată), *tai chi* în parcurile din China și *ice swimming* (înot în apa înghețată). Text scris de noi, vocabular (*charity, raise, concentrate, nearby, popular, strengthen*) și ce e adevărat despre sănătate. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Keeping healthy în engleză, clasa a VII-a: Color Run, tai chi, ice swimming, vocabular charity, raise, concentrate, nearby, popular, strengthen, cu exerciții de înțelegere."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un alergător"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="230" cy="90" r="30" fill="#b4530a"/><path d="M220 130l-30 80 60 40M190 210l-60 20M220 140l60 30M250 250l20 70" stroke="#b4530a" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "La Color Run, ce se întâmplă la fiecare kilometru?"
+  variante: "a) primești apă · b) ești stropit cu vopsea colorată · c) schimbi echipa"
+  raspuns: |
+    **b)** Alergi îmbrăcat în alb, iar la fiecare kilometru oamenii te stropesc cu praf colorat.
+sectiuni:
+- id: alergare
+  titlu: "Running for fun"
+  toc: Alergarea
+  md: |
+    Textele sunt scrise de noi.
+
+    *Running regularly helps you keep fit. Millions of people take part in races. Some **raise money** for a **charity**: they run a marathon in funny costumes. In 2012 Travis Snyder from the US started the **Color Run** in Phoenix, Arizona, with about 6,000 people. You start in white, and at every kilometre people spray you with a different colour. It's **healthy, fun and colourful**.*
+
+    :::cards
+    ***charity*** = organizație de caritate
+    ***raise money*** = a strânge bani
+    ***take part in*** = a participa la
+    ***marathon*** = maraton
+    ***5K*** = cinci kilometri
+    ***spray*** = a stropi
+    :::
+
+    [[lab sanatos]]
+
+    [[mini]]
+- id: tai-chi
+  titlu: "Tai chi și înotul pe gheață"
+  toc: Alte sporturi
+  md: |
+    *In many Chinese parks, people practise **tai chi**, slow movements of the arms and legs. It helps people **concentrate** and feel relaxed. **Ice swimming** is popular in Russia and Finland, where it is 'minus 15' outside. Swimmers say it improves blood circulation and **strengthens** the immune system. Doctors say this may be true, but you have to be fit and healthy to try it.*
+
+    :::rezolvat Exemplu rezolvat: întrebare de înțelegere
+    *Should ice swimming be recommended to everyone?*
+    - Textul spune că poți încerca doar dacă ești deja sănătos.
+    - Răspuns: ***No, only people who are already fit and healthy.***
+    :::
+
+    :::randul Rândul tău: ce înseamnă?
+    *Tai chi helps you ___ better.* (a te concentra)
+    raspuns: concentrate
+    indiciu: Verbul care înseamnă a-ți da toată atenția.
+    rezolvare: ***concentrate***
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "Ce cere testul"
+  toc: Testul
+  md: |
+    Manualul cere să găsești în text cuvinte după definiție: *charity* (organizație care ajută), *raise money* (a strânge bani), *concentrate* (a-ți da toată atenția), *nearby* (aproape), *popular* (iubit de mulți), *strengthen* (a face mai puternic).
+
+    :::test
+    La test scrii exact ce spune textul despre ice swimming: *improves blood circulation* și *strengthens the immune system*, dar numai pentru cei fit.
+    ---
+    Înotul în apă înghețată poate fi **riscant** (șocul rece), de aceea medicii nu îl recomandă oricui. Ca să stai sănătos, e mai sigur: mișcare regulată, somn și mâncare variată.
+    :::
+
+    :::ro În România
+    Și la noi se organizează curse de alergare caritabile și maratoane. Poți spune: *In my town, people run to raise money for children.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Color Run**: alergi în alb, la fiecare km ești stropit cu culori; ideea: **healthy, fun and colourful**."
+- "**Tai chi**: mișcări lente, ajută la **concentrare** și relaxare."
+- "**Ice swimming**: popular în Rusia și Finlanda; doar pentru cei **fit**."
+- "**charity, raise money, concentrate, nearby, popular, strengthen**."
+- "Medicii: poate fi adevărat, dar nu pentru toți."
+greseli:
+- ["raise a charity", "**raise money** for a **charity**"]
+- ["He is concentrate.", "He **concentrates** / He is **concentrating**."]
+glosar:
+- ["charity", "organizație de caritate"]
+- ["raise money", "a strânge bani"]
+- ["take part in", "a participa la"]
+- ["concentrate", "a-ți da toată atenția"]
+- ["nearby", "aproape"]
+- ["popular", "iubit de mulți"]
+- ["strengthen", "a face mai puternic"]
+- ["Color Run", "alergare cu culori"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 7. Exemplele și textele sunt scrise de noi."
+- "[Wikipedia: The Color Run](https://en.wikipedia.org/wiki/The_Color_Run): Travis Snyder, Phoenix, aproximativ 6 000 de participanți la primul eveniment (sursele diferă la an: 2011 sau 2012)."
+linkuri_subsol:
+- [sympathising.html, "Lecția anterioară: Functions: Sympathising"]
+- [diary-story.html, "Lecția următoare: Writing: A story"]
+intrebari:
+- {id: "e7n-m1", at: alergare, sec: alergare, t: mcq, q: "Cine a început Color Run?", o: ["Travis Snyder", "Tai Chi", "Jim", "Kylie"], a: 0, e: "Travis Snyder."}
+- {id: "e7n-m2", at: alergare, sec: alergare, t: mcq, q: "„Raise money” înseamnă…", o: ["a strânge bani", "a cheltui bani", "a pierde bani", "a fura"], a: 0, e: "Raise."}
+- {id: "e7n-m3", at: tai-chi, sec: tai-chi, t: mcq, q: "Tai chi ajută…", o: ["la concentrare", "la zgomot", "la alergare", "la scufundare"], a: 0, e: "Concentrate."}
+- {id: "e7n-m4", at: tai-chi, sec: tai-chi, t: mcq, q: "Cine trebuie să încerce înotul pe gheață?", o: ["doar cei fit și sănătoși", "toți", "nimeni", "doar copiii"], a: 0, e: "Fit and healthy."}
+- {id: "e7n-m5", at: test, sec: test, t: mcq, q: "„Charity” înseamnă…", o: ["organizație de caritate", "alergare", "costum", "premiu"], a: 0, e: "Charity."}
+- {id: "e7n-m6", at: test, sec: test, t: mcq, q: "„Nearby” înseamnă…", o: ["aproape", "departe", "sus", "jos"], a: 0, e: "Nearby."}
+- {id: "e7n-1", at: final, sec: alergare, t: match, q: "Potrivește.", pairs: [["charity", "organizație de caritate"], ["strengthen", "a face mai puternic"], ["concentrate", "a-ți da toată atenția"], ["popular", "iubit de mulți"]], e: "Cuvinte."}
+- {id: "e7n-2", at: final, sec: alergare, t: tf, q: "La Color Run începi în culori.", a: false, e: "În alb."}
+- {id: "e7n-3", at: final, sec: tai-chi, t: mcq, q: "Unde e tai chi în parcuri?", o: ["în China", "în Finlanda", "în Rusia", "în SUA"], a: 0, e: "China."}
+- {id: "e7n-4", at: final, sec: tai-chi, t: mcq, q: "Unde e popular ice swimming?", o: ["Rusia și Finlanda", "China", "SUA", "Franța"], a: 0, e: "Russia, Finland."}
+- {id: "e7n-5", at: final, sec: test, t: mcq, q: "Ce spun înotătorii pe gheață?", o: ["îmbunătățește circulația sângelui", "te face mai înalt", "te face mai rapid", "te vindecă de orice"], a: 0, e: "Blood circulation."}
+- {id: "e7n-6", at: final, sec: test, t: tf, q: "Ice swimming e recomandat tuturor.", a: false, e: "Doar celor fit."}
+- {id: "e7n-7", at: final, sec: alergare, t: mcq, q: "Câți participanți au fost la prima Color Run (după manual)?", o: ["aproximativ 6 000", "60", "600 000", "6 milioane"], a: 0, e: "6,000."}
+- {id: "e7n-8", at: final, sec: alergare, t: mcq, q: "Color Run = …", o: ["alergare vesel colorată", "înot", "tai chi", "maraton obișnuit"], a: 0, e: "Color Run."}

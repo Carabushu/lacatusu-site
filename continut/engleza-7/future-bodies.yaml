@@ -1,0 +1,114 @@
+slug: future-bodies
+titlu: "Reading: Changing bodies"
+eticheta: "Limba engleză · Unitatea 7 · Lecția 1 din 15"
+intrebare: "Cum va arăta corpul omului peste mii de ani?"
+intro: "**Reading**: un articol despre cum se poate schimba corpul uman în viitor, scris de noi pe baza ideilor din manual: de ce vom fi mai înalți, de ce degetele se vor lungi, de ce nu vom mai avea păr. Cuvintele pentru corp (*arm, leg, mouth, muscle, finger, foot, ear, eye, toe, hair, bone, thumb*), predicții cu *will* și întrebări ca la test. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Changing bodies, engleză clasa a VII-a: cum se va schimba corpul uman, cuvinte pentru corp, predicții cu will și exerciții ca la test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o siluetă umană"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="90" r="36" fill="#b4530a"/><path d="M200 130v110M200 160l-70 50M200 160l70 50M200 240l-50 90M200 240l50 90" stroke="#b4530a" stroke-width="16" fill="none" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Ce părere ai: peste mii de ani oamenii vor fi…"
+  variante: "a) mai scunzi · b) la fel · c) probabil mai înalți, cu mușchi mai slabi"
+  raspuns: |
+    **c)** Textul prezice că oamenii vor fi **mai înalți** (mâncare mai bună), dar cu **mușchi mai slabi** (mai puțină muncă fizică).
+sectiuni:
+- id: corp
+  titlu: "Parts of the body"
+  toc: Corpul
+  md: |
+    Primele cuvinte ale unității. Învață-le împreună cu **articolul zero**: *my arm, your legs*.
+
+    :::cards
+    ***arm*** = braț
+    ***leg*** = picior (de la șold)
+    ***foot / feet*** = laba piciorului
+    ***toe*** = deget de la picior
+    ***finger / thumb*** = deget / degetul mare
+    ***mouth, ear, eye*** = gură, ureche, ochi
+    ***hair*** = păr
+    ***muscle, bone*** = mușchi, os
+    :::
+
+    Atenție: ***foot*** are plural neregulat (*feet*), iar ***hair*** este nenumărabil la singular (*her hair is long*).
+
+    [[lab corp]]
+
+    [[mini]]
+- id: articol
+  titlu: "Changing bodies"
+  toc: Articolul
+  md: |
+    Textul de mai jos e scris de noi pe aceeași idee ca în manual.
+
+    *Over time, the human body changes to adapt to a new way of life. Hundreds of years ago, people were shorter. Today we have much better food, so we grow taller. In the future, people will probably be even taller. But our muscles will get weaker, because we won't do a lot of physical work. We use our feet less and our hands more, so our legs will get shorter and our fingers will get longer. Our eyes and fingers will get better because they will work together more. Our mouths may get smaller, because technology will mean that we don't need to talk so much. Perhaps people will have four toes, because the little toe is not really needed. And we won't have as much hair, because we don't need it to keep warm.*
+
+    :::rezolvat Exemplu rezolvat: întrebare de înțelegere
+    *Why will people be taller?*
+    - Caută în text cuvântul *taller*: *we have much better food, so we grow taller*.
+    - Formulează răspunsul.
+    - Răspuns: ***Because they have better food.***
+    :::
+
+    :::randul Rândul tău: de ce nu vom avea păr?
+    *Why won't people have so much hair?* Completează: *Because we don't need it to keep ___.*
+    raspuns: warm
+    indiciu: Părul ne ține… (cald).
+    rezolvare: ***warm***
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "Ce cere testul și ce știm azi"
+  toc: Testul
+  md: |
+    :::test
+    La test scrii ce spune articolul: oamenii vor fi mai înalți, mai slabi, cu picioare mai scurte, degete mai lungi, gură mai mică, patru degete la picior și mai puțin păr.
+    ---
+    Aceste idei sunt **predicții**, nu fapte: nimeni nu poate fi sigur (textul spune *no one can be 100 per cent sure*). Adevărat este că media înălțimii oamenilor a crescut în ultimul secol în multe țări, odată cu hrana și sănătatea mai bune.
+    :::
+
+    Cuvinte din predicții: ***probably*** (probabil), ***perhaps*** (poate), ***for sure*** (sigur), ***weaker*** (mai slab), ***taller*** (mai înalt), ***smaller*** (mai mic).
+
+    [[mini]]
+pe_scurt:
+- "Corp: **arm, leg, foot, toe, finger, thumb, mouth, ear, eye, hair, muscle, bone**."
+- "**Foot** → **feet**."
+- "Predicții: **will + verb**: *people will be taller*."
+- "Articolul explică **de ce**: mâncare mai bună, mai puțină muncă fizică, tehnologie."
+- "**Predicțiile** nu sunt fapte sigure: *no one can be 100 per cent sure*."
+greseli:
+- ["Peoples will be taller.", "**People** will be taller."]
+- ["Her hairs are long.", "Her **hair** is long."]
+- ["One foot, two foots.", "One **foot**, two **feet**."]
+glosar:
+- ["arm", "braț"]
+- ["leg", "picior"]
+- ["foot", "laba piciorului"]
+- ["toe", "deget de la picior"]
+- ["finger", "deget"]
+- ["thumb", "degetul mare"]
+- ["mouth", "gură"]
+- ["ear", "ureche"]
+- ["eye", "ochi"]
+- ["hair", "păr"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 7. Exemplele și textele sunt scrise de noi."
+- "[AAO: Five vision myths](https://www.aao.org/eye-health/tips-prevention/five-vision-myths): ce e adevărat despre vedere."
+linkuri_subsol:
+- [exercise-and-health.html, "Lecția următoare: Values: Exercise and health"]
+intrebari:
+- {id: "e7a-m1", at: corp, sec: corp, t: mcq, q: "„Thumb” înseamnă…", o: ["degetul mare", "genunchi", "gleznă", "umăr"], a: 0, e: "Thumb = degetul mare."}
+- {id: "e7a-m2", at: corp, sec: corp, t: mcq, q: "Pluralul lui „foot”:", o: ["feet", "foots", "feets", "footes"], a: 0, e: "Plural neregulat."}
+- {id: "e7a-m3", at: articol, sec: articol, t: mcq, q: "De ce vom fi mai înalți?", o: ["hrană mai bună", "mai puțin somn", "mai mult sport", "vreme mai caldă"], a: 0, e: "Better food."}
+- {id: "e7a-m4", at: articol, sec: articol, t: tf, q: "Textul spune că mușchii vor deveni mai puternici.", a: false, e: "Mai slabi: nu facem muncă fizică."}
+- {id: "e7a-m5", at: test, sec: test, t: mcq, q: "Predicțiile din articol sunt…", o: ["nesigure", "sigure 100%", "false", "dovedite"], a: 0, e: "No one can be 100% sure."}
+- {id: "e7a-m6", at: test, sec: test, t: mcq, q: "„Perhaps” înseamnă…", o: ["poate", "mereu", "niciodată", "imediat"], a: 0, e: "Perhaps = poate."}
+- {id: "e7a-1", at: final, sec: corp, t: match, q: "Potrivește cuvântul cu sensul.", pairs: [["arm", "braț"], ["toe", "deget de la picior"], ["thumb", "degetul mare"], ["muscle", "mușchi"]], e: "Corpul."}
+- {id: "e7a-2", at: final, sec: corp, t: mcq, q: "„Hair” ca substantiv la singular înseamnă…", o: ["păr", "mână", "umăr", "gât"], a: 0, e: "Hair."}
+- {id: "e7a-3", at: final, sec: articol, t: mcq, q: "De ce probabil vom avea patru degete la picior?", o: ["degetul mic nu mai e necesar", "ne tăiem degetele", "e la modă", "piciorul crește"], a: 0, e: "Little toe is not needed."}
+- {id: "e7a-4", at: final, sec: articol, t: mcq, q: "De ce nu vom avea păr?", o: ["nu ne mai ține de cald", "se vopsește", "ne ia timp", "ne sufocă"], a: 0, e: "Don't need it to keep warm."}
+- {id: "e7a-5", at: final, sec: articol, t: tf, q: "„Our fingers will get longer” e o predicție.", a: true, e: "Will + verb."}
+- {id: "e7a-6", at: final, sec: articol, t: mcq, q: "„We use our feet less and our hands more” despre…", o: ["tehnologie (computere)", "sport", "somn", "mâncare"], a: 0, e: "Computers and tablets."}
+- {id: "e7a-7", at: final, sec: test, t: mcq, q: "„Taller” este comparativul lui…", o: ["tall", "tell", "toll", "tale"], a: 0, e: "Tall → taller."}
+- {id: "e7a-8", at: final, sec: test, t: tf, q: "Media înălțimii a crescut în multe țări în ultimul secol.", a: true, e: "Hrană și sănătate mai bune."}
