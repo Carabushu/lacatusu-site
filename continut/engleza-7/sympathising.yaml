@@ -1,0 +1,110 @@
+slug: sympathising
+titlu: "Functions: Sympathising"
+eticheta: "Limba engleză · Unitatea 7 · Lecția 13 din 15"
+intrebare: "Ce spui când prietenul tău are o zi proastă?"
+intro: "**Rubrica Functions**: *sympathising*, adică a arăta compasiune: *Poor you. That's a shame. I'm sorry to hear that. Poor thing.* Când folosești fiecare, cum răspunzi și mici dialoguri de completat. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Sympathising în engleză, clasa a VII-a: poor you, that's a shame, I'm sorry to hear that, poor thing, dialoguri de completat și exerciții ca la test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o inimă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 320C70 230 70 110 140 90c40-12 60 14 60 40 0-26 20-52 60-40 70 20 70 140-60 230z" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M110 200h50l20-40 30 80 20-40h60" stroke="#f0a05a" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Prietenul tău a spart telefonul. Ce spui?"
+  variante: "a) That's a shame. · b) Whatever. · c) I can't wait."
+  raspuns: |
+    **a)** *That's a shame* arată compasiune. *Whatever* sună rece, iar *I can't wait* nu se potrivește.
+sectiuni:
+- id: expresii
+  titlu: "Cele patru expresii"
+  toc: Expresii
+  md: |
+    :::cards
+    ***Poor you.*** = Săracul de tine. (cuiva care are o problemă)
+    ***That's a shame.*** = Ce păcat.
+    ***I'm sorry to hear that.*** = Îmi pare rău să aud asta. (cel mai politicos)
+    ***Poor thing.*** = Săracul/Săraca. (despre altcineva)
+    :::
+
+    Alt răspuns: ***Thanks.*** (*Thanks. She's doing OK, though.*)
+
+    [[lab compasiune]]
+
+    [[mini]]
+- id: situatii
+  titlu: "Ce spui în fiecare situație?"
+  toc: Situații
+  md: |
+    :::rezolvat Exemplu rezolvat: ce spui?
+    *Your neighbour says: 'I feel terrible today. I think I'm ill.'*
+    - Persoana e bolnavă, e o veste proastă.
+    - Poți spune: ***I'm sorry to hear that.***
+    :::
+
+    :::randul Rândul tău: completează
+    *Alex broke his arm. You meet his brother: 'I'm ___ to hear about Alex.'*
+    raspuns: sorry
+    indiciu: Cuvântul din *I'm … to hear that*.
+    rezolvare: ***sorry***
+    :::
+
+    :::sortare Compasiune sau nu?
+    nota: Alege replica potrivită pentru o veste proastă.
+    cutii: arată compasiune | nu arată compasiune
+    - Poor you. | 1 | Compasiune.
+    - That's a shame. | 1 | Compasiune.
+    - I'm sorry to hear that. | 1 | Compasiune.
+    - Whatever. | 2 | Nepoliticos.
+    - I can't wait! | 2 | Nu se potrivește.
+    - Ha, ha, funny. | 2 | Râzi de el.
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    La test (speaking) primești o situație (*You don't feel well. / You've got a sore throat and a headache.*) și vorbești în perechi: întrebi *What's the matter?*, arăți compasiune și oferi ajutor (*Can I get you…? If you…, you will/won't…*).
+
+    :::test
+    Model: *A: My stomach hurts a lot. B: What's the matter? A: I've eaten something bad. B: Poor you. Can I get you some water? If you rest, you'll feel better.*
+    ---
+    Compasiunea trebuie să sune **sinceră**: tonul contează. *Poor you* poate fi și ironic dacă e spus rece.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Poor you. / That's a shame. / I'm sorry to hear that. / Poor thing.**"
+- "**I'm sorry to hear that** = cel mai politicos."
+- "Poți adăuga o ofertă: **Can I get you…?**"
+- "**If you rest, you'll feel better.**"
+- "Tonul contează."
+greseli:
+- ["I'm sorry to hear this.", "I'm sorry to hear **that**."]
+- ["Poor of you.", "**Poor you.**"]
+glosar:
+- ["Poor you", "Săracul de tine."]
+- ["That's a shame", "Ce păcat."]
+- ["I'm sorry to hear that", "Îmi pare rău să aud asta."]
+- ["Poor thing", "Săracul / săraca."]
+- ["What's the matter", "Ce s-a întâmplat?"]
+- ["Can I get you some water", "Îți aduc niște apă?"]
+- ["If you rest, you'll feel better", "Dacă te odihnești, te vei simți mai bine."]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 7. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [expressions-with-do.html, "Lecția anterioară: WordWise: Expressions with do"]
+- [keeping-healthy.html, "Lecția următoare: Culture: Keeping healthy"]
+intrebari:
+- {id: "e7m-m1", at: expresii, sec: expresii, t: mcq, q: "Cea mai politicoasă expresie:", o: ["I'm sorry to hear that.", "Whatever.", "Poor you.", "Wait and see."], a: 0, e: "Politicos."}
+- {id: "e7m-m2", at: expresii, sec: expresii, t: mcq, q: "„That's a shame” înseamnă…", o: ["ce păcat", "ce rușine pentru tine", "ce bine", "nu-mi pasă"], a: 0, e: "Shame aici = păcat."}
+- {id: "e7m-m3", at: situatii, sec: situatii, t: mcq, q: "Cineva spune că e bolnav. Tu spui…", o: ["I'm sorry to hear that.", "I can't wait.", "Whatever.", "Tell you what."], a: 0, e: "Compasiune."}
+- {id: "e7m-m4", at: situatii, sec: situatii, t: mcq, q: "Fratele lui Alex a rupt brațul. Tu spui…", o: ["I'm sorry to hear about Alex.", "Ha ha.", "Good.", "Wait and see."], a: 0, e: "Compasiune."}
+- {id: "e7m-m5", at: test, sec: test, t: mcq, q: "Ce întrebi?", o: ["What's the matter?", "What's the time?", "What's the day?", "What's the news?"], a: 0, e: "Matter."}
+- {id: "e7m-m6", at: test, sec: test, t: mcq, q: "O ofertă de ajutor:", o: ["Can I get you some water?", "Water you?", "I get water.", "You water get."], a: 0, e: "Can I get you…?"}
+- {id: "e7m-1", at: final, sec: expresii, t: match, q: "Potrivește.", pairs: [["Poor you.", "săracul de tine"], ["That's a shame.", "ce păcat"], ["I'm sorry to hear that.", "îmi pare rău să aud"], ["Poor thing.", "săracul"]], e: "Compasiune."}
+- {id: "e7m-2", at: final, sec: expresii, t: tf, q: "„Whatever” arată compasiune.", a: false, e: "Nu."}
+- {id: "e7m-3", at: final, sec: situatii, t: mcq, q: "Prietenul a pierdut ceva important. Tu spui…", o: ["Poor you!", "Congratulations!", "Happy birthday!", "Well done!"], a: 0, e: "Poor you."}
+- {id: "e7m-4", at: final, sec: situatii, t: mcq, q: "„Poor thing” se spune despre…", o: ["altcineva", "tine", "o carte", "un joc"], a: 0, e: "Altcineva."}
+- {id: "e7m-5", at: final, sec: test, t: mcq, q: "„If you rest, you ___ better.”", o: ["'ll feel", "feel will", "felt", "feeling"], a: 0, e: "First conditional."}
+- {id: "e7m-6", at: final, sec: test, t: tf, q: "Răspunsul „Thanks. She's doing OK.” e firesc la compasiune.", a: true, e: "Da."}
+- {id: "e7m-7", at: final, sec: expresii, t: mcq, q: "Expresia „I'm sorry to hear that” e urmată de…", o: ["veste proastă", "veste bună", "întrebare", "mulțumire"], a: 0, e: "Veste proastă."}
+- {id: "e7m-8", at: final, sec: situatii, t: mcq, q: "Care replică arată compasiune?", o: ["That's a shame.", "See you!", "Good morning!", "Not at all."], a: 0, e: "Compasiune."}

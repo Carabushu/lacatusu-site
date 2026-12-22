@@ -1,0 +1,98 @@
+slug: when-and-if
+titlu: "Vocabulary: when and if"
+eticheta: "Limba engleză · Unitatea 7 · Lecția 9 din 15"
+intrebare: "„Când îl văd” și „dacă îl văd”: ce diferență e?"
+intro: "**Vocabulary**: diferența dintre *when* (sigur) și *if* (posibil) și cum alegi între ele la test: *When I see Martin, I'll give him your message.* vs. *If I see Martin…*. Plus *unless* din testul unității. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "When and if în engleză, clasa a VII-a: when pentru ceva sigur, if pentru ceva posibil, unless, exerciții de completat ca la test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o bifă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="130" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M130 205l50 50 100-110" stroke="#b4530a" stroke-width="22" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Ce înseamnă „When I see Martin, I'll give him your message”?"
+  variante: "a) Sunt sigur că îl voi vedea · b) Poate îl voi vedea · c) Nu-l voi vedea niciodată"
+  raspuns: |
+    **a)** *When* arată că știi că se va întâmpla. *If* arată că e doar posibil.
+sectiuni:
+- id: diferenta
+  titlu: "When sau if?"
+  toc: Diferența
+  md: |
+    :::cards
+    ***When** I see Martin, I'll give him your message.* = Știu că îl voi vedea.
+    ***If** I see Martin, I'll give him your message.* = Nu știu dacă îl voi vedea.
+    :::
+
+    Reguli: ***when*** = sigur, ***if*** = posibil. Exemple: *I'll phone you when I get home.* (ajung sigur) / *If there's a good film on, I'll go to the cinema.* (poate e) / *I'll be very happy if my team wins.* (poate câștigă).
+
+    [[lab when]]
+
+    [[mini]]
+- id: unless
+  titlu: "Și unless"
+  toc: Unless
+  md: |
+    ***Unless*** = *if … not* (dacă nu): *We won't go for a walk **unless** it stops raining.* = *…if it doesn't stop raining.* După *unless* verbul e la **prezent**, **afirmativ**: *unless you help me* (nu *unless you don't help*).
+
+    :::rezolvat Exemplu rezolvat: if sau when?
+    *It's the football final tonight. I'll be very happy ___ my team wins.*
+    - Echipa poate câștiga sau nu → posibil.
+    - Răspuns: ***if***.
+    :::
+
+    :::randul Rândul tău: completează
+    *I'll never finish this homework ___ you help me.* (dacă nu)
+    raspuns: unless
+    indiciu: Un cuvânt care înseamnă *if … not*.
+    rezolvare: ***unless***
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    La test completezi cu *if*, *when*, *unless* sau alegi între *'ll phone* și *might not*. *Might* = poate (nesigur): *I might not go to school tomorrow. I'm not sure.*
+
+    :::test
+    Găsește greșeala: *You won't do well in the test unless you don't study.* → ***unless you study*** (sau *if you don't study*).
+    ---
+    *Unless* are deja sens negativ: nu pui *don't* după el. În română „dacă nu” → *if … not*, dar *unless* e mai scurt.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**When** = sigur; **if** = posibil."
+- "**Unless** = **if … not**."
+- "După *when / if / unless*: **prezent simplu**."
+- "**Might** = poate (nesigur)."
+- "Nu pui *don't* după *unless*."
+greseli:
+- ["unless you don't study", "**unless you study** / **if you don't study**"]
+- ["If I will go, I phone you.", "If I **go**, I'll phone you."]
+glosar:
+- ["When I see Martin, I'll give him your message", "Când îl văd pe Martin, îi dau mesajul."]
+- ["If I see Martin, I'll give him your message", "Dacă îl văd pe Martin, îi dau mesajul."]
+- ["If there's a good film on, I'll go", "Dacă dau ceva bun, mă duc."]
+- ["I'll phone you when I get home", "Te sun când ajung acasă."]
+- ["We won't go unless it stops raining", "Nu mergem decât dacă încetează ploaia."]
+- ["I might not go to school tomorrow", "Poate nu merg mâine la școală."]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 7. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [time-clauses.html, "Lecția anterioară: Grammar: Time clauses with when / as soon as"]
+- [phone-message.html, "Lecția următoare: Writing: A phone message"]
+intrebari:
+- {id: "e7i-m1", at: diferenta, sec: diferenta, t: mcq, q: "Pentru ceva sigur folosim…", o: ["when", "if", "unless", "but"], a: 0, e: "When."}
+- {id: "e7i-m2", at: diferenta, sec: diferenta, t: mcq, q: "„If I see Martin” înseamnă că…", o: ["poate îl văd", "sigur îl văd", "nu-l văd", "l-am văzut"], a: 0, e: "Posibil."}
+- {id: "e7i-m3", at: unless, sec: unless, t: mcq, q: "„Unless” înseamnă…", o: ["dacă nu", "dacă", "când", "pentru că"], a: 0, e: "If … not."}
+- {id: "e7i-m4", at: unless, sec: unless, t: mcq, q: "„We won't go for a walk ___ it stops raining.”", o: ["unless", "if", "as", "so"], a: 0, e: "Unless."}
+- {id: "e7i-m5", at: test, sec: test, t: mcq, q: "„I ___ not go to school tomorrow. I'm not sure.”", o: ["might", "will", "am", "do"], a: 0, e: "Might = poate."}
+- {id: "e7i-m6", at: test, sec: test, t: mcq, q: "Corectează: „unless you don't study”", o: ["unless you study", "if you don't not", "unless not study", "if don't"], a: 0, e: "Unless + afirmativ."}
+- {id: "e7i-1", at: final, sec: diferenta, t: match, q: "Potrivește.", pairs: [["when", "sigur"], ["if", "posibil"], ["unless", "dacă nu"], ["might", "poate"]], e: "Cuvinte."}
+- {id: "e7i-2", at: final, sec: diferenta, t: mcq, q: "„___ I get home, I'll phone you.” (ajungi sigur)", o: ["When", "If", "Unless", "But"], a: 0, e: "When."}
+- {id: "e7i-3", at: final, sec: unless, t: mcq, q: "„I'll be very happy ___ my team wins.”", o: ["if", "when", "unless", "than"], a: 0, e: "If = posibil."}
+- {id: "e7i-4", at: final, sec: unless, t: mcq, q: "După unless verbul este…", o: ["la prezent", "la will", "la trecut", "în -ing"], a: 0, e: "Prezent."}
+- {id: "e7i-5", at: final, sec: test, t: tf, q: "„Unless you don't help me” este corectă.", a: false, e: "Unless are sens negativ."}
+- {id: "e7i-6", at: final, sec: test, t: mcq, q: "„You can watch TV ___ you finish your homework, and not before.”", o: ["when", "if not", "unless", "than"], a: 0, e: "When = sigur, după ce termini."}
+- {id: "e7i-7", at: final, sec: diferenta, t: mcq, q: "„There's a good film on” → „___ there's a good film on, I'll go.”", o: ["If", "When", "Unless", "Than"], a: 0, e: "Posibil."}
+- {id: "e7i-8", at: final, sec: diferenta, t: tf, q: "„When” poate începe o întrebare.", a: true, e: "When will you arrive?"}

@@ -1,0 +1,104 @@
+slug: getting-help
+titlu: "Self-esteem: Getting help"
+eticheta: "Limba engleză · Unitatea 7 · Lecția 5 din 15"
+intrebare: "Cui spui când ceva nu merge bine, la școală sau la sănătate?"
+intro: "**Rubrica Self-esteem și Listening**: să ceri ajutor e un lucru bun. Întrebări la doctor (*What's the matter? Does it hurt? Are you all right?*), cum răspunzi (*It hurts a bit. I've got backache.*) și trei dialoguri scrise de noi. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Getting help, engleză clasa a VII-a: ce spui când ai o problemă de sănătate, întrebări și răspunsuri la doctor, dialoguri și exerciții de ascultare."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o inimă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 320C70 230 70 110 140 90c40-12 60 14 60 40 0-26 20-52 60-40 70 20 70 140-60 230z" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M110 200h50l20-40 30 80 20-40h60" stroke="#f0a05a" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Ce întrebare pui cuiva care pare că suferă?"
+  variante: "a) What's the matter? · b) What's the weather? · c) Who's the matter?"
+  raspuns: |
+    **a)** *What's the matter?* = Ce s-a întâmplat? Mai poți spune *Are you all right?*
+sectiuni:
+- id: intrebari
+  titlu: "Întrebări și răspunsuri"
+  toc: Întrebări
+  md: |
+    :::cards
+    ***What's the matter?*** = Ce s-a întâmplat?
+    ***Are you all right?*** = Ești bine?
+    ***Does it hurt?*** = Te doare?
+    ***It hurts a bit.*** = Mă doare puțin.
+    ***My shoulder hurts.*** = Mă doare umărul.
+    ***I've got backache.*** = Mă doare spatele.
+    :::
+
+    [[lab ajutor]]
+
+    [[mini]]
+- id: dialoguri
+  titlu: "Trei dialoguri"
+  toc: Dialoguri
+  md: |
+    Trei dialoguri scurte, scrise de noi:
+
+    **1.** *Teacher: What's the matter, Lena? – Lena: My shoulder hurts. I fell off my skateboard. – Teacher: Does it hurt a lot? – Lena: It hurts a bit.*
+    **2.** *Mum: Are you all right, Dan? – Dan: My ankle hurts all the time. – Mum: I'll take you to the doctor.*
+    **3.** *Doctor: What's the matter, Ben? – Ben: I've got backache. – Doctor: Does it hurt when you sit? – Ben: Yes. – Doctor: I'll see you again next week.*
+
+    :::rezolvat Exemplu rezolvat: cine spune?
+    *It hurts a bit.* Cine spune asta în dialogul 1?
+    - Caută fraza: o spune persoana rănită.
+    - Răspuns: ***Lena***.
+    :::
+
+    :::randul Rândul tău: întrebare
+    Completează: *What's the ___?* (ce s-a întâmplat?)
+    raspuns: matter
+    indiciu: *What's the …?*
+    rezolvare: ***matter***
+    :::
+
+    [[mini]]
+- id: ajutor
+  titlu: "Să ceri ajutor"
+  toc: Ajutor
+  md: |
+    Manualul propune o listă: *I don't like going to the doctor… / If I have a problem, I don't like telling other people… / If I don't feel well, I tell someone… / It's OK to get help.* Ultimele două sunt atitudini bune. Dacă ai o durere care se repetă, mergi la medic.
+
+    :::ro Cui poți spune?
+    La dureri de cap: părinții sau profesorul; o problemă la școală: diriginte; temă grea: profesor sau coleg; problemă cu un prieten: un adult de încredere. În engleză: *I can talk to my teacher.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**What's the matter? Are you all right? Does it hurt?** = întrebări la doctor."
+- "**It hurts a bit. My … hurts. I've got … ache.**"
+- "Să ceri ajutor e **bine**: *It's OK to get help.*"
+- "Dacă aceeași durere se repetă, mergi la **doctor**."
+- "**I'll take you to the doctor** = Te duc la doctor."
+greseli:
+- ["What the matter?", "What's the matter?"]
+- ["It hurt a bit.", "It **hurts** a bit."]
+glosar:
+- ["What's the matter", "Ce s-a întâmplat?"]
+- ["Are you all right", "Ești bine?"]
+- ["Does it hurt", "Te doare?"]
+- ["It hurts a bit", "Mă doare puțin."]
+- ["My shoulder hurts", "Mă doare umărul."]
+- ["I've got backache", "Mă doare spatele."]
+- ["I'll take you to the doctor", "Te duc la doctor."]
+- ["It's OK to get help", "E în regulă să ceri ajutor."]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 7. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [parts-of-the-body.html, "Lecția anterioară: Vocabulary: Parts of the body"]
+- [crazy-things.html, "Lecția următoare: Reading: Crazy things parents say"]
+intrebari:
+- {id: "e7e-m1", at: intrebari, sec: intrebari, t: mcq, q: "„Does it hurt?” înseamnă…", o: ["Te doare?", "Cine e?", "Ești bine?", "Unde ești?"], a: 0, e: "Hurt = a durea."}
+- {id: "e7e-m2", at: intrebari, sec: intrebari, t: mcq, q: "„What's the matter?”", o: ["Ce s-a întâmplat?", "Ce oră e?", "Cine ești?", "Unde mergi?"], a: 0, e: "Ce s-a întâmplat."}
+- {id: "e7e-m3", at: dialoguri, sec: dialoguri, t: mcq, q: "Cine a căzut de pe skateboard?", o: ["Lena", "Dan", "Ben", "Mum"], a: 0, e: "Lena."}
+- {id: "e7e-m4", at: dialoguri, sec: dialoguri, t: mcq, q: "Ce are Ben?", o: ["backache", "headache", "toothache", "earache"], a: 0, e: "Backache."}
+- {id: "e7e-m5", at: ajutor, sec: ajutor, t: mcq, q: "Care atitudine e bună?", o: ["It's OK to get help.", "I never tell anyone.", "Doctors are bad.", "I don't want help."], a: 0, e: "Să ceri ajutor e bine."}
+- {id: "e7e-m6", at: ajutor, sec: ajutor, t: tf, q: "Dacă ai mereu aceeași problemă, e important să mergi la doctor.", a: true, e: "Da."}
+- {id: "e7e-1", at: final, sec: intrebari, t: match, q: "Potrivește.", pairs: [["What's the matter?", "Ce s-a întâmplat?"], ["Does it hurt?", "Te doare?"], ["It hurts a bit.", "Mă doare puțin."], ["Are you all right?", "Ești bine?"]], e: "Fraze."}
+- {id: "e7e-2", at: final, sec: dialoguri, t: mcq, q: "„I'll take you to the doctor.”", o: ["Te duc la doctor.", "Te văd la doctor.", "Te sun la doctor.", "Mergi singur."], a: 0, e: "Take you."}
+- {id: "e7e-3", at: final, sec: dialoguri, t: mcq, q: "Cine spune „Does it hurt a lot?”", o: ["profesorul", "Ben", "mama lui Dan", "doctorul"], a: 0, e: "Teacher."}
+- {id: "e7e-4", at: final, sec: intrebari, t: tf, q: "„It hurts a bit” = mă doare puțin.", a: true, e: "A bit."}
+- {id: "e7e-5", at: final, sec: ajutor, t: mcq, q: "Cui spui dacă ai un cap care te doare?", o: ["unui adult", "nimănui", "unui străin", "unui animal"], a: 0, e: "Un adult."}
+- {id: "e7e-6", at: final, sec: intrebari, t: mcq, q: "Care e întrebarea despre durere?", o: ["Does it hurt?", "Does it rain?", "Does it work?", "Does it open?"], a: 0, e: "Hurt."}
+- {id: "e7e-7", at: final, sec: ajutor, t: mcq, q: "„Backache” = …", o: ["durere de spate", "durere de cap", "durere de dinți", "durere de mână"], a: 0, e: "Back."}
+- {id: "e7e-8", at: final, sec: ajutor, t: tf, q: "Doar adulții cer ajutor.", a: false, e: "Toți cer ajutor."}

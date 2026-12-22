@@ -1,0 +1,108 @@
+slug: expressions-with-do
+titlu: "WordWise: Expressions with do"
+eticheta: "Limba engleză · Unitatea 7 · Lecția 12 din 15"
+intrebare: "De ce „do” apare în „do homework”, „do well” și „do the cooking”?"
+intro: "**WordWise**: expresii cu *do* (*do homework, do well, do the cooking, do the cleaning, do a lot of exercise*) și diferența față de *make*. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Expressions with do în engleză, clasa a VII-a: do homework, do well, do the cooking, do exercise, do OK, cu exerciții de completat și întrebări pentru conversație."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o bifă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="130" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M130 205l50 50 100-110" stroke="#b4530a" stroke-width="22" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Care e corect?"
+  variante: "a) She does her homework in the library. · b) She makes her homework. · c) She plays her homework."
+  raspuns: |
+    **a)** Cu *homework* spunem **do**: *do homework*, nu *make homework*.
+sectiuni:
+- id: expresii
+  titlu: "Expresiile din manual"
+  toc: Expresii
+  md: |
+    :::cards
+    ***do homework*** = a-ți face tema
+    ***do well*** = a o scoate bine (*Did you do well in your exam?*)
+    ***do the cooking / the cleaning*** = a găti / a face curat
+    ***do great ice cream*** = a face (a prepara) înghețată bună
+    ***do OK*** = a o duce bine, așa și așa
+    ***do exercise*** = a face mișcare
+    :::
+
+    [[lab do]]
+
+    [[mini]]
+- id: intrebari
+  titlu: "Întrebări pentru conversație"
+  toc: Întrebări
+  md: |
+    Manualul cere să completezi și să pui întrebări în perechi:
+
+    *1. **Do** you **do** a lot of exercise? 2. Where **do** you **do** your homework? 3. **Are** you **doing** OK with your schoolwork these days? 4. Who **does** the cleaning in your house?*
+
+    :::rezolvat Exemplu rezolvat: ce cuvânt?
+    *Mum has a rest on Sundays and we all do the ___.* (cooking)
+    - Cine gătește duminica? Toți.
+    - Răspuns: ***cooking***.
+    :::
+
+    :::randul Rândul tău: completează
+    *Did you do ___ in your exam?* (bine)
+    raspuns: well
+    indiciu: Adverbul pentru *bine*.
+    rezolvare: ***well***
+    :::
+
+    [[mini]]
+- id: do-make
+  titlu: "Do sau make?"
+  toc: Do/make
+  md: |
+    *Do* pentru **sarcini și activități** (*do homework, do the cleaning, do exercise*); *make* pentru **a crea** (*make a cake, make a noise, make a face*). Excepție: *They do great ice cream* înseamnă „fac înghețată bună” (restaurant).
+
+    :::sortare Do sau make?
+    nota: Alege verbul care merge cu expresia.
+    cutii: do | make
+    - homework | 1 | Do homework.
+    - a noise | 2 | Make a noise.
+    - exercise | 1 | Do exercise.
+    - a face | 2 | Make a face.
+    - the cleaning | 1 | Do the cleaning.
+    - a cake | 2 | Make a cake.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**do homework, do well, do the cooking, do the cleaning, do exercise, do OK**."
+- "**do** = activități/sarcini; **make** = a crea."
+- "**She's doing OK.**"
+- "Întrebări: *Do you do a lot of exercise? Who does the cleaning?*"
+- "**Does** pentru *he, she, it*."
+greseli:
+- ["make homework", "**do** homework"]
+- ["do a noise", "**make** a noise"]
+- ["Who do the cleaning?", "Who **does** the cleaning?"]
+glosar:
+- ["do homework", "a-ți face tema"]
+- ["do well", "a o scoate bine"]
+- ["do the cooking", "a găti"]
+- ["do the cleaning", "a face curat"]
+- ["do exercise", "a face mișcare"]
+- ["do OK", "a o duce bine"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 7. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [photostory-phrases.html, "Lecția anterioară: Photostory and Phrases for fluency"]
+- [sympathising.html, "Lecția următoare: Functions: Sympathising"]
+intrebari:
+- {id: "e7l-m1", at: expresii, sec: expresii, t: mcq, q: "Cu „homework” folosim…", o: ["do", "make", "play", "take"], a: 0, e: "Do homework."}
+- {id: "e7l-m2", at: expresii, sec: expresii, t: mcq, q: "„Do well” înseamnă…", o: ["a o scoate bine", "a face rău", "a mânca", "a pleca"], a: 0, e: "Do well."}
+- {id: "e7l-m3", at: intrebari, sec: intrebari, t: mcq, q: "„Who ___ the cleaning?”", o: ["does", "do", "is", "make"], a: 0, e: "Who does."}
+- {id: "e7l-m4", at: intrebari, sec: intrebari, t: mcq, q: "„Mum has a rest on Sundays and we all do the ___.”", o: ["cooking", "noise", "face", "well"], a: 0, e: "Cooking."}
+- {id: "e7l-m5", at: do-make, sec: do-make, t: mcq, q: "„Make a noise” folosește…", o: ["make", "do", "take", "play"], a: 0, e: "Make a noise."}
+- {id: "e7l-m6", at: do-make, sec: do-make, t: mcq, q: "Care e corect?", o: ["do exercise", "make exercise", "play exercise", "take exercise"], a: 0, e: "Do exercise."}
+- {id: "e7l-1", at: final, sec: expresii, t: match, q: "Potrivește.", pairs: [["do homework", "a-ți face tema"], ["do well", "a o scoate bine"], ["do the cleaning", "a face curat"], ["do the cooking", "a găti"]], e: "Do."}
+- {id: "e7l-2", at: final, sec: do-make, t: tf, q: "„Make homework” este corectă.", a: false, e: "Do homework."}
+- {id: "e7l-3", at: final, sec: intrebari, t: mcq, q: "„___ you doing OK with your schoolwork?”", o: ["Are", "Do", "Does", "Is"], a: 0, e: "Are you doing."}
+- {id: "e7l-4", at: final, sec: intrebari, t: mcq, q: "„Where do you ___ your homework?”", o: ["do", "make", "have", "play"], a: 0, e: "Do your homework."}
+- {id: "e7l-5", at: final, sec: expresii, t: mcq, q: "„She's doing OK” înseamnă…", o: ["o duce bine", "face un prăjitură", "pleacă", "mănâncă"], a: 0, e: "OK."}
+- {id: "e7l-6", at: final, sec: do-make, t: mcq, q: "„Make a face” = …", o: ["a face grimase", "a face curat", "a face mișcare", "a face tema"], a: 0, e: "Face."}
+- {id: "e7l-7", at: final, sec: expresii, t: tf, q: "„They do great ice cream” poate însemna că o fac (o prepară).", a: true, e: "Do = a face/prepara."}
+- {id: "e7l-8", at: final, sec: do-make, t: mcq, q: "„Do a lot of exercise” = …", o: ["a face mult sport", "a face mult zgomot", "a face mult de mâncare", "a face o grimasă"], a: 0, e: "Exercise."}

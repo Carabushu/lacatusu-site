@@ -1,0 +1,120 @@
+slug: first-conditional
+titlu: "Grammar: First conditional"
+eticheta: "Limba engleză · Unitatea 7 · Lecția 7 din 15"
+intrebare: "Ce se întâmplă DACĂ plouă mâine? Cum spui în engleză?"
+intro: "**Grammar**: *first conditional*, adică *If + present simple, will + verb*, pentru lucruri posibile în viitor. Forma, ordinea părților, *if* la început sau la mijloc, cum pui cuvintele în ordine și exerciții cu verbul în paranteză. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "First conditional în engleză, clasa a VII-a: if + present simple, will + verb, ordinea clauzelor, exerciții de ordonat cuvintele și de completat cu forma corectă."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un bec"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 60a90 90 0 0 1 50 165v40h-100v-40A90 90 0 0 1 200 60z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M160 290h80M170 320h60" stroke="#b4530a" stroke-width="12" stroke-linecap="round"/><path d="M200 140v60" stroke="#f0a05a" stroke-width="12" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Care propoziție e corectă?"
+  variante: "a) If it rains, we will stay at home. · b) If it will rain, we stay at home. · c) If it rain, we stay home."
+  raspuns: |
+    **a)** După *if* folosim **prezentul simplu**, iar în rezultat **will + verb**.
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    **First conditional** = situații **posibile** în viitor și rezultatul lor:
+
+    | Partea cu *if* | Rezultatul |
+    |---|---|
+    | ***If* + present simple** | ***will / won't* + verb simplu** |
+    | *If you eat all your carrots,* | *you'll see in the dark.* |
+    | *If I have to come over there,* | *you won't be happy to see me.* |
+
+    Ordinea se poate schimba: *If you fall, you'll hurt yourself.* = *You'll hurt yourself if you fall.* (fără virgulă când *if* e la mijloc).
+
+    :::box Ordinea cuvintelor (ca la test)
+    *If / I / see Jane / I'll / tell her* → ***If I see Jane, I'll tell her.***
+    :::
+
+    [[lab conditional]]
+
+    [[mini]]
+- id: exercitii
+  titlu: "Exerciții"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: pune verbul în paranteză
+    *If Kate ___ (give) me some help, I ___ (finish) my homework in an hour.*
+    - Prima parte are *if*: **present simple** → *gives*.
+    - Rezultatul: **will + verb** → *'ll finish*.
+    - Răspuns: ***If Kate gives me some help, I'll finish my homework in an hour.***
+    :::
+
+    :::randul Rândul tău: forma corectă
+    *If we ___ (buy) hamburgers, we won't have enough money.* Scrie forma verbului.
+    raspuns: buy
+    indiciu: După *if*: prezent simplu.
+    rezolvare: ***buy***
+    :::
+
+    :::sortare Ce parte a propoziției?
+    nota: Partea cu *if* sau rezultatul?
+    cutii: partea cu if | rezultatul
+    - If you watch TV all the time | 1 | If + prezent.
+    - you'll get square eyes | 2 | Will + verb.
+    - If it doesn't rain tomorrow | 1 | If + prezent.
+    - we'll go to the beach | 2 | Rezultat.
+    - If I'm late | 1 | If + prezent.
+    - my parents will be angry | 2 | Rezultat.
+    :::
+
+    [[mini]]
+- id: greseli
+  titlu: "Greșeli frecvente"
+  toc: Greșeli
+  md: |
+    Capcana numărul 1: **will după if**. Spunem *If it rains…*, nu *If it will rain…*. În română: „Dacă va ploua” (viitor), dar în engleză folosești **prezentul**.
+
+    :::test
+    La test găsești greșeala: *If we will be late, our teacher is angry.* → *If we **are** late, our teacher **will be** angry.*
+    ---
+    Pentru lucruri **sigure** (nu doar posibile) folosim *when*, nu *if*: *When I get home, I'll phone you.* (vezi lecția când / if).
+    :::
+
+    :::ro Capcană pentru vorbitorii de română
+    „Dacă **va veni**, îi voi spune” → *If he **comes**, I'll tell him.* (nu *will come*).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**If + present simple, will + verb**."
+- "Pentru ce e **posibil** în viitor."
+- "Ordinea poate fi inversată: *You'll hurt yourself if you fall.*"
+- "**Nu** pui *will* după *if*."
+- "Negativ rezultat: **won't**."
+greseli:
+- ["If it will rain, we stay.", "If it **rains**, we **will** stay."]
+- ["If I will see Jane, I tell her.", "If I **see** Jane, I'll tell her."]
+- ["If you come, we will to play.", "If you come, we **will play**."]
+glosar:
+- ["If you eat all your carrots, you'll see in the dark", "Dacă mănânci morcovii, vei vedea în întuneric."]
+- ["If I see Jane, I'll tell her", "Dacă o văd pe Jane, îi spun."]
+- ["I'll tell her if I see Jane", "Îi spun dacă o văd pe Jane."]
+- ["If it doesn't rain, we'll go to the beach", "Dacă nu plouă, mergem la plajă."]
+- ["If I'm late, my parents will be angry", "Dacă întârzii, părinții se vor supăra."]
+- ["Susan will be angry if she hears about this", "Susan se va supăra dacă află."]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 7. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [crazy-things.html, "Lecția anterioară: Reading: Crazy things parents say"]
+- [time-clauses.html, "Lecția următoare: Grammar: Time clauses with when / as soon as"]
+intrebari:
+- {id: "e7g-m1", at: regula, sec: regula, t: mcq, q: "După „if” folosim…", o: ["present simple", "will", "past simple", "-ing"], a: 0, e: "If + present."}
+- {id: "e7g-m2", at: regula, sec: regula, t: mcq, q: "Rezultatul are…", o: ["will + verb", "if + verb", "verb + ed", "-ing"], a: 0, e: "Will + verb."}
+- {id: "e7g-m3", at: exercitii, sec: exercitii, t: mcq, q: "„If Kate ___ me some help, I'll finish.”", o: ["gives", "will give", "gave", "giving"], a: 0, e: "Present."}
+- {id: "e7g-m4", at: exercitii, sec: exercitii, t: mcq, q: "„You ___ meet anyone if you don't go out.” (negativ)", o: ["won't", "will", "don't", "aren't"], a: 0, e: "Won't meet."}
+- {id: "e7g-m5", at: greseli, sec: greseli, t: mcq, q: "Corectează: „If it will rain, we stay home.”", o: ["If it rains, we will stay home.", "If it rain, we stay.", "If it rains, we staying.", "It will rain, if we stay."], a: 0, e: "If + present."}
+- {id: "e7g-m6", at: greseli, sec: greseli, t: tf, q: "După „if” se folosește „will”.", a: false, e: "Prezent."}
+- {id: "e7g-1", at: final, sec: regula, t: match, q: "Potrivește începutul cu sfârșitul.", pairs: [["If you eat all your carrots,", "you'll see in the dark."], ["If you watch TV all the time,", "you'll get square eyes."], ["If I have to come over there,", "you won't be happy."], ["If it rains,", "we'll stay at home."]], e: "First conditional."}
+- {id: "e7g-2", at: final, sec: regula, t: mcq, q: "Care e corectă?", o: ["You'll hurt yourself if you fall.", "You hurt yourself if you will fall.", "If you fall you hurt.", "If you will fall, hurt."], a: 0, e: "Inversare."}
+- {id: "e7g-3", at: final, sec: exercitii, t: mcq, q: "„Susan ___ angry if she hears about this.”", o: ["will be", "is be", "be", "was"], a: 0, e: "Will be."}
+- {id: "e7g-4", at: final, sec: exercitii, t: mcq, q: "„I ___ to your party if my mum says I can.”", o: ["'ll come", "come will", "coming", "came"], a: 0, e: "Will come."}
+- {id: "e7g-5", at: final, sec: greseli, t: mcq, q: "Ce spui despre ceva sigur?", o: ["when", "if", "unless", "but"], a: 0, e: "When = sigur."}
+- {id: "e7g-6", at: final, sec: regula, t: tf, q: "Partea cu „if” poate veni a doua.", a: true, e: "Cu inversare, fără virgulă."}
+- {id: "e7g-7", at: final, sec: greseli, t: mcq, q: "În română „Dacă va veni”, în engleză:", o: ["If he comes", "If he will come", "If he come", "If he comed"], a: 0, e: "Prezent."}
+- {id: "e7g-8", at: final, sec: regula, t: mcq, q: "„Won't” = …", o: ["will not", "would not", "was not", "will now"], a: 0, e: "Will not."}
