@@ -1,0 +1,108 @@
+slug: sequencing
+titlu: "Train to exams: Sequencing"
+eticheta: "Limba engleză · Unitatea 2 · Lecția 7 din 11"
+intrebare: "Dimineață, după-amiază, seară sau noapte: în ce ordine vin?"
+intro: "**Train to exams**: *Sequencing* (a pune lucrurile în ordine logică). Pui în ordine părți din zi, zile ale săptămânii, etapele unei zile, vârste și părți ale unui meci. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Sequencing în engleză, clasa a VII-a: cum pui în ordine părțile zilei, zilele săptămânii, vârstele și părțile meciului de fotbal, ca la test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un ceas"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="120" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M200 200V120M200 200l55 30" stroke="#b4530a" stroke-width="14" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Ce vine primul dimineața: „wake up” sau „have lunch”?"
+  variante: "a) have lunch · b) wake up · c) go to bed"
+  raspuns: |
+    **b)** Prima acțiune a zilei e să te trezești (*wake up*).
+sectiuni:
+- id: liste
+  titlu: "Pune în ordine"
+  toc: Liste
+  md: |
+    :::ordine Părțile zilei
+    limba: en
+    intrebare: Pune în ordine, de dimineață spre noapte.
+    - morning | Dimineața.
+    - afternoon | După-amiaza.
+    - evening | Seara.
+    - night | Noaptea.
+    :::
+
+    :::ordine Un meci de fotbal
+    limba: en
+    intrebare: Pune în ordine părțile meciului.
+    - kick-off | Începutul.
+    - first half | Prima repriză.
+    - half-time | Pauza.
+    - second half | A doua repriză.
+    :::
+
+    [[lab ordine]]
+
+    [[mini]]
+- id: exercitii
+  titlu: "Exerciții"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: pune în ordine
+    *baby – adult – child – teenager*
+    - Ordinea vârstelor: baby → child → teenager → adult.
+    - Răspuns: ***baby – child – teenager – adult***
+    :::
+
+    :::randul Rândul tău: completează
+    *Etapele zilei: wake up – go to school – have lunch – come ___.* (a veni)
+    raspuns: home
+    indiciu: Ultima.
+    rezolvare: ***home***
+    :::
+
+    Alte liste: *yesterday – today – tomorrow – next week · Monday – Wednesday – Friday – Saturday*.
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    :::test
+    La test pui în ordine liste scurte (zile, momente din zi, etapele unei zile, vârste, părți de meci) și le folosești în propoziții cu *first, then, after, finally*.
+    ---
+    Ordinea zilelor săptămânii începe în unele țări cu luni, în altele cu duminică (SUA); la test folosim luni–duminică.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**morning – afternoon – evening – night**."
+- "**baby – child – teenager – adult**."
+- "**kick-off – first half – half-time – second half**."
+- "**yesterday – today – tomorrow – next week**."
+- "Folosești **first, then, after, finally**."
+greseli:
+- ["the day: night – morning – evening", "**morning – afternoon – evening – night**"]
+- ["half-time before first half", "**first half**, apoi **half-time**"]
+glosar:
+- ["morning", "dimineață"]
+- ["afternoon", "după-amiază"]
+- ["evening", "seară"]
+- ["night", "noapte"]
+- ["kick-off", "începutul meciului"]
+- ["first half", "prima repriză"]
+- ["half-time", "pauza"]
+- ["second half", "a doua repriză"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 2. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [sports-fails.html, "Lecția anterioară: Reading: Your favourite sports fails"]
+- [past-continuous-vs-simple.html, "Lecția următoare: Grammar: Past continuous vs. past simple"]
+intrebari:
+- {id: "e2g-m1", at: liste, sec: liste, t: mcq, q: "Primul moment al zilei:", o: ["morning", "night", "evening", "afternoon"], a: 0, e: "Morning."}
+- {id: "e2g-m2", at: liste, sec: liste, t: mcq, q: "După afternoon vine…", o: ["evening", "morning", "night", "kick-off"], a: 0, e: "Evening."}
+- {id: "e2g-m3", at: liste, sec: liste, t: mcq, q: "Primul în meci:", o: ["kick-off", "half-time", "second half", "night"], a: 0, e: "Kick-off."}
+- {id: "e2g-m4", at: liste, sec: liste, t: mcq, q: "Pauza meciului:", o: ["half-time", "kick-off", "morning", "adult"], a: 0, e: "Half-time."}
+- {id: "e2g-m5", at: exercitii, sec: exercitii, t: mcq, q: "Prima etapă de viață:", o: ["baby", "adult", "teenager", "child"], a: 0, e: "Baby."}
+- {id: "e2g-m6", at: exercitii, sec: exercitii, t: mcq, q: "Ultima etapă de viață:", o: ["adult", "baby", "child", "teenager"], a: 0, e: "Adult."}
+- {id: "e2g-1", at: final, sec: liste, t: match, q: "Potrivește.", pairs: [["baby", "sugar"], ["child", "copil"], ["teenager", "adolescent"], ["adult", "adult"]], e: "Vârste."}
+- {id: "e2g-2", at: final, sec: liste, t: tf, q: "Yesterday vine după tomorrow.", a: false, e: "Yesterday e înainte."}
+- {id: "e2g-3", at: final, sec: test, t: mcq, q: "Ordinea corectă:", o: ["wake up – go to school – have lunch – come home", "come home – wake up – go to school", "have lunch – wake up – come home", "go to school – come home – wake up"], a: 0, e: "Zi."}
+- {id: "e2g-4", at: final, sec: test, t: mcq, q: "Ordinea corectă:", o: ["yesterday – today – tomorrow – next week", "tomorrow – yesterday – today", "next week – today – yesterday", "today – yesterday – next week"], a: 0, e: "Timp."}
+- {id: "e2g-5", at: final, sec: test, t: tf, q: "First half vine înainte de half-time.", a: true, e: "Da."}
+- {id: "e2g-6", at: final, sec: liste, t: mcq, q: "„Teenager” înseamnă…", o: ["adolescent", "bebeluș", "bătrân", "copil mic"], a: 0, e: "Teenager."}
+- {id: "e2g-7", at: final, sec: test, t: mcq, q: "Cuvinte pentru ordine:", o: ["first, then, after, finally", "red, blue, green", "big, small", "up, down"], a: 0, e: "Secvență."}

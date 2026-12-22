@@ -1,0 +1,101 @@
+slug: trying-winning-losing
+titlu: "Values: Trying, winning and losing"
+eticheta: "Limba engleză · Unitatea 2 · Lecția 2 din 11"
+intrebare: "Dacă pierzi dar ai încercat din toate puterile, ai eșuat?"
+intro: "**Values**: *Trying, winning and losing*. Alegi ce afirmație ți se pare cea mai importantă după cele două povești (*it's important to try to win; if things go wrong keep going; when you start something try to finish*) și îți susții părerea cu *I think … because …*. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Trying, winning and losing în engleză, clasa a VII-a: valorile din sport (perseverență, a termina ce începi), cum îți spui părerea și compari idei cu un coleg."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o inimă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 320C70 230 70 110 140 90c40-12 60 14 60 40 0-26 20-52 60-40 70 20 70 140-60 230z" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M110 200h50l20-40 30 80 20-40h60" stroke="#f0a05a" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Pierzi meciul, dar ai jucat corect și ai dat tot. Ai eșuat?"
+  variante: "a) da, mereu · b) nu, ai încercat · c) doar dacă ai fost ultimul"
+  raspuns: |
+    **b)** Încercarea și corectitudinea contează, nu doar rezultatul. Dar ia în calcul și lecții: ce poți face mai bine data viitoare?
+sectiuni:
+- id: idei
+  titlu: "Cinci idei"
+  toc: Ideile
+  md: |
+    :::cards
+    ***It's important to try to win a race.*** = E important să încerci să câștigi.
+    ***You shouldn't start a race if you think you can't win.*** = Nu ar trebui să începi dacă crezi că nu poți câștiga.
+    ***When you start something, you should try to finish.*** = Când începi ceva, încearcă să termini.
+    ***If things go wrong, you should try to keep going.*** = Dacă merge prost, continuă.
+    ***If you try to climb a mountain but don't reach the top, you fail.*** = Dacă nu ajungi sus, ai eșuat.
+    :::
+
+    Nu toate se potrivesc la fel de bine cu poveștile: discută care.
+
+    [[lab valori]]
+
+    [[mini]]
+- id: parere
+  titlu: "Părerea ta"
+  toc: Părerea
+  md: |
+    :::rezolvat Exemplu rezolvat: spune-ți părerea
+    *Idea 4: If things go wrong, you should try to keep going.*
+    - Alegi: de acord.
+    - Motiv: Derek a continuat chiar rănit.
+    - Răspuns: ***I agree because Derek kept going when he was injured.***
+    :::
+
+    :::randul Rândul tău: completează
+    *I think number 3 is the most ___.* (important)
+    raspuns: important
+    indiciu: Cuvântul din manual.
+    rezolvare: ***important***
+    :::
+
+    [[mini]]
+- id: discutie
+  titlu: "Discută"
+  toc: Discuție
+  md: |
+    Cu un coleg: *I think number 1 is the most important. What about you?* Dați motive. Nu e un răspuns „corect”: contează să explici.
+
+    :::test
+    La test: răspunzi la întrebări de valori cu propoziții clare și motiv.
+    ---
+    Sportivii de performanță cunosc și limitele corpului: uneori, mai ales dacă te doare tare, **oprirea și îngrijirea** sunt alegerea înțeleaptă. Nu orice continuare e bună.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**try** = a încerca; **win** = a câștiga; **lose** = a pierde."
+- "**keep going** = a continua."
+- "**I think … because …**"
+- "**It's important to …**"
+- "La durere mare, **îngrijirea** contează."
+greseli:
+- ["I agree with that is important.", "I agree **that it is** important."]
+- ["I think number 1 are", "I think number 1 **is**"]
+glosar:
+- ["try", "a încerca"]
+- ["win", "a câștiga"]
+- ["lose", "a pierde"]
+- ["fail", "a eșua"]
+- ["finish", "a termina"]
+- ["keep going", "a continua"]
+- ["I think … because …", "Cred … pentru că …"]
+- ["it's important to …", "e important să …"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 2. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [never-give-up.html, "Lecția anterioară: Reading: If you don't give up, you can't fail"]
+- [past-continuous.html, "Lecția următoare: Grammar: Past continuous"]
+intrebari:
+- {id: "e2b-m1", at: idei, sec: idei, t: mcq, q: "„Try” înseamnă…", o: ["a încerca", "a pierde", "a câștiga", "a renunța"], a: 0, e: "Try."}
+- {id: "e2b-m2", at: idei, sec: idei, t: mcq, q: "„Keep going” înseamnă…", o: ["a continua", "a pleca", "a dormi", "a striga"], a: 0, e: "Keep going."}
+- {id: "e2b-m3", at: parere, sec: parere, t: mcq, q: "Cum îți susții părerea?", o: ["I think … because …", "Maybe yes no", "Because I", "Never mind"], a: 0, e: "Because."}
+- {id: "e2b-m4", at: parere, sec: parere, t: mcq, q: "„Win” este opusul lui…", o: ["lose", "try", "run", "jump"], a: 0, e: "Lose."}
+- {id: "e2b-m5", at: discutie, sec: discutie, t: mcq, q: "Ce faci la durere mare?", o: ["îți îngrijești corpul", "continui oricum", "nu spui nimănui", "ignori"], a: 0, e: "Îngrijire."}
+- {id: "e2b-m6", at: discutie, sec: discutie, t: mcq, q: "Un răspuns la valori este…", o: ["o părere cu motiv", "un singur răspuns corect", "o glumă", "un număr"], a: 0, e: "Părere."}
+- {id: "e2b-1", at: final, sec: idei, t: match, q: "Potrivește.", pairs: [["try", "a încerca"], ["win", "a câștiga"], ["lose", "a pierde"], ["finish", "a termina"]], e: "Cuvinte."}
+- {id: "e2b-2", at: final, sec: idei, t: tf, q: "„You fail” înseamnă că ai eșuat.", a: true, e: "Fail."}
+- {id: "e2b-3", at: final, sec: parere, t: mcq, q: "„I agree because Derek kept going.” e…", o: ["o părere cu motiv", "o întrebare", "un ordin", "un nume"], a: 0, e: "Părere."}
+- {id: "e2b-4", at: final, sec: parere, t: mcq, q: "„It's important to …” exprimă…", o: ["importanță", "trecut", "distanță", "culoare"], a: 0, e: "Important."}
+- {id: "e2b-5", at: final, sec: discutie, t: tf, q: "Orice continuare e bună, chiar dacă te doare foarte tare.", a: false, e: "Îngrijirea contează."}
+- {id: "e2b-6", at: final, sec: idei, t: mcq, q: "„Finish” înseamnă…", o: ["a termina", "a începe", "a rata", "a pierde"], a: 0, e: "Finish."}
+- {id: "e2b-7", at: final, sec: idei, t: mcq, q: "„Fail” înseamnă…", o: ["a eșua", "a reuși", "a juca", "a sări"], a: 0, e: "Fail."}

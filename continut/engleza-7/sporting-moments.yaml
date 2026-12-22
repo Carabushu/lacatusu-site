@@ -1,0 +1,96 @@
+slug: sporting-moments
+titlu: "Recapitulare: Sporting moments"
+eticheta: "Limba engleză · Unitatea 2 · Recapitulare"
+intrebare: "Cât de bine ții minte tot ce ai învățat despre sport și povești în trecut?"
+intro: "**Recapitulare**: *Sporting moments*. Tabelul timpurilor trecute (*past continuous, past simple, when / while*), cuvintele (sporturi, verbe, adverbe de secvență), cum arată *Test yourself* (vocabular, gramatică, scris, vorbit) și link spre testele cu notă. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Recapitulare Unitatea 2, Sporting moments, engleză clasa a VII-a: past continuous, past simple, when și while, sporturi, adverbe de secvență, ce cere Test yourself."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o stea"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 50l45 95 105 12-78 70 22 103-94-54-94 54 22-103-78-70 105-12z" fill="#f0a05a" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "„I was playing volleyball when the ball hit me.” Care verb e la past continuous?"
+  variante: "a) hit · b) was playing · c) ball"
+  raspuns: |
+    **b)** *Was playing* = acțiunea lungă. *Hit* = past simple.
+sectiuni:
+- id: tabel
+  titlu: "Tabelul unității"
+  toc: Tabelul
+  md: |
+    :::cards
+    ***Past continuous*** = was / were + -ing (acțiune în desfășurare).
+    ***Past simple*** = acțiune scurtă, terminată.
+    ***when / while*** = *When* + simplu; *while* + continuu.
+    ***play / go / do*** = *play volleyball, go skiing, do gymnastics*.
+    ***Adverbs of sequence*** = at first, then, after, finally.
+    ***Feelings*** = How do you feel about sports? It's fun / boring.
+    :::
+
+    [[lab recap]]
+
+    [[mini]]
+- id: test
+  titlu: "Cum arată testul"
+  toc: Testul
+  md: |
+    *Test yourself, Units 1 & 2* are: **vocabular** (aparate, sporturi, treburi: *We're lost. We need a satnav; I love sailing; Pass me the remote control*), **gramatică** (past simple / past continuous din verbe date; găsește greșeala), **scris** (un paragraf de 60 de cuvinte despre cum folosești un aparat, cu *at first, then, after, finally*) și **vorbit** (un subiect un minut).
+
+    :::rezolvat Exemplu rezolvat: găsește greșeala
+    *I played football when I broke my leg.*
+    - Acțiunea lungă trebuie să fie la continuu.
+    - Răspuns: ***I was playing football when I broke my leg.***
+    :::
+
+    :::randul Rândul tău: completează
+    *We were walking when we ___ the bus.* (a vedea; past simple)
+    raspuns: saw
+    indiciu: Trecutul lui *see*.
+    rezolvare: ***saw***
+    :::
+
+    [[mini]]
+- id: teste
+  titlu: "Testele cu notă"
+  toc: Teste
+  md: |
+    Acum încearcă **zece teste cu notă** (de la 1 la 10): [Teste recapitulative, unitatea 2](teste-u2.html).
+
+    [[mini]]
+pe_scurt:
+- "**was / were + -ing** = acțiune lungă; **past simple** = acțiune scurtă."
+- "**while** + continuu; **when** + simplu."
+- "**play** + minge; **go** + -ing; **do** + activitate."
+- "**at first, then, after, finally**."
+- "**How do you feel about …? I love / I don't like … because …**"
+greseli:
+- ["I played when I broke my leg.", "I **was playing** when I broke my leg."]
+- ["They was playing.", "They **were** playing."]
+glosar:
+- ["I was walking when it rained", "Mergeam când a plouat."]
+- ["While I was reading, she called", "În timp ce citeam, a sunat."]
+- ["go skiing", "a merge la schi"]
+- ["do gymnastics", "a face gimnastică"]
+- ["at first", "la început"]
+- ["finally", "în sfârșit"]
+- ["I love swimming", "Ador înotul."]
+- ["It's boring", "E plictisitor."]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 2. Exemplele și textele sunt scrise de noi."
+- "Manualul de limba engleză pentru clasa a VII-a, „Test yourself, Units 1 & 2”."
+linkuri_subsol:
+- [sporting-event-article.html, "Lecția anterioară: Writing: An article about a sporting event"]
+- [teste-u2.html, "Teste recapitulative cu notă, unitatea 2"]
+intrebari:
+- {id: "e2z-m1", at: tabel, sec: tabel, t: mcq, q: "„She ___ (talk) on the phone when he came.”", o: ["was talking", "talked", "is talking", "talks"], a: 0, e: "Continuu."}
+- {id: "e2z-m2", at: tabel, sec: tabel, t: mcq, q: "„We ___ (see) a bird while we were walking.”", o: ["saw", "were seeing", "see", "seeing"], a: 0, e: "Simplu."}
+- {id: "e2z-m3", at: tabel, sec: tabel, t: mcq, q: "„___ I was cooking, she phoned.”", o: ["While", "Then not", "But", "And"], a: 0, e: "While."}
+- {id: "e2z-m4", at: tabel, sec: tabel, t: mcq, q: "„___ skiing”", o: ["go", "play", "do", "have"], a: 0, e: "Go."}
+- {id: "e2z-m5", at: test, sec: test, t: mcq, q: "Găsește greșeala: „My mum and dad was playing in the sand.”", o: ["was → were", "mum → mom", "in → at", "playing → played"], a: 0, e: "Were."}
+- {id: "e2z-m6", at: test, sec: test, t: mcq, q: "Găsește greșeala: „I played football when I broke my leg.”", o: ["played → was playing", "football → ball", "broke → break", "my → me"], a: 0, e: "Continuu."}
+- {id: "e2z-1", at: final, sec: tabel, t: match, q: "Potrivește.", pairs: [["at first", "la început"], ["finally", "în sfârșit"], ["volleyball", "volei"], ["gymnastics", "gimnastică"]], e: "Cuvinte."}
+- {id: "e2z-2", at: final, sec: tabel, t: tf, q: "Past continuous arată o acțiune în desfășurare.", a: true, e: "Da."}
+- {id: "e2z-3", at: final, sec: test, t: mcq, q: "„I love ___. I've got a small boat.” (verb din test)", o: ["sailing", "skiing", "volleyball", "golf"], a: 0, e: "Sailing."}
+- {id: "e2z-4", at: final, sec: test, t: mcq, q: "„What is 7% of 270? I need a ___.”", o: ["calculator", "satnav", "torch", "remote control"], a: 0, e: "Calculator."}
+- {id: "e2z-5", at: final, sec: tabel, t: mcq, q: "„Finally” se folosește…", o: ["la sfârșitul unei povești", "la început", "niciodată", "în loc de when"], a: 0, e: "Final."}
+- {id: "e2z-6", at: final, sec: test, t: tf, q: "La testul cu notă sunt zece teste.", a: true, e: "Da."}
+- {id: "e2z-7", at: final, sec: tabel, t: mcq, q: "Care e corectă?", o: ["We were running when it started to rain.", "We run when it was starting to rain.", "We were run when it started.", "We ran when it was rained."], a: 0, e: "Corectă."}

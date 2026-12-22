@@ -1,0 +1,100 @@
+slug: feelings-about-sports
+titlu: "Functions: Talking about feelings"
+eticheta: "Limba engleză · Unitatea 2 · Lecția 5 din 11"
+intrebare: "Îți place alergarea sau o găsești plictisitoare? Cum spui ce simți despre sport?"
+intro: "**Functions**: *talking about feelings* despre sport. Listezi sporturi și pui ✓ (pozitiv) sau ✗ (negativ), apoi spui de ce (*fun, boring, difficult, dangerous, exciting*). Întrebarea: *How do you feel about sports?* Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Talking about feelings în engleză, clasa a VII-a: How do you feel about sports?, I love / I don't like, adjective (fun, boring, dangerous, difficult), dialoguri și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o inimă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 320C70 230 70 110 140 90c40-12 60 14 60 40 0-26 20-52 60-40 70 20 70 140-60 230z" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M110 200h50l20-40 30 80 20-40h60" stroke="#f0a05a" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Care e răspunsul la „How do you feel about sports?”"
+  variante: "a) I love swimming because it's fun. · b) It is Tuesday. · c) Two plus two"
+  raspuns: |
+    **a)** Spui ce simți și de ce.
+sectiuni:
+- id: expresii
+  titlu: "Expresii"
+  toc: Expresiile
+  md: |
+    :::cards
+    ***How do you feel about sports?*** = Ce părere / ce simți despre sport?
+    ***I love / I like …*** = Îmi place foarte mult / îmi place.
+    ***I don't like … because it's boring.*** = Nu-mi place pentru că e plictisitor.
+    ***It's fun / exciting / difficult / dangerous.*** = e distractiv / palpitant / greu / periculos.
+    ***What about you?*** = Dar tu?
+    :::
+
+    [[lab simt]]
+
+    [[mini]]
+- id: dialog
+  titlu: "Dialog"
+  toc: Dialog
+  md: |
+    Dialog scris de noi: *A: How do you feel about sports? B: Well, I don't like running because it's boring. But I love swimming: it's fun. A: What about surfing? B: I love it. It's difficult but it's exciting!*
+
+    :::rezolvat Exemplu rezolvat: completează
+    *I don't like running because it's ___.* (plictisitor)
+    - ✗ → motiv negativ.
+    - Răspuns: ***boring***
+    :::
+
+    :::randul Rândul tău: completează
+    *I love swimming ___ it's fun.* (pentru că)
+    raspuns: because
+    indiciu: *Because.*
+    rezolvare: ***because***
+    :::
+
+    [[mini]]
+- id: lista
+  titlu: "Lista ta"
+  toc: Lista
+  md: |
+    Scrie patru sporturi: ✓ sau ✗, cu motiv. *running ✗ boring · football ✗ team sport (nu-mi place) · swimming ✓ fun · surfing ✓ difficult and fun.*
+
+    :::test
+    La test ești întrebat *How do you feel about sports?* și răspunzi cu 2–3 propoziții cu *because*.
+    ---
+    Nu e „corect” sau „greșit” ce îți place: contează să explici clar. Un sport nu trebuie să-ți placă ca să-l respecți.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**How do you feel about …?** = Ce părere ai despre …?"
+- "**I love / like / don't like … because …**"
+- "**fun, boring, exciting, difficult, dangerous**."
+- "**What about you?**"
+- "Răspunzi cu **motiv**."
+greseli:
+- ["I like swimming because fun.", "I like swimming because **it's** fun."]
+- ["I am boring (plictisit)", "I am **bored**"]
+glosar:
+- ["How do you feel about sports", "Ce simți despre sport?"]
+- ["I love …", "Ador …"]
+- ["I don't like …", "Nu-mi place …"]
+- ["because", "pentru că"]
+- ["fun", "distractiv"]
+- ["boring", "plictisitor"]
+- ["exciting", "palpitant"]
+- ["dangerous", "periculos"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 2. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [sports-and-verbs.html, "Lecția anterioară: Vocabulary: Sports and sports verbs"]
+- [sports-fails.html, "Lecția următoare: Reading: Your favourite sports fails"]
+intrebari:
+- {id: "e2e-m1", at: expresii, sec: expresii, t: mcq, q: "„Boring” înseamnă…", o: ["plictisitor", "distractiv", "periculos", "greu"], a: 0, e: "Boring."}
+- {id: "e2e-m2", at: expresii, sec: expresii, t: mcq, q: "„Exciting” înseamnă…", o: ["palpitant", "plictisitor", "trist", "lent"], a: 0, e: "Exciting."}
+- {id: "e2e-m3", at: expresii, sec: expresii, t: mcq, q: "„How do you feel about sports?” cere…", o: ["o părere", "o oră", "un preț", "un loc"], a: 0, e: "Părere."}
+- {id: "e2e-m4", at: expresii, sec: expresii, t: mcq, q: "Cum dai un motiv?", o: ["because", "but", "or", "so"], a: 0, e: "Because."}
+- {id: "e2e-m5", at: dialog, sec: dialog, t: mcq, q: "„I don't like running because it's ___.”", o: ["boring", "exciting", "fun", "great"], a: 0, e: "Boring."}
+- {id: "e2e-m6", at: dialog, sec: dialog, t: mcq, q: "„What about you?” înseamnă…", o: ["dar tu?", "cine ești?", "unde ești?", "cât e ora?"], a: 0, e: "Dar tu?"}
+- {id: "e2e-1", at: final, sec: expresii, t: match, q: "Potrivește.", pairs: [["fun", "distractiv"], ["dangerous", "periculos"], ["difficult", "greu"], ["boring", "plictisitor"]], e: "Adjective."}
+- {id: "e2e-2", at: final, sec: lista, t: tf, q: "✓ înseamnă un comentariu pozitiv.", a: true, e: "Da."}
+- {id: "e2e-3", at: final, sec: lista, t: mcq, q: "Un sport greu, dar palpitant:", o: ["surfing", "nu face nimic", "e doar ușor", "nu există"], a: 0, e: "Surfing."}
+- {id: "e2e-4", at: final, sec: lista, t: mcq, q: "Cum răspunzi la „How do you feel about swimming?”", o: ["I love it because it's fun.", "It is Tuesday.", "Yes the.", "Two."], a: 0, e: "Răspuns."}
+- {id: "e2e-5", at: final, sec: dialog, t: tf, q: "„I am boring” înseamnă „sunt plictisit”.", a: false, e: "Bored."}
+- {id: "e2e-6", at: final, sec: expresii, t: mcq, q: "Opusul lui „fun”:", o: ["boring", "exciting", "great", "good"], a: 0, e: "Boring."}
+- {id: "e2e-7", at: final, sec: lista, t: mcq, q: "Nu trebuie să-ți placă un sport ca să…", o: ["îl respecți", "îl joci", "îl iubești", "îl cumperi"], a: 0, e: "Respect."}

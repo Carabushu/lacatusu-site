@@ -1,0 +1,103 @@
+slug: past-continuous
+titlu: "Grammar: Past continuous"
+eticheta: "Limba engleză · Unitatea 2 · Lecția 3 din 11"
+intrebare: "„Ce făceai când te-am sunat ieri?” Cum răspunzi cu un timp trecut potrivit?"
+intro: "**Grammar**: *past continuous* (*was / were + verb-ing*) pentru o acțiune care *era în desfășurare* la un moment din trecut: *The sun was shining. Derek was running well.* Afirmativ, negativ, întrebări, răspunsuri scurte, exerciții cu dialoguri. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Past continuous în engleză, clasa a VII-a: was/were + -ing, afirmativ, negativ, întrebări, răspunsuri scurte, exerciții și dialoguri (What were you doing yesterday?)."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un ceas"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="120" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M200 200V120M200 200l55 30" stroke="#b4530a" stroke-width="14" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "„The sun was shining.” Soarele…"
+  variante: "a) a strălucit un moment · b) strălucea pe tot parcursul · c) va străluci"
+  raspuns: |
+    **b)** *Was shining* arată o acțiune în desfășurare, nu un moment.
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    :::cards
+    ***The sun was shining.*** (I / he / she / it + **was** + -ing)
+    ***The students were playing basketball.*** (you / we / they + **were** + -ing)
+    ***He wasn't running fast.*** = negativ (**wasn't / weren't**).
+    ***Was she working? — Yes, she was. / No, she wasn't.*** = întrebare.
+    ***Were they playing? — Yes, they were. / No, they weren't.***
+    :::
+
+    Folosim *past continuous* pentru o **acțiune în desfășurare** la un anumit moment din trecut.
+
+    [[lab pastcont]]
+
+    [[mini]]
+- id: exercitii
+  titlu: "Exerciții"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: completează
+    *Yesterday the sports teacher was late. Lucy ___ (talk) on her phone.*
+    - Acțiune în desfășurare la un moment din trecut.
+    - Persoana *Lucy* → **was**.
+    - Răspuns: ***was talking***
+    :::
+
+    :::randul Rândul tău: completează
+    *Daniel and Sophie ___ (play) basketball.*
+    raspuns: were playing
+    indiciu: Doi oameni → *were*.
+    rezolvare: ***were playing***
+    :::
+
+    Dialog: *A: What were you doing when we phoned you? B: I was waiting for my mother in town. It was horrible because it was raining!*
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    :::test
+    La test completezi cu forma corectă: *was / were + -ing* (*I was cooking my lunch*) sau răspunzi scurt (*No, I wasn't*).
+    ---
+    Verbele de stare (*know, like, want*) nu se folosesc de obicei la continuu: spunem *I knew*, nu *I was knowing*.
+    :::
+
+    Pronunție: *was* și *were* sunt de obicei slabe în vorbire: /wəz/ și /wə/.
+
+    [[mini]]
+pe_scurt:
+- "**was / were + verb-ing**."
+- "**I / he / she / it → was; you / we / they → were**."
+- "Negativ: **wasn't / weren't**."
+- "Întrebare: **Was she …? Were they …?**"
+- "Pentru o **acțiune în desfășurare** în trecut."
+greseli:
+- ["They was playing.", "They **were** playing."]
+- ["She was cook.", "She was **cooking**."]
+glosar:
+- ["The sun was shining", "Soarele strălucea."]
+- ["He was running", "Alerga."]
+- ["They were playing", "Se jucau."]
+- ["I wasn't sleeping", "Nu dormeam."]
+- ["Were you watching TV", "Te uitai la TV?"]
+- ["Yes, I was", "Da."]
+- ["No, I wasn't", "Nu."]
+- ["It was raining", "Ploua."]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 2. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [trying-winning-losing.html, "Lecția anterioară: Values: Trying, winning and losing"]
+- [sports-and-verbs.html, "Lecția următoare: Vocabulary: Sports and sports verbs"]
+intrebari:
+- {id: "e2c-m1", at: regula, sec: regula, t: mcq, q: "„I ___ cooking my lunch.”", o: ["was", "were", "am", "is"], a: 0, e: "Was."}
+- {id: "e2c-m2", at: regula, sec: regula, t: mcq, q: "„They ___ playing basketball.”", o: ["were", "was", "are", "is"], a: 0, e: "Were."}
+- {id: "e2c-m3", at: regula, sec: regula, t: mcq, q: "Negativ: „He ___ running fast.”", o: ["wasn't", "weren't", "isn't", "hasn't"], a: 0, e: "Wasn't."}
+- {id: "e2c-m4", at: regula, sec: regula, t: mcq, q: "Întrebare: „___ she working?”", o: ["Was", "Were", "Is", "Does"], a: 0, e: "Was."}
+- {id: "e2c-m5", at: exercitii, sec: exercitii, t: mcq, q: "„Lucy ___ on her phone.” (a vorbi)", o: ["was talking", "were talking", "talked", "talks"], a: 0, e: "Was talking."}
+- {id: "e2c-m6", at: exercitii, sec: exercitii, t: mcq, q: "„___ you watching TV when I called?” — „No, I wasn't.”", o: ["Were", "Was", "Are", "Do"], a: 0, e: "Were."}
+- {id: "e2c-1", at: final, sec: regula, t: match, q: "Potrivește.", pairs: [["I", "was"], ["they", "were"], ["she", "was"], ["we", "were"]], e: "Subiecte."}
+- {id: "e2c-2", at: final, sec: regula, t: tf, q: "Past continuous arată o acțiune în desfășurare în trecut.", a: true, e: "Da."}
+- {id: "e2c-3", at: final, sec: test, t: mcq, q: "Răspuns scurt: „Was it raining?” (da)", o: ["Yes, it was.", "Yes, it were.", "Yes, it did.", "Yes, it is."], a: 0, e: "Was."}
+- {id: "e2c-4", at: final, sec: test, t: mcq, q: "Care e corectă?", o: ["We were waiting.", "We was waiting.", "We are waited.", "We waiting."], a: 0, e: "Were."}
+- {id: "e2c-5", at: final, sec: test, t: tf, q: "Cu verbul know se folosește de obicei past continuous.", a: false, e: "Verb de stare."}
+- {id: "e2c-6", at: final, sec: exercitii, t: mcq, q: "„What ___ you doing yesterday at 5?”", o: ["were", "was", "are", "do"], a: 0, e: "Were."}
+- {id: "e2c-7", at: final, sec: regula, t: mcq, q: "„The sun was shining” înseamnă…", o: ["soarele strălucea", "soarele a apus", "soarele va străluci", "soarele e rotund"], a: 0, e: "Shining."}
