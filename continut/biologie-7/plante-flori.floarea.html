@@ -1,0 +1,48 @@
+<div class="lab" id="lab-floarea">
+<h3>Laborator: floarea, piesă cu piesă</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: atinge piesa</button></div>
+<div class="grid">
+<svg viewBox="0 0 400 320" role="img" aria-label="O floare în secțiune, cu pedicel, receptacul, sepale, petale, stamine și pistil">
+<g class="p" data-k="peduncul" tabindex="0" role="button" aria-label="peduncul" style="cursor:pointer"><rect x="194" y="262" width="12" height="50" fill="#5b8c3a"/><rect x="180" y="262" width="40" height="56" fill="transparent"/></g>
+<g class="p" data-k="receptacul" tabindex="0" role="button" aria-label="receptacul" style="cursor:pointer"><ellipse cx="200" cy="252" rx="28" ry="12" fill="#8bbf5a" stroke="#3d6b22" stroke-width="3"/></g>
+<g class="p" data-k="sepale" tabindex="0" role="button" aria-label="sepale" style="cursor:pointer"><path d="M172 254 C140 262 120 250 112 236 C140 238 160 244 172 254Z M228 254 C260 262 280 250 288 236 C260 238 240 244 228 254Z" fill="#3f9a3f"/><rect x="100" y="228" width="60" height="40" fill="transparent"/><rect x="240" y="228" width="60" height="40" fill="transparent"/></g>
+<g class="p" data-k="petale" tabindex="0" role="button" aria-label="petale" style="cursor:pointer"><path d="M178 246 C110 236 56 170 70 90 C110 130 160 180 178 246Z M222 246 C290 236 344 170 330 90 C290 130 240 180 222 246Z" fill="#f48fb1" stroke="#c2185b" stroke-width="3"/><rect x="50" y="90" width="70" height="120" fill="transparent"/><rect x="280" y="90" width="70" height="120" fill="transparent"/></g>
+<g class="p" data-k="stamine" tabindex="0" role="button" aria-label="stamine (filament și anteră)" style="cursor:pointer"><path d="M176 244 C156 210 148 170 146 140 M224 244 C244 210 252 170 254 140" fill="none" stroke="#f9a825" stroke-width="5"/><ellipse cx="146" cy="130" rx="11" ry="16" fill="#ffd54f" stroke="#b28704" stroke-width="3"/><ellipse cx="254" cy="130" rx="11" ry="16" fill="#ffd54f" stroke="#b28704" stroke-width="3"/><rect x="124" y="110" width="44" height="60" fill="transparent"/><rect x="232" y="110" width="44" height="60" fill="transparent"/></g>
+<g class="p" data-k="stigmat" tabindex="0" role="button" aria-label="stigmat" style="cursor:pointer"><ellipse cx="200" cy="96" rx="18" ry="11" fill="#e53935" stroke="#7f1d1d" stroke-width="3"/><rect x="170" y="76" width="60" height="40" fill="transparent"/></g>
+<g class="p" data-k="stil" tabindex="0" role="button" aria-label="stil" style="cursor:pointer"><rect x="195" y="106" width="10" height="86" fill="#7cb342"/><rect x="180" y="110" width="40" height="86" fill="transparent"/></g>
+<g class="p" data-k="ovar" tabindex="0" role="button" aria-label="ovar și ovule" style="cursor:pointer"><ellipse cx="200" cy="218" rx="27" ry="30" fill="#aed581" stroke="#33691e" stroke-width="3"/><circle cx="192" cy="212" r="6" fill="#33691e"/><circle cx="208" cy="214" r="6" fill="#33691e"/><circle cx="200" cy="228" r="6" fill="#33691e"/><rect x="170" y="190" width="60" height="64" fill="transparent"/></g>
+</svg>
+<div>
+<div class="out" aria-live="polite">Atinge o parte a florii.</div>
+<div class="ctl-joc" style="display:none;margin-top:8px"><button class="nxt">Altă întrebare</button></div>
+</div>
+</div>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-floarea'), out = lab.querySelector('.out');
+const T = {
+ peduncul: ['Pedicelul (pedunculul)', '„Codița” prin care floarea se prinde de tulpină.'],
+ receptacul: ['Receptaculul', 'Suportul pe care sunt dispuse elementele florii.'],
+ sepale: ['Sepalele', 'De obicei verzi, ca frunzele; <b>protejează floarea</b> și formează <b>caliciul</b>.'],
+ petale: ['Petalele', 'De obicei viu colorate, ca să <b>atragă insectele</b>; toate petalele formează <b>corola</b>. Unele plante fac <b>nectar</b>. Când sepalele și petalele au aceeași culoare, se numesc <b>tepale</b>.'],
+ stamine: ['Stamina (androceul)', 'Partea <b>bărbătească</b> a florii: <b>filament</b> și <b>antere cu polen</b>, din care se formează gameții bărbătești. Toate staminele formează <b>androceul</b>.'],
+ stigmat: ['Stigmatul', 'Vârful <b>lipicios</b> al gineceului; pe el ajunge polenul la polenizare.'],
+ stil: ['Stilul', 'Partea alungită a gineceului, între stigmat și ovar; prin el coboară tubul polinic.'],
+ ovar: ['Ovarul și ovulele', 'Partea <b>femeiască</b> a florii (gineceu / pistil): ovarul conține unul sau mai multe <b>ovule</b>, din care se formează gameții femeiești. După fecundație, ovarul devine <b>fruct</b>, iar ovulele <b>semințe</b>.']
+};
+const parts = lab.querySelectorAll('.p');
+let joc = false, tgt = null, ok = 0, tot = 0, first = true;
+const show = k => { out.innerHTML = '<b>' + T[k][0] + '.</b> ' + T[k][1]; parts.forEach(p => p.style.opacity = p.dataset.k === k ? 1 : .6); };
+const ask = () => { const ks = Object.keys(T); tgt = ks[Math.floor(Math.random() * ks.length)]; first = true; parts.forEach(p => p.style.opacity = 1); out.innerHTML = `<b>Întrebarea ${tot + 1}:</b> atinge <b>${T[tgt][0].toLowerCase()}</b>.`; };
+parts.forEach(p => { const f = () => { const k = p.dataset.k; if (!joc) return show(k);
+  if (k === tgt) { if (first) ok++; tot++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${T[k][1]} <i>(${ok} din ${tot} din prima încercare)</i>`; tgt = null; }
+  else if (tgt) { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu, asta e „${T[k][0].toLowerCase()}”.</span> Mai caută.`; } };
+  p.addEventListener('click', f); p.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); f(); } }); });
+lab.querySelector('.nxt').addEventListener('click', ask);
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+ lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); joc = b.dataset.m === 'joc';
+ lab.querySelector('.ctl-joc').style.display = joc ? 'block' : 'none';
+ if (joc) { ok = 0; tot = 0; ask(); } else { parts.forEach(p => p.style.opacity = 1); out.textContent = 'Atinge o parte a florii.'; } }));
+}
+</script>

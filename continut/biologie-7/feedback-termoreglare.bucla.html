@@ -1,0 +1,29 @@
+<div class="lab" id="lab-bucla">
+<h3>Laborator: bucla de reglare</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="chips" style="display:flex;flex-wrap:wrap;gap:8px;margin:10px 0"><button class="chip" data-k="stimul">Stimulul</button><button class="chip" data-k="receptor">Receptorul</button><button class="chip" data-k="centru">Centrul de comandă</button><button class="chip" data-k="efector">Efectorul</button><button class="chip" data-k="raspuns">Răspunsul</button><button class="chip" data-k="directa">Conexiunea directă</button><button class="chip" data-k="inversa">Conexiunea inversă (feedback)</button></div>
+<div class="out" aria-live="polite" style="min-height:4.5em">Atinge o verigă a buclei de reglare.</div>
+<div class="ctl-joc" style="display:none;margin-top:8px"><button class="nxt">Altă întrebare</button></div>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-bucla'), out = lab.querySelector('.out');
+const T = {"stimul": ["Stimulul", "Variația factorului din mediu sau din corp: de exemplu temperatura scăzută sau creșterea glicemiei.", "Variația care pornește bucla, de exemplu frigul."], "receptor": ["Receptorul", "Celula senzitivă (de exemplu din piele) stimulată de temperatura scăzută: generează impulsuri nervoase.", "Din piele, el e stimulat de frig și generează impulsuri nervoase."], "centru": ["Centrul de comandă", "Centrul nervos (scoarța cerebrală pentru senzația de frig; hipotalamusul pentru reglări vegetative): analizează influxurile și emite o comandă.", "Aici apare senzația de frig și se emite comanda."], "efector": ["Efectorul", "Organul care execută comanda: mușchii scheletici (frison), mușchii netezi ai vaselor, glandele sudoripare, tiroida.", "Mușchii care execută comanda de a face frison sau de a ne îmbrăca."], "raspuns": ["Răspunsul", "Modificarea produsă de efector, de exemplu creșterea tonusului muscular, vasoconstricția sau mai mulți hormoni tiroidieni.", "Rezultatul produs de efector."], "directa": ["Conexiunea directă", "Drumul de la receptor la efector, ca arcul reflex: stimul → receptor → cale aferentă → centru → cale eferentă → efector → răspuns.", "Drumul arcului reflex, de la receptor la efector."], "inversa": ["Conexiunea inversă (feedback)", "Organismul compară răspunsul obținut cu comanda dată și își ajustează fin reacția. Poate fi pozitivă sau negativă.", "Compară răspunsul cu comanda, ca să ajusteze fin reacția."]};
+const chips = lab.querySelectorAll('.chip');
+let joc = false, tgt = null, ok = 0, tot = 0, first = true;
+chips.forEach(c => c.style.cssText = 'min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid var(--acc);background:#fff;color:var(--acc);font:inherit;cursor:pointer');
+const mark = k => chips.forEach(c => { const on = c.dataset.k === k; c.style.background = on ? 'var(--acc)' : '#fff'; c.style.color = on ? '#fff' : 'var(--acc)'; });
+const show = k => { out.innerHTML = '<b>' + T[k][0] + '.</b> ' + T[k][1]; mark(k); };
+const ask = () => { const ks = Object.keys(T); tgt = ks[Math.floor(Math.random() * ks.length)]; first = true; mark(null);
+  out.innerHTML = '<b>Întrebarea ' + (tot + 1) + ':</b> ' + T[tgt][2]; };
+chips.forEach(c => c.addEventListener('click', () => { const k = c.dataset.k; if (!joc) return show(k);
+  if (!tgt) return;
+  if (k === tgt) { if (first) ok++; tot++; out.innerHTML = '<span style="color:var(--good)">✔ Corect!</span> ' + T[k][1] + ' <i>(' + ok + ' din ' + tot + ' din prima încercare)</i>'; mark(k); tgt = null; }
+  else { first = false; out.innerHTML = '<span style="color:var(--bad)">✘ Nu, „' + T[k][0].toLowerCase() + '” nu se potrivește.</span> Mai încearcă.'; } }));
+lab.querySelector('.nxt').addEventListener('click', ask);
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+ lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); joc = b.dataset.m === 'joc';
+ lab.querySelector('.ctl-joc').style.display = joc ? 'block' : 'none';
+ if (joc) { ok = 0; tot = 0; ask(); } else { mark(null); out.textContent = "Atinge o verigă a buclei de reglare."; } }));
+}
+</script>

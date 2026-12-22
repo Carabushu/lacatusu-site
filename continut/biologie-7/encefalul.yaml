@@ -1,0 +1,213 @@
+slug: encefalul
+titlu: "Encefalul"
+eticheta: "Biologie · Unitatea 2 · Lecția 3 din 5"
+intrebare: "Cum învață un câine să saliveze la sunetul unui clopoțel?"
+intro: "Răspunsul e în **encefal**, adăpostit în craniu: trunchiul cerebral, cerebelul, diencefalul și emisferele cerebrale. Afli ce face fiecare parte și cum ia naștere un **reflex condiționat**, experimentul lui Pavlov."
+durata: cam 30 de minute
+descriere: "Encefalul pentru clasa a VII-a: trunchi cerebral, cerebel, diencefal și hipotalamus, emisfere cerebrale și lobi, reflexe condiționate și necondiționate, experimentul lui Pavlov, model 3D."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Creierul văzut din lateral, cu cele patru lobi, cerebelul și trunchiul cerebral">
+  <path d="M60 210 C40 120 120 50 210 60 C300 62 360 120 352 200 C348 250 310 270 270 264 L230 264 C200 270 150 268 120 262 C80 260 66 240 60 210Z" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="4"/>
+  <path d="M230 262 C260 262 300 262 320 286 C330 306 300 330 266 326 C244 322 232 300 230 262Z" fill="#4d9be6" stroke="#fff" stroke-width="3"/>
+  <path d="M190 264 L206 264 L216 350 L184 350Z" fill="#ffd166" stroke="#fff" stroke-width="3"/>
+  <g stroke="#fff" stroke-width="3" fill="none" opacity=".8"><path d="M210 60 C220 120 240 160 262 206"/><path d="M130 230 C170 200 220 190 262 206 C300 214 330 230 346 238"/></g>
+  <text x="80" y="140" fill="#fff" font-size="17" font-family="Georgia,serif">frontal</text>
+  <text x="228" y="110" fill="#fff" font-size="17" font-family="Georgia,serif">parietal</text>
+  <text x="290" y="170" fill="#fff" font-size="17" font-family="Georgia,serif">occipital</text>
+  <text x="120" y="228" fill="#fff" font-size="17" font-family="Georgia,serif">temporal</text>
+  <text x="250" y="352" fill="#fff" font-size="17" font-family="Georgia,serif">cerebel</text>
+  <text x="196" y="384" fill="#fff" font-size="17" font-family="Georgia,serif">trunchi</text>
+  </svg>
+desen_note:
+  "frontal": "Lobul din față al emisferelor; aici sunt ariile motorii care trimit comenzi pentru mișcări."
+  "parietal": "Lob al emisferei cerebrale; primește informații de la receptorii pielii și ai mușchilor."
+  "occipital": "Lobul din spate; are aria văzului."
+  "temporal": "Lob lateral; are ariile auzului, echilibrului și mirosului."
+  "cerebel": "Creierul mic: tonus muscular, coordonarea mișcărilor, echilibru."
+  "trunchi": "Trunchiul cerebral: mezencefal, punte și bulb rahidian; are centrii reflexelor vitale."
+ghiceste:
+  intrebare: "Dacă un accident ar distruge cerebelul unui om, ce s-ar întâmpla cel mai probabil?"
+  variante: "a) ar muri imediat, pentru că se oprește respirația · b) ar avea tulburări grave de mișcare și echilibru, dar ar supraviețui · c) nu s-ar schimba nimic"
+  raspuns: |
+    **b)** Extirparea totală a cerebelului **e compatibilă cu supraviețuirea**, dar produce tulburări grave de **locomoție** și **echilibru**. După câteva săptămâni, tulburările dispar, pentru că funcțiile lui sunt preluate de **creierul mare**. Respirația ține de **trunchiul cerebral**.
+sectiuni:
+- id: trunchi
+  titlu: "Trunchiul cerebral"
+  toc: Trunchi
+  md: |
+    **Encefalul** e adăpostit în **cutia craniană** și are patru părți: **trunchiul cerebral**, **cerebelul** (creierul mic), **diencefalul** (cu **hipotalamusul**) și **emisferele cerebrale** (creierul mare).
+
+    [[lab model3d]]
+
+    **Trunchiul cerebral** e în prelungirea măduvei spinării, acoperit în spate de celelalte părți. Are **trei etaje**: **bulb rahidian**, **punte** și **mezencefal**. În interior are **substanță cenușie** (în **nuclei**), iar în jur și printre nuclei **substanță albă** (fascicule ascendente și descendente).
+
+    :::cards
+    **Funcția reflexă** în nucleii lui se închid reflexe **vitale**. **Somatice:** deglutiție (înghițire), tuse, strănut, vomă, sughiț, reflexele mimicii, masticație, supt. **Vegetative:** secretorii și motorii digestive, salivar, lacrimal, respirator, cardioinhibitor, pupiloconstrictor (micșorarea pupilei), de acomodare vizuală.
+    **Funcția de conducere** prin substanța albă, cu fibre ascendente (informații) și descendente (comenzi).
+    :::
+
+    Din trunchi pornesc **10 dintre cele 12 perechi de nervi cranieni** (perechile III–XII). Ei inervează capul și gâtul (nervul vag, X, ajunge până în abdomen). Funcțional:
+
+    :::cards
+    **Senzoriali** nervii **I, II, VIII**: miros, văz, auz și echilibru.
+    **Motori** nervii **III, IV, VI, XI, XII**, pentru mușchii scheletici (III, IV, VI mișcă globii oculari).
+    **Micști** nervii **V, VII, IX, X**, cu fibre senzitive și motorii.
+    :::
+
+    [[mini]]
+- id: cerebel
+  titlu: "Cerebelul și diencefalul"
+  toc: Cerebel
+  md: |
+    **Cerebelul** (creierul mic) e în **etajul inferior al craniului**, în spatele trunchiului cerebral. Are formă de **fluture**: o porțiune mediană, **vermisul**, și **două emisfere cerebeloase**. Suprafața lui are **șanțuri paralele**. Are **substanță cenușie** (scoarță cerebeloasă la exterior și nuclei la interior) și **substanță albă** la interior.
+
+    **Funcții:** **menținerea tonusului muscular**, **coordonarea mișcărilor** și păstrarea **echilibrului**.
+
+    **Diencefalul** e sub emisferele cerebrale, care îl acoperă; **scoarța cerebrală** îi coordonează activitatea. Cea mai importantă structură a lui e **hipotalamusul**, legat de **hipofiză**. **Funcții:** produce **hormoni**, reglează funcțiile **organelor interne**, **ritmul somn-veghe**, **foamea și setea**, **temperatura corpului**, de aceea e numit și **„creier vegetativ”**. Leziunile lui pot provoca **obezitate**, pierderea capacității de a menține temperatura și pierderea apetitului.
+
+    :::sortare Ce parte a encefalului face asta?
+    nota: Trunchi, cerebel, diencefal (hipotalamus) sau emisferele cerebrale.
+    cutii: Trunchi cerebral | Cerebel | Hipotalamus | Emisfere cerebrale
+    - reflexul de deglutiție | 1 | Reflex vital închis în nucleii trunchiului.
+    - reflexul respirator | 1 | Reflex vegetativ al trunchiului cerebral.
+    - coordonarea mișcărilor | 2 | Cerebelul coordonează mișcările.
+    - păstrarea echilibrului | 2 | Cerebelul, împreună cu urechea internă.
+    - menținerea tonusului muscular | 2 | Funcție a cerebelului.
+    - reglarea temperaturii corpului | 3 | Hipotalamusul, „creierul vegetativ”.
+    - reglarea foamei și a setei | 3 | Hipotalamusul.
+    - ritmul somn-veghe | 3 | Reglat de hipotalamus.
+    - gândirea și memoria | 4 | Arii de asociație din scoarța cerebrală.
+    - comenzile pentru mișcările voluntare | 4 | Arii motorii ale scoarței.
+    :::
+
+    [[mini]]
+- id: emisfere
+  titlu: "Emisferele cerebrale"
+  toc: Emisfere
+  md: |
+    **Emisferele cerebrale** (creierul mare) sunt cea mai mare parte a encefalului. Sunt **separate incomplet** de **fisura interemisferică** și **unite la bază** prin substanță albă.
+
+    Fiecare emisferă are **șanțuri adânci**, care delimitează cei patru **lobi**: **frontal**, **parietal**, **temporal** și **occipital**, și **șanțuri superficiale**, care delimitează **circumvoluțiunile** (girusurile). Pliurile fac ca suprafața totală să fie, în medie, de **2500 cm²**, loc pentru foarte mulți neuroni.
+
+    :::cards
+    **Substanța albă** în interior, în fascicule de fibre; **60%** din masa emisferelor.
+    **Substanța cenușie** la exterior, ca **scoarță cerebrală** (cortex), și la bază, ca **corpi striați** (ganglioni bazali).
+    :::
+
+    Scoarța are patru feluri de **arii corticale**:
+
+    :::cards
+    **Arii senzitive** primesc informații de la receptorii pielii, mușchilor, tendoanelor și articulațiilor.
+    **Arii senzoriale** primesc informații de la organele de simț: **văz** (lob **occipital**), **auz și echilibru** (lob **temporal**), **gust** (lob **parietal**), **miros** (lob **temporal**). Aici se formează **senzațiile**.
+    **Arii motorii** trimit comenzi pentru mișcările **voluntare** și cele **stereotipice, automate**, prin fibre descendente spre măduvă sau trunchi și apoi prin nervi spre efectori.
+    **Arii de asociație** sediul funcțiilor **psihice**: atenție, gândire, memorie, învățare.
+    :::
+
+    :::sortare În ce lob ajunge informația?
+    nota: Folosește lista din manual: ochi, ureche, nas, limbă.
+    cutii: Lob occipital | Lob temporal | Lob parietal
+    - văzul (ochiul) | 1 | Aria vizuală e în lobul occipital.
+    - auzul (urechea) | 2 | Aria auditivă e în lobul temporal.
+    - echilibrul (urechea) | 2 | Tot în lobul temporal.
+    - mirosul (nasul) | 2 | Aria olfactivă e în lobul temporal.
+    - gustul (limba) | 3 | Conform manualului, aria gustativă e în lobul parietal.
+    :::
+
+    [[mini]]
+- id: reflexe
+  titlu: "Reflexe condiționate și necondiționate"
+  toc: Reflexe
+  md: |
+    La nivelul scoarței se închid **reflexele condiționate**. Le-a studiat **Ivan Petrovici Pavlov**, care a cercetat **secreția salivară** la câine. Reflexele condiționate se **elaborează în cursul vieții** și sunt un proces de **învățare**, făcute pe baza unor reflexe **necondiționate**.
+
+    În experimentul lui Pavlov, **hrana** (stimul **necondiționat**) produce **salivație**. **Sunetul clopoțelului** nu produce salivație. Dacă sunetul e dat de mai multe ori **împreună cu hrana**, ajunge să producă salivație **și fără hrană**: a devenit **stimul condiționat**, pentru că a căpătat valoarea de **semnal** al hranei.
+
+    :::ordine Experimentul lui Pavlov
+    intrebare: Pune în ordine etapele experimentului.
+    - Câinelui i se dă hrană și saliva curge | Reflex necondiționat: hrana produce salivație.
+    - Sunetul clopoțelului, singur, nu produce salivație | Sunetul nu are încă nicio legătură cu hrana.
+    - Sunetul clopoțelului e dat de mai multe ori împreună cu hrana | Asocierea repetată în timp.
+    - Sunetul clopoțelului, singur, produce salivație | S-a format reflexul condiționat; sunetul e acum semnal.
+    :::
+
+    Baza elementară a **învățării** sunt **conexiunile sinaptice**, al căror număr **crește** odată cu vârsta și cu noțiunile noi. Învățarea depinde de factorii din jur, de stimuli suplimentari și de **motivație**, dar și de nivelul de **inteligență**.
+
+    :::cards
+    **Reflexe necondiționate** **înnăscute** (moștenite), **constante** (toată viața), **caracteristice speciei**, **involuntare, simple**, esențiale pentru supraviețuire; centrii la nivele **inferioare** (măduvă, trunchi). **Simple:** clipit, tuse, strănut, secreție salivară. **Complexe** (lanțuri de reflexe): stau la baza **instinctelor** (alimentar, de reproducere, de apărare, matern).
+    **Reflexe condiționate** **dobândite prin învățare**, **temporare** (pot dispărea) și voluntare, **caracteristice individului**, nu speciei; centrii în **scoarța cerebrală**; se formează pe baza celor necondiționate. Exemple: reflexul auditivo-salivar, vizual-salivar. Un reflex condiționat poate sta la baza altuia: **automatismele** (scrisul, citirea, îmbrăcatul, conducerea unui autovehicul).
+    :::
+
+    **Funcția de semnalizare:** **primul sistem de semnalizare**, la om și animale, folosește **excitanți externi** care produc senzații în cortex; al **doilea sistem de semnalizare**, propriu **omului**, e **limbajul articulat** (cuvinte vorbite sau scrise): cuvântul devine „semnalul semnalelor”.
+
+    :::rezolvat Exemplu rezolvat: condiționat sau necondiționat?
+    **Cerința:** Ți se face foame când auzi soneria de la ora de masă, dar nu ai știut asta dintotdeauna. Ce fel de reflex e?
+    - Nu e înnăscut: l-ai **dobândit prin învățare**, asociind soneria cu mâncarea.
+    - Centrul lui e în **scoarța cerebrală**.
+    - Deci e un **reflex condiționat**.
+    :::
+
+    :::randul Rândul tău: strănutul
+    Strănutul e înnăscut, constant și caracteristic speciei. Cum se numește acest tip de reflex?
+    raspuns: necondiționat / reflex necondiționat / necondiționat (înnăscut)
+    indiciu: Se moștenește, nu se învață.
+    rezolvare: **Necondiționat**: înnăscut, cu centrii în măduvă sau trunchi.
+    :::
+
+    :::test
+    Reflexele necondiționate sunt **constante** și caracteristice speciei, cele condiționate sunt temporare. **Așa scrii la test.**
+    ---
+    Reflexele condiționate pot și **să dispară** dacă stimulul nu mai e urmat de hrană (se „sting”), dar pot reapărea. Pavlov a primit **Premiul Nobel pentru Fiziologie sau Medicină în 1904**, pentru munca despre **fiziologia digestiei**; observarea salivei condiționate a pornit din cercetările lui despre digestie.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Encefalul** (în cutia craniană): **trunchi cerebral**, **cerebel**, **diencefal** (cu **hipotalamus**), **emisfere cerebrale**."
+- "**Trunchiul cerebral**: **bulb rahidian**, **punte**, **mezencefal**; reflexe **vitale**."
+- "Din trunchi pornesc **10 din 12 perechi** de **nervi cranieni**."
+- "**Cerebelul**: **tonus muscular**, **coordonarea mișcărilor**, **echilibru**."
+- "**Hipotalamusul**: hormoni, foame, sete, **temperatură**, somn-veghe („creier vegetativ”)."
+- "**Emisfere**: **lobi** frontal, parietal, temporal, occipital; **scoarța** cu arii **senzitive**, **senzoriale**, **motorii**, de **asociație**."
+- "Văz = lob **occipital**; auz și miros = lob **temporal**; gust = lob **parietal**."
+- "**Reflexe necondiționate**: înnăscute, constante, ale speciei; centrii în măduvă și trunchi."
+- "**Reflexe condiționate**: dobândite, temporare, ale individului; centrii în **scoarță**; studiate de **Pavlov**."
+- "**Semnalizare**: primul sistem (excitanți externi, om și animale); al doilea (**limbajul articulat**, doar omul)."
+greseli:
+- ["Cerebelul coordonează respirația și bătăile inimii.", "Cerebelul coordonează mișcările și echilibrul; reflexele vitale se închid în trunchiul cerebral."]
+- ["Reflexele condiționate sunt înnăscute și ale speciei.", "Cele condiționate sunt dobândite și ale individului; înnăscute și ale speciei sunt cele necondiționate."]
+- ["Aria vizuală e în lobul temporal.", "Aria văzului e în lobul occipital; în cel temporal sunt auzul, echilibrul și mirosul."]
+- ["Hipotalamusul face parte din trunchiul cerebral.", "Hipotalamusul face parte din diencefal."]
+glosar:
+- [encefal, "partea sistemului nervos din cutia craniană"]
+- [trunchi cerebral, "bulb rahidian, punte și mezencefal; în prelungirea măduvei"]
+- [cerebel, "creierul mic: tonus muscular, coordonare și echilibru"]
+- [diencefal, "parte a encefalului sub emisfere, cu hipotalamusul"]
+- [hipotalamus, "structură a diencefalului legată de hipofiză, numită „creier vegetativ”"]
+- [emisfere cerebrale, "creierul mare, împărțit în patru lobi"]
+- [scoarță cerebrală, "substanța cenușie de la exteriorul emisferelor (cortex)"]
+- [nerv cranian, "nerv care pornește din encefal (12 perechi)"]
+- [reflex condiționat, "reflex dobândit prin învățare, cu centrii în scoarța cerebrală"]
+- [reflex necondiționat, "reflex înnăscut, constant, caracteristic speciei"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea II, lecția „Encefalul”."
+- "[Ivan Pavlov](https://www.nobelprize.org/prizes/medicine/1904/pavlov/facts/) (NobelPrize.org): Premiul Nobel pentru Fiziologie sau Medicină 1904, pentru lucrările despre fiziologia digestiei."
+- "[BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html) (© The Database Center for Life Science, licență CC BY 4.0): sursa modelului 3D; piesele au fost alese, simplificate și colorate de noi."
+linkuri_subsol:
+- [maduva-spinarii.html, "Lecția anterioară: Măduva spinării. Nervii"]
+- [igiena-intelectuala.html, "Lecția următoare: Igiena vieții intelectuale"]
+intrebari:
+- {id: "en-m1", at: trunchi, sec: trunchi, t: mcq, q: "Etajele trunchiului cerebral sunt:", o: ["bulb rahidian, punte, mezencefal", "frontal, parietal, occipital", "vermis și două emisfere", "talamus și hipotalamus"], a: 0, e: "Trunchiul are trei etaje: bulb rahidian, punte și mezencefal."}
+- {id: "en-m2", at: trunchi, sec: trunchi, t: tf, q: "Reflexul respirator se închide în trunchiul cerebral.", a: true, e: "Respirația, deglutiția, tusea, cardioinhibitorul sunt reflexe vitale ale trunchiului."}
+- {id: "en-m3", at: cerebel, sec: cerebel, t: mcq, q: "Cerebelul are rolul de a:", o: ["coordona mișcările și menține echilibrul", "produce hormoni", "regla temperatura corpului", "forma senzațiile"], a: 0, e: "Cerebelul: tonus muscular, coordonare, echilibru."}
+- {id: "en-m4", at: cerebel, sec: cerebel, t: tf, q: "Hipotalamusul controlează temperatura corpului.", a: true, e: "Reglează și foamea, setea, somnul; e numit „creier vegetativ”."}
+- {id: "en-m5", at: emisfere, sec: emisfere, t: mcq, q: "Aria văzului se află în lobul:", o: ["frontal", "parietal", "temporal", "occipital"], a: 3, e: "Ochi – lob occipital."}
+- {id: "en-m6", at: emisfere, sec: emisfere, t: match, q: "Potrivește organul de simț cu lobul.", pairs: [["ochi", "lob occipital"], ["ureche", "lob temporal"], ["nas", "lob temporal"], ["limbă", "lob parietal"]], e: "După manual: ochi – occipital; ureche și nas – temporal; limbă – parietal."}
+- {id: "en-m7", at: reflexe, sec: reflexe, t: mcq, q: "Reflexele condiționate au centrii în:", o: ["măduva spinării", "trunchiul cerebral", "scoarța cerebrală", "cerebel"], a: 2, e: "Se închid la nivelul scoarței."}
+- {id: "en-m8", at: reflexe, sec: reflexe, t: tf, q: "Reflexele necondiționate sunt caracteristice speciei.", a: true, e: "Se manifestă la toți indivizii din aceeași specie."}
+- {id: "en-1", at: final, sec: trunchi, t: num, q: "Câte perechi de nervi cranieni sunt în total?", a: 12, e: "12 perechi; 10 dintre ele (III–XII) își au originea în trunchiul cerebral."}
+- {id: "en-2", at: final, sec: trunchi, t: tf, q: "Nervii cranieni I, II și VIII sunt nervi senzoriali (miros, văz, auz și echilibru).", a: true, e: "Aduc informații despre miros, văz, auz și echilibru."}
+- {id: "en-3", at: final, sec: cerebel, t: mcq, q: "Leziunile hipotalamusului pot provoca:", o: ["obezitate", "paralizia mâinilor", "orbire", "pierderea auzului"], a: 0, e: "Pot apărea obezitate, pierderea capacității de a menține temperatura și a apetitului."}
+- {id: "en-4", at: final, sec: cerebel, t: tf, q: "Extirparea totală a cerebelului nu e compatibilă cu supraviețuirea.", a: false, e: "E compatibilă cu supraviețuirea; apar tulburări de locomoție și echilibru, care dispar după câteva săptămâni."}
+- {id: "en-5", at: final, sec: emisfere, t: match, q: "Potrivește aria corticală cu rolul ei.", pairs: [["arii senzitive", "primesc informații de la piele și mușchi"], ["arii motorii", "trimit comenzi pentru mișcări"], ["arii de asociație", "atenție, gândire, memorie, învățare"]], e: "Cele trei tipuri de arii, plus cele senzoriale (organe de simț)."}
+- {id: "en-6", at: final, sec: reflexe, t: match, q: "Potrivește reflexul cu tipul lui.", pairs: [["strănutul", "necondiționat"], ["salivația la sunetul clopoțelului", "condiționat"], ["clipitul", "necondiționat"], ["scrisul", "condiționat (automatism)"]], e: "Cele înnăscute sunt necondiționate; cele învățate (inclusiv automatismele) sunt condiționate."}
+- {id: "en-7", at: final, sec: reflexe, t: mcq, q: "Limbajul articulat este:", o: ["primul sistem de semnalizare", "al doilea sistem de semnalizare, propriu omului", "un reflex necondiționat", "o funcție a cerebelului"], a: 1, e: "Cuvântul e „semnalul semnalelor”, propriu omului."}
+- {id: "en-8", at: final, sec: reflexe, t: tf, q: "Reflexele condiționate sunt caracteristice speciei.", a: false, e: "Sunt caracteristice individului; speciei îi sunt caracteristice cele necondiționate."}

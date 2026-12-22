@@ -1,0 +1,154 @@
+slug: sistemul-nervos
+titlu: "Recapitulare: sistemul nervos la om"
+eticheta: "Biologie · Unitatea 2 · Lecția 5 din 5 · Recapitulare"
+intrebare: "Poți urmări drumul unui mesaj de la deget până la creier și înapoi?"
+intro: "Aici legi cele patru lecții ale unității: neuronul, măduva și nervii, encefalul și igiena vieții intelectuale. Afli și cum lucrează sistemul nervos **autonom** și cum se modelează creierul în copilărie și adolescență. La final te așteaptă **testele recapitulative cu notă**."
+durata: cam 25 de minute
+descriere: "Recapitulare pentru Unitatea 2 de biologie, clasa a VII-a: sistemul nervos la om, neuron, măduva spinării, encefal, reflexe, igiena vieții intelectuale, sistemul nervos autonom și teste recapitulative."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Creier, măduvă și nervi ramificați în tot corpul, ca o rețea">
+  <circle cx="200" cy="80" r="46" fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="4"/>
+  <rect x="190" y="124" width="20" height="190" rx="9" fill="#ffd166"/>
+  <g stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"><path d="M200 150 L120 180 L70 240"/><path d="M200 150 L280 180 L330 240"/><path d="M200 210 L120 250 L96 330"/><path d="M200 210 L280 250 L304 330"/><path d="M200 290 L160 340 L150 380"/><path d="M200 290 L240 340 L250 380"/></g>
+  <text x="248" y="76" fill="#fff" font-size="17" font-family="Georgia,serif">encefal</text>
+  <text x="222" y="200" fill="#fff" font-size="17" font-family="Georgia,serif">măduvă</text>
+  <text x="26" y="224" fill="#fff" font-size="17" font-family="Georgia,serif">nervi</text>
+  </svg>
+ghiceste:
+  intrebare: "Care e ordinea corectă, de la mic la mare, a organizării: țesut nervos, neuron, sistem nervos, creier?"
+  variante: "a) neuron, țesut nervos, creier, sistem nervos · b) țesut nervos, neuron, creier, sistem nervos · c) creier, neuron, sistem nervos, țesut nervos"
+  raspuns: |
+    **a)** Neuronul e celula; neuronii și celulele gliale formează **țesutul nervos**; țesutul formează **organe** (creierul, măduva); organele formează **sistemul nervos**.
+sectiuni:
+- id: tabel
+  titlu: "Tabelul unității"
+  toc: Tabel
+  md: |
+    | Parte | Din ce e făcută | Ce face |
+    |---|---|---|
+    | **Neuron** | corp celular, dendrite, axon (cu mielină) | produce și conduce impulsul nervos |
+    | **Măduva spinării** | substanță cenușie (H) și albă | funcția **reflexă** (cenușie) și de **conducere** (albă) |
+    | **Nervi** | fibre nervoase, țesut conjunctiv, vase | senzitivi, motori sau micști; 31 de perechi spinali, 12 cranieni |
+    | **Trunchi cerebral** | bulb, punte, mezencefal | reflexe vitale, conducere, nervi cranieni |
+    | **Cerebel** | vermis și 2 emisfere | tonus muscular, coordonare, echilibru |
+    | **Hipotalamus** | diencefal | hormoni, temperatură, foame și sete, somn-veghe |
+    | **Emisfere cerebrale** | 4 lobi, scoarță | arii senzitive, senzoriale, motorii, de asociație; reflexe condiționate |
+
+    [[mini]]
+- id: sortare
+  titlu: "Recapitulare în joc"
+  toc: Joc
+  md: |
+    :::sortare Unde se află fiecare lucru?
+    nota: Gândește-te la „unde se închide reflexul” și „ce structură e”.
+    cutii: Neuron | Măduva spinării | Encefal | Nerv
+    - axon | 1 | Prelungirea unică a neuronului.
+    - teaca de mielină | 1 | În jurul axonului; hrănește, protejează, izolează.
+    - sinapsă | 1 | Conexiunea dintre un neuron și o altă celulă.
+    - coarne anterioare | 2 | Conțin neuroni motori.
+    - canal cu lichid cefalorahidian | 2 | În centrul substanței cenușii.
+    - arc reflex rotulian | 2 | Reflex monosinaptic cu centrul în măduvă.
+    - cerebel | 3 | Coordonare și echilibru.
+    - hipotalamus | 3 | „Creier vegetativ”, parte a diencefalului.
+    - reflex condiționat | 3 | Se închide în scoarța cerebrală.
+    - rădăcină posterioară cu ganglion | 4 | Parte a nervului spinal, senzitivă.
+    - nervul vag (X) | 4 | Nerv cranian care ajunge până în abdomen.
+    :::
+
+    [[mini]]
+- id: autonom
+  titlu: "Sistemul nervos autonom"
+  toc: Autonom
+  md: |
+    Sistemul nervos **autonom** (vegetativ) lucrează „pe pilot automat”: face parte din sistemul nervos periferic și are fibre **senzitive**, care trimit informații despre starea corpului, și nervi **motori**, care trimit comenzi către **glande**, **mușchii netezi** din organe, **vasele de sânge** și **mușchiul cardiac**. Rolul lui principal e **homeostazia**: ajustarea proceselor din corp ca să rămână stabil mediul intern.
+
+    Are două componente opuse, dar complementare:
+
+    :::cards
+    **Simpatică** ca „accelerația” unei mașini: crește **ritmul cardiac** și produce **hormoni de stres**.
+    **Parasimpatică** ca „frâna”: scade ritmul cardiac, îngustează traheea și bronhiile, relaxează sfincterul vezicii urinare.
+    :::
+
+    **Reflex rapid.** Atingi o flacără și mâna se retrage prin **calea reflexă medulară**, cu câteva milisecunde înainte ca semnalul să ajungă la creier. Apoi semnalul urcă prin substanța albă și creierul „află” abia după ce reflexul a avut loc. Reacțiile instantanee asigură **supraviețuirea**.
+
+    **Nervii** sunt ca niște **cabluri electrice**: mii (sau milioane) de axoni, acoperiți de țesut conjunctiv care îi protejează și îi ține flexibili. Neuronii sunt celule fragile care, în cea mai mare parte, **nu se înlocuiesc**: de aceea axonii sunt strânși în nervi.
+
+    :::sortare Simpatic sau parasimpatic?
+    nota: Simpatic = accelerație; parasimpatic = frână.
+    cutii: Simpatic | Parasimpatic
+    - crește ritmul cardiac | 1 | Ca accelerația mașinii.
+    - produce hormoni de stres | 1 | Pregătește corpul de efort.
+    - scade ritmul cardiac | 2 | Ca frâna.
+    - îngustează traheea și bronhiile | 2 | Acțiune parasimpatică.
+    - relaxează sfincterul vezicii urinare | 2 | Acțiune parasimpatică.
+    :::
+
+    [[mini]]
+- id: creier
+  titlu: "Cum se modelează creierul"
+  toc: Creierul
+  md: |
+    Textul din manual (despre cartea lui David Eagleman) spune, pe scurt, că:
+
+    - la naștere, **neuronii sunt puțin conectați**; în primii doi ani se formează **foarte multe sinapse**, mai multe decât are un adult;
+    - cu timpul, **sinapsele care nu sunt folosite slăbesc și dispar**, iar cele folosite se **întăresc**, ca potecile dintr-o pădure; devii cine ești și prin ce se **elimină**;
+    - mediul **modelează** creierul; fără îngrijire emoțională și **stimulare cognitivă**, creierul nu se dezvoltă normal;
+    - în **adolescență**, cortexul frontal trece printr-o nouă „curățare” a conexiunilor; el controlează **impulsurile** și se maturizează printre cele mai târzii, după **20 de ani**.
+
+    :::box Gândește-te
+    De ce e util să înveți regulat, puțin câte puțin, și să dormi suficient? Pentru că sinapsele **folosite** se întăresc, iar creierul are nevoie de odihnă ca să funcționeze bine.
+    :::
+
+    Exersează cu cele **10 teste recapitulative cu notă** din [Teste recapitulative pentru Unitatea 2](teste-u2.html): fiecare are 10 întrebări, ca la școală.
+
+    :::rezolvat Exemplu rezolvat: testul din manual
+    **Cerința:** Ca la test: „Este un reflex vegetativ din trunchiul cerebral: a) mărirea pupilei, b) reflexul lacrimal, c) ridicarea firelor de păr, d) creșterea ritmului cardiac”. Alege răspunsul.
+    - Cauți reflexe vegetative cu centrii în **trunchiul cerebral**: salivar, **lacrimal**, respirator, cardioinhibitor, pupiloconstrictor.
+    - Mărirea pupilei, ridicarea firelor de păr și creșterea ritmului cardiac sunt **medulare** (coarnele laterale).
+    - Răspuns corect: **b) reflexul lacrimal**.
+    :::
+
+    :::randul Rândul tău: rădăcina senzitivă
+    Care rădăcină a nervului spinal este senzitivă și are ganglion spinal: posterioară sau anterioară?
+    raspuns: posterioară / posterioara / dorsală / dorsala / rădăcina posterioară
+    indiciu: Cea din spate (dorsală).
+    rezolvare: **Posterioară (dorsală)**: senzitivă, cu ganglion spinal; cea anterioară e motorie.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Neuronul**: corp celular, dendrite (spre corp), axon unic (dinspre corp), mielină cu **noduri Ranvier**; **sinapsă**."
+- "Neuroni **senzitivi**, **motori**, **intercalari**."
+- "**Măduva spinării**: substanță **cenușie** (H, funcția **reflexă**) și **albă** (**conducere**); **31 de perechi** de nervi spinali."
+- "**Arc reflex**: receptor, cale aferentă, **centru nervos**, cale eferentă, **efector**."
+- "**Encefal**: **trunchi cerebral** (reflexe vitale), **cerebel** (echilibru), **hipotalamus** (temperatură), **emisfere** (4 lobi)."
+- "**Reflexe necondiționate** (înnăscute, ale speciei) și **condiționate** (învățate, în scoarță, **Pavlov**)."
+- "**Igiena vieții intelectuale**: factori de risc, **surmenaj**; **somn** și **odihnă activă**."
+- "**Sistemul autonom**: **simpatic** (accelerație) și **parasimpatic** (frână)."
+greseli:
+- ["Cerebelul face parte din trunchiul cerebral.", "Cerebelul e o parte separată a encefalului; trunchiul are bulb, punte, mezencefal."]
+- ["Substanța cenușie conduce informațiile, substanța albă face reflexul.", "Substanța cenușie face funcția reflexă; substanța albă face funcția de conducere."]
+- ["Sistemul parasimpatic accelerează inima.", "Parasimpaticul o încetinește; simpaticul o accelerează."]
+glosar:
+- [sistem nervos autonom, "partea periferică care coordonează organele interne: simpatic și parasimpatic"]
+- [homeostazie, "menținerea stabilă a mediului intern al corpului"]
+- [simpatic, "componenta autonomă care activează corpul (accelerație)"]
+- [parasimpatic, "componenta autonomă care relaxează corpul (frână)"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea II: pagina de recapitulare, textul din cartea lui David Eagleman, testul de evaluare și lucrările practice."
+linkuri_subsol:
+- [igiena-intelectuala.html, "Lecția anterioară: Igiena vieții intelectuale"]
+- [teste-u2.html, "Teste recapitulative pentru Unitatea 2"]
+intrebari:
+- {id: "sn-m1", at: tabel, sec: tabel, t: match, q: "Potrivește partea cu funcția.", pairs: [["cerebelul", "echilibru și coordonarea mișcărilor"], ["hipotalamusul", "temperatura corpului și foamea"], ["trunchiul cerebral", "reflexe vitale"], ["măduva spinării", "funcția reflexă și de conducere"]], e: "Recapitulare: fiecare parte are rolul ei."}
+- {id: "sn-m2", at: tabel, sec: tabel, t: tf, q: "Axonul duce semnalul dinspre corpul celular.", a: true, e: "Dendritele îl duc spre corp, axonul dinspre corp."}
+- {id: "sn-m3", at: sortare, sec: sortare, t: mcq, q: "Nervul vag (X) este:", o: ["nerv cranian", "nerv spinal", "parte a măduvei", "un reflex"], a: 0, e: "Nervul cranian care ajunge până în abdomen."}
+- {id: "sn-m4", at: autonom, sec: autonom, t: tf, q: "Componenta simpatică a sistemului autonom crește ritmul cardiac.", a: true, e: "Ca „accelerația” unei mașini."}
+- {id: "sn-m5", at: creier, sec: creier, t: mcq, q: "Sinapsele folosite des, în timpul creșterii:", o: ["se întăresc", "dispar imediat", "devin neuroni", "nu se schimbă niciodată"], a: 0, e: "Cele folosite se consolidează; cele nefolosite slăbesc și dispar."}
+- {id: "sn-1", at: final, sec: tabel, t: mcq, q: "Sistemul nervos periferic este format din:", o: ["encefal și măduva spinării", "ganglioni nervoși și nervi", "doar nervi cranieni", "neuroni și glie"], a: 1, e: "Central = encefal + măduvă; periferic = ganglioni + nervi."}
+- {id: "sn-2", at: final, sec: tabel, t: tf, q: "Corpii neuronilor formează substanța cenușie în S.N.C.", a: true, e: "Prelungirile formează substanța albă."}
+- {id: "sn-3", at: final, sec: sortare, t: mcq, q: "Reflexul rotulian este:", o: ["monosinaptic", "polisinaptic", "vegetativ", "condiționat"], a: 0, e: "Doi neuroni, o singură sinapsă."}
+- {id: "sn-4", at: final, sec: sortare, t: tf, q: "Reflexele condiționate sunt înnăscute.", a: false, e: "Sunt dobândite prin învățare."}
+- {id: "sn-5", at: final, sec: autonom, t: match, q: "Potrivește componenta autonomă cu efectul.", pairs: [["simpatică", "crește ritmul cardiac"], ["parasimpatică", "scade ritmul cardiac"]], e: "Accelerație și frână."}
+- {id: "sn-6", at: final, sec: creier, t: mcq, q: "Cortexul frontal, care controlează impulsurile, se maturizează:", o: ["abia după 20 de ani", "la naștere", "la 5 ani", "niciodată"], a: 0, e: "E una dintre regiunile care se maturizează cel mai târziu."}
+- {id: "sn-7", at: final, sec: creier, t: tf, q: "Nervii sunt formați din axoni acoperiți de țesut conjunctiv.", a: true, e: "Ca niște cabluri electrice: mii de axoni într-o teacă protectoare."}

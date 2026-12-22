@@ -1,0 +1,174 @@
+slug: feedback-termoreglare
+titlu: "Feedback. Termoreglare"
+eticheta: "Biologie · Unitatea 7 · Lecția 1 din 3"
+intrebare: "De ce tremuri de frig și ți se face pielea „de găină”, deși nu hotărăști tu asta?"
+intro: "Corpul tău ține temperatura, zahărul din sânge și multe alte valori în limite sigure. Afli cum: **autoreglare**, **termoreglare**, **conexiune directă**, **feedback** și **homeostazie**."
+durata: cam 35 de minute
+descriere: "Feedback și termoreglare, biologie clasa a VII-a: autoreglare, conexiune directă și inversă, feedback pozitiv și negativ, homeostazie, glicemie, insulină și glucagon."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un termometru între două săgeți: la cald corpul se răcește, la frig se încălzește">
+  <rect x="180" y="60" width="40" height="230" rx="20" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="5"/>
+  <circle cx="200" cy="316" r="42" fill="#ff6b6b" stroke="#fff" stroke-width="5"/>
+  <rect x="190" y="150" width="20" height="170" fill="#ff6b6b"/>
+  <path d="M120 150 L120 110 L90 130 M120 110 L150 130" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M280 110 L280 150 L250 130 M280 150 L310 130" stroke="#7bdc8f" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <text x="50" y="190" fill="#fff" font-size="17" font-family="Georgia,serif">la cald</text>
+  <text x="240" y="196" fill="#fff" font-size="17" font-family="Georgia,serif">la frig</text>
+  <text x="240" y="340" fill="#fff" font-size="17" font-family="Georgia,serif">termoreglare</text>
+  </svg>
+desen_note:
+  "termoreglare": "Menținerea constantă a temperaturii corpului prin mecanisme nervoase și endocrine: la frig se evită pierderile de căldură și se produce mai multă căldură."
+ghiceste:
+  intrebare: "Afară sunt 2 °C. Ce face corpul tău, fără să te gândești?"
+  variante: "a) lărgește vasele de sânge din piele · b) îngustă vasele de sânge din piele, ca să piardă mai puțină căldură · c) transpiră mai mult"
+  raspuns: |
+    **b)** La frig apare **vasoconstricția**: vasele pielii se îngustează, iar transpirația scade, ca să pierzi **mai puțină căldură**.
+sectiuni:
+- id: autoreglare
+  titlu: "Autoreglarea și homeostazia"
+  toc: Autoreglare
+  md: |
+    Viețuitoarele sunt supuse permanent variațiilor factorilor din mediu. Ca să-și păstreze structura și funcțiile, au mecanisme care **contracarează** acțiunea factorilor care le schimbă caracteristicile (temperatura, compoziția chimică etc.). Această particularitate a viului se numește **autoreglare**: organismul își păstrează constante valori **fizice** (temperatura) sau **chimice** (glucoza din sânge).
+
+    Capacitatea organismului sănătos de a-și menține între o limită **minimă** și una **maximă** anumite caracteristici fizice sau chimice se numește **homeostazie**. Ea rezultă din **mecanismele de autoreglare**: **conexiunea directă** și **conexiunea inversă (feedback)**. Reglarea poate fi **nervoasă** (actul reflex) sau **endocrină** (hormoni în sânge). Valorile care ies din limite, observate la **analize medicale**, pot ajuta medicul să găsească o boală.
+
+    [[mini]]
+- id: termoreglare
+  titlu: "Termoreglarea și conexiunea directă"
+  toc: Termoreglare
+  md: |
+    **Termoreglarea** e menținerea constantă a temperaturii corpului. Dacă **frigul** crește, corpul trebuie să **evite pierderile de căldură** și să **producă mai multă căldură**.
+
+    :::cards
+    **Evitarea pierderilor** (sistemul nervos vegetativ): **vasoconstricție** în piele (mai puțin sânge rece revine în corp); glandele sudoripare **reduc** transpirația; firele de păr se ridică.
+    **Mai multă căldură**: crește tonusul **mușchilor scheletici**, apoi **frisonul** sau gestul de a ne îmbrăca (sistemul nervos somatic); mai mulți **hormoni tiroidieni** accelerează arderile din mitocondrii (răspuns endocrin).
+    :::
+
+    La căldură, invers: vasele se dilată, glandele sudoripare produc **transpirație**, iar evaporarea ei pierde căldură.
+
+    **Conexiunea directă** urmează arcul reflex: receptorii din piele stimulați de frig dau impulsuri; calea aferentă le duce la **centrul nervos** (scoarța cerebrală: apare senzația de frig și se emite comanda); calea eferentă duce comanda la **efectori** (mușchi scheletici), care produc mișcările voluntare, de exemplu îmbrăcatul.
+
+    [[lab bucla]]
+
+    :::sortare La frig sau la cald?
+    nota: Gândește-te: corpul pierde sau păstrează căldura?
+    cutii: La frig | La cald
+    - vasoconstricție în piele | 1 | Se limitează sângele spre zonele reci.
+    - transpirație redusă | 1 | Se pierde mai puțină căldură prin evaporare.
+    - firele de păr se ridică | 1 | Contracția mușchiului firului de păr.
+    - frison | 1 | Contracții ale mușchilor scheletici produc căldură.
+    - mai mulți hormoni tiroidieni | 1 | Accelerează arderile celulare.
+    - vasele de sânge se dilată | 2 | Corpul pierde căldură.
+    - glandele sudoripare secretă transpirație | 2 | Evaporarea răcește.
+    - mușchiul firului de păr se relaxează | 2 | Firele de păr se întind pe piele.
+    :::
+
+    :::ordine Conexiunea directă
+    intrebare: Pune în ordine drumul impulsului la frig.
+    - Frigul stimulează receptorii din piele | Stimulul.
+    - Impulsurile merg pe calea aferentă | Spre centrul nervos.
+    - Scoarța cerebrală analizează și dă comanda | Apare senzația de frig.
+    - Comanda ajunge pe calea eferentă | Spre efectori.
+    - Mușchii execută mișcarea (îmbrăcatul) | Răspunsul.
+    :::
+
+    [[mini]]
+- id: feedback
+  titlu: "Feedbackul (conexiunea inversă)"
+  toc: Feedback
+  md: |
+    Organismul **compară răspunsul obținut cu comanda dată**: asta e **conexiunea inversă** sau **feedback**. Dacă tot ți-e frig, apare un nou răspuns (de exemplu **frisonul**, care produce și mai multă căldură). Feedbackul permite **ajustarea fină** a răspunsurilor.
+
+    :::cards
+    **Feedback pozitiv**: efectul **crește** valoarea parametrului. Exemplu: la naștere, presiunea fătului pe uter crește secreția de **oxitocină**, care mărește amplitudinea și frecvența contracțiilor.
+    **Feedback negativ**: efectul **scade** valoarea parametrului; e cel mai frecvent. Exemplu: creșterea hormonilor sexuali scade secreția hormonilor hipofizei și ai hipotalamusului.
+    :::
+
+    :::rezolvat Exemplu rezolvat: feedback pozitiv sau negativ?
+    **Cerința:** Nivelul hormonilor sexuali din sânge crește, iar hipotalamusul și hipofiza secretă apoi mai puțin. Ce fel de feedback e?
+    - Parametrul (hormonii sexuali) a **crescut**.
+    - Răspunsul a fost o **scădere** a secreției de hormoni hipofizari și hipotalamici.
+    - Efectul se opune schimbării, deci e **feedback negativ**.
+    :::
+
+    :::randul Rândul tău: oxitocina
+    La naștere, oxitocina crește contracțiile uterine, iar contracțiile cresc oxitocina. Ce fel de feedback e (pozitiv sau negativ)?
+    raspuns: pozitiv / feedback pozitiv
+    indiciu: Efectul întărește cauza, nu o oprește.
+    rezolvare: **Pozitiv**: efectul crește valoarea parametrului (oxitocina și contracțiile cresc una pe alta).
+    :::
+
+    [[mini]]
+- id: glicemie
+  titlu: "Glicemia: insulina și glucagonul"
+  toc: Glicemia
+  md: |
+    **Glicemia** e concentrația glucozei din sânge. În manual, limitele normale pentru acest parametru sunt **60–110 mg/dl**; valoarea trebuie ținută între ele, iar **pancreasul** are rol principal, prin doi hormoni cu efecte opuse.
+
+    :::cards
+    **Insulina**: după un aliment dulce, glicemia crește peste 110 mg/dl (**hiperglicemie**); insulina **scade** glicemia (**efect hipoglicemiant**).
+    **Glucagonul**: dacă glicemia scade sub 60 mg/dl (**hipoglicemie**), glucagonul o **crește** (**efect hiperglicemiant**); **ficatul** eliberează glucoza stocată.
+    :::
+
+    Neuronii folosesc glucoză pentru energie, de aceea hipoglicemia poate da slăbiciune, amețeală și, în cazuri grave, leșin. În **stres**, **cortizolul** din suprarenale stimulează transformarea proteinelor și lipidelor în glucoză. În **diabetul zaharat**, pancreasul nu produce suficientă insulină și apare hiperglicemia.
+
+    :::test
+    **Ce cere testul (după manual)**
+    Glicemia normală: **60–110 mg/dl**. Hiperglicemie: peste valoarea maximă; hipoglicemie: sub valoarea minimă.
+    ---
+    **Atenție la buletinul de analize**
+    Fiecare laborator își scrie propriile limite de referință (în exemplul din manual, glicemia e între 70 și 116 mg/dl). La test folosește limitele date în problemă.
+    :::
+
+    :::rezolvat Exemplu rezolvat: ce hormon intervine?
+    **Cerința:** Un elev sare peste micul dejun și glicemia scade sub 60 mg/dl. Ce hormon pancreatic intervine și ce face?
+    - Glicemia sub 60 mg/dl e **hipoglicemie**.
+    - Pancreasul secretă **glucagon**.
+    - Glucagonul face ficatul să elibereze **glucoza** stocată: glicemia crește.
+    :::
+
+    :::randul Rândul tău: după desert
+    După un desert, glicemia urcă peste 110 mg/dl. Ce hormon pancreatic scade glicemia?
+    raspuns: insulina / insulină
+    indiciu: E hormonul cu efect hipoglicemiant.
+    rezolvare: **Insulina** scade glicemia; glucagonul o crește.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Autoreglarea** păstrează constante valori fizice și chimice; **homeostazia** = între o limită minimă și una maximă."
+- "**Termoreglarea** la frig: **vasoconstricție**, mai puțină transpirație, **frison**, mai mulți hormoni tiroidieni."
+- "**Conexiunea directă** urmează arcul reflex; **conexiunea inversă (feedback)** compară răspunsul cu comanda."
+- "**Feedback pozitiv** crește parametrul (**oxitocina**); **feedback negativ** îl scade (cel mai frecvent)."
+- "**Insulina** scade glicemia; **glucagonul** o crește (limite 60–110 mg/dl)."
+greseli:
+- ["Feedbackul pozitiv înseamnă că e „bun” pentru organism.", "Pozitiv = crește valoarea parametrului; negativ = o scade."]
+- ["La frig, vasele de sânge din piele se dilată.", "La frig se îngustează (vasoconstricție)."]
+- ["Insulina crește glicemia.", "Insulina o scade; glucagonul o crește."]
+glosar:
+- [autoreglare, "particularitate a viului de a-și păstra constante parametrii"]
+- [homeostazie, "menținerea parametrilor între o limită minimă și una maximă"]
+- [termoreglare, "menținerea constantă a temperaturii corpului"]
+- [vasoconstricție, "îngustarea vaselor de sânge"]
+- [feedback, "conexiune inversă: răspunsul e comparat cu comanda"]
+- [glicemie, "concentrația glucozei din sânge"]
+- [hiperglicemie, "glicemie peste limita maximă"]
+- [hipoglicemie, "glicemie sub limita minimă"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea VII, lecția „Feedback. Termoreglare”."
+linkuri_subsol:
+- [bioritmuri.html, "Lecția următoare: Bioritmuri"]
+intrebari:
+- {id: "fbt-m1", at: autoreglare, sec: autoreglare, t: mcq, q: "Menținerea parametrilor între o limită minimă și una maximă se numește:", o: ["homeostazie", "metamorfoză", "migrație", "nidație"], a: 0, e: "Rezultă din mecanismele de autoreglare."}
+- {id: "fbt-m2", at: autoreglare, sec: autoreglare, t: tf, q: "Mecanismele de autoreglare sunt conexiunea directă și conexiunea inversă.", a: true, e: "Reglarea poate fi nervoasă sau endocrină."}
+- {id: "fbt-m3", at: termoreglare, sec: termoreglare, t: mcq, q: "La frig, vasele de sânge din piele:", o: ["se îngustează", "se dilată", "dispar", "nu se modifică"], a: 0, e: "Vasoconstricție."}
+- {id: "fbt-m4", at: termoreglare, sec: termoreglare, t: tf, q: "Frisonul produce căldură.", a: true, e: "Contracții ale mușchilor scheletici."}
+- {id: "fbt-m5", at: feedback, sec: feedback, t: mcq, q: "Feedbackul negativ:", o: ["scade valoarea parametrului", "crește valoarea parametrului", "oprește reglarea", "apare doar la naștere"], a: 0, e: "Este cel mai frecvent."}
+- {id: "fbt-m6", at: glicemie, sec: glicemie, t: mcq, q: "Hormonul care crește glicemia este:", o: ["insulina", "glucagonul", "oxitocina", "tiroxina"], a: 1, e: "Efect hiperglicemiant."}
+- {id: "fbt-1", at: final, sec: autoreglare, t: tf, q: "Homeostazia rezultă din funcționarea mecanismelor de autoreglare.", a: true, e: "Conexiune directă sau inversă."}
+- {id: "fbt-2", at: final, sec: termoreglare, t: match, q: "Potrivește răspunsul cu efectul la frig.", pairs: [["vasoconstricție", "mai puțin sânge rece în corp"], ["transpirație redusă", "pierdere mai mică de căldură"], ["hormoni tiroidieni", "arderi mai rapide"], ["frison", "contracții musculare care produc căldură"]], e: "Răspunsurile la frig."}
+- {id: "fbt-3", at: final, sec: termoreglare, t: mcq, q: "Centrul nervos al senzației de frig este:", o: ["scoarța cerebrală", "măduva", "cerebelul", "stomacul"], a: 0, e: "Aici se analizează influxurile și se emite comanda."}
+- {id: "fbt-4", at: final, sec: feedback, t: tf, q: "Oxitocina la naștere este un exemplu de feedback pozitiv.", a: true, e: "Contracțiile cresc secreția de oxitocină."}
+- {id: "fbt-5", at: final, sec: feedback, t: mcq, q: "Creșterea hormonilor sexuali scade secreția hipofizei prin:", o: ["feedback negativ", "feedback pozitiv", "conexiune directă", "reflex condiționat"], a: 0, e: "Efectul se opune schimbării."}
+- {id: "fbt-6", at: final, sec: glicemie, t: tf, q: "Hipoglicemia înseamnă glicemie sub limita minimă.", a: true, e: "Poate da slăbiciune, amețeală, leșin."}
+- {id: "fbt-7", at: final, sec: glicemie, t: match, q: "Potrivește termenul cu descrierea.", pairs: [["hiperglicemie", "glicemie peste maxim"], ["hipoglicemie", "glicemie sub minim"], ["insulină", "efect hipoglicemiant"], ["glucagon", "efect hiperglicemiant"]], e: "Termeni din lecție."}

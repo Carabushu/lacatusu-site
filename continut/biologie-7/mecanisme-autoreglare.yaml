@@ -1,0 +1,112 @@
+slug: mecanisme-autoreglare
+titlu: "Recapitulare: mecanisme de autoreglare"
+eticheta: "Biologie · Unitatea 7 · Lecția 3 din 3 · Recapitulare"
+intrebare: "Poți explica, într-un singur lanț, ce se întâmplă în corpul tău când ți-e frig sau când mănânci un desert?"
+intro: "Legi cele două lecții ale unității: **feedback și termoreglare**, apoi **bioritmuri**. Rezolvi un exemplu ca la test și exersezi cu **teste cu notă**."
+durata: cam 20 de minute
+descriere: "Recapitulare pentru Unitatea 7 de biologie, clasa a VII-a: mecanisme de autoreglare, feedback, termoreglare, homeostazie, glicemie, bioritmuri și teste recapitulative."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un cerc cu săgeți: stimul, răspuns și revenire, ca o buclă de reglare">
+  <circle cx="200" cy="200" r="110" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="12 8"/>
+  <path d="M310 200 L290 180 M310 200 L330 180" stroke="#ffd166" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <circle cx="200" cy="90" r="22" fill="#ffd166"/><circle cx="310" cy="200" r="22" fill="#7bdc8f"/><circle cx="200" cy="310" r="22" fill="#fff"/><circle cx="90" cy="200" r="22" fill="#ff9aa2"/>
+  <text x="228" y="72" fill="#fff" font-size="17" font-family="Georgia,serif">stimul</text>
+  <text x="290" y="256" fill="#fff" font-size="17" font-family="Georgia,serif">răspuns</text>
+  <text x="228" y="358" fill="#fff" font-size="17" font-family="Georgia,serif">feedback</text>
+  </svg>
+desen_note:
+  "stimul": "Variația care pornește reglarea, de exemplu frigul sau creșterea glicemiei."
+  "răspuns": "Modificarea produsă de efector, care readuce parametrul spre limitele normale."
+  "feedback": "Conexiunea inversă: organismul compară răspunsul cu comanda și ajustează."
+ghiceste:
+  intrebare: "Ce înseamnă homeostazie?"
+  variante: "a) menținerea parametrilor între o limită minimă și una maximă · b) mișcarea spre lumină · c) înmulțirea celulelor"
+  raspuns: |
+    **a)** **Homeostazia** e capacitatea organismului sănătos de a-și menține caracteristicile fizice sau chimice între limite; rezultă din **conexiunea directă** și din **feedback**.
+sectiuni:
+- id: tabel
+  titlu: "Tabelul unității"
+  toc: Tabel
+  md: |
+    | Tema | Ideea principală |
+    |---|---|
+    | **Autoreglare** | păstrarea constantă a unor parametri fizici sau chimici |
+    | **Homeostazie** | între o limită minimă și una maximă |
+    | **Conexiune directă** | arcul reflex: receptor → centru → efector |
+    | **Feedback** | pozitiv (crește parametrul, oxitocina) și negativ (îl scade, cel mai frecvent) |
+    | **Termoreglare** | la frig: vasoconstricție, frison, hormoni tiroidieni |
+    | **Glicemie** | insulina o scade, glucagonul o crește (60–110 mg/dl) |
+    | **Bioritmuri** | circadiene, lunare, anuale; migrații, hibernare, letargie |
+
+    [[mini]]
+- id: joc
+  titlu: "Recapitulare în joc"
+  toc: Joc
+  md: |
+    :::sortare Nervos sau endocrin?
+    nota: Gândește-te: comandă prin nervi sau prin hormoni în sânge?
+    cutii: Răspuns nervos | Răspuns endocrin
+    - frisonul | 1 | Comandat de sistemul nervos somatic.
+    - vasoconstricția din piele | 1 | Comandată de sistemul nervos vegetativ.
+    - ridicarea firelor de păr | 1 | Contracția mușchiului firului de păr.
+    - scăderea transpirației | 1 | Glandele sudoripare sunt controlate vegetativ.
+    - hormonii tiroidieni | 2 | Accelerează arderile celulare.
+    - insulina | 2 | Hormon pancreatic.
+    - glucagonul | 2 | Hormon pancreatic.
+    - oxitocina | 2 | Hormon al nașterii.
+    - cortizolul | 2 | Hormon din suprarenale, în stres.
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "Cum arată testul"
+  toc: Test
+  md: |
+    :::rezolvat Exemplu rezolvat: temperatura de 29 °C
+    **Cerința:** Temperatura de confort e 18–20 °C. Spune două modificări din organism când ești expus la 29 °C.
+    - 29 °C e **peste** temperatura de confort, deci corpul trebuie să **piardă căldură**.
+    - **Vasele de sânge din piele se dilată** și se pierde căldură.
+    - **Glandele sudoripare** produc **transpirație**, iar evaporarea ei răcește corpul.
+    :::
+
+    :::randul Rândul tău: limitele
+    Cum se numește capacitatea organismului sănătos de a-și menține parametrii între o limită minimă și una maximă?
+    raspuns: homeostazie / homeostazia
+    indiciu: Începe cu „homeo-”, adică „la fel”.
+    rezolvare: **Homeostazia**.
+    :::
+
+    Exersează cu cele **10 teste recapitulative cu notă** din [Teste recapitulative pentru Unitatea 7](teste-u7.html).
+
+    [[mini]]
+pe_scurt:
+- "**Autoreglarea** și **homeostazia**: parametri între o limită minimă și una maximă."
+- "**Conexiunea directă** = arc reflex; **feedbackul** poate fi **pozitiv** sau **negativ**."
+- "La **frig**: vasoconstricție, transpirație redusă, **frison**, hormoni tiroidieni."
+- "**Insulina** scade glicemia, **glucagonul** o crește."
+- "**Bioritmuri**: **circadian** (24 h), lunare, anuale; **migrație**, hibernare, letargie."
+greseli:
+- ["La căldură, vasele de sânge din piele se îngustează.", "Se dilată, ca să se piardă căldură."]
+- ["Feedbackul negativ e „rău” pentru corp.", "Negativ = scade parametrul; e cel mai frecvent și foarte util."]
+- ["Ursul hibernează strict ca liliacul.", "Ursul intră în letargie; liliecii hibernează în sens strict."]
+glosar:
+- [homeostazie, "menținerea parametrilor între o limită minimă și una maximă"]
+- [feedback, "conexiune inversă: răspunsul e comparat cu comanda"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea VII (lecțiile 1 și 2 și exercițiile lor)."
+linkuri_subsol:
+- [bioritmuri.html, "Lecția anterioară: Bioritmuri"]
+- [teste-u7.html, "Teste recapitulative pentru Unitatea 7"]
+intrebari:
+- {id: "ma-m1", at: tabel, sec: tabel, t: mcq, q: "Care dintre acestea scade glicemia?", o: ["insulina", "glucagonul", "oxitocina", "cortizolul"], a: 0, e: "Insulina are efect hipoglicemiant."}
+- {id: "ma-m2", at: tabel, sec: tabel, t: tf, q: "Feedbackul negativ este cel mai frecvent întâlnit în organism.", a: true, e: "Scade valoarea parametrului."}
+- {id: "ma-m3", at: joc, sec: joc, t: mcq, q: "Frisonul este un răspuns:", o: ["nervos somatic", "endocrin", "al pancreasului", "al tiroidei"], a: 0, e: "Comandat de sistemul nervos somatic."}
+- {id: "ma-m4", at: joc, sec: joc, t: tf, q: "Oxitocina este un hormon.", a: true, e: "Crește contracțiile uterine la naștere."}
+- {id: "ma-m5", at: test, sec: test, t: mcq, q: "La 29 °C (peste temperatura de confort), corpul:", o: ["dilată vasele din piele", "îngustează vasele", "oprește transpirația", "face frison"], a: 0, e: "Pierde căldură."}
+- {id: "ma-1", at: final, sec: tabel, t: match, q: "Potrivește noțiunea cu descrierea.", pairs: [["homeostazie", "parametri între minim și maxim"], ["conexiune inversă", "feedback"], ["termoreglare", "temperatura corpului constantă"], ["glicemie", "glucoza din sânge"]], e: "Noțiunile unității."}
+- {id: "ma-2", at: final, sec: tabel, t: mcq, q: "Conexiunea directă urmează:", o: ["arcul reflex", "curba lui Gauss", "ciclul menstrual", "metamorfoza"], a: 0, e: "De la receptor la efector."}
+- {id: "ma-3", at: final, sec: joc, t: tf, q: "Hormonii tiroidieni accelerează arderile din celule.", a: true, e: "Produc mai multă căldură la frig."}
+- {id: "ma-4", at: final, sec: joc, t: mcq, q: "Cine eliberează glucoza stocată când glicemia scade?", o: ["ficatul", "stomacul", "plămânii", "rinichii"], a: 0, e: "La comanda glucagonului."}
+- {id: "ma-5", at: final, sec: test, t: tf, q: "Bioritmul circadian durează 24 de ore.", a: true, e: "Alternanța somn–veghe."}
+- {id: "ma-6", at: final, sec: test, t: mcq, q: "Homeotermele sunt:", o: ["păsările și mamiferele", "peștii și amfibienii", "reptilele", "nevertebratele"], a: 0, e: "Își mențin constantă temperatura corpului."}
+- {id: "ma-7", at: final, sec: test, t: tf, q: "Frunzele cad toamna ca adaptare la scăderea cantității de lumină.", a: true, e: "Se reduce prepararea hranei."}

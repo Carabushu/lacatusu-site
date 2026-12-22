@@ -1,0 +1,190 @@
+slug: neuronul
+titlu: "Sistemul nervos la om. Neuronul"
+eticheta: "Biologie · Unitatea 2 · Lecția 1 din 5"
+intrebare: "Cum ajunge un semnal de la degetul mare de la picior până la creier în mai puțin de o secundă?"
+intro: "Prin celule speciale, **neuronii**, legate între ele ca o rețea de cabluri. Afli cum se împarte sistemul nervos, din ce e făcut un neuron și cum trece mesajul de la o celulă la alta."
+durata: cam 25 de minute
+descriere: "Sistemul nervos la om și neuronul pentru clasa a VII-a: sistem nervos somatic și vegetativ, central și periferic, alcătuirea neuronului, sinapsa, celulele gliale."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un neuron cu dendrite, corp celular, axon cu teacă de mielină și butoni terminali">
+  <g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".9"><path d="M120 170 C90 140 60 130 36 90 M118 190 C80 190 60 200 28 190 M120 210 C90 240 60 260 36 300 M96 150 C90 120 80 100 70 70"/></g>
+  <ellipse cx="150" cy="190" rx="52" ry="48" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="4"/>
+  <circle cx="150" cy="190" r="18" fill="#ffd166"/>
+  <path d="M202 190 L330 190" stroke="#fff" stroke-width="6"/>
+  <g fill="rgba(255,255,255,.25)" stroke="#fff" stroke-width="3"><rect x="212" y="174" width="34" height="32" rx="12"/><rect x="256" y="174" width="34" height="32" rx="12"/></g>
+  <path d="M330 190 C350 160 360 140 380 120 M330 190 L388 190 M330 190 C350 220 360 240 380 262" fill="none" stroke="#fff" stroke-width="4"/>
+  <g fill="#fff"><circle cx="384" cy="116" r="8"/><circle cx="392" cy="190" r="8"/><circle cx="384" cy="266" r="8"/></g>
+  <text x="38" y="62" fill="#fff" font-size="17" font-family="Georgia,serif">dendrite</text>
+  <text x="104" y="268" fill="#fff" font-size="17" font-family="Georgia,serif">corp celular</text>
+  <text x="206" y="150" fill="#fff" font-size="17" font-family="Georgia,serif">axon</text>
+  <text x="230" y="240" fill="#fff" font-size="17" font-family="Georgia,serif">mielină</text>
+  </svg>
+desen_note:
+  "dendrite": "Prelungiri ramificate care duc semnalul spre corpul celular (transmitere centripetă)."
+  "corp celular": "Are nucleu și mitocondrii; corpii neuronilor formează substanța cenușie și ganglionii nervoși."
+  "axon": "Prelungirea unică, lungă, care duce semnalul dinspre corpul celular (transmitere centrifugă)."
+  "mielină": "Teaca albă din jurul axonului: hrănește, protejează și izolează; permite conducerea de zece ori mai rapidă."
+ghiceste:
+  intrebare: "Un neuron are un corp celular, mai multe dendrite și un axon. În ce sens călătorește impulsul nervos?"
+  variante: "a) de la axon spre dendrite · b) de la dendrite spre corpul celular și apoi pe axon · c) în ambele sensuri, la alegere"
+  raspuns: |
+    **b)** Impulsul merge **într-un singur sens** (unidirecțional): dendrite → corp celular → axon. Dendritele duc semnalul spre corp, axonul îl duce mai departe.
+sectiuni:
+- id: clasificare
+  titlu: "Cum se împarte sistemul nervos"
+  toc: Clasificare
+  md: |
+    Sistemul nervos primește și interpretează informații din **mediul intern și extern** și elaborează răspunsuri **motorii** (mișcare) și **secretorii** (glande). Organele lui sunt făcute din **țesut nervos**: **neuroni** și **celule gliale**.
+
+    Îl poți împărți în două feluri:
+
+    :::cards
+    **După funcție** sistem nervos **somatic** (al vieții de relație: te leagă de mediu) și **vegetativ** sau **autonom** (coordonează organele interne).
+    **După structură** sistem nervos **central** (S.N.C.: **encefalul** și **măduva spinării**) și **periferic** (S.N.P.: **ganglionii nervoși** și **nervii**).
+    :::
+
+    :::sortare Central sau periferic?
+    nota: Centralul stă în cutia craniană și în canalul vertebral; periferic e tot restul care duce semnalele.
+    cutii: Sistem nervos central | Sistem nervos periferic
+    - encefalul | 1 | Se află în cutia craniană.
+    - măduva spinării | 1 | Se află în canalul vertebral.
+    - nervii | 2 | Fac legătura între S.N.C. și restul corpului.
+    - ganglionii nervoși | 2 | Grupuri de corpuri de neuroni din afara S.N.C.
+    :::
+
+    [[mini]]
+- id: neuron
+  titlu: "Neuronul: unitatea sistemului nervos"
+  toc: Neuronul
+  md: |
+    **Neuronul** e **unitatea structurală** (alcătuiește organele nervoase) și **funcțională** (produce și conduce **impulsuri nervoase**) a sistemului nervos. E o celulă cu forme diferite (stelată, ovală, piramidală, fusiformă) și dimensiuni microscopice. **Majoritatea neuronilor nu se mai pot divide.**
+
+    Are un **corp celular** și **prelungiri**: **dendrite** și **axon**.
+
+    :::cards
+    **Corpul celular** membrană, citoplasmă, **nucleu** (de obicei central), mitocondrii. În S.N.C. corpii formează **substanța cenușie**, în S.N.P. **ganglionii nervoși**.
+    **Dendritele** prelungiri **bogat ramificate** (pot lipsi la unii neuroni). Duc semnalul **spre corp**: transmitere **centripetă**.
+    **Axonul** prelungire **obligatorie, unică**, mai groasă și mai lungă (până la 1 m). La capăt se ramifică în **butoni terminali**, cu **vezicule cu mediatori chimici**. Duce semnalul **dinspre corp**: transmitere **centrifugă**.
+    :::
+
+    Prelungirile formează **substanța albă** în S.N.C. și **nervii** în S.N.P.
+
+    [[lab neuron]]
+
+    :::ordine Drumul impulsului nervos
+    intrebare: Pune în ordine părțile prin care trece impulsul nervos.
+    - Dendritele primesc semnalul | Prelungirile ramificate sunt „antenele” neuronului.
+    - Corpul celular | Aici ajunge semnalul din dendrite.
+    - Axonul | Conduce impulsul mai departe, dinspre corp.
+    - Butonii terminali | Eliberează mediatorii chimici în sinapsă.
+    :::
+
+    [[mini]]
+- id: mielina
+  titlu: "Mielina, sinapsa și tipurile de neuroni"
+  toc: Mielina
+  md: |
+    Axonul poate avea o **teacă de mielină** (substanță alb-sidefie care **hrănește, protejează și izolează electric**). Teaca e **discontinuă**: între segmente sunt **nodurile Ranvier**. Impulsul **sare** de la un nod la altul, de aceea neuronii **mielinici** conduc **de zece ori mai repede** decât cei **amielinici** (fără mielină).
+
+    Impulsul merge **într-un singur sens**: dendrite → corp → axon.
+
+    **Sinapsa** e conexiunea funcțională dintre un neuron și o altă celulă. În S.N.C. celula din fața lui e tot un **neuron**; în afara lui, poate fi o **celulă musculară** sau **secretoare**. Mediatorii chimici din butonii terminali trec semnalul peste sinapsă.
+
+    După **funcție**, neuronii sunt:
+
+    :::cards
+    **Senzitivi** primesc informații din mediu (și din corp).
+    **Motori** trimit comenzi la **mușchi** sau la **glande**.
+    **Intercalari** (de asociație) fac legătura între cei senzitivi și cei motori.
+    :::
+
+    Neuronul are două **proprietăți**: **excitabilitatea** (produce impuls ca răspuns la un stimul) și **conductibilitatea** (conduce impulsul de-a lungul lui sau la altă celulă).
+
+    :::test
+    Neuronii amielinici conduc cu **10 m/s**, iar cei mielinici de **zece ori mai repede**. **Scrie asta la test.**
+    ---
+    Vitezele reale sunt mai variate: axonii amielinici conduc cam între **0,5 și 10 m/s**, iar cei cu mielină pot ajunge la **peste 100 m/s** (până la aproximativ 150 m/s). Cifra din manual e capătul de sus al intervalului pentru fibrele amielinice.
+    :::
+
+    :::rezolvat Exemplu rezolvat: cine face ce?
+    **Cerința:** Atingi o tigaie fierbinte și îți tragi mâna. Ce neuron primește informația de la piele și ce neuron comandă mușchiul?
+    - Informația vine de la piele spre centrii nervoși: neuronul e **senzitiv**.
+    - Comanda pleacă spre mușchi: neuronul e **motor**.
+    - Între ei, în sistemul nervos central, poate fi un neuron **intercalar** (de asociație).
+    :::
+
+    :::randul Rândul tău: neuronul și mușchiul
+    Un neuron trimite o comandă unui mușchi. Cum se numește neuronul după funcție?
+    raspuns: motor / neuron motor
+    indiciu: Motor vine de la „mișcare”.
+    rezolvare: **Neuron motor**: trimite comenzi la mușchi sau la glande.
+    :::
+
+    [[mini]]
+- id: glia
+  titlu: "Celulele gliale"
+  toc: Glia
+  md: |
+    Alături de neuroni, în țesutul nervos sunt **celulele gliale**. Spre deosebire de neuroni, ele **se pot înmulți**. Rolul lor: **suport**, **protecție**, **hrană** pentru neuroni, **produc mielina** și **consumă neuronii morți**.
+
+    :::test
+    Manualul spune că celulele gliale sunt **de zece ori mai numeroase** decât neuronii. **Scrie asta la test.**
+    ---
+    Numărătorile moderne arată că în creierul uman sunt **cam la fel de multe** celule gliale ca neuroni (aproximativ 85 de miliarde de gliale față de 86 de miliarde de neuroni, într-un studiu din 2009). Cifra „10 la 1” e o idee veche, fără studiu care s-o susțină.
+    :::
+
+    :::ro Gheorghe Marinescu, primul care a filmat bolnavi de nervi
+    **Gheorghe Marinescu** (născut la București în 1863) a fondat **școala românească de neurologie**. Între 1898 și 1901 a făcut la clinica lui din București cinci filme scurte cu pacienți, care sunt considerate printre **primele filme științifice din lume**. Primul se numește *Tulburările de mers în hemiplegia organică* (1898). Imaginile lui arată cum merg bolnavii cu leziuni ale sistemului nervos, deci cum se vede o boală a sistemului pe care îl înveți acum.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Sistemul nervos primește și interpretează informații și dă răspunsuri **motorii** și **secretorii**."
+- "**Funcțional**: sistem nervos **somatic** (relație) și **vegetativ** (organe interne)."
+- "**Structural**: **central** (**encefal**, **măduva spinării**) și **periferic** (**ganglioni nervoși**, **nervi**)."
+- "**Neuronul** = unitate **structurală** și **funcțională**; are corp celular cu **nucleu**, **dendrite** și un **axon** unic."
+- "**Dendritele** duc semnalul spre corp (centripet); **axonul** îl duce dinspre corp (centrifug) și se termină cu **butoni terminali** cu **mediatori chimici**."
+- "Corpii neuronilor = **substanța cenușie** (S.N.C.) și **ganglioni** (S.N.P.); prelungirile = **substanța albă** și **nervi**."
+- "**Teaca de mielină** (hrănește, protejează, izolează) e discontinuă, cu **noduri Ranvier**; neuronii **mielinici** conduc de **10 ori** mai repede."
+- "**Sinapsa** = conexiune funcțională neuron–altă celulă. Neuroni **senzitivi**, **motori**, **intercalari**."
+- "**Celulele gliale** susțin, protejează, hrănesc neuronii, produc mielina și **se pot înmulți**."
+greseli:
+- ["Impulsul nervos merge din axon spre dendrite.", "Impulsul merge într-un singur sens: dendrite → corp celular → axon."]
+- ["Un neuron are mai multe axoni.", "Axonul e unic și obligatoriu; dendritele sunt cele numeroase (și pot lipsi)."]
+- ["Mielina înseamnă că impulsul curge continuu, fără pauze.", "Mielina e discontinuă; impulsul sare de la un nod Ranvier la altul."]
+- ["Corpii neuronilor formează substanța albă.", "Corpii formează substanța cenușie; prelungirile formează substanța albă."]
+glosar:
+- [neuron, "celula nervoasă; unitatea structurală și funcțională a sistemului nervos"]
+- [impuls nervos, "semnalul electric produs și condus de neuron (influx nervos)"]
+- [dendrite, "prelungiri ramificate care duc semnalul spre corpul celular"]
+- [axon, "prelungirea unică și lungă care duce semnalul dinspre corpul celular"]
+- [mielină, "substanță alb-sidefie din jurul axonului, cu rol de hrănire, protecție și izolare"]
+- [nodurile Ranvier, "locurile unde teaca de mielină lipsește"]
+- [sinapsă, "conexiunea funcțională dintre un neuron și o altă celulă"]
+- [mediator chimic, "substanță eliberată de butonii terminali care trece semnalul peste sinapsă"]
+- [celule gliale, "celule din țesutul nervos care susțin, protejează și hrănesc neuronii"]
+- [substanță cenușie, "partea formată din corpii neuronilor"]
+- [substanță albă, "partea formată din prelungirile neuronilor"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea II, lecția „Sistemul nervos la om. Neuronul”."
+- "[Conduction velocity of myelinated and unmyelinated axons](https://ncbi.nlm.nih.gov/books/NBK10921) (NCBI Bookshelf): vitezele de conducere și saltul dintre nodurile Ranvier."
+- "[Know Your Neurons: What Is the Ratio of Glia to Neurons in the Brain?](https://www.scientificamerican.com/blog/brainwaves/know-your-neurons-what-is-the-ratio-of-glia-to-neurons-in-the-brain/) (Scientific American): raportul glie/neuroni de aproximativ 1:1."
+- "[Gheorghe Marinescu](https://en.wikipedia.org/wiki/Gheorghe_Marinescu) (Wikipedia): data nașterii, școala de neurologie, filmele din 1898–1901."
+linkuri_subsol:
+- [maduva-spinarii.html, "Lecția următoare: Măduva spinării. Nervii"]
+intrebari:
+- {id: "nu-m1", at: clasificare, sec: clasificare, t: mcq, q: "Sistemul nervos central este format din:", o: ["nervi și ganglioni", "encefal și măduva spinării", "doar encefal", "neuroni și celule gliale"], a: 1, e: "S.N.C. = encefal + măduva spinării; nervii și ganglionii formează sistemul periferic."}
+- {id: "nu-m2", at: clasificare, sec: clasificare, t: tf, q: "Sistemul nervos vegetativ coordonează activitatea organelor interne.", a: true, e: "Cel somatic leagă organismul de mediu; cel vegetativ coordonează organele interne."}
+- {id: "nu-m3", at: neuron, sec: neuron, t: mcq, q: "Prelungirea obligatorie și unică a neuronului este:", o: ["dendrita", "axonul", "nucleul", "sinapsa"], a: 1, e: "Axonul e unic; dendritele sunt mai multe și pot lipsi."}
+- {id: "nu-m4", at: neuron, sec: neuron, t: tf, q: "Dendritele transmit semnalul dinspre corpul celular.", a: false, e: "Dendritele duc semnalul spre corpul celular (centripet); axonul îl duce dinspre corp (centrifug)."}
+- {id: "nu-m5", at: mielina, sec: mielina, t: mcq, q: "Neuronii mielinici conduc impulsul:", o: ["de zece ori mai repede decât cei amielinici", "de zece ori mai încet", "la fel de repede", "doar spre dendrite"], a: 0, e: "Impulsul sare între nodurile Ranvier, deci conducerea e mult mai rapidă."}
+- {id: "nu-m6", at: mielina, sec: mielina, t: match, q: "Potrivește neuronul cu rolul lui.", pairs: [["neuron senzitiv", "primește informații din mediu"], ["neuron motor", "trimite comenzi la mușchi sau glande"], ["neuron intercalar", "leagă neuronii senzitivi de cei motori"]], e: "După funcție, trei tipuri de neuroni."}
+- {id: "nu-m7", at: glia, sec: glia, t: tf, q: "Celulele gliale se pot înmulți.", a: true, e: "Spre deosebire de neuroni, celulele gliale se pot înmulți."}
+- {id: "nu-1", at: final, sec: neuron, t: mcq, q: "Neuronul este unitatea structurală și funcțională a sistemului nervos deoarece:", o: ["alcătuiește organele nervoase și produce și conduce impulsul nervos", "e cea mai mare celulă", "se divide mereu", "produce mielină"], a: 0, e: "Structurală: alcătuiește organele; funcțională: produce și conduce impulsul."}
+- {id: "nu-2", at: final, sec: neuron, t: match, q: "Potrivește partea cu rolul.", pairs: [["dendrite", "duc semnalul spre corpul celular"], ["axon", "duce semnalul dinspre corpul celular"], ["butoni terminali", "au vezicule cu mediatori chimici"], ["teaca de mielină", "hrănește, protejează și izolează axonul"]], e: "Fiecare parte are un rol precis."}
+- {id: "nu-3", at: final, sec: neuron, t: tf, q: "Corpii neuronilor formează în S.N.C. substanța albă.", a: false, e: "Formează substanța cenușie; prelungirile formează substanța albă."}
+- {id: "nu-4", at: final, sec: mielina, t: mcq, q: "Locurile în care teaca de mielină lipsește se numesc:", o: ["butoni terminali", "noduri Ranvier", "sinapse", "ganglioni"], a: 1, e: "Teaca e discontinuă; între segmente sunt nodurile Ranvier."}
+- {id: "nu-5", at: final, sec: mielina, t: mcq, q: "Într-o sinapsă din afara S.N.C., neuronul poate face legătura cu:", o: ["doar alt neuron", "o celulă musculară sau secretoare", "doar o celulă glială", "un os"], a: 1, e: "În S.N.C. e tot un neuron; în afara lui poate fi mușchi sau glandă."}
+- {id: "nu-6", at: final, sec: glia, t: tf, q: "Celulele gliale produc mielina.", a: true, e: "Ele oferă neuronilor suport, protecție, hrană, produc mielina și consumă neuronii morți."}
+- {id: "nu-7", at: final, sec: neuron, t: tf, q: "Impulsul nervos se transmite unidirecțional: dendrite → corp celular → axon.", a: true, e: "Un singur sens, nu și invers."}
+- {id: "nu-8", at: final, sec: clasificare, t: match, q: "Potrivește tipul de sistem nervos cu exemplul.", pairs: [["central", "măduva spinării"], ["periferic", "nervii"], ["vegetativ", "coordonează organele interne"], ["somatic", "integrează organismul în mediu"]], e: "Două clasificări: structurală (central/periferic) și funcțională (somatic/vegetativ)."}

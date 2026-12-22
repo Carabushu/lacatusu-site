@@ -1,0 +1,175 @@
+slug: reproducerea-om
+titlu: "Reproducerea la om"
+eticheta: "Biologie · Unitatea 6 · Lecția 4 din 6"
+intrebare: "Cum se schimbă corpul tău la pubertate și cum se formează, în nouă luni, un om nou?"
+intro: "Treci prin **pubertate**, urmărești drumul de la **fecundație** la **naștere**, afli ce înseamnă **responsabilitate**, cum funcționează **contracepția** și cum te aperi de **infecțiile cu transmitere sexuală**."
+durata: cam 35 de minute
+descriere: "Reproducerea la om, biologie clasa a VII-a: pubertatea, fecundația, nidația, placenta, cordonul ombilical, contracepția, igiena și infecțiile cu transmitere sexuală."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un embrion într-un sac amniotic, legat prin cordon ombilical de placentă">
+  <ellipse cx="200" cy="210" rx="130" ry="150" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="5"/>
+  <ellipse cx="200" cy="215" rx="82" ry="98" fill="rgba(255,255,255,.28)" stroke="#fff" stroke-width="3"/>
+  <circle cx="190" cy="190" r="30" fill="#ffd166"/><ellipse cx="205" cy="250" rx="34" ry="24" fill="#ffd166"/>
+  <path d="M215 270 C260 290 270 310 300 330" stroke="#ff9aa2" stroke-width="7" fill="none"/>
+  <ellipse cx="310" cy="338" rx="46" ry="22" fill="#ff6b6b"/>
+  <text x="250" y="86" fill="#fff" font-size="17" font-family="Georgia,serif">sac amniotic</text>
+  <text x="280" y="384" fill="#fff" font-size="17" font-family="Georgia,serif">placentă</text>
+  </svg>
+desen_note:
+  "sac amniotic": "Sacul care înconjoară fătul; lichidul amniotic din el îl protejează de șocuri mecanice."
+  "placentă": "Se formează în mucoasa uterină din țesuturi materne și fetale; aici au loc schimburile dintre mamă și făt."
+ghiceste:
+  intrebare: "Prin ce se hrănește un făt în uter?"
+  variante: "a) mănâncă singur · b) prin placentă și cordonul ombilical · c) prin lichidul amniotic"
+  raspuns: |
+    **b)** Nutrimentele și **oxigenul** trec din sângele mamei în cel al fătului prin **placentă**, iar **cordonul ombilical** (circa 50 cm) face legătura dintre făt și placentă.
+sectiuni:
+- id: pubertate
+  titlu: "Pubertatea"
+  toc: Pubertate
+  md: |
+    **Pubertatea** (preadolescența) e trecerea de la copilărie la adolescență, cu schimbări **biologice**, **sociale** și **psihologice**. De obicei apare la fete între **9 și 14 ani**, la băieți între **11 și 16 ani** (depinde de ereditate, alimentație, sănătate). Se termină cu **maturitatea fizică** și capacitatea de reproducere; maturizarea **psihică** se încheie în jur de **18–20 de ani**.
+
+    **Cum pornește:** **hipotalamusul** produce hormoni care stimulează **hipofiza** („creierul endocrin”); hipofiza trimite semnale spre **ovare** sau **testicule**, care încep să producă **gameți** și **hormoni sexuali**.
+
+    :::cards
+    **Fete**: glande mamare, bazin larg, voce subțire, **menstruație**.
+    **Băieți**: bazin îngust, umeri lați, barbă și mustăți, voce mai groasă.
+    **Afectiv**: schimbări de dispoziție, neliniște, nevoie de independență și de autocunoaștere.
+    :::
+
+    Vârsta primei menstruații a scăzut în timp: în graficul din manual, de la circa 16 ani în 1820 la **12,6 ani** în anul 2000.
+
+    [[mini]]
+- id: conceptie
+  titlu: "Concepția: de la fecundație la naștere"
+  toc: Concepția
+  md: |
+    Din milioanele de spermatozoizi, **unul singur** se unește cu **ovulul** în trompa uterină: **fecundația**. **Zigotul** e mișcat spre uter de cilii și mușchii trompei și începe să se dividă, formând **embrionul**. În uter se fixează în mucoasa îngroșată, la **6–9 zile după ovulație**: **nidația** (implantarea). După primele **două luni** are sistemele formate și se numește **făt**.
+
+    **Placenta** se formează în primele 3 luni, din țesuturi materne și fetale; aici au loc **schimburile dintre mamă și făt**. E și **glandă endocrină temporară**: secretă hormoni sexuali feminini care ajută la păstrarea sarcinii. **Lichidul amniotic** din sacul amniotic protejează fătul de șocuri.
+
+    **Cordonul ombilical** (circa 50 cm) are **două artere și o venă fetale**: vena aduce la făt sânge cu **oxigen, nutrimente și anticorpi**, iar arterele duc spre placentă sânge cu **dioxid de carbon și reziduuri**. Sarcina durează circa **40 de săptămâni**; nașterea e anunțată de ruperea sacului amniotic. În **travaliu**, contracțiile uterului expulzează fătul, apoi se elimină și placenta.
+
+    :::ordine De la fecundație la naștere
+    intrebare: Pune în ordine etapele.
+    - Fecundația ovulului în trompa uterină | Un spermatozoid se unește cu ovulul.
+    - Zigotul se divide și formează embrionul | Se deplasează spre uter.
+    - Embrionul se fixează în mucoasa uterină | Nidația.
+    - Se formează placenta | Schimburi mamă–făt.
+    - Nașterea | Se elimină apoi și placenta.
+    :::
+
+    [[lab sarcina]]
+
+    **Gemenii** pot fi **identici** (monozigotici, dintr-un singur zigot) sau **diferiți** (dizigotici). Până la stadiul de 16 celule, embrionul are celule identice, numite **celule stem**.
+
+    :::rezolvat Exemplu rezolvat: drumul dioxidului de carbon
+    **Cerința:** Pe unde ajunge dioxidul de carbon produs de făt în afara organismului mamei?
+    - Fătul produce CO₂ și reziduuri.
+    - Ele pleacă spre placentă prin **arterele ombilicale**.
+    - În placentă trec în sângele mamei, iar CO₂ e eliminat prin **plămânii mamei**.
+    :::
+
+    :::randul Rândul tău: vasul care hrănește
+    Ce vas din cordonul ombilical (artere sau venă) aduce la făt sângele cu oxigen și nutrimente?
+    raspuns: vena / venă / vena ombilicală
+    indiciu: În cordon sunt două artere și un singur vas de alt fel.
+    rezolvare: **Vena ombilicală** (fetală): aduce oxigen, nutrimente și anticorpi; arterele duc CO₂ și reziduuri spre placentă.
+    :::
+
+    [[mini]]
+- id: contraceptie
+  titlu: "Responsabilitate și contracepție"
+  toc: Contracepția
+  md: |
+    **Autocunoașterea** e răspunsul la „Cine sunt eu?” (imaginea de sine: fizică, psihică și socială). **Asertivitatea** e capacitatea de a-ți apăra opiniile și drepturile fără să le încalci pe ale altora și de a **spune nu** când situația o cere; te ajută să nu fii manipulat de presiunea grupului.
+
+    Începutul prea devreme al vieții sexuale e riscant: **sarcină**, **infecții cu transmitere sexuală** și o imagine distorsionată despre relații. Adevărata maturitate psihică vine în jur de 18–20 de ani, iar un copil aduce multe responsabilități.
+
+    **Contracepția** = metodele de evitare a unei sarcini nedorite. Cele mai multe **nu** protejează de **I.T.S.**
+
+    :::test
+    **Metode contraceptive (eficiența în protecția contra sarcinii)**
+    Abstinența 100% · prezervativul 98% · pilulele hormonale 99% (doar la recomandarea medicului) · steriletul 97–99% · diafragma 85% · spermicidele 60–80%.
+    ---
+    **Ce trebuie să reții**
+    Doar **abstinența** și **prezervativul** protejează și contra I.T.S. **Avortul NU e metodă contraceptivă**: e o metodă invazivă, cu riscuri (hemoragii, infecții urmate de sterilitate, perforarea uterului).
+    :::
+
+    :::sortare Ce protejează?
+    nota: Gândește-te: previne sarcina, infecțiile sau doar sarcina?
+    cutii: Protejează și de sarcină, și de I.T.S. | Protejează doar de sarcină | Nu e metodă contraceptivă
+    - abstinența | 1 | Refuzul voluntar al relațiilor sexuale: 100%.
+    - prezervativul | 1 | Acoperă penisul; 98% și protejează de I.T.S.
+    - pilulele hormonale | 2 | 99%, numai la recomandarea medicului; nu protejează de I.T.S.
+    - steriletul | 2 | Fixat de medic în uter; nu protejează de I.T.S.
+    - diafragma | 2 | Blochează pătrunderea spermatozoizilor; nu protejează de I.T.S.
+    - spermicidele | 2 | Ucid spermatozoizii; nu protejează de I.T.S.
+    - avortul | 3 | Metodă invazivă, cu riscuri.
+    :::
+
+    [[mini]]
+- id: igiena
+  titlu: "Igienă și infecții cu transmitere sexuală"
+  toc: Igienă și I.T.S.
+  md: |
+    La pubertate, hormonii stimulează glandele sudoripare și sebacee. Inflamarea glandelor sebacee dă **acneea juvenilă** (coșuri): nu atinge fața cu mâinile murdare, spal-o cu produse potrivite, de preferință recomandate de **medicul dermatolog**. La fete, menstruația crește riscul de infecții, deci contează **igiena intimă**.
+
+    **Anexita** e o inflamație a **trompelor uterine** (poate cuprinde ovarul și uterul), provocată de bacterii. Dă dureri în abdomenul inferior și sângerări neregulate și poate duce la **sterilitate**, prin blocarea trompelor. Se previne prin prezervativ și prin evitarea frigului în zona pelviană.
+
+    **I.T.S.** (infecții cu transmitere sexuală) se numesc „infecții”, nu „boli”, fiindcă persoana infectată poate transmite agentul și în **perioada de incubație** (de la intrarea agentului în corp până la primele semne), când nu are simptome.
+
+    :::cards
+    **Gonoreea**: bacteria *Neisseria gonorrhoeae*; usturime la urinat; poate duce la sterilitate.
+    **Clamidioza** („infecția tăcută”): bacteria *Chlamydia trachomatis*; adesea fără simptome luni sau ani; poate duce la infertilitate.
+    **Sifilisul**: bacteria *Treponema pallidum*; leziuni, apoi erupții; în stadiul III afectează creierul, inima, ochii.
+    **Candidoza**: ciuperca *Candida albicans*; mâncărime și scurgeri; poate apărea după antibiotice.
+    **SIDA**: virusul imunodeficienței umane (HIV); scade apărarea organismului.
+    :::
+
+    **Prevenție:** informare, controale la medic, atitudine responsabilă, igienă, **fără automedicație cu antibiotice**. Un tratament făcut la timp, după un consult, poate ajuta.
+
+    [[mini]]
+pe_scurt:
+- "**Pubertatea**: fete 9–14 ani, băieți 11–16 ani; **hipotalamus** → **hipofiză** → gonade."
+- "Fecundația în trompă → **zigot** → **embrion** → **nidația** → **făt** (după 2 luni)."
+- "**Placenta** face schimburile mamă–făt; **cordonul ombilical** are **2 artere** și **o venă**."
+- "**Contracepția**: doar **abstinența** și **prezervativul** protejează și de **I.T.S.**; avortul nu e contracepție."
+- "**I.T.S.**: gonoree, **clamidioză**, sifilis, candidoză, **SIDA**; **anexita** poate duce la sterilitate."
+greseli:
+- ["Cordonul ombilical are două vene și o arteră.", "Are două artere și o venă."]
+- ["Pilulele protejează și de I.T.S.", "Pilulele previn doar sarcina; prezervativul protejează și de I.T.S."]
+- ["Avortul este o metodă contraceptivă.", "Avortul nu e contracepție; e o intervenție invazivă, cu riscuri."]
+- ["Se știe imediat dacă ai o I.T.S., deoarece apar simptome.", "Multe I.T.S. (clamidioza) nu dau simptome mult timp, dar se pot transmite."]
+glosar:
+- [pubertate, "perioada de trecere de la copilărie la adolescență"]
+- [nidație, "fixarea embrionului în mucoasa uterină"]
+- [embrion, "stadiul de dezvoltare dintre zigot și făt"]
+- [făt, "numele embrionului după primele două luni"]
+- [placentă, "organ de schimb de substanțe între mamă și făt"]
+- [cordon ombilical, "legătura făt–placentă: două artere și o venă"]
+- [contracepție, "metode de evitare a unei sarcini nedorite"]
+- [asertivitate, "capacitatea de a-ți apăra opiniile și de a spune nu"]
+- [anexită, "inflamație a trompelor uterine"]
+- [perioadă de incubație, "timpul de la intrarea agentului în corp până la primele semne"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea VI, lecția „Reproducerea la om” (pubertate, concepție, contracepție, igienă, I.T.S.)."
+linkuri_subsol:
+- [sistemul-reproducator-om.html, "Lecția anterioară: Sistemul reproducător la om"]
+- [reproducere-vertebrate.html, "Lecția următoare: Reproducerea la vertebrate"]
+intrebari:
+- {id: "rm-m1", at: pubertate, sec: pubertate, t: mcq, q: "Primele transformări ale pubertății apar la nivelul:", o: ["hipotalamusului", "ovarului", "uterului", "plămânilor"], a: 0, e: "Hipotalamusul stimulează hipofiza."}
+- {id: "rm-m2", at: pubertate, sec: pubertate, t: tf, q: "Maturizarea psihică se încheie, de obicei, în jur de 18–20 de ani.", a: true, e: "Spre deosebire de maturitatea fizică."}
+- {id: "rm-m3", at: conceptie, sec: conceptie, t: mcq, q: "Implantarea embrionului în mucoasa uterină se numește:", o: ["ovulație", "nidație", "fecundație", "travaliu"], a: 1, e: "Nidația."}
+- {id: "rm-m4", at: conceptie, sec: conceptie, t: tf, q: "Cordonul ombilical are în componență două artere și o venă.", a: true, e: "Vena aduce oxigen și nutrimente."}
+- {id: "rm-m5", at: contraceptie, sec: contraceptie, t: mcq, q: "Care metodă protejează și de I.T.S.?", o: ["pilulele hormonale", "steriletul", "prezervativul", "diafragma"], a: 2, e: "Prezervativul (și abstinența)."}
+- {id: "rm-m6", at: igiena, sec: igiena, t: mcq, q: "Anexita este o inflamație a:", o: ["trompelor uterine", "prostatei", "pielii", "plămânilor"], a: 0, e: "Poate duce la sterilitate."}
+- {id: "rm-1", at: final, sec: pubertate, t: tf, q: "Pubertatea apare la fete și la băieți exact la aceeași vârstă.", a: false, e: "La fete 9–14 ani, la băieți 11–16 ani."}
+- {id: "rm-2", at: final, sec: conceptie, t: match, q: "Potrivește termenul cu descrierea.", pairs: [["zigot", "celula-ou"], ["nidație", "fixarea în mucoasa uterină"], ["placentă", "schimburi mamă–făt"], ["lichid amniotic", "protejează de șocuri"]], e: "Etapele sarcinii."}
+- {id: "rm-3", at: final, sec: conceptie, t: tf, q: "Oxigenul și nutrimentele ajung la făt prin arterele ombilicale.", a: false, e: "Prin vena ombilicală; arterele duc CO₂ și reziduuri."}
+- {id: "rm-4", at: final, sec: conceptie, t: mcq, q: "Placenta este și:", o: ["glandă endocrină temporară", "parte a trompei", "organ al fătului", "mușchi"], a: 0, e: "Secretă hormoni sexuali feminini."}
+- {id: "rm-5", at: final, sec: contraceptie, t: tf, q: "Avortul este o metodă contraceptivă.", a: false, e: "Nu e; e o intervenție invazivă, cu riscuri."}
+- {id: "rm-6", at: final, sec: contraceptie, t: mcq, q: "Capacitatea de a spune „nu” când situația o cere se numește:", o: ["asertivitate", "ovulație", "incubație", "nidație"], a: 0, e: "Asertivitatea se câștigă prin exersare."}
+- {id: "rm-7", at: final, sec: igiena, t: match, q: "Potrivește infecția cu agentul patogen.", pairs: [["gonoreea", "Neisseria gonorrhoeae"], ["sifilisul", "Treponema pallidum"], ["candidoza", "Candida albicans"], ["SIDA", "virusul HIV"]], e: "Agenți din tabelul lecției."}
+- {id: "rm-8", at: final, sec: igiena, t: tf, q: "Persoana infectată poate transmite o I.T.S. și în perioada de incubație.", a: true, e: "De aceea se spune „infecție”."}

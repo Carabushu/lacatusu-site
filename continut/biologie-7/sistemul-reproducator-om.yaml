@@ -1,0 +1,147 @@
+slug: sistemul-reproducator-om
+titlu: "Sistemul reproducător la om"
+eticheta: "Biologie · Unitatea 6 · Lecția 3 din 6"
+intrebare: "Cum sunt făcute cele două celule, mai mici decât un punct, din care poate începe o viață?"
+intro: "Cunoști organele **sistemului reproducător masculin** și **feminin**: unde se produc **gameții**, ce **hormoni** apar și pe ce căi circulă."
+durata: cam 30 de minute
+descriere: "Sistemul reproducător la om, biologie clasa a VII-a: testicule, spermatozoizi, ovare, ovul, trompe uterine, uter, vagin, hormoni sexuali și ciclul ovarian."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un ovul rotund înconjurat de spermatozoizi cu coadă">
+  <circle cx="230" cy="190" r="86" fill="rgba(255,255,255,.28)" stroke="#fff" stroke-width="5"/>
+  <circle cx="230" cy="190" r="26" fill="#ffd166"/>
+  <g fill="#fff"><ellipse cx="96" cy="120" rx="16" ry="10" transform="rotate(30 96 120)"/><ellipse cx="90" cy="250" rx="16" ry="10" transform="rotate(-20 90 250)"/></g>
+  <g stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"><path d="M80 114 C60 100 40 110 24 96"/><path d="M76 255 C56 262 40 250 22 262"/></g>
+  <text x="188" y="316" fill="#fff" font-size="17" font-family="Georgia,serif">ovul</text>
+  <text x="50" y="62" fill="#fff" font-size="17" font-family="Georgia,serif">spermatozoizi</text>
+  </svg>
+desen_note:
+  "ovul": "Gametul feminin: celulă sferică, imobilă, de circa 120 de micrometri, produsă de ovar."
+  "spermatozoizi": "Gameții masculini: cap, gât și flagel; flagelul îi face mobili."
+ghiceste:
+  intrebare: "Care celulă e mai mare și nu se mișcă singură?"
+  variante: "a) spermatozoidul · b) ovulul · c) amândouă sunt la fel"
+  raspuns: |
+    **b)** **Ovulul** are circa **120 µm** și este **imobil**; **spermatozoidul** are cap, gât și **flagel** care îl face mobil, dar capul măsoară doar 5 µm.
+sectiuni:
+- id: masculin
+  titlu: "Sistemul reproducător masculin"
+  toc: Masculin
+  md: |
+    Are patru componente: **glandele sexuale** (**testiculele**), **căile reproducătoare** (canale spermatice și **uretra**), **glandele anexe** (inclusiv **prostata**) și **organele genitale externe** (**penis** și **scrot**).
+
+    **Testiculele** sunt două organe ovale, în afara abdomenului, înconjurate de **scrot**. Din **pubertate**, sub controlul **hipofizei**, produc **spermatozoizi** (funcția **exocrină**) și **hormoni sexuali masculini** (**testosteron**, funcția **endocrină**).
+
+    **Spermatozoidul** (gametul masculin) are **cap**, **gât** (cu mitocondrii) și **flagel**, care îi asigură mobilitatea. Capul are 5 µm, iar celula întreagă circa 60 µm. Se deplasează cu 1–3 mm/min și trăiește în căile feminine 24–72 de ore. Dacă sunt puțini sau puțin mobili, poate apărea **infertilitatea masculină**.
+
+    **Testosteronul** accelerează creșterea și determină **caracterele sexuale secundare**: umeri lați, bazin îngust, barbă și mustăți, voce mai groasă (acționează asupra corzilor vocale din laringe).
+
+    **Căile** sunt un sistem de canale care pornesc din testicule. **Uretra** e segment comun cu aparatul excretor: elimină și urina, și sperma. **Glandele anexe** produc lichidul spermatic, care **hrănește** spermatozoizii și le asigură mobilitatea; împreună formează **sperma**, eliminată prin **ejaculare**. **Prostata** se află sub vezica urinară, în jurul începutului uretrei.
+
+    [[lab organe]]
+
+    :::rezolvat Exemplu rezolvat: cât durează drumul?
+    **Cerința:** Un spermatozoid parcurge cel mult 3 mm pe minut. Care e timpul minim pentru 19 cm?
+    - Transformi: 19 cm = 190 mm.
+    - Timpul minim se obține la viteza maximă: 190 : 3 ≈ **63 de minute**.
+    :::
+
+    :::randul Rândul tău: 15 cm
+    Cât e timpul minim (în minute) pentru ca un spermatozoid să parcurgă 15 cm, la viteza maximă de 3 mm/min?
+    raspuns: 50 | min
+    indiciu: 15 cm = 150 mm; împarte la 3.
+    rezolvare: 150 : 3 = **50** de minute.
+    :::
+
+    [[mini]]
+- id: ovarele
+  titlu: "Ovarele și hormonii feminini"
+  toc: Ovarele
+  md: |
+    Sistemul feminin are: **glande sexuale** (**ovarele**), **căi reproducătoare** (**trompele uterine**, **uterul**, **vaginul**), **organe externe** (**vulva**) și **glande anexe** (**glandele mamare**).
+
+    **Ovarele** sunt două organe ovale în bazin. Înainte de pubertate au 2 cm și 3–4 g; la maturitate valorile se dublează. Din pubertate, sub controlul hipofizei, produc **ovule** și **hormoni sexuali feminini**.
+
+    **Ovulul** (gametul feminin) e sferic, are circa 120 µm și este **imobil**. De regulă, în fiecare lună un ovar produce **un singur ovul**, eliberat la **ovulație** și captat de **trompa uterină**. Trăiește 1–2 zile. Producerea ovulelor e funcția **exocrină** a ovarului, iar a hormonilor funcția **endocrină**.
+
+    :::cards
+    **Estrogenii** („hormonii feminității”): caracterele sexuale secundare (voce subțire, glande mamare, bazin larg, **menstruația**), dezvoltarea organelor genitale, **îngroșarea mucoasei uterine**.
+    **Progesteronul** („hormonul maternității”): continuă îngroșarea mucoasei și stimulează secreția de substanțe hrănitoare pentru embrion, ajutând la fixarea lui.
+    :::
+
+    **Ciclul ovarian** e activitatea lunară a ovarului: în medie **28 de zile**, cu **ovulația în ziua a 14-a**. Modificările mucoasei uterine formează **ciclul menstrual**. Ambele sunt **bioritmuri**.
+
+    :::sortare Cine produce ce?
+    nota: Gândește-te la glanda sexuală și la ce produce ea.
+    cutii: Spermatozoizi | Ovule | Testosteron | Estrogeni și progesteron
+    - gamet cu flagel | 1 | Spermatozoidul are cap, gât și flagel.
+    - gamet mobil, circa 60 µm | 1 | Spermatozoidul se deplasează singur.
+    - gamet imobil, circa 120 µm | 2 | Ovulul nu se mișcă singur.
+    - un singur gamet pe lună de regulă | 2 | Un ovar produce de regulă un ovul pe lună.
+    - umeri lați și barbă | 3 | Caractere sexuale secundare masculine.
+    - voce mai groasă | 3 | Testosteronul acționează asupra corzilor vocale.
+    - menstruație | 4 | Efect al hormonilor feminini asupra mucoasei uterine.
+    - glande mamare dezvoltate | 4 | Caracter sexual secundar feminin.
+    - hormonul maternității | 4 | Progesteronul.
+    :::
+
+    [[mini]]
+- id: caile
+  titlu: "Căile reproducătoare feminine"
+  toc: Căi feminine
+  md: |
+    **Trompele uterine** sunt canale de 7–12 cm între ovar și uter. Capătul dinspre ovar e dilatat și înconjoară ovarul. Captează ovulul și îl conduc spre uter; aici poate avea loc și **fecundația**. Mucoasa lor are numeroși **cili**, iar împreună cu mușchii netezi mișcă ovulul sau, după fecundație, zigotul și embrionul: „călătoria” durează **4–5 zile**.
+
+    **Uterul** e un organ **cavitar și muscular**, în bazin, în formă de pară, lung de 6–7 cm, cu vârful (**colul**) spre vagin. Are **mucoasă uterină** și, dedesubt, mușchi netezi. Găzduiește cele nouă luni de sarcină; în mucoasa lui se formează **placenta**, legată de embrion/făt prin **cordonul ombilical**.
+
+    **Vaginul** e ultima parte a căilor genitale: partea superioară se fixează pe colul uterin, iar cea inferioară se deschide la exterior. **Vulva** mărginește orificiul urinar și pe cel vaginal.
+
+    **Glandele mamare** sunt pe partea din față a toracelui și nu au legătură directă cu organele genitale. Laptele e, până la circa 6 luni, singura sursă de hrană și de **imunitate** a bebelușului. Nașterea puilor dezvoltați și hrănirea lor cu lapte includ specia umană în grupul **mamiferelor**.
+
+    :::ordine Drumul ovulului nefecundat
+    intrebare: Pune în ordine drumul unui ovul care nu a fost fecundat.
+    - Ovarul eliberează ovulul | Ovulația.
+    - Trompa uterină îl captează | Capătul dilatat înconjoară ovarul.
+    - Ovulul ajunge în uter | Prin mișcarea cililor și a mușchilor netezi.
+    - Este eliminat prin vagin | La exteriorul corpului.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Sistemul masculin: **testicule**, **uretra**, **prostata**, **penis** și **scrot**."
+- "Spermatozoidul are **cap**, **gât** și **flagel**; **testosteronul** dă caracterele sexuale secundare masculine."
+- "Sistemul feminin: **ovare**, **trompe uterine**, **uter** și **vagin**; vulva e organul extern."
+- "**Ovulul** e imobil (~120 µm); **estrogenii** și **progesteronul** pregătesc **mucoasa uterină**."
+- "**Ciclul ovarian** (28 de zile, **ovulația** în ziua a **14-a**) și ciclul menstrual sunt **bioritmuri**."
+greseli:
+- ["Ovulul se deplasează singur, ca spermatozoidul.", "Ovulul e imobil; e mișcat de cilii și mușchii trompei."]
+- ["Uretra masculină duce doar urina.", "Uretra e comună: elimină urina și sperma."]
+- ["Fecundația are loc în uter.", "De obicei fecundația are loc în trompa uterină; zigotul ajunge apoi în uter."]
+glosar:
+- [testicul, "glandă sexuală masculină, produce spermatozoizi și testosteron"]
+- [spermatozoid, "gamet masculin cu cap, gât și flagel"]
+- [ovar, "glandă sexuală feminină, produce ovule și hormoni"]
+- [ovul, "gamet feminin, sferic și imobil"]
+- [estrogeni, "hormoni sexuali feminini"]
+- [progesteron, "hormonul maternității"]
+- [trompă uterină, "canal între ovar și uter, unde poate avea loc fecundația"]
+- [uter, "organ muscular în care se dezvoltă sarcina"]
+- [ovulație, "eliberarea ovulului din ovar"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea VI, lecția „Sistemul reproducător la om” și aplicațiile."
+linkuri_subsol:
+- [alte-tipuri-reproducere.html, "Lecția anterioară: Alte tipuri de reproducere"]
+- [reproducerea-om.html, "Lecția următoare: Reproducerea la om"]
+intrebari:
+- {id: "sr-m1", at: masculin, sec: masculin, t: mcq, q: "Glanda anexă situată sub vezica urinară, în jurul începutului uretrei, e:", o: ["prostata", "scrotul", "testiculul", "uterul"], a: 0, e: "Prostata."}
+- {id: "sr-m2", at: masculin, sec: masculin, t: tf, q: "Uretra masculină elimină atât urina, cât și sperma.", a: true, e: "E un segment comun."}
+- {id: "sr-m3", at: ovarele, sec: ovarele, t: mcq, q: "Hormonul maternității este:", o: ["testosteronul", "progesteronul", "insulina", "tiroxina"], a: 1, e: "Progesteronul continuă îngroșarea mucoasei uterine."}
+- {id: "sr-m4", at: ovarele, sec: ovarele, t: tf, q: "Ovulația are loc, în medie, în ziua a 14-a a ciclului de 28 de zile.", a: true, e: "Așa spune manualul."}
+- {id: "sr-m5", at: caile, sec: caile, t: mcq, q: "Fecundația are loc, de obicei, în:", o: ["vagin", "trompa uterină", "ovar", "scrot"], a: 1, e: "Aici se întâlnește ovulul cu spermatozoidul."}
+- {id: "sr-m6", at: caile, sec: caile, t: mcq, q: "Placenta se formează în:", o: ["mucoasa uterină", "trompa uterină", "ovar", "vulvă"], a: 0, e: "În mucoasa uterină."}
+- {id: "sr-1", at: final, sec: masculin, t: match, q: "Potrivește organul cu rolul.", pairs: [["testicule", "produc spermatozoizi și hormoni"], ["scrot", "acoperă testiculele"], ["uretra", "segment comun cu sistemul excretor"], ["glande anexe", "lichidul spermatic hrănește spermatozoizii"]], e: "Aplicația din manual."}
+- {id: "sr-2", at: final, sec: masculin, t: tf, q: "Testosteronul determină apariția bărbii și îngroșarea vocii.", a: true, e: "Caractere sexuale secundare masculine."}
+- {id: "sr-3", at: final, sec: masculin, t: num, q: "Un spermatozoid parcurge 3 mm/min. Câți mm parcurge în 10 minute?", a: 30, e: "3 × 10 = 30."}
+- {id: "sr-4", at: final, sec: ovarele, t: mcq, q: "Care afirmație despre ovul e adevărată?", o: ["are flagel", "e imobil", "are 5 µm", "se produce în testicul"], a: 1, e: "Ovulul e imobil și are circa 120 µm."}
+- {id: "sr-5", at: final, sec: ovarele, t: tf, q: "Producerea ovulelor e funcția endocrină a ovarului.", a: false, e: "E funcția exocrină; funcția endocrină e secreția hormonilor."}
+- {id: "sr-6", at: final, sec: caile, t: match, q: "Potrivește organul feminin cu descrierea.", pairs: [["trompa uterină", "captează ovulul"], ["uterul", "găzduiește sarcina"], ["vaginul", "ultima parte a căilor genitale"], ["glandele mamare", "secretă lapte"]], e: "Descrieri din lecție."}
+- {id: "sr-7", at: final, sec: caile, t: tf, q: "Laptele matern poate fi, până la circa 6 luni, unica hrană și sursă de imunitate a copilului.", a: true, e: "Apoi se introduc treptat alte alimente."}
