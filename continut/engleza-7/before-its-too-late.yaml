@@ -1,0 +1,113 @@
+slug: before-its-too-late
+titlu: "Culture: Stop! Before it's too late"
+eticheta: "Limba engleză · Unitatea 8 · Lecția 11 din 12"
+intrebare: "Ce se pierde dacă dispar Amazonul, Himalaya, Galapagos sau Marea Barieră de Corali?"
+intro: "**Rubrica Culture**: *Stop! Before it's too late*: patru locuri amenințate, **Himalaya, Amazonul, Insulele Galapagos și Marea Barieră de Corali**. De ce contează, ce se întâmplă, cifrele din text, vocabular (*global warming, glaciers, peaks, fragile, threat, species, tribes, savannah*). Textul e scris de noi. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Stop! Before it's too late în engleză, clasa a VII-a: Himalaya, Amazonul, Galapagos, Marea Barieră de Corali, global warming, deforestation, cifre și vocabular de mediu."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: globul pământesc"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="130" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M120 140q40-30 60 10t-30 50-40 50M230 100q50 20 40 60t-40 40 10 70" fill="none" stroke="#f0a05a" stroke-width="12" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Care e cel mai mare pericol pentru Amazon?"
+  variante: "a) deforestarea · b) cutremurele · c) vulcanii"
+  raspuns: |
+    **a)** *Deforestation* = tăierea pădurilor, pentru terenuri agricole și lemn.
+sectiuni:
+- id: locuri
+  titlu: "Patru locuri în pericol"
+  toc: Locurile
+  md: |
+    Rezumat scris de noi, cu cifrele din manual:
+
+    **The Himalayas.** *They contain the world's tallest peaks, including Mount Everest, and the biggest number of glaciers after the poles. Rivers that start there give water to about a billion people in Asia. The biggest danger: **global warming**, which melts the glaciers, and deforestation. Animals in danger: the tiger, the rhino, the snow leopard.*
+
+    **The Amazon.** *The largest tropical rainforest. Home to 10% of the world's wildlife and about 400 tribes. Since 1950 more than 18% has been lost. If the situation continues, 65% could turn into savannah in 50 years.*
+
+    **The Galapagos Islands.** *About 1,000 km from Ecuador, with species that live nowhere else: the giant tortoise, the penguin, the sea lion. Charles Darwin studied wildlife there. Dangers: overfishing, pollution, tourism and animals from other places.*
+
+    **The Great Barrier Reef.** *Over 2,000 km long, home to about 1,500 types of fish, 400 types of coral, 215 of birds and six of turtle. About 14% of coral lost; scientists fear 70% more in 20 years.*
+
+    [[lab locuri]]
+
+    [[mini]]
+- id: vocabular
+  titlu: "Vocabular"
+  toc: Vocabular
+  md: |
+    :::cards
+    ***tribes*** = triburi
+    ***living organism*** = ființă vie
+    ***fear*** = a se teme
+    ***fragile*** = fragil
+    ***glaciers*** = ghețari
+    ***peaks*** = vârfuri
+    ***savannah*** = savană
+    ***threat*** = amenințare
+    ***global warming*** = încălzire globală
+    :::
+
+    :::rezolvat Exemplu rezolvat: ce se referă cifra?
+    *18* (în text, la Amazon)
+    - Caută *18* în text.
+    - Răspuns: ***Since 1950 we have lost more than 18% of the Amazon rainforest.***
+    :::
+
+    :::randul Rândul tău: cifra
+    *The Great Barrier Reef is over ___ km long.* (cifra din text)
+    raspuns: 2000
+    indiciu: Peste două mii.
+    rezolvare: ***2,000***
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "Ce știm azi"
+  toc: Testul
+  md: |
+    :::test
+    La test scrii cifrele din text: ~1 000 000 000 de oameni primesc apă din râurile din Himalaya; 18% din Amazon pierdut din 1950; 2 000 km (Marea Barieră); 400 de triburi; 1 000 km (Galapagos–Ecuador); 400 de tipuri de corali.
+    ---
+    Unele detalii din text sunt simplificate: de exemplu, fluviul Yangtze izvorăște din platoul Tibetului, nu strict din Himalaya, iar „singurul organism vizibil din spațiu” e o afirmație des repetată (reciful e vizibil din orbită, dar condițiile contează). Marea Barieră are peste 2 300 km.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Himalaya**: vârfuri, ghețari; pericol: **global warming**, deforestare."
+- "**Amazon**: cea mai mare pădure tropicală; pericol: **deforestation**."
+- "**Galapagos**: specii unice; Darwin; pericole: pescuit excesiv, poluare, turism."
+- "**Great Barrier Reef**: peste 2 000 km; pericole: poluare și pescuit excesiv."
+- "Cuvinte: **tribes, fragile, threat, glaciers, peaks, savannah**."
+greseli:
+- ["The Himalayas is in Africa.", "The Himalayas are in **Asia**."]
+- ["deforestation = a planta pomi", "**deforestation** = tăierea pădurilor"]
+glosar:
+- ["glacier", "ghețar"]
+- ["peak", "vârf"]
+- ["tribe", "trib"]
+- ["fragile", "fragil"]
+- ["threat", "amenințare"]
+- ["savannah", "savană"]
+- ["global warming", "încălzire globală"]
+- ["deforestation", "tăierea pădurilor"]
+- ["coral", "coral"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 8. Exemplele și textele sunt scrise de noi."
+- "[Wikipedia: Great Barrier Reef](https://en.wikipedia.org/wiki/Great_Barrier_Reef): peste 2 300 km; 400 de specii de corali; 1 500 de specii de pești; 215 de păsări; 6 de țestoase."
+linkuri_subsol:
+- [energy-verbs.html, "Lecția anterioară: Vocabulary: Verbs to talk about energy"]
+- [river-article.html, "Lecția următoare: Writing: An article for the school magazine"]
+intrebari:
+- {id: "e8k-m1", at: locuri, sec: locuri, t: mcq, q: "Unde sunt Himalaya?", o: ["în Asia", "în Africa", "în Europa", "în America"], a: 0, e: "Asia."}
+- {id: "e8k-m2", at: locuri, sec: locuri, t: mcq, q: "Care e cea mai mare pădure tropicală?", o: ["Amazonul", "Himalaya", "Galapagos", "Sahara"], a: 0, e: "Amazon."}
+- {id: "e8k-m3", at: vocabular, sec: vocabular, t: mcq, q: "„Fragile” înseamnă…", o: ["fragil", "puternic", "mare", "vechi"], a: 0, e: "Fragile."}
+- {id: "e8k-m4", at: vocabular, sec: vocabular, t: mcq, q: "„Glaciers” înseamnă…", o: ["ghețari", "pășuni", "păduri", "dealuri"], a: 0, e: "Glaciers."}
+- {id: "e8k-m5", at: test, sec: test, t: mcq, q: "Cât a pierdut Amazonul din 1950?", o: ["peste 18%", "peste 1%", "peste 80%", "nimic"], a: 0, e: "18%."}
+- {id: "e8k-m6", at: test, sec: test, t: mcq, q: "Cine a studiat animalele în Galapagos?", o: ["Charles Darwin", "Marie Curie", "Newton", "Edison"], a: 0, e: "Darwin."}
+- {id: "e8k-1", at: final, sec: vocabular, t: match, q: "Potrivește.", pairs: [["tribes", "triburi"], ["threat", "amenințare"], ["fear", "a se teme"], ["peaks", "vârfuri"]], e: "Cuvinte."}
+- {id: "e8k-2", at: final, sec: locuri, t: tf, q: "Marea Barieră de Corali e în Brazilia.", a: false, e: "În Australia."}
+- {id: "e8k-3", at: final, sec: locuri, t: mcq, q: "Care animal e din Galapagos?", o: ["broasca țestoasă uriașă", "tigrul", "jaguarul", "leopardul zăpezilor"], a: 0, e: "Giant tortoise."}
+- {id: "e8k-4", at: final, sec: locuri, t: mcq, q: "Ce amenință Himalaya?", o: ["global warming", "cutremurele", "lipsa de apă", "vânătorii"], a: 0, e: "Warming."}
+- {id: "e8k-5", at: final, sec: test, t: mcq, q: "Marea Barieră de Corali e lungă de peste…", o: ["2 000 km", "20 km", "200 km", "200 000 km"], a: 0, e: "Over 2,000 km."}
+- {id: "e8k-6", at: final, sec: test, t: tf, q: "Amazonul adăpostește 10% din fauna lumii.", a: true, e: "10% of the world's wildlife."}
+- {id: "e8k-7", at: final, sec: vocabular, t: mcq, q: "„Deforestation” înseamnă…", o: ["tăierea pădurilor", "plantarea copacilor", "ploaia", "incendiile"], a: 0, e: "Deforestation."}
+- {id: "e8k-8", at: final, sec: locuri, t: mcq, q: "Galapagos sunt la aproximativ… de Ecuador.", o: ["1 000 km", "10 km", "100 km", "10 000 km"], a: 0, e: "1,000 km."}

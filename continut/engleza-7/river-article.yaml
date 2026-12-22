@@ -1,0 +1,110 @@
+slug: river-article
+titlu: "Writing: An article for the school magazine"
+eticheta: "Limba engleză · Unitatea 8 · Lecția 12 din 12"
+intrebare: "Cum scrii un articol pentru revista școlii despre un râu poluat?"
+intro: "**Writing: An article for the school magazine**: structura (titlu, introducere, descrierea problemei, consecințe, sugestii, speranță), expresii pentru consecințe (*unless, might, if…*) și sugestii (*should, we need*). Model scris de noi și plan de scris. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "An article for the school magazine în engleză, clasa a VII-a: structura unui articol despre mediu, unless, might, should, model despre un râu poluat și plan de scris."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un creion"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M110 300l20-70 150-150 50 50-150 150z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M130 230l50 50M260 100l50 50" stroke="#f0a05a" stroke-width="10"/></svg>
+ghiceste:
+  intrebare: "Ce NU lipsește dintr-un articol bun despre mediu?"
+  variante: "a) problema și soluțiile · b) doar glume · c) doar cifre"
+  raspuns: |
+    **a)** Un articol bun descrie **problema**, **consecințele** și ce **ar trebui să facă oamenii**.
+sectiuni:
+- id: model
+  titlu: "Un model"
+  toc: Model
+  md: |
+    Articol scris de noi:
+
+    :::box The sad story of a once beautiful river
+    *The Marlow River was once so beautiful that people wrote poems about it. And now? The situation is alarming. There are lots of factories along the river and the water is badly polluted. There are hardly any fish left, and it smells terrible. The situation will be even worse in a few years unless the factories stop polluting. I think the council should do something about it. We need stricter laws to protect our river. The riverbanks are covered in litter, so we should all help to clean them. If we all do something, we might once again be able to enjoy the beauty of the river. Let's hope it's not too late.*
+    :::
+
+    [[lab articol]]
+
+    [[mini]]
+- id: structura
+  titlu: "Structura"
+  toc: Structura
+  md: |
+    :::ordine Paragrafele articolului
+    limba: en
+    intrebare: Aranjează părțile articolului.
+    - Introduction: the river was beautiful | Introducerea atrage atenția.
+    - Problem: factories, polluted water, litter | Descrie problema.
+    - Consequences: no fish, worse situation | Ce se va întâmpla.
+    - Suggestions: stricter laws, clean the banks | Ce ar trebui făcut.
+    - Hope: we might enjoy the river again | Speranța finală.
+    :::
+
+    :::rezolvat Exemplu rezolvat: consecință sau sugestie?
+    *The situation will be even worse unless factories stop polluting.*
+    - Spune ce se va întâmpla → **consecință / predicție**.
+    - Răspuns: ***a possible consequence***.
+    :::
+
+    :::randul Rândul tău: sugestie
+    *We need ___ laws to protect our river.* (mai stricte)
+    raspuns: stricter
+    indiciu: Comparativ al lui *strict*.
+    rezolvare: ***stricter***
+    :::
+
+    [[mini]]
+- id: plan
+  titlu: "Planul tău"
+  toc: Planul
+  md: |
+    1. **Alege** o problemă (poluarea unui râu, gunoi în parc, aer poluat).
+    2. **Notează**: situația acum, consecințe posibile (*might*), ce ar trebui făcut (*should*).
+    3. **Scrie**: titlu, introducere, probleme, sugestii, speranță.
+    4. **Verifică**: *unless / if + prezent*, *might / will*, *should + verb*.
+
+    Expresii: *Let's hope it's not too late. It seems that… Newspapers have recently reported… I really think…*
+
+    :::ro Din România
+    Poți scrie despre un râu din orașul tău: *The river in my town is polluted. We should stop throwing litter.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Articol: **titlu, introducere, probleme, consecințe, sugestii, speranță**."
+- "**Unless** + prezent pentru consecințe: *unless factories stop polluting*."
+- "**Might** = posibil; **should** = sugestie."
+- "Folosește **stricter laws**, **litter**, **polluted**."
+- "Încheie cu **Let's hope it's not too late.**"
+greseli:
+- ["Unless factories won't stop…", "Unless factories **stop**…"]
+- ["We should to clean.", "We should **clean**."]
+glosar:
+- ["litter", "gunoaie"]
+- ["polluted", "poluat"]
+- ["alarming", "alarmant"]
+- ["stricter laws", "legi mai stricte"]
+- ["riverbank", "malul râului"]
+- ["We should clean the banks", "Ar trebui să curățăm malurile."]
+- ["Unless factories stop, it will be worse", "Dacă fabricile nu încetează, va fi mai rău."]
+- ["Let's hope it's not too late", "Să sperăm că nu e prea târziu."]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 8. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [before-its-too-late.html, "Lecția anterioară: Culture: Stop! Before it's too late"]
+- [making-a-difference.html, "Lecția următoare: Recapitulare: Making a difference"]
+intrebari:
+- {id: "e8l-m1", at: model, sec: model, t: mcq, q: "Articolul prezintă…", o: ["un râu poluat", "un oraș", "un meci", "o petrecere"], a: 0, e: "River."}
+- {id: "e8l-m2", at: model, sec: model, t: mcq, q: "„Stricter laws” înseamnă…", o: ["legi mai stricte", "legi vechi", "legi noi", "fără legi"], a: 0, e: "Stricter."}
+- {id: "e8l-m3", at: structura, sec: structura, t: mcq, q: "Care paragraf spune speranța?", o: ["ultimul", "primul", "al doilea", "niciunul"], a: 0, e: "Last."}
+- {id: "e8l-m4", at: structura, sec: structura, t: mcq, q: "„Unless factories stop polluting” indică…", o: ["o consecință posibilă", "o glumă", "o întrebare", "un salut"], a: 0, e: "Consequence."}
+- {id: "e8l-m5", at: plan, sec: plan, t: mcq, q: "Prima etapă a planului:", o: ["alegi problema", "scrii concluzia", "ștergi textul", "citești"], a: 0, e: "Alegi."}
+- {id: "e8l-m6", at: plan, sec: plan, t: mcq, q: "„Let's hope it's not too late.” exprimă…", o: ["speranță", "furie", "plictis", "glumă"], a: 0, e: "Hope."}
+- {id: "e8l-1", at: final, sec: model, t: match, q: "Potrivește.", pairs: [["litter", "gunoaie"], ["polluted", "poluat"], ["alarming", "alarmant"], ["situation", "situație"]], e: "Cuvinte."}
+- {id: "e8l-2", at: final, sec: model, t: tf, q: "În model, sugestia este să se facă legi mai stricte.", a: true, e: "Da."}
+- {id: "e8l-3", at: final, sec: structura, t: mcq, q: "Care e sugestie?", o: ["We should clean the banks.", "The river was beautiful.", "There are hardly any fish.", "Newspapers have reported."], a: 0, e: "Should."}
+- {id: "e8l-4", at: final, sec: structura, t: mcq, q: "Care e consecință?", o: ["All the fish may be dead.", "We need laws.", "Let's hope.", "Hello."], a: 0, e: "May."}
+- {id: "e8l-5", at: final, sec: plan, t: mcq, q: "„Hardly any” înseamnă…", o: ["aproape deloc", "mulți", "toți", "niciunul în plus"], a: 0, e: "Hardly any."}
+- {id: "e8l-6", at: final, sec: plan, t: tf, q: "Verifici timpurile la final.", a: true, e: "Da."}
+- {id: "e8l-7", at: final, sec: model, t: mcq, q: "„Alarming” înseamnă…", o: ["alarmant", "plăcut", "vechi", "nou"], a: 0, e: "Alarming."}
+- {id: "e8l-8", at: final, sec: model, t: mcq, q: "„It seems that” înseamnă…", o: ["se pare că", "sigur că", "niciodată", "mereu"], a: 0, e: "Seems."}

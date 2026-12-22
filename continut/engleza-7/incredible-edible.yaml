@@ -1,0 +1,108 @@
+slug: incredible-edible
+titlu: "Listening: Incredible Edible"
+eticheta: "Limba engleză · Unitatea 8 · Lecția 5 din 12"
+intrebare: "Ce ai spune despre un oraș care plantează legume pe străzi, pentru oricine?"
+intro: "**Listening**: povestea unui oraș real, **Todmorden** din Anglia, unde oamenii cultivă legume în spații publice, proiectul *Incredible Edible*. Textul e scris de noi (fără înregistrare); învățăm cuvinte noi (*carrot, radish, vegetables, council, neighbourhood*) și răspundem la întrebări ca la test. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Incredible Edible în engleză, clasa a VII-a: orașul Todmorden care cultivă legume pe străzi, vocabular despre legume și comunitate, exerciții de înțelegere."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un bec"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 60a90 90 0 0 1 50 165v40h-100v-40A90 90 0 0 1 200 60z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M160 290h80M170 320h60" stroke="#b4530a" stroke-width="12" stroke-linecap="round"/><path d="M200 140v60" stroke="#f0a05a" stroke-width="12" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Cine poate culege legumele din proiect?"
+  variante: "a) doar cei care le plantează · b) oricine, e gratuit pentru toți · c) doar restaurantele"
+  raspuns: |
+    **b)** Ideea proiectului: legume pe teren public, pe care oricine le poate lua.
+sectiuni:
+- id: povestea
+  titlu: "Povestea orașului"
+  toc: Povestea
+  md: |
+    Textul e scris de noi pe baza informațiilor despre proiectul real.
+
+    *Todmorden is a small town in the north of England. In 2008 a group of local people started a project called **Incredible Edible**. They plant vegetables and herbs in public places: next to the police station, in car parks and on roundabouts. Everyone can pick the vegetables, and they are free. The idea is simple: if we grow food together, we also build a community. Other towns in many countries have copied the idea.*
+
+    :::cards
+    ***carrot*** = morcov
+    ***radish*** = ridiche
+    ***vegetables*** = legume
+    ***herbs*** = ierburi aromatice
+    ***community*** = comunitate
+    ***council*** = primărie
+    ***neighbourhood*** = cartier
+    :::
+
+    [[lab todmorden]]
+
+    [[mini]]
+- id: intrebari
+  titlu: "Întrebări ca la test"
+  toc: Întrebări
+  md: |
+    :::rezolvat Exemplu rezolvat: ce e proiectul?
+    *What's the project 'Incredible Edible' all about?*
+    - Caută ideea: legume pe teren public, culese de oricine.
+    - Răspuns: ***It is about growing vegetables in public places so that everyone can pick them.***
+    :::
+
+    :::randul Rândul tău: unde?
+    *They plant vegetables on a ___.* (un sens giratoriu)
+    raspuns: roundabout
+    indiciu: Un cuvânt care începe cu *r* și arată un sens giratoriu.
+    rezolvare: ***roundabout***
+    :::
+
+    Alte întrebări: *Who takes part?* (local people, în text) *Who had the idea?* (un grup de localnici) *How did people react?* (mulți au copiat ideea).
+
+    [[mini]]
+- id: tu
+  titlu: "Și la tine?"
+  toc: Tu
+  md: |
+    Manualul întreabă: *Do you think the experiment will last? Why or why not? Would you like to see a similar experiment in your town?* Răspunde cu *I think… because…* și first conditional: *If everybody helps, it will work.*
+
+    :::test
+    Expresii utile: *Would you like to see…? – Yes, I would. It's a great way to… – I think it might not last unless people look after the plants.*
+    ---
+    Proiectul **Incredible Edible** există cu adevărat: a început în Todmorden (West Yorkshire, Marea Britanie) în 2008 și a fost copiat în multe țări.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Incredible Edible** = legume plantate în spații publice, culese de oricine."
+- "**Todmorden** este un oraș din nordul Angliei (Marea Britanie)."
+- "**carrot, radish, vegetables, herbs, community**."
+- "**If everybody helps, it will work.**"
+- "Răspunsuri cu **I think… because…**"
+greseli:
+- ["The vegetables are for sale.", "They are **free**."]
+- ["carots", "**carrots**"]
+glosar:
+- ["carrot", "morcov"]
+- ["radish", "ridiche"]
+- ["vegetables", "legume"]
+- ["herbs", "ierburi aromatice"]
+- ["community", "comunitate"]
+- ["council", "primărie"]
+- ["roundabout", "sens giratoriu"]
+- ["neighbourhood", "cartier"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 8. Exemplele și textele sunt scrise de noi."
+- "[Wikipedia: Incredible Edible](https://en.wikipedia.org/wiki/Incredible_Edible): Todmorden, West Yorkshire; proiect pornit în 2008 de Pamela Warhurst și Mary Clear."
+linkuri_subsol:
+- [the-environment.html, "Lecția anterioară: Vocabulary: The environment"]
+- [surprise-enthusiasm.html, "Lecția următoare: Functions: Surprise and enthusiasm"]
+intrebari:
+- {id: "e8e-m1", at: povestea, sec: povestea, t: mcq, q: "„Radish” este…", o: ["ridiche", "morcov", "roșie", "ceapă"], a: 0, e: "Radish."}
+- {id: "e8e-m2", at: povestea, sec: povestea, t: mcq, q: "Unde e Todmorden?", o: ["în nordul Angliei", "în Franța", "în SUA", "în Romania"], a: 0, e: "North of England."}
+- {id: "e8e-m3", at: intrebari, sec: intrebari, t: mcq, q: "Despre ce e proiectul?", o: ["legume în spații publice", "mașini", "muzică", "fotbal"], a: 0, e: "Vegetables."}
+- {id: "e8e-m4", at: intrebari, sec: intrebari, t: mcq, q: "Cine poate lua legumele?", o: ["oricine", "doar copiii", "doar poliția", "nimeni"], a: 0, e: "Everyone."}
+- {id: "e8e-m5", at: tu, sec: tu, t: mcq, q: "Completează: „If everybody helps, it ___ work.”", o: ["will", "would", "is", "does"], a: 0, e: "First conditional."}
+- {id: "e8e-m6", at: tu, sec: tu, t: mcq, q: "„Council” înseamnă…", o: ["primărie", "școală", "spital", "magazin"], a: 0, e: "Council."}
+- {id: "e8e-1", at: final, sec: povestea, t: match, q: "Potrivește.", pairs: [["carrot", "morcov"], ["vegetables", "legume"], ["community", "comunitate"], ["neighbourhood", "cartier"]], e: "Cuvinte."}
+- {id: "e8e-2", at: final, sec: povestea, t: tf, q: "Legumele din proiect sunt vândute scump.", a: false, e: "Gratuite."}
+- {id: "e8e-3", at: final, sec: povestea, t: mcq, q: "„Herbs” înseamnă…", o: ["ierburi aromatice", "flori", "pomi", "copaci"], a: 0, e: "Herbs."}
+- {id: "e8e-4", at: final, sec: intrebari, t: mcq, q: "Unde se plantează legumele?", o: ["în locuri publice", "doar acasă", "doar în sere", "pe lună"], a: 0, e: "Public places."}
+- {id: "e8e-5", at: final, sec: intrebari, t: mcq, q: "În ce an a început proiectul?", o: ["2008", "1900", "2020", "1990"], a: 0, e: "2008."}
+- {id: "e8e-6", at: final, sec: tu, t: tf, q: "Proiectul a fost copiat și în alte țări.", a: true, e: "Da."}
+- {id: "e8e-7", at: final, sec: tu, t: mcq, q: "„Would you like to see a similar experiment?” cere…", o: ["părerea ta", "banii tăi", "ajutor", "o rețetă"], a: 0, e: "Părere."}
+- {id: "e8e-8", at: final, sec: povestea, t: mcq, q: "„Roundabout” înseamnă…", o: ["sens giratoriu", "pod", "stradă", "semafor"], a: 0, e: "Roundabout."}
