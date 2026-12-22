@@ -1,0 +1,66 @@
+# Banca testelor recapitulative pentru Chimie 7, Unitatea 2. Model: continut/MODEL-teste.yaml
+# Id-urile (prefix rc2-, unic în tot site-ul) nu se schimbă niciodată. Întrebările urmează testul de evaluare al unității din manual și exercițiile lecțiilor, rescrise, cu numere noi la calcule.
+unitate: 2
+timp: 30
+nr_teste: 10
+intrebari:
+- {"id": "rc2-a01", "t": "mcq", "lectie": "aerul", "sec": "compozitie", "q": "Gazul majoritar din aer este:", "o": ["oxigenul", "azotul", "argonul", "dioxidul de carbon"], "a": 1, "e": "Azotul, aprox. 78%."}
+- {"id": "rc2-a02", "t": "mcq", "lectie": "aerul", "sec": "compozitie", "q": "Gazul care întreține arderea este:", "o": ["azotul", "oxigenul", "argonul", "hidrogenul"], "a": 1, "e": "Oxigenul."}
+- {"id": "rc2-a03", "t": "mcq", "lectie": "aerul", "sec": "compozitie", "q": "Aerul este:", "o": ["substanță pură", "amestec omogen", "amestec eterogen", "corp"], "a": 1, "e": "Compoziție uniformă."}
+- {"id": "rc2-a04", "t": "mcq", "lectie": "aerul", "sec": "compozitie", "q": "Lumânarea sub cilindru se stinge pentru că:", "o": ["s-a consumat oxigenul", "s-a consumat azotul", "a intrat apă", "e prea cald"], "a": 0, "e": "Arderea consumă oxigenul."}
+- {"id": "rc2-a05", "t": "mcq", "lectie": "aerul", "sec": "poluare", "q": "Sursă naturală de poluare este:", "o": ["eșapamentul", "erupția unui vulcan", "îngrășămintele", "pulberea de ciment"], "a": 1, "e": "Vulcanii emit gaze și cenușă."}
+- {"id": "rc2-a06", "t": "mcq", "lectie": "aerul", "sec": "poluare", "q": "Eliminarea în aer a substanțelor dăunătoare se numește:", "o": ["ardere", "fotosinteză", "poluare", "dizolvare"], "a": 2, "e": "Poluare."}
+- {"id": "rc2-a07", "t": "mcq", "lectie": "solul", "sec": "compozitie", "q": "Solul este un amestec:", "o": ["omogen", "eterogen", "pur", "gazos"], "a": 1, "e": "Compoziție neuniformă."}
+- {"id": "rc2-a08", "t": "mcq", "lectie": "solul", "sec": "compozitie", "q": "Componenta cea mai valoroasă a solului este:", "o": ["calcarul", "humusul", "nisipul", "aerul"], "a": 1, "e": "Humusul."}
+- {"id": "rc2-a09", "t": "mcq", "lectie": "solul", "sec": "compozitie", "q": "Care este substanță minerală din sol?", "o": ["humusul", "cuarțul", "apa", "dioxidul de carbon"], "a": 1, "e": "Cuarțul."}
+- {"id": "rc2-a10", "t": "mcq", "lectie": "solul", "sec": "compozitie", "q": "Faza solidă a solului conține:", "o": ["aer și dioxid de carbon", "substanțe minerale și humus", "săruri dizolvate și gaze", "numai apă"], "a": 1, "e": "Minerale și humus."}
+- {"id": "rc2-a11", "t": "mcq", "lectie": "apa", "sec": "natura", "q": "Hidrosfera este învelișul de:", "o": ["aer", "apă", "roci", "organisme"], "a": 1, "e": "Apă."}
+- {"id": "rc2-a12", "t": "mcq", "lectie": "apa", "sec": "natura", "q": "Cea mai mare parte a apei dulci se află în:", "o": ["râuri", "lacuri", "ghețari", "atmosferă"], "a": 2, "e": "Aproximativ 70%."}
+- {"id": "rc2-a13", "t": "mcq", "lectie": "apa", "sec": "potabila", "q": "Apa distilată:", "o": ["conduce curentul", "fierbe la 100 °C", "are gust sărat", "e amestec"], "a": 1, "e": "Fierbe la 100 °C."}
+- {"id": "rc2-a14", "t": "mcq", "lectie": "apa", "sec": "potabila", "q": "O proprietate a apei potabile este:", "o": ["miros puternic", "transparentă și inodoră", "conținut de bacterii", "culoare galbenă"], "a": 1, "e": "Transparentă, inodoră, fără microorganisme."}
+- {"id": "rc2-a15", "t": "mcq", "lectie": "apa", "sec": "organism", "q": "Organismul uman conține aproximativ:", "o": ["20% apă", "50% apă", "70% apă", "95% apă"], "a": 2, "e": "Aprox. 70%."}
+- {"id": "rc2-a16", "t": "mcq", "lectie": "solutiile", "sec": "solutii", "q": "Dizolvatul se mai numește:", "o": ["solvent", "solvat", "soluție", "filtrat"], "a": 1, "e": "Solvat."}
+- {"id": "rc2-a17", "t": "mcq", "lectie": "solutiile", "sec": "solutii", "q": "Iodul se dizolvă în:", "o": ["apă", "alcool etilic", "aer", "nisip"], "a": 1, "e": "Tinctura de iod."}
+- {"id": "rc2-a18", "t": "mcq", "lectie": "solutiile", "sec": "solutii", "q": "Dizolvarea este fenomen:", "o": ["chimic", "fizic", "nuclear", "biologic"], "a": 1, "e": "Fizic."}
+- {"id": "rc2-a19", "t": "mcq", "lectie": "solutiile", "sec": "factori", "q": "Zahărul se dizolvă mai repede în:", "o": ["apă rece, cub", "apă caldă, pudră, agitat", "apă rece, nemișcat", "nu depinde"], "a": 1, "e": "Mărunțire, căldură, agitare."}
+- {"id": "rc2-a20", "t": "mcq", "lectie": "concentratia", "sec": "tipuri", "q": "Soluția cu masa maximă de dizolvat este:", "o": ["diluată", "nesaturată", "saturată", "apoasă"], "a": 2, "e": "Saturată."}
+- {"id": "rc2-a21", "t": "mcq", "lectie": "concentratia", "sec": "tipuri", "q": "Ca să diluezi o soluție:", "o": ["adaugi solvent", "adaugi solvat", "evaporezi apa", "o încălzești"], "a": 0, "e": "Adaugi solvent."}
+- {"id": "rc2-a22", "t": "mcq", "lectie": "concentratia", "sec": "procent", "q": "Masa soluției este:", "o": ["md − m(apă)", "md + m(apă)", "md · m(apă)", "m(apă) / md"], "a": 1, "e": "ms = md + m(apă)."}
+- {"id": "rc2-a23", "t": "mcq", "lectie": "concentratia", "sec": "procent", "q": "Formula concentrației procentuale masice este:", "o": ["c = md / ms · 100", "c = ms / md · 100", "c = md · ms", "c = md − ms"], "a": 0, "e": "c = md / ms · 100."}
+- {"id": "rc2-b01", "t": "tf", "lectie": "aerul", "sec": "compozitie", "q": "Aerul conține aproximativ 21% oxigen.", "a": true, "e": "Aproape o cincime."}
+- {"id": "rc2-b02", "t": "tf", "lectie": "aerul", "sec": "compozitie", "q": "Azotul întreține arderea.", "a": false, "e": "Corect: azotul nu arde și nu întreține arderea."}
+- {"id": "rc2-b03", "t": "tf", "lectie": "aerul", "sec": "poluare", "q": "Gazele de eșapament sunt o sursă artificială de poluare.", "a": true, "e": "Transporturi."}
+- {"id": "rc2-b04", "t": "tf", "lectie": "solul", "sec": "compozitie", "q": "Solul conține substanțe solide, lichide și gazoase.", "a": true, "e": "Minerale, apă, aer."}
+- {"id": "rc2-b05", "t": "tf", "lectie": "solul", "sec": "compozitie", "q": "Humusul este o substanță anorganică.", "a": false, "e": "Corect: humusul e organic."}
+- {"id": "rc2-b06", "t": "tf", "lectie": "solul", "sec": "compozitie", "q": "Solul este un amestec omogen.", "a": false, "e": "Corect: este amestec eterogen."}
+- {"id": "rc2-b07", "t": "tf", "lectie": "apa", "sec": "natura", "q": "Apele naturale sunt substanțe pure.", "a": false, "e": "Corect: sunt amestecuri."}
+- {"id": "rc2-b08", "t": "tf", "lectie": "apa", "sec": "potabila", "q": "Apa distilată conduce curentul electric.", "a": false, "e": "Corect: nu conduce curentul electric."}
+- {"id": "rc2-b09", "t": "tf", "lectie": "apa", "sec": "organism", "q": "Apa menține temperatura constantă a organismului.", "a": true, "e": "Unul dintre rolurile apei."}
+- {"id": "rc2-b10", "t": "tf", "lectie": "apa", "sec": "natura", "q": "Apa acumulează greu căldura și o cedează treptat.", "a": true, "e": "De aceea climatele maritime sunt blânde."}
+- {"id": "rc2-b11", "t": "tf", "lectie": "solutiile", "sec": "solutii", "q": "Soluția este un amestec omogen.", "a": true, "e": "Definiție."}
+- {"id": "rc2-b12", "t": "tf", "lectie": "solutiile", "sec": "solutii", "q": "În saramură, solventul este sarea.", "a": false, "e": "Corect: solventul este apa; sarea e solvatul."}
+- {"id": "rc2-b13", "t": "tf", "lectie": "solutiile", "sec": "factori", "q": "Agitarea grăbește dizolvarea.", "a": true, "e": "Particulele se mișcă mai repede."}
+- {"id": "rc2-b14", "t": "tf", "lectie": "concentratia", "sec": "tipuri", "q": "Soluția concentrată conține puțină substanță dizolvată.", "a": false, "e": "Corect: conține o cantitate mare de substanță dizolvată."}
+- {"id": "rc2-b15", "t": "tf", "lectie": "concentratia", "sec": "procent", "q": "La evaporarea apei dintr-o soluție, masa dizolvatului rămâne aceeași.", "a": true, "e": "Scade doar masa soluției."}
+- {"id": "rc2-b16", "t": "tf", "lectie": "concentratia", "sec": "procent", "q": "La diluarea cu apă, concentrația scade.", "a": true, "e": "Crește masa soluției, md rămâne."}
+- {"id": "rc2-c01", "t": "fill", "lectie": "aerul", "sec": "compozitie", "q": "Aerul conține ___ azot și 21% oxigen și este un amestec ___.", "a": ["78%", "omogen"], "o": ["78%", "50%", "omogen", "eterogen"], "e": "Azot 78%."}
+- {"id": "rc2-c02", "t": "fill", "lectie": "solul", "sec": "compozitie", "q": "Solul este un amestec ___, iar componenta cea mai valoroasă este ___.", "a": ["eterogen", "humusul"], "o": ["eterogen", "omogen", "humusul", "calcarul"], "e": "Eterogen; humus."}
+- {"id": "rc2-c03", "t": "fill", "lectie": "apa", "sec": "potabila", "q": "Apa ___ nu conduce curentul electric și fierbe la ___ °C.", "a": ["distilată", "100"], "o": ["distilată", "potabilă", "100", "90"], "e": "Apa distilată."}
+- {"id": "rc2-c04", "t": "fill", "lectie": "solutiile", "sec": "solutii", "q": "Într-o soluție, substanța care se dizolvă este ___, iar cea în care se dizolvă este ___.", "a": ["solvatul", "solventul"], "o": ["solvatul", "solventul", "filtratul", "distilatul"], "e": "Solvat/solvent."}
+- {"id": "rc2-c05", "t": "fill", "lectie": "solutiile", "sec": "factori", "q": "Dizolvarea e grăbită de ___, de temperatura mai ___ și de agitare.", "a": ["mărunțire", "mare"], "o": ["mărunțire", "culoare", "mare", "mică"], "e": "Factorii dizolvării."}
+- {"id": "rc2-c06", "t": "fill", "lectie": "concentratia", "sec": "tipuri", "q": "O soluție ___ conține masa maximă de dizolvat, iar una ___ mai poate dizolva substanță.", "a": ["saturată", "nesaturată"], "o": ["saturată", "nesaturată", "diluată", "apoasă"], "e": "Saturare."}
+- {"id": "rc2-c07", "t": "fill", "lectie": "concentratia", "sec": "procent", "q": "Masa soluției este ms = md + masa de ___, iar concentrația c = md / ___ · 100.", "a": ["apă", "ms"], "o": ["apă", "aer", "ms", "md"], "e": "Formule."}
+- {"id": "rc2-d01", "t": "match", "lectie": "aerul", "sec": "compozitie", "q": "Asociază gazul cu proprietatea.", "pairs": [["azot", "nu arde și nu întreține arderea"], ["oxigen", "întreține arderea"], ["dioxid de carbon", "consumat de plante la fotosinteză"]], "e": "Gazele din aer."}
+- {"id": "rc2-d02", "t": "match", "lectie": "aerul", "sec": "poluare", "q": "Asociază sursa cu tipul.", "pairs": [["erupția vulcanică", "sursă naturală"], ["gazele de eșapament", "transporturi"], ["insecticidele", "agricultură"], ["pulberea de ciment", "industrie"]], "e": "Surse de poluare."}
+- {"id": "rc2-d03", "t": "match", "lectie": "solul", "sec": "compozitie", "q": "Asociază componenta solului cu starea.", "pairs": [["substanțe minerale", "solidă"], ["soluții din sol", "lichidă"], ["aer din sol", "gazoasă"]], "e": "Starea componentelor."}
+- {"id": "rc2-d04", "t": "match", "lectie": "apa", "sec": "potabila", "q": "Asociază tipul de apă cu descrierea.", "pairs": [["apă potabilă", "tratată, fără bacterii și toxice"], ["apă distilată", "nu conduce curentul electric"], ["apă dură", "conține săruri de calciu și magneziu"]], "e": "Tipuri de apă."}
+- {"id": "rc2-d05", "t": "match", "lectie": "solutiile", "sec": "solutii", "q": "Asociază soluția cu dizolvatul.", "pairs": [["saramură", "sare"], ["sirop", "zahăr"], ["tinctură de iod", "iod"], ["apă carbogazoasă", "dioxid de carbon"]], "e": "Dizolvații."}
+- {"id": "rc2-d06", "t": "match", "lectie": "concentratia", "sec": "tipuri", "q": "Asociază termenul cu înțelesul.", "pairs": [["soluție diluată", "puțin dizolvat"], ["soluție concentrată", "mult dizolvat"], ["soluție saturată", "masa maximă de dizolvat"], ["soluție nesaturată", "mai poate dizolva"]], "e": "Tipuri de soluții."}
+- {"id": "rc2-d07", "t": "match", "lectie": "concentratia", "sec": "procent", "q": "Asociază mărimea cu simbolul.", "pairs": [["masa dizolvatului", "md"], ["masa soluției", "ms"], ["concentrația procentuală", "c"]], "e": "Simboluri."}
+- {"id": "rc2-e01", "t": "num", "lectie": "concentratia", "sec": "procent", "aplicatie": true, "q": "Dizolvi 20 g de sare în 180 g de apă. Concentrația procentuală masică (%)?", "a": 10, "e": "ms = 200 g; 20 / 200 · 100 = 10%.", "u": "%"}
+- {"id": "rc2-e02", "t": "num", "lectie": "concentratia", "sec": "procent", "aplicatie": true, "q": "Ce masă de sare (g) se află în 250 g de soluție cu c = 4%?", "a": 10, "e": "4 · 250 / 100 = 10 g.", "u": "g"}
+- {"id": "rc2-e03", "t": "num", "lectie": "concentratia", "sec": "formula", "aplicatie": true, "q": "Peste 200 g de soluție cu c = 10% se adaugă 200 g de apă. Noua concentrație (%)?", "a": 5, "e": "md = 20 g; ms = 400 g; 5%.", "u": "%"}
+- {"id": "rc2-e04", "t": "num", "lectie": "concentratia", "sec": "formula", "aplicatie": true, "q": "Se amestecă 100 g de soluție cu c = 20% cu 300 g de soluție cu c = 40%. Concentrația finală (%)?", "a": 35, "e": "md = 20 + 120 = 140 g; ms = 400 g; 35%.", "u": "%"}
+- {"id": "rc2-e05", "t": "num", "lectie": "concentratia", "sec": "procent", "aplicatie": true, "q": "Din 600 g de soluție cu c = 2% se evaporă 200 g de apă. Noua concentrație (%)?", "a": 3, "e": "md = 12 g; ms = 400 g; 3%.", "u": "%"}
+- {"id": "rc2-e06", "t": "num", "lectie": "aerul", "sec": "importanta", "aplicatie": true, "q": "Câți litri de oxigen sunt aproximativ în 300 L de aer (21%)?", "a": 63, "e": "300 · 21 / 100 = 63 L.", "u": "L"}
+- {"id": "rc2-e07", "t": "num", "lectie": "solul", "sec": "protejare", "aplicatie": true, "q": "Pădurea dă de 10 ori mai mult oxigen decât porumbul. Ce suprafață de porumb (m²) înlocuiește 60 m² de pădure?", "a": 600, "e": "10 · 60 = 600 m².", "u": "m²"}
