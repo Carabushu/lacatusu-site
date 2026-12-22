@@ -1,0 +1,108 @@
+slug: future-news
+titlu: "Reading: News from the future"
+eticheta: "Limba engleză · Unitatea 9 · Lecția 1 din 15"
+intrebare: "Cum ar arăta ziarul de mâine peste douăzeci de ani?"
+intro: "**Reading**: o pagină de ziar din 2045, scrisă de noi, cu patru știri (*travel, entertainment, sport, science and technology*). Citești, apoi decizi dacă afirmațiile sunt corecte sau greșite și le corectezi. Observi și ce timpuri ale viitorului folosesc titlurile. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "News from the future în engleză, clasa a VII-a: pagină de ziar din 2045 cu știri despre călătorii, spectacole, sport și tehnologie, cu vocabular și întrebări Right/Wrong."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o carte deschisă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M60 290q70-30 140 0 70-30 140 0V120q-70-30-140 0-70-30-140 0z" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M200 120v170" stroke="#b4530a" stroke-width="8"/><path d="M95 170h70M95 205h70M235 170h70M235 205h70" stroke="#f0a05a" stroke-width="8" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Ce rubrici are un ziar?"
+  variante: "a) sport și vreme · b) travel, entertainment, sport, science and technology · c) doar știri locale"
+  raspuns: |
+    **b)** Un ziar are mai multe rubrici (*sections*). Noi citim patru: travel, entertainment, sport și science and technology.
+sectiuni:
+- id: ziar
+  titlu: "Pagina de ziar din 2045"
+  toc: Ziarul
+  md: |
+    Ziarul de mai jos e **inventat de noi**. Citește cele patru știri:
+
+    :::cards
+    ***TRAVEL: Sky Train opens on Monday.*** The new Sky Train between London and Edinburgh opens on Monday. The journey takes only 40 minutes. Tickets will cost less than a bus ticket.
+    ***ENTERTAINMENT: Singer will perform as a hologram.*** Zed Romero is staying in his studio in Madrid, but fans in ten cities will see his 3D hologram on stage. Some fans say the show won't feel real.
+    ***SPORT: Robot referee for the school final.*** The school football final next month will have a robot referee. The coach of the Blue Lions says: 'We're going to train even harder.' The match starts at 3 pm on Saturday.
+    ***SCIENCE: Self-cleaning T-shirts.*** Scientists say that T-shirts which clean themselves in the sunshine will be in the shops in two years.
+    :::
+
+    [[lab ziar]]
+
+    [[mini]]
+- id: corect
+  titlu: "Corect sau greșit?"
+  toc: Corect sau greșit
+  md: |
+    :::rezolvat Exemplu rezolvat: corectează afirmația
+    *The journey on the Sky Train takes two hours.* (corect / greșit)
+    - Textul spune: **only 40 minutes**.
+    - Afirmația spune *two hours* → **greșit**.
+    - Corectat: ***The journey takes 40 minutes.***
+    :::
+
+    :::randul Rândul tău: completează
+    *The school football final starts at ___ pm on Saturday.* (ora)
+    raspuns: 3
+    indiciu: Uită-te la știrea de sport.
+    rezolvare: ***3*** (the match starts at 3 pm)
+    :::
+
+    Alte afirmații de corectat: *Zed Romero will be on stage in Madrid.* (greșit: stă în studio, publicul vede hologramă) · *The Blue Lions' coach says they will train less.* (greșit: *even harder*).
+
+    [[mini]]
+- id: timpuri
+  titlu: "Ce timpuri vezi?"
+  toc: Timpurile
+  md: |
+    În știri vezi patru feluri de viitor, pe care le înveți în lecția următoare de gramatică:
+
+    :::box Cele patru forme din ziar
+    ***The Sky Train opens on Monday.*** = prezent simplu pentru un eveniment fix (orar).
+    ***We're going to train even harder.*** = *be going to* pentru un plan.
+    ***T-shirts will be in the shops.*** = *will* pentru o predicție.
+    ***Zed Romero is staying in Madrid.*** = prezent continuu pentru un aranjament.
+    :::
+
+    :::test
+    La test: o știre are un **titlu**, apoi 2–4 propoziții. Răspunzi la întrebări de tip *Right / Wrong* și corectezi propoziția greșită cu informația din text.
+    ---
+    Ziarele din viitor sunt doar o imaginație: nimeni nu știe cum vor fi. Știrile din lecție sunt inventate de noi, nu predicții făcute de savanți.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "O pagină de ziar are **rubrici**: *travel, entertainment, sport, science and technology*."
+- "La **Right / Wrong** citești textul și **corectezi** propoziția greșită."
+- "Un orar sau un program: **prezent simplu** (*opens on Monday*)."
+- "Planurile: **be going to**; predicțiile: **will**; aranjamentele: **prezent continuu**."
+- "Cuvinte: **hologram, referee, self-cleaning, journey, ticket**."
+greseli:
+- ["The train will to open.", "The train **will open**."]
+- ["The match is starting at 3 pm every Saturday.", "The match **starts** at 3 pm (orar fix)."]
+glosar:
+- ["journey", "călătorie"]
+- ["ticket", "bilet"]
+- ["hologram", "hologramă"]
+- ["referee", "arbitru"]
+- ["self-cleaning", "care se curăță singur"]
+- ["scientist", "om de știință"]
+- ["on stage", "pe scenă"]
+- ["the shops", "magazinele"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 9. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [better-future.html, "Lecția următoare: Values: Believe in a better future"]
+intrebari:
+- {id: "e9a-m1", at: ziar, sec: ziar, t: mcq, q: "Rubrica cu fotbal se numește…", o: ["sport", "travel", "science", "entertainment"], a: 0, e: "Sport."}
+- {id: "e9a-m2", at: ziar, sec: ziar, t: mcq, q: "„Referee” înseamnă…", o: ["arbitru", "antrenor", "jucător", "suporter"], a: 0, e: "Referee = arbitru."}
+- {id: "e9a-m3", at: corect, sec: corect, t: mcq, q: "Cât durează călătoria cu Sky Train?", o: ["40 de minute", "două ore", "o zi", "10 minute"], a: 0, e: "Only 40 minutes."}
+- {id: "e9a-m4", at: corect, sec: corect, t: tf, q: "Biletele vor costa mai mult decât un bilet de autobuz.", a: false, e: "Less than a bus ticket."}
+- {id: "e9a-m5", at: timpuri, sec: timpuri, t: mcq, q: "„The Sky Train opens on Monday” folosește…", o: ["prezent simplu (orar)", "be going to", "will", "trecut"], a: 0, e: "Orarul: prezent simplu."}
+- {id: "e9a-m6", at: timpuri, sec: timpuri, t: mcq, q: "Care e o predicție?", o: ["T-shirts will be in the shops.", "The match starts at 3 pm.", "We're going to train.", "He is staying in Madrid."], a: 0, e: "Will = predicție."}
+- {id: "e9a-1", at: final, sec: ziar, t: mcq, q: "„Hologram” este…", o: ["o imagine 3D", "un telefon", "o mașină", "un avion"], a: 0, e: "Hologram = imagine 3D."}
+- {id: "e9a-2", at: final, sec: ziar, t: mcq, q: "„Journey” înseamnă…", o: ["călătorie", "bilet", "oraș", "tren"], a: 0, e: "Journey."}
+- {id: "e9a-3", at: final, sec: ziar, t: match, q: "Potrivește rubrica.", pairs: [["Sky Train", "travel"], ["hologram singer", "entertainment"], ["robot referee", "sport"], ["self-cleaning T-shirt", "science and technology"]], e: "Rubrici."}
+- {id: "e9a-4", at: final, sec: ziar, t: tf, q: "Fanii din zece orașe vor vedea o hologramă.", a: true, e: "3D hologram."}
+- {id: "e9a-5", at: final, sec: corect, t: mcq, q: "Antrenorul spune că vor antrena…", o: ["și mai mult", "mai puțin", "deloc", "doar sâmbătă"], a: 0, e: "Even harder."}
+- {id: "e9a-6", at: final, sec: corect, t: mcq, q: "Meciul de sâmbătă începe la…", o: ["3 pm", "3 am", "9 pm", "12"], a: 0, e: "3 pm."}
+- {id: "e9a-7", at: final, sec: timpuri, t: mcq, q: "„We're going to train even harder” exprimă…", o: ["un plan", "un orar", "o predicție", "un trecut"], a: 0, e: "Plan."}

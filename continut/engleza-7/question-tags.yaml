@@ -1,0 +1,104 @@
+slug: question-tags
+titlu: "Grammar: Question tags (review)"
+eticheta: "Limba engleză · Unitatea 9 · Lecția 7 din 15"
+intrebare: "Nu-i așa că știi să verifici o informație cu doar două cuvinte?"
+intro: "**Grammar**: *question tags* (recapitulare). Mici întrebări la sfârșitul propoziției, ca să verifici un fapt sau să întreții conversația: *She sings beautifully, **doesn't she**?* Regula: propoziție pozitivă → tag negativ; negativă → tag pozitiv; repeți *be*, modalul sau auxiliarul. Exerciții de completare. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Question tags în engleză, clasa a VII-a: regula (pozitiv → tag negativ), cu be, can, will, do/does/did, have, exerciții și greșeli frecvente."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: baloane de conversație"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="60" y="80" width="200" height="130" rx="22" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M110 210l-10 50 50-40" fill="#fff" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/><rect x="170" y="190" width="170" height="110" rx="22" fill="#b4530a"/><path d="M100 130h120M100 165h80" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "„You like pizza, ___?” Ce completezi?"
+  variante: "a) do you · b) don't you · c) aren't you"
+  raspuns: |
+    **b)** Propoziția e pozitivă → tag negativ. Verbul e *like* (present simple) → *don't you*.
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    :::cards
+    ***She sings beautifully, doesn't she?*** Pozitiv + tag negativ (present simple → *doesn't*).
+    ***You won't say anything, will you?*** Negativ + tag pozitiv.
+    ***You're doing it, aren't you?*** *Be* se repetă: *are → aren't*.
+    ***He can swim, can't he?*** Modalul se repetă: *can → can't*.
+    ***They didn't phone, did they?*** Past simple: *did / didn't*.
+    ***I'm right, aren't I?*** Excepție: *I am* → *aren't I*.
+    :::
+
+    Reguli: *pozitiv → tag negativ; negativ → tag pozitiv*. *Present simple*: *do / does / don't / doesn't*. *Past simple*: *did / didn't*. *Be, can, will, have*: repeți verbul.
+
+    [[lab taguri]]
+
+    [[mini]]
+- id: exercitii
+  titlu: "Completează tag-urile"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: completează
+    *That meal was delicious, ___?*
+    - Propoziția e pozitivă → tag **negativ**.
+    - Verbul e *was* → **wasn't**.
+    - Răspuns: ***wasn't it?***
+    :::
+
+    :::randul Rândul tău: completează
+    *They don't live with you, ___ they?* (do / does / did)
+    raspuns: do
+    indiciu: Propoziția e negativă → tag pozitiv; *don't* = *do*.
+    rezolvare: ***do*** (they don't live → do they?)
+    :::
+
+    Alte exerciții: *You can come to my party, **can't you**?* · *He's Jamie's brother, **isn't he**?* · *You've met Liam, **haven't you**?* · *You aren't going to university, **are you**?*
+
+    [[mini]]
+- id: intonatie
+  titlu: "Intonația contează"
+  toc: Intonația
+  md: |
+    Cu intonație **urcătoare** (↗) chiar întrebi, nu ești sigur. Cu intonație **coborâtoare** (↘) ceri confirmare pentru ceva ce știi. Atinge exemplele din italic ca să le auzi.
+
+    :::test
+    La test: completezi un tag (*She sings beautifully, ___?*) și corectezi greșeli (*You haven't forgotten, haven't you?*). Atenție la **be**, **modale**, **present / past simple**.
+    ---
+    În engleza vorbită există și tag-uri invariabile (*right? OK?*), dar la test folosești regula cu verbul repetat.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Pozitiv → tag negativ**; **negativ → tag pozitiv**."
+- "Repeți **be**, **modalul** sau **auxiliarul**."
+- "Present simple: **don't / doesn't**; past simple: **didn't**."
+- "**I am → aren't I?**"
+- "Intonație **urcătoare** = întrebare reală."
+greseli:
+- ["She sings, does she?", "She sings, **doesn't she**?"]
+- ["They aren't here, aren't they?", "They aren't here, **are they**?"]
+glosar:
+- ["a question tag", "o întrebare-final"]
+- ["doesn't she", "nu-i așa? (ea)"]
+- ["aren't you", "nu-i așa? (tu)"]
+- ["can't he", "nu-i așa? (poate)"]
+- ["didn't it", "nu-i așa? (trecut)"]
+- ["aren't I", "nu-i așa? (eu sunt)"]
+- ["haven't you", "nu-i așa? (ai)"]
+- ["right", "corect?"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 9. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [party-chat.html, "Lecția anterioară: Reading: Arranging a party"]
+- [so-nor-neither.html, "Lecția următoare: Grammar: So, nor, neither for agreeing"]
+intrebari:
+- {id: "e9g-m1", at: regula, sec: regula, t: mcq, q: "„He can swim, ___ he?”", o: ["can't", "can", "doesn't", "isn't"], a: 0, e: "Can → can't."}
+- {id: "e9g-m2", at: regula, sec: regula, t: mcq, q: "„They didn't phone, ___ they?”", o: ["did", "didn't", "do", "are"], a: 0, e: "Negativ → pozitiv."}
+- {id: "e9g-m3", at: regula, sec: regula, t: mcq, q: "După „I am right” tag-ul este…", o: ["aren't I?", "am I not?", "isn't I?", "don't I?"], a: 0, e: "Aren't I."}
+- {id: "e9g-m4", at: regula, sec: regula, t: mcq, q: "După o propoziție pozitivă tag-ul e…", o: ["negativ", "pozitiv", "absent", "will"], a: 0, e: "Negativ."}
+- {id: "e9g-m5", at: exercitii, sec: exercitii, t: mcq, q: "„She sings beautifully, ___?”", o: ["doesn't she", "does she", "isn't she", "didn't she"], a: 0, e: "Present simple."}
+- {id: "e9g-m6", at: exercitii, sec: exercitii, t: mcq, q: "„You aren't going to university, ___ you?”", o: ["are", "aren't", "do", "will"], a: 0, e: "Negativ → are."}
+- {id: "e9g-1", at: final, sec: regula, t: match, q: "Potrivește începutul cu tag-ul.", pairs: [["You're doing it,", "aren't you?"], ["He can swim,", "can't he?"], ["It rained,", "didn't it?"], ["They have left,", "haven't they?"]], e: "Tag-uri."}
+- {id: "e9g-2", at: final, sec: regula, t: tf, q: "Cu present simple folosim don't / doesn't în tag.", a: true, e: "Da."}
+- {id: "e9g-3", at: final, sec: exercitii, t: mcq, q: "„You've met Liam, ___?”", o: ["haven't you", "don't you", "didn't you", "aren't you"], a: 0, e: "Have."}
+- {id: "e9g-4", at: final, sec: exercitii, t: mcq, q: "„He's Jamie's brother, ___?”", o: ["isn't he", "doesn't he", "hasn't he", "is he"], a: 0, e: "Be."}
+- {id: "e9g-5", at: final, sec: intonatie, t: mcq, q: "Intonația urcătoare arată…", o: ["o întrebare reală", "un ordin", "o glumă", "un plural"], a: 0, e: "Urcătoare = întrebare."}
+- {id: "e9g-6", at: final, sec: intonatie, t: tf, q: "Tag-ul „are they?” urmează o propoziție negativă.", a: true, e: "Negativ → pozitiv."}
+- {id: "e9g-7", at: final, sec: exercitii, t: mcq, q: "„That meal was delicious, ___?”", o: ["wasn't it", "was it", "didn't it", "isn't it"], a: 0, e: "Was."}

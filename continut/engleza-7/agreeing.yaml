@@ -1,0 +1,110 @@
+slug: agreeing
+titlu: "Functions: Checking information and agreeing"
+eticheta: "Limba engleză · Unitatea 9 · Lecția 13 din 15"
+intrebare: "Cum verifici o informație și cum spui că ești de acord, fără să repeți tot?"
+intro: "**Functions**: *checking information* (cu question tags) și *agreeing* (cu *so, nor, neither*). Potrivești propoziții cu răspunsuri (*I can't wait. — So can I.*), apoi îți faci propriile perechi despre tine: *Tonight I'm going to… and so is…* Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Checking information and agreeing în engleză, clasa a VII-a: So am I, Nor can I, Neither did I, question tags pentru verificare, dialoguri și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: baloane de conversație"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="60" y="80" width="200" height="130" rx="22" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M110 210l-10 50 50-40" fill="#fff" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/><rect x="170" y="190" width="170" height="110" rx="22" fill="#b4530a"/><path d="M100 130h120M100 165h80" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "„You're coming tonight, aren't you?” Ce face vorbitorul?"
+  variante: "a) verifică o informație · b) dă un ordin · c) își ia rămas bun"
+  raspuns: |
+    **a)** Un question tag verifică o informație pe care vorbitorul o crede adevărată.
+sectiuni:
+- id: verificare
+  titlu: "Verifici informația"
+  toc: Verificarea
+  md: |
+    :::cards
+    ***You're coming tonight, aren't you?*** = Vii diseară, nu-i așa?
+    ***She lives in Brasov, doesn't she?*** = Locuiește la Brașov, nu?
+    ***It isn't far, is it?*** = Nu e departe, nu-i așa?
+    ***You've done your homework, haven't you?*** = Ți-ai făcut temele, nu?
+    :::
+
+    Răspunsuri scurte: *Yes, I am.* · *No, she doesn't.* · *No, it isn't.*
+
+    [[lab verificare]]
+
+    [[mini]]
+- id: acord
+  titlu: "Cum spui că ești de acord"
+  toc: Acordul
+  md: |
+    :::sortare Care e răspunsul potrivit?
+    nota: Alege răspunsul care exprimă acordul.
+    cutii: So … | Neither / Nor …
+    - I can't wait for the holidays. | 2 | *Nor can I.* (can't = negativ)
+    - I think it's a great idea. | 1 | *So do I.*
+    - I haven't got anything to do. | 2 | *Neither have I.*
+    - I'm happy you're here. | 1 | *So am I.*
+    - I didn't want to spoil the surprise. | 2 | *Neither did I.*
+    - I checked the forecast. | 1 | *So did I.*
+    :::
+
+    :::rezolvat Exemplu rezolvat: răspunde
+    *I haven't got any plans.* → cu *neither*.
+    - Negativ → **Neither / Nor**; verbul: *have* → **have**.
+    - Răspuns: ***Neither have I.***
+    :::
+
+    :::randul Rândul tău: completează
+    *I checked the forecast.* — So ___ I.
+    raspuns: did
+    indiciu: Past simple → auxiliarul *did*.
+    rezolvare: ***did***
+    :::
+
+    [[mini]]
+- id: joc
+  titlu: "Găsește pe cineva care"
+  toc: Joc
+  md: |
+    Notează pentru tine: ***Tonight I'm going to …, and so is …*** · ***Yesterday I …, and so did …*** · ***I really like …, and so does …*** · ***I don't like …, nor does …***. Apoi întreabă colegii și completează cu nume.
+
+    :::test
+    La test potrivești propoziții cu răspunsuri (*I can't wait for the weekend → So can I*), alegi *so / neither* după propoziție și completezi question tags.
+    ---
+    La test nu confunzi **acordul** (*So do I*) cu **contrazicerea** (*I don't* sau *Really? I do*).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Question tag** verifică o informație."
+- "**So + auxiliar + I** (pozitiv); **Neither / Nor + auxiliar + I** (negativ)."
+- "Auxiliarul se **repetă**: *can, do, did, have, am*."
+- "**So did I** = și eu (am făcut); **Neither have I** = nici eu (n-am)."
+- "Joc: **… and so is / nor does …**."
+greseli:
+- ["I can't wait. So can't I.", "I can't wait. **Nor can I.**"]
+- ["I checked it. So I did.", "I checked it. **So did I.**"]
+glosar:
+- ["checking information", "verificarea informației"]
+- ["agreeing", "acordul"]
+- ["aren't you", "nu-i așa?"]
+- ["So am I", "Și eu."]
+- ["Nor can I", "Nici eu nu pot."]
+- ["Neither have I", "Nici eu n-am."]
+- ["and so does…", "și la fel…"]
+- ["find someone who…", "găsește pe cineva care…"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 9. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [phrases-with-about.html, "Lecția anterioară: WordWise: Phrases with about"]
+- [life-in-the-future.html, "Lecția următoare: Culture: Life in the future"]
+intrebari:
+- {id: "e9m-m1", at: verificare, sec: verificare, t: mcq, q: "„She lives in Brasov, ___ she?”", o: ["doesn't", "does", "isn't", "didn't"], a: 0, e: "Present simple."}
+- {id: "e9m-m2", at: verificare, sec: verificare, t: mcq, q: "„It isn't far, ___ it?”", o: ["is", "isn't", "does", "was"], a: 0, e: "Negativ → pozitiv."}
+- {id: "e9m-m3", at: verificare, sec: verificare, t: mcq, q: "Question tag-ul se folosește ca să…", o: ["verifici o informație", "ceri bani", "spui la revedere", "dai un ordin"], a: 0, e: "Verificare."}
+- {id: "e9m-m4", at: verificare, sec: verificare, t: mcq, q: "„You've done it, ___ you?”", o: ["haven't", "have", "don't", "did"], a: 0, e: "Have."}
+- {id: "e9m-m5", at: acord, sec: acord, t: mcq, q: "„I think it's a great idea.” — ___", o: ["So do I.", "Neither do I.", "So I do.", "Nor do I."], a: 0, e: "So do I."}
+- {id: "e9m-m6", at: acord, sec: acord, t: mcq, q: "„I haven't got anything to do.” — ___", o: ["Neither have I.", "So have I.", "Neither I have.", "So haven't I."], a: 0, e: "Neither have I."}
+- {id: "e9m-1", at: final, sec: acord, t: match, q: "Potrivește.", pairs: [["I can't wait.", "Nor can I."], ["I'm happy.", "So am I."], ["I checked it.", "So did I."], ["I didn't go.", "Neither did I."]], e: "Acord."}
+- {id: "e9m-2", at: final, sec: acord, t: tf, q: "„I didn't want to spoil it. — So did I.” e corect.", a: false, e: "Trebuie Neither did I."}
+- {id: "e9m-3", at: final, sec: joc, t: mcq, q: "„Tonight I'm going to study, and so ___ my friend.”", o: ["is", "does", "did", "has"], a: 0, e: "Is."}
+- {id: "e9m-4", at: final, sec: joc, t: mcq, q: "„I don't like cold, and nor ___ she.”", o: ["does", "do", "is", "did"], a: 0, e: "Does."}
+- {id: "e9m-5", at: final, sec: verificare, t: tf, q: "După un question tag poți răspunde Yes/No.", a: true, e: "Da."}
+- {id: "e9m-6", at: final, sec: acord, t: mcq, q: "„I'm happy you're here.” — ___", o: ["So am I.", "So do I.", "Nor am I.", "Neither I am."], a: 0, e: "Be."}
+- {id: "e9m-7", at: final, sec: joc, t: mcq, q: "Pentru „Și eu am mers”: „I went” → ___", o: ["So did I.", "So went I.", "So I did.", "Neither did I."], a: 0, e: "Did."}
