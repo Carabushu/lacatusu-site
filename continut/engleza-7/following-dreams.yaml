@@ -1,0 +1,119 @@
+slug: following-dreams
+titlu: "Values: Following your dreams"
+eticheta: "Limba engleză · Unitatea 6 · Lecția 4 din 11"
+intrebare: "Ce le spui unui prieten care vrea să joace fotbal profesionist sau să publice o carte?"
+intro: "**Rubrica Values**: visuri și sfaturi. Cum spui ce vrei (*I want to… / I'd love to…*) și cum dai sfaturi folositoare (*should, shouldn't, Why don't you…?, How about…?, You could…, Let's…*), cu dialoguri ca la test. Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 30 de minute
+descriere: "Following your dreams în engleză, clasa a VII-a: visuri, sfaturi cu should, why don't you, how about, you could, plus dialoguri de completat ca la test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o stea și un drum urcător"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M60 330Q140 290 190 220T320 80" stroke="#b4530a" stroke-width="14" fill="none" stroke-linecap="round" stroke-dasharray="1 28"/><path d="M320 40l14 30 32 4-24 22 6 32-28-16-28 16 6-32-24-22 32-4z" fill="#f0a05a" stroke="#b4530a" stroke-width="6"/></svg>
+ghiceste:
+  intrebare: "Care sfat e potrivit pentru cineva care vrea să joace fotbal profesionist?"
+  variante: "a) You should join a football club. · b) You shouldn't practise. · c) You should stop playing."
+  raspuns: |
+    **a)** *Should* + verb la forma de bază dă un sfat util: *join a club*, *practise every day*.
+sectiuni:
+- id: visuri
+  titlu: "Cine ce vrea"
+  toc: Visuri
+  md: |
+    Patru tineri inventați de noi, fiecare cu un vis:
+
+    :::cards
+    **Jessie is a really good artist.** = *I'd love to have an exhibition of my work.*
+    **Kylie loves acting.** = *I want to be in a play.*
+    **David is great at football.** = *I want to play professionally.*
+    **Lance has written a book.** = *I want to get it published.*
+    :::
+
+    Ca să spui ce vrei: ***I want to + verb***, ***I'd love to + verb*** (mi-ar plăcea foarte mult). *Professionally* = ca profesionist, *published* = publicată, *exhibition* = expoziție, *play* = piesă de teatru.
+
+    [[lab vise]]
+
+    [[mini]]
+- id: sfaturi
+  titlu: "Cum dai un sfat"
+  toc: Sfaturi
+  md: |
+    Cinci moduri de a face o sugestie. Toate sunt corecte; aleg după cât de politicos vrei să fii:
+
+    | Structură | Exemplu |
+    |---|---|
+    | ***should / shouldn't* + verb** | *David should join a club. He shouldn't give up.* |
+    | ***Why don't you* + verb?** | *Why don't you practise every day?* |
+    | ***How about* + verb-ing?** | *How about entering a competition?* |
+    | ***You could* + verb** | *You could send your book to a publisher.* |
+    | ***Let's* + verb** (pentru amândoi) | *Let's ask his teacher.* |
+
+    După *should*, *could* și *Why don't you* verbul rămâne la forma de bază (fără *to*, fără -ing). După *How about* vine **-ing**.
+
+    :::rezolvat Exemplu rezolvat: sfat pentru Kylie
+    *Kylie / join drama club* → o propoziție cu *should*.
+    - Subiect: *Kylie*.
+    - *Should* + verb la forma de bază: *join* (nu *to join*, nu *joins*).
+    - Răspuns: ***Kylie should join a drama club.***
+    :::
+
+    :::randul Rândul tău: How about…
+    Completează cu verbul *enter* la forma corectă: *How about ___ a competition?*
+    raspuns: entering
+    indiciu: După *How about* vine verbul cu -ing.
+    rezolvare: ***entering***: *How about entering a competition?*
+    :::
+
+    [[mini]]
+- id: dialog
+  titlu: "Dialogul de completat"
+  toc: Dialogul
+  md: |
+    La test întâlnești un dialog în care trebuie să alegi replica potrivită dintr-o listă. Citește replica de dinainte și cea de după: ele spun ce fel de replică lipsește (propunere, întrebare, acord, obiecție).
+
+    :::box Exemplu: ce cadou pentru Sam?
+    **Ana:** *It's Sam's birthday next week.*  **Leo:** *Why don't we get him a present?*  **Ana:** *Good idea. But what?*  **Leo:** *How about a book?*  **Ana:** *I don't think that's a good idea. He doesn't like reading.*  **Leo:** *Let's get him a T-shirt, then.*  **Ana:** *OK. That sounds good.*
+    :::
+
+    Replici utile: ***That's a good idea.*** (acord), ***I don't think that's a good idea.*** (dezacord politicos), ***That's true.*** (adevărat), ***Why?*** (de ce?), ***Let's do that.*** (să facem asta).
+
+    :::ro Visul tău
+    La final, manualul cere să vorbești despre visul tău: *My dream is to… I can… every day.* Poți să-l scrii în caiet cu *I want to…* și cu un sfat pentru tine: *I should…*.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Vise: **I want to…, I'd love to…** + verb."
+- "Sfaturi: **should / shouldn't + verb**, **Why don't you + verb?**, **You could + verb**."
+- "**How about + verb-ing**; **Let's + verb** când faceți împreună."
+- "Dialog: citește replicile din jur ca să găsești tipul replicii lipsă."
+- "**That's a good idea** = acord; **I don't think that's a good idea** = dezacord politicos."
+greseli:
+- ["David should to join a club.", "David should **join** a club."]
+- ["How about to enter?", "How about **entering**?"]
+- ["She shoulds practise.", "She **should** practise. (should nu ia -s)"]
+glosar:
+- [dream, "vis"]
+- [exhibition, "expoziție"]
+- [professionally, "profesionist"]
+- [published, "publicat"]
+- [suggestion, "sugestie"]
+- [should, "ar trebui"]
+- [How about, "Ce zici de"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 6, „Values: Following your dreams” și „Test yourself”, Reading and Writing, exercițiul cu dialogul. Personajele și dialogul sunt create de noi."
+linkuri_subsol:
+- [making-music.html, "Lecția anterioară: Vocabulary, Making music"]
+- [music-and-me.html, "Lecția următoare: Music and me"]
+intrebari:
+- {id: "e6d-m1", at: visuri, sec: visuri, t: mcq, q: "„I'd love to…” înseamnă…", o: ["mi-ar plăcea foarte mult să…", "nu vreau să…", "am iubit să…", "trebuie să…"], a: 0, e: "I'd love to = mi-ar plăcea mult."}
+- {id: "e6d-m2", at: visuri, sec: visuri, t: mcq, q: "„Professionally” înseamnă…", o: ["ca profesionist", "amuzant", "în secret", "repede"], a: 0, e: "Professional = profesionist."}
+- {id: "e6d-m3", at: sfaturi, sec: sfaturi, t: mcq, q: "Care e corect?", o: ["She should practise.", "She should to practise.", "She shoulds practise.", "She should practising."], a: 0, e: "Should + verb simplu."}
+- {id: "e6d-m4", at: sfaturi, sec: sfaturi, t: mcq, q: "„How about ___ a competition?”", o: ["entering", "enter", "to enter", "enters"], a: 0, e: "How about + -ing."}
+- {id: "e6d-m5", at: sfaturi, sec: sfaturi, t: tf, q: "După „Why don't you” verbul primește „to”.", a: false, e: "Why don't you practise?"}
+- {id: "e6d-m6", at: dialog, sec: dialog, t: mcq, q: "Care replică arată dezacord politicos?", o: ["I don't think that's a good idea.", "That's a good idea.", "Let's do that.", "OK."], a: 0, e: "Dezacord politicos."}
+- {id: "e6d-1", at: final, sec: visuri, t: match, q: "Potrivește visul cu persoana.", pairs: [["Jessie", "an exhibition of her work"], ["Kylie", "to be in a play"], ["David", "to play football professionally"], ["Lance", "to get his book published"]], e: "Visurile din lecție."}
+- {id: "e6d-2", at: final, sec: visuri, t: mcq, q: "Lance vrea…", o: ["să-și publice cartea", "să joace într-o piesă", "să picteze", "să cânte"], a: 0, e: "Get it published."}
+- {id: "e6d-3", at: final, sec: sfaturi, t: mcq, q: "Care sfat e potrivit pentru David?", o: ["David should join a football club.", "David shouldn't practise.", "David should stop.", "David joins a club."], a: 0, e: "Should + join."}
+- {id: "e6d-4", at: final, sec: sfaturi, t: mcq, q: "Completează: „___ don't you ask your teacher?”", o: ["Why", "What", "How", "Who"], a: 0, e: "Why don't you…?"}
+- {id: "e6d-5", at: final, sec: sfaturi, t: tf, q: "„You could send your book to a publisher” este o sugestie.", a: true, e: "Could = sugestie."}
+- {id: "e6d-6", at: final, sec: sfaturi, t: mcq, q: "Cum propui ceva pentru amândoi?", o: ["Let's ask him.", "You ask him.", "I ask him.", "Asking him."], a: 0, e: "Let's + verb."}
+- {id: "e6d-7", at: final, sec: dialog, t: mcq, q: "Care replică potrivește după „He doesn't like reading”?", o: ["Then how about a T-shirt?", "He is reading.", "I read it.", "Yes, I do."], a: 0, e: "O nouă propunere, după o obiecție."}
+- {id: "e6d-8", at: final, sec: dialog, t: mcq, q: "Care replică potrivești după „Why don't we get him a present?”", o: ["I think that's a great idea. But what?", "I got him a present.", "I get a present.", "Yes, he does."], a: 0, e: "Acord + întrebare."}

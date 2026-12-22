@@ -10417,6 +10417,217 @@ window.BANK = {
   ],
   "unit": "engleza-7-u4"
  },
+ "blog-entry": {
+  "title": "Writing: A blog entry",
+  "subject": "Limba engleză",
+  "url": "engleza-7/blog-entry.html",
+  "q": [
+   {
+    "id": "e6j-m1",
+    "at": "structura",
+    "sec": "structura",
+    "t": "mcq",
+    "q": "Ce vine imediat după titlu?",
+    "o": [
+     "saluți cititorii și spui subiectul",
+     "invitația",
+     "părerea",
+     "bibliografia"
+    ],
+    "a": 0,
+    "e": "Intro."
+   },
+   {
+    "id": "e6j-m2",
+    "at": "structura",
+    "sec": "structura",
+    "t": "tf",
+    "q": "Un blog entry conține și părerea autorului.",
+    "a": true,
+    "e": "I think…"
+   },
+   {
+    "id": "e6j-m3",
+    "at": "model",
+    "sec": "model",
+    "t": "mcq",
+    "q": "„They have been playing together for six years.” Timpul este…",
+    "o": [
+     "present perfect continuous",
+     "present simple",
+     "past simple",
+     "future"
+    ],
+    "a": 0,
+    "e": "have been playing."
+   },
+   {
+    "id": "e6j-m4",
+    "at": "model",
+    "sec": "model",
+    "t": "mcq",
+    "q": "Cum dai o sugestie cititorilor?",
+    "o": [
+     "You should check them out.",
+     "You are check them.",
+     "They check you out.",
+     "Out check them."
+    ],
+    "a": 0,
+    "e": "Should + verb."
+   },
+   {
+    "id": "e6j-m5",
+    "at": "plan",
+    "sec": "plan",
+    "t": "mcq",
+    "q": "Câte cuvinte are textul cerut?",
+    "o": [
+     "aproximativ 80",
+     "200",
+     "10",
+     "1000"
+    ],
+    "a": 0,
+    "e": "About 80 words."
+   },
+   {
+    "id": "e6j-m6",
+    "at": "plan",
+    "sec": "plan",
+    "t": "mcq",
+    "q": "Primul pas e să…",
+    "o": [
+     "notezi informațiile",
+     "scrii concluzia",
+     "șterși titlul",
+     "cânți"
+    ],
+    "a": 0,
+    "e": "Notes first."
+   },
+   {
+    "id": "e6j-1",
+    "at": "final",
+    "sec": "structura",
+    "t": "mcq",
+    "q": "Care e titlul potrivit?",
+    "o": [
+     "Music bands I've recently discovered",
+     "Dear Sir,",
+     "The end",
+     "Hello"
+    ],
+    "a": 0,
+    "e": "Titlu despre subiect."
+   },
+   {
+    "id": "e6j-2",
+    "at": "final",
+    "sec": "structura",
+    "t": "tf",
+    "q": "Invitația către cititori vine la început.",
+    "a": false,
+    "e": "Vine la sfârșit."
+   },
+   {
+    "id": "e6j-3",
+    "at": "final",
+    "sec": "model",
+    "t": "mcq",
+    "q": "„I can't believe I didn't find them earlier!” exprimă…",
+    "o": [
+     "surpriză",
+     "plictiseală",
+     "supărare",
+     "teamă"
+    ],
+    "a": 0,
+    "e": "Surprise."
+   },
+   {
+    "id": "e6j-4",
+    "at": "final",
+    "sec": "model",
+    "t": "mcq",
+    "q": "Care propoziție spune rezultatul?",
+    "o": [
+     "They have released two albums.",
+     "They have been playing for six years.",
+     "They play folk.",
+     "They are from Cork."
+    ],
+    "a": 0,
+    "e": "Rezultat: albume."
+   },
+   {
+    "id": "e6j-5",
+    "at": "final",
+    "sec": "plan",
+    "t": "mcq",
+    "q": "„They ___ playing together since 2018.”",
+    "o": [
+     "have been",
+     "has been",
+     "are being",
+     "been"
+    ],
+    "a": 0,
+    "e": "They → have been."
+   },
+   {
+    "id": "e6j-6",
+    "at": "final",
+    "sec": "plan",
+    "t": "mcq",
+    "q": "Care e o sugestie?",
+    "o": [
+     "You should definitely listen to them.",
+     "They listen to you.",
+     "I listened yesterday.",
+     "He likes them."
+    ],
+    "a": 0,
+    "e": "Should."
+   },
+   {
+    "id": "e6j-7",
+    "at": "final",
+    "sec": "plan",
+    "t": "match",
+    "q": "Potrivește expresia cu rolul.",
+    "pairs": [
+     [
+      "I think…",
+      "părere"
+     ],
+     [
+      "You should check them out",
+      "sugestie"
+     ],
+     [
+      "They are from Cork",
+      "informație"
+     ],
+     [
+      "Hi!",
+      "salut"
+     ]
+    ],
+    "e": "Funcțiile expresiilor."
+   },
+   {
+    "id": "e6j-8",
+    "at": "final",
+    "sec": "plan",
+    "t": "tf",
+    "q": "Majusculele se folosesc la numele trupelor.",
+    "a": true,
+    "e": "Proper nouns."
+   }
+  ],
+  "unit": "engleza-7-u6"
+ },
  "brain-change": {
   "title": "Reading: Learning is brain change",
   "subject": "Limba engleză",
@@ -11037,6 +11248,223 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u4"
+ },
+ "following-dreams": {
+  "title": "Values: Following your dreams",
+  "subject": "Limba engleză",
+  "url": "engleza-7/following-dreams.html",
+  "q": [
+   {
+    "id": "e6d-m1",
+    "at": "visuri",
+    "sec": "visuri",
+    "t": "mcq",
+    "q": "„I'd love to…” înseamnă…",
+    "o": [
+     "mi-ar plăcea foarte mult să…",
+     "nu vreau să…",
+     "am iubit să…",
+     "trebuie să…"
+    ],
+    "a": 0,
+    "e": "I'd love to = mi-ar plăcea mult."
+   },
+   {
+    "id": "e6d-m2",
+    "at": "visuri",
+    "sec": "visuri",
+    "t": "mcq",
+    "q": "„Professionally” înseamnă…",
+    "o": [
+     "ca profesionist",
+     "amuzant",
+     "în secret",
+     "repede"
+    ],
+    "a": 0,
+    "e": "Professional = profesionist."
+   },
+   {
+    "id": "e6d-m3",
+    "at": "sfaturi",
+    "sec": "sfaturi",
+    "t": "mcq",
+    "q": "Care e corect?",
+    "o": [
+     "She should practise.",
+     "She should to practise.",
+     "She shoulds practise.",
+     "She should practising."
+    ],
+    "a": 0,
+    "e": "Should + verb simplu."
+   },
+   {
+    "id": "e6d-m4",
+    "at": "sfaturi",
+    "sec": "sfaturi",
+    "t": "mcq",
+    "q": "„How about ___ a competition?”",
+    "o": [
+     "entering",
+     "enter",
+     "to enter",
+     "enters"
+    ],
+    "a": 0,
+    "e": "How about + -ing."
+   },
+   {
+    "id": "e6d-m5",
+    "at": "sfaturi",
+    "sec": "sfaturi",
+    "t": "tf",
+    "q": "După „Why don't you” verbul primește „to”.",
+    "a": false,
+    "e": "Why don't you practise?"
+   },
+   {
+    "id": "e6d-m6",
+    "at": "dialog",
+    "sec": "dialog",
+    "t": "mcq",
+    "q": "Care replică arată dezacord politicos?",
+    "o": [
+     "I don't think that's a good idea.",
+     "That's a good idea.",
+     "Let's do that.",
+     "OK."
+    ],
+    "a": 0,
+    "e": "Dezacord politicos."
+   },
+   {
+    "id": "e6d-1",
+    "at": "final",
+    "sec": "visuri",
+    "t": "match",
+    "q": "Potrivește visul cu persoana.",
+    "pairs": [
+     [
+      "Jessie",
+      "an exhibition of her work"
+     ],
+     [
+      "Kylie",
+      "to be in a play"
+     ],
+     [
+      "David",
+      "to play football professionally"
+     ],
+     [
+      "Lance",
+      "to get his book published"
+     ]
+    ],
+    "e": "Visurile din lecție."
+   },
+   {
+    "id": "e6d-2",
+    "at": "final",
+    "sec": "visuri",
+    "t": "mcq",
+    "q": "Lance vrea…",
+    "o": [
+     "să-și publice cartea",
+     "să joace într-o piesă",
+     "să picteze",
+     "să cânte"
+    ],
+    "a": 0,
+    "e": "Get it published."
+   },
+   {
+    "id": "e6d-3",
+    "at": "final",
+    "sec": "sfaturi",
+    "t": "mcq",
+    "q": "Care sfat e potrivit pentru David?",
+    "o": [
+     "David should join a football club.",
+     "David shouldn't practise.",
+     "David should stop.",
+     "David joins a club."
+    ],
+    "a": 0,
+    "e": "Should + join."
+   },
+   {
+    "id": "e6d-4",
+    "at": "final",
+    "sec": "sfaturi",
+    "t": "mcq",
+    "q": "Completează: „___ don't you ask your teacher?”",
+    "o": [
+     "Why",
+     "What",
+     "How",
+     "Who"
+    ],
+    "a": 0,
+    "e": "Why don't you…?"
+   },
+   {
+    "id": "e6d-5",
+    "at": "final",
+    "sec": "sfaturi",
+    "t": "tf",
+    "q": "„You could send your book to a publisher” este o sugestie.",
+    "a": true,
+    "e": "Could = sugestie."
+   },
+   {
+    "id": "e6d-6",
+    "at": "final",
+    "sec": "sfaturi",
+    "t": "mcq",
+    "q": "Cum propui ceva pentru amândoi?",
+    "o": [
+     "Let's ask him.",
+     "You ask him.",
+     "I ask him.",
+     "Asking him."
+    ],
+    "a": 0,
+    "e": "Let's + verb."
+   },
+   {
+    "id": "e6d-7",
+    "at": "final",
+    "sec": "dialog",
+    "t": "mcq",
+    "q": "Care replică potrivește după „He doesn't like reading”?",
+    "o": [
+     "Then how about a T-shirt?",
+     "He is reading.",
+     "I read it.",
+     "Yes, I do."
+    ],
+    "a": 0,
+    "e": "O nouă propunere, după o obiecție."
+   },
+   {
+    "id": "e6d-8",
+    "at": "final",
+    "sec": "dialog",
+    "t": "mcq",
+    "q": "Care replică potrivești după „Why don't we get him a present?”",
+    "o": [
+     "I think that's a great idea. But what?",
+     "I got him a present.",
+     "I get a present.",
+     "Yes, he does."
+    ],
+    "a": 0,
+    "e": "Acord + întrebare."
+   }
+  ],
+  "unit": "engleza-7-u6"
  },
  "for-since": {
   "title": "Grammar: Present perfect with for and since",
@@ -11886,6 +12314,223 @@ window.BANK = {
   ],
   "unit": "engleza-7-u5"
  },
+ "making-music": {
+  "title": "Vocabulary: Making music",
+  "subject": "Limba engleză",
+  "url": "engleza-7/making-music.html",
+  "q": [
+   {
+    "id": "e6c-m1",
+    "at": "povestea",
+    "sec": "povestea",
+    "t": "mcq",
+    "q": "„Release a single” înseamnă…",
+    "o": [
+     "a lansa un single",
+     "a înregistra un single",
+     "a descărca un single",
+     "a șterge un single"
+    ],
+    "a": 0,
+    "e": "Release = a lansa."
+   },
+   {
+    "id": "e6c-m2",
+    "at": "povestea",
+    "sec": "povestea",
+    "t": "mcq",
+    "q": "Ce înseamnă „gig”?",
+    "o": [
+     "concert",
+     "cântec",
+     "chitară",
+     "album"
+    ],
+    "a": 0,
+    "e": "Gig = concert."
+   },
+   {
+    "id": "e6c-m3",
+    "at": "povestea",
+    "sec": "povestea",
+    "t": "mcq",
+    "q": "Prima etapă din povestea trupei:",
+    "o": [
+     "writes songs",
+     "goes on tour",
+     "wins a competition",
+     "releases a single"
+    ],
+    "a": 0,
+    "e": "Pornește de la cântece."
+   },
+   {
+    "id": "e6c-m4",
+    "at": "ordine",
+    "sec": "ordine",
+    "t": "tf",
+    "q": "„Record” și „release” înseamnă același lucru.",
+    "a": false,
+    "e": "Record = înregistrezi; release = lansezi."
+   },
+   {
+    "id": "e6c-m5",
+    "at": "ordine",
+    "sec": "ordine",
+    "t": "mcq",
+    "q": "„They ___ the competition and won a day in a studio.”",
+    "o": [
+     "entered",
+     "enters",
+     "entering",
+     "to enter"
+    ],
+    "a": 0,
+    "e": "Trecut: entered."
+   },
+   {
+    "id": "e6c-m6",
+    "at": "intrebari",
+    "sec": "intrebari",
+    "t": "mcq",
+    "q": "Cum întrebi cine scrie cântecele?",
+    "o": [
+     "Who writes the songs?",
+     "Who the songs writes?",
+     "What writes the songs?",
+     "Who write the songs?"
+    ],
+    "a": 0,
+    "e": "Who writes the songs?"
+   },
+   {
+    "id": "e6c-1",
+    "at": "final",
+    "sec": "povestea",
+    "t": "match",
+    "q": "Potrivește verbul cu sensul.",
+    "pairs": [
+     [
+      "write songs",
+      "a scrie cântece"
+     ],
+     [
+      "go on tour",
+      "a pleca în turneu"
+     ],
+     [
+      "download",
+      "a descărca"
+     ],
+     [
+      "record",
+      "a înregistra"
+     ]
+    ],
+    "e": "Verbe din vocabular."
+   },
+   {
+    "id": "e6c-2",
+    "at": "final",
+    "sec": "povestea",
+    "t": "mcq",
+    "q": "„She puts an advert in the paper to ___ a band.”",
+    "o": [
+     "start",
+     "release",
+     "win",
+     "download"
+    ],
+    "a": 0,
+    "e": "Start a band."
+   },
+   {
+    "id": "e6c-3",
+    "at": "final",
+    "sec": "povestea",
+    "t": "mcq",
+    "q": "„Next month they are ___ on tour.”",
+    "o": [
+     "going",
+     "go",
+     "gone",
+     "goes"
+    ],
+    "a": 0,
+    "e": "Are going."
+   },
+   {
+    "id": "e6c-4",
+    "at": "final",
+    "sec": "ordine",
+    "t": "mcq",
+    "q": "Ce faci după ce ai înregistrat un single?",
+    "o": [
+     "îl lansezi (release)",
+     "îl înregistrezi din nou",
+     "pleci în turneu imediat fără el",
+     "îl uiți"
+    ],
+    "a": 0,
+    "e": "Record, apoi release."
+   },
+   {
+    "id": "e6c-5",
+    "at": "final",
+    "sec": "ordine",
+    "t": "tf",
+    "q": "„The single is already in the charts” înseamnă că piesa e deja în topuri.",
+    "a": true,
+    "e": "Charts = topuri."
+   },
+   {
+    "id": "e6c-6",
+    "at": "final",
+    "sec": "ordine",
+    "t": "mcq",
+    "q": "Care e prima etapă într-o carieră de trupă?",
+    "o": [
+     "write songs",
+     "go on tour",
+     "win a competition",
+     "be in the charts"
+    ],
+    "a": 0,
+    "e": "Începi cu cântecele."
+   },
+   {
+    "id": "e6c-7",
+    "at": "final",
+    "sec": "intrebari",
+    "t": "mcq",
+    "q": "„Have you ___ any of their songs?”",
+    "o": [
+     "downloaded",
+     "download",
+     "downloading",
+     "downloads"
+    ],
+    "a": 0,
+    "e": "Present perfect: downloaded."
+   },
+   {
+    "id": "e6c-8",
+    "at": "final",
+    "sec": "intrebari",
+    "t": "mcq",
+    "q": "„Radio stations have been ___ it loads.”",
+    "o": [
+     "playing",
+     "play",
+     "played",
+     "plays"
+    ],
+    "a": 0,
+    "e": "Present perfect continuous."
+   }
+  ],
+  "unit": "engleza-7-u6"
+ },
  "messages": {
   "title": "Reading: Messages, notes, posts and emails",
   "subject": "Limba engleză",
@@ -12096,6 +12741,847 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u5"
+ },
+ "music-and-me": {
+  "title": "Self-esteem: Music and me",
+  "subject": "Limba engleză",
+  "url": "engleza-7/music-and-me.html",
+  "q": [
+   {
+    "id": "e6e-m1",
+    "at": "sentimente",
+    "sec": "sentimente",
+    "t": "mcq",
+    "q": "Cum întrebi dacă cineva e bine?",
+    "o": [
+     "Are you OK?",
+     "Are you ok you?",
+     "How you are okay?",
+     "Do you OK?"
+    ],
+    "a": 0,
+    "e": "Are you OK?"
+   },
+   {
+    "id": "e6e-m2",
+    "at": "sentimente",
+    "sec": "sentimente",
+    "t": "mcq",
+    "q": "„Worried” înseamnă…",
+    "o": [
+     "îngrijorat",
+     "încântat",
+     "obosit",
+     "plictisit"
+    ],
+    "a": 0,
+    "e": "Worried = îngrijorat."
+   },
+   {
+    "id": "e6e-m3",
+    "at": "sentimente",
+    "sec": "sentimente",
+    "t": "mcq",
+    "q": "„Music makes me ___ better.”",
+    "o": [
+     "feel",
+     "to feel",
+     "feeling",
+     "feels"
+    ],
+    "a": 0,
+    "e": "make me + verb simplu."
+   },
+   {
+    "id": "e6e-m4",
+    "at": "muzica-mea",
+    "sec": "muzica-mea",
+    "t": "mcq",
+    "q": "„Lyrics” sunt…",
+    "o": [
+     "versurile unui cântec",
+     "melodia",
+     "trupa",
+     "instrumentele"
+    ],
+    "a": 0,
+    "e": "Lyrics = versuri."
+   },
+   {
+    "id": "e6e-m5",
+    "at": "muzica-mea",
+    "sec": "muzica-mea",
+    "t": "mcq",
+    "q": "„Taste in music” înseamnă…",
+    "o": [
+     "gust muzical",
+     "sunetul unui instrument",
+     "mâncarea de la concert",
+     "un premiu"
+    ],
+    "a": 0,
+    "e": "Taste = gust."
+   },
+   {
+    "id": "e6e-m6",
+    "at": "ascultare",
+    "sec": "ascultare",
+    "t": "mcq",
+    "q": "Ce întrebare e despre loc?",
+    "o": [
+     "Where do you hear new music?",
+     "When do you listen to music?",
+     "How do you feel?",
+     "Who writes the songs?"
+    ],
+    "a": 0,
+    "e": "Where = unde."
+   },
+   {
+    "id": "e6e-1",
+    "at": "final",
+    "sec": "sentimente",
+    "t": "match",
+    "q": "Potrivește expresia cu sensul.",
+    "pairs": [
+     [
+      "What's wrong?",
+      "Ce s-a întâmplat?"
+     ],
+     [
+      "You look sad.",
+      "Pari trist."
+     ],
+     [
+      "I feel excited.",
+      "Mă simt încântat."
+     ],
+     [
+      "I'm feeling down.",
+      "Mă simt deprimat."
+     ]
+    ],
+    "e": "Expresii despre sentimente."
+   },
+   {
+    "id": "e6e-2",
+    "at": "final",
+    "sec": "sentimente",
+    "t": "mcq",
+    "q": "Care e întrebarea corectă?",
+    "o": [
+     "How do you feel?",
+     "How you feel?",
+     "How feel you?",
+     "How do you feeling?"
+    ],
+    "a": 0,
+    "e": "How do you feel?"
+   },
+   {
+    "id": "e6e-3",
+    "at": "final",
+    "sec": "sentimente",
+    "t": "tf",
+    "q": "„Music makes me to feel better” este corectă.",
+    "a": false,
+    "e": "Corect: Music makes me feel better."
+   },
+   {
+    "id": "e6e-4",
+    "at": "final",
+    "sec": "muzica-mea",
+    "t": "mcq",
+    "q": "„Memories” înseamnă…",
+    "o": [
+     "amintiri",
+     "muzică",
+     "sentimente",
+     "versuri"
+    ],
+    "a": 0,
+    "e": "Memories = amintiri."
+   },
+   {
+    "id": "e6e-5",
+    "at": "final",
+    "sec": "muzica-mea",
+    "t": "mcq",
+    "q": "„Music mad” înseamnă…",
+    "o": [
+     "pasionat de muzică",
+     "supărat din cauza muzicii",
+     "nebun",
+     "muzician profesionist"
+    ],
+    "a": 0,
+    "e": "Mad aici = foarte pasionat."
+   },
+   {
+    "id": "e6e-6",
+    "at": "final",
+    "sec": "muzica-mea",
+    "t": "tf",
+    "q": "„Lyrics” și „melody” înseamnă același lucru.",
+    "a": false,
+    "e": "Lyrics = versuri; melody = melodie."
+   },
+   {
+    "id": "e6e-7",
+    "at": "final",
+    "sec": "ascultare",
+    "t": "mcq",
+    "q": "„I get music from friends.” Aici „get” înseamnă…",
+    "o": [
+     "obțin",
+     "scriu",
+     "uit",
+     "dau"
+    ],
+    "a": 0,
+    "e": "Get = a obține."
+   },
+   {
+    "id": "e6e-8",
+    "at": "final",
+    "sec": "ascultare",
+    "t": "mcq",
+    "q": "Întrebarea „When do you listen to music?” cere…",
+    "o": [
+     "un moment",
+     "un loc",
+     "o persoană",
+     "un preț"
+    ],
+    "a": 0,
+    "e": "When = când."
+   }
+  ],
+  "unit": "engleza-7-u6"
+ },
+ "music-forum": {
+  "title": "Reading: Singer songwriter, any suggestions?",
+  "subject": "Limba engleză",
+  "url": "engleza-7/music-forum.html",
+  "q": [
+   {
+    "id": "e6a-m1",
+    "at": "genuri",
+    "sec": "genuri",
+    "t": "mcq",
+    "q": "„Opera” în română este…",
+    "o": [
+     "operă",
+     "orchestră",
+     "concert",
+     "cântec"
+    ],
+    "a": 0,
+    "e": "Opera = operă."
+   },
+   {
+    "id": "e6a-m2",
+    "at": "genuri",
+    "sec": "genuri",
+    "t": "mcq",
+    "q": "Cum spui că nu suporți rap-ul?",
+    "o": [
+     "I can't stand rap.",
+     "I love rap.",
+     "I've never rap.",
+     "I stand rap."
+    ],
+    "a": 0,
+    "e": "I can't stand = nu suport."
+   },
+   {
+    "id": "e6a-m3",
+    "at": "genuri",
+    "sec": "genuri",
+    "t": "tf",
+    "q": "Se spune „I like the jazz” când vorbești în general despre jazz.",
+    "a": false,
+    "e": "Fără articol: I like jazz."
+   },
+   {
+    "id": "e6a-m4",
+    "at": "forum",
+    "sec": "forum",
+    "t": "mcq",
+    "q": "Care e un risc al concursului TV?",
+    "o": [
+     "concurență puternică, un singur câștigător",
+     "nu poți cânta",
+     "nu există public",
+     "costă o sută de lire"
+    ],
+    "a": 0,
+    "e": "Competition is strong and there can be only one winner."
+   },
+   {
+    "id": "e6a-m5",
+    "at": "forum",
+    "sec": "forum",
+    "t": "mcq",
+    "q": "„Street performing” înseamnă…",
+    "o": [
+     "a cânta sau a face spectacol pe stradă",
+     "a conduce pe stradă",
+     "a studia muzica",
+     "a vinde discuri"
+    ],
+    "a": 0,
+    "e": "Street = stradă; performing = a cânta/prezenta."
+   },
+   {
+    "id": "e6a-m6",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Ce fel de emisiuni sunt The X Factor și The Voice?",
+    "o": [
+     "TV talent shows",
+     "jocuri video",
+     "știri",
+     "filme"
+    ],
+    "a": 0,
+    "e": "Concursuri de talente la televizor."
+   },
+   {
+    "id": "e6a-1",
+    "at": "final",
+    "sec": "genuri",
+    "t": "match",
+    "q": "Potrivește genul cu sensul.",
+    "pairs": [
+     [
+      "opera",
+      "operă"
+     ],
+     [
+      "dance music",
+      "muzică de dans"
+     ],
+     [
+      "jazz",
+      "jazz"
+     ],
+     [
+      "pop",
+      "pop"
+     ]
+    ],
+    "e": "Genuri muzicale din manual."
+   },
+   {
+    "id": "e6a-2",
+    "at": "final",
+    "sec": "genuri",
+    "t": "mcq",
+    "q": "Cum spui că nu ai ascultat niciodată jazz?",
+    "o": [
+     "I've never listened to jazz.",
+     "I never listen to the jazz.",
+     "I listen never jazz.",
+     "I haven't never jazz."
+    ],
+    "a": 0,
+    "e": "I've never listened to + gen."
+   },
+   {
+    "id": "e6a-3",
+    "at": "final",
+    "sec": "forum",
+    "t": "tf",
+    "q": "Textul spune că un concurs TV garantează faima pe termen lung.",
+    "a": false,
+    "e": "There is no guarantee…"
+   },
+   {
+    "id": "e6a-4",
+    "at": "final",
+    "sec": "forum",
+    "t": "mcq",
+    "q": "„A local following” înseamnă…",
+    "o": [
+     "public fidel din zona ta",
+     "un apel local",
+     "un traseu",
+     "o piesă"
+    ],
+    "a": 0,
+    "e": "Following = oameni care te urmăresc."
+   },
+   {
+    "id": "e6a-5",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Pe ce loc a ieșit One Direction la The X Factor 2010?",
+    "o": [
+     "pe locul trei",
+     "pe locul unu",
+     "pe locul zece",
+     "nu a participat"
+    ],
+    "a": 0,
+    "e": "They came third."
+   },
+   {
+    "id": "e6a-6",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Primul mixtape al lui The Weeknd s-a numit House of Balloons.",
+    "a": true,
+    "e": "House of Balloons, 2011."
+   },
+   {
+    "id": "e6a-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "În ce an a câștigat Leona Lewis The X Factor (după surse actuale)?",
+    "o": [
+     "2006",
+     "2007",
+     "2004",
+     "2010"
+    ],
+    "a": 0,
+    "e": "Manualul spune 2007; sursele spun 2006. La test scrii ce cere manualul."
+   },
+   {
+    "id": "e6a-8",
+    "at": "final",
+    "sec": "forum",
+    "t": "mcq",
+    "q": "„There can be only one winner” înseamnă…",
+    "o": [
+     "poate câștiga doar unul",
+     "toți câștigă",
+     "nu câștigă nimeni",
+     "sunt doi câștigători"
+    ],
+    "a": 0,
+    "e": "Only one winner."
+   }
+  ],
+  "unit": "engleza-7-u6"
+ },
+ "music-of-ireland": {
+  "title": "Culture: The music of Ireland",
+  "subject": "Limba engleză",
+  "url": "engleza-7/music-of-ireland.html",
+  "q": [
+   {
+    "id": "e6i-m1",
+    "at": "traditie",
+    "sec": "traditie",
+    "t": "mcq",
+    "q": "„Bard” este…",
+    "o": [
+     "cântăreț-poet",
+     "o tobă",
+     "un instrument",
+     "o monedă"
+    ],
+    "a": 0,
+    "e": "Bard = cântăreț-poet."
+   },
+   {
+    "id": "e6i-m2",
+    "at": "traditie",
+    "sec": "traditie",
+    "t": "mcq",
+    "q": "„By heart” înseamnă…",
+    "o": [
+     "pe de rost",
+     "cu mult drag",
+     "repede",
+     "tare"
+    ],
+    "a": 0,
+    "e": "Pe de rost."
+   },
+   {
+    "id": "e6i-m3",
+    "at": "traditie",
+    "sec": "traditie",
+    "t": "tf",
+    "q": "Harpa apare pe monedele irlandeze de euro.",
+    "a": true,
+    "e": "ECB."
+   },
+   {
+    "id": "e6i-m4",
+    "at": "instrumente",
+    "sec": "instrumente",
+    "t": "mcq",
+    "q": "Care instrument e din metal, cu șase găuri?",
+    "o": [
+     "the tin whistle",
+     "the fiddle",
+     "the bodhrán",
+     "the harp"
+    ],
+    "a": 0,
+    "e": "Tin whistle."
+   },
+   {
+    "id": "e6i-m5",
+    "at": "instrumente",
+    "sec": "instrumente",
+    "t": "mcq",
+    "q": "Bodhrán-ul este…",
+    "o": [
+     "o tobă",
+     "o vioară",
+     "un cimpoi",
+     "o chitară"
+    ],
+    "a": 0,
+    "e": "Frame drum."
+   },
+   {
+    "id": "e6i-m6",
+    "at": "romania",
+    "sec": "romania",
+    "t": "mcq",
+    "q": "Care instrument românesc e de suflat?",
+    "o": [
+     "fluierul",
+     "cobza",
+     "țambalul",
+     "harpa"
+    ],
+    "a": 0,
+    "e": "Fluier = wind."
+   },
+   {
+    "id": "e6i-1",
+    "at": "final",
+    "sec": "traditie",
+    "t": "match",
+    "q": "Potrivește termenul cu sensul.",
+    "pairs": [
+     [
+      "oral tradition",
+      "tradiție orală"
+     ],
+     [
+      "bard",
+      "cântăreț-poet"
+     ],
+     [
+      "harp",
+      "harpă"
+     ],
+     [
+      "by heart",
+      "pe de rost"
+     ]
+    ],
+    "e": "Termeni din lecție."
+   },
+   {
+    "id": "e6i-2",
+    "at": "final",
+    "sec": "traditie",
+    "t": "mcq",
+    "q": "Cum se cântă la harpă?",
+    "o": [
+     "vertical",
+     "orizontal",
+     "doar în picioare",
+     "întors"
+    ],
+    "a": 0,
+    "e": "Played vertically."
+   },
+   {
+    "id": "e6i-3",
+    "at": "final",
+    "sec": "traditie",
+    "t": "mcq",
+    "q": "Manualul spune că celții au ajuns în Irlanda în…",
+    "o": [
+     "500 AD",
+     "500 BC",
+     "1500",
+     "2000"
+    ],
+    "a": 0,
+    "e": "La test: 500 AD (manual)."
+   },
+   {
+    "id": "e6i-4",
+    "at": "final",
+    "sec": "instrumente",
+    "t": "tf",
+    "q": "Uilleann pipes se umflă cu gura.",
+    "a": false,
+    "e": "Se umflă cu un burduf, ținut sub braț."
+   },
+   {
+    "id": "e6i-5",
+    "at": "final",
+    "sec": "instrumente",
+    "t": "mcq",
+    "q": "Un „céilí” este…",
+    "o": [
+     "o seară de dansuri populare",
+     "o tobă",
+     "o monedă",
+     "un cântec"
+    ],
+    "a": 0,
+    "e": "Folk-dance get-together."
+   },
+   {
+    "id": "e6i-6",
+    "at": "final",
+    "sec": "instrumente",
+    "t": "mcq",
+    "q": "Fiddle-ul diferă de vioara clasică prin…",
+    "o": [
+     "stilul de cântat",
+     "numărul de corzi",
+     "material",
+     "mărime"
+    ],
+    "a": 0,
+    "e": "Playing style."
+   },
+   {
+    "id": "e6i-7",
+    "at": "final",
+    "sec": "romania",
+    "t": "mcq",
+    "q": "Categoria „percussion” include…",
+    "o": [
+     "bodhrán",
+     "fiddle",
+     "tin whistle",
+     "harp"
+    ],
+    "a": 0,
+    "e": "Percussion = tobe."
+   },
+   {
+    "id": "e6i-8",
+    "at": "final",
+    "sec": "romania",
+    "t": "tf",
+    "q": "Naiul e un instrument de suflat.",
+    "a": true,
+    "e": "Wind instrument."
+   }
+  ],
+  "unit": "engleza-7-u6"
+ },
+ "my-life-in-music": {
+  "title": "Recapitulare: My life in music",
+  "subject": "Limba engleză",
+  "url": "engleza-7/my-life-in-music.html",
+  "q": [
+   {
+    "id": "e6z-m1",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Cum se numește forma „have been playing”?",
+    "o": [
+     "present perfect continuous",
+     "past simple",
+     "present simple",
+     "future"
+    ],
+    "a": 0,
+    "e": "have been + -ing."
+   },
+   {
+    "id": "e6z-m2",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Cu „How many…?” folosim de obicei…",
+    "o": [
+     "present perfect simple",
+     "present perfect continuous",
+     "past continuous",
+     "future"
+    ],
+    "a": 0,
+    "e": "Rezultat/număr."
+   },
+   {
+    "id": "e6z-m3",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "„Find out” înseamnă „a afla”.",
+    "a": true,
+    "e": "Find out."
+   },
+   {
+    "id": "e6z-m4",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„We have ___ playing in this band.”",
+    "o": [
+     "been",
+     "be",
+     "being",
+     "was"
+    ],
+    "a": 0,
+    "e": "have been playing."
+   },
+   {
+    "id": "e6z-m5",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Care e o propunere?",
+    "o": [
+     "How about a T-shirt?",
+     "He likes T-shirts.",
+     "I bought a T-shirt.",
+     "T-shirt is red."
+    ],
+    "a": 0,
+    "e": "How about…?"
+   },
+   {
+    "id": "e6z-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "„I've been waiting ___ nine o'clock.”",
+    "o": [
+     "since",
+     "for",
+     "from",
+     "at"
+    ],
+    "a": 0,
+    "e": "Moment = since."
+   },
+   {
+    "id": "e6z-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "„She ___ written 200 poems.”",
+    "o": [
+     "has",
+     "have",
+     "is",
+     "does"
+    ],
+    "a": 0,
+    "e": "She has written."
+   },
+   {
+    "id": "e6z-3",
+    "at": "final",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Potrivește verbul cu sensul.",
+    "pairs": [
+     [
+      "release",
+      "a lansa"
+     ],
+     [
+      "record",
+      "a înregistra"
+     ],
+     [
+      "run out of",
+      "a rămâne fără"
+     ],
+     [
+      "sort out",
+      "a rezolva"
+     ]
+    ],
+    "e": "Verbe din unitate."
+   },
+   {
+    "id": "e6z-4",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "„___ don't we get him a present?”",
+    "o": [
+     "Why",
+     "How",
+     "What",
+     "Who"
+    ],
+    "a": 0,
+    "e": "Why don't we…?"
+   },
+   {
+    "id": "e6z-5",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Găsește greșeala: „They've been studied for the test.”",
+    "o": [
+     "studied → studying",
+     "for → since",
+     "test → tests",
+     "been → was"
+    ],
+    "a": 0,
+    "e": "been + studying."
+   },
+   {
+    "id": "e6z-6",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Harpa apare pe monedele irlandeze de euro.",
+    "a": true,
+    "e": "Harpa celtică."
+   },
+   {
+    "id": "e6z-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„Music makes me ___ better.”",
+    "o": [
+     "feel",
+     "to feel",
+     "feeling",
+     "feels"
+    ],
+    "a": 0,
+    "e": "Make me + verb simplu."
+   },
+   {
+    "id": "e6z-8",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„The single came out two weeks ago” înseamnă că…",
+    "o": [
+     "a fost lansat",
+     "s-a pierdut",
+     "s-a terminat",
+     "a fost șters"
+    ],
+    "a": 0,
+    "e": "Come out = lansat."
+   }
+  ],
+  "unit": "engleza-7-u6"
  },
  "offering-encouragement": {
   "title": "Functions: Offering encouragement",
@@ -12496,6 +13982,635 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u5"
+ },
+ "perfect-continuous": {
+  "title": "Grammar: Present perfect continuous",
+  "subject": "Limba engleză",
+  "url": "engleza-7/perfect-continuous.html",
+  "q": [
+   {
+    "id": "e6b-m1",
+    "at": "forma",
+    "sec": "forma",
+    "t": "mcq",
+    "q": "Forma corectă pentru „he”:",
+    "o": [
+     "has been playing",
+     "have been playing",
+     "is been playing",
+     "has being playing"
+    ],
+    "a": 0,
+    "e": "He → has been + -ing."
+   },
+   {
+    "id": "e6b-m2",
+    "at": "forma",
+    "sec": "forma",
+    "t": "tf",
+    "q": "Verbul după „been” primește -ing.",
+    "a": true,
+    "e": "been + playing."
+   },
+   {
+    "id": "e6b-m3",
+    "at": "forma",
+    "sec": "forma",
+    "t": "mcq",
+    "q": "Cum se pronunță „been” într-o propoziție obișnuită?",
+    "o": [
+     "slab, /bɪn/",
+     "tare, /biːn/ mereu",
+     "ca „ben”",
+     "nu se pronunță"
+    ],
+    "a": 0,
+    "e": "În propoziție e slab."
+   },
+   {
+    "id": "e6b-m4",
+    "at": "folosiri",
+    "sec": "folosiri",
+    "t": "mcq",
+    "q": "„I've been practising since 10 am.” Folosirea este…",
+    "o": [
+     "situație care continuă, cu moment de început",
+     "acțiune în viitor",
+     "obicei din trecut",
+     "un fapt știintific"
+    ],
+    "a": 0,
+    "e": "Moment de început + continuă."
+   },
+   {
+    "id": "e6b-m5",
+    "at": "folosiri",
+    "sec": "folosiri",
+    "t": "mcq",
+    "q": "„___ two years.”",
+    "o": [
+     "For",
+     "Since",
+     "From",
+     "At"
+    ],
+    "a": 0,
+    "e": "Two years = durată."
+   },
+   {
+    "id": "e6b-m6",
+    "at": "greseli",
+    "sec": "greseli",
+    "t": "mcq",
+    "q": "Care propoziție e corectă?",
+    "o": [
+     "They've been studying since ten.",
+     "They've been studied since ten.",
+     "They being studying since ten.",
+     "They've being studying since ten."
+    ],
+    "a": 0,
+    "e": "have been + -ing."
+   },
+   {
+    "id": "e6b-1",
+    "at": "final",
+    "sec": "forma",
+    "t": "mcq",
+    "q": "„I ___ (write) songs since I was a teenager.”",
+    "o": [
+     "have been writing",
+     "has been writing",
+     "am been writing",
+     "have being writing"
+    ],
+    "a": 0,
+    "e": "Since + moment + I have been writing."
+   },
+   {
+    "id": "e6b-2",
+    "at": "final",
+    "sec": "forma",
+    "t": "mcq",
+    "q": "„We ___ playing together very long.” (negativ)",
+    "o": [
+     "haven't been",
+     "hasn't been",
+     "don't been",
+     "aren't been"
+    ],
+    "a": 0,
+    "e": "We haven't been playing."
+   },
+   {
+    "id": "e6b-3",
+    "at": "final",
+    "sec": "forma",
+    "t": "mcq",
+    "q": "„My dad ___ feeling well for a few days.”",
+    "o": [
+     "hasn't been",
+     "haven't been",
+     "isn't been",
+     "don't been"
+    ],
+    "a": 0,
+    "e": "Dad = he → hasn't."
+   },
+   {
+    "id": "e6b-4",
+    "at": "final",
+    "sec": "folosiri",
+    "t": "mcq",
+    "q": "Cum completezi: „She's red because she ___ in the sun all morning.”",
+    "o": [
+     "has been lying",
+     "have lying",
+     "is been lie",
+     "lied been"
+    ],
+    "a": 0,
+    "e": "Rezultat acum + durată."
+   },
+   {
+    "id": "e6b-5",
+    "at": "final",
+    "sec": "folosiri",
+    "t": "tf",
+    "q": "„Since” se folosește cu o durată, de exemplu „two hours”.",
+    "a": false,
+    "e": "Since + moment (10 am); for + durată."
+   },
+   {
+    "id": "e6b-6",
+    "at": "final",
+    "sec": "folosiri",
+    "t": "mcq",
+    "q": "„Dad is exhausted because he ___ in the garden ___ he got up.”",
+    "o": [
+     "has been working / since",
+     "have working / for",
+     "is work / since",
+     "worked / for"
+    ],
+    "a": 0,
+    "e": "Since he got up = moment."
+   },
+   {
+    "id": "e6b-7",
+    "at": "final",
+    "sec": "greseli",
+    "t": "mcq",
+    "q": "Găsește greșeala: „The dog's been barked for half an hour.”",
+    "o": [
+     "barked → barking",
+     "been → being",
+     "for → since",
+     "dog → dogs"
+    ],
+    "a": 0,
+    "e": "been + barking."
+   },
+   {
+    "id": "e6b-8",
+    "at": "final",
+    "sec": "greseli",
+    "t": "mcq",
+    "q": "Găsește greșeala: „He's being working here for over ten years.”",
+    "o": [
+     "being → been",
+     "working → work",
+     "for → since",
+     "over → on"
+    ],
+    "a": 0,
+    "e": "has been working."
+   }
+  ],
+  "unit": "engleza-7-u6"
+ },
+ "perfect-simple-vs-continuous": {
+  "title": "Grammar: Present perfect simple vs. continuous",
+  "subject": "Limba engleză",
+  "url": "engleza-7/perfect-simple-vs-continuous.html",
+  "q": [
+   {
+    "id": "e6g-m1",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "„She has written 200 poems.” pune accent pe…",
+    "o": [
+     "rezultat",
+     "durată",
+     "viitor",
+     "obicei"
+    ],
+    "a": 0,
+    "e": "Număr de poezii."
+   },
+   {
+    "id": "e6g-m2",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "Cu „How long…?” folosim de obicei…",
+    "o": [
+     "present perfect continuous",
+     "past simple",
+     "future",
+     "present simple"
+    ],
+    "a": 0,
+    "e": "Durată."
+   },
+   {
+    "id": "e6g-m3",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "tf",
+    "q": "„I have been knowing him for years” este corectă.",
+    "a": false,
+    "e": "Know nu se folosește la continuous."
+   },
+   {
+    "id": "e6g-m4",
+    "at": "look-out",
+    "sec": "look-out",
+    "t": "mcq",
+    "q": "„I'm playing the piano at the moment.” Timpul este…",
+    "o": [
+     "present continuous",
+     "present perfect continuous",
+     "past simple",
+     "present simple"
+    ],
+    "a": 0,
+    "e": "Acum."
+   },
+   {
+    "id": "e6g-m5",
+    "at": "look-out",
+    "sec": "look-out",
+    "t": "mcq",
+    "q": "Alege forma: „Michael ___ music for two years.” (studiază)",
+    "o": [
+     "has been studying",
+     "studies",
+     "is studying",
+     "study"
+    ],
+    "a": 0,
+    "e": "For two years."
+   },
+   {
+    "id": "e6g-m6",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "Dacă vezi „2,000 children”, alegi…",
+    "o": [
+     "present perfect simple",
+     "present perfect continuous",
+     "present simple",
+     "future"
+    ],
+    "a": 0,
+    "e": "Număr = simple."
+   },
+   {
+    "id": "e6g-1",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "„Mr Bosworth ___ more than 2,000 children.”",
+    "o": [
+     "has taught",
+     "has been teaching",
+     "teaches",
+     "taught been"
+    ],
+    "a": 0,
+    "e": "Rezultat/număr."
+   },
+   {
+    "id": "e6g-2",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "„He ___ since he was 22.” (a predat)",
+    "o": [
+     "has been teaching",
+     "has taught",
+     "is teaching",
+     "taught"
+    ],
+    "a": 0,
+    "e": "Since + durată."
+   },
+   {
+    "id": "e6g-3",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "„We need an umbrella. It ___.”",
+    "o": [
+     "'s raining",
+     "'s been rain",
+     "rains been",
+     "rained"
+    ],
+    "a": 0,
+    "e": "Acum: it's raining."
+   },
+   {
+    "id": "e6g-4",
+    "at": "final",
+    "sec": "look-out",
+    "t": "mcq",
+    "q": "„The ground is wet. It ___ for an hour.”",
+    "o": [
+     "'s been raining",
+     "'s raining",
+     "rains",
+     "is rained"
+    ],
+    "a": 0,
+    "e": "For an hour."
+   },
+   {
+    "id": "e6g-5",
+    "at": "final",
+    "sec": "look-out",
+    "t": "mcq",
+    "q": "„I can't talk now. I ___ a film.”",
+    "o": [
+     "'m watching",
+     "'ve been watch",
+     "watch",
+     "have been watched"
+    ],
+    "a": 0,
+    "e": "Acum."
+   },
+   {
+    "id": "e6g-6",
+    "at": "final",
+    "sec": "look-out",
+    "t": "tf",
+    "q": "„Michael is at university. He's studying music.” este despre ceva care se întâmplă acum, fără a spune de când.",
+    "a": true,
+    "e": "Present continuous."
+   },
+   {
+    "id": "e6g-7",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "Cum alegi între simple și continuous la „How many…?”",
+    "o": [
+     "simple",
+     "continuous",
+     "nici unul",
+     "future"
+    ],
+    "a": 0,
+    "e": "How many → rezultat."
+   },
+   {
+    "id": "e6g-8",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "Găsește greșeala: „They've been studied for the test.”",
+    "o": [
+     "studied → studying",
+     "for → since",
+     "the → a",
+     "been → was"
+    ],
+    "a": 0,
+    "e": "been + studying."
+   }
+  ],
+  "unit": "engleza-7-u6"
+ },
+ "phrasal-verbs-out": {
+  "title": "Vocabulary: Phrasal verbs with out",
+  "subject": "Limba engleză",
+  "url": "engleza-7/phrasal-verbs-out.html",
+  "q": [
+   {
+    "id": "e6h-m1",
+    "at": "sensuri",
+    "sec": "sensuri",
+    "t": "mcq",
+    "q": "„Run out of milk” înseamnă…",
+    "o": [
+     "a rămâne fără lapte",
+     "a fugi cu laptele",
+     "a cumpăra lapte",
+     "a vărsa laptele"
+    ],
+    "a": 0,
+    "e": "Run out of = a rămâne fără."
+   },
+   {
+    "id": "e6h-m2",
+    "at": "sensuri",
+    "sec": "sensuri",
+    "t": "mcq",
+    "q": "„A new single comes out” înseamnă că…",
+    "o": [
+     "apare în magazine",
+     "iese pe ușă",
+     "se termină",
+     "e foarte slab"
+    ],
+    "a": 0,
+    "e": "Come out = lansat."
+   },
+   {
+    "id": "e6h-m3",
+    "at": "sensuri",
+    "sec": "sensuri",
+    "t": "mcq",
+    "q": "„Find out” înseamnă…",
+    "o": [
+     "a afla",
+     "a pierde",
+     "a ieși",
+     "a lansa"
+    ],
+    "a": 0,
+    "e": "Find out."
+   },
+   {
+    "id": "e6h-m4",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "Care e corect?",
+    "o": [
+     "Sort it out.",
+     "Sort out it.",
+     "Out sort it.",
+     "Sort it of."
+    ],
+    "a": 0,
+    "e": "Pronume între părți."
+   },
+   {
+    "id": "e6h-m5",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "tf",
+    "q": "După „run out” vine „of”: „run out of time”.",
+    "a": true,
+    "e": "Run out of."
+   },
+   {
+    "id": "e6h-m6",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "Verbul lipsă: „We've ___ out of milk.”",
+    "o": [
+     "run",
+     "sorted",
+     "started",
+     "found"
+    ],
+    "a": 0,
+    "e": "Run out of."
+   },
+   {
+    "id": "e6h-1",
+    "at": "final",
+    "sec": "sensuri",
+    "t": "match",
+    "q": "Potrivește verbul cu sensul.",
+    "pairs": [
+     [
+      "start out",
+      "a începe o carieră"
+     ],
+     [
+      "find out",
+      "a afla"
+     ],
+     [
+      "come out",
+      "a apărea în magazine"
+     ],
+     [
+      "sort out",
+      "a rezolva"
+     ]
+    ],
+    "e": "Verbe cu out."
+   },
+   {
+    "id": "e6h-2",
+    "at": "final",
+    "sec": "sensuri",
+    "t": "mcq",
+    "q": "„Lots of famous musicians ___ out playing on the streets of London.”",
+    "o": [
+     "started",
+     "came",
+     "ran",
+     "found"
+    ],
+    "a": 0,
+    "e": "Started out."
+   },
+   {
+    "id": "e6h-3",
+    "at": "final",
+    "sec": "sensuri",
+    "t": "mcq",
+    "q": "„His fans ___ out and bought all the copies.”",
+    "o": [
+     "went",
+     "found",
+     "ran",
+     "sorted"
+    ],
+    "a": 0,
+    "e": "Went out."
+   },
+   {
+    "id": "e6h-4",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "„Come on, Luke. I'm sure we'll ___ something out.”",
+    "o": [
+     "find",
+     "go",
+     "start",
+     "come"
+    ],
+    "a": 0,
+    "e": "Find something out."
+   },
+   {
+    "id": "e6h-5",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "„I've ___ out of money.”",
+    "o": [
+     "run",
+     "sort",
+     "come",
+     "find"
+    ],
+    "a": 0,
+    "e": "Run out of."
+   },
+   {
+    "id": "e6h-6",
+    "at": "final",
+    "sec": "reguli",
+    "t": "tf",
+    "q": "„Run out money” (fără of) este corect.",
+    "a": false,
+    "e": "Run out of money."
+   },
+   {
+    "id": "e6h-7",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„We had some problems with the computer, but we ___ them out yesterday.”",
+    "o": [
+     "sorted",
+     "found",
+     "ran",
+     "started"
+    ],
+    "a": 0,
+    "e": "Sorted … out."
+   },
+   {
+    "id": "e6h-8",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„She's a famous singer now, but she ___ out as a dancer.”",
+    "o": [
+     "started",
+     "sorted",
+     "ran",
+     "found"
+    ],
+    "a": 0,
+    "e": "Started out as."
+   }
+  ],
+  "unit": "engleza-7-u6"
  },
  "phrasal-verbs": {
   "title": "Grammar: Phrasal verbs",
@@ -13123,6 +15238,217 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u5"
+ },
+ "rocks-greatest-failure": {
+  "title": "Reading: John Otway, rock’s greatest failure",
+  "subject": "Limba engleză",
+  "url": "engleza-7/rocks-greatest-failure.html",
+  "q": [
+   {
+    "id": "e6f-m1",
+    "at": "text",
+    "sec": "text",
+    "t": "mcq",
+    "q": "Când a lansat Otway primul disc?",
+    "o": [
+     "în 1972",
+     "în 1977",
+     "în 2002",
+     "în 2012"
+    ],
+    "a": 0,
+    "e": "1972."
+   },
+   {
+    "id": "e6f-m2",
+    "at": "text",
+    "sec": "text",
+    "t": "mcq",
+    "q": "Pe ce loc a ajuns „Really Free” în 1977?",
+    "o": [
+     "27",
+     "9",
+     "1",
+     "40"
+    ],
+    "a": 0,
+    "e": "Number 27."
+   },
+   {
+    "id": "e6f-m3",
+    "at": "text",
+    "sec": "text",
+    "t": "tf",
+    "q": "Fanii l-au ajutat pe Otway să aibă un al doilea hit.",
+    "a": true,
+    "e": "Au cumpărat Bunsen Burner."
+   },
+   {
+    "id": "e6f-m4",
+    "at": "rwd",
+    "sec": "rwd",
+    "t": "mcq",
+    "q": "„C” la exercițiul Right/Wrong/Doesn't say înseamnă…",
+    "o": [
+     "textul nu spune nimic despre asta",
+     "textul contrazice",
+     "textul confirmă",
+     "nu știu"
+    ],
+    "a": 0,
+    "e": "C = Doesn't say."
+   },
+   {
+    "id": "e6f-m5",
+    "at": "rwd",
+    "sec": "rwd",
+    "t": "mcq",
+    "q": "Textul nu spune nimic despre casa lui Otway. Răspunsul este…",
+    "o": [
+     "Doesn't say",
+     "Right",
+     "Wrong",
+     "Maybe"
+    ],
+    "a": 0,
+    "e": "Nu e în text."
+   },
+   {
+    "id": "e6f-m6",
+    "at": "vocabular",
+    "sec": "vocabular",
+    "t": "mcq",
+    "q": "„Chart” înseamnă…",
+    "o": [
+     "top, clasament",
+     "chitară",
+     "scenă",
+     "concert"
+    ],
+    "a": 0,
+    "e": "Chart = top."
+   },
+   {
+    "id": "e6f-1",
+    "at": "final",
+    "sec": "text",
+    "t": "mcq",
+    "q": "„Bunsen Burner” a ajuns pe locul…",
+    "o": [
+     "9",
+     "27",
+     "3",
+     "1"
+    ],
+    "a": 0,
+    "e": "Number nine."
+   },
+   {
+    "id": "e6f-2",
+    "at": "final",
+    "sec": "text",
+    "t": "tf",
+    "q": "Otway a scris două autobiografii.",
+    "a": true,
+    "e": "Two autobiographies."
+   },
+   {
+    "id": "e6f-3",
+    "at": "final",
+    "sec": "text",
+    "t": "mcq",
+    "q": "Ce a vrut Otway la 50 de ani?",
+    "o": [
+     "a second hit",
+     "o chitară",
+     "un film",
+     "un turneu"
+    ],
+    "a": 0,
+    "e": "A second hit."
+   },
+   {
+    "id": "e6f-4",
+    "at": "final",
+    "sec": "rwd",
+    "t": "mcq",
+    "q": "Textul spune că Otway a lansat primul disc în 1972. „Otway released his first record in 1980.” este…",
+    "o": [
+     "Wrong",
+     "Right",
+     "Doesn't say",
+     "Hit"
+    ],
+    "a": 0,
+    "e": "Contrazice textul."
+   },
+   {
+    "id": "e6f-5",
+    "at": "final",
+    "sec": "rwd",
+    "t": "tf",
+    "q": "Dacă un fapt e adevărat în realitate, dar nu e în text, la acest exercițiu se alege Right.",
+    "a": false,
+    "e": "Se alege Doesn't say."
+   },
+   {
+    "id": "e6f-6",
+    "at": "final",
+    "sec": "vocabular",
+    "t": "match",
+    "q": "Potrivește cuvântul cu sensul.",
+    "pairs": [
+     [
+      "hit",
+      "piesă de succes"
+     ],
+     [
+      "chart",
+      "top"
+     ],
+     [
+      "loyal",
+      "fidel"
+     ],
+     [
+      "reach",
+      "a ajunge la"
+     ]
+    ],
+    "e": "Cuvinte din text."
+   },
+   {
+    "id": "e6f-7",
+    "at": "final",
+    "sec": "vocabular",
+    "t": "mcq",
+    "q": "„He has been playing music for forty years.” Timpul este…",
+    "o": [
+     "present perfect continuous",
+     "present perfect simple",
+     "past simple",
+     "present simple"
+    ],
+    "a": 0,
+    "e": "has been playing."
+   },
+   {
+    "id": "e6f-8",
+    "at": "final",
+    "sec": "vocabular",
+    "t": "mcq",
+    "q": "„Loyal fans” sunt…",
+    "o": [
+     "fani fideli",
+     "fani furioși",
+     "fani noi",
+     "fani străini"
+    ],
+    "a": 0,
+    "e": "Loyal = fidel."
+   }
+  ],
+  "unit": "engleza-7-u6"
  },
  "school-email": {
   "title": "Writing: An email describing your school routine",
@@ -36462,4 +38788,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
