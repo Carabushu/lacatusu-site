@@ -1,0 +1,151 @@
+slug: amestecurile
+titlu: "Substanțe pure și amestecuri. Puritate"
+eticheta: "Chimie · Unitatea 1 · Lecția 5 din 6"
+intrebare: "De ce apa sărată fierbe mai greu decât apa pură?"
+intro: "Aproape nimic din ce vezi nu e „pur”. Afli cum deosebești o **substanță pură** de un **amestec**, ce sunt amestecurile **omogene** și **eterogene** și cum calculezi **puritatea**."
+durata: cam 30 de minute
+descriere: "Substanțe pure și amestecuri omogene și eterogene, puritatea unei substanțe și calculul ei, chimie clasa a VII-a, cu exerciții și joc de sortare."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei pahare: apă distilată, apă cu sare și apă cu nisip">
+  <g stroke="#fff" stroke-width="4" fill="none"><path d="M40 110 L50 260 L110 260 L120 110"/><path d="M160 110 L170 260 L230 260 L240 110"/><path d="M280 110 L290 260 L350 260 L360 110"/></g>
+  <path d="M44 150 L50 260 L110 260 L116 150 Z" fill="#a5d8ff" fill-opacity=".7"/>
+  <path d="M164 150 L170 260 L230 260 L236 150 Z" fill="#a5d8ff" fill-opacity=".7"/>
+  <path d="M284 150 L290 260 L350 260 L356 150 Z" fill="#a5d8ff" fill-opacity=".7"/>
+  <path d="M288 240 L291 260 L349 260 L352 240 Z" fill="#c9a66b"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-size="16" font-weight="700"><text x="80" y="295">pură</text><text x="200" y="295">omogen</text><text x="320" y="295">eterogen</text></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-size="16"><text x="80" y="325">apă distilată</text><text x="200" y="325">apă cu sare</text><text x="320" y="325">apă cu nisip</text></g>
+  </svg>
+desen_note:
+  "pură": "Substanța pură are compoziție bine determinată și constante fizice proprii: apa distilată fierbe la 100 °C."
+  "omogen": "Amestec omogen: particulele sunt repartizate uniform, compoziția și proprietățile sunt aceleași în tot amestecul (saramura, oțetul)."
+  "eterogen": "Amestec eterogen: particulele sunt neuniform repartizate; compoziția diferă de la un punct la altul (apă cu nisip, sol, lapte)."
+ghiceste:
+  intrebare: "Dizolvi două linguri de sare într-un litru de apă și fierbi. Când fierbe apa sărată?"
+  variante: "a) Sub 100 °C · b) Exact la 100 °C · c) Peste 100 °C"
+  raspuns: |
+    **c)** Un **amestec** nu fierbe la temperatura substanței pure: apa distilată fierbe la 100 °C, iar apa cu sare fierbe la o temperatură **mai mare**, cu atât mai mare cu cât sunt mai multe linguri de sare.
+toc_extra:
+- [puritate, romania, În România]
+sectiuni:
+- id: pure
+  titlu: "Substanță pură sau amestec?"
+  toc: Pure/amestecuri
+  md: |
+    Majoritatea substanțelor din natură nu sunt pure: stau alături de alte substanțe și formează **amestecuri**. Rocile și mineralele sunt amestecuri naturale; **aliajele** (bronz, oțel) sunt amestecuri cu proprietăți mai bune decât ale metalului din care provin.
+
+    Experimentele din manual arată diferențele:
+
+    - Apa distilată fierbe la 100 °C; **soluția de apă cu sare fierbe la temperatură mai mare**, și cu atât mai mare cu cât ai mai multă sare.
+    - Fierul și sulful se amestecă în **orice proporție**; fierul rămâne atras de magnet, sulful nu se dizolvă în apă, se topește și arde. **Componentele își păstrează proprietățile.**
+    - Amestecul de sulf, nisip și apă, încălzit, face să se evapore apa; sulful se topește și arde cu flacără albastră, într-un gaz cu miros înecăcios; nisipul nu se transformă.
+
+    | Substanța pură | Amestecul |
+    |---|---|
+    | compoziție bine determinată | componentele pot fi în rapoarte diferite |
+    | aceleași proprietăți în aceleași condiții | componentele își păstrează proprietățile |
+    | nu-și schimbă compoziția prin fenomene fizice | componentele se pot separa prin procedee fizice |
+    | temperaturi de fierbere și topire bine determinate | temperaturile depind de raportul substanțelor |
+    | densitate caracteristică | densitatea variază cu compoziția |
+
+    [[mini]]
+- id: tip
+  titlu: "Amestecuri omogene și eterogene"
+  toc: Omogene/eterogene
+  md: |
+    După compoziție, amestecurile sunt:
+
+    | Omogene | Eterogene |
+    |---|---|
+    | particulele sunt repartizate **uniform** | particulele sunt repartizate **neuniform** |
+    | aceeași compoziție și aceleași proprietăți în toată masa | compoziție și proprietăți diferite în puncte diferite |
+    | spirt medicinal, oțet, perhidrol, tinctură de iod, saramură | sol, aer poluat cu praf, sânge, lapte, apă cu ulei, petrol deversat în mare |
+
+    În tubul cu **piatră-vânătă** sau **zahăr** în apă, particulele sunt prea mici ca să le vezi: amestec omogen. Cu **cărbune** sau **nisip**, particulele se văd cu ochiul liber: amestec eterogen.
+
+    :::sortare Pură, omogen sau eterogen?
+    cutii: substanță pură | amestec omogen | amestec eterogen
+    - apa distilată | 1 | Compoziție bine determinată.
+    - fierul | 1 | Element.
+    - zahărul | 1 | Substanță pură.
+    - apa de mare | 2 | Săruri dizolvate uniform.
+    - spirtul medicinal | 2 | Alcool și apă.
+    - saramura | 2 | Sare dizolvată în apă.
+    - vinul | 2 | Amestec uniform.
+    - oțelul | 2 | Aliaj, amestec omogen.
+    - solul | 3 | Amestec natural neuniform.
+    - laptele | 3 | Eterogen.
+    - sângele | 3 | Eterogen.
+    - apa cu ulei | 3 | Două straturi.
+    - pulberea de cărbune în apă | 3 | Particulele se văd.
+    :::
+
+    [[lab tip]]
+
+    [[mini]]
+- id: puritate
+  titlu: "Puritatea"
+  toc: Puritate
+  md: |
+    În natură, substanțele sunt de obicei **impure**: conțin **impurități**. Cuprul pentru cabluri electrice trebuie să aibă puritatea mai mare de **99%**, ca să conducă bine curentul.
+
+    **Puritatea** (p) arată câtă substanță pură e în 100 de unități de masă sau de volum de substanță impură:
+
+    **p = m(substanță pură) / m(substanță impură) · 100**, unde m(impură) = m(pură) + m(impurități)
+
+    :::rezolvat Exemplu rezolvat: puritatea unui minereu
+    O probă de minereu de fier cântărește 250 g și conține 40 g de impurități. Care e puritatea?
+    - Masa de substanță pură: 250 g − 40 g = **210 g**.
+    - Puritatea: p = 210 / 250 · 100.
+    - Rezultat: **p = 84%**.
+    :::
+
+    :::randul Rândul tău: calcar
+    O probă de calcar cântărește 200 g și are puritatea 90%. Ce masă de substanță pură conține? (în grame)
+    raspuns: 180 | g
+    indiciu: p = m(pură) / m(impură) · 100; scoate m(pură).
+    rezolvare: m(pură) = p · m(impură) / 100 = 90 · 200 / 100 = **180 g**.
+    :::
+
+    :::ro Sare gemă din Slănic
+    **Salina Slănic Prahova** a început să fie exploatată în **1688** și are acum un spațiu excavat de aproximativ **2,9 milioane m³**, cu o diferență de nivel de aproximativ **208 m** între suprafață și baza minei. Sarea gemă extrasă nu e pură: conține impurități, iar puritatea ei se calculează ca la lecție.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Substanța pură** are compoziție bine determinată și **constante fizice** (temperatură de fierbere, topire, densitate)."
+- "**Amestecul** are componente în **rapoarte diferite**, care **își păstrează proprietățile** și se pot **separa fizic**."
+- "**Omogen**: aceeași compoziție în toată masa. **Eterogen**: compoziție diferită în puncte diferite."
+- "Soluția de apă cu sare **fierbe la o temperatură mai mare** decât apa distilată."
+- "**Puritatea** p = m(pură) / m(impură) · 100; m(impură) = m(pură) + m(impurități)."
+greseli:
+- ["Apa cu sare fierbe tot la 100 °C.", "Fierbe peste 100 °C; apa distilată fierbe la 100 °C."]
+- ["Aliajele sunt substanțe pure.", "Aliajele (oțelul, bronzul) sunt amestecuri."]
+- ["Puritatea = masa impurităților / masa probei.", "Puritatea = masa substanței pure / masa probei · 100."]
+glosar:
+- [substanță pură, "substanță cu compoziție bine determinată și constante fizice proprii"]
+- [amestec omogen, "amestec cu aceeași compoziție în toată masa lui"]
+- [amestec eterogen, "amestec cu compoziție diferită în puncte diferite"]
+- [impuritate, "substanță străină aflată într-o substanță"]
+- [puritate, "masa de substanță pură din 100 de unități de masă de substanță impură"]
+- [aliaj, "amestec cu proprietăți superioare metalului din care provine"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 1, lecția „Substanțe pure și amestecuri de substanțe. Puritate”."
+- "[Slănic mine](https://en.wikipedia.org/wiki/Sl%C4%83nic_mine) (Wikipedia): exploatare din 1688, 208 m, aprox. 2,9 milioane m³."
+- "Desenul și laboratorul sunt făcute special pentru această pagină; problemele sunt scrise de noi."
+linkuri_subsol:
+- [fenomenele.html, "Lecția anterioară: Fenomene fizice și fenomene chimice"]
+- [separarea.html, "Lecția următoare: Metode de separare a amestecurilor"]
+intrebari:
+- {id: "u1e-m1", at: pure, sec: pure, t: mcq, q: "Apa distilată fierbe la:", o: ["90 °C", "100 °C", "110 °C", "0 °C"], a: 1, e: "Substanța pură are temperatură de fierbere bine determinată."}
+- {id: "u1e-m2", at: pure, sec: pure, t: tf, q: "Componentele unui amestec își păstrează proprietățile.", a: true, e: "Fierul rămâne atras de magnet."}
+- {id: "u1e-m3", at: tip, sec: tip, t: mcq, q: "Oțetul este un amestec:", o: ["eterogen", "omogen", "pur", "organic"], a: 1, e: "Aceeași compoziție în toată masa."}
+- {id: "u1e-m4", at: tip, sec: tip, t: tf, q: "Laptele este un amestec omogen.", a: false, e: "Corect: este un amestec eterogen."}
+- {id: "u1e-m5", at: puritate, sec: puritate, t: num, q: "O probă de 50 g conține 5 g impurități. Puritatea (%):", a: 90, e: "45 / 50 · 100 = 90%."}
+- {id: "u1e-1", at: final, sec: pure, t: mcq, q: "Din fiecare pereche, substanța pură este:", o: ["apă potabilă", "apă distilată", "ser fiziologic", "sirop"], a: 1, e: "Apa distilată e pură; celelalte sunt amestecuri."}
+- {id: "u1e-2", at: final, sec: pure, t: tf, q: "Temperatura de fierbere a unui amestec depinde de compoziția lui.", a: true, e: "Aici diferă de substanța pură."}
+- {id: "u1e-3", at: final, sec: tip, t: match, q: "Asociază exemplul cu tipul de amestec.", pairs: [["apă de mare", "omogen"], ["naftalină și apă", "eterogen"], ["vin", "omogen"], ["pulbere de cărbune și apă", "eterogen"]], e: "Particulele se văd sau nu."}
+- {id: "u1e-4", at: final, sec: tip, t: mcq, q: "Particulele sunt repartizate neuniform într-un amestec:", o: ["omogen", "eterogen", "pur", "gazos"], a: 1, e: "Definiția amestecului eterogen."}
+- {id: "u1e-5", at: final, sec: puritate, t: num, q: "Din 80 g de probă, 72 g sunt substanță pură. Puritatea (%):", a: 90, e: "72 / 80 · 100 = 90%."}
+- {id: "u1e-6", at: final, sec: puritate, t: num, q: "Un minereu de 400 kg are 50 kg impurități. Masa de substanță pură (kg):", a: 350, e: "400 − 50 = 350 kg."}
+- {id: "u1e-7", at: final, sec: puritate, t: mcq, q: "Cuprul pentru conductoare electrice trebuie să aibă puritatea mai mare de:", o: ["50%", "80%", "99%", "10%"], a: 2, e: "Impuritățile îi scad conductibilitatea."}
+- {id: "u1e-8", at: final, sec: tip, t: tf, q: "Oțelul este un aliaj al fierului cu carbonul, deci un amestec.", a: true, e: "Aliajele sunt amestecuri."}

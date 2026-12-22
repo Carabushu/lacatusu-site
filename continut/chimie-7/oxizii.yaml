@@ -1,0 +1,124 @@
+slug: oxizii
+titlu: "Oxizi"
+eticheta: "Chimie · Unitatea 5 · Lecția 4 din 8"
+intrebare: "De ce rugina, nisipul și gheața sunt, toate trei, oxizi?"
+intro: "**Oxizii** sunt peste tot: în rugină, în nisip, în apă, în aerul pe care îl expiri. Înveți cum se scrie formula lor, cum se denumesc și ce raport de mase au elementele din ei."
+durata: cam 30 de minute
+descriere: "Oxizi, chimie clasa a VII-a: formula generală E₂Oₙ, denumirea oxizilor, oxizi micști, raportul de mase, exerciții cu rezolvări."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Formula generală a oxizilor E2On cu elementul și oxigenul">
+  <circle cx="130" cy="190" r="62" fill="#e8590c" stroke="#fff" stroke-width="5"/>
+  <circle cx="270" cy="190" r="46" fill="#e03131" stroke="#fff" stroke-width="5"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-weight="700"><text x="130" y="200" font-size="30">E</text><text x="270" y="200" font-size="30">O</text><text x="200" y="320" font-size="28">E₂Oₙ</text><text x="200" y="85" font-size="20">oxid</text></g>
+  </svg>
+desen_note:
+  "oxid": "Compus binar format din oxigen și un alt element."
+  "E₂Oₙ": "Formula generală a oxizilor: E este elementul legat de oxigen, iar n e valența lui."
+ghiceste:
+  intrebare: "Care dintre aceste substanțe e un oxid?"
+  variante: "a) Sarea de bucătărie, NaCl · b) Apa, H₂O · c) Acidul clorhidric, HCl"
+  raspuns: |
+    **b)** **Apa** (oxidul de hidrogen) e un compus al oxigenului cu hidrogenul, deci un oxid. NaCl nu conține oxigen, iar HCl e un acid.
+sectiuni:
+- id: formula
+  titlu: "Ce sunt oxizii și cum le scriem formula"
+  toc: Formula
+  md: |
+    **Oxizii** sunt compuși binari (din două elemente) în care unul dintre elemente este **oxigenul**. Formula generală este **E₂Oₙ**, unde E e celălalt element (metal sau nemetal), iar n e **valența** lui (oxigenul are valența II).
+
+    Formula se scrie cu **regula în cruce**: valența unui element devine indicele celuilalt, iar dacă se poate, indicii se simplifică.
+    - Na (I) și O (II) → **Na₂O**
+    - Fe (III) și O (II) → **Fe₂O₃**
+    - C (IV) și O (II) → C₂O₄, simplificat **CO₂**
+    - Ca (II) și O (II) → Ca₂O₂, simplificat **CaO**
+
+    **Denumirea:** „oxid de” + numele elementului (la elementele cu mai multe valențe, valența se scrie cu cifre romane în paranteză): Na₂O = oxid de sodiu, CaO = oxid de calciu, Fe₂O₃ = oxid de fier (III), CO₂ = dioxid de carbon.
+
+    :::cards
+    **În jurul tău** SiO₂ (dioxid de siliciu) e nisipul și cuarțul.
+    **În jurul tău** Fe₂O₃ e componenta principală a ruginii.
+    **În jurul tău** H₂O e cel mai răspândit oxid de pe Pământ.
+    :::
+
+    [[lab denumire]]
+
+    [[mini]]
+- id: mase
+  titlu: "Raportul de mase și compoziția"
+  toc: Calcule
+  md: |
+    Într-un oxid, elementele sunt într-un raport de mase **constant**, calculat din masele atomice (O = 16; Ca = 40; S = 32; Zn = 65; Fe = 56; Cr = 52).
+
+    Pentru CaO: m(Ca) : m(O) = 40 : 16 = **5 : 2**. Deci în 56 g de CaO sunt 40 g Ca și 16 g O.
+
+    :::rezolvat Exemplu rezolvat: masa de oxid
+    Ce masă de ZnO conține aceeași masă de oxigen ca 64 g SO₂? (A: Zn = 65, S = 32, O = 16.)
+    - În SO₂: M = 32 + 2·16 = 64 g/mol, deci 64 g SO₂ = 1 mol, cu 2 · 16 = 32 g de oxigen.
+    - În ZnO, 16 g de oxigen sunt legați de 65 g Zn (M = 81 g/mol; 1 mol ZnO are 16 g O).
+    - Pentru 32 g de oxigen trebuie 2 mol ZnO.
+    - m(ZnO) = 2 · 81 = **162 g**.
+    :::
+
+    :::randul Rândul tău: oxid de calciu
+    Ce masă de oxid de calciu (CaO, M = 56 g/mol) conține 8 g de oxigen? (A: O = 16.)
+    raspuns: 28 | g
+    indiciu: 56 g de CaO conțin 16 g de oxigen.
+    rezolvare: 8 g oxigen = jumătate din 16 g, deci jumătate din 56 g de CaO: **28 g**.
+    :::
+
+    [[mini]]
+- id: micsti
+  titlu: "Oxizi micști și utilizări"
+  toc: Micști
+  md: |
+    Unii oxizi, numiți **micști**, se comportă ca și cum ar fi un amestec de doi oxizi ai aceluiași element. De exemplu, **Fe₃O₄** (oxid feroferic) conține FeO și Fe₂O₃ (FeO · Fe₂O₃); **Pb₃O₄** e minium.
+
+    Utilizări: CaO (var nestins) la construcții, SiO₂ la sticlă, Fe₂O₃ la obținerea fierului, TiO₂ ca pigment alb, CO₂ în băuturile acidulate.
+
+    :::sortare Oxid sau nu?
+    cutii: oxid | nu e oxid
+    - CaO | 1 | Calciu + oxigen.
+    - SO₂ | 1 | Sulf + oxigen.
+    - Fe₂O₃ | 1 | Fier + oxigen.
+    - H₂O | 1 | Hidrogen + oxigen.
+    - NaOH | 2 | Are și hidrogen: e bază.
+    - HCl | 2 | Nu are oxigen: e acid.
+    - NaCl | 2 | Nu are oxigen: e sare.
+    - H₂SO₄ | 2 | Are trei elemente: e acid.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Oxizii** sunt compuși binari ai **oxigenului** cu alt element; formula generală **E₂Oₙ**."
+- "Formula se scrie cu **regula în cruce**; indicii se simplifică (CO₂, CaO)."
+- "Denumire: „**oxid de** …”, cu valența în cifre romane (oxid de fier (III))."
+- "Raportul de mase în CaO: Ca : O = **5 : 2** (40 : 16)."
+- "**Oxizii micști** (Fe₃O₄, Pb₃O₄) se comportă ca un amestec de doi oxizi."
+greseli:
+- ["H₂SO₄ e un oxid, are oxigen.", "Oxid = doar două elemente, unul oxigen."]
+- ["Formula oxidului de aluminiu e AlO.", "Al (III), O (II) → Al₂O₃."]
+- ["CaO: raport de mase 1 : 1.", "40 : 16 = 5 : 2."]
+glosar:
+- [oxid, "compus binar al oxigenului cu alt element"]
+- [valență, "numărul de legături pe care le poate face un atom"]
+- [oxid mixt, "oxid care se comportă ca un amestec de doi oxizi ai aceluiași element"]
+- [compus binar, "substanță formată din două elemente"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 5, lecția „Oxizi”."
+- "Desenul și laboratorul sunt făcute special pentru această pagină."
+linkuri_subsol:
+- [substante-compuse.html, "Lecția anterioară: Substanțe compuse. Clasificare"]
+- [bazele.html, "Lecția următoare: Baze"]
+intrebari:
+- {id: "u5d-m1", at: formula, sec: formula, t: mcq, q: "Formula oxidului de sodiu este:", o: ["NaO", "Na₂O", "NaO₂", "Na₂O₂"], a: 1, e: "Na (I), O (II) → Na₂O."}
+- {id: "u5d-m2", at: formula, sec: formula, t: tf, q: "CO₂ se obține din C₂O₄ prin simplificare.", a: true, e: "Indicii se simplifică prin 2."}
+- {id: "u5d-m3", at: mase, sec: mase, t: num, q: "Raportul de mase în CaO e Ca : O = x : 2. Cât e x?", a: 5, e: "40 : 16 = 5 : 2."}
+- {id: "u5d-m4", at: micsti, sec: micsti, t: mcq, q: "Fe₃O₄ este un oxid:", o: ["acid", "mixt", "bazic", "neutru"], a: 1, e: "FeO · Fe₂O₃."}
+- {id: "u5d-1", at: final, sec: formula, t: mcq, q: "Formula oxidului de fier (III):", o: ["FeO", "Fe₂O₃", "Fe₃O₂", "Fe₂O"], a: 1, e: "Fe (III), O (II) → Fe₂O₃."}
+- {id: "u5d-2", at: final, sec: formula, t: tf, q: "Oxigenul din oxizi are valența II.", a: true, e: "Regula în cruce se bazează pe valență."}
+- {id: "u5d-3", at: final, sec: formula, t: mcq, q: "SiO₂ se numește:", o: ["oxid de sodiu", "dioxid de siliciu", "oxid de sulf", "siliciură"], a: 1, e: "Nisipul."}
+- {id: "u5d-4", at: final, sec: mase, t: num, q: "Câte grame de calciu sunt în 56 g de CaO? (Ca = 40, O = 16)", a: 40, e: "56 − 16 = 40 g."}
+- {id: "u5d-5", at: final, sec: mase, t: mcq, q: "Raportul de mase C : O în CO₂ (C = 12, O = 16) este:", o: ["3 : 8", "1 : 2", "3 : 4", "12 : 16"], a: 0, e: "12 : 32 = 3 : 8."}
+- {id: "u5d-6", at: final, sec: micsti, t: tf, q: "H₂SO₄ este un oxid.", a: false, e: "Corect: e un acid, cu trei elemente."}
+- {id: "u5d-7", at: final, sec: micsti, t: match, q: "Asociază oxidul cu utilizarea.", pairs: [["CaO", "var nestins"], ["SiO₂", "nisip, sticlă"], ["Fe₂O₃", "rugină"], ["CO₂", "băuturi acidulate"]], e: "Oxizi folosiți."}
+- {id: "u5d-8", at: final, sec: micsti, t: mcq, q: "Fe₃O₄ conține:", o: ["FeO și Fe₂O₃", "doar Fe₂O₃", "doar FeO", "Fe și O₂"], a: 0, e: "Oxid mixt."}

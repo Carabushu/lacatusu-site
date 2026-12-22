@@ -1,0 +1,142 @@
+slug: separarea
+titlu: "Metode de separare a amestecurilor"
+eticheta: "Chimie · Unitatea 1 · Lecția 6 din 6"
+intrebare: "Cum scoți sarea din apa mării sau apa curată din noroi?"
+intro: "Multe metode de separare merg pe **diferențe de proprietăți fizice**. Afli **decantarea**, **filtrarea**, separarea cu **pâlnia de separare**, **cristalizarea** și **distilarea**."
+durata: cam 30 de minute
+descriere: "Metode de separare a amestecurilor, chimie clasa a VII-a: decantare, filtrare, pâlnie de separare, cristalizare, distilare, ce metodă alegi și joc de ordonare."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Pâlnie cu hârtie de filtru deasupra unui pahar și un balon de distilare">
+  <path d="M60 90 L170 90 L130 170 L100 170 Z" fill="#a5d8ff" fill-opacity=".5" stroke="#fff" stroke-width="4"/>
+  <rect x="108" y="170" width="14" height="40" fill="#a5d8ff" fill-opacity=".6"/>
+  <path d="M70 230 L80 330 L150 330 L160 230" fill="none" stroke="#fff" stroke-width="4"/>
+  <path d="M75 280 L80 330 L150 330 L155 280 Z" fill="#74c0fc"/>
+  <circle cx="290" cy="300" r="40" fill="#a5d8ff" fill-opacity=".5" stroke="#fff" stroke-width="4"/>
+  <path d="M290 260 L290 160 L350 120" fill="none" stroke="#fff" stroke-width="6"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-size="19" font-weight="700"><text x="115" y="60">filtrare</text><text x="300" y="100">distilare</text></g>
+  </svg>
+desen_note:
+  "filtrare": "Separă un amestec eterogen solid-lichid cu ajutorul unui filtru care lasă să treacă doar lichidul (filtratul)."
+  "distilare": "Separă lichidele dintr-un amestec omogen prin vaporizare, apoi condensarea vaporilor; se bazează pe temperaturile de fierbere diferite."
+ghiceste:
+  intrebare: "Ai apă amestecată cu praf de cretă. Cum o limpezești?"
+  variante: "a) O fierbi · b) O treci printr-o hârtie de filtru · c) O amesteci cu sare"
+  raspuns: |
+    **b)** Praful de cretă e solid și nu se dizolvă; îl **filtrezi**: apa trece, solidul rămâne pe hârtie. Fierberea ar lăsa creta în balon.
+toc_extra:
+- [omogene, romania, În România]
+sectiuni:
+- id: eterogene
+  titlu: "Amestecuri eterogene"
+  toc: Eterogene
+  md: |
+    Separarea componentelor e necesară pentru a obține substanțe utile. Metodele se bazează pe proprietăți fizice ale componentelor (densitate, solubilitate, temperaturi de fierbere).
+
+    :::cards
+    **Decantare** separă solid insolubil de lichid: solidul **sedimentează** pe fundul vasului, iar lichidul se scurge în alt vas, cu ajutorul baghetei (nisip și apă).
+    **Pâlnie de separare** pentru două **lichide nemiscibile**: stratul cu densitatea mai mare e jos (apă și ulei).
+    **Filtrare** amestec solid-lichid cu particule fine (apă și sulf pulbere); lichidul care trece prin hârtia de filtru se numește **filtrat**.
+    :::
+
+    **Cum faci un filtru simplu:** împăturești hârtia în patru, desfaci o foaie de celelalte trei, obții un con și îl așezi în pâlnie.
+
+    Utilizări: purificarea apei potabile, filtrul de la robinet, filtrul de ulei de la automobile.
+
+    [[mini]]
+- id: omogene
+  titlu: "Amestecuri omogene"
+  toc: Omogene
+  md: |
+    :::cards
+    **Cristalizare** separă un **solid dizolvat** dintr-un lichid (sare și apă): prin încălzire, apa (**solventul**) se evaporă, iar solidul **cristalizează**. Apa nu se recuperează.
+    **Distilare** separă două lichide miscibile cu temperaturi de fierbere diferite (alcool etilic 78 °C, apă 100 °C): se vaporizează, apoi vaporii se **condensează**. Lichidul colectat e **distilatul**; ce rămâne în balon e **reziduul**.
+    :::
+
+    Cristalizarea și distilarea au loc **cu schimbare a stării de agregare**; decantarea și filtrarea nu schimbă starea.
+
+    Distilarea **fracționată** separă țițeiul în gaze, benzină, petrol lampant, motorină, păcură.
+
+    :::ro Primul oraș luminat cu petrol lampant
+    În **1857**, **Bucureștiul** a devenit primul oraș din lume iluminat cu **lămpi cu petrol lampant** (aproximativ 1000 de lămpi), iar la **Ploiești** a intrat în funcțiune în același an rafinăria investitorului **Teodor Mehedințeanu**, prima rafinărie modernă din țară. Petrolul lampant se obține din țiței prin **distilare**.
+    :::
+
+    [[lab metode]]
+
+    :::ordine Cum desparți nisipul și sarea
+    intrebare: Un pahar conține apă, sare dizolvată și nisip. Pune în ordine operațiile pentru a le obține separat.
+    - Lași amestecul să sedimenteze și torni lichidul peste hârtia de filtru | Decantare, apoi filtrare: nisipul rămâne.
+    - Colectezi filtratul (apa cu sare) | Soluția a trecut prin filtru.
+    - Încălzești filtratul într-o capsulă, până se evaporă apa | Apa se evaporă (cristalizare).
+    - Rămâne sarea cristalizată în capsulă | Substanța dizolvată se separă.
+    :::
+
+    [[mini]]
+- id: ordine
+  titlu: "Ce metodă alegi?"
+  toc: Ordinea
+  md: |
+    :::rezolvat Exemplu rezolvat: apă, sare și praf de cretă
+    Ai un amestec de apă, sare dizolvată și praf de cretă. Cum obții sarea?
+    - Tipul amestecului: apa cu sare e omogenă; cu creta e eterogen.
+    - Mai întâi **filtrarea**: creta rămâne pe hârtie, iar saramura trece în filtrat.
+    - Apoi **cristalizarea**: încălzești saramura până se evaporă apa.
+    - În capsulă rămâne **sarea**.
+    :::
+
+    :::randul Rândul tău: alcool și apă
+    Cum se numește metoda prin care separi alcoolul etilic de apă (două lichide cu temperaturi de fierbere diferite)?
+    raspuns: distilare / distilarea
+    indiciu: Se vaporizează lichidul cu temperatura de fierbere mai mică.
+    rezolvare: Alcoolul fierbe la 78 °C, apa la 100 °C: la **distilare** alcoolul se vaporizează primul și se condensează în refrigerent.
+    :::
+
+    :::sortare Metoda de separare potrivită
+    cutii: decantare | filtrare | cristalizare | distilare | pâlnie de separare
+    - nisip și apă | 1 | Nisipul sedimentează.
+    - apă și pulbere de sulf | 2 | Particule fine.
+    - apă și sare dizolvată (sarea e ce vrei) | 3 | Apa se evaporă.
+    - apă și alcool etilic | 4 | Fierb la temperaturi diferite.
+    - apă și ulei | 5 | Lichide nemiscibile.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Decantare** și **filtrare**: amestecuri **eterogene** solid-lichid, **fără** schimbarea stării de agregare."
+- "**Pâlnia de separare**: două lichide **nemiscibile**, stratul cu densitate mai mare e jos."
+- "**Cristalizare**: separă solidul dizolvat; **solventul** se evaporă."
+- "**Distilare**: lichide cu **temperaturi de fierbere** diferite; **distilat** și **reziduu**."
+- "**Distilarea fracționată** separă componentele țițeiului."
+greseli:
+- ["Prin filtrare separi sarea dizolvată din apă.", "Sarea dizolvată trece prin filtru; o separi prin cristalizare."]
+- ["Distilarea e pentru amestecuri eterogene.", "Distilarea se folosește la amestecuri omogene lichid-lichid."]
+- ["Alcoolul fierbe la 100 °C.", "Alcoolul fierbe la 78 °C, apa la 100 °C."]
+glosar:
+- [decantare, "separarea unui solid insolubil de lichid, prin sedimentare"]
+- [filtrare, "separarea unui solid de lichid cu un filtru"]
+- [cristalizare, "separarea unui solid dizolvat prin evaporarea solventului"]
+- [distilare, "separarea lichidelor prin vaporizare, apoi condensare"]
+- [distilat, "lichidul colectat la distilare"]
+- [reziduu, "ce rămâne în balonul de distilare"]
+- [filtrat, "lichidul care trece prin hârtia de filtru"]
+- [lichide nemiscibile, "lichide care nu se amestecă"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 1, lecția „Metode de separare a amestecurilor de substanțe”."
+- "[Romanian city, first in the world illuminated with kerosene lamps](https://www.romania-insider.com/life/160-years-bucharest-kerosene-lamps) (Romania Insider): 1857, aprox. 1000 de lămpi, rafinăria Mehedințeanu din Ploiești."
+- "Desenul și laboratorul sunt făcute special pentru această pagină."
+linkuri_subsol:
+- [amestecurile.html, "Lecția anterioară: Substanțe pure și amestecuri. Puritate"]
+- [substantele-in-natura.html, "Recapitulare: Chimia și viața"]
+intrebari:
+- {id: "u1f-m1", at: eterogene, sec: eterogene, t: mcq, q: "Nisipul din apă se separă prin:", o: ["cristalizare", "decantare", "distilare", "evaporare"], a: 1, e: "Nisipul sedimentează."}
+- {id: "u1f-m2", at: eterogene, sec: eterogene, t: tf, q: "Filtratul este lichidul care trece prin hârtia de filtru.", a: true, e: "Definiție."}
+- {id: "u1f-m3", at: omogene, sec: omogene, t: tf, q: "La distilare, lichidul cu temperatura de fierbere mai mică se vaporizează primul.", a: true, e: "Alcool 78 °C, apă 100 °C."}
+- {id: "u1f-m4", at: omogene, sec: omogene, t: mcq, q: "Sarea din apă se obține prin:", o: ["decantare", "filtrare", "cristalizare", "separare cu pâlnia"], a: 2, e: "Apa se evaporă."}
+- {id: "u1f-m5", at: ordine, sec: ordine, t: mcq, q: "Apa cu ulei se separă cu:", o: ["pâlnia de separare", "hârtia de filtru", "spirtiera", "mojarul"], a: 0, e: "Lichide nemiscibile."}
+- {id: "u1f-1", at: final, sec: eterogene, t: mcq, q: "Decantarea se bazează pe diferența de:", o: ["culoare", "densitate", "gust", "formă"], a: 1, e: "Solidul mai dens sedimentează."}
+- {id: "u1f-2", at: final, sec: eterogene, t: match, q: "Asociază amestecul cu metoda.", pairs: [["alcool și praf de cretă", "filtrare"], ["pietriș și apă", "decantare"], ["apă și pulbere de cărbune", "filtrare"], ["apă și ulei", "pâlnie de separare"]], e: "Solid-lichid: decantare sau filtrare; lichide nemiscibile: pâlnie."}
+- {id: "u1f-3", at: final, sec: omogene, t: tf, q: "Cristalizarea separă componentele unui amestec omogen solid-lichid.", a: true, e: "Apa se evaporă."}
+- {id: "u1f-4", at: final, sec: omogene, t: mcq, q: "Distilarea se bazează pe diferența de:", o: ["densitate", "temperaturi de fierbere", "culoare", "solubilitate"], a: 1, e: "Substanțele fierb la temperaturi diferite."}
+- {id: "u1f-5", at: final, sec: omogene, t: mcq, q: "Ce rămâne în balonul de distilare se numește:", o: ["distilat", "filtrat", "reziduu", "cristal"], a: 2, e: "Distilatul se colectează."}
+- {id: "u1f-6", at: final, sec: ordine, t: tf, q: "Decantarea și filtrarea schimbă starea de agregare a componentelor.", a: false, e: "Corect: nu o schimbă; cristalizarea și distilarea o schimbă."}
+- {id: "u1f-7", at: final, sec: omogene, t: mcq, q: "Din țiței se obțin prin distilare fracționată:", o: ["numai apă", "benzină, motorină, păcură", "sare", "oțet"], a: 1, e: "Și gaze, petrol lampant."}
+- {id: "u1f-8", at: final, sec: ordine, t: tf, q: "Apa cu sare dizolvată se separă prin filtrare simplă.", a: false, e: "Corect: sarea dizolvată trece prin filtru; se folosește cristalizarea."}

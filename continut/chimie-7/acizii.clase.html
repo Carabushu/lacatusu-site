@@ -1,0 +1,51 @@
+<div class="lab" id="lab-acid">
+<h3>Laborator: acizi, formule și nume</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="acid-grid" role="group" aria-label="Acizi"></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Hidracizi: fără oxigen; oxiacizi: au și oxigen în radical. Diluarea: acidul în apă, nu invers.</p>
+</div>
+<style>
+#lab-acid .acid-grid{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+#lab-acid .acid-grid button{min-height:48px;min-width:48px;padding:6px 12px;font-size:1rem;border-radius:12px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;text-align:center}
+#lab-acid .acid-grid button[aria-pressed="true"]{border-color:var(--acc,#0b4f8a);background:rgba(11,79,138,.12);font-weight:700}
+#lab-acid .acid-grid .em{display:block;font-size:1.5rem;line-height:1.2}
+#lab-acid .acid-opt{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+#lab-acid .acid-opt button{min-height:44px;padding:6px 12px;border-radius:10px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;font-size:1rem}
+#lab-acid .out{margin-top:8px}
+</style>
+<script>
+{
+const lab = document.getElementById('lab-acid'), grid = lab.querySelector('.acid-grid'), out = lab.querySelector('.out');
+const IT = [["🟥", "HCl", "Acid clorhidric, <b>hidracid</b>. În sucul gastric (0,1–0,5%). Medicamente, gelatină."], ["🟡", "H₂S", "Acid sulfhidric, <b>hidracid</b>."], ["🟧", "H₂SO₄", "Acid sulfuric, <b>oxiacid</b>. Acumulatori auto, detergenți, mase plastice. Se diluează turnând acidul în apă."], ["🟦", "HNO₃", "Acid azotic, <b>oxiacid</b>. Explozivi, îngrășăminte, coloranți."], ["⬜", "H₃PO₄", "Acid fosforic, <b>oxiacid</b>, solid."], ["🥤", "H₂CO₃", "Acid carbonic, <b>oxiacid</b>; soluția lui e apa carbogazoasă."], ["🟨", "HNO₂", "Acid azotos: azotul cu valență inferioară (-os)."]];
+const Q = [["HCl este:", ["oxiacid", "hidracid", "bază", "sare"], 1, "Nu conține oxigen."], ["H₂SO₄ se numește:", ["acid sulfuros", "acid sulfuric", "acid sulfhidric", "acid sulfat"], 1, "Valența superioară: -ic."], ["H₂S se numește:", ["acid sulfuric", "acid sulfuros", "acid sulfhidric", "acid sulfat"], 2, "Hidracid: -hidric."], ["La diluarea acidului sulfuric:", ["torni apa în acid", "torni acidul în apă, sub agitare", "nu contează", "încălzești mult"], 1, "Dizolvarea e puternic exotermă."], ["Acidul din sucul gastric este:", ["sulfuric", "azotic", "clorhidric", "fosforic"], 2, "Acidul clorhidric."], ["Soluția acidului carbonic este:", ["sucul gastric", "apa carbogazoasă", "oțetul", "amoniacul"], 1, "Apa carbogazoasă."]];
+let joc = false;
+function esc(s){return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function explora(sel) {
+  grid.innerHTML = IT.map((x, i) => `<button data-i="${i}" aria-pressed="${i === sel}"><span class="em" aria-hidden="true">${x[0]}</span>${esc(x[1])}</button>`).join('');
+  grid.querySelectorAll('[data-i]').forEach(b => b.addEventListener('click', () => { const i = +b.dataset.i; explora(i); out.innerHTML = `<b>${esc(IT[i][1])}.</b> ${IT[i][2]}`; grid.querySelector(`[data-i="${i}"]`).focus(); }));
+  if (sel < 0) out.innerHTML = 'Atinge un acid și vezi tipul, numele și utilizarea.';
+}
+let ord = [], k = 0, ok = 0, prima = true;
+function intreaba() {
+  grid.innerHTML = '';
+  if (k >= ord.length) { out.innerHTML = `<b>Gata: ${ok} din ${ord.length} din prima încercare.</b> Apasă din nou „Provocare” pentru altă ordine.`; return; }
+  const q = Q[ord[k]];
+  out.innerHTML = `<b>${k + 1} din ${ord.length}:</b> ${q[0]}<div class="acid-opt">${q[1].map((o, i) => `<button data-a="${i}">${esc(o)}</button>`).join('')}</div><div class="fb" style="margin-top:8px"></div>`;
+  out.querySelectorAll('[data-a]').forEach(b => b.addEventListener('click', () => {
+    const fb = out.querySelector('.fb');
+    if (+b.dataset.a === q[2]) {
+      if (prima) ok++; prima = true; out.querySelectorAll('[data-a]').forEach(x => x.disabled = true);
+      fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q[3]} <button class="nxt" style="min-height:44px;margin-left:6px">${k + 1 < ord.length ? 'Următoarea ▸' : 'Vezi scorul ▸'}</button>`;
+      fb.querySelector('.nxt').addEventListener('click', () => { k++; intreaba(); }); fb.querySelector('.nxt').focus();
+    } else { prima = false; b.disabled = true; fb.innerHTML = '<span style="color:var(--bad)">✘ Nu încă.</span> Încearcă altă variantă.'; }
+  }));
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  joc = b.dataset.m === 'joc';
+  if (joc) { ord = Q.map((x, i) => i).sort(() => Math.random() - .5).slice(0, 6); k = 0; ok = 0; prima = true; intreaba(); } else explora(-1);
+}));
+explora(-1);
+}
+</script>
