@@ -1,0 +1,127 @@
+slug: proprietatile
+titlu: "Proprietăți ale substanțelor"
+eticheta: "Chimie · Unitatea 1 · Lecția 3 din 6"
+intrebare: "Cum recunoști o substanță fără să o guști?"
+intro: "Sarea și zahărul sunt albe și se dizolvă în apă. Cum le deosebești? Afli ce sunt **proprietățile fizice** (observabile și măsurabile) și **proprietățile chimice** și cum calculezi **densitatea**."
+durata: cam 25 de minute
+descriere: "Proprietăți fizice și chimice ale substanțelor, clasa a VII-a: observabile, măsurabile, mecanice, densitatea, conductibilitatea și exerciții cu joc de sortare."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei substanțe: cupru, sare și zahăr, cu proprietățile lor">
+  <rect x="35" y="110" width="90" height="70" rx="8" fill="#c8693a" stroke="#fff" stroke-width="3"/>
+  <rect x="155" y="110" width="90" height="70" rx="8" fill="#f1f3f5" stroke="#fff" stroke-width="3"/>
+  <rect x="275" y="110" width="90" height="70" rx="8" fill="#e9ecef" stroke="#fff" stroke-width="3"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-size="18" font-weight="700"><text x="80" y="215">cupru</text><text x="200" y="215">sare</text><text x="320" y="215">zahăr</text></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-size="17"><text x="200" y="285">proprietăți fizice și chimice</text><text x="200" y="320">le recunoști și le măsori</text></g>
+  </svg>
+desen_note:
+  "cupru": "Cuprul e un solid roșiatic, plastic, insolubil în apă, care conduce curentul electric."
+  "sare": "Sarea de bucătărie e solidă, albă, inodoră, sfărâmicioasă și solubilă în apă (amestecul se numește saramură); nu conduce curentul electric."
+  "zahăr": "Zahărul e solid, alb, inodor, sfărâmicios, solubil în apă (amestecul se numește sirop)."
+ghiceste:
+  intrebare: "Sarea și zahărul sunt solide albe și se dizolvă în apă. Prin ce se deosebesc ușor, în bucătărie?"
+  variante: "a) Prin culoare · b) Prin gust · c) Prin starea de agregare"
+  raspuns: |
+    **b)** Gustul. În bucătărie îl folosești la alimente, dar **în laborator e interzis să guști** substanțele: acolo se compară alte proprietăți (de exemplu cum se comportă la încălzire).
+sectiuni:
+- id: fizice
+  titlu: "Proprietăți fizice"
+  toc: Fizice
+  md: |
+    **Proprietățile** sunt însușirile cu care recunoști o substanță. Cele **fizice** se referă la aspect, la **constante fizice** (densitate, temperaturi de fierbere și de topire) și la transformări care **nu modifică compoziția** substanței.
+
+    :::cards
+    **Observabile cu organele de simț** starea de agregare, culoarea (văz); mirosul; gustul, doar la alimente.
+    **Măsurabile cu aparate** temperatură de fierbere și de topire, solubilitate, densitate, conductibilitate electrică și termică, duritate.
+    :::
+
+    **Experimentul tău de acasă (idee):** compară sarea, zahărul și o bucată de metal: aspect, culoare, cum se sfărâmă, dacă se dizolvă. Sarea și zahărul sunt solide albe, inodore, sfărâmicioase și solubile în apă; cuprul e roșiatic, plastic (se deformează fără să revină) și insolubil. Cuprul **conduce curentul electric** (becul se aprinde), iar sarea și sticla nu.
+
+    **Proprietăți mecanice:** rezistența, elasticitatea, plasticitatea, duritatea.
+
+    [[lab fise]]
+
+    [[mini]]
+- id: densitate
+  titlu: "Densitatea"
+  toc: Densitate
+  md: |
+    **Densitatea** arată cât cântărește un cm³ de substanță: **ρ = m / V**. Din apă și cupru în aceeași eprubetă, cuprul ajunge jos: are densitatea mai mare.
+
+    :::rezolvat Exemplu rezolvat: densitatea cuprului
+    O bucată de cupru are masa 89,6 g și volumul 10 cm³. Care e densitatea ei?
+    - Formula: ρ = m / V.
+    - Înlocuiești: ρ = 89,6 g / 10 cm³.
+    - Rezultat: **8,96 g/cm³**. Fiindcă 8,96 > 1 (apa), cuprul se scufundă în apă.
+    :::
+
+    :::randul Rândul tău: aluminiu
+    O bucată de aluminiu are masa 54 g și volumul 20 cm³. Calculează densitatea (în g/cm³).
+    raspuns: 2,7 | g/cm³
+    indiciu: Împarte masa la volum.
+    rezolvare: ρ = 54 g / 20 cm³ = **2,7 g/cm³**.
+    :::
+
+    [[mini]]
+- id: chimice
+  titlu: "Proprietăți chimice"
+  toc: Chimice
+  md: |
+    Proprietățile **chimice** sunt însușirile care apar în **transformări ce schimbă compoziția** substanțelor (tipul atomilor și raportul dintre ei). Ele apar în ce se întâmplă la **ardere**: lemnul arde și lasă cenușă; zahărul se topește (fizic), apoi se carbonizează (chimic) și devine negru; sârma de cupru ținută în flacără se înnegrește.
+
+    **Alte exemple:** vinul se oțetește în prezența oxigenului, fierul ruginește, mustul fermentează.
+
+    :::sortare Ce fel de proprietate e?
+    nota: Dacă se formează o substanță nouă, e proprietate chimică.
+    cutii: fizică observabilă | fizică măsurabilă | chimică
+    - culoarea cuprului | 1 | O vezi.
+    - mirosul parfumului | 1 | Îl simți cu nasul.
+    - starea de agregare a apei | 1 | O observi.
+    - densitatea | 2 | O calculezi din masă și volum.
+    - temperatura de fierbere | 2 | O citești cu termometrul.
+    - conductibilitatea electrică | 2 | O verifici într-un circuit.
+    - solubilitatea | 2 | O măsori.
+    - arderea lemnului | 3 | Rezultă cenușă, substanță nouă.
+    - carbonizarea zahărului | 3 | Rezultă o substanță neagră.
+    - oțetirea vinului | 3 | Se formează oțet.
+    - ruginirea fierului | 3 | Se formează rugină.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Proprietățile fizice** se referă la **aspect**, **constante fizice** și transformări **fără schimbarea compoziției**."
+- "Fizice **observabile**: stare de agregare, culoare, miros. Fizice **măsurabile**: densitate, solubilitate, temperaturi de topire și fierbere, **conductibilitate**."
+- "Proprietăți **mecanice**: rezistența, elasticitatea, plasticitatea, duritatea."
+- "**Densitatea** ρ = m / V."
+- "**Proprietățile chimice** apar în transformări care **schimbă compoziția** (ardere, ruginire, fermentare)."
+greseli:
+- ["Dizolvarea sării în apă e o proprietate chimică.", "Solubilitatea e proprietate fizică: sarea își păstrează natura."]
+- ["Gustul se verifică la toate substanțele.", "Doar la alimente. În laborator e interzis."]
+- ["Topirea zahărului e fenomen chimic.", "Topirea e fizică; carbonizarea ulterioară e chimică."]
+glosar:
+- [proprietate, "însușire cu care recunoști o substanță"]
+- [proprietate fizică, "proprietate care nu modifică compoziția substanței"]
+- [proprietate chimică, "proprietate care arată cum se transformă substanța în alte substanțe"]
+- [densitate, "masa unității de volum: ρ = m / V"]
+- [conductibilitate electrică, "capacitatea de a conduce curentul electric"]
+- [plasticitate, "capacitatea unui material de a se deforma fără a reveni la forma inițială"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 1, lecția „Proprietăți ale substanțelor”."
+- "[Copper](https://en.wikipedia.org/wiki/Copper) și [Aluminium](https://en.wikipedia.org/wiki/Aluminium) (Wikipedia): densități 8,96 g/cm³ (cupru) și 2,70 g/cm³ (aluminiu)."
+- "Desenul și laboratorul sunt făcute special pentru această pagină."
+linkuri_subsol:
+- [laboratorul.html, "Lecția anterioară: Laboratorul de chimie"]
+- [fenomenele.html, "Lecția următoare: Fenomene fizice și fenomene chimice"]
+intrebari:
+- {id: "u1c-m1", at: fizice, sec: fizice, t: mcq, q: "Starea de agregare este o proprietate:", o: ["fizică observabilă", "chimică", "măsurabilă cu termometrul", "mecanică"], a: 0, e: "O observi cu ochii."}
+- {id: "u1c-m2", at: fizice, sec: fizice, t: tf, q: "Sarea de bucătărie conduce curentul electric în stare solidă.", a: false, e: "Becul nu s-a aprins: sarea (și sticla) nu conduc curentul."}
+- {id: "u1c-m3", at: densitate, sec: densitate, t: num, q: "Un corp are masa 30 g și volumul 10 cm³. Densitatea (g/cm³):", a: 3, e: "30 / 10 = 3."}
+- {id: "u1c-m4", at: chimice, sec: chimice, t: mcq, q: "Care e proprietate chimică?", o: ["culoarea", "densitatea", "ruginirea fierului", "solubilitatea"], a: 2, e: "Rugina e o substanță nouă."}
+- {id: "u1c-m5", at: chimice, sec: chimice, t: tf, q: "Zahărul se carbonizează la încălzire îndelungată.", a: true, e: "Se topește, apoi devine negru."}
+- {id: "u1c-1", at: final, sec: fizice, t: mcq, q: "Proprietățile fizice măsurabile sunt:", o: ["culoarea și mirosul", "densitatea și temperatura de fierbere", "arderea și ruginirea", "gustul și mirosul"], a: 1, e: "Se determină cu instrumente."}
+- {id: "u1c-2", at: final, sec: fizice, t: mcq, q: "Plasticitatea cuprului înseamnă că:", o: ["revine la forma inițială", "se deformează fără a reveni", "conduce curentul", "se dizolvă în apă"], a: 1, e: "Plasticitate = deformare fără revenire."}
+- {id: "u1c-3", at: final, sec: fizice, t: match, q: "Asociază proprietatea cu tipul ei.", pairs: [["culoarea", "fizică observabilă"], ["densitatea", "fizică măsurabilă"], ["ruginirea", "chimică"], ["duritatea", "proprietate mecanică"]], e: "Manualul le grupează așa."}
+- {id: "u1c-4", at: final, sec: densitate, t: num, q: "Un cub de fier are masa 78 g și volumul 10 cm³. Densitatea (g/cm³):", a: 7.8, tol: 0.05, e: "78 / 10 = 7,8 g/cm³."}
+- {id: "u1c-5", at: final, sec: densitate, t: tf, q: "Un corp cu densitatea mai mare decât a apei se scufundă în apă.", a: true, e: "Cuprul (8,96 g/cm³) ajunge la fundul eprubetei."}
+- {id: "u1c-6", at: final, sec: chimice, t: tf, q: "Fermentarea mustului în vin este o proprietate chimică.", a: true, e: "Se obțin alcool etilic și dioxid de carbon."}
+- {id: "u1c-7", at: final, sec: chimice, t: mcq, q: "La proprietățile chimice, compoziția substanței:", o: ["rămâne neschimbată", "se modifică", "nu contează", "se măsoară cu cântarul"], a: 1, e: "Se schimbă tipul atomilor și raportul dintre ei."}
+- {id: "u1c-8", at: final, sec: fizice, t: tf, q: "Gustul se folosește pentru a recunoaște orice substanță din laborator.", a: false, e: "Doar la alimente; în laborator e interzis."}

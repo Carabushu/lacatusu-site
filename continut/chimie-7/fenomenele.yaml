@@ -1,0 +1,135 @@
+slug: fenomenele
+titlu: "Fenomene fizice și fenomene chimice"
+eticheta: "Chimie · Unitatea 1 · Lecția 4 din 6"
+intrebare: "Ce se schimbă când gheața se topește și ce, când lemnul arde?"
+intro: "Substanțele se transformă mereu. Afli când transformarea e un **fenomen fizic** (compoziția rămâne la fel) și când e un **fenomen chimic**, adică o **reacție** din care ies substanțe noi."
+durata: cam 25 de minute
+descriere: "Fenomene fizice și fenomene chimice, chimie clasa a VII-a: topire, ardere, ruginire, fotosinteză, reacții chimice, exemple și joc de sortare."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Cub de gheață care se topește, spre apă, și lemn care arde, spre cenușă">
+  <rect x="40" y="110" width="70" height="70" rx="8" fill="#a5d8ff" stroke="#fff" stroke-width="3"/>
+  <path d="M190 180 Q170 140 190 110 Q210 140 190 180 Z" fill="#4dabf7"/>
+  <path d="M290 180 Q268 140 300 100 Q330 140 308 180 Z" fill="#ff922b"/>
+  <rect x="270" y="180" width="60" height="22" rx="5" fill="#8d6e63"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-size="17" font-weight="700"><text x="75" y="225">gheață</text><text x="190" y="225">apă</text><text x="300" y="235">lemn → cenușă</text></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-size="19"><text x="130" y="300">fenomen fizic</text><text x="290" y="300">fenomen chimic</text><text x="200" y="345" font-size="16">compoziția se schimbă sau nu?</text></g>
+  </svg>
+desen_note:
+  "fenomen fizic": "Transformare care lasă compoziția substanței nemodificată, ca topirea gheții."
+  "fenomen chimic": "Transformare care modifică compoziția substanțelor și din care se obțin substanțe cu proprietăți noi; se mai numește reacție chimică."
+ghiceste:
+  intrebare: "Laptele se înăcrește și elimină bule de gaz. Ce fel de transformare e?"
+  variante: "a) Fizică, ca topirea gheții · b) Chimică, se formează substanțe noi · c) Nici una"
+  raspuns: |
+    **b)** Gustul se schimbă și apar bule de gaz: semne că se formează **substanțe noi**. Aceasta este o **reacție chimică**.
+sectiuni:
+- id: fizice
+  titlu: "Fenomene fizice"
+  toc: Fizice
+  md: |
+    Transformările suferite de substanțe se numesc **fenomene**. Când apa trece din gheață în lichid sau în vapori, **natura și compoziția** apei nu se modifică. Nici când mojarezi sare sau zahăr: se schimbă doar aspectul.
+
+    **Fenomenele fizice** lasă compoziția neschimbată. Pot fi:
+
+    :::cards
+    **mecanice** mărunțirea, tăierea, ruperea, întinderea.
+    **termice** dilatarea, solidificarea, topirea, condensarea, vaporizarea.
+    **electrice** conducerea curentului electric.
+    **magnetice** atragerea unui cui de fier de către un magnet.
+    **optice** reflexia și refracția luminii.
+    :::
+
+    Transformările stărilor de agregare ale apei sunt fenomene fizice:
+
+    | Din → în | Fenomenul |
+    |---|---|
+    | gheață → apă lichidă | topire |
+    | apă lichidă → vapori | vaporizare |
+    | vapori → apă lichidă | condensare |
+    | apă lichidă → gheață | solidificare |
+
+    [[mini]]
+- id: chimice
+  titlu: "Fenomene chimice"
+  toc: Chimice
+  md: |
+    **Fenomenele chimice** (**reacțiile chimice**) modifică compoziția substanțelor și duc la substanțe cu **proprietăți noi**.
+
+    - **Vulcanul chimic**: dicromatul de amoniu, solid portocaliu, se aprinde și se transformă într-un solid verde. Îl face doar profesorul (substanța e toxică).
+    - **Praf de copt + oțet**: rezultă dioxid de carbon; un băț de chibrit aprins se stinge în el. Așa „crește” aluatul prăjiturilor.
+    - **Laptele se înăcrește**, **vinul se oțetește**, **fierul ruginește**.
+    - **Fotosinteza**: plantele verzi, cu lumina soarelui, transformă dioxidul de carbon și apa în oxigen și compuși organici.
+    - Natura a făcut reacții chimice și în milioane de ani: **cărbunii**, **țițeiul**, **gazele naturale**.
+
+    :::sci Pigmentul galben al lui Van Gogh
+    Tablourile cu *Floarea-soarelui* ale lui Vincent van Gogh s-au întunecat spre maro. Cercetătorii au arătat că **lumina soarelui** reduce cromul din pigmentul galben (cromat de plumb) la un compus verde-închis al cromului (III). Deci s-a produs un fenomen chimic, nu doar o murdărie.
+    :::
+
+    :::rezolvat Exemplu rezolvat: fenomen fizic sau chimic?
+    Decide pentru „topirea cuprului” și pentru „arderea gazului metan”.
+    - Întrebarea-test: se formează o substanță nouă?
+    - Cuprul topit rămâne cupru, doar trece din solid în lichid: **fenomen fizic** (termic).
+    - Metanul arde și rezultă alte substanțe (și căldură): **fenomen chimic**.
+    :::
+
+    :::randul Rândul tău: chibritul
+    Aprinderea unui băț de chibrit este un fenomen fizic sau chimic? (Răspunde cu un cuvânt.)
+    raspuns: chimic
+    indiciu: Se formează substanțe noi (cenușă, fum)?
+    rezolvare: Lemnul chibritului arde și rezultă cenușă și gaze: substanțe noi. Fenomen **chimic**.
+    :::
+
+    :::sortare Fizic sau chimic?
+    nota: Pune-ți întrebarea: se formează substanțe noi?
+    cutii: fenomen fizic | fenomen chimic
+    - topirea cuprului | 1 | Rămâne cupru.
+    - topirea ghețarilor | 1 | Apa rămâne apă.
+    - ruperea lemnului | 1 | Fenomen mecanic.
+    - dilatarea fierului la cald | 1 | Fenomen termic.
+    - obținerea tincturii de iod | 1 | Iodul se dizolvă în alcool.
+    - arderea gazului metan | 2 | Se formează substanțe noi.
+    - acrirea laptelui | 2 | Se schimbă gustul, bule de gaz.
+    - coclirea cuprului | 2 | Se formează un strat verde.
+    - schimbarea culorii frunzelor toamna | 2 | Se formează alte substanțe.
+    :::
+
+    [[lab exemple]]
+
+    [[mini]]
+pe_scurt:
+- "**Fenomenele fizice** lasă **compoziția** substanței neschimbată: mecanice, termice, electrice, magnetice, optice."
+- "Schimbările de stare de agregare (topire, vaporizare, condensare, solidificare) sunt **fenomene fizice**."
+- "**Fenomenele chimice** (**reacții chimice**) modifică compoziția și dau **substanțe noi**."
+- "Exemple chimice: **arderea**, **ruginirea**, **fotosinteza**, **acrirea laptelui**, **oțetirea vinului**."
+- "Test: se formează o **substanță nouă**? Da → chimic; nu → fizic."
+greseli:
+- ["Topirea gheții e reacție chimică.", "E fenomen fizic: apa rămâne apă."]
+- ["Dizolvarea sării e fenomen chimic.", "Sarea își păstrează natura: fenomen fizic."]
+- ["Arderea lemnului e fenomen fizic.", "Rezultă cenușă și gaze: fenomen chimic."]
+glosar:
+- [fenomen, "transformare suferită de substanțe"]
+- [fenomen fizic, "transformare care nu modifică compoziția substanțelor"]
+- [fenomen chimic, "transformare care modifică compoziția substanțelor; reacție chimică"]
+- [reacție chimică, "fenomen chimic în care se obțin substanțe noi"]
+- [fotosinteză, "fenomen chimic prin care plantele fac oxigen și compuși organici din dioxid de carbon și apă, cu lumină"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 1, lecția „Fenomene fizice și fenomene chimice”."
+- "[Unstable Dye Blamed for van Gogh's Fading Sunflowers](https://www.scientificamerican.com/article/unstable-dye-blamed-for-van-gogh-s-fading-sunflowers/) (Scientific American): lumina reduce cromul din pigmentul galben."
+- "Desenul și laboratorul sunt făcute special pentru această pagină."
+linkuri_subsol:
+- [proprietatile.html, "Lecția anterioară: Proprietăți ale substanțelor"]
+- [amestecurile.html, "Lecția următoare: Substanțe pure și amestecuri. Puritate"]
+intrebari:
+- {id: "u1d-m1", at: fizice, sec: fizice, t: mcq, q: "Trecerea apei din stare lichidă în vapori se numește:", o: ["solidificare", "vaporizare", "condensare", "topire"], a: 1, e: "Vaporizare."}
+- {id: "u1d-m2", at: fizice, sec: fizice, t: tf, q: "Tăierea lemnului e un fenomen fizic mecanic.", a: true, e: "Compoziția lemnului nu se schimbă."}
+- {id: "u1d-m3", at: chimice, sec: chimice, t: tf, q: "Fotosinteza este un fenomen chimic.", a: true, e: "Din CO₂ și apă se formează oxigen și compuși organici."}
+- {id: "u1d-m4", at: chimice, sec: chimice, t: mcq, q: "Dioxidul de carbon format din praf de copt și oțet:", o: ["întreține arderea", "stinge flacăra", "e solid", "are miros înecăcios"], a: 1, e: "Nu întreține arderea."}
+- {id: "u1d-m5", at: chimice, sec: chimice, t: mcq, q: "Care e fenomen chimic?", o: ["topirea ghețarilor", "ruperea lemnului", "oțetirea vinului", "dilatarea fierului"], a: 2, e: "Se formează oțet."}
+- {id: "u1d-1", at: final, sec: fizice, t: mcq, q: "Fenomenele fizice:", o: ["modifică compoziția", "nu modifică compoziția", "dau substanțe noi", "se numesc reacții"], a: 1, e: "Compoziția rămâne neschimbată."}
+- {id: "u1d-2", at: final, sec: fizice, t: match, q: "Asociază fenomenul fizic cu tipul lui.", pairs: [["tăierea", "mecanic"], ["topirea", "termic"], ["atragerea cuiului de magnet", "magnetic"], ["reflexia luminii", "optic"]], e: "Clasificarea din manual."}
+- {id: "u1d-3", at: final, sec: chimice, t: tf, q: "Fenomenele chimice se numesc și reacții chimice.", a: true, e: "Definiția din manual."}
+- {id: "u1d-4", at: final, sec: chimice, t: mcq, q: "Dicromatul de amoniu aprins se transformă în:", o: ["un lichid", "un solid verde", "un gaz incolor", "apă"], a: 1, e: "Solidul portocaliu devine verde."}
+- {id: "u1d-5", at: final, sec: chimice, t: mcq, q: "Cărbunii și țițeiul s-au format prin:", o: ["fenomene optice", "transformări chimice de milioane de ani", "dilatare", "condensare"], a: 1, e: "Transformări chimice lente."}
+- {id: "u1d-6", at: final, sec: chimice, t: tf, q: "Dizolvarea zahărului în apă este fenomen chimic.", a: false, e: "Corect: e fenomen fizic; zahărul își păstrează natura."}
+- {id: "u1d-7", at: final, sec: fizice, t: mcq, q: "Trecerea gheții în apă lichidă este:", o: ["solidificare", "condensare", "topire", "ardere"], a: 2, e: "Topire, fenomen termic."}
+- {id: "u1d-8", at: final, sec: chimice, t: tf, q: "Pigmentul galben din tablourile lui Van Gogh s-a modificat sub acțiunea luminii.", a: true, e: "O reacție chimică declanșată de lumină."}
