@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teorema catetei – Matematică clasa a VII-a, lecție interactivă</title>
+<meta name="description" content="Teorema catetei pentru clasa a VII-a: triunghiurile asemenea create de înălțimea pe ipotenuză, AB² = BC · BD, cele două reciproce, inegalitatea mediilor, probleme rezolvate pas cu pas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/matematica-7/teorema-catetei.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/matematica-7/teorema-catetei.html">
+<meta property="og:title" content="Teorema catetei – Matematică clasa a VII-a, lecție interactivă">
+<meta property="og:description" content="Teorema catetei pentru clasa a VII-a: triunghiurile asemenea create de înălțimea pe ipotenuză, AB² = BC · BD, cele două reciproce, inegalitatea mediilor, probleme rezolvate pas cu pas.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="teorema-catetei">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#asemenea">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 7 · Lecția 2 din 5</p>
+<h1>De ce „cateta la pătrat” este ipotenuza înmulțită cu proiecția ei?</h1>
+<p>Descoperi că înălțimea dusă pe ipotenuză taie triunghiul în <strong>trei triunghiuri asemenea</strong>, de unde vine <strong>teorema catetei</strong>: <strong>AB² = BC · BD</strong>. La final vezi și cum se văd geometric cele trei medii ale lui Pitagora.</p>
+<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="group" aria-label="Un triunghi dreptunghic ABC cu înălțimea AD; cateta AB și proiecția ei BD sunt evidențiate">
+<path d="M50 290 L150 150 L350 290Z" fill="rgba(255,255,255,.14)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+<path d="M150 150 V290" stroke="#fff" stroke-width="3" stroke-dasharray="9 7"/>
+<path d="M50 290 L150 150" stroke="#ffd166" stroke-width="8" stroke-linecap="round"/>
+<path d="M50 306 H150" stroke="#ffd166" stroke-width="8" stroke-linecap="round"/>
+<path d="M150 276 H164 V290" fill="none" stroke="#fff" stroke-width="3"/>
+<g fill="#fff"><circle cx="150" cy="150" r="7"/><circle cx="50" cy="290" r="6"/><circle cx="350" cy="290" r="6"/><circle cx="150" cy="290" r="6"/></g>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="26"><text x="132" y="138" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="A" data-dd="Vârful unghiului drept. De aici pornește înălțimea AD.">A</text><text x="24" y="276" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="B" data-dd="Aici se întâlnesc cateta AB și ipotenuza BC; unghiul B este comun triunghiurilor ABC și DBA.">B</text><text x="350" y="322" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="C" data-dd="Capătul ipotenuzei. Pentru cateta AC, proiecția ei este CD.">C</text><text x="156" y="324" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="D" data-dd="Piciorul înălțimii; BD este proiecția catetei AB pe ipotenuză.">D</text></g>
+<text x="200" y="385" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="AB² = BC · BD" data-dd="Teorema catetei: pătratul unei catete este egal cu ipotenuza înmulțită cu proiecția acelei catete pe ipotenuză.">AB² = BC · BD</text>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#asemenea">Asemănare</a><a href="#teorema">Teorema</a><a href="#reciproce">Reciproce</a><a href="#medii">Medii</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Într-un triunghi dreptunghic, ipotenuza are 25 cm, iar proiecția unei catete pe ea are 9 cm. Cât crezi că este acea catetă?</p>
+<div class="ghici" data-ok="a">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>15 cm</span></button><button type="button" data-k="b"><span class="k">b</span><span>16 cm</span></button><button type="button" data-k="c"><span class="k">c</span><span>225 cm</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>a) 15 cm.</strong> Pătratul catetei este 25 · 9 = 225, deci cateta este √225 = 15 cm. (225 este <strong>pătratul</strong> catetei, nu cateta.) Asta spune teorema catetei.</p>
+</details>
+</div>
+
+<h2 id="asemenea">Trei triunghiuri asemenea</h2>
+<p>Ia un triunghi ABC, dreptunghic în <strong>A</strong>, și duce înălțimea <strong>AD</strong>, D ∈ BC. Decupează triunghiurile de-a lungul lui AD și vei vedea trei triunghiuri dreptunghice: <strong>ABC</strong>, <strong>DBA</strong> și <strong>DAC</strong>.</p>
+<ul>
+<li>ΔDBA și ΔABC au <strong>unghiul B comun</strong> și câte un unghi drept ⇒ ΔDBA ∼ ΔABC.</li>
+<li>ΔDAC și ΔABC au <strong>unghiul C comun</strong> și câte un unghi drept ⇒ ΔDAC ∼ ΔABC.</li>
+</ul>
+<p>Cazul de asemănare folosit este <strong>U.U.</strong> (două unghiuri congruente). Urmărește pașii:</p>
+<div class="lab pasi" id="anim-cat">
+<h3>Animație: de unde vine AB² = BC · BD</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Triunghiul dreptunghic ABC cu înălțimea AD; se arată că triunghiurile DBA și DAC sunt asemenea cu ABC">
+<g id="anim-cat-g" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('anim-cat-g'), u = Pasi.unelte(g);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0], y1: A[1], x2: B[0], y2: B[1], stroke: 'currentColor', 'stroke-width': 3, 'stroke-linecap': 'round'}, at));
+const nm = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: P[0] + dx, y: P[1] + dy, 'text-anchor': 'middle', 'font-size': 20, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 18, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.join(',')).join(' ')}, at));
+const B = [50, 235], C = [350, 235], D = [160, 235], A = [160, 235 - Math.sqrt(110 * 190)];
+
+poli([B, A, D], {fill: '#0b4f8a', 'fill-opacity': .3, 'data-p': 'tb'});
+poli([A, C, D], {fill: '#d4730a', 'fill-opacity': .3, 'data-p': 'tc'});
+poli([B, A, C], {fill: 'none', stroke: 'currentColor', 'stroke-width': 3, 'stroke-linejoin': 'round'});
+seg(A, D, {stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-dasharray': '7 5'});
+u.drept(A, B, C, {}); u.drept(D, A, C, {});
+u.unghi(B, A, C, {r: 34, c: '#c1121f', p: 'ub', text: 'B'});
+u.unghi(C, A, B, {r: 34, c: '#2a9d4a', p: 'uc', text: 'C'});
+nm(A, 'A', -2, -12); nm(B, 'B', -10, 24); nm(C, 'C', 10, 24); nm(D, 'D', 0, 26);
+txt(230, 50, 'ΔDBA ~ ΔABC', {'data-p': 'c1', 'font-weight': 700});
+txt(230, 76, 'DB / AB = AB / BC', {'data-p': 'c1b'});
+txt(230, 102, 'AB² = BC · BD', {'data-p': 'c1c', 'font-weight': 700, fill: 'var(--acc)'});
+txt(230, 138, 'ΔDAC ~ ΔABC', {'data-p': 'c2', 'font-weight': 700});
+txt(230, 164, 'DC / AC = AC / BC', {'data-p': 'c2b'});
+txt(230, 190, 'AC² = BC · CD', {'data-p': 'c2c', 'font-weight': 700, fill: 'var(--acc)'});
+Pasi.porneste(document.getElementById('anim-cat'), {
+  start: {tb: {o: 0}, tc: {o: 0}, ub: {o: 0}, uc: {o: 0}, c1: {o: 0}, c1b: {o: 0}, c1c: {o: 0}, c2: {o: 0}, c2b: {o: 0}, c2c: {o: 0}},
+  pasi: [
+    {titlu: 'Triunghiul și înălțimea', text: 'ΔABC este dreptunghic în A, iar AD este înălțimea pe ipotenuză. Acum vezi <b>trei</b> triunghiuri dreptunghice: ABC, DBA și DAC.'},
+    {titlu: 'Unghiul comun B', text: 'ΔDBA (albastru) și ΔABC au <b>unghiul B comun</b> și câte un unghi drept (în D, respectiv în A). Deci sunt asemenea (U.U.).', fa: {tb: {o: 1}, ub: {o: 1}, c1: {o: 1, d: 300}}},
+    {titlu: 'Prima catetă', text: 'Din asemănare, raportul laturilor care se corespund: DB / AB = AB / BC. De aici <b>AB² = BC · BD</b>.', fa: {c1b: {o: 1}, c1c: {o: 1, d: 300}}},
+    {titlu: 'Unghiul comun C', text: 'La fel, ΔDAC (portocaliu) și ΔABC au <b>unghiul C comun</b> și câte un unghi drept: sunt asemenea.', fa: {tb: {o: 0}, ub: {o: 0}, tc: {o: 1}, uc: {o: 1}, c2: {o: 1, d: 300}}},
+    {titlu: 'A doua catetă', text: 'DC / AC = AC / BC, deci <b>AC² = BC · CD</b>. Fiecare catetă la pătrat este ipotenuza înmulțită cu proiecția ei.', fa: {c2b: {o: 1}, c2c: {o: 1, d: 300}}},
+  ]
+});
+
+}
+</script>
+
+
+<div class="box"><h3>Notă istorică</h3><p>Rezultatul apare în <strong>Elementele</strong> lui Euclid, Cartea a VI-a, Propoziția 8: într-un triunghi dreptunghic, înălțimea pe ipotenuză îl împarte în două triunghiuri asemenea între ele și cu triunghiul inițial. De la această propoziție pornesc teorema înălțimii și teorema catetei.</p></div>
+
+<div class="mini" data-at="asemenea"></div>
+
+
+<h2 id="teorema">Teorema catetei</h2>
+<div class="box"><h3>Teorema catetei</h3><p>Într-un triunghi dreptunghic, <strong>pătratul unei catete</strong> este egal cu <strong>produsul dintre ipotenuză și proiecția catetei pe ipotenuză</strong>.</p>
+<p>În ΔABC (∢A = 90°, AD ⊥ BC): <strong>AB² = BC · BD</strong> și <strong>AC² = BC · CD</strong>.</p></div>
+<p><strong>De ce?</strong> Din ΔDBA ∼ ΔABC rezultă DB / AB = AB / BC, adică AB² = BC · BD. La fel, din ΔDAC ∼ ΔABC: DC / AC = AC / BC, deci AC² = BC · CD.</p>
+<p>Mută punctul A și compară pătratul catetei cu produsul:</p>
+<div class="lab" id="lab-catete">
+<h3>Laborator: teorema catetei</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 270" role="img" aria-label="Un semicerc de diametru BC cu un punct A care se poate trage; se compară pătratul catetei cu produsul dintre ipotenuză și proiecție" style="max-width:560px;margin:0 auto;touch-action:none"></svg>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Trage punctul A pe semicerc. Ipotenuza BC are 10 cm; valorile sunt rotunjite la zecimi.</p>
+</div>
+<script>
+{
+
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const rad = d => d * Math.PI / 180;
+const dot = (p, c = 'currentColor', rr = 6) => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr}" fill="${c}"/>`;
+const line = (P, Q, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" ${o}/>`;
+const NM = 'font-size="18" font-weight="700" fill="currentColor"';
+function svgPos(svg, e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+function dragger(svg, getPts, onMove) {
+  let act = -1;
+  svg.addEventListener('pointerdown', e => { const q = svgPos(svg, e); let best = -1, bd = 34; getPts().forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; onMove(act, svgPos(svg, e)); });
+  const up = () => { act = -1; };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { ans = String(ans); const o = shuffle([ans, ...wrong.map(String).filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const pick = a => a[R(a.length)];
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const fr = (a, b) => { const g = gcd(a, b); return `${a / g}/${b / g}`; };
+const sq = (P, a, b, s = 14) => {
+  const u = [a[0] - P[0], a[1] - P[1]], v = [b[0] - P[0], b[1] - P[1]], lu = Math.hypot(...u), lv = Math.hypot(...v);
+  const p1 = [P[0] + u[0] / lu * s, P[1] + u[1] / lu * s], p2 = [P[0] + v[0] / lv * s, P[1] + v[1] / lv * s], p3 = [p1[0] + v[0] / lv * s, p1[1] + v[1] / lv * s];
+  return `<path d="M${p1[0]} ${p1[1]} L${p3[0]} ${p3[1]} L${p2[0]} ${p2[1]}" fill="none" stroke="#c1121f" stroke-width="2"/>`;
+};
+
+
+const B = [40, 210], C = [360, 210], O = [200, 210], r = 160, k = 32;
+const lab = document.getElementById('lab-catete'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+let th = 125, mode = 'ex';
+const onS = t => [O[0] + r * Math.cos(rad(t)), O[1] - r * Math.sin(rad(t))];
+const fromX = x => [x, 210 - Math.sqrt((x - 40) * (360 - x))];
+const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
+function fig(A, L) {
+  L = L || {}; const D = [A[0], 210];
+  let g = '<path d="M40 210 A160 160 0 0 1 360 210" fill="rgba(15,110,120,.07)" stroke="#0f6e78" stroke-width="2" stroke-dasharray="6 5"/>';
+  g += line(B, C) + line(B, A) + line(A, C) + line(A, D, 'stroke="#d4730a" stroke-width="3.5"');
+  g += sq(A, B, C) + sq(D, A, C);
+  if (L.extra) g += L.extra(A, D);
+  g += dot(B, 'currentColor', 5) + dot(C, 'currentColor', 5) + dot(D, 'currentColor', 5) + dot(A, '#c1121f', 8);
+  g += T(26, 236, 'B', NM) + T(374, 236, 'C', NM + ' text-anchor="middle"') + T(D[0], 236, 'D', NM + ' text-anchor="middle"') + T(A[0] + 10, A[1] - 12, 'A', NM + ' fill="#c1121f"');
+  const s = L.lbl || {};
+  if (s.bd) g += T((40 + A[0]) / 2, 258, s.bd, NM + ' text-anchor="middle" fill="#0b4f8a"');
+  if (s.dc) g += T((A[0] + 360) / 2, 258, s.dc, NM + ' text-anchor="middle" fill="#0b4f8a"');
+  if (s.bc) g += T(200, 258, s.bc, NM + ' text-anchor="middle" fill="#0b4f8a"');
+  if (s.ad) g += T(A[0] + 8, (A[1] + 210) / 2 + 6, s.ad, NM + ' fill="#d4730a"');
+  if (s.ab) { const m = mid(A, B); g += T(m[0] - 10, m[1] - 8, s.ab, NM + ' text-anchor="end" fill="#0b4f8a"'); }
+  if (s.ac) { const m = mid(A, C); g += T(m[0] + 10, m[1] - 8, s.ac, NM + ' fill="#0b4f8a"'); }
+  return g;
+}
+const A0 = () => onS(th);
+function drag() { dragger(svg, () => mode === 'ex' ? [A0()] : [], (i, q) => { th = Math.max(8, Math.min(172, Math.round(Math.atan2(210 - q[1], q[0] - 200) * 180 / Math.PI))); draw(); }); }
+
+function draw() {
+  if (mode !== 'ex') return;
+  const A = A0(), D = [A[0], 210], bd = (A[0] - 40) / k, dc = (360 - A[0]) / k;
+  const ab2 = (Math.hypot(A[0] - 40, A[1] - 210) / k) ** 2, ac2 = (Math.hypot(A[0] - 360, A[1] - 210) / k) ** 2;
+  svg.innerHTML = fig(A, {lbl: {bd: 'BD = ' + f1(bd), dc: 'DC = ' + f1(dc)}});
+  out.innerHTML = `AB² = <b>${f1(ab2)}</b> · BC · BD = 10 · ${f1(bd)} = <b>${f1(10 * bd)}</b><br>AC² = <b>${f1(ac2)}</b> · BC · DC = 10 · ${f1(dc)} = <b>${f1(10 * dc)}</b><br><span class="src">BC = 10 cm. Observă: de fiecare dată pătratul catetei este egal cu produsul dintre ipotenuză și proiecția ei.</span>`;
+}
+const S1 = [[25,9,15],[20,5,10],[16,9,12],[9,4,6],[45,5,15],[50,18,30],[18,2,6],[36,16,24]];
+const S2 = [[25,16,20],[25,9,15],[50,32,40],[50,18,30]];
+function gen(i) {
+  const t = i % 3;
+  if (t === 0) { const [bc, bd, ab] = pick(S1), X = fromX(40 + 320 * bd / bc); const o = opts(ab, [bc * bd, bc + bd, bc - bd, Math.round(Math.sqrt(bc * bd) * 2)]); return {A: X, L: {lbl: {bc: 'BC = ' + bc, bd: 'BD = ' + bd, ab: 'AB = ?'}}, q: `În triunghiul dreptunghic ABC (∢A = 90°), ipotenuza BC = ${bc} cm, iar proiecția catetei AB pe ipotenuză este BD = ${bd} cm. Cât este AB (în cm)?`, ...o, e: `AB² = BC · BD = ${bc} · ${bd} = ${bc * bd}, deci AB = ${ab} cm.`}; }
+  if (t === 1) { const [bc, bd, ab] = pick(S1), X = fromX(40 + 320 * bd / bc); const o = opts(bd, [ab * ab, ab / 2, bc - bd, ab * bc]); return {A: X, L: {lbl: {bc: 'BC = ' + bc, bd: 'BD = ?', ab: 'AB = ' + ab}}, q: `Cateta AB = ${ab} cm, iar ipotenuza BC = ${bc} cm. Cât este proiecția BD a catetei pe ipotenuză (în cm)?`, ...o, e: `AB² = BC · BD ⇒ ${ab * ab} = ${bc} · BD ⇒ BD = ${bd} cm.`}; }
+  const [bc, dc, ac] = pick(S2), X = fromX(40 + 320 * (bc - dc) / bc); const o = opts(ac, [bc * dc, bc - dc, bc + dc, Math.round(Math.sqrt(bc * dc) * 2)]); return {A: X, L: {lbl: {bc: 'BC = ' + bc, dc: 'DC = ' + dc, ac: 'AC = ?'}}, q: `Ipotenuza BC = ${bc} cm, iar proiecția catetei AC pe ipotenuză este DC = ${dc} cm. Cât este AC (în cm)?`, ...o, e: `AC² = BC · DC = ${bc} · ${dc} = ${bc * dc}, deci AC = ${ac} cm.`};
+}
+
+drag();
+modes(lab, m => { mode = m; if (m === "ex") draw(); else quizRunner(out, gen, it => { svg.innerHTML = fig(it.A, it.L); }); });
+draw();
+
+}
+</script>
+
+<p><strong>Atenție la proiecție:</strong> pentru cateta AB folosești proiecția <strong>BD</strong> (cea care are capătul B), iar pentru AC folosești <strong>CD</strong>.</p>
+<div class="mini" data-at="teorema"></div>
+
+
+<h2 id="reciproce">Cele două reciproce</h2>
+<div class="cards"><div><b>Prima reciprocă</b>Dacă D ∈ BC, AD ⊥ BC și are loc <strong>una</strong> dintre egalitățile AB² = BC · BD sau AC² = BC · CD, atunci ∢BAC = 90°.</div><div><b>A doua reciprocă</b>Dacă D ∈ BC și au loc <strong>simultan</strong> AB² = BC · BD și AC² = BC · CD, atunci ∢BAC = 90° și AD ⊥ BC.</div></div>
+<p>Poți folosi reciprocele ca să <strong>demonstrezi</strong> că un triunghi este dreptunghic, când ai un punct D pe latura BC și relațiile potrivite.</p>
+<div class="mini" data-at="reciproce"></div>
+
+
+<h2 id="medii">Cele trei medii (Gândire critică)</h2>
+<p>Pitagora a descoperit trei medii clasice ale numerelor pozitive a și b:</p>
+<div class="cards"><div><b>Media aritmetică</b>m<sub>a</sub> = (a + b) : 2</div><div><b>Media geometrică</b>m<sub>g</sub> = √(a · b)</div><div><b>Media armonică</b>m<sub>h</sub> = 2ab : (a + b)</div></div>
+<p>Geometric, le vezi toate într-un singur desen: pe diametrul BC = a + b, cu BD = a și CD = b, construiești semicercul și ridici perpendiculara DA.</p>
+<ul>
+<li><strong>AO</strong> (mediana din A) este raza: AO = (a + b) : 2 = <strong>m<sub>a</sub></strong>.</li>
+<li><strong>AD</strong> este înălțimea: AD = √(BD · CD) = <strong>m<sub>g</sub></strong> (teorema înălțimii).</li>
+<li>Dacă H este proiecția lui D pe AO, teorema catetei în ΔDAO dă AD² = AH · AO, deci AH = AD² : AO = 2ab : (a + b) = <strong>m<sub>h</sub></strong>.</li>
+</ul>
+<p>Cum perpendiculara e mai scurtă decât oblica, <strong>AH &lt; AD &lt; AO</strong>, adică <strong>m<sub>h</sub> ≤ m<sub>g</sub> ≤ m<sub>a</sub></strong> (inegalitatea mediilor), cu egalitate doar când a = b.</p>
+<div class="lab" id="lab-medii">
+<h3>Laborator: cele trei medii</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 270" role="img" aria-label="Un semicerc de diametru BC, cu punctul A tras pe el; lungimile AO, AD și AH sunt media aritmetică, geometrică și armonică" style="max-width:560px;margin:0 auto;touch-action:none"></svg>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Trage punctul A pe semicerc. BD = a, DC = b, iar a + b = 10. Nu se cere la test: este o aplicație a teoremelor în algebră.</p>
+</div>
+<script>
+{
+
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const rad = d => d * Math.PI / 180;
+const dot = (p, c = 'currentColor', rr = 6) => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr}" fill="${c}"/>`;
+const line = (P, Q, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" ${o}/>`;
+const NM = 'font-size="18" font-weight="700" fill="currentColor"';
+function svgPos(svg, e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+function dragger(svg, getPts, onMove) {
+  let act = -1;
+  svg.addEventListener('pointerdown', e => { const q = svgPos(svg, e); let best = -1, bd = 34; getPts().forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; onMove(act, svgPos(svg, e)); });
+  const up = () => { act = -1; };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { ans = String(ans); const o = shuffle([ans, ...wrong.map(String).filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const pick = a => a[R(a.length)];
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const fr = (a, b) => { const g = gcd(a, b); return `${a / g}/${b / g}`; };
+const sq = (P, a, b, s = 14) => {
+  const u = [a[0] - P[0], a[1] - P[1]], v = [b[0] - P[0], b[1] - P[1]], lu = Math.hypot(...u), lv = Math.hypot(...v);
+  const p1 = [P[0] + u[0] / lu * s, P[1] + u[1] / lu * s], p2 = [P[0] + v[0] / lv * s, P[1] + v[1] / lv * s], p3 = [p1[0] + v[0] / lv * s, p1[1] + v[1] / lv * s];
+  return `<path d="M${p1[0]} ${p1[1]} L${p3[0]} ${p3[1]} L${p2[0]} ${p2[1]}" fill="none" stroke="#c1121f" stroke-width="2"/>`;
+};
+
+
+const B = [40, 210], C = [360, 210], O = [200, 210], r = 160, k = 32;
+const lab = document.getElementById('lab-medii'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+let th = 125, mode = 'ex';
+const onS = t => [O[0] + r * Math.cos(rad(t)), O[1] - r * Math.sin(rad(t))];
+const fromX = x => [x, 210 - Math.sqrt((x - 40) * (360 - x))];
+const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
+function fig(A, L) {
+  L = L || {}; const D = [A[0], 210];
+  let g = '<path d="M40 210 A160 160 0 0 1 360 210" fill="rgba(15,110,120,.07)" stroke="#0f6e78" stroke-width="2" stroke-dasharray="6 5"/>';
+  g += line(B, C) + line(B, A) + line(A, C) + line(A, D, 'stroke="#d4730a" stroke-width="3.5"');
+  g += sq(A, B, C) + sq(D, A, C);
+  if (L.extra) g += L.extra(A, D);
+  g += dot(B, 'currentColor', 5) + dot(C, 'currentColor', 5) + dot(D, 'currentColor', 5) + dot(A, '#c1121f', 8);
+  g += T(26, 236, 'B', NM) + T(374, 236, 'C', NM + ' text-anchor="middle"') + T(D[0], 236, 'D', NM + ' text-anchor="middle"') + T(A[0] + 10, A[1] - 12, 'A', NM + ' fill="#c1121f"');
+  const s = L.lbl || {};
+  if (s.bd) g += T((40 + A[0]) / 2, 258, s.bd, NM + ' text-anchor="middle" fill="#0b4f8a"');
+  if (s.dc) g += T((A[0] + 360) / 2, 258, s.dc, NM + ' text-anchor="middle" fill="#0b4f8a"');
+  if (s.bc) g += T(200, 258, s.bc, NM + ' text-anchor="middle" fill="#0b4f8a"');
+  if (s.ad) g += T(A[0] + 8, (A[1] + 210) / 2 + 6, s.ad, NM + ' fill="#d4730a"');
+  if (s.ab) { const m = mid(A, B); g += T(m[0] - 10, m[1] - 8, s.ab, NM + ' text-anchor="end" fill="#0b4f8a"'); }
+  if (s.ac) { const m = mid(A, C); g += T(m[0] + 10, m[1] - 8, s.ac, NM + ' fill="#0b4f8a"'); }
+  return g;
+}
+const A0 = () => onS(th);
+function drag() { dragger(svg, () => mode === 'ex' ? [A0()] : [], (i, q) => { th = Math.max(8, Math.min(172, Math.round(Math.atan2(210 - q[1], q[0] - 200) * 180 / Math.PI))); draw(); }); }
+
+function extra(A, D) {
+  const u = [(O[0] - A[0]) / r, (O[1] - A[1]) / r], ad = (210 - A[1]) / k, ah = ad * ad / 5 * k;
+  const H = [A[0] + u[0] * ah, A[1] + u[1] * ah];
+  return line(A, O, 'stroke="#2a9d4a" stroke-width="3" stroke-dasharray="7 5"') + line(A, H, 'stroke="#7b2cbf" stroke-width="6"') + line(D, H, 'stroke="#7b2cbf" stroke-width="2"') + dot(O, '#2a9d4a', 5) + dot(H, '#7b2cbf', 5) + T(O[0] + 8, O[1] - 10, 'O', NM + ' fill="#2a9d4a"') + sq(H, A, D, 10);
+}
+function draw() {
+  if (mode !== 'ex') return;
+  const A = A0(), a = (A[0] - 40) / k, b = (360 - A[0]) / k, ad = (210 - A[1]) / k, ah = ad * ad / 5;
+  svg.innerHTML = fig(A, {extra});
+  out.innerHTML = `a = BD = <b>${f1(a)}</b> · b = DC = <b>${f1(b)}</b> (a + b = 10)<br><span style="color:#2a9d4a"><b>media aritmetică</b></span> = AO = (a + b) : 2 = <b>5</b><br><span style="color:#d4730a"><b>media geometrică</b></span> = AD = √(a · b) = <b>${f2(ad)}</b><br><span style="color:#7b2cbf"><b>media armonică</b></span> = AH = 2ab : (a + b) = <b>${f2(ah)}</b><br>${th === 90 ? OK('a = b: cele trei medii sunt egale.') : 'Ordinea: <b>' + f2(ah) + ' ≤ ' + f2(ad) + ' ≤ 5</b>, adică m<sub>h</sub> ≤ m<sub>g</sub> ≤ m<sub>a</sub>.'}`;
+}
+const S = [[2,8,5,4],[4,9,6.5,6],[1,16,8.5,4],[9,16,12.5,12],[4,25,14.5,10],[1,4,2.5,2],[2,18,10,6]];
+function gen(i) {
+  const [a, b, ma, mg] = pick(S), t = i % 3, X = fromX(40 + 320 * a / (a + b));
+  if (t === 0) { const o = opts(mg, [ma, a + b, a * b, Math.abs(b - a)].map(String).map(s => s.replace('.', ','))); return {A: X, L: {extra}, q: `Care este media geometrică a numerelor ${a} și ${b}?`, ...o, e: `m<sub>g</sub> = √(${a} · ${b}) = √${a * b} = ${mg}.`}; }
+  if (t === 1) { const o = opts(String(ma).replace('.', ','), [mg, a * b, a + b, Math.abs(b - a)].map(String)); return {A: X, L: {extra}, q: `Care este media aritmetică a numerelor ${a} și ${b}?`, ...o, e: `m<sub>a</sub> = (${a} + ${b}) : 2 = ${String(ma).replace('.', ',')}.`}; }
+  const o = opts('mh < mg < ma', ['ma < mg < mh', 'mg < mh < ma', 'ma < mh < mg']); return {A: X, L: {extra}, q: `Pentru numerele pozitive ${a} și ${b}, în ce ordine sunt cele trei medii (armonică, geometrică, aritmetică)?`, ...o, e: `Pentru a ≠ b: m<sub>h</sub> < m<sub>g</sub> < m<sub>a</sub>. Cu a = ${a}, b = ${b}: ${f2(2 * a * b / (a + b))} < ${mg} < ${String(ma).replace('.', ',')}.`};
+}
+
+drag();
+modes(lab, m => { mode = m; if (m === "ex") draw(); else quizRunner(out, gen, it => { svg.innerHTML = fig(it.A, it.L); }); });
+draw();
+
+}
+</script>
+
+
+<div class="box"><h3>Ce cere testul</h3><p>Această parte este o aplicație a geometriei în algebră. La test se cer teoremele catetei și înălțimii; inegalitatea mediilor îți arată de ce ele sunt atât de folositoare.</p></div>
+
+<div class="mini" data-at="medii"></div>
+
+
+<h2 id="probleme">Probleme ca la test</h2>
+<div class="box rez"><h3>Exemplu rezolvat: catetele din proiecții</h3><p>În ΔABC, ∢A = 90°, AD ⊥ BC, BC = 25 cm și AB = 15 cm. Află BD, AC și AD.</p><ol class="rez-pasi"><li>Teorema catetei: <strong>AB² = BC · BD</strong> ⇒ 225 = 25 · BD ⇒ <strong>BD = 9 cm</strong>.</li><li>CD = BC − BD = 25 − 9 = 16 cm. Atunci <strong>AC² = BC · CD</strong> = 25 · 16 = 400, deci <strong>AC = 20 cm</strong>.</li><li>Teorema înălțimii: AD² = BD · CD = 9 · 16 = 144, deci <strong>AD = 12 cm</strong>.</li></ol></div>
+
+<div class="box randul" data-ok="10" data-tip="num"><h3>Rândul tău: cateta din ipotenuză și proiecție</h3><p>Într-un triunghi dreptunghic, ipotenuza are <strong>20 cm</strong>, iar proiecția unei catete pe ea are <strong>5 cm</strong>. Cât are acea catetă?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><span class="r-u">cm</span><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Pătratul catetei este ipotenuza înmulțită cu proiecția.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>AB² = 20 · 5 = 100, deci <strong>AB = 10 cm</strong>.</p><p><b>Răspuns: 10 cm</b></p></details></div>
+
+<div class="box"><h3>Exemplu rezolvat: în trapez</h3><p>În trapezul dreptunghic ABCD, cu ∢A = ∢D = 90°, diagonala BD este perpendiculară pe BC. Dacă AB = 15 cm și CD = 20 cm, află BC.</p>
+<p><strong>Rezolvare.</strong> Duci BE ⊥ CD, E ∈ CD. ABED este dreptunghi, deci DE = AB = 15 cm și CE = 5 cm. În ΔBDC (dreptunghic în B), BE este înălțime și CE este proiecția catetei BC pe ipotenuza CD. Din teorema catetei: BC² = CD · CE = 20 · 5 = 100, deci <strong>BC = 10 cm</strong>.</p></div>
+
+<div class="box"><h3>Sfaturi pentru test</h3><ul>
+<li>Scrie pe desen care sunt <strong>catetele</strong>, <strong>ipotenuza</strong> și <strong>proiecțiile</strong>; greșeala cea mai frecventă e să iei proiecția cealaltă.</li>
+<li>Dacă în problemă apare un unghi drept și o perpendiculară pe ipotenuză, încearcă întâi teorema catetei sau a înălțimii.</li>
+<li>Verifică la final cu Pitagora: AB² + AC² = BC².</li>
+</ul></div>
+
+<div class="box ro" id="romania"><h3>Societatea de matematică din România</h3><p>O societate de matematică a fost înființată în România în <strong>1910</strong>: Camera Deputaților a recunoscut-o prin lege la <strong>5 aprilie 1910</strong>.</p></div>
+
+<div class="mini" data-at="probleme"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li>Înălțimea AD pe ipotenuză creează <strong>trei triunghiuri asemenea</strong>: ABC, DBA, DAC (cazul <strong>U.U.</strong>).</li>
+<li><strong>Teorema catetei</strong>: <strong>AB² = BC · BD</strong> și <strong>AC² = BC · CD</strong>.</li>
+<li>Folosești <strong>proiecția</strong> catetei respective: pentru AB, proiecția BD; pentru AC, proiecția CD.</li>
+<li><strong>Reciprocele</strong>: o egalitate din teorema catetei, cu AD ⊥ BC, arată că ∢A = 90°.</li>
+<li><strong>Media geometrică</strong> (√(ab)) este între media armonică și cea aritmetică: m<sub>h</sub> ≤ m<sub>g</sub> ≤ m<sub>a</sub>.</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Înălțimea AD pe ipotenuză creează <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: ABC, DBA, DAC (cazul <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>).</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Înălțimea AD pe ipotenuză creează <strong>trei triunghiuri asemenea</strong>: ABC, DBA, DAC (cazul <strong>U.U.</strong>).</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> și <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Teorema catetei</strong>: <strong>AB² = BC · BD</strong> și <strong>AC² = BC · CD</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Folosești <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> catetei respective: pentru AB, proiecția BD; pentru AC, proiecția CD.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Folosești <strong>proiecția</strong> catetei respective: pentru AB, proiecția BD; pentru AC, proiecția CD.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: o egalitate din teorema catetei, cu AD ⊥ BC, arată că ∢A = 90°.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Reciprocele</strong>: o egalitate din teorema catetei, cu AD ⊥ BC, arată că ∢A = 90°.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> (√(ab)) este între media armonică și cea aritmetică: m<sub>h</sub> ≤ m<sub>g</sub> ≤ m<sub>a</sub>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Media geometrică</strong> (√(ab)) este între media armonică și cea aritmetică: m<sub>h</sub> ≤ m<sub>g</sub> ≤ m<sub>a</sub>.</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„AB² = BC · CD.”</s> <strong>Pentru cateta AB folosești proiecția ei, <strong>BD</strong>: AB² = BC · BD.</strong></li>
+<li><s>„AB² = BC · BD, deci AB = BC · BD.”</s> <strong>Rezultatul este <strong>pătratul</strong> catetei: AB = √(BC · BD).</strong></li>
+<li><s>„Teorema catetei se aplică în orice triunghi.”</s> <strong>Doar în triunghiul <strong>dreptunghic</strong>, cu înălțimea pe ipotenuză.</strong></li>
+<li><s>„Media geometrică a lui a și b este (a + b) : 2.”</s> <strong>(a + b) : 2 este media <strong>aritmetică</strong>; cea geometrică este √(a · b).</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u7.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 7).</p>
+
+<a class="urm" href="pitagora.html"><small>Lecția următoare</small><b>Teorema lui Pitagora →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 7, Lecția 2 „Teorema catetei”.</li>
+<li><a href="https://en.wikipedia.org/wiki/Geometric_mean_theorem">Geometric mean theorem</a> (Wikipedia): teorema înălțimii și legătura cu Elementele lui Euclid, Cartea a VI-a, Propoziția 8.</li>
+<li><a href="https://en.wikipedia.org/wiki/Romanian_Mathematical_Society">Romanian Mathematical Society</a> (Wikipedia): societatea a fost recunoscută prin lege la 5 aprilie 1910.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>proiecția catetei pe ipotenuză</dt><dd>segmentul de pe ipotenuză cuprins între vârf și piciorul înălțimii</dd>
+<dt>triunghiuri asemenea</dt><dd>triunghiuri cu unghiuri congruente și laturi proporționale</dd>
+<dt>medie aritmetică</dt><dd>(a + b) : 2</dd>
+<dt>medie armonică</dt><dd>2ab : (a + b)</dd>
+<dt>inegalitatea mediilor</dt><dd>mediile a, g și h ale numerelor pozitive respectă ordinea h ≤ g ≤ a</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="proiectii-inaltimea.html">Lecția anterioară: Proiecții ortogonale. Teorema înălțimii</a> · <a href="pitagora.html">Lecția următoare: Teorema lui Pitagora</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<div class="lab pasi" id="anim-inalt">
+<h3>Animație: de unde vine AD² = BD · CD</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Triunghiul dreptunghic ABC cu înălțimea AD, care îl împarte în două triunghiuri asemenea">
+<g id="anim-inalt-g" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('anim-inalt-g'), u = Pasi.unelte(g);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0], y1: A[1], x2: B[0], y2: B[1], stroke: 'currentColor', 'stroke-width': 3, 'stroke-linecap': 'round'}, at));
+const nm = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: P[0] + dx, y: P[1] + dy, 'text-anchor': 'middle', 'font-size': 20, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 18, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.join(',')).join(' ')}, at));
+const B = [50, 235], C = [350, 235], D = [160, 235], A = [160, 235 - Math.sqrt(110 * 190)];
+
+poli([B, A, D], {fill: '#0b4f8a', 'fill-opacity': .3, 'data-p': 'tb'});
+poli([A, C, D], {fill: '#d4730a', 'fill-opacity': .3, 'data-p': 'tc'});
+poli([B, A, C], {fill: 'none', stroke: 'currentColor', 'stroke-width': 3, 'stroke-linejoin': 'round'});
+seg(A, D, {stroke: '#d4730a', 'stroke-width': 4, 'data-p': 'alt'});
+u.drept(A, B, C, {}); u.drept(D, A, C, {'data-p': 'alt'});
+u.unghi(B, A, C, {r: 34, c: '#0b4f8a', p: 'ub', text: 'x'});
+u.unghi(A, C, D, {r: 30, c: '#0b4f8a', p: 'ua', text: 'x'});
+u.unghi(A, B, D, {r: 40, c: '#7b2cbf', p: 'uy', text: 'y'});
+nm(A, 'A', -2, -12); nm(B, 'B', -10, 24); nm(C, 'C', 10, 24); nm(D, 'D', 0, 26, {'data-p': 'alt'});
+txt(230, 60, '∢B + y = 90°', {'data-p': 'c1'}); txt(230, 86, '∢CAD + y = 90°', {'data-p': 'c1'});
+txt(230, 118, '∢B = ∢CAD = x', {'data-p': 'c2', 'font-weight': 700});
+txt(230, 150, 'AD / CD = BD / AD', {'data-p': 'c3'});
+txt(230, 180, 'AD² = BD · CD', {'data-p': 'c4', 'font-weight': 700, fill: 'var(--acc)'});
+Pasi.porneste(document.getElementById('anim-inalt'), {
+  start: {tb: {o: 0}, tc: {o: 0}, alt: {o: 0}, ub: {o: 0}, ua: {o: 0}, uy: {o: 0}, c1: {o: 0}, c2: {o: 0}, c3: {o: 0}, c4: {o: 0}},
+  pasi: [
+    {titlu: 'Triunghiul', text: 'ΔABC este dreptunghic în <b>A</b>. Vrem să aflăm cât este înălțimea AD în funcție de proiecțiile BD și CD.'},
+    {titlu: 'Înălțimea AD', text: 'Duci <b>AD ⊥ BC</b>. Triunghiul mare se rupe în două triunghiuri dreptunghice: ΔABD (albastru) și ΔCAD (portocaliu).', fa: {alt: {o: 1}, tb: {o: 1}, tc: {o: 1}}},
+    {titlu: 'Unghiuri egale', text: 'Notăm y = ∢BAD. În ΔABD: ∢B + y = 90°. Dar și ∢CAD + y = 90° (căci ∢A = 90°). Deci <b>∢B = ∢CAD</b>: au același complement.', fa: {ub: {o: 1}, ua: {o: 1}, uy: {o: 1, d: 300}, c1: {o: 1}, c2: {o: 1, d: 500}}},
+    {titlu: 'Triunghiuri asemenea', text: 'ΔABD și ΔCAD au câte un unghi drept (în D) și unghiurile B și CAD egale: sunt <b>asemenea</b> (U.U.). Laturile lor sunt proporționale: AD / CD = BD / AD.', fa: {c3: {o: 1}, uy: {o: 0}}},
+    {titlu: 'Teorema înălțimii', text: 'Din proporție, produsul mezilor este egal cu produsul extremilor: <b>AD² = BD · CD</b>.', fa: {c4: {o: 1}, c1: {o: 0}, c2: {o: 0}}},
+  ]
+});
+
+}
+</script>

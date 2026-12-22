@@ -1,0 +1,104 @@
+<div class="lab" id="lab-rapoarte">
+<h3>Laborator: rapoartele din triunghiul dreptunghic</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 270" role="img" aria-label="Un triunghi dreptunghic PQS cu unghiul x în P; cursoarele schimbă unghiul și mărimea triunghiului, iar rapoartele sinus, cosinus, tangentă și cotangentă sunt afișate" style="max-width:560px;margin:0 auto;touch-action:none"></svg>
+<div class="sl" style="display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;max-width:480px;margin:8px auto"><label for="rp-x"><b>Unghiul x</b></label><input type="range" id="rp-x" min="10" max="80" step="1" value="35" aria-label="Unghiul x"><b class="tv" style="min-width:5ch">35°</b><label for="rp-h"><b>Mărimea</b></label><input type="range" id="rp-h" min="100" max="200" step="1" value="160" aria-label="Mărimea"><b class="tv" style="min-width:5ch">160 cm</b></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Primul cursor schimbă unghiul x, al doilea lungimea ipotenuzei. Valorile sunt rotunjite la două zecimale.</p>
+</div>
+<script>
+{
+
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const rad = d => d * Math.PI / 180;
+const dot = (p, c = 'currentColor', rr = 6) => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr}" fill="${c}"/>`;
+const line = (P, Q, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" ${o}/>`;
+const NM = 'font-size="18" font-weight="700" fill="currentColor"';
+function svgPos(svg, e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+function dragger(svg, getPts, onMove) {
+  let act = -1;
+  svg.addEventListener('pointerdown', e => { const q = svgPos(svg, e); let best = -1, bd = 34; getPts().forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; onMove(act, svgPos(svg, e)); });
+  const up = () => { act = -1; };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { ans = String(ans); const o = shuffle([ans, ...wrong.map(String).filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const pick = a => a[R(a.length)];
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const fr = (a, b) => { const g = gcd(a, b); return `${a / g}/${b / g}`; };
+const sq = (P, a, b, s = 14) => {
+  const u = [a[0] - P[0], a[1] - P[1]], v = [b[0] - P[0], b[1] - P[1]], lu = Math.hypot(...u), lv = Math.hypot(...v);
+  const p1 = [P[0] + u[0] / lu * s, P[1] + u[1] / lu * s], p2 = [P[0] + v[0] / lv * s, P[1] + v[1] / lv * s], p3 = [p1[0] + v[0] / lv * s, p1[1] + v[1] / lv * s];
+  return `<path d="M${p1[0]} ${p1[1]} L${p3[0]} ${p3[1]} L${p2[0]} ${p2[1]}" fill="none" stroke="#c1121f" stroke-width="2"/>`;
+};
+
+
+const lab = document.getElementById('lab-rapoarte'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const sx = lab.querySelector('#rp-x'), sh = lab.querySelector('#rp-h'); let mode = 'ex';
+const k = 32, P0 = [30, 235];
+function tri(xdeg, hpx, L) {
+  const x = rad(xdeg), Q = [P0[0] + hpx * Math.cos(x), P0[1]], S = [Q[0], P0[1] - hpx * Math.sin(x)];
+  let g = `<polygon points="${P0} ${Q} ${S}" fill="#0f6e78" fill-opacity=".12" stroke="#0f6e78" stroke-width="4" stroke-linejoin="round"/>`;
+  g += sq(Q, P0, S, 16) + `<path d="M${P0[0] + 44} ${P0[1]} A44 44 0 0 0 ${P0[0] + 44 * Math.cos(x)} ${P0[1] - 44 * Math.sin(x)}" fill="none" stroke="#c1121f" stroke-width="3"/>`;
+  g += T(P0[0] + 54, P0[1] - 8, 'x', NM + ' fill="#c1121f"');
+  g += T((P0[0] + Q[0]) / 2, P0[1] + 24, L ? L[0] : 'cateta alăturată', NM + ' text-anchor="middle" fill="#0b4f8a"');
+  g += T(Q[0] + 10, (Q[1] + S[1]) / 2 + 6, L ? L[1] : 'cateta opusă', NM + ' fill="#d4730a"');
+  const m = [(P0[0] + S[0]) / 2, (P0[1] + S[1]) / 2];
+  g += T(m[0] - 12, m[1] - 10, L ? L[2] : 'ipotenuza', NM + ' text-anchor="end"');
+  g += T(P0[0] - 8, P0[1] + 22, 'P', NM) + T(Q[0] + 8, Q[1] + 22, 'Q', NM) + T(S[0] + 10, S[1] - 6, 'S', NM);
+  svg.innerHTML = g;
+}
+function draw() {
+  if (mode !== 'ex') return;
+  const xd = +sx.value, hp = +sh.value; lab.querySelector('#rp-x ~ .tv').textContent = xd + '°'; lab.querySelector('#rp-h ~ .tv').textContent = f1(hp / k) + ' cm';
+  const h = hp / k, op = h * Math.sin(rad(xd)), ad = h * Math.cos(rad(xd));
+  tri(xd, hp, [f1(ad) + ' cm', f1(op) + ' cm', f1(h) + ' cm']);
+  const r3 = x => f2(x);
+  out.innerHTML = `sin x = opusă : ipotenuză = ${f1(op)} : ${f1(h)} = <b>${r3(op / h)}</b><br>cos x = alăturată : ipotenuză = ${f1(ad)} : ${f1(h)} = <b>${r3(ad / h)}</b><br>tg x = opusă : alăturată = ${f1(op)} : ${f1(ad)} = <b>${r3(op / ad)}</b><br>ctg x = alăturată : opusă = ${f1(ad)} : ${f1(op)} = <b>${r3(ad / op)}</b><br><span class="src">Mărește sau micșorează triunghiul (al doilea cursor): lungimile se schimbă, rapoartele rămân aceleași. Se schimbă doar dacă schimbi unghiul x.</span>`;
+}
+[sx, sh].forEach(s => s.addEventListener('input', draw));
+const TR = [[3,4,5],[5,12,13],[8,15,17],[7,24,25],[6,8,10],[9,12,15],[20,21,29]];
+const NU = {sin: 'sinus', cos: 'cosinus', tg: 'tangenta', ctg: 'cotangenta'};
+function gen(i) {
+  const [p, q, h] = pick(TR), swap = R(2), ab = swap ? q : p, ac = swap ? p : q; // AB orizontală, AC verticală, ∢A = 90°
+  const ang = R(2) ? 'B' : 'C', f = pick(['sin', 'cos', 'tg', 'ctg']);
+  const opp = ang === 'B' ? ac : ab, adj = ang === 'B' ? ab : ac;
+  const val = {sin: fr(opp, h), cos: fr(adj, h), tg: fr(opp, adj), ctg: fr(adj, opp)};
+  const o = opts(val[f], Object.keys(val).filter(x => x !== f).map(x => val[x]));
+  const sc = 200 / Math.max(ab, ac), Bp = [50 + ab * sc, 235], Cp = [50, 235 - ac * sc], Ap = [50, 235];
+  const exp = {sin: 'catetă opusă : ipotenuză', cos: 'catetă alăturată : ipotenuză', tg: 'catetă opusă : catetă alăturată', ctg: 'catetă alăturată : catetă opusă'}[f];
+  return {ab, ac, h, q: `În triunghiul ABC, ∢A = 90°, AB = ${ab} cm, AC = ${ac} cm, BC = ${h} cm. Cât este ${f} ${ang}?`, ...o, e: `${f} ${ang} = ${exp} = ${f === 'sin' || f === 'tg' ? opp : adj}${f === 'sin' || f === 'cos' ? ' : ' + h : ' : ' + (f === 'tg' ? adj : opp)} = ${val[f]}. Cateta opusă lui ${ang} este ${ang === 'B' ? 'AC' : 'AB'}.`};
+}
+function figG(it) {
+  const sc = 200 / Math.max(it.ab, it.ac), A = [50, 235], B = [50 + it.ab * sc, 235], C = [50, 235 - it.ac * sc];
+  let g = `<polygon points="${A} ${B} ${C}" fill="#0f6e78" fill-opacity=".12" stroke="#0f6e78" stroke-width="4" stroke-linejoin="round"/>` + sq(A, B, C, 16);
+  g += T(A[0] - 6, A[1] + 24, 'A', NM) + T(B[0] + 8, B[1] + 22, 'B', NM) + T(C[0] - 6, C[1] - 8, 'C', NM + ' text-anchor="end"');
+  g += T((A[0] + B[0]) / 2, A[1] + 26, it.ab + ' cm', NM + ' text-anchor="middle" fill="#0b4f8a"') + T(A[0] + 8, (A[1] + C[1]) / 2 + 6, it.ac + ' cm', NM + ' fill="#d4730a"');
+  const m = [(B[0] + C[0]) / 2, (B[1] + C[1]) / 2]; g += T(m[0] + 10, m[1] - 8, it.h + ' cm', NM);
+  svg.innerHTML = g;
+}
+modes(lab, m => { mode = m; lab.querySelector('.sl').style.display = m === 'ex' ? '' : 'none'; if (m === 'ex') draw(); else quizRunner(out, gen, figG); });
+draw();
+
+}
+</script>

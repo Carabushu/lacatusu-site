@@ -1,0 +1,186 @@
+slug: rezolvarea-triunghiului
+titlu: "Rezolvarea triunghiului dreptunghic. Poligoane regulate. Aproximarea distanțelor"
+eticheta: "Matematică · Unitatea 7 · Lecția 5 din 5"
+intrebare: "Cum afli înălțimea unei clădiri pe care nu o poți atinge?"
+intro: "Aduni tot ce ai învățat: **rezolvi un triunghi dreptunghic** (afli toate laturile și unghiurile), calculezi **latura, apotema, perimetrul și aria** pentru triunghiul echilateral, pătrat și hexagon regulat și estimezi **distanțe și înălțimi** pe care nu le poți măsura direct."
+durata: cam 45 de minute
+descriere: "Rezolvarea triunghiului dreptunghic pentru clasa a VII-a: metode când se cunosc două laturi sau o latură și un unghi, latura, apotema, perimetrul și aria triunghiului echilateral, pătratului și hexagonului regulat înscrise într-un cerc, estimarea înălțimii și a distanțelor, probleme rezolvate pas cu pas."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un observator privește vârful unei clădiri din două poziții, sub unghiuri de 30° și 60°">
+  <path d="M20 320 H380" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M290 320 V181" stroke="#ffd166" stroke-width="14" stroke-linecap="round"/>
+  <path d="M50 320 L290 181.4" stroke="#fff" stroke-width="3" stroke-dasharray="9 7"/>
+  <path d="M210 320 L290 181.4" stroke="#fff" stroke-width="3" stroke-dasharray="9 7"/>
+  <g fill="#fff"><circle cx="50" cy="320" r="7"/><circle cx="210" cy="320" r="7"/><circle cx="290" cy="181.4" r="8" fill="#ffd166"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24"><text x="86" y="308">30°</text><text x="214" y="298">60°</text><text x="308" y="262">?</text><text x="130" y="378" text-anchor="middle">112 m</text></g>
+  <path d="M50 342 H210" stroke="#fff" stroke-width="3"/>
+  </svg>
+desen_note:
+  "30°": "Unghiul sub care observatorul vede vârful clădirii din punctul cel mai îndepărtat."
+  "60°": "Unghiul sub care vede vârful din punctul mai apropiat, după ce a făcut câțiva pași spre clădire."
+  "?": "Înălțimea clădirii pe care vrem s-o aflăm cu ajutorul tangentei."
+  "112 m": "Distanța dintre cele două poziții ale observatorului, singura lungime măsurată direct."
+ghiceste:
+  intrebare: "Un observator vede vârful unei clădiri sub 60°. Se retrage 112 m și îl vede sub 30°. Cât crezi că e înălțimea clădirii?"
+  variante: "a) aproximativ 97 m · b) exact 112 m · c) aproximativ 56 m"
+  raspuns: |
+    **a)** Din cele două unghiuri și distanța de 112 m, cu trigonometria afli înălțimea ≈ 96,9 m (și distanța de 56 m până la clădire). Vezi cum în laboratorul din lecție.
+toc_extra:
+- [probleme, romania, În România]
+sectiuni:
+- id: rezolvare
+  titlu: "Rezolvarea triunghiului dreptunghic"
+  toc: Rezolvare
+  md: |
+    A **rezolva** un triunghi înseamnă să afli **lungimile celor trei laturi și măsurile celor trei unghiuri**. La triunghiul dreptunghic îți ajung **două date** (în afară de unghiul drept): două laturi, sau o latură și un unghi ascuțit.
+
+    :::cards
+    **Cunosc două laturi** Pe a treia o afli cu **Pitagora**. Unghiurile ascuțite le afli dintr-o funcție trigonometrică (sin, cos sau tg), cu calculatorul sau cu tabelul.
+    **Cunosc o latură și un unghi** Celălalt unghi ascuțit este **complementul** (90° − x). Laturile le afli din funcția trigonometrică în care apare latura cunoscută.
+    :::
+
+    :::box Ce nu ajunge
+    Cele două unghiuri ascuțite nu ajung singure: ele dau doar **forma** triunghiului (triunghiuri asemenea), nu și mărimea lui. Ai nevoie și de **cel puțin o latură**.
+    :::
+
+    [[mini]]
+- id: notatii
+  titlu: "Toate relațiile din triunghiul cu înălțime"
+  toc: Notații
+  md: |
+    În ΔABC (∢A = 90°) cu înălțimea AD pe ipotenuză, notezi: **a = BC**, **b = AC**, **c = AB**, **h = AD**, **p = BD**, **q = CD**. Poți rezolva triunghiul dacă știi:
+
+    - **oricare două** dintre a, b, c, h, p, q;
+    - **una** dintre ele și un unghi ascuțit (B sau C) sau o funcție trigonometrică a lui.
+
+    Aici folosești laolaltă tot ce ai învățat în unitate: **teorema înălțimii** (h² = p · q), **teorema catetei** (c² = a · p, b² = a · q), **Pitagora** (a² = b² + c²) și **trigonometria** (sin B = b : a etc.).
+
+    [[mini]]
+- id: poligoane
+  titlu: "Poligoane regulate: latură, apotemă, arie"
+  toc: Poligoane
+  md: |
+    Un **poligon regulat** are laturile congruente și unghiurile congruente; poate fi înscris într-un cerc, al cărui centru este și **centrul poligonului**. **Apotema** este segmentul de la centru la mijlocul unei laturi (distanța de la centru la latură). Cu n laturi: unghiul poligonului este **(n − 2) · 180° : n**, perimetrul **P = n · l**, aria **A = ½ · n · l · a**.
+
+    Pentru poligoanele înscrise într-un cerc de rază **R**:
+
+    | | latura l | apotema a | perimetrul P | aria A |
+    |---|---|---|---|---|
+    | **Triunghi echilateral** | R√3 | R : 2 | 3R√3 | 3R²√3 : 4 |
+    | **Pătrat** | R√2 | R√2 : 2 | 4R√2 | 2R² |
+    | **Hexagon regulat** | R | R√3 : 2 | 6R | 3R²√3 : 2 |
+
+    **De unde vin?** Unești centrul cu două vârfuri vecine: unghiul la centru este 120° (triunghi), 90° (pătrat) sau 60° (hexagon). Apotema împarte triunghiul isoscel format în două triunghiuri dreptunghice, iar sinusul și cosinusul jumătății unghiului la centru (60°, 45° sau 30°) dau latura și apotema. La hexagon, triunghiurile din centru sunt **echilaterale**, deci l = R.
+
+    Experimentează:
+
+    [[lab poligoane]]
+
+    :::box Înălțimea triunghiului echilateral
+    Pentru triunghiul echilateral de latură l, înălțimea este **l√3 : 2**, adică **3R : 2** în funcție de raza cercului circumscris. Apotema (R : 2) este a treia parte din înălțime.
+    :::
+
+    [[mini]]
+- id: distante
+  titlu: "Aproximarea distanțelor în practică"
+  toc: Distanțe
+  md: |
+    Pitagora și trigonometria te ajută să estimezi lungimi pe care nu le poți măsura direct: înălțimea unei clădiri, distanța până la un punct inaccesibil, lungimea unui cablu sau a unui gard. Înainte să cumperi materiale, calculezi.
+
+    :::rezolvat Exemplu rezolvat: cablul prin podea
+    Podeaua unei camere este un dreptunghi cu dimensiunile proporționale cu 3 și 4, iar aria ei este 48 m². Un cablu de 9 m ajunge pe diagonală?
+    - Dimensiunile sunt 3x și 4x, iar 3x · 4x = 48 ⇒ x² = 4 ⇒ x = 2: **6 m și 8 m**.
+    - Diagonala: d² = 36 + 64 = 100, deci **d = 10 m**.
+    - 9 m < 10 m, deci **cablul de 9 m nu ajunge**.
+    :::
+
+    **Înălțimea unei clădiri inaccesibile.** Observatorul vede vârful A al clădirii din C sub unghiul x, apoi din D (mai departe, cu CD cunoscut) sub unghiul y. Cu B piciorul clădirii:
+
+    :::chain
+    - În ΔABC: AB = BC · tg x, deci BC = AB : tg x.
+    - În ΔABD: AB = BD · tg y, cu BD = BC + CD.
+    - Egalezi: AB : tg x + CD = AB : tg y, de unde **AB = CD : (ctg y − ctg x)**.
+    - La rezultat adaugi înălțimea observatorului (aici 1,65 m).
+    :::
+
+    În exemplul din manual, x = 60°, y = 30°, CD = 112 m dau BC = 56 m și AB ≈ 96,9 m, deci clădirea are ≈ 98,5 m. Încearcă și tu:
+
+    [[lab cladire]]
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: rezolvă triunghiul
+    Rezolvă triunghiul ABC, dreptunghic în A, cu AC = 9 cm și BC = 15 cm.
+    - Cu Pitagora: AB² = 225 − 81 = 144, deci **AB = 12 cm**.
+    - sin B = AC : BC = 9 : 15 = 0,6. În tabel, sin 37° ≈ 0,602, deci **∢B ≈ 37°**.
+    - Cele două unghiuri ascuțite sunt complementare: **∢C ≈ 90° − 37° = 53°**.
+    :::
+
+    :::randul Rândul tău: pătratul înscris
+    Un pătrat este înscris într-un cerc cu raza de **6 cm**. Cât este aria pătratului?
+    raspuns: 72 | cm²
+    indiciu: Aria unui pătrat înscris într-un cerc de rază R este 2R².
+    rezolvare: A = 2 · 6² = 2 · 36 = **72 cm²** (diagonala 12 cm, latura 6√2, aria 72).
+    :::
+
+    :::box Exemplu rezolvat: aria hexagonului
+    Hexagonul regulat ABCDEF are latura de 4 cm. Află raza cercului circumscris, apotema și aria.
+
+    **Rezolvare.** La hexagonul regulat **l = R**, deci **R = 4 cm**. Apotema: a = R√3 : 2 = **2√3 cm**. Aria: A = 3R²√3 : 2 = 3 · 16 · √3 : 2 = **24√3 cm²** (sau: 6 triunghiuri echilaterale cu latura 4, fiecare de 4√3 cm²).
+    :::
+
+    :::box Sfaturi pentru test
+    - Pentru „rezolvă triunghiul”, scrie ce știi și ce ai de aflat și alege **Pitagora** (laturi), **sin/cos/tg** (laturi și unghiuri) sau **suma 90°** (unghiuri).
+    - La poligoane regulate, **desenează** triunghiul dreptunghic format din rază, apotemă și jumătate de latură.
+    - Dacă rezultatul trebuie comparat cu un număr (ex. 74 m), folosește aproximări: 1,73 < √3 < 1,74 și 3,14 < π < 3,15.
+    :::
+
+    :::ro Detunatele din Munții Apuseni
+    **Detunatele** (Detunata Goală și Detunata Flocoasă) sunt două vârfuri de aproximativ **1 258 m** din Munții Metaliferi, în județul **Alba**, formate din **coloane de bazalt**. Coloanele au secțiune hexagonală: exact poligonul regulat pe care îl poți descompune în șase triunghiuri echilaterale.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**A rezolva** un triunghi dreptunghic = a afla cele 3 laturi și cele 2 unghiuri ascuțite; îți trebuie **două date**, dintre care cel puțin o latură."
+- "Două laturi: a treia cu **Pitagora**, unghiurile din **sin, cos sau tg**; o latură și un unghi: celălalt unghi = **90° − x**, laturile din funcția trigonometrică."
+- "Poligon regulat înscris, raza **R**: triunghi echilateral **l = R√3**, pătrat **l = R√2**, hexagon **l = R**."
+- "Apotema: **R : 2** (triunghi), **R√2 : 2** (pătrat), **R√3 : 2** (hexagon); aria: **3R²√3 : 4**, **2R²**, **3R²√3 : 2**."
+- "Înălțimea unei clădiri inaccesibile: **AB = CD : (ctg y − ctg x)**, la care adaugi înălțimea observatorului."
+greseli:
+- ["Cele două unghiuri ascuțite sunt suficiente ca să rezolv triunghiul.", "Ai nevoie și de **o latură**: unghiurile dau doar forma triunghiului."]
+- ["Apotema este jumătate din latură.", "Apotema este distanța de la centru la latură, nu jumătate din latură; pentru hexagon este R√3 : 2."]
+- ["Latura pătratului înscris este R.", "Latura pătratului înscris este **R√2** (R este latura hexagonului regulat)."]
+- ["Pentru rezolvare folosesc doar unghiurile din tabel, fără Pitagora.", "Laturile se pot afla și cu Pitagora; tabelul/calculatorul îți dă doar unghiurile."]
+glosar:
+- [rezolvarea triunghiului, "aflarea tuturor laturilor și unghiurilor triunghiului"]
+- [poligon regulat, "poligon convex cu toate laturile și toate unghiurile congruente"]
+- [apotemă, "distanța de la centrul poligonului regulat la o latură"]
+- [cerc circumscris, "cercul care trece prin toate vârfurile poligonului"]
+- [unghi complementar, "unghi care completează un alt unghi până la 90°"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 7, Lecția 5 „Rezolvarea triunghiului dreptunghic. Calculul elementelor în poligoane regulate. Aproximarea în practică a distanțelor folosind relații metrice” (formulele pentru poligoane, proiectul clădirii inaccesibile)."
+- "[Detunatele](https://en.wikipedia.org/wiki/Detunatele) (Wikipedia): coloane de bazalt hexagonale, vârfuri de ≈ 1 258 m în județul Alba."
+linkuri_subsol:
+- [trigonometrie.html, "Lecția anterioară: Noțiuni de trigonometrie"]
+- [triunghiul-dreptunghic.html, "Recapitulare: Relații metrice în triunghiul dreptunghic"]
+intrebari:
+- {id: "m7e-m1", at: rezolvare, sec: rezolvare, t: num, q: "În ΔABC, ∢A = 90°, ∢B = 30° și BC = 12 cm. Câți centimetri are AC?", a: 6, e: "sin 30° = AC : BC = 1/2, deci AC = 6 cm."}
+- {id: "m7e-m2", at: rezolvare, sec: rezolvare, t: tf, q: "Pentru a rezolva un triunghi dreptunghic îți ajung lungimile a două laturi.", a: true, e: "A treia o afli cu Pitagora, iar unghiurile din funcții trigonometrice."}
+- {id: "m7e-m3", at: notatii, sec: notatii, t: mcq, q: "Care dintre aceste perechi de date NU e suficientă ca să rezolvi un triunghi dreptunghic?", o: ["două catete", "ipotenuza și un unghi ascuțit", "cele două unghiuri ascuțite", "o catetă și ipotenuza"], a: 2, e: "Două unghiuri dau doar forma triunghiului, nu și mărimea lui."}
+- {id: "m7e-m4", at: poligoane, sec: poligoane, t: num, q: "Un pătrat este înscris într-un cerc cu raza de 5 cm. Câți centimetri are diagonala pătratului?", a: 10, e: "Diagonala pătratului înscris este diametrul: 2 · 5 = 10 cm."}
+- {id: "m7e-m5", at: poligoane, sec: poligoane, t: num, q: "Un hexagon regulat este înscris într-un cerc cu raza de 5 cm. Câți centimetri are perimetrul?", a: 30, e: "Latura = R = 5 cm, deci P = 6 · 5 = 30 cm."}
+- {id: "m7e-m6", at: poligoane, sec: poligoane, t: mcq, q: "Apotema triunghiului echilateral înscris într-un cerc de rază R este:", o: ["R", "R : 2", "R√3 : 2", "R√3"], a: 1, e: "Apotema este jumătate din rază: sin 30° = a : R."}
+- {id: "m7e-m7", at: distante, sec: distante, t: num, q: "O scară de 13 m e sprijinită de un perete cu piciorul la 5 m de perete. La ce înălțime (în m) ajunge?", a: 12, e: "169 − 25 = 144, iar √144 = 12 m."}
+- {id: "m7e-m8", at: distante, sec: distante, t: tf, q: "Dacă observatorul vede vârful clădirii sub 45°, înălțimea clădirii (fără înălțimea lui) este egală cu distanța până la ea.", a: true, e: "tg 45° = 1, deci AB = BC."}
+- {id: "m7e-m9", at: probleme, sec: probleme, t: num, q: "Latura hexagonului regulat este de 8 cm. Câți centimetri are raza cercului circumscris?", a: 8, e: "La hexagonul regulat l = R."}
+- {id: "m7e-1", at: final, sec: rezolvare, t: num, q: "În ΔABC, ∢A = 90°, ∢C = 30° și BC = 8 cm. Câți centimetri are AB?", a: 4, e: "sin C = AB : BC ⇒ 1/2 = AB : 8 ⇒ AB = 4 cm."}
+- {id: "m7e-2", at: final, sec: rezolvare, t: num, q: "În ΔABC, ∢A = 90°, AB = 12 cm și BC = 20 cm. Câți centimetri are AC?", a: 16, e: "400 − 144 = 256, iar √256 = 16 cm."}
+- {id: "m7e-3", at: final, sec: notatii, t: num, q: "În ΔABC, ∢A = 90°, AD ⊥ BC, BD = 2 cm și CD = 32 cm. Câți centimetri are AD?", a: 8, e: "AD² = 2 · 32 = 64, deci AD = 8 cm."}
+- {id: "m7e-4", at: final, sec: poligoane, t: num, q: "Un pătrat este înscris într-un cerc cu raza de 12 cm. Câți cm² are aria lui?", a: 288, e: "A = 2R² = 2 · 144 = 288 cm²."}
+- {id: "m7e-5", at: final, sec: poligoane, t: num, q: "Câți centimetri are perimetrul unui hexagon regulat înscris într-un cerc cu raza de 9 cm?", a: 54, e: "Latura = 9 cm, deci P = 6 · 9 = 54 cm."}
+- {id: "m7e-6", at: final, sec: poligoane, t: tf, q: "Apotema triunghiului echilateral înscris într-un cerc de rază R este R : 2.", a: true, e: "Apotema este perpendiculară pe latură în mijlocul ei și face 30° cu raza: a = R · sin 30° = R : 2."}
+- {id: "m7e-7", at: final, sec: poligoane, t: mcq, q: "Aria triunghiului echilateral înscris într-un cerc cu raza de 4 cm este:", o: ["12√3 cm²", "16√3 cm²", "24√3 cm²", "6√3 cm²"], a: 0, e: "A = 3R²√3 : 4 = 3 · 16 · √3 : 4 = 12√3 cm²."}
+- {id: "m7e-8", at: final, sec: poligoane, t: match, q: "Potrivește (cerc de rază R).", pairs: [["latura triunghiului echilateral înscris", "R√3"], ["latura pătratului înscris", "R√2"], ["latura hexagonului regulat înscris", "R"], ["apotema triunghiului echilateral înscris", "R : 2"]], e: "Vezi tabelul de formule pentru poligoane regulate."}
