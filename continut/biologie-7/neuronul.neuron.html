@@ -1,0 +1,61 @@
+<div class="lab" id="lab-neuron">
+<h3>Laborator: neuronul, piesă cu piesă</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: atinge piesa</button></div>
+<div class="grid">
+<svg viewBox="0 0 400 300" role="img" aria-label="Un neuron: dendrite, corp celular cu nucleu, axon cu teacă de mielină, noduri Ranvier și butoni terminali">
+<g class="p" data-k="dendrite" tabindex="0" role="button" aria-label="dendrite" style="cursor:pointer">
+<path d="M70 140 C45 120 30 100 12 92 M70 150 C40 150 28 150 8 150 M70 160 C45 180 30 200 12 208 M52 120 C45 100 40 90 36 70 M52 182 C45 200 40 210 36 232" fill="none" stroke="#c1121f" stroke-width="5" stroke-linecap="round"/>
+<rect x="0" y="60" width="64" height="180" fill="transparent"/>
+</g>
+<g class="p" data-k="corp" tabindex="0" role="button" aria-label="corp celular" style="cursor:pointer"><ellipse cx="100" cy="150" rx="42" ry="40" fill="#f6b8bd" stroke="#c1121f" stroke-width="4"/></g>
+<g class="p" data-k="nucleu" tabindex="0" role="button" aria-label="nucleu" style="cursor:pointer"><circle cx="100" cy="150" r="16" fill="#8d0f1a"/><circle cx="100" cy="150" r="26" fill="transparent"/></g>
+<line x1="142" y1="150" x2="318" y2="150" stroke="#c1121f" stroke-width="5"/>
+<g class="p" data-k="mielina" tabindex="0" role="button" aria-label="teacă de mielină" style="cursor:pointer">
+<rect x="150" y="136" width="46" height="28" rx="12" fill="#f1ece2" stroke="#9a8f7d" stroke-width="3"/>
+<rect x="206" y="136" width="46" height="28" rx="12" fill="#f1ece2" stroke="#9a8f7d" stroke-width="3"/>
+<rect x="262" y="136" width="46" height="28" rx="12" fill="#f1ece2" stroke="#9a8f7d" stroke-width="3"/>
+</g>
+<g class="p" data-k="ranvier" tabindex="0" role="button" aria-label="nod Ranvier" style="cursor:pointer">
+<rect x="196" y="126" width="10" height="48" fill="transparent"/><rect x="252" y="126" width="10" height="48" fill="transparent"/>
+<circle cx="201" cy="150" r="7" fill="#ffd166" stroke="#10131a" stroke-width="2"/><circle cx="257" cy="150" r="7" fill="#ffd166" stroke="#10131a" stroke-width="2"/>
+</g>
+<g class="p" data-k="axon" tabindex="0" role="button" aria-label="axon" style="cursor:pointer"><rect x="142" y="186" width="170" height="40" fill="transparent"/><path d="M146 200 L304 200" stroke="#c1121f" stroke-width="5" stroke-dasharray="1 0"/><path d="M146 200 L304 200" stroke="transparent" stroke-width="30"/></g>
+<g class="p" data-k="butoni" tabindex="0" role="button" aria-label="butoni terminali" style="cursor:pointer">
+<path d="M318 150 C340 130 350 110 372 96 M318 150 L376 150 M318 150 C340 170 350 190 372 204" fill="none" stroke="#c1121f" stroke-width="4"/>
+<circle cx="378" cy="94" r="9" fill="#c1121f"/><circle cx="384" cy="150" r="9" fill="#c1121f"/><circle cx="378" cy="206" r="9" fill="#c1121f"/>
+<rect x="316" y="84" width="84" height="132" fill="transparent"/>
+</g>
+</svg>
+<div>
+<div class="out" aria-live="polite">Atinge o parte a neuronului.</div>
+<div class="ctl-joc" style="display:none;margin-top:8px"><button class="nxt">Altă întrebare</button></div>
+</div>
+</div>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-neuron'), out = lab.querySelector('.out');
+const T = {
+ dendrite: ['Dendritele', 'Prelungiri bogat ramificate (pot lipsi la unii neuroni). Duc semnalul electric <b>spre corpul celular</b>: transmitere <b>centripetă</b>.'],
+ corp: ['Corpul celular', 'Are membrană, citoplasmă, nucleu și mitocondrii. Corpii neuronilor formează <b>substanța cenușie</b> în S.N.C. și <b>ganglionii nervoși</b> în S.N.P.'],
+ nucleu: ['Nucleul', 'De obicei central în corpul celular.'],
+ axon: ['Axonul', 'Prelungire <b>unică</b>, mai groasă și mai lungă (unii au 1 m). Duce semnalul <b>dinspre corpul celular</b>: transmitere <b>centrifugă</b>.'],
+ mielina: ['Teaca de mielină', 'Substanță alb-sidefie în jurul axonului: <b>hrănește, protejează și izolează electric</b>. Neuronii cu mielină conduc de zece ori mai repede.'],
+ ranvier: ['Nodurile Ranvier', 'Locurile unde teaca de mielină lipsește (teaca e discontinuă). Impulsul <b>sare</b> de la un nod la altul.'],
+ butoni: ['Butonii terminali', 'Ramificațiile de la capătul axonului. Au <b>vezicule cu mediatori chimici</b> care transmit influxul nervos la o altă celulă, în sinapsă.']
+};
+const parts = lab.querySelectorAll('.p');
+let joc = false, tgt = null, ok = 0, tot = 0, first = true;
+const show = k => { out.innerHTML = '<b>' + T[k][0] + '.</b> ' + T[k][1]; parts.forEach(p => p.style.opacity = p.dataset.k === k ? 1 : .55); };
+const ask = () => { const ks = Object.keys(T); tgt = ks[Math.floor(Math.random() * ks.length)]; first = true; parts.forEach(p => p.style.opacity = 1); out.innerHTML = `<b>Întrebarea ${tot + 1}:</b> atinge <b>${T[tgt][0].toLowerCase()}</b>.`; };
+parts.forEach(p => { const f = () => { const k = p.dataset.k; if (!joc) return show(k);
+  if (k === tgt) { if (first) ok++; tot++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${T[k][1]} <i>(${ok} din ${tot} din prima încercare)</i>`; tgt = null; }
+  else if (tgt) { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu, asta e „${T[k][0].toLowerCase()}”.</span> Mai caută.`; } };
+  p.addEventListener('click', f); p.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); f(); } }); });
+lab.querySelector('.nxt').addEventListener('click', ask);
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+ lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); joc = b.dataset.m === 'joc';
+ lab.querySelector('.ctl-joc').style.display = joc ? 'block' : 'none';
+ if (joc) { ok = 0; tot = 0; ask(); } else { parts.forEach(p => p.style.opacity = 1); out.textContent = 'Atinge o parte a neuronului.'; } }));
+}
+</script>

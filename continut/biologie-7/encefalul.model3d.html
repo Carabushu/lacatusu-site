@@ -1,0 +1,34 @@
+<div class="lab" id="lab-creier3d">
+<h3>Laborator 3D: encefalul, piesă cu piesă</h3>
+</div>
+<script type="module">
+import { organ3d } from '../organ3d.js';
+organ3d(document.getElementById('lab-creier3d'), {
+  glb: './modele3d/creier.glb',
+  eticheta: 'Model 3D al unui creier uman, cu lobii cerebrali (frontal, parietal, temporal, occipital), cerebelul, trunchiul cerebral (mezencefal, punte, bulb), hipotalamusul, talamusul, hipofiza și începutul măduvei spinării',
+  aspect: '4/5', distanta: 17, vedere: [0.1, 3.14],
+  parti: [
+    { id: 'lob-frontal', nume: 'lobul frontal', culoare: '#e76f51', ascunde: true, text: 'Lobul din <b>față</b> al emisferelor. Aici se află <b>aria motorie</b>, care trimite comenzile pentru mișcările voluntare și automate, și arii de asociație (gândire, atenție, memorie, învățare).' },
+    { id: 'lob-parietal', nume: 'lobul parietal', culoare: '#f4a261', ascunde: true, text: 'Lobul de <b>sus și din mijloc</b>. Primește informații de la receptorii pielii, mușchilor, tendoanelor și articulațiilor (arii senzitive); conform manualului, aici e și <b>aria gustului</b> (limba).' },
+    { id: 'lob-temporal', nume: 'lobul temporal', culoare: '#2a9d8f', ascunde: true, text: 'Lobul din <b>lateral</b>, lângă tâmplă. Aici sunt ariile <b>auzului</b> și <b>echilibrului</b> (ureche) și ale <b>mirosului</b> (nas).' },
+    { id: 'lob-occipital', nume: 'lobul occipital', culoare: '#6a4c93', ascunde: true, text: 'Lobul din <b>spate</b>. Are aria <b>văzului</b> (ochi): aici ajunge impulsul de la retină prin nervul optic.' },
+    { id: 'cerebel', nume: 'cerebelul (creierul mic)', culoare: '#4d9be6', text: 'Sub emisfere, în spatele trunchiului cerebral; formă de fluture, cu <b>vermis</b> la mijloc și <b>două emisfere cerebeloase</b>, cu șanțuri paralele. Funcții: <b>tonusul muscular</b>, <b>coordonarea mișcărilor</b>, <b>echilibrul</b>.' },
+    { id: 'mezencefal', nume: 'mezencefalul', culoare: '#8ab17d', text: 'Primul etaj al <b>trunchiului cerebral</b> (de sus): trunchiul are trei etaje, <b>mezencefal, punte, bulb rahidian</b>.' },
+    { id: 'punte', nume: 'puntea', culoare: '#e9c46a', text: 'Etajul din mijloc al trunchiului cerebral, între mezencefal și bulb.' },
+    { id: 'bulb', nume: 'bulbul rahidian', culoare: '#d6336c', text: 'Etajul de jos al trunchiului, în prelungirea <b>măduvei spinării</b>. În nucleii trunchiului se închid <b>reflexe vitale</b>: respirator, cardioinhibitor, deglutiție, tuse, strănut, vomă.' },
+    { id: 'hipotalamus', nume: 'hipotalamusul (diencefal)', culoare: '#ff8fab', text: 'Parte a <b>diencefalului</b>, legat de <b>hipofiză</b>. <b>Funcții:</b> produce hormoni, reglează organele interne, ritmul somn-veghe, foamea și setea, temperatura corpului („creier vegetativ”).' },
+    { id: 'talamus', nume: 'talamusul (diencefal)', culoare: '#b8c0ff', text: 'Alt „etaj” cenușiu al <b>diencefalului</b>, sub emisfere. Manualul îl discută mai ales pe hipotalamus; talamusul e o stație prin care trec informațiile spre scoarța cerebrală <i>(nu se cere la test)</i>.' },
+    { id: 'hipofiza', nume: 'hipofiza', culoare: '#ffd166', text: 'Glanda de la baza encefalului, legată de hipotalamus. O cunoști din Unitatea 4.' },
+    { id: 'maduva', nume: 'măduva spinării', culoare: '#cfcfcf', text: 'Începutul măduvei spinării, în prelungirea trunchiului cerebral.' },
+  ],
+  provocari: [
+    { q: 'Atinge lobul în care ajunge informația de la <b>ochi</b> (văzul).', ok: ['lob-occipital'], e: 'Aria vizuală e în lobul occipital.' },
+    { q: 'Atinge lobul cu ariile <b>auzului</b> și ale <b>mirosului</b>.', ok: ['lob-temporal'], e: 'Auzul, echilibrul și mirosul sunt în lobul temporal.' },
+    { q: 'Atinge partea care coordonează mișcările și păstrează <b>echilibrul</b>.', ok: ['cerebel'], e: 'Cerebelul: tonus muscular, coordonare, echilibru.' },
+    { q: 'Atinge partea numită „creier vegetativ”, care reglează <b>temperatura</b> corpului.', ok: ['hipotalamus'], e: 'Hipotalamusul, parte a diencefalului.' },
+    { q: 'Atinge etajul trunchiului cerebral care se continuă cu măduva spinării.', ok: ['bulb'], e: 'Bulbul rahidian e etajul de jos al trunchiului.' },
+    { q: 'Atinge glanda legată de hipotalamus, la baza encefalului.', ok: ['hipofiza'], e: 'Hipofiza.' },
+  ],
+  nota: 'Trage peste model ca să-l rotești (acum îl vezi din partea stângă, cu fața spre stânga ecranului). Atinge un lob și apasă butonul de ascundere ca să vezi ce e sub el. Modelul e un creier real; unele piese (talamusul) nu se cer la test.',
+});
+</script>
