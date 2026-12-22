@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noțiuni de trigonometrie în triunghiul dreptunghic – Matematică clasa a VII-a, lecție interactivă</title>
+<meta name="description" content="Trigonometria în triunghiul dreptunghic pentru clasa a VII-a: sinus, cosinus, tangentă, cotangentă, relațiile dintre ele, valorile pentru 30°, 45° și 60°, calculatorul științific și tabelul de valori, probleme rezolvate pas cu pas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/matematica-7/trigonometrie.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/matematica-7/trigonometrie.html">
+<meta property="og:title" content="Noțiuni de trigonometrie în triunghiul dreptunghic – Matematică clasa a VII-a, lecție interactivă">
+<meta property="og:description" content="Trigonometria în triunghiul dreptunghic pentru clasa a VII-a: sinus, cosinus, tangentă, cotangentă, relațiile dintre ele, valorile pentru 30°, 45° și 60°, calculatorul științific și tabelul de valori, probleme rezolvate pas cu pas.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="trigonometrie">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#panta">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 7 · Lecția 4 din 5</p>
+<h1>Ce înseamnă „10%” pe indicatorul de pe un drum de munte?</h1>
+<p>Descoperi că într-un triunghi dreptunghic <strong>rapoartele dintre laturi depind doar de unghi</strong>, le numești <strong>sinus, cosinus, tangentă și cotangentă</strong> și înveți să le folosești, cu valorile pentru 30°, 45° și 60°, calculatorul și tabelul.</p>
+<div class="meta"><span>cam 45 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="group" aria-label="Un triunghi dreptunghic cu unghiul x, cateta opusă, cateta alăturată și ipotenuza marcate">
+<path d="M40 290 H340 V110 Z" fill="rgba(255,255,255,.14)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+<path d="M340 276 H326 V290" fill="none" stroke="#fff" stroke-width="3"/>
+<path d="M100 290 A60 60 0 0 0 94 268" fill="none" stroke="#ffd166" stroke-width="5"/>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24"><text x="108" y="278" fill="#ffd166" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="x" data-dd="Unghiul ascuțit față de care se definesc sinusul, cosinusul, tangenta și cotangenta.">x</text><text x="190" y="322" text-anchor="middle" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="alăturată" data-dd="Cateta alăturată unghiului x: este una dintre laturile care formează unghiul x (nu ipotenuza).">alăturată</text><text x="326" y="206" text-anchor="end" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="opusă" data-dd="Cateta opusă unghiului x: nu atinge vârful unghiului x.">opusă</text><text x="170" y="176" text-anchor="end" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="ipotenuza" data-dd="Latura opusă unghiului drept, cea mai lungă.">ipotenuza</text></g>
+<text x="200" y="378" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24" text-anchor="middle" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="sin x = opusă : ipotenuză" data-dd="Sinusul unghiului x este raportul dintre cateta opusă și ipotenuză.">sin x = opusă : ipotenuză</text>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#panta">Panta</a><a href="#definitii">Definiții</a><a href="#relatii">Relații</a><a href="#valori">30°, 45°, 60°</a><a href="#calculator">Calculator</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Un indicator rutier arată „pantă 10%”. Ce înseamnă?</p>
+<div class="ghici" data-ok="b">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>Drumul urcă 10 m în total</span></button><button type="button" data-k="b"><span class="k">b</span><span>La fiecare 100 m parcurși pe orizontală, urci 10 m</span></button><button type="button" data-k="c"><span class="k">c</span><span>Drumul face un unghi de 10° cu orizontala</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>b)</strong> Panta este raportul dintre diferența de altitudine și distanța <strong>pe orizontală</strong>: 10 : 100 = 10%. Nu e un unghi de 10°: acesta ar avea panta tg 10° ≈ 0,176 = 17,6%. Panta de 10% corespunde unui unghi de aproximativ 6°.</p>
+</details>
+</div>
+
+<h2 id="panta">Rapoarte constante în triunghiul dreptunghic</h2>
+<p>Un drum urcă 10 m la fiecare 100 m parcurși pe orizontală. În desen, <strong>AB</strong> este drumul, <strong>BC</strong> diferența de altitudine (10 m), <strong>AC</strong> distanța pe orizontală (100 m). Raportul <strong>BC : AC = 10%</strong> descrie cât de „abruptă” e urcarea, deci <strong>mărimea unghiului A</strong>.</p>
+<p>Dacă iei triunghiuri dreptunghice cu <strong>același unghi x</strong>, ele sunt <strong>asemenea</strong>, deci raportul dintre două laturi rămâne mereu același, oricât de mari ar fi triunghiurile.</p>
+<div class="box"><h3>Proprietate</h3><p>În orice triunghi dreptunghic cu un unghi ascuțit de măsură x, <strong>raportul dintre cateta opusă lui x și cateta alăturată</strong> este constant: depinde doar de x, nu de mărimea triunghiului. La fel și celelalte rapoarte dintre laturi.</p></div>
+<p>Schimbă unghiul și mărimea triunghiului și urmărește rapoartele:</p>
+<div class="lab" id="lab-rapoarte">
+<h3>Laborator: rapoartele din triunghiul dreptunghic</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 270" role="img" aria-label="Un triunghi dreptunghic PQS cu unghiul x în P; cursoarele schimbă unghiul și mărimea triunghiului, iar rapoartele sinus, cosinus, tangentă și cotangentă sunt afișate" style="max-width:560px;margin:0 auto;touch-action:none"></svg>
+<div class="sl" style="display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;max-width:480px;margin:8px auto"><label for="rp-x"><b>Unghiul x</b></label><input type="range" id="rp-x" min="10" max="80" step="1" value="35" aria-label="Unghiul x"><b class="tv" style="min-width:5ch">35°</b><label for="rp-h"><b>Mărimea</b></label><input type="range" id="rp-h" min="100" max="200" step="1" value="160" aria-label="Mărimea"><b class="tv" style="min-width:5ch">160 cm</b></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Primul cursor schimbă unghiul x, al doilea lungimea ipotenuzei. Valorile sunt rotunjite la două zecimale.</p>
+</div>
+<script>
+{
+
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const rad = d => d * Math.PI / 180;
+const dot = (p, c = 'currentColor', rr = 6) => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr}" fill="${c}"/>`;
+const line = (P, Q, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" ${o}/>`;
+const NM = 'font-size="18" font-weight="700" fill="currentColor"';
+function svgPos(svg, e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+function dragger(svg, getPts, onMove) {
+  let act = -1;
+  svg.addEventListener('pointerdown', e => { const q = svgPos(svg, e); let best = -1, bd = 34; getPts().forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; onMove(act, svgPos(svg, e)); });
+  const up = () => { act = -1; };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { ans = String(ans); const o = shuffle([ans, ...wrong.map(String).filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const pick = a => a[R(a.length)];
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const fr = (a, b) => { const g = gcd(a, b); return `${a / g}/${b / g}`; };
+const sq = (P, a, b, s = 14) => {
+  const u = [a[0] - P[0], a[1] - P[1]], v = [b[0] - P[0], b[1] - P[1]], lu = Math.hypot(...u), lv = Math.hypot(...v);
+  const p1 = [P[0] + u[0] / lu * s, P[1] + u[1] / lu * s], p2 = [P[0] + v[0] / lv * s, P[1] + v[1] / lv * s], p3 = [p1[0] + v[0] / lv * s, p1[1] + v[1] / lv * s];
+  return `<path d="M${p1[0]} ${p1[1]} L${p3[0]} ${p3[1]} L${p2[0]} ${p2[1]}" fill="none" stroke="#c1121f" stroke-width="2"/>`;
+};
+
+
+const lab = document.getElementById('lab-rapoarte'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const sx = lab.querySelector('#rp-x'), sh = lab.querySelector('#rp-h'); let mode = 'ex';
+const k = 32, P0 = [30, 235];
+function tri(xdeg, hpx, L) {
+  const x = rad(xdeg), Q = [P0[0] + hpx * Math.cos(x), P0[1]], S = [Q[0], P0[1] - hpx * Math.sin(x)];
+  let g = `<polygon points="${P0} ${Q} ${S}" fill="#0f6e78" fill-opacity=".12" stroke="#0f6e78" stroke-width="4" stroke-linejoin="round"/>`;
+  g += sq(Q, P0, S, 16) + `<path d="M${P0[0] + 44} ${P0[1]} A44 44 0 0 0 ${P0[0] + 44 * Math.cos(x)} ${P0[1] - 44 * Math.sin(x)}" fill="none" stroke="#c1121f" stroke-width="3"/>`;
+  g += T(P0[0] + 54, P0[1] - 8, 'x', NM + ' fill="#c1121f"');
+  g += T((P0[0] + Q[0]) / 2, P0[1] + 24, L ? L[0] : 'cateta alăturată', NM + ' text-anchor="middle" fill="#0b4f8a"');
+  g += T(Q[0] + 10, (Q[1] + S[1]) / 2 + 6, L ? L[1] : 'cateta opusă', NM + ' fill="#d4730a"');
+  const m = [(P0[0] + S[0]) / 2, (P0[1] + S[1]) / 2];
+  g += T(m[0] - 12, m[1] - 10, L ? L[2] : 'ipotenuza', NM + ' text-anchor="end"');
+  g += T(P0[0] - 8, P0[1] + 22, 'P', NM) + T(Q[0] + 8, Q[1] + 22, 'Q', NM) + T(S[0] + 10, S[1] - 6, 'S', NM);
+  svg.innerHTML = g;
+}
+function draw() {
+  if (mode !== 'ex') return;
+  const xd = +sx.value, hp = +sh.value; lab.querySelector('#rp-x ~ .tv').textContent = xd + '°'; lab.querySelector('#rp-h ~ .tv').textContent = f1(hp / k) + ' cm';
+  const h = hp / k, op = h * Math.sin(rad(xd)), ad = h * Math.cos(rad(xd));
+  tri(xd, hp, [f1(ad) + ' cm', f1(op) + ' cm', f1(h) + ' cm']);
+  const r3 = x => f2(x);
+  out.innerHTML = `sin x = opusă : ipotenuză = ${f1(op)} : ${f1(h)} = <b>${r3(op / h)}</b><br>cos x = alăturată : ipotenuză = ${f1(ad)} : ${f1(h)} = <b>${r3(ad / h)}</b><br>tg x = opusă : alăturată = ${f1(op)} : ${f1(ad)} = <b>${r3(op / ad)}</b><br>ctg x = alăturată : opusă = ${f1(ad)} : ${f1(op)} = <b>${r3(ad / op)}</b><br><span class="src">Mărește sau micșorează triunghiul (al doilea cursor): lungimile se schimbă, rapoartele rămân aceleași. Se schimbă doar dacă schimbi unghiul x.</span>`;
+}
+[sx, sh].forEach(s => s.addEventListener('input', draw));
+const TR = [[3,4,5],[5,12,13],[8,15,17],[7,24,25],[6,8,10],[9,12,15],[20,21,29]];
+const NU = {sin: 'sinus', cos: 'cosinus', tg: 'tangenta', ctg: 'cotangenta'};
+function gen(i) {
+  const [p, q, h] = pick(TR), swap = R(2), ab = swap ? q : p, ac = swap ? p : q; // AB orizontală, AC verticală, ∢A = 90°
+  const ang = R(2) ? 'B' : 'C', f = pick(['sin', 'cos', 'tg', 'ctg']);
+  const opp = ang === 'B' ? ac : ab, adj = ang === 'B' ? ab : ac;
+  const val = {sin: fr(opp, h), cos: fr(adj, h), tg: fr(opp, adj), ctg: fr(adj, opp)};
+  const o = opts(val[f], Object.keys(val).filter(x => x !== f).map(x => val[x]));
+  const sc = 200 / Math.max(ab, ac), Bp = [50 + ab * sc, 235], Cp = [50, 235 - ac * sc], Ap = [50, 235];
+  const exp = {sin: 'catetă opusă : ipotenuză', cos: 'catetă alăturată : ipotenuză', tg: 'catetă opusă : catetă alăturată', ctg: 'catetă alăturată : catetă opusă'}[f];
+  return {ab, ac, h, q: `În triunghiul ABC, ∢A = 90°, AB = ${ab} cm, AC = ${ac} cm, BC = ${h} cm. Cât este ${f} ${ang}?`, ...o, e: `${f} ${ang} = ${exp} = ${f === 'sin' || f === 'tg' ? opp : adj}${f === 'sin' || f === 'cos' ? ' : ' + h : ' : ' + (f === 'tg' ? adj : opp)} = ${val[f]}. Cateta opusă lui ${ang} este ${ang === 'B' ? 'AC' : 'AB'}.`};
+}
+function figG(it) {
+  const sc = 200 / Math.max(it.ab, it.ac), A = [50, 235], B = [50 + it.ab * sc, 235], C = [50, 235 - it.ac * sc];
+  let g = `<polygon points="${A} ${B} ${C}" fill="#0f6e78" fill-opacity=".12" stroke="#0f6e78" stroke-width="4" stroke-linejoin="round"/>` + sq(A, B, C, 16);
+  g += T(A[0] - 6, A[1] + 24, 'A', NM) + T(B[0] + 8, B[1] + 22, 'B', NM) + T(C[0] - 6, C[1] - 8, 'C', NM + ' text-anchor="end"');
+  g += T((A[0] + B[0]) / 2, A[1] + 26, it.ab + ' cm', NM + ' text-anchor="middle" fill="#0b4f8a"') + T(A[0] + 8, (A[1] + C[1]) / 2 + 6, it.ac + ' cm', NM + ' fill="#d4730a"');
+  const m = [(B[0] + C[0]) / 2, (B[1] + C[1]) / 2]; g += T(m[0] + 10, m[1] - 8, it.h + ' cm', NM);
+  svg.innerHTML = g;
+}
+modes(lab, m => { mode = m; lab.querySelector('.sl').style.display = m === 'ex' ? '' : 'none'; if (m === 'ex') draw(); else quizRunner(out, gen, figG); });
+draw();
+
+}
+</script>
+
+
+<div class="mini" data-at="panta"></div>
+
+
+<h2 id="definitii">Sinus, cosinus, tangentă, cotangentă</h2>
+<p>Pentru un unghi ascuțit x dintr-un triunghi dreptunghic:</p>
+<div class="cards"><div><b>Sinus</b>sin x = <strong>cateta opusă : ipotenuza</strong></div><div><b>Cosinus</b>cos x = <strong>cateta alăturată : ipotenuza</strong></div><div><b>Tangentă</b>tg x = <strong>cateta opusă : cateta alăturată</strong></div><div><b>Cotangentă</b>ctg x = <strong>cateta alăturată : cateta opusă</strong></div></div>
+<p>În ΔABC cu ∢A = 90°, pentru unghiul <strong>C</strong>: sin C = AB : BC, cos C = AC : BC, tg C = AB : AC, ctg C = AC : AB (AB este opusă lui C, AC este alăturată). Cele patru valori se numesc <strong>funcțiile trigonometrice</strong> ale unghiului ascuțit.</p>
+<div class="box"><h3>Cum le reții</h3><p>„Opusă pe ipotenuză” = <strong>sinus</strong>; „alăturată pe ipotenuză” = <strong>cosinus</strong>; „opusă pe alăturată” = <strong>tangentă</strong>; <strong>cotangenta</strong> este inversa tangentei. Întotdeauna <strong>fixează întâi unghiul</strong>: ce e opusă pentru B este alăturată pentru C.</p></div>
+
+<div class="mini" data-at="definitii"></div>
+
+
+<h2 id="relatii">Relații între funcții</h2>
+<p>Sinusul unui unghi ascuțit este cosinusul <strong>complementului</strong> lui (celălalt unghi ascuțit al triunghiului), și invers:</p>
+<div class="cards"><div><b>sin x = cos (90° − x)</b>și <strong>cos x = sin (90° − x)</strong></div><div><b>tg x = ctg (90° − x)</b>și <strong>ctg x = tg (90° − x)</strong></div><div><b>tg x = sin x : cos x</b>și <strong>ctg x = cos x : sin x</strong></div><div><b>ctg x = 1 : tg x</b>, deci tg x · ctg x = 1</div></div>
+<p><strong>De ce?</strong> În ΔABC (∢A = 90°), cateta opusă lui C este chiar cateta alăturată lui B: sin C = AB : BC = cos B, iar B + C = 90°.</p>
+<div class="mini" data-at="relatii"></div>
+
+
+<h2 id="valori">Valorile pentru 30°, 45° și 60°</h2>
+<p>Aceste trei unghiuri se întâlnesc mereu, așa că valorile lor trebuie știute pe de rost.</p>
+<table>
+<thead>
+<tr>
+<th>x</th>
+<th>sin x</th>
+<th>cos x</th>
+<th>tg x</th>
+<th>ctg x</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>30°</strong></td>
+<td>1/2</td>
+<td>√3/2</td>
+<td>√3/3</td>
+<td>√3</td>
+</tr>
+<tr>
+<td><strong>45°</strong></td>
+<td>√2/2</td>
+<td>√2/2</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td><strong>60°</strong></td>
+<td>√3/2</td>
+<td>1/2</td>
+<td>√3</td>
+<td>√3/3</td>
+</tr>
+</tbody>
+</table>
+<p>Ele vin din două triunghiuri simple. <strong>45°</strong>: triunghiul dreptunghic isoscel cu catetele a are ipotenuza a√2, deci sin 45° = a : a√2 = √2/2. <strong>30° și 60°</strong>: înălțimea unui triunghi echilateral de latură 2a îl împarte în două triunghiuri dreptunghice cu catetele a și a√3 și ipotenuza 2a. Urmărește pașii:</p>
+<div class="lab pasi" id="anim-val">
+<h3>Animație: valorile pentru 30° și 60°</h3>
+<svg viewBox="0 0 400 375" role="img" aria-label="Un triunghi echilateral cu latura 2a, tăiat de înălțime în două triunghiuri dreptunghice cu unghiuri de 30° și 60°">
+<g id="anim-val-g" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('anim-val-g'), u = Pasi.unelte(g);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0], y1: A[1], x2: B[0], y2: B[1], stroke: 'currentColor', 'stroke-width': 3, 'stroke-linecap': 'round'}, at));
+const nm = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: P[0] + dx, y: P[1] + dy, 'text-anchor': 'middle', 'font-size': 20, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 18, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.join(',')).join(' ')}, at));
+
+const Bp = [100, 200], Cp = [300, 200], Ap = [200, 200 - 100 * Math.sqrt(3)], Dp = [200, 200];
+poli([Bp, Ap, Cp], {fill: 'none', stroke: 'currentColor', 'stroke-width': 3, 'stroke-linejoin': 'round'});
+poli([Bp, Ap, Dp], {fill: '#0f6e78', 'fill-opacity': .22, 'data-p': 'mj'});
+seg(Ap, Dp, {stroke: '#d4730a', 'stroke-width': 4, 'data-p': 'h'});
+u.drept(Dp, Ap, Cp, {'data-p': 'h'});
+u.unghi(Bp, Ap, Dp, {r: 36, c: '#c1121f', p: 'u60', text: '60°'});
+u.unghi(Ap, Bp, Dp, {r: 44, c: '#2a9d4a', p: 'u30', text: '30°'});
+nm(Ap, 'A', 0, -10); nm(Bp, 'B', -14, 22); nm(Cp, 'C', 14, 22); nm(Dp, 'D', 0, 24, {'data-p': 'h'});
+txt(150, 224, 'a', {'data-p': 'la', 'font-weight': 700, fill: '#0b4f8a', 'text-anchor': 'middle'});
+txt(138, 108, '2a', {'data-p': 'lb', 'font-weight': 700, fill: '#0b4f8a', 'text-anchor': 'end'});
+txt(210, 130, 'a√3', {'data-p': 'lc', 'font-weight': 700, fill: '#d4730a'});
+txt(20, 262, 'sin 30° = a / 2a = 1/2', {'data-p': 'v1', 'font-size': 17});
+txt(20, 286, 'cos 30° = a√3 / 2a = √3/2', {'data-p': 'v1', 'font-size': 17});
+txt(20, 310, 'tg 30° = a / a√3 = √3/3', {'data-p': 'v1', 'font-size': 17});
+txt(20, 338, 'sin 60° = √3/2 · cos 60° = 1/2', {'data-p': 'v2', 'font-size': 17});
+txt(20, 362, 'tg 60° = a√3 / a = √3', {'data-p': 'v2', 'font-size': 17});
+Pasi.porneste(document.getElementById('anim-val'), {
+  start: {mj: {o: 0}, h: {o: 0}, u60: {o: 0}, u30: {o: 0}, la: {o: 0}, lb: {o: 0}, lc: {o: 0}, v1: {o: 0}, v2: {o: 0}},
+  pasi: [
+    {titlu: 'Triunghi echilateral', text: 'Pornim de la un triunghi <b>echilateral ABC</b> cu latura <b>2a</b>. Toate unghiurile au 60°.', fa: {lb: {o: 1}}},
+    {titlu: 'Înălțimea AD', text: 'Înălțimea AD este și mediană și bisectoare. Ea împarte triunghiul în două triunghiuri dreptunghice cu unghiurile de <b>30°</b> și <b>60°</b>, iar BD = <b>a</b>.', fa: {h: {o: 1}, mj: {o: 1}, u60: {o: 1}, u30: {o: 1, d: 300}, la: {o: 1, d: 300}}},
+    {titlu: 'Calculăm AD', text: 'Cu Pitagora în ΔABD: AD² = (2a)² − a² = 3a², deci <b>AD = a√3</b>.', fa: {lc: {o: 1}}},
+    {titlu: 'Valorile pentru 30°', text: 'În ΔABD, față de unghiul de 30° (în A): opusă = a, alăturată = a√3, ipotenuză = 2a. De aici sinus, cosinus și tangentă.', fa: {v1: {o: 1}}},
+    {titlu: 'Valorile pentru 60°', text: 'Față de unghiul de 60° (în B), catetele își schimbă rolul: <b>sin 60° = cos 30°</b> și <b>cos 60° = sin 30°</b>, iar tg 60° = a√3 : a = √3.', fa: {v2: {o: 1}}},
+  ]
+});
+
+}
+</script>
+
+
+<div class="mini" data-at="valori"></div>
+
+
+<h2 id="calculator">Calculatorul și tabelul de valori</h2>
+<p>Pentru alte unghiuri folosești <strong>calculatorul științific</strong>, setat pe <strong>DEG</strong> (grade): tastezi unghiul și apeși <strong>sin</strong>, <strong>cos</strong> sau <strong>tan</strong>; de exemplu sin 20° ≈ 0,342. Pentru <strong>ctg</strong> folosești faptul că este inversa tangentei. Invers, dacă știi valoarea (de exemplu cos x = 0,9703), apeși <strong>INV</strong> (sau 2nd) și <strong>cos</strong>: obții x ≈ 14°.</p>
+<p>Fără calculator, folosești <strong>tabelul de valori</strong> din manual (aici, câteva rânduri):</p>
+<table>
+<thead>
+<tr>
+<th>x</th>
+<th>10°</th>
+<th>20°</th>
+<th>30°</th>
+<th>40°</th>
+<th>50°</th>
+<th>60°</th>
+<th>70°</th>
+<th>80°</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>sin x</strong></td>
+<td>0,174</td>
+<td>0,342</td>
+<td>0,500</td>
+<td>0,643</td>
+<td>0,766</td>
+<td>0,866</td>
+<td>0,940</td>
+<td>0,985</td>
+</tr>
+<tr>
+<td><strong>tg x</strong></td>
+<td>0,176</td>
+<td>0,364</td>
+<td>0,577</td>
+<td>0,839</td>
+<td>1,192</td>
+<td>1,732</td>
+<td>2,747</td>
+<td>5,671</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>cos</strong> se obține cu cos n° = sin (90 − n)°: de exemplu cos 72° = sin 18° ≈ 0,309.</li>
+<li><strong>ctg</strong> se obține cu ctg n° = tg (90 − n)°: de exemplu ctg 43° = tg 47° ≈ 1,072.</li>
+<li>Dacă o valoare nu e în tabel, o aproximezi la cea mai apropiată: pentru sin x = 0,734, cea mai apropiată valoare din tabel este 0,731, deci x ≈ 47°.</li>
+</ul>
+<div class="mini" data-at="calculator"></div>
+
+
+<h2 id="probleme">Probleme ca la test</h2>
+<div class="box rez"><h3>Exemplu rezolvat: toate funcțiile unui unghi</h3><p>În ΔABC, ∢A = 90°, AC = 24 cm și BC = 25 cm. Calculează sin B, cos B, tg B și ctg B.</p><ol class="rez-pasi"><li>Cu Pitagora: AB² = BC² − AC² = 625 − 576 = 49, deci <strong>AB = 7 cm</strong>.</li><li>Față de unghiul B: opusă = AC = 24, alăturată = AB = 7, ipotenuza = BC = 25.</li><li><strong>sin B = 24/25</strong>, <strong>cos B = 7/25</strong>, <strong>tg B = 24/7</strong>, <strong>ctg B = 7/24</strong>.</li></ol></div>
+
+<div class="box randul" data-ok="12" data-tip="num"><h3>Rândul tău: cateta din sinus</h3><p>În ΔABC, ∢A = 90°, BC = <strong>20 cm</strong> și sin B = <strong>0,6</strong>. Cât are cateta AC?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><span class="r-u">cm</span><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>sin B = cateta opusă : ipotenuza = AC : BC.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>0,6 = AC : 20, deci AC = 0,6 · 20 = <strong>12 cm</strong>.</p><p><b>Răspuns: 12 cm</b></p></details></div>
+
+<div class="box"><h3>Exemplu rezolvat: rezolvăm un triunghi cu un unghi de 30°</h3><p>În ΔABC, ∢A = 90°, ∢B = 30° și AC = 7 cm. Află BC și AB.</p>
+<p><strong>Rezolvare.</strong> sin B = AC : BC ⇒ sin 30° = 1/2 = 7 : BC, deci <strong>BC = 14 cm</strong>. tg B = AC : AB ⇒ tg 30° = √3/3 = 7 : AB, deci AB = 7 · 3 : √3 = 21 : √3 = <strong>7√3 cm</strong> (sau, cu Pitagora, AB² = 196 − 49 = 147).</p></div>
+
+<div class="box"><h3>Sfaturi pentru test</h3><ul>
+<li>Scrie pe desen <strong>opusa</strong>, <strong>alăturata</strong> și <strong>ipotenuza</strong> pentru unghiul cerut, înainte de a scrie raportul.</li>
+<li>Dacă ți se dă o funcție (de exemplu tg B = 3/4), alege catetele proporționale cu 3 și 4 și afli restul cu Pitagora.</li>
+<li>Calculatorul trebuie să fie pe <strong>DEG</strong>, nu pe radiani.</li>
+</ul></div>
+
+<div class="box ro" id="romania"><h3>Transfăgărășanul</h3><p>Un drum de munte se descrie prin pantă. <strong>Transfăgărășanul</strong> (DN7C) a fost construit între <strong>1970 și 1974</strong>, a fost deschis pe <strong>20 septembrie 1974</strong>, iar în punctul cel mai înalt urcă până la <strong>2 042 m</strong> altitudine. Pe un asemenea drum, proiectanții folosesc exact raportul dintre diferența de altitudine și distanța pe orizontală din această lecție.</p></div>
+
+<div class="mini" data-at="probleme"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li>Într-un triunghi dreptunghic, <strong>rapoartele dintre laturi depind doar de unghi</strong>, nu de mărimea triunghiului.</li>
+<li><strong>sin x</strong> = opusă : ipotenuza; <strong>cos x</strong> = alăturată : ipotenuza; <strong>tg x</strong> = opusă : alăturată; <strong>ctg x</strong> = alăturată : opusă.</li>
+<li><strong>sin x = cos (90° − x)</strong>, <strong>tg x = ctg (90° − x)</strong>, <strong>tg x = sin x : cos x</strong>, <strong>tg x · ctg x = 1</strong>.</li>
+<li>Valori de știut: <strong>sin 30° = 1/2</strong>, <strong>sin 45° = √2/2</strong>, <strong>sin 60° = √3/2</strong>, <strong>tg 45° = 1</strong>, <strong>tg 30° = √3/3</strong>, <strong>tg 60° = √3</strong>.</li>
+<li>Pentru alte unghiuri: <strong>calculator</strong> (pe DEG) sau <strong>tabel</strong>; cos și ctg din cos x = sin (90° − x), ctg x = tg (90° − x).</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Într-un triunghi dreptunghic, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, nu de mărimea triunghiului.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Într-un triunghi dreptunghic, <strong>rapoartele dintre laturi depind doar de unghi</strong>, nu de mărimea triunghiului.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> = opusă : ipotenuza; <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> = alăturată : ipotenuza; <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> = opusă : alăturată; <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> = alăturată : opusă.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>sin x</strong> = opusă : ipotenuza; <strong>cos x</strong> = alăturată : ipotenuza; <strong>tg x</strong> = opusă : alăturată; <strong>ctg x</strong> = alăturată : opusă.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>sin x = cos (90° − x)</strong>, <strong>tg x = ctg (90° − x)</strong>, <strong>tg x = sin x : cos x</strong>, <strong>tg x · ctg x = 1</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Pentru alte unghiuri: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> (pe DEG) sau <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>; cos și ctg din cos x = sin (90° − x), ctg x = tg (90° − x).</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Pentru alte unghiuri: <strong>calculator</strong> (pe DEG) sau <strong>tabel</strong>; cos și ctg din cos x = sin (90° − x), ctg x = tg (90° − x).</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„sin x = cateta alăturată : ipotenuza.”</s> <strong>Sinusul are la numărător cateta <strong>opusă</strong>; cu <strong>alăturată</strong> e cosinusul.</strong></li>
+<li><s>„Cateta opusă e aceeași pentru ambele unghiuri ascuțite.”</s> <strong>Opusa lui B este <strong>alăturata</strong> lui C și invers: fixează mai întâi unghiul.</strong></li>
+<li><s>„Panta de 10% înseamnă un unghi de 10°.”</s> <strong>10% înseamnă raportul 10 : 100 = tg x, adică un unghi de aproximativ 6°.</strong></li>
+<li><s>„Pot calcula sinusul unui unghi dintr-un triunghi oarecare ca opusă : ipotenuză.”</s> <strong>Definiția e pentru triunghiul <strong>dreptunghic</strong>; în altul, creezi unul cu o înălțime.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u7.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 7).</p>
+
+<a class="urm" href="rezolvarea-triunghiului.html"><small>Lecția următoare</small><b>Rezolvarea triunghiului dreptunghic. Poligoane regulate. Aproximarea distanțelor →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 7, Lecția 4 „Noțiuni de trigonometrie în triunghiul dreptunghic” (definiții, valori pentru 30°, 45°, 60°, tabelul de valori).</li>
+<li><a href="https://en.wikipedia.org/wiki/Transf%C4%83g%C4%83r%C4%83%C8%99an">Transfăgărășan</a> (Wikipedia): altitudine maximă 2 042 m, construit 1970–1974, deschis la 20 septembrie 1974.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>trigonometrie</dt><dd>ramura matematicii care leagă unghiurile triunghiului de rapoartele laturilor lui</dd>
+<dt>sinus</dt><dd>raportul dintre cateta opusă unui unghi ascuțit și ipotenuză</dd>
+<dt>cosinus</dt><dd>raportul dintre cateta alăturată unui unghi ascuțit și ipotenuză</dd>
+<dt>tangentă</dt><dd>raportul dintre cateta opusă și cateta alăturată unui unghi ascuțit</dd>
+<dt>cotangentă</dt><dd>raportul dintre cateta alăturată și cateta opusă; inversa tangentei</dd>
+<dt>cateta opusă</dt><dd>cateta care nu atinge vârful unghiului considerat</dd>
+<dt>cateta alăturată</dt><dd>cateta care atinge vârful unghiului considerat</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="pitagora.html">Lecția anterioară: Teorema lui Pitagora</a> · <a href="rezolvarea-triunghiului.html">Lecția următoare: Rezolvarea triunghiului dreptunghic</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>

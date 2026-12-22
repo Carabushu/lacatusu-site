@@ -1,0 +1,219 @@
+slug: pitagora
+titlu: "Teorema lui Pitagora"
+eticheta: "Matematică · Unitatea 7 · Lecția 3 din 5"
+intrebare: "Ce au în comun pătratele așezate pe laturile unui triunghi dreptunghic?"
+intro: "Afli cea mai cunoscută teoremă din geometrie, **BC² = AB² + AC²**, de ce este adevărată, cum calculezi cu ea diagonale, înălțimi și laturi și cum verifici cu **reciproca** dacă un triunghi este dreptunghic."
+durata: cam 40 de minute
+descriere: "Teorema lui Pitagora pentru clasa a VII-a: pătratele de pe laturile triunghiului dreptunghic, demonstrația prin teorema catetei, diagonala pătratului, înălțimea triunghiului echilateral, reciproca, triplete pitagoreice, tipul triunghiului după laturi, probleme rezolvate pas cu pas."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un triunghi dreptunghic cu câte un pătrat construit pe fiecare latură; aria pătratului mare este suma ariilor celor două mici">
+  <path d="M150 170 H216 V236 H150Z" fill="rgba(255,255,255,.28)" stroke="#fff" stroke-width="3"/>
+  <path d="M62 82 H150 V170 H62Z" fill="rgba(255,209,102,.4)" stroke="#fff" stroke-width="3"/>
+  <path d="M216 170 L150 82 L238 16 L304 104Z" fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="3"/>
+  <path d="M150 170 L216 170 L150 82Z" fill="#fff" fill-opacity=".5" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="26" text-anchor="middle"><text x="183" y="212">9</text><text x="106" y="134">16</text><text x="227" y="102">25</text></g>
+  <text x="200" y="320" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle">9 + 16 = 25</text>
+  <text x="200" y="370" font-family="Literata,Georgia,serif" fill="#ffd166" font-weight="700" font-size="28" text-anchor="middle">BC² = AB² + AC²</text>
+  </svg>
+desen_note:
+  "9": "Aria pătratului de pe cateta de lungime 3: 3² = 9."
+  "16": "Aria pătratului de pe cateta de lungime 4: 4² = 16."
+  "25": "Aria pătratului de pe ipotenuză, de lungime 5: 5² = 25."
+  "9 + 16 = 25": "Suma ariilor pătratelor de pe catete este egală cu aria pătratului de pe ipotenuză."
+  "BC² = AB² + AC²": "Teorema lui Pitagora: pătratul ipotenuzei este suma pătratelor catetelor."
+ghiceste:
+  intrebare: "O scară de 5 m e sprijinită de un perete, cu piciorul la 3 m de perete. La ce înălțime atinge scara peretele?"
+  variante: "a) 2 m · b) 4 m · c) 8 m"
+  raspuns: |
+    **b) 4 m.** Scara, peretele și solul formează un triunghi dreptunghic cu ipotenuza 5 și o catetă 3. Cealaltă: 5² − 3² = 16, deci √16 = 4 m. Asta e teorema lui Pitagora, pe care o înveți acum.
+toc_extra:
+- [probleme, romania, În România]
+sectiuni:
+- id: patrate
+  titlu: "Pătratele de pe laturi"
+  toc: Pătrate
+  md: |
+    Un robot așază piese: roșii într-un pătrat 5 × 5, albastre într-un pătrat 4 × 4, galbene într-un 3 × 3. Cele trei pătrate delimitează un triunghi dreptunghic, iar aria celui roșu (25) este exact suma celorlalte două (16 + 9). Nu e o coincidență.
+
+    :::box Teorema lui Pitagora
+    Într-un triunghi dreptunghic, **suma pătratelor lungimilor catetelor** este egală cu **pătratul lungimii ipotenuzei**.
+
+    În ΔABC, ∢A = 90°: **BC² = AB² + AC²**.
+    :::
+
+    Vezi pașii:
+
+    [[lab patrate]]
+
+    [[mini]]
+- id: demonstratie
+  titlu: "De ce este adevărată?"
+  toc: Demonstrația
+  md: |
+    O demonstrație scurtă folosește **teorema catetei** din lecția trecută. Duci înălțimea **AH ⊥ BC**, H ∈ BC. Atunci:
+
+    :::chain
+    - AB² = BH · BC (teorema catetei);
+    - AC² = CH · BC (teorema catetei);
+    - adunând: AB² + AC² = BC · (BH + CH);
+    - dar BH + CH = BC, deci **AB² + AC² = BC²**.
+    :::
+
+    Și suprafețele spun același lucru: pătratul de pe AB are aceeași arie cu dreptunghiul BHPN, iar cel de pe AC cu dreptunghiul CHPM, iar cele două dreptunghiuri formează împreună pătratul de pe ipotenuză.
+
+    [[mini]]
+- id: calcul
+  titlu: "Cum calculezi cu teorema"
+  toc: Calcul
+  md: |
+    Dacă știi două laturi ale unui triunghi dreptunghic, o afli pe a treia:
+
+    :::cards
+    **Ipotenuza** BC = √(AB² + AC²). Exemplu: catetele 5 și 12 ⇒ BC = √169 = 13.
+    **O catetă** AB = √(BC² − AC²). Exemplu: BC = 17, DE = 8 ⇒ √(289 − 64) = 15.
+    :::
+
+    Câteva rezultate care apar mereu și merită ținute minte:
+
+    :::cards
+    **Triunghi dreptunghic isoscel** Cu catetele a, ipotenuza este **a√2**.
+    **Diagonala pătratului** Pătratul cu latura l are diagonala **l√2**.
+    **Înălțimea triunghiului echilateral** Cu latura l, înălțimea este **l√3 : 2**.
+    **Dreptunghi** Cu laturile a și b, diagonala este √(a² + b²).
+    **Romb** Diagonalele sunt perpendiculare și se înjumătățesc: latura = √(d₁²/4 + d₂²/4).
+    **Triunghi isoscel** Înălțimea pe bază este și mediană: formează triunghiuri dreptunghice cu jumătate din bază.
+    :::
+
+    [[mini]]
+- id: reciproca
+  titlu: "Reciproca și tripletele pitagoreice"
+  toc: Reciproca
+  md: |
+    :::box Reciproca teoremei lui Pitagora
+    Dacă într-un triunghi **suma pătratelor a două laturi este egală cu pătratul celei de a treia**, atunci triunghiul este **dreptunghic** (unghiul drept este opus laturii celei mai mari).
+    :::
+
+    Trei numere naturale nenule (a, b, c) cu **a² + b² = c²** formează un **triplet pitagoreic**. Cele mai cunoscute: **(3, 4, 5)**, **(5, 12, 13)**, **(8, 15, 17)**, **(7, 24, 25)**, **(20, 21, 29)**. Dacă înmulțești un triplet cu același număr, obții alt triplet: (6, 8, 10), (9, 12, 15).
+
+    Verifică-ți intuiția cu cursoarele:
+
+    [[lab triplet]]
+
+    [[mini]]
+- id: natura
+  titlu: "Ce fel de triunghi este? (Pitagora generalizată)"
+  toc: Natura
+  md: |
+    Comparând pătratul laturii celei mai mari cu suma pătratelor celorlalte două, afli și dacă triunghiul **nu** e dreptunghic. Fie **c** latura cea mai mare:
+
+    :::cards
+    **a² + b² = c²** Triunghiul este **dreptunghic**.
+    **a² + b² > c²** Triunghiul este **ascuțitunghic** (toate unghiurile sub 90°).
+    **a² + b² < c²** Triunghiul este **obtuzunghic** (are un unghi de peste 90°).
+    :::
+
+    Manualul arată de ce: în triunghiul ABC, BC² = AB² + AC² − 2 · AB · pr<sub>AB</sub> AC când ∢A este ascuțit și BC² = AB² + AC² + 2 · AB · pr<sub>AB</sub> AC când ∢A este obtuz. Termenul în plus sau în minus decide totul.
+
+    :::sortare Ce fel de triunghi este?
+    nota: Verifică întâi dacă laturile pot forma un triunghi; aici toate trec testul. Compară suma pătratelor celor mai mici două cu pătratul celei mari.
+    cutii: dreptunghic | ascuțitunghic | obtuzunghic
+    - Laturile 3, 4, 5 | 1 | 9 + 16 = 25
+    - Laturile 5, 12, 13 | 1 | 25 + 144 = 169
+    - Laturile 8, 15, 17 | 1 | 64 + 225 = 289
+    - Laturile 9, 12, 15 | 1 | 81 + 144 = 225
+    - Laturile 6, 7, 8 | 2 | 36 + 49 = 85 > 64
+    - Laturile 4, 5, 6 | 2 | 16 + 25 = 41 > 36
+    - Laturile 9, 10, 12 | 2 | 81 + 100 = 181 > 144
+    - Laturile 10, 11, 12 | 2 | 100 + 121 = 221 > 144
+    - Laturile 2, 3, 4 | 3 | 4 + 9 = 13 < 16
+    - Laturile 5, 6, 10 | 3 | 25 + 36 = 61 < 100
+    - Laturile 4, 5, 8 | 3 | 16 + 25 = 41 < 64
+    - Laturile 6, 8, 11 | 3 | 36 + 64 = 100 < 121
+    :::
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: dreptunghiul
+    Un dreptunghi are diagonala de 41 cm și lungimea de 40 cm. Află lățimea, perimetrul și aria.
+    - Diagonala împarte dreptunghiul în două triunghiuri dreptunghice: 40² + l² = 41².
+    - l² = 1681 − 1600 = 81, deci **lățimea l = 9 cm**.
+    - Perimetrul: 2 · (40 + 9) = **98 cm**; aria: 40 · 9 = **360 cm²**.
+    :::
+
+    :::randul Rândul tău: ipotenuza
+    Un triunghi dreptunghic are catetele de **16 cm** și **30 cm**. Cât are ipotenuza?
+    raspuns: 34 | cm
+    indiciu: Calculează 16² + 30² și extrage rădăcina pătrată.
+    rezolvare: 16² + 30² = 256 + 900 = 1156 și √1156 = **34 cm**.
+    :::
+
+    :::box Exemplu rezolvat: trapezul isoscel
+    Un trapez isoscel are bazele de 8 cm și 20 cm, iar laturile neparalele de 10 cm. Află înălțimea și aria.
+
+    **Rezolvare.** Duci înălțimile din capetele bazei mici: pe baza mare se formează două segmente de câte (20 − 8) : 2 = 6 cm. Într-unul dintre triunghiurile dreptunghice, cu ipotenuza 10 și o catetă 6, cealaltă catetă (înălțimea) este √(100 − 36) = **8 cm**. Aria = (8 + 20) · 8 : 2 = **112 cm²**.
+    :::
+
+    :::box Sfaturi pentru test
+    - Pitagora merge **doar** în triunghi dreptunghic: caută unghiul drept (sau creează-l cu o înălțime).
+    - Ipotenuza e **cea mai lungă** latură, opusă unghiului drept. Dacă ai obținut o catetă mai lungă decât ipotenuza, ai greșit ceva.
+    - La reciprocă, compară **pătratul celei mai mari laturi** cu suma celorlalte două.
+    - Lasă rezultatul cu radicali (6√2) dacă nu ți se cere o aproximare.
+    :::
+
+    :::box Istoria matematicii: Marea teoremă a lui Fermat
+    Ecuația x² + y² = z² are soluții întregi (tripletele pitagoreice). Dar x³ + y³ = z³, x⁴ + y⁴ = z⁴ și toate puterile mai mari nu au soluții întregi nenule. În jurul anului 1637, **Pierre de Fermat** a scris pe marginea unei cărți că are o demonstrație „minunată”, dar că marginea e prea mică pentru ea. Demonstrația lui nu s-a găsit niciodată. Cazul n = 3 a fost rezolvat de Euler (1770), iar demonstrația completă a venit abia în **anii 1990**, dată de **Andrew Wiles**, după mai bine de 350 de ani.
+    :::
+
+    :::ro Bisericile de lemn din Maramureș
+    Opt biserici de lemn din Maramureș sunt în **Patrimoniul Mondial UNESCO** (înscrise în **1999**); cele care au rămas în picioare au fost construite între secolele **XVII și XIX**. Multe au **turnuri înalte** deasupra intrării. Lungimea unei grinzi înclinate de acoperiș se poate calcula cu Pitagora, ca ipotenuză a unui triunghi dreptunghic format din înălțimea acoperișului și jumătatea lățimii lui.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Teorema lui Pitagora**: în triunghi dreptunghic, **BC² = AB² + AC²** (ipotenuza la pătrat = suma pătratelor catetelor)."
+- "O demonstrație: **teorema catetei** adunată pentru cele două catete, cu BH + CH = BC."
+- "**Reciproca**: dacă a² + b² = c² (c cea mai mare), triunghiul este **dreptunghic**; numerele formează un **triplet pitagoreic**."
+- "Triplete: **(3, 4, 5)**, **(5, 12, 13)**, **(8, 15, 17)**, **(7, 24, 25)**; multiplii lor merg la fel."
+- "Diagonala pătratului: **l√2**; înălțimea triunghiului echilateral: **l√3 : 2**."
+- "Dacă a² + b² **>** c² triunghiul e **ascuțitunghic**, dacă **<** e **obtuzunghic**."
+greseli:
+- ["BC = AB + AC.", "Se adună **pătratele**: BC² = AB² + AC²."]
+- ["Aplic Pitagora oriunde, în orice triunghi.", "Doar în triunghiul **dreptunghic**; în altul, creează unghiul drept cu o înălțime."]
+- ["Ipotenuza e una dintre catete în formulă.", "Ipotenuza este mereu **singură** în partea stângă: BC² = AB² + AC²; pentru o catetă scazi: AB² = BC² − AC²."]
+- ["Dacă a² + b² ≠ c², triunghiul nu există.", "Triunghiul există dacă suma celor două laturi mici e mai mare decât cea mare; doar **nu e dreptunghic**."]
+glosar:
+- [teorema lui Pitagora, "BC² = AB² + AC² în triunghiul dreptunghic ABC"]
+- [triplet pitagoreic, "trei numere naturale nenule (a, b, c) cu a² + b² = c²"]
+- [reciproca teoremei lui Pitagora, "dacă a² + b² = c², triunghiul este dreptunghic"]
+- [ipotenuză, "latura opusă unghiului drept, cea mai lungă"]
+- [diagonală, "segment care unește două vârfuri neconsecutive"]
+- [ascuțitunghic, "triunghi cu toate unghiurile sub 90°"]
+- [obtuzunghic, "triunghi cu un unghi de peste 90°"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 7, Lecția 3 „Teorema lui Pitagora” (inclusiv „Istoria matematicii”)."
+- "[Fermat's Last Theorem](https://en.wikipedia.org/wiki/Fermat%27s_Last_Theorem) (Wikipedia): afirmația scrisă în jurul lui 1637, cazul n = 3 al lui Euler, demonstrația lui Andrew Wiles."
+- "[Wooden churches of Maramureș](https://en.wikipedia.org/wiki/Wooden_churches_of_Maramure%C8%99) (Wikipedia): opt biserici în Patrimoniul UNESCO din 1999, construite în secolele XVII–XIX, cu turnuri înalte deasupra intrării."
+linkuri_subsol:
+- [teorema-catetei.html, "Lecția anterioară: Teorema catetei"]
+- [trigonometrie.html, "Lecția următoare: Noțiuni de trigonometrie"]
+intrebari:
+- {id: "m7c-m1", at: patrate, sec: patrate, t: num, q: "Un triunghi dreptunghic are catetele de 6 cm și 8 cm. Câți centimetri are ipotenuza?", a: 10, e: "36 + 64 = 100, deci √100 = 10 cm."}
+- {id: "m7c-m2", at: patrate, sec: patrate, t: tf, q: "Teorema lui Pitagora spune că suma lungimilor catetelor este egală cu lungimea ipotenuzei.", a: false, e: "Corect: suma **pătratelor** catetelor este egală cu **pătratul** ipotenuzei."}
+- {id: "m7c-m3", at: demonstratie, sec: demonstratie, t: mcq, q: "Demonstrația din lecție folosește:", o: ["teorema înălțimii", "teorema catetei, adunată pentru ambele catete", "reciproca teoremei lui Pitagora", "doar desenul"], a: 1, e: "AB² + AC² = BC · BH + BC · CH = BC²."}
+- {id: "m7c-m4", at: calcul, sec: calcul, t: num, q: "Un dreptunghi are laturile de 12 cm și 16 cm. Câți centimetri are diagonala?", a: 20, e: "144 + 256 = 400, deci diagonala are 20 cm."}
+- {id: "m7c-m5", at: calcul, sec: calcul, t: mcq, q: "Un pătrat are latura de 5 cm. Diagonala lui are:", o: ["5 cm", "10 cm", "5√2 cm", "5√3 cm"], a: 2, e: "d = l√2 = 5√2 cm."}
+- {id: "m7c-m6", at: reciproca, sec: reciproca, t: mcq, q: "Care dintre aceste triplete este pitagoreic?", o: ["(4, 5, 6)", "(5, 6, 7)", "(6, 8, 10)", "(7, 8, 9)"], a: 2, e: "36 + 64 = 100 = 10²."}
+- {id: "m7c-m7", at: reciproca, sec: reciproca, t: num, q: "Un triunghi dreptunghic are ipotenuza de 25 cm și o catetă de 7 cm. Câți centimetri are cealaltă catetă?", a: 24, e: "625 − 49 = 576, iar √576 = 24."}
+- {id: "m7c-m8", at: natura, sec: natura, t: mcq, q: "Un triunghi are laturile 4 cm, 5 cm și 7 cm. Este:", o: ["dreptunghic", "ascuțitunghic", "obtuzunghic", "echilateral"], a: 2, e: "16 + 25 = 41 < 49 = 7²: unghiul opus laturii de 7 cm este obtuz."}
+- {id: "m7c-m9", at: probleme, sec: probleme, t: num, q: "Un romb are diagonalele de 16 cm și 30 cm. Câți centimetri are latura?", a: 17, e: "Jumătățile diagonalelor: 8 și 15; 64 + 225 = 289, iar √289 = 17."}
+- {id: "m7c-1", at: final, sec: calcul, t: num, q: "Un triunghi isoscel are laturile egale de 13 cm și baza de 10 cm. Câți centimetri are înălțimea pe bază?", a: 12, e: "Înălțimea împarte baza în 5 + 5: h² = 169 − 25 = 144, deci h = 12 cm."}
+- {id: "m7c-2", at: final, sec: calcul, t: num, q: "Un romb are diagonalele de 48 cm și 20 cm. Câți centimetri are latura?", a: 26, e: "Jumătățile: 24 și 10; 576 + 100 = 676, iar √676 = 26."}
+- {id: "m7c-3", at: final, sec: reciproca, t: tf, q: "Un triunghi cu laturile de 7 cm, 24 cm și 25 cm este dreptunghic.", a: true, e: "49 + 576 = 625 = 25²."}
+- {id: "m7c-4", at: final, sec: natura, t: mcq, q: "Un triunghi cu laturile de 6 cm, 7 cm și 8 cm este:", o: ["dreptunghic", "ascuțitunghic", "obtuzunghic", "nu există"], a: 1, e: "36 + 49 = 85 > 64 = 8²: toate unghiurile sunt ascuțite."}
+- {id: "m7c-5", at: final, sec: calcul, t: num, q: "O scară de 13 m e sprijinită de un perete, cu piciorul la 5 m de perete. La ce înălțime (în metri) ajunge vârful ei?", a: 12, e: "169 − 25 = 144, iar √144 = 12 m."}
+- {id: "m7c-6", at: final, sec: probleme, t: num, q: "Un dreptunghi are perimetrul de 28 cm și o latură de 8 cm. Câți centimetri are diagonala?", a: 10, e: "Cealaltă latură: 14 − 8 = 6 cm; 64 + 36 = 100, deci diagonala are 10 cm."}
+- {id: "m7c-7", at: final, sec: natura, t: tf, q: "Dacă pentru laturile unui triunghi (c fiind cea mai mare) avem a² + b² < c², atunci triunghiul este ascuțitunghic.", a: false, e: "Corect: este obtuzunghic. Ascuțitunghic înseamnă a² + b² > c²."}
+- {id: "m7c-8", at: final, sec: reciproca, t: match, q: "Potrivește catetele cu ipotenuza.", pairs: [["catetele 5 și 12", "ipotenuza 13"], ["catetele 8 și 15", "ipotenuza 17"], ["catetele 7 și 24", "ipotenuza 25"], ["catetele 20 și 21", "ipotenuza 29"]], e: "25 + 144 = 169; 64 + 225 = 289; 49 + 576 = 625; 400 + 441 = 841."}
