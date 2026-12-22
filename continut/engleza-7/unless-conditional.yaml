@@ -1,0 +1,110 @@
+slug: unless-conditional
+titlu: "Grammar: Unless in first conditional"
+eticheta: "Limba engleză · Unitatea 8 · Lecția 9 din 12"
+intrebare: "„Nu merg la plimbare decât dacă iese soarele”: cum spui „decât dacă”?"
+intro: "**Grammar**: *unless* în propoziții de tip first conditional (*unless = only if / if not*): *Unless you switch off the TV, it will use electricity.* Regula: după *unless* prezent, fără *will* și fără *not*. Exerciții cu verbe în paranteză. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Unless în first conditional în engleză, clasa a VII-a: unless = if not, regula, exerciții cu verbe în paranteză, transformări."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o bifă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="130" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M130 205l50 50 100-110" stroke="#b4530a" stroke-width="22" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Care propoziție are același sens cu „If it doesn't rain, we'll go”?"
+  variante: "a) We'll go unless it rains. · b) We'll go unless it doesn't rain. · c) We won't go unless it rains."
+  raspuns: |
+    **a)** *Unless it rains* = *if it doesn't rain*. După *unless* nu pui *not*.
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    *Unless* înseamnă **if … not** („dacă nu”, „decât dacă”). Structura first conditional rămâne: **prezent simplu** + **will / won't**.
+
+    :::cards
+    ***Unless you switch off your TV completely, it will continue to use electricity.*** = Dacă nu oprești complet TV-ul, va continua să consume curent.
+    ***Unless people stop throwing plastic away, the environment will suffer.*** = Dacă oamenii nu încetează să arunce plastic, mediul va suferi.
+    :::
+
+    După *unless*: **prezent simplu afirmativ** (fără *will*, fără *not*). Nu folosim *if* și *unless* împreună.
+
+    [[lab unless]]
+
+    [[mini]]
+- id: exercitii
+  titlu: "Exerciții"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: transformă
+    *The environment will suffer if we don't recycle more.* → cu *unless*.
+    - *If we don't recycle* = *unless we recycle* (fără *not*).
+    - Răspuns: ***The environment will suffer unless we recycle more.***
+    :::
+
+    :::randul Rândul tău: completează
+    *She won't help him ___ he asks her nicely.* (decât dacă)
+    raspuns: unless
+    indiciu: Înseamnă *if … not*.
+    rezolvare: ***unless***
+    :::
+
+    :::sortare Unless sau if?
+    nota: Alege cuvântul care păstrează sensul.
+    cutii: unless | if
+    - ___ you hurry, you'll miss the bus. | 1 | Dacă nu te grăbești.
+    - ___ you don't hurry, you'll miss the bus. | 2 | Dacă nu te grăbești (cu not).
+    - We won't go ___ it stops raining. | 1 | Decât dacă încetează.
+    - We'll go ___ it stops raining. | 2 | Dacă încetează.
+    - ___ he doesn't study, he'll fail. | 2 | If + not.
+    - You'll fail ___ you study. | 1 | Unless.
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    La test completezi cu *unless, if, miss, 'll phone, might not* și găsești greșeala: *You won't do well in the test unless you don't study.* → ***unless you study***. *She will help him unless he asks nicely.* → *She **won't** help him unless he asks nicely.*
+
+    :::test
+    Verifică: *unless* + afirmativ; rezultat cu *will / won't*; nu pui *will* după *unless*.
+    ---
+    În vorbirea de zi cu zi se spune adesea *if … not*, dar *unless* e mai scurt și apare mult în texte scrise.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Unless = if … not**."
+- "Structura: **unless + prezent simplu** + **will / won't**."
+- "Nu pui **not** sau **will** după *unless*."
+- "Nu folosim **if** și **unless** împreună."
+- "Condiția poate veni după rezultat."
+greseli:
+- ["unless you don't study", "**unless you study**"]
+- ["Unless it will rain, we go.", "**Unless it rains**, we'll go."]
+- ["She will help him unless he asks nicely.", "She **won't** help him unless he asks nicely."]
+glosar:
+- ["Unless you hurry, you'll miss the bus", "Dacă nu te grăbești, pierzi autobuzul."]
+- ["We won't go unless it stops raining", "Nu mergem decât dacă încetează ploaia."]
+- ["The environment will suffer unless we recycle", "Mediul va suferi dacă nu reciclăm."]
+- ["She won't help him unless he asks nicely", "Nu-l ajută decât dacă cere frumos."]
+- ["I'll go unless it rains", "Merg dacă nu plouă."]
+- ["Unless I get help, I'll fail", "Dacă nu primesc ajutor, voi pica."]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 8. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [small-changes.html, "Lecția anterioară: Reading: Small changes, big consequences"]
+- [energy-verbs.html, "Lecția următoare: Vocabulary: Verbs to talk about energy"]
+intrebari:
+- {id: "e8i-m1", at: regula, sec: regula, t: mcq, q: "„Unless” înseamnă…", o: ["if … not", "if", "because", "but"], a: 0, e: "Unless."}
+- {id: "e8i-m2", at: regula, sec: regula, t: mcq, q: "După unless folosim…", o: ["prezent simplu afirmativ", "will", "past", "-ing"], a: 0, e: "Present."}
+- {id: "e8i-m3", at: exercitii, sec: exercitii, t: mcq, q: "„___ you hurry, you'll miss the bus.”", o: ["Unless", "If not", "When", "Because"], a: 0, e: "Unless."}
+- {id: "e8i-m4", at: exercitii, sec: exercitii, t: mcq, q: "„Unless we recycle, the environment ___ suffer.”", o: ["will", "would", "is", "does"], a: 0, e: "Will."}
+- {id: "e8i-m5", at: test, sec: test, t: mcq, q: "Corectează: „unless you don't study”", o: ["unless you study", "unless not study", "if don't unless", "unless you studying"], a: 0, e: "Fără not."}
+- {id: "e8i-m6", at: test, sec: test, t: tf, q: "„Unless” se poate folosi cu „not”.", a: false, e: "Are deja sens negativ."}
+- {id: "e8i-1", at: final, sec: regula, t: match, q: "Potrivește.", pairs: [["unless", "if not"], ["will", "sigur"], ["might", "posibil"], ["when", "sigur în timp"]], e: "Cuvinte."}
+- {id: "e8i-2", at: final, sec: regula, t: mcq, q: "„We won't go ___ it stops raining.”", o: ["unless", "if not", "when not", "as"], a: 0, e: "Unless."}
+- {id: "e8i-3", at: final, sec: exercitii, t: mcq, q: "„They won't pass the exam ___ they study hard.”", o: ["unless", "if", "when", "than"], a: 0, e: "Unless."}
+- {id: "e8i-4", at: final, sec: exercitii, t: mcq, q: "Transformă: „if I don't get help” →", o: ["unless I get help", "unless I don't get help", "if I get help", "when not"], a: 0, e: "Unless."}
+- {id: "e8i-5", at: final, sec: test, t: mcq, q: "„She ___ him unless he asks nicely.” (nu-l ajută)", o: ["won't help", "will help", "helps", "helped"], a: 0, e: "Won't help."}
+- {id: "e8i-6", at: final, sec: test, t: tf, q: "Unless și if se folosesc împreună.", a: false, e: "Nu."}
+- {id: "e8i-7", at: final, sec: regula, t: mcq, q: "„Unless the weather ___ bad, we'll go to the beach.”", o: ["is", "will be", "was", "be"], a: 0, e: "Present."}
+- {id: "e8i-8", at: final, sec: regula, t: mcq, q: "„Won't she miss the train ___ she leaves now?”", o: ["unless", "if", "when", "since"], a: 0, e: "Unless."}

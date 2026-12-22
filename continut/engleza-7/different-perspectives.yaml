@@ -1,0 +1,113 @@
+slug: different-perspectives
+titlu: "Self-esteem: Different perspectives"
+eticheta: "Limba engleză · Unitatea 8 · Lecția 7 din 12"
+intrebare: "Cum recunoști dacă un text e un mesaj, un jurnal sau un articol de ziar?"
+intro: "**Self-esteem și Train to exams**: *Different perspectives*: cum recunoști tipul textului (*note, text message, diary entry, newspaper article, informative leaflet, adventure story*) după scop și cititor, plus modele scurte scrise de noi. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Different perspectives în engleză, clasa a VII-a: tipuri de texte (note, text message, diary, newspaper article, leaflet), scop și cititor, cu modele și exerciții de potrivit."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o carte"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M60 290q70-30 140 0 70-30 140 0V120q-70-30-140 0-70-30-140 0z" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M200 120v170" stroke="#b4530a" stroke-width="8"/><path d="M95 170h70M95 205h70M235 170h70M235 205h70" stroke="#f0a05a" stroke-width="8" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Un text scurt: „Meet at the park at 5. See you! S.” Ce tip de text e?"
+  variante: "a) note / text message · b) newspaper article · c) adventure story"
+  raspuns: |
+    **a)** E scurt, informal, are destinatar și o oră: o *note* sau un *text message*.
+sectiuni:
+- id: tipuri
+  titlu: "Tipurile de texte"
+  toc: Tipuri
+  md: |
+    :::cards
+    ***note*** = bilețel
+    ***text message*** = SMS
+    ***diary entry*** = pagină de jurnal
+    ***newspaper article*** = articol de ziar
+    ***informative leaflet*** = pliant informativ
+    ***adventure story*** = poveste de aventură
+    :::
+
+    Pentru fiecare text întreabă-te: **cine îl scrie? pentru cine? de ce?** (scopul).
+
+    [[lab tipuri]]
+
+    [[mini]]
+- id: modele
+  titlu: "Modele scurte"
+  toc: Modele
+  md: |
+    Scrise de noi:
+
+    **1.** *Meeting the guys who want to plant vegetables by the football field at 5. See you! S.* → **text message** (scurt, informal, are oră).
+    **2.** *This morning we took part in the project. I was so proud when I saw that all 27 children in my class brought plants.* → **diary entry** (la persoana I, sentimente).
+    **3.** *Reporter Mac Hendon has learned that the council will soon publish a list of spare land.* → **newspaper article** (la persoana a III-a, știri).
+
+    :::rezolvat Exemplu rezolvat: ce tip de text?
+    *They are organic and fresh. Prices are reasonable and the quality is high!*
+    - Încearcă să convingă: laudă produsele.
+    - Tip: ***advert / leaflet*** (text informativ-publicitar).
+    :::
+
+    :::randul Rândul tău: tipul textului
+    *Dear Diary, today was a great day!* Alege: diary entry, note sau leaflet (scrie două cuvinte).
+    raspuns: diary entry
+    indiciu: *Dear Diary* începe un…
+    rezolvare: ***diary entry***
+    :::
+
+    [[mini]]
+- id: scop
+  titlu: "Scop și cititor"
+  toc: Scop
+  md: |
+    Text 1 (SMS): pentru un prieten, scop: să stabilească o întâlnire. Text 2 (jurnal): pentru autor, scop: să-și noteze emoțiile. Text 3 (articol): pentru cititorii ziarului, scop: să informeze.
+
+    :::sortare Ce text e?
+    nota: Alege tipul după scop.
+    cutii: SMS / notă | jurnal | articol de ziar
+    - Meet at the park at 5. See you! | 1 | Scurt, cu oră.
+    - Dear Diary, I was so proud today. | 2 | Persoana I, sentimente.
+    - The council will soon publish a list. | 3 | Știre.
+    - Can you call me later? | 1 | Mesaj scurt.
+    - I couldn't believe my eyes. | 2 | Sentimente personale.
+    - Reporter Hendon has learned that… | 3 | Știre.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Tipuri de text: **note, text message, diary entry, newspaper article, informative leaflet, adventure story**."
+- "Întrebări: **cine, pentru cine, de ce**."
+- "SMS: **scurt, informal**; jurnal: **I, sentimente**; articol: **știre, persoana a III-a**."
+- "Leaflet: **informează / sfătuiește**."
+- "Scopul spune tipul de text."
+greseli:
+- ["A diary is for the public.", "A diary is **personal**."]
+- ["Newspaper article = I feel…", "Newspaper article: facts, third person."]
+glosar:
+- ["note", "bilețel"]
+- ["text message", "SMS"]
+- ["diary entry", "pagină de jurnal"]
+- ["newspaper article", "articol de ziar"]
+- ["informative leaflet", "pliant informativ"]
+- ["adventure story", "poveste de aventură"]
+- ["reporter", "reporter"]
+- ["purpose", "scop"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 8. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [surprise-enthusiasm.html, "Lecția anterioară: Functions: Surprise and enthusiasm"]
+- [small-changes.html, "Lecția următoare: Reading: Small changes, big consequences"]
+intrebari:
+- {id: "e8g-m1", at: tipuri, sec: tipuri, t: mcq, q: "„Diary entry” înseamnă…", o: ["pagină de jurnal", "articol de ziar", "SMS", "poveste"], a: 0, e: "Diary."}
+- {id: "e8g-m2", at: tipuri, sec: tipuri, t: mcq, q: "„Leaflet” este…", o: ["un pliant", "un ziar", "un jurnal", "un SMS"], a: 0, e: "Leaflet."}
+- {id: "e8g-m3", at: modele, sec: modele, t: mcq, q: "Un text scurt cu oră de întâlnire e…", o: ["text message", "newspaper article", "adventure story", "diary"], a: 0, e: "SMS."}
+- {id: "e8g-m4", at: modele, sec: modele, t: mcq, q: "„Dear Diary” începe…", o: ["un jurnal", "un articol", "un SMS", "un pliant"], a: 0, e: "Diary."}
+- {id: "e8g-m5", at: scop, sec: scop, t: mcq, q: "Scopul unui articol de ziar:", o: ["să informeze", "să se confeseze", "să stabilească o întâlnire", "să distreze"], a: 0, e: "Inform."}
+- {id: "e8g-m6", at: scop, sec: scop, t: mcq, q: "Scopul unui jurnal:", o: ["să notezi sentimente personale", "să informezi", "să cumperi", "să anunți"], a: 0, e: "Personal."}
+- {id: "e8g-1", at: final, sec: tipuri, t: match, q: "Potrivește.", pairs: [["note", "bilețel"], ["text message", "SMS"], ["diary entry", "pagină de jurnal"], ["newspaper article", "articol de ziar"]], e: "Tipuri."}
+- {id: "e8g-2", at: final, sec: tipuri, t: mcq, q: "„Informative leaflet” poate fi…", o: ["pliant cu informații", "o poveste", "o scrisoare", "un SMS"], a: 0, e: "Informative."}
+- {id: "e8g-3", at: final, sec: modele, t: tf, q: "Un articol de ziar folosește de obicei persoana I.", a: false, e: "Persoana a III-a."}
+- {id: "e8g-4", at: final, sec: modele, t: mcq, q: "„Organic and fresh” apare într-un…", o: ["pliant/reclamă", "jurnal", "SMS", "articol sportiv"], a: 0, e: "Advert."}
+- {id: "e8g-5", at: final, sec: scop, t: mcq, q: "„Cine, pentru cine, de ce” ne ajută să…", o: ["recunoaștem tipul de text", "găsim erori", "memorăm", "traducem"], a: 0, e: "Text type."}
+- {id: "e8g-6", at: final, sec: scop, t: tf, q: "Un SMS este de obicei formal.", a: false, e: "Informal."}
+- {id: "e8g-7", at: final, sec: tipuri, t: mcq, q: "„Adventure story” este…", o: ["poveste de aventură", "jurnal", "ziar", "pliant"], a: 0, e: "Adventure."}
+- {id: "e8g-8", at: final, sec: scop, t: mcq, q: "„Reporter” înseamnă…", o: ["reporter", "profesor", "medic", "polițist"], a: 0, e: "Reporter."}

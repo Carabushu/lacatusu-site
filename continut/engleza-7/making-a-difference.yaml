@@ -1,0 +1,104 @@
+slug: making-a-difference
+titlu: "Recapitulare: Making a difference"
+eticheta: "Limba engleză · Unitatea 8 · Recapitulare"
+intrebare: "Ce trebuie să știi din unitatea 8 ca să iei o notă mare la test?"
+intro: "**Recapitularea unității 8** și a testului *Units 7 & 8*: tabelul noțiunilor (mediu, may / might / could, unless, verbe despre energie, compasiune și entuziasm, texte), tipurile de exerciții și un laborator de recapitulare. La final: *teste-u8* cu notă. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Recapitulare în engleză pentru clasa a VII-a, unitatea 8 Making a difference: may, might, could, unless, vocabularul mediului, verbe despre energie, cu exerciții ca la test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o bifă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="130" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M130 205l50 50 100-110" stroke="#b4530a" stroke-width="22" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Care propoziție e corectă?"
+  variante: "a) We'll go unless it rains. · b) We'll go unless it doesn't rain. · c) We go unless it will rain."
+  raspuns: |
+    **a)** *Unless* are deja sens negativ și e urmat de prezent.
+sectiuni:
+- id: tabel
+  titlu: "Tabelul noțiunilor"
+  toc: Tabel
+  md: |
+    | Lecția | Ce trebuie să știi | Exemplu |
+    |---|---|---|
+    | Hot topic | endangered species, overfishing, rising sea levels | *Tigers are in danger.* |
+    | Caring for the world | responsabilitate, valori, should | *Politicians should…* |
+    | may, might, could | posibil vs. sigur | *It might rain.* |
+    | The environment | extinct, laws, waste, melt, flood, pollution | *Air pollution is a problem.* |
+    | Incredible Edible | legume în spații publice | *Everyone can pick them.* |
+    | Surprise and enthusiasm | How exciting! Wow! | *That sounds wonderful!* |
+    | Different perspectives | tipuri de text | *note, diary, article* |
+    | Small changes | standby, charger, drip | *Switch it off completely.* |
+    | Unless | unless = if not | *Unless you hurry…* |
+    | Energy verbs | reuse, recycle, waste, charge, disconnect | *Don't waste water.* |
+    | Stop! Before it's too late | Himalaya, Amazon, Galapagos, GBR | *Deforestation is a threat.* |
+    | River article | articol pentru revista școlii | *Let's hope it's not too late.* |
+
+    [[lab recap]]
+
+    [[mini]]
+- id: test
+  titlu: "Cum arată testul"
+  toc: Testul
+  md: |
+    *Test yourself, Units 7 & 8* și *Let's practise!* au: **multiple-choice cloze** (completezi un text cu un cuvânt A/B/C), definiții pentru cuvinte (*C_____ = a umple o baterie → charge*), **vocabulary** din listă (*waste, charge, melt, flood, pollution, extinct, standby*), **grammar** (*unless, if, might not, 'll phone*), **find the mistake**, **blog post** (120 de cuvinte despre mediu în România) și **speaking** (compasiune).
+
+    :::rezolvat Exemplu rezolvat: definiție
+    *Something you don't need any more and have to throw away.* (R______)
+    - Cuvântul începe cu **R**, are 6 litere.
+    - Răspuns: ***rubbish*** (sau *refuse*). *Waste* începe cu W.
+    :::
+
+    :::randul Rândul tău: completează
+    *If it carries on raining, there might be a ___.* (inundație)
+    raspuns: flood
+    indiciu: Cinci litere.
+    rezolvare: ***flood***
+    :::
+
+    [[mini]]
+- id: teste
+  titlu: "Testele cu notă"
+  toc: Teste
+  md: |
+    Acum încearcă **zece teste cu notă** (de la 1 la 10): [Teste recapitulative, unitatea 8](teste-u8.html).
+
+    [[mini]]
+pe_scurt:
+- "**will / won't** sigur; **may / might / could** posibil."
+- "**Unless** = if … not; după el, prezent afirmativ."
+- "**extinct, flood, pollution, waste, melt, recycle, reuse, charge**."
+- "Tipuri de text: **note, diary, article, leaflet**."
+- "**Wow! How exciting! That sounds wonderful!**"
+greseli:
+- ["unless you don't study", "**unless you study**"]
+- ["It might to rain.", "It might **rain**."]
+- ["Don't waste of water.", "Don't **waste water**."]
+glosar:
+- ["It might rain", "Poate va ploua."]
+- ["Unless you hurry, you'll miss it", "Dacă nu te grăbești, pierzi."]
+- ["There might be a flood", "Poate va fi o inundație."]
+- ["Don't waste water", "Nu irosi apa."]
+- ["Switch it off completely", "Oprește-l complet."]
+- ["How exciting", "Ce palpitant!"]
+- ["Deforestation is a threat", "Defrișarea e o amenințare."]
+- ["Let's hope it's not too late", "Să sperăm că nu e prea târziu."]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 8. Exemplele și textele sunt scrise de noi."
+- "Manualul de limba engleză pentru clasa a VII-a, „Test yourself, Units 7 & 8”."
+linkuri_subsol:
+- [river-article.html, "Lecția anterioară: Writing: An article for the school magazine"]
+- [teste-u8.html, "Teste recapitulative cu notă, unitatea 8"]
+intrebari:
+- {id: "e8z-m1", at: tabel, sec: tabel, t: mcq, q: "Pentru ceva posibil folosim…", o: ["might", "will", "don't", "did"], a: 0, e: "Might."}
+- {id: "e8z-m2", at: tabel, sec: tabel, t: mcq, q: "„Unless” înseamnă…", o: ["if … not", "if", "when", "and"], a: 0, e: "Unless."}
+- {id: "e8z-m3", at: tabel, sec: tabel, t: mcq, q: "Cuvântul pentru „dispărut”:", o: ["extinct", "melt", "flood", "waste"], a: 0, e: "Extinct."}
+- {id: "e8z-m4", at: tabel, sec: tabel, t: tf, q: "„Recycle” înseamnă a prelucra deșeuri pentru materiale noi.", a: true, e: "Da."}
+- {id: "e8z-m5", at: test, sec: test, t: mcq, q: "„___ you switch off the TV, it will use electricity.”", o: ["Unless", "If not", "When", "Because"], a: 0, e: "Unless."}
+- {id: "e8z-m6", at: test, sec: test, t: mcq, q: "Definiția: „to fill up an empty battery again”", o: ["charge", "waste", "save", "melt"], a: 0, e: "Charge."}
+- {id: "e8z-1", at: final, sec: tabel, t: match, q: "Potrivește.", pairs: [["flood", "inundație"], ["melt", "a se topi"], ["pollution", "poluare"], ["waste", "deșeuri"]], e: "Mediu."}
+- {id: "e8z-2", at: final, sec: tabel, t: mcq, q: "Care arată entuziasm?", o: ["How exciting!", "Whatever.", "No.", "I don't know."], a: 0, e: "Excitement."}
+- {id: "e8z-3", at: final, sec: test, t: mcq, q: "„I'm not sure. I ___ not go to school tomorrow.”", o: ["might", "will", "won't", "don't"], a: 0, e: "Might."}
+- {id: "e8z-4", at: final, sec: test, t: mcq, q: "Găsește greșeala: „She will help him unless he asks nicely.”", o: ["will → won't", "unless → if", "he → she", "help → helps"], a: 0, e: "Won't."}
+- {id: "e8z-5", at: final, sec: tabel, t: mcq, q: "Care e cel mai mare pericol pentru Amazon?", o: ["deforestarea", "cutremurele", "vulcanii", "gheața"], a: 0, e: "Deforestation."}
+- {id: "e8z-6", at: final, sec: tabel, t: tf, q: "Incredible Edible înseamnă legume pe teren public, pentru oricine.", a: true, e: "Da."}
+- {id: "e8z-7", at: final, sec: test, t: mcq, q: "„Standby” înseamnă…", o: ["în așteptare", "oprit complet", "stricat", "nou"], a: 0, e: "Standby."}
+- {id: "e8z-8", at: final, sec: test, t: mcq, q: "Care e sugestie?", o: ["We should recycle.", "We recycled.", "It was big.", "He is here."], a: 0, e: "Should."}

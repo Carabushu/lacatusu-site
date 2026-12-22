@@ -1,0 +1,116 @@
+slug: may-might-could
+titlu: "Grammar: may, might, could"
+eticheta: "Limba engleză · Unitatea 8 · Lecția 3 din 12"
+intrebare: "Cum spui că „poate” plouă mâine, dar nu ești sigur?"
+intro: "**Grammar**: *may (not), might (not), could* pentru posibilitate și probabilitate în viitor, față de *will / won't* pentru certitudine. Cum alegi între ele și exerciții de completat și de ales cuvântul corect. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "May, might, could pentru posibilități viitoare în engleză, clasa a VII-a: diferența față de will și won't, exerciții de completat și de ales."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un bec"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 60a90 90 0 0 1 50 165v40h-100v-40A90 90 0 0 1 200 60z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M160 290h80M170 320h60" stroke="#b4530a" stroke-width="12" stroke-linecap="round"/><path d="M200 140v60" stroke="#f0a05a" stroke-width="12" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Care propoziție arată că nu ești sigur?"
+  variante: "a) It will rain. · b) It might rain. · c) It rains."
+  raspuns: |
+    **b)** *Might* arată posibilitate, nu certitudine. *Will* e sigur.
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    | Cât de sigur ești | Cuvinte | Exemplu |
+    |---|---|---|
+    | **sigur că da** | ***will*** | *Tigers will disappear* (sigur) |
+    | **posibil** | ***may, might, could*** | *There might not be any tigers left.* |
+    | **sigur că nu** | ***won't*** | *There won't be any fish left.* |
+
+    *May (not), might (not), could* + **verb la forma de bază**. Negativul: ***may not, might not*** (nu *couldn't* pentru posibilitate nesigură). *Could* se folosește în afirmativ.
+
+    :::cards
+    ***In a few years' time, there might not be any tigers left.*** = poate nu vor mai fi tigri.
+    ***Some animals may be gone forever very soon.*** = unele animale pot dispărea.
+    ***Some countries could end up below the sea.*** = unele țări ar putea ajunge sub mare.
+    :::
+
+    [[lab posibil]]
+
+    [[mini]]
+- id: exercitii
+  titlu: "Exerciții"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: will sau might?
+    *It's getting cloudy. Do you think it ___ (start) raining soon?* (nu ești sigur)
+    - Nesigur → *might* / *will* ?
+    - În întrebare folosim *will*: *Do you think it will start raining soon?*
+    - Răspuns: ***will start***.
+    :::
+
+    :::randul Rândul tău: alege
+    *Be careful, you ___ fall!* (e posibil) Scrie un cuvânt: will sau could.
+    raspuns: could
+    indiciu: Posibil, nu sigur.
+    rezolvare: ***could***
+    :::
+
+    :::sortare Sigur sau posibil?
+    nota: Alege cutia.
+    cutii: sigur | posibil
+    - It will rain. | 1 | Will = sigur.
+    - It might rain. | 2 | Might = posibil.
+    - They won't be here. | 1 | Won't = sigur că nu.
+    - She may have to stay at home. | 2 | May = posibil.
+    - You could fall. | 2 | Could = posibil.
+    - I'm sure he'll like it. | 1 | Sigur.
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    La test alegi între *will / might / may / could* după cât de sigur e vorbitorul (*I'm sure…* → *will*; *I'm not sure…* → *might*). Atenție: *definitely* + *won't*: *We definitely won't be here.*
+
+    :::test
+    Alege: *It's my dad's birthday tomorrow. We're going to visit him, so we definitely ___ be here.* → ***won't***.
+    ---
+    *May* și *might* sunt aproape la fel; *may* sună puțin mai formal. *Could* arată posibilitate și poate sugera risc: *You could fall.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**will / won't** = sigur; **may / might / could** = posibil."
+- "**might not / may not** = poate nu."
+- "După ele, **verb la forma de bază**."
+- "**Definitely** merge cu will / won't."
+- "**Could** = ar putea (poate arăta un risc)."
+greseli:
+- ["It might to rain.", "It might **rain**."]
+- ["He mights come.", "He **might** come."]
+- ["It could not rain (poate nu).", "It **might not** rain."]
+glosar:
+- ["It will rain", "Va ploua (sigur)."]
+- ["It might rain", "Poate va ploua."]
+- ["It may not rain", "Poate nu va ploua."]
+- ["You could fall", "Ai putea cădea."]
+- ["We definitely won't be here", "Cu siguranță nu vom fi aici."]
+- ["There might not be any tigers left", "Poate nu vor mai fi tigri."]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 8. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [caring-for-the-world.html, "Lecția anterioară: Values: Caring for the world"]
+- [the-environment.html, "Lecția următoare: Vocabulary: The environment"]
+intrebari:
+- {id: "e8c-m1", at: regula, sec: regula, t: mcq, q: "Pentru ceva SIGUR folosim…", o: ["will", "might", "may", "could"], a: 0, e: "Will."}
+- {id: "e8c-m2", at: regula, sec: regula, t: mcq, q: "Pentru ceva posibil folosim…", o: ["might", "will", "won't", "don't"], a: 0, e: "Might."}
+- {id: "e8c-m3", at: exercitii, sec: exercitii, t: mcq, q: "„Don't worry, I ___ pick you up at seven.” (sigur)", o: ["will", "might", "may not", "could"], a: 0, e: "Will."}
+- {id: "e8c-m4", at: exercitii, sec: exercitii, t: mcq, q: "„She's not feeling well. She ___ have to stay at home.”", o: ["might", "will", "won't", "doesn't"], a: 0, e: "Posibil."}
+- {id: "e8c-m5", at: test, sec: test, t: mcq, q: "„We definitely ___ be here.” (nu vom fi)", o: ["won't", "might", "may", "could"], a: 0, e: "Won't."}
+- {id: "e8c-m6", at: test, sec: test, t: mcq, q: "„Be careful, you ___ fall!”", o: ["could", "won't", "don't", "are"], a: 0, e: "Risc."}
+- {id: "e8c-1", at: final, sec: regula, t: match, q: "Potrivește.", pairs: [["will", "sigur"], ["might", "posibil"], ["won't", "sigur că nu"], ["may not", "poate nu"]], e: "Grade."}
+- {id: "e8c-2", at: final, sec: regula, t: tf, q: "După „might” verbul primește „to”.", a: false, e: "Fără to."}
+- {id: "e8c-3", at: final, sec: exercitii, t: mcq, q: "„I wonder if people ___ live on other planets.”", o: ["will", "mights", "are", "do"], a: 0, e: "Will live."}
+- {id: "e8c-4", at: final, sec: exercitii, t: mcq, q: "„I'm sure he ___ like any of the people.” (negativ sigur)", o: ["won't", "might not", "may", "could"], a: 0, e: "Won't."}
+- {id: "e8c-5", at: final, sec: test, t: mcq, q: "„It may ___ cold later so take a jumper.”", o: ["be", "is", "being", "to be"], a: 0, e: "May be."}
+- {id: "e8c-6", at: final, sec: test, t: tf, q: "„Might” și „may” pot avea sensul „poate”.", a: true, e: "Da."}
+- {id: "e8c-7", at: final, sec: regula, t: mcq, q: "Negativul lui „might”:", o: ["might not", "mightn't to", "not might", "don't might"], a: 0, e: "Might not."}
+- {id: "e8c-8", at: final, sec: regula, t: mcq, q: "„Some animals may be gone forever.” înseamnă…", o: ["unele animale pot dispărea", "toate vor dispărea", "niciunul nu dispare", "au dispărut"], a: 0, e: "May."}

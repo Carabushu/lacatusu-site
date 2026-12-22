@@ -1,0 +1,104 @@
+slug: the-environment
+titlu: "Vocabulary: The environment"
+eticheta: "Limba engleză · Unitatea 8 · Lecția 4 din 12"
+intrebare: "Care e diferența dintre „waste”, „rubbish” și „litter”?"
+intro: "**Vocabulary**: cuvintele mediului din manual (*extinct, laws, waste, melt, flood, pollution*) plus *smog, recycling, litter, rubbish* și cum vorbești despre problemele din orașul tău. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "The environment în engleză, clasa a VII-a: extinct, laws, waste, melt, flood, pollution, smog, recycling, litter, rubbish, cu definiții, exerciții și întrebări de discuție."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: globul pământesc"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="130" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M120 140q40-30 60 10t-30 50-40 50M230 100q50 20 40 60t-40 40 10 70" fill="none" stroke="#f0a05a" stroke-width="12" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Ce înseamnă „extinct”?"
+  variante: "a) dispărut complet · b) foarte rar · c) foarte mare"
+  raspuns: |
+    **a)** *Extinct* = nu mai există (de exemplu dinozaurii). Un animal *endangered* încă există, dar e în pericol.
+sectiuni:
+- id: cuvinte
+  titlu: "Cele șase cuvinte"
+  toc: Cuvinte
+  md: |
+    :::cards
+    ***extinct*** = dispărut (nu mai există)
+    ***laws*** = legi (reguli oficiale)
+    ***waste*** = deșeuri (ce arunci pentru că nu mai ai nevoie)
+    ***melt*** = a se topi (din solid în lichid)
+    ***flood*** = inundație (apă mare pe un teren de obicei uscat)
+    ***pollution*** = poluare (ce murdărește apa, aerul, solul)
+    :::
+
+    Dublura: *waste* poate fi și verb (*don't waste water* = nu irosi apa).
+
+    [[lab mediu]]
+
+    [[mini]]
+- id: alte
+  titlu: "Smog, recycling, litter, rubbish"
+  toc: Alte cuvinte
+  md: |
+    ***smog*** = ceață toxică; ***recycling*** = reciclare; ***litter*** = gunoaie pe jos; ***rubbish*** = gunoi (britanic; în SUA *trash* / *garbage*). *Litter bin* = coș de gunoi.
+
+    :::rezolvat Exemplu rezolvat: ce cuvânt?
+    *There aren't many of these animals left. They could be ___ in a few years.*
+    - „Dispărute” = *extinct*.
+    - Răspuns: ***extinct***.
+    :::
+
+    :::randul Rândul tău: ce cuvânt?
+    *If it carries on raining, there might be a ___ tonight.* (inundație)
+    raspuns: flood
+    indiciu: Un cuvânt de 5 litere.
+    rezolvare: ***flood***
+    :::
+
+    [[mini]]
+- id: discutie
+  titlu: "Întrebări despre tine"
+  toc: Discuție
+  md: |
+    Manualul propune întrebări: *Which animals are extinct or in danger? What laws protect the environment in Romania? What problems with waste are there where you live? What might happen if the ice at the poles melts? Are floods common in Romania? Is the air or water polluted in your area?*
+
+    :::ro În România
+    Romania are inundații uneori primăvara și vara, iar în unele orașe aerul poate fi poluat iarna. Poți spune: *Floods happen in some regions. We should recycle more.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**extinct** = dispărut; **laws** = legi; **waste** = deșeuri; **melt** = a se topi."
+- "**flood** = inundație; **pollution** = poluare."
+- "**smog, recycling, litter, rubbish**."
+- "**Waste** poate fi verb (a irosi)."
+- "Întrebări despre tine: *Are floods common? What laws are there?*"
+greseli:
+- ["a pollution river", "a **polluted** river"]
+- ["Don't waste of water.", "Don't waste water."]
+glosar:
+- ["extinct", "dispărut"]
+- ["laws", "legi"]
+- ["waste", "deșeuri / a irosi"]
+- ["melt", "a se topi"]
+- ["flood", "inundație"]
+- ["pollution", "poluare"]
+- ["smog", "smog (ceață poluată)"]
+- ["recycling", "reciclare"]
+- ["litter", "gunoaie pe jos"]
+- ["rubbish", "gunoi"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 8. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [may-might-could.html, "Lecția anterioară: Grammar: may, might, could"]
+- [incredible-edible.html, "Lecția următoare: Listening: Incredible Edible"]
+intrebari:
+- {id: "e8d-m1", at: cuvinte, sec: cuvinte, t: mcq, q: "„Melt” înseamnă…", o: ["a se topi", "a îngheța", "a arde", "a curge"], a: 0, e: "Melt."}
+- {id: "e8d-m2", at: cuvinte, sec: cuvinte, t: mcq, q: "„Waste” înseamnă…", o: ["deșeuri", "apă", "aer", "pământ"], a: 0, e: "Waste."}
+- {id: "e8d-m3", at: alte, sec: alte, t: mcq, q: "„Litter” înseamnă…", o: ["gunoaie pe jos", "un coș", "un râu", "un animal"], a: 0, e: "Litter."}
+- {id: "e8d-m4", at: alte, sec: alte, t: mcq, q: "„Recycling” înseamnă…", o: ["reciclare", "reutilizare", "aruncare", "ardere"], a: 0, e: "Recycling."}
+- {id: "e8d-m5", at: discutie, sec: discutie, t: mcq, q: "Cum spui „Inundațiile sunt frecvente?”", o: ["Are floods common?", "Is floods common?", "Floods common are?", "Do floods common?"], a: 0, e: "Are floods common?"}
+- {id: "e8d-m6", at: discutie, sec: discutie, t: mcq, q: "„What laws are there?” înseamnă…", o: ["Ce legi există?", "Ce legi sunt rele?", "Cine face legi?", "Unde sunt legi?"], a: 0, e: "Laws."}
+- {id: "e8d-1", at: final, sec: cuvinte, t: match, q: "Potrivește.", pairs: [["extinct", "dispărut"], ["laws", "legi"], ["flood", "inundație"], ["pollution", "poluare"]], e: "Mediu."}
+- {id: "e8d-2", at: final, sec: cuvinte, t: mcq, q: "„___ is a big problem. It's hard to breathe.” (aer)", o: ["Air pollution", "Air flood", "Air melt", "Air law"], a: 0, e: "Pollution."}
+- {id: "e8d-3", at: final, sec: cuvinte, t: tf, q: "„Flood” înseamnă „a se topi”.", a: false, e: "Melt = a se topi; flood = inundație."}
+- {id: "e8d-4", at: final, sec: alte, t: mcq, q: "„Rubbish” este…", o: ["gunoi", "mâncare", "apă", "râu"], a: 0, e: "Rubbish."}
+- {id: "e8d-5", at: final, sec: alte, t: mcq, q: "„Smog” este…", o: ["ceață poluată", "ploaie", "vânt", "zăpadă"], a: 0, e: "Smog."}
+- {id: "e8d-6", at: final, sec: alte, t: tf, q: "„Waste” poate fi și verb.", a: true, e: "Don't waste water."}
+- {id: "e8d-7", at: final, sec: discutie, t: mcq, q: "„Polluted” înseamnă…", o: ["poluat", "pur", "vechi", "mare"], a: 0, e: "Polluted."}
+- {id: "e8d-8", at: final, sec: discutie, t: mcq, q: "Dacă gheața de la poli se topește…", o: ["nivelul mării crește", "nivelul scade", "nu se întâmplă nimic", "temperatura crește"], a: 0, e: "Sea levels rise."}
