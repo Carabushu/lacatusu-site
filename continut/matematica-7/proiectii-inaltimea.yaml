@@ -1,0 +1,184 @@
+slug: proiectii-inaltimea
+titlu: "Proiecții ortogonale pe o dreaptă. Teorema înălțimii"
+eticheta: "Matematică · Unitatea 7 · Lecția 1 din 5"
+intrebare: "Cum afli înălțimea unui triunghi dreptunghic fără s-o măsori?"
+intro: "Înveți ce este **proiecția ortogonală** a unui punct și a unui segment pe o dreaptă, apoi **teorema înălțimii**: într-un triunghi dreptunghic, **AD² = BD · CD**. Cu ea găsești înălțimea doar din proiecții."
+durata: cam 30 de minute
+descriere: "Proiecții ortogonale pe o dreaptă și teorema înălțimii pentru clasa a VII-a: proiecția unui punct, a unui segment și a mijlocului, înălțimea din vârful unghiului drept, media geometrică, reciproca teoremei, formula AD = AB · AC : BC, probleme rezolvate pas cu pas."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un triunghi dreptunghic ABC cu înălțimea AD pe ipotenuză, care o împarte în segmentele BD și CD">
+  <path d="M60 300 L130 178.8 L340 300Z" fill="rgba(255,255,255,.14)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M130 178.8 V300" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
+  <path d="M130 288 H142 V300" fill="none" stroke="#fff" stroke-width="3"/>
+  <g fill="#fff"><circle cx="130" cy="178.8" r="7"/><circle cx="60" cy="300" r="6"/><circle cx="340" cy="300" r="6"/><circle cx="130" cy="300" r="6"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="26"><text x="112" y="168">A</text><text x="36" y="326">B</text><text x="346" y="326">C</text><text x="118" y="334">D</text></g>
+  <text x="200" y="385" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle">AD² = BD · CD</text>
+  </svg>
+desen_note:
+  "A": "Vârful unghiului drept. Înălțimea AD pleacă din A și cade perpendicular pe ipotenuză."
+  "B": "Capătul ipotenuzei BC. BD este proiecția catetei AB pe ipotenuză."
+  "C": "Celălalt capăt al ipotenuzei. CD este proiecția catetei AC pe ipotenuză."
+  "D": "Piciorul înălțimii: proiecția ortogonală a lui A pe dreapta BC."
+  "AD² = BD · CD": "Teorema înălțimii: pătratul înălțimii este egal cu produsul proiecțiilor catetelor pe ipotenuză."
+ghiceste:
+  intrebare: "Într-un triunghi dreptunghic, înălțimea dusă pe ipotenuză o împarte în segmente de 4 cm și 9 cm. Cât crezi că este înălțimea?"
+  variante: "a) 6,5 cm · b) 6 cm · c) 13 cm"
+  raspuns: |
+    **b) 6 cm.** Nu e media aritmetică (6,5), ci **media geometrică**: AD² = 4 · 9 = 36, deci AD = 6 cm. Asta spune teorema înălțimii din această lecție.
+toc_extra:
+- [probleme, romania, În România]
+sectiuni:
+- id: punct
+  titlu: "Proiecția unui punct pe o dreaptă"
+  toc: Punctul
+  md: |
+    Direcționezi o lanternă perpendicular pe un perete și treci o minge prin rază: **umbra** mingii cade pe perete exact în fața ei. Dacă mingea e punctul **A**, peretele e dreapta **d**, iar umbra e punctul **A′**, atunci **AA′ ⊥ d**.
+
+    :::box Definiție
+    **Proiecția ortogonală** a unui punct pe o dreaptă este **piciorul perpendicularei** duse din acel punct pe dreaptă. Un punct care se află pe dreaptă este **propria lui proiecție**.
+    :::
+
+    Se scrie **A′ = pr<sub>d</sub> A**. Exemple din triunghiuri și patrulatere:
+
+    :::cards
+    **În triunghi** Dacă AD este înălțime în ΔABC, atunci **D = pr<sub>BC</sub> A**.
+    **În dreptunghi** În dreptunghiul ABCD, **B = pr<sub>BC</sub> A**, fiindcă AB ⊥ BC.
+    **În romb** Diagonalele sunt perpendiculare, deci **O = pr<sub>AC</sub> B**, unde O este centrul rombului.
+    **În cerc** Dacă AB este diametru și C e pe cerc, atunci ∢ACB = 90°, deci **C = pr<sub>AC</sub> B**.
+    :::
+
+    [[mini]]
+- id: segment
+  titlu: "Proiecția unui segment și a mijlocului lui"
+  toc: Segmentul
+  md: |
+    Ca să proiectezi un **segment**, proiectezi capetele lui. Rezultatul este un **segment** sau, dacă segmentul e perpendicular pe dreaptă, un **punct**.
+
+    :::cards
+    **Segment paralel cu dreapta** AB ∥ d ⇒ **A′B′ = AB**.
+    **Segment oblic** AB oblic pe d ⇒ **A′B′ < AB**.
+    **Segment perpendicular** AB ⊥ d ⇒ proiecția este un **punct**.
+    :::
+
+    Așadar **lungimea proiecției este cel mult egală** cu lungimea segmentului. Încearcă singur:
+
+    [[lab proiectie]]
+
+    **Mijlocul** unui segment se proiectează în **mijlocul proiecției**: dacă M este mijlocul lui AB, atunci M′ este mijlocul lui A′B′. Proiecția unei figuri (triunghi, cerc) se obține proiectând toate punctele ei.
+
+    [[mini]]
+- id: teorema
+  titlu: "Teorema înălțimii"
+  toc: Teorema
+  md: |
+    Fie ΔABC dreptunghic în **A** și **AD** înălțimea pe ipotenuză (D ∈ BC). Punctul D este proiecția lui A pe BC, deci:
+
+    - proiecția catetei **AB** pe ipotenuză este **BD**;
+    - proiecția catetei **AC** pe ipotenuză este **CD**.
+
+    :::box Teorema înălțimii
+    Într-un triunghi dreptunghic, **pătratul înălțimii** corespunzătoare ipotenuzei este egal cu **produsul proiecțiilor catetelor pe ipotenuză**: **AD² = BD · CD**.
+    :::
+
+    **De ce?** ∢ABD și ∢CAD sunt congruente, fiindcă au același complement (∢BAD). Împreună cu unghiurile drepte din D, rezultă ΔABD ∼ ΔCAD, deci AD / CD = BD / AD, adică AD² = BD · CD. Urmărește pașii:
+
+    [[lab demo]]
+
+    Altfel spus, **AD = √(BD · CD)** este **media geometrică** (sau medie proporțională) a segmentelor BD și CD. De aceea 4 și 9 dau înălțimea 6, nu 6,5.
+
+    Mută punctul A pe semicerc și vezi că AD² și BD · CD rămân egale:
+
+    [[lab inaltimea]]
+
+    [[mini]]
+- id: reciproca
+  titlu: "Reciproca și o formulă utilă"
+  toc: Reciproca
+  md: |
+    :::box Reciproca teoremei înălțimii
+    Dacă în ΔABC punctul D este în interiorul laturii BC, **AD ⊥ BC** și **AD² = BD · CD**, atunci triunghiul ABC este **dreptunghic în A**.
+    :::
+
+    Demonstrația: din AD² = BD · CD rezultă AD / CD = BD / AD, iar cu ∢ADB ≡ ∢CDA obții ΔADB ∼ ΔCDA (L.U.L.). Atunci ∢BAD ≡ ∢ACD, iar din ∢BAD + ∢ABD = 90° rezultă ∢BAC = 90°.
+
+    :::box O formulă care se folosește des
+    Aria ΔABC se poate scrie în două feluri: ½ · AB · AC și ½ · AD · BC. Deci **AD = AB · AC : BC**: înălțimea pe ipotenuză este produsul catetelor împărțit la ipotenuză. De exemplu, pentru catetele 6 și 8 și ipotenuza 10: AD = 48 : 10 = 4,8.
+    :::
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: aflăm ipotenuza
+    Într-un triunghi dreptunghic, înălțimea corespunzătoare ipotenuzei are 12 cm, iar una dintre proiecțiile catetelor pe ipotenuză are 9 cm. Află ipotenuza.
+    - Din teorema înălțimii: **AD² = BD · CD**, adică 12² = 9 · CD.
+    - 144 = 9 · CD, deci **CD = 16 cm**.
+    - Ipotenuza este suma proiecțiilor: BC = BD + CD = 9 + 16 = **25 cm**.
+    :::
+
+    :::randul Rândul tău: înălțimea din proiecții
+    Într-un triunghi dreptunghic, proiecțiile catetelor pe ipotenuză au **5 cm** și **20 cm**. Cât are înălțimea corespunzătoare ipotenuzei?
+    raspuns: 10 | cm
+    indiciu: Înmulțește proiecțiile și extrage rădăcina pătrată.
+    rezolvare: AD² = 5 · 20 = 100, deci **AD = 10 cm**.
+    :::
+
+    :::box Exemplu rezolvat: în dreptunghi
+    În dreptunghiul ABCD se duce CH ⊥ BD, H ∈ BD, cu DH = 18 cm și BH = 2 cm. Află CH și aria dreptunghiului.
+
+    **Rezolvare.** ΔBCD este dreptunghic în C, iar CH este înălțimea pe ipotenuza BD: CH² = BH · DH = 36, deci **CH = 6 cm**. BD = 20 cm, iar aria dreptunghiului este de două ori aria ΔBCD: 2 · ½ · CH · BD = **120 cm²**.
+    :::
+
+    :::box Sfaturi pentru test
+    - Caută **unghiul drept** și **înălțimea pe ipotenuză**: fără ele, nu poți folosi teorema.
+    - Scrie **proiecțiile** pe desen (BD și CD) înainte de a calcula.
+    - Dacă îți dă ipotenuza și un raport al proiecțiilor (de exemplu 1 : 4), află mai întâi proiecțiile din suma lor.
+    :::
+
+    :::ro Gazeta Matematică
+    **Gazeta Matematică**, revistă de matematică din România, a apărut în **1895**: primul număr a fost publicat la **15 septembrie 1895**. Geometria triunghiului dreptunghic, cu teoremele din această unitate, face parte din matematica pe care o învață elevii români de generații.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Proiecția ortogonală** a unui punct pe o dreaptă este **piciorul perpendicularei** duse din punct; un punct de pe dreaptă își este propria proiecție."
+- "Proiecția unui segment este un **segment** sau un **punct**; lungimea ei este **cel mult egală** cu a segmentului."
+- "Mijlocul unui segment se proiectează în **mijlocul proiecției**."
+- "**Teorema înălțimii**: AD² = BD · CD; AD este **media geometrică** a proiecțiilor."
+- "**Reciproca**: dacă AD ⊥ BC și AD² = BD · CD, triunghiul ABC este dreptunghic în A."
+- "Formula utilă: **AD = AB · AC : BC**."
+greseli:
+- ["Înălțimea este media aritmetică a proiecțiilor: (BD + CD) : 2.", "Este **media geometrică**: AD = √(BD · CD)."]
+- ["Proiecția unui segment poate fi mai lungă decât segmentul.", "Este **cel mult egală** cu segmentul (egală doar la segmentele paralele cu dreapta)."]
+- ["Teorema înălțimii merge în orice triunghi.", "Merge doar în triunghiul **dreptunghic**, cu înălțimea dusă din vârful **unghiului drept**."]
+- ["BD · CD = AD, fără pătrat.", "Relația este **AD² = BD · CD**: ai grijă la pătrat."]
+glosar:
+- [proiecție ortogonală, "piciorul perpendicularei duse dintr-un punct pe o dreaptă"]
+- [catetă, "latura care formează unghiul drept"]
+- [ipotenuză, "latura opusă unghiului drept"]
+- [medie geometrică, "numărul care înmulțit cu el însuși dă produsul a două numere: √(a · b)"]
+- [medie proporțională, "alt nume pentru media geometrică"]
+- [înălțime, "perpendiculara dusă dintr-un vârf pe latura opusă"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 7, Lecția 1 „Proiecții ortogonale pe o dreaptă. Teorema înălțimii”."
+- "[Romanian Mathematical Society](https://en.wikipedia.org/wiki/Romanian_Mathematical_Society) (Wikipedia): Gazeta Matematică a apărut în 1895, primul număr la 15 septembrie 1895."
+linkuri_subsol:
+- [teorema-catetei.html, "Lecția următoare: Teorema catetei"]
+intrebari:
+- {id: "m7a-m1", at: punct, sec: punct, t: mcq, q: "Proiecția ortogonală a punctului A pe dreapta d este:", o: ["mijlocul lui d", "piciorul perpendicularei duse din A pe d", "orice punct al lui d", "punctul A, mereu"], a: 1, e: "Așa se definește proiecția ortogonală."}
+- {id: "m7a-m2", at: punct, sec: punct, t: tf, q: "Un punct aflat pe dreapta d este propria sa proiecție pe d.", a: true, e: "Prin convenție, da: perpendiculara din el pe dreaptă are piciorul chiar în el."}
+- {id: "m7a-m3", at: segment, sec: segment, t: num, q: "Segmentul AB are 8 cm și este paralel cu dreapta d. Câți centimetri are A′B′?", a: 8, e: "Un segment paralel cu dreapta are proiecția egală cu el."}
+- {id: "m7a-m4", at: segment, sec: segment, t: num, q: "A′B′ = 10 cm este proiecția segmentului AB, iar M este mijlocul lui AB. Câți centimetri are A′M′?", a: 5, e: "M′ este mijlocul lui A′B′: 10 : 2 = 5 cm."}
+- {id: "m7a-m5", at: teorema, sec: teorema, t: num, q: "În ΔABC, ∢A = 90°, AD ⊥ BC, BD = 3 cm și CD = 12 cm. Câți centimetri are AD?", a: 6, e: "AD² = 3 · 12 = 36, deci AD = 6 cm."}
+- {id: "m7a-m6", at: teorema, sec: teorema, t: mcq, q: "În ΔABC, ∢A = 90°, AD ⊥ BC. Teorema înălțimii spune că:", o: ["AD = BD + CD", "AD² = BD · CD", "AD² = BD + CD", "AD = BD · CD"], a: 1, e: "Pătratul înălțimii este egal cu produsul proiecțiilor."}
+- {id: "m7a-m7", at: reciproca, sec: reciproca, t: num, q: "Un triunghi dreptunghic are catetele de 15 cm și 20 cm și ipotenuza de 25 cm. Câți centimetri are înălțimea pe ipotenuză?", a: 12, e: "AD = 15 · 20 : 25 = 12 cm."}
+- {id: "m7a-m8", at: probleme, sec: probleme, t: num, q: "Proiecțiile catetelor pe ipotenuză au 2 cm și 18 cm. Câți centimetri are înălțimea pe ipotenuză?", a: 6, e: "AD² = 2 · 18 = 36, deci AD = 6 cm."}
+- {id: "m7a-1", at: final, sec: teorema, t: num, q: "Într-un triunghi dreptunghic, proiecțiile catetelor pe ipotenuză au 8 cm și 18 cm. Câți centimetri are înălțimea corespunzătoare ipotenuzei?", a: 12, e: "AD² = 8 · 18 = 144, deci AD = 12 cm."}
+- {id: "m7a-2", at: final, sec: teorema, t: num, q: "Înălțimea pe ipotenuză are 12 cm, iar una dintre proiecții are 9 cm. Câți centimetri are cealaltă proiecție?", a: 16, e: "144 = 9 · CD ⇒ CD = 16 cm."}
+- {id: "m7a-3", at: final, sec: segment, t: tf, q: "Proiecția unui segment pe o dreaptă poate fi mai lungă decât segmentul.", a: false, e: "Lungimea proiecției este cel mult egală cu lungimea segmentului."}
+- {id: "m7a-4", at: final, sec: teorema, t: num, q: "În ΔABC, ∢A = 90°, AD ⊥ BC, iar BC = 50 cm. Ariile triunghiurilor ADB și ADC sunt proporționale cu 9 și 16. Câți centimetri are AD?", a: 24, e: "Triunghiurile au aceeași înălțime AD, deci ariile sunt proporționale cu bazele: BD : DC = 9 : 16, adică BD = 18 și DC = 32. AD² = 18 · 32 = 576, deci AD = 24 cm."}
+- {id: "m7a-5", at: final, sec: reciproca, t: mcq, q: "În ΔABC, D este pe latura BC, AD ⊥ BC și AD² = BD · CD. Ce fel de triunghi este ABC?", o: ["isoscel", "echilateral", "dreptunghic în A", "obtuzunghic"], a: 2, e: "Aceasta este reciproca teoremei înălțimii."}
+- {id: "m7a-6", at: final, sec: punct, t: tf, q: "În dreptunghiul ABCD, proiecția punctului A pe dreapta BC este punctul B.", a: true, e: "AB ⊥ BC, deci piciorul perpendicularei din A pe BC este B."}
+- {id: "m7a-7", at: final, sec: probleme, t: num, q: "În dreptunghiul ABCD se duce CH ⊥ BD, cu DH = 18 cm și BH = 2 cm. Câți centimetri are CH?", a: 6, e: "CH² = BH · DH = 36, deci CH = 6 cm."}
+- {id: "m7a-8", at: final, sec: teorema, t: match, q: "În ΔABC, ∢A = 90° și AD ⊥ BC, D ∈ BC. Potrivește.", pairs: [["proiecția catetei AB pe BC", "BD"], ["proiecția catetei AC pe BC", "DC"], ["proiecția punctului A pe BC", "D"], ["proiecția segmentului BC pe AB", "AB"]], e: "D este piciorul înălțimii; BC proiectat pe AB: B rămâne B, iar C se proiectează în A (AC ⊥ AB), deci rezultă segmentul AB."}

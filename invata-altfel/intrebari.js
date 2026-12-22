@@ -23405,6 +23405,214 @@ window.BANK = {
   ],
   "unit": "matematica-7-u4"
  },
+ "pitagora": {
+  "title": "Teorema lui Pitagora",
+  "subject": "Matematică",
+  "url": "matematica-7/pitagora.html",
+  "q": [
+   {
+    "id": "m7c-m1",
+    "at": "patrate",
+    "sec": "patrate",
+    "t": "num",
+    "q": "Un triunghi dreptunghic are catetele de 6 cm și 8 cm. Câți centimetri are ipotenuza?",
+    "a": 10,
+    "e": "36 + 64 = 100, deci √100 = 10 cm."
+   },
+   {
+    "id": "m7c-m2",
+    "at": "patrate",
+    "sec": "patrate",
+    "t": "tf",
+    "q": "Teorema lui Pitagora spune că suma lungimilor catetelor este egală cu lungimea ipotenuzei.",
+    "a": false,
+    "e": "Corect: suma **pătratelor** catetelor este egală cu **pătratul** ipotenuzei."
+   },
+   {
+    "id": "m7c-m3",
+    "at": "demonstratie",
+    "sec": "demonstratie",
+    "t": "mcq",
+    "q": "Demonstrația din lecție folosește:",
+    "o": [
+     "teorema înălțimii",
+     "teorema catetei, adunată pentru ambele catete",
+     "reciproca teoremei lui Pitagora",
+     "doar desenul"
+    ],
+    "a": 1,
+    "e": "AB² + AC² = BC · BH + BC · CH = BC²."
+   },
+   {
+    "id": "m7c-m4",
+    "at": "calcul",
+    "sec": "calcul",
+    "t": "num",
+    "q": "Un dreptunghi are laturile de 12 cm și 16 cm. Câți centimetri are diagonala?",
+    "a": 20,
+    "e": "144 + 256 = 400, deci diagonala are 20 cm."
+   },
+   {
+    "id": "m7c-m5",
+    "at": "calcul",
+    "sec": "calcul",
+    "t": "mcq",
+    "q": "Un pătrat are latura de 5 cm. Diagonala lui are:",
+    "o": [
+     "5 cm",
+     "10 cm",
+     "5√2 cm",
+     "5√3 cm"
+    ],
+    "a": 2,
+    "e": "d = l√2 = 5√2 cm."
+   },
+   {
+    "id": "m7c-m6",
+    "at": "reciproca",
+    "sec": "reciproca",
+    "t": "mcq",
+    "q": "Care dintre aceste triplete este pitagoreic?",
+    "o": [
+     "(4, 5, 6)",
+     "(5, 6, 7)",
+     "(6, 8, 10)",
+     "(7, 8, 9)"
+    ],
+    "a": 2,
+    "e": "36 + 64 = 100 = 10²."
+   },
+   {
+    "id": "m7c-m7",
+    "at": "reciproca",
+    "sec": "reciproca",
+    "t": "num",
+    "q": "Un triunghi dreptunghic are ipotenuza de 25 cm și o catetă de 7 cm. Câți centimetri are cealaltă catetă?",
+    "a": 24,
+    "e": "625 − 49 = 576, iar √576 = 24."
+   },
+   {
+    "id": "m7c-m8",
+    "at": "natura",
+    "sec": "natura",
+    "t": "mcq",
+    "q": "Un triunghi are laturile 4 cm, 5 cm și 7 cm. Este:",
+    "o": [
+     "dreptunghic",
+     "ascuțitunghic",
+     "obtuzunghic",
+     "echilateral"
+    ],
+    "a": 2,
+    "e": "16 + 25 = 41 < 49 = 7²: unghiul opus laturii de 7 cm este obtuz."
+   },
+   {
+    "id": "m7c-m9",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Un romb are diagonalele de 16 cm și 30 cm. Câți centimetri are latura?",
+    "a": 17,
+    "e": "Jumătățile diagonalelor: 8 și 15; 64 + 225 = 289, iar √289 = 17."
+   },
+   {
+    "id": "m7c-1",
+    "at": "final",
+    "sec": "calcul",
+    "t": "num",
+    "q": "Un triunghi isoscel are laturile egale de 13 cm și baza de 10 cm. Câți centimetri are înălțimea pe bază?",
+    "a": 12,
+    "e": "Înălțimea împarte baza în 5 + 5: h² = 169 − 25 = 144, deci h = 12 cm."
+   },
+   {
+    "id": "m7c-2",
+    "at": "final",
+    "sec": "calcul",
+    "t": "num",
+    "q": "Un romb are diagonalele de 48 cm și 20 cm. Câți centimetri are latura?",
+    "a": 26,
+    "e": "Jumătățile: 24 și 10; 576 + 100 = 676, iar √676 = 26."
+   },
+   {
+    "id": "m7c-3",
+    "at": "final",
+    "sec": "reciproca",
+    "t": "tf",
+    "q": "Un triunghi cu laturile de 7 cm, 24 cm și 25 cm este dreptunghic.",
+    "a": true,
+    "e": "49 + 576 = 625 = 25²."
+   },
+   {
+    "id": "m7c-4",
+    "at": "final",
+    "sec": "natura",
+    "t": "mcq",
+    "q": "Un triunghi cu laturile de 6 cm, 7 cm și 8 cm este:",
+    "o": [
+     "dreptunghic",
+     "ascuțitunghic",
+     "obtuzunghic",
+     "nu există"
+    ],
+    "a": 1,
+    "e": "36 + 49 = 85 > 64 = 8²: toate unghiurile sunt ascuțite."
+   },
+   {
+    "id": "m7c-5",
+    "at": "final",
+    "sec": "calcul",
+    "t": "num",
+    "q": "O scară de 13 m e sprijinită de un perete, cu piciorul la 5 m de perete. La ce înălțime (în metri) ajunge vârful ei?",
+    "a": 12,
+    "e": "169 − 25 = 144, iar √144 = 12 m."
+   },
+   {
+    "id": "m7c-6",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Un dreptunghi are perimetrul de 28 cm și o latură de 8 cm. Câți centimetri are diagonala?",
+    "a": 10,
+    "e": "Cealaltă latură: 14 − 8 = 6 cm; 64 + 36 = 100, deci diagonala are 10 cm."
+   },
+   {
+    "id": "m7c-7",
+    "at": "final",
+    "sec": "natura",
+    "t": "tf",
+    "q": "Dacă pentru laturile unui triunghi (c fiind cea mai mare) avem a² + b² < c², atunci triunghiul este ascuțitunghic.",
+    "a": false,
+    "e": "Corect: este obtuzunghic. Ascuțitunghic înseamnă a² + b² > c²."
+   },
+   {
+    "id": "m7c-8",
+    "at": "final",
+    "sec": "reciproca",
+    "t": "match",
+    "q": "Potrivește catetele cu ipotenuza.",
+    "pairs": [
+     [
+      "catetele 5 și 12",
+      "ipotenuza 13"
+     ],
+     [
+      "catetele 8 și 15",
+      "ipotenuza 17"
+     ],
+     [
+      "catetele 7 și 24",
+      "ipotenuza 25"
+     ],
+     [
+      "catetele 20 și 21",
+      "ipotenuza 29"
+     ]
+    ],
+    "e": "25 + 144 = 169; 64 + 225 = 289; 49 + 576 = 625; 400 + 441 = 841."
+   }
+  ],
+  "unit": "matematica-7-u7"
+ },
  "poligoane-regulate": {
   "title": "Poligoane regulate înscrise într-un cerc",
   "subject": "Matematică",
@@ -23576,6 +23784,389 @@ window.BANK = {
    }
   ],
   "unit": "matematica-7-u5"
+ },
+ "proiectii-inaltimea": {
+  "title": "Proiecții ortogonale pe o dreaptă. Teorema înălțimii",
+  "subject": "Matematică",
+  "url": "matematica-7/proiectii-inaltimea.html",
+  "q": [
+   {
+    "id": "m7a-m1",
+    "at": "punct",
+    "sec": "punct",
+    "t": "mcq",
+    "q": "Proiecția ortogonală a punctului A pe dreapta d este:",
+    "o": [
+     "mijlocul lui d",
+     "piciorul perpendicularei duse din A pe d",
+     "orice punct al lui d",
+     "punctul A, mereu"
+    ],
+    "a": 1,
+    "e": "Așa se definește proiecția ortogonală."
+   },
+   {
+    "id": "m7a-m2",
+    "at": "punct",
+    "sec": "punct",
+    "t": "tf",
+    "q": "Un punct aflat pe dreapta d este propria sa proiecție pe d.",
+    "a": true,
+    "e": "Prin convenție, da: perpendiculara din el pe dreaptă are piciorul chiar în el."
+   },
+   {
+    "id": "m7a-m3",
+    "at": "segment",
+    "sec": "segment",
+    "t": "num",
+    "q": "Segmentul AB are 8 cm și este paralel cu dreapta d. Câți centimetri are A′B′?",
+    "a": 8,
+    "e": "Un segment paralel cu dreapta are proiecția egală cu el."
+   },
+   {
+    "id": "m7a-m4",
+    "at": "segment",
+    "sec": "segment",
+    "t": "num",
+    "q": "A′B′ = 10 cm este proiecția segmentului AB, iar M este mijlocul lui AB. Câți centimetri are A′M′?",
+    "a": 5,
+    "e": "M′ este mijlocul lui A′B′: 10 : 2 = 5 cm."
+   },
+   {
+    "id": "m7a-m5",
+    "at": "teorema",
+    "sec": "teorema",
+    "t": "num",
+    "q": "În ΔABC, ∢A = 90°, AD ⊥ BC, BD = 3 cm și CD = 12 cm. Câți centimetri are AD?",
+    "a": 6,
+    "e": "AD² = 3 · 12 = 36, deci AD = 6 cm."
+   },
+   {
+    "id": "m7a-m6",
+    "at": "teorema",
+    "sec": "teorema",
+    "t": "mcq",
+    "q": "În ΔABC, ∢A = 90°, AD ⊥ BC. Teorema înălțimii spune că:",
+    "o": [
+     "AD = BD + CD",
+     "AD² = BD · CD",
+     "AD² = BD + CD",
+     "AD = BD · CD"
+    ],
+    "a": 1,
+    "e": "Pătratul înălțimii este egal cu produsul proiecțiilor."
+   },
+   {
+    "id": "m7a-m7",
+    "at": "reciproca",
+    "sec": "reciproca",
+    "t": "num",
+    "q": "Un triunghi dreptunghic are catetele de 15 cm și 20 cm și ipotenuza de 25 cm. Câți centimetri are înălțimea pe ipotenuză?",
+    "a": 12,
+    "e": "AD = 15 · 20 : 25 = 12 cm."
+   },
+   {
+    "id": "m7a-m8",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Proiecțiile catetelor pe ipotenuză au 2 cm și 18 cm. Câți centimetri are înălțimea pe ipotenuză?",
+    "a": 6,
+    "e": "AD² = 2 · 18 = 36, deci AD = 6 cm."
+   },
+   {
+    "id": "m7a-1",
+    "at": "final",
+    "sec": "teorema",
+    "t": "num",
+    "q": "Într-un triunghi dreptunghic, proiecțiile catetelor pe ipotenuză au 8 cm și 18 cm. Câți centimetri are înălțimea corespunzătoare ipotenuzei?",
+    "a": 12,
+    "e": "AD² = 8 · 18 = 144, deci AD = 12 cm."
+   },
+   {
+    "id": "m7a-2",
+    "at": "final",
+    "sec": "teorema",
+    "t": "num",
+    "q": "Înălțimea pe ipotenuză are 12 cm, iar una dintre proiecții are 9 cm. Câți centimetri are cealaltă proiecție?",
+    "a": 16,
+    "e": "144 = 9 · CD ⇒ CD = 16 cm."
+   },
+   {
+    "id": "m7a-3",
+    "at": "final",
+    "sec": "segment",
+    "t": "tf",
+    "q": "Proiecția unui segment pe o dreaptă poate fi mai lungă decât segmentul.",
+    "a": false,
+    "e": "Lungimea proiecției este cel mult egală cu lungimea segmentului."
+   },
+   {
+    "id": "m7a-4",
+    "at": "final",
+    "sec": "teorema",
+    "t": "num",
+    "q": "În ΔABC, ∢A = 90°, AD ⊥ BC, iar BC = 50 cm. Ariile triunghiurilor ADB și ADC sunt proporționale cu 9 și 16. Câți centimetri are AD?",
+    "a": 24,
+    "e": "Triunghiurile au aceeași înălțime AD, deci ariile sunt proporționale cu bazele: BD : DC = 9 : 16, adică BD = 18 și DC = 32. AD² = 18 · 32 = 576, deci AD = 24 cm."
+   },
+   {
+    "id": "m7a-5",
+    "at": "final",
+    "sec": "reciproca",
+    "t": "mcq",
+    "q": "În ΔABC, D este pe latura BC, AD ⊥ BC și AD² = BD · CD. Ce fel de triunghi este ABC?",
+    "o": [
+     "isoscel",
+     "echilateral",
+     "dreptunghic în A",
+     "obtuzunghic"
+    ],
+    "a": 2,
+    "e": "Aceasta este reciproca teoremei înălțimii."
+   },
+   {
+    "id": "m7a-6",
+    "at": "final",
+    "sec": "punct",
+    "t": "tf",
+    "q": "În dreptunghiul ABCD, proiecția punctului A pe dreapta BC este punctul B.",
+    "a": true,
+    "e": "AB ⊥ BC, deci piciorul perpendicularei din A pe BC este B."
+   },
+   {
+    "id": "m7a-7",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "În dreptunghiul ABCD se duce CH ⊥ BD, cu DH = 18 cm și BH = 2 cm. Câți centimetri are CH?",
+    "a": 6,
+    "e": "CH² = BH · DH = 36, deci CH = 6 cm."
+   },
+   {
+    "id": "m7a-8",
+    "at": "final",
+    "sec": "teorema",
+    "t": "match",
+    "q": "În ΔABC, ∢A = 90° și AD ⊥ BC, D ∈ BC. Potrivește.",
+    "pairs": [
+     [
+      "proiecția catetei AB pe BC",
+      "BD"
+     ],
+     [
+      "proiecția catetei AC pe BC",
+      "DC"
+     ],
+     [
+      "proiecția punctului A pe BC",
+      "D"
+     ],
+     [
+      "proiecția segmentului BC pe AB",
+      "AB"
+     ]
+    ],
+    "e": "D este piciorul înălțimii; BC proiectat pe AB: B rămâne B, iar C se proiectează în A (AC ⊥ AB), deci rezultă segmentul AB."
+   }
+  ],
+  "unit": "matematica-7-u7"
+ },
+ "rezolvarea-triunghiului": {
+  "title": "Rezolvarea triunghiului dreptunghic. Poligoane regulate. Aproximarea distanțelor",
+  "subject": "Matematică",
+  "url": "matematica-7/rezolvarea-triunghiului.html",
+  "q": [
+   {
+    "id": "m7e-m1",
+    "at": "rezolvare",
+    "sec": "rezolvare",
+    "t": "num",
+    "q": "În ΔABC, ∢A = 90°, ∢B = 30° și BC = 12 cm. Câți centimetri are AC?",
+    "a": 6,
+    "e": "sin 30° = AC : BC = 1/2, deci AC = 6 cm."
+   },
+   {
+    "id": "m7e-m2",
+    "at": "rezolvare",
+    "sec": "rezolvare",
+    "t": "tf",
+    "q": "Pentru a rezolva un triunghi dreptunghic îți ajung lungimile a două laturi.",
+    "a": true,
+    "e": "A treia o afli cu Pitagora, iar unghiurile din funcții trigonometrice."
+   },
+   {
+    "id": "m7e-m3",
+    "at": "notatii",
+    "sec": "notatii",
+    "t": "mcq",
+    "q": "Care dintre aceste perechi de date NU e suficientă ca să rezolvi un triunghi dreptunghic?",
+    "o": [
+     "două catete",
+     "ipotenuza și un unghi ascuțit",
+     "cele două unghiuri ascuțite",
+     "o catetă și ipotenuza"
+    ],
+    "a": 2,
+    "e": "Două unghiuri dau doar forma triunghiului, nu și mărimea lui."
+   },
+   {
+    "id": "m7e-m4",
+    "at": "poligoane",
+    "sec": "poligoane",
+    "t": "num",
+    "q": "Un pătrat este înscris într-un cerc cu raza de 5 cm. Câți centimetri are diagonala pătratului?",
+    "a": 10,
+    "e": "Diagonala pătratului înscris este diametrul: 2 · 5 = 10 cm."
+   },
+   {
+    "id": "m7e-m5",
+    "at": "poligoane",
+    "sec": "poligoane",
+    "t": "num",
+    "q": "Un hexagon regulat este înscris într-un cerc cu raza de 5 cm. Câți centimetri are perimetrul?",
+    "a": 30,
+    "e": "Latura = R = 5 cm, deci P = 6 · 5 = 30 cm."
+   },
+   {
+    "id": "m7e-m6",
+    "at": "poligoane",
+    "sec": "poligoane",
+    "t": "mcq",
+    "q": "Apotema triunghiului echilateral înscris într-un cerc de rază R este:",
+    "o": [
+     "R",
+     "R : 2",
+     "R√3 : 2",
+     "R√3"
+    ],
+    "a": 1,
+    "e": "Apotema este jumătate din rază: sin 30° = a : R."
+   },
+   {
+    "id": "m7e-m7",
+    "at": "distante",
+    "sec": "distante",
+    "t": "num",
+    "q": "O scară de 13 m e sprijinită de un perete cu piciorul la 5 m de perete. La ce înălțime (în m) ajunge?",
+    "a": 12,
+    "e": "169 − 25 = 144, iar √144 = 12 m."
+   },
+   {
+    "id": "m7e-m8",
+    "at": "distante",
+    "sec": "distante",
+    "t": "tf",
+    "q": "Dacă observatorul vede vârful clădirii sub 45°, înălțimea clădirii (fără înălțimea lui) este egală cu distanța până la ea.",
+    "a": true,
+    "e": "tg 45° = 1, deci AB = BC."
+   },
+   {
+    "id": "m7e-m9",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Latura hexagonului regulat este de 8 cm. Câți centimetri are raza cercului circumscris?",
+    "a": 8,
+    "e": "La hexagonul regulat l = R."
+   },
+   {
+    "id": "m7e-1",
+    "at": "final",
+    "sec": "rezolvare",
+    "t": "num",
+    "q": "În ΔABC, ∢A = 90°, ∢C = 30° și BC = 8 cm. Câți centimetri are AB?",
+    "a": 4,
+    "e": "sin C = AB : BC ⇒ 1/2 = AB : 8 ⇒ AB = 4 cm."
+   },
+   {
+    "id": "m7e-2",
+    "at": "final",
+    "sec": "rezolvare",
+    "t": "num",
+    "q": "În ΔABC, ∢A = 90°, AB = 12 cm și BC = 20 cm. Câți centimetri are AC?",
+    "a": 16,
+    "e": "400 − 144 = 256, iar √256 = 16 cm."
+   },
+   {
+    "id": "m7e-3",
+    "at": "final",
+    "sec": "notatii",
+    "t": "num",
+    "q": "În ΔABC, ∢A = 90°, AD ⊥ BC, BD = 2 cm și CD = 32 cm. Câți centimetri are AD?",
+    "a": 8,
+    "e": "AD² = 2 · 32 = 64, deci AD = 8 cm."
+   },
+   {
+    "id": "m7e-4",
+    "at": "final",
+    "sec": "poligoane",
+    "t": "num",
+    "q": "Un pătrat este înscris într-un cerc cu raza de 12 cm. Câți cm² are aria lui?",
+    "a": 288,
+    "e": "A = 2R² = 2 · 144 = 288 cm²."
+   },
+   {
+    "id": "m7e-5",
+    "at": "final",
+    "sec": "poligoane",
+    "t": "num",
+    "q": "Câți centimetri are perimetrul unui hexagon regulat înscris într-un cerc cu raza de 9 cm?",
+    "a": 54,
+    "e": "Latura = 9 cm, deci P = 6 · 9 = 54 cm."
+   },
+   {
+    "id": "m7e-6",
+    "at": "final",
+    "sec": "poligoane",
+    "t": "tf",
+    "q": "Apotema triunghiului echilateral înscris într-un cerc de rază R este R : 2.",
+    "a": true,
+    "e": "Apotema este perpendiculară pe latură în mijlocul ei și face 30° cu raza: a = R · sin 30° = R : 2."
+   },
+   {
+    "id": "m7e-7",
+    "at": "final",
+    "sec": "poligoane",
+    "t": "mcq",
+    "q": "Aria triunghiului echilateral înscris într-un cerc cu raza de 4 cm este:",
+    "o": [
+     "12√3 cm²",
+     "16√3 cm²",
+     "24√3 cm²",
+     "6√3 cm²"
+    ],
+    "a": 0,
+    "e": "A = 3R²√3 : 4 = 3 · 16 · √3 : 4 = 12√3 cm²."
+   },
+   {
+    "id": "m7e-8",
+    "at": "final",
+    "sec": "poligoane",
+    "t": "match",
+    "q": "Potrivește (cerc de rază R).",
+    "pairs": [
+     [
+      "latura triunghiului echilateral înscris",
+      "R√3"
+     ],
+     [
+      "latura pătratului înscris",
+      "R√2"
+     ],
+     [
+      "latura hexagonului regulat înscris",
+      "R"
+     ],
+     [
+      "apotema triunghiului echilateral înscris",
+      "R : 2"
+     ]
+    ],
+    "e": "Vezi tabelul de formule pentru poligoane regulate."
+   }
+  ],
+  "unit": "matematica-7-u7"
  },
  "rombul": {
   "title": "Rombul. Proprietăți",
@@ -23917,6 +24508,193 @@ window.BANK = {
   ],
   "unit": "matematica-7-u5"
  },
+ "teorema-catetei": {
+  "title": "Teorema catetei",
+  "subject": "Matematică",
+  "url": "matematica-7/teorema-catetei.html",
+  "q": [
+   {
+    "id": "m7b-m1",
+    "at": "asemenea",
+    "sec": "asemenea",
+    "t": "mcq",
+    "q": "Înălțimea AD pe ipotenuza triunghiului dreptunghic ABC creează triunghiuri asemenea prin cazul:",
+    "o": [
+     "L.L.L.",
+     "U.U.",
+     "L.U.L. cu laturi egale",
+     "nu sunt asemenea"
+    ],
+    "a": 1,
+    "e": "Au unghiuri congruente (unghi comun + unghi drept): cazul U.U."
+   },
+   {
+    "id": "m7b-m2",
+    "at": "asemenea",
+    "sec": "asemenea",
+    "t": "tf",
+    "q": "ΔDBA și ΔABC au unghiul B comun.",
+    "a": true,
+    "e": "B este vârf al ambelor triunghiuri, între BA și BC (D ∈ BC)."
+   },
+   {
+    "id": "m7b-m3",
+    "at": "teorema",
+    "sec": "teorema",
+    "t": "num",
+    "q": "În ΔABC, ∢A = 90°, AD ⊥ BC, BC = 16 cm și BD = 9 cm. Câți centimetri are AB?",
+    "a": 12,
+    "e": "AB² = 16 · 9 = 144, deci AB = 12 cm."
+   },
+   {
+    "id": "m7b-m4",
+    "at": "teorema",
+    "sec": "teorema",
+    "t": "mcq",
+    "q": "Teorema catetei pentru cateta AC (în ΔABC cu ∢A = 90°, AD ⊥ BC) este:",
+    "o": [
+     "AC² = BC · BD",
+     "AC² = BC · CD",
+     "AC² = BD · CD",
+     "AC = BC · CD"
+    ],
+    "a": 1,
+    "e": "Pentru AC folosești proiecția ei pe ipotenuză, CD."
+   },
+   {
+    "id": "m7b-m5",
+    "at": "reciproce",
+    "sec": "reciproce",
+    "t": "tf",
+    "q": "Dacă D ∈ BC, AD ⊥ BC și AB² = BC · BD, atunci triunghiul ABC este dreptunghic în A.",
+    "a": true,
+    "e": "Prima reciprocă a teoremei catetei."
+   },
+   {
+    "id": "m7b-m6",
+    "at": "medii",
+    "sec": "medii",
+    "t": "num",
+    "q": "Care este media geometrică a numerelor 4 și 25?",
+    "a": 10,
+    "e": "√(4 · 25) = √100 = 10."
+   },
+   {
+    "id": "m7b-m7",
+    "at": "medii",
+    "sec": "medii",
+    "t": "num",
+    "q": "Care este media aritmetică a numerelor 4 și 26?",
+    "a": 15,
+    "e": "(4 + 26) : 2 = 15."
+   },
+   {
+    "id": "m7b-m8",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Ipotenuza unui triunghi dreptunghic are 36 cm, iar proiecția unei catete pe ea are 4 cm. Câți centimetri are cateta?",
+    "a": 12,
+    "e": "Cateta² = 36 · 4 = 144, deci 12 cm."
+   },
+   {
+    "id": "m7b-1",
+    "at": "final",
+    "sec": "teorema",
+    "t": "num",
+    "q": "Ipotenuza unui triunghi dreptunghic are 50 cm, iar proiecția unei catete pe ea are 18 cm. Câți centimetri are acea catetă?",
+    "a": 30,
+    "e": "Cateta² = 50 · 18 = 900, deci 30 cm."
+   },
+   {
+    "id": "m7b-2",
+    "at": "final",
+    "sec": "teorema",
+    "t": "num",
+    "q": "Cateta AB = 15 cm, iar ipotenuza BC = 25 cm. Câți centimetri are proiecția BD a catetei AB pe ipotenuză?",
+    "a": 9,
+    "e": "225 = 25 · BD ⇒ BD = 9 cm."
+   },
+   {
+    "id": "m7b-3",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "În ΔABC, ∢A = 90°, BC = 25 cm și AB = 15 cm. Câți centimetri are AC?",
+    "a": 20,
+    "e": "BD = 9, CD = 16, AC² = 25 · 16 = 400, AC = 20 cm (sau cu Pitagora: 625 − 225 = 400)."
+   },
+   {
+    "id": "m7b-4",
+    "at": "final",
+    "sec": "teorema",
+    "t": "tf",
+    "q": "Într-un triunghi dreptunghic, pătratul unei catete este egal cu produsul dintre ipotenuză și proiecția acestei catete pe ipotenuză.",
+    "a": true,
+    "e": "Aceasta este teorema catetei."
+   },
+   {
+    "id": "m7b-5",
+    "at": "final",
+    "sec": "teorema",
+    "t": "tf",
+    "q": "Dacă AD ⊥ BC în ΔABC dreptunghic în A, atunci AB² = BC · CD.",
+    "a": false,
+    "e": "Corect: AB² = BC · BD. Pentru AB, proiecția este BD; CD este proiecția lui AC."
+   },
+   {
+    "id": "m7b-6",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Un triunghi dreptunghic are ipotenuza de 20 cm și proiecțiile catetelor de 5 cm și 15 cm. Câți centimetri are cea mai mică catetă?",
+    "a": 10,
+    "e": "Cateta² = 20 · 5 = 100, deci cateta mică are 10 cm."
+   },
+   {
+    "id": "m7b-7",
+    "at": "final",
+    "sec": "medii",
+    "t": "mcq",
+    "q": "Pentru a = 2 și b = 8, care este ordinea corectă a mediilor (armonică, geometrică, aritmetică)?",
+    "o": [
+     "3,2 < 4 < 5",
+     "4 < 3,2 < 5",
+     "5 < 4 < 3,2",
+     "3,2 < 5 < 4"
+    ],
+    "a": 0,
+    "e": "Media armonică: 2 · 16 : 10 = 3,2; geometrică: √16 = 4; aritmetică: 5."
+   },
+   {
+    "id": "m7b-8",
+    "at": "final",
+    "sec": "reciproce",
+    "t": "match",
+    "q": "Potrivește (ΔABC cu ∢A = 90°, AD ⊥ BC).",
+    "pairs": [
+     [
+      "AB²",
+      "BC · BD"
+     ],
+     [
+      "AC²",
+      "BC · CD"
+     ],
+     [
+      "AD²",
+      "BD · CD"
+     ],
+     [
+      "BC²",
+      "AB² + AC²"
+     ]
+    ],
+    "e": "Teorema catetei (primele două), teorema înălțimii și teorema lui Pitagora."
+   }
+  ],
+  "unit": "matematica-7-u7"
+ },
  "trapezul": {
   "title": "Trapezul: clasificare, proprietăți. Linia mijlocie în trapez",
   "subject": "Matematică",
@@ -24073,6 +24851,416 @@ window.BANK = {
    }
   ],
   "unit": "matematica-7-u4"
+ },
+ "trigonometrie": {
+  "title": "Noțiuni de trigonometrie în triunghiul dreptunghic",
+  "subject": "Matematică",
+  "url": "matematica-7/trigonometrie.html",
+  "q": [
+   {
+    "id": "m7d-m1",
+    "at": "panta",
+    "sec": "panta",
+    "t": "num",
+    "q": "Un drum cu panta de 10% parcurge 300 m pe orizontală. Câți metri urcă?",
+    "a": 30,
+    "e": "10% din 300 m = 30 m."
+   },
+   {
+    "id": "m7d-m2",
+    "at": "panta",
+    "sec": "panta",
+    "t": "tf",
+    "q": "Raportul dintre cateta opusă unui unghi x și cateta alăturată depinde doar de x, nu de mărimea triunghiului dreptunghic.",
+    "a": true,
+    "e": "Triunghiurile dreptunghice cu același unghi x sunt asemenea."
+   },
+   {
+    "id": "m7d-m3",
+    "at": "definitii",
+    "sec": "definitii",
+    "t": "mcq",
+    "q": "Sinusul unui unghi ascuțit al unui triunghi dreptunghic este:",
+    "o": [
+     "opusă : ipotenuză",
+     "alăturată : ipotenuză",
+     "opusă : alăturată",
+     "alăturată : opusă"
+    ],
+    "a": 0,
+    "e": "sin = opusă : ipotenuză."
+   },
+   {
+    "id": "m7d-m4",
+    "at": "definitii",
+    "sec": "definitii",
+    "t": "mcq",
+    "q": "În ΔABC, ∢A = 90°, AB = 3 cm, AC = 4 cm, BC = 5 cm. Cât este sin C?",
+    "o": [
+     "3/5",
+     "4/5",
+     "3/4",
+     "4/3"
+    ],
+    "a": 0,
+    "e": "Cateta opusă lui C este AB = 3: sin C = 3/5."
+   },
+   {
+    "id": "m7d-m5",
+    "at": "relatii",
+    "sec": "relatii",
+    "t": "num",
+    "q": "Dacă sin 25° = cos x°, câte grade are x?",
+    "a": 65,
+    "e": "sin x = cos (90° − x): 90° − 25° = 65°."
+   },
+   {
+    "id": "m7d-m6",
+    "at": "relatii",
+    "sec": "relatii",
+    "t": "tf",
+    "q": "tg x = sin x : cos x.",
+    "a": true,
+    "e": "(opusă : ipotenuză) : (alăturată : ipotenuză) = opusă : alăturată."
+   },
+   {
+    "id": "m7d-m7",
+    "at": "valori",
+    "sec": "valori",
+    "t": "mcq",
+    "q": "Cât este sin 30°?",
+    "o": [
+     "1/2",
+     "√2/2",
+     "√3/2",
+     "1"
+    ],
+    "a": 0,
+    "e": "În triunghiul cu unghiurile de 30° și 60°, cateta opusă lui 30° este jumătate din ipotenuză."
+   },
+   {
+    "id": "m7d-m8",
+    "at": "valori",
+    "sec": "valori",
+    "t": "num",
+    "q": "Cât este tg 45°?",
+    "a": 1,
+    "e": "Catetele sunt egale: tg 45° = a : a = 1."
+   },
+   {
+    "id": "m7d-m9",
+    "at": "calculator",
+    "sec": "calculator",
+    "t": "num",
+    "q": "cos 72° = sin x°. Câte grade are x?",
+    "a": 18,
+    "e": "cos 72° = sin (90° − 72°) = sin 18°."
+   },
+   {
+    "id": "m7d-m10",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "În ΔABC, ∢A = 90°, BC = 20 cm și sin B = 0,6. Câți centimetri are AC?",
+    "a": 12,
+    "e": "AC = 0,6 · 20 = 12 cm."
+   },
+   {
+    "id": "m7d-1",
+    "at": "final",
+    "sec": "valori",
+    "t": "num",
+    "q": "În ΔABC, ∢A = 90°, ∢B = 30° și BC = 18 cm. Câți centimetri are AC?",
+    "a": 9,
+    "e": "sin 30° = AC : BC = 1/2, deci AC = 9 cm."
+   },
+   {
+    "id": "m7d-2",
+    "at": "final",
+    "sec": "valori",
+    "t": "mcq",
+    "q": "În ΔABC, ∢A = 90°, ∢B = 60° și AB = 8 cm. Cât este BC?",
+    "o": [
+     "16 cm",
+     "8√3 cm",
+     "4 cm",
+     "8√2 cm"
+    ],
+    "a": 0,
+    "e": "cos 60° = AB : BC = 1/2, deci BC = 16 cm."
+   },
+   {
+    "id": "m7d-3",
+    "at": "final",
+    "sec": "relatii",
+    "t": "tf",
+    "q": "sin 60° = cos 30°.",
+    "a": true,
+    "e": "Unghiurile 30° și 60° sunt complementare."
+   },
+   {
+    "id": "m7d-4",
+    "at": "final",
+    "sec": "definitii",
+    "t": "num",
+    "q": "În ΔABC, ∢A = 90°, AB = 24 cm și cos B = 12/13. Câți centimetri are AC?",
+    "a": 10,
+    "e": "cos B = AB : BC ⇒ BC = 24 · 13 : 12 = 26; AC² = 676 − 576 = 100, deci AC = 10 cm."
+   },
+   {
+    "id": "m7d-5",
+    "at": "final",
+    "sec": "definitii",
+    "t": "num",
+    "q": "În ΔABC, ∢A = 90°, AC = 10 cm și tg B = 5/12. Câți centimetri are perimetrul?",
+    "a": 60,
+    "e": "tg B = AC : AB = 5/12 ⇒ AB = 24; BC = √(100 + 576) = 26; P = 10 + 24 + 26 = 60 cm."
+   },
+   {
+    "id": "m7d-6",
+    "at": "final",
+    "sec": "relatii",
+    "t": "mcq",
+    "q": "Produsul tg x · ctg x este egal cu:",
+    "o": [
+     "0",
+     "1",
+     "sin x",
+     "2"
+    ],
+    "a": 1,
+    "e": "ctg x este inversa lui tg x."
+   },
+   {
+    "id": "m7d-7",
+    "at": "final",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "Triunghiul isoscel ABC are AB = AC = 13 cm și BC = 10 cm. Cât este sin B?",
+    "o": [
+     "12/13",
+     "5/13",
+     "10/13",
+     "5/12"
+    ],
+    "a": 0,
+    "e": "Înălțimea din A are √(169 − 25) = 12 cm; în triunghiul dreptunghic format, sin B = 12/13."
+   },
+   {
+    "id": "m7d-8",
+    "at": "final",
+    "sec": "valori",
+    "t": "match",
+    "q": "Potrivește funcția cu valoarea ei.",
+    "pairs": [
+     [
+      "sin 30°",
+      "1/2"
+     ],
+     [
+      "cos 30°",
+      "√3/2"
+     ],
+     [
+      "tg 45°",
+      "1"
+     ],
+     [
+      "tg 60°",
+      "√3"
+     ]
+    ],
+    "e": "Valorile se citesc din tabelul unghiurilor 30°, 45°, 60°."
+   }
+  ],
+  "unit": "matematica-7-u7"
+ },
+ "triunghiul-dreptunghic": {
+  "title": "Recapitulare: Relații metrice în triunghiul dreptunghic",
+  "subject": "Matematică",
+  "url": "matematica-7/triunghiul-dreptunghic.html",
+  "q": [
+   {
+    "id": "m7z-m1",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "Un triunghi dreptunghic are catetele de 9 cm și 12 cm. Câți centimetri are ipotenuza?",
+    "a": 15,
+    "e": "81 + 144 = 225, iar √225 = 15."
+   },
+   {
+    "id": "m7z-m2",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Teorema catetei pentru cateta AB (cu AD ⊥ BC) este:",
+    "o": [
+     "AB² = BC · BD",
+     "AB² = BD · CD",
+     "AB = BC · BD",
+     "AB² = BC · CD"
+    ],
+    "a": 0,
+    "e": "Pătratul catetei = ipotenuza · proiecția catetei."
+   },
+   {
+    "id": "m7z-m3",
+    "at": "alege",
+    "sec": "alege",
+    "t": "mcq",
+    "q": "Cunoști proiecțiile catetelor (3 și 12) și vrei înălțimea. Folosești:",
+    "o": [
+     "teorema catetei",
+     "teorema înălțimii",
+     "reciproca lui Pitagora",
+     "tangenta"
+    ],
+    "a": 1,
+    "e": "AD² = 3 · 12 = 36, deci AD = 6."
+   },
+   {
+    "id": "m7z-m4",
+    "at": "alege",
+    "sec": "alege",
+    "t": "tf",
+    "q": "Teorema lui Pitagora se poate aplica în orice triunghi.",
+    "a": false,
+    "e": "Corect: doar în triunghiul dreptunghic."
+   },
+   {
+    "id": "m7z-m5",
+    "at": "formule",
+    "sec": "formule",
+    "t": "num",
+    "q": "Un hexagon regulat este înscris într-un cerc cu raza de 10 cm. Câți centimetri are perimetrul?",
+    "a": 60,
+    "e": "Latura = R = 10 cm; P = 6 · 10 = 60 cm."
+   },
+   {
+    "id": "m7z-m6",
+    "at": "formule",
+    "sec": "formule",
+    "t": "num",
+    "q": "Cât este sin 30° + cos 60° + tg 45°?",
+    "a": 2,
+    "e": "1/2 + 1/2 + 1 = 2."
+   },
+   {
+    "id": "m7z-m7",
+    "at": "testul",
+    "sec": "testul",
+    "t": "num",
+    "q": "Un trapez isoscel are bazele de 6 cm și 18 cm, iar laturile neparalele de 10 cm. Câți centimetri are înălțimea?",
+    "a": 8,
+    "e": "Segmentul de pe baza mare: 6 cm; h² = 100 − 36 = 64."
+   },
+   {
+    "id": "m7z-m8",
+    "at": "testul",
+    "sec": "testul",
+    "t": "num",
+    "q": "Rombul ABCD are diagonalele de 18 cm și 24 cm. Câți centimetri are latura?",
+    "a": 15,
+    "e": "9² + 12² = 225, iar √225 = 15."
+   },
+   {
+    "id": "m7z-1",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "În ΔABC, ∢A = 90°, AD ⊥ BC, BC = 25 cm și CD = 16 cm. Câți centimetri are AC?",
+    "a": 20,
+    "e": "AC² = BC · CD = 400, deci AC = 20 cm."
+   },
+   {
+    "id": "m7z-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "Un triunghi dreptunghic are ipotenuza de 41 cm și o catetă de 9 cm. Câți centimetri are cealaltă catetă?",
+    "a": 40,
+    "e": "1681 − 81 = 1600, deci 40 cm."
+   },
+   {
+    "id": "m7z-3",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "Înălțimea pe ipotenuză are 12 cm, iar proiecția unei catete este de 8 cm. Câți centimetri are proiecția celeilalte catete?",
+    "a": 18,
+    "e": "144 = 8 · CD ⇒ CD = 18 cm."
+   },
+   {
+    "id": "m7z-4",
+    "at": "final",
+    "sec": "formule",
+    "t": "tf",
+    "q": "Pentru un unghi ascuțit x, valoarea sin x este mai mică decât 1.",
+    "a": true,
+    "e": "Cateta opusă este mai mică decât ipotenuza."
+   },
+   {
+    "id": "m7z-5",
+    "at": "final",
+    "sec": "formule",
+    "t": "num",
+    "q": "În ΔABC, ∢A = 90°, AB = 16 cm și tg B = 3/4. Câți centimetri are AC?",
+    "a": 12,
+    "e": "tg B = AC : AB ⇒ AC = 16 · 3 : 4 = 12 cm."
+   },
+   {
+    "id": "m7z-6",
+    "at": "final",
+    "sec": "alege",
+    "t": "mcq",
+    "q": "Un triunghi are laturile de 9 cm, 12 cm și 15 cm. Este:",
+    "o": [
+     "dreptunghic",
+     "ascuțitunghic",
+     "obtuzunghic",
+     "echilateral"
+    ],
+    "a": 0,
+    "e": "81 + 144 = 225 = 15²."
+   },
+   {
+    "id": "m7z-7",
+    "at": "final",
+    "sec": "testul",
+    "t": "num",
+    "q": "Un dreptunghi are laturile de 15 cm și 20 cm. Câți centimetri are diagonala?",
+    "a": 25,
+    "e": "225 + 400 = 625, deci 25 cm."
+   },
+   {
+    "id": "m7z-8",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește teorema cu relația ei.",
+    "pairs": [
+     [
+      "teorema înălțimii",
+      "AD² = BD · CD"
+     ],
+     [
+      "teorema catetei",
+      "AB² = BC · BD"
+     ],
+     [
+      "teorema lui Pitagora",
+      "BC² = AB² + AC²"
+     ],
+     [
+      "sinusul unui unghi",
+      "opusă : ipotenuză"
+     ]
+    ],
+    "e": "Cele trei teoreme și definiția sinusului din unitate."
+   }
+  ],
+  "unit": "matematica-7-u7"
  },
  "unghi-inscris": {
   "title": "Unghi înscris în cerc",
@@ -30233,4 +31421,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

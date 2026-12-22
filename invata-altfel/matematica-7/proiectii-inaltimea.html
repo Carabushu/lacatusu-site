@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proiecții ortogonale pe o dreaptă. Teorema înălțimii – Matematică clasa a VII-a, lecție interactivă</title>
+<meta name="description" content="Proiecții ortogonale pe o dreaptă și teorema înălțimii pentru clasa a VII-a: proiecția unui punct, a unui segment și a mijlocului, înălțimea din vârful unghiului drept, media geometrică, reciproca teoremei, formula AD = AB · AC : BC, probleme rezolvate pas cu pas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/matematica-7/proiectii-inaltimea.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/matematica-7/proiectii-inaltimea.html">
+<meta property="og:title" content="Proiecții ortogonale pe o dreaptă. Teorema înălțimii – Matematică clasa a VII-a, lecție interactivă">
+<meta property="og:description" content="Proiecții ortogonale pe o dreaptă și teorema înălțimii pentru clasa a VII-a: proiecția unui punct, a unui segment și a mijlocului, înălțimea din vârful unghiului drept, media geometrică, reciproca teoremei, formula AD = AB · AC : BC, probleme rezolvate pas cu pas.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="proiectii-inaltimea">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#punct">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 7 · Lecția 1 din 5</p>
+<h1>Cum afli înălțimea unui triunghi dreptunghic fără s-o măsori?</h1>
+<p>Înveți ce este <strong>proiecția ortogonală</strong> a unui punct și a unui segment pe o dreaptă, apoi <strong>teorema înălțimii</strong>: într-un triunghi dreptunghic, <strong>AD² = BD · CD</strong>. Cu ea găsești înălțimea doar din proiecții.</p>
+<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="group" aria-label="Un triunghi dreptunghic ABC cu înălțimea AD pe ipotenuză, care o împarte în segmentele BD și CD">
+<path d="M60 300 L130 178.8 L340 300Z" fill="rgba(255,255,255,.14)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+<path d="M130 178.8 V300" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
+<path d="M130 288 H142 V300" fill="none" stroke="#fff" stroke-width="3"/>
+<g fill="#fff"><circle cx="130" cy="178.8" r="7"/><circle cx="60" cy="300" r="6"/><circle cx="340" cy="300" r="6"/><circle cx="130" cy="300" r="6"/></g>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="26"><text x="112" y="168" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="A" data-dd="Vârful unghiului drept. Înălțimea AD pleacă din A și cade perpendicular pe ipotenuză.">A</text><text x="36" y="326" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="B" data-dd="Capătul ipotenuzei BC. BD este proiecția catetei AB pe ipotenuză.">B</text><text x="346" y="326" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="C" data-dd="Celălalt capăt al ipotenuzei. CD este proiecția catetei AC pe ipotenuză.">C</text><text x="118" y="334" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="D" data-dd="Piciorul înălțimii: proiecția ortogonală a lui A pe dreapta BC.">D</text></g>
+<text x="200" y="385" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="AD² = BD · CD" data-dd="Teorema înălțimii: pătratul înălțimii este egal cu produsul proiecțiilor catetelor pe ipotenuză.">AD² = BD · CD</text>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#punct">Punctul</a><a href="#segment">Segmentul</a><a href="#teorema">Teorema</a><a href="#reciproca">Reciproca</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Într-un triunghi dreptunghic, înălțimea dusă pe ipotenuză o împarte în segmente de 4 cm și 9 cm. Cât crezi că este înălțimea?</p>
+<div class="ghici" data-ok="b">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>6,5 cm</span></button><button type="button" data-k="b"><span class="k">b</span><span>6 cm</span></button><button type="button" data-k="c"><span class="k">c</span><span>13 cm</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>b) 6 cm.</strong> Nu e media aritmetică (6,5), ci <strong>media geometrică</strong>: AD² = 4 · 9 = 36, deci AD = 6 cm. Asta spune teorema înălțimii din această lecție.</p>
+</details>
+</div>
+
+<h2 id="punct">Proiecția unui punct pe o dreaptă</h2>
+<p>Direcționezi o lanternă perpendicular pe un perete și treci o minge prin rază: <strong>umbra</strong> mingii cade pe perete exact în fața ei. Dacă mingea e punctul <strong>A</strong>, peretele e dreapta <strong>d</strong>, iar umbra e punctul <strong>A′</strong>, atunci <strong>AA′ ⊥ d</strong>.</p>
+<div class="box"><h3>Definiție</h3><p><strong>Proiecția ortogonală</strong> a unui punct pe o dreaptă este <strong>piciorul perpendicularei</strong> duse din acel punct pe dreaptă. Un punct care se află pe dreaptă este <strong>propria lui proiecție</strong>.</p></div>
+<p>Se scrie <strong>A′ = pr<sub>d</sub> A</strong>. Exemple din triunghiuri și patrulatere:</p>
+<div class="cards"><div><b>În triunghi</b>Dacă AD este înălțime în ΔABC, atunci <strong>D = pr<sub>BC</sub> A</strong>.</div><div><b>În dreptunghi</b>În dreptunghiul ABCD, <strong>B = pr<sub>BC</sub> A</strong>, fiindcă AB ⊥ BC.</div><div><b>În romb</b>Diagonalele sunt perpendiculare, deci <strong>O = pr<sub>AC</sub> B</strong>, unde O este centrul rombului.</div><div><b>În cerc</b>Dacă AB este diametru și C e pe cerc, atunci ∢ACB = 90°, deci <strong>C = pr<sub>AC</sub> B</strong>.</div></div>
+
+<div class="mini" data-at="punct"></div>
+
+
+<h2 id="segment">Proiecția unui segment și a mijlocului lui</h2>
+<p>Ca să proiectezi un <strong>segment</strong>, proiectezi capetele lui. Rezultatul este un <strong>segment</strong> sau, dacă segmentul e perpendicular pe dreaptă, un <strong>punct</strong>.</p>
+<div class="cards"><div><b>Segment paralel cu dreapta</b>AB ∥ d ⇒ <strong>A′B′ = AB</strong>.</div><div><b>Segment oblic</b>AB oblic pe d ⇒ <strong>A′B′ &lt; AB</strong>.</div><div><b>Segment perpendicular</b>AB ⊥ d ⇒ proiecția este un <strong>punct</strong>.</div></div>
+<p>Așadar <strong>lungimea proiecției este cel mult egală</strong> cu lungimea segmentului. Încearcă singur:</p>
+<div class="lab" id="lab-proiectie">
+<h3>Laborator: proiecția unui segment</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 270" role="img" aria-label="O dreaptă d și un segment AB cu capetele care se pot trage; se vede proiecția lui pe dreapta" style="max-width:560px;margin:0 auto;touch-action:none"></svg>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Trage punctele A și B. Proiecția (cu roșu) are capetele A′ și B′, piciorele perpendicularelor. 1 cm = 32 de unități de desen.</p>
+</div>
+<script>
+{
+
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const rad = d => d * Math.PI / 180;
+const dot = (p, c = 'currentColor', rr = 6) => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr}" fill="${c}"/>`;
+const line = (P, Q, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" ${o}/>`;
+const NM = 'font-size="18" font-weight="700" fill="currentColor"';
+function svgPos(svg, e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+function dragger(svg, getPts, onMove) {
+  let act = -1;
+  svg.addEventListener('pointerdown', e => { const q = svgPos(svg, e); let best = -1, bd = 34; getPts().forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; onMove(act, svgPos(svg, e)); });
+  const up = () => { act = -1; };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { ans = String(ans); const o = shuffle([ans, ...wrong.map(String).filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const pick = a => a[R(a.length)];
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const fr = (a, b) => { const g = gcd(a, b); return `${a / g}/${b / g}`; };
+const sq = (P, a, b, s = 14) => {
+  const u = [a[0] - P[0], a[1] - P[1]], v = [b[0] - P[0], b[1] - P[1]], lu = Math.hypot(...u), lv = Math.hypot(...v);
+  const p1 = [P[0] + u[0] / lu * s, P[1] + u[1] / lu * s], p2 = [P[0] + v[0] / lv * s, P[1] + v[1] / lv * s], p3 = [p1[0] + v[0] / lv * s, p1[1] + v[1] / lv * s];
+  return `<path d="M${p1[0]} ${p1[1]} L${p3[0]} ${p3[1]} L${p2[0]} ${p2[1]}" fill="none" stroke="#c1121f" stroke-width="2"/>`;
+};
+
+
+const lab = document.getElementById('lab-proiectie'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const y0 = 200, k = 32; let A = [90, 60], Bp = [290, 130], mode = 'ex';
+function draw() {
+  if (mode !== 'ex') return;
+  const Ap = [A[0], y0], Bq = [Bp[0], y0], M = [(A[0] + Bp[0]) / 2, (A[1] + Bp[1]) / 2], Mp = [M[0], y0];
+  const ds = 'stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 5"';
+  let g = line([10, y0], [390, y0], 'stroke="currentColor" stroke-width="3"') + T(378, y0 + 28, 'd', NM);
+  g += line(A, Ap, ds) + line(Bp, Bq, ds) + line(M, Mp, ds) + line(Ap, Bq, 'stroke="#c1121f" stroke-width="8" stroke-linecap="round" opacity=".75"') + line(A, Bp, 'stroke="#0f6e78" stroke-width="4"');
+  g += dot(A, '#0f6e78', 8) + dot(Bp, '#0f6e78', 8) + dot(M, '#d4a017', 5) + dot(Ap, '#c1121f', 5) + dot(Bq, '#c1121f', 5) + dot(Mp, '#d4a017', 5);
+  g += T(A[0], A[1] - 14, 'A', NM + ' text-anchor="middle"') + T(Bp[0], Bp[1] - 14, 'B', NM + ' text-anchor="middle"') + T(M[0] + 14, M[1] - 8, 'M', NM + ' fill="#b8860b"');
+  g += T(Ap[0], y0 + 26, 'A′', NM + ' text-anchor="middle" fill="#c1121f"') + T(Bq[0], y0 + 26, 'B′', NM + ' text-anchor="middle" fill="#c1121f"') + T(Mp[0], y0 + 50, 'M′', NM + ' text-anchor="middle" fill="#b8860b"');
+  svg.innerHTML = g;
+  const ab = Math.hypot(A[0] - Bp[0], A[1] - Bp[1]) / k, pr = Math.abs(A[0] - Bp[0]) / k;
+  let nota;
+  if (pr < 0.1) nota = 'AB este <b>perpendicular</b> pe d: proiecția este un <b>punct</b>.';
+  else if (Math.abs(A[1] - Bp[1]) < 4) nota = 'AB este <b>paralel</b> cu d: proiecția are <b>aceeași lungime</b> cu AB.';
+  else nota = 'AB este oblic: proiecția este <b>mai scurtă</b> decât AB.';
+  out.innerHTML = `AB = <b>${f1(ab)}</b> cm · A′B′ = <b>${f1(pr)}</b> cm<br>${nota}<br>Proiecția mijlocului M este <b>mijlocul</b> M′ al segmentului A′B′ (A′M′ = ${f1(pr / 2)} cm).`;
+}
+dragger(svg, () => mode === 'ex' ? [A, Bp] : [], (i, q) => { const p = [Math.max(24, Math.min(376, q[0])), Math.max(30, Math.min(176, q[1]))]; if (i === 0) A = p; else Bp = p; draw(); });
+const QS = [
+  ['Proiecția ortogonală a unui segment pe o dreaptă este:', 'un segment sau un punct', ['întotdeauna un segment', 'întotdeauna un punct', 'o dreaptă'], 'Dacă segmentul e perpendicular pe dreaptă, proiecția lui este un punct; altfel e un segment.'],
+  ['Segmentul AB are 7 cm și este paralel cu dreapta d. Cât are proiecția A′B′?', '7 cm', ['3,5 cm', '14 cm', '0 cm'], 'Un segment paralel cu dreapta se proiectează „în mărime naturală”.'],
+  ['AB ⊥ d. Proiecția segmentului AB pe d este:', 'un punct', ['un segment egal cu AB', 'un segment mai scurt decât AB', 'dreapta d'], 'Toate punctele lui AB au același picior al perpendicularei: proiecția e un punct.'],
+  ['M este mijlocul segmentului AB. Proiecția lui M pe d este:', 'mijlocul segmentului A′B′', ['capătul A′', 'capătul B′', 'un punct oarecare al lui A′B′'], 'Proiecția păstrează mijlocul segmentului.'],
+  ['Proiecția unui segment pe o dreaptă poate fi mai lungă decât segmentul?', 'nu, niciodată', ['da, uneori', 'da, mereu', 'numai dacă segmentul e paralel cu d'], 'Lungimea proiecției este cel mult egală cu a segmentului (egală doar la paralel).'],
+];
+const order = shuffle([0, 1, 2, 3, 4]);
+function gen(i) { const [q, a, w, e] = QS[order[i % 5]]; return {q, e, ...opts(a, w)}; }
+modes(lab, m => { mode = m; if (m === 'ex') draw(); else quizRunner(out, gen, () => { svg.innerHTML = ''; svg.style.display = 'none'; }); if (m === 'ex') svg.style.display = ''; });
+draw();
+
+}
+</script>
+
+<p><strong>Mijlocul</strong> unui segment se proiectează în <strong>mijlocul proiecției</strong>: dacă M este mijlocul lui AB, atunci M′ este mijlocul lui A′B′. Proiecția unei figuri (triunghi, cerc) se obține proiectând toate punctele ei.</p>
+<div class="mini" data-at="segment"></div>
+
+
+<h2 id="teorema">Teorema înălțimii</h2>
+<p>Fie ΔABC dreptunghic în <strong>A</strong> și <strong>AD</strong> înălțimea pe ipotenuză (D ∈ BC). Punctul D este proiecția lui A pe BC, deci:</p>
+<ul>
+<li>proiecția catetei <strong>AB</strong> pe ipotenuză este <strong>BD</strong>;</li>
+<li>proiecția catetei <strong>AC</strong> pe ipotenuză este <strong>CD</strong>.</li>
+</ul>
+<div class="box"><h3>Teorema înălțimii</h3><p>Într-un triunghi dreptunghic, <strong>pătratul înălțimii</strong> corespunzătoare ipotenuzei este egal cu <strong>produsul proiecțiilor catetelor pe ipotenuză</strong>: <strong>AD² = BD · CD</strong>.</p></div>
+<p><strong>De ce?</strong> ∢ABD și ∢CAD sunt congruente, fiindcă au același complement (∢BAD). Împreună cu unghiurile drepte din D, rezultă ΔABD ∼ ΔCAD, deci AD / CD = BD / AD, adică AD² = BD · CD. Urmărește pașii:</p>
+<div class="lab pasi" id="anim-inalt">
+<h3>Animație: de unde vine AD² = BD · CD</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Triunghiul dreptunghic ABC cu înălțimea AD, care îl împarte în două triunghiuri asemenea">
+<g id="anim-inalt-g" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('anim-inalt-g'), u = Pasi.unelte(g);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0], y1: A[1], x2: B[0], y2: B[1], stroke: 'currentColor', 'stroke-width': 3, 'stroke-linecap': 'round'}, at));
+const nm = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: P[0] + dx, y: P[1] + dy, 'text-anchor': 'middle', 'font-size': 20, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 18, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.join(',')).join(' ')}, at));
+const B = [50, 235], C = [350, 235], D = [160, 235], A = [160, 235 - Math.sqrt(110 * 190)];
+
+poli([B, A, D], {fill: '#0b4f8a', 'fill-opacity': .3, 'data-p': 'tb'});
+poli([A, C, D], {fill: '#d4730a', 'fill-opacity': .3, 'data-p': 'tc'});
+poli([B, A, C], {fill: 'none', stroke: 'currentColor', 'stroke-width': 3, 'stroke-linejoin': 'round'});
+seg(A, D, {stroke: '#d4730a', 'stroke-width': 4, 'data-p': 'alt'});
+u.drept(A, B, C, {}); u.drept(D, A, C, {'data-p': 'alt'});
+u.unghi(B, A, C, {r: 34, c: '#0b4f8a', p: 'ub', text: 'x'});
+u.unghi(A, C, D, {r: 30, c: '#0b4f8a', p: 'ua', text: 'x'});
+u.unghi(A, B, D, {r: 40, c: '#7b2cbf', p: 'uy', text: 'y'});
+nm(A, 'A', -2, -12); nm(B, 'B', -10, 24); nm(C, 'C', 10, 24); nm(D, 'D', 0, 26, {'data-p': 'alt'});
+txt(230, 60, '∢B + y = 90°', {'data-p': 'c1'}); txt(230, 86, '∢CAD + y = 90°', {'data-p': 'c1'});
+txt(230, 118, '∢B = ∢CAD = x', {'data-p': 'c2', 'font-weight': 700});
+txt(230, 150, 'AD / CD = BD / AD', {'data-p': 'c3'});
+txt(230, 180, 'AD² = BD · CD', {'data-p': 'c4', 'font-weight': 700, fill: 'var(--acc)'});
+Pasi.porneste(document.getElementById('anim-inalt'), {
+  start: {tb: {o: 0}, tc: {o: 0}, alt: {o: 0}, ub: {o: 0}, ua: {o: 0}, uy: {o: 0}, c1: {o: 0}, c2: {o: 0}, c3: {o: 0}, c4: {o: 0}},
+  pasi: [
+    {titlu: 'Triunghiul', text: 'ΔABC este dreptunghic în <b>A</b>. Vrem să aflăm cât este înălțimea AD în funcție de proiecțiile BD și CD.'},
+    {titlu: 'Înălțimea AD', text: 'Duci <b>AD ⊥ BC</b>. Triunghiul mare se rupe în două triunghiuri dreptunghice: ΔABD (albastru) și ΔCAD (portocaliu).', fa: {alt: {o: 1}, tb: {o: 1}, tc: {o: 1}}},
+    {titlu: 'Unghiuri egale', text: 'Notăm y = ∢BAD. În ΔABD: ∢B + y = 90°. Dar și ∢CAD + y = 90° (căci ∢A = 90°). Deci <b>∢B = ∢CAD</b>: au același complement.', fa: {ub: {o: 1}, ua: {o: 1}, uy: {o: 1, d: 300}, c1: {o: 1}, c2: {o: 1, d: 500}}},
+    {titlu: 'Triunghiuri asemenea', text: 'ΔABD și ΔCAD au câte un unghi drept (în D) și unghiurile B și CAD egale: sunt <b>asemenea</b> (U.U.). Laturile lor sunt proporționale: AD / CD = BD / AD.', fa: {c3: {o: 1}, uy: {o: 0}}},
+    {titlu: 'Teorema înălțimii', text: 'Din proporție, produsul mezilor este egal cu produsul extremilor: <b>AD² = BD · CD</b>.', fa: {c4: {o: 1}, c1: {o: 0}, c2: {o: 0}}},
+  ]
+});
+
+}
+</script>
+
+<p>Altfel spus, <strong>AD = √(BD · CD)</strong> este <strong>media geometrică</strong> (sau medie proporțională) a segmentelor BD și CD. De aceea 4 și 9 dau înălțimea 6, nu 6,5.</p>
+<p>Mută punctul A pe semicerc și vezi că AD² și BD · CD rămân egale:</p>
+<div class="lab" id="lab-inaltime">
+<h3>Laborator: teorema înălțimii</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 270" role="img" aria-label="Un semicerc de diametru BC cu un punct A care se poate trage; triunghiul ABC este dreptunghic în A, cu înălțimea AD" style="max-width:560px;margin:0 auto;touch-action:none"></svg>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Trage punctul A pe semicerc (1 cm = 32 de unități de desen). Lungimile sunt rotunjite la zecimi.</p>
+</div>
+<script>
+{
+
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const rad = d => d * Math.PI / 180;
+const dot = (p, c = 'currentColor', rr = 6) => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr}" fill="${c}"/>`;
+const line = (P, Q, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" ${o}/>`;
+const NM = 'font-size="18" font-weight="700" fill="currentColor"';
+function svgPos(svg, e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+function dragger(svg, getPts, onMove) {
+  let act = -1;
+  svg.addEventListener('pointerdown', e => { const q = svgPos(svg, e); let best = -1, bd = 34; getPts().forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; onMove(act, svgPos(svg, e)); });
+  const up = () => { act = -1; };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { ans = String(ans); const o = shuffle([ans, ...wrong.map(String).filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const pick = a => a[R(a.length)];
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const fr = (a, b) => { const g = gcd(a, b); return `${a / g}/${b / g}`; };
+const sq = (P, a, b, s = 14) => {
+  const u = [a[0] - P[0], a[1] - P[1]], v = [b[0] - P[0], b[1] - P[1]], lu = Math.hypot(...u), lv = Math.hypot(...v);
+  const p1 = [P[0] + u[0] / lu * s, P[1] + u[1] / lu * s], p2 = [P[0] + v[0] / lv * s, P[1] + v[1] / lv * s], p3 = [p1[0] + v[0] / lv * s, p1[1] + v[1] / lv * s];
+  return `<path d="M${p1[0]} ${p1[1]} L${p3[0]} ${p3[1]} L${p2[0]} ${p2[1]}" fill="none" stroke="#c1121f" stroke-width="2"/>`;
+};
+
+
+const B = [40, 210], C = [360, 210], O = [200, 210], r = 160, k = 32;
+const lab = document.getElementById('lab-inaltime'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+let th = 125, mode = 'ex';
+const onS = t => [O[0] + r * Math.cos(rad(t)), O[1] - r * Math.sin(rad(t))];
+const fromX = x => [x, 210 - Math.sqrt((x - 40) * (360 - x))];
+const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
+function fig(A, L) {
+  L = L || {}; const D = [A[0], 210];
+  let g = '<path d="M40 210 A160 160 0 0 1 360 210" fill="rgba(15,110,120,.07)" stroke="#0f6e78" stroke-width="2" stroke-dasharray="6 5"/>';
+  g += line(B, C) + line(B, A) + line(A, C) + line(A, D, 'stroke="#d4730a" stroke-width="3.5"');
+  g += sq(A, B, C) + sq(D, A, C);
+  if (L.extra) g += L.extra(A, D);
+  g += dot(B, 'currentColor', 5) + dot(C, 'currentColor', 5) + dot(D, 'currentColor', 5) + dot(A, '#c1121f', 8);
+  g += T(26, 236, 'B', NM) + T(374, 236, 'C', NM + ' text-anchor="middle"') + T(D[0], 236, 'D', NM + ' text-anchor="middle"') + T(A[0] + 10, A[1] - 12, 'A', NM + ' fill="#c1121f"');
+  const s = L.lbl || {};
+  if (s.bd) g += T((40 + A[0]) / 2, 258, s.bd, NM + ' text-anchor="middle" fill="#0b4f8a"');
+  if (s.dc) g += T((A[0] + 360) / 2, 258, s.dc, NM + ' text-anchor="middle" fill="#0b4f8a"');
+  if (s.bc) g += T(200, 258, s.bc, NM + ' text-anchor="middle" fill="#0b4f8a"');
+  if (s.ad) g += T(A[0] + 8, (A[1] + 210) / 2 + 6, s.ad, NM + ' fill="#d4730a"');
+  if (s.ab) { const m = mid(A, B); g += T(m[0] - 10, m[1] - 8, s.ab, NM + ' text-anchor="end" fill="#0b4f8a"'); }
+  if (s.ac) { const m = mid(A, C); g += T(m[0] + 10, m[1] - 8, s.ac, NM + ' fill="#0b4f8a"'); }
+  return g;
+}
+const A0 = () => onS(th);
+function drag() { dragger(svg, () => mode === 'ex' ? [A0()] : [], (i, q) => { th = Math.max(8, Math.min(172, Math.round(Math.atan2(210 - q[1], q[0] - 200) * 180 / Math.PI))); draw(); }); }
+
+function draw() {
+  if (mode !== 'ex') return;
+  const A = A0(), D = [A[0], 210], bd = (A[0] - 40) / k, dc = (360 - A[0]) / k, ad = (210 - A[1]) / k;
+  svg.innerHTML = fig(A, {lbl: {bd: 'BD = ' + f1(bd), dc: 'DC = ' + f1(dc), ad: 'AD = ' + f1(ad)}});
+  out.innerHTML = `BD = <b>${f1(bd)}</b> cm · DC = <b>${f1(dc)}</b> cm · AD = <b>${f1(ad)}</b> cm<br>AD² = <b>${f1(ad * ad)}</b> · BD · DC = <b>${f1(bd * dc)}</b> ${Math.abs(ad * ad - bd * dc) < 0.06 ? OK('sunt egale: AD² = BD · DC') : ''}<br><span class="src">BC = 10 cm este diametru, deci orice punct A al semicercului dă ∢A = 90°.</span>`;
+}
+const S = [[4,9,6],[2,8,4],[1,16,4],[3,12,6],[9,16,12],[5,20,10],[8,18,12],[4,25,10],[2,18,6],[3,27,9],[1,25,5],[6,24,12],[4,16,8]];
+function gen(i) {
+  const [bd, dc, ad] = pick(S), t = i % 3, X = fromX(40 + 320 * bd / (bd + dc));
+  if (t === 0) { const o = opts(ad, [bd + dc, bd * dc, Math.abs(dc - bd), (bd + dc) / 2]); return {A: X, L: {lbl: {bd: 'BD = ' + bd, dc: 'DC = ' + dc, ad: 'AD = ?'}}, q: `În triunghiul dreptunghic ABC (∢A = 90°), înălțimea AD împarte ipotenuza în BD = ${bd} cm și DC = ${dc} cm. Cât este AD (în cm)?`, ...o, e: `AD² = BD · DC = ${bd} · ${dc} = ${bd * dc}, deci AD = ${ad} cm.`}; }
+  if (t === 1) { const o = opts(dc, [ad - bd, ad * bd, ad + bd, ad * ad]); return {A: X, L: {lbl: {bd: 'BD = ' + bd, dc: 'DC = ?', ad: 'AD = ' + ad}}, q: `Înălțimea AD = ${ad} cm și BD = ${bd} cm. Cât este DC (în cm)?`, ...o, e: `AD² = BD · DC ⇒ ${ad * ad} = ${bd} · DC ⇒ DC = ${dc} cm.`}; }
+  const o = opts(ad, [bd + dc, bd * dc, dc, bd]); return {A: X, L: {lbl: {bc: 'BC = ' + (bd + dc), bd: 'BD = ' + bd, ad: 'AD = ?'}}, q: `Ipotenuza BC = ${bd + dc} cm, iar BD = ${bd} cm. Cât este AD (în cm)?`, ...o, e: `DC = ${bd + dc} − ${bd} = ${dc} cm; AD² = ${bd} · ${dc} = ${bd * dc}, deci AD = ${ad} cm.`};
+}
+
+drag();
+modes(lab, m => { mode = m; if (m === "ex") draw(); else quizRunner(out, gen, it => { svg.innerHTML = fig(it.A, it.L); }); });
+draw();
+
+}
+</script>
+
+
+<div class="mini" data-at="teorema"></div>
+
+
+<h2 id="reciproca">Reciproca și o formulă utilă</h2>
+<div class="box"><h3>Reciproca teoremei înălțimii</h3><p>Dacă în ΔABC punctul D este în interiorul laturii BC, <strong>AD ⊥ BC</strong> și <strong>AD² = BD · CD</strong>, atunci triunghiul ABC este <strong>dreptunghic în A</strong>.</p></div>
+<p>Demonstrația: din AD² = BD · CD rezultă AD / CD = BD / AD, iar cu ∢ADB ≡ ∢CDA obții ΔADB ∼ ΔCDA (L.U.L.). Atunci ∢BAD ≡ ∢ACD, iar din ∢BAD + ∢ABD = 90° rezultă ∢BAC = 90°.</p>
+<div class="box"><h3>O formulă care se folosește des</h3><p>Aria ΔABC se poate scrie în două feluri: ½ · AB · AC și ½ · AD · BC. Deci <strong>AD = AB · AC : BC</strong>: înălțimea pe ipotenuză este produsul catetelor împărțit la ipotenuză. De exemplu, pentru catetele 6 și 8 și ipotenuza 10: AD = 48 : 10 = 4,8.</p></div>
+
+<div class="mini" data-at="reciproca"></div>
+
+
+<h2 id="probleme">Probleme ca la test</h2>
+<div class="box rez"><h3>Exemplu rezolvat: aflăm ipotenuza</h3><p>Într-un triunghi dreptunghic, înălțimea corespunzătoare ipotenuzei are 12 cm, iar una dintre proiecțiile catetelor pe ipotenuză are 9 cm. Află ipotenuza.</p><ol class="rez-pasi"><li>Din teorema înălțimii: <strong>AD² = BD · CD</strong>, adică 12² = 9 · CD.</li><li>144 = 9 · CD, deci <strong>CD = 16 cm</strong>.</li><li>Ipotenuza este suma proiecțiilor: BC = BD + CD = 9 + 16 = <strong>25 cm</strong>.</li></ol></div>
+
+<div class="box randul" data-ok="10" data-tip="num"><h3>Rândul tău: înălțimea din proiecții</h3><p>Într-un triunghi dreptunghic, proiecțiile catetelor pe ipotenuză au <strong>5 cm</strong> și <strong>20 cm</strong>. Cât are înălțimea corespunzătoare ipotenuzei?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><span class="r-u">cm</span><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Înmulțește proiecțiile și extrage rădăcina pătrată.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>AD² = 5 · 20 = 100, deci <strong>AD = 10 cm</strong>.</p><p><b>Răspuns: 10 cm</b></p></details></div>
+
+<div class="box"><h3>Exemplu rezolvat: în dreptunghi</h3><p>În dreptunghiul ABCD se duce CH ⊥ BD, H ∈ BD, cu DH = 18 cm și BH = 2 cm. Află CH și aria dreptunghiului.</p>
+<p><strong>Rezolvare.</strong> ΔBCD este dreptunghic în C, iar CH este înălțimea pe ipotenuza BD: CH² = BH · DH = 36, deci <strong>CH = 6 cm</strong>. BD = 20 cm, iar aria dreptunghiului este de două ori aria ΔBCD: 2 · ½ · CH · BD = <strong>120 cm²</strong>.</p></div>
+
+<div class="box"><h3>Sfaturi pentru test</h3><ul>
+<li>Caută <strong>unghiul drept</strong> și <strong>înălțimea pe ipotenuză</strong>: fără ele, nu poți folosi teorema.</li>
+<li>Scrie <strong>proiecțiile</strong> pe desen (BD și CD) înainte de a calcula.</li>
+<li>Dacă îți dă ipotenuza și un raport al proiecțiilor (de exemplu 1 : 4), află mai întâi proiecțiile din suma lor.</li>
+</ul></div>
+
+<div class="box ro" id="romania"><h3>Gazeta Matematică</h3><p><strong>Gazeta Matematică</strong>, revistă de matematică din România, a apărut în <strong>1895</strong>: primul număr a fost publicat la <strong>15 septembrie 1895</strong>. Geometria triunghiului dreptunghic, cu teoremele din această unitate, face parte din matematica pe care o învață elevii români de generații.</p></div>
+
+<div class="mini" data-at="probleme"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Proiecția ortogonală</strong> a unui punct pe o dreaptă este <strong>piciorul perpendicularei</strong> duse din punct; un punct de pe dreaptă își este propria proiecție.</li>
+<li>Proiecția unui segment este un <strong>segment</strong> sau un <strong>punct</strong>; lungimea ei este <strong>cel mult egală</strong> cu a segmentului.</li>
+<li>Mijlocul unui segment se proiectează în <strong>mijlocul proiecției</strong>.</li>
+<li><strong>Teorema înălțimii</strong>: AD² = BD · CD; AD este <strong>media geometrică</strong> a proiecțiilor.</li>
+<li><strong>Reciproca</strong>: dacă AD ⊥ BC și AD² = BD · CD, triunghiul ABC este dreptunghic în A.</li>
+<li>Formula utilă: <strong>AD = AB · AC : BC</strong>.</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> a unui punct pe o dreaptă este <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> duse din punct; un punct de pe dreaptă își este propria proiecție.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Proiecția ortogonală</strong> a unui punct pe o dreaptă este <strong>piciorul perpendicularei</strong> duse din punct; un punct de pe dreaptă își este propria proiecție.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Proiecția unui segment este un <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> sau un <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>; lungimea ei este <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> cu a segmentului.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Proiecția unui segment este un <strong>segment</strong> sau un <strong>punct</strong>; lungimea ei este <strong>cel mult egală</strong> cu a segmentului.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Mijlocul unui segment se proiectează în <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Mijlocul unui segment se proiectează în <strong>mijlocul proiecției</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: AD² = BD · CD; AD este <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> a proiecțiilor.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Teorema înălțimii</strong>: AD² = BD · CD; AD este <strong>media geometrică</strong> a proiecțiilor.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: dacă AD ⊥ BC și AD² = BD · CD, triunghiul ABC este dreptunghic în A.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Reciproca</strong>: dacă AD ⊥ BC și AD² = BD · CD, triunghiul ABC este dreptunghic în A.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Formula utilă: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Formula utilă: <strong>AD = AB · AC : BC</strong>.</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Înălțimea este media aritmetică a proiecțiilor: (BD + CD) : 2.”</s> <strong>Este <strong>media geometrică</strong>: AD = √(BD · CD).</strong></li>
+<li><s>„Proiecția unui segment poate fi mai lungă decât segmentul.”</s> <strong>Este <strong>cel mult egală</strong> cu segmentul (egală doar la segmentele paralele cu dreapta).</strong></li>
+<li><s>„Teorema înălțimii merge în orice triunghi.”</s> <strong>Merge doar în triunghiul <strong>dreptunghic</strong>, cu înălțimea dusă din vârful <strong>unghiului drept</strong>.</strong></li>
+<li><s>„BD · CD = AD, fără pătrat.”</s> <strong>Relația este <strong>AD² = BD · CD</strong>: ai grijă la pătrat.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u7.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 7).</p>
+
+<a class="urm" href="teorema-catetei.html"><small>Lecția următoare</small><b>Teorema catetei →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 7, Lecția 1 „Proiecții ortogonale pe o dreaptă. Teorema înălțimii”.</li>
+<li><a href="https://en.wikipedia.org/wiki/Romanian_Mathematical_Society">Romanian Mathematical Society</a> (Wikipedia): Gazeta Matematică a apărut în 1895, primul număr la 15 septembrie 1895.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>proiecție ortogonală</dt><dd>piciorul perpendicularei duse dintr-un punct pe o dreaptă</dd>
+<dt>catetă</dt><dd>latura care formează unghiul drept</dd>
+<dt>ipotenuză</dt><dd>latura opusă unghiului drept</dd>
+<dt>medie geometrică</dt><dd>numărul care înmulțit cu el însuși dă produsul a două numere: √(a · b)</dd>
+<dt>medie proporțională</dt><dd>alt nume pentru media geometrică</dd>
+<dt>înălțime</dt><dd>perpendiculara dusă dintr-un vârf pe latura opusă</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="teorema-catetei.html">Lecția următoare: Teorema catetei</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>

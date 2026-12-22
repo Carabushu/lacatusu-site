@@ -1,0 +1,45 @@
+<div class="lab pasi" id="anim-val">
+<h3>Animație: valorile pentru 30° și 60°</h3>
+<svg viewBox="0 0 400 375" role="img" aria-label="Un triunghi echilateral cu latura 2a, tăiat de înălțime în două triunghiuri dreptunghice cu unghiuri de 30° și 60°">
+<g id="anim-val-g" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('anim-val-g'), u = Pasi.unelte(g);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0], y1: A[1], x2: B[0], y2: B[1], stroke: 'currentColor', 'stroke-width': 3, 'stroke-linecap': 'round'}, at));
+const nm = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: P[0] + dx, y: P[1] + dy, 'text-anchor': 'middle', 'font-size': 20, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 18, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.join(',')).join(' ')}, at));
+
+const Bp = [100, 200], Cp = [300, 200], Ap = [200, 200 - 100 * Math.sqrt(3)], Dp = [200, 200];
+poli([Bp, Ap, Cp], {fill: 'none', stroke: 'currentColor', 'stroke-width': 3, 'stroke-linejoin': 'round'});
+poli([Bp, Ap, Dp], {fill: '#0f6e78', 'fill-opacity': .22, 'data-p': 'mj'});
+seg(Ap, Dp, {stroke: '#d4730a', 'stroke-width': 4, 'data-p': 'h'});
+u.drept(Dp, Ap, Cp, {'data-p': 'h'});
+u.unghi(Bp, Ap, Dp, {r: 36, c: '#c1121f', p: 'u60', text: '60°'});
+u.unghi(Ap, Bp, Dp, {r: 44, c: '#2a9d4a', p: 'u30', text: '30°'});
+nm(Ap, 'A', 0, -10); nm(Bp, 'B', -14, 22); nm(Cp, 'C', 14, 22); nm(Dp, 'D', 0, 24, {'data-p': 'h'});
+txt(150, 224, 'a', {'data-p': 'la', 'font-weight': 700, fill: '#0b4f8a', 'text-anchor': 'middle'});
+txt(138, 108, '2a', {'data-p': 'lb', 'font-weight': 700, fill: '#0b4f8a', 'text-anchor': 'end'});
+txt(210, 130, 'a√3', {'data-p': 'lc', 'font-weight': 700, fill: '#d4730a'});
+txt(20, 262, 'sin 30° = a / 2a = 1/2', {'data-p': 'v1', 'font-size': 17});
+txt(20, 286, 'cos 30° = a√3 / 2a = √3/2', {'data-p': 'v1', 'font-size': 17});
+txt(20, 310, 'tg 30° = a / a√3 = √3/3', {'data-p': 'v1', 'font-size': 17});
+txt(20, 338, 'sin 60° = √3/2 · cos 60° = 1/2', {'data-p': 'v2', 'font-size': 17});
+txt(20, 362, 'tg 60° = a√3 / a = √3', {'data-p': 'v2', 'font-size': 17});
+Pasi.porneste(document.getElementById('anim-val'), {
+  start: {mj: {o: 0}, h: {o: 0}, u60: {o: 0}, u30: {o: 0}, la: {o: 0}, lb: {o: 0}, lc: {o: 0}, v1: {o: 0}, v2: {o: 0}},
+  pasi: [
+    {titlu: 'Triunghi echilateral', text: 'Pornim de la un triunghi <b>echilateral ABC</b> cu latura <b>2a</b>. Toate unghiurile au 60°.', fa: {lb: {o: 1}}},
+    {titlu: 'Înălțimea AD', text: 'Înălțimea AD este și mediană și bisectoare. Ea împarte triunghiul în două triunghiuri dreptunghice cu unghiurile de <b>30°</b> și <b>60°</b>, iar BD = <b>a</b>.', fa: {h: {o: 1}, mj: {o: 1}, u60: {o: 1}, u30: {o: 1, d: 300}, la: {o: 1, d: 300}}},
+    {titlu: 'Calculăm AD', text: 'Cu Pitagora în ΔABD: AD² = (2a)² − a² = 3a², deci <b>AD = a√3</b>.', fa: {lc: {o: 1}}},
+    {titlu: 'Valorile pentru 30°', text: 'În ΔABD, față de unghiul de 30° (în A): opusă = a, alăturată = a√3, ipotenuză = 2a. De aici sinus, cosinus și tangentă.', fa: {v1: {o: 1}}},
+    {titlu: 'Valorile pentru 60°', text: 'Față de unghiul de 60° (în B), catetele își schimbă rolul: <b>sin 60° = cos 30°</b> și <b>cos 60° = sin 30°</b>, iar tg 60° = a√3 : a = √3.', fa: {v2: {o: 1}}},
+  ]
+});
+
+}
+</script>

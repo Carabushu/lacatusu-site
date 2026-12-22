@@ -1,0 +1,114 @@
+<div class="lab" id="lab-poligoane">
+<h3>Laborator: poligoane regulate înscrise</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 270" role="img" aria-label="Un triunghi echilateral, un pătrat sau un hexagon regulat înscris într-un cerc de rază R, cu apotema și latura marcate; valorile se calculează pentru raza aleasă" style="max-width:560px;margin:0 auto;touch-action:none"></svg>
+<div class="ns tabs" style="justify-content:center"><button data-n="3" aria-pressed="false">Triunghi echilateral</button><button data-n="4" aria-pressed="false">Pătrat</button><button data-n="6" aria-pressed="true">Hexagon regulat</button></div>
+<div class="sl" style="display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;max-width:480px;margin:8px auto"><label for="pg-r"><b>Raza R</b></label><input type="range" id="pg-r" min="1" max="12" step="1" value="6" aria-label="Raza R"><b class="tv" style="min-width:5ch">6 cm</b></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Alege poligonul și mută cursorul pentru R. În Provocare, răspunsurile se scriu cu radicali, ca la test.</p>
+</div>
+<script>
+{
+
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const rad = d => d * Math.PI / 180;
+const dot = (p, c = 'currentColor', rr = 6) => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr}" fill="${c}"/>`;
+const line = (P, Q, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" ${o}/>`;
+const NM = 'font-size="18" font-weight="700" fill="currentColor"';
+function svgPos(svg, e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+function dragger(svg, getPts, onMove) {
+  let act = -1;
+  svg.addEventListener('pointerdown', e => { const q = svgPos(svg, e); let best = -1, bd = 34; getPts().forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; onMove(act, svgPos(svg, e)); });
+  const up = () => { act = -1; };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { ans = String(ans); const o = shuffle([ans, ...wrong.map(String).filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const pick = a => a[R(a.length)];
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const fr = (a, b) => { const g = gcd(a, b); return `${a / g}/${b / g}`; };
+const sq = (P, a, b, s = 14) => {
+  const u = [a[0] - P[0], a[1] - P[1]], v = [b[0] - P[0], b[1] - P[1]], lu = Math.hypot(...u), lv = Math.hypot(...v);
+  const p1 = [P[0] + u[0] / lu * s, P[1] + u[1] / lu * s], p2 = [P[0] + v[0] / lv * s, P[1] + v[1] / lv * s], p3 = [p1[0] + v[0] / lv * s, p1[1] + v[1] / lv * s];
+  return `<path d="M${p1[0]} ${p1[1]} L${p3[0]} ${p3[1]} L${p2[0]} ${p2[1]}" fill="none" stroke="#c1121f" stroke-width="2"/>`;
+};
+
+
+const lab = document.getElementById('lab-poligoane'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const sr = lab.querySelector('#pg-r'); let mode = 'ex', n = 6;
+const O = [200, 125], rp = 105;
+const bn = lab.querySelectorAll('[data-n]');
+bn.forEach(b => b.addEventListener('click', () => { n = +b.dataset.n; bn.forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); }));
+const q2 = Math.SQRT2, q3 = Math.sqrt(3);
+const F = { // formule în funcție de R: [l, a, P, A]
+  3: R_ => [R_ * q3, R_ / 2, 3 * R_ * q3, 3 * R_ * R_ * q3 / 4],
+  4: R_ => [R_ * q2, R_ * q2 / 2, 4 * R_ * q2, 2 * R_ * R_],
+  6: R_ => [R_, R_ * q3 / 2, 6 * R_, 3 * R_ * R_ * q3 / 2],
+};
+const FT = {
+  3: ['R√3', 'R : 2', '3R√3', '3R²√3 : 4'],
+  4: ['R√2', 'R√2 : 2', '4R√2', '2R²'],
+  6: ['R', 'R√3 : 2', '6R', '3R²√3 : 2'],
+};
+const NM_ = {3: 'triunghiul echilateral', 4: 'pătratul', 6: 'hexagonul regulat'};
+function polig(n, R_) {
+  const V = [...Array(n)].map((_, i) => [O[0] + rp * Math.cos(rad(90 + 360 * i / n)), O[1] - rp * Math.sin(rad(90 + 360 * i / n))]);
+  const M = [(V[0][0] + V[1][0]) / 2, (V[0][1] + V[1][1]) / 2];
+  let g = `<circle cx="${O[0]}" cy="${O[1]}" r="${rp}" fill="rgba(15,110,120,.06)" stroke="#0f6e78" stroke-width="2" stroke-dasharray="6 5"/>`;
+  g += `<polygon points="${V.map(p => p.join(',')).join(' ')}" fill="#0f6e78" fill-opacity=".14" stroke="#0f6e78" stroke-width="4" stroke-linejoin="round"/>`;
+  g += line(O, V[0], 'stroke="#c1121f" stroke-width="3"') + line(O, V[1], 'stroke="#c1121f" stroke-width="3"') + line(O, M, 'stroke="#d4730a" stroke-width="3.5"') + sq(M, O, V[0], 12);
+  g += dot(O, 'currentColor', 5) + T(O[0] - 6, O[1] + 24, 'O', NM) + dot(M, '#d4730a', 5);
+  const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
+  const m0 = mid(O, V[0]), m1 = mid(O, V[1]);
+  g += T(m0[0] - 8, m0[1] - 4, 'R', NM + ' text-anchor="end" fill="#c1121f"') + T(m1[0] + 8, m1[1] + 6, 'R', NM + ' fill="#c1121f"');
+  g += T(M[0] + 6, M[1] + 22 + (n === 3 ? 4 : 0), 'a', NM + ' fill="#d4730a"') + T(M[0], M[1] - 12, 'l', NM + ' text-anchor="middle"');
+  svg.innerHTML = g;
+}
+function draw() {
+  if (mode !== 'ex') return;
+  const Rv = +sr.value; lab.querySelector('#pg-r ~ .tv').textContent = Rv + ' cm';
+  polig(n, Rv);
+  const v = F[n](Rv), t = FT[n];
+  out.innerHTML = `<b>${NM_[n]}</b> înscris într-un cerc cu R = ${Rv} cm<br>latura l = ${t[0]} ≈ <b>${f2(v[0])}</b> cm · apotema a = ${t[1]} ≈ <b>${f2(v[1])}</b> cm<br>perimetrul P = ${t[2]} ≈ <b>${f2(v[2])}</b> cm · aria A = ${t[3]} ≈ <b>${f2(v[3])}</b> cm²`;
+}
+sr.addEventListener('input', draw);
+const COEF = { // [c, rad] pentru R par = 2k
+  3: [Rv => [Rv, 3], Rv => [Rv / 2, 1], Rv => [3 * Rv, 3], Rv => [3 * Rv * Rv / 4, 3]],
+  4: [Rv => [Rv, 2], Rv => [Rv / 2, 2], Rv => [4 * Rv, 2], Rv => [2 * Rv * Rv, 1]],
+  6: [Rv => [Rv, 1], Rv => [Rv / 2, 3], Rv => [6 * Rv, 1], Rv => [3 * Rv * Rv / 2, 3]],
+};
+const ex = (c, r_) => (c === 1 && r_ !== 1 ? '' : c) + (r_ === 1 ? '' : '√' + r_);
+const QN = ['latura', 'apotema', 'perimetrul', 'aria'], UN = ['cm', 'cm', 'cm', 'cm²'];
+function gen(i) {
+  const nn = pick([3, 4, 6]), qi = R(4), Rv = pick([2, 4, 6, 8, 10, 12]);
+  const [c, r_] = COEF[nn][qi](Rv), ans = ex(c, r_) + ' ' + UN[qi];
+  const wrong = [3, 4, 6].filter(x => x !== nn).map(x => { const [c2, r2] = COEF[x][qi](Rv); return ex(c2, r2) + ' ' + UN[qi]; });
+  wrong.push(ex(...COEF[nn][(qi + 1) % 4](Rv)) + ' ' + UN[qi]);
+  const o = opts(ans, wrong);
+  return {nn, Rv, q: `${NM_[nn][0].toUpperCase() + NM_[nn].slice(1)} este înscris într-un cerc cu raza de ${Rv} cm. Cât este ${QN[qi]}?`, ...o, e: `${QN[qi][0].toUpperCase() + QN[qi].slice(1)}: ${FT[nn][qi]} cu R = ${Rv}: ${ans}.`};
+}
+modes(lab, m => { mode = m; lab.querySelector('.sl').style.display = m === 'ex' ? '' : 'none'; lab.querySelector('.ns').style.display = m === 'ex' ? '' : 'none'; if (m === 'ex') draw(); else quizRunner(out, gen, it => polig(it.nn, it.Rv)); });
+draw();
+
+}
+</script>

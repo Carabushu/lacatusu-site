@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rezolvarea triunghiului dreptunghic. Poligoane regulate. Aproximarea distanțelor – Matematică clasa a VII-a, lecție interactivă</title>
+<meta name="description" content="Rezolvarea triunghiului dreptunghic pentru clasa a VII-a: metode când se cunosc două laturi sau o latură și un unghi, latura, apotema, perimetrul și aria triunghiului echilateral, pătratului și hexagonului regulat înscrise într-un cerc, estimarea înălțimii și a distanțelor, probleme rezolvate pas cu pas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/matematica-7/rezolvarea-triunghiului.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/matematica-7/rezolvarea-triunghiului.html">
+<meta property="og:title" content="Rezolvarea triunghiului dreptunghic. Poligoane regulate. Aproximarea distanțelor – Matematică clasa a VII-a, lecție interactivă">
+<meta property="og:description" content="Rezolvarea triunghiului dreptunghic pentru clasa a VII-a: metode când se cunosc două laturi sau o latură și un unghi, latura, apotema, perimetrul și aria triunghiului echilateral, pătratului și hexagonului regulat înscrise într-un cerc, estimarea înălțimii și a distanțelor, probleme rezolvate pas cu pas.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="rezolvarea-triunghiului">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#rezolvare">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 7 · Lecția 5 din 5</p>
+<h1>Cum afli înălțimea unei clădiri pe care nu o poți atinge?</h1>
+<p>Aduni tot ce ai învățat: <strong>rezolvi un triunghi dreptunghic</strong> (afli toate laturile și unghiurile), calculezi <strong>latura, apotema, perimetrul și aria</strong> pentru triunghiul echilateral, pătrat și hexagon regulat și estimezi <strong>distanțe și înălțimi</strong> pe care nu le poți măsura direct.</p>
+<div class="meta"><span>cam 45 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="group" aria-label="Un observator privește vârful unei clădiri din două poziții, sub unghiuri de 30° și 60°">
+<path d="M20 320 H380" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<path d="M290 320 V181" stroke="#ffd166" stroke-width="14" stroke-linecap="round"/>
+<path d="M50 320 L290 181.4" stroke="#fff" stroke-width="3" stroke-dasharray="9 7"/>
+<path d="M210 320 L290 181.4" stroke="#fff" stroke-width="3" stroke-dasharray="9 7"/>
+<g fill="#fff"><circle cx="50" cy="320" r="7"/><circle cx="210" cy="320" r="7"/><circle cx="290" cy="181.4" r="8" fill="#ffd166"/></g>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24"><text x="86" y="308" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="30°" data-dd="Unghiul sub care observatorul vede vârful clădirii din punctul cel mai îndepărtat.">30°</text><text x="214" y="298" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="60°" data-dd="Unghiul sub care vede vârful din punctul mai apropiat, după ce a făcut câțiva pași spre clădire.">60°</text><text x="308" y="262" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="?" data-dd="Înălțimea clădirii pe care vrem s-o aflăm cu ajutorul tangentei.">?</text><text x="130" y="378" text-anchor="middle" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="112 m" data-dd="Distanța dintre cele două poziții ale observatorului, singura lungime măsurată direct.">112 m</text></g>
+<path d="M50 342 H210" stroke="#fff" stroke-width="3"/>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#rezolvare">Rezolvare</a><a href="#notatii">Notații</a><a href="#poligoane">Poligoane</a><a href="#distante">Distanțe</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Un observator vede vârful unei clădiri sub 60°. Se retrage 112 m și îl vede sub 30°. Cât crezi că e înălțimea clădirii?</p>
+<div class="ghici" data-ok="a">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>aproximativ 97 m</span></button><button type="button" data-k="b"><span class="k">b</span><span>exact 112 m</span></button><button type="button" data-k="c"><span class="k">c</span><span>aproximativ 56 m</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>a)</strong> Din cele două unghiuri și distanța de 112 m, cu trigonometria afli înălțimea ≈ 96,9 m (și distanța de 56 m până la clădire). Vezi cum în laboratorul din lecție.</p>
+</details>
+</div>
+
+<h2 id="rezolvare">Rezolvarea triunghiului dreptunghic</h2>
+<p>A <strong>rezolva</strong> un triunghi înseamnă să afli <strong>lungimile celor trei laturi și măsurile celor trei unghiuri</strong>. La triunghiul dreptunghic îți ajung <strong>două date</strong> (în afară de unghiul drept): două laturi, sau o latură și un unghi ascuțit.</p>
+<div class="cards"><div><b>Cunosc două laturi</b>Pe a treia o afli cu <strong>Pitagora</strong>. Unghiurile ascuțite le afli dintr-o funcție trigonometrică (sin, cos sau tg), cu calculatorul sau cu tabelul.</div><div><b>Cunosc o latură și un unghi</b>Celălalt unghi ascuțit este <strong>complementul</strong> (90° − x). Laturile le afli din funcția trigonometrică în care apare latura cunoscută.</div></div>
+
+<div class="box"><h3>Ce nu ajunge</h3><p>Cele două unghiuri ascuțite nu ajung singure: ele dau doar <strong>forma</strong> triunghiului (triunghiuri asemenea), nu și mărimea lui. Ai nevoie și de <strong>cel puțin o latură</strong>.</p></div>
+
+<div class="mini" data-at="rezolvare"></div>
+
+
+<h2 id="notatii">Toate relațiile din triunghiul cu înălțime</h2>
+<p>În ΔABC (∢A = 90°) cu înălțimea AD pe ipotenuză, notezi: <strong>a = BC</strong>, <strong>b = AC</strong>, <strong>c = AB</strong>, <strong>h = AD</strong>, <strong>p = BD</strong>, <strong>q = CD</strong>. Poți rezolva triunghiul dacă știi:</p>
+<ul>
+<li><strong>oricare două</strong> dintre a, b, c, h, p, q;</li>
+<li><strong>una</strong> dintre ele și un unghi ascuțit (B sau C) sau o funcție trigonometrică a lui.</li>
+</ul>
+<p>Aici folosești laolaltă tot ce ai învățat în unitate: <strong>teorema înălțimii</strong> (h² = p · q), <strong>teorema catetei</strong> (c² = a · p, b² = a · q), <strong>Pitagora</strong> (a² = b² + c²) și <strong>trigonometria</strong> (sin B = b : a etc.).</p>
+<div class="mini" data-at="notatii"></div>
+
+
+<h2 id="poligoane">Poligoane regulate: latură, apotemă, arie</h2>
+<p>Un <strong>poligon regulat</strong> are laturile congruente și unghiurile congruente; poate fi înscris într-un cerc, al cărui centru este și <strong>centrul poligonului</strong>. <strong>Apotema</strong> este segmentul de la centru la mijlocul unei laturi (distanța de la centru la latură). Cu n laturi: unghiul poligonului este <strong>(n − 2) · 180° : n</strong>, perimetrul <strong>P = n · l</strong>, aria <strong>A = ½ · n · l · a</strong>.</p>
+<p>Pentru poligoanele înscrise într-un cerc de rază <strong>R</strong>:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>latura l</th>
+<th>apotema a</th>
+<th>perimetrul P</th>
+<th>aria A</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Triunghi echilateral</strong></td>
+<td>R√3</td>
+<td>R : 2</td>
+<td>3R√3</td>
+<td>3R²√3 : 4</td>
+</tr>
+<tr>
+<td><strong>Pătrat</strong></td>
+<td>R√2</td>
+<td>R√2 : 2</td>
+<td>4R√2</td>
+<td>2R²</td>
+</tr>
+<tr>
+<td><strong>Hexagon regulat</strong></td>
+<td>R</td>
+<td>R√3 : 2</td>
+<td>6R</td>
+<td>3R²√3 : 2</td>
+</tr>
+</tbody>
+</table>
+<p><strong>De unde vin?</strong> Unești centrul cu două vârfuri vecine: unghiul la centru este 120° (triunghi), 90° (pătrat) sau 60° (hexagon). Apotema împarte triunghiul isoscel format în două triunghiuri dreptunghice, iar sinusul și cosinusul jumătății unghiului la centru (60°, 45° sau 30°) dau latura și apotema. La hexagon, triunghiurile din centru sunt <strong>echilaterale</strong>, deci l = R.</p>
+<p>Experimentează:</p>
+<div class="lab" id="lab-poligoane">
+<h3>Laborator: poligoane regulate înscrise</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 270" role="img" aria-label="Un triunghi echilateral, un pătrat sau un hexagon regulat înscris într-un cerc de rază R, cu apotema și latura marcate; valorile se calculează pentru raza aleasă" style="max-width:560px;margin:0 auto;touch-action:none"></svg>
+<div class="ns tabs" style="justify-content:center"><button data-n="3" aria-pressed="false">Triunghi echilateral</button><button data-n="4" aria-pressed="false">Pătrat</button><button data-n="6" aria-pressed="true">Hexagon regulat</button></div>
+<div class="sl" style="display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;max-width:480px;margin:8px auto"><label for="pg-r"><b>Raza R</b></label><input type="range" id="pg-r" min="1" max="12" step="1" value="6" aria-label="Raza R"><b class="tv" style="min-width:5ch">6 cm</b></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Alege poligonul și mută cursorul pentru R. În Provocare, răspunsurile se scriu cu radicali, ca la test.</p>
+</div>
+<script>
+{
+
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const rad = d => d * Math.PI / 180;
+const dot = (p, c = 'currentColor', rr = 6) => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr}" fill="${c}"/>`;
+const line = (P, Q, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" ${o}/>`;
+const NM = 'font-size="18" font-weight="700" fill="currentColor"';
+function svgPos(svg, e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+function dragger(svg, getPts, onMove) {
+  let act = -1;
+  svg.addEventListener('pointerdown', e => { const q = svgPos(svg, e); let best = -1, bd = 34; getPts().forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; onMove(act, svgPos(svg, e)); });
+  const up = () => { act = -1; };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { ans = String(ans); const o = shuffle([ans, ...wrong.map(String).filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const pick = a => a[R(a.length)];
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const fr = (a, b) => { const g = gcd(a, b); return `${a / g}/${b / g}`; };
+const sq = (P, a, b, s = 14) => {
+  const u = [a[0] - P[0], a[1] - P[1]], v = [b[0] - P[0], b[1] - P[1]], lu = Math.hypot(...u), lv = Math.hypot(...v);
+  const p1 = [P[0] + u[0] / lu * s, P[1] + u[1] / lu * s], p2 = [P[0] + v[0] / lv * s, P[1] + v[1] / lv * s], p3 = [p1[0] + v[0] / lv * s, p1[1] + v[1] / lv * s];
+  return `<path d="M${p1[0]} ${p1[1]} L${p3[0]} ${p3[1]} L${p2[0]} ${p2[1]}" fill="none" stroke="#c1121f" stroke-width="2"/>`;
+};
+
+
+const lab = document.getElementById('lab-poligoane'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const sr = lab.querySelector('#pg-r'); let mode = 'ex', n = 6;
+const O = [200, 125], rp = 105;
+const bn = lab.querySelectorAll('[data-n]');
+bn.forEach(b => b.addEventListener('click', () => { n = +b.dataset.n; bn.forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); }));
+const q2 = Math.SQRT2, q3 = Math.sqrt(3);
+const F = { // formule în funcție de R: [l, a, P, A]
+  3: R_ => [R_ * q3, R_ / 2, 3 * R_ * q3, 3 * R_ * R_ * q3 / 4],
+  4: R_ => [R_ * q2, R_ * q2 / 2, 4 * R_ * q2, 2 * R_ * R_],
+  6: R_ => [R_, R_ * q3 / 2, 6 * R_, 3 * R_ * R_ * q3 / 2],
+};
+const FT = {
+  3: ['R√3', 'R : 2', '3R√3', '3R²√3 : 4'],
+  4: ['R√2', 'R√2 : 2', '4R√2', '2R²'],
+  6: ['R', 'R√3 : 2', '6R', '3R²√3 : 2'],
+};
+const NM_ = {3: 'triunghiul echilateral', 4: 'pătratul', 6: 'hexagonul regulat'};
+function polig(n, R_) {
+  const V = [...Array(n)].map((_, i) => [O[0] + rp * Math.cos(rad(90 + 360 * i / n)), O[1] - rp * Math.sin(rad(90 + 360 * i / n))]);
+  const M = [(V[0][0] + V[1][0]) / 2, (V[0][1] + V[1][1]) / 2];
+  let g = `<circle cx="${O[0]}" cy="${O[1]}" r="${rp}" fill="rgba(15,110,120,.06)" stroke="#0f6e78" stroke-width="2" stroke-dasharray="6 5"/>`;
+  g += `<polygon points="${V.map(p => p.join(',')).join(' ')}" fill="#0f6e78" fill-opacity=".14" stroke="#0f6e78" stroke-width="4" stroke-linejoin="round"/>`;
+  g += line(O, V[0], 'stroke="#c1121f" stroke-width="3"') + line(O, V[1], 'stroke="#c1121f" stroke-width="3"') + line(O, M, 'stroke="#d4730a" stroke-width="3.5"') + sq(M, O, V[0], 12);
+  g += dot(O, 'currentColor', 5) + T(O[0] - 6, O[1] + 24, 'O', NM) + dot(M, '#d4730a', 5);
+  const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
+  const m0 = mid(O, V[0]), m1 = mid(O, V[1]);
+  g += T(m0[0] - 8, m0[1] - 4, 'R', NM + ' text-anchor="end" fill="#c1121f"') + T(m1[0] + 8, m1[1] + 6, 'R', NM + ' fill="#c1121f"');
+  g += T(M[0] + 6, M[1] + 22 + (n === 3 ? 4 : 0), 'a', NM + ' fill="#d4730a"') + T(M[0], M[1] - 12, 'l', NM + ' text-anchor="middle"');
+  svg.innerHTML = g;
+}
+function draw() {
+  if (mode !== 'ex') return;
+  const Rv = +sr.value; lab.querySelector('#pg-r ~ .tv').textContent = Rv + ' cm';
+  polig(n, Rv);
+  const v = F[n](Rv), t = FT[n];
+  out.innerHTML = `<b>${NM_[n]}</b> înscris într-un cerc cu R = ${Rv} cm<br>latura l = ${t[0]} ≈ <b>${f2(v[0])}</b> cm · apotema a = ${t[1]} ≈ <b>${f2(v[1])}</b> cm<br>perimetrul P = ${t[2]} ≈ <b>${f2(v[2])}</b> cm · aria A = ${t[3]} ≈ <b>${f2(v[3])}</b> cm²`;
+}
+sr.addEventListener('input', draw);
+const COEF = { // [c, rad] pentru R par = 2k
+  3: [Rv => [Rv, 3], Rv => [Rv / 2, 1], Rv => [3 * Rv, 3], Rv => [3 * Rv * Rv / 4, 3]],
+  4: [Rv => [Rv, 2], Rv => [Rv / 2, 2], Rv => [4 * Rv, 2], Rv => [2 * Rv * Rv, 1]],
+  6: [Rv => [Rv, 1], Rv => [Rv / 2, 3], Rv => [6 * Rv, 1], Rv => [3 * Rv * Rv / 2, 3]],
+};
+const ex = (c, r_) => (c === 1 && r_ !== 1 ? '' : c) + (r_ === 1 ? '' : '√' + r_);
+const QN = ['latura', 'apotema', 'perimetrul', 'aria'], UN = ['cm', 'cm', 'cm', 'cm²'];
+function gen(i) {
+  const nn = pick([3, 4, 6]), qi = R(4), Rv = pick([2, 4, 6, 8, 10, 12]);
+  const [c, r_] = COEF[nn][qi](Rv), ans = ex(c, r_) + ' ' + UN[qi];
+  const wrong = [3, 4, 6].filter(x => x !== nn).map(x => { const [c2, r2] = COEF[x][qi](Rv); return ex(c2, r2) + ' ' + UN[qi]; });
+  wrong.push(ex(...COEF[nn][(qi + 1) % 4](Rv)) + ' ' + UN[qi]);
+  const o = opts(ans, wrong);
+  return {nn, Rv, q: `${NM_[nn][0].toUpperCase() + NM_[nn].slice(1)} este înscris într-un cerc cu raza de ${Rv} cm. Cât este ${QN[qi]}?`, ...o, e: `${QN[qi][0].toUpperCase() + QN[qi].slice(1)}: ${FT[nn][qi]} cu R = ${Rv}: ${ans}.`};
+}
+modes(lab, m => { mode = m; lab.querySelector('.sl').style.display = m === 'ex' ? '' : 'none'; lab.querySelector('.ns').style.display = m === 'ex' ? '' : 'none'; if (m === 'ex') draw(); else quizRunner(out, gen, it => polig(it.nn, it.Rv)); });
+draw();
+
+}
+</script>
+
+
+<div class="box"><h3>Înălțimea triunghiului echilateral</h3><p>Pentru triunghiul echilateral de latură l, înălțimea este <strong>l√3 : 2</strong>, adică <strong>3R : 2</strong> în funcție de raza cercului circumscris. Apotema (R : 2) este a treia parte din înălțime.</p></div>
+
+<div class="mini" data-at="poligoane"></div>
+
+
+<h2 id="distante">Aproximarea distanțelor în practică</h2>
+<p>Pitagora și trigonometria te ajută să estimezi lungimi pe care nu le poți măsura direct: înălțimea unei clădiri, distanța până la un punct inaccesibil, lungimea unui cablu sau a unui gard. Înainte să cumperi materiale, calculezi.</p>
+<div class="box rez"><h3>Exemplu rezolvat: cablul prin podea</h3><p>Podeaua unei camere este un dreptunghi cu dimensiunile proporționale cu 3 și 4, iar aria ei este 48 m². Un cablu de 9 m ajunge pe diagonală?</p><ol class="rez-pasi"><li>Dimensiunile sunt 3x și 4x, iar 3x · 4x = 48 ⇒ x² = 4 ⇒ x = 2: <strong>6 m și 8 m</strong>.</li><li>Diagonala: d² = 36 + 64 = 100, deci <strong>d = 10 m</strong>.</li><li>9 m &lt; 10 m, deci <strong>cablul de 9 m nu ajunge</strong>.</li></ol></div>
+<p><strong>Înălțimea unei clădiri inaccesibile.</strong> Observatorul vede vârful A al clădirii din C sub unghiul x, apoi din D (mai departe, cu CD cunoscut) sub unghiul y. Cu B piciorul clădirii:</p>
+<ol class="chain"><li>În ΔABC: AB = BC · tg x, deci BC = AB : tg x.</li><li>În ΔABD: AB = BD · tg y, cu BD = BC + CD.</li><li>Egalezi: AB : tg x + CD = AB : tg y, de unde <strong>AB = CD : (ctg y − ctg x)</strong>.</li><li>La rezultat adaugi înălțimea observatorului (aici 1,65 m).</li></ol>
+<p>În exemplul din manual, x = 60°, y = 30°, CD = 112 m dau BC = 56 m și AB ≈ 96,9 m, deci clădirea are ≈ 98,5 m. Încearcă și tu:</p>
+<div class="lab" id="lab-inacc">
+<h3>Laborator: înălțimea unei clădiri inaccesibile</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 280" role="img" aria-label="O clădire și un observator care o privește din două puncte, C și D, sub unghiurile x și y; se calculează înălțimea clădirii" style="max-width:560px;margin:0 auto;touch-action:none"></svg>
+<div class="ns tabs" style="justify-content:center"><button data-p="60,30" aria-pressed="true">x = 60°, y = 30°</button><button data-p="45,30" aria-pressed="false">x = 45°, y = 30°</button></div>
+<div class="sl" style="display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;max-width:480px;margin:8px auto"><label for="in-d"><b>Distanța CD</b></label><input type="range" id="in-d" min="20" max="200" step="4" value="112" aria-label="Distanța CD"><b class="tv" style="min-width:5ch">112 m</b></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Alege perechea de unghiuri și mută cursorul pentru CD. Desenul e la scară; observatorul are 1,65 m (desenat mai înalt).</p>
+</div>
+<script>
+{
+
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const rad = d => d * Math.PI / 180;
+const dot = (p, c = 'currentColor', rr = 6) => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr}" fill="${c}"/>`;
+const line = (P, Q, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" ${o}/>`;
+const NM = 'font-size="18" font-weight="700" fill="currentColor"';
+function svgPos(svg, e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+function dragger(svg, getPts, onMove) {
+  let act = -1;
+  svg.addEventListener('pointerdown', e => { const q = svgPos(svg, e); let best = -1, bd = 34; getPts().forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; onMove(act, svgPos(svg, e)); });
+  const up = () => { act = -1; };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { ans = String(ans); const o = shuffle([ans, ...wrong.map(String).filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const pick = a => a[R(a.length)];
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const fr = (a, b) => { const g = gcd(a, b); return `${a / g}/${b / g}`; };
+const sq = (P, a, b, s = 14) => {
+  const u = [a[0] - P[0], a[1] - P[1]], v = [b[0] - P[0], b[1] - P[1]], lu = Math.hypot(...u), lv = Math.hypot(...v);
+  const p1 = [P[0] + u[0] / lu * s, P[1] + u[1] / lu * s], p2 = [P[0] + v[0] / lv * s, P[1] + v[1] / lv * s], p3 = [p1[0] + v[0] / lv * s, p1[1] + v[1] / lv * s];
+  return `<path d="M${p1[0]} ${p1[1]} L${p3[0]} ${p3[1]} L${p2[0]} ${p2[1]}" fill="none" stroke="#c1121f" stroke-width="2"/>`;
+};
+
+
+const lab = document.getElementById('lab-inacc'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const sd = lab.querySelector('#in-d'); let pair = [60, 30], mode = 'ex';
+const bp = lab.querySelectorAll('[data-p]');
+bp.forEach(b => b.addEventListener('click', () => { pair = b.dataset.p.split(',').map(Number); bp.forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); }));
+const ct = d => 1 / Math.tan(rad(d));
+function calc(cd, x, y) { const h = cd / (ct(y) - ct(x)), bc = h * ct(x); return {h, bc, bd: bc + cd}; }
+function fig(cd, x, y) {
+  const c = calc(cd, x, y), s = Math.min(300 / c.bd, 150 / c.h), gy = 210, x0 = 30;
+  const D = [x0, gy], Cc = [x0 + cd * s, gy], Bq = [x0 + c.bd * s, gy], A = [Bq[0], gy - c.h * s];
+  let g = line([10, gy], [390, gy], 'stroke="currentColor" stroke-width="3"');
+  g += `<rect x="${Bq[0]}" y="${A[1]}" width="${Math.min(60, 395 - Bq[0])}" height="${c.h * s}" fill="#7a4410" fill-opacity=".25" stroke="#7a4410" stroke-width="3"/>`;
+  g += line(D, A, 'stroke="#d4730a" stroke-width="2.5" stroke-dasharray="7 5"') + line(Cc, A, 'stroke="#0f6e78" stroke-width="2.5" stroke-dasharray="7 5"');
+  g += dot(D, '#d4730a', 7) + dot(Cc, '#0f6e78', 7) + dot(A, '#c1121f', 7);
+  g += line(D, [D[0], gy - 26], 'stroke="#d4730a" stroke-width="4"') + line(Cc, [Cc[0], gy - 26], 'stroke="#0f6e78" stroke-width="4"');
+  g += T(D[0], gy + 26, 'D', NM + ' text-anchor="middle"') + T(Cc[0], gy + 26, 'C', NM + ' text-anchor="middle"') + T(Bq[0], gy + 26, 'B', NM + ' text-anchor="middle"') + T(A[0] - 8, A[1] - 8, 'A', NM + ' text-anchor="end" fill="#c1121f"');
+  g += T(200, 266, `y = ${y}° (din D) · x = ${x}° (din C)`, NM + ' text-anchor="middle"');
+  svg.innerHTML = g; return c;
+}
+function draw() {
+  if (mode !== 'ex') return;
+  const cd = +sd.value; lab.querySelector('#in-d ~ .tv').textContent = cd + ' m';
+  const c = fig(cd, pair[0], pair[1]);
+  out.innerHTML = `Din ctg x = BC : AB și ctg y = BD : AB, cu BD = BC + CD, rezultă AB = CD : (ctg y − ctg x).<br>AB ≈ <b>${f1(c.h)}</b> m · BC ≈ <b>${f1(c.bc)}</b> m (distanța de la C la clădire)<br>Cu înălțimea observatorului, 1,65 m: clădirea are ≈ <b>${f1(c.h + 1.65)}</b> m.`;
+}
+sd.addEventListener('input', draw);
+const SC = [[60, 30, 112, 56, 97], [45, 30, 50, 68, 68]]; // [x, y, CD, BC aprox, h aprox] (informativ)
+function gen(i) {
+  const t = i % 3;
+  if (t === 0) { const cd = pick([40, 60, 80, 100]), h = cd * Math.sqrt(3) / 2; const o = opts(`${cd / 2} m`, [`${cd} m`, `${2 * cd} m`, `${cd / 4} m`]); return {cd, x: 60, y: 30, q: `Observatorul vede vârful clădirii sub 60° din C și sub 30° din D, iar CD = ${cd} m. Cât este BC (în m)?`, ...o, e: `AB = BC · √3 și AB = BD : √3 = (BC + ${cd}) : √3. Din BC · √3 = (BC + ${cd}) : √3 ⇒ 3 · BC = BC + ${cd} ⇒ BC = ${cd / 2} m.`}; }
+  if (t === 1) { const cd = pick([40, 60, 80]); const bc = cd / 2, ab = bc * Math.sqrt(3); const o = opts('√3 · BC', ['BC : √3', 'BC · 2', 'BC + CD']); return {cd, x: 60, y: 30, q: `În triunghiul dreptunghic ABC (∢B = 90°, ∢ACB = 60°), cum afli înălțimea AB din BC?`, ...o, e: 'tg 60° = AB : BC și tg 60° = √3, deci AB = BC · √3.'}; }
+  const o = opts('AB = BC', ['AB = 2 · BC', 'AB = BC : 2', 'AB = BC · √3']); return {cd: 50, x: 45, y: 30, q: 'Dacă ∢ACB = 45° în triunghiul dreptunghic ABC (∢B = 90°), care este legătura dintre AB și BC?', ...o, e: 'tg 45° = 1, deci AB : BC = 1 și AB = BC.'};
+}
+modes(lab, m => { mode = m; lab.querySelector('.sl').style.display = m === 'ex' ? '' : 'none'; lab.querySelector('.ns').style.display = m === 'ex' ? '' : 'none'; if (m === 'ex') draw(); else quizRunner(out, gen, it => fig(it.cd, it.x, it.y)); });
+draw();
+
+}
+</script>
+
+
+<div class="mini" data-at="distante"></div>
+
+
+<h2 id="probleme">Probleme ca la test</h2>
+<div class="box rez"><h3>Exemplu rezolvat: rezolvă triunghiul</h3><p>Rezolvă triunghiul ABC, dreptunghic în A, cu AC = 9 cm și BC = 15 cm.</p><ol class="rez-pasi"><li>Cu Pitagora: AB² = 225 − 81 = 144, deci <strong>AB = 12 cm</strong>.</li><li>sin B = AC : BC = 9 : 15 = 0,6. În tabel, sin 37° ≈ 0,602, deci <strong>∢B ≈ 37°</strong>.</li><li>Cele două unghiuri ascuțite sunt complementare: <strong>∢C ≈ 90° − 37° = 53°</strong>.</li></ol></div>
+
+<div class="box randul" data-ok="72" data-tip="num"><h3>Rândul tău: pătratul înscris</h3><p>Un pătrat este înscris într-un cerc cu raza de <strong>6 cm</strong>. Cât este aria pătratului?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><span class="r-u">cm²</span><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Aria unui pătrat înscris într-un cerc de rază R este 2R².</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>A = 2 · 6² = 2 · 36 = <strong>72 cm²</strong> (diagonala 12 cm, latura 6√2, aria 72).</p><p><b>Răspuns: 72 cm²</b></p></details></div>
+
+<div class="box"><h3>Exemplu rezolvat: aria hexagonului</h3><p>Hexagonul regulat ABCDEF are latura de 4 cm. Află raza cercului circumscris, apotema și aria.</p>
+<p><strong>Rezolvare.</strong> La hexagonul regulat <strong>l = R</strong>, deci <strong>R = 4 cm</strong>. Apotema: a = R√3 : 2 = <strong>2√3 cm</strong>. Aria: A = 3R²√3 : 2 = 3 · 16 · √3 : 2 = <strong>24√3 cm²</strong> (sau: 6 triunghiuri echilaterale cu latura 4, fiecare de 4√3 cm²).</p></div>
+
+<div class="box"><h3>Sfaturi pentru test</h3><ul>
+<li>Pentru „rezolvă triunghiul”, scrie ce știi și ce ai de aflat și alege <strong>Pitagora</strong> (laturi), <strong>sin/cos/tg</strong> (laturi și unghiuri) sau <strong>suma 90°</strong> (unghiuri).</li>
+<li>La poligoane regulate, <strong>desenează</strong> triunghiul dreptunghic format din rază, apotemă și jumătate de latură.</li>
+<li>Dacă rezultatul trebuie comparat cu un număr (ex. 74 m), folosește aproximări: 1,73 &lt; √3 &lt; 1,74 și 3,14 &lt; π &lt; 3,15.</li>
+</ul></div>
+
+<div class="box ro" id="romania"><h3>Detunatele din Munții Apuseni</h3><p><strong>Detunatele</strong> (Detunata Goală și Detunata Flocoasă) sunt două vârfuri de aproximativ <strong>1 258 m</strong> din Munții Metaliferi, în județul <strong>Alba</strong>, formate din <strong>coloane de bazalt</strong>. Coloanele au secțiune hexagonală: exact poligonul regulat pe care îl poți descompune în șase triunghiuri echilaterale.</p></div>
+
+<div class="mini" data-at="probleme"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>A rezolva</strong> un triunghi dreptunghic = a afla cele 3 laturi și cele 2 unghiuri ascuțite; îți trebuie <strong>două date</strong>, dintre care cel puțin o latură.</li>
+<li>Două laturi: a treia cu <strong>Pitagora</strong>, unghiurile din <strong>sin, cos sau tg</strong>; o latură și un unghi: celălalt unghi = <strong>90° − x</strong>, laturile din funcția trigonometrică.</li>
+<li>Poligon regulat înscris, raza <strong>R</strong>: triunghi echilateral <strong>l = R√3</strong>, pătrat <strong>l = R√2</strong>, hexagon <strong>l = R</strong>.</li>
+<li>Apotema: <strong>R : 2</strong> (triunghi), <strong>R√2 : 2</strong> (pătrat), <strong>R√3 : 2</strong> (hexagon); aria: <strong>3R²√3 : 4</strong>, <strong>2R²</strong>, <strong>3R²√3 : 2</strong>.</li>
+<li>Înălțimea unei clădiri inaccesibile: <strong>AB = CD : (ctg y − ctg x)</strong>, la care adaugi înălțimea observatorului.</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> un triunghi dreptunghic = a afla cele 3 laturi și cele 2 unghiuri ascuțite; îți trebuie <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, dintre care cel puțin o latură.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>A rezolva</strong> un triunghi dreptunghic = a afla cele 3 laturi și cele 2 unghiuri ascuțite; îți trebuie <strong>două date</strong>, dintre care cel puțin o latură.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Două laturi: a treia cu <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, unghiurile din <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>; o latură și un unghi: celălalt unghi = <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, laturile din funcția trigonometrică.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Două laturi: a treia cu <strong>Pitagora</strong>, unghiurile din <strong>sin, cos sau tg</strong>; o latură și un unghi: celălalt unghi = <strong>90° − x</strong>, laturile din funcția trigonometrică.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Poligon regulat înscris, raza <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: triunghi echilateral <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, pătrat <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, hexagon <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Poligon regulat înscris, raza <strong>R</strong>: triunghi echilateral <strong>l = R√3</strong>, pătrat <strong>l = R√2</strong>, hexagon <strong>l = R</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Înălțimea unei clădiri inaccesibile: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, la care adaugi înălțimea observatorului.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Înălțimea unei clădiri inaccesibile: <strong>AB = CD : (ctg y − ctg x)</strong>, la care adaugi înălțimea observatorului.</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Cele două unghiuri ascuțite sunt suficiente ca să rezolv triunghiul.”</s> <strong>Ai nevoie și de <strong>o latură</strong>: unghiurile dau doar forma triunghiului.</strong></li>
+<li><s>„Apotema este jumătate din latură.”</s> <strong>Apotema este distanța de la centru la latură, nu jumătate din latură; pentru hexagon este R√3 : 2.</strong></li>
+<li><s>„Latura pătratului înscris este R.”</s> <strong>Latura pătratului înscris este <strong>R√2</strong> (R este latura hexagonului regulat).</strong></li>
+<li><s>„Pentru rezolvare folosesc doar unghiurile din tabel, fără Pitagora.”</s> <strong>Laturile se pot afla și cu Pitagora; tabelul/calculatorul îți dă doar unghiurile.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u7.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 7).</p>
+
+<a class="urm" href="triunghiul-dreptunghic.html"><small>Lecția următoare</small><b>Recapitulare: Relații metrice în triunghiul dreptunghic →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 7, Lecția 5 „Rezolvarea triunghiului dreptunghic. Calculul elementelor în poligoane regulate. Aproximarea în practică a distanțelor folosind relații metrice” (formulele pentru poligoane, proiectul clădirii inaccesibile).</li>
+<li><a href="https://en.wikipedia.org/wiki/Detunatele">Detunatele</a> (Wikipedia): coloane de bazalt hexagonale, vârfuri de ≈ 1 258 m în județul Alba.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>rezolvarea triunghiului</dt><dd>aflarea tuturor laturilor și unghiurilor triunghiului</dd>
+<dt>poligon regulat</dt><dd>poligon convex cu toate laturile și toate unghiurile congruente</dd>
+<dt>apotemă</dt><dd>distanța de la centrul poligonului regulat la o latură</dd>
+<dt>cerc circumscris</dt><dd>cercul care trece prin toate vârfurile poligonului</dd>
+<dt>unghi complementar</dt><dd>unghi care completează un alt unghi până la 90°</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="trigonometrie.html">Lecția anterioară: Noțiuni de trigonometrie</a> · <a href="triunghiul-dreptunghic.html">Recapitulare: Relații metrice în triunghiul dreptunghic</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>

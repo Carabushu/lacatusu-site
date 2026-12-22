@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teorema lui Pitagora – Matematică clasa a VII-a, lecție interactivă</title>
+<meta name="description" content="Teorema lui Pitagora pentru clasa a VII-a: pătratele de pe laturile triunghiului dreptunghic, demonstrația prin teorema catetei, diagonala pătratului, înălțimea triunghiului echilateral, reciproca, triplete pitagoreice, tipul triunghiului după laturi, probleme rezolvate pas cu pas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/matematica-7/pitagora.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/matematica-7/pitagora.html">
+<meta property="og:title" content="Teorema lui Pitagora – Matematică clasa a VII-a, lecție interactivă">
+<meta property="og:description" content="Teorema lui Pitagora pentru clasa a VII-a: pătratele de pe laturile triunghiului dreptunghic, demonstrația prin teorema catetei, diagonala pătratului, înălțimea triunghiului echilateral, reciproca, triplete pitagoreice, tipul triunghiului după laturi, probleme rezolvate pas cu pas.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="pitagora">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#patrate">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 7 · Lecția 3 din 5</p>
+<h1>Ce au în comun pătratele așezate pe laturile unui triunghi dreptunghic?</h1>
+<p>Afli cea mai cunoscută teoremă din geometrie, <strong>BC² = AB² + AC²</strong>, de ce este adevărată, cum calculezi cu ea diagonale, înălțimi și laturi și cum verifici cu <strong>reciproca</strong> dacă un triunghi este dreptunghic.</p>
+<div class="meta"><span>cam 40 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="group" aria-label="Un triunghi dreptunghic cu câte un pătrat construit pe fiecare latură; aria pătratului mare este suma ariilor celor două mici">
+<path d="M150 170 H216 V236 H150Z" fill="rgba(255,255,255,.28)" stroke="#fff" stroke-width="3"/>
+<path d="M62 82 H150 V170 H62Z" fill="rgba(255,209,102,.4)" stroke="#fff" stroke-width="3"/>
+<path d="M216 170 L150 82 L238 16 L304 104Z" fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="3"/>
+<path d="M150 170 L216 170 L150 82Z" fill="#fff" fill-opacity=".5" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="26" text-anchor="middle"><text x="183" y="212" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="9" data-dd="Aria pătratului de pe cateta de lungime 3: 3² = 9.">9</text><text x="106" y="134" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="16" data-dd="Aria pătratului de pe cateta de lungime 4: 4² = 16.">16</text><text x="227" y="102" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="25" data-dd="Aria pătratului de pe ipotenuză, de lungime 5: 5² = 25.">25</text></g>
+<text x="200" y="320" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="9 + 16 = 25" data-dd="Suma ariilor pătratelor de pe catete este egală cu aria pătratului de pe ipotenuză.">9 + 16 = 25</text>
+<text x="200" y="370" font-family="Literata,Georgia,serif" fill="#ffd166" font-weight="700" font-size="28" text-anchor="middle" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="BC² = AB² + AC²" data-dd="Teorema lui Pitagora: pătratul ipotenuzei este suma pătratelor catetelor.">BC² = AB² + AC²</text>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#patrate">Pătrate</a><a href="#demonstratie">Demonstrația</a><a href="#calcul">Calcul</a><a href="#reciproca">Reciproca</a><a href="#natura">Natura</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>O scară de 5 m e sprijinită de un perete, cu piciorul la 3 m de perete. La ce înălțime atinge scara peretele?</p>
+<div class="ghici" data-ok="b">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>2 m</span></button><button type="button" data-k="b"><span class="k">b</span><span>4 m</span></button><button type="button" data-k="c"><span class="k">c</span><span>8 m</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>b) 4 m.</strong> Scara, peretele și solul formează un triunghi dreptunghic cu ipotenuza 5 și o catetă 3. Cealaltă: 5² − 3² = 16, deci √16 = 4 m. Asta e teorema lui Pitagora, pe care o înveți acum.</p>
+</details>
+</div>
+
+<h2 id="patrate">Pătratele de pe laturi</h2>
+<p>Un robot așază piese: roșii într-un pătrat 5 × 5, albastre într-un pătrat 4 × 4, galbene într-un 3 × 3. Cele trei pătrate delimitează un triunghi dreptunghic, iar aria celui roșu (25) este exact suma celorlalte două (16 + 9). Nu e o coincidență.</p>
+<div class="box"><h3>Teorema lui Pitagora</h3><p>Într-un triunghi dreptunghic, <strong>suma pătratelor lungimilor catetelor</strong> este egală cu <strong>pătratul lungimii ipotenuzei</strong>.</p>
+<p>În ΔABC, ∢A = 90°: <strong>BC² = AB² + AC²</strong>.</p></div>
+<p>Vezi pașii:</p>
+<div class="lab pasi" id="anim-pit">
+<h3>Animație: pătratele de pe laturile unui triunghi dreptunghic</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Un triunghi dreptunghic cu catetele 3 și 4 și pătrate construite pe cele trei laturi, cu ariile 9, 16 și 25">
+<g id="anim-pit-g" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('anim-pit-g'), u = Pasi.unelte(g);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0], y1: A[1], x2: B[0], y2: B[1], stroke: 'currentColor', 'stroke-width': 3, 'stroke-linecap': 'round'}, at));
+const nm = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: P[0] + dx, y: P[1] + dy, 'text-anchor': 'middle', 'font-size': 20, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 18, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.join(',')).join(' ')}, at));
+
+const u0 = 22, A = [150, 170], B = [216, 170], C = [150, 82];
+const n = [88, -66];
+const Pq = (P, Q, R_, S_, at) => poli([P, Q, R_, S_], at);
+const grid = (P, v1, v2, n1, n2, p) => { for (let i = 1; i < n1; i++) seg([P[0] + v1[0] * i, P[1] + v1[1] * i], [P[0] + v1[0] * i + v2[0] * n2, P[1] + v1[1] * i + v2[1] * n2], {stroke: '#fff', 'stroke-width': 1, 'data-p': p}); for (let j = 1; j < n2; j++) seg([P[0] + v2[0] * j, P[1] + v2[1] * j], [P[0] + v2[0] * j + v1[0] * n1, P[1] + v2[1] * j + v1[1] * n1], {stroke: '#fff', 'stroke-width': 1, 'data-p': p}); };
+// pătrat pe AB (jos): 3 × 3
+Pq(A, B, [216, 236], [150, 236], {fill: '#0b4f8a', 'fill-opacity': .55, 'data-p': 'q1'}); grid(A, [22, 0], [0, 22], 3, 3, 'q1');
+// pătrat pe AC (stânga): 4 × 4
+Pq(A, C, [62, 82], [62, 170], {fill: '#d4730a', 'fill-opacity': .55, 'data-p': 'q2'}); grid([62, 82], [22, 0], [0, 22], 4, 4, 'q2');
+// pătrat pe BC: 5 × 5 (rotit)
+Pq(B, C, [C[0] + n[0], C[1] + n[1]], [B[0] + n[0], B[1] + n[1]], {fill: '#2a9d4a', 'fill-opacity': .5, 'data-p': 'q3'}); grid(B, [-13.2, -17.6], [17.6, -13.2], 5, 5, 'q3');
+poli([A, B, C], {fill: 'currentColor', 'fill-opacity': .12, stroke: 'currentColor', 'stroke-width': 3.5, 'stroke-linejoin': 'round'});
+u.drept(A, B, C, {});
+nm(A, 'A', 14, -8); nm(B, 'B', 14, 22); nm(C, 'C', -14, -4);
+txt(174, 212, '9', {'data-p': 'a1', 'font-weight': 700, fill: '#fff', 'font-size': 22}); txt(98, 134, '16', {'data-p': 'a2', 'font-weight': 700, fill: '#fff', 'font-size': 22});
+txt(220, 98, '25', {'data-p': 'a3', 'font-weight': 700, fill: '#fff', 'font-size': 22});
+txt(240, 215, '9 + 16 = 25', {'data-p': 'f1', 'font-weight': 700});
+txt(240, 242, 'AB² + AC² = BC²', {'data-p': 'f2', 'font-weight': 700, fill: 'var(--acc)'});
+Pasi.porneste(document.getElementById('anim-pit'), {
+  start: {q1: {o: 0}, q2: {o: 0}, q3: {o: 0}, a1: {o: 0}, a2: {o: 0}, a3: {o: 0}, f1: {o: 0}, f2: {o: 0}},
+  pasi: [
+    {titlu: 'Un triunghi dreptunghic', text: 'Triunghiul ABC are unghiul drept în A și catetele AB = 3 și AC = 4 (unități). Construim câte un pătrat pe fiecare latură.'},
+    {titlu: 'Pătratul pe AB', text: 'Pătratul construit pe cateta AB are latura 3, deci aria <b>3² = 9</b> pătrățele.', fa: {q1: {o: 1}, a1: {o: 1, d: 300}}},
+    {titlu: 'Pătratul pe AC', text: 'Pătratul construit pe cateta AC are latura 4, deci aria <b>4² = 16</b> pătrățele.', fa: {q2: {o: 1}, a2: {o: 1, d: 300}}},
+    {titlu: 'Pătratul pe ipotenuză', text: 'Ipotenuza BC are 5 unități (3² + 4² = 25 = 5²), iar pătratul de pe ea are aria <b>25</b>. Exact cât 9 + 16!', fa: {q3: {o: 1}, a3: {o: 1, d: 300}, f1: {o: 1, d: 600}}},
+    {titlu: 'Teorema lui Pitagora', text: 'Suma ariilor pătratelor de pe catete este egală cu aria pătratului de pe ipotenuză: <b>AB² + AC² = BC²</b>. Merge pentru orice triunghi dreptunghic, nu doar pentru 3-4-5.', fa: {f2: {o: 1}}},
+  ]
+});
+
+}
+</script>
+
+
+<div class="mini" data-at="patrate"></div>
+
+
+<h2 id="demonstratie">De ce este adevărată?</h2>
+<p>O demonstrație scurtă folosește <strong>teorema catetei</strong> din lecția trecută. Duci înălțimea <strong>AH ⊥ BC</strong>, H ∈ BC. Atunci:</p>
+<ol class="chain"><li>AB² = BH · BC (teorema catetei);</li><li>AC² = CH · BC (teorema catetei);</li><li>adunând: AB² + AC² = BC · (BH + CH);</li><li>dar BH + CH = BC, deci <strong>AB² + AC² = BC²</strong>.</li></ol>
+<p>Și suprafețele spun același lucru: pătratul de pe AB are aceeași arie cu dreptunghiul BHPN, iar cel de pe AC cu dreptunghiul CHPM, iar cele două dreptunghiuri formează împreună pătratul de pe ipotenuză.</p>
+<div class="mini" data-at="demonstratie"></div>
+
+
+<h2 id="calcul">Cum calculezi cu teorema</h2>
+<p>Dacă știi două laturi ale unui triunghi dreptunghic, o afli pe a treia:</p>
+<div class="cards"><div><b>Ipotenuza</b>BC = √(AB² + AC²). Exemplu: catetele 5 și 12 ⇒ BC = √169 = 13.</div><div><b>O catetă</b>AB = √(BC² − AC²). Exemplu: BC = 17, DE = 8 ⇒ √(289 − 64) = 15.</div></div>
+<p>Câteva rezultate care apar mereu și merită ținute minte:</p>
+<div class="cards"><div><b>Triunghi dreptunghic isoscel</b>Cu catetele a, ipotenuza este <strong>a√2</strong>.</div><div><b>Diagonala pătratului</b>Pătratul cu latura l are diagonala <strong>l√2</strong>.</div><div><b>Înălțimea triunghiului echilateral</b>Cu latura l, înălțimea este <strong>l√3 : 2</strong>.</div><div><b>Dreptunghi</b>Cu laturile a și b, diagonala este √(a² + b²).</div><div><b>Romb</b>Diagonalele sunt perpendiculare și se înjumătățesc: latura = √(d₁²/4 + d₂²/4).</div><div><b>Triunghi isoscel</b>Înălțimea pe bază este și mediană: formează triunghiuri dreptunghice cu jumătate din bază.</div></div>
+
+<div class="mini" data-at="calcul"></div>
+
+
+<h2 id="reciproca">Reciproca și tripletele pitagoreice</h2>
+<div class="box"><h3>Reciproca teoremei lui Pitagora</h3><p>Dacă într-un triunghi <strong>suma pătratelor a două laturi este egală cu pătratul celei de a treia</strong>, atunci triunghiul este <strong>dreptunghic</strong> (unghiul drept este opus laturii celei mai mari).</p></div>
+<p>Trei numere naturale nenule (a, b, c) cu <strong>a² + b² = c²</strong> formează un <strong>triplet pitagoreic</strong>. Cele mai cunoscute: <strong>(3, 4, 5)</strong>, <strong>(5, 12, 13)</strong>, <strong>(8, 15, 17)</strong>, <strong>(7, 24, 25)</strong>, <strong>(20, 21, 29)</strong>. Dacă înmulțești un triplet cu același număr, obții alt triplet: (6, 8, 10), (9, 12, 15).</p>
+<p>Verifică-ți intuiția cu cursoarele:</p>
+<div class="lab" id="lab-triplet">
+<h3>Laborator: ce fel de triunghi este?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 270" role="img" aria-label="Un triunghi cu trei laturi alese cu cursoare; se compară suma pătratelor celor două laturi mici cu pătratul laturii mari" style="max-width:560px;margin:0 auto;touch-action:none"></svg>
+<div class="sl" style="display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;max-width:460px;margin:8px auto"><label for="tr-a"><b>a</b></label><input type="range" id="tr-a" min="1" max="20" value="3" aria-label="Lungimea laturii a"><b class="tv" style="min-width:2ch">3</b><label for="tr-b"><b>b</b></label><input type="range" id="tr-b" min="1" max="20" value="4" aria-label="Lungimea laturii b"><b class="tv" style="min-width:2ch">4</b><label for="tr-c"><b>c</b></label><input type="range" id="tr-c" min="1" max="20" value="5" aria-label="Lungimea laturii c"><b class="tv" style="min-width:2ch">5</b></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Mută cursoarele pentru a, b și c (în cm). Verde = dreptunghic, albastru = ascuțitunghic, portocaliu = obtuzunghic.</p>
+</div>
+<script>
+{
+
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const rad = d => d * Math.PI / 180;
+const dot = (p, c = 'currentColor', rr = 6) => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr}" fill="${c}"/>`;
+const line = (P, Q, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" ${o}/>`;
+const NM = 'font-size="18" font-weight="700" fill="currentColor"';
+function svgPos(svg, e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+function dragger(svg, getPts, onMove) {
+  let act = -1;
+  svg.addEventListener('pointerdown', e => { const q = svgPos(svg, e); let best = -1, bd = 34; getPts().forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; onMove(act, svgPos(svg, e)); });
+  const up = () => { act = -1; };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { ans = String(ans); const o = shuffle([ans, ...wrong.map(String).filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const pick = a => a[R(a.length)];
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const fr = (a, b) => { const g = gcd(a, b); return `${a / g}/${b / g}`; };
+const sq = (P, a, b, s = 14) => {
+  const u = [a[0] - P[0], a[1] - P[1]], v = [b[0] - P[0], b[1] - P[1]], lu = Math.hypot(...u), lv = Math.hypot(...v);
+  const p1 = [P[0] + u[0] / lu * s, P[1] + u[1] / lu * s], p2 = [P[0] + v[0] / lv * s, P[1] + v[1] / lv * s], p3 = [p1[0] + v[0] / lv * s, p1[1] + v[1] / lv * s];
+  return `<path d="M${p1[0]} ${p1[1]} L${p3[0]} ${p3[1]} L${p2[0]} ${p2[1]}" fill="none" stroke="#c1121f" stroke-width="2"/>`;
+};
+
+
+const lab = document.getElementById('lab-triplet'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const sl = ['a', 'b', 'c'].map(n => lab.querySelector('#tr-' + n));
+let mode = 'ex';
+function cls(a, b, c) {
+  const s = [a, b, c].sort((x, y) => x - y);
+  if (s[0] + s[1] <= s[2]) return 'nu';
+  const d = s[0] * s[0] + s[1] * s[1] - s[2] * s[2];
+  return d === 0 ? 'dr' : d > 0 ? 'as' : 'ob';
+}
+const NUME = {nu: 'nu există un astfel de triunghi', dr: 'dreptunghic', as: 'ascuțitunghic', ob: 'obtuzunghic'};
+function tri(a, b, c, show) { // a = BC, b = CA, c = AB; triunghiul se desenează dacă există
+  if (cls(a, b, c) === 'nu') { svg.innerHTML = T(200, 120, 'Cu aceste lungimi, laturile nu se închid', NM + ' text-anchor="middle"') + T(200, 150, '(suma celor mai mici două ≤ cea mai mare)', 'font-size="16" text-anchor="middle" fill="currentColor"'); return; }
+  const cosA = (b * b + c * c - a * a) / (2 * b * c), sinA = Math.sqrt(1 - cosA * cosA);
+  let P = [[0, 0], [c, 0], [b * cosA, -b * sinA]];
+  const xs = P.map(p => p[0]), ys = P.map(p => p[1]), w = Math.max(...xs) - Math.min(...xs), h = Math.max(...ys) - Math.min(...ys);
+  const s = Math.min(300 / w, 150 / h), ox = 200 - s * (Math.min(...xs) + w / 2), oy = 140 - s * (Math.min(...ys) + h / 2);
+  P = P.map(p => [ox + s * p[0], oy + s * p[1]]);
+  const col = {dr: '#2a9d4a', as: '#0f6e78', ob: '#d4730a'}[cls(a, b, c)];
+  let g = `<polygon points="${P.map(p => p.join(',')).join(' ')}" fill="${col}" fill-opacity=".15" stroke="${col}" stroke-width="4" stroke-linejoin="round"/>`;
+  const lbl = (p, q, t, off) => { const m = [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2], cx = (P[0][0] + P[1][0] + P[2][0]) / 3, cy = (P[0][1] + P[1][1] + P[2][1]) / 3, v = [m[0] - cx, m[1] - cy], l = Math.hypot(...v) || 1; return T(m[0] + v[0] / l * off, m[1] + v[1] / l * off + 6, t, NM + ' text-anchor="middle"'); };
+  g += lbl(P[1], P[2], 'a = ' + a, 24) + lbl(P[2], P[0], 'b = ' + b, 24) + lbl(P[0], P[1], 'c = ' + c, 22);
+  if (cls(a, b, c) === 'dr') { const s3 = [a, b, c], mx = s3.indexOf(Math.max(...s3)), V = [P[2], P[0], P[1]][mx]; /* vârful opus laturii maxime: a→P0, b→P1, c→P2 */ const idx = [0, 1, 2][mx]; const Vp = P[idx], O1 = P[(idx + 1) % 3], O2 = P[(idx + 2) % 3]; g += sq(Vp, O1, O2, 16); }
+  svg.innerHTML = g;
+}
+function draw() {
+  if (mode !== 'ex') return;
+  const [a, b, c] = sl.map(s => +s.value);
+  lab.querySelectorAll('.tv').forEach((e, i) => e.textContent = [a, b, c][i]);
+  tri(a, b, c);
+  const s = [a, b, c].sort((x, y) => x - y), cl = cls(a, b, c);
+  let msg = `Cele mai mici două laturi: ${s[0]}² + ${s[1]}² = <b>${s[0] ** 2 + s[1] ** 2}</b> · cea mai mare: ${s[2]}² = <b>${s[2] ** 2}</b><br>`;
+  if (cl === 'nu') msg += NO('Nu există triunghi.');
+  else if (cl === 'dr') msg += OK(`Sumele sunt egale: triunghiul este <b>dreptunghic</b> (reciproca teoremei lui Pitagora).${s.every(Number.isInteger) ? ` (${s.join(', ')}) este un <b>triplet pitagoreic</b>.` : ''}`);
+  else msg += cl === 'as' ? 'Suma e <b>mai mare</b> decât pătratul celei mai mari laturi: triunghi <b>ascuțitunghic</b>.' : 'Suma e <b>mai mică</b> decât pătratul celei mai mari laturi: triunghi <b>obtuzunghic</b>.';
+  out.innerHTML = msg;
+}
+sl.forEach(s => s.addEventListener('input', draw));
+const L = [[3,4,5],[5,12,13],[6,7,8],[4,5,6],[2,3,4],[5,6,10],[1,2,5],[8,15,17],[9,10,12],[6,8,11],[7,24,25],[9,12,15],[4,5,8],[10,11,12]];
+function gen(i) {
+  const t = shuffle(pick(L).slice()), [a, b, c] = t, cl = cls(a, b, c), sg = [a, b, c].sort((x, y) => x - y);
+  const exp = cl === 'nu' ? `${sg[0]} + ${sg[1]} ≤ ${sg[2]}: laturile nu pot forma un triunghi.` : `${sg[0]}² + ${sg[1]}² = ${sg[0] ** 2 + sg[1] ** 2}, iar ${sg[2]}² = ${sg[2] ** 2}: ${cl === 'dr' ? 'sunt egale, deci triunghiul e dreptunghic' : cl === 'as' ? 'suma e mai mare, deci triunghiul e ascuțitunghic' : 'suma e mai mică, deci triunghiul e obtuzunghic'}.`;
+  return {a, b, c, q: `Un triunghi are laturile de ${a} cm, ${b} cm și ${c} cm. Ce fel de triunghi este?`, o: ['dreptunghic', 'ascuțitunghic', 'obtuzunghic', 'nu există'], a: ['dr', 'as', 'ob', 'nu'].indexOf(cl), e: exp};
+}
+modes(lab, m => { mode = m; lab.querySelector('.sl').style.display = m === 'ex' ? '' : 'none'; if (m === 'ex') draw(); else quizRunner(out, gen, it => tri(it.a, it.b, it.c)); });
+draw();
+
+}
+</script>
+
+
+<div class="mini" data-at="reciproca"></div>
+
+
+<h2 id="natura">Ce fel de triunghi este? (Pitagora generalizată)</h2>
+<p>Comparând pătratul laturii celei mai mari cu suma pătratelor celorlalte două, afli și dacă triunghiul <strong>nu</strong> e dreptunghic. Fie <strong>c</strong> latura cea mai mare:</p>
+<div class="cards"><div><b>a² + b² = c²</b>Triunghiul este <strong>dreptunghic</strong>.</div><div><b>a² + b² &gt; c²</b>Triunghiul este <strong>ascuțitunghic</strong> (toate unghiurile sub 90°).</div><div><b>a² + b² &lt; c²</b>Triunghiul este <strong>obtuzunghic</strong> (are un unghi de peste 90°).</div></div>
+<p>Manualul arată de ce: în triunghiul ABC, BC² = AB² + AC² − 2 · AB · pr<sub>AB</sub> AC când ∢A este ascuțit și BC² = AB² + AC² + 2 · AB · pr<sub>AB</sub> AC când ∢A este obtuz. Termenul în plus sau în minus decide totul.</p>
+<div class="lab sortare" id="sort-pitagora-1" data-cfg="{&quot;seturi&quot;: [{&quot;titlu&quot;: &quot;&quot;, &quot;cutii&quot;: [&quot;dreptunghic&quot;, &quot;ascuțitunghic&quot;, &quot;obtuzunghic&quot;], &quot;carti&quot;: [[&quot;Laturile 3, 4, 5&quot;, 0, &quot;9 + 16 = 25&quot;], [&quot;Laturile 5, 12, 13&quot;, 0, &quot;25 + 144 = 169&quot;], [&quot;Laturile 8, 15, 17&quot;, 0, &quot;64 + 225 = 289&quot;], [&quot;Laturile 9, 12, 15&quot;, 0, &quot;81 + 144 = 225&quot;], [&quot;Laturile 6, 7, 8&quot;, 1, &quot;36 + 49 = 85 &amp;gt; 64&quot;], [&quot;Laturile 4, 5, 6&quot;, 1, &quot;16 + 25 = 41 &amp;gt; 36&quot;], [&quot;Laturile 9, 10, 12&quot;, 1, &quot;81 + 100 = 181 &amp;gt; 144&quot;], [&quot;Laturile 10, 11, 12&quot;, 1, &quot;100 + 121 = 221 &amp;gt; 144&quot;], [&quot;Laturile 2, 3, 4&quot;, 2, &quot;4 + 9 = 13 &amp;lt; 16&quot;], [&quot;Laturile 5, 6, 10&quot;, 2, &quot;25 + 36 = 61 &amp;lt; 100&quot;], [&quot;Laturile 4, 5, 8&quot;, 2, &quot;16 + 25 = 41 &amp;lt; 64&quot;], [&quot;Laturile 6, 8, 11&quot;, 2, &quot;36 + 64 = 100 &amp;lt; 121&quot;]]}], &quot;runda&quot;: null}">
+<h3>Laborator: Ce fel de triunghi este?</h3>
+<div class="s-fisa"><div class="cards"><div><b>dreptunghic</b><span data-e="9 + 16 = 25">Laturile 3, 4, 5</span><br><span data-e="25 + 144 = 169">Laturile 5, 12, 13</span><br><span data-e="64 + 225 = 289">Laturile 8, 15, 17</span><br><span data-e="81 + 144 = 225">Laturile 9, 12, 15</span></div><div><b>ascuțitunghic</b><span data-e="36 + 49 = 85 &amp;gt; 64">Laturile 6, 7, 8</span><br><span data-e="16 + 25 = 41 &amp;gt; 36">Laturile 4, 5, 6</span><br><span data-e="81 + 100 = 181 &amp;gt; 144">Laturile 9, 10, 12</span><br><span data-e="100 + 121 = 221 &amp;gt; 144">Laturile 10, 11, 12</span></div><div><b>obtuzunghic</b><span data-e="4 + 9 = 13 &amp;lt; 16">Laturile 2, 3, 4</span><br><span data-e="25 + 36 = 61 &amp;lt; 100">Laturile 5, 6, 10</span><br><span data-e="16 + 25 = 41 &amp;lt; 64">Laturile 4, 5, 8</span><br><span data-e="36 + 64 = 100 &amp;lt; 121">Laturile 6, 8, 11</span></div></div></div>
+<p class="src" style="margin:8px 0 0">Verifică întâi dacă laturile pot forma un triunghi; aici toate trec testul. Compară suma pătratelor celor mai mici două cu pătratul celei mari.</p>
+</div>
+
+<div class="mini" data-at="natura"></div>
+
+
+<h2 id="probleme">Probleme ca la test</h2>
+<div class="box rez"><h3>Exemplu rezolvat: dreptunghiul</h3><p>Un dreptunghi are diagonala de 41 cm și lungimea de 40 cm. Află lățimea, perimetrul și aria.</p><ol class="rez-pasi"><li>Diagonala împarte dreptunghiul în două triunghiuri dreptunghice: 40² + l² = 41².</li><li>l² = 1681 − 1600 = 81, deci <strong>lățimea l = 9 cm</strong>.</li><li>Perimetrul: 2 · (40 + 9) = <strong>98 cm</strong>; aria: 40 · 9 = <strong>360 cm²</strong>.</li></ol></div>
+
+<div class="box randul" data-ok="34" data-tip="num"><h3>Rândul tău: ipotenuza</h3><p>Un triunghi dreptunghic are catetele de <strong>16 cm</strong> și <strong>30 cm</strong>. Cât are ipotenuza?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><span class="r-u">cm</span><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Calculează 16² + 30² și extrage rădăcina pătrată.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>16² + 30² = 256 + 900 = 1156 și √1156 = <strong>34 cm</strong>.</p><p><b>Răspuns: 34 cm</b></p></details></div>
+
+<div class="box"><h3>Exemplu rezolvat: trapezul isoscel</h3><p>Un trapez isoscel are bazele de 8 cm și 20 cm, iar laturile neparalele de 10 cm. Află înălțimea și aria.</p>
+<p><strong>Rezolvare.</strong> Duci înălțimile din capetele bazei mici: pe baza mare se formează două segmente de câte (20 − 8) : 2 = 6 cm. Într-unul dintre triunghiurile dreptunghice, cu ipotenuza 10 și o catetă 6, cealaltă catetă (înălțimea) este √(100 − 36) = <strong>8 cm</strong>. Aria = (8 + 20) · 8 : 2 = <strong>112 cm²</strong>.</p></div>
+
+<div class="box"><h3>Sfaturi pentru test</h3><ul>
+<li>Pitagora merge <strong>doar</strong> în triunghi dreptunghic: caută unghiul drept (sau creează-l cu o înălțime).</li>
+<li>Ipotenuza e <strong>cea mai lungă</strong> latură, opusă unghiului drept. Dacă ai obținut o catetă mai lungă decât ipotenuza, ai greșit ceva.</li>
+<li>La reciprocă, compară <strong>pătratul celei mai mari laturi</strong> cu suma celorlalte două.</li>
+<li>Lasă rezultatul cu radicali (6√2) dacă nu ți se cere o aproximare.</li>
+</ul></div>
+
+<div class="box"><h3>Istoria matematicii: Marea teoremă a lui Fermat</h3><p>Ecuația x² + y² = z² are soluții întregi (tripletele pitagoreice). Dar x³ + y³ = z³, x⁴ + y⁴ = z⁴ și toate puterile mai mari nu au soluții întregi nenule. În jurul anului 1637, <strong>Pierre de Fermat</strong> a scris pe marginea unei cărți că are o demonstrație „minunată”, dar că marginea e prea mică pentru ea. Demonstrația lui nu s-a găsit niciodată. Cazul n = 3 a fost rezolvat de Euler (1770), iar demonstrația completă a venit abia în <strong>anii 1990</strong>, dată de <strong>Andrew Wiles</strong>, după mai bine de 350 de ani.</p></div>
+
+<div class="box ro" id="romania"><h3>Bisericile de lemn din Maramureș</h3><p>Opt biserici de lemn din Maramureș sunt în <strong>Patrimoniul Mondial UNESCO</strong> (înscrise în <strong>1999</strong>); cele care au rămas în picioare au fost construite între secolele <strong>XVII și XIX</strong>. Multe au <strong>turnuri înalte</strong> deasupra intrării. Lungimea unei grinzi înclinate de acoperiș se poate calcula cu Pitagora, ca ipotenuză a unui triunghi dreptunghic format din înălțimea acoperișului și jumătatea lățimii lui.</p></div>
+
+<div class="mini" data-at="probleme"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Teorema lui Pitagora</strong>: în triunghi dreptunghic, <strong>BC² = AB² + AC²</strong> (ipotenuza la pătrat = suma pătratelor catetelor).</li>
+<li>O demonstrație: <strong>teorema catetei</strong> adunată pentru cele două catete, cu BH + CH = BC.</li>
+<li><strong>Reciproca</strong>: dacă a² + b² = c² (c cea mai mare), triunghiul este <strong>dreptunghic</strong>; numerele formează un <strong>triplet pitagoreic</strong>.</li>
+<li>Triplete: <strong>(3, 4, 5)</strong>, <strong>(5, 12, 13)</strong>, <strong>(8, 15, 17)</strong>, <strong>(7, 24, 25)</strong>; multiplii lor merg la fel.</li>
+<li>Diagonala pătratului: <strong>l√2</strong>; înălțimea triunghiului echilateral: <strong>l√3 : 2</strong>.</li>
+<li>Dacă a² + b² <strong>&gt;</strong> c² triunghiul e <strong>ascuțitunghic</strong>, dacă <strong>&lt;</strong> e <strong>obtuzunghic</strong>.</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: în triunghi dreptunghic, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> (ipotenuza la pătrat = suma pătratelor catetelor).</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Teorema lui Pitagora</strong>: în triunghi dreptunghic, <strong>BC² = AB² + AC²</strong> (ipotenuza la pătrat = suma pătratelor catetelor).</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>O demonstrație: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> adunată pentru cele două catete, cu BH + CH = BC.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>O demonstrație: <strong>teorema catetei</strong> adunată pentru cele două catete, cu BH + CH = BC.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: dacă a² + b² = c² (c cea mai mare), triunghiul este <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>; numerele formează un <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Reciproca</strong>: dacă a² + b² = c² (c cea mai mare), triunghiul este <strong>dreptunghic</strong>; numerele formează un <strong>triplet pitagoreic</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Triplete: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>; multiplii lor merg la fel.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Triplete: <strong>(3, 4, 5)</strong>, <strong>(5, 12, 13)</strong>, <strong>(8, 15, 17)</strong>, <strong>(7, 24, 25)</strong>; multiplii lor merg la fel.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Diagonala pătratului: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>; înălțimea triunghiului echilateral: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Diagonala pătratului: <strong>l√2</strong>; înălțimea triunghiului echilateral: <strong>l√3 : 2</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Dacă a² + b² <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> c² triunghiul e <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, dacă <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> e <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Dacă a² + b² <strong>&gt;</strong> c² triunghiul e <strong>ascuțitunghic</strong>, dacă <strong>&lt;</strong> e <strong>obtuzunghic</strong>.</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„BC = AB + AC.”</s> <strong>Se adună <strong>pătratele</strong>: BC² = AB² + AC².</strong></li>
+<li><s>„Aplic Pitagora oriunde, în orice triunghi.”</s> <strong>Doar în triunghiul <strong>dreptunghic</strong>; în altul, creează unghiul drept cu o înălțime.</strong></li>
+<li><s>„Ipotenuza e una dintre catete în formulă.”</s> <strong>Ipotenuza este mereu <strong>singură</strong> în partea stângă: BC² = AB² + AC²; pentru o catetă scazi: AB² = BC² − AC².</strong></li>
+<li><s>„Dacă a² + b² ≠ c², triunghiul nu există.”</s> <strong>Triunghiul există dacă suma celor două laturi mici e mai mare decât cea mare; doar <strong>nu e dreptunghic</strong>.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u7.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 7).</p>
+
+<a class="urm" href="trigonometrie.html"><small>Lecția următoare</small><b>Noțiuni de trigonometrie în triunghiul dreptunghic →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 7, Lecția 3 „Teorema lui Pitagora” (inclusiv „Istoria matematicii”).</li>
+<li><a href="https://en.wikipedia.org/wiki/Fermat%27s_Last_Theorem">Fermat's Last Theorem</a> (Wikipedia): afirmația scrisă în jurul lui 1637, cazul n = 3 al lui Euler, demonstrația lui Andrew Wiles.</li>
+<li><a href="https://en.wikipedia.org/wiki/Wooden_churches_of_Maramure%C8%99">Wooden churches of Maramureș</a> (Wikipedia): opt biserici în Patrimoniul UNESCO din 1999, construite în secolele XVII–XIX, cu turnuri înalte deasupra intrării.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>teorema lui Pitagora</dt><dd>BC² = AB² + AC² în triunghiul dreptunghic ABC</dd>
+<dt>triplet pitagoreic</dt><dd>trei numere naturale nenule (a, b, c) cu a² + b² = c²</dd>
+<dt>reciproca teoremei lui Pitagora</dt><dd>dacă a² + b² = c², triunghiul este dreptunghic</dd>
+<dt>ipotenuză</dt><dd>latura opusă unghiului drept, cea mai lungă</dd>
+<dt>diagonală</dt><dd>segment care unește două vârfuri neconsecutive</dd>
+<dt>ascuțitunghic</dt><dd>triunghi cu toate unghiurile sub 90°</dd>
+<dt>obtuzunghic</dt><dd>triunghi cu un unghi de peste 90°</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="teorema-catetei.html">Lecția anterioară: Teorema catetei</a> · <a href="trigonometrie.html">Lecția următoare: Noțiuni de trigonometrie</a></div></footer>
+
+<script src="../sortare.js"></script>
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>

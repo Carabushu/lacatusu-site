@@ -1,0 +1,170 @@
+slug: triunghiul-dreptunghic
+titlu: "Recapitulare: Relații metrice în triunghiul dreptunghic"
+eticheta: "Matematică · Unitatea 7 · Recapitulare"
+intrebare: "Ești gata de testul despre triunghiul dreptunghic?"
+intro: "Toată unitatea pe o pagină: proiecții, **teorema înălțimii**, **teorema catetei**, **Pitagora**, **trigonometria** și poligoanele regulate. Începi cu un joc „ce unealtă folosești?”, iar la final găsești **10 teste cu notă**, ca la școală."
+durata: cam 35 de minute
+descriere: "Recapitulare pentru unitatea Relații metrice în triunghiul dreptunghic, matematică clasa a VII-a: tabelul teoremelor, jocul „ce teoremă folosești”, formulele pentru poligoane regulate și trigonometrie, cum arată testul, probleme rezolvate pas cu pas, legătura spre testele recapitulative."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un triunghi dreptunghic cu înălțimea pe ipotenuză, cu formulele celor trei teoreme">
+  <path d="M60 280 L140 160 L340 280Z" fill="rgba(255,255,255,.14)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M140 160 V280" stroke="#ffd166" stroke-width="5" stroke-linecap="round"/>
+  <path d="M140 266 H154 V280" fill="none" stroke="#fff" stroke-width="3"/>
+  <g fill="#fff"><circle cx="140" cy="160" r="7"/><circle cx="60" cy="280" r="6"/><circle cx="340" cy="280" r="6"/><circle cx="140" cy="280" r="6"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24" text-anchor="middle"><text x="140" y="146">AD² = BD · CD</text><text x="200" y="326">AB² = BC · BD</text><text x="200" y="362">BC² = AB² + AC²</text></g>
+  </svg>
+desen_note:
+  "AD² = BD · CD": "Teorema înălțimii: pătratul înălțimii este produsul proiecțiilor catetelor."
+  "AB² = BC · BD": "Teorema catetei: pătratul unei catete este ipotenuza înmulțită cu proiecția catetei."
+  "BC² = AB² + AC²": "Teorema lui Pitagora: pătratul ipotenuzei este suma pătratelor catetelor."
+ghiceste:
+  intrebare: "Triunghiul ABC este dreptunghic în A, cu BC = 25 cm și proiecția catetei AC pe ipotenuză CD = 16 cm. Cât este AC?"
+  variante: "a) 20 cm · b) 16 cm · c) 9 cm"
+  raspuns: |
+    **a) 20 cm.** Teorema catetei: AC² = BC · CD = 25 · 16 = 400, deci AC = 20 cm. Dacă ai ezitat, joacă jocul din prima secțiune: te ajută să alegi teorema potrivită.
+toc_extra:
+- [testul, romania, În România]
+sectiuni:
+- id: notiuni
+  titlu: "Tot ce trebuie să știi, într-un tabel"
+  toc: Noțiuni
+  md: |
+    | Noțiunea | Ce reții | Lecția |
+    |---|---|---|
+    | **Proiecție ortogonală** | piciorul perpendicularei; segmentul se proiectează într-un segment sau punct, cu lungimea cel mult egală | [L1](proiectii-inaltimea.html) |
+    | **Teorema înălțimii** | AD² = BD · CD; AD = AB · AC : BC | [L1](proiectii-inaltimea.html) |
+    | **Teorema catetei** | AB² = BC · BD; AC² = BC · CD | [L2](teorema-catetei.html) |
+    | **Pitagora** | BC² = AB² + AC²; reciproca: a² + b² = c² ⇒ triunghi dreptunghic | [L3](pitagora.html) |
+    | **Natura triunghiului** | a² + b² = c²: dreptunghic; > : ascuțitunghic; < : obtuzunghic | [L3](pitagora.html) |
+    | **Trigonometrie** | sin = opusă : ipotenuză; cos = alăturată : ipotenuză; tg = opusă : alăturată; ctg = inversa | [L4](trigonometrie.html) |
+    | **Rezolvarea triunghiului** | două date (cel puțin o latură) ⇒ toate laturile și unghiurile | [L5](rezolvarea-triunghiului.html) |
+    | **Poligoane regulate** | l, a, P, A în funcție de R (triunghi, pătrat, hexagon) | [L5](rezolvarea-triunghiului.html) |
+
+    **Consecințe utile:** diagonala pătratului l√2; înălțimea triunghiului echilateral l√3 : 2; triplete (3, 4, 5), (5, 12, 13), (8, 15, 17), (7, 24, 25); sin x = cos (90° − x).
+
+    [[mini]]
+- id: alege
+  titlu: "Ce teoremă folosești?"
+  toc: Joc
+  md: |
+    La test, jumătate din problemă e să alegi teorema potrivită. Pune fiecare situație în cutia ei și atinge „Provocare” ca să te testezi.
+
+    :::sortare Ce teoremă folosești?
+    nota: Dacă ai ipotenuza și proiecția unei catete, vrei acea catetă: teorema catetei. Dacă ai doar laturile, Pitagora. Dacă apare un unghi (în grade sau ca sin, cos, tg): trigonometria.
+    runda: 10
+    cutii: Teorema înălțimii | Teorema catetei | Teorema lui Pitagora | Trigonometria
+    - Cunosc proiecțiile catetelor pe ipotenuză și vreau înălțimea | 1 | AD² = BD · CD
+    - Cunosc înălțimea și o proiecție și vreau cealaltă proiecție | 1 | AD² = BD · CD, de unde CD = AD² : BD
+    - Cunosc ipotenuza și proiecția unei catete și vreau acea catetă | 2 | AB² = BC · BD
+    - Cunosc o catetă și ipotenuza și vreau proiecția catetei pe ipotenuză | 2 | AB² = BC · BD, de unde BD = AB² : BC
+    - Cunosc catetele și vreau ipotenuza | 3 | BC² = AB² + AC²
+    - Cunosc ipotenuza și o catetă și vreau cealaltă catetă | 3 | AC² = BC² − AB²
+    - Cunosc trei laturi (7, 24, 25) și vreau să arăt că triunghiul e dreptunghic | 3 | Reciproca lui Pitagora: 49 + 576 = 625
+    - Cunosc ipotenuza și un unghi de 30° și vreau o catetă | 4 | AC = BC · sin 30°
+    - Cunosc catetele și vreau sinusul unui unghi | 4 | sin = opusă : ipotenuză
+    - Cunosc AC și BC și vreau măsura unghiului B | 4 | sin B = AC : BC, apoi tabel sau calculator
+    - Cunosc o catetă și tg B și vreau cealaltă catetă | 4 | tg B = opusă : alăturată
+    - Cunosc AD ⊥ BC și AD² = BD · CD și vreau să arăt că ∢A = 90° | 1 | Reciproca teoremei înălțimii
+    :::
+
+    [[mini]]
+- id: formule
+  titlu: "Formulele pe care le folosești mereu"
+  toc: Formule
+  md: |
+    | Ce calculezi | Formula | Exemplu |
+    |---|---|---|
+    | înălțimea pe ipotenuză | AD = √(BD · CD) sau AB · AC : BC | BD = 4, CD = 9 ⇒ AD = 6 |
+    | o catetă | AB = √(BC · BD) | BC = 25, BD = 9 ⇒ AB = 15 |
+    | ipotenuza | BC = √(AB² + AC²) | 5 și 12 ⇒ 13 |
+    | diagonala pătratului | l√2 | l = 4 ⇒ 4√2 |
+    | înălțimea triunghiului echilateral | l√3 : 2 | l = 6 ⇒ 3√3 |
+    | latura poligonului înscris (R) | triunghi R√3, pătrat R√2, hexagon R | R = 6 ⇒ 6√3, 6√2, 6 |
+    | aria poligonului înscris (R) | 3R²√3 : 4, 2R², 3R²√3 : 2 | R = 2 ⇒ 3√3, 8, 6√3 |
+    | valori de știut | sin 30° = 1/2, sin 45° = √2/2, sin 60° = √3/2, tg 45° = 1, tg 30° = √3/3, tg 60° = √3 | |
+
+    **Calculator pe DEG; tabel:** cos x = sin (90° − x); ctg x = tg (90° − x).
+
+    [[mini]]
+- id: testul
+  titlu: "Cum arată testul"
+  toc: Testul
+  md: |
+    Evaluarea unității din manual are **22 de exerciții cu variante** (alegi litera corectă) și **8 probleme cu rezolvare completă**: aplicații ale teoremelor în dreptunghi, romb, trapez și triunghi isoscel, calcule cu sin, cos, tg, un tabel de completat, o problemă de tipul „adevărat sau fals” și o asociere teoremă–relație. Testele de pe site au aceeași structură: I. alegere (4 × 0,75 p), II. adevărat/fals (3 × 0,5 p), III. completare (1,5 p), IV. asociere (1,5 p), V. aplicație (1,5 p), cu 1 p din oficiu.
+
+    :::rezolvat Exemplu rezolvat: trapez isoscel
+    În trapezul isoscel ABCD, AB ∥ CD, se știe că AB = 6 cm, DC = 18 cm și BC = 10 cm. Află aria trapezului.
+    - Duci înălțimile din A și B: pe baza mare rămân segmente de câte (18 − 6) : 2 = **6 cm**.
+    - În triunghiul dreptunghic format: înălțimea² = 10² − 6² = 64, deci **h = 8 cm**.
+    - Aria = (AB + CD) · h : 2 = (6 + 18) · 8 : 2 = **96 cm²**.
+    :::
+
+    :::randul Rândul tău: rombul
+    Rombul ABCD are diagonalele AC = **18 cm** și BD = **24 cm**. Cât este perimetrul lui?
+    raspuns: 60 | cm
+    indiciu: Diagonalele sunt perpendiculare și se înjumătățesc; latura este ipotenuza unui triunghi cu catetele 9 și 12.
+    rezolvare: AB² = 9² + 12² = 225, deci AB = 15 cm și P = 4 · 15 = **60 cm**.
+    :::
+
+    :::box Exemplu rezolvat: triunghi cu un unghi de 30°
+    În ΔABC, ∢A = 90°, BC = 10 cm și ∢C = 30°. Află AB, AC și proiecțiile catetelor pe ipotenuză.
+
+    **Rezolvare.** AB = BC · sin 30° = **5 cm**, AC = BC · cos 30° = **5√3 cm**. Proiecțiile (teorema catetei): BD = AB² : BC = 25 : 10 = **2,5 cm**, iar CD = AC² : BC = 75 : 10 = **7,5 cm** (BD + CD = 10).
+    :::
+
+    :::box Sfaturi pentru test
+    - Citește **ce se dă** și **ce se cere** și alege teorema din jocul de mai sus.
+    - Verifică orice rezultat cu o a doua metodă (Pitagora sau suma proiecțiilor = ipotenuza).
+    - Când rezultatul are radicali, lasă-l așa dacă nu cere aproximare.
+    - La „trapez, romb, dreptunghi”: desenează înălțimea sau jumătățile diagonalelor, ca să apară un triunghi dreptunghic.
+    :::
+
+    :::ro Prima Olimpiadă Internațională de Matematică
+    Prima **Olimpiadă Internațională de Matematică (IMO)** a avut loc în **1959**, în **România**, la **Brașov și București**, cu șapte țări participante. De atunci, olimpiada se organizează în fiecare an, iar multe probleme de geometrie folosesc exact teoremele din această unitate.
+    :::
+
+    Gata? Dă un [test recapitulativ cu notă](teste-u7.html): 10 teste diferite, a câte 10 întrebări.
+
+    [[mini]]
+pe_scurt:
+- "**Înălțimea**: AD² = BD · CD. **Catetele**: AB² = BC · BD și AC² = BC · CD. **Pitagora**: BC² = AB² + AC²."
+- "**Reciprocele**: din AD² = BD · CD (cu AD ⊥ BC) sau din a² + b² = c² rezultă un triunghi **dreptunghic**."
+- "**sin** = opusă : ipotenuză, **cos** = alăturată : ipotenuză, **tg** = opusă : alăturată, **ctg** = inversa lui tg."
+- "Valori: **sin 30° = 1/2**, **sin 45° = √2/2**, **sin 60° = √3/2**, **tg 45° = 1**; sin x = cos (90° − x)."
+- "Poligoane înscrise: **l₃ = R√3**, **l₄ = R√2**, **l₆ = R**; aria pătratului **2R²**."
+greseli:
+- ["Aplic Pitagora în orice triunghi.", "Doar în triunghiul **dreptunghic**; în altul, creezi unghiul drept cu o înălțime."]
+- ["AB² = BC · CD.", "Pentru AB folosești proiecția ei, **BD**; CD aparține catetei AC."]
+- ["Înălțimea pe ipotenuză este media aritmetică a proiecțiilor.", "Este **media geometrică**: AD = √(BD · CD)."]
+- ["sin x = alăturată : ipotenuză.", "Aceea e **cosinusul**; sinusul are la numărător cateta opusă."]
+- ["Cu două unghiuri rezolv triunghiul.", "Ai nevoie și de **o latură**."]
+glosar:
+- [teorema înălțimii, "AD² = BD · CD în triunghiul dreptunghic cu înălțimea pe ipotenuză"]
+- [teorema catetei, "AB² = BC · BD: pătratul catetei este ipotenuza înmulțită cu proiecția ei"]
+- [teorema lui Pitagora, "BC² = AB² + AC² în triunghiul dreptunghic"]
+- [funcții trigonometrice, "sinus, cosinus, tangentă și cotangentă ale unui unghi ascuțit"]
+- [apotemă, "distanța de la centrul poligonului regulat la o latură"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 7 „Relații metrice în triunghiul dreptunghic”, lecțiile 1–5 și „Recapitulare și evaluare”."
+- "[List of International Mathematical Olympiads](https://en.wikipedia.org/wiki/List_of_International_Mathematical_Olympiads) (Wikipedia): prima ediție, 1959, Brașov și București, șapte țări."
+- "Sursele verificate pentru fiecare lecție sunt trecute în paginile lecțiilor."
+linkuri_subsol:
+- [rezolvarea-triunghiului.html, "Lecția anterioară: Rezolvarea triunghiului dreptunghic"]
+- [teste-u7.html, "Testele recapitulative ale unității"]
+intrebari:
+- {id: "m7z-m1", at: notiuni, sec: notiuni, t: num, q: "Un triunghi dreptunghic are catetele de 9 cm și 12 cm. Câți centimetri are ipotenuza?", a: 15, e: "81 + 144 = 225, iar √225 = 15."}
+- {id: "m7z-m2", at: notiuni, sec: notiuni, t: mcq, q: "Teorema catetei pentru cateta AB (cu AD ⊥ BC) este:", o: ["AB² = BC · BD", "AB² = BD · CD", "AB = BC · BD", "AB² = BC · CD"], a: 0, e: "Pătratul catetei = ipotenuza · proiecția catetei."}
+- {id: "m7z-m3", at: alege, sec: alege, t: mcq, q: "Cunoști proiecțiile catetelor (3 și 12) și vrei înălțimea. Folosești:", o: ["teorema catetei", "teorema înălțimii", "reciproca lui Pitagora", "tangenta"], a: 1, e: "AD² = 3 · 12 = 36, deci AD = 6."}
+- {id: "m7z-m4", at: alege, sec: alege, t: tf, q: "Teorema lui Pitagora se poate aplica în orice triunghi.", a: false, e: "Corect: doar în triunghiul dreptunghic."}
+- {id: "m7z-m5", at: formule, sec: formule, t: num, q: "Un hexagon regulat este înscris într-un cerc cu raza de 10 cm. Câți centimetri are perimetrul?", a: 60, e: "Latura = R = 10 cm; P = 6 · 10 = 60 cm."}
+- {id: "m7z-m6", at: formule, sec: formule, t: num, q: "Cât este sin 30° + cos 60° + tg 45°?", a: 2, e: "1/2 + 1/2 + 1 = 2."}
+- {id: "m7z-m7", at: testul, sec: testul, t: num, q: "Un trapez isoscel are bazele de 6 cm și 18 cm, iar laturile neparalele de 10 cm. Câți centimetri are înălțimea?", a: 8, e: "Segmentul de pe baza mare: 6 cm; h² = 100 − 36 = 64."}
+- {id: "m7z-m8", at: testul, sec: testul, t: num, q: "Rombul ABCD are diagonalele de 18 cm și 24 cm. Câți centimetri are latura?", a: 15, e: "9² + 12² = 225, iar √225 = 15."}
+- {id: "m7z-1", at: final, sec: notiuni, t: num, q: "În ΔABC, ∢A = 90°, AD ⊥ BC, BC = 25 cm și CD = 16 cm. Câți centimetri are AC?", a: 20, e: "AC² = BC · CD = 400, deci AC = 20 cm."}
+- {id: "m7z-2", at: final, sec: notiuni, t: num, q: "Un triunghi dreptunghic are ipotenuza de 41 cm și o catetă de 9 cm. Câți centimetri are cealaltă catetă?", a: 40, e: "1681 − 81 = 1600, deci 40 cm."}
+- {id: "m7z-3", at: final, sec: notiuni, t: num, q: "Înălțimea pe ipotenuză are 12 cm, iar proiecția unei catete este de 8 cm. Câți centimetri are proiecția celeilalte catete?", a: 18, e: "144 = 8 · CD ⇒ CD = 18 cm."}
+- {id: "m7z-4", at: final, sec: formule, t: tf, q: "Pentru un unghi ascuțit x, valoarea sin x este mai mică decât 1.", a: true, e: "Cateta opusă este mai mică decât ipotenuza."}
+- {id: "m7z-5", at: final, sec: formule, t: num, q: "În ΔABC, ∢A = 90°, AB = 16 cm și tg B = 3/4. Câți centimetri are AC?", a: 12, e: "tg B = AC : AB ⇒ AC = 16 · 3 : 4 = 12 cm."}
+- {id: "m7z-6", at: final, sec: alege, t: mcq, q: "Un triunghi are laturile de 9 cm, 12 cm și 15 cm. Este:", o: ["dreptunghic", "ascuțitunghic", "obtuzunghic", "echilateral"], a: 0, e: "81 + 144 = 225 = 15²."}
+- {id: "m7z-7", at: final, sec: testul, t: num, q: "Un dreptunghi are laturile de 15 cm și 20 cm. Câți centimetri are diagonala?", a: 25, e: "225 + 400 = 625, deci 25 cm."}
+- {id: "m7z-8", at: final, sec: notiuni, t: match, q: "Potrivește teorema cu relația ei.", pairs: [["teorema înălțimii", "AD² = BD · CD"], ["teorema catetei", "AB² = BC · BD"], ["teorema lui Pitagora", "BC² = AB² + AC²"], ["sinusul unui unghi", "opusă : ipotenuză"]], e: "Cele trei teoreme și definiția sinusului din unitate."}

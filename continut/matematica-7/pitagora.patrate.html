@@ -1,0 +1,46 @@
+<div class="lab pasi" id="anim-pit">
+<h3>Animație: pătratele de pe laturile unui triunghi dreptunghic</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Un triunghi dreptunghic cu catetele 3 și 4 și pătrate construite pe cele trei laturi, cu ariile 9, 16 și 25">
+<g id="anim-pit-g" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('anim-pit-g'), u = Pasi.unelte(g);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0], y1: A[1], x2: B[0], y2: B[1], stroke: 'currentColor', 'stroke-width': 3, 'stroke-linecap': 'round'}, at));
+const nm = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: P[0] + dx, y: P[1] + dy, 'text-anchor': 'middle', 'font-size': 20, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 18, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.join(',')).join(' ')}, at));
+
+const u0 = 22, A = [150, 170], B = [216, 170], C = [150, 82];
+const n = [88, -66];
+const Pq = (P, Q, R_, S_, at) => poli([P, Q, R_, S_], at);
+const grid = (P, v1, v2, n1, n2, p) => { for (let i = 1; i < n1; i++) seg([P[0] + v1[0] * i, P[1] + v1[1] * i], [P[0] + v1[0] * i + v2[0] * n2, P[1] + v1[1] * i + v2[1] * n2], {stroke: '#fff', 'stroke-width': 1, 'data-p': p}); for (let j = 1; j < n2; j++) seg([P[0] + v2[0] * j, P[1] + v2[1] * j], [P[0] + v2[0] * j + v1[0] * n1, P[1] + v2[1] * j + v1[1] * n1], {stroke: '#fff', 'stroke-width': 1, 'data-p': p}); };
+// pătrat pe AB (jos): 3 × 3
+Pq(A, B, [216, 236], [150, 236], {fill: '#0b4f8a', 'fill-opacity': .55, 'data-p': 'q1'}); grid(A, [22, 0], [0, 22], 3, 3, 'q1');
+// pătrat pe AC (stânga): 4 × 4
+Pq(A, C, [62, 82], [62, 170], {fill: '#d4730a', 'fill-opacity': .55, 'data-p': 'q2'}); grid([62, 82], [22, 0], [0, 22], 4, 4, 'q2');
+// pătrat pe BC: 5 × 5 (rotit)
+Pq(B, C, [C[0] + n[0], C[1] + n[1]], [B[0] + n[0], B[1] + n[1]], {fill: '#2a9d4a', 'fill-opacity': .5, 'data-p': 'q3'}); grid(B, [-13.2, -17.6], [17.6, -13.2], 5, 5, 'q3');
+poli([A, B, C], {fill: 'currentColor', 'fill-opacity': .12, stroke: 'currentColor', 'stroke-width': 3.5, 'stroke-linejoin': 'round'});
+u.drept(A, B, C, {});
+nm(A, 'A', 14, -8); nm(B, 'B', 14, 22); nm(C, 'C', -14, -4);
+txt(174, 212, '9', {'data-p': 'a1', 'font-weight': 700, fill: '#fff', 'font-size': 22}); txt(98, 134, '16', {'data-p': 'a2', 'font-weight': 700, fill: '#fff', 'font-size': 22});
+txt(220, 98, '25', {'data-p': 'a3', 'font-weight': 700, fill: '#fff', 'font-size': 22});
+txt(240, 215, '9 + 16 = 25', {'data-p': 'f1', 'font-weight': 700});
+txt(240, 242, 'AB² + AC² = BC²', {'data-p': 'f2', 'font-weight': 700, fill: 'var(--acc)'});
+Pasi.porneste(document.getElementById('anim-pit'), {
+  start: {q1: {o: 0}, q2: {o: 0}, q3: {o: 0}, a1: {o: 0}, a2: {o: 0}, a3: {o: 0}, f1: {o: 0}, f2: {o: 0}},
+  pasi: [
+    {titlu: 'Un triunghi dreptunghic', text: 'Triunghiul ABC are unghiul drept în A și catetele AB = 3 și AC = 4 (unități). Construim câte un pătrat pe fiecare latură.'},
+    {titlu: 'Pătratul pe AB', text: 'Pătratul construit pe cateta AB are latura 3, deci aria <b>3² = 9</b> pătrățele.', fa: {q1: {o: 1}, a1: {o: 1, d: 300}}},
+    {titlu: 'Pătratul pe AC', text: 'Pătratul construit pe cateta AC are latura 4, deci aria <b>4² = 16</b> pătrățele.', fa: {q2: {o: 1}, a2: {o: 1, d: 300}}},
+    {titlu: 'Pătratul pe ipotenuză', text: 'Ipotenuza BC are 5 unități (3² + 4² = 25 = 5²), iar pătratul de pe ea are aria <b>25</b>. Exact cât 9 + 16!', fa: {q3: {o: 1}, a3: {o: 1, d: 300}, f1: {o: 1, d: 600}}},
+    {titlu: 'Teorema lui Pitagora', text: 'Suma ariilor pătratelor de pe catete este egală cu aria pătratului de pe ipotenuză: <b>AB² + AC² = BC²</b>. Merge pentru orice triunghi dreptunghic, nu doar pentru 3-4-5.', fa: {f2: {o: 1}}},
+  ]
+});
+
+}
+</script>

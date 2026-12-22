@@ -1,0 +1,44 @@
+<div class="lab pasi" id="anim-cat">
+<h3>Animație: de unde vine AB² = BC · BD</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Triunghiul dreptunghic ABC cu înălțimea AD; se arată că triunghiurile DBA și DAC sunt asemenea cu ABC">
+<g id="anim-cat-g" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('anim-cat-g'), u = Pasi.unelte(g);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0], y1: A[1], x2: B[0], y2: B[1], stroke: 'currentColor', 'stroke-width': 3, 'stroke-linecap': 'round'}, at));
+const nm = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: P[0] + dx, y: P[1] + dy, 'text-anchor': 'middle', 'font-size': 20, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 18, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.join(',')).join(' ')}, at));
+const B = [50, 235], C = [350, 235], D = [160, 235], A = [160, 235 - Math.sqrt(110 * 190)];
+
+poli([B, A, D], {fill: '#0b4f8a', 'fill-opacity': .3, 'data-p': 'tb'});
+poli([A, C, D], {fill: '#d4730a', 'fill-opacity': .3, 'data-p': 'tc'});
+poli([B, A, C], {fill: 'none', stroke: 'currentColor', 'stroke-width': 3, 'stroke-linejoin': 'round'});
+seg(A, D, {stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-dasharray': '7 5'});
+u.drept(A, B, C, {}); u.drept(D, A, C, {});
+u.unghi(B, A, C, {r: 34, c: '#c1121f', p: 'ub', text: 'B'});
+u.unghi(C, A, B, {r: 34, c: '#2a9d4a', p: 'uc', text: 'C'});
+nm(A, 'A', -2, -12); nm(B, 'B', -10, 24); nm(C, 'C', 10, 24); nm(D, 'D', 0, 26);
+txt(230, 50, 'ΔDBA ~ ΔABC', {'data-p': 'c1', 'font-weight': 700});
+txt(230, 76, 'DB / AB = AB / BC', {'data-p': 'c1b'});
+txt(230, 102, 'AB² = BC · BD', {'data-p': 'c1c', 'font-weight': 700, fill: 'var(--acc)'});
+txt(230, 138, 'ΔDAC ~ ΔABC', {'data-p': 'c2', 'font-weight': 700});
+txt(230, 164, 'DC / AC = AC / BC', {'data-p': 'c2b'});
+txt(230, 190, 'AC² = BC · CD', {'data-p': 'c2c', 'font-weight': 700, fill: 'var(--acc)'});
+Pasi.porneste(document.getElementById('anim-cat'), {
+  start: {tb: {o: 0}, tc: {o: 0}, ub: {o: 0}, uc: {o: 0}, c1: {o: 0}, c1b: {o: 0}, c1c: {o: 0}, c2: {o: 0}, c2b: {o: 0}, c2c: {o: 0}},
+  pasi: [
+    {titlu: 'Triunghiul și înălțimea', text: 'ΔABC este dreptunghic în A, iar AD este înălțimea pe ipotenuză. Acum vezi <b>trei</b> triunghiuri dreptunghice: ABC, DBA și DAC.'},
+    {titlu: 'Unghiul comun B', text: 'ΔDBA (albastru) și ΔABC au <b>unghiul B comun</b> și câte un unghi drept (în D, respectiv în A). Deci sunt asemenea (U.U.).', fa: {tb: {o: 1}, ub: {o: 1}, c1: {o: 1, d: 300}}},
+    {titlu: 'Prima catetă', text: 'Din asemănare, raportul laturilor care se corespund: DB / AB = AB / BC. De aici <b>AB² = BC · BD</b>.', fa: {c1b: {o: 1}, c1c: {o: 1, d: 300}}},
+    {titlu: 'Unghiul comun C', text: 'La fel, ΔDAC (portocaliu) și ΔABC au <b>unghiul C comun</b> și câte un unghi drept: sunt asemenea.', fa: {tb: {o: 0}, ub: {o: 0}, tc: {o: 1}, uc: {o: 1}, c2: {o: 1, d: 300}}},
+    {titlu: 'A doua catetă', text: 'DC / AC = AC / BC, deci <b>AC² = BC · CD</b>. Fiecare catetă la pătrat este ipotenuza înmulțită cu proiecția ei.', fa: {c2b: {o: 1}, c2c: {o: 1, d: 300}}},
+  ]
+});
+
+}
+</script>

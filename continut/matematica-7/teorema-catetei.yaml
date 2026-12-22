@@ -1,0 +1,184 @@
+slug: teorema-catetei
+titlu: "Teorema catetei"
+eticheta: "Matematică · Unitatea 7 · Lecția 2 din 5"
+intrebare: "De ce „cateta la pătrat” este ipotenuza înmulțită cu proiecția ei?"
+intro: "Descoperi că înălțimea dusă pe ipotenuză taie triunghiul în **trei triunghiuri asemenea**, de unde vine **teorema catetei**: **AB² = BC · BD**. La final vezi și cum se văd geometric cele trei medii ale lui Pitagora."
+durata: cam 30 de minute
+descriere: "Teorema catetei pentru clasa a VII-a: triunghiurile asemenea create de înălțimea pe ipotenuză, AB² = BC · BD, cele două reciproce, inegalitatea mediilor, probleme rezolvate pas cu pas."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un triunghi dreptunghic ABC cu înălțimea AD; cateta AB și proiecția ei BD sunt evidențiate">
+  <path d="M50 290 L150 150 L350 290Z" fill="rgba(255,255,255,.14)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M150 150 V290" stroke="#fff" stroke-width="3" stroke-dasharray="9 7"/>
+  <path d="M50 290 L150 150" stroke="#ffd166" stroke-width="8" stroke-linecap="round"/>
+  <path d="M50 306 H150" stroke="#ffd166" stroke-width="8" stroke-linecap="round"/>
+  <path d="M150 276 H164 V290" fill="none" stroke="#fff" stroke-width="3"/>
+  <g fill="#fff"><circle cx="150" cy="150" r="7"/><circle cx="50" cy="290" r="6"/><circle cx="350" cy="290" r="6"/><circle cx="150" cy="290" r="6"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="26"><text x="132" y="138">A</text><text x="24" y="276">B</text><text x="350" y="322">C</text><text x="156" y="324">D</text></g>
+  <text x="200" y="385" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle">AB² = BC · BD</text>
+  </svg>
+desen_note:
+  "A": "Vârful unghiului drept. De aici pornește înălțimea AD."
+  "B": "Aici se întâlnesc cateta AB și ipotenuza BC; unghiul B este comun triunghiurilor ABC și DBA."
+  "C": "Capătul ipotenuzei. Pentru cateta AC, proiecția ei este CD."
+  "D": "Piciorul înălțimii; BD este proiecția catetei AB pe ipotenuză."
+  "AB² = BC · BD": "Teorema catetei: pătratul unei catete este egal cu ipotenuza înmulțită cu proiecția acelei catete pe ipotenuză."
+ghiceste:
+  intrebare: "Într-un triunghi dreptunghic, ipotenuza are 25 cm, iar proiecția unei catete pe ea are 9 cm. Cât crezi că este acea catetă?"
+  variante: "a) 15 cm · b) 16 cm · c) 225 cm"
+  raspuns: |
+    **a) 15 cm.** Pătratul catetei este 25 · 9 = 225, deci cateta este √225 = 15 cm. (225 este **pătratul** catetei, nu cateta.) Asta spune teorema catetei.
+toc_extra:
+- [probleme, romania, În România]
+sectiuni:
+- id: asemenea
+  titlu: "Trei triunghiuri asemenea"
+  toc: Asemănare
+  md: |
+    Ia un triunghi ABC, dreptunghic în **A**, și duce înălțimea **AD**, D ∈ BC. Decupează triunghiurile de-a lungul lui AD și vei vedea trei triunghiuri dreptunghice: **ABC**, **DBA** și **DAC**.
+
+    - ΔDBA și ΔABC au **unghiul B comun** și câte un unghi drept ⇒ ΔDBA ∼ ΔABC.
+    - ΔDAC și ΔABC au **unghiul C comun** și câte un unghi drept ⇒ ΔDAC ∼ ΔABC.
+
+    Cazul de asemănare folosit este **U.U.** (două unghiuri congruente). Urmărește pașii:
+
+    [[lab asemenea]]
+
+    :::box Notă istorică
+    Rezultatul apare în **Elementele** lui Euclid, Cartea a VI-a, Propoziția 8: într-un triunghi dreptunghic, înălțimea pe ipotenuză îl împarte în două triunghiuri asemenea între ele și cu triunghiul inițial. De la această propoziție pornesc teorema înălțimii și teorema catetei.
+    :::
+
+    [[mini]]
+- id: teorema
+  titlu: "Teorema catetei"
+  toc: Teorema
+  md: |
+    :::box Teorema catetei
+    Într-un triunghi dreptunghic, **pătratul unei catete** este egal cu **produsul dintre ipotenuză și proiecția catetei pe ipotenuză**.
+
+    În ΔABC (∢A = 90°, AD ⊥ BC): **AB² = BC · BD** și **AC² = BC · CD**.
+    :::
+
+    **De ce?** Din ΔDBA ∼ ΔABC rezultă DB / AB = AB / BC, adică AB² = BC · BD. La fel, din ΔDAC ∼ ΔABC: DC / AC = AC / BC, deci AC² = BC · CD.
+
+    Mută punctul A și compară pătratul catetei cu produsul:
+
+    [[lab catete]]
+
+    **Atenție la proiecție:** pentru cateta AB folosești proiecția **BD** (cea care are capătul B), iar pentru AC folosești **CD**.
+
+    [[mini]]
+- id: reciproce
+  titlu: "Cele două reciproce"
+  toc: Reciproce
+  md: |
+    :::cards
+    **Prima reciprocă** Dacă D ∈ BC, AD ⊥ BC și are loc **una** dintre egalitățile AB² = BC · BD sau AC² = BC · CD, atunci ∢BAC = 90°.
+    **A doua reciprocă** Dacă D ∈ BC și au loc **simultan** AB² = BC · BD și AC² = BC · CD, atunci ∢BAC = 90° și AD ⊥ BC.
+    :::
+
+    Poți folosi reciprocele ca să **demonstrezi** că un triunghi este dreptunghic, când ai un punct D pe latura BC și relațiile potrivite.
+
+    [[mini]]
+- id: medii
+  titlu: "Cele trei medii (Gândire critică)"
+  toc: Medii
+  md: |
+    Pitagora a descoperit trei medii clasice ale numerelor pozitive a și b:
+
+    :::cards
+    **Media aritmetică** m<sub>a</sub> = (a + b) : 2
+    **Media geometrică** m<sub>g</sub> = √(a · b)
+    **Media armonică** m<sub>h</sub> = 2ab : (a + b)
+    :::
+
+    Geometric, le vezi toate într-un singur desen: pe diametrul BC = a + b, cu BD = a și CD = b, construiești semicercul și ridici perpendiculara DA.
+
+    - **AO** (mediana din A) este raza: AO = (a + b) : 2 = **m<sub>a</sub>**.
+    - **AD** este înălțimea: AD = √(BD · CD) = **m<sub>g</sub>** (teorema înălțimii).
+    - Dacă H este proiecția lui D pe AO, teorema catetei în ΔDAO dă AD² = AH · AO, deci AH = AD² : AO = 2ab : (a + b) = **m<sub>h</sub>**.
+
+    Cum perpendiculara e mai scurtă decât oblica, **AH < AD < AO**, adică **m<sub>h</sub> ≤ m<sub>g</sub> ≤ m<sub>a</sub>** (inegalitatea mediilor), cu egalitate doar când a = b.
+
+    [[lab medii]]
+
+    :::box Ce cere testul
+    Această parte este o aplicație a geometriei în algebră. La test se cer teoremele catetei și înălțimii; inegalitatea mediilor îți arată de ce ele sunt atât de folositoare.
+    :::
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: catetele din proiecții
+    În ΔABC, ∢A = 90°, AD ⊥ BC, BC = 25 cm și AB = 15 cm. Află BD, AC și AD.
+    - Teorema catetei: **AB² = BC · BD** ⇒ 225 = 25 · BD ⇒ **BD = 9 cm**.
+    - CD = BC − BD = 25 − 9 = 16 cm. Atunci **AC² = BC · CD** = 25 · 16 = 400, deci **AC = 20 cm**.
+    - Teorema înălțimii: AD² = BD · CD = 9 · 16 = 144, deci **AD = 12 cm**.
+    :::
+
+    :::randul Rândul tău: cateta din ipotenuză și proiecție
+    Într-un triunghi dreptunghic, ipotenuza are **20 cm**, iar proiecția unei catete pe ea are **5 cm**. Cât are acea catetă?
+    raspuns: 10 | cm
+    indiciu: Pătratul catetei este ipotenuza înmulțită cu proiecția.
+    rezolvare: AB² = 20 · 5 = 100, deci **AB = 10 cm**.
+    :::
+
+    :::box Exemplu rezolvat: în trapez
+    În trapezul dreptunghic ABCD, cu ∢A = ∢D = 90°, diagonala BD este perpendiculară pe BC. Dacă AB = 15 cm și CD = 20 cm, află BC.
+
+    **Rezolvare.** Duci BE ⊥ CD, E ∈ CD. ABED este dreptunghi, deci DE = AB = 15 cm și CE = 5 cm. În ΔBDC (dreptunghic în B), BE este înălțime și CE este proiecția catetei BC pe ipotenuza CD. Din teorema catetei: BC² = CD · CE = 20 · 5 = 100, deci **BC = 10 cm**.
+    :::
+
+    :::box Sfaturi pentru test
+    - Scrie pe desen care sunt **catetele**, **ipotenuza** și **proiecțiile**; greșeala cea mai frecventă e să iei proiecția cealaltă.
+    - Dacă în problemă apare un unghi drept și o perpendiculară pe ipotenuză, încearcă întâi teorema catetei sau a înălțimii.
+    - Verifică la final cu Pitagora: AB² + AC² = BC².
+    :::
+
+    :::ro Societatea de matematică din România
+    O societate de matematică a fost înființată în România în **1910**: Camera Deputaților a recunoscut-o prin lege la **5 aprilie 1910**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Înălțimea AD pe ipotenuză creează **trei triunghiuri asemenea**: ABC, DBA, DAC (cazul **U.U.**)."
+- "**Teorema catetei**: **AB² = BC · BD** și **AC² = BC · CD**."
+- "Folosești **proiecția** catetei respective: pentru AB, proiecția BD; pentru AC, proiecția CD."
+- "**Reciprocele**: o egalitate din teorema catetei, cu AD ⊥ BC, arată că ∢A = 90°."
+- "**Media geometrică** (√(ab)) este între media armonică și cea aritmetică: m<sub>h</sub> ≤ m<sub>g</sub> ≤ m<sub>a</sub>."
+greseli:
+- ["AB² = BC · CD.", "Pentru cateta AB folosești proiecția ei, **BD**: AB² = BC · BD."]
+- ["AB² = BC · BD, deci AB = BC · BD.", "Rezultatul este **pătratul** catetei: AB = √(BC · BD)."]
+- ["Teorema catetei se aplică în orice triunghi.", "Doar în triunghiul **dreptunghic**, cu înălțimea pe ipotenuză."]
+- ["Media geometrică a lui a și b este (a + b) : 2.", "(a + b) : 2 este media **aritmetică**; cea geometrică este √(a · b)."]
+glosar:
+- [proiecția catetei pe ipotenuză, "segmentul de pe ipotenuză cuprins între vârf și piciorul înălțimii"]
+- [triunghiuri asemenea, "triunghiuri cu unghiuri congruente și laturi proporționale"]
+- [medie aritmetică, "(a + b) : 2"]
+- [medie armonică, "2ab : (a + b)"]
+- [inegalitatea mediilor, "mediile a, g și h ale numerelor pozitive respectă ordinea h ≤ g ≤ a"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 7, Lecția 2 „Teorema catetei”."
+- "[Geometric mean theorem](https://en.wikipedia.org/wiki/Geometric_mean_theorem) (Wikipedia): teorema înălțimii și legătura cu Elementele lui Euclid, Cartea a VI-a, Propoziția 8."
+- "[Romanian Mathematical Society](https://en.wikipedia.org/wiki/Romanian_Mathematical_Society) (Wikipedia): societatea a fost recunoscută prin lege la 5 aprilie 1910."
+linkuri_subsol:
+- [proiectii-inaltimea.html, "Lecția anterioară: Proiecții ortogonale. Teorema înălțimii"]
+- [pitagora.html, "Lecția următoare: Teorema lui Pitagora"]
+intrebari:
+- {id: "m7b-m1", at: asemenea, sec: asemenea, t: mcq, q: "Înălțimea AD pe ipotenuza triunghiului dreptunghic ABC creează triunghiuri asemenea prin cazul:", o: ["L.L.L.", "U.U.", "L.U.L. cu laturi egale", "nu sunt asemenea"], a: 1, e: "Au unghiuri congruente (unghi comun + unghi drept): cazul U.U."}
+- {id: "m7b-m2", at: asemenea, sec: asemenea, t: tf, q: "ΔDBA și ΔABC au unghiul B comun.", a: true, e: "B este vârf al ambelor triunghiuri, între BA și BC (D ∈ BC)."}
+- {id: "m7b-m3", at: teorema, sec: teorema, t: num, q: "În ΔABC, ∢A = 90°, AD ⊥ BC, BC = 16 cm și BD = 9 cm. Câți centimetri are AB?", a: 12, e: "AB² = 16 · 9 = 144, deci AB = 12 cm."}
+- {id: "m7b-m4", at: teorema, sec: teorema, t: mcq, q: "Teorema catetei pentru cateta AC (în ΔABC cu ∢A = 90°, AD ⊥ BC) este:", o: ["AC² = BC · BD", "AC² = BC · CD", "AC² = BD · CD", "AC = BC · CD"], a: 1, e: "Pentru AC folosești proiecția ei pe ipotenuză, CD."}
+- {id: "m7b-m5", at: reciproce, sec: reciproce, t: tf, q: "Dacă D ∈ BC, AD ⊥ BC și AB² = BC · BD, atunci triunghiul ABC este dreptunghic în A.", a: true, e: "Prima reciprocă a teoremei catetei."}
+- {id: "m7b-m6", at: medii, sec: medii, t: num, q: "Care este media geometrică a numerelor 4 și 25?", a: 10, e: "√(4 · 25) = √100 = 10."}
+- {id: "m7b-m7", at: medii, sec: medii, t: num, q: "Care este media aritmetică a numerelor 4 și 26?", a: 15, e: "(4 + 26) : 2 = 15."}
+- {id: "m7b-m8", at: probleme, sec: probleme, t: num, q: "Ipotenuza unui triunghi dreptunghic are 36 cm, iar proiecția unei catete pe ea are 4 cm. Câți centimetri are cateta?", a: 12, e: "Cateta² = 36 · 4 = 144, deci 12 cm."}
+- {id: "m7b-1", at: final, sec: teorema, t: num, q: "Ipotenuza unui triunghi dreptunghic are 50 cm, iar proiecția unei catete pe ea are 18 cm. Câți centimetri are acea catetă?", a: 30, e: "Cateta² = 50 · 18 = 900, deci 30 cm."}
+- {id: "m7b-2", at: final, sec: teorema, t: num, q: "Cateta AB = 15 cm, iar ipotenuza BC = 25 cm. Câți centimetri are proiecția BD a catetei AB pe ipotenuză?", a: 9, e: "225 = 25 · BD ⇒ BD = 9 cm."}
+- {id: "m7b-3", at: final, sec: probleme, t: num, q: "În ΔABC, ∢A = 90°, BC = 25 cm și AB = 15 cm. Câți centimetri are AC?", a: 20, e: "BD = 9, CD = 16, AC² = 25 · 16 = 400, AC = 20 cm (sau cu Pitagora: 625 − 225 = 400)."}
+- {id: "m7b-4", at: final, sec: teorema, t: tf, q: "Într-un triunghi dreptunghic, pătratul unei catete este egal cu produsul dintre ipotenuză și proiecția acestei catete pe ipotenuză.", a: true, e: "Aceasta este teorema catetei."}
+- {id: "m7b-5", at: final, sec: teorema, t: tf, q: "Dacă AD ⊥ BC în ΔABC dreptunghic în A, atunci AB² = BC · CD.", a: false, e: "Corect: AB² = BC · BD. Pentru AB, proiecția este BD; CD este proiecția lui AC."}
+- {id: "m7b-6", at: final, sec: probleme, t: num, q: "Un triunghi dreptunghic are ipotenuza de 20 cm și proiecțiile catetelor de 5 cm și 15 cm. Câți centimetri are cea mai mică catetă?", a: 10, e: "Cateta² = 20 · 5 = 100, deci cateta mică are 10 cm."}
+- {id: "m7b-7", at: final, sec: medii, t: mcq, q: "Pentru a = 2 și b = 8, care este ordinea corectă a mediilor (armonică, geometrică, aritmetică)?", o: ["3,2 < 4 < 5", "4 < 3,2 < 5", "5 < 4 < 3,2", "3,2 < 5 < 4"], a: 0, e: "Media armonică: 2 · 16 : 10 = 3,2; geometrică: √16 = 4; aritmetică: 5."}
+- {id: "m7b-8", at: final, sec: reciproce, t: match, q: "Potrivește (ΔABC cu ∢A = 90°, AD ⊥ BC).", pairs: [["AB²", "BC · BD"], ["AC²", "BC · CD"], ["AD²", "BD · CD"], ["BC²", "AB² + AC²"]], e: "Teorema catetei (primele două), teorema înălțimii și teorema lui Pitagora."}
