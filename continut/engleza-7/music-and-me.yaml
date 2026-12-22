@@ -1,0 +1,129 @@
+slug: music-and-me
+titlu: "Self-esteem: Music and me"
+eticheta: "Limba engleză · Unitatea 6 · Lecția 5 din 11"
+intrebare: "Cât de „muzical” ești? Și ce faci când ești trist sau încântat?"
+intro: "**Rubrica Self-esteem** și **Functions**: cum întrebi și cum spui ce simți (*How do you feel? What's wrong? Are you OK? I feel excited / worried / happy / silly*), cum vorbești despre muzica ta (*lyrics, melody, taste in music, memories*) și un chestionar scris de noi. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Music and me, engleză clasa a VII-a: asking about feelings, cuvinte pentru sentimente, lyrics și melody, un chestionar și dialoguri despre muzică."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o inimă cu note muzicale și căști"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 330C70 230 70 120 140 100c40-12 60 14 60 40 0-26 20-52 60-40 70 20 70 130-60 230z" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M165 195v55M165 195l50-10v55" stroke="#b4530a" stroke-width="9" fill="none"/><circle cx="153" cy="252" r="12" fill="#b4530a"/><circle cx="203" cy="242" r="12" fill="#b4530a"/></svg>
+ghiceste:
+  intrebare: "Ce întrebi un prieten care pare supărat?"
+  variante: "a) What's wrong? · b) How old are you? · c) What time is it?"
+  raspuns: |
+    **a)** *What's wrong?* (ce s-a întâmplat?) sau *Are you OK?* arată că te interesează cum se simte.
+sectiuni:
+- id: sentimente
+  titlu: "Asking about feelings"
+  toc: Sentimente
+  md: |
+    Ca să întrebi pe cineva cum se simte, folosești întrebări scurte; pentru răspuns spui *I feel + adjectiv*.
+
+    :::cards
+    **How do you feel?** = Cum te simți?
+    **What's wrong?** = Ce s-a întâmplat?
+    **Are you OK?** = Ești bine?
+    **You look sad.** = Pari trist.
+    **I feel excited.** = Mă simt încântat.
+    **I'm worried.** = Sunt îngrijorat.
+    **I feel silly.** = Mă simt ridicol.
+    **I'm feeling down.** = Mă simt deprimat.
+    :::
+
+    Alte adjective: *happy* (fericit), *bored* (plictisit), *tired* (obosit), *nervous* (emoționat), *angry* (furios). Rețineți construcția **make + obiect + verb simplu**: *Music **makes me feel** better.* (fără *to*).
+
+    [[lab sentimente]]
+
+    [[mini]]
+- id: muzica-mea
+  titlu: "Muzica și eu"
+  toc: Muzica
+  md: |
+    Manualul cere să discuți în perechi: dacă ești de acord cu scorul, ce asculți când ești trist, ce cântece au amintiri speciale, versurile preferate. Cuvinte necesare:
+
+    :::cards
+    ***lyrics*** = versurile unui cântec
+    ***melody*** = melodia
+    ***taste in music*** = gustul muzical
+    ***memories*** = amintiri
+    ***fashion*** = modă, haine
+    ***music mad*** = pasionat de muzică
+    :::
+
+    :::box Chestionar scurt (scris de noi): Ești „music mad”?
+    **1.** I listen to music every day. **2.** I know the lyrics of my favourite songs. **3.** I have memories connected to some songs. **4.** I choose my clothes by my taste in music. **5.** I can't live without music.
+    Pentru fiecare, spune **yes** sau **no**. 0–1 *yes*: muzica e un hobby. 2–3 *yes*: e o parte importantă din viața ta. 4–5 *yes*: muzica e lumea ta.
+    :::
+
+    :::rezolvat Exemplu rezolvat: întrebare și răspuns despre sentimente
+    *You look sad. What's wrong?* — *I'm worried about my exam.* Ce replică de încurajare poți da?
+    - Observă sentimentul: *worried* = îngrijorat.
+    - Alege o replică politicoasă: *Don't worry. I'm sure you'll do well.*
+    - Răspuns: ***I'm sure you'll do well.***
+    :::
+
+    :::randul Rândul tău: forma corectă
+    *Music makes me ___ better.* (a se simți)
+    raspuns: feel
+    indiciu: După *make me* verbul vine fără *to* și fără -ing.
+    rezolvare: ***feel***: *Music makes me feel better.*
+    :::
+
+    [[mini]]
+- id: ascultare
+  titlu: "Ce știi de la test"
+  toc: Test
+  md: |
+    La rubrica de ascultare a testului ți se cer informații despre cum se simte cineva când ascultă muzică, unde o ascultă, de unde o ia și când. Fără înregistrare, antrenează-te cu întrebări despre tine:
+
+    - ***How do you feel when you hear a good new song?*** (*excited / happy / worried*)
+    - ***Where do you hear new music?*** (*on the radio / on the internet / from friends*)
+    - ***Where do you get music?*** (*I download it. / I borrow it. / I buy CDs.*)
+    - ***When do you listen to music?*** (*before I fall asleep / when I take a shower / when I do homework*)
+
+    Verbele sunt la **present simple** pentru obiceiuri: *I listen…, he downloads…*.
+
+    :::ro Muzica în viața ta
+    Ce ascultă colegii tăi în pauze? Încearcă să pui trei dintre întrebările de mai sus unui prieten, în engleză, și notează răspunsurile în caiet.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**How do you feel? What's wrong? Are you OK?** = întrebări despre sentimente."
+- "**I feel + adjectiv**: *excited, worried, happy, silly, sad*."
+- "**make me feel** = mă face să mă simt (fără *to*)."
+- "Vocabular: **lyrics, melody, taste in music, memories**."
+- "Obiceiurile se spun la **present simple**: *I listen to music when I'm happy.*"
+greseli:
+- ["Music makes me to feel better.", "Music makes me **feel** better."]
+- ["I'm feeling excite.", "I'm feeling **excited**."]
+- ["How you feel?", "**How do you** feel?"]
+glosar:
+- [feelings, "sentimente"]
+- [excited, "încântat"]
+- [worried, "îngrijorat"]
+- [silly, "ridicol, prostuț"]
+- [lyrics, "versuri"]
+- [melody, "melodie"]
+- [memories, "amintiri"]
+- [taste in music, "gust muzical"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 6, „Self-esteem: Music and me”, „Listening” și obiectivul „Functions: asking about feelings”. Chestionarul și dialogul sunt scrise de noi."
+linkuri_subsol:
+- [following-dreams.html, "Lecția anterioară: Values, Following your dreams"]
+- [rocks-greatest-failure.html, "Lecția următoare: Reading, John Otway"]
+intrebari:
+- {id: "e6e-m1", at: sentimente, sec: sentimente, t: mcq, q: "Cum întrebi dacă cineva e bine?", o: ["Are you OK?", "Are you ok you?", "How you are okay?", "Do you OK?"], a: 0, e: "Are you OK?"}
+- {id: "e6e-m2", at: sentimente, sec: sentimente, t: mcq, q: "„Worried” înseamnă…", o: ["îngrijorat", "încântat", "obosit", "plictisit"], a: 0, e: "Worried = îngrijorat."}
+- {id: "e6e-m3", at: sentimente, sec: sentimente, t: mcq, q: "„Music makes me ___ better.”", o: ["feel", "to feel", "feeling", "feels"], a: 0, e: "make me + verb simplu."}
+- {id: "e6e-m4", at: muzica-mea, sec: muzica-mea, t: mcq, q: "„Lyrics” sunt…", o: ["versurile unui cântec", "melodia", "trupa", "instrumentele"], a: 0, e: "Lyrics = versuri."}
+- {id: "e6e-m5", at: muzica-mea, sec: muzica-mea, t: mcq, q: "„Taste in music” înseamnă…", o: ["gust muzical", "sunetul unui instrument", "mâncarea de la concert", "un premiu"], a: 0, e: "Taste = gust."}
+- {id: "e6e-m6", at: ascultare, sec: ascultare, t: mcq, q: "Ce întrebare e despre loc?", o: ["Where do you hear new music?", "When do you listen to music?", "How do you feel?", "Who writes the songs?"], a: 0, e: "Where = unde."}
+- {id: "e6e-1", at: final, sec: sentimente, t: match, q: "Potrivește expresia cu sensul.", pairs: [["What's wrong?", "Ce s-a întâmplat?"], ["You look sad.", "Pari trist."], ["I feel excited.", "Mă simt încântat."], ["I'm feeling down.", "Mă simt deprimat."]], e: "Expresii despre sentimente."}
+- {id: "e6e-2", at: final, sec: sentimente, t: mcq, q: "Care e întrebarea corectă?", o: ["How do you feel?", "How you feel?", "How feel you?", "How do you feeling?"], a: 0, e: "How do you feel?"}
+- {id: "e6e-3", at: final, sec: sentimente, t: tf, q: "„Music makes me to feel better” este corectă.", a: false, e: "Corect: Music makes me feel better."}
+- {id: "e6e-4", at: final, sec: muzica-mea, t: mcq, q: "„Memories” înseamnă…", o: ["amintiri", "muzică", "sentimente", "versuri"], a: 0, e: "Memories = amintiri."}
+- {id: "e6e-5", at: final, sec: muzica-mea, t: mcq, q: "„Music mad” înseamnă…", o: ["pasionat de muzică", "supărat din cauza muzicii", "nebun", "muzician profesionist"], a: 0, e: "Mad aici = foarte pasionat."}
+- {id: "e6e-6", at: final, sec: muzica-mea, t: tf, q: "„Lyrics” și „melody” înseamnă același lucru.", a: false, e: "Lyrics = versuri; melody = melodie."}
+- {id: "e6e-7", at: final, sec: ascultare, t: mcq, q: "„I get music from friends.” Aici „get” înseamnă…", o: ["obțin", "scriu", "uit", "dau"], a: 0, e: "Get = a obține."}
+- {id: "e6e-8", at: final, sec: ascultare, t: mcq, q: "Întrebarea „When do you listen to music?” cere…", o: ["un moment", "un loc", "o persoană", "un preț"], a: 0, e: "When = când."}
