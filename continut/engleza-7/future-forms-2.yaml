@@ -1,0 +1,102 @@
+slug: future-forms-2
+titlu: "Grammar: Future forms (2)"
+eticheta: "Limba engleză · Unitatea 10 · Lecția 3 din 13"
+intrebare: "„It's going to rain!” sau „It will rain!”: care e diferența?"
+intro: "**Grammar**: *Future forms (2)*. Zece utilizări ale viitorului: *prezent simplu* pentru orare, *prezent continuu* pentru aranjamente, *going to* pentru predicții cu dovezi și pentru planuri, *will* pentru predicții din părere, *when / as soon as / before / until + prezent* (nu *will*). Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Future forms (2) în engleză, clasa a VII-a: will, going to, prezent simplu și continuu pentru viitor, as soon as / when + prezent, cu reguli și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un ceas"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="120" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M200 200V120M200 200l55 30" stroke="#b4530a" stroke-width="14" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "„Look at those black clouds! It ___ rain.”"
+  variante: "a) will · b) is going to · c) rains"
+  raspuns: |
+    **b)** Ai dovadă în fața ochilor (nori negri): *is going to*.
+sectiuni:
+- id: reguli
+  titlu: "Cele șapte reguli"
+  toc: Regulile
+  md: |
+    :::cards
+    ***My dad arrives tomorrow at 8.*** (prezent simplu) = fapte viitoare sigure, orare.
+    ***The film starts in two minutes.*** (prezent simplu) = program fix.
+    ***Look at those clouds! It's going to rain.*** (going to) = predicție cu dovezi.
+    ***I think it will rain this weekend.*** (will) = predicție din părere.
+    ***I'm going to learn to swim.*** (going to) = plan, intenție.
+    ***We're seeing friends on Saturday.*** (prezent continuu) = aranjament.
+    ***When I get paid, I'll buy a camera.*** (when + prezent) = după when, as soon as, before, after, until nu folosim *will*.
+    :::
+
+    [[lab forme2]]
+
+    [[mini]]
+- id: exercitii
+  titlu: "Exerciții"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: alege forma
+    *You've filled that glass too full! You ___ it.* (spill)
+    - Ai dovadă în față (paharul e prea plin) → **going to**.
+    - Răspuns: ***are going to spill***
+    :::
+
+    :::randul Rândul tău: completează
+    *I'll call you as soon as I ___ home.* (get)
+    raspuns: get
+    indiciu: După *as soon as* nu folosim *will*.
+    rezolvare: ***get***
+    :::
+
+    Alte exerciții: *The film starts in two minutes.* · *We'll stop at the market before we go home.* · *Today's lunch break is five minutes shorter than usual.*
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    La test completezi propoziții cu verbul în forma corectă (uneori sunt posibile două forme). Întreabă-te: orar? dovadă? părere? plan? aranjament? după *when / before / until*?
+
+    :::test
+    *When I get paid, I ___ (buy) a new camera.* → ***'ll buy***.
+    ---
+    Diferența dintre *will* și *going to* nu e mereu clară: la planuri și predicții apropiate ambele sunt uneori posibile; la test te ghidează indiciile (dovezi, părere, plan).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Prezent simplu**: fapte viitoare și orare."
+- "**Going to**: dovezi și planuri; **will**: părere."
+- "**Prezent continuu**: aranjamente."
+- "După **when, before, after, until, as soon as**: prezent (nu *will*)."
+- "Verifică **dovezile** (nori, pahar prea plin)."
+greseli:
+- ["When I will get paid, …", "When I **get** paid, …"]
+- ["It will rain! (nori negri)", "It **is going to** rain!"]
+glosar:
+- ["It starts at 8", "Începe la 8."]
+- ["It's going to rain", "O să plouă."]
+- ["It will rain", "Probabil va ploua."]
+- ["I'm seeing friends", "Mă văd cu prieteni."]
+- ["when I get paid", "când voi fi plătit"]
+- ["as soon as", "îndată ce"]
+- ["before we go", "înainte să plecăm"]
+- ["until she arrives", "până vine"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 10. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [new-perspective.html, "Lecția anterioară: Values: A different perspective"]
+- [about-to-off-to.html, "Lecția următoare: Vocabulary: about to, off to, on the point of"]
+intrebari:
+- {id: "e10c-m1", at: reguli, sec: reguli, t: mcq, q: "Pentru orare folosim…", o: ["prezent simplu", "will", "going to", "prezent continuu"], a: 0, e: "Orare."}
+- {id: "e10c-m2", at: reguli, sec: reguli, t: mcq, q: "Pentru predicții cu dovezi folosim…", o: ["going to", "will", "prezent simplu", "trecut"], a: 0, e: "Dovezi."}
+- {id: "e10c-m3", at: reguli, sec: reguli, t: mcq, q: "„When I ___ paid, I'll buy a camera.”", o: ["get", "will get", "got", "am getting"], a: 0, e: "Prezent."}
+- {id: "e10c-m4", at: reguli, sec: reguli, t: mcq, q: "Pentru aranjamente folosim…", o: ["prezent continuu", "will", "going to", "prezent simplu"], a: 0, e: "Aranjament."}
+- {id: "e10c-m5", at: exercitii, sec: exercitii, t: mcq, q: "„Careful! You ___ that glass.” (spill, dovadă)", o: ["are going to spill", "will spill", "spill", "spilled"], a: 0, e: "Going to."}
+- {id: "e10c-m6", at: exercitii, sec: exercitii, t: mcq, q: "„The film ___ in two minutes.”", o: ["starts", "will start now", "is start", "start"], a: 0, e: "Orar."}
+- {id: "e10c-1", at: final, sec: reguli, t: match, q: "Potrivește.", pairs: [["orar", "prezent simplu"], ["dovezi", "going to"], ["părere", "will"], ["aranjament", "prezent continuu"]], e: "Reguli."}
+- {id: "e10c-2", at: final, sec: reguli, t: tf, q: "După as soon as se folosește will.", a: false, e: "Prezent simplu."}
+- {id: "e10c-3", at: final, sec: test, t: mcq, q: "„I think it ___ rain this weekend.”", o: ["will", "is raining", "rains", "is going"], a: 0, e: "Părere."}
+- {id: "e10c-4", at: final, sec: test, t: mcq, q: "„We ___ friends on Saturday.” (aranjament)", o: ["are seeing", "will saw", "see always", "seeing"], a: 0, e: "Aranjament."}
+- {id: "e10c-5", at: final, sec: exercitii, t: mcq, q: "„We'll stop at the market before we ___ home.”", o: ["go", "will go", "are going", "went"], a: 0, e: "Before + prezent."}
+- {id: "e10c-6", at: final, sec: test, t: tf, q: "Uneori sunt posibile două forme corecte.", a: true, e: "Da."}
+- {id: "e10c-7", at: final, sec: reguli, t: mcq, q: "„Today's lunch break ___ five minutes shorter.”", o: ["is", "will be being", "are", "were"], a: 0, e: "Fapt."}

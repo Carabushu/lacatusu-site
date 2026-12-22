@@ -1,0 +1,104 @@
+slug: bright-side-blog
+titlu: "Reading: It's all about the positivity"
+eticheta: "Limba engleză · Unitatea 10 · Lecția 1 din 13"
+intrebare: "Paharul e pe jumătate plin sau pe jumătate gol? Contează pentru cum te simți?"
+intro: "**Reading**: o postare de blog despre atitudine (*attitude*), scrisă de noi: *optimist* și *pessimist*, povestea unui șofer de autobuz, Marco, care rămâne vesel când autobuzul se strică. Răspunzi la întrebări (*T/F*) și corectezi propozițiile false. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Always look on the bright side în engleză, clasa a VII-a: blog despre atitudine, optimist și pessimist, o poveste scrisă de noi, cu vocabular și întrebări True/False."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un bec"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 60a90 90 0 0 1 50 165v40h-100v-40A90 90 0 0 1 200 60z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M160 290h80M170 320h60" stroke="#b4530a" stroke-width="12" stroke-linecap="round"/><path d="M200 140v60" stroke="#f0a05a" stroke-width="12" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Optimist sau pesimist: cine vede un nor ca pe o amenințare?"
+  variante: "a) optimistul · b) pesimistul · c) amândoi"
+  raspuns: |
+    **b)** Pesimistul se așteaptă la lucruri rele (*It's going to rain!*); optimistul caută partea bună.
+sectiuni:
+- id: blog
+  titlu: "Postarea de blog"
+  toc: Blogul
+  md: |
+    Postarea e **scrisă de noi**; Marco e un personaj inventat.
+
+    :::box Take #17: It's all about the positivity
+    ***Today's take is about attitude. Many of my friends are pessimists: they always say, 'It's going to rain!' But it matters how we see things. Here's a story. Marco drives a bus. One morning the bus broke down in the middle of the city. Marco said to the passengers: 'Well, we are not going anywhere for a while, so let's sing!' The passengers laughed and some of them sang, too. Marco phoned for help, and a new bus arrived after thirty minutes. Nobody was angry. Marco says: 'Every day has good and bad moments. I choose to be in a good mood.' So let's try to think more positively, dear readers!***
+    :::
+
+    [[lab blog]]
+
+    [[mini]]
+- id: adevarat
+  titlu: "True sau False?"
+  toc: T/F
+  md: |
+    :::rezolvat Exemplu rezolvat: True sau False?
+    *The bus arrived on time.* (T/F)
+    - Textul: autobuzul **s-a stricat**.
+    - Afirmația nu e adevărată → **F**.
+    - Corectat: ***The bus broke down.***
+    :::
+
+    :::randul Rândul tău: completează
+    *Marco chooses to be in a good ___.* (stare de spirit)
+    raspuns: mood
+    indiciu: *Good mood.*
+    rezolvare: ***mood***
+    :::
+
+    Alte afirmații: *Marco's passengers were angry.* (F: laughed) · *A new bus arrived after thirty minutes.* (T).
+
+    [[mini]]
+- id: atitudine
+  titlu: "Optimist și pesimist"
+  toc: Atitudinea
+  md: |
+    :::cards
+    ***an optimist*** = un optimist (vede partea bună)
+    ***a pessimist*** = un pesimist (se așteaptă la rău)
+    ***attitude*** = atitudine
+    ***in a good mood*** = bine dispus
+    ***It matters how we see things.*** = Contează cum privim lucrurile.
+    :::
+
+    :::test
+    La test: **T/F** după text și corectezi propozițiile false (*Marco chooses a bad mood* → *Marco chooses a good mood*).
+    ---
+    Cercetătorii (psihologia pozitivă) spun că optimismul ajută, dar nu înlocuiește ajutorul real când ai o problemă serioasă; bunul-simț și prudența contează tot.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**optimist** = vede partea bună; **pessimist** = se așteaptă la rău."
+- "**attitude** = atitudine; **mood** = stare de spirit."
+- "**It matters how we see things.**"
+- "La **T/F** corectezi propoziția falsă cu informația din text."
+- "**Every day has good and bad moments.**"
+greseli:
+- ["an optimist is always sad", "an optimist **looks on the bright side**"]
+- ["in good mode", "in a good **mood**"]
+glosar:
+- ["an optimist", "un optimist"]
+- ["a pessimist", "un pesimist"]
+- ["attitude", "atitudine"]
+- ["in a good mood", "bine dispus"]
+- ["break down", "a se strica (mașina)"]
+- ["a passenger", "un pasager"]
+- ["It matters", "Contează."]
+- ["positive", "pozitiv"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 10. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [new-perspective.html, "Lecția următoare: Values: A different perspective"]
+intrebari:
+- {id: "e10a-m1", at: blog, sec: blog, t: mcq, q: "„Optimist” înseamnă…", o: ["vede partea bună", "se plânge", "e supărat", "e obosit"], a: 0, e: "Optimist."}
+- {id: "e10a-m2", at: blog, sec: blog, t: mcq, q: "„Pessimist” înseamnă…", o: ["se așteaptă la rău", "e fericit", "e liniștit", "e curajos"], a: 0, e: "Pessimist."}
+- {id: "e10a-m3", at: adevarat, sec: adevarat, t: mcq, q: "Ce s-a întâmplat cu autobuzul?", o: ["s-a stricat", "a fost vândut", "a ajuns devreme", "a dispărut"], a: 0, e: "Broke down."}
+- {id: "e10a-m4", at: adevarat, sec: adevarat, t: mcq, q: "Ce a propus Marco?", o: ["să cânte", "să plece", "să se certe", "să doarmă"], a: 0, e: "Sing."}
+- {id: "e10a-m5", at: atitudine, sec: atitudine, t: mcq, q: "„Mood” înseamnă…", o: ["stare de spirit", "mâncare", "plan", "vreme"], a: 0, e: "Mood."}
+- {id: "e10a-m6", at: atitudine, sec: atitudine, t: mcq, q: "„Attitude” înseamnă…", o: ["atitudine", "altitudine", "autobuz", "avion"], a: 0, e: "Attitude."}
+- {id: "e10a-1", at: final, sec: blog, t: match, q: "Potrivește.", pairs: [["optimist", "optimist"], ["pessimist", "pesimist"], ["attitude", "atitudine"], ["mood", "stare de spirit"]], e: "Cuvinte."}
+- {id: "e10a-2", at: final, sec: adevarat, t: tf, q: "Pasagerii s-au supărat.", a: false, e: "S-au amuzat."}
+- {id: "e10a-3", at: final, sec: adevarat, t: mcq, q: "Cât a durat până a venit un autobuz nou?", o: ["treizeci de minute", "trei ore", "zece secunde", "o zi"], a: 0, e: "Thirty minutes."}
+- {id: "e10a-4", at: final, sec: atitudine, t: mcq, q: "Cum alege Marco să fie?", o: ["bine dispus", "supărat", "grăbit", "singur"], a: 0, e: "Good mood."}
+- {id: "e10a-5", at: final, sec: atitudine, t: tf, q: "Optimismul înlocuiește ajutorul real.", a: false, e: "Nu îl înlocuiește."}
+- {id: "e10a-6", at: final, sec: blog, t: mcq, q: "Care e fraza unui pesimist?", o: ["It's going to rain!", "Let's sing!", "What a great day!", "I'm happy."], a: 0, e: "Pesimist."}
+- {id: "e10a-7", at: final, sec: atitudine, t: mcq, q: "Pentru T/F ce faci cu propoziția falsă?", o: ["o corectezi", "o ignori", "o ștergi", "o copiezi"], a: 0, e: "Corectezi."}

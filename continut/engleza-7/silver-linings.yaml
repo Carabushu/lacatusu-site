@@ -1,0 +1,110 @@
+slug: silver-linings
+titlu: "Speaking: Silver Linings"
+eticheta: "Limba engleză · Unitatea 10 · Lecția 5 din 13"
+intrebare: "„Fiecare nor are căptușeală argintie”: ce vrea să zică?"
+intro: "**Speaking**: *Silver Linings*. Expresia *Every cloud has a silver lining* înseamnă că în fiecare lucru rău e și ceva bun. Jucăm un joc: primim situații neplăcute (*you fail a test, someone spills juice on your T-shirt*) și căutăm partea bună, cu *will* și *will be doing*. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Silver Linings în engleză, clasa a VII-a: Every cloud has a silver lining, joc de vorbit despre partea bună dintr-o situație proastă, cu viitor și vocabular."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o stea"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 50l45 95 105 12-78 70 22 103-94-54-94 54 22-103-78-70 105-12z" fill="#f0a05a" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "„Every cloud has a silver lining.” Ce spune despre un nor?"
+  variante: "a) că plouă mereu · b) că în ce e rău e și ceva bun · c) că norii sunt argintii"
+  raspuns: |
+    **b)** Idiom: în orice situație proastă poți găsi ceva bun.
+sectiuni:
+- id: idiom
+  titlu: "Ce înseamnă idiomul"
+  toc: Idiomul
+  md: |
+    :::cards
+    ***Every cloud has a silver lining.*** = În orice lucru rău e și ceva bun. (căptușeala argintie a norului)
+    ***on the bright side*** = din partea bună
+    ***look on the bright side*** = privește partea bună
+    ***there's light at the end of the tunnel*** = se vede lumina de la capătul tunelului
+    :::
+
+    Exemplu: *I lost my keys. On the bright side, I'll learn to be more careful.*
+
+    [[lab idiom]]
+
+    [[mini]]
+- id: joc
+  titlu: "Jocul Silver Linings"
+  toc: Joc
+  md: |
+    :::sortare Rău sau bine?
+    nota: Pune fiecare propoziție în cutia ei.
+    cutii: situația proastă | partea bună
+    - I failed my history test. | 1 | Situație proastă.
+    - Now I know what to revise. | 2 | Partea bună.
+    - It rained all weekend. | 1 | Situație proastă.
+    - I read three books. | 2 | Partea bună.
+    - My best friend forgot my birthday. | 1 | Situație proastă.
+    - She'll surprise me later. | 2 | Partea bună.
+    :::
+
+    :::rezolvat Exemplu rezolvat: găsește partea bună
+    *Your country doesn't qualify for the football World Cup.* Ce spui?
+    - Caută ceva bun în situație.
+    - Răspuns: ***On the bright side, we will have more time for our own matches.***
+    :::
+
+    :::randul Rândul tău: completează
+    *Every cloud has a silver ___.* (căptușeală)
+    raspuns: lining
+    indiciu: *Silver lining.*
+    rezolvare: ***lining***
+    :::
+
+    [[mini]]
+- id: reguli
+  titlu: "Cum se joacă"
+  toc: Reguli
+  md: |
+    În grupuri de patru: fiecare primește o situație (*A friend forgets your birthday. Someone pours juice on your T-shirt. You fail a test. Your team loses.*). Spune partea bună cu un viitor. Un punct pentru fiecare folosire corectă a lui *will be doing*, cinci puncte pentru cel mai original răspuns.
+
+    :::test
+    La test completezi idiomul (*Every ___ has a silver lining*) și îl explici cu cuvintele tale.
+    ---
+    Expresia vine din imaginea unui nor întunecat cu margini strălucitoare când soarele e în spatele lui; nu e o regulă științifică, ci o imagine.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Every cloud has a silver lining.**"
+- "**On the bright side,…** = Din partea bună,…"
+- "**Light at the end of the tunnel** = speranță."
+- "În joc: **situația proastă** + **partea bună**."
+- "**Will be doing** pentru o acțiune în desfășurare în viitor."
+greseli:
+- ["Every cloud have a silver lining.", "Every cloud **has** a silver lining."]
+- ["silver line", "silver **lining**"]
+glosar:
+- ["Every cloud has a silver lining", "În orice rău e și ceva bun."]
+- ["on the bright side", "din partea bună"]
+- ["light at the end of the tunnel", "lumină la capătul tunelului"]
+- ["a situation", "o situație"]
+- ["optimistic", "optimist"]
+- ["original", "original"]
+- ["a point", "un punct"]
+- ["fail a test", "a pica un test"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 10. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [about-to-off-to.html, "Lecția anterioară: Vocabulary: about to, off to, on the point of"]
+- [future-continuous.html, "Lecția următoare: Grammar: Future continuous"]
+intrebari:
+- {id: "e10e-m1", at: idiom, sec: idiom, t: mcq, q: "„Silver lining” e…", o: ["partea bună dintr-o situație proastă", "un nor", "un obiect", "o piatră"], a: 0, e: "Idiom."}
+- {id: "e10e-m2", at: idiom, sec: idiom, t: mcq, q: "„On the bright side” înseamnă…", o: ["din partea bună", "în partea cealaltă", "pe întuneric", "pe stradă"], a: 0, e: "Bright side."}
+- {id: "e10e-m3", at: idiom, sec: idiom, t: mcq, q: "Completează: „Every cloud has a silver ___.”", o: ["lining", "line", "light", "lane"], a: 0, e: "Lining."}
+- {id: "e10e-m4", at: idiom, sec: idiom, t: mcq, q: "„Light at the end of the tunnel” = …", o: ["speranță", "un tren", "o mașină", "o lanternă"], a: 0, e: "Speranță."}
+- {id: "e10e-m5", at: joc, sec: joc, t: mcq, q: "Care e partea bună a unui test nereușit?", o: ["știi ce să repeți", "nu ai nimic de făcut", "nu mai înveți", "ești supărat"], a: 0, e: "Revise."}
+- {id: "e10e-m6", at: joc, sec: joc, t: mcq, q: "Ce e „situație proastă”?", o: ["I failed a test.", "I read three books.", "Now I know what to study.", "She will surprise me."], a: 0, e: "Failed."}
+- {id: "e10e-1", at: final, sec: idiom, t: match, q: "Potrivește.", pairs: [["bright side", "partea bună"], ["cloud", "nor"], ["tunnel", "tunel"], ["lining", "căptușeală"]], e: "Cuvinte."}
+- {id: "e10e-2", at: final, sec: idiom, t: tf, q: "Idiomul spune că toți norii aduc ploaie.", a: false, e: "Spune că e ceva bun."}
+- {id: "e10e-3", at: final, sec: reguli, t: mcq, q: "Cum primești un punct la joc?", o: ["folosești corect will be doing", "spui orice", "taci", "ești primul"], a: 0, e: "Will be doing."}
+- {id: "e10e-4", at: final, sec: reguli, t: mcq, q: "Cinci puncte primește…", o: ["cel mai original răspuns", "cel mai rapid", "cel mai lung", "cel mai tăcut"], a: 0, e: "Original."}
+- {id: "e10e-5", at: final, sec: joc, t: tf, q: "În joc cauți partea bună.", a: true, e: "Da."}
+- {id: "e10e-6", at: final, sec: idiom, t: mcq, q: "„Look on the bright side!” = …", o: ["Privește partea bună!", "Privește în jos!", "Pleacă!", "Taci!"], a: 0, e: "Bright side."}
+- {id: "e10e-7", at: final, sec: reguli, t: mcq, q: "Câți jucători sunt în grup?", o: ["patru", "doi", "zece", "unul"], a: 0, e: "Four."}

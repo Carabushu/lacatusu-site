@@ -1,0 +1,108 @@
+slug: new-perspective
+titlu: "Values: A different perspective"
+eticheta: "Limba engleză · Unitatea 10 · Lecția 2 din 13"
+intrebare: "Aceeași problemă, altă părere: poți privi altfel ce te supără?"
+intro: "**Values**: *Learning to see things from a different perspective*. Citești două povești scurte (scrise de noi) despre cum un profesor și o prietenă au ajutat pe cineva să-și schimbe atitudinea. Spui *ce* și *cine* l-a ajutat și gândești situații în care poți folosi aceeași idee. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "A different perspective în engleză, clasa a VII-a: cum privești o problemă altfel, două povești scrise de noi, vocabular (worry, solution, ignore, make fun of) și discuție."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o inimă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 320C70 230 70 110 140 90c40-12 60 14 60 40 0-26 20-52 60-40 70 20 70 140-60 230z" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M110 200h50l20-40 30 80 20-40h60" stroke="#f0a05a" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Dacă îți fac cu ochiul rău intenționat în clasă, ce poți face?"
+  variante: "a) te superi tot anul · b) ignori și vorbești cu un prieten · c) răspunzi la fel"
+  raspuns: |
+    **b)** În poveștile din lecție, ignorarea glumelor și sprijinul unui prieten au ajutat.
+sectiuni:
+- id: povesti
+  titlu: "Două povești"
+  toc: Poveștile
+  md: |
+    Poveștile sunt **scrise de noi**.
+
+    :::cards
+    ***Story A – Rina.*** *For a long time I worried about everything. Then my teacher said something I will never forget: 'If a problem has a solution, find it. If it hasn't, don't waste your energy on it.' It helped me change my attitude.*
+    ***Story B – Tudor.*** *I never believed in myself. A boy made fun of the things I said, so I became quiet. My best friend said: 'So what? He's rude, but that's about him, not you.' I decided to ignore him, and he stopped.*
+    :::
+
+    [[lab perspectiva]]
+
+    [[mini]]
+- id: cine
+  titlu: "Ce și cine a ajutat?"
+  toc: Cine
+  md: |
+    :::sortare Ce a ajutat?
+    nota: Alege cutia potrivită.
+    cutii: Rina (povestea A) | Tudor (povestea B)
+    - A teacher's advice | 1 | Profesorul a dat sfatul.
+    - Worried about everything | 1 | Rina se îngrijora de tot.
+    - A best friend said 'So what?' | 2 | Prietenul lui Tudor.
+    - Ignored a rude boy | 2 | Tudor l-a ignorat.
+    - 'If there is a solution, find it' | 1 | Sfatul din povestea A.
+    - Did not believe in himself | 2 | Tudor nu credea în el.
+    :::
+
+    :::rezolvat Exemplu rezolvat: cine?
+    *Who changed Rina's attitude?*
+    - În povestea A: **teacher's advice**.
+    - Răspuns: ***her teacher***
+    :::
+
+    :::randul Rândul tău: completează
+    *Tudor decided to ___ the rude boy.* (a ignora)
+    raspuns: ignore
+    indiciu: *Ignore.*
+    rezolvare: ***ignore***
+    :::
+
+    [[mini]]
+- id: aplicare
+  titlu: "Aplică ideea"
+  toc: Aplicare
+  md: |
+    Situații în care poți folosi aceste idei: *a bad mark* (verifici ce poți îmbunătăți), *a quarrel with a friend* (vorbiți calm), *rude comments online* (ignori și ceri ajutor), *a lost game* (înveți ceva).
+
+    :::test
+    La test: răspunzi **ce și cine a ajutat** persoana din text, cu propoziții complete.
+    ---
+    Ignorarea nu e mereu răspunsul: dacă cineva te rănește sau te sperie, spune unui adult (părinte, profesor).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Perspective** = punct de vedere; **attitude** = atitudine."
+- "Povestea A: **teacher's advice** (problem → solution)."
+- "Povestea B: **best friend** + **ignore** the rude boy."
+- "**make fun of** = a-și bate joc de."
+- "Dacă te rănește cineva, **spune unui adult**."
+greseli:
+- ["I ignore to him.", "I **ignore him**."]
+- ["He made fun to me.", "He **made fun of** me."]
+glosar:
+- ["a perspective", "un punct de vedere"]
+- ["a solution", "o soluție"]
+- ["ignore", "a ignora"]
+- ["make fun of", "a-și bate joc de"]
+- ["worry about", "a se îngrijora de"]
+- ["So what", "Și ce dacă?"]
+- ["believe in yourself", "a crede în tine"]
+- ["a rude boy", "un băiat nepoliticos"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 10. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [bright-side-blog.html, "Lecția anterioară: Reading: It's all about the positivity"]
+- [future-forms-2.html, "Lecția următoare: Grammar: Future forms (2)"]
+intrebari:
+- {id: "e10b-m1", at: povesti, sec: povesti, t: mcq, q: "Cine a schimbat atitudinea Rinei?", o: ["profesorul", "prietena", "mama", "un vecin"], a: 0, e: "Teacher."}
+- {id: "e10b-m2", at: povesti, sec: povesti, t: mcq, q: "Cine l-a ajutat pe Tudor?", o: ["cel mai bun prieten", "profesorul", "tatăl", "nimeni"], a: 0, e: "Best friend."}
+- {id: "e10b-m3", at: cine, sec: cine, t: mcq, q: "„Make fun of” înseamnă…", o: ["a-și bate joc de", "a ajuta", "a lăuda", "a căuta"], a: 0, e: "Make fun of."}
+- {id: "e10b-m4", at: cine, sec: cine, t: mcq, q: "„Solution” înseamnă…", o: ["soluție", "problemă", "poveste", "lecție"], a: 0, e: "Solution."}
+- {id: "e10b-m5", at: aplicare, sec: aplicare, t: mcq, q: "Dacă o glumă te rănește, ce faci?", o: ["spui unui adult", "tot ignori mereu", "te superi", "nu faci nimic"], a: 0, e: "Adult."}
+- {id: "e10b-m6", at: aplicare, sec: aplicare, t: mcq, q: "Ce faci dacă nu există soluție?", o: ["nu-ți mai faci griji", "te ceri", "plângi mereu", "renunți la școală"], a: 0, e: "Never mind."}
+- {id: "e10b-1", at: final, sec: povesti, t: match, q: "Potrivește.", pairs: [["ignore", "a ignora"], ["solution", "soluție"], ["worry", "a se îngrijora"], ["perspective", "punct de vedere"]], e: "Cuvinte."}
+- {id: "e10b-2", at: final, sec: povesti, t: tf, q: "Tudor l-a ignorat pe băiatul nepoliticos.", a: true, e: "Da."}
+- {id: "e10b-3", at: final, sec: cine, t: mcq, q: "„So what?” spune prietenul pentru că…", o: ["nu contează părerea băiatului", "vrea să se certe", "nu înțelege", "e obosit"], a: 0, e: "So what."}
+- {id: "e10b-4", at: final, sec: aplicare, t: mcq, q: "Care situație cere ajutorul unui adult?", o: ["cineva te sperie", "o notă slabă", "o minge pierdută", "o ploaie"], a: 0, e: "Adult."}
+- {id: "e10b-5", at: final, sec: aplicare, t: tf, q: "Perspectiva se poate schimba.", a: true, e: "Da."}
+- {id: "e10b-6", at: final, sec: povesti, t: mcq, q: "„Worried about everything” înseamnă…", o: ["îngrijorat de toate", "vesel", "obosit", "plecat"], a: 0, e: "Worried."}
+- {id: "e10b-7", at: final, sec: cine, t: mcq, q: "Povestea A conține sfatul…", o: ["dacă există soluție, caut-o", "nu mai merge la școală", "mănâncă mai mult", "dormi"], a: 0, e: "Solution."}

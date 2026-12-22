@@ -1,0 +1,105 @@
+slug: feelings-about-the-future
+titlu: "Vocabulary: Feelings about future events"
+eticheta: "Limba engleză · Unitatea 10 · Lecția 8 din 13"
+intrebare: "Cum spui că aștepți ceva cu nerăbdare, sau că te temi de el?"
+intro: "**Vocabulary**: *feelings about future events*: *looking forward to, positive about, a really good feeling* față de *worried about, apprehensive, a bad feeling, I'm sure I'm going to fail, a nightmare, worked up*. Le împarți în „optimism” și „pesimism / îngrijorare” și le potrivești cu situații. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Feelings about future events în engleză, clasa a VII-a: looking forward to, apprehensive, worried, a bad feeling, optimism și pesimism, cu exerciții și sortare."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o inimă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 320C70 230 70 110 140 90c40-12 60 14 60 40 0-26 20-52 60-40 70 20 70 140-60 230z" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M110 200h50l20-40 30 80 20-40h60" stroke="#f0a05a" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "„I'm looking forward to it.” Cum te simți?"
+  variante: "a) mă tem · b) aștept cu nerăbdare · c) mă plictisesc"
+  raspuns: |
+    **b)** *Look forward to* = a aștepta cu nerăbdare ceva plăcut.
+sectiuni:
+- id: cuvinte
+  titlu: "Cuvintele"
+  toc: Cuvintele
+  md: |
+    :::sortare Optimism sau pesimism / îngrijorare?
+    nota: Pune fiecare expresie în cutia ei.
+    cutii: optimism | pesimism / îngrijorare
+    - I'm really looking forward to it. | 1 | Aștept cu nerăbdare.
+    - I've got a really good feeling about this. | 1 | Sentiment bun.
+    - I feel quite positive about it. | 1 | Pozitiv.
+    - I'm sure I'm going to fail. | 2 | Sigur că voi pica.
+    - It's a nightmare. | 2 | Un coșmar.
+    - I've got a bad feeling about it. | 2 | Sentiment rău.
+    - I'm feeling quite apprehensive. | 2 | Neliniștit.
+    - I'm really worried about it. | 2 | Îngrijorat.
+    :::
+
+    [[lab sentimente]]
+
+    [[mini]]
+- id: situatii
+  titlu: "Ce situație?"
+  toc: Situații
+  md: |
+    :::rezolvat Exemplu rezolvat: ce situație?
+    *I haven't done any revision and I'm sure I'm going to fail. It's a nightmare.*
+    - Se referă la **un examen**.
+    - Răspuns: ***an exam***
+    :::
+
+    :::randul Rândul tău: completează
+    *I'm ___ forward to the holidays.* (aștept cu nerăbdare)
+    raspuns: looking
+    indiciu: *Looking forward to.*
+    rezolvare: ***looking***
+    :::
+
+    Alte situații: *a big match* (*apprehensive*), *a new school* (*positive*), *the dentist* (*a bad feeling*).
+
+    [[mini]]
+- id: tu
+  titlu: "Despre tine"
+  toc: Tu
+  md: |
+    Scrie cinci situații în care te îngrijorezi și cinci în care ești optimist, folosind expresiile din lecție. Spune apoi cum ai putea să te încurajezi.
+
+    :::test
+    La test completezi liste: *expressing optimism / expressing pessimism or worry* cu expresii din text (ex. *looking forward to*, *a bad feeling*).
+    ---
+    O mică emoție înainte de un examen e normală și te poate ajuta să te pregătești; dacă teama e foarte mare, merită discutată cu un adult.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Optimism**: *looking forward to, positive about, a good feeling*."
+- "**Pesimism / worry**: *worried, apprehensive, a bad feeling, a nightmare*."
+- "**I'm sure I'm going to fail** = sunt sigur că voi pica."
+- "**worked up** = agitat."
+- "O mică emoție e **normală**."
+greseli:
+- ["I'm looking forward to see you.", "I'm looking forward to **seeing** you."]
+- ["apprehensive = apreciat", "**apprehensive** = neliniștit"]
+glosar:
+- ["looking forward to", "aștept cu nerăbdare"]
+- ["positive about", "pozitiv în privința"]
+- ["a good feeling", "un sentiment bun"]
+- ["worried about", "îngrijorat de"]
+- ["apprehensive", "neliniștit"]
+- ["a bad feeling", "un sentiment rău"]
+- ["a nightmare", "un coșmar"]
+- ["worked up", "agitat"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 10. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [quotations-for-worriers.html, "Lecția anterioară: Reading: Quotations for worriers"]
+- [cheering-someone-up.html, "Lecția următoare: Functions: Cheering someone up"]
+intrebari:
+- {id: "e10h-m1", at: cuvinte, sec: cuvinte, t: mcq, q: "„Looking forward to” exprimă…", o: ["optimism", "pesimism", "mânie", "plictiseală"], a: 0, e: "Optimism."}
+- {id: "e10h-m2", at: cuvinte, sec: cuvinte, t: mcq, q: "„Apprehensive” înseamnă…", o: ["neliniștit", "vesel", "obosit", "mândru"], a: 0, e: "Apprehensive."}
+- {id: "e10h-m3", at: cuvinte, sec: cuvinte, t: mcq, q: "„A bad feeling about it” exprimă…", o: ["îngrijorare", "optimism", "bucurie", "somn"], a: 0, e: "Worry."}
+- {id: "e10h-m4", at: cuvinte, sec: cuvinte, t: mcq, q: "„A nightmare” înseamnă…", o: ["un coșmar", "un vis plăcut", "o plajă", "un test"], a: 0, e: "Nightmare."}
+- {id: "e10h-m5", at: situatii, sec: situatii, t: mcq, q: "„I haven't done any revision.” e despre…", o: ["un examen", "o vacanță", "o petrecere", "un meci"], a: 0, e: "Exam."}
+- {id: "e10h-m6", at: situatii, sec: situatii, t: mcq, q: "„I'm excited but a bit unsure about our chances.” e despre…", o: ["un meci important", "o fotografie", "un film", "o masă"], a: 0, e: "Match."}
+- {id: "e10h-1", at: final, sec: cuvinte, t: match, q: "Potrivește.", pairs: [["looking forward to", "aștept cu nerăbdare"], ["worried", "îngrijorat"], ["apprehensive", "neliniștit"], ["positive", "pozitiv"]], e: "Cuvinte."}
+- {id: "e10h-2", at: final, sec: cuvinte, t: tf, q: "„I'm sure I'm going to fail” exprimă pesimism.", a: true, e: "Da."}
+- {id: "e10h-3", at: final, sec: tu, t: mcq, q: "Cum spui „aștept cu nerăbdare să te văd”?", o: ["I'm looking forward to seeing you.", "I'm looking forward to see you.", "I look forward see you.", "I'm forward seeing you."], a: 0, e: "-ing."}
+- {id: "e10h-4", at: final, sec: tu, t: mcq, q: "O mică emoție înainte de test este…", o: ["normală", "periculoasă mereu", "interzisă", "rară"], a: 0, e: "Normală."}
+- {id: "e10h-5", at: final, sec: situatii, t: tf, q: "„A really good feeling about this” e optimism.", a: true, e: "Da."}
+- {id: "e10h-6", at: final, sec: cuvinte, t: mcq, q: "„Worked up” înseamnă…", o: ["agitat", "liniștit", "somnoros", "vesel"], a: 0, e: "Worked up."}
+- {id: "e10h-7", at: final, sec: tu, t: mcq, q: "Dacă teama e foarte mare, ce faci?", o: ["vorbești cu un adult", "taci", "te ascunzi", "renunți"], a: 0, e: "Adult."}
