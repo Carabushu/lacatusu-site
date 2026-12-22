@@ -1,0 +1,92 @@
+<div class="lab" id="lab-thales">
+<h3>Laborator: paralela DE și rapoartele</h3>
+<div class="tabs"><button data-m="th" aria-pressed="true">Thales</button><button data-m="rec" aria-pressed="false">Reciproca</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 290" role="img" aria-label="Triunghiul ABC cu vârfurile mobile și punctele D pe AB și E pe AC; se compară rapoartele AD/DB și AE/EC" style="touch-action:none;max-width:560px;margin:0 auto"></svg>
+<div class="ctrl">
+<label style="display:block;font-size:15px">Poziția lui D pe AB: <input type="range" min="10" max="90" step="1" value="40" data-s="t" style="width:100%;accent-color:var(--acc)"></label>
+<label style="display:block;font-size:15px" data-rec>Poziția lui E pe AC: <input type="range" min="10" max="90" step="1" value="55" data-s="s" style="width:100%;accent-color:var(--acc)"></label>
+</div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Lungimile sunt măsurate pe desen (1 cm = 25 de puncte ale desenului) și rotunjite.</p>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const dist = (P, Q) => Math.hypot(P[0] - Q[0], P[1] - Q[1]);
+const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
+const lerp = (P, Q, t) => [P[0] + (Q[0] - P[0]) * t, P[1] + (Q[1] - P[1]) * t];
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const L = (p, q, c, w, da) => `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${c}" stroke-width="${w}" ${da ? 'stroke-dasharray="7 5"' : ''} stroke-linecap="round"/>`;
+const dot = (p, n, c, dx = 0, dy = -10) => `<circle cx="${p[0]}" cy="${p[1]}" r="4.5" fill="${c}"/>` + T(p[0] + dx, p[1] + dy, n, `font-size="16" font-weight="700" text-anchor="middle" fill="${c}"`);
+const poly = (Q, fill, st, w = 3) => `<polygon points="${Q.map(p => p.map(n => Math.round(n * 10) / 10).join(',')).join(' ')}" fill="${fill}" stroke="${st}" stroke-width="${w}" stroke-linejoin="round"/>`;
+const handles = P => P.map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="11" fill="var(--acc)" stroke="#fff" stroke-width="2"/>`).join('');
+function dragger(svg, pts, cb, lim) {
+  let act = -1;
+  const pos = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; };
+  svg.addEventListener('pointerdown', e => { const q = pos(e); let best = -1, bd = 36; pts.forEach((p, i) => { const d = dist(p, q); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; let q = pos(e); q = [Math.max(12, Math.min(388, q[0])), Math.max(12, Math.min(+svg.viewBox.baseVal.height - 12, q[1]))]; if (lim) q = lim(act, q); if (q) { pts[act] = q; cb(); } });
+  const up = () => { if (act >= 0) { act = -1; cb(true); } };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const lab = document.getElementById('lab-thales'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), ctrl = lab.querySelector('.ctrl');
+const P = [[200, 50], [50, 255], [350, 255]], U = 25;
+let mode = 'th', t = 40, s = 55;
+function draw() {
+  if (mode === 'pr') return;
+  const [A, B, C] = P, D = lerp(A, B, t / 100), E = lerp(A, C, (mode === 'th' ? t : s) / 100);
+  let g = poly(P, 'rgba(15,110,120,.12)', 'currentColor');
+  g += L(D, E, '#d4730a', 4) + L(B, C, '#0b4f8a', 4) + dot(D, 'D', '#d4730a', -14, 4) + dot(E, 'E', '#d4730a', 14, 4);
+  g += T(A[0], A[1] - 12, 'A', 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"') + T(B[0] - 14, B[1] + 20, 'B', 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"') + T(C[0] + 14, C[1] + 20, 'C', 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"');
+  g += handles(P);
+  svg.innerHTML = g;
+  const ad = dist(A, D) / U, db = dist(D, B) / U, ae = dist(A, E) / U, ec = dist(E, C) / U;
+  if (mode === 'th') {
+    out.innerHTML = `DE ∥ BC (construită așa). AD = <b>${f1(ad)}</b>, DB = <b>${f1(db)}</b>, AE = <b>${f1(ae)}</b>, EC = <b>${f1(ec)}</b> cm.<br>AD / DB = <b>${f2(ad / db)}</b> și AE / EC = <b>${f2(ae / ec)}</b>: <b>rapoartele sunt egale</b>, oricum ai trage de vârfuri sau de cursor.`;
+  } else {
+    const r1 = ad / (ad + db), r2 = ae / (ae + ec), eq = Math.abs(t - s) < 1;
+    out.innerHTML = `AD / AB = <b>${f2(r1)}</b> și AE / AC = <b>${f2(r2)}</b>.<br>${eq ? OK('Rapoartele sunt egale, deci, după reciproca teoremei lui Thales, <b>DE ∥ BC</b> (vezi că DE e paralelă cu BC).') : NO('Rapoartele sunt diferite, deci <b>DE nu este paralelă cu BC</b>: dreapta DE ar întâlni BC mai departe.')}<br>Mută-l pe E până când cele două rapoarte devin egale.`;
+  }
+}
+const FIG = [[200, 50], [50, 255], [350, 255]];
+function show(it) {
+  const [A, B, C] = FIG, D = lerp(A, B, it.t), E = lerp(A, C, it.s);
+  let g = poly(FIG, 'rgba(15,110,120,.12)', 'currentColor') + L(D, E, '#d4730a', 4) + L(B, C, '#0b4f8a', 4) + dot(D, 'D', '#d4730a', -14, 4) + dot(E, 'E', '#d4730a', 14, 4);
+  g += T(A[0], A[1] - 12, 'A', 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"') + T(B[0] - 14, B[1] + 20, 'B', 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"') + T(C[0] + 14, C[1] + 20, 'C', 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"');
+  svg.innerHTML = g;
+}
+function gen(i) {
+  const k = i % 5, m = 2 + R(3), a = 1 + R(3), b = a + 1 + R(3);
+  if (k === 0) { const n = 2 + R(3); const o = opts(b * n + ' cm', [a * n + ' cm', (a + b) * n + ' cm', b + n + ' cm']); return {t: .4, s: .4, q: `DE ∥ BC, AD = ${a * m} cm, DB = ${b * m} cm, AE = ${a * n} cm. Cât este EC?`, ...o, e: `Thales: AD / DB = AE / EC, adică ${a * m} / ${b * m} = ${a * n} / EC, deci EC = ${b * n} cm.`}; }
+  if (k === 1) { const o = opts('Da', ['Nu', 'Nu se poate ști', 'Doar dacă AB = AC']); return {t: .4, s: .4, q: `AD = ${a * m} cm, DB = ${b * m} cm, AE = ${a * 2} cm, EC = ${b * 2} cm. Este DE ∥ BC?`, ...o, e: `AD / DB = ${a}/${b} și AE / EC = ${a}/${b}: rapoartele sunt egale, deci DE ∥ BC (reciproca teoremei lui Thales).`}; }
+  if (k === 2) { const o = opts('Nu', ['Da', 'Nu se poate ști', 'Doar dacă AB = AC']); return {t: .4, s: .55, q: `AD = ${a * m} cm, DB = ${b * m} cm, AE = ${a * 2 + 1} cm, EC = ${b * 2} cm. Este DE ∥ BC?`, ...o, e: `AD / DB = ${a}/${b}, dar AE / EC = ${a * 2 + 1}/${b * 2}: rapoartele nu sunt egale, deci DE nu este paralelă cu BC.`}; }
+  if (k === 3) { const ab = (a + b) * m, ac = (a + b) * (m + 1); const o = opts(a * (m + 1) + ' cm', [b * (m + 1) + ' cm', a * m + ' cm', ac + ' cm']); return {t: .4, s: .4, q: `DE ∥ BC, AB = ${ab} cm, AD = ${a * m} cm și AC = ${ac} cm. Cât este AE?`, ...o, e: `Thales în forma AD / AB = AE / AC: ${a * m} / ${ab} = AE / ${ac}, deci AE = ${a * (m + 1)} cm.`}; }
+  const c1 = 2 * a + 2, ans = 2 * c1 + 2 * b, o = opts(String(ans), [String(c1 + b), String(2 * b), String(2 * c1)]); return {t: .4, s: .4, q: `DE ∥ BC, AD = ${c1} cm, DB = ${b} cm și AE = ${2 * c1} cm. Cât este AC, în cm?`, ...o, e: `AD / DB = AE / EC ⇒ ${c1} / ${b} = ${2 * c1} / EC ⇒ EC = ${2 * b} cm. AC = AE + EC = ${ans} cm.`};
+}
+lab.querySelectorAll('[data-s]').forEach(i => i.addEventListener('input', () => { if (i.dataset.s === 't') t = +i.value; else s = +i.value; draw(); }));
+function upd() { ctrl.style.display = mode === 'pr' ? 'none' : ''; lab.querySelector('[data-rec]').style.display = mode === 'rec' ? 'block' : 'none'; }
+dragger(svg, P, draw, (i, q) => mode === 'pr' ? null : q);
+modes(lab, m => { mode = m; upd(); if (m === 'pr') quizRunner(out, gen, show); else draw(); });
+upd(); draw();
+}
+</script>

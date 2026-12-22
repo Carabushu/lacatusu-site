@@ -1,0 +1,75 @@
+<div class="lab" id="lab-raport">
+<h3>Laborator: raportul nu depinde de unitate</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<div class="ctrl">
+<svg viewBox="0 0 400 130" role="img" aria-label="Două segmente, AB și CD, desenate unul sub altul, cu lungimile alese de tine"></svg>
+<label style="display:block;font-size:15px">AB: <input type="range" min="10" max="200" step="5" value="120" data-s="ab" style="width:100%;accent-color:var(--acc)"></label>
+<label style="display:block;font-size:15px">CD: <input type="range" min="10" max="200" step="5" value="80" data-s="cd" style="width:100%;accent-color:var(--acc)"></label>
+<div class="tabs" style="margin-top:8px"><button data-u="10" aria-pressed="false">cm</button><button data-u="1" aria-pressed="true">mm</button><button data-u="100" aria-pressed="false">dm</button><button data-u="1000" aria-pressed="false">m</button></div>
+</div>
+<div class="out" aria-live="polite"></div>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const dist = (P, Q) => Math.hypot(P[0] - Q[0], P[1] - Q[1]);
+const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
+const lerp = (P, Q, t) => [P[0] + (Q[0] - P[0]) * t, P[1] + (Q[1] - P[1]) * t];
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const L = (p, q, c, w, da) => `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${c}" stroke-width="${w}" ${da ? 'stroke-dasharray="7 5"' : ''} stroke-linecap="round"/>`;
+const dot = (p, n, c, dx = 0, dy = -10) => `<circle cx="${p[0]}" cy="${p[1]}" r="4.5" fill="${c}"/>` + T(p[0] + dx, p[1] + dy, n, `font-size="16" font-weight="700" text-anchor="middle" fill="${c}"`);
+const poly = (Q, fill, st, w = 3) => `<polygon points="${Q.map(p => p.map(n => Math.round(n * 10) / 10).join(',')).join(' ')}" fill="${fill}" stroke="${st}" stroke-width="${w}" stroke-linejoin="round"/>`;
+const handles = P => P.map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="11" fill="var(--acc)" stroke="#fff" stroke-width="2"/>`).join('');
+function dragger(svg, pts, cb, lim) {
+  let act = -1;
+  const pos = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; };
+  svg.addEventListener('pointerdown', e => { const q = pos(e); let best = -1, bd = 36; pts.forEach((p, i) => { const d = dist(p, q); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; let q = pos(e); q = [Math.max(12, Math.min(388, q[0])), Math.max(12, Math.min(+svg.viewBox.baseVal.height - 12, q[1]))]; if (lim) q = lim(act, q); if (q) { pts[act] = q; cb(); } });
+  const up = () => { if (act >= 0) { act = -1; cb(true); } };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const lab = document.getElementById('lab-raport'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), ctrl = lab.querySelector('.ctrl');
+let ab = 120, cd = 80, un = 1;
+const nm = {1: 'mm', 10: 'cm', 100: 'dm', 1000: 'm'};
+const v = (x) => f2(x / un);
+function draw() {
+  let g = L([20, 40], [20 + ab * 1.8, 40], 'var(--acc)', 8) + L([20, 95], [20 + cd * 1.8, 95], '#c1121f', 8);
+  g += T(20, 28, 'AB', 'font-size="16" font-weight="700" fill="var(--acc)"') + T(20, 83, 'CD', 'font-size="16" font-weight="700" fill="#c1121f"');
+  svg.innerHTML = g;
+  const d = gcd(ab, cd), a = ab / d, b = cd / d;
+  out.innerHTML = `În <b>${nm[un]}</b>: AB = <b>${v(ab)} ${nm[un]}</b>, CD = <b>${v(cd)} ${nm[un]}</b>.<br>AB / CD = ${v(ab)} / ${v(cd)} = <b>${f2(ab / cd)}</b>${b === 1 ? '' : ' (adică ' + a + '/' + b + ')'}.<br>Schimbă unitatea: lungimile se schimbă, <b>raportul rămâne același</b>.`;
+}
+function gen() {
+  const k = R(4);
+  if (k === 0) { const a = 2 * (2 + R(8)), b = 2 * (1 + R(5)); const o = opts(f2(a / b), [f2(b / a), f2(a / b * 10), f2(a / b / 10)]); return {q: `AB = ${a} dm și CD = ${b * 10} cm. Cât este AB / CD?`, ...o, e: `Aceeași unitate: AB = ${a * 10} cm, deci AB / CD = ${a * 10} / ${b * 10} = ${f2(a / b)}.`}; }
+  if (k === 1) { const a = 3 * (1 + R(6)), b = 4 * (1 + R(5)); const o = opts(f2(a / b), [f2(b / a), f2(a * 10 / b), f2(a / (b * 10))]); return {q: `AB = ${a} m și CD = ${b} m. Cât este AB / CD?`, ...o, e: `Aceeași unitate deja: ${a} / ${b} = ${f2(a / b)}.`}; }
+  if (k === 2) { const a = 1 + R(9); const o = opts('10', ['0,1', '100', '1']); return {q: `AB = ${a} cm și CD = ${a} mm. Cât este AB / CD?`, ...o, e: `${a} cm = ${a * 10} mm, deci AB / CD = ${a * 10} / ${a} = 10.`}; }
+  const a = 2 + R(7), b = 2 + R(7); const o = opts(f2((a * 100) / (b * 10)), [f2(a / b), f2(a * 10 / b / 100), f2(a / b * 100)]); return {q: `AB = ${a} m și CD = ${b} dm. Cât este AB / CD?`, ...o, e: `${a} m = ${a * 10} dm, deci AB / CD = ${a * 10} / ${b} = ${f2(a * 10 / b)}.`};
+}
+lab.querySelectorAll('[data-s]').forEach(i => i.addEventListener('input', () => { if (i.dataset.s === 'ab') ab = +i.value; else cd = +i.value; draw(); }));
+lab.querySelectorAll('[data-u]').forEach(b => b.addEventListener('click', () => { un = +b.dataset.u; lab.querySelectorAll('[data-u]').forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); }));
+modes(lab, m => { ctrl.style.display = m === 'ex' ? '' : 'none'; if (m === 'ex') draw(); else quizRunner(out, gen); });
+draw();
+}
+</script>

@@ -1,0 +1,232 @@
+slug: criterii-asemanare
+titlu: "Criterii de asemănare a triunghiurilor. Aproximarea distanțelor"
+eticheta: "Matematică · Unitatea 6 · Lecția 4 din 4"
+intrebare: "Cum afli înălțimea unui copac fără să te urci în el?"
+intro: "Afli **trei criterii** care îți spun când două triunghiuri sunt asemenea, fără să verifici toate unghiurile și toate laturile: **U.U.**, **L.U.L.** și **L.L.L.**. Apoi vezi ce se întâmplă cu **înălțimile** și cu **ariile** și cum măsori **distanțe** pe care nu le poți măsura direct."
+durata: cam 45 de minute
+descriere: "Criterii de asemănare a triunghiurilor pentru clasa a VII-a: U.U., L.U.L., L.L.L., raportul înălțimilor, bisectoarelor și medianelor, raportul ariilor, aproximarea înălțimii unui copac și a distanței peste un lac, probleme rezolvate pas cu pas."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un copac și un băț înfipt în pământ; privirea trece pe lângă vârful bățului spre vârful copacului, formând două triunghiuri asemenea">
+  <path d="M10 330 H390" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M310 330 V90" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="310" cy="80" r="46" fill="rgba(255,255,255,.28)"/>
+  <path d="M120 330 V275" stroke="#ffd166" stroke-width="8" stroke-linecap="round"/>
+  <path d="M50 330 L120 275 L310 90" stroke="#ffd166" stroke-width="4" stroke-dasharray="9 7" fill="none"/>
+  <path d="M50 330 L120 330 L120 275Z" fill="rgba(255,209,102,.45)" stroke="#ffd166" stroke-width="5" stroke-linejoin="round"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24"><text x="38" y="346">C</text><text x="120" y="346" text-anchor="middle">B</text><text x="310" y="346" text-anchor="middle">A</text><text x="318" y="62">X</text></g>
+  <text x="200" y="388" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24" text-anchor="middle">△CBD ∼ △CAX</text>
+  </svg>
+desen_note:
+  "△CBD ∼ △CAX": "Bățul BD și copacul AX sunt amândouă verticale, iar unghiul din C e comun: două unghiuri congruente, deci triunghiurile sunt asemenea (U.U.)."
+ghiceste:
+  intrebare: "Două triunghiuri au câte un unghi de 40° și câte un unghi de 75°. Sunt asemenea?"
+  variante: "a) nu, trebuie să aibă și laturile proporționale · b) da, au aceleași unghiuri · c) nu se poate ști"
+  raspuns: |
+    **b) da.** Dacă două unghiuri sunt congruente, și al treilea este (suma unghiurilor unui triunghi e 180°): aici 180° − 40° − 75° = 65° la ambele. Triunghiuri cu unghiurile congruente sunt asemenea. Este **criteriul U.U.**, primul din lecție.
+toc_extra:
+- [distante, romania, În România]
+sectiuni:
+- id: criteriul-uu
+  titlu: "Criteriul unghi – unghi (U.U.)"
+  toc: U.U.
+  md: |
+    Definiția asemănării cere **șase** lucruri: trei unghiuri congruente și trei rapoarte egale. Bine că nu trebuie să le verifici pe toate! **Criteriile de asemănare** îți dau condiții mai scurte, care deja garantează asemănarea.
+
+    **Ordinea literelor** spune ce vârfuri corespund: în △ABC ∼ △A′B′C′, A ↔ A′, B ↔ B′, C ↔ C′, iar laturile **omoloage** se opun unghiurilor corespunzătoare.
+
+    :::box Criteriul U.U. (unghi – unghi)
+    Două triunghiuri cu **două perechi de unghiuri omoloage congruente** sunt asemenea.
+
+    **Ipoteză:** ∢A ≡ ∢A′, ∢B ≡ ∢B′. **Concluzie: △ABC ∼ △A′B′C′.**
+    :::
+
+    Al treilea unghi vine „gratis”: ∢C = 180° − ∢A − ∢B = ∢C′. Cu U.U. rezolvi rapid situații ca acestea:
+
+    :::cards
+    **Triunghiuri dreptunghice cu un unghi ascuțit egal** Au un unghi drept și încă un unghi egal: asemenea.
+    **Triunghiuri isoscele cu unghiul de la vârf egal** Unghiurile de la bază sunt și ele egale, deci sunt asemenea.
+    **Unghiuri opuse la vârf și unghiuri alterne interne** Când se taie două drepte, apar perechi de unghiuri egale: foarte des în probleme.
+    :::
+
+    :::rezolvat Exemplu rezolvat: două coarde care se taie
+    Segmentele AC și BD se taie în E, iar ∢ABE = ∢CDE = 30°. Arată că △AEB ∼ △CED.
+    - ∢ABE ≡ ∢CDE (ambele de 30°).
+    - ∢AEB ≡ ∢CED (**unghiuri opuse la vârf**).
+    - Două perechi de unghiuri congruente: **△AEB ∼ △CED (U.U.)**.
+    :::
+
+    :::randul Rândul tău: U.U.
+    △ABC ∼ △DEF, cu ∢A = ∢D = 50° și ∢B = ∢E = 70°. Câte grade are ∢F?
+    raspuns: 60 | °
+    indiciu: Al treilea unghi vine din suma de 180°. ∢F este congruent cu ∢C.
+    rezolvare: ∢C = 180° − 50° − 70° = 60°, iar ∢F ≡ ∢C, deci **∢F = 60°**.
+    :::
+
+    [[lab criterii]]
+
+    [[mini]]
+- id: lul-lll
+  titlu: "Criteriile L.U.L. și L.L.L."
+  toc: L.U.L. și L.L.L.
+  md: |
+    :::box Criteriul L.U.L. (latură – unghi – latură)
+    Două triunghiuri cu **două perechi de laturi omoloage proporționale** și **unghiurile dintre ele congruente** sunt asemenea.
+
+    **Ipoteză:** ∢A ≡ ∢A′ și **AB / A′B′ = AC / A′C′**. **Concluzie: △ABC ∼ △A′B′C′.**
+    :::
+
+    :::box Criteriul L.L.L. (latură – latură – latură)
+    Două triunghiuri cu **laturile omoloage proporționale** sunt asemenea.
+
+    **Ipoteză:** **AB / A′B′ = AC / A′C′ = BC / B′C′.** **Concluzie: △ABC ∼ △A′B′C′.**
+    :::
+
+    **Cum le alegi:** dacă ai **unghiuri**, încearcă U.U.; dacă ai **două laturi și unghiul dintre ele**, L.U.L.; dacă ai **toate cele trei laturi** ale ambelor, L.L.L. La L.U.L., unghiul trebuie să fie **între** cele două laturi: dacă e în altă parte, criteriul nu se aplică.
+
+    **De unde vin?** (ideea demonstrației). Pe semidreapta AB iei punctul D cu AD = A′B′ și duci DE ∥ BC. După teorema fundamentală, △ADE ∼ △ABC. Apoi arăți, cu ipotezele fiecărui criteriu, că △ADE ≡ △A′B′C′ (U.L.U., L.U.L. sau L.L.L., criteriile de **congruență** din clasa a VI-a): atunci △A′B′C′ este asemenea cu △ABC.
+
+    :::rezolvat Exemplu rezolvat: L.U.L., apoi o latură
+    În △ABC, AB = 8 cm, AC = 12 cm și BC = 10 cm. În △MNP, MN = 12 cm, MP = 18 cm și ∢M = ∢A. Arată că △ABC ∼ △MNP și află NP.
+    - AB / MN = 8 / 12 = **2 / 3** și AC / MP = 12 / 18 = **2 / 3**: laturile care încadrează unghiurile congruente sunt proporționale.
+    - ∢A ≡ ∢M, deci **△ABC ∼ △MNP (L.U.L.)**, cu AB / MN = BC / NP = 2 / 3.
+    - 10 / NP = 2 / 3, deci **NP = 15 cm**.
+    :::
+
+    :::randul Rândul tău: L.L.L.
+    △ABC are laturile 4 cm, 5 cm și 6 cm. △DEF are laturile 12 cm, 15 cm și 18 cm. Care este raportul de asemănare de la △ABC la △DEF, adică DE / AB?
+    raspuns: 3
+    indiciu: Compară cea mai mică latură cu cea mai mică, ș.a.m.d.
+    rezolvare: 12 / 4 = 15 / 5 = 18 / 6 = **3**: △ABC ∼ △DEF (L.L.L.).
+    :::
+
+    [[mini]]
+- id: inaltimi
+  titlu: "Înălțimi, bisectoare, mediane și arii în triunghiuri asemenea"
+  toc: Arii și înălțimi
+  md: |
+    :::box Raportul liniilor importante
+    În două triunghiuri asemenea, raportul **înălțimilor**, al **bisectoarelor** și al **medianelor** duse din vârfuri omoloage este egal cu **raportul de asemănare k**.
+    :::
+
+    De ce? Triunghiurile care apar (de exemplu △ABD și △A′B′D′, cu D, D′ picioarele înălțimilor) sunt dreptunghice și au unghiul B congruent cu B′: **U.U.**, deci AD / A′D′ = AB / A′B′ = k. Pentru bisectoare folosești tot U.U., iar pentru mediane L.U.L.
+
+    :::box Raportul ariilor
+    Raportul **ariilor** a două triunghiuri asemenea este **pătratul** raportului de asemănare: **Aria(ABC) / Aria(A′B′C′) = k²**.
+    :::
+
+    **De ce k²?** Aria unui triunghi este (baza · înălțimea) : 2. Dacă laturile sunt de k ori mai mari, atât baza, cât și înălțimea se înmulțesc cu k, deci aria se înmulțește cu k · k = **k²**. Poți vedea asta și direct în laborator: un triunghi de k ori mai mare conține **k² triunghiuri mici**.
+
+    [[lab arie]]
+
+    :::rezolvat Exemplu rezolvat: arii și perimetre
+    △ABC ∼ △DEF, DE / AB = 3 / 2. Aria lui △ABC este 24 cm², iar perimetrul lui △ABC este 20 cm. Află aria și perimetrul lui △DEF.
+    - Raportul de asemănare: **k = 3 / 2**.
+    - **Perimetrul** se înmulțește cu k: 20 · 3 / 2 = **30 cm**.
+    - **Aria** se înmulțește cu k²: 24 · 9 / 4 = **54 cm²**.
+    :::
+
+    :::randul Rândul tău: aria
+    △ABC ∼ △DEF cu raportul de asemănare DE / AB = 4. Aria lui △ABC este 5 cm². Câți cm² are aria lui △DEF?
+    raspuns: 80 | cm²
+    indiciu: Aria se înmulțește cu k², nu cu k.
+    rezolvare: k² = 16, deci aria lui △DEF este 5 · 16 = **80 cm²**.
+    :::
+
+    [[mini]]
+- id: distante
+  titlu: "Aproximarea distanțelor cu triunghiuri asemenea"
+  toc: Distanțe
+  md: |
+    Uneori nu poți măsura direct o lungime: înălțimea unui copac, a unei clădiri sau distanța dintre două puncte despărțite de un lac. Cu triunghiuri asemenea o poți **aproxima**.
+
+    **1. Înălțimea unui copac.** Punctul A este la piciorul copacului, X în vârf. La B, la a metri de A, înfigi un băț BD de b metri. Te depărtezi pe semidreapta AB până când, cu ochiul la sol, **C, D și X sunt coliniare**. Măsori BC = c. △CBD ∼ △CAX (U.U.), deci BD / AX = CB / CA, de unde **AX = b · (a + c) : c**. Cu a = 6 m, b = 1 m și c = 1,5 m obții AX = 1 · 7,5 : 1,5 = **5 m**.
+
+    [[lab copac]]
+
+    **2. Distanța peste un lac.** Casa Q și pomul P sunt de o parte și de alta a unui lac. Fixezi un punct O din care le vezi pe amândouă și măsori OP = u și OQ = v. Alegi un număr a < u (dreapta AB să nu treacă prin lac), calculezi b = a · v : u și iei A ∈ OP, B ∈ OQ cu OA = a și OB = b. Atunci **OA / OP = OB / OQ**, deci **AB ∥ PQ** (reciproca teoremei lui Thales) și **△OAB ∼ △OPQ**. Măsori AB = c și obții **PQ = c · u : a**.
+
+    :::rezolvat Exemplu rezolvat: distanța peste lac
+    Un elev măsoară OP = 320 m și OQ = 200 m. Alege a = 8 m și calculează b = 8 · 200 : 320 = 5 m. Pune A și B la OA = 8 m și OB = 5 m și măsoară AB = 2,5 m. Cât este PQ?
+    - **OA / OP = 8 / 320 = 1 / 40** și **OB / OQ = 5 / 200 = 1 / 40**: rapoartele sunt egale, deci AB ∥ PQ și △OAB ∼ △OPQ.
+    - AB / PQ = OA / OP, adică 2,5 / PQ = 1 / 40.
+    - **PQ = 2,5 · 40 = 100 m**.
+    :::
+
+    :::randul Rândul tău: umbra
+    La aceeași oră, un băț vertical de 2 m are umbra de 3 m, iar un copac are umbra de 21 m. Câți metri are înălțimea copacului?
+    raspuns: 14 | m
+    indiciu: Razele Soarelui sunt paralele, deci triunghiurile (obiect, umbră) sunt asemenea.
+    rezolvare: 2 / 3 = h / 21, deci **h = 2 · 21 : 3 = 14 m**.
+    :::
+
+    :::ro Înălțimea Palatului Parlamentului din umbră
+    Palatul Parlamentului din București are **84 m** înălțime deasupra solului (și 16 m în adâncime), după datele Camerei Deputaților. Cum ai afla înălțimea unei clădiri ca ea dacă nu ai avea planurile? Cu metoda din lecție: măsori, la aceeași oră, umbra unui băț de 1 m și umbra clădirii. **Exemplu inventat, doar pentru calcul:** dacă bățul de 1 m ar avea umbra de 0,5 m, clădirea de 84 m ar avea o umbră de 84 · 0,5 = **42 m**; invers, din umbra de 42 m ai afla că are 42 : 0,5 = 84 m.
+    :::
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: triunghiul de aur
+    În triunghiul isoscel ABC, AB = AC și ∢B = 72°. BD este bisectoarea unghiului ∢ABC, D ∈ AC. Arată că △ABC ∼ △BDC.
+    - ∢C = ∢B = 72° (triunghi isoscel), deci ∢A = 180° − 72° − 72° = **36°**.
+    - BD este bisectoare: ∢DBC = 72° : 2 = **36°** = ∢A.
+    - △ABC și △BDC au **∢C comun** (72°) și ∢A = ∢DBC = 36°: **△ABC ∼ △BDC (U.U.)**.
+    :::
+
+    :::box Exemplu rezolvat: înălțimea din unghiul drept
+    În triunghiul ABC, ∢A = 90°, iar AD ⊥ BC, D ∈ BC. Arată că △ABD ∼ △CBA și află BD dacă AB = 6 cm și BC = 9 cm.
+
+    **Rezolvare.** △ABD și △CBA au **∢B comun** și câte un unghi drept (∢ADB = ∢CAB = 90°): **U.U.** Laturile omoloage: AB ↔ CB, BD ↔ BA. Deci **BD / BA = BA / BC**, adică BD / 6 = 6 / 9 și **BD = 36 : 9 = 4 cm**. Egalitatea BA² = BD · BC o vei întâlni în unitatea următoare, „Relații metrice în triunghiul dreptunghic”.
+    :::
+
+    :::box Sfaturi pentru test
+    - La „arată că △ABC ∼ △DEF”, caută **întâi unghiuri** (opuse la vârf, comune, alterne interne, corespondente) și încearcă **U.U.**
+    - Dacă ai laturi, scrie rapoartele **în ordinea corespondenței** și verifică dacă sunt egale; la L.U.L. ai grijă ca unghiul să fie **între** laturi.
+    - **Aria**: k². **Perimetrul, înălțimile, medianele**: k. Nu le amesteca.
+    - La probleme cu **distanțe**, desenează cele două triunghiuri și scrie proporția cu laturile omoloage.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**U.U.:** două unghiuri omoloage congruente ⇒ triunghiuri **asemenea**."
+- "**L.U.L.:** două laturi omoloage **proporționale** și **unghiul dintre ele** congruent ⇒ asemenea."
+- "**L.L.L.:** trei perechi de laturi omoloage proporționale ⇒ asemenea."
+- "Înălțimile, bisectoarele și medianele omoloage au raportul **k**, perimetrele au raportul **k**, iar **ariile** au raportul **k²**."
+- "Cu triunghiuri asemenea afli **distanțe inaccesibile**: înălțimea unui copac din umbră sau distanța peste un lac."
+greseli:
+- ["La L.U.L., unghiul congruent poate fi oriunde.", "Unghiul trebuie să fie **între** cele două laturi proporționale, ca să aibă sens criteriul."]
+- ["Dacă aria se dublează, raportul de asemănare este 2.", "Raportul ariilor este **k²**: aria se dublează când k = √2. Cu k = 2 aria se înmulțește cu **4**."]
+- ["△ABC ∼ △DEF, deci perimetrele sunt în raportul k².", "Perimetrele sunt în raportul **k**; doar ariile sunt în raportul k²."]
+- ["Două laturi proporționale sunt de ajuns pentru asemănare.", "Mai trebuie **unghiul dintre ele** congruent (L.U.L.) sau a treia latură (L.L.L.)."]
+glosar:
+- [criteriu de asemănare, "condiție scurtă care garantează că două triunghiuri sunt asemenea"]
+- [criteriul U.U., "două perechi de unghiuri omoloage congruente"]
+- [criteriul L.U.L., "două laturi omoloage proporționale și unghiurile dintre ele congruente"]
+- [criteriul L.L.L., "toate laturile omoloage proporționale"]
+- [unghiuri omoloage, "unghiuri care se corespund în două triunghiuri asemenea"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 6, Lecția 4 „Criterii de asemănare a triunghiurilor. Aproximarea în practică a distanțelor folosind asemănarea”."
+- "[Clădirea Palatului Parlamentului](https://cic.cdep.ro/en/prezentare/cladire) (Camera Deputaților): înălțime 84 m deasupra solului, adâncime 16 m."
+linkuri_subsol:
+- [triunghiuri-asemenea.html, "Lecția anterioară: Triunghiuri asemenea"]
+- [asemanarea.html, "Recapitularea unității: Asemănarea triunghiurilor"]
+intrebari:
+- {id: "m6d-m1", at: criteriul-uu, sec: criteriul-uu, t: tf, q: "△ABC are ∢A = 50° și ∢B = 60°, iar △DEF are ∢D = 50° și ∢E = 60°. Atunci △ABC ∼ △DEF.", a: true, e: "Două perechi de unghiuri omoloage congruente: criteriul U.U."}
+- {id: "m6d-m2", at: criteriul-uu, sec: criteriul-uu, t: mcq, q: "Două triunghiuri dreptunghice au fiecare un unghi ascuțit de 35°. Sunt asemenea?", o: ["da, U.U.", "nu", "doar dacă sunt isoscele", "doar dacă au aceeași ipotenuză"], a: 0, e: "Au unghiul drept și unghiul de 35°: două perechi de unghiuri congruente, deci U.U."}
+- {id: "m6d-m3", at: lul-lll, sec: lul-lll, t: tf, q: "La criteriul L.U.L., unghiul congruent poate fi oricare dintre unghiurile triunghiurilor.", a: false, e: "Unghiul trebuie să fie cel dintre cele două laturi proporționale."}
+- {id: "m6d-m4", at: lul-lll, sec: lul-lll, t: num, q: "△ABC are laturile 4, 5 și 6 cm, iar △DEF are laturile de 3 ori mai mari (L.L.L.). Câți centimetri are perimetrul lui △DEF?", a: 45, e: "Perimetrul lui △ABC este 15 cm; se înmulțește cu k = 3: 45 cm."}
+- {id: "m6d-m5", at: inaltimi, sec: inaltimi, t: num, q: "△ABC ∼ △DEF cu raportul de asemănare DE / AB = 3. Înălțimea din A are 4 cm. Câți centimetri are înălțimea din D?", a: 12, e: "Înălțimile omoloage au raportul k = 3: 4 · 3 = 12 cm."}
+- {id: "m6d-m6", at: inaltimi, sec: inaltimi, t: num, q: "△ABC ∼ △DEF cu raportul de asemănare 4. Aria lui △ABC este 5 cm². Câți cm² are aria lui △DEF?", a: 80, e: "Aria se înmulțește cu k² = 16: 5 · 16 = 80 cm²."}
+- {id: "m6d-m7", at: distante, sec: distante, t: num, q: "La aceeași oră, un băț de 2 m are umbra de 3 m, iar un copac are umbra de 21 m. Câți metri are copacul?", a: 14, e: "2 / 3 = h / 21 ⇒ h = 14 m."}
+- {id: "m6d-m8", at: probleme, sec: probleme, t: num, q: "△ABC are AB = 8, AC = 12, △MNP are MN = 12, MP = 18, iar ∢A = ∢M. Dacă BC = 10 cm, câți centimetri are NP?", a: 15, e: "L.U.L.: raportul 12 / 8 = 18 / 12 = 3 / 2, deci NP = 10 · 3 / 2 = 15 cm."}
+- {id: "m6d-1", at: final, sec: lul-lll, t: mcq, q: "△ABC: AB = 6, AC = 9, ∢A = 40°. △MNP: MN = 4, MP = 6, ∢M = 40°. Ce criteriu arată că △ABC ∼ △MNP?", o: ["U.U.", "L.U.L.", "L.L.L.", "niciunul"], a: 1, e: "AB / MN = AC / MP = 3 / 2 și unghiul dintre laturi este congruent: L.U.L."}
+- {id: "m6d-2", at: final, sec: inaltimi, t: num, q: "△ABC ∼ △DEF, AB = 6 cm, DE = 9 cm, iar aria lui △ABC este 20 cm². Câți cm² are aria lui △DEF?", a: 45, e: "k = 9 / 6 = 3 / 2, k² = 9 / 4: 20 · 9 / 4 = 45 cm²."}
+- {id: "m6d-3", at: final, sec: distante, t: num, q: "Un băț de 1,5 m are, la o anumită oră, umbra de 2 m. În același moment, un copac are umbra de 12 m. Câți metri are copacul?", a: 9, e: "1,5 / 2 = h / 12 ⇒ h = 9 m."}
+- {id: "m6d-4", at: final, sec: inaltimi, t: tf, q: "Raportul ariilor a două triunghiuri asemenea este egal cu raportul de asemănare.", a: false, e: "Raportul ariilor este pătratul raportului de asemănare: k²."}
+- {id: "m6d-5", at: final, sec: distante, t: num, q: "Peste un lac: OP = 240 m, OA = 6 m, OB / OQ = OA / OP și AB = 3 m. Câți metri are PQ?", a: 120, e: "AB ∥ PQ și △OAB ∼ △OPQ: AB / PQ = OA / OP = 6 / 240 = 1 / 40, deci PQ = 3 · 40 = 120 m."}
+- {id: "m6d-6", at: final, sec: lul-lll, t: match, q: "Potrivește condiția cu criteriul sau rezultatul ei.", pairs: [["două unghiuri omoloage congruente", "U.U."], ["două laturi proporționale și unghiul dintre ele congruent", "L.U.L."], ["trei perechi de laturi proporționale", "L.L.L."], ["raportul ariilor, dacă raportul de asemănare este k", "k²"]], e: "Cele trei criterii de asemănare și raportul ariilor."}
+- {id: "m6d-7", at: final, sec: inaltimi, t: num, q: "△ABC ∼ △DEF, DE / AB = 5 / 2. Mediana din A are 6 cm. Câți centimetri are mediana din D?", a: 15, e: "Medianele omoloage au raportul k = 5 / 2: 6 · 5 / 2 = 15 cm."}
+- {id: "m6d-8", at: final, sec: probleme, t: tf, q: "În △ABC, AB = AC și ∢B = 72°. Dacă BD este bisectoarea unghiului B (D ∈ AC), atunci △ABC ∼ △BDC.", a: true, e: "∢A = 36° = ∢DBC și ∢C este comun: U.U."}
+- {id: "m6d-9", at: final, sec: probleme, t: num, q: "În △ABC, ∢A = 90°, AD ⊥ BC, AB = 6 cm și BC = 9 cm. Câți centimetri are BD?", a: 4, e: "△ABD ∼ △CBA (U.U.): BD / BA = BA / BC, deci BD = 36 : 9 = 4 cm."}

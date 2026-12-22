@@ -1,0 +1,228 @@
+slug: teorema-thales
+titlu: "Teorema lui Thales"
+eticheta: "Matematică · Unitatea 6 · Lecția 2 din 4"
+intrebare: "Cum a măsurat Thales o piramidă fără să urce pe ea?"
+intro: "Afli **teorema lui Thales** (o paralelă la o latură taie celelalte două laturi în părți proporționale), **reciproca** ei și patru lucruri pe care le poți face cu ele: **paralele neechidistante**, împărțirea unui segment în părți proporționale, **teorema bisectoarei** și diagonalele trapezului."
+durata: cam 40 de minute
+descriere: "Teorema lui Thales pentru clasa a VII-a: enunț, proporții derivate, reciproca teoremei lui Thales, paralele neechidistante, împărțirea unui segment în părți proporționale cu numere date, teorema bisectoarei, diagonalele trapezului, probleme rezolvate pas cu pas."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Triunghiul ABC cu paralela DE la baza BC; rapoartele AD supra DB și AE supra EC sunt egale">
+  <path d="M200 50 L50 300 L350 300Z" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M140 150 L260 150" stroke="#ffd166" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#ffd166"><circle cx="140" cy="150" r="8"/><circle cx="260" cy="150" r="8"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="26"><text x="200" y="36" text-anchor="middle">A</text><text x="28" y="320">B</text><text x="358" y="320">C</text><text x="108" y="156">D</text><text x="274" y="156">E</text></g>
+  <text x="200" y="372" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="26" text-anchor="middle">AD/DB = AE/EC</text>
+  </svg>
+desen_note:
+  "AD/DB = AE/EC": "Concluzia teoremei lui Thales: paralela DE la BC împarte laturile AB și AC în același raport."
+ghiceste:
+  intrebare: "În △ABC, DE ∥ BC, cu D pe AB și E pe AC. Dacă AD = 2 cm, DB = 3 cm și AE = 4 cm, cât este EC?"
+  variante: "a) 5 cm · b) 6 cm · c) 8 cm"
+  raspuns: |
+    **b) 6 cm.** Paralela DE împarte cele două laturi în același raport: **AD / DB = AE / EC**, adică 2 / 3 = 4 / EC. Rezultă EC = 3 · 4 : 2 = **6 cm**. Asta e teorema lui Thales; o vei folosi în toată unitatea.
+sectiuni:
+- id: thales
+  titlu: "Teorema lui Thales"
+  toc: Thales
+  md: |
+    :::box Teorema lui Thales
+    O **paralelă la una dintre laturile unui triunghi**, care nu conține niciun vârf al triunghiului, determină pe **celelalte două laturi** segmente **proporționale**.
+
+    **Ipoteză:** △ABC, DE ∥ BC, D ∈ AB, E ∈ AC. **Concluzie: AD / DB = AE / EC.**
+    :::
+
+    Din proporția **AD / DB = AE / EC** obții, cu **proporții derivate**, alte două forme la fel de utile:
+
+    :::cards
+    **AD / AB = AE / AC** Segmentul „de sus” raportat la toată latura: adunând numărătorul la numitor, DB devine AD + DB = AB.
+    **DB / AB = EC / AC** Segmentul „de jos” raportat la toată latura.
+    **AD / DB = AE / EC** Forma de bază, cu cele două părți ale fiecărei laturi.
+    :::
+
+    **Cum o reții:** paralela „taie” cele două laturi în același raport. Fii atent: **AD / DB** se compară „sus cu jos”, iar **AD / AB** compară „partea de sus cu întregul”; nu le amesteca (AD / DB nu este egal cu AE / AC).
+
+    **Și pe prelungiri.** Teorema rămâne adevărată dacă paralela la BC taie **prelungirile** laturilor (în partea lui A sau în partea opusă a lui BC). Atunci scrii aceleași rapoarte, cu punctele în ordinea în care apar pe dreaptă.
+
+    :::rezolvat Exemplu rezolvat: Thales cu AB și AD
+    În △ABC, DE ∥ BC, D ∈ AB, E ∈ AC. Se știe că AB = 15 cm, AD = 6 cm și AE = 8 cm. Află DB, EC și AC.
+    - **DB** = AB − AD = 15 − 6 = **9 cm**.
+    - Thales: AD / DB = AE / EC, adică 6 / 9 = 8 / EC, deci EC = 9 · 8 : 6 = **12 cm**.
+    - **AC** = AE + EC = 8 + 12 = **20 cm**. Verificare cu AD / AB = AE / AC: 6 / 15 = 8 / 20 = 0,4 ✓.
+    :::
+
+    :::randul Rândul tău: Thales
+    În △ABC, DE ∥ BC, D ∈ AB, E ∈ AC. AD = 5 cm, DB = 10 cm și AE = 4 cm. Câți centimetri are AC?
+    raspuns: 12 | cm
+    indiciu: Mai întâi EC, din AD / DB = AE / EC. Apoi AC = AE + EC.
+    rezolvare: 5 / 10 = 4 / EC, deci EC = 8 cm și AC = 4 + 8 = **12 cm**.
+    :::
+
+    [[lab thales]]
+
+    [[mini]]
+- id: reciproca
+  titlu: "Reciproca teoremei lui Thales"
+  toc: Reciproca
+  md: |
+    :::box Reciproca teoremei lui Thales
+    O dreaptă care determină pe două laturi ale unui triunghi segmente **omoloage proporționale** cu laturile este **paralelă cu a treia latură**.
+
+    **Ipoteză:** △ABC, D ∈ AB, E ∈ AC, **AD / AB = AE / AC**. **Concluzie: DE ∥ BC.**
+    :::
+
+    Teorema directă îți dă rapoarte pornind de la paralelism; **reciproca face invers**: din rapoarte egale demonstrezi că două drepte sunt paralele. Se poate demonstra prin **reducere la absurd**: dacă DE nu ar fi paralelă cu BC, ai duce prin D paralela la BC, care ar taia AC într-un alt punct F, iar Thales ar da AF / AC = AD / AB = AE / AC, deci AF = AE: F și E ar coincide, contradicție.
+
+    :::rezolvat Exemplu rezolvat: arată că două drepte sunt paralele
+    În △ABC, D ∈ AB și E ∈ AC, cu AD = 3 cm, DB = 6 cm, AE = 4 cm, EC = 8 cm. Este DE ∥ BC?
+    - Calculezi rapoartele: AD / DB = 3 / 6 = **1 / 2** și AE / EC = 4 / 8 = **1 / 2**.
+    - Sunt egale, deci segmentele sunt proporționale.
+    - După reciproca teoremei lui Thales, **DE ∥ BC**.
+    :::
+
+    :::randul Rândul tău: reciproca
+    În △ABC, D ∈ AB și E ∈ AC, cu AD = 2 cm, DB = 6 cm și AE = 3 cm. Câți centimetri trebuie să aibă EC ca să fie DE ∥ BC?
+    raspuns: 9 | cm
+    indiciu: Cere ca AD / DB = AE / EC.
+    rezolvare: 2 / 6 = 3 / EC, deci EC = 6 · 3 : 2 = **9 cm**.
+    :::
+
+    :::box Capcană: aceeași parte a vârfului
+    Rapoartele trebuie luate **de la același vârf**, în aceeași ordine: AD / DB cu AE / EC (nu cu EC / AE). Dacă le inversezi pe unul dintre ele, egalitatea poate ieși falsă chiar și când dreptele sunt paralele.
+    :::
+
+    [[mini]]
+- id: aplicatii
+  titlu: "Paralele neechidistante și împărțirea în părți proporționale"
+  toc: Aplicații
+  md: |
+    :::box Paralele neechidistante
+    **Mai multe drepte paralele** determină pe **două secante** segmente **proporționale**: dacă d₁ ∥ d₂ ∥ d₃ ∥ …, atunci
+
+    **A₁A₂ / B₁B₂ = A₂A₃ / B₂B₃ = A₃A₄ / B₃B₄ = …**
+    :::
+
+    Este teorema paralelelor echidistante, dar **fără** să mai ceară segmente egale; se demonstrează aplicând Thales în triunghiuri alese prin paralele duse la una dintre secante. Dacă segmentele de pe prima secantă sunt egale, rapoartele sunt egale și obții exact teorema din lecția trecută.
+
+    **Împărțirea unui segment în părți proporționale cu numere date.** Vrei să împarți AB în părți proporționale cu 2, 3 și 6, adică să găsești M și N cu **AM / 2 = MN / 3 = NB / 6**. Ideea: adunând numerele, 2 + 3 + 6 = **11**; împarți AB în 11 părți egale (cu semidreapta și paralelele), apoi iei 2 părți pentru AM, 3 pentru MN și 6 pentru NB.
+
+    [[lab impartire]]
+
+    :::rezolvat Exemplu rezolvat: trei drepte, două secante
+    Dreptele paralele d₁, d₂, d₃ taie două secante în A₁, A₂, A₃ și B₁, B₂, B₃. Se știe că A₁A₂ = 4 cm, A₂A₃ = 6 cm și B₁B₂ = 6 cm. Află B₂B₃.
+    - Paralelele determină segmente proporționale: **A₁A₂ / B₁B₂ = A₂A₃ / B₂B₃**.
+    - 4 / 6 = 6 / B₂B₃, deci B₂B₃ = 6 · 6 : 4 = **9 cm**.
+    :::
+
+    :::randul Rândul tău: părți proporționale
+    Un segment de 44 cm se împarte în trei părți proporționale cu 2, 3 și 6. Câți centimetri are cea mai mare parte?
+    raspuns: 24 | cm
+    indiciu: Scrie părțile 2k, 3k, 6k și adună-le.
+    rezolvare: 2k + 3k + 6k = 11k = 44, k = 4. Cea mai mare parte: 6k = **24 cm**.
+    :::
+
+    [[mini]]
+- id: bisectoare
+  titlu: "Teorema bisectoarei"
+  toc: Bisectoarea
+  md: |
+    :::box Teorema bisectoarei
+    În orice triunghi, **bisectoarea unui unghi** împarte latura opusă în două segmente **proporționale cu celelalte două laturi**.
+
+    **Ipoteză:** △ABC, AD bisectoare, D ∈ BC. **Concluzie: DB / DC = AB / AC.**
+    :::
+
+    **De ce?** (fără demonstrație la test, dar o poți urmări). Presupui AB ≠ AC. Duci prin B paralela la AD, care taie dreapta AC în P. Unghiurile ∢APB și ∢CAD sunt corespondente, iar ∢BAD și ∢ABP sunt alterne interne; cum ∢BAD = ∢CAD, rezultă ∢APB = ∢ABP, deci **△ABP e isoscel**: AP = AB. În △CBP, AD ∥ BP, deci Thales dă DB / DC = AP / AC = **AB / AC**.
+
+    :::rezolvat Exemplu rezolvat: bisectoarea împarte latura
+    În △ABC, AD este bisectoarea unghiului A, D ∈ BC. AB = 10 cm, AC = 15 cm și BC = 20 cm. Află DB și DC.
+    - Teorema bisectoarei: DB / DC = AB / AC = 10 / 15 = **2 / 3**.
+    - Scrii **DB = 2k** și **DC = 3k**. Cum DB + DC = BC = 20, avem 5k = 20, deci **k = 4**.
+    - **DB = 8 cm** și **DC = 12 cm**.
+    :::
+
+    :::randul Rândul tău: bisectoarea
+    În △ABC, AD este bisectoarea unghiului A, D ∈ BC. AB = 6 cm, AC = 9 cm și BC = 15 cm. Câți centimetri are DB?
+    raspuns: 6 | cm
+    indiciu: DB / DC = AB / AC = 6 / 9 = 2 / 3. Scrie DB = 2k și DC = 3k.
+    rezolvare: 5k = 15, k = 3, deci **DB = 2 · 3 = 6 cm**.
+    :::
+
+    [[lab bisectoare]]
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: diagonalele trapezului
+    În trapezul ABCD, AB ∥ CD, diagonalele se taie în O. Se știe că BD = 24 cm și AO / OC = 3 / 5. Află BO și OD.
+    - AB ∥ CD, deci dreapta AB este paralelă cu latura CD a triunghiului OCD și taie prelungirile laturilor OC și OD în A și B. Thales dă **AO / OC = BO / OD = 3 / 5**.
+    - Scrii **BO = 3k**, **OD = 5k**; BD = 8k = 24, deci **k = 3**.
+    - **BO = 9 cm** și **OD = 15 cm**.
+    :::
+
+    :::box Exemplu rezolvat: trei date, trei necunoscute
+    În △ABC, D ∈ AB, E ∈ AC, DE ∥ BC, cu AD = 6 cm, AE = 5 cm și EC = 10 cm. Află DB, AB și AC.
+
+    **Rezolvare.** AC = AE + EC = 5 + 10 = **15 cm**. Din AD / AB = AE / AC: 6 / AB = 5 / 15 = 1 / 3, deci **AB = 18 cm**, iar **DB = 18 − 6 = 12 cm**. Verificare cu forma de bază: AD / DB = 6 / 12 = 1 / 2 și AE / EC = 5 / 10 = 1 / 2 ✓.
+    :::
+
+    :::box Sfaturi pentru test
+    - Desenează triunghiul și scrie pe desen **toate lungimile date**, apoi marchează paralelele.
+    - Alege forma teoremei care folosește **segmentele pe care le ai**: AD / DB, AD / AB sau DB / AB.
+    - Pentru **bisectoare** sau **diagonalele trapezului**, scrie întâi raportul cunoscut ca **2k : 3k** și afli k din suma.
+    - Dacă te întreabă dacă două drepte sunt **paralele**, calculează două rapoarte și compară-le: reciproca teoremei lui Thales.
+    :::
+
+    :::box Cine a fost Thales
+    **Thales din Milet** (oraș grec din Asia Mică) a trăit în jurul anilor **624–546 î.Hr.** și este considerat unul dintre primii matematicieni greci. Se povestește că a aflat înălțimea unei piramide din Egipt măsurându-i umbra: o variantă spune că a așteptat ora la care umbra unui om este egală cu înălțimea lui, alta (a lui Plutarh) că a înfipt un băț la capătul umbrei piramidei și a comparat cele două triunghiuri formate de razele Soarelui. **Atenție:** niciun scris al lui Thales nu s-a păstrat, iar aceste povești au fost puse pe hârtie după sute de ani, așa că nu știm sigur cât din ele e adevărat. Prima demonstrație păstrată a teoremei apare mai târziu, în *Elementele* lui Euclid.
+    :::
+
+    :::test
+    **Ce cere testul (după manual)** Enunți teorema lui Thales (paralela la o latură determină segmente proporționale), o aplici pe laturi și, dacă ți se cere, scrii și reciproca.
+    ---
+    **Ce mai e bine să știi** În engleză, teorema se numește de obicei „intercept theorem”. Numele „teorema lui Thales” este folosit pentru ea în mai multe țări, dar în altele îl poartă un alt rezultat, cel al unghiului înscris în semicerc (care e drept; tu l-ai întâlnit la unitatea Cercul).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Thales:** dacă **DE ∥ BC** (D ∈ AB, E ∈ AC), atunci **AD / DB = AE / EC**, și **AD / AB = AE / AC**, și **DB / AB = EC / AC**."
+- "**Reciproca:** dacă **AD / AB = AE / AC** (sau AD / DB = AE / EC), atunci **DE ∥ BC**."
+- "**Paralele neechidistante:** paralele determină pe două secante **segmente proporționale**."
+- "**Împărțirea în părți proporționale** cu 2, 3, 6: adună (11), împarte segmentul în **11 părți egale** și ia 2, 3, 6 părți."
+- "**Teorema bisectoarei:** **DB / DC = AB / AC**. Pentru diagonalele trapezului: **AO / OC = BO / OD**."
+greseli:
+- ["Din DE ∥ BC rezultă AD / DB = AE / AC.", "Corect: **AD / DB = AE / EC** (sus cu jos, ambele laturi) sau **AD / AB = AE / AC** (partea cu întregul)."]
+- ["Dacă DE ∥ BC, atunci AD = AE.", "Paralela determină segmente **proporționale**, nu egale, decât dacă triunghiul are AB = AC și D, E sunt la aceeași distanță de A."]
+- ["Dacă AD / DB = 1 / 2 și AE / EC = 2 / 3, tot DE ∥ BC.", "Rapoartele sunt **diferite**, deci DE nu e paralelă cu BC. Reciproca cere rapoarte **egale**."]
+- ["Bisectoarea împarte latura opusă în două segmente egale.", "O împarte în segmente **proporționale cu celelalte două laturi** (egale doar dacă AB = AC). Mediana o împarte în două segmente egale."]
+glosar:
+- [teorema lui Thales, "o paralelă la o latură a triunghiului determină pe celelalte două laturi segmente proporționale"]
+- [reciproca teoremei lui Thales, "dacă pe două laturi segmentele sunt proporționale, dreapta determinată este paralelă cu a treia latură"]
+- [proporții derivate, "proporții obținute dintr-o proporție dată, de exemplu prin adunarea numărătorului la numitor"]
+- [bisectoare, "semidreaptă care împarte un unghi în două unghiuri congruente"]
+- [paralele neechidistante, "drepte paralele care determină segmente proporționale pe două secante"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 6, Lecția 2 „Teorema lui Thales”."
+- "[Thales of Miletus](https://mathshistory.st-andrews.ac.uk/Biographies/Thales/) (MacTutor, Universitatea St Andrews): datele aproximative ale vieții, povestea cu piramida (Hieronymus, prin Diogenes Laertios; Plinius; Plutarh) și faptul că scrierile lui nu s-au păstrat."
+- "[Intercept theorem](https://en.wikipedia.org/wiki/Intercept_theorem) (Wikipedia): numele teoremei, atribuirea tradițională lui Thales și prima demonstrație din Elementele lui Euclid."
+linkuri_subsol:
+- [segmente-proportionale.html, "Lecția anterioară: Segmente proporționale"]
+- [triunghiuri-asemenea.html, "Lecția următoare: Triunghiuri asemenea"]
+intrebari:
+- {id: "m6b-m1", at: thales, sec: thales, t: num, q: "DE ∥ BC, D ∈ AB, E ∈ AC, AD = 2 cm, DB = 3 cm și AE = 4 cm. Câți centimetri are EC?", a: 6, e: "AD / DB = AE / EC ⇒ 2 / 3 = 4 / EC ⇒ EC = 6 cm."}
+- {id: "m6b-m2", at: thales, sec: thales, t: num, q: "DE ∥ BC, AB = 15 cm, AD = 6 cm și AC = 20 cm. Câți centimetri are AE?", a: 8, e: "AD / AB = AE / AC ⇒ 6 / 15 = AE / 20 ⇒ AE = 8 cm."}
+- {id: "m6b-m3", at: reciproca, sec: reciproca, t: tf, q: "În △ABC, D ∈ AB, E ∈ AC, AD = 3, DB = 6, AE = 4, EC = 8. Atunci DE ∥ BC.", a: true, e: "AD / DB = AE / EC = 1 / 2: rapoartele sunt egale, deci DE ∥ BC (reciproca teoremei lui Thales)."}
+- {id: "m6b-m4", at: reciproca, sec: reciproca, t: mcq, q: "D ∈ AB, E ∈ AC, AD = 2, DB = 4, AE = 3, EC = 5. Este DE ∥ BC?", o: ["da", "nu", "doar dacă AB = AC", "nu se poate ști"], a: 1, e: "2 / 4 = 1 / 2, dar 3 / 5 ≠ 1 / 2: rapoartele diferă, deci DE nu este paralelă cu BC."}
+- {id: "m6b-m5", at: aplicatii, sec: aplicatii, t: num, q: "Trei drepte paralele taie două secante. A₁A₂ = 4 cm, A₂A₃ = 6 cm și B₁B₂ = 6 cm. Câți centimetri are B₂B₃?", a: 9, e: "A₁A₂ / B₁B₂ = A₂A₃ / B₂B₃ ⇒ 4 / 6 = 6 / B₂B₃ ⇒ B₂B₃ = 9 cm."}
+- {id: "m6b-m6", at: aplicatii, sec: aplicatii, t: num, q: "Un segment de 30 cm se împarte în trei părți proporționale cu 1, 2 și 3. Câți centimetri are cea mai mare parte?", a: 15, e: "k + 2k + 3k = 6k = 30, k = 5, cea mai mare parte 3k = 15 cm."}
+- {id: "m6b-m7", at: bisectoare, sec: bisectoare, t: num, q: "AD este bisectoarea unghiului A în △ABC, D ∈ BC, AB = 6 cm, AC = 9 cm și BC = 15 cm. Câți centimetri are DB?", a: 6, e: "DB / DC = 6 / 9 = 2 / 3, deci 5k = 15, k = 3 și DB = 6 cm."}
+- {id: "m6b-m8", at: probleme, sec: probleme, t: num, q: "În trapezul ABCD (AB ∥ CD), diagonalele se taie în O, AC = 20 cm și AO / OC = 2 / 3. Câți centimetri are AO?", a: 8, e: "AO = 2k, OC = 3k, 5k = 20, k = 4, AO = 8 cm."}
+- {id: "m6b-1", at: final, sec: thales, t: num, q: "DE ∥ BC, D ∈ AB, E ∈ AC, AB = 12 cm, AE = 9 cm și EC = 3 cm. Câți centimetri are AD?", a: 9, e: "AC = 12 cm, deci AD / AB = AE / AC = 9 / 12 și AD = 12 · 9 : 12 = 9 cm."}
+- {id: "m6b-2", at: final, sec: probleme, t: num, q: "În trapezul ABCD (AB ∥ CD), diagonalele se taie în O, BD = 35 cm și AO / OC = 3 / 4. Câți centimetri are BO?", a: 15, e: "BO / OD = AO / OC = 3 / 4, deci 7k = 35, k = 5 și BO = 15 cm."}
+- {id: "m6b-3", at: final, sec: reciproca, t: tf, q: "Dacă D ∈ AB, E ∈ AC și AD / AB = AE / AC, atunci DE ∥ BC.", a: true, e: "Aceasta este reciproca teoremei lui Thales."}
+- {id: "m6b-4", at: final, sec: thales, t: mcq, q: "DE ∥ BC, D ∈ AB, E ∈ AC. Care egalitate este corectă?", o: ["AD / DB = AE / AC", "AD / DB = AE / EC", "AD / AB = EC / AC", "DB / AB = AE / AC"], a: 1, e: "Paralela taie laturile în același raport: AD / DB = AE / EC (sau AD / AB = AE / AC, DB / AB = EC / AC)."}
+- {id: "m6b-5", at: final, sec: thales, t: num, q: "DE ∥ BC, D ∈ AB, E ∈ AC, AD = 3 cm, DB = 6 cm și AE = 5 cm. Câți centimetri are EC?", a: 10, e: "3 / 6 = 5 / EC ⇒ EC = 10 cm."}
+- {id: "m6b-6", at: final, sec: bisectoare, t: num, q: "AD este bisectoarea unghiului A în △ABC, D ∈ BC, AB = 8 cm, AC = 12 cm și BC = 25 cm. Câți centimetri are DB?", a: 10, e: "DB / DC = 8 / 12 = 2 / 3; 5k = 25, k = 5, DB = 10 cm."}
+- {id: "m6b-7", at: final, sec: aplicatii, t: num, q: "Un segment de 44 cm se împarte în părți proporționale cu 2, 3 și 6. Câți centimetri are cea mai mare parte?", a: 24, e: "11k = 44, k = 4, partea cea mai mare 6k = 24 cm."}
+- {id: "m6b-8", at: final, sec: bisectoare, t: match, q: "Potrivește ipoteza cu concluzia.", pairs: [["DE ∥ BC (D ∈ AB, E ∈ AC)", "AD / DB = AE / EC"], ["AD / AB = AE / AC", "DE ∥ BC"], ["AB ∥ CD, AC ∩ BD = {O}", "AO / OC = BO / OD"], ["AD bisectoarea unghiului A", "DB / DC = AB / AC"]], e: "Thales, reciproca lui Thales, diagonalele trapezului (Thales aplicat în △OCD) și teorema bisectoarei."}

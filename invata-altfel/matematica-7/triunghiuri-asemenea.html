@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Triunghiuri asemenea. Teorema fundamentală a asemănării – Matematică clasa a VII-a, lecție interactivă</title>
+<meta name="description" content="Triunghiuri asemenea pentru clasa a VII-a: figuri asemenea, definiția triunghiurilor asemenea, raport de asemănare, proprietățile asemănării, teorema fundamentală a asemănării, probleme rezolvate pas cu pas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/matematica-7/triunghiuri-asemenea.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/matematica-7/triunghiuri-asemenea.html">
+<meta property="og:title" content="Triunghiuri asemenea. Teorema fundamentală a asemănării – Matematică clasa a VII-a, lecție interactivă">
+<meta property="og:description" content="Triunghiuri asemenea pentru clasa a VII-a: figuri asemenea, definiția triunghiurilor asemenea, raport de asemănare, proprietățile asemănării, teorema fundamentală a asemănării, probleme rezolvate pas cu pas.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="triunghiuri-asemenea">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#ideea">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 6 · Lecția 3 din 4</p>
+<h1>Cum mărești o poză fără să o deformezi?</h1>
+<p>Afli când două triunghiuri sunt <strong>asemenea</strong> (aceeași formă, mărimi diferite), ce înseamnă <strong>raport de asemănare</strong>, ce proprietăți are asemănarea și de ce o paralelă la o latură formează cu celelalte două un triunghi asemenea cu cel dat: <strong>teorema fundamentală a asemănării</strong>.</p>
+<div class="meta"><span>cam 40 de minute</span><span>9 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="group" aria-label="Un triunghi mare și, înăuntrul lui, unul mic cu aceeași formă, cu laturile paralele">
+<path d="M200 50 L40 320 L360 320Z" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+<path d="M200 50 L132 165 L268 165Z" fill="rgba(255,209,102,.45)" stroke="#ffd166" stroke-width="6" stroke-linejoin="round"/>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="26"><text x="200" y="36" text-anchor="middle">A</text><text x="14" y="340">B</text><text x="364" y="340">C</text><text x="100" y="176">D</text><text x="276" y="176">E</text></g>
+<text x="200" y="385" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="△ADE ∼ △ABC" data-dd="Triunghiul mic ADE are aceleași unghiuri ca ABC și laturile proporționale cu ale lui: este o copie micșorată a lui.">△ADE ∼ △ABC</text>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#ideea">Ideea</a><a href="#definitie">Definiția</a><a href="#proprietati">Proprietăți</a><a href="#fundamentala">Fundamentala</a><a href="#probleme">Probleme</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Un triunghi are laturile de 3 cm, 4 cm și 5 cm. Mărești fiecare latură de 2 ori. Ce se întâmplă cu unghiurile lui?</p>
+<div class="ghici" data-ok="b">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>devin de 2 ori mai mari</span></button><button type="button" data-k="b"><span class="k">b</span><span>rămân aceleași</span></button><button type="button" data-k="c"><span class="k">c</span><span>devin de 2 ori mai mici</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>b) rămân aceleași.</strong> Când mărești toate laturile de același număr de ori, obții un triunghi cu <strong>aceeași formă</strong>: unghiurile nu se schimbă, doar mărimea. Asta înseamnă triunghiuri <strong>asemenea</strong>, iar numărul de ori (aici 2) se numește <strong>raport de asemănare</strong>.</p>
+</details>
+</div>
+
+<h2 id="ideea">Aceeași formă, altă mărime</h2>
+<p>Când mărești o poză cu zoom-ul telefonului, forma rămâne aceeași: doar mărimea se schimbă. Numărul cu care înmulțești toate lungimile se numește <strong>factor de scalare</strong>: dacă e mai mic ca 1, micșorezi; dacă e mai mare ca 1, mărești.</p>
+<p>Figurile care au <strong>aceeași formă</strong> (se obțin una din alta prin mărire sau micșorare) se numesc <strong>figuri asemenea</strong>. La ele <strong>unghiurile se păstrează</strong> și <strong>raportul lungimilor laturilor</strong> se păstrează.</p>
+<div class="cards"><div><b>Orice două pătrate sunt asemenea</b>Toate au unghiuri de 90° și laturile egale, doar mărimea diferă.</div><div><b>Orice două triunghiuri echilaterale sunt asemenea</b>Toate au unghiuri de 60°.</div><div><b>Nu orice două dreptunghiuri sunt asemenea</b>Un dreptunghi 2 × 4 și unul 2 × 3 au unghiurile drepte, dar „proporțiile” diferă: 2 / 4 ≠ 2 / 3.</div></div>
+<p>De pildă, în jocul <strong>tangram</strong> (șapte piese: cinci triunghiuri dreptunghice isoscele, un pătrat și un paralelogram), oricare două triunghiuri dreptunghice isoscele sunt asemenea, chiar dacă au mărimi diferite. În lecția asta te ocupi doar de <strong>triunghiuri</strong>.</p>
+<div class="mini" data-at="ideea"></div>
+
+
+<h2 id="definitie">Definiția triunghiurilor asemenea</h2>
+<div class="box"><h3>Definiția</h3><p>Două triunghiuri sunt <strong>asemenea</strong> dacă au <strong>unghiurile respectiv congruente</strong> și <strong>laturile opuse unghiurilor congruente respectiv proporționale</strong>. Scriem <strong>△ABC ∼ △A′B′C′</strong>.</p>
+<p>∢A ≡ ∢A′, ∢B ≡ ∢B′, ∢C ≡ ∢C′ și <strong>AB / A′B′ = AC / A′C′ = BC / B′C′ = k</strong>.</p></div>
+<p>Numărul <strong>k</strong> se numește <strong>raportul de asemănare</strong>. Ordinea literelor contează: în △ABC ∼ △A′B′C′, vârfului A îi corespunde A′, lui B îi corespunde B′ și lui C îi corespunde C′. Laturile <strong>omoloage</strong> sunt cele care se opun unghiurilor corespunzătoare: BC se opune lui A, deci BC și B′C′ sunt omoloage.</p>
+<p><strong>Ce poți calcula:</strong> din asemănare afli <strong>unghiurile</strong> care lipsesc (sunt congruente cu cele omoloage) și <strong>laturile</strong> care lipsesc (printr-o proporție). Și <strong>perimetrele</strong> triunghiurilor asemenea sunt în același raport k, pentru că fiecare latură a unuia este de k ori cealaltă.</p>
+<div class="box rez"><h3>Exemplu rezolvat: laturile lipsă</h3><p>△ABC ∼ △MNP, cu AB = 6 cm, BC = 9 cm, CA = 12 cm și MN = 8 cm. Află raportul de asemănare, NP și PM.</p><ol class="rez-pasi"><li>Laturile omoloage sunt AB ↔ MN, BC ↔ NP, CA ↔ PM.</li><li>Raportul de asemănare (de la △ABC la △MNP): <strong>k = MN / AB = 8 / 6 = 4 / 3</strong>.</li><li><strong>NP = 4 / 3 · BC = 4 / 3 · 9 = 12 cm</strong> și <strong>PM = 4 / 3 · CA = 4 / 3 · 12 = 16 cm</strong>.</li></ol></div>
+
+<div class="box randul" data-ok="15" data-tip="num"><h3>Rândul tău: laturi omoloage</h3><p>△ABC ∼ △DEF, AB = 4 cm, BC = 6 cm și DE = 10 cm. Câți centimetri are EF?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><span class="r-u">cm</span><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Raportul DE / AB este raportul de asemănare. EF este omoloaga lui BC.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>DE / AB = 10 / 4 = 5 / 2, deci EF = 5 / 2 · BC = 5 / 2 · 6 = <strong>15 cm</strong>.</p><p><b>Răspuns: 15 cm</b></p></details></div>
+
+<div class="lab" id="lab-zoom">
+<h3>Laborator: mărește sau micșorează triunghiul</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 310" role="img" aria-label="Triunghiul ABC din stânga (cu vârfuri mobile) și copia lui mărită sau micșorată A'B'C' din dreapta" style="touch-action:none;max-width:560px;margin:0 auto"></svg>
+<div class="ctrl"><label style="display:block;font-size:15px">Factorul de scalare <b data-kv>1,2</b>: <input type="range" min="5" max="15" step="1" value="12" data-k style="width:100%;accent-color:var(--acc)"></label></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Lungimile sunt măsurate pe desen (1 cm = 25 de puncte ale desenului) și rotunjite; unghiurile, la grade.</p>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const dist = (P, Q) => Math.hypot(P[0] - Q[0], P[1] - Q[1]);
+const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
+const lerp = (P, Q, t) => [P[0] + (Q[0] - P[0]) * t, P[1] + (Q[1] - P[1]) * t];
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const L = (p, q, c, w, da) => `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${c}" stroke-width="${w}" ${da ? 'stroke-dasharray="7 5"' : ''} stroke-linecap="round"/>`;
+const dot = (p, n, c, dx = 0, dy = -10) => `<circle cx="${p[0]}" cy="${p[1]}" r="4.5" fill="${c}"/>` + T(p[0] + dx, p[1] + dy, n, `font-size="16" font-weight="700" text-anchor="middle" fill="${c}"`);
+const poly = (Q, fill, st, w = 3) => `<polygon points="${Q.map(p => p.map(n => Math.round(n * 10) / 10).join(',')).join(' ')}" fill="${fill}" stroke="${st}" stroke-width="${w}" stroke-linejoin="round"/>`;
+const handles = P => P.map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="11" fill="var(--acc)" stroke="#fff" stroke-width="2"/>`).join('');
+function dragger(svg, pts, cb, lim) {
+  let act = -1;
+  const pos = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; };
+  svg.addEventListener('pointerdown', e => { const q = pos(e); let best = -1, bd = 36; pts.forEach((p, i) => { const d = dist(p, q); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; let q = pos(e); q = [Math.max(12, Math.min(388, q[0])), Math.max(12, Math.min(+svg.viewBox.baseVal.height - 12, q[1]))]; if (lim) q = lim(act, q); if (q) { pts[act] = q; cb(); } });
+  const up = () => { if (act >= 0) { act = -1; cb(true); } };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const lab = document.getElementById('lab-zoom'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), ctrl = lab.querySelector('.ctrl');
+const P = [[85, 55], [45, 195], [150, 195]], U = 25;
+const ang = (V, X, Y) => { let a = Math.abs(Math.atan2(X[1] - V[1], X[0] - V[0]) - Math.atan2(Y[1] - V[1], Y[0] - V[0])) * 180 / Math.PI; return a > 180 ? 360 - a : a; };
+let mode = 'ex', k = 1.2;
+const NM = ['A', 'B', 'C'], NP = ["A′", "B′", "C′"];
+function copy() { const mx = Math.min(...P.map(p => p[0])), my = Math.min(...P.map(p => p[1])); return P.map(p => [200 + k * (p[0] - mx), 50 + k * (p[1] - my)]); }
+function labels(Q, N, col) { const c = [(Q[0][0] + Q[1][0] + Q[2][0]) / 3, (Q[0][1] + Q[1][1] + Q[2][1]) / 3]; return Q.map((p, i) => { const dx = p[0] - c[0], dy = p[1] - c[1], l = Math.hypot(dx, dy) || 1; return T(p[0] + dx / l * 22, p[1] + dy / l * 22 + 6, N[i], `font-size="16" font-weight="700" text-anchor="middle" fill="${col}"`); }).join(''); }
+function draw() {
+  if (mode === 'pr') return;
+  const Q = copy();
+  svg.innerHTML = poly(P, 'rgba(15,110,120,.15)', 'currentColor') + poly(Q, 'rgba(193,18,31,.12)', '#c1121f') + labels(P, NM, 'currentColor') + labels(Q, NP, '#c1121f') + handles(P);
+  const ab = dist(P[0], P[1]) / U, bc = dist(P[1], P[2]) / U, ca = dist(P[2], P[0]) / U;
+  out.innerHTML = `Unghiurile: ∢A = <b>${Math.round(ang(P[0], P[1], P[2]))}°</b>, ∢B = <b>${Math.round(ang(P[1], P[0], P[2]))}°</b>, ∢C = <b>${Math.round(ang(P[2], P[0], P[1]))}°</b> — la fel și la △A′B′C′.<br>Laturile: A′B′ / AB = ${f1(ab * k)} / ${f1(ab)} = <b>${f2(k)}</b>; B′C′ / BC = ${f1(bc * k)} / ${f1(bc)} = <b>${f2(k)}</b>; C′A′ / CA = ${f1(ca * k)} / ${f1(ca)} = <b>${f2(k)}</b>.<br>△ABC ∼ △A′B′C′, cu raportul de asemănare <b>${f2(k)}</b>. Perimetrul se înmulțește tot cu ${f2(k)}.`;
+}
+function gen2() {
+  const a = 3 + R(4), b = a + 1 + R(3), c = b + 1 + R(2), m = 2 + R(3), kk = R(5);
+  if (kk === 0) { const o = opts(String(m), [String(m + 1), String(a), String(a * m)]); return {q: `△ABC ∼ △DEF, AB = ${a} cm, BC = ${b} cm și DE = ${a * m} cm. Cât este raportul de asemănare DE / AB?`, ...o, e: `DE / AB = ${a * m} / ${a} = ${m}. (Laturile AB și DE sunt omoloage: ordinea literelor în ∼ arată corespondența.)`}; }
+  if (kk === 1) { const o = opts(b * m + ' cm', [b + ' cm', (b + m) + ' cm', a * m + ' cm']); return {q: `△ABC ∼ △DEF, AB = ${a} cm, BC = ${b} cm și DE = ${a * m} cm. Cât este EF?`, ...o, e: `Raportul de asemănare este ${m}, iar EF corespunde lui BC: EF = ${m} · ${b} = ${b * m} cm.`}; }
+  if (kk === 2) { const x = 30 + 5 * R(8), y = 40 + 5 * R(8), z = 180 - x - y, o = opts(z + '°', [x + '°', y + '°', 180 - z + '°']); return {q: `△ABC ∼ △MNP, ∢A = ${x}° și ∢B = ${y}°. Cât este ∢P?`, ...o, e: `∢C = 180° − ${x}° − ${y}° = ${z}°, iar ∢P corespunde lui ∢C (în △ABC ∼ △MNP, C ↔ P): ${z}°.`}; }
+  if (kk === 3) { const p = a + b + c, o = opts(p * m + ' cm', [p + ' cm', p + m + ' cm', (p * m * m) + ' cm']); return {q: `△ABC ∼ △DEF cu raportul de asemănare ${m} (DE / AB = ${m}). Perimetrul lui △ABC este ${p} cm. Cât este perimetrul lui △DEF?`, ...o, e: `Perimetrele sunt în același raport ca laturile: ${m} · ${p} = ${p * m} cm.`}; }
+  const o = opts('nu este corect', ['este corect', 'se poate ști doar dacă sunt isoscele', 'depinde de unghiuri']); return {q: `Un elev scrie: „△ABC ∼ △DEF, deci AB / DE = BC / DF”. Afirmația:`, ...o, e: `Corect ar fi AB / DE = BC / EF = CA / FD: laturile omoloage sunt cele care se opun unghiurilor corespondente, iar BC corespunde lui EF, nu lui DF.`};
+}
+lab.querySelector('[data-k]').addEventListener('input', e => { k = +e.target.value / 10; lab.querySelector('[data-kv]').textContent = f1(k); draw(); });
+dragger(svg, P, draw, (i, q) => mode === 'pr' ? null : [Math.max(45, Math.min(150, q[0])), Math.max(55, Math.min(200, q[1]))]);
+modes(lab, m => { mode = m; ctrl.style.display = m === 'ex' ? '' : 'none'; svg.style.display = m === 'ex' ? '' : 'none'; if (m === 'pr') quizRunner(out, gen2); else draw(); });
+draw();
+}
+</script>
+
+
+<div class="mini" data-at="definitie"></div>
+
+
+<h2 id="proprietati">Proprietățile asemănării</h2>
+<div class="cards"><div><b><ol>
+<li>Reflexivitate</li>
+</ol></b>Orice triunghi este asemenea cu el însuși: △ABC ∼ △ABC (k = 1).</div><div><b><ol>
+<li>Simetrie</li>
+</ol></b>Dacă △ABC ∼ △A′B′C′, atunci △A′B′C′ ∼ △ABC (raportul devine 1 / k).</div><div><b><ol>
+<li>Tranzitivitate</li>
+</ol></b>Dacă △ABC ∼ △A″B″C″ și △A′B′C′ ∼ △A″B″C″, atunci △ABC ∼ △A′B′C′.</div><div><b><ol>
+<li>Congruență</li>
+</ol></b>Două triunghiuri congruente sunt asemenea, cu raportul de asemănare <strong>1</strong>.</div></div>
+<p>Deci asemănarea e o „congruență cu zoom”. <strong>Congruente ⇒ asemenea</strong>, dar <strong>asemenea nu înseamnă congruente</strong>: un triunghi și mărirea lui de 2 ori sunt asemenea, dar nu sunt congruente.</p>
+<div class="box"><h3>Triunghiul asemenea cu el însuși, în alt rând</h3><p>Dacă <strong>△ABC ∼ △BCA</strong>, atunci ∢A ≡ ∢B, ∢B ≡ ∢C și ∢C ≡ ∢A: toate unghiurile sunt congruente, deci triunghiul este <strong>echilateral</strong>.</p></div>
+
+<div class="mini" data-at="proprietati"></div>
+
+
+<h2 id="fundamentala">Teorema fundamentală a asemănării</h2>
+<div class="box"><h3>Teorema fundamentală a asemănării</h3><p>O <strong>paralelă la una dintre laturile unui triunghi</strong> formează cu celelalte două laturi (sau cu prelungirile lor) un triunghi <strong>asemenea</strong> cu cel dat.</p>
+<p><strong>Ipoteză:</strong> △ABC, D ∈ AB, E ∈ AC, DE ∥ BC. <strong>Concluzie: △ADE ∼ △ABC</strong>, adică <strong>AD / AB = AE / AC = DE / BC</strong>.</p></div>
+<p>De ce numim teorema „fundamentală”? Pentru că din ea (împreună cu Thales) demonstrezi <strong>criteriile de asemănare</strong> din lecția următoare, iar în probleme îți dă a treia proporție, cea cu <strong>DE / BC</strong>, pe care Thales singură nu o dă.</p>
+<p><strong>Demonstrația (cazul D ∈ AB), în trei idei:</strong></p>
+<ul>
+<li><strong>Unghiurile.</strong> ∢A este comun. Din DE ∥ BC, unghiurile corespondente sunt congruente: ∢ADE ≡ ∢ABC și ∢AED ≡ ∢ACB.</li>
+<li><strong>Prima egalitate.</strong> Thales dă AD / AB = AE / AC.</li>
+<li><strong>A treia latură.</strong> Duci prin E paralela la AB, care taie BC în F. DEFB este paralelogram, deci DE = BF, iar Thales aplicat în △ABC dă AE / AC = BF / BC = DE / BC.</li>
+</ul>
+<div class="lab pasi" id="anim-fund">
+<h3>Animație: de ce △ADE ∼ △ABC</h3>
+<svg viewBox="0 0 400 400" role="img" aria-label="Triunghiul ABC cu paralela DE la BC: unghiurile sunt congruente și laturile proporționale">
+<g id="anim-fund-d" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('anim-fund-d');
+const u = Pasi.unelte(g);
+const f = n => (Math.round(n * 10) / 10).toFixed(1);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: f(A[0]), y1: f(A[1]), x2: f(B[0]), y2: f(B[1]), stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round'}, at));
+const et = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: f(P[0] + dx), y: f(P[1] + dy), 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.map(f).join(',')).join(' ')}, at));
+const pt = (P, at = {}) => u.el('circle', Object.assign({cx: f(P[0]), cy: f(P[1]), r: 4.5, fill: 'currentColor'}, at));
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 16, fill: 'currentColor'}, at), t);
+const mij = (A, B) => [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2];
+const lp = (A, B, t) => [A[0] + (B[0] - A[0]) * t, A[1] + (B[1] - A[1]) * t];
+const A = [200, 30], B = [60, 250], C = [340, 250];
+const D = lp(A, B, .4), E = lp(A, C, .4);
+const Fp = [B[0] + (E[0] - D[0]), 250];
+poli([A, B, C], {fill: 'rgba(15,110,120,.1)', stroke: 'currentColor', 'stroke-width': 3, 'stroke-linejoin': 'round'});
+poli([A, D, E], {fill: '#d4730a', 'fill-opacity': .3, stroke: '#d4730a', 'stroke-width': 3, 'data-p': 'ade'});
+seg(D, E, {stroke: '#d4730a', 'stroke-width': 4, 'data-p': 'ade'});
+u.unghi(A, D, E, {r: 30, c: '#7a4410', p: 'ua'});
+u.unghi(D, A, E, {r: 22, c: '#c1121f', p: 'ud'}); u.unghi(B, A, C, {r: 22, c: '#c1121f', p: 'ud'});
+u.unghi(E, A, D, {r: 22, c: '#0b4f8a', p: 'ue'}); u.unghi(C, A, B, {r: 22, c: '#0b4f8a', p: 'ue'});
+seg(E, Fp, {stroke: '#0b4f8a', 'stroke-width': 2.5, 'stroke-dasharray': '6 4', 'data-p': 'par'});
+pt(Fp, {fill: '#0b4f8a', 'data-p': 'par'}); et(Fp, 'F', 0, 22, {'data-p': 'par'});
+et(A, 'A', 0, -10); et(B, 'B', -14, 18); et(C, 'C', 14, 18); et(D, 'D', -16, 4); et(E, 'E', 16, 4);
+txt(14, 296, '∢A comun', {'data-p': 'ua', fill: '#7a4410'});
+txt(14, 320, '∢D = ∢B și ∢E = ∢C (corespondente)', {'data-p': 'ud', fill: '#c1121f'});
+txt(14, 344, 'Thales: AD/AB = AE/AC', {'data-p': 'th', fill: '#0f6e78'});
+txt(14, 368, 'DE = BF, deci AE/AC = DE/BC', {'data-p': 'lt', fill: '#0b4f8a'});
+txt(386, 296, '△ADE ∼ △ABC', {'text-anchor': 'end', 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'fin', 'font-size': 20});
+Pasi.porneste(document.getElementById('anim-fund'), {
+  start: {ade: {o: 0}, ua: {o: 0}, ud: {o: 0}, ue: {o: 0}, par: {o: 0}, th: {o: 0}, lt: {o: 0}, fin: {o: 0}},
+  pasi: [
+    { titlu: 'Triunghiul și paralela', text: 'Ai △ABC și o paralelă <b>DE ∥ BC</b>, cu D pe AB și E pe AC. Vrei să arăți că △ADE e asemenea cu △ABC, deci că are <b>aceleași unghiuri</b> și <b>laturi proporționale</b>.', fa: {ade: {o: 1}} },
+    { titlu: 'Unghiurile', text: '<b>∢A</b> e comun celor două triunghiuri. Din DE ∥ BC, unghiurile corespondente sunt congruente: <b>∢ADE = ∢ABC</b> și <b>∢AED = ∢ACB</b>.', fa: {ua: {o: 1}, ud: {o: 1, d: 300}, ue: {o: 1, d: 600}} },
+    { titlu: 'Prima egalitate', text: 'Teorema lui Thales (DE ∥ BC) dă <b>AD / AB = AE / AC</b>.', fa: {th: {o: 1}} },
+    { titlu: 'A treia latură', text: 'Duci prin E paralela la AB, care taie BC în F. DEFB e paralelogram, deci <b>DE = BF</b>. Thales în același fel dă AE / AC = BF / BC, deci <b>AE / AC = DE / BC</b>.', fa: {par: {o: 1}, lt: {o: 1, d: 300}} },
+    { titlu: 'Concluzia', text: 'Unghiuri congruente și laturi proporționale: <b>△ADE ∼ △ABC</b>. Raportul de asemănare este AD / AB.', fa: {fin: {o: 1}} },
+  ]
+});
+}
+</script>
+
+
+<div class="box rez"><h3>Exemplu rezolvat: laturile unui triunghi mic</h3><p>În △ABC, D ∈ AB, E ∈ AC și DE ∥ BC. AB = 20 cm, DB = 8 cm, DE = 9 cm și AE = 6 cm. Află AD, BC, AC și EC.</p><ol class="rez-pasi"><li><strong>AD</strong> = AB − DB = 20 − 8 = <strong>12 cm</strong>.</li><li>Teorema fundamentală: △ADE ∼ △ABC, deci <strong>AD / AB = DE / BC = AE / AC</strong>, adică 12 / 20 = 9 / BC = 6 / AC.</li><li>12 / 20 = 3 / 5, deci <strong>BC = 9 · 5 : 3 = 15 cm</strong> și <strong>AC = 6 · 5 : 3 = 10 cm</strong>.</li><li><strong>EC</strong> = AC − AE = 10 − 6 = <strong>4 cm</strong>.</li></ol></div>
+
+<div class="box randul" data-ok="15" data-tip="num"><h3>Rândul tău: teorema fundamentală</h3><p>În △ABC, D ∈ AB, E ∈ AC și DE ∥ BC. AD = 4 cm, AB = 10 cm și DE = 6 cm. Câți centimetri are BC?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><span class="r-u">cm</span><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>△ADE ∼ △ABC, deci AD / AB = DE / BC.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>4 / 10 = 6 / BC, deci BC = 10 · 6 : 4 = <strong>15 cm</strong>.</p><p><b>Răspuns: 15 cm</b></p></details></div>
+
+<div class="box"><h3>Cele trei configurații</h3><p>Paralela DE poate fi dusă (1) <strong>între</strong> A și BC, cu D, E pe laturi; (2) <strong>dincolo</strong> de BC, pe prelungirile laturilor AB și AC; (3) <strong>de cealaltă parte</strong> a vârfului A, pe prelungirile spre A. În toate trei, <strong>△ADE ∼ △ABC</strong>; ce se schimbă e doar desenul. Demonstrația pentru fiecare folosește aceleași idei, cu simetricele punctelor față de A în cazul (3).</p></div>
+
+<div class="mini" data-at="fundamentala"></div>
+
+
+<h2 id="probleme">Probleme ca la test</h2>
+<div class="box rez"><h3>Exemplu rezolvat: suma a două rapoarte</h3><p>În △ABC, D este pe AC, DE ∥ AB (E ∈ BC) și DF ∥ BC (F ∈ AB). Arată că <strong>DE / AB + DF / BC = 1</strong>.</p><ol class="rez-pasi"><li>DE ∥ AB ⇒ △CDE ∼ △CAB ⇒ <strong>DE / AB = CD / CA</strong>.</li><li>DF ∥ BC ⇒ △AFD ∼ △ABC ⇒ <strong>DF / BC = AD / AC</strong>.</li><li>Adunând: DE / AB + DF / BC = CD / CA + AD / AC = (CD + AD) / AC = AC / AC = <strong>1</strong>.</li></ol></div>
+
+<div class="box"><h3>Exemplu rezolvat: raportul perimetrelor</h3><p>△ABC ∼ △DEF, cu AB = 7 cm, AC = 9 cm, DE = 21 cm și EF = 36 cm. Află perimetrele.</p>
+<p><strong>Rezolvare.</strong> Raportul de asemănare este DE / AB = 21 / 7 = <strong>3</strong>. EF este omoloaga lui BC, deci BC = 36 : 3 = 12 cm, iar DF = 3 · 9 = 27 cm. Perimetrul lui △ABC = 7 + 9 + 12 = <strong>28 cm</strong>, perimetrul lui △DEF = 21 + 36 + 27 = <strong>84 cm</strong> = 3 · 28 ✓.</p></div>
+
+<div class="box"><h3>Sfaturi pentru test</h3><ul>
+<li>Scrie <strong>corespondența vârfurilor</strong> (A ↔ D, B ↔ E, C ↔ F) înainte să scrii proporțiile: așa nu amesteci laturile.</li>
+<li>Laturile omoloage sunt cele care se opun <strong>unghiurilor congruente</strong>.</li>
+<li>Dacă ai <strong>DE ∥ BC</strong>, caută de la început <strong>△ADE ∼ △ABC</strong> și scrie cele trei rapoarte.</li>
+<li><strong>Unghiurile</strong> unui triunghi asemenea nu se schimbă niciodată; doar laturile, perimetrul și aria.</li>
+</ul></div>
+
+
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Triunghiuri asemenea</strong> (△ABC ∼ △A′B′C′): <strong>unghiurile congruente</strong> și <strong>laturile omoloage proporționale</strong>: AB / A′B′ = AC / A′C′ = BC / B′C′ = <strong>k</strong> (raportul de asemănare).</li>
+<li>Ordinea literelor arată <strong>corespondența</strong>: laturile <strong>omoloage</strong> se opun unghiurilor congruente.</li>
+<li><strong>Reflexivă, simetrică, tranzitivă</strong>; triunghiurile <strong>congruente</strong> sunt asemenea, cu <strong>k = 1</strong>.</li>
+<li><strong>Teorema fundamentală:</strong> DE ∥ BC ⇒ <strong>△ADE ∼ △ABC</strong>, deci AD / AB = AE / AC = DE / BC.</li>
+<li>Raportul <strong>perimetrelor</strong> a două triunghiuri asemenea este <strong>k</strong>.</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> (△ABC ∼ △A′B′C′): <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> și <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: AB / A′B′ = AC / A′C′ = BC / B′C′ = <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> (raportul de asemănare).</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Triunghiuri asemenea</strong> (△ABC ∼ △A′B′C′): <strong>unghiurile congruente</strong> și <strong>laturile omoloage proporționale</strong>: AB / A′B′ = AC / A′C′ = BC / B′C′ = <strong>k</strong> (raportul de asemănare).</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Ordinea literelor arată <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: laturile <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> se opun unghiurilor congruente.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Ordinea literelor arată <strong>corespondența</strong>: laturile <strong>omoloage</strong> se opun unghiurilor congruente.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>; triunghiurile <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> sunt asemenea, cu <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Reflexivă, simetrică, tranzitivă</strong>; triunghiurile <strong>congruente</strong> sunt asemenea, cu <strong>k = 1</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> DE ∥ BC ⇒ <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, deci AD / AB = AE / AC = DE / BC.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Teorema fundamentală:</strong> DE ∥ BC ⇒ <strong>△ADE ∼ △ABC</strong>, deci AD / AB = AE / AC = DE / BC.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Raportul <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> a două triunghiuri asemenea este <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Raportul <strong>perimetrelor</strong> a două triunghiuri asemenea este <strong>k</strong>.</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Două triunghiuri cu aceleași unghiuri sunt congruente.”</s> <strong>Cu aceleași unghiuri sunt doar <strong>asemenea</strong>; congruente sunt dacă și laturile sunt egale.</strong></li>
+<li><s>„△ABC ∼ △DEF, deci AB / DE = BC / DF.”</s> <strong>Laturile omoloage se opun unghiurilor corespunzătoare: AB ↔ DE, BC ↔ EF, CA ↔ FD. Corect: AB / DE = BC / EF.</strong></li>
+<li><s>„Dacă laturile unui triunghi se dublează, unghiurile se dublează.”</s> <strong>Unghiurile <strong>rămân aceleași</strong>; doar laturile se dublează.</strong></li>
+<li><s>„Orice două dreptunghiuri sunt asemenea.”</s> <strong>Nu: contează și raportul laturilor; dreptunghiurile 2 × 4 și 2 × 3 nu sunt asemenea.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u6.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 6).</p>
+
+<a class="urm" href="criterii-asemanare.html"><small>Lecția următoare</small><b>Criterii de asemănare a triunghiurilor. Aproximarea distanțelor →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 6, Lecția 3 „Triunghiuri asemenea. Teorema fundamentală a asemănării”.</li>
+<li><a href="https://en.wikipedia.org/wiki/Tangram">Tangram</a> (Wikipedia): cele șapte piese (cinci triunghiuri, un pătrat, un paralelogram).</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>figuri asemenea</dt><dd>figuri cu aceeași formă, una obținută din alta prin mărire sau micșorare</dd>
+<dt>triunghiuri asemenea</dt><dd>triunghiuri cu unghiurile congruente și laturile omoloage proporționale</dd>
+<dt>raport de asemănare</dt><dd>valoarea comună k a rapoartelor laturilor omoloage</dd>
+<dt>laturi omoloage</dt><dd>laturi care se opun unghiurilor corespunzătoare</dd>
+<dt>teorema fundamentală a asemănării</dt><dd>paralela la o latură formează cu celelalte două laturi un triunghi asemenea cu cel dat</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="teorema-thales.html">Lecția anterioară: Teorema lui Thales</a> · <a href="criterii-asemanare.html">Lecția următoare: Criterii de asemănare</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>

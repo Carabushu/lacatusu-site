@@ -21629,6 +21629,178 @@ window.BANK = {
   ],
   "unit": "istorie-7-u3"
  },
+ "asemanarea": {
+  "title": "Recapitulare: Asemănarea triunghiurilor",
+  "subject": "Matematică",
+  "url": "matematica-7/asemanarea.html",
+  "q": [
+   {
+    "id": "m6z-m1",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "AB = 2 m și CD = 40 cm. Cât este AB / CD?",
+    "a": 5,
+    "e": "AB = 200 cm, deci AB / CD = 200 / 40 = 5."
+   },
+   {
+    "id": "m6z-m2",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "P este pe segmentul AB, AB = 25 cm și AP / PB = 2 / 3. Câți centimetri are PB?",
+    "a": 15,
+    "e": "AP = 2k, PB = 3k, 5k = 25, k = 5, PB = 15 cm."
+   },
+   {
+    "id": "m6z-m3",
+    "at": "instrumente",
+    "sec": "instrumente",
+    "t": "mcq",
+    "q": "Ai AD, DB, AE, EC și vrei să arăți că DE ∥ BC. Folosești:",
+    "o": [
+     "teorema lui Thales",
+     "reciproca teoremei lui Thales",
+     "criteriul L.U.L.",
+     "teorema bisectoarei"
+    ],
+    "a": 1,
+    "e": "Din rapoarte egale demonstrezi paralelism: reciproca teoremei lui Thales."
+   },
+   {
+    "id": "m6z-m4",
+    "at": "instrumente",
+    "sec": "instrumente",
+    "t": "mcq",
+    "q": "Două triunghiuri au toate laturile omoloage proporționale. Ce criteriu folosești?",
+    "o": [
+     "U.U.",
+     "L.U.L.",
+     "L.L.L.",
+     "Thales"
+    ],
+    "a": 2,
+    "e": "Trei perechi de laturi proporționale: criteriul L.L.L."
+   },
+   {
+    "id": "m6z-m5",
+    "at": "formule",
+    "sec": "formule",
+    "t": "num",
+    "q": "△ABC ∼ △DEF cu raportul de asemănare DE / AB = 5. Perimetrul lui △ABC este 12 cm. Câți centimetri are perimetrul lui △DEF?",
+    "a": 60,
+    "e": "Perimetrele sunt în raportul k = 5: 60 cm."
+   },
+   {
+    "id": "m6z-m6",
+    "at": "formule",
+    "sec": "formule",
+    "t": "num",
+    "q": "△ABC ∼ △DEF cu raportul de asemănare 3. Aria lui △ABC este 7 cm². Câți cm² are aria lui △DEF?",
+    "a": 63,
+    "e": "Aria se înmulțește cu k² = 9: 63 cm²."
+   },
+   {
+    "id": "m6z-m7",
+    "at": "testul",
+    "sec": "testul",
+    "t": "num",
+    "q": "DE ∥ BC, D ∈ AB, E ∈ AC, AD = 6 cm, DB = 4 cm și AC = 15 cm. Câți centimetri are AE?",
+    "a": 9,
+    "e": "AD / AB = AE / AC ⇒ 6 / 10 = AE / 15 ⇒ AE = 9 cm."
+   },
+   {
+    "id": "m6z-1",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Orice două triunghiuri dreptunghice isoscele sunt asemenea.",
+    "a": true,
+    "e": "Au unghiurile de 90°, 45° și 45°: U.U."
+   },
+   {
+    "id": "m6z-2",
+    "at": "final",
+    "sec": "formule",
+    "t": "tf",
+    "q": "Raportul perimetrelor a două triunghiuri asemenea este egal cu pătratul raportului de asemănare.",
+    "a": false,
+    "e": "Raportul perimetrelor este k; pătratul lui k este raportul ariilor."
+   },
+   {
+    "id": "m6z-3",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Dacă △ABC ∼ △ACB, atunci △ABC este isoscel.",
+    "a": true,
+    "e": "∢B ≡ ∢C (B ↔ C), deci AB = AC."
+   },
+   {
+    "id": "m6z-4",
+    "at": "final",
+    "sec": "testul",
+    "t": "num",
+    "q": "DE ∥ BC, D ∈ AB, E ∈ AC, AB = 20 cm, AC = 15 cm și BD = 8 cm. Câți centimetri are AE?",
+    "a": 9,
+    "e": "AD = 12 cm; AD / AB = AE / AC ⇒ 12 / 20 = AE / 15 ⇒ AE = 9 cm."
+   },
+   {
+    "id": "m6z-5",
+    "at": "final",
+    "sec": "formule",
+    "t": "num",
+    "q": "△ABC ∼ △PQR, PQ = 6, QR = 8, PR = 10 cm, iar perimetrul lui △ABC este 72 cm. Câți centimetri are AB?",
+    "a": 18,
+    "e": "Perimetrul lui △PQR este 24 cm, deci k = 72 / 24 = 3 și AB = 3 · 6 = 18 cm."
+   },
+   {
+    "id": "m6z-6",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "△ABC ∼ △MNP, ∢A = 45° și ∢P = 65°. Câte grade are ∢N?",
+    "a": 70,
+    "e": "∢C = ∢P = 65°, deci ∢B = 180° − 45° − 65° = 70° = ∢N."
+   },
+   {
+    "id": "m6z-7",
+    "at": "final",
+    "sec": "formule",
+    "t": "match",
+    "q": "△ABC ∼ △DEF cu raportul de asemănare k. Potrivește mărimea cu raportul ei.",
+    "pairs": [
+     [
+      "perimetrele",
+      "k"
+     ],
+     [
+      "ariile",
+      "k²"
+     ],
+     [
+      "înălțimile omoloage",
+      "k"
+     ],
+     [
+      "unghiurile omoloage",
+      "1"
+     ]
+    ],
+    "e": "Lungimile au raportul k, ariile k², iar unghiurile sunt congruente (raport 1)."
+   },
+   {
+    "id": "m6z-8",
+    "at": "final",
+    "sec": "testul",
+    "t": "num",
+    "q": "În trapezul ABCD (AB ∥ CD), AB = 12 cm, CD = 18 cm și AC = 30 cm. Diagonalele se taie în O. Câți centimetri are OC?",
+    "a": 18,
+    "e": "△AOB ∼ △COD ⇒ AO / OC = AB / CD = 2 / 3; 5k = 30, k = 6, OC = 3k = 18 cm."
+   }
+  ],
+  "unit": "matematica-7-u6"
+ },
  "cercul": {
   "title": "Recapitulare: Cercul",
   "subject": "Matematică",
@@ -21999,6 +22171,196 @@ window.BANK = {
    }
   ],
   "unit": "matematica-7-u5"
+ },
+ "criterii-asemanare": {
+  "title": "Criterii de asemănare a triunghiurilor. Aproximarea distanțelor",
+  "subject": "Matematică",
+  "url": "matematica-7/criterii-asemanare.html",
+  "q": [
+   {
+    "id": "m6d-m1",
+    "at": "criteriul-uu",
+    "sec": "criteriul-uu",
+    "t": "tf",
+    "q": "△ABC are ∢A = 50° și ∢B = 60°, iar △DEF are ∢D = 50° și ∢E = 60°. Atunci △ABC ∼ △DEF.",
+    "a": true,
+    "e": "Două perechi de unghiuri omoloage congruente: criteriul U.U."
+   },
+   {
+    "id": "m6d-m2",
+    "at": "criteriul-uu",
+    "sec": "criteriul-uu",
+    "t": "mcq",
+    "q": "Două triunghiuri dreptunghice au fiecare un unghi ascuțit de 35°. Sunt asemenea?",
+    "o": [
+     "da, U.U.",
+     "nu",
+     "doar dacă sunt isoscele",
+     "doar dacă au aceeași ipotenuză"
+    ],
+    "a": 0,
+    "e": "Au unghiul drept și unghiul de 35°: două perechi de unghiuri congruente, deci U.U."
+   },
+   {
+    "id": "m6d-m3",
+    "at": "lul-lll",
+    "sec": "lul-lll",
+    "t": "tf",
+    "q": "La criteriul L.U.L., unghiul congruent poate fi oricare dintre unghiurile triunghiurilor.",
+    "a": false,
+    "e": "Unghiul trebuie să fie cel dintre cele două laturi proporționale."
+   },
+   {
+    "id": "m6d-m4",
+    "at": "lul-lll",
+    "sec": "lul-lll",
+    "t": "num",
+    "q": "△ABC are laturile 4, 5 și 6 cm, iar △DEF are laturile de 3 ori mai mari (L.L.L.). Câți centimetri are perimetrul lui △DEF?",
+    "a": 45,
+    "e": "Perimetrul lui △ABC este 15 cm; se înmulțește cu k = 3: 45 cm."
+   },
+   {
+    "id": "m6d-m5",
+    "at": "inaltimi",
+    "sec": "inaltimi",
+    "t": "num",
+    "q": "△ABC ∼ △DEF cu raportul de asemănare DE / AB = 3. Înălțimea din A are 4 cm. Câți centimetri are înălțimea din D?",
+    "a": 12,
+    "e": "Înălțimile omoloage au raportul k = 3: 4 · 3 = 12 cm."
+   },
+   {
+    "id": "m6d-m6",
+    "at": "inaltimi",
+    "sec": "inaltimi",
+    "t": "num",
+    "q": "△ABC ∼ △DEF cu raportul de asemănare 4. Aria lui △ABC este 5 cm². Câți cm² are aria lui △DEF?",
+    "a": 80,
+    "e": "Aria se înmulțește cu k² = 16: 5 · 16 = 80 cm²."
+   },
+   {
+    "id": "m6d-m7",
+    "at": "distante",
+    "sec": "distante",
+    "t": "num",
+    "q": "La aceeași oră, un băț de 2 m are umbra de 3 m, iar un copac are umbra de 21 m. Câți metri are copacul?",
+    "a": 14,
+    "e": "2 / 3 = h / 21 ⇒ h = 14 m."
+   },
+   {
+    "id": "m6d-m8",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "△ABC are AB = 8, AC = 12, △MNP are MN = 12, MP = 18, iar ∢A = ∢M. Dacă BC = 10 cm, câți centimetri are NP?",
+    "a": 15,
+    "e": "L.U.L.: raportul 12 / 8 = 18 / 12 = 3 / 2, deci NP = 10 · 3 / 2 = 15 cm."
+   },
+   {
+    "id": "m6d-1",
+    "at": "final",
+    "sec": "lul-lll",
+    "t": "mcq",
+    "q": "△ABC: AB = 6, AC = 9, ∢A = 40°. △MNP: MN = 4, MP = 6, ∢M = 40°. Ce criteriu arată că △ABC ∼ △MNP?",
+    "o": [
+     "U.U.",
+     "L.U.L.",
+     "L.L.L.",
+     "niciunul"
+    ],
+    "a": 1,
+    "e": "AB / MN = AC / MP = 3 / 2 și unghiul dintre laturi este congruent: L.U.L."
+   },
+   {
+    "id": "m6d-2",
+    "at": "final",
+    "sec": "inaltimi",
+    "t": "num",
+    "q": "△ABC ∼ △DEF, AB = 6 cm, DE = 9 cm, iar aria lui △ABC este 20 cm². Câți cm² are aria lui △DEF?",
+    "a": 45,
+    "e": "k = 9 / 6 = 3 / 2, k² = 9 / 4: 20 · 9 / 4 = 45 cm²."
+   },
+   {
+    "id": "m6d-3",
+    "at": "final",
+    "sec": "distante",
+    "t": "num",
+    "q": "Un băț de 1,5 m are, la o anumită oră, umbra de 2 m. În același moment, un copac are umbra de 12 m. Câți metri are copacul?",
+    "a": 9,
+    "e": "1,5 / 2 = h / 12 ⇒ h = 9 m."
+   },
+   {
+    "id": "m6d-4",
+    "at": "final",
+    "sec": "inaltimi",
+    "t": "tf",
+    "q": "Raportul ariilor a două triunghiuri asemenea este egal cu raportul de asemănare.",
+    "a": false,
+    "e": "Raportul ariilor este pătratul raportului de asemănare: k²."
+   },
+   {
+    "id": "m6d-5",
+    "at": "final",
+    "sec": "distante",
+    "t": "num",
+    "q": "Peste un lac: OP = 240 m, OA = 6 m, OB / OQ = OA / OP și AB = 3 m. Câți metri are PQ?",
+    "a": 120,
+    "e": "AB ∥ PQ și △OAB ∼ △OPQ: AB / PQ = OA / OP = 6 / 240 = 1 / 40, deci PQ = 3 · 40 = 120 m."
+   },
+   {
+    "id": "m6d-6",
+    "at": "final",
+    "sec": "lul-lll",
+    "t": "match",
+    "q": "Potrivește condiția cu criteriul sau rezultatul ei.",
+    "pairs": [
+     [
+      "două unghiuri omoloage congruente",
+      "U.U."
+     ],
+     [
+      "două laturi proporționale și unghiul dintre ele congruent",
+      "L.U.L."
+     ],
+     [
+      "trei perechi de laturi proporționale",
+      "L.L.L."
+     ],
+     [
+      "raportul ariilor, dacă raportul de asemănare este k",
+      "k²"
+     ]
+    ],
+    "e": "Cele trei criterii de asemănare și raportul ariilor."
+   },
+   {
+    "id": "m6d-7",
+    "at": "final",
+    "sec": "inaltimi",
+    "t": "num",
+    "q": "△ABC ∼ △DEF, DE / AB = 5 / 2. Mediana din A are 6 cm. Câți centimetri are mediana din D?",
+    "a": 15,
+    "e": "Medianele omoloage au raportul k = 5 / 2: 6 · 5 / 2 = 15 cm."
+   },
+   {
+    "id": "m6d-8",
+    "at": "final",
+    "sec": "probleme",
+    "t": "tf",
+    "q": "În △ABC, AB = AC și ∢B = 72°. Dacă BD este bisectoarea unghiului B (D ∈ AC), atunci △ABC ∼ △BDC.",
+    "a": true,
+    "e": "∢A = 36° = ∢DBC și ∢C este comun: U.U."
+   },
+   {
+    "id": "m6d-9",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "În △ABC, ∢A = 90°, AD ⊥ BC, AB = 6 cm și BC = 9 cm. Câți centimetri are BD?",
+    "a": 4,
+    "e": "△ABD ∼ △CBA (U.U.): BD / BA = BA / BC, deci BD = 36 : 9 = 4 cm."
+   }
+  ],
+  "unit": "matematica-7-u6"
  },
  "dreptunghiul": {
   "title": "Dreptunghiul. Proprietăți",
@@ -23740,6 +24102,181 @@ window.BANK = {
   ],
   "unit": "matematica-7-u4"
  },
+ "segmente-proportionale": {
+  "title": "Segmente proporționale. Teorema paralelelor echidistante",
+  "subject": "Matematică",
+  "url": "matematica-7/segmente-proportionale.html",
+  "q": [
+   {
+    "id": "m6a-m1",
+    "at": "raport",
+    "sec": "raport",
+    "t": "num",
+    "q": "AB = 4 dm și CD = 8 cm. Cât este AB / CD?",
+    "a": 5,
+    "e": "AB = 40 cm, deci AB / CD = 40 / 8 = 5."
+   },
+   {
+    "id": "m6a-m2",
+    "at": "raport",
+    "sec": "raport",
+    "t": "tf",
+    "q": "Raportul a două segmente se schimbă dacă măsori ambele segmente în milimetri în loc de centimetri.",
+    "a": false,
+    "e": "Raportul nu depinde de unitate: ambele lungimi se înmulțesc cu același număr, iar raportul rămâne la fel."
+   },
+   {
+    "id": "m6a-m3",
+    "at": "proportionale",
+    "sec": "proportionale",
+    "t": "num",
+    "q": "P este pe segmentul AB, AB = 40 cm și AP / PB = 3 / 5. Câți centimetri are AP?",
+    "a": 15,
+    "e": "AP = 3k, PB = 5k, 8k = 40, k = 5, AP = 15 cm."
+   },
+   {
+    "id": "m6a-m4",
+    "at": "proportionale",
+    "sec": "proportionale",
+    "t": "num",
+    "q": "Segmentele AB și CD sunt proporționale cu A′B′ și C′D′, adică AB / A′B′ = CD / C′D′. Dacă AB = 6, A′B′ = 3 și CD = 10, cât este C′D′?",
+    "a": 5,
+    "e": "AB / A′B′ = 2, deci CD / C′D′ = 2 și C′D′ = 10 : 2 = 5."
+   },
+   {
+    "id": "m6a-m5",
+    "at": "echidistante",
+    "sec": "echidistante",
+    "t": "num",
+    "q": "Patru drepte paralele determină pe o secantă segmente congruente. Pe altă secantă, B₁B₄ = 18 cm. Câți centimetri are B₁B₂?",
+    "a": 6,
+    "e": "Cele trei segmente sunt congruente: 18 : 3 = 6 cm."
+   },
+   {
+    "id": "m6a-m6",
+    "at": "echidistante",
+    "sec": "echidistante",
+    "t": "tf",
+    "q": "Dacă trei drepte paralele determină segmente congruente pe o secantă, determină segmente congruente și pe oricare altă secantă.",
+    "a": true,
+    "e": "Aceasta este teorema paralelelor echidistante."
+   },
+   {
+    "id": "m6a-m7",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "A, B, C sunt coliniare, în această ordine, AC = 27 cm și AB / BC = 4 / 5. Câți centimetri are AB?",
+    "a": 12,
+    "e": "AB = 4k, BC = 5k, 9k = 27, k = 3, AB = 12 cm."
+   },
+   {
+    "id": "m6a-m8",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Laturile unui triunghi sunt proporționale cu 3, 4 și 5, iar perimetrul este 36 cm. Câți centimetri are latura cea mai scurtă?",
+    "a": 9,
+    "e": "3k + 4k + 5k = 12k = 36, k = 3, latura cea mai scurtă 3k = 9 cm."
+   },
+   {
+    "id": "m6a-1",
+    "at": "final",
+    "sec": "raport",
+    "t": "num",
+    "q": "AB = 0,12 dam și CD = 40 cm. Cât este AB / CD?",
+    "a": 3,
+    "e": "AB = 120 cm, deci AB / CD = 120 / 40 = 3."
+   },
+   {
+    "id": "m6a-2",
+    "at": "final",
+    "sec": "proportionale",
+    "t": "num",
+    "q": "A, B, C sunt coliniare, în această ordine, AC = 24 cm și AB / BC = 1 / 3. Câți centimetri are AB?",
+    "a": 6,
+    "e": "AB = k, BC = 3k, 4k = 24, k = 6, AB = 6 cm."
+   },
+   {
+    "id": "m6a-3",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Laturile unui triunghi sunt proporționale cu 3, 4 și 6, iar perimetrul este 39 cm. Câți centimetri are cea mai lungă latură?",
+    "a": 18,
+    "e": "13k = 39, k = 3, cea mai lungă latură 6k = 18 cm."
+   },
+   {
+    "id": "m6a-4",
+    "at": "final",
+    "sec": "raport",
+    "t": "tf",
+    "q": "Dacă AB = 5 cm și CD = 5 cm, atunci AB / CD = 5.",
+    "a": false,
+    "e": "AB / CD = 5 / 5 = 1. Segmentele congruente au raportul 1."
+   },
+   {
+    "id": "m6a-5",
+    "at": "final",
+    "sec": "proportionale",
+    "t": "mcq",
+    "q": "P este pe segmentul AB și AP / PB = 3 / 5. Cât este AP / AB?",
+    "o": [
+     "3 / 5",
+     "5 / 8",
+     "3 / 8",
+     "8 / 3"
+    ],
+    "a": 2,
+    "e": "AP = 3k, AB = 8k, deci AP / AB = 3 / 8."
+   },
+   {
+    "id": "m6a-6",
+    "at": "final",
+    "sec": "echidistante",
+    "t": "num",
+    "q": "Șase drepte paralele determină pe o secantă segmente congruente. Pe altă secantă, B₁B₆ = 30 cm. Câți centimetri are B₁B₄?",
+    "a": 18,
+    "e": "Cele 5 segmente sunt congruente, câte 30 : 5 = 6 cm; B₁B₄ are 3 segmente: 18 cm."
+   },
+   {
+    "id": "m6a-7",
+    "at": "final",
+    "sec": "raport",
+    "t": "match",
+    "q": "Potrivește perechea de segmente cu raportul AB / CD.",
+    "pairs": [
+     [
+      "AB = 6 cm, CD = 3 cm",
+      "2"
+     ],
+     [
+      "AB = 3 dm, CD = 6 dm",
+      "1 / 2"
+     ],
+     [
+      "AB = 2 m, CD = 50 cm",
+      "4"
+     ],
+     [
+      "AB = 5 cm, CD = 5 cm",
+      "1"
+     ]
+    ],
+    "e": "6 / 3 = 2; 3 / 6 = 1 / 2; 200 cm / 50 cm = 4; segmentele congruente au raportul 1."
+   },
+   {
+    "id": "m6a-8",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "În trapezul ABCD (AB ∥ CD, AB > CD), AM = MN = ND pe latura AD, MP ∥ NQ ∥ AB, iar AC taie MP în R și NQ în S. Dacă SQ = 3 cm, câți centimetri are AB?",
+    "a": 9,
+    "e": "AR = RS = SC, deci CS / CA = 1 / 3, iar în △CAB, SQ ∥ AB dă SQ = AB : 3, deci AB = 9 cm."
+   }
+  ],
+  "unit": "matematica-7-u6"
+ },
  "tangente": {
   "title": "Tangente la cerc",
   "subject": "Matematică",
@@ -23917,6 +24454,187 @@ window.BANK = {
   ],
   "unit": "matematica-7-u5"
  },
+ "teorema-thales": {
+  "title": "Teorema lui Thales",
+  "subject": "Matematică",
+  "url": "matematica-7/teorema-thales.html",
+  "q": [
+   {
+    "id": "m6b-m1",
+    "at": "thales",
+    "sec": "thales",
+    "t": "num",
+    "q": "DE ∥ BC, D ∈ AB, E ∈ AC, AD = 2 cm, DB = 3 cm și AE = 4 cm. Câți centimetri are EC?",
+    "a": 6,
+    "e": "AD / DB = AE / EC ⇒ 2 / 3 = 4 / EC ⇒ EC = 6 cm."
+   },
+   {
+    "id": "m6b-m2",
+    "at": "thales",
+    "sec": "thales",
+    "t": "num",
+    "q": "DE ∥ BC, AB = 15 cm, AD = 6 cm și AC = 20 cm. Câți centimetri are AE?",
+    "a": 8,
+    "e": "AD / AB = AE / AC ⇒ 6 / 15 = AE / 20 ⇒ AE = 8 cm."
+   },
+   {
+    "id": "m6b-m3",
+    "at": "reciproca",
+    "sec": "reciproca",
+    "t": "tf",
+    "q": "În △ABC, D ∈ AB, E ∈ AC, AD = 3, DB = 6, AE = 4, EC = 8. Atunci DE ∥ BC.",
+    "a": true,
+    "e": "AD / DB = AE / EC = 1 / 2: rapoartele sunt egale, deci DE ∥ BC (reciproca teoremei lui Thales)."
+   },
+   {
+    "id": "m6b-m4",
+    "at": "reciproca",
+    "sec": "reciproca",
+    "t": "mcq",
+    "q": "D ∈ AB, E ∈ AC, AD = 2, DB = 4, AE = 3, EC = 5. Este DE ∥ BC?",
+    "o": [
+     "da",
+     "nu",
+     "doar dacă AB = AC",
+     "nu se poate ști"
+    ],
+    "a": 1,
+    "e": "2 / 4 = 1 / 2, dar 3 / 5 ≠ 1 / 2: rapoartele diferă, deci DE nu este paralelă cu BC."
+   },
+   {
+    "id": "m6b-m5",
+    "at": "aplicatii",
+    "sec": "aplicatii",
+    "t": "num",
+    "q": "Trei drepte paralele taie două secante. A₁A₂ = 4 cm, A₂A₃ = 6 cm și B₁B₂ = 6 cm. Câți centimetri are B₂B₃?",
+    "a": 9,
+    "e": "A₁A₂ / B₁B₂ = A₂A₃ / B₂B₃ ⇒ 4 / 6 = 6 / B₂B₃ ⇒ B₂B₃ = 9 cm."
+   },
+   {
+    "id": "m6b-m6",
+    "at": "aplicatii",
+    "sec": "aplicatii",
+    "t": "num",
+    "q": "Un segment de 30 cm se împarte în trei părți proporționale cu 1, 2 și 3. Câți centimetri are cea mai mare parte?",
+    "a": 15,
+    "e": "k + 2k + 3k = 6k = 30, k = 5, cea mai mare parte 3k = 15 cm."
+   },
+   {
+    "id": "m6b-m7",
+    "at": "bisectoare",
+    "sec": "bisectoare",
+    "t": "num",
+    "q": "AD este bisectoarea unghiului A în △ABC, D ∈ BC, AB = 6 cm, AC = 9 cm și BC = 15 cm. Câți centimetri are DB?",
+    "a": 6,
+    "e": "DB / DC = 6 / 9 = 2 / 3, deci 5k = 15, k = 3 și DB = 6 cm."
+   },
+   {
+    "id": "m6b-m8",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "În trapezul ABCD (AB ∥ CD), diagonalele se taie în O, AC = 20 cm și AO / OC = 2 / 3. Câți centimetri are AO?",
+    "a": 8,
+    "e": "AO = 2k, OC = 3k, 5k = 20, k = 4, AO = 8 cm."
+   },
+   {
+    "id": "m6b-1",
+    "at": "final",
+    "sec": "thales",
+    "t": "num",
+    "q": "DE ∥ BC, D ∈ AB, E ∈ AC, AB = 12 cm, AE = 9 cm și EC = 3 cm. Câți centimetri are AD?",
+    "a": 9,
+    "e": "AC = 12 cm, deci AD / AB = AE / AC = 9 / 12 și AD = 12 · 9 : 12 = 9 cm."
+   },
+   {
+    "id": "m6b-2",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "În trapezul ABCD (AB ∥ CD), diagonalele se taie în O, BD = 35 cm și AO / OC = 3 / 4. Câți centimetri are BO?",
+    "a": 15,
+    "e": "BO / OD = AO / OC = 3 / 4, deci 7k = 35, k = 5 și BO = 15 cm."
+   },
+   {
+    "id": "m6b-3",
+    "at": "final",
+    "sec": "reciproca",
+    "t": "tf",
+    "q": "Dacă D ∈ AB, E ∈ AC și AD / AB = AE / AC, atunci DE ∥ BC.",
+    "a": true,
+    "e": "Aceasta este reciproca teoremei lui Thales."
+   },
+   {
+    "id": "m6b-4",
+    "at": "final",
+    "sec": "thales",
+    "t": "mcq",
+    "q": "DE ∥ BC, D ∈ AB, E ∈ AC. Care egalitate este corectă?",
+    "o": [
+     "AD / DB = AE / AC",
+     "AD / DB = AE / EC",
+     "AD / AB = EC / AC",
+     "DB / AB = AE / AC"
+    ],
+    "a": 1,
+    "e": "Paralela taie laturile în același raport: AD / DB = AE / EC (sau AD / AB = AE / AC, DB / AB = EC / AC)."
+   },
+   {
+    "id": "m6b-5",
+    "at": "final",
+    "sec": "thales",
+    "t": "num",
+    "q": "DE ∥ BC, D ∈ AB, E ∈ AC, AD = 3 cm, DB = 6 cm și AE = 5 cm. Câți centimetri are EC?",
+    "a": 10,
+    "e": "3 / 6 = 5 / EC ⇒ EC = 10 cm."
+   },
+   {
+    "id": "m6b-6",
+    "at": "final",
+    "sec": "bisectoare",
+    "t": "num",
+    "q": "AD este bisectoarea unghiului A în △ABC, D ∈ BC, AB = 8 cm, AC = 12 cm și BC = 25 cm. Câți centimetri are DB?",
+    "a": 10,
+    "e": "DB / DC = 8 / 12 = 2 / 3; 5k = 25, k = 5, DB = 10 cm."
+   },
+   {
+    "id": "m6b-7",
+    "at": "final",
+    "sec": "aplicatii",
+    "t": "num",
+    "q": "Un segment de 44 cm se împarte în părți proporționale cu 2, 3 și 6. Câți centimetri are cea mai mare parte?",
+    "a": 24,
+    "e": "11k = 44, k = 4, partea cea mai mare 6k = 24 cm."
+   },
+   {
+    "id": "m6b-8",
+    "at": "final",
+    "sec": "bisectoare",
+    "t": "match",
+    "q": "Potrivește ipoteza cu concluzia.",
+    "pairs": [
+     [
+      "DE ∥ BC (D ∈ AB, E ∈ AC)",
+      "AD / DB = AE / EC"
+     ],
+     [
+      "AD / AB = AE / AC",
+      "DE ∥ BC"
+     ],
+     [
+      "AB ∥ CD, AC ∩ BD = {O}",
+      "AO / OC = BO / OD"
+     ],
+     [
+      "AD bisectoarea unghiului A",
+      "DB / DC = AB / AC"
+     ]
+    ],
+    "e": "Thales, reciproca lui Thales, diagonalele trapezului (Thales aplicat în △OCD) și teorema bisectoarei."
+   }
+  ],
+  "unit": "matematica-7-u6"
+ },
  "trapezul": {
   "title": "Trapezul: clasificare, proprietăți. Linia mijlocie în trapez",
   "subject": "Matematică",
@@ -24073,6 +24791,196 @@ window.BANK = {
    }
   ],
   "unit": "matematica-7-u4"
+ },
+ "triunghiuri-asemenea": {
+  "title": "Triunghiuri asemenea. Teorema fundamentală a asemănării",
+  "subject": "Matematică",
+  "url": "matematica-7/triunghiuri-asemenea.html",
+  "q": [
+   {
+    "id": "m6c-m1",
+    "at": "ideea",
+    "sec": "ideea",
+    "t": "tf",
+    "q": "Orice două pătrate sunt figuri asemenea.",
+    "a": true,
+    "e": "Toate pătratele au unghiuri de 90° și laturile egale: diferă doar mărimea."
+   },
+   {
+    "id": "m6c-m2",
+    "at": "ideea",
+    "sec": "ideea",
+    "t": "tf",
+    "q": "Orice două dreptunghiuri sunt figuri asemenea.",
+    "a": false,
+    "e": "Un dreptunghi 2 × 4 și unul 2 × 3 au toate unghiurile drepte, dar laturile lor nu sunt proporționale."
+   },
+   {
+    "id": "m6c-m3",
+    "at": "definitie",
+    "sec": "definitie",
+    "t": "num",
+    "q": "△ABC ∼ △DEF, ∢A = 45° și ∢B = 50°. Câte grade are ∢F?",
+    "a": 85,
+    "e": "∢C = 180° − 45° − 50° = 85°, iar ∢F ≡ ∢C."
+   },
+   {
+    "id": "m6c-m4",
+    "at": "definitie",
+    "sec": "definitie",
+    "t": "num",
+    "q": "△ABC ∼ △MNP, AB = 6 cm, BC = 9 cm și AB / MN = 3. Câți centimetri are NP?",
+    "a": 3,
+    "e": "Raportul de la △MNP la △ABC este 1 / 3: NP = BC : 3 = 3 cm."
+   },
+   {
+    "id": "m6c-m5",
+    "at": "proprietati",
+    "sec": "proprietati",
+    "t": "tf",
+    "q": "Două triunghiuri congruente sunt asemenea, cu raportul de asemănare 1.",
+    "a": true,
+    "e": "Laturile congruente au raportul 1 și unghiurile sunt congruente."
+   },
+   {
+    "id": "m6c-m6",
+    "at": "proprietati",
+    "sec": "proprietati",
+    "t": "mcq",
+    "q": "△ABC ∼ △DEF și △DEF ∼ △MNP. Atunci:",
+    "o": [
+     "△ABC ≡ △MNP",
+     "△ABC ∼ △MNP",
+     "△ABC ∼ △PNM",
+     "nu putem spune nimic"
+    ],
+    "a": 1,
+    "e": "Asemănarea este tranzitivă: două triunghiuri asemenea cu un al treilea sunt asemenea între ele."
+   },
+   {
+    "id": "m6c-m7",
+    "at": "fundamentala",
+    "sec": "fundamentala",
+    "t": "num",
+    "q": "DE ∥ BC, D ∈ AB, E ∈ AC, AD = 4 cm, AB = 10 cm și DE = 6 cm. Câți centimetri are BC?",
+    "a": 15,
+    "e": "△ADE ∼ △ABC: 4 / 10 = 6 / BC ⇒ BC = 15 cm."
+   },
+   {
+    "id": "m6c-m8",
+    "at": "fundamentala",
+    "sec": "fundamentala",
+    "t": "num",
+    "q": "DE ∥ BC, △ADE ∼ △ABC cu AD / AB = 2 / 3. Perimetrul lui △ADE este 18 cm. Câți centimetri are perimetrul lui △ABC?",
+    "a": 27,
+    "e": "Perimetrele sunt în același raport ca laturile: 18 : 2 · 3 = 27 cm."
+   },
+   {
+    "id": "m6c-1",
+    "at": "final",
+    "sec": "definitie",
+    "t": "num",
+    "q": "△ABC ∼ △DEF, AB = 20 cm, AC = 12 cm și DE = 30 cm. Câți centimetri are DF?",
+    "a": 18,
+    "e": "Raportul DE / AB = 30 / 20 = 3 / 2; DF este omoloaga lui AC: DF = 3 / 2 · 12 = 18 cm."
+   },
+   {
+    "id": "m6c-2",
+    "at": "final",
+    "sec": "definitie",
+    "t": "num",
+    "q": "△ABC ∼ △MNP, ∢A = 60° și ∢B = 80°. Câte grade are ∢P?",
+    "a": 40,
+    "e": "∢C = 180° − 60° − 80° = 40° și ∢P ≡ ∢C."
+   },
+   {
+    "id": "m6c-3",
+    "at": "final",
+    "sec": "definitie",
+    "t": "num",
+    "q": "△ABC ∼ △DEF, perimetrul lui △ABC este 24 cm și DE / AB = 3 / 2. Câți centimetri are perimetrul lui △DEF?",
+    "a": 36,
+    "e": "Perimetrele sunt în raportul laturilor: 24 · 3 : 2 = 36 cm."
+   },
+   {
+    "id": "m6c-4",
+    "at": "final",
+    "sec": "definitie",
+    "t": "tf",
+    "q": "Dacă △ABC ∼ △A′B′C′, atunci ∢A ≡ ∢B′.",
+    "a": false,
+    "e": "Unghiurile congruente sunt cele corespunzătoare: ∢A ≡ ∢A′, ∢B ≡ ∢B′, ∢C ≡ ∢C′."
+   },
+   {
+    "id": "m6c-5",
+    "at": "final",
+    "sec": "fundamentala",
+    "t": "num",
+    "q": "DE ∥ BC, D ∈ AB, E ∈ AC, AD = 6 cm, DB = 12 cm și DE = 4 cm. Câți centimetri are BC?",
+    "a": 12,
+    "e": "AB = 18 cm, △ADE ∼ △ABC cu raport 6 / 18 = 1 / 3, deci BC = 3 · 4 = 12 cm."
+   },
+   {
+    "id": "m6c-6",
+    "at": "final",
+    "sec": "fundamentala",
+    "t": "mcq",
+    "q": "Dacă DE ∥ BC (D ∈ AB, E ∈ AC), care asemănare este corectă?",
+    "o": [
+     "△ADE ∼ △ABC",
+     "△ADE ∼ △ACB",
+     "△ADE ∼ △DBE",
+     "△ADE ∼ △BCE"
+    ],
+    "a": 0,
+    "e": "Vârfurilor A, D, E le corespund A, B, C: ∢ADE ≡ ∢ABC și ∢AED ≡ ∢ACB."
+   },
+   {
+    "id": "m6c-7",
+    "at": "final",
+    "sec": "ideea",
+    "t": "tf",
+    "q": "Două triunghiuri echilaterale sunt întotdeauna asemenea.",
+    "a": true,
+    "e": "Au toate unghiurile de 60°, iar laturile fiecăruia sunt egale, deci proporționale cu ale celuilalt."
+   },
+   {
+    "id": "m6c-8",
+    "at": "final",
+    "sec": "proprietati",
+    "t": "match",
+    "q": "Potrivește proprietatea cu enunțul ei.",
+    "pairs": [
+     [
+      "△ABC ∼ △ABC",
+      "reflexivitate"
+     ],
+     [
+      "△ABC ∼ △DEF ⇒ △DEF ∼ △ABC",
+      "simetrie"
+     ],
+     [
+      "△ABC ∼ △DEF și △DEF ∼ △MNP ⇒ △ABC ∼ △MNP",
+      "tranzitivitate"
+     ],
+     [
+      "△ABC ≡ △DEF",
+      "asemănare cu raportul 1"
+     ]
+    ],
+    "e": "Cele patru proprietăți ale asemănării triunghiurilor."
+   },
+   {
+    "id": "m6c-9",
+    "at": "final",
+    "sec": "proprietati",
+    "t": "num",
+    "q": "△ABC ∼ △BCA și AB = 7 cm. Câți centimetri are perimetrul lui △ABC?",
+    "a": 21,
+    "e": "△ABC ∼ △BCA ⇒ toate unghiurile sunt congruente ⇒ triunghiul este echilateral: P = 3 · 7 = 21 cm."
+   }
+  ],
+  "unit": "matematica-7-u6"
  },
  "unghi-inscris": {
   "title": "Unghi înscris în cerc",
@@ -30233,4 +31141,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

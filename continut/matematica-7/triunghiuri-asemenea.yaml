@@ -1,0 +1,194 @@
+slug: triunghiuri-asemenea
+titlu: "Triunghiuri asemenea. Teorema fundamentală a asemănării"
+eticheta: "Matematică · Unitatea 6 · Lecția 3 din 4"
+intrebare: "Cum mărești o poză fără să o deformezi?"
+intro: "Afli când două triunghiuri sunt **asemenea** (aceeași formă, mărimi diferite), ce înseamnă **raport de asemănare**, ce proprietăți are asemănarea și de ce o paralelă la o latură formează cu celelalte două un triunghi asemenea cu cel dat: **teorema fundamentală a asemănării**."
+durata: cam 40 de minute
+descriere: "Triunghiuri asemenea pentru clasa a VII-a: figuri asemenea, definiția triunghiurilor asemenea, raport de asemănare, proprietățile asemănării, teorema fundamentală a asemănării, probleme rezolvate pas cu pas."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un triunghi mare și, înăuntrul lui, unul mic cu aceeași formă, cu laturile paralele">
+  <path d="M200 50 L40 320 L360 320Z" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M200 50 L132 165 L268 165Z" fill="rgba(255,209,102,.45)" stroke="#ffd166" stroke-width="6" stroke-linejoin="round"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="26"><text x="200" y="36" text-anchor="middle">A</text><text x="14" y="340">B</text><text x="364" y="340">C</text><text x="100" y="176">D</text><text x="276" y="176">E</text></g>
+  <text x="200" y="385" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle">△ADE ∼ △ABC</text>
+  </svg>
+desen_note:
+  "△ADE ∼ △ABC": "Triunghiul mic ADE are aceleași unghiuri ca ABC și laturile proporționale cu ale lui: este o copie micșorată a lui."
+ghiceste:
+  intrebare: "Un triunghi are laturile de 3 cm, 4 cm și 5 cm. Mărești fiecare latură de 2 ori. Ce se întâmplă cu unghiurile lui?"
+  variante: "a) devin de 2 ori mai mari · b) rămân aceleași · c) devin de 2 ori mai mici"
+  raspuns: |
+    **b) rămân aceleași.** Când mărești toate laturile de același număr de ori, obții un triunghi cu **aceeași formă**: unghiurile nu se schimbă, doar mărimea. Asta înseamnă triunghiuri **asemenea**, iar numărul de ori (aici 2) se numește **raport de asemănare**.
+sectiuni:
+- id: ideea
+  titlu: "Aceeași formă, altă mărime"
+  toc: Ideea
+  md: |
+    Când mărești o poză cu zoom-ul telefonului, forma rămâne aceeași: doar mărimea se schimbă. Numărul cu care înmulțești toate lungimile se numește **factor de scalare**: dacă e mai mic ca 1, micșorezi; dacă e mai mare ca 1, mărești.
+
+    Figurile care au **aceeași formă** (se obțin una din alta prin mărire sau micșorare) se numesc **figuri asemenea**. La ele **unghiurile se păstrează** și **raportul lungimilor laturilor** se păstrează.
+
+    :::cards
+    **Orice două pătrate sunt asemenea** Toate au unghiuri de 90° și laturile egale, doar mărimea diferă.
+    **Orice două triunghiuri echilaterale sunt asemenea** Toate au unghiuri de 60°.
+    **Nu orice două dreptunghiuri sunt asemenea** Un dreptunghi 2 × 4 și unul 2 × 3 au unghiurile drepte, dar „proporțiile” diferă: 2 / 4 ≠ 2 / 3.
+    :::
+
+    De pildă, în jocul **tangram** (șapte piese: cinci triunghiuri dreptunghice isoscele, un pătrat și un paralelogram), oricare două triunghiuri dreptunghice isoscele sunt asemenea, chiar dacă au mărimi diferite. În lecția asta te ocupi doar de **triunghiuri**.
+
+    [[mini]]
+- id: definitie
+  titlu: "Definiția triunghiurilor asemenea"
+  toc: Definiția
+  md: |
+    :::box Definiția
+    Două triunghiuri sunt **asemenea** dacă au **unghiurile respectiv congruente** și **laturile opuse unghiurilor congruente respectiv proporționale**. Scriem **△ABC ∼ △A′B′C′**.
+
+    ∢A ≡ ∢A′, ∢B ≡ ∢B′, ∢C ≡ ∢C′ și **AB / A′B′ = AC / A′C′ = BC / B′C′ = k**.
+    :::
+
+    Numărul **k** se numește **raportul de asemănare**. Ordinea literelor contează: în △ABC ∼ △A′B′C′, vârfului A îi corespunde A′, lui B îi corespunde B′ și lui C îi corespunde C′. Laturile **omoloage** sunt cele care se opun unghiurilor corespunzătoare: BC se opune lui A, deci BC și B′C′ sunt omoloage.
+
+    **Ce poți calcula:** din asemănare afli **unghiurile** care lipsesc (sunt congruente cu cele omoloage) și **laturile** care lipsesc (printr-o proporție). Și **perimetrele** triunghiurilor asemenea sunt în același raport k, pentru că fiecare latură a unuia este de k ori cealaltă.
+
+    :::rezolvat Exemplu rezolvat: laturile lipsă
+    △ABC ∼ △MNP, cu AB = 6 cm, BC = 9 cm, CA = 12 cm și MN = 8 cm. Află raportul de asemănare, NP și PM.
+    - Laturile omoloage sunt AB ↔ MN, BC ↔ NP, CA ↔ PM.
+    - Raportul de asemănare (de la △ABC la △MNP): **k = MN / AB = 8 / 6 = 4 / 3**.
+    - **NP = 4 / 3 · BC = 4 / 3 · 9 = 12 cm** și **PM = 4 / 3 · CA = 4 / 3 · 12 = 16 cm**.
+    :::
+
+    :::randul Rândul tău: laturi omoloage
+    △ABC ∼ △DEF, AB = 4 cm, BC = 6 cm și DE = 10 cm. Câți centimetri are EF?
+    raspuns: 15 | cm
+    indiciu: Raportul DE / AB este raportul de asemănare. EF este omoloaga lui BC.
+    rezolvare: DE / AB = 10 / 4 = 5 / 2, deci EF = 5 / 2 · BC = 5 / 2 · 6 = **15 cm**.
+    :::
+
+    [[lab zoom]]
+
+    [[mini]]
+- id: proprietati
+  titlu: "Proprietățile asemănării"
+  toc: Proprietăți
+  md: |
+    :::cards
+    **1. Reflexivitate** Orice triunghi este asemenea cu el însuși: △ABC ∼ △ABC (k = 1).
+    **2. Simetrie** Dacă △ABC ∼ △A′B′C′, atunci △A′B′C′ ∼ △ABC (raportul devine 1 / k).
+    **3. Tranzitivitate** Dacă △ABC ∼ △A″B″C″ și △A′B′C′ ∼ △A″B″C″, atunci △ABC ∼ △A′B′C′.
+    **4. Congruență** Două triunghiuri congruente sunt asemenea, cu raportul de asemănare **1**.
+    :::
+
+    Deci asemănarea e o „congruență cu zoom”. **Congruente ⇒ asemenea**, dar **asemenea nu înseamnă congruente**: un triunghi și mărirea lui de 2 ori sunt asemenea, dar nu sunt congruente.
+
+    :::box Triunghiul asemenea cu el însuși, în alt rând
+    Dacă **△ABC ∼ △BCA**, atunci ∢A ≡ ∢B, ∢B ≡ ∢C și ∢C ≡ ∢A: toate unghiurile sunt congruente, deci triunghiul este **echilateral**.
+    :::
+
+    [[mini]]
+- id: fundamentala
+  titlu: "Teorema fundamentală a asemănării"
+  toc: Fundamentala
+  md: |
+    :::box Teorema fundamentală a asemănării
+    O **paralelă la una dintre laturile unui triunghi** formează cu celelalte două laturi (sau cu prelungirile lor) un triunghi **asemenea** cu cel dat.
+
+    **Ipoteză:** △ABC, D ∈ AB, E ∈ AC, DE ∥ BC. **Concluzie: △ADE ∼ △ABC**, adică **AD / AB = AE / AC = DE / BC**.
+    :::
+
+    De ce numim teorema „fundamentală”? Pentru că din ea (împreună cu Thales) demonstrezi **criteriile de asemănare** din lecția următoare, iar în probleme îți dă a treia proporție, cea cu **DE / BC**, pe care Thales singură nu o dă.
+
+    **Demonstrația (cazul D ∈ AB), în trei idei:**
+
+    - **Unghiurile.** ∢A este comun. Din DE ∥ BC, unghiurile corespondente sunt congruente: ∢ADE ≡ ∢ABC și ∢AED ≡ ∢ACB.
+    - **Prima egalitate.** Thales dă AD / AB = AE / AC.
+    - **A treia latură.** Duci prin E paralela la AB, care taie BC în F. DEFB este paralelogram, deci DE = BF, iar Thales aplicat în △ABC dă AE / AC = BF / BC = DE / BC.
+
+    [[lab fundamentala]]
+
+    :::rezolvat Exemplu rezolvat: laturile unui triunghi mic
+    În △ABC, D ∈ AB, E ∈ AC și DE ∥ BC. AB = 20 cm, DB = 8 cm, DE = 9 cm și AE = 6 cm. Află AD, BC, AC și EC.
+    - **AD** = AB − DB = 20 − 8 = **12 cm**.
+    - Teorema fundamentală: △ADE ∼ △ABC, deci **AD / AB = DE / BC = AE / AC**, adică 12 / 20 = 9 / BC = 6 / AC.
+    - 12 / 20 = 3 / 5, deci **BC = 9 · 5 : 3 = 15 cm** și **AC = 6 · 5 : 3 = 10 cm**.
+    - **EC** = AC − AE = 10 − 6 = **4 cm**.
+    :::
+
+    :::randul Rândul tău: teorema fundamentală
+    În △ABC, D ∈ AB, E ∈ AC și DE ∥ BC. AD = 4 cm, AB = 10 cm și DE = 6 cm. Câți centimetri are BC?
+    raspuns: 15 | cm
+    indiciu: △ADE ∼ △ABC, deci AD / AB = DE / BC.
+    rezolvare: 4 / 10 = 6 / BC, deci BC = 10 · 6 : 4 = **15 cm**.
+    :::
+
+    :::box Cele trei configurații
+    Paralela DE poate fi dusă (1) **între** A și BC, cu D, E pe laturi; (2) **dincolo** de BC, pe prelungirile laturilor AB și AC; (3) **de cealaltă parte** a vârfului A, pe prelungirile spre A. În toate trei, **△ADE ∼ △ABC**; ce se schimbă e doar desenul. Demonstrația pentru fiecare folosește aceleași idei, cu simetricele punctelor față de A în cazul (3).
+    :::
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: suma a două rapoarte
+    În △ABC, D este pe AC, DE ∥ AB (E ∈ BC) și DF ∥ BC (F ∈ AB). Arată că **DE / AB + DF / BC = 1**.
+    - DE ∥ AB ⇒ △CDE ∼ △CAB ⇒ **DE / AB = CD / CA**.
+    - DF ∥ BC ⇒ △AFD ∼ △ABC ⇒ **DF / BC = AD / AC**.
+    - Adunând: DE / AB + DF / BC = CD / CA + AD / AC = (CD + AD) / AC = AC / AC = **1**.
+    :::
+
+    :::box Exemplu rezolvat: raportul perimetrelor
+    △ABC ∼ △DEF, cu AB = 7 cm, AC = 9 cm, DE = 21 cm și EF = 36 cm. Află perimetrele.
+
+    **Rezolvare.** Raportul de asemănare este DE / AB = 21 / 7 = **3**. EF este omoloaga lui BC, deci BC = 36 : 3 = 12 cm, iar DF = 3 · 9 = 27 cm. Perimetrul lui △ABC = 7 + 9 + 12 = **28 cm**, perimetrul lui △DEF = 21 + 36 + 27 = **84 cm** = 3 · 28 ✓.
+    :::
+
+    :::box Sfaturi pentru test
+    - Scrie **corespondența vârfurilor** (A ↔ D, B ↔ E, C ↔ F) înainte să scrii proporțiile: așa nu amesteci laturile.
+    - Laturile omoloage sunt cele care se opun **unghiurilor congruente**.
+    - Dacă ai **DE ∥ BC**, caută de la început **△ADE ∼ △ABC** și scrie cele trei rapoarte.
+    - **Unghiurile** unui triunghi asemenea nu se schimbă niciodată; doar laturile, perimetrul și aria.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Triunghiuri asemenea** (△ABC ∼ △A′B′C′): **unghiurile congruente** și **laturile omoloage proporționale**: AB / A′B′ = AC / A′C′ = BC / B′C′ = **k** (raportul de asemănare)."
+- "Ordinea literelor arată **corespondența**: laturile **omoloage** se opun unghiurilor congruente."
+- "**Reflexivă, simetrică, tranzitivă**; triunghiurile **congruente** sunt asemenea, cu **k = 1**."
+- "**Teorema fundamentală:** DE ∥ BC ⇒ **△ADE ∼ △ABC**, deci AD / AB = AE / AC = DE / BC."
+- "Raportul **perimetrelor** a două triunghiuri asemenea este **k**."
+greseli:
+- ["Două triunghiuri cu aceleași unghiuri sunt congruente.", "Cu aceleași unghiuri sunt doar **asemenea**; congruente sunt dacă și laturile sunt egale."]
+- ["△ABC ∼ △DEF, deci AB / DE = BC / DF.", "Laturile omoloage se opun unghiurilor corespunzătoare: AB ↔ DE, BC ↔ EF, CA ↔ FD. Corect: AB / DE = BC / EF."]
+- ["Dacă laturile unui triunghi se dublează, unghiurile se dublează.", "Unghiurile **rămân aceleași**; doar laturile se dublează."]
+- ["Orice două dreptunghiuri sunt asemenea.", "Nu: contează și raportul laturilor; dreptunghiurile 2 × 4 și 2 × 3 nu sunt asemenea."]
+glosar:
+- [figuri asemenea, "figuri cu aceeași formă, una obținută din alta prin mărire sau micșorare"]
+- [triunghiuri asemenea, "triunghiuri cu unghiurile congruente și laturile omoloage proporționale"]
+- [raport de asemănare, "valoarea comună k a rapoartelor laturilor omoloage"]
+- [laturi omoloage, "laturi care se opun unghiurilor corespunzătoare"]
+- [teorema fundamentală a asemănării, "paralela la o latură formează cu celelalte două laturi un triunghi asemenea cu cel dat"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 6, Lecția 3 „Triunghiuri asemenea. Teorema fundamentală a asemănării”."
+- "[Tangram](https://en.wikipedia.org/wiki/Tangram) (Wikipedia): cele șapte piese (cinci triunghiuri, un pătrat, un paralelogram)."
+linkuri_subsol:
+- [teorema-thales.html, "Lecția anterioară: Teorema lui Thales"]
+- [criterii-asemanare.html, "Lecția următoare: Criterii de asemănare"]
+intrebari:
+- {id: "m6c-m1", at: ideea, sec: ideea, t: tf, q: "Orice două pătrate sunt figuri asemenea.", a: true, e: "Toate pătratele au unghiuri de 90° și laturile egale: diferă doar mărimea."}
+- {id: "m6c-m2", at: ideea, sec: ideea, t: tf, q: "Orice două dreptunghiuri sunt figuri asemenea.", a: false, e: "Un dreptunghi 2 × 4 și unul 2 × 3 au toate unghiurile drepte, dar laturile lor nu sunt proporționale."}
+- {id: "m6c-m3", at: definitie, sec: definitie, t: num, q: "△ABC ∼ △DEF, ∢A = 45° și ∢B = 50°. Câte grade are ∢F?", a: 85, e: "∢C = 180° − 45° − 50° = 85°, iar ∢F ≡ ∢C."}
+- {id: "m6c-m4", at: definitie, sec: definitie, t: num, q: "△ABC ∼ △MNP, AB = 6 cm, BC = 9 cm și AB / MN = 3. Câți centimetri are NP?", a: 3, e: "Raportul de la △MNP la △ABC este 1 / 3: NP = BC : 3 = 3 cm."}
+- {id: "m6c-m5", at: proprietati, sec: proprietati, t: tf, q: "Două triunghiuri congruente sunt asemenea, cu raportul de asemănare 1.", a: true, e: "Laturile congruente au raportul 1 și unghiurile sunt congruente."}
+- {id: "m6c-m6", at: proprietati, sec: proprietati, t: mcq, q: "△ABC ∼ △DEF și △DEF ∼ △MNP. Atunci:", o: ["△ABC ≡ △MNP", "△ABC ∼ △MNP", "△ABC ∼ △PNM", "nu putem spune nimic"], a: 1, e: "Asemănarea este tranzitivă: două triunghiuri asemenea cu un al treilea sunt asemenea între ele."}
+- {id: "m6c-m7", at: fundamentala, sec: fundamentala, t: num, q: "DE ∥ BC, D ∈ AB, E ∈ AC, AD = 4 cm, AB = 10 cm și DE = 6 cm. Câți centimetri are BC?", a: 15, e: "△ADE ∼ △ABC: 4 / 10 = 6 / BC ⇒ BC = 15 cm."}
+- {id: "m6c-m8", at: fundamentala, sec: fundamentala, t: num, q: "DE ∥ BC, △ADE ∼ △ABC cu AD / AB = 2 / 3. Perimetrul lui △ADE este 18 cm. Câți centimetri are perimetrul lui △ABC?", a: 27, e: "Perimetrele sunt în același raport ca laturile: 18 : 2 · 3 = 27 cm."}
+- {id: "m6c-1", at: final, sec: definitie, t: num, q: "△ABC ∼ △DEF, AB = 20 cm, AC = 12 cm și DE = 30 cm. Câți centimetri are DF?", a: 18, e: "Raportul DE / AB = 30 / 20 = 3 / 2; DF este omoloaga lui AC: DF = 3 / 2 · 12 = 18 cm."}
+- {id: "m6c-2", at: final, sec: definitie, t: num, q: "△ABC ∼ △MNP, ∢A = 60° și ∢B = 80°. Câte grade are ∢P?", a: 40, e: "∢C = 180° − 60° − 80° = 40° și ∢P ≡ ∢C."}
+- {id: "m6c-3", at: final, sec: definitie, t: num, q: "△ABC ∼ △DEF, perimetrul lui △ABC este 24 cm și DE / AB = 3 / 2. Câți centimetri are perimetrul lui △DEF?", a: 36, e: "Perimetrele sunt în raportul laturilor: 24 · 3 : 2 = 36 cm."}
+- {id: "m6c-4", at: final, sec: definitie, t: tf, q: "Dacă △ABC ∼ △A′B′C′, atunci ∢A ≡ ∢B′.", a: false, e: "Unghiurile congruente sunt cele corespunzătoare: ∢A ≡ ∢A′, ∢B ≡ ∢B′, ∢C ≡ ∢C′."}
+- {id: "m6c-5", at: final, sec: fundamentala, t: num, q: "DE ∥ BC, D ∈ AB, E ∈ AC, AD = 6 cm, DB = 12 cm și DE = 4 cm. Câți centimetri are BC?", a: 12, e: "AB = 18 cm, △ADE ∼ △ABC cu raport 6 / 18 = 1 / 3, deci BC = 3 · 4 = 12 cm."}
+- {id: "m6c-6", at: final, sec: fundamentala, t: mcq, q: "Dacă DE ∥ BC (D ∈ AB, E ∈ AC), care asemănare este corectă?", o: ["△ADE ∼ △ABC", "△ADE ∼ △ACB", "△ADE ∼ △DBE", "△ADE ∼ △BCE"], a: 0, e: "Vârfurilor A, D, E le corespund A, B, C: ∢ADE ≡ ∢ABC și ∢AED ≡ ∢ACB."}
+- {id: "m6c-7", at: final, sec: ideea, t: tf, q: "Două triunghiuri echilaterale sunt întotdeauna asemenea.", a: true, e: "Au toate unghiurile de 60°, iar laturile fiecăruia sunt egale, deci proporționale cu ale celuilalt."}
+- {id: "m6c-8", at: final, sec: proprietati, t: match, q: "Potrivește proprietatea cu enunțul ei.", pairs: [["△ABC ∼ △ABC", "reflexivitate"], ["△ABC ∼ △DEF ⇒ △DEF ∼ △ABC", "simetrie"], ["△ABC ∼ △DEF și △DEF ∼ △MNP ⇒ △ABC ∼ △MNP", "tranzitivitate"], ["△ABC ≡ △DEF", "asemănare cu raportul 1"]], e: "Cele patru proprietăți ale asemănării triunghiurilor."}
+- {id: "m6c-9", at: final, sec: proprietati, t: num, q: "△ABC ∼ △BCA și AB = 7 cm. Câți centimetri are perimetrul lui △ABC?", a: 21, e: "△ABC ∼ △BCA ⇒ toate unghiurile sunt congruente ⇒ triunghiul este echilateral: P = 3 · 7 = 21 cm."}
