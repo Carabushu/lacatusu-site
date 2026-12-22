@@ -8,6 +8,7 @@ descriere: Corpul omului și felul în care el simte, se mișcă și se adapteaz
 manual: /mnt/project-files/Biologie_7
 unitati:
   - titlu: Funcțiile de relație
+    lectii: [miscarile-plantelor, functiile-de-relatie]
   - titlu: Sistemul nervos
   - titlu: Organele de simț și simțurile la om
     lectii: [ochiul, urechea, nasul, gustul, pielea, vertebrate]

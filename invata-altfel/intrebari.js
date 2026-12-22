@@ -182,6 +182,168 @@ window.BANK = {
   ],
   "unit": "biologie-7-u5"
  },
+ "functiile-de-relatie": {
+  "title": "Recapitulare: funcțiile de relație",
+  "subject": "Biologie",
+  "url": "biologie-7/functiile-de-relatie.html",
+  "q": [
+   {
+    "id": "fr1-m1",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Potrivește tipul de mișcare cu descrierea.",
+    "pairs": [
+     [
+      "tropism",
+      "mișcare orientată a unui organ"
+     ],
+     [
+      "nastie",
+      "mișcare neorientată a unui organ"
+     ],
+     [
+      "tactism",
+      "mișcare a unei celule"
+     ]
+    ],
+    "e": "Tropismele sunt orientate, nastiile nu, tactismele țin de celule."
+   },
+   {
+    "id": "fr1-m2",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Rădăcina are geotropism pozitiv.",
+    "a": true,
+    "e": "Crește în jos, în direcția gravitației."
+   },
+   {
+    "id": "fr1-m3",
+    "at": "sortare",
+    "sec": "sortare",
+    "t": "mcq",
+    "q": "Închiderea florii de păpădie la întuneric este:",
+    "o": [
+     "fotonastie",
+     "fototropism",
+     "chemotactism",
+     "mișcare pasivă"
+    ],
+    "a": 0,
+    "e": "Stimulul e lumina, iar mișcarea e neorientată: fotonastie."
+   },
+   {
+    "id": "fr1-m4",
+    "at": "sortare",
+    "sec": "sortare",
+    "t": "mcq",
+    "q": "Care e mișcare pasivă?",
+    "o": [
+     "răspândirea sporilor",
+     "geotropismul rădăcinii",
+     "mișcarea mimozei",
+     "chemotactismul"
+    ],
+    "a": 0,
+    "e": "Pasivele se fac fără consum de energie."
+   },
+   {
+    "id": "fr1-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Nastiile sunt mișcări:",
+    "o": [
+     "orientate",
+     "neorientate",
+     "ale celulelor",
+     "pasive"
+    ],
+    "a": 1,
+    "e": "Neorientate, ale organelor plantei."
+   },
+   {
+    "id": "fr1-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Tulpina are geotropism pozitiv.",
+    "a": false,
+    "e": "Tulpina are geotropism negativ (în sus)."
+   },
+   {
+    "id": "fr1-3",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Fototropismul tulpinii este:",
+    "o": [
+     "pozitiv",
+     "negativ",
+     "neorientat",
+     "un tactism"
+    ],
+    "a": 0,
+    "e": "Tulpina crește spre lumină."
+   },
+   {
+    "id": "fr1-4",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Tactismele sunt mișcări ale:",
+    "o": [
+     "frunzelor",
+     "rădăcinilor",
+     "celulelor",
+     "florilor"
+    ],
+    "a": 2,
+    "e": "Tactismele țin de celule."
+   },
+   {
+    "id": "fr1-5",
+    "at": "final",
+    "sec": "sortare",
+    "t": "mcq",
+    "q": "Mimosa pudica își strânge foliolele la atingere. Mișcarea e:",
+    "o": [
+     "seismonastie",
+     "termonastie",
+     "geotropism",
+     "chemotropism"
+    ],
+    "a": 0,
+    "e": "Stimulul e atingerea."
+   },
+   {
+    "id": "fr1-6",
+    "at": "final",
+    "sec": "sortare",
+    "t": "tf",
+    "q": "Deschiderea florii de lalea la căldură este o termonastie.",
+    "a": true,
+    "e": "Stimulul e temperatura."
+   },
+   {
+    "id": "fr1-7",
+    "at": "final",
+    "sec": "sortare",
+    "t": "mcq",
+    "q": "Hidrotropismul orientează rădăcina spre:",
+    "o": [
+     "lumină",
+     "apă",
+     "celula feminină",
+     "aer"
+    ],
+    "a": 1,
+    "e": "Hidro = apă."
+   }
+  ],
+  "unit": "biologie-7-u1"
+ },
  "glandele": {
   "title": "Recapitulare: glandele endocrine la om",
   "subject": "Biologie",
@@ -1374,6 +1536,203 @@ window.BANK = {
    }
   ],
   "unit": "biologie-7-u5"
+ },
+ "miscarile-plantelor": {
+  "title": "Sensibilitatea și mișcarea la plante",
+  "subject": "Biologie",
+  "url": "biologie-7/miscarile-plantelor.html",
+  "q": [
+   {
+    "id": "mp-m1",
+    "at": "miscari",
+    "sec": "miscari",
+    "t": "mcq",
+    "q": "Răspândirea semințelor, a fructelor și a sporilor este o mișcare:",
+    "o": [
+     "activă",
+     "pasivă",
+     "orientată",
+     "a unei celule"
+    ],
+    "a": 1,
+    "e": "Se face fără consum de energie al plantei: e mișcare pasivă."
+   },
+   {
+    "id": "mp-m2",
+    "at": "tropisme",
+    "sec": "tropisme",
+    "t": "tf",
+    "q": "Tulpina are fototropism pozitiv.",
+    "a": true,
+    "e": "Tulpina crește spre lumină, în direcția stimulului."
+   },
+   {
+    "id": "mp-m3",
+    "at": "tropisme",
+    "sec": "tropisme",
+    "t": "mcq",
+    "q": "Hidrotropismul este proprietatea rădăcinilor de a se orienta spre:",
+    "o": [
+     "lumină",
+     "zone bogate în apă",
+     "zone bogate în substanțe chimice",
+     "celula sexuală feminină"
+    ],
+    "a": 1,
+    "e": "Hidro = apă. Spre substanțe chimice se orientează prin chemotropism."
+   },
+   {
+    "id": "mp-m4",
+    "at": "nastii",
+    "sec": "nastii",
+    "t": "mcq",
+    "q": "Închiderea florii de lalea la temperaturi scăzute este:",
+    "o": [
+     "fotonastie",
+     "termonastie",
+     "seismonastie",
+     "geotropism"
+    ],
+    "a": 1,
+    "e": "Stimulul e temperatura, deci termonastie."
+   },
+   {
+    "id": "mp-m5",
+    "at": "tactisme",
+    "sec": "tactisme",
+    "t": "tf",
+    "q": "Tactismele sunt mișcări ale celulelor.",
+    "a": true,
+    "e": "Exemplu: chemotactismul celulei sexuale masculine spre cea feminină."
+   },
+   {
+    "id": "mp-1",
+    "at": "final",
+    "sec": "tropisme",
+    "t": "mcq",
+    "q": "Geotropism negativ întâlnim la:",
+    "o": [
+     "tulpină",
+     "celula sexuală masculină",
+     "rădăcină",
+     "celula sexuală feminină"
+    ],
+    "a": 0,
+    "e": "Tulpina crește în sus, în sens opus gravitației."
+   },
+   {
+    "id": "mp-2",
+    "at": "final",
+    "sec": "nastii",
+    "t": "mcq",
+    "q": "Frunzele de Mimosa pudica își apropie foliolele atinse. Mișcarea este:",
+    "o": [
+     "fotonastie",
+     "termonastie",
+     "seismonastie",
+     "chemotactism"
+    ],
+    "a": 2,
+    "e": "Stimulul e atingerea: seismonastie (mecanonastie)."
+   },
+   {
+    "id": "mp-3",
+    "at": "final",
+    "sec": "nastii",
+    "t": "tf",
+    "q": "Nastiile sunt mișcări orientate ale organelor plantei.",
+    "a": false,
+    "e": "Nastiile sunt neorientate; tropismele sunt orientate."
+   },
+   {
+    "id": "mp-4",
+    "at": "final",
+    "sec": "tropisme",
+    "t": "match",
+    "q": "Potrivește organul cu tropismul.",
+    "pairs": [
+     [
+      "tulpina",
+      "geotropism negativ"
+     ],
+     [
+      "rădăcina",
+      "geotropism pozitiv"
+     ],
+     [
+      "rădăcina, spre apă",
+      "hidrotropism"
+     ],
+     [
+      "rădăcina, spre substanțe chimice",
+      "chemotropism"
+     ]
+    ],
+    "e": "Tulpina merge în sus, rădăcina în jos; apa și substanțele din sol atrag rădăcina."
+   },
+   {
+    "id": "mp-5",
+    "at": "final",
+    "sec": "nastii",
+    "t": "match",
+    "q": "Potrivește exemplul cu nastia.",
+    "pairs": [
+     [
+      "floarea de păpădie se deschide la lumină",
+      "fotonastie"
+     ],
+     [
+      "floarea de lalea se deschide la căldură",
+      "termonastie"
+     ],
+     [
+      "mimoza se strânge la atingere",
+      "seismonastie"
+     ]
+    ],
+    "e": "Stimulul spune numele: lumină, temperatură, atingere."
+   },
+   {
+    "id": "mp-6",
+    "at": "final",
+    "sec": "tactisme",
+    "t": "mcq",
+    "q": "Chemotactismul se vede la:",
+    "o": [
+     "frunza de mimoză",
+     "celulele sexuale masculine, atrase de celula feminină",
+     "floarea de lalea",
+     "rădăcina plantulei"
+    ],
+    "a": 1,
+    "e": "Celula sexuală masculină, mobilă, e atrasă de substanțele chimice emise de celula feminină."
+   },
+   {
+    "id": "mp-7",
+    "at": "final",
+    "sec": "practic",
+    "t": "tf",
+    "q": "În experimentul cu fasole, rădăcinile se curbează în jos oricare ar fi poziția inițială.",
+    "a": true,
+    "e": "Geotropism pozitiv; tulpinile se curbează în sus."
+   },
+   {
+    "id": "mp-8",
+    "at": "final",
+    "sec": "miscari",
+    "t": "mcq",
+    "q": "Mișcările active ale plantelor sunt:",
+    "o": [
+     "tropisme, nastii și tactisme",
+     "doar tropisme",
+     "răspândirea semințelor",
+     "doar nastii"
+    ],
+    "a": 0,
+    "e": "Cele trei tipuri de mișcări active: tropisme, nastii, tactisme."
+   }
+  ],
+  "unit": "biologie-7-u1"
  },
  "muschii": {
   "title": "Sistemul muscular la om",
@@ -34655,4 +35014,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
