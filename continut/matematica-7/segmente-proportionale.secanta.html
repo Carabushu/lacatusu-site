@@ -1,0 +1,87 @@
+<div class="lab" id="lab-secanta">
+<h3>Laborator: trage secanta și măsoară</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 300" role="img" aria-label="Cinci drepte paralele echidistante taie două secante; poți trage capetele secantei din dreapta" style="touch-action:none;max-width:560px;margin:0 auto"></svg>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Lungimile sunt măsurate pe desen (1 cm = 25 de puncte ale desenului) și rotunjite la zecimi.</p>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const dist = (P, Q) => Math.hypot(P[0] - Q[0], P[1] - Q[1]);
+const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
+const lerp = (P, Q, t) => [P[0] + (Q[0] - P[0]) * t, P[1] + (Q[1] - P[1]) * t];
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const L = (p, q, c, w, da) => `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${c}" stroke-width="${w}" ${da ? 'stroke-dasharray="7 5"' : ''} stroke-linecap="round"/>`;
+const dot = (p, n, c, dx = 0, dy = -10) => `<circle cx="${p[0]}" cy="${p[1]}" r="4.5" fill="${c}"/>` + T(p[0] + dx, p[1] + dy, n, `font-size="16" font-weight="700" text-anchor="middle" fill="${c}"`);
+const poly = (Q, fill, st, w = 3) => `<polygon points="${Q.map(p => p.map(n => Math.round(n * 10) / 10).join(',')).join(' ')}" fill="${fill}" stroke="${st}" stroke-width="${w}" stroke-linejoin="round"/>`;
+const handles = P => P.map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="11" fill="var(--acc)" stroke="#fff" stroke-width="2"/>`).join('');
+function dragger(svg, pts, cb, lim) {
+  let act = -1;
+  const pos = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; };
+  svg.addEventListener('pointerdown', e => { const q = pos(e); let best = -1, bd = 36; pts.forEach((p, i) => { const d = dist(p, q); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; let q = pos(e); q = [Math.max(12, Math.min(388, q[0])), Math.max(12, Math.min(+svg.viewBox.baseVal.height - 12, q[1]))]; if (lim) q = lim(act, q); if (q) { pts[act] = q; cb(); } });
+  const up = () => { if (act >= 0) { act = -1; cb(true); } };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const lab = document.getElementById('lab-secanta'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const th = -10 * Math.PI / 180, n = [Math.sin(-th), Math.cos(th)], t = [Math.cos(th), Math.sin(th)];
+const O = [200, 70], g = 45, U = 25;
+const c = i => n[0] * O[0] + n[1] * O[1] + i * g;
+const dn = (p) => n[0] * p[0] + n[1] * p[1];
+const S1 = [[70, 22], [112, 278]];
+const Q = [[300, 30], [335, 270]];
+let mode = 'ex';
+const hit = (a, b, i) => { const s = (c(i) - dn(a)) / (dn(b) - dn(a)); return lerp(a, b, s); };
+function draw() {
+  if (mode === 'pr') return;
+  let s = '';
+  for (let i = 0; i < 5; i++) { const C = [O[0] + n[0] * i * g, O[1] + n[1] * i * g]; s += L([C[0] - t[0] * 260, C[1] - t[1] * 260], [C[0] + t[0] * 260, C[1] + t[1] * 260], 'currentColor', 2); }
+  const A = [0, 1, 2, 3, 4].map(i => hit(S1[0], S1[1], i)), B = [0, 1, 2, 3, 4].map(i => hit(Q[0], Q[1], i));
+  s += L(S1[0], S1[1], '#0b4f8a', 3) + L(Q[0], Q[1], '#c1121f', 3);
+  const gap = P => P.slice(1).map((p, i) => dist(P[i], p) / U);
+  const ga = gap(A), gb = gap(B);
+  A.forEach((p, i) => s += dot(p, 'A' + '₁₂₃₄₅'[i], '#0b4f8a', -18, 5));
+  B.forEach((p, i) => s += dot(p, 'B' + '₁₂₃₄₅'[i], '#c1121f', 20, 5));
+  s += handles(Q);
+  svg.innerHTML = s;
+  out.innerHTML = `Pe secanta albastră: A₁A₂ = <b>${f1(ga[0])}</b>, A₂A₃ = <b>${f1(ga[1])}</b>, A₃A₄ = <b>${f1(ga[2])}</b>, A₄A₅ = <b>${f1(ga[3])}</b> cm (egale).<br>Pe secanta roșie: B₁B₂ = <b>${f1(gb[0])}</b>, B₂B₃ = <b>${f1(gb[1])}</b>, B₃B₄ = <b>${f1(gb[2])}</b>, B₄B₅ = <b>${f1(gb[3])}</b> cm.<br>Trage de capetele secantei roșii: segmentele ei se schimbă, dar rămân <b>egale între ele</b>.`;
+}
+function gen2() {
+  const nl = 4 + R(3), step = 2 + R(5), tot = step * (nl - 1);
+  const j = 2 + R(nl - 2);
+  const k = R(3);
+  if (k === 0) { const o = opts(step * (j - 1) + ' cm', [step * j + ' cm', step * (j - 2) + ' cm', tot + ' cm']); return {q: `${nl} drepte paralele determină pe prima secantă segmente congruente, iar pe a doua B₁B${nl} = ${tot} cm. Cât este B₁B${j}?`, ...o, e: `Cele ${nl - 1} segmente de pe a doua secantă sunt congruente: fiecare are ${tot} : ${nl - 1} = ${step} cm, iar B₁B${j} are ${j - 1} astfel de segmente: ${step * (j - 1)} cm.`}; }
+  if (k === 1) { const o = opts(step + ' cm', [tot + ' cm', step + 1 + ' cm', step * 2 + ' cm']); return {q: `${nl} drepte paralele determină pe prima secantă segmente congruente. Pe a doua, B₁B${nl} = ${tot} cm. Cât este B₂B₃?`, ...o, e: `Toate cele ${nl - 1} segmente sunt congruente: ${tot} : ${nl - 1} = ${step} cm.`}; }
+  const o = opts(tot + ' cm', [tot + step + ' cm', step + ' cm', tot - step + ' cm']); return {q: `${nl} drepte paralele determină pe prima secantă segmente congruente. Pe a doua, B₂B₃ = ${step} cm. Cât este B₁B${nl}?`, ...o, e: `Segmentele de pe a doua secantă sunt congruente, fiecare de ${step} cm, iar B₁B${nl} le conține pe toate cele ${nl - 1}: ${tot} cm.`};
+}
+dragger(svg, Q, draw, (i, q) => {
+  if (mode === 'pr') return null;
+  if (i === 0) return dn(q) < c(0) - 12 && dn(Q[1]) - dn(q) > 20 ? q : null;
+  return dn(q) > c(4) + 12 && dn(q) - dn(Q[0]) > 20 ? q : null;
+});
+modes(lab, m => { mode = m; if (m === 'pr') { svg.style.display = 'none'; quizRunner(out, gen2); } else { svg.style.display = ''; draw(); } });
+draw();
+}
+</script>

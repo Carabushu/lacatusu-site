@@ -1,0 +1,49 @@
+<div class="lab pasi" id="anim-fund">
+<h3>Animație: de ce △ADE ∼ △ABC</h3>
+<svg viewBox="0 0 400 400" role="img" aria-label="Triunghiul ABC cu paralela DE la BC: unghiurile sunt congruente și laturile proporționale">
+<g id="anim-fund-d" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('anim-fund-d');
+const u = Pasi.unelte(g);
+const f = n => (Math.round(n * 10) / 10).toFixed(1);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: f(A[0]), y1: f(A[1]), x2: f(B[0]), y2: f(B[1]), stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round'}, at));
+const et = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: f(P[0] + dx), y: f(P[1] + dy), 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.map(f).join(',')).join(' ')}, at));
+const pt = (P, at = {}) => u.el('circle', Object.assign({cx: f(P[0]), cy: f(P[1]), r: 4.5, fill: 'currentColor'}, at));
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 16, fill: 'currentColor'}, at), t);
+const mij = (A, B) => [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2];
+const lp = (A, B, t) => [A[0] + (B[0] - A[0]) * t, A[1] + (B[1] - A[1]) * t];
+const A = [200, 30], B = [60, 250], C = [340, 250];
+const D = lp(A, B, .4), E = lp(A, C, .4);
+const Fp = [B[0] + (E[0] - D[0]), 250];
+poli([A, B, C], {fill: 'rgba(15,110,120,.1)', stroke: 'currentColor', 'stroke-width': 3, 'stroke-linejoin': 'round'});
+poli([A, D, E], {fill: '#d4730a', 'fill-opacity': .3, stroke: '#d4730a', 'stroke-width': 3, 'data-p': 'ade'});
+seg(D, E, {stroke: '#d4730a', 'stroke-width': 4, 'data-p': 'ade'});
+u.unghi(A, D, E, {r: 30, c: '#7a4410', p: 'ua'});
+u.unghi(D, A, E, {r: 22, c: '#c1121f', p: 'ud'}); u.unghi(B, A, C, {r: 22, c: '#c1121f', p: 'ud'});
+u.unghi(E, A, D, {r: 22, c: '#0b4f8a', p: 'ue'}); u.unghi(C, A, B, {r: 22, c: '#0b4f8a', p: 'ue'});
+seg(E, Fp, {stroke: '#0b4f8a', 'stroke-width': 2.5, 'stroke-dasharray': '6 4', 'data-p': 'par'});
+pt(Fp, {fill: '#0b4f8a', 'data-p': 'par'}); et(Fp, 'F', 0, 22, {'data-p': 'par'});
+et(A, 'A', 0, -10); et(B, 'B', -14, 18); et(C, 'C', 14, 18); et(D, 'D', -16, 4); et(E, 'E', 16, 4);
+txt(14, 296, '∢A comun', {'data-p': 'ua', fill: '#7a4410'});
+txt(14, 320, '∢D = ∢B și ∢E = ∢C (corespondente)', {'data-p': 'ud', fill: '#c1121f'});
+txt(14, 344, 'Thales: AD/AB = AE/AC', {'data-p': 'th', fill: '#0f6e78'});
+txt(14, 368, 'DE = BF, deci AE/AC = DE/BC', {'data-p': 'lt', fill: '#0b4f8a'});
+txt(386, 296, '△ADE ∼ △ABC', {'text-anchor': 'end', 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'fin', 'font-size': 20});
+Pasi.porneste(document.getElementById('anim-fund'), {
+  start: {ade: {o: 0}, ua: {o: 0}, ud: {o: 0}, ue: {o: 0}, par: {o: 0}, th: {o: 0}, lt: {o: 0}, fin: {o: 0}},
+  pasi: [
+    { titlu: 'Triunghiul și paralela', text: 'Ai △ABC și o paralelă <b>DE ∥ BC</b>, cu D pe AB și E pe AC. Vrei să arăți că △ADE e asemenea cu △ABC, deci că are <b>aceleași unghiuri</b> și <b>laturi proporționale</b>.', fa: {ade: {o: 1}} },
+    { titlu: 'Unghiurile', text: '<b>∢A</b> e comun celor două triunghiuri. Din DE ∥ BC, unghiurile corespondente sunt congruente: <b>∢ADE = ∢ABC</b> și <b>∢AED = ∢ACB</b>.', fa: {ua: {o: 1}, ud: {o: 1, d: 300}, ue: {o: 1, d: 600}} },
+    { titlu: 'Prima egalitate', text: 'Teorema lui Thales (DE ∥ BC) dă <b>AD / AB = AE / AC</b>.', fa: {th: {o: 1}} },
+    { titlu: 'A treia latură', text: 'Duci prin E paralela la AB, care taie BC în F. DEFB e paralelogram, deci <b>DE = BF</b>. Thales în același fel dă AE / AC = BF / BC, deci <b>AE / AC = DE / BC</b>.', fa: {par: {o: 1}, lt: {o: 1, d: 300}} },
+    { titlu: 'Concluzia', text: 'Unghiuri congruente și laturi proporționale: <b>△ADE ∼ △ABC</b>. Raportul de asemănare este AD / AB.', fa: {fin: {o: 1}} },
+  ]
+});
+}
+</script>

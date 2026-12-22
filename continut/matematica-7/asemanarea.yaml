@@ -1,0 +1,160 @@
+slug: asemanarea
+titlu: "Recapitulare: Asemănarea triunghiurilor"
+eticheta: "Matematică · Unitatea 6 · Recapitulare"
+intrebare: "Ești gata de testul despre asemănarea triunghiurilor?"
+intro: "Toată unitatea pe o singură pagină: segmente proporționale, Thales și reciproca, triunghiuri asemenea și criteriile lor. La final găsești **10 teste cu notă**, ca la școală."
+durata: cam 30 de minute
+descriere: "Recapitulare pentru unitatea Asemănarea triunghiurilor, matematică clasa a VII-a: tabelul noțiunilor și teoremelor, ce instrument alegi la fiecare problemă, ce se schimbă cu raportul de asemănare, cum arată testul, probleme rezolvate pas cu pas, legătura spre testele recapitulative."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un triunghi cu o paralelă la bază și un al doilea triunghi mai mic, cu aceeași formă, alături">
+  <path d="M170 40 L40 280 L300 280Z" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M120 132 L220 132" stroke="#ffd166" stroke-width="7" stroke-linecap="round"/>
+  <path d="M320 280 L350 225 L380 280Z" fill="rgba(255,209,102,.45)" stroke="#ffd166" stroke-width="5" stroke-linejoin="round"/>
+  <text x="200" y="360" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle">Thales · U.U. · L.U.L. · L.L.L.</text>
+  </svg>
+ghiceste:
+  intrebare: "Care dintre afirmații este FALSĂ?"
+  variante: "a) Două triunghiuri echilaterale sunt întotdeauna asemenea · b) Raportul ariilor a două triunghiuri asemenea este k² · c) Raportul perimetrelor a două triunghiuri asemenea este k²"
+  raspuns: |
+    **c)** **Perimetrele** sunt în raportul **k** (fiecare latură se înmulțește cu k). Doar **ariile** sunt în raportul **k²**. Celelalte două sunt adevărate. Dacă ai ezitat, încearcă laboratorul „Ce instrument folosești?” de mai jos.
+sectiuni:
+- id: notiuni
+  titlu: "Tot ce trebuie să știi, într-un tabel"
+  toc: Noțiuni
+  md: |
+    | Noțiunea | Ce reții | Lecția |
+    |---|---|---|
+    | **Raportul a două segmente** | AB / CD, cu **aceeași unitate**; fără unitate | [L1](segmente-proportionale.html) |
+    | **Segmente proporționale** | AB / A′B′ = CD / C′D′ = k; dacă AP / PB = 3 / 5, scrii AP = 3k, PB = 5k | [L1](segmente-proportionale.html) |
+    | **Paralele echidistante** | segmente congruente pe o secantă ⇒ congruente pe orice secantă | [L1](segmente-proportionale.html) |
+    | **Teorema lui Thales** | DE ∥ BC ⇒ AD / DB = AE / EC = (și) AD / AB = AE / AC | [L2](teorema-thales.html) |
+    | **Reciproca lui Thales** | AD / AB = AE / AC ⇒ DE ∥ BC | [L2](teorema-thales.html) |
+    | **Bisectoarea; diagonalele trapezului** | DB / DC = AB / AC; AO / OC = BO / OD | [L2](teorema-thales.html) |
+    | **Triunghiuri asemenea** | unghiuri congruente, laturi omoloage proporționale (raport k) | [L3](triunghiuri-asemenea.html) |
+    | **Teorema fundamentală** | DE ∥ BC ⇒ △ADE ∼ △ABC | [L3](triunghiuri-asemenea.html) |
+    | **Criterii** | U.U.; L.U.L. (unghiul între laturi); L.L.L. | [L4](criterii-asemanare.html) |
+    | **Ce se schimbă cu k** | unghiuri: la fel; laturi, perimetru, înălțimi: ×k; arii: ×k² | [L4](criterii-asemanare.html) |
+
+    **Legătura dintre ele:** Thales ⇒ teorema fundamentală ⇒ criteriile. Reciproca lui Thales apare când trebuie să arăți că două drepte sunt **paralele**.
+
+    [[mini]]
+- id: instrumente
+  titlu: "Ce instrument folosești?"
+  toc: Instrumente
+  md: |
+    La probleme, jumătate din drum e să alegi **teorema potrivită**. Un ghid rapid:
+
+    | Ai … | Vrei … | Folosești |
+    |---|---|---|
+    | o **paralelă** la o latură și segmente pe laturi | alt segment de pe laturi | **Thales** (AD / DB = AE / EC) |
+    | o paralelă și laturi **întregi** (și DE, BC) | DE sau BC | **teorema fundamentală** (△ADE ∼ △ABC) |
+    | **rapoarte egale** pe două laturi | să arăți **paralelism** | **reciproca lui Thales** |
+    | **două unghiuri** egale în două triunghiuri | să arăți asemănarea | **U.U.** |
+    | **două laturi proporționale** și unghiul dintre ele | să arăți asemănarea | **L.U.L.** |
+    | **trei laturi** proporționale | să arăți asemănarea | **L.L.L.** |
+    | segmente **congruente** pe o secantă, între paralele | segmente pe altă secantă | **paralele echidistante** |
+
+    [[lab instrument]]
+
+    [[mini]]
+- id: formule
+  titlu: "Ce se schimbă când mărești cu k"
+  toc: Cu k
+  md: |
+    | Mărimea | Raportul la triunghiuri asemenea (k) |
+    |---|---|
+    | unghiurile | **1** (rămân aceleași) |
+    | laturile omoloage | **k** |
+    | perimetrele | **k** |
+    | înălțimile, bisectoarele, medianele omoloage | **k** |
+    | ariile | **k²** |
+
+    :::cards
+    **De k ori** tot ce e lungime: laturi, perimetru, înălțimi, mediane, bisectoare.
+    **De k² ori** tot ce e arie (aria triunghiului).
+    **De 1 ori** unghiurile.
+    :::
+
+    [[mini]]
+- id: testul
+  titlu: "Cum arată testul"
+  toc: Testul
+  md: |
+    Evaluarea unității din manual are multe întrebări **cu variante** (22 de grile), apoi **adevărat/fals**, **asocieri** (setul de relații cu cazul de asemănare), **tabele cu valori de completat** și **probleme** cu rezolvare completă. Testele de pe site au aceeași structură: I. alegere (4 × 0,75 p), II. adevărat/fals (3 × 0,5 p), III. completare (1,5 p), IV. asociere (1,5 p), V. aplicație (1,5 p), plus 1 punct din oficiu.
+
+    :::rezolvat Exemplu rezolvat: două paralele într-un triunghi
+    În △ABC, D ∈ AB, E ∈ BC, F ∈ AC, cu DF ∥ BC și DE ∥ AC. Dacă 3 · BE = BC, află AF / FC.
+    - DF ∥ BC ⇒ (Thales în △ABC) **AF / FC = AD / DB**.
+    - DE ∥ AC ⇒ (Thales în △ABC) **BD / DA = BE / EC**, deci AD / DB = **EC / BE**.
+    - Din 3 · BE = BC: BE = BC / 3, iar EC = BC − BE = 2 · BC / 3. Deci EC / BE = **2**.
+    - **AF / FC = 2**.
+    :::
+
+    :::randul Rândul tău: aceeași configurație
+    În △ABC, D ∈ AB, E ∈ BC, F ∈ AC, cu DF ∥ BC și DE ∥ AC. Dacă 4 · BE = BC, cât este AF / FC?
+    raspuns: 3
+    indiciu: AF / FC = AD / DB = EC / BE.
+    rezolvare: BE = BC / 4, EC = 3 · BC / 4, deci EC / BE = 3 și **AF / FC = 3**.
+    :::
+
+    :::box Exemplu rezolvat: trei paralele
+    În △ABC, FH ∥ AB și DE ∥ AB, cu F, D ∈ AC și H, E ∈ BC. Se știe că AC = 24 cm, BH = 3 cm, HE = 6 cm și EC = 3 cm. Află AF, FD și DC.
+
+    **Rezolvare.** BC = 3 + 6 + 3 = 12 cm. △CDE ∼ △CAB (DE ∥ AB), deci **CD / CA = CE / CB** = 3 / 12 = 1 / 4, iar **DC = 24 : 4 = 6 cm**. △CFH ∼ △CAB, deci CF / CA = CH / CB = 9 / 12 = 3 / 4 și **CF = 18 cm**. Atunci **FD = CF − CD = 12 cm** și **AF = AC − CF = 6 cm**. Verificare: 6 + 12 + 6 = 24 ✓.
+    :::
+
+    :::box Exemplu rezolvat: diagonalele trapezului, cu asemănare
+    În trapezul ABCD, AB ∥ CD, AB = 10 cm, CD = 15 cm și AC = 25 cm. Diagonalele se taie în O. Află AO.
+
+    **Rezolvare.** △AOB și △COD au ∢OAB ≡ ∢OCD (alterne interne) și ∢AOB ≡ ∢COD (opuse la vârf): **△AOB ∼ △COD (U.U.)**. Deci **AO / OC = AB / CD** = 10 / 15 = 2 / 3. Scrii AO = 2k, OC = 3k; 5k = 25, **k = 5** și **AO = 10 cm**.
+    :::
+
+    :::box Sfaturi pentru test
+    - Desenează **figura** și scrie pe ea toate datele; marchează **paralelele** și **unghiurile egale**.
+    - Alege **instrumentul** din tabel: Thales (rapoarte pe laturi), fundamentală (și a treia latură), U.U./L.U.L./L.L.L. (să arăți asemănarea), reciproca (să arăți paralelismul).
+    - Scrie **corespondența vârfurilor** înainte de proporții.
+    - Cu **k**: lungimi ×k, arii ×k². Nu le amesteca.
+    :::
+
+    Gata? Dă un [test recapitulativ cu notă](teste-u6.html): 10 teste diferite, a câte 10 întrebări.
+
+    [[mini]]
+pe_scurt:
+- "**Raportul a două segmente** se face cu **aceeași unitate**; dacă **AP / PB = 3 / 5**, scrii **AP = 3k**, **PB = 5k**."
+- "**Thales:** DE ∥ BC ⇒ **AD / DB = AE / EC**; **reciproca:** rapoarte egale ⇒ **DE ∥ BC**."
+- "**Triunghiuri asemenea:** unghiuri congruente, laturi omoloage proporționale (**k**). **Fundamentala:** DE ∥ BC ⇒ **△ADE ∼ △ABC**."
+- "**Criterii:** **U.U.**, **L.U.L.** (unghiul între laturi), **L.L.L.**"
+- "Cu raportul de asemănare **k**: laturile, perimetrele, înălțimile ×**k**; ariile ×**k²**; unghiurile rămân la fel."
+greseli:
+- ["Raportul perimetrelor este k².", "Perimetrele au raportul **k**; doar ariile au raportul **k²**."]
+- ["△ABC ∼ △DEF, deci AB / DE = BC / DF.", "Laturile omoloage: AB ↔ DE, BC ↔ **EF**, CA ↔ FD."]
+- ["Rapoartele AD / DB și AE / AC sunt egale când DE ∥ BC.", "Egale sunt **AD / DB = AE / EC** sau **AD / AB = AE / AC** (aceleași „felii”)."]
+- ["Două triunghiuri cu aceleași unghiuri sunt congruente.", "Sunt **asemenea**; congruente ar fi dacă și o latură ar fi egală."]
+glosar:
+- [raportul a două segmente, "raportul lungimilor lor, în aceeași unitate"]
+- [teorema lui Thales, "paralela la o latură determină segmente proporționale pe celelalte două"]
+- [triunghiuri asemenea, "triunghiuri cu unghiurile congruente și laturile omoloage proporționale"]
+- [raport de asemănare, "valoarea comună k a rapoartelor laturilor omoloage"]
+- [criterii de asemănare, "U.U., L.U.L. și L.L.L."]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 6 „Asemănarea triunghiurilor”, lecțiile 1–4 și „Recapitulare și evaluare”."
+- "Sursele verificate pentru fiecare lecție sunt trecute în paginile lecțiilor."
+linkuri_subsol:
+- [criterii-asemanare.html, "Lecția anterioară: Criterii de asemănare"]
+- [teste-u6.html, "Testele recapitulative ale unității"]
+intrebari:
+- {id: "m6z-m1", at: notiuni, sec: notiuni, t: num, q: "AB = 2 m și CD = 40 cm. Cât este AB / CD?", a: 5, e: "AB = 200 cm, deci AB / CD = 200 / 40 = 5."}
+- {id: "m6z-m2", at: notiuni, sec: notiuni, t: num, q: "P este pe segmentul AB, AB = 25 cm și AP / PB = 2 / 3. Câți centimetri are PB?", a: 15, e: "AP = 2k, PB = 3k, 5k = 25, k = 5, PB = 15 cm."}
+- {id: "m6z-m3", at: instrumente, sec: instrumente, t: mcq, q: "Ai AD, DB, AE, EC și vrei să arăți că DE ∥ BC. Folosești:", o: ["teorema lui Thales", "reciproca teoremei lui Thales", "criteriul L.U.L.", "teorema bisectoarei"], a: 1, e: "Din rapoarte egale demonstrezi paralelism: reciproca teoremei lui Thales."}
+- {id: "m6z-m4", at: instrumente, sec: instrumente, t: mcq, q: "Două triunghiuri au toate laturile omoloage proporționale. Ce criteriu folosești?", o: ["U.U.", "L.U.L.", "L.L.L.", "Thales"], a: 2, e: "Trei perechi de laturi proporționale: criteriul L.L.L."}
+- {id: "m6z-m5", at: formule, sec: formule, t: num, q: "△ABC ∼ △DEF cu raportul de asemănare DE / AB = 5. Perimetrul lui △ABC este 12 cm. Câți centimetri are perimetrul lui △DEF?", a: 60, e: "Perimetrele sunt în raportul k = 5: 60 cm."}
+- {id: "m6z-m6", at: formule, sec: formule, t: num, q: "△ABC ∼ △DEF cu raportul de asemănare 3. Aria lui △ABC este 7 cm². Câți cm² are aria lui △DEF?", a: 63, e: "Aria se înmulțește cu k² = 9: 63 cm²."}
+- {id: "m6z-m7", at: testul, sec: testul, t: num, q: "DE ∥ BC, D ∈ AB, E ∈ AC, AD = 6 cm, DB = 4 cm și AC = 15 cm. Câți centimetri are AE?", a: 9, e: "AD / AB = AE / AC ⇒ 6 / 10 = AE / 15 ⇒ AE = 9 cm."}
+- {id: "m6z-1", at: final, sec: notiuni, t: tf, q: "Orice două triunghiuri dreptunghice isoscele sunt asemenea.", a: true, e: "Au unghiurile de 90°, 45° și 45°: U.U."}
+- {id: "m6z-2", at: final, sec: formule, t: tf, q: "Raportul perimetrelor a două triunghiuri asemenea este egal cu pătratul raportului de asemănare.", a: false, e: "Raportul perimetrelor este k; pătratul lui k este raportul ariilor."}
+- {id: "m6z-3", at: final, sec: notiuni, t: tf, q: "Dacă △ABC ∼ △ACB, atunci △ABC este isoscel.", a: true, e: "∢B ≡ ∢C (B ↔ C), deci AB = AC."}
+- {id: "m6z-4", at: final, sec: testul, t: num, q: "DE ∥ BC, D ∈ AB, E ∈ AC, AB = 20 cm, AC = 15 cm și BD = 8 cm. Câți centimetri are AE?", a: 9, e: "AD = 12 cm; AD / AB = AE / AC ⇒ 12 / 20 = AE / 15 ⇒ AE = 9 cm."}
+- {id: "m6z-5", at: final, sec: formule, t: num, q: "△ABC ∼ △PQR, PQ = 6, QR = 8, PR = 10 cm, iar perimetrul lui △ABC este 72 cm. Câți centimetri are AB?", a: 18, e: "Perimetrul lui △PQR este 24 cm, deci k = 72 / 24 = 3 și AB = 3 · 6 = 18 cm."}
+- {id: "m6z-6", at: final, sec: notiuni, t: num, q: "△ABC ∼ △MNP, ∢A = 45° și ∢P = 65°. Câte grade are ∢N?", a: 70, e: "∢C = ∢P = 65°, deci ∢B = 180° − 45° − 65° = 70° = ∢N."}
+- {id: "m6z-7", at: final, sec: formule, t: match, q: "△ABC ∼ △DEF cu raportul de asemănare k. Potrivește mărimea cu raportul ei.", pairs: [["perimetrele", "k"], ["ariile", "k²"], ["înălțimile omoloage", "k"], ["unghiurile omoloage", "1"]], e: "Lungimile au raportul k, ariile k², iar unghiurile sunt congruente (raport 1)."}
+- {id: "m6z-8", at: final, sec: testul, t: num, q: "În trapezul ABCD (AB ∥ CD), AB = 12 cm, CD = 18 cm și AC = 30 cm. Diagonalele se taie în O. Câți centimetri are OC?", a: 18, e: "△AOB ∼ △COD ⇒ AO / OC = AB / CD = 2 / 3; 5k = 30, k = 6, OC = 3k = 18 cm."}

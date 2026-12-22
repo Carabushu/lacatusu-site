@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recapitulare: Asemănarea triunghiurilor – Matematică clasa a VII-a, lecție interactivă</title>
+<meta name="description" content="Recapitulare pentru unitatea Asemănarea triunghiurilor, matematică clasa a VII-a: tabelul noțiunilor și teoremelor, ce instrument alegi la fiecare problemă, ce se schimbă cu raportul de asemănare, cum arată testul, probleme rezolvate pas cu pas, legătura spre testele recapitulative.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/matematica-7/asemanarea.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/matematica-7/asemanarea.html">
+<meta property="og:title" content="Recapitulare: Asemănarea triunghiurilor – Matematică clasa a VII-a, lecție interactivă">
+<meta property="og:description" content="Recapitulare pentru unitatea Asemănarea triunghiurilor, matematică clasa a VII-a: tabelul noțiunilor și teoremelor, ce instrument alegi la fiecare problemă, ce se schimbă cu raportul de asemănare, cum arată testul, probleme rezolvate pas cu pas, legătura spre testele recapitulative.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="asemanarea">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#notiuni">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 6 · Recapitulare</p>
+<h1>Ești gata de testul despre asemănarea triunghiurilor?</h1>
+<p>Toată unitatea pe o singură pagină: segmente proporționale, Thales și reciproca, triunghiuri asemenea și criteriile lor. La final găsești <strong>10 teste cu notă</strong>, ca la școală.</p>
+<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Un triunghi cu o paralelă la bază și un al doilea triunghi mai mic, cu aceeași formă, alături">
+<path d="M170 40 L40 280 L300 280Z" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+<path d="M120 132 L220 132" stroke="#ffd166" stroke-width="7" stroke-linecap="round"/>
+<path d="M320 280 L350 225 L380 280Z" fill="rgba(255,209,102,.45)" stroke="#ffd166" stroke-width="5" stroke-linejoin="round"/>
+<text x="200" y="360" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle">Thales · U.U. · L.U.L. · L.L.L.</text>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#notiuni">Noțiuni</a><a href="#instrumente">Instrumente</a><a href="#formule">Cu k</a><a href="#testul">Testul</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Care dintre afirmații este FALSĂ?</p>
+<div class="ghici" data-ok="c">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>Două triunghiuri echilaterale sunt întotdeauna asemenea</span></button><button type="button" data-k="b"><span class="k">b</span><span>Raportul ariilor a două triunghiuri asemenea este k²</span></button><button type="button" data-k="c"><span class="k">c</span><span>Raportul perimetrelor a două triunghiuri asemenea este k²</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>c)</strong> <strong>Perimetrele</strong> sunt în raportul <strong>k</strong> (fiecare latură se înmulțește cu k). Doar <strong>ariile</strong> sunt în raportul <strong>k²</strong>. Celelalte două sunt adevărate. Dacă ai ezitat, încearcă laboratorul „Ce instrument folosești?” de mai jos.</p>
+</details>
+</div>
+
+<h2 id="notiuni">Tot ce trebuie să știi, într-un tabel</h2>
+<table>
+<thead>
+<tr>
+<th>Noțiunea</th>
+<th>Ce reții</th>
+<th>Lecția</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Raportul a două segmente</strong></td>
+<td>AB / CD, cu <strong>aceeași unitate</strong>; fără unitate</td>
+<td><a href="segmente-proportionale.html">L1</a></td>
+</tr>
+<tr>
+<td><strong>Segmente proporționale</strong></td>
+<td>AB / A′B′ = CD / C′D′ = k; dacă AP / PB = 3 / 5, scrii AP = 3k, PB = 5k</td>
+<td><a href="segmente-proportionale.html">L1</a></td>
+</tr>
+<tr>
+<td><strong>Paralele echidistante</strong></td>
+<td>segmente congruente pe o secantă ⇒ congruente pe orice secantă</td>
+<td><a href="segmente-proportionale.html">L1</a></td>
+</tr>
+<tr>
+<td><strong>Teorema lui Thales</strong></td>
+<td>DE ∥ BC ⇒ AD / DB = AE / EC = (și) AD / AB = AE / AC</td>
+<td><a href="teorema-thales.html">L2</a></td>
+</tr>
+<tr>
+<td><strong>Reciproca lui Thales</strong></td>
+<td>AD / AB = AE / AC ⇒ DE ∥ BC</td>
+<td><a href="teorema-thales.html">L2</a></td>
+</tr>
+<tr>
+<td><strong>Bisectoarea; diagonalele trapezului</strong></td>
+<td>DB / DC = AB / AC; AO / OC = BO / OD</td>
+<td><a href="teorema-thales.html">L2</a></td>
+</tr>
+<tr>
+<td><strong>Triunghiuri asemenea</strong></td>
+<td>unghiuri congruente, laturi omoloage proporționale (raport k)</td>
+<td><a href="triunghiuri-asemenea.html">L3</a></td>
+</tr>
+<tr>
+<td><strong>Teorema fundamentală</strong></td>
+<td>DE ∥ BC ⇒ △ADE ∼ △ABC</td>
+<td><a href="triunghiuri-asemenea.html">L3</a></td>
+</tr>
+<tr>
+<td><strong>Criterii</strong></td>
+<td>U.U.; L.U.L. (unghiul între laturi); L.L.L.</td>
+<td><a href="criterii-asemanare.html">L4</a></td>
+</tr>
+<tr>
+<td><strong>Ce se schimbă cu k</strong></td>
+<td>unghiuri: la fel; laturi, perimetru, înălțimi: ×k; arii: ×k²</td>
+<td><a href="criterii-asemanare.html">L4</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Legătura dintre ele:</strong> Thales ⇒ teorema fundamentală ⇒ criteriile. Reciproca lui Thales apare când trebuie să arăți că două drepte sunt <strong>paralele</strong>.</p>
+<div class="mini" data-at="notiuni"></div>
+
+
+<h2 id="instrumente">Ce instrument folosești?</h2>
+<p>La probleme, jumătate din drum e să alegi <strong>teorema potrivită</strong>. Un ghid rapid:</p>
+<table>
+<thead>
+<tr>
+<th>Ai …</th>
+<th>Vrei …</th>
+<th>Folosești</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>o <strong>paralelă</strong> la o latură și segmente pe laturi</td>
+<td>alt segment de pe laturi</td>
+<td><strong>Thales</strong> (AD / DB = AE / EC)</td>
+</tr>
+<tr>
+<td>o paralelă și laturi <strong>întregi</strong> (și DE, BC)</td>
+<td>DE sau BC</td>
+<td><strong>teorema fundamentală</strong> (△ADE ∼ △ABC)</td>
+</tr>
+<tr>
+<td><strong>rapoarte egale</strong> pe două laturi</td>
+<td>să arăți <strong>paralelism</strong></td>
+<td><strong>reciproca lui Thales</strong></td>
+</tr>
+<tr>
+<td><strong>două unghiuri</strong> egale în două triunghiuri</td>
+<td>să arăți asemănarea</td>
+<td><strong>U.U.</strong></td>
+</tr>
+<tr>
+<td><strong>două laturi proporționale</strong> și unghiul dintre ele</td>
+<td>să arăți asemănarea</td>
+<td><strong>L.U.L.</strong></td>
+</tr>
+<tr>
+<td><strong>trei laturi</strong> proporționale</td>
+<td>să arăți asemănarea</td>
+<td><strong>L.L.L.</strong></td>
+</tr>
+<tr>
+<td>segmente <strong>congruente</strong> pe o secantă, între paralele</td>
+<td>segmente pe altă secantă</td>
+<td><strong>paralele echidistante</strong></td>
+</tr>
+</tbody>
+</table>
+<div class="lab" id="lab-instr">
+<h3>Laborator: ce instrument folosești?</h3>
+<p style="margin-top:0">La probleme, jumătate din luptă e să alegi <b>unealta potrivită</b>. Citește situația și alege teorema sau criteriul.</p>
+<div class="out" aria-live="polite"></div>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const dist = (P, Q) => Math.hypot(P[0] - Q[0], P[1] - Q[1]);
+const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
+const lerp = (P, Q, t) => [P[0] + (Q[0] - P[0]) * t, P[1] + (Q[1] - P[1]) * t];
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const L = (p, q, c, w, da) => `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${c}" stroke-width="${w}" ${da ? 'stroke-dasharray="7 5"' : ''} stroke-linecap="round"/>`;
+const dot = (p, n, c, dx = 0, dy = -10) => `<circle cx="${p[0]}" cy="${p[1]}" r="4.5" fill="${c}"/>` + T(p[0] + dx, p[1] + dy, n, `font-size="16" font-weight="700" text-anchor="middle" fill="${c}"`);
+const poly = (Q, fill, st, w = 3) => `<polygon points="${Q.map(p => p.map(n => Math.round(n * 10) / 10).join(',')).join(' ')}" fill="${fill}" stroke="${st}" stroke-width="${w}" stroke-linejoin="round"/>`;
+const handles = P => P.map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="11" fill="var(--acc)" stroke="#fff" stroke-width="2"/>`).join('');
+function dragger(svg, pts, cb, lim) {
+  let act = -1;
+  const pos = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; };
+  svg.addEventListener('pointerdown', e => { const q = pos(e); let best = -1, bd = 36; pts.forEach((p, i) => { const d = dist(p, q); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; let q = pos(e); q = [Math.max(12, Math.min(388, q[0])), Math.max(12, Math.min(+svg.viewBox.baseVal.height - 12, q[1]))]; if (lim) q = lim(act, q); if (q) { pts[act] = q; cb(); } });
+  const up = () => { if (act >= 0) { act = -1; cb(true); } };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const lab = document.getElementById('lab-instr'), out = lab.querySelector('.out');
+const O = ['Teorema lui Thales', 'Reciproca teoremei lui Thales', 'Teorema fundamentală a asemănării', 'Un criteriu de asemănare', 'Teorema paralelelor echidistante', 'Definiția triunghiurilor asemenea'];
+const IT = [
+  ['În △ABC, DE ∥ BC, cu D ∈ AB și E ∈ AC. Știi AD, DB și AE și vrei EC.', 0, 'DE ∥ BC dă segmente proporționale pe laturi: AD / DB = AE / EC.'],
+  ['În △ABC, D ∈ AB și E ∈ AC cu AD / AB = AE / AC. Vrei să arăți că DE ∥ BC.', 1, 'Dai de rapoarte egale și vrei paralelism: reciproca teoremei lui Thales.'],
+  ['DE ∥ BC, D ∈ AB, E ∈ AC. Știi DE = 4, BC = 10, AD = 6 și vrei AB.', 2, 'Trebuie raportul laturii DE la BC, care nu e pe laturile AB, AC: teorema fundamentală, △ADE ∼ △ABC, apoi DE / BC = AD / AB.'],
+  ['Două triunghiuri au câte două unghiuri omoloage congruente. Vrei să arăți că sunt asemenea.', 3, 'Două unghiuri omoloage congruente: criteriul U.U.'],
+  ['Patru drepte paralele determină pe o secantă segmente egale. Ce se întâmplă pe altă secantă?', 4, 'Paralele echidistante: și pe cealaltă secantă segmentele sunt egale.'],
+  ['△ABC ∼ △MNP, ∢A = 40° și vrei ∢M.', 5, 'Din definiția asemănării, unghiurile omoloage sunt congruente: ∢M = ∢A.'],
+  ['Cunoști cele trei laturi ale unui triunghi și cele trei ale altuia și vrei să arăți că sunt asemenea.', 3, 'Trei perechi de laturi proporționale: criteriul L.L.L.'],
+  ['Cu o foaie liniată vrei să împarți un segment în 4 părți egale.', 4, 'Dreptele foii sunt paralele echidistante: segmentele egale de pe foaie dau segmente egale pe segmentul tău.'],
+  ['AD = 3, DB = 6, AE = 4, EC = 8 (D ∈ AB, E ∈ AC). Vrei să arăți că DE ∥ BC.', 1, 'AD / DB = AE / EC = 1/2: rapoartele sunt egale, deci reciproca teoremei lui Thales dă DE ∥ BC.'],
+  ['AB = 9 și o paralelă la BC taie AB în D, cu AD = 3, și AC în E. Vrei AE / AC.', 0, 'Thales (în forma AD / AB = AE / AC): AE / AC = 3/9 = 1/3.']
+];
+let ord = shuffle(IT.map((_, i) => i));
+function gen(i) { const it = IT[ord[i % IT.length]]; return {q: it[0], o: O, a: it[1], e: it[2]}; }
+quizRunner(out, gen);
+}
+</script>
+
+
+<div class="mini" data-at="instrumente"></div>
+
+
+<h2 id="formule">Ce se schimbă când mărești cu k</h2>
+<table>
+<thead>
+<tr>
+<th>Mărimea</th>
+<th>Raportul la triunghiuri asemenea (k)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>unghiurile</td>
+<td><strong>1</strong> (rămân aceleași)</td>
+</tr>
+<tr>
+<td>laturile omoloage</td>
+<td><strong>k</strong></td>
+</tr>
+<tr>
+<td>perimetrele</td>
+<td><strong>k</strong></td>
+</tr>
+<tr>
+<td>înălțimile, bisectoarele, medianele omoloage</td>
+<td><strong>k</strong></td>
+</tr>
+<tr>
+<td>ariile</td>
+<td><strong>k²</strong></td>
+</tr>
+</tbody>
+</table>
+<div class="cards"><div><b>De k ori</b>tot ce e lungime: laturi, perimetru, înălțimi, mediane, bisectoare.</div><div><b>De k² ori</b>tot ce e arie (aria triunghiului).</div><div><b>De 1 ori</b>unghiurile.</div></div>
+
+<div class="mini" data-at="formule"></div>
+
+
+<h2 id="testul">Cum arată testul</h2>
+<p>Evaluarea unității din manual are multe întrebări <strong>cu variante</strong> (22 de grile), apoi <strong>adevărat/fals</strong>, <strong>asocieri</strong> (setul de relații cu cazul de asemănare), <strong>tabele cu valori de completat</strong> și <strong>probleme</strong> cu rezolvare completă. Testele de pe site au aceeași structură: I. alegere (4 × 0,75 p), II. adevărat/fals (3 × 0,5 p), III. completare (1,5 p), IV. asociere (1,5 p), V. aplicație (1,5 p), plus 1 punct din oficiu.</p>
+<div class="box rez"><h3>Exemplu rezolvat: două paralele într-un triunghi</h3><p>În △ABC, D ∈ AB, E ∈ BC, F ∈ AC, cu DF ∥ BC și DE ∥ AC. Dacă 3 · BE = BC, află AF / FC.</p><ol class="rez-pasi"><li>DF ∥ BC ⇒ (Thales în △ABC) <strong>AF / FC = AD / DB</strong>.</li><li>DE ∥ AC ⇒ (Thales în △ABC) <strong>BD / DA = BE / EC</strong>, deci AD / DB = <strong>EC / BE</strong>.</li><li>Din 3 · BE = BC: BE = BC / 3, iar EC = BC − BE = 2 · BC / 3. Deci EC / BE = <strong>2</strong>.</li><li><strong>AF / FC = 2</strong>.</li></ol></div>
+
+<div class="box randul" data-ok="3" data-tip="num"><h3>Rândul tău: aceeași configurație</h3><p>În △ABC, D ∈ AB, E ∈ BC, F ∈ AC, cu DF ∥ BC și DE ∥ AC. Dacă 4 · BE = BC, cât este AF / FC?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>AF / FC = AD / DB = EC / BE.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>BE = BC / 4, EC = 3 · BC / 4, deci EC / BE = 3 și <strong>AF / FC = 3</strong>.</p><p><b>Răspuns: 3</b></p></details></div>
+
+<div class="box"><h3>Exemplu rezolvat: trei paralele</h3><p>În △ABC, FH ∥ AB și DE ∥ AB, cu F, D ∈ AC și H, E ∈ BC. Se știe că AC = 24 cm, BH = 3 cm, HE = 6 cm și EC = 3 cm. Află AF, FD și DC.</p>
+<p><strong>Rezolvare.</strong> BC = 3 + 6 + 3 = 12 cm. △CDE ∼ △CAB (DE ∥ AB), deci <strong>CD / CA = CE / CB</strong> = 3 / 12 = 1 / 4, iar <strong>DC = 24 : 4 = 6 cm</strong>. △CFH ∼ △CAB, deci CF / CA = CH / CB = 9 / 12 = 3 / 4 și <strong>CF = 18 cm</strong>. Atunci <strong>FD = CF − CD = 12 cm</strong> și <strong>AF = AC − CF = 6 cm</strong>. Verificare: 6 + 12 + 6 = 24 ✓.</p></div>
+
+<div class="box"><h3>Exemplu rezolvat: diagonalele trapezului, cu asemănare</h3><p>În trapezul ABCD, AB ∥ CD, AB = 10 cm, CD = 15 cm și AC = 25 cm. Diagonalele se taie în O. Află AO.</p>
+<p><strong>Rezolvare.</strong> △AOB și △COD au ∢OAB ≡ ∢OCD (alterne interne) și ∢AOB ≡ ∢COD (opuse la vârf): <strong>△AOB ∼ △COD (U.U.)</strong>. Deci <strong>AO / OC = AB / CD</strong> = 10 / 15 = 2 / 3. Scrii AO = 2k, OC = 3k; 5k = 25, <strong>k = 5</strong> și <strong>AO = 10 cm</strong>.</p></div>
+
+<div class="box"><h3>Sfaturi pentru test</h3><ul>
+<li>Desenează <strong>figura</strong> și scrie pe ea toate datele; marchează <strong>paralelele</strong> și <strong>unghiurile egale</strong>.</li>
+<li>Alege <strong>instrumentul</strong> din tabel: Thales (rapoarte pe laturi), fundamentală (și a treia latură), U.U./L.U.L./L.L.L. (să arăți asemănarea), reciproca (să arăți paralelismul).</li>
+<li>Scrie <strong>corespondența vârfurilor</strong> înainte de proporții.</li>
+<li>Cu <strong>k</strong>: lungimi ×k, arii ×k². Nu le amesteca.</li>
+</ul></div>
+<p>Gata? Dă un <a href="teste-u6.html">test recapitulativ cu notă</a>: 10 teste diferite, a câte 10 întrebări.</p>
+<div class="mini" data-at="testul"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Raportul a două segmente</strong> se face cu <strong>aceeași unitate</strong>; dacă <strong>AP / PB = 3 / 5</strong>, scrii <strong>AP = 3k</strong>, <strong>PB = 5k</strong>.</li>
+<li><strong>Thales:</strong> DE ∥ BC ⇒ <strong>AD / DB = AE / EC</strong>; <strong>reciproca:</strong> rapoarte egale ⇒ <strong>DE ∥ BC</strong>.</li>
+<li><strong>Triunghiuri asemenea:</strong> unghiuri congruente, laturi omoloage proporționale (<strong>k</strong>). <strong>Fundamentala:</strong> DE ∥ BC ⇒ <strong>△ADE ∼ △ABC</strong>.</li>
+<li><strong>Criterii:</strong> <strong>U.U.</strong>, <strong>L.U.L.</strong> (unghiul între laturi), <strong>L.L.L.</strong></li>
+<li>Cu raportul de asemănare <strong>k</strong>: laturile, perimetrele, înălțimile ×<strong>k</strong>; ariile ×<strong>k²</strong>; unghiurile rămân la fel.</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> DE ∥ BC ⇒ <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>; <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> rapoarte egale ⇒ <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Thales:</strong> DE ∥ BC ⇒ <strong>AD / DB = AE / EC</strong>; <strong>reciproca:</strong> rapoarte egale ⇒ <strong>DE ∥ BC</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> unghiuri congruente, laturi omoloage proporționale (<span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>). <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> DE ∥ BC ⇒ <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Triunghiuri asemenea:</strong> unghiuri congruente, laturi omoloage proporționale (<strong>k</strong>). <strong>Fundamentala:</strong> DE ∥ BC ⇒ <strong>△ADE ∼ △ABC</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> (unghiul între laturi), <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Criterii:</strong> <strong>U.U.</strong>, <strong>L.U.L.</strong> (unghiul între laturi), <strong>L.L.L.</strong></span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Cu raportul de asemănare <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: laturile, perimetrele, înălțimile ×<span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>; ariile ×<span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>; unghiurile rămân la fel.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Cu raportul de asemănare <strong>k</strong>: laturile, perimetrele, înălțimile ×<strong>k</strong>; ariile ×<strong>k²</strong>; unghiurile rămân la fel.</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Raportul perimetrelor este k².”</s> <strong>Perimetrele au raportul <strong>k</strong>; doar ariile au raportul <strong>k²</strong>.</strong></li>
+<li><s>„△ABC ∼ △DEF, deci AB / DE = BC / DF.”</s> <strong>Laturile omoloage: AB ↔ DE, BC ↔ <strong>EF</strong>, CA ↔ FD.</strong></li>
+<li><s>„Rapoartele AD / DB și AE / AC sunt egale când DE ∥ BC.”</s> <strong>Egale sunt <strong>AD / DB = AE / EC</strong> sau <strong>AD / AB = AE / AC</strong> (aceleași „felii”).</strong></li>
+<li><s>„Două triunghiuri cu aceleași unghiuri sunt congruente.”</s> <strong>Sunt <strong>asemenea</strong>; congruente ar fi dacă și o latură ar fi egală.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u6.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 6).</p>
+
+<a class="urm" href="proiectii-inaltimea.html"><small>Lecția următoare · unitatea 7</small><b>Proiecții ortogonale pe o dreaptă. Teorema înălțimii →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 6 „Asemănarea triunghiurilor”, lecțiile 1–4 și „Recapitulare și evaluare”.</li>
+<li>Sursele verificate pentru fiecare lecție sunt trecute în paginile lecțiilor.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>raportul a două segmente</dt><dd>raportul lungimilor lor, în aceeași unitate</dd>
+<dt>teorema lui Thales</dt><dd>paralela la o latură determină segmente proporționale pe celelalte două</dd>
+<dt>triunghiuri asemenea</dt><dd>triunghiuri cu unghiurile congruente și laturile omoloage proporționale</dd>
+<dt>raport de asemănare</dt><dd>valoarea comună k a rapoartelor laturilor omoloage</dd>
+<dt>criterii de asemănare</dt><dd>U.U., L.U.L. și L.L.L.</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="criterii-asemanare.html">Lecția anterioară: Criterii de asemănare</a> · <a href="teste-u6.html">Testele recapitulative ale unității</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>

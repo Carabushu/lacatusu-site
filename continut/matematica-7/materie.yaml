@@ -16,5 +16,6 @@ unitati:
   - titlu: Cercul
     lectii: [coarde-arce, unghi-inscris, tangente, poligoane-regulate, lungimea-aria, cercul]
   - titlu: Asemănarea triunghiurilor
+    lectii: [segmente-proportionale, teorema-thales, triunghiuri-asemenea, criterii-asemanare, asemanarea]
   - titlu: Relații metrice în triunghiul dreptunghic
     lectii: [proiectii-inaltimea, teorema-catetei, pitagora, trigonometrie, rezolvarea-triunghiului, triunghiul-dreptunghic]

@@ -1,0 +1,45 @@
+<div class="lab pasi" id="anim-copac">
+<h3>Animație: cât de înalt e copacul?</h3>
+<svg viewBox="0 0 400 290" role="img" aria-label="Un copac, un băț de 1 metru și o privire spre vârful copacului pe lângă vârful bățului: două triunghiuri asemenea">
+<g id="anim-copac-d" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină, la scara 36 de puncte = 1 m.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('anim-copac-d');
+const u = Pasi.unelte(g);
+const f = n => (Math.round(n * 10) / 10).toFixed(1);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: f(A[0]), y1: f(A[1]), x2: f(B[0]), y2: f(B[1]), stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round'}, at));
+const et = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: f(P[0] + dx), y: f(P[1] + dy), 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.map(f).join(',')).join(' ')}, at));
+const pt = (P, at = {}) => u.el('circle', Object.assign({cx: f(P[0]), cy: f(P[1]), r: 4.5, fill: 'currentColor'}, at));
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 16, fill: 'currentColor'}, at), t);
+const mij = (A, B) => [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2];
+const lp = (A, B, t) => [A[0] + (B[0] - A[0]) * t, A[1] + (B[1] - A[1]) * t];
+const A = [300, 250], X = [300, 70], B = [84, 250], D = [84, 214], C = [30, 250];
+seg([0, 250], [400, 250], {'stroke-width': 2, stroke: '#7a4410'});
+seg(A, X, {stroke: '#2f7d32', 'stroke-width': 10});
+u.el('circle', {cx: 300, cy: 62, r: 30, fill: '#2f7d32', 'fill-opacity': .55});
+seg(B, D, {stroke: '#7a4410', 'stroke-width': 5});
+seg(C, X, {stroke: '#d4730a', 'stroke-width': 2.5, 'stroke-dasharray': '7 5', 'data-p': 'vis'});
+poli([C, B, D], {fill: '#d4730a', 'fill-opacity': .35, stroke: '#d4730a', 'stroke-width': 3, 'data-p': 'tri'});
+poli([C, A, X], {fill: 'none', stroke: '#0b4f8a', 'stroke-width': 3, 'data-p': 'tri'});
+[A, B, C].forEach(P => pt(P)); pt(X, {'data-p': 'vis'}); pt(D);
+et(A, 'A', 14, 22); et(B, 'B', 0, 22); et(C, 'C', -6, 22); et(D, 'D', -14, 0); et(X, 'X', 16, 10, {'data-p': 'vis'});
+txt(150, 276, 'AB = 6 m', {'text-anchor': 'middle'}); txt(112, 236, '1 m', {'text-anchor': 'middle', 'data-p': 'num'}); txt(57, 270, '1,5 m', {'text-anchor': 'middle', 'data-p': 'num', fill: '#d4730a'});
+txt(14, 28, 'BD / AX = CB / CA', {'font-weight': 700, fill: '#0f6e78', 'data-p': 'prop'});
+txt(14, 54, 'AX = 1 · 7,5 : 1,5 = 5 m', {'font-weight': 700, fill: 'var(--acc)', 'data-p': 'fin'});
+Pasi.porneste(document.getElementById('anim-copac'), {
+  start: {vis: {o: 0}, tri: {o: 0}, num: {o: 0}, prop: {o: 0}, fin: {o: 0}},
+  pasi: [
+    { titlu: 'Ce știi', text: 'Vrei înălțimea <b>AX</b> a copacului, fără să te urci în el. Înfigi în B, la <b>AB = 6 m</b> de copac, un băț <b>BD = 1 m</b>.' },
+    { titlu: 'Privești de la sol', text: 'Te depărtezi pe semidreapta AB până când, cu ochiul la nivelul solului, <b>C, D și X</b> sunt pe aceeași dreaptă. Măsori <b>BC = 1,5 m</b>.', fa: {vis: {o: 1}, num: {o: 1}} },
+    { titlu: 'Două triunghiuri', text: 'Bățul și copacul sunt amândouă verticale, deci BD ∥ AX. △CBD și △CAX au unghiul din C comun și câte un unghi drept: <b>△CBD ∼ △CAX</b> (U.U.).', fa: {tri: {o: 1}} },
+    { titlu: 'Proporția', text: 'Laturile omoloage sunt proporționale: <b>BD / AX = CB / CA</b>, cu CA = CB + BA = 1,5 + 6 = 7,5 m.', fa: {prop: {o: 1}} },
+    { titlu: 'Înălțimea', text: '1 / AX = 1,5 / 7,5, deci <b>AX = 1 · 7,5 : 1,5 = 5 m</b>.', fa: {fin: {o: 1}} },
+  ]
+});
+}
+</script>

@@ -1,0 +1,71 @@
+<div class="lab" id="lab-bis">
+<h3>Laborator: teorema bisectoarei</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 270" role="img" aria-label="Triunghiul ABC cu bisectoarea AD; se compară rapoartele DB/DC și AB/AC" style="touch-action:none;max-width:560px;margin:0 auto"></svg>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Lungimile sunt măsurate pe desen (1 cm = 25 de puncte ale desenului); unghiurile sunt rotunjite la grade.</p>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const dist = (P, Q) => Math.hypot(P[0] - Q[0], P[1] - Q[1]);
+const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
+const lerp = (P, Q, t) => [P[0] + (Q[0] - P[0]) * t, P[1] + (Q[1] - P[1]) * t];
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const L = (p, q, c, w, da) => `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${c}" stroke-width="${w}" ${da ? 'stroke-dasharray="7 5"' : ''} stroke-linecap="round"/>`;
+const dot = (p, n, c, dx = 0, dy = -10) => `<circle cx="${p[0]}" cy="${p[1]}" r="4.5" fill="${c}"/>` + T(p[0] + dx, p[1] + dy, n, `font-size="16" font-weight="700" text-anchor="middle" fill="${c}"`);
+const poly = (Q, fill, st, w = 3) => `<polygon points="${Q.map(p => p.map(n => Math.round(n * 10) / 10).join(',')).join(' ')}" fill="${fill}" stroke="${st}" stroke-width="${w}" stroke-linejoin="round"/>`;
+const handles = P => P.map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="11" fill="var(--acc)" stroke="#fff" stroke-width="2"/>`).join('');
+function dragger(svg, pts, cb, lim) {
+  let act = -1;
+  const pos = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; };
+  svg.addEventListener('pointerdown', e => { const q = pos(e); let best = -1, bd = 36; pts.forEach((p, i) => { const d = dist(p, q); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; let q = pos(e); q = [Math.max(12, Math.min(388, q[0])), Math.max(12, Math.min(+svg.viewBox.baseVal.height - 12, q[1]))]; if (lim) q = lim(act, q); if (q) { pts[act] = q; cb(); } });
+  const up = () => { if (act >= 0) { act = -1; cb(true); } };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const lab = document.getElementById('lab-bis'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const P = [[120, 50], [40, 240], [350, 240]], U = 25;
+const ang = (V, X, Y) => { let a = Math.abs(Math.atan2(X[1] - V[1], X[0] - V[0]) - Math.atan2(Y[1] - V[1], Y[0] - V[0])) * 180 / Math.PI; return a > 180 ? 360 - a : a; };
+let mode = 'ex';
+function draw() {
+  if (mode === 'pr') return;
+  const [A, B, C] = P, ab = dist(A, B), ac = dist(A, C), D = lerp(B, C, ab / (ab + ac));
+  let g = poly(P, 'rgba(15,110,120,.12)', 'currentColor') + L(A, D, '#c1121f', 4) + dot(D, 'D', '#c1121f', 0, 22) + handles(P);
+  g += T(A[0], A[1] - 12, 'A', 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"') + T(B[0] - 14, B[1] + 20, 'B', 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"') + T(C[0] + 14, C[1] + 20, 'C', 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"');
+  svg.innerHTML = g;
+  const db = dist(D, B) / U, dc = dist(D, C) / U;
+  out.innerHTML = `AD este bisectoarea unghiului A: ∢BAD = <b>${Math.round(ang(A, B, D))}°</b> și ∢DAC = <b>${Math.round(ang(A, D, C))}°</b>.<br>DB / DC = ${f1(db)} / ${f1(dc)} = <b>${f2(db / dc)}</b> și AB / AC = ${f1(ab / U)} / ${f1(ac / U)} = <b>${f2(ab / ac)}</b>: <b>rapoartele sunt egale</b>.`;
+}
+function gen() {
+  const x = 2 + R(3), y = x + 1 + R(3), m = 2 + R(4), k = R(3);
+  if (k === 0) { const o = opts(String(y * m), [String(x * m), String((x + y) * m), String(y * m + 2)]); return {q: `AD este bisectoarea unghiului A în △ABC, D ∈ BC. AB = ${x * 2} cm, AC = ${y * 2} cm și DB = ${x * m} cm. Cât este DC, în cm?`, ...o, e: `DB / DC = AB / AC ⇒ ${x * m} / DC = ${x} / ${y} ⇒ DC = ${y * m} cm.`}; }
+  if (k === 1) { const bc = (x + y) * m, o = opts(String(x * m), [String(y * m), String(bc), String(x + y)]); return {q: `AD este bisectoarea unghiului A în △ABC. AB = ${x} cm, AC = ${y} cm și BC = ${bc} cm. Cât este DB, în cm?`, ...o, e: `DB / DC = ${x} / ${y}, deci DB = ${x}/${x + y} din BC = ${x * m} cm.`}; }
+  const o = opts(String(y * m), [String(x * m), String(y), String(x * y)]); return {q: `AD este bisectoarea unghiului A în △ABC. DB = ${x * m} cm, DC = ${y * m} cm și AB = ${x} cm. Cât este AC, în cm?`, ...o, e: `AB / AC = DB / DC ⇒ ${x} / AC = ${x * m} / ${y * m} ⇒ AC = ${y} cm.`};
+}
+dragger(svg, P, draw, (i, q) => mode === 'pr' ? null : q);
+modes(lab, m => { mode = m; svg.style.display = m === 'pr' ? 'none' : ''; if (m === 'pr') quizRunner(out, gen); else draw(); });
+draw();
+}
+</script>

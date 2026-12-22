@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teorema lui Thales – Matematică clasa a VII-a, lecție interactivă</title>
+<meta name="description" content="Teorema lui Thales pentru clasa a VII-a: enunț, proporții derivate, reciproca teoremei lui Thales, paralele neechidistante, împărțirea unui segment în părți proporționale cu numere date, teorema bisectoarei, diagonalele trapezului, probleme rezolvate pas cu pas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/matematica-7/teorema-thales.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/matematica-7/teorema-thales.html">
+<meta property="og:title" content="Teorema lui Thales – Matematică clasa a VII-a, lecție interactivă">
+<meta property="og:description" content="Teorema lui Thales pentru clasa a VII-a: enunț, proporții derivate, reciproca teoremei lui Thales, paralele neechidistante, împărțirea unui segment în părți proporționale cu numere date, teorema bisectoarei, diagonalele trapezului, probleme rezolvate pas cu pas.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="teorema-thales">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#thales">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 6 · Lecția 2 din 4</p>
+<h1>Cum a măsurat Thales o piramidă fără să urce pe ea?</h1>
+<p>Afli <strong>teorema lui Thales</strong> (o paralelă la o latură taie celelalte două laturi în părți proporționale), <strong>reciproca</strong> ei și patru lucruri pe care le poți face cu ele: <strong>paralele neechidistante</strong>, împărțirea unui segment în părți proporționale, <strong>teorema bisectoarei</strong> și diagonalele trapezului.</p>
+<div class="meta"><span>cam 40 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="group" aria-label="Triunghiul ABC cu paralela DE la baza BC; rapoartele AD supra DB și AE supra EC sunt egale">
+<path d="M200 50 L50 300 L350 300Z" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+<path d="M140 150 L260 150" stroke="#ffd166" stroke-width="7" stroke-linecap="round"/>
+<g fill="#ffd166"><circle cx="140" cy="150" r="8"/><circle cx="260" cy="150" r="8"/></g>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="26"><text x="200" y="36" text-anchor="middle">A</text><text x="28" y="320">B</text><text x="358" y="320">C</text><text x="108" y="156">D</text><text x="274" y="156">E</text></g>
+<text x="200" y="372" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="26" text-anchor="middle" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="AD/DB = AE/EC" data-dd="Concluzia teoremei lui Thales: paralela DE la BC împarte laturile AB și AC în același raport.">AD/DB = AE/EC</text>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#thales">Thales</a><a href="#reciproca">Reciproca</a><a href="#aplicatii">Aplicații</a><a href="#bisectoare">Bisectoarea</a><a href="#probleme">Probleme</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>În △ABC, DE ∥ BC, cu D pe AB și E pe AC. Dacă AD = 2 cm, DB = 3 cm și AE = 4 cm, cât este EC?</p>
+<div class="ghici" data-ok="b">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>5 cm</span></button><button type="button" data-k="b"><span class="k">b</span><span>6 cm</span></button><button type="button" data-k="c"><span class="k">c</span><span>8 cm</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>b) 6 cm.</strong> Paralela DE împarte cele două laturi în același raport: <strong>AD / DB = AE / EC</strong>, adică 2 / 3 = 4 / EC. Rezultă EC = 3 · 4 : 2 = <strong>6 cm</strong>. Asta e teorema lui Thales; o vei folosi în toată unitatea.</p>
+</details>
+</div>
+
+<h2 id="thales">Teorema lui Thales</h2>
+<div class="box"><h3>Teorema lui Thales</h3><p>O <strong>paralelă la una dintre laturile unui triunghi</strong>, care nu conține niciun vârf al triunghiului, determină pe <strong>celelalte două laturi</strong> segmente <strong>proporționale</strong>.</p>
+<p><strong>Ipoteză:</strong> △ABC, DE ∥ BC, D ∈ AB, E ∈ AC. <strong>Concluzie: AD / DB = AE / EC.</strong></p></div>
+<p>Din proporția <strong>AD / DB = AE / EC</strong> obții, cu <strong>proporții derivate</strong>, alte două forme la fel de utile:</p>
+<div class="cards"><div><b>AD / AB = AE / AC</b>Segmentul „de sus” raportat la toată latura: adunând numărătorul la numitor, DB devine AD + DB = AB.</div><div><b>DB / AB = EC / AC</b>Segmentul „de jos” raportat la toată latura.</div><div><b>AD / DB = AE / EC</b>Forma de bază, cu cele două părți ale fiecărei laturi.</div></div>
+<p><strong>Cum o reții:</strong> paralela „taie” cele două laturi în același raport. Fii atent: <strong>AD / DB</strong> se compară „sus cu jos”, iar <strong>AD / AB</strong> compară „partea de sus cu întregul”; nu le amesteca (AD / DB nu este egal cu AE / AC).</p>
+<p><strong>Și pe prelungiri.</strong> Teorema rămâne adevărată dacă paralela la BC taie <strong>prelungirile</strong> laturilor (în partea lui A sau în partea opusă a lui BC). Atunci scrii aceleași rapoarte, cu punctele în ordinea în care apar pe dreaptă.</p>
+<div class="box rez"><h3>Exemplu rezolvat: Thales cu AB și AD</h3><p>În △ABC, DE ∥ BC, D ∈ AB, E ∈ AC. Se știe că AB = 15 cm, AD = 6 cm și AE = 8 cm. Află DB, EC și AC.</p><ol class="rez-pasi"><li><strong>DB</strong> = AB − AD = 15 − 6 = <strong>9 cm</strong>.</li><li>Thales: AD / DB = AE / EC, adică 6 / 9 = 8 / EC, deci EC = 9 · 8 : 6 = <strong>12 cm</strong>.</li><li><strong>AC</strong> = AE + EC = 8 + 12 = <strong>20 cm</strong>. Verificare cu AD / AB = AE / AC: 6 / 15 = 8 / 20 = 0,4 ✓.</li></ol></div>
+
+<div class="box randul" data-ok="12" data-tip="num"><h3>Rândul tău: Thales</h3><p>În △ABC, DE ∥ BC, D ∈ AB, E ∈ AC. AD = 5 cm, DB = 10 cm și AE = 4 cm. Câți centimetri are AC?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><span class="r-u">cm</span><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Mai întâi EC, din AD / DB = AE / EC. Apoi AC = AE + EC.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>5 / 10 = 4 / EC, deci EC = 8 cm și AC = 4 + 8 = <strong>12 cm</strong>.</p><p><b>Răspuns: 12 cm</b></p></details></div>
+
+<div class="lab" id="lab-thales">
+<h3>Laborator: paralela DE și rapoartele</h3>
+<div class="tabs"><button data-m="th" aria-pressed="true">Thales</button><button data-m="rec" aria-pressed="false">Reciproca</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 290" role="img" aria-label="Triunghiul ABC cu vârfurile mobile și punctele D pe AB și E pe AC; se compară rapoartele AD/DB și AE/EC" style="touch-action:none;max-width:560px;margin:0 auto"></svg>
+<div class="ctrl">
+<label style="display:block;font-size:15px">Poziția lui D pe AB: <input type="range" min="10" max="90" step="1" value="40" data-s="t" style="width:100%;accent-color:var(--acc)"></label>
+<label style="display:block;font-size:15px" data-rec>Poziția lui E pe AC: <input type="range" min="10" max="90" step="1" value="55" data-s="s" style="width:100%;accent-color:var(--acc)"></label>
+</div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Lungimile sunt măsurate pe desen (1 cm = 25 de puncte ale desenului) și rotunjite.</p>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const dist = (P, Q) => Math.hypot(P[0] - Q[0], P[1] - Q[1]);
+const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
+const lerp = (P, Q, t) => [P[0] + (Q[0] - P[0]) * t, P[1] + (Q[1] - P[1]) * t];
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const L = (p, q, c, w, da) => `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${c}" stroke-width="${w}" ${da ? 'stroke-dasharray="7 5"' : ''} stroke-linecap="round"/>`;
+const dot = (p, n, c, dx = 0, dy = -10) => `<circle cx="${p[0]}" cy="${p[1]}" r="4.5" fill="${c}"/>` + T(p[0] + dx, p[1] + dy, n, `font-size="16" font-weight="700" text-anchor="middle" fill="${c}"`);
+const poly = (Q, fill, st, w = 3) => `<polygon points="${Q.map(p => p.map(n => Math.round(n * 10) / 10).join(',')).join(' ')}" fill="${fill}" stroke="${st}" stroke-width="${w}" stroke-linejoin="round"/>`;
+const handles = P => P.map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="11" fill="var(--acc)" stroke="#fff" stroke-width="2"/>`).join('');
+function dragger(svg, pts, cb, lim) {
+  let act = -1;
+  const pos = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; };
+  svg.addEventListener('pointerdown', e => { const q = pos(e); let best = -1, bd = 36; pts.forEach((p, i) => { const d = dist(p, q); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; let q = pos(e); q = [Math.max(12, Math.min(388, q[0])), Math.max(12, Math.min(+svg.viewBox.baseVal.height - 12, q[1]))]; if (lim) q = lim(act, q); if (q) { pts[act] = q; cb(); } });
+  const up = () => { if (act >= 0) { act = -1; cb(true); } };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const lab = document.getElementById('lab-thales'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), ctrl = lab.querySelector('.ctrl');
+const P = [[200, 50], [50, 255], [350, 255]], U = 25;
+let mode = 'th', t = 40, s = 55;
+function draw() {
+  if (mode === 'pr') return;
+  const [A, B, C] = P, D = lerp(A, B, t / 100), E = lerp(A, C, (mode === 'th' ? t : s) / 100);
+  let g = poly(P, 'rgba(15,110,120,.12)', 'currentColor');
+  g += L(D, E, '#d4730a', 4) + L(B, C, '#0b4f8a', 4) + dot(D, 'D', '#d4730a', -14, 4) + dot(E, 'E', '#d4730a', 14, 4);
+  g += T(A[0], A[1] - 12, 'A', 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"') + T(B[0] - 14, B[1] + 20, 'B', 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"') + T(C[0] + 14, C[1] + 20, 'C', 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"');
+  g += handles(P);
+  svg.innerHTML = g;
+  const ad = dist(A, D) / U, db = dist(D, B) / U, ae = dist(A, E) / U, ec = dist(E, C) / U;
+  if (mode === 'th') {
+    out.innerHTML = `DE ∥ BC (construită așa). AD = <b>${f1(ad)}</b>, DB = <b>${f1(db)}</b>, AE = <b>${f1(ae)}</b>, EC = <b>${f1(ec)}</b> cm.<br>AD / DB = <b>${f2(ad / db)}</b> și AE / EC = <b>${f2(ae / ec)}</b>: <b>rapoartele sunt egale</b>, oricum ai trage de vârfuri sau de cursor.`;
+  } else {
+    const r1 = ad / (ad + db), r2 = ae / (ae + ec), eq = Math.abs(t - s) < 1;
+    out.innerHTML = `AD / AB = <b>${f2(r1)}</b> și AE / AC = <b>${f2(r2)}</b>.<br>${eq ? OK('Rapoartele sunt egale, deci, după reciproca teoremei lui Thales, <b>DE ∥ BC</b> (vezi că DE e paralelă cu BC).') : NO('Rapoartele sunt diferite, deci <b>DE nu este paralelă cu BC</b>: dreapta DE ar întâlni BC mai departe.')}<br>Mută-l pe E până când cele două rapoarte devin egale.`;
+  }
+}
+const FIG = [[200, 50], [50, 255], [350, 255]];
+function show(it) {
+  const [A, B, C] = FIG, D = lerp(A, B, it.t), E = lerp(A, C, it.s);
+  let g = poly(FIG, 'rgba(15,110,120,.12)', 'currentColor') + L(D, E, '#d4730a', 4) + L(B, C, '#0b4f8a', 4) + dot(D, 'D', '#d4730a', -14, 4) + dot(E, 'E', '#d4730a', 14, 4);
+  g += T(A[0], A[1] - 12, 'A', 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"') + T(B[0] - 14, B[1] + 20, 'B', 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"') + T(C[0] + 14, C[1] + 20, 'C', 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"');
+  svg.innerHTML = g;
+}
+function gen(i) {
+  const k = i % 5, m = 2 + R(3), a = 1 + R(3), b = a + 1 + R(3);
+  if (k === 0) { const n = 2 + R(3); const o = opts(b * n + ' cm', [a * n + ' cm', (a + b) * n + ' cm', b + n + ' cm']); return {t: .4, s: .4, q: `DE ∥ BC, AD = ${a * m} cm, DB = ${b * m} cm, AE = ${a * n} cm. Cât este EC?`, ...o, e: `Thales: AD / DB = AE / EC, adică ${a * m} / ${b * m} = ${a * n} / EC, deci EC = ${b * n} cm.`}; }
+  if (k === 1) { const o = opts('Da', ['Nu', 'Nu se poate ști', 'Doar dacă AB = AC']); return {t: .4, s: .4, q: `AD = ${a * m} cm, DB = ${b * m} cm, AE = ${a * 2} cm, EC = ${b * 2} cm. Este DE ∥ BC?`, ...o, e: `AD / DB = ${a}/${b} și AE / EC = ${a}/${b}: rapoartele sunt egale, deci DE ∥ BC (reciproca teoremei lui Thales).`}; }
+  if (k === 2) { const o = opts('Nu', ['Da', 'Nu se poate ști', 'Doar dacă AB = AC']); return {t: .4, s: .55, q: `AD = ${a * m} cm, DB = ${b * m} cm, AE = ${a * 2 + 1} cm, EC = ${b * 2} cm. Este DE ∥ BC?`, ...o, e: `AD / DB = ${a}/${b}, dar AE / EC = ${a * 2 + 1}/${b * 2}: rapoartele nu sunt egale, deci DE nu este paralelă cu BC.`}; }
+  if (k === 3) { const ab = (a + b) * m, ac = (a + b) * (m + 1); const o = opts(a * (m + 1) + ' cm', [b * (m + 1) + ' cm', a * m + ' cm', ac + ' cm']); return {t: .4, s: .4, q: `DE ∥ BC, AB = ${ab} cm, AD = ${a * m} cm și AC = ${ac} cm. Cât este AE?`, ...o, e: `Thales în forma AD / AB = AE / AC: ${a * m} / ${ab} = AE / ${ac}, deci AE = ${a * (m + 1)} cm.`}; }
+  const c1 = 2 * a + 2, ans = 2 * c1 + 2 * b, o = opts(String(ans), [String(c1 + b), String(2 * b), String(2 * c1)]); return {t: .4, s: .4, q: `DE ∥ BC, AD = ${c1} cm, DB = ${b} cm și AE = ${2 * c1} cm. Cât este AC, în cm?`, ...o, e: `AD / DB = AE / EC ⇒ ${c1} / ${b} = ${2 * c1} / EC ⇒ EC = ${2 * b} cm. AC = AE + EC = ${ans} cm.`};
+}
+lab.querySelectorAll('[data-s]').forEach(i => i.addEventListener('input', () => { if (i.dataset.s === 't') t = +i.value; else s = +i.value; draw(); }));
+function upd() { ctrl.style.display = mode === 'pr' ? 'none' : ''; lab.querySelector('[data-rec]').style.display = mode === 'rec' ? 'block' : 'none'; }
+dragger(svg, P, draw, (i, q) => mode === 'pr' ? null : q);
+modes(lab, m => { mode = m; upd(); if (m === 'pr') quizRunner(out, gen, show); else draw(); });
+upd(); draw();
+}
+</script>
+
+
+<div class="mini" data-at="thales"></div>
+
+
+<h2 id="reciproca">Reciproca teoremei lui Thales</h2>
+<div class="box"><h3>Reciproca teoremei lui Thales</h3><p>O dreaptă care determină pe două laturi ale unui triunghi segmente <strong>omoloage proporționale</strong> cu laturile este <strong>paralelă cu a treia latură</strong>.</p>
+<p><strong>Ipoteză:</strong> △ABC, D ∈ AB, E ∈ AC, <strong>AD / AB = AE / AC</strong>. <strong>Concluzie: DE ∥ BC.</strong></p></div>
+<p>Teorema directă îți dă rapoarte pornind de la paralelism; <strong>reciproca face invers</strong>: din rapoarte egale demonstrezi că două drepte sunt paralele. Se poate demonstra prin <strong>reducere la absurd</strong>: dacă DE nu ar fi paralelă cu BC, ai duce prin D paralela la BC, care ar taia AC într-un alt punct F, iar Thales ar da AF / AC = AD / AB = AE / AC, deci AF = AE: F și E ar coincide, contradicție.</p>
+<div class="box rez"><h3>Exemplu rezolvat: arată că două drepte sunt paralele</h3><p>În △ABC, D ∈ AB și E ∈ AC, cu AD = 3 cm, DB = 6 cm, AE = 4 cm, EC = 8 cm. Este DE ∥ BC?</p><ol class="rez-pasi"><li>Calculezi rapoartele: AD / DB = 3 / 6 = <strong>1 / 2</strong> și AE / EC = 4 / 8 = <strong>1 / 2</strong>.</li><li>Sunt egale, deci segmentele sunt proporționale.</li><li>După reciproca teoremei lui Thales, <strong>DE ∥ BC</strong>.</li></ol></div>
+
+<div class="box randul" data-ok="9" data-tip="num"><h3>Rândul tău: reciproca</h3><p>În △ABC, D ∈ AB și E ∈ AC, cu AD = 2 cm, DB = 6 cm și AE = 3 cm. Câți centimetri trebuie să aibă EC ca să fie DE ∥ BC?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><span class="r-u">cm</span><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Cere ca AD / DB = AE / EC.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>2 / 6 = 3 / EC, deci EC = 6 · 3 : 2 = <strong>9 cm</strong>.</p><p><b>Răspuns: 9 cm</b></p></details></div>
+
+<div class="box"><h3>Capcană: aceeași parte a vârfului</h3><p>Rapoartele trebuie luate <strong>de la același vârf</strong>, în aceeași ordine: AD / DB cu AE / EC (nu cu EC / AE). Dacă le inversezi pe unul dintre ele, egalitatea poate ieși falsă chiar și când dreptele sunt paralele.</p></div>
+
+<div class="mini" data-at="reciproca"></div>
+
+
+<h2 id="aplicatii">Paralele neechidistante și împărțirea în părți proporționale</h2>
+<div class="box"><h3>Paralele neechidistante</h3><p><strong>Mai multe drepte paralele</strong> determină pe <strong>două secante</strong> segmente <strong>proporționale</strong>: dacă d₁ ∥ d₂ ∥ d₃ ∥ …, atunci</p>
+<p><strong>A₁A₂ / B₁B₂ = A₂A₃ / B₂B₃ = A₃A₄ / B₃B₄ = …</strong></p></div>
+<p>Este teorema paralelelor echidistante, dar <strong>fără</strong> să mai ceară segmente egale; se demonstrează aplicând Thales în triunghiuri alese prin paralele duse la una dintre secante. Dacă segmentele de pe prima secantă sunt egale, rapoartele sunt egale și obții exact teorema din lecția trecută.</p>
+<p><strong>Împărțirea unui segment în părți proporționale cu numere date.</strong> Vrei să împarți AB în părți proporționale cu 2, 3 și 6, adică să găsești M și N cu <strong>AM / 2 = MN / 3 = NB / 6</strong>. Ideea: adunând numerele, 2 + 3 + 6 = <strong>11</strong>; împarți AB în 11 părți egale (cu semidreapta și paralelele), apoi iei 2 părți pentru AM, 3 pentru MN și 6 pentru NB.</p>
+<div class="lab pasi" id="anim-imp">
+<h3>Animație: împarte un segment în părți proporționale cu 2, 3 și 6</h3>
+<svg viewBox="0 0 400 280" role="img" aria-label="Segmentul AB împărțit în trei părți proporționale cu 2, 3 și 6, cu ajutorul a 11 segmente egale pe o semidreaptă">
+<g id="anim-imp-d" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină (nu la scară exactă).</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('anim-imp-d');
+const u = Pasi.unelte(g);
+const f = n => (Math.round(n * 10) / 10).toFixed(1);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: f(A[0]), y1: f(A[1]), x2: f(B[0]), y2: f(B[1]), stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round'}, at));
+const et = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: f(P[0] + dx), y: f(P[1] + dy), 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.map(f).join(',')).join(' ')}, at));
+const pt = (P, at = {}) => u.el('circle', Object.assign({cx: f(P[0]), cy: f(P[1]), r: 4.5, fill: 'currentColor'}, at));
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 16, fill: 'currentColor'}, at), t);
+const mij = (A, B) => [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2];
+const lp = (A, B, t) => [A[0] + (B[0] - A[0]) * t, A[1] + (B[1] - A[1]) * t];
+const A = [30, 240], B = [370, 240], d = [24.5, -11.4];
+const Ai = i => [A[0] + i * d[0], A[1] + i * d[1]];
+const Mi = i => lp(A, B, i / 11);
+const M = Mi(2), N = Mi(5);
+seg(Ai(2), M, {stroke: '#d4730a', 'data-p': 'par'}); seg(Ai(5), N, {stroke: '#d4730a', 'data-p': 'par'});
+seg(Ai(11), B, {stroke: '#d4730a', 'stroke-width': 3, 'data-p': 'join'});
+seg(A, Ai(11), {stroke: '#0b4f8a', 'stroke-width': 3, 'data-p': 'ray'});
+for (let i = 1; i <= 11; i++) pt(Ai(i), {fill: '#0b4f8a', r: 3.5, 'data-p': 'ray'});
+seg(A, B, {'stroke-width': 2});
+seg(A, M, {stroke: '#c1121f', 'stroke-width': 6, 'data-p': 'fin'}); seg(M, N, {stroke: '#0f6e78', 'stroke-width': 6, 'data-p': 'fin'}); seg(N, B, {stroke: '#7a4410', 'stroke-width': 6, 'data-p': 'fin'});
+[A, B].forEach(P => pt(P));
+pt(M, {fill: 'var(--acc)', r: 5, 'data-p': 'par'}); pt(N, {fill: 'var(--acc)', r: 5, 'data-p': 'par'});
+et(A, 'A', 0, 26); et(B, 'B', 0, 26); et(M, 'M', 0, 26, {'data-p': 'par'}); et(N, 'N', 0, 26, {'data-p': 'par'});
+et(Ai(2), 'A₂', -14, -2, {'data-p': 'ray'}); et(Ai(5), 'A₅', -14, -2, {'data-p': 'ray'}); et(Ai(11), 'A₁₁', 4, -12, {'data-p': 'ray'});
+txt(20, 40, '2 + 3 + 6 = 11 părți egale', {'data-p': 'ray', fill: '#0b4f8a'});
+txt(20, 66, 'AM : MN : NB = 2 : 3 : 6', {'font-weight': 700, fill: 'var(--acc)', 'data-p': 'fin'});
+Pasi.porneste(document.getElementById('anim-imp'), {
+  start: {ray: {o: 0}, join: {o: 0}, par: {o: 0}, fin: {o: 0}},
+  pasi: [
+    { titlu: 'Problema', text: 'Vrei să găsești pe AB punctele M și N astfel încât <b>AM / 2 = MN / 3 = NB / 6</b>, adică AB se împarte în părți proporționale cu 2, 3 și 6.' },
+    { titlu: 'Câte părți egale?', text: 'Adună numerele: <b>2 + 3 + 6 = 11</b>. Pe o semidreaptă din A marchezi cu compasul <b>11 segmente egale</b>: A₁, …, A₁₁.', fa: {ray: {o: 1}} },
+    { titlu: 'Unește ultimul punct', text: 'Unești <b>A₁₁</b> cu <b>B</b>.', fa: {join: {o: 1}} },
+    { titlu: 'Două paralele', text: 'Din <b>A₂</b> (după 2 părți) și din <b>A₅</b> (după 2 + 3 = 5 părți) duci paralele cu A₁₁B. Ele taie AB în <b>M</b> și <b>N</b>.', fa: {par: {o: 1}} },
+    { titlu: 'Rezultatul', text: 'Paralelele echidistante determină pe AB segmente proporționale cu cele de pe semidreaptă: <b>AM : MN : NB = 2 : 3 : 6</b>.', fa: {fin: {o: 1}} },
+  ]
+});
+}
+</script>
+
+
+<div class="box rez"><h3>Exemplu rezolvat: trei drepte, două secante</h3><p>Dreptele paralele d₁, d₂, d₃ taie două secante în A₁, A₂, A₃ și B₁, B₂, B₃. Se știe că A₁A₂ = 4 cm, A₂A₃ = 6 cm și B₁B₂ = 6 cm. Află B₂B₃.</p><ol class="rez-pasi"><li>Paralelele determină segmente proporționale: <strong>A₁A₂ / B₁B₂ = A₂A₃ / B₂B₃</strong>.</li><li>4 / 6 = 6 / B₂B₃, deci B₂B₃ = 6 · 6 : 4 = <strong>9 cm</strong>.</li></ol></div>
+
+<div class="box randul" data-ok="24" data-tip="num"><h3>Rândul tău: părți proporționale</h3><p>Un segment de 44 cm se împarte în trei părți proporționale cu 2, 3 și 6. Câți centimetri are cea mai mare parte?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><span class="r-u">cm</span><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Scrie părțile 2k, 3k, 6k și adună-le.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>2k + 3k + 6k = 11k = 44, k = 4. Cea mai mare parte: 6k = <strong>24 cm</strong>.</p><p><b>Răspuns: 24 cm</b></p></details></div>
+
+<div class="mini" data-at="aplicatii"></div>
+
+
+<h2 id="bisectoare">Teorema bisectoarei</h2>
+<div class="box"><h3>Teorema bisectoarei</h3><p>În orice triunghi, <strong>bisectoarea unui unghi</strong> împarte latura opusă în două segmente <strong>proporționale cu celelalte două laturi</strong>.</p>
+<p><strong>Ipoteză:</strong> △ABC, AD bisectoare, D ∈ BC. <strong>Concluzie: DB / DC = AB / AC.</strong></p></div>
+<p><strong>De ce?</strong> (fără demonstrație la test, dar o poți urmări). Presupui AB ≠ AC. Duci prin B paralela la AD, care taie dreapta AC în P. Unghiurile ∢APB și ∢CAD sunt corespondente, iar ∢BAD și ∢ABP sunt alterne interne; cum ∢BAD = ∢CAD, rezultă ∢APB = ∢ABP, deci <strong>△ABP e isoscel</strong>: AP = AB. În △CBP, AD ∥ BP, deci Thales dă DB / DC = AP / AC = <strong>AB / AC</strong>.</p>
+<div class="box rez"><h3>Exemplu rezolvat: bisectoarea împarte latura</h3><p>În △ABC, AD este bisectoarea unghiului A, D ∈ BC. AB = 10 cm, AC = 15 cm și BC = 20 cm. Află DB și DC.</p><ol class="rez-pasi"><li>Teorema bisectoarei: DB / DC = AB / AC = 10 / 15 = <strong>2 / 3</strong>.</li><li>Scrii <strong>DB = 2k</strong> și <strong>DC = 3k</strong>. Cum DB + DC = BC = 20, avem 5k = 20, deci <strong>k = 4</strong>.</li><li><strong>DB = 8 cm</strong> și <strong>DC = 12 cm</strong>.</li></ol></div>
+
+<div class="box randul" data-ok="6" data-tip="num"><h3>Rândul tău: bisectoarea</h3><p>În △ABC, AD este bisectoarea unghiului A, D ∈ BC. AB = 6 cm, AC = 9 cm și BC = 15 cm. Câți centimetri are DB?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><span class="r-u">cm</span><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>DB / DC = AB / AC = 6 / 9 = 2 / 3. Scrie DB = 2k și DC = 3k.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>5k = 15, k = 3, deci <strong>DB = 2 · 3 = 6 cm</strong>.</p><p><b>Răspuns: 6 cm</b></p></details></div>
+
+<div class="lab" id="lab-bis">
+<h3>Laborator: teorema bisectoarei</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 270" role="img" aria-label="Triunghiul ABC cu bisectoarea AD; se compară rapoartele DB/DC și AB/AC" style="touch-action:none;max-width:560px;margin:0 auto"></svg>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Lungimile sunt măsurate pe desen (1 cm = 25 de puncte ale desenului); unghiurile sunt rotunjite la grade.</p>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const dist = (P, Q) => Math.hypot(P[0] - Q[0], P[1] - Q[1]);
+const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
+const lerp = (P, Q, t) => [P[0] + (Q[0] - P[0]) * t, P[1] + (Q[1] - P[1]) * t];
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const L = (p, q, c, w, da) => `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${c}" stroke-width="${w}" ${da ? 'stroke-dasharray="7 5"' : ''} stroke-linecap="round"/>`;
+const dot = (p, n, c, dx = 0, dy = -10) => `<circle cx="${p[0]}" cy="${p[1]}" r="4.5" fill="${c}"/>` + T(p[0] + dx, p[1] + dy, n, `font-size="16" font-weight="700" text-anchor="middle" fill="${c}"`);
+const poly = (Q, fill, st, w = 3) => `<polygon points="${Q.map(p => p.map(n => Math.round(n * 10) / 10).join(',')).join(' ')}" fill="${fill}" stroke="${st}" stroke-width="${w}" stroke-linejoin="round"/>`;
+const handles = P => P.map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="11" fill="var(--acc)" stroke="#fff" stroke-width="2"/>`).join('');
+function dragger(svg, pts, cb, lim) {
+  let act = -1;
+  const pos = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; };
+  svg.addEventListener('pointerdown', e => { const q = pos(e); let best = -1, bd = 36; pts.forEach((p, i) => { const d = dist(p, q); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; let q = pos(e); q = [Math.max(12, Math.min(388, q[0])), Math.max(12, Math.min(+svg.viewBox.baseVal.height - 12, q[1]))]; if (lim) q = lim(act, q); if (q) { pts[act] = q; cb(); } });
+  const up = () => { if (act >= 0) { act = -1; cb(true); } };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const lab = document.getElementById('lab-bis'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const P = [[120, 50], [40, 240], [350, 240]], U = 25;
+const ang = (V, X, Y) => { let a = Math.abs(Math.atan2(X[1] - V[1], X[0] - V[0]) - Math.atan2(Y[1] - V[1], Y[0] - V[0])) * 180 / Math.PI; return a > 180 ? 360 - a : a; };
+let mode = 'ex';
+function draw() {
+  if (mode === 'pr') return;
+  const [A, B, C] = P, ab = dist(A, B), ac = dist(A, C), D = lerp(B, C, ab / (ab + ac));
+  let g = poly(P, 'rgba(15,110,120,.12)', 'currentColor') + L(A, D, '#c1121f', 4) + dot(D, 'D', '#c1121f', 0, 22) + handles(P);
+  g += T(A[0], A[1] - 12, 'A', 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"') + T(B[0] - 14, B[1] + 20, 'B', 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"') + T(C[0] + 14, C[1] + 20, 'C', 'font-size="18" font-weight="700" text-anchor="middle" fill="currentColor"');
+  svg.innerHTML = g;
+  const db = dist(D, B) / U, dc = dist(D, C) / U;
+  out.innerHTML = `AD este bisectoarea unghiului A: ∢BAD = <b>${Math.round(ang(A, B, D))}°</b> și ∢DAC = <b>${Math.round(ang(A, D, C))}°</b>.<br>DB / DC = ${f1(db)} / ${f1(dc)} = <b>${f2(db / dc)}</b> și AB / AC = ${f1(ab / U)} / ${f1(ac / U)} = <b>${f2(ab / ac)}</b>: <b>rapoartele sunt egale</b>.`;
+}
+function gen() {
+  const x = 2 + R(3), y = x + 1 + R(3), m = 2 + R(4), k = R(3);
+  if (k === 0) { const o = opts(String(y * m), [String(x * m), String((x + y) * m), String(y * m + 2)]); return {q: `AD este bisectoarea unghiului A în △ABC, D ∈ BC. AB = ${x * 2} cm, AC = ${y * 2} cm și DB = ${x * m} cm. Cât este DC, în cm?`, ...o, e: `DB / DC = AB / AC ⇒ ${x * m} / DC = ${x} / ${y} ⇒ DC = ${y * m} cm.`}; }
+  if (k === 1) { const bc = (x + y) * m, o = opts(String(x * m), [String(y * m), String(bc), String(x + y)]); return {q: `AD este bisectoarea unghiului A în △ABC. AB = ${x} cm, AC = ${y} cm și BC = ${bc} cm. Cât este DB, în cm?`, ...o, e: `DB / DC = ${x} / ${y}, deci DB = ${x}/${x + y} din BC = ${x * m} cm.`}; }
+  const o = opts(String(y * m), [String(x * m), String(y), String(x * y)]); return {q: `AD este bisectoarea unghiului A în △ABC. DB = ${x * m} cm, DC = ${y * m} cm și AB = ${x} cm. Cât este AC, în cm?`, ...o, e: `AB / AC = DB / DC ⇒ ${x} / AC = ${x * m} / ${y * m} ⇒ AC = ${y} cm.`};
+}
+dragger(svg, P, draw, (i, q) => mode === 'pr' ? null : q);
+modes(lab, m => { mode = m; svg.style.display = m === 'pr' ? 'none' : ''; if (m === 'pr') quizRunner(out, gen); else draw(); });
+draw();
+}
+</script>
+
+
+<div class="mini" data-at="bisectoare"></div>
+
+
+<h2 id="probleme">Probleme ca la test</h2>
+<div class="box rez"><h3>Exemplu rezolvat: diagonalele trapezului</h3><p>În trapezul ABCD, AB ∥ CD, diagonalele se taie în O. Se știe că BD = 24 cm și AO / OC = 3 / 5. Află BO și OD.</p><ol class="rez-pasi"><li>AB ∥ CD, deci dreapta AB este paralelă cu latura CD a triunghiului OCD și taie prelungirile laturilor OC și OD în A și B. Thales dă <strong>AO / OC = BO / OD = 3 / 5</strong>.</li><li>Scrii <strong>BO = 3k</strong>, <strong>OD = 5k</strong>; BD = 8k = 24, deci <strong>k = 3</strong>.</li><li><strong>BO = 9 cm</strong> și <strong>OD = 15 cm</strong>.</li></ol></div>
+
+<div class="box"><h3>Exemplu rezolvat: trei date, trei necunoscute</h3><p>În △ABC, D ∈ AB, E ∈ AC, DE ∥ BC, cu AD = 6 cm, AE = 5 cm și EC = 10 cm. Află DB, AB și AC.</p>
+<p><strong>Rezolvare.</strong> AC = AE + EC = 5 + 10 = <strong>15 cm</strong>. Din AD / AB = AE / AC: 6 / AB = 5 / 15 = 1 / 3, deci <strong>AB = 18 cm</strong>, iar <strong>DB = 18 − 6 = 12 cm</strong>. Verificare cu forma de bază: AD / DB = 6 / 12 = 1 / 2 și AE / EC = 5 / 10 = 1 / 2 ✓.</p></div>
+
+<div class="box"><h3>Sfaturi pentru test</h3><ul>
+<li>Desenează triunghiul și scrie pe desen <strong>toate lungimile date</strong>, apoi marchează paralelele.</li>
+<li>Alege forma teoremei care folosește <strong>segmentele pe care le ai</strong>: AD / DB, AD / AB sau DB / AB.</li>
+<li>Pentru <strong>bisectoare</strong> sau <strong>diagonalele trapezului</strong>, scrie întâi raportul cunoscut ca <strong>2k : 3k</strong> și afli k din suma.</li>
+<li>Dacă te întreabă dacă două drepte sunt <strong>paralele</strong>, calculează două rapoarte și compară-le: reciproca teoremei lui Thales.</li>
+</ul></div>
+
+<div class="box"><h3>Cine a fost Thales</h3><p><strong>Thales din Milet</strong> (oraș grec din Asia Mică) a trăit în jurul anilor <strong>624–546 î.Hr.</strong> și este considerat unul dintre primii matematicieni greci. Se povestește că a aflat înălțimea unei piramide din Egipt măsurându-i umbra: o variantă spune că a așteptat ora la care umbra unui om este egală cu înălțimea lui, alta (a lui Plutarh) că a înfipt un băț la capătul umbrei piramidei și a comparat cele două triunghiuri formate de razele Soarelui. <strong>Atenție:</strong> niciun scris al lui Thales nu s-a păstrat, iar aceste povești au fost puse pe hârtie după sute de ani, așa că nu știm sigur cât din ele e adevărat. Prima demonstrație păstrată a teoremei apare mai târziu, în <em>Elementele</em> lui Euclid.</p></div>
+
+<div class="test"><div><h3>Ce cere testul (după manual)</h3><p><strong>Ce cere testul (după manual)</strong> Enunți teorema lui Thales (paralela la o latură determină segmente proporționale), o aplici pe laturi și, dacă ți se cere, scrii și reciproca.</p></div><div><h3>Ce spun matematicienii</h3><p><strong>Ce mai e bine să știi</strong> În engleză, teorema se numește de obicei „intercept theorem”. Numele „teorema lui Thales” este folosit pentru ea în mai multe țări, dar în altele îl poartă un alt rezultat, cel al unghiului înscris în semicerc (care e drept; tu l-ai întâlnit la unitatea Cercul).</p></div></div>
+
+<div class="mini" data-at="probleme"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Thales:</strong> dacă <strong>DE ∥ BC</strong> (D ∈ AB, E ∈ AC), atunci <strong>AD / DB = AE / EC</strong>, și <strong>AD / AB = AE / AC</strong>, și <strong>DB / AB = EC / AC</strong>.</li>
+<li><strong>Reciproca:</strong> dacă <strong>AD / AB = AE / AC</strong> (sau AD / DB = AE / EC), atunci <strong>DE ∥ BC</strong>.</li>
+<li><strong>Paralele neechidistante:</strong> paralele determină pe două secante <strong>segmente proporționale</strong>.</li>
+<li><strong>Împărțirea în părți proporționale</strong> cu 2, 3, 6: adună (11), împarte segmentul în <strong>11 părți egale</strong> și ia 2, 3, 6 părți.</li>
+<li><strong>Teorema bisectoarei:</strong> <strong>DB / DC = AB / AC</strong>. Pentru diagonalele trapezului: <strong>AO / OC = BO / OD</strong>.</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> dacă <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> (sau AD / DB = AE / EC), atunci <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Reciproca:</strong> dacă <strong>AD / AB = AE / AC</strong> (sau AD / DB = AE / EC), atunci <strong>DE ∥ BC</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> paralele determină pe două secante <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Paralele neechidistante:</strong> paralele determină pe două secante <strong>segmente proporționale</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> cu 2, 3, 6: adună (11), împarte segmentul în <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> și ia 2, 3, 6 părți.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Împărțirea în părți proporționale</strong> cu 2, 3, 6: adună (11), împarte segmentul în <strong>11 părți egale</strong> și ia 2, 3, 6 părți.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>. Pentru diagonalele trapezului: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Teorema bisectoarei:</strong> <strong>DB / DC = AB / AC</strong>. Pentru diagonalele trapezului: <strong>AO / OC = BO / OD</strong>.</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Din DE ∥ BC rezultă AD / DB = AE / AC.”</s> <strong>Corect: <strong>AD / DB = AE / EC</strong> (sus cu jos, ambele laturi) sau <strong>AD / AB = AE / AC</strong> (partea cu întregul).</strong></li>
+<li><s>„Dacă DE ∥ BC, atunci AD = AE.”</s> <strong>Paralela determină segmente <strong>proporționale</strong>, nu egale, decât dacă triunghiul are AB = AC și D, E sunt la aceeași distanță de A.</strong></li>
+<li><s>„Dacă AD / DB = 1 / 2 și AE / EC = 2 / 3, tot DE ∥ BC.”</s> <strong>Rapoartele sunt <strong>diferite</strong>, deci DE nu e paralelă cu BC. Reciproca cere rapoarte <strong>egale</strong>.</strong></li>
+<li><s>„Bisectoarea împarte latura opusă în două segmente egale.”</s> <strong>O împarte în segmente <strong>proporționale cu celelalte două laturi</strong> (egale doar dacă AB = AC). Mediana o împarte în două segmente egale.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u6.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 6).</p>
+
+<a class="urm" href="triunghiuri-asemenea.html"><small>Lecția următoare</small><b>Triunghiuri asemenea. Teorema fundamentală a asemănării →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 6, Lecția 2 „Teorema lui Thales”.</li>
+<li><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Thales/">Thales of Miletus</a> (MacTutor, Universitatea St Andrews): datele aproximative ale vieții, povestea cu piramida (Hieronymus, prin Diogenes Laertios; Plinius; Plutarh) și faptul că scrierile lui nu s-au păstrat.</li>
+<li><a href="https://en.wikipedia.org/wiki/Intercept_theorem">Intercept theorem</a> (Wikipedia): numele teoremei, atribuirea tradițională lui Thales și prima demonstrație din Elementele lui Euclid.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>teorema lui Thales</dt><dd>o paralelă la o latură a triunghiului determină pe celelalte două laturi segmente proporționale</dd>
+<dt>reciproca teoremei lui Thales</dt><dd>dacă pe două laturi segmentele sunt proporționale, dreapta determinată este paralelă cu a treia latură</dd>
+<dt>proporții derivate</dt><dd>proporții obținute dintr-o proporție dată, de exemplu prin adunarea numărătorului la numitor</dd>
+<dt>bisectoare</dt><dd>semidreaptă care împarte un unghi în două unghiuri congruente</dd>
+<dt>paralele neechidistante</dt><dd>drepte paralele care determină segmente proporționale pe două secante</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="segmente-proportionale.html">Lecția anterioară: Segmente proporționale</a> · <a href="triunghiuri-asemenea.html">Lecția următoare: Triunghiuri asemenea</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>
