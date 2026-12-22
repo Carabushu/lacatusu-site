@@ -1,0 +1,109 @@
+slug: solul
+titlu: "Solul – amestec eterogen"
+eticheta: "Chimie · Unitatea 2 · Lecția 2 din 5"
+intrebare: "De ce o mână de pământ nu seamănă niciodată cu alta?"
+intro: "Solul pare simplu, dar e un **amestec eterogen** de substanțe **minerale**, **organice**, **apă** și **aer**. Afli ce e **humusul** și de ce e cea mai valoroasă componentă."
+durata: cam 20 de minute
+descriere: "Solul, amestec eterogen, chimie clasa a VII-a: componentele solului, substanțe minerale, humusul, apa și aerul din sol, joc de sortare."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Straturi de sol: humus, minerale, apă și aer">
+  <rect x="50" y="80" width="300" height="60" fill="#5c3b1e" stroke="#fff" stroke-width="3"/>
+  <rect x="50" y="140" width="300" height="80" fill="#8d6e63" stroke="#fff" stroke-width="3"/>
+  <rect x="50" y="220" width="300" height="60" fill="#adb5bd" stroke="#fff" stroke-width="3"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-size="20" font-weight="700"><text x="200" y="118">humus</text><text x="200" y="188">substanțe minerale</text><text x="200" y="258">apă și aer</text></g>
+  <text x="200" y="340" text-anchor="middle" font-family="Literata,Georgia,serif" fill="#fff" font-size="18">solul = amestec eterogen</text>
+  </svg>
+desen_note:
+  "humus": "Humusul e format din resturi vegetale și animale descompuse; e componenta cea mai valoroasă a solului."
+  "substanțe minerale": "Substanțe anorganice, solide: calcar, cuarț, caolin, feldspați, sare gemă, gips și minerale cu fier sau alte metale."
+  "apă și aer": "Apa din sol conține săruri, substanțe organice și gaze dizolvate; aerul și dioxidul de carbon dau oxigen rădăcinilor."
+ghiceste:
+  intrebare: "Care e cea mai valoroasă componentă a solului pentru plante?"
+  variante: "a) Nisipul · b) Humusul · c) Piatra"
+  raspuns: |
+    **b)** **Humusul**: provine din resturi de plante și animale descompuse și e sursă de elemente nutritive. E și un exemplu de substanță **organică** din sol.
+sectiuni:
+- id: compozitie
+  titlu: "Din ce e făcut solul"
+  toc: Compoziție
+  md: |
+    **Solul** e stratul superficial al scoarței Pământului, un corp natural **afânat** și **eterogen**, rezultat din interacțiunea **litosferei, hidrosferei, atmosferei și biosferei**. Conține substanțe în stare **solidă**, **lichidă** și **gazoasă**.
+
+    | Componenta | Procent (schema din manual) | Starea | Rol |
+    |---|---|---|---|
+    | substanțe minerale (anorganice) | ≈ 45% | solidă | sursă de elemente nutritive |
+    | substanțe organice (humus) | ≈ 5% | solidă | cea mai valoroasă componentă |
+    | apă și soluții | ≈ 25% | lichidă | mijloc de transport |
+    | aer și dioxid de carbon | ≈ 25% | gazoasă | oxigen pentru rădăcini și microorganisme |
+
+    **Substanțe minerale:** calcar, cuarț, caolin, feldspați, sare gemă, gips, minerale cu fier (oxizi) și compuși ai cuprului, zincului, aluminiului, magneziului.
+
+    :::sortare Starea componentelor solului
+    cutii: solidă | lichidă | gazoasă
+    - substanțele minerale | 1 | Calcar, cuarț etc.
+    - humusul | 1 | Resturi descompuse, solide.
+    - apa cu săruri dizolvate | 2 | Mijloc de transport.
+    - soluțiile din sol | 2 | Apă cu substanțe dizolvate.
+    - aerul din sol | 3 | Oxigen pentru rădăcini.
+    - dioxidul de carbon | 3 | Rezultat din activitatea biologică.
+    :::
+
+    [[lab componente]]
+
+    [[mini]]
+- id: protejare
+  titlu: "Solul, resursă de protejat"
+  toc: Protejare
+  md: |
+    Solul e mediul de dezvoltare al plantelor și resursa de bază pentru viața animalelor și a oamenilor. Compoziția lui e influențată de mediu și **poluarea** îi strică calitățile; oamenii de știință caută soluții de protejare.
+
+    :::rezolvat Exemplu rezolvat: pădure și porumb
+    O suprafață de pădure eliberează de 10 ori mai mult oxigen decât aceeași suprafață cultivată cu porumb. Ce suprafață cultivată cu porumb ar înlocui oxigenul pierdut prin defrișarea a 300 m² de pădure?
+    - Pădurea dă de 10 ori mai mult oxigen decât porumbul.
+    - Deci oxigenul din 300 m² de pădure e egal cu cel din 10 · 300 m² de porumb.
+    - Calcul: 10 · 300 = **3000 m²** de porumb.
+    :::
+
+    :::randul Rândul tău: defrișare
+    Ce suprafață de porumb (în m²) ar înlocui oxigenul pierdut prin defrișarea a 80 m² de pădure?
+    raspuns: 800 | m²
+    indiciu: Pădurea eliberează de 10 ori mai mult oxigen.
+    rezolvare: 10 · 80 = **800 m²**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Solul** e un **amestec eterogen** de substanțe **minerale**, **organice**, **apă** și **aer**."
+- "Solul conține substanțe **solide**, **lichide** și **gazoase**."
+- "**Humusul** e componenta cea mai **valoroasă**: rezultă din resturi vegetale și animale descompuse."
+- "Solul rezultă din interacțiunea litosferei, hidrosferei, atmosferei și biosferei."
+- "Solul poate fi afectat de **poluare** și trebuie protejat."
+greseli:
+- ["Solul este un amestec omogen.", "Solul este un amestec eterogen."]
+- ["Humusul este o substanță anorganică.", "Humusul e organic: provine din resturi vegetale și animale."]
+- ["Solul conține doar substanțe solide.", "Conține și apă (lichid) și aer (gaz)."]
+glosar:
+- [sol, "stratul superficial al scoarței Pământului, amestec eterogen"]
+- [humus, "substanțe organice din resturi vegetale și animale descompuse"]
+- [litosferă, "învelișul de roci al Pământului"]
+- [hidrosferă, "învelișul de apă al Pământului"]
+- [biosferă, "învelișul viu al Pământului"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 2, lecția „Solul – amestec eterogen”."
+- "Desenul și laboratorul sunt făcute special pentru această pagină. Procentele sunt cele din schema manualului."
+linkuri_subsol:
+- [aerul.html, "Lecția anterioară: Aerul – amestec omogen"]
+- [apa.html, "Lecția următoare: Apa în natură. Rolul apei în organism"]
+intrebari:
+- {id: "u2b-m1", at: compozitie, sec: compozitie, t: mcq, q: "Solul este un amestec:", o: ["omogen", "eterogen", "pur", "gazos"], a: 1, e: "Compoziția diferă de la un loc la altul."}
+- {id: "u2b-m2", at: compozitie, sec: compozitie, t: tf, q: "Humusul provine din resturi vegetale și animale descompuse.", a: true, e: "Substanță organică."}
+- {id: "u2b-m3", at: compozitie, sec: compozitie, t: mcq, q: "Care e componentă minerală a solului?", o: ["humusul", "calcarul", "apa", "aerul"], a: 1, e: "Calcar, cuarț, gips etc."}
+- {id: "u2b-m4", at: protejare, sec: protejare, t: num, q: "Pădurea dă de 10 ori mai mult oxigen decât porumbul. Ce suprafață de porumb înlocuiește 50 m² de pădure (m²)?", a: 500, e: "10 · 50 = 500 m²."}
+- {id: "u2b-1", at: final, sec: compozitie, t: tf, q: "Solul conține substanțe solide, lichide și gazoase.", a: true, e: "Minerale și humus; apă; aer."}
+- {id: "u2b-2", at: final, sec: compozitie, t: mcq, q: "Componenta cea mai valoroasă a solului este:", o: ["nisipul", "humusul", "apa", "cuarțul"], a: 1, e: "Humusul."}
+- {id: "u2b-3", at: final, sec: compozitie, t: match, q: "Asociază componenta cu starea ei.", pairs: [["substanțe minerale", "solidă"], ["soluții din sol", "lichidă"], ["aer din sol", "gazoasă"]], e: "Solul are toate cele trei stări."}
+- {id: "u2b-4", at: final, sec: compozitie, t: mcq, q: "Apa din sol:", o: ["conține săruri, substanțe organice și gaze dizolvate", "e mereu pură", "nu există", "e gaz"], a: 0, e: "Formează soluții, mijloc de transport."}
+- {id: "u2b-5", at: final, sec: compozitie, t: tf, q: "Solul rezultă din interacțiunea litosferă–hidrosferă–atmosferă–biosferă.", a: true, e: "Definiția din manual."}
+- {id: "u2b-6", at: final, sec: protejare, t: num, q: "Ce suprafață de porumb (m²) înlocuiește oxigenul a 120 m² de pădure?", a: 1200, e: "10 · 120 = 1200 m²."}
+- {id: "u2b-7", at: final, sec: protejare, t: mcq, q: "Poluarea solului:", o: ["îi îmbunătățește calitățile", "îi deteriorează calitățile", "nu are efect", "îl transformă în apă"], a: 1, e: "Duce la deteriorarea calităților."}
+- {id: "u2b-8", at: final, sec: compozitie, t: mcq, q: "Gips, sare gemă și caolin sunt:", o: ["substanțe organice", "substanțe minerale", "gaze", "microorganisme"], a: 1, e: "Substanțe minerale."}
