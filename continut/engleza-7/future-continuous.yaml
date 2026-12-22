@@ -1,0 +1,101 @@
+slug: future-continuous
+titlu: "Grammar: Future continuous"
+eticheta: "Limba engleză · Unitatea 10 · Lecția 6 din 13"
+intrebare: "„Mâine la 10 voi sta în tren”: cum spui că vei fi în mijlocul unei acțiuni?"
+intro: "**Grammar**: *Future continuous* (*will be + -ing*) pentru o acțiune care va fi în desfășurare la un moment din viitor: *Tomorrow at 10 I'll be sitting on a train.* Diferența față de *will* simplu, exerciții de alegere și un dialog. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Future continuous în engleză, clasa a VII-a: will be + -ing pentru o acțiune în desfășurare în viitor, regula, diferența față de future simple, exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un ceas"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="120" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M200 200V120M200 200l55 30" stroke="#b4530a" stroke-width="14" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "„This time tomorrow I ___ on a train.”"
+  variante: "a) sit · b) will be sitting · c) sat"
+  raspuns: |
+    **b)** O acțiune în desfășurare la un moment din viitor: *will be sitting*.
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    :::cards
+    ***On Tuesday afternoon my friends will be playing football.*** = acțiune în desfășurare la un moment precis.
+    ***I'll be sitting in the café, enjoying an ice cream.*** = la fel.
+    ***This time next week you'll be enjoying your holiday.***
+    ***Will you be using the computer tonight?*** = întrebare.
+    :::
+
+    Structura: **will + be + verb-ing**. Negativ: *won't be + -ing*. Folosim când vrem să spunem **ce va face cineva la un anumit moment** (nu doar că o face).
+
+    [[lab continuu]]
+
+    [[mini]]
+- id: exercitii
+  titlu: "Alege forma"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: alege
+    *Don't call after 10 pm. I ___.* (sleep)
+    - La ora 10 voi fi în mijlocul acțiunii de a dormi.
+    - Răspuns: ***'ll be sleeping***
+    :::
+
+    :::randul Rândul tău: completează
+    *Tomorrow at 9 o'clock I'll be ___ a test.* (a da, verb cu -ing: *writing*)
+    raspuns: writing
+    indiciu: *Write* + -ing.
+    rezolvare: ***writing***
+    :::
+
+    Alte exemple: *You can find Miss Green in classroom 3. She **will be teaching** there until midday.* · *What **will I be doing** three years from now?*
+
+    [[mini]]
+- id: dialog
+  titlu: "Dialog"
+  toc: Dialog
+  md: |
+    *A: This time tomorrow my dad and I **will be sitting** on a train. B: Lucky you! A: On Saturday afternoon we **will be watching** a football match.* Pentru *aranjamente* simple poți folosi și *will* simplu: *I'll phone you on Saturday.*
+
+    :::test
+    La test alegi între **will do** și **will be doing**: dacă vorbești despre o acțiune la un moment precis (*tomorrow at 10*, *this time next week*), alegi *will be doing*.
+    ---
+    Future continuous nu se folosește cu verbe de stare (*know, like, want*): spunem *I'll know*, nu *I'll be knowing*.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Future continuous** = **will + be + verb-ing**."
+- "Pentru o acțiune **în desfășurare** la un moment viitor."
+- "Expresii: **this time tomorrow, at 8 tonight, a year from now**."
+- "Negativ: **won't be + -ing**."
+- "Cu verbe de stare: **nu**."
+greseli:
+- ["I'll be know.", "I'll **know**."]
+- ["She will be teach.", "She will be **teaching**."]
+glosar:
+- ["will be sitting", "va sta (în curs)"]
+- ["will be playing", "va juca (în curs)"]
+- ["this time tomorrow", "mâine la ora asta"]
+- ["a year from now", "peste un an"]
+- ["won't be working", "nu va lucra (în curs)"]
+- ["until midday", "până la prânz"]
+- ["an hour from now", "peste o oră"]
+- ["Lucky you", "Ce noroc ai!"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 10. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [silver-linings.html, "Lecția anterioară: Speaking: Silver Linings"]
+- [quotations-for-worriers.html, "Lecția următoare: Reading: Quotations for worriers"]
+intrebari:
+- {id: "e10f-m1", at: regula, sec: regula, t: mcq, q: "Structura future continuous este…", o: ["will + be + -ing", "will + -ing", "be + will", "am going"], a: 0, e: "Will be doing."}
+- {id: "e10f-m2", at: regula, sec: regula, t: mcq, q: "Când o folosim?", o: ["o acțiune în desfășurare în viitor", "o acțiune trecută", "o regulă", "un ordin"], a: 0, e: "Desfășurare."}
+- {id: "e10f-m3", at: regula, sec: regula, t: mcq, q: "„This time tomorrow I ___ on a train.”", o: ["will be sitting", "will sit", "sat", "sit"], a: 0, e: "Continuu."}
+- {id: "e10f-m4", at: regula, sec: regula, t: mcq, q: "Negativ: „She ___ be working.”", o: ["won't", "not will", "doesn't", "isn't"], a: 0, e: "Won't be."}
+- {id: "e10f-m5", at: exercitii, sec: exercitii, t: mcq, q: "„Don't call at 10. I ___.”", o: ["'ll be sleeping", "'ll sleep tomorrow", "slept", "sleeps"], a: 0, e: "Continuu."}
+- {id: "e10f-m6", at: exercitii, sec: exercitii, t: mcq, q: "„She ___ in room 3 until midday.”", o: ["will be teaching", "will teaches", "teach", "teaching"], a: 0, e: "Continuu."}
+- {id: "e10f-1", at: final, sec: regula, t: match, q: "Potrivește.", pairs: [["this time tomorrow", "mâine la ora asta"], ["a year from now", "peste un an"], ["at 8 tonight", "diseară la 8"], ["on 1 January", "la 1 ianuarie"]], e: "Timp."}
+- {id: "e10f-2", at: final, sec: regula, t: tf, q: "Future continuous se potrivește cu verbul know.", a: false, e: "Verb de stare."}
+- {id: "e10f-3", at: final, sec: dialog, t: mcq, q: "„On Saturday afternoon we ___ football.”", o: ["will be watching", "will watching", "watch tomorrow", "are watch"], a: 0, e: "Continuu."}
+- {id: "e10f-4", at: final, sec: dialog, t: mcq, q: "„Lucky you!” înseamnă…", o: ["Ce noroc ai!", "Ce păcat!", "Mulțumesc", "Salut"], a: 0, e: "Lucky."}
+- {id: "e10f-5", at: final, sec: exercitii, t: tf, q: "„I'll be sleeping at 10” e corect.", a: true, e: "Da."}
+- {id: "e10f-6", at: final, sec: dialog, t: mcq, q: "Pentru o acțiune la ora 9 mâine alegi…", o: ["will be doing", "will do now", "did", "do"], a: 0, e: "Continuu."}
+- {id: "e10f-7", at: final, sec: dialog, t: mcq, q: "„What will you be doing an hour from now?” întreabă…", o: ["ce vei face peste o oră", "ce ai făcut", "ce faci acum", "ce ai vrut"], a: 0, e: "Viitor."}

@@ -1,0 +1,111 @@
+slug: quotations-for-worriers
+titlu: "Reading: Quotations for worriers"
+eticheta: "Limba engleză · Unitatea 10 · Lecția 7 din 13"
+intrebare: "Poate o propoziție scurtă să-ți schimbe ziua?"
+intro: "**Reading**: o pagină web imaginară, *Quotations for worriers*, în care cineva trimite citate celor îngrijorați. Doi tineri își spun grijile (o călătorie, o audiție), potrivești răspunsurile cu grijile (un răspuns e în plus). Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Quotations for worriers în engleză, clasa a VII-a: pagină web cu citate pentru oameni îngrijorați, două griji și răspunsuri scrise de noi, cu vocabular și întrebări."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: baloane de conversație"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="60" y="80" width="200" height="130" rx="22" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M110 210l-10 50 50-40" fill="#fff" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/><rect x="170" y="190" width="170" height="110" rx="22" fill="#b4530a"/><path d="M100 130h120M100 165h80" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Un citat sau un sfat poate ajuta pe cineva îngrijorat?"
+  variante: "a) niciodată · b) uneori da, dacă e potrivit · c) doar dacă e lung"
+  raspuns: |
+    **b)** Un mesaj pozitiv potrivit te poate ajuta să vezi lucrurile altfel.
+sectiuni:
+- id: pagina
+  titlu: "Pagina web"
+  toc: Pagina
+  md: |
+    Pagina e **scrisă de noi**.
+
+    :::cards
+    ***Welcome!*** I used to be a worrier. Then I found inspirational quotes. Send me a worry and I'll send you a quote. It's free.
+    ***Worry A – Shall I go or not?*** *My cousin has invited me to stay with her in another country next summer. I'm afraid I won't know anybody there. Whatever I choose, I might regret it.*
+    ***Worry B – Drummer needed.*** *A band at my school needs a new drummer. I have a drum kit but I'm not sure I'm good enough to audition.*
+    :::
+
+    [[lab pagina]]
+
+    [[mini]]
+- id: raspunsuri
+  titlu: "Potrivește răspunsurile"
+  toc: Răspunsurile
+  md: |
+    Trei răspunsuri (**scrise de noi**):
+
+    :::cards
+    ***Answer 1.*** *Try the audition! If you don't get in, you'll still learn something. You'll never know unless you try.*
+    ***Answer 2.*** *Go! You'll meet people there and probably make new friends.*
+    ***Answer 3.*** *Remember to drink water and take a break.*
+    :::
+
+    :::rezolvat Exemplu rezolvat: potrivește
+    *Worry B (drummer). Care răspuns?*
+    - Despre audiție → **Answer 1** (încearcă).
+    - Răspuns: ***Answer 1***
+    :::
+
+    :::randul Rândul tău: completează
+    *Worry A is about a trip to another ___.* (țară)
+    raspuns: country
+    indiciu: *Country.*
+    rezolvare: ***country***
+    :::
+
+    [[mini]]
+- id: citate
+  titlu: "Despre citate"
+  toc: Citatele
+  md: |
+    *Quote* = citat. O frază care îți dă curaj poate fi un citat, dar nu orice frază „cunoscută” e a persoanei căreia i se atribuie.
+
+    :::box Ce se știe azi
+    Multe citate celebre sunt **atribuite greșit**. De exemplu, „An optimist sees the opportunity in every difficulty” e pus adesea pe seama lui Winston Churchill, dar cercetătorii de citate nu au găsit dovezi că el l-ar fi spus; la fel, „You'll never find a rainbow if you're looking down” e atribuit de obicei lui Charlie Chaplin fără o sursă sigură. Dacă citezi pe cineva, verifică întâi sursa. [Quote Investigator](https://quoteinvestigator.com/2017/07/26/optimist/)
+    :::
+
+    :::test
+    La test: potrivești **răspunsurile cu grijile** (un răspuns e în plus) și răspunzi la întrebări despre ce au în comun scriitorul și cei doi îngrijorați.
+    ---
+    Citatele nu înlocuiesc discuția cu un adult când grija e mare sau durează mult.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**worrier** = om care se îngrijorează; **quote** = citat."
+- "**Worry A**: o vacanță în altă țară; **Worry B**: o audiție de tobe."
+- "Potrivești **răspunsul cu grija**; unul e în plus."
+- "**You'll never know unless you try.**"
+- "Verifică **sursa** unui citat."
+greseli:
+- ["a quote of Gandhi (fără verificare)", "verifică **cine** a spus de fapt citatul"]
+- ["worrier = a războinic", "**worrier** = cineva care se îngrijorează"]
+glosar:
+- ["a worrier", "un om care se îngrijorează"]
+- ["a quote", "un citat"]
+- ["audition", "a da o audiție"]
+- ["regret", "a regreta"]
+- ["a drum kit", "o tobă (set)"]
+- ["inspirational", "care inspiră"]
+- ["worried", "îngrijorat"]
+- ["You'll never know unless you try", "Nu știi până nu încerci."]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 10. Exemplele și textele sunt scrise de noi."
+- "Despre atribuirea citatelor: [Quote Investigator](https://quoteinvestigator.com/2017/07/26/optimist/)."
+linkuri_subsol:
+- [future-continuous.html, "Lecția anterioară: Grammar: Future continuous"]
+- [feelings-about-the-future.html, "Lecția următoare: Vocabulary: Feelings about future events"]
+intrebari:
+- {id: "e10g-m1", at: pagina, sec: pagina, t: mcq, q: "„Worrier” înseamnă…", o: ["cineva care se îngrijorează", "un războinic", "un pilot", "un bucătar"], a: 0, e: "Worrier."}
+- {id: "e10g-m2", at: pagina, sec: pagina, t: mcq, q: "Ce trimite autorul paginii?", o: ["citate", "bani", "poze", "jocuri"], a: 0, e: "Quotes."}
+- {id: "e10g-m3", at: raspunsuri, sec: raspunsuri, t: mcq, q: "Grija B e despre…", o: ["o audiție de tobe", "o vacanță", "un test", "o boală"], a: 0, e: "Drummer."}
+- {id: "e10g-m4", at: raspunsuri, sec: raspunsuri, t: mcq, q: "Grija A e despre…", o: ["o vacanță în altă țară", "un meci", "o petrecere", "un examen"], a: 0, e: "Trip."}
+- {id: "e10g-m5", at: citate, sec: citate, t: mcq, q: "„Quote” înseamnă…", o: ["citat", "întrebare", "cerere", "nume"], a: 0, e: "Quote."}
+- {id: "e10g-m6", at: citate, sec: citate, t: mcq, q: "Când citezi pe cineva, ce faci?", o: ["verifici sursa", "copiezi fără să te uiți", "schimbi numele", "nu spui nimic"], a: 0, e: "Verifici."}
+- {id: "e10g-1", at: final, sec: pagina, t: match, q: "Potrivește.", pairs: [["worrier", "cel îngrijorat"], ["audition", "audiție"], ["regret", "a regreta"], ["quote", "citat"]], e: "Cuvinte."}
+- {id: "e10g-2", at: final, sec: citate, t: tf, q: "Toate citatele sunt atribuite corect.", a: false, e: "Multe sunt greșit atribuite."}
+- {id: "e10g-3", at: final, sec: raspunsuri, t: mcq, q: "Ce răspuns recomandă să încerci audiția?", o: ["Answer 1", "Answer 2", "Answer 3", "niciunul"], a: 0, e: "Answer 1."}
+- {id: "e10g-4", at: final, sec: raspunsuri, t: mcq, q: "Ce răspuns încurajează călătoria?", o: ["Answer 2", "Answer 1", "Answer 3", "niciunul"], a: 0, e: "Answer 2."}
+- {id: "e10g-5", at: final, sec: pagina, t: tf, q: "Autorul paginii a fost mereu optimist.", a: false, e: "A fost un worrier."}
+- {id: "e10g-6", at: final, sec: pagina, t: mcq, q: "„Audition” înseamnă…", o: ["audiție", "audit", "autobuz", "auz"], a: 0, e: "Audition."}
+- {id: "e10g-7", at: final, sec: citate, t: mcq, q: "Dacă grija e mare, ce faci?", o: ["vorbești cu un adult", "nu spui nimănui", "ignori", "renunți"], a: 0, e: "Adult."}

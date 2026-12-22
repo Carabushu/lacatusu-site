@@ -1,0 +1,103 @@
+slug: what-cheers-me-up
+titlu: "Self-esteem: What cheers me up"
+eticheta: "Limba engleză · Unitatea 10 · Lecția 10 din 13"
+intrebare: "Ce te face să te simți mai bine când ești trist?"
+intro: "**Self-esteem**: *What cheers me up*. Alegi din listă lucruri care te ajută (*doing something outdoors, talking with family, chatting with a friend, sleep, watching a good film, chocolate*), adaugi două ale tale și explici cum te ajută. Discuți cu un coleg. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "What cheers me up în engleză, clasa a VII-a: lucruri care te ajută când ești trist (mers pe afară, prieteni, somn, film), cum explici cum te ajută, cu vocabular."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o inimă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 320C70 230 70 110 140 90c40-12 60 14 60 40 0-26 20-52 60-40 70 20 70 140-60 230z" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M110 200h50l20-40 30 80 20-40h60" stroke="#f0a05a" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Ce ți se pare mai folositor când ești trist: o plimbare sau să stai singur toată ziua?"
+  variante: "a) plimbarea · b) să stai singur · c) amândouă la fel"
+  raspuns: |
+    **a)** Mișcarea și aerul curat ajută la multe persoane; dar fiecare are ce îl ajută. Contează să afli ce te ajută pe tine.
+sectiuni:
+- id: lista
+  titlu: "Lista"
+  toc: Lista
+  md: |
+    :::cards
+    ***doing something outdoors*** = a face ceva afară
+    ***talking with family*** = a vorbi cu familia
+    ***chatting with a friend*** = a sta de vorbă cu un prieten
+    ***going to a party*** = a merge la o petrecere
+    ***chocolate*** = ciocolată
+    ***watching a good film*** = a te uita la un film bun
+    ***shopping*** = cumpărături
+    ***sleep*** = somn
+    :::
+
+    [[lab lista]]
+
+    [[mini]]
+- id: explica
+  titlu: "Cum te ajută?"
+  toc: Explicații
+  md: |
+    Pentru fiecare lucru scrii *de ce* te ajută: *doing something outdoors – I forget about my problems.* · *chatting with a friend – I feel I'm not alone.*
+
+    :::rezolvat Exemplu rezolvat: explică
+    *Sleep helps me because ___.*
+    - Dormitul îți dă energie și mintea e mai limpede.
+    - Răspuns: ***I wake up with more energy and see things more clearly.***
+    :::
+
+    :::randul Rândul tău: completează
+    *A long ___ alone helps me see things more clearly.* (plimbare)
+    raspuns: walk
+    indiciu: *Walk.*
+    rezolvare: ***walk***
+    :::
+
+    [[mini]]
+- id: discutie
+  titlu: "Discută cu un coleg"
+  toc: Discuție
+  md: |
+    Model: *I always like going for a long walk after an argument. It helps me see things more clearly.* Întreabă: *What cheers you up? How does it help you?*
+
+    :::test
+    Nu e o parte cu răspuns unic: contează să formulezi clar *ce te ajută* și *de ce*, cu propoziții complete.
+    ---
+    Nu toate lucrurile care „te ajută” pe moment sunt bune pe termen lung (de exemplu mult zahăr sau ecrane mult timp). Alege și activități care te ajută mai mult timp: mișcare, somn, prieteni.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Doing something outdoors, chatting with a friend, sleep, a good film**."
+- "**It helps me** + **verb** (*forget, relax, see things clearly*)."
+- "Fiecare are altceva care îl ajută."
+- "**Talking with family** poate ajuta."
+- "Alege activități **sănătoase**."
+greseli:
+- ["It helps me to forgetting.", "It helps me **forget**."]
+- ["cheer me out", "**cheer me up**"]
+glosar:
+- ["doing something outdoors", "a face ceva afară"]
+- ["talking with family", "a vorbi cu familia"]
+- ["chatting with a friend", "a sta de vorbă cu un prieten"]
+- ["a good film", "un film bun"]
+- ["sleep", "somn"]
+- ["chocolate", "ciocolată"]
+- ["It helps me forget", "Mă ajută să uit."]
+- ["see things clearly", "a vedea limpede"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 10. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [cheering-someone-up.html, "Lecția anterioară: Functions: Cheering someone up"]
+- [strange-laws.html, "Lecția următoare: Culture: Strange laws around the world"]
+intrebari:
+- {id: "e10j-m1", at: lista, sec: lista, t: mcq, q: "„Outdoors” înseamnă…", o: ["afară", "înăuntru", "sus", "jos"], a: 0, e: "Outdoors."}
+- {id: "e10j-m2", at: lista, sec: lista, t: mcq, q: "„Chatting with a friend” înseamnă…", o: ["a sta de vorbă cu un prieten", "a certa un prieten", "a pleca", "a mânca"], a: 0, e: "Chatting."}
+- {id: "e10j-m3", at: lista, sec: lista, t: mcq, q: "„Sleep” înseamnă…", o: ["somn", "joc", "carte", "poveste"], a: 0, e: "Sleep."}
+- {id: "e10j-m4", at: lista, sec: lista, t: mcq, q: "„Shopping” înseamnă…", o: ["cumpărături", "curățenie", "teme", "mers"], a: 0, e: "Shopping."}
+- {id: "e10j-m5", at: explica, sec: explica, t: mcq, q: "„It helps me ___ my problems.” (a uita)", o: ["forget", "forgetting", "forgot", "forgets"], a: 0, e: "Forget."}
+- {id: "e10j-m6", at: explica, sec: explica, t: mcq, q: "Cum te ajută mersul afară?", o: ["uiți de probleme", "te îmbolnăvește", "te plictisește mereu", "nu te ajută"], a: 0, e: "Forget."}
+- {id: "e10j-1", at: final, sec: lista, t: match, q: "Potrivește.", pairs: [["outdoors", "afară"], ["sleep", "somn"], ["chocolate", "ciocolată"], ["party", "petrecere"]], e: "Cuvinte."}
+- {id: "e10j-2", at: final, sec: lista, t: tf, q: "Tuturor le prinde bine același lucru.", a: false, e: "Fiecare e altfel."}
+- {id: "e10j-3", at: final, sec: discutie, t: mcq, q: "Întrebarea pentru un coleg:", o: ["What cheers you up?", "Where is the cheer?", "Why you up?", "Cheer who?"], a: 0, e: "Întrebare."}
+- {id: "e10j-4", at: final, sec: discutie, t: mcq, q: "Un lucru sănătos care ajută:", o: ["mișcare și somn", "mult zahăr mereu", "ecrane toată noaptea", "nimic"], a: 0, e: "Sănătos."}
+- {id: "e10j-5", at: final, sec: explica, t: tf, q: "„I forget about problems” explică cum te ajută o activitate.", a: true, e: "Da."}
+- {id: "e10j-6", at: final, sec: explica, t: mcq, q: "„Help me see things more clearly” înseamnă…", o: ["mă ajută să văd mai clar", "nu văd", "mă încurcă", "mă obosește"], a: 0, e: "Clearly."}
+- {id: "e10j-7", at: final, sec: lista, t: mcq, q: "„Talking with family” înseamnă…", o: ["a vorbi cu familia", "a merge singur", "a face teme", "a dormi"], a: 0, e: "Family."}

@@ -10987,6 +10987,410 @@ window.BANK = {
   ],
   "unit": "chimie-7-u4"
  },
+ "a-set-of-rules": {
+  "title": "Writing: A set of rules",
+  "subject": "Limba engleză",
+  "url": "engleza-7/a-set-of-rules.html",
+  "q": [
+   {
+    "id": "e10l-m1",
+    "at": "model",
+    "sec": "model",
+    "t": "mcq",
+    "q": "„No one will ask me” înseamnă…",
+    "o": [
+     "nimeni nu mă va întreba",
+     "toți mă vor întreba",
+     "am întrebat",
+     "nu întreb"
+    ],
+    "a": 0,
+    "e": "No one will."
+   },
+   {
+    "id": "e10l-m2",
+    "at": "model",
+    "sec": "model",
+    "t": "mcq",
+    "q": "„Keep out!” înseamnă…",
+    "o": [
+     "nu intra",
+     "intră",
+     "stai",
+     "ieși afară"
+    ],
+    "a": 0,
+    "e": "Keep out."
+   },
+   {
+    "id": "e10l-m3",
+    "at": "structura",
+    "sec": "structura",
+    "t": "mcq",
+    "q": "„She can't use my computer” înseamnă…",
+    "o": [
+     "nu are voie",
+     "poate",
+     "trebuie",
+     "vrea"
+    ],
+    "a": 0,
+    "e": "Can't."
+   },
+   {
+    "id": "e10l-m4",
+    "at": "structura",
+    "sec": "structura",
+    "t": "mcq",
+    "q": "„Between 7 and 9” arată…",
+    "o": [
+     "un interval de timp",
+     "un loc",
+     "o persoană",
+     "un preț"
+    ],
+    "a": 0,
+    "e": "Interval."
+   },
+   {
+    "id": "e10l-m5",
+    "at": "scrie",
+    "sec": "scrie",
+    "t": "mcq",
+    "q": "Setul de reguli are cam…",
+    "o": [
+     "100 de cuvinte",
+     "10 cuvinte",
+     "1000 de cuvinte",
+     "2 cuvinte"
+    ],
+    "a": 0,
+    "e": "100."
+   },
+   {
+    "id": "e10l-m6",
+    "at": "scrie",
+    "sec": "scrie",
+    "t": "mcq",
+    "q": "Reguli jucăușe sunt…",
+    "o": [
+     "fără răutate",
+     "care rănesc",
+     "plictisitoare",
+     "secrete"
+    ],
+    "a": 0,
+    "e": "Fără răutate."
+   },
+   {
+    "id": "e10l-1",
+    "at": "final",
+    "sec": "model",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "keep out",
+      "nu intra"
+     ],
+     [
+      "rules",
+      "reguli"
+     ],
+     [
+      "tidy",
+      "a face ordine"
+     ],
+     [
+      "boss",
+      "șef"
+     ]
+    ],
+    "e": "Cuvinte."
+   },
+   {
+    "id": "e10l-2",
+    "at": "final",
+    "sec": "model",
+    "t": "tf",
+    "q": "Setul de reguli poate avea umor.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e10l-3",
+    "at": "final",
+    "sec": "structura",
+    "t": "mcq",
+    "q": "Cum arăți glumă?",
+    "o": [
+     "(Well, only if …)",
+     "Never.",
+     "Stop!",
+     "No."
+    ],
+    "a": 0,
+    "e": "Ironie."
+   },
+   {
+    "id": "e10l-4",
+    "at": "final",
+    "sec": "structura",
+    "t": "mcq",
+    "q": "Care e corectă?",
+    "o": [
+     "No one will ask me.",
+     "No one won't ask me.",
+     "No one asks will me.",
+     "No ones will ask."
+    ],
+    "a": 0,
+    "e": "No one will."
+   },
+   {
+    "id": "e10l-5",
+    "at": "final",
+    "sec": "scrie",
+    "t": "tf",
+    "q": "Pui un titlu setului de reguli.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e10l-6",
+    "at": "final",
+    "sec": "scrie",
+    "t": "mcq",
+    "q": "Poți adăuga…",
+    "o": [
+     "desene",
+     "un test",
+     "un contract",
+     "o arhivă"
+    ],
+    "a": 0,
+    "e": "Drawing."
+   },
+   {
+    "id": "e10l-7",
+    "at": "final",
+    "sec": "model",
+    "t": "mcq",
+    "q": "„Tidy my room” înseamnă…",
+    "o": [
+     "a face ordine în cameră",
+     "a sparge camera",
+     "a vinde camera",
+     "a picta pereții"
+    ],
+    "a": 0,
+    "e": "Tidy."
+   }
+  ],
+  "unit": "engleza-7-u10"
+ },
+ "about-to-off-to": {
+  "title": "Vocabulary: about to, off to, on the point of",
+  "subject": "Limba engleză",
+  "url": "engleza-7/about-to-off-to.html",
+  "q": [
+   {
+    "id": "e10d-m1",
+    "at": "forme",
+    "sec": "forme",
+    "t": "mcq",
+    "q": "„I'm off to Spain.” înseamnă…",
+    "o": [
+     "plec în Spania",
+     "am fost în Spania",
+     "nu merg în Spania",
+     "Spania e departe"
+    ],
+    "a": 0,
+    "e": "Off to."
+   },
+   {
+    "id": "e10d-m2",
+    "at": "forme",
+    "sec": "forme",
+    "t": "mcq",
+    "q": "„About to” se urmează de…",
+    "o": [
+     "verb la infinitiv",
+     "-ing",
+     "substantiv",
+     "adjectiv"
+    ],
+    "a": 0,
+    "e": "About to + verb."
+   },
+   {
+    "id": "e10d-m3",
+    "at": "forme",
+    "sec": "forme",
+    "t": "mcq",
+    "q": "„On the point of” se urmează de…",
+    "o": [
+     "-ing",
+     "infinitiv cu to",
+     "substantiv",
+     "nimic"
+    ],
+    "a": 0,
+    "e": "-ing."
+   },
+   {
+    "id": "e10d-m4",
+    "at": "forme",
+    "sec": "forme",
+    "t": "mcq",
+    "q": "„The film is about to start.” înseamnă…",
+    "o": [
+     "va începe imediat",
+     "a început",
+     "nu începe",
+     "începe mâine"
+    ],
+    "a": 0,
+    "e": "Imediat."
+   },
+   {
+    "id": "e10d-m5",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„Careful! You're ___ hit your head.”",
+    "o": [
+     "about to",
+     "off to",
+     "on the point to",
+     "going the"
+    ],
+    "a": 0,
+    "e": "About to."
+   },
+   {
+    "id": "e10d-m6",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„They're ___ to France on holiday.”",
+    "o": [
+     "off",
+     "about",
+     "on",
+     "point"
+    ],
+    "a": 0,
+    "e": "Off to."
+   },
+   {
+    "id": "e10d-1",
+    "at": "final",
+    "sec": "forme",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "about to",
+      "+ verb"
+     ],
+     [
+      "off to",
+      "+ loc"
+     ],
+     [
+      "on the point of",
+      "+ -ing"
+     ],
+     [
+      "going to",
+      "plan"
+     ]
+    ],
+    "e": "Structuri."
+   },
+   {
+    "id": "e10d-2",
+    "at": "final",
+    "sec": "forme",
+    "t": "tf",
+    "q": "Toate trei exprimă un viitor foarte apropiat.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e10d-3",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„We're on the point of ___ the match.” (win)",
+    "o": [
+     "winning",
+     "win",
+     "to win",
+     "won"
+    ],
+    "a": 0,
+    "e": "-ing."
+   },
+   {
+    "id": "e10d-4",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„She is about to ___.” (cry)",
+    "o": [
+     "cry",
+     "crying",
+     "cries",
+     "cried"
+    ],
+    "a": 0,
+    "e": "Verb."
+   },
+   {
+    "id": "e10d-5",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "tf",
+    "q": "„I'm off to the shop” = plec la magazin.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e10d-6",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "Care e corectă?",
+    "o": [
+     "I'm off to school.",
+     "I'm off go school.",
+     "I'm off school to.",
+     "I'm to off school."
+    ],
+    "a": 0,
+    "e": "Off to."
+   },
+   {
+    "id": "e10d-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„Looks as if she's about to ___.” (laugh)",
+    "o": [
+     "laugh",
+     "laughing",
+     "laughed",
+     "laughs"
+    ],
+    "a": 0,
+    "e": "Verb."
+   }
+  ],
+  "unit": "engleza-7-u10"
+ },
  "agreeing": {
   "title": "Functions: Checking information and agreeing",
   "subject": "Limba engleză",
@@ -11393,6 +11797,208 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u5"
+ },
+ "always-look-on-the-bright-side": {
+  "title": "Recapitulare: Always look on the bright side",
+  "subject": "Limba engleză",
+  "url": "engleza-7/always-look-on-the-bright-side.html",
+  "q": [
+   {
+    "id": "e10z-m1",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "„This time tomorrow I ___ on a train.”",
+    "o": [
+     "will be sitting",
+     "will sit",
+     "sat",
+     "sit"
+    ],
+    "a": 0,
+    "e": "Continuu."
+   },
+   {
+    "id": "e10z-m2",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "„Before they ___, we'll finish.”",
+    "o": [
+     "arrive",
+     "will arrive",
+     "are going arrive",
+     "arrived"
+    ],
+    "a": 0,
+    "e": "Prezent."
+   },
+   {
+    "id": "e10z-m3",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "„I'm off to Spain.” înseamnă…",
+    "o": [
+     "plec în Spania",
+     "am fost în Spania",
+     "nu plec",
+     "Spania e aproape"
+    ],
+    "a": 0,
+    "e": "Off to."
+   },
+   {
+    "id": "e10z-m4",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Ce spui unui prieten trist?",
+    "o": [
+     "Cheer up!",
+     "Go away!",
+     "It's your fault.",
+     "So what?"
+    ],
+    "a": 0,
+    "e": "Cheer up."
+   },
+   {
+    "id": "e10z-m5",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„Looking forward to” exprimă…",
+    "o": [
+     "optimism",
+     "pesimism",
+     "mânie",
+     "somn"
+    ],
+    "a": 0,
+    "e": "Optimism."
+   },
+   {
+    "id": "e10z-m6",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„Apprehensive” înseamnă…",
+    "o": [
+     "neliniștit",
+     "vesel",
+     "liniștit",
+     "obosit"
+    ],
+    "a": 0,
+    "e": "Apprehensive."
+   },
+   {
+    "id": "e10z-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "about to",
+      "imediat"
+     ],
+     [
+      "off to",
+      "plec la"
+     ],
+     [
+      "hang in there",
+      "rezistă"
+     ],
+     [
+      "a bad feeling",
+      "sentiment rău"
+     ]
+    ],
+    "e": "Expresii."
+   },
+   {
+    "id": "e10z-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Pentru dovezi folosim going to.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e10z-3",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Care e corectă?",
+    "o": [
+     "I'm about to leave.",
+     "I'm about leave.",
+     "I'm leaving about.",
+     "I'm about leaving."
+    ],
+    "a": 0,
+    "e": "About to."
+   },
+   {
+    "id": "e10z-4",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„Every cloud has a silver ___.”",
+    "o": [
+     "lining",
+     "line",
+     "light",
+     "lane"
+    ],
+    "a": 0,
+    "e": "Lining."
+   },
+   {
+    "id": "e10z-5",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Care e un citat greșit atribuit adesea?",
+    "o": [
+     "optimist/Churchill",
+     "2+2=4",
+     "Pământul e rotund",
+     "apa fierbe"
+    ],
+    "a": 0,
+    "e": "Misatribuire."
+   },
+   {
+    "id": "e10z-6",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "„Chewing gum” e interzis în Singapore în orice formă.",
+    "a": false,
+    "e": "Doar vânzarea."
+   },
+   {
+    "id": "e10z-7",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "„Illegal” înseamnă…",
+    "o": [
+     "ilegal",
+     "legal",
+     "vechi",
+     "scump"
+    ],
+    "a": 0,
+    "e": "Illegal."
+   }
+  ],
+  "unit": "engleza-7-u10"
  },
  "arranging-a-party": {
   "title": "Vocabulary: Arranging a party",
@@ -12838,6 +13444,208 @@ window.BANK = {
   ],
   "unit": "engleza-7-u4"
  },
+ "bright-side-blog": {
+  "title": "Reading: It's all about the positivity",
+  "subject": "Limba engleză",
+  "url": "engleza-7/bright-side-blog.html",
+  "q": [
+   {
+    "id": "e10a-m1",
+    "at": "blog",
+    "sec": "blog",
+    "t": "mcq",
+    "q": "„Optimist” înseamnă…",
+    "o": [
+     "vede partea bună",
+     "se plânge",
+     "e supărat",
+     "e obosit"
+    ],
+    "a": 0,
+    "e": "Optimist."
+   },
+   {
+    "id": "e10a-m2",
+    "at": "blog",
+    "sec": "blog",
+    "t": "mcq",
+    "q": "„Pessimist” înseamnă…",
+    "o": [
+     "se așteaptă la rău",
+     "e fericit",
+     "e liniștit",
+     "e curajos"
+    ],
+    "a": 0,
+    "e": "Pessimist."
+   },
+   {
+    "id": "e10a-m3",
+    "at": "adevarat",
+    "sec": "adevarat",
+    "t": "mcq",
+    "q": "Ce s-a întâmplat cu autobuzul?",
+    "o": [
+     "s-a stricat",
+     "a fost vândut",
+     "a ajuns devreme",
+     "a dispărut"
+    ],
+    "a": 0,
+    "e": "Broke down."
+   },
+   {
+    "id": "e10a-m4",
+    "at": "adevarat",
+    "sec": "adevarat",
+    "t": "mcq",
+    "q": "Ce a propus Marco?",
+    "o": [
+     "să cânte",
+     "să plece",
+     "să se certe",
+     "să doarmă"
+    ],
+    "a": 0,
+    "e": "Sing."
+   },
+   {
+    "id": "e10a-m5",
+    "at": "atitudine",
+    "sec": "atitudine",
+    "t": "mcq",
+    "q": "„Mood” înseamnă…",
+    "o": [
+     "stare de spirit",
+     "mâncare",
+     "plan",
+     "vreme"
+    ],
+    "a": 0,
+    "e": "Mood."
+   },
+   {
+    "id": "e10a-m6",
+    "at": "atitudine",
+    "sec": "atitudine",
+    "t": "mcq",
+    "q": "„Attitude” înseamnă…",
+    "o": [
+     "atitudine",
+     "altitudine",
+     "autobuz",
+     "avion"
+    ],
+    "a": 0,
+    "e": "Attitude."
+   },
+   {
+    "id": "e10a-1",
+    "at": "final",
+    "sec": "blog",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "optimist",
+      "optimist"
+     ],
+     [
+      "pessimist",
+      "pesimist"
+     ],
+     [
+      "attitude",
+      "atitudine"
+     ],
+     [
+      "mood",
+      "stare de spirit"
+     ]
+    ],
+    "e": "Cuvinte."
+   },
+   {
+    "id": "e10a-2",
+    "at": "final",
+    "sec": "adevarat",
+    "t": "tf",
+    "q": "Pasagerii s-au supărat.",
+    "a": false,
+    "e": "S-au amuzat."
+   },
+   {
+    "id": "e10a-3",
+    "at": "final",
+    "sec": "adevarat",
+    "t": "mcq",
+    "q": "Cât a durat până a venit un autobuz nou?",
+    "o": [
+     "treizeci de minute",
+     "trei ore",
+     "zece secunde",
+     "o zi"
+    ],
+    "a": 0,
+    "e": "Thirty minutes."
+   },
+   {
+    "id": "e10a-4",
+    "at": "final",
+    "sec": "atitudine",
+    "t": "mcq",
+    "q": "Cum alege Marco să fie?",
+    "o": [
+     "bine dispus",
+     "supărat",
+     "grăbit",
+     "singur"
+    ],
+    "a": 0,
+    "e": "Good mood."
+   },
+   {
+    "id": "e10a-5",
+    "at": "final",
+    "sec": "atitudine",
+    "t": "tf",
+    "q": "Optimismul înlocuiește ajutorul real.",
+    "a": false,
+    "e": "Nu îl înlocuiește."
+   },
+   {
+    "id": "e10a-6",
+    "at": "final",
+    "sec": "blog",
+    "t": "mcq",
+    "q": "Care e fraza unui pesimist?",
+    "o": [
+     "It's going to rain!",
+     "Let's sing!",
+     "What a great day!",
+     "I'm happy."
+    ],
+    "a": 0,
+    "e": "Pesimist."
+   },
+   {
+    "id": "e10a-7",
+    "at": "final",
+    "sec": "atitudine",
+    "t": "mcq",
+    "q": "Pentru T/F ce faci cu propoziția falsă?",
+    "o": [
+     "o corectezi",
+     "o ignori",
+     "o ștergi",
+     "o copiezi"
+    ],
+    "a": 0,
+    "e": "Corectezi."
+   }
+  ],
+  "unit": "engleza-7-u10"
+ },
  "caring-for-the-world": {
   "title": "Values: Caring for the world",
   "subject": "Limba engleză",
@@ -13054,6 +13862,208 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u8"
+ },
+ "cheering-someone-up": {
+  "title": "Functions: Cheering someone up",
+  "subject": "Limba engleză",
+  "url": "engleza-7/cheering-someone-up.html",
+  "q": [
+   {
+    "id": "e10i-m1",
+    "at": "expresii",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "„Cheer up!” înseamnă…",
+    "o": [
+     "Fii mai vesel!",
+     "Pleacă!",
+     "Taci!",
+     "Aleargă!"
+    ],
+    "a": 0,
+    "e": "Cheer up."
+   },
+   {
+    "id": "e10i-m2",
+    "at": "expresii",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "„Hang in there.” înseamnă…",
+    "o": [
+     "Rezistă.",
+     "Atârnă acolo.",
+     "Pleacă.",
+     "Dormi."
+    ],
+    "a": 0,
+    "e": "Hang in there."
+   },
+   {
+    "id": "e10i-m3",
+    "at": "expresii",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "„Don't let it get you ___.”",
+    "o": [
+     "down",
+     "up",
+     "out",
+     "in"
+    ],
+    "a": 0,
+    "e": "Down."
+   },
+   {
+    "id": "e10i-m4",
+    "at": "expresii",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "„Look on the ___ side.”",
+    "o": [
+     "bright",
+     "dark",
+     "left",
+     "small"
+    ],
+    "a": 0,
+    "e": "Bright."
+   },
+   {
+    "id": "e10i-m5",
+    "at": "dialog",
+    "sec": "dialog",
+    "t": "mcq",
+    "q": "„There is ___ at the end of the tunnel.”",
+    "o": [
+     "light",
+     "a car",
+     "a wall",
+     "the end"
+    ],
+    "a": 0,
+    "e": "Light."
+   },
+   {
+    "id": "e10i-m6",
+    "at": "dialog",
+    "sec": "dialog",
+    "t": "mcq",
+    "q": "Care e încurajare potrivită?",
+    "o": [
+     "Hang in there.",
+     "It's your fault.",
+     "You're boring.",
+     "Go away."
+    ],
+    "a": 0,
+    "e": "Hang in there."
+   },
+   {
+    "id": "e10i-1",
+    "at": "final",
+    "sec": "expresii",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "Cheer up!",
+      "Fii vesel!"
+     ],
+     [
+      "Hang in there.",
+      "Rezistă."
+     ],
+     [
+      "bright side",
+      "partea bună"
+     ],
+     [
+      "light at the end of the tunnel",
+      "speranță"
+     ]
+    ],
+    "e": "Expresii."
+   },
+   {
+    "id": "e10i-2",
+    "at": "final",
+    "sec": "expresii",
+    "t": "tf",
+    "q": "„Don't let it get you down” înseamnă „nu te lăsa doborât”.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e10i-3",
+    "at": "final",
+    "sec": "situatii",
+    "t": "mcq",
+    "q": "Prietenul a pierdut meciul. Ce spui?",
+    "o": [
+     "Cheer up! It's early in the season.",
+     "Good, you lost.",
+     "Who cares.",
+     "Never play again."
+    ],
+    "a": 0,
+    "e": "Încurajare."
+   },
+   {
+    "id": "e10i-4",
+    "at": "final",
+    "sec": "situatii",
+    "t": "mcq",
+    "q": "Prietenul se teme de examen. Ce spui?",
+    "o": [
+     "Hang in there. It'll be over soon.",
+     "You will fail.",
+     "It's impossible.",
+     "Forget it."
+    ],
+    "a": 0,
+    "e": "Încurajare."
+   },
+   {
+    "id": "e10i-5",
+    "at": "final",
+    "sec": "situatii",
+    "t": "tf",
+    "q": "Când cineva e foarte trist mult timp, ajută să te interesezi și de un adult.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e10i-6",
+    "at": "final",
+    "sec": "dialog",
+    "t": "mcq",
+    "q": "„It's not the end of the world.” înseamnă…",
+    "o": [
+     "nu e sfârșitul lumii",
+     "lumea s-a terminat",
+     "lumea e rea",
+     "lumea e mică"
+    ],
+    "a": 0,
+    "e": "Idiom."
+   },
+   {
+    "id": "e10i-7",
+    "at": "final",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "Care e corectă?",
+    "o": [
+     "Cheer up!",
+     "Cheers you up!",
+     "Cheered up!",
+     "Cheering up you!"
+    ],
+    "a": 0,
+    "e": "Cheer up."
+   }
+  ],
+  "unit": "engleza-7-u10"
  },
  "communication-history": {
   "title": "Culture: Communication through history",
@@ -14761,6 +15771,208 @@ window.BANK = {
   ],
   "unit": "engleza-7-u7"
  },
+ "feelings-about-the-future": {
+  "title": "Vocabulary: Feelings about future events",
+  "subject": "Limba engleză",
+  "url": "engleza-7/feelings-about-the-future.html",
+  "q": [
+   {
+    "id": "e10h-m1",
+    "at": "cuvinte",
+    "sec": "cuvinte",
+    "t": "mcq",
+    "q": "„Looking forward to” exprimă…",
+    "o": [
+     "optimism",
+     "pesimism",
+     "mânie",
+     "plictiseală"
+    ],
+    "a": 0,
+    "e": "Optimism."
+   },
+   {
+    "id": "e10h-m2",
+    "at": "cuvinte",
+    "sec": "cuvinte",
+    "t": "mcq",
+    "q": "„Apprehensive” înseamnă…",
+    "o": [
+     "neliniștit",
+     "vesel",
+     "obosit",
+     "mândru"
+    ],
+    "a": 0,
+    "e": "Apprehensive."
+   },
+   {
+    "id": "e10h-m3",
+    "at": "cuvinte",
+    "sec": "cuvinte",
+    "t": "mcq",
+    "q": "„A bad feeling about it” exprimă…",
+    "o": [
+     "îngrijorare",
+     "optimism",
+     "bucurie",
+     "somn"
+    ],
+    "a": 0,
+    "e": "Worry."
+   },
+   {
+    "id": "e10h-m4",
+    "at": "cuvinte",
+    "sec": "cuvinte",
+    "t": "mcq",
+    "q": "„A nightmare” înseamnă…",
+    "o": [
+     "un coșmar",
+     "un vis plăcut",
+     "o plajă",
+     "un test"
+    ],
+    "a": 0,
+    "e": "Nightmare."
+   },
+   {
+    "id": "e10h-m5",
+    "at": "situatii",
+    "sec": "situatii",
+    "t": "mcq",
+    "q": "„I haven't done any revision.” e despre…",
+    "o": [
+     "un examen",
+     "o vacanță",
+     "o petrecere",
+     "un meci"
+    ],
+    "a": 0,
+    "e": "Exam."
+   },
+   {
+    "id": "e10h-m6",
+    "at": "situatii",
+    "sec": "situatii",
+    "t": "mcq",
+    "q": "„I'm excited but a bit unsure about our chances.” e despre…",
+    "o": [
+     "un meci important",
+     "o fotografie",
+     "un film",
+     "o masă"
+    ],
+    "a": 0,
+    "e": "Match."
+   },
+   {
+    "id": "e10h-1",
+    "at": "final",
+    "sec": "cuvinte",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "looking forward to",
+      "aștept cu nerăbdare"
+     ],
+     [
+      "worried",
+      "îngrijorat"
+     ],
+     [
+      "apprehensive",
+      "neliniștit"
+     ],
+     [
+      "positive",
+      "pozitiv"
+     ]
+    ],
+    "e": "Cuvinte."
+   },
+   {
+    "id": "e10h-2",
+    "at": "final",
+    "sec": "cuvinte",
+    "t": "tf",
+    "q": "„I'm sure I'm going to fail” exprimă pesimism.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e10h-3",
+    "at": "final",
+    "sec": "tu",
+    "t": "mcq",
+    "q": "Cum spui „aștept cu nerăbdare să te văd”?",
+    "o": [
+     "I'm looking forward to seeing you.",
+     "I'm looking forward to see you.",
+     "I look forward see you.",
+     "I'm forward seeing you."
+    ],
+    "a": 0,
+    "e": "-ing."
+   },
+   {
+    "id": "e10h-4",
+    "at": "final",
+    "sec": "tu",
+    "t": "mcq",
+    "q": "O mică emoție înainte de test este…",
+    "o": [
+     "normală",
+     "periculoasă mereu",
+     "interzisă",
+     "rară"
+    ],
+    "a": 0,
+    "e": "Normală."
+   },
+   {
+    "id": "e10h-5",
+    "at": "final",
+    "sec": "situatii",
+    "t": "tf",
+    "q": "„A really good feeling about this” e optimism.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e10h-6",
+    "at": "final",
+    "sec": "cuvinte",
+    "t": "mcq",
+    "q": "„Worked up” înseamnă…",
+    "o": [
+     "agitat",
+     "liniștit",
+     "somnoros",
+     "vesel"
+    ],
+    "a": 0,
+    "e": "Worked up."
+   },
+   {
+    "id": "e10h-7",
+    "at": "final",
+    "sec": "tu",
+    "t": "mcq",
+    "q": "Dacă teama e foarte mare, ce faci?",
+    "o": [
+     "vorbești cu un adult",
+     "taci",
+     "te ascunzi",
+     "renunți"
+    ],
+    "a": 0,
+    "e": "Adult."
+   }
+  ],
+  "unit": "engleza-7-u10"
+ },
  "first-conditional": {
   "title": "Grammar: First conditional",
   "subject": "Limba engleză",
@@ -16023,6 +17235,410 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u7"
+ },
+ "future-continuous": {
+  "title": "Grammar: Future continuous",
+  "subject": "Limba engleză",
+  "url": "engleza-7/future-continuous.html",
+  "q": [
+   {
+    "id": "e10f-m1",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Structura future continuous este…",
+    "o": [
+     "will + be + -ing",
+     "will + -ing",
+     "be + will",
+     "am going"
+    ],
+    "a": 0,
+    "e": "Will be doing."
+   },
+   {
+    "id": "e10f-m2",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Când o folosim?",
+    "o": [
+     "o acțiune în desfășurare în viitor",
+     "o acțiune trecută",
+     "o regulă",
+     "un ordin"
+    ],
+    "a": 0,
+    "e": "Desfășurare."
+   },
+   {
+    "id": "e10f-m3",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„This time tomorrow I ___ on a train.”",
+    "o": [
+     "will be sitting",
+     "will sit",
+     "sat",
+     "sit"
+    ],
+    "a": 0,
+    "e": "Continuu."
+   },
+   {
+    "id": "e10f-m4",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Negativ: „She ___ be working.”",
+    "o": [
+     "won't",
+     "not will",
+     "doesn't",
+     "isn't"
+    ],
+    "a": 0,
+    "e": "Won't be."
+   },
+   {
+    "id": "e10f-m5",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„Don't call at 10. I ___.”",
+    "o": [
+     "'ll be sleeping",
+     "'ll sleep tomorrow",
+     "slept",
+     "sleeps"
+    ],
+    "a": 0,
+    "e": "Continuu."
+   },
+   {
+    "id": "e10f-m6",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„She ___ in room 3 until midday.”",
+    "o": [
+     "will be teaching",
+     "will teaches",
+     "teach",
+     "teaching"
+    ],
+    "a": 0,
+    "e": "Continuu."
+   },
+   {
+    "id": "e10f-1",
+    "at": "final",
+    "sec": "regula",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "this time tomorrow",
+      "mâine la ora asta"
+     ],
+     [
+      "a year from now",
+      "peste un an"
+     ],
+     [
+      "at 8 tonight",
+      "diseară la 8"
+     ],
+     [
+      "on 1 January",
+      "la 1 ianuarie"
+     ]
+    ],
+    "e": "Timp."
+   },
+   {
+    "id": "e10f-2",
+    "at": "final",
+    "sec": "regula",
+    "t": "tf",
+    "q": "Future continuous se potrivește cu verbul know.",
+    "a": false,
+    "e": "Verb de stare."
+   },
+   {
+    "id": "e10f-3",
+    "at": "final",
+    "sec": "dialog",
+    "t": "mcq",
+    "q": "„On Saturday afternoon we ___ football.”",
+    "o": [
+     "will be watching",
+     "will watching",
+     "watch tomorrow",
+     "are watch"
+    ],
+    "a": 0,
+    "e": "Continuu."
+   },
+   {
+    "id": "e10f-4",
+    "at": "final",
+    "sec": "dialog",
+    "t": "mcq",
+    "q": "„Lucky you!” înseamnă…",
+    "o": [
+     "Ce noroc ai!",
+     "Ce păcat!",
+     "Mulțumesc",
+     "Salut"
+    ],
+    "a": 0,
+    "e": "Lucky."
+   },
+   {
+    "id": "e10f-5",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "tf",
+    "q": "„I'll be sleeping at 10” e corect.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e10f-6",
+    "at": "final",
+    "sec": "dialog",
+    "t": "mcq",
+    "q": "Pentru o acțiune la ora 9 mâine alegi…",
+    "o": [
+     "will be doing",
+     "will do now",
+     "did",
+     "do"
+    ],
+    "a": 0,
+    "e": "Continuu."
+   },
+   {
+    "id": "e10f-7",
+    "at": "final",
+    "sec": "dialog",
+    "t": "mcq",
+    "q": "„What will you be doing an hour from now?” întreabă…",
+    "o": [
+     "ce vei face peste o oră",
+     "ce ai făcut",
+     "ce faci acum",
+     "ce ai vrut"
+    ],
+    "a": 0,
+    "e": "Viitor."
+   }
+  ],
+  "unit": "engleza-7-u10"
+ },
+ "future-forms-2": {
+  "title": "Grammar: Future forms (2)",
+  "subject": "Limba engleză",
+  "url": "engleza-7/future-forms-2.html",
+  "q": [
+   {
+    "id": "e10c-m1",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "Pentru orare folosim…",
+    "o": [
+     "prezent simplu",
+     "will",
+     "going to",
+     "prezent continuu"
+    ],
+    "a": 0,
+    "e": "Orare."
+   },
+   {
+    "id": "e10c-m2",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "Pentru predicții cu dovezi folosim…",
+    "o": [
+     "going to",
+     "will",
+     "prezent simplu",
+     "trecut"
+    ],
+    "a": 0,
+    "e": "Dovezi."
+   },
+   {
+    "id": "e10c-m3",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "„When I ___ paid, I'll buy a camera.”",
+    "o": [
+     "get",
+     "will get",
+     "got",
+     "am getting"
+    ],
+    "a": 0,
+    "e": "Prezent."
+   },
+   {
+    "id": "e10c-m4",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "Pentru aranjamente folosim…",
+    "o": [
+     "prezent continuu",
+     "will",
+     "going to",
+     "prezent simplu"
+    ],
+    "a": 0,
+    "e": "Aranjament."
+   },
+   {
+    "id": "e10c-m5",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„Careful! You ___ that glass.” (spill, dovadă)",
+    "o": [
+     "are going to spill",
+     "will spill",
+     "spill",
+     "spilled"
+    ],
+    "a": 0,
+    "e": "Going to."
+   },
+   {
+    "id": "e10c-m6",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„The film ___ in two minutes.”",
+    "o": [
+     "starts",
+     "will start now",
+     "is start",
+     "start"
+    ],
+    "a": 0,
+    "e": "Orar."
+   },
+   {
+    "id": "e10c-1",
+    "at": "final",
+    "sec": "reguli",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "orar",
+      "prezent simplu"
+     ],
+     [
+      "dovezi",
+      "going to"
+     ],
+     [
+      "părere",
+      "will"
+     ],
+     [
+      "aranjament",
+      "prezent continuu"
+     ]
+    ],
+    "e": "Reguli."
+   },
+   {
+    "id": "e10c-2",
+    "at": "final",
+    "sec": "reguli",
+    "t": "tf",
+    "q": "După as soon as se folosește will.",
+    "a": false,
+    "e": "Prezent simplu."
+   },
+   {
+    "id": "e10c-3",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„I think it ___ rain this weekend.”",
+    "o": [
+     "will",
+     "is raining",
+     "rains",
+     "is going"
+    ],
+    "a": 0,
+    "e": "Părere."
+   },
+   {
+    "id": "e10c-4",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„We ___ friends on Saturday.” (aranjament)",
+    "o": [
+     "are seeing",
+     "will saw",
+     "see always",
+     "seeing"
+    ],
+    "a": 0,
+    "e": "Aranjament."
+   },
+   {
+    "id": "e10c-5",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„We'll stop at the market before we ___ home.”",
+    "o": [
+     "go",
+     "will go",
+     "are going",
+     "went"
+    ],
+    "a": 0,
+    "e": "Before + prezent."
+   },
+   {
+    "id": "e10c-6",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Uneori sunt posibile două forme corecte.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e10c-7",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "„Today's lunch break ___ five minutes shorter.”",
+    "o": [
+     "is",
+     "will be being",
+     "are",
+     "were"
+    ],
+    "a": 0,
+    "e": "Fapt."
+   }
+  ],
+  "unit": "engleza-7-u10"
  },
  "future-forms": {
   "title": "Grammar: Future forms (1)",
@@ -20242,6 +21858,208 @@ window.BANK = {
   ],
   "unit": "engleza-7-u6"
  },
+ "new-perspective": {
+  "title": "Values: A different perspective",
+  "subject": "Limba engleză",
+  "url": "engleza-7/new-perspective.html",
+  "q": [
+   {
+    "id": "e10b-m1",
+    "at": "povesti",
+    "sec": "povesti",
+    "t": "mcq",
+    "q": "Cine a schimbat atitudinea Rinei?",
+    "o": [
+     "profesorul",
+     "prietena",
+     "mama",
+     "un vecin"
+    ],
+    "a": 0,
+    "e": "Teacher."
+   },
+   {
+    "id": "e10b-m2",
+    "at": "povesti",
+    "sec": "povesti",
+    "t": "mcq",
+    "q": "Cine l-a ajutat pe Tudor?",
+    "o": [
+     "cel mai bun prieten",
+     "profesorul",
+     "tatăl",
+     "nimeni"
+    ],
+    "a": 0,
+    "e": "Best friend."
+   },
+   {
+    "id": "e10b-m3",
+    "at": "cine",
+    "sec": "cine",
+    "t": "mcq",
+    "q": "„Make fun of” înseamnă…",
+    "o": [
+     "a-și bate joc de",
+     "a ajuta",
+     "a lăuda",
+     "a căuta"
+    ],
+    "a": 0,
+    "e": "Make fun of."
+   },
+   {
+    "id": "e10b-m4",
+    "at": "cine",
+    "sec": "cine",
+    "t": "mcq",
+    "q": "„Solution” înseamnă…",
+    "o": [
+     "soluție",
+     "problemă",
+     "poveste",
+     "lecție"
+    ],
+    "a": 0,
+    "e": "Solution."
+   },
+   {
+    "id": "e10b-m5",
+    "at": "aplicare",
+    "sec": "aplicare",
+    "t": "mcq",
+    "q": "Dacă o glumă te rănește, ce faci?",
+    "o": [
+     "spui unui adult",
+     "tot ignori mereu",
+     "te superi",
+     "nu faci nimic"
+    ],
+    "a": 0,
+    "e": "Adult."
+   },
+   {
+    "id": "e10b-m6",
+    "at": "aplicare",
+    "sec": "aplicare",
+    "t": "mcq",
+    "q": "Ce faci dacă nu există soluție?",
+    "o": [
+     "nu-ți mai faci griji",
+     "te ceri",
+     "plângi mereu",
+     "renunți la școală"
+    ],
+    "a": 0,
+    "e": "Never mind."
+   },
+   {
+    "id": "e10b-1",
+    "at": "final",
+    "sec": "povesti",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "ignore",
+      "a ignora"
+     ],
+     [
+      "solution",
+      "soluție"
+     ],
+     [
+      "worry",
+      "a se îngrijora"
+     ],
+     [
+      "perspective",
+      "punct de vedere"
+     ]
+    ],
+    "e": "Cuvinte."
+   },
+   {
+    "id": "e10b-2",
+    "at": "final",
+    "sec": "povesti",
+    "t": "tf",
+    "q": "Tudor l-a ignorat pe băiatul nepoliticos.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e10b-3",
+    "at": "final",
+    "sec": "cine",
+    "t": "mcq",
+    "q": "„So what?” spune prietenul pentru că…",
+    "o": [
+     "nu contează părerea băiatului",
+     "vrea să se certe",
+     "nu înțelege",
+     "e obosit"
+    ],
+    "a": 0,
+    "e": "So what."
+   },
+   {
+    "id": "e10b-4",
+    "at": "final",
+    "sec": "aplicare",
+    "t": "mcq",
+    "q": "Care situație cere ajutorul unui adult?",
+    "o": [
+     "cineva te sperie",
+     "o notă slabă",
+     "o minge pierdută",
+     "o ploaie"
+    ],
+    "a": 0,
+    "e": "Adult."
+   },
+   {
+    "id": "e10b-5",
+    "at": "final",
+    "sec": "aplicare",
+    "t": "tf",
+    "q": "Perspectiva se poate schimba.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e10b-6",
+    "at": "final",
+    "sec": "povesti",
+    "t": "mcq",
+    "q": "„Worried about everything” înseamnă…",
+    "o": [
+     "îngrijorat de toate",
+     "vesel",
+     "obosit",
+     "plecat"
+    ],
+    "a": 0,
+    "e": "Worried."
+   },
+   {
+    "id": "e10b-7",
+    "at": "final",
+    "sec": "cine",
+    "t": "mcq",
+    "q": "Povestea A conține sfatul…",
+    "o": [
+     "dacă există soluție, caut-o",
+     "nu mai merge la școală",
+     "mănâncă mai mult",
+     "dormi"
+    ],
+    "a": 0,
+    "e": "Solution."
+   }
+  ],
+  "unit": "engleza-7-u10"
+ },
  "news-from-the-future": {
   "title": "Recapitulare: News from the future",
   "subject": "Limba engleză",
@@ -23565,6 +25383,208 @@ window.BANK = {
   ],
   "unit": "engleza-7-u9"
  },
+ "quotations-for-worriers": {
+  "title": "Reading: Quotations for worriers",
+  "subject": "Limba engleză",
+  "url": "engleza-7/quotations-for-worriers.html",
+  "q": [
+   {
+    "id": "e10g-m1",
+    "at": "pagina",
+    "sec": "pagina",
+    "t": "mcq",
+    "q": "„Worrier” înseamnă…",
+    "o": [
+     "cineva care se îngrijorează",
+     "un războinic",
+     "un pilot",
+     "un bucătar"
+    ],
+    "a": 0,
+    "e": "Worrier."
+   },
+   {
+    "id": "e10g-m2",
+    "at": "pagina",
+    "sec": "pagina",
+    "t": "mcq",
+    "q": "Ce trimite autorul paginii?",
+    "o": [
+     "citate",
+     "bani",
+     "poze",
+     "jocuri"
+    ],
+    "a": 0,
+    "e": "Quotes."
+   },
+   {
+    "id": "e10g-m3",
+    "at": "raspunsuri",
+    "sec": "raspunsuri",
+    "t": "mcq",
+    "q": "Grija B e despre…",
+    "o": [
+     "o audiție de tobe",
+     "o vacanță",
+     "un test",
+     "o boală"
+    ],
+    "a": 0,
+    "e": "Drummer."
+   },
+   {
+    "id": "e10g-m4",
+    "at": "raspunsuri",
+    "sec": "raspunsuri",
+    "t": "mcq",
+    "q": "Grija A e despre…",
+    "o": [
+     "o vacanță în altă țară",
+     "un meci",
+     "o petrecere",
+     "un examen"
+    ],
+    "a": 0,
+    "e": "Trip."
+   },
+   {
+    "id": "e10g-m5",
+    "at": "citate",
+    "sec": "citate",
+    "t": "mcq",
+    "q": "„Quote” înseamnă…",
+    "o": [
+     "citat",
+     "întrebare",
+     "cerere",
+     "nume"
+    ],
+    "a": 0,
+    "e": "Quote."
+   },
+   {
+    "id": "e10g-m6",
+    "at": "citate",
+    "sec": "citate",
+    "t": "mcq",
+    "q": "Când citezi pe cineva, ce faci?",
+    "o": [
+     "verifici sursa",
+     "copiezi fără să te uiți",
+     "schimbi numele",
+     "nu spui nimic"
+    ],
+    "a": 0,
+    "e": "Verifici."
+   },
+   {
+    "id": "e10g-1",
+    "at": "final",
+    "sec": "pagina",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "worrier",
+      "cel îngrijorat"
+     ],
+     [
+      "audition",
+      "audiție"
+     ],
+     [
+      "regret",
+      "a regreta"
+     ],
+     [
+      "quote",
+      "citat"
+     ]
+    ],
+    "e": "Cuvinte."
+   },
+   {
+    "id": "e10g-2",
+    "at": "final",
+    "sec": "citate",
+    "t": "tf",
+    "q": "Toate citatele sunt atribuite corect.",
+    "a": false,
+    "e": "Multe sunt greșit atribuite."
+   },
+   {
+    "id": "e10g-3",
+    "at": "final",
+    "sec": "raspunsuri",
+    "t": "mcq",
+    "q": "Ce răspuns recomandă să încerci audiția?",
+    "o": [
+     "Answer 1",
+     "Answer 2",
+     "Answer 3",
+     "niciunul"
+    ],
+    "a": 0,
+    "e": "Answer 1."
+   },
+   {
+    "id": "e10g-4",
+    "at": "final",
+    "sec": "raspunsuri",
+    "t": "mcq",
+    "q": "Ce răspuns încurajează călătoria?",
+    "o": [
+     "Answer 2",
+     "Answer 1",
+     "Answer 3",
+     "niciunul"
+    ],
+    "a": 0,
+    "e": "Answer 2."
+   },
+   {
+    "id": "e10g-5",
+    "at": "final",
+    "sec": "pagina",
+    "t": "tf",
+    "q": "Autorul paginii a fost mereu optimist.",
+    "a": false,
+    "e": "A fost un worrier."
+   },
+   {
+    "id": "e10g-6",
+    "at": "final",
+    "sec": "pagina",
+    "t": "mcq",
+    "q": "„Audition” înseamnă…",
+    "o": [
+     "audiție",
+     "audit",
+     "autobuz",
+     "auz"
+    ],
+    "a": 0,
+    "e": "Audition."
+   },
+   {
+    "id": "e10g-7",
+    "at": "final",
+    "sec": "citate",
+    "t": "mcq",
+    "q": "Dacă grija e mare, ce faci?",
+    "o": [
+     "vorbești cu un adult",
+     "nu spui nimănui",
+     "ignori",
+     "renunți"
+    ],
+    "a": 0,
+    "e": "Adult."
+   }
+  ],
+  "unit": "engleza-7-u10"
+ },
  "river-article": {
   "title": "Writing: An article for the school magazine",
   "subject": "Limba engleză",
@@ -24409,6 +26429,410 @@ window.BANK = {
   ],
   "unit": "engleza-7-u4"
  },
+ "short-story": {
+  "title": "Writing: A short story",
+  "subject": "Limba engleză",
+  "url": "engleza-7/short-story.html",
+  "q": [
+   {
+    "id": "e10m-m1",
+    "at": "model",
+    "sec": "model",
+    "t": "mcq",
+    "q": "Ce s-a întâmplat cu umbrela Ioanei?",
+    "o": [
+     "s-a rupt",
+     "a fost vândută",
+     "a dispărut",
+     "era roșie"
+    ],
+    "a": 0,
+    "e": "Broke."
+   },
+   {
+    "id": "e10m-m2",
+    "at": "model",
+    "sec": "model",
+    "t": "mcq",
+    "q": "Cine a ajutat-o?",
+    "o": [
+     "o fată din altă stradă",
+     "profesorul",
+     "mama",
+     "nimeni"
+    ],
+    "a": 0,
+    "e": "Girl."
+   },
+   {
+    "id": "e10m-m3",
+    "at": "plan",
+    "sec": "plan",
+    "t": "mcq",
+    "q": "Ce ai nevoie într-o poveste?",
+    "o": [
+     "incident, soluție și schimbare",
+     "doar dialog",
+     "doar descrieri",
+     "nimic"
+    ],
+    "a": 0,
+    "e": "Plan."
+   },
+   {
+    "id": "e10m-m4",
+    "at": "plan",
+    "sec": "plan",
+    "t": "mcq",
+    "q": "Cum se termină povestea cerută?",
+    "o": [
+     "Every cloud has a silver lining.",
+     "The end.",
+     "Goodbye.",
+     "Thanks."
+    ],
+    "a": 0,
+    "e": "Final."
+   },
+   {
+    "id": "e10m-m5",
+    "at": "scrie",
+    "sec": "scrie",
+    "t": "mcq",
+    "q": "Folosești timpul…",
+    "o": [
+     "trecut",
+     "viitor",
+     "infinitiv",
+     "imperativ"
+    ],
+    "a": 0,
+    "e": "Trecut."
+   },
+   {
+    "id": "e10m-m6",
+    "at": "scrie",
+    "sec": "scrie",
+    "t": "mcq",
+    "q": "Câte cuvinte are povestea?",
+    "o": [
+     "aproximativ 120",
+     "2",
+     "5000",
+     "nu contează"
+    ],
+    "a": 0,
+    "e": "120."
+   },
+   {
+    "id": "e10m-1",
+    "at": "final",
+    "sec": "plan",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "incident",
+      "întâmplare nefericită"
+     ],
+     [
+      "solution",
+      "soluție"
+     ],
+     [
+      "unexpected",
+      "neașteptat"
+     ],
+     [
+      "unfortunate",
+      "nefericit"
+     ]
+    ],
+    "e": "Cuvinte."
+   },
+   {
+    "id": "e10m-2",
+    "at": "final",
+    "sec": "plan",
+    "t": "tf",
+    "q": "Povestea trebuie să se termine cu expresia dată.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e10m-3",
+    "at": "final",
+    "sec": "model",
+    "t": "mcq",
+    "q": "Ce au descoperit fetele?",
+    "o": [
+     "le place desenul",
+     "le place fotbalul",
+     "le place gătitul",
+     "au aceeași umbrelă"
+    ],
+    "a": 0,
+    "e": "Drawing."
+   },
+   {
+    "id": "e10m-4",
+    "at": "final",
+    "sec": "model",
+    "t": "mcq",
+    "q": "Ce au pornit fetele?",
+    "o": [
+     "un club de artă",
+     "o echipă de fotbal",
+     "un magazin",
+     "un blog"
+    ],
+    "a": 0,
+    "e": "Art club."
+   },
+   {
+    "id": "e10m-5",
+    "at": "final",
+    "sec": "scrie",
+    "t": "tf",
+    "q": "Poți pune adresa ta completă în poveste.",
+    "a": false,
+    "e": "Nu pui date personale."
+   },
+   {
+    "id": "e10m-6",
+    "at": "final",
+    "sec": "scrie",
+    "t": "mcq",
+    "q": "„Broke” e trecutul lui…",
+    "o": [
+     "break",
+     "brake",
+     "broke",
+     "breaks"
+    ],
+    "a": 0,
+    "e": "Break."
+   },
+   {
+    "id": "e10m-7",
+    "at": "final",
+    "sec": "plan",
+    "t": "mcq",
+    "q": "Care e „soluția neașteptată” din model?",
+    "o": [
+     "o fată îi oferă umbrela",
+     "umbrela se repară singură",
+     "ploaia încetează",
+     "autobuzul se întoarce"
+    ],
+    "a": 0,
+    "e": "Solution."
+   }
+  ],
+  "unit": "engleza-7-u10"
+ },
+ "silver-linings": {
+  "title": "Speaking: Silver Linings",
+  "subject": "Limba engleză",
+  "url": "engleza-7/silver-linings.html",
+  "q": [
+   {
+    "id": "e10e-m1",
+    "at": "idiom",
+    "sec": "idiom",
+    "t": "mcq",
+    "q": "„Silver lining” e…",
+    "o": [
+     "partea bună dintr-o situație proastă",
+     "un nor",
+     "un obiect",
+     "o piatră"
+    ],
+    "a": 0,
+    "e": "Idiom."
+   },
+   {
+    "id": "e10e-m2",
+    "at": "idiom",
+    "sec": "idiom",
+    "t": "mcq",
+    "q": "„On the bright side” înseamnă…",
+    "o": [
+     "din partea bună",
+     "în partea cealaltă",
+     "pe întuneric",
+     "pe stradă"
+    ],
+    "a": 0,
+    "e": "Bright side."
+   },
+   {
+    "id": "e10e-m3",
+    "at": "idiom",
+    "sec": "idiom",
+    "t": "mcq",
+    "q": "Completează: „Every cloud has a silver ___.”",
+    "o": [
+     "lining",
+     "line",
+     "light",
+     "lane"
+    ],
+    "a": 0,
+    "e": "Lining."
+   },
+   {
+    "id": "e10e-m4",
+    "at": "idiom",
+    "sec": "idiom",
+    "t": "mcq",
+    "q": "„Light at the end of the tunnel” = …",
+    "o": [
+     "speranță",
+     "un tren",
+     "o mașină",
+     "o lanternă"
+    ],
+    "a": 0,
+    "e": "Speranță."
+   },
+   {
+    "id": "e10e-m5",
+    "at": "joc",
+    "sec": "joc",
+    "t": "mcq",
+    "q": "Care e partea bună a unui test nereușit?",
+    "o": [
+     "știi ce să repeți",
+     "nu ai nimic de făcut",
+     "nu mai înveți",
+     "ești supărat"
+    ],
+    "a": 0,
+    "e": "Revise."
+   },
+   {
+    "id": "e10e-m6",
+    "at": "joc",
+    "sec": "joc",
+    "t": "mcq",
+    "q": "Ce e „situație proastă”?",
+    "o": [
+     "I failed a test.",
+     "I read three books.",
+     "Now I know what to study.",
+     "She will surprise me."
+    ],
+    "a": 0,
+    "e": "Failed."
+   },
+   {
+    "id": "e10e-1",
+    "at": "final",
+    "sec": "idiom",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "bright side",
+      "partea bună"
+     ],
+     [
+      "cloud",
+      "nor"
+     ],
+     [
+      "tunnel",
+      "tunel"
+     ],
+     [
+      "lining",
+      "căptușeală"
+     ]
+    ],
+    "e": "Cuvinte."
+   },
+   {
+    "id": "e10e-2",
+    "at": "final",
+    "sec": "idiom",
+    "t": "tf",
+    "q": "Idiomul spune că toți norii aduc ploaie.",
+    "a": false,
+    "e": "Spune că e ceva bun."
+   },
+   {
+    "id": "e10e-3",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "Cum primești un punct la joc?",
+    "o": [
+     "folosești corect will be doing",
+     "spui orice",
+     "taci",
+     "ești primul"
+    ],
+    "a": 0,
+    "e": "Will be doing."
+   },
+   {
+    "id": "e10e-4",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "Cinci puncte primește…",
+    "o": [
+     "cel mai original răspuns",
+     "cel mai rapid",
+     "cel mai lung",
+     "cel mai tăcut"
+    ],
+    "a": 0,
+    "e": "Original."
+   },
+   {
+    "id": "e10e-5",
+    "at": "final",
+    "sec": "joc",
+    "t": "tf",
+    "q": "În joc cauți partea bună.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e10e-6",
+    "at": "final",
+    "sec": "idiom",
+    "t": "mcq",
+    "q": "„Look on the bright side!” = …",
+    "o": [
+     "Privește partea bună!",
+     "Privește în jos!",
+     "Pleacă!",
+     "Taci!"
+    ],
+    "a": 0,
+    "e": "Bright side."
+   },
+   {
+    "id": "e10e-7",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "Câți jucători sunt în grup?",
+    "o": [
+     "patru",
+     "doi",
+     "zece",
+     "unul"
+    ],
+    "a": 0,
+    "e": "Four."
+   }
+  ],
+  "unit": "engleza-7-u10"
+ },
  "small-changes": {
   "title": "Reading: Small changes, big consequences",
   "subject": "Limba engleză",
@@ -25023,6 +27447,202 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u5"
+ },
+ "strange-laws": {
+  "title": "Culture: Strange laws around the world",
+  "subject": "Limba engleză",
+  "url": "engleza-7/strange-laws.html",
+  "q": [
+   {
+    "id": "e10k-m1",
+    "at": "quiz",
+    "sec": "quiz",
+    "t": "mcq",
+    "q": "„Illegal” înseamnă…",
+    "o": [
+     "ilegal",
+     "legal",
+     "vechi",
+     "nou"
+    ],
+    "a": 0,
+    "e": "Illegal."
+   },
+   {
+    "id": "e10k-m2",
+    "at": "quiz",
+    "sec": "quiz",
+    "t": "mcq",
+    "q": "Ce interzice o lege din Singapore?",
+    "o": [
+     "vânzarea gumei de mestecat",
+     "mestecatul oricărui lucru",
+     "mersul pe jos",
+     "schimbul de bani"
+    ],
+    "a": 0,
+    "e": "Selling gum."
+   },
+   {
+    "id": "e10k-m3",
+    "at": "vocabular",
+    "sec": "vocabular",
+    "t": "mcq",
+    "q": "„A crime” înseamnă…",
+    "o": [
+     "o infracțiune",
+     "o glumă",
+     "o carte",
+     "un joc"
+    ],
+    "a": 0,
+    "e": "Crime."
+   },
+   {
+    "id": "e10k-m4",
+    "at": "vocabular",
+    "sec": "vocabular",
+    "t": "mcq",
+    "q": "„Prison” înseamnă…",
+    "o": [
+     "închisoare",
+     "școală",
+     "spital",
+     "magazin"
+    ],
+    "a": 0,
+    "e": "Prison."
+   },
+   {
+    "id": "e10k-m5",
+    "at": "mituri",
+    "sec": "mituri",
+    "t": "mcq",
+    "q": "Multe „legi ciudate” de pe internet sunt…",
+    "o": [
+     "mituri sau legi vechi",
+     "mereu adevărate",
+     "în vigoare azi",
+     "scrise de poliție"
+    ],
+    "a": 0,
+    "e": "Mituri."
+   },
+   {
+    "id": "e10k-m6",
+    "at": "mituri",
+    "sec": "mituri",
+    "t": "mcq",
+    "q": "Cum afli dacă o lege există?",
+    "o": [
+     "cauți legea oficială",
+     "întrebi un prieten",
+     "te bazezi pe o listă virală",
+     "ghicești"
+    ],
+    "a": 0,
+    "e": "Sursă oficială."
+   },
+   {
+    "id": "e10k-1",
+    "at": "final",
+    "sec": "vocabular",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "illegal",
+      "ilegal"
+     ],
+     [
+      "crime",
+      "infracțiune"
+     ],
+     [
+      "prison",
+      "închisoare"
+     ],
+     [
+      "own",
+      "a deține"
+     ]
+    ],
+    "e": "Cuvinte."
+   },
+   {
+    "id": "e10k-2",
+    "at": "final",
+    "sec": "quiz",
+    "t": "tf",
+    "q": "În Singapore e interzisă vânzarea de gumă de mestecat.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e10k-3",
+    "at": "final",
+    "sec": "vocabular",
+    "t": "mcq",
+    "q": "„Upside down” înseamnă…",
+    "o": [
+     "cu susul în jos",
+     "în stânga",
+     "în față",
+     "în afară"
+    ],
+    "a": 0,
+    "e": "Upside down."
+   },
+   {
+    "id": "e10k-4",
+    "at": "final",
+    "sec": "mituri",
+    "t": "mcq",
+    "q": "„Break the law” înseamnă…",
+    "o": [
+     "a încălca legea",
+     "a face o lege",
+     "a ști legea",
+     "a citi legea"
+    ],
+    "a": 0,
+    "e": "Break the law."
+   },
+   {
+    "id": "e10k-5",
+    "at": "final",
+    "sec": "mituri",
+    "t": "tf",
+    "q": "Toate legile ciudate din liste sunt mereu în vigoare.",
+    "a": false,
+    "e": "Multe sunt mituri."
+   },
+   {
+    "id": "e10k-6",
+    "at": "final",
+    "sec": "quiz",
+    "t": "tf",
+    "q": "În Regatul Unit, anumiți pești mari pot fi ai coroanei.",
+    "a": true,
+    "e": "Royal fish."
+   },
+   {
+    "id": "e10k-7",
+    "at": "final",
+    "sec": "quiz",
+    "t": "mcq",
+    "q": "„Sturgeon” e…",
+    "o": [
+     "un pește (nisetru)",
+     "un pom",
+     "o regină",
+     "o lege"
+    ],
+    "a": 0,
+    "e": "Sturgeon."
+   }
+  ],
+  "unit": "engleza-7-u10"
  },
  "subject-verb": {
   "title": "Grammar: Subject–verb agreement",
@@ -27377,6 +29997,208 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u9"
+ },
+ "what-cheers-me-up": {
+  "title": "Self-esteem: What cheers me up",
+  "subject": "Limba engleză",
+  "url": "engleza-7/what-cheers-me-up.html",
+  "q": [
+   {
+    "id": "e10j-m1",
+    "at": "lista",
+    "sec": "lista",
+    "t": "mcq",
+    "q": "„Outdoors” înseamnă…",
+    "o": [
+     "afară",
+     "înăuntru",
+     "sus",
+     "jos"
+    ],
+    "a": 0,
+    "e": "Outdoors."
+   },
+   {
+    "id": "e10j-m2",
+    "at": "lista",
+    "sec": "lista",
+    "t": "mcq",
+    "q": "„Chatting with a friend” înseamnă…",
+    "o": [
+     "a sta de vorbă cu un prieten",
+     "a certa un prieten",
+     "a pleca",
+     "a mânca"
+    ],
+    "a": 0,
+    "e": "Chatting."
+   },
+   {
+    "id": "e10j-m3",
+    "at": "lista",
+    "sec": "lista",
+    "t": "mcq",
+    "q": "„Sleep” înseamnă…",
+    "o": [
+     "somn",
+     "joc",
+     "carte",
+     "poveste"
+    ],
+    "a": 0,
+    "e": "Sleep."
+   },
+   {
+    "id": "e10j-m4",
+    "at": "lista",
+    "sec": "lista",
+    "t": "mcq",
+    "q": "„Shopping” înseamnă…",
+    "o": [
+     "cumpărături",
+     "curățenie",
+     "teme",
+     "mers"
+    ],
+    "a": 0,
+    "e": "Shopping."
+   },
+   {
+    "id": "e10j-m5",
+    "at": "explica",
+    "sec": "explica",
+    "t": "mcq",
+    "q": "„It helps me ___ my problems.” (a uita)",
+    "o": [
+     "forget",
+     "forgetting",
+     "forgot",
+     "forgets"
+    ],
+    "a": 0,
+    "e": "Forget."
+   },
+   {
+    "id": "e10j-m6",
+    "at": "explica",
+    "sec": "explica",
+    "t": "mcq",
+    "q": "Cum te ajută mersul afară?",
+    "o": [
+     "uiți de probleme",
+     "te îmbolnăvește",
+     "te plictisește mereu",
+     "nu te ajută"
+    ],
+    "a": 0,
+    "e": "Forget."
+   },
+   {
+    "id": "e10j-1",
+    "at": "final",
+    "sec": "lista",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "outdoors",
+      "afară"
+     ],
+     [
+      "sleep",
+      "somn"
+     ],
+     [
+      "chocolate",
+      "ciocolată"
+     ],
+     [
+      "party",
+      "petrecere"
+     ]
+    ],
+    "e": "Cuvinte."
+   },
+   {
+    "id": "e10j-2",
+    "at": "final",
+    "sec": "lista",
+    "t": "tf",
+    "q": "Tuturor le prinde bine același lucru.",
+    "a": false,
+    "e": "Fiecare e altfel."
+   },
+   {
+    "id": "e10j-3",
+    "at": "final",
+    "sec": "discutie",
+    "t": "mcq",
+    "q": "Întrebarea pentru un coleg:",
+    "o": [
+     "What cheers you up?",
+     "Where is the cheer?",
+     "Why you up?",
+     "Cheer who?"
+    ],
+    "a": 0,
+    "e": "Întrebare."
+   },
+   {
+    "id": "e10j-4",
+    "at": "final",
+    "sec": "discutie",
+    "t": "mcq",
+    "q": "Un lucru sănătos care ajută:",
+    "o": [
+     "mișcare și somn",
+     "mult zahăr mereu",
+     "ecrane toată noaptea",
+     "nimic"
+    ],
+    "a": 0,
+    "e": "Sănătos."
+   },
+   {
+    "id": "e10j-5",
+    "at": "final",
+    "sec": "explica",
+    "t": "tf",
+    "q": "„I forget about problems” explică cum te ajută o activitate.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e10j-6",
+    "at": "final",
+    "sec": "explica",
+    "t": "mcq",
+    "q": "„Help me see things more clearly” înseamnă…",
+    "o": [
+     "mă ajută să văd mai clar",
+     "nu văd",
+     "mă încurcă",
+     "mă obosește"
+    ],
+    "a": 0,
+    "e": "Clearly."
+   },
+   {
+    "id": "e10j-7",
+    "at": "final",
+    "sec": "lista",
+    "t": "mcq",
+    "q": "„Talking with family” înseamnă…",
+    "o": [
+     "a vorbi cu familia",
+     "a merge singur",
+     "a face teme",
+     "a dormi"
+    ],
+    "a": 0,
+    "e": "Family."
+   }
+  ],
+  "unit": "engleza-7-u10"
  },
  "when-and-if": {
   "title": "Vocabulary: when and if",
@@ -49465,4 +52287,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

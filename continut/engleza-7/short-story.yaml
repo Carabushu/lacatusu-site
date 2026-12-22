@@ -1,0 +1,113 @@
+slug: short-story
+titlu: "Writing: A short story"
+eticheta: "Limba engleză · Unitatea 10 · Lecția 13 din 13"
+intrebare: "Cum scrii o poveste de 120 de cuvinte care se termină cu „Every cloud has a silver lining”?"
+intro: "**Writing**: *A short story*. Scrii o poveste de aproximativ 120 de cuvinte care se termină cu *Every cloud has a silver lining*. Ai nevoie de: un incident nefericit, o soluție neașteptată și cum a schimbat el viața personajului. Vezi un model scris de noi și un plan de scriere. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "A short story în engleză, clasa a VII-a: poveste de 120 de cuvinte care se termină cu Every cloud has a silver lining, plan (incident, soluție, schimbare), model și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o carte deschisă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M60 290q70-30 140 0 70-30 140 0V120q-70-30-140 0-70-30-140 0z" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M200 120v170" stroke="#b4530a" stroke-width="8"/><path d="M95 170h70M95 205h70M235 170h70M235 205h70" stroke="#f0a05a" stroke-width="8" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Ce are nevoie o poveste scurtă ca să funcționeze?"
+  variante: "a) doar un final · b) un incident, o soluție și o schimbare · c) multe personaje"
+  raspuns: |
+    **b)** Un incident, o soluție neașteptată și efectul asupra personajului.
+sectiuni:
+- id: model
+  titlu: "Modelul"
+  toc: Modelul
+  md: |
+    Modelul e **scris de noi**.
+
+    :::box The lost umbrella
+    ***Ioana was late for school and it was raining. She ran to the bus stop, but her umbrella broke in the wind. She was soaked and she missed the bus. Ioana was very unhappy. Then a girl from the next street shared her umbrella and they walked to school together. They talked all the way. They discovered that they both loved drawing. Soon they became best friends and started an art club at school. A year later, many students came to the club. Ioana smiled and thought, 'I'm glad my umbrella broke.' Every cloud has a silver lining.***
+    :::
+
+    [[lab poveste]]
+
+    [[mini]]
+- id: plan
+  titlu: "Planul poveștii"
+  toc: Planul
+  md: |
+    :::cards
+    ***An unfortunate incident*** = un incident nefericit (umbrela se rupe)
+    ***An unexpected solution*** = o soluție neașteptată (o fată îi oferă umbrela)
+    ***How it changed her life*** = cum i-a schimbat viața (devin prietene)
+    ***The last words*** = *Every cloud has a silver lining.*
+    :::
+
+    :::rezolvat Exemplu rezolvat: ordonează
+    *Povestea Ioanei: care e incidentul?*
+    - Umbrela s-a rupt în vânt și Ioana a pierdut autobuzul.
+    - Răspuns: ***Her umbrella broke and she missed the bus.***
+    :::
+
+    :::randul Rândul tău: completează
+    *The story ends with: Every cloud has a silver ___.* (căptușeală)
+    raspuns: lining
+    indiciu: *Silver lining.*
+    rezolvare: ***lining***
+    :::
+
+    [[mini]]
+- id: scrie
+  titlu: "Scrie tu"
+  toc: Scrie
+  md: |
+    Gândește un incident (*you lose your phone, you fall off your bike, it rains on your birthday*), o soluție neașteptată și cum te-a schimbat. Folosește timpul trecut și încheie cu expresia.
+
+    :::ordine Etapele poveștii
+    limba: en
+    intrebare: Pune etapele poveștii în ordine.
+    - Something unfortunate happens. | Începutul.
+    - The character feels unhappy. | Reacția.
+    - An unexpected solution appears. | Întorsătura.
+    - Life changes for the better. | Schimbarea.
+    - Every cloud has a silver lining. | Final.
+    :::
+
+    :::test
+    La test scrii o poveste de 120 de cuvinte care se termină cu *Every cloud has a silver lining*.
+    ---
+    Povestea din lecție e inventată; nu pune date personale (nume complete, adrese) în texte publice.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Poveste de **~120 de cuvinte**."
+- "**Incident → soluție neașteptată → schimbare**."
+- "Final: **Every cloud has a silver lining.**"
+- "Folosești **trecutul** (*broke, missed, became*)."
+- "Fără **date personale** în texte publice."
+greseli:
+- ["Her umbrella breaked.", "Her umbrella **broke**."]
+- ["silver line", "silver **lining**"]
+glosar:
+- ["an unfortunate incident", "un incident nefericit"]
+- ["an unexpected solution", "o soluție neașteptată"]
+- ["broke", "s-a rupt"]
+- ["missed the bus", "a pierdut autobuzul"]
+- ["shared her umbrella", "și-a împărțit umbrela"]
+- ["best friends", "cei mai buni prieteni"]
+- ["the last words", "ultimele cuvinte"]
+- ["silver lining", "căptușeală argintie"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 10. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [a-set-of-rules.html, "Lecția anterioară: Writing: A set of rules"]
+- [always-look-on-the-bright-side.html, "Lecția următoare: Recapitulare: Always look on the bright side"]
+intrebari:
+- {id: "e10m-m1", at: model, sec: model, t: mcq, q: "Ce s-a întâmplat cu umbrela Ioanei?", o: ["s-a rupt", "a fost vândută", "a dispărut", "era roșie"], a: 0, e: "Broke."}
+- {id: "e10m-m2", at: model, sec: model, t: mcq, q: "Cine a ajutat-o?", o: ["o fată din altă stradă", "profesorul", "mama", "nimeni"], a: 0, e: "Girl."}
+- {id: "e10m-m3", at: plan, sec: plan, t: mcq, q: "Ce ai nevoie într-o poveste?", o: ["incident, soluție și schimbare", "doar dialog", "doar descrieri", "nimic"], a: 0, e: "Plan."}
+- {id: "e10m-m4", at: plan, sec: plan, t: mcq, q: "Cum se termină povestea cerută?", o: ["Every cloud has a silver lining.", "The end.", "Goodbye.", "Thanks."], a: 0, e: "Final."}
+- {id: "e10m-m5", at: scrie, sec: scrie, t: mcq, q: "Folosești timpul…", o: ["trecut", "viitor", "infinitiv", "imperativ"], a: 0, e: "Trecut."}
+- {id: "e10m-m6", at: scrie, sec: scrie, t: mcq, q: "Câte cuvinte are povestea?", o: ["aproximativ 120", "2", "5000", "nu contează"], a: 0, e: "120."}
+- {id: "e10m-1", at: final, sec: plan, t: match, q: "Potrivește.", pairs: [["incident", "întâmplare nefericită"], ["solution", "soluție"], ["unexpected", "neașteptat"], ["unfortunate", "nefericit"]], e: "Cuvinte."}
+- {id: "e10m-2", at: final, sec: plan, t: tf, q: "Povestea trebuie să se termine cu expresia dată.", a: true, e: "Da."}
+- {id: "e10m-3", at: final, sec: model, t: mcq, q: "Ce au descoperit fetele?", o: ["le place desenul", "le place fotbalul", "le place gătitul", "au aceeași umbrelă"], a: 0, e: "Drawing."}
+- {id: "e10m-4", at: final, sec: model, t: mcq, q: "Ce au pornit fetele?", o: ["un club de artă", "o echipă de fotbal", "un magazin", "un blog"], a: 0, e: "Art club."}
+- {id: "e10m-5", at: final, sec: scrie, t: tf, q: "Poți pune adresa ta completă în poveste.", a: false, e: "Nu pui date personale."}
+- {id: "e10m-6", at: final, sec: scrie, t: mcq, q: "„Broke” e trecutul lui…", o: ["break", "brake", "broke", "breaks"], a: 0, e: "Break."}
+- {id: "e10m-7", at: final, sec: plan, t: mcq, q: "Care e „soluția neașteptată” din model?", o: ["o fată îi oferă umbrela", "umbrela se repară singură", "ploaia încetează", "autobuzul se întoarce"], a: 0, e: "Solution."}

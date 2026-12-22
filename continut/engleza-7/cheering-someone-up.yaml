@@ -1,0 +1,109 @@
+slug: cheering-someone-up
+titlu: "Functions: Cheering someone up"
+eticheta: "Limba engleză · Unitatea 10 · Lecția 9 din 13"
+intrebare: "Ce spui unui prieten care a pierdut un meci, ca să se simtă mai bine?"
+intro: "**Functions**: *cheering someone up*. Expresii pentru încurajare: *Cheer up! Look on the bright side. Hang in there. Don't let it get you down. There is light at the end of the tunnel.* Completezi propoziții cu cuvintele *down, cheer, light, hang, bright* și alegi răspunsul potrivit pentru patru situații. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Cheering someone up în engleză, clasa a VII-a: Cheer up!, Hang in there!, Don't let it get you down, Look on the bright side, light at the end of the tunnel, cu dialoguri."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o inimă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 320C70 230 70 110 140 90c40-12 60 14 60 40 0-26 20-52 60-40 70 20 70 140-60 230z" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M110 200h50l20-40 30 80 20-40h60" stroke="#f0a05a" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Ce spui unui prieten trist după un meci pierdut?"
+  variante: "a) „Cheer up! It's early in the season.” · b) „You're useless.” · c) nimic"
+  raspuns: |
+    **a)** Încurajarea politicoasă e potrivită: pune lucrurile în perspectivă.
+sectiuni:
+- id: expresii
+  titlu: "Expresiile"
+  toc: Expresiile
+  md: |
+    :::cards
+    ***Cheer up!*** = Fii mai vesel!
+    ***Hang in there.*** = Rezistă, nu renunța.
+    ***Don't let it get you down.*** = Nu te lăsa doborât.
+    ***Try to look on the bright side.*** = Încearcă să vezi partea bună.
+    ***There is light at the end of the tunnel.*** = Se vede lumina de la capătul tunelului.
+    :::
+
+    Exemple: *Cheer up! Things will seem better after a good night's sleep.* · *Hang in there. Your exams will be over soon.* · *Don't let it get you down. It's not the end of the world.*
+
+    [[lab incurajare]]
+
+    [[mini]]
+- id: dialog
+  titlu: "Dialoguri"
+  toc: Dialoguri
+  md: |
+    :::rezolvat Exemplu rezolvat: completează
+    *A: I lost the match. B: ___ up! It's early in the season.*
+    - Încurajezi pe cineva trist.
+    - Răspuns: ***Cheer***
+    :::
+
+    :::randul Rândul tău: completează
+    *Hang in ___. Your exams will be over soon.* (acolo)
+    raspuns: there
+    indiciu: *Hang in there.*
+    rezolvare: ***there***
+    :::
+
+    :::sortare Ce spui?
+    cutii: încurajare potrivită | nu e potrivit
+    - Cheer up! | 1 | Potrivită.
+    - Hang in there. | 1 | Potrivită.
+    - Don't let it get you down. | 1 | Potrivită.
+    - You're always so boring. | 2 | Nepoliticos.
+    - It's your fault. | 2 | Nu ajută.
+    :::
+
+    [[mini]]
+- id: situatii
+  titlu: "Pentru patru situații"
+  toc: Situații
+  md: |
+    A) un meci pierdut, B) o clasă nouă cu elevi mai mici, C) un examen la care ți-e teamă, D) o vizită la dentist: gândește câte o frază de încurajare. Ex.: *Try to look on the bright side: it's early in the season.*
+
+    :::test
+    La test completezi propoziții cu *down, cheer, light, hang, bright* și alegi răspunsul potrivit în dialog.
+    ---
+    Când cineva e foarte trist mult timp, o frază de încurajare nu ajunge: ascultă-l și, dacă e nevoie, vorbește cu un adult.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Cheer up!** = fii vesel."
+- "**Hang in there.** = rezistă."
+- "**Don't let it get you down.** = nu te lăsa doborât."
+- "**Look on the bright side.** = vezi partea bună."
+- "**Light at the end of the tunnel.** = speranță."
+greseli:
+- ["Cheer you up!", "**Cheer up!**"]
+- ["Look in the bright side.", "Look **on** the bright side."]
+glosar:
+- ["Cheer up", "Fii mai vesel!"]
+- ["Hang in there", "Rezistă."]
+- ["Don't let it get you down", "Nu te lăsa doborât."]
+- ["Look on the bright side", "Vezi partea bună."]
+- ["There is light at the end of the tunnel", "Se vede lumina."]
+- ["It's not the end of the world", "Nu e sfârșitul lumii."]
+- ["It's early in the season", "E devreme în sezon."]
+- ["Things will seem better", "Lucrurile vor părea mai bune."]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 10. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [feelings-about-the-future.html, "Lecția anterioară: Vocabulary: Feelings about future events"]
+- [what-cheers-me-up.html, "Lecția următoare: Self-esteem: What cheers me up"]
+intrebari:
+- {id: "e10i-m1", at: expresii, sec: expresii, t: mcq, q: "„Cheer up!” înseamnă…", o: ["Fii mai vesel!", "Pleacă!", "Taci!", "Aleargă!"], a: 0, e: "Cheer up."}
+- {id: "e10i-m2", at: expresii, sec: expresii, t: mcq, q: "„Hang in there.” înseamnă…", o: ["Rezistă.", "Atârnă acolo.", "Pleacă.", "Dormi."], a: 0, e: "Hang in there."}
+- {id: "e10i-m3", at: expresii, sec: expresii, t: mcq, q: "„Don't let it get you ___.”", o: ["down", "up", "out", "in"], a: 0, e: "Down."}
+- {id: "e10i-m4", at: expresii, sec: expresii, t: mcq, q: "„Look on the ___ side.”", o: ["bright", "dark", "left", "small"], a: 0, e: "Bright."}
+- {id: "e10i-m5", at: dialog, sec: dialog, t: mcq, q: "„There is ___ at the end of the tunnel.”", o: ["light", "a car", "a wall", "the end"], a: 0, e: "Light."}
+- {id: "e10i-m6", at: dialog, sec: dialog, t: mcq, q: "Care e încurajare potrivită?", o: ["Hang in there.", "It's your fault.", "You're boring.", "Go away."], a: 0, e: "Hang in there."}
+- {id: "e10i-1", at: final, sec: expresii, t: match, q: "Potrivește.", pairs: [["Cheer up!", "Fii vesel!"], ["Hang in there.", "Rezistă."], ["bright side", "partea bună"], ["light at the end of the tunnel", "speranță"]], e: "Expresii."}
+- {id: "e10i-2", at: final, sec: expresii, t: tf, q: "„Don't let it get you down” înseamnă „nu te lăsa doborât”.", a: true, e: "Da."}
+- {id: "e10i-3", at: final, sec: situatii, t: mcq, q: "Prietenul a pierdut meciul. Ce spui?", o: ["Cheer up! It's early in the season.", "Good, you lost.", "Who cares.", "Never play again."], a: 0, e: "Încurajare."}
+- {id: "e10i-4", at: final, sec: situatii, t: mcq, q: "Prietenul se teme de examen. Ce spui?", o: ["Hang in there. It'll be over soon.", "You will fail.", "It's impossible.", "Forget it."], a: 0, e: "Încurajare."}
+- {id: "e10i-5", at: final, sec: situatii, t: tf, q: "Când cineva e foarte trist mult timp, ajută să te interesezi și de un adult.", a: true, e: "Da."}
+- {id: "e10i-6", at: final, sec: dialog, t: mcq, q: "„It's not the end of the world.” înseamnă…", o: ["nu e sfârșitul lumii", "lumea s-a terminat", "lumea e rea", "lumea e mică"], a: 0, e: "Idiom."}
+- {id: "e10i-7", at: final, sec: expresii, t: mcq, q: "Care e corectă?", o: ["Cheer up!", "Cheers you up!", "Cheered up!", "Cheering up you!"], a: 0, e: "Cheer up."}

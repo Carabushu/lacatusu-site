@@ -1,0 +1,95 @@
+slug: always-look-on-the-bright-side
+titlu: "Recapitulare: Always look on the bright side"
+eticheta: "Limba engleză · Unitatea 10 · Recapitulare"
+intrebare: "Cât de bine ții minte tot ce ai învățat despre optimism și viitor?"
+intro: "**Recapitulare**: *Always look on the bright side*. Tabelul formelor de viitor (2) și al viitorului continuu, *about to / off to / on the point of*, expresii de încurajare, cuvinte despre sentimente, cum arată *Test yourself* (vocabular, gramatică, scris, vorbit) și link spre testele cu notă. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Recapitulare Unitatea 10, Always look on the bright side, engleză clasa a VII-a: future forms, future continuous, about to, cheering someone up, ce cere Test yourself."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o stea"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 50l45 95 105 12-78 70 22 103-94-54-94 54 22-103-78-70 105-12z" fill="#f0a05a" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Care e forma corectă: „When I will arrive” sau „When I arrive”?"
+  variante: "a) will arrive · b) arrive · c) am arriving"
+  raspuns: |
+    **b)** După *when* nu folosim *will* (prezent simplu).
+sectiuni:
+- id: tabel
+  titlu: "Tabelul unității"
+  toc: Tabelul
+  md: |
+    :::cards
+    ***Future forms (2)*** = prezent simplu (orar), going to (dovezi), will (părere), prezent continuu (aranjament), when + prezent.
+    ***Future continuous*** = will be + -ing (acțiune în desfășurare).
+    ***about to + verb*** = imediat; ***off to + loc*** = plec la; ***on the point of + -ing***.
+    ***Cheering up*** = Cheer up! Hang in there. Don't let it get you down.
+    ***Feelings*** = looking forward to (optimism); worried, apprehensive (îngrijorare).
+    :::
+
+    [[lab recap]]
+
+    [[mini]]
+- id: test
+  titlu: "Cum arată testul"
+  toc: Testul
+  md: |
+    *Test yourself, Units 9 & 10* are: **vocabular** (completezi cu cuvinte din listă: *about, worried, away, forward, hire, near, down, long, decorate, next, later, apprehensive*), **gramatică** (forma verbului, *so / neither do I*, găsește greșeala), **scris** (viața peste 30 de ani, 80–100 de cuvinte) și **vorbit** (vreme, aniversare, bani cash, cărți tipărite).
+
+    :::rezolvat Exemplu rezolvat: găsește greșeala
+    *This time tomorrow, I'm lying on a beach in the sun.*
+    - „Mâine la ora asta” = acțiune în desfășurare în viitor.
+    - Răspuns: ***This time tomorrow, I'll be lying on a beach.***
+    :::
+
+    :::randul Rândul tău: completează
+    *We must finish cleaning the kitchen before our parents ___.* (a ajunge; fără will)
+    raspuns: arrive
+    indiciu: După *before* prezent simplu.
+    rezolvare: ***arrive***
+    :::
+
+    [[mini]]
+- id: teste
+  titlu: "Testele cu notă"
+  toc: Teste
+  md: |
+    Acum încearcă **zece teste cu notă** (de la 1 la 10): [Teste recapitulative, unitatea 10](teste-u10.html).
+
+    [[mini]]
+pe_scurt:
+- "**Future continuous** = will be + -ing."
+- "După **when, before, until, as soon as**: prezent."
+- "**about to + verb**, **off to + loc**, **on the point of + -ing**."
+- "**Cheer up! Hang in there! Look on the bright side.**"
+- "**Looking forward to** = optimism; **worried, apprehensive** = îngrijorare."
+greseli:
+- ["When I will arrive, I'll call.", "When I **arrive**, I'll call."]
+- ["I'll be knowing", "I'll **know**"]
+glosar:
+- ["I'll be sitting", "Voi sta (în curs)."]
+- ["I'm about to start", "Sunt pe cale să încep."]
+- ["I'm off to Spain", "Plec în Spania."]
+- ["Cheer up", "Fii vesel!"]
+- ["Hang in there", "Rezistă."]
+- ["I'm looking forward to it", "Aștept cu nerăbdare."]
+- ["a bad feeling", "un sentiment rău"]
+- ["Every cloud has a silver lining", "În orice rău e ceva bun."]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 10. Exemplele și textele sunt scrise de noi."
+- "Manualul de limba engleză pentru clasa a VII-a, „Test yourself, Units 9 & 10”."
+linkuri_subsol:
+- [short-story.html, "Lecția anterioară: Writing: A short story"]
+- [teste-u10.html, "Teste recapitulative cu notă, unitatea 10"]
+intrebari:
+- {id: "e10z-m1", at: tabel, sec: tabel, t: mcq, q: "„This time tomorrow I ___ on a train.”", o: ["will be sitting", "will sit", "sat", "sit"], a: 0, e: "Continuu."}
+- {id: "e10z-m2", at: tabel, sec: tabel, t: mcq, q: "„Before they ___, we'll finish.”", o: ["arrive", "will arrive", "are going arrive", "arrived"], a: 0, e: "Prezent."}
+- {id: "e10z-m3", at: tabel, sec: tabel, t: mcq, q: "„I'm off to Spain.” înseamnă…", o: ["plec în Spania", "am fost în Spania", "nu plec", "Spania e aproape"], a: 0, e: "Off to."}
+- {id: "e10z-m4", at: tabel, sec: tabel, t: mcq, q: "Ce spui unui prieten trist?", o: ["Cheer up!", "Go away!", "It's your fault.", "So what?"], a: 0, e: "Cheer up."}
+- {id: "e10z-m5", at: test, sec: test, t: mcq, q: "„Looking forward to” exprimă…", o: ["optimism", "pesimism", "mânie", "somn"], a: 0, e: "Optimism."}
+- {id: "e10z-m6", at: test, sec: test, t: mcq, q: "„Apprehensive” înseamnă…", o: ["neliniștit", "vesel", "liniștit", "obosit"], a: 0, e: "Apprehensive."}
+- {id: "e10z-1", at: final, sec: tabel, t: match, q: "Potrivește.", pairs: [["about to", "imediat"], ["off to", "plec la"], ["hang in there", "rezistă"], ["a bad feeling", "sentiment rău"]], e: "Expresii."}
+- {id: "e10z-2", at: final, sec: tabel, t: tf, q: "Pentru dovezi folosim going to.", a: true, e: "Da."}
+- {id: "e10z-3", at: final, sec: test, t: mcq, q: "Care e corectă?", o: ["I'm about to leave.", "I'm about leave.", "I'm leaving about.", "I'm about leaving."], a: 0, e: "About to."}
+- {id: "e10z-4", at: final, sec: test, t: mcq, q: "„Every cloud has a silver ___.”", o: ["lining", "line", "light", "lane"], a: 0, e: "Lining."}
+- {id: "e10z-5", at: final, sec: tabel, t: mcq, q: "Care e un citat greșit atribuit adesea?", o: ["optimist/Churchill", "2+2=4", "Pământul e rotund", "apa fierbe"], a: 0, e: "Misatribuire."}
+- {id: "e10z-6", at: final, sec: test, t: tf, q: "„Chewing gum” e interzis în Singapore în orice formă.", a: false, e: "Doar vânzarea."}
+- {id: "e10z-7", at: final, sec: tabel, t: mcq, q: "„Illegal” înseamnă…", o: ["ilegal", "legal", "vechi", "scump"], a: 0, e: "Illegal."}
