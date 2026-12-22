@@ -1,0 +1,120 @@
+slug: blog-entry
+titlu: "Writing: A blog entry"
+eticheta: "Limba engleză · Unitatea 6 · Lecția 10 din 11"
+intrebare: "Cum scrii un articol de blog despre muzica ta preferată, în aproximativ 80 de cuvinte?"
+intro: "**Rubrica Writing**: *A blog entry*. Cum arată un blog (titlu, introducere, descriere, părere, invitație), ce timpuri folosești (*present perfect continuous* pentru ce se întâmplă de un timp, *present perfect* pentru ce ai descoperit recent), expresii pentru părere și sugestii, un model scris de noi și un plan pas cu pas. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Blog entry în engleză, clasa a VII-a: structura unui articol de blog despre o trupă, timpuri, expresii pentru părere și sugestii, model și plan de scris în 80 de cuvinte."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o pagină de blog cu titlu și rânduri"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="70" y="60" width="260" height="280" rx="14" fill="#fff" stroke="#b4530a" stroke-width="10"/><rect x="100" y="90" width="200" height="26" rx="6" fill="#b4530a"/><path d="M100 150h200M100 180h200M100 210h160M100 260h200M100 290h140" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Ce trebuie să conțină un blog entry despre o trupă?"
+  variante: "a) doar titlul · b) cine sunt, ce cântă, părerea ta și o invitație · c) doar versurile"
+  raspuns: |
+    **b)** Un blog entry are o structură clară: titlu, intro, descrierea trupei, părerea ta și invitația către cititori.
+sectiuni:
+- id: structura
+  titlu: "Structura unui blog"
+  toc: Structura
+  md: |
+    :::ordine Structura unui blog entry
+    limba: en
+    intrebare: Aranjează părțile unui blog entry în ordinea lor obișnuită.
+    - Title: Music bands I've recently discovered | Titlul spune despre ce e blogul.
+    - Greeting and introduction | Îi saluți pe cititori și spui subiectul.
+    - Description of the first band | Cine sunt, de unde sunt, ce cântă.
+    - Description of the second band | La fel pentru a doua.
+    - Your opinion | Ce crezi despre ele.
+    - Invitation to readers | Îi inviți să le asculte.
+    :::
+
+    Manualul cere să notezi: de unde sunt trupele, ce gen cântă, ce instrumente cântă, ce crezi despre ele. Acestea sunt **notele** pe care le transformi în text.
+
+    [[mini]]
+- id: model
+  titlu: "Un model"
+  toc: Model
+  md: |
+    Un model scris de noi (cca 90 de cuvinte), despre o trupă inventată:
+
+    :::box Alex's blog: A band I've recently discovered
+    *Hi! Today I want to tell you about **The Paper Boats**, a band from Cork, Ireland. They play folk and rock, and they have been playing together for six years. There are four members: they sing and play the guitar, the fiddle and the drums. They have released two albums and they have been on tour in Ireland and the UK. I think their songs are really catchy, and I can't believe I didn't find them earlier! You should definitely listen to them. Tomorrow they are playing in my town — I'm really excited!*
+    :::
+
+    Folosește: ***I think…*** (părere), ***I can't believe…*** (nu pot să cred), ***You should (definitely) check them out*** (sugestie), ***have been playing together for six years*** (durată), ***have released two albums*** (rezultat), ***Tomorrow they are playing…*** (plan apropiat).
+
+    :::rezolvat Exemplu rezolvat: găsește timpul
+    În modelul de mai sus, *They have been playing together for six years.* — ce timp e?
+    - *Have been playing* + *for six years* → durată până acum.
+    - Răspuns: ***present perfect continuous***.
+    :::
+
+    :::randul Rândul tău: sugestie
+    Completează: *You ___ definitely listen to them.* (ar trebui)
+    raspuns: should
+    indiciu: Verbul care dă un sfat.
+    rezolvare: ***should***: *You should definitely listen to them.*
+    :::
+
+    [[mini]]
+- id: plan
+  titlu: "Planul tău de scris"
+  toc: Planul
+  md: |
+    Scrie un text de **aproximativ 80 de cuvinte** despre o trupă sau un muzician. Pașii:
+
+    1. **Notează**: de unde e, ce gen cântă, ce instrumente, de cât timp cântă, ce hituri are, ce crezi tu.
+    2. Scrie **titlul** și o **introducere** scurtă (*Hi! Today I want to tell you about…*).
+    3. Descrie: *They are from…, They play…, They have been playing for…, They have released…*.
+    4. Dă **părerea ta** (*I think…*) și **invitația** (*You should check them out!*).
+    5. **Citește și verifică**: *have/has + been + -ing*, majusculele pentru nume, 70–90 de cuvinte.
+
+    :::sortare Ce timp?
+    nota: Pune fiecare propoziție în categoria corectă.
+    cutii: present perfect continuous | present perfect simple | present simple
+    - They have been playing together for six years. | 1 | Durată.
+    - They have released two albums. | 2 | Rezultat.
+    - They play folk and rock. | 3 | Fapt general.
+    - She has been writing songs since she was ten. | 1 | Durată.
+    - He has written more than fifty songs. | 2 | Număr.
+    :::
+
+    [[lab blog]]
+
+    [[mini]]
+pe_scurt:
+- "Blog entry: **titlu, introducere, descriere, părere, invitație**."
+- "Durata: **have / has been + -ing**; rezultatul: **have / has + participiu**."
+- "Părere: **I think… / I can't believe…**; sugestie: **You should check them out**."
+- "Scrie ~**80 de cuvinte**; notează mai întâi (țara, genul, instrumentele, părerea)."
+- "Verifică: **been** + -ing, majuscule la nume, ortografie."
+greseli:
+- ["They has been playing for six years.", "They **have** been playing for six years."]
+- ["I can't believe I haven't found them.", "Mai natural: I can't believe I **didn't find** them earlier."]
+glosar:
+- [blog, "blog"]
+- [entry, "articol, intrare"]
+- [band, "trupă"]
+- [genre, "gen"]
+- [catchy, "care se lipește de ureche"]
+- [check out, "a arunca o privire, a asculta"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 6, „Writing: A blog entry”. Modelul este scris de noi."
+linkuri_subsol:
+- [music-of-ireland.html, "Lecția anterioară: The music of Ireland"]
+- [my-life-in-music.html, "Lecția următoare: Recapitulare, My life in music"]
+intrebari:
+- {id: "e6j-m1", at: structura, sec: structura, t: mcq, q: "Ce vine imediat după titlu?", o: ["saluți cititorii și spui subiectul", "invitația", "părerea", "bibliografia"], a: 0, e: "Intro."}
+- {id: "e6j-m2", at: structura, sec: structura, t: tf, q: "Un blog entry conține și părerea autorului.", a: true, e: "I think…"}
+- {id: "e6j-m3", at: model, sec: model, t: mcq, q: "„They have been playing together for six years.” Timpul este…", o: ["present perfect continuous", "present simple", "past simple", "future"], a: 0, e: "have been playing."}
+- {id: "e6j-m4", at: model, sec: model, t: mcq, q: "Cum dai o sugestie cititorilor?", o: ["You should check them out.", "You are check them.", "They check you out.", "Out check them."], a: 0, e: "Should + verb."}
+- {id: "e6j-m5", at: plan, sec: plan, t: mcq, q: "Câte cuvinte are textul cerut?", o: ["aproximativ 80", "200", "10", "1000"], a: 0, e: "About 80 words."}
+- {id: "e6j-m6", at: plan, sec: plan, t: mcq, q: "Primul pas e să…", o: ["notezi informațiile", "scrii concluzia", "șterși titlul", "cânți"], a: 0, e: "Notes first."}
+- {id: "e6j-1", at: final, sec: structura, t: mcq, q: "Care e titlul potrivit?", o: ["Music bands I've recently discovered", "Dear Sir,", "The end", "Hello"], a: 0, e: "Titlu despre subiect."}
+- {id: "e6j-2", at: final, sec: structura, t: tf, q: "Invitația către cititori vine la început.", a: false, e: "Vine la sfârșit."}
+- {id: "e6j-3", at: final, sec: model, t: mcq, q: "„I can't believe I didn't find them earlier!” exprimă…", o: ["surpriză", "plictiseală", "supărare", "teamă"], a: 0, e: "Surprise."}
+- {id: "e6j-4", at: final, sec: model, t: mcq, q: "Care propoziție spune rezultatul?", o: ["They have released two albums.", "They have been playing for six years.", "They play folk.", "They are from Cork."], a: 0, e: "Rezultat: albume."}
+- {id: "e6j-5", at: final, sec: plan, t: mcq, q: "„They ___ playing together since 2018.”", o: ["have been", "has been", "are being", "been"], a: 0, e: "They → have been."}
+- {id: "e6j-6", at: final, sec: plan, t: mcq, q: "Care e o sugestie?", o: ["You should definitely listen to them.", "They listen to you.", "I listened yesterday.", "He likes them."], a: 0, e: "Should."}
+- {id: "e6j-7", at: final, sec: plan, t: match, q: "Potrivește expresia cu rolul.", pairs: [["I think…", "părere"], ["You should check them out", "sugestie"], ["They are from Cork", "informație"], ["Hi!", "salut"]], e: "Funcțiile expresiilor."}
+- {id: "e6j-8", at: final, sec: plan, t: tf, q: "Majusculele se folosesc la numele trupelor.", a: true, e: "Proper nouns."}

@@ -1,0 +1,125 @@
+slug: perfect-simple-vs-continuous
+titlu: "Grammar: Present perfect simple vs. continuous"
+eticheta: "Limba engleză · Unitatea 6 · Lecția 7 din 11"
+intrebare: "„Am scris două sute de poezii” sau „scriu poezii de la opt ani”: când folosești un timp, când pe celălalt?"
+intro: "**Present perfect simple** (*has written*) pentru **rezultat** și număr, **present perfect continuous** (*has been writing*) pentru **durata** unei acțiuni neterminate. În plus, rubrica *Look out!*: **present perfect continuous vs. present continuous**. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Present perfect simple vs. continuous în engleză, clasa a VII-a: rezultat și durată, plus present perfect continuous vs. present continuous, cu exerciții ca la test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: două coloane, una cu o bifă și una cu o săgeată"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="50" y="90" width="130" height="220" rx="14" fill="#fff" stroke="#b4530a" stroke-width="8"/><rect x="220" y="90" width="130" height="220" rx="14" fill="#fff" stroke="#b4530a" stroke-width="8"/><path d="M80 200l24 26 50-60" stroke="#b4530a" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M245 200h70M295 175l25 25-25 25" stroke="#f0a05a" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Care propoziție pune accentul pe REZULTAT?"
+  variante: "a) She has been writing poems. · b) She has written 200 poems. · c) She writes poems."
+  raspuns: |
+    **b)** *Has written 200 poems* = rezultatul (număr). *Has been writing* pune accentul pe **durata** activității.
+sectiuni:
+- id: reguli
+  titlu: "Simple vs. continuous"
+  toc: Regula
+  md: |
+    Ambele timpuri leagă trecutul de prezent. Alegerea depinde de ce vrei să arăți:
+
+    | | **Present perfect continuous** | **Present perfect simple** |
+    |---|---|---|
+    | **Accent** | acțiune **neterminată**, durata ei | **rezultatul** unei acțiuni terminate, număr |
+    | **Exemplu** | *He has been playing music for forty years.* | *He has played hundreds of concerts.* |
+    | **Întrebare** | *How long…?* | *How many…?* |
+
+    Mai multe perechi (scrise de noi): *Sarah has **written** more than 200 poems. She has **been writing** poems since she was eight.* — *Mum has **made** a hundred sandwiches. Has she **been preparing** for the party all morning?*
+
+    :::test
+    La test completezi propoziții cu forma corectă a verbului (*has written / has been writing, haven't taken / haven't been taking*). Dacă vezi un **număr** de lucruri făcute (*200 poems, 2,000 children, 400 km*), alege **present perfect simple**. Dacă vezi **for / since** + o activitate încă în desfășurare, alege **continuous**.
+    ---
+    Verbele de stare (*know, like, love, have = a avea*) nu se folosesc de obicei la forma continuă: *I have known her for years* (nu *I have been knowing*).
+    :::
+
+    [[lab simplu]]
+
+    [[mini]]
+- id: look-out
+  titlu: "Look out: present continuous"
+  toc: Look out
+  md: |
+    Atenție să nu confunzi **present perfect continuous** cu **present continuous**:
+
+    :::cards
+    ***I'm playing the piano at the moment.*** = Cânt la pian **acum** (acțiune în desfășurare).
+    ***I've been playing the piano since morning.*** = Cânt la pian **de dimineață** (durată până acum).
+    :::
+
+    Regula: ambele vorbesc despre ceva care se întâmplă acum, dar **present continuous** arată doar momentul de acum, iar **present perfect continuous** arată și **de când** / **cât timp**.
+
+    :::rezolvat Exemplu rezolvat: care timp?
+    *Silvia ___ (study) English for two years.*
+    - *For two years* = durată până acum.
+    - Prezent + durată → present perfect continuous.
+    - Răspuns: ***Silvia has been studying English for two years.***
+    :::
+
+    :::randul Rândul tău: ce timp?
+    *Ben ___ (watch) TV all day.* Scrie forma corectă la a 3-a persoană (două cuvinte, fără contractare).
+    raspuns: has been watching
+    indiciu: *All day* = durată; Ben = he → *has been* + -ing.
+    rezolvare: ***has been watching***
+    :::
+
+    [[mini]]
+- id: exercitii
+  titlu: "Exercițiile din manual"
+  toc: Exerciții
+  md: |
+    Trei tipuri de exerciții pe care le vei vedea, cu strategia fiecăruia:
+
+    1. **Completezi cu simplu sau continuu**: numără sau vezi durata?
+    2. **Alegi cuvintele corecte** (*is raining / has been raining*): caută *for / since*, rezultat vizibil (*The ground is wet*).
+    3. **Găsești greșeala**: *been* → *being*, *-ed* după *been*, *since* cu durată.
+
+    :::sortare Rezultat sau durată?
+    nota: Pune fiecare propoziție unde se potrivește.
+    cutii: Rezultat (simple) | Durată (continuous)
+    - She has written 200 poems. | 1 | 200 poems = număr.
+    - He has played hundreds of concerts. | 1 | Hundreds = număr.
+    - I've been playing since I was five. | 2 | Since = durată.
+    - We have been waiting for an hour. | 2 | For an hour = durată.
+    - Mum has made 100 sandwiches. | 1 | Rezultat.
+    - It's been raining for an hour. | 2 | Durată.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Continuous** = acțiune neterminată, **durata** ei (*how long*)."
+- "**Simple** = **rezultat**, număr (*how many*)."
+- "Verbe de stare (*know, like*) nu se folosesc la continuous."
+- "**Present continuous** = acum; **present perfect continuous** = de când / cât timp."
+- "Atenție la *been* (nu *being*) și la -ing după *been*."
+greseli:
+- ["I have been knowing her for years.", "I **have known** her for years."]
+- ["She has written poems since eight.", "She has **been writing** poems since eight."]
+- ["It's raining for an hour.", "It's **been raining** for an hour."]
+glosar:
+- [result, "rezultat"]
+- [unfinished, "neterminat"]
+- [at the moment, "chiar acum"]
+- [how long, "cât timp"]
+- [how many, "câți"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 6, „Grammar: Present perfect simple vs. present perfect continuous” și rubrica „Look out!”. Exemplele sunt rescrise."
+- "[Cambridge Dictionary: Present perfect simple and continuous](https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-continuous): diferența de accent."
+linkuri_subsol:
+- [rocks-greatest-failure.html, "Lecția anterioară: John Otway"]
+- [phrasal-verbs-out.html, "Lecția următoare: Vocabulary, Phrasal verbs with out"]
+intrebari:
+- {id: "e6g-m1", at: reguli, sec: reguli, t: mcq, q: "„She has written 200 poems.” pune accent pe…", o: ["rezultat", "durată", "viitor", "obicei"], a: 0, e: "Număr de poezii."}
+- {id: "e6g-m2", at: reguli, sec: reguli, t: mcq, q: "Cu „How long…?” folosim de obicei…", o: ["present perfect continuous", "past simple", "future", "present simple"], a: 0, e: "Durată."}
+- {id: "e6g-m3", at: reguli, sec: reguli, t: tf, q: "„I have been knowing him for years” este corectă.", a: false, e: "Know nu se folosește la continuous."}
+- {id: "e6g-m4", at: look-out, sec: look-out, t: mcq, q: "„I'm playing the piano at the moment.” Timpul este…", o: ["present continuous", "present perfect continuous", "past simple", "present simple"], a: 0, e: "Acum."}
+- {id: "e6g-m5", at: look-out, sec: look-out, t: mcq, q: "Alege forma: „Michael ___ music for two years.” (studiază)", o: ["has been studying", "studies", "is studying", "study"], a: 0, e: "For two years."}
+- {id: "e6g-m6", at: exercitii, sec: exercitii, t: mcq, q: "Dacă vezi „2,000 children”, alegi…", o: ["present perfect simple", "present perfect continuous", "present simple", "future"], a: 0, e: "Număr = simple."}
+- {id: "e6g-1", at: final, sec: reguli, t: mcq, q: "„Mr Bosworth ___ more than 2,000 children.”", o: ["has taught", "has been teaching", "teaches", "taught been"], a: 0, e: "Rezultat/număr."}
+- {id: "e6g-2", at: final, sec: reguli, t: mcq, q: "„He ___ since he was 22.” (a predat)", o: ["has been teaching", "has taught", "is teaching", "taught"], a: 0, e: "Since + durată."}
+- {id: "e6g-3", at: final, sec: reguli, t: mcq, q: "„We need an umbrella. It ___.”", o: ["'s raining", "'s been rain", "rains been", "rained"], a: 0, e: "Acum: it's raining."}
+- {id: "e6g-4", at: final, sec: look-out, t: mcq, q: "„The ground is wet. It ___ for an hour.”", o: ["'s been raining", "'s raining", "rains", "is rained"], a: 0, e: "For an hour."}
+- {id: "e6g-5", at: final, sec: look-out, t: mcq, q: "„I can't talk now. I ___ a film.”", o: ["'m watching", "'ve been watch", "watch", "have been watched"], a: 0, e: "Acum."}
+- {id: "e6g-6", at: final, sec: look-out, t: tf, q: "„Michael is at university. He's studying music.” este despre ceva care se întâmplă acum, fără a spune de când.", a: true, e: "Present continuous."}
+- {id: "e6g-7", at: final, sec: exercitii, t: mcq, q: "Cum alegi între simple și continuous la „How many…?”", o: ["simple", "continuous", "nici unul", "future"], a: 0, e: "How many → rezultat."}
+- {id: "e6g-8", at: final, sec: exercitii, t: mcq, q: "Găsește greșeala: „They've been studied for the test.”", o: ["studied → studying", "for → since", "the → a", "been → was"], a: 0, e: "been + studying."}

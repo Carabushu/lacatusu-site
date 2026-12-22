@@ -1,0 +1,130 @@
+slug: music-of-ireland
+titlu: "Culture: The music of Ireland"
+eticheta: "Limba engleză · Unitatea 6 · Lecția 9 din 11"
+intrebare: "De ce are harpa un loc pe monedele irlandeze de euro?"
+intro: "**Rubrica Culture**: muzica Irlandei. Tradiția orală, bardii, harpa ca simbol național, instrumentele de la un *céilí* (*fiddle, bodhrán, Uilleann pipes, tin whistle*), cu textul rescris de noi, vocabularul din manual și o comparație cu instrumentele din România. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "The music of Ireland în engleză, clasa a VII-a: harpa, bardii, tradiția orală, céilí, fiddle, bodhrán, Uilleann pipes, tin whistle, cu vocabular și comparație cu România."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o harpă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M110 330V100Q110 60 170 60q50 0 60 40l-30 230" fill="none" stroke="#b4530a" stroke-width="14" stroke-linejoin="round"/><path d="M170 80v200M190 100v200M210 120v190M230 140v190" stroke="#f0a05a" stroke-width="6"/><path d="M110 330h130" stroke="#b4530a" stroke-width="14"/></svg>
+ghiceste:
+  intrebare: "Ce instrument apare pe monedele irlandeze de euro?"
+  variante: "a) vioara · b) harpa · c) cimpoiul"
+  raspuns: |
+    **b)** Pe monedele irlandeze de euro apare harpa celtică. E și simbol național al Irlandei.
+sectiuni:
+- id: traditie
+  titlu: "Tradiția orală și harpa"
+  toc: Tradiția
+  md: |
+    Textul de mai jos e scris de noi, cu aceleași idei ca în manual.
+
+    *Irish music is famous all over the world. In the past, people in Ireland did not write down their songs and stories. They learned them **by heart** and told them to each other, often by the fire in the evening. Singers and poets called **bards** performed songs and stories this way. This **oral tradition** is still alive today. The **harp** is the oldest traditional Irish instrument and a national symbol: it is on the Irish euro coins and on the country's coat of arms. It has a beautiful, **delicate** sound and is played vertically.*
+
+    :::cards
+    ***oral tradition*** = tradiție orală
+    ***bard*** = bard, cântăreț-poet
+    ***by heart*** = pe de rost
+    ***survive*** = a supraviețui, a rămâne
+    ***harp*** = harpă
+    ***delicate*** = delicat, fin
+    ***royal court*** = curte regală
+    :::
+
+    :::test
+    Manualul spune că celții au ajuns în Irlanda „în jurul anului 500 AD” și că tradiția are aproape 2000 de ani. La test scrii ce spune manualul.
+    ---
+    Istoricii datează răspândirea limbilor și culturii celtice în Irlanda mult mai devreme, în ultimele secole **înainte de Hristos** (în jur de 500 BC sau chiar mai devreme); cum a ajuns, prin migrație sau prin influență, e încă dezbătut. Deci „500 AD” din manual e probabil o greșeală pentru „500 BC”.
+    :::
+
+    [[lab irlanda]]
+
+    [[mini]]
+- id: instrumente
+  titlu: "Instrumentele de la un céilí"
+  toc: Instrumente
+  md: |
+    Un **céilí** (se pronunță „kaylee”) e o seară de dansuri populare unde auzi instrumente tradiționale:
+
+    | Instrument | Ce e |
+    |---|---|
+    | ***the fiddle*** | instrument cu patru corzi și arcuș, asemănător viorii clasice; diferă stilul de cântat |
+    | ***the bodhrán*** („bow-rawn”) | tobă mare, cu cadru, ținută vertical, lovită cu un băț mic, *tipper* |
+    | ***the Uilleann pipes*** | cimpoiul național al Irlandei; aerul vine dintr-un burduf, ținut sub braț |
+    | ***the tin whistle*** | un fluier simplu din metal, cu șase găuri |
+
+    **Uilleann** înseamnă „cot” în irlandeză: cimpoiul se umflă cu un burduf apăsat cu cotul, nu cu gura. Categorii: *string instruments* (fiddle), *percussion* (bodhrán), *wind* (tin whistle, pipes).
+
+    :::rezolvat Exemplu rezolvat: ce instrument?
+    *A simple metal wind instrument with six holes.*
+    - *Wind* = suflat; *metal*; *six holes*.
+    - Răspuns: ***the tin whistle***.
+    :::
+
+    :::randul Rândul tău: categoria
+    Ce fel de instrument e *the bodhrán*? Scrie un cuvânt: string, wind sau percussion.
+    raspuns: percussion
+    indiciu: Se lovește cu un băț (*tipper*).
+    rezolvare: ***percussion***.
+    :::
+
+    [[mini]]
+- id: romania
+  titlu: "Instrumente din România"
+  toc: România
+  md: |
+    Manualul întreabă ce instrumente tradiționale românești cunoști. Câteva (scrise în română, cu categoria lor):
+
+    :::cards
+    **fluierul** = *wind* (instrument de suflat)
+    **naiul** = *wind* (fluiere de diferite lungimi legate la un loc)
+    **cimpoiul** = *wind* (ca Uilleann pipes, cu burduf)
+    **cobza** = *string* (cu corzi)
+    **țambalul** = *string* (cu corzi lovite cu ciocănele)
+    :::
+
+    :::ro Comparație
+    Și în România, ca în Irlanda, multe cântece populare s-au transmis oral. Poți spune în engleză: *In Romania we have traditional instruments such as the pan flute and the bagpipes.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Oral tradition**: cântecele și poveștile se învățau **pe de rost**, de către **bards**."
+- "**Harpa** = cel mai vechi instrument tradițional irlandez și simbol național (monede euro, stemă)."
+- "**Céilí** = seară de dansuri populare irlandeze."
+- "**Fiddle** (corzi), **bodhrán** (percuție), **tin whistle** (suflat), **Uilleann pipes** (cimpoi)."
+- "Manualul spune „500 AD”; istoricii spun că celții/limbile celtice sunt în Irlanda din secolele **BC**."
+greseli:
+- ["Uilleann pipes are blown with the mouth.", "Uilleann pipes use a **small pair of bellows** under the arm."]
+- ["The harp is played horizontally.", "The harp is played **vertically**."]
+glosar:
+- [oral tradition, "tradiție orală"]
+- [bard, "bard"]
+- [by heart, "pe de rost"]
+- [harp, "harpă"]
+- [fiddle, "vioară populară"]
+- [bodhrán, "tobă irlandeză"]
+- [tin whistle, "fluier de metal"]
+- [céilí, "seară de dans popular"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 6, „Culture: The music of Ireland”. Textul este scris de noi."
+- "[ECB: Irish euro coins](https://www.ecb.europa.eu/euro/coins/html/ie.en.html): harpa celtică pe monedele irlandeze."
+- "[Wikipedia: Insular Celts](https://en.wikipedia.org/wiki/Insular_Celts): limbi celtice în Irlanda din ultimele secole BC."
+linkuri_subsol:
+- [phrasal-verbs-out.html, "Lecția anterioară: Phrasal verbs with out"]
+- [blog-entry.html, "Lecția următoare: Writing, A blog entry"]
+intrebari:
+- {id: "e6i-m1", at: traditie, sec: traditie, t: mcq, q: "„Bard” este…", o: ["cântăreț-poet", "o tobă", "un instrument", "o monedă"], a: 0, e: "Bard = cântăreț-poet."}
+- {id: "e6i-m2", at: traditie, sec: traditie, t: mcq, q: "„By heart” înseamnă…", o: ["pe de rost", "cu mult drag", "repede", "tare"], a: 0, e: "Pe de rost."}
+- {id: "e6i-m3", at: traditie, sec: traditie, t: tf, q: "Harpa apare pe monedele irlandeze de euro.", a: true, e: "ECB."}
+- {id: "e6i-m4", at: instrumente, sec: instrumente, t: mcq, q: "Care instrument e din metal, cu șase găuri?", o: ["the tin whistle", "the fiddle", "the bodhrán", "the harp"], a: 0, e: "Tin whistle."}
+- {id: "e6i-m5", at: instrumente, sec: instrumente, t: mcq, q: "Bodhrán-ul este…", o: ["o tobă", "o vioară", "un cimpoi", "o chitară"], a: 0, e: "Frame drum."}
+- {id: "e6i-m6", at: romania, sec: romania, t: mcq, q: "Care instrument românesc e de suflat?", o: ["fluierul", "cobza", "țambalul", "harpa"], a: 0, e: "Fluier = wind."}
+- {id: "e6i-1", at: final, sec: traditie, t: match, q: "Potrivește termenul cu sensul.", pairs: [["oral tradition", "tradiție orală"], ["bard", "cântăreț-poet"], ["harp", "harpă"], ["by heart", "pe de rost"]], e: "Termeni din lecție."}
+- {id: "e6i-2", at: final, sec: traditie, t: mcq, q: "Cum se cântă la harpă?", o: ["vertical", "orizontal", "doar în picioare", "întors"], a: 0, e: "Played vertically."}
+- {id: "e6i-3", at: final, sec: traditie, t: mcq, q: "Manualul spune că celții au ajuns în Irlanda în…", o: ["500 AD", "500 BC", "1500", "2000"], a: 0, e: "La test: 500 AD (manual)."}
+- {id: "e6i-4", at: final, sec: instrumente, t: tf, q: "Uilleann pipes se umflă cu gura.", a: false, e: "Se umflă cu un burduf, ținut sub braț."}
+- {id: "e6i-5", at: final, sec: instrumente, t: mcq, q: "Un „céilí” este…", o: ["o seară de dansuri populare", "o tobă", "o monedă", "un cântec"], a: 0, e: "Folk-dance get-together."}
+- {id: "e6i-6", at: final, sec: instrumente, t: mcq, q: "Fiddle-ul diferă de vioara clasică prin…", o: ["stilul de cântat", "numărul de corzi", "material", "mărime"], a: 0, e: "Playing style."}
+- {id: "e6i-7", at: final, sec: romania, t: mcq, q: "Categoria „percussion” include…", o: ["bodhrán", "fiddle", "tin whistle", "harp"], a: 0, e: "Percussion = tobe."}
+- {id: "e6i-8", at: final, sec: romania, t: tf, q: "Naiul e un instrument de suflat.", a: true, e: "Wind instrument."}
