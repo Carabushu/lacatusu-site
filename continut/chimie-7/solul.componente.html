@@ -1,0 +1,51 @@
+<div class="lab" id="lab-sol">
+<h3>Laborator: ce e în sol?</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="sol-grid" role="group" aria-label="Componentele solului"></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Procentele din schema manualului sunt orientative: solul diferă de la loc la loc.</p>
+</div>
+<style>
+#lab-sol .sol-grid{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+#lab-sol .sol-grid button{min-height:48px;min-width:48px;padding:6px 12px;font-size:1rem;border-radius:12px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;text-align:center}
+#lab-sol .sol-grid button[aria-pressed="true"]{border-color:var(--acc,#0b4f8a);background:rgba(11,79,138,.12);font-weight:700}
+#lab-sol .sol-grid .em{display:block;font-size:1.5rem;line-height:1.2}
+#lab-sol .sol-opt{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+#lab-sol .sol-opt button{min-height:44px;padding:6px 12px;border-radius:10px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;font-size:1rem}
+#lab-sol .out{margin-top:8px}
+</style>
+<script>
+{
+const lab = document.getElementById('lab-sol'), grid = lab.querySelector('.sol-grid'), out = lab.querySelector('.out');
+const IT = [["🪨", "Substanțe minerale (≈ 45%)", "Anorganice: calcar, cuarț, caolin, feldspați, sare gemă, gips. Sunt solide."], ["🍂", "Humus (≈ 5%)", "Substanțe organice din resturi vegetale și animale descompuse. <b>Componenta cea mai valoroasă</b> a solului."], ["💧", "Apă și soluții (≈ 25%)", "Apă cu săruri, substanțe organice și gaze dizolvate; transportă substanțele."], ["💨", "Aer și dioxid de carbon (≈ 25%)", "Dau oxigen rădăcinilor plantelor și microorganismelor; aici se elimină dioxidul de carbon."], ["🌍", "Interacțiuni", "Solul rezultă din interacțiunea litosferei, hidrosferei, atmosferei și biosferei."]];
+const Q = [["Solul este un amestec:", ["omogen", "eterogen", "pur", "gazos"], 1, "Compoziția diferă de la un loc la altul."], ["Componenta cea mai valoroasă a solului este:", ["calcarul", "humusul", "nisipul", "aerul"], 1, "Humusul, din resturi organice."], ["Humusul este o substanță:", ["anorganică", "organică", "pură", "rară"], 1, "Provine din resturi vegetale și animale."], ["Calcarul și cuarțul fac parte din:", ["humus", "substanțele minerale", "gazele", "apă"], 1, "Substanțe minerale (anorganice)."], ["Lichidul din sol conține:", ["apă cu săruri dizolvate", "numai apă pură", "ulei", "aer"], 0, "Soluții cu săruri, substanțe organice și gaze."], ["Solul influențat de poluare:", ["rămâne neschimbat", "își poate deteriora calitățile", "devine mai pur", "își schimbă starea"], 1, "De aceea oamenii caută soluții de protejare."]];
+let joc = false;
+function esc(s){return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function explora(sel) {
+  grid.innerHTML = IT.map((x, i) => `<button data-i="${i}" aria-pressed="${i === sel}"><span class="em" aria-hidden="true">${x[0]}</span>${esc(x[1])}</button>`).join('');
+  grid.querySelectorAll('[data-i]').forEach(b => b.addEventListener('click', () => { const i = +b.dataset.i; explora(i); out.innerHTML = `<b>${esc(IT[i][1])}.</b> ${IT[i][2]}`; grid.querySelector(`[data-i="${i}"]`).focus(); }));
+  if (sel < 0) out.innerHTML = 'Atinge o componentă a solului și află ce rol are.';
+}
+let ord = [], k = 0, ok = 0, prima = true;
+function intreaba() {
+  grid.innerHTML = '';
+  if (k >= ord.length) { out.innerHTML = `<b>Gata: ${ok} din ${ord.length} din prima încercare.</b> Apasă din nou „Provocare” pentru altă ordine.`; return; }
+  const q = Q[ord[k]];
+  out.innerHTML = `<b>${k + 1} din ${ord.length}:</b> ${q[0]}<div class="sol-opt">${q[1].map((o, i) => `<button data-a="${i}">${esc(o)}</button>`).join('')}</div><div class="fb" style="margin-top:8px"></div>`;
+  out.querySelectorAll('[data-a]').forEach(b => b.addEventListener('click', () => {
+    const fb = out.querySelector('.fb');
+    if (+b.dataset.a === q[2]) {
+      if (prima) ok++; prima = true; out.querySelectorAll('[data-a]').forEach(x => x.disabled = true);
+      fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q[3]} <button class="nxt" style="min-height:44px;margin-left:6px">${k + 1 < ord.length ? 'Următoarea ▸' : 'Vezi scorul ▸'}</button>`;
+      fb.querySelector('.nxt').addEventListener('click', () => { k++; intreaba(); }); fb.querySelector('.nxt').focus();
+    } else { prima = false; b.disabled = true; fb.innerHTML = '<span style="color:var(--bad)">✘ Nu încă.</span> Încearcă altă variantă.'; }
+  }));
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  joc = b.dataset.m === 'joc';
+  if (joc) { ord = Q.map((x, i) => i).sort(() => Math.random() - .5).slice(0, 6); k = 0; ok = 0; prima = true; intreaba(); } else explora(-1);
+}));
+explora(-1);
+}
+</script>

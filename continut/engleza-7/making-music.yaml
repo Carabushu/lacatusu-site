@@ -1,0 +1,132 @@
+slug: making-music
+titlu: "Vocabulary: Making music"
+eticheta: "Limba engleză · Unitatea 6 · Lecția 3 din 11"
+intrebare: "Care sunt pașii de la cântecul din dormitor până la turneu?"
+intro: "**Vocabularul muzicii**: *write songs, start a band, play local gigs, enter a talent show, win a competition, record a single, release a single, download songs, go into the charts, go on tour*. O povestire a unei trupe inventate, laboratorul cu cartonașe, jocul „pune în ordine” și exerciții cu *word + preposition*. Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 30 de minute
+descriere: "Vocabular în engleză pentru clasa a VII-a: write songs, start a band, enter a talent show, record and release a single, go on tour, with exerciții și joc de ordonare."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un disc și o chitară"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="150" cy="200" r="100" fill="#222"/><circle cx="150" cy="200" r="30" fill="#b4530a"/><circle cx="150" cy="200" r="6" fill="#fff"/><path d="M250 290l70-120" stroke="#b4530a" stroke-width="16" stroke-linecap="round"/><ellipse cx="248" cy="290" rx="38" ry="30" fill="#f0a05a" stroke="#b4530a" stroke-width="8"/></svg>
+ghiceste:
+  intrebare: "Ce faci prima oară ca să începi o carieră în muzică?"
+  variante: "a) scrii cântece și pui împreună o trupă · b) mergi direct în turneu · c) îți lansezi albumul"
+  raspuns: |
+    **a)** Povestea unei trupe începe cu cântecele și cu o *band*; apoi vin concertele locale, concursul, înregistrarea și turneul.
+sectiuni:
+- id: povestea
+  titlu: "Povestea unei trupe"
+  toc: Povestea
+  md: |
+    Citește povestea unei trupe inventate, **Blue Orchard**. Cuvintele importante sunt îngroșate.
+
+    *Mia **writes songs** in her bedroom. One day she decides to **start a band**, so she puts an advert in the school magazine. She soon finds two band mates. They practise hard and begin to **play local gigs**. A few months ago they decided to **enter a talent show**. They **won** the competition, and the prize was a day in a recording studio. They used it to **record a single** called *Paper Boat*. They **released** the single on their website two weeks ago and lots of people have been **downloading** it. It is already **in the charts**. Radio stations have been playing it, too. Next month they are **going on tour** all over the country.*
+
+    :::cards
+    **write songs** = a scrie cântece
+    **start a band** = a pune bazele unei trupe
+    **play local gigs** = a cânta în concerte locale
+    **enter a talent show** = a intra într-un concurs de talente
+    **win the competition** = a câștiga concursul
+    **record a single** = a înregistra un single
+    **release a single** = a lansa un single
+    **download songs** = a descărca cântece
+    **in the charts** = în topuri
+    **go on tour** = a pleca în turneu
+    :::
+
+    [[lab muzica]]
+
+    [[mini]]
+- id: ordine
+  titlu: "Pune în ordine"
+  toc: Ordinea
+  md: |
+    :::ordine Drumul trupei Blue Orchard
+    limba: en
+    intrebare: Aranjează etapele în ordinea în care se petrec în povestea trupei.
+    - Mia writes songs in her bedroom. | Totul pornește de la cântece.
+    - She starts a band with two friends. | Fără trupă nu poți cânta împreună.
+    - The band plays local gigs. | Concerte mici, în oraș.
+    - They enter a talent show and win it. | Premiul: o zi în studio.
+    - They record a single. | Folosesc ziua de studio.
+    - They release the single online. | Piesa ajunge la public.
+    - The single goes into the charts. | Mulți oameni o descarcă.
+    - The band goes on tour. | Marele final.
+    :::
+
+    :::rezolvat Exemplu rezolvat: ce verb lipsește?
+    *They ___ the single on their website two weeks ago.* (a lansat)
+    - *Two weeks ago* = trecut simplu.
+    - Verbul *release* → trecut regulat: *released*.
+    - Răspuns: ***They released the single on their website two weeks ago.***
+    :::
+
+    :::randul Rândul tău: ce verb lipsește?
+    *If you write good songs, you can ___ a talent show.* (a intra)
+    raspuns: enter
+    indiciu: Verbul de la „a intra într-un concurs”.
+    rezolvare: ***enter***: *…you can enter a talent show.*
+    :::
+
+    [[mini]]
+- id: intrebari
+  titlu: "Întrebări despre trupa ta preferată"
+  toc: Speaking
+  md: |
+    Manualul cere să vorbești în perechi despre trupa preferată. Folosește verbele din lecție:
+
+    :::cards
+    ***Who writes the songs?*** = Cine scrie cântecele?
+    ***Have you downloaded any of their songs?*** = Ai descărcat vreun cântec de-al lor?
+    ***Have they released a new single?*** = Au lansat un single nou?
+    ***Are they going on tour?*** = Pleacă în turneu?
+    :::
+
+    :::test
+    La test ți se dă un text lacunar cu lista de verbe și trebuie să alegi verbul și forma potrivită: *release / released, enter / entered, record / recorded*. Verifică **timpul** (trecut: *released*; după *to*: forma de bază, *to enter*; după *are*: -ing, *are going*).
+    ---
+    În engleză se spune *go on tour* (fără *the*) și *in the charts* (cu *the*, la plural).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**write songs, start a band, play local gigs** = începutul drumului."
+- "**enter a talent show, win the competition** = concursul."
+- "**record a single** = îl înregistrezi; **release a single** = îl lansezi."
+- "**download songs** = le descarci; **be in the charts** = ești în topuri."
+- "**go on tour** = pleci în turneu."
+greseli:
+- ["They enter the competition yesterday.", "They **entered** the competition yesterday."]
+- ["They have recorded it two weeks ago.", "They **recorded** it two weeks ago."]
+- ["They go to tour.", "They **go on tour**."]
+glosar:
+- [write songs, "a scrie cântece"]
+- [band, "trupă"]
+- [gig, "concert"]
+- [talent show, "concurs de talente"]
+- [record, "a înregistra"]
+- [release, "a lansa"]
+- [single, "single, piesă lansată"]
+- [download, "a descărca"]
+- [charts, "topuri"]
+- [tour, "turneu"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 6, „Vocabulary: Making music”. Povestea trupei Blue Orchard este scrisă de noi."
+linkuri_subsol:
+- [perfect-continuous.html, "Lecția anterioară: Present perfect continuous"]
+- [following-dreams.html, "Lecția următoare: Values, Following your dreams"]
+intrebari:
+- {id: "e6c-m1", at: povestea, sec: povestea, t: mcq, q: "„Release a single” înseamnă…", o: ["a lansa un single", "a înregistra un single", "a descărca un single", "a șterge un single"], a: 0, e: "Release = a lansa."}
+- {id: "e6c-m2", at: povestea, sec: povestea, t: mcq, q: "Ce înseamnă „gig”?", o: ["concert", "cântec", "chitară", "album"], a: 0, e: "Gig = concert."}
+- {id: "e6c-m3", at: povestea, sec: povestea, t: mcq, q: "Prima etapă din povestea trupei:", o: ["writes songs", "goes on tour", "wins a competition", "releases a single"], a: 0, e: "Pornește de la cântece."}
+- {id: "e6c-m4", at: ordine, sec: ordine, t: tf, q: "„Record” și „release” înseamnă același lucru.", a: false, e: "Record = înregistrezi; release = lansezi."}
+- {id: "e6c-m5", at: ordine, sec: ordine, t: mcq, q: "„They ___ the competition and won a day in a studio.”", o: ["entered", "enters", "entering", "to enter"], a: 0, e: "Trecut: entered."}
+- {id: "e6c-m6", at: intrebari, sec: intrebari, t: mcq, q: "Cum întrebi cine scrie cântecele?", o: ["Who writes the songs?", "Who the songs writes?", "What writes the songs?", "Who write the songs?"], a: 0, e: "Who writes the songs?"}
+- {id: "e6c-1", at: final, sec: povestea, t: match, q: "Potrivește verbul cu sensul.", pairs: [["write songs", "a scrie cântece"], ["go on tour", "a pleca în turneu"], ["download", "a descărca"], ["record", "a înregistra"]], e: "Verbe din vocabular."}
+- {id: "e6c-2", at: final, sec: povestea, t: mcq, q: "„She puts an advert in the paper to ___ a band.”", o: ["start", "release", "win", "download"], a: 0, e: "Start a band."}
+- {id: "e6c-3", at: final, sec: povestea, t: mcq, q: "„Next month they are ___ on tour.”", o: ["going", "go", "gone", "goes"], a: 0, e: "Are going."}
+- {id: "e6c-4", at: final, sec: ordine, t: mcq, q: "Ce faci după ce ai înregistrat un single?", o: ["îl lansezi (release)", "îl înregistrezi din nou", "pleci în turneu imediat fără el", "îl uiți"], a: 0, e: "Record, apoi release."}
+- {id: "e6c-5", at: final, sec: ordine, t: tf, q: "„The single is already in the charts” înseamnă că piesa e deja în topuri.", a: true, e: "Charts = topuri."}
+- {id: "e6c-6", at: final, sec: ordine, t: mcq, q: "Care e prima etapă într-o carieră de trupă?", o: ["write songs", "go on tour", "win a competition", "be in the charts"], a: 0, e: "Începi cu cântecele."}
+- {id: "e6c-7", at: final, sec: intrebari, t: mcq, q: "„Have you ___ any of their songs?”", o: ["downloaded", "download", "downloading", "downloads"], a: 0, e: "Present perfect: downloaded."}
+- {id: "e6c-8", at: final, sec: intrebari, t: mcq, q: "„Radio stations have been ___ it loads.”", o: ["playing", "play", "played", "plays"], a: 0, e: "Present perfect continuous."}

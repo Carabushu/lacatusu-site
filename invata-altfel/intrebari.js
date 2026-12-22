@@ -6420,6 +6420,687 @@ window.BANK = {
   ],
   "unit": "biologie-7-u3"
  },
+ "aerul-apa-solul": {
+  "title": "Recapitulare: Aerul. Apa. Solul",
+  "subject": "Chimie",
+  "url": "chimie-7/aerul-apa-solul.html",
+  "q": [
+   {
+    "id": "u2z-m1",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Aerul este un amestec:",
+    "o": [
+     "omogen",
+     "eterogen",
+     "pur",
+     "solid"
+    ],
+    "a": 0,
+    "e": "Omogen."
+   },
+   {
+    "id": "u2z-m2",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "La evaporarea apei dintr-o soluție, masa de dizolvat scade.",
+    "a": false,
+    "e": "Corect: masa de dizolvat rămâne aceeași; scade masa soluției."
+   },
+   {
+    "id": "u2z-m3",
+    "at": "test",
+    "sec": "test",
+    "t": "num",
+    "q": "100 g de soluție 20% se amestecă cu 100 g de soluție 40%. Concentrația finală (%)?",
+    "a": 30,
+    "e": "md = 60 g; ms = 200 g; 30%."
+   },
+   {
+    "id": "u2z-m4",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Dacă din soluție se evaporă apă, soluția:",
+    "o": [
+     "se diluează",
+     "se concentrează",
+     "rămâne la fel",
+     "devine pură"
+    ],
+    "a": 1,
+    "e": "Aceeași md, ms mai mică."
+   },
+   {
+    "id": "u2z-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Componenta cea mai valoroasă a solului este:",
+    "o": [
+     "humusul",
+     "calcarul",
+     "apa",
+     "aerul"
+    ],
+    "a": 0,
+    "e": "Humusul."
+   },
+   {
+    "id": "u2z-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Apa distilată nu conduce curentul electric.",
+    "a": true,
+    "e": "Corect."
+   },
+   {
+    "id": "u2z-3",
+    "at": "final",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Asociază termenul cu înțelesul.",
+    "pairs": [
+     [
+      "solvent",
+      "substanța în care se dizolvă"
+     ],
+     [
+      "solvat",
+      "substanța care se dizolvă"
+     ],
+     [
+      "soluție saturată",
+      "are masa maximă de dizolvat"
+     ],
+     [
+      "poluant",
+      "substanță dăunătoare eliminată în mediu"
+     ]
+    ],
+    "e": "Termenii unității."
+   },
+   {
+    "id": "u2z-4",
+    "at": "final",
+    "sec": "tabel",
+    "t": "num",
+    "q": "30 g de sare în 270 g de apă: concentrația (%)?",
+    "a": 10,
+    "e": "ms = 300 g; 30 / 300 · 100 = 10%."
+   },
+   {
+    "id": "u2z-5",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Factorii care influențează dizolvarea:",
+    "o": [
+     "culoare, gust",
+     "mărunțire, temperatură, agitare",
+     "doar presiune",
+     "doar timp"
+    ],
+    "a": 1,
+    "e": "Cei trei factori din manual."
+   },
+   {
+    "id": "u2z-6",
+    "at": "final",
+    "sec": "test",
+    "t": "num",
+    "q": "200 g de soluție 10%: md (g)?",
+    "a": 20,
+    "e": "10 · 200 / 100 = 20 g."
+   },
+   {
+    "id": "u2z-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Din 500 g soluție 4% se evaporă 100 g apă. Concentrația nouă (%):",
+    "o": [
+     "4",
+     "5",
+     "6",
+     "8"
+    ],
+    "a": 1,
+    "e": "md = 20 g; ms = 400 g; 5%."
+   },
+   {
+    "id": "u2z-8",
+    "at": "final",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Solul conține substanțe solide, lichide și gazoase.",
+    "a": true,
+    "e": "Minerale, humus; apă; aer."
+   }
+  ],
+  "unit": "chimie-7-u2"
+ },
+ "aerul": {
+  "title": "Aerul – amestec omogen",
+  "subject": "Chimie",
+  "url": "chimie-7/aerul.html",
+  "q": [
+   {
+    "id": "u2a-m1",
+    "at": "compozitie",
+    "sec": "compozitie",
+    "t": "mcq",
+    "q": "Gazul majoritar din aer este:",
+    "o": [
+     "oxigenul",
+     "azotul",
+     "argonul",
+     "dioxidul de carbon"
+    ],
+    "a": 1,
+    "e": "Azotul, aprox. 78%."
+   },
+   {
+    "id": "u2a-m2",
+    "at": "compozitie",
+    "sec": "compozitie",
+    "t": "tf",
+    "q": "Oxigenul arde în aer.",
+    "a": false,
+    "e": "Corect: oxigenul nu arde, dar întreține arderea."
+   },
+   {
+    "id": "u2a-m3",
+    "at": "importanta",
+    "sec": "importanta",
+    "t": "num",
+    "q": "Câți litri de oxigen sunt aprox. în 100 L de aer (21%)?",
+    "a": 21,
+    "e": "21% din 100 L."
+   },
+   {
+    "id": "u2a-m4",
+    "at": "poluare",
+    "sec": "poluare",
+    "t": "mcq",
+    "q": "Sursă naturală de poluare a aerului:",
+    "o": [
+     "eșapamentul",
+     "erupția vulcanică",
+     "îngrășămintele",
+     "ciment"
+    ],
+    "a": 1,
+    "e": "Vulcanii emit cenușă și gaze."
+   },
+   {
+    "id": "u2a-m5",
+    "at": "poluare",
+    "sec": "poluare",
+    "t": "tf",
+    "q": "Plantarea copacilor ajută la diminuarea poluării.",
+    "a": true,
+    "e": "Plantele consumă dioxid de carbon și eliberează oxigen."
+   },
+   {
+    "id": "u2a-1",
+    "at": "final",
+    "sec": "compozitie",
+    "t": "tf",
+    "q": "Aerul este un amestec omogen.",
+    "a": true,
+    "e": "Compoziția e aceeași peste tot."
+   },
+   {
+    "id": "u2a-2",
+    "at": "final",
+    "sec": "compozitie",
+    "t": "mcq",
+    "q": "Cine a arătat că aerul conține azot și oxigen?",
+    "o": [
+     "Dalton",
+     "Lavoisier",
+     "Berzelius",
+     "Mendeleev"
+    ],
+    "a": 1,
+    "e": "Chimistul francez Antoine Lavoisier."
+   },
+   {
+    "id": "u2a-3",
+    "at": "final",
+    "sec": "compozitie",
+    "t": "match",
+    "q": "Asociază gazul cu proprietatea.",
+    "pairs": [
+     [
+      "azot",
+      "nu arde și nu întreține arderea"
+     ],
+     [
+      "oxigen",
+      "întreține arderea"
+     ],
+     [
+      "argon",
+      "gaz rar, în cantitate mică"
+     ],
+     [
+      "dioxid de carbon",
+      "consumat de plante la fotosinteză"
+     ]
+    ],
+    "e": "Proprietăți ale gazelor din aer."
+   },
+   {
+    "id": "u2a-4",
+    "at": "final",
+    "sec": "compozitie",
+    "t": "mcq",
+    "q": "Lumânarea acoperită cu cilindrul se stinge pentru că:",
+    "o": [
+     "s-a consumat oxigenul",
+     "s-a consumat azotul",
+     "apa a stins-o",
+     "nu mai e lumină"
+    ],
+    "a": 0,
+    "e": "Arderea consumă oxigenul."
+   },
+   {
+    "id": "u2a-5",
+    "at": "final",
+    "sec": "importanta",
+    "t": "tf",
+    "q": "Animalele subacvatice respiră oxigen dizolvat în apă.",
+    "a": true,
+    "e": "Oxigen din aer și din fotosinteza plantelor acvatice."
+   },
+   {
+    "id": "u2a-6",
+    "at": "final",
+    "sec": "importanta",
+    "t": "num",
+    "q": "Câți litri de oxigen sunt aprox. în 500 L de aer (21%)?",
+    "a": 105,
+    "e": "500 · 21 / 100 = 105 L."
+   },
+   {
+    "id": "u2a-7",
+    "at": "final",
+    "sec": "poluare",
+    "t": "mcq",
+    "q": "Poluarea aerului este:",
+    "o": [
+     "eliminarea de poluanți în atmosferă",
+     "arderea lumânării",
+     "fotosinteza",
+     "dizolvarea gazelor"
+    ],
+    "a": 0,
+    "e": "Definiția din manual."
+   },
+   {
+    "id": "u2a-8",
+    "at": "final",
+    "sec": "poluare",
+    "t": "tf",
+    "q": "Gazele de eșapament sunt o sursă naturală de poluare.",
+    "a": false,
+    "e": "Corect: sunt sursă artificială (transporturi)."
+   }
+  ],
+  "unit": "chimie-7-u2"
+ },
+ "amestecurile": {
+  "title": "Substanțe pure și amestecuri. Puritate",
+  "subject": "Chimie",
+  "url": "chimie-7/amestecurile.html",
+  "q": [
+   {
+    "id": "u1e-m1",
+    "at": "pure",
+    "sec": "pure",
+    "t": "mcq",
+    "q": "Apa distilată fierbe la:",
+    "o": [
+     "90 °C",
+     "100 °C",
+     "110 °C",
+     "0 °C"
+    ],
+    "a": 1,
+    "e": "Substanța pură are temperatură de fierbere bine determinată."
+   },
+   {
+    "id": "u1e-m2",
+    "at": "pure",
+    "sec": "pure",
+    "t": "tf",
+    "q": "Componentele unui amestec își păstrează proprietățile.",
+    "a": true,
+    "e": "Fierul rămâne atras de magnet."
+   },
+   {
+    "id": "u1e-m3",
+    "at": "tip",
+    "sec": "tip",
+    "t": "mcq",
+    "q": "Oțetul este un amestec:",
+    "o": [
+     "eterogen",
+     "omogen",
+     "pur",
+     "organic"
+    ],
+    "a": 1,
+    "e": "Aceeași compoziție în toată masa."
+   },
+   {
+    "id": "u1e-m4",
+    "at": "tip",
+    "sec": "tip",
+    "t": "tf",
+    "q": "Laptele este un amestec omogen.",
+    "a": false,
+    "e": "Corect: este un amestec eterogen."
+   },
+   {
+    "id": "u1e-m5",
+    "at": "puritate",
+    "sec": "puritate",
+    "t": "num",
+    "q": "O probă de 50 g conține 5 g impurități. Puritatea (%):",
+    "a": 90,
+    "e": "45 / 50 · 100 = 90%."
+   },
+   {
+    "id": "u1e-1",
+    "at": "final",
+    "sec": "pure",
+    "t": "mcq",
+    "q": "Din fiecare pereche, substanța pură este:",
+    "o": [
+     "apă potabilă",
+     "apă distilată",
+     "ser fiziologic",
+     "sirop"
+    ],
+    "a": 1,
+    "e": "Apa distilată e pură; celelalte sunt amestecuri."
+   },
+   {
+    "id": "u1e-2",
+    "at": "final",
+    "sec": "pure",
+    "t": "tf",
+    "q": "Temperatura de fierbere a unui amestec depinde de compoziția lui.",
+    "a": true,
+    "e": "Aici diferă de substanța pură."
+   },
+   {
+    "id": "u1e-3",
+    "at": "final",
+    "sec": "tip",
+    "t": "match",
+    "q": "Asociază exemplul cu tipul de amestec.",
+    "pairs": [
+     [
+      "apă de mare",
+      "omogen"
+     ],
+     [
+      "naftalină și apă",
+      "eterogen"
+     ],
+     [
+      "vin",
+      "omogen"
+     ],
+     [
+      "pulbere de cărbune și apă",
+      "eterogen"
+     ]
+    ],
+    "e": "Particulele se văd sau nu."
+   },
+   {
+    "id": "u1e-4",
+    "at": "final",
+    "sec": "tip",
+    "t": "mcq",
+    "q": "Particulele sunt repartizate neuniform într-un amestec:",
+    "o": [
+     "omogen",
+     "eterogen",
+     "pur",
+     "gazos"
+    ],
+    "a": 1,
+    "e": "Definiția amestecului eterogen."
+   },
+   {
+    "id": "u1e-5",
+    "at": "final",
+    "sec": "puritate",
+    "t": "num",
+    "q": "Din 80 g de probă, 72 g sunt substanță pură. Puritatea (%):",
+    "a": 90,
+    "e": "72 / 80 · 100 = 90%."
+   },
+   {
+    "id": "u1e-6",
+    "at": "final",
+    "sec": "puritate",
+    "t": "num",
+    "q": "Un minereu de 400 kg are 50 kg impurități. Masa de substanță pură (kg):",
+    "a": 350,
+    "e": "400 − 50 = 350 kg."
+   },
+   {
+    "id": "u1e-7",
+    "at": "final",
+    "sec": "puritate",
+    "t": "mcq",
+    "q": "Cuprul pentru conductoare electrice trebuie să aibă puritatea mai mare de:",
+    "o": [
+     "50%",
+     "80%",
+     "99%",
+     "10%"
+    ],
+    "a": 2,
+    "e": "Impuritățile îi scad conductibilitatea."
+   },
+   {
+    "id": "u1e-8",
+    "at": "final",
+    "sec": "tip",
+    "t": "tf",
+    "q": "Oțelul este un aliaj al fierului cu carbonul, deci un amestec.",
+    "a": true,
+    "e": "Aliajele sunt amestecuri."
+   }
+  ],
+  "unit": "chimie-7-u1"
+ },
+ "apa": {
+  "title": "Apa în natură. Rolul apei în organism",
+  "subject": "Chimie",
+  "url": "chimie-7/apa.html",
+  "q": [
+   {
+    "id": "u2c-m1",
+    "at": "natura",
+    "sec": "natura",
+    "t": "mcq",
+    "q": "Hidrosfera este învelișul de:",
+    "o": [
+     "aer",
+     "apă",
+     "roci",
+     "viață"
+    ],
+    "a": 1,
+    "e": "Învelișul de apă al planetei."
+   },
+   {
+    "id": "u2c-m2",
+    "at": "natura",
+    "sec": "natura",
+    "t": "tf",
+    "q": "Apa acumulează greu căldura și o cedează treptat.",
+    "a": true,
+    "e": "De aceea climatele maritime sunt blânde."
+   },
+   {
+    "id": "u2c-m3",
+    "at": "potabila",
+    "sec": "potabila",
+    "t": "tf",
+    "q": "Apa distilată conduce curentul electric.",
+    "a": false,
+    "e": "Corect: apa distilată nu conduce curentul."
+   },
+   {
+    "id": "u2c-m4",
+    "at": "potabila",
+    "sec": "potabila",
+    "t": "mcq",
+    "q": "Apa potabilă are temperatura de:",
+    "o": [
+     "7–15 °C",
+     "40–50 °C",
+     "−5 °C",
+     "90 °C"
+    ],
+    "a": 0,
+    "e": "Proprietăți ale apei potabile."
+   },
+   {
+    "id": "u2c-m5",
+    "at": "organism",
+    "sec": "organism",
+    "t": "num",
+    "q": "Un adult de 100 kg: sângele e 7% din masă. Masa sângelui (kg)?",
+    "a": 7,
+    "e": "100 · 7 / 100 = 7 kg."
+   },
+   {
+    "id": "u2c-1",
+    "at": "final",
+    "sec": "natura",
+    "t": "mcq",
+    "q": "Apa din ghețari reprezintă din apa dulce aproximativ:",
+    "o": [
+     "7%",
+     "29%",
+     "70%",
+     "100%"
+    ],
+    "a": 2,
+    "e": "Cam 70%."
+   },
+   {
+    "id": "u2c-2",
+    "at": "final",
+    "sec": "natura",
+    "t": "tf",
+    "q": "Apele naturale sunt amestecuri.",
+    "a": true,
+    "e": "Conțin săruri, gaze, substanțe organice."
+   },
+   {
+    "id": "u2c-3",
+    "at": "final",
+    "sec": "natura",
+    "t": "mcq",
+    "q": "Care e sursă de oxigen pentru animalele acvatice?",
+    "o": [
+     "numai fotosinteza plantelor acvatice",
+     "oxigenul din aer dizolvat și fotosinteza plantelor acvatice",
+     "dioxidul de carbon",
+     "azotul"
+    ],
+    "a": 1,
+    "e": "Ambele surse."
+   },
+   {
+    "id": "u2c-4",
+    "at": "final",
+    "sec": "potabila",
+    "t": "mcq",
+    "q": "Densitatea apei distilate la 4 °C este:",
+    "o": [
+     "0,5 g/cm³",
+     "1 g/cm³",
+     "2 g/cm³",
+     "10 g/cm³"
+    ],
+    "a": 1,
+    "e": "ρ = 1 g/cm³."
+   },
+   {
+    "id": "u2c-5",
+    "at": "final",
+    "sec": "potabila",
+    "t": "match",
+    "q": "Asociază apa cu descrierea.",
+    "pairs": [
+     [
+      "apă potabilă",
+      "tratată, fără microorganisme și toxice"
+     ],
+     [
+      "apă distilată",
+      "obținută prin distilare, nu conduce curentul"
+     ],
+     [
+      "apă dură",
+      "are săruri de calciu și magneziu"
+     ]
+    ],
+    "e": "Tipuri de apă."
+   },
+   {
+    "id": "u2c-6",
+    "at": "final",
+    "sec": "organism",
+    "t": "mcq",
+    "q": "Cât din corpul uman e apă (aprox.)?",
+    "o": [
+     "20%",
+     "50%",
+     "70%",
+     "99%"
+    ],
+    "a": 2,
+    "e": "Aprox. 70%."
+   },
+   {
+    "id": "u2c-7",
+    "at": "final",
+    "sec": "organism",
+    "t": "num",
+    "q": "Un adult de 100 kg: sângele e 7% din masă. Masa sângelui (kg)?",
+    "a": 7,
+    "e": "100 · 7 / 100 = 7 kg."
+   },
+   {
+    "id": "u2c-8",
+    "at": "final",
+    "sec": "organism",
+    "t": "tf",
+    "q": "Apa menține temperatura constantă a organismului.",
+    "a": true,
+    "e": "Unul din rolurile apei."
+   }
+  ],
+  "unit": "chimie-7-u2"
+ },
  "atomul": {
   "title": "Atom. Element chimic. Simbol chimic",
   "subject": "Chimie",
@@ -6956,6 +7637,339 @@ window.BANK = {
    }
   ],
   "unit": "chimie-7-u4"
+ },
+ "concentratia": {
+  "title": "Concentrația soluțiilor",
+  "subject": "Chimie",
+  "url": "chimie-7/concentratia.html",
+  "q": [
+   {
+    "id": "u2e-m1",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Soluția care conține masa maximă de dizolvat este:",
+    "o": [
+     "diluată",
+     "nesaturată",
+     "saturată",
+     "apoasă"
+    ],
+    "a": 2,
+    "e": "Saturată."
+   },
+   {
+    "id": "u2e-m2",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "O soluție se diluează adăugând solvent.",
+    "a": true,
+    "e": "Scade concentrația."
+   },
+   {
+    "id": "u2e-m3",
+    "at": "procent",
+    "sec": "procent",
+    "t": "num",
+    "q": "20 g de sare în 180 g de apă: concentrația (%)?",
+    "a": 10,
+    "e": "ms = 200 g; 20 / 200 · 100 = 10%."
+   },
+   {
+    "id": "u2e-m4",
+    "at": "procent",
+    "sec": "procent",
+    "t": "num",
+    "q": "Ce masă de sare (g) e în 200 g de soluție de 5%?",
+    "a": 10,
+    "e": "5 · 200 / 100 = 10 g."
+   },
+   {
+    "id": "u2e-m5",
+    "at": "formula",
+    "sec": "formula",
+    "t": "num",
+    "q": "Peste 100 g de soluție de 10% se adaugă 100 g de apă. Noua concentrație (%)?",
+    "a": 5,
+    "e": "md = 10 g; ms = 200 g; 5%."
+   },
+   {
+    "id": "u2e-1",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "Soluția nesaturată mai poate dizolva substanță.",
+    "a": true,
+    "e": "Până la saturație."
+   },
+   {
+    "id": "u2e-2",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Concentrăm o soluție prin:",
+    "o": [
+     "adăugare de solvent",
+     "evaporarea solventului",
+     "răcirea ei",
+     "agitare"
+    ],
+    "a": 1,
+    "e": "Îndepărtarea solventului."
+   },
+   {
+    "id": "u2e-3",
+    "at": "final",
+    "sec": "procent",
+    "t": "num",
+    "q": "40 g de zahăr în 160 g de apă: concentrația (%)?",
+    "a": 20,
+    "e": "ms = 200 g; 40 / 200 · 100 = 20%."
+   },
+   {
+    "id": "u2e-4",
+    "at": "final",
+    "sec": "procent",
+    "t": "num",
+    "q": "Ce masă de apă (g) conține 300 g de saramură cu 3% sare?",
+    "a": 291,
+    "e": "md = 9 g; m apă = 300 − 9 = 291 g."
+   },
+   {
+    "id": "u2e-5",
+    "at": "final",
+    "sec": "procent",
+    "t": "mcq",
+    "q": "Serul fiziologic are concentrația:",
+    "o": [
+     "0,9%",
+     "9%",
+     "90%",
+     "0,09%"
+    ],
+    "a": 0,
+    "e": "0,9% sare în apă distilată."
+   },
+   {
+    "id": "u2e-6",
+    "at": "final",
+    "sec": "formula",
+    "t": "num",
+    "q": "Amesteci 100 g soluție 10% cu 100 g soluție 30%. Concentrația finală (%)?",
+    "a": 20,
+    "e": "md = 10 + 30 = 40 g; ms = 200 g; 20%."
+   },
+   {
+    "id": "u2e-7",
+    "at": "final",
+    "sec": "formula",
+    "t": "tf",
+    "q": "La diluarea cu apă, masa de dizolvat rămâne aceeași.",
+    "a": true,
+    "e": "Crește doar masa soluției."
+   },
+   {
+    "id": "u2e-8",
+    "at": "final",
+    "sec": "procent",
+    "t": "mcq",
+    "q": "Formula concentrației procentuale masice este:",
+    "o": [
+     "c = ms / md · 100",
+     "c = md / ms · 100",
+     "c = md · ms",
+     "c = md + ms"
+    ],
+    "a": 1,
+    "e": "c = md / ms · 100."
+   }
+  ],
+  "unit": "chimie-7-u2"
+ },
+ "fenomenele": {
+  "title": "Fenomene fizice și fenomene chimice",
+  "subject": "Chimie",
+  "url": "chimie-7/fenomenele.html",
+  "q": [
+   {
+    "id": "u1d-m1",
+    "at": "fizice",
+    "sec": "fizice",
+    "t": "mcq",
+    "q": "Trecerea apei din stare lichidă în vapori se numește:",
+    "o": [
+     "solidificare",
+     "vaporizare",
+     "condensare",
+     "topire"
+    ],
+    "a": 1,
+    "e": "Vaporizare."
+   },
+   {
+    "id": "u1d-m2",
+    "at": "fizice",
+    "sec": "fizice",
+    "t": "tf",
+    "q": "Tăierea lemnului e un fenomen fizic mecanic.",
+    "a": true,
+    "e": "Compoziția lemnului nu se schimbă."
+   },
+   {
+    "id": "u1d-m3",
+    "at": "chimice",
+    "sec": "chimice",
+    "t": "tf",
+    "q": "Fotosinteza este un fenomen chimic.",
+    "a": true,
+    "e": "Din CO₂ și apă se formează oxigen și compuși organici."
+   },
+   {
+    "id": "u1d-m4",
+    "at": "chimice",
+    "sec": "chimice",
+    "t": "mcq",
+    "q": "Dioxidul de carbon format din praf de copt și oțet:",
+    "o": [
+     "întreține arderea",
+     "stinge flacăra",
+     "e solid",
+     "are miros înecăcios"
+    ],
+    "a": 1,
+    "e": "Nu întreține arderea."
+   },
+   {
+    "id": "u1d-m5",
+    "at": "chimice",
+    "sec": "chimice",
+    "t": "mcq",
+    "q": "Care e fenomen chimic?",
+    "o": [
+     "topirea ghețarilor",
+     "ruperea lemnului",
+     "oțetirea vinului",
+     "dilatarea fierului"
+    ],
+    "a": 2,
+    "e": "Se formează oțet."
+   },
+   {
+    "id": "u1d-1",
+    "at": "final",
+    "sec": "fizice",
+    "t": "mcq",
+    "q": "Fenomenele fizice:",
+    "o": [
+     "modifică compoziția",
+     "nu modifică compoziția",
+     "dau substanțe noi",
+     "se numesc reacții"
+    ],
+    "a": 1,
+    "e": "Compoziția rămâne neschimbată."
+   },
+   {
+    "id": "u1d-2",
+    "at": "final",
+    "sec": "fizice",
+    "t": "match",
+    "q": "Asociază fenomenul fizic cu tipul lui.",
+    "pairs": [
+     [
+      "tăierea",
+      "mecanic"
+     ],
+     [
+      "topirea",
+      "termic"
+     ],
+     [
+      "atragerea cuiului de magnet",
+      "magnetic"
+     ],
+     [
+      "reflexia luminii",
+      "optic"
+     ]
+    ],
+    "e": "Clasificarea din manual."
+   },
+   {
+    "id": "u1d-3",
+    "at": "final",
+    "sec": "chimice",
+    "t": "tf",
+    "q": "Fenomenele chimice se numesc și reacții chimice.",
+    "a": true,
+    "e": "Definiția din manual."
+   },
+   {
+    "id": "u1d-4",
+    "at": "final",
+    "sec": "chimice",
+    "t": "mcq",
+    "q": "Dicromatul de amoniu aprins se transformă în:",
+    "o": [
+     "un lichid",
+     "un solid verde",
+     "un gaz incolor",
+     "apă"
+    ],
+    "a": 1,
+    "e": "Solidul portocaliu devine verde."
+   },
+   {
+    "id": "u1d-5",
+    "at": "final",
+    "sec": "chimice",
+    "t": "mcq",
+    "q": "Cărbunii și țițeiul s-au format prin:",
+    "o": [
+     "fenomene optice",
+     "transformări chimice de milioane de ani",
+     "dilatare",
+     "condensare"
+    ],
+    "a": 1,
+    "e": "Transformări chimice lente."
+   },
+   {
+    "id": "u1d-6",
+    "at": "final",
+    "sec": "chimice",
+    "t": "tf",
+    "q": "Dizolvarea zahărului în apă este fenomen chimic.",
+    "a": false,
+    "e": "Corect: e fenomen fizic; zahărul își păstrează natura."
+   },
+   {
+    "id": "u1d-7",
+    "at": "final",
+    "sec": "fizice",
+    "t": "mcq",
+    "q": "Trecerea gheții în apă lichidă este:",
+    "o": [
+     "solidificare",
+     "condensare",
+     "topire",
+     "ardere"
+    ],
+    "a": 2,
+    "e": "Topire, fenomen termic."
+   },
+   {
+    "id": "u1d-8",
+    "at": "final",
+    "sec": "chimice",
+    "t": "tf",
+    "q": "Pigmentul galben din tablourile lui Van Gogh s-a modificat sub acțiunea luminii.",
+    "a": true,
+    "e": "O reacție chimică declanșată de lumină."
+   }
+  ],
+  "unit": "chimie-7-u1"
  },
  "formulele": {
   "title": "Formule chimice",
@@ -7623,6 +8637,190 @@ window.BANK = {
   ],
   "unit": "chimie-7-u3"
  },
+ "laboratorul": {
+  "title": "Laboratorul de chimie",
+  "subject": "Chimie",
+  "url": "chimie-7/laboratorul.html",
+  "q": [
+   {
+    "id": "u1b-m1",
+    "at": "ustensile",
+    "sec": "ustensile",
+    "t": "mcq",
+    "q": "Pentru încălzirea substanțelor solide folosești:",
+    "o": [
+     "pipeta",
+     "capsula de porțelan",
+     "cilindrul gradat",
+     "balonul cotat"
+    ],
+    "a": 1,
+    "e": "Capsula de porțelan se folosește la încălzirea solidelor."
+   },
+   {
+    "id": "u1b-m2",
+    "at": "ustensile",
+    "sec": "ustensile",
+    "t": "tf",
+    "q": "Pipeta se folosește la măsurarea volumului și picurarea unui lichid.",
+    "a": true,
+    "e": "Așa e în tabelul ustensilelor."
+   },
+   {
+    "id": "u1b-m3",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "Înainte de experiment, mai întâi:",
+    "o": [
+     "guști substanța",
+     "îmbraci halatul și strângi părul",
+     "torni resturile în chiuvetă",
+     "aprinzi spirtiera"
+    ],
+    "a": 1,
+    "e": "Echipamentul de protecție vine primul."
+   },
+   {
+    "id": "u1b-m4",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "tf",
+    "q": "Eprubeta se ține înclinată, fără a fi îndreptată spre tine.",
+    "a": true,
+    "e": "Regula la încălzire."
+   },
+   {
+    "id": "u1b-m5",
+    "at": "ordine",
+    "sec": "ordine",
+    "t": "tf",
+    "q": "Colectarea resturilor în vase speciale se face după experiment.",
+    "a": true,
+    "e": "Apoi faci ordine și te speli pe mâini."
+   },
+   {
+    "id": "u1b-1",
+    "at": "final",
+    "sec": "ustensile",
+    "t": "mcq",
+    "q": "Ustensila pentru prepararea soluțiilor de concentrație exactă este:",
+    "o": [
+     "paharul Berzelius",
+     "balonul cotat",
+     "capsula",
+     "stativul"
+    ],
+    "a": 1,
+    "e": "Balonul cotat."
+   },
+   {
+    "id": "u1b-2",
+    "at": "final",
+    "sec": "ustensile",
+    "t": "match",
+    "q": "Asociază ustensila cu utilizarea.",
+    "pairs": [
+     [
+      "cilindru gradat",
+      "măsurarea volumului lichidelor"
+     ],
+     [
+      "mojar cu pistil",
+      "mărunțirea solidelor"
+     ],
+     [
+      "sticlă de ceas",
+      "cântărirea substanțelor"
+     ],
+     [
+      "clește de lemn",
+      "prinderea eprubetei la încălzire"
+     ]
+    ],
+    "e": "Manualul le grupează după utilizare."
+   },
+   {
+    "id": "u1b-3",
+    "at": "final",
+    "sec": "ustensile",
+    "t": "tf",
+    "q": "Ustensilele de uz general sunt din sticlă și porțelan.",
+    "a": true,
+    "e": "Cele auxiliare sunt din lemn sau metal."
+   },
+   {
+    "id": "u1b-4",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "Vasul de sticlă pe care îl încălzești se pune pe:",
+    "o": [
+     "blat, direct",
+     "sită cu strat ceramic pe trepied",
+     "stativ pentru eprubete",
+     "mojar"
+    ],
+    "a": 1,
+    "e": "Sita răspândește căldura."
+   },
+   {
+    "id": "u1b-5",
+    "at": "final",
+    "sec": "reguli",
+    "t": "tf",
+    "q": "Ai voie să guști substanțele din laborator dacă ai mănuși.",
+    "a": false,
+    "e": "Este strict interzis să guști substanțele din laborator."
+   },
+   {
+    "id": "u1b-6",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "Resturile de reactivi:",
+    "o": [
+     "se toarnă în chiuvetă",
+     "se pun înapoi în sticlă",
+     "se colectează în vase speciale pentru deșeuri",
+     "se lasă pe masă"
+    ],
+    "a": 2,
+    "e": "Pentru protejarea mediului."
+   },
+   {
+    "id": "u1b-7",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "Dopul sticlei cu reactiv se așază:",
+    "o": [
+     "cu partea umedă în sus",
+     "cu partea umedă în jos",
+     "pe orice sticlă",
+     "în buzunar"
+    ],
+    "a": 0,
+    "e": "Ca să nu murdărești masa și să nu schimbi dopurile."
+   },
+   {
+    "id": "u1b-8",
+    "at": "final",
+    "sec": "ordine",
+    "t": "mcq",
+    "q": "Primul pas al unui experiment este:",
+    "o": [
+     "colectarea resturilor",
+     "echiparea cu halat și strângerea părului",
+     "notarea observațiilor",
+     "spălarea mâinilor"
+    ],
+    "a": 1,
+    "e": "Echipamentul de protecție."
+   }
+  ],
+  "unit": "chimie-7-u1"
+ },
  "masa-molara": {
   "title": "Masă molară. Calcule pe baza masei molare",
   "subject": "Chimie",
@@ -7791,6 +8989,190 @@ window.BANK = {
    }
   ],
   "unit": "chimie-7-u4"
+ },
+ "materia": {
+  "title": "Materie. Substanță",
+  "subject": "Chimie",
+  "url": "chimie-7/materia.html",
+  "q": [
+   {
+    "id": "u1a-m1",
+    "at": "corp",
+    "sec": "corp",
+    "t": "mcq",
+    "q": "Un cui de fier este:",
+    "o": [
+     "o substanță",
+     "un corp",
+     "un amestec",
+     "un ion"
+    ],
+    "a": 1,
+    "e": "Cuiul e corpul; fierul e substanța."
+   },
+   {
+    "id": "u1a-m2",
+    "at": "corp",
+    "sec": "corp",
+    "t": "tf",
+    "q": "Gazele au volum propriu.",
+    "a": false,
+    "e": "Gazele nu au volum și nici formă proprii: umplu tot spațiul."
+   },
+   {
+    "id": "u1a-m3",
+    "at": "materiale",
+    "sec": "materiale",
+    "t": "mcq",
+    "q": "Lemnul folosit la fabricarea mobilei este:",
+    "o": [
+     "corp",
+     "material",
+     "ion",
+     "moleculă"
+    ],
+    "a": 1,
+    "e": "Substanța folosită la obiecte utile e material."
+   },
+   {
+    "id": "u1a-m4",
+    "at": "materiale",
+    "sec": "materiale",
+    "t": "tf",
+    "q": "Aluminiul poate fi și substanță, și material.",
+    "a": true,
+    "e": "Substanță chimică, folosită ca material (carcasa telefonului)."
+   },
+   {
+    "id": "u1a-m5",
+    "at": "organice",
+    "sec": "organice",
+    "t": "mcq",
+    "q": "Care substanță e organică?",
+    "o": [
+     "apa",
+     "oxigenul",
+     "glicerina",
+     "aurul"
+    ],
+    "a": 2,
+    "e": "Glicerina e organică."
+   },
+   {
+    "id": "u1a-1",
+    "at": "final",
+    "sec": "corp",
+    "t": "mcq",
+    "q": "Apa dintr-un pahar este:",
+    "o": [
+     "un corp",
+     "un ion",
+     "un atom",
+     "o substanță pură fără corp"
+    ],
+    "a": 0,
+    "e": "Apa din pahar e corpul; apa (H₂O) e substanța."
+   },
+   {
+    "id": "u1a-2",
+    "at": "final",
+    "sec": "corp",
+    "t": "tf",
+    "q": "Substanța are compoziție omogenă, constantă și bine definită.",
+    "a": true,
+    "e": "Definiția substanței."
+   },
+   {
+    "id": "u1a-3",
+    "at": "final",
+    "sec": "corp",
+    "t": "mcq",
+    "q": "Cea mai mică particulă dintr-o substanță care îi păstrează proprietățile este:",
+    "o": [
+     "atomul",
+     "molecula",
+     "ionul",
+     "corpul"
+    ],
+    "a": 1,
+    "e": "Definiția moleculei din manual."
+   },
+   {
+    "id": "u1a-4",
+    "at": "final",
+    "sec": "materiale",
+    "t": "match",
+    "q": "Asociază exemplul cu categoria.",
+    "pairs": [
+     [
+      "bulgăre de sare",
+      "corp"
+     ],
+     [
+      "sare de bucătărie",
+      "substanță"
+     ],
+     [
+      "ciment",
+      "material"
+     ],
+     [
+      "oxigen",
+      "substanță anorganică"
+     ]
+    ],
+    "e": "Corpul are formă și volum; substanța are compoziție constantă; materialul se folosește la obiecte."
+   },
+   {
+    "id": "u1a-5",
+    "at": "final",
+    "sec": "organice",
+    "t": "tf",
+    "q": "Substanțele organice au întotdeauna în compoziție atomi de carbon.",
+    "a": true,
+    "e": "Definiția din manual."
+   },
+   {
+    "id": "u1a-6",
+    "at": "final",
+    "sec": "organice",
+    "t": "mcq",
+    "q": "Substanțe organice sunt:",
+    "o": [
+     "proteinele",
+     "aurul",
+     "apa",
+     "fierul"
+    ],
+    "a": 0,
+    "e": "Proteinele, glucidele, grăsimile, vitaminele sunt organice."
+   },
+   {
+    "id": "u1a-7",
+    "at": "final",
+    "sec": "materiale",
+    "t": "mcq",
+    "q": "Placa de bază a telefonului folosește ca material semiconductor, de obicei:",
+    "o": [
+     "siliciul",
+     "lemnul",
+     "cauciucul",
+     "sarea"
+    ],
+    "a": 0,
+    "e": "Siliciul, alături de metale."
+   },
+   {
+    "id": "u1a-8",
+    "at": "final",
+    "sec": "corp",
+    "t": "tf",
+    "q": "Sarea de bucătărie e alcătuită din ioni pozitivi și negativi.",
+    "a": true,
+    "e": "Ioni de sodiu și de clor."
+   }
+  ],
+  "unit": "chimie-7-u1"
  },
  "metalele": {
   "title": "Metale. Formarea ionilor pozitivi",
@@ -8343,6 +9725,876 @@ window.BANK = {
    }
   ],
   "unit": "chimie-7-u4"
+ },
+ "proprietatile": {
+  "title": "Proprietăți ale substanțelor",
+  "subject": "Chimie",
+  "url": "chimie-7/proprietatile.html",
+  "q": [
+   {
+    "id": "u1c-m1",
+    "at": "fizice",
+    "sec": "fizice",
+    "t": "mcq",
+    "q": "Starea de agregare este o proprietate:",
+    "o": [
+     "fizică observabilă",
+     "chimică",
+     "măsurabilă cu termometrul",
+     "mecanică"
+    ],
+    "a": 0,
+    "e": "O observi cu ochii."
+   },
+   {
+    "id": "u1c-m2",
+    "at": "fizice",
+    "sec": "fizice",
+    "t": "tf",
+    "q": "Sarea de bucătărie conduce curentul electric în stare solidă.",
+    "a": false,
+    "e": "Becul nu s-a aprins: sarea (și sticla) nu conduc curentul."
+   },
+   {
+    "id": "u1c-m3",
+    "at": "densitate",
+    "sec": "densitate",
+    "t": "num",
+    "q": "Un corp are masa 30 g și volumul 10 cm³. Densitatea (g/cm³):",
+    "a": 3,
+    "e": "30 / 10 = 3."
+   },
+   {
+    "id": "u1c-m4",
+    "at": "chimice",
+    "sec": "chimice",
+    "t": "mcq",
+    "q": "Care e proprietate chimică?",
+    "o": [
+     "culoarea",
+     "densitatea",
+     "ruginirea fierului",
+     "solubilitatea"
+    ],
+    "a": 2,
+    "e": "Rugina e o substanță nouă."
+   },
+   {
+    "id": "u1c-m5",
+    "at": "chimice",
+    "sec": "chimice",
+    "t": "tf",
+    "q": "Zahărul se carbonizează la încălzire îndelungată.",
+    "a": true,
+    "e": "Se topește, apoi devine negru."
+   },
+   {
+    "id": "u1c-1",
+    "at": "final",
+    "sec": "fizice",
+    "t": "mcq",
+    "q": "Proprietățile fizice măsurabile sunt:",
+    "o": [
+     "culoarea și mirosul",
+     "densitatea și temperatura de fierbere",
+     "arderea și ruginirea",
+     "gustul și mirosul"
+    ],
+    "a": 1,
+    "e": "Se determină cu instrumente."
+   },
+   {
+    "id": "u1c-2",
+    "at": "final",
+    "sec": "fizice",
+    "t": "mcq",
+    "q": "Plasticitatea cuprului înseamnă că:",
+    "o": [
+     "revine la forma inițială",
+     "se deformează fără a reveni",
+     "conduce curentul",
+     "se dizolvă în apă"
+    ],
+    "a": 1,
+    "e": "Plasticitate = deformare fără revenire."
+   },
+   {
+    "id": "u1c-3",
+    "at": "final",
+    "sec": "fizice",
+    "t": "match",
+    "q": "Asociază proprietatea cu tipul ei.",
+    "pairs": [
+     [
+      "culoarea",
+      "fizică observabilă"
+     ],
+     [
+      "densitatea",
+      "fizică măsurabilă"
+     ],
+     [
+      "ruginirea",
+      "chimică"
+     ],
+     [
+      "duritatea",
+      "proprietate mecanică"
+     ]
+    ],
+    "e": "Manualul le grupează așa."
+   },
+   {
+    "id": "u1c-4",
+    "at": "final",
+    "sec": "densitate",
+    "t": "num",
+    "q": "Un cub de metal are masa 70 g și volumul 10 cm³. Densitatea (g/cm³):",
+    "a": 7,
+    "e": "70 / 10 = 7 g/cm³."
+   },
+   {
+    "id": "u1c-5",
+    "at": "final",
+    "sec": "densitate",
+    "t": "tf",
+    "q": "Un corp cu densitatea mai mare decât a apei se scufundă în apă.",
+    "a": true,
+    "e": "Cuprul (8,96 g/cm³) ajunge la fundul eprubetei."
+   },
+   {
+    "id": "u1c-6",
+    "at": "final",
+    "sec": "chimice",
+    "t": "tf",
+    "q": "Fermentarea mustului în vin este o proprietate chimică.",
+    "a": true,
+    "e": "Se obțin alcool etilic și dioxid de carbon."
+   },
+   {
+    "id": "u1c-7",
+    "at": "final",
+    "sec": "chimice",
+    "t": "mcq",
+    "q": "La proprietățile chimice, compoziția substanței:",
+    "o": [
+     "rămâne neschimbată",
+     "se modifică",
+     "nu contează",
+     "se măsoară cu cântarul"
+    ],
+    "a": 1,
+    "e": "Se schimbă tipul atomilor și raportul dintre ei."
+   },
+   {
+    "id": "u1c-8",
+    "at": "final",
+    "sec": "fizice",
+    "t": "tf",
+    "q": "Gustul se folosește pentru a recunoaște orice substanță din laborator.",
+    "a": false,
+    "e": "Doar la alimente; în laborator e interzis."
+   }
+  ],
+  "unit": "chimie-7-u1"
+ },
+ "separarea": {
+  "title": "Metode de separare a amestecurilor",
+  "subject": "Chimie",
+  "url": "chimie-7/separarea.html",
+  "q": [
+   {
+    "id": "u1f-m1",
+    "at": "eterogene",
+    "sec": "eterogene",
+    "t": "mcq",
+    "q": "Nisipul din apă se separă prin:",
+    "o": [
+     "cristalizare",
+     "decantare",
+     "distilare",
+     "evaporare"
+    ],
+    "a": 1,
+    "e": "Nisipul sedimentează."
+   },
+   {
+    "id": "u1f-m2",
+    "at": "eterogene",
+    "sec": "eterogene",
+    "t": "tf",
+    "q": "Filtratul este lichidul care trece prin hârtia de filtru.",
+    "a": true,
+    "e": "Definiție."
+   },
+   {
+    "id": "u1f-m3",
+    "at": "omogene",
+    "sec": "omogene",
+    "t": "tf",
+    "q": "La distilare, lichidul cu temperatura de fierbere mai mică se vaporizează primul.",
+    "a": true,
+    "e": "Alcool 78 °C, apă 100 °C."
+   },
+   {
+    "id": "u1f-m4",
+    "at": "omogene",
+    "sec": "omogene",
+    "t": "mcq",
+    "q": "Sarea din apă se obține prin:",
+    "o": [
+     "decantare",
+     "filtrare",
+     "cristalizare",
+     "separare cu pâlnia"
+    ],
+    "a": 2,
+    "e": "Apa se evaporă."
+   },
+   {
+    "id": "u1f-m5",
+    "at": "ordine",
+    "sec": "ordine",
+    "t": "mcq",
+    "q": "Apa cu ulei se separă cu:",
+    "o": [
+     "pâlnia de separare",
+     "hârtia de filtru",
+     "spirtiera",
+     "mojarul"
+    ],
+    "a": 0,
+    "e": "Lichide nemiscibile."
+   },
+   {
+    "id": "u1f-1",
+    "at": "final",
+    "sec": "eterogene",
+    "t": "mcq",
+    "q": "Decantarea se bazează pe diferența de:",
+    "o": [
+     "culoare",
+     "densitate",
+     "gust",
+     "formă"
+    ],
+    "a": 1,
+    "e": "Solidul mai dens sedimentează."
+   },
+   {
+    "id": "u1f-2",
+    "at": "final",
+    "sec": "eterogene",
+    "t": "match",
+    "q": "Asociază amestecul cu metoda.",
+    "pairs": [
+     [
+      "alcool și praf de cretă",
+      "filtrare"
+     ],
+     [
+      "pietriș și apă",
+      "decantare"
+     ],
+     [
+      "apă și pulbere de cărbune",
+      "filtrare"
+     ],
+     [
+      "apă și ulei",
+      "pâlnie de separare"
+     ]
+    ],
+    "e": "Solid-lichid: decantare sau filtrare; lichide nemiscibile: pâlnie."
+   },
+   {
+    "id": "u1f-3",
+    "at": "final",
+    "sec": "omogene",
+    "t": "tf",
+    "q": "Cristalizarea separă componentele unui amestec omogen solid-lichid.",
+    "a": true,
+    "e": "Apa se evaporă."
+   },
+   {
+    "id": "u1f-4",
+    "at": "final",
+    "sec": "omogene",
+    "t": "mcq",
+    "q": "Distilarea se bazează pe diferența de:",
+    "o": [
+     "densitate",
+     "temperaturi de fierbere",
+     "culoare",
+     "solubilitate"
+    ],
+    "a": 1,
+    "e": "Substanțele fierb la temperaturi diferite."
+   },
+   {
+    "id": "u1f-5",
+    "at": "final",
+    "sec": "omogene",
+    "t": "mcq",
+    "q": "Ce rămâne în balonul de distilare se numește:",
+    "o": [
+     "distilat",
+     "filtrat",
+     "reziduu",
+     "cristal"
+    ],
+    "a": 2,
+    "e": "Distilatul se colectează."
+   },
+   {
+    "id": "u1f-6",
+    "at": "final",
+    "sec": "ordine",
+    "t": "tf",
+    "q": "Decantarea și filtrarea schimbă starea de agregare a componentelor.",
+    "a": false,
+    "e": "Corect: nu o schimbă; cristalizarea și distilarea o schimbă."
+   },
+   {
+    "id": "u1f-7",
+    "at": "final",
+    "sec": "omogene",
+    "t": "mcq",
+    "q": "Din țiței se obțin prin distilare fracționată:",
+    "o": [
+     "numai apă",
+     "benzină, motorină, păcură",
+     "sare",
+     "oțet"
+    ],
+    "a": 1,
+    "e": "Și gaze, petrol lampant."
+   },
+   {
+    "id": "u1f-8",
+    "at": "final",
+    "sec": "ordine",
+    "t": "tf",
+    "q": "Apa cu sare dizolvată se separă prin filtrare simplă.",
+    "a": false,
+    "e": "Corect: sarea dizolvată trece prin filtru; se folosește cristalizarea."
+   }
+  ],
+  "unit": "chimie-7-u1"
+ },
+ "solul": {
+  "title": "Solul – amestec eterogen",
+  "subject": "Chimie",
+  "url": "chimie-7/solul.html",
+  "q": [
+   {
+    "id": "u2b-m1",
+    "at": "compozitie",
+    "sec": "compozitie",
+    "t": "mcq",
+    "q": "Solul este un amestec:",
+    "o": [
+     "omogen",
+     "eterogen",
+     "pur",
+     "gazos"
+    ],
+    "a": 1,
+    "e": "Compoziția diferă de la un loc la altul."
+   },
+   {
+    "id": "u2b-m2",
+    "at": "compozitie",
+    "sec": "compozitie",
+    "t": "tf",
+    "q": "Humusul provine din resturi vegetale și animale descompuse.",
+    "a": true,
+    "e": "Substanță organică."
+   },
+   {
+    "id": "u2b-m3",
+    "at": "compozitie",
+    "sec": "compozitie",
+    "t": "mcq",
+    "q": "Care e componentă minerală a solului?",
+    "o": [
+     "humusul",
+     "calcarul",
+     "apa",
+     "aerul"
+    ],
+    "a": 1,
+    "e": "Calcar, cuarț, gips etc."
+   },
+   {
+    "id": "u2b-m4",
+    "at": "protejare",
+    "sec": "protejare",
+    "t": "num",
+    "q": "Pădurea dă de 10 ori mai mult oxigen decât porumbul. Ce suprafață de porumb înlocuiește 50 m² de pădure (m²)?",
+    "a": 500,
+    "e": "10 · 50 = 500 m²."
+   },
+   {
+    "id": "u2b-1",
+    "at": "final",
+    "sec": "compozitie",
+    "t": "tf",
+    "q": "Solul conține substanțe solide, lichide și gazoase.",
+    "a": true,
+    "e": "Minerale și humus; apă; aer."
+   },
+   {
+    "id": "u2b-2",
+    "at": "final",
+    "sec": "compozitie",
+    "t": "mcq",
+    "q": "Componenta cea mai valoroasă a solului este:",
+    "o": [
+     "nisipul",
+     "humusul",
+     "apa",
+     "cuarțul"
+    ],
+    "a": 1,
+    "e": "Humusul."
+   },
+   {
+    "id": "u2b-3",
+    "at": "final",
+    "sec": "compozitie",
+    "t": "match",
+    "q": "Asociază componenta cu starea ei.",
+    "pairs": [
+     [
+      "substanțe minerale",
+      "solidă"
+     ],
+     [
+      "soluții din sol",
+      "lichidă"
+     ],
+     [
+      "aer din sol",
+      "gazoasă"
+     ]
+    ],
+    "e": "Solul are toate cele trei stări."
+   },
+   {
+    "id": "u2b-4",
+    "at": "final",
+    "sec": "compozitie",
+    "t": "mcq",
+    "q": "Apa din sol:",
+    "o": [
+     "conține săruri, substanțe organice și gaze dizolvate",
+     "e mereu pură",
+     "nu există",
+     "e gaz"
+    ],
+    "a": 0,
+    "e": "Formează soluții, mijloc de transport."
+   },
+   {
+    "id": "u2b-5",
+    "at": "final",
+    "sec": "compozitie",
+    "t": "tf",
+    "q": "Solul rezultă din interacțiunea litosferă–hidrosferă–atmosferă–biosferă.",
+    "a": true,
+    "e": "Definiția din manual."
+   },
+   {
+    "id": "u2b-6",
+    "at": "final",
+    "sec": "protejare",
+    "t": "num",
+    "q": "Ce suprafață de porumb (m²) înlocuiește oxigenul a 120 m² de pădure?",
+    "a": 1200,
+    "e": "10 · 120 = 1200 m²."
+   },
+   {
+    "id": "u2b-7",
+    "at": "final",
+    "sec": "protejare",
+    "t": "mcq",
+    "q": "Poluarea solului:",
+    "o": [
+     "îi îmbunătățește calitățile",
+     "îi deteriorează calitățile",
+     "nu are efect",
+     "îl transformă în apă"
+    ],
+    "a": 1,
+    "e": "Duce la deteriorarea calităților."
+   },
+   {
+    "id": "u2b-8",
+    "at": "final",
+    "sec": "compozitie",
+    "t": "mcq",
+    "q": "Gips, sare gemă și caolin sunt:",
+    "o": [
+     "substanțe organice",
+     "substanțe minerale",
+     "gaze",
+     "microorganisme"
+    ],
+    "a": 1,
+    "e": "Substanțe minerale."
+   }
+  ],
+  "unit": "chimie-7-u2"
+ },
+ "solutiile": {
+  "title": "Soluții",
+  "subject": "Chimie",
+  "url": "chimie-7/solutiile.html",
+  "q": [
+   {
+    "id": "u2d-m1",
+    "at": "solutii",
+    "sec": "solutii",
+    "t": "mcq",
+    "q": "În saramură, solvatul este:",
+    "o": [
+     "apa",
+     "sarea",
+     "aerul",
+     "iodul"
+    ],
+    "a": 1,
+    "e": "Sarea se dizolvă în apă."
+   },
+   {
+    "id": "u2d-m2",
+    "at": "solutii",
+    "sec": "solutii",
+    "t": "tf",
+    "q": "Dizolvarea este un fenomen fizic.",
+    "a": true,
+    "e": "Compoziția substanțelor nu se schimbă."
+   },
+   {
+    "id": "u2d-m3",
+    "at": "solutii",
+    "sec": "solutii",
+    "t": "mcq",
+    "q": "Iodul se dizolvă în:",
+    "o": [
+     "apă",
+     "alcool etilic",
+     "aer",
+     "nisip"
+    ],
+    "a": 1,
+    "e": "Tinctura de iod: iod în alcool."
+   },
+   {
+    "id": "u2d-m4",
+    "at": "factori",
+    "sec": "factori",
+    "t": "tf",
+    "q": "Zahărul pudră se dizolvă mai repede decât zahărul cubic.",
+    "a": true,
+    "e": "Mărunțirea grăbește dizolvarea."
+   },
+   {
+    "id": "u2d-m5",
+    "at": "factori",
+    "sec": "factori",
+    "t": "mcq",
+    "q": "Care NU influențează viteza dizolvării?",
+    "o": [
+     "agitarea",
+     "temperatura",
+     "culoarea paharului",
+     "mărunțirea"
+    ],
+    "a": 2,
+    "e": "Cei trei factori sunt mărunțirea, temperatura, agitarea."
+   },
+   {
+    "id": "u2d-1",
+    "at": "final",
+    "sec": "solutii",
+    "t": "mcq",
+    "q": "Soluția este un amestec:",
+    "o": [
+     "eterogen",
+     "omogen",
+     "pur",
+     "organic"
+    ],
+    "a": 1,
+    "e": "Omogen."
+   },
+   {
+    "id": "u2d-2",
+    "at": "final",
+    "sec": "solutii",
+    "t": "match",
+    "q": "Asociază soluția cu solventul.",
+    "pairs": [
+     [
+      "saramură",
+      "apă"
+     ],
+     [
+      "tinctură de iod",
+      "alcool etilic"
+     ],
+     [
+      "apă carbogazoasă",
+      "apă (cu CO₂ dizolvat)"
+     ]
+    ],
+    "e": "Solventul e componenta în care se dizolvă celălalt."
+   },
+   {
+    "id": "u2d-3",
+    "at": "final",
+    "sec": "solutii",
+    "t": "tf",
+    "q": "Serul fiziologic este o soluție de sare în apă distilată.",
+    "a": true,
+    "e": "Concentrație 0,9%."
+   },
+   {
+    "id": "u2d-4",
+    "at": "final",
+    "sec": "solutii",
+    "t": "mcq",
+    "q": "Soluția apoasă are solventul:",
+    "o": [
+     "alcoolul",
+     "apa",
+     "uleiul",
+     "aerul"
+    ],
+    "a": 1,
+    "e": "Apoasă = apă."
+   },
+   {
+    "id": "u2d-5",
+    "at": "final",
+    "sec": "factori",
+    "t": "mcq",
+    "q": "În apă caldă zahărul se dizolvă:",
+    "o": [
+     "mai greu",
+     "mai repede",
+     "la fel",
+     "deloc"
+    ],
+    "a": 1,
+    "e": "Creșterea temperaturii grăbește dizolvarea solidelor."
+   },
+   {
+    "id": "u2d-6",
+    "at": "final",
+    "sec": "factori",
+    "t": "tf",
+    "q": "Agitarea mărește viteza de deplasare a particulelor.",
+    "a": true,
+    "e": "Și desprinderea lor din solid."
+   },
+   {
+    "id": "u2d-7",
+    "at": "final",
+    "sec": "factori",
+    "t": "mcq",
+    "q": "Apa și iodul formează un amestec:",
+    "o": [
+     "omogen",
+     "eterogen",
+     "pur",
+     "gazos"
+    ],
+    "a": 1,
+    "e": "Iodul nu se dizolvă în apă."
+   },
+   {
+    "id": "u2d-8",
+    "at": "final",
+    "sec": "solutii",
+    "t": "mcq",
+    "q": "Oțetul conține:",
+    "o": [
+     "acid acetic și apă",
+     "iod și alcool",
+     "sare și apă",
+     "zahăr și apă"
+    ],
+    "a": 0,
+    "e": "Acidul acetic e dizolvatul."
+   }
+  ],
+  "unit": "chimie-7-u2"
+ },
+ "substantele-in-natura": {
+  "title": "Recapitulare: Chimia și viața. Substanțele în natură",
+  "subject": "Chimie",
+  "url": "chimie-7/substantele-in-natura.html",
+  "q": [
+   {
+    "id": "u1z-m1",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Densitatea se calculează cu:",
+    "o": [
+     "m · V",
+     "m / V",
+     "V / m",
+     "m + V"
+    ],
+    "a": 1,
+    "e": "ρ = m / V."
+   },
+   {
+    "id": "u1z-m2",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Amestecul fierbe la aceeași temperatură ca substanța pură.",
+    "a": false,
+    "e": "Corect: temperatura de fierbere diferă."
+   },
+   {
+    "id": "u1z-m3",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Pentru cărbune pisat, sare și apă prima metodă este:",
+    "o": [
+     "cristalizarea",
+     "filtrarea",
+     "distilarea",
+     "sublimarea"
+    ],
+    "a": 1,
+    "e": "Cărbunele rămâne pe filtru."
+   },
+   {
+    "id": "u1z-m4",
+    "at": "test",
+    "sec": "test",
+    "t": "num",
+    "q": "Se topesc 100 g aliaj cu 90% Fe și 100 g aliaj cu 100% Fe. Procentul de Fe (%):",
+    "a": 95,
+    "e": "(90 + 100) / 200 · 100 = 95%."
+   },
+   {
+    "id": "u1z-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Cuprul, fierul, aluminiul sunt substanțe:",
+    "o": [
+     "organice",
+     "anorganice",
+     "amestecuri",
+     "corpuri"
+    ],
+    "a": 1,
+    "e": "Anorganice."
+   },
+   {
+    "id": "u1z-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Fenomenele chimice modifică compoziția substanțelor.",
+    "a": true,
+    "e": "Reacții chimice."
+   },
+   {
+    "id": "u1z-3",
+    "at": "final",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Asociază metoda cu amestecul.",
+    "pairs": [
+     [
+      "decantare",
+      "nisip și apă"
+     ],
+     [
+      "cristalizare",
+      "sare dizolvată în apă"
+     ],
+     [
+      "distilare",
+      "alcool și apă"
+     ],
+     [
+      "pâlnie de separare",
+      "apă și ulei"
+     ]
+    ],
+    "e": "Fiecare metodă potrivită proprietăților."
+   },
+   {
+    "id": "u1z-4",
+    "at": "final",
+    "sec": "tabel",
+    "t": "num",
+    "q": "Din 2,50 g de probă, 0,50 g sunt impurități. Puritatea (%):",
+    "a": 80,
+    "e": "2,00 / 2,50 · 100 = 80%."
+   },
+   {
+    "id": "u1z-5",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Arderea zahărului (carbonizarea) este un fenomen:",
+    "o": [
+     "fizic",
+     "chimic",
+     "optic",
+     "magnetic"
+    ],
+    "a": 1,
+    "e": "Se obține o substanță neagră."
+   },
+   {
+    "id": "u1z-6",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Filtrarea separă componentele unui amestec omogen.",
+    "a": false,
+    "e": "Corect: filtrarea se folosește la amestecuri eterogene solid-lichid."
+   },
+   {
+    "id": "u1z-7",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Starea de agregare a apei la 25 °C este:",
+    "o": [
+     "solidă",
+     "lichidă",
+     "gazoasă",
+     "plasmă"
+    ],
+    "a": 1,
+    "e": "Lichidă (apa îngheață la 0 °C)."
+   },
+   {
+    "id": "u1z-8",
+    "at": "final",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Un obiect folosit ca material poate fi alcătuit dintr-un amestec.",
+    "a": true,
+    "e": "Bronzul e aliaj, deci amestec."
+   }
+  ],
+  "unit": "chimie-7-u1"
  },
  "tabelul": {
   "title": "Tabelul periodic al elementelor. Relația dintre structura învelișului de electroni și poziția ocupată de element în Tabelul periodic",
@@ -9347,6 +11599,217 @@ window.BANK = {
   ],
   "unit": "engleza-7-u4"
  },
+ "blog-entry": {
+  "title": "Writing: A blog entry",
+  "subject": "Limba engleză",
+  "url": "engleza-7/blog-entry.html",
+  "q": [
+   {
+    "id": "e6j-m1",
+    "at": "structura",
+    "sec": "structura",
+    "t": "mcq",
+    "q": "Ce vine imediat după titlu?",
+    "o": [
+     "saluți cititorii și spui subiectul",
+     "invitația",
+     "părerea",
+     "bibliografia"
+    ],
+    "a": 0,
+    "e": "Intro."
+   },
+   {
+    "id": "e6j-m2",
+    "at": "structura",
+    "sec": "structura",
+    "t": "tf",
+    "q": "Un blog entry conține și părerea autorului.",
+    "a": true,
+    "e": "I think…"
+   },
+   {
+    "id": "e6j-m3",
+    "at": "model",
+    "sec": "model",
+    "t": "mcq",
+    "q": "„They have been playing together for six years.” Timpul este…",
+    "o": [
+     "present perfect continuous",
+     "present simple",
+     "past simple",
+     "future"
+    ],
+    "a": 0,
+    "e": "have been playing."
+   },
+   {
+    "id": "e6j-m4",
+    "at": "model",
+    "sec": "model",
+    "t": "mcq",
+    "q": "Cum dai o sugestie cititorilor?",
+    "o": [
+     "You should check them out.",
+     "You are check them.",
+     "They check you out.",
+     "Out check them."
+    ],
+    "a": 0,
+    "e": "Should + verb."
+   },
+   {
+    "id": "e6j-m5",
+    "at": "plan",
+    "sec": "plan",
+    "t": "mcq",
+    "q": "Câte cuvinte are textul cerut?",
+    "o": [
+     "aproximativ 80",
+     "200",
+     "10",
+     "1000"
+    ],
+    "a": 0,
+    "e": "About 80 words."
+   },
+   {
+    "id": "e6j-m6",
+    "at": "plan",
+    "sec": "plan",
+    "t": "mcq",
+    "q": "Primul pas e să…",
+    "o": [
+     "notezi informațiile",
+     "scrii concluzia",
+     "șterși titlul",
+     "cânți"
+    ],
+    "a": 0,
+    "e": "Notes first."
+   },
+   {
+    "id": "e6j-1",
+    "at": "final",
+    "sec": "structura",
+    "t": "mcq",
+    "q": "Care e titlul potrivit?",
+    "o": [
+     "Music bands I've recently discovered",
+     "Dear Sir,",
+     "The end",
+     "Hello"
+    ],
+    "a": 0,
+    "e": "Titlu despre subiect."
+   },
+   {
+    "id": "e6j-2",
+    "at": "final",
+    "sec": "structura",
+    "t": "tf",
+    "q": "Invitația către cititori vine la început.",
+    "a": false,
+    "e": "Vine la sfârșit."
+   },
+   {
+    "id": "e6j-3",
+    "at": "final",
+    "sec": "model",
+    "t": "mcq",
+    "q": "„I can't believe I didn't find them earlier!” exprimă…",
+    "o": [
+     "surpriză",
+     "plictiseală",
+     "supărare",
+     "teamă"
+    ],
+    "a": 0,
+    "e": "Surprise."
+   },
+   {
+    "id": "e6j-4",
+    "at": "final",
+    "sec": "model",
+    "t": "mcq",
+    "q": "Care propoziție spune rezultatul?",
+    "o": [
+     "They have released two albums.",
+     "They have been playing for six years.",
+     "They play folk.",
+     "They are from Cork."
+    ],
+    "a": 0,
+    "e": "Rezultat: albume."
+   },
+   {
+    "id": "e6j-5",
+    "at": "final",
+    "sec": "plan",
+    "t": "mcq",
+    "q": "„They ___ playing together since 2018.”",
+    "o": [
+     "have been",
+     "has been",
+     "are being",
+     "been"
+    ],
+    "a": 0,
+    "e": "They → have been."
+   },
+   {
+    "id": "e6j-6",
+    "at": "final",
+    "sec": "plan",
+    "t": "mcq",
+    "q": "Care e o sugestie?",
+    "o": [
+     "You should definitely listen to them.",
+     "They listen to you.",
+     "I listened yesterday.",
+     "He likes them."
+    ],
+    "a": 0,
+    "e": "Should."
+   },
+   {
+    "id": "e6j-7",
+    "at": "final",
+    "sec": "plan",
+    "t": "match",
+    "q": "Potrivește expresia cu rolul.",
+    "pairs": [
+     [
+      "I think…",
+      "părere"
+     ],
+     [
+      "You should check them out",
+      "sugestie"
+     ],
+     [
+      "They are from Cork",
+      "informație"
+     ],
+     [
+      "Hi!",
+      "salut"
+     ]
+    ],
+    "e": "Funcțiile expresiilor."
+   },
+   {
+    "id": "e6j-8",
+    "at": "final",
+    "sec": "plan",
+    "t": "tf",
+    "q": "Majusculele se folosesc la numele trupelor.",
+    "a": true,
+    "e": "Proper nouns."
+   }
+  ],
+  "unit": "engleza-7-u6"
+ },
  "brain-change": {
   "title": "Reading: Learning is brain change",
   "subject": "Limba engleză",
@@ -9967,6 +12430,223 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u4"
+ },
+ "following-dreams": {
+  "title": "Values: Following your dreams",
+  "subject": "Limba engleză",
+  "url": "engleza-7/following-dreams.html",
+  "q": [
+   {
+    "id": "e6d-m1",
+    "at": "visuri",
+    "sec": "visuri",
+    "t": "mcq",
+    "q": "„I'd love to…” înseamnă…",
+    "o": [
+     "mi-ar plăcea foarte mult să…",
+     "nu vreau să…",
+     "am iubit să…",
+     "trebuie să…"
+    ],
+    "a": 0,
+    "e": "I'd love to = mi-ar plăcea mult."
+   },
+   {
+    "id": "e6d-m2",
+    "at": "visuri",
+    "sec": "visuri",
+    "t": "mcq",
+    "q": "„Professionally” înseamnă…",
+    "o": [
+     "ca profesionist",
+     "amuzant",
+     "în secret",
+     "repede"
+    ],
+    "a": 0,
+    "e": "Professional = profesionist."
+   },
+   {
+    "id": "e6d-m3",
+    "at": "sfaturi",
+    "sec": "sfaturi",
+    "t": "mcq",
+    "q": "Care e corect?",
+    "o": [
+     "She should practise.",
+     "She should to practise.",
+     "She shoulds practise.",
+     "She should practising."
+    ],
+    "a": 0,
+    "e": "Should + verb simplu."
+   },
+   {
+    "id": "e6d-m4",
+    "at": "sfaturi",
+    "sec": "sfaturi",
+    "t": "mcq",
+    "q": "„How about ___ a competition?”",
+    "o": [
+     "entering",
+     "enter",
+     "to enter",
+     "enters"
+    ],
+    "a": 0,
+    "e": "How about + -ing."
+   },
+   {
+    "id": "e6d-m5",
+    "at": "sfaturi",
+    "sec": "sfaturi",
+    "t": "tf",
+    "q": "După „Why don't you” verbul primește „to”.",
+    "a": false,
+    "e": "Why don't you practise?"
+   },
+   {
+    "id": "e6d-m6",
+    "at": "dialog",
+    "sec": "dialog",
+    "t": "mcq",
+    "q": "Care replică arată dezacord politicos?",
+    "o": [
+     "I don't think that's a good idea.",
+     "That's a good idea.",
+     "Let's do that.",
+     "OK."
+    ],
+    "a": 0,
+    "e": "Dezacord politicos."
+   },
+   {
+    "id": "e6d-1",
+    "at": "final",
+    "sec": "visuri",
+    "t": "match",
+    "q": "Potrivește visul cu persoana.",
+    "pairs": [
+     [
+      "Jessie",
+      "an exhibition of her work"
+     ],
+     [
+      "Kylie",
+      "to be in a play"
+     ],
+     [
+      "David",
+      "to play football professionally"
+     ],
+     [
+      "Lance",
+      "to get his book published"
+     ]
+    ],
+    "e": "Visurile din lecție."
+   },
+   {
+    "id": "e6d-2",
+    "at": "final",
+    "sec": "visuri",
+    "t": "mcq",
+    "q": "Lance vrea…",
+    "o": [
+     "să-și publice cartea",
+     "să joace într-o piesă",
+     "să picteze",
+     "să cânte"
+    ],
+    "a": 0,
+    "e": "Get it published."
+   },
+   {
+    "id": "e6d-3",
+    "at": "final",
+    "sec": "sfaturi",
+    "t": "mcq",
+    "q": "Care sfat e potrivit pentru David?",
+    "o": [
+     "David should join a football club.",
+     "David shouldn't practise.",
+     "David should stop.",
+     "David joins a club."
+    ],
+    "a": 0,
+    "e": "Should + join."
+   },
+   {
+    "id": "e6d-4",
+    "at": "final",
+    "sec": "sfaturi",
+    "t": "mcq",
+    "q": "Completează: „___ don't you ask your teacher?”",
+    "o": [
+     "Why",
+     "What",
+     "How",
+     "Who"
+    ],
+    "a": 0,
+    "e": "Why don't you…?"
+   },
+   {
+    "id": "e6d-5",
+    "at": "final",
+    "sec": "sfaturi",
+    "t": "tf",
+    "q": "„You could send your book to a publisher” este o sugestie.",
+    "a": true,
+    "e": "Could = sugestie."
+   },
+   {
+    "id": "e6d-6",
+    "at": "final",
+    "sec": "sfaturi",
+    "t": "mcq",
+    "q": "Cum propui ceva pentru amândoi?",
+    "o": [
+     "Let's ask him.",
+     "You ask him.",
+     "I ask him.",
+     "Asking him."
+    ],
+    "a": 0,
+    "e": "Let's + verb."
+   },
+   {
+    "id": "e6d-7",
+    "at": "final",
+    "sec": "dialog",
+    "t": "mcq",
+    "q": "Care replică potrivește după „He doesn't like reading”?",
+    "o": [
+     "Then how about a T-shirt?",
+     "He is reading.",
+     "I read it.",
+     "Yes, I do."
+    ],
+    "a": 0,
+    "e": "O nouă propunere, după o obiecție."
+   },
+   {
+    "id": "e6d-8",
+    "at": "final",
+    "sec": "dialog",
+    "t": "mcq",
+    "q": "Care replică potrivești după „Why don't we get him a present?”",
+    "o": [
+     "I think that's a great idea. But what?",
+     "I got him a present.",
+     "I get a present.",
+     "Yes, he does."
+    ],
+    "a": 0,
+    "e": "Acord + întrebare."
+   }
+  ],
+  "unit": "engleza-7-u6"
  },
  "for-since": {
   "title": "Grammar: Present perfect with for and since",
@@ -10816,6 +13496,223 @@ window.BANK = {
   ],
   "unit": "engleza-7-u5"
  },
+ "making-music": {
+  "title": "Vocabulary: Making music",
+  "subject": "Limba engleză",
+  "url": "engleza-7/making-music.html",
+  "q": [
+   {
+    "id": "e6c-m1",
+    "at": "povestea",
+    "sec": "povestea",
+    "t": "mcq",
+    "q": "„Release a single” înseamnă…",
+    "o": [
+     "a lansa un single",
+     "a înregistra un single",
+     "a descărca un single",
+     "a șterge un single"
+    ],
+    "a": 0,
+    "e": "Release = a lansa."
+   },
+   {
+    "id": "e6c-m2",
+    "at": "povestea",
+    "sec": "povestea",
+    "t": "mcq",
+    "q": "Ce înseamnă „gig”?",
+    "o": [
+     "concert",
+     "cântec",
+     "chitară",
+     "album"
+    ],
+    "a": 0,
+    "e": "Gig = concert."
+   },
+   {
+    "id": "e6c-m3",
+    "at": "povestea",
+    "sec": "povestea",
+    "t": "mcq",
+    "q": "Prima etapă din povestea trupei:",
+    "o": [
+     "writes songs",
+     "goes on tour",
+     "wins a competition",
+     "releases a single"
+    ],
+    "a": 0,
+    "e": "Pornește de la cântece."
+   },
+   {
+    "id": "e6c-m4",
+    "at": "ordine",
+    "sec": "ordine",
+    "t": "tf",
+    "q": "„Record” și „release” înseamnă același lucru.",
+    "a": false,
+    "e": "Record = înregistrezi; release = lansezi."
+   },
+   {
+    "id": "e6c-m5",
+    "at": "ordine",
+    "sec": "ordine",
+    "t": "mcq",
+    "q": "„They ___ the competition and won a day in a studio.”",
+    "o": [
+     "entered",
+     "enters",
+     "entering",
+     "to enter"
+    ],
+    "a": 0,
+    "e": "Trecut: entered."
+   },
+   {
+    "id": "e6c-m6",
+    "at": "intrebari",
+    "sec": "intrebari",
+    "t": "mcq",
+    "q": "Cum întrebi cine scrie cântecele?",
+    "o": [
+     "Who writes the songs?",
+     "Who the songs writes?",
+     "What writes the songs?",
+     "Who write the songs?"
+    ],
+    "a": 0,
+    "e": "Who writes the songs?"
+   },
+   {
+    "id": "e6c-1",
+    "at": "final",
+    "sec": "povestea",
+    "t": "match",
+    "q": "Potrivește verbul cu sensul.",
+    "pairs": [
+     [
+      "write songs",
+      "a scrie cântece"
+     ],
+     [
+      "go on tour",
+      "a pleca în turneu"
+     ],
+     [
+      "download",
+      "a descărca"
+     ],
+     [
+      "record",
+      "a înregistra"
+     ]
+    ],
+    "e": "Verbe din vocabular."
+   },
+   {
+    "id": "e6c-2",
+    "at": "final",
+    "sec": "povestea",
+    "t": "mcq",
+    "q": "„She puts an advert in the paper to ___ a band.”",
+    "o": [
+     "start",
+     "release",
+     "win",
+     "download"
+    ],
+    "a": 0,
+    "e": "Start a band."
+   },
+   {
+    "id": "e6c-3",
+    "at": "final",
+    "sec": "povestea",
+    "t": "mcq",
+    "q": "„Next month they are ___ on tour.”",
+    "o": [
+     "going",
+     "go",
+     "gone",
+     "goes"
+    ],
+    "a": 0,
+    "e": "Are going."
+   },
+   {
+    "id": "e6c-4",
+    "at": "final",
+    "sec": "ordine",
+    "t": "mcq",
+    "q": "Ce faci după ce ai înregistrat un single?",
+    "o": [
+     "îl lansezi (release)",
+     "îl înregistrezi din nou",
+     "pleci în turneu imediat fără el",
+     "îl uiți"
+    ],
+    "a": 0,
+    "e": "Record, apoi release."
+   },
+   {
+    "id": "e6c-5",
+    "at": "final",
+    "sec": "ordine",
+    "t": "tf",
+    "q": "„The single is already in the charts” înseamnă că piesa e deja în topuri.",
+    "a": true,
+    "e": "Charts = topuri."
+   },
+   {
+    "id": "e6c-6",
+    "at": "final",
+    "sec": "ordine",
+    "t": "mcq",
+    "q": "Care e prima etapă într-o carieră de trupă?",
+    "o": [
+     "write songs",
+     "go on tour",
+     "win a competition",
+     "be in the charts"
+    ],
+    "a": 0,
+    "e": "Începi cu cântecele."
+   },
+   {
+    "id": "e6c-7",
+    "at": "final",
+    "sec": "intrebari",
+    "t": "mcq",
+    "q": "„Have you ___ any of their songs?”",
+    "o": [
+     "downloaded",
+     "download",
+     "downloading",
+     "downloads"
+    ],
+    "a": 0,
+    "e": "Present perfect: downloaded."
+   },
+   {
+    "id": "e6c-8",
+    "at": "final",
+    "sec": "intrebari",
+    "t": "mcq",
+    "q": "„Radio stations have been ___ it loads.”",
+    "o": [
+     "playing",
+     "play",
+     "played",
+     "plays"
+    ],
+    "a": 0,
+    "e": "Present perfect continuous."
+   }
+  ],
+  "unit": "engleza-7-u6"
+ },
  "messages": {
   "title": "Reading: Messages, notes, posts and emails",
   "subject": "Limba engleză",
@@ -11026,6 +13923,847 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u5"
+ },
+ "music-and-me": {
+  "title": "Self-esteem: Music and me",
+  "subject": "Limba engleză",
+  "url": "engleza-7/music-and-me.html",
+  "q": [
+   {
+    "id": "e6e-m1",
+    "at": "sentimente",
+    "sec": "sentimente",
+    "t": "mcq",
+    "q": "Cum întrebi dacă cineva e bine?",
+    "o": [
+     "Are you OK?",
+     "Are you ok you?",
+     "How you are okay?",
+     "Do you OK?"
+    ],
+    "a": 0,
+    "e": "Are you OK?"
+   },
+   {
+    "id": "e6e-m2",
+    "at": "sentimente",
+    "sec": "sentimente",
+    "t": "mcq",
+    "q": "„Worried” înseamnă…",
+    "o": [
+     "îngrijorat",
+     "încântat",
+     "obosit",
+     "plictisit"
+    ],
+    "a": 0,
+    "e": "Worried = îngrijorat."
+   },
+   {
+    "id": "e6e-m3",
+    "at": "sentimente",
+    "sec": "sentimente",
+    "t": "mcq",
+    "q": "„Music makes me ___ better.”",
+    "o": [
+     "feel",
+     "to feel",
+     "feeling",
+     "feels"
+    ],
+    "a": 0,
+    "e": "make me + verb simplu."
+   },
+   {
+    "id": "e6e-m4",
+    "at": "muzica-mea",
+    "sec": "muzica-mea",
+    "t": "mcq",
+    "q": "„Lyrics” sunt…",
+    "o": [
+     "versurile unui cântec",
+     "melodia",
+     "trupa",
+     "instrumentele"
+    ],
+    "a": 0,
+    "e": "Lyrics = versuri."
+   },
+   {
+    "id": "e6e-m5",
+    "at": "muzica-mea",
+    "sec": "muzica-mea",
+    "t": "mcq",
+    "q": "„Taste in music” înseamnă…",
+    "o": [
+     "gust muzical",
+     "sunetul unui instrument",
+     "mâncarea de la concert",
+     "un premiu"
+    ],
+    "a": 0,
+    "e": "Taste = gust."
+   },
+   {
+    "id": "e6e-m6",
+    "at": "ascultare",
+    "sec": "ascultare",
+    "t": "mcq",
+    "q": "Ce întrebare e despre loc?",
+    "o": [
+     "Where do you hear new music?",
+     "When do you listen to music?",
+     "How do you feel?",
+     "Who writes the songs?"
+    ],
+    "a": 0,
+    "e": "Where = unde."
+   },
+   {
+    "id": "e6e-1",
+    "at": "final",
+    "sec": "sentimente",
+    "t": "match",
+    "q": "Potrivește expresia cu sensul.",
+    "pairs": [
+     [
+      "What's wrong?",
+      "Ce s-a întâmplat?"
+     ],
+     [
+      "You look sad.",
+      "Pari trist."
+     ],
+     [
+      "I feel excited.",
+      "Mă simt încântat."
+     ],
+     [
+      "I'm feeling down.",
+      "Mă simt deprimat."
+     ]
+    ],
+    "e": "Expresii despre sentimente."
+   },
+   {
+    "id": "e6e-2",
+    "at": "final",
+    "sec": "sentimente",
+    "t": "mcq",
+    "q": "Care e întrebarea corectă?",
+    "o": [
+     "How do you feel?",
+     "How you feel?",
+     "How feel you?",
+     "How do you feeling?"
+    ],
+    "a": 0,
+    "e": "How do you feel?"
+   },
+   {
+    "id": "e6e-3",
+    "at": "final",
+    "sec": "sentimente",
+    "t": "tf",
+    "q": "„Music makes me to feel better” este corectă.",
+    "a": false,
+    "e": "Corect: Music makes me feel better."
+   },
+   {
+    "id": "e6e-4",
+    "at": "final",
+    "sec": "muzica-mea",
+    "t": "mcq",
+    "q": "„Memories” înseamnă…",
+    "o": [
+     "amintiri",
+     "muzică",
+     "sentimente",
+     "versuri"
+    ],
+    "a": 0,
+    "e": "Memories = amintiri."
+   },
+   {
+    "id": "e6e-5",
+    "at": "final",
+    "sec": "muzica-mea",
+    "t": "mcq",
+    "q": "„Music mad” înseamnă…",
+    "o": [
+     "pasionat de muzică",
+     "supărat din cauza muzicii",
+     "nebun",
+     "muzician profesionist"
+    ],
+    "a": 0,
+    "e": "Mad aici = foarte pasionat."
+   },
+   {
+    "id": "e6e-6",
+    "at": "final",
+    "sec": "muzica-mea",
+    "t": "tf",
+    "q": "„Lyrics” și „melody” înseamnă același lucru.",
+    "a": false,
+    "e": "Lyrics = versuri; melody = melodie."
+   },
+   {
+    "id": "e6e-7",
+    "at": "final",
+    "sec": "ascultare",
+    "t": "mcq",
+    "q": "„I get music from friends.” Aici „get” înseamnă…",
+    "o": [
+     "obțin",
+     "scriu",
+     "uit",
+     "dau"
+    ],
+    "a": 0,
+    "e": "Get = a obține."
+   },
+   {
+    "id": "e6e-8",
+    "at": "final",
+    "sec": "ascultare",
+    "t": "mcq",
+    "q": "Întrebarea „When do you listen to music?” cere…",
+    "o": [
+     "un moment",
+     "un loc",
+     "o persoană",
+     "un preț"
+    ],
+    "a": 0,
+    "e": "When = când."
+   }
+  ],
+  "unit": "engleza-7-u6"
+ },
+ "music-forum": {
+  "title": "Reading: Singer songwriter, any suggestions?",
+  "subject": "Limba engleză",
+  "url": "engleza-7/music-forum.html",
+  "q": [
+   {
+    "id": "e6a-m1",
+    "at": "genuri",
+    "sec": "genuri",
+    "t": "mcq",
+    "q": "„Opera” în română este…",
+    "o": [
+     "operă",
+     "orchestră",
+     "concert",
+     "cântec"
+    ],
+    "a": 0,
+    "e": "Opera = operă."
+   },
+   {
+    "id": "e6a-m2",
+    "at": "genuri",
+    "sec": "genuri",
+    "t": "mcq",
+    "q": "Cum spui că nu suporți rap-ul?",
+    "o": [
+     "I can't stand rap.",
+     "I love rap.",
+     "I've never rap.",
+     "I stand rap."
+    ],
+    "a": 0,
+    "e": "I can't stand = nu suport."
+   },
+   {
+    "id": "e6a-m3",
+    "at": "genuri",
+    "sec": "genuri",
+    "t": "tf",
+    "q": "Se spune „I like the jazz” când vorbești în general despre jazz.",
+    "a": false,
+    "e": "Fără articol: I like jazz."
+   },
+   {
+    "id": "e6a-m4",
+    "at": "forum",
+    "sec": "forum",
+    "t": "mcq",
+    "q": "Care e un risc al concursului TV?",
+    "o": [
+     "concurență puternică, un singur câștigător",
+     "nu poți cânta",
+     "nu există public",
+     "costă o sută de lire"
+    ],
+    "a": 0,
+    "e": "Competition is strong and there can be only one winner."
+   },
+   {
+    "id": "e6a-m5",
+    "at": "forum",
+    "sec": "forum",
+    "t": "mcq",
+    "q": "„Street performing” înseamnă…",
+    "o": [
+     "a cânta sau a face spectacol pe stradă",
+     "a conduce pe stradă",
+     "a studia muzica",
+     "a vinde discuri"
+    ],
+    "a": 0,
+    "e": "Street = stradă; performing = a cânta/prezenta."
+   },
+   {
+    "id": "e6a-m6",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Ce fel de emisiuni sunt The X Factor și The Voice?",
+    "o": [
+     "TV talent shows",
+     "jocuri video",
+     "știri",
+     "filme"
+    ],
+    "a": 0,
+    "e": "Concursuri de talente la televizor."
+   },
+   {
+    "id": "e6a-1",
+    "at": "final",
+    "sec": "genuri",
+    "t": "match",
+    "q": "Potrivește genul cu sensul.",
+    "pairs": [
+     [
+      "opera",
+      "operă"
+     ],
+     [
+      "dance music",
+      "muzică de dans"
+     ],
+     [
+      "jazz",
+      "jazz"
+     ],
+     [
+      "pop",
+      "pop"
+     ]
+    ],
+    "e": "Genuri muzicale din manual."
+   },
+   {
+    "id": "e6a-2",
+    "at": "final",
+    "sec": "genuri",
+    "t": "mcq",
+    "q": "Cum spui că nu ai ascultat niciodată jazz?",
+    "o": [
+     "I've never listened to jazz.",
+     "I never listen to the jazz.",
+     "I listen never jazz.",
+     "I haven't never jazz."
+    ],
+    "a": 0,
+    "e": "I've never listened to + gen."
+   },
+   {
+    "id": "e6a-3",
+    "at": "final",
+    "sec": "forum",
+    "t": "tf",
+    "q": "Textul spune că un concurs TV garantează faima pe termen lung.",
+    "a": false,
+    "e": "There is no guarantee…"
+   },
+   {
+    "id": "e6a-4",
+    "at": "final",
+    "sec": "forum",
+    "t": "mcq",
+    "q": "„A local following” înseamnă…",
+    "o": [
+     "public fidel din zona ta",
+     "un apel local",
+     "un traseu",
+     "o piesă"
+    ],
+    "a": 0,
+    "e": "Following = oameni care te urmăresc."
+   },
+   {
+    "id": "e6a-5",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Pe ce loc a ieșit One Direction la The X Factor 2010?",
+    "o": [
+     "pe locul trei",
+     "pe locul unu",
+     "pe locul zece",
+     "nu a participat"
+    ],
+    "a": 0,
+    "e": "They came third."
+   },
+   {
+    "id": "e6a-6",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Primul mixtape al lui The Weeknd s-a numit House of Balloons.",
+    "a": true,
+    "e": "House of Balloons, 2011."
+   },
+   {
+    "id": "e6a-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "În ce an a câștigat Leona Lewis The X Factor (după surse actuale)?",
+    "o": [
+     "2006",
+     "2007",
+     "2004",
+     "2010"
+    ],
+    "a": 0,
+    "e": "Manualul spune 2007; sursele spun 2006. La test scrii ce cere manualul."
+   },
+   {
+    "id": "e6a-8",
+    "at": "final",
+    "sec": "forum",
+    "t": "mcq",
+    "q": "„There can be only one winner” înseamnă…",
+    "o": [
+     "poate câștiga doar unul",
+     "toți câștigă",
+     "nu câștigă nimeni",
+     "sunt doi câștigători"
+    ],
+    "a": 0,
+    "e": "Only one winner."
+   }
+  ],
+  "unit": "engleza-7-u6"
+ },
+ "music-of-ireland": {
+  "title": "Culture: The music of Ireland",
+  "subject": "Limba engleză",
+  "url": "engleza-7/music-of-ireland.html",
+  "q": [
+   {
+    "id": "e6i-m1",
+    "at": "traditie",
+    "sec": "traditie",
+    "t": "mcq",
+    "q": "„Bard” este…",
+    "o": [
+     "cântăreț-poet",
+     "o tobă",
+     "un instrument",
+     "o monedă"
+    ],
+    "a": 0,
+    "e": "Bard = cântăreț-poet."
+   },
+   {
+    "id": "e6i-m2",
+    "at": "traditie",
+    "sec": "traditie",
+    "t": "mcq",
+    "q": "„By heart” înseamnă…",
+    "o": [
+     "pe de rost",
+     "cu mult drag",
+     "repede",
+     "tare"
+    ],
+    "a": 0,
+    "e": "Pe de rost."
+   },
+   {
+    "id": "e6i-m3",
+    "at": "traditie",
+    "sec": "traditie",
+    "t": "tf",
+    "q": "Harpa apare pe monedele irlandeze de euro.",
+    "a": true,
+    "e": "ECB."
+   },
+   {
+    "id": "e6i-m4",
+    "at": "instrumente",
+    "sec": "instrumente",
+    "t": "mcq",
+    "q": "Care instrument e din metal, cu șase găuri?",
+    "o": [
+     "the tin whistle",
+     "the fiddle",
+     "the bodhrán",
+     "the harp"
+    ],
+    "a": 0,
+    "e": "Tin whistle."
+   },
+   {
+    "id": "e6i-m5",
+    "at": "instrumente",
+    "sec": "instrumente",
+    "t": "mcq",
+    "q": "Bodhrán-ul este…",
+    "o": [
+     "o tobă",
+     "o vioară",
+     "un cimpoi",
+     "o chitară"
+    ],
+    "a": 0,
+    "e": "Frame drum."
+   },
+   {
+    "id": "e6i-m6",
+    "at": "romania",
+    "sec": "romania",
+    "t": "mcq",
+    "q": "Care instrument românesc e de suflat?",
+    "o": [
+     "fluierul",
+     "cobza",
+     "țambalul",
+     "harpa"
+    ],
+    "a": 0,
+    "e": "Fluier = wind."
+   },
+   {
+    "id": "e6i-1",
+    "at": "final",
+    "sec": "traditie",
+    "t": "match",
+    "q": "Potrivește termenul cu sensul.",
+    "pairs": [
+     [
+      "oral tradition",
+      "tradiție orală"
+     ],
+     [
+      "bard",
+      "cântăreț-poet"
+     ],
+     [
+      "harp",
+      "harpă"
+     ],
+     [
+      "by heart",
+      "pe de rost"
+     ]
+    ],
+    "e": "Termeni din lecție."
+   },
+   {
+    "id": "e6i-2",
+    "at": "final",
+    "sec": "traditie",
+    "t": "mcq",
+    "q": "Cum se cântă la harpă?",
+    "o": [
+     "vertical",
+     "orizontal",
+     "doar în picioare",
+     "întors"
+    ],
+    "a": 0,
+    "e": "Played vertically."
+   },
+   {
+    "id": "e6i-3",
+    "at": "final",
+    "sec": "traditie",
+    "t": "mcq",
+    "q": "Manualul spune că celții au ajuns în Irlanda în…",
+    "o": [
+     "500 AD",
+     "500 BC",
+     "1500",
+     "2000"
+    ],
+    "a": 0,
+    "e": "La test: 500 AD (manual)."
+   },
+   {
+    "id": "e6i-4",
+    "at": "final",
+    "sec": "instrumente",
+    "t": "tf",
+    "q": "Uilleann pipes se umflă cu gura.",
+    "a": false,
+    "e": "Se umflă cu un burduf, ținut sub braț."
+   },
+   {
+    "id": "e6i-5",
+    "at": "final",
+    "sec": "instrumente",
+    "t": "mcq",
+    "q": "Un „céilí” este…",
+    "o": [
+     "o seară de dansuri populare",
+     "o tobă",
+     "o monedă",
+     "un cântec"
+    ],
+    "a": 0,
+    "e": "Folk-dance get-together."
+   },
+   {
+    "id": "e6i-6",
+    "at": "final",
+    "sec": "instrumente",
+    "t": "mcq",
+    "q": "Fiddle-ul diferă de vioara clasică prin…",
+    "o": [
+     "stilul de cântat",
+     "numărul de corzi",
+     "material",
+     "mărime"
+    ],
+    "a": 0,
+    "e": "Playing style."
+   },
+   {
+    "id": "e6i-7",
+    "at": "final",
+    "sec": "romania",
+    "t": "mcq",
+    "q": "Categoria „percussion” include…",
+    "o": [
+     "bodhrán",
+     "fiddle",
+     "tin whistle",
+     "harp"
+    ],
+    "a": 0,
+    "e": "Percussion = tobe."
+   },
+   {
+    "id": "e6i-8",
+    "at": "final",
+    "sec": "romania",
+    "t": "tf",
+    "q": "Naiul e un instrument de suflat.",
+    "a": true,
+    "e": "Wind instrument."
+   }
+  ],
+  "unit": "engleza-7-u6"
+ },
+ "my-life-in-music": {
+  "title": "Recapitulare: My life in music",
+  "subject": "Limba engleză",
+  "url": "engleza-7/my-life-in-music.html",
+  "q": [
+   {
+    "id": "e6z-m1",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Cum se numește forma „have been playing”?",
+    "o": [
+     "present perfect continuous",
+     "past simple",
+     "present simple",
+     "future"
+    ],
+    "a": 0,
+    "e": "have been + -ing."
+   },
+   {
+    "id": "e6z-m2",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Cu „How many…?” folosim de obicei…",
+    "o": [
+     "present perfect simple",
+     "present perfect continuous",
+     "past continuous",
+     "future"
+    ],
+    "a": 0,
+    "e": "Rezultat/număr."
+   },
+   {
+    "id": "e6z-m3",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "„Find out” înseamnă „a afla”.",
+    "a": true,
+    "e": "Find out."
+   },
+   {
+    "id": "e6z-m4",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„We have ___ playing in this band.”",
+    "o": [
+     "been",
+     "be",
+     "being",
+     "was"
+    ],
+    "a": 0,
+    "e": "have been playing."
+   },
+   {
+    "id": "e6z-m5",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Care e o propunere?",
+    "o": [
+     "How about a T-shirt?",
+     "He likes T-shirts.",
+     "I bought a T-shirt.",
+     "T-shirt is red."
+    ],
+    "a": 0,
+    "e": "How about…?"
+   },
+   {
+    "id": "e6z-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "„I've been waiting ___ nine o'clock.”",
+    "o": [
+     "since",
+     "for",
+     "from",
+     "at"
+    ],
+    "a": 0,
+    "e": "Moment = since."
+   },
+   {
+    "id": "e6z-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "„She ___ written 200 poems.”",
+    "o": [
+     "has",
+     "have",
+     "is",
+     "does"
+    ],
+    "a": 0,
+    "e": "She has written."
+   },
+   {
+    "id": "e6z-3",
+    "at": "final",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Potrivește verbul cu sensul.",
+    "pairs": [
+     [
+      "release",
+      "a lansa"
+     ],
+     [
+      "record",
+      "a înregistra"
+     ],
+     [
+      "run out of",
+      "a rămâne fără"
+     ],
+     [
+      "sort out",
+      "a rezolva"
+     ]
+    ],
+    "e": "Verbe din unitate."
+   },
+   {
+    "id": "e6z-4",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "„___ don't we get him a present?”",
+    "o": [
+     "Why",
+     "How",
+     "What",
+     "Who"
+    ],
+    "a": 0,
+    "e": "Why don't we…?"
+   },
+   {
+    "id": "e6z-5",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Găsește greșeala: „They've been studied for the test.”",
+    "o": [
+     "studied → studying",
+     "for → since",
+     "test → tests",
+     "been → was"
+    ],
+    "a": 0,
+    "e": "been + studying."
+   },
+   {
+    "id": "e6z-6",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Harpa apare pe monedele irlandeze de euro.",
+    "a": true,
+    "e": "Harpa celtică."
+   },
+   {
+    "id": "e6z-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„Music makes me ___ better.”",
+    "o": [
+     "feel",
+     "to feel",
+     "feeling",
+     "feels"
+    ],
+    "a": 0,
+    "e": "Make me + verb simplu."
+   },
+   {
+    "id": "e6z-8",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„The single came out two weeks ago” înseamnă că…",
+    "o": [
+     "a fost lansat",
+     "s-a pierdut",
+     "s-a terminat",
+     "a fost șters"
+    ],
+    "a": 0,
+    "e": "Come out = lansat."
+   }
+  ],
+  "unit": "engleza-7-u6"
  },
  "offering-encouragement": {
   "title": "Functions: Offering encouragement",
@@ -11426,6 +15164,635 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u5"
+ },
+ "perfect-continuous": {
+  "title": "Grammar: Present perfect continuous",
+  "subject": "Limba engleză",
+  "url": "engleza-7/perfect-continuous.html",
+  "q": [
+   {
+    "id": "e6b-m1",
+    "at": "forma",
+    "sec": "forma",
+    "t": "mcq",
+    "q": "Forma corectă pentru „he”:",
+    "o": [
+     "has been playing",
+     "have been playing",
+     "is been playing",
+     "has being playing"
+    ],
+    "a": 0,
+    "e": "He → has been + -ing."
+   },
+   {
+    "id": "e6b-m2",
+    "at": "forma",
+    "sec": "forma",
+    "t": "tf",
+    "q": "Verbul după „been” primește -ing.",
+    "a": true,
+    "e": "been + playing."
+   },
+   {
+    "id": "e6b-m3",
+    "at": "forma",
+    "sec": "forma",
+    "t": "mcq",
+    "q": "Cum se pronunță „been” într-o propoziție obișnuită?",
+    "o": [
+     "slab, /bɪn/",
+     "tare, /biːn/ mereu",
+     "ca „ben”",
+     "nu se pronunță"
+    ],
+    "a": 0,
+    "e": "În propoziție e slab."
+   },
+   {
+    "id": "e6b-m4",
+    "at": "folosiri",
+    "sec": "folosiri",
+    "t": "mcq",
+    "q": "„I've been practising since 10 am.” Folosirea este…",
+    "o": [
+     "situație care continuă, cu moment de început",
+     "acțiune în viitor",
+     "obicei din trecut",
+     "un fapt știintific"
+    ],
+    "a": 0,
+    "e": "Moment de început + continuă."
+   },
+   {
+    "id": "e6b-m5",
+    "at": "folosiri",
+    "sec": "folosiri",
+    "t": "mcq",
+    "q": "„___ two years.”",
+    "o": [
+     "For",
+     "Since",
+     "From",
+     "At"
+    ],
+    "a": 0,
+    "e": "Two years = durată."
+   },
+   {
+    "id": "e6b-m6",
+    "at": "greseli",
+    "sec": "greseli",
+    "t": "mcq",
+    "q": "Care propoziție e corectă?",
+    "o": [
+     "They've been studying since ten.",
+     "They've been studied since ten.",
+     "They being studying since ten.",
+     "They've being studying since ten."
+    ],
+    "a": 0,
+    "e": "have been + -ing."
+   },
+   {
+    "id": "e6b-1",
+    "at": "final",
+    "sec": "forma",
+    "t": "mcq",
+    "q": "„I ___ (write) songs since I was a teenager.”",
+    "o": [
+     "have been writing",
+     "has been writing",
+     "am been writing",
+     "have being writing"
+    ],
+    "a": 0,
+    "e": "Since + moment + I have been writing."
+   },
+   {
+    "id": "e6b-2",
+    "at": "final",
+    "sec": "forma",
+    "t": "mcq",
+    "q": "„We ___ playing together very long.” (negativ)",
+    "o": [
+     "haven't been",
+     "hasn't been",
+     "don't been",
+     "aren't been"
+    ],
+    "a": 0,
+    "e": "We haven't been playing."
+   },
+   {
+    "id": "e6b-3",
+    "at": "final",
+    "sec": "forma",
+    "t": "mcq",
+    "q": "„My dad ___ feeling well for a few days.”",
+    "o": [
+     "hasn't been",
+     "haven't been",
+     "isn't been",
+     "don't been"
+    ],
+    "a": 0,
+    "e": "Dad = he → hasn't."
+   },
+   {
+    "id": "e6b-4",
+    "at": "final",
+    "sec": "folosiri",
+    "t": "mcq",
+    "q": "Cum completezi: „She's red because she ___ in the sun all morning.”",
+    "o": [
+     "has been lying",
+     "have lying",
+     "is been lie",
+     "lied been"
+    ],
+    "a": 0,
+    "e": "Rezultat acum + durată."
+   },
+   {
+    "id": "e6b-5",
+    "at": "final",
+    "sec": "folosiri",
+    "t": "tf",
+    "q": "„Since” se folosește cu o durată, de exemplu „two hours”.",
+    "a": false,
+    "e": "Since + moment (10 am); for + durată."
+   },
+   {
+    "id": "e6b-6",
+    "at": "final",
+    "sec": "folosiri",
+    "t": "mcq",
+    "q": "„Dad is exhausted because he ___ in the garden ___ he got up.”",
+    "o": [
+     "has been working / since",
+     "have working / for",
+     "is work / since",
+     "worked / for"
+    ],
+    "a": 0,
+    "e": "Since he got up = moment."
+   },
+   {
+    "id": "e6b-7",
+    "at": "final",
+    "sec": "greseli",
+    "t": "mcq",
+    "q": "Găsește greșeala: „The dog's been barked for half an hour.”",
+    "o": [
+     "barked → barking",
+     "been → being",
+     "for → since",
+     "dog → dogs"
+    ],
+    "a": 0,
+    "e": "been + barking."
+   },
+   {
+    "id": "e6b-8",
+    "at": "final",
+    "sec": "greseli",
+    "t": "mcq",
+    "q": "Găsește greșeala: „He's being working here for over ten years.”",
+    "o": [
+     "being → been",
+     "working → work",
+     "for → since",
+     "over → on"
+    ],
+    "a": 0,
+    "e": "has been working."
+   }
+  ],
+  "unit": "engleza-7-u6"
+ },
+ "perfect-simple-vs-continuous": {
+  "title": "Grammar: Present perfect simple vs. continuous",
+  "subject": "Limba engleză",
+  "url": "engleza-7/perfect-simple-vs-continuous.html",
+  "q": [
+   {
+    "id": "e6g-m1",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "„She has written 200 poems.” pune accent pe…",
+    "o": [
+     "rezultat",
+     "durată",
+     "viitor",
+     "obicei"
+    ],
+    "a": 0,
+    "e": "Număr de poezii."
+   },
+   {
+    "id": "e6g-m2",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "Cu „How long…?” folosim de obicei…",
+    "o": [
+     "present perfect continuous",
+     "past simple",
+     "future",
+     "present simple"
+    ],
+    "a": 0,
+    "e": "Durată."
+   },
+   {
+    "id": "e6g-m3",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "tf",
+    "q": "„I have been knowing him for years” este corectă.",
+    "a": false,
+    "e": "Know nu se folosește la continuous."
+   },
+   {
+    "id": "e6g-m4",
+    "at": "look-out",
+    "sec": "look-out",
+    "t": "mcq",
+    "q": "„I'm playing the piano at the moment.” Timpul este…",
+    "o": [
+     "present continuous",
+     "present perfect continuous",
+     "past simple",
+     "present simple"
+    ],
+    "a": 0,
+    "e": "Acum."
+   },
+   {
+    "id": "e6g-m5",
+    "at": "look-out",
+    "sec": "look-out",
+    "t": "mcq",
+    "q": "Alege forma: „Michael ___ music for two years.” (studiază)",
+    "o": [
+     "has been studying",
+     "studies",
+     "is studying",
+     "study"
+    ],
+    "a": 0,
+    "e": "For two years."
+   },
+   {
+    "id": "e6g-m6",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "Dacă vezi „2,000 children”, alegi…",
+    "o": [
+     "present perfect simple",
+     "present perfect continuous",
+     "present simple",
+     "future"
+    ],
+    "a": 0,
+    "e": "Număr = simple."
+   },
+   {
+    "id": "e6g-1",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "„Mr Bosworth ___ more than 2,000 children.”",
+    "o": [
+     "has taught",
+     "has been teaching",
+     "teaches",
+     "taught been"
+    ],
+    "a": 0,
+    "e": "Rezultat/număr."
+   },
+   {
+    "id": "e6g-2",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "„He ___ since he was 22.” (a predat)",
+    "o": [
+     "has been teaching",
+     "has taught",
+     "is teaching",
+     "taught"
+    ],
+    "a": 0,
+    "e": "Since + durată."
+   },
+   {
+    "id": "e6g-3",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "„We need an umbrella. It ___.”",
+    "o": [
+     "'s raining",
+     "'s been rain",
+     "rains been",
+     "rained"
+    ],
+    "a": 0,
+    "e": "Acum: it's raining."
+   },
+   {
+    "id": "e6g-4",
+    "at": "final",
+    "sec": "look-out",
+    "t": "mcq",
+    "q": "„The ground is wet. It ___ for an hour.”",
+    "o": [
+     "'s been raining",
+     "'s raining",
+     "rains",
+     "is rained"
+    ],
+    "a": 0,
+    "e": "For an hour."
+   },
+   {
+    "id": "e6g-5",
+    "at": "final",
+    "sec": "look-out",
+    "t": "mcq",
+    "q": "„I can't talk now. I ___ a film.”",
+    "o": [
+     "'m watching",
+     "'ve been watch",
+     "watch",
+     "have been watched"
+    ],
+    "a": 0,
+    "e": "Acum."
+   },
+   {
+    "id": "e6g-6",
+    "at": "final",
+    "sec": "look-out",
+    "t": "tf",
+    "q": "„Michael is at university. He's studying music.” este despre ceva care se întâmplă acum, fără a spune de când.",
+    "a": true,
+    "e": "Present continuous."
+   },
+   {
+    "id": "e6g-7",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "Cum alegi între simple și continuous la „How many…?”",
+    "o": [
+     "simple",
+     "continuous",
+     "nici unul",
+     "future"
+    ],
+    "a": 0,
+    "e": "How many → rezultat."
+   },
+   {
+    "id": "e6g-8",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "Găsește greșeala: „They've been studied for the test.”",
+    "o": [
+     "studied → studying",
+     "for → since",
+     "the → a",
+     "been → was"
+    ],
+    "a": 0,
+    "e": "been + studying."
+   }
+  ],
+  "unit": "engleza-7-u6"
+ },
+ "phrasal-verbs-out": {
+  "title": "Vocabulary: Phrasal verbs with out",
+  "subject": "Limba engleză",
+  "url": "engleza-7/phrasal-verbs-out.html",
+  "q": [
+   {
+    "id": "e6h-m1",
+    "at": "sensuri",
+    "sec": "sensuri",
+    "t": "mcq",
+    "q": "„Run out of milk” înseamnă…",
+    "o": [
+     "a rămâne fără lapte",
+     "a fugi cu laptele",
+     "a cumpăra lapte",
+     "a vărsa laptele"
+    ],
+    "a": 0,
+    "e": "Run out of = a rămâne fără."
+   },
+   {
+    "id": "e6h-m2",
+    "at": "sensuri",
+    "sec": "sensuri",
+    "t": "mcq",
+    "q": "„A new single comes out” înseamnă că…",
+    "o": [
+     "apare în magazine",
+     "iese pe ușă",
+     "se termină",
+     "e foarte slab"
+    ],
+    "a": 0,
+    "e": "Come out = lansat."
+   },
+   {
+    "id": "e6h-m3",
+    "at": "sensuri",
+    "sec": "sensuri",
+    "t": "mcq",
+    "q": "„Find out” înseamnă…",
+    "o": [
+     "a afla",
+     "a pierde",
+     "a ieși",
+     "a lansa"
+    ],
+    "a": 0,
+    "e": "Find out."
+   },
+   {
+    "id": "e6h-m4",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "Care e corect?",
+    "o": [
+     "Sort it out.",
+     "Sort out it.",
+     "Out sort it.",
+     "Sort it of."
+    ],
+    "a": 0,
+    "e": "Pronume între părți."
+   },
+   {
+    "id": "e6h-m5",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "tf",
+    "q": "După „run out” vine „of”: „run out of time”.",
+    "a": true,
+    "e": "Run out of."
+   },
+   {
+    "id": "e6h-m6",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "Verbul lipsă: „We've ___ out of milk.”",
+    "o": [
+     "run",
+     "sorted",
+     "started",
+     "found"
+    ],
+    "a": 0,
+    "e": "Run out of."
+   },
+   {
+    "id": "e6h-1",
+    "at": "final",
+    "sec": "sensuri",
+    "t": "match",
+    "q": "Potrivește verbul cu sensul.",
+    "pairs": [
+     [
+      "start out",
+      "a începe o carieră"
+     ],
+     [
+      "find out",
+      "a afla"
+     ],
+     [
+      "come out",
+      "a apărea în magazine"
+     ],
+     [
+      "sort out",
+      "a rezolva"
+     ]
+    ],
+    "e": "Verbe cu out."
+   },
+   {
+    "id": "e6h-2",
+    "at": "final",
+    "sec": "sensuri",
+    "t": "mcq",
+    "q": "„Lots of famous musicians ___ out playing on the streets of London.”",
+    "o": [
+     "started",
+     "came",
+     "ran",
+     "found"
+    ],
+    "a": 0,
+    "e": "Started out."
+   },
+   {
+    "id": "e6h-3",
+    "at": "final",
+    "sec": "sensuri",
+    "t": "mcq",
+    "q": "„His fans ___ out and bought all the copies.”",
+    "o": [
+     "went",
+     "found",
+     "ran",
+     "sorted"
+    ],
+    "a": 0,
+    "e": "Went out."
+   },
+   {
+    "id": "e6h-4",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "„Come on, Luke. I'm sure we'll ___ something out.”",
+    "o": [
+     "find",
+     "go",
+     "start",
+     "come"
+    ],
+    "a": 0,
+    "e": "Find something out."
+   },
+   {
+    "id": "e6h-5",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "„I've ___ out of money.”",
+    "o": [
+     "run",
+     "sort",
+     "come",
+     "find"
+    ],
+    "a": 0,
+    "e": "Run out of."
+   },
+   {
+    "id": "e6h-6",
+    "at": "final",
+    "sec": "reguli",
+    "t": "tf",
+    "q": "„Run out money” (fără of) este corect.",
+    "a": false,
+    "e": "Run out of money."
+   },
+   {
+    "id": "e6h-7",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„We had some problems with the computer, but we ___ them out yesterday.”",
+    "o": [
+     "sorted",
+     "found",
+     "ran",
+     "started"
+    ],
+    "a": 0,
+    "e": "Sorted … out."
+   },
+   {
+    "id": "e6h-8",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„She's a famous singer now, but she ___ out as a dancer.”",
+    "o": [
+     "started",
+     "sorted",
+     "ran",
+     "found"
+    ],
+    "a": 0,
+    "e": "Started out as."
+   }
+  ],
+  "unit": "engleza-7-u6"
  },
  "phrasal-verbs": {
   "title": "Grammar: Phrasal verbs",
@@ -12053,6 +16420,217 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u5"
+ },
+ "rocks-greatest-failure": {
+  "title": "Reading: John Otway, rock’s greatest failure",
+  "subject": "Limba engleză",
+  "url": "engleza-7/rocks-greatest-failure.html",
+  "q": [
+   {
+    "id": "e6f-m1",
+    "at": "text",
+    "sec": "text",
+    "t": "mcq",
+    "q": "Când a lansat Otway primul disc?",
+    "o": [
+     "în 1972",
+     "în 1977",
+     "în 2002",
+     "în 2012"
+    ],
+    "a": 0,
+    "e": "1972."
+   },
+   {
+    "id": "e6f-m2",
+    "at": "text",
+    "sec": "text",
+    "t": "mcq",
+    "q": "Pe ce loc a ajuns „Really Free” în 1977?",
+    "o": [
+     "27",
+     "9",
+     "1",
+     "40"
+    ],
+    "a": 0,
+    "e": "Number 27."
+   },
+   {
+    "id": "e6f-m3",
+    "at": "text",
+    "sec": "text",
+    "t": "tf",
+    "q": "Fanii l-au ajutat pe Otway să aibă un al doilea hit.",
+    "a": true,
+    "e": "Au cumpărat Bunsen Burner."
+   },
+   {
+    "id": "e6f-m4",
+    "at": "rwd",
+    "sec": "rwd",
+    "t": "mcq",
+    "q": "„C” la exercițiul Right/Wrong/Doesn't say înseamnă…",
+    "o": [
+     "textul nu spune nimic despre asta",
+     "textul contrazice",
+     "textul confirmă",
+     "nu știu"
+    ],
+    "a": 0,
+    "e": "C = Doesn't say."
+   },
+   {
+    "id": "e6f-m5",
+    "at": "rwd",
+    "sec": "rwd",
+    "t": "mcq",
+    "q": "Textul nu spune nimic despre casa lui Otway. Răspunsul este…",
+    "o": [
+     "Doesn't say",
+     "Right",
+     "Wrong",
+     "Maybe"
+    ],
+    "a": 0,
+    "e": "Nu e în text."
+   },
+   {
+    "id": "e6f-m6",
+    "at": "vocabular",
+    "sec": "vocabular",
+    "t": "mcq",
+    "q": "„Chart” înseamnă…",
+    "o": [
+     "top, clasament",
+     "chitară",
+     "scenă",
+     "concert"
+    ],
+    "a": 0,
+    "e": "Chart = top."
+   },
+   {
+    "id": "e6f-1",
+    "at": "final",
+    "sec": "text",
+    "t": "mcq",
+    "q": "„Bunsen Burner” a ajuns pe locul…",
+    "o": [
+     "9",
+     "27",
+     "3",
+     "1"
+    ],
+    "a": 0,
+    "e": "Number nine."
+   },
+   {
+    "id": "e6f-2",
+    "at": "final",
+    "sec": "text",
+    "t": "tf",
+    "q": "Otway a scris două autobiografii.",
+    "a": true,
+    "e": "Two autobiographies."
+   },
+   {
+    "id": "e6f-3",
+    "at": "final",
+    "sec": "text",
+    "t": "mcq",
+    "q": "Ce a vrut Otway la 50 de ani?",
+    "o": [
+     "a second hit",
+     "o chitară",
+     "un film",
+     "un turneu"
+    ],
+    "a": 0,
+    "e": "A second hit."
+   },
+   {
+    "id": "e6f-4",
+    "at": "final",
+    "sec": "rwd",
+    "t": "mcq",
+    "q": "Textul spune că Otway a lansat primul disc în 1972. „Otway released his first record in 1980.” este…",
+    "o": [
+     "Wrong",
+     "Right",
+     "Doesn't say",
+     "Hit"
+    ],
+    "a": 0,
+    "e": "Contrazice textul."
+   },
+   {
+    "id": "e6f-5",
+    "at": "final",
+    "sec": "rwd",
+    "t": "tf",
+    "q": "Dacă un fapt e adevărat în realitate, dar nu e în text, la acest exercițiu se alege Right.",
+    "a": false,
+    "e": "Se alege Doesn't say."
+   },
+   {
+    "id": "e6f-6",
+    "at": "final",
+    "sec": "vocabular",
+    "t": "match",
+    "q": "Potrivește cuvântul cu sensul.",
+    "pairs": [
+     [
+      "hit",
+      "piesă de succes"
+     ],
+     [
+      "chart",
+      "top"
+     ],
+     [
+      "loyal",
+      "fidel"
+     ],
+     [
+      "reach",
+      "a ajunge la"
+     ]
+    ],
+    "e": "Cuvinte din text."
+   },
+   {
+    "id": "e6f-7",
+    "at": "final",
+    "sec": "vocabular",
+    "t": "mcq",
+    "q": "„He has been playing music for forty years.” Timpul este…",
+    "o": [
+     "present perfect continuous",
+     "present perfect simple",
+     "past simple",
+     "present simple"
+    ],
+    "a": 0,
+    "e": "has been playing."
+   },
+   {
+    "id": "e6f-8",
+    "at": "final",
+    "sec": "vocabular",
+    "t": "mcq",
+    "q": "„Loyal fans” sunt…",
+    "o": [
+     "fani fideli",
+     "fani furioși",
+     "fani noi",
+     "fani străini"
+    ],
+    "a": 0,
+    "e": "Loyal = fidel."
+   }
+  ],
+  "unit": "engleza-7-u6"
  },
  "school-email": {
   "title": "Writing: An email describing your school routine",
@@ -35392,4 +39970,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

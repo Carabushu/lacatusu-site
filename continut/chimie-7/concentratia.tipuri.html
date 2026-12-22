@@ -1,0 +1,51 @@
+<div class="lab" id="lab-conc">
+<h3>Laborator: diluat, concentrat, saturat?</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="conc-grid" role="group" aria-label="Concentrație"></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Formula: c = md / ms · 100, cu ms = md + m(apă).</p>
+</div>
+<style>
+#lab-conc .conc-grid{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+#lab-conc .conc-grid button{min-height:48px;min-width:48px;padding:6px 12px;font-size:1rem;border-radius:12px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;text-align:center}
+#lab-conc .conc-grid button[aria-pressed="true"]{border-color:var(--acc,#0b4f8a);background:rgba(11,79,138,.12);font-weight:700}
+#lab-conc .conc-grid .em{display:block;font-size:1.5rem;line-height:1.2}
+#lab-conc .conc-opt{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+#lab-conc .conc-opt button{min-height:44px;padding:6px 12px;border-radius:10px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;font-size:1rem}
+#lab-conc .out{margin-top:8px}
+</style>
+<script>
+{
+const lab = document.getElementById('lab-conc'), grid = lab.querySelector('.conc-grid'), out = lab.querySelector('.out');
+const IT = [["💧", "Soluție diluată", "Conține o cantitate mică de substanță dizolvată (ceaiul Mariei)."], ["🍯", "Soluție concentrată", "Conține o cantitate mare de substanță dizolvată (ceaiul lui Vlad)."], ["🧱", "Soluție saturată", "Conține masa <b>maximă</b> de dizolvat, la o temperatură dată. Exemplu: 36 g de sare în 100 g apă la 20 °C."], ["➕", "Soluție nesaturată", "Mai poate dizolva solvat, până la saturație."], ["➗", "Concentrația procentuală masică", "Masa de dizolvat în 100 g de soluție: c = md / ms · 100."], ["⬇️", "Cum diluezi", "Adaugi solvent sau o soluție mai diluată."], ["⬆️", "Cum concentrezi", "Îndepărtezi solvent, adaugi solvat sau o soluție mai concentrată."]];
+const Q = [["10 g sare în 90 g apă: concentrația este:", ["9%", "10%", "11%", "90%"], 1, "ms = 100 g; c = 10 / 100 · 100 = 10%."], ["Ca să diluezi o soluție:", ["adaugi solvat", "adaugi solvent", "evaporezi apa", "o încălzești"], 1, "Adaugi solvent."], ["Masa soluției este:", ["md − m(apă)", "md + m(apă)", "md · m(apă)", "md / m(apă)"], 1, "ms = md + m(apă)."], ["Soluția care conține masa maximă de dizolvat este:", ["diluată", "nesaturată", "saturată", "apoasă"], 2, "Saturată."], ["Evaporând apă dintr-o soluție, concentrația:", ["scade", "crește", "rămâne la fel", "devine 0"], 1, "Soluția se concentrează."], ["Serul fiziologic are concentrația:", ["0,9%", "9%", "19%", "90%"], 0, "0,9% sare în apă distilată."]];
+let joc = false;
+function esc(s){return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function explora(sel) {
+  grid.innerHTML = IT.map((x, i) => `<button data-i="${i}" aria-pressed="${i === sel}"><span class="em" aria-hidden="true">${x[0]}</span>${esc(x[1])}</button>`).join('');
+  grid.querySelectorAll('[data-i]').forEach(b => b.addEventListener('click', () => { const i = +b.dataset.i; explora(i); out.innerHTML = `<b>${esc(IT[i][1])}.</b> ${IT[i][2]}`; grid.querySelector(`[data-i="${i}"]`).focus(); }));
+  if (sel < 0) out.innerHTML = 'Atinge un termen și vezi ce înseamnă.';
+}
+let ord = [], k = 0, ok = 0, prima = true;
+function intreaba() {
+  grid.innerHTML = '';
+  if (k >= ord.length) { out.innerHTML = `<b>Gata: ${ok} din ${ord.length} din prima încercare.</b> Apasă din nou „Provocare” pentru altă ordine.`; return; }
+  const q = Q[ord[k]];
+  out.innerHTML = `<b>${k + 1} din ${ord.length}:</b> ${q[0]}<div class="conc-opt">${q[1].map((o, i) => `<button data-a="${i}">${esc(o)}</button>`).join('')}</div><div class="fb" style="margin-top:8px"></div>`;
+  out.querySelectorAll('[data-a]').forEach(b => b.addEventListener('click', () => {
+    const fb = out.querySelector('.fb');
+    if (+b.dataset.a === q[2]) {
+      if (prima) ok++; prima = true; out.querySelectorAll('[data-a]').forEach(x => x.disabled = true);
+      fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q[3]} <button class="nxt" style="min-height:44px;margin-left:6px">${k + 1 < ord.length ? 'Următoarea ▸' : 'Vezi scorul ▸'}</button>`;
+      fb.querySelector('.nxt').addEventListener('click', () => { k++; intreaba(); }); fb.querySelector('.nxt').focus();
+    } else { prima = false; b.disabled = true; fb.innerHTML = '<span style="color:var(--bad)">✘ Nu încă.</span> Încearcă altă variantă.'; }
+  }));
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  joc = b.dataset.m === 'joc';
+  if (joc) { ord = Q.map((x, i) => i).sort(() => Math.random() - .5).slice(0, 6); k = 0; ok = 0; prima = true; intreaba(); } else explora(-1);
+}));
+explora(-1);
+}
+</script>

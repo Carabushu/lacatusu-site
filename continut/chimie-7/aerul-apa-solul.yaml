@@ -1,0 +1,105 @@
+slug: aerul-apa-solul
+titlu: "Recapitulare: Aerul. Apa. Solul"
+eticheta: "Chimie · Unitatea 2 · Recapitulare"
+intrebare: "Ești gata pentru testul despre aer, apă, sol și soluții?"
+intro: "Toată unitatea 2 într-o pagină: **aerul**, **solul**, **apa**, **soluțiile** și **concentrația**, plus modelul testului din manual."
+durata: cam 30 de minute
+descriere: "Recapitulare chimie clasa a VII-a, unitatea 2: aerul, solul, apa, soluțiile, concentrația procentuală masică și modelul testului de evaluare."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Aer, sol și apă în jurul cuvântului soluții">
+  <circle cx="200" cy="190" r="62" fill="#1971c2" stroke="#fff" stroke-width="4"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-weight="700"><text x="200" y="195" font-size="20">soluții</text></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-size="19"><text x="200" y="70">aer</text><text x="70" y="290">sol</text><text x="330" y="290">apă</text></g>
+  </svg>
+ghiceste:
+  intrebare: "La testul din manual, ce fel de problemă apare la soluții?"
+  variante: "a) Doar definiții · b) Calcule cu concentrația: evaporare, diluare, amestecare · c) Doar desene"
+  raspuns: |
+    **b)** Testul cere A/F, alegere dintr-o listă, ordonarea timpilor de dizolvare, o problemă cu **evaporarea** apei dintr-o soluție și una cu **amestecarea** a două soluții. Le exersezi mai jos.
+sectiuni:
+- id: tabel
+  titlu: "Noțiunile unității"
+  toc: Noțiuni
+  md: |
+    | Tema | Ce trebuie să știi |
+    |---|---|
+    | Aerul | amestec **omogen**: 78% azot, 21% oxigen, argon, CO₂; oxigenul **întreține arderea**; poluare, poluanți, surse naturale/artificiale |
+    | Solul | amestec **eterogen**: substanțe minerale, **humus**, apă, aer; solid, lichid, gaz |
+    | Apa | hidrosferă, circuit; apa potabilă / distilată; ≈ 70% din corp; ≈ 2 L pe zi |
+    | Soluții | **solvent** + **solvat**; dizolvare = fenomen fizic; factori: mărunțire, temperatură, agitare |
+    | Concentrație | diluată / concentrată / saturată / nesaturată; c = md / ms · 100; ms = md + m(apă) |
+
+    [[lab recapitulare]]
+
+    [[mini]]
+- id: test
+  titlu: "Cum arată testul din manual"
+  toc: Testul
+  md: |
+    Testul de evaluare are 5 cerințe: **A/F**, **alegere** (cu un singur răspuns), **ordonarea timpilor de dizolvare** în patru condiții (cu justificare), o problemă cu **evaporarea** unei părți din soluție și una cu **amestecarea** a două soluții.
+
+    :::rezolvat Exemplu rezolvat: timpii de dizolvare
+    Patru pahare cu 4 g de zahăr în apă: (1) pulbere fină, fără agitare, 25 °C; (2) cristale, fără agitare, 25 °C; (3) pulbere fină, cu agitare, 50 °C; (4) cristale, cu agitare, 50 °C. În care se dizolvă cel mai repede și în care cel mai încet?
+    - Cei trei factori care grăbesc dizolvarea: mărunțirea, temperatura, agitarea.
+    - Cazul 3 le are pe toate trei (pulbere, 50 °C, agitare): timpul **t₃ e cel mai mic**.
+    - Cazul 2 nu are niciunul (cristale, 25 °C, fără agitare): timpul **t₂ e cel mai mare**.
+    - Cazurile 1 și 4 au câte un factor sau doi favorabili; la test justifici ordinea pe baza factorilor.
+    :::
+
+    :::rezolvat Exemplu rezolvat: evaporare
+    Un viticultor are 1500 g de soluție de sulfat de cupru cu c = 1%. Se evaporă 300 g de apă. Soluția se diluează sau se concentrează? Câtă substanță dizolvată e?
+    - md = 1 · 1500 / 100 = **15 g** (nu se schimbă la evaporare).
+    - Noua masă: 1500 − 300 = 1200 g; c = 15 / 1200 · 100 = **1,25%**.
+    - 1,25% > 1%: soluția s-a **concentrat**.
+    :::
+
+    :::rezolvat Exemplu rezolvat: amestecarea a două soluții
+    Amesteci 200 g de soluție 15% cu 100 g de soluție 30% (aceeași substanță). Concentrația finală?
+    - md₁ = 30 g; md₂ = 30 g; md final = **60 g**.
+    - ms final = 300 g.
+    - c = 60 / 300 · 100 = **20%**.
+    :::
+
+    :::randul Rândul tău: evaporare
+    Din 400 g de soluție cu c = 5% se evaporă 100 g de apă. Care e noua concentrație (%)?
+    raspuns: 6,67 | %
+    toleranta: 0,01
+    indiciu: md = 20 g rămâne; noua masă este 300 g.
+    rezolvare: md = 5 · 400 / 100 = 20 g; ms = 400 − 100 = 300 g; c = 20 / 300 · 100 ≈ **6,67%**.
+    :::
+
+    Testele recapitulative ale unității: [10 teste cu notă](teste-u2.html).
+
+    [[mini]]
+pe_scurt:
+- "**Aerul** = amestec omogen (azot 78%, oxigen 21%); **solul** = amestec eterogen (minerale, humus, apă, aer)."
+- "**Apa potabilă** e tratată; **apa distilată** nu conduce curentul."
+- "**Soluție** = solvent + solvat; dizolvarea e fizică și depinde de **mărunțire, temperatură, agitare**."
+- "**c = md / ms · 100**; la evaporare/diluare md rămâne neschimbat; la amestecare se adună md și ms."
+- "**Poluarea**: surse naturale și artificiale; poluanții dăunează mediului."
+greseli:
+- ["La evaporarea apei se schimbă masa de dizolvat.", "Se schimbă doar masa soluției; md rămâne la fel."]
+- ["Aerul e amestec eterogen.", "Aerul e amestec omogen; solul e eterogen."]
+- ["La amestecare adun concentrațiile.", "Adun masele de dizolvat și masele de soluții, apoi calculez c."]
+glosar:
+- [recapitulare, "reluarea noțiunilor unității"]
+- [evaluare, "test de verificare a cunoștințelor"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 2, lecțiile unității și pagina „Evaluare”; problemele din pagină sunt scrise de noi."
+- "Desenul și laboratorul sunt făcute special pentru această pagină."
+linkuri_subsol:
+- [concentratia.html, "Lecția anterioară: Concentrația soluțiilor"]
+- [teste-u2.html, "Teste recapitulative: Aerul. Apa. Solul"]
+intrebari:
+- {id: "u2z-m1", at: tabel, sec: tabel, t: mcq, q: "Aerul este un amestec:", o: ["omogen", "eterogen", "pur", "solid"], a: 0, e: "Omogen."}
+- {id: "u2z-m2", at: tabel, sec: tabel, t: tf, q: "La evaporarea apei dintr-o soluție, masa de dizolvat scade.", a: false, e: "Corect: masa de dizolvat rămâne aceeași; scade masa soluției."}
+- {id: "u2z-m3", at: test, sec: test, t: num, q: "100 g de soluție 20% se amestecă cu 100 g de soluție 40%. Concentrația finală (%)?", a: 30, e: "md = 60 g; ms = 200 g; 30%."}
+- {id: "u2z-m4", at: test, sec: test, t: mcq, q: "Dacă din soluție se evaporă apă, soluția:", o: ["se diluează", "se concentrează", "rămâne la fel", "devine pură"], a: 1, e: "Aceeași md, ms mai mică."}
+- {id: "u2z-1", at: final, sec: tabel, t: mcq, q: "Componenta cea mai valoroasă a solului este:", o: ["humusul", "calcarul", "apa", "aerul"], a: 0, e: "Humusul."}
+- {id: "u2z-2", at: final, sec: tabel, t: tf, q: "Apa distilată nu conduce curentul electric.", a: true, e: "Corect."}
+- {id: "u2z-3", at: final, sec: tabel, t: match, q: "Asociază termenul cu înțelesul.", pairs: [["solvent", "substanța în care se dizolvă"], ["solvat", "substanța care se dizolvă"], ["soluție saturată", "are masa maximă de dizolvat"], ["poluant", "substanță dăunătoare eliminată în mediu"]], e: "Termenii unității."}
+- {id: "u2z-4", at: final, sec: tabel, t: num, q: "30 g de sare în 270 g de apă: concentrația (%)?", a: 10, e: "ms = 300 g; 30 / 300 · 100 = 10%."}
+- {id: "u2z-5", at: final, sec: tabel, t: mcq, q: "Factorii care influențează dizolvarea:", o: ["culoare, gust", "mărunțire, temperatură, agitare", "doar presiune", "doar timp"], a: 1, e: "Cei trei factori din manual."}
+- {id: "u2z-6", at: final, sec: test, t: num, q: "200 g de soluție 10%: md (g)?", a: 20, e: "10 · 200 / 100 = 20 g."}
+- {id: "u2z-7", at: final, sec: test, t: mcq, q: "Din 500 g soluție 4% se evaporă 100 g apă. Concentrația nouă (%):", o: ["4", "5", "6", "8"], a: 1, e: "md = 20 g; ms = 400 g; 5%."}
+- {id: "u2z-8", at: final, sec: tabel, t: tf, q: "Solul conține substanțe solide, lichide și gazoase.", a: true, e: "Minerale, humus; apă; aer."}
