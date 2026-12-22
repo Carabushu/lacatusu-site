@@ -1,0 +1,109 @@
+slug: bazele
+titlu: "Baze"
+eticheta: "Chimie · Unitatea 5 · Lecția 5 din 8"
+intrebare: "De ce săpunul pare alunecos, iar soda caustică arde pielea?"
+intro: "**Bazele** au un metal și una sau mai multe grupe **hidroxid** (OH). Afli formula lor, denumirea, solubilitatea în apă și regulile de siguranță."
+durata: cam 25 de minute
+descriere: "Baze (hidroxizi), chimie clasa a VII-a: formula M(OH)ₙ, denumire, solubilitate în apă, siguranță la NaOH, exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Formula generală a bazelor M(OH)n, cu metalul și grupa hidroxid">
+  <circle cx="120" cy="190" r="62" fill="#1971c2" stroke="#fff" stroke-width="5"/>
+  <rect x="215" y="140" width="130" height="100" rx="18" fill="#e03131" stroke="#fff" stroke-width="5"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-weight="700"><text x="120" y="200" font-size="30">M</text><text x="280" y="200" font-size="30">OH</text><text x="200" y="320" font-size="28">M(OH)ₙ</text><text x="200" y="85" font-size="20">bază</text></g>
+  </svg>
+desen_note:
+  "bază": "Substanță formată dintr-un metal și una sau mai multe grupe hidroxid."
+  "M(OH)ₙ": "Formula generală a bazelor: M este metalul, iar n (valența metalului) arată câte grupe OH are."
+ghiceste:
+  intrebare: "Ce grupă de atomi apare în formula tuturor bazelor?"
+  variante: "a) SO₄ · b) OH · c) Cl"
+  raspuns: |
+    **b)** Grupa **hidroxid, OH**. Numărul ei e egal cu valența metalului: NaOH are una, Ca(OH)₂ două, Al(OH)₃ trei.
+sectiuni:
+- id: formula
+  titlu: "Formula și denumirea bazelor"
+  toc: Formula
+  md: |
+    **Bazele** (hidroxizii) sunt substanțe formate dintr-un **metal** și una sau mai multe **grupe hidroxid** (–OH). Formula generală: **M(OH)ₙ**, unde n = valența metalului. Se scrie cu regula în cruce, iar grupa OH are valența I.
+
+    - Na (I) → **NaOH**
+    - Ca (II) → **Ca(OH)₂**
+    - Al (III) → **Al(OH)₃**
+    - Fe (II) → Fe(OH)₂; Fe (III) → Fe(OH)₃
+
+    **Denumire:** „hidroxid de” + metalul (cu valența, dacă are mai multe): NaOH = hidroxid de sodiu, Ca(OH)₂ = hidroxid de calciu, Fe(OH)₃ = hidroxid de fier (III).
+
+    :::rezolvat Exemplu rezolvat: masa molară a unei baze
+    Calculează masa molară a Ca(OH)₂. (A: Ca = 40, O = 16, H = 1.)
+    - Ca(OH)₂ are un atom de Ca și două grupe OH.
+    - M = 40 + 2 · (16 + 1).
+    - M = 40 + 34 = **74 g/mol**.
+    :::
+
+    :::randul Rândul tău: ce metal?
+    O bază M(OH)₂ are masa molară 74 g/mol. Care e masa atomică a metalului? (A: O = 16, H = 1.)
+    raspuns: 40
+    indiciu: Scade din 74 masa a două grupe OH (2 · 17).
+    rezolvare: 74 − 34 = **40**, deci metalul e calciul.
+    :::
+
+    [[lab proprietati]]
+
+    [[mini]]
+- id: apa
+  titlu: "Solubilitatea și siguranța"
+  toc: Siguranță
+  md: |
+    Doar hidroxizii metalelor alcaline (**NaOH, KOH**) sunt foarte solubili în apă; Ca(OH)₂ se dizolvă puțin (apa de var), iar mulți alți hidroxizi (Fe(OH)₃, Cu(OH)₂) sunt **insolubili**. Soluțiile de baze au gust **leșietic** și sunt **alunecoase** la atingere.
+
+    :::box Siguranță
+    NaOH (soda caustică) **arde pielea și ochii**: nu se atinge, nu se gustă, se lucrează numai cu ochelari și mănuși, sub supravegherea profesorului. Dacă ajunge pe piele, se spală imediat cu multă apă.
+    :::
+
+    **Utilizări:** NaOH la fabricarea săpunului și a hârtiei; Ca(OH)₂ (var stins) la văruit și la construcții; Mg(OH)₂ în medicamente pentru stomac.
+
+    :::sortare Solubil sau insolubil?
+    cutii: solubil în apă | slab solubil sau insolubil
+    - NaOH | 1 | Foarte solubil.
+    - KOH | 1 | Foarte solubil.
+    - Ca(OH)₂ | 2 | Puțin solubil (apă de var).
+    - Fe(OH)₃ | 2 | Insolubil.
+    - Cu(OH)₂ | 2 | Insolubil.
+    - Al(OH)₃ | 2 | Insolubil.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Bazele**: metal + grupe **hidroxid (OH)**; formula **M(OH)ₙ**."
+- "Numărul grupelor OH = **valența** metalului: NaOH, Ca(OH)₂, Al(OH)₃."
+- "Denumire: „**hidroxid de** …” (hidroxid de fier (III))."
+- "**NaOH** și **KOH** sunt foarte solubili; Fe(OH)₃ și Cu(OH)₂ sunt insolubili."
+- "**NaOH arde** pielea: se lucrează cu mănuși și ochelari."
+greseli:
+- ["Ca(OH)₂ se scrie CaOH₂.", "Grupa OH se pune în paranteză: Ca(OH)₂."]
+- ["Toate bazele sunt solubile în apă.", "Doar unele: NaOH, KOH."]
+- ["Soda caustică se poate atinge cu mâna.", "Arde pielea."]
+glosar:
+- [bază, "substanță formată dintr-un metal și grupe hidroxid"]
+- [hidroxid, "bază; grupa OH se numește și hidroxid"]
+- [grupă hidroxid, "grupul de atomi OH, cu valența I"]
+- [soda caustică, "denumirea uzuală a hidroxidului de sodiu"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 5, lecția „Baze”."
+- "Desenul și laboratorul sunt făcute special pentru această pagină."
+linkuri_subsol:
+- [oxizii.html, "Lecția anterioară: Oxizi"]
+- [acizii.html, "Lecția următoare: Acizi"]
+intrebari:
+- {id: "u5e-m1", at: formula, sec: formula, t: mcq, q: "Formula hidroxidului de aluminiu:", o: ["AlOH", "Al(OH)₂", "Al(OH)₃", "Al₃OH"], a: 2, e: "Al (III) → trei grupe OH."}
+- {id: "u5e-m2", at: formula, sec: formula, t: num, q: "Masa molară a NaOH (Na = 23, O = 16, H = 1), în g/mol:", a: 40, e: "23 + 16 + 1 = 40."}
+- {id: "u5e-m3", at: apa, sec: apa, t: tf, q: "Cu(OH)₂ este solubil în apă.", a: false, e: "Corect: e insolubil."}
+- {id: "u5e-m4", at: apa, sec: apa, t: mcq, q: "Soda caustică este:", o: ["NaCl", "NaOH", "HCl", "CaO"], a: 1, e: "Hidroxid de sodiu."}
+- {id: "u5e-1", at: final, sec: formula, t: mcq, q: "Formula generală a bazelor este:", o: ["M(OH)ₙ", "HₙA", "E₂Oₙ", "MₙAₘ"], a: 0, e: "Metal + grupe OH."}
+- {id: "u5e-2", at: final, sec: formula, t: mcq, q: "Fe(OH)₃ se numește:", o: ["hidroxid de fier (II)", "hidroxid de fier (III)", "oxid de fier (III)", "hidrură de fier"], a: 1, e: "Valența fierului e III."}
+- {id: "u5e-3", at: final, sec: formula, t: tf, q: "Numărul grupelor OH dintr-o bază e egal cu valența metalului.", a: true, e: "Regula în cruce."}
+- {id: "u5e-4", at: final, sec: formula, t: num, q: "Masa molară a Ca(OH)₂ (Ca = 40), în g/mol:", a: 74, e: "40 + 2 · 17 = 74."}
+- {id: "u5e-5", at: final, sec: apa, t: tf, q: "NaOH arde pielea.", a: true, e: "Se folosesc mănuși și ochelari."}
+- {id: "u5e-6", at: final, sec: apa, t: match, q: "Asociază baza cu utilizarea.", pairs: [["NaOH", "fabricarea săpunului"], ["Ca(OH)₂", "văruit"], ["Mg(OH)₂", "medicament pentru stomac"], ["KOH", "săpunuri lichide"]], e: "Utilizări ale bazelor."}
+- {id: "u5e-7", at: final, sec: apa, t: mcq, q: "Care e foarte solubil în apă?", o: ["Fe(OH)₃", "Cu(OH)₂", "KOH", "Al(OH)₃"], a: 2, e: "Hidroxizii alcalini."}
+- {id: "u5e-8", at: final, sec: apa, t: tf, q: "Soluțiile de baze sunt alunecoase la atingere.", a: true, e: "Dar nu se ating în laborator."}

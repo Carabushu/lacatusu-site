@@ -182,6 +182,168 @@ window.BANK = {
   ],
   "unit": "biologie-7-u5"
  },
+ "functiile-de-relatie": {
+  "title": "Recapitulare: funcțiile de relație",
+  "subject": "Biologie",
+  "url": "biologie-7/functiile-de-relatie.html",
+  "q": [
+   {
+    "id": "fr1-m1",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Potrivește tipul de mișcare cu descrierea.",
+    "pairs": [
+     [
+      "tropism",
+      "mișcare orientată a unui organ"
+     ],
+     [
+      "nastie",
+      "mișcare neorientată a unui organ"
+     ],
+     [
+      "tactism",
+      "mișcare a unei celule"
+     ]
+    ],
+    "e": "Tropismele sunt orientate, nastiile nu, tactismele țin de celule."
+   },
+   {
+    "id": "fr1-m2",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Rădăcina are geotropism pozitiv.",
+    "a": true,
+    "e": "Crește în jos, în direcția gravitației."
+   },
+   {
+    "id": "fr1-m3",
+    "at": "sortare",
+    "sec": "sortare",
+    "t": "mcq",
+    "q": "Închiderea florii de păpădie la întuneric este:",
+    "o": [
+     "fotonastie",
+     "fototropism",
+     "chemotactism",
+     "mișcare pasivă"
+    ],
+    "a": 0,
+    "e": "Stimulul e lumina, iar mișcarea e neorientată: fotonastie."
+   },
+   {
+    "id": "fr1-m4",
+    "at": "sortare",
+    "sec": "sortare",
+    "t": "mcq",
+    "q": "Care e mișcare pasivă?",
+    "o": [
+     "răspândirea sporilor",
+     "geotropismul rădăcinii",
+     "mișcarea mimozei",
+     "chemotactismul"
+    ],
+    "a": 0,
+    "e": "Pasivele se fac fără consum de energie."
+   },
+   {
+    "id": "fr1-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Nastiile sunt mișcări:",
+    "o": [
+     "orientate",
+     "neorientate",
+     "ale celulelor",
+     "pasive"
+    ],
+    "a": 1,
+    "e": "Neorientate, ale organelor plantei."
+   },
+   {
+    "id": "fr1-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Tulpina are geotropism pozitiv.",
+    "a": false,
+    "e": "Tulpina are geotropism negativ (în sus)."
+   },
+   {
+    "id": "fr1-3",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Fototropismul tulpinii este:",
+    "o": [
+     "pozitiv",
+     "negativ",
+     "neorientat",
+     "un tactism"
+    ],
+    "a": 0,
+    "e": "Tulpina crește spre lumină."
+   },
+   {
+    "id": "fr1-4",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Tactismele sunt mișcări ale:",
+    "o": [
+     "frunzelor",
+     "rădăcinilor",
+     "celulelor",
+     "florilor"
+    ],
+    "a": 2,
+    "e": "Tactismele țin de celule."
+   },
+   {
+    "id": "fr1-5",
+    "at": "final",
+    "sec": "sortare",
+    "t": "mcq",
+    "q": "Mimosa pudica își strânge foliolele la atingere. Mișcarea e:",
+    "o": [
+     "seismonastie",
+     "termonastie",
+     "geotropism",
+     "chemotropism"
+    ],
+    "a": 0,
+    "e": "Stimulul e atingerea."
+   },
+   {
+    "id": "fr1-6",
+    "at": "final",
+    "sec": "sortare",
+    "t": "tf",
+    "q": "Deschiderea florii de lalea la căldură este o termonastie.",
+    "a": true,
+    "e": "Stimulul e temperatura."
+   },
+   {
+    "id": "fr1-7",
+    "at": "final",
+    "sec": "sortare",
+    "t": "mcq",
+    "q": "Hidrotropismul orientează rădăcina spre:",
+    "o": [
+     "lumină",
+     "apă",
+     "celula feminină",
+     "aer"
+    ],
+    "a": 1,
+    "e": "Hidro = apă."
+   }
+  ],
+  "unit": "biologie-7-u1"
+ },
  "glandele": {
   "title": "Recapitulare: glandele endocrine la om",
   "subject": "Biologie",
@@ -1374,6 +1536,203 @@ window.BANK = {
    }
   ],
   "unit": "biologie-7-u5"
+ },
+ "miscarile-plantelor": {
+  "title": "Sensibilitatea și mișcarea la plante",
+  "subject": "Biologie",
+  "url": "biologie-7/miscarile-plantelor.html",
+  "q": [
+   {
+    "id": "mp-m1",
+    "at": "miscari",
+    "sec": "miscari",
+    "t": "mcq",
+    "q": "Răspândirea semințelor, a fructelor și a sporilor este o mișcare:",
+    "o": [
+     "activă",
+     "pasivă",
+     "orientată",
+     "a unei celule"
+    ],
+    "a": 1,
+    "e": "Se face fără consum de energie al plantei: e mișcare pasivă."
+   },
+   {
+    "id": "mp-m2",
+    "at": "tropisme",
+    "sec": "tropisme",
+    "t": "tf",
+    "q": "Tulpina are fototropism pozitiv.",
+    "a": true,
+    "e": "Tulpina crește spre lumină, în direcția stimulului."
+   },
+   {
+    "id": "mp-m3",
+    "at": "tropisme",
+    "sec": "tropisme",
+    "t": "mcq",
+    "q": "Hidrotropismul este proprietatea rădăcinilor de a se orienta spre:",
+    "o": [
+     "lumină",
+     "zone bogate în apă",
+     "zone bogate în substanțe chimice",
+     "celula sexuală feminină"
+    ],
+    "a": 1,
+    "e": "Hidro = apă. Spre substanțe chimice se orientează prin chemotropism."
+   },
+   {
+    "id": "mp-m4",
+    "at": "nastii",
+    "sec": "nastii",
+    "t": "mcq",
+    "q": "Închiderea florii de lalea la temperaturi scăzute este:",
+    "o": [
+     "fotonastie",
+     "termonastie",
+     "seismonastie",
+     "geotropism"
+    ],
+    "a": 1,
+    "e": "Stimulul e temperatura, deci termonastie."
+   },
+   {
+    "id": "mp-m5",
+    "at": "tactisme",
+    "sec": "tactisme",
+    "t": "tf",
+    "q": "Tactismele sunt mișcări ale celulelor.",
+    "a": true,
+    "e": "Exemplu: chemotactismul celulei sexuale masculine spre cea feminină."
+   },
+   {
+    "id": "mp-1",
+    "at": "final",
+    "sec": "tropisme",
+    "t": "mcq",
+    "q": "Geotropism negativ întâlnim la:",
+    "o": [
+     "tulpină",
+     "celula sexuală masculină",
+     "rădăcină",
+     "celula sexuală feminină"
+    ],
+    "a": 0,
+    "e": "Tulpina crește în sus, în sens opus gravitației."
+   },
+   {
+    "id": "mp-2",
+    "at": "final",
+    "sec": "nastii",
+    "t": "mcq",
+    "q": "Frunzele de Mimosa pudica își apropie foliolele atinse. Mișcarea este:",
+    "o": [
+     "fotonastie",
+     "termonastie",
+     "seismonastie",
+     "chemotactism"
+    ],
+    "a": 2,
+    "e": "Stimulul e atingerea: seismonastie (mecanonastie)."
+   },
+   {
+    "id": "mp-3",
+    "at": "final",
+    "sec": "nastii",
+    "t": "tf",
+    "q": "Nastiile sunt mișcări orientate ale organelor plantei.",
+    "a": false,
+    "e": "Nastiile sunt neorientate; tropismele sunt orientate."
+   },
+   {
+    "id": "mp-4",
+    "at": "final",
+    "sec": "tropisme",
+    "t": "match",
+    "q": "Potrivește organul cu tropismul.",
+    "pairs": [
+     [
+      "tulpina",
+      "geotropism negativ"
+     ],
+     [
+      "rădăcina",
+      "geotropism pozitiv"
+     ],
+     [
+      "rădăcina, spre apă",
+      "hidrotropism"
+     ],
+     [
+      "rădăcina, spre substanțe chimice",
+      "chemotropism"
+     ]
+    ],
+    "e": "Tulpina merge în sus, rădăcina în jos; apa și substanțele din sol atrag rădăcina."
+   },
+   {
+    "id": "mp-5",
+    "at": "final",
+    "sec": "nastii",
+    "t": "match",
+    "q": "Potrivește exemplul cu nastia.",
+    "pairs": [
+     [
+      "floarea de păpădie se deschide la lumină",
+      "fotonastie"
+     ],
+     [
+      "floarea de lalea se deschide la căldură",
+      "termonastie"
+     ],
+     [
+      "mimoza se strânge la atingere",
+      "seismonastie"
+     ]
+    ],
+    "e": "Stimulul spune numele: lumină, temperatură, atingere."
+   },
+   {
+    "id": "mp-6",
+    "at": "final",
+    "sec": "tactisme",
+    "t": "mcq",
+    "q": "Chemotactismul se vede la:",
+    "o": [
+     "frunza de mimoză",
+     "celulele sexuale masculine, atrase de celula feminină",
+     "floarea de lalea",
+     "rădăcina plantulei"
+    ],
+    "a": 1,
+    "e": "Celula sexuală masculină, mobilă, e atrasă de substanțele chimice emise de celula feminină."
+   },
+   {
+    "id": "mp-7",
+    "at": "final",
+    "sec": "practic",
+    "t": "tf",
+    "q": "În experimentul cu fasole, rădăcinile se curbează în jos oricare ar fi poziția inițială.",
+    "a": true,
+    "e": "Geotropism pozitiv; tulpinile se curbează în sus."
+   },
+   {
+    "id": "mp-8",
+    "at": "final",
+    "sec": "miscari",
+    "t": "mcq",
+    "q": "Mișcările active ale plantelor sunt:",
+    "o": [
+     "tropisme, nastii și tactisme",
+     "doar tropisme",
+     "răspândirea semințelor",
+     "doar nastii"
+    ],
+    "a": 0,
+    "e": "Cele trei tipuri de mișcări active: tropisme, nastii, tactisme."
+   }
+  ],
+  "unit": "biologie-7-u1"
  },
  "muschii": {
   "title": "Sistemul muscular la om",
@@ -4231,6 +4590,168 @@ window.BANK = {
   ],
   "unit": "chimie-7-u3"
  },
+ "bazele": {
+  "title": "Baze",
+  "subject": "Chimie",
+  "url": "chimie-7/bazele.html",
+  "q": [
+   {
+    "id": "u5e-m1",
+    "at": "formula",
+    "sec": "formula",
+    "t": "mcq",
+    "q": "Formula hidroxidului de aluminiu:",
+    "o": [
+     "AlOH",
+     "Al(OH)₂",
+     "Al(OH)₃",
+     "Al₃OH"
+    ],
+    "a": 2,
+    "e": "Al (III) → trei grupe OH."
+   },
+   {
+    "id": "u5e-m2",
+    "at": "formula",
+    "sec": "formula",
+    "t": "num",
+    "q": "Masa molară a NaOH (Na = 23, O = 16, H = 1), în g/mol:",
+    "a": 40,
+    "e": "23 + 16 + 1 = 40."
+   },
+   {
+    "id": "u5e-m3",
+    "at": "apa",
+    "sec": "apa",
+    "t": "tf",
+    "q": "Cu(OH)₂ este solubil în apă.",
+    "a": false,
+    "e": "Corect: e insolubil."
+   },
+   {
+    "id": "u5e-m4",
+    "at": "apa",
+    "sec": "apa",
+    "t": "mcq",
+    "q": "Soda caustică este:",
+    "o": [
+     "NaCl",
+     "NaOH",
+     "HCl",
+     "CaO"
+    ],
+    "a": 1,
+    "e": "Hidroxid de sodiu."
+   },
+   {
+    "id": "u5e-1",
+    "at": "final",
+    "sec": "formula",
+    "t": "mcq",
+    "q": "Formula generală a bazelor este:",
+    "o": [
+     "M(OH)ₙ",
+     "HₙA",
+     "E₂Oₙ",
+     "MₙAₘ"
+    ],
+    "a": 0,
+    "e": "Metal + grupe OH."
+   },
+   {
+    "id": "u5e-2",
+    "at": "final",
+    "sec": "formula",
+    "t": "mcq",
+    "q": "Fe(OH)₃ se numește:",
+    "o": [
+     "hidroxid de fier (II)",
+     "hidroxid de fier (III)",
+     "oxid de fier (III)",
+     "hidrură de fier"
+    ],
+    "a": 1,
+    "e": "Valența fierului e III."
+   },
+   {
+    "id": "u5e-3",
+    "at": "final",
+    "sec": "formula",
+    "t": "tf",
+    "q": "Numărul grupelor OH dintr-o bază e egal cu valența metalului.",
+    "a": true,
+    "e": "Regula în cruce."
+   },
+   {
+    "id": "u5e-4",
+    "at": "final",
+    "sec": "formula",
+    "t": "num",
+    "q": "Masa molară a Ca(OH)₂ (Ca = 40), în g/mol:",
+    "a": 74,
+    "e": "40 + 2 · 17 = 74."
+   },
+   {
+    "id": "u5e-5",
+    "at": "final",
+    "sec": "apa",
+    "t": "tf",
+    "q": "NaOH arde pielea.",
+    "a": true,
+    "e": "Se folosesc mănuși și ochelari."
+   },
+   {
+    "id": "u5e-6",
+    "at": "final",
+    "sec": "apa",
+    "t": "match",
+    "q": "Asociază baza cu utilizarea.",
+    "pairs": [
+     [
+      "NaOH",
+      "fabricarea săpunului"
+     ],
+     [
+      "Ca(OH)₂",
+      "văruit"
+     ],
+     [
+      "Mg(OH)₂",
+      "medicament pentru stomac"
+     ],
+     [
+      "KOH",
+      "săpunuri lichide"
+     ]
+    ],
+    "e": "Utilizări ale bazelor."
+   },
+   {
+    "id": "u5e-7",
+    "at": "final",
+    "sec": "apa",
+    "t": "mcq",
+    "q": "Care e foarte solubil în apă?",
+    "o": [
+     "Fe(OH)₃",
+     "Cu(OH)₂",
+     "KOH",
+     "Al(OH)₃"
+    ],
+    "a": 2,
+    "e": "Hidroxizii alcalini."
+   },
+   {
+    "id": "u5e-8",
+    "at": "final",
+    "sec": "apa",
+    "t": "tf",
+    "q": "Soluțiile de baze sunt alunecoase la atingere.",
+    "a": true,
+    "e": "Dar nu se ating în laborator."
+   }
+  ]
+ },
  "calcule": {
   "title": "Calcule pe baza formulei chimice",
   "subject": "Chimie",
@@ -6111,6 +6632,189 @@ window.BANK = {
   ],
   "unit": "chimie-7-u1"
  },
+ "metale-nemetale": {
+  "title": "Metale și nemetale. Aliaje",
+  "subject": "Chimie",
+  "url": "chimie-7/metale-nemetale.html",
+  "q": [
+   {
+    "id": "u5b-m1",
+    "at": "metale",
+    "sec": "metale",
+    "t": "mcq",
+    "q": "Metalul lichid la temperatura camerei este:",
+    "o": [
+     "aluminiul",
+     "mercurul",
+     "fierul",
+     "aurul"
+    ],
+    "a": 1,
+    "e": "Mercurul."
+   },
+   {
+    "id": "u5b-m2",
+    "at": "metale",
+    "sec": "metale",
+    "t": "tf",
+    "q": "Cuprul este alb-argintiu.",
+    "a": false,
+    "e": "Corect: cuprul e arămiu."
+   },
+   {
+    "id": "u5b-m3",
+    "at": "nemetale",
+    "sec": "nemetale",
+    "t": "mcq",
+    "q": "Singurul nemetal lichid:",
+    "o": [
+     "clorul",
+     "bromul",
+     "iodul",
+     "sulful"
+    ],
+    "a": 1,
+    "e": "Bromul."
+   },
+   {
+    "id": "u5b-m4",
+    "at": "aliaje",
+    "sec": "aliaje",
+    "t": "mcq",
+    "q": "Bronzul este aliajul cuprului cu:",
+    "o": [
+     "staniul",
+     "fierul",
+     "zincul",
+     "plumbul"
+    ],
+    "a": 0,
+    "e": "Cu + Sn."
+   },
+   {
+    "id": "u5b-m5",
+    "at": "aliaje",
+    "sec": "aliaje",
+    "t": "num",
+    "q": "Un aliaj de 500 g are 80% fier. Câte grame de fier (g)?",
+    "a": 400,
+    "e": "80 · 500 / 100 = 400 g."
+   },
+   {
+    "id": "u5b-1",
+    "at": "final",
+    "sec": "metale",
+    "t": "mcq",
+    "q": "Sunt metale ușoare:",
+    "o": [
+     "litiu, magneziu, aluminiu",
+     "plumb, nichel",
+     "aur, platină",
+     "mercur, osmiu"
+    ],
+    "a": 0,
+    "e": "Densitate sub 5 g/cm³."
+   },
+   {
+    "id": "u5b-2",
+    "at": "final",
+    "sec": "metale",
+    "t": "tf",
+    "q": "Metalele sunt insolubile în apă.",
+    "a": true,
+    "e": "Și în alți solvenți."
+   },
+   {
+    "id": "u5b-3",
+    "at": "final",
+    "sec": "metale",
+    "t": "mcq",
+    "q": "Ductil înseamnă că metalul:",
+    "o": [
+     "se face foi",
+     "se trage în fire",
+     "se topește ușor",
+     "se dizolvă"
+    ],
+    "a": 1,
+    "e": "Maleabil = foi."
+   },
+   {
+    "id": "u5b-4",
+    "at": "final",
+    "sec": "nemetale",
+    "t": "tf",
+    "q": "Grafitul conduce curentul electric.",
+    "a": true,
+    "e": "Excepția dintre nemetale."
+   },
+   {
+    "id": "u5b-5",
+    "at": "final",
+    "sec": "nemetale",
+    "t": "match",
+    "q": "Asociază nemetalul cu culoarea.",
+    "pairs": [
+     [
+      "sulf",
+      "galben"
+     ],
+     [
+      "iod",
+      "violet"
+     ],
+     [
+      "clor",
+      "galben-verzui"
+     ],
+     [
+      "brom",
+      "brun-roșcat"
+     ]
+    ],
+    "e": "Culori de reținut."
+   },
+   {
+    "id": "u5b-6",
+    "at": "final",
+    "sec": "aliaje",
+    "t": "mcq",
+    "q": "Duraluminiul se folosește la:",
+    "o": [
+     "avioane",
+     "monede",
+     "baloane",
+     "chibrituri"
+    ],
+    "a": 0,
+    "e": "Aliaj dur și ușor."
+   },
+   {
+    "id": "u5b-7",
+    "at": "final",
+    "sec": "aliaje",
+    "t": "tf",
+    "q": "Prin aliere crește rezistența la acțiunea mediului.",
+    "a": true,
+    "e": "Și duritatea; scade temperatura de topire."
+   },
+   {
+    "id": "u5b-8",
+    "at": "final",
+    "sec": "aliaje",
+    "t": "mcq",
+    "q": "Oțelul este aliajul fierului cu:",
+    "o": [
+     "carbon",
+     "staniu",
+     "cupru",
+     "aluminiu"
+    ],
+    "a": 0,
+    "e": "Fier + carbon."
+   }
+  ]
+ },
  "metalele": {
   "title": "Metale. Formarea ionilor pozitivi",
   "subject": "Chimie",
@@ -6662,6 +7366,174 @@ window.BANK = {
    }
   ],
   "unit": "chimie-7-u4"
+ },
+ "oxizii": {
+  "title": "Oxizi",
+  "subject": "Chimie",
+  "url": "chimie-7/oxizii.html",
+  "q": [
+   {
+    "id": "u5d-m1",
+    "at": "formula",
+    "sec": "formula",
+    "t": "mcq",
+    "q": "Formula oxidului de sodiu este:",
+    "o": [
+     "NaO",
+     "Na₂O",
+     "NaO₂",
+     "Na₂O₂"
+    ],
+    "a": 1,
+    "e": "Na (I), O (II) → Na₂O."
+   },
+   {
+    "id": "u5d-m2",
+    "at": "formula",
+    "sec": "formula",
+    "t": "tf",
+    "q": "CO₂ se obține din C₂O₄ prin simplificare.",
+    "a": true,
+    "e": "Indicii se simplifică prin 2."
+   },
+   {
+    "id": "u5d-m3",
+    "at": "mase",
+    "sec": "mase",
+    "t": "num",
+    "q": "Raportul de mase în CaO e Ca : O = x : 2. Cât e x?",
+    "a": 5,
+    "e": "40 : 16 = 5 : 2."
+   },
+   {
+    "id": "u5d-m4",
+    "at": "micsti",
+    "sec": "micsti",
+    "t": "mcq",
+    "q": "Fe₃O₄ este un oxid:",
+    "o": [
+     "acid",
+     "mixt",
+     "bazic",
+     "neutru"
+    ],
+    "a": 1,
+    "e": "FeO · Fe₂O₃."
+   },
+   {
+    "id": "u5d-1",
+    "at": "final",
+    "sec": "formula",
+    "t": "mcq",
+    "q": "Formula oxidului de fier (III):",
+    "o": [
+     "FeO",
+     "Fe₂O₃",
+     "Fe₃O₂",
+     "Fe₂O"
+    ],
+    "a": 1,
+    "e": "Fe (III), O (II) → Fe₂O₃."
+   },
+   {
+    "id": "u5d-2",
+    "at": "final",
+    "sec": "formula",
+    "t": "tf",
+    "q": "Oxigenul din oxizi are valența II.",
+    "a": true,
+    "e": "Regula în cruce se bazează pe valență."
+   },
+   {
+    "id": "u5d-3",
+    "at": "final",
+    "sec": "formula",
+    "t": "mcq",
+    "q": "SiO₂ se numește:",
+    "o": [
+     "oxid de sodiu",
+     "dioxid de siliciu",
+     "oxid de sulf",
+     "siliciură"
+    ],
+    "a": 1,
+    "e": "Nisipul."
+   },
+   {
+    "id": "u5d-4",
+    "at": "final",
+    "sec": "mase",
+    "t": "num",
+    "q": "Câte grame de calciu sunt în 56 g de CaO? (Ca = 40, O = 16)",
+    "a": 40,
+    "e": "56 − 16 = 40 g."
+   },
+   {
+    "id": "u5d-5",
+    "at": "final",
+    "sec": "mase",
+    "t": "mcq",
+    "q": "Raportul de mase C : O în CO₂ (C = 12, O = 16) este:",
+    "o": [
+     "3 : 8",
+     "1 : 2",
+     "3 : 4",
+     "12 : 16"
+    ],
+    "a": 0,
+    "e": "12 : 32 = 3 : 8."
+   },
+   {
+    "id": "u5d-6",
+    "at": "final",
+    "sec": "micsti",
+    "t": "tf",
+    "q": "H₂SO₄ este un oxid.",
+    "a": false,
+    "e": "Corect: e un acid, cu trei elemente."
+   },
+   {
+    "id": "u5d-7",
+    "at": "final",
+    "sec": "micsti",
+    "t": "match",
+    "q": "Asociază oxidul cu utilizarea.",
+    "pairs": [
+     [
+      "CaO",
+      "var nestins"
+     ],
+     [
+      "SiO₂",
+      "nisip, sticlă"
+     ],
+     [
+      "Fe₂O₃",
+      "rugină"
+     ],
+     [
+      "CO₂",
+      "băuturi acidulate"
+     ]
+    ],
+    "e": "Oxizi folosiți."
+   },
+   {
+    "id": "u5d-8",
+    "at": "final",
+    "sec": "micsti",
+    "t": "mcq",
+    "q": "Fe₃O₄ conține:",
+    "o": [
+     "FeO și Fe₂O₃",
+     "doar Fe₂O₃",
+     "doar FeO",
+     "Fe și O₂"
+    ],
+    "a": 0,
+    "e": "Oxid mixt."
+   }
+  ]
  },
  "proprietatile": {
   "title": "Proprietăți ale substanțelor",
@@ -7369,6 +8241,342 @@ window.BANK = {
    }
   ],
   "unit": "chimie-7-u2"
+ },
+ "substante-compuse": {
+  "title": "Substanțe compuse. Clasificare",
+  "subject": "Chimie",
+  "url": "chimie-7/substante-compuse.html",
+  "q": [
+   {
+    "id": "u5c-m1",
+    "at": "obtinere",
+    "sec": "obtinere",
+    "t": "mcq",
+    "q": "Magneziul arde cu flacără:",
+    "o": [
+     "roșie",
+     "albă, orbitoare",
+     "albastră",
+     "verde"
+    ],
+    "a": 1,
+    "e": "Observația din experiment."
+   },
+   {
+    "id": "u5c-m2",
+    "at": "obtinere",
+    "sec": "obtinere",
+    "t": "tf",
+    "q": "Oxidul de magneziu este un solid alb.",
+    "a": true,
+    "e": "Pulbere albă."
+   },
+   {
+    "id": "u5c-m3",
+    "at": "clase",
+    "sec": "clase",
+    "t": "mcq",
+    "q": "Formula generală a acizilor este:",
+    "o": [
+     "E₂Oₙ",
+     "M(OH)ₙ",
+     "HₙA",
+     "MₙAₘ"
+    ],
+    "a": 2,
+    "e": "Hidrogen + radical acid."
+   },
+   {
+    "id": "u5c-m4",
+    "at": "clase",
+    "sec": "clase",
+    "t": "mcq",
+    "q": "NaCl este:",
+    "o": [
+     "oxid",
+     "bază",
+     "acid",
+     "sare"
+    ],
+    "a": 3,
+    "e": "Metal + radical Cl."
+   },
+   {
+    "id": "u5c-1",
+    "at": "final",
+    "sec": "obtinere",
+    "t": "tf",
+    "q": "Proprietățile unui compus diferă de ale elementelor lui.",
+    "a": true,
+    "e": "Oxidul de magneziu e alb, spre deosebire de magneziu și oxigen."
+   },
+   {
+    "id": "u5c-2",
+    "at": "final",
+    "sec": "obtinere",
+    "t": "mcq",
+    "q": "La arderea magneziului are loc:",
+    "o": [
+     "doar topire",
+     "reacție cu oxigenul",
+     "dizolvare",
+     "evaporare"
+    ],
+    "a": 1,
+    "e": "Reacție chimică."
+   },
+   {
+    "id": "u5c-3",
+    "at": "final",
+    "sec": "clase",
+    "t": "match",
+    "q": "Asociază formula generală cu clasa.",
+    "pairs": [
+     [
+      "E₂Oₙ",
+      "oxizi"
+     ],
+     [
+      "M(OH)ₙ",
+      "baze"
+     ],
+     [
+      "HₙA",
+      "acizi"
+     ],
+     [
+      "MₙAₘ",
+      "săruri"
+     ]
+    ],
+    "e": "Cele patru clase."
+   },
+   {
+    "id": "u5c-4",
+    "at": "final",
+    "sec": "clase",
+    "t": "mcq",
+    "q": "Care e acid?",
+    "o": [
+     "CuO",
+     "NaOH",
+     "H₂SO₄",
+     "CoCl₂"
+    ],
+    "a": 2,
+    "e": "Hidrogen + radical SO₄."
+   },
+   {
+    "id": "u5c-5",
+    "at": "final",
+    "sec": "clase",
+    "t": "mcq",
+    "q": "Care e oxid?",
+    "o": [
+     "Fe₂O₃",
+     "Ni(OH)₂",
+     "HCl",
+     "PbI₂"
+    ],
+    "a": 0,
+    "e": "Fier + oxigen."
+   },
+   {
+    "id": "u5c-6",
+    "at": "final",
+    "sec": "clase",
+    "t": "tf",
+    "q": "Bazele conțin grupe hidroxid (OH).",
+    "a": true,
+    "e": "M(OH)ₙ."
+   },
+   {
+    "id": "u5c-7",
+    "at": "final",
+    "sec": "clase",
+    "t": "mcq",
+    "q": "PbI₂ este:",
+    "o": [
+     "oxid",
+     "bază",
+     "acid",
+     "sare"
+    ],
+    "a": 3,
+    "e": "Plumb + radical I."
+   },
+   {
+    "id": "u5c-8",
+    "at": "final",
+    "sec": "clase",
+    "t": "tf",
+    "q": "Toți oxizii conțin hidrogen.",
+    "a": false,
+    "e": "Corect: oxizii conțin oxigen și un alt element."
+   }
+  ]
+ },
+ "substante-simple": {
+  "title": "Substanțe simple",
+  "subject": "Chimie",
+  "url": "chimie-7/substante-simple.html",
+  "q": [
+   {
+    "id": "u5a-m1",
+    "at": "simple",
+    "sec": "simple",
+    "t": "mcq",
+    "q": "Care e substanță simplă?",
+    "o": [
+     "CO₂",
+     "N₂",
+     "NH₃",
+     "H₂O"
+    ],
+    "a": 1,
+    "e": "N₂ are doar azot."
+   },
+   {
+    "id": "u5a-m2",
+    "at": "simple",
+    "sec": "simple",
+    "t": "tf",
+    "q": "Formula substanței simple clor este Cl₂.",
+    "a": true,
+    "e": "Moleculă cu doi atomi."
+   },
+   {
+    "id": "u5a-m3",
+    "at": "alotropie",
+    "sec": "alotropie",
+    "t": "mcq",
+    "q": "Diamantul și grafitul sunt:",
+    "o": [
+     "compuși",
+     "forme alotropice ale carbonului",
+     "săruri",
+     "oxizi"
+    ],
+    "a": 1,
+    "e": "Alotropie."
+   },
+   {
+    "id": "u5a-m4",
+    "at": "alotropie",
+    "sec": "alotropie",
+    "t": "num",
+    "q": "Câți moli sunt în 24 g de carbon (C = 12)?",
+    "a": 2,
+    "e": "n = 24 / 12 = 2 mol."
+   },
+   {
+    "id": "u5a-1",
+    "at": "final",
+    "sec": "simple",
+    "t": "mcq",
+    "q": "Substanțele simple sunt formate din atomii:",
+    "o": [
+     "a două elemente",
+     "unui singur element",
+     "mai multor substanțe",
+     "unui amestec"
+    ],
+    "a": 1,
+    "e": "Definiția."
+   },
+   {
+    "id": "u5a-2",
+    "at": "final",
+    "sec": "simple",
+    "t": "tf",
+    "q": "Majoritatea elementelor se găsesc în natură în substanțe compuse.",
+    "a": true,
+    "e": "Câteva sunt libere (O, N, S, C, Ag, Au)."
+   },
+   {
+    "id": "u5a-3",
+    "at": "final",
+    "sec": "simple",
+    "t": "match",
+    "q": "Asociază substanța cu formula.",
+    "pairs": [
+     [
+      "fosfor",
+      "P₄"
+     ],
+     [
+      "clor",
+      "Cl₂"
+     ],
+     [
+      "cupru",
+      "Cu"
+     ],
+     [
+      "neon",
+      "Ne"
+     ]
+    ],
+    "e": "Xₙ: n = 1, 2 sau 4."
+   },
+   {
+    "id": "u5a-4",
+    "at": "final",
+    "sec": "simple",
+    "t": "mcq",
+    "q": "Care substanță e compusă?",
+    "o": [
+     "Ag",
+     "FeS",
+     "O₂",
+     "P₄"
+    ],
+    "a": 1,
+    "e": "Fier și sulf."
+   },
+   {
+    "id": "u5a-5",
+    "at": "final",
+    "sec": "alotropie",
+    "t": "tf",
+    "q": "Ozonul și oxigenul sunt forme alotropice ale aceluiași element.",
+    "a": true,
+    "e": "O₃ și O₂."
+   },
+   {
+    "id": "u5a-6",
+    "at": "final",
+    "sec": "alotropie",
+    "t": "mcq",
+    "q": "Ozonul reține din radiațiile Soarelui:",
+    "o": [
+     "infraroșii",
+     "ultraviolete",
+     "vizibile",
+     "radio"
+    ],
+    "a": 1,
+    "e": "Filtru pentru ultraviolete."
+   },
+   {
+    "id": "u5a-7",
+    "at": "final",
+    "sec": "alotropie",
+    "t": "num",
+    "q": "Câți moli de carbon (C = 12) sunt în 12 g?",
+    "a": 1,
+    "e": "12 / 12 = 1 mol."
+   },
+   {
+    "id": "u5a-8",
+    "at": "final",
+    "sec": "alotropie",
+    "t": "tf",
+    "q": "Diamantul conduce curentul electric.",
+    "a": false,
+    "e": "Corect: grafitul conduce curentul; diamantul, nu."
+   }
+  ]
  },
  "substantele-in-natura": {
   "title": "Recapitulare: Chimia și viața. Substanțele în natură",
@@ -34581,4 +35789,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

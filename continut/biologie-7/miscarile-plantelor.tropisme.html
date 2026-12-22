@@ -1,0 +1,53 @@
+<div class="lab" id="lab-tropisme">
+<h3>Laborator: încotro crește planta?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: pozitiv sau negativ?</button></div>
+<div class="grid">
+<svg viewBox="0 0 320 260" role="img" aria-label="Plantulă cu tulpină și rădăcină care se curbează după stimul">
+<rect x="0" y="130" width="320" height="130" fill="#eadfd0"/>
+<g class="surse" font-size="22"></g>
+<path class="tp" d="M160 130 C160 100 160 80 160 50" fill="none" stroke="#2a9d4a" stroke-width="9" stroke-linecap="round"/>
+<path class="rd" d="M160 130 C160 160 160 190 160 215" fill="none" stroke="#7a4410" stroke-width="7" stroke-linecap="round"/>
+<circle class="sm" cx="160" cy="130" r="9" fill="#c9a227"/>
+<text x="12" y="22" font-size="13" fill="#555c6b">tulpină verde, rădăcină brună</text>
+</svg>
+<div>
+<div class="ctl-ex">
+<div class="tabs h" style="flex-wrap:wrap"><button data-s="0" aria-pressed="true">Plantă dreaptă</button><button data-s="1" aria-pressed="false">Lumină din dreapta</button><button data-s="2" aria-pressed="false">Plantulă culcată</button><button data-s="3" aria-pressed="false">Apă în stânga</button></div>
+</div>
+<div class="ctl-joc" style="display:none;flex-wrap:wrap;gap:8px;margin-bottom:10px"><button data-r="p">Tropism pozitiv</button><button data-r="n">Tropism negativ</button></div>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-tropisme'), out = lab.querySelector('.out');
+const tp = lab.querySelector('.tp'), rd = lab.querySelector('.rd'), sm = lab.querySelector('.sm'), surse = lab.querySelector('.surse');
+const NS = 'http://www.w3.org/2000/svg';
+const S = [
+ {tp:'M160 130 C160 100 160 80 160 50', rd:'M160 130 C160 160 160 190 160 215', sm:[160,130], s:'', t:'Fără stimul care să încline planta: tulpina în sus, rădăcina în jos (gravitația acționează mereu).'},
+ {tp:'M160 130 C160 100 175 80 225 62', rd:'M160 130 C160 160 150 185 118 205', sm:[160,130], s:'<text x="296" y="64" font-size="28">☀️</text>', t:'<b>Fototropism.</b> Tulpina se curbează <b>spre</b> lumină: fototropism <b>pozitiv</b>. Rădăcina se îndepărtează de lumină: fototropism <b>negativ</b>.'},
+ {tp:'M118 130 C175 130 215 125 222 55', rd:'M118 130 C70 130 30 140 26 215', sm:[118,130], s:'', t:'<b>Geotropism.</b> Plantula culcată: tulpina se curbează <b>în sus</b>, în sens opus gravitației (geotropism <b>negativ</b>); rădăcina se curbează <b>în jos</b> (geotropism <b>pozitiv</b>).'},
+ {tp:'M160 130 C160 100 160 80 160 50', rd:'M160 130 C160 165 130 190 85 212', sm:[160,130], s:'<text x="20" y="226" font-size="22">💧</text><text x="40" y="244" font-size="22">💧</text>', t:'<b>Hidrotropism.</b> Rădăcina se curbează spre zona din sol bogată în apă: tropism <b>pozitiv</b>.'}
+];
+const set = i => { const x = S[i]; tp.setAttribute('d', x.tp); rd.setAttribute('d', x.rd); sm.setAttribute('cx', x.sm[0]); sm.setAttribute('cy', x.sm[1]); surse.innerHTML = x.s; };
+const draw = i => { set(i); out.innerHTML = S[i].t; lab.querySelectorAll('[data-s]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.s === i)); };
+lab.querySelectorAll('[data-s]').forEach(b => b.addEventListener('click', () => draw(+b.dataset.s)));
+const Q = [['tulpina față de lumină','p'],['rădăcina față de lumină','n'],['tulpina față de gravitație','n'],['rădăcina față de gravitație','p'],['rădăcina față de apă (hidrotropism)','p'],['rădăcina față de substanțe chimice din sol (chemotropism)','p']];
+let list = [], k = 0, ok = 0, first = true;
+const ask = () => { if (k >= list.length) { out.innerHTML = `<b>Gata: ${ok} din ${list.length} din prima încercare.</b> Ține minte: pozitiv = spre stimul, negativ = în sens opus.`; return; }
+ out.innerHTML = `<b>Întrebarea ${k+1} din ${list.length}:</b> ${list[k][0]}. Ce fel de tropism e?`; };
+lab.querySelectorAll('[data-r]').forEach(b => b.addEventListener('click', () => {
+ if (k >= list.length) return;
+ if (b.dataset.r === list[k][1]) { if (first) ok++; first = true; out.innerHTML = `<span style="color:var(--good)">✔ Corect:</span> ${list[k][0]} → ${list[k][1]==='p'?'pozitiv':'negativ'}.`; k++; setTimeout(ask, 1300); }
+ else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Încearcă iar.</span> Planta merge spre stimul sau în sens opus?`; }
+}));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+ lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+ const joc = b.dataset.m === 'joc';
+ lab.querySelector('.ctl-ex').style.display = joc ? 'none' : 'block'; lab.querySelector('.ctl-joc').style.display = joc ? 'flex' : 'none';
+ if (joc) { list = Q.slice().sort(() => Math.random() - .5); k = 0; ok = 0; first = true; set(0); ask(); } else draw(0);
+}));
+draw(0);
+}
+</script>
