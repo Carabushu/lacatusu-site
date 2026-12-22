@@ -182,6 +182,241 @@ window.BANK = {
   ],
   "unit": "biologie-7-u5"
  },
+ "encefalul": {
+  "title": "Encefalul",
+  "subject": "Biologie",
+  "url": "biologie-7/encefalul.html",
+  "q": [
+   {
+    "id": "en-m1",
+    "at": "trunchi",
+    "sec": "trunchi",
+    "t": "mcq",
+    "q": "Etajele trunchiului cerebral sunt:",
+    "o": [
+     "bulb rahidian, punte, mezencefal",
+     "frontal, parietal, occipital",
+     "vermis și două emisfere",
+     "talamus și hipotalamus"
+    ],
+    "a": 0,
+    "e": "Trunchiul are trei etaje: bulb rahidian, punte și mezencefal."
+   },
+   {
+    "id": "en-m2",
+    "at": "trunchi",
+    "sec": "trunchi",
+    "t": "tf",
+    "q": "Reflexul respirator se închide în trunchiul cerebral.",
+    "a": true,
+    "e": "Respirația, deglutiția, tusea, cardioinhibitorul sunt reflexe vitale ale trunchiului."
+   },
+   {
+    "id": "en-m3",
+    "at": "cerebel",
+    "sec": "cerebel",
+    "t": "mcq",
+    "q": "Cerebelul are rolul de a:",
+    "o": [
+     "coordona mișcările și menține echilibrul",
+     "produce hormoni",
+     "regla temperatura corpului",
+     "forma senzațiile"
+    ],
+    "a": 0,
+    "e": "Cerebelul: tonus muscular, coordonare, echilibru."
+   },
+   {
+    "id": "en-m4",
+    "at": "cerebel",
+    "sec": "cerebel",
+    "t": "tf",
+    "q": "Hipotalamusul controlează temperatura corpului.",
+    "a": true,
+    "e": "Reglează și foamea, setea, somnul; e numit „creier vegetativ”."
+   },
+   {
+    "id": "en-m5",
+    "at": "emisfere",
+    "sec": "emisfere",
+    "t": "mcq",
+    "q": "Aria văzului se află în lobul:",
+    "o": [
+     "frontal",
+     "parietal",
+     "temporal",
+     "occipital"
+    ],
+    "a": 3,
+    "e": "Ochi – lob occipital."
+   },
+   {
+    "id": "en-m6",
+    "at": "emisfere",
+    "sec": "emisfere",
+    "t": "match",
+    "q": "Potrivește organul de simț cu lobul.",
+    "pairs": [
+     [
+      "ochi",
+      "lob occipital"
+     ],
+     [
+      "ureche",
+      "lob temporal"
+     ],
+     [
+      "nas",
+      "lob temporal"
+     ],
+     [
+      "limbă",
+      "lob parietal"
+     ]
+    ],
+    "e": "După manual: ochi – occipital; ureche și nas – temporal; limbă – parietal."
+   },
+   {
+    "id": "en-m7",
+    "at": "reflexe",
+    "sec": "reflexe",
+    "t": "mcq",
+    "q": "Reflexele condiționate au centrii în:",
+    "o": [
+     "măduva spinării",
+     "trunchiul cerebral",
+     "scoarța cerebrală",
+     "cerebel"
+    ],
+    "a": 2,
+    "e": "Se închid la nivelul scoarței."
+   },
+   {
+    "id": "en-m8",
+    "at": "reflexe",
+    "sec": "reflexe",
+    "t": "tf",
+    "q": "Reflexele necondiționate sunt caracteristice speciei.",
+    "a": true,
+    "e": "Se manifestă la toți indivizii din aceeași specie."
+   },
+   {
+    "id": "en-1",
+    "at": "final",
+    "sec": "trunchi",
+    "t": "num",
+    "q": "Câte perechi de nervi cranieni sunt în total?",
+    "a": 12,
+    "e": "12 perechi; 10 dintre ele (III–XII) își au originea în trunchiul cerebral."
+   },
+   {
+    "id": "en-2",
+    "at": "final",
+    "sec": "trunchi",
+    "t": "tf",
+    "q": "Nervii cranieni I, II și VIII sunt nervi senzoriali (miros, văz, auz și echilibru).",
+    "a": true,
+    "e": "Aduc informații despre miros, văz, auz și echilibru."
+   },
+   {
+    "id": "en-3",
+    "at": "final",
+    "sec": "cerebel",
+    "t": "mcq",
+    "q": "Leziunile hipotalamusului pot provoca:",
+    "o": [
+     "obezitate",
+     "paralizia mâinilor",
+     "orbire",
+     "pierderea auzului"
+    ],
+    "a": 0,
+    "e": "Pot apărea obezitate, pierderea capacității de a menține temperatura și a apetitului."
+   },
+   {
+    "id": "en-4",
+    "at": "final",
+    "sec": "cerebel",
+    "t": "tf",
+    "q": "Extirparea totală a cerebelului nu e compatibilă cu supraviețuirea.",
+    "a": false,
+    "e": "E compatibilă cu supraviețuirea; apar tulburări de locomoție și echilibru, care dispar după câteva săptămâni."
+   },
+   {
+    "id": "en-5",
+    "at": "final",
+    "sec": "emisfere",
+    "t": "match",
+    "q": "Potrivește aria corticală cu rolul ei.",
+    "pairs": [
+     [
+      "arii senzitive",
+      "primesc informații de la piele și mușchi"
+     ],
+     [
+      "arii motorii",
+      "trimit comenzi pentru mișcări"
+     ],
+     [
+      "arii de asociație",
+      "atenție, gândire, memorie, învățare"
+     ]
+    ],
+    "e": "Cele trei tipuri de arii, plus cele senzoriale (organe de simț)."
+   },
+   {
+    "id": "en-6",
+    "at": "final",
+    "sec": "reflexe",
+    "t": "match",
+    "q": "Potrivește reflexul cu tipul lui.",
+    "pairs": [
+     [
+      "strănutul",
+      "necondiționat"
+     ],
+     [
+      "salivația la sunetul clopoțelului",
+      "condiționat"
+     ],
+     [
+      "clipitul",
+      "necondiționat"
+     ],
+     [
+      "scrisul",
+      "condiționat (automatism)"
+     ]
+    ],
+    "e": "Cele înnăscute sunt necondiționate; cele învățate (inclusiv automatismele) sunt condiționate."
+   },
+   {
+    "id": "en-7",
+    "at": "final",
+    "sec": "reflexe",
+    "t": "mcq",
+    "q": "Limbajul articulat este:",
+    "o": [
+     "primul sistem de semnalizare",
+     "al doilea sistem de semnalizare, propriu omului",
+     "un reflex necondiționat",
+     "o funcție a cerebelului"
+    ],
+    "a": 1,
+    "e": "Cuvântul e „semnalul semnalelor”, propriu omului."
+   },
+   {
+    "id": "en-8",
+    "at": "final",
+    "sec": "reflexe",
+    "t": "tf",
+    "q": "Reflexele condiționate sunt caracteristice speciei.",
+    "a": false,
+    "e": "Sunt caracteristice individului; speciei îi sunt caracteristice cele necondiționate."
+   }
+  ],
+  "unit": "biologie-7-u2"
+ },
  "functiile-de-relatie": {
   "title": "Recapitulare: funcțiile de relație",
   "subject": "Biologie",
@@ -894,6 +1129,175 @@ window.BANK = {
   ],
   "unit": "biologie-7-u4"
  },
+ "igiena-intelectuala": {
+  "title": "Igiena vieții intelectuale",
+  "subject": "Biologie",
+  "url": "biologie-7/igiena-intelectuala.html",
+  "q": [
+   {
+    "id": "ii-m1",
+    "at": "factori",
+    "sec": "factori",
+    "t": "mcq",
+    "q": "Alcoolul și nicotina sunt factori de risc:",
+    "o": [
+     "mecanici",
+     "fizici",
+     "chimici",
+     "biologici"
+    ],
+    "a": 2,
+    "e": "Substanțele chimice: alcool, nicotină, cofeină, droguri."
+   },
+   {
+    "id": "ii-m2",
+    "at": "factori",
+    "sec": "factori",
+    "t": "tf",
+    "q": "Meningita și poliomielita sunt boli produse de factori biologici.",
+    "a": true,
+    "e": "Virusuri și bacterii pot lăsa leziuni ale organelor nervoase: meningită, poliomielită, turbare, sifilis."
+   },
+   {
+    "id": "ii-m3",
+    "at": "oboseala",
+    "sec": "oboseala",
+    "t": "mcq",
+    "q": "Somnul este un exemplu de:",
+    "o": [
+     "odihnă pasivă",
+     "odihnă activă",
+     "factor de risc",
+     "efort intelectual"
+    ],
+    "a": 0,
+    "e": "Plimbările și sportul sunt odihnă activă."
+   },
+   {
+    "id": "ii-m4",
+    "at": "oboseala",
+    "sec": "oboseala",
+    "t": "tf",
+    "q": "Activitatea intelectuală în salturi poate duce la surmenaj.",
+    "a": true,
+    "e": "Intensă și în salturi, plus viața agitată, sunt cauze ale surmenajului."
+   },
+   {
+    "id": "ii-1",
+    "at": "final",
+    "sec": "factori",
+    "t": "mcq",
+    "q": "Radiațiile X sunt un factor de risc:",
+    "o": [
+     "mecanic",
+     "fizic",
+     "chimic",
+     "psihic"
+    ],
+    "a": 1,
+    "e": "Pot produce boli grave, de exemplu cancer."
+   },
+   {
+    "id": "ii-2",
+    "at": "final",
+    "sec": "factori",
+    "t": "match",
+    "q": "Potrivește factorul de risc cu tipul lui.",
+    "pairs": [
+     [
+      "accident rutier",
+      "mecanic"
+     ],
+     [
+      "drogurile",
+      "chimic"
+     ],
+     [
+      "virusurile",
+      "biologic"
+     ],
+     [
+      "conflictele puternice",
+      "psihic"
+     ]
+    ],
+    "e": "Cele cinci tipuri: mecanic, fizic, chimic, biologic, psihic."
+   },
+   {
+    "id": "ii-3",
+    "at": "final",
+    "sec": "factori",
+    "t": "tf",
+    "q": "Lipsa vitaminelor PP și B1 e un factor de risc chimic.",
+    "a": true,
+    "e": "Carențele în vitamine (avitaminozele) sunt incluse la factorii chimici."
+   },
+   {
+    "id": "ii-4",
+    "at": "final",
+    "sec": "oboseala",
+    "t": "mcq",
+    "q": "Consecință a oboselii nervoase:",
+    "o": [
+     "creșterea atenției",
+     "scăderea atenției și a capacității de gândire",
+     "mărirea randamentului",
+     "mărirea numărului de neuroni"
+    ],
+    "a": 1,
+    "e": "Scad atenția, recepționarea semnalelor, gândirea și randamentul."
+   },
+   {
+    "id": "ii-5",
+    "at": "final",
+    "sec": "oboseala",
+    "t": "mcq",
+    "q": "Creierul are nevoie constantă de:",
+    "o": [
+     "oxigen și glucoză",
+     "doar lipide",
+     "doar apă",
+     "vitamina D"
+    ],
+    "a": 0,
+    "e": "Activitatea cerebrală normală cere cantități mari de oxigen și aport constant de glucoză."
+   },
+   {
+    "id": "ii-6",
+    "at": "final",
+    "sec": "oboseala",
+    "t": "tf",
+    "q": "Activitățile în aer liber ajută la prevenirea surmenajului.",
+    "a": true,
+    "e": "Plimbările, excursiile și sportul sunt odihnă activă."
+   },
+   {
+    "id": "ii-7",
+    "at": "final",
+    "sec": "oboseala",
+    "t": "mcq",
+    "q": "Depresia nervoasă, la stadiile avansate ale surmenajului, înseamnă:",
+    "o": [
+     "apatie și tristețe, cu incapacitatea de a termina munca începută",
+     "creșterea apetitului",
+     "un reflex condiționat",
+     "o infecție a nervilor"
+    ],
+    "a": 0,
+    "e": "E consecința unei oboseli nervoase prelungite."
+   },
+   {
+    "id": "ii-8",
+    "at": "final",
+    "sec": "factori",
+    "t": "tf",
+    "q": "Paraziții și viermii intestinali pot fi factori de risc biologici.",
+    "a": true,
+    "e": "Împreună cu virusurile, bacteriile și protozoarele."
+   }
+  ],
+  "unit": "biologie-7-u2"
+ },
  "igiena-locomotor": {
   "title": "Igiena și prevenirea îmbolnăvirii sistemului locomotor la om",
   "subject": "Biologie",
@@ -1537,6 +1941,208 @@ window.BANK = {
   ],
   "unit": "biologie-7-u5"
  },
+ "maduva-spinarii": {
+  "title": "Măduva spinării. Nervii",
+  "subject": "Biologie",
+  "url": "biologie-7/maduva-spinarii.html",
+  "q": [
+   {
+    "id": "md-m1",
+    "at": "maduva",
+    "sec": "maduva",
+    "t": "mcq",
+    "q": "Substanța cenușie din măduvă are forma literei:",
+    "o": [
+     "H",
+     "O",
+     "Y",
+     "S"
+    ],
+    "a": 0,
+    "e": "Brațele H se numesc coarne."
+   },
+   {
+    "id": "md-m2",
+    "at": "maduva",
+    "sec": "maduva",
+    "t": "match",
+    "q": "Potrivește coarnele cu neuronii lor.",
+    "pairs": [
+     [
+      "coarne posterioare",
+      "neuroni senzitivi și de asociație"
+     ],
+     [
+      "coarne anterioare",
+      "neuroni motori"
+     ],
+     [
+      "coarne laterale",
+      "neuroni vegetativi"
+     ]
+    ],
+    "e": "Fiecare tip de corn are alt tip de neuroni."
+   },
+   {
+    "id": "md-m3",
+    "at": "nervi",
+    "sec": "nervi",
+    "t": "mcq",
+    "q": "Cei mai mulți nervi din corpul uman sunt:",
+    "o": [
+     "senzitivi",
+     "motori",
+     "micști",
+     "cranieni"
+    ],
+    "a": 2,
+    "e": "Au și fibre senzitive, și motorii."
+   },
+   {
+    "id": "md-m4",
+    "at": "nervi",
+    "sec": "nervi",
+    "t": "tf",
+    "q": "Rădăcina anterioară (ventrală) a nervului spinal este senzitivă.",
+    "a": false,
+    "e": "Rădăcina anterioară e motorie; cea posterioară e senzitivă."
+   },
+   {
+    "id": "md-m5",
+    "at": "reflex",
+    "sec": "reflex",
+    "t": "mcq",
+    "q": "Centrul nervos al reflexelor medulare se află în:",
+    "o": [
+     "substanța albă",
+     "substanța cenușie",
+     "meninge",
+     "nervii spinali"
+    ],
+    "a": 1,
+    "e": "Funcția reflexă e îndeplinită de substanța cenușie."
+   },
+   {
+    "id": "md-m6",
+    "at": "reflex",
+    "sec": "reflex",
+    "t": "tf",
+    "q": "Reflexul de retragere la un obiect fierbinte este polisinaptic.",
+    "a": true,
+    "e": "Are cel puțin trei neuroni: senzitiv, de asociație, motor."
+   },
+   {
+    "id": "md-1",
+    "at": "final",
+    "sec": "maduva",
+    "t": "mcq",
+    "q": "Fasciculele ascendente din substanța albă conduc:",
+    "o": [
+     "comenzi spre mușchi",
+     "informații de la măduvă spre encefal",
+     "lichid cefalorahidian",
+     "doar impulsuri vegetative"
+    ],
+    "a": 1,
+    "e": "Ascendente = urcă informații spre encefal; descendente = coboară comenzi."
+   },
+   {
+    "id": "md-2",
+    "at": "final",
+    "sec": "nervi",
+    "t": "num",
+    "q": "Câte perechi de nervi spinali pornesc de la măduva spinării?",
+    "a": 31,
+    "e": "31 de perechi de nervi spinali, micști."
+   },
+   {
+    "id": "md-3",
+    "at": "final",
+    "sec": "nervi",
+    "t": "tf",
+    "q": "Capul și gâtul sunt inervate de nervii spinali.",
+    "a": false,
+    "e": "De nervii cranieni; cei spinali inervează restul corpului."
+   },
+   {
+    "id": "md-4",
+    "at": "final",
+    "sec": "nervi",
+    "t": "match",
+    "q": "Potrivește partea nervului spinal cu rolul ei.",
+    "pairs": [
+     [
+      "rădăcina posterioară",
+      "senzitivă, cu ganglion spinal"
+     ],
+     [
+      "rădăcina anterioară",
+      "motorie"
+     ],
+     [
+      "trunchiul",
+      "mixt"
+     ]
+    ],
+    "e": "Cele două rădăcini se unesc în trunchiul mixt."
+   },
+   {
+    "id": "md-5",
+    "at": "final",
+    "sec": "reflex",
+    "t": "mcq",
+    "q": "Componenta arcului reflex care dă răspunsul motor sau secretor este:",
+    "o": [
+     "receptorul",
+     "calea aferentă",
+     "centrul nervos",
+     "efectorul"
+    ],
+    "a": 3,
+    "e": "Efectorul: mușchi sau glandă."
+   },
+   {
+    "id": "md-6",
+    "at": "final",
+    "sec": "reflex",
+    "t": "mcq",
+    "q": "Reflexul rotulian este:",
+    "o": [
+     "polisinaptic",
+     "monosinaptic",
+     "vegetativ",
+     "condiționat"
+    ],
+    "a": 1,
+    "e": "Are o singură sinapsă, între neuronul senzitiv și cel motor."
+   },
+   {
+    "id": "md-7",
+    "at": "final",
+    "sec": "reflex",
+    "t": "tf",
+    "q": "Reflexele vegetative au centrii în coarnele laterale ale măduvei.",
+    "a": true,
+    "e": "Receptorii sunt în organele interne; efectorii sunt glande sau mușchi netezi, ori miocardul."
+   },
+   {
+    "id": "md-8",
+    "at": "final",
+    "sec": "reflex",
+    "t": "mcq",
+    "q": "Care dintre acestea este un reflex vegetativ medular?",
+    "o": [
+     "reflexul rotulian",
+     "reflexul ahilian",
+     "reflexul de micțiune",
+     "reflexul de retragere"
+    ],
+    "a": 2,
+    "e": "Micțiunea (și defecația) sunt reflexe vegetative; celelalte sunt somatice."
+   }
+  ],
+  "unit": "biologie-7-u2"
+ },
  "miscarile-plantelor": {
   "title": "Sensibilitatea și mișcarea la plante",
   "subject": "Biologie",
@@ -2118,6 +2724,232 @@ window.BANK = {
    }
   ],
   "unit": "biologie-7-u3"
+ },
+ "neuronul": {
+  "title": "Sistemul nervos la om. Neuronul",
+  "subject": "Biologie",
+  "url": "biologie-7/neuronul.html",
+  "q": [
+   {
+    "id": "nu-m1",
+    "at": "clasificare",
+    "sec": "clasificare",
+    "t": "mcq",
+    "q": "Sistemul nervos central este format din:",
+    "o": [
+     "nervi și ganglioni",
+     "encefal și măduva spinării",
+     "doar encefal",
+     "neuroni și celule gliale"
+    ],
+    "a": 1,
+    "e": "S.N.C. = encefal + măduva spinării; nervii și ganglionii formează sistemul periferic."
+   },
+   {
+    "id": "nu-m2",
+    "at": "clasificare",
+    "sec": "clasificare",
+    "t": "tf",
+    "q": "Sistemul nervos vegetativ coordonează activitatea organelor interne.",
+    "a": true,
+    "e": "Cel somatic leagă organismul de mediu; cel vegetativ coordonează organele interne."
+   },
+   {
+    "id": "nu-m3",
+    "at": "neuron",
+    "sec": "neuron",
+    "t": "mcq",
+    "q": "Prelungirea obligatorie și unică a neuronului este:",
+    "o": [
+     "dendrita",
+     "axonul",
+     "nucleul",
+     "sinapsa"
+    ],
+    "a": 1,
+    "e": "Axonul e unic; dendritele sunt mai multe și pot lipsi."
+   },
+   {
+    "id": "nu-m4",
+    "at": "neuron",
+    "sec": "neuron",
+    "t": "tf",
+    "q": "Dendritele transmit semnalul dinspre corpul celular.",
+    "a": false,
+    "e": "Dendritele duc semnalul spre corpul celular (centripet); axonul îl duce dinspre corp (centrifug)."
+   },
+   {
+    "id": "nu-m5",
+    "at": "mielina",
+    "sec": "mielina",
+    "t": "mcq",
+    "q": "Neuronii mielinici conduc impulsul:",
+    "o": [
+     "de zece ori mai repede decât cei amielinici",
+     "de zece ori mai încet",
+     "la fel de repede",
+     "doar spre dendrite"
+    ],
+    "a": 0,
+    "e": "Impulsul sare între nodurile Ranvier, deci conducerea e mult mai rapidă."
+   },
+   {
+    "id": "nu-m6",
+    "at": "mielina",
+    "sec": "mielina",
+    "t": "match",
+    "q": "Potrivește neuronul cu rolul lui.",
+    "pairs": [
+     [
+      "neuron senzitiv",
+      "primește informații din mediu"
+     ],
+     [
+      "neuron motor",
+      "trimite comenzi la mușchi sau glande"
+     ],
+     [
+      "neuron intercalar",
+      "leagă neuronii senzitivi de cei motori"
+     ]
+    ],
+    "e": "După funcție, trei tipuri de neuroni."
+   },
+   {
+    "id": "nu-m7",
+    "at": "glia",
+    "sec": "glia",
+    "t": "tf",
+    "q": "Celulele gliale se pot înmulți.",
+    "a": true,
+    "e": "Spre deosebire de neuroni, celulele gliale se pot înmulți."
+   },
+   {
+    "id": "nu-1",
+    "at": "final",
+    "sec": "neuron",
+    "t": "mcq",
+    "q": "Neuronul este unitatea structurală și funcțională a sistemului nervos deoarece:",
+    "o": [
+     "alcătuiește organele nervoase și produce și conduce impulsul nervos",
+     "e cea mai mare celulă",
+     "se divide mereu",
+     "produce mielină"
+    ],
+    "a": 0,
+    "e": "Structurală: alcătuiește organele; funcțională: produce și conduce impulsul."
+   },
+   {
+    "id": "nu-2",
+    "at": "final",
+    "sec": "neuron",
+    "t": "match",
+    "q": "Potrivește partea cu rolul.",
+    "pairs": [
+     [
+      "dendrite",
+      "duc semnalul spre corpul celular"
+     ],
+     [
+      "axon",
+      "duce semnalul dinspre corpul celular"
+     ],
+     [
+      "butoni terminali",
+      "au vezicule cu mediatori chimici"
+     ],
+     [
+      "teaca de mielină",
+      "hrănește, protejează și izolează axonul"
+     ]
+    ],
+    "e": "Fiecare parte are un rol precis."
+   },
+   {
+    "id": "nu-3",
+    "at": "final",
+    "sec": "neuron",
+    "t": "tf",
+    "q": "Corpii neuronilor formează în S.N.C. substanța albă.",
+    "a": false,
+    "e": "Formează substanța cenușie; prelungirile formează substanța albă."
+   },
+   {
+    "id": "nu-4",
+    "at": "final",
+    "sec": "mielina",
+    "t": "mcq",
+    "q": "Locurile în care teaca de mielină lipsește se numesc:",
+    "o": [
+     "butoni terminali",
+     "noduri Ranvier",
+     "sinapse",
+     "ganglioni"
+    ],
+    "a": 1,
+    "e": "Teaca e discontinuă; între segmente sunt nodurile Ranvier."
+   },
+   {
+    "id": "nu-5",
+    "at": "final",
+    "sec": "mielina",
+    "t": "mcq",
+    "q": "Într-o sinapsă din afara S.N.C., neuronul poate face legătura cu:",
+    "o": [
+     "doar alt neuron",
+     "o celulă musculară sau secretoare",
+     "doar o celulă glială",
+     "un os"
+    ],
+    "a": 1,
+    "e": "În S.N.C. e tot un neuron; în afara lui poate fi mușchi sau glandă."
+   },
+   {
+    "id": "nu-6",
+    "at": "final",
+    "sec": "glia",
+    "t": "tf",
+    "q": "Celulele gliale produc mielina.",
+    "a": true,
+    "e": "Ele oferă neuronilor suport, protecție, hrană, produc mielina și consumă neuronii morți."
+   },
+   {
+    "id": "nu-7",
+    "at": "final",
+    "sec": "neuron",
+    "t": "tf",
+    "q": "Impulsul nervos se transmite unidirecțional: dendrite → corp celular → axon.",
+    "a": true,
+    "e": "Un singur sens, nu și invers."
+   },
+   {
+    "id": "nu-8",
+    "at": "final",
+    "sec": "clasificare",
+    "t": "match",
+    "q": "Potrivește tipul de sistem nervos cu exemplul.",
+    "pairs": [
+     [
+      "central",
+      "măduva spinării"
+     ],
+     [
+      "periferic",
+      "nervii"
+     ],
+     [
+      "vegetativ",
+      "coordonează organele interne"
+     ],
+     [
+      "somatic",
+      "integrează organismul în mediu"
+     ]
+    ],
+    "e": "Două clasificări: structurală (central/periferic) și funcțională (somatic/vegetativ)."
+   }
+  ],
+  "unit": "biologie-7-u2"
  },
  "oasele": {
   "title": "Sistemul osos la om",
@@ -2979,6 +3811,178 @@ window.BANK = {
    }
   ],
   "unit": "biologie-7-u3"
+ },
+ "sistemul-nervos": {
+  "title": "Recapitulare: sistemul nervos la om",
+  "subject": "Biologie",
+  "url": "biologie-7/sistemul-nervos.html",
+  "q": [
+   {
+    "id": "sn-m1",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Potrivește partea cu funcția.",
+    "pairs": [
+     [
+      "cerebelul",
+      "echilibru și coordonarea mișcărilor"
+     ],
+     [
+      "hipotalamusul",
+      "temperatura corpului și foamea"
+     ],
+     [
+      "trunchiul cerebral",
+      "reflexe vitale"
+     ],
+     [
+      "măduva spinării",
+      "funcția reflexă și de conducere"
+     ]
+    ],
+    "e": "Recapitulare: fiecare parte are rolul ei."
+   },
+   {
+    "id": "sn-m2",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Axonul duce semnalul dinspre corpul celular.",
+    "a": true,
+    "e": "Dendritele îl duc spre corp, axonul dinspre corp."
+   },
+   {
+    "id": "sn-m3",
+    "at": "sortare",
+    "sec": "sortare",
+    "t": "mcq",
+    "q": "Nervul vag (X) este:",
+    "o": [
+     "nerv cranian",
+     "nerv spinal",
+     "parte a măduvei",
+     "un reflex"
+    ],
+    "a": 0,
+    "e": "Nervul cranian care ajunge până în abdomen."
+   },
+   {
+    "id": "sn-m4",
+    "at": "autonom",
+    "sec": "autonom",
+    "t": "tf",
+    "q": "Componenta simpatică a sistemului autonom crește ritmul cardiac.",
+    "a": true,
+    "e": "Ca „accelerația” unei mașini."
+   },
+   {
+    "id": "sn-m5",
+    "at": "creier",
+    "sec": "creier",
+    "t": "mcq",
+    "q": "Sinapsele folosite des, în timpul creșterii:",
+    "o": [
+     "se întăresc",
+     "dispar imediat",
+     "devin neuroni",
+     "nu se schimbă niciodată"
+    ],
+    "a": 0,
+    "e": "Cele folosite se consolidează; cele nefolosite slăbesc și dispar."
+   },
+   {
+    "id": "sn-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Sistemul nervos periferic este format din:",
+    "o": [
+     "encefal și măduva spinării",
+     "ganglioni nervoși și nervi",
+     "doar nervi cranieni",
+     "neuroni și glie"
+    ],
+    "a": 1,
+    "e": "Central = encefal + măduvă; periferic = ganglioni + nervi."
+   },
+   {
+    "id": "sn-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Corpii neuronilor formează substanța cenușie în S.N.C.",
+    "a": true,
+    "e": "Prelungirile formează substanța albă."
+   },
+   {
+    "id": "sn-3",
+    "at": "final",
+    "sec": "sortare",
+    "t": "mcq",
+    "q": "Reflexul rotulian este:",
+    "o": [
+     "monosinaptic",
+     "polisinaptic",
+     "vegetativ",
+     "condiționat"
+    ],
+    "a": 0,
+    "e": "Doi neuroni, o singură sinapsă."
+   },
+   {
+    "id": "sn-4",
+    "at": "final",
+    "sec": "sortare",
+    "t": "tf",
+    "q": "Reflexele condiționate sunt înnăscute.",
+    "a": false,
+    "e": "Sunt dobândite prin învățare."
+   },
+   {
+    "id": "sn-5",
+    "at": "final",
+    "sec": "autonom",
+    "t": "match",
+    "q": "Potrivește componenta autonomă cu efectul.",
+    "pairs": [
+     [
+      "simpatică",
+      "crește ritmul cardiac"
+     ],
+     [
+      "parasimpatică",
+      "scade ritmul cardiac"
+     ]
+    ],
+    "e": "Accelerație și frână."
+   },
+   {
+    "id": "sn-6",
+    "at": "final",
+    "sec": "creier",
+    "t": "mcq",
+    "q": "Cortexul frontal, care controlează impulsurile, se maturizează:",
+    "o": [
+     "abia după 20 de ani",
+     "la naștere",
+     "la 5 ani",
+     "niciodată"
+    ],
+    "a": 0,
+    "e": "E una dintre regiunile care se maturizează cel mai târziu."
+   },
+   {
+    "id": "sn-7",
+    "at": "final",
+    "sec": "creier",
+    "t": "tf",
+    "q": "Nervii sunt formați din axoni acoperiți de țesut conjunctiv.",
+    "a": true,
+    "e": "Ca niște cabluri electrice: mii de axoni într-o teacă protectoare."
+   }
+  ],
+  "unit": "biologie-7-u2"
  },
  "suprarenalele": {
   "title": "Glandele suprarenale",
@@ -32688,4 +33692,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

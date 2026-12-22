@@ -1,0 +1,124 @@
+{
+ "scala": 0.05,
+ "centreaza_pe": [
+  "lob-frontal",
+  "lob-parietal",
+  "lob-temporal",
+  "lob-occipital",
+  "cerebel"
+ ],
+ "piese": [
+  {
+   "id": "lob-frontal",
+   "fisiere": [
+    "FJ1744",
+    "FJ1745",
+    "FJ1787",
+    "FJ1788",
+    "FJ1800",
+    "FJ1801",
+    "FJ1833",
+    "FJ1834"
+   ],
+   "fete": 6000
+  },
+  {
+   "id": "lob-parietal",
+   "fisiere": [
+    "FJ1732",
+    "FJ1733",
+    "FJ1797",
+    "FJ1798",
+    "FJ1835",
+    "FJ1836",
+    "FJ1841",
+    "FJ1842"
+   ],
+   "fete": 6000
+  },
+  {
+   "id": "lob-temporal",
+   "fisiere": [
+    "FJ1746",
+    "FJ1747",
+    "FJ1783",
+    "FJ1784",
+    "FJ1785",
+    "FJ1786",
+    "FJ1789",
+    "FJ1790"
+   ],
+   "fete": 5000
+  },
+  {
+   "id": "lob-occipital",
+   "fisiere": [
+    "FJ1791",
+    "FJ1792"
+   ],
+   "fete": 3500
+  },
+  {
+   "id": "cerebel",
+   "fisiere": [
+    "FJ1781",
+    "FJ1830"
+   ],
+   "fete": 4000
+  },
+  {
+   "id": "punte",
+   "fisiere": [
+    "FJ1775",
+    "FJ1822"
+   ],
+   "fete": 1500
+  },
+  {
+   "id": "bulb",
+   "fisiere": [
+    "FJ1769",
+    "FJ1831"
+   ],
+   "fete": 1200
+  },
+  {
+   "id": "mezencefal",
+   "fisiere": [
+    "FJ1770",
+    "FJ1817"
+   ],
+   "fete": 1200
+  },
+  {
+   "id": "hipotalamus",
+   "fisiere": [
+    "FJ1760",
+    "FJ1808"
+   ],
+   "fete": 800
+  },
+  {
+   "id": "talamus",
+   "fisiere": [
+    "FJ1782",
+    "FJ1827"
+   ],
+   "fete": 900
+  },
+  {
+   "id": "hipofiza",
+   "fisiere": [
+    "FJ1796"
+   ],
+   "fete": 500
+  },
+  {
+   "id": "maduva",
+   "fisiere": [
+    "FJ1737"
+   ],
+   "fete": 600
+  }
+ ]
+}
