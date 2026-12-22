@@ -1,0 +1,29 @@
+<div class="lab" id="lab-sarcina">
+<h3>Laborator: de la zigot la naștere</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="chips" style="display:flex;flex-wrap:wrap;gap:8px;margin:10px 0"><button class="chip" data-k="fecundatie">Fecundația</button><button class="chip" data-k="zigot">Zigotul</button><button class="chip" data-k="embrion">Embrionul</button><button class="chip" data-k="nidatie">Nidația</button><button class="chip" data-k="fat">Fătul</button><button class="chip" data-k="placenta">Placenta</button><button class="chip" data-k="cordon">Cordonul ombilical</button><button class="chip" data-k="amniotic">Lichidul amniotic</button><button class="chip" data-k="travaliu">Travaliul</button><button class="chip" data-k="gemeni">Gemeni identici</button></div>
+<div class="out" aria-live="polite" style="min-height:4.5em">Atinge un cuvânt ca să afli ce înseamnă.</div>
+<div class="ctl-joc" style="display:none;margin-top:8px"><button class="nxt">Altă întrebare</button></div>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-sarcina'), out = lab.querySelector('.out');
+const T = {"fecundatie": ["Fecundația", "Unirea unui spermatozoid cu ovulul, de obicei în trompa uterină; din milioane de gameți masculini, doar unul se unește cu ovulul.", "Unul din milioanele de spermatozoizi se unește cu ovulul."], "zigot": ["Zigotul", "Celula-ou, formată prin fecundație; cilii și mușchii trompei îl duc spre uter, iar el începe să se dividă.", "Celula formată prin fecundație."], "embrion": ["Embrionul", "Rezultă din primele diviziuni ale zigotului; după primele două luni, când are sistemele formate, se numește făt.", "Rezultă din diviziunile zigotului, în primele două luni."], "nidatie": ["Nidația", "Implantarea embrionului în mucoasa uterină îngroșată, la 6–9 zile după ovulație.", "Embrionul se fixează în mucoasa uterină."], "fat": ["Fătul", "Numele embrionului după primele două luni, când are sistemele formate.", "Cum se numește embrionul după două luni de dezvoltare?"], "placenta": ["Placenta", "Se formează în primele 3 luni din țesuturi materne și fetale; aici au loc schimburile dintre mamă și făt; e și glandă endocrină temporară.", "Aici au loc schimburile de substanțe dintre mamă și făt."], "cordon": ["Cordonul ombilical", "Legătura făt–placentă, de circa 50 cm: două artere și o venă fetale.", "Legătura dintre făt și placentă, de circa 50 cm."], "amniotic": ["Lichidul amniotic", "Din sacul amniotic; protejează fătul de șocuri mecanice.", "Protejează fătul de șocurile mecanice."], "travaliu": ["Travaliul", "Contracțiile musculaturii netede a uterului și ale mușchilor abdominali care expulzează fătul; apoi se elimină și placenta.", "Contracțiile care expulzează fătul la naștere."], "gemeni": ["Gemeni identici", "Gemeni monozigotici: provin din același zigot.", "Gemeni care provin din același zigot."]};
+const chips = lab.querySelectorAll('.chip');
+let joc = false, tgt = null, ok = 0, tot = 0, first = true;
+chips.forEach(c => c.style.cssText = 'min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid var(--acc);background:#fff;color:var(--acc);font:inherit;cursor:pointer');
+const mark = k => chips.forEach(c => { const on = c.dataset.k === k; c.style.background = on ? 'var(--acc)' : '#fff'; c.style.color = on ? '#fff' : 'var(--acc)'; });
+const show = k => { out.innerHTML = '<b>' + T[k][0] + '.</b> ' + T[k][1]; mark(k); };
+const ask = () => { const ks = Object.keys(T); tgt = ks[Math.floor(Math.random() * ks.length)]; first = true; mark(null);
+  out.innerHTML = '<b>Întrebarea ' + (tot + 1) + ':</b> ' + T[tgt][2]; };
+chips.forEach(c => c.addEventListener('click', () => { const k = c.dataset.k; if (!joc) return show(k);
+  if (!tgt) return;
+  if (k === tgt) { if (first) ok++; tot++; out.innerHTML = '<span style="color:var(--good)">✔ Corect!</span> ' + T[k][1] + ' <i>(' + ok + ' din ' + tot + ' din prima încercare)</i>'; mark(k); tgt = null; }
+  else { first = false; out.innerHTML = '<span style="color:var(--bad)">✘ Nu, „' + T[k][0].toLowerCase() + '” nu se potrivește.</span> Mai încearcă.'; } }));
+lab.querySelector('.nxt').addEventListener('click', ask);
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+ lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); joc = b.dataset.m === 'joc';
+ lab.querySelector('.ctl-joc').style.display = joc ? 'block' : 'none';
+ if (joc) { ok = 0; tot = 0; ask(); } else { mark(null); out.textContent = "Atinge un cuvânt ca să afli ce înseamnă."; } }));
+}
+</script>

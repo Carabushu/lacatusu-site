@@ -10,6 +10,7 @@ unitati:
   - titlu: Funcțiile de relație
     lectii: [miscarile-plantelor, functiile-de-relatie]
   - titlu: Sistemul nervos
+    lectii: [neuronul, maduva-spinarii, encefalul, igiena-intelectuala, sistemul-nervos]
   - titlu: Organele de simț și simțurile la om
     lectii: [ochiul, urechea, nasul, gustul, pielea, vertebrate]
   - titlu: Glandele endocrine
@@ -17,4 +18,6 @@ unitati:
   - titlu: Locomoția și sistemul locomotor
     lectii: [oasele, muschii, articulatiile, igiena-locomotor, locomotia-vertebrate, integrarea, locomotia]
   - titlu: Reproducerea și sistemul reproducător
+    lectii: [plante-flori, alte-tipuri-reproducere, sistemul-reproducator-om, reproducerea-om, reproducere-vertebrate, reproducerea]
   - titlu: Mecanisme de autoreglare
+    lectii: [feedback-termoreglare, bioritmuri, mecanisme-autoreglare]

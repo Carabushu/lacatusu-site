@@ -1,6 +1,197 @@
 /* Generat de tools/build.py din fișierele YAML din continut. Nu edita direct.
    Id-urile întrebărilor nu se schimbă niciodată: de ele depinde repetarea salvată pe dispozitivele elevilor. */
 window.BANK = {
+ "alte-tipuri-reproducere": {
+  "title": "Alte tipuri de reproducere",
+  "subject": "Biologie",
+  "url": "biologie-7/alte-tipuri-reproducere.html",
+  "q": [
+   {
+    "id": "at-m1",
+    "at": "vegetativa",
+    "sec": "vegetativa",
+    "t": "mcq",
+    "q": "Cartoful se înmulțește vegetativ prin:",
+    "o": [
+     "bulbi",
+     "tuberculi",
+     "rizomi",
+     "spori"
+    ],
+    "a": 1,
+    "e": "Tuberculii sunt tulpini subterane; ceapa are bulb, căpșunul rizom."
+   },
+   {
+    "id": "at-m2",
+    "at": "vegetativa",
+    "sec": "vegetativa",
+    "t": "tf",
+    "q": "La altoire, planta fixată în pământ se numește portaltoi.",
+    "a": true,
+    "e": "Altoiul e partea îmbinată."
+   },
+   {
+    "id": "at-m3",
+    "at": "spori",
+    "sec": "spori",
+    "t": "mcq",
+    "q": "La ferigi, sporii se află în:",
+    "o": [
+     "capsula din vârful tulpiniței",
+     "sub pălărie",
+     "sori, pe fața inferioară a frunzelor",
+     "flori"
+    ],
+    "a": 2,
+    "e": "Sorii sunt grupări ruginii de sporangi."
+   },
+   {
+    "id": "at-m4",
+    "at": "spori",
+    "sec": "spori",
+    "t": "tf",
+    "q": "Mușchii formează spori în capsula din vârful tulpiniței.",
+    "a": true,
+    "e": "Capsula e locul sporilor la mușchi."
+   },
+   {
+    "id": "at-m5",
+    "at": "inmugurire",
+    "sec": "inmugurire",
+    "t": "mcq",
+    "q": "Drojdia de bere se înmulțește prin:",
+    "o": [
+     "înmugurire",
+     "butășire",
+     "altoire",
+     "marcotaj"
+    ],
+    "a": 0,
+    "e": "Celula face un mugur."
+   },
+   {
+    "id": "at-m6",
+    "at": "inmugurire",
+    "sec": "inmugurire",
+    "t": "num",
+    "q": "O bacterie se împarte la fiecare 20 de minute. Câte diviziuni au loc în 40 de minute?",
+    "a": 2,
+    "e": "40 : 20 = 2."
+   },
+   {
+    "id": "at-1",
+    "at": "final",
+    "sec": "vegetativa",
+    "t": "match",
+    "q": "Potrivește metoda cu exemplul.",
+    "pairs": [
+     [
+      "butășire",
+      "mușcata"
+     ],
+     [
+      "marcotaj",
+      "vița-de-vie"
+     ],
+     [
+      "tubercul",
+      "cartoful"
+     ],
+     [
+      "bulb",
+      "ceapa"
+     ]
+    ],
+    "e": "Exemple din lecție."
+   },
+   {
+    "id": "at-2",
+    "at": "final",
+    "sec": "vegetativa",
+    "t": "mcq",
+    "q": "Altoirea e folosită pentru:",
+    "o": [
+     "a obține fructe mai bune sau plante mai rezistente",
+     "a produce spori",
+     "a face drojdie",
+     "a face semințe"
+    ],
+    "a": 0,
+    "e": "Crește calitatea și rezistența."
+   },
+   {
+    "id": "at-3",
+    "at": "final",
+    "sec": "vegetativa",
+    "t": "tf",
+    "q": "Înmulțirea vegetativă poate fi și artificială, făcută de om.",
+    "a": true,
+    "e": "Butășirea și altoirea sunt exemple."
+   },
+   {
+    "id": "at-4",
+    "at": "final",
+    "sec": "spori",
+    "t": "mcq",
+    "q": "Sporii ciupercilor se formează:",
+    "o": [
+     "sub pălărie",
+     "în rădăcină",
+     "în floare",
+     "în fruct"
+    ],
+    "a": 0,
+    "e": "Sub pălăria ciupercilor."
+   },
+   {
+    "id": "at-5",
+    "at": "final",
+    "sec": "inmugurire",
+    "t": "tf",
+    "q": "Diviziunea celulară înlocuiește și celulele moarte la organismele pluricelulare.",
+    "a": true,
+    "e": "Asigură creșterea și înlocuirea celulelor."
+   },
+   {
+    "id": "at-6",
+    "at": "final",
+    "sec": "inmugurire",
+    "t": "match",
+    "q": "Potrivește organismul cu modul de înmulțire.",
+    "pairs": [
+     [
+      "drojdia",
+      "înmugurire"
+     ],
+     [
+      "bacteria",
+      "diviziune celulară"
+     ],
+     [
+      "feriga",
+      "spori"
+     ]
+    ],
+    "e": "Fiecare are modul ei."
+   },
+   {
+    "id": "at-7",
+    "at": "final",
+    "sec": "inmugurire",
+    "t": "mcq",
+    "q": "Fermentația drojdiei se folosește la:",
+    "o": [
+     "pâine și bere",
+     "altoire",
+     "polenizare",
+     "germinație"
+    ],
+    "a": 0,
+    "e": "Drojdia de bere la pâine și bere, cea de vin la vin."
+   }
+  ],
+  "unit": "biologie-7-u6"
+ },
  "articulatiile": {
   "title": "Articulații",
   "subject": "Biologie",
@@ -181,6 +372,627 @@ window.BANK = {
    }
   ],
   "unit": "biologie-7-u5"
+ },
+ "bioritmuri": {
+  "title": "Bioritmuri",
+  "subject": "Biologie",
+  "url": "biologie-7/bioritmuri.html",
+  "q": [
+   {
+    "id": "bi-m1",
+    "at": "bioritmuri",
+    "sec": "bioritmuri",
+    "t": "mcq",
+    "q": "Bioritmul care durează 24 de ore este:",
+    "o": [
+     "circadian",
+     "lunar",
+     "anual",
+     "săptămânal"
+    ],
+    "a": 0,
+    "e": "Alternanța somn–veghe."
+   },
+   {
+    "id": "bi-m2",
+    "at": "bioritmuri",
+    "sec": "bioritmuri",
+    "t": "tf",
+    "q": "Bioritmurile sunt determinate genetic și influențate de factorii de mediu.",
+    "a": true,
+    "e": "Așa spune lecția."
+   },
+   {
+    "id": "bi-m3",
+    "at": "sezoane",
+    "sec": "sezoane",
+    "t": "mcq",
+    "q": "Sezonul de trecere de la iarnă la primăvară se numește:",
+    "o": [
+     "prevernal",
+     "estival",
+     "serotinal",
+     "hiemal"
+    ],
+    "a": 0,
+    "e": "Prevernal."
+   },
+   {
+    "id": "bi-m4",
+    "at": "sezoane",
+    "sec": "sezoane",
+    "t": "tf",
+    "q": "Toamna frunzele se îngălbenesc pentru că scade cantitatea de clorofilă.",
+    "a": true,
+    "e": "Lumina e mai puțină."
+   },
+   {
+    "id": "bi-m5",
+    "at": "adaptari",
+    "sec": "adaptari",
+    "t": "mcq",
+    "q": "Migrația verticală a lupilor înseamnă că:",
+    "o": [
+     "coboară iarna la altitudini mai mici",
+     "zboară spre sud",
+     "hibernează",
+     "se îngroapă în mâl"
+    ],
+    "a": 0,
+    "e": "Caută hrană."
+   },
+   {
+    "id": "bi-m6",
+    "at": "adaptari",
+    "sec": "adaptari",
+    "t": "tf",
+    "q": "Păsările și mamiferele sunt homeoterme.",
+    "a": true,
+    "e": "Își mențin constantă temperatura corpului."
+   },
+   {
+    "id": "bi-1",
+    "at": "final",
+    "sec": "bioritmuri",
+    "t": "match",
+    "q": "Potrivește bioritmul cu exemplul.",
+    "pairs": [
+     [
+      "circadian",
+      "somn–veghe"
+     ],
+     [
+      "lunar",
+      "ciclul ovarian"
+     ],
+     [
+      "anual",
+      "migrația păsărilor"
+     ]
+    ],
+    "e": "După durata ciclului."
+   },
+   {
+    "id": "bi-2",
+    "at": "final",
+    "sec": "bioritmuri",
+    "t": "tf",
+    "q": "Ciclurile de 23, 28 și 33 de zile („biorhythm”) sunt confirmate științific.",
+    "a": false,
+    "e": "Studiile controlate nu le-au confirmat."
+   },
+   {
+    "id": "bi-3",
+    "at": "final",
+    "sec": "sezoane",
+    "t": "mcq",
+    "q": "Câte sezoane are anul în zonele temperate, după manual?",
+    "o": [
+     "două",
+     "patru",
+     "șase",
+     "opt"
+    ],
+    "a": 2,
+    "e": "Hiemal, prevernal, vernal, estival, serotinal, autumnal (patru anotimpuri)."
+   },
+   {
+    "id": "bi-4",
+    "at": "final",
+    "sec": "sezoane",
+    "t": "mcq",
+    "q": "Căderea frunzelor toamna este o adaptare la:",
+    "o": [
+     "scăderea cantității de lumină",
+     "creșterea temperaturii",
+     "lipsa apei din sol",
+     "vânt"
+    ],
+    "a": 0,
+    "e": "Fotosinteza se reduce."
+   },
+   {
+    "id": "bi-5",
+    "at": "final",
+    "sec": "adaptari",
+    "t": "mcq",
+    "q": "Care animal intră în letargie (somn de iarnă)?",
+    "o": [
+     "ursul",
+     "ariciul",
+     "liliacul",
+     "cocorul"
+    ],
+    "a": 0,
+    "e": "Își face rezerve de grăsime și se trezește din când în când."
+   },
+   {
+    "id": "bi-6",
+    "at": "final",
+    "sec": "adaptari",
+    "t": "tf",
+    "q": "Estivația este somnul de vară al unor animale din zone tropicale secetoase.",
+    "a": true,
+    "e": "Durează 2–5 luni."
+   },
+   {
+    "id": "bi-7",
+    "at": "final",
+    "sec": "adaptari",
+    "t": "match",
+    "q": "Potrivește animalul cu adaptarea.",
+    "pairs": [
+     [
+      "barza",
+      "migrație orizontală"
+     ],
+     [
+      "lupul",
+      "migrație verticală"
+     ],
+     [
+      "ariciul",
+      "hibernare"
+     ],
+     [
+      "ursul",
+      "letargie"
+     ]
+    ],
+    "e": "Adaptări la iarnă."
+   }
+  ],
+  "unit": "biologie-7-u7"
+ },
+ "encefalul": {
+  "title": "Encefalul",
+  "subject": "Biologie",
+  "url": "biologie-7/encefalul.html",
+  "q": [
+   {
+    "id": "en-m1",
+    "at": "trunchi",
+    "sec": "trunchi",
+    "t": "mcq",
+    "q": "Etajele trunchiului cerebral sunt:",
+    "o": [
+     "bulb rahidian, punte, mezencefal",
+     "frontal, parietal, occipital",
+     "vermis și două emisfere",
+     "talamus și hipotalamus"
+    ],
+    "a": 0,
+    "e": "Trunchiul are trei etaje: bulb rahidian, punte și mezencefal."
+   },
+   {
+    "id": "en-m2",
+    "at": "trunchi",
+    "sec": "trunchi",
+    "t": "tf",
+    "q": "Reflexul respirator se închide în trunchiul cerebral.",
+    "a": true,
+    "e": "Respirația, deglutiția, tusea, cardioinhibitorul sunt reflexe vitale ale trunchiului."
+   },
+   {
+    "id": "en-m3",
+    "at": "cerebel",
+    "sec": "cerebel",
+    "t": "mcq",
+    "q": "Cerebelul are rolul de a:",
+    "o": [
+     "coordona mișcările și menține echilibrul",
+     "produce hormoni",
+     "regla temperatura corpului",
+     "forma senzațiile"
+    ],
+    "a": 0,
+    "e": "Cerebelul: tonus muscular, coordonare, echilibru."
+   },
+   {
+    "id": "en-m4",
+    "at": "cerebel",
+    "sec": "cerebel",
+    "t": "tf",
+    "q": "Hipotalamusul controlează temperatura corpului.",
+    "a": true,
+    "e": "Reglează și foamea, setea, somnul; e numit „creier vegetativ”."
+   },
+   {
+    "id": "en-m5",
+    "at": "emisfere",
+    "sec": "emisfere",
+    "t": "mcq",
+    "q": "Aria văzului se află în lobul:",
+    "o": [
+     "frontal",
+     "parietal",
+     "temporal",
+     "occipital"
+    ],
+    "a": 3,
+    "e": "Ochi – lob occipital."
+   },
+   {
+    "id": "en-m6",
+    "at": "emisfere",
+    "sec": "emisfere",
+    "t": "match",
+    "q": "Potrivește organul de simț cu lobul.",
+    "pairs": [
+     [
+      "ochi",
+      "lob occipital"
+     ],
+     [
+      "ureche",
+      "lob temporal"
+     ],
+     [
+      "nas",
+      "lob temporal"
+     ],
+     [
+      "limbă",
+      "lob parietal"
+     ]
+    ],
+    "e": "După manual: ochi – occipital; ureche și nas – temporal; limbă – parietal."
+   },
+   {
+    "id": "en-m7",
+    "at": "reflexe",
+    "sec": "reflexe",
+    "t": "mcq",
+    "q": "Reflexele condiționate au centrii în:",
+    "o": [
+     "măduva spinării",
+     "trunchiul cerebral",
+     "scoarța cerebrală",
+     "cerebel"
+    ],
+    "a": 2,
+    "e": "Se închid la nivelul scoarței."
+   },
+   {
+    "id": "en-m8",
+    "at": "reflexe",
+    "sec": "reflexe",
+    "t": "tf",
+    "q": "Reflexele necondiționate sunt caracteristice speciei.",
+    "a": true,
+    "e": "Se manifestă la toți indivizii din aceeași specie."
+   },
+   {
+    "id": "en-1",
+    "at": "final",
+    "sec": "trunchi",
+    "t": "num",
+    "q": "Câte perechi de nervi cranieni sunt în total?",
+    "a": 12,
+    "e": "12 perechi; 10 dintre ele (III–XII) își au originea în trunchiul cerebral."
+   },
+   {
+    "id": "en-2",
+    "at": "final",
+    "sec": "trunchi",
+    "t": "tf",
+    "q": "Nervii cranieni I, II și VIII sunt nervi senzoriali (miros, văz, auz și echilibru).",
+    "a": true,
+    "e": "Aduc informații despre miros, văz, auz și echilibru."
+   },
+   {
+    "id": "en-3",
+    "at": "final",
+    "sec": "cerebel",
+    "t": "mcq",
+    "q": "Leziunile hipotalamusului pot provoca:",
+    "o": [
+     "obezitate",
+     "paralizia mâinilor",
+     "orbire",
+     "pierderea auzului"
+    ],
+    "a": 0,
+    "e": "Pot apărea obezitate, pierderea capacității de a menține temperatura și a apetitului."
+   },
+   {
+    "id": "en-4",
+    "at": "final",
+    "sec": "cerebel",
+    "t": "tf",
+    "q": "Extirparea totală a cerebelului nu e compatibilă cu supraviețuirea.",
+    "a": false,
+    "e": "E compatibilă cu supraviețuirea; apar tulburări de locomoție și echilibru, care dispar după câteva săptămâni."
+   },
+   {
+    "id": "en-5",
+    "at": "final",
+    "sec": "emisfere",
+    "t": "match",
+    "q": "Potrivește aria corticală cu rolul ei.",
+    "pairs": [
+     [
+      "arii senzitive",
+      "primesc informații de la piele și mușchi"
+     ],
+     [
+      "arii motorii",
+      "trimit comenzi pentru mișcări"
+     ],
+     [
+      "arii de asociație",
+      "atenție, gândire, memorie, învățare"
+     ]
+    ],
+    "e": "Cele trei tipuri de arii, plus cele senzoriale (organe de simț)."
+   },
+   {
+    "id": "en-6",
+    "at": "final",
+    "sec": "reflexe",
+    "t": "match",
+    "q": "Potrivește reflexul cu tipul lui.",
+    "pairs": [
+     [
+      "strănutul",
+      "necondiționat"
+     ],
+     [
+      "salivația la sunetul clopoțelului",
+      "condiționat"
+     ],
+     [
+      "clipitul",
+      "necondiționat"
+     ],
+     [
+      "scrisul",
+      "condiționat (automatism)"
+     ]
+    ],
+    "e": "Cele înnăscute sunt necondiționate; cele învățate (inclusiv automatismele) sunt condiționate."
+   },
+   {
+    "id": "en-7",
+    "at": "final",
+    "sec": "reflexe",
+    "t": "mcq",
+    "q": "Limbajul articulat este:",
+    "o": [
+     "primul sistem de semnalizare",
+     "al doilea sistem de semnalizare, propriu omului",
+     "un reflex necondiționat",
+     "o funcție a cerebelului"
+    ],
+    "a": 1,
+    "e": "Cuvântul e „semnalul semnalelor”, propriu omului."
+   },
+   {
+    "id": "en-8",
+    "at": "final",
+    "sec": "reflexe",
+    "t": "tf",
+    "q": "Reflexele condiționate sunt caracteristice speciei.",
+    "a": false,
+    "e": "Sunt caracteristice individului; speciei îi sunt caracteristice cele necondiționate."
+   }
+  ],
+  "unit": "biologie-7-u2"
+ },
+ "feedback-termoreglare": {
+  "title": "Feedback. Termoreglare",
+  "subject": "Biologie",
+  "url": "biologie-7/feedback-termoreglare.html",
+  "q": [
+   {
+    "id": "fbt-m1",
+    "at": "autoreglare",
+    "sec": "autoreglare",
+    "t": "mcq",
+    "q": "Menținerea parametrilor între o limită minimă și una maximă se numește:",
+    "o": [
+     "homeostazie",
+     "metamorfoză",
+     "migrație",
+     "nidație"
+    ],
+    "a": 0,
+    "e": "Rezultă din mecanismele de autoreglare."
+   },
+   {
+    "id": "fbt-m2",
+    "at": "autoreglare",
+    "sec": "autoreglare",
+    "t": "tf",
+    "q": "Mecanismele de autoreglare sunt conexiunea directă și conexiunea inversă.",
+    "a": true,
+    "e": "Reglarea poate fi nervoasă sau endocrină."
+   },
+   {
+    "id": "fbt-m3",
+    "at": "termoreglare",
+    "sec": "termoreglare",
+    "t": "mcq",
+    "q": "La frig, vasele de sânge din piele:",
+    "o": [
+     "se îngustează",
+     "se dilată",
+     "dispar",
+     "nu se modifică"
+    ],
+    "a": 0,
+    "e": "Vasoconstricție."
+   },
+   {
+    "id": "fbt-m4",
+    "at": "termoreglare",
+    "sec": "termoreglare",
+    "t": "tf",
+    "q": "Frisonul produce căldură.",
+    "a": true,
+    "e": "Contracții ale mușchilor scheletici."
+   },
+   {
+    "id": "fbt-m5",
+    "at": "feedback",
+    "sec": "feedback",
+    "t": "mcq",
+    "q": "Feedbackul negativ:",
+    "o": [
+     "scade valoarea parametrului",
+     "crește valoarea parametrului",
+     "oprește reglarea",
+     "apare doar la naștere"
+    ],
+    "a": 0,
+    "e": "Este cel mai frecvent."
+   },
+   {
+    "id": "fbt-m6",
+    "at": "glicemie",
+    "sec": "glicemie",
+    "t": "mcq",
+    "q": "Hormonul care crește glicemia este:",
+    "o": [
+     "insulina",
+     "glucagonul",
+     "oxitocina",
+     "tiroxina"
+    ],
+    "a": 1,
+    "e": "Efect hiperglicemiant."
+   },
+   {
+    "id": "fbt-1",
+    "at": "final",
+    "sec": "autoreglare",
+    "t": "tf",
+    "q": "Homeostazia rezultă din funcționarea mecanismelor de autoreglare.",
+    "a": true,
+    "e": "Conexiune directă sau inversă."
+   },
+   {
+    "id": "fbt-2",
+    "at": "final",
+    "sec": "termoreglare",
+    "t": "match",
+    "q": "Potrivește răspunsul cu efectul la frig.",
+    "pairs": [
+     [
+      "vasoconstricție",
+      "mai puțin sânge rece în corp"
+     ],
+     [
+      "transpirație redusă",
+      "pierdere mai mică de căldură"
+     ],
+     [
+      "hormoni tiroidieni",
+      "arderi mai rapide"
+     ],
+     [
+      "frison",
+      "contracții musculare care produc căldură"
+     ]
+    ],
+    "e": "Răspunsurile la frig."
+   },
+   {
+    "id": "fbt-3",
+    "at": "final",
+    "sec": "termoreglare",
+    "t": "mcq",
+    "q": "Centrul nervos al senzației de frig este:",
+    "o": [
+     "scoarța cerebrală",
+     "măduva",
+     "cerebelul",
+     "stomacul"
+    ],
+    "a": 0,
+    "e": "Aici se analizează influxurile și se emite comanda."
+   },
+   {
+    "id": "fbt-4",
+    "at": "final",
+    "sec": "feedback",
+    "t": "tf",
+    "q": "Oxitocina la naștere este un exemplu de feedback pozitiv.",
+    "a": true,
+    "e": "Contracțiile cresc secreția de oxitocină."
+   },
+   {
+    "id": "fbt-5",
+    "at": "final",
+    "sec": "feedback",
+    "t": "mcq",
+    "q": "Creșterea hormonilor sexuali scade secreția hipofizei prin:",
+    "o": [
+     "feedback negativ",
+     "feedback pozitiv",
+     "conexiune directă",
+     "reflex condiționat"
+    ],
+    "a": 0,
+    "e": "Efectul se opune schimbării."
+   },
+   {
+    "id": "fbt-6",
+    "at": "final",
+    "sec": "glicemie",
+    "t": "tf",
+    "q": "Hipoglicemia înseamnă glicemie sub limita minimă.",
+    "a": true,
+    "e": "Poate da slăbiciune, amețeală, leșin."
+   },
+   {
+    "id": "fbt-7",
+    "at": "final",
+    "sec": "glicemie",
+    "t": "match",
+    "q": "Potrivește termenul cu descrierea.",
+    "pairs": [
+     [
+      "hiperglicemie",
+      "glicemie peste maxim"
+     ],
+     [
+      "hipoglicemie",
+      "glicemie sub minim"
+     ],
+     [
+      "insulină",
+      "efect hipoglicemiant"
+     ],
+     [
+      "glucagon",
+      "efect hiperglicemiant"
+     ]
+    ],
+    "e": "Termeni din lecție."
+   }
+  ],
+  "unit": "biologie-7-u7"
  },
  "functiile-de-relatie": {
   "title": "Recapitulare: funcțiile de relație",
@@ -894,6 +1706,175 @@ window.BANK = {
   ],
   "unit": "biologie-7-u4"
  },
+ "igiena-intelectuala": {
+  "title": "Igiena vieții intelectuale",
+  "subject": "Biologie",
+  "url": "biologie-7/igiena-intelectuala.html",
+  "q": [
+   {
+    "id": "ii-m1",
+    "at": "factori",
+    "sec": "factori",
+    "t": "mcq",
+    "q": "Alcoolul și nicotina sunt factori de risc:",
+    "o": [
+     "mecanici",
+     "fizici",
+     "chimici",
+     "biologici"
+    ],
+    "a": 2,
+    "e": "Substanțele chimice: alcool, nicotină, cofeină, droguri."
+   },
+   {
+    "id": "ii-m2",
+    "at": "factori",
+    "sec": "factori",
+    "t": "tf",
+    "q": "Meningita și poliomielita sunt boli produse de factori biologici.",
+    "a": true,
+    "e": "Virusuri și bacterii pot lăsa leziuni ale organelor nervoase: meningită, poliomielită, turbare, sifilis."
+   },
+   {
+    "id": "ii-m3",
+    "at": "oboseala",
+    "sec": "oboseala",
+    "t": "mcq",
+    "q": "Somnul este un exemplu de:",
+    "o": [
+     "odihnă pasivă",
+     "odihnă activă",
+     "factor de risc",
+     "efort intelectual"
+    ],
+    "a": 0,
+    "e": "Plimbările și sportul sunt odihnă activă."
+   },
+   {
+    "id": "ii-m4",
+    "at": "oboseala",
+    "sec": "oboseala",
+    "t": "tf",
+    "q": "Activitatea intelectuală în salturi poate duce la surmenaj.",
+    "a": true,
+    "e": "Intensă și în salturi, plus viața agitată, sunt cauze ale surmenajului."
+   },
+   {
+    "id": "ii-1",
+    "at": "final",
+    "sec": "factori",
+    "t": "mcq",
+    "q": "Radiațiile X sunt un factor de risc:",
+    "o": [
+     "mecanic",
+     "fizic",
+     "chimic",
+     "psihic"
+    ],
+    "a": 1,
+    "e": "Pot produce boli grave, de exemplu cancer."
+   },
+   {
+    "id": "ii-2",
+    "at": "final",
+    "sec": "factori",
+    "t": "match",
+    "q": "Potrivește factorul de risc cu tipul lui.",
+    "pairs": [
+     [
+      "accident rutier",
+      "mecanic"
+     ],
+     [
+      "drogurile",
+      "chimic"
+     ],
+     [
+      "virusurile",
+      "biologic"
+     ],
+     [
+      "conflictele puternice",
+      "psihic"
+     ]
+    ],
+    "e": "Cele cinci tipuri: mecanic, fizic, chimic, biologic, psihic."
+   },
+   {
+    "id": "ii-3",
+    "at": "final",
+    "sec": "factori",
+    "t": "tf",
+    "q": "Lipsa vitaminelor PP și B1 e un factor de risc chimic.",
+    "a": true,
+    "e": "Carențele în vitamine (avitaminozele) sunt incluse la factorii chimici."
+   },
+   {
+    "id": "ii-4",
+    "at": "final",
+    "sec": "oboseala",
+    "t": "mcq",
+    "q": "Consecință a oboselii nervoase:",
+    "o": [
+     "creșterea atenției",
+     "scăderea atenției și a capacității de gândire",
+     "mărirea randamentului",
+     "mărirea numărului de neuroni"
+    ],
+    "a": 1,
+    "e": "Scad atenția, recepționarea semnalelor, gândirea și randamentul."
+   },
+   {
+    "id": "ii-5",
+    "at": "final",
+    "sec": "oboseala",
+    "t": "mcq",
+    "q": "Creierul are nevoie constantă de:",
+    "o": [
+     "oxigen și glucoză",
+     "doar lipide",
+     "doar apă",
+     "vitamina D"
+    ],
+    "a": 0,
+    "e": "Activitatea cerebrală normală cere cantități mari de oxigen și aport constant de glucoză."
+   },
+   {
+    "id": "ii-6",
+    "at": "final",
+    "sec": "oboseala",
+    "t": "tf",
+    "q": "Activitățile în aer liber ajută la prevenirea surmenajului.",
+    "a": true,
+    "e": "Plimbările, excursiile și sportul sunt odihnă activă."
+   },
+   {
+    "id": "ii-7",
+    "at": "final",
+    "sec": "oboseala",
+    "t": "mcq",
+    "q": "Depresia nervoasă, la stadiile avansate ale surmenajului, înseamnă:",
+    "o": [
+     "apatie și tristețe, cu incapacitatea de a termina munca începută",
+     "creșterea apetitului",
+     "un reflex condiționat",
+     "o infecție a nervilor"
+    ],
+    "a": 0,
+    "e": "E consecința unei oboseli nervoase prelungite."
+   },
+   {
+    "id": "ii-8",
+    "at": "final",
+    "sec": "factori",
+    "t": "tf",
+    "q": "Paraziții și viermii intestinali pot fi factori de risc biologici.",
+    "a": true,
+    "e": "Împreună cu virusurile, bacteriile și protozoarele."
+   }
+  ],
+  "unit": "biologie-7-u2"
+ },
  "igiena-locomotor": {
   "title": "Igiena și prevenirea îmbolnăvirii sistemului locomotor la om",
   "subject": "Biologie",
@@ -1537,6 +2518,377 @@ window.BANK = {
   ],
   "unit": "biologie-7-u5"
  },
+ "maduva-spinarii": {
+  "title": "Măduva spinării. Nervii",
+  "subject": "Biologie",
+  "url": "biologie-7/maduva-spinarii.html",
+  "q": [
+   {
+    "id": "md-m1",
+    "at": "maduva",
+    "sec": "maduva",
+    "t": "mcq",
+    "q": "Substanța cenușie din măduvă are forma literei:",
+    "o": [
+     "H",
+     "O",
+     "Y",
+     "S"
+    ],
+    "a": 0,
+    "e": "Brațele H se numesc coarne."
+   },
+   {
+    "id": "md-m2",
+    "at": "maduva",
+    "sec": "maduva",
+    "t": "match",
+    "q": "Potrivește coarnele cu neuronii lor.",
+    "pairs": [
+     [
+      "coarne posterioare",
+      "neuroni senzitivi și de asociație"
+     ],
+     [
+      "coarne anterioare",
+      "neuroni motori"
+     ],
+     [
+      "coarne laterale",
+      "neuroni vegetativi"
+     ]
+    ],
+    "e": "Fiecare tip de corn are alt tip de neuroni."
+   },
+   {
+    "id": "md-m3",
+    "at": "nervi",
+    "sec": "nervi",
+    "t": "mcq",
+    "q": "Cei mai mulți nervi din corpul uman sunt:",
+    "o": [
+     "senzitivi",
+     "motori",
+     "micști",
+     "cranieni"
+    ],
+    "a": 2,
+    "e": "Au și fibre senzitive, și motorii."
+   },
+   {
+    "id": "md-m4",
+    "at": "nervi",
+    "sec": "nervi",
+    "t": "tf",
+    "q": "Rădăcina anterioară (ventrală) a nervului spinal este senzitivă.",
+    "a": false,
+    "e": "Rădăcina anterioară e motorie; cea posterioară e senzitivă."
+   },
+   {
+    "id": "md-m5",
+    "at": "reflex",
+    "sec": "reflex",
+    "t": "mcq",
+    "q": "Centrul nervos al reflexelor medulare se află în:",
+    "o": [
+     "substanța albă",
+     "substanța cenușie",
+     "meninge",
+     "nervii spinali"
+    ],
+    "a": 1,
+    "e": "Funcția reflexă e îndeplinită de substanța cenușie."
+   },
+   {
+    "id": "md-m6",
+    "at": "reflex",
+    "sec": "reflex",
+    "t": "tf",
+    "q": "Reflexul de retragere la un obiect fierbinte este polisinaptic.",
+    "a": true,
+    "e": "Are cel puțin trei neuroni: senzitiv, de asociație, motor."
+   },
+   {
+    "id": "md-1",
+    "at": "final",
+    "sec": "maduva",
+    "t": "mcq",
+    "q": "Fasciculele ascendente din substanța albă conduc:",
+    "o": [
+     "comenzi spre mușchi",
+     "informații de la măduvă spre encefal",
+     "lichid cefalorahidian",
+     "doar impulsuri vegetative"
+    ],
+    "a": 1,
+    "e": "Ascendente = urcă informații spre encefal; descendente = coboară comenzi."
+   },
+   {
+    "id": "md-2",
+    "at": "final",
+    "sec": "nervi",
+    "t": "num",
+    "q": "Câte perechi de nervi spinali pornesc de la măduva spinării?",
+    "a": 31,
+    "e": "31 de perechi de nervi spinali, micști."
+   },
+   {
+    "id": "md-3",
+    "at": "final",
+    "sec": "nervi",
+    "t": "tf",
+    "q": "Capul și gâtul sunt inervate de nervii spinali.",
+    "a": false,
+    "e": "De nervii cranieni; cei spinali inervează restul corpului."
+   },
+   {
+    "id": "md-4",
+    "at": "final",
+    "sec": "nervi",
+    "t": "match",
+    "q": "Potrivește partea nervului spinal cu rolul ei.",
+    "pairs": [
+     [
+      "rădăcina posterioară",
+      "senzitivă, cu ganglion spinal"
+     ],
+     [
+      "rădăcina anterioară",
+      "motorie"
+     ],
+     [
+      "trunchiul",
+      "mixt"
+     ]
+    ],
+    "e": "Cele două rădăcini se unesc în trunchiul mixt."
+   },
+   {
+    "id": "md-5",
+    "at": "final",
+    "sec": "reflex",
+    "t": "mcq",
+    "q": "Componenta arcului reflex care dă răspunsul motor sau secretor este:",
+    "o": [
+     "receptorul",
+     "calea aferentă",
+     "centrul nervos",
+     "efectorul"
+    ],
+    "a": 3,
+    "e": "Efectorul: mușchi sau glandă."
+   },
+   {
+    "id": "md-6",
+    "at": "final",
+    "sec": "reflex",
+    "t": "mcq",
+    "q": "Reflexul rotulian este:",
+    "o": [
+     "polisinaptic",
+     "monosinaptic",
+     "vegetativ",
+     "condiționat"
+    ],
+    "a": 1,
+    "e": "Are o singură sinapsă, între neuronul senzitiv și cel motor."
+   },
+   {
+    "id": "md-7",
+    "at": "final",
+    "sec": "reflex",
+    "t": "tf",
+    "q": "Reflexele vegetative au centrii în coarnele laterale ale măduvei.",
+    "a": true,
+    "e": "Receptorii sunt în organele interne; efectorii sunt glande sau mușchi netezi, ori miocardul."
+   },
+   {
+    "id": "md-8",
+    "at": "final",
+    "sec": "reflex",
+    "t": "mcq",
+    "q": "Care dintre acestea este un reflex vegetativ medular?",
+    "o": [
+     "reflexul rotulian",
+     "reflexul ahilian",
+     "reflexul de micțiune",
+     "reflexul de retragere"
+    ],
+    "a": 2,
+    "e": "Micțiunea (și defecația) sunt reflexe vegetative; celelalte sunt somatice."
+   }
+  ],
+  "unit": "biologie-7-u2"
+ },
+ "mecanisme-autoreglare": {
+  "title": "Recapitulare: mecanisme de autoreglare",
+  "subject": "Biologie",
+  "url": "biologie-7/mecanisme-autoreglare.html",
+  "q": [
+   {
+    "id": "ma-m1",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Care dintre acestea scade glicemia?",
+    "o": [
+     "insulina",
+     "glucagonul",
+     "oxitocina",
+     "cortizolul"
+    ],
+    "a": 0,
+    "e": "Insulina are efect hipoglicemiant."
+   },
+   {
+    "id": "ma-m2",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Feedbackul negativ este cel mai frecvent întâlnit în organism.",
+    "a": true,
+    "e": "Scade valoarea parametrului."
+   },
+   {
+    "id": "ma-m3",
+    "at": "joc",
+    "sec": "joc",
+    "t": "mcq",
+    "q": "Frisonul este un răspuns:",
+    "o": [
+     "nervos somatic",
+     "endocrin",
+     "al pancreasului",
+     "al tiroidei"
+    ],
+    "a": 0,
+    "e": "Comandat de sistemul nervos somatic."
+   },
+   {
+    "id": "ma-m4",
+    "at": "joc",
+    "sec": "joc",
+    "t": "tf",
+    "q": "Oxitocina este un hormon.",
+    "a": true,
+    "e": "Crește contracțiile uterine la naștere."
+   },
+   {
+    "id": "ma-m5",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "La 29 °C (peste temperatura de confort), corpul:",
+    "o": [
+     "dilată vasele din piele",
+     "îngustează vasele",
+     "oprește transpirația",
+     "face frison"
+    ],
+    "a": 0,
+    "e": "Pierde căldură."
+   },
+   {
+    "id": "ma-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Potrivește noțiunea cu descrierea.",
+    "pairs": [
+     [
+      "homeostazie",
+      "parametri între minim și maxim"
+     ],
+     [
+      "conexiune inversă",
+      "feedback"
+     ],
+     [
+      "termoreglare",
+      "temperatura corpului constantă"
+     ],
+     [
+      "glicemie",
+      "glucoza din sânge"
+     ]
+    ],
+    "e": "Noțiunile unității."
+   },
+   {
+    "id": "ma-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Conexiunea directă urmează:",
+    "o": [
+     "arcul reflex",
+     "curba lui Gauss",
+     "ciclul menstrual",
+     "metamorfoza"
+    ],
+    "a": 0,
+    "e": "De la receptor la efector."
+   },
+   {
+    "id": "ma-3",
+    "at": "final",
+    "sec": "joc",
+    "t": "tf",
+    "q": "Hormonii tiroidieni accelerează arderile din celule.",
+    "a": true,
+    "e": "Produc mai multă căldură la frig."
+   },
+   {
+    "id": "ma-4",
+    "at": "final",
+    "sec": "joc",
+    "t": "mcq",
+    "q": "Cine eliberează glucoza stocată când glicemia scade?",
+    "o": [
+     "ficatul",
+     "stomacul",
+     "plămânii",
+     "rinichii"
+    ],
+    "a": 0,
+    "e": "La comanda glucagonului."
+   },
+   {
+    "id": "ma-5",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Bioritmul circadian durează 24 de ore.",
+    "a": true,
+    "e": "Alternanța somn–veghe."
+   },
+   {
+    "id": "ma-6",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Homeotermele sunt:",
+    "o": [
+     "păsările și mamiferele",
+     "peștii și amfibienii",
+     "reptilele",
+     "nevertebratele"
+    ],
+    "a": 0,
+    "e": "Își mențin constantă temperatura corpului."
+   },
+   {
+    "id": "ma-7",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Frunzele cad toamna ca adaptare la scăderea cantității de lumină.",
+    "a": true,
+    "e": "Se reduce prepararea hranei."
+   }
+  ],
+  "unit": "biologie-7-u7"
+ },
  "miscarile-plantelor": {
   "title": "Sensibilitatea și mișcarea la plante",
   "subject": "Biologie",
@@ -2118,6 +3470,232 @@ window.BANK = {
    }
   ],
   "unit": "biologie-7-u3"
+ },
+ "neuronul": {
+  "title": "Sistemul nervos la om. Neuronul",
+  "subject": "Biologie",
+  "url": "biologie-7/neuronul.html",
+  "q": [
+   {
+    "id": "nu-m1",
+    "at": "clasificare",
+    "sec": "clasificare",
+    "t": "mcq",
+    "q": "Sistemul nervos central este format din:",
+    "o": [
+     "nervi și ganglioni",
+     "encefal și măduva spinării",
+     "doar encefal",
+     "neuroni și celule gliale"
+    ],
+    "a": 1,
+    "e": "S.N.C. = encefal + măduva spinării; nervii și ganglionii formează sistemul periferic."
+   },
+   {
+    "id": "nu-m2",
+    "at": "clasificare",
+    "sec": "clasificare",
+    "t": "tf",
+    "q": "Sistemul nervos vegetativ coordonează activitatea organelor interne.",
+    "a": true,
+    "e": "Cel somatic leagă organismul de mediu; cel vegetativ coordonează organele interne."
+   },
+   {
+    "id": "nu-m3",
+    "at": "neuron",
+    "sec": "neuron",
+    "t": "mcq",
+    "q": "Prelungirea obligatorie și unică a neuronului este:",
+    "o": [
+     "dendrita",
+     "axonul",
+     "nucleul",
+     "sinapsa"
+    ],
+    "a": 1,
+    "e": "Axonul e unic; dendritele sunt mai multe și pot lipsi."
+   },
+   {
+    "id": "nu-m4",
+    "at": "neuron",
+    "sec": "neuron",
+    "t": "tf",
+    "q": "Dendritele transmit semnalul dinspre corpul celular.",
+    "a": false,
+    "e": "Dendritele duc semnalul spre corpul celular (centripet); axonul îl duce dinspre corp (centrifug)."
+   },
+   {
+    "id": "nu-m5",
+    "at": "mielina",
+    "sec": "mielina",
+    "t": "mcq",
+    "q": "Neuronii mielinici conduc impulsul:",
+    "o": [
+     "de zece ori mai repede decât cei amielinici",
+     "de zece ori mai încet",
+     "la fel de repede",
+     "doar spre dendrite"
+    ],
+    "a": 0,
+    "e": "Impulsul sare între nodurile Ranvier, deci conducerea e mult mai rapidă."
+   },
+   {
+    "id": "nu-m6",
+    "at": "mielina",
+    "sec": "mielina",
+    "t": "match",
+    "q": "Potrivește neuronul cu rolul lui.",
+    "pairs": [
+     [
+      "neuron senzitiv",
+      "primește informații din mediu"
+     ],
+     [
+      "neuron motor",
+      "trimite comenzi la mușchi sau glande"
+     ],
+     [
+      "neuron intercalar",
+      "leagă neuronii senzitivi de cei motori"
+     ]
+    ],
+    "e": "După funcție, trei tipuri de neuroni."
+   },
+   {
+    "id": "nu-m7",
+    "at": "glia",
+    "sec": "glia",
+    "t": "tf",
+    "q": "Celulele gliale se pot înmulți.",
+    "a": true,
+    "e": "Spre deosebire de neuroni, celulele gliale se pot înmulți."
+   },
+   {
+    "id": "nu-1",
+    "at": "final",
+    "sec": "neuron",
+    "t": "mcq",
+    "q": "Neuronul este unitatea structurală și funcțională a sistemului nervos deoarece:",
+    "o": [
+     "alcătuiește organele nervoase și produce și conduce impulsul nervos",
+     "e cea mai mare celulă",
+     "se divide mereu",
+     "produce mielină"
+    ],
+    "a": 0,
+    "e": "Structurală: alcătuiește organele; funcțională: produce și conduce impulsul."
+   },
+   {
+    "id": "nu-2",
+    "at": "final",
+    "sec": "neuron",
+    "t": "match",
+    "q": "Potrivește partea cu rolul.",
+    "pairs": [
+     [
+      "dendrite",
+      "duc semnalul spre corpul celular"
+     ],
+     [
+      "axon",
+      "duce semnalul dinspre corpul celular"
+     ],
+     [
+      "butoni terminali",
+      "au vezicule cu mediatori chimici"
+     ],
+     [
+      "teaca de mielină",
+      "hrănește, protejează și izolează axonul"
+     ]
+    ],
+    "e": "Fiecare parte are un rol precis."
+   },
+   {
+    "id": "nu-3",
+    "at": "final",
+    "sec": "neuron",
+    "t": "tf",
+    "q": "Corpii neuronilor formează în S.N.C. substanța albă.",
+    "a": false,
+    "e": "Formează substanța cenușie; prelungirile formează substanța albă."
+   },
+   {
+    "id": "nu-4",
+    "at": "final",
+    "sec": "mielina",
+    "t": "mcq",
+    "q": "Locurile în care teaca de mielină lipsește se numesc:",
+    "o": [
+     "butoni terminali",
+     "noduri Ranvier",
+     "sinapse",
+     "ganglioni"
+    ],
+    "a": 1,
+    "e": "Teaca e discontinuă; între segmente sunt nodurile Ranvier."
+   },
+   {
+    "id": "nu-5",
+    "at": "final",
+    "sec": "mielina",
+    "t": "mcq",
+    "q": "Într-o sinapsă din afara S.N.C., neuronul poate face legătura cu:",
+    "o": [
+     "doar alt neuron",
+     "o celulă musculară sau secretoare",
+     "doar o celulă glială",
+     "un os"
+    ],
+    "a": 1,
+    "e": "În S.N.C. e tot un neuron; în afara lui poate fi mușchi sau glandă."
+   },
+   {
+    "id": "nu-6",
+    "at": "final",
+    "sec": "glia",
+    "t": "tf",
+    "q": "Celulele gliale produc mielina.",
+    "a": true,
+    "e": "Ele oferă neuronilor suport, protecție, hrană, produc mielina și consumă neuronii morți."
+   },
+   {
+    "id": "nu-7",
+    "at": "final",
+    "sec": "neuron",
+    "t": "tf",
+    "q": "Impulsul nervos se transmite unidirecțional: dendrite → corp celular → axon.",
+    "a": true,
+    "e": "Un singur sens, nu și invers."
+   },
+   {
+    "id": "nu-8",
+    "at": "final",
+    "sec": "clasificare",
+    "t": "match",
+    "q": "Potrivește tipul de sistem nervos cu exemplul.",
+    "pairs": [
+     [
+      "central",
+      "măduva spinării"
+     ],
+     [
+      "periferic",
+      "nervii"
+     ],
+     [
+      "vegetativ",
+      "coordonează organele interne"
+     ],
+     [
+      "somatic",
+      "integrează organismul în mediu"
+     ]
+    ],
+    "e": "Două clasificări: structurală (central/periferic) și funcțională (somatic/vegetativ)."
+   }
+  ],
+  "unit": "biologie-7-u2"
  },
  "oasele": {
   "title": "Sistemul osos la om",
@@ -2979,6 +4557,1132 @@ window.BANK = {
    }
   ],
   "unit": "biologie-7-u3"
+ },
+ "plante-flori": {
+  "title": "Înmulțirea plantelor cu flori",
+  "subject": "Biologie",
+  "url": "biologie-7/plante-flori.html",
+  "q": [
+   {
+    "id": "pf-m1",
+    "at": "floare",
+    "sec": "floare",
+    "t": "mcq",
+    "q": "Totalitatea petalelor formează:",
+    "o": [
+     "caliciul",
+     "corola",
+     "androceul",
+     "gineceul"
+    ],
+    "a": 1,
+    "e": "Sepalele formează caliciul, petalele corola."
+   },
+   {
+    "id": "pf-m2",
+    "at": "floare",
+    "sec": "floare",
+    "t": "tf",
+    "q": "Porumbul are flori unisexuate monoice.",
+    "a": true,
+    "e": "Flori bărbătești și femeiești pe aceeași plantă."
+   },
+   {
+    "id": "pf-m3",
+    "at": "polenizare",
+    "sec": "polenizare",
+    "t": "mcq",
+    "q": "Polenizarea încrucișată înseamnă că polenul ajunge:",
+    "o": [
+     "pe stigmatul aceleiași flori",
+     "pe stigmatul altei flori",
+     "în ovul direct",
+     "pe petale"
+    ],
+    "a": 1,
+    "e": "Directă = aceeași floare."
+   },
+   {
+    "id": "pf-m4",
+    "at": "polenizare",
+    "sec": "polenizare",
+    "t": "tf",
+    "q": "După fecundație, ovarul devine fruct.",
+    "a": true,
+    "e": "Ovulele devin semințe."
+   },
+   {
+    "id": "pf-m5",
+    "at": "fruct",
+    "sec": "fruct",
+    "t": "mcq",
+    "q": "Păstaia de fasole este un fruct:",
+    "o": [
+     "uscat dehiscent",
+     "uscat indehiscent",
+     "cărnos",
+     "fals"
+    ],
+    "a": 0,
+    "e": "Se deschide în două la maturitate."
+   },
+   {
+    "id": "pf-m6",
+    "at": "samanta",
+    "sec": "samanta",
+    "t": "mcq",
+    "q": "Porumbul face parte din angiospermele:",
+    "o": [
+     "dicotiledonate",
+     "monocotiledonate",
+     "gimnosperme",
+     "bienale"
+    ],
+    "a": 1,
+    "e": "Fasolea și cartoful sunt dicotiledonate."
+   },
+   {
+    "id": "pf-1",
+    "at": "final",
+    "sec": "floare",
+    "t": "match",
+    "q": "Potrivește partea florii cu rolul ei.",
+    "pairs": [
+     [
+      "sepale",
+      "protejează floarea"
+     ],
+     [
+      "petale",
+      "atrag insectele"
+     ],
+     [
+      "stamine",
+      "produc polen"
+     ],
+     [
+      "ovar",
+      "conține ovulele"
+     ]
+    ],
+    "e": "Fiecare parte are rolul ei."
+   },
+   {
+    "id": "pf-2",
+    "at": "final",
+    "sec": "polenizare",
+    "t": "mcq",
+    "q": "Unirea gametului din polen cu cel din ovul se numește:",
+    "o": [
+     "polenizare",
+     "fecundație",
+     "germinație",
+     "altoire"
+    ],
+    "a": 1,
+    "e": "Rezultă zigotul."
+   },
+   {
+    "id": "pf-3",
+    "at": "final",
+    "sec": "fruct",
+    "t": "tf",
+    "q": "Măceșul și căpșunul sunt fructe false.",
+    "a": true,
+    "e": "Se formează din ovar și alte elemente florale."
+   },
+   {
+    "id": "pf-4",
+    "at": "final",
+    "sec": "samanta",
+    "t": "tf",
+    "q": "Sămânța se formează din ovul.",
+    "a": true,
+    "e": "Iar fructul din ovar."
+   },
+   {
+    "id": "pf-5",
+    "at": "final",
+    "sec": "samanta",
+    "t": "mcq",
+    "q": "Care nu e condiție externă a germinației?",
+    "o": [
+     "apa",
+     "aerul",
+     "căldura",
+     "embrionul viu"
+    ],
+    "a": 3,
+    "e": "Embrionul viu e o condiție internă."
+   },
+   {
+    "id": "pf-6",
+    "at": "final",
+    "sec": "crestere",
+    "t": "match",
+    "q": "Potrivește tipul de plantă cu exemplul.",
+    "pairs": [
+     [
+      "anuală",
+      "fasole"
+     ],
+     [
+      "bienală",
+      "morcov"
+     ],
+     [
+      "perenă",
+      "viță-de-vie"
+     ]
+    ],
+    "e": "După numărul de ani al ciclului de viață."
+   },
+   {
+    "id": "pf-7",
+    "at": "final",
+    "sec": "crestere",
+    "t": "tf",
+    "q": "Creșterea e un proces calitativ, iar dezvoltarea unul cantitativ.",
+    "a": false,
+    "e": "Invers: creșterea e cantitativă (mai multe celule), dezvoltarea e calitativă (stadii)."
+   }
+  ],
+  "unit": "biologie-7-u6"
+ },
+ "reproducere-vertebrate": {
+  "title": "Particularități ale reproducerii la vertebrate",
+  "subject": "Biologie",
+  "url": "biologie-7/reproducere-vertebrate.html",
+  "q": [
+   {
+    "id": "rv-m1",
+    "at": "fecundatia",
+    "sec": "fecundatia",
+    "t": "mcq",
+    "q": "Fecundația externă apare la:",
+    "o": [
+     "pești",
+     "reptile",
+     "păsări",
+     "mamifere"
+    ],
+    "a": 0,
+    "e": "Și la unii amfibieni."
+   },
+   {
+    "id": "rv-m2",
+    "at": "fecundatia",
+    "sec": "fecundatia",
+    "t": "tf",
+    "q": "La pești, ouăle sunt, în general, îngrijite de părinți.",
+    "a": false,
+    "e": "De regulă nu; de aceea puține ajung adulți."
+   },
+   {
+    "id": "rv-m3",
+    "at": "amfibieni",
+    "sec": "amfibieni",
+    "t": "mcq",
+    "q": "Larva acvatică a amfibienilor se numește:",
+    "o": [
+     "mormoloc",
+     "pui",
+     "embrion",
+     "icră"
+    ],
+    "a": 0,
+    "e": "Are branhii externe."
+   },
+   {
+    "id": "rv-m4",
+    "at": "amfibieni",
+    "sec": "amfibieni",
+    "t": "tf",
+    "q": "Ultima modificare a metamorfozei este dispariția cozii.",
+    "a": true,
+    "e": "Apar mai întâi membrele posterioare, apoi cele anterioare."
+   },
+   {
+    "id": "rv-m5",
+    "at": "reptile-pasari",
+    "sec": "reptile-pasari",
+    "t": "mcq",
+    "q": "Gălbenușul oului de pasăre este:",
+    "o": [
+     "rezervă de hrană",
+     "rezervă de apă",
+     "coajă",
+     "cameră cu aer"
+    ],
+    "a": 0,
+    "e": "Albușul = rezervă de apă."
+   },
+   {
+    "id": "rv-m6",
+    "at": "mamifere",
+    "sec": "mamifere",
+    "t": "mcq",
+    "q": "Mamiferul care se înmulțește prin ouă este:",
+    "o": [
+     "cangurul",
+     "ornitorincul",
+     "omul",
+     "câinele"
+    ],
+    "a": 1,
+    "e": "Ornitorincul."
+   },
+   {
+    "id": "rv-1",
+    "at": "final",
+    "sec": "fecundatia",
+    "t": "match",
+    "q": "Potrivește tipul de fecundație cu grupa.",
+    "pairs": [
+     [
+      "pești",
+      "externă"
+     ],
+     [
+      "reptile",
+      "internă"
+     ],
+     [
+      "păsări",
+      "internă"
+     ],
+     [
+      "mamifere",
+      "internă"
+     ]
+    ],
+    "e": "Fecundația internă e legată de viața terestră."
+   },
+   {
+    "id": "rv-2",
+    "at": "final",
+    "sec": "amfibieni",
+    "t": "tf",
+    "q": "Reptilele trec printr-un stadiu de larvă, ca amfibienii.",
+    "a": false,
+    "e": "Au dezvoltare directă."
+   },
+   {
+    "id": "rv-3",
+    "at": "final",
+    "sec": "reptile-pasari",
+    "t": "mcq",
+    "q": "Oul reptilelor le face independente de:",
+    "o": [
+     "mediul acvatic",
+     "aer",
+     "temperatură",
+     "hrană"
+    ],
+    "a": 0,
+    "e": "Coaja îl protejează de uscăciune."
+   },
+   {
+    "id": "rv-4",
+    "at": "final",
+    "sec": "reptile-pasari",
+    "t": "match",
+    "q": "Potrivește partea oului cu rolul ei.",
+    "pairs": [
+     [
+      "coajă",
+      "protejează de uscăciune"
+     ],
+     [
+      "albuș",
+      "rezerva de apă și proteine"
+     ],
+     [
+      "gălbenuș",
+      "rezerva de hrană"
+     ],
+     [
+      "lichid amniotic",
+      "protejează embrionul"
+     ]
+    ],
+    "e": "Alcătuirea oului."
+   },
+   {
+    "id": "rv-5",
+    "at": "final",
+    "sec": "reptile-pasari",
+    "t": "tf",
+    "q": "Dansurile nupțiale și clocirea sunt comportamente ale păsărilor.",
+    "a": true,
+    "e": "Instincte complexe."
+   },
+   {
+    "id": "rv-6",
+    "at": "final",
+    "sec": "mamifere",
+    "t": "mcq",
+    "q": "Cangurul nou-născut își continuă dezvoltarea în:",
+    "o": [
+     "marsupiu",
+     "uter",
+     "ou",
+     "cuib"
+    ],
+    "a": 0,
+    "e": "Părăsește marsupiul după circa nouă luni."
+   },
+   {
+    "id": "rv-7",
+    "at": "final",
+    "sec": "mamifere",
+    "t": "tf",
+    "q": "Mamiferele placentare nasc pui complet dezvoltați.",
+    "a": true,
+    "e": "Include omul."
+   }
+  ],
+  "unit": "biologie-7-u6"
+ },
+ "reproducerea-om": {
+  "title": "Reproducerea la om",
+  "subject": "Biologie",
+  "url": "biologie-7/reproducerea-om.html",
+  "q": [
+   {
+    "id": "rm-m1",
+    "at": "pubertate",
+    "sec": "pubertate",
+    "t": "mcq",
+    "q": "Primele transformări ale pubertății apar la nivelul:",
+    "o": [
+     "hipotalamusului",
+     "ovarului",
+     "uterului",
+     "plămânilor"
+    ],
+    "a": 0,
+    "e": "Hipotalamusul stimulează hipofiza."
+   },
+   {
+    "id": "rm-m2",
+    "at": "pubertate",
+    "sec": "pubertate",
+    "t": "tf",
+    "q": "Maturizarea psihică se încheie, de obicei, în jur de 18–20 de ani.",
+    "a": true,
+    "e": "Spre deosebire de maturitatea fizică."
+   },
+   {
+    "id": "rm-m3",
+    "at": "conceptie",
+    "sec": "conceptie",
+    "t": "mcq",
+    "q": "Implantarea embrionului în mucoasa uterină se numește:",
+    "o": [
+     "ovulație",
+     "nidație",
+     "fecundație",
+     "travaliu"
+    ],
+    "a": 1,
+    "e": "Nidația."
+   },
+   {
+    "id": "rm-m4",
+    "at": "conceptie",
+    "sec": "conceptie",
+    "t": "tf",
+    "q": "Cordonul ombilical are în componență două artere și o venă.",
+    "a": true,
+    "e": "Vena aduce oxigen și nutrimente."
+   },
+   {
+    "id": "rm-m5",
+    "at": "contraceptie",
+    "sec": "contraceptie",
+    "t": "mcq",
+    "q": "Care metodă protejează și de I.T.S.?",
+    "o": [
+     "pilulele hormonale",
+     "steriletul",
+     "prezervativul",
+     "diafragma"
+    ],
+    "a": 2,
+    "e": "Prezervativul (și abstinența)."
+   },
+   {
+    "id": "rm-m6",
+    "at": "igiena",
+    "sec": "igiena",
+    "t": "mcq",
+    "q": "Anexita este o inflamație a:",
+    "o": [
+     "trompelor uterine",
+     "prostatei",
+     "pielii",
+     "plămânilor"
+    ],
+    "a": 0,
+    "e": "Poate duce la sterilitate."
+   },
+   {
+    "id": "rm-1",
+    "at": "final",
+    "sec": "pubertate",
+    "t": "tf",
+    "q": "Pubertatea apare la fete și la băieți exact la aceeași vârstă.",
+    "a": false,
+    "e": "La fete 9–14 ani, la băieți 11–16 ani."
+   },
+   {
+    "id": "rm-2",
+    "at": "final",
+    "sec": "conceptie",
+    "t": "match",
+    "q": "Potrivește termenul cu descrierea.",
+    "pairs": [
+     [
+      "zigot",
+      "celula-ou"
+     ],
+     [
+      "nidație",
+      "fixarea în mucoasa uterină"
+     ],
+     [
+      "placentă",
+      "schimburi mamă–făt"
+     ],
+     [
+      "lichid amniotic",
+      "protejează de șocuri"
+     ]
+    ],
+    "e": "Etapele sarcinii."
+   },
+   {
+    "id": "rm-3",
+    "at": "final",
+    "sec": "conceptie",
+    "t": "tf",
+    "q": "Oxigenul și nutrimentele ajung la făt prin arterele ombilicale.",
+    "a": false,
+    "e": "Prin vena ombilicală; arterele duc CO₂ și reziduuri."
+   },
+   {
+    "id": "rm-4",
+    "at": "final",
+    "sec": "conceptie",
+    "t": "mcq",
+    "q": "Placenta este și:",
+    "o": [
+     "glandă endocrină temporară",
+     "parte a trompei",
+     "organ al fătului",
+     "mușchi"
+    ],
+    "a": 0,
+    "e": "Secretă hormoni sexuali feminini."
+   },
+   {
+    "id": "rm-5",
+    "at": "final",
+    "sec": "contraceptie",
+    "t": "tf",
+    "q": "Avortul este o metodă contraceptivă.",
+    "a": false,
+    "e": "Nu e; e o intervenție invazivă, cu riscuri."
+   },
+   {
+    "id": "rm-6",
+    "at": "final",
+    "sec": "contraceptie",
+    "t": "mcq",
+    "q": "Capacitatea de a spune „nu” când situația o cere se numește:",
+    "o": [
+     "asertivitate",
+     "ovulație",
+     "incubație",
+     "nidație"
+    ],
+    "a": 0,
+    "e": "Asertivitatea se câștigă prin exersare."
+   },
+   {
+    "id": "rm-7",
+    "at": "final",
+    "sec": "igiena",
+    "t": "match",
+    "q": "Potrivește infecția cu agentul patogen.",
+    "pairs": [
+     [
+      "gonoreea",
+      "Neisseria gonorrhoeae"
+     ],
+     [
+      "sifilisul",
+      "Treponema pallidum"
+     ],
+     [
+      "candidoza",
+      "Candida albicans"
+     ],
+     [
+      "SIDA",
+      "virusul HIV"
+     ]
+    ],
+    "e": "Agenți din tabelul lecției."
+   },
+   {
+    "id": "rm-8",
+    "at": "final",
+    "sec": "igiena",
+    "t": "tf",
+    "q": "Persoana infectată poate transmite o I.T.S. și în perioada de incubație.",
+    "a": true,
+    "e": "De aceea se spune „infecție”."
+   }
+  ],
+  "unit": "biologie-7-u6"
+ },
+ "reproducerea": {
+  "title": "Recapitulare: reproducerea și sistemul reproducător",
+  "subject": "Biologie",
+  "url": "biologie-7/reproducerea.html",
+  "q": [
+   {
+    "id": "rr-m1",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Din ovul, după fecundație, se formează:",
+    "o": [
+     "sămânța",
+     "fructul",
+     "floarea",
+     "polenul"
+    ],
+    "a": 0,
+    "e": "Ovarul devine fruct."
+   },
+   {
+    "id": "rr-m2",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Lumina e necesară pentru încolțirea semințelor.",
+    "a": false,
+    "e": "Încolțirea cere apă, aer și căldură."
+   },
+   {
+    "id": "rr-m3",
+    "at": "joc",
+    "sec": "joc",
+    "t": "mcq",
+    "q": "Nidația are loc în:",
+    "o": [
+     "mucoasa uterină",
+     "trompa uterină",
+     "ovar",
+     "vagin"
+    ],
+    "a": 0,
+    "e": "Embrionul se fixează în mucoasa îngroșată."
+   },
+   {
+    "id": "rr-m4",
+    "at": "joc",
+    "sec": "joc",
+    "t": "tf",
+    "q": "Albușul oului de pasăre e rezerva de hrană.",
+    "a": false,
+    "e": "Rezerva de hrană e gălbenușul; albușul e rezerva de apă."
+   },
+   {
+    "id": "rr-m5",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Care metodă protejează și de I.T.S.?",
+    "o": [
+     "prezervativul",
+     "steriletul",
+     "pilulele",
+     "diafragma"
+    ],
+    "a": 0,
+    "e": "Și abstinența."
+   },
+   {
+    "id": "rr-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Potrivește tema cu ideea.",
+    "pairs": [
+     [
+      "androceu",
+      "stamine"
+     ],
+     [
+      "gineceu",
+      "ovar, stil, stigmat"
+     ],
+     [
+      "corolă",
+      "petale"
+     ],
+     [
+      "caliciu",
+      "sepale"
+     ]
+    ],
+    "e": "Părțile florii."
+   },
+   {
+    "id": "rr-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Fecundația externă apare la:",
+    "o": [
+     "pești",
+     "păsări",
+     "mamifere",
+     "reptile"
+    ],
+    "a": 0,
+    "e": "Și la unii amfibieni."
+   },
+   {
+    "id": "rr-3",
+    "at": "final",
+    "sec": "joc",
+    "t": "mcq",
+    "q": "Ordinea corectă: zigot, fecundație, nidație, embrion?",
+    "o": [
+     "fecundație, zigot, embrion, nidație",
+     "zigot, embrion, fecundație, nidație",
+     "embrion, zigot, nidație, fecundație",
+     "nidație, zigot, fecundație, embrion"
+    ],
+    "a": 0,
+    "e": "Fecundația dă zigotul, el se divide în embrion, apoi are loc nidația."
+   },
+   {
+    "id": "rr-4",
+    "at": "final",
+    "sec": "joc",
+    "t": "tf",
+    "q": "Cordonul ombilical are două artere și o venă.",
+    "a": true,
+    "e": "Vena aduce oxigen și nutrimente."
+   },
+   {
+    "id": "rr-5",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Avortul este o metodă contraceptivă.",
+    "a": false,
+    "e": "Nu e; e invaziv și cu riscuri."
+   },
+   {
+    "id": "rr-6",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Mormolocul este larva:",
+    "o": [
+     "amfibienilor",
+     "reptilelor",
+     "păsărilor",
+     "peștilor"
+    ],
+    "a": 0,
+    "e": "Cu branhii externe."
+   },
+   {
+    "id": "rr-7",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Drojdia de bere se înmulțește prin:",
+    "o": [
+     "înmugurire",
+     "altoire",
+     "marcotaj",
+     "spori"
+    ],
+    "a": 0,
+    "e": "Celula face un mugur."
+   }
+  ],
+  "unit": "biologie-7-u6"
+ },
+ "sistemul-nervos": {
+  "title": "Recapitulare: sistemul nervos la om",
+  "subject": "Biologie",
+  "url": "biologie-7/sistemul-nervos.html",
+  "q": [
+   {
+    "id": "sn-m1",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Potrivește partea cu funcția.",
+    "pairs": [
+     [
+      "cerebelul",
+      "echilibru și coordonarea mișcărilor"
+     ],
+     [
+      "hipotalamusul",
+      "temperatura corpului și foamea"
+     ],
+     [
+      "trunchiul cerebral",
+      "reflexe vitale"
+     ],
+     [
+      "măduva spinării",
+      "funcția reflexă și de conducere"
+     ]
+    ],
+    "e": "Recapitulare: fiecare parte are rolul ei."
+   },
+   {
+    "id": "sn-m2",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Axonul duce semnalul dinspre corpul celular.",
+    "a": true,
+    "e": "Dendritele îl duc spre corp, axonul dinspre corp."
+   },
+   {
+    "id": "sn-m3",
+    "at": "sortare",
+    "sec": "sortare",
+    "t": "mcq",
+    "q": "Nervul vag (X) este:",
+    "o": [
+     "nerv cranian",
+     "nerv spinal",
+     "parte a măduvei",
+     "un reflex"
+    ],
+    "a": 0,
+    "e": "Nervul cranian care ajunge până în abdomen."
+   },
+   {
+    "id": "sn-m4",
+    "at": "autonom",
+    "sec": "autonom",
+    "t": "tf",
+    "q": "Componenta simpatică a sistemului autonom crește ritmul cardiac.",
+    "a": true,
+    "e": "Ca „accelerația” unei mașini."
+   },
+   {
+    "id": "sn-m5",
+    "at": "creier",
+    "sec": "creier",
+    "t": "mcq",
+    "q": "Sinapsele folosite des, în timpul creșterii:",
+    "o": [
+     "se întăresc",
+     "dispar imediat",
+     "devin neuroni",
+     "nu se schimbă niciodată"
+    ],
+    "a": 0,
+    "e": "Cele folosite se consolidează; cele nefolosite slăbesc și dispar."
+   },
+   {
+    "id": "sn-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Sistemul nervos periferic este format din:",
+    "o": [
+     "encefal și măduva spinării",
+     "ganglioni nervoși și nervi",
+     "doar nervi cranieni",
+     "neuroni și glie"
+    ],
+    "a": 1,
+    "e": "Central = encefal + măduvă; periferic = ganglioni + nervi."
+   },
+   {
+    "id": "sn-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Corpii neuronilor formează substanța cenușie în S.N.C.",
+    "a": true,
+    "e": "Prelungirile formează substanța albă."
+   },
+   {
+    "id": "sn-3",
+    "at": "final",
+    "sec": "sortare",
+    "t": "mcq",
+    "q": "Reflexul rotulian este:",
+    "o": [
+     "monosinaptic",
+     "polisinaptic",
+     "vegetativ",
+     "condiționat"
+    ],
+    "a": 0,
+    "e": "Doi neuroni, o singură sinapsă."
+   },
+   {
+    "id": "sn-4",
+    "at": "final",
+    "sec": "sortare",
+    "t": "tf",
+    "q": "Reflexele condiționate sunt înnăscute.",
+    "a": false,
+    "e": "Sunt dobândite prin învățare."
+   },
+   {
+    "id": "sn-5",
+    "at": "final",
+    "sec": "autonom",
+    "t": "match",
+    "q": "Potrivește componenta autonomă cu efectul.",
+    "pairs": [
+     [
+      "simpatică",
+      "crește ritmul cardiac"
+     ],
+     [
+      "parasimpatică",
+      "scade ritmul cardiac"
+     ]
+    ],
+    "e": "Accelerație și frână."
+   },
+   {
+    "id": "sn-6",
+    "at": "final",
+    "sec": "creier",
+    "t": "mcq",
+    "q": "Cortexul frontal, care controlează impulsurile, se maturizează:",
+    "o": [
+     "abia după 20 de ani",
+     "la naștere",
+     "la 5 ani",
+     "niciodată"
+    ],
+    "a": 0,
+    "e": "E una dintre regiunile care se maturizează cel mai târziu."
+   },
+   {
+    "id": "sn-7",
+    "at": "final",
+    "sec": "creier",
+    "t": "tf",
+    "q": "Nervii sunt formați din axoni acoperiți de țesut conjunctiv.",
+    "a": true,
+    "e": "Ca niște cabluri electrice: mii de axoni într-o teacă protectoare."
+   }
+  ],
+  "unit": "biologie-7-u2"
+ },
+ "sistemul-reproducator-om": {
+  "title": "Sistemul reproducător la om",
+  "subject": "Biologie",
+  "url": "biologie-7/sistemul-reproducator-om.html",
+  "q": [
+   {
+    "id": "sr-m1",
+    "at": "masculin",
+    "sec": "masculin",
+    "t": "mcq",
+    "q": "Glanda anexă situată sub vezica urinară, în jurul începutului uretrei, e:",
+    "o": [
+     "prostata",
+     "scrotul",
+     "testiculul",
+     "uterul"
+    ],
+    "a": 0,
+    "e": "Prostata."
+   },
+   {
+    "id": "sr-m2",
+    "at": "masculin",
+    "sec": "masculin",
+    "t": "tf",
+    "q": "Uretra masculină elimină atât urina, cât și sperma.",
+    "a": true,
+    "e": "E un segment comun."
+   },
+   {
+    "id": "sr-m3",
+    "at": "ovarele",
+    "sec": "ovarele",
+    "t": "mcq",
+    "q": "Hormonul maternității este:",
+    "o": [
+     "testosteronul",
+     "progesteronul",
+     "insulina",
+     "tiroxina"
+    ],
+    "a": 1,
+    "e": "Progesteronul continuă îngroșarea mucoasei uterine."
+   },
+   {
+    "id": "sr-m4",
+    "at": "ovarele",
+    "sec": "ovarele",
+    "t": "tf",
+    "q": "Ovulația are loc, în medie, în ziua a 14-a a ciclului de 28 de zile.",
+    "a": true,
+    "e": "Așa spune manualul."
+   },
+   {
+    "id": "sr-m5",
+    "at": "caile",
+    "sec": "caile",
+    "t": "mcq",
+    "q": "Fecundația are loc, de obicei, în:",
+    "o": [
+     "vagin",
+     "trompa uterină",
+     "ovar",
+     "scrot"
+    ],
+    "a": 1,
+    "e": "Aici se întâlnește ovulul cu spermatozoidul."
+   },
+   {
+    "id": "sr-m6",
+    "at": "caile",
+    "sec": "caile",
+    "t": "mcq",
+    "q": "Placenta se formează în:",
+    "o": [
+     "mucoasa uterină",
+     "trompa uterină",
+     "ovar",
+     "vulvă"
+    ],
+    "a": 0,
+    "e": "În mucoasa uterină."
+   },
+   {
+    "id": "sr-1",
+    "at": "final",
+    "sec": "masculin",
+    "t": "match",
+    "q": "Potrivește organul cu rolul.",
+    "pairs": [
+     [
+      "testicule",
+      "produc spermatozoizi și hormoni"
+     ],
+     [
+      "scrot",
+      "acoperă testiculele"
+     ],
+     [
+      "uretra",
+      "segment comun cu sistemul excretor"
+     ],
+     [
+      "glande anexe",
+      "lichidul spermatic hrănește spermatozoizii"
+     ]
+    ],
+    "e": "Aplicația din manual."
+   },
+   {
+    "id": "sr-2",
+    "at": "final",
+    "sec": "masculin",
+    "t": "tf",
+    "q": "Testosteronul determină apariția bărbii și îngroșarea vocii.",
+    "a": true,
+    "e": "Caractere sexuale secundare masculine."
+   },
+   {
+    "id": "sr-3",
+    "at": "final",
+    "sec": "masculin",
+    "t": "num",
+    "q": "Un spermatozoid parcurge 3 mm/min. Câți mm parcurge în 10 minute?",
+    "a": 30,
+    "e": "3 × 10 = 30."
+   },
+   {
+    "id": "sr-4",
+    "at": "final",
+    "sec": "ovarele",
+    "t": "mcq",
+    "q": "Care afirmație despre ovul e adevărată?",
+    "o": [
+     "are flagel",
+     "e imobil",
+     "are 5 µm",
+     "se produce în testicul"
+    ],
+    "a": 1,
+    "e": "Ovulul e imobil și are circa 120 µm."
+   },
+   {
+    "id": "sr-5",
+    "at": "final",
+    "sec": "ovarele",
+    "t": "tf",
+    "q": "Producerea ovulelor e funcția endocrină a ovarului.",
+    "a": false,
+    "e": "E funcția exocrină; funcția endocrină e secreția hormonilor."
+   },
+   {
+    "id": "sr-6",
+    "at": "final",
+    "sec": "caile",
+    "t": "match",
+    "q": "Potrivește organul feminin cu descrierea.",
+    "pairs": [
+     [
+      "trompa uterină",
+      "captează ovulul"
+     ],
+     [
+      "uterul",
+      "găzduiește sarcina"
+     ],
+     [
+      "vaginul",
+      "ultima parte a căilor genitale"
+     ],
+     [
+      "glandele mamare",
+      "secretă lapte"
+     ]
+    ],
+    "e": "Descrieri din lecție."
+   },
+   {
+    "id": "sr-7",
+    "at": "final",
+    "sec": "caile",
+    "t": "tf",
+    "q": "Laptele matern poate fi, până la circa 6 luni, unica hrană și sursă de imunitate a copilului.",
+    "a": true,
+    "e": "Apoi se introduc treptat alte alimente."
+   }
+  ],
+  "unit": "biologie-7-u6"
  },
  "suprarenalele": {
   "title": "Glandele suprarenale",
@@ -8895,223 +11599,6 @@ window.BANK = {
   ],
   "unit": "engleza-7-u4"
  },
- "before-its-too-late": {
-  "title": "Culture: Stop! Before it's too late",
-  "subject": "Limba engleză",
-  "url": "engleza-7/before-its-too-late.html",
-  "q": [
-   {
-    "id": "e8k-m1",
-    "at": "locuri",
-    "sec": "locuri",
-    "t": "mcq",
-    "q": "Unde sunt Himalaya?",
-    "o": [
-     "în Asia",
-     "în Africa",
-     "în Europa",
-     "în America"
-    ],
-    "a": 0,
-    "e": "Asia."
-   },
-   {
-    "id": "e8k-m2",
-    "at": "locuri",
-    "sec": "locuri",
-    "t": "mcq",
-    "q": "Care e cea mai mare pădure tropicală?",
-    "o": [
-     "Amazonul",
-     "Himalaya",
-     "Galapagos",
-     "Sahara"
-    ],
-    "a": 0,
-    "e": "Amazon."
-   },
-   {
-    "id": "e8k-m3",
-    "at": "vocabular",
-    "sec": "vocabular",
-    "t": "mcq",
-    "q": "„Fragile” înseamnă…",
-    "o": [
-     "fragil",
-     "puternic",
-     "mare",
-     "vechi"
-    ],
-    "a": 0,
-    "e": "Fragile."
-   },
-   {
-    "id": "e8k-m4",
-    "at": "vocabular",
-    "sec": "vocabular",
-    "t": "mcq",
-    "q": "„Glaciers” înseamnă…",
-    "o": [
-     "ghețari",
-     "pășuni",
-     "păduri",
-     "dealuri"
-    ],
-    "a": 0,
-    "e": "Glaciers."
-   },
-   {
-    "id": "e8k-m5",
-    "at": "test",
-    "sec": "test",
-    "t": "mcq",
-    "q": "Cât a pierdut Amazonul din 1950?",
-    "o": [
-     "peste 18%",
-     "peste 1%",
-     "peste 80%",
-     "nimic"
-    ],
-    "a": 0,
-    "e": "18%."
-   },
-   {
-    "id": "e8k-m6",
-    "at": "test",
-    "sec": "test",
-    "t": "mcq",
-    "q": "Cine a studiat animalele în Galapagos?",
-    "o": [
-     "Charles Darwin",
-     "Marie Curie",
-     "Newton",
-     "Edison"
-    ],
-    "a": 0,
-    "e": "Darwin."
-   },
-   {
-    "id": "e8k-1",
-    "at": "final",
-    "sec": "vocabular",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "tribes",
-      "triburi"
-     ],
-     [
-      "threat",
-      "amenințare"
-     ],
-     [
-      "fear",
-      "a se teme"
-     ],
-     [
-      "peaks",
-      "vârfuri"
-     ]
-    ],
-    "e": "Cuvinte."
-   },
-   {
-    "id": "e8k-2",
-    "at": "final",
-    "sec": "locuri",
-    "t": "tf",
-    "q": "Marea Barieră de Corali e în Brazilia.",
-    "a": false,
-    "e": "În Australia."
-   },
-   {
-    "id": "e8k-3",
-    "at": "final",
-    "sec": "locuri",
-    "t": "mcq",
-    "q": "Care animal e din Galapagos?",
-    "o": [
-     "broasca țestoasă uriașă",
-     "tigrul",
-     "jaguarul",
-     "leopardul zăpezilor"
-    ],
-    "a": 0,
-    "e": "Giant tortoise."
-   },
-   {
-    "id": "e8k-4",
-    "at": "final",
-    "sec": "locuri",
-    "t": "mcq",
-    "q": "Ce amenință Himalaya?",
-    "o": [
-     "global warming",
-     "cutremurele",
-     "lipsa de apă",
-     "vânătorii"
-    ],
-    "a": 0,
-    "e": "Warming."
-   },
-   {
-    "id": "e8k-5",
-    "at": "final",
-    "sec": "test",
-    "t": "mcq",
-    "q": "Marea Barieră de Corali e lungă de peste…",
-    "o": [
-     "2 000 km",
-     "20 km",
-     "200 km",
-     "200 000 km"
-    ],
-    "a": 0,
-    "e": "Over 2,000 km."
-   },
-   {
-    "id": "e8k-6",
-    "at": "final",
-    "sec": "test",
-    "t": "tf",
-    "q": "Amazonul adăpostește 10% din fauna lumii.",
-    "a": true,
-    "e": "10% of the world's wildlife."
-   },
-   {
-    "id": "e8k-7",
-    "at": "final",
-    "sec": "vocabular",
-    "t": "mcq",
-    "q": "„Deforestation” înseamnă…",
-    "o": [
-     "tăierea pădurilor",
-     "plantarea copacilor",
-     "ploaia",
-     "incendiile"
-    ],
-    "a": 0,
-    "e": "Deforestation."
-   },
-   {
-    "id": "e8k-8",
-    "at": "final",
-    "sec": "locuri",
-    "t": "mcq",
-    "q": "Galapagos sunt la aproximativ… de Ecuador.",
-    "o": [
-     "1 000 km",
-     "10 km",
-     "100 km",
-     "10 000 km"
-    ],
-    "a": 0,
-    "e": "1,000 km."
-   }
-  ],
-  "unit": "engleza-7-u8"
- },
  "blog-entry": {
   "title": "Writing: A blog entry",
   "subject": "Limba engleză",
@@ -9528,223 +12015,6 @@ window.BANK = {
   ],
   "unit": "engleza-7-u4"
  },
- "caring-for-the-world": {
-  "title": "Values: Caring for the world",
-  "subject": "Limba engleză",
-  "url": "engleza-7/caring-for-the-world.html",
-  "q": [
-   {
-    "id": "e8b-m1",
-    "at": "valori",
-    "sec": "valori",
-    "t": "mcq",
-    "q": "„Future generations” înseamnă…",
-    "o": [
-     "generațiile viitoare",
-     "prietenii noștri",
-     "părinții noștri",
-     "profesorii"
-    ],
-    "a": 0,
-    "e": "Future."
-   },
-   {
-    "id": "e8b-m2",
-    "at": "valori",
-    "sec": "valori",
-    "t": "mcq",
-    "q": "„Responsibility” înseamnă…",
-    "o": [
-     "responsabilitate",
-     "dreptate",
-     "distracție",
-     "dovadă"
-    ],
-    "a": 0,
-    "e": "Responsibility."
-   },
-   {
-    "id": "e8b-m3",
-    "at": "parere",
-    "sec": "parere",
-    "t": "mcq",
-    "q": "„I agree” înseamnă…",
-    "o": [
-     "sunt de acord",
-     "nu sunt de acord",
-     "nu știu",
-     "vreau"
-    ],
-    "a": 0,
-    "e": "Agree."
-   },
-   {
-    "id": "e8b-m4",
-    "at": "parere",
-    "sec": "parere",
-    "t": "mcq",
-    "q": "După „should” verbul vine…",
-    "o": [
-     "la forma de bază",
-     "cu to",
-     "cu -ing",
-     "cu -s"
-    ],
-    "a": 0,
-    "e": "Should + verb."
-   },
-   {
-    "id": "e8b-m5",
-    "at": "actiuni",
-    "sec": "actiuni",
-    "t": "mcq",
-    "q": "Cine ar trebui să facă legi mai stricte?",
-    "o": [
-     "politicienii",
-     "copiii",
-     "animalele",
-     "vecinii"
-    ],
-    "a": 0,
-    "e": "Politicians."
-   },
-   {
-    "id": "e8b-m6",
-    "at": "actiuni",
-    "sec": "actiuni",
-    "t": "tf",
-    "q": "„Everybody should save energy” e un sfat.",
-    "a": true,
-    "e": "Should."
-   },
-   {
-    "id": "e8b-1",
-    "at": "final",
-    "sec": "valori",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "responsibility",
-      "responsabilitate"
-     ],
-     [
-      "behaviour",
-      "comportament"
-     ],
-     [
-      "future generations",
-      "generații viitoare"
-     ],
-     [
-      "right",
-      "drept"
-     ]
-    ],
-    "e": "Valori."
-   },
-   {
-    "id": "e8b-2",
-    "at": "final",
-    "sec": "valori",
-    "t": "mcq",
-    "q": "Valoarea „Our behaviour can make a difference” înseamnă că…",
-    "o": [
-     "ce facem contează",
-     "nu contează",
-     "doar guvernele contează",
-     "nimic nu se schimbă"
-    ],
-    "a": 0,
-    "e": "Make a difference."
-   },
-   {
-    "id": "e8b-3",
-    "at": "final",
-    "sec": "parere",
-    "t": "mcq",
-    "q": "„Do you agree?” cere…",
-    "o": [
-     "acordul tău",
-     "permisiunea",
-     "banii",
-     "timpul"
-    ],
-    "a": 0,
-    "e": "Agree."
-   },
-   {
-    "id": "e8b-4",
-    "at": "final",
-    "sec": "parere",
-    "t": "mcq",
-    "q": "Completează: „If we don't protect them, they ___ disappear.”",
-    "o": [
-     "will",
-     "would",
-     "are",
-     "do"
-    ],
-    "a": 0,
-    "e": "Will."
-   },
-   {
-    "id": "e8b-5",
-    "at": "final",
-    "sec": "actiuni",
-    "t": "mcq",
-    "q": "„Stricter laws” înseamnă…",
-    "o": [
-     "legi mai stricte",
-     "legi vechi",
-     "legi noi",
-     "nu există legi"
-    ],
-    "a": 0,
-    "e": "Stricter."
-   },
-   {
-    "id": "e8b-6",
-    "at": "final",
-    "sec": "actiuni",
-    "t": "tf",
-    "q": "„Politicians should do something” înseamnă „politicienii ar trebui să facă ceva”.",
-    "a": true,
-    "e": "Should."
-   },
-   {
-    "id": "e8b-7",
-    "at": "final",
-    "sec": "valori",
-    "t": "mcq",
-    "q": "Care valoare e legată de mediu?",
-    "o": [
-     "We must change our behaviour towards our planet.",
-     "People have a right to vote.",
-     "All people can drive.",
-     "Sport is good."
-    ],
-    "a": 0,
-    "e": "Planet."
-   },
-   {
-    "id": "e8b-8",
-    "at": "final",
-    "sec": "parere",
-    "t": "mcq",
-    "q": "„I think it's good that…” introduce…",
-    "o": [
-     "o părere",
-     "o întrebare",
-     "o ordine",
-     "un salut"
-    ],
-    "a": 0,
-    "e": "Părere."
-   }
-  ],
-  "unit": "engleza-7-u8"
- },
  "communication-history": {
   "title": "Culture: Communication through history",
   "subject": "Limba engleză",
@@ -9949,217 +12219,6 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u5"
- },
- "crazy-things": {
-  "title": "Reading: Crazy things parents say",
-  "subject": "Limba engleză",
-  "url": "engleza-7/crazy-things.html",
-  "q": [
-   {
-    "id": "e7f-m1",
-    "at": "chat",
-    "sec": "chat",
-    "t": "mcq",
-    "q": "„Make a noise” înseamnă…",
-    "o": [
-     "a face zgomot",
-     "a face o grimasă",
-     "a cânta",
-     "a tăcea"
-    ],
-    "a": 0,
-    "e": "Noise."
-   },
-   {
-    "id": "e7f-m2",
-    "at": "chat",
-    "sec": "chat",
-    "t": "mcq",
-    "q": "„Square eyes” înseamnă…",
-    "o": [
-     "ochi pătrați",
-     "ochi mari",
-     "ochi albaștri",
-     "ochelari"
-    ],
-    "a": 0,
-    "e": "Square = pătrat."
-   },
-   {
-    "id": "e7f-m3",
-    "at": "mituri",
-    "sec": "mituri",
-    "t": "mcq",
-    "q": "Cine vorbește despre morcovi?",
-    "o": [
-     "Zara",
-     "Alex",
-     "Maya",
-     "Mike"
-    ],
-    "a": 0,
-    "e": "Zara."
-   },
-   {
-    "id": "e7f-m4",
-    "at": "mituri",
-    "sec": "mituri",
-    "t": "tf",
-    "q": "Morcovii te fac să vezi în întuneric.",
-    "a": false,
-    "e": "Mit."
-   },
-   {
-    "id": "e7f-m5",
-    "at": "voi",
-    "sec": "voi",
-    "t": "mcq",
-    "q": "Structura: „If you ___, you'll …”",
-    "o": [
-     "go out",
-     "will go out",
-     "going out",
-     "went out will"
-    ],
-    "a": 0,
-    "e": "If + present."
-   },
-   {
-    "id": "e7f-m6",
-    "at": "voi",
-    "sec": "voi",
-    "t": "tf",
-    "q": "„If you eat all your carrots, you'll see in the dark” e o replică de părinte.",
-    "a": true,
-    "e": "Da."
-   },
-   {
-    "id": "e7f-1",
-    "at": "final",
-    "sec": "chat",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "carrot",
-      "morcov"
-     ],
-     [
-      "go blind",
-      "a orbi"
-     ],
-     [
-      "make a face",
-      "a face grimase"
-     ],
-     [
-      "square",
-      "pătrat"
-     ]
-    ],
-    "e": "Cuvinte."
-   },
-   {
-    "id": "e7f-2",
-    "at": "final",
-    "sec": "chat",
-    "t": "mcq",
-    "q": "Cine a vorbit despre zgomot?",
-    "o": [
-     "Maya",
-     "Zara",
-     "Alex",
-     "Mike"
-    ],
-    "a": 0,
-    "e": "Maya."
-   },
-   {
-    "id": "e7f-3",
-    "at": "final",
-    "sec": "mituri",
-    "t": "mcq",
-    "q": "După „if” în aceste propoziții folosim…",
-    "o": [
-     "present simple",
-     "will",
-     "past",
-     "present perfect"
-    ],
-    "a": 0,
-    "e": "If + present."
-   },
-   {
-    "id": "e7f-4",
-    "at": "final",
-    "sec": "mituri",
-    "t": "mcq",
-    "q": "Ce adevăr spune „Ce se știe azi”?",
-    "o": [
-     "TV nu strică ochii",
-     "TV face ochii pătrați",
-     "TV dă vedere de noapte",
-     "TV vindecă"
-    ],
-    "a": 0,
-    "e": "TV nu strică ochii."
-   },
-   {
-    "id": "e7f-5",
-    "at": "final",
-    "sec": "voi",
-    "t": "mcq",
-    "q": "Cum continui: „If you go out with wet hair, you ___ a cold.”",
-    "o": [
-     "'ll catch",
-     "catch will",
-     "will catching",
-     "caught"
-    ],
-    "a": 0,
-    "e": "Will catch."
-   },
-   {
-    "id": "e7f-6",
-    "at": "final",
-    "sec": "voi",
-    "t": "tf",
-    "q": "„Will” se folosește în partea cu if.",
-    "a": false,
-    "e": "If + present; will în rezultat."
-   },
-   {
-    "id": "e7f-7",
-    "at": "final",
-    "sec": "chat",
-    "t": "mcq",
-    "q": "„Go on making a face” = …",
-    "o": [
-     "a continua să faci grimase",
-     "a opri",
-     "a merge",
-     "a pleca"
-    ],
-    "a": 0,
-    "e": "Go on = a continua."
-   },
-   {
-    "id": "e7f-8",
-    "at": "final",
-    "sec": "mituri",
-    "t": "mcq",
-    "q": "Mike a vorbit despre…",
-    "o": [
-     "grimase",
-     "zgomot",
-     "carrots",
-     "TV"
-    ],
-    "a": 0,
-    "e": "Face."
-   }
-  ],
-  "unit": "engleza-7-u7"
  },
  "day-in-the-life": {
   "title": "Culture: A day in the life of…",
@@ -10371,1302 +12430,6 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u4"
- },
- "diary-story": {
-  "title": "Writing: A story",
-  "subject": "Limba engleză",
-  "url": "engleza-7/diary-story.html",
-  "q": [
-   {
-    "id": "e7o-m1",
-    "at": "structura",
-    "sec": "structura",
-    "t": "mcq",
-    "q": "Paragraful 1 prezintă…",
-    "o": [
-     "scena",
-     "soluția",
-     "problema",
-     "concluzia"
-    ],
-    "a": 0,
-    "e": "Scena."
-   },
-   {
-    "id": "e7o-m2",
-    "at": "structura",
-    "sec": "structura",
-    "t": "mcq",
-    "q": "Past continuous se folosește pentru…",
-    "o": [
-     "fundal",
-     "acțiuni terminate",
-     "viitor",
-     "ordine"
-    ],
-    "a": 0,
-    "e": "Fundal."
-   },
-   {
-    "id": "e7o-m3",
-    "at": "model",
-    "sec": "model",
-    "t": "mcq",
-    "q": "„Suddenly” înseamnă…",
-    "o": [
-     "deodată",
-     "încet",
-     "mereu",
-     "poate"
-    ],
-    "a": 0,
-    "e": "Suddenly."
-   },
-   {
-    "id": "e7o-m4",
-    "at": "model",
-    "sec": "model",
-    "t": "mcq",
-    "q": "„Luckily” înseamnă…",
-    "o": [
-     "din fericire",
-     "din păcate",
-     "mereu",
-     "încet"
-    ],
-    "a": 0,
-    "e": "Luckily."
-   },
-   {
-    "id": "e7o-m5",
-    "at": "plan",
-    "sec": "plan",
-    "t": "mcq",
-    "q": "Câte cuvinte are textul cerut?",
-    "o": [
-     "aproximativ 120",
-     "10",
-     "1000",
-     "50"
-    ],
-    "a": 0,
-    "e": "About 120."
-   },
-   {
-    "id": "e7o-m6",
-    "at": "plan",
-    "sec": "plan",
-    "t": "mcq",
-    "q": "Prima linie a unui jurnal:",
-    "o": [
-     "Dear Diary,",
-     "Dear Sir,",
-     "Hello, boss,",
-     "The end"
-    ],
-    "a": 0,
-    "e": "Dear Diary."
-   },
-   {
-    "id": "e7o-1",
-    "at": "final",
-    "sec": "model",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "suddenly",
-      "deodată"
-     ],
-     [
-      "at first",
-      "la început"
-     ],
-     [
-      "eventually",
-      "în cele din urmă"
-     ],
-     [
-      "luckily",
-      "din fericire"
-     ]
-    ],
-    "e": "Cuvinte."
-   },
-   {
-    "id": "e7o-2",
-    "at": "final",
-    "sec": "structura",
-    "t": "tf",
-    "q": "Past simple descrie fundalul.",
-    "a": false,
-    "e": "Past continuous descrie fundalul."
-   },
-   {
-    "id": "e7o-3",
-    "at": "final",
-    "sec": "model",
-    "t": "mcq",
-    "q": "„As soon as” înseamnă…",
-    "o": [
-     "imediat ce",
-     "în loc de",
-     "cât timp",
-     "deși"
-    ],
-    "a": 0,
-    "e": "As soon as."
-   },
-   {
-    "id": "e7o-4",
-    "at": "final",
-    "sec": "model",
-    "t": "mcq",
-    "q": "Care e past continuous?",
-    "o": [
-     "we were running",
-     "we ran",
-     "we run",
-     "we will run"
-    ],
-    "a": 0,
-    "e": "Were + -ing."
-   },
-   {
-    "id": "e7o-5",
-    "at": "final",
-    "sec": "plan",
-    "t": "mcq",
-    "q": "Ce faci după ce notezi ideile?",
-    "o": [
-     "scrii textul",
-     "trimiți",
-     "ștergi",
-     "cânți"
-    ],
-    "a": 0,
-    "e": "Scrii."
-   },
-   {
-    "id": "e7o-6",
-    "at": "final",
-    "sec": "plan",
-    "t": "tf",
-    "q": "Verifici timpurile verbelor la final.",
-    "a": true,
-    "e": "Da."
-   },
-   {
-    "id": "e7o-7",
-    "at": "final",
-    "sec": "structura",
-    "t": "mcq",
-    "q": "Paragraful 3 conține…",
-    "o": [
-     "soluția",
-     "scena",
-     "titlul",
-     "nimic"
-    ],
-    "a": 0,
-    "e": "Soluția."
-   },
-   {
-    "id": "e7o-8",
-    "at": "final",
-    "sec": "structura",
-    "t": "mcq",
-    "q": "„While” înseamnă…",
-    "o": [
-     "în timp ce",
-     "înainte",
-     "după",
-     "fără"
-    ],
-    "a": 0,
-    "e": "While."
-   }
-  ],
-  "unit": "engleza-7-u7"
- },
- "different-perspectives": {
-  "title": "Self-esteem: Different perspectives",
-  "subject": "Limba engleză",
-  "url": "engleza-7/different-perspectives.html",
-  "q": [
-   {
-    "id": "e8g-m1",
-    "at": "tipuri",
-    "sec": "tipuri",
-    "t": "mcq",
-    "q": "„Diary entry” înseamnă…",
-    "o": [
-     "pagină de jurnal",
-     "articol de ziar",
-     "SMS",
-     "poveste"
-    ],
-    "a": 0,
-    "e": "Diary."
-   },
-   {
-    "id": "e8g-m2",
-    "at": "tipuri",
-    "sec": "tipuri",
-    "t": "mcq",
-    "q": "„Leaflet” este…",
-    "o": [
-     "un pliant",
-     "un ziar",
-     "un jurnal",
-     "un SMS"
-    ],
-    "a": 0,
-    "e": "Leaflet."
-   },
-   {
-    "id": "e8g-m3",
-    "at": "modele",
-    "sec": "modele",
-    "t": "mcq",
-    "q": "Un text scurt cu oră de întâlnire e…",
-    "o": [
-     "text message",
-     "newspaper article",
-     "adventure story",
-     "diary"
-    ],
-    "a": 0,
-    "e": "SMS."
-   },
-   {
-    "id": "e8g-m4",
-    "at": "modele",
-    "sec": "modele",
-    "t": "mcq",
-    "q": "„Dear Diary” începe…",
-    "o": [
-     "un jurnal",
-     "un articol",
-     "un SMS",
-     "un pliant"
-    ],
-    "a": 0,
-    "e": "Diary."
-   },
-   {
-    "id": "e8g-m5",
-    "at": "scop",
-    "sec": "scop",
-    "t": "mcq",
-    "q": "Scopul unui articol de ziar:",
-    "o": [
-     "să informeze",
-     "să se confeseze",
-     "să stabilească o întâlnire",
-     "să distreze"
-    ],
-    "a": 0,
-    "e": "Inform."
-   },
-   {
-    "id": "e8g-m6",
-    "at": "scop",
-    "sec": "scop",
-    "t": "mcq",
-    "q": "Scopul unui jurnal:",
-    "o": [
-     "să notezi sentimente personale",
-     "să informezi",
-     "să cumperi",
-     "să anunți"
-    ],
-    "a": 0,
-    "e": "Personal."
-   },
-   {
-    "id": "e8g-1",
-    "at": "final",
-    "sec": "tipuri",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "note",
-      "bilețel"
-     ],
-     [
-      "text message",
-      "SMS"
-     ],
-     [
-      "diary entry",
-      "pagină de jurnal"
-     ],
-     [
-      "newspaper article",
-      "articol de ziar"
-     ]
-    ],
-    "e": "Tipuri."
-   },
-   {
-    "id": "e8g-2",
-    "at": "final",
-    "sec": "tipuri",
-    "t": "mcq",
-    "q": "„Informative leaflet” poate fi…",
-    "o": [
-     "pliant cu informații",
-     "o poveste",
-     "o scrisoare",
-     "un SMS"
-    ],
-    "a": 0,
-    "e": "Informative."
-   },
-   {
-    "id": "e8g-3",
-    "at": "final",
-    "sec": "modele",
-    "t": "tf",
-    "q": "Un articol de ziar folosește de obicei persoana I.",
-    "a": false,
-    "e": "Persoana a III-a."
-   },
-   {
-    "id": "e8g-4",
-    "at": "final",
-    "sec": "modele",
-    "t": "mcq",
-    "q": "„Organic and fresh” apare într-un…",
-    "o": [
-     "pliant/reclamă",
-     "jurnal",
-     "SMS",
-     "articol sportiv"
-    ],
-    "a": 0,
-    "e": "Advert."
-   },
-   {
-    "id": "e8g-5",
-    "at": "final",
-    "sec": "scop",
-    "t": "mcq",
-    "q": "„Cine, pentru cine, de ce” ne ajută să…",
-    "o": [
-     "recunoaștem tipul de text",
-     "găsim erori",
-     "memorăm",
-     "traducem"
-    ],
-    "a": 0,
-    "e": "Text type."
-   },
-   {
-    "id": "e8g-6",
-    "at": "final",
-    "sec": "scop",
-    "t": "tf",
-    "q": "Un SMS este de obicei formal.",
-    "a": false,
-    "e": "Informal."
-   },
-   {
-    "id": "e8g-7",
-    "at": "final",
-    "sec": "tipuri",
-    "t": "mcq",
-    "q": "„Adventure story” este…",
-    "o": [
-     "poveste de aventură",
-     "jurnal",
-     "ziar",
-     "pliant"
-    ],
-    "a": 0,
-    "e": "Adventure."
-   },
-   {
-    "id": "e8g-8",
-    "at": "final",
-    "sec": "scop",
-    "t": "mcq",
-    "q": "„Reporter” înseamnă…",
-    "o": [
-     "reporter",
-     "profesor",
-     "medic",
-     "polițist"
-    ],
-    "a": 0,
-    "e": "Reporter."
-   }
-  ],
-  "unit": "engleza-7-u8"
- },
- "energy-verbs": {
-  "title": "Vocabulary: Verbs to talk about energy",
-  "subject": "Limba engleză",
-  "url": "engleza-7/energy-verbs.html",
-  "q": [
-   {
-    "id": "e8j-m1",
-    "at": "verbe",
-    "sec": "verbe",
-    "t": "mcq",
-    "q": "„Reuse” înseamnă…",
-    "o": [
-     "a refolosi",
-     "a arunca",
-     "a încărca",
-     "a economisi"
-    ],
-    "a": 0,
-    "e": "Reuse."
-   },
-   {
-    "id": "e8j-m2",
-    "at": "verbe",
-    "sec": "verbe",
-    "t": "mcq",
-    "q": "„Charge” înseamnă…",
-    "o": [
-     "a încărca",
-     "a deconecta",
-     "a arunca",
-     "a ști"
-    ],
-    "a": 0,
-    "e": "Charge."
-   },
-   {
-    "id": "e8j-m3",
-    "at": "exercitii",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "„To waste” înseamnă…",
-    "o": [
-     "a irosi",
-     "a economisi",
-     "a aduna",
-     "a vinde"
-    ],
-    "a": 0,
-    "e": "Waste."
-   },
-   {
-    "id": "e8j-m4",
-    "at": "exercitii",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "Definiția „to fill up an empty battery again”:",
-    "o": [
-     "to charge",
-     "to waste",
-     "to throw away",
-     "to save"
-    ],
-    "a": 0,
-    "e": "Charge."
-   },
-   {
-    "id": "e8j-m5",
-    "at": "discutie",
-    "sec": "discutie",
-    "t": "mcq",
-    "q": "Cum spui „Reciclăm hârtia”?",
-    "o": [
-     "We recycle paper.",
-     "We recycling paper.",
-     "We recycled paper tomorrow.",
-     "Recycle we paper."
-    ],
-    "a": 0,
-    "e": "Recycle."
-   },
-   {
-    "id": "e8j-m6",
-    "at": "discutie",
-    "sec": "discutie",
-    "t": "mcq",
-    "q": "„Save energy” înseamnă…",
-    "o": [
-     "a economisi energie",
-     "a irosi energie",
-     "a cumpăra energie",
-     "a produce energie"
-    ],
-    "a": 0,
-    "e": "Save."
-   },
-   {
-    "id": "e8j-1",
-    "at": "final",
-    "sec": "verbe",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "reuse",
-      "a refolosi"
-     ],
-     [
-      "disconnect",
-      "a deconecta"
-     ],
-     [
-      "waste",
-      "a irosi"
-     ],
-     [
-      "save",
-      "a economisi"
-     ]
-    ],
-    "e": "Verbe."
-   },
-   {
-    "id": "e8j-2",
-    "at": "final",
-    "sec": "verbe",
-    "t": "mcq",
-    "q": "„Leave on standby” = …",
-    "o": [
-     "a lăsa în așteptare",
-     "a opri",
-     "a arunca",
-     "a cumpăra"
-    ],
-    "a": 0,
-    "e": "Standby."
-   },
-   {
-    "id": "e8j-3",
-    "at": "final",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "„They've recorded a new CD. They ___ it next week.” alege altceva: „Don't ___ water.”",
-    "o": [
-     "waste",
-     "charge",
-     "melt",
-     "float"
-    ],
-    "a": 0,
-    "e": "Waste."
-   },
-   {
-    "id": "e8j-4",
-    "at": "final",
-    "sec": "verbe",
-    "t": "tf",
-    "q": "„Recycle” și „reuse” înseamnă același lucru.",
-    "a": false,
-    "e": "Nu."
-   },
-   {
-    "id": "e8j-5",
-    "at": "final",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "Definiția „to get rid of something”:",
-    "o": [
-     "to throw away",
-     "to reuse",
-     "to charge",
-     "to save"
-    ],
-    "a": 0,
-    "e": "Throw away."
-   },
-   {
-    "id": "e8j-6",
-    "at": "final",
-    "sec": "discutie",
-    "t": "mcq",
-    "q": "Ce poți economisi?",
-    "o": [
-     "energie",
-     "timp, apă, bani și energie",
-     "doar bani",
-     "nimic"
-    ],
-    "a": 1,
-    "e": "Multe lucruri."
-   },
-   {
-    "id": "e8j-7",
-    "at": "final",
-    "sec": "exercitii",
-    "t": "tf",
-    "q": "„Disconnect” înseamnă a opri conexiunea cu sursa de curent.",
-    "a": true,
-    "e": "Da."
-   },
-   {
-    "id": "e8j-8",
-    "at": "final",
-    "sec": "discutie",
-    "t": "mcq",
-    "q": "Completează: „I always ___ my phone at night.”",
-    "o": [
-     "charge",
-     "waste",
-     "recycle",
-     "melt"
-    ],
-    "a": 0,
-    "e": "Charge."
-   }
-  ],
-  "unit": "engleza-7-u8"
- },
- "exercise-and-health": {
-  "title": "Values: Exercise and health",
-  "subject": "Limba engleză",
-  "url": "engleza-7/exercise-and-health.html",
-  "q": [
-   {
-    "id": "e7b-m1",
-    "at": "pareri",
-    "sec": "pareri",
-    "t": "mcq",
-    "q": "„You don't have to…” înseamnă…",
-    "o": [
-     "nu e obligatoriu să…",
-     "e interzis să…",
-     "trebuie să…",
-     "poți să…"
-    ],
-    "a": 0,
-    "e": "Don't have to = nu e nevoie."
-   },
-   {
-    "id": "e7b-m2",
-    "at": "pareri",
-    "sec": "pareri",
-    "t": "mcq",
-    "q": "După „should” verbul vine…",
-    "o": [
-     "la forma de bază",
-     "cu to",
-     "cu -ing",
-     "cu -s"
-    ],
-    "a": 0,
-    "e": "Should + verb simplu."
-   },
-   {
-    "id": "e7b-m3",
-    "at": "nota",
-    "sec": "nota",
-    "t": "mcq",
-    "q": "Care propoziție dă mare importanță sănătății?",
-    "o": [
-     "You should do regular exercise.",
-     "It's OK to sit all day.",
-     "Health doesn't matter.",
-     "I never walk."
-    ],
-    "a": 0,
-    "e": "Importanță mare."
-   },
-   {
-    "id": "e7b-m4",
-    "at": "nota",
-    "sec": "nota",
-    "t": "tf",
-    "q": "„Fewer” se folosește cu substantive numărabile.",
-    "a": true,
-    "e": "Fewer sweets."
-   },
-   {
-    "id": "e7b-m5",
-    "at": "grup",
-    "sec": "grup",
-    "t": "mcq",
-    "q": "„___ sugar” (nenumărabil)",
-    "o": [
-     "less",
-     "fewer",
-     "few",
-     "many"
-    ],
-    "a": 0,
-    "e": "Less sugar."
-   },
-   {
-    "id": "e7b-m6",
-    "at": "grup",
-    "sec": "grup",
-    "t": "mcq",
-    "q": "Cum spui „am hotărât”?",
-    "o": [
-     "We decided",
-     "We decide to",
-     "We deciding",
-     "We decides"
-    ],
-    "a": 0,
-    "e": "Trecut."
-   },
-   {
-    "id": "e7b-1",
-    "at": "final",
-    "sec": "pareri",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "It's a good idea to…",
-      "e o idee bună să…"
-     ],
-     [
-      "You should…",
-      "ar trebui să…"
-     ],
-     [
-      "It's OK to…",
-      "e în regulă să…"
-     ],
-     [
-      "You don't have to…",
-      "nu e obligatoriu să…"
-     ]
-    ],
-    "e": "Structuri."
-   },
-   {
-    "id": "e7b-2",
-    "at": "final",
-    "sec": "pareri",
-    "t": "tf",
-    "q": "„Mustn't” și „don't have to” înseamnă același lucru.",
-    "a": false,
-    "e": "Mustn't = interzis."
-   },
-   {
-    "id": "e7b-3",
-    "at": "final",
-    "sec": "nota",
-    "t": "mcq",
-    "q": "„Go for a walk” înseamnă…",
-    "o": [
-     "a face o plimbare",
-     "a merge la școală",
-     "a alerga",
-     "a călători"
-    ],
-    "a": 0,
-    "e": "Go for a walk."
-   },
-   {
-    "id": "e7b-4",
-    "at": "final",
-    "sec": "nota",
-    "t": "mcq",
-    "q": "Ce notă dai: „It's OK to spend all day in front of the TV”?",
-    "o": [
-     "1–2",
-     "5",
-     "nu se poate",
-     "10"
-    ],
-    "a": 0,
-    "e": "Ignoră sănătatea."
-   },
-   {
-    "id": "e7b-5",
-    "at": "final",
-    "sec": "grup",
-    "t": "mcq",
-    "q": "Explici o părere cu…",
-    "o": [
-     "because",
-     "but",
-     "or",
-     "so as"
-    ],
-    "a": 0,
-    "e": "Because = deoarece."
-   },
-   {
-    "id": "e7b-6",
-    "at": "final",
-    "sec": "grup",
-    "t": "tf",
-    "q": "Poți spune „I think… because…” pentru a-ți justifica nota.",
-    "a": true,
-    "e": "Da."
-   },
-   {
-    "id": "e7b-7",
-    "at": "final",
-    "sec": "pareri",
-    "t": "mcq",
-    "q": "„Regular exercise” înseamnă…",
-    "o": [
-     "mișcare regulată",
-     "mișcare rară",
-     "somn",
-     "mâncare"
-    ],
-    "a": 0,
-    "e": "Regular."
-   },
-   {
-    "id": "e7b-8",
-    "at": "final",
-    "sec": "pareri",
-    "t": "mcq",
-    "q": "„A wonderful thing to do” = …",
-    "o": [
-     "un lucru minunat de făcut",
-     "de neuitat",
-     "de evitat",
-     "cel mai rău"
-    ],
-    "a": 0,
-    "e": "Wonderful = minunat."
-   }
-  ],
-  "unit": "engleza-7-u7"
- },
- "expressions-with-do": {
-  "title": "WordWise: Expressions with do",
-  "subject": "Limba engleză",
-  "url": "engleza-7/expressions-with-do.html",
-  "q": [
-   {
-    "id": "e7l-m1",
-    "at": "expresii",
-    "sec": "expresii",
-    "t": "mcq",
-    "q": "Cu „homework” folosim…",
-    "o": [
-     "do",
-     "make",
-     "play",
-     "take"
-    ],
-    "a": 0,
-    "e": "Do homework."
-   },
-   {
-    "id": "e7l-m2",
-    "at": "expresii",
-    "sec": "expresii",
-    "t": "mcq",
-    "q": "„Do well” înseamnă…",
-    "o": [
-     "a o scoate bine",
-     "a face rău",
-     "a mânca",
-     "a pleca"
-    ],
-    "a": 0,
-    "e": "Do well."
-   },
-   {
-    "id": "e7l-m3",
-    "at": "intrebari",
-    "sec": "intrebari",
-    "t": "mcq",
-    "q": "„Who ___ the cleaning?”",
-    "o": [
-     "does",
-     "do",
-     "is",
-     "make"
-    ],
-    "a": 0,
-    "e": "Who does."
-   },
-   {
-    "id": "e7l-m4",
-    "at": "intrebari",
-    "sec": "intrebari",
-    "t": "mcq",
-    "q": "„Mum has a rest on Sundays and we all do the ___.”",
-    "o": [
-     "cooking",
-     "noise",
-     "face",
-     "well"
-    ],
-    "a": 0,
-    "e": "Cooking."
-   },
-   {
-    "id": "e7l-m5",
-    "at": "do-make",
-    "sec": "do-make",
-    "t": "mcq",
-    "q": "„Make a noise” folosește…",
-    "o": [
-     "make",
-     "do",
-     "take",
-     "play"
-    ],
-    "a": 0,
-    "e": "Make a noise."
-   },
-   {
-    "id": "e7l-m6",
-    "at": "do-make",
-    "sec": "do-make",
-    "t": "mcq",
-    "q": "Care e corect?",
-    "o": [
-     "do exercise",
-     "make exercise",
-     "play exercise",
-     "take exercise"
-    ],
-    "a": 0,
-    "e": "Do exercise."
-   },
-   {
-    "id": "e7l-1",
-    "at": "final",
-    "sec": "expresii",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "do homework",
-      "a-ți face tema"
-     ],
-     [
-      "do well",
-      "a o scoate bine"
-     ],
-     [
-      "do the cleaning",
-      "a face curat"
-     ],
-     [
-      "do the cooking",
-      "a găti"
-     ]
-    ],
-    "e": "Do."
-   },
-   {
-    "id": "e7l-2",
-    "at": "final",
-    "sec": "do-make",
-    "t": "tf",
-    "q": "„Make homework” este corectă.",
-    "a": false,
-    "e": "Do homework."
-   },
-   {
-    "id": "e7l-3",
-    "at": "final",
-    "sec": "intrebari",
-    "t": "mcq",
-    "q": "„___ you doing OK with your schoolwork?”",
-    "o": [
-     "Are",
-     "Do",
-     "Does",
-     "Is"
-    ],
-    "a": 0,
-    "e": "Are you doing."
-   },
-   {
-    "id": "e7l-4",
-    "at": "final",
-    "sec": "intrebari",
-    "t": "mcq",
-    "q": "„Where do you ___ your homework?”",
-    "o": [
-     "do",
-     "make",
-     "have",
-     "play"
-    ],
-    "a": 0,
-    "e": "Do your homework."
-   },
-   {
-    "id": "e7l-5",
-    "at": "final",
-    "sec": "expresii",
-    "t": "mcq",
-    "q": "„She's doing OK” înseamnă…",
-    "o": [
-     "o duce bine",
-     "face un prăjitură",
-     "pleacă",
-     "mănâncă"
-    ],
-    "a": 0,
-    "e": "OK."
-   },
-   {
-    "id": "e7l-6",
-    "at": "final",
-    "sec": "do-make",
-    "t": "mcq",
-    "q": "„Make a face” = …",
-    "o": [
-     "a face grimase",
-     "a face curat",
-     "a face mișcare",
-     "a face tema"
-    ],
-    "a": 0,
-    "e": "Face."
-   },
-   {
-    "id": "e7l-7",
-    "at": "final",
-    "sec": "expresii",
-    "t": "tf",
-    "q": "„They do great ice cream” poate însemna că o fac (o prepară).",
-    "a": true,
-    "e": "Do = a face/prepara."
-   },
-   {
-    "id": "e7l-8",
-    "at": "final",
-    "sec": "do-make",
-    "t": "mcq",
-    "q": "„Do a lot of exercise” = …",
-    "o": [
-     "a face mult sport",
-     "a face mult zgomot",
-     "a face mult de mâncare",
-     "a face o grimasă"
-    ],
-    "a": 0,
-    "e": "Exercise."
-   }
-  ],
-  "unit": "engleza-7-u7"
- },
- "first-conditional": {
-  "title": "Grammar: First conditional",
-  "subject": "Limba engleză",
-  "url": "engleza-7/first-conditional.html",
-  "q": [
-   {
-    "id": "e7g-m1",
-    "at": "regula",
-    "sec": "regula",
-    "t": "mcq",
-    "q": "După „if” folosim…",
-    "o": [
-     "present simple",
-     "will",
-     "past simple",
-     "-ing"
-    ],
-    "a": 0,
-    "e": "If + present."
-   },
-   {
-    "id": "e7g-m2",
-    "at": "regula",
-    "sec": "regula",
-    "t": "mcq",
-    "q": "Rezultatul are…",
-    "o": [
-     "will + verb",
-     "if + verb",
-     "verb + ed",
-     "-ing"
-    ],
-    "a": 0,
-    "e": "Will + verb."
-   },
-   {
-    "id": "e7g-m3",
-    "at": "exercitii",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "„If Kate ___ me some help, I'll finish.”",
-    "o": [
-     "gives",
-     "will give",
-     "gave",
-     "giving"
-    ],
-    "a": 0,
-    "e": "Present."
-   },
-   {
-    "id": "e7g-m4",
-    "at": "exercitii",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "„You ___ meet anyone if you don't go out.” (negativ)",
-    "o": [
-     "won't",
-     "will",
-     "don't",
-     "aren't"
-    ],
-    "a": 0,
-    "e": "Won't meet."
-   },
-   {
-    "id": "e7g-m5",
-    "at": "greseli",
-    "sec": "greseli",
-    "t": "mcq",
-    "q": "Corectează: „If it will rain, we stay home.”",
-    "o": [
-     "If it rains, we will stay home.",
-     "If it rain, we stay.",
-     "If it rains, we staying.",
-     "It will rain, if we stay."
-    ],
-    "a": 0,
-    "e": "If + present."
-   },
-   {
-    "id": "e7g-m6",
-    "at": "greseli",
-    "sec": "greseli",
-    "t": "tf",
-    "q": "După „if” se folosește „will”.",
-    "a": false,
-    "e": "Prezent."
-   },
-   {
-    "id": "e7g-1",
-    "at": "final",
-    "sec": "regula",
-    "t": "match",
-    "q": "Potrivește începutul cu sfârșitul.",
-    "pairs": [
-     [
-      "If you eat all your carrots,",
-      "you'll see in the dark."
-     ],
-     [
-      "If you watch TV all the time,",
-      "you'll get square eyes."
-     ],
-     [
-      "If I have to come over there,",
-      "you won't be happy."
-     ],
-     [
-      "If it rains,",
-      "we'll stay at home."
-     ]
-    ],
-    "e": "First conditional."
-   },
-   {
-    "id": "e7g-2",
-    "at": "final",
-    "sec": "regula",
-    "t": "mcq",
-    "q": "Care e corectă?",
-    "o": [
-     "You'll hurt yourself if you fall.",
-     "You hurt yourself if you will fall.",
-     "If you fall you hurt.",
-     "If you will fall, hurt."
-    ],
-    "a": 0,
-    "e": "Inversare."
-   },
-   {
-    "id": "e7g-3",
-    "at": "final",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "„Susan ___ angry if she hears about this.”",
-    "o": [
-     "will be",
-     "is be",
-     "be",
-     "was"
-    ],
-    "a": 0,
-    "e": "Will be."
-   },
-   {
-    "id": "e7g-4",
-    "at": "final",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "„I ___ to your party if my mum says I can.”",
-    "o": [
-     "'ll come",
-     "come will",
-     "coming",
-     "came"
-    ],
-    "a": 0,
-    "e": "Will come."
-   },
-   {
-    "id": "e7g-5",
-    "at": "final",
-    "sec": "greseli",
-    "t": "mcq",
-    "q": "Ce spui despre ceva sigur?",
-    "o": [
-     "when",
-     "if",
-     "unless",
-     "but"
-    ],
-    "a": 0,
-    "e": "When = sigur."
-   },
-   {
-    "id": "e7g-6",
-    "at": "final",
-    "sec": "regula",
-    "t": "tf",
-    "q": "Partea cu „if” poate veni a doua.",
-    "a": true,
-    "e": "Cu inversare, fără virgulă."
-   },
-   {
-    "id": "e7g-7",
-    "at": "final",
-    "sec": "greseli",
-    "t": "mcq",
-    "q": "În română „Dacă va veni”, în engleză:",
-    "o": [
-     "If he comes",
-     "If he will come",
-     "If he come",
-     "If he comed"
-    ],
-    "a": 0,
-    "e": "Prezent."
-   },
-   {
-    "id": "e7g-8",
-    "at": "final",
-    "sec": "regula",
-    "t": "mcq",
-    "q": "„Won't” = …",
-    "o": [
-     "will not",
-     "would not",
-     "was not",
-     "will now"
-    ],
-    "a": 0,
-    "e": "Will not."
-   }
-  ],
-  "unit": "engleza-7-u7"
  },
  "following-dreams": {
   "title": "Values: Following your dreams",
@@ -12089,1079 +12852,6 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u4"
- },
- "future-bodies-recap": {
-  "title": "Recapitulare: Future bodies",
-  "subject": "Limba engleză",
-  "url": "engleza-7/future-bodies-recap.html",
-  "q": [
-   {
-    "id": "e7z-m1",
-    "at": "tabel",
-    "sec": "tabel",
-    "t": "mcq",
-    "q": "Predicțiile folosesc…",
-    "o": [
-     "will + verb",
-     "did + verb",
-     "is + verb",
-     "-ing"
-    ],
-    "a": 0,
-    "e": "Will."
-   },
-   {
-    "id": "e7z-m2",
-    "at": "tabel",
-    "sec": "tabel",
-    "t": "mcq",
-    "q": "Care e first conditional?",
-    "o": [
-     "If it rains, we'll stay.",
-     "If it rained, we stayed.",
-     "If it will rain, we stay.",
-     "If rain, stay."
-    ],
-    "a": 0,
-    "e": "If + present, will."
-   },
-   {
-    "id": "e7z-m3",
-    "at": "tabel",
-    "sec": "tabel",
-    "t": "mcq",
-    "q": "Cum spui „imediat ce”?",
-    "o": [
-     "as soon as",
-     "as long as",
-     "as if",
-     "so that"
-    ],
-    "a": 0,
-    "e": "As soon as."
-   },
-   {
-    "id": "e7z-m4",
-    "at": "tabel",
-    "sec": "tabel",
-    "t": "tf",
-    "q": "După „when” (viitor) folosim prezent.",
-    "a": true,
-    "e": "Da."
-   },
-   {
-    "id": "e7z-m5",
-    "at": "test",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„___ you help me, I'll never finish.”",
-    "o": [
-     "Unless",
-     "If",
-     "When",
-     "Because"
-    ],
-    "a": 0,
-    "e": "Unless."
-   },
-   {
-    "id": "e7z-m6",
-    "at": "test",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„I always sleep on my ___.”",
-    "o": [
-     "back",
-     "ankle",
-     "stomach ache",
-     "neck ache"
-    ],
-    "a": 0,
-    "e": "Back."
-   },
-   {
-    "id": "e7z-1",
-    "at": "final",
-    "sec": "tabel",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "Poor you.",
-      "săracul de tine"
-     ],
-     [
-      "That's a shame.",
-      "ce păcat"
-     ],
-     [
-      "I'm sorry to hear that.",
-      "îmi pare rău să aud"
-     ],
-     [
-      "Whatever.",
-      "nu-mi pasă"
-     ]
-    ],
-    "e": "Expresii."
-   },
-   {
-    "id": "e7z-2",
-    "at": "final",
-    "sec": "tabel",
-    "t": "mcq",
-    "q": "„Do” se folosește cu…",
-    "o": [
-     "homework",
-     "a noise",
-     "a face",
-     "a cake"
-    ],
-    "a": 0,
-    "e": "Do homework."
-   },
-   {
-    "id": "e7z-3",
-    "at": "final",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„It might ___ rain tonight.”",
-    "o": [
-     "not",
-     "don't",
-     "won't to",
-     "willn't"
-    ],
-    "a": 0,
-    "e": "Might not."
-   },
-   {
-    "id": "e7z-4",
-    "at": "final",
-    "sec": "test",
-    "t": "mcq",
-    "q": "Găsește greșeala: „We might to go out tonight.”",
-    "o": [
-     "to",
-     "go",
-     "out",
-     "tonight"
-    ],
-    "a": 0,
-    "e": "Might + verb simplu."
-   },
-   {
-    "id": "e7z-5",
-    "at": "final",
-    "sec": "tabel",
-    "t": "mcq",
-    "q": "Ce nu notezi într-un mesaj telefonic?",
-    "o": [
-     "numărul tău",
-     "cine sună",
-     "pentru cine",
-     "ce vrea"
-    ],
-    "a": 0,
-    "e": "Numărul tău."
-   },
-   {
-    "id": "e7z-6",
-    "at": "final",
-    "sec": "tabel",
-    "t": "tf",
-    "q": "Past continuous descrie fundalul într-o poveste.",
-    "a": true,
-    "e": "Da."
-   },
-   {
-    "id": "e7z-7",
-    "at": "final",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„As soon as I ___ home, I'll phone you.”",
-    "o": [
-     "get",
-     "will get",
-     "got",
-     "getting"
-    ],
-    "a": 0,
-    "e": "Prezent."
-   },
-   {
-    "id": "e7z-8",
-    "at": "final",
-    "sec": "test",
-    "t": "mcq",
-    "q": "Cum arăți compasiune?",
-    "o": [
-     "I'm sorry to hear that.",
-     "I can't wait.",
-     "Wait and see.",
-     "Whatever."
-    ],
-    "a": 0,
-    "e": "Compasiune."
-   }
-  ],
-  "unit": "engleza-7-u7"
- },
- "future-bodies": {
-  "title": "Reading: Changing bodies",
-  "subject": "Limba engleză",
-  "url": "engleza-7/future-bodies.html",
-  "q": [
-   {
-    "id": "e7a-m1",
-    "at": "corp",
-    "sec": "corp",
-    "t": "mcq",
-    "q": "„Thumb” înseamnă…",
-    "o": [
-     "degetul mare",
-     "genunchi",
-     "gleznă",
-     "umăr"
-    ],
-    "a": 0,
-    "e": "Thumb = degetul mare."
-   },
-   {
-    "id": "e7a-m2",
-    "at": "corp",
-    "sec": "corp",
-    "t": "mcq",
-    "q": "Pluralul lui „foot”:",
-    "o": [
-     "feet",
-     "foots",
-     "feets",
-     "footes"
-    ],
-    "a": 0,
-    "e": "Plural neregulat."
-   },
-   {
-    "id": "e7a-m3",
-    "at": "articol",
-    "sec": "articol",
-    "t": "mcq",
-    "q": "De ce vom fi mai înalți?",
-    "o": [
-     "hrană mai bună",
-     "mai puțin somn",
-     "mai mult sport",
-     "vreme mai caldă"
-    ],
-    "a": 0,
-    "e": "Better food."
-   },
-   {
-    "id": "e7a-m4",
-    "at": "articol",
-    "sec": "articol",
-    "t": "tf",
-    "q": "Textul spune că mușchii vor deveni mai puternici.",
-    "a": false,
-    "e": "Mai slabi: nu facem muncă fizică."
-   },
-   {
-    "id": "e7a-m5",
-    "at": "test",
-    "sec": "test",
-    "t": "mcq",
-    "q": "Predicțiile din articol sunt…",
-    "o": [
-     "nesigure",
-     "sigure 100%",
-     "false",
-     "dovedite"
-    ],
-    "a": 0,
-    "e": "No one can be 100% sure."
-   },
-   {
-    "id": "e7a-m6",
-    "at": "test",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„Perhaps” înseamnă…",
-    "o": [
-     "poate",
-     "mereu",
-     "niciodată",
-     "imediat"
-    ],
-    "a": 0,
-    "e": "Perhaps = poate."
-   },
-   {
-    "id": "e7a-1",
-    "at": "final",
-    "sec": "corp",
-    "t": "match",
-    "q": "Potrivește cuvântul cu sensul.",
-    "pairs": [
-     [
-      "arm",
-      "braț"
-     ],
-     [
-      "toe",
-      "deget de la picior"
-     ],
-     [
-      "thumb",
-      "degetul mare"
-     ],
-     [
-      "muscle",
-      "mușchi"
-     ]
-    ],
-    "e": "Corpul."
-   },
-   {
-    "id": "e7a-2",
-    "at": "final",
-    "sec": "corp",
-    "t": "mcq",
-    "q": "„Hair” ca substantiv la singular înseamnă…",
-    "o": [
-     "păr",
-     "mână",
-     "umăr",
-     "gât"
-    ],
-    "a": 0,
-    "e": "Hair."
-   },
-   {
-    "id": "e7a-3",
-    "at": "final",
-    "sec": "articol",
-    "t": "mcq",
-    "q": "De ce probabil vom avea patru degete la picior?",
-    "o": [
-     "degetul mic nu mai e necesar",
-     "ne tăiem degetele",
-     "e la modă",
-     "piciorul crește"
-    ],
-    "a": 0,
-    "e": "Little toe is not needed."
-   },
-   {
-    "id": "e7a-4",
-    "at": "final",
-    "sec": "articol",
-    "t": "mcq",
-    "q": "De ce nu vom avea păr?",
-    "o": [
-     "nu ne mai ține de cald",
-     "se vopsește",
-     "ne ia timp",
-     "ne sufocă"
-    ],
-    "a": 0,
-    "e": "Don't need it to keep warm."
-   },
-   {
-    "id": "e7a-5",
-    "at": "final",
-    "sec": "articol",
-    "t": "tf",
-    "q": "„Our fingers will get longer” e o predicție.",
-    "a": true,
-    "e": "Will + verb."
-   },
-   {
-    "id": "e7a-6",
-    "at": "final",
-    "sec": "articol",
-    "t": "mcq",
-    "q": "„We use our feet less and our hands more” despre…",
-    "o": [
-     "tehnologie (computere)",
-     "sport",
-     "somn",
-     "mâncare"
-    ],
-    "a": 0,
-    "e": "Computers and tablets."
-   },
-   {
-    "id": "e7a-7",
-    "at": "final",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„Taller” este comparativul lui…",
-    "o": [
-     "tall",
-     "tell",
-     "toll",
-     "tale"
-    ],
-    "a": 0,
-    "e": "Tall → taller."
-   },
-   {
-    "id": "e7a-8",
-    "at": "final",
-    "sec": "test",
-    "t": "tf",
-    "q": "Media înălțimii a crescut în multe țări în ultimul secol.",
-    "a": true,
-    "e": "Hrană și sănătate mai bune."
-   }
-  ],
-  "unit": "engleza-7-u7"
- },
- "getting-help": {
-  "title": "Self-esteem: Getting help",
-  "subject": "Limba engleză",
-  "url": "engleza-7/getting-help.html",
-  "q": [
-   {
-    "id": "e7e-m1",
-    "at": "intrebari",
-    "sec": "intrebari",
-    "t": "mcq",
-    "q": "„Does it hurt?” înseamnă…",
-    "o": [
-     "Te doare?",
-     "Cine e?",
-     "Ești bine?",
-     "Unde ești?"
-    ],
-    "a": 0,
-    "e": "Hurt = a durea."
-   },
-   {
-    "id": "e7e-m2",
-    "at": "intrebari",
-    "sec": "intrebari",
-    "t": "mcq",
-    "q": "„What's the matter?”",
-    "o": [
-     "Ce s-a întâmplat?",
-     "Ce oră e?",
-     "Cine ești?",
-     "Unde mergi?"
-    ],
-    "a": 0,
-    "e": "Ce s-a întâmplat."
-   },
-   {
-    "id": "e7e-m3",
-    "at": "dialoguri",
-    "sec": "dialoguri",
-    "t": "mcq",
-    "q": "Cine a căzut de pe skateboard?",
-    "o": [
-     "Lena",
-     "Dan",
-     "Ben",
-     "Mum"
-    ],
-    "a": 0,
-    "e": "Lena."
-   },
-   {
-    "id": "e7e-m4",
-    "at": "dialoguri",
-    "sec": "dialoguri",
-    "t": "mcq",
-    "q": "Ce are Ben?",
-    "o": [
-     "backache",
-     "headache",
-     "toothache",
-     "earache"
-    ],
-    "a": 0,
-    "e": "Backache."
-   },
-   {
-    "id": "e7e-m5",
-    "at": "ajutor",
-    "sec": "ajutor",
-    "t": "mcq",
-    "q": "Care atitudine e bună?",
-    "o": [
-     "It's OK to get help.",
-     "I never tell anyone.",
-     "Doctors are bad.",
-     "I don't want help."
-    ],
-    "a": 0,
-    "e": "Să ceri ajutor e bine."
-   },
-   {
-    "id": "e7e-m6",
-    "at": "ajutor",
-    "sec": "ajutor",
-    "t": "tf",
-    "q": "Dacă ai mereu aceeași problemă, e important să mergi la doctor.",
-    "a": true,
-    "e": "Da."
-   },
-   {
-    "id": "e7e-1",
-    "at": "final",
-    "sec": "intrebari",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "What's the matter?",
-      "Ce s-a întâmplat?"
-     ],
-     [
-      "Does it hurt?",
-      "Te doare?"
-     ],
-     [
-      "It hurts a bit.",
-      "Mă doare puțin."
-     ],
-     [
-      "Are you all right?",
-      "Ești bine?"
-     ]
-    ],
-    "e": "Fraze."
-   },
-   {
-    "id": "e7e-2",
-    "at": "final",
-    "sec": "dialoguri",
-    "t": "mcq",
-    "q": "„I'll take you to the doctor.”",
-    "o": [
-     "Te duc la doctor.",
-     "Te văd la doctor.",
-     "Te sun la doctor.",
-     "Mergi singur."
-    ],
-    "a": 0,
-    "e": "Take you."
-   },
-   {
-    "id": "e7e-3",
-    "at": "final",
-    "sec": "dialoguri",
-    "t": "mcq",
-    "q": "Cine spune „Does it hurt a lot?”",
-    "o": [
-     "profesorul",
-     "Ben",
-     "mama lui Dan",
-     "doctorul"
-    ],
-    "a": 0,
-    "e": "Teacher."
-   },
-   {
-    "id": "e7e-4",
-    "at": "final",
-    "sec": "intrebari",
-    "t": "tf",
-    "q": "„It hurts a bit” = mă doare puțin.",
-    "a": true,
-    "e": "A bit."
-   },
-   {
-    "id": "e7e-5",
-    "at": "final",
-    "sec": "ajutor",
-    "t": "mcq",
-    "q": "Cui spui dacă ai un cap care te doare?",
-    "o": [
-     "unui adult",
-     "nimănui",
-     "unui străin",
-     "unui animal"
-    ],
-    "a": 0,
-    "e": "Un adult."
-   },
-   {
-    "id": "e7e-6",
-    "at": "final",
-    "sec": "intrebari",
-    "t": "mcq",
-    "q": "Care e întrebarea despre durere?",
-    "o": [
-     "Does it hurt?",
-     "Does it rain?",
-     "Does it work?",
-     "Does it open?"
-    ],
-    "a": 0,
-    "e": "Hurt."
-   },
-   {
-    "id": "e7e-7",
-    "at": "final",
-    "sec": "ajutor",
-    "t": "mcq",
-    "q": "„Backache” = …",
-    "o": [
-     "durere de spate",
-     "durere de cap",
-     "durere de dinți",
-     "durere de mână"
-    ],
-    "a": 0,
-    "e": "Back."
-   },
-   {
-    "id": "e7e-8",
-    "at": "final",
-    "sec": "ajutor",
-    "t": "tf",
-    "q": "Doar adulții cer ajutor.",
-    "a": false,
-    "e": "Toți cer ajutor."
-   }
-  ],
-  "unit": "engleza-7-u7"
- },
- "hot-topic": {
-  "title": "Reading: Hot topic, the environment",
-  "subject": "Limba engleză",
-  "url": "engleza-7/hot-topic.html",
-  "q": [
-   {
-    "id": "e8a-m1",
-    "at": "natura",
-    "sec": "natura",
-    "t": "mcq",
-    "q": "„An endangered species” înseamnă…",
-    "o": [
-     "o specie pe cale de dispariție",
-     "o specie nouă",
-     "o specie periculoasă",
-     "o specie de plante"
-    ],
-    "a": 0,
-    "e": "Endangered."
-   },
-   {
-    "id": "e8a-m2",
-    "at": "natura",
-    "sec": "natura",
-    "t": "mcq",
-    "q": "„A polluted river” este…",
-    "o": [
-     "un râu poluat",
-     "un râu mare",
-     "un râu rapid",
-     "un râu frumos"
-    ],
-    "a": 0,
-    "e": "Polluted."
-   },
-   {
-    "id": "e8a-m3",
-    "at": "articol",
-    "sec": "articol",
-    "t": "mcq",
-    "q": "Ce amenință rinocerul negru?",
-    "o": [
-     "oamenii care îl vânează pentru corn",
-     "vremea",
-     "boala",
-     "lipsa apei"
-    ],
-    "a": 0,
-    "e": "Horn."
-   },
-   {
-    "id": "e8a-m4",
-    "at": "articol",
-    "sec": "articol",
-    "t": "mcq",
-    "q": "Peștii sunt în pericol din cauza…",
-    "o": [
-     "pescuitului excesiv",
-     "poluării aerului",
-     "vânătorii",
-     "secetei"
-    ],
-    "a": 0,
-    "e": "Overfishing."
-   },
-   {
-    "id": "e8a-m5",
-    "at": "test",
-    "sec": "test",
-    "t": "mcq",
-    "q": "Câți tigri sunt aproximativ acum, după manual?",
-    "o": [
-     "3 000",
-     "100 000",
-     "30 000",
-     "300"
-    ],
-    "a": 0,
-    "e": "About 3,000."
-   },
-   {
-    "id": "e8a-m6",
-    "at": "test",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„Rising sea levels” înseamnă…",
-    "o": [
-     "nivelul mării crește",
-     "nivelul mării scade",
-     "valuri",
-     "pește"
-    ],
-    "a": 0,
-    "e": "Rising."
-   },
-   {
-    "id": "e8a-1",
-    "at": "final",
-    "sec": "natura",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "clean water",
-      "apă curată"
-     ],
-     [
-      "a dirty beach",
-      "o plajă murdară"
-     ],
-     [
-      "an attractive landscape",
-      "un peisaj atractiv"
-     ],
-     [
-      "a beautiful beach",
-      "o plajă frumoasă"
-     ]
-    ],
-    "e": "Natura."
-   },
-   {
-    "id": "e8a-2",
-    "at": "final",
-    "sec": "articol",
-    "t": "tf",
-    "q": "Temperaturile mării scad, iar nivelul urcă.",
-    "a": false,
-    "e": "Ambele cresc."
-   },
-   {
-    "id": "e8a-3",
-    "at": "final",
-    "sec": "articol",
-    "t": "mcq",
-    "q": "„The ice caps are melting” înseamnă…",
-    "o": [
-     "calotele glaciare se topesc",
-     "gheața se formează",
-     "gheața se rupe",
-     "gheața dispare mereu"
-    ],
-    "a": 0,
-    "e": "Melt."
-   },
-   {
-    "id": "e8a-4",
-    "at": "final",
-    "sec": "articol",
-    "t": "mcq",
-    "q": "Ce poate să se întâmple cu Maldivele?",
-    "o": [
-     "să ajungă sub mare",
-     "să se usuce",
-     "să crească",
-     "să se mute"
-    ],
-    "a": 0,
-    "e": "Could end up below the sea."
-   },
-   {
-    "id": "e8a-5",
-    "at": "final",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„If things go on like this” înseamnă…",
-    "o": [
-     "dacă lucrurile continuă așa",
-     "dacă lucrurile se opresc",
-     "dacă pleci",
-     "dacă vii"
-    ],
-    "a": 0,
-    "e": "Go on."
-   },
-   {
-    "id": "e8a-6",
-    "at": "final",
-    "sec": "test",
-    "t": "tf",
-    "q": "Manualul spune că în 40 de ani nu vor mai fi pești în mări dacă se continuă așa.",
-    "a": true,
-    "e": "Won't be any fish left."
-   },
-   {
-    "id": "e8a-7",
-    "at": "final",
-    "sec": "natura",
-    "t": "mcq",
-    "q": "„Landscape” înseamnă…",
-    "o": [
-     "peisaj",
-     "plajă",
-     "râu",
-     "animal"
-    ],
-    "a": 0,
-    "e": "Landscape."
-   },
-   {
-    "id": "e8a-8",
-    "at": "final",
-    "sec": "natura",
-    "t": "mcq",
-    "q": "Cum spui „plajă murdară”?",
-    "o": [
-     "a dirty beach",
-     "a clean beach",
-     "a hot beach",
-     "a full beach"
-    ],
-    "a": 0,
-    "e": "Dirty."
-   }
-  ],
-  "unit": "engleza-7-u8"
- },
- "incredible-edible": {
-  "title": "Listening: Incredible Edible",
-  "subject": "Limba engleză",
-  "url": "engleza-7/incredible-edible.html",
-  "q": [
-   {
-    "id": "e8e-m1",
-    "at": "povestea",
-    "sec": "povestea",
-    "t": "mcq",
-    "q": "„Radish” este…",
-    "o": [
-     "ridiche",
-     "morcov",
-     "roșie",
-     "ceapă"
-    ],
-    "a": 0,
-    "e": "Radish."
-   },
-   {
-    "id": "e8e-m2",
-    "at": "povestea",
-    "sec": "povestea",
-    "t": "mcq",
-    "q": "Unde e Todmorden?",
-    "o": [
-     "în nordul Angliei",
-     "în Franța",
-     "în SUA",
-     "în Romania"
-    ],
-    "a": 0,
-    "e": "North of England."
-   },
-   {
-    "id": "e8e-m3",
-    "at": "intrebari",
-    "sec": "intrebari",
-    "t": "mcq",
-    "q": "Despre ce e proiectul?",
-    "o": [
-     "legume în spații publice",
-     "mașini",
-     "muzică",
-     "fotbal"
-    ],
-    "a": 0,
-    "e": "Vegetables."
-   },
-   {
-    "id": "e8e-m4",
-    "at": "intrebari",
-    "sec": "intrebari",
-    "t": "mcq",
-    "q": "Cine poate lua legumele?",
-    "o": [
-     "oricine",
-     "doar copiii",
-     "doar poliția",
-     "nimeni"
-    ],
-    "a": 0,
-    "e": "Everyone."
-   },
-   {
-    "id": "e8e-m5",
-    "at": "tu",
-    "sec": "tu",
-    "t": "mcq",
-    "q": "Completează: „If everybody helps, it ___ work.”",
-    "o": [
-     "will",
-     "would",
-     "is",
-     "does"
-    ],
-    "a": 0,
-    "e": "First conditional."
-   },
-   {
-    "id": "e8e-m6",
-    "at": "tu",
-    "sec": "tu",
-    "t": "mcq",
-    "q": "„Council” înseamnă…",
-    "o": [
-     "primărie",
-     "școală",
-     "spital",
-     "magazin"
-    ],
-    "a": 0,
-    "e": "Council."
-   },
-   {
-    "id": "e8e-1",
-    "at": "final",
-    "sec": "povestea",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "carrot",
-      "morcov"
-     ],
-     [
-      "vegetables",
-      "legume"
-     ],
-     [
-      "community",
-      "comunitate"
-     ],
-     [
-      "neighbourhood",
-      "cartier"
-     ]
-    ],
-    "e": "Cuvinte."
-   },
-   {
-    "id": "e8e-2",
-    "at": "final",
-    "sec": "povestea",
-    "t": "tf",
-    "q": "Legumele din proiect sunt vândute scump.",
-    "a": false,
-    "e": "Gratuite."
-   },
-   {
-    "id": "e8e-3",
-    "at": "final",
-    "sec": "povestea",
-    "t": "mcq",
-    "q": "„Herbs” înseamnă…",
-    "o": [
-     "ierburi aromatice",
-     "flori",
-     "pomi",
-     "copaci"
-    ],
-    "a": 0,
-    "e": "Herbs."
-   },
-   {
-    "id": "e8e-4",
-    "at": "final",
-    "sec": "intrebari",
-    "t": "mcq",
-    "q": "Unde se plantează legumele?",
-    "o": [
-     "în locuri publice",
-     "doar acasă",
-     "doar în sere",
-     "pe lună"
-    ],
-    "a": 0,
-    "e": "Public places."
-   },
-   {
-    "id": "e8e-5",
-    "at": "final",
-    "sec": "intrebari",
-    "t": "mcq",
-    "q": "În ce an a început proiectul?",
-    "o": [
-     "2008",
-     "1900",
-     "2020",
-     "1990"
-    ],
-    "a": 0,
-    "e": "2008."
-   },
-   {
-    "id": "e8e-6",
-    "at": "final",
-    "sec": "tu",
-    "t": "tf",
-    "q": "Proiectul a fost copiat și în alte țări.",
-    "a": true,
-    "e": "Da."
-   },
-   {
-    "id": "e8e-7",
-    "at": "final",
-    "sec": "tu",
-    "t": "mcq",
-    "q": "„Would you like to see a similar experiment?” cere…",
-    "o": [
-     "părerea ta",
-     "banii tăi",
-     "ajutor",
-     "o rețetă"
-    ],
-    "a": 0,
-    "e": "Părere."
-   },
-   {
-    "id": "e8e-8",
-    "at": "final",
-    "sec": "povestea",
-    "t": "mcq",
-    "q": "„Roundabout” înseamnă…",
-    "o": [
-     "sens giratoriu",
-     "pod",
-     "stradă",
-     "semafor"
-    ],
-    "a": 0,
-    "e": "Roundabout."
-   }
-  ],
-  "unit": "engleza-7-u8"
  },
  "indefinite-pronouns": {
   "title": "Grammar: Indefinite pronouns (everyone, no one, someone…)",
@@ -13806,440 +13496,6 @@ window.BANK = {
   ],
   "unit": "engleza-7-u5"
  },
- "keeping-healthy": {
-  "title": "Culture: Keeping healthy",
-  "subject": "Limba engleză",
-  "url": "engleza-7/keeping-healthy.html",
-  "q": [
-   {
-    "id": "e7n-m1",
-    "at": "alergare",
-    "sec": "alergare",
-    "t": "mcq",
-    "q": "Cine a început Color Run?",
-    "o": [
-     "Travis Snyder",
-     "Tai Chi",
-     "Jim",
-     "Kylie"
-    ],
-    "a": 0,
-    "e": "Travis Snyder."
-   },
-   {
-    "id": "e7n-m2",
-    "at": "alergare",
-    "sec": "alergare",
-    "t": "mcq",
-    "q": "„Raise money” înseamnă…",
-    "o": [
-     "a strânge bani",
-     "a cheltui bani",
-     "a pierde bani",
-     "a fura"
-    ],
-    "a": 0,
-    "e": "Raise."
-   },
-   {
-    "id": "e7n-m3",
-    "at": "tai-chi",
-    "sec": "tai-chi",
-    "t": "mcq",
-    "q": "Tai chi ajută…",
-    "o": [
-     "la concentrare",
-     "la zgomot",
-     "la alergare",
-     "la scufundare"
-    ],
-    "a": 0,
-    "e": "Concentrate."
-   },
-   {
-    "id": "e7n-m4",
-    "at": "tai-chi",
-    "sec": "tai-chi",
-    "t": "mcq",
-    "q": "Cine trebuie să încerce înotul pe gheață?",
-    "o": [
-     "doar cei fit și sănătoși",
-     "toți",
-     "nimeni",
-     "doar copiii"
-    ],
-    "a": 0,
-    "e": "Fit and healthy."
-   },
-   {
-    "id": "e7n-m5",
-    "at": "test",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„Charity” înseamnă…",
-    "o": [
-     "organizație de caritate",
-     "alergare",
-     "costum",
-     "premiu"
-    ],
-    "a": 0,
-    "e": "Charity."
-   },
-   {
-    "id": "e7n-m6",
-    "at": "test",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„Nearby” înseamnă…",
-    "o": [
-     "aproape",
-     "departe",
-     "sus",
-     "jos"
-    ],
-    "a": 0,
-    "e": "Nearby."
-   },
-   {
-    "id": "e7n-1",
-    "at": "final",
-    "sec": "alergare",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "charity",
-      "organizație de caritate"
-     ],
-     [
-      "strengthen",
-      "a face mai puternic"
-     ],
-     [
-      "concentrate",
-      "a-ți da toată atenția"
-     ],
-     [
-      "popular",
-      "iubit de mulți"
-     ]
-    ],
-    "e": "Cuvinte."
-   },
-   {
-    "id": "e7n-2",
-    "at": "final",
-    "sec": "alergare",
-    "t": "tf",
-    "q": "La Color Run începi în culori.",
-    "a": false,
-    "e": "În alb."
-   },
-   {
-    "id": "e7n-3",
-    "at": "final",
-    "sec": "tai-chi",
-    "t": "mcq",
-    "q": "Unde e tai chi în parcuri?",
-    "o": [
-     "în China",
-     "în Finlanda",
-     "în Rusia",
-     "în SUA"
-    ],
-    "a": 0,
-    "e": "China."
-   },
-   {
-    "id": "e7n-4",
-    "at": "final",
-    "sec": "tai-chi",
-    "t": "mcq",
-    "q": "Unde e popular ice swimming?",
-    "o": [
-     "Rusia și Finlanda",
-     "China",
-     "SUA",
-     "Franța"
-    ],
-    "a": 0,
-    "e": "Russia, Finland."
-   },
-   {
-    "id": "e7n-5",
-    "at": "final",
-    "sec": "test",
-    "t": "mcq",
-    "q": "Ce spun înotătorii pe gheață?",
-    "o": [
-     "îmbunătățește circulația sângelui",
-     "te face mai înalt",
-     "te face mai rapid",
-     "te vindecă de orice"
-    ],
-    "a": 0,
-    "e": "Blood circulation."
-   },
-   {
-    "id": "e7n-6",
-    "at": "final",
-    "sec": "test",
-    "t": "tf",
-    "q": "Ice swimming e recomandat tuturor.",
-    "a": false,
-    "e": "Doar celor fit."
-   },
-   {
-    "id": "e7n-7",
-    "at": "final",
-    "sec": "alergare",
-    "t": "mcq",
-    "q": "Câți participanți au fost la prima Color Run (după manual)?",
-    "o": [
-     "aproximativ 6 000",
-     "60",
-     "600 000",
-     "6 milioane"
-    ],
-    "a": 0,
-    "e": "6,000."
-   },
-   {
-    "id": "e7n-8",
-    "at": "final",
-    "sec": "alergare",
-    "t": "mcq",
-    "q": "Color Run = …",
-    "o": [
-     "alergare vesel colorată",
-     "înot",
-     "tai chi",
-     "maraton obișnuit"
-    ],
-    "a": 0,
-    "e": "Color Run."
-   }
-  ],
-  "unit": "engleza-7-u7"
- },
- "making-a-difference": {
-  "title": "Recapitulare: Making a difference",
-  "subject": "Limba engleză",
-  "url": "engleza-7/making-a-difference.html",
-  "q": [
-   {
-    "id": "e8z-m1",
-    "at": "tabel",
-    "sec": "tabel",
-    "t": "mcq",
-    "q": "Pentru ceva posibil folosim…",
-    "o": [
-     "might",
-     "will",
-     "don't",
-     "did"
-    ],
-    "a": 0,
-    "e": "Might."
-   },
-   {
-    "id": "e8z-m2",
-    "at": "tabel",
-    "sec": "tabel",
-    "t": "mcq",
-    "q": "„Unless” înseamnă…",
-    "o": [
-     "if … not",
-     "if",
-     "when",
-     "and"
-    ],
-    "a": 0,
-    "e": "Unless."
-   },
-   {
-    "id": "e8z-m3",
-    "at": "tabel",
-    "sec": "tabel",
-    "t": "mcq",
-    "q": "Cuvântul pentru „dispărut”:",
-    "o": [
-     "extinct",
-     "melt",
-     "flood",
-     "waste"
-    ],
-    "a": 0,
-    "e": "Extinct."
-   },
-   {
-    "id": "e8z-m4",
-    "at": "tabel",
-    "sec": "tabel",
-    "t": "tf",
-    "q": "„Recycle” înseamnă a prelucra deșeuri pentru materiale noi.",
-    "a": true,
-    "e": "Da."
-   },
-   {
-    "id": "e8z-m5",
-    "at": "test",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„___ you switch off the TV, it will use electricity.”",
-    "o": [
-     "Unless",
-     "If not",
-     "When",
-     "Because"
-    ],
-    "a": 0,
-    "e": "Unless."
-   },
-   {
-    "id": "e8z-m6",
-    "at": "test",
-    "sec": "test",
-    "t": "mcq",
-    "q": "Definiția: „to fill up an empty battery again”",
-    "o": [
-     "charge",
-     "waste",
-     "save",
-     "melt"
-    ],
-    "a": 0,
-    "e": "Charge."
-   },
-   {
-    "id": "e8z-1",
-    "at": "final",
-    "sec": "tabel",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "flood",
-      "inundație"
-     ],
-     [
-      "melt",
-      "a se topi"
-     ],
-     [
-      "pollution",
-      "poluare"
-     ],
-     [
-      "waste",
-      "deșeuri"
-     ]
-    ],
-    "e": "Mediu."
-   },
-   {
-    "id": "e8z-2",
-    "at": "final",
-    "sec": "tabel",
-    "t": "mcq",
-    "q": "Care arată entuziasm?",
-    "o": [
-     "How exciting!",
-     "Whatever.",
-     "No.",
-     "I don't know."
-    ],
-    "a": 0,
-    "e": "Excitement."
-   },
-   {
-    "id": "e8z-3",
-    "at": "final",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„I'm not sure. I ___ not go to school tomorrow.”",
-    "o": [
-     "might",
-     "will",
-     "won't",
-     "don't"
-    ],
-    "a": 0,
-    "e": "Might."
-   },
-   {
-    "id": "e8z-4",
-    "at": "final",
-    "sec": "test",
-    "t": "mcq",
-    "q": "Găsește greșeala: „She will help him unless he asks nicely.”",
-    "o": [
-     "will → won't",
-     "unless → if",
-     "he → she",
-     "help → helps"
-    ],
-    "a": 0,
-    "e": "Won't."
-   },
-   {
-    "id": "e8z-5",
-    "at": "final",
-    "sec": "tabel",
-    "t": "mcq",
-    "q": "Care e cel mai mare pericol pentru Amazon?",
-    "o": [
-     "deforestarea",
-     "cutremurele",
-     "vulcanii",
-     "gheața"
-    ],
-    "a": 0,
-    "e": "Deforestation."
-   },
-   {
-    "id": "e8z-6",
-    "at": "final",
-    "sec": "tabel",
-    "t": "tf",
-    "q": "Incredible Edible înseamnă legume pe teren public, pentru oricine.",
-    "a": true,
-    "e": "Da."
-   },
-   {
-    "id": "e8z-7",
-    "at": "final",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„Standby” înseamnă…",
-    "o": [
-     "în așteptare",
-     "oprit complet",
-     "stricat",
-     "nou"
-    ],
-    "a": 0,
-    "e": "Standby."
-   },
-   {
-    "id": "e8z-8",
-    "at": "final",
-    "sec": "test",
-    "t": "mcq",
-    "q": "Care e sugestie?",
-    "o": [
-     "We should recycle.",
-     "We recycled.",
-     "It was big.",
-     "He is here."
-    ],
-    "a": 0,
-    "e": "Should."
-   }
-  ],
-  "unit": "engleza-7-u8"
- },
  "making-music": {
   "title": "Vocabulary: Making music",
   "subject": "Limba engleză",
@@ -14456,223 +13712,6 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u6"
- },
- "may-might-could": {
-  "title": "Grammar: may, might, could",
-  "subject": "Limba engleză",
-  "url": "engleza-7/may-might-could.html",
-  "q": [
-   {
-    "id": "e8c-m1",
-    "at": "regula",
-    "sec": "regula",
-    "t": "mcq",
-    "q": "Pentru ceva SIGUR folosim…",
-    "o": [
-     "will",
-     "might",
-     "may",
-     "could"
-    ],
-    "a": 0,
-    "e": "Will."
-   },
-   {
-    "id": "e8c-m2",
-    "at": "regula",
-    "sec": "regula",
-    "t": "mcq",
-    "q": "Pentru ceva posibil folosim…",
-    "o": [
-     "might",
-     "will",
-     "won't",
-     "don't"
-    ],
-    "a": 0,
-    "e": "Might."
-   },
-   {
-    "id": "e8c-m3",
-    "at": "exercitii",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "„Don't worry, I ___ pick you up at seven.” (sigur)",
-    "o": [
-     "will",
-     "might",
-     "may not",
-     "could"
-    ],
-    "a": 0,
-    "e": "Will."
-   },
-   {
-    "id": "e8c-m4",
-    "at": "exercitii",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "„She's not feeling well. She ___ have to stay at home.”",
-    "o": [
-     "might",
-     "will",
-     "won't",
-     "doesn't"
-    ],
-    "a": 0,
-    "e": "Posibil."
-   },
-   {
-    "id": "e8c-m5",
-    "at": "test",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„We definitely ___ be here.” (nu vom fi)",
-    "o": [
-     "won't",
-     "might",
-     "may",
-     "could"
-    ],
-    "a": 0,
-    "e": "Won't."
-   },
-   {
-    "id": "e8c-m6",
-    "at": "test",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„Be careful, you ___ fall!”",
-    "o": [
-     "could",
-     "won't",
-     "don't",
-     "are"
-    ],
-    "a": 0,
-    "e": "Risc."
-   },
-   {
-    "id": "e8c-1",
-    "at": "final",
-    "sec": "regula",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "will",
-      "sigur"
-     ],
-     [
-      "might",
-      "posibil"
-     ],
-     [
-      "won't",
-      "sigur că nu"
-     ],
-     [
-      "may not",
-      "poate nu"
-     ]
-    ],
-    "e": "Grade."
-   },
-   {
-    "id": "e8c-2",
-    "at": "final",
-    "sec": "regula",
-    "t": "tf",
-    "q": "După „might” verbul primește „to”.",
-    "a": false,
-    "e": "Fără to."
-   },
-   {
-    "id": "e8c-3",
-    "at": "final",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "„I wonder if people ___ live on other planets.”",
-    "o": [
-     "will",
-     "mights",
-     "are",
-     "do"
-    ],
-    "a": 0,
-    "e": "Will live."
-   },
-   {
-    "id": "e8c-4",
-    "at": "final",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "„I'm sure he ___ like any of the people.” (negativ sigur)",
-    "o": [
-     "won't",
-     "might not",
-     "may",
-     "could"
-    ],
-    "a": 0,
-    "e": "Won't."
-   },
-   {
-    "id": "e8c-5",
-    "at": "final",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„It may ___ cold later so take a jumper.”",
-    "o": [
-     "be",
-     "is",
-     "being",
-     "to be"
-    ],
-    "a": 0,
-    "e": "May be."
-   },
-   {
-    "id": "e8c-6",
-    "at": "final",
-    "sec": "test",
-    "t": "tf",
-    "q": "„Might” și „may” pot avea sensul „poate”.",
-    "a": true,
-    "e": "Da."
-   },
-   {
-    "id": "e8c-7",
-    "at": "final",
-    "sec": "regula",
-    "t": "mcq",
-    "q": "Negativul lui „might”:",
-    "o": [
-     "might not",
-     "mightn't to",
-     "not might",
-     "don't might"
-    ],
-    "a": 0,
-    "e": "Might not."
-   },
-   {
-    "id": "e8c-8",
-    "at": "final",
-    "sec": "regula",
-    "t": "mcq",
-    "q": "„Some animals may be gone forever.” înseamnă…",
-    "o": [
-     "unele animale pot dispărea",
-     "toate vor dispărea",
-     "niciunul nu dispare",
-     "au dispărut"
-    ],
-    "a": 0,
-    "e": "May."
-   }
-  ],
-  "unit": "engleza-7-u8"
  },
  "messages": {
   "title": "Reading: Messages, notes, posts and emails",
@@ -16126,223 +15165,6 @@ window.BANK = {
   ],
   "unit": "engleza-7-u5"
  },
- "parts-of-the-body": {
-  "title": "Vocabulary: Parts of the body",
-  "subject": "Limba engleză",
-  "url": "engleza-7/parts-of-the-body.html",
-  "q": [
-   {
-    "id": "e7d-m1",
-    "at": "cuvinte",
-    "sec": "cuvinte",
-    "t": "mcq",
-    "q": "„Elbow” înseamnă…",
-    "o": [
-     "cot",
-     "umăr",
-     "genunchi",
-     "gleznă"
-    ],
-    "a": 0,
-    "e": "Elbow."
-   },
-   {
-    "id": "e7d-m2",
-    "at": "cuvinte",
-    "sec": "cuvinte",
-    "t": "mcq",
-    "q": "„Throat” înseamnă…",
-    "o": [
-     "gât (interior)",
-     "spate",
-     "stomac",
-     "genunchi"
-    ],
-    "a": 0,
-    "e": "Throat."
-   },
-   {
-    "id": "e7d-m3",
-    "at": "ache",
-    "sec": "ache",
-    "t": "mcq",
-    "q": "„Toothache” înseamnă…",
-    "o": [
-     "durere de dinți",
-     "durere de cap",
-     "durere de ureche",
-     "durere de spate"
-    ],
-    "a": 0,
-    "e": "Tooth = dinte."
-   },
-   {
-    "id": "e7d-m4",
-    "at": "ache",
-    "sec": "ache",
-    "t": "mcq",
-    "q": "Cum spui „mă doare umărul”?",
-    "o": [
-     "My shoulder hurts.",
-     "My shoulder ache.",
-     "I hurt shoulder.",
-     "Shoulder hurts me."
-    ],
-    "a": 0,
-    "e": "My … hurts."
-   },
-   {
-    "id": "e7d-m5",
-    "at": "test",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„He sprained his ___.”",
-    "o": [
-     "ankle",
-     "stomach ache",
-     "toothache",
-     "hair"
-    ],
-    "a": 0,
-    "e": "Sprained his ankle."
-   },
-   {
-    "id": "e7d-m6",
-    "at": "test",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„I've got a ___. I think it was something I ate.”",
-    "o": [
-     "stomach ache",
-     "shoulder",
-     "knee",
-     "elbow"
-    ],
-    "a": 0,
-    "e": "Stomach ache."
-   },
-   {
-    "id": "e7d-1",
-    "at": "final",
-    "sec": "cuvinte",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "ankle",
-      "gleznă"
-     ],
-     [
-      "neck",
-      "gât (exterior)"
-     ],
-     [
-      "shoulder",
-      "umăr"
-     ],
-     [
-      "knees",
-      "genunchi"
-     ]
-    ],
-    "e": "Corp."
-   },
-   {
-    "id": "e7d-2",
-    "at": "final",
-    "sec": "cuvinte",
-    "t": "mcq",
-    "q": "„Back” înseamnă…",
-    "o": [
-     "spate",
-     "piept",
-     "picior",
-     "deget"
-    ],
-    "a": 0,
-    "e": "Back."
-   },
-   {
-    "id": "e7d-3",
-    "at": "final",
-    "sec": "ache",
-    "t": "mcq",
-    "q": "Cuvântul pentru durere de cap:",
-    "o": [
-     "headache",
-     "toothache",
-     "earache",
-     "backache"
-    ],
-    "a": 0,
-    "e": "Headache."
-   },
-   {
-    "id": "e7d-4",
-    "at": "final",
-    "sec": "ache",
-    "t": "tf",
-    "q": "„Does it hurt?” înseamnă „Te doare?”.",
-    "a": true,
-    "e": "Hurt = a durea."
-   },
-   {
-    "id": "e7d-5",
-    "at": "final",
-    "sec": "ache",
-    "t": "mcq",
-    "q": "„Earache” este durere de…",
-    "o": [
-     "ureche",
-     "ochi",
-     "mână",
-     "picior"
-    ],
-    "a": 0,
-    "e": "Ear."
-   },
-   {
-    "id": "e7d-6",
-    "at": "final",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„Sprain” înseamnă…",
-    "o": [
-     "a scrânti",
-     "a tăia",
-     "a fura",
-     "a lovi"
-    ],
-    "a": 0,
-    "e": "Sprain."
-   },
-   {
-    "id": "e7d-7",
-    "at": "final",
-    "sec": "test",
-    "t": "tf",
-    "q": "„Neck” și „throat” sunt același lucru.",
-    "a": false,
-    "e": "Neck = exterior; throat = interior."
-   },
-   {
-    "id": "e7d-8",
-    "at": "final",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„I always sleep on my ___.”",
-    "o": [
-     "back",
-     "knee",
-     "elbow",
-     "throat"
-    ],
-    "a": 0,
-    "e": "Sleep on my back."
-   }
-  ],
-  "unit": "engleza-7-u7"
- },
  "perfect-continuous": {
   "title": "Grammar: Present perfect continuous",
   "subject": "Limba engleză",
@@ -16754,440 +15576,6 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u6"
- },
- "phone-message": {
-  "title": "Writing: A phone message",
-  "subject": "Limba engleză",
-  "url": "engleza-7/phone-message.html",
-  "q": [
-   {
-    "id": "e7j-m1",
-    "at": "ce",
-    "sec": "ce",
-    "t": "mcq",
-    "q": "Ce NU notezi?",
-    "o": [
-     "numărul celui care ia mesajul",
-     "cine sună",
-     "pentru cine e mesajul",
-     "numărul de apel"
-    ],
-    "a": 0,
-    "e": "Numărul tău."
-   },
-   {
-    "id": "e7j-m2",
-    "at": "ce",
-    "sec": "ce",
-    "t": "mcq",
-    "q": "„Number to call” înseamnă…",
-    "o": [
-     "numărul la care să fie sunat",
-     "numărul tău",
-     "numărul casei",
-     "un cod"
-    ],
-    "a": 0,
-    "e": "Callback."
-   },
-   {
-    "id": "e7j-m3",
-    "at": "dialog",
-    "sec": "dialog",
-    "t": "mcq",
-    "q": "Cine a sunat?",
-    "o": [
-     "Zoe",
-     "Ben",
-     "Dad",
-     "Mum"
-    ],
-    "a": 0,
-    "e": "Zoe."
-   },
-   {
-    "id": "e7j-m4",
-    "at": "dialog",
-    "sec": "dialog",
-    "t": "mcq",
-    "q": "Ce are nevoie Zoe?",
-    "o": [
-     "cartea de matematică",
-     "un bilet",
-     "o pizza",
-     "un telefon"
-    ],
-    "a": 0,
-    "e": "Maths book."
-   },
-   {
-    "id": "e7j-m5",
-    "at": "expresii",
-    "sec": "expresii",
-    "t": "mcq",
-    "q": "„Hold on, please” înseamnă…",
-    "o": [
-     "Așteptați, vă rog.",
-     "Mergeți, vă rog.",
-     "Plecați.",
-     "Sunați."
-    ],
-    "a": 0,
-    "e": "Hold on."
-   },
-   {
-    "id": "e7j-m6",
-    "at": "expresii",
-    "sec": "expresii",
-    "t": "mcq",
-    "q": "Care e corectă?",
-    "o": [
-     "Can I take a message?",
-     "Can I make a message?",
-     "Can I do a message?",
-     "Can I give a message?"
-    ],
-    "a": 0,
-    "e": "Take a message."
-   },
-   {
-    "id": "e7j-1",
-    "at": "final",
-    "sec": "ce",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "From",
-      "de la cine"
-     ],
-     [
-      "For",
-      "pentru cine"
-     ],
-     [
-      "Message",
-      "ce vrea"
-     ],
-     [
-      "Number to call",
-      "numărul de sunat"
-     ]
-    ],
-    "e": "Formularul."
-   },
-   {
-    "id": "e7j-2",
-    "at": "final",
-    "sec": "ce",
-    "t": "mcq",
-    "q": "„Message from” completează…",
-    "o": [
-     "numele celui care sună",
-     "numele tău",
-     "data",
-     "locul"
-    ],
-    "a": 0,
-    "e": "Caller."
-   },
-   {
-    "id": "e7j-3",
-    "at": "final",
-    "sec": "dialog",
-    "t": "tf",
-    "q": "În dialog, Ben a răspuns la telefon.",
-    "a": false,
-    "e": "Nu era acasă; tatăl a răspuns."
-   },
-   {
-    "id": "e7j-4",
-    "at": "final",
-    "sec": "expresii",
-    "t": "mcq",
-    "q": "„Can you spell your name?”",
-    "o": [
-     "Poți să-ți silabisești numele?",
-     "Cum te cheamă?",
-     "Unde stai?",
-     "Câți ani ai?"
-    ],
-    "a": 0,
-    "e": "Spell."
-   },
-   {
-    "id": "e7j-5",
-    "at": "final",
-    "sec": "expresii",
-    "t": "mcq",
-    "q": "Numărul unic european de urgență:",
-    "o": [
-     "112",
-     "911",
-     "999",
-     "100"
-    ],
-    "a": 0,
-    "e": "112."
-   },
-   {
-    "id": "e7j-6",
-    "at": "final",
-    "sec": "expresii",
-    "t": "tf",
-    "q": "Cifrele unui număr se citesc una câte una.",
-    "a": true,
-    "e": "Da."
-   },
-   {
-    "id": "e7j-7",
-    "at": "final",
-    "sec": "ce",
-    "t": "mcq",
-    "q": "„Please:” din mesaj indică…",
-    "o": [
-     "ce se cere",
-     "cine sună",
-     "data",
-     "numele"
-    ],
-    "a": 0,
-    "e": "Request."
-   },
-   {
-    "id": "e7j-8",
-    "at": "final",
-    "sec": "dialog",
-    "t": "mcq",
-    "q": "„I'll tell him.” înseamnă…",
-    "o": [
-     "Îi voi spune.",
-     "El mi-a spus.",
-     "Nu-i spun.",
-     "Spune-i tu."
-    ],
-    "a": 0,
-    "e": "Will tell."
-   }
-  ],
-  "unit": "engleza-7-u7"
- },
- "photostory-phrases": {
-  "title": "Photostory and Phrases for fluency",
-  "subject": "Limba engleză",
-  "url": "engleza-7/photostory-phrases.html",
-  "q": [
-   {
-    "id": "e7k-m1",
-    "at": "poveste",
-    "sec": "poveste",
-    "t": "mcq",
-    "q": "De ce e stresat tatăl Norei?",
-    "o": [
-     "are o ședință importantă",
-     "a pierdut cheile",
-     "e bolnav",
-     "a uitat tema"
-    ],
-    "a": 0,
-    "e": "Business meeting."
-   },
-   {
-    "id": "e7k-m2",
-    "at": "poveste",
-    "sec": "poveste",
-    "t": "mcq",
-    "q": "Cine sună în parc?",
-    "o": [
-     "tatăl Norei",
-     "Dan",
-     "Eli",
-     "profesorul"
-    ],
-    "a": 0,
-    "e": "Her dad."
-   },
-   {
-    "id": "e7k-m3",
-    "at": "expresii",
-    "sec": "expresii",
-    "t": "mcq",
-    "q": "„I can't wait” înseamnă…",
-    "o": [
-     "abia aștept",
-     "nu pot aștepta",
-     "nu vreau",
-     "pot aștepta"
-    ],
-    "a": 0,
-    "e": "Abia aștept."
-   },
-   {
-    "id": "e7k-m4",
-    "at": "expresii",
-    "sec": "expresii",
-    "t": "mcq",
-    "q": "„Whatever” = …",
-    "o": [
-     "nu-mi pasă",
-     "mulțumesc",
-     "bună",
-     "bine"
-    ],
-    "a": 0,
-    "e": "Nu-mi pasă."
-   },
-   {
-    "id": "e7k-m5",
-    "at": "dialog",
-    "sec": "dialog",
-    "t": "mcq",
-    "q": "Cum răspunzi când nu vrei să spui o surpriză?",
-    "o": [
-     "Wait and see.",
-     "Tell me.",
-     "I suppose so.",
-     "Whatever."
-    ],
-    "a": 0,
-    "e": "Wait and see."
-   },
-   {
-    "id": "e7k-m6",
-    "at": "dialog",
-    "sec": "dialog",
-    "t": "mcq",
-    "q": "„Tell you what…” introduce…",
-    "o": [
-     "o propunere",
-     "o întrebare",
-     "un salut",
-     "o supărare"
-    ],
-    "a": 0,
-    "e": "Propunere."
-   },
-   {
-    "id": "e7k-1",
-    "at": "final",
-    "sec": "expresii",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "I suppose so.",
-      "cred că da"
-     ],
-     [
-      "I mean…",
-      "vreau să spun"
-     ],
-     [
-      "Wait and see.",
-      "vei afla"
-     ],
-     [
-      "I can't wait.",
-      "abia aștept"
-     ]
-    ],
-    "e": "Expresii."
-   },
-   {
-    "id": "e7k-2",
-    "at": "final",
-    "sec": "expresii",
-    "t": "tf",
-    "q": "„I suppose so” e un acord nesigur.",
-    "a": true,
-    "e": "Da."
-   },
-   {
-    "id": "e7k-3",
-    "at": "final",
-    "sec": "poveste",
-    "t": "mcq",
-    "q": "„Business meeting” înseamnă…",
-    "o": [
-     "ședință de afaceri",
-     "petrecere",
-     "concert",
-     "joc"
-    ],
-    "a": 0,
-    "e": "Meeting."
-   },
-   {
-    "id": "e7k-4",
-    "at": "final",
-    "sec": "dialog",
-    "t": "mcq",
-    "q": "„___ you what, let's have an ice cream.”",
-    "o": [
-     "Tell",
-     "Say",
-     "Speak",
-     "Ask"
-    ],
-    "a": 0,
-    "e": "Tell you what."
-   },
-   {
-    "id": "e7k-5",
-    "at": "final",
-    "sec": "dialog",
-    "t": "mcq",
-    "q": "„I mean” introduce…",
-    "o": [
-     "o explicație",
-     "o ofertă",
-     "un salut",
-     "o plecare"
-    ],
-    "a": 0,
-    "e": "Explicație."
-   },
-   {
-    "id": "e7k-6",
-    "at": "final",
-    "sec": "dialog",
-    "t": "tf",
-    "q": "„Whatever” e mereu politicos.",
-    "a": false,
-    "e": "Poate suna rece."
-   },
-   {
-    "id": "e7k-7",
-    "at": "final",
-    "sec": "expresii",
-    "t": "mcq",
-    "q": "Care expresie arată nerăbdare?",
-    "o": [
-     "I can't wait.",
-     "I suppose so.",
-     "Whatever.",
-     "I mean."
-    ],
-    "a": 0,
-    "e": "Abia aștept."
-   },
-   {
-    "id": "e7k-8",
-    "at": "final",
-    "sec": "poveste",
-    "t": "mcq",
-    "q": "„Suddenly” înseamnă…",
-    "o": [
-     "deodată",
-     "încet",
-     "mereu",
-     "poate"
-    ],
-    "a": 0,
-    "e": "Suddenly."
-   }
-  ],
-  "unit": "engleza-7-u7"
  },
  "phrasal-verbs-out": {
   "title": "Vocabulary: Phrasal verbs with out",
@@ -18033,223 +16421,6 @@ window.BANK = {
   ],
   "unit": "engleza-7-u5"
  },
- "river-article": {
-  "title": "Writing: An article for the school magazine",
-  "subject": "Limba engleză",
-  "url": "engleza-7/river-article.html",
-  "q": [
-   {
-    "id": "e8l-m1",
-    "at": "model",
-    "sec": "model",
-    "t": "mcq",
-    "q": "Articolul prezintă…",
-    "o": [
-     "un râu poluat",
-     "un oraș",
-     "un meci",
-     "o petrecere"
-    ],
-    "a": 0,
-    "e": "River."
-   },
-   {
-    "id": "e8l-m2",
-    "at": "model",
-    "sec": "model",
-    "t": "mcq",
-    "q": "„Stricter laws” înseamnă…",
-    "o": [
-     "legi mai stricte",
-     "legi vechi",
-     "legi noi",
-     "fără legi"
-    ],
-    "a": 0,
-    "e": "Stricter."
-   },
-   {
-    "id": "e8l-m3",
-    "at": "structura",
-    "sec": "structura",
-    "t": "mcq",
-    "q": "Care paragraf spune speranța?",
-    "o": [
-     "ultimul",
-     "primul",
-     "al doilea",
-     "niciunul"
-    ],
-    "a": 0,
-    "e": "Last."
-   },
-   {
-    "id": "e8l-m4",
-    "at": "structura",
-    "sec": "structura",
-    "t": "mcq",
-    "q": "„Unless factories stop polluting” indică…",
-    "o": [
-     "o consecință posibilă",
-     "o glumă",
-     "o întrebare",
-     "un salut"
-    ],
-    "a": 0,
-    "e": "Consequence."
-   },
-   {
-    "id": "e8l-m5",
-    "at": "plan",
-    "sec": "plan",
-    "t": "mcq",
-    "q": "Prima etapă a planului:",
-    "o": [
-     "alegi problema",
-     "scrii concluzia",
-     "ștergi textul",
-     "citești"
-    ],
-    "a": 0,
-    "e": "Alegi."
-   },
-   {
-    "id": "e8l-m6",
-    "at": "plan",
-    "sec": "plan",
-    "t": "mcq",
-    "q": "„Let's hope it's not too late.” exprimă…",
-    "o": [
-     "speranță",
-     "furie",
-     "plictis",
-     "glumă"
-    ],
-    "a": 0,
-    "e": "Hope."
-   },
-   {
-    "id": "e8l-1",
-    "at": "final",
-    "sec": "model",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "litter",
-      "gunoaie"
-     ],
-     [
-      "polluted",
-      "poluat"
-     ],
-     [
-      "alarming",
-      "alarmant"
-     ],
-     [
-      "situation",
-      "situație"
-     ]
-    ],
-    "e": "Cuvinte."
-   },
-   {
-    "id": "e8l-2",
-    "at": "final",
-    "sec": "model",
-    "t": "tf",
-    "q": "În model, sugestia este să se facă legi mai stricte.",
-    "a": true,
-    "e": "Da."
-   },
-   {
-    "id": "e8l-3",
-    "at": "final",
-    "sec": "structura",
-    "t": "mcq",
-    "q": "Care e sugestie?",
-    "o": [
-     "We should clean the banks.",
-     "The river was beautiful.",
-     "There are hardly any fish.",
-     "Newspapers have reported."
-    ],
-    "a": 0,
-    "e": "Should."
-   },
-   {
-    "id": "e8l-4",
-    "at": "final",
-    "sec": "structura",
-    "t": "mcq",
-    "q": "Care e consecință?",
-    "o": [
-     "All the fish may be dead.",
-     "We need laws.",
-     "Let's hope.",
-     "Hello."
-    ],
-    "a": 0,
-    "e": "May."
-   },
-   {
-    "id": "e8l-5",
-    "at": "final",
-    "sec": "plan",
-    "t": "mcq",
-    "q": "„Hardly any” înseamnă…",
-    "o": [
-     "aproape deloc",
-     "mulți",
-     "toți",
-     "niciunul în plus"
-    ],
-    "a": 0,
-    "e": "Hardly any."
-   },
-   {
-    "id": "e8l-6",
-    "at": "final",
-    "sec": "plan",
-    "t": "tf",
-    "q": "Verifici timpurile la final.",
-    "a": true,
-    "e": "Da."
-   },
-   {
-    "id": "e8l-7",
-    "at": "final",
-    "sec": "model",
-    "t": "mcq",
-    "q": "„Alarming” înseamnă…",
-    "o": [
-     "alarmant",
-     "plăcut",
-     "vechi",
-     "nou"
-    ],
-    "a": 0,
-    "e": "Alarming."
-   },
-   {
-    "id": "e8l-8",
-    "at": "final",
-    "sec": "model",
-    "t": "mcq",
-    "q": "„It seems that” înseamnă…",
-    "o": [
-     "se pare că",
-     "sigur că",
-     "niciodată",
-     "mereu"
-    ],
-    "a": 0,
-    "e": "Seems."
-   }
-  ],
-  "unit": "engleza-7-u8"
- },
  "rocks-greatest-failure": {
   "title": "Reading: John Otway, rock’s greatest failure",
   "subject": "Limba engleză",
@@ -18877,223 +17048,6 @@ window.BANK = {
   ],
   "unit": "engleza-7-u4"
  },
- "small-changes": {
-  "title": "Reading: Small changes, big consequences",
-  "subject": "Limba engleză",
-  "url": "engleza-7/small-changes.html",
-  "q": [
-   {
-    "id": "e8h-m1",
-    "at": "sfaturi",
-    "sec": "sfaturi",
-    "t": "mcq",
-    "q": "„Standby” înseamnă…",
-    "o": [
-     "în așteptare, nu oprit complet",
-     "oprit complet",
-     "stricat",
-     "nou"
-    ],
-    "a": 0,
-    "e": "Standby."
-   },
-   {
-    "id": "e8h-m2",
-    "at": "sfaturi",
-    "sec": "sfaturi",
-    "t": "mcq",
-    "q": "„Drip” înseamnă…",
-    "o": [
-     "a picura",
-     "a curge",
-     "a îngheța",
-     "a arde"
-    ],
-    "a": 0,
-    "e": "Drip."
-   },
-   {
-    "id": "e8h-m3",
-    "at": "exercitii",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "„Disconnect” înseamnă…",
-    "o": [
-     "a deconecta",
-     "a conecta",
-     "a încărca",
-     "a arunca"
-    ],
-    "a": 0,
-    "e": "Disconnect."
-   },
-   {
-    "id": "e8h-m4",
-    "at": "exercitii",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "Un aparat pe standby folosește…",
-    "o": [
-     "electricitate",
-     "apă",
-     "aer",
-     "nimic"
-    ],
-    "a": 0,
-    "e": "Electricity."
-   },
-   {
-    "id": "e8h-m5",
-    "at": "tu",
-    "sec": "tu",
-    "t": "mcq",
-    "q": "Pliantul este…",
-    "o": [
-     "un informative leaflet",
-     "o poveste",
-     "un SMS",
-     "un jurnal"
-    ],
-    "a": 0,
-    "e": "Leaflet."
-   },
-   {
-    "id": "e8h-m6",
-    "at": "tu",
-    "sec": "tu",
-    "t": "mcq",
-    "q": "„Charity” înseamnă…",
-    "o": [
-     "organizație de caritate",
-     "magazin",
-     "școală",
-     "bancă"
-    ],
-    "a": 0,
-    "e": "Charity."
-   },
-   {
-    "id": "e8h-1",
-    "at": "final",
-    "sec": "sfaturi",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "standby",
-      "în așteptare"
-     ],
-     [
-      "charger",
-      "încărcător"
-     ],
-     [
-      "tap",
-      "robinet"
-     ],
-     [
-      "bag",
-      "sacoșă"
-     ]
-    ],
-    "e": "Cuvinte."
-   },
-   {
-    "id": "e8h-2",
-    "at": "final",
-    "sec": "sfaturi",
-    "t": "tf",
-    "q": "Robinetul care picură irosește apă.",
-    "a": true,
-    "e": "Three or more litres a day."
-   },
-   {
-    "id": "e8h-3",
-    "at": "final",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "Cum economisești apă la spălatul pe dinți?",
-    "o": [
-     "oprești apa și folosești un pahar",
-     "lași apa să curgă",
-     "folosești mai multă pastă",
-     "te speli de două ori"
-    ],
-    "a": 0,
-    "e": "Cup."
-   },
-   {
-    "id": "e8h-4",
-    "at": "final",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "De ce sunt sacoșele din plastic o problemă?",
-    "o": [
-     "deșeurile din plastic sunt un pericol",
-     "sunt scumpe",
-     "sunt grele",
-     "sunt mari"
-    ],
-    "a": 0,
-    "e": "Plastic waste."
-   },
-   {
-    "id": "e8h-5",
-    "at": "final",
-    "sec": "tu",
-    "t": "mcq",
-    "q": "„I already…” introduce…",
-    "o": [
-     "ce faci deja",
-     "ce vei face",
-     "ce nu poți",
-     "o întrebare"
-    ],
-    "a": 0,
-    "e": "Already."
-   },
-   {
-    "id": "e8h-6",
-    "at": "final",
-    "sec": "tu",
-    "t": "tf",
-    "q": "Aparatele oprite complet nu mai consumă curent din priză (la standby da).",
-    "a": true,
-    "e": "Standby uses electricity."
-   },
-   {
-    "id": "e8h-7",
-    "at": "final",
-    "sec": "sfaturi",
-    "t": "mcq",
-    "q": "„Reuse” înseamnă…",
-    "o": [
-     "a refolosi",
-     "a arunca",
-     "a cumpăra",
-     "a vinde"
-    ],
-    "a": 0,
-    "e": "Reuse."
-   },
-   {
-    "id": "e8h-8",
-    "at": "final",
-    "sec": "sfaturi",
-    "t": "mcq",
-    "q": "„Otherwise” înseamnă…",
-    "o": [
-     "altfel",
-     "mereu",
-     "niciodată",
-     "pentru că"
-    ],
-    "a": 0,
-    "e": "Otherwise."
-   }
-  ],
-  "unit": "engleza-7-u8"
- },
  "social-networking": {
   "title": "Recapitulare: Social networking",
   "subject": "Limba engleză",
@@ -19501,657 +17455,6 @@ window.BANK = {
   ],
   "unit": "engleza-7-u4"
  },
- "surprise-enthusiasm": {
-  "title": "Functions: Surprise and enthusiasm",
-  "subject": "Limba engleză",
-  "url": "engleza-7/surprise-enthusiasm.html",
-  "q": [
-   {
-    "id": "e8f-m1",
-    "at": "expresii",
-    "sec": "expresii",
-    "t": "mcq",
-    "q": "„How exciting!” arată…",
-    "o": [
-     "entuziasm",
-     "tristețe",
-     "supărare",
-     "plictis"
-    ],
-    "a": 0,
-    "e": "Excitement."
-   },
-   {
-    "id": "e8f-m2",
-    "at": "expresii",
-    "sec": "expresii",
-    "t": "mcq",
-    "q": "„Oh, really?” arată…",
-    "o": [
-     "surpriză",
-     "plictis",
-     "furie",
-     "teamă"
-    ],
-    "a": 0,
-    "e": "Surprise."
-   },
-   {
-    "id": "e8f-m3",
-    "at": "dialog",
-    "sec": "dialog",
-    "t": "mcq",
-    "q": "După „I'm going to California.” spui…",
-    "o": [
-     "Wow! How exciting!",
-     "Whatever.",
-     "No.",
-     "I know."
-    ],
-    "a": 0,
-    "e": "Entuziasm."
-   },
-   {
-    "id": "e8f-m4",
-    "at": "dialog",
-    "sec": "dialog",
-    "t": "mcq",
-    "q": "Ce faci după reacție?",
-    "o": [
-     "pui o întrebare",
-     "taci",
-     "pleci",
-     "mulțumești"
-    ],
-    "a": 0,
-    "e": "Întrebare."
-   },
-   {
-    "id": "e8f-m5",
-    "at": "practica",
-    "sec": "practica",
-    "t": "mcq",
-    "q": "Care NU arată entuziasm?",
-    "o": [
-     "Whatever.",
-     "Cool!",
-     "Wow!",
-     "How exciting!"
-    ],
-    "a": 0,
-    "e": "Whatever."
-   },
-   {
-    "id": "e8f-m6",
-    "at": "practica",
-    "sec": "practica",
-    "t": "mcq",
-    "q": "„What a brilliant idea!” = …",
-    "o": [
-     "Ce idee genială!",
-     "Ce idee proastă!",
-     "Ce brilliant!",
-     "Ce idee mică!"
-    ],
-    "a": 0,
-    "e": "Brilliant."
-   },
-   {
-    "id": "e8f-1",
-    "at": "final",
-    "sec": "expresii",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "Wow!",
-      "uau"
-     ],
-     [
-      "That's amazing!",
-      "e uimitor"
-     ],
-     [
-      "Oh, really?",
-      "a, serios?"
-     ],
-     [
-      "Cool!",
-      "grozav"
-     ]
-    ],
-    "e": "Fraze."
-   },
-   {
-    "id": "e8f-2",
-    "at": "final",
-    "sec": "expresii",
-    "t": "tf",
-    "q": "„That sounds wonderful!” arată entuziasm.",
-    "a": true,
-    "e": "Da."
-   },
-   {
-    "id": "e8f-3",
-    "at": "final",
-    "sec": "dialog",
-    "t": "mcq",
-    "q": "„___ sounds exciting!”",
-    "o": [
-     "That",
-     "This one",
-     "Those",
-     "These"
-    ],
-    "a": 0,
-    "e": "That sounds exciting."
-   },
-   {
-    "id": "e8f-4",
-    "at": "final",
-    "sec": "dialog",
-    "t": "mcq",
-    "q": "Cum continui dialogul după „Wow!”?",
-    "o": [
-     "How long are you going to stay?",
-     "I don't care.",
-     "Good night.",
-     "See you."
-    ],
-    "a": 0,
-    "e": "Întrebare."
-   },
-   {
-    "id": "e8f-5",
-    "at": "final",
-    "sec": "practica",
-    "t": "mcq",
-    "q": "Completează: „What a ___ idea!”",
-    "o": [
-     "brilliant",
-     "brilliantly",
-     "a brilliant",
-     "brilliants"
-    ],
-    "a": 0,
-    "e": "Brilliant."
-   },
-   {
-    "id": "e8f-6",
-    "at": "final",
-    "sec": "practica",
-    "t": "tf",
-    "q": "Cu „What a …!” folosim „a” înainte de substantiv singular.",
-    "a": true,
-    "e": "What a brilliant idea."
-   },
-   {
-    "id": "e8f-7",
-    "at": "final",
-    "sec": "expresii",
-    "t": "mcq",
-    "q": "„Incredible!” = …",
-    "o": [
-     "incredibil",
-     "incredibilă mereu",
-     "nu cred",
-     "nu știu"
-    ],
-    "a": 0,
-    "e": "Incredible."
-   },
-   {
-    "id": "e8f-8",
-    "at": "final",
-    "sec": "expresii",
-    "t": "mcq",
-    "q": "„How exciting!” e urmată de…",
-    "o": [
-     "o întrebare",
-     "un salut",
-     "o ofertă",
-     "un număr"
-    ],
-    "a": 0,
-    "e": "Întrebare."
-   }
-  ],
-  "unit": "engleza-7-u8"
- },
- "sympathising": {
-  "title": "Functions: Sympathising",
-  "subject": "Limba engleză",
-  "url": "engleza-7/sympathising.html",
-  "q": [
-   {
-    "id": "e7m-m1",
-    "at": "expresii",
-    "sec": "expresii",
-    "t": "mcq",
-    "q": "Cea mai politicoasă expresie:",
-    "o": [
-     "I'm sorry to hear that.",
-     "Whatever.",
-     "Poor you.",
-     "Wait and see."
-    ],
-    "a": 0,
-    "e": "Politicos."
-   },
-   {
-    "id": "e7m-m2",
-    "at": "expresii",
-    "sec": "expresii",
-    "t": "mcq",
-    "q": "„That's a shame” înseamnă…",
-    "o": [
-     "ce păcat",
-     "ce rușine pentru tine",
-     "ce bine",
-     "nu-mi pasă"
-    ],
-    "a": 0,
-    "e": "Shame aici = păcat."
-   },
-   {
-    "id": "e7m-m3",
-    "at": "situatii",
-    "sec": "situatii",
-    "t": "mcq",
-    "q": "Cineva spune că e bolnav. Tu spui…",
-    "o": [
-     "I'm sorry to hear that.",
-     "I can't wait.",
-     "Whatever.",
-     "Tell you what."
-    ],
-    "a": 0,
-    "e": "Compasiune."
-   },
-   {
-    "id": "e7m-m4",
-    "at": "situatii",
-    "sec": "situatii",
-    "t": "mcq",
-    "q": "Fratele lui Alex a rupt brațul. Tu spui…",
-    "o": [
-     "I'm sorry to hear about Alex.",
-     "Ha ha.",
-     "Good.",
-     "Wait and see."
-    ],
-    "a": 0,
-    "e": "Compasiune."
-   },
-   {
-    "id": "e7m-m5",
-    "at": "test",
-    "sec": "test",
-    "t": "mcq",
-    "q": "Ce întrebi?",
-    "o": [
-     "What's the matter?",
-     "What's the time?",
-     "What's the day?",
-     "What's the news?"
-    ],
-    "a": 0,
-    "e": "Matter."
-   },
-   {
-    "id": "e7m-m6",
-    "at": "test",
-    "sec": "test",
-    "t": "mcq",
-    "q": "O ofertă de ajutor:",
-    "o": [
-     "Can I get you some water?",
-     "Water you?",
-     "I get water.",
-     "You water get."
-    ],
-    "a": 0,
-    "e": "Can I get you…?"
-   },
-   {
-    "id": "e7m-1",
-    "at": "final",
-    "sec": "expresii",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "Poor you.",
-      "săracul de tine"
-     ],
-     [
-      "That's a shame.",
-      "ce păcat"
-     ],
-     [
-      "I'm sorry to hear that.",
-      "îmi pare rău să aud"
-     ],
-     [
-      "Poor thing.",
-      "săracul"
-     ]
-    ],
-    "e": "Compasiune."
-   },
-   {
-    "id": "e7m-2",
-    "at": "final",
-    "sec": "expresii",
-    "t": "tf",
-    "q": "„Whatever” arată compasiune.",
-    "a": false,
-    "e": "Nu."
-   },
-   {
-    "id": "e7m-3",
-    "at": "final",
-    "sec": "situatii",
-    "t": "mcq",
-    "q": "Prietenul a pierdut ceva important. Tu spui…",
-    "o": [
-     "Poor you!",
-     "Congratulations!",
-     "Happy birthday!",
-     "Well done!"
-    ],
-    "a": 0,
-    "e": "Poor you."
-   },
-   {
-    "id": "e7m-4",
-    "at": "final",
-    "sec": "situatii",
-    "t": "mcq",
-    "q": "„Poor thing” se spune despre…",
-    "o": [
-     "altcineva",
-     "tine",
-     "o carte",
-     "un joc"
-    ],
-    "a": 0,
-    "e": "Altcineva."
-   },
-   {
-    "id": "e7m-5",
-    "at": "final",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„If you rest, you ___ better.”",
-    "o": [
-     "'ll feel",
-     "feel will",
-     "felt",
-     "feeling"
-    ],
-    "a": 0,
-    "e": "First conditional."
-   },
-   {
-    "id": "e7m-6",
-    "at": "final",
-    "sec": "test",
-    "t": "tf",
-    "q": "Răspunsul „Thanks. She's doing OK.” e firesc la compasiune.",
-    "a": true,
-    "e": "Da."
-   },
-   {
-    "id": "e7m-7",
-    "at": "final",
-    "sec": "expresii",
-    "t": "mcq",
-    "q": "Expresia „I'm sorry to hear that” e urmată de…",
-    "o": [
-     "veste proastă",
-     "veste bună",
-     "întrebare",
-     "mulțumire"
-    ],
-    "a": 0,
-    "e": "Veste proastă."
-   },
-   {
-    "id": "e7m-8",
-    "at": "final",
-    "sec": "situatii",
-    "t": "mcq",
-    "q": "Care replică arată compasiune?",
-    "o": [
-     "That's a shame.",
-     "See you!",
-     "Good morning!",
-     "Not at all."
-    ],
-    "a": 0,
-    "e": "Compasiune."
-   }
-  ],
-  "unit": "engleza-7-u7"
- },
- "the-environment": {
-  "title": "Vocabulary: The environment",
-  "subject": "Limba engleză",
-  "url": "engleza-7/the-environment.html",
-  "q": [
-   {
-    "id": "e8d-m1",
-    "at": "cuvinte",
-    "sec": "cuvinte",
-    "t": "mcq",
-    "q": "„Melt” înseamnă…",
-    "o": [
-     "a se topi",
-     "a îngheța",
-     "a arde",
-     "a curge"
-    ],
-    "a": 0,
-    "e": "Melt."
-   },
-   {
-    "id": "e8d-m2",
-    "at": "cuvinte",
-    "sec": "cuvinte",
-    "t": "mcq",
-    "q": "„Waste” înseamnă…",
-    "o": [
-     "deșeuri",
-     "apă",
-     "aer",
-     "pământ"
-    ],
-    "a": 0,
-    "e": "Waste."
-   },
-   {
-    "id": "e8d-m3",
-    "at": "alte",
-    "sec": "alte",
-    "t": "mcq",
-    "q": "„Litter” înseamnă…",
-    "o": [
-     "gunoaie pe jos",
-     "un coș",
-     "un râu",
-     "un animal"
-    ],
-    "a": 0,
-    "e": "Litter."
-   },
-   {
-    "id": "e8d-m4",
-    "at": "alte",
-    "sec": "alte",
-    "t": "mcq",
-    "q": "„Recycling” înseamnă…",
-    "o": [
-     "reciclare",
-     "reutilizare",
-     "aruncare",
-     "ardere"
-    ],
-    "a": 0,
-    "e": "Recycling."
-   },
-   {
-    "id": "e8d-m5",
-    "at": "discutie",
-    "sec": "discutie",
-    "t": "mcq",
-    "q": "Cum spui „Inundațiile sunt frecvente?”",
-    "o": [
-     "Are floods common?",
-     "Is floods common?",
-     "Floods common are?",
-     "Do floods common?"
-    ],
-    "a": 0,
-    "e": "Are floods common?"
-   },
-   {
-    "id": "e8d-m6",
-    "at": "discutie",
-    "sec": "discutie",
-    "t": "mcq",
-    "q": "„What laws are there?” înseamnă…",
-    "o": [
-     "Ce legi există?",
-     "Ce legi sunt rele?",
-     "Cine face legi?",
-     "Unde sunt legi?"
-    ],
-    "a": 0,
-    "e": "Laws."
-   },
-   {
-    "id": "e8d-1",
-    "at": "final",
-    "sec": "cuvinte",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "extinct",
-      "dispărut"
-     ],
-     [
-      "laws",
-      "legi"
-     ],
-     [
-      "flood",
-      "inundație"
-     ],
-     [
-      "pollution",
-      "poluare"
-     ]
-    ],
-    "e": "Mediu."
-   },
-   {
-    "id": "e8d-2",
-    "at": "final",
-    "sec": "cuvinte",
-    "t": "mcq",
-    "q": "„___ is a big problem. It's hard to breathe.” (aer)",
-    "o": [
-     "Air pollution",
-     "Air flood",
-     "Air melt",
-     "Air law"
-    ],
-    "a": 0,
-    "e": "Pollution."
-   },
-   {
-    "id": "e8d-3",
-    "at": "final",
-    "sec": "cuvinte",
-    "t": "tf",
-    "q": "„Flood” înseamnă „a se topi”.",
-    "a": false,
-    "e": "Melt = a se topi; flood = inundație."
-   },
-   {
-    "id": "e8d-4",
-    "at": "final",
-    "sec": "alte",
-    "t": "mcq",
-    "q": "„Rubbish” este…",
-    "o": [
-     "gunoi",
-     "mâncare",
-     "apă",
-     "râu"
-    ],
-    "a": 0,
-    "e": "Rubbish."
-   },
-   {
-    "id": "e8d-5",
-    "at": "final",
-    "sec": "alte",
-    "t": "mcq",
-    "q": "„Smog” este…",
-    "o": [
-     "ceață poluată",
-     "ploaie",
-     "vânt",
-     "zăpadă"
-    ],
-    "a": 0,
-    "e": "Smog."
-   },
-   {
-    "id": "e8d-6",
-    "at": "final",
-    "sec": "alte",
-    "t": "tf",
-    "q": "„Waste” poate fi și verb.",
-    "a": true,
-    "e": "Don't waste water."
-   },
-   {
-    "id": "e8d-7",
-    "at": "final",
-    "sec": "discutie",
-    "t": "mcq",
-    "q": "„Polluted” înseamnă…",
-    "o": [
-     "poluat",
-     "pur",
-     "vechi",
-     "mare"
-    ],
-    "a": 0,
-    "e": "Polluted."
-   },
-   {
-    "id": "e8d-8",
-    "at": "final",
-    "sec": "discutie",
-    "t": "mcq",
-    "q": "Dacă gheața de la poli se topește…",
-    "o": [
-     "nivelul mării crește",
-     "nivelul scade",
-     "nu se întâmplă nimic",
-     "temperatura crește"
-    ],
-    "a": 0,
-    "e": "Sea levels rise."
-   }
-  ],
-  "unit": "engleza-7-u8"
- },
  "the-ways-we-learn": {
   "title": "Recapitulare: The ways we learn",
   "subject": "Limba engleză",
@@ -20347,223 +17650,6 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u4"
- },
- "time-clauses": {
-  "title": "Grammar: Time clauses with when / as soon as",
-  "subject": "Limba engleză",
-  "url": "engleza-7/time-clauses.html",
-  "q": [
-   {
-    "id": "e7h-m1",
-    "at": "regula",
-    "sec": "regula",
-    "t": "mcq",
-    "q": "După „as soon as” folosim…",
-    "o": [
-     "present simple",
-     "will",
-     "past simple",
-     "-ing"
-    ],
-    "a": 0,
-    "e": "Present."
-   },
-   {
-    "id": "e7h-m2",
-    "at": "regula",
-    "sec": "regula",
-    "t": "mcq",
-    "q": "„As soon as” înseamnă…",
-    "o": [
-     "imediat ce",
-     "cât timp",
-     "în ciuda",
-     "pentru că"
-    ],
-    "a": 0,
-    "e": "As soon as."
-   },
-   {
-    "id": "e7h-m3",
-    "at": "exercitii",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "„When I ___ home, I'll check my messages.”",
-    "o": [
-     "get",
-     "will get",
-     "got",
-     "getting"
-    ],
-    "a": 0,
-    "e": "Present."
-   },
-   {
-    "id": "e7h-m4",
-    "at": "exercitii",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "„The game will start as soon as the rain ___.”",
-    "o": [
-     "stops",
-     "will stop",
-     "stopped",
-     "stop it"
-    ],
-    "a": 0,
-    "e": "Present."
-   },
-   {
-    "id": "e7h-m5",
-    "at": "test",
-    "sec": "test",
-    "t": "mcq",
-    "q": "Corectează: „When I finish the book, I lend it to you.”",
-    "o": [
-     "I'll lend it",
-     "I lent it",
-     "I lending it",
-     "I will lends it"
-    ],
-    "a": 0,
-    "e": "Will lend."
-   },
-   {
-    "id": "e7h-m6",
-    "at": "test",
-    "sec": "test",
-    "t": "tf",
-    "q": "După „when” (propoziție de timp, viitor) folosim „will”.",
-    "a": false,
-    "e": "Prezent."
-   },
-   {
-    "id": "e7h-1",
-    "at": "final",
-    "sec": "regula",
-    "t": "match",
-    "q": "Potrivește începutul cu sfârșitul.",
-    "pairs": [
-     [
-      "When we get to school,",
-      "I'll take you to the nurse."
-     ],
-     [
-      "As soon as I think of examples,",
-      "I'll tell you."
-     ],
-     [
-      "When I get home,",
-      "I'll check my messages."
-     ],
-     [
-      "As soon as I arrive,",
-      "I'll call you."
-     ]
-    ],
-    "e": "Time clauses."
-   },
-   {
-    "id": "e7h-2",
-    "at": "final",
-    "sec": "regula",
-    "t": "mcq",
-    "q": "„When” aici se referă la…",
-    "o": [
-     "viitor",
-     "trecut",
-     "prezent",
-     "nimic"
-    ],
-    "a": 0,
-    "e": "Viitor."
-   },
-   {
-    "id": "e7h-3",
-    "at": "final",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "„I'll lend you the book as soon as I ___ reading it.”",
-    "o": [
-     "finish",
-     "will finish",
-     "finished",
-     "finishing"
-    ],
-    "a": 0,
-    "e": "Finish."
-   },
-   {
-    "id": "e7h-4",
-    "at": "final",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "„When the game ___, we'll go for a pizza.”",
-    "o": [
-     "ends",
-     "will end",
-     "ended",
-     "ending"
-    ],
-    "a": 0,
-    "e": "Ends."
-   },
-   {
-    "id": "e7h-5",
-    "at": "final",
-    "sec": "test",
-    "t": "mcq",
-    "q": "Care întrebare e corectă?",
-    "o": [
-     "When will you arrive?",
-     "When you arrive will?",
-     "When arrive you will?",
-     "When will arrive you?"
-    ],
-    "a": 0,
-    "e": "Întrebare."
-   },
-   {
-    "id": "e7h-6",
-    "at": "final",
-    "sec": "test",
-    "t": "tf",
-    "q": "„When will you arrive?” e o propoziție de timp.",
-    "a": false,
-    "e": "E o întrebare."
-   },
-   {
-    "id": "e7h-7",
-    "at": "final",
-    "sec": "regula",
-    "t": "mcq",
-    "q": "Diferența: as soon as…",
-    "o": [
-     "imediat după",
-     "mai târziu",
-     "niciodată",
-     "în loc de"
-    ],
-    "a": 0,
-    "e": "Imediat."
-   },
-   {
-    "id": "e7h-8",
-    "at": "final",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "„I'll phone you ___ I get home.”",
-    "o": [
-     "when",
-     "will",
-     "than",
-     "but"
-    ],
-    "a": 0,
-    "e": "When."
-   }
-  ],
-  "unit": "engleza-7-u7"
  },
  "tinkering-school": {
   "title": "Reading: An education like no other",
@@ -20772,223 +17858,6 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u4"
- },
- "unless-conditional": {
-  "title": "Grammar: Unless in first conditional",
-  "subject": "Limba engleză",
-  "url": "engleza-7/unless-conditional.html",
-  "q": [
-   {
-    "id": "e8i-m1",
-    "at": "regula",
-    "sec": "regula",
-    "t": "mcq",
-    "q": "„Unless” înseamnă…",
-    "o": [
-     "if … not",
-     "if",
-     "because",
-     "but"
-    ],
-    "a": 0,
-    "e": "Unless."
-   },
-   {
-    "id": "e8i-m2",
-    "at": "regula",
-    "sec": "regula",
-    "t": "mcq",
-    "q": "După unless folosim…",
-    "o": [
-     "prezent simplu afirmativ",
-     "will",
-     "past",
-     "-ing"
-    ],
-    "a": 0,
-    "e": "Present."
-   },
-   {
-    "id": "e8i-m3",
-    "at": "exercitii",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "„___ you hurry, you'll miss the bus.”",
-    "o": [
-     "Unless",
-     "If not",
-     "When",
-     "Because"
-    ],
-    "a": 0,
-    "e": "Unless."
-   },
-   {
-    "id": "e8i-m4",
-    "at": "exercitii",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "„Unless we recycle, the environment ___ suffer.”",
-    "o": [
-     "will",
-     "would",
-     "is",
-     "does"
-    ],
-    "a": 0,
-    "e": "Will."
-   },
-   {
-    "id": "e8i-m5",
-    "at": "test",
-    "sec": "test",
-    "t": "mcq",
-    "q": "Corectează: „unless you don't study”",
-    "o": [
-     "unless you study",
-     "unless not study",
-     "if don't unless",
-     "unless you studying"
-    ],
-    "a": 0,
-    "e": "Fără not."
-   },
-   {
-    "id": "e8i-m6",
-    "at": "test",
-    "sec": "test",
-    "t": "tf",
-    "q": "„Unless” se poate folosi cu „not”.",
-    "a": false,
-    "e": "Are deja sens negativ."
-   },
-   {
-    "id": "e8i-1",
-    "at": "final",
-    "sec": "regula",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "unless",
-      "if not"
-     ],
-     [
-      "will",
-      "sigur"
-     ],
-     [
-      "might",
-      "posibil"
-     ],
-     [
-      "when",
-      "sigur în timp"
-     ]
-    ],
-    "e": "Cuvinte."
-   },
-   {
-    "id": "e8i-2",
-    "at": "final",
-    "sec": "regula",
-    "t": "mcq",
-    "q": "„We won't go ___ it stops raining.”",
-    "o": [
-     "unless",
-     "if not",
-     "when not",
-     "as"
-    ],
-    "a": 0,
-    "e": "Unless."
-   },
-   {
-    "id": "e8i-3",
-    "at": "final",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "„They won't pass the exam ___ they study hard.”",
-    "o": [
-     "unless",
-     "if",
-     "when",
-     "than"
-    ],
-    "a": 0,
-    "e": "Unless."
-   },
-   {
-    "id": "e8i-4",
-    "at": "final",
-    "sec": "exercitii",
-    "t": "mcq",
-    "q": "Transformă: „if I don't get help” →",
-    "o": [
-     "unless I get help",
-     "unless I don't get help",
-     "if I get help",
-     "when not"
-    ],
-    "a": 0,
-    "e": "Unless."
-   },
-   {
-    "id": "e8i-5",
-    "at": "final",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„She ___ him unless he asks nicely.” (nu-l ajută)",
-    "o": [
-     "won't help",
-     "will help",
-     "helps",
-     "helped"
-    ],
-    "a": 0,
-    "e": "Won't help."
-   },
-   {
-    "id": "e8i-6",
-    "at": "final",
-    "sec": "test",
-    "t": "tf",
-    "q": "Unless și if se folosesc împreună.",
-    "a": false,
-    "e": "Nu."
-   },
-   {
-    "id": "e8i-7",
-    "at": "final",
-    "sec": "regula",
-    "t": "mcq",
-    "q": "„Unless the weather ___ bad, we'll go to the beach.”",
-    "o": [
-     "is",
-     "will be",
-     "was",
-     "be"
-    ],
-    "a": 0,
-    "e": "Present."
-   },
-   {
-    "id": "e8i-8",
-    "at": "final",
-    "sec": "regula",
-    "t": "mcq",
-    "q": "„Won't she miss the train ___ she leaves now?”",
-    "o": [
-     "unless",
-     "if",
-     "when",
-     "since"
-    ],
-    "a": 0,
-    "e": "Unless."
-   }
-  ],
-  "unit": "engleza-7-u8"
  },
  "verbs-thinking": {
   "title": "Vocabulary: Verbs about thinking",
@@ -21441,434 +18310,6 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u5"
- },
- "when-and-if": {
-  "title": "Vocabulary: when and if",
-  "subject": "Limba engleză",
-  "url": "engleza-7/when-and-if.html",
-  "q": [
-   {
-    "id": "e7i-m1",
-    "at": "diferenta",
-    "sec": "diferenta",
-    "t": "mcq",
-    "q": "Pentru ceva sigur folosim…",
-    "o": [
-     "when",
-     "if",
-     "unless",
-     "but"
-    ],
-    "a": 0,
-    "e": "When."
-   },
-   {
-    "id": "e7i-m2",
-    "at": "diferenta",
-    "sec": "diferenta",
-    "t": "mcq",
-    "q": "„If I see Martin” înseamnă că…",
-    "o": [
-     "poate îl văd",
-     "sigur îl văd",
-     "nu-l văd",
-     "l-am văzut"
-    ],
-    "a": 0,
-    "e": "Posibil."
-   },
-   {
-    "id": "e7i-m3",
-    "at": "unless",
-    "sec": "unless",
-    "t": "mcq",
-    "q": "„Unless” înseamnă…",
-    "o": [
-     "dacă nu",
-     "dacă",
-     "când",
-     "pentru că"
-    ],
-    "a": 0,
-    "e": "If … not."
-   },
-   {
-    "id": "e7i-m4",
-    "at": "unless",
-    "sec": "unless",
-    "t": "mcq",
-    "q": "„We won't go for a walk ___ it stops raining.”",
-    "o": [
-     "unless",
-     "if",
-     "as",
-     "so"
-    ],
-    "a": 0,
-    "e": "Unless."
-   },
-   {
-    "id": "e7i-m5",
-    "at": "test",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„I ___ not go to school tomorrow. I'm not sure.”",
-    "o": [
-     "might",
-     "will",
-     "am",
-     "do"
-    ],
-    "a": 0,
-    "e": "Might = poate."
-   },
-   {
-    "id": "e7i-m6",
-    "at": "test",
-    "sec": "test",
-    "t": "mcq",
-    "q": "Corectează: „unless you don't study”",
-    "o": [
-     "unless you study",
-     "if you don't not",
-     "unless not study",
-     "if don't"
-    ],
-    "a": 0,
-    "e": "Unless + afirmativ."
-   },
-   {
-    "id": "e7i-1",
-    "at": "final",
-    "sec": "diferenta",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "when",
-      "sigur"
-     ],
-     [
-      "if",
-      "posibil"
-     ],
-     [
-      "unless",
-      "dacă nu"
-     ],
-     [
-      "might",
-      "poate"
-     ]
-    ],
-    "e": "Cuvinte."
-   },
-   {
-    "id": "e7i-2",
-    "at": "final",
-    "sec": "diferenta",
-    "t": "mcq",
-    "q": "„___ I get home, I'll phone you.” (ajungi sigur)",
-    "o": [
-     "When",
-     "If",
-     "Unless",
-     "But"
-    ],
-    "a": 0,
-    "e": "When."
-   },
-   {
-    "id": "e7i-3",
-    "at": "final",
-    "sec": "unless",
-    "t": "mcq",
-    "q": "„I'll be very happy ___ my team wins.”",
-    "o": [
-     "if",
-     "when",
-     "unless",
-     "than"
-    ],
-    "a": 0,
-    "e": "If = posibil."
-   },
-   {
-    "id": "e7i-4",
-    "at": "final",
-    "sec": "unless",
-    "t": "mcq",
-    "q": "După unless verbul este…",
-    "o": [
-     "la prezent",
-     "la will",
-     "la trecut",
-     "în -ing"
-    ],
-    "a": 0,
-    "e": "Prezent."
-   },
-   {
-    "id": "e7i-5",
-    "at": "final",
-    "sec": "test",
-    "t": "tf",
-    "q": "„Unless you don't help me” este corectă.",
-    "a": false,
-    "e": "Unless are sens negativ."
-   },
-   {
-    "id": "e7i-6",
-    "at": "final",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„You can watch TV ___ you finish your homework, and not before.”",
-    "o": [
-     "when",
-     "if not",
-     "unless",
-     "than"
-    ],
-    "a": 0,
-    "e": "When = sigur, după ce termini."
-   },
-   {
-    "id": "e7i-7",
-    "at": "final",
-    "sec": "diferenta",
-    "t": "mcq",
-    "q": "„There's a good film on” → „___ there's a good film on, I'll go.”",
-    "o": [
-     "If",
-     "When",
-     "Unless",
-     "Than"
-    ],
-    "a": 0,
-    "e": "Posibil."
-   },
-   {
-    "id": "e7i-8",
-    "at": "final",
-    "sec": "diferenta",
-    "t": "tf",
-    "q": "„When” poate începe o întrebare.",
-    "a": true,
-    "e": "When will you arrive?"
-   }
-  ],
-  "unit": "engleza-7-u7"
- },
- "will-wont": {
-  "title": "Grammar: will / won't for predictions",
-  "subject": "Limba engleză",
-  "url": "engleza-7/will-wont.html",
-  "q": [
-   {
-    "id": "e7c-m1",
-    "at": "forma",
-    "sec": "forma",
-    "t": "mcq",
-    "q": "Negativul lui „will”:",
-    "o": [
-     "won't",
-     "willn't",
-     "don't",
-     "not will"
-    ],
-    "a": 0,
-    "e": "Will not = won't."
-   },
-   {
-    "id": "e7c-m2",
-    "at": "forma",
-    "sec": "forma",
-    "t": "mcq",
-    "q": "„___ she come?”",
-    "o": [
-     "Will",
-     "Does",
-     "Is",
-     "Do"
-    ],
-    "a": 0,
-    "e": "Will she come?"
-   },
-   {
-    "id": "e7c-m3",
-    "at": "dialog",
-    "sec": "dialog",
-    "t": "mcq",
-    "q": "„You ___ be fine.” (încurajare)",
-    "o": [
-     "'ll",
-     "won't",
-     "aren't",
-     "don't"
-    ],
-    "a": 0,
-    "e": "'ll = will."
-   },
-   {
-    "id": "e7c-m4",
-    "at": "dialog",
-    "sec": "dialog",
-    "t": "tf",
-    "q": "După „will” verbul primește „to”.",
-    "a": false,
-    "e": "Fără to."
-   },
-   {
-    "id": "e7c-m5",
-    "at": "test",
-    "sec": "test",
-    "t": "mcq",
-    "q": "„I'm sure I ___ get the answers right.” (nu sunt sigur)",
-    "o": [
-     "won't",
-     "will",
-     "am",
-     "do"
-    ],
-    "a": 0,
-    "e": "Sens negativ."
-   },
-   {
-    "id": "e7c-m6",
-    "at": "test",
-    "sec": "test",
-    "t": "mcq",
-    "q": "Sunetul /h/ se aude în…",
-    "o": [
-     "hair",
-     "hour",
-     "honest",
-     "heir"
-    ],
-    "a": 0,
-    "e": "Hair; la hour/honest nu se aude."
-   },
-   {
-    "id": "e7c-1",
-    "at": "final",
-    "sec": "forma",
-    "t": "match",
-    "q": "Potrivește.",
-    "pairs": [
-     [
-      "I'll",
-      "I will"
-     ],
-     [
-      "won't",
-      "will not"
-     ],
-     [
-      "she'll",
-      "she will"
-     ],
-     [
-      "they'll",
-      "they will"
-     ]
-    ],
-    "e": "Contrageri."
-   },
-   {
-    "id": "e7c-2",
-    "at": "final",
-    "sec": "forma",
-    "t": "mcq",
-    "q": "Răspuns scurt corect:",
-    "o": [
-     "Yes, it will.",
-     "Yes, it wills.",
-     "Yes, it is.",
-     "Yes, it do."
-    ],
-    "a": 0,
-    "e": "Yes, it will."
-   },
-   {
-    "id": "e7c-3",
-    "at": "final",
-    "sec": "dialog",
-    "t": "mcq",
-    "q": "„Our muscles ___ be as strong as now.”",
-    "o": [
-     "won't",
-     "will",
-     "are",
-     "do"
-    ],
-    "a": 0,
-    "e": "Predicție negativă."
-   },
-   {
-    "id": "e7c-4",
-    "at": "final",
-    "sec": "dialog",
-    "t": "tf",
-    "q": "„Will” se schimbă după persoană (he wills).",
-    "a": false,
-    "e": "Nu se schimbă."
-   },
-   {
-    "id": "e7c-5",
-    "at": "final",
-    "sec": "test",
-    "t": "mcq",
-    "q": "Completează: „The teacher ___ you the test on Wednesday.”",
-    "o": [
-     "will give",
-     "will to give",
-     "gives will",
-     "will gives"
-    ],
-    "a": 0,
-    "e": "Will + give."
-   },
-   {
-    "id": "e7c-6",
-    "at": "final",
-    "sec": "test",
-    "t": "mcq",
-    "q": "Care e corectă?",
-    "o": [
-     "It won't rain.",
-     "It won't to rain.",
-     "It not will rain.",
-     "It willn't rain."
-    ],
-    "a": 0,
-    "e": "Won't + verb simplu."
-   },
-   {
-    "id": "e7c-7",
-    "at": "final",
-    "sec": "forma",
-    "t": "mcq",
-    "q": "Pentru ce folosim „will”?",
-    "o": [
-     "predicții",
-     "obiceiuri",
-     "trecut",
-     "ordine"
-    ],
-    "a": 0,
-    "e": "Predicții."
-   },
-   {
-    "id": "e7c-8",
-    "at": "final",
-    "sec": "forma",
-    "t": "tf",
-    "q": "„They'll” = „they will”.",
-    "a": true,
-    "e": "Contragere."
-   }
-  ],
-  "unit": "engleza-7-u7"
  },
  "centrul-greutate": {
   "title": "Centrul de greutate",
@@ -43529,4 +39970,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

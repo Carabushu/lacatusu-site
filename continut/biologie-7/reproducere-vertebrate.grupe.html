@@ -1,0 +1,29 @@
+<div class="lab" id="lab-grupe">
+<h3>Laborator: cum se înmulțește fiecare grupă?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="chips" style="display:flex;flex-wrap:wrap;gap:8px;margin:10px 0"><button class="chip" data-k="pesti">Pești</button><button class="chip" data-k="amfibieni">Amfibieni</button><button class="chip" data-k="reptile">Reptile</button><button class="chip" data-k="pasari">Păsări</button><button class="chip" data-k="mamifere">Mamifere</button></div>
+<div class="out" aria-live="polite" style="min-height:4.5em">Atinge o grupă de vertebrate.</div>
+<div class="ctl-joc" style="display:none;margin-top:8px"><button class="nxt">Altă întrebare</button></div>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-grupe'), out = lab.querySelector('.out');
+const T = {"pesti": ["Pești", "Fecundație de regulă externă: femela depune icrele în apă, masculul pune spermatozoizii peste ele; ouăle nu sunt îngrijite, deci foarte puțini ajung adulți.", "Icrele sunt depuse în apă și fecundate de masculul care elimină spermatozoizii peste ele."], "amfibieni": ["Amfibieni", "Ouăle sunt depuse în apă sau în locuri umede; din ele ies larve acvatice (mormoloci) cu branhii externe; metamorfoza le face adulți.", "Din ou iese un mormoloc cu branhii externe, care trece prin metamorfoză."], "reptile": ["Reptile", "Fecundație internă; oul are coajă calcaroasă sau membrană pergamentoasă, albuș și anexe; din ou ies pui complet dezvoltați, fără stadiu de larvă.", "Oul are coajă și anexe, iar puiul iese complet dezvoltat, fără larvă."], "pasari": ["Păsări", "Fecundație internă; ou cu coajă, albuș, gălbenuș și cameră cu aer; dansuri nupțiale, construirea cuibului, clocirea ouălor și grija față de pui.", "Dansuri nupțiale, cuib, clocire și grijă față de pui."], "mamifere": ["Mamifere", "Fecundație internă; ornitorincul face ouă, marsupialele nasc embrioni care se dezvoltă în marsupiu, placentarele (și omul) nasc pui complet dezvoltați; puii sug lapte.", "Puii sug lapte din glandele mamare; cangurul are marsupiu."]};
+const chips = lab.querySelectorAll('.chip');
+let joc = false, tgt = null, ok = 0, tot = 0, first = true;
+chips.forEach(c => c.style.cssText = 'min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid var(--acc);background:#fff;color:var(--acc);font:inherit;cursor:pointer');
+const mark = k => chips.forEach(c => { const on = c.dataset.k === k; c.style.background = on ? 'var(--acc)' : '#fff'; c.style.color = on ? '#fff' : 'var(--acc)'; });
+const show = k => { out.innerHTML = '<b>' + T[k][0] + '.</b> ' + T[k][1]; mark(k); };
+const ask = () => { const ks = Object.keys(T); tgt = ks[Math.floor(Math.random() * ks.length)]; first = true; mark(null);
+  out.innerHTML = '<b>Întrebarea ' + (tot + 1) + ':</b> ' + T[tgt][2]; };
+chips.forEach(c => c.addEventListener('click', () => { const k = c.dataset.k; if (!joc) return show(k);
+  if (!tgt) return;
+  if (k === tgt) { if (first) ok++; tot++; out.innerHTML = '<span style="color:var(--good)">✔ Corect!</span> ' + T[k][1] + ' <i>(' + ok + ' din ' + tot + ' din prima încercare)</i>'; mark(k); tgt = null; }
+  else { first = false; out.innerHTML = '<span style="color:var(--bad)">✘ Nu, „' + T[k][0].toLowerCase() + '” nu se potrivește.</span> Mai încearcă.'; } }));
+lab.querySelector('.nxt').addEventListener('click', ask);
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+ lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); joc = b.dataset.m === 'joc';
+ lab.querySelector('.ctl-joc').style.display = joc ? 'block' : 'none';
+ if (joc) { ok = 0; tot = 0; ask(); } else { mark(null); out.textContent = "Atinge o grupă de vertebrate."; } }));
+}
+</script>
