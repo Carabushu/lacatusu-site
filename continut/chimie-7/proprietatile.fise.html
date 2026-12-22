@@ -1,0 +1,51 @@
+<div class="lab" id="lab-prop">
+<h3>Laborator: ce fel de proprietate e?</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="prop-grid" role="group" aria-label="Proprietăți de clasificat"></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Reține: fizice = aspect, constante fizice și transformări fără schimbarea compoziției; chimice = transformări care schimbă compoziția.</p>
+</div>
+<style>
+#lab-prop .prop-grid{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+#lab-prop .prop-grid button{min-height:48px;min-width:48px;padding:6px 12px;font-size:1rem;border-radius:12px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;text-align:center}
+#lab-prop .prop-grid button[aria-pressed="true"]{border-color:var(--acc,#0b4f8a);background:rgba(11,79,138,.12);font-weight:700}
+#lab-prop .prop-grid .em{display:block;font-size:1.5rem;line-height:1.2}
+#lab-prop .prop-opt{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+#lab-prop .prop-opt button{min-height:44px;padding:6px 12px;border-radius:10px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;font-size:1rem}
+#lab-prop .out{margin-top:8px}
+</style>
+<script>
+{
+const lab = document.getElementById('lab-prop'), grid = lab.querySelector('.prop-grid'), out = lab.querySelector('.out');
+const IT = [["👁️", "Culoarea cuprului: roșiatică", "<b>Fizică, observabilă</b> cu simțul văzului."], ["⚖️", "Densitatea apei: 1 g/cm³", "<b>Fizică, măsurabilă</b> cu aparate (cântar și cilindru gradat)."], ["🔌", "Cuprul conduce curentul", "<b>Fizică, măsurabilă</b>: conductibilitate electrică."], ["🧂", "Sarea se dizolvă în apă", "<b>Fizică</b>: solubilitate, măsurabilă. Compoziția sării nu se schimbă."], ["🌡️", "Apa fierbe la 100 °C", "<b>Fizică, măsurabilă</b>: temperatura de fierbere."], ["🔥", "Lemnul arde", "<b>Chimică</b>: din lemn rezultă cenușă și gaze, deci substanțe noi."], ["🍷", "Vinul se oțetește", "<b>Chimică</b>: în prezența oxigenului din aer se formează oțet."], ["🍫", "Zahărul se carbonizează la încălzire", "<b>Chimică</b>: din zahăr se obține o substanță neagră, cu proprietăți noi."], ["🪙", "Cuprul se acoperă cu cocleală", "<b>Chimică</b>: se formează un strat verde, o substanță nouă."], ["👃", "Mirosul parfumului", "<b>Fizică, observabilă</b> cu simțul mirosului."]];
+const Q = [["Densitatea este o proprietate:", ["chimică", "fizică observabilă", "fizică măsurabilă", "organică"], 2, "Se măsoară cu aparate: <b>fizică măsurabilă</b>."], ["Culoarea unei substanțe este:", ["proprietate fizică observabilă", "proprietate chimică", "proprietate măsurabilă", "un fenomen chimic"], 0, "Se vede cu ochii: fizică observabilă."], ["„Fierul ruginește” este o proprietate:", ["fizică", "chimică", "mecanică", "optică"], 1, "Se formează o substanță nouă (rugina): proprietate chimică."], ["Diamantul e foarte dur. Duritatea este o proprietate:", ["chimică", "fizică", "de gust", "organică"], 1, "Duritatea e o proprietate fizică mecanică."], ["Care NU e proprietate fizică?", ["solubilitatea", "conductibilitatea electrică", "capacitatea de a arde", "temperatura de topire"], 2, "Arderea schimbă compoziția: proprietate chimică."], ["Gustul îl verifici în laborator?", ["da, la toate substanțele", "da, dar cu mănuși", "niciodată: e interzis să guști substanțele din laborator", "numai la sare"], 2, "Gustul se folosește doar la alimente; în laborator e strict interzis."]];
+let joc = false;
+function esc(s){return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function explora(sel) {
+  grid.innerHTML = IT.map((x, i) => `<button data-i="${i}" aria-pressed="${i === sel}"><span class="em" aria-hidden="true">${x[0]}</span>${esc(x[1])}</button>`).join('');
+  grid.querySelectorAll('[data-i]').forEach(b => b.addEventListener('click', () => { const i = +b.dataset.i; explora(i); out.innerHTML = `<b>${esc(IT[i][1])}.</b> ${IT[i][2]}`; grid.querySelector(`[data-i="${i}"]`).focus(); }));
+  if (sel < 0) out.innerHTML = 'Atinge o proprietate și vezi dacă e fizică (observabilă sau măsurabilă) sau chimică.';
+}
+let ord = [], k = 0, ok = 0, prima = true;
+function intreaba() {
+  grid.innerHTML = '';
+  if (k >= ord.length) { out.innerHTML = `<b>Gata: ${ok} din ${ord.length} din prima încercare.</b> Apasă din nou „Provocare” pentru altă ordine.`; return; }
+  const q = Q[ord[k]];
+  out.innerHTML = `<b>${k + 1} din ${ord.length}:</b> ${q[0]}<div class="prop-opt">${q[1].map((o, i) => `<button data-a="${i}">${esc(o)}</button>`).join('')}</div><div class="fb" style="margin-top:8px"></div>`;
+  out.querySelectorAll('[data-a]').forEach(b => b.addEventListener('click', () => {
+    const fb = out.querySelector('.fb');
+    if (+b.dataset.a === q[2]) {
+      if (prima) ok++; prima = true; out.querySelectorAll('[data-a]').forEach(x => x.disabled = true);
+      fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q[3]} <button class="nxt" style="min-height:44px;margin-left:6px">${k + 1 < ord.length ? 'Următoarea ▸' : 'Vezi scorul ▸'}</button>`;
+      fb.querySelector('.nxt').addEventListener('click', () => { k++; intreaba(); }); fb.querySelector('.nxt').focus();
+    } else { prima = false; b.disabled = true; fb.innerHTML = '<span style="color:var(--bad)">✘ Nu încă.</span> Încearcă altă variantă.'; }
+  }));
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  joc = b.dataset.m === 'joc';
+  if (joc) { ord = Q.map((x, i) => i).sort(() => Math.random() - .5).slice(0, 6); k = 0; ok = 0; prima = true; intreaba(); } else explora(-1);
+}));
+explora(-1);
+}
+</script>

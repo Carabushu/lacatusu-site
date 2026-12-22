@@ -1,0 +1,51 @@
+<div class="lab" id="lab-corp">
+<h3>Laborator: corp, substanță sau material?</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="corp-grid" role="group" aria-label="Obiecte de atins"></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Simplificat: în viața de zi cu zi spunem „fier” și pentru cui, și pentru metal. La chimie le despărțim.</p>
+</div>
+<style>
+#lab-corp .corp-grid{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+#lab-corp .corp-grid button{min-height:48px;min-width:48px;padding:6px 12px;font-size:1rem;border-radius:12px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;text-align:center}
+#lab-corp .corp-grid button[aria-pressed="true"]{border-color:var(--acc,#0b4f8a);background:rgba(11,79,138,.12);font-weight:700}
+#lab-corp .corp-grid .em{display:block;font-size:1.5rem;line-height:1.2}
+#lab-corp .corp-opt{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+#lab-corp .corp-opt button{min-height:44px;padding:6px 12px;border-radius:10px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;font-size:1rem}
+#lab-corp .out{margin-top:8px}
+</style>
+<script>
+{
+const lab = document.getElementById('lab-corp'), grid = lab.querySelector('.corp-grid'), out = lab.querySelector('.out');
+const IT = [["🧂", "Bulgăre de sare", "<b>Corp:</b> bulgărele (are formă și volum). <b>Substanță:</b> sarea de bucătărie (NaCl, ioni de sodiu și de clor)."], ["🔩", "Cui de fier", "<b>Corp:</b> cuiul. <b>Substanță:</b> fierul. Fierul e și material, fiindcă din el se fac obiecte utile."], ["🥛", "Apă în pahar", "<b>Corp:</b> apa din pahar (volum propriu, ia forma vasului). <b>Substanță:</b> apa (H₂O)."], ["🎈", "Aer în balon", "<b>Corp:</b> aerul din balon (nu are formă și volum proprii, umple tot balonul). Aerul e un amestec de substanțe."], ["🧱", "Cărămidă", "<b>Corp:</b> cărămida. Ea e făcută dintr-un <b>material</b> de construcție (argilă arsă), un amestec de substanțe."], ["📱", "Telefon", "<b>Corp:</b> telefonul. Are multe materiale: polimeri la carcasă, sticlă specială la ecran, siliciu și metale la placa de bază, litiu la baterie."], ["🍬", "Zahăr", "<b>Substanță organică</b> (are carbon și provine din plante). Cubulețul de zahăr e un corp."], ["🥇", "Aur", "<b>Substanță anorganică</b> (element). Medalia de aur e corpul; aurul e substanța."]];
+const Q = [["Un ciocan, un cui și o cană sunt:", ["substanțe", "corpuri", "materiale", "amestecuri"], 1, "Sunt obiecte cu formă și volum: <b>corpuri</b>."], ["Zahărul, sarea și apa sunt:", ["corpuri", "materiale", "substanțe", "aparate"], 2, "Sunt <b>substanțe</b>: părți de materie cu compoziție constantă."], ["Cuprul din care se fac cabluri electrice este folosit ca:", ["corp", "material", "mineral", "substanță organică"], 1, "Substanța folosită la fabricarea obiectelor utile se numește <b>material</b>."], ["Care e substanță organică?", ["oxigenul", "apa", "proteinele", "aurul"], 2, "Proteinele au carbon și provin din organisme vii. Oxigenul, apa și aurul sunt anorganice."], ["Un bulgăre de sare este:", ["o substanță", "un corp", "un material de construcție", "un ion"], 1, "Bulgărele e <b>corpul</b>; <b>sarea</b> e substanța."], ["Aerul dintr-un balon:", ["are formă proprie", "are volum propriu", "umple tot volumul balonului", "e un solid"], 2, "Gazele nu au formă și nici volum proprii."]];
+let joc = false;
+function esc(s){return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function explora(sel) {
+  grid.innerHTML = IT.map((x, i) => `<button data-i="${i}" aria-pressed="${i === sel}"><span class="em" aria-hidden="true">${x[0]}</span>${esc(x[1])}</button>`).join('');
+  grid.querySelectorAll('[data-i]').forEach(b => b.addEventListener('click', () => { const i = +b.dataset.i; explora(i); out.innerHTML = `<b>${esc(IT[i][1])}.</b> ${IT[i][2]}`; grid.querySelector(`[data-i="${i}"]`).focus(); }));
+  if (sel < 0) out.innerHTML = 'Atinge un obiect și vezi ce e corpul, ce e substanța și ce e materialul.';
+}
+let ord = [], k = 0, ok = 0, prima = true;
+function intreaba() {
+  grid.innerHTML = '';
+  if (k >= ord.length) { out.innerHTML = `<b>Gata: ${ok} din ${ord.length} din prima încercare.</b> Apasă din nou „Provocare” pentru altă ordine.`; return; }
+  const q = Q[ord[k]];
+  out.innerHTML = `<b>${k + 1} din ${ord.length}:</b> ${q[0]}<div class="corp-opt">${q[1].map((o, i) => `<button data-a="${i}">${esc(o)}</button>`).join('')}</div><div class="fb" style="margin-top:8px"></div>`;
+  out.querySelectorAll('[data-a]').forEach(b => b.addEventListener('click', () => {
+    const fb = out.querySelector('.fb');
+    if (+b.dataset.a === q[2]) {
+      if (prima) ok++; prima = true; out.querySelectorAll('[data-a]').forEach(x => x.disabled = true);
+      fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q[3]} <button class="nxt" style="min-height:44px;margin-left:6px">${k + 1 < ord.length ? 'Următoarea ▸' : 'Vezi scorul ▸'}</button>`;
+      fb.querySelector('.nxt').addEventListener('click', () => { k++; intreaba(); }); fb.querySelector('.nxt').focus();
+    } else { prima = false; b.disabled = true; fb.innerHTML = '<span style="color:var(--bad)">✘ Nu încă.</span> Încearcă altă variantă.'; }
+  }));
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  joc = b.dataset.m === 'joc';
+  if (joc) { ord = Q.map((x, i) => i).sort(() => Math.random() - .5).slice(0, 6); k = 0; ok = 0; prima = true; intreaba(); } else explora(-1);
+}));
+explora(-1);
+}
+</script>

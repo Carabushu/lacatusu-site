@@ -1,0 +1,144 @@
+slug: materia
+titlu: "Materie. Substanță"
+eticheta: "Chimie · Unitatea 1 · Lecția 1 din 6"
+intrebare: "Cum faci diferența între o sare, un bulgăre de sare și un telefon?"
+intro: "Tot ce vezi în jur e **materie**. Afli ce e un **corp**, ce e o **substanță**, ce e un **material** și cum se împart substanțele în organice și anorganice."
+durata: cam 20 de minute
+descriere: "Materie, corp, substanță și material la chimie, clasa a VII-a: definiții, exemple, substanțe organice și anorganice, joc de sortare."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un bulgăre de sare, o picătură de apă și un telefon, cu etichetele corp, substanță și material">
+  <rect x="40" y="90" width="90" height="80" rx="10" fill="#e9eef3" stroke="#fff" stroke-width="3"/>
+  <path d="M200 90 C175 130 170 150 200 170 C230 150 225 130 200 90 Z" fill="#74b9ff" stroke="#fff" stroke-width="3"/>
+  <rect x="285" y="80" width="60" height="100" rx="10" fill="#ced4da" stroke="#fff" stroke-width="3"/>
+  <rect x="293" y="95" width="44" height="60" rx="3" fill="#212529"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-size="18" font-weight="700"><text x="85" y="215">sare</text><text x="200" y="215">apă</text><text x="315" y="215">telefon</text></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-size="22"><text x="200" y="300">CORP · SUBSTANȚĂ · MATERIAL</text><text x="200" y="345" font-size="18">materia are mai multe fețe</text></g>
+  </svg>
+desen_note:
+  "CORP · SUBSTANȚĂ · MATERIAL": "Corpul e obiectul (bulgărele, paharul cu apă). Substanța e ce îl alcătuiește (sarea, apa). Materialul e substanța folosită ca să faci obiecte utile."
+ghiceste:
+  intrebare: "Ai în mână un cui de fier. Ce este „fierul” din acest cui?"
+  variante: "a) Corpul · b) Substanța · c) Un amestec de materiale"
+  raspuns: |
+    **b)** Cuiul e **corpul** (are formă și volum). Fierul din care e făcut e **substanța**. Și fiindcă din fier se fac obiecte utile, fierul este și **material**.
+sectiuni:
+- id: corp
+  titlu: "Corp și substanță"
+  toc: Corp, substanță
+  md: |
+    **Materia** este tot ce se găsește în jurul nostru, în tot Universul. O întâlnești sub forma unor **corpuri**: o carte, un pahar cu apă, aerul dintr-un balon.
+
+    :::cards
+    **Corp** porțiune delimitată de materie, definită prin **masă** și **volumul** pe care îl ocupă.
+    **Substanță** parte de materie (gazoasă, lichidă sau solidă) cu **compoziție omogenă, constantă și bine definită**.
+    :::
+
+    Un **bulgăre de sare** e un corp, iar **sarea** e substanța. **Apa dintr-un pahar** e un corp, iar **apa** e substanța. Un **cui de fier** e un corp, iar **fierul** e substanța. Forma sub care se găsește o substanță este corpul.
+
+    Corpurile au stări de agregare diferite:
+
+    | Corpul | Formă proprie | Volum propriu |
+    |---|---|---|
+    | solid (bulgăre de sare, carte) | da | da |
+    | lichid (apă într-un pahar) | nu, ia forma vasului | da |
+    | gaz (aer într-un balon) | nu | nu, umple tot volumul |
+
+    O substanță e făcută din particule identice: **molecule** (zahărul, apa), sau **ioni** pozitivi și negativi (sarea de bucătărie). **Molecula** e cea mai mică particulă dintr-o substanță care îi păstrează proprietățile; ea e alcătuită din **atomi**.
+
+    [[mini]]
+- id: materiale
+  titlu: "Materiale"
+  toc: Materiale
+  md: |
+    Când substanțele, pure sau în amestec, sunt folosite ca să faci obiecte utile, ele se numesc **materiale**.
+
+    | Substanțe chimice | Materiale |
+    |---|---|
+    | aluminiu, apă, zahăr, oxigen, piatră-vânătă | hârtie, porțelan, ciment, mase plastice, lemn |
+
+    Un **telefon mobil** e un corp făcut din multe materiale și substanțe: carcasă din polimeri și metale ușoare (aluminiu, magneziu), ecran din sticlă specială, placa de bază din siliciu și metale (cupru, staniu, argint, aur), bateria cu litiu. Construcția lui este rezultatul cercetărilor din **Fizică** și **Chimie**.
+
+    :::rezolvat Exemplu rezolvat: corp, substanță sau material?
+    Clasifică ce e subliniat: „Țevile de apă caldă sunt făcute din **cupru**.”
+    - Țevile sunt un obiect cu formă și volum: **corp**.
+    - Din ce sunt făcute? Din cupru: cuprul e **substanța**.
+    - Cuprul e folosit ca să faci țevile: deci e și **material**. Răspuns: țevile = corp; cuprul = substanță folosită ca material.
+    :::
+
+    :::randul Rândul tău: ce e „sticla”?
+    Un geam se face din sticlă. Geamul este un corp. Cum se numește **sticla**, folosită ca să faci geamul: corp, substanță sau material? (Răspunde cu un cuvânt.)
+    raspuns: material
+    indiciu: Se folosește ca să se obțină un obiect util.
+    rezolvare: Sticla este folosită la fabricarea unui obiect util, deci este un **material**. Geamul e corpul.
+    :::
+
+    [[lab corp]]
+
+    [[mini]]
+- id: organice
+  titlu: "Substanțe organice și anorganice"
+  toc: Organice
+  md: |
+    Prima clasificare a substanțelor: **organice** au întotdeauna atomi de **carbon** (alături de alții) și provin din organisme vii; toate celelalte sunt **anorganice**.
+
+    | Anorganice | Organice |
+    |---|---|
+    | oxigen, apă, aur, fier, piatră-vânătă, săruri minerale, dioxid de carbon | metan, glucide, grăsimi, proteine, vitamine, antibiotice, detergenți, glicerină |
+
+    Despre cele organice vei afla mai multe în anii următori.
+
+    :::sortare Organică sau anorganică?
+    nota: Organice: au carbon și provin din organisme vii (în lecția de azi). Dioxidul de carbon are carbon, dar îl găsești în lista manualului la substanțele anorganice.
+    cutii: anorganică | organică
+    - oxigenul | 1 | Gaz din aer, nu are carbon.
+    - apa | 1 | H₂O.
+    - aurul | 1 | Metal.
+    - fierul | 1 | Metal.
+    - piatra-vânătă | 1 | Substanță anorganică, cristale albastre.
+    - sărurile minerale | 1 | Anorganice.
+    - dioxidul de carbon | 1 | În lista manualului: anorganică.
+    - metanul | 2 | Gazul natural, substanță organică.
+    - proteinele | 2 | Organice, din organisme vii.
+    - grăsimile | 2 | Organice.
+    - vitaminele | 2 | Organice.
+    - glicerina | 2 | Organică.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Materia** e tot ce ne înconjoară. **Corpul** e porțiunea de materie cu **masă** și **volum**."
+- "**Substanța** e partea de materie cu **compoziție omogenă, constantă și bine definită** (bulgărele de sare = corp; sarea = substanță)."
+- "Substanța e alcătuită din **molecule** sau **ioni**; moleculele din **atomi**."
+- "**Materialul** e o substanță (pură sau amestec) folosită ca să obții obiecte utile."
+- "Substanțele **organice** au **carbon** și provin din organisme vii; celelalte sunt **anorganice**."
+greseli:
+- ["Cuiul și fierul sunt același lucru.", "Cuiul e corpul; fierul e substanța din care e făcut."]
+- ["Apa e un corp.", "Apa e substanța; apa din pahar e corpul."]
+- ["Orice substanță cu carbon e organică.", "Organice sunt cele cu carbon care provin din organisme vii; dioxidul de carbon e pe lista anorganicelor."]
+glosar:
+- [materie, "tot ce se găsește în jurul nostru, în tot Universul"]
+- [corp, "porțiune delimitată de materie, definită prin masă și volum"]
+- [substanță, "parte de materie cu compoziție omogenă, constantă și bine definită"]
+- [material, "substanță sau amestec folosit la fabricarea unor obiecte utile"]
+- [moleculă, "cea mai mică particulă dintr-o substanță care păstrează proprietățile ei"]
+- [substanță organică, "substanță cu carbon, provenită din organisme vii"]
+- [substanță anorganică, "substanță care nu e organică"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 1, lecția „Materie. Substanță”."
+- "Desenul și laboratorul sunt făcute special pentru această pagină. Exemplele cu telefonul sunt rescrise din manual."
+linkuri_subsol:
+- [laboratorul.html, "Lecția următoare: Laboratorul de chimie"]
+intrebari:
+- {id: "u1a-m1", at: corp, sec: corp, t: mcq, q: "Un cui de fier este:", o: ["o substanță", "un corp", "un amestec", "un ion"], a: 1, e: "Cuiul e corpul; fierul e substanța."}
+- {id: "u1a-m2", at: corp, sec: corp, t: tf, q: "Gazele au volum propriu.", a: false, e: "Gazele nu au volum și nici formă proprii: umplu tot spațiul."}
+- {id: "u1a-m3", at: materiale, sec: materiale, t: mcq, q: "Lemnul folosit la fabricarea mobilei este:", o: ["corp", "material", "ion", "moleculă"], a: 1, e: "Substanța folosită la obiecte utile e material."}
+- {id: "u1a-m4", at: materiale, sec: materiale, t: tf, q: "Aluminiul poate fi și substanță, și material.", a: true, e: "Substanță chimică, folosită ca material (carcasa telefonului)."}
+- {id: "u1a-m5", at: organice, sec: organice, t: mcq, q: "Care substanță e organică?", o: ["apa", "oxigenul", "glicerina", "aurul"], a: 2, e: "Glicerina e organică."}
+- {id: "u1a-1", at: final, sec: corp, t: mcq, q: "Apa dintr-un pahar este:", o: ["un corp", "un ion", "un atom", "o substanță pură fără corp"], a: 0, e: "Apa din pahar e corpul; apa (H₂O) e substanța."}
+- {id: "u1a-2", at: final, sec: corp, t: tf, q: "Substanța are compoziție omogenă, constantă și bine definită.", a: true, e: "Definiția substanței."}
+- {id: "u1a-3", at: final, sec: corp, t: mcq, q: "Cea mai mică particulă dintr-o substanță care îi păstrează proprietățile este:", o: ["atomul", "molecula", "ionul", "corpul"], a: 1, e: "Definiția moleculei din manual."}
+- {id: "u1a-4", at: final, sec: materiale, t: match, q: "Asociază exemplul cu categoria.", pairs: [["bulgăre de sare", "corp"], ["sare de bucătărie", "substanță"], ["ciment", "material"], ["oxigen", "substanță anorganică"]], e: "Corpul are formă și volum; substanța are compoziție constantă; materialul se folosește la obiecte."}
+- {id: "u1a-5", at: final, sec: organice, t: tf, q: "Substanțele organice au întotdeauna în compoziție atomi de carbon.", a: true, e: "Definiția din manual."}
+- {id: "u1a-6", at: final, sec: organice, t: mcq, q: "Substanțe organice sunt:", o: ["proteinele", "aurul", "apa", "fierul"], a: 0, e: "Proteinele, glucidele, grăsimile, vitaminele sunt organice."}
+- {id: "u1a-7", at: final, sec: materiale, t: mcq, q: "Placa de bază a telefonului folosește ca material semiconductor, de obicei:", o: ["siliciul", "lemnul", "cauciucul", "sarea"], a: 0, e: "Siliciul, alături de metale."}
+- {id: "u1a-8", at: final, sec: corp, t: tf, q: "Sarea de bucătărie e alcătuită din ioni pozitivi și negativi.", a: true, e: "Ioni de sodiu și de clor."}

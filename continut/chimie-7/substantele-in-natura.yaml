@@ -1,0 +1,124 @@
+slug: substantele-in-natura
+titlu: "Recapitulare: Chimia și viața. Substanțele în natură"
+eticheta: "Chimie · Unitatea 1 · Recapitulare"
+intrebare: "Ești gata de test? Ia unitatea 1 de la capăt, într-o pagină"
+intro: "Aici ai toate noțiunile unității 1 într-un loc: **corp, substanță, material**, **laborator**, **proprietăți**, **fenomene**, **amestecuri**, **puritate** și **metode de separare**, plus modelul testului din manual."
+durata: cam 30 de minute
+descriere: "Recapitulare chimie clasa a VII-a, unitatea 1: materie, substanță, laborator, proprietăți, fenomene, amestecuri, puritate, separare; modelul testului de evaluare."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Opt noțiuni ale unității 1 puse în cerc">
+  <circle cx="200" cy="190" r="70" fill="#1971c2" stroke="#fff" stroke-width="4"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-weight="700"><text x="200" y="185" font-size="22">Unitatea</text><text x="200" y="215" font-size="22">1</text></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-size="16"><text x="200" y="60">substanță</text><text x="330" y="130">laborator</text><text x="345" y="260">proprietăți</text><text x="200" y="345">fenomene</text><text x="55" y="260">amestecuri</text><text x="65" y="130">puritate</text></g>
+  </svg>
+ghiceste:
+  intrebare: "La un test din unitatea 1, ce tip de exercițiu apare cel mai des?"
+  variante: "a) Doar definiții · b) Adevărat/fals, clasificări, separarea unui amestec și o problemă de puritate · c) Doar desene"
+  raspuns: |
+    **b)** Testul din manual are A/F, tipul proprietății (fizică/chimică), pură sau amestec, **separarea unui amestec** cu ustensilele necesare și **probleme** (puritate, densitate). Rămâi pe pagină și le încerci.
+sectiuni:
+- id: tabel
+  titlu: "Noțiunile unității, într-un tabel"
+  toc: Noțiuni
+  md: |
+    | Tema | Ce trebuie să știi |
+    |---|---|
+    | Materie. Substanță | **corp** = porțiune de materie cu masă și volum; **substanță** = compoziție omogenă, constantă; **material** = folosit la obiecte; organice (cu carbon, din organisme vii) / anorganice |
+    | Laborator | ustensile (sticlă, porțelan, auxiliare); halat, nu guști, resturi în vase speciale, eprubeta cu clește, înclinată |
+    | Proprietăți | **fizice** (observabile, măsurabile: densitate ρ = m/V) / **chimice** (schimbă compoziția) |
+    | Fenomene | **fizice** (compoziția neschimbată) / **chimice** (substanțe noi) |
+    | Pure / amestecuri | pură = compoziție determinată; amestecuri **omogene** / **eterogene**; amestecul fierbe la altă temperatură |
+    | Puritate | p = m(pură) / m(impură) · 100 |
+    | Separare | decantare, filtrare (eterogene); cristalizare, distilare (omogene); pâlnie de separare (lichide nemiscibile) |
+
+    :::sortare Corp, substanță sau material?
+    cutii: corp | substanță | material
+    - creionul | 1 | Obiect cu formă și volum.
+    - masa din laborator | 1 | Obiect.
+    - paharul | 1 | Obiect.
+    - glucoza | 2 | Substanță organică.
+    - alcoolul | 2 | Substanță organică.
+    - vitamina C | 2 | Substanță organică.
+    - sarea de bucătărie | 2 | Substanță anorganică.
+    - ipsosul | 3 | Material de construcție.
+    - cimentul | 3 | Material de construcție.
+    - bronzul | 3 | Aliaj folosit la obiecte.
+    - lemnul | 3 | Material.
+    :::
+
+    [[lab recapitulare]]
+
+    [[mini]]
+- id: test
+  titlu: "Cum arată testul din manual"
+  toc: Testul
+  md: |
+    La final de unitate, manualul dă un **test de evaluare** cu 6 tipuri de cerințe, 90 de puncte plus 10 din oficiu:
+
+    | Cerința | Ce faci |
+    |---|---|
+    | I | A/F (cu corectarea afirmațiilor false) |
+    | II | proprietate fizică sau chimică |
+    | III | alegi substanța pură dintr-o pereche |
+    | IV | separi un amestec: tipul, metodele în ordine, ustensilele |
+    | V | proprietăți fizice și o problemă de puritate |
+    | VI | o problemă cu aliaje (procente) |
+
+    :::rezolvat Exemplu rezolvat: separi un amestec de cărbune pisat, sare și apă
+    Cerința: stabilește tipul amestecului, metodele (în ordine) și ustensilele.
+    - Tipul: sarea se dizolvă în apă, cărbunele nu: **amestec eterogen** (cu o parte omogenă).
+    - Metoda 1: **filtrare** (cărbunele rămâne pe hârtie): pâlnie de sticlă, hârtie de filtru, pahar, bagheta.
+    - Metoda 2: **cristalizare** a filtratului (apa cu sare): capsulă de porțelan, trepied, sită cu strat ceramic, spirtieră.
+    - La final: în capsulă rămâne sarea cristalizată.
+    :::
+
+    :::rezolvat Exemplu rezolvat: problema cu aliaje
+    Se topesc 200 g de aliaj cu 98% fier și 100 g de aliaj cu 95% fier. Ce procent de fier are noul aliaj?
+    - Fierul din primul: 98 · 200 / 100 = 196 g.
+    - Fierul din al doilea: 95 · 100 / 100 = 95 g.
+    - Total fier: 196 + 95 = 291 g; masa totală: 300 g.
+    - Procent: 291 / 300 · 100 = **97%**.
+    :::
+
+    :::randul Rândul tău: aliaje
+    Se topesc 300 g de aliaj cu 90% fier și 100 g de aliaj cu 94% fier. Ce procent de fier are noul aliaj?
+    raspuns: 91 | %
+    indiciu: Adună masele de fier și împarte la masa totală, apoi înmulțește cu 100.
+    rezolvare: Fier: 270 + 94 = 364 g; masa totală 400 g; 364 / 400 · 100 = **91%**.
+    :::
+
+    Testele recapitulative ale unității: [10 teste cu notă](teste-u1.html).
+
+    [[mini]]
+pe_scurt:
+- "**Corp** (masă, volum) ≠ **substanță** (compoziție constantă) ≠ **material** (folosit la obiecte)."
+- "**Proprietăți fizice** (observabile/măsurabile) vs. **chimice** (schimbă compoziția); **fenomene fizice** vs. **chimice**."
+- "**Substanță pură** (constante fizice) vs. **amestec** omogen / eterogen."
+- "**Puritatea** p = m(pură) / m(impură) · 100."
+- "**Separare**: decantare, filtrare, cristalizare, distilare, pâlnie de separare."
+greseli:
+- ["Corp și substanță sunt același lucru.", "Corpul are formă și volum; substanța e din ce e făcut corpul."]
+- ["Dizolvarea e fenomen chimic.", "Dizolvarea sării e fizică."]
+- ["Pentru apă cu sare folosesc filtrarea.", "Folosești cristalizarea."]
+glosar:
+- [recapitulare, "reluarea noțiunilor unității"]
+- [evaluare, "test de verificare a cunoștințelor"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 1, lecțiile unității și pagina „Evaluare”; testele din pagină sunt scrise de noi."
+- "Desenul și laboratorul sunt făcute special pentru această pagină."
+linkuri_subsol:
+- [separarea.html, "Lecția anterioară: Metode de separare a amestecurilor"]
+- [teste-u1.html, "Teste recapitulative: Chimia și viața"]
+intrebari:
+- {id: "u1z-m1", at: tabel, sec: tabel, t: mcq, q: "Densitatea se calculează cu:", o: ["m · V", "m / V", "V / m", "m + V"], a: 1, e: "ρ = m / V."}
+- {id: "u1z-m2", at: tabel, sec: tabel, t: tf, q: "Amestecul fierbe la aceeași temperatură ca substanța pură.", a: false, e: "Corect: temperatura de fierbere diferă."}
+- {id: "u1z-m3", at: test, sec: test, t: mcq, q: "Pentru cărbune pisat, sare și apă prima metodă este:", o: ["cristalizarea", "filtrarea", "distilarea", "sublimarea"], a: 1, e: "Cărbunele rămâne pe filtru."}
+- {id: "u1z-m4", at: test, sec: test, t: num, q: "Se topesc 100 g aliaj cu 90% Fe și 100 g aliaj cu 100% Fe. Procentul de Fe (%):", a: 95, e: "(90 + 100) / 200 · 100 = 95%."}
+- {id: "u1z-1", at: final, sec: tabel, t: mcq, q: "Cuprul, fierul, aluminiul sunt substanțe:", o: ["organice", "anorganice", "amestecuri", "corpuri"], a: 1, e: "Anorganice."}
+- {id: "u1z-2", at: final, sec: tabel, t: tf, q: "Fenomenele chimice modifică compoziția substanțelor.", a: true, e: "Reacții chimice."}
+- {id: "u1z-3", at: final, sec: tabel, t: match, q: "Asociază metoda cu amestecul.", pairs: [["decantare", "nisip și apă"], ["cristalizare", "sare dizolvată în apă"], ["distilare", "alcool și apă"], ["pâlnie de separare", "apă și ulei"]], e: "Fiecare metodă potrivită proprietăților."}
+- {id: "u1z-4", at: final, sec: tabel, t: num, q: "Din 2,50 g de probă, 0,50 g sunt impurități. Puritatea (%):", a: 80, e: "2,00 / 2,50 · 100 = 80%."}
+- {id: "u1z-5", at: final, sec: tabel, t: mcq, q: "Arderea zahărului (carbonizarea) este un fenomen:", o: ["fizic", "chimic", "optic", "magnetic"], a: 1, e: "Se obține o substanță neagră."}
+- {id: "u1z-6", at: final, sec: test, t: tf, q: "Filtrarea separă componentele unui amestec omogen.", a: false, e: "Corect: filtrarea se folosește la amestecuri eterogene solid-lichid."}
+- {id: "u1z-7", at: final, sec: tabel, t: mcq, q: "Starea de agregare a apei la 25 °C este:", o: ["solidă", "lichidă", "gazoasă", "plasmă"], a: 1, e: "Lichidă (apa îngheață la 0 °C)."}
+- {id: "u1z-8", at: final, sec: tabel, t: tf, q: "Un obiect folosit ca material poate fi alcătuit dintr-un amestec.", a: true, e: "Bronzul e aliaj, deci amestec."}
