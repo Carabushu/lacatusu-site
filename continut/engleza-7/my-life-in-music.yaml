@@ -1,0 +1,109 @@
+slug: my-life-in-music
+titlu: "Recapitulare: My life in music"
+eticheta: "Limba engleză · Unitatea 6 · Recapitulare"
+intrebare: "Ce trebuie să știi din unitatea 6 ca să iei o notă mare la test?"
+intro: "**Recapitularea unității 6** și a testului din manual (*Test yourself, Units 5 & 6*): tabelul noțiunilor (present perfect continuous, simple vs. continuous, verbe frazale cu *out*, vocabularul muzicii, sugestii și sentimente, muzica Irlandei), tipurile de exerciții (alegere multiplă, dialog, vocabular, găsește greșeala, scriere, vorbire) și laboratorul de recapitulare. La final: *teste-u6* cu notă. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Recapitulare în engleză pentru clasa a VII-a, unitatea 6 My life in music: present perfect continuous, simple vs. continuous, phrasal verbs with out, sugestii, vocabular muzical, cu exerciții ca la test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o notă muzicală, o bifă și un 10"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M150 90v170M150 90l90-20v170" stroke="#b4530a" stroke-width="14" fill="none" stroke-linecap="round"/><circle cx="125" cy="262" r="26" fill="#b4530a"/><circle cx="215" cy="242" r="26" fill="#b4530a"/><path d="M270 310l24 24 50-60" stroke="#f0a05a" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Care propoziție e corectă?"
+  variante: "a) We've been playing in this band for two years. · b) We've being playing in this band for two years. · c) We play in this band since two years."
+  raspuns: |
+    **a)** *Have been* + verb cu -ing + *for* + durată. *Being* și *since* cu durată sunt greșeli frecvente.
+sectiuni:
+- id: tabel
+  titlu: "Tabelul noțiunilor"
+  toc: Tabel
+  md: |
+    | Lecția | Ce trebuie să știi | Exemplu |
+    |---|---|---|
+    | Singer songwriter: any suggestions? | genuri, talent shows, Right / Wrong / Doesn't say | *I've never listened to opera.* |
+    | Present perfect continuous | have / has been + -ing; for / since | *I've been writing songs since I was ten.* |
+    | Making music | write, start a band, record, release, download, go on tour | *They released the single two weeks ago.* |
+    | Following your dreams | I want to…; should; Why don't you…?; How about -ing | *David should join a club.* |
+    | Music and me | How do you feel? What's wrong? lyrics, melody | *Music makes me feel better.* |
+    | John Otway | 1972, 1977 (#27), 2002 (#9); hit, chart | *His fans bought the single.* |
+    | Simple vs. continuous | rezultat vs. durată; present continuous | *She's written 200 poems.* |
+    | Phrasal verbs with out | start out, find out, go out, come out, run out of, sort out | *We've run out of milk.* |
+    | The music of Ireland | oral tradition, harp, fiddle, bodhrán, Uilleann pipes, tin whistle | *The harp is on the euro coins.* |
+    | A blog entry | titlu, intro, descriere, părere, invitație | *You should check them out.* |
+
+    [[lab recapitulare]]
+
+    [[mini]]
+- id: test
+  titlu: "Cum arată testul"
+  toc: Testul
+  md: |
+    Testul din manual (*Test yourself, Units 5 & 6* și pagina *Let's practise!*) are:
+
+    1. **Multiple-choice sentence completion**: alegi cuvântul potrivit (*been, as, ago, practise, stage, concert*).
+    2. **Dialogul de completat**: alegi replicile potrivite dintr-o listă cu două în plus (sugestii: *Why don't we…? How about…? Let's…*).
+    3. **Vocabulary**: completezi cu cuvinte din listă (*release, tour, record, upload, download, post, text message, advice, ignore*).
+    4. **Grammar**: completezi cu *someone / no one / everyone* sau cu *have played / have been playing*; **găsești greșeala**.
+    5. **Writing**: un text de cca 100 de cuvinte despre piesa ta preferată.
+    6. **Speaking**: *How long have you been playing…? Have you seen them live?*
+
+    :::rezolvat Exemplu rezolvat: alege cuvântul
+    *We have ___ playing in this band for two years.* A be, B been, C being
+    - După *have* + verb cu -ing urmează **been**.
+    - Răspuns: ***B (been)***.
+    :::
+
+    :::randul Rândul tău: cuvântul din listă
+    *They've recorded a new CD, and they're going to ___ it next week.* (a lansa: release / tour / record)
+    raspuns: release
+    indiciu: A lansa = *release*.
+    rezolvare: ***release***
+    :::
+
+    :::ro Scrie despre piesa ta preferată
+    Pentru exercițiul de scriere (100 de cuvinte) notează: cine o cântă, când a apărut, cât de populară e, despre ce e, de ce îți place. Ideea: *by, first released in…, became popular because…, is about…, I like it because…*
+    :::
+
+    [[mini]]
+- id: teste
+  titlu: "Testele cu notă"
+  toc: Teste
+  md: |
+    Gata cu recapitularea? Acum încearcă **zece teste cu notă** (de la 1 la 10), ca la școală, cu explicația fiecărui răspuns: [Teste recapitulative, unitatea 6](teste-u6.html). Dacă greșești ceva, pagina îți spune ce lecție să recitești.
+
+    [[mini]]
+pe_scurt:
+- "**Present perfect continuous**: **have / has + been + -ing**; **for** + durată, **since** + moment."
+- "**Simple** = rezultat; **continuous** = durată; **present continuous** = acum."
+- "**Sugestii**: **should, Why don't you…?, How about -ing, Let's**."
+- "**Phrasal verbs with out**: **find out, run out of, sort out, come out, start out, go out**."
+- "**Muzică**: **record, release, download, go on tour, lyrics, melody, harp, fiddle**."
+greseli:
+- ["He's being working here for ten years.", "He **has been working** here for ten years."]
+- ["How about to enter?", "How about **entering**?"]
+- ["We've run out money.", "We've run out **of** money."]
+glosar:
+- [present perfect continuous, "have / has been + -ing"]
+- [release, "a lansa"]
+- [record, "a înregistra"]
+- [suggestion, "sugestie"]
+- [run out of, "a rămâne fără"]
+- [oral tradition, "tradiție orală"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 6 și „Test yourself, Units 5 & 6”. Tipurile de exerciții sunt descrise de noi; exemplele sunt rescrise."
+linkuri_subsol:
+- [blog-entry.html, "Lecția anterioară: A blog entry"]
+- [teste-u6.html, "Teste recapitulative cu notă, unitatea 6"]
+intrebari:
+- {id: "e6z-m1", at: tabel, sec: tabel, t: mcq, q: "Cum se numește forma „have been playing”?", o: ["present perfect continuous", "past simple", "present simple", "future"], a: 0, e: "have been + -ing."}
+- {id: "e6z-m2", at: tabel, sec: tabel, t: mcq, q: "Cu „How many…?” folosim de obicei…", o: ["present perfect simple", "present perfect continuous", "past continuous", "future"], a: 0, e: "Rezultat/număr."}
+- {id: "e6z-m3", at: tabel, sec: tabel, t: tf, q: "„Find out” înseamnă „a afla”.", a: true, e: "Find out."}
+- {id: "e6z-m4", at: test, sec: test, t: mcq, q: "„We have ___ playing in this band.”", o: ["been", "be", "being", "was"], a: 0, e: "have been playing."}
+- {id: "e6z-m5", at: test, sec: test, t: mcq, q: "Care e o propunere?", o: ["How about a T-shirt?", "He likes T-shirts.", "I bought a T-shirt.", "T-shirt is red."], a: 0, e: "How about…?"}
+- {id: "e6z-1", at: final, sec: tabel, t: mcq, q: "„I've been waiting ___ nine o'clock.”", o: ["since", "for", "from", "at"], a: 0, e: "Moment = since."}
+- {id: "e6z-2", at: final, sec: tabel, t: mcq, q: "„She ___ written 200 poems.”", o: ["has", "have", "is", "does"], a: 0, e: "She has written."}
+- {id: "e6z-3", at: final, sec: tabel, t: match, q: "Potrivește verbul cu sensul.", pairs: [["release", "a lansa"], ["record", "a înregistra"], ["run out of", "a rămâne fără"], ["sort out", "a rezolva"]], e: "Verbe din unitate."}
+- {id: "e6z-4", at: final, sec: tabel, t: mcq, q: "„___ don't we get him a present?”", o: ["Why", "How", "What", "Who"], a: 0, e: "Why don't we…?"}
+- {id: "e6z-5", at: final, sec: test, t: mcq, q: "Găsește greșeala: „They've been studied for the test.”", o: ["studied → studying", "for → since", "test → tests", "been → was"], a: 0, e: "been + studying."}
+- {id: "e6z-6", at: final, sec: test, t: tf, q: "Harpa apare pe monedele irlandeze de euro.", a: true, e: "Harpa celtică."}
+- {id: "e6z-7", at: final, sec: test, t: mcq, q: "„Music makes me ___ better.”", o: ["feel", "to feel", "feeling", "feels"], a: 0, e: "Make me + verb simplu."}
+- {id: "e6z-8", at: final, sec: test, t: mcq, q: "„The single came out two weeks ago” înseamnă că…", o: ["a fost lansat", "s-a pierdut", "s-a terminat", "a fost șters"], a: 0, e: "Come out = lansat."}
