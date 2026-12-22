@@ -1,0 +1,104 @@
+slug: housework-paragraph
+titlu: "Writing: A paragraph about housework"
+eticheta: "Limba engleză · Unitatea 1 · Lecția 14 din 15"
+intrebare: "Cum descrii, în câteva rânduri, ce faci acasă și ce simți despre asta?"
+intro: "**Writing**: *A paragraph about housework*. Pui patru întrebări unui coleg (*What do you have to do at home? What don't you have to do? When? How do you feel?*), iei notițe și scrii un paragraf. Model scris de noi și un plan. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "A paragraph about housework în engleză, clasa a VII-a: cum scrii un paragraf despre treburile casei cu have to și don't have to, întrebări de interviu, model și plan."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un creion"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M110 300l20-70 150-150 50 50-150 150z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M130 230l50 50M260 100l50 50" stroke="#f0a05a" stroke-width="10"/></svg>
+ghiceste:
+  intrebare: "Ce întrebare ai pune pentru a afla ce face un coleg acasă?"
+  variante: "a) What do you have to do at home? · b) Why you are tall? · c) Where is rain?"
+  raspuns: |
+    **a)** E o întrebare corectă despre obligații acasă.
+sectiuni:
+- id: model
+  titlu: "Modelul"
+  toc: Modelul
+  md: |
+    :::box My friend Maria (model scris de noi)
+    ***Maria hates clearing the table, but she has to do it every evening. She also has to vacuum her room once a week. She doesn't have to cook because her mum cooks every day. She has to do the housework on Saturday mornings. Maria thinks it's fair, but she would like a little more help from her brother.***
+    :::
+
+    [[lab paragraf]]
+
+    [[mini]]
+- id: plan
+  titlu: "Planul"
+  toc: Planul
+  md: |
+    :::ordine Cum scrii paragraful
+    limba: en
+    intrebare: Pune pașii în ordinea în care îi faci.
+    - Ask your partner four questions. | Interviul.
+    - Make notes. | Notițe.
+    - Write about what she / he has to do. | Ce trebuie.
+    - Write about what she / he doesn't have to do. | Ce nu trebuie.
+    - Say how she / he feels about it. | Părerea.
+    :::
+
+    :::rezolvat Exemplu rezolvat: completează
+    *Kate hates clearing the table, but she ___ do it every evening.*
+    - *Kate* → persoana a III-a → **has to**.
+    - Răspuns: ***has to***
+    :::
+
+    [[mini]]
+- id: scrie
+  titlu: "Scrie tu"
+  toc: Scrie
+  md: |
+    Întreabă un coleg și scrie circa 80 de cuvinte. Folosește *has to, doesn't have to, hates, likes, loves*.
+
+    :::randul Rândul tău: completează
+    *She doesn't have ___ cook.* (la)
+    raspuns: to
+    indiciu: *Doesn't have + ?*
+    rezolvare: ***to***
+    :::
+
+    :::test
+    La test scrii un paragraf despre treburile casei cu *have to / don't have to* și părerea ta.
+    ---
+    Nu scrie în paragraf date personale ale colegului (nume complet, adresă); poți folosi un prenume sau un nume inventat.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Patru întrebări: **have to, don't have to, when, how do you feel**."
+- "**She has to …** / **She doesn't have to …**"
+- "**hates, likes, loves** + **-ing**."
+- "Fără **date personale** în paragraf."
+- "Un paragraf = **o idee**, **câteva propoziții**."
+greseli:
+- ["She have to vacuum.", "She **has to** vacuum."]
+- ["She doesn't has to", "She doesn't **have to**"]
+glosar:
+- ["She has to vacuum", "Trebuie să dea cu aspiratorul."]
+- ["She doesn't have to cook", "Nu trebuie să gătească."]
+- ["once a week", "o dată pe săptămână"]
+- ["every evening", "în fiecare seară"]
+- ["I hate …", "Urăsc …"]
+- ["I like …", "Îmi place …"]
+- ["It's fair", "E corect."]
+- ["notes", "notițe"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 1. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [inventions-that-changed-the-world.html, "Lecția anterioară: Culture: Inventions that changed the world"]
+- [gadget-survey.html, "Lecția următoare: Writing: A gadget investigation"]
+intrebari:
+- {id: "e1n-m1", at: model, sec: model, t: mcq, q: "„Maria has to clear the table” înseamnă…", o: ["trebuie să strângă masa", "poate strânge", "nu strânge", "vrea să strângă"], a: 0, e: "Has to."}
+- {id: "e1n-m2", at: model, sec: model, t: mcq, q: "„She doesn't have to cook” înseamnă…", o: ["nu e necesar să gătească", "e interzis", "trebuie să gătească", "gătește mult"], a: 0, e: "Nu e necesar."}
+- {id: "e1n-m3", at: plan, sec: plan, t: mcq, q: "Primul pas:", o: ["îi pui întrebări unui coleg", "scrii paragraful", "dormi", "desenezi"], a: 0, e: "Interviu."}
+- {id: "e1n-m4", at: plan, sec: plan, t: mcq, q: "Ultimul pas:", o: ["spui cum se simte", "pui întrebări", "iei notițe", "pleci"], a: 0, e: "Părere."}
+- {id: "e1n-m5", at: scrie, sec: scrie, t: mcq, q: "Nu pui în text…", o: ["date personale", "prenume inventat", "verbe", "titlu"], a: 0, e: "Fără date."}
+- {id: "e1n-m6", at: scrie, sec: scrie, t: mcq, q: "Paragraful are circa…", o: ["80 de cuvinte", "1 cuvânt", "1000 de cuvinte", "nimic"], a: 0, e: "~80."}
+- {id: "e1n-1", at: final, sec: model, t: match, q: "Potrivește.", pairs: [["hate", "a urî"], ["clear", "a strânge"], ["vacuum", "a da cu aspiratorul"], ["fair", "corect"]], e: "Cuvinte."}
+- {id: "e1n-2", at: final, sec: plan, t: tf, q: "Faci întâi notițele, apoi scrii.", a: true, e: "Da."}
+- {id: "e1n-3", at: final, sec: model, t: mcq, q: "Cum arăți că ceva e necesar?", o: ["has to", "doesn't have to", "hates", "likes"], a: 0, e: "Has to."}
+- {id: "e1n-4", at: final, sec: model, t: mcq, q: "Cum arăți că ceva nu e necesar?", o: ["doesn't have to", "has to", "must", "mustn't"], a: 0, e: "Doesn't."}
+- {id: "e1n-5", at: final, sec: scrie, t: tf, q: "Poți folosi un nume inventat.", a: true, e: "Da."}
+- {id: "e1n-6", at: final, sec: plan, t: mcq, q: "Întrebare utilă:", o: ["What do you have to do at home?", "Where are you rain?", "Why housework blue?", "Do be you?"], a: 0, e: "Întrebare."}
+- {id: "e1n-7", at: final, sec: scrie, t: mcq, q: "Corect: „She ___ vacuum her room once a week.”", o: ["has to", "have to", "doesn't has", "haves to"], a: 0, e: "Has to."}

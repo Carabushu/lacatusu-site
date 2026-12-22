@@ -1,0 +1,104 @@
+slug: gadgets
+titlu: "Vocabulary: Gadgets"
+eticheta: "Limba engleză · Unitatea 1 · Lecția 4 din 15"
+intrebare: "Poți trăi o zi fără telefon? Dar fără telecomandă sau uscător de păr?"
+intro: "**Vocabulary**: *gadgets* (aparate): *satnav / GPS, MP3 player, torch, games console, remote control, coffee machine, calculator, docking station, hair dryer, headphones* plus *e-reader, digital camera, flat screen TV, tablet, laptop, desktop computer*. Le potrivești cu definiții și spui cât de des le folosești. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Gadgets în engleză, clasa a VII-a: satnav, MP3 player, torch, games console, remote control, hair dryer, headphones, laptop, tablet, cu potriviri și propoziții despre cât de des le folosești."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un telefon"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="130" y="50" width="140" height="300" rx="24" fill="#fff" stroke="#b4530a" stroke-width="12"/><circle cx="200" cy="315" r="14" fill="#b4530a"/><path d="M160 110h80M160 150h80M160 190h50" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Care aparat te ajută să găsești drumul într-un oraș nou?"
+  variante: "a) hair dryer · b) satnav / GPS · c) torch"
+  raspuns: |
+    **b)** *Satnav* sau *GPS* îți arată drumul.
+sectiuni:
+- id: aparate
+  titlu: "Aparatele"
+  toc: Aparatele
+  md: |
+    :::cards
+    ***a satnav / GPS*** = aparat de navigație
+    ***an MP3 player*** = player MP3
+    ***a torch*** = lanternă
+    ***a games console*** = consolă de jocuri
+    ***a remote control*** = telecomandă
+    ***a coffee machine*** = aparat de cafea
+    ***a calculator*** = calculator (de buzunar)
+    ***a docking station*** = stație de andocare
+    ***a hair dryer*** = uscător de păr
+    ***headphones*** = căști
+    ***an e-reader / a tablet / a laptop*** = cititor electronic / tabletă / laptop
+    :::
+
+    [[lab aparate]]
+
+    [[mini]]
+- id: folosire
+  titlu: "Cât de des le folosești?"
+  toc: Folosire
+  md: |
+    Propoziții: ***I often use my … · I use my … almost every day · I rarely use … · I never use …***
+
+    :::rezolvat Exemplu rezolvat: ce aparat?
+    *You use it to change the TV channel.*
+    - Schimbi canalele de departe.
+    - Răspuns: ***a remote control***
+    :::
+
+    :::randul Rândul tău: completează
+    *You use a ___ to see in the dark.* (lanternă)
+    raspuns: torch
+    indiciu: În engleza britanică.
+    rezolvare: ***torch***
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    :::test
+    La test potrivești **cuvintele cu imagini sau definiții** și alegi aparatul potrivit într-un dialog (*It's very dark. — Here's a torch for you.*).
+    ---
+    În engleza americană *torch* se spune *flashlight*; *satnav* e britanic, iar în SUA se spune de obicei *GPS*.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**satnav / GPS, MP3 player, torch, games console, remote control**."
+- "**coffee machine, calculator, docking station, hair dryer, headphones**."
+- "**often, almost every day, rarely, never** = cât de des."
+- "**torch** (UK) = **flashlight** (US)."
+- "**It's very dark. — Here's a torch.**"
+greseli:
+- ["a hearing phones", "**headphones**"]
+- ["I use rarely", "I **rarely use**"]
+glosar:
+- ["a satnav / GPS", "aparat de navigație"]
+- ["an MP3 player", "player MP3"]
+- ["a torch", "lanternă"]
+- ["a games console", "consolă de jocuri"]
+- ["a remote control", "telecomandă"]
+- ["a coffee machine", "aparat de cafea"]
+- ["a hair dryer", "uscător de păr"]
+- ["headphones", "căști"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 1. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [have-to.html, "Lecția anterioară: Grammar: have to / don't have to"]
+- [should-shouldnt.html, "Lecția următoare: Grammar: should / shouldn't"]
+intrebari:
+- {id: "e1d-m1", at: aparate, sec: aparate, t: mcq, q: "„Torch” înseamnă…", o: ["lanternă", "torță", "telefon", "lampă de birou"], a: 0, e: "Torch."}
+- {id: "e1d-m2", at: aparate, sec: aparate, t: mcq, q: "„Headphones” înseamnă…", o: ["căști", "difuzoare", "ecran", "tastatură"], a: 0, e: "Headphones."}
+- {id: "e1d-m3", at: aparate, sec: aparate, t: mcq, q: "„Remote control” înseamnă…", o: ["telecomandă", "robot", "aparat foto", "calculator"], a: 0, e: "Remote."}
+- {id: "e1d-m4", at: aparate, sec: aparate, t: mcq, q: "„Hair dryer” înseamnă…", o: ["uscător de păr", "pieptene", "periuță", "foarfece"], a: 0, e: "Hair dryer."}
+- {id: "e1d-m5", at: folosire, sec: folosire, t: mcq, q: "Aparatul care îți arată drumul:", o: ["satnav / GPS", "calculator", "MP3 player", "coffee machine"], a: 0, e: "GPS."}
+- {id: "e1d-m6", at: folosire, sec: folosire, t: mcq, q: "Faci cafea cu…", o: ["coffee machine", "torch", "calculator", "docking station"], a: 0, e: "Coffee machine."}
+- {id: "e1d-1", at: final, sec: aparate, t: match, q: "Potrivește.", pairs: [["torch", "lanternă"], ["headphones", "căști"], ["calculator", "calculator de buzunar"], ["games console", "consolă de jocuri"]], e: "Aparate."}
+- {id: "e1d-2", at: final, sec: aparate, t: tf, q: "„Rarely” înseamnă „des”.", a: false, e: "Rarely = rar."}
+- {id: "e1d-3", at: final, sec: test, t: mcq, q: "„It's very dark. I can't see anything.” — ___", o: ["Here's a torch for you.", "You need headphones.", "Use a calculator.", "Use a hair dryer."], a: 0, e: "Torch."}
+- {id: "e1d-4", at: final, sec: test, t: mcq, q: "În SUA, „torch” se spune…", o: ["flashlight", "lamp", "satnav", "tablet"], a: 0, e: "Flashlight."}
+- {id: "e1d-5", at: final, sec: folosire, t: tf, q: "„I use it almost every day” înseamnă foarte des.", a: true, e: "Da."}
+- {id: "e1d-6", at: final, sec: folosire, t: mcq, q: "Asculți muzică cu…", o: ["MP3 player și căști", "calculator", "torch", "coffee machine"], a: 0, e: "MP3."}
+- {id: "e1d-7", at: final, sec: aparate, t: mcq, q: "„Games console” este…", o: ["consolă de jocuri", "calculator", "telecomandă", "aparat foto"], a: 0, e: "Games console."}

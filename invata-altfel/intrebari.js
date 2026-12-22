@@ -12413,6 +12413,208 @@ window.BANK = {
   ],
   "unit": "engleza-7-u4"
  },
+ "asking-for-repetition": {
+  "title": "Functions: Asking for repetition and clarification",
+  "subject": "Limba engleză",
+  "url": "engleza-7/asking-for-repetition.html",
+  "q": [
+   {
+    "id": "e1l-m1",
+    "at": "expresii",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "„Sorry?” când ceri…",
+    "o": [
+     "repetarea",
+     "un cadou",
+     "o scuză mare",
+     "o carte"
+    ],
+    "a": 0,
+    "e": "Repetare."
+   },
+   {
+    "id": "e1l-m2",
+    "at": "expresii",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "„Like what?” înseamnă…",
+    "o": [
+     "de exemplu?",
+     "ce e asta?",
+     "cine ești?",
+     "unde?"
+    ],
+    "a": 0,
+    "e": "Exemplu."
+   },
+   {
+    "id": "e1l-m3",
+    "at": "expresii",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "„What do you mean?” înseamnă…",
+    "o": [
+     "ce vrei să spui?",
+     "cine ești?",
+     "unde mergi?",
+     "cât costă?"
+    ],
+    "a": 0,
+    "e": "Mean."
+   },
+   {
+    "id": "e1l-m4",
+    "at": "expresii",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "Cum ceri politicos să repete?",
+    "o": [
+     "Can you say that again, please?",
+     "Say it!",
+     "Again!",
+     "Repeat now!"
+    ],
+    "a": 0,
+    "e": "Politicos."
+   },
+   {
+    "id": "e1l-m5",
+    "at": "dialoguri",
+    "sec": "dialoguri",
+    "t": "mcq",
+    "q": "„Come to my house.” — „Sorry, no chance.” — „___?”",
+    "o": [
+     "Like what?",
+     "Sorry the",
+     "Never.",
+     "So."
+    ],
+    "a": 0,
+    "e": "Like what."
+   },
+   {
+    "id": "e1l-m6",
+    "at": "dialoguri",
+    "sec": "dialoguri",
+    "t": "mcq",
+    "q": "Ce zici când nu ai auzit?",
+    "o": [
+     "Sorry?",
+     "Great!",
+     "Never mind!",
+     "No chance!"
+    ],
+    "a": 0,
+    "e": "Sorry."
+   },
+   {
+    "id": "e1l-1",
+    "at": "final",
+    "sec": "expresii",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "Sorry?",
+      "repetă"
+     ],
+     [
+      "Like what?",
+      "exemplu"
+     ],
+     [
+      "What do you mean?",
+      "explică"
+     ],
+     [
+      "I don't understand.",
+      "nu înțeleg"
+     ]
+    ],
+    "e": "Funcții."
+   },
+   {
+    "id": "e1l-2",
+    "at": "final",
+    "sec": "expresii",
+    "t": "tf",
+    "q": "„What do you mean?” cere o explicație.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e1l-3",
+    "at": "final",
+    "sec": "joc",
+    "t": "mcq",
+    "q": "Care expresie cere un exemplu?",
+    "o": [
+     "Like what?",
+     "Sorry?",
+     "I'm busy.",
+     "Goodbye."
+    ],
+    "a": 0,
+    "e": "Exemplu."
+   },
+   {
+    "id": "e1l-4",
+    "at": "final",
+    "sec": "joc",
+    "t": "mcq",
+    "q": "Care expresie cere repetarea?",
+    "o": [
+     "Can you say that again?",
+     "Like what?",
+     "What do you mean?",
+     "Never mind."
+    ],
+    "a": 0,
+    "e": "Repetă."
+   },
+   {
+    "id": "e1l-5",
+    "at": "final",
+    "sec": "joc",
+    "t": "tf",
+    "q": "Când nu înțelegi, e normal să ceri o repetare.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e1l-6",
+    "at": "final",
+    "sec": "dialoguri",
+    "t": "mcq",
+    "q": "„What do you mean?” cere…",
+    "o": [
+     "o explicație",
+     "un cadou",
+     "o poezie",
+     "un drum"
+    ],
+    "a": 0,
+    "e": "Explicație."
+   },
+   {
+    "id": "e1l-7",
+    "at": "final",
+    "sec": "joc",
+    "t": "mcq",
+    "q": "În joc de rol, B…",
+    "o": [
+     "cere repetarea și un exemplu",
+     "ignoră pe A",
+     "pleacă",
+     "doarme"
+    ],
+    "a": 0,
+    "e": "Roluri."
+   }
+  ],
+  "unit": "engleza-7-u1"
+ },
  "asking-permission": {
   "title": "Functions: Asking and giving / refusing permission",
   "subject": "Limba engleză",
@@ -13646,6 +13848,208 @@ window.BANK = {
   ],
   "unit": "engleza-7-u10"
  },
+ "caring-for-people": {
+  "title": "Values: Caring for people and the environment",
+  "subject": "Limba engleză",
+  "url": "engleza-7/caring-for-people.html",
+  "q": [
+   {
+    "id": "e1b-m1",
+    "at": "valori",
+    "sec": "valori",
+    "t": "mcq",
+    "q": "„Caring about the environment” înseamnă…",
+    "o": [
+     "îți pasă de mediu",
+     "îți place cartea",
+     "ești supărat",
+     "mergi pe jos"
+    ],
+    "a": 0,
+    "e": "Environment."
+   },
+   {
+    "id": "e1b-m2",
+    "at": "valori",
+    "sec": "valori",
+    "t": "mcq",
+    "q": "„Appearance” înseamnă…",
+    "o": [
+     "aspect",
+     "ajutor",
+     "mediu",
+     "muncă"
+    ],
+    "a": 0,
+    "e": "Appearance."
+   },
+   {
+    "id": "e1b-m3",
+    "at": "intrebari",
+    "sec": "intrebari",
+    "t": "mcq",
+    "q": "„Are you cold? I can give you my jumper.” arată grijă pentru…",
+    "o": [
+     "alți oameni",
+     "mediu",
+     "muncă",
+     "aspect"
+    ],
+    "a": 0,
+    "e": "Other people."
+   },
+   {
+    "id": "e1b-m4",
+    "at": "intrebari",
+    "sec": "intrebari",
+    "t": "mcq",
+    "q": "„She cares about her work” înseamnă…",
+    "o": [
+     "îi pasă de muncă",
+     "nu-i pasă",
+     "e obosită",
+     "a plecat"
+    ],
+    "a": 0,
+    "e": "Work."
+   },
+   {
+    "id": "e1b-m5",
+    "at": "tu",
+    "sec": "tu",
+    "t": "mcq",
+    "q": "Completează: „He ___ about the environment.”",
+    "o": [
+     "cares",
+     "care",
+     "caring",
+     "cared not"
+    ],
+    "a": 0,
+    "e": "Cares."
+   },
+   {
+    "id": "e1b-m6",
+    "at": "tu",
+    "sec": "tu",
+    "t": "mcq",
+    "q": "Ce faci când îți pasă de mediu?",
+    "o": [
+     "reciclezi",
+     "arunci peste tot",
+     "lași apa deschisă",
+     "tai copacii"
+    ],
+    "a": 0,
+    "e": "Recycle."
+   },
+   {
+    "id": "e1b-1",
+    "at": "final",
+    "sec": "valori",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "environment",
+      "mediu"
+     ],
+     [
+      "appearance",
+      "aspect"
+     ],
+     [
+      "quality",
+      "calitate"
+     ],
+     [
+      "care about",
+      "a-ți păsa de"
+     ]
+    ],
+    "e": "Cuvinte."
+   },
+   {
+    "id": "e1b-2",
+    "at": "final",
+    "sec": "valori",
+    "t": "tf",
+    "q": "Să-ți pese de aspectul tău e și el o valoare.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e1b-3",
+    "at": "final",
+    "sec": "intrebari",
+    "t": "mcq",
+    "q": "„Does he care about other people?”",
+    "o": [
+     "Yes, he does.",
+     "Yes, he do.",
+     "Yes, he is.",
+     "No, he not."
+    ],
+    "a": 0,
+    "e": "Does."
+   },
+   {
+    "id": "e1b-4",
+    "at": "final",
+    "sec": "intrebari",
+    "t": "mcq",
+    "q": "Cum răspunzi: „Does she care about the environment?” (da)",
+    "o": [
+     "Yes, she does.",
+     "Yes, she cares.",
+     "Yes, she is.",
+     "Yes, she has."
+    ],
+    "a": 0,
+    "e": "Does."
+   },
+   {
+    "id": "e1b-5",
+    "at": "final",
+    "sec": "tu",
+    "t": "tf",
+    "q": "„I care about my work” înseamnă că îți pasă de calitatea muncii.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e1b-6",
+    "at": "final",
+    "sec": "valori",
+    "t": "mcq",
+    "q": "„Switch off the radio, please” arată grijă pentru…",
+    "o": [
+     "alt om",
+     "mediu",
+     "aspect",
+     "muncă"
+    ],
+    "a": 0,
+    "e": "Respect."
+   },
+   {
+    "id": "e1b-7",
+    "at": "final",
+    "sec": "tu",
+    "t": "mcq",
+    "q": "„Environment” înseamnă…",
+    "o": [
+     "mediu",
+     "educație",
+     "examen",
+     "mașină"
+    ],
+    "a": 0,
+    "e": "Environment."
+   }
+  ],
+  "unit": "engleza-7-u1"
+ },
  "caring-for-the-world": {
   "title": "Values: Caring for the world",
   "subject": "Limba engleză",
@@ -14064,6 +14468,208 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u10"
+ },
+ "classroom-rules": {
+  "title": "Self-esteem: Classroom rules",
+  "subject": "Limba engleză",
+  "url": "engleza-7/classroom-rules.html",
+  "q": [
+   {
+    "id": "e1i-m1",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "„Students have to study for tests” înseamnă…",
+    "o": [
+     "e necesar",
+     "e interzis",
+     "e o idee",
+     "e un joc"
+    ],
+    "a": 0,
+    "e": "Have to."
+   },
+   {
+    "id": "e1i-m2",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "„Rubbish” înseamnă…",
+    "o": [
+     "gunoi",
+     "carte",
+     "pix",
+     "scaun"
+    ],
+    "a": 0,
+    "e": "Rubbish."
+   },
+   {
+    "id": "e1i-m3",
+    "at": "parere",
+    "sec": "parere",
+    "t": "mcq",
+    "q": "„It's not fair” înseamnă…",
+    "o": [
+     "nu e corect",
+     "e frumos",
+     "e ușor",
+     "e vechi"
+    ],
+    "a": 0,
+    "e": "Not fair."
+   },
+   {
+    "id": "e1i-m4",
+    "at": "parere",
+    "sec": "parere",
+    "t": "mcq",
+    "q": "Cum spui că ești de acord?",
+    "o": [
+     "I agree because …",
+     "No way",
+     "Maybe never",
+     "Stop"
+    ],
+    "a": 0,
+    "e": "Agree."
+   },
+   {
+    "id": "e1i-m5",
+    "at": "vot",
+    "sec": "vot",
+    "t": "mcq",
+    "q": "O regulă bună este…",
+    "o": [
+     "clară și respectată de toți",
+     "secretă",
+     "foarte lungă",
+     "impusă fără explicație"
+    ],
+    "a": 0,
+    "e": "Clară."
+   },
+   {
+    "id": "e1i-m6",
+    "at": "vot",
+    "sec": "vot",
+    "t": "mcq",
+    "q": "Ce faceți cu regulile?",
+    "o": [
+     "le votați și le puneți pe afiș",
+     "le ascundeți",
+     "le ștergeți",
+     "le uitați"
+    ],
+    "a": 0,
+    "e": "Votați."
+   },
+   {
+    "id": "e1i-1",
+    "at": "final",
+    "sec": "reguli",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "have to",
+      "necesar"
+     ],
+     [
+      "should",
+      "sfat"
+     ],
+     [
+      "mustn't",
+      "interzis"
+     ],
+     [
+      "don't have to",
+      "nu e necesar"
+     ]
+    ],
+    "e": "Moduri."
+   },
+   {
+    "id": "e1i-2",
+    "at": "final",
+    "sec": "reguli",
+    "t": "tf",
+    "q": "Elevii trebuie să lase gunoi pe bănci.",
+    "a": false,
+    "e": "Mustn't."
+   },
+   {
+    "id": "e1i-3",
+    "at": "final",
+    "sec": "parere",
+    "t": "mcq",
+    "q": "„I think it's fair that …” exprimă…",
+    "o": [
+     "o părere",
+     "o întrebare",
+     "un ordin",
+     "un nume"
+    ],
+    "a": 0,
+    "e": "Părere."
+   },
+   {
+    "id": "e1i-4",
+    "at": "final",
+    "sec": "parere",
+    "t": "mcq",
+    "q": "Regulile se discută…",
+    "o": [
+     "în clasă, cu respect",
+     "în secret",
+     "doar cu directorul",
+     "niciodată"
+    ],
+    "a": 0,
+    "e": "Discuție."
+   },
+   {
+    "id": "e1i-5",
+    "at": "final",
+    "sec": "vot",
+    "t": "tf",
+    "q": "Votul ajută ca toți să respecte regulile.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e1i-6",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "„Students should speak English as much as possible” e…",
+    "o": [
+     "un sfat",
+     "o interdicție",
+     "o obligație",
+     "o glumă"
+    ],
+    "a": 0,
+    "e": "Should."
+   },
+   {
+    "id": "e1i-7",
+    "at": "final",
+    "sec": "vot",
+    "t": "mcq",
+    "q": "„A poster” înseamnă…",
+    "o": [
+     "un afiș",
+     "un pix",
+     "un test",
+     "un scaun"
+    ],
+    "a": 0,
+    "e": "Poster."
+   }
+  ],
+  "unit": "engleza-7-u1"
  },
  "communication-history": {
   "title": "Culture: Communication through history",
@@ -15126,6 +15732,208 @@ window.BANK = {
   ],
   "unit": "engleza-7-u8"
  },
+ "dry-bath-inventor": {
+  "title": "Reading: A young inventor",
+  "subject": "Limba engleză",
+  "url": "engleza-7/dry-bath-inventor.html",
+  "q": [
+   {
+    "id": "e1a-m1",
+    "at": "text",
+    "sec": "text",
+    "t": "mcq",
+    "q": "„Invent” înseamnă…",
+    "o": [
+     "a inventa",
+     "a vinde",
+     "a spăla",
+     "a bea"
+    ],
+    "a": 0,
+    "e": "Invent."
+   },
+   {
+    "id": "e1a-m2",
+    "at": "text",
+    "sec": "text",
+    "t": "mcq",
+    "q": "DryBath este…",
+    "o": [
+     "un gel pentru piele",
+     "un săpun lichid",
+     "o mașină",
+     "un robinet"
+    ],
+    "a": 0,
+    "e": "Gel."
+   },
+   {
+    "id": "e1a-m3",
+    "at": "adevarat",
+    "sec": "adevarat",
+    "t": "mcq",
+    "q": "Ludwick Marishane e din…",
+    "o": [
+     "Africa de Sud",
+     "Anglia",
+     "Brazilia",
+     "Japonia"
+    ],
+    "a": 0,
+    "e": "South Africa."
+   },
+   {
+    "id": "e1a-m4",
+    "at": "adevarat",
+    "sec": "adevarat",
+    "t": "mcq",
+    "q": "„Shocking” înseamnă…",
+    "o": [
+     "șocant",
+     "plăcut",
+     "scurt",
+     "vechi"
+    ],
+    "a": 0,
+    "e": "Shocking."
+   },
+   {
+    "id": "e1a-m5",
+    "at": "azi",
+    "sec": "azi",
+    "t": "mcq",
+    "q": "Trachomul este…",
+    "o": [
+     "o infecție a ochilor",
+     "o boală de dinți",
+     "o răceală",
+     "o alergie"
+    ],
+    "a": 0,
+    "e": "Eye infection."
+   },
+   {
+    "id": "e1a-m6",
+    "at": "azi",
+    "sec": "azi",
+    "t": "mcq",
+    "q": "Ce ajută la prevenirea trachomului?",
+    "o": [
+     "spălatul feței cu apă curată",
+     "mai multă ciocolată",
+     "somn mai puțin",
+     "jocuri"
+    ],
+    "a": 0,
+    "e": "Face washing."
+   },
+   {
+    "id": "e1a-1",
+    "at": "final",
+    "sec": "text",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "research",
+      "a cerceta"
+     ],
+     [
+      "blind",
+      "orb"
+     ],
+     [
+      "infection",
+      "infecție"
+     ],
+     [
+      "inventor",
+      "inventator"
+     ]
+    ],
+    "e": "Cuvinte."
+   },
+   {
+    "id": "e1a-2",
+    "at": "final",
+    "sec": "adevarat",
+    "t": "tf",
+    "q": "DryBath economisește apă.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e1a-3",
+    "at": "final",
+    "sec": "azi",
+    "t": "mcq",
+    "q": "Câte persoane au vedere slabă sau sunt orbi din cauza trachomului (OMS)?",
+    "o": [
+     "circa 1,9 milioane",
+     "8 milioane pe an",
+     "1 miliard",
+     "100"
+    ],
+    "a": 0,
+    "e": "1,9 milioane."
+   },
+   {
+    "id": "e1a-4",
+    "at": "final",
+    "sec": "azi",
+    "t": "tf",
+    "q": "Manualul spune 8 milioane de cazuri noi pe an; OMS dă alte cifre.",
+    "a": true,
+    "e": "Verifică sursa."
+   },
+   {
+    "id": "e1a-5",
+    "at": "final",
+    "sec": "text",
+    "t": "mcq",
+    "q": "„Research” se face…",
+    "o": [
+     "pe internet sau în cărți",
+     "doar pe stradă",
+     "în somn",
+     "în mașină"
+    ],
+    "a": 0,
+    "e": "Research."
+   },
+   {
+    "id": "e1a-6",
+    "at": "final",
+    "sec": "adevarat",
+    "t": "mcq",
+    "q": "Ludwick a vrut să facă un produs…",
+    "o": [
+     "pentru piele",
+     "pentru mâncare",
+     "pentru mașini",
+     "pentru haine"
+    ],
+    "a": 0,
+    "e": "Skin."
+   },
+   {
+    "id": "e1a-7",
+    "at": "final",
+    "sec": "azi",
+    "t": "mcq",
+    "q": "Unde cauți date sigure despre sănătate?",
+    "o": [
+     "pe site-ul OMS",
+     "pe un meme",
+     "într-un zvon",
+     "pe un joc"
+    ],
+    "a": 0,
+    "e": "Surse oficiale."
+   }
+  ],
+  "unit": "engleza-7-u1"
+ },
  "energy-verbs": {
   "title": "Vocabulary: Verbs to talk about energy",
   "subject": "Limba engleză",
@@ -15770,6 +16578,208 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u7"
+ },
+ "expressions-with-like": {
+  "title": "WordWise: Expressions with like",
+  "subject": "Limba engleză",
+  "url": "engleza-7/expressions-with-like.html",
+  "q": [
+   {
+    "id": "e1k-m1",
+    "at": "expresii",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "„Looks like” înseamnă…",
+    "o": [
+     "arată ca",
+     "miroase ca",
+     "cântă",
+     "vorbește"
+    ],
+    "a": 0,
+    "e": "Looks like."
+   },
+   {
+    "id": "e1k-m2",
+    "at": "expresii",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "„Tastes like fish” înseamnă…",
+    "o": [
+     "are gust de pește",
+     "miroase a pește",
+     "arată ca un pește",
+     "e pește"
+    ],
+    "a": 0,
+    "e": "Tastes."
+   },
+   {
+    "id": "e1k-m3",
+    "at": "expresii",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "„Sounds like Jim” înseamnă…",
+    "o": [
+     "sună ca Jim",
+     "arată ca Jim",
+     "mirosul lui Jim",
+     "Jim a plecat"
+    ],
+    "a": 0,
+    "e": "Sounds."
+   },
+   {
+    "id": "e1k-m4",
+    "at": "expresii",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "„Like what?” se folosește când…",
+    "o": [
+     "ceri un exemplu",
+     "te superi",
+     "pleci",
+     "te saluți"
+    ],
+    "a": 0,
+    "e": "Exemplu."
+   },
+   {
+    "id": "e1k-m5",
+    "at": "dialog",
+    "sec": "dialog",
+    "t": "mcq",
+    "q": "„What's that animal?” — „It ___ a dog.”",
+    "o": [
+     "looks like",
+     "tastes like",
+     "sounds",
+     "is look"
+    ],
+    "a": 0,
+    "e": "Looks like."
+   },
+   {
+    "id": "e1k-m6",
+    "at": "dialog",
+    "sec": "dialog",
+    "t": "mcq",
+    "q": "„Someone's talking. Who is it?” — „It ___ Jim.”",
+    "o": [
+     "sounds like",
+     "looks like",
+     "tastes like",
+     "smells"
+    ],
+    "a": 0,
+    "e": "Sounds."
+   },
+   {
+    "id": "e1k-1",
+    "at": "final",
+    "sec": "expresii",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "looks like",
+      "aspect"
+     ],
+     [
+      "sounds like",
+      "sunet"
+     ],
+     [
+      "tastes like",
+      "gust"
+     ],
+     [
+      "Like what?",
+      "exemplu"
+     ]
+    ],
+    "e": "Sensuri."
+   },
+   {
+    "id": "e1k-2",
+    "at": "final",
+    "sec": "expresii",
+    "t": "tf",
+    "q": "„It looks like a dog” înseamnă că e sigur un câine.",
+    "a": false,
+    "e": "Doar seamănă."
+   },
+   {
+    "id": "e1k-3",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„I hate tomatoes.” — „I'm ___ you.”",
+    "o": [
+     "like",
+     "alike",
+     "liking",
+     "likes"
+    ],
+    "a": 0,
+    "e": "Like."
+   },
+   {
+    "id": "e1k-4",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„He's a nice guy.” — „He's just ___ his sister.”",
+    "o": [
+     "like",
+     "as",
+     "alike",
+     "liking"
+    ],
+    "a": 0,
+    "e": "Like."
+   },
+   {
+    "id": "e1k-5",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Like poate fi și prepoziție (ca).",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e1k-6",
+    "at": "final",
+    "sec": "dialog",
+    "t": "mcq",
+    "q": "„Let's go to the cinema.” — „That ___ a great idea.”",
+    "o": [
+     "sounds like",
+     "looks like",
+     "tastes like",
+     "smells like"
+    ],
+    "a": 0,
+    "e": "Sounds like."
+   },
+   {
+    "id": "e1k-7",
+    "at": "final",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "Care e corectă?",
+    "o": [
+     "It tastes like fish.",
+     "It tastes as fish.",
+     "It tastes fish like.",
+     "It tasting fish."
+    ],
+    "a": 0,
+    "e": "Like."
+   }
+  ],
+  "unit": "engleza-7-u1"
  },
  "feelings-about-the-future": {
   "title": "Vocabulary: Feelings about future events",
@@ -18246,6 +19256,410 @@ window.BANK = {
   ],
   "unit": "engleza-7-u9"
  },
+ "gadget-survey": {
+  "title": "Writing: A gadget investigation",
+  "subject": "Limba engleză",
+  "url": "engleza-7/gadget-survey.html",
+  "q": [
+   {
+    "id": "e1o-m1",
+    "at": "intrebari",
+    "sec": "intrebari",
+    "t": "mcq",
+    "q": "„Survey” înseamnă…",
+    "o": [
+     "sondaj",
+     "test",
+     "cadou",
+     "joc"
+    ],
+    "a": 0,
+    "e": "Survey."
+   },
+   {
+    "id": "e1o-m2",
+    "at": "intrebari",
+    "sec": "intrebari",
+    "t": "mcq",
+    "q": "„Gadget” înseamnă…",
+    "o": [
+     "aparat",
+     "joc",
+     "oraș",
+     "nume"
+    ],
+    "a": 0,
+    "e": "Gadget."
+   },
+   {
+    "id": "e1o-m3",
+    "at": "grafic",
+    "sec": "grafic",
+    "t": "mcq",
+    "q": "10 colegi, 5 aleg smartphone. Procent:",
+    "o": [
+     "50%",
+     "5%",
+     "500%",
+     "15%"
+    ],
+    "a": 0,
+    "e": "50%."
+   },
+   {
+    "id": "e1o-m4",
+    "at": "grafic",
+    "sec": "grafic",
+    "t": "mcq",
+    "q": "20 colegi, 5 aleg tabletă. Procent:",
+    "o": [
+     "25%",
+     "5%",
+     "50%",
+     "10%"
+    ],
+    "a": 0,
+    "e": "25%."
+   },
+   {
+    "id": "e1o-m5",
+    "at": "scriere",
+    "sec": "scriere",
+    "t": "mcq",
+    "q": "„Most students chose…” înseamnă…",
+    "o": [
+     "cei mai mulți au ales",
+     "nimeni nu a ales",
+     "toți au ales",
+     "doi au ales"
+    ],
+    "a": 0,
+    "e": "Most."
+   },
+   {
+    "id": "e1o-m6",
+    "at": "scriere",
+    "sec": "scriere",
+    "t": "mcq",
+    "q": "„Nobody chose” înseamnă…",
+    "o": [
+     "nimeni nu a ales",
+     "toți au ales",
+     "unii",
+     "mulți"
+    ],
+    "a": 0,
+    "e": "Nobody."
+   },
+   {
+    "id": "e1o-1",
+    "at": "final",
+    "sec": "intrebari",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "survey",
+      "sondaj"
+     ],
+     [
+      "pie chart",
+      "diagramă circulară"
+     ],
+     [
+      "favourite",
+      "preferat"
+     ],
+     [
+      "useful",
+      "util"
+     ]
+    ],
+    "e": "Cuvinte."
+   },
+   {
+    "id": "e1o-2",
+    "at": "final",
+    "sec": "scriere",
+    "t": "tf",
+    "q": "Un sondaj într-o clasă reprezintă toată țara.",
+    "a": false,
+    "e": "Doar clasa."
+   },
+   {
+    "id": "e1o-3",
+    "at": "final",
+    "sec": "intrebari",
+    "t": "mcq",
+    "q": "Care e o întrebare de sondaj?",
+    "o": [
+     "How often do you use it?",
+     "What blue?",
+     "Who rain?",
+     "Be you?"
+    ],
+    "a": 0,
+    "e": "Întrebare."
+   },
+   {
+    "id": "e1o-4",
+    "at": "final",
+    "sec": "grafic",
+    "t": "mcq",
+    "q": "10 colegi, 3 aleg laptop. Procent:",
+    "o": [
+     "30%",
+     "3%",
+     "13%",
+     "7%"
+    ],
+    "a": 0,
+    "e": "30%."
+   },
+   {
+    "id": "e1o-5",
+    "at": "final",
+    "sec": "grafic",
+    "t": "tf",
+    "q": "Procentul = parte / total × 100.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e1o-6",
+    "at": "final",
+    "sec": "scriere",
+    "t": "mcq",
+    "q": "Ce nu pui în tabel?",
+    "o": [
+     "numele colegilor",
+     "răspunsurile",
+     "datele",
+     "categoriile"
+    ],
+    "a": 0,
+    "e": "Fără nume."
+   },
+   {
+    "id": "e1o-7",
+    "at": "final",
+    "sec": "scriere",
+    "t": "mcq",
+    "q": "„Fewer” înseamnă…",
+    "o": [
+     "mai puțini",
+     "mai mulți",
+     "toți",
+     "niciunul"
+    ],
+    "a": 0,
+    "e": "Fewer."
+   }
+  ],
+  "unit": "engleza-7-u1"
+ },
+ "gadgets": {
+  "title": "Vocabulary: Gadgets",
+  "subject": "Limba engleză",
+  "url": "engleza-7/gadgets.html",
+  "q": [
+   {
+    "id": "e1d-m1",
+    "at": "aparate",
+    "sec": "aparate",
+    "t": "mcq",
+    "q": "„Torch” înseamnă…",
+    "o": [
+     "lanternă",
+     "torță",
+     "telefon",
+     "lampă de birou"
+    ],
+    "a": 0,
+    "e": "Torch."
+   },
+   {
+    "id": "e1d-m2",
+    "at": "aparate",
+    "sec": "aparate",
+    "t": "mcq",
+    "q": "„Headphones” înseamnă…",
+    "o": [
+     "căști",
+     "difuzoare",
+     "ecran",
+     "tastatură"
+    ],
+    "a": 0,
+    "e": "Headphones."
+   },
+   {
+    "id": "e1d-m3",
+    "at": "aparate",
+    "sec": "aparate",
+    "t": "mcq",
+    "q": "„Remote control” înseamnă…",
+    "o": [
+     "telecomandă",
+     "robot",
+     "aparat foto",
+     "calculator"
+    ],
+    "a": 0,
+    "e": "Remote."
+   },
+   {
+    "id": "e1d-m4",
+    "at": "aparate",
+    "sec": "aparate",
+    "t": "mcq",
+    "q": "„Hair dryer” înseamnă…",
+    "o": [
+     "uscător de păr",
+     "pieptene",
+     "periuță",
+     "foarfece"
+    ],
+    "a": 0,
+    "e": "Hair dryer."
+   },
+   {
+    "id": "e1d-m5",
+    "at": "folosire",
+    "sec": "folosire",
+    "t": "mcq",
+    "q": "Aparatul care îți arată drumul:",
+    "o": [
+     "satnav / GPS",
+     "calculator",
+     "MP3 player",
+     "coffee machine"
+    ],
+    "a": 0,
+    "e": "GPS."
+   },
+   {
+    "id": "e1d-m6",
+    "at": "folosire",
+    "sec": "folosire",
+    "t": "mcq",
+    "q": "Faci cafea cu…",
+    "o": [
+     "coffee machine",
+     "torch",
+     "calculator",
+     "docking station"
+    ],
+    "a": 0,
+    "e": "Coffee machine."
+   },
+   {
+    "id": "e1d-1",
+    "at": "final",
+    "sec": "aparate",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "torch",
+      "lanternă"
+     ],
+     [
+      "headphones",
+      "căști"
+     ],
+     [
+      "calculator",
+      "calculator de buzunar"
+     ],
+     [
+      "games console",
+      "consolă de jocuri"
+     ]
+    ],
+    "e": "Aparate."
+   },
+   {
+    "id": "e1d-2",
+    "at": "final",
+    "sec": "aparate",
+    "t": "tf",
+    "q": "„Rarely” înseamnă „des”.",
+    "a": false,
+    "e": "Rarely = rar."
+   },
+   {
+    "id": "e1d-3",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„It's very dark. I can't see anything.” — ___",
+    "o": [
+     "Here's a torch for you.",
+     "You need headphones.",
+     "Use a calculator.",
+     "Use a hair dryer."
+    ],
+    "a": 0,
+    "e": "Torch."
+   },
+   {
+    "id": "e1d-4",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "În SUA, „torch” se spune…",
+    "o": [
+     "flashlight",
+     "lamp",
+     "satnav",
+     "tablet"
+    ],
+    "a": 0,
+    "e": "Flashlight."
+   },
+   {
+    "id": "e1d-5",
+    "at": "final",
+    "sec": "folosire",
+    "t": "tf",
+    "q": "„I use it almost every day” înseamnă foarte des.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e1d-6",
+    "at": "final",
+    "sec": "folosire",
+    "t": "mcq",
+    "q": "Asculți muzică cu…",
+    "o": [
+     "MP3 player și căști",
+     "calculator",
+     "torch",
+     "coffee machine"
+    ],
+    "a": 0,
+    "e": "MP3."
+   },
+   {
+    "id": "e1d-7",
+    "at": "final",
+    "sec": "aparate",
+    "t": "mcq",
+    "q": "„Games console” este…",
+    "o": [
+     "consolă de jocuri",
+     "calculator",
+     "telecomandă",
+     "aparat foto"
+    ],
+    "a": 0,
+    "e": "Games console."
+   }
+  ],
+  "unit": "engleza-7-u1"
+ },
  "getting-help": {
   "title": "Self-esteem: Getting help",
   "subject": "Limba engleză",
@@ -18456,6 +19870,208 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u7"
+ },
+ "have-to": {
+  "title": "Grammar: have to / don't have to",
+  "subject": "Limba engleză",
+  "url": "engleza-7/have-to.html",
+  "q": [
+   {
+    "id": "e1c-m1",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„They ___ wash their faces.” (e necesar)",
+    "o": [
+     "have to",
+     "don't have to",
+     "has to",
+     "mustn't"
+    ],
+    "a": 0,
+    "e": "Necesar."
+   },
+   {
+    "id": "e1c-m2",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„She ___ hurry.” (nu e necesar)",
+    "o": [
+     "doesn't have to",
+     "don't have to",
+     "hasn't to",
+     "not have to"
+    ],
+    "a": 0,
+    "e": "Doesn't."
+   },
+   {
+    "id": "e1c-m3",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Pentru „he” folosim…",
+    "o": [
+     "has to",
+     "have to",
+     "haves to",
+     "having to"
+    ],
+    "a": 0,
+    "e": "Has to."
+   },
+   {
+    "id": "e1c-m4",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„___ I have to help?”",
+    "o": [
+     "Do",
+     "Does",
+     "Am",
+     "Is"
+    ],
+    "a": 0,
+    "e": "Do."
+   },
+   {
+    "id": "e1c-m5",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„My sister is ill. She ___ stay in bed.”",
+    "o": [
+     "has to",
+     "have to",
+     "doesn't have",
+     "must"
+    ],
+    "a": 0,
+    "e": "Has to."
+   },
+   {
+    "id": "e1c-m6",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„Your room is terrible! You ___ tidy it up.”",
+    "o": [
+     "have to",
+     "doesn't have to",
+     "has to",
+     "don't"
+    ],
+    "a": 0,
+    "e": "Have to."
+   },
+   {
+    "id": "e1c-1",
+    "at": "final",
+    "sec": "regula",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "I / you / we / they",
+      "have to"
+     ],
+     [
+      "he / she / it",
+      "has to"
+     ],
+     [
+      "negativ (I)",
+      "don't have to"
+     ],
+     [
+      "negativ (he)",
+      "doesn't have to"
+     ]
+    ],
+    "e": "Forme."
+   },
+   {
+    "id": "e1c-2",
+    "at": "final",
+    "sec": "regula",
+    "t": "tf",
+    "q": "„Don't have to” înseamnă „e interzis”.",
+    "a": false,
+    "e": "Nu e necesar."
+   },
+   {
+    "id": "e1c-3",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„Mario's English is perfect. He ___ study.”",
+    "o": [
+     "doesn't have to",
+     "has to",
+     "have to",
+     "don't have to"
+    ],
+    "a": 0,
+    "e": "Nu e nevoie."
+   },
+   {
+    "id": "e1c-4",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„Does he have to help?” — „Yes, he ___.”",
+    "o": [
+     "does",
+     "has",
+     "is",
+     "do"
+    ],
+    "a": 0,
+    "e": "Does."
+   },
+   {
+    "id": "e1c-5",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "După have to urmează un verb la infinitiv.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e1c-6",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„I can hear you very well. You ___ shout!”",
+    "o": [
+     "don't have to",
+     "have to",
+     "has to",
+     "doesn't"
+    ],
+    "a": 0,
+    "e": "Nu e nevoie."
+   },
+   {
+    "id": "e1c-7",
+    "at": "final",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„Do they have to wear a uniform?” — „No, ___.”",
+    "o": [
+     "they don't",
+     "they doesn't",
+     "they haven't",
+     "they aren't"
+    ],
+    "a": 0,
+    "e": "Don't."
+   }
+  ],
+  "unit": "engleza-7-u1"
  },
  "hot-topic": {
   "title": "Reading: Hot topic, the environment",
@@ -18673,6 +20289,410 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u8"
+ },
+ "housework-paragraph": {
+  "title": "Writing: A paragraph about housework",
+  "subject": "Limba engleză",
+  "url": "engleza-7/housework-paragraph.html",
+  "q": [
+   {
+    "id": "e1n-m1",
+    "at": "model",
+    "sec": "model",
+    "t": "mcq",
+    "q": "„Maria has to clear the table” înseamnă…",
+    "o": [
+     "trebuie să strângă masa",
+     "poate strânge",
+     "nu strânge",
+     "vrea să strângă"
+    ],
+    "a": 0,
+    "e": "Has to."
+   },
+   {
+    "id": "e1n-m2",
+    "at": "model",
+    "sec": "model",
+    "t": "mcq",
+    "q": "„She doesn't have to cook” înseamnă…",
+    "o": [
+     "nu e necesar să gătească",
+     "e interzis",
+     "trebuie să gătească",
+     "gătește mult"
+    ],
+    "a": 0,
+    "e": "Nu e necesar."
+   },
+   {
+    "id": "e1n-m3",
+    "at": "plan",
+    "sec": "plan",
+    "t": "mcq",
+    "q": "Primul pas:",
+    "o": [
+     "îi pui întrebări unui coleg",
+     "scrii paragraful",
+     "dormi",
+     "desenezi"
+    ],
+    "a": 0,
+    "e": "Interviu."
+   },
+   {
+    "id": "e1n-m4",
+    "at": "plan",
+    "sec": "plan",
+    "t": "mcq",
+    "q": "Ultimul pas:",
+    "o": [
+     "spui cum se simte",
+     "pui întrebări",
+     "iei notițe",
+     "pleci"
+    ],
+    "a": 0,
+    "e": "Părere."
+   },
+   {
+    "id": "e1n-m5",
+    "at": "scrie",
+    "sec": "scrie",
+    "t": "mcq",
+    "q": "Nu pui în text…",
+    "o": [
+     "date personale",
+     "prenume inventat",
+     "verbe",
+     "titlu"
+    ],
+    "a": 0,
+    "e": "Fără date."
+   },
+   {
+    "id": "e1n-m6",
+    "at": "scrie",
+    "sec": "scrie",
+    "t": "mcq",
+    "q": "Paragraful are circa…",
+    "o": [
+     "80 de cuvinte",
+     "1 cuvânt",
+     "1000 de cuvinte",
+     "nimic"
+    ],
+    "a": 0,
+    "e": "~80."
+   },
+   {
+    "id": "e1n-1",
+    "at": "final",
+    "sec": "model",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "hate",
+      "a urî"
+     ],
+     [
+      "clear",
+      "a strânge"
+     ],
+     [
+      "vacuum",
+      "a da cu aspiratorul"
+     ],
+     [
+      "fair",
+      "corect"
+     ]
+    ],
+    "e": "Cuvinte."
+   },
+   {
+    "id": "e1n-2",
+    "at": "final",
+    "sec": "plan",
+    "t": "tf",
+    "q": "Faci întâi notițele, apoi scrii.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e1n-3",
+    "at": "final",
+    "sec": "model",
+    "t": "mcq",
+    "q": "Cum arăți că ceva e necesar?",
+    "o": [
+     "has to",
+     "doesn't have to",
+     "hates",
+     "likes"
+    ],
+    "a": 0,
+    "e": "Has to."
+   },
+   {
+    "id": "e1n-4",
+    "at": "final",
+    "sec": "model",
+    "t": "mcq",
+    "q": "Cum arăți că ceva nu e necesar?",
+    "o": [
+     "doesn't have to",
+     "has to",
+     "must",
+     "mustn't"
+    ],
+    "a": 0,
+    "e": "Doesn't."
+   },
+   {
+    "id": "e1n-5",
+    "at": "final",
+    "sec": "scrie",
+    "t": "tf",
+    "q": "Poți folosi un nume inventat.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e1n-6",
+    "at": "final",
+    "sec": "plan",
+    "t": "mcq",
+    "q": "Întrebare utilă:",
+    "o": [
+     "What do you have to do at home?",
+     "Where are you rain?",
+     "Why housework blue?",
+     "Do be you?"
+    ],
+    "a": 0,
+    "e": "Întrebare."
+   },
+   {
+    "id": "e1n-7",
+    "at": "final",
+    "sec": "scrie",
+    "t": "mcq",
+    "q": "Corect: „She ___ vacuum her room once a week.”",
+    "o": [
+     "has to",
+     "have to",
+     "doesn't has",
+     "haves to"
+    ],
+    "a": 0,
+    "e": "Has to."
+   }
+  ],
+  "unit": "engleza-7-u1"
+ },
+ "housework": {
+  "title": "Vocabulary: Housework",
+  "subject": "Limba engleză",
+  "url": "engleza-7/housework.html",
+  "q": [
+   {
+    "id": "e1h-m1",
+    "at": "treburi",
+    "sec": "treburi",
+    "t": "mcq",
+    "q": "„Vacuum the floor” înseamnă…",
+    "o": [
+     "a da cu aspiratorul",
+     "a mătura cu mătura",
+     "a spăla geamul",
+     "a pune masa"
+    ],
+    "a": 0,
+    "e": "Vacuum."
+   },
+   {
+    "id": "e1h-m2",
+    "at": "treburi",
+    "sec": "treburi",
+    "t": "mcq",
+    "q": "„Do the ironing” înseamnă…",
+    "o": [
+     "a călca",
+     "a gătit",
+     "a spăla",
+     "a mătura"
+    ],
+    "a": 0,
+    "e": "Ironing."
+   },
+   {
+    "id": "e1h-m3",
+    "at": "treburi",
+    "sec": "treburi",
+    "t": "mcq",
+    "q": "„Set the table” înseamnă…",
+    "o": [
+     "a pune masa",
+     "a strânge masa",
+     "a vinde masa",
+     "a mânca"
+    ],
+    "a": 0,
+    "e": "Set."
+   },
+   {
+    "id": "e1h-m4",
+    "at": "treburi",
+    "sec": "treburi",
+    "t": "mcq",
+    "q": "„Clear the table” înseamnă…",
+    "o": [
+     "a strânge masa",
+     "a pune masa",
+     "a picta masa",
+     "a muta masa"
+    ],
+    "a": 0,
+    "e": "Clear."
+   },
+   {
+    "id": "e1h-m5",
+    "at": "vorbire",
+    "sec": "vorbire",
+    "t": "mcq",
+    "q": "Cu patul spunem…",
+    "o": [
+     "make the bed",
+     "do the bed",
+     "set the bed",
+     "clear the bed"
+    ],
+    "a": 0,
+    "e": "Make."
+   },
+   {
+    "id": "e1h-m6",
+    "at": "vorbire",
+    "sec": "vorbire",
+    "t": "mcq",
+    "q": "Cu vasele spunem…",
+    "o": [
+     "do the washing-up",
+     "make the washing-up",
+     "set the washing-up",
+     "tidy the washing-up"
+    ],
+    "a": 0,
+    "e": "Do."
+   },
+   {
+    "id": "e1h-1",
+    "at": "final",
+    "sec": "treburi",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "tidy up",
+      "a face ordine"
+     ],
+     [
+      "do the cooking",
+      "a găti"
+     ],
+     [
+      "do the washing",
+      "a spăla rufe"
+     ],
+     [
+      "make the beds",
+      "a face paturile"
+     ]
+    ],
+    "e": "Treburi."
+   },
+   {
+    "id": "e1h-2",
+    "at": "final",
+    "sec": "vorbire",
+    "t": "tf",
+    "q": "„I don't have to” înseamnă „nu e necesar să”.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e1h-3",
+    "at": "final",
+    "sec": "opinii",
+    "t": "mcq",
+    "q": "„It's not fair” înseamnă…",
+    "o": [
+     "nu e corect",
+     "e frumos",
+     "e simplu",
+     "e rapid"
+    ],
+    "a": 0,
+    "e": "Not fair."
+   },
+   {
+    "id": "e1h-4",
+    "at": "final",
+    "sec": "opinii",
+    "t": "mcq",
+    "q": "Cum spui „Cred că toți ar trebui să facă la fel”?",
+    "o": [
+     "I think everyone should do the same.",
+     "I think everyone shouldn't do.",
+     "I does think.",
+     "Everyone think."
+    ],
+    "a": 0,
+    "e": "Should."
+   },
+   {
+    "id": "e1h-5",
+    "at": "final",
+    "sec": "opinii",
+    "t": "tf",
+    "q": "Munca din casă e doar a unei persoane.",
+    "a": false,
+    "e": "E a tuturor."
+   },
+   {
+    "id": "e1h-6",
+    "at": "final",
+    "sec": "treburi",
+    "t": "mcq",
+    "q": "„Load the dishwasher” înseamnă…",
+    "o": [
+     "a încărca mașina de spălat vase",
+     "a goli mașina",
+     "a spăla mașina",
+     "a repara mașina"
+    ],
+    "a": 0,
+    "e": "Load."
+   },
+   {
+    "id": "e1h-7",
+    "at": "final",
+    "sec": "vorbire",
+    "t": "mcq",
+    "q": "„Do the shopping” înseamnă…",
+    "o": [
+     "a face cumpărături",
+     "a găti",
+     "a spăla",
+     "a călca"
+    ],
+    "a": 0,
+    "e": "Shopping."
+   }
+  ],
+  "unit": "engleza-7-u1"
  },
  "incredible-edible": {
   "title": "Listening: Incredible Edible",
@@ -19095,6 +21115,208 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u5"
+ },
+ "inventions-that-changed-the-world": {
+  "title": "Culture: Inventions that changed the world",
+  "subject": "Limba engleză",
+  "url": "engleza-7/inventions-that-changed-the-world.html",
+  "q": [
+   {
+    "id": "e1m-m1",
+    "at": "text",
+    "sec": "text",
+    "t": "mcq",
+    "q": "Cine a inventat draisine?",
+    "o": [
+     "Karl Drais",
+     "Ernest Michaux",
+     "Richard Trevithick",
+     "nimeni"
+    ],
+    "a": 0,
+    "e": "Drais."
+   },
+   {
+    "id": "e1m-m2",
+    "at": "text",
+    "sec": "text",
+    "t": "mcq",
+    "q": "Draisine avea…",
+    "o": [
+     "roți și fără pedale",
+     "pedale",
+     "motor",
+     "vele"
+    ],
+    "a": 0,
+    "e": "No pedals."
+   },
+   {
+    "id": "e1m-m3",
+    "at": "cuvinte",
+    "sec": "cuvinte",
+    "t": "mcq",
+    "q": "„Patent” înseamnă…",
+    "o": [
+     "brevet",
+     "pantof",
+     "obiect",
+     "joc"
+    ],
+    "a": 0,
+    "e": "Patent."
+   },
+   {
+    "id": "e1m-m4",
+    "at": "cuvinte",
+    "sec": "cuvinte",
+    "t": "mcq",
+    "q": "„Wooden” înseamnă…",
+    "o": [
+     "din lemn",
+     "din metal",
+     "din hârtie",
+     "din plastic"
+    ],
+    "a": 0,
+    "e": "Wooden."
+   },
+   {
+    "id": "e1m-m5",
+    "at": "azi",
+    "sec": "azi",
+    "t": "mcq",
+    "q": "Draisine a apărut în…",
+    "o": [
+     "1817",
+     "1917",
+     "1517",
+     "1717"
+    ],
+    "a": 0,
+    "e": "1817."
+   },
+   {
+    "id": "e1m-m6",
+    "at": "azi",
+    "sec": "azi",
+    "t": "mcq",
+    "q": "Cine a pus primii pedalele e…",
+    "o": [
+     "discutat de istorici",
+     "sigur Michaux",
+     "sigur Lallement",
+     "necunoscut mereu"
+    ],
+    "a": 0,
+    "e": "Disputat."
+   },
+   {
+    "id": "e1m-1",
+    "at": "final",
+    "sec": "cuvinte",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "improvement",
+      "îmbunătățire"
+     ],
+     [
+      "ingenuity",
+      "ingeniozitate"
+     ],
+     [
+      "to push",
+      "a împinge"
+     ],
+     [
+      "aristocrat",
+      "aristocrat"
+     ]
+    ],
+    "e": "Cuvinte."
+   },
+   {
+    "id": "e1m-2",
+    "at": "final",
+    "sec": "azi",
+    "t": "tf",
+    "q": "Povestea cu vicontele și Ernest este sigur adevărată.",
+    "a": false,
+    "e": "E o legendă."
+   },
+   {
+    "id": "e1m-3",
+    "at": "final",
+    "sec": "text",
+    "t": "mcq",
+    "q": "Bicicleta a devenit ce știm azi…",
+    "o": [
+     "treptat, cu ajutorul multor oameni",
+     "într-o zi",
+     "prin magie",
+     "dintr-un joc"
+    ],
+    "a": 0,
+    "e": "Treptat."
+   },
+   {
+    "id": "e1m-4",
+    "at": "final",
+    "sec": "text",
+    "t": "mcq",
+    "q": "Bicicleta e…",
+    "o": [
+     "un mijloc de transport ecologic",
+     "un avion",
+     "o navă",
+     "un tren"
+    ],
+    "a": 0,
+    "e": "Eco."
+   },
+   {
+    "id": "e1m-5",
+    "at": "final",
+    "sec": "cuvinte",
+    "t": "tf",
+    "q": "„Ingenuity” înseamnă ingeniozitate.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e1m-6",
+    "at": "final",
+    "sec": "azi",
+    "t": "mcq",
+    "q": "În ce țară a făcut Drais draisine?",
+    "o": [
+     "Germania",
+     "Franța",
+     "România",
+     "Japonia"
+    ],
+    "a": 0,
+    "e": "Germania."
+   },
+   {
+    "id": "e1m-7",
+    "at": "final",
+    "sec": "text",
+    "t": "mcq",
+    "q": "Pedalele s-au adăugat…",
+    "o": [
+     "în anii 1860",
+     "în 1700",
+     "în 1900",
+     "în 2000"
+    ],
+    "a": 0,
+    "e": "1860s."
+   }
+  ],
+  "unit": "engleza-7-u1"
  },
  "invitation": {
   "title": "Writing: An invitation",
@@ -21655,6 +23877,208 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u6"
+ },
+ "must-mustnt": {
+  "title": "Grammar: must, mustn't, don't have to",
+  "subject": "Limba engleză",
+  "url": "engleza-7/must-mustnt.html",
+  "q": [
+   {
+    "id": "e1g-m1",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„You ___ tell your teachers!” (interzis)",
+    "o": [
+     "mustn't",
+     "don't have to",
+     "must",
+     "have to"
+    ],
+    "a": 0,
+    "e": "Mustn't."
+   },
+   {
+    "id": "e1g-m2",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„You ___ switch it off at night.” (obligatoriu)",
+    "o": [
+     "must",
+     "mustn't",
+     "don't have to",
+     "shouldn't"
+    ],
+    "a": 0,
+    "e": "Must."
+   },
+   {
+    "id": "e1g-m3",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„You ___ come.” (nu e necesar)",
+    "o": [
+     "don't have to",
+     "mustn't",
+     "must",
+     "can't"
+    ],
+    "a": 0,
+    "e": "Nu e necesar."
+   },
+   {
+    "id": "e1g-m4",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Care e corectă?",
+    "o": [
+     "He must go.",
+     "He musts go.",
+     "He must goes.",
+     "He must to go."
+    ],
+    "a": 0,
+    "e": "Must go."
+   },
+   {
+    "id": "e1g-m5",
+    "at": "sortare",
+    "sec": "sortare",
+    "t": "mcq",
+    "q": "„Run across the road.” (periculos)",
+    "o": [
+     "mustn't",
+     "must",
+     "don't have to",
+     "should"
+    ],
+    "a": 0,
+    "e": "Mustn't."
+   },
+   {
+    "id": "e1g-m6",
+    "at": "sortare",
+    "sec": "sortare",
+    "t": "mcq",
+    "q": "„Wear a seat belt.” (regulă)",
+    "o": [
+     "must",
+     "mustn't",
+     "don't have to",
+     "can't"
+    ],
+    "a": 0,
+    "e": "Must."
+   },
+   {
+    "id": "e1g-1",
+    "at": "final",
+    "sec": "regula",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "must",
+      "obligatoriu"
+     ],
+     [
+      "mustn't",
+      "interzis"
+     ],
+     [
+      "don't have to",
+      "nu e necesar"
+     ],
+     [
+      "should",
+      "sfat"
+     ]
+    ],
+    "e": "Sensuri."
+   },
+   {
+    "id": "e1g-2",
+    "at": "final",
+    "sec": "regula",
+    "t": "tf",
+    "q": "„You mustn't come” = „You don't have to come”.",
+    "a": false,
+    "e": "Sensuri diferite."
+   },
+   {
+    "id": "e1g-3",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„A: I don't want to go to the park. B: No problem. You ___ come.”",
+    "o": [
+     "don't have to",
+     "mustn't",
+     "must",
+     "can't"
+    ],
+    "a": 0,
+    "e": "Nu e necesar."
+   },
+   {
+    "id": "e1g-4",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„Stop! You ___ drink that!” (periculos)",
+    "o": [
+     "mustn't",
+     "don't have to",
+     "must",
+     "should"
+    ],
+    "a": 0,
+    "e": "Mustn't."
+   },
+   {
+    "id": "e1g-5",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "După mustn't urmează verb fără to.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e1g-6",
+    "at": "final",
+    "sec": "sortare",
+    "t": "mcq",
+    "q": "„Switch off your phone in the exam.” (regulă)",
+    "o": [
+     "must",
+     "mustn't",
+     "don't have to",
+     "shouldn't"
+    ],
+    "a": 0,
+    "e": "Must."
+   },
+   {
+    "id": "e1g-7",
+    "at": "final",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„She ___ go to the dentist.” (e foarte necesar)",
+    "o": [
+     "must",
+     "mustn't",
+     "doesn't have",
+     "don't have"
+    ],
+    "a": 0,
+    "e": "Must."
+   }
+  ],
+  "unit": "engleza-7-u1"
  },
  "my-life-in-music": {
   "title": "Recapitulare: My life in music",
@@ -25802,6 +28226,208 @@ window.BANK = {
   ],
   "unit": "engleza-7-u8"
  },
+ "robot-reviews-2066": {
+  "title": "Reading: Robots in 2066",
+  "subject": "Limba engleză",
+  "url": "engleza-7/robot-reviews-2066.html",
+  "q": [
+   {
+    "id": "e1f-m1",
+    "at": "recenzii",
+    "sec": "recenzii",
+    "t": "mcq",
+    "q": "Ce face Home Helper dimineața?",
+    "o": [
+     "te trezește cu o melodie",
+     "conduce mașina",
+     "gătește prânzul",
+     "scrie temele"
+    ],
+    "a": 0,
+    "e": "Song."
+   },
+   {
+    "id": "e1f-m2",
+    "at": "recenzii",
+    "sec": "recenzii",
+    "t": "mcq",
+    "q": "Ce face Fly Bed?",
+    "o": [
+     "te duce într-un oraș",
+     "spală vasele",
+     "curăță casa",
+     "face poze"
+    ],
+    "a": 0,
+    "e": "Flies."
+   },
+   {
+    "id": "e1f-m3",
+    "at": "intrebari",
+    "sec": "intrebari",
+    "t": "mcq",
+    "q": "Când nu folosești Home Helper?",
+    "o": [
+     "când plouă",
+     "când e soare",
+     "seara",
+     "dimineața"
+    ],
+    "a": 0,
+    "e": "Rainy."
+   },
+   {
+    "id": "e1f-m4",
+    "at": "intrebari",
+    "sec": "intrebari",
+    "t": "mcq",
+    "q": "Ce trebuie să faci cu Fly Bed noaptea?",
+    "o": [
+     "îl oprești",
+     "îl lași pornit",
+     "îl vinzi",
+     "îl speli"
+    ],
+    "a": 0,
+    "e": "Switch off."
+   },
+   {
+    "id": "e1f-m5",
+    "at": "cuvinte",
+    "sec": "cuvinte",
+    "t": "mcq",
+    "q": "„A review” înseamnă…",
+    "o": [
+     "o recenzie",
+     "un robot",
+     "un pat",
+     "un test"
+    ],
+    "a": 0,
+    "e": "Review."
+   },
+   {
+    "id": "e1f-m6",
+    "at": "cuvinte",
+    "sec": "cuvinte",
+    "t": "mcq",
+    "q": "„Switch off” înseamnă…",
+    "o": [
+     "a opri",
+     "a porni",
+     "a vinde",
+     "a cumpăra"
+    ],
+    "a": 0,
+    "e": "Switch off."
+   },
+   {
+    "id": "e1f-1",
+    "at": "final",
+    "sec": "recenzii",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "wake up",
+      "a trezi"
+     ],
+     [
+      "pack",
+      "a împacheta"
+     ],
+     [
+      "careful",
+      "atent"
+     ],
+     [
+      "angry",
+      "supărat"
+     ]
+    ],
+    "e": "Cuvinte."
+   },
+   {
+    "id": "e1f-2",
+    "at": "final",
+    "sec": "intrebari",
+    "t": "tf",
+    "q": "Home Helper se folosește în zilele ploioase.",
+    "a": false,
+    "e": "Mustn't."
+   },
+   {
+    "id": "e1f-3",
+    "at": "final",
+    "sec": "recenzii",
+    "t": "mcq",
+    "q": "„You don't have to do anything” înseamnă…",
+    "o": [
+     "nu e necesar",
+     "e interzis",
+     "e obligatoriu",
+     "e periculos"
+    ],
+    "a": 0,
+    "e": "Nu e necesar."
+   },
+   {
+    "id": "e1f-4",
+    "at": "final",
+    "sec": "recenzii",
+    "t": "mcq",
+    "q": "„You mustn't tell your teachers” înseamnă…",
+    "o": [
+     "e interzis să spui",
+     "trebuie să spui",
+     "nu e necesar",
+     "poți spune"
+    ],
+    "a": 0,
+    "e": "Mustn't."
+   },
+   {
+    "id": "e1f-5",
+    "at": "final",
+    "sec": "cuvinte",
+    "t": "tf",
+    "q": "Roboții din recenzii sunt inventați.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e1f-6",
+    "at": "final",
+    "sec": "cuvinte",
+    "t": "mcq",
+    "q": "„Get angry” înseamnă…",
+    "o": [
+     "a se supăra",
+     "a se bucura",
+     "a dormi",
+     "a pleca"
+    ],
+    "a": 0,
+    "e": "Angry."
+   },
+   {
+    "id": "e1f-7",
+    "at": "final",
+    "sec": "intrebari",
+    "t": "mcq",
+    "q": "„You must switch it off” înseamnă…",
+    "o": [
+     "trebuie să-l oprești",
+     "nu trebuie",
+     "poți să-l oprești",
+     "nu-l opri"
+    ],
+    "a": 0,
+    "e": "Must."
+   }
+  ],
+  "unit": "engleza-7-u1"
+ },
  "rocks-greatest-failure": {
   "title": "Reading: John Otway, rock’s greatest failure",
   "subject": "Limba engleză",
@@ -26630,6 +29256,208 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u10"
+ },
+ "should-shouldnt": {
+  "title": "Grammar: should / shouldn't",
+  "subject": "Limba engleză",
+  "url": "engleza-7/should-shouldnt.html",
+  "q": [
+   {
+    "id": "e1e-m1",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„You ___ start with a little idea.” (sfat)",
+    "o": [
+     "should",
+     "shouldn't",
+     "mustn't",
+     "don't"
+    ],
+    "a": 0,
+    "e": "Should."
+   },
+   {
+    "id": "e1e-m2",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„You ___ give up.” (nu e o idee bună)",
+    "o": [
+     "shouldn't",
+     "should",
+     "must",
+     "have"
+    ],
+    "a": 0,
+    "e": "Shouldn't."
+   },
+   {
+    "id": "e1e-m3",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "După should urmează…",
+    "o": [
+     "verb fără to",
+     "verb cu to",
+     "-ing",
+     "trecut"
+    ],
+    "a": 0,
+    "e": "Infinitiv scurt."
+   },
+   {
+    "id": "e1e-m4",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Care e corectă?",
+    "o": [
+     "He should go.",
+     "He shoulds go.",
+     "He should goes.",
+     "He should to go."
+    ],
+    "a": 0,
+    "e": "Should go."
+   },
+   {
+    "id": "e1e-m5",
+    "at": "situatii",
+    "sec": "situatii",
+    "t": "mcq",
+    "q": "„I'm really thirsty.” — ___",
+    "o": [
+     "You should drink some water.",
+     "You shouldn't drink.",
+     "You should sleep.",
+     "You should read."
+    ],
+    "a": 0,
+    "e": "Water."
+   },
+   {
+    "id": "e1e-m6",
+    "at": "situatii",
+    "sec": "situatii",
+    "t": "mcq",
+    "q": "„I'm tired.” — ___",
+    "o": [
+     "You should go to bed.",
+     "You should run.",
+     "You shouldn't sleep.",
+     "You should eat cake."
+    ],
+    "a": 0,
+    "e": "Bed."
+   },
+   {
+    "id": "e1e-1",
+    "at": "final",
+    "sec": "regula",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "should",
+      "e o idee bună"
+     ],
+     [
+      "shouldn't",
+      "nu e o idee bună"
+     ],
+     [
+      "Should I …?",
+      "întrebare de sfat"
+     ],
+     [
+      "should + verb",
+      "fără to"
+     ]
+    ],
+    "e": "Reguli."
+   },
+   {
+    "id": "e1e-2",
+    "at": "final",
+    "sec": "regula",
+    "t": "tf",
+    "q": "„Should” este un ordin dur.",
+    "a": false,
+    "e": "E sfat."
+   },
+   {
+    "id": "e1e-3",
+    "at": "final",
+    "sec": "inventator",
+    "t": "mcq",
+    "q": "Expertul spune: „You ___ start with a little idea.”",
+    "o": [
+     "should",
+     "shouldn't",
+     "mustn't",
+     "cannot"
+    ],
+    "a": 0,
+    "e": "Should."
+   },
+   {
+    "id": "e1e-4",
+    "at": "final",
+    "sec": "inventator",
+    "t": "mcq",
+    "q": "„You shouldn't give up your job at once” înseamnă…",
+    "o": [
+     "nu e bine să renunți la job brusc",
+     "trebuie să renunți",
+     "nu ai job",
+     "ai două joburi"
+    ],
+    "a": 0,
+    "e": "Shouldn't."
+   },
+   {
+    "id": "e1e-5",
+    "at": "final",
+    "sec": "inventator",
+    "t": "tf",
+    "q": "Pentru o durere care nu trece mergi la medic.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e1e-6",
+    "at": "final",
+    "sec": "situatii",
+    "t": "mcq",
+    "q": "„I feel sick.” — ___",
+    "o": [
+     "You shouldn't eat any more cake.",
+     "You should eat more cake.",
+     "You should run.",
+     "You should shout."
+    ],
+    "a": 0,
+    "e": "Cake."
+   },
+   {
+    "id": "e1e-7",
+    "at": "final",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„___ I tell her?” (întrebare)",
+    "o": [
+     "Should",
+     "Shoulds",
+     "Do should",
+     "Am"
+    ],
+    "a": 0,
+    "e": "Should I."
+   }
+  ],
+  "unit": "engleza-7-u1"
  },
  "silver-linings": {
   "title": "Speaking: Silver Linings",
@@ -28289,6 +31117,208 @@ window.BANK = {
   ],
   "unit": "engleza-7-u7"
  },
+ "the-easy-life": {
+  "title": "Recapitulare: The easy life",
+  "subject": "Limba engleză",
+  "url": "engleza-7/the-easy-life.html",
+  "q": [
+   {
+    "id": "e1z-m1",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "„She ___ hurry.” (nu e necesar)",
+    "o": [
+     "doesn't have to",
+     "mustn't",
+     "must",
+     "has to not"
+    ],
+    "a": 0,
+    "e": "Doesn't."
+   },
+   {
+    "id": "e1z-m2",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "„You ___ swim here: sharks!”",
+    "o": [
+     "mustn't",
+     "don't have to",
+     "should",
+     "have to"
+    ],
+    "a": 0,
+    "e": "Mustn't."
+   },
+   {
+    "id": "e1z-m3",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "„You ___ go to bed.” (sfat)",
+    "o": [
+     "should",
+     "must not",
+     "have",
+     "are"
+    ],
+    "a": 0,
+    "e": "Should."
+   },
+   {
+    "id": "e1z-m4",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "„It's very dark.” — „___”",
+    "o": [
+     "Here's a torch for you.",
+     "You need headphones.",
+     "Use a calculator.",
+     "Use a docking station."
+    ],
+    "a": 0,
+    "e": "Torch."
+   },
+   {
+    "id": "e1z-m5",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„Opening hours 9–11.30” spune…",
+    "o": [
+     "magazinul e deschis dimineața",
+     "magazinul e închis",
+     "e gratuit",
+     "e interzis"
+    ],
+    "a": 0,
+    "e": "Hours."
+   },
+   {
+    "id": "e1z-m6",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„Free to children under nine” înseamnă…",
+    "o": [
+     "copiii sub nouă ani nu plătesc",
+     "toți plătesc",
+     "copiii plătesc mai mult",
+     "adulții intră gratis"
+    ],
+    "a": 0,
+    "e": "Free."
+   },
+   {
+    "id": "e1z-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "torch",
+      "lanternă"
+     ],
+     [
+      "vacuum the floor",
+      "a da cu aspiratorul"
+     ],
+     [
+      "looks like",
+      "arată ca"
+     ],
+     [
+      "must",
+      "obligatoriu"
+     ]
+    ],
+    "e": "Cuvinte."
+   },
+   {
+    "id": "e1z-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "„Don't have to” înseamnă „interzis”.",
+    "a": false,
+    "e": "Nu e necesar."
+   },
+   {
+    "id": "e1z-3",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„Like what?” înseamnă…",
+    "o": [
+     "de exemplu?",
+     "ce e asta?",
+     "cine ești?",
+     "unde?"
+    ],
+    "a": 0,
+    "e": "Exemplu."
+   },
+   {
+    "id": "e1z-4",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„You should call for more information” înseamnă…",
+    "o": [
+     "ar trebui să suni",
+     "trebuie să suni",
+     "nu suna",
+     "e interzis să suni"
+    ],
+    "a": 0,
+    "e": "Should."
+   },
+   {
+    "id": "e1z-5",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "„Do the washing-up” înseamnă…",
+    "o": [
+     "a spăla vasele",
+     "a călca",
+     "a găti",
+     "a mătura"
+    ],
+    "a": 0,
+    "e": "Washing-up."
+   },
+   {
+    "id": "e1z-6",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "„Mustn't” se folosește pentru ceva interzis.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e1z-7",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Pentru o persoană a III-a: „He ___ study.” (nu e necesar)",
+    "o": [
+     "doesn't have to",
+     "don't have to",
+     "not has to",
+     "haven't to"
+    ],
+    "a": 0,
+    "e": "Doesn't."
+   }
+  ],
+  "unit": "engleza-7-u1"
+ },
  "the-environment": {
   "title": "Vocabulary: The environment",
   "subject": "Limba engleză",
@@ -29126,6 +32156,208 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u4"
+ },
+ "treasure-hunt": {
+  "title": "Photostory: The treasure hunt",
+  "subject": "Limba engleză",
+  "url": "engleza-7/treasure-hunt.html",
+  "q": [
+   {
+    "id": "e1j-m1",
+    "at": "poveste",
+    "sec": "poveste",
+    "t": "mcq",
+    "q": "De ce nu vine Ioana la Dan?",
+    "o": [
+     "are treburi",
+     "e bolnavă",
+     "a plecat",
+     "nu vrea cadou"
+    ],
+    "a": 0,
+    "e": "Things to do."
+   },
+   {
+    "id": "e1j-m2",
+    "at": "poveste",
+    "sec": "poveste",
+    "t": "mcq",
+    "q": "Ce găsesc Dan și Ioana?",
+    "o": [
+     "o cutie",
+     "o hartă",
+     "un telefon",
+     "un câine"
+    ],
+    "a": 0,
+    "e": "Box."
+   },
+   {
+    "id": "e1j-m3",
+    "at": "expresii",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "„No chance” înseamnă…",
+    "o": [
+     "nici gând",
+     "da, sigur",
+     "poate",
+     "mai târziu"
+    ],
+    "a": 0,
+    "e": "No chance."
+   },
+   {
+    "id": "e1j-m4",
+    "at": "expresii",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "„Never mind” înseamnă…",
+    "o": [
+     "nu contează",
+     "mă supăr",
+     "vino",
+     "plec"
+    ],
+    "a": 0,
+    "e": "Never mind."
+   },
+   {
+    "id": "e1j-m5",
+    "at": "expresii",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "„Absolutely!” înseamnă…",
+    "o": [
+     "absolut!",
+     "niciodată",
+     "poate",
+     "mai târziu"
+    ],
+    "a": 0,
+    "e": "Absolutely."
+   },
+   {
+    "id": "e1j-m6",
+    "at": "expresii",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "„… such good fun” înseamnă…",
+    "o": [
+     "atât de distractiv",
+     "atât de scump",
+     "atât de mic",
+     "atât de greu"
+    ],
+    "a": 0,
+    "e": "Fun."
+   },
+   {
+    "id": "e1j-1",
+    "at": "final",
+    "sec": "expresii",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "no chance",
+      "nici gând"
+     ],
+     [
+      "never mind",
+      "nu contează"
+     ],
+     [
+      "absolutely",
+      "absolut"
+     ],
+     [
+      "and stuff",
+      "și alte chestii"
+     ]
+    ],
+    "e": "Expresii."
+   },
+   {
+    "id": "e1j-2",
+    "at": "final",
+    "sec": "poveste",
+    "t": "tf",
+    "q": "Tom și Sara fac o vânătoare de comori cu GPS.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e1j-3",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Ce e geocachingul?",
+    "o": [
+     "un joc cu GPS și cutii ascunse",
+     "un sport cu mingea",
+     "o școală",
+     "o mașină"
+    ],
+    "a": 0,
+    "e": "Geocaching."
+   },
+   {
+    "id": "e1j-4",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„GPS” e folosit ca să…",
+    "o": [
+     "găsești un loc",
+     "speli vase",
+     "dormi",
+     "cânți"
+    ],
+    "a": 0,
+    "e": "GPS."
+   },
+   {
+    "id": "e1j-5",
+    "at": "final",
+    "sec": "expresii",
+    "t": "tf",
+    "q": "„So, …?” introduce o întrebare.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e1j-6",
+    "at": "final",
+    "sec": "poveste",
+    "t": "mcq",
+    "q": "Ce spune Sara despre joc?",
+    "o": [
+     "It's such good fun.",
+     "It's boring.",
+     "It's too big.",
+     "It's over."
+    ],
+    "a": 0,
+    "e": "Fun."
+   },
+   {
+    "id": "e1j-7",
+    "at": "final",
+    "sec": "expresii",
+    "t": "mcq",
+    "q": "Cum refuzi politicos?",
+    "o": [
+     "Sorry, no chance.",
+     "Never.",
+     "Go away.",
+     "No way, bye."
+    ],
+    "a": 0,
+    "e": "Politicos."
+   }
+  ],
+  "unit": "engleza-7-u1"
  },
  "unless-conditional": {
   "title": "Grammar: Unless in first conditional",
@@ -52287,4 +55519,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

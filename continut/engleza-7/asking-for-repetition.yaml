@@ -1,0 +1,112 @@
+slug: asking-for-repetition
+titlu: "Functions: Asking for repetition and clarification"
+eticheta: "Limba engleză · Unitatea 1 · Lecția 12 din 15"
+intrebare: "Ce spui când nu ai auzit bine sau nu ai înțeles ce ți s-a spus?"
+intro: "**Functions**: *asking for repetition and clarification*: *Sorry? (Spune din nou)*, *What do you mean? (Ce vrei să spui?)*, *Like what? (Un exemplu)*. Folosești expresiile în dialoguri scurte, scrise de noi, și într-un joc de rol. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Asking for repetition and clarification în engleză, clasa a VII-a: Sorry?, What do you mean?, Like what?, Can you say that again?, cu dialoguri și joc de rol."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: baloane de conversație"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="60" y="80" width="200" height="130" rx="22" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M110 210l-10 50 50-40" fill="#fff" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/><rect x="170" y="190" width="170" height="110" rx="22" fill="#b4530a"/><path d="M100 130h120M100 165h80" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Nu ai auzit ce a spus colegul. Ce spui politicos?"
+  variante: "a) Sorry? · b) Shut up! · c) Go away."
+  raspuns: |
+    **a)** *Sorry?* e forma politicoasă de a cere să repete.
+sectiuni:
+- id: expresii
+  titlu: "Expresiile"
+  toc: Expresiile
+  md: |
+    :::cards
+    ***Sorry?*** = Poftim? (spune din nou)
+    ***Can you say that again, please?*** = Poți repeta, te rog?
+    ***What do you mean?*** = Ce vrei să spui?
+    ***Like what?*** = De exemplu? Dă-mi un exemplu.
+    ***I don't understand.*** = Nu înțeleg.
+    :::
+
+    [[lab clarificare]]
+
+    [[mini]]
+- id: dialoguri
+  titlu: "Dialoguri"
+  toc: Dialoguri
+  md: |
+    Dialog scris de noi:
+
+    *Dan: Come to my house after school. Ana: Sorry, no chance. I have things to do. Dan: **Like what**? Ana: Homework and the garden. Dan: What do **you mean**? Ana: I have to help my dad. Dan: **Sorry**? Ana: I **have to help my dad**.*
+
+    :::rezolvat Exemplu rezolvat: alege expresia
+    *Vrei să-ți dea un exemplu.*
+    - Cauți un exemplu → **Like what?**
+    - Răspuns: ***Like what?***
+    :::
+
+    :::randul Rândul tău: completează
+    *I didn't hear you. — ___? (Poftim?)*
+    raspuns: Sorry
+    indiciu: Primul cuvânt, cu semnul întrebării.
+    rezolvare: ***Sorry***
+    :::
+
+    [[mini]]
+- id: joc
+  titlu: "Joc de rol"
+  toc: Joc de rol
+  md: |
+    Doi elevi: A spune o propoziție cu informații (ora, locul, cine vine). B nu aude și cere repetarea, apoi cere un exemplu. Schimbați rolurile.
+
+    :::sortare Ce vrei să obții?
+    cutii: să repete | un exemplu | să explice
+    - Sorry? | 1 | Cere repetarea.
+    - Can you say that again? | 1 | Cere repetarea.
+    - Like what? | 2 | Cere un exemplu.
+    - For example? | 2 | Cere un exemplu.
+    - What do you mean? | 3 | Cere explicații.
+    - I don't understand. | 3 | Cere explicații.
+    :::
+
+    :::test
+    La test potrivești expresiile cu definițiile (*a Say that again; b What are you trying to say?; c Give me an example*).
+    ---
+    Când nu înțelegi, e normal să ceri o repetare; la început, spune *sorry* politicos.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Sorry?** = poftim?"
+- "**Can you say that again?** = repetă, te rog."
+- "**What do you mean?** = ce vrei să spui?"
+- "**Like what?** = de exemplu?"
+- "Ceri repetarea **politicos**."
+greseli:
+- ["What you mean?", "What do you mean?"]
+- ["Sorry? Can you repeat? (impoliticos)", "**Sorry? Can you say that again, please?**"]
+glosar:
+- ["Sorry", "Poftim?"]
+- ["Can you say that again", "Poți repeta?"]
+- ["What do you mean", "Ce vrei să spui?"]
+- ["Like what", "De exemplu?"]
+- ["I don't understand", "Nu înțeleg."]
+- ["For example", "De exemplu?"]
+- ["Please repeat", "Te rog repetă."]
+- ["I didn't hear you", "Nu te-am auzit."]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 1. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [expressions-with-like.html, "Lecția anterioară: WordWise: Expressions with like"]
+- [inventions-that-changed-the-world.html, "Lecția următoare: Culture: Inventions that changed the world"]
+intrebari:
+- {id: "e1l-m1", at: expresii, sec: expresii, t: mcq, q: "„Sorry?” când ceri…", o: ["repetarea", "un cadou", "o scuză mare", "o carte"], a: 0, e: "Repetare."}
+- {id: "e1l-m2", at: expresii, sec: expresii, t: mcq, q: "„Like what?” înseamnă…", o: ["de exemplu?", "ce e asta?", "cine ești?", "unde?"], a: 0, e: "Exemplu."}
+- {id: "e1l-m3", at: expresii, sec: expresii, t: mcq, q: "„What do you mean?” înseamnă…", o: ["ce vrei să spui?", "cine ești?", "unde mergi?", "cât costă?"], a: 0, e: "Mean."}
+- {id: "e1l-m4", at: expresii, sec: expresii, t: mcq, q: "Cum ceri politicos să repete?", o: ["Can you say that again, please?", "Say it!", "Again!", "Repeat now!"], a: 0, e: "Politicos."}
+- {id: "e1l-m5", at: dialoguri, sec: dialoguri, t: mcq, q: "„Come to my house.” — „Sorry, no chance.” — „___?”", o: ["Like what?", "Sorry the", "Never.", "So."], a: 0, e: "Like what."}
+- {id: "e1l-m6", at: dialoguri, sec: dialoguri, t: mcq, q: "Ce zici când nu ai auzit?", o: ["Sorry?", "Great!", "Never mind!", "No chance!"], a: 0, e: "Sorry."}
+- {id: "e1l-1", at: final, sec: expresii, t: match, q: "Potrivește.", pairs: [["Sorry?", "repetă"], ["Like what?", "exemplu"], ["What do you mean?", "explică"], ["I don't understand.", "nu înțeleg"]], e: "Funcții."}
+- {id: "e1l-2", at: final, sec: expresii, t: tf, q: "„What do you mean?” cere o explicație.", a: true, e: "Da."}
+- {id: "e1l-3", at: final, sec: joc, t: mcq, q: "Care expresie cere un exemplu?", o: ["Like what?", "Sorry?", "I'm busy.", "Goodbye."], a: 0, e: "Exemplu."}
+- {id: "e1l-4", at: final, sec: joc, t: mcq, q: "Care expresie cere repetarea?", o: ["Can you say that again?", "Like what?", "What do you mean?", "Never mind."], a: 0, e: "Repetă."}
+- {id: "e1l-5", at: final, sec: joc, t: tf, q: "Când nu înțelegi, e normal să ceri o repetare.", a: true, e: "Da."}
+- {id: "e1l-6", at: final, sec: dialoguri, t: mcq, q: "„What do you mean?” cere…", o: ["o explicație", "un cadou", "o poezie", "un drum"], a: 0, e: "Explicație."}
+- {id: "e1l-7", at: final, sec: joc, t: mcq, q: "În joc de rol, B…", o: ["cere repetarea și un exemplu", "ignoră pe A", "pleacă", "doarme"], a: 0, e: "Roluri."}
