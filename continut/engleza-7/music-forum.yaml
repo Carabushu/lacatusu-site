@@ -1,0 +1,141 @@
+slug: music-forum
+titlu: "Reading: Singer songwriter, any suggestions?"
+eticheta: "Limba engleză · Unitatea 6 · Lecția 1 din 11"
+intrebare: "Cum devii cunoscut dacă scrii cântece? Concurs TV, internet sau stradă?"
+intro: "Forumul de la rubrica *Reading*: trei răspunsuri la întrebarea „cum ajung cântăreț?”. Genurile muzicale (*rap, jazz, opera, dance music, rock, pop*), cum spui ce îți place (*I love…, I can't stand…, I've never listened to…*), faptele din textul manualului și cum răspunzi la întrebări de înțelegere. Atinge orice cuvânt în italic ca să-l auzi."
+durata: cam 30 de minute
+descriere: "Reading în engleză pentru clasa a VII-a: forumul „Singer songwriter: any suggestions?”, genuri muzicale (rap, jazz, rock, pop), talent shows, street performing și întrebări ca la test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un microfon și două note muzicale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="170" y="70" width="60" height="120" rx="30" fill="#b4530a"/><path d="M135 150v20a65 65 0 0 0 130 0v-20M200 235v70M150 305h100" stroke="#b4530a" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M80 120v70M80 120l40-12v62" stroke="#f0a05a" stroke-width="9" fill="none"/><circle cx="68" cy="192" r="14" fill="#f0a05a"/><circle cx="108" cy="172" r="14" fill="#f0a05a"/><path d="M300 100v60M300 100l32-10v50" stroke="#f0a05a" stroke-width="8" fill="none"/><circle cx="290" cy="162" r="12" fill="#f0a05a"/><circle cx="322" cy="142" r="12" fill="#f0a05a"/></svg>
+ghiceste:
+  intrebare: "Care e cel mai sigur drum spre faimă pentru un cântăreț?"
+  variante: "a) un concurs TV de talente · b) niciunul nu e sigur; fiecare are avantaje și riscuri · c) doar internetul"
+  raspuns: |
+    **b)** Textul spune că nimic nu garantează succesul: concursul TV are *strong competition*, internetul poate aduce faimă, iar cântatul pe stradă te ajută să începi *small* și să crești.
+sectiuni:
+- id: genuri
+  titlu: "Types of music"
+  toc: Genuri
+  md: |
+    Rubrica începe cu genurile muzicale. Învață-le cu articolul zero (fără *the*): *I like **rap**.*
+
+    :::cards
+    **rap** = rap (versuri spuse pe ritm)
+    **jazz** = jazz
+    **opera** = operă
+    **dance music** = muzică de dans
+    **rock** = rock
+    **pop** = pop
+    :::
+
+    Ca să spui ce îți place folosești: ***Do you like…?*** (întrebare), ***I love / I like / I can't stand…*** (îmi place mult / îmi place / nu suport), ***I've never listened to…*** (nu am ascultat niciodată).
+
+    :::box Exemplu de dialog
+    *– Do you like jazz?* – *I love it! And you?* – *I can't stand it, but I've never listened to opera.*
+    :::
+
+    [[lab genuri]]
+
+    [[mini]]
+- id: forum
+  titlu: "The online forum"
+  toc: Forumul
+  md: |
+    O întrebare pe forum și trei răspunsuri (*answers*). Textul de mai jos e scris de noi, pe aceeași idee ca textul din manual: **concurs TV**, **internet**, **stradă**.
+
+    :::box Mara asked 2 days ago: Any suggestions?
+    *Hello. I write songs and I sing. I'm good and I want to make it big! How can I start?*
+    :::
+
+    **Answer #1:** *You could go onto a talent show on TV. It gives you a chance, but the competition is strong and only one person can win. There is no guarantee that you will be famous for a long time.*
+
+    **Answer #2:** *Many singers became famous on the internet. Post a video and let people share it. A mystery can help: sometimes people want to know who the singer is.*
+
+    **Answer #3:** *Start small. My band plays in the park every Saturday. We have a local following now, and clubs have invited us to play shows.*
+
+    Cuvinte de reținut: ***make it big*** (a avea mare succes), ***competition*** (concurență, concurs), ***guarantee*** (garanție), ***following*** (public fidel), ***street performing*** (a cânta pe stradă), ***talent show*** (concurs de talente), ***solo artist*** (artist solo).
+
+    :::rezolvat Exemplu rezolvat: întrebare de înțelegere
+    *Why is street performing good for a young musician?* (după răspunsul #3)
+    - Caută în text ce spune despre stradă: *a local following* și *invitations from clubs*.
+    - Formulează răspunsul cu cuvintele tale.
+    - Răspuns: ***It helps the musician get a local following, and clubs invite the band to play shows.***
+    :::
+
+    :::randul Rândul tău: ce fel de show?
+    Completează cu două cuvinte: *The X Factor and The Voice are TV ___ ___.*
+    raspuns: talent shows
+    indiciu: Sunt concursuri de talente la televizor.
+    rezolvare: ***talent shows***.
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "Faptele din manual și ce se știe azi"
+  toc: Faptele
+  md: |
+    Întrebările din manual cer fapte din textul original: ce fel de emisiuni sunt *The X Factor* și *The Voice*, cine a câștigat prima serie, pe ce loc a ieșit *One Direction*, când și ce a încărcat *The Weeknd* pe YouTube, cum se numea primul lui mixtape. Răspunsurile scurte:
+
+    :::cards
+    **The X Factor, The Voice** = *TV talent shows* (concursuri de talente la TV)
+    **Prima serie The X Factor** = a câștigat *Steve Brookstein* (2004)
+    **One Direction, 2010** = locul **trei** (*came third*)
+    **Primul mixtape al lui The Weeknd** = *House of Balloons*
+    :::
+
+    :::test
+    La test scrii ce spune manualul: *The X Factor*, câștigătorul din „2007” este Leona Lewis, iar The Weeknd a încărcat trei cântece în februarie 2011, după care Drake a dat linkul pe Twitter.
+    ---
+    Leona Lewis a câștigat *The X Factor* în **2006** (seria a treia). The Weeknd a încărcat primele trei cântece sub un nume de utilizator anonim în **decembrie 2010**, iar *House of Balloons* a apărut pe 21 martie 2011; Drake le-a menționat într-un **blog**, nu pe Twitter.
+    :::
+
+    :::ro Concursuri de talente în România
+    Și la noi există concursuri de talente la televizor, iar mulți tineri își încearcă norocul acolo sau pe internet. Regula din text rămâne valabilă: niciun drum nu garantează succesul pe termen lung.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Genuri: **rap, jazz, opera, dance music, rock, pop**."
+- "Gusturi: **I love / I like / I can't stand…**; **I've never listened to…** = nu am ascultat niciodată."
+- "**The X Factor** și **The Voice** sunt **TV talent shows**; câștigătorul primei serii: **Steve Brookstein**."
+- "**One Direction** a ieșit pe locul **trei** în 2010; **The Weeknd** a devenit cunoscut prin **YouTube**; primul mixtape: **House of Balloons**."
+- "**Street performing** îți dă un **local following** și invitații în cluburi."
+greseli:
+- ["I like the rap.", "I like **rap**. (fără *the* la genuri)"]
+- ["She's a solo artist, a band of five.", "A **solo artist** cântă singur; o **band** are mai mulți membri."]
+- ["I can't stand it = îmi place mult.", "**I can't stand it** = nu suport."]
+glosar:
+- [rap, "rap"]
+- [jazz, "jazz"]
+- [opera, "operă"]
+- [dance music, "muzică de dans"]
+- [talent show, "concurs de talente"]
+- [street performing, "cântat pe stradă"]
+- [make it big, "a avea mare succes"]
+- [guarantee, "garanție"]
+- [following, "public fidel"]
+- [solo artist, "artist solo"]
+- [competition, "concurență, concurs"]
+- [mixtape, "album mixat, lansat online"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 6, „Reading”. Forumul din lecție este scris de noi, pe aceeași idee."
+- "[Wikipedia: Leona Lewis](https://en.wikipedia.org/wiki/Leona_Lewis): câștigătoare The X Factor 2006 (seria a treia)."
+- "[Wikipedia: The Weeknd](https://en.wikipedia.org/wiki/The_Weeknd): primele cântece anonime, decembrie 2010; mixtape *House of Balloons*, 21 martie 2011."
+- "[Wikipedia: One Direction](https://en.wikipedia.org/wiki/One_Direction): locul trei la The X Factor 2010."
+linkuri_subsol:
+- [perfect-continuous.html, "Lecția următoare: Present perfect continuous"]
+intrebari:
+- {id: "e6a-m1", at: genuri, sec: genuri, t: mcq, q: "„Opera” în română este…", o: ["operă", "orchestră", "concert", "cântec"], a: 0, e: "Opera = operă."}
+- {id: "e6a-m2", at: genuri, sec: genuri, t: mcq, q: "Cum spui că nu suporți rap-ul?", o: ["I can't stand rap.", "I love rap.", "I've never rap.", "I stand rap."], a: 0, e: "I can't stand = nu suport."}
+- {id: "e6a-m3", at: genuri, sec: genuri, t: tf, q: "Se spune „I like the jazz” când vorbești în general despre jazz.", a: false, e: "Fără articol: I like jazz."}
+- {id: "e6a-m4", at: forum, sec: forum, t: mcq, q: "Care e un risc al concursului TV?", o: ["concurență puternică, un singur câștigător", "nu poți cânta", "nu există public", "costă o sută de lire"], a: 0, e: "Competition is strong and there can be only one winner."}
+- {id: "e6a-m5", at: forum, sec: forum, t: mcq, q: "„Street performing” înseamnă…", o: ["a cânta sau a face spectacol pe stradă", "a conduce pe stradă", "a studia muzica", "a vinde discuri"], a: 0, e: "Street = stradă; performing = a cânta/prezenta."}
+- {id: "e6a-m6", at: test, sec: test, t: mcq, q: "Ce fel de emisiuni sunt The X Factor și The Voice?", o: ["TV talent shows", "jocuri video", "știri", "filme"], a: 0, e: "Concursuri de talente la televizor."}
+- {id: "e6a-1", at: final, sec: genuri, t: match, q: "Potrivește genul cu sensul.", pairs: [["opera", "operă"], ["dance music", "muzică de dans"], ["jazz", "jazz"], ["pop", "pop"]], e: "Genuri muzicale din manual."}
+- {id: "e6a-2", at: final, sec: genuri, t: mcq, q: "Cum spui că nu ai ascultat niciodată jazz?", o: ["I've never listened to jazz.", "I never listen to the jazz.", "I listen never jazz.", "I haven't never jazz."], a: 0, e: "I've never listened to + gen."}
+- {id: "e6a-3", at: final, sec: forum, t: tf, q: "Textul spune că un concurs TV garantează faima pe termen lung.", a: false, e: "There is no guarantee…"}
+- {id: "e6a-4", at: final, sec: forum, t: mcq, q: "„A local following” înseamnă…", o: ["public fidel din zona ta", "un apel local", "un traseu", "o piesă"], a: 0, e: "Following = oameni care te urmăresc."}
+- {id: "e6a-5", at: final, sec: test, t: mcq, q: "Pe ce loc a ieșit One Direction la The X Factor 2010?", o: ["pe locul trei", "pe locul unu", "pe locul zece", "nu a participat"], a: 0, e: "They came third."}
+- {id: "e6a-6", at: final, sec: test, t: tf, q: "Primul mixtape al lui The Weeknd s-a numit House of Balloons.", a: true, e: "House of Balloons, 2011."}
+- {id: "e6a-7", at: final, sec: test, t: mcq, q: "În ce an a câștigat Leona Lewis The X Factor (după surse actuale)?", o: ["2006", "2007", "2004", "2010"], a: 0, e: "Manualul spune 2007; sursele spun 2006. La test scrii ce cere manualul."}
+- {id: "e6a-8", at: final, sec: forum, t: mcq, q: "„There can be only one winner” înseamnă…", o: ["poate câștiga doar unul", "toți câștigă", "nu câștigă nimeni", "sunt doi câștigători"], a: 0, e: "Only one winner."}

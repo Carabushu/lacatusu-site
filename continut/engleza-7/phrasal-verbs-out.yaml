@@ -1,0 +1,121 @@
+slug: phrasal-verbs-out
+titlu: "Vocabulary: Phrasal verbs with out"
+eticheta: "Limba engleză · Unitatea 6 · Lecția 8 din 11"
+intrebare: "De ce „the single came out” nu înseamnă că a ieșit pe ușă?"
+intro: "**Verbele frazale cu *out***: *start out, find out, go out, come out, run out (of), sort out*. Sensul lor (nu sunt traduceri cuvânt cu cuvânt), unde stă obiectul, exemple scrise de noi și exerciții ca la test. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Phrasal verbs with out în engleză, clasa a VII-a: start out, find out, go out, come out, run out of, sort out, cu sensuri, exemple și exerciții ca la test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o ușă deschisă cu o săgeată care iese"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="120" y="70" width="140" height="240" rx="10" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M260 90l60 20v220l-60-20z" fill="#f0a05a" stroke="#b4530a" stroke-width="8"/><path d="M180 200h150M300 170l35 30-35 30" stroke="#b4530a" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "„Their new single has just come out.” Ce înseamnă „come out”?"
+  variante: "a) a ieși pe ușă · b) a fi lansat, a apărea în magazine · c) a veni târziu"
+  raspuns: |
+    **b)** *Come out* aici = a apărea (în magazine), a fi lansat. Particula *out* schimbă sensul verbului *come*.
+sectiuni:
+- id: sensuri
+  titlu: "Cele șase verbe"
+  toc: Sensuri
+  md: |
+    :::cards
+    **start out** = a începe (viața profesională) (*Lots of famous musicians started out playing on the streets.*)
+    **find out** = a afla, a descoperi (*Listen and find out how the story ends.*)
+    **go out** = a ieși din casă (*His fans went out and bought the single.*)
+    **come out** = a apărea în magazine, a fi lansat (*The new single has just come out.*)
+    **run out (of)** = a rămâne fără (*We've run out of milk.*)
+    **sort out** = a rezolva, a găsi o soluție (*We'll sort the problem out.*)
+    :::
+
+    Atenție: la *run out* spui ***run out of + ce se termină***: *I've run out of money.* (nu *I've run out money*).
+
+    [[lab out]]
+
+    [[mini]]
+- id: reguli
+  titlu: "Unde stă obiectul"
+  toc: Reguli
+  md: |
+    Verbele frazale se pot despărți sau nu (vezi lecția *Phrasal verbs* din unitatea 5):
+
+    - **sort out** se desparte: *sort **the problem** out* / *sort **it** out*.
+    - **find out**, **run out of**, **come out**, **start out**, **go out** nu iau pronume între părți: *find out the answer*, *run out of time*.
+    - Cu pronume: *sort **it** out* (nu *sort out it*).
+
+    :::rezolvat Exemplu rezolvat: care verb frazal?
+    *The shop has ___ of bread.* (a rămas fără)
+    - „A rămâne fără” = *run out of*.
+    - Sensul cere forma cu *of* și perfectul (*has run out of*).
+    - Răspuns: ***The shop has run out of bread.***
+    :::
+
+    :::randul Rândul tău: verbul lipsă
+    *We'll have to ___ the problem out.* (a rezolva)
+    raspuns: sort
+    indiciu: A rezolva = *sort out*.
+    rezolvare: ***sort***: *We'll sort the problem out.*
+    :::
+
+    :::sortare Ce înseamnă?
+    nota: Alege cutia cu sensul corect.
+    cutii: a afla | a apărea în magazine | a rămâne fără | a rezolva
+    - find out | 1 | Find out = a afla, a descoperi.
+    - come out | 2 | Come out = a fi lansat.
+    - run out of | 3 | Run out of = a rămâne fără.
+    - sort out | 4 | Sort out = a rezolva.
+    :::
+
+    [[mini]]
+- id: exercitii
+  titlu: "Cum se verifică la test"
+  toc: Test
+  md: |
+    La test completezi propoziții cu un verb frazal la forma corectă (timp, persoană). Strategia: **1)** ce sens cere propoziția? **2)** ce timp? **3)** are nevoie de *of*?
+
+    :::box Exemplu
+    *The police are trying to ___ out who started the trouble.* → ***find*** (*find out* = a afla).  *We need to go to the shop; we've ___ out of milk.* → ***run*** (*run out of*).
+    :::
+
+    :::test
+    Manualul dă definiții în engleză (*discover*, *begin your working life*, *use all of something*). Învață-le pe ambele: în română și în engleză.
+    ---
+    *Start out* nu înseamnă doar „a porni”: de cele mai multe ori înseamnă a începe o carieră sau un drum (*She started out as a dancer.*).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**start out** = a începe o carieră; **find out** = a afla; **go out** = a ieși din casă."
+- "**come out** = a apărea în magazine; **run out (of)** = a rămâne fără; **sort out** = a rezolva."
+- "**Run out of** + substantiv: *run out of milk*."
+- "Cu pronume: **sort it out**."
+- "Verifică **sensul**, apoi **timpul** verbului."
+greseli:
+- ["We've run out money.", "We've run out **of** money."]
+- ["Sort out it.", "Sort **it** out."]
+- ["The single came in.", "The single came **out**."]
+glosar:
+- [start out, "a începe o carieră"]
+- [find out, "a afla"]
+- [go out, "a ieși"]
+- [come out, "a apărea în magazine"]
+- [run out of, "a rămâne fără"]
+- [sort out, "a rezolva"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 6, „Vocabulary: Phrasal verbs with out”. Exemplele sunt scrise de noi."
+linkuri_subsol:
+- [perfect-simple-vs-continuous.html, "Lecția anterioară: Grammar, simple vs. continuous"]
+- [music-of-ireland.html, "Lecția următoare: Culture, The music of Ireland"]
+intrebari:
+- {id: "e6h-m1", at: sensuri, sec: sensuri, t: mcq, q: "„Run out of milk” înseamnă…", o: ["a rămâne fără lapte", "a fugi cu laptele", "a cumpăra lapte", "a vărsa laptele"], a: 0, e: "Run out of = a rămâne fără."}
+- {id: "e6h-m2", at: sensuri, sec: sensuri, t: mcq, q: "„A new single comes out” înseamnă că…", o: ["apare în magazine", "iese pe ușă", "se termină", "e foarte slab"], a: 0, e: "Come out = lansat."}
+- {id: "e6h-m3", at: sensuri, sec: sensuri, t: mcq, q: "„Find out” înseamnă…", o: ["a afla", "a pierde", "a ieși", "a lansa"], a: 0, e: "Find out."}
+- {id: "e6h-m4", at: reguli, sec: reguli, t: mcq, q: "Care e corect?", o: ["Sort it out.", "Sort out it.", "Out sort it.", "Sort it of."], a: 0, e: "Pronume între părți."}
+- {id: "e6h-m5", at: reguli, sec: reguli, t: tf, q: "După „run out” vine „of”: „run out of time”.", a: true, e: "Run out of."}
+- {id: "e6h-m6", at: exercitii, sec: exercitii, t: mcq, q: "Verbul lipsă: „We've ___ out of milk.”", o: ["run", "sorted", "started", "found"], a: 0, e: "Run out of."}
+- {id: "e6h-1", at: final, sec: sensuri, t: match, q: "Potrivește verbul cu sensul.", pairs: [["start out", "a începe o carieră"], ["find out", "a afla"], ["come out", "a apărea în magazine"], ["sort out", "a rezolva"]], e: "Verbe cu out."}
+- {id: "e6h-2", at: final, sec: sensuri, t: mcq, q: "„Lots of famous musicians ___ out playing on the streets of London.”", o: ["started", "came", "ran", "found"], a: 0, e: "Started out."}
+- {id: "e6h-3", at: final, sec: sensuri, t: mcq, q: "„His fans ___ out and bought all the copies.”", o: ["went", "found", "ran", "sorted"], a: 0, e: "Went out."}
+- {id: "e6h-4", at: final, sec: reguli, t: mcq, q: "„Come on, Luke. I'm sure we'll ___ something out.”", o: ["find", "go", "start", "come"], a: 0, e: "Find something out."}
+- {id: "e6h-5", at: final, sec: reguli, t: mcq, q: "„I've ___ out of money.”", o: ["run", "sort", "come", "find"], a: 0, e: "Run out of."}
+- {id: "e6h-6", at: final, sec: reguli, t: tf, q: "„Run out money” (fără of) este corect.", a: false, e: "Run out of money."}
+- {id: "e6h-7", at: final, sec: exercitii, t: mcq, q: "„We had some problems with the computer, but we ___ them out yesterday.”", o: ["sorted", "found", "ran", "started"], a: 0, e: "Sorted … out."}
+- {id: "e6h-8", at: final, sec: exercitii, t: mcq, q: "„She's a famous singer now, but she ___ out as a dancer.”", o: ["started", "sorted", "ran", "found"], a: 0, e: "Started out as."}
