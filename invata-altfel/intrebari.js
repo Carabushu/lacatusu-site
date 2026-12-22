@@ -1,6 +1,197 @@
 /* Generat de tools/build.py din fișierele YAML din continut. Nu edita direct.
    Id-urile întrebărilor nu se schimbă niciodată: de ele depinde repetarea salvată pe dispozitivele elevilor. */
 window.BANK = {
+ "alte-tipuri-reproducere": {
+  "title": "Alte tipuri de reproducere",
+  "subject": "Biologie",
+  "url": "biologie-7/alte-tipuri-reproducere.html",
+  "q": [
+   {
+    "id": "at-m1",
+    "at": "vegetativa",
+    "sec": "vegetativa",
+    "t": "mcq",
+    "q": "Cartoful se înmulțește vegetativ prin:",
+    "o": [
+     "bulbi",
+     "tuberculi",
+     "rizomi",
+     "spori"
+    ],
+    "a": 1,
+    "e": "Tuberculii sunt tulpini subterane; ceapa are bulb, căpșunul rizom."
+   },
+   {
+    "id": "at-m2",
+    "at": "vegetativa",
+    "sec": "vegetativa",
+    "t": "tf",
+    "q": "La altoire, planta fixată în pământ se numește portaltoi.",
+    "a": true,
+    "e": "Altoiul e partea îmbinată."
+   },
+   {
+    "id": "at-m3",
+    "at": "spori",
+    "sec": "spori",
+    "t": "mcq",
+    "q": "La ferigi, sporii se află în:",
+    "o": [
+     "capsula din vârful tulpiniței",
+     "sub pălărie",
+     "sori, pe fața inferioară a frunzelor",
+     "flori"
+    ],
+    "a": 2,
+    "e": "Sorii sunt grupări ruginii de sporangi."
+   },
+   {
+    "id": "at-m4",
+    "at": "spori",
+    "sec": "spori",
+    "t": "tf",
+    "q": "Mușchii formează spori în capsula din vârful tulpiniței.",
+    "a": true,
+    "e": "Capsula e locul sporilor la mușchi."
+   },
+   {
+    "id": "at-m5",
+    "at": "inmugurire",
+    "sec": "inmugurire",
+    "t": "mcq",
+    "q": "Drojdia de bere se înmulțește prin:",
+    "o": [
+     "înmugurire",
+     "butășire",
+     "altoire",
+     "marcotaj"
+    ],
+    "a": 0,
+    "e": "Celula face un mugur."
+   },
+   {
+    "id": "at-m6",
+    "at": "inmugurire",
+    "sec": "inmugurire",
+    "t": "num",
+    "q": "O bacterie se împarte la fiecare 20 de minute. Câte diviziuni au loc în 40 de minute?",
+    "a": 2,
+    "e": "40 : 20 = 2."
+   },
+   {
+    "id": "at-1",
+    "at": "final",
+    "sec": "vegetativa",
+    "t": "match",
+    "q": "Potrivește metoda cu exemplul.",
+    "pairs": [
+     [
+      "butășire",
+      "mușcata"
+     ],
+     [
+      "marcotaj",
+      "vița-de-vie"
+     ],
+     [
+      "tubercul",
+      "cartoful"
+     ],
+     [
+      "bulb",
+      "ceapa"
+     ]
+    ],
+    "e": "Exemple din lecție."
+   },
+   {
+    "id": "at-2",
+    "at": "final",
+    "sec": "vegetativa",
+    "t": "mcq",
+    "q": "Altoirea e folosită pentru:",
+    "o": [
+     "a obține fructe mai bune sau plante mai rezistente",
+     "a produce spori",
+     "a face drojdie",
+     "a face semințe"
+    ],
+    "a": 0,
+    "e": "Crește calitatea și rezistența."
+   },
+   {
+    "id": "at-3",
+    "at": "final",
+    "sec": "vegetativa",
+    "t": "tf",
+    "q": "Înmulțirea vegetativă poate fi și artificială, făcută de om.",
+    "a": true,
+    "e": "Butășirea și altoirea sunt exemple."
+   },
+   {
+    "id": "at-4",
+    "at": "final",
+    "sec": "spori",
+    "t": "mcq",
+    "q": "Sporii ciupercilor se formează:",
+    "o": [
+     "sub pălărie",
+     "în rădăcină",
+     "în floare",
+     "în fruct"
+    ],
+    "a": 0,
+    "e": "Sub pălăria ciupercilor."
+   },
+   {
+    "id": "at-5",
+    "at": "final",
+    "sec": "inmugurire",
+    "t": "tf",
+    "q": "Diviziunea celulară înlocuiește și celulele moarte la organismele pluricelulare.",
+    "a": true,
+    "e": "Asigură creșterea și înlocuirea celulelor."
+   },
+   {
+    "id": "at-6",
+    "at": "final",
+    "sec": "inmugurire",
+    "t": "match",
+    "q": "Potrivește organismul cu modul de înmulțire.",
+    "pairs": [
+     [
+      "drojdia",
+      "înmugurire"
+     ],
+     [
+      "bacteria",
+      "diviziune celulară"
+     ],
+     [
+      "feriga",
+      "spori"
+     ]
+    ],
+    "e": "Fiecare are modul ei."
+   },
+   {
+    "id": "at-7",
+    "at": "final",
+    "sec": "inmugurire",
+    "t": "mcq",
+    "q": "Fermentația drojdiei se folosește la:",
+    "o": [
+     "pâine și bere",
+     "altoire",
+     "polenizare",
+     "germinație"
+    ],
+    "a": 0,
+    "e": "Drojdia de bere la pâine și bere, cea de vin la vin."
+   }
+  ],
+  "unit": "biologie-7-u6"
+ },
  "articulatiile": {
   "title": "Articulații",
   "subject": "Biologie",
@@ -3812,6 +4003,771 @@ window.BANK = {
   ],
   "unit": "biologie-7-u3"
  },
+ "plante-flori": {
+  "title": "Înmulțirea plantelor cu flori",
+  "subject": "Biologie",
+  "url": "biologie-7/plante-flori.html",
+  "q": [
+   {
+    "id": "pf-m1",
+    "at": "floare",
+    "sec": "floare",
+    "t": "mcq",
+    "q": "Totalitatea petalelor formează:",
+    "o": [
+     "caliciul",
+     "corola",
+     "androceul",
+     "gineceul"
+    ],
+    "a": 1,
+    "e": "Sepalele formează caliciul, petalele corola."
+   },
+   {
+    "id": "pf-m2",
+    "at": "floare",
+    "sec": "floare",
+    "t": "tf",
+    "q": "Porumbul are flori unisexuate monoice.",
+    "a": true,
+    "e": "Flori bărbătești și femeiești pe aceeași plantă."
+   },
+   {
+    "id": "pf-m3",
+    "at": "polenizare",
+    "sec": "polenizare",
+    "t": "mcq",
+    "q": "Polenizarea încrucișată înseamnă că polenul ajunge:",
+    "o": [
+     "pe stigmatul aceleiași flori",
+     "pe stigmatul altei flori",
+     "în ovul direct",
+     "pe petale"
+    ],
+    "a": 1,
+    "e": "Directă = aceeași floare."
+   },
+   {
+    "id": "pf-m4",
+    "at": "polenizare",
+    "sec": "polenizare",
+    "t": "tf",
+    "q": "După fecundație, ovarul devine fruct.",
+    "a": true,
+    "e": "Ovulele devin semințe."
+   },
+   {
+    "id": "pf-m5",
+    "at": "fruct",
+    "sec": "fruct",
+    "t": "mcq",
+    "q": "Păstaia de fasole este un fruct:",
+    "o": [
+     "uscat dehiscent",
+     "uscat indehiscent",
+     "cărnos",
+     "fals"
+    ],
+    "a": 0,
+    "e": "Se deschide în două la maturitate."
+   },
+   {
+    "id": "pf-m6",
+    "at": "samanta",
+    "sec": "samanta",
+    "t": "mcq",
+    "q": "Porumbul face parte din angiospermele:",
+    "o": [
+     "dicotiledonate",
+     "monocotiledonate",
+     "gimnosperme",
+     "bienale"
+    ],
+    "a": 1,
+    "e": "Fasolea și cartoful sunt dicotiledonate."
+   },
+   {
+    "id": "pf-1",
+    "at": "final",
+    "sec": "floare",
+    "t": "match",
+    "q": "Potrivește partea florii cu rolul ei.",
+    "pairs": [
+     [
+      "sepale",
+      "protejează floarea"
+     ],
+     [
+      "petale",
+      "atrag insectele"
+     ],
+     [
+      "stamine",
+      "produc polen"
+     ],
+     [
+      "ovar",
+      "conține ovulele"
+     ]
+    ],
+    "e": "Fiecare parte are rolul ei."
+   },
+   {
+    "id": "pf-2",
+    "at": "final",
+    "sec": "polenizare",
+    "t": "mcq",
+    "q": "Unirea gametului din polen cu cel din ovul se numește:",
+    "o": [
+     "polenizare",
+     "fecundație",
+     "germinație",
+     "altoire"
+    ],
+    "a": 1,
+    "e": "Rezultă zigotul."
+   },
+   {
+    "id": "pf-3",
+    "at": "final",
+    "sec": "fruct",
+    "t": "tf",
+    "q": "Măceșul și căpșunul sunt fructe false.",
+    "a": true,
+    "e": "Se formează din ovar și alte elemente florale."
+   },
+   {
+    "id": "pf-4",
+    "at": "final",
+    "sec": "samanta",
+    "t": "tf",
+    "q": "Sămânța se formează din ovul.",
+    "a": true,
+    "e": "Iar fructul din ovar."
+   },
+   {
+    "id": "pf-5",
+    "at": "final",
+    "sec": "samanta",
+    "t": "mcq",
+    "q": "Care nu e condiție externă a germinației?",
+    "o": [
+     "apa",
+     "aerul",
+     "căldura",
+     "embrionul viu"
+    ],
+    "a": 3,
+    "e": "Embrionul viu e o condiție internă."
+   },
+   {
+    "id": "pf-6",
+    "at": "final",
+    "sec": "crestere",
+    "t": "match",
+    "q": "Potrivește tipul de plantă cu exemplul.",
+    "pairs": [
+     [
+      "anuală",
+      "fasole"
+     ],
+     [
+      "bienală",
+      "morcov"
+     ],
+     [
+      "perenă",
+      "viță-de-vie"
+     ]
+    ],
+    "e": "După numărul de ani al ciclului de viață."
+   },
+   {
+    "id": "pf-7",
+    "at": "final",
+    "sec": "crestere",
+    "t": "tf",
+    "q": "Creșterea e un proces calitativ, iar dezvoltarea unul cantitativ.",
+    "a": false,
+    "e": "Invers: creșterea e cantitativă (mai multe celule), dezvoltarea e calitativă (stadii)."
+   }
+  ],
+  "unit": "biologie-7-u6"
+ },
+ "reproducere-vertebrate": {
+  "title": "Particularități ale reproducerii la vertebrate",
+  "subject": "Biologie",
+  "url": "biologie-7/reproducere-vertebrate.html",
+  "q": [
+   {
+    "id": "rv-m1",
+    "at": "fecundatia",
+    "sec": "fecundatia",
+    "t": "mcq",
+    "q": "Fecundația externă apare la:",
+    "o": [
+     "pești",
+     "reptile",
+     "păsări",
+     "mamifere"
+    ],
+    "a": 0,
+    "e": "Și la unii amfibieni."
+   },
+   {
+    "id": "rv-m2",
+    "at": "fecundatia",
+    "sec": "fecundatia",
+    "t": "tf",
+    "q": "La pești, ouăle sunt, în general, îngrijite de părinți.",
+    "a": false,
+    "e": "De regulă nu; de aceea puține ajung adulți."
+   },
+   {
+    "id": "rv-m3",
+    "at": "amfibieni",
+    "sec": "amfibieni",
+    "t": "mcq",
+    "q": "Larva acvatică a amfibienilor se numește:",
+    "o": [
+     "mormoloc",
+     "pui",
+     "embrion",
+     "icră"
+    ],
+    "a": 0,
+    "e": "Are branhii externe."
+   },
+   {
+    "id": "rv-m4",
+    "at": "amfibieni",
+    "sec": "amfibieni",
+    "t": "tf",
+    "q": "Ultima modificare a metamorfozei este dispariția cozii.",
+    "a": true,
+    "e": "Apar mai întâi membrele posterioare, apoi cele anterioare."
+   },
+   {
+    "id": "rv-m5",
+    "at": "reptile-pasari",
+    "sec": "reptile-pasari",
+    "t": "mcq",
+    "q": "Gălbenușul oului de pasăre este:",
+    "o": [
+     "rezervă de hrană",
+     "rezervă de apă",
+     "coajă",
+     "cameră cu aer"
+    ],
+    "a": 0,
+    "e": "Albușul = rezervă de apă."
+   },
+   {
+    "id": "rv-m6",
+    "at": "mamifere",
+    "sec": "mamifere",
+    "t": "mcq",
+    "q": "Mamiferul care se înmulțește prin ouă este:",
+    "o": [
+     "cangurul",
+     "ornitorincul",
+     "omul",
+     "câinele"
+    ],
+    "a": 1,
+    "e": "Ornitorincul."
+   },
+   {
+    "id": "rv-1",
+    "at": "final",
+    "sec": "fecundatia",
+    "t": "match",
+    "q": "Potrivește tipul de fecundație cu grupa.",
+    "pairs": [
+     [
+      "pești",
+      "externă"
+     ],
+     [
+      "reptile",
+      "internă"
+     ],
+     [
+      "păsări",
+      "internă"
+     ],
+     [
+      "mamifere",
+      "internă"
+     ]
+    ],
+    "e": "Fecundația internă e legată de viața terestră."
+   },
+   {
+    "id": "rv-2",
+    "at": "final",
+    "sec": "amfibieni",
+    "t": "tf",
+    "q": "Reptilele trec printr-un stadiu de larvă, ca amfibienii.",
+    "a": false,
+    "e": "Au dezvoltare directă."
+   },
+   {
+    "id": "rv-3",
+    "at": "final",
+    "sec": "reptile-pasari",
+    "t": "mcq",
+    "q": "Oul reptilelor le face independente de:",
+    "o": [
+     "mediul acvatic",
+     "aer",
+     "temperatură",
+     "hrană"
+    ],
+    "a": 0,
+    "e": "Coaja îl protejează de uscăciune."
+   },
+   {
+    "id": "rv-4",
+    "at": "final",
+    "sec": "reptile-pasari",
+    "t": "match",
+    "q": "Potrivește partea oului cu rolul ei.",
+    "pairs": [
+     [
+      "coajă",
+      "protejează de uscăciune"
+     ],
+     [
+      "albuș",
+      "rezerva de apă și proteine"
+     ],
+     [
+      "gălbenuș",
+      "rezerva de hrană"
+     ],
+     [
+      "lichid amniotic",
+      "protejează embrionul"
+     ]
+    ],
+    "e": "Alcătuirea oului."
+   },
+   {
+    "id": "rv-5",
+    "at": "final",
+    "sec": "reptile-pasari",
+    "t": "tf",
+    "q": "Dansurile nupțiale și clocirea sunt comportamente ale păsărilor.",
+    "a": true,
+    "e": "Instincte complexe."
+   },
+   {
+    "id": "rv-6",
+    "at": "final",
+    "sec": "mamifere",
+    "t": "mcq",
+    "q": "Cangurul nou-născut își continuă dezvoltarea în:",
+    "o": [
+     "marsupiu",
+     "uter",
+     "ou",
+     "cuib"
+    ],
+    "a": 0,
+    "e": "Părăsește marsupiul după circa nouă luni."
+   },
+   {
+    "id": "rv-7",
+    "at": "final",
+    "sec": "mamifere",
+    "t": "tf",
+    "q": "Mamiferele placentare nasc pui complet dezvoltați.",
+    "a": true,
+    "e": "Include omul."
+   }
+  ],
+  "unit": "biologie-7-u6"
+ },
+ "reproducerea-om": {
+  "title": "Reproducerea la om",
+  "subject": "Biologie",
+  "url": "biologie-7/reproducerea-om.html",
+  "q": [
+   {
+    "id": "rm-m1",
+    "at": "pubertate",
+    "sec": "pubertate",
+    "t": "mcq",
+    "q": "Primele transformări ale pubertății apar la nivelul:",
+    "o": [
+     "hipotalamusului",
+     "ovarului",
+     "uterului",
+     "plămânilor"
+    ],
+    "a": 0,
+    "e": "Hipotalamusul stimulează hipofiza."
+   },
+   {
+    "id": "rm-m2",
+    "at": "pubertate",
+    "sec": "pubertate",
+    "t": "tf",
+    "q": "Maturizarea psihică se încheie, de obicei, în jur de 18–20 de ani.",
+    "a": true,
+    "e": "Spre deosebire de maturitatea fizică."
+   },
+   {
+    "id": "rm-m3",
+    "at": "conceptie",
+    "sec": "conceptie",
+    "t": "mcq",
+    "q": "Implantarea embrionului în mucoasa uterină se numește:",
+    "o": [
+     "ovulație",
+     "nidație",
+     "fecundație",
+     "travaliu"
+    ],
+    "a": 1,
+    "e": "Nidația."
+   },
+   {
+    "id": "rm-m4",
+    "at": "conceptie",
+    "sec": "conceptie",
+    "t": "tf",
+    "q": "Cordonul ombilical are în componență două artere și o venă.",
+    "a": true,
+    "e": "Vena aduce oxigen și nutrimente."
+   },
+   {
+    "id": "rm-m5",
+    "at": "contraceptie",
+    "sec": "contraceptie",
+    "t": "mcq",
+    "q": "Care metodă protejează și de I.T.S.?",
+    "o": [
+     "pilulele hormonale",
+     "steriletul",
+     "prezervativul",
+     "diafragma"
+    ],
+    "a": 2,
+    "e": "Prezervativul (și abstinența)."
+   },
+   {
+    "id": "rm-m6",
+    "at": "igiena",
+    "sec": "igiena",
+    "t": "mcq",
+    "q": "Anexita este o inflamație a:",
+    "o": [
+     "trompelor uterine",
+     "prostatei",
+     "pielii",
+     "plămânilor"
+    ],
+    "a": 0,
+    "e": "Poate duce la sterilitate."
+   },
+   {
+    "id": "rm-1",
+    "at": "final",
+    "sec": "pubertate",
+    "t": "tf",
+    "q": "Pubertatea apare la fete și la băieți exact la aceeași vârstă.",
+    "a": false,
+    "e": "La fete 9–14 ani, la băieți 11–16 ani."
+   },
+   {
+    "id": "rm-2",
+    "at": "final",
+    "sec": "conceptie",
+    "t": "match",
+    "q": "Potrivește termenul cu descrierea.",
+    "pairs": [
+     [
+      "zigot",
+      "celula-ou"
+     ],
+     [
+      "nidație",
+      "fixarea în mucoasa uterină"
+     ],
+     [
+      "placentă",
+      "schimburi mamă–făt"
+     ],
+     [
+      "lichid amniotic",
+      "protejează de șocuri"
+     ]
+    ],
+    "e": "Etapele sarcinii."
+   },
+   {
+    "id": "rm-3",
+    "at": "final",
+    "sec": "conceptie",
+    "t": "tf",
+    "q": "Oxigenul și nutrimentele ajung la făt prin arterele ombilicale.",
+    "a": false,
+    "e": "Prin vena ombilicală; arterele duc CO₂ și reziduuri."
+   },
+   {
+    "id": "rm-4",
+    "at": "final",
+    "sec": "conceptie",
+    "t": "mcq",
+    "q": "Placenta este și:",
+    "o": [
+     "glandă endocrină temporară",
+     "parte a trompei",
+     "organ al fătului",
+     "mușchi"
+    ],
+    "a": 0,
+    "e": "Secretă hormoni sexuali feminini."
+   },
+   {
+    "id": "rm-5",
+    "at": "final",
+    "sec": "contraceptie",
+    "t": "tf",
+    "q": "Avortul este o metodă contraceptivă.",
+    "a": false,
+    "e": "Nu e; e o intervenție invazivă, cu riscuri."
+   },
+   {
+    "id": "rm-6",
+    "at": "final",
+    "sec": "contraceptie",
+    "t": "mcq",
+    "q": "Capacitatea de a spune „nu” când situația o cere se numește:",
+    "o": [
+     "asertivitate",
+     "ovulație",
+     "incubație",
+     "nidație"
+    ],
+    "a": 0,
+    "e": "Asertivitatea se câștigă prin exersare."
+   },
+   {
+    "id": "rm-7",
+    "at": "final",
+    "sec": "igiena",
+    "t": "match",
+    "q": "Potrivește infecția cu agentul patogen.",
+    "pairs": [
+     [
+      "gonoreea",
+      "Neisseria gonorrhoeae"
+     ],
+     [
+      "sifilisul",
+      "Treponema pallidum"
+     ],
+     [
+      "candidoza",
+      "Candida albicans"
+     ],
+     [
+      "SIDA",
+      "virusul HIV"
+     ]
+    ],
+    "e": "Agenți din tabelul lecției."
+   },
+   {
+    "id": "rm-8",
+    "at": "final",
+    "sec": "igiena",
+    "t": "tf",
+    "q": "Persoana infectată poate transmite o I.T.S. și în perioada de incubație.",
+    "a": true,
+    "e": "De aceea se spune „infecție”."
+   }
+  ],
+  "unit": "biologie-7-u6"
+ },
+ "reproducerea": {
+  "title": "Recapitulare: reproducerea și sistemul reproducător",
+  "subject": "Biologie",
+  "url": "biologie-7/reproducerea.html",
+  "q": [
+   {
+    "id": "rr-m1",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Din ovul, după fecundație, se formează:",
+    "o": [
+     "sămânța",
+     "fructul",
+     "floarea",
+     "polenul"
+    ],
+    "a": 0,
+    "e": "Ovarul devine fruct."
+   },
+   {
+    "id": "rr-m2",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Lumina e necesară pentru încolțirea semințelor.",
+    "a": false,
+    "e": "Încolțirea cere apă, aer și căldură."
+   },
+   {
+    "id": "rr-m3",
+    "at": "joc",
+    "sec": "joc",
+    "t": "mcq",
+    "q": "Nidația are loc în:",
+    "o": [
+     "mucoasa uterină",
+     "trompa uterină",
+     "ovar",
+     "vagin"
+    ],
+    "a": 0,
+    "e": "Embrionul se fixează în mucoasa îngroșată."
+   },
+   {
+    "id": "rr-m4",
+    "at": "joc",
+    "sec": "joc",
+    "t": "tf",
+    "q": "Albușul oului de pasăre e rezerva de hrană.",
+    "a": false,
+    "e": "Rezerva de hrană e gălbenușul; albușul e rezerva de apă."
+   },
+   {
+    "id": "rr-m5",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Care metodă protejează și de I.T.S.?",
+    "o": [
+     "prezervativul",
+     "steriletul",
+     "pilulele",
+     "diafragma"
+    ],
+    "a": 0,
+    "e": "Și abstinența."
+   },
+   {
+    "id": "rr-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Potrivește tema cu ideea.",
+    "pairs": [
+     [
+      "androceu",
+      "stamine"
+     ],
+     [
+      "gineceu",
+      "ovar, stil, stigmat"
+     ],
+     [
+      "corolă",
+      "petale"
+     ],
+     [
+      "caliciu",
+      "sepale"
+     ]
+    ],
+    "e": "Părțile florii."
+   },
+   {
+    "id": "rr-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Fecundația externă apare la:",
+    "o": [
+     "pești",
+     "păsări",
+     "mamifere",
+     "reptile"
+    ],
+    "a": 0,
+    "e": "Și la unii amfibieni."
+   },
+   {
+    "id": "rr-3",
+    "at": "final",
+    "sec": "joc",
+    "t": "mcq",
+    "q": "Ordinea corectă: zigot, fecundație, nidație, embrion?",
+    "o": [
+     "fecundație, zigot, embrion, nidație",
+     "zigot, embrion, fecundație, nidație",
+     "embrion, zigot, nidație, fecundație",
+     "nidație, zigot, fecundație, embrion"
+    ],
+    "a": 0,
+    "e": "Fecundația dă zigotul, el se divide în embrion, apoi are loc nidația."
+   },
+   {
+    "id": "rr-4",
+    "at": "final",
+    "sec": "joc",
+    "t": "tf",
+    "q": "Cordonul ombilical are două artere și o venă.",
+    "a": true,
+    "e": "Vena aduce oxigen și nutrimente."
+   },
+   {
+    "id": "rr-5",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Avortul este o metodă contraceptivă.",
+    "a": false,
+    "e": "Nu e; e invaziv și cu riscuri."
+   },
+   {
+    "id": "rr-6",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Mormolocul este larva:",
+    "o": [
+     "amfibienilor",
+     "reptilelor",
+     "păsărilor",
+     "peștilor"
+    ],
+    "a": 0,
+    "e": "Cu branhii externe."
+   },
+   {
+    "id": "rr-7",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Drojdia de bere se înmulțește prin:",
+    "o": [
+     "înmugurire",
+     "altoire",
+     "marcotaj",
+     "spori"
+    ],
+    "a": 0,
+    "e": "Celula face un mugur."
+   }
+  ],
+  "unit": "biologie-7-u6"
+ },
  "sistemul-nervos": {
   "title": "Recapitulare: sistemul nervos la om",
   "subject": "Biologie",
@@ -3983,6 +4939,195 @@ window.BANK = {
    }
   ],
   "unit": "biologie-7-u2"
+ },
+ "sistemul-reproducator-om": {
+  "title": "Sistemul reproducător la om",
+  "subject": "Biologie",
+  "url": "biologie-7/sistemul-reproducator-om.html",
+  "q": [
+   {
+    "id": "sr-m1",
+    "at": "masculin",
+    "sec": "masculin",
+    "t": "mcq",
+    "q": "Glanda anexă situată sub vezica urinară, în jurul începutului uretrei, e:",
+    "o": [
+     "prostata",
+     "scrotul",
+     "testiculul",
+     "uterul"
+    ],
+    "a": 0,
+    "e": "Prostata."
+   },
+   {
+    "id": "sr-m2",
+    "at": "masculin",
+    "sec": "masculin",
+    "t": "tf",
+    "q": "Uretra masculină elimină atât urina, cât și sperma.",
+    "a": true,
+    "e": "E un segment comun."
+   },
+   {
+    "id": "sr-m3",
+    "at": "ovarele",
+    "sec": "ovarele",
+    "t": "mcq",
+    "q": "Hormonul maternității este:",
+    "o": [
+     "testosteronul",
+     "progesteronul",
+     "insulina",
+     "tiroxina"
+    ],
+    "a": 1,
+    "e": "Progesteronul continuă îngroșarea mucoasei uterine."
+   },
+   {
+    "id": "sr-m4",
+    "at": "ovarele",
+    "sec": "ovarele",
+    "t": "tf",
+    "q": "Ovulația are loc, în medie, în ziua a 14-a a ciclului de 28 de zile.",
+    "a": true,
+    "e": "Așa spune manualul."
+   },
+   {
+    "id": "sr-m5",
+    "at": "caile",
+    "sec": "caile",
+    "t": "mcq",
+    "q": "Fecundația are loc, de obicei, în:",
+    "o": [
+     "vagin",
+     "trompa uterină",
+     "ovar",
+     "scrot"
+    ],
+    "a": 1,
+    "e": "Aici se întâlnește ovulul cu spermatozoidul."
+   },
+   {
+    "id": "sr-m6",
+    "at": "caile",
+    "sec": "caile",
+    "t": "mcq",
+    "q": "Placenta se formează în:",
+    "o": [
+     "mucoasa uterină",
+     "trompa uterină",
+     "ovar",
+     "vulvă"
+    ],
+    "a": 0,
+    "e": "În mucoasa uterină."
+   },
+   {
+    "id": "sr-1",
+    "at": "final",
+    "sec": "masculin",
+    "t": "match",
+    "q": "Potrivește organul cu rolul.",
+    "pairs": [
+     [
+      "testicule",
+      "produc spermatozoizi și hormoni"
+     ],
+     [
+      "scrot",
+      "acoperă testiculele"
+     ],
+     [
+      "uretra",
+      "segment comun cu sistemul excretor"
+     ],
+     [
+      "glande anexe",
+      "lichidul spermatic hrănește spermatozoizii"
+     ]
+    ],
+    "e": "Aplicația din manual."
+   },
+   {
+    "id": "sr-2",
+    "at": "final",
+    "sec": "masculin",
+    "t": "tf",
+    "q": "Testosteronul determină apariția bărbii și îngroșarea vocii.",
+    "a": true,
+    "e": "Caractere sexuale secundare masculine."
+   },
+   {
+    "id": "sr-3",
+    "at": "final",
+    "sec": "masculin",
+    "t": "num",
+    "q": "Un spermatozoid parcurge 3 mm/min. Câți mm parcurge în 10 minute?",
+    "a": 30,
+    "e": "3 × 10 = 30."
+   },
+   {
+    "id": "sr-4",
+    "at": "final",
+    "sec": "ovarele",
+    "t": "mcq",
+    "q": "Care afirmație despre ovul e adevărată?",
+    "o": [
+     "are flagel",
+     "e imobil",
+     "are 5 µm",
+     "se produce în testicul"
+    ],
+    "a": 1,
+    "e": "Ovulul e imobil și are circa 120 µm."
+   },
+   {
+    "id": "sr-5",
+    "at": "final",
+    "sec": "ovarele",
+    "t": "tf",
+    "q": "Producerea ovulelor e funcția endocrină a ovarului.",
+    "a": false,
+    "e": "E funcția exocrină; funcția endocrină e secreția hormonilor."
+   },
+   {
+    "id": "sr-6",
+    "at": "final",
+    "sec": "caile",
+    "t": "match",
+    "q": "Potrivește organul feminin cu descrierea.",
+    "pairs": [
+     [
+      "trompa uterină",
+      "captează ovulul"
+     ],
+     [
+      "uterul",
+      "găzduiește sarcina"
+     ],
+     [
+      "vaginul",
+      "ultima parte a căilor genitale"
+     ],
+     [
+      "glandele mamare",
+      "secretă lapte"
+     ]
+    ],
+    "e": "Descrieri din lecție."
+   },
+   {
+    "id": "sr-7",
+    "at": "final",
+    "sec": "caile",
+    "t": "tf",
+    "q": "Laptele matern poate fi, până la circa 6 luni, unica hrană și sursă de imunitate a copilului.",
+    "a": true,
+    "e": "Apoi se introduc treptat alte alimente."
+   }
+  ],
+  "unit": "biologie-7-u6"
  },
  "suprarenalele": {
   "title": "Glandele suprarenale",
@@ -33692,4 +34837,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
