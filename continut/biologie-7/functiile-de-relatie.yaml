@@ -1,0 +1,87 @@
+slug: functiile-de-relatie
+titlu: "Recapitulare: funcțiile de relație"
+eticheta: "Biologie · Unitatea 1 · Lecția 2 din 2 · Recapitulare"
+intrebare: "Poți recunoaște dintr-o privire ce fel de mișcare face o plantă?"
+intro: "Unitatea are o singură lecție, așa că recapitularea e scurtă: tabelul mișcărilor plantelor, un joc de sortare mai greu și **testele recapitulative cu notă**."
+durata: cam 10 minute
+descriere: "Recapitulare pentru Unitatea 1 de biologie, clasa a VII-a: sensibilitatea și mișcările plantelor (tropisme, nastii, tactisme), tabel, joc de sortare și teste recapitulative."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei plante: una orientată spre lumină, una cu floarea închisă, una cu floarea deschisă">
+  <rect x="20" y="300" width="360" height="70" rx="10" fill="rgba(255,255,255,.14)"/>
+  <path d="M90 300 C90 250 100 200 150 160" fill="none" stroke="#7bdc8f" stroke-width="10" stroke-linecap="round"/>
+  <path d="M200 300 L200 210" stroke="#7bdc8f" stroke-width="9" stroke-linecap="round"/>
+  <ellipse cx="200" cy="195" rx="10" ry="22" fill="#ffd166"/>
+  <path d="M310 300 L310 210" stroke="#7bdc8f" stroke-width="9" stroke-linecap="round"/>
+  <path d="M290 190 C300 235 320 235 330 190 C320 200 300 200 290 190Z" fill="#ffd166"/>
+  <text x="40" y="150" fill="#fff" font-size="17" font-family="Georgia,serif">tropism</text>
+  <text x="165" y="170" fill="#fff" font-size="17" font-family="Georgia,serif">nastie</text>
+  <text x="272" y="170" fill="#fff" font-size="17" font-family="Georgia,serif">nastie</text>
+  </svg>
+ghiceste:
+  intrebare: "Floarea de lalea se deschide când o muți dintr-o cameră rece într-una caldă. Care e tipul de mișcare?"
+  variante: "a) tropism pozitiv · b) termonastie · c) chemotactism"
+  raspuns: |
+    **b)** Stimulul e **temperatura** și mișcarea nu e orientată după el: **termonastie**.
+sectiuni:
+- id: tabel
+  titlu: "Tabelul mișcărilor"
+  toc: Tabel
+  md: |
+    | Tip | Ce se mișcă | Orientată? | Exemple |
+    |---|---|---|---|
+    | **Tropisme** | organe ale plantei | da (pozitiv sau negativ) | fototropism, geotropism, hidrotropism, chemotropism |
+    | **Nastii** | organe ale plantei | nu | fotonastii, termonastii, seismonastii |
+    | **Tactisme** | celule | spre sau dinspre stimul | chemotactismul celulei sexuale masculine |
+
+    **Reține:** tulpina are fototropism pozitiv și geotropism negativ; rădăcina are geotropism pozitiv și fototropism negativ. Pasive: fără energie (semințe, fructe, spori). Active: cu energie.
+
+    [[mini]]
+- id: sortare
+  titlu: "Recapitulare în joc"
+  toc: Joc
+  md: |
+    :::sortare Cine face mișcarea? Pune fiecare exemplu în cutia lui
+    nota: Întreabă-te: are direcție față de stimul? Se mișcă un organ sau o celulă?
+    cutii: Tropism | Nastie | Tactism | Mișcare pasivă
+    - tulpina crește spre lumină | 1 | Fototropism pozitiv.
+    - rădăcina crește în jos | 1 | Geotropism pozitiv.
+    - tulpina crește în sus | 1 | Geotropism negativ.
+    - rădăcina se îndepărtează de lumină | 1 | Fototropism negativ.
+    - floarea de lalea se închide la frig | 2 | Termonastie.
+    - floarea de păpădie se închide la întuneric | 2 | Fotonastie.
+    - mimoza își strânge foliolele la atingere | 2 | Seismonastie.
+    - celula masculină înoată spre cea feminină | 3 | Chemotactism.
+    - vântul împrăștie sporii | 4 | Mișcare pasivă: fără consum de energie al plantei.
+    - semințele sunt răspândite de apă | 4 | Mișcare pasivă.
+    :::
+
+    Exersează cu cele **10 teste recapitulative cu notă** din [Teste recapitulative pentru Unitatea 1](teste-u1.html): fiecare are 10 întrebări, ca la școală.
+pe_scurt:
+- "**Sensibilitatea** = detectarea, interpretarea și răspunsul la **stimuli**. Mișcări **pasive** (fără energie) și **active** (**tropisme**, **nastii**, **tactisme**)."
+- "**Tropismele** sunt orientate: tulpina are **fototropism pozitiv** și **geotropism negativ**; rădăcina, **geotropism pozitiv**."
+- "**Nastiile** sunt neorientate: **fotonastii**, **termonastii**, **seismonastii**."
+- "**Tactismele** sunt mișcări ale celulelor (**chemotactismul** celulei sexuale masculine)."
+greseli:
+- ["Orice mișcare a unei plante e un tropism.", "Tropismele sunt orientate; nastiile nu, iar tactismele sunt mișcări ale celulelor."]
+- ["Răspândirea semințelor e o mișcare activă.", "E pasivă: se face fără consum de energie."]
+glosar:
+- [tropism, "mișcare orientată a unui organ al plantei"]
+- [nastie, "mișcare neorientată a unui organ al plantei"]
+- [tactism, "mișcare a unei celule sub influența unui stimul"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea I și lecția „Sensibilitatea și mișcarea la plante”."
+linkuri_subsol:
+- [miscarile-plantelor.html, "Lecția anterioară: Sensibilitatea și mișcarea la plante"]
+- [teste-u1.html, "Teste recapitulative pentru Unitatea 1"]
+intrebari:
+- {id: "fr1-m1", at: tabel, sec: tabel, t: match, q: "Potrivește tipul de mișcare cu descrierea.", pairs: [["tropism", "mișcare orientată a unui organ"], ["nastie", "mișcare neorientată a unui organ"], ["tactism", "mișcare a unei celule"]], e: "Tropismele sunt orientate, nastiile nu, tactismele țin de celule."}
+- {id: "fr1-m2", at: tabel, sec: tabel, t: tf, q: "Rădăcina are geotropism pozitiv.", a: true, e: "Crește în jos, în direcția gravitației."}
+- {id: "fr1-m3", at: sortare, sec: sortare, t: mcq, q: "Închiderea florii de păpădie la întuneric este:", o: ["fotonastie", "fototropism", "chemotactism", "mișcare pasivă"], a: 0, e: "Stimulul e lumina, iar mișcarea e neorientată: fotonastie."}
+- {id: "fr1-m4", at: sortare, sec: sortare, t: mcq, q: "Care e mișcare pasivă?", o: ["răspândirea sporilor", "geotropismul rădăcinii", "mișcarea mimozei", "chemotactismul"], a: 0, e: "Pasivele se fac fără consum de energie."}
+- {id: "fr1-1", at: final, sec: tabel, t: mcq, q: "Nastiile sunt mișcări:", o: ["orientate", "neorientate", "ale celulelor", "pasive"], a: 1, e: "Neorientate, ale organelor plantei."}
+- {id: "fr1-2", at: final, sec: tabel, t: tf, q: "Tulpina are geotropism pozitiv.", a: false, e: "Tulpina are geotropism negativ (în sus)."}
+- {id: "fr1-3", at: final, sec: tabel, t: mcq, q: "Fototropismul tulpinii este:", o: ["pozitiv", "negativ", "neorientat", "un tactism"], a: 0, e: "Tulpina crește spre lumină."}
+- {id: "fr1-4", at: final, sec: tabel, t: mcq, q: "Tactismele sunt mișcări ale:", o: ["frunzelor", "rădăcinilor", "celulelor", "florilor"], a: 2, e: "Tactismele țin de celule."}
+- {id: "fr1-5", at: final, sec: sortare, t: mcq, q: "Mimosa pudica își strânge foliolele la atingere. Mișcarea e:", o: ["seismonastie", "termonastie", "geotropism", "chemotropism"], a: 0, e: "Stimulul e atingerea."}
+- {id: "fr1-6", at: final, sec: sortare, t: tf, q: "Deschiderea florii de lalea la căldură este o termonastie.", a: true, e: "Stimulul e temperatura."}
+- {id: "fr1-7", at: final, sec: sortare, t: mcq, q: "Hidrotropismul orientează rădăcina spre:", o: ["lumină", "apă", "celula feminină", "aer"], a: 1, e: "Hidro = apă."}

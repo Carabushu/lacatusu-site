@@ -1,0 +1,185 @@
+slug: miscarile-plantelor
+titlu: "Sensibilitatea și mișcarea la plante"
+eticheta: "Biologie · Unitatea 1 · Lecția 1 din 2"
+intrebare: "Plantele stau pe loc, dar de ce se întorc după lumină și își strâng frunzele?"
+intro: "O plantă nu are mușchi și nu aleargă, dar simte lumina, gravitația, atingerea și chiar apa din sol. Afli cum se mișcă: prin **tropisme**, **nastii** și **tactisme**, și cum le recunoști la test."
+durata: cam 20 de minute
+descriere: "Sensibilitatea și mișcarea la plante pentru clasa a VII-a: tropisme (fototropism, geotropism, hidrotropism, chemotropism), nastii (fotonastii, termonastii, seismonastii), tactisme, lucrări practice."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O plantulă care se curbează spre soare, cu rădăcina care coboară în sol">
+  <circle cx="330" cy="70" r="34" fill="#ffd166"/>
+  <g stroke="#ffd166" stroke-width="5" stroke-linecap="round"><line x1="330" y1="14" x2="330" y2="24"/><line x1="274" y1="70" x2="284" y2="70"/><line x1="290" y1="30" x2="297" y2="37"/><line x1="290" y1="110" x2="297" y2="103"/></g>
+  <rect x="20" y="240" width="360" height="140" rx="10" fill="rgba(255,255,255,.14)"/>
+  <line x1="20" y1="240" x2="380" y2="240" stroke="#fff" stroke-width="3"/>
+  <path d="M150 240 C150 190 160 140 230 100" fill="none" stroke="#7bdc8f" stroke-width="10" stroke-linecap="round"/>
+  <path d="M230 100 C210 80 245 60 262 88 C250 100 240 104 230 100Z" fill="#7bdc8f"/>
+  <path d="M150 240 C150 290 140 320 110 350 M150 280 C170 300 185 310 200 340" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <text x="198" y="190" fill="#fff" font-size="17" font-family="Georgia,serif">tulpină</text>
+  <text x="206" y="300" fill="#fff" font-size="17" font-family="Georgia,serif">rădăcină</text>
+  <text x="250" y="58" fill="#fff" font-size="17" font-family="Georgia,serif" text-anchor="end">lumină</text>
+  </svg>
+desen_note:
+  "tulpină": "Tulpina are fototropism pozitiv (crește spre lumină) și geotropism negativ (crește în sus, contra gravitației)."
+  "rădăcină": "Rădăcina are geotropism pozitiv (crește în jos), iar la lumină fototropism negativ; mai are hidrotropism și chemotropism pozitiv."
+  "lumină": "Lumina e stimulul care orientează tulpina; mișcarea orientată spre sau dinspre un stimul se numește tropism."
+ghiceste:
+  intrebare: "Atingi ușor frunzele unei mimoze și ele se strâng în câteva clipe. Ce fel de mișcare e asta?"
+  variante: "a) o mișcare orientată spre locul unde ai atins, ca la tropisme · b) o mișcare neorientată, produsă de atingere · c) o mișcare a unei celule care înoată"
+  raspuns: |
+    **b)** Frunzele se strâng la fel, indiferent din ce parte ai atins. Mișcarea nu e orientată după stimul: se numește **nastie**, iar când stimulul e atingerea, **seismonastie** (mecanonastie).
+sectiuni:
+- id: miscari
+  titlu: "Sensibilitate și tipuri de mișcări"
+  toc: Mișcări
+  md: |
+    **Sensibilitatea** e capacitatea organismelor de a **detecta**, a **interpreta** și a **răspunde** la **stimuli** din mediu: lumina, temperatura, gravitația, atingerea. Și plantele o au, chiar dacă nu se vede la fel de ușor ca la animale.
+
+    Mișcările plantelor sunt de două feluri:
+
+    :::cards
+    **Pasive** se fac fără consum de energie: răspândirea semințelor, a fructelor, a sporilor.
+    **Active** se fac cu consum de energie, de exemplu orientarea plantei spre lumină.
+    :::
+
+    Mișcările active sunt de trei feluri: **tropisme**, **nastii** și **tactisme**. Cu ele te întreabă manualul la test.
+
+    [[mini]]
+- id: tropisme
+  titlu: "Tropismele"
+  toc: Tropisme
+  md: |
+    **Tropismele** sunt mișcări **orientate** ale organelor plantei, ca reacție la un stimul extern (lumina, gravitația). Dacă planta se orientează **în direcția stimulului**, tropismul e **pozitiv**; dacă se orientează **în sens opus**, e **negativ**.
+
+    :::cards
+    **Fototropism** orientarea față de **lumină**. Tulpina: **pozitiv** (crește spre lumină). Rădăcina: **negativ**.
+    **Geotropism** orientarea față de **gravitație**. Tulpina: **negativ** (în sus). Rădăcina: **pozitiv** (în jos).
+    **Hidrotropism** rădăcinile se orientează spre zone din sol **bogate în apă**.
+    **Chemotropism** rădăcinile se orientează spre zone din sol **bogate în substanțe chimice**.
+    :::
+
+    Fototropismul e important pentru că orientează frunzele spre lumină. La tulpină, mișcarea se datorează unei substanțe formate în **vârful** ei (se numește auxină).
+
+    [[lab tropisme]]
+
+    :::rezolvat Exemplu rezolvat: ce tropism e?
+    **Cerința:** Pui o plantulă de fasole pe o masă, culcată. După câteva ore rădăcina s-a curbat în jos, iar tulpina în sus. Numește tropismele.
+    - Stimulul e **gravitația**, deci e vorba de **geotropism**.
+    - Rădăcina merge **în direcția** gravitației (în jos): **geotropism pozitiv**.
+    - Tulpina merge **în sens opus** (în sus): **geotropism negativ**.
+    :::
+
+    :::randul Rândul tău: rădăcina și apa
+    Rădăcinile unui copac se întind spre o zonă din sol unde există apă. Cum se numește tropismul?
+    raspuns: hidrotropism / hidrotropism pozitiv
+    indiciu: Prefixul vine de la „hidro” = apă.
+    rezolvare: **Hidrotropism** (pozitiv: rădăcina merge spre stimul).
+    :::
+- id: nastii
+  titlu: "Nastiile"
+  toc: Nastii
+  md: |
+    **Nastiile** sunt mișcări **neorientate** ale organelor plantei, provocate de **intensitatea** diferită a unor stimuli: temperatura, lumina, agenții mecanici. Direcția mișcării nu depinde de direcția stimulului (diferența față de tropisme).
+
+    :::cards
+    **Fotonastii** le produc variațiile **luminii**. Floarea de păpădie se deschide la lumină și se închide la întuneric; regina-nopții face invers.
+    **Termonastii** le produc variațiile **temperaturii**. Floarea de lalea se deschide la căldură și se închide la temperaturi scăzute.
+    **Seismonastii** (mecanonastii) le produc factorii **mecanici**: lovire, atingere, scuturare. Frunzele de *Mimosa pudica*, atinse, își apropie foliolele și revin la normal după **zece minute**.
+    :::
+
+    :::box Cum faci diferența între tropism și nastie
+    **Tropism** = mișcare **orientată** (spre sau dinspre stimul). **Nastie** = mișcare **neorientată**: floarea se deschide sau se închide, oricum ar veni lumina sau căldura.
+    :::
+
+    :::sortare Tropism, nastie sau tactism?
+    nota: Tropismul are direcție față de stimul; nastia nu are; tactismul e mișcarea unei celule.
+    cutii: Tropism | Nastie | Tactism
+    - tulpina crește spre lumină | 1 | Fototropism pozitiv.
+    - rădăcina crește în jos | 1 | Geotropism pozitiv.
+    - rădăcina crește spre zone cu apă | 1 | Hidrotropism.
+    - rădăcina crește spre zone cu substanțe chimice | 1 | Chemotropism.
+    - floarea de păpădie se deschide la lumină | 2 | Fotonastie.
+    - floarea de lalea se deschide la căldură | 2 | Termonastie.
+    - frunzele de mimoză se strâng la atingere | 2 | Seismonastie (mecanonastie).
+    - floarea de regina-nopții se deschide la întuneric | 2 | Fotonastie, invers față de păpădie.
+    - celula sexuală masculină înoată spre cea feminină | 3 | Chemotactism: celula e atrasă de substanțe chimice.
+    :::
+
+    [[mini]]
+
+    :::ro Floarea-soarelui, regina câmpurilor românești
+    România e cel mai mare producător de semințe de floarea-soarelui din Uniunea Europeană. Manualul pune floarea-soarelui ca exemplu de fototropism. **Pentru test** scrii așa. Știința adaugă o nuanță: la plantele tinere, ceasul intern al plantei o întoarce după soare în timpul zilei (spre vest) și noaptea înapoi spre est; la floarea matură, capitulul rămâne de obicei spre est.
+    :::
+- id: tactisme
+  titlu: "Tactismele"
+  toc: Tactisme
+  md: |
+    **Tactismele** sunt mișcări ale **celulelor** sub influența unui stimul. Exemplul din manual e **chemotactismul**: celulele sexuale **masculine** sunt mobile și se deplasează spre celula sexuală **feminină**, atrase de substanțe chimice pe care aceasta le emite.
+
+    Observă diferența: tropismele și nastiile sunt mișcări ale **organelor** plantei, tactismele sunt mișcări ale unor **celule**.
+
+    :::cards
+    **Tropisme** mișcări orientate ale organelor.
+    **Nastii** mișcări neorientate ale organelor.
+    **Tactisme** mișcări ale celulelor.
+    :::
+
+    [[mini]]
+- id: practic
+  titlu: "Lucrări practice"
+  toc: Experimente
+  md: |
+    **Geotropismul.** Semeni fasole sau porumb în nisip umed. Când rădăcinile au **2–3 cm**, scoți plantulele, le fixezi cu ace cu gămălie pe dopuri de plută în trei poziții (normală, inversată, orizontală) și pui dopurile în cutii Petri cu apă, sub un clopot de sticlă. După câteva ore, indiferent de poziția inițială, rădăcinile se curbează în jos (**geotropism pozitiv**), iar tulpinile în sus (**geotropism negativ**).
+
+    :::ordine Experimentul pentru geotropism
+    intrebare: Pune în ordine pașii experimentului.
+    - Semeni fasole sau porumb în ghiveci cu nisip umed | Plantulele cresc singure în nisip.
+    - Scoți plantulele când rădăcinile au 2–3 cm | Au crescut destul ca să se vadă curbura.
+    - Fixezi plantulele cu ace pe dopuri de plută în trei poziții: normală, inversată, orizontală | Așa vezi că răspunsul nu depinde de poziția de plecare.
+    - Pui dopurile în cutii Petri cu apă, sub un clopot de sticlă, și observi după câteva ore | Rădăcinile se curbează în jos, tulpinile în sus.
+    :::
+
+    **Nastiile.** Pui o plantă de lalea într-un vas cu apă rece (5–8 °C), apoi în apă caldă (25 °C). La temperatură scăzută floarea se închide, la temperatură ridicată se deschide: **termonastie**.
+pe_scurt:
+- "**Sensibilitatea** = capacitatea de a detecta, interpreta și răspunde la **stimuli**. Mișcările plantelor sunt **pasive** (fără energie: răspândirea semințelor) sau **active** (cu energie)."
+- "**Tropismele** sunt mișcări **orientate**: **pozitive** (spre stimul) sau **negative** (în sens opus). Tulpina: fototropism pozitiv, **geotropism negativ**. Rădăcina: **geotropism pozitiv**, fototropism negativ."
+- "**Hidrotropismul** și **chemotropismul**: rădăcinile merg spre zone bogate în apă, respectiv în substanțe chimice."
+- "**Nastiile** sunt mișcări **neorientate**: **fotonastii** (lumină), **termonastii** (temperatură), **seismonastii** (atingere, lovire)."
+- "**Tactismele** sunt mișcări ale **celulelor**; exemplu: **chemotactismul** celulelor sexuale masculine spre cea feminină."
+greseli:
+- ["Rădăcina are geotropism negativ.", "Rădăcina are geotropism pozitiv (în jos); tulpina are geotropism negativ."]
+- ["Nastiile sunt mișcări orientate.", "Nastiile sunt neorientate; orientate sunt tropismele."]
+- ["Deschiderea florii de lalea la căldură e o seismonastie.", "E o termonastie (stimulul e temperatura); seismonastia e produsă de atingere sau lovire."]
+- ["Tactismele sunt mișcări ale organelor plantei.", "Tactismele sunt mișcări ale celulelor, de exemplu ale celulei sexuale masculine."]
+glosar:
+- [sensibilitate, "capacitatea de a detecta, interpreta și răspunde la stimuli din mediu"]
+- [stimul, "o schimbare din mediu la care organismul răspunde (lumină, atingere, temperatură)"]
+- [tropism, "mișcare orientată a unui organ al plantei, spre sau dinspre un stimul"]
+- [tropism pozitiv, "orientare în direcția stimulului"]
+- [tropism negativ, "orientare în sens opus stimulului"]
+- [nastie, "mișcare neorientată a unui organ al plantei, produsă de variația unui stimul"]
+- [fotonastie, "nastie produsă de variațiile luminii"]
+- [termonastie, "nastie produsă de variațiile temperaturii"]
+- [seismonastie, "nastie produsă de atingere, lovire sau scuturare (mecanonastie)"]
+- [tactism, "mișcare a unei celule sub influența unui stimul"]
+- [chemotactism, "tactism față de substanțe chimice"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea I, lecția „Sensibilitatea și mișcarea la plante”, aplicațiile și lucrările practice."
+- "[Sunflower heliotropism](https://en.wikipedia.org/wiki/Heliotropism) și [Circadian regulation of sunflower heliotropism](https://ui.adsabs.harvard.edu/abs/2016Sci...353..587A) (Science, 2016): floarea-soarelui tânără urmărește soarele, cea matură se orientează spre est."
+- "[Romania remains the EU's largest sunflower producer](https://www.romania-insider.com/romania-sunflower-production-eu-2020) (Romania Insider): România, cel mai mare producător de floarea-soarelui din UE."
+- "[Taxis](https://en.wikipedia.org/wiki/Taxis) și [Mimosa pudica](https://en.wikipedia.org/wiki/Mimosa_pudica) (Wikipedia): tactismul ca mișcare a celulelor; mișcarea mimozei la atingere."
+linkuri_subsol:
+- [functiile-de-relatie.html, "Lecția următoare: Recapitulare"]
+intrebari:
+- {id: "mp-m1", at: miscari, sec: miscari, t: mcq, q: "Răspândirea semințelor, a fructelor și a sporilor este o mișcare:", o: ["activă", "pasivă", "orientată", "a unei celule"], a: 1, e: "Se face fără consum de energie al plantei: e mișcare pasivă."}
+- {id: "mp-m2", at: tropisme, sec: tropisme, t: tf, q: "Tulpina are fototropism pozitiv.", a: true, e: "Tulpina crește spre lumină, în direcția stimulului."}
+- {id: "mp-m3", at: tropisme, sec: tropisme, t: mcq, q: "Hidrotropismul este proprietatea rădăcinilor de a se orienta spre:", o: ["lumină", "zone bogate în apă", "zone bogate în substanțe chimice", "celula sexuală feminină"], a: 1, e: "Hidro = apă. Spre substanțe chimice se orientează prin chemotropism."}
+- {id: "mp-m4", at: nastii, sec: nastii, t: mcq, q: "Închiderea florii de lalea la temperaturi scăzute este:", o: ["fotonastie", "termonastie", "seismonastie", "geotropism"], a: 1, e: "Stimulul e temperatura, deci termonastie."}
+- {id: "mp-m5", at: tactisme, sec: tactisme, t: tf, q: "Tactismele sunt mișcări ale celulelor.", a: true, e: "Exemplu: chemotactismul celulei sexuale masculine spre cea feminină."}
+- {id: "mp-1", at: final, sec: tropisme, t: mcq, q: "Geotropism negativ întâlnim la:", o: ["tulpină", "celula sexuală masculină", "rădăcină", "celula sexuală feminină"], a: 0, e: "Tulpina crește în sus, în sens opus gravitației."}
+- {id: "mp-2", at: final, sec: nastii, t: mcq, q: "Frunzele de Mimosa pudica își apropie foliolele atinse. Mișcarea este:", o: ["fotonastie", "termonastie", "seismonastie", "chemotactism"], a: 2, e: "Stimulul e atingerea: seismonastie (mecanonastie)."}
+- {id: "mp-3", at: final, sec: nastii, t: tf, q: "Nastiile sunt mișcări orientate ale organelor plantei.", a: false, e: "Nastiile sunt neorientate; tropismele sunt orientate."}
+- {id: "mp-4", at: final, sec: tropisme, t: match, q: "Potrivește organul cu tropismul.", pairs: [["tulpina", "geotropism negativ"], ["rădăcina", "geotropism pozitiv"], ["rădăcina, spre apă", "hidrotropism"], ["rădăcina, spre substanțe chimice", "chemotropism"]], e: "Tulpina merge în sus, rădăcina în jos; apa și substanțele din sol atrag rădăcina."}
+- {id: "mp-5", at: final, sec: nastii, t: match, q: "Potrivește exemplul cu nastia.", pairs: [["floarea de păpădie se deschide la lumină", "fotonastie"], ["floarea de lalea se deschide la căldură", "termonastie"], ["mimoza se strânge la atingere", "seismonastie"]], e: "Stimulul spune numele: lumină, temperatură, atingere."}
+- {id: "mp-6", at: final, sec: tactisme, t: mcq, q: "Chemotactismul se vede la:", o: ["frunza de mimoză", "celulele sexuale masculine, atrase de celula feminină", "floarea de lalea", "rădăcina plantulei"], a: 1, e: "Celula sexuală masculină, mobilă, e atrasă de substanțele chimice emise de celula feminină."}
+- {id: "mp-7", at: final, sec: practic, t: tf, q: "În experimentul cu fasole, rădăcinile se curbează în jos oricare ar fi poziția inițială.", a: true, e: "Geotropism pozitiv; tulpinile se curbează în sus."}
+- {id: "mp-8", at: final, sec: miscari, t: mcq, q: "Mișcările active ale plantelor sunt:", o: ["tropisme, nastii și tactisme", "doar tropisme", "răspândirea semințelor", "doar nastii"], a: 0, e: "Cele trei tipuri de mișcări active: tropisme, nastii, tactisme."}
