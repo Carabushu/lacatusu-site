@@ -1,0 +1,111 @@
+slug: better-future
+titlu: "Values: Believe in a better future"
+eticheta: "Limba engleză · Unitatea 9 · Lecția 2 din 15"
+intrebare: "Viitorul e doar bun sau doar rău? Sau depinde de noi?"
+intro: "**Values**: *Believe in a better future*. Împarți știri imaginare în trei grupe: viitor pozitiv, negativ sau nici-nici. Exersezi cum îți dai părerea și cum îți explici motivele (*I think… because…*). Vorbești despre un viitor pozitiv: tehnologie, medicină, pace, sport, vreme. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Believe in a better future în engleză, clasa a VII-a: viitor pozitiv sau negativ, cum îți dai părerea (I think… because), vocabular despre tehnologie, medicină, pace, sport."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o stea"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 50l45 95 105 12-78 70 22 103-94-54-94 54 22-103-78-70 105-12z" fill="#f0a05a" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Ce crezi: roboții din fabrici sunt o veste bună sau rea?"
+  variante: "a) bună · b) rea · c) depinde de cum îi folosim"
+  raspuns: |
+    **c)** La valori nu există un singur răspuns corect: contează să-ți explici părerea cu motive.
+sectiuni:
+- id: stiri
+  titlu: "Viitor pozitiv sau negativ?"
+  toc: Știrile
+  md: |
+    Citește cinci titluri imaginare (inventate de noi) și decide ce fel de viitor arată:
+
+    :::sortare Ce fel de viitor arată?
+    nota: La valori ai voie să nu fii de acord, dar spune de ce.
+    cutii: pozitiv | negativ
+    - A new medicine cures a serious illness. | 1 | Oameni sănătoși: viitor pozitiv.
+    - Rivers and seas are cleaner every year. | 1 | Natură mai curată: pozitiv.
+    - Countries sign a peace agreement. | 1 | Pace: pozitiv.
+    - Big cities have more and more smog. | 2 | Aer poluat: negativ.
+    - There is no more water in many regions. | 2 | Lipsa apei: negativ.
+    - Many people can't find any work. | 2 | Șomaj: negativ.
+    :::
+
+    [[mini]]
+- id: parere
+  titlu: "Cum îți dai părerea"
+  toc: Părerea
+  md: |
+    :::cards
+    ***I think … shows a positive future because …*** = Cred că … arată un viitor pozitiv pentru că …
+    ***I don't think that … is a good thing.*** = Nu cred că … e un lucru bun.
+    ***In my opinion, …*** = După părerea mea, …
+    ***I agree / I don't agree because …*** = Sunt / nu sunt de acord pentru că …
+    :::
+
+    :::rezolvat Exemplu rezolvat: spune-ți părerea
+    *Robots do all the dangerous jobs in the future.* Cum răspunzi?
+    - Alegi: pozitiv sau negativ.
+    - Spui **de ce**: oamenii nu mai riscă.
+    - Răspuns: ***I think it shows a positive future because people are safer.***
+    :::
+
+    :::randul Rândul tău: completează
+    *I think a world without hunger is a ___ future.* (pozitiv / negativ)
+    raspuns: positive
+    indiciu: Fără foame e ceva bun.
+    rezolvare: ***positive***
+    :::
+
+    [[lab viitor]]
+
+    [[mini]]
+- id: viitor
+  titlu: "Imaginează un viitor pozitiv"
+  toc: Viitor pozitiv
+  md: |
+    Gândește-te la cinci domenii: ***technology, medicine, world peace, sport, weather***. Pentru fiecare, scrie o idee: *No one is sick.* · *All cars are electric.* · *Nobody fights wars.* · *Everybody can play sports.* · *The weather is warm and sunny.*
+
+    :::test
+    Nu există un răspuns „corect” la întrebările de valori; la test contează propoziții clare și motive (*because*).
+    ---
+    Experții nu pot prezice viitorul cu siguranță. Oamenii care își propun scopuri bune (curățenie, ajutor, învățare) pot schimba felul în care arată el.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Positive future** = viitor bun; **negative future** = viitor rău."
+- "Părerea: **I think… because…**, **In my opinion…**"
+- "La valori nu e un singur răspuns, dar ai nevoie de **motive**."
+- "Domenii: **technology, medicine, world peace, sport, weather**."
+- "**Believe in a better future** = Crede într-un viitor mai bun."
+greseli:
+- ["I am agree.", "I **agree**."]
+- ["I think so because of that is good.", "I think so **because it is good**."]
+glosar:
+- ["a positive future", "un viitor pozitiv"]
+- ["a negative future", "un viitor negativ"]
+- ["in my opinion", "după părerea mea"]
+- ["because", "pentru că"]
+- ["peace", "pace"]
+- ["medicine", "medicină"]
+- ["technology", "tehnologie"]
+- ["weather", "vreme"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 9. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [future-news.html, "Lecția anterioară: Reading: News from the future"]
+- [future-forms.html, "Lecția următoare: Grammar: Future forms (1)"]
+intrebari:
+- {id: "e9b-m1", at: stiri, sec: stiri, t: mcq, q: "„Negative” înseamnă…", o: ["negativ, rău", "pozitiv", "neutru", "viitor"], a: 0, e: "Negative."}
+- {id: "e9b-m2", at: stiri, sec: stiri, t: mcq, q: "Care titlu arată un viitor pozitiv?", o: ["A new medicine cures an illness.", "Smog covers the city.", "There is no water.", "Many people have no work."], a: 0, e: "Medicina."}
+- {id: "e9b-m3", at: parere, sec: parere, t: mcq, q: "Cum spui „după părerea mea”?", o: ["In my opinion", "Of course not", "By the way", "On the other hand"], a: 0, e: "In my opinion."}
+- {id: "e9b-m4", at: parere, sec: parere, t: mcq, q: "„I think … because …” folosește pe „because” pentru…", o: ["motiv", "timp", "loc", "întrebare"], a: 0, e: "Because = motiv."}
+- {id: "e9b-m5", at: parere, sec: parere, t: tf, q: "La valori trebuie să dai un singur răspuns corect.", a: false, e: "Contează motivele."}
+- {id: "e9b-m6", at: viitor, sec: viitor, t: mcq, q: "„World peace” înseamnă…", o: ["pace în lume", "sport", "vreme", "boală"], a: 0, e: "Peace = pace."}
+- {id: "e9b-1", at: final, sec: stiri, t: match, q: "Potrivește.", pairs: [["positive", "pozitiv"], ["negative", "negativ"], ["medicine", "medicină"], ["weather", "vreme"]], e: "Cuvinte."}
+- {id: "e9b-2", at: final, sec: viitor, t: mcq, q: "„No one is sick” înseamnă…", o: ["Nimeni nu e bolnav.", "Toți sunt bolnavi.", "Unul e bolnav.", "Medicii lipsesc."], a: 0, e: "No one = nimeni."}
+- {id: "e9b-3", at: final, sec: parere, t: mcq, q: "Care propoziție e corectă?", o: ["I agree.", "I am agree.", "I agrees.", "I agreeing."], a: 0, e: "I agree."}
+- {id: "e9b-4", at: final, sec: viitor, t: tf, q: "Un viitor cu aer mai curat e o idee pozitivă.", a: true, e: "Da."}
+- {id: "e9b-5", at: final, sec: parere, t: mcq, q: "„I don't think that robots replacing people is a good thing” exprimă…", o: ["o părere negativă", "o întrebare", "un ordin", "un plan"], a: 0, e: "Părere."}
+- {id: "e9b-6", at: final, sec: stiri, t: mcq, q: "Pentru fiecare titlu îți explici părerea cu…", o: ["because", "but", "or", "if"], a: 0, e: "Because."}
+- {id: "e9b-7", at: final, sec: viitor, t: mcq, q: "Care e un domeniu din lecție?", o: ["technology", "history", "grammar", "geography"], a: 0, e: "Technology."}

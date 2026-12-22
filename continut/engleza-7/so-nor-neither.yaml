@@ -1,0 +1,112 @@
+slug: so-nor-neither
+titlu: "Grammar: So, nor, neither for agreeing"
+eticheta: "Limba engleză · Unitatea 9 · Lecția 8 din 15"
+intrebare: "Cum spui în engleză „și eu” și „nici eu”?"
+intro: "**Grammar**: *So / Nor / Neither* pentru a fi de acord. *So* confirmă o propoziție pozitivă (*I like pizza. — So do I.*). *Nor* și *neither* confirmă una negativă (*I don't like fish. — Nor do I.*). După ele repeți auxiliarul din propoziție. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "So, nor, neither pentru acord în engleză, clasa a VII-a: So do I, Nor can I, Neither did I, regula cu auxiliarul repetat, exerciții și greșeli frecvente."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o bifă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="130" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M130 205l50 50 100-110" stroke="#b4530a" stroke-width="22" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "„I can't swim.” Cum îi răspunzi cuiva care nu poate nici el?"
+  variante: "a) So can I. · b) Nor can I. · c) Neither I can."
+  raspuns: |
+    **b)** La o propoziție negativă răspunzi cu *Nor / Neither* + auxiliar + subiect: *Nor can I.*
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    :::cards
+    ***I love school. — So do I.*** Pozitiv → *so* + auxiliar + subiect.
+    ***I'm going to bed early. — So am I.*** *Be* → *so am I*.
+    ***I can help. — So can I.*** *Can* → *so can I*.
+    ***I didn't see the film. — Neither did I.*** Negativ → *neither / nor* + auxiliar + subiect.
+    ***She won't be late. — Nor will I.***
+    :::
+
+    După *so / nor / neither* se repetă verbul auxiliar din propoziție. La present sau past simple: *do / does / did*. **Nu** folosim *not* după *neither / nor*.
+
+    [[lab acord]]
+
+    [[mini]]
+- id: sortare
+  titlu: "Joc: so sau nor?"
+  toc: Joc
+  md: |
+    :::sortare So sau Nor / Neither?
+    nota: Citește ce spune prietenul tău și alege răspunsul.
+    cutii: So … I | Nor / Neither … I
+    - I love music. | 1 | Pozitiv → *So do I.*
+    - I didn't watch TV last night. | 2 | Negativ → *Neither did I.*
+    - I can't come to the party. | 2 | Negativ → *Nor can I.*
+    - I should do my homework. | 1 | Pozitiv → *So should I.*
+    - I'm going to bed early. | 1 | Pozitiv → *So am I.*
+    - I don't eat meat. | 2 | Negativ → *Nor do I.*
+    - I won't be late. | 2 | Negativ → *Nor will I.*
+    - I was very upset. | 1 | Pozitiv → *So was I.*
+    :::
+
+    :::rezolvat Exemplu rezolvat: răspunde
+    *I like pizza.* → răspunde ca să fii de acord.
+    - Propoziție pozitivă → **So**.
+    - Verbul *like* (present simple) → **do**.
+    - Răspuns: ***So do I.***
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    :::randul Rândul tău: completează
+    *I can't swim.* — ___ can I. (nici eu)
+    raspuns: Nor / Neither
+    indiciu: Propoziție negativă.
+    rezolvare: ***Nor*** can I. (sau *Neither*)
+    :::
+
+    :::test
+    La test: *I didn't watch any TV last night.* → ***Neither did I.***; *I'm going to bed early tonight.* → ***So am I.***; *I should do my homework.* → ***So should I.***
+    ---
+    În engleza de zi cu zi spui și *Me too* (și eu) sau *Me neither* (nici eu), mai scurt dar mai puțin formal; la test folosești structurile cu so / nor / neither.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**So + auxiliar + I** = și eu (după pozitiv)."
+- "**Nor / Neither + auxiliar + I** = nici eu (după negativ)."
+- "Repetă **auxiliarul**: *do, does, did, am, can, will, should*."
+- "**Nu** pui *not* după neither / nor."
+- "Colocvial: **Me too** / **Me neither**."
+greseli:
+- ["Neither I did.", "**Neither did I.**"]
+- ["So I do.", "**So do I.**"]
+glosar:
+- ["So do I", "Și eu."]
+- ["So am I", "Și eu (sunt)."]
+- ["So can I", "Și eu pot."]
+- ["Neither did I", "Nici eu n-am."]
+- ["Nor do I", "Nici eu."]
+- ["Nor will I", "Nici eu nu voi."]
+- ["Me too", "Și eu."]
+- ["Me neither", "Nici eu."]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 9. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [question-tags.html, "Lecția anterioară: Grammar: Question tags (review)"]
+- [arranging-a-party.html, "Lecția următoare: Vocabulary: Arranging a party"]
+intrebari:
+- {id: "e9h-m1", at: regula, sec: regula, t: mcq, q: "„I love school.” — ___", o: ["So do I.", "Neither do I.", "So I love.", "Nor I do."], a: 0, e: "Pozitiv: So do I."}
+- {id: "e9h-m2", at: regula, sec: regula, t: mcq, q: "„I didn't watch TV.” — ___", o: ["Neither did I.", "So did I.", "Neither I did.", "Nor I didn't."], a: 0, e: "Neither did I."}
+- {id: "e9h-m3", at: regula, sec: regula, t: mcq, q: "„I can help.” — ___", o: ["So can I.", "So do I.", "Nor can I.", "So I can."], a: 0, e: "So can I."}
+- {id: "e9h-m4", at: regula, sec: regula, t: mcq, q: "„I won't be late.” — ___", o: ["Nor will I.", "So will I.", "Nor won't I.", "Neither I will."], a: 0, e: "Nor will I."}
+- {id: "e9h-m5", at: sortare, sec: sortare, t: mcq, q: "„I don't eat meat.” — ___", o: ["Nor do I.", "So do I.", "So don't I.", "Neither don't I."], a: 0, e: "Nor do I."}
+- {id: "e9h-m6", at: sortare, sec: sortare, t: mcq, q: "„I'm going to bed early.” — ___", o: ["So am I.", "So do I.", "Nor am I.", "Neither I am."], a: 0, e: "So am I."}
+- {id: "e9h-1", at: final, sec: regula, t: match, q: "Potrivește.", pairs: [["I should go.", "So should I."], ["I can't swim.", "Nor can I."], ["I was upset.", "So was I."], ["I didn't call.", "Neither did I."]], e: "Acord."}
+- {id: "e9h-2", at: final, sec: regula, t: tf, q: "După neither folosim și not.", a: false, e: "Neither include negația."}
+- {id: "e9h-3", at: final, sec: test, t: mcq, q: "„I like pizza” — „___ do I.”", o: ["So", "Nor", "Neither", "Not"], a: 0, e: "So."}
+- {id: "e9h-4", at: final, sec: test, t: mcq, q: "„I never lie.” (negativ) — „___ do I.”", o: ["Neither", "So", "Also", "Too"], a: 0, e: "Never = negativ."}
+- {id: "e9h-5", at: final, sec: regula, t: tf, q: "Auxiliarul după so/neither se repetă din propoziție.", a: true, e: "Da."}
+- {id: "e9h-6", at: final, sec: test, t: mcq, q: "Colocvial pentru „nici eu”:", o: ["Me neither", "Me so", "So me", "Nor me do"], a: 0, e: "Me neither."}
+- {id: "e9h-7", at: final, sec: sortare, t: mcq, q: "„I was very upset.” — ___", o: ["So was I.", "So did I.", "Neither was I.", "Nor I was."], a: 0, e: "Was → so was I."}

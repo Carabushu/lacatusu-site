@@ -1,0 +1,113 @@
+slug: future-forms
+titlu: "Grammar: Future forms (1)"
+eticheta: "Limba engleză · Unitatea 9 · Lecția 3 din 15"
+intrebare: "Prezent simplu, going to, will: care dintre ele vorbește despre mâine?"
+intro: "**Grammar**: patru feluri de a vorbi despre viitor. *Prezent simplu* pentru evenimente fixe (orare), *be going to* pentru planuri și intenții, *will / won't* pentru predicții, *prezent continuu* pentru aranjamente. Reguli, exerciții de alegere și un dialog. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Future forms (1) în engleză, clasa a VII-a: prezent simplu pentru orare, be going to pentru planuri, will pentru predicții, prezent continuu pentru aranjamente, cu exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un ceas"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="120" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M200 200V120M200 200l55 30" stroke="#b4530a" stroke-width="14" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "„The match starts at 3 pm.” Ce timp e?"
+  variante: "a) viitor cu will · b) prezent simplu pentru un orar · c) trecut"
+  raspuns: |
+    **b)** Pentru orare și programe fixe folosim **prezentul simplu**, chiar dacă vorbim despre viitor.
+sectiuni:
+- id: reguli
+  titlu: "Cele patru forme"
+  toc: Regulile
+  md: |
+    :::cards
+    ***The film opens on Friday.*** = **prezent simplu** pentru un eveniment fix (orar, program). **F**
+    ***I'm going to start training tomorrow.*** = **be going to** pentru planuri și intenții. **I**
+    ***One day we'll live under the sea.*** = **will / won't** pentru predicții. **P**
+    ***She's meeting her mother for lunch on Friday.*** = **prezent continuu** pentru aranjamente (ora și locul sunt stabilite). **A**
+    :::
+
+    Reține literele: **P**redicție, **I**ntenție, **A**ranjament, **F**ix.
+
+    [[lab forme]]
+
+    [[mini]]
+- id: sortare
+  titlu: "Joc: ce fel de viitor?"
+  toc: Joc
+  md: |
+    :::sortare P, I, A sau F?
+    nota: Citește propoziția și alege felul ei de viitor.
+    cutii: predicție (P) | intenție (I) | aranjament (A) | eveniment fix (F)
+    - It won't rain tomorrow. | 1 | Predicție cu *won't*.
+    - We're going to paint the room. | 2 | *Be going to* = plan.
+    - I'm seeing the dentist at 5 pm. | 3 | Aranjament: oră stabilită.
+    - The bus leaves at 8.15. | 4 | Orar: prezent simplu.
+    - Robots will do the dull jobs. | 1 | *Will* = predicție.
+    - I'm going to learn the guitar one day. | 2 | Intenție.
+    - They're having a barbecue on Sunday. | 3 | Aranjament.
+    - The museum opens at 10 o'clock. | 4 | Program fix.
+    :::
+
+    :::rezolvat Exemplu rezolvat: alege forma
+    *A: What time ___ the film ___ (start)? B: It starts at 7.*
+    - Un film are program fix → **prezent simplu**.
+    - Întrebare: *What time does the film start?*
+    - Răspuns: ***does … start***
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    La test alegi între două forme dintr-un dialog (ex. *Are you doing / Do you do anything on Friday evening?*). Întreabă-te: e aranjament (ora e stabilită)? plan? predicție? orar?
+
+    :::randul Rândul tău: completează
+    *Look at those clouds! It ___ rain.* (predicție: will sau won't)
+    raspuns: will
+    indiciu: Vezi semne că plouă.
+    rezolvare: ***will***
+    :::
+
+    :::test
+    Alegi: *Yes, I 1'm working / 'll work at the restaurant.* → ***'m working*** (aranjament: am stabilit).
+    ---
+    Diferența dintre *be going to* și prezentul continuu e mică: ambele pot vorbi despre viitor apropiat; la test contează dacă ai o **dovadă / ai stabilit deja** (continuu) sau doar un **plan** (*going to*).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Prezent simplu**: evenimente fixe, orare (*The film opens on Friday*)."
+- "**be going to**: planuri și intenții."
+- "**will / won't**: predicții."
+- "**Prezent continuu**: aranjamente (*I'm meeting her on Friday*)."
+- "Literele: **P, I, A, F**."
+greseli:
+- ["The train is leaving at 8.", "The train **leaves** at 8 (orar)."]
+- ["I will to go.", "I **will go**."]
+glosar:
+- ["The film opens on Friday", "Filmul începe vineri."]
+- ["I'm going to start training", "Am de gând să încep antrenamentul."]
+- ["We'll all live under the sea", "Vom trăi toți sub mare."]
+- ["She's meeting him on Friday", "Se întâlnește cu el vineri."]
+- ["It won't rain", "Nu va ploua."]
+- ["The match starts at 3 pm", "Meciul începe la 15."]
+- ["I'm going to write a novel", "Am de gând să scriu un roman."]
+- ["They're having a party", "Dau o petrecere."]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 9. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [better-future.html, "Lecția anterioară: Values: Believe in a better future"]
+- [future-time-words.html, "Lecția următoare: Grammar: Future time expressions"]
+intrebari:
+- {id: "e9c-m1", at: reguli, sec: reguli, t: mcq, q: "Pentru un orar folosim…", o: ["prezent simplu", "will", "be going to", "prezent continuu"], a: 0, e: "Orar: prezent simplu."}
+- {id: "e9c-m2", at: reguli, sec: reguli, t: mcq, q: "Pentru un plan folosim…", o: ["be going to", "prezent simplu", "trecut", "will de orar"], a: 0, e: "Be going to."}
+- {id: "e9c-m3", at: reguli, sec: reguli, t: mcq, q: "Pentru o predicție folosim…", o: ["will / won't", "prezent continuu", "prezent simplu", "be going to"], a: 0, e: "Predicție: will."}
+- {id: "e9c-m4", at: reguli, sec: reguli, t: mcq, q: "„I'm meeting her on Friday at 5” este…", o: ["aranjament", "predicție", "orar", "ordin"], a: 0, e: "Aranjament."}
+- {id: "e9c-m5", at: sortare, sec: sortare, t: mcq, q: "„The bus leaves at 8.15.” are litera…", o: ["F", "P", "I", "A"], a: 0, e: "F = fixed."}
+- {id: "e9c-m6", at: sortare, sec: sortare, t: mcq, q: "„One day we'll live under the sea.” este…", o: ["predicție", "intenție", "aranjament", "orar"], a: 0, e: "Will = predicție."}
+- {id: "e9c-1", at: final, sec: reguli, t: match, q: "Potrivește.", pairs: [["will", "predicție"], ["be going to", "plan"], ["prezent continuu", "aranjament"], ["prezent simplu", "orar"]], e: "Reguli."}
+- {id: "e9c-2", at: final, sec: reguli, t: tf, q: "Prezentul simplu poate vorbi despre viitor.", a: true, e: "Pentru orare."}
+- {id: "e9c-3", at: final, sec: test, t: mcq, q: "„___ you doing anything on Friday?”", o: ["Are", "Do", "Will", "Is"], a: 0, e: "Aranjament: Are you doing."}
+- {id: "e9c-4", at: final, sec: test, t: mcq, q: "„The restaurant ___ at 9 pm.” (orar)", o: ["closes", "is closing at all", "will closing", "close"], a: 0, e: "Closes."}
+- {id: "e9c-5", at: final, sec: sortare, t: mcq, q: "„They're having a party on Tuesday.” este…", o: ["aranjament", "predicție", "orar", "trecut"], a: 0, e: "Aranjament."}
+- {id: "e9c-6", at: final, sec: test, t: tf, q: "„I will to go” este corect.", a: false, e: "După will: verb la infinitiv fără to."}
+- {id: "e9c-7", at: final, sec: test, t: mcq, q: "„Look! It ___ rain.” (nori negri)", o: ["is going to", "goes", "went", "is"], a: 0, e: "Dovadă: is going to."}

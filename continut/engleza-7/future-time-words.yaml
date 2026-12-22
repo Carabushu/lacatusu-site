@@ -1,0 +1,113 @@
+slug: future-time-words
+titlu: "Grammar: Future time expressions"
+eticheta: "Limba engleză · Unitatea 9 · Lecția 4 din 15"
+intrebare: "Ce înseamnă „the week after next” și „before too long”?"
+intro: "**Grammar**: expresii de timp pentru viitor: *tomorrow, the day after tomorrow, later today, next weekend, the week after next, in two weeks' time, four years from now, in the near future, before too long*. Le completezi, le ordonezi după cât de departe sunt și le folosești pentru predicții, intenții și aranjamente. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Future time expressions în engleză, clasa a VII-a: the week after next, in two weeks' time, before too long, in the near future, four years from now, cu exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un ceas"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="120" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M200 200V120M200 200l55 30" stroke="#b4530a" stroke-width="14" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "„In two weeks' time” înseamnă…"
+  variante: "a) acum două săptămâni · b) peste două săptămâni · c) în fiecare săptămână"
+  raspuns: |
+    **b)** *In two weeks' time* = peste două săptămâni (de azi).
+sectiuni:
+- id: expresii
+  titlu: "Expresiile de timp"
+  toc: Expresii
+  md: |
+    :::cards
+    ***later today*** = mai târziu azi
+    ***tomorrow morning*** = mâine dimineață
+    ***the day after tomorrow*** = poimâine
+    ***next weekend*** = weekendul viitor
+    ***in two weeks' time*** = peste două săptămâni
+    ***the week after next*** = peste două săptămâni (săptămâna de după cea viitoare)
+    ***before too long*** = în curând
+    ***in the near future*** = în viitorul apropiat
+    ***four years from now*** = peste patru ani
+    ***in the long run*** = pe termen lung
+    :::
+
+    [[lab timp]]
+
+    [[mini]]
+- id: ordine
+  titlu: "Joc: de la aproape la departe"
+  toc: Ordinea
+  md: |
+    :::ordine Cât de departe e viitorul?
+    limba: en
+    intrebare: Pune expresiile în ordine, de la cea mai apropiată la cea mai îndepărtată.
+    - later today | Încă azi.
+    - tomorrow morning | Mâine.
+    - the day after tomorrow | Poimâine.
+    - in two weeks' time | Peste două săptămâni.
+    - four years from now | Peste patru ani.
+    :::
+
+    :::rezolvat Exemplu rezolvat: completează
+    *The exam is ___ two weeks' time.*
+    - Structura *in + durată + 's time* = peste.
+    - Răspuns: ***in*** two weeks' time.
+    :::
+
+    [[mini]]
+- id: folosire
+  titlu: "Le folosești în propoziții"
+  toc: Folosire
+  md: |
+    Exemple pentru fiecare fel de viitor: *I think robots will clean our houses **in the near future**.* (predicție) · *I'm going to read a book **this weekend**.* (intenție) · *I'm meeting my cousin **the week after next**.* (aranjament).
+
+    :::randul Rândul tău: completează
+    *Today is Monday. Wednesday is the day ___ tomorrow.* (după)
+    raspuns: after
+    indiciu: Poimâine = *the day … tomorrow*.
+    rezolvare: ***after***
+    :::
+
+    :::test
+    La test completezi o expresie din listă: *from, later, after, time, near, next, long* (ex. *the week after next*, *four years from now*, *before too long*).
+    ---
+    *In the long run* înseamnă pe termen lung, nu o dată anume; *before too long* înseamnă „curând”, fără dată exactă.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Later today / tomorrow / the day after tomorrow** = azi, mâine, poimâine."
+- "**In two weeks' time** = peste două săptămâni; **the week after next** = peste două săptămâni."
+- "**Four years from now** = peste patru ani."
+- "**In the near future / before too long** = în curând."
+- "**next weekend** = weekendul viitor."
+greseli:
+- ["in two weeks time (fără apostrof)", "in two **weeks'** time"]
+- ["the next of next week", "**the week after next**"]
+glosar:
+- ["later today", "mai târziu azi"]
+- ["the day after tomorrow", "poimâine"]
+- ["next weekend", "weekendul viitor"]
+- ["in two weeks' time", "peste două săptămâni"]
+- ["the week after next", "peste două săptămâni"]
+- ["four years from now", "peste patru ani"]
+- ["before too long", "în curând"]
+- ["in the near future", "în viitorul apropiat"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 9. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [future-forms.html, "Lecția anterioară: Grammar: Future forms (1)"]
+- [personal-goals.html, "Lecția următoare: Self-esteem: Personal goals"]
+intrebari:
+- {id: "e9d-m1", at: expresii, sec: expresii, t: mcq, q: "„The day after tomorrow” înseamnă…", o: ["poimâine", "ieri", "mâine", "azi"], a: 0, e: "Poimâine."}
+- {id: "e9d-m2", at: expresii, sec: expresii, t: mcq, q: "„Later today” înseamnă…", o: ["mai târziu azi", "ieri", "în două zile", "mereu"], a: 0, e: "Later today."}
+- {id: "e9d-m3", at: expresii, sec: expresii, t: mcq, q: "„Before too long” înseamnă…", o: ["în curând", "niciodată", "de ieri", "totdeauna"], a: 0, e: "Curând."}
+- {id: "e9d-m4", at: expresii, sec: expresii, t: mcq, q: "„Four years from now” înseamnă…", o: ["peste patru ani", "acum patru ani", "în fiecare an", "patru luni"], a: 0, e: "From now = de acum."}
+- {id: "e9d-m5", at: ordine, sec: ordine, t: mcq, q: "Care e cea mai apropiată?", o: ["later today", "four years from now", "in two weeks' time", "next weekend"], a: 0, e: "Azi."}
+- {id: "e9d-m6", at: ordine, sec: ordine, t: mcq, q: "Care e cea mai îndepărtată?", o: ["four years from now", "tomorrow morning", "later today", "the day after tomorrow"], a: 0, e: "Patru ani."}
+- {id: "e9d-1", at: final, sec: expresii, t: match, q: "Potrivește.", pairs: [["tomorrow", "mâine"], ["next weekend", "weekendul viitor"], ["in the near future", "în viitorul apropiat"], ["later today", "mai târziu azi"]], e: "Expresii."}
+- {id: "e9d-2", at: final, sec: folosire, t: mcq, q: "„I think robots will clean our houses ___.”", o: ["in the near future", "yesterday", "last year", "ago"], a: 0, e: "Predicție."}
+- {id: "e9d-3", at: final, sec: expresii, t: tf, q: "„The week after next” înseamnă săptămâna viitoare.", a: false, e: "E peste două săptămâni."}
+- {id: "e9d-4", at: final, sec: folosire, t: mcq, q: "„___ two weeks' time” se completează cu…", o: ["In", "At", "On", "By day"], a: 0, e: "In."}
+- {id: "e9d-5", at: final, sec: folosire, t: mcq, q: "Azi e luni. „The day after tomorrow” e…", o: ["miercuri", "marți", "joi", "duminică"], a: 0, e: "Miercuri."}
+- {id: "e9d-6", at: final, sec: folosire, t: mcq, q: "„In the long run” înseamnă…", o: ["pe termen lung", "mâine", "imediat", "ieri"], a: 0, e: "Termen lung."}
+- {id: "e9d-7", at: final, sec: folosire, t: tf, q: "„In two weeks' time” se scrie cu apostrof după weeks.", a: true, e: "weeks' time."}

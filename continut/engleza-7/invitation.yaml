@@ -1,0 +1,108 @@
+slug: invitation
+titlu: "Writing: An invitation"
+eticheta: "Limba engleză · Unitatea 9 · Lecția 10 din 15"
+intrebare: "Ce trebuie să scrie o invitație ca să nu pună invitații întrebări?"
+intro: "**Writing**: o invitație și o scurtă notă pe blogul clasei despre petrecere. Invitația spune *tema, data, ora, locul* și *ce să aducă invitații*. Notezi structura, expresii utile (*You're invited to…, Please bring…, RSVP*) și un model scris de noi. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "An invitation în engleză, clasa a VII-a: cum scrii o invitație (tema, data, ora, locul, ce să aducă), model, expresii utile și o notă pe blogul clasei."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un creion"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M110 300l20-70 150-150 50 50-150 150z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M130 230l50 50M260 100l50 50" stroke="#f0a05a" stroke-width="10"/></svg>
+ghiceste:
+  intrebare: "Ce lipsește dintr-o invitație care spune doar „Vino la petrecerea mea!”?"
+  variante: "a) nimic · b) data, ora și locul · c) culoarea hainelor"
+  raspuns: |
+    **b)** Fără dată, oră și loc, nimeni nu știe când și unde să vină.
+sectiuni:
+- id: structura
+  titlu: "Ce spune invitația"
+  toc: Structura
+  md: |
+    :::cards
+    ***Theme*** = tema (de exemplu *superheroes*)
+    ***Date and time*** = data și ora
+    ***Place*** = locul
+    ***What to bring / not to bring*** = ce să aducă / ce să nu aducă
+    ***RSVP*** = te rog să răspunzi
+    :::
+
+    Model scris de noi:
+
+    :::box Invitation
+    ***You're invited to Maya's Superhero Party!*** *Date: Saturday 15 June. Time: from 4 pm to 8 pm. Place: our garden. Please wear a costume and bring a small snack. Please don't bring any pets. RSVP by Wednesday!*
+    :::
+
+    [[lab invitatie]]
+
+    [[mini]]
+- id: blog
+  titlu: "Nota pe blog"
+  toc: Blogul
+  md: |
+    După petrecere scrii o notă scurtă pe blogul clasei: ce s-a întâmplat, cine a venit, ce a fost cel mai distractiv. Poți adăuga poze.
+
+    *Our superhero party was a great success! Everyone came in a costume. We danced, played games and ate lots of snacks. The best moment was the costume contest.*
+
+    :::rezolvat Exemplu rezolvat: completează invitația
+    *You're ___ to my party.* (invitat)
+    - *Be invited* = a fi invitat.
+    - Răspuns: ***invited***
+    :::
+
+    :::randul Rândul tău: completează
+    *Please ___ a small snack.* (a aduce)
+    raspuns: bring
+    indiciu: A aduce.
+    rezolvare: ***bring***
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "Plan de scriere"
+  toc: Planul
+  md: |
+    1. Scrii **tema**. 2. Scrii **data, ora, locul**. 3. Spui **ce să aducă**. 4. Închei cu **RSVP**. 5. Verifici ortografia.
+
+    :::test
+    La test scrii o **invitație** și o **notă pe blog** (text scurt, cu toate informațiile cerute în enunț).
+    ---
+    Invitațiile reale pe hârtie sau pe telefon conțin și numărul de telefon sau emailul, dar într-un text care ajunge public (de exemplu pe un blog) nu se pun date personale.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Invitația spune **tema, data, ora, locul** și **ce să aducă**."
+- "**You're invited to…**; **Please bring…**; **Please don't bring…**"
+- "**RSVP** = te rog să răspunzi."
+- "Pe blog: ce s-a întâmplat, **ce a fost cel mai distractiv**."
+- "**Nu** pune date personale pe un blog public."
+greseli:
+- ["You are invite.", "You are **invited**."]
+- ["Bring you your friends.", "**Bring your friends.**"]
+glosar:
+- ["You're invited to…", "Ești invitat la…"]
+- ["theme", "temă"]
+- ["date and time", "data și ora"]
+- ["place", "loc"]
+- ["Please bring…", "Te rog să aduci…"]
+- ["Please don't bring…", "Te rog să nu aduci…"]
+- ["RSVP", "te rog să răspunzi"]
+- ["a costume", "un costum"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 9. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [arranging-a-party.html, "Lecția anterioară: Vocabulary: Arranging a party"]
+- [weekend-plans.html, "Lecția următoare: Photostory: Weekend plans"]
+intrebari:
+- {id: "e9j-m1", at: structura, sec: structura, t: mcq, q: "„RSVP” înseamnă…", o: ["te rog să răspunzi", "vino la timp", "nu veni", "adu mâncare"], a: 0, e: "RSVP."}
+- {id: "e9j-m2", at: structura, sec: structura, t: mcq, q: "Ce spune data?", o: ["când e petrecerea", "cine vine", "ce mâncăm", "cine plătește"], a: 0, e: "Data = când."}
+- {id: "e9j-m3", at: structura, sec: structura, t: mcq, q: "„Place” înseamnă…", o: ["loc", "oră", "temă", "dată"], a: 0, e: "Place."}
+- {id: "e9j-m4", at: structura, sec: structura, t: mcq, q: "„Theme” înseamnă…", o: ["temă", "oră", "loc", "listă"], a: 0, e: "Theme."}
+- {id: "e9j-m5", at: blog, sec: blog, t: mcq, q: "„You're ___ to my party.”", o: ["invited", "invite", "inviting", "invites"], a: 0, e: "Invited."}
+- {id: "e9j-m6", at: blog, sec: blog, t: mcq, q: "„Please ___ a snack.”", o: ["bring", "brings", "brought", "bringing"], a: 0, e: "Bring."}
+- {id: "e9j-1", at: final, sec: structura, t: match, q: "Potrivește.", pairs: [["theme", "temă"], ["place", "loc"], ["date", "dată"], ["RSVP", "te rog să răspunzi"]], e: "Cuvinte."}
+- {id: "e9j-2", at: final, sec: structura, t: tf, q: "Invitația trebuie să spună data, ora și locul.", a: true, e: "Da."}
+- {id: "e9j-3", at: final, sec: test, t: mcq, q: "Ce nu pui pe un blog public?", o: ["date personale", "o poză cu desene", "titlul", "o propoziție"], a: 0, e: "Fără date personale."}
+- {id: "e9j-4", at: final, sec: test, t: mcq, q: "Cum închei invitația?", o: ["RSVP", "Goodbye forever", "See you yesterday", "Stop"], a: 0, e: "RSVP."}
+- {id: "e9j-5", at: final, sec: blog, t: tf, q: "Nota de pe blog povestește cum a fost petrecerea.", a: true, e: "Da."}
+- {id: "e9j-6", at: final, sec: blog, t: mcq, q: "„Please don't bring pets” înseamnă…", o: ["te rog nu aduce animale", "adu animale", "animalele plătesc", "animalele dansează"], a: 0, e: "Don't bring."}
+- {id: "e9j-7", at: final, sec: structura, t: mcq, q: "Care e un detaliu util pentru invitați?", o: ["ce să aducă", "culoarea ochilor", "vârsta profesorului", "prețul casei"], a: 0, e: "What to bring."}

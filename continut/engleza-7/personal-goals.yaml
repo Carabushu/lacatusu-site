@@ -1,0 +1,102 @@
+slug: personal-goals
+titlu: "Self-esteem: Personal goals"
+eticheta: "Limba engleză · Unitatea 9 · Lecția 5 din 15"
+intrebare: "Ce vrei să faci azi, săptămâna asta, anul ăsta și în viață?"
+intro: "**Self-esteem**: *Personal goals*. Scrii scopuri pentru patru perioade (azi, săptămâna asta, anul acesta, în viață) și vorbești despre cum le atingi, cu *going to*, *want to* și *I'm not going to…*. Exersezi propoziții pentru intenții și planuri. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Personal goals în engleză, clasa a VII-a: scopuri pentru azi, săptămâna asta, anul acesta și în viață, cu be going to, want to și întrebări How are you going to…?"
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o stea"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 50l45 95 105 12-78 70 22 103-94-54-94 54 22-103-78-70 105-12z" fill="#f0a05a" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Un scop mic, făcut zilnic, te poate duce departe?"
+  variante: "a) nu · b) da · c) doar dacă e mare"
+  raspuns: |
+    **b)** Scopurile mici, repetate, te apropie de cele mari. Asta numește lecția *goals*.
+sectiuni:
+- id: scopuri
+  titlu: "Patru liste de scopuri"
+  toc: Scopuri
+  md: |
+    :::cards
+    ***Two things I want to do today*** = două lucruri pe care vreau să le fac azi
+    ***Two things I want to do this week*** = săptămâna asta
+    ***Two things I want to do this year*** = anul acesta
+    ***Two things I want to do in my lifetime*** = în viața mea
+    :::
+
+    Exemple pentru fiecare listă: ***I want to finish my project tonight.*** · ***I want to tidy my room by Friday.*** · ***I want to learn to swim this year.*** · ***I want to travel to every continent.***
+
+    [[lab scopuri]]
+
+    [[mini]]
+- id: cum
+  titlu: "Cum le atingi?"
+  toc: Cum
+  md: |
+    Pentru a spune cum faci ceva folosești ***be going to***: *How are you going to finish your project tonight? — I'm going to start as soon as I get home. I'm not going to watch any TV.*
+
+    :::rezolvat Exemplu rezolvat: spune planul
+    *Scop: să mă trezesc devreme.* Cum spui planul?
+    - Plan = **be going to** + verb.
+    - Hotărâre negativă = **not going to**.
+    - Răspuns: ***I'm going to set my alarm. I'm not going to stay up late.***
+    :::
+
+    :::randul Rândul tău: completează
+    *I ___ going to watch TV tonight. I have a test tomorrow.* (negativ: *nu*)
+    raspuns: am not / 'm not / am not going
+    indiciu: Forma negativă a lui *am*.
+    rezolvare: ***'m not***
+    :::
+
+    [[mini]]
+- id: sentimente
+  titlu: "Scopurile te ajută"
+  toc: Încrederea
+  md: |
+    Scopurile mici te fac să te simți capabil: bifezi ce ai făcut și vezi progresul. Poți discuta cu un coleg: ***That sounds good. How are you going to do it?***
+
+    :::test
+    La test: **intenții** cu *going to*, **dorințe** cu *want to*, **întrebări** cu *How are you going to…?*
+    ---
+    Cercetările despre obiceiuri spun că scopurile precise (*I'll walk 20 minutes after school*) sunt mai ușor de urmat decât cele vagi (*I'll be fit*).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Patru perioade: **today, this week, this year, in my lifetime**."
+- "**I want to…** = vreau să…"
+- "**be going to** = am de gând să; **not going to** = nu am de gând să."
+- "Întrebare: **How are you going to…?**"
+- "Scopurile **mici** te duc spre cele **mari**."
+greseli:
+- ["I going to study.", "I **am** going to study."]
+- ["I'm not going watch TV.", "I'm not going **to** watch TV."]
+glosar:
+- ["a goal", "un scop"]
+- ["today", "azi"]
+- ["this week", "săptămâna asta"]
+- ["this year", "anul acesta"]
+- ["in my lifetime", "în viața mea"]
+- ["I want to…", "vreau să…"]
+- ["I'm going to…", "am de gând să…"]
+- ["How are you going to…", "Cum ai de gând să…?"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 9. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [future-time-words.html, "Lecția anterioară: Grammar: Future time expressions"]
+- [party-chat.html, "Lecția următoare: Reading: Arranging a party"]
+intrebari:
+- {id: "e9e-m1", at: scopuri, sec: scopuri, t: mcq, q: "„In my lifetime” înseamnă…", o: ["în viața mea", "azi", "mâine", "săptămâna asta"], a: 0, e: "Lifetime."}
+- {id: "e9e-m2", at: scopuri, sec: scopuri, t: mcq, q: "„This year” înseamnă…", o: ["anul acesta", "anul trecut", "mâine", "azi"], a: 0, e: "This year."}
+- {id: "e9e-m3", at: cum, sec: cum, t: mcq, q: "„How are you going to do it?” întreabă…", o: ["cum", "când", "unde", "cine"], a: 0, e: "Cum."}
+- {id: "e9e-m4", at: cum, sec: cum, t: mcq, q: "„I'm not going to watch TV” înseamnă…", o: ["nu am de gând să mă uit la TV", "mă uit la TV", "m-am uitat", "mă voi uita mâine"], a: 0, e: "Not going to."}
+- {id: "e9e-m5", at: sentimente, sec: sentimente, t: mcq, q: "Ce te ajută să atingi un scop mare?", o: ["scopuri mici, pe rând", "să nu faci nimic", "să aștepți", "să renunți"], a: 0, e: "Pas cu pas."}
+- {id: "e9e-m6", at: sentimente, sec: sentimente, t: mcq, q: "„That sounds good.” exprimă…", o: ["aprobare", "refuz", "întrebare", "ordin"], a: 0, e: "Aprobare."}
+- {id: "e9e-1", at: final, sec: scopuri, t: match, q: "Potrivește.", pairs: [["today", "azi"], ["this week", "săptămâna asta"], ["this year", "anul acesta"], ["in my lifetime", "în viața mea"]], e: "Perioade."}
+- {id: "e9e-2", at: final, sec: cum, t: mcq, q: "Completează: „I'm going ___ study.”", o: ["to", "for", "at", "of"], a: 0, e: "Going to."}
+- {id: "e9e-3", at: final, sec: cum, t: tf, q: "„I'm going to start as soon as I get home” e un plan.", a: true, e: "Plan."}
+- {id: "e9e-4", at: final, sec: sentimente, t: mcq, q: "Un scop precis este…", o: ["mai ușor de urmat", "mai greu de urmat", "inutil", "periculos"], a: 0, e: "Precis."}
+- {id: "e9e-5", at: final, sec: cum, t: mcq, q: "Cum spui „Nu am de gând să stau târziu”?", o: ["I'm not going to stay up late.", "I don't going stay.", "I not going stay.", "I am no going."], a: 0, e: "Not going to."}
+- {id: "e9e-6", at: final, sec: scopuri, t: tf, q: "„I want to tidy my room by Friday” e un scop pentru săptămâna asta.", a: true, e: "This week."}
+- {id: "e9e-7", at: final, sec: sentimente, t: mcq, q: "„Goals” înseamnă…", o: ["scopuri", "jocuri", "cărți", "teste"], a: 0, e: "Goals."}

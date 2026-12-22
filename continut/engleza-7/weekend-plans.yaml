@@ -1,0 +1,121 @@
+slug: weekend-plans
+titlu: "Photostory: Weekend plans"
+eticheta: "Limba engleză · Unitatea 9 · Lecția 11 din 15"
+intrebare: "Patru prieteni, patru planuri diferite pentru weekend: ce se întâmplă cu picnicul?"
+intro: "**Photostory**: o poveste în imagini, *Weekend plans*, scrisă de noi cu alte personaje (*Ada, Ben, Cora, Dan*). Cei patru vor să facă un picnic, dar fiecare are alt plan. Înveți șase *phrases for fluency*: *Thank goodness. What do you reckon? That's a shame. There's nothing wrong with… Lucky you. In other words,…* Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Weekend plans photostory în engleză, clasa a VII-a: dialog între prieteni, Thank goodness, What do you reckon?, That's a shame, Lucky you, In other words, cu exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: baloane de conversație"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="60" y="80" width="200" height="130" rx="22" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M110 210l-10 50 50-40" fill="#fff" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/><rect x="170" y="190" width="170" height="110" rx="22" fill="#b4530a"/><path d="M100 130h120M100 165h80" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Ce spui când un prieten nu poate veni la picnic?"
+  variante: "a) Lucky you! · b) That's a shame. · c) Thank goodness!"
+  raspuns: |
+    **b)** *That's a shame* = Ce păcat! O spui când te întristezi pentru ceva.
+sectiuni:
+- id: poveste
+  titlu: "Povestea"
+  toc: Povestea
+  md: |
+    Povestea e **inventată de noi**.
+
+    :::cards
+    ***Ada*** Friday morning! I can't wait for the weekend.
+    ***Ben*** Nor can I. Only one more day of school. Thank goodness!
+    ***Ada*** The forecast says it's going to be sunny. Let's have a picnic. What do you reckon, Ben?
+    ***Ben*** I think it's a great idea. But I'm going to spend the day with my grandmother.
+    ***Ada*** Oh, that's a shame!
+    ***Cora*** I'm going shopping with my dad. He's going to buy me new shoes.
+    ***Ada*** Lucky you!
+    ***Dan*** I've got a school swimming competition. I can't miss it, can I?
+    ***Ada*** In other words, I'm going to be on this bench all alone. Well, there's nothing wrong with a good book!
+    :::
+
+    [[lab poveste]]
+
+    [[mini]]
+- id: expresii
+  titlu: "Phrases for fluency"
+  toc: Expresii
+  md: |
+    :::cards
+    ***Thank goodness.*** = Slavă Domnului. / Ce bine că…
+    ***What do you reckon?*** = Ce părere ai? / Tu ce zici?
+    ***That's a shame.*** = Ce păcat.
+    ***There's nothing wrong with…*** = Nu e nimic rău în…
+    ***Lucky you!*** = Ce noroc ai!
+    ***In other words, …*** = Cu alte cuvinte, …
+    :::
+
+    :::rezolvat Exemplu rezolvat: completează
+    *A: My brother's arm isn't broken. B: ___ ! It could have been worse.*
+    - E o veste bună, alegi expresia de ușurare.
+    - Răspuns: ***Thank goodness***
+    :::
+
+    :::randul Rândul tău: completează
+    *A: My parents won a holiday for two. B: ___ you!* (ce noroc)
+    raspuns: Lucky
+    indiciu: *Lucky you!*
+    rezolvare: ***Lucky***
+    :::
+
+    [[mini]]
+- id: ordine
+  titlu: "Joc: ce se întâmplă?"
+  toc: Ordinea
+  md: |
+    :::ordine Povestea weekendului
+    limba: en
+    intrebare: Pune părțile poveștii în ordine.
+    - Ada suggests a picnic. | Începutul planului.
+    - Ben says he's busy with his grandmother. | Primul refuz.
+    - Cora is going shopping with her dad. | Al doilea plan.
+    - Dan has a swimming competition. | Al treilea plan.
+    - Ada decides to read a good book. | Final.
+    :::
+
+    :::test
+    La test completezi dialoguri cu cele șase expresii și răspunzi la întrebări despre poveste: de ce nu vine fiecare personaj?
+    ---
+    Expresiile sunt informale (între prieteni); într-un email oficial n-ai folosi *What do you reckon?* sau *Lucky you!*.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Thank goodness.** = ce bine că…"
+- "**What do you reckon?** = ce părere ai?"
+- "**That's a shame.** = ce păcat; **Lucky you!** = ce noroc ai!"
+- "**There's nothing wrong with…** = nu e nimic rău în…"
+- "**In other words,…** = cu alte cuvinte…"
+greseli:
+- ["What you reckon?", "What **do** you reckon?"]
+- ["Lucky of you!", "**Lucky you!**"]
+glosar:
+- ["Thank goodness", "Slavă Domnului."]
+- ["What do you reckon", "Ce părere ai?"]
+- ["That's a shame", "Ce păcat."]
+- ["There's nothing wrong with…", "Nu e nimic rău în…"]
+- ["Lucky you", "Ce noroc ai!"]
+- ["In other words,…", "Cu alte cuvinte,…"]
+- ["a picnic", "un picnic"]
+- ["a competition", "o competiție"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 9. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [invitation.html, "Lecția anterioară: Writing: An invitation"]
+- [phrases-with-about.html, "Lecția următoare: WordWise: Phrases with about"]
+intrebari:
+- {id: "e9k-m1", at: poveste, sec: poveste, t: mcq, q: "De ce nu vine Ben la picnic?", o: ["merge la bunica", "are meci", "are examen", "e bolnav"], a: 0, e: "Grandmother."}
+- {id: "e9k-m2", at: poveste, sec: poveste, t: mcq, q: "Ce face Cora?", o: ["merge la cumpărături", "înoată", "merge la bunica", "citește"], a: 0, e: "Shopping."}
+- {id: "e9k-m3", at: poveste, sec: poveste, t: mcq, q: "De ce nu vine Dan?", o: ["are competiție de înot", "e bolnav", "merge la cinema", "e plecat"], a: 0, e: "Swimming."}
+- {id: "e9k-m4", at: poveste, sec: poveste, t: mcq, q: "Ce va face Ada?", o: ["citește o carte", "merge la mare", "se joacă", "doarme"], a: 0, e: "Reads."}
+- {id: "e9k-m5", at: expresii, sec: expresii, t: mcq, q: "„That's a shame.” înseamnă…", o: ["Ce păcat.", "Ce noroc.", "Slavă Domnului.", "Ce părere ai?"], a: 0, e: "Shame."}
+- {id: "e9k-m6", at: expresii, sec: expresii, t: mcq, q: "„Lucky you!” înseamnă…", o: ["Ce noroc ai!", "Ce păcat!", "Cu alte cuvinte", "Nu ai noroc"], a: 0, e: "Lucky."}
+- {id: "e9k-1", at: final, sec: expresii, t: match, q: "Potrivește.", pairs: [["Thank goodness.", "Slavă Domnului."], ["What do you reckon?", "Ce părere ai?"], ["In other words,", "Cu alte cuvinte,"], ["That's a shame.", "Ce păcat."]], e: "Expresii."}
+- {id: "e9k-2", at: final, sec: poveste, t: tf, q: "Toți prietenii pot veni la picnic.", a: false, e: "Nu pot."}
+- {id: "e9k-3", at: final, sec: expresii, t: mcq, q: "Când spui „Thank goodness”?", o: ["când ești ușurat", "când ești trist", "când pleci", "când ceri ceva"], a: 0, e: "Ușurare."}
+- {id: "e9k-4", at: final, sec: ordine, t: mcq, q: "Cine propune picnicul?", o: ["Ada", "Ben", "Cora", "Dan"], a: 0, e: "Ada."}
+- {id: "e9k-5", at: final, sec: expresii, t: mcq, q: "„In other words,…” introduce…", o: ["o reformulare", "o întrebare", "un ordin", "o glumă"], a: 0, e: "Reformulare."}
+- {id: "e9k-6", at: final, sec: expresii, t: tf, q: "„What do you reckon?” cere o părere.", a: true, e: "Da."}
+- {id: "e9k-7", at: final, sec: poveste, t: mcq, q: "Ben spune „Nor can I” după „I can't wait”: ce exprimă?", o: ["acord", "refuz", "întrebare", "dorință de plecare"], a: 0, e: "Acord negativ."}
