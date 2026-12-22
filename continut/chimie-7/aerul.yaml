@@ -1,0 +1,139 @@
+slug: aerul
+titlu: "Aerul – amestec omogen"
+eticheta: "Chimie · Unitatea 2 · Lecția 1 din 5"
+intrebare: "Ce gaz din aer ține flacăra unei lumânări aprinsă?"
+intro: "Respiri aer în fiecare clipă. Afli din ce gaze e făcut, cum **dovedești** că are oxigen, la ce folosește și ce înseamnă **poluarea aerului**."
+durata: cam 25 de minute
+descriere: "Aerul, amestec omogen, chimie clasa a VII-a: compoziția aerului, oxigenul și azotul, importanța aerului, poluarea aerului, surse și măsuri de diminuare."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Cerc împărțit: 78 la sută azot, 21 la sută oxigen și 1 la sută alte gaze">
+  <circle cx="200" cy="170" r="110" fill="#74c0fc" stroke="#fff" stroke-width="4"/>
+  <path d="M200 170 L200 60 A110 110 0 0 1 295 225 Z" fill="#ff6b6b" stroke="#fff" stroke-width="3" transform="rotate(-80 200 170)"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-size="19" font-weight="700"><text x="145" y="185">azot 78%</text><text x="305" y="125">oxigen 21%</text></g>
+  <text x="200" y="340" text-anchor="middle" font-family="Literata,Georgia,serif" fill="#fff" font-size="20">aer = amestec omogen de gaze</text>
+  </svg>
+ghiceste:
+  intrebare: "Pui un pahar peste o lumânare aprinsă. Ce se întâmplă?"
+  variante: "a) Flacăra se face mai mare · b) Flacăra se stinge după un timp · c) Nu se întâmplă nimic"
+  raspuns: |
+    **b)** Lumânarea arde cât timp are **oxigen**. Când gazul din pahar s-a consumat, flacăra se stinge. Așa afli că aerul conține un gaz care **întreține arderea**.
+sectiuni:
+- id: compozitie
+  titlu: "Din ce e făcut aerul"
+  toc: Compoziție
+  md: |
+    **Atmosfera** e învelișul de gaze al planetei, format din **aer**. Chimistul francez **Antoine Lavoisier** a arătat că aerul e un **amestec omogen** de azot și oxigen; mai târziu s-au descoperit și alte gaze, în cantități mici.
+
+    | Gaz | Procent de volum (aprox.) |
+    |---|---|
+    | azot | 78,084% |
+    | oxigen | 20,94% |
+    | argon | 0,934% |
+    | dioxid de carbon | ≈ 0,04% |
+    | neon, heliu, metan, hidrogen | urme |
+
+    :::sci Dioxidul de carbon azi
+    Manualul dă 0,039% pentru dioxidul de carbon. În 2026, media globală măsurată de NOAA a fost de aproximativ **425 ppm**, adică **≈ 0,0425%**. Concentrația crește de la un an la altul, din cauza arderii combustibililor. La test scrii valoarea din manual, dar e bine să știi că acum e mai mare.
+    :::
+
+    **Proprietăți fizice:** aerul e incolor, inodor, insipid, are densitate. **Proprietăți chimice:** azotul **nu arde și nu întreține arderea**; oxigenul **nu arde, dar întreține arderea** (cărbune, metan, benzină, lemn).
+
+    **Experimentul 1:** aprinzi o lumânare într-un cristalizor cu apă și o acoperi cu un cilindru gradat; marchezi nivelul apei. Lumânarea se stinge, iar apa urcă în cilindru. Concluzie: aerul are oxigen, care s-a consumat.
+
+    :::ordine Experimentul cu lumânarea
+    intrebare: Pune în ordine pașii experimentului.
+    - Torni circa 100 mL de apă într-un cristalizor | Montajul începe cu apa.
+    - Fixezi o lumânare în apă | Lumânarea stă pe un suport.
+    - Aprinzi lumânarea și o acoperi cu cilindrul gradat | Lumânarea arde în volumul de aer închis.
+    - Marchezi nivelul inițial al apei din cilindru | Vei compara cu nivelul de la final.
+    - Aștepți câteva minute până se stinge lumânarea | Oxigenul se consumă.
+    - Citești cât a urcat apa în cilindru | Volumul crescut arată oxigenul consumat.
+    :::
+
+    [[lab compozitie]]
+
+    [[mini]]
+- id: importanta
+  titlu: "Importanța aerului"
+  toc: Importanță
+  md: |
+    - **Menține viața:** oamenii și animalele consumă oxigen și elimină dioxid de carbon; plantele fac invers (fotosinteza). Animalele subacvatice respiră oxigenul **dizolvat în apă** (din aer și din fotosinteza plantelor acvatice).
+    - **Industria metalurgică:** oxigenul alimentează procesele de ardere.
+    - **Industria chimică:** din aer se obțin azot, oxigen și gaze rare.
+
+    :::rezolvat Exemplu rezolvat: oxigenul dintr-o încăpere
+    Cât oxigen (aprox.) se află în 250 L de aer, știind că oxigenul e aproximativ 21% din volum?
+    - Procentul de volum: 21 L oxigen în 100 L aer.
+    - Regula de trei: 100 L aer … 21 L O₂; 250 L aer … x.
+    - x = 250 · 21 / 100 = **52,5 L de oxigen**.
+    :::
+
+    :::randul Rândul tău: oxigenul din aer
+    Câți litri de oxigen sunt aproximativ în 200 L de aer (21% oxigen)?
+    raspuns: 42 | L
+    indiciu: Calculează 21% din 200 L.
+    rezolvare: 200 · 21 / 100 = **42 L**.
+    :::
+
+    [[mini]]
+- id: poluare
+  titlu: "Poluarea aerului"
+  toc: Poluare
+  md: |
+    Activitățile economice elimină în atmosferă substanțe toxice; fenomenul se numește **poluare**. **Poluarea aerului** înseamnă eliminarea în atmosferă a unor substanțe solide, lichide sau gazoase, numite **poluanți**, care dăunează plantelor și animalelor și produc modificări climatice.
+
+    :::sortare Sursă naturală sau artificială?
+    cutii: surse naturale | surse artificiale
+    - erupțiile vulcanice | 1 | Emit cenușă și gaze cu oxizi de sulf, azot și carbon.
+    - meteoriții | 1 | Sursă naturală (catastrofe naturale).
+    - descompunerea resturilor vegetale și animale | 1 | Proces natural.
+    - gazele de eșapament | 2 | Transporturi.
+    - insecticidele și erbicidele | 2 | Agricultură.
+    - îngrășămintele chimice | 2 | Agricultură.
+    - pulberile de ciment și var | 2 | Industrie.
+    - oxizii de carbon, azot, sulf din fabrici | 2 | Industrie.
+    :::
+
+    :::ro Munții vulcanici din Maramureș
+    Munții **Oaș–Gutâi**, din Maramureș, sunt de **origine vulcanică**: vulcanii lor, activi în trecut, au eliminat în atmosferă cenușă, vapori de apă și gaze cu oxizi de sulf, azot și carbon. Azi sunt acoperiți cu păduri de fag și carpen.
+    :::
+
+    **Cum diminuezi poluarea:** transport mai curat (bicicletă, transport în comun), plantarea copacilor, filtre la fabrici, folosirea rațională a îngrășămintelor și pesticidelor.
+
+    [[mini]]
+pe_scurt:
+- "**Aerul** e un **amestec omogen**: aprox. **78% azot**, **21% oxigen**, restul argon, dioxid de carbon etc."
+- "**Oxigenul** nu arde, dar **întreține arderea**; **azotul** nu arde și nu întreține arderea."
+- "**Lavoisier** a arătat că aerul e un amestec de azot și oxigen."
+- "**Arderea** e un fenomen chimic: consumă oxigen și degajă căldură și lumină."
+- "**Poluarea aerului** = eliminarea de **poluanți**; surse **naturale** (vulcani) și **artificiale** (industrie, transport, agricultură)."
+greseli:
+- ["Aerul este o substanță pură.", "Aerul este un amestec omogen de gaze."]
+- ["Aerul e format în cea mai mare parte din oxigen.", "Mai mult de trei sferturi e azot (78%)."]
+- ["Azotul întreține arderea.", "Azotul nu arde și nu întreține arderea."]
+glosar:
+- [atmosferă, "învelișul gazos al planetei, format din aer"]
+- [aer, "amestec omogen de azot, oxigen și alte gaze"]
+- [poluare, "eliminarea în mediu a unor substanțe dăunătoare"]
+- [poluant, "substanță care poluează mediul"]
+- [ardere, "fenomen chimic cu consum de oxigen și degajare de căldură și lumină"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 2, lecția „Aerul – amestec omogen”."
+- "[Trends in CO2](https://gml.noaa.gov/ccgg/trends/global.html) (NOAA): media globală ≈ 425 ppm în septembrie 2026."
+- "Desenul și laboratorul sunt făcute special pentru această pagină."
+linkuri_subsol:
+- [solul.html, "Lecția următoare: Solul – amestec eterogen"]
+intrebari:
+- {id: "u2a-m1", at: compozitie, sec: compozitie, t: mcq, q: "Gazul majoritar din aer este:", o: ["oxigenul", "azotul", "argonul", "dioxidul de carbon"], a: 1, e: "Azotul, aprox. 78%."}
+- {id: "u2a-m2", at: compozitie, sec: compozitie, t: tf, q: "Oxigenul arde în aer.", a: false, e: "Corect: oxigenul nu arde, dar întreține arderea."}
+- {id: "u2a-m3", at: importanta, sec: importanta, t: num, q: "Câți litri de oxigen sunt aprox. în 100 L de aer (21%)?", a: 21, e: "21% din 100 L."}
+- {id: "u2a-m4", at: poluare, sec: poluare, t: mcq, q: "Sursă naturală de poluare a aerului:", o: ["eșapamentul", "erupția vulcanică", "îngrășămintele", "ciment"], a: 1, e: "Vulcanii emit cenușă și gaze."}
+- {id: "u2a-m5", at: poluare, sec: poluare, t: tf, q: "Plantarea copacilor ajută la diminuarea poluării.", a: true, e: "Plantele consumă dioxid de carbon și eliberează oxigen."}
+- {id: "u2a-1", at: final, sec: compozitie, t: tf, q: "Aerul este un amestec omogen.", a: true, e: "Compoziția e aceeași peste tot."}
+- {id: "u2a-2", at: final, sec: compozitie, t: mcq, q: "Cine a arătat că aerul conține azot și oxigen?", o: ["Dalton", "Lavoisier", "Berzelius", "Mendeleev"], a: 1, e: "Chimistul francez Antoine Lavoisier."}
+- {id: "u2a-3", at: final, sec: compozitie, t: match, q: "Asociază gazul cu proprietatea.", pairs: [["azot", "nu arde și nu întreține arderea"], ["oxigen", "întreține arderea"], ["argon", "gaz rar, în cantitate mică"], ["dioxid de carbon", "consumat de plante la fotosinteză"]], e: "Proprietăți ale gazelor din aer."}
+- {id: "u2a-4", at: final, sec: compozitie, t: mcq, q: "Lumânarea acoperită cu cilindrul se stinge pentru că:", o: ["s-a consumat oxigenul", "s-a consumat azotul", "apa a stins-o", "nu mai e lumină"], a: 0, e: "Arderea consumă oxigenul."}
+- {id: "u2a-5", at: final, sec: importanta, t: tf, q: "Animalele subacvatice respiră oxigen dizolvat în apă.", a: true, e: "Oxigen din aer și din fotosinteza plantelor acvatice."}
+- {id: "u2a-6", at: final, sec: importanta, t: num, q: "Câți litri de oxigen sunt aprox. în 500 L de aer (21%)?", a: 105, e: "500 · 21 / 100 = 105 L."}
+- {id: "u2a-7", at: final, sec: poluare, t: mcq, q: "Poluarea aerului este:", o: ["eliminarea de poluanți în atmosferă", "arderea lumânării", "fotosinteza", "dizolvarea gazelor"], a: 0, e: "Definiția din manual."}
+- {id: "u2a-8", at: final, sec: poluare, t: tf, q: "Gazele de eșapament sunt o sursă naturală de poluare.", a: false, e: "Corect: sunt sursă artificială (transporturi)."}

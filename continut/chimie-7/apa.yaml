@@ -1,0 +1,117 @@
+slug: apa
+titlu: "Apa în natură. Rolul apei în organism"
+eticheta: "Chimie · Unitatea 2 · Lecția 3 din 5"
+intrebare: "De ce nu bei apa din orice râu, deși apa e peste tot?"
+intro: "Apa acoperă aproape trei sferturi din Pământ, dar apa dulce e puțină. Afli cum circulă apa, ce proprietăți are **apa potabilă** și **apa distilată** și ce face apa în corpul tău."
+durata: cam 25 de minute
+descriere: "Apa în natură, chimie clasa a VII-a: hidrosfera, circuitul apei, apele naturale, apa potabilă, apa distilată și rolul apei în organism, cu calculul volumului de apă din sânge."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Circuitul apei: evaporare, nor, ploaie, râu">
+  <path d="M30 300 Q100 270 170 300 T310 300 T400 300 L400 400 L0 400 L0 300 Z" fill="#4dabf7"/>
+  <ellipse cx="260" cy="90" rx="60" ry="30" fill="#e9ecef"/>
+  <path d="M255 125 L248 175 M275 125 L268 175 M235 125 L228 175" stroke="#74c0fc" stroke-width="5"/>
+  <path d="M110 280 L110 160" stroke="#fff" stroke-width="5" stroke-dasharray="8 8"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-size="18" font-weight="700"><text x="110" y="145">evaporare</text><text x="260" y="60">nor</text><text x="270" y="215">ploaie</text><text x="200" y="360">hidrosferă</text></g>
+  </svg>
+desen_note:
+  "evaporare": "Energia solară face apa mărilor și oceanelor să treacă în vapori."
+  "hidrosferă": "Învelișul de apă al planetei: apă gazoasă, lichidă și solidă."
+ghiceste:
+  intrebare: "Cât din corpul unui adult este apă, aproximativ?"
+  variante: "a) Aprox. 10% · b) Aprox. 30% · c) Aprox. 70%"
+  raspuns: |
+    **c)** Organismul uman conține aproximativ **70%** apă; sângele are cam 90%, iar oasele cam 22%. Un om are nevoie de aproximativ 2 litri de apă pe zi.
+toc_extra:
+- [natura, romania, În România]
+sectiuni:
+- id: natura
+  titlu: "Apa în natură"
+  toc: În natură
+  md: |
+    Apa ocupă aproape **trei sferturi** din suprafața Globului. **Hidrosfera** e învelișul de apă al planetei: toată apa în stare **gazoasă, lichidă sau solidă**. Energia solară face apa să treacă dintr-o stare în alta și să descrie un **ciclu în natură** (circuitul apei).
+
+    Apa dulce e doar aproximativ **3%** din toată apa; din ea, cam **70%** e în **ghețari**, **29%** în subsol, iar râurile și lacurile au sub 1%.
+
+    **Ce face apa:** întreține procesele fizico-chimice din celulă; dizolvă multe substanțe; urcă prin vasele capilare ale plantelor; **acumulează greu căldura și o cedează încet** (de aceea climatele maritime au variații mici de temperatură); formează un **menisc** pe pereții vaselor de sticlă.
+
+    În natură apa nu e pură: **apele naturale** sunt amestecuri cu săruri minerale, gaze (oxigen, dioxid de carbon) și substanțe organice. Apa izvoarelor dizolvă substanțe din sol și formează **ape minerale**.
+
+    :::ro Borsec, „regina apelor minerale”
+    Apa minerală carbogazoasă de la **Borsec** se îmbuteliază din anul **1806**. Izvoarele ei sunt bicarbonatate, cu calciu și magneziu, ieșite din calcare dolomitice.
+    :::
+
+    [[lab hidrosfera]]
+
+    [[mini]]
+- id: potabila
+  titlu: "Apa potabilă și apa distilată"
+  toc: Potabilă, distilată
+  md: |
+    **Apa potabilă** o consumăm zilnic. Ca să poată fi băută, e **tratată fizic, chimic și biologic**: se îndepărtează particulele solide în suspensie, substanțele dăunătoare și bacteriile.
+
+    **Proprietățile apei potabile:** incoloră, inodoră, transparentă, cu gust plăcut, temperatura 7–15 °C; fără microorganisme și fără substanțe toxice.
+
+    **Apa distilată** se obține prin **distilare**: lichidă, incoloră, fără gust și miros, fierbe la 100 °C, se solidifică la 0 °C, ρ = 1 g/cm³ (la 4 °C), **nu conduce curentul electric**; se folosește în laboratoare și în industria farmaceutică.
+
+    **Apa dură** (cu săruri de calciu și magneziu) nu face clăbuc cu săpunul.
+
+    [[mini]]
+- id: organism
+  titlu: "Rolul apei în organism"
+  toc: În organism
+  md: |
+    Organismele vii au între **70% și 98%** apă. Apa e **mediul** în care se desfășoară procesele biochimice, ajută la formarea și refacerea țesuturilor, menține **temperatura constantă** a corpului, stimulează digestia, transportă nutrienții spre celule și ajută la eliminarea toxinelor. Un om are nevoie de aproximativ **2 litri** pe zi.
+
+    :::rezolvat Exemplu rezolvat: apa din sânge
+    Sângele e în medie 7% din masa corpului. Câți litri de sânge are un copil de 50 kg (densitatea sângelui 1 g/mL)? Câtă apă conține, dacă sângele are 90% apă?
+    - Masa sângelui: 7% din 50 kg = 50 · 7 / 100 = **3,5 kg**.
+    - Cu ρ = 1 g/mL: 3,5 kg = 3500 g = 3500 mL = **3,5 L** de sânge.
+    - Apa din sânge: 90% din 3,5 L = 3,5 · 90 / 100 = **3,15 L**.
+    :::
+
+    :::randul Rândul tău: sângele
+    Câți litri de sânge are un adult de 80 kg (sângele e 7% din masa corpului; ρ = 1 g/mL)?
+    raspuns: 5,6 | L
+    indiciu: Calculează 7% din 80 kg, apoi transformă kilogramele în litri.
+    rezolvare: 80 · 7 / 100 = 5,6 kg = 5600 g = 5600 mL = **5,6 L**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Hidrosfera** = învelișul de apă al Pământului (**gazoasă, lichidă, solidă**); apa face un **circuit** în natură."
+- "Apa **dulce** e ≈ 3%; cea mai mare parte e în **ghețari**."
+- "**Apele naturale** sunt amestecuri (săruri, gaze, substanțe organice)."
+- "**Apa potabilă**: incoloră, inodoră, transparentă, gust plăcut, fără microorganisme și toxice; **apa distilată** fierbe la 100 °C, ρ = 1 g/cm³ și **nu conduce curentul**."
+- "Organismul uman are ≈ **70% apă** și are nevoie de ≈ **2 L** pe zi."
+greseli:
+- ["Apa distilată conduce bine curentul electric.", "Nu conduce curentul electric."]
+- ["Apele naturale sunt substanțe pure.", "Sunt amestecuri."]
+- ["Cea mai mare parte a apei dulci e în râuri.", "Cea mai mare parte e în ghețari."]
+glosar:
+- [hidrosferă, "învelișul de apă al planetei"]
+- [apă potabilă, "apă tratată, bună de băut"]
+- [apă distilată, "apă obținută prin distilare, folosită în laborator"]
+- [apă dură, "apă cu săruri de calciu și magneziu"]
+- [apă minerală, "apă naturală cu multe substanțe anorganice dizolvate"]
+- [menisc, "suprafața curbată a apei lângă pereții unui vas de sticlă"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 2, lecția „Apa în natură. Rolul apei în organism”."
+- "[Borsec](https://en.wikipedia.org/wiki/Borsec) (Wikipedia): îmbuteliere din 1806, izvoare bicarbonatate cu calciu și magneziu."
+- "Desenul și laboratorul sunt făcute special pentru această pagină."
+linkuri_subsol:
+- [solul.html, "Lecția anterioară: Solul – amestec eterogen"]
+- [solutiile.html, "Lecția următoare: Soluții"]
+intrebari:
+- {id: "u2c-m1", at: natura, sec: natura, t: mcq, q: "Hidrosfera este învelișul de:", o: ["aer", "apă", "roci", "viață"], a: 1, e: "Învelișul de apă al planetei."}
+- {id: "u2c-m2", at: natura, sec: natura, t: tf, q: "Apa acumulează greu căldura și o cedează treptat.", a: true, e: "De aceea climatele maritime sunt blânde."}
+- {id: "u2c-m3", at: potabila, sec: potabila, t: tf, q: "Apa distilată conduce curentul electric.", a: false, e: "Corect: apa distilată nu conduce curentul."}
+- {id: "u2c-m4", at: potabila, sec: potabila, t: mcq, q: "Apa potabilă are temperatura de:", o: ["7–15 °C", "40–50 °C", "−5 °C", "90 °C"], a: 0, e: "Proprietăți ale apei potabile."}
+- {id: "u2c-m5", at: organism, sec: organism, t: num, q: "Un adult de 100 kg: sângele e 7% din masă. Masa sângelui (kg)?", a: 7, e: "100 · 7 / 100 = 7 kg."}
+- {id: "u2c-1", at: final, sec: natura, t: mcq, q: "Apa din ghețari reprezintă din apa dulce aproximativ:", o: ["7%", "29%", "70%", "100%"], a: 2, e: "Cam 70%."}
+- {id: "u2c-2", at: final, sec: natura, t: tf, q: "Apele naturale sunt amestecuri.", a: true, e: "Conțin săruri, gaze, substanțe organice."}
+- {id: "u2c-3", at: final, sec: natura, t: mcq, q: "Care e sursă de oxigen pentru animalele acvatice?", o: ["numai fotosinteza plantelor acvatice", "oxigenul din aer dizolvat și fotosinteza plantelor acvatice", "dioxidul de carbon", "azotul"], a: 1, e: "Ambele surse."}
+- {id: "u2c-4", at: final, sec: potabila, t: mcq, q: "Densitatea apei distilate la 4 °C este:", o: ["0,5 g/cm³", "1 g/cm³", "2 g/cm³", "10 g/cm³"], a: 1, e: "ρ = 1 g/cm³."}
+- {id: "u2c-5", at: final, sec: potabila, t: match, q: "Asociază apa cu descrierea.", pairs: [["apă potabilă", "tratată, fără microorganisme și toxice"], ["apă distilată", "obținută prin distilare, nu conduce curentul"], ["apă dură", "are săruri de calciu și magneziu"]], e: "Tipuri de apă."}
+- {id: "u2c-6", at: final, sec: organism, t: mcq, q: "Cât din corpul uman e apă (aprox.)?", o: ["20%", "50%", "70%", "99%"], a: 2, e: "Aprox. 70%."}
+- {id: "u2c-7", at: final, sec: organism, t: num, q: "Un adult de 100 kg: sângele e 7% din masă. Masa sângelui (kg)?", a: 7, e: "100 · 7 / 100 = 7 kg."}
+- {id: "u2c-8", at: final, sec: organism, t: tf, q: "Apa menține temperatura constantă a organismului.", a: true, e: "Unul din rolurile apei."}

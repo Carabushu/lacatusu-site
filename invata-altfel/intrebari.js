@@ -3716,6 +3716,341 @@ window.BANK = {
   ],
   "unit": "biologie-7-u3"
  },
+ "aerul-apa-solul": {
+  "title": "Recapitulare: Aerul. Apa. Solul",
+  "subject": "Chimie",
+  "url": "chimie-7/aerul-apa-solul.html",
+  "q": [
+   {
+    "id": "u2z-m1",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Aerul este un amestec:",
+    "o": [
+     "omogen",
+     "eterogen",
+     "pur",
+     "solid"
+    ],
+    "a": 0,
+    "e": "Omogen."
+   },
+   {
+    "id": "u2z-m2",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "La evaporarea apei dintr-o soluție, masa de dizolvat scade.",
+    "a": false,
+    "e": "Corect: masa de dizolvat rămâne aceeași; scade masa soluției."
+   },
+   {
+    "id": "u2z-m3",
+    "at": "test",
+    "sec": "test",
+    "t": "num",
+    "q": "100 g de soluție 20% se amestecă cu 100 g de soluție 40%. Concentrația finală (%)?",
+    "a": 30,
+    "e": "md = 60 g; ms = 200 g; 30%."
+   },
+   {
+    "id": "u2z-m4",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Dacă din soluție se evaporă apă, soluția:",
+    "o": [
+     "se diluează",
+     "se concentrează",
+     "rămâne la fel",
+     "devine pură"
+    ],
+    "a": 1,
+    "e": "Aceeași md, ms mai mică."
+   },
+   {
+    "id": "u2z-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Componenta cea mai valoroasă a solului este:",
+    "o": [
+     "humusul",
+     "calcarul",
+     "apa",
+     "aerul"
+    ],
+    "a": 0,
+    "e": "Humusul."
+   },
+   {
+    "id": "u2z-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Apa distilată nu conduce curentul electric.",
+    "a": true,
+    "e": "Corect."
+   },
+   {
+    "id": "u2z-3",
+    "at": "final",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Asociază termenul cu înțelesul.",
+    "pairs": [
+     [
+      "solvent",
+      "substanța în care se dizolvă"
+     ],
+     [
+      "solvat",
+      "substanța care se dizolvă"
+     ],
+     [
+      "soluție saturată",
+      "are masa maximă de dizolvat"
+     ],
+     [
+      "poluant",
+      "substanță dăunătoare eliminată în mediu"
+     ]
+    ],
+    "e": "Termenii unității."
+   },
+   {
+    "id": "u2z-4",
+    "at": "final",
+    "sec": "tabel",
+    "t": "num",
+    "q": "30 g de sare în 270 g de apă: concentrația (%)?",
+    "a": 10,
+    "e": "ms = 300 g; 30 / 300 · 100 = 10%."
+   },
+   {
+    "id": "u2z-5",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Factorii care influențează dizolvarea:",
+    "o": [
+     "culoare, gust",
+     "mărunțire, temperatură, agitare",
+     "doar presiune",
+     "doar timp"
+    ],
+    "a": 1,
+    "e": "Cei trei factori din manual."
+   },
+   {
+    "id": "u2z-6",
+    "at": "final",
+    "sec": "test",
+    "t": "num",
+    "q": "200 g de soluție 10%: md (g)?",
+    "a": 20,
+    "e": "10 · 200 / 100 = 20 g."
+   },
+   {
+    "id": "u2z-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Din 500 g soluție 4% se evaporă 100 g apă. Concentrația nouă (%):",
+    "o": [
+     "4",
+     "5",
+     "6",
+     "8"
+    ],
+    "a": 1,
+    "e": "md = 20 g; ms = 400 g; 5%."
+   },
+   {
+    "id": "u2z-8",
+    "at": "final",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Solul conține substanțe solide, lichide și gazoase.",
+    "a": true,
+    "e": "Minerale, humus; apă; aer."
+   }
+  ],
+  "unit": "chimie-7-u2"
+ },
+ "aerul": {
+  "title": "Aerul – amestec omogen",
+  "subject": "Chimie",
+  "url": "chimie-7/aerul.html",
+  "q": [
+   {
+    "id": "u2a-m1",
+    "at": "compozitie",
+    "sec": "compozitie",
+    "t": "mcq",
+    "q": "Gazul majoritar din aer este:",
+    "o": [
+     "oxigenul",
+     "azotul",
+     "argonul",
+     "dioxidul de carbon"
+    ],
+    "a": 1,
+    "e": "Azotul, aprox. 78%."
+   },
+   {
+    "id": "u2a-m2",
+    "at": "compozitie",
+    "sec": "compozitie",
+    "t": "tf",
+    "q": "Oxigenul arde în aer.",
+    "a": false,
+    "e": "Corect: oxigenul nu arde, dar întreține arderea."
+   },
+   {
+    "id": "u2a-m3",
+    "at": "importanta",
+    "sec": "importanta",
+    "t": "num",
+    "q": "Câți litri de oxigen sunt aprox. în 100 L de aer (21%)?",
+    "a": 21,
+    "e": "21% din 100 L."
+   },
+   {
+    "id": "u2a-m4",
+    "at": "poluare",
+    "sec": "poluare",
+    "t": "mcq",
+    "q": "Sursă naturală de poluare a aerului:",
+    "o": [
+     "eșapamentul",
+     "erupția vulcanică",
+     "îngrășămintele",
+     "ciment"
+    ],
+    "a": 1,
+    "e": "Vulcanii emit cenușă și gaze."
+   },
+   {
+    "id": "u2a-m5",
+    "at": "poluare",
+    "sec": "poluare",
+    "t": "tf",
+    "q": "Plantarea copacilor ajută la diminuarea poluării.",
+    "a": true,
+    "e": "Plantele consumă dioxid de carbon și eliberează oxigen."
+   },
+   {
+    "id": "u2a-1",
+    "at": "final",
+    "sec": "compozitie",
+    "t": "tf",
+    "q": "Aerul este un amestec omogen.",
+    "a": true,
+    "e": "Compoziția e aceeași peste tot."
+   },
+   {
+    "id": "u2a-2",
+    "at": "final",
+    "sec": "compozitie",
+    "t": "mcq",
+    "q": "Cine a arătat că aerul conține azot și oxigen?",
+    "o": [
+     "Dalton",
+     "Lavoisier",
+     "Berzelius",
+     "Mendeleev"
+    ],
+    "a": 1,
+    "e": "Chimistul francez Antoine Lavoisier."
+   },
+   {
+    "id": "u2a-3",
+    "at": "final",
+    "sec": "compozitie",
+    "t": "match",
+    "q": "Asociază gazul cu proprietatea.",
+    "pairs": [
+     [
+      "azot",
+      "nu arde și nu întreține arderea"
+     ],
+     [
+      "oxigen",
+      "întreține arderea"
+     ],
+     [
+      "argon",
+      "gaz rar, în cantitate mică"
+     ],
+     [
+      "dioxid de carbon",
+      "consumat de plante la fotosinteză"
+     ]
+    ],
+    "e": "Proprietăți ale gazelor din aer."
+   },
+   {
+    "id": "u2a-4",
+    "at": "final",
+    "sec": "compozitie",
+    "t": "mcq",
+    "q": "Lumânarea acoperită cu cilindrul se stinge pentru că:",
+    "o": [
+     "s-a consumat oxigenul",
+     "s-a consumat azotul",
+     "apa a stins-o",
+     "nu mai e lumină"
+    ],
+    "a": 0,
+    "e": "Arderea consumă oxigenul."
+   },
+   {
+    "id": "u2a-5",
+    "at": "final",
+    "sec": "importanta",
+    "t": "tf",
+    "q": "Animalele subacvatice respiră oxigen dizolvat în apă.",
+    "a": true,
+    "e": "Oxigen din aer și din fotosinteza plantelor acvatice."
+   },
+   {
+    "id": "u2a-6",
+    "at": "final",
+    "sec": "importanta",
+    "t": "num",
+    "q": "Câți litri de oxigen sunt aprox. în 500 L de aer (21%)?",
+    "a": 105,
+    "e": "500 · 21 / 100 = 105 L."
+   },
+   {
+    "id": "u2a-7",
+    "at": "final",
+    "sec": "poluare",
+    "t": "mcq",
+    "q": "Poluarea aerului este:",
+    "o": [
+     "eliminarea de poluanți în atmosferă",
+     "arderea lumânării",
+     "fotosinteza",
+     "dizolvarea gazelor"
+    ],
+    "a": 0,
+    "e": "Definiția din manual."
+   },
+   {
+    "id": "u2a-8",
+    "at": "final",
+    "sec": "poluare",
+    "t": "tf",
+    "q": "Gazele de eșapament sunt o sursă naturală de poluare.",
+    "a": false,
+    "e": "Corect: sunt sursă artificială (transporturi)."
+   }
+  ],
+  "unit": "chimie-7-u2"
+ },
  "amestecurile": {
   "title": "Substanțe pure și amestecuri. Puritate",
   "subject": "Chimie",
@@ -3887,6 +4222,180 @@ window.BANK = {
    }
   ],
   "unit": "chimie-7-u1"
+ },
+ "apa": {
+  "title": "Apa în natură. Rolul apei în organism",
+  "subject": "Chimie",
+  "url": "chimie-7/apa.html",
+  "q": [
+   {
+    "id": "u2c-m1",
+    "at": "natura",
+    "sec": "natura",
+    "t": "mcq",
+    "q": "Hidrosfera este învelișul de:",
+    "o": [
+     "aer",
+     "apă",
+     "roci",
+     "viață"
+    ],
+    "a": 1,
+    "e": "Învelișul de apă al planetei."
+   },
+   {
+    "id": "u2c-m2",
+    "at": "natura",
+    "sec": "natura",
+    "t": "tf",
+    "q": "Apa acumulează greu căldura și o cedează treptat.",
+    "a": true,
+    "e": "De aceea climatele maritime sunt blânde."
+   },
+   {
+    "id": "u2c-m3",
+    "at": "potabila",
+    "sec": "potabila",
+    "t": "tf",
+    "q": "Apa distilată conduce curentul electric.",
+    "a": false,
+    "e": "Corect: apa distilată nu conduce curentul."
+   },
+   {
+    "id": "u2c-m4",
+    "at": "potabila",
+    "sec": "potabila",
+    "t": "mcq",
+    "q": "Apa potabilă are temperatura de:",
+    "o": [
+     "7–15 °C",
+     "40–50 °C",
+     "−5 °C",
+     "90 °C"
+    ],
+    "a": 0,
+    "e": "Proprietăți ale apei potabile."
+   },
+   {
+    "id": "u2c-m5",
+    "at": "organism",
+    "sec": "organism",
+    "t": "num",
+    "q": "Un adult de 100 kg: sângele e 7% din masă. Masa sângelui (kg)?",
+    "a": 7,
+    "e": "100 · 7 / 100 = 7 kg."
+   },
+   {
+    "id": "u2c-1",
+    "at": "final",
+    "sec": "natura",
+    "t": "mcq",
+    "q": "Apa din ghețari reprezintă din apa dulce aproximativ:",
+    "o": [
+     "7%",
+     "29%",
+     "70%",
+     "100%"
+    ],
+    "a": 2,
+    "e": "Cam 70%."
+   },
+   {
+    "id": "u2c-2",
+    "at": "final",
+    "sec": "natura",
+    "t": "tf",
+    "q": "Apele naturale sunt amestecuri.",
+    "a": true,
+    "e": "Conțin săruri, gaze, substanțe organice."
+   },
+   {
+    "id": "u2c-3",
+    "at": "final",
+    "sec": "natura",
+    "t": "mcq",
+    "q": "Care e sursă de oxigen pentru animalele acvatice?",
+    "o": [
+     "numai fotosinteza plantelor acvatice",
+     "oxigenul din aer dizolvat și fotosinteza plantelor acvatice",
+     "dioxidul de carbon",
+     "azotul"
+    ],
+    "a": 1,
+    "e": "Ambele surse."
+   },
+   {
+    "id": "u2c-4",
+    "at": "final",
+    "sec": "potabila",
+    "t": "mcq",
+    "q": "Densitatea apei distilate la 4 °C este:",
+    "o": [
+     "0,5 g/cm³",
+     "1 g/cm³",
+     "2 g/cm³",
+     "10 g/cm³"
+    ],
+    "a": 1,
+    "e": "ρ = 1 g/cm³."
+   },
+   {
+    "id": "u2c-5",
+    "at": "final",
+    "sec": "potabila",
+    "t": "match",
+    "q": "Asociază apa cu descrierea.",
+    "pairs": [
+     [
+      "apă potabilă",
+      "tratată, fără microorganisme și toxice"
+     ],
+     [
+      "apă distilată",
+      "obținută prin distilare, nu conduce curentul"
+     ],
+     [
+      "apă dură",
+      "are săruri de calciu și magneziu"
+     ]
+    ],
+    "e": "Tipuri de apă."
+   },
+   {
+    "id": "u2c-6",
+    "at": "final",
+    "sec": "organism",
+    "t": "mcq",
+    "q": "Cât din corpul uman e apă (aprox.)?",
+    "o": [
+     "20%",
+     "50%",
+     "70%",
+     "99%"
+    ],
+    "a": 2,
+    "e": "Aprox. 70%."
+   },
+   {
+    "id": "u2c-7",
+    "at": "final",
+    "sec": "organism",
+    "t": "num",
+    "q": "Un adult de 100 kg: sângele e 7% din masă. Masa sângelui (kg)?",
+    "a": 7,
+    "e": "100 · 7 / 100 = 7 kg."
+   },
+   {
+    "id": "u2c-8",
+    "at": "final",
+    "sec": "organism",
+    "t": "tf",
+    "q": "Apa menține temperatura constantă a organismului.",
+    "a": true,
+    "e": "Unul din rolurile apei."
+   }
+  ],
+  "unit": "chimie-7-u2"
  },
  "atomul": {
   "title": "Atom. Element chimic. Simbol chimic",
@@ -4080,168 +4589,6 @@ window.BANK = {
    }
   ],
   "unit": "chimie-7-u3"
- },
- "bazele": {
-  "title": "Baze",
-  "subject": "Chimie",
-  "url": "chimie-7/bazele.html",
-  "q": [
-   {
-    "id": "u5e-m1",
-    "at": "formula",
-    "sec": "formula",
-    "t": "mcq",
-    "q": "Formula hidroxidului de aluminiu:",
-    "o": [
-     "AlOH",
-     "Al(OH)₂",
-     "Al(OH)₃",
-     "Al₃OH"
-    ],
-    "a": 2,
-    "e": "Al (III) → trei grupe OH."
-   },
-   {
-    "id": "u5e-m2",
-    "at": "formula",
-    "sec": "formula",
-    "t": "num",
-    "q": "Masa molară a NaOH (Na = 23, O = 16, H = 1), în g/mol:",
-    "a": 40,
-    "e": "23 + 16 + 1 = 40."
-   },
-   {
-    "id": "u5e-m3",
-    "at": "apa",
-    "sec": "apa",
-    "t": "tf",
-    "q": "Cu(OH)₂ este solubil în apă.",
-    "a": false,
-    "e": "Corect: e insolubil."
-   },
-   {
-    "id": "u5e-m4",
-    "at": "apa",
-    "sec": "apa",
-    "t": "mcq",
-    "q": "Soda caustică este:",
-    "o": [
-     "NaCl",
-     "NaOH",
-     "HCl",
-     "CaO"
-    ],
-    "a": 1,
-    "e": "Hidroxid de sodiu."
-   },
-   {
-    "id": "u5e-1",
-    "at": "final",
-    "sec": "formula",
-    "t": "mcq",
-    "q": "Formula generală a bazelor este:",
-    "o": [
-     "M(OH)ₙ",
-     "HₙA",
-     "E₂Oₙ",
-     "MₙAₘ"
-    ],
-    "a": 0,
-    "e": "Metal + grupe OH."
-   },
-   {
-    "id": "u5e-2",
-    "at": "final",
-    "sec": "formula",
-    "t": "mcq",
-    "q": "Fe(OH)₃ se numește:",
-    "o": [
-     "hidroxid de fier (II)",
-     "hidroxid de fier (III)",
-     "oxid de fier (III)",
-     "hidrură de fier"
-    ],
-    "a": 1,
-    "e": "Valența fierului e III."
-   },
-   {
-    "id": "u5e-3",
-    "at": "final",
-    "sec": "formula",
-    "t": "tf",
-    "q": "Numărul grupelor OH dintr-o bază e egal cu valența metalului.",
-    "a": true,
-    "e": "Regula în cruce."
-   },
-   {
-    "id": "u5e-4",
-    "at": "final",
-    "sec": "formula",
-    "t": "num",
-    "q": "Masa molară a Ca(OH)₂ (Ca = 40), în g/mol:",
-    "a": 74,
-    "e": "40 + 2 · 17 = 74."
-   },
-   {
-    "id": "u5e-5",
-    "at": "final",
-    "sec": "apa",
-    "t": "tf",
-    "q": "NaOH arde pielea.",
-    "a": true,
-    "e": "Se folosesc mănuși și ochelari."
-   },
-   {
-    "id": "u5e-6",
-    "at": "final",
-    "sec": "apa",
-    "t": "match",
-    "q": "Asociază baza cu utilizarea.",
-    "pairs": [
-     [
-      "NaOH",
-      "fabricarea săpunului"
-     ],
-     [
-      "Ca(OH)₂",
-      "văruit"
-     ],
-     [
-      "Mg(OH)₂",
-      "medicament pentru stomac"
-     ],
-     [
-      "KOH",
-      "săpunuri lichide"
-     ]
-    ],
-    "e": "Utilizări ale bazelor."
-   },
-   {
-    "id": "u5e-7",
-    "at": "final",
-    "sec": "apa",
-    "t": "mcq",
-    "q": "Care e foarte solubil în apă?",
-    "o": [
-     "Fe(OH)₃",
-     "Cu(OH)₂",
-     "KOH",
-     "Al(OH)₃"
-    ],
-    "a": 2,
-    "e": "Hidroxizii alcalini."
-   },
-   {
-    "id": "u5e-8",
-    "at": "final",
-    "sec": "apa",
-    "t": "tf",
-    "q": "Soluțiile de baze sunt alunecoase la atingere.",
-    "a": true,
-    "e": "Dar nu se ating în laborator."
-   }
-  ]
  },
  "calcule": {
   "title": "Calcule pe baza formulei chimice",
@@ -4586,6 +4933,155 @@ window.BANK = {
    }
   ],
   "unit": "chimie-7-u4"
+ },
+ "concentratia": {
+  "title": "Concentrația soluțiilor",
+  "subject": "Chimie",
+  "url": "chimie-7/concentratia.html",
+  "q": [
+   {
+    "id": "u2e-m1",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Soluția care conține masa maximă de dizolvat este:",
+    "o": [
+     "diluată",
+     "nesaturată",
+     "saturată",
+     "apoasă"
+    ],
+    "a": 2,
+    "e": "Saturată."
+   },
+   {
+    "id": "u2e-m2",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "O soluție se diluează adăugând solvent.",
+    "a": true,
+    "e": "Scade concentrația."
+   },
+   {
+    "id": "u2e-m3",
+    "at": "procent",
+    "sec": "procent",
+    "t": "num",
+    "q": "20 g de sare în 180 g de apă: concentrația (%)?",
+    "a": 10,
+    "e": "ms = 200 g; 20 / 200 · 100 = 10%."
+   },
+   {
+    "id": "u2e-m4",
+    "at": "procent",
+    "sec": "procent",
+    "t": "num",
+    "q": "Ce masă de sare (g) e în 200 g de soluție de 5%?",
+    "a": 10,
+    "e": "5 · 200 / 100 = 10 g."
+   },
+   {
+    "id": "u2e-m5",
+    "at": "formula",
+    "sec": "formula",
+    "t": "num",
+    "q": "Peste 100 g de soluție de 10% se adaugă 100 g de apă. Noua concentrație (%)?",
+    "a": 5,
+    "e": "md = 10 g; ms = 200 g; 5%."
+   },
+   {
+    "id": "u2e-1",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "Soluția nesaturată mai poate dizolva substanță.",
+    "a": true,
+    "e": "Până la saturație."
+   },
+   {
+    "id": "u2e-2",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Concentrăm o soluție prin:",
+    "o": [
+     "adăugare de solvent",
+     "evaporarea solventului",
+     "răcirea ei",
+     "agitare"
+    ],
+    "a": 1,
+    "e": "Îndepărtarea solventului."
+   },
+   {
+    "id": "u2e-3",
+    "at": "final",
+    "sec": "procent",
+    "t": "num",
+    "q": "40 g de zahăr în 160 g de apă: concentrația (%)?",
+    "a": 20,
+    "e": "ms = 200 g; 40 / 200 · 100 = 20%."
+   },
+   {
+    "id": "u2e-4",
+    "at": "final",
+    "sec": "procent",
+    "t": "num",
+    "q": "Ce masă de apă (g) conține 300 g de saramură cu 3% sare?",
+    "a": 291,
+    "e": "md = 9 g; m apă = 300 − 9 = 291 g."
+   },
+   {
+    "id": "u2e-5",
+    "at": "final",
+    "sec": "procent",
+    "t": "mcq",
+    "q": "Serul fiziologic are concentrația:",
+    "o": [
+     "0,9%",
+     "9%",
+     "90%",
+     "0,09%"
+    ],
+    "a": 0,
+    "e": "0,9% sare în apă distilată."
+   },
+   {
+    "id": "u2e-6",
+    "at": "final",
+    "sec": "formula",
+    "t": "num",
+    "q": "Amesteci 100 g soluție 10% cu 100 g soluție 30%. Concentrația finală (%)?",
+    "a": 20,
+    "e": "md = 10 + 30 = 40 g; ms = 200 g; 20%."
+   },
+   {
+    "id": "u2e-7",
+    "at": "final",
+    "sec": "formula",
+    "t": "tf",
+    "q": "La diluarea cu apă, masa de dizolvat rămâne aceeași.",
+    "a": true,
+    "e": "Crește doar masa soluției."
+   },
+   {
+    "id": "u2e-8",
+    "at": "final",
+    "sec": "procent",
+    "t": "mcq",
+    "q": "Formula concentrației procentuale masice este:",
+    "o": [
+     "c = ms / md · 100",
+     "c = md / ms · 100",
+     "c = md · ms",
+     "c = md + ms"
+    ],
+    "a": 1,
+    "e": "c = md / ms · 100."
+   }
+  ],
+  "unit": "chimie-7-u2"
  },
  "fenomenele": {
   "title": "Fenomene fizice și fenomene chimice",
@@ -5974,189 +6470,6 @@ window.BANK = {
   ],
   "unit": "chimie-7-u1"
  },
- "metale-nemetale": {
-  "title": "Metale și nemetale. Aliaje",
-  "subject": "Chimie",
-  "url": "chimie-7/metale-nemetale.html",
-  "q": [
-   {
-    "id": "u5b-m1",
-    "at": "metale",
-    "sec": "metale",
-    "t": "mcq",
-    "q": "Metalul lichid la temperatura camerei este:",
-    "o": [
-     "aluminiul",
-     "mercurul",
-     "fierul",
-     "aurul"
-    ],
-    "a": 1,
-    "e": "Mercurul."
-   },
-   {
-    "id": "u5b-m2",
-    "at": "metale",
-    "sec": "metale",
-    "t": "tf",
-    "q": "Cuprul este alb-argintiu.",
-    "a": false,
-    "e": "Corect: cuprul e arămiu."
-   },
-   {
-    "id": "u5b-m3",
-    "at": "nemetale",
-    "sec": "nemetale",
-    "t": "mcq",
-    "q": "Singurul nemetal lichid:",
-    "o": [
-     "clorul",
-     "bromul",
-     "iodul",
-     "sulful"
-    ],
-    "a": 1,
-    "e": "Bromul."
-   },
-   {
-    "id": "u5b-m4",
-    "at": "aliaje",
-    "sec": "aliaje",
-    "t": "mcq",
-    "q": "Bronzul este aliajul cuprului cu:",
-    "o": [
-     "staniul",
-     "fierul",
-     "zincul",
-     "plumbul"
-    ],
-    "a": 0,
-    "e": "Cu + Sn."
-   },
-   {
-    "id": "u5b-m5",
-    "at": "aliaje",
-    "sec": "aliaje",
-    "t": "num",
-    "q": "Un aliaj de 500 g are 80% fier. Câte grame de fier (g)?",
-    "a": 400,
-    "e": "80 · 500 / 100 = 400 g."
-   },
-   {
-    "id": "u5b-1",
-    "at": "final",
-    "sec": "metale",
-    "t": "mcq",
-    "q": "Sunt metale ușoare:",
-    "o": [
-     "litiu, magneziu, aluminiu",
-     "plumb, nichel",
-     "aur, platină",
-     "mercur, osmiu"
-    ],
-    "a": 0,
-    "e": "Densitate sub 5 g/cm³."
-   },
-   {
-    "id": "u5b-2",
-    "at": "final",
-    "sec": "metale",
-    "t": "tf",
-    "q": "Metalele sunt insolubile în apă.",
-    "a": true,
-    "e": "Și în alți solvenți."
-   },
-   {
-    "id": "u5b-3",
-    "at": "final",
-    "sec": "metale",
-    "t": "mcq",
-    "q": "Ductil înseamnă că metalul:",
-    "o": [
-     "se face foi",
-     "se trage în fire",
-     "se topește ușor",
-     "se dizolvă"
-    ],
-    "a": 1,
-    "e": "Maleabil = foi."
-   },
-   {
-    "id": "u5b-4",
-    "at": "final",
-    "sec": "nemetale",
-    "t": "tf",
-    "q": "Grafitul conduce curentul electric.",
-    "a": true,
-    "e": "Excepția dintre nemetale."
-   },
-   {
-    "id": "u5b-5",
-    "at": "final",
-    "sec": "nemetale",
-    "t": "match",
-    "q": "Asociază nemetalul cu culoarea.",
-    "pairs": [
-     [
-      "sulf",
-      "galben"
-     ],
-     [
-      "iod",
-      "violet"
-     ],
-     [
-      "clor",
-      "galben-verzui"
-     ],
-     [
-      "brom",
-      "brun-roșcat"
-     ]
-    ],
-    "e": "Culori de reținut."
-   },
-   {
-    "id": "u5b-6",
-    "at": "final",
-    "sec": "aliaje",
-    "t": "mcq",
-    "q": "Duraluminiul se folosește la:",
-    "o": [
-     "avioane",
-     "monede",
-     "baloane",
-     "chibrituri"
-    ],
-    "a": 0,
-    "e": "Aliaj dur și ușor."
-   },
-   {
-    "id": "u5b-7",
-    "at": "final",
-    "sec": "aliaje",
-    "t": "tf",
-    "q": "Prin aliere crește rezistența la acțiunea mediului.",
-    "a": true,
-    "e": "Și duritatea; scade temperatura de topire."
-   },
-   {
-    "id": "u5b-8",
-    "at": "final",
-    "sec": "aliaje",
-    "t": "mcq",
-    "q": "Oțelul este aliajul fierului cu:",
-    "o": [
-     "carbon",
-     "staniu",
-     "cupru",
-     "aluminiu"
-    ],
-    "a": 0,
-    "e": "Fier + carbon."
-   }
-  ]
- },
  "metalele": {
   "title": "Metale. Formarea ionilor pozitivi",
   "subject": "Chimie",
@@ -6709,174 +7022,6 @@ window.BANK = {
   ],
   "unit": "chimie-7-u4"
  },
- "oxizii": {
-  "title": "Oxizi",
-  "subject": "Chimie",
-  "url": "chimie-7/oxizii.html",
-  "q": [
-   {
-    "id": "u5d-m1",
-    "at": "formula",
-    "sec": "formula",
-    "t": "mcq",
-    "q": "Formula oxidului de sodiu este:",
-    "o": [
-     "NaO",
-     "Na₂O",
-     "NaO₂",
-     "Na₂O₂"
-    ],
-    "a": 1,
-    "e": "Na (I), O (II) → Na₂O."
-   },
-   {
-    "id": "u5d-m2",
-    "at": "formula",
-    "sec": "formula",
-    "t": "tf",
-    "q": "CO₂ se obține din C₂O₄ prin simplificare.",
-    "a": true,
-    "e": "Indicii se simplifică prin 2."
-   },
-   {
-    "id": "u5d-m3",
-    "at": "mase",
-    "sec": "mase",
-    "t": "num",
-    "q": "Raportul de mase în CaO e Ca : O = x : 2. Cât e x?",
-    "a": 5,
-    "e": "40 : 16 = 5 : 2."
-   },
-   {
-    "id": "u5d-m4",
-    "at": "micsti",
-    "sec": "micsti",
-    "t": "mcq",
-    "q": "Fe₃O₄ este un oxid:",
-    "o": [
-     "acid",
-     "mixt",
-     "bazic",
-     "neutru"
-    ],
-    "a": 1,
-    "e": "FeO · Fe₂O₃."
-   },
-   {
-    "id": "u5d-1",
-    "at": "final",
-    "sec": "formula",
-    "t": "mcq",
-    "q": "Formula oxidului de fier (III):",
-    "o": [
-     "FeO",
-     "Fe₂O₃",
-     "Fe₃O₂",
-     "Fe₂O"
-    ],
-    "a": 1,
-    "e": "Fe (III), O (II) → Fe₂O₃."
-   },
-   {
-    "id": "u5d-2",
-    "at": "final",
-    "sec": "formula",
-    "t": "tf",
-    "q": "Oxigenul din oxizi are valența II.",
-    "a": true,
-    "e": "Regula în cruce se bazează pe valență."
-   },
-   {
-    "id": "u5d-3",
-    "at": "final",
-    "sec": "formula",
-    "t": "mcq",
-    "q": "SiO₂ se numește:",
-    "o": [
-     "oxid de sodiu",
-     "dioxid de siliciu",
-     "oxid de sulf",
-     "siliciură"
-    ],
-    "a": 1,
-    "e": "Nisipul."
-   },
-   {
-    "id": "u5d-4",
-    "at": "final",
-    "sec": "mase",
-    "t": "num",
-    "q": "Câte grame de calciu sunt în 56 g de CaO? (Ca = 40, O = 16)",
-    "a": 40,
-    "e": "56 − 16 = 40 g."
-   },
-   {
-    "id": "u5d-5",
-    "at": "final",
-    "sec": "mase",
-    "t": "mcq",
-    "q": "Raportul de mase C : O în CO₂ (C = 12, O = 16) este:",
-    "o": [
-     "3 : 8",
-     "1 : 2",
-     "3 : 4",
-     "12 : 16"
-    ],
-    "a": 0,
-    "e": "12 : 32 = 3 : 8."
-   },
-   {
-    "id": "u5d-6",
-    "at": "final",
-    "sec": "micsti",
-    "t": "tf",
-    "q": "H₂SO₄ este un oxid.",
-    "a": false,
-    "e": "Corect: e un acid, cu trei elemente."
-   },
-   {
-    "id": "u5d-7",
-    "at": "final",
-    "sec": "micsti",
-    "t": "match",
-    "q": "Asociază oxidul cu utilizarea.",
-    "pairs": [
-     [
-      "CaO",
-      "var nestins"
-     ],
-     [
-      "SiO₂",
-      "nisip, sticlă"
-     ],
-     [
-      "Fe₂O₃",
-      "rugină"
-     ],
-     [
-      "CO₂",
-      "băuturi acidulate"
-     ]
-    ],
-    "e": "Oxizi folosiți."
-   },
-   {
-    "id": "u5d-8",
-    "at": "final",
-    "sec": "micsti",
-    "t": "mcq",
-    "q": "Fe₃O₄ conține:",
-    "o": [
-     "FeO și Fe₂O₃",
-     "doar Fe₂O₃",
-     "doar FeO",
-     "Fe și O₂"
-    ],
-    "a": 0,
-    "e": "Oxid mixt."
-   }
-  ]
- },
  "proprietatile": {
   "title": "Proprietăți ale substanțelor",
   "subject": "Chimie",
@@ -7233,341 +7378,356 @@ window.BANK = {
   ],
   "unit": "chimie-7-u1"
  },
- "substante-compuse": {
-  "title": "Substanțe compuse. Clasificare",
+ "solul": {
+  "title": "Solul – amestec eterogen",
   "subject": "Chimie",
-  "url": "chimie-7/substante-compuse.html",
+  "url": "chimie-7/solul.html",
   "q": [
    {
-    "id": "u5c-m1",
-    "at": "obtinere",
-    "sec": "obtinere",
+    "id": "u2b-m1",
+    "at": "compozitie",
+    "sec": "compozitie",
     "t": "mcq",
-    "q": "Magneziul arde cu flacără:",
+    "q": "Solul este un amestec:",
     "o": [
-     "roșie",
-     "albă, orbitoare",
-     "albastră",
-     "verde"
+     "omogen",
+     "eterogen",
+     "pur",
+     "gazos"
     ],
     "a": 1,
-    "e": "Observația din experiment."
+    "e": "Compoziția diferă de la un loc la altul."
    },
    {
-    "id": "u5c-m2",
-    "at": "obtinere",
-    "sec": "obtinere",
+    "id": "u2b-m2",
+    "at": "compozitie",
+    "sec": "compozitie",
     "t": "tf",
-    "q": "Oxidul de magneziu este un solid alb.",
+    "q": "Humusul provine din resturi vegetale și animale descompuse.",
     "a": true,
-    "e": "Pulbere albă."
+    "e": "Substanță organică."
    },
    {
-    "id": "u5c-m3",
-    "at": "clase",
-    "sec": "clase",
+    "id": "u2b-m3",
+    "at": "compozitie",
+    "sec": "compozitie",
     "t": "mcq",
-    "q": "Formula generală a acizilor este:",
+    "q": "Care e componentă minerală a solului?",
     "o": [
-     "E₂Oₙ",
-     "M(OH)ₙ",
-     "HₙA",
-     "MₙAₘ"
-    ],
-    "a": 2,
-    "e": "Hidrogen + radical acid."
-   },
-   {
-    "id": "u5c-m4",
-    "at": "clase",
-    "sec": "clase",
-    "t": "mcq",
-    "q": "NaCl este:",
-    "o": [
-     "oxid",
-     "bază",
-     "acid",
-     "sare"
-    ],
-    "a": 3,
-    "e": "Metal + radical Cl."
-   },
-   {
-    "id": "u5c-1",
-    "at": "final",
-    "sec": "obtinere",
-    "t": "tf",
-    "q": "Proprietățile unui compus diferă de ale elementelor lui.",
-    "a": true,
-    "e": "Oxidul de magneziu e alb, spre deosebire de magneziu și oxigen."
-   },
-   {
-    "id": "u5c-2",
-    "at": "final",
-    "sec": "obtinere",
-    "t": "mcq",
-    "q": "La arderea magneziului are loc:",
-    "o": [
-     "doar topire",
-     "reacție cu oxigenul",
-     "dizolvare",
-     "evaporare"
+     "humusul",
+     "calcarul",
+     "apa",
+     "aerul"
     ],
     "a": 1,
-    "e": "Reacție chimică."
+    "e": "Calcar, cuarț, gips etc."
    },
    {
-    "id": "u5c-3",
+    "id": "u2b-m4",
+    "at": "protejare",
+    "sec": "protejare",
+    "t": "num",
+    "q": "Pădurea dă de 10 ori mai mult oxigen decât porumbul. Ce suprafață de porumb înlocuiește 50 m² de pădure (m²)?",
+    "a": 500,
+    "e": "10 · 50 = 500 m²."
+   },
+   {
+    "id": "u2b-1",
     "at": "final",
-    "sec": "clase",
+    "sec": "compozitie",
+    "t": "tf",
+    "q": "Solul conține substanțe solide, lichide și gazoase.",
+    "a": true,
+    "e": "Minerale și humus; apă; aer."
+   },
+   {
+    "id": "u2b-2",
+    "at": "final",
+    "sec": "compozitie",
+    "t": "mcq",
+    "q": "Componenta cea mai valoroasă a solului este:",
+    "o": [
+     "nisipul",
+     "humusul",
+     "apa",
+     "cuarțul"
+    ],
+    "a": 1,
+    "e": "Humusul."
+   },
+   {
+    "id": "u2b-3",
+    "at": "final",
+    "sec": "compozitie",
     "t": "match",
-    "q": "Asociază formula generală cu clasa.",
+    "q": "Asociază componenta cu starea ei.",
     "pairs": [
      [
-      "E₂Oₙ",
-      "oxizi"
+      "substanțe minerale",
+      "solidă"
      ],
      [
-      "M(OH)ₙ",
-      "baze"
+      "soluții din sol",
+      "lichidă"
      ],
      [
-      "HₙA",
-      "acizi"
-     ],
-     [
-      "MₙAₘ",
-      "săruri"
+      "aer din sol",
+      "gazoasă"
      ]
     ],
-    "e": "Cele patru clase."
+    "e": "Solul are toate cele trei stări."
    },
    {
-    "id": "u5c-4",
+    "id": "u2b-4",
     "at": "final",
-    "sec": "clase",
+    "sec": "compozitie",
     "t": "mcq",
-    "q": "Care e acid?",
+    "q": "Apa din sol:",
     "o": [
-     "CuO",
-     "NaOH",
-     "H₂SO₄",
-     "CoCl₂"
-    ],
-    "a": 2,
-    "e": "Hidrogen + radical SO₄."
-   },
-   {
-    "id": "u5c-5",
-    "at": "final",
-    "sec": "clase",
-    "t": "mcq",
-    "q": "Care e oxid?",
-    "o": [
-     "Fe₂O₃",
-     "Ni(OH)₂",
-     "HCl",
-     "PbI₂"
+     "conține săruri, substanțe organice și gaze dizolvate",
+     "e mereu pură",
+     "nu există",
+     "e gaz"
     ],
     "a": 0,
-    "e": "Fier + oxigen."
+    "e": "Formează soluții, mijloc de transport."
    },
    {
-    "id": "u5c-6",
+    "id": "u2b-5",
     "at": "final",
-    "sec": "clase",
+    "sec": "compozitie",
     "t": "tf",
-    "q": "Bazele conțin grupe hidroxid (OH).",
+    "q": "Solul rezultă din interacțiunea litosferă–hidrosferă–atmosferă–biosferă.",
     "a": true,
-    "e": "M(OH)ₙ."
+    "e": "Definiția din manual."
    },
    {
-    "id": "u5c-7",
+    "id": "u2b-6",
     "at": "final",
-    "sec": "clase",
+    "sec": "protejare",
+    "t": "num",
+    "q": "Ce suprafață de porumb (m²) înlocuiește oxigenul a 120 m² de pădure?",
+    "a": 1200,
+    "e": "10 · 120 = 1200 m²."
+   },
+   {
+    "id": "u2b-7",
+    "at": "final",
+    "sec": "protejare",
     "t": "mcq",
-    "q": "PbI₂ este:",
+    "q": "Poluarea solului:",
     "o": [
-     "oxid",
-     "bază",
-     "acid",
-     "sare"
+     "îi îmbunătățește calitățile",
+     "îi deteriorează calitățile",
+     "nu are efect",
+     "îl transformă în apă"
     ],
-    "a": 3,
-    "e": "Plumb + radical I."
+    "a": 1,
+    "e": "Duce la deteriorarea calităților."
    },
    {
-    "id": "u5c-8",
+    "id": "u2b-8",
     "at": "final",
-    "sec": "clase",
-    "t": "tf",
-    "q": "Toți oxizii conțin hidrogen.",
-    "a": false,
-    "e": "Corect: oxizii conțin oxigen și un alt element."
+    "sec": "compozitie",
+    "t": "mcq",
+    "q": "Gips, sare gemă și caolin sunt:",
+    "o": [
+     "substanțe organice",
+     "substanțe minerale",
+     "gaze",
+     "microorganisme"
+    ],
+    "a": 1,
+    "e": "Substanțe minerale."
    }
-  ]
+  ],
+  "unit": "chimie-7-u2"
  },
- "substante-simple": {
-  "title": "Substanțe simple",
+ "solutiile": {
+  "title": "Soluții",
   "subject": "Chimie",
-  "url": "chimie-7/substante-simple.html",
+  "url": "chimie-7/solutiile.html",
   "q": [
    {
-    "id": "u5a-m1",
-    "at": "simple",
-    "sec": "simple",
+    "id": "u2d-m1",
+    "at": "solutii",
+    "sec": "solutii",
     "t": "mcq",
-    "q": "Care e substanță simplă?",
+    "q": "În saramură, solvatul este:",
     "o": [
-     "CO₂",
-     "N₂",
-     "NH₃",
-     "H₂O"
+     "apa",
+     "sarea",
+     "aerul",
+     "iodul"
     ],
     "a": 1,
-    "e": "N₂ are doar azot."
+    "e": "Sarea se dizolvă în apă."
    },
    {
-    "id": "u5a-m2",
-    "at": "simple",
-    "sec": "simple",
+    "id": "u2d-m2",
+    "at": "solutii",
+    "sec": "solutii",
     "t": "tf",
-    "q": "Formula substanței simple clor este Cl₂.",
+    "q": "Dizolvarea este un fenomen fizic.",
     "a": true,
-    "e": "Moleculă cu doi atomi."
+    "e": "Compoziția substanțelor nu se schimbă."
    },
    {
-    "id": "u5a-m3",
-    "at": "alotropie",
-    "sec": "alotropie",
+    "id": "u2d-m3",
+    "at": "solutii",
+    "sec": "solutii",
     "t": "mcq",
-    "q": "Diamantul și grafitul sunt:",
+    "q": "Iodul se dizolvă în:",
     "o": [
-     "compuși",
-     "forme alotropice ale carbonului",
-     "săruri",
-     "oxizi"
+     "apă",
+     "alcool etilic",
+     "aer",
+     "nisip"
     ],
     "a": 1,
-    "e": "Alotropie."
+    "e": "Tinctura de iod: iod în alcool."
    },
    {
-    "id": "u5a-m4",
-    "at": "alotropie",
-    "sec": "alotropie",
-    "t": "num",
-    "q": "Câți moli sunt în 24 g de carbon (C = 12)?",
+    "id": "u2d-m4",
+    "at": "factori",
+    "sec": "factori",
+    "t": "tf",
+    "q": "Zahărul pudră se dizolvă mai repede decât zahărul cubic.",
+    "a": true,
+    "e": "Mărunțirea grăbește dizolvarea."
+   },
+   {
+    "id": "u2d-m5",
+    "at": "factori",
+    "sec": "factori",
+    "t": "mcq",
+    "q": "Care NU influențează viteza dizolvării?",
+    "o": [
+     "agitarea",
+     "temperatura",
+     "culoarea paharului",
+     "mărunțirea"
+    ],
     "a": 2,
-    "e": "n = 24 / 12 = 2 mol."
+    "e": "Cei trei factori sunt mărunțirea, temperatura, agitarea."
    },
    {
-    "id": "u5a-1",
+    "id": "u2d-1",
     "at": "final",
-    "sec": "simple",
+    "sec": "solutii",
     "t": "mcq",
-    "q": "Substanțele simple sunt formate din atomii:",
+    "q": "Soluția este un amestec:",
     "o": [
-     "a două elemente",
-     "unui singur element",
-     "mai multor substanțe",
-     "unui amestec"
+     "eterogen",
+     "omogen",
+     "pur",
+     "organic"
     ],
     "a": 1,
-    "e": "Definiția."
+    "e": "Omogen."
    },
    {
-    "id": "u5a-2",
+    "id": "u2d-2",
     "at": "final",
-    "sec": "simple",
-    "t": "tf",
-    "q": "Majoritatea elementelor se găsesc în natură în substanțe compuse.",
-    "a": true,
-    "e": "Câteva sunt libere (O, N, S, C, Ag, Au)."
-   },
-   {
-    "id": "u5a-3",
-    "at": "final",
-    "sec": "simple",
+    "sec": "solutii",
     "t": "match",
-    "q": "Asociază substanța cu formula.",
+    "q": "Asociază soluția cu solventul.",
     "pairs": [
      [
-      "fosfor",
-      "P₄"
+      "saramură",
+      "apă"
      ],
      [
-      "clor",
-      "Cl₂"
+      "tinctură de iod",
+      "alcool etilic"
      ],
      [
-      "cupru",
-      "Cu"
-     ],
-     [
-      "neon",
-      "Ne"
+      "apă carbogazoasă",
+      "apă (cu CO₂ dizolvat)"
      ]
     ],
-    "e": "Xₙ: n = 1, 2 sau 4."
+    "e": "Solventul e componenta în care se dizolvă celălalt."
    },
    {
-    "id": "u5a-4",
+    "id": "u2d-3",
     "at": "final",
-    "sec": "simple",
-    "t": "mcq",
-    "q": "Care substanță e compusă?",
-    "o": [
-     "Ag",
-     "FeS",
-     "O₂",
-     "P₄"
-    ],
-    "a": 1,
-    "e": "Fier și sulf."
-   },
-   {
-    "id": "u5a-5",
-    "at": "final",
-    "sec": "alotropie",
+    "sec": "solutii",
     "t": "tf",
-    "q": "Ozonul și oxigenul sunt forme alotropice ale aceluiași element.",
+    "q": "Serul fiziologic este o soluție de sare în apă distilată.",
     "a": true,
-    "e": "O₃ și O₂."
+    "e": "Concentrație 0,9%."
    },
    {
-    "id": "u5a-6",
+    "id": "u2d-4",
     "at": "final",
-    "sec": "alotropie",
+    "sec": "solutii",
     "t": "mcq",
-    "q": "Ozonul reține din radiațiile Soarelui:",
+    "q": "Soluția apoasă are solventul:",
     "o": [
-     "infraroșii",
-     "ultraviolete",
-     "vizibile",
-     "radio"
+     "alcoolul",
+     "apa",
+     "uleiul",
+     "aerul"
     ],
     "a": 1,
-    "e": "Filtru pentru ultraviolete."
+    "e": "Apoasă = apă."
    },
    {
-    "id": "u5a-7",
+    "id": "u2d-5",
     "at": "final",
-    "sec": "alotropie",
-    "t": "num",
-    "q": "Câți moli de carbon (C = 12) sunt în 12 g?",
+    "sec": "factori",
+    "t": "mcq",
+    "q": "În apă caldă zahărul se dizolvă:",
+    "o": [
+     "mai greu",
+     "mai repede",
+     "la fel",
+     "deloc"
+    ],
     "a": 1,
-    "e": "12 / 12 = 1 mol."
+    "e": "Creșterea temperaturii grăbește dizolvarea solidelor."
    },
    {
-    "id": "u5a-8",
+    "id": "u2d-6",
     "at": "final",
-    "sec": "alotropie",
+    "sec": "factori",
     "t": "tf",
-    "q": "Diamantul conduce curentul electric.",
-    "a": false,
-    "e": "Corect: grafitul conduce curentul; diamantul, nu."
+    "q": "Agitarea mărește viteza de deplasare a particulelor.",
+    "a": true,
+    "e": "Și desprinderea lor din solid."
+   },
+   {
+    "id": "u2d-7",
+    "at": "final",
+    "sec": "factori",
+    "t": "mcq",
+    "q": "Apa și iodul formează un amestec:",
+    "o": [
+     "omogen",
+     "eterogen",
+     "pur",
+     "gazos"
+    ],
+    "a": 1,
+    "e": "Iodul nu se dizolvă în apă."
+   },
+   {
+    "id": "u2d-8",
+    "at": "final",
+    "sec": "solutii",
+    "t": "mcq",
+    "q": "Oțetul conține:",
+    "o": [
+     "acid acetic și apă",
+     "iod și alcool",
+     "sare și apă",
+     "zahăr și apă"
+    ],
+    "a": 0,
+    "e": "Acidul acetic e dizolvatul."
    }
-  ]
+  ],
+  "unit": "chimie-7-u2"
  },
  "substantele-in-natura": {
   "title": "Recapitulare: Chimia și viața. Substanțele în natură",
@@ -43369,4 +43529,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
