@@ -1,0 +1,105 @@
+slug: look-and-expressions
+titlu: "Photostory and Phrases for fluency"
+eticheta: "Limba engleză · Unitatea 3 · Lecția 9 din 12"
+intrebare: "Cum spui „nu e mare lucru” sau „stai puțin” ca un vorbitor nativ?"
+intro: "**Photostory + WordWise + Phrases for fluency**: o mini-poveste scrisă de noi (patru prieteni văd un om fără adăpost în drum spre școală), verbe cu *look* (*look at, look after, look for, look up, look into*) și expresii (*not a big deal, to be honest, I know what you mean, Hang on!, though*). Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Phrases for fluency și phrasal verbs cu look în engleză, clasa a VII-a: look at/after/for/up/into, expresii (to be honest, not a big deal, Hang on) și o mini-poveste."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un balon de vorbire"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="60" y="80" width="200" height="130" rx="22" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M110 210l-10 50 50-40" fill="#fff" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/><rect x="170" y="190" width="170" height="110" rx="22" fill="#b4530a"/><path d="M100 130h120M100 165h80" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "„Look after” înseamnă…"
+  variante: "a) a căuta · b) a avea grijă de · c) a privi"
+  raspuns: |
+    **b)** *Look after* = a avea grijă de. *Look for* = a căuta.
+sectiuni:
+- id: poveste
+  titlu: "Mini-povestea"
+  toc: Povestea
+  md: |
+    Text **scris de noi**:
+
+    :::box Four friends
+    ***Dan: Hey, look at that man on the bench! Mara: He was here yesterday too. Dan: So? It's not a big deal. Mara: He's got problems. Don't you care? Dan: To be honest, not very much. Mara: Hang on! Maybe he needs help. Let's look into it. Our school has a charity club. They look after people with no home. Dan: I know what you mean. OK, let's ask them.***
+    :::
+
+    [[lab look]]
+
+    [[mini]]
+- id: look
+  titlu: "Phrasal verbs cu „look”"
+  toc: Look
+  md: |
+    :::cards
+    ***look at*** = a privi
+    ***look after*** = a avea grijă de
+    ***look for*** = a căuta
+    ***look up*** = a căuta într-un dicționar / pe telefon
+    ***look into*** = a investiga
+    :::
+
+    :::rezolvat Exemplu rezolvat: alege
+    *Let’s ___ the word in the dictionary.*
+    - Cauți un cuvânt într-un dicționar: **look up**.
+    - Răspuns: ***look up***
+    :::
+
+    :::randul Rândul tău: completează
+    *She is looking ___ the baby.* (are grijă de)
+    raspuns: after
+    indiciu: Prepoziția.
+    rezolvare: ***after***
+    :::
+
+    [[mini]]
+- id: expresii
+  titlu: "Expresii"
+  toc: Expresii
+  md: |
+    :::cards
+    ***It’s not a big deal.*** = Nu e mare lucru.
+    ***To be honest, …*** = Sincer să fiu, …
+    ***I know what you mean.*** = Știu ce vrei să spui.
+    ***Hang on!*** = Stai puțin!
+    ***It’s not really our problem.*** = Nu e problema noastră.
+    ***…, though.*** = …, totuși.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**look at** = a privi; **look after** = a avea grijă de."
+- "**look for** = a căuta; **look up** = a căuta în dicționar."
+- "**look into** = a investiga."
+- "**not a big deal** = nu e mare lucru."
+- "**Hang on!** = Stai puțin!"
+greseli:
+- ["I'm looking at my keys (lost).", "I'm looking **for** my keys."]
+- ["She looks the baby.", "She looks **after** the baby."]
+glosar:
+- ["look at", "a privi"]
+- ["look after", "a avea grijă de"]
+- ["look for", "a căuta"]
+- ["look up", "a căuta (în dicționar)"]
+- ["look into", "a investiga"]
+- ["Hang on", "Stai puțin!"]
+- ["It's not a big deal", "Nu e mare lucru."]
+- ["To be honest,", "Sincer să fiu,"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 3. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [present-perfect-vs-past-simple.html, "Lecția anterioară: Grammar: Present perfect vs. past simple"]
+- [making-suggestions.html, "Lecția următoare: Functions: Making suggestions"]
+intrebari:
+- {id: "e3i-m1", at: poveste, sec: poveste, t: mcq, q: "De ce vorbesc prietenii?", o: ["au văzut un om fără adăpost", "au pierdut un tren", "au câștigat", "au făcut o temă"], a: 0, e: "Man."}
+- {id: "e3i-m2", at: poveste, sec: poveste, t: mcq, q: "Ce propune Mara?", o: ["să ceară ajutorul unui club caritabil", "să plece", "să uite", "să fugă"], a: 0, e: "Charity."}
+- {id: "e3i-m3", at: look, sec: look, t: mcq, q: "„Look after” înseamnă…", o: ["a avea grijă de", "a căuta", "a privi", "a investiga"], a: 0, e: "After."}
+- {id: "e3i-m4", at: look, sec: look, t: mcq, q: "„Look up” = ", o: ["a căuta în dicționar", "a privi în sus doar", "a pleca", "a avea grijă"], a: 0, e: "Up."}
+- {id: "e3i-m5", at: expresii, sec: expresii, t: mcq, q: "„Not a big deal” înseamnă…", o: ["nu e mare lucru", "e foarte important", "e periculos", "e ieftin"], a: 0, e: "Not a big deal."}
+- {id: "e3i-m6", at: expresii, sec: expresii, t: mcq, q: "„Hang on!” înseamnă…", o: ["Stai puțin!", "Pleacă!", "Fugi!", "Scrie!"], a: 0, e: "Hang on."}
+- {id: "e3i-1", at: final, sec: look, t: match, q: "Potrivește.", pairs: [["look at", "a privi"], ["look for", "a căuta"], ["look after", "a avea grijă de"], ["look into", "a investiga"]], e: "Look."}
+- {id: "e3i-2", at: final, sec: look, t: tf, q: "„Look for” = a căuta.", a: true, e: "Da."}
+- {id: "e3i-3", at: final, sec: expresii, t: tf, q: "„To be honest” înseamnă „sincer să fiu”.", a: true, e: "Da."}
+- {id: "e3i-4", at: final, sec: look, t: mcq, q: "„Hey, look ___ that man!”", o: ["at", "after", "up", "into"], a: 0, e: "At."}
+- {id: "e3i-5", at: final, sec: look, t: mcq, q: "„We need to look ___ why he is homeless.”", o: ["into", "for", "after", "at"], a: 0, e: "Into."}
+- {id: "e3i-6", at: final, sec: poveste, t: tf, q: "Dan e foarte îngrijorat la început.", a: false, e: "Nu prea."}
+- {id: "e3i-7", at: final, sec: expresii, t: mcq, q: "„I know what you mean.”", o: ["Știu ce vrei să spui.", "Nu știu.", "Pleacă.", "Sunt trist."], a: 0, e: "Know."}

@@ -1,0 +1,102 @@
+slug: ever-never
+titlu: "Grammar: Present perfect with ever / never"
+eticheta: "Limba engleză · Unitatea 3 · Lecția 5 din 12"
+intrebare: "„Ai mâncat vreodată ceva ciudat?” Cum întrebi cu „ever”?"
+intro: "**Grammar + Functions**: *present perfect with ever / never* și *talking about life experiences*. *Ever* = vreodată (în întrebări), *never* = niciodată. Pui întrebări și răspunzi: *Have you ever seen a snake? Yes, I have. / No, I haven’t.* Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Present perfect with ever / never în engleză, clasa a VII-a: Have you ever…?, răspunsuri scurte, never, dialoguri despre experiențe de viață și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un balon de vorbire"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="60" y="80" width="200" height="130" rx="22" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M110 210l-10 50 50-40" fill="#fff" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/><rect x="170" y="190" width="170" height="110" rx="22" fill="#b4530a"/><path d="M100 130h120M100 165h80" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "„Have you ever seen a snake?” Ce înseamnă „ever”?"
+  variante: "a) vreodată · b) ieri · c) mereu"
+  raspuns: |
+    **a)** *Ever* = vreodată, în întrebări.
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    :::cards
+    ***Have you ever seen a snake?*** = Ai văzut vreodată un șarpe?
+    ***Yes, I have.*** / ***No, I haven’t.***
+    ***I’ve never eaten snake.*** = Nu am mâncat niciodată șarpe.
+    ***ever / never*** stau între *have* și participiu.
+    :::
+
+    [[lab ever]]
+
+    [[mini]]
+- id: dialog
+  titlu: "Dialoguri"
+  toc: Dialoguri
+  md: |
+    :::box Dialog scris de noi
+    ***A: Have you ever been on television? B: No, I haven't. Have you? A: Yes, I have. It was a school programme. B: Have you ever won a prize? A: No, I've never won a prize. B: I've never won one either!***
+    :::
+
+    :::rezolvat Exemplu rezolvat: completează
+    *A: Have you ___ eaten a spider? B: No, I’ve ___ eaten one.*
+    - În întrebare: **ever**. În propoziție negativă: **never**.
+    - Răspuns: ***ever / never***
+    :::
+
+    :::randul Rândul tău: completează
+    *I’ve ___ been to the Olympic Games.* (niciodată)
+    raspuns: never
+    indiciu: Negație.
+    rezolvare: ***never***
+    :::
+
+    [[mini]]
+- id: cuvinte
+  titlu: "Cuvinte"
+  toc: Cuvinte
+  md: |
+    :::cards
+    ***ever*** = vreodată
+    ***never*** = niciodată
+    ***a prize*** = un premiu
+    ***a snake*** = un șarpe
+    ***television*** = televiziune
+    ***experience*** = experiență
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Have you ever + participiu?** = Ai … vreodată?"
+- "**ever** = vreodată (întrebări)."
+- "**never** = niciodată (propoziții)."
+- "**Yes, I have. / No, I haven't.**"
+- "**ever / never** stau după have."
+greseli:
+- ["I have ever broken an arm.", "I have **never** broken an arm."]
+- ["Have you ever went there?", "Have you ever **been** there?"]
+glosar:
+- ["Have you ever seen a snake", "Ai văzut vreodată un șarpe?"]
+- ["Yes, I have", "Da."]
+- ["No, I haven't", "Nu."]
+- ["I've never won a prize", "N-am câștigat niciodată un premiu."]
+- ["ever", "vreodată"]
+- ["never", "niciodată"]
+- ["a prize", "un premiu"]
+- ["on television", "la televizor"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 3. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [transport-and-travel.html, "Lecția anterioară: Vocabulary: Transport and travel verbs"]
+- [exploring-differences.html, "Lecția următoare: Train to exams: Exploring differences"]
+intrebari:
+- {id: "e3e-m1", at: regula, sec: regula, t: mcq, q: "„Ever” înseamnă…", o: ["vreodată", "niciodată", "mereu", "ieri"], a: 0, e: "Ever."}
+- {id: "e3e-m2", at: regula, sec: regula, t: mcq, q: "„Never” înseamnă…", o: ["niciodată", "vreodată", "azi", "des"], a: 0, e: "Never."}
+- {id: "e3e-m3", at: dialog, sec: dialog, t: mcq, q: "„Have you ___ been on television?”", o: ["ever", "never", "yesterday", "often"], a: 0, e: "Ever."}
+- {id: "e3e-m4", at: dialog, sec: dialog, t: mcq, q: "„I've ___ won a prize.” (negativ)", o: ["never", "ever", "yesterday", "still"], a: 0, e: "Never."}
+- {id: "e3e-m5", at: cuvinte, sec: cuvinte, t: mcq, q: "„A prize” înseamnă…", o: ["un premiu", "o mașină", "un animal", "o pagină"], a: 0, e: "Prize."}
+- {id: "e3e-m6", at: cuvinte, sec: cuvinte, t: mcq, q: "„A snake” înseamnă…", o: ["un șarpe", "o păsăre", "un tren", "o hartă"], a: 0, e: "Snake."}
+- {id: "e3e-1", at: final, sec: cuvinte, t: match, q: "Potrivește.", pairs: [["ever", "vreodată"], ["never", "niciodată"], ["snake", "șarpe"], ["prize", "premiu"]], e: "Cuvinte."}
+- {id: "e3e-2", at: final, sec: regula, t: tf, q: "„Ever” se folosește în întrebări.", a: true, e: "Da."}
+- {id: "e3e-3", at: final, sec: regula, t: tf, q: "După „never” pui „not”.", a: false, e: "Never e deja negativ."}
+- {id: "e3e-4", at: final, sec: dialog, t: mcq, q: "Răspuns scurt corect:", o: ["Yes, I have.", "Yes, I did.", "Yes, I am.", "Yes, I do."], a: 0, e: "Have."}
+- {id: "e3e-5", at: final, sec: dialog, t: mcq, q: "Care e corectă?", o: ["Have you ever been to Spain?", "Do you ever been to Spain?", "Are you ever to Spain?", "You ever have been Spain?"], a: 0, e: "Corectă."}
+- {id: "e3e-6", at: final, sec: dialog, t: tf, q: "„I've never eaten snake” = n-am mâncat niciodată șarpe.", a: true, e: "Da."}
+- {id: "e3e-7", at: final, sec: regula, t: mcq, q: "Poziția lui „ever” în „Have you ___ played tennis?”", o: ["ever, după have", "la final", "la început", "nu se pune"], a: 0, e: "Ever."}

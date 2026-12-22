@@ -1,0 +1,96 @@
+slug: travellers-tales
+titlu: "Recapitulare: Travellers' tales"
+eticheta: "Limba engleză · Unitatea 3 · Recapitulare"
+intrebare: "Cât de bine ții minte tot ce ai învățat despre călătorii?"
+intro: "**Recapitulare**: *Travellers’ tales*. Tabelul gramaticii (*present perfect, ever / never, present perfect vs. past simple*), transportul și verbele, propunerile și cum arată *Test yourself, Units 3 & 4* (vocabular, gramatică, scris, vorbit) cu link spre testele cu notă. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Recapitulare Unitatea 3, Travellers’ tales, engleză clasa a VII-a: present perfect, ever/never, present perfect vs. past simple, transport, propuneri, ce cere Test yourself."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o stea"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 50l45 95 105 12-78 70 22 103-94-54-94 54 22-103-78-70 105-12z" fill="#f0a05a" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "„I have visited Rome.” Ce timp e?"
+  variante: "a) present perfect · b) past simple · c) future"
+  raspuns: |
+    **a)** *Have visited* = present perfect: experiență fără moment.
+sectiuni:
+- id: tabel
+  titlu: "Tabelul unității"
+  toc: Tabelul
+  md: |
+    :::cards
+    ***Present perfect*** = have / has + participiu: experiență până acum.
+    ***ever / never*** = vreodată / niciodată.
+    ***Present perfect vs. past simple*** = fără moment / cu moment (yesterday, last year).
+    ***Transport*** = catch, miss, ride, drive, fly, take.
+    ***Suggestions*** = Let’s…, How about…?, Why don’t we…?
+    ***look*** = at, after, for, up, into.
+    :::
+
+    [[lab recap]]
+
+    [[mini]]
+- id: test
+  titlu: "Cum arată testul"
+  toc: Testul
+  md: |
+    *Test yourself, Units 3 & 4* are: **vocabular** (completezi cu *helicopter, trams, caught, missed, flew, ride, scooter* + materii), **gramatică** (pui cuvintele în ordine: *Have you ever been to Europe?*; găsești greșeala: *She has took → taken*), **scris** (un blog de 60 de cuvinte despre o experiență) și **vorbit**.
+
+    :::rezolvat Exemplu rezolvat: găsește greșeala
+    *She’s played football yesterday.*
+    - „Yesterday” cere past simple.
+    - Răspuns: ***She played football yesterday.***
+    :::
+
+    :::randul Rândul tău: completează
+    *She has ___ a lot of photos on holiday.* (take)
+    raspuns: taken
+    indiciu: Participiul lui „take”.
+    rezolvare: ***taken***
+    :::
+
+    [[mini]]
+- id: teste
+  titlu: "Testele cu notă"
+  toc: Teste
+  md: |
+    Acum încearcă **zece teste cu notă** (de la 1 la 10): [Teste recapitulative, unitatea 3](teste-u3.html).
+
+    [[mini]]
+pe_scurt:
+- "**have / has + participiu** = present perfect."
+- "**ever / never** cu present perfect."
+- "**yesterday, last year** → past simple."
+- "**catch / miss; ride / drive; fly**."
+- "**Let's…, How about…?, Why don't we…?**"
+greseli:
+- ["I have seen him yesterday.", "I **saw** him yesterday."]
+- ["She has took photos.", "She has **taken** photos."]
+glosar:
+- ["I've never been to Spain", "Nu am fost niciodată în Spania."]
+- ["I went there last year", "Am fost acolo anul trecut."]
+- ["catch the train", "a prinde trenul"]
+- ["miss the bus", "a pierde autobuzul"]
+- ["How about asking", "Ce-ar fi să întrebăm?"]
+- ["look after", "a avea grijă de"]
+- ["a minibus", "un microbuz"]
+- ["She has taken photos", "A făcut poze."]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 3. Exemplele și textele sunt scrise de noi."
+- "Manualul de limba engleză pentru clasa a VII-a, „Test yourself, Units 3 & 4”."
+linkuri_subsol:
+- [personal-profile.html, "Lecția anterioară: Writing: A personal profile"]
+- [teste-u3.html, "Teste recapitulative cu notă, unitatea 3"]
+intrebari:
+- {id: "e3z-m1", at: tabel, sec: tabel, t: mcq, q: "„She ___ (take) many photos.” (present perfect)", o: ["has taken", "took", "is taking", "takes"], a: 0, e: "Taken."}
+- {id: "e3z-m2", at: tabel, sec: tabel, t: mcq, q: "„I ___ (see) him yesterday.”", o: ["saw", "have seen", "see", "am seeing"], a: 0, e: "Saw."}
+- {id: "e3z-m3", at: tabel, sec: tabel, t: mcq, q: "„Have you ___ been to Europe?”", o: ["ever", "never", "yesterday", "often"], a: 0, e: "Ever."}
+- {id: "e3z-m4", at: tabel, sec: tabel, t: mcq, q: "Verb pentru motocicletă:", o: ["ride", "drive", "fly", "catch"], a: 0, e: "Ride."}
+- {id: "e3z-m5", at: test, sec: test, t: mcq, q: "Găsește greșeala: „I have ever broken an arm.”", o: ["ever → never", "arm → arms", "have → has", "broken → break"], a: 0, e: "Never."}
+- {id: "e3z-m6", at: test, sec: test, t: mcq, q: "Găsește greșeala: „She has took photos.”", o: ["took → taken", "has → have", "photos → photo", "she → he"], a: 0, e: "Taken."}
+- {id: "e3z-1", at: final, sec: tabel, t: match, q: "Potrivește.", pairs: [["catch", "a prinde"], ["miss", "a pierde"], ["drive", "a conduce"], ["fly", "a zbura"]], e: "Verbe."}
+- {id: "e3z-2", at: final, sec: tabel, t: tf, q: "Present perfect arată o experiență fără moment.", a: true, e: "Da."}
+- {id: "e3z-3", at: final, sec: test, t: mcq, q: "„We ___ the last train home and slept in the station.”", o: ["missed", "caught", "rode", "drove"], a: 0, e: "Missed."}
+- {id: "e3z-4", at: final, sec: test, t: mcq, q: "„He goes to work by ___ and lands on the roof.”", o: ["helicopter", "scooter", "tram", "bicycle"], a: 0, e: "Helicopter."}
+- {id: "e3z-5", at: final, sec: tabel, t: mcq, q: "„___ don't we ask the teacher?”", o: ["Why", "Let", "How", "Could"], a: 0, e: "Why."}
+- {id: "e3z-6", at: final, sec: test, t: tf, q: "La testul cu notă sunt zece teste.", a: true, e: "Da."}
+- {id: "e3z-7", at: final, sec: tabel, t: mcq, q: "„Look after” înseamnă…", o: ["a avea grijă de", "a căuta", "a privi", "a investiga"], a: 0, e: "After."}

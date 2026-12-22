@@ -1,0 +1,101 @@
+slug: travel-broadens-the-mind
+titlu: "Values: Travel broadens the mind"
+eticheta: "Limba engleză · Unitatea 3 · Lecția 2 din 12"
+intrebare: "Ce înveți despre tine când călătorești?"
+intro: "**Values**: *Travel broadens the mind* („călătoria îți lărgește mintea”). Trei valori: *self-improvement, not worrying about money, learning about other cultures*. Le potrivești cu comentarii și îți spui părerea. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Travel broadens the mind în engleză, clasa a VII-a: trei valori ale călătoriei (self-improvement, other cultures, money), comentarii de potrivit și vocabular."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un bec"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 60a90 90 0 0 1 50 165v40h-100v-40A90 90 0 0 1 200 60z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M160 290h80M170 320h60" stroke="#b4530a" stroke-width="12" stroke-linecap="round"/><path d="M200 140v60" stroke="#f0a05a" stroke-width="12" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Care e un lucru bun pe care îl poți învăța călătorind?"
+  variante: "a) să respecți alte culturi · b) să nu mai mănânci · c) nimic"
+  raspuns: |
+    **a)** Călătoria te ajută să înțelegi oameni diferiți.
+sectiuni:
+- id: comentarii
+  titlu: "Comentarii și valori"
+  toc: Valori
+  md: |
+    Comentarii scrise de noi despre călătoarea Nora:
+
+    :::cards
+    ***1. “She’s seen so many countries, so she probably understands all kinds of people.”*** = **learning about other cultures**
+    ***2. “She’s learned so many things, so she’s probably a better person.”*** = **self-improvement**
+    ***3. “It’s great that she lives without thinking about money all the time.”*** = **not worrying about money**
+    :::
+
+    [[lab valori]]
+
+    [[mini]]
+- id: exercitiu
+  titlu: "Exercițiu"
+  toc: Exercițiu
+  md: |
+    :::rezolvat Exemplu rezolvat: potrivește
+    *“I’ve learned to cook new dishes on my trip.”*
+    - Ai învățat ceva nou: te îmbunătățești.
+    - Răspuns: ***self-improvement***
+    :::
+
+    :::randul Rândul tău: completează
+    *“I’ve met people from many countries.” → learning about other ___*
+    raspuns: cultures
+    indiciu: Plural.
+    rezolvare: ***cultures***
+    :::
+
+    Discută: care dintre cele trei valori e mai importantă pentru tine și de ce? Nu există un singur răspuns.
+
+    [[mini]]
+- id: cuvinte
+  titlu: "Cuvinte"
+  toc: Cuvinte
+  md: |
+    :::cards
+    ***broaden*** = a lărgi
+    ***self-improvement*** = dezvoltare personală
+    ***culture*** = cultură
+    ***worry*** = a-și face griji
+    ***understand*** = a înțelege
+    ***value*** = valoare
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**travel broadens the mind** = călătoria lărgește mintea."
+- "**self-improvement** = dezvoltare personală."
+- "**learning about other cultures** = a învăța despre alte culturi."
+- "**not worrying about money** = fără griji de bani."
+- "**value** = valoare."
+greseli:
+- ["She is understand people.", "She **understands** people."]
+- ["a culturs", "a **culture** / cultures"]
+glosar:
+- ["broaden", "a lărgi"]
+- ["self-improvement", "dezvoltare personală"]
+- ["culture", "cultură"]
+- ["worry", "a-și face griji"]
+- ["understand", "a înțelege"]
+- ["value", "valoare"]
+- ["a traveller", "un călător"]
+- ["trip", "călătorie"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 3. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [non-stop-traveller.html, "Lecția anterioară: Reading: The non-stop traveller"]
+- [present-perfect-simple.html, "Lecția următoare: Grammar: Present perfect simple"]
+intrebari:
+- {id: "e3b-m1", at: comentarii, sec: comentarii, t: mcq, q: "„Learning about other cultures” înseamnă…", o: ["a învăța despre alte culturi", "a învăța doar matematică", "a gătit", "a sta acasă"], a: 0, e: "Cultures."}
+- {id: "e3b-m2", at: comentarii, sec: comentarii, t: mcq, q: "„Self-improvement” înseamnă…", o: ["dezvoltare personală", "a pierde", "a călători", "a dormi"], a: 0, e: "Self."}
+- {id: "e3b-m3", at: exercitiu, sec: exercitiu, t: mcq, q: "„I've learned a new skill” e…", o: ["self-improvement", "money", "culture", "sport"], a: 0, e: "Self."}
+- {id: "e3b-m4", at: exercitiu, sec: exercitiu, t: mcq, q: "„I've met people from many countries.”", o: ["other cultures", "self-improvement", "money", "mountains"], a: 0, e: "Cultures."}
+- {id: "e3b-m5", at: cuvinte, sec: cuvinte, t: mcq, q: "„Broaden” înseamnă…", o: ["a lărgi", "a îngusta", "a tăia", "a rupe"], a: 0, e: "Broaden."}
+- {id: "e3b-m6", at: cuvinte, sec: cuvinte, t: mcq, q: "„Value” înseamnă…", o: ["valoare", "preț", "minge", "bilet"], a: 0, e: "Value."}
+- {id: "e3b-1", at: final, sec: cuvinte, t: match, q: "Potrivește.", pairs: [["broaden", "a lărgi"], ["worry", "a-și face griji"], ["understand", "a înțelege"], ["culture", "cultură"]], e: "Cuvinte."}
+- {id: "e3b-2", at: final, sec: comentarii, t: tf, q: "„Not worrying about money” e o valoare din lecție.", a: true, e: "Da."}
+- {id: "e3b-3", at: final, sec: comentarii, t: tf, q: "Călătoria nu te poate ajuta să înțelegi oameni.", a: false, e: "Poate."}
+- {id: "e3b-4", at: final, sec: exercitiu, t: mcq, q: "Cine decide care valoare e mai importantă?", o: ["fiecare elev, cu motive", "profesorul", "nimeni", "calculatorul"], a: 0, e: "Opinie."}
+- {id: "e3b-5", at: final, sec: exercitiu, t: mcq, q: "„Worry” e un…", o: ["verb", "număr", "loc", "animal"], a: 0, e: "Verb."}
+- {id: "e3b-6", at: final, sec: exercitiu, t: tf, q: "La „valori” există un singur răspuns corect.", a: false, e: "Opinie."}
+- {id: "e3b-7", at: final, sec: cuvinte, t: mcq, q: "„Understand” înseamnă…", o: ["a înțelege", "a vedea", "a vinde", "a merge"], a: 0, e: "Understand."}
