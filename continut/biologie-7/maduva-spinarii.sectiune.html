@@ -1,0 +1,50 @@
+<div class="lab" id="lab-sectiune">
+<h3>Laborator: secțiune prin măduva spinării</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: atinge piesa</button></div>
+<div class="grid">
+<svg viewBox="0 0 400 320" role="img" aria-label="Secțiune transversală prin măduva spinării, cu substanța cenușie în formă de H, rădăcinile și nervul spinal">
+<g class="p" data-k="alba" tabindex="0" role="button" aria-label="substanța albă" style="cursor:pointer"><ellipse cx="170" cy="175" rx="140" ry="115" fill="#f4efe6" stroke="#9a8f7d" stroke-width="4"/></g>
+<g class="p" data-k="cenusie" tabindex="0" role="button" aria-label="substanța cenușie" style="cursor:pointer"><rect x="120" y="160" width="100" height="30" fill="#a9a396"/></g>
+<g class="p" data-k="post" tabindex="0" role="button" aria-label="coarne posterioare" style="cursor:pointer"><path d="M122 165 L108 90 L136 86 L150 165Z M190 165 L204 86 L232 90 L218 165Z" fill="#8f897c"/></g>
+<g class="p" data-k="ant" tabindex="0" role="button" aria-label="coarne anterioare" style="cursor:pointer"><path d="M118 185 C90 205 84 255 112 262 C138 266 150 225 150 185Z M190 185 C190 225 202 266 228 262 C256 255 250 205 222 185Z" fill="#c9742a"/></g>
+<g class="p" data-k="canal" tabindex="0" role="button" aria-label="canal cu lichid cefalorahidian" style="cursor:pointer"><circle cx="170" cy="175" r="9" fill="#4d9be6"/><circle cx="170" cy="175" r="24" fill="transparent"/></g>
+<g class="p" data-k="dorsala" tabindex="0" role="button" aria-label="rădăcina posterioară" style="cursor:pointer"><path d="M232 90 C262 56 300 60 330 110" fill="none" stroke="#2a9d4a" stroke-width="7" stroke-linecap="round"/><path d="M232 90 C262 56 300 60 330 110" fill="none" stroke="transparent" stroke-width="30"/></g>
+<g class="p" data-k="ganglion" tabindex="0" role="button" aria-label="ganglion spinal" style="cursor:pointer"><ellipse cx="288" cy="68" rx="20" ry="14" fill="#2a9d4a" stroke="#14532d" stroke-width="3"/><ellipse cx="288" cy="68" rx="30" ry="24" fill="transparent"/></g>
+<g class="p" data-k="ventrala" tabindex="0" role="button" aria-label="rădăcina anterioară" style="cursor:pointer"><path d="M228 262 C280 262 322 210 332 150" fill="none" stroke="#d6336c" stroke-width="7" stroke-linecap="round"/><path d="M228 262 C280 262 322 210 332 150" fill="none" stroke="transparent" stroke-width="30"/></g>
+<g class="p" data-k="nerv" tabindex="0" role="button" aria-label="nerv spinal" style="cursor:pointer"><path d="M330 110 L330 150 L388 130" fill="none" stroke="#7a4410" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/><path d="M330 110 L330 150 L388 130" fill="none" stroke="transparent" stroke-width="36"/></g>
+</svg>
+<div>
+<div class="out" aria-live="polite">Atinge o parte din secțiune. Sus e partea din spate (posterioară), jos cea din față (anterioară).</div>
+<div class="ctl-joc" style="display:none;margin-top:8px"><button class="nxt">Altă întrebare</button></div>
+</div>
+</div>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-sectiune'), out = lab.querySelector('.out');
+const T = {
+ alba: ['Substanța albă', 'La exterior; formată din <b>prelungirile neuronilor</b>, în cordoane (anterioare, laterale, posterioare), cu fascicule <b>ascendente</b> (urcă informații spre encefal) și <b>descendente</b> (coboară comenzi). Face funcția de <b>conducere</b>.'],
+ cenusie: ['Substanța cenușie', 'La interior, în formă de <b>H</b>; formată din <b>corpii neuronilor</b>. Face funcția <b>reflexă</b>.'],
+ post: ['Coarnele posterioare', 'Conțin neuroni <b>senzitivi</b> și neuroni de <b>asociație</b>.'],
+ ant: ['Coarnele anterioare', 'Conțin neuroni <b>motori</b>.'],
+ canal: ['Canalul central', 'Are <b>lichid cefalorahidian</b> (L.C.R.), cu rol de hrănire și protecție.'],
+ dorsala: ['Rădăcina posterioară (dorsală)', '<b>Senzitivă</b>: conduce informații de la piele și mușchi spre măduvă.'],
+ ganglion: ['Ganglionul spinal', 'Pe rădăcina posterioară; conține <b>neuroni senzitivi</b>.'],
+ ventrala: ['Rădăcina anterioară (ventrală)', '<b>Motorie</b>: conduce comenzi spre mușchi sau glande.'],
+ nerv: ['Nervul spinal', 'Rezultă din unirea celor două rădăcini: e <b>mixt</b> (fibre senzitive și motorii).']
+};
+const parts = lab.querySelectorAll('.p');
+let joc = false, tgt = null, ok = 0, tot = 0, first = true;
+const show = k => { out.innerHTML = '<b>' + T[k][0] + '.</b> ' + T[k][1]; parts.forEach(p => p.style.opacity = p.dataset.k === k ? 1 : .6); };
+const ask = () => { const ks = Object.keys(T); tgt = ks[Math.floor(Math.random() * ks.length)]; first = true; parts.forEach(p => p.style.opacity = 1); out.innerHTML = `<b>Întrebarea ${tot + 1}:</b> atinge <b>${T[tgt][0].toLowerCase()}</b>.`; };
+parts.forEach(p => { const f = () => { const k = p.dataset.k; if (!joc) return show(k);
+  if (k === tgt) { if (first) ok++; tot++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${T[k][1]} <i>(${ok} din ${tot} din prima încercare)</i>`; tgt = null; }
+  else if (tgt) { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu, asta e „${T[k][0].toLowerCase()}”.</span> Mai caută.`; } };
+  p.addEventListener('click', f); p.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); f(); } }); });
+lab.querySelector('.nxt').addEventListener('click', ask);
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+ lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); joc = b.dataset.m === 'joc';
+ lab.querySelector('.ctl-joc').style.display = joc ? 'block' : 'none';
+ if (joc) { ok = 0; tot = 0; ask(); } else { parts.forEach(p => p.style.opacity = 1); out.textContent = 'Atinge o parte din secțiune.'; } }));
+}
+</script>

@@ -1,6 +1,197 @@
 /* Generat de tools/build.py din fișierele YAML din continut. Nu edita direct.
    Id-urile întrebărilor nu se schimbă niciodată: de ele depinde repetarea salvată pe dispozitivele elevilor. */
 window.BANK = {
+ "alte-tipuri-reproducere": {
+  "title": "Alte tipuri de reproducere",
+  "subject": "Biologie",
+  "url": "biologie-7/alte-tipuri-reproducere.html",
+  "q": [
+   {
+    "id": "at-m1",
+    "at": "vegetativa",
+    "sec": "vegetativa",
+    "t": "mcq",
+    "q": "Cartoful se înmulțește vegetativ prin:",
+    "o": [
+     "bulbi",
+     "tuberculi",
+     "rizomi",
+     "spori"
+    ],
+    "a": 1,
+    "e": "Tuberculii sunt tulpini subterane; ceapa are bulb, căpșunul rizom."
+   },
+   {
+    "id": "at-m2",
+    "at": "vegetativa",
+    "sec": "vegetativa",
+    "t": "tf",
+    "q": "La altoire, planta fixată în pământ se numește portaltoi.",
+    "a": true,
+    "e": "Altoiul e partea îmbinată."
+   },
+   {
+    "id": "at-m3",
+    "at": "spori",
+    "sec": "spori",
+    "t": "mcq",
+    "q": "La ferigi, sporii se află în:",
+    "o": [
+     "capsula din vârful tulpiniței",
+     "sub pălărie",
+     "sori, pe fața inferioară a frunzelor",
+     "flori"
+    ],
+    "a": 2,
+    "e": "Sorii sunt grupări ruginii de sporangi."
+   },
+   {
+    "id": "at-m4",
+    "at": "spori",
+    "sec": "spori",
+    "t": "tf",
+    "q": "Mușchii formează spori în capsula din vârful tulpiniței.",
+    "a": true,
+    "e": "Capsula e locul sporilor la mușchi."
+   },
+   {
+    "id": "at-m5",
+    "at": "inmugurire",
+    "sec": "inmugurire",
+    "t": "mcq",
+    "q": "Drojdia de bere se înmulțește prin:",
+    "o": [
+     "înmugurire",
+     "butășire",
+     "altoire",
+     "marcotaj"
+    ],
+    "a": 0,
+    "e": "Celula face un mugur."
+   },
+   {
+    "id": "at-m6",
+    "at": "inmugurire",
+    "sec": "inmugurire",
+    "t": "num",
+    "q": "O bacterie se împarte la fiecare 20 de minute. Câte diviziuni au loc în 40 de minute?",
+    "a": 2,
+    "e": "40 : 20 = 2."
+   },
+   {
+    "id": "at-1",
+    "at": "final",
+    "sec": "vegetativa",
+    "t": "match",
+    "q": "Potrivește metoda cu exemplul.",
+    "pairs": [
+     [
+      "butășire",
+      "mușcata"
+     ],
+     [
+      "marcotaj",
+      "vița-de-vie"
+     ],
+     [
+      "tubercul",
+      "cartoful"
+     ],
+     [
+      "bulb",
+      "ceapa"
+     ]
+    ],
+    "e": "Exemple din lecție."
+   },
+   {
+    "id": "at-2",
+    "at": "final",
+    "sec": "vegetativa",
+    "t": "mcq",
+    "q": "Altoirea e folosită pentru:",
+    "o": [
+     "a obține fructe mai bune sau plante mai rezistente",
+     "a produce spori",
+     "a face drojdie",
+     "a face semințe"
+    ],
+    "a": 0,
+    "e": "Crește calitatea și rezistența."
+   },
+   {
+    "id": "at-3",
+    "at": "final",
+    "sec": "vegetativa",
+    "t": "tf",
+    "q": "Înmulțirea vegetativă poate fi și artificială, făcută de om.",
+    "a": true,
+    "e": "Butășirea și altoirea sunt exemple."
+   },
+   {
+    "id": "at-4",
+    "at": "final",
+    "sec": "spori",
+    "t": "mcq",
+    "q": "Sporii ciupercilor se formează:",
+    "o": [
+     "sub pălărie",
+     "în rădăcină",
+     "în floare",
+     "în fruct"
+    ],
+    "a": 0,
+    "e": "Sub pălăria ciupercilor."
+   },
+   {
+    "id": "at-5",
+    "at": "final",
+    "sec": "inmugurire",
+    "t": "tf",
+    "q": "Diviziunea celulară înlocuiește și celulele moarte la organismele pluricelulare.",
+    "a": true,
+    "e": "Asigură creșterea și înlocuirea celulelor."
+   },
+   {
+    "id": "at-6",
+    "at": "final",
+    "sec": "inmugurire",
+    "t": "match",
+    "q": "Potrivește organismul cu modul de înmulțire.",
+    "pairs": [
+     [
+      "drojdia",
+      "înmugurire"
+     ],
+     [
+      "bacteria",
+      "diviziune celulară"
+     ],
+     [
+      "feriga",
+      "spori"
+     ]
+    ],
+    "e": "Fiecare are modul ei."
+   },
+   {
+    "id": "at-7",
+    "at": "final",
+    "sec": "inmugurire",
+    "t": "mcq",
+    "q": "Fermentația drojdiei se folosește la:",
+    "o": [
+     "pâine și bere",
+     "altoire",
+     "polenizare",
+     "germinație"
+    ],
+    "a": 0,
+    "e": "Drojdia de bere la pâine și bere, cea de vin la vin."
+   }
+  ],
+  "unit": "biologie-7-u6"
+ },
  "articulatiile": {
   "title": "Articulații",
   "subject": "Biologie",
@@ -181,6 +372,627 @@ window.BANK = {
    }
   ],
   "unit": "biologie-7-u5"
+ },
+ "bioritmuri": {
+  "title": "Bioritmuri",
+  "subject": "Biologie",
+  "url": "biologie-7/bioritmuri.html",
+  "q": [
+   {
+    "id": "bi-m1",
+    "at": "bioritmuri",
+    "sec": "bioritmuri",
+    "t": "mcq",
+    "q": "Bioritmul care durează 24 de ore este:",
+    "o": [
+     "circadian",
+     "lunar",
+     "anual",
+     "săptămânal"
+    ],
+    "a": 0,
+    "e": "Alternanța somn–veghe."
+   },
+   {
+    "id": "bi-m2",
+    "at": "bioritmuri",
+    "sec": "bioritmuri",
+    "t": "tf",
+    "q": "Bioritmurile sunt determinate genetic și influențate de factorii de mediu.",
+    "a": true,
+    "e": "Așa spune lecția."
+   },
+   {
+    "id": "bi-m3",
+    "at": "sezoane",
+    "sec": "sezoane",
+    "t": "mcq",
+    "q": "Sezonul de trecere de la iarnă la primăvară se numește:",
+    "o": [
+     "prevernal",
+     "estival",
+     "serotinal",
+     "hiemal"
+    ],
+    "a": 0,
+    "e": "Prevernal."
+   },
+   {
+    "id": "bi-m4",
+    "at": "sezoane",
+    "sec": "sezoane",
+    "t": "tf",
+    "q": "Toamna frunzele se îngălbenesc pentru că scade cantitatea de clorofilă.",
+    "a": true,
+    "e": "Lumina e mai puțină."
+   },
+   {
+    "id": "bi-m5",
+    "at": "adaptari",
+    "sec": "adaptari",
+    "t": "mcq",
+    "q": "Migrația verticală a lupilor înseamnă că:",
+    "o": [
+     "coboară iarna la altitudini mai mici",
+     "zboară spre sud",
+     "hibernează",
+     "se îngroapă în mâl"
+    ],
+    "a": 0,
+    "e": "Caută hrană."
+   },
+   {
+    "id": "bi-m6",
+    "at": "adaptari",
+    "sec": "adaptari",
+    "t": "tf",
+    "q": "Păsările și mamiferele sunt homeoterme.",
+    "a": true,
+    "e": "Își mențin constantă temperatura corpului."
+   },
+   {
+    "id": "bi-1",
+    "at": "final",
+    "sec": "bioritmuri",
+    "t": "match",
+    "q": "Potrivește bioritmul cu exemplul.",
+    "pairs": [
+     [
+      "circadian",
+      "somn–veghe"
+     ],
+     [
+      "lunar",
+      "ciclul ovarian"
+     ],
+     [
+      "anual",
+      "migrația păsărilor"
+     ]
+    ],
+    "e": "După durata ciclului."
+   },
+   {
+    "id": "bi-2",
+    "at": "final",
+    "sec": "bioritmuri",
+    "t": "tf",
+    "q": "Ciclurile de 23, 28 și 33 de zile („biorhythm”) sunt confirmate științific.",
+    "a": false,
+    "e": "Studiile controlate nu le-au confirmat."
+   },
+   {
+    "id": "bi-3",
+    "at": "final",
+    "sec": "sezoane",
+    "t": "mcq",
+    "q": "Câte sezoane are anul în zonele temperate, după manual?",
+    "o": [
+     "două",
+     "patru",
+     "șase",
+     "opt"
+    ],
+    "a": 2,
+    "e": "Hiemal, prevernal, vernal, estival, serotinal, autumnal (patru anotimpuri)."
+   },
+   {
+    "id": "bi-4",
+    "at": "final",
+    "sec": "sezoane",
+    "t": "mcq",
+    "q": "Căderea frunzelor toamna este o adaptare la:",
+    "o": [
+     "scăderea cantității de lumină",
+     "creșterea temperaturii",
+     "lipsa apei din sol",
+     "vânt"
+    ],
+    "a": 0,
+    "e": "Fotosinteza se reduce."
+   },
+   {
+    "id": "bi-5",
+    "at": "final",
+    "sec": "adaptari",
+    "t": "mcq",
+    "q": "Care animal intră în letargie (somn de iarnă)?",
+    "o": [
+     "ursul",
+     "ariciul",
+     "liliacul",
+     "cocorul"
+    ],
+    "a": 0,
+    "e": "Își face rezerve de grăsime și se trezește din când în când."
+   },
+   {
+    "id": "bi-6",
+    "at": "final",
+    "sec": "adaptari",
+    "t": "tf",
+    "q": "Estivația este somnul de vară al unor animale din zone tropicale secetoase.",
+    "a": true,
+    "e": "Durează 2–5 luni."
+   },
+   {
+    "id": "bi-7",
+    "at": "final",
+    "sec": "adaptari",
+    "t": "match",
+    "q": "Potrivește animalul cu adaptarea.",
+    "pairs": [
+     [
+      "barza",
+      "migrație orizontală"
+     ],
+     [
+      "lupul",
+      "migrație verticală"
+     ],
+     [
+      "ariciul",
+      "hibernare"
+     ],
+     [
+      "ursul",
+      "letargie"
+     ]
+    ],
+    "e": "Adaptări la iarnă."
+   }
+  ],
+  "unit": "biologie-7-u7"
+ },
+ "encefalul": {
+  "title": "Encefalul",
+  "subject": "Biologie",
+  "url": "biologie-7/encefalul.html",
+  "q": [
+   {
+    "id": "en-m1",
+    "at": "trunchi",
+    "sec": "trunchi",
+    "t": "mcq",
+    "q": "Etajele trunchiului cerebral sunt:",
+    "o": [
+     "bulb rahidian, punte, mezencefal",
+     "frontal, parietal, occipital",
+     "vermis și două emisfere",
+     "talamus și hipotalamus"
+    ],
+    "a": 0,
+    "e": "Trunchiul are trei etaje: bulb rahidian, punte și mezencefal."
+   },
+   {
+    "id": "en-m2",
+    "at": "trunchi",
+    "sec": "trunchi",
+    "t": "tf",
+    "q": "Reflexul respirator se închide în trunchiul cerebral.",
+    "a": true,
+    "e": "Respirația, deglutiția, tusea, cardioinhibitorul sunt reflexe vitale ale trunchiului."
+   },
+   {
+    "id": "en-m3",
+    "at": "cerebel",
+    "sec": "cerebel",
+    "t": "mcq",
+    "q": "Cerebelul are rolul de a:",
+    "o": [
+     "coordona mișcările și menține echilibrul",
+     "produce hormoni",
+     "regla temperatura corpului",
+     "forma senzațiile"
+    ],
+    "a": 0,
+    "e": "Cerebelul: tonus muscular, coordonare, echilibru."
+   },
+   {
+    "id": "en-m4",
+    "at": "cerebel",
+    "sec": "cerebel",
+    "t": "tf",
+    "q": "Hipotalamusul controlează temperatura corpului.",
+    "a": true,
+    "e": "Reglează și foamea, setea, somnul; e numit „creier vegetativ”."
+   },
+   {
+    "id": "en-m5",
+    "at": "emisfere",
+    "sec": "emisfere",
+    "t": "mcq",
+    "q": "Aria văzului se află în lobul:",
+    "o": [
+     "frontal",
+     "parietal",
+     "temporal",
+     "occipital"
+    ],
+    "a": 3,
+    "e": "Ochi – lob occipital."
+   },
+   {
+    "id": "en-m6",
+    "at": "emisfere",
+    "sec": "emisfere",
+    "t": "match",
+    "q": "Potrivește organul de simț cu lobul.",
+    "pairs": [
+     [
+      "ochi",
+      "lob occipital"
+     ],
+     [
+      "ureche",
+      "lob temporal"
+     ],
+     [
+      "nas",
+      "lob temporal"
+     ],
+     [
+      "limbă",
+      "lob parietal"
+     ]
+    ],
+    "e": "După manual: ochi – occipital; ureche și nas – temporal; limbă – parietal."
+   },
+   {
+    "id": "en-m7",
+    "at": "reflexe",
+    "sec": "reflexe",
+    "t": "mcq",
+    "q": "Reflexele condiționate au centrii în:",
+    "o": [
+     "măduva spinării",
+     "trunchiul cerebral",
+     "scoarța cerebrală",
+     "cerebel"
+    ],
+    "a": 2,
+    "e": "Se închid la nivelul scoarței."
+   },
+   {
+    "id": "en-m8",
+    "at": "reflexe",
+    "sec": "reflexe",
+    "t": "tf",
+    "q": "Reflexele necondiționate sunt caracteristice speciei.",
+    "a": true,
+    "e": "Se manifestă la toți indivizii din aceeași specie."
+   },
+   {
+    "id": "en-1",
+    "at": "final",
+    "sec": "trunchi",
+    "t": "num",
+    "q": "Câte perechi de nervi cranieni sunt în total?",
+    "a": 12,
+    "e": "12 perechi; 10 dintre ele (III–XII) își au originea în trunchiul cerebral."
+   },
+   {
+    "id": "en-2",
+    "at": "final",
+    "sec": "trunchi",
+    "t": "tf",
+    "q": "Nervii cranieni I, II și VIII sunt nervi senzoriali (miros, văz, auz și echilibru).",
+    "a": true,
+    "e": "Aduc informații despre miros, văz, auz și echilibru."
+   },
+   {
+    "id": "en-3",
+    "at": "final",
+    "sec": "cerebel",
+    "t": "mcq",
+    "q": "Leziunile hipotalamusului pot provoca:",
+    "o": [
+     "obezitate",
+     "paralizia mâinilor",
+     "orbire",
+     "pierderea auzului"
+    ],
+    "a": 0,
+    "e": "Pot apărea obezitate, pierderea capacității de a menține temperatura și a apetitului."
+   },
+   {
+    "id": "en-4",
+    "at": "final",
+    "sec": "cerebel",
+    "t": "tf",
+    "q": "Extirparea totală a cerebelului nu e compatibilă cu supraviețuirea.",
+    "a": false,
+    "e": "E compatibilă cu supraviețuirea; apar tulburări de locomoție și echilibru, care dispar după câteva săptămâni."
+   },
+   {
+    "id": "en-5",
+    "at": "final",
+    "sec": "emisfere",
+    "t": "match",
+    "q": "Potrivește aria corticală cu rolul ei.",
+    "pairs": [
+     [
+      "arii senzitive",
+      "primesc informații de la piele și mușchi"
+     ],
+     [
+      "arii motorii",
+      "trimit comenzi pentru mișcări"
+     ],
+     [
+      "arii de asociație",
+      "atenție, gândire, memorie, învățare"
+     ]
+    ],
+    "e": "Cele trei tipuri de arii, plus cele senzoriale (organe de simț)."
+   },
+   {
+    "id": "en-6",
+    "at": "final",
+    "sec": "reflexe",
+    "t": "match",
+    "q": "Potrivește reflexul cu tipul lui.",
+    "pairs": [
+     [
+      "strănutul",
+      "necondiționat"
+     ],
+     [
+      "salivația la sunetul clopoțelului",
+      "condiționat"
+     ],
+     [
+      "clipitul",
+      "necondiționat"
+     ],
+     [
+      "scrisul",
+      "condiționat (automatism)"
+     ]
+    ],
+    "e": "Cele înnăscute sunt necondiționate; cele învățate (inclusiv automatismele) sunt condiționate."
+   },
+   {
+    "id": "en-7",
+    "at": "final",
+    "sec": "reflexe",
+    "t": "mcq",
+    "q": "Limbajul articulat este:",
+    "o": [
+     "primul sistem de semnalizare",
+     "al doilea sistem de semnalizare, propriu omului",
+     "un reflex necondiționat",
+     "o funcție a cerebelului"
+    ],
+    "a": 1,
+    "e": "Cuvântul e „semnalul semnalelor”, propriu omului."
+   },
+   {
+    "id": "en-8",
+    "at": "final",
+    "sec": "reflexe",
+    "t": "tf",
+    "q": "Reflexele condiționate sunt caracteristice speciei.",
+    "a": false,
+    "e": "Sunt caracteristice individului; speciei îi sunt caracteristice cele necondiționate."
+   }
+  ],
+  "unit": "biologie-7-u2"
+ },
+ "feedback-termoreglare": {
+  "title": "Feedback. Termoreglare",
+  "subject": "Biologie",
+  "url": "biologie-7/feedback-termoreglare.html",
+  "q": [
+   {
+    "id": "fbt-m1",
+    "at": "autoreglare",
+    "sec": "autoreglare",
+    "t": "mcq",
+    "q": "Menținerea parametrilor între o limită minimă și una maximă se numește:",
+    "o": [
+     "homeostazie",
+     "metamorfoză",
+     "migrație",
+     "nidație"
+    ],
+    "a": 0,
+    "e": "Rezultă din mecanismele de autoreglare."
+   },
+   {
+    "id": "fbt-m2",
+    "at": "autoreglare",
+    "sec": "autoreglare",
+    "t": "tf",
+    "q": "Mecanismele de autoreglare sunt conexiunea directă și conexiunea inversă.",
+    "a": true,
+    "e": "Reglarea poate fi nervoasă sau endocrină."
+   },
+   {
+    "id": "fbt-m3",
+    "at": "termoreglare",
+    "sec": "termoreglare",
+    "t": "mcq",
+    "q": "La frig, vasele de sânge din piele:",
+    "o": [
+     "se îngustează",
+     "se dilată",
+     "dispar",
+     "nu se modifică"
+    ],
+    "a": 0,
+    "e": "Vasoconstricție."
+   },
+   {
+    "id": "fbt-m4",
+    "at": "termoreglare",
+    "sec": "termoreglare",
+    "t": "tf",
+    "q": "Frisonul produce căldură.",
+    "a": true,
+    "e": "Contracții ale mușchilor scheletici."
+   },
+   {
+    "id": "fbt-m5",
+    "at": "feedback",
+    "sec": "feedback",
+    "t": "mcq",
+    "q": "Feedbackul negativ:",
+    "o": [
+     "scade valoarea parametrului",
+     "crește valoarea parametrului",
+     "oprește reglarea",
+     "apare doar la naștere"
+    ],
+    "a": 0,
+    "e": "Este cel mai frecvent."
+   },
+   {
+    "id": "fbt-m6",
+    "at": "glicemie",
+    "sec": "glicemie",
+    "t": "mcq",
+    "q": "Hormonul care crește glicemia este:",
+    "o": [
+     "insulina",
+     "glucagonul",
+     "oxitocina",
+     "tiroxina"
+    ],
+    "a": 1,
+    "e": "Efect hiperglicemiant."
+   },
+   {
+    "id": "fbt-1",
+    "at": "final",
+    "sec": "autoreglare",
+    "t": "tf",
+    "q": "Homeostazia rezultă din funcționarea mecanismelor de autoreglare.",
+    "a": true,
+    "e": "Conexiune directă sau inversă."
+   },
+   {
+    "id": "fbt-2",
+    "at": "final",
+    "sec": "termoreglare",
+    "t": "match",
+    "q": "Potrivește răspunsul cu efectul la frig.",
+    "pairs": [
+     [
+      "vasoconstricție",
+      "mai puțin sânge rece în corp"
+     ],
+     [
+      "transpirație redusă",
+      "pierdere mai mică de căldură"
+     ],
+     [
+      "hormoni tiroidieni",
+      "arderi mai rapide"
+     ],
+     [
+      "frison",
+      "contracții musculare care produc căldură"
+     ]
+    ],
+    "e": "Răspunsurile la frig."
+   },
+   {
+    "id": "fbt-3",
+    "at": "final",
+    "sec": "termoreglare",
+    "t": "mcq",
+    "q": "Centrul nervos al senzației de frig este:",
+    "o": [
+     "scoarța cerebrală",
+     "măduva",
+     "cerebelul",
+     "stomacul"
+    ],
+    "a": 0,
+    "e": "Aici se analizează influxurile și se emite comanda."
+   },
+   {
+    "id": "fbt-4",
+    "at": "final",
+    "sec": "feedback",
+    "t": "tf",
+    "q": "Oxitocina la naștere este un exemplu de feedback pozitiv.",
+    "a": true,
+    "e": "Contracțiile cresc secreția de oxitocină."
+   },
+   {
+    "id": "fbt-5",
+    "at": "final",
+    "sec": "feedback",
+    "t": "mcq",
+    "q": "Creșterea hormonilor sexuali scade secreția hipofizei prin:",
+    "o": [
+     "feedback negativ",
+     "feedback pozitiv",
+     "conexiune directă",
+     "reflex condiționat"
+    ],
+    "a": 0,
+    "e": "Efectul se opune schimbării."
+   },
+   {
+    "id": "fbt-6",
+    "at": "final",
+    "sec": "glicemie",
+    "t": "tf",
+    "q": "Hipoglicemia înseamnă glicemie sub limita minimă.",
+    "a": true,
+    "e": "Poate da slăbiciune, amețeală, leșin."
+   },
+   {
+    "id": "fbt-7",
+    "at": "final",
+    "sec": "glicemie",
+    "t": "match",
+    "q": "Potrivește termenul cu descrierea.",
+    "pairs": [
+     [
+      "hiperglicemie",
+      "glicemie peste maxim"
+     ],
+     [
+      "hipoglicemie",
+      "glicemie sub minim"
+     ],
+     [
+      "insulină",
+      "efect hipoglicemiant"
+     ],
+     [
+      "glucagon",
+      "efect hiperglicemiant"
+     ]
+    ],
+    "e": "Termeni din lecție."
+   }
+  ],
+  "unit": "biologie-7-u7"
  },
  "functiile-de-relatie": {
   "title": "Recapitulare: funcțiile de relație",
@@ -894,6 +1706,175 @@ window.BANK = {
   ],
   "unit": "biologie-7-u4"
  },
+ "igiena-intelectuala": {
+  "title": "Igiena vieții intelectuale",
+  "subject": "Biologie",
+  "url": "biologie-7/igiena-intelectuala.html",
+  "q": [
+   {
+    "id": "ii-m1",
+    "at": "factori",
+    "sec": "factori",
+    "t": "mcq",
+    "q": "Alcoolul și nicotina sunt factori de risc:",
+    "o": [
+     "mecanici",
+     "fizici",
+     "chimici",
+     "biologici"
+    ],
+    "a": 2,
+    "e": "Substanțele chimice: alcool, nicotină, cofeină, droguri."
+   },
+   {
+    "id": "ii-m2",
+    "at": "factori",
+    "sec": "factori",
+    "t": "tf",
+    "q": "Meningita și poliomielita sunt boli produse de factori biologici.",
+    "a": true,
+    "e": "Virusuri și bacterii pot lăsa leziuni ale organelor nervoase: meningită, poliomielită, turbare, sifilis."
+   },
+   {
+    "id": "ii-m3",
+    "at": "oboseala",
+    "sec": "oboseala",
+    "t": "mcq",
+    "q": "Somnul este un exemplu de:",
+    "o": [
+     "odihnă pasivă",
+     "odihnă activă",
+     "factor de risc",
+     "efort intelectual"
+    ],
+    "a": 0,
+    "e": "Plimbările și sportul sunt odihnă activă."
+   },
+   {
+    "id": "ii-m4",
+    "at": "oboseala",
+    "sec": "oboseala",
+    "t": "tf",
+    "q": "Activitatea intelectuală în salturi poate duce la surmenaj.",
+    "a": true,
+    "e": "Intensă și în salturi, plus viața agitată, sunt cauze ale surmenajului."
+   },
+   {
+    "id": "ii-1",
+    "at": "final",
+    "sec": "factori",
+    "t": "mcq",
+    "q": "Radiațiile X sunt un factor de risc:",
+    "o": [
+     "mecanic",
+     "fizic",
+     "chimic",
+     "psihic"
+    ],
+    "a": 1,
+    "e": "Pot produce boli grave, de exemplu cancer."
+   },
+   {
+    "id": "ii-2",
+    "at": "final",
+    "sec": "factori",
+    "t": "match",
+    "q": "Potrivește factorul de risc cu tipul lui.",
+    "pairs": [
+     [
+      "accident rutier",
+      "mecanic"
+     ],
+     [
+      "drogurile",
+      "chimic"
+     ],
+     [
+      "virusurile",
+      "biologic"
+     ],
+     [
+      "conflictele puternice",
+      "psihic"
+     ]
+    ],
+    "e": "Cele cinci tipuri: mecanic, fizic, chimic, biologic, psihic."
+   },
+   {
+    "id": "ii-3",
+    "at": "final",
+    "sec": "factori",
+    "t": "tf",
+    "q": "Lipsa vitaminelor PP și B1 e un factor de risc chimic.",
+    "a": true,
+    "e": "Carențele în vitamine (avitaminozele) sunt incluse la factorii chimici."
+   },
+   {
+    "id": "ii-4",
+    "at": "final",
+    "sec": "oboseala",
+    "t": "mcq",
+    "q": "Consecință a oboselii nervoase:",
+    "o": [
+     "creșterea atenției",
+     "scăderea atenției și a capacității de gândire",
+     "mărirea randamentului",
+     "mărirea numărului de neuroni"
+    ],
+    "a": 1,
+    "e": "Scad atenția, recepționarea semnalelor, gândirea și randamentul."
+   },
+   {
+    "id": "ii-5",
+    "at": "final",
+    "sec": "oboseala",
+    "t": "mcq",
+    "q": "Creierul are nevoie constantă de:",
+    "o": [
+     "oxigen și glucoză",
+     "doar lipide",
+     "doar apă",
+     "vitamina D"
+    ],
+    "a": 0,
+    "e": "Activitatea cerebrală normală cere cantități mari de oxigen și aport constant de glucoză."
+   },
+   {
+    "id": "ii-6",
+    "at": "final",
+    "sec": "oboseala",
+    "t": "tf",
+    "q": "Activitățile în aer liber ajută la prevenirea surmenajului.",
+    "a": true,
+    "e": "Plimbările, excursiile și sportul sunt odihnă activă."
+   },
+   {
+    "id": "ii-7",
+    "at": "final",
+    "sec": "oboseala",
+    "t": "mcq",
+    "q": "Depresia nervoasă, la stadiile avansate ale surmenajului, înseamnă:",
+    "o": [
+     "apatie și tristețe, cu incapacitatea de a termina munca începută",
+     "creșterea apetitului",
+     "un reflex condiționat",
+     "o infecție a nervilor"
+    ],
+    "a": 0,
+    "e": "E consecința unei oboseli nervoase prelungite."
+   },
+   {
+    "id": "ii-8",
+    "at": "final",
+    "sec": "factori",
+    "t": "tf",
+    "q": "Paraziții și viermii intestinali pot fi factori de risc biologici.",
+    "a": true,
+    "e": "Împreună cu virusurile, bacteriile și protozoarele."
+   }
+  ],
+  "unit": "biologie-7-u2"
+ },
  "igiena-locomotor": {
   "title": "Igiena și prevenirea îmbolnăvirii sistemului locomotor la om",
   "subject": "Biologie",
@@ -1537,6 +2518,377 @@ window.BANK = {
   ],
   "unit": "biologie-7-u5"
  },
+ "maduva-spinarii": {
+  "title": "Măduva spinării. Nervii",
+  "subject": "Biologie",
+  "url": "biologie-7/maduva-spinarii.html",
+  "q": [
+   {
+    "id": "md-m1",
+    "at": "maduva",
+    "sec": "maduva",
+    "t": "mcq",
+    "q": "Substanța cenușie din măduvă are forma literei:",
+    "o": [
+     "H",
+     "O",
+     "Y",
+     "S"
+    ],
+    "a": 0,
+    "e": "Brațele H se numesc coarne."
+   },
+   {
+    "id": "md-m2",
+    "at": "maduva",
+    "sec": "maduva",
+    "t": "match",
+    "q": "Potrivește coarnele cu neuronii lor.",
+    "pairs": [
+     [
+      "coarne posterioare",
+      "neuroni senzitivi și de asociație"
+     ],
+     [
+      "coarne anterioare",
+      "neuroni motori"
+     ],
+     [
+      "coarne laterale",
+      "neuroni vegetativi"
+     ]
+    ],
+    "e": "Fiecare tip de corn are alt tip de neuroni."
+   },
+   {
+    "id": "md-m3",
+    "at": "nervi",
+    "sec": "nervi",
+    "t": "mcq",
+    "q": "Cei mai mulți nervi din corpul uman sunt:",
+    "o": [
+     "senzitivi",
+     "motori",
+     "micști",
+     "cranieni"
+    ],
+    "a": 2,
+    "e": "Au și fibre senzitive, și motorii."
+   },
+   {
+    "id": "md-m4",
+    "at": "nervi",
+    "sec": "nervi",
+    "t": "tf",
+    "q": "Rădăcina anterioară (ventrală) a nervului spinal este senzitivă.",
+    "a": false,
+    "e": "Rădăcina anterioară e motorie; cea posterioară e senzitivă."
+   },
+   {
+    "id": "md-m5",
+    "at": "reflex",
+    "sec": "reflex",
+    "t": "mcq",
+    "q": "Centrul nervos al reflexelor medulare se află în:",
+    "o": [
+     "substanța albă",
+     "substanța cenușie",
+     "meninge",
+     "nervii spinali"
+    ],
+    "a": 1,
+    "e": "Funcția reflexă e îndeplinită de substanța cenușie."
+   },
+   {
+    "id": "md-m6",
+    "at": "reflex",
+    "sec": "reflex",
+    "t": "tf",
+    "q": "Reflexul de retragere la un obiect fierbinte este polisinaptic.",
+    "a": true,
+    "e": "Are cel puțin trei neuroni: senzitiv, de asociație, motor."
+   },
+   {
+    "id": "md-1",
+    "at": "final",
+    "sec": "maduva",
+    "t": "mcq",
+    "q": "Fasciculele ascendente din substanța albă conduc:",
+    "o": [
+     "comenzi spre mușchi",
+     "informații de la măduvă spre encefal",
+     "lichid cefalorahidian",
+     "doar impulsuri vegetative"
+    ],
+    "a": 1,
+    "e": "Ascendente = urcă informații spre encefal; descendente = coboară comenzi."
+   },
+   {
+    "id": "md-2",
+    "at": "final",
+    "sec": "nervi",
+    "t": "num",
+    "q": "Câte perechi de nervi spinali pornesc de la măduva spinării?",
+    "a": 31,
+    "e": "31 de perechi de nervi spinali, micști."
+   },
+   {
+    "id": "md-3",
+    "at": "final",
+    "sec": "nervi",
+    "t": "tf",
+    "q": "Capul și gâtul sunt inervate de nervii spinali.",
+    "a": false,
+    "e": "De nervii cranieni; cei spinali inervează restul corpului."
+   },
+   {
+    "id": "md-4",
+    "at": "final",
+    "sec": "nervi",
+    "t": "match",
+    "q": "Potrivește partea nervului spinal cu rolul ei.",
+    "pairs": [
+     [
+      "rădăcina posterioară",
+      "senzitivă, cu ganglion spinal"
+     ],
+     [
+      "rădăcina anterioară",
+      "motorie"
+     ],
+     [
+      "trunchiul",
+      "mixt"
+     ]
+    ],
+    "e": "Cele două rădăcini se unesc în trunchiul mixt."
+   },
+   {
+    "id": "md-5",
+    "at": "final",
+    "sec": "reflex",
+    "t": "mcq",
+    "q": "Componenta arcului reflex care dă răspunsul motor sau secretor este:",
+    "o": [
+     "receptorul",
+     "calea aferentă",
+     "centrul nervos",
+     "efectorul"
+    ],
+    "a": 3,
+    "e": "Efectorul: mușchi sau glandă."
+   },
+   {
+    "id": "md-6",
+    "at": "final",
+    "sec": "reflex",
+    "t": "mcq",
+    "q": "Reflexul rotulian este:",
+    "o": [
+     "polisinaptic",
+     "monosinaptic",
+     "vegetativ",
+     "condiționat"
+    ],
+    "a": 1,
+    "e": "Are o singură sinapsă, între neuronul senzitiv și cel motor."
+   },
+   {
+    "id": "md-7",
+    "at": "final",
+    "sec": "reflex",
+    "t": "tf",
+    "q": "Reflexele vegetative au centrii în coarnele laterale ale măduvei.",
+    "a": true,
+    "e": "Receptorii sunt în organele interne; efectorii sunt glande sau mușchi netezi, ori miocardul."
+   },
+   {
+    "id": "md-8",
+    "at": "final",
+    "sec": "reflex",
+    "t": "mcq",
+    "q": "Care dintre acestea este un reflex vegetativ medular?",
+    "o": [
+     "reflexul rotulian",
+     "reflexul ahilian",
+     "reflexul de micțiune",
+     "reflexul de retragere"
+    ],
+    "a": 2,
+    "e": "Micțiunea (și defecația) sunt reflexe vegetative; celelalte sunt somatice."
+   }
+  ],
+  "unit": "biologie-7-u2"
+ },
+ "mecanisme-autoreglare": {
+  "title": "Recapitulare: mecanisme de autoreglare",
+  "subject": "Biologie",
+  "url": "biologie-7/mecanisme-autoreglare.html",
+  "q": [
+   {
+    "id": "ma-m1",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Care dintre acestea scade glicemia?",
+    "o": [
+     "insulina",
+     "glucagonul",
+     "oxitocina",
+     "cortizolul"
+    ],
+    "a": 0,
+    "e": "Insulina are efect hipoglicemiant."
+   },
+   {
+    "id": "ma-m2",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Feedbackul negativ este cel mai frecvent întâlnit în organism.",
+    "a": true,
+    "e": "Scade valoarea parametrului."
+   },
+   {
+    "id": "ma-m3",
+    "at": "joc",
+    "sec": "joc",
+    "t": "mcq",
+    "q": "Frisonul este un răspuns:",
+    "o": [
+     "nervos somatic",
+     "endocrin",
+     "al pancreasului",
+     "al tiroidei"
+    ],
+    "a": 0,
+    "e": "Comandat de sistemul nervos somatic."
+   },
+   {
+    "id": "ma-m4",
+    "at": "joc",
+    "sec": "joc",
+    "t": "tf",
+    "q": "Oxitocina este un hormon.",
+    "a": true,
+    "e": "Crește contracțiile uterine la naștere."
+   },
+   {
+    "id": "ma-m5",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "La 29 °C (peste temperatura de confort), corpul:",
+    "o": [
+     "dilată vasele din piele",
+     "îngustează vasele",
+     "oprește transpirația",
+     "face frison"
+    ],
+    "a": 0,
+    "e": "Pierde căldură."
+   },
+   {
+    "id": "ma-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Potrivește noțiunea cu descrierea.",
+    "pairs": [
+     [
+      "homeostazie",
+      "parametri între minim și maxim"
+     ],
+     [
+      "conexiune inversă",
+      "feedback"
+     ],
+     [
+      "termoreglare",
+      "temperatura corpului constantă"
+     ],
+     [
+      "glicemie",
+      "glucoza din sânge"
+     ]
+    ],
+    "e": "Noțiunile unității."
+   },
+   {
+    "id": "ma-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Conexiunea directă urmează:",
+    "o": [
+     "arcul reflex",
+     "curba lui Gauss",
+     "ciclul menstrual",
+     "metamorfoza"
+    ],
+    "a": 0,
+    "e": "De la receptor la efector."
+   },
+   {
+    "id": "ma-3",
+    "at": "final",
+    "sec": "joc",
+    "t": "tf",
+    "q": "Hormonii tiroidieni accelerează arderile din celule.",
+    "a": true,
+    "e": "Produc mai multă căldură la frig."
+   },
+   {
+    "id": "ma-4",
+    "at": "final",
+    "sec": "joc",
+    "t": "mcq",
+    "q": "Cine eliberează glucoza stocată când glicemia scade?",
+    "o": [
+     "ficatul",
+     "stomacul",
+     "plămânii",
+     "rinichii"
+    ],
+    "a": 0,
+    "e": "La comanda glucagonului."
+   },
+   {
+    "id": "ma-5",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Bioritmul circadian durează 24 de ore.",
+    "a": true,
+    "e": "Alternanța somn–veghe."
+   },
+   {
+    "id": "ma-6",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Homeotermele sunt:",
+    "o": [
+     "păsările și mamiferele",
+     "peștii și amfibienii",
+     "reptilele",
+     "nevertebratele"
+    ],
+    "a": 0,
+    "e": "Își mențin constantă temperatura corpului."
+   },
+   {
+    "id": "ma-7",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Frunzele cad toamna ca adaptare la scăderea cantității de lumină.",
+    "a": true,
+    "e": "Se reduce prepararea hranei."
+   }
+  ],
+  "unit": "biologie-7-u7"
+ },
  "miscarile-plantelor": {
   "title": "Sensibilitatea și mișcarea la plante",
   "subject": "Biologie",
@@ -2118,6 +3470,232 @@ window.BANK = {
    }
   ],
   "unit": "biologie-7-u3"
+ },
+ "neuronul": {
+  "title": "Sistemul nervos la om. Neuronul",
+  "subject": "Biologie",
+  "url": "biologie-7/neuronul.html",
+  "q": [
+   {
+    "id": "nu-m1",
+    "at": "clasificare",
+    "sec": "clasificare",
+    "t": "mcq",
+    "q": "Sistemul nervos central este format din:",
+    "o": [
+     "nervi și ganglioni",
+     "encefal și măduva spinării",
+     "doar encefal",
+     "neuroni și celule gliale"
+    ],
+    "a": 1,
+    "e": "S.N.C. = encefal + măduva spinării; nervii și ganglionii formează sistemul periferic."
+   },
+   {
+    "id": "nu-m2",
+    "at": "clasificare",
+    "sec": "clasificare",
+    "t": "tf",
+    "q": "Sistemul nervos vegetativ coordonează activitatea organelor interne.",
+    "a": true,
+    "e": "Cel somatic leagă organismul de mediu; cel vegetativ coordonează organele interne."
+   },
+   {
+    "id": "nu-m3",
+    "at": "neuron",
+    "sec": "neuron",
+    "t": "mcq",
+    "q": "Prelungirea obligatorie și unică a neuronului este:",
+    "o": [
+     "dendrita",
+     "axonul",
+     "nucleul",
+     "sinapsa"
+    ],
+    "a": 1,
+    "e": "Axonul e unic; dendritele sunt mai multe și pot lipsi."
+   },
+   {
+    "id": "nu-m4",
+    "at": "neuron",
+    "sec": "neuron",
+    "t": "tf",
+    "q": "Dendritele transmit semnalul dinspre corpul celular.",
+    "a": false,
+    "e": "Dendritele duc semnalul spre corpul celular (centripet); axonul îl duce dinspre corp (centrifug)."
+   },
+   {
+    "id": "nu-m5",
+    "at": "mielina",
+    "sec": "mielina",
+    "t": "mcq",
+    "q": "Neuronii mielinici conduc impulsul:",
+    "o": [
+     "de zece ori mai repede decât cei amielinici",
+     "de zece ori mai încet",
+     "la fel de repede",
+     "doar spre dendrite"
+    ],
+    "a": 0,
+    "e": "Impulsul sare între nodurile Ranvier, deci conducerea e mult mai rapidă."
+   },
+   {
+    "id": "nu-m6",
+    "at": "mielina",
+    "sec": "mielina",
+    "t": "match",
+    "q": "Potrivește neuronul cu rolul lui.",
+    "pairs": [
+     [
+      "neuron senzitiv",
+      "primește informații din mediu"
+     ],
+     [
+      "neuron motor",
+      "trimite comenzi la mușchi sau glande"
+     ],
+     [
+      "neuron intercalar",
+      "leagă neuronii senzitivi de cei motori"
+     ]
+    ],
+    "e": "După funcție, trei tipuri de neuroni."
+   },
+   {
+    "id": "nu-m7",
+    "at": "glia",
+    "sec": "glia",
+    "t": "tf",
+    "q": "Celulele gliale se pot înmulți.",
+    "a": true,
+    "e": "Spre deosebire de neuroni, celulele gliale se pot înmulți."
+   },
+   {
+    "id": "nu-1",
+    "at": "final",
+    "sec": "neuron",
+    "t": "mcq",
+    "q": "Neuronul este unitatea structurală și funcțională a sistemului nervos deoarece:",
+    "o": [
+     "alcătuiește organele nervoase și produce și conduce impulsul nervos",
+     "e cea mai mare celulă",
+     "se divide mereu",
+     "produce mielină"
+    ],
+    "a": 0,
+    "e": "Structurală: alcătuiește organele; funcțională: produce și conduce impulsul."
+   },
+   {
+    "id": "nu-2",
+    "at": "final",
+    "sec": "neuron",
+    "t": "match",
+    "q": "Potrivește partea cu rolul.",
+    "pairs": [
+     [
+      "dendrite",
+      "duc semnalul spre corpul celular"
+     ],
+     [
+      "axon",
+      "duce semnalul dinspre corpul celular"
+     ],
+     [
+      "butoni terminali",
+      "au vezicule cu mediatori chimici"
+     ],
+     [
+      "teaca de mielină",
+      "hrănește, protejează și izolează axonul"
+     ]
+    ],
+    "e": "Fiecare parte are un rol precis."
+   },
+   {
+    "id": "nu-3",
+    "at": "final",
+    "sec": "neuron",
+    "t": "tf",
+    "q": "Corpii neuronilor formează în S.N.C. substanța albă.",
+    "a": false,
+    "e": "Formează substanța cenușie; prelungirile formează substanța albă."
+   },
+   {
+    "id": "nu-4",
+    "at": "final",
+    "sec": "mielina",
+    "t": "mcq",
+    "q": "Locurile în care teaca de mielină lipsește se numesc:",
+    "o": [
+     "butoni terminali",
+     "noduri Ranvier",
+     "sinapse",
+     "ganglioni"
+    ],
+    "a": 1,
+    "e": "Teaca e discontinuă; între segmente sunt nodurile Ranvier."
+   },
+   {
+    "id": "nu-5",
+    "at": "final",
+    "sec": "mielina",
+    "t": "mcq",
+    "q": "Într-o sinapsă din afara S.N.C., neuronul poate face legătura cu:",
+    "o": [
+     "doar alt neuron",
+     "o celulă musculară sau secretoare",
+     "doar o celulă glială",
+     "un os"
+    ],
+    "a": 1,
+    "e": "În S.N.C. e tot un neuron; în afara lui poate fi mușchi sau glandă."
+   },
+   {
+    "id": "nu-6",
+    "at": "final",
+    "sec": "glia",
+    "t": "tf",
+    "q": "Celulele gliale produc mielina.",
+    "a": true,
+    "e": "Ele oferă neuronilor suport, protecție, hrană, produc mielina și consumă neuronii morți."
+   },
+   {
+    "id": "nu-7",
+    "at": "final",
+    "sec": "neuron",
+    "t": "tf",
+    "q": "Impulsul nervos se transmite unidirecțional: dendrite → corp celular → axon.",
+    "a": true,
+    "e": "Un singur sens, nu și invers."
+   },
+   {
+    "id": "nu-8",
+    "at": "final",
+    "sec": "clasificare",
+    "t": "match",
+    "q": "Potrivește tipul de sistem nervos cu exemplul.",
+    "pairs": [
+     [
+      "central",
+      "măduva spinării"
+     ],
+     [
+      "periferic",
+      "nervii"
+     ],
+     [
+      "vegetativ",
+      "coordonează organele interne"
+     ],
+     [
+      "somatic",
+      "integrează organismul în mediu"
+     ]
+    ],
+    "e": "Două clasificări: structurală (central/periferic) și funcțională (somatic/vegetativ)."
+   }
+  ],
+  "unit": "biologie-7-u2"
  },
  "oasele": {
   "title": "Sistemul osos la om",
@@ -2979,6 +4557,1132 @@ window.BANK = {
    }
   ],
   "unit": "biologie-7-u3"
+ },
+ "plante-flori": {
+  "title": "Înmulțirea plantelor cu flori",
+  "subject": "Biologie",
+  "url": "biologie-7/plante-flori.html",
+  "q": [
+   {
+    "id": "pf-m1",
+    "at": "floare",
+    "sec": "floare",
+    "t": "mcq",
+    "q": "Totalitatea petalelor formează:",
+    "o": [
+     "caliciul",
+     "corola",
+     "androceul",
+     "gineceul"
+    ],
+    "a": 1,
+    "e": "Sepalele formează caliciul, petalele corola."
+   },
+   {
+    "id": "pf-m2",
+    "at": "floare",
+    "sec": "floare",
+    "t": "tf",
+    "q": "Porumbul are flori unisexuate monoice.",
+    "a": true,
+    "e": "Flori bărbătești și femeiești pe aceeași plantă."
+   },
+   {
+    "id": "pf-m3",
+    "at": "polenizare",
+    "sec": "polenizare",
+    "t": "mcq",
+    "q": "Polenizarea încrucișată înseamnă că polenul ajunge:",
+    "o": [
+     "pe stigmatul aceleiași flori",
+     "pe stigmatul altei flori",
+     "în ovul direct",
+     "pe petale"
+    ],
+    "a": 1,
+    "e": "Directă = aceeași floare."
+   },
+   {
+    "id": "pf-m4",
+    "at": "polenizare",
+    "sec": "polenizare",
+    "t": "tf",
+    "q": "După fecundație, ovarul devine fruct.",
+    "a": true,
+    "e": "Ovulele devin semințe."
+   },
+   {
+    "id": "pf-m5",
+    "at": "fruct",
+    "sec": "fruct",
+    "t": "mcq",
+    "q": "Păstaia de fasole este un fruct:",
+    "o": [
+     "uscat dehiscent",
+     "uscat indehiscent",
+     "cărnos",
+     "fals"
+    ],
+    "a": 0,
+    "e": "Se deschide în două la maturitate."
+   },
+   {
+    "id": "pf-m6",
+    "at": "samanta",
+    "sec": "samanta",
+    "t": "mcq",
+    "q": "Porumbul face parte din angiospermele:",
+    "o": [
+     "dicotiledonate",
+     "monocotiledonate",
+     "gimnosperme",
+     "bienale"
+    ],
+    "a": 1,
+    "e": "Fasolea și cartoful sunt dicotiledonate."
+   },
+   {
+    "id": "pf-1",
+    "at": "final",
+    "sec": "floare",
+    "t": "match",
+    "q": "Potrivește partea florii cu rolul ei.",
+    "pairs": [
+     [
+      "sepale",
+      "protejează floarea"
+     ],
+     [
+      "petale",
+      "atrag insectele"
+     ],
+     [
+      "stamine",
+      "produc polen"
+     ],
+     [
+      "ovar",
+      "conține ovulele"
+     ]
+    ],
+    "e": "Fiecare parte are rolul ei."
+   },
+   {
+    "id": "pf-2",
+    "at": "final",
+    "sec": "polenizare",
+    "t": "mcq",
+    "q": "Unirea gametului din polen cu cel din ovul se numește:",
+    "o": [
+     "polenizare",
+     "fecundație",
+     "germinație",
+     "altoire"
+    ],
+    "a": 1,
+    "e": "Rezultă zigotul."
+   },
+   {
+    "id": "pf-3",
+    "at": "final",
+    "sec": "fruct",
+    "t": "tf",
+    "q": "Măceșul și căpșunul sunt fructe false.",
+    "a": true,
+    "e": "Se formează din ovar și alte elemente florale."
+   },
+   {
+    "id": "pf-4",
+    "at": "final",
+    "sec": "samanta",
+    "t": "tf",
+    "q": "Sămânța se formează din ovul.",
+    "a": true,
+    "e": "Iar fructul din ovar."
+   },
+   {
+    "id": "pf-5",
+    "at": "final",
+    "sec": "samanta",
+    "t": "mcq",
+    "q": "Care nu e condiție externă a germinației?",
+    "o": [
+     "apa",
+     "aerul",
+     "căldura",
+     "embrionul viu"
+    ],
+    "a": 3,
+    "e": "Embrionul viu e o condiție internă."
+   },
+   {
+    "id": "pf-6",
+    "at": "final",
+    "sec": "crestere",
+    "t": "match",
+    "q": "Potrivește tipul de plantă cu exemplul.",
+    "pairs": [
+     [
+      "anuală",
+      "fasole"
+     ],
+     [
+      "bienală",
+      "morcov"
+     ],
+     [
+      "perenă",
+      "viță-de-vie"
+     ]
+    ],
+    "e": "După numărul de ani al ciclului de viață."
+   },
+   {
+    "id": "pf-7",
+    "at": "final",
+    "sec": "crestere",
+    "t": "tf",
+    "q": "Creșterea e un proces calitativ, iar dezvoltarea unul cantitativ.",
+    "a": false,
+    "e": "Invers: creșterea e cantitativă (mai multe celule), dezvoltarea e calitativă (stadii)."
+   }
+  ],
+  "unit": "biologie-7-u6"
+ },
+ "reproducere-vertebrate": {
+  "title": "Particularități ale reproducerii la vertebrate",
+  "subject": "Biologie",
+  "url": "biologie-7/reproducere-vertebrate.html",
+  "q": [
+   {
+    "id": "rv-m1",
+    "at": "fecundatia",
+    "sec": "fecundatia",
+    "t": "mcq",
+    "q": "Fecundația externă apare la:",
+    "o": [
+     "pești",
+     "reptile",
+     "păsări",
+     "mamifere"
+    ],
+    "a": 0,
+    "e": "Și la unii amfibieni."
+   },
+   {
+    "id": "rv-m2",
+    "at": "fecundatia",
+    "sec": "fecundatia",
+    "t": "tf",
+    "q": "La pești, ouăle sunt, în general, îngrijite de părinți.",
+    "a": false,
+    "e": "De regulă nu; de aceea puține ajung adulți."
+   },
+   {
+    "id": "rv-m3",
+    "at": "amfibieni",
+    "sec": "amfibieni",
+    "t": "mcq",
+    "q": "Larva acvatică a amfibienilor se numește:",
+    "o": [
+     "mormoloc",
+     "pui",
+     "embrion",
+     "icră"
+    ],
+    "a": 0,
+    "e": "Are branhii externe."
+   },
+   {
+    "id": "rv-m4",
+    "at": "amfibieni",
+    "sec": "amfibieni",
+    "t": "tf",
+    "q": "Ultima modificare a metamorfozei este dispariția cozii.",
+    "a": true,
+    "e": "Apar mai întâi membrele posterioare, apoi cele anterioare."
+   },
+   {
+    "id": "rv-m5",
+    "at": "reptile-pasari",
+    "sec": "reptile-pasari",
+    "t": "mcq",
+    "q": "Gălbenușul oului de pasăre este:",
+    "o": [
+     "rezervă de hrană",
+     "rezervă de apă",
+     "coajă",
+     "cameră cu aer"
+    ],
+    "a": 0,
+    "e": "Albușul = rezervă de apă."
+   },
+   {
+    "id": "rv-m6",
+    "at": "mamifere",
+    "sec": "mamifere",
+    "t": "mcq",
+    "q": "Mamiferul care se înmulțește prin ouă este:",
+    "o": [
+     "cangurul",
+     "ornitorincul",
+     "omul",
+     "câinele"
+    ],
+    "a": 1,
+    "e": "Ornitorincul."
+   },
+   {
+    "id": "rv-1",
+    "at": "final",
+    "sec": "fecundatia",
+    "t": "match",
+    "q": "Potrivește tipul de fecundație cu grupa.",
+    "pairs": [
+     [
+      "pești",
+      "externă"
+     ],
+     [
+      "reptile",
+      "internă"
+     ],
+     [
+      "păsări",
+      "internă"
+     ],
+     [
+      "mamifere",
+      "internă"
+     ]
+    ],
+    "e": "Fecundația internă e legată de viața terestră."
+   },
+   {
+    "id": "rv-2",
+    "at": "final",
+    "sec": "amfibieni",
+    "t": "tf",
+    "q": "Reptilele trec printr-un stadiu de larvă, ca amfibienii.",
+    "a": false,
+    "e": "Au dezvoltare directă."
+   },
+   {
+    "id": "rv-3",
+    "at": "final",
+    "sec": "reptile-pasari",
+    "t": "mcq",
+    "q": "Oul reptilelor le face independente de:",
+    "o": [
+     "mediul acvatic",
+     "aer",
+     "temperatură",
+     "hrană"
+    ],
+    "a": 0,
+    "e": "Coaja îl protejează de uscăciune."
+   },
+   {
+    "id": "rv-4",
+    "at": "final",
+    "sec": "reptile-pasari",
+    "t": "match",
+    "q": "Potrivește partea oului cu rolul ei.",
+    "pairs": [
+     [
+      "coajă",
+      "protejează de uscăciune"
+     ],
+     [
+      "albuș",
+      "rezerva de apă și proteine"
+     ],
+     [
+      "gălbenuș",
+      "rezerva de hrană"
+     ],
+     [
+      "lichid amniotic",
+      "protejează embrionul"
+     ]
+    ],
+    "e": "Alcătuirea oului."
+   },
+   {
+    "id": "rv-5",
+    "at": "final",
+    "sec": "reptile-pasari",
+    "t": "tf",
+    "q": "Dansurile nupțiale și clocirea sunt comportamente ale păsărilor.",
+    "a": true,
+    "e": "Instincte complexe."
+   },
+   {
+    "id": "rv-6",
+    "at": "final",
+    "sec": "mamifere",
+    "t": "mcq",
+    "q": "Cangurul nou-născut își continuă dezvoltarea în:",
+    "o": [
+     "marsupiu",
+     "uter",
+     "ou",
+     "cuib"
+    ],
+    "a": 0,
+    "e": "Părăsește marsupiul după circa nouă luni."
+   },
+   {
+    "id": "rv-7",
+    "at": "final",
+    "sec": "mamifere",
+    "t": "tf",
+    "q": "Mamiferele placentare nasc pui complet dezvoltați.",
+    "a": true,
+    "e": "Include omul."
+   }
+  ],
+  "unit": "biologie-7-u6"
+ },
+ "reproducerea-om": {
+  "title": "Reproducerea la om",
+  "subject": "Biologie",
+  "url": "biologie-7/reproducerea-om.html",
+  "q": [
+   {
+    "id": "rm-m1",
+    "at": "pubertate",
+    "sec": "pubertate",
+    "t": "mcq",
+    "q": "Primele transformări ale pubertății apar la nivelul:",
+    "o": [
+     "hipotalamusului",
+     "ovarului",
+     "uterului",
+     "plămânilor"
+    ],
+    "a": 0,
+    "e": "Hipotalamusul stimulează hipofiza."
+   },
+   {
+    "id": "rm-m2",
+    "at": "pubertate",
+    "sec": "pubertate",
+    "t": "tf",
+    "q": "Maturizarea psihică se încheie, de obicei, în jur de 18–20 de ani.",
+    "a": true,
+    "e": "Spre deosebire de maturitatea fizică."
+   },
+   {
+    "id": "rm-m3",
+    "at": "conceptie",
+    "sec": "conceptie",
+    "t": "mcq",
+    "q": "Implantarea embrionului în mucoasa uterină se numește:",
+    "o": [
+     "ovulație",
+     "nidație",
+     "fecundație",
+     "travaliu"
+    ],
+    "a": 1,
+    "e": "Nidația."
+   },
+   {
+    "id": "rm-m4",
+    "at": "conceptie",
+    "sec": "conceptie",
+    "t": "tf",
+    "q": "Cordonul ombilical are în componență două artere și o venă.",
+    "a": true,
+    "e": "Vena aduce oxigen și nutrimente."
+   },
+   {
+    "id": "rm-m5",
+    "at": "contraceptie",
+    "sec": "contraceptie",
+    "t": "mcq",
+    "q": "Care metodă protejează și de I.T.S.?",
+    "o": [
+     "pilulele hormonale",
+     "steriletul",
+     "prezervativul",
+     "diafragma"
+    ],
+    "a": 2,
+    "e": "Prezervativul (și abstinența)."
+   },
+   {
+    "id": "rm-m6",
+    "at": "igiena",
+    "sec": "igiena",
+    "t": "mcq",
+    "q": "Anexita este o inflamație a:",
+    "o": [
+     "trompelor uterine",
+     "prostatei",
+     "pielii",
+     "plămânilor"
+    ],
+    "a": 0,
+    "e": "Poate duce la sterilitate."
+   },
+   {
+    "id": "rm-1",
+    "at": "final",
+    "sec": "pubertate",
+    "t": "tf",
+    "q": "Pubertatea apare la fete și la băieți exact la aceeași vârstă.",
+    "a": false,
+    "e": "La fete 9–14 ani, la băieți 11–16 ani."
+   },
+   {
+    "id": "rm-2",
+    "at": "final",
+    "sec": "conceptie",
+    "t": "match",
+    "q": "Potrivește termenul cu descrierea.",
+    "pairs": [
+     [
+      "zigot",
+      "celula-ou"
+     ],
+     [
+      "nidație",
+      "fixarea în mucoasa uterină"
+     ],
+     [
+      "placentă",
+      "schimburi mamă–făt"
+     ],
+     [
+      "lichid amniotic",
+      "protejează de șocuri"
+     ]
+    ],
+    "e": "Etapele sarcinii."
+   },
+   {
+    "id": "rm-3",
+    "at": "final",
+    "sec": "conceptie",
+    "t": "tf",
+    "q": "Oxigenul și nutrimentele ajung la făt prin arterele ombilicale.",
+    "a": false,
+    "e": "Prin vena ombilicală; arterele duc CO₂ și reziduuri."
+   },
+   {
+    "id": "rm-4",
+    "at": "final",
+    "sec": "conceptie",
+    "t": "mcq",
+    "q": "Placenta este și:",
+    "o": [
+     "glandă endocrină temporară",
+     "parte a trompei",
+     "organ al fătului",
+     "mușchi"
+    ],
+    "a": 0,
+    "e": "Secretă hormoni sexuali feminini."
+   },
+   {
+    "id": "rm-5",
+    "at": "final",
+    "sec": "contraceptie",
+    "t": "tf",
+    "q": "Avortul este o metodă contraceptivă.",
+    "a": false,
+    "e": "Nu e; e o intervenție invazivă, cu riscuri."
+   },
+   {
+    "id": "rm-6",
+    "at": "final",
+    "sec": "contraceptie",
+    "t": "mcq",
+    "q": "Capacitatea de a spune „nu” când situația o cere se numește:",
+    "o": [
+     "asertivitate",
+     "ovulație",
+     "incubație",
+     "nidație"
+    ],
+    "a": 0,
+    "e": "Asertivitatea se câștigă prin exersare."
+   },
+   {
+    "id": "rm-7",
+    "at": "final",
+    "sec": "igiena",
+    "t": "match",
+    "q": "Potrivește infecția cu agentul patogen.",
+    "pairs": [
+     [
+      "gonoreea",
+      "Neisseria gonorrhoeae"
+     ],
+     [
+      "sifilisul",
+      "Treponema pallidum"
+     ],
+     [
+      "candidoza",
+      "Candida albicans"
+     ],
+     [
+      "SIDA",
+      "virusul HIV"
+     ]
+    ],
+    "e": "Agenți din tabelul lecției."
+   },
+   {
+    "id": "rm-8",
+    "at": "final",
+    "sec": "igiena",
+    "t": "tf",
+    "q": "Persoana infectată poate transmite o I.T.S. și în perioada de incubație.",
+    "a": true,
+    "e": "De aceea se spune „infecție”."
+   }
+  ],
+  "unit": "biologie-7-u6"
+ },
+ "reproducerea": {
+  "title": "Recapitulare: reproducerea și sistemul reproducător",
+  "subject": "Biologie",
+  "url": "biologie-7/reproducerea.html",
+  "q": [
+   {
+    "id": "rr-m1",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Din ovul, după fecundație, se formează:",
+    "o": [
+     "sămânța",
+     "fructul",
+     "floarea",
+     "polenul"
+    ],
+    "a": 0,
+    "e": "Ovarul devine fruct."
+   },
+   {
+    "id": "rr-m2",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Lumina e necesară pentru încolțirea semințelor.",
+    "a": false,
+    "e": "Încolțirea cere apă, aer și căldură."
+   },
+   {
+    "id": "rr-m3",
+    "at": "joc",
+    "sec": "joc",
+    "t": "mcq",
+    "q": "Nidația are loc în:",
+    "o": [
+     "mucoasa uterină",
+     "trompa uterină",
+     "ovar",
+     "vagin"
+    ],
+    "a": 0,
+    "e": "Embrionul se fixează în mucoasa îngroșată."
+   },
+   {
+    "id": "rr-m4",
+    "at": "joc",
+    "sec": "joc",
+    "t": "tf",
+    "q": "Albușul oului de pasăre e rezerva de hrană.",
+    "a": false,
+    "e": "Rezerva de hrană e gălbenușul; albușul e rezerva de apă."
+   },
+   {
+    "id": "rr-m5",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Care metodă protejează și de I.T.S.?",
+    "o": [
+     "prezervativul",
+     "steriletul",
+     "pilulele",
+     "diafragma"
+    ],
+    "a": 0,
+    "e": "Și abstinența."
+   },
+   {
+    "id": "rr-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Potrivește tema cu ideea.",
+    "pairs": [
+     [
+      "androceu",
+      "stamine"
+     ],
+     [
+      "gineceu",
+      "ovar, stil, stigmat"
+     ],
+     [
+      "corolă",
+      "petale"
+     ],
+     [
+      "caliciu",
+      "sepale"
+     ]
+    ],
+    "e": "Părțile florii."
+   },
+   {
+    "id": "rr-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Fecundația externă apare la:",
+    "o": [
+     "pești",
+     "păsări",
+     "mamifere",
+     "reptile"
+    ],
+    "a": 0,
+    "e": "Și la unii amfibieni."
+   },
+   {
+    "id": "rr-3",
+    "at": "final",
+    "sec": "joc",
+    "t": "mcq",
+    "q": "Ordinea corectă: zigot, fecundație, nidație, embrion?",
+    "o": [
+     "fecundație, zigot, embrion, nidație",
+     "zigot, embrion, fecundație, nidație",
+     "embrion, zigot, nidație, fecundație",
+     "nidație, zigot, fecundație, embrion"
+    ],
+    "a": 0,
+    "e": "Fecundația dă zigotul, el se divide în embrion, apoi are loc nidația."
+   },
+   {
+    "id": "rr-4",
+    "at": "final",
+    "sec": "joc",
+    "t": "tf",
+    "q": "Cordonul ombilical are două artere și o venă.",
+    "a": true,
+    "e": "Vena aduce oxigen și nutrimente."
+   },
+   {
+    "id": "rr-5",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Avortul este o metodă contraceptivă.",
+    "a": false,
+    "e": "Nu e; e invaziv și cu riscuri."
+   },
+   {
+    "id": "rr-6",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Mormolocul este larva:",
+    "o": [
+     "amfibienilor",
+     "reptilelor",
+     "păsărilor",
+     "peștilor"
+    ],
+    "a": 0,
+    "e": "Cu branhii externe."
+   },
+   {
+    "id": "rr-7",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Drojdia de bere se înmulțește prin:",
+    "o": [
+     "înmugurire",
+     "altoire",
+     "marcotaj",
+     "spori"
+    ],
+    "a": 0,
+    "e": "Celula face un mugur."
+   }
+  ],
+  "unit": "biologie-7-u6"
+ },
+ "sistemul-nervos": {
+  "title": "Recapitulare: sistemul nervos la om",
+  "subject": "Biologie",
+  "url": "biologie-7/sistemul-nervos.html",
+  "q": [
+   {
+    "id": "sn-m1",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Potrivește partea cu funcția.",
+    "pairs": [
+     [
+      "cerebelul",
+      "echilibru și coordonarea mișcărilor"
+     ],
+     [
+      "hipotalamusul",
+      "temperatura corpului și foamea"
+     ],
+     [
+      "trunchiul cerebral",
+      "reflexe vitale"
+     ],
+     [
+      "măduva spinării",
+      "funcția reflexă și de conducere"
+     ]
+    ],
+    "e": "Recapitulare: fiecare parte are rolul ei."
+   },
+   {
+    "id": "sn-m2",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Axonul duce semnalul dinspre corpul celular.",
+    "a": true,
+    "e": "Dendritele îl duc spre corp, axonul dinspre corp."
+   },
+   {
+    "id": "sn-m3",
+    "at": "sortare",
+    "sec": "sortare",
+    "t": "mcq",
+    "q": "Nervul vag (X) este:",
+    "o": [
+     "nerv cranian",
+     "nerv spinal",
+     "parte a măduvei",
+     "un reflex"
+    ],
+    "a": 0,
+    "e": "Nervul cranian care ajunge până în abdomen."
+   },
+   {
+    "id": "sn-m4",
+    "at": "autonom",
+    "sec": "autonom",
+    "t": "tf",
+    "q": "Componenta simpatică a sistemului autonom crește ritmul cardiac.",
+    "a": true,
+    "e": "Ca „accelerația” unei mașini."
+   },
+   {
+    "id": "sn-m5",
+    "at": "creier",
+    "sec": "creier",
+    "t": "mcq",
+    "q": "Sinapsele folosite des, în timpul creșterii:",
+    "o": [
+     "se întăresc",
+     "dispar imediat",
+     "devin neuroni",
+     "nu se schimbă niciodată"
+    ],
+    "a": 0,
+    "e": "Cele folosite se consolidează; cele nefolosite slăbesc și dispar."
+   },
+   {
+    "id": "sn-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Sistemul nervos periferic este format din:",
+    "o": [
+     "encefal și măduva spinării",
+     "ganglioni nervoși și nervi",
+     "doar nervi cranieni",
+     "neuroni și glie"
+    ],
+    "a": 1,
+    "e": "Central = encefal + măduvă; periferic = ganglioni + nervi."
+   },
+   {
+    "id": "sn-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Corpii neuronilor formează substanța cenușie în S.N.C.",
+    "a": true,
+    "e": "Prelungirile formează substanța albă."
+   },
+   {
+    "id": "sn-3",
+    "at": "final",
+    "sec": "sortare",
+    "t": "mcq",
+    "q": "Reflexul rotulian este:",
+    "o": [
+     "monosinaptic",
+     "polisinaptic",
+     "vegetativ",
+     "condiționat"
+    ],
+    "a": 0,
+    "e": "Doi neuroni, o singură sinapsă."
+   },
+   {
+    "id": "sn-4",
+    "at": "final",
+    "sec": "sortare",
+    "t": "tf",
+    "q": "Reflexele condiționate sunt înnăscute.",
+    "a": false,
+    "e": "Sunt dobândite prin învățare."
+   },
+   {
+    "id": "sn-5",
+    "at": "final",
+    "sec": "autonom",
+    "t": "match",
+    "q": "Potrivește componenta autonomă cu efectul.",
+    "pairs": [
+     [
+      "simpatică",
+      "crește ritmul cardiac"
+     ],
+     [
+      "parasimpatică",
+      "scade ritmul cardiac"
+     ]
+    ],
+    "e": "Accelerație și frână."
+   },
+   {
+    "id": "sn-6",
+    "at": "final",
+    "sec": "creier",
+    "t": "mcq",
+    "q": "Cortexul frontal, care controlează impulsurile, se maturizează:",
+    "o": [
+     "abia după 20 de ani",
+     "la naștere",
+     "la 5 ani",
+     "niciodată"
+    ],
+    "a": 0,
+    "e": "E una dintre regiunile care se maturizează cel mai târziu."
+   },
+   {
+    "id": "sn-7",
+    "at": "final",
+    "sec": "creier",
+    "t": "tf",
+    "q": "Nervii sunt formați din axoni acoperiți de țesut conjunctiv.",
+    "a": true,
+    "e": "Ca niște cabluri electrice: mii de axoni într-o teacă protectoare."
+   }
+  ],
+  "unit": "biologie-7-u2"
+ },
+ "sistemul-reproducator-om": {
+  "title": "Sistemul reproducător la om",
+  "subject": "Biologie",
+  "url": "biologie-7/sistemul-reproducator-om.html",
+  "q": [
+   {
+    "id": "sr-m1",
+    "at": "masculin",
+    "sec": "masculin",
+    "t": "mcq",
+    "q": "Glanda anexă situată sub vezica urinară, în jurul începutului uretrei, e:",
+    "o": [
+     "prostata",
+     "scrotul",
+     "testiculul",
+     "uterul"
+    ],
+    "a": 0,
+    "e": "Prostata."
+   },
+   {
+    "id": "sr-m2",
+    "at": "masculin",
+    "sec": "masculin",
+    "t": "tf",
+    "q": "Uretra masculină elimină atât urina, cât și sperma.",
+    "a": true,
+    "e": "E un segment comun."
+   },
+   {
+    "id": "sr-m3",
+    "at": "ovarele",
+    "sec": "ovarele",
+    "t": "mcq",
+    "q": "Hormonul maternității este:",
+    "o": [
+     "testosteronul",
+     "progesteronul",
+     "insulina",
+     "tiroxina"
+    ],
+    "a": 1,
+    "e": "Progesteronul continuă îngroșarea mucoasei uterine."
+   },
+   {
+    "id": "sr-m4",
+    "at": "ovarele",
+    "sec": "ovarele",
+    "t": "tf",
+    "q": "Ovulația are loc, în medie, în ziua a 14-a a ciclului de 28 de zile.",
+    "a": true,
+    "e": "Așa spune manualul."
+   },
+   {
+    "id": "sr-m5",
+    "at": "caile",
+    "sec": "caile",
+    "t": "mcq",
+    "q": "Fecundația are loc, de obicei, în:",
+    "o": [
+     "vagin",
+     "trompa uterină",
+     "ovar",
+     "scrot"
+    ],
+    "a": 1,
+    "e": "Aici se întâlnește ovulul cu spermatozoidul."
+   },
+   {
+    "id": "sr-m6",
+    "at": "caile",
+    "sec": "caile",
+    "t": "mcq",
+    "q": "Placenta se formează în:",
+    "o": [
+     "mucoasa uterină",
+     "trompa uterină",
+     "ovar",
+     "vulvă"
+    ],
+    "a": 0,
+    "e": "În mucoasa uterină."
+   },
+   {
+    "id": "sr-1",
+    "at": "final",
+    "sec": "masculin",
+    "t": "match",
+    "q": "Potrivește organul cu rolul.",
+    "pairs": [
+     [
+      "testicule",
+      "produc spermatozoizi și hormoni"
+     ],
+     [
+      "scrot",
+      "acoperă testiculele"
+     ],
+     [
+      "uretra",
+      "segment comun cu sistemul excretor"
+     ],
+     [
+      "glande anexe",
+      "lichidul spermatic hrănește spermatozoizii"
+     ]
+    ],
+    "e": "Aplicația din manual."
+   },
+   {
+    "id": "sr-2",
+    "at": "final",
+    "sec": "masculin",
+    "t": "tf",
+    "q": "Testosteronul determină apariția bărbii și îngroșarea vocii.",
+    "a": true,
+    "e": "Caractere sexuale secundare masculine."
+   },
+   {
+    "id": "sr-3",
+    "at": "final",
+    "sec": "masculin",
+    "t": "num",
+    "q": "Un spermatozoid parcurge 3 mm/min. Câți mm parcurge în 10 minute?",
+    "a": 30,
+    "e": "3 × 10 = 30."
+   },
+   {
+    "id": "sr-4",
+    "at": "final",
+    "sec": "ovarele",
+    "t": "mcq",
+    "q": "Care afirmație despre ovul e adevărată?",
+    "o": [
+     "are flagel",
+     "e imobil",
+     "are 5 µm",
+     "se produce în testicul"
+    ],
+    "a": 1,
+    "e": "Ovulul e imobil și are circa 120 µm."
+   },
+   {
+    "id": "sr-5",
+    "at": "final",
+    "sec": "ovarele",
+    "t": "tf",
+    "q": "Producerea ovulelor e funcția endocrină a ovarului.",
+    "a": false,
+    "e": "E funcția exocrină; funcția endocrină e secreția hormonilor."
+   },
+   {
+    "id": "sr-6",
+    "at": "final",
+    "sec": "caile",
+    "t": "match",
+    "q": "Potrivește organul feminin cu descrierea.",
+    "pairs": [
+     [
+      "trompa uterină",
+      "captează ovulul"
+     ],
+     [
+      "uterul",
+      "găzduiește sarcina"
+     ],
+     [
+      "vaginul",
+      "ultima parte a căilor genitale"
+     ],
+     [
+      "glandele mamare",
+      "secretă lapte"
+     ]
+    ],
+    "e": "Descrieri din lecție."
+   },
+   {
+    "id": "sr-7",
+    "at": "final",
+    "sec": "caile",
+    "t": "tf",
+    "q": "Laptele matern poate fi, până la circa 6 luni, unica hrană și sursă de imunitate a copilului.",
+    "a": true,
+    "e": "Apoi se introduc treptat alte alimente."
+   }
+  ],
+  "unit": "biologie-7-u6"
  },
  "suprarenalele": {
   "title": "Glandele suprarenale",
@@ -37266,4 +39970,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

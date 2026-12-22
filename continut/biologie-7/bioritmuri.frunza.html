@@ -1,0 +1,27 @@
+<div class="lab" id="lab-frunza">
+<h3>Laborator: de ce cad frunzele toamna?</h3>
+<p style="margin:6px 0">Mută cursorul: cât de multă lumină primește frunza?</p>
+<label for="lum-frunza"><b>Lumină:</b> <span class="val">multă (vară)</span></label>
+<input type="range" id="lum-frunza" min="0" max="100" value="100" step="1" style="width:100%;min-height:44px">
+<svg viewBox="0 0 320 200" role="img" aria-label="O frunză care își schimbă culoarea după cantitatea de lumină" style="width:100%;max-width:420px;display:block;margin:6px auto">
+<rect width="320" height="200" rx="14" fill="#eef7ee"/>
+<path class="ram" d="M160 190 L160 120" stroke="#7a4b22" stroke-width="8" stroke-linecap="round"/>
+<path class="fr" d="M160 130 C70 110 60 40 160 20 C260 40 250 110 160 130Z" fill="#2e9d46" stroke="#1b5e20" stroke-width="3"/>
+<path d="M160 128 L160 36" stroke="#1b5e20" stroke-width="3"/>
+<text class="et" x="20" y="186" font-size="14" font-family="Georgia,serif" fill="#333">clorofilă: multă</text>
+</svg>
+<div class="out" aria-live="polite" style="min-height:4.5em"></div>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-frunza'), r = lab.querySelector('input'), v = lab.querySelector('.val'), fr = lab.querySelector('.fr'), et = lab.querySelector('.et'), out = lab.querySelector('.out');
+const upd = () => { const x = +r.value;
+  let c, t, h, e;
+  if (x > 66) { c = '#2e9d46'; v.textContent = 'multă (vară)'; t = 'Multă clorofilă: frunza face hrană din lumină și e verde.'; e = 'multă'; }
+  else if (x > 33) { c = '#c8b72a'; v.textContent = 'mai puțină (toamna)'; t = 'Zilele se scurtează: lumina e mai puțină, se face mai puțină clorofilă, iar frunza se îngălbenește.'; e = 'puțină'; }
+  else if (x > 8) { c = '#a0661a'; v.textContent = 'foarte puțină'; t = 'Activitatea de preparare a hranei se reduce treptat, frunza se usucă.'; e = 'aproape deloc'; }
+  else { c = '#6d4c2a'; v.textContent = 'aproape deloc (iarna)'; t = 'Producerea hranei s-a oprit; frunza uscată cade. E o adaptare la scăderea luminii.'; e = 'deloc'; }
+  fr.setAttribute('fill', c); et.textContent = 'clorofilă: ' + e; out.textContent = t; };
+r.addEventListener('input', upd); upd();
+}
+</script>
