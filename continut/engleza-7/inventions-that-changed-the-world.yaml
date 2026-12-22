@@ -1,0 +1,108 @@
+slug: inventions-that-changed-the-world
+titlu: "Culture: Inventions that changed the world"
+eticheta: "Limba engleză · Unitatea 1 · Lecția 13 din 15"
+intrebare: "Cine a pus primul pedala pe o bicicletă? Răspunsul sigur nu există."
+intro: "**Culture**: *Inventions that changed the world*. O poveste despre bicicletă: de la *draisine* (mașina fără pedale a lui Karl Drais, 1817) la bicicleta cu pedale. Manualul spune povestea unui băiat de 14 ani din Paris; lecția îți arată ce se știe sigur și ce e legendă. Cuvinte: *wooden, push, improvement, aristocrat, patent, ingenuity*. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Inventions that changed the world în engleză, clasa a VII-a: istoria bicicletei (draisine 1817, pedale în anii 1860), vocabular (patent, wooden, improvement, ingenuity) și legenda lui Ernest Michaux."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un om în mișcare"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="230" cy="90" r="30" fill="#b4530a"/><path d="M220 130l-30 80 60 40M190 210l-60 20M220 140l60 30M250 250l20 70" stroke="#b4530a" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Cine a inventat bicicleta?"
+  variante: "a) un băiat de 14 ani, sigur · b) mai mulți oameni, în timp · c) nimeni"
+  raspuns: |
+    **b)** Bicicleta a apărut treptat, cu contribuția mai multor oameni.
+sectiuni:
+- id: text
+  titlu: "Povestea bicicletei"
+  toc: Povestea
+  md: |
+    Rezumat scris de noi:
+
+    :::box The story of the bicycle
+    ***In 1817 a German inventor, Karl Drais, made a wooden machine with two wheels. People pushed it along with their feet. It was called a draisine. Later, in Paris, in the 1860s, workshops added pedals to this machine. Many people helped to improve it, and slowly it became the bicycle that we know.***
+    :::
+
+    [[lab bicicleta]]
+
+    [[mini]]
+- id: cuvinte
+  titlu: "Cuvinte"
+  toc: Cuvinte
+  md: |
+    :::cards
+    ***wooden*** = din lemn
+    ***to push*** = a împinge
+    ***an improvement*** = o îmbunătățire
+    ***an aristocrat*** = un aristocrat
+    ***a patent*** = un brevet
+    ***ingenuity*** = ingeniozitate
+    :::
+
+    :::rezolvat Exemplu rezolvat: potrivește
+    *The official legal right to make or sell an invention for a number of years.*
+    - Cuvântul: **patent**.
+    - Răspuns: ***a patent***
+    :::
+
+    :::randul Rândul tău: completează
+    *Something made of wood is ___.* (adjectiv)
+    raspuns: wooden
+    indiciu: Din lemn.
+    rezolvare: ***wooden***
+    :::
+
+    [[mini]]
+- id: azi
+  titlu: "Ce se știe azi"
+  toc: Azi
+  md: |
+    :::test
+    La test (după manual): *Ernest Michaux, fiul unui constructor de trăsuri, a pus primul pedala pe mașina vicontelui; bicicleta e un mijloc de transport ecologic.* Sunt întrebări Right / Wrong / Doesn't say.
+    ---
+    **Manualul** plasează *draisine* la Paris, „la mijlocul secolului al XIX-lea”. De fapt **Karl Drais** a inventat-o în **Germania, în 1817**. Cine a pus primii pedale (**Pierre Michaux, fiul lui Ernest, sau Pierre Lallement**) e **discutat de istorici**: cea mai veche dată sigură e în jurul anului **1864**; povestea cu vicontele e o legendă de familie. [Wikipedia, History of the bicycle](https://en.wikipedia.org/wiki/History_of_the_bicycle)
+    :::
+
+    :::ro În România
+    Bicicleta e un mijloc de transport ecologic și în orașele noastre: există piste pentru biciclete în multe orașe.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Draisine** (Karl Drais, **1817**, Germania) = fără pedale."
+- "Pedale: în jur de **1860–1864**; autorul e **disputat**."
+- "**patent** = brevet; **wooden** = din lemn."
+- "**improvement** = îmbunătățire."
+- "Bicicleta = mijloc de transport **ecologic**."
+greseli:
+- ["Drais invented the bicycle in Paris", "Drais made the **draisine** in **Germany**, 1817"]
+- ["a pattern = a patent", "**patent** = brevet"]
+glosar:
+- ["a wooden machine", "o mașină din lemn"]
+- ["to push", "a împinge"]
+- ["an improvement", "o îmbunătățire"]
+- ["an aristocrat", "un aristocrat"]
+- ["a patent", "un brevet"]
+- ["ingenuity", "ingeniozitate"]
+- ["pedals", "pedale"]
+- ["a bicycle", "o bicicletă"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 1. Exemplele și textele sunt scrise de noi."
+- "[Wikipedia, History of the bicycle](https://en.wikipedia.org/wiki/History_of_the_bicycle): draisine din 1817 și disputa despre pedale."
+linkuri_subsol:
+- [asking-for-repetition.html, "Lecția anterioară: Functions: Asking for repetition and clarification"]
+- [housework-paragraph.html, "Lecția următoare: Writing: A paragraph about housework"]
+intrebari:
+- {id: "e1m-m1", at: text, sec: text, t: mcq, q: "Cine a inventat draisine?", o: ["Karl Drais", "Ernest Michaux", "Richard Trevithick", "nimeni"], a: 0, e: "Drais."}
+- {id: "e1m-m2", at: text, sec: text, t: mcq, q: "Draisine avea…", o: ["roți și fără pedale", "pedale", "motor", "vele"], a: 0, e: "No pedals."}
+- {id: "e1m-m3", at: cuvinte, sec: cuvinte, t: mcq, q: "„Patent” înseamnă…", o: ["brevet", "pantof", "obiect", "joc"], a: 0, e: "Patent."}
+- {id: "e1m-m4", at: cuvinte, sec: cuvinte, t: mcq, q: "„Wooden” înseamnă…", o: ["din lemn", "din metal", "din hârtie", "din plastic"], a: 0, e: "Wooden."}
+- {id: "e1m-m5", at: azi, sec: azi, t: mcq, q: "Draisine a apărut în…", o: ["1817", "1917", "1517", "1717"], a: 0, e: "1817."}
+- {id: "e1m-m6", at: azi, sec: azi, t: mcq, q: "Cine a pus primii pedalele e…", o: ["discutat de istorici", "sigur Michaux", "sigur Lallement", "necunoscut mereu"], a: 0, e: "Disputat."}
+- {id: "e1m-1", at: final, sec: cuvinte, t: match, q: "Potrivește.", pairs: [["improvement", "îmbunătățire"], ["ingenuity", "ingeniozitate"], ["to push", "a împinge"], ["aristocrat", "aristocrat"]], e: "Cuvinte."}
+- {id: "e1m-2", at: final, sec: azi, t: tf, q: "Povestea cu vicontele și Ernest este sigur adevărată.", a: false, e: "E o legendă."}
+- {id: "e1m-3", at: final, sec: text, t: mcq, q: "Bicicleta a devenit ce știm azi…", o: ["treptat, cu ajutorul multor oameni", "într-o zi", "prin magie", "dintr-un joc"], a: 0, e: "Treptat."}
+- {id: "e1m-4", at: final, sec: text, t: mcq, q: "Bicicleta e…", o: ["un mijloc de transport ecologic", "un avion", "o navă", "un tren"], a: 0, e: "Eco."}
+- {id: "e1m-5", at: final, sec: cuvinte, t: tf, q: "„Ingenuity” înseamnă ingeniozitate.", a: true, e: "Da."}
+- {id: "e1m-6", at: final, sec: azi, t: mcq, q: "În ce țară a făcut Drais draisine?", o: ["Germania", "Franța", "România", "Japonia"], a: 0, e: "Germania."}
+- {id: "e1m-7", at: final, sec: text, t: mcq, q: "Pedalele s-au adăugat…", o: ["în anii 1860", "în 1700", "în 1900", "în 2000"], a: 0, e: "1860s."}

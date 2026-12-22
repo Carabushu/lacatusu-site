@@ -1,0 +1,98 @@
+slug: classroom-rules
+titlu: "Self-esteem: Classroom rules"
+eticheta: "Limba engleză · Unitatea 1 · Lecția 9 din 15"
+intrebare: "Ce reguli ar trebui să aibă clasa ta, dacă ai putea decide?"
+intro: "**Self-esteem**: *Classroom rules*. Scrii propoziții cu *have to, should(n't), must(n't)* despre ce fac elevii, spui ce crezi (*I think it's fair / not fair*) și votați regulile clasei. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Classroom rules în engleză, clasa a VII-a: reguli de clasă cu have to, should, must, cum îți spui părerea (fair / not fair) și cum votați regulile."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o stea"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 50l45 95 105 12-78 70 22 103-94-54-94 54 22-103-78-70 105-12z" fill="#f0a05a" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Care regulă de clasă ți se pare cea mai importantă?"
+  variante: "a) să ne ascultăm unii pe alții · b) să nu vorbim niciodată · c) să nu ne mișcăm"
+  raspuns: |
+    **a)** Respectul și ascultarea fac clasa un loc bun pentru toți.
+sectiuni:
+- id: reguli
+  titlu: "Reguli în clasă"
+  toc: Reguli
+  md: |
+    :::cards
+    ***Students have to study for their tests.*** = e necesar.
+    ***Students should speak English as much as possible.*** = e o idee bună.
+    ***Students mustn't leave rubbish on their desks.*** = e interzis.
+    ***Students don't have to wear a uniform.*** = nu e necesar (exemplu).
+    :::
+
+    [[lab clasa]]
+
+    [[mini]]
+- id: parere
+  titlu: "Părerea ta"
+  toc: Părerea
+  md: |
+    :::rezolvat Exemplu rezolvat: spune-ți părerea
+    *Students shouldn't use phones in lessons.* Ești de acord?
+    - Alegi: de acord / nu.
+    - Dai un motiv.
+    - Răspuns: ***I think it's a good idea because phones can distract students.***
+    :::
+
+    :::randul Rândul tău: completează
+    *Students ___ leave rubbish on their desks.* (interzis)
+    raspuns: mustn't
+    indiciu: Interzis.
+    rezolvare: ***mustn't***
+    :::
+
+    [[mini]]
+- id: vot
+  titlu: "Votul"
+  toc: Votul
+  md: |
+    Alegeți în clasă cinci reguli: propune, discută (*I think it's fair that …*), votează, scrie-le pe un afiș și semnați-l.
+
+    :::test
+    Aceasta e o activitate de vorbit și de scris, nu un test cu răspuns unic. Contează propozițiile clare cu *have to, should, must*.
+    ---
+    Regulile bune sunt puține, clare și pe care le înțeleg toți; când toți participă la alegerea lor, le respectă mai ușor.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**have to** = necesar; **should** = sfat; **must / mustn't** = obligație / interdicție."
+- "**I think it's fair / not fair that …**"
+- "**I agree / disagree because …**"
+- "Regulile bune sunt **puține și clare**."
+- "Voturi: **propun, discut, votez**."
+greseli:
+- ["Students mustn't to talk.", "Students **mustn't talk**."]
+- ["It's not fair to me that", "It's not **fair that**"]
+glosar:
+- ["classroom rules", "regulile clasei"]
+- ["rubbish", "gunoi"]
+- ["It's fair", "E corect."]
+- ["It's not fair", "Nu e corect."]
+- ["vote", "a vota"]
+- ["a poster", "un afiș"]
+- ["I agree because …", "Sunt de acord pentru că …"]
+- ["I disagree because …", "Nu sunt de acord pentru că …"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 1. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [housework.html, "Lecția anterioară: Vocabulary: Housework"]
+- [treasure-hunt.html, "Lecția următoare: Photostory: The treasure hunt"]
+intrebari:
+- {id: "e1i-m1", at: reguli, sec: reguli, t: mcq, q: "„Students have to study for tests” înseamnă…", o: ["e necesar", "e interzis", "e o idee", "e un joc"], a: 0, e: "Have to."}
+- {id: "e1i-m2", at: reguli, sec: reguli, t: mcq, q: "„Rubbish” înseamnă…", o: ["gunoi", "carte", "pix", "scaun"], a: 0, e: "Rubbish."}
+- {id: "e1i-m3", at: parere, sec: parere, t: mcq, q: "„It's not fair” înseamnă…", o: ["nu e corect", "e frumos", "e ușor", "e vechi"], a: 0, e: "Not fair."}
+- {id: "e1i-m4", at: parere, sec: parere, t: mcq, q: "Cum spui că ești de acord?", o: ["I agree because …", "No way", "Maybe never", "Stop"], a: 0, e: "Agree."}
+- {id: "e1i-m5", at: vot, sec: vot, t: mcq, q: "O regulă bună este…", o: ["clară și respectată de toți", "secretă", "foarte lungă", "impusă fără explicație"], a: 0, e: "Clară."}
+- {id: "e1i-m6", at: vot, sec: vot, t: mcq, q: "Ce faceți cu regulile?", o: ["le votați și le puneți pe afiș", "le ascundeți", "le ștergeți", "le uitați"], a: 0, e: "Votați."}
+- {id: "e1i-1", at: final, sec: reguli, t: match, q: "Potrivește.", pairs: [["have to", "necesar"], ["should", "sfat"], ["mustn't", "interzis"], ["don't have to", "nu e necesar"]], e: "Moduri."}
+- {id: "e1i-2", at: final, sec: reguli, t: tf, q: "Elevii trebuie să lase gunoi pe bănci.", a: false, e: "Mustn't."}
+- {id: "e1i-3", at: final, sec: parere, t: mcq, q: "„I think it's fair that …” exprimă…", o: ["o părere", "o întrebare", "un ordin", "un nume"], a: 0, e: "Părere."}
+- {id: "e1i-4", at: final, sec: parere, t: mcq, q: "Regulile se discută…", o: ["în clasă, cu respect", "în secret", "doar cu directorul", "niciodată"], a: 0, e: "Discuție."}
+- {id: "e1i-5", at: final, sec: vot, t: tf, q: "Votul ajută ca toți să respecte regulile.", a: true, e: "Da."}
+- {id: "e1i-6", at: final, sec: reguli, t: mcq, q: "„Students should speak English as much as possible” e…", o: ["un sfat", "o interdicție", "o obligație", "o glumă"], a: 0, e: "Should."}
+- {id: "e1i-7", at: final, sec: vot, t: mcq, q: "„A poster” înseamnă…", o: ["un afiș", "un pix", "un test", "un scaun"], a: 0, e: "Poster."}

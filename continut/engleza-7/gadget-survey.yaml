@@ -1,0 +1,102 @@
+slug: gadget-survey
+titlu: "Writing: A gadget investigation"
+eticheta: "Limba engleză · Unitatea 1 · Lecția 15 din 15"
+intrebare: "Care e aparatul preferat al colegilor tăi? Și al cărei țări e compania?"
+intro: "**Writing / Project**: *A gadget investigation*. Faci un sondaj despre aparatele preferate ale colegilor (întrebări: *Do you have a favourite gadget? Where did you get it? Why is it useful? How often do you use it? Could you do without it?*), numeri răspunsurile și le arăți într-un grafic (diagramă circulară). Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "A gadget investigation în engleză, clasa a VII-a: sondaj despre aparate preferate, întrebări, notițe, diagramă circulară și prezentare, cu vocabular și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un ceas"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="120" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M200 200V120M200 200l55 30" stroke="#b4530a" stroke-width="14" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Cum arăți rezultatele unui sondaj cu mai multe categorii?"
+  variante: "a) într-un grafic circular · b) într-o poezie · c) într-un desen la întâmplare"
+  raspuns: |
+    **a)** O diagramă circulară (*pie chart*) arată cât din total reprezintă fiecare categorie.
+sectiuni:
+- id: intrebari
+  titlu: "Întrebările sondajului"
+  toc: Întrebări
+  md: |
+    :::cards
+    ***Do you have a favourite gadget? What is it?***
+    ***Where did you get it from?***
+    ***Why is it useful to you?***
+    ***How often do you use it?***
+    ***Do you think you could do without it?***
+    :::
+
+    [[lab sondaj]]
+
+    [[mini]]
+- id: grafic
+  titlu: "Grafic circular"
+  toc: Grafic
+  md: |
+    :::rezolvat Exemplu rezolvat: calculează
+    *10 colegi: 5 aleg smartphone, 3 laptop, 2 tabletă.* Ce parte din cerc e smartphone?
+    - 5 din 10 = jumătate.
+    - Răspuns: ***50%***
+    :::
+
+    :::randul Rândul tău: calculează
+    *20 colegi, 5 aleg tabletă. Câte procente?*
+    raspuns: 25
+    indiciu: 5 din 20.
+    rezolvare: ***25***
+    :::
+
+    Pași: întreabă → numără → calculează procente → desenează diagrama → prezintă.
+
+    Atenție la date personale: nu scrie numele colegilor în tabel, doar răspunsurile.
+
+    [[mini]]
+- id: scriere
+  titlu: "Prezintă"
+  toc: Prezintă
+  md: |
+    Prezintă rezultatele: *Most students chose the smartphone. Fewer students chose the tablet. Nobody chose the MP3 player.*
+
+    :::test
+    Aceasta e o activitate practică de grup. Contează propoziții clare, numere corecte și un grafic clar. Poți folosi un tabel de calcul sau hârtie.
+    ---
+    Un sondaj mic nu arată opiniile tuturor: rezultatele sunt doar pentru clasa ta, nu pentru toată țara.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**survey** = sondaj; **pie chart** = diagramă circulară."
+- "**Most / fewer / nobody** = cei mai mulți / mai puțini / nimeni."
+- "Procente: **parte / total × 100**."
+- "**How often do you use it?**"
+- "Un sondaj mic **nu** reprezintă toată țara."
+greseli:
+- ["a sondaj", "a **survey**"]
+- ["fewer people chose is", "**fewer** students chose"]
+glosar:
+- ["a survey", "un sondaj"]
+- ["a pie chart", "o diagramă circulară"]
+- ["a favourite gadget", "un aparat preferat"]
+- ["How often", "Cât de des?"]
+- ["Most students", "cei mai mulți elevi"]
+- ["Fewer students", "mai puțini elevi"]
+- ["Nobody", "nimeni"]
+- ["useful", "util"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 1. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [housework-paragraph.html, "Lecția anterioară: Writing: A paragraph about housework"]
+- [the-easy-life.html, "Lecția următoare: Recapitulare: The easy life"]
+intrebari:
+- {id: "e1o-m1", at: intrebari, sec: intrebari, t: mcq, q: "„Survey” înseamnă…", o: ["sondaj", "test", "cadou", "joc"], a: 0, e: "Survey."}
+- {id: "e1o-m2", at: intrebari, sec: intrebari, t: mcq, q: "„Gadget” înseamnă…", o: ["aparat", "joc", "oraș", "nume"], a: 0, e: "Gadget."}
+- {id: "e1o-m3", at: grafic, sec: grafic, t: mcq, q: "10 colegi, 5 aleg smartphone. Procent:", o: ["50%", "5%", "500%", "15%"], a: 0, e: "50%."}
+- {id: "e1o-m4", at: grafic, sec: grafic, t: mcq, q: "20 colegi, 5 aleg tabletă. Procent:", o: ["25%", "5%", "50%", "10%"], a: 0, e: "25%."}
+- {id: "e1o-m5", at: scriere, sec: scriere, t: mcq, q: "„Most students chose…” înseamnă…", o: ["cei mai mulți au ales", "nimeni nu a ales", "toți au ales", "doi au ales"], a: 0, e: "Most."}
+- {id: "e1o-m6", at: scriere, sec: scriere, t: mcq, q: "„Nobody chose” înseamnă…", o: ["nimeni nu a ales", "toți au ales", "unii", "mulți"], a: 0, e: "Nobody."}
+- {id: "e1o-1", at: final, sec: intrebari, t: match, q: "Potrivește.", pairs: [["survey", "sondaj"], ["pie chart", "diagramă circulară"], ["favourite", "preferat"], ["useful", "util"]], e: "Cuvinte."}
+- {id: "e1o-2", at: final, sec: scriere, t: tf, q: "Un sondaj într-o clasă reprezintă toată țara.", a: false, e: "Doar clasa."}
+- {id: "e1o-3", at: final, sec: intrebari, t: mcq, q: "Care e o întrebare de sondaj?", o: ["How often do you use it?", "What blue?", "Who rain?", "Be you?"], a: 0, e: "Întrebare."}
+- {id: "e1o-4", at: final, sec: grafic, t: mcq, q: "10 colegi, 3 aleg laptop. Procent:", o: ["30%", "3%", "13%", "7%"], a: 0, e: "30%."}
+- {id: "e1o-5", at: final, sec: grafic, t: tf, q: "Procentul = parte / total × 100.", a: true, e: "Da."}
+- {id: "e1o-6", at: final, sec: scriere, t: mcq, q: "Ce nu pui în tabel?", o: ["numele colegilor", "răspunsurile", "datele", "categoriile"], a: 0, e: "Fără nume."}
+- {id: "e1o-7", at: final, sec: scriere, t: mcq, q: "„Fewer” înseamnă…", o: ["mai puțini", "mai mulți", "toți", "niciunul"], a: 0, e: "Fewer."}

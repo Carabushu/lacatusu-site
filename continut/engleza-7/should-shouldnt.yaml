@@ -1,0 +1,100 @@
+slug: should-shouldnt
+titlu: "Grammar: should / shouldn't"
+eticheta: "Limba engleză · Unitatea 1 · Lecția 5 din 15"
+intrebare: "Ce sfat dai unui prieten care are dureri de cap sau e obosit?"
+intro: "**Grammar**: *should / shouldn't* pentru sfaturi. *Should* = e o idee bună; *shouldn't* = nu e o idee bună. Dai sfaturi cu o idee de inventator (*You should start with a little idea*) și la situații de zi cu zi (*I've got a headache. — You should take a pill.* sau, mai bine, *You should rest.*). Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "should și shouldn't în engleză, clasa a VII-a: cum dai sfaturi, regula, exerciții cu situații (dureri de cap, sete, ochi obosiți) și sfaturi pentru un inventator începător."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un bec"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 60a90 90 0 0 1 50 165v40h-100v-40A90 90 0 0 1 200 60z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M160 290h80M170 320h60" stroke="#b4530a" stroke-width="12" stroke-linecap="round"/><path d="M200 140v60" stroke="#f0a05a" stroke-width="12" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "„You should drink water.” E un ordin sau un sfat?"
+  variante: "a) ordin · b) sfat · c) interdicție"
+  raspuns: |
+    **b)** *Should* dă un sfat: e o idee bună, nu o obligație.
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    :::cards
+    ***You should start with a little idea.*** = Ar trebui (e o idee bună).
+    ***You shouldn't give up your job.*** = Nu ar trebui (nu e o idee bună).
+    ***Should I tell her? — Yes, you should. / No, you shouldn't.*** = Întrebare.
+    :::
+
+    Pentru toate persoanele: **should** / **shouldn't** + verb fără *to* (*he should go*, nu *shoulds*).
+
+    [[lab sfaturi]]
+
+    [[mini]]
+- id: situatii
+  titlu: "Sfaturi pentru situații"
+  toc: Situații
+  md: |
+    :::rezolvat Exemplu rezolvat: dă un sfat
+    *I'm really thirsty.* Ce sfat dai?
+    - Setea trece cu apă.
+    - Răspuns: ***You should drink some water.***
+    :::
+
+    :::randul Rândul tău: completează
+    *My eyes are tired. You ___ read your book any more.* (should / shouldn't)
+    raspuns: shouldn't
+    indiciu: Nu e o idee bună să citești mai mult.
+    rezolvare: ***shouldn't***
+    :::
+
+    Alte sfaturi: *I feel sick. → You shouldn't eat any more cake.* · *I'm tired. → You should go to bed.* · *I've got a headache. → You should rest and drink water.*
+
+    [[mini]]
+- id: inventator
+  titlu: "Sfaturi pentru un inventator"
+  toc: Inventator
+  md: |
+    Un expert îi sfătuiește pe doi tineri care vor să inventeze (**scris de noi**): ***You should start with a little idea. You shouldn't wait for a million-pound idea. You should work on your best idea first. You shouldn't forget your other ideas. You shouldn't give up your job at once.***
+
+    :::test
+    La test completezi cu *should / shouldn't*; iar la speaking spui dacă ești de acord (*I agree: students shouldn't use phones in lessons*).
+    ---
+    Sfaturile de sănătate din lecție sunt simple. Pentru o boală sau durere care nu trece, mergi la un medic.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**should** = e o idee bună; **shouldn't** = nu e o idee bună."
+- "După **should**: verb **fără to**."
+- "Fără **-s** la **he / she / it**."
+- "Întrebare: **Should I …?**"
+- "Pentru dureri care nu trec: **medicul**."
+greseli:
+- ["He shoulds go.", "He **should** go."]
+- ["You should to rest.", "You should **rest**."]
+glosar:
+- ["You should rest", "Ar trebui să te odihnești."]
+- ["You shouldn't give up", "Nu ar trebui să renunți."]
+- ["Should I tell her", "Ar trebui să-i spun?"]
+- ["a headache", "dureri de cap"]
+- ["tired eyes", "ochi obosiți"]
+- ["start with a little idea", "începe cu o idee mică"]
+- ["work on your best idea", "lucrează la cea mai bună idee"]
+- ["I agree", "Sunt de acord."]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 1. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [gadgets.html, "Lecția anterioară: Vocabulary: Gadgets"]
+- [robot-reviews-2066.html, "Lecția următoare: Reading: Robots in 2066"]
+intrebari:
+- {id: "e1e-m1", at: regula, sec: regula, t: mcq, q: "„You ___ start with a little idea.” (sfat)", o: ["should", "shouldn't", "mustn't", "don't"], a: 0, e: "Should."}
+- {id: "e1e-m2", at: regula, sec: regula, t: mcq, q: "„You ___ give up.” (nu e o idee bună)", o: ["shouldn't", "should", "must", "have"], a: 0, e: "Shouldn't."}
+- {id: "e1e-m3", at: regula, sec: regula, t: mcq, q: "După should urmează…", o: ["verb fără to", "verb cu to", "-ing", "trecut"], a: 0, e: "Infinitiv scurt."}
+- {id: "e1e-m4", at: regula, sec: regula, t: mcq, q: "Care e corectă?", o: ["He should go.", "He shoulds go.", "He should goes.", "He should to go."], a: 0, e: "Should go."}
+- {id: "e1e-m5", at: situatii, sec: situatii, t: mcq, q: "„I'm really thirsty.” — ___", o: ["You should drink some water.", "You shouldn't drink.", "You should sleep.", "You should read."], a: 0, e: "Water."}
+- {id: "e1e-m6", at: situatii, sec: situatii, t: mcq, q: "„I'm tired.” — ___", o: ["You should go to bed.", "You should run.", "You shouldn't sleep.", "You should eat cake."], a: 0, e: "Bed."}
+- {id: "e1e-1", at: final, sec: regula, t: match, q: "Potrivește.", pairs: [["should", "e o idee bună"], ["shouldn't", "nu e o idee bună"], ["Should I …?", "întrebare de sfat"], ["should + verb", "fără to"]], e: "Reguli."}
+- {id: "e1e-2", at: final, sec: regula, t: tf, q: "„Should” este un ordin dur.", a: false, e: "E sfat."}
+- {id: "e1e-3", at: final, sec: inventator, t: mcq, q: "Expertul spune: „You ___ start with a little idea.”", o: ["should", "shouldn't", "mustn't", "cannot"], a: 0, e: "Should."}
+- {id: "e1e-4", at: final, sec: inventator, t: mcq, q: "„You shouldn't give up your job at once” înseamnă…", o: ["nu e bine să renunți la job brusc", "trebuie să renunți", "nu ai job", "ai două joburi"], a: 0, e: "Shouldn't."}
+- {id: "e1e-5", at: final, sec: inventator, t: tf, q: "Pentru o durere care nu trece mergi la medic.", a: true, e: "Da."}
+- {id: "e1e-6", at: final, sec: situatii, t: mcq, q: "„I feel sick.” — ___", o: ["You shouldn't eat any more cake.", "You should eat more cake.", "You should run.", "You should shout."], a: 0, e: "Cake."}
+- {id: "e1e-7", at: final, sec: regula, t: mcq, q: "„___ I tell her?” (întrebare)", o: ["Should", "Shoulds", "Do should", "Am"], a: 0, e: "Should I."}

@@ -1,0 +1,101 @@
+slug: dry-bath-inventor
+titlu: "Reading: A young inventor"
+eticheta: "Limba engleză · Unitatea 1 · Lecția 1 din 15"
+intrebare: "Poate un adolescent să inventeze ceva care ajută milioane de oameni?"
+intro: "**Reading**: despre un tânăr inventator real, Ludwick Marishane, și gelul *DryBath*, o loțiune care înlocuiește baia când nu ai apă. Cuvinte (*invent, research, shocking, huge problem, blind, infection*), propoziții T/F și ce știm azi despre trachom. Textul e scris de noi. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "A young inventor în engleză, clasa a VII-a: Ludwick Marishane și DryBath, vocabular (invent, research, shocking, infection, blind), T/F și date verificate despre trachom."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un bec"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 60a90 90 0 0 1 50 165v40h-100v-40A90 90 0 0 1 200 60z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M160 290h80M170 320h60" stroke="#b4530a" stroke-width="12" stroke-linecap="round"/><path d="M200 140v60" stroke="#f0a05a" stroke-width="12" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Câți oameni din lume nu au acces la apă curată sigură?"
+  variante: "a) nimeni · b) milioane de oameni · c) toți"
+  raspuns: |
+    **b)** Milioane de oameni; de aceea invențiile care economisesc apă contează.
+sectiuni:
+- id: text
+  titlu: "Povestea inventatorului"
+  toc: Textul
+  md: |
+    Rezumat scris de noi, pe baza unor surse publice:
+
+    :::box Ludwick Marishane and DryBath
+    ***Ludwick Marishane is a South African inventor. When he was at school, a friend said that it would be great to have something to put on your skin so that you don't have to take a bath. Ludwick thought it was a good idea. He researched the topic on the internet and he found some shocking facts: millions of people in the world don't have easy access to clean water, and dirty water can cause terrible illnesses. He decided to make a gel for the skin. Later, as a student, he developed it and called it DryBath. It cleans the skin without water, so it also saves water. Ludwick has won several prizes for it.***
+    :::
+
+    [[lab dry]]
+
+    [[mini]]
+- id: adevarat
+  titlu: "T sau F?"
+  toc: T/F
+  md: |
+    :::rezolvat Exemplu rezolvat: T sau F?
+    *Ludwick Marishane is from Brazil.* (T/F)
+    - Textul spune: **South African**.
+    - Afirmația e falsă → **F**.
+    - Corectat: ***Ludwick Marishane is from South Africa.***
+    :::
+
+    :::randul Rândul tău: completează
+    *DryBath is a ___ you put on your skin instead of taking a bath.* (gel)
+    raspuns: gel
+    indiciu: Un produs moale, ca o cremă.
+    rezolvare: ***gel***
+    :::
+
+    Cuvinte de reținut: ***invent*** (a inventa), ***research*** (a cerceta), ***shocking*** (șocant), ***infection*** (infecție), ***blind*** (orb).
+
+    [[mini]]
+- id: azi
+  titlu: "Ce se știe azi"
+  toc: Azi
+  md: |
+    :::test
+    La test: *Ludwick is from South Africa. DryBath saves water. Trachoma is an illness that can make people blind.*
+    ---
+    Manualul spune că **opt milioane de oameni** iau trachom în fiecare an. Conform OMS, trachomul e o infecție a ochilor provocată de o bacterie (*Chlamydia trachomatis*): azi circa **92 de milioane** de oameni trăiesc în zone unde boala există, iar aproximativ **1,9 milioane** au vedere slabă sau sunt orbi din cauza ei. Spălatul feței cu apă curată e una din măsurile de prevenire, alături de antibiotice, operații și apă și canalizare mai bune. [OMS, trachom](https://www.who.int/en/news-room/fact-sheets/detail/trachoma)
+    :::
+
+    :::ro Din România
+    La noi apa curată din robinet e disponibilă aproape peste tot, dar economisirea apei (robinet închis la spălatul pe dinți) contează și aici.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**invent** = a inventa; **inventor** = inventator."
+- "**research** = a cerceta; **shocking** = șocant."
+- "**DryBath** = gel pentru piele, fără apă."
+- "**Trachoma** = infecție a ochilor care poate duce la orbire."
+- "Spălatul feței cu **apă curată** ajută la prevenire."
+greseli:
+- ["inventor = invenție", "**inventor** = persoana; **invention** = lucrul"]
+- ["I researched on the camera.", "I researched **on the internet**."]
+glosar:
+- ["invent", "a inventa"]
+- ["an inventor", "un inventor"]
+- ["research", "a cerceta"]
+- ["shocking", "șocant"]
+- ["a huge problem", "o problemă uriașă"]
+- ["blind", "orb"]
+- ["an infection", "o infecție"]
+- ["clean water", "apă curată"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 1. Exemplele și textele sunt scrise de noi."
+- "[OMS, Trachoma](https://www.who.int/en/news-room/fact-sheets/detail/trachoma) și [Universitatea din Cape Town, 2011](https://news.uct.ac.za/article/-2011-11-28-student-awash-with-awards-for-bath-substituting-lotion): despre trachom, DryBath și premiile lui Ludwick Marishane."
+linkuri_subsol:
+- [caring-for-people.html, "Lecția următoare: Values: Caring for people and the environment"]
+intrebari:
+- {id: "e1a-m1", at: text, sec: text, t: mcq, q: "„Invent” înseamnă…", o: ["a inventa", "a vinde", "a spăla", "a bea"], a: 0, e: "Invent."}
+- {id: "e1a-m2", at: text, sec: text, t: mcq, q: "DryBath este…", o: ["un gel pentru piele", "un săpun lichid", "o mașină", "un robinet"], a: 0, e: "Gel."}
+- {id: "e1a-m3", at: adevarat, sec: adevarat, t: mcq, q: "Ludwick Marishane e din…", o: ["Africa de Sud", "Anglia", "Brazilia", "Japonia"], a: 0, e: "South Africa."}
+- {id: "e1a-m4", at: adevarat, sec: adevarat, t: mcq, q: "„Shocking” înseamnă…", o: ["șocant", "plăcut", "scurt", "vechi"], a: 0, e: "Shocking."}
+- {id: "e1a-m5", at: azi, sec: azi, t: mcq, q: "Trachomul este…", o: ["o infecție a ochilor", "o boală de dinți", "o răceală", "o alergie"], a: 0, e: "Eye infection."}
+- {id: "e1a-m6", at: azi, sec: azi, t: mcq, q: "Ce ajută la prevenirea trachomului?", o: ["spălatul feței cu apă curată", "mai multă ciocolată", "somn mai puțin", "jocuri"], a: 0, e: "Face washing."}
+- {id: "e1a-1", at: final, sec: text, t: match, q: "Potrivește.", pairs: [["research", "a cerceta"], ["blind", "orb"], ["infection", "infecție"], ["inventor", "inventator"]], e: "Cuvinte."}
+- {id: "e1a-2", at: final, sec: adevarat, t: tf, q: "DryBath economisește apă.", a: true, e: "Da."}
+- {id: "e1a-3", at: final, sec: azi, t: mcq, q: "Câte persoane au vedere slabă sau sunt orbi din cauza trachomului (OMS)?", o: ["circa 1,9 milioane", "8 milioane pe an", "1 miliard", "100"], a: 0, e: "1,9 milioane."}
+- {id: "e1a-4", at: final, sec: azi, t: tf, q: "Manualul spune 8 milioane de cazuri noi pe an; OMS dă alte cifre.", a: true, e: "Verifică sursa."}
+- {id: "e1a-5", at: final, sec: text, t: mcq, q: "„Research” se face…", o: ["pe internet sau în cărți", "doar pe stradă", "în somn", "în mașină"], a: 0, e: "Research."}
+- {id: "e1a-6", at: final, sec: adevarat, t: mcq, q: "Ludwick a vrut să facă un produs…", o: ["pentru piele", "pentru mâncare", "pentru mașini", "pentru haine"], a: 0, e: "Skin."}
+- {id: "e1a-7", at: final, sec: azi, t: mcq, q: "Unde cauți date sigure despre sănătate?", o: ["pe site-ul OMS", "pe un meme", "într-un zvon", "pe un joc"], a: 0, e: "Surse oficiale."}

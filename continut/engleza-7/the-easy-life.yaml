@@ -1,0 +1,97 @@
+slug: the-easy-life
+titlu: "Recapitulare: The easy life"
+eticheta: "Limba engleză · Unitatea 1 · Recapitulare"
+intrebare: "Cât de bine ții minte tot ce ai învățat despre invenții, reguli și treburi?"
+intro: "**Recapitulare**: *The easy life*. Tabelul lui *have to*, *should*, *must* și diferența *mustn't* / *don't have to*, cuvinte (aparate, treburi, expresii cu *like*), cum arată *Test yourself* (vocabular, gramatică, scris) și link spre testele cu notă. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Recapitulare Unitatea 1, The easy life, engleză clasa a VII-a: have to, should, must, mustn't vs. don't have to, aparate, treburi, ce cere Test yourself."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o stea"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 50l45 95 105 12-78 70 22 103-94-54-94 54 22-103-78-70 105-12z" fill="#f0a05a" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "„You mustn't” sau „You don't have to”: care interzice?"
+  variante: "a) don't have to · b) mustn't · c) amândouă"
+  raspuns: |
+    **b)** *Mustn't* = interzis; *don't have to* = nu e necesar.
+sectiuni:
+- id: tabel
+  titlu: "Tabelul unității"
+  toc: Tabelul
+  md: |
+    :::cards
+    ***have to / has to*** = necesar (*She has to hurry*).
+    ***don't / doesn't have to*** = nu e necesar.
+    ***should / shouldn't*** = sfat.
+    ***must*** = obligatoriu; ***mustn't*** = interzis.
+    ***Gadgets*** = satnav, MP3 player, torch, remote control, headphones.
+    ***Housework*** = vacuum, tidy up, do the washing-up, make the beds.
+    ***Like*** = looks like, sounds like, tastes like, Like what?
+    :::
+
+    [[lab recap]]
+
+    [[mini]]
+- id: test
+  titlu: "Cum arată testul"
+  toc: Testul
+  md: |
+    *Test yourself, Units 1 & 2* are: **matching** (ce panou spune ce: *You have to be over 18 / You mustn't swim here / You don't have to pay*), **replici** (*It's very dark → Here's a torch for you*), **ascultare** (note), **vocabular** și **gramatică** (*have to / must / should*).
+
+    :::rezolvat Exemplu rezolvat: alege
+    *I've got a headache. — You ___ go to bed for half an hour.*
+    - Sfat → **should**.
+    - Răspuns: ***should***
+    :::
+
+    :::randul Rândul tău: completează
+    *You ___ pay. It's free for children under nine.* (nu e necesar)
+    raspuns: don't have to
+    indiciu: Nu e interzis, nu e necesar.
+    rezolvare: ***don't have to***
+    :::
+
+    [[mini]]
+- id: teste
+  titlu: "Testele cu notă"
+  toc: Teste
+  md: |
+    Acum încearcă **zece teste cu notă** (de la 1 la 10): [Teste recapitulative, unitatea 1](teste-u1.html).
+
+    [[mini]]
+pe_scurt:
+- "**have to / has to** = necesar; **don't have to** = nu e necesar."
+- "**should / shouldn't** = sfat."
+- "**must** = obligatoriu; **mustn't** = interzis."
+- "**satnav, torch, headphones, remote control**; **vacuum, tidy up, make the beds**."
+- "**looks like, sounds like, tastes like, Like what?**"
+greseli:
+- ["He have to", "He **has to**"]
+- ["You don't must", "You **mustn't** / **don't have to**"]
+glosar:
+- ["She has to hurry", "Ea trebuie să se grăbească."]
+- ["You don't have to pay", "Nu trebuie să plătești."]
+- ["You should rest", "Ar trebui să te odihnești."]
+- ["You mustn't swim here", "Nu ai voie să înoți aici."]
+- ["a torch", "o lanternă"]
+- ["tidy up", "a face ordine"]
+- ["It looks like a dog", "Seamănă cu un câine."]
+- ["Like what", "De exemplu?"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 1. Exemplele și textele sunt scrise de noi."
+- "Manualul de limba engleză pentru clasa a VII-a, „Test yourself, Units 1 & 2” (Let's practise)."
+linkuri_subsol:
+- [gadget-survey.html, "Lecția anterioară: Writing: A gadget investigation"]
+- [teste-u1.html, "Teste recapitulative cu notă, unitatea 1"]
+intrebari:
+- {id: "e1z-m1", at: tabel, sec: tabel, t: mcq, q: "„She ___ hurry.” (nu e necesar)", o: ["doesn't have to", "mustn't", "must", "has to not"], a: 0, e: "Doesn't."}
+- {id: "e1z-m2", at: tabel, sec: tabel, t: mcq, q: "„You ___ swim here: sharks!”", o: ["mustn't", "don't have to", "should", "have to"], a: 0, e: "Mustn't."}
+- {id: "e1z-m3", at: tabel, sec: tabel, t: mcq, q: "„You ___ go to bed.” (sfat)", o: ["should", "must not", "have", "are"], a: 0, e: "Should."}
+- {id: "e1z-m4", at: tabel, sec: tabel, t: mcq, q: "„It's very dark.” — „___”", o: ["Here's a torch for you.", "You need headphones.", "Use a calculator.", "Use a docking station."], a: 0, e: "Torch."}
+- {id: "e1z-m5", at: test, sec: test, t: mcq, q: "„Opening hours 9–11.30” spune…", o: ["magazinul e deschis dimineața", "magazinul e închis", "e gratuit", "e interzis"], a: 0, e: "Hours."}
+- {id: "e1z-m6", at: test, sec: test, t: mcq, q: "„Free to children under nine” înseamnă…", o: ["copiii sub nouă ani nu plătesc", "toți plătesc", "copiii plătesc mai mult", "adulții intră gratis"], a: 0, e: "Free."}
+- {id: "e1z-1", at: final, sec: tabel, t: match, q: "Potrivește.", pairs: [["torch", "lanternă"], ["vacuum the floor", "a da cu aspiratorul"], ["looks like", "arată ca"], ["must", "obligatoriu"]], e: "Cuvinte."}
+- {id: "e1z-2", at: final, sec: tabel, t: tf, q: "„Don't have to” înseamnă „interzis”.", a: false, e: "Nu e necesar."}
+- {id: "e1z-3", at: final, sec: test, t: mcq, q: "„Like what?” înseamnă…", o: ["de exemplu?", "ce e asta?", "cine ești?", "unde?"], a: 0, e: "Exemplu."}
+- {id: "e1z-4", at: final, sec: test, t: mcq, q: "„You should call for more information” înseamnă…", o: ["ar trebui să suni", "trebuie să suni", "nu suna", "e interzis să suni"], a: 0, e: "Should."}
+- {id: "e1z-5", at: final, sec: tabel, t: mcq, q: "„Do the washing-up” înseamnă…", o: ["a spăla vasele", "a călca", "a găti", "a mătura"], a: 0, e: "Washing-up."}
+- {id: "e1z-6", at: final, sec: test, t: tf, q: "„Mustn't” se folosește pentru ceva interzis.", a: true, e: "Da."}
+- {id: "e1z-7", at: final, sec: tabel, t: mcq, q: "Pentru o persoană a III-a: „He ___ study.” (nu e necesar)", o: ["doesn't have to", "don't have to", "not has to", "haven't to"], a: 0, e: "Doesn't."}

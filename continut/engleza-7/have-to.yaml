@@ -1,0 +1,104 @@
+slug: have-to
+titlu: "Grammar: have to / don't have to"
+eticheta: "Limba engleză · Unitatea 1 · Lecția 3 din 15"
+intrebare: "„Trebuie să” și „nu trebuie să”: cum le spui în engleză?"
+intro: "**Grammar**: *have to / don't have to*. *Have to* = e necesar; *don't have to* = nu e necesar. Afirmativ, negativ, întrebări, răspunsuri scurte, cu *has to* la persoana a III-a. Exerciții cu imagini imaginare și propoziții. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "have to și don't have to în engleză, clasa a VII-a: necesitate și lipsa necesității, forma la persoana a III-a (has to, doesn't have to), întrebări, răspunsuri scurte, exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o bifă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="130" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M130 205l50 50 100-110" stroke="#b4530a" stroke-width="22" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "„You don't have to shout.” Înseamnă că…"
+  variante: "a) ai voie să strigi · b) nu e nevoie să strigi · c) e interzis să strigi"
+  raspuns: |
+    **b)** *Don't have to* = nu e necesar. Nu e o interdicție.
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    :::cards
+    ***They have to wash their faces with clean water.*** = Trebuie să (e necesar).
+    ***People don't have to take expensive medication.*** = Nu trebuie să (nu e necesar).
+    ***He has to hurry.*** = El trebuie să se grăbească (*he / she / it* → *has to*).
+    ***She doesn't have to hurry.*** = Ea nu trebuie să se grăbească.
+    ***Do I have to help? — Yes, you do. / No, you don't.*** = Întrebare.
+    ***Does he have to help? — Yes, he does. / No, he doesn't.***
+    :::
+
+    După *have to* urmează verbul la infinitiv fără *to* (*have to help*).
+
+    [[lab haveto]]
+
+    [[mini]]
+- id: exercitii
+  titlu: "Alege forma"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: alege
+    *The bus leaves in 20 minutes. He ___ hurry.* (nu e necesar)
+    - Nu e necesar → **don't / doesn't have to**.
+    - Subiectul *he* → **doesn't have to**.
+    - Răspuns: ***doesn't have to***
+    :::
+
+    :::randul Rândul tău: completează
+    *My sister is ill. She ___ stay in bed.* (trebuie să)
+    raspuns: has to
+    indiciu: *She* → *has to*.
+    rezolvare: ***has to***
+    :::
+
+    Alte exerciții: *Our teacher doesn't like mobile phones. We have to switch them off.* · *Mario's English is perfect. He doesn't have to study for the test.* · *Your room is terrible! You have to tidy it up.*
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    :::test
+    La test completezi cu *have to / has to / don't have to / doesn't have to*, după sens: ce e **necesar** și ce **nu e necesar**.
+    ---
+    În engleza vorbită apare și *have got to* (*I've got to go*); sensul e apropiat de *have to*. La test folosești *have to*.
+    :::
+
+    Reține: **don't have to** ≠ **mustn't** (diferența o vezi în lecția despre *must*).
+
+    [[mini]]
+pe_scurt:
+- "**have to** = e necesar; **don't have to** = nu e necesar."
+- "La **he / she / it**: **has to / doesn't have to**."
+- "Întrebare: **Do / Does + subiect + have to + verb?**"
+- "După **have to**: verb la infinitiv."
+- "**Don't have to** nu înseamnă interdicție."
+greseli:
+- ["He have to go.", "He **has to** go."]
+- ["She doesn't has to", "She **doesn't have to**"]
+glosar:
+- ["I have to help", "Trebuie să ajut."]
+- ["He has to hurry", "El trebuie să se grăbească."]
+- ["I don't have to hurry", "Nu trebuie să mă grăbesc."]
+- ["She doesn't have to study", "Ea nu trebuie să învețe."]
+- ["Do I have to go", "Trebuie să merg?"]
+- ["Does he have to stay", "Trebuie el să rămână?"]
+- ["Yes, he does", "Da, trebuie."]
+- ["No, he doesn't", "Nu, nu trebuie."]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 1. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [caring-for-people.html, "Lecția anterioară: Values: Caring for people and the environment"]
+- [gadgets.html, "Lecția următoare: Vocabulary: Gadgets"]
+intrebari:
+- {id: "e1c-m1", at: regula, sec: regula, t: mcq, q: "„They ___ wash their faces.” (e necesar)", o: ["have to", "don't have to", "has to", "mustn't"], a: 0, e: "Necesar."}
+- {id: "e1c-m2", at: regula, sec: regula, t: mcq, q: "„She ___ hurry.” (nu e necesar)", o: ["doesn't have to", "don't have to", "hasn't to", "not have to"], a: 0, e: "Doesn't."}
+- {id: "e1c-m3", at: regula, sec: regula, t: mcq, q: "Pentru „he” folosim…", o: ["has to", "have to", "haves to", "having to"], a: 0, e: "Has to."}
+- {id: "e1c-m4", at: regula, sec: regula, t: mcq, q: "„___ I have to help?”", o: ["Do", "Does", "Am", "Is"], a: 0, e: "Do."}
+- {id: "e1c-m5", at: exercitii, sec: exercitii, t: mcq, q: "„My sister is ill. She ___ stay in bed.”", o: ["has to", "have to", "doesn't have", "must"], a: 0, e: "Has to."}
+- {id: "e1c-m6", at: exercitii, sec: exercitii, t: mcq, q: "„Your room is terrible! You ___ tidy it up.”", o: ["have to", "doesn't have to", "has to", "don't"], a: 0, e: "Have to."}
+- {id: "e1c-1", at: final, sec: regula, t: match, q: "Potrivește.", pairs: [["I / you / we / they", "have to"], ["he / she / it", "has to"], ["negativ (I)", "don't have to"], ["negativ (he)", "doesn't have to"]], e: "Forme."}
+- {id: "e1c-2", at: final, sec: regula, t: tf, q: "„Don't have to” înseamnă „e interzis”.", a: false, e: "Nu e necesar."}
+- {id: "e1c-3", at: final, sec: exercitii, t: mcq, q: "„Mario's English is perfect. He ___ study.”", o: ["doesn't have to", "has to", "have to", "don't have to"], a: 0, e: "Nu e nevoie."}
+- {id: "e1c-4", at: final, sec: exercitii, t: mcq, q: "„Does he have to help?” — „Yes, he ___.”", o: ["does", "has", "is", "do"], a: 0, e: "Does."}
+- {id: "e1c-5", at: final, sec: test, t: tf, q: "După have to urmează un verb la infinitiv.", a: true, e: "Da."}
+- {id: "e1c-6", at: final, sec: test, t: mcq, q: "„I can hear you very well. You ___ shout!”", o: ["don't have to", "have to", "has to", "doesn't"], a: 0, e: "Nu e nevoie."}
+- {id: "e1c-7", at: final, sec: regula, t: mcq, q: "„Do they have to wear a uniform?” — „No, ___.”", o: ["they don't", "they doesn't", "they haven't", "they aren't"], a: 0, e: "Don't."}
