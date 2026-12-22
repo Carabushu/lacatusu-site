@@ -1,0 +1,133 @@
+slug: sarurile
+titlu: "Săruri"
+eticheta: "Chimie · Unitatea 5 · Lecția 7 din 8"
+intrebare: "Ce au în comun sarea din bucătărie, piatra de var și bicarbonatul?"
+intro: "**Sărurile** au un metal și un **radical acid**. Înveți să le scrii formula, să le denumești după acidul din care provin și să calculezi masa lor molară."
+durata: cam 30 de minute
+descriere: "Săruri, chimie clasa a VII-a: radicali acizi, formula MₙAₘ, denumirea sărurilor (clorură, sulfat, azotat, carbonat), masa molară, Salina Turda."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Formula generală a sărurilor MnAm, cu metalul și radicalul acid">
+  <circle cx="120" cy="190" r="60" fill="#1971c2" stroke="#fff" stroke-width="5"/>
+  <rect x="210" y="135" width="140" height="110" rx="18" fill="#f08c00" stroke="#fff" stroke-width="5"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-weight="700"><text x="120" y="200" font-size="30">M</text><text x="280" y="200" font-size="30">A</text><text x="200" y="320" font-size="28">MₙAₘ</text><text x="200" y="85" font-size="20">sare</text></g>
+  </svg>
+desen_note:
+  "sare": "Substanță formată dintr-un metal și un radical acid."
+  "MₙAₘ": "Formula generală a sărurilor: M e metalul, A e radicalul acid; indicii se află cu regula în cruce."
+ghiceste:
+  intrebare: "Din ce acid provine radicalul clorură din NaCl?"
+  variante: "a) HCl · b) H₂SO₄ · c) HNO₃"
+  raspuns: |
+    **a)** **HCl**, acidul clorhidric. Un radical acid e acidul fără atomii de hidrogen: Cl din HCl, SO₄ din H₂SO₄, NO₃ din HNO₃.
+sectiuni:
+- id: radicali
+  titlu: "Radicalii acizi"
+  toc: Radicali
+  md: |
+    **Radicalul acid** e ce rămâne dintr-un acid după ce îi scoți atomii de hidrogen. **Valența** lui = numărul atomilor de hidrogen scoși.
+
+    | Acidul | Radicalul | Valența | Se numește |
+    |---|---|---|---|
+    | HCl | Cl | I | clorură |
+    | H₂S | S | II | sulfură |
+    | HNO₃ | NO₃ | I | azotat |
+    | H₂SO₃ | SO₃ | II | sulfit |
+    | H₂SO₄ | SO₄ | II | sulfat |
+    | H₃PO₄ | PO₄ | III | fosfat |
+    | H₂CO₃ | CO₃ | II | carbonat |
+
+    Hidracizii dau săruri cu terminația **-ură**; oxiacizii cu **-ic** dau **-at**, iar cei cu **-os** dau **-it**.
+
+    [[lab radicali]]
+
+    [[mini]]
+- id: formula
+  titlu: "Formula și denumirea sărurilor"
+  toc: Formula
+  md: |
+    **Sărurile** sunt substanțe formate dintr-un **metal** și un **radical acid**; formula generală **MₙAₘ**. Se scriu cu regula în cruce (valența metalului devine indicele radicalului, și invers); un radical cu mai mulți atomi se pune în paranteză dacă indicele e mai mare ca 1.
+
+    - Na (I) + Cl (I) → **NaCl**, clorură de sodiu
+    - Ca (II) + CO₃ (II) → **CaCO₃**, carbonat de calciu
+    - Al (III) + SO₄ (II) → **Al₂(SO₄)₃**, sulfat de aluminiu
+    - Ca (II) + NO₃ (I) → **Ca(NO₃)₂**, azotat de calciu
+
+    :::rezolvat Exemplu rezolvat: masa molară a unei sări
+    Calculează masa molară a Al₂(SO₄)₃. (A: Al = 27, S = 32, O = 16.)
+    - Al₂: 2 · 27 = 54.
+    - (SO₄)₃: 3 · (32 + 4 · 16) = 3 · 96 = 288.
+    - M = 54 + 288 = **342 g/mol**.
+    :::
+
+    :::randul Rândul tău: azotatul de calciu
+    Calculează masa molară a Ca(NO₃)₂, în g/mol. (A: Ca = 40, N = 14, O = 16.)
+    raspuns: 164 | g/mol
+    indiciu: Radicalul NO₃ are 62; apare de două ori.
+    rezolvare: 40 + 2 · 62 = **164 g/mol**.
+    :::
+
+    :::sortare Din ce acid provine?
+    cutii: acid clorhidric | acid sulfuric | acid azotic | acid carbonic
+    - NaCl | 1 | Radicalul clorură.
+    - CaCl₂ | 1 | Radicalul clorură.
+    - Na₂SO₄ | 2 | Radicalul sulfat.
+    - CuSO₄ | 2 | Radicalul sulfat.
+    - KNO₃ | 3 | Radicalul azotat.
+    - AgNO₃ | 3 | Radicalul azotat.
+    - CaCO₃ | 4 | Radicalul carbonat.
+    - Na₂CO₃ | 4 | Radicalul carbonat.
+    :::
+
+    :::ro Salina Turda
+    **Salina Turda** e o mină de sare (clorură de sodiu): sarea e menționată aici documentat încă din **1271**; exploatarea s-a făcut până în secolul XX, iar mina, adâncă de **112 m**, a fost redeschisă ca obiectiv turistic în **2010**.
+    :::
+
+    [[mini]]
+- id: tipuri
+  titlu: "Săruri neutre și săruri acide"
+  toc: Tipuri
+  md: |
+    În **sărurile neutre**, toți atomii de hidrogen ai acidului au fost înlocuiți cu metal (Na₂SO₄, CaCO₃). În **sărurile acide**, rămân unul sau mai mulți atomi de hidrogen: NaHCO₃ (hidrogenocarbonat de sodiu, bicarbonatul), NaHSO₄.
+
+    Există și săruri cu **ionul amoniu NH₄⁺** în loc de metal: NH₄Cl (clorură de amoniu), (NH₄)₂SO₄ (sulfat de amoniu, îngrășământ).
+
+    **Utilizări:** NaCl în alimentație și conservare, CaCO₃ (calcar, marmură) în construcții, NaHCO₃ la copt, CuSO₄ (piatra vânătă) la stropit viile, KNO₃ în îngrășăminte.
+
+    [[mini]]
+pe_scurt:
+- "**Sărurile**: **metal** + **radical acid**; formula **MₙAₘ** (regula în cruce)."
+- "Radicalul acid = acidul **fără hidrogen**; hidracizi → **-ură**, acizi **-ic** → **-at**, acizi **-os** → **-it**."
+- "NaCl **clorură** de sodiu; CaCO₃ **carbonat** de calciu; Al₂(SO₄)₃ **sulfat** de aluminiu."
+- "M(Al₂(SO₄)₃) = **342 g/mol**; M(Ca(NO₃)₂) = **164 g/mol**."
+- "**Săruri acide** păstrează hidrogen (NaHCO₃); **NH₄⁺** poate înlocui metalul."
+greseli:
+- ["Formula sulfatului de aluminiu e Al₂SO₄₃.", "Al₂(SO₄)₃: radicalul în paranteză."]
+- ["NaCl vine din acidul sulfuric.", "Vine din acidul clorhidric (HCl)."]
+- ["Sărurile conțin mereu metal.", "Pot conține și NH₄⁺."]
+glosar:
+- [sare, "substanță formată dintr-un metal și un radical acid"]
+- [radical acid, "acidul fără atomii de hidrogen"]
+- [sare acidă, "sare care păstrează atomi de hidrogen din acid"]
+- [clorură, "sare a acidului clorhidric"]
+- [sulfat, "sare a acidului sulfuric"]
+- [carbonat, "sare a acidului carbonic"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 5, lecția „Săruri”."
+- "[Salina Turda](https://en.wikipedia.org/wiki/Salina_Turda) (Wikipedia): prima atestare 1271, adâncime 112 m, redeschisă ca atracție turistică în 2010."
+- "Desenul și laboratorul sunt făcute special pentru această pagină."
+linkuri_subsol:
+- [acizii.html, "Lecția anterioară: Acizi"]
+- [indicatori.html, "Lecția următoare: Indicatori acido-bazici"]
+intrebari:
+- {id: "u5g-m1", at: radicali, sec: radicali, t: mcq, q: "Radicalul acidului H₂SO₄ este:", o: ["SO₄", "HSO₄", "S", "SO₃"], a: 0, e: "Fără hidrogen."}
+- {id: "u5g-m2", at: radicali, sec: radicali, t: num, q: "Valența radicalului fosfat (PO₄) este:", a: 3, e: "H₃PO₄ are trei atomi de H."}
+- {id: "u5g-m3", at: formula, sec: formula, t: mcq, q: "Formula carbonatului de calciu:", o: ["CaCO₃", "Ca₂CO₃", "CaCO", "Ca(CO₃)₂"], a: 0, e: "Ca (II), CO₃ (II)."}
+- {id: "u5g-m4", at: tipuri, sec: tipuri, t: tf, q: "NaHCO₃ este o sare acidă.", a: true, e: "Păstrează un atom de H."}
+- {id: "u5g-1", at: final, sec: radicali, t: match, q: "Asociază acidul cu numele sării.", pairs: [["HCl", "clorură"], ["H₂SO₄", "sulfat"], ["HNO₃", "azotat"], ["H₂CO₃", "carbonat"]], e: "Terminații: -ură, -at."}
+- {id: "u5g-2", at: final, sec: radicali, t: mcq, q: "Sărurile acidului sulfuros se numesc:", o: ["sulfați", "sulfiți", "sulfuri", "sulfhidrați"], a: 1, e: "Acizi -os → -it."}
+- {id: "u5g-3", at: final, sec: formula, t: mcq, q: "Formula sulfatului de aluminiu:", o: ["Al₂(SO₄)₃", "AlSO₄", "Al₃(SO₄)₂", "Al₂SO₄"], a: 0, e: "Regula în cruce: Al (III), SO₄ (II)."}
+- {id: "u5g-4", at: final, sec: formula, t: num, q: "Masa molară a CaCO₃ (Ca = 40, C = 12, O = 16), în g/mol:", a: 100, e: "40 + 12 + 48 = 100."}
+- {id: "u5g-5", at: final, sec: formula, t: tf, q: "Ca(NO₃)₂ are doi radicali azotat.", a: true, e: "Indicele 2 în afara parantezei."}
+- {id: "u5g-6", at: final, sec: formula, t: mcq, q: "Salina Turda este o mină de:", o: ["clorură de sodiu", "carbonat de calciu", "sulfat de cupru", "azotat de potasiu"], a: 0, e: "Sare de bucătărie."}
+- {id: "u5g-7", at: final, sec: tipuri, t: tf, q: "NH₄Cl conține metal.", a: false, e: "Corect: conține ionul amoniu."}
+- {id: "u5g-8", at: final, sec: tipuri, t: mcq, q: "Bicarbonatul de sodiu folosit la copt este:", o: ["NaHCO₃", "Na₂CO₃", "NaCl", "NaOH"], a: 0, e: "Hidrogenocarbonat de sodiu."}

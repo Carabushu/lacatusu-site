@@ -1,0 +1,125 @@
+slug: indicatori
+titlu: "Indicatori acido-bazici. Scala pH"
+eticheta: "Chimie · Unitatea 5 · Lecția 8 din 8"
+intrebare: "Cum afli dacă o soluție incoloră e acidă sau bazică, fără s-o guști?"
+intro: "**Indicatorii acido-bazici** își schimbă culoarea în funcție de soluție. Afli cum se folosesc turnesolul și fenolftaleina și ce arată **scala pH**."
+durata: cam 25 de minute
+descriere: "Indicatori acido-bazici, chimie clasa a VII-a: turnesol, fenolftaleină, scala pH de la 0 la 14, soluții acide, neutre și bazice, exemple din viața de zi cu zi."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Scala pH de la acid la bazic, cu trei eprubete colorate">
+  <rect x="40" y="120" width="320" height="40" rx="10" fill="#e03131"/>
+  <rect x="150" y="120" width="100" height="40" fill="#2f9e44"/>
+  <rect x="250" y="120" width="110" height="40" rx="10" fill="#1971c2"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-weight="700" font-size="20"><text x="95" y="148">acid</text><text x="200" y="148">neutru</text><text x="305" y="148">bazic</text></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-weight="700" font-size="20"><text x="60" y="210">0</text><text x="200" y="210">7</text><text x="340" y="210">14</text><text x="200" y="85">scala pH</text></g>
+  </svg>
+desen_note:
+  "scala pH": "Scara care arată cât de acidă sau bazică e o soluție: sub 7 acidă, 7 neutră, peste 7 bazică."
+  "acid": "Soluție cu pH sub 7."
+  "neutru": "Soluție cu pH egal cu 7, cum e apa pură."
+  "bazic": "Soluție cu pH peste 7."
+ghiceste:
+  intrebare: "Ce culoare are hârtia de turnesol albastră într-o soluție acidă?"
+  variante: "a) Roșie · b) Verde · c) Rămâne albastră"
+  raspuns: |
+    **a)** **Roșie**. Turnesolul e roșu în mediu acid și albastru în mediu bazic.
+sectiuni:
+- id: indicatori
+  titlu: "Indicatorii"
+  toc: Indicatori
+  md: |
+    **Indicatorii acido-bazici** sunt substanțe care își schimbă culoarea după caracterul soluției (acid, neutru sau bazic).
+
+    | Indicatorul | Soluție acidă | Soluție neutră | Soluție bazică |
+    |---|---|---|---|
+    | turnesol | roșu | violet | albastru |
+    | fenolftaleină | incoloră | incoloră | roz-violet (zmeurie) |
+
+    Fenolftaleina nu deosebește acidul de neutru: în ambele rămâne incoloră.
+
+    :::ordine Cum testezi o soluție
+    intrebare: Pune pașii în ordine.
+    - Pui puțină soluție într-o eprubetă curată | Cantitate mică.
+    - Adaugi câteva picături de indicator | De exemplu fenolftaleină.
+    - Observi culoarea | Roz-violet arată o bază.
+    - Notezi caracterul soluției | Rezultatul experimentului.
+    :::
+
+    [[mini]]
+- id: ph
+  titlu: "Scala pH"
+  toc: pH
+  md: |
+    **pH-ul** arată cât de acidă sau bazică e o soluție, pe o scală de la **0 la 14**:
+    - **pH < 7**: soluție **acidă** (cu cât mai mic, cu atât mai acidă);
+    - **pH = 7**: soluție **neutră** (apa pură);
+    - **pH > 7**: soluție **bazică** (cu cât mai mare, cu atât mai bazică).
+
+    Exemple orientative: suc gastric pH 1–2, lămâie ≈ 2, oțet ≈ 2,5–3, apă pură 7, bicarbonat de sodiu în apă ≈ 8–9, săpun ≈ 9–10, amoniac de uz casnic ≈ 11, soluție de NaOH ≈ 13–14.
+
+    :::sci
+    **Ce știe știința azi.** Scala de la 0 la 14 e cea care se cere la test. În realitate, pH-ul poate ieși și din acest interval: o soluție foarte concentrată de acid poate avea pH negativ, iar una foarte concentrată de bază, peste 14.
+    :::
+
+    :::sortare Acid, neutru sau bazic?
+    cutii: acid | neutru | bazic
+    - suc de lămâie | 1 | pH ≈ 2.
+    - oțet | 1 | pH ≈ 3.
+    - apă pură | 2 | pH 7.
+    - săpun | 3 | pH ≈ 9–10.
+    - bicarbonat în apă | 3 | pH ≈ 8–9.
+    - amoniac de uz casnic | 3 | pH ≈ 11.
+    :::
+
+    :::rezolvat Exemplu rezolvat: ce indică indicatorii
+    O soluție face hârtia de turnesol albastră să devină roșie, iar fenolftaleina rămâne incoloră. Ce poți spune despre pH?
+    - Turnesolul roșu arată un mediu acid.
+    - Fenolftaleina incoloră e în acord cu acid (sau neutru).
+    - Mediul e acid, deci pH **sub 7**.
+    :::
+
+    :::randul Rândul tău: o soluție bazică
+    O soluție face fenolftaleina roz-violet. Cum e soluția: acidă, neutră sau bazică?
+    raspuns: bazică / bazica / bază / baza
+    indiciu: Fenolftaleina e colorată doar în baze.
+    rezolvare: Roz-violet înseamnă **bazică** (pH peste 7).
+    :::
+
+    [[lab ph]]
+
+    [[mini]]
+pe_scurt:
+- "**Turnesol**: roșu în **acid**, albastru în **bază**."
+- "**Fenolftaleina**: incoloră în acid și neutru, **roz-violet** în **bază**."
+- "**pH < 7** acid, **pH = 7** neutru, **pH > 7** bazic."
+- "Exemple: lămâie ≈ **2**, apă pură **7**, săpun ≈ **9–10**."
+greseli:
+- ["Fenolftaleina e roz în acid.", "Roz-violet doar în bază."]
+- ["pH 7 înseamnă acid.", "7 = neutru."]
+- ["Cu cât pH-ul e mai mare, cu atât soluția e mai acidă.", "Cu cât e mai mare, cu atât e mai bazică."]
+glosar:
+- [indicator acido-bazic, "substanță care își schimbă culoarea în funcție de caracterul soluției"]
+- [turnesol, "indicator roșu în acid și albastru în bază"]
+- [fenolftaleină, "indicator incolor în acid și neutru, roz-violet în bază"]
+- [pH, "mărime care arată cât de acidă sau bazică e o soluție"]
+- [soluție neutră, "soluție cu pH egal cu 7"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 5, lecția despre indicatori și scala pH."
+- "[pH](https://en.wikipedia.org/wiki/PH) (Wikipedia): valori orientative și pH în afara intervalului 0–14."
+- "Desenul și laboratorul sunt făcute special pentru această pagină."
+linkuri_subsol:
+- [sarurile.html, "Lecția anterioară: Săruri"]
+- [substante-chimice.html, "Lecția următoare: Recapitulare"]
+intrebari:
+- {id: "u5h-m1", at: indicatori, sec: indicatori, t: mcq, q: "Fenolftaleina într-o bază devine:", o: ["roșie", "roz-violet", "verde", "albastră"], a: 1, e: "Zmeurie."}
+- {id: "u5h-m2", at: indicatori, sec: indicatori, t: tf, q: "Fenolftaleina e roșie în acizi.", a: false, e: "Corect: e incoloră."}
+- {id: "u5h-m3", at: ph, sec: ph, t: mcq, q: "O soluție cu pH 11 este:", o: ["acidă", "neutră", "bazică", "nu se poate spune"], a: 2, e: "Peste 7."}
+- {id: "u5h-m4", at: ph, sec: ph, t: num, q: "Care e pH-ul apei pure?", a: 7, e: "Neutră."}
+- {id: "u5h-1", at: final, sec: indicatori, t: mcq, q: "Turnesolul în soluție bazică e:", o: ["roșu", "albastru", "incolor", "galben"], a: 1, e: "Albastru în baze."}
+- {id: "u5h-2", at: final, sec: indicatori, t: tf, q: "Fenolftaleina deosebește un acid de apa pură.", a: false, e: "Corect: e incoloră în ambele."}
+- {id: "u5h-3", at: final, sec: indicatori, t: match, q: "Asociază indicatorul cu culoarea în bază.", pairs: [["turnesol", "albastru"], ["fenolftaleină", "roz-violet"]], e: "Culori în mediul bazic."}
+- {id: "u5h-4", at: final, sec: ph, t: mcq, q: "Cea mai acidă soluție dintre:", o: ["lămâie", "apă pură", "săpun", "amoniac"], a: 0, e: "pH ≈ 2."}
+- {id: "u5h-5", at: final, sec: ph, t: tf, q: "Un pH mai mare înseamnă o soluție mai bazică.", a: true, e: "Peste 7."}
+- {id: "u5h-6", at: final, sec: ph, t: mcq, q: "Sucul gastric are pH:", o: ["1–2", "7", "9", "13"], a: 0, e: "Foarte acid."}
+- {id: "u5h-7", at: final, sec: ph, t: tf, q: "Scala pH de la test merge de la 0 la 14.", a: true, e: "Știința acceptă și valori în afara ei."}
+- {id: "u5h-8", at: final, sec: ph, t: mcq, q: "Săpunul are pH aproximativ:", o: ["2", "5", "7", "9–10"], a: 3, e: "Ușor bazic."}
