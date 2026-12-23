@@ -1,0 +1,137 @@
+slug: protectia-muncii-laborator
+titlu: "Reguli de protecție a muncii în laboratorul de fizică"
+eticheta: "Fizică · Înainte de prima lecție · Siguranța în laborator"
+intrebare: "De ce un experiment simplu poate deveni periculos într-o clipă?"
+intro: "Laboratorul de fizică are fire electrice, ape fierbinți, greutăți și sticlă. Câteva reguli simple te țin în siguranță pe tine și pe colegii tăi: **ținuta**, **ordinea**, **supravegherea profesorului**, **prudența la curent electric**, **igiena** și **aerisirea**."
+durata: cam 15 minute
+descriere: "Regulile de protecție a muncii în laboratorul de fizică, pentru clasa a VII-a: ținuta, ordinea pe masă, supravegherea profesorului, curentul electric, igiena, cu joc și întrebări."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un scut cu un semn de bifat, pentru siguranța în laborator">
+  <path d="M200 50 L330 100 V210 C330 290 270 340 200 365 C130 340 70 290 70 210 V100 Z" fill="none" stroke="#fff" stroke-width="7"/>
+  <path d="M135 205 L185 255 L275 150" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="200" y="395" font-family="Literata,Georgia,serif" fill="#fff" font-size="20" font-weight="700" text-anchor="middle">Siguranța întâi</text>
+  </svg>
+ghiceste:
+  intrebare: "Un coleg a spart un pahar de sticlă la o experiență. Ce faci?"
+  variante: "a) Strâng bucățile și nu spun nimănui · b) Anunț profesorul, chiar dacă pare un incident mic · c) Aștept să plece colegii"
+  raspuns: |
+    **b)** Orice incident, oricât de mic pare, i se spune profesorului: sticla spartă poate tăia, iar cineva trebuie să știe ce s-a întâmplat.
+sectiuni:
+- id: tinuta
+  titlu: "Ținuta și ordinea pe masă"
+  toc: Ținuta și ordinea
+  md: |
+    :::cards
+    **Ținuta potrivită** Nu porți accesorii voluminoase. **Părul lung** se leagă la spate, iar **nasturii de la mâneci** se încheie.
+    **Masa de lucru** Pe masă stau doar **dispozitivele** pentru experiment și **caietul de notițe**. Obiectele care nu trebuie se pun deoparte.
+    **Echipamentul** Orice produs **deteriorat** sau care nu merge se **raportează**. La sfârșitul orei faci **ordine** pe masă.
+    :::
+
+    :::rezolvat Exemplu rezolvat: pregătești masa pentru experiment
+    Ai de măsurat greutatea unui corp cu dinamometrul. Pe masă ai ghiozdanul, o sticlă cu suc, caietul, dinamometrul și corpul. Părul tău lung e desfăcut. Ce faci înainte să începi?
+    - Părul lung **se leagă** la spate, ca să nu se agațe de aparate.
+    - Ghiozdanul și sticla **se îndepărtează**: pe masă rămân doar dinamometrul, corpul și caietul.
+    - Sucul nu are ce căuta în laborator (alimentele și băuturile sunt interzise).
+    - Abia apoi aștepți aprobarea profesorului și începi.
+    :::
+
+    :::randul Rândul tău: ce faci cu părul
+    Ai părul lung și lucrezi cu aparate cu piese care se mișcă. Ce faci cu părul, înainte de experiment? Răspunde într-un cuvânt: îl ...
+    raspuns: legi / leg / leagă
+    indiciu: Să nu se agațe de aparate.
+    rezolvare: Părul lung se **leagă** la spate.
+    :::
+
+    [[mini]]
+- id: profesor
+  titlu: "Cu profesorul, nu pe cont propriu"
+  toc: Profesorul
+  md: |
+    :::box Regula de aur
+    Lucrezi în laborator **doar sub supravegherea profesorului**. Experimentul e întâi **aprobat de profesor**, apoi se pune în aplicare la fiecare masă. **Nu faci experimente neautorizate.**
+    :::
+
+    - Fii atent la **indicațiile și avertismentele** profesorului.
+    - **Joaca** în laborator e interzisă.
+    - **Orice incident** i se raportează profesorului, chiar dacă îți pare mic.
+    - Nu lași **echipamentele în funcțiune** nesupravegheate.
+    - Folosești **doar materialele și echipamentele** din fișa de lucru sau autorizate de profesor, **doar pentru scopul lor**, pe etapele descrise.
+    - **Alimentele, băuturile și guma de mestecat** nu sunt permise.
+    - Dacă nu ești sigur cum se procedează, **întrebi profesorul**.
+
+    :::sortare Se poate sau nu se poate în laborator?
+    nota: Gândește-te la regulile de mai sus: ce e permis și ce e interzis.
+    cutii: se poate | nu se poate
+    - Legi părul lung înainte de experiment | 1 | Părul legat nu se agață de aparate.
+    - Anunți profesorul de un pahar spart | 1 | Orice incident, oricât de mic, se raportează.
+    - Întrebi profesorul când nu ești sigur ce urmează | 1 | Întrebarea e permisă și așteptată.
+    - Ai pe masă doar aparatele și caietul | 1 | Masa de lucru rămâne ordonată.
+    - Încerci un experiment inventat de tine, fără să-l arăți | 2 | Experimentele neautorizate sunt interzise.
+    - Mănânci un măr în timpul orei | 2 | Alimentele și băuturile nu sunt permise.
+    - Te joci cu aparatele | 2 | Joaca în laborator e interzisă.
+    - Lași un aparat pornit și pleci la alt coleg | 2 | Nu lași echipamentele nesupravegheate.
+    - Folosești un aparat pentru altceva decât scopul lui | 2 | Aparatele se folosesc doar pentru scopul propus.
+    - Faci ordine pe masă la sfârșitul orei | 1 | Ordinea se face la încheierea activității.
+    :::
+
+    [[mini]]
+- id: curent
+  titlu: "Curentul electric, igiena și aerisirea"
+  toc: Curent electric
+  md: |
+    :::cards
+    **Echipamente electrice** Nu folosești aparate cu **fire neizolate**. Ai **mâinile uscate** înainte să le folosești. **Nu faci legături la priză** fără controlul profesorului. Când termini, **închizi** dispozitivele.
+    **La final** Te speli pe **mâini cu apă și săpun** după fiecare activitate de laborator. Înainte să pleci, laboratorul se **aerisește**.
+    :::
+
+    :::rezolvat Exemplu rezolvat: aparatul electric
+    Ai terminat o experiență cu un aparat electric. Ordonează ce faci la final, începând cu primul gest.
+    - Oprești și **închizi** aparatul electric, fiindcă experimentul s-a încheiat.
+    - Strângi aparatele și faci **ordine** pe masă.
+    - Te speli pe **mâini** cu apă și săpun.
+    - Laboratorul se **aerisește** înainte să pleci.
+    :::
+
+    :::randul Rândul tău: mâinile ude
+    Ai mâinile ude după ce te-ai spălat. Poți să folosești acum un aparat electric? Răspunde cu da sau nu.
+    raspuns: nu
+    indiciu: Prima regulă la curent electric are legătură cu mâinile.
+    rezolvare: **Nu.** Mai întâi ștergi mâinile până sunt **uscate**, apoi folosești aparatul.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Părul lung se **leagă**, mânecile se **încheie**, iar pe masă stau doar **aparatele** și **caietul**."
+- "Lucrezi doar sub **supravegherea profesorului** și faci doar experimente **aprobate** de el."
+- "**Orice incident** se spune **profesorului**, chiar dacă pare mic."
+- "Alimentele, băuturile și guma de mestecat sunt **interzise** în laborator."
+- "La curent electric: mâini **uscate**, fără **fire neizolate**, fără legături la **priză** fără profesor."
+- "La final: **ordine** pe masă, **spălat pe mâini** cu apă și săpun și **aerisire**."
+greseli:
+- ["Un incident mic nu trebuie spus profesorului.", "Orice incident, chiar mic, se raportează imediat."]
+- ["Dacă am înțeles experimentul, îl pot schimba puțin.", "Experimentele se fac doar așa cum sunt aprobate de profesor."]
+- ["Pot mânca în pauza dintre două experimente, în laborator.", "Alimentele, băuturile și guma de mestecat nu sunt permise în laborator."]
+glosar:
+- [incident, "orice eveniment neplanificat din timpul experimentului: o spargere, o scăpare, o rănire, chiar și mică"]
+- [fire neizolate, "fire electrice fără înveliș de protecție; nu se folosesc"]
+- [experiment neautorizat, "experiment pe care profesorul nu l-a aprobat; e interzis"]
+- [aerisire, "deschiderea ferestrelor, ca aerul din laborator să se primenească"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, pagina „Reguli de protecție a muncii în laboratorul de fizică”: regulile (rescrise de noi)."
+- "Desenul și jocul sunt făcute special pentru această pagină."
+linkuri_subsol:
+- [marimi-fenomene.html, "Prima lecție: Mărimi și fenomene fizice"]
+intrebari:
+- {id: "flb-m1", at: tinuta, sec: tinuta, t: tf, q: "Părul lung se lasă desfăcut, dacă lucrezi cu atenție.", a: false, e: "Corect: părul lung se leagă la spate ca să nu se agațe de aparate."}
+- {id: "flb-m2", at: tinuta, sec: tinuta, t: mcq, q: "Ce are voie să stea pe masa de lucru?", o: ["Orice obiect personal", "Doar aparatele pentru experiment și caietul", "Un pachet cu gustări", "Telefoanele colegilor"], a: 1, e: "Pe masă rămân doar dispozitivele necesare și caietul de notițe."}
+- {id: "flb-m3", at: profesor, sec: profesor, t: mcq, q: "Cui spui despre un incident în laborator, chiar mic?", o: ["Nimănui", "Profesorului", "Doar colegului de bancă", "Părinților, a doua zi"], a: 1, e: "Orice incident se raportează profesorului."}
+- {id: "flb-m4", at: profesor, sec: profesor, t: tf, q: "Poți face un experiment care nu e în fișa de lucru, dacă ai o idee bună.", a: false, e: "Corect: experimentele neautorizate de profesor sunt interzise."}
+- {id: "flb-m5", at: curent, sec: curent, t: tf, q: "Folosești aparate electrice doar cu mâinile uscate.", a: true, e: "Mâinile ude cresc riscul de șoc electric."}
+- {id: "flb-m6", at: curent, sec: curent, t: tf, q: "Poți face singur legături la priză, dacă ai atenție.", a: false, e: "Corect: nu se fac legături la priză fără controlul profesorului."}
+- {id: "flb-1", at: final, sec: tinuta, t: mcq, q: "Ce faci cu părul lung în laborator?", o: ["Îl las liber", "Îl leg la spate", "Îl ascund sub o căciulă", "Nu contează"], a: 1, e: "Părul lung se leagă la spate."}
+- {id: "flb-2", at: final, sec: profesor, t: tf, q: "Experimentul se pune în aplicare înainte să fie aprobat de profesor, ca să nu pierzi timp.", a: false, e: "Corect: întâi aprobă profesorul, apoi se lucrează."}
+- {id: "flb-3", at: final, sec: profesor, t: mcq, q: "Care dintre acestea NU e permis în laborator?", o: ["Să întrebi profesorul", "Să mănânci și să bei", "Să faci ordine", "Să notezi rezultatele"], a: 1, e: "Alimentele, băuturile și guma de mestecat nu sunt permise."}
+- {id: "flb-4", at: final, sec: curent, t: mcq, q: "Înainte să folosești un echipament electric, ai:", o: ["mâinile ude", "mâinile uscate", "mănuși ude", "orice mâini"], a: 1, e: "Mâinile trebuie să fie uscate."}
+- {id: "flb-5", at: final, sec: curent, t: tf, q: "Ai voie să folosești aparate cu fire neizolate, dacă nu le atingi mult timp.", a: false, e: "Corect: nu se folosesc echipamente electrice cu fire neizolate."}
+- {id: "flb-6", at: final, sec: curent, t: match, q: "Potrivește momentul cu gestul.", pairs: [["înainte de experiment", "aprobarea profesorului"], ["cu aparate electrice", "mâinile uscate"], ["la încheierea activității", "spălatul pe mâini"], ["înainte de plecare", "aerisirea laboratorului"]], e: "Regulile urmează experimentul: aprobare, prudență la curent, igienă, aerisire."}
+- {id: "flb-7", at: final, sec: profesor, t: mcq, q: "Aparatul pornit rămâne singur pe masă, în timp ce mergi la alt coleg. E în regulă?", o: ["Da, dacă durează puțin", "Nu, nu lași echipamentele nesupravegheate", "Da, dacă e oprit", "Doar dacă e aprobat de colegi"], a: 1, e: "Echipamentele în funcțiune nu se lasă nesupravegheate."}

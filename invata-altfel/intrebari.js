@@ -48682,6 +48682,232 @@ window.BANK = {
   ],
   "unit": "fizica-7-u2"
  },
+ "probleme-recapitulative": {
+  "title": "Probleme recapitulative: toată fizica din clasa a VII-a",
+  "subject": "Fizică",
+  "url": "fizica-7/probleme-recapitulative.html",
+  "q": [
+   {
+    "id": "fpr-m1",
+    "at": "metoda",
+    "sec": "metoda",
+    "t": "mcq",
+    "q": "Care e primul pas la rezolvarea unei probleme de fizică?",
+    "o": [
+     "Calculezi",
+     "Notezi datele și ce se cere",
+     "Verifici rezultatul",
+     "Alegi unitatea rezultatului"
+    ],
+    "a": 1,
+    "e": "Începi cu datele și cu ce se cere; abia apoi alegi relația."
+   },
+   {
+    "id": "fpr-m2",
+    "at": "metoda",
+    "sec": "metoda",
+    "t": "tf",
+    "q": "Masa de 300 g se introduce în formule ca 300, fără transformare.",
+    "a": false,
+    "e": "Corect: 300 g = 0,3 kg, fiindcă formulele se folosesc cu unități SI."
+   },
+   {
+    "id": "fpr-m3",
+    "at": "forte",
+    "sec": "forte",
+    "t": "num",
+    "q": "Un corp are masa de 12 kg. Ce greutate are, în newtoni? (g = 10 m/s²)",
+    "a": 120,
+    "e": "G = m · g = 12 · 10 = 120 N."
+   },
+   {
+    "id": "fpr-m4",
+    "at": "forte",
+    "sec": "forte",
+    "t": "num",
+    "q": "Un vas de 600 g conține 2,5 L de apă (2,5 kg). Cu ce forță apasă pe masă, în newtoni? (g = 10 m/s²)",
+    "a": 31,
+    "e": "Masa totală 0,6 + 2,5 = 3,1 kg, deci F = 3,1 · 10 = 31 N."
+   },
+   {
+    "id": "fpr-m5",
+    "at": "energie",
+    "sec": "energie",
+    "t": "num",
+    "q": "Un corp de 2 kg se află la 5 m înălțime. Ce energie potențială gravitațională are, în jouli? (g = 10 m/s²)",
+    "a": 100,
+    "e": "Ep = m · g · h = 2 · 10 · 5 = 100 J."
+   },
+   {
+    "id": "fpr-m6",
+    "at": "energie",
+    "sec": "energie",
+    "t": "num",
+    "q": "Un motor efectuează 3 000 J în 10 s. Ce putere are, în wați?",
+    "a": 300,
+    "e": "P = L / Δt = 3 000 / 10 = 300 W."
+   },
+   {
+    "id": "fpr-m7",
+    "at": "echilibru",
+    "sec": "echilibru",
+    "t": "num",
+    "q": "Ridici un corp de 80 kg cu un scripete mobil ideal. Ce forță minimă îți trebuie, în newtoni? (g = 10 m/s²)",
+    "a": 400,
+    "e": "G = 800 N; scripetele mobil ideal înjumătățește forța: 400 N."
+   },
+   {
+    "id": "fpr-m8",
+    "at": "echilibru",
+    "sec": "echilibru",
+    "t": "tf",
+    "q": "Cu cât brațul forței e mai lung față de brațul rezistenței, cu atât forța necesară e mai mică.",
+    "a": true,
+    "e": "Din F₁ · b₁ = F₂ · b₂: un braț mai lung la forță înseamnă o forță mai mică."
+   },
+   {
+    "id": "fpr-m9",
+    "at": "fluide",
+    "sec": "fluide",
+    "t": "num",
+    "q": "Pistonul mic al unei prese hidraulice are 10 cm², cel mare 200 cm². Pe cel mic apeși cu 50 N. Ce forță apare pe cel mare, în newtoni?",
+    "a": 1000,
+    "e": "F₂ = F₁ · S₂ / S₁ = 50 · 200 / 10 = 1 000 N."
+   },
+   {
+    "id": "fpr-m10",
+    "at": "fluide",
+    "sec": "fluide",
+    "t": "num",
+    "q": "O forță de 600 N apasă pe o suprafață de 0,03 m². Ce presiune este, în pascali?",
+    "a": 20000,
+    "e": "p = F / S = 600 / 0,03 = 20 000 Pa."
+   },
+   {
+    "id": "fpr-m11",
+    "at": "unde",
+    "sec": "unde",
+    "t": "num",
+    "q": "Un sunet cu frecvența de 20 Hz se propagă cu 340 m/s. Care e lungimea lui de undă, în metri?",
+    "a": 17,
+    "e": "λ = c / ν = 340 / 20 = 17 m."
+   },
+   {
+    "id": "fpr-m12",
+    "at": "unde",
+    "sec": "unde",
+    "t": "tf",
+    "q": "La ecou, distanța până la obstacol e c · t, unde t e timpul până la auzirea ecoului.",
+    "a": false,
+    "e": "Corect: sunetul merge dus-întors, deci d = c · t / 2."
+   },
+   {
+    "id": "fpr-1",
+    "at": "final",
+    "sec": "forte",
+    "t": "num",
+    "q": "Un resort cu k = 100 N/m se alungește cu 5 cm. Ce forță elastică apare, în newtoni?",
+    "a": 5,
+    "e": "Δl = 0,05 m; Fe = k · Δl = 100 · 0,05 = 5 N."
+   },
+   {
+    "id": "fpr-2",
+    "at": "final",
+    "sec": "energie",
+    "t": "num",
+    "q": "Un corp de 2 kg are viteza 6 m/s. Ce energie cinetică are, în jouli?",
+    "a": 36,
+    "e": "Ec = m · v² / 2 = 2 · 36 / 2 = 36 J."
+   },
+   {
+    "id": "fpr-3",
+    "at": "final",
+    "sec": "energie",
+    "t": "num",
+    "q": "Un corp cade liber de la 20 m, fără frecări. Cu ce viteză ajunge la sol, în m/s? (g = 10 m/s²)",
+    "a": 20,
+    "e": "v² = 2 · g · h = 400, deci v = 20 m/s."
+   },
+   {
+    "id": "fpr-4",
+    "at": "final",
+    "sec": "echilibru",
+    "t": "num",
+    "q": "O greutate de 300 N e la 0,5 m de sprijinul unei pârghii. La ce forță, în newtoni, e în echilibru cu un braț de 1,5 m?",
+    "a": 100,
+    "e": "F · 1,5 = 300 · 0,5, deci F = 150 / 1,5 = 100 N."
+   },
+   {
+    "id": "fpr-5",
+    "at": "final",
+    "sec": "fluide",
+    "t": "num",
+    "q": "Ce presiune hidrostatică e în apă (1 000 kg/m³) la adâncimea de 5 m, în pascali? (g = 10 m/s²)",
+    "a": 50000,
+    "e": "p = ρ · g · h = 1 000 · 10 · 5 = 50 000 Pa."
+   },
+   {
+    "id": "fpr-6",
+    "at": "final",
+    "sec": "fluide",
+    "t": "num",
+    "q": "Un corp cu volumul de 0,003 m³ e scufundat complet în apă (1 000 kg/m³). Ce forță arhimedică apare, în newtoni? (g = 10 m/s²)",
+    "a": 30,
+    "e": "FA = ρ · V · g = 1 000 · 0,003 · 10 = 30 N."
+   },
+   {
+    "id": "fpr-7",
+    "at": "final",
+    "sec": "unde",
+    "t": "num",
+    "q": "Un sunet are frecvența de 1 700 Hz, iar viteza lui în aer e 340 m/s. Care e lungimea de undă, în centimetri?",
+    "a": 20,
+    "e": "λ = 340 / 1 700 = 0,2 m = 20 cm."
+   },
+   {
+    "id": "fpr-8",
+    "at": "final",
+    "sec": "energie",
+    "t": "mcq",
+    "q": "Un motor are Lu = 60 J și Lc = 75 J. Randamentul lui este:",
+    "o": [
+     "0,5",
+     "0,8",
+     "1,25",
+     "15"
+    ],
+    "a": 1,
+    "e": "η = 60 / 75 = 0,8 = 80 %."
+   },
+   {
+    "id": "fpr-9",
+    "at": "final",
+    "sec": "relatii",
+    "t": "match",
+    "q": "Potrivește mărimea cu relația ei.",
+    "pairs": [
+     [
+      "greutatea",
+      "G = m · g"
+     ],
+     [
+      "presiunea hidrostatică",
+      "p = ρ · g · h"
+     ],
+     [
+      "forța arhimedică",
+      "FA = ρ · V · g"
+     ],
+     [
+      "lungimea de undă",
+      "λ = c / ν"
+     ]
+    ],
+    "e": "Fiecare relație leagă mărimea de datele din enunț: masa, densitatea, adâncimea, volumul, viteza și frecvența."
+   }
+  ],
+  "unit": "fizica-7-u7"
+ },
  "producerea-sunetelor": {
   "title": "Producerea sunetelor",
   "subject": "Fizică",
@@ -48864,6 +49090,184 @@ window.BANK = {
    }
   ],
   "unit": "fizica-7-u6"
+ },
+ "protectia-muncii-laborator": {
+  "title": "Reguli de protecție a muncii în laboratorul de fizică",
+  "subject": "Fizică",
+  "url": "fizica-7/protectia-muncii-laborator.html",
+  "q": [
+   {
+    "id": "flb-m1",
+    "at": "tinuta",
+    "sec": "tinuta",
+    "t": "tf",
+    "q": "Părul lung se lasă desfăcut, dacă lucrezi cu atenție.",
+    "a": false,
+    "e": "Corect: părul lung se leagă la spate ca să nu se agațe de aparate."
+   },
+   {
+    "id": "flb-m2",
+    "at": "tinuta",
+    "sec": "tinuta",
+    "t": "mcq",
+    "q": "Ce are voie să stea pe masa de lucru?",
+    "o": [
+     "Orice obiect personal",
+     "Doar aparatele pentru experiment și caietul",
+     "Un pachet cu gustări",
+     "Telefoanele colegilor"
+    ],
+    "a": 1,
+    "e": "Pe masă rămân doar dispozitivele necesare și caietul de notițe."
+   },
+   {
+    "id": "flb-m3",
+    "at": "profesor",
+    "sec": "profesor",
+    "t": "mcq",
+    "q": "Cui spui despre un incident în laborator, chiar mic?",
+    "o": [
+     "Nimănui",
+     "Profesorului",
+     "Doar colegului de bancă",
+     "Părinților, a doua zi"
+    ],
+    "a": 1,
+    "e": "Orice incident se raportează profesorului."
+   },
+   {
+    "id": "flb-m4",
+    "at": "profesor",
+    "sec": "profesor",
+    "t": "tf",
+    "q": "Poți face un experiment care nu e în fișa de lucru, dacă ai o idee bună.",
+    "a": false,
+    "e": "Corect: experimentele neautorizate de profesor sunt interzise."
+   },
+   {
+    "id": "flb-m5",
+    "at": "curent",
+    "sec": "curent",
+    "t": "tf",
+    "q": "Folosești aparate electrice doar cu mâinile uscate.",
+    "a": true,
+    "e": "Mâinile ude cresc riscul de șoc electric."
+   },
+   {
+    "id": "flb-m6",
+    "at": "curent",
+    "sec": "curent",
+    "t": "tf",
+    "q": "Poți face singur legături la priză, dacă ai atenție.",
+    "a": false,
+    "e": "Corect: nu se fac legături la priză fără controlul profesorului."
+   },
+   {
+    "id": "flb-1",
+    "at": "final",
+    "sec": "tinuta",
+    "t": "mcq",
+    "q": "Ce faci cu părul lung în laborator?",
+    "o": [
+     "Îl las liber",
+     "Îl leg la spate",
+     "Îl ascund sub o căciulă",
+     "Nu contează"
+    ],
+    "a": 1,
+    "e": "Părul lung se leagă la spate."
+   },
+   {
+    "id": "flb-2",
+    "at": "final",
+    "sec": "profesor",
+    "t": "tf",
+    "q": "Experimentul se pune în aplicare înainte să fie aprobat de profesor, ca să nu pierzi timp.",
+    "a": false,
+    "e": "Corect: întâi aprobă profesorul, apoi se lucrează."
+   },
+   {
+    "id": "flb-3",
+    "at": "final",
+    "sec": "profesor",
+    "t": "mcq",
+    "q": "Care dintre acestea NU e permis în laborator?",
+    "o": [
+     "Să întrebi profesorul",
+     "Să mănânci și să bei",
+     "Să faci ordine",
+     "Să notezi rezultatele"
+    ],
+    "a": 1,
+    "e": "Alimentele, băuturile și guma de mestecat nu sunt permise."
+   },
+   {
+    "id": "flb-4",
+    "at": "final",
+    "sec": "curent",
+    "t": "mcq",
+    "q": "Înainte să folosești un echipament electric, ai:",
+    "o": [
+     "mâinile ude",
+     "mâinile uscate",
+     "mănuși ude",
+     "orice mâini"
+    ],
+    "a": 1,
+    "e": "Mâinile trebuie să fie uscate."
+   },
+   {
+    "id": "flb-5",
+    "at": "final",
+    "sec": "curent",
+    "t": "tf",
+    "q": "Ai voie să folosești aparate cu fire neizolate, dacă nu le atingi mult timp.",
+    "a": false,
+    "e": "Corect: nu se folosesc echipamente electrice cu fire neizolate."
+   },
+   {
+    "id": "flb-6",
+    "at": "final",
+    "sec": "curent",
+    "t": "match",
+    "q": "Potrivește momentul cu gestul.",
+    "pairs": [
+     [
+      "înainte de experiment",
+      "aprobarea profesorului"
+     ],
+     [
+      "cu aparate electrice",
+      "mâinile uscate"
+     ],
+     [
+      "la încheierea activității",
+      "spălatul pe mâini"
+     ],
+     [
+      "înainte de plecare",
+      "aerisirea laboratorului"
+     ]
+    ],
+    "e": "Regulile urmează experimentul: aprobare, prudență la curent, igienă, aerisire."
+   },
+   {
+    "id": "flb-7",
+    "at": "final",
+    "sec": "profesor",
+    "t": "mcq",
+    "q": "Aparatul pornit rămâne singur pe masă, în timp ce mergi la alt coleg. E în regulă?",
+    "o": [
+     "Da, dacă durează puțin",
+     "Nu, nu lași echipamentele nesupravegheate",
+     "Da, dacă e oprit",
+     "Doar dacă e aprobat de colegi"
+    ],
+    "a": 1,
+    "e": "Echipamentele în funcțiune nu se lasă nesupravegheate."
+   }
+  ],
+  "unit": "fizica-7-u1"
  },
  "puterea-randamentul": {
   "title": "Puterea mecanică. Unități de măsură ale puterii. Randamentul",

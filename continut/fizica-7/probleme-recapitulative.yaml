@@ -1,0 +1,313 @@
+slug: probleme-recapitulative
+titlu: "Probleme recapitulative: toată fizica din clasa a VII-a"
+eticheta: "Fizică · Probleme recapitulative (toate unitățile)"
+intrebare: "Ai învățat formulele. Știi și să le folosești la o problemă?"
+intro: "O pagină de **probleme noi**, cu același stil ca cele din finalul manualului, pe toate capitolele: **forțe și resorturi**, **lucru mecanic și energie**, **echilibru**, **fluide** și **sunet**. Fiecare capitol are **exemple rezolvate pas cu pas** și câte un **Rând al tău** cu răspuns exact. Înainte de test, rezolvă-le pe toate."
+durata: cam 50 de minute
+descriere: "Probleme recapitulative de fizică clasa a VII-a, rezolvate pas cu pas: greutate, forță elastică, energie, plan înclinat, pârghie, presiune, Arhimede, lungime de undă și ecou, cu probleme de verificat."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Patru casete cu formule de fizică: G = m · g, Ec = m · v² / 2, p = F / S și λ = c / ν">
+  <g fill="none" stroke="#fff" stroke-width="4"><rect x="15" y="60" width="175" height="120" rx="14"/><rect x="210" y="60" width="175" height="120" rx="14"/><rect x="15" y="220" width="175" height="120" rx="14"/><rect x="210" y="220" width="175" height="120" rx="14"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-size="22" font-weight="700" text-anchor="middle"><text x="102" y="130">G = m · g</text><text x="297" y="130">Ec = m·v²/2</text><text x="102" y="290">p = F / S</text><text x="297" y="290">λ = c / ν</text></g>
+  </svg>
+ghiceste:
+  intrebare: "La o problemă de fizică, ce faci primul lucru?"
+  variante: "a) Aleg formula care îmi pare cunoscută · b) Notez ce se dă și ce se cere, în unități SI · c) Înmulțesc toate numerele"
+  raspuns: |
+    **b)** Fără datele scrise și fără unități potrivite (m, kg, s, N, Pa), formula bună se alege greu și ușor se greșește la calcul. Pe pagină vezi cum se face, pe șase capitole.
+toc_extra:
+- [fluide, romania, În România]
+sectiuni:
+- id: metoda
+  titlu: "Cum rezolvi o problemă de fizică"
+  toc: Metoda
+  md: |
+    Aproape orice problemă din manual se rezolvă la fel. Metoda de mai jos te scoate din încurcătură și la test.
+
+    :::box Metoda în patru pași
+    Scrii **datele** și **ce se cere**. Alegi **relația** și treci mărimile în **unități SI** (m, kg, s, N, Pa, J, W). Înlocuiești și **calculezi**. Scrii rezultatul **cu unitatea** și verifici dacă are sens (o greutate negativă sau o viteză de 3 000 m/s la un biciclist înseamnă o greșeală).
+    :::
+
+    :::ordine Pașii rezolvării unei probleme
+    intrebare: Pune în ordine pașii metodei.
+    - Notezi datele problemei și ce se cere | Un desen simplu ajută: forțe, înălțimi, brațe.
+    - Alegi relația potrivită și treci mărimile în unități SI | De exemplu 300 g devin 0,3 kg, iar 20 cm devin 0,2 m.
+    - Înlocuiești numerele în relație și calculezi | Păstrezi unitățile și în calcule.
+    - Scrii rezultatul cu unitatea de măsură și verifici dacă e rezonabil | Un rezultat fără unitate nu e complet.
+    :::
+
+    Mai jos, în fiecare capitol, mai întâi vezi un exemplu rezolvat, apoi încerci singur. În toate problemele **g = 10 m/s²**, dacă nu scrie altfel.
+
+    [[mini]]
+- id: forte
+  titlu: "Forțe, greutate și resorturi"
+  toc: Forțe
+  md: |
+    **Relațiile capitolului:** greutatea **G = m · g**, forța elastică **Fe = k · Δl**, rezultanta a două forțe pe aceeași direcție (suma sau diferența lor).
+
+    :::rezolvat Exemplu rezolvat: același corp, pe Pământ și pe Marte
+    Un corp cântărește **196 N** pe Pământ (g = 9,8 m/s²) și **74 N** pe Marte. Care e masa lui și cât este accelerația gravitațională pe Marte?
+    - Masa nu se schimbă de la o planetă la alta: **m = G / g = 196 / 9,8 = 20 kg**.
+    - Pe Marte: **g = G / m = 74 / 20 = 3,7 m/s²**.
+    - Verificare: g pe Marte e mai mic decât pe Pământ, deci și greutatea e mai mică. Are sens.
+    :::
+
+    :::randul Rândul tău: pe Lună
+    Un corp cântărește **98 N** pe Pământ (g = 9,8 m/s²) și **16 N** pe Lună. Cât este accelerația gravitațională pe Lună, în m/s²?
+    raspuns: 1,6 | m/s²
+    indiciu: Mai întâi masa, din greutatea de pe Pământ: m = G / g.
+    rezolvare: m = 98 / 9,8 = 10 kg; g pe Lună = 16 / 10 = **1,6 m/s²**.
+    :::
+
+    :::rezolvat Exemplu rezolvat: resortul necunoscut
+    Un resort are lungimea **11 cm** când trage de el o forță de **3 N** și **17 cm** când forța e **9 N**. Află constanta elastică, lungimea nedeformată și lungimea la o forță de **5 N**.
+    - Diferența dintre cele două situații: ΔF = 9 − 3 = **6 N**, pentru o alungire în plus de 17 − 11 = **6 cm = 0,06 m**.
+    - Constanta: **k = ΔF / Δl = 6 / 0,06 = 100 N/m**.
+    - Pentru F = 3 N alungirea e 3 / 100 = 0,03 m = 3 cm. Lungimea nedeformată: **l₀ = 11 − 3 = 8 cm**.
+    - Pentru F = 5 N: alungirea 5 / 100 = 0,05 m = 5 cm, deci lungimea **l = 8 + 5 = 13 cm**.
+    :::
+
+    :::randul Rândul tău: alt resort
+    Un resort are **14 cm** când îl trage o forță de **2 N** și **20 cm** când îl trage o forță de **5 N**. Care e lungimea lui nedeformată, în centimetri?
+    raspuns: 10 | cm
+    indiciu: Află întâi k din diferența forțelor și a lungimilor, apoi alungirea la 2 N.
+    rezolvare: k = (5 − 2) / 0,06 = 50 N/m. La 2 N alungirea e 2 / 50 = 0,04 m = 4 cm, deci l₀ = 14 − 4 = **10 cm**.
+    :::
+
+    :::sci De ce rămâne masa la fel
+    **Masa** măsoară cât de multă materie are corpul, iar **greutatea** e forța cu care planeta îl atrage. Astronautul de 80 kg are tot 80 kg pe Lună, dar greutatea lui e de aproximativ șase ori mai mică, fiindcă g pe Lună este de circa șase ori mai mic.
+    :::
+
+    [[mini]]
+- id: energie
+  titlu: "Lucru mecanic, energie, putere, randament"
+  toc: Energie
+  md: |
+    **Relațiile capitolului:** **Ec = m · v² / 2**, **Ep = m · g · h**, conservarea energiei mecanice, **L = F · d**, **P = L / Δt**, **η = Lu / Lc**.
+
+    :::rezolvat Exemplu rezolvat: căderea liberă
+    Un corp cu masa de **200 g** cade liber de la **45 m**. Află energia lui cinetică și viteza la sol, apoi energia potențială la jumătatea drumului. Frecările se neglijează.
+    - Masa în SI: **m = 0,2 kg**.
+    - La înălțimea de 45 m corpul are doar Ep = 0,2 · 10 · 45 = **90 J**. La sol toată energia a devenit cinetică: **Ec = 90 J**.
+    - Din Ec = m · v² / 2: v² = 2 · 90 / 0,2 = 900, deci **v = 30 m/s**.
+    - La jumătatea drumului, h = 22,5 m: **Ep = 0,2 · 10 · 22,5 = 45 J** (și Ec = 45 J, suma rămâne 90 J).
+    :::
+
+    :::randul Rândul tău: piatra de pe stâncă
+    O piatră de **500 g** cade liber de la **80 m**. Ce energie cinetică are la sol, în jouli? Frecările se neglijează.
+    raspuns: 400 | J
+    indiciu: Energia cinetică de jos e egală cu energia potențială de sus.
+    rezolvare: m = 0,5 kg; Ep = 0,5 · 10 · 80 = 400 J = **Ec la sol**.
+    :::
+
+    :::rezolvat Exemplu rezolvat: căderea pe un resort
+    Un corp de **200 g** cade liber de la **80 cm** deasupra capătului unui resort vertical, apoi comprimă resortul cu **20 cm**. Constanta resortului e **k = 100 N/m**. Află viteza cu care lovește resortul și lucrul mecanic al forței elastice.
+    - În SI: m = 0,2 kg, h = 0,8 m, x = 0,2 m.
+    - Până la resort cade liber: v² = 2 · g · h = 2 · 10 · 0,8 = 16, deci **v = 4 m/s**.
+    - La comprimare, forța elastică efectuează un lucru **negativ** (se opune deplasării): **L = −k · x² / 2 = −100 · 0,04 / 2 = −2 J**.
+    - Verificare: energia potențială a corpului pierdută pe toată coborârea e m · g · (h + x) = 0,2 · 10 · 1 = 2 J, exact cât a luat resortul.
+    :::
+
+    :::randul Rândul tău: obiectul căzut
+    Un corp de **400 g** cade liber de la **1,8 m** deasupra unui resort. Cu ce viteză lovește resortul, în m/s?
+    raspuns: 6 | m/s
+    indiciu: v² = 2 · g · h.
+    rezolvare: v² = 2 · 10 · 1,8 = 36, deci **v = 6 m/s** (masa nu contează).
+    :::
+
+    :::rezolvat Exemplu rezolvat: planul înclinat cu motor
+    Un motor ridică uniform un corp de **5 kg** pe un plan înclinat cu lungimea **2 m** și înălțimea **1,2 m**. Randamentul planului e **80 %**, iar puterea consumată de motor **75 W**. Află componenta greutății paralelă cu planul, forța de tracțiune și viteza corpului.
+    - G = 5 · 10 = 50 N și sin α = h / l = 1,2 / 2 = 0,6. Componenta paralelă: **G · sin α = 50 · 0,6 = 30 N**.
+    - Lucrul util: Lu = G · h = 50 · 1,2 = 60 J. Din η = Lu / Lc: **Lc = 60 / 0,8 = 75 J**.
+    - Lc = F · l, deci **F = 75 / 2 = 37,5 N** (mai mare cu 7,5 N, forța de frecare).
+    - Din P = F · v: **v = 75 / 37,5 = 2 m/s**.
+    :::
+
+    :::randul Rândul tău: alt plan înclinat
+    Un motor de **75 W** (putere consumată) ridică uniform un corp de **4 kg** pe un plan cu lungimea **5 m** și înălțimea **3 m**. Randamentul e **80 %**. Cu ce viteză urcă corpul, în m/s?
+    raspuns: 2,5 | m/s
+    indiciu: Lu = G · h, apoi Lc = Lu / η, F = Lc / l și v = P / F.
+    rezolvare: Lu = 40 · 3 = 120 J; Lc = 120 / 0,8 = 150 J; F = 150 / 5 = 30 N; **v = 75 / 30 = 2,5 m/s**.
+    :::
+
+    [[mini]]
+- id: echilibru
+  titlu: "Echilibrul corpurilor: pârghii și scripeți"
+  toc: Echilibru
+  md: |
+    **Relația capitolului:** un corp rotit în jurul unui punct fix e în echilibru când **suma momentelor** e zero, adică **F₁ · b₁ = F₂ · b₂** (la pârghie și la vinci); un scripete mobil ideal înjumătățește forța.
+
+    :::rezolvat Exemplu rezolvat: piatra și ranga
+    Cu o rangă ridici o piatră de **90 kg**. Sprijinul e la **0,3 m** de piatră, iar tu apeși la **1,2 m** de sprijin, pe partea cealaltă. Ce forță minimă îți trebuie? (Greutatea rangii se neglijează.)
+    - Greutatea pietrei: **G = 90 · 10 = 900 N**; brațul ei: 0,3 m.
+    - Echilibrul momentelor: **F · 1,2 = 900 · 0,3**.
+    - **F = 270 / 1,2 = 225 N**, de patru ori mai mică decât greutatea pietrei, fiindcă brațul forței e de patru ori mai lung.
+    :::
+
+    :::randul Rândul tău: roaba
+    Într-o roabă e un sac cu greutatea de **600 N**, la **0,4 m** de roată (axa de rotire). Mânerele sunt la **1,2 m** de roată. Ce forță, în newtoni, ridică roaba? (Greutatea roabei se neglijează.)
+    raspuns: 200 | N
+    indiciu: F · 1,2 = 600 · 0,4.
+    rezolvare: F = 600 · 0,4 / 1,2 = **200 N**.
+    :::
+
+    :::rezolvat Exemplu rezolvat: vinciul de la fântână
+    Găleata plină (**18 kg**) e legată de un lanț care se înfășoară pe un cilindru cu diametrul de **12 cm**. Cilindrul se învârte de o roată cu raza de **0,6 m**. Ce forță minimă, aplicată la marginea roții, ridică găleata?
+    - Greutatea: **G = 18 · 10 = 180 N**. Raza cilindrului: **r = 6 cm = 0,06 m**.
+    - Echilibrul momentelor față de axă: **F · R = G · r**, deci F · 0,6 = 180 · 0,06.
+    - **F = 10,8 / 0,6 = 18 N**.
+    :::
+
+    :::randul Rândul tău: alt vinci
+    Un cilindru cu diametrul de **10 cm** ridică o găleată de **25 kg**. Roata fixată pe cilindru are raza **0,5 m**. Ce forță minimă, în newtoni, ridică găleata?
+    raspuns: 25 | N
+    indiciu: Raza cilindrului e jumătate din diametru: 5 cm = 0,05 m.
+    rezolvare: G = 250 N; F · 0,5 = 250 · 0,05, deci F = 12,5 / 0,5 = **25 N**.
+    :::
+
+    [[mini]]
+- id: fluide
+  titlu: "Presiune, Pascal, Arhimede"
+  toc: Fluide
+  md: |
+    **Relațiile capitolului:** **p = F / S**, presiunea hidrostatică **p = ρ · g · h**, presa hidraulică **F₁ / S₁ = F₂ / S₂**, forța arhimedică **FA = ρ · V · g**.
+
+    :::rezolvat Exemplu rezolvat: cubul de aluminiu
+    Un cub de aluminiu (ρ = **2 700 kg/m³**) apasă pe masă cu o presiune de **5 400 Pa**. Cât este latura cubului?
+    - Forța de apăsare e greutatea: G = ρ · V · g = ρ · l³ · g. Suprafața de sprijin: S = l².
+    - **p = G / S = ρ · l · g**, deci **l = p / (ρ · g)**.
+    - l = 5 400 / (2 700 · 10) = 5 400 / 27 000 = **0,2 m = 20 cm**.
+    :::
+
+    :::randul Rândul tău: cubul de lemn
+    Un cub de lemn (ρ = **600 kg/m³**) apasă pe masă cu **900 Pa**. Cât este latura cubului, în centimetri?
+    raspuns: 15 | cm
+    indiciu: Folosește l = p / (ρ · g).
+    rezolvare: l = 900 / (600 · 10) = 900 / 6 000 = 0,15 m = **15 cm**.
+    :::
+
+    :::rezolvat Exemplu rezolvat: apă și ulei
+    Într-un vas cilindric se toarnă **20 cm** de apă (ρ = 1 000 kg/m³), iar peste ea **10 cm** de ulei (ρ = 800 kg/m³). Ce presiune hidrostatică e la baza vasului?
+    - Cele două straturi își adună presiunile: **p = ρa · g · ha + ρu · g · hu**.
+    - Apa: 1 000 · 10 · 0,2 = **2 000 Pa**. Uleiul: 800 · 10 · 0,1 = **800 Pa**.
+    - **p = 2 000 + 800 = 2 800 Pa**.
+    :::
+
+    :::randul Rândul tău: alt vas
+    Într-un vas se toarnă **30 cm** de apă (1 000 kg/m³), iar deasupra **20 cm** de ulei (900 kg/m³). Ce presiune hidrostatică e la fundul vasului, în pascali?
+    raspuns: 4800 | Pa
+    indiciu: Adună presiunile celor două straturi.
+    rezolvare: 1 000 · 10 · 0,3 = 3 000 Pa; 900 · 10 · 0,2 = 1 800 Pa; total **4 800 Pa**.
+    :::
+
+    :::rezolvat Exemplu rezolvat: corpul scufundat
+    Un corp atârnat de un dinamometru arată **6 N** în aer și **4 N** când e cufundat complet în apă. Află forța arhimedică, volumul și densitatea corpului. (ρ apă = 1 000 kg/m³)
+    - **FA = 6 − 4 = 2 N**.
+    - Din FA = ρ · V · g: V = 2 / (1 000 · 10) = 0,0002 m³ = **200 cm³**.
+    - Masa: m = G / g = 6 / 10 = **0,6 kg**.
+    - **ρ = m / V = 0,6 / 0,0002 = 3 000 kg/m³**.
+    :::
+
+    :::randul Rândul tău: alt corp scufundat
+    Un corp arată **10 N** în aer și **6 N** în apă. Care e densitatea lui, în kg/m³? (ρ apă = 1 000 kg/m³)
+    raspuns: 2500 | kg/m³
+    indiciu: FA = 10 − 6, apoi V = FA / (ρ · g) și ρ corp = m / V.
+    rezolvare: FA = 4 N; V = 4 / 10 000 = 0,0004 m³; m = 1 kg; ρ = 1 / 0,0004 = **2 500 kg/m³**.
+    :::
+
+    :::ro Barajul Vidraru
+    Barajul de pe **Argeș**, terminat în **1966**, are **166 m** înălțime. La o adâncime de **50 m**, presiunea hidrostatică e p = 1 000 · 10 · 50 = **500 000 Pa**, de aproape cinci ori presiunea atmosferică. De aceea peretele de beton e mult mai gros jos decât sus.
+    :::
+
+    [[mini]]
+- id: unde
+  titlu: "Unde și sunet"
+  toc: Sunet
+  md: |
+    **Relațiile capitolului:** viteza unei unde **c = λ · ν = λ / T**, distanța **d = c · t**, iar la ecou sunetul face drumul dus-întors: **2d = c · t**.
+
+    :::rezolvat Exemplu rezolvat: ultrasunetul
+    Un aparat emite ultrasunete cu frecvența de **40 kHz**. Viteza sunetului în aer e **340 m/s**. Care e lungimea de undă?
+    - Frecvența în SI: **ν = 40 kHz = 40 000 Hz**.
+    - Din **c = λ · ν**: **λ = c / ν = 340 / 40 000**.
+    - λ = 0,0085 m = **8,5 mm**.
+    :::
+
+    :::randul Rândul tău: ecoul
+    Strigi spre un perete de stâncă și auzi ecoul după **3 s**. Viteza sunetului în aer e **340 m/s**. La ce distanță e stânca, în metri?
+    raspuns: 510 | m
+    indiciu: În 3 s sunetul merge până la stâncă și înapoi: drumul de ducere e jumătate.
+    rezolvare: d = c · t / 2 = 340 · 3 / 2 = **510 m**.
+    :::
+
+    :::rezolvat Exemplu rezolvat: ciocanul pe șină
+    Un muncitor lovește cu ciocanul o șină de oțel. Alt muncitor, cu urechea lipită de șină, aude sunetul după **0,2 s**. În problemă, viteza sunetului în oțel e **5 000 m/s**. La ce distanță sunt cei doi?
+    - Sunetul merge o singură dată, dus: **d = c · t**.
+    - d = 5 000 · 0,2 = **1 000 m**.
+    :::
+
+    :::randul Rândul tău: nota joasă
+    Un sunet cu frecvența de **170 Hz** se propagă în aer cu **340 m/s**. Care e lungimea lui de undă, în metri?
+    raspuns: 2 | m
+    indiciu: λ = c / ν.
+    rezolvare: λ = 340 / 170 = **2 m**.
+    :::
+
+    [[mini]]
+- id: relatii
+  titlu: "Ce relație folosești?"
+  toc: Relații
+  md: |
+    La test greu e uneori să nu te încurci între relații. Alege-o pe cea bună pentru fiecare situație.
+
+    [[lab relatii]]
+pe_scurt:
+- "Rezolvi o problemă în patru pași: **datele**, **relația și unitățile SI**, **calculul**, **rezultatul cu unitate**."
+- "**G = m · g**, **Fe = k · Δl**: masa rămâne aceeași pe orice planetă, greutatea se schimbă."
+- "**Ec = m · v² / 2**, **Ep = m · g · h**, iar **η = Lu / Lc** e mereu subunitar."
+- "La pârghie și la vinci: **F₁ · b₁ = F₂ · b₂** (momentele se echilibrează)."
+- "**p = F / S**, **p = ρ · g · h**, **FA = ρ · V · g**; la două lichide suprapuse presiunile se **adună**."
+- "**c = λ · ν**; la ecou sunetul face drumul **dus-întors**, deci **d = c · t / 2**."
+greseli:
+- ["Las g = 9,8 sau 10 amestecate în aceeași problemă.", "Alege valoarea cerută în enunț (de obicei 10 m/s²) și folosește-o peste tot."]
+- ["Pun masa în grame sau înălțimea în centimetri direct în formulă.", "Treci întâi totul în SI: 200 g = 0,2 kg, 20 cm = 0,2 m."]
+- ["La ecou calculez d = c · t.", "Sunetul merge până la obstacol și înapoi: d = c · t / 2."]
+- ["Scriu rezultatul fără unitate.", "Unitatea face parte din răspuns: 225 N, nu doar 225."]
+glosar:
+- [greutate, "forța cu care planeta atrage un corp: G = m · g"]
+- [forță elastică, "forța care apare într-un resort deformat: Fe = k · Δl"]
+- [energie cinetică, "energia unui corp aflat în mișcare: Ec = m · v² / 2"]
+- [energie potențială gravitațională, "energia unui corp aflat la înălțime: Ep = m · g · h"]
+- [randament, "raportul dintre lucrul mecanic util și cel consumat: η = Lu / Lc"]
+- [momentul forței, "produsul dintre forță și brațul ei: M = F · b"]
+- [presiune hidrostatică, "presiunea unui lichid, care crește cu adâncimea: p = ρ · g · h"]
+- [forță arhimedică, "forța cu care un fluid împinge în sus un corp scufundat: FA = ρ · V · g"]
+- [lungime de undă, "distanța parcursă de undă într-o perioadă: λ = c / ν"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, anexa „Probleme recapitulative” și lecțiile fiecărui capitol: tipurile de probleme și relațiile. Toate problemele de pe pagină sunt scrise de noi, cu numere noi, și rezolvate de mână."
+- "Barajul Vidraru: [Wikipedia](https://ro.wikipedia.org/wiki/Barajul_Vidraru) (terminat în 1966, 166 m înălțime)."
+- "Laboratorul este făcut special pentru această pagină."
+linkuri_subsol:
+- [unde-sunet-recap.html, "Ultima recapitulare de unitate: Unde și sunetul"]
+intrebari:
+- {id: "fpr-m1", at: metoda, sec: metoda, t: mcq, q: "Care e primul pas la rezolvarea unei probleme de fizică?", o: ["Calculezi", "Notezi datele și ce se cere", "Verifici rezultatul", "Alegi unitatea rezultatului"], a: 1, e: "Începi cu datele și cu ce se cere; abia apoi alegi relația."}
+- {id: "fpr-m2", at: metoda, sec: metoda, t: tf, q: "Masa de 300 g se introduce în formule ca 300, fără transformare.", a: false, e: "Corect: 300 g = 0,3 kg, fiindcă formulele se folosesc cu unități SI."}
+- {id: "fpr-m3", at: forte, sec: forte, t: num, q: "Un corp are masa de 12 kg. Ce greutate are, în newtoni? (g = 10 m/s²)", a: 120, e: "G = m · g = 12 · 10 = 120 N."}
+- {id: "fpr-m4", at: forte, sec: forte, t: num, q: "Un vas de 600 g conține 2,5 L de apă (2,5 kg). Cu ce forță apasă pe masă, în newtoni? (g = 10 m/s²)", a: 31, e: "Masa totală 0,6 + 2,5 = 3,1 kg, deci F = 3,1 · 10 = 31 N."}
+- {id: "fpr-m5", at: energie, sec: energie, t: num, q: "Un corp de 2 kg se află la 5 m înălțime. Ce energie potențială gravitațională are, în jouli? (g = 10 m/s²)", a: 100, e: "Ep = m · g · h = 2 · 10 · 5 = 100 J."}
+- {id: "fpr-m6", at: energie, sec: energie, t: num, q: "Un motor efectuează 3 000 J în 10 s. Ce putere are, în wați?", a: 300, e: "P = L / Δt = 3 000 / 10 = 300 W."}
+- {id: "fpr-m7", at: echilibru, sec: echilibru, t: num, q: "Ridici un corp de 80 kg cu un scripete mobil ideal. Ce forță minimă îți trebuie, în newtoni? (g = 10 m/s²)", a: 400, e: "G = 800 N; scripetele mobil ideal înjumătățește forța: 400 N."}
+- {id: "fpr-m8", at: echilibru, sec: echilibru, t: tf, q: "Cu cât brațul forței e mai lung față de brațul rezistenței, cu atât forța necesară e mai mică.", a: true, e: "Din F₁ · b₁ = F₂ · b₂: un braț mai lung la forță înseamnă o forță mai mică."}
+- {id: "fpr-m9", at: fluide, sec: fluide, t: num, q: "Pistonul mic al unei prese hidraulice are 10 cm², cel mare 200 cm². Pe cel mic apeși cu 50 N. Ce forță apare pe cel mare, în newtoni?", a: 1000, e: "F₂ = F₁ · S₂ / S₁ = 50 · 200 / 10 = 1 000 N."}
+- {id: "fpr-m10", at: fluide, sec: fluide, t: num, q: "O forță de 600 N apasă pe o suprafață de 0,03 m². Ce presiune este, în pascali?", a: 20000, e: "p = F / S = 600 / 0,03 = 20 000 Pa."}
+- {id: "fpr-m11", at: unde, sec: unde, t: num, q: "Un sunet cu frecvența de 20 Hz se propagă cu 340 m/s. Care e lungimea lui de undă, în metri?", a: 17, e: "λ = c / ν = 340 / 20 = 17 m."}
+- {id: "fpr-m12", at: unde, sec: unde, t: tf, q: "La ecou, distanța până la obstacol e c · t, unde t e timpul până la auzirea ecoului.", a: false, e: "Corect: sunetul merge dus-întors, deci d = c · t / 2."}
+- {id: "fpr-1", at: final, sec: forte, t: num, q: "Un resort cu k = 100 N/m se alungește cu 5 cm. Ce forță elastică apare, în newtoni?", a: 5, e: "Δl = 0,05 m; Fe = k · Δl = 100 · 0,05 = 5 N."}
+- {id: "fpr-2", at: final, sec: energie, t: num, q: "Un corp de 2 kg are viteza 6 m/s. Ce energie cinetică are, în jouli?", a: 36, e: "Ec = m · v² / 2 = 2 · 36 / 2 = 36 J."}
+- {id: "fpr-3", at: final, sec: energie, t: num, q: "Un corp cade liber de la 20 m, fără frecări. Cu ce viteză ajunge la sol, în m/s? (g = 10 m/s²)", a: 20, e: "v² = 2 · g · h = 400, deci v = 20 m/s."}
+- {id: "fpr-4", at: final, sec: echilibru, t: num, q: "O greutate de 300 N e la 0,5 m de sprijinul unei pârghii. La ce forță, în newtoni, e în echilibru cu un braț de 1,5 m?", a: 100, e: "F · 1,5 = 300 · 0,5, deci F = 150 / 1,5 = 100 N."}
+- {id: "fpr-5", at: final, sec: fluide, t: num, q: "Ce presiune hidrostatică e în apă (1 000 kg/m³) la adâncimea de 5 m, în pascali? (g = 10 m/s²)", a: 50000, e: "p = ρ · g · h = 1 000 · 10 · 5 = 50 000 Pa."}
+- {id: "fpr-6", at: final, sec: fluide, t: num, q: "Un corp cu volumul de 0,003 m³ e scufundat complet în apă (1 000 kg/m³). Ce forță arhimedică apare, în newtoni? (g = 10 m/s²)", a: 30, e: "FA = ρ · V · g = 1 000 · 0,003 · 10 = 30 N."}
+- {id: "fpr-7", at: final, sec: unde, t: num, q: "Un sunet are frecvența de 1 700 Hz, iar viteza lui în aer e 340 m/s. Care e lungimea de undă, în centimetri?", a: 20, e: "λ = 340 / 1 700 = 0,2 m = 20 cm."}
+- {id: "fpr-8", at: final, sec: energie, t: mcq, q: "Un motor are Lu = 60 J și Lc = 75 J. Randamentul lui este:", o: ["0,5", "0,8", "1,25", "15"], a: 1, e: "η = 60 / 75 = 0,8 = 80 %."}
+- {id: "fpr-9", at: final, sec: relatii, t: match, q: "Potrivește mărimea cu relația ei.", pairs: [["greutatea", "G = m · g"], ["presiunea hidrostatică", "p = ρ · g · h"], ["forța arhimedică", "FA = ρ · V · g"], ["lungimea de undă", "λ = c / ν"]], e: "Fiecare relație leagă mărimea de datele din enunț: masa, densitatea, adâncimea, volumul, viteza și frecvența."}
