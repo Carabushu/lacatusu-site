@@ -1,0 +1,49 @@
+<div class="lab" id="lab-ecuat-reca">
+<h3>Laborator: ce știi din unitate</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="qg" role="group" aria-label="ce știi din unitate"></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Recapitulare rapidă a ideilor din toată unitatea.</p>
+</div>
+<style>
+#lab-ecuat-reca .qg{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+#lab-ecuat-reca .qg button{min-height:48px;padding:8px 12px;font-size:1rem;border-radius:12px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;text-align:center}
+#lab-ecuat-reca .qg button[aria-pressed="true"]{border-color:var(--acc);background:rgba(15,110,120,.14);font-weight:700}
+#lab-ecuat-reca .qo{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+#lab-ecuat-reca .qo button{min-height:44px;padding:6px 12px;border-radius:10px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;font-size:1rem}
+#lab-ecuat-reca .out{margin-top:8px}
+</style>
+<script>
+{
+const lab = document.getElementById('lab-ecuat-reca'), grid = lab.querySelector('.qg'), out = lab.querySelector('.out');
+const IT = [["Egalitate echivalentă", "Obții una adunând/scăzând același număr în ambii membri sau înmulțind/împărțind ambii membri cu același număr <b>nenul<\/b>."], ["Identitate", "Egalitate adevărată pentru <b>orice<\/b> valoare a variabilelor, de exemplu a(b + c) = ab + ac."], ["Ecuația ax + b = 0", "Pentru a ≠ 0 are soluția unică x = −b/a. Pentru a = 0: S = ℝ dacă b = 0, S = ∅ dacă b ≠ 0."], ["Mulțimea soluțiilor S", "Toate numerele care transformă ecuația într-o afirmație adevărată, în mulțimea în care se rezolvă ecuația."], ["Ecuații echivalente", "Definite pe aceeași mulțime și cu aceleași soluții."], ["Sistem de două ecuații", "Soluția este o pereche (x, y) care verifică <b>amândouă<\/b> ecuațiile."], ["Substituția", "Scoți o necunoscută dintr-o ecuație, o înlocuiești în cealaltă, rezolvi, apoi afli și a doua necunoscută."], ["Reducerea", "Faci coeficienții unei necunoscute opuși, aduni ecuațiile și rămâi cu o ecuație cu o singură necunoscută."], ["Câte soluții are un sistem", "Una singură, o infinitate sau niciuna."]];
+const Q = [["Ecuația 2x − 6 = 0 are soluția:", ["x = 3", "x = −3", "x = 6", "x = 12"], 0, "2x = 6, deci x = 3."], ["Dacă a + b = 5, atunci 3a + 3b este:", ["8", "15", "5", "20"], 1, "Înmulțești ambii membri cu 3: 3a + 3b = 15."], ["Ecuația 2(x + 1) = 2x + 2 are mulțimea soluțiilor:", ["S = {0}", "S = ∅", "S = ℝ", "S = {1}"], 2, "Desfaci paranteza: 2x + 2 = 2x + 2, o identitate."], ["Ecuația 3x + 1 = 3x + 4 are mulțimea soluțiilor:", ["S = ℝ", "S = ∅", "S = {1}", "S = {3}"], 1, "Se reduce la 1 = 4, fals: nu are soluții."], ["Care pereche este soluția sistemului x + y = 7, x − y = 1?", ["(3, 4)", "(4, 3)", "(5, 2)", "(6, 1)"], 1, "4 + 3 = 7 și 4 − 3 = 1."], ["Pentru sistemul 3x + y = 10, x + 2y = 5, cea mai comodă pornire este:", ["y = 10 − 3x (substituție)", "înmulțești a doua ecuație cu 10", "scazi ecuațiile direct", "nu se poate rezolva"], 0, "y are coeficientul 1 în prima ecuație. Soluția: x = 3, y = 1."], ["Sistemul 2x + y = 3, 4x + 2y = 7 are:", ["o soluție", "nicio soluție", "o infinitate de soluții", "două soluții"], 1, "Prima ecuație înmulțită cu 2 dă 4x + 2y = 6 ≠ 7: contradicție."]];
+const HINT = "Atinge un element și citește explicația.";
+function esc(s){return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function explora(sel) {
+  grid.innerHTML = IT.map((x, i) => `<button data-i="${i}" aria-pressed="${i === sel}">${esc(x[0])}</button>`).join('');
+  grid.querySelectorAll('[data-i]').forEach(b => b.addEventListener('click', () => { const i = +b.dataset.i; explora(i); out.innerHTML = `<b>${esc(IT[i][0])}</b><br>${IT[i][1]}`; grid.querySelector(`[data-i="${i}"]`).focus(); }));
+  if (sel < 0) out.textContent = HINT;
+}
+let ord = [], k = 0, ok = 0, prima = true;
+function intreaba() {
+  grid.innerHTML = '';
+  if (k >= ord.length) { out.innerHTML = `<b>Gata: ${ok} din ${ord.length} din prima încercare.</b> Apasă din nou „Provocare” pentru altă rundă.`; return; }
+  const q = Q[ord[k]];
+  out.innerHTML = `<b>${k + 1} din ${ord.length}:</b> ${q[0]}<div class="qo">${q[1].map((o, i) => `<button data-a="${i}">${o}</button>`).join('')}</div><div class="fb" style="margin-top:8px"></div>`;
+  out.querySelectorAll('[data-a]').forEach(b => b.addEventListener('click', () => {
+    const fb = out.querySelector('.fb');
+    if (+b.dataset.a === q[2]) {
+      if (prima) ok++; prima = true; out.querySelectorAll('[data-a]').forEach(x => x.disabled = true);
+      fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q[3]} <button class="nxt" style="min-height:44px;margin-left:6px">${k + 1 < ord.length ? 'Următoarea ▸' : 'Vezi scorul ▸'}</button>`;
+      fb.querySelector('.nxt').addEventListener('click', () => { k++; intreaba(); }); fb.querySelector('.nxt').focus();
+    } else { prima = false; b.disabled = true; fb.innerHTML = '<span style="color:var(--bad)">✘ Nu încă.</span> Încearcă altă variantă.'; }
+  }));
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (b.dataset.m === 'joc') { ord = Q.map((x, i) => i).sort(() => Math.random() - .5).slice(0, 6); k = 0; ok = 0; prima = true; intreaba(); } else explora(-1);
+}));
+explora(-1);
+}
+</script>

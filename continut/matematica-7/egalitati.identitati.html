@@ -1,0 +1,49 @@
+<div class="lab" id="lab-egali-iden">
+<h3>Laborator: identitate sau nu?</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="qg" role="group" aria-label="identitate sau nu?"></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Identitate = egalitate adevărată pentru orice valoare a variabilelor din mulțimea dată.</p>
+</div>
+<style>
+#lab-egali-iden .qg{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+#lab-egali-iden .qg button{min-height:48px;padding:8px 12px;font-size:1rem;border-radius:12px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;text-align:center}
+#lab-egali-iden .qg button[aria-pressed="true"]{border-color:var(--acc);background:rgba(15,110,120,.14);font-weight:700}
+#lab-egali-iden .qo{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+#lab-egali-iden .qo button{min-height:44px;padding:6px 12px;border-radius:10px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;font-size:1rem}
+#lab-egali-iden .out{margin-top:8px}
+</style>
+<script>
+{
+const lab = document.getElementById('lab-egali-iden'), grid = lab.querySelector('.qg'), out = lab.querySelector('.out');
+const IT = [["a · (b + c) = a · b + a · c", "<b>Identitate.<\/b> Distributivitatea înmulțirii față de adunare e adevărată pentru orice numere reale a, b, c."], ["2x + 3x = 5x", "<b>Identitate.<\/b> Reduci termenii asemenea: 2x + 3x = 5x pentru orice x."], ["(x + 1)² = x² + 2x + 1", "<b>Identitate.<\/b> E formula pătratului unei sume, adevărată pentru orice x."], ["x + 4 = 9", "<b>Nu e identitate.<\/b> E adevărată doar pentru x = 5 (de exemplu, pentru x = 1 obții 5 = 9, fals)."], ["a + 25 = 7", "<b>Nu e identitate.<\/b> Pentru a = 4 obții 29 = 7, fals (de fapt nu e adevărată pentru niciun a natural)."], ["(x + 1)² = x² + 1", "<b>Nu e identitate.<\/b> Pentru x = 1: 4 = 2, fals. Lipsește termenul 2x."], ["2(x − 1) = 2x − 2", "<b>Identitate.<\/b> Desfaci paranteza și obții exact membrul drept."], ["x · 0 = 0", "<b>Identitate.<\/b> Orice număr înmulțit cu 0 dă 0."]];
+const Q = [["Egalitatea <b>3(x + 2) = 3x + 6<\/b> este:", ["identitate", "adevărată doar pentru x = 2", "falsă pentru orice x"], 0, "Desfaci paranteza: 3x + 6 = 3x + 6, adevărat pentru orice x."], ["Egalitatea <b>x + 7 = 12<\/b> este:", ["identitate", "adevărată doar pentru x = 5", "adevărată pentru orice x"], 1, "x + 7 = 12 ⇔ x = 5; pentru alte valori ale lui x e falsă."], ["Egalitatea <b>(a + b)² = a² + b²<\/b> este:", ["identitate", "falsă pentru a = b = 1", "adevărată pentru orice a, b"], 1, "Pentru a = b = 1: 4 = 2, fals. Lipsește 2ab."], ["Egalitatea <b>x + x = 2x<\/b> este:", ["o identitate", "o ecuație cu soluția 0", "falsă pentru x > 0"], 0, "Adevărată pentru orice număr real x."], ["Egalitatea <b>n + 1 = n + 2<\/b> (n număr natural) este:", ["identitate", "adevărată doar pentru n = 1", "falsă pentru orice n"], 2, "Scăzând n din ambii membri: 1 = 2, fals. Nu are nicio soluție."], ["Egalitatea <b>5x − 5 = 5(x − 1)<\/b> este:", ["identitate", "adevărată doar pentru x = 1", "falsă pentru orice x"], 0, "Desfaci paranteza: 5x − 5 = 5x − 5."]];
+const HINT = "Atinge un element și citește explicația.";
+function esc(s){return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function explora(sel) {
+  grid.innerHTML = IT.map((x, i) => `<button data-i="${i}" aria-pressed="${i === sel}">${esc(x[0])}</button>`).join('');
+  grid.querySelectorAll('[data-i]').forEach(b => b.addEventListener('click', () => { const i = +b.dataset.i; explora(i); out.innerHTML = `<b>${esc(IT[i][0])}</b><br>${IT[i][1]}`; grid.querySelector(`[data-i="${i}"]`).focus(); }));
+  if (sel < 0) out.textContent = HINT;
+}
+let ord = [], k = 0, ok = 0, prima = true;
+function intreaba() {
+  grid.innerHTML = '';
+  if (k >= ord.length) { out.innerHTML = `<b>Gata: ${ok} din ${ord.length} din prima încercare.</b> Apasă din nou „Provocare” pentru altă rundă.`; return; }
+  const q = Q[ord[k]];
+  out.innerHTML = `<b>${k + 1} din ${ord.length}:</b> ${q[0]}<div class="qo">${q[1].map((o, i) => `<button data-a="${i}">${o}</button>`).join('')}</div><div class="fb" style="margin-top:8px"></div>`;
+  out.querySelectorAll('[data-a]').forEach(b => b.addEventListener('click', () => {
+    const fb = out.querySelector('.fb');
+    if (+b.dataset.a === q[2]) {
+      if (prima) ok++; prima = true; out.querySelectorAll('[data-a]').forEach(x => x.disabled = true);
+      fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q[3]} <button class="nxt" style="min-height:44px;margin-left:6px">${k + 1 < ord.length ? 'Următoarea ▸' : 'Vezi scorul ▸'}</button>`;
+      fb.querySelector('.nxt').addEventListener('click', () => { k++; intreaba(); }); fb.querySelector('.nxt').focus();
+    } else { prima = false; b.disabled = true; fb.innerHTML = '<span style="color:var(--bad)">✘ Nu încă.</span> Încearcă altă variantă.'; }
+  }));
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (b.dataset.m === 'joc') { ord = Q.map((x, i) => i).sort(() => Math.random() - .5).slice(0, 6); k = 0; ok = 0; prima = true; intreaba(); } else explora(-1);
+}));
+explora(-1);
+}
+</script>

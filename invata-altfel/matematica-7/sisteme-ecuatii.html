@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sisteme de două ecuații liniare cu două necunoscute – Matematică clasa a VII-a, lecție interactivă</title>
+<meta name="description" content="Sisteme de două ecuații liniare cu două necunoscute, clasa a VII-a: soluția unui sistem, metoda substituției, metoda reducerii, sisteme echivalente, sisteme cu o soluție, nicio soluție sau infinitate de soluții, exemple rezolvate pas cu pas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/matematica-7/sisteme-ecuatii.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/matematica-7/sisteme-ecuatii.html">
+<meta property="og:title" content="Sisteme de două ecuații liniare cu două necunoscute – Matematică clasa a VII-a, lecție interactivă">
+<meta property="og:description" content="Sisteme de două ecuații liniare cu două necunoscute, clasa a VII-a: soluția unui sistem, metoda substituției, metoda reducerii, sisteme echivalente, sisteme cu o soluție, nicio soluție sau infinitate de soluții, exemple rezolvate pas cu pas.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="sisteme-ecuatii">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#ecuatia2">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 2 · Lecția 3 din 4</p>
+<h1>Cum afli două numere dacă știi doar suma și diferența lor?</h1>
+<p>O singură ecuație cu două necunoscute are o mulțime de soluții. Când mai ai o ecuație, soluția devine una singură, perechea (x, y) care le verifică pe <strong>amândouă</strong>. Înveți <strong>metoda substituției</strong> și <strong>metoda reducerii</strong> și afli când un sistem nu are soluții sau are o infinitate.</p>
+<div class="meta"><span>cam 45 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="group" aria-label="Două ecuații în acoladă, x + y = 5 și 2x − y = 4, cu soluția x = 3, y = 2">
+<path d="M60 60 Q40 60 40 90 V120 Q40 140 20 140 Q40 140 40 160 V190 Q40 220 60 220" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="34"><text x="90" y="110" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="x + y = 5" data-dd="Prima ecuație a sistemului: suma celor două numere este 5.">x + y = 5</text><text x="90" y="190" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="2x − y = 4" data-dd="A doua ecuație: dublul lui x, minus y, este 4.">2x − y = 4</text></g>
+<rect x="60" y="270" width="280" height="80" rx="16" fill="rgba(255,209,102,.35)" stroke="#fff" stroke-width="3"/>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="32" text-anchor="middle"><text x="200" y="322" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="S = {(3, 2)}" data-dd="Soluția sistemului: perechea x = 3, y = 2 verifică ambele ecuații (3 + 2 = 5 și 6 − 2 = 4).">S = {(3, 2)}</text></g>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#ecuatia2">Două necunoscute</a><a href="#sistem">Sistemul</a><a href="#substitutie">Substituția</a><a href="#reducere">Reducerea</a><a href="#cate">Câte soluții</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Suma a două numere este 10, iar diferența lor este 2. Care sunt numerele?</p>
+<div class="ghici" data-ok="b">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>5 și 5</span></button><button type="button" data-k="b"><span class="k">b</span><span>6 și 4</span></button><button type="button" data-k="c"><span class="k">c</span><span>7 și 3</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>b) 6 și 4.</strong> 6 + 4 = 10 și 6 − 4 = 2. Ai rezolvat de fapt sistemul x + y = 10, x − y = 2. Acum afli cum rezolvi orice sistem de acest fel.</p>
+</details>
+</div>
+
+<h2 id="ecuatia2">Ecuația cu două necunoscute</h2>
+<p>Un dreptunghi are perimetrul de 16 m. Dacă lungimea e L și lățimea l, atunci 2L + 2l = 16, adică <strong>L + l = 8</strong>. Dacă L și l sunt numere naturale, ai trei variante (7 și 1, 6 și 2, 5 și 3); dacă sunt numere reale, ai o <strong>infinitate</strong> (de exemplu 6,1 și 1,9).</p>
+<div class="box"><h3>Ecuația liniară cu două necunoscute</h3><p>O ecuație de forma <strong>ax + by + c = 0</strong>, cu a, b, c numere reale, <strong>a ≠ 0</strong> și <strong>b ≠ 0</strong>, este o <strong>ecuație liniară cu două necunoscute</strong>. O <strong>soluție</strong> este o pereche (x₀, y₀) de numere reale care face egalitatea adevărată. Ea are <strong>o infinitate de soluții</strong>.</p></div>
+<p>De exemplu, pentru x + 2y − 5 = 0, perechea (1, 2) e soluție (1 + 4 − 5 = 0), la fel (3, 1) și (5, 0). Perechea (2, 1) nu e: 2 + 2 − 5 = −1 ≠ 0. Ordinea contează: (x, y) nu e același lucru cu (y, x).</p>
+<div class="mini" data-at="ecuatia2"></div>
+
+
+<h2 id="sistem">Ce este un sistem?</h2>
+<p>Două ecuații liniare cu aceleași necunoscute, scrise împreună, formează un <strong>sistem</strong>:</p>
+<p><strong>a₁x + b₁y = c₁</strong> și <strong>a₂x + b₂y = c₂</strong></p>
+<p>O pereche (x₀, y₀) este <strong>soluția sistemului</strong> dacă verifică <strong>ambele</strong> ecuații. Mulțimea soluțiilor sistemului este <strong>intersecția</strong> mulțimilor soluțiilor celor două ecuații.</p>
+<p>Exemplu: pentru 2x + 5y = 19 și 8x − 2y = 10, perechea (2, 3) verifică prima (4 + 15 = 19) și a doua (16 − 6 = 10): este soluție. Perechea (−3, 5) verifică prima (−6 + 25 = 19), dar nu și a doua (−24 − 10 = −34 ≠ 10): <strong>nu</strong> e soluție a sistemului.</p>
+<p>Două sisteme sunt <strong>echivalente</strong> dacă au aceeași mulțime de soluții. Dacă înlocuiești o ecuație cu una echivalentă (o înmulțești cu un număr nenul), obții un sistem echivalent.</p>
+<p>Verifică perechi pe un sistem:</p>
+<div class="lab" id="lab-sis-ver">
+<h3>Laborator: verifică o pereche (x, y)</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<div class="sis-ex">
+<p style="margin:6px 0">Sistemul: <b>x + y = 5</b> și <b>2x − y = 4</b>. Mută cursoarele până când perechea verifică amândouă ecuațiile.</p>
+<div class="ctrl" style="display:grid;gap:8px;margin:8px 0">
+<label>x = <b class="vx">0</b> <input type="range" class="rx" min="-2" max="8" step="1" value="0" style="width:100%"></label>
+<label>y = <b class="vy">0</b> <input type="range" class="ry" min="-2" max="8" step="1" value="0" style="width:100%"></label>
+</div>
+<svg viewBox="0 0 400 300" role="img" aria-label="Două drepte, graficele ecuațiilor, și punctul (x, y) care se mișcă; soluția sistemului este punctul în care dreptele se taie" style="max-width:420px;margin:0 auto;display:block;touch-action:none"></svg>
+</div>
+<div class="sis-pr" hidden></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Dreptele din desen (nu se cer în clasa a VII-a) arată de ce o pereche verifică amândouă ecuațiile doar într-un punct.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-sis-ver'), rx = lab.querySelector('.rx'), ry = lab.querySelector('.ry'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), ex = lab.querySelector('.sis-ex'), pr = lab.querySelector('.sis-pr');
+const mn = s => String(s).replace('-', '−');
+const X0 = 60, Y0 = 250, U = 28; // x din -2 la 8, y din -2 la 8
+const P = (x, y) => [X0 + (x + 2) * U - 2 * U + 0, Y0 - (y + 2) * U + 2 * U];
+function draw() {
+  const x = +rx.value, y = +ry.value;
+  lab.querySelector('.vx').textContent = mn(x); lab.querySelector('.vy').textContent = mn(y);
+  const px = (v) => 30 + (v + 2) * 34, py = (v) => 270 - (v + 2) * 26;
+  let g = '<g stroke="currentColor" stroke-opacity=".15">';
+  for (let i = -2; i <= 8; i++) g += `<line x1="${px(i)}" y1="${py(-2)}" x2="${px(i)}" y2="${py(8)}"/><line x1="${px(-2)}" y1="${py(i)}" x2="${px(8)}" y2="${py(i)}"/>`;
+  g += '</g>';
+  g += `<line x1="${px(-2)}" y1="${py(0)}" x2="${px(8)}" y2="${py(0)}" stroke="currentColor" stroke-width="2"/><line x1="${px(0)}" y1="${py(-2)}" x2="${px(0)}" y2="${py(8)}" stroke="currentColor" stroke-width="2"/>`;
+  g += `<line x1="${px(-2)}" y1="${py(7)}" x2="${px(7)}" y2="${py(-2)}" stroke="#c1121f" stroke-width="3.5"/>`; // y = 5 - x
+  g += `<line x1="${px(0)}" y1="${py(-4)}" x2="${px(6)}" y2="${py(8)}" stroke="#0b4f8a" stroke-width="3.5" clip-path="url(#cl)"/>`;
+  g += `<text x="${px(-1.7)}" y="${py(7.4)}" font-size="16" font-weight="700" fill="#c1121f">x + y = 5</text><text x="${px(3.6)}" y="${py(7.7)}" font-size="16" font-weight="700" fill="#0b4f8a">2x − y = 4</text>`;
+  g += `<circle cx="${px(x)}" cy="${py(y)}" r="9" fill="var(--acc)" stroke="#fff" stroke-width="2.5"/>`;
+  svg.innerHTML = '<defs><clipPath id="cl"><rect x="' + px(-2) + '" y="' + py(8) + '" width="' + (px(8) - px(-2)) + '" height="' + (py(-2) - py(8)) + '"/></clipPath></defs>' + g;
+  const e1 = x + y, e2 = 2 * x - y;
+  const c = ok => ok ? '<span style="color:var(--good)">✔ adevărat</span>' : '<span style="color:var(--bad)">✘ fals</span>';
+  out.innerHTML = `Perechea (${mn(x)}, ${mn(y)}):<br>x + y = ${mn(x)} + ${y < 0 ? '(' + mn(y) + ')' : y} = <b>${mn(e1)}</b>; trebuie 5: ${c(e1 === 5)}<br>2x − y = ${mn(2 * x)} − ${y < 0 ? '(' + mn(y) + ')' : y} = <b>${mn(e2)}</b>; trebuie 4: ${c(e2 === 4)}<br>` + (e1 === 5 && e2 === 4 ? '<b>Este soluția sistemului: S = {(3, 2)}.</b>' : e1 === 5 || e2 === 4 ? 'Verifică o singură ecuație: nu este soluția sistemului.' : 'Nu verifică niciuna dintre ecuații.');
+}
+rx.addEventListener('input', draw); ry.addEventListener('input', draw);
+const QS = [
+  ['x + y = 10 și x − y = 2', ['(5, 5)', '(6, 4)', '(7, 3)', '(4, 6)'], 1, '6 + 4 = 10 și 6 − 4 = 2.'],
+  ['2x + y = 9 și x − y = 0', ['(3, 3)', '(4, 1)', '(2, 5)', '(9, 0)'], 0, '2 · 3 + 3 = 9 și 3 − 3 = 0.'],
+  ['x + 2y = 7 și 3x − y = 0', ['(7, 0)', '(3, 2)', '(1, 3)', '(0, 0)'], 2, '1 + 6 = 7 și 3 − 3 = 0.'],
+  ['3x − y = 7 și x + y = 5', ['(2, 3)', '(3, 2)', '(4, 1)', '(1, 4)'], 1, '9 − 2 = 7 și 3 + 2 = 5.']
+];
+let k = 0, ok = 0, prima = true;
+function intreaba() {
+  if (k >= QS.length) { pr.innerHTML = `<b>Gata: ${ok} din ${QS.length} din prima încercare.</b> Apasă din nou „Provocare” ca să repeți.`; return; }
+  const q = QS[k];
+  pr.innerHTML = `<b>${k + 1} din ${QS.length}:</b> Care pereche este soluția sistemului <b>${q[0]}</b>?<div class="tabs" style="margin-top:8px">${q[1].map((o, i) => `<button data-a="${i}">${o}</button>`).join('')}</div><div class="fb" style="margin-top:8px"></div>`;
+  pr.querySelectorAll('[data-a]').forEach(b => b.addEventListener('click', () => {
+    const fb = pr.querySelector('.fb');
+    if (+b.dataset.a === q[2]) { if (prima) ok++; prima = true; pr.querySelectorAll('[data-a]').forEach(x => x.disabled = true); fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q[3]} <button class="nxt" style="min-height:44px">${k + 1 < QS.length ? 'Următoarea ▸' : 'Vezi scorul ▸'}</button>`; fb.querySelector('.nxt').addEventListener('click', () => { k++; intreaba(); }); }
+    else { prima = false; b.disabled = true; fb.innerHTML = '<span style="color:var(--bad)">✘ Nu încă.</span> Verifică perechea în <b>amândouă</b> ecuațiile.'; }
+  }));
+}
+lab.querySelectorAll('[data-m]').forEach(bt => bt.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === bt));
+  const p = bt.dataset.m === 'pr'; ex.hidden = p; pr.hidden = !p;
+  if (p) { k = 0; ok = 0; prima = true; out.innerHTML = ''; intreaba(); } else draw();
+}));
+draw();
+}
+</script>
+
+
+<div class="mini" data-at="sistem"></div>
+
+
+<h2 id="substitutie">Metoda substituției</h2>
+<p><strong>Substituție</strong> înseamnă „înlocuire”. Cum procedezi:</p>
+<ol class="chain"><li>Exprimi o necunoscută din una dintre ecuații (de preferat cea cu coeficientul 1 sau −1);</li><li>o înlocuiești în cealaltă ecuație și obții o ecuație cu o singură necunoscută;</li><li>rezolvi ecuația și afli prima necunoscută;</li><li>înlocuiești valoarea găsită în expresia de la început și afli a doua;</li><li>scrii <strong>S = {(x, y)}</strong> și verifici în ambele ecuații.</li></ol>
+<p>Urmărește pașii:</p>
+<div class="lab pasi" id="anim-sistem-subs">
+<h3>Animație: metoda substituției</h3>
+<svg viewBox="0 0 400 332" role="img" aria-label="Sistemul x + 2y = 8 și 3x − y = 3 rezolvat prin substituție" font-family="Georgia,serif">
+<text data-p="l0" x="200" y="44" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">x + 2y = 8   și   3x − y = 3</text>
+<text data-p="l1" x="200" y="90" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">x = 8 − 2y</text>
+<text data-p="l2" x="200" y="136" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">3(8 − 2y) − y = 3</text>
+<text data-p="l3" x="200" y="182" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">24 − 7y = 3  ⇒  y = 3</text>
+<text data-p="l4" x="200" y="228" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">x = 8 − 2 · 3 = 2</text>
+<text data-p="l5" x="200" y="274" text-anchor="middle" font-size="21" font-weight="700" fill="var(--acc)">S = {(2, 3)}</text>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+Pasi.porneste(document.getElementById('anim-sistem-subs'), {
+  start: {"l0": {"o": 0}, "l1": {"o": 0}, "l2": {"o": 0}, "l3": {"o": 0}, "l4": {"o": 0}, "l5": {"o": 0}},
+  pasi: [{"titlu": "Sistemul", "text": "Ai două ecuații cu două necunoscute: <b>x + 2y = 8<\/b> și <b>3x − y = 3<\/b>.", "fa": {"l0": {"o": 1}}}, {"titlu": "Exprimi o necunoscută", "text": "Din prima ecuație (x are coeficientul 1) scoți <b>x = 8 − 2y<\/b>.", "fa": {"l1": {"o": 1}}}, {"titlu": "Substitui", "text": "În a doua ecuație înlocuiești x cu 8 − 2y și obții o ecuație cu o singură necunoscută: <b>3(8 − 2y) − y = 3<\/b>.", "fa": {"l2": {"o": 1}}}, {"titlu": "Rezolvi", "text": "24 − 6y − y = 3, adică 24 − 7y = 3, deci −7y = −21 și <b>y = 3<\/b>.", "fa": {"l3": {"o": 1}}}, {"titlu": "Afli cealaltă necunoscută", "text": "Înlocuiești y = 3 în x = 8 − 2y: <b>x = 8 − 6 = 2<\/b>.", "fa": {"l4": {"o": 1}}}, {"titlu": "Soluția", "text": "Soluția este perechea <b>(2, 3)<\/b>: S = {(2, 3)}. Verifici: 2 + 6 = 8 și 6 − 3 = 3.", "fa": {"l5": {"o": 1}}}]
+});
+</script>
+
+
+<div class="mini" data-at="substitutie"></div>
+
+
+<h2 id="reducere">Metoda reducerii</h2>
+<p><strong>Reducerea</strong> face ca o necunoscută să dispară prin adunare sau scădere:</p>
+<ol class="chain"><li>Înmulțești una sau ambele ecuații cu numere nenule, ca <strong>coeficienții aceleiași necunoscute să devină opuși</strong> (sau egali);</li><li><strong>aduni</strong> (sau scazi) ecuațiile membru cu membru: obții o ecuație cu o singură necunoscută;</li><li>o rezolvi, apoi afli și cealaltă necunoscută dintr-o ecuație a sistemului;</li><li>scrii mulțimea soluțiilor și verifici.</li></ol>
+<p>Exemplu: 3x + 2y = 14 și 5x − 2y = 18. Coeficienții lui y sunt deja opuși (2 și −2): aduni și obții 8x = 32, deci x = 4. Din 3 · 4 + 2y = 14 ⇒ y = 1. Soluția este <strong>(4, 1)</strong>.</p>
+<p>Urmărește un caz în care trebuie să înmulțești întâi:</p>
+<div class="lab pasi" id="anim-sistem-redu">
+<h3>Animație: metoda reducerii</h3>
+<svg viewBox="0 0 400 332" role="img" aria-label="Sistemul 2x + 3y = 13 și 3x − 2y = 0 rezolvat prin reducere" font-family="Georgia,serif">
+<text data-p="l0" x="200" y="44" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">2x + 3y = 13   |·2</text>
+<text data-p="l1" x="200" y="90" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">3x − 2y = 0    |·3</text>
+<text data-p="l2" x="200" y="136" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">4x + 6y = 26</text>
+<text data-p="l3" x="200" y="182" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">9x − 6y = 0</text>
+<text data-p="l4" x="200" y="228" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">13x = 26  ⇒  x = 2</text>
+<text data-p="l5" x="200" y="274" text-anchor="middle" font-size="21" font-weight="700" fill="var(--acc)">y = 3,  S = {(2, 3)}</text>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+Pasi.porneste(document.getElementById('anim-sistem-redu'), {
+  start: {"l0": {"o": 0}, "l1": {"o": 0}, "l2": {"o": 0}, "l3": {"o": 0}, "l4": {"o": 0}, "l5": {"o": 0}},
+  pasi: [{"titlu": "Sistemul", "text": "Ai <b>2x + 3y = 13<\/b> și <b>3x − 2y = 0<\/b>. Vrei ca coeficienții lui y să devină opuși.", "fa": {"l0": {"o": 1}, "l1": {"o": 1}}}, {"titlu": "Amplifici ecuațiile", "text": "Prima ecuație o înmulțești cu 2, a doua cu 3: coeficienții lui y devin <b>6<\/b> și <b>−6<\/b>.", "fa": {"l2": {"o": 1}, "l3": {"o": 1}}}, {"titlu": "Aduni membru cu membru", "text": "4x + 9x = 26 + 0, adică <b>13x = 26<\/b>. Necunoscuta y a „dispărut”.", "fa": {"l4": {"o": 1}}}, {"titlu": "Afli x și y", "text": "x = 2. Înlocuiești în prima ecuație: 4 + 3y = 13, deci y = 3. Soluția: <b>S = {(2, 3)}<\/b>.", "fa": {"l5": {"o": 1}}}]
+});
+</script>
+
+<p>Cu orice metodă ajungi la <strong>aceeași soluție</strong>. Alegi substituția când o necunoscută are coeficientul 1 sau −1, reducerea când coeficienții sunt „urâți” (de exemplu iraționali).</p>
+<div class="mini" data-at="reducere"></div>
+
+
+<h2 id="cate">Câte soluții poate avea un sistem?</h2>
+<p>Un sistem liniar are <strong>o singură soluție</strong>, <strong>nicio soluție</strong> sau <strong>o infinitate de soluții</strong>.</p>
+<div class="cards"><div><b>O soluție</b>x + y = 5 și x − y = 1 ⇒ S = {(3, 2)}.</div><div><b>Nicio soluție</b>x + y = 3 și 2x + 2y = 8: din prima, 2x + 2y = 6, dar a doua spune 8. Contradicție: <strong>S = ∅</strong>.</div><div><b>Infinitate</b>2x + y = 7 și 4x + 2y = 14: a doua e prima înmulțită cu 2. Sistemul se reduce la o ecuație: <strong>S = {(t, 7 − 2t) | t ∈ ℝ}</strong>.</div></div>
+<p>Dacă la substituție obții o egalitate falsă (de exemplu 0 = 5), sistemul nu are soluții; dacă obții una adevărată (0 = 0), are o infinitate.</p>
+<div class="lab sortare" id="sort-sisteme-ecuatii-1" data-cfg="{&quot;seturi&quot;: [{&quot;titlu&quot;: &quot;&quot;, &quot;cutii&quot;: [&quot;o soluție&quot;, &quot;nicio soluție&quot;, &quot;infinitate de soluții&quot;], &quot;carti&quot;: [[&quot;x + y = 5 și x − y = 1&quot;, 0, &quot;Adunând: 2x = 6, x = 3, y = 2&quot;], [&quot;2x + 3y = 12 și 2x − y = 4&quot;, 0, &quot;Scazi: 4y = 8, y = 2, x = 3&quot;], [&quot;5x − y = 0 și x + y = 6&quot;, 0, &quot;Adunând: 6x = 6, x = 1, y = 5&quot;], [&quot;x + y = 3 și 2x + 2y = 8&quot;, 1, &quot;2x + 2y = 6, nu 8: contradicție&quot;], [&quot;x + 2y = 4 și 3x + 6y = 15&quot;, 1, &quot;3x + 6y = 12, nu 15: contradicție&quot;], [&quot;4x − 2y = 1 și 2x − y = 3&quot;, 1, &quot;4x − 2y = 6, nu 1: contradicție&quot;], [&quot;2x + y = 7 și 4x + 2y = 14&quot;, 2, &quot;A doua e prima înmulțită cu 2&quot;], [&quot;x − 2y = 3 și 2x − 4y = 6&quot;, 2, &quot;A doua e prima înmulțită cu 2&quot;], [&quot;3x + y = 2 și 6x + 2y = 4&quot;, 2, &quot;A doua e prima înmulțită cu 2&quot;]]}], &quot;runda&quot;: null}">
+<h3>Laborator: Câte soluții are sistemul?</h3>
+<div class="s-fisa"><div class="cards"><div><b>o soluție</b><span data-e="Adunând: 2x = 6, x = 3, y = 2">x + y = 5 și x − y = 1</span><br><span data-e="Scazi: 4y = 8, y = 2, x = 3">2x + 3y = 12 și 2x − y = 4</span><br><span data-e="Adunând: 6x = 6, x = 1, y = 5">5x − y = 0 și x + y = 6</span></div><div><b>nicio soluție</b><span data-e="2x + 2y = 6, nu 8: contradicție">x + y = 3 și 2x + 2y = 8</span><br><span data-e="3x + 6y = 12, nu 15: contradicție">x + 2y = 4 și 3x + 6y = 15</span><br><span data-e="4x − 2y = 6, nu 1: contradicție">4x − 2y = 1 și 2x − y = 3</span></div><div><b>infinitate de soluții</b><span data-e="A doua e prima înmulțită cu 2">2x + y = 7 și 4x + 2y = 14</span><br><span data-e="A doua e prima înmulțită cu 2">x − 2y = 3 și 2x − 4y = 6</span><br><span data-e="A doua e prima înmulțită cu 2">3x + y = 2 și 6x + 2y = 4</span></div></div></div>
+<p class="src" style="margin:8px 0 0">Încearcă să înmulțești o ecuație cu un număr, ca să compari coeficienții.</p>
+</div>
+
+<div class="mini" data-at="cate"></div>
+
+
+<h2 id="probleme">Probleme ca la test</h2>
+<div class="box rez"><h3>Exemplu rezolvat: metoda substituției</h3><p>Rezolvă sistemul 3x + y = 14 și x + 2y = 3.</p><ol class="rez-pasi"><li>Din prima ecuație (y are coeficientul 1): <strong>y = 14 − 3x</strong>.</li><li>Înlocuiești în a doua: x + 2(14 − 3x) = 3 ⇔ x + 28 − 6x = 3 ⇔ −5x = −25.</li><li>Rezultă <strong>x = 5</strong>, apoi y = 14 − 3 · 5 = <strong>−1</strong>.</li><li><strong>S = {(5, −1)}</strong>. Verifici: 3 · 5 + (−1) = 14 și 5 + 2 · (−1) = 3.</li></ol></div>
+
+<div class="box randul" data-ok="4" data-tip="num"><h3>Rândul tău: reducerea</h3><p>Rezolvă sistemul x + y = 9 și 2x − y = 6. Cât este y?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Aduni cele două ecuații membru cu membru: y dispare.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>3x = 15 ⇒ x = 5, apoi 5 + y = 9 ⇒ <strong>y = 4</strong>. Verificare: 10 − 4 = 6.</p><p><b>Răspuns: 4</b></p></details></div>
+
+<div class="box"><h3>Exemplu rezolvat: soluție în funcție de t</h3><p>Determină numărul real t pentru care perechea (t, t + 1) este soluție a ecuației 3x − 2y = 4.</p>
+<p><strong>Rezolvare.</strong> Înlocuiești x = t și y = t + 1: 3t − 2(t + 1) = 4 ⇔ 3t − 2t − 2 = 4 ⇔ t = 6. Perechea este (6, 7); verifici: 18 − 14 = 4.</p></div>
+
+<div class="box"><h3>Sfaturi pentru test</h3><ul>
+<li>Soluția unui sistem este o <strong>pereche</strong>: scrie amândouă valorile, <strong>S = {(x, y)}</strong>.</li>
+<li>Verifică în <strong>ambele</strong> ecuații, nu doar în una.</li>
+<li>Dacă x dispare dintr-o ecuație și rămâne o egalitate falsă, <strong>S = ∅</strong>; adevărată, <strong>infinitate</strong>.</li>
+<li>Dacă înmulțești o ecuație, înmulțește <strong>toți</strong> termenii, inclusiv cel din dreapta.</li>
+</ul></div>
+
+<div class="box ro" id="romania"><h3>Gazeta Matematică</h3><p><strong>Gazeta Matematică</strong>, revistă de matematică din România, a apărut în <strong>1895</strong>: primul număr a fost publicat la <strong>15 septembrie 1895</strong>. De peste un secol, elevii rezolvă în ea probleme cu ecuații și sisteme.</p></div>
+
+<div class="mini" data-at="probleme"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Ecuația liniară cu două necunoscute</strong>: ax + by + c = 0, cu <strong>o infinitate</strong> de soluții; o soluție e o <strong>pereche</strong> (x₀, y₀).</li>
+<li><strong>Soluția unui sistem</strong> verifică <strong>ambele</strong> ecuații; mulțimea soluțiilor e <strong>intersecția</strong> soluțiilor celor două ecuații.</li>
+<li><strong>Substituția</strong>: exprimi o necunoscută din o ecuație și o <strong>înlocuiești</strong> în cealaltă.</li>
+<li><strong>Reducerea</strong>: faci coeficienții unei necunoscute <strong>opuși</strong>, <strong>aduni</strong> ecuațiile membru cu membru.</li>
+<li>Un sistem poate avea <strong>o soluție</strong>, <strong>nicio soluție (S = ∅)</strong> sau <strong>o infinitate</strong> de soluții.</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: ax + by + c = 0, cu <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> de soluții; o soluție e o <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> (x₀, y₀).</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Ecuația liniară cu două necunoscute</strong>: ax + by + c = 0, cu <strong>o infinitate</strong> de soluții; o soluție e o <strong>pereche</strong> (x₀, y₀).</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> verifică <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> ecuații; mulțimea soluțiilor e <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> soluțiilor celor două ecuații.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Soluția unui sistem</strong> verifică <strong>ambele</strong> ecuații; mulțimea soluțiilor e <strong>intersecția</strong> soluțiilor celor două ecuații.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: exprimi o necunoscută din o ecuație și o <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> în cealaltă.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Substituția</strong>: exprimi o necunoscută din o ecuație și o <strong>înlocuiești</strong> în cealaltă.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: faci coeficienții unei necunoscute <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> ecuațiile membru cu membru.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Reducerea</strong>: faci coeficienții unei necunoscute <strong>opuși</strong>, <strong>aduni</strong> ecuațiile membru cu membru.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Un sistem poate avea <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> sau <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> de soluții.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Un sistem poate avea <strong>o soluție</strong>, <strong>nicio soluție (S = ∅)</strong> sau <strong>o infinitate</strong> de soluții.</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Soluția sistemului e x = 3.”</s> <strong>Soluția e o <strong>pereche</strong>: S = {(3, 2)}.</strong></li>
+<li><s>„Perechea verifică prima ecuație, deci e soluție.”</s> <strong>Trebuie să verifice <strong>ambele</strong> ecuații.</strong></li>
+<li><s>„Înmulțesc doar termenii din stânga cu 2.”</s> <strong>Înmulțești <strong>ambii membri</strong>: și termenul din dreapta.</strong></li>
+<li><s>„(2, 3) și (3, 2) sunt aceeași soluție.”</s> <strong>Perechea e <strong>ordonată</strong>: x primul, y al doilea.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u2.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 2).</p>
+
+<a class="urm" href="probleme-ecuatii.html"><small>Lecția următoare</small><b>Probleme care se rezolvă cu ecuații sau sisteme de ecuații liniare →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 2, Lecția 3 „Sisteme de două ecuații liniare cu două necunoscute”.</li>
+<li><a href="https://mathshistory.st-andrews.ac.uk/Societies/Romanian">Gazeta Matematică – istoric</a> (MacTutor, University of St Andrews): apariția revistei în 1895.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>ecuație liniară cu două necunoscute</dt><dd>ecuație de forma ax + by + c = 0, cu a și b nenule</dd>
+<dt>sistem de ecuații</dt><dd>două ecuații care trebuie verificate în același timp</dd>
+<dt>soluția unui sistem</dt><dd>pereche (x, y) care verifică ambele ecuații</dd>
+<dt>metoda substituției</dt><dd>înlocuiești o necunoscută cu expresia ei din cealaltă ecuație</dd>
+<dt>metoda reducerii</dt><dd>faci coeficienții unei necunoscute opuși și aduni ecuațiile</dd>
+<dt>sisteme echivalente</dt><dd>sisteme cu aceeași mulțime de soluții</dd>
+<dt>pereche ordonată</dt><dd>două numere scrise într-o ordine dată: (x, y)</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="ecuatii-gradul-1.html">Lecția anterioară: Ecuații de forma ax + b = 0</a> · <a href="probleme-ecuatii.html">Lecția următoare: Probleme cu ecuații și sisteme</a></div></footer>
+
+<script src="../sortare.js"></script>
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>

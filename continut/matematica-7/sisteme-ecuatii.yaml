@@ -1,0 +1,207 @@
+slug: sisteme-ecuatii
+titlu: "Sisteme de două ecuații liniare cu două necunoscute"
+eticheta: "Matematică · Unitatea 2 · Lecția 3 din 4"
+intrebare: "Cum afli două numere dacă știi doar suma și diferența lor?"
+intro: "O singură ecuație cu două necunoscute are o mulțime de soluții. Când mai ai o ecuație, soluția devine una singură, perechea (x, y) care le verifică pe **amândouă**. Înveți **metoda substituției** și **metoda reducerii** și afli când un sistem nu are soluții sau are o infinitate."
+durata: cam 45 de minute
+descriere: "Sisteme de două ecuații liniare cu două necunoscute, clasa a VII-a: soluția unui sistem, metoda substituției, metoda reducerii, sisteme echivalente, sisteme cu o soluție, nicio soluție sau infinitate de soluții, exemple rezolvate pas cu pas."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Două ecuații în acoladă, x + y = 5 și 2x − y = 4, cu soluția x = 3, y = 2">
+  <path d="M60 60 Q40 60 40 90 V120 Q40 140 20 140 Q40 140 40 160 V190 Q40 220 60 220" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="34"><text x="90" y="110">x + y = 5</text><text x="90" y="190">2x − y = 4</text></g>
+  <rect x="60" y="270" width="280" height="80" rx="16" fill="rgba(255,209,102,.35)" stroke="#fff" stroke-width="3"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="32" text-anchor="middle"><text x="200" y="322">S = {(3, 2)}</text></g>
+  </svg>
+desen_note:
+  "x + y = 5": "Prima ecuație a sistemului: suma celor două numere este 5."
+  "2x − y = 4": "A doua ecuație: dublul lui x, minus y, este 4."
+  "S = {(3, 2)}": "Soluția sistemului: perechea x = 3, y = 2 verifică ambele ecuații (3 + 2 = 5 și 6 − 2 = 4)."
+ghiceste:
+  intrebare: "Suma a două numere este 10, iar diferența lor este 2. Care sunt numerele?"
+  variante: "a) 5 și 5 · b) 6 și 4 · c) 7 și 3"
+  raspuns: |
+    **b) 6 și 4.** 6 + 4 = 10 și 6 − 4 = 2. Ai rezolvat de fapt sistemul x + y = 10, x − y = 2. Acum afli cum rezolvi orice sistem de acest fel.
+toc_extra:
+- [probleme, romania, În România]
+sectiuni:
+- id: ecuatia2
+  titlu: "Ecuația cu două necunoscute"
+  toc: Două necunoscute
+  md: |
+    Un dreptunghi are perimetrul de 16 m. Dacă lungimea e L și lățimea l, atunci 2L + 2l = 16, adică **L + l = 8**. Dacă L și l sunt numere naturale, ai trei variante (7 și 1, 6 și 2, 5 și 3); dacă sunt numere reale, ai o **infinitate** (de exemplu 6,1 și 1,9).
+
+    :::box Ecuația liniară cu două necunoscute
+    O ecuație de forma **ax + by + c = 0**, cu a, b, c numere reale, **a ≠ 0** și **b ≠ 0**, este o **ecuație liniară cu două necunoscute**. O **soluție** este o pereche (x₀, y₀) de numere reale care face egalitatea adevărată. Ea are **o infinitate de soluții**.
+    :::
+
+    De exemplu, pentru x + 2y − 5 = 0, perechea (1, 2) e soluție (1 + 4 − 5 = 0), la fel (3, 1) și (5, 0). Perechea (2, 1) nu e: 2 + 2 − 5 = −1 ≠ 0. Ordinea contează: (x, y) nu e același lucru cu (y, x).
+
+    [[mini]]
+- id: sistem
+  titlu: "Ce este un sistem?"
+  toc: Sistemul
+  md: |
+    Două ecuații liniare cu aceleași necunoscute, scrise împreună, formează un **sistem**:
+
+    **a₁x + b₁y = c₁** și **a₂x + b₂y = c₂**
+
+    O pereche (x₀, y₀) este **soluția sistemului** dacă verifică **ambele** ecuații. Mulțimea soluțiilor sistemului este **intersecția** mulțimilor soluțiilor celor două ecuații.
+
+    Exemplu: pentru 2x + 5y = 19 și 8x − 2y = 10, perechea (2, 3) verifică prima (4 + 15 = 19) și a doua (16 − 6 = 10): este soluție. Perechea (−3, 5) verifică prima (−6 + 25 = 19), dar nu și a doua (−24 − 10 = −34 ≠ 10): **nu** e soluție a sistemului.
+
+    Două sisteme sunt **echivalente** dacă au aceeași mulțime de soluții. Dacă înlocuiești o ecuație cu una echivalentă (o înmulțești cu un număr nenul), obții un sistem echivalent.
+
+    Verifică perechi pe un sistem:
+
+    [[lab verifica]]
+
+    [[mini]]
+- id: substitutie
+  titlu: "Metoda substituției"
+  toc: Substituția
+  md: |
+    **Substituție** înseamnă „înlocuire”. Cum procedezi:
+
+    :::chain
+    - Exprimi o necunoscută din una dintre ecuații (de preferat cea cu coeficientul 1 sau −1);
+    - o înlocuiești în cealaltă ecuație și obții o ecuație cu o singură necunoscută;
+    - rezolvi ecuația și afli prima necunoscută;
+    - înlocuiești valoarea găsită în expresia de la început și afli a doua;
+    - scrii **S = {(x, y)}** și verifici în ambele ecuații.
+    :::
+
+    Urmărește pașii:
+
+    [[lab substitutie]]
+
+    [[mini]]
+- id: reducere
+  titlu: "Metoda reducerii"
+  toc: Reducerea
+  md: |
+    **Reducerea** face ca o necunoscută să dispară prin adunare sau scădere:
+
+    :::chain
+    - Înmulțești una sau ambele ecuații cu numere nenule, ca **coeficienții aceleiași necunoscute să devină opuși** (sau egali);
+    - **aduni** (sau scazi) ecuațiile membru cu membru: obții o ecuație cu o singură necunoscută;
+    - o rezolvi, apoi afli și cealaltă necunoscută dintr-o ecuație a sistemului;
+    - scrii mulțimea soluțiilor și verifici.
+    :::
+
+    Exemplu: 3x + 2y = 14 și 5x − 2y = 18. Coeficienții lui y sunt deja opuși (2 și −2): aduni și obții 8x = 32, deci x = 4. Din 3 · 4 + 2y = 14 ⇒ y = 1. Soluția este **(4, 1)**.
+
+    Urmărește un caz în care trebuie să înmulțești întâi:
+
+    [[lab reducere]]
+
+    Cu orice metodă ajungi la **aceeași soluție**. Alegi substituția când o necunoscută are coeficientul 1 sau −1, reducerea când coeficienții sunt „urâți” (de exemplu iraționali).
+
+    [[mini]]
+- id: cate
+  titlu: "Câte soluții poate avea un sistem?"
+  toc: Câte soluții
+  md: |
+    Un sistem liniar are **o singură soluție**, **nicio soluție** sau **o infinitate de soluții**.
+
+    :::cards
+    **O soluție** x + y = 5 și x − y = 1 ⇒ S = {(3, 2)}.
+    **Nicio soluție** x + y = 3 și 2x + 2y = 8: din prima, 2x + 2y = 6, dar a doua spune 8. Contradicție: **S = ∅**.
+    **Infinitate** 2x + y = 7 și 4x + 2y = 14: a doua e prima înmulțită cu 2. Sistemul se reduce la o ecuație: **S = {(t, 7 − 2t) | t ∈ ℝ}**.
+    :::
+
+    Dacă la substituție obții o egalitate falsă (de exemplu 0 = 5), sistemul nu are soluții; dacă obții una adevărată (0 = 0), are o infinitate.
+
+    :::sortare Câte soluții are sistemul?
+    nota: Încearcă să înmulțești o ecuație cu un număr, ca să compari coeficienții.
+    cutii: o soluție | nicio soluție | infinitate de soluții
+    - x + y = 5 și x − y = 1 | 1 | Adunând: 2x = 6, x = 3, y = 2
+    - 2x + 3y = 12 și 2x − y = 4 | 1 | Scazi: 4y = 8, y = 2, x = 3
+    - 5x − y = 0 și x + y = 6 | 1 | Adunând: 6x = 6, x = 1, y = 5
+    - x + y = 3 și 2x + 2y = 8 | 2 | 2x + 2y = 6, nu 8: contradicție
+    - x + 2y = 4 și 3x + 6y = 15 | 2 | 3x + 6y = 12, nu 15: contradicție
+    - 4x − 2y = 1 și 2x − y = 3 | 2 | 4x − 2y = 6, nu 1: contradicție
+    - 2x + y = 7 și 4x + 2y = 14 | 3 | A doua e prima înmulțită cu 2
+    - x − 2y = 3 și 2x − 4y = 6 | 3 | A doua e prima înmulțită cu 2
+    - 3x + y = 2 și 6x + 2y = 4 | 3 | A doua e prima înmulțită cu 2
+    :::
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: metoda substituției
+    Rezolvă sistemul 3x + y = 14 și x + 2y = 3.
+    - Din prima ecuație (y are coeficientul 1): **y = 14 − 3x**.
+    - Înlocuiești în a doua: x + 2(14 − 3x) = 3 ⇔ x + 28 − 6x = 3 ⇔ −5x = −25.
+    - Rezultă **x = 5**, apoi y = 14 − 3 · 5 = **−1**.
+    - **S = {(5, −1)}**. Verifici: 3 · 5 + (−1) = 14 și 5 + 2 · (−1) = 3.
+    :::
+
+    :::randul Rândul tău: reducerea
+    Rezolvă sistemul x + y = 9 și 2x − y = 6. Cât este y?
+    raspuns: 4
+    indiciu: Aduni cele două ecuații membru cu membru: y dispare.
+    rezolvare: 3x = 15 ⇒ x = 5, apoi 5 + y = 9 ⇒ **y = 4**. Verificare: 10 − 4 = 6.
+    :::
+
+    :::box Exemplu rezolvat: soluție în funcție de t
+    Determină numărul real t pentru care perechea (t, t + 1) este soluție a ecuației 3x − 2y = 4.
+
+    **Rezolvare.** Înlocuiești x = t și y = t + 1: 3t − 2(t + 1) = 4 ⇔ 3t − 2t − 2 = 4 ⇔ t = 6. Perechea este (6, 7); verifici: 18 − 14 = 4.
+    :::
+
+    :::box Sfaturi pentru test
+    - Soluția unui sistem este o **pereche**: scrie amândouă valorile, **S = {(x, y)}**.
+    - Verifică în **ambele** ecuații, nu doar în una.
+    - Dacă x dispare dintr-o ecuație și rămâne o egalitate falsă, **S = ∅**; adevărată, **infinitate**.
+    - Dacă înmulțești o ecuație, înmulțește **toți** termenii, inclusiv cel din dreapta.
+    :::
+
+    :::ro Gazeta Matematică
+    **Gazeta Matematică**, revistă de matematică din România, a apărut în **1895**: primul număr a fost publicat la **15 septembrie 1895**. De peste un secol, elevii rezolvă în ea probleme cu ecuații și sisteme.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Ecuația liniară cu două necunoscute**: ax + by + c = 0, cu **o infinitate** de soluții; o soluție e o **pereche** (x₀, y₀)."
+- "**Soluția unui sistem** verifică **ambele** ecuații; mulțimea soluțiilor e **intersecția** soluțiilor celor două ecuații."
+- "**Substituția**: exprimi o necunoscută din o ecuație și o **înlocuiești** în cealaltă."
+- "**Reducerea**: faci coeficienții unei necunoscute **opuși**, **aduni** ecuațiile membru cu membru."
+- "Un sistem poate avea **o soluție**, **nicio soluție (S = ∅)** sau **o infinitate** de soluții."
+greseli:
+- ["Soluția sistemului e x = 3.", "Soluția e o **pereche**: S = {(3, 2)}."]
+- ["Perechea verifică prima ecuație, deci e soluție.", "Trebuie să verifice **ambele** ecuații."]
+- ["Înmulțesc doar termenii din stânga cu 2.", "Înmulțești **ambii membri**: și termenul din dreapta."]
+- ["(2, 3) și (3, 2) sunt aceeași soluție.", "Perechea e **ordonată**: x primul, y al doilea."]
+glosar:
+- [ecuație liniară cu două necunoscute, "ecuație de forma ax + by + c = 0, cu a și b nenule"]
+- [sistem de ecuații, "două ecuații care trebuie verificate în același timp"]
+- [soluția unui sistem, "pereche (x, y) care verifică ambele ecuații"]
+- [metoda substituției, "înlocuiești o necunoscută cu expresia ei din cealaltă ecuație"]
+- [metoda reducerii, "faci coeficienții unei necunoscute opuși și aduni ecuațiile"]
+- [sisteme echivalente, "sisteme cu aceeași mulțime de soluții"]
+- [pereche ordonată, "două numere scrise într-o ordine dată: (x, y)"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 2, Lecția 3 „Sisteme de două ecuații liniare cu două necunoscute”."
+- "[Gazeta Matematică – istoric](https://mathshistory.st-andrews.ac.uk/Societies/Romanian) (MacTutor, University of St Andrews): apariția revistei în 1895."
+linkuri_subsol:
+- [ecuatii-gradul-1.html, "Lecția anterioară: Ecuații de forma ax + b = 0"]
+- [probleme-ecuatii.html, "Lecția următoare: Probleme cu ecuații și sisteme"]
+intrebari:
+- {id: "m2c-m1", at: ecuatia2, sec: ecuatia2, t: tf, q: "Perechea (1, 2) este soluție a ecuației x + 2y − 5 = 0.", a: true, e: "1 + 2 · 2 − 5 = 0, adevărat."}
+- {id: "m2c-m2", at: ecuatia2, sec: ecuatia2, t: mcq, q: "O ecuație liniară cu două necunoscute are:", o: ["o singură soluție", "două soluții", "o infinitate de soluții", "nicio soluție"], a: 2, e: "Pentru orice x poți găsi un y potrivit."}
+- {id: "m2c-m3", at: sistem, sec: sistem, t: tf, q: "Perechea (2, 3) este soluție a sistemului x + y = 5 și x − y = 1.", a: false, e: "2 + 3 = 5, dar 2 − 3 = −1 ≠ 1: nu verifică a doua ecuație."}
+- {id: "m2c-m4", at: substitutie, sec: substitutie, t: num, q: "Din x + y = 7 afli y = 7 − x. Înlocuind în 2x − y = 5 obții 3x − 7 = 5. Cât este x?", a: 4, e: "3x = 12, deci x = 4."}
+- {id: "m2c-m5", at: reducere, sec: reducere, t: num, q: "Sistemul x + y = 10 și x − y = 4. Adunând ecuațiile obții 2x = 14. Cât este y?", a: 3, e: "x = 7, deci y = 10 − 7 = 3."}
+- {id: "m2c-m6", at: cate, sec: cate, t: mcq, q: "Sistemul x + y = 2 și x + y = 5 are:", o: ["o soluție", "nicio soluție", "o infinitate de soluții", "două soluții"], a: 1, e: "x + y nu poate fi și 2, și 5: S = ∅."}
+- {id: "m2c-m7", at: cate, sec: cate, t: tf, q: "Sistemul x + y = 3 și 2x + 2y = 6 are o infinitate de soluții.", a: true, e: "A doua ecuație este prima înmulțită cu 2: sistemul se reduce la x + y = 3."}
+- {id: "m2c-m8", at: probleme, sec: probleme, t: num, q: "Rezolvă sistemul x + y = 12 și x − y = 2. Cât este x?", a: 7, e: "2x = 14, deci x = 7."}
+- {id: "m2c-1", at: final, sec: sistem, t: mcq, q: "Care pereche este soluția sistemului x + y = 8 și x − y = 2?", o: ["(5, 3)", "(3, 5)", "(4, 4)", "(6, 2)"], a: 0, e: "5 + 3 = 8 și 5 − 3 = 2."}
+- {id: "m2c-2", at: final, sec: sistem, t: tf, q: "Mulțimea soluțiilor unui sistem este reuniunea mulțimilor soluțiilor celor două ecuații.", a: false, e: "Este **intersecția**: soluția trebuie să verifice ambele ecuații."}
+- {id: "m2c-3", at: final, sec: reducere, t: num, q: "Rezolvă sistemul 2x + y = 11 și x − y = 1. Cât este x?", a: 4, e: "Adunând: 3x = 12, deci x = 4 (și y = 3)."}
+- {id: "m2c-4", at: final, sec: substitutie, t: num, q: "Rezolvă sistemul y = 2x și x + y = 12. Cât este y?", a: 8, e: "x + 2x = 12 ⇒ x = 4, deci y = 8."}
+- {id: "m2c-5", at: final, sec: cate, t: mcq, q: "Sistemul x − y = 1 și 2x − 2y = 5 are:", o: ["o soluție", "nicio soluție", "o infinitate de soluții", "exact două soluții"], a: 1, e: "Prima, înmulțită cu 2, dă 2x − 2y = 2, nu 5: contradicție."}
+- {id: "m2c-6", at: final, sec: cate, t: tf, q: "Un sistem de două ecuații liniare cu două necunoscute poate avea exact două soluții.", a: false, e: "Poate avea una, niciuna sau o infinitate."}
+- {id: "m2c-7", at: final, sec: substitutie, t: match, q: "Potrivește metoda cu pasul ei caracteristic.", pairs: [["substituție", "înlocuiești o necunoscută cu o expresie"], ["reducere", "faci coeficienții unei necunoscute opuși"], ["verificare", "înlocuiești soluția în ambele ecuații"]], e: "Cele două metode duc la aceeași soluție; verificarea prinde greșelile."}
+- {id: "m2c-8", at: final, sec: probleme, t: num, q: "Rezolvă sistemul x + 2y = 8 și 3x − y = 3. Cât este x + y?", a: 5, e: "x = 2, y = 3 (din x = 8 − 2y), deci x + y = 5."}

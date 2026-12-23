@@ -1,0 +1,49 @@
+<div class="lab" id="lab-probl-trad">
+<h3>Laborator: din cuvinte în ecuații</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="qg" role="group" aria-label="din cuvinte în ecuații"></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Prima etapă dintr-o problemă este traducerea: aici o exersezi pe propoziții scurte.</p>
+</div>
+<style>
+#lab-probl-trad .qg{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+#lab-probl-trad .qg button{min-height:48px;padding:8px 12px;font-size:1rem;border-radius:12px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;text-align:center}
+#lab-probl-trad .qg button[aria-pressed="true"]{border-color:var(--acc);background:rgba(15,110,120,.14);font-weight:700}
+#lab-probl-trad .qo{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+#lab-probl-trad .qo button{min-height:44px;padding:6px 12px;border-radius:10px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;font-size:1rem}
+#lab-probl-trad .out{margin-top:8px}
+</style>
+<script>
+{
+const lab = document.getElementById('lab-probl-trad'), grid = lab.querySelector('.qg'), out = lab.querySelector('.out');
+const IT = [["Un număr crescut cu 7 este 20", "<b>x + 7 = 20<\/b>, deci x = 13."], ["Dublul unui număr, micșorat cu 3, este 11", "<b>2x − 3 = 11<\/b>, deci x = 7."], ["Un sfert dintr-un număr, plus 2, este 9", "<b>x : 4 + 2 = 9<\/b>, deci x = 28."], ["Suma a două numere este 30, iar diferența lor 6", "Sistemul <b>x + y = 30<\/b>, <b>x − y = 6<\/b>, cu soluția (18, 12)."], ["3 caiete și 2 pixuri costă 19 lei", "<b>3x + 2y = 19<\/b> (x = prețul unui caiet, y = prețul unui pix)."], ["După o scumpire cu 20%, prețul este 60 lei", "<b>x + 20% · x = 60<\/b>, adică 1,2 · x = 60, deci x = 50 lei."], ["Fetele sunt cu 3 mai multe decât băieții, în total 25", "Sistemul <b>f − b = 3<\/b>, <b>f + b = 25<\/b>, cu soluția f = 14, b = 11."]];
+const Q = [["„Un număr mărit cu 9 dă 25.” Ecuația este:", ["x + 9 = 25", "9x = 25", "x − 9 = 25", "x + 25 = 9"], 0, "„Mărit cu” înseamnă adunare: x + 9 = 25, deci x = 16."], ["„Triplul unui număr, scăzut din 50, dă 20.” Ecuația este:", ["3x − 50 = 20", "50 − 3x = 20", "3(50 − x) = 20", "50 − x = 3 · 20"], 1, "Triplul este 3x, scăzut din 50: 50 − 3x = 20, deci x = 10."], ["Suma a două numere este 40, iar unul este de 3 ori mai mare decât celălalt. Sistemul este:", ["x + y = 40 și x = 3y", "x + y = 40 și x + 3 = y", "xy = 40 și x = 3y", "x − y = 40 și x = 3y"], 0, "Soluția: 3y + y = 40, deci y = 10 și x = 30."], ["Un obiect de 80 lei se ieftinește cu 25%. Noul preț (în lei) se află cu:", ["80 − 25", "80 − 25% · 80", "80 : 25%", "80 + 25% · 80"], 1, "25% din 80 este 20, deci noul preț este 60 lei."], ["2 pâini și 3 covrigi costă 11 lei. Ecuația cu x = prețul pâinii, y = prețul covrigului:", ["2x + 3y = 11", "3x + 2y = 11", "5xy = 11", "x + y = 11"], 0, "Fiecare produs: cantitate · preț; apoi aduni."], ["Într-o clasă sunt 26 de elevi; băieții sunt cu 4 mai mulți decât fetele. Dacă f = numărul fetelor, ecuația este:", ["f + f + 4 = 26", "f + 4 = 26", "f − 4 = 26", "4f = 26"], 0, "Băieții sunt f + 4, deci f + (f + 4) = 26, de unde f = 11."]];
+const HINT = "Atinge un element și citește explicația.";
+function esc(s){return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function explora(sel) {
+  grid.innerHTML = IT.map((x, i) => `<button data-i="${i}" aria-pressed="${i === sel}">${esc(x[0])}</button>`).join('');
+  grid.querySelectorAll('[data-i]').forEach(b => b.addEventListener('click', () => { const i = +b.dataset.i; explora(i); out.innerHTML = `<b>${esc(IT[i][0])}</b><br>${IT[i][1]}`; grid.querySelector(`[data-i="${i}"]`).focus(); }));
+  if (sel < 0) out.textContent = HINT;
+}
+let ord = [], k = 0, ok = 0, prima = true;
+function intreaba() {
+  grid.innerHTML = '';
+  if (k >= ord.length) { out.innerHTML = `<b>Gata: ${ok} din ${ord.length} din prima încercare.</b> Apasă din nou „Provocare” pentru altă rundă.`; return; }
+  const q = Q[ord[k]];
+  out.innerHTML = `<b>${k + 1} din ${ord.length}:</b> ${q[0]}<div class="qo">${q[1].map((o, i) => `<button data-a="${i}">${o}</button>`).join('')}</div><div class="fb" style="margin-top:8px"></div>`;
+  out.querySelectorAll('[data-a]').forEach(b => b.addEventListener('click', () => {
+    const fb = out.querySelector('.fb');
+    if (+b.dataset.a === q[2]) {
+      if (prima) ok++; prima = true; out.querySelectorAll('[data-a]').forEach(x => x.disabled = true);
+      fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q[3]} <button class="nxt" style="min-height:44px;margin-left:6px">${k + 1 < ord.length ? 'Următoarea ▸' : 'Vezi scorul ▸'}</button>`;
+      fb.querySelector('.nxt').addEventListener('click', () => { k++; intreaba(); }); fb.querySelector('.nxt').focus();
+    } else { prima = false; b.disabled = true; fb.innerHTML = '<span style="color:var(--bad)">✘ Nu încă.</span> Încearcă altă variantă.'; }
+  }));
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (b.dataset.m === 'joc') { ord = Q.map((x, i) => i).sort(() => Math.random() - .5).slice(0, 6); k = 0; ok = 0; prima = true; intreaba(); } else explora(-1);
+}));
+explora(-1);
+}
+</script>

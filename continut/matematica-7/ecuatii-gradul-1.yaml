@@ -1,0 +1,227 @@
+slug: ecuatii-gradul-1
+titlu: "Ecuații de forma ax + b = 0. Mulțimea soluțiilor. Ecuații echivalente"
+eticheta: "Matematică · Unitatea 2 · Lecția 2 din 4"
+intrebare: "Cum afli un număr necunoscut când știi doar ce se întâmplă cu el?"
+intro: "Gândești un număr, îl dublezi, mai adaugi 5 și obții 17. Care a fost numărul? Cu **ecuația ax + b = 0** găsești orice astfel de număr, în pași mici, și verifici singur dacă ai nimerit. Afli și ce faci când ecuația **nu are soluții** sau le are **pe toate**."
+durata: cam 40 de minute
+descriere: "Ecuația ax + b = 0 în clasa a VII-a: coeficient, termen liber, mulțimea soluțiilor, algoritmul de rezolvare, ecuații echivalente, ecuații reductibile cu paranteze și fracții, cazurile S = ∅ și S = ℝ, estimarea soluției, probleme rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Ecuația 2x + 5 = 17 rezolvată în doi pași, cu soluția x = 6">
+  <rect x="40" y="50" width="320" height="60" rx="14" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="3"/>
+  <rect x="40" y="150" width="320" height="60" rx="14" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="3"/>
+  <rect x="40" y="250" width="320" height="60" rx="14" fill="rgba(255,209,102,.4)" stroke="#fff" stroke-width="3"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="30" text-anchor="middle"><text x="200" y="92">2x + 5 = 17</text><text x="200" y="192">2x = 12</text><text x="200" y="292">x = 6</text></g>
+  <g font-family="Literata,Georgia,serif" fill="#ffd166" font-weight="700" font-size="22" text-anchor="middle"><text x="200" y="136">− 5</text><text x="200" y="236">: 2</text><text x="200" y="365">S = {6}</text></g>
+  </svg>
+desen_note:
+  "2x + 5 = 17": "Ecuația de pornire: dublul unui număr, plus 5, este 17."
+  "2x = 12": "După ce scazi 5 din ambii membri: 17 − 5 = 12."
+  "x = 6": "După ce împarți ambii membri la 2: necunoscuta a rămas singură."
+  "S = {6}": "Mulțimea soluțiilor: ecuația are o singură soluție, numărul 6."
+ghiceste:
+  intrebare: "Câte soluții are ecuația 2(x + 3) = 2x + 6, cu x număr real?"
+  variante: "a) una singură · b) niciuna · c) o infinitate (orice număr real)"
+  raspuns: |
+    **c) o infinitate.** Dacă desfaci paranteza, obții 2x + 6 = 2x + 6, adevărat pentru orice x. Vezi mai jos de ce se întâmplă asta și cum scrii răspunsul.
+toc_extra:
+- [probleme, romania, În România]
+sectiuni:
+- id: ecuatia
+  titlu: "Ce este o ecuație?"
+  toc: Ecuația
+  md: |
+    Un gard înconjoară o curte cu laturile x, x + 11, 2x și 2x + 6 metri. Perimetrul este 6x + 17. Dacă gardul are 83 m, scrii **6x + 17 = 83**: o ecuație în care x e numărul pe care îl cauți.
+
+    :::box Ecuația de gradul I cu o necunoscută
+    O ecuație de forma **ax + b = 0**, cu a, b numere reale și **a ≠ 0**, se numește **ecuație de gradul I cu o necunoscută**.
+    - **x** este **necunoscuta**;
+    - **a** este **coeficientul necunoscutei**;
+    - **b** este **termenul liber**.
+    Se numește „de gradul I” pentru că x apare cu exponentul **1**.
+    :::
+
+    Un număr real este **soluție** a ecuației dacă, înlocuindu-l pe x cu el, obții o afirmație **adevărată**. A **rezolva** ecuația înseamnă a afla **toate** soluțiile: ele formează **mulțimea soluțiilor**, notată **S**.
+
+    De exemplu, −4 este soluție pentru 3x + 12 = 0, pentru că 3 · (−4) + 12 = −12 + 12 = 0, adevărat. Pentru −x + 4 = 0 nu e soluție: −(−4) + 4 = 8 ≠ 0.
+
+    Dacă după ecuație scrie **x ∈ M** (de exemplu x ∈ ℤ), ecuația se rezolvă **în mulțimea M**; fără precizare, M = ℝ. De aceea 2x − 1 = 0 are soluția 1/2 în ℚ, dar **nu are soluții în ℤ**.
+
+    [[mini]]
+- id: algoritm
+  titlu: "Cum rezolvi ax + b = 0"
+  toc: Algoritm
+  md: |
+    :::chain
+    - **Pasul 1.** Scazi b din ambii membri: **ax = −b** (termenul liber trece în dreapta cu semn schimbat);
+    - **Pasul 2.** Împarți ambii membri la a (a ≠ 0): **x = −b : a**;
+    - **Pasul 3.** Scrii mulțimea soluțiilor: **S = {−b/a}**.
+    :::
+
+    Exemplu: 2x + 6 = 0 ⇔ 2x = −6 ⇔ x = −3, deci **S = {−3}**. Verificare: 2 · (−3) + 6 = 0.
+
+    La final **verifici** soluția în ecuația inițială: te scapă de greșeli de calcul.
+
+    [[mini]]
+- id: echivalente
+  titlu: "Ecuații echivalente"
+  toc: Echivalente
+  md: |
+    Două ecuații definite pe **aceeași mulțime** sunt **echivalente** dacă au **aceleași soluții**. Obții o ecuație echivalentă dacă:
+    - treci un termen dintr-un membru în celălalt, cu **semn schimbat**;
+    - aduni sau scazi același număr în ambii membri;
+    - înmulțești sau împarți ambii membri cu același număr **nenul**.
+
+    Exemplu: 2x − 4 = 0 și 3x − 6 = 0 (x ∈ ℝ) au amândouă S = {2}, deci sunt echivalente. În schimb 2x − 6 = 0 (S = {3}) și 3x + 9 = 0 (S = {−3}) **nu** sunt echivalente.
+
+    [[mini]]
+- id: reductibile
+  titlu: "Ecuații reductibile la ax + b = 0"
+  toc: Reductibile
+  md: |
+    Multe ecuații nu arată ca ax + b = 0, dar se reduc la ea. Pașii:
+
+    :::chain
+    - **Simplifici**: desfaci parantezele, aduci la același numitor, elimini numitorii, reduci termenii asemenea;
+    - **Separi**: termenii cu x în stânga, numerele în dreapta, ajungi la **ax = b**;
+    - **Rezolvi** și scrii S, ținând cont de mulțimea în care se rezolvă;
+    - **Verifici** în ecuația de la început.
+    :::
+
+    Să vezi cum merge:
+
+    [[lab pasi]]
+
+    Cu **fracții**: x/4 + (x − 3)/2 = 3. Înmulțești cu 4 (cel mai mic numitor comun): x + 2(x − 3) = 12 ⇔ x + 2x − 6 = 12 ⇔ 3x = 18 ⇔ **x = 6**. Verificare: 6/4 + 3/2 = 1,5 + 1,5 = 3.
+
+    Cu **x la numitor**: 3/x = 2/(x + 1). Trebuie x ≠ 0 și x + 1 ≠ 0, deci x ∈ ℝ \ {0, −1}. Înmulțești „în cruce”: 3(x + 1) = 2x ⇔ 3x + 3 = 2x ⇔ x = −3. Cum −3 respectă condițiile, **S = {−3}**.
+
+    Cu **produs egal cu zero**: (x − 2)(2x + 6)(x − 5) = 0 ⇔ x − 2 = 0 sau 2x + 6 = 0 sau x − 5 = 0, deci x = 2, x = −3 sau x = 5. În ℕ: S = {2, 5}; în ℤ și în ℝ: S = {−3, 2, 5}.
+
+    Cu **modul**: |x − 3| = 4 ⇔ x − 3 = 4 sau x − 3 = −4 ⇔ x = 7 sau x = −1, deci **S = {−1, 7}**.
+
+    [[mini]]
+- id: cazuri
+  titlu: "Când a = 0: nicio soluție sau toate"
+  toc: Cazuri
+  md: |
+    Uneori ajungi la **ax + b = 0** fără să știi dacă a ≠ 0. Atunci:
+
+    :::cards
+    **a ≠ 0** O singură soluție: x = −b/a, deci S = {−b/a}.
+    **a = 0 și b = 0** 0 · x = 0 e adevărat pentru orice x: **S = ℝ**.
+    **a = 0 și b ≠ 0** 0 · x = −b e fals pentru orice x: **S = ∅**.
+    :::
+
+    Joacă-te cu cursoarele ca să vezi cele trei situații:
+
+    [[lab cursoare]]
+
+    Exemple: 2(x − 9) = 2x − 6 ⇔ 2x − 18 = 2x − 6 ⇔ 0 · x = 12, fals pentru orice x, deci **S = ∅**. În schimb 2(x − 3) = 2x − 6 se reduce la 0 · x = 0, deci **S = ℝ**.
+
+    :::sortare Câte soluții are ecuația?
+    nota: Desfă parantezele și vezi dacă x dispare. Dacă dispare, rămâne o afirmație adevărată (S = ℝ) sau falsă (S = ∅).
+    cutii: o singură soluție | nicio soluție (S = ∅) | orice număr real (S = ℝ)
+    - 2x + 6 = 0 | 1 | x = −3
+    - 4x − 8 = 2x | 1 | 2x = 8, deci x = 4
+    - 3x − 1 = x + 7 | 1 | 2x = 8, deci x = 4
+    - 3x = 3x + 1 | 2 | 0 · x = 1, fals
+    - 2(x − 3) = 2x − 5 | 2 | 2x − 6 = 2x − 5 ⇒ −6 = −5, fals
+    - 7x + 2 = 7x − 2 | 2 | 2 = −2, fals
+    - 5(x + 1) = 5x + 5 | 3 | 5x + 5 = 5x + 5, adevărat pentru orice x
+    - x + x = 2x | 3 | adevărat pentru orice x
+    - 6x + 3 = 3(2x + 1) | 3 | 6x + 3 = 6x + 3, adevărat pentru orice x
+    :::
+
+    [[mini]]
+- id: estimare
+  titlu: "Estimarea soluției"
+  toc: Estimarea
+  md: |
+    Uneori nu ai nevoie de valoarea exactă, ci de un **ordin de mărime**. Ecuația 5x − 49 = 0 dă x = 49/5. Cum 49 ≈ 50, estimezi **x ≈ 50 : 5 = 10**; valoarea exactă este 9,8, destul de aproape.
+
+    La fel, ecuația 2 997x = 60 010: numerele 2 997 ≈ 3 000 și 60 010 ≈ 60 000, deci **x ≈ 60 000 : 3 000 = 20**. Exact: 60 010 : 2 997 = 20,02…
+
+    Estimarea îți arată imediat dacă ai greșit mult un calcul.
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: ecuație cu paranteze
+    Rezolvă în ℝ ecuația 3(x − 2) + 5 = x + 9.
+    - Desfaci paranteza: 3x − 6 + 5 = x + 9, adică 3x − 1 = x + 9.
+    - Treci termenii cu x în stânga și numerele în dreapta: 3x − x = 9 + 1, deci 2x = 10.
+    - Împarți la 2: x = 5, deci **S = {5}**.
+    - Verifici: 3 · (5 − 2) + 5 = 14 și 5 + 9 = 14.
+    :::
+
+    :::randul Rândul tău: rezolvă ecuația
+    Rezolvă în ℝ ecuația 5(x − 1) + 3 = 2x + 10. Care este soluția?
+    raspuns: 4
+    indiciu: Desfă paranteza: 5x − 5 + 3 = 2x + 10, apoi separă termenii.
+    rezolvare: 5x − 2 = 2x + 10 ⇒ 3x = 12 ⇒ **x = 4**. Verificare: 5 · 3 + 3 = 18 = 2 · 4 + 10.
+    :::
+
+    :::box Exemplu rezolvat: în mulțimea numerelor întregi
+    Rezolvă în ℤ ecuația 2x − 7 = 0.
+
+    **Rezolvare.** 2x = 7 ⇒ x = 7/2 = 3,5. Dar 3,5 ∉ ℤ, deci **S = ∅** în ℤ (în ℚ sau ℝ soluția ar fi 7/2).
+    :::
+
+    :::box Sfaturi pentru test
+    - Verifică **întotdeauna** soluția în ecuația de la început.
+    - Respectă mulțimea cerută: soluția trebuie să facă parte din ea.
+    - Când x dispare, nu te panica: citește rezultatul. Adevărat (0 = 0) ⇒ S = ℝ; fals (0 = 3) ⇒ S = ∅.
+    - Cu fracții, înmulțește ambii membri cu cel mai mic numitor comun, **toți** termenii.
+    :::
+
+    :::ro Un leu nou, 10 000 de lei vechi
+    La **1 iulie 2005**, România a făcut **denominarea**: **10 000 de lei vechi** au devenit **1 leu nou**. Un obiect care costa 25 000 de lei vechi a ajuns să coste 2,5 lei. Ca ecuație: 10 000 · x = 25 000 ⇔ x = 2,5.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Ecuația de gradul I**: ax + b = 0, a ≠ 0; **a** = coeficientul necunoscutei, **b** = termenul liber."
+- "**Soluția** face ecuația adevărată; mulțimea soluțiilor se notează **S**; **x = −b/a**."
+- "**Ecuații echivalente**: aceeași mulțime de definiție și **aceleași soluții**."
+- "Pentru a = 0: dacă b = 0, **S = ℝ**; dacă b ≠ 0, **S = ∅**."
+- "Ecuațiile cu paranteze sau fracții se **reduc** la ax = b; verifici **soluția** în ecuația inițială."
+greseli:
+- ["2x + 6 = 0 ⇒ x = 3.", "Termenul liber trece cu semn schimbat: 2x = **−6**, deci x = −3."]
+- ["Dacă ecuația nu are soluții, S = {0}.", "Fără soluții: **S = ∅** (mulțimea vidă). {0} înseamnă că 0 este soluție."]
+- ["Ecuația 2x − 7 = 0 are soluția 3,5 și în ℤ.", "În ℤ soluția trebuie să fie întreagă: 3,5 ∉ ℤ, deci S = ∅."]
+- ["La fracții, înmulțesc cu numitorul doar un termen.", "Înmulțești **toți** termenii din ambii membri."]
+glosar:
+- [ecuație, "egalitate cu o necunoscută, adevărată doar pentru anumite valori"]
+- [necunoscută, "litera (de exemplu x) a cărei valoare o cauți"]
+- [coeficientul necunoscutei, "numărul cu care e înmulțită necunoscuta în ecuația ax + b = 0"]
+- [termen liber, "numărul din ecuație care nu conține necunoscuta"]
+- [soluție, "număr care, înlocuit în ecuație, dă o egalitate adevărată"]
+- [mulțimea soluțiilor, "mulțimea S a tuturor soluțiilor unei ecuații"]
+- [ecuații echivalente, "ecuații definite pe aceeași mulțime, cu aceleași soluții"]
+- [mulțime vidă, "mulțimea fără niciun element, ∅"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 2, Lecția 2 „Ecuații de forma ax + b = 0, unde a, b ∈ ℝ. Mulțimea soluțiilor unei ecuații. Ecuații echivalente”."
+- "[Romanian leu](https://en.wikipedia.org/wiki/Romanian_leu) (Wikipedia): redenominarea din 1 iulie 2005, 10 000 de lei vechi (ROL) = 1 leu nou (RON)."
+linkuri_subsol:
+- [egalitati.html, "Lecția anterioară: Egalități echivalente. Identități"]
+- [sisteme-ecuatii.html, "Lecția următoare: Sisteme de două ecuații liniare"]
+intrebari:
+- {id: "m2b-m1", at: ecuatia, sec: ecuatia, t: mcq, q: "În ecuația 5x − 3 = 0, termenul liber este:", o: ["5", "−3", "3", "x"], a: 1, e: "Ecuația ax + b = 0 are b = −3: acesta e termenul liber. Coeficientul lui x este 5."}
+- {id: "m2b-m2", at: ecuatia, sec: ecuatia, t: tf, q: "Numărul 2 este soluție a ecuației 3x − 6 = 0.", a: true, e: "3 · 2 − 6 = 0, adevărat."}
+- {id: "m2b-m3", at: algoritm, sec: algoritm, t: num, q: "Care este soluția ecuației 4x − 20 = 0?", a: 5, e: "4x = 20, deci x = 5."}
+- {id: "m2b-m4", at: echivalente, sec: echivalente, t: tf, q: "Ecuațiile 2x = 6 și 5x = 10 (x ∈ ℝ) sunt echivalente.", a: false, e: "Prima are S = {3}, a doua S = {2}: soluțiile diferă."}
+- {id: "m2b-m5", at: reductibile, sec: reductibile, t: num, q: "Care este soluția ecuației 2(x + 4) = 14?", a: 3, e: "2x + 8 = 14 ⇒ 2x = 6 ⇒ x = 3."}
+- {id: "m2b-m6", at: cazuri, sec: cazuri, t: mcq, q: "Ecuația 4x + 1 = 4x + 5 are mulțimea soluțiilor:", o: ["S = {1}", "S = ℝ", "S = ∅", "S = {4}"], a: 2, e: "Se reduce la 1 = 5, fals: nu are soluții."}
+- {id: "m2b-m7", at: cazuri, sec: cazuri, t: mcq, q: "Ecuația 3(x + 1) = 3x + 3 are mulțimea soluțiilor:", o: ["S = ∅", "S = {0}", "S = {1}", "S = ℝ"], a: 3, e: "Se reduce la 3x + 3 = 3x + 3, adevărat pentru orice x."}
+- {id: "m2b-m8", at: estimare, sec: estimare, t: mcq, q: "Soluția ecuației 3x = 89 este aproximativ:", o: ["3", "30", "300", "9"], a: 1, e: "89 ≈ 90, iar 90 : 3 = 30."}
+- {id: "m2b-m9", at: probleme, sec: probleme, t: num, q: "Care este soluția ecuației 3x + 4 = x + 10?", a: 3, e: "2x = 6, deci x = 3."}
+- {id: "m2b-1", at: final, sec: algoritm, t: num, q: "Care este soluția ecuației 7x + 21 = 0?", a: -3, e: "7x = −21, deci x = −3."}
+- {id: "m2b-2", at: final, sec: ecuatia, t: tf, q: "Ecuația 2x − 1 = 0 are soluție în mulțimea ℤ.", a: false, e: "Soluția este 1/2, care nu este număr întreg: în ℤ, S = ∅."}
+- {id: "m2b-3", at: final, sec: ecuatia, t: mcq, q: "Care dintre numerele {−2, −1, 0, 1} este soluție a ecuației 3x + 3 = 0?", o: ["−2", "−1", "0", "1"], a: 1, e: "3 · (−1) + 3 = 0."}
+- {id: "m2b-4", at: final, sec: reductibile, t: num, q: "Rezolvă ecuația 2(x − 3) = 10. Care este x?", a: 8, e: "2x − 6 = 10 ⇒ 2x = 16 ⇒ x = 8."}
+- {id: "m2b-5", at: final, sec: reductibile, t: num, q: "Care este soluția ecuației x/2 + x/3 = 5?", a: 6, e: "Înmulțești cu 6: 3x + 2x = 30 ⇒ 5x = 30 ⇒ x = 6."}
+- {id: "m2b-6", at: final, sec: cazuri, t: tf, q: "Ecuația 2x + 3 = 2x + 3 are mulțimea soluțiilor S = ℝ.", a: true, e: "Cei doi membri sunt identici: egalitatea e adevărată pentru orice x."}
+- {id: "m2b-7", at: final, sec: reductibile, t: mcq, q: "Mulțimea soluțiilor ecuației (x − 1)(x + 2) = 0, cu x ∈ ℝ, este:", o: ["{1}", "{−2}", "{−2, 1}", "{2, −1}"], a: 2, e: "Produsul e 0 când x − 1 = 0 sau x + 2 = 0, adică x = 1 sau x = −2."}
+- {id: "m2b-8", at: final, sec: echivalente, t: match, q: "Potrivește ecuația cu soluția ei (x ∈ ℝ).", pairs: [["x + 5 = 8", "3"], ["2x = 10", "5"], ["x − 4 = 0", "4"], ["3x + 6 = 0", "−2"]], e: "x = 3; x = 5; x = 4; 3x = −6 ⇒ x = −2."}

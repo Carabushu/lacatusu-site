@@ -1,0 +1,18 @@
+<div class="lab pasi" id="anim-egalit-bala">
+<h3>Animație: balanța care rămâne în echilibru</h3>
+<svg viewBox="0 0 400 286" role="img" aria-label="Egalitatea a = b, pe care se aplică aceeași operație în ambii membri" font-family="Georgia,serif">
+<text data-p="l0" x="200" y="44" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">a = b</text>
+<text data-p="l1" x="200" y="90" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">a + 5 = b + 5</text>
+<text data-p="l2" x="200" y="136" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">a + 5 − 3 = b + 5 − 3</text>
+<text data-p="l3" x="200" y="182" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">3 · (a + 2) = 3 · (b + 2)</text>
+<text data-p="l4" x="200" y="228" text-anchor="middle" font-size="21" font-weight="700" fill="var(--acc)">Aceeași operație în ambii membri</text>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+Pasi.porneste(document.getElementById('anim-egalit-bala'), {
+  start: {"l0": {"o": 0}, "l1": {"o": 0}, "l2": {"o": 0}, "l3": {"o": 0}, "l4": {"o": 0}},
+  pasi: [{"titlu": "Un început: a = b", "text": "Ai o egalitate adevărată: membrul stâng este egal cu membrul drept, ca două talere de balanță în echilibru.", "fa": {"l0": {"o": 1}}}, {"titlu": "Adaugi același număr", "text": "Adaugi <b>5<\/b> în <b>ambii<\/b> membri: obții <b>a + 5 = b + 5<\/b>, tot o egalitate adevărată și <b>echivalentă<\/b> cu prima.", "fa": {"l1": {"o": 1}}}, {"titlu": "Scazi același număr", "text": "Scazi <b>3<\/b> din ambii membri: <b>a + 5 − 3 = b + 5 − 3<\/b>. Balanța rămâne în echilibru.", "fa": {"l2": {"o": 1}}}, {"titlu": "Înmulțești cu un număr nenul", "text": "Înmulțești ambii membri ai egalității a + 2 = b + 2 cu <b>3<\/b> (un număr diferit de 0): egalitatea se păstrează. La împărțire, numărul trebuie să fie și el nenul.", "fa": {"l3": {"o": 1}}}, {"titlu": "Regula", "text": "Orice operație (adunare, scădere, înmulțire cu un număr nenul, împărțire la un număr nenul) făcută <b>în ambii membri<\/b> dă o egalitate echivalentă.", "fa": {"l4": {"o": 1}}}]
+});
+</script>
