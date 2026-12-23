@@ -50425,6 +50425,193 @@ window.BANK = {
   ],
   "unit": "franceza-7-u6"
  },
+ "evaluation-delf-a2": {
+  "title": "Évaluation 3 : entraînement au DELF A2",
+  "subject": "Limba franceză",
+  "url": "franceza-7/evaluation-delf-a2.html",
+  "q": [
+   {
+    "id": "f6x-m1",
+    "at": "format",
+    "sec": "format",
+    "t": "mcq",
+    "q": "Câte puncte are proba „production écrite” în manual?",
+    "o": [
+     "25",
+     "10",
+     "50",
+     "5"
+    ],
+    "a": 0,
+    "e": "25."
+   },
+   {
+    "id": "f6x-m2",
+    "at": "oral",
+    "sec": "oral",
+    "t": "mcq",
+    "q": "Ce faci primul la ascultare?",
+    "o": [
+     "citești întrebările",
+     "închizi ochii",
+     "scrii eseul",
+     "pleci"
+    ],
+    "a": 0,
+    "e": "Întâi întrebările."
+   },
+   {
+    "id": "f6x-m3",
+    "at": "orale",
+    "sec": "orale",
+    "t": "mcq",
+    "q": "„Observer les animaux” înseamnă:",
+    "o": [
+     "a observa animalele",
+     "a hrăni animalele",
+     "a desena animalele",
+     "a cumpăra animale"
+    ],
+    "a": 0,
+    "e": "Observer."
+   },
+   {
+    "id": "f6x-m4",
+    "at": "ecrits",
+    "sec": "ecrits",
+    "t": "mcq",
+    "q": "Unde găsești răspunsul la proba de citit?",
+    "o": [
+     "în text",
+     "pe Internet",
+     "în dicționar",
+     "în manual de istorie"
+    ],
+    "a": 0,
+    "e": "În text."
+   },
+   {
+    "id": "f6x-1",
+    "at": "final",
+    "sec": "format",
+    "t": "mcq",
+    "q": "Câte probe are evaluarea?",
+    "o": [
+     "4",
+     "2",
+     "6",
+     "10"
+    ],
+    "a": 0,
+    "e": "Patru."
+   },
+   {
+    "id": "f6x-2",
+    "at": "final",
+    "sec": "format",
+    "t": "match",
+    "q": "Asociază proba cu ce faci.",
+    "pairs": [
+     [
+      "compréhension de l'oral",
+      "asculți și bifezi"
+     ],
+     [
+      "production orale",
+      "vorbești"
+     ],
+     [
+      "compréhension des écrits",
+      "citești și răspunzi"
+     ],
+     [
+      "production écrite",
+      "scrii un e-mail"
+     ]
+    ],
+    "e": "Cele 4 probe."
+   },
+   {
+    "id": "f6x-3",
+    "at": "final",
+    "sec": "oral",
+    "t": "mcq",
+    "q": "„Deux heures et quart” este:",
+    "o": [
+     "14:15",
+     "14:45",
+     "14:30",
+     "2:15 dimineața"
+    ],
+    "a": 0,
+    "e": "Et quart = +15 min."
+   },
+   {
+    "id": "f6x-4",
+    "at": "final",
+    "sec": "oral",
+    "t": "tf",
+    "q": "La ascultare notezi numerele, zilele și locurile.",
+    "a": true,
+    "e": "Indicii importante."
+   },
+   {
+    "id": "f6x-5",
+    "at": "final",
+    "sec": "orale",
+    "t": "mcq",
+    "q": "Pentru vorbit, ce faci întâi?",
+    "o": [
+     "îți faci un plan",
+     "taci",
+     "cânți",
+     "citești tot manualul"
+    ],
+    "a": 0,
+    "e": "Plan."
+   },
+   {
+    "id": "f6x-6",
+    "at": "final",
+    "sec": "ecrits",
+    "t": "mcq",
+    "q": "Cum găsești răspunsul?",
+    "o": [
+     "subliniezi cuvintele din întrebare",
+     "ghicești",
+     "iei prima variantă",
+     "nu răspunzi"
+    ],
+    "a": 0,
+    "e": "Cuvinte din întrebare."
+   },
+   {
+    "id": "f6x-7",
+    "at": "final",
+    "sec": "ecrite",
+    "t": "tf",
+    "q": "Un e-mail DELF A2 are 80–90 de cuvinte.",
+    "a": true,
+    "e": "Cerința din manual."
+   },
+   {
+    "id": "f6x-8",
+    "at": "final",
+    "sec": "ecrite",
+    "t": "mcq",
+    "q": "Cu ce formulă se încheie un e-mail către un prieten?",
+    "o": [
+     "À bientôt !",
+     "Cordialement, Monsieur",
+     "Au revoir, madame",
+     "Bonsoir le monde"
+    ],
+    "a": 0,
+    "e": "À bientôt !"
+   }
+  ],
+  "unit": "franceza-7-u6"
+ },
  "experiences-en-cours": {
   "title": "Demander et donner des informations sur une expérience en cours",
   "subject": "Limba franceză",
