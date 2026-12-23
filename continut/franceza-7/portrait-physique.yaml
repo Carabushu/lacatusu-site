@@ -1,0 +1,91 @@
+slug: portrait-physique
+titlu: "Je révise : le portrait physique"
+eticheta: "Limba franceză · Mise en route · Lecția 4 din 11"
+intrebare: "Cum descrii cum arată cineva: păr, ochi, înălțime?"
+intro: "*Je révise le vocabulaire*, prima parte: **portretul fizic**: culoarea părului și a ochilor, înălțimea, și cum pui întrebări despre ele."
+durata: cam 20 de minute
+descriere: "Portretul fizic în franceză, clasa a VII-a, recapitulare: les cheveux, les yeux, brun, blond, roux, grand, petit, de taille moyenne, întrebări și răspunsuri."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🧑</text><text x="290" y="150" font-size="90" text-anchor="middle">👀</text><text x="110" y="300" font-size="90" text-anchor="middle">💇</text><text x="290" y="300" font-size="90" text-anchor="middle">📏</text></svg>
+ghiceste:
+  intrebare: "Cum spui „Are părul blond”?"
+  variante: "a) Elle a les cheveux blonds. · b) Elle est les cheveux blonds. · c) Elle a des cheveux de blond."
+  raspuns: |
+    **a) Elle a les cheveux blonds.** Părul și ochii se descriu cu *avoir*.
+sectiuni:
+- id: cheveux
+  titlu: "Les cheveux et les yeux"
+  toc: Păr și ochi
+  md: |
+    | | |
+    |---|---|
+    | **les cheveux** | noirs, bruns, blonds, roux; lisses (drepți), bouclés (creți), longs, courts |
+    | **les yeux** | noirs, bleus, verts, marron (invariabil) |
+    | **la taille** | grand(e), petit(e), de taille moyenne |
+
+    *Elle est brune. Il est roux. Elle est blonde.* Dar: *Elle a les cheveux blonds. Il a les yeux verts.*
+
+    [[lab portrait]]
+
+    [[mini]]
+- id: questions
+  titlu: "Poser des questions"
+  toc: Întrebări și răspunsuri
+  md: |
+    | Întrebare | Răspuns |
+    |---|---|
+    | *Ta sœur est brune ?* | *Non, elle est blonde.* |
+    | *Comment sont tes cheveux ?* | *Ils sont noirs et lisses.* |
+    | *Elle est petite ?* | *Non, elle est de taille moyenne.* |
+    | *Tu as les yeux marron ?* | *Non, j'ai les yeux verts.* |
+
+    :::rezolvat Exemplu rezolvat: acord
+    *Elle a les cheveux ___.* (noir)
+    - *Cheveux* e plural masculin.
+    - Adjectivul se acordă: *noirs*.
+    - Răspuns: *Elle a les cheveux **noirs**.*
+    :::
+
+    :::randul Rândul tău: acord
+    Completează: *Il a les yeux ___.* (vert, la plural)
+    raspuns: verts
+    indiciu: *Yeux* e plural.
+    rezolvare: *Il a les yeux **verts**.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Păr: **noirs, bruns, blonds, roux; lisses, bouclés**."
+- "Ochi: **bleus, verts, marron**."
+- "Înălțime: **grand(e), petit(e), de taille moyenne**."
+- "Cu **avoir**: **Elle a les cheveux blonds**."
+- "Cu **être**: **Elle est blonde**."
+greseli:
+- ["Elle est les yeux bleus", "*Elle **a** les yeux bleus*"]
+- ["les yeux marrons", "*les yeux marron* (invariabil)"]
+- ["les cheveux noir", "*les cheveux **noirs***"]
+glosar:
+- ["les cheveux", "părul"]
+- ["les yeux", "ochii"]
+- ["lisse", "drept"]
+- ["bouclé", "creț"]
+- ["roux", "roșcat"]
+- ["de taille moyenne", "de înălțime medie"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, „Mise en route”, Je révise le vocabulaire : Le portrait physique. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["decrire-maison.html", "Lecția anterioară: Décrire sa maison et sa chambre"]
+- ["corps-sante.html", "Lecția următoare: Je révise : le corps humain et la santé"]
+intrebari:
+- {"id": "f0d-m1", "at": "cheveux", "sec": "cheveux", "t": "mcq", "q": "„Roux” înseamnă:", "o": ["roșcat", "blond", "brun", "alb"], "a": 0, "e": "Roux."}
+- {"id": "f0d-m2", "at": "cheveux", "sec": "cheveux", "t": "mcq", "q": "„Les yeux verts” înseamnă:", "o": ["ochii verzi", "părul verde", "pielea verde", "hainele verzi"], "a": 0, "e": "Yeux verts."}
+- {"id": "f0d-m3", "at": "questions", "sec": "questions", "t": "mcq", "q": "„De taille moyenne” înseamnă:", "o": ["de înălțime medie", "foarte înalt", "foarte mic", "slab"], "a": 0, "e": "Taille moyenne."}
+- {"id": "f0d-m4", "at": "questions", "sec": "questions", "t": "tf", "q": "„Marron” rămâne neschimbat la plural.", "a": true, "e": "Invariabil."}
+- {"id": "f0d-1", "at": "final", "sec": "cheveux", "t": "mcq", "q": "„Lisse” înseamnă:", "o": ["drept (despre păr)", "creț", "lung", "scurt"], "a": 0, "e": "Lisse."}
+- {"id": "f0d-2", "at": "final", "sec": "cheveux", "t": "mcq", "q": "„Bouclé” înseamnă:", "o": ["creț", "drept", "scurt", "roșcat"], "a": 0, "e": "Bouclé."}
+- {"id": "f0d-3", "at": "final", "sec": "cheveux", "t": "match", "q": "Asociază.", "pairs": [["blond", "blond"], ["brun", "brun"], ["roux", "roșcat"], ["noir", "negru"]], "e": "Culori."}
+- {"id": "f0d-4", "at": "final", "sec": "cheveux", "t": "tf", "q": "„Elle est les yeux bleus” e corect.", "a": false, "e": "A les yeux."}
+- {"id": "f0d-5", "at": "final", "sec": "questions", "t": "mcq", "q": "„Comment sont tes cheveux ?” cere:", "o": ["descrierea părului", "prețul", "vârsta", "numele"], "a": 0, "e": "Cheveux."}
+- {"id": "f0d-6", "at": "final", "sec": "questions", "t": "mcq", "q": "„Elle est petite ?” — „Non, elle est…”", "o": ["de taille moyenne", "petit", "rousse blonde", "verte"], "a": 0, "e": "Taille."}
+- {"id": "f0d-7", "at": "final", "sec": "questions", "t": "mcq", "q": "Cum spui „ochi albaștri”?", "o": ["des yeux bleus", "des yeux bleue", "des yeux de bleu", "des œils bleus"], "a": 0, "e": "Yeux bleus."}
+- {"id": "f0d-8", "at": "final", "sec": "questions", "t": "tf", "q": "„Grand” are femininul „grande”.", "a": true, "e": "Grande."}
