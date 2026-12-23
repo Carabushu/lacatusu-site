@@ -1,0 +1,148 @@
+slug: marimi-vectoriale
+titlu: "Mărimi fizice vectoriale"
+eticheta: "Fizică · Unitatea 1 · Lecția 5 din 5"
+intrebare: "De ce „trage cu 20 N” nu-ți ajunge ca să știi ce se întâmplă?"
+intro: "Viteza, accelerația și forța nu pot fi descrise doar printr-un număr: contează și **încotro** acționează. Se numesc **mărimi vectoriale** și se desenează cu **săgeți**. Înveți cele **patru caracteristici** ale unui vector și când doi vectori sunt egali sau opuși."
+durata: cam 25 de minute
+descriere: "Mărimi fizice vectoriale pentru clasa a VII-a: punct de aplicație, direcție, sens, mărime (modul), reprezentarea prin săgeată la scară, vectori egali și vectori opuși, viteza, accelerația, forța."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O săgeată care reprezintă o forță F de 20 N, cu punctul de aplicație A">
+  <rect x="50" y="140" width="130" height="120" rx="10" fill="none" stroke="#fff" stroke-width="6"/>
+  <path d="M180 200 H330" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M360 200 l-34 -22 v44z" fill="#fff"/>
+  <circle cx="180" cy="200" r="11" fill="#fff"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-size="30" font-weight="700" text-anchor="middle"><text x="180" y="240">A</text><text x="270" y="170">F = 20 N</text></g>
+  </svg>
+desen_note:
+  "A": "Punctul de aplicație: locul din corp în care acționează forța."
+  "F = 20 N": "Mărimea (modulul) forței: 20 N. La scara de 5 N pentru 1 cm, săgeata are 4 cm."
+ghiceste:
+  intrebare: "Un coleg îți spune: „Împinge ușa cu 30 N”. Ce informație importantă îți mai lipsește ca să știi ce va face ușa?"
+  variante: "a) Nimic, valoarea de 30 N ajunge · b) Direcția și sensul în care împingi, și locul unde împingi · c) Culoarea ușii"
+  raspuns: |
+    **b)** Forța este o **mărime vectorială**: contează **unde** o aplici (punctul de aplicație), **pe ce dreaptă** (direcția) și **încotro** (sensul), nu doar **cât** (mărimea). O împingere de 30 N spre perete nu mișcă ușa ca una spre tine.
+sectiuni:
+- id: vectori
+  titlu: "Cele patru caracteristici ale unei mărimi vectoriale"
+  toc: Vectori
+  md: |
+    Viteza unui mobil poate avea direcții și sensuri diferite pe aceeași șosea (spre nord sau spre sud). Greutatea unui corp are direcția verticală (a firului cu plumb) și sensul spre centrul Pământului. Mărimi ca **viteza, accelerația și forța** nu sunt complet descrise de un număr: mai trebuie să știi **încotro**.
+
+    :::cards
+    **Punctul de aplicație** locul din corp în care acționează forța (A, B sau C produc efecte diferite).
+    **Direcția** dreapta pe care acționează (verticală, orizontală, oblică).
+    **Sensul** o direcție are două sensuri (în sus sau în jos pe verticală).
+    **Mărimea (modulul)** cât de mare e forța: 20 N, 6 N, 2 N.
+    :::
+
+    :::box Definiție
+    Mărimile fizice caracterizate prin **punct de aplicație, direcție, sens și mărime (modul)** se numesc **mărimi fizice vectoriale** (vectori). Un **vector** se reprezintă printr-un **segment de dreaptă orientat** (o săgeată).
+    :::
+
+    Urmărește cum se construiește un vector, pas cu pas:
+
+    [[lab vector]]
+
+    [[mini]]
+- id: reprezentare
+  titlu: "Cum desenezi un vector"
+  toc: Desen
+  md: |
+    Ca să afli mărimea unei forțe din desen, stabilești o **scară**: de exemplu **5 N pentru 1 cm**. O forță de 20 N se desenează atunci cu o săgeată de 4 cm, iar una de 6 N cu o săgeată de 1,2 cm.
+
+    :::box Reține
+    - Notația cu **săgeată deasupra** (F⃗) se atașează întotdeauna segmentului orientat și presupune că știi **toate** caracteristicile vectorului (punct de aplicație, direcție, sens, mărime).
+    - Notația **F** (fără săgeată), de exemplu F = 20 N, se folosește **doar pentru mărimea** forței.
+    :::
+
+    :::rezolvat Exemplu rezolvat: lungimea săgeții
+    Vrei să desenezi o forță de **35 N** la scara **5 N pentru 1 cm**. Cât de lungă trebuie să fie săgeata?
+    - Fiecare centimetru reprezintă 5 N.
+    - Numărul de centimetri = 35 N / 5 N pe cm = **7 cm**.
+    - Desenezi o săgeată de 7 cm, cu punctul de aplicație la începutul ei și vârful în sensul forței.
+    :::
+
+    :::randul Rândul tău: altă scară
+    Scara este **2 N pentru 1 cm**. Ce lungime are săgeata care reprezintă o forță de **12 N**?
+    raspuns: 6 | cm
+    indiciu: Împarte forța la valoarea unui centimetru din scară.
+    rezolvare: 12 N / 2 N pe cm = **6 cm**.
+    :::
+
+    :::box Vectori egali și vectori opuși
+    - Doi vectori sunt **egali** dacă au aceeași **orientare** (direcție și sens) și aceeași **mărime**.
+    - Doi vectori sunt **opuși** dacă au aceeași direcție și aceeași mărime, dar **sensuri contrare**.
+    :::
+
+    Poți compara vectori în laborator:
+
+    [[lab compara]]
+
+    [[mini]]
+- id: exersare
+  titlu: "Scalară sau vectorială?"
+  toc: Exersează
+  md: |
+    Mărimile vectoriale pe care le-ai învățat sunt **viteza, accelerația și forța**. Toate celelalte mărimi din lecțiile de până acum sunt scalare. Pune-le la locul lor:
+
+    :::sortare Scalară sau vectorială?
+    nota: Întreabă-te: contează încotro? Dacă da, e vectorială.
+    runda: 12
+    cutii: mărime scalară | mărime vectorială
+    - masa | 1 | Un număr și unitatea kg îi ajung.
+    - timpul (durata) | 1 | Nu are direcție.
+    - volumul | 1 | Se descrie prin valoare și unitate.
+    - densitatea | 1 | Valoare și unitate (kg/m³).
+    - temperatura | 1 | Chiar dacă e negativă, nu are direcție.
+    - lungimea | 1 | Valoare și unitate (m).
+    - aria | 1 | Valoare și unitate (m²).
+    - viteza | 2 | Contează și direcția și sensul mișcării.
+    - accelerația | 2 | Are direcție și sens.
+    - forța | 2 | Are punct de aplicație, direcție, sens și mărime.
+    - greutatea | 2 | Este o forță: verticală, spre centrul Pământului.
+    :::
+
+    :::ro Crivățul, vântul care „are direcție”
+    **Crivățul** este un vânt rece din **nord-est**, care bate mai ales iarna în Moldova, în Dobrogea și în Bărăganul din sud-estul țării. Poate ajunge la **30–35 m/s** (108–126 km/h). Ca să-l descrii, nu-ți ajunge viteza: spui și **direcția** (de unde bate), deci viteza vântului este o mărime vectorială.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Mărimile vectoriale** au **punct de aplicație, direcție, sens și mărime (modul)**; exemple: **viteza, accelerația, forța**."
+- "Un **vector** se reprezintă printr-un **segment de dreaptă orientat** (săgeată), desenat la o **scară** (de ex. 5 N pentru 1 cm)."
+- "Notația **cu săgeată** presupune toate caracteristicile vectorului; **F** fără săgeată se folosește doar pentru **mărimea** forței."
+- "Doi vectori sunt **egali** dacă au aceeași orientare și aceeași mărime; sunt **opuși** dacă au aceeași direcție și mărime, dar sensuri contrare."
+greseli:
+- ["Direcția și sensul sunt același lucru.", "Direcția e dreapta pe care acționează forța; sensul spune încotro pe acea dreaptă."]
+- ["Doi vectori cu aceeași mărime sunt egali.", "Trebuie să aibă și aceeași direcție și același sens."]
+- ["F = 20 N conține toate caracteristicile forței.", "F = 20 N dă doar mărimea; vectorul se desenează cu săgeată."]
+- ["Dacă doi vectori au sensuri contrare, sunt egali.", "Cu aceeași direcție și mărime, dar sensuri contrare, sunt vectori opuși."]
+glosar:
+- [mărime fizică vectorială, "mărime caracterizată prin punct de aplicație, direcție, sens și mărime (modul)"]
+- [punct de aplicație, "punctul corpului în care acționează forța"]
+- [direcție, "dreapta pe care acționează o mărime vectorială"]
+- [sens, "unul dintre cele două moduri de a merge pe o direcție"]
+- [modul, "mărimea unui vector, valoarea lui numerică (cu unitate)"]
+- [vector, "mărime vectorială, reprezentată printr-un segment de dreaptă orientat"]
+- [scară, "legătura dintre lungimea săgeții și valoarea mărimii, de exemplu 5 N pentru 1 cm"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul I, lecția „Mărimi fizice vectoriale” (definiția, caracteristicile, reprezentarea, vectori egali și opuși)."
+- "[Crivăț](https://en.wikipedia.org/wiki/Criv%C4%83%C8%9B) (Wikipedia): vânt de nord-est, iarna, în Moldova, Dobrogea și Bărăgan, viteze de 30–35 m/s."
+- "Desenele, animația și laboratorul sunt făcute special pentru această pagină."
+linkuri_subsol:
+- [marimi-scalare.html, "Lecția anterioară: Mărimi fizice scalare"]
+- [concepte-modele-recap.html, "Recapitulare: Concepte și modele matematice"]
+intrebari:
+- {id: "fu5-m1", at: vectori, sec: vectori, t: mcq, q: "Care dintre următoarele NU este o caracteristică a unei mărimi vectoriale?", o: ["punctul de aplicație", "direcția", "sensul", "aparatul de măsură"], a: 3, e: "Cele patru caracteristici: punct de aplicație, direcție, sens și mărime."}
+- {id: "fu5-m2", at: vectori, sec: vectori, t: tf, q: "Viteza este o mărime vectorială.", a: true, e: "Are direcție și sens, nu doar valoare."}
+- {id: "fu5-m3", at: reprezentare, sec: reprezentare, t: num, q: "La scara 5 N pentru 1 cm, ce lungime are săgeata pentru o forță de 30 N, în cm?", a: 6, e: "30 / 5 = 6 cm."}
+- {id: "fu5-m4", at: reprezentare, sec: reprezentare, t: mcq, q: "Doi vectori cu aceeași direcție și mărime, dar sensuri contrare, sunt:", o: ["egali", "opuși", "perpendiculari", "paraleli și egali"], a: 1, e: "Aceeași direcție și mărime, sensuri contrare = vectori opuși."}
+- {id: "fu5-m5", at: exersare, sec: exersare, t: tf, q: "Densitatea este o mărime vectorială.", a: false, e: "Corect: densitatea este scalară."}
+- {id: "fu5-m6", at: exersare, sec: exersare, t: mcq, q: "Mărimile vectoriale din manual sunt:", o: ["masa, timpul, volumul", "viteza, accelerația, forța", "densitatea, temperatura, aria", "lungimea, masa, forța"], a: 1, e: "Viteza, accelerația și forța."}
+- {id: "fu5-1", at: final, sec: vectori, t: mcq, q: "Cum se reprezintă un vector?", o: ["printr-un punct", "printr-un segment de dreaptă orientat", "printr-un cerc", "printr-un tabel"], a: 1, e: "Printr-o săgeată (segment orientat)."}
+- {id: "fu5-2", at: final, sec: vectori, t: match, q: "Potrivește caracteristica cu ce descrie.", pairs: [["punct de aplicație", "locul în care acționează forța"], ["direcție", "dreapta pe care acționează"], ["sens", "încotro, pe acea dreaptă"], ["mărime (modul)", "cât de mare este"]], e: "Cele patru caracteristici ale unui vector."}
+- {id: "fu5-3", at: final, sec: reprezentare, t: tf, q: "Două forțe de 10 N, cu aceeași direcție și același sens, sunt vectori egali.", a: true, e: "Aceeași orientare și aceeași mărime."}
+- {id: "fu5-4", at: final, sec: reprezentare, t: tf, q: "Două forțe de 10 N, cu direcții perpendiculare, sunt vectori egali.", a: false, e: "Corect: au mărimi egale, dar direcții diferite, deci nu sunt egali."}
+- {id: "fu5-5", at: final, sec: reprezentare, t: mcq, q: "Notația F fără săgeată (F = 20 N) se folosește pentru:", o: ["tot vectorul forță", "doar mărimea forței", "doar direcția forței", "doar sensul forței"], a: 1, e: "F fără săgeată e doar mărimea."}
+- {id: "fu5-6", at: final, sec: reprezentare, t: num, q: "Scara este 2 N pentru 1 cm. Câți newtoni reprezintă o săgeată de 9 cm?", a: 18, e: "9 · 2 = 18 N."}
+- {id: "fu5-7", at: final, sec: exersare, t: mcq, q: "Mobilul 1 are viteza de 72 km/h, direcția nord-sud, sensul spre nord. Mobilul 2 are 20 m/s, aceeași direcție, același sens. Vitezele lor sunt:", o: ["egale, pentru că 72 km/h = 20 m/s", "diferite, pentru că unitățile diferă", "opuse", "imposibil de comparat"], a: 0, e: "72 km/h = 72 / 3,6 = 20 m/s, cu aceeași orientare: vectori egali."}
+- {id: "fu5-8", at: final, sec: exersare, t: tf, q: "Viteza vântului se descrie complet doar prin valoarea ei numerică.", a: false, e: "Corect: contează și direcția (de unde bate)."}

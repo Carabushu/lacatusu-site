@@ -40902,6 +40902,172 @@ window.BANK = {
   ],
   "unit": "fizica-7-u4"
  },
+ "concepte-modele-recap": {
+  "title": "Recapitulare: Concepte și modele matematice",
+  "subject": "Fizică",
+  "url": "fizica-7/concepte-modele-recap.html",
+  "q": [
+   {
+    "id": "fu6-m1",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește noțiunea cu descrierea.",
+    "pairs": [
+     [
+      "mărime scalară",
+      "valoare numerică + unitate"
+     ],
+     [
+      "mărime vectorială",
+      "are și direcție și sens"
+     ],
+     [
+      "sin α",
+      "cateta opusă / ipotenuza"
+     ],
+     [
+      "x mediu ± Δx mediu",
+      "rezultatul unei măsurători"
+     ]
+    ],
+    "e": "Cele patru idei principale ale unității."
+   },
+   {
+    "id": "fu6-m2",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Forța și viteza sunt mărimi vectoriale.",
+    "a": true,
+    "e": "Împreună cu accelerația, sunt cele trei mărimi vectoriale din clasa a VII-a."
+   },
+   {
+    "id": "fu6-m3",
+    "at": "test",
+    "sec": "test",
+    "t": "num",
+    "q": "O rampă de 20 m face cu orizontala 30°. Cât este înălțimea capătului de sus, în m?",
+    "a": 10,
+    "e": "h = 20 · sin 30° = 10 m."
+   },
+   {
+    "id": "fu6-m4",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Doi vectori de câte 10 N, pe aceeași dreaptă, cu sensuri contrare, sunt:",
+    "o": [
+     "egali",
+     "opuși",
+     "perpendiculari",
+     "scalari"
+    ],
+    "a": 1,
+    "e": "Vectori opuși."
+   },
+   {
+    "id": "fu6-m5",
+    "at": "teste",
+    "sec": "teste",
+    "t": "tf",
+    "q": "Testele recapitulative ale unității dau 1 punct din oficiu, ca la școală.",
+    "a": true,
+    "e": "9 puncte pentru întrebări și 1 punct din oficiu."
+   },
+   {
+    "id": "fu6-1",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Care dintre aceste mărimi este vectorială?",
+    "o": [
+     "masa",
+     "densitatea",
+     "forța",
+     "volumul"
+    ],
+    "a": 2,
+    "e": "Forța are punct de aplicație, direcție, sens și mărime."
+   },
+   {
+    "id": "fu6-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Cu ce instrument se măsoară forța?",
+    "o": [
+     "cântarul",
+     "dinamometrul",
+     "cronometrul",
+     "termometrul"
+    ],
+    "a": 1,
+    "e": "Dinamometrul."
+   },
+   {
+    "id": "fu6-3",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Cos 60° = sin 30°.",
+    "a": true,
+    "e": "cos x° = sin (90° − x°)."
+   },
+   {
+    "id": "fu6-4",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Ultima etapă a unui experiment este:",
+    "o": [
+     "tema",
+     "tabelul de date",
+     "sursele de erori",
+     "materialele"
+    ],
+    "a": 2,
+    "e": "Sursele de erori încheie referatul."
+   },
+   {
+    "id": "fu6-5",
+    "at": "final",
+    "sec": "test",
+    "t": "num",
+    "q": "Catetele unui triunghi dreptunghic sunt 6 cm și 8 cm. Cât măsoară ipotenuza, în cm?",
+    "a": 10,
+    "e": "6² + 8² = 36 + 64 = 100, deci 10 cm."
+   },
+   {
+    "id": "fu6-6",
+    "at": "final",
+    "sec": "test",
+    "t": "num",
+    "q": "Scara este 5 N pentru 1 cm. Ce lungime are săgeata pentru 45 N, în cm?",
+    "a": 9,
+    "e": "45 / 5 = 9 cm."
+   },
+   {
+    "id": "fu6-7",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Temperatura de −10 °C este o mărime vectorială.",
+    "a": false,
+    "e": "Corect: este scalară."
+   },
+   {
+    "id": "fu6-8",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Dilatarea este un fenomen fizic.",
+    "a": true,
+    "e": "Corpurile își măresc dimensiunile când se încălzesc."
+   }
+  ],
+  "unit": "fizica-7-u1"
+ },
  "echilibru-energie": {
   "title": "Echilibrul corpurilor și energia potențială",
   "subject": "Fizică",
@@ -41398,6 +41564,367 @@ window.BANK = {
   ],
   "unit": "fizica-7-u6"
  },
+ "etapele-experimentului": {
+  "title": "Etapele realizării unui experiment",
+  "subject": "Fizică",
+  "url": "fizica-7/etapele-experimentului.html",
+  "q": [
+   {
+    "id": "fu2-m1",
+    "at": "etape",
+    "sec": "etape",
+    "t": "mcq",
+    "q": "Care etapă a experimentului vine imediat după „materialele necesare”?",
+    "o": [
+     "concluziile",
+     "teoria și schița",
+     "tabelul de date",
+     "sursele de erori"
+    ],
+    "a": 1,
+    "e": "Ordinea: temă, materiale, teorie și schiță, mod de lucru, tabel, rezultat, concluzii, surse de erori."
+   },
+   {
+    "id": "fu2-m2",
+    "at": "etape",
+    "sec": "etape",
+    "t": "tf",
+    "q": "Sursele de erori se prezintă la sfârșitul referatului.",
+    "a": true,
+    "e": "Sursele de erori sunt ultima etapă."
+   },
+   {
+    "id": "fu2-m3",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "num",
+    "q": "Un elev măsoară un creion și obține 14,0 cm; 14,2 cm; 13,8 cm. Care este media, în cm?",
+    "a": 14,
+    "e": "(14,0 + 14,2 + 13,8) / 3 = 42 / 3 = 14 cm."
+   },
+   {
+    "id": "fu2-m4",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Eroarea unei măsurători se calculează cu relația:",
+    "o": [
+     "Δx = x + x mediu",
+     "Δx = |x − x mediu|",
+     "Δx = x · x mediu",
+     "Δx = x / x mediu"
+    ],
+    "a": 1,
+    "e": "Eroarea este diferența dintre valoare și medie, fără semn."
+   },
+   {
+    "id": "fu2-m5",
+    "at": "erori",
+    "sec": "erori",
+    "t": "mcq",
+    "q": "Care dintre acestea este o sursă de erori la măsurarea timpului cu cronometrul?",
+    "o": [
+     "culoarea cronometrului",
+     "întârzierea cu care apeși butonul",
+     "forma mesei",
+     "numele elevului"
+    ],
+    "a": 1,
+    "e": "Reacția omului la pornirea și oprirea cronometrului adaugă o eroare."
+   },
+   {
+    "id": "fu2-m6",
+    "at": "erori",
+    "sec": "erori",
+    "t": "tf",
+    "q": "Măsurând de mai multe ori, poți reduce efectul erorilor.",
+    "a": true,
+    "e": "Media a mai multor măsurători este mai sigură decât o singură măsurătoare."
+   },
+   {
+    "id": "fu2-1",
+    "at": "final",
+    "sec": "etape",
+    "t": "mcq",
+    "q": "Etapa în care descrii ce faci, pas cu pas, se numește:",
+    "o": [
+     "tema",
+     "modul de lucru",
+     "concluziile",
+     "rezultatul"
+    ],
+    "a": 1,
+    "e": "Modul de lucru spune cum se desfășoară experimentul."
+   },
+   {
+    "id": "fu2-2",
+    "at": "final",
+    "sec": "etape",
+    "t": "tf",
+    "q": "Tabelul de date experimentale se completează înaintea modului de lucru.",
+    "a": false,
+    "e": "Corect: întâi modul de lucru, apoi tabelul în care notezi datele măsurate."
+   },
+   {
+    "id": "fu2-3",
+    "at": "final",
+    "sec": "tabel",
+    "t": "num",
+    "q": "Ai măsurat o durată de patru ori: 10,2 s; 10,4 s; 9,8 s; 9,6 s. Cât este media, în secunde?",
+    "a": 10,
+    "e": "(10,2 + 10,4 + 9,8 + 9,6) / 4 = 40 / 4 = 10 s."
+   },
+   {
+    "id": "fu2-4",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Rezultatul unei măsurători se scrie sub forma:",
+    "o": [
+     "x = x mediu · Δx mediu",
+     "x = x mediu ± Δx mediu",
+     "x = Δx mediu",
+     "x = x mediu / Δx mediu"
+    ],
+    "a": 1,
+    "e": "Se dă media, urmată de eroarea medie."
+   },
+   {
+    "id": "fu2-5",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Media a 5 măsurători este 17,5 cm, iar erorile lor sunt 0,1; 0,1; 0; 0,2; 0,2 cm. Care este media erorilor?",
+    "o": [
+     "0,06 cm",
+     "0,12 cm",
+     "0,6 cm",
+     "1,2 cm"
+    ],
+    "a": 1,
+    "e": "(0,1 + 0,1 + 0 + 0,2 + 0,2) / 5 = 0,6 / 5 = 0,12 cm."
+   },
+   {
+    "id": "fu2-6",
+    "at": "final",
+    "sec": "erori",
+    "t": "mcq",
+    "q": "Cum reduci erorile de măsurare?",
+    "o": [
+     "măsori o singură dată",
+     "măsori de mai multe ori și faci media",
+     "alegi cea mai mică valoare",
+     "nu notezi nimic"
+    ],
+    "a": 1,
+    "e": "Media mai multor măsurători e mai apropiată de valoarea adevărată."
+   },
+   {
+    "id": "fu2-7",
+    "at": "final",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Potrivește noțiunea cu relația ei.",
+    "pairs": [
+     [
+      "media",
+      "suma valorilor / n"
+     ],
+     [
+      "eroarea unei măsurători",
+      "|x − x mediu|"
+     ],
+     [
+      "rezultatul",
+      "x mediu ± Δx mediu"
+     ]
+    ],
+    "e": "Cele trei relații din rezumatul lecției."
+   }
+  ],
+  "unit": "fizica-7-u1"
+ },
+ "functii-trigonometrice": {
+  "title": "Triunghiul dreptunghic și funcțiile trigonometrice",
+  "subject": "Fizică",
+  "url": "fizica-7/functii-trigonometrice.html",
+  "q": [
+   {
+    "id": "fu3-m1",
+    "at": "definitii",
+    "sec": "definitii",
+    "t": "mcq",
+    "q": "Sinusul unui unghi ascuțit al unui triunghi dreptunghic este raportul dintre:",
+    "o": [
+     "cateta alăturată și ipotenuză",
+     "cateta opusă și ipotenuză",
+     "cateta opusă și cateta alăturată",
+     "ipotenuză și cateta opusă"
+    ],
+    "a": 1,
+    "e": "sin α = cateta opusă / ipotenuza."
+   },
+   {
+    "id": "fu3-m2",
+    "at": "definitii",
+    "sec": "definitii",
+    "t": "tf",
+    "q": "Valoarea lui sin 30° este aceeași în orice triunghi dreptunghic care are un unghi de 30°.",
+    "a": true,
+    "e": "Funcțiile trigonometrice depind doar de unghi."
+   },
+   {
+    "id": "fu3-m3",
+    "at": "relatii",
+    "sec": "relatii",
+    "t": "mcq",
+    "q": "Formula fundamentală a trigonometriei este:",
+    "o": [
+     "sin α + cos α = 1",
+     "(sin α)² + (cos α)² = 1",
+     "sin α · cos α = 1",
+     "sin α = cos α"
+    ],
+    "a": 1,
+    "e": "Suma pătratelor sinusului și cosinusului este 1."
+   },
+   {
+    "id": "fu3-m4",
+    "at": "relatii",
+    "sec": "relatii",
+    "t": "num",
+    "q": "Cât este cos 40° dacă sin 50° ≈ 0,766? Scrie răspunsul înmulțit cu 1000.",
+    "a": 766,
+    "e": "cos 40° = sin (90° − 40°) = sin 50° ≈ 0,766."
+   },
+   {
+    "id": "fu3-m5",
+    "at": "calcul",
+    "sec": "calcul",
+    "t": "num",
+    "q": "Un triunghi dreptunghic are un unghi de 30° și ipotenuza de 20 cm. Cât măsoară cateta opusă, în cm?",
+    "a": 10,
+    "e": "cateta opusă = 20 · sin 30° = 20 · 0,5 = 10 cm."
+   },
+   {
+    "id": "fu3-m6",
+    "at": "calcul",
+    "sec": "calcul",
+    "t": "num",
+    "q": "Un băț de 2 m are umbra de 4 m. Alături, un stâlp are umbra de 30 m, în același moment. Ce înălțime are stâlpul, în m?",
+    "a": 15,
+    "e": "tg α = 2 / 4 = 0,5; h = 30 · 0,5 = 15 m."
+   },
+   {
+    "id": "fu3-1",
+    "at": "final",
+    "sec": "definitii",
+    "t": "match",
+    "q": "Potrivește funcția cu relația ei.",
+    "pairs": [
+     [
+      "sin α",
+      "cateta opusă / ipotenuza"
+     ],
+     [
+      "cos α",
+      "cateta alăturată / ipotenuza"
+     ],
+     [
+      "tg α",
+      "cateta opusă / cateta alăturată"
+     ],
+     [
+      "ctg α",
+      "cateta alăturată / cateta opusă"
+     ]
+    ],
+    "e": "Cele patru definiții din manual."
+   },
+   {
+    "id": "fu3-2",
+    "at": "final",
+    "sec": "definitii",
+    "t": "tf",
+    "q": "Dacă dublezi toate laturile unui triunghi dreptunghic, sin α se dublează.",
+    "a": false,
+    "e": "Corect: sin α rămâne același, pentru că depinde doar de unghi."
+   },
+   {
+    "id": "fu3-3",
+    "at": "final",
+    "sec": "relatii",
+    "t": "tf",
+    "q": "Teorema lui Pitagora spune că (cateta opusă)² + (cateta alăturată)² = (ipotenuza)².",
+    "a": true,
+    "e": "Suma pătratelor catetelor este egală cu pătratul ipotenuzei."
+   },
+   {
+    "id": "fu3-4",
+    "at": "final",
+    "sec": "relatii",
+    "t": "mcq",
+    "q": "Egalitatea cos x° = sin (90° − x°) înseamnă că:",
+    "o": [
+     "cos 20° = sin 70°",
+     "cos 20° = sin 20°",
+     "cos 20° = sin 110°",
+     "cos 20° = tg 70°"
+    ],
+    "a": 0,
+    "e": "90° − 20° = 70°."
+   },
+   {
+    "id": "fu3-5",
+    "at": "final",
+    "sec": "calcul",
+    "t": "num",
+    "q": "Un triunghi dreptunghic are catetele de 3 cm și 4 cm. Cât măsoară ipotenuza, în cm?",
+    "a": 5,
+    "e": "3² + 4² = 9 + 16 = 25, deci ipotenuza este 5 cm."
+   },
+   {
+    "id": "fu3-6",
+    "at": "final",
+    "sec": "calcul",
+    "t": "num",
+    "q": "Într-un triunghi dreptunghic, α = 30°, iar cateta opusă = 5 cm. Cât măsoară ipotenuza, în cm?",
+    "a": 10,
+    "e": "ipotenuza = 5 / sin 30° = 5 / 0,5 = 10 cm."
+   },
+   {
+    "id": "fu3-7",
+    "at": "final",
+    "sec": "calcul",
+    "t": "mcq",
+    "q": "Pentru a afla cateta alăturată unghiului α când cunoști ipotenuza, folosești:",
+    "o": [
+     "sinusul",
+     "cosinusul",
+     "doar tangenta",
+     "nimic, nu se poate"
+    ],
+    "a": 1,
+    "e": "cos α = cateta alăturată / ipotenuza, deci cateta alăturată = ipotenuza · cos α."
+   },
+   {
+    "id": "fu3-8",
+    "at": "final",
+    "sec": "definitii",
+    "t": "mcq",
+    "q": "Cum se numește latura opusă unghiului drept?",
+    "o": [
+     "catetă",
+     "ipotenuză",
+     "înălțime",
+     "mediană"
+    ],
+    "a": 1,
+    "e": "Ipotenuza este latura opusă unghiului drept."
+   }
+  ],
+  "unit": "fizica-7-u1"
+ },
  "legea-arhimede": {
   "title": "Legea lui Arhimede. Aplicații",
   "subject": "Fizică",
@@ -41763,6 +42290,590 @@ window.BANK = {
    }
   ],
   "unit": "fizica-7-u5"
+ },
+ "marimi-fenomene": {
+  "title": "Mărimi și fenomene fizice",
+  "subject": "Fizică",
+  "url": "fizica-7/marimi-fenomene.html",
+  "q": [
+   {
+    "id": "fu1-m1",
+    "at": "marimi",
+    "sec": "marimi",
+    "t": "mcq",
+    "q": "Unitatea de măsură în SI pentru masă este:",
+    "o": [
+     "gramul",
+     "kilogramul",
+     "newtonul",
+     "litrul"
+    ],
+    "a": 1,
+    "e": "În SI, masa se măsoară în kilograme (kg)."
+   },
+   {
+    "id": "fu1-m2",
+    "at": "marimi",
+    "sec": "marimi",
+    "t": "mcq",
+    "q": "Cu ce instrument se măsoară forța?",
+    "o": [
+     "cântarul",
+     "termometrul",
+     "dinamometrul",
+     "cronometrul"
+    ],
+    "a": 2,
+    "e": "Dinamometrul măsoară forța, în newtoni."
+   },
+   {
+    "id": "fu1-m3",
+    "at": "fenomene",
+    "sec": "fenomene",
+    "t": "tf",
+    "q": "Dilatarea este un fenomen fizic.",
+    "a": true,
+    "e": "Dilatarea este fenomenul în care un corp își mărește dimensiunile când se încălzește."
+   },
+   {
+    "id": "fu1-m4",
+    "at": "fenomene",
+    "sec": "fenomene",
+    "t": "mcq",
+    "q": "Care dintre următoarele este o mărime fizică?",
+    "o": [
+     "reflexia",
+     "încălzirea",
+     "viteza",
+     "electrizarea"
+    ],
+    "a": 2,
+    "e": "Viteza se măsoară și are unitate de măsură. Celelalte sunt fenomene."
+   },
+   {
+    "id": "fu1-m5",
+    "at": "etape",
+    "sec": "etape",
+    "t": "mcq",
+    "q": "Care etapă a studiului unui fenomen cere să găsești mărimea care îi măsoară intensitatea?",
+    "o": [
+     "identificarea",
+     "stabilirea mărimii fizice caracteristice",
+     "explicarea",
+     "enunțarea efectelor"
+    ],
+    "a": 1,
+    "e": "După explicare, stabilești mărimea fizică care măsoară intensitatea fenomenului."
+   },
+   {
+    "id": "fu1-m6",
+    "at": "etape",
+    "sec": "etape",
+    "t": "tf",
+    "q": "În 1864, România a adoptat sistemul metric.",
+    "a": true,
+    "e": "Sistemul metric a fost adoptat în 1864, pe vremea lui Cuza."
+   },
+   {
+    "id": "fu1-m7",
+    "at": "exersare",
+    "sec": "exersare",
+    "t": "match",
+    "q": "Potrivește cuvântul cu felul lui.",
+    "pairs": [
+     [
+      "încălzirea",
+      "fenomen"
+     ],
+     [
+      "densitatea",
+      "mărime"
+     ],
+     [
+      "secunda",
+      "unitate de măsură"
+     ],
+     [
+      "rigla",
+      "aparat de măsură"
+     ]
+    ],
+    "e": "Fenomenul se petrece, mărimea se măsoară, unitatea spune în ce, aparatul măsoară."
+   },
+   {
+    "id": "fu1-1",
+    "at": "final",
+    "sec": "marimi",
+    "t": "mcq",
+    "q": "Unitatea de măsură în SI pentru forță este:",
+    "o": [
+     "kilogramul",
+     "newtonul",
+     "metrul",
+     "secunda"
+    ],
+    "a": 1,
+    "e": "Forța se măsoară în newtoni (N)."
+   },
+   {
+    "id": "fu1-2",
+    "at": "final",
+    "sec": "marimi",
+    "t": "match",
+    "q": "Potrivește mărimea cu instrumentul ei.",
+    "pairs": [
+     [
+      "lungimea",
+      "rigla"
+     ],
+     [
+      "masa",
+      "cântarul"
+     ],
+     [
+      "timpul",
+      "cronometrul"
+     ],
+     [
+      "forța",
+      "dinamometrul"
+     ]
+    ],
+    "e": "Fiecare mărime are instrumentul ei de măsură."
+   },
+   {
+    "id": "fu1-3",
+    "at": "final",
+    "sec": "marimi",
+    "t": "tf",
+    "q": "Densitatea se măsoară în kg/m³.",
+    "a": true,
+    "e": "Densitatea este masa pe unitatea de volum: ρ = m / V, deci kg/m³ în SI."
+   },
+   {
+    "id": "fu1-4",
+    "at": "final",
+    "sec": "fenomene",
+    "t": "mcq",
+    "q": "Care dintre aceste fenomene este un fenomen termic?",
+    "o": [
+     "umbra",
+     "contracția",
+     "electrizarea",
+     "refracția"
+    ],
+    "a": 1,
+    "e": "Încălzirea, răcirea, dilatarea și contracția sunt fenomene termice."
+   },
+   {
+    "id": "fu1-5",
+    "at": "final",
+    "sec": "fenomene",
+    "t": "tf",
+    "q": "Viteza este un fenomen fizic.",
+    "a": false,
+    "e": "Viteza este o mărime fizică. Fenomenul este mișcarea."
+   },
+   {
+    "id": "fu1-6",
+    "at": "final",
+    "sec": "etape",
+    "t": "mcq",
+    "q": "Care este prima etapă în studiul unui fenomen?",
+    "o": [
+     "explicarea lui",
+     "identificarea lui",
+     "măsurarea intensității",
+     "enumerarea efectelor"
+    ],
+    "a": 1,
+    "e": "Mai întâi identifici fenomenul, apoi stabilești condițiile în care apare."
+   },
+   {
+    "id": "fu1-7",
+    "at": "final",
+    "sec": "etape",
+    "t": "mcq",
+    "q": "Umbra unui creion apare numai dacă există:",
+    "o": [
+     "o sursă de lumină, un corp opac și un ecran",
+     "doar o sursă de lumină",
+     "doar un corp opac",
+     "un corp transparent"
+    ],
+    "a": 0,
+    "e": "Fără sursă, fără corp opac sau fără ecran nu vezi umbra."
+   },
+   {
+    "id": "fu1-8",
+    "at": "final",
+    "sec": "exersare",
+    "t": "tf",
+    "q": "Kilogramul este un aparat de măsură.",
+    "a": false,
+    "e": "Kilogramul este o unitate de măsură; aparatul este cântarul."
+   }
+  ],
+  "unit": "fizica-7-u1"
+ },
+ "marimi-scalare": {
+  "title": "Mărimi fizice scalare",
+  "subject": "Fizică",
+  "url": "fizica-7/marimi-scalare.html",
+  "q": [
+   {
+    "id": "fu4-m1",
+    "at": "scalare",
+    "sec": "scalare",
+    "t": "mcq",
+    "q": "Care dintre aceste mărimi este scalară?",
+    "o": [
+     "forța",
+     "viteza",
+     "masa",
+     "accelerația"
+    ],
+    "a": 2,
+    "e": "Masa se descrie complet prin valoare și unitate."
+   },
+   {
+    "id": "fu4-m2",
+    "at": "scalare",
+    "sec": "scalare",
+    "t": "tf",
+    "q": "Temperatura de −5 °C este o mărime vectorială, pentru că are semn.",
+    "a": false,
+    "e": "Corect: temperatura este scalară; semnul minus nu e direcție."
+   },
+   {
+    "id": "fu4-m3",
+    "at": "notare",
+    "sec": "notare",
+    "t": "mcq",
+    "q": "Care este notarea corectă a duratei de 20 de secunde?",
+    "o": [
+     "Δt = 20",
+     "Δt = s",
+     "Δt = 20 s",
+     "20 = Δt"
+    ],
+    "a": 2,
+    "e": "simbol = valoare numerică + unitate de măsură."
+   },
+   {
+    "id": "fu4-m4",
+    "at": "notare",
+    "sec": "notare",
+    "t": "tf",
+    "q": "O valoare fără unitate de măsură este o valoare completă a mărimii.",
+    "a": false,
+    "e": "Corect: numărul nu spune nimic fără unitate."
+   },
+   {
+    "id": "fu4-m5",
+    "at": "calcule",
+    "sec": "calcule",
+    "t": "num",
+    "q": "Cântărești pachete de 4 kg, 6 kg și 5 kg. Care este masa totală, în kg?",
+    "a": 15,
+    "e": "4 + 6 + 5 = 15 kg."
+   },
+   {
+    "id": "fu4-m6",
+    "at": "calcule",
+    "sec": "calcule",
+    "t": "num",
+    "q": "Temperatura crește de la −10 °C la 15 °C. Cu câte grade a crescut?",
+    "a": 25,
+    "e": "15 − (−10) = 25 °C."
+   },
+   {
+    "id": "fu4-1",
+    "at": "final",
+    "sec": "scalare",
+    "t": "match",
+    "q": "Potrivește mărimea cu un exemplu de valoare.",
+    "pairs": [
+     [
+      "masa",
+      "80 kg"
+     ],
+     [
+      "durata",
+      "20 s"
+     ],
+     [
+      "volumul",
+      "2 l"
+     ],
+     [
+      "temperatura",
+      "−5 °C"
+     ]
+    ],
+    "e": "Fiecare mărime se scrie cu valoare și unitate."
+   },
+   {
+    "id": "fu4-2",
+    "at": "final",
+    "sec": "scalare",
+    "t": "mcq",
+    "q": "Mărimile scalare sunt complet caracterizate de:",
+    "o": [
+     "direcție și sens",
+     "valoarea numerică și unitatea de măsură",
+     "punct de aplicație",
+     "aparat de măsură"
+    ],
+    "a": 1,
+    "e": "Definiția mărimilor scalare."
+   },
+   {
+    "id": "fu4-3",
+    "at": "final",
+    "sec": "scalare",
+    "t": "tf",
+    "q": "Densitatea este o mărime scalară.",
+    "a": true,
+    "e": "Se descrie prin valoare și unitate (kg/m³)."
+   },
+   {
+    "id": "fu4-4",
+    "at": "final",
+    "sec": "notare",
+    "t": "mcq",
+    "q": "Din notarea m = 80 kg, valoarea numerică este:",
+    "o": [
+     "m",
+     "80",
+     "kg",
+     "80 kg"
+    ],
+    "a": 1,
+    "e": "80 este valoarea numerică, kg unitatea, m simbolul."
+   },
+   {
+    "id": "fu4-5",
+    "at": "final",
+    "sec": "calcule",
+    "t": "num",
+    "q": "Recordul de căldură al României este 44,5 °C, iar cel de frig −38,5 °C. Care este diferența, în °C?",
+    "a": 83,
+    "e": "44,5 + 38,5 = 83 °C."
+   },
+   {
+    "id": "fu4-6",
+    "at": "final",
+    "sec": "calcule",
+    "t": "tf",
+    "q": "Masele a două corpuri se adună ca simple numere (cu aceeași unitate).",
+    "a": true,
+    "e": "Mărimile scalare de același fel se adună algebric."
+   },
+   {
+    "id": "fu4-7",
+    "at": "final",
+    "sec": "scalare",
+    "t": "mcq",
+    "q": "Care este un exemplu de mărime scalară din lecție?",
+    "o": [
+     "greutatea",
+     "durata",
+     "viteza",
+     "forța"
+    ],
+    "a": 1,
+    "e": "Durata (timpul) este scalară. Greutatea, viteza și forța sunt vectoriale."
+   }
+  ],
+  "unit": "fizica-7-u1"
+ },
+ "marimi-vectoriale": {
+  "title": "Mărimi fizice vectoriale",
+  "subject": "Fizică",
+  "url": "fizica-7/marimi-vectoriale.html",
+  "q": [
+   {
+    "id": "fu5-m1",
+    "at": "vectori",
+    "sec": "vectori",
+    "t": "mcq",
+    "q": "Care dintre următoarele NU este o caracteristică a unei mărimi vectoriale?",
+    "o": [
+     "punctul de aplicație",
+     "direcția",
+     "sensul",
+     "aparatul de măsură"
+    ],
+    "a": 3,
+    "e": "Cele patru caracteristici: punct de aplicație, direcție, sens și mărime."
+   },
+   {
+    "id": "fu5-m2",
+    "at": "vectori",
+    "sec": "vectori",
+    "t": "tf",
+    "q": "Viteza este o mărime vectorială.",
+    "a": true,
+    "e": "Are direcție și sens, nu doar valoare."
+   },
+   {
+    "id": "fu5-m3",
+    "at": "reprezentare",
+    "sec": "reprezentare",
+    "t": "num",
+    "q": "La scara 5 N pentru 1 cm, ce lungime are săgeata pentru o forță de 30 N, în cm?",
+    "a": 6,
+    "e": "30 / 5 = 6 cm."
+   },
+   {
+    "id": "fu5-m4",
+    "at": "reprezentare",
+    "sec": "reprezentare",
+    "t": "mcq",
+    "q": "Doi vectori cu aceeași direcție și mărime, dar sensuri contrare, sunt:",
+    "o": [
+     "egali",
+     "opuși",
+     "perpendiculari",
+     "paraleli și egali"
+    ],
+    "a": 1,
+    "e": "Aceeași direcție și mărime, sensuri contrare = vectori opuși."
+   },
+   {
+    "id": "fu5-m5",
+    "at": "exersare",
+    "sec": "exersare",
+    "t": "tf",
+    "q": "Densitatea este o mărime vectorială.",
+    "a": false,
+    "e": "Corect: densitatea este scalară."
+   },
+   {
+    "id": "fu5-m6",
+    "at": "exersare",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "Mărimile vectoriale din manual sunt:",
+    "o": [
+     "masa, timpul, volumul",
+     "viteza, accelerația, forța",
+     "densitatea, temperatura, aria",
+     "lungimea, masa, forța"
+    ],
+    "a": 1,
+    "e": "Viteza, accelerația și forța."
+   },
+   {
+    "id": "fu5-1",
+    "at": "final",
+    "sec": "vectori",
+    "t": "mcq",
+    "q": "Cum se reprezintă un vector?",
+    "o": [
+     "printr-un punct",
+     "printr-un segment de dreaptă orientat",
+     "printr-un cerc",
+     "printr-un tabel"
+    ],
+    "a": 1,
+    "e": "Printr-o săgeată (segment orientat)."
+   },
+   {
+    "id": "fu5-2",
+    "at": "final",
+    "sec": "vectori",
+    "t": "match",
+    "q": "Potrivește caracteristica cu ce descrie.",
+    "pairs": [
+     [
+      "punct de aplicație",
+      "locul în care acționează forța"
+     ],
+     [
+      "direcție",
+      "dreapta pe care acționează"
+     ],
+     [
+      "sens",
+      "încotro, pe acea dreaptă"
+     ],
+     [
+      "mărime (modul)",
+      "cât de mare este"
+     ]
+    ],
+    "e": "Cele patru caracteristici ale unui vector."
+   },
+   {
+    "id": "fu5-3",
+    "at": "final",
+    "sec": "reprezentare",
+    "t": "tf",
+    "q": "Două forțe de 10 N, cu aceeași direcție și același sens, sunt vectori egali.",
+    "a": true,
+    "e": "Aceeași orientare și aceeași mărime."
+   },
+   {
+    "id": "fu5-4",
+    "at": "final",
+    "sec": "reprezentare",
+    "t": "tf",
+    "q": "Două forțe de 10 N, cu direcții perpendiculare, sunt vectori egali.",
+    "a": false,
+    "e": "Corect: au mărimi egale, dar direcții diferite, deci nu sunt egali."
+   },
+   {
+    "id": "fu5-5",
+    "at": "final",
+    "sec": "reprezentare",
+    "t": "mcq",
+    "q": "Notația F fără săgeată (F = 20 N) se folosește pentru:",
+    "o": [
+     "tot vectorul forță",
+     "doar mărimea forței",
+     "doar direcția forței",
+     "doar sensul forței"
+    ],
+    "a": 1,
+    "e": "F fără săgeată e doar mărimea."
+   },
+   {
+    "id": "fu5-6",
+    "at": "final",
+    "sec": "reprezentare",
+    "t": "num",
+    "q": "Scara este 2 N pentru 1 cm. Câți newtoni reprezintă o săgeată de 9 cm?",
+    "a": 18,
+    "e": "9 · 2 = 18 N."
+   },
+   {
+    "id": "fu5-7",
+    "at": "final",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "Mobilul 1 are viteza de 72 km/h, direcția nord-sud, sensul spre nord. Mobilul 2 are 20 m/s, aceeași direcție, același sens. Vitezele lor sunt:",
+    "o": [
+     "egale, pentru că 72 km/h = 20 m/s",
+     "diferite, pentru că unitățile diferă",
+     "opuse",
+     "imposibil de comparat"
+    ],
+    "a": 0,
+    "e": "72 km/h = 72 / 3,6 = 20 m/s, cu aceeași orientare: vectori egali."
+   },
+   {
+    "id": "fu5-8",
+    "at": "final",
+    "sec": "exersare",
+    "t": "tf",
+    "q": "Viteza vântului se descrie complet doar prin valoarea ei numerică.",
+    "a": false,
+    "e": "Corect: contează și direcția (de unde bate)."
+   }
+  ],
+  "unit": "fizica-7-u1"
  },
  "momentul-fortei": {
   "title": "Momentul forței. Unitate de măsură. Echilibrul de rotație",
@@ -65084,4 +66195,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

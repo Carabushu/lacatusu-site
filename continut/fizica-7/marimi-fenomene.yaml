@@ -1,0 +1,191 @@
+slug: marimi-fenomene
+titlu: "Mărimi și fenomene fizice"
+eticheta: "Fizică · Unitatea 1 · Lecția 1 din 5"
+intrebare: "De ce un fizician nu spune niciodată doar „am măsurat 5”?"
+intro: "Fizica începe cu două lucruri: **ce se întâmplă** (fenomenul) și **cât de mult se întâmplă** (mărimea fizică). Recapitulezi mărimile din clasa a VI-a, cu unitatea lor de măsură și instrumentul potrivit, și înveți cele **etape** după care studiezi orice fenomen."
+durata: cam 20 de minute
+descriere: "Mărimi și fenomene fizice studiate, fizică clasa a VII-a: lungime, masă, timp, forță, temperatură, unități de măsură în SI, instrumente de măsură și etapele studiului unui fenomen."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Patru cercuri cu unitățile de măsură m, kg, s și N">
+  <g fill="none" stroke="#fff" stroke-width="5"><circle cx="120" cy="130" r="70"/><circle cx="280" cy="130" r="70"/><circle cx="120" cy="290" r="70"/><circle cx="280" cy="290" r="70"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-size="40" font-weight="700" text-anchor="middle"><text x="120" y="145">m</text><text x="280" y="145">kg</text><text x="120" y="305">s</text><text x="280" y="305">N</text></g>
+  </svg>
+desen_note:
+  "m": "Metrul, unitatea de măsură în SI pentru lungime; o măsori cu rigla sau cu ruleta."
+  "kg": "Kilogramul, unitatea de măsură în SI pentru masă; o măsori cu cântarul sau cu balanța."
+  "s": "Secunda, unitatea de măsură în SI pentru timp; o măsori cu cronometrul."
+  "N": "Newtonul, unitatea de măsură în SI pentru forță; o măsori cu dinamometrul."
+ghiceste:
+  intrebare: "Care dintre acestea NU este o mărime fizică?"
+  variante: "a) viteza · b) dilatarea · c) densitatea"
+  raspuns: |
+    **b)** **Dilatarea** este un **fenomen** fizic: corpurile își măresc volumul când se încălzesc. Viteza și densitatea sunt **mărimi** fizice: le poți măsura sau calcula și au unitate de măsură. Diferența dintre cele două e ideea lecției.
+sectiuni:
+- id: marimi
+  titlu: "Mărimile fizice și „cartea lor de identitate”"
+  toc: Mărimi
+  md: |
+    O **mărime fizică** este ceva ce poți **măsura** (sau calcula): lungimea unui creion, masa ghiozdanului, durata pauzei. În clasa a VI-a ai întâlnit zece mărimi: **lungimea, aria, volumul, timpul, viteza, accelerația, masa, densitatea, forța și temperatura**.
+
+    :::box Reține
+    Despre orice mărime fizică trebuie să știi:
+
+    - **simbolul** ei și **definiția** (și formula, dacă există);
+    - **unitatea de măsură în SI** (Sistemul Internațional);
+    - **instrumentul** cu care o măsori;
+    - **orientarea** (direcția și sensul), la mărimile unde contează.
+    :::
+
+    | Mărime | Simbol | Unitate SI | Instrument sau formulă |
+    |---|---|---|---|
+    | Lungimea | ℓ | m (metru) | riglă, ruletă |
+    | Aria | S | m² | se calculează (de ex. S = ℓ · ℓ la pătrat) |
+    | Volumul | V | m³ | cilindru gradat (mensură) |
+    | Timpul | t | s (secundă) | cronometru, ceas |
+    | Viteza | v | m/s | vitezometru; v = d / t |
+    | Accelerația | a | m/s² | a = Δv / Δt |
+    | Masa | m | kg (kilogram) | cântar, balanță |
+    | Densitatea | ρ | kg/m³ | ρ = m / V |
+    | Forța | F | N (newton) | dinamometru |
+    | Temperatura | T | K (kelvin) | termometru |
+
+    :::test
+    La lecție, temperatura se măsoară în **grade Celsius (°C)**, cu termometrul.
+    ---
+    În **SI**, unitatea de măsură a temperaturii este **kelvinul (K)**. Gradele Celsius sunt o unitate practică: 0 °C înseamnă 273,15 K, iar o diferență de 1 °C este egală cu o diferență de 1 K. La test scrii ce cere profesorul, dar acum știi și unitatea oficială.
+    :::
+
+    Încearcă în laborator: potrivește fiecare mărime cu unitatea și instrumentul ei.
+
+    [[lab potriveste]]
+
+    [[mini]]
+- id: fenomene
+  titlu: "Fenomenele fizice"
+  toc: Fenomene
+  md: |
+    Un **fenomen fizic** este o schimbare care are loc în natură, fără ca substanțele să se transforme în alte substanțe. Fenomenele studiate în clasa a VI-a sunt:
+
+    :::cards
+    **Mecanice** mișcarea și repausul, inerția, interacțiunea, deformarea corpurilor.
+    **Termice** încălzirea, răcirea, dilatarea, contracția.
+    **Electrice** fenomenul de electrizare, curentul electric.
+    **Optice** propagarea luminii, umbra și penumbra, reflexia și refracția luminii.
+    :::
+
+    Observă diferența: *„cât de repede se mișcă mașina”* e o **mărime** (viteza), iar *„mașina se mișcă”* e un **fenomen** (mișcarea). Mărimile sunt instrumentele cu care **descrii** fenomenele.
+
+    | Fenomen | Mărimea care îi măsoară intensitatea |
+    |---|---|
+    | mișcarea | viteza |
+    | încălzirea | temperatura |
+    | interacțiunea | forța |
+    | dilatarea unui fir de metal | lungimea (și temperatura) |
+
+    [[mini]]
+- id: etape
+  titlu: "Etapele studiului unui fenomen"
+  toc: Etape
+  md: |
+    Când studiezi un fenomen, parcurgi aceiași pași, indiferent dacă e vorba de un fulger sau de o minge care sare:
+
+    :::chain
+    - **Identifici** fenomenul: ce se întâmplă?
+    - Stabilești **condițiile** în care apare.
+    - **Explici** de ce apare.
+    - Stabilești **mărimea fizică** care măsoară intensitatea lui.
+    - Afli **efectele** lui și legăturile cu alte fenomene.
+    :::
+
+    :::rezolvat Exemplu rezolvat: umbra unui creion
+    Pui un creion în fața unei lanterne, pe un perete. Pe perete apare o umbră. Parcurge etapele studiului.
+    - **Fenomenul:** formarea umbrei (propagarea luminii).
+    - **Condiții:** o sursă de lumină, un corp opac și un ecran (peretele).
+    - **Explicație:** lumina se propagă în linie dreaptă și corpul opac o oprește.
+    - **Mărimea:** lungimea umbrei, măsurată cu rigla; ea crește când apropii creionul de lanternă.
+    - **Efecte și legături:** umbra și penumbra, eclipsele.
+    :::
+
+    :::randul Rândul tău: ce instrument?
+    Vrei să măsori intensitatea fenomenului de interacțiune dintre un resort și un corp atârnat de el, adică forța. Ce instrument folosești?
+    raspuns: dinamometru / dinamometrul
+    indiciu: Unitatea de măsură a forței este newtonul.
+    rezolvare: Forța se măsoară cu **dinamometrul**, în newtoni (N).
+    :::
+
+    :::ro Metrul vine în România din 1864
+    În Principatele Române s-au folosit multă vreme măsuri vechi, precum **oca**, care avea valori diferite în Moldova, în Țara Românească și în Transilvania. Sistemul metric a fost adoptat în România în **1864**, în timpul domnitorului Alexandru Ioan Cuza, ca toți cei care măsoară (negustori, constructori, elevi) să folosească aceleași unități.
+    :::
+
+    [[mini]]
+- id: exersare
+  titlu: "Fenomen, mărime, unitate sau aparat?"
+  toc: Exersează
+  md: |
+    La test ți se poate cere să sortezi cuvinte după felul lor. Încearcă jocul: pune fiecare cuvânt în cutia lui.
+
+    :::sortare Ce fel de cuvânt este?
+    nota: Fenomenul se petrece; mărimea se măsoară; unitatea spune „în ce”; aparatul măsoară.
+    runda: 14
+    cutii: fenomen fizic | mărime fizică | unitate de măsură | aparat de măsură
+    - dilatarea | 1 | Corpurile își măresc volumul când se încălzesc.
+    - încălzirea | 1 | Temperatura unui corp crește.
+    - reflexia luminii | 1 | Lumina se întoarce la întâlnirea unei suprafețe.
+    - fulgerul | 1 | Fenomen electric și luminos din natură.
+    - interacțiunea | 1 | Corpurile acționează unele asupra altora.
+    - densitatea | 2 | Se calculează cu ρ = m / V.
+    - temperatura | 2 | Se măsoară cu termometrul.
+    - viteza | 2 | Spune cât de repede se mișcă un corp.
+    - masa | 2 | Se măsoară cu cântarul.
+    - forța | 2 | Se măsoară cu dinamometrul.
+    - newtonul | 3 | Unitatea de măsură pentru forță.
+    - secunda | 3 | Unitatea de măsură pentru timp.
+    - kilogramul | 3 | Unitatea de măsură pentru masă.
+    - m/s | 3 | Unitatea de măsură pentru viteză.
+    - termometrul | 4 | Măsoară temperatura.
+    - cântarul | 4 | Măsoară masa.
+    - rigla | 4 | Măsoară lungimea.
+    - dinamometrul | 4 | Măsoară forța.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "O **mărime fizică** se poate măsura; trebuie să-i știi **simbolul, unitatea de măsură în SI, instrumentul** și, unde contează, orientarea."
+- "Mărimile din clasa a VI-a: **lungimea, aria, volumul, timpul, viteza, accelerația, masa, densitatea, forța, temperatura**."
+- "Unități în SI: **m, m², m³, s, m/s, m/s², kg, kg/m³, N, K**; instrumente: riglă, cronometru, cântar, **dinamometru**, termometru."
+- "Un **fenomen fizic** este o schimbare observabilă care nu transformă substanța: mișcarea, încălzirea, dilatarea, electrizarea, reflexia."
+- "Etapele studiului unui fenomen: **identificare, condiții, explicație, mărimea care îi măsoară intensitatea, efecte și legături**."
+greseli:
+- ["Viteza și mișcarea sunt același lucru.", "Mișcarea este fenomenul; viteza este mărimea care măsoară cât de repede se mișcă un corp."]
+- ["Forța se măsoară în kilograme.", "Forța se măsoară în newtoni (N); kilogramul este unitatea pentru masă."]
+- ["Dilatarea este o mărime fizică.", "Dilatarea este un fenomen; mărimea măsurată la ea ar fi lungimea sau volumul."]
+- ["Dinamometrul măsoară masa.", "Dinamometrul măsoară forța; masa se măsoară cu cântarul."]
+glosar:
+- [mărime fizică, "proprietate a corpurilor sau a fenomenelor care se poate măsura"]
+- [fenomen fizic, "schimbare observabilă din natură, în care substanțele nu se transformă în alte substanțe"]
+- [Sistemul Internațional, "sistemul de unități de măsură folosit în știință; prescurtat SI"]
+- [dinamometru, "instrument cu resort pentru măsurarea forțelor"]
+- [mensură, "vas gradat pentru măsurarea volumului lichidelor"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul I, lecția „Mărimi și fenomene fizice studiate” (mărimile și fenomenele din clasa a VI-a, etapele studiului unui fenomen)."
+- "[Romanian units of measurement](https://en.wikipedia.org/wiki/Romanian_units_of_measurement) (Wikipedia): măsurile vechi (oca) și adoptarea sistemului metric în 1864."
+- "[Kelvin](https://en.wikipedia.org/wiki/Kelvin) (Wikipedia): kelvinul, unitatea SI a temperaturii; 0 °C = 273,15 K."
+- "Desenele și laboratoarele sunt făcute special pentru această pagină."
+linkuri_subsol:
+- [etapele-experimentului.html, "Lecția următoare: Etapele realizării unui experiment"]
+intrebari:
+- {id: "fu1-m1", at: marimi, sec: marimi, t: mcq, q: "Unitatea de măsură în SI pentru masă este:", o: ["gramul", "kilogramul", "newtonul", "litrul"], a: 1, e: "În SI, masa se măsoară în kilograme (kg)."}
+- {id: "fu1-m2", at: marimi, sec: marimi, t: mcq, q: "Cu ce instrument se măsoară forța?", o: ["cântarul", "termometrul", "dinamometrul", "cronometrul"], a: 2, e: "Dinamometrul măsoară forța, în newtoni."}
+- {id: "fu1-m3", at: fenomene, sec: fenomene, t: tf, q: "Dilatarea este un fenomen fizic.", a: true, e: "Dilatarea este fenomenul în care un corp își mărește dimensiunile când se încălzește."}
+- {id: "fu1-m4", at: fenomene, sec: fenomene, t: mcq, q: "Care dintre următoarele este o mărime fizică?", o: ["reflexia", "încălzirea", "viteza", "electrizarea"], a: 2, e: "Viteza se măsoară și are unitate de măsură. Celelalte sunt fenomene."}
+- {id: "fu1-m5", at: etape, sec: etape, t: mcq, q: "Care etapă a studiului unui fenomen cere să găsești mărimea care îi măsoară intensitatea?", o: ["identificarea", "stabilirea mărimii fizice caracteristice", "explicarea", "enunțarea efectelor"], a: 1, e: "După explicare, stabilești mărimea fizică care măsoară intensitatea fenomenului."}
+- {id: "fu1-m6", at: etape, sec: etape, t: tf, q: "În 1864, România a adoptat sistemul metric.", a: true, e: "Sistemul metric a fost adoptat în 1864, pe vremea lui Cuza."}
+- {id: "fu1-m7", at: exersare, sec: exersare, t: match, q: "Potrivește cuvântul cu felul lui.", pairs: [["încălzirea", "fenomen"], ["densitatea", "mărime"], ["secunda", "unitate de măsură"], ["rigla", "aparat de măsură"]], e: "Fenomenul se petrece, mărimea se măsoară, unitatea spune în ce, aparatul măsoară."}
+- {id: "fu1-1", at: final, sec: marimi, t: mcq, q: "Unitatea de măsură în SI pentru forță este:", o: ["kilogramul", "newtonul", "metrul", "secunda"], a: 1, e: "Forța se măsoară în newtoni (N)."}
+- {id: "fu1-2", at: final, sec: marimi, t: match, q: "Potrivește mărimea cu instrumentul ei.", pairs: [["lungimea", "rigla"], ["masa", "cântarul"], ["timpul", "cronometrul"], ["forța", "dinamometrul"]], e: "Fiecare mărime are instrumentul ei de măsură."}
+- {id: "fu1-3", at: final, sec: marimi, t: tf, q: "Densitatea se măsoară în kg/m³.", a: true, e: "Densitatea este masa pe unitatea de volum: ρ = m / V, deci kg/m³ în SI."}
+- {id: "fu1-4", at: final, sec: fenomene, t: mcq, q: "Care dintre aceste fenomene este un fenomen termic?", o: ["umbra", "contracția", "electrizarea", "refracția"], a: 1, e: "Încălzirea, răcirea, dilatarea și contracția sunt fenomene termice."}
+- {id: "fu1-5", at: final, sec: fenomene, t: tf, q: "Viteza este un fenomen fizic.", a: false, e: "Viteza este o mărime fizică. Fenomenul este mișcarea."}
+- {id: "fu1-6", at: final, sec: etape, t: mcq, q: "Care este prima etapă în studiul unui fenomen?", o: ["explicarea lui", "identificarea lui", "măsurarea intensității", "enumerarea efectelor"], a: 1, e: "Mai întâi identifici fenomenul, apoi stabilești condițiile în care apare."}
+- {id: "fu1-7", at: final, sec: etape, t: mcq, q: "Umbra unui creion apare numai dacă există:", o: ["o sursă de lumină, un corp opac și un ecran", "doar o sursă de lumină", "doar un corp opac", "un corp transparent"], a: 0, e: "Fără sursă, fără corp opac sau fără ecran nu vezi umbra."}
+- {id: "fu1-8", at: final, sec: exersare, t: tf, q: "Kilogramul este un aparat de măsură.", a: false, e: "Kilogramul este o unitate de măsură; aparatul este cântarul."}

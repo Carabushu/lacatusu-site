@@ -1,0 +1,57 @@
+<div class="lab" id="lab-masoara">
+<h3>Laborator: măsoară de mai multe ori</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: calculează media</button></div>
+<svg viewBox="0 0 400 130" role="img" aria-label="Un creion de aproape 17,5 centimetri așezat lângă o riglă"></svg>
+<div class="tabs"><button data-act="go">Măsoară creionul</button><button data-act="reset">De la capăt</button></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Model simplificat: lungimea „adevărată” este 17,5 cm, iar fiecare măsurătoare greșește puțin, aleator (poziția ochiului, grosimea liniilor). Δx = |x − x mediu|.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-masoara'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), act = lab.querySelector('.tabs:not(.mod)');
+const f1 = x => (Math.round(x * 100) / 100).toString().replace('.', ',');
+const f2 = x => x.toFixed(2).replace('.', ',');
+const f1d = x => x.toFixed(1).replace('.', ',');
+let vals = [], mode = 'ex', sol = null;
+function draw() {
+  let s = '<rect x="30" y="40" width="350" height="34" rx="4" fill="#f4d58d" stroke="#b9892f" stroke-width="2"/><rect x="30" y="40" width="30" height="34" fill="#e07a5f"/><path d="M380 40 L398 57 L380 74Z" fill="#555"/>';
+  s += '<rect x="20" y="86" width="372" height="30" fill="#cfd8dc" stroke="#78909c"/>';
+  for (let i = 0; i <= 20; i++) { const x = 30 + i * 17.5; s += `<line x1="${x}" y1="86" x2="${x}" y2="${i % 5 ? 98 : 106}" stroke="#37474f" stroke-width="2"/>`; }
+  s += '<text x="30" y="30" font-size="16" fill="currentColor">0</text><text x="352" y="30" font-size="16" fill="currentColor">cm</text>';
+  svg.innerHTML = s;
+}
+function stats(v) {
+  const m = v.reduce((a, b) => a + b, 0) / v.length, d = v.map(x => Math.abs(x - m)), dm = d.reduce((a, b) => a + b, 0) / d.length;
+  return {m, d, dm};
+}
+function show() {
+  if (mode === 'ex') {
+    if (!vals.length) { out.textContent = 'Apasă „Măsoară creionul” de mai multe ori și urmărește cum se schimbă rezultatul.'; return; }
+    const st = stats(vals);
+    out.innerHTML = `<b>Tabelul datelor:</b> ${vals.map((x, i) => `x${i + 1} = ${f1d(x)} cm`).join(' · ')}<br><b>Media:</b> ${f2(st.m)} cm · <b>Δx mediu:</b> ${f2(st.dm)} cm<br><b>Rezultat:</b> x = ${f2(st.m)} ± ${f2(st.dm)} cm${vals.length >= 5 ? '<br><span style="color:var(--good)">Cu cât ai mai multe măsurători, cu atât media e mai sigură.</span>' : ''}`;
+  }
+}
+function newQ() {
+  vals = []; for (let i = 0; i < 5; i++) vals.push(Math.round((17.5 + (Math.floor(Math.random() * 7) - 3) * 0.1) * 10) / 10);
+  const m = stats(vals).m, opts = new Set([f2(m)]); [0.1, -0.1, 0.2].forEach(d => opts.add(f2(m + d)));
+  const arr = [...opts].sort(() => Math.random() - 0.5); sol = f2(m);
+  out.innerHTML = `Măsurători: ${vals.map(f1d).join(' · ')} cm. <b>Cât este media?</b><div class="tabs">${arr.map(o => `<button data-o="${o}">${o} cm</button>`).join('')}</div><div class="r"></div>`;
+  out.querySelectorAll('[data-o]').forEach(b => b.onclick = () => {
+    const ok = b.dataset.o === sol;
+    out.querySelector('.r').innerHTML = ok ? `<span style="color:var(--good)">✔ Corect! Suma împărțită la 5 dă ${sol} cm.</span> <button data-n>Altă serie</button>` : `<span style="color:var(--bad)">✘ Încearcă din nou: aduni cele 5 valori și împarți la 5.</span>`;
+    const n = out.querySelector('[data-n]'); if (n) n.onclick = newQ;
+  });
+}
+act.querySelectorAll('[data-act]').forEach(b => b.onclick = () => {
+  if (mode !== 'ex') return;
+  if (b.dataset.act === 'reset') vals = []; else if (vals.length < 8) vals.push(Math.round((17.5 + (Math.floor(Math.random() * 7) - 3) * 0.1) * 10) / 10);
+  show();
+});
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; act.style.display = mode === 'ex' ? '' : 'none';
+  if (mode === 'joc') newQ(); else { vals = []; show(); }
+}));
+draw(); show();
+}
+</script>
