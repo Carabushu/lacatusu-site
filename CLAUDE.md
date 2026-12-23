@@ -170,6 +170,8 @@ python3 tools/build.py
 - `invata-altfel/img/`: fotografii WebP (max ~700 px lățime), nume fără diacritice.
 - `invata-altfel/exerseaza.html`: exersarea; citește automat toate lecțiile din BANK.
 
+- **Detaliile skill-ului `lectie-invata-altfel`** stau în `docs/skill/` (index: `docs/skill/README.md`): lecție, pași, întrebări, verificare, animații, jocuri, 3D, biblioteci, imagini, limbi străine, teste, materie nouă, clasele I–IV. Skill-ul cere citirea lor; când schimbi o regulă, ține-le la zi.
+
 Lecțiile de referință: `continut/biologie-7/gustul.yaml` și `continut/chimie-7/atomul.yaml` (convertite din HTML, folosesc cheia `html`; lecțiile noi folosesc `md`, mult mai scurt).
 
 ## Reguli de conținut (cerute de Ciprian)
