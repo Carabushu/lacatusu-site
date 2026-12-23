@@ -1,0 +1,127 @@
+slug: evaluation-4-delf-a2
+titlu: "Évaluation 4 : entraînement au DELF A2"
+eticheta: "Limba franceză · Unitatea 8 · Evaluare 4"
+intrebare: "Cum te antrenezi pentru DELF A2 pe tema orașului, a călătoriilor și a naturii?"
+intro: "Pagina **Évaluation 4** din manual: antrenament pentru **DELF A2** cu temele **ieșire în oraș**, **fermă** și **Fête de la Nature**. Vezi ce cere fiecare probă și exersezi pe exemple scrise de noi."
+durata: cam 30 de minute
+descriere: "Antrenament DELF A2 în franceză, clasa a VII-a, tema orașului, a fermei și a Fête de la Nature: compréhension de l’oral, production orale, citire, e-mail de 80–90 de cuvinte, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🎬</text><text x="290" y="150" font-size="90" text-anchor="middle">🐖</text><text x="110" y="300" font-size="90" text-anchor="middle">🌳</text><text x="290" y="300" font-size="90" text-anchor="middle">✍️</text></svg>
+ghiceste:
+  intrebare: "Câte puncte are în total antrenamentul DELF din „Évaluation 4”?"
+  variante: "a) 100 · b) 25 · c) 50"
+  raspuns: |
+    **a) 100.** Patru probe a câte 25 de puncte.
+sectiuni:
+- id: oral
+  titlu: "Compréhension de l'oral"
+  toc: Ascultarea
+  md: |
+    Documentul 1 (12 p): o **conversație** în care doi prieteni se întâlnesc la cinema. Un exemplu scris de noi:
+
+    *— Jade : Salut Hugo ! Tu viens au cinéma samedi ?*
+    *— Hugo : Oui, avec plaisir ! Il y a une séance à 16 heures. — Jade : Parfait, je préfère cette séance. Je prends le métro et je descends à la station Centre. — Hugo : Moi, j'y vais à pied. Je t'attends devant l'entrée du cinéma. — Jade : Après le film, on peut manger une pizza. — Hugo : Bonne idée !*
+
+    **Întrebări tip:** *À quelle heure est la séance ?* (16 h) · *Comment Hugo va-t-il au cinéma ?* (à pied) · *Où l'attend-il ?* (devant l'entrée) · *Que font-ils après ?* (ils mangent une pizza).
+
+    Documentul 2 (9 p + 4 p): o **reclamă la radio** pentru o fermă pedagogică (în exemplul nostru inventat, *La ferme des Trois Chênes*): *Venez découvrir notre ferme ! Vous verrez des vaches, des moutons et des lapins. Visites tous les mercredis et samedis. Réservation conseillée.*
+
+    :::rezolvat Exemplu rezolvat: vrai ou faux ?
+    Afirmația: *La ferme est ouverte tous les jours.*
+    - Reclama spune: *tous les mercredis et samedis*.
+    - Deci nu în fiecare zi.
+    - Răspuns: **fals**.
+    :::
+
+    :::randul Rândul tău: câte puncte?
+    Documentul 1 are 12 p, documentul 2 are 9 p + 4 p. Câte puncte are proba de ascultare?
+    raspuns: 25
+    indiciu: 12 + 9 + 4.
+    rezolvare: 12 + 9 + 4 = **25** de puncte.
+    :::
+
+    [[lab delf4]]
+
+    [[mini]]
+- id: orale
+  titlu: "Production orale"
+  toc: Vorbitul
+  md: |
+    Interacțiune (25 p): îi pui colegului întrebări despre **orașul lui preferat**. Întrebările din manual (cu cuvintele noastre):
+
+    :::cards
+    **Quelle est ta ville préférée ?** Care e orașul tău preferat?
+    **Tu y vas souvent ?** Mergi des acolo?
+    **Pourquoi aimes-tu cette ville ?** De ce îți place?
+    **Comment te déplaces-tu ?** Cum te deplasezi? (*en bus, en métro, à pied*)
+    **Qu'est-ce que tu aimes faire le soir ?** Ce îți place să faci seara?
+    :::
+
+    Răspuns-model: *Ma ville préférée, c'est Paris. J'y vais une fois par an. J'aime l'ambiance et les monuments. Je me déplace en métro ou à pied. Le soir, j'aime me promener au bord de la Seine.*
+
+    [[mini]]
+- id: ecrits
+  titlu: "Compréhension des écrits : Fête de la Nature"
+  toc: Citirea
+  md: |
+    Textul (scris de noi, cu fapte verificate): *La Fête de la Nature a lieu chaque année en mai, pendant cinq jours. Elle existe en France depuis 2007. Des associations, des écoles et des mairies organisent des milliers d'animations à la campagne et en ville. Pour faire partie de la fête, une activité doit se dérouler dans la nature, être gratuite et ouverte à tous.*
+
+    **Întrebări tip (25 p):** *Quand a lieu la fête ?* (în mai) · *Combien de jours dure-t-elle ?* (cinci) · *Depuis quand existe-t-elle en France ?* (2007) · *Qui peut participer ?* (toată lumea) · *Quelles conditions pour les activités ?* (în natură, gratuite, deschise tuturor).
+
+    :::test
+    Manualul adaugă că sărbătoarea e legată de **22 mai** (Ziua Internațională a Biodiversității) și că a fost preluată în Elveția și în Țările de Jos; la test scrii ce spune textul.
+    ---
+    Site-ul oficial francez confirmă **începutul din 2007**, durata de **5 zile** și regula **gratuit și deschis tuturor**; despre alte țări nu spune nimic. Pentru fapte despre alte țări, caută o sursă separată.
+    :::
+
+    **Strategie:** citești întâi textul pentru sens general, apoi întrebările, apoi cauți fiecare răspuns în text.
+
+    [[mini]]
+- id: ecrite
+  titlu: "Production écrite"
+  toc: Scrisul
+  md: |
+    Cerința (25 p): vrei să participi la Fête de la Nature; imaginezi o activitate și o descrii în **80–90 de cuvinte**. Un model scris de noi:
+
+    *Pour la Fête de la Nature, je propose une promenade dans le parc de notre ville. Nous nous retrouvons samedi à dix heures devant l'entrée. D'abord, nous observons les arbres et les oiseaux. Ensuite, nous ramassons les papiers par terre. Enfin, nous mangeons un pique-nique sur l'herbe. L'activité est gratuite et ouverte à tous. Apportez de bonnes chaussures et une bouteille d'eau ! J'espère que vous viendrez nombreux.*
+
+    **Structura:** titlul activității → **când și unde** → **ce faceți** (*d'abord, ensuite, enfin*) → **informații practice** → formulă de încheiere.
+
+    [[mini]]
+pe_scurt:
+- "Fiecare probă are **25 de puncte**; în total **100**."
+- "Ascultare: **12 + 9 + 4**; citești întrebările **înainte**."
+- "Vorbit: întrebări despre **orașul preferat**: **Pourquoi ? Comment ? Quand ?**"
+- "Fête de la Nature: **din 2007**, **5 zile**, **gratuită și deschisă tuturor**."
+- "Scris: **80–90 de cuvinte**, **d'abord, ensuite, enfin**."
+greseli:
+- ["Je suis allé à pied (cu trenul)", "*à pied* = pe jos"]
+- ["Nous nous retrouvons à dix heures de samedi", "*samedi à dix heures*"]
+- ["Parce je veux", "*Parce **que** je veux*"]
+glosar:
+- ["une séance", "o reprezentație (la cinema)"]
+- ["une ferme", "o fermă"]
+- ["une réservation", "o rezervare"]
+- ["gratuit", "gratuit"]
+- ["se retrouver", "a se întâlni"]
+- ["une animation", "o activitate de animație"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 8, „Évaluation 4 – Entraînement au DELF A2”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+- "[Fête de la Nature](https://fetedelanature.com) (site oficial): din 2007, cinci zile, activități gratuite și deschise tuturor."
+- "[DELF A2](https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2) (France Éducation international): patru competențe, notate fiecare din 25."
+linkuri_subsol:
+- ["bilan-2.html", "Lecția anterioară: Bilan 2"]
+- ["teste-u8.html", "Teste recapitulative cu notă"]
+intrebari:
+- {"id": "f8x-m1", "at": "oral", "sec": "oral", "t": "mcq", "q": "La documentul 1, ce faci întâi?", "o": ["citești întrebările", "scrii eseul", "pleci", "dormi"], "a": 0, "e": "Întrebările."}
+- {"id": "f8x-m2", "at": "oral", "sec": "oral", "t": "tf", "q": "Proba de ascultare are 25 de puncte.", "a": true, "e": "12 + 9 + 4."}
+- {"id": "f8x-m3", "at": "orale", "sec": "orale", "t": "mcq", "q": "„Comment te déplaces-tu ?” cere:", "o": ["mijlocul de transport", "prețul", "ora", "numele"], "a": 0, "e": "Cum te deplasezi."}
+- {"id": "f8x-m4", "at": "ecrits", "sec": "ecrits", "t": "mcq", "q": "Fête de la Nature durează:", "o": ["cinci zile", "o zi", "o lună", "un an"], "a": 0, "e": "Cinci."}
+- {"id": "f8x-1", "at": "final", "sec": "oral", "t": "mcq", "q": "„À pied” înseamnă:", "o": ["pe jos", "cu metroul", "cu mașina", "cu avionul"], "a": 0, "e": "À pied."}
+- {"id": "f8x-2", "at": "final", "sec": "oral", "t": "mcq", "q": "Reclama la fermă: vizite:", "o": ["miercurea și sâmbăta", "în fiecare zi", "doar duminica", "niciodată"], "a": 0, "e": "Mercredis et samedis."}
+- {"id": "f8x-3", "at": "final", "sec": "orale", "t": "mcq", "q": "„Qu'est-ce que tu aimes faire le soir ?” cere:", "o": ["ce faci seara", "unde locuiești", "cât costă", "cine ești"], "a": 0, "e": "Seara."}
+- {"id": "f8x-4", "at": "final", "sec": "ecrits", "t": "tf", "q": "Fête de la Nature există în Franța din 2007.", "a": true, "e": "2007."}
+- {"id": "f8x-5", "at": "final", "sec": "ecrits", "t": "mcq", "q": "Condițiile pentru o activitate:", "o": ["în natură, gratuită, deschisă tuturor", "doar pentru adulți", "cu plată", "în interior"], "a": 0, "e": "Trei condiții."}
+- {"id": "f8x-6", "at": "final", "sec": "ecrite", "t": "mcq", "q": "Cât de lung e textul cerut?", "o": ["80–90 de cuvinte", "5 cuvinte", "500 de cuvinte", "o pagină"], "a": 0, "e": "80–90."}
+- {"id": "f8x-7", "at": "final", "sec": "ecrite", "t": "mcq", "q": "Cum ordonezi acțiunile într-o descriere?", "o": ["d'abord, ensuite, enfin", "hier, demain, jamais", "oui, non, peut-être", "parce que, car, donc"], "a": 0, "e": "D'abord."}
+- {"id": "f8x-8", "at": "final", "sec": "ecrite", "t": "tf", "q": "O descriere de activitate trebuie să spună când și unde.", "a": true, "e": "Informații practice."}
