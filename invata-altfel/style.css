@@ -296,3 +296,9 @@ a,button,summary,input,select,label,[role=button]{touch-action:manipulation}
 @keyframes conf{to{transform:translate(var(--dx),220px) rotate(540deg);opacity:0}}
 @media (max-width:480px){.seif{width:88px}.mis-h{font-size:16px}}
 @media (prefers-reduced-motion:reduce){.conf{display:none}}
+
+/* Planul „Am test” (plan.js): cardul de pe prima pagină și de pe cuprinsuri */
+.plan-card a{display:block;text-decoration:none;color:var(--ink);background:var(--soft);border-left:5px solid var(--acc2);border-radius:10px;padding:12px 16px;margin:16px 0}
+.plan-card small{display:block;color:var(--mute);font-size:14px}
+.plan-card b{font-size:18px}
+.tbtns a.btn{display:inline-flex;align-items:center;text-decoration:none}

@@ -326,20 +326,31 @@ def subject_page(M, lessons, tests=None, mdir_name=''):
     style = '<style>\n.units{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:28px 0}\n.unit{background:var(--soft);border-radius:10px;padding:18px 20px;border-top:4px solid var(--acc)}\n.unit h2{font-size:22px;margin:0 0 .5em}\n.unit .un{margin:0 0 4px;font-size:14px;color:var(--mute)}\n.unit ul{list-style:none;padding:0;margin:0}\n.unit li{margin-bottom:.6em}\n.unit li a{font-size:17px}\n.unit li.tl{border-top:1px solid var(--line);padding-top:.6em;margin-top:.8em}\n.lucru{grid-column:1/-1;color:var(--mute);margin:0}\n</style>\n'
     t = f'{M["nume"]} clasa {M["clasa_text"]}'
     return (HEAD.format(title=esc(t + ' – lecții interactive după manual | Învață altfel'), desc=esc(f'Lecții de {M["nume"].lower()} pentru clasa {M["clasa_text"]}, explicate pe înțeles, după programa școlară.'), extra=style) + GEN +
-            f'<body class="{M["clasa_css"]}">\n<header class="top"><div class="wrap"><a href="../index.html">Învață altfel</a><nav><a href="../exerseaza.html">Exersează</a><a href="../index.html">Alte materii</a></nav></div></header>\n'
+            f'<body class="{M["clasa_css"]}">\n<header class="top"><div class="wrap"><a href="../index.html">Învață altfel</a><nav><a href="../exerseaza.html">Exersează</a><a href="../plan.html?m={esc(mdir_name)}">Am test</a><a href="../index.html">Alte materii</a></nav></div></header>\n'
             f'<section class="hero" style="background:{M["culoare"]}"><div class="wrap" style="grid-template-columns:minmax(0,1fr)">\n<div><p style="font-size:15px;margin-bottom:.4em">Învață altfel · clasa {esc(M["clasa_text"])}</p><h1>{esc(M["nume"])}</h1><p style="margin:0">{esc(M["descriere"])}</p></div>\n</div></section>\n'
             f'<main><div class="wrap" style="display:block" data-indice="{esc(mdir_name)}" data-baza="../">\n<div class="due-banner" hidden><span>Ai <b></b> de repetat azi.</span><a href="../exerseaza.html">Exersează acum</a></div>\n'
-            f'<div class="continua" hidden></div>\n{CAUTA_HTML.format(ex=esc(M["nume"].lower()))}'
+            f'<div class="continua" hidden></div>\n<div class="plan-card" data-baza="../" data-m="{esc(mdir_name)}"></div>\n{CAUTA_HTML.format(ex=esc(M["nume"].lower()))}'
             f'<div class="units">{rows}</div>\n<p class="src">Unitățile urmează ordinea din manualul de clasa {esc(M["clasa_text"])}. Lecțiile noi apar aici pe măsură ce sunt gata. Bifele și notele rămân doar pe acest dispozitiv.</p>\n</div></main>\n'
-            '<footer><div class="wrap">Învață altfel · <a href="../index.html">Toate materiile</a> · <a href="../../index.html">lacatusu.com</a></div></footer>\n<script src="../intrebari.js"></script>\n<script src="../quiz.js"></script>\n<script src="../cautare.js"></script>\n<script src="../progres.js"></script>\n</body>\n</html>\n')
+            '<footer><div class="wrap">Învață altfel · <a href="../index.html">Toate materiile</a> · <a href="../../index.html">lacatusu.com</a></div></footer>\n<script src="../intrebari.js"></script>\n<script src="../quiz.js"></script>\n<script src="../cautare.js"></script>\n<script src="../progres.js"></script>\n<script src="../plan.js"></script>\n</body>\n</html>\n')
 
 CAUTA_HTML = '''<form class="cauta" role="search"><label for="cauta-q">Caută o lecție sau un termen</label><input id="cauta-q" type="search" placeholder="de ex. {ex}" autocomplete="off" enterkeyhint="search"><ul class="rez" hidden aria-live="polite"></ul></form>\n'''
+
+def unitati_index(subjects):
+    """invata-altfel/unitati.js: materiile, unitățile și lecțiile în ordinea din manual, pentru planul „Am test” (plan.html)."""
+    out = []
+    for dname, M, lessons, unit_of, tests in subjects:
+        us = []
+        for n, u in sorted(enumerate(M['unitati'], 1), key=lambda x: not x[1].get('sus')):
+            ls = [[s, lessons[s]['titlu']] for s in u.get('lectii', []) if s in lessons]
+            if ls: us.append({'k': f'{dname}-u{n}', 'e': u.get('eticheta') or f'Unitatea {n}', 't': u['titlu'], 'teste': tests.get(n, 0), 'l': ls})
+        out.append({'m': dname, 'n': M['nume'], 'css': M['clasa_css'], 'u': us})
+    return 'window.UNITATI = ' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\n'
 
 def cautare_index(subjects):
     """invata-altfel/cautare.js: indexul static pentru căutare și progres (lecții: titlu, întrebarea „Tu ce crezi?”, termenii din glosar)."""
     clean = lambda t: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>|[*_`]', '', html.unescape(str(t)))).strip()
     lect = []
-    for dname, M, lessons, unit_of in subjects:
+    for dname, M, lessons, unit_of, _ in subjects:
         for slug, L in lessons.items():
             lect.append({'s': slug, 'm': dname, 'n': M['nume'], 'u': unit_of.get(slug, 0), 't': clean(L['titlu']),
                          'i': clean(L['intrebare']), 'c': clean(L['ghiceste']['intrebare']), 'g': [clean(a) for a, _ in L['glosar']]})
@@ -519,11 +530,12 @@ def main():
             if unit_of.get(slug): bank[slug]['unit'] = f'{mdir.name}-u{unit_of[slug]}'
             print('lecție:', out.relative_to(ROOT))
         (OUT / mdir.name / 'index.html').write_text(subject_page(M, lessons, tests, mdir.name))
-        subjects.append((mdir.name, M, lessons, unit_of))
+        subjects.append((mdir.name, M, lessons, unit_of, tests))
         print('materie:', mdir.name)
     (OUT / 'intrebari.js').write_text('/* Generat de tools/build.py din fișierele YAML din continut. Nu edita direct.\n   Id-urile întrebărilor nu se schimbă niciodată: de ele depinde repetarea salvată pe dispozitivele elevilor. */\nwindow.BANK = ' + json.dumps(bank, ensure_ascii=False, indent=1) + ';\nwindow.TESTE = ' + json.dumps(alltests, ensure_ascii=False) + ';\n')
     print('intrebari.js:', len(ids), 'întrebări')
     (OUT / 'cautare.js').write_text('/* Generat de tools/build.py. Index pentru căutare și progres. Nu edita direct. */\n' + cautare_index(subjects))
+    (OUT / 'unitati.js').write_text('/* Generat de tools/build.py. Unitățile și lecțiile, pentru planul „Am test”. Nu edita direct. */\n' + unitati_index(subjects))
     import statistici
     import seo
     seo.ruleaza()  # sitemap.xml, robots.txt, canonical + Open Graph (pentru Google Search Console)

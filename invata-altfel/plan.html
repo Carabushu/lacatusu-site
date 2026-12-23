@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Am test: plan de recapitulare pe zile, clasa a VII-a | Învață altfel</title>
+<meta name="description" content="Ai un test în curând? Alegi materia, lecțiile și ziua testului, iar recapitularea se împarte pe zile, 10–30 de minute pe zi, cu accent pe ce știi mai puțin. Pentru clasa a VII-a, gratuit, fără cont.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+#pl{padding:28px 0 40px;max-width:760px}
+#pl h1{margin-bottom:.3em}
+#pl h2{font-size:22px;margin:1.6em 0 .5em}
+#pl [hidden]{display:none!important}
+#pl .al{display:flex;flex-wrap:wrap;gap:8px}
+#pl .al button{font:inherit;font-size:16px;padding:10px 16px;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+#pl .al button[aria-pressed=true]{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc);background:color-mix(in srgb,var(--acc) 10%,transparent);font-weight:700}
+#pl .un{border:1px solid var(--line);border-radius:10px;margin:0 0 8px;padding:4px 14px}
+#pl .un label{display:flex;gap:12px;align-items:center;min-height:44px;cursor:pointer}
+#pl .un input{flex:none;width:22px;height:22px;accent-color:var(--acc)}
+#pl .un small{display:block;color:var(--mute);font-size:14px}
+#pl .un details,#pl .set{background:none;border-radius:0;padding:0;margin:0}
+#pl .un summary{font-weight:400;color:var(--mute);font-size:15px;min-height:44px;display:flex;align-items:center;cursor:pointer;text-decoration:underline}
+#pl .un details label{font-size:16px}
+#pl input[type=date]{font:inherit;font-size:17px;min-height:48px;padding:8px 12px;border-radius:8px;border:2px solid var(--line);background:var(--bg);color:var(--ink);margin-top:10px;max-width:100%;box-sizing:border-box}
+#pl .er{color:var(--bad);font-weight:600;min-height:1.5em;margin:.6em 0 0}
+#pl .sub{color:var(--mute);margin:0 0 .6em}
+#pl .azi{list-style:none;margin:0;padding:0}
+#pl .azi>li{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:0 0 10px}
+#pl .azi .bf{flex:none;width:28px;height:28px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-weight:700;font-size:16px}
+#pl .azi .f .bf{background:var(--good);border-color:var(--good);color:var(--bg)}
+#pl .azi .tx{flex:1;min-width:0}
+#pl .azi b{display:block;font-size:18px;line-height:1.3}
+#pl .azi p{margin:.2em 0 0;color:var(--mute);font-size:15px}
+#pl .azi .tbtns{margin:.7em 0 0}
+#pl .azi .f b{font-weight:400}
+#pl .zl{width:100%;border-collapse:collapse}
+#pl .zl th,#pl .zl td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-top:1px solid var(--line)}
+#pl .zl th{font-weight:600;white-space:nowrap;width:1%}
+#pl .zl .tz{color:var(--acc);font-weight:700}
+#pl .nx{display:none}
+#pl .gata{background:var(--soft);border-left:4px solid var(--good);border-radius:0 8px 8px 0;padding:12px 16px}
+#pl .set{border-top:1px solid var(--line);margin-top:2em;padding-top:.6em}
+#pl .un details{margin-left:34px}
+#pl .set summary{min-height:44px;display:flex;align-items:center;cursor:pointer}
+</style>
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/plan.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/plan.html">
+<meta property="og:title" content="Am test: plan de recapitulare pe zile, clasa a VII-a | Învață altfel">
+<meta property="og:description" content="Ai un test în curând? Alegi materia, lecțiile și ziua testului, iar recapitularea se împarte pe zile, 10–30 de minute pe zi, cu accent pe ce știi mai puțin. Pentru clasa a VII-a, gratuit, fără cont.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel</a><nav><a href="index.html">Materii</a><a href="exerseaza.html">Exersează</a><a href="plan.html">Am test</a></nav></div></header>
+<main><div class="wrap" style="display:block"><div id="pl" class="txt" tabindex="-1"><h1>Am test</h1><noscript><p>Planul are nevoie de JavaScript. Fără el, poți deschide lecțiile de la <a href="index.html">Materii</a>.</p></noscript></div></div></main>
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile</a></div></footer>
+<script src="intrebari.js"></script>
+<script src="quiz.js"></script>
+<script src="unitati.js"></script>
+<script src="plan.js"></script>
+<script>
+{
+const el = document.getElementById('pl'), P = Plan, esc = P.esc, U = window.UNITATI;
+const css0 = [...new Set(U.map(m => m.css))];
+const culoare = c => { document.body.classList.remove(...css0); if (c) document.body.classList.add(c); };
+const data = z => new Date(z + 'T12:00').toLocaleDateString('ro-RO', {weekday: 'long', day: 'numeric', month: 'long'});
+const sus = () => { scrollTo(0, 0); el.focus({preventScroll: true}); };
+let inIntrebari = false, laFinal = null;
+document.addEventListener('quiz-final', e => { if (laFinal) { const f = laFinal; laFinal = null; f(e.detail); } });
+
+/* ---------- 1. Formularul ---------- */
+function formular() {
+  inIntrebari = false;
+  const par = new URLSearchParams(location.search), F = {m: U.find(m => m.m === par.get('m')) || null, min: 20};
+  el.innerHTML = `<h1>Ai un test? Fă-ți un plan</h1>
+<p class="sub">Spui ce intră la test și când e. Recapitularea se împarte pe zile, iar lecțiile pe care le știi mai puțin primesc mai mult timp.</p>
+<h2 id="h-m">La ce materie?</h2><div class="al" id="f-m" role="group" aria-labelledby="h-m">${U.map(m => `<button type="button" data-m="${m.m}">${esc(m.n)}</button>`).join('')}</div>
+<div id="f-u" hidden><h2 id="h-u">Ce intră la test?</h2><div role="group" aria-labelledby="h-u"></div></div>
+<h2 id="h-d">Când e testul?</h2><div class="al" id="f-z" role="group" aria-labelledby="h-d">${[[1, 'Mâine'], [3, 'Peste 3 zile'], [5, 'Peste 5 zile'], [7, 'Peste o săptămână']].map(([n, t]) => `<button type="button" data-n="${n}">${t}</button>`).join('')}</div>
+<input type="date" id="f-d" aria-label="Data testului" min="${P.plus(P.zi(), 1)}" max="${P.plus(P.zi(), 60)}">
+<h2 id="h-t">Cât timp ai pe zi?</h2><div class="al" id="f-t" role="group" aria-labelledby="h-t">${[10, 20, 30].map(n => `<button type="button" data-n="${n}">${P.minute(n)}</button>`).join('')}</div>
+<p class="er" role="alert"></p>
+<div class="tbtns"><button class="btn" id="f-ok" type="button">Continuă</button></div>
+<p class="src">Planul se păstrează doar pe acest dispozitiv, fără cont. Site-ul nu poate trimite notificări: intră în fiecare zi ca să vezi ce ai de făcut.</p>`;
+  const $ = s => el.querySelector(s), er = $('.er'), d = $('#f-d');
+  const apasa = (g, f) => g.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', f(b)));
+  const materie = () => {
+    apasa($('#f-m'), b => !!F.m && b.dataset.m === F.m.m);
+    culoare(F.m && F.m.css);
+    $('#f-u').hidden = !F.m;
+    if (!F.m) return;
+    $('#f-u>div').innerHTML = F.m.u.map((u, i) => `<div class="un"><label><input type="checkbox" data-u="${i}"><span><small>${esc(u.e)}</small>${esc(u.t)}</span></label><details><summary>Alege doar unele lecții</summary>${u.l.map(([s, t]) => `<label><input type="checkbox" data-s="${s}">${esc(t)}</label>`).join('')}</details></div>`).join('');
+  };
+  const zi = () => apasa($('#f-z'), b => d.value === P.plus(P.zi(), +b.dataset.n));
+  const min = () => apasa($('#f-t'), b => +b.dataset.n === F.min);
+  $('#f-m').onclick = e => { const b = e.target.closest('button'); if (b) { F.m = U.find(m => m.m === b.dataset.m); er.textContent = ''; materie(); } };
+  $('#f-u').onchange = e => {
+    const x = e.target, un = x.closest('.un'), u = un.querySelector('[data-u]'), ls = [...un.querySelectorAll('[data-s]')];
+    if (x === u) ls.forEach(l => { l.checked = u.checked; });
+    const n = ls.filter(l => l.checked).length;
+    u.checked = n === ls.length; u.indeterminate = n > 0 && n < ls.length;
+    er.textContent = '';
+  };
+  $('#f-z').onclick = e => { const b = e.target.closest('button'); if (b) { d.value = P.plus(P.zi(), +b.dataset.n); er.textContent = ''; zi(); } };
+  d.onchange = () => { er.textContent = ''; zi(); };
+  $('#f-t').onclick = e => { const b = e.target.closest('button'); if (b) { F.min = +b.dataset.n; min(); } };
+  $('#f-ok').onclick = () => {
+    const sl = [...el.querySelectorAll('[data-s]:checked')].map(x => x.dataset.s);
+    const D = d.value ? P.dif(P.zi(), d.value) : 0;
+    er.textContent = !F.m ? 'Alege materia.' : !sl.length ? 'Alege cel puțin o unitate sau o lecție.' : !(D >= 1) ? 'Alege ziua testului, începând de mâine.' : D > 60 ? 'Alege o zi din următoarele două luni.' : '';
+    if (er.textContent) return;
+    if (!P.scrie(P.nou(F.m, sl, d.value, F.min))) { er.textContent = 'Browserul nu lasă site-ul să salveze planul. Ieși din modul privat și mai încearcă.'; return; }
+    arata(); sus();
+  };
+  materie(); zi(); min();
+}
+
+/* ---------- 2. Proba ---------- */
+function ecranProba(p) {
+  culoare(p.css); inIntrebari = false;
+  const it = P.proba(p);
+  el.innerHTML = `<h1>Întâi, ce știi deja?</h1>
+<p>Răspunde la ${it.length} întrebări din lecțiile alese, fără să te uiți în caiet. Nu primești notă: planul află astfel unde să insiste.</p>
+<div class="tbtns"><button class="btn" id="p-da" type="button">Începe proba</button><button class="btn alt" id="p-nu" type="button">Sari peste probă</button></div><div id="p-q"></div>`;
+  el.querySelector('#p-nu').onclick = () => { P.dupaProba(p, null); P.scrie(p); arata(); sus(); };
+  el.querySelector('#p-da').onclick = () => {
+    el.querySelector('.tbtns').remove(); inIntrebari = true;
+    const q = el.querySelector('#p-q');
+    laFinal = r => { P.dupaProba(p, r.rasp); P.scrie(p); inIntrebari = false; continua(q, 'Vezi planul'); };
+    Q.render(q, it, {score: true, number: true, external: true, devreme: true});
+  };
+}
+function continua(q, text) {
+  q.insertAdjacentHTML('beforeend', `<div class="tbtns"><button class="btn" type="button" id="q-gata">${text}</button></div>`);
+  const b = q.querySelector('#q-gata');
+  b.onclick = () => { arata(); sus(); };
+  b.scrollIntoView({block: 'nearest'});
+}
+
+/* ---------- 3. Planul ---------- */
+const lectieDe = (p, s) => p.l.find(l => l.s === s) || {t: '', url: 'index.html'};
+function sarcina(p, s, i) {
+  const l = s.t === 'lectie' ? lectieDe(p, s.s) : null;
+  const [t, d, btn] = s.t === 'lectie' ? [l.t, s.sc ? 'Citește „Pe scurt”, apoi fă „Verifică-te”.' : 'Citește „Pe scurt”, încearcă laboratorul, apoi fă „Verifică-te”. Ce nu e clar recitești în lecție.', `<a class="btn" href="${esc(l.url)}#pescurt">Deschide lecția</a>`]
+    : s.t === 'test' ? ['Test cu notă', `Testul ${s.nr} din unitatea ${s.u}, ca la școală.`, `<a class="btn" href="${esc(s.url)}">Dă testul</a>`]
+    : s.t === 'simulare' ? ['Test de probă', '10 întrebări din toate lecțiile alese, cu notă.', '<button class="btn" type="button" data-q>Dă testul</button>']
+    : s.t === 'greseli' ? ['Ce ai greșit până acum', `${s.n} întrebări, întâi cele la care ai greșit.`, '<button class="btn" type="button" data-q>Începe</button>']
+    : [`${s.n} întrebări din ce ai văzut deja`, 'Încearcă să răspunzi din memorie.', '<button class="btn" type="button" data-q>Începe</button>'];
+  return `<li data-i="${i}"${s.f ? ' class="f"' : ''}><span class="bf" aria-hidden="true">${s.f ? '✓' : i + 1}</span><div class="tx"><b>${esc(t)}${s.f ? '<span class="sr"> (făcut)</span>' : ''}</b>${s.f ? (s.nota ? `<p>Nota ${s.nota}</p>` : '') : `<p>${esc(d)} Cam ${P.minute(s.min)}.</p><div class="tbtns">${btn}${s.t === 'lectie' ? '<button class="btn alt" type="button" data-f>Am făcut-o</button>' : ''}</div>`}</div></li>`;
+}
+function rezumat(p, z) {
+  if (!z.s.length) return 'Liber';
+  return z.s.map(s => esc(P.nume(p, s))).join(', ').replace(/^./, c => c.toUpperCase()) + ` <span style="color:var(--mute)">· cam ${P.minute(z.s.reduce((a, s) => a + s.min, 0))}</span>`;
+}
+function arata() {
+  const st = P.laZi();
+  inIntrebari = false; laFinal = null;
+  if (!st) return formular();
+  const {p, D} = st;
+  culoare(p.css);
+  if (D < 0) {
+    el.innerHTML = `<h1>Testul la ${esc(p.n.toLowerCase())} a trecut</h1><p>Întrebările la care ai răspuns rămân la <a href="exerseaza.html">Exersează</a>, ca să nu uiți materia până la următorul test.</p><div class="tbtns"><button class="btn" type="button" id="z-nou">Fă un plan nou</button></div>`;
+    el.querySelector('#z-nou').onclick = () => { P.sterge(); history.replaceState(null, '', 'plan.html'); formular(); sus(); };
+    return;
+  }
+  if (D === 0) {
+    el.innerHTML = `<h1>Azi e testul la ${esc(p.n.toLowerCase())}</h1><p>Azi nu mai învăța nimic nou. Dacă ai câteva minute, uită-te peste „Pe scurt”:</p><ul>${[...p.l].sort((a, b) => a.niv - b.niv).slice(0, 5).map(l => `<li><a href="${esc(l.url)}#pescurt">${esc(l.t)}</a></li>`).join('')}</ul><p><b>Succes!</b></p>${setari(p)}`;
+    return legaSetari(p);
+  }
+  if (!p.proba) { ecranProba(p); el.insertAdjacentHTML('beforeend', setari(p)); return legaSetari(p); }
+  const S = st.azi.s, ram = S.filter(s => !s.f), viit = st.zile.slice(1), slabe = p.l.filter(l => !l.ok && l.niv === 0).length, stiute = p.l.filter(l => l.ok || l.niv === 2).length;
+  el.innerHTML = `<h1>Testul la ${esc(p.n.toLowerCase())} ${P.cand(D)}</h1>
+<p class="sub">${esc(data(p.data).replace(/^./, c => c.toUpperCase()))}. ${stiute ? `Știi bine ${stiute} din ${p.l.length} ${p.l.length === 1 ? 'lecție' : 'lecții'}` : `Ai ${p.l.length === 1 ? 'o lecție' : p.l.length + (p.l.length >= 20 ? ' de' : '') + ' lecții'} de recapitulat`}${slabe && stiute ? `, iar la ${slabe} mai ai de lucru` : ''}.</p>
+${p.refacut === P.zi() ? '<p class="gata">Planul s-a refăcut din ce a rămas. Continuă de aici.</p>' : ''}
+<h2>Azi${ram.length ? `, cam ${P.minute(ram.reduce((a, s) => a + s.min, 0))}` : ''}</h2>
+<ol class="azi">${S.map((s, i) => sarcina(p, s, i)).join('')}</ol>
+${ram.length ? '' : `<p class="gata"><b>Gata pe azi.</b> ${D > 1 ? 'Revino mâine: o pauză de o zi te ajută să ții minte.' : 'Culcă-te devreme. Mult succes mâine!'}</p>`}
+<h2>Zilele următoare</h2>
+<table class="zl"><tbody>${viit.map(z => `<tr><th scope="row">${esc(z.x === D - 1 ? 'mâine' : new Date(z.zi + 'T12:00').toLocaleDateString('ro-RO', {weekday: 'short', day: 'numeric', month: 'short'}))}</th><td>${rezumat(p, z)}</td></tr>`).join('')}<tr class="tz"><th scope="row" class="tz">${esc(D === 1 ? 'mâine' : new Date(p.data + 'T12:00').toLocaleDateString('ro-RO', {weekday: 'short', day: 'numeric', month: 'short'}))}</th><td class="tz">Testul</td></tr></tbody></table>
+<p class="src">Planul se schimbă în fiecare zi, după ce ai făcut și unde ai greșit.</p>
+${st.rest.length ? `<h2>Dacă mai ai timp</h2><p class="sub">Nu încap în plan până la test:</p><ul>${st.rest.map(l => `<li><a href="${esc(l.url)}#pescurt">${esc(l.t)}</a></li>`).join('')}</ul>` : ''}
+<div id="z-q"></div>${setari(p)}`;
+  legaSetari(p);
+  el.querySelector('.azi').onclick = e => {
+    const b = e.target.closest('button'); if (!b) return;
+    const i = +b.closest('li').dataset.i, s = p.azi.s[i];
+    if (b.hasAttribute('data-f')) {
+      const l = lectieDe(p, s.s); s.f = 1; l.ok = 1; P.scrie(p); arata(); return;
+    }
+    intreaba(p, i);
+  };
+}
+function intreaba(p, i) {
+  const s = p.azi.s[i], sim = s.t === 'simulare', it = sim ? P.simulare(p, s.n) : P.alege(p, s.n);
+  inIntrebari = true;
+  el.innerHTML = `<h1>${sim ? 'Test de probă' : s.t === 'greseli' ? 'Ce ai greșit până acum' : 'Din ce ai văzut deja'}</h1><p>Răspunde din memorie, apoi citește explicația.</p><div id="p-q"></div><div class="tbtns"><button class="btn alt" type="button" id="q-inapoi">Înapoi la plan</button></div>`;
+  el.querySelector('#q-inapoi').onclick = () => { arata(); sus(); };
+  const q = el.querySelector('#p-q');
+  laFinal = r => {
+    s.f = 1; inIntrebari = false;
+    const gr = [...new Set(r.rasp.filter(x => !x.ok).map(x => x.lid))];
+    if (sim) { s.nota = Math.round(1 + 9 * r.good / r.total); p.t.push({k: 'proba', nota: s.nota, zi: p.azi.zi}); P.gresite(p, gr); q.querySelector('.score').insertAdjacentHTML('beforeend', ` Nota ${s.nota}.`); }
+    else P.dupaIntrebari(p, r.rasp);
+    P.scrie(p); el.querySelector('#q-inapoi').parentNode.remove(); continua(q, 'Înapoi la plan');
+  };
+  Q.render(q, it, {score: true, number: true, external: true, devreme: true});
+  sus();
+}
+
+/* ---------- Setări: data, timpul, ștergerea ---------- */
+function setari(p) {
+  return `<details class="set"><summary>Schimbă planul</summary>
+<p><label>Testul s-a mutat? <br><input type="date" id="s-d" value="${p.data}" min="${P.plus(P.zi(), 1)}" max="${P.plus(P.zi(), 60)}"></label></p>
+<p id="s-tl" style="margin-bottom:.4em">Timp pe zi</p><div class="al" id="s-t" role="group" aria-labelledby="s-tl">${[10, 20, 30].map(n => `<button type="button" data-n="${n}" aria-pressed="${n === p.min}">${P.minute(n)}</button>`).join('')}</div>
+<div class="tbtns"><button class="btn alt" type="button" id="s-x">Șterge planul</button></div></details>`;
+}
+function legaSetari(p) {
+  // o schimbare reface ziua de azi, dar păstrează ce e deja făcut
+  const refa = () => { P.schimba(p); arata(); };
+  const d = el.querySelector('#s-d');
+  d.onchange = () => { const D = d.value ? P.dif(P.zi(), d.value) : 0; if (D >= 1 && D <= 60) { p.data = d.value; refa(); } };
+  el.querySelector('#s-t').onclick = e => { const b = e.target.closest('button'); if (b && +b.dataset.n !== p.min) { p.min = +b.dataset.n; refa(); } };
+  const x = el.querySelector('#s-x');
+  x.onclick = () => {
+    if (!x.dataset.sigur) { x.dataset.sigur = 1; x.textContent = 'Sigur? Apasă din nou ca să-l ștergi'; return; }
+    P.sterge(); history.replaceState(null, '', 'plan.html'); formular(); sus();
+  };
+}
+arata();
+// întoarcerea de la o lecție sau de la un test: planul se aduce la zi
+const revine = () => { if (!inIntrebari && !el.querySelector('#q-gata') && !el.querySelector('.set[open]') && !document.hidden && P.citeste() && P.citeste().proba) arata(); };
+addEventListener('pageshow', e => { if (e.persisted) revine(); });
+document.addEventListener('visibilitychange', revine);
+}
+</script>
+</body>
+</html>
