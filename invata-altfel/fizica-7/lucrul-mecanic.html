@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucrul mecanic efectuat de forțe constante. Unitatea de măsură – Fizică clasa a VII-a, lecție interactivă</title>
+<meta name="description" content="Lucrul mecanic pentru clasa a VII-a: formula L = F · d · cos α, joule, lucru mecanic motor, rezistent și nul, lucrul greutății și al forței elastice, interpretarea grafică, probleme rezolvate pas cu pas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/fizica-7/lucrul-mecanic.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/fizica-7/lucrul-mecanic.html">
+<meta property="og:title" content="Lucrul mecanic efectuat de forțe constante. Unitatea de măsură – Fizică clasa a VII-a, lecție interactivă">
+<meta property="og:description" content="Lucrul mecanic pentru clasa a VII-a: formula L = F · d · cos α, joule, lucru mecanic motor, rezistent și nul, lucrul greutății și al forței elastice, interpretarea grafică, probleme rezolvate pas cu pas.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="fiz" data-lesson="lucrul-mecanic">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Fizică 7</a><nav><a href="#ideea">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#5a2d91"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Fizică · Unitatea 3 · Lecția 1 din 7</p>
+<h1>De ce nu faci lucru mecanic când ții o halteră nemișcată, deși obosești?</h1>
+<p>În viața de zi cu zi „lucrul” înseamnă efort. În fizică, <strong>lucrul mecanic</strong> apare doar când o forță <strong>mută</strong> ceva. Afli formula <strong>L = F · d · cos α</strong>, unitatea <strong>joule</strong> și cum recunoști lucrul <strong>motor</strong>, <strong>rezistent</strong> sau <strong>nul</strong>.</p>
+<div class="meta"><span>cam 35 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="group" aria-label="O sanie trasă de un fir care face un unghi cu deplasarea: forța F, unghiul α, distanța d și formula L = F · d · cos α">
+<path d="M20 290 H380" stroke="#fff" stroke-width="4"/>
+<rect x="120" y="236" width="110" height="54" rx="8" fill="#fff"/>
+<path d="M230 250 L330 170" stroke="#e9c46a" stroke-width="5" stroke-linecap="round"/><path d="M330 170 l-20 4 l10 14z" fill="#e9c46a"/>
+<path d="M262 250 A32 32 0 0 0 256 232" fill="none" stroke="#e9c46a" stroke-width="3"/>
+<g stroke="#fff" stroke-width="3"><path d="M120 330 H330"/><path d="M120 318 V342 M330 318 V342"/></g>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="350" y="160" font-size="24" fill="#e9c46a" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="F" data-dd="Forța constantă cu care tragi de sanie, în newtoni.">F</text><text x="236" y="222" font-size="22" fill="#e9c46a" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="α" data-dd="Unghiul dintre forță și direcția deplasării. Doar componenta F · cos α mută sania.">α</text><text x="225" y="372" font-size="22" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="d" data-dd="Deplasarea punctului de aplicație al forței, în metri.">d</text><text x="200" y="70" font-size="26" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="L = F · d · cos α" data-dd="Lucrul mecanic al unei forțe constante, în jouli. Pentru α = 0° devine simplu L = F · d.">L = F · d · cos α</text></g>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#ideea">Ideea</a><a href="#formula">Formula</a><a href="#unghi">Forță oblică</a><a href="#variabile">Alte forțe</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Un halterofil ține haltera nemișcată deasupra capului timp de 10 secunde. Ce lucru mecanic efectuează forța cu care o ține?</p>
+<div class="ghici" data-ok="b">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>Mare, pentru că haltera e grea</span></button><button type="button" data-k="b"><span class="k">b</span><span>Zero, pentru că haltera nu se mută</span></button><button type="button" data-k="c"><span class="k">c</span><span>Cât greutatea ei înmulțită cu 10 s</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>b)</strong> Lucrul mecanic depinde de <strong>forță</strong> și de <strong>deplasare</strong>. Haltera stă pe loc, deci punctul de aplicație al forței nu se mută: <strong>L = 0</strong>. Mușchii obosesc totuși, pentru că se contractă mereu în interior, dar asta nu e lucru mecanic în sens fizic.</p>
+</details>
+</div>
+
+<h2 id="ideea">Când se face lucru mecanic?</h2>
+<p>În limbajul de zi cu zi „lucru” poate fi și o temă scrisă sau o problemă rezolvată. La fizică, <strong>lucrul mecanic</strong> are o regulă strictă: o <strong>forță</strong> acționează asupra unui corp și îl <strong>deplasează</strong>.</p>
+<div class="box"><h3>Regula</h3><p>Dacă sub acțiunea unei forțe <strong>punctul ei de aplicație se deplasează</strong>, forța efectuează <strong>lucru mecanic</strong>. Dacă nu se deplasează, lucrul mecanic este <strong>zero</strong>.</p></div>
+<table>
+<thead>
+<tr>
+<th>Situația</th>
+<th>Lucru mecanic?</th>
+<th>De ce</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Halterofilul ține haltera nemișcată</td>
+<td><strong>nu</strong> (L = 0)</td>
+<td>punctul de aplicație al forței nu se mută</td>
+</tr>
+<tr>
+<td>Tinerii împing o mașină care se mișcă</td>
+<td><strong>da</strong></td>
+<td>forța deplasează mașina</td>
+</tr>
+<tr>
+<td>Duci un ghiozdan pe orizontală</td>
+<td><strong>nu</strong> (pentru forța care îl ține)</td>
+<td>forța e verticală, deplasarea e orizontală</td>
+</tr>
+<tr>
+<td>Cade o picătură de ploaie</td>
+<td><strong>da</strong></td>
+<td>greutatea deplasează picătura</td>
+</tr>
+</tbody>
+</table>
+<div class="mini" data-at="ideea"></div>
+
+
+<h2 id="formula">L = F · d și unitatea joule</h2>
+<p>Cel mai simplu caz: o forță <strong>constantă F</strong>, paralelă cu deplasarea și în sensul ei, mută corpul pe distanța <strong>d</strong>.</p>
+<div class="box"><h3>Definiție</h3><p><strong>L = F · d</strong>. Lucrul mecanic este o mărime <strong>scalară</strong>. În SI se măsoară în <strong>joule (J)</strong>: <strong>1 J = 1 N · m</strong>.</p></div>
+<p>Un joule este lucrul mecanic efectuat de o forță constantă de <strong>1 N</strong> care își deplasează punctul de aplicație pe <strong>1 m</strong>, în sensul forței. Aproximativ, ridici o roșie mică (circa 100 g, adică 1 N) cu un metru și faci un joule.</p>
+<div class="box rez"><h3>Exemplu rezolvat: ladă trasă pe orizontală</h3><p>Tragi o ladă pe podea cu o forță orizontală constantă de <strong>80 N</strong>, pe <strong>6 m</strong>. Ce lucru mecanic efectuezi?</p><ol class="rez-pasi"><li>Forța e paralelă cu deplasarea, deci <strong>L = F · d</strong>.</li><li>L = 80 N · 6 m = <strong>480 J</strong>.</li></ol></div>
+
+<div class="box randul" data-ok="200" data-tip="num"><h3>Rândul tău: cutia ridicată</h3><p>Ridici uniform o cutie, cu o forță verticală de <strong>50 N</strong>, pe <strong>4 m</strong> în sus. Ce lucru mecanic efectuezi, în jouli?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><span class="r-u">J</span><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Forța și deplasarea au aceeași direcție și același sens: L = F · d.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>L = F · d = 50 · 4 = <strong>200 J</strong>.</p><p><b>Răspuns: 200 J</b></p></details></div>
+
+<div class="box sci"><h3>De unde vine numele „joule”</h3><p>Unitatea poartă numele fizicianului englez <strong>James Prescott Joule</strong> (1818–1889). El a arătat că lucrul mecanic și căldura se pot transforma unul în altul în raport fix. Manualul vorbește despre un experiment din 1842; în sursele istorice, ideea echivalenței dintre căldură și lucru mecanic apare în <strong>1843</strong>, iar experimentele cu frecare au fost publicate în <strong>1845</strong>. La test, reține doar că joule-ul îi poartă numele.</p></div>
+
+<div class="mini" data-at="formula"></div>
+
+
+<h2 id="unghi">Forța oblică: L = F · d · cos α</h2>
+<p>Cum tragi o sanie cu un fir, forța nu e paralelă cu solul, ci face un <strong>unghi α</strong> cu deplasarea. O descompui în două componente:</p>
+<div class="cards"><div><b>F∥ = F · cos α</b>componenta paralelă cu deplasarea: ea mută corpul.</div><div><b>F⊥ = F · sin α</b>componenta perpendiculară: nu mută nimic pe direcția deplasării.</div></div>
+<p>Doar componenta paralelă contează, deci:</p>
+<div class="box"><h3>Formula generală</h3><p><strong>L = F · d · cos α</strong>, valabilă pentru orice forță constantă și orice unghi α.</p></div>
+
+<div class="cards"><div><b>α = 0°</b>cos = 1: <strong>L = F · d</strong>, lucru <strong>motor</strong> (L &gt; 0).</div><div><b>α = 90°</b>cos = 0: <strong>L = 0</strong>. Forța perpendiculară pe deplasare nu face lucru (greutatea și normala pe o masă orizontală).</div><div><b>α = 180°</b>cos = −1: <strong>L = −F · d</strong>, lucru <strong>rezistent</strong> (L &lt; 0), cum e frecarea.</div></div>
+<p>O forță care lucrează <strong>în sensul</strong> deplasării efectuează lucru mecanic <strong>motor</strong> (forța motoare). Una care lucrează <strong>împotriva</strong> deplasării efectuează lucru mecanic <strong>rezistent</strong> (forța rezistentă), de exemplu greutatea unui corp pe care îl ridici.</p>
+<div class="box rez"><h3>Exemplu rezolvat: sania trasă cu un fir oblic</h3><p>Alexandru trage o sanie pe un drum orizontal cu o forță de <strong>210 N</strong>, printr-un fir care face <strong>45°</strong> cu direcția deplasării. Deplasarea e de <strong>19 m</strong>. Ce lucru mecanic efectuează forța?</p><ol class="rez-pasi"><li>Forța face un unghi cu deplasarea, deci folosim <strong>L = F · d · cos α</strong>.</li><li>L = 210 N · 19 m · cos 45° = 3 990 · 0,7071 J.</li><li><strong>L ≈ 2 821 J</strong>.</li></ol></div>
+
+<div class="box randul" data-ok="500" data-tip="num"><h3>Rândul tău: forța oblică</h3><p>O forță de <strong>100 N</strong> face un unghi de <strong>60°</strong> cu deplasarea și își deplasează punctul de aplicație pe <strong>10 m</strong>. Ce lucru mecanic efectuează, în jouli? (cos 60° = 0,5)</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><span class="r-u">J</span><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>L = F · d · cos α.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>L = 100 · 10 · 0,5 = <strong>500 J</strong>.</p><p><b>Răspuns: 500 J</b></p></details></div>
+
+<div class="lab" id="lab-unghi">
+<h3>Laborator: forța oblică și lucrul mecanic</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div data-v="ex"><svg viewBox="0 0 400 230" role="img" aria-label="O sanie trasă cu o forță care face un unghi reglabil cu deplasarea; apar componenta paralelă și lucrul mecanic"><g data-d font-family="Georgia,serif"></g></svg>
+<label style="display:block;font-size:15px">Forța F: <b data-o="F"></b><input type="range" min="10" max="200" step="10" value="100" data-g="F" style="width:100%;accent-color:var(--acc)"></label><label style="display:block;font-size:15px">Deplasarea d: <b data-o="d"></b><input type="range" min="1" max="20" step="1" value="10" data-g="d" style="width:100%;accent-color:var(--acc)"></label><label style="display:block;font-size:15px">Unghiul α: <b data-o="a"></b><input type="range" min="0" max="180" step="15" value="0" data-g="a" style="width:100%;accent-color:var(--acc)"></label>
+<div class="out" aria-live="polite"></div></div>
+<div data-v="joc" style="display:none"><p data-q style="font-weight:700"></p><div data-opts class="tabs" style="flex-direction:column;align-items:stretch"></div><div data-res aria-live="polite"></div></div>
+<p class="src" style="margin-bottom:0">Sania e un model; frecarea cu solul nu e desenată. Desen făcut pentru această pagină, la scară pentru deplasare.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-unghi'), g = lab.querySelector('[data-d]'), out = lab.querySelector('.out');
+const U = {"F": "N", "d": "m", "a": "°"};
+const f = (x, d = 0) => { const s = (+x).toFixed(d).replace('.', ','); const [a, b] = s.split(','); return a.replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0') + (b ? ',' + b : ''); };
+const V = {};
+function draw() {
+  lab.querySelectorAll('[data-g]').forEach(i => { V[i.dataset.g] = +i.value; lab.querySelector('[data-o="' + i.dataset.g + '"]').textContent = f(i.value, i.step && i.step.includes('.') ? 1 : 0) + ' ' + U[i.dataset.g]; });
+  let s = '', o = '';
+  const r = V.a * Math.PI / 180, c = Math.cos(r), L = V.F * V.d * c;
+  const x0 = 30, x1 = x0 + V.d * 8, cx = x1 + 30, cy = 150, len = V.F * 0.5;
+  s += `<line x1="10" y1="180" x2="390" y2="180" stroke="currentColor" stroke-width="3"/>`;
+  s += `<rect x="${x0}" y="150" width="60" height="30" rx="5" fill="none" stroke="currentColor" stroke-dasharray="5 4"/>`;
+  s += `<rect x="${x1}" y="150" width="60" height="30" rx="5" fill="#c9a26b" stroke="#7a5a2b" stroke-width="2"/>`;
+  s += `<line x1="${x0 + 30}" y1="205" x2="${cx}" y2="205" stroke="#d4730a" stroke-width="3"/>` + `<text x="${(x0 + 30 + cx) / 2}" y="224" text-anchor="middle" font-size="16" font-weight="700" fill="#d4730a">d = ${V.d} m</text>`;
+  const ex = cx + len * c, ey = cy - len * Math.sin(r);
+  s += `<line x1="${cx}" y1="${cy}" x2="${ex}" y2="${ey}" stroke="#0b4f8a" stroke-width="4"/>`;
+  s += `<circle cx="${ex}" cy="${ey}" r="5" fill="#0b4f8a"/>`;
+  s += `<text x="${Math.min(ex + 10, 340)}" y="${Math.max(ey - 6, 20)}" font-size="16" font-weight="700" fill="#0b4f8a">F = ${V.F} N</text>`;
+  s += `<text x="20" y="40" font-size="16" fill="currentColor">cos α = ${f(c, 2)}</text>`;
+  const tip = L > 0.001 ? 'lucru <b>motor</b> (L > 0)' : L < -0.001 ? 'lucru <b>rezistent</b> (L < 0)' : 'lucru <b>nul</b> (L = 0)';
+  o = `F∥ = F · cos α = <b>${f(V.F * c, 1)} N</b>. L = F · d · cos α = <b>${f(L, 0)} J</b>: ${tip}.`;
+  g.innerHTML = s; out.innerHTML = o;
+}
+lab.querySelectorAll('[data-g]').forEach(i => i.addEventListener('input', draw));
+const Q = [["Forța e perpendiculară pe deplasare (α = 90°). Cât este lucrul mecanic?", ["F · d", "0", "−F · d", "F · d / 2"], 1, "cos 90° = 0, deci L = 0."], ["La aceeași forță și aceeași deplasare, lucrul mecanic e cel mai mare pentru:", ["α = 0°", "α = 45°", "α = 90°", "α = 180°"], 0, "cos α este maxim (1) la α = 0°."], ["Pentru care unghi lucrul mecanic este negativ?", ["0°", "30°", "90°", "150°"], 3, "Pentru unghiuri între 90° și 180° cos α < 0."], ["F = 100 N, d = 10 m, α = 60° (cos 60° = 0,5). Lucrul mecanic este:", ["1 000 J", "500 J", "866 J", "0 J"], 1, "L = 100 · 10 · 0,5 = 500 J."]];
+let qi = 0, sc = 0;
+function ask() {
+  const q = lab.querySelector('[data-q]'), op = lab.querySelector('[data-opts]'), res = lab.querySelector('[data-res]');
+  if (qi >= Q.length) { q.textContent = 'Gata! Scor: ' + sc + ' din ' + Q.length + '.'; op.innerHTML = ''; res.innerHTML = '<button data-again>Încă o dată</button>'; res.querySelector('button').onclick = () => { qi = 0; sc = 0; ask(); }; return; }
+  const c = Q[qi]; q.textContent = c[0]; res.innerHTML = '';
+  op.innerHTML = c[1].map((t, i) => '<button data-i="' + i + '">' + t + '</button>').join('');
+  op.querySelectorAll('button').forEach(b => b.onclick = () => {
+    const ok = +b.dataset.i === c[2]; if (ok) sc++;
+    op.querySelectorAll('button').forEach(x => x.disabled = true);
+    res.innerHTML = (ok ? '<span style="color:var(--good)">✔ Corect.</span> ' : '<span style="color:var(--bad)">✘ Nu chiar.</span> ') + c[3] + ' <button data-next>Mai departe</button>';
+    res.querySelector('[data-next]').onclick = () => { qi++; ask(); };
+  });
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const j = b.dataset.m === 'joc';
+  lab.querySelector('[data-v="ex"]').style.display = j ? 'none' : ''; lab.querySelector('[data-v="joc"]').style.display = j ? '' : 'none';
+  if (j) { qi = 0; sc = 0; ask(); }
+}));
+draw();
+}
+</script>
+
+<p>Dacă asupra corpului acționează <strong>mai multe forțe</strong>, lucrul mecanic <strong>total</strong> este suma algebrică (cu semn!) a lucrurilor mecanice ale fiecărei forțe.</p>
+<div class="box"><h3>Exemplu rezolvat: tractor și frecare</h3><p>Un tractor trage pe <strong>20 m</strong> o sanie cu o forță de <strong>5 000 N</strong>, care face <strong>30°</strong> cu solul. Frecarea constantă este <strong>3 500 N</strong>.</p>
+<p>Lucrul forței de tracțiune: 5 000 · 20 · cos 30° ≈ <strong>86 603 J</strong>. Lucrul frecării: 3 500 · 20 · cos 180° = <strong>−70 000 J</strong>. Greutatea și normala sunt perpendiculare pe deplasare: <strong>0</strong>.</p>
+<p>Lucrul total: 86 603 − 70 000 = <strong>16 603 J</strong>.</p></div>
+
+<div class="mini" data-at="unghi"></div>
+
+
+<h2 id="variabile">Lucrul greutății, al forței elastice și aria sub grafic</h2>
+<p><strong>Greutatea.</strong> Un corp de masă m care cade de la înălțimea h: <strong>L_G = G · h = m · g · h</strong> (pozitiv, greutatea e forță motoare). Dacă îl <strong>urci</strong> la înălțimea h, lucrul greutății are același modul, dar e <strong>negativ</strong> (−m · g · h). Dacă îl muți <strong>orizontal</strong>, lucrul greutății este <strong>zero</strong>.</p>
+<p><strong>Forța elastică.</strong> Un resort de constantă elastică <strong>k</strong> alungit cu <strong>Δl</strong> are o forță care <strong>crește</strong> pe măsură ce îl întinzi. Forța nu e constantă, deci nu poți aplica direct L = F · d. Lucrul ei (rezistent, când întinzi resortul) este:</p>
+<div class="box"><h3>Lucrul forței elastice</h3><p><strong>L = − k · (Δl)² / 2</strong>. Semnul „−” arată că forța elastică se opune alungirii.</p></div>
+<p><strong>Interpretarea grafică.</strong> Dacă desenezi forța F în funcție de distanța d, <strong>lucrul mecanic este numeric egal cu aria</strong> dintre grafic și axa distanțelor. Pentru o forță constantă aria e un dreptunghi (F · d). Pentru resort aria e un triunghi (de aici factorul 1/2).</p>
+<div class="box ro" id="romania"><h3>Transfăgărășan</h3><p>Șoseaua <strong>Transfăgărășan</strong> (DN7C) urcă până la <strong>2 042 m</strong> altitudine, cel mai înalt punct al ei, și a fost inaugurată în <strong>1974</strong>. Exemplu de calcul, cu cifre rotunde: o mașină de 1 000 kg care urcă 1 000 m pe verticală. Greutatea ei efectuează un lucru <strong>rezistent</strong>: L = −m · g · h = −1 000 · 10 · 1 000 = <strong>−10 000 000 J = −10 MJ</strong>. Motorul trebuie să efectueze cel puțin același lucru, motor.</p></div>
+
+<div class="mini" data-at="variabile"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Lucru mecanic</strong> se efectuează doar când punctul de aplicație al <strong>forței</strong> se <strong>deplasează</strong>; <strong>L = F · d · cos α</strong> pentru o forță constantă.</li>
+<li>Unitatea de măsură în SI este <strong>joule</strong>: <strong>1 J = 1 N · m</strong>. Lucrul mecanic este o mărime <strong>scalară</strong>.</li>
+<li><strong>α = 0°</strong>: lucru <strong>motor</strong> (L &gt; 0). <strong>α = 180°</strong>: lucru <strong>rezistent</strong> (L &lt; 0). <strong>α = 90°</strong>: <strong>L = 0</strong>.</li>
+<li>Lucrul greutății: <strong>L_G = ± m · g · h</strong> (+ la cădere, − la urcare, 0 pe orizontală).</li>
+<li>Lucrul <strong>total</strong> este suma cu semn a lucrurilor mecanice ale tuturor forțelor.</li>
+<li>Lucrul mecanic este numeric egal cu <strong>aria</strong> de sub graficul forței în funcție de distanță.</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> se efectuează doar când punctul de aplicație al <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> se <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>; <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> pentru o forță constantă.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Lucru mecanic</strong> se efectuează doar când punctul de aplicație al <strong>forței</strong> se <strong>deplasează</strong>; <strong>L = F · d · cos α</strong> pentru o forță constantă.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Unitatea de măsură în SI este <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>. Lucrul mecanic este o mărime <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Unitatea de măsură în SI este <strong>joule</strong>: <strong>1 J = 1 N · m</strong>. Lucrul mecanic este o mărime <strong>scalară</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Lucrul greutății: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> (+ la cădere, − la urcare, 0 pe orizontală).</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Lucrul greutății: <strong>L_G = ± m · g · h</strong> (+ la cădere, − la urcare, 0 pe orizontală).</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Lucrul <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> este suma cu semn a lucrurilor mecanice ale tuturor forțelor.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Lucrul <strong>total</strong> este suma cu semn a lucrurilor mecanice ale tuturor forțelor.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Lucrul mecanic este numeric egal cu <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> de sub graficul forței în funcție de distanță.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Lucrul mecanic este numeric egal cu <strong>aria</strong> de sub graficul forței în funcție de distanță.</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Ții o greutate nemișcată, deci faci lucru mecanic.”</s> <strong>Fără deplasare, lucrul mecanic este zero, oricât de mare e forța.</strong></li>
+<li><s>„Lucrul mecanic al frecării e pozitiv, fiindcă frecarea există.”</s> <strong>Frecarea se opune deplasării (α = 180°): lucrul ei e negativ, rezistent.</strong></li>
+<li><s>„Unitatea lucrului mecanic este newtonul.”</s> <strong>Newtonul măsoară forța. Lucrul mecanic se măsoară în joule (1 J = 1 N · m).</strong></li>
+<li><s>„Lucrul mecanic e o mărime vectorială, ca forța.”</s> <strong>Este scalară: are valoare și semn, dar nu direcție.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u3.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 3).</p>
+
+<a class="urm" href="puterea-randamentul.html"><small>Lecția următoare</small><b>Puterea mecanică. Unități de măsură ale puterii. Randamentul →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de fizică pentru clasa a VII-a, Capitolul III, lecția III.1.1 „Lucrul mecanic efectuat de forțe constante. Unitate de măsură” (definiția, cazurile 1–4, lucrul greutății și al forței elastice, problemele rezolvate).</li>
+<li><a href="https://en.wikipedia.org/wiki/Work_(physics)">Work (physics)</a> (Wikipedia): definiția lucrului mecanic, semnul lucrului, joule.</li>
+<li><a href="https://en.wikipedia.org/wiki/James_Prescott_Joule">James Prescott Joule</a> și <a href="https://en.wikipedia.org/wiki/Mechanical_equivalent_of_heat">Mechanical equivalent of heat</a> (Wikipedia): echivalența căldură–lucru mecanic propusă în 1843, experimente publicate în 1845.</li>
+<li><a href="https://en.wikipedia.org/wiki/Transf%C4%83g%C4%83r%C4%83%C8%99an">Transfăgărășan</a> (Wikipedia): cel mai înalt punct, 2 042 m; deschis oficial în 1974.</li>
+<li>Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>lucru mecanic</dt><dd>mărime fizică scalară egală cu F · d · cos α, efectuată de o forță care își deplasează punctul de aplicație</dd>
+<dt>joule</dt><dd>unitatea de măsură a lucrului mecanic: 1 J = 1 N · m</dd>
+<dt>lucru mecanic motor</dt><dd>lucru pozitiv (L &gt; 0), efectuat de o forță care acționează în sensul deplasării</dd>
+<dt>lucru mecanic rezistent</dt><dd>lucru negativ (L &lt; 0), efectuat de o forță care se opune deplasării</dd>
+<dt>forță constantă</dt><dd>forță cu aceeași mărime, direcție și sens pe toată deplasarea</dd>
+<dt>punct de aplicație</dt><dd>punctul asupra căruia acționează forța</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de fizică</a> · <a href="../index.html">Învață altfel</a> · <a href="puterea-randamentul.html">Lecția următoare: Puterea mecanică. Randamentul</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>

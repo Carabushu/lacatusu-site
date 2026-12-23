@@ -1,0 +1,159 @@
+slug: energia-potentiala
+titlu: "Energia potențială gravitațională. Energia potențială elastică"
+eticheta: "Fizică · Unitatea 3 · Lecția 4 din 7"
+intrebare: "De ce apa dintr-un lac de pe munte „ascunde” energie, deși stă nemișcată?"
+intro: "Un corp aflat **sus** sau un **arc întins** nu se mișcă, dar poate efectua lucru mecanic dacă e lăsat liber. Asta e **energia potențială**: **Ep = m · g · h** pentru poziția față de Pământ și **Epe = k · Δl² / 2** pentru deformarea unui resort."
+durata: cam 30 de minute
+descriere: "Energia potențială pentru clasa a VII-a: Ep = m · g · h, nivelul zero, energia potențială elastică Epe = k · Δl² / 2, probleme rezolvate cu resort și piatră, hidrocentrala Lotru-Ciunget."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O minge la înălțimea h deasupra solului, cu energia potențială m · g · h, și un resort comprimat cu energia k · Δl² / 2">
+  <path d="M20 350 H380" stroke="#fff" stroke-width="4"/>
+  <circle cx="90" cy="110" r="22" fill="#e9c46a"/>
+  <g stroke="#fff" stroke-width="3"><path d="M90 140 V345" stroke-dasharray="7 6"/><path d="M78 140 H102 M78 345 H102"/></g>
+  <path d="M250 340 l30 -18 l-60 -18 l60 -18 l-60 -18 l60 -18 l-30 -18" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="215" y="206" width="70" height="14" rx="3" fill="#e9c46a"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="60" y="260" font-size="24">h</text><text x="150" y="60" font-size="22">Ep = m · g · h</text><text x="300" y="190" font-size="22">Epe = k · Δl² / 2</text></g>
+  </svg>
+desen_note:
+  "h": "Înălțimea corpului față de nivelul ales ca zero pentru energia potențială."
+  "Ep = m · g · h": "Energia potențială gravitațională: masa, accelerația gravitațională și înălțimea față de nivelul zero."
+  "Epe = k · Δl² / 2": "Energia potențială elastică a unui resort cu constanta elastică k, deformat cu Δl."
+ghiceste:
+  intrebare: "Un resort e întins cu 2 cm și are energia potențială elastică de 40 J. Dacă îl întinzi cu 4 cm (dublu), energia lui devine:"
+  variante: "a) 80 J · b) 120 J · c) 160 J"
+  raspuns: |
+    **c)** Energia potențială elastică este **Epe = k · Δl² / 2**: depinde de **pătratul** alungirii. Alungire dublă înseamnă energie de **4 ori** mai mare: 4 · 40 = **160 J**.
+toc_extra:
+- [nivel, romania, În România]
+sectiuni:
+- id: gravitationala
+  titlu: "Energia potențială gravitațională"
+  toc: Gravitațională
+  md: |
+    Energia potențială este energia unui **sistem** care depinde de **poziția** (sau de forma) părților lui. O piatră ținută sus, un arc comprimat, apa dintr-un lac de baraj: toate pot efectua lucru mecanic când sunt lăsate libere.
+
+    :::sortare Ce fel de energie?
+    nota: Gândește-te la ce se întâmplă imediat: se mișcă, e sus sau e deformat?
+    cutii: energie cinetică | energie potențială gravitațională | energie potențială elastică
+    - vântul care rotește elicea | 1 | Aerul se mișcă: energie de mișcare.
+    - trenulețul care coboară în viteză | 1 | Se mișcă: energie cinetică.
+    - alergătorul pe pistă | 1 | Se mișcă.
+    - apa dintr-un lac de acumulare | 2 | Stă sus față de turbine: energie datorată poziției.
+    - mingea ținută în mână la 2 m | 2 | E sus, față de pământ.
+    - ciocanul ridicat deasupra cuiului | 2 | Poziția înaltă dă energie potențială.
+    - arcul întins al arcașului | 3 | Arcul e deformat.
+    - resortul comprimat al unui pix | 3 | Deformarea resortului.
+    - elasticul întins al unei praștii | 3 | Deformare elastică.
+    :::
+
+    :::box Energia potențială gravitațională
+    **Ep = m · g · h**, unde **h** este înălțimea față de **nivelul ales ca nivel zero** (Ep = 0). Se măsoară în **joule**. Caracterizează sistemul **corp–Pământ**.
+    :::
+
+    De obicei nivelul zero se alege la cea mai joasă înălțime a corpului (podea, sol), dar alegerea este **arbitrară**. Ce contează în probleme sunt **diferențele** de energie potențială, adică diferențele de înălțime.
+
+    :::rezolvat Exemplu rezolvat: piatra de pe stâncă
+    O piatră de **2 kg** se află la **15 m** înălțime față de sol. Ce energie potențială gravitațională are? (g = 10 m/s², nivelul zero la sol)
+    - Ep = m · g · h.
+    - Ep = 2 · 10 · 15 = **300 J**.
+    :::
+
+    :::randul Rândul tău: cartea pe raft
+    O carte de **3 kg** stă pe un raft aflat la **8 m** deasupra podelei. Ce energie potențială are față de podea, în jouli? (g = 10 m/s²)
+    raspuns: 240 | J
+    indiciu: Ep = m · g · h.
+    rezolvare: Ep = 3 · 10 · 8 = **240 J**.
+    :::
+
+    Legătura cu lecția 1: lucrul greutății la coborârea de la înălțimea h este L_G = m · g · h = **Ep inițială − Ep finală** (cu nivelul zero jos). Greutatea „folosește” energia potențială.
+
+    [[mini]]
+- id: nivel
+  titlu: "Nivelul zero: o alegere, nu un adevăr"
+  toc: Nivel zero
+  md: |
+    Aceeași minge poate avea Ep diferită dacă alegi alt nivel zero. Dacă nivelul zero e mai sus decât mingea, **Ep este negativă**. Rezultatele fizice (cât lucru face greutatea, ce viteză are mingea la sol) nu depind de alegere.
+
+    [[lab nivel]]
+
+    :::ro Lotru-Ciunget
+    Hidrocentrala **Lotru-Ciunget**, construită în subteran, are o putere de **510 MW** (trei turbine **Pelton**) și folosește o cădere de apă de aproximativ **800 m**. Pentru **1 m³** de apă (1 000 kg), care coboară 800 m: Ep = m · g · h = 1 000 · 10 · 800 = **8 000 000 J = 8 MJ** (cu g ≈ 10 m/s²). Construcția a durat din 1965 până în 1982.
+    :::
+
+    [[mini]]
+- id: elastica
+  titlu: "Energia potențială elastică (extindere)"
+  toc: Elastică
+  md: |
+    Când deformezi un resort (îl întinzi sau îl comprimi), el înmagazinează energie.
+
+    :::box Energia potențială elastică
+    **Epe = k · (Δl)² / 2**, unde **k** este constanta elastică (N/m), iar **Δl** este alungirea sau comprimarea (în **metri**). Nivelul zero: resortul **nedeformat**.
+    :::
+
+    :::cards
+    **Δl dublu** Epe de **4 ori** mai mare.
+    **k dublu** Epe de **2 ori** mai mare.
+    **Δl = 0** Epe = 0 (resortul nedeformat).
+    :::
+
+    :::rezolvat Exemplu rezolvat: resortul comprimat
+    Un resort cu **k = 200 N/m** este comprimat cu **10 cm**. Ce energie potențială elastică înmagazinează?
+    - Transformăm: Δl = 10 cm = **0,1 m**.
+    - Epe = k · Δl² / 2 = 200 · 0,1² / 2 = 200 · 0,01 / 2.
+    - **Epe = 1 J**.
+    :::
+
+    :::randul Rândul tău: resort întins
+    Un resort cu **k = 400 N/m** este întins cu **10 cm** (0,1 m). Ce energie potențială elastică are, în jouli?
+    raspuns: 2 | J
+    indiciu: Epe = k · Δl² / 2, cu Δl în metri.
+    rezolvare: Epe = 400 · 0,01 / 2 = **2 J**.
+    :::
+
+    :::test Ce ai de reținut pentru test
+    Manualul numește această parte „extindere”. Reține formula Epe = k · Δl² / 2, faptul că Δl se pune în metri și că nivelul zero e starea nedeformată.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Energia potențială** depinde de **poziția** (sau deformarea) părților sistemului; se măsoară în **joule**."
+- "**Energia potențială gravitațională**: **Ep = m · g · h**, față de un **nivel zero** ales."
+- "Nivelul zero e **arbitrar**; contează diferențele de înălțime. Sub nivelul zero, **Ep < 0**."
+- "**Energia potențială elastică**: **Epe = k · Δl² / 2**; nivelul zero = resortul nedeformat."
+- "Alungire **dublă** → Epe **de 4 ori** mai mare (depinde de Δl²)."
+- "Lucrul greutății la coborâre: **L_G = Ep inițială − Ep finală**."
+greseli:
+- ["Energia potențială depinde de nivelul zero, deci rezultatele problemelor se schimbă.", "Ep depinde de nivelul zero, dar variațiile de Ep (și rezultatele fizice) nu."]
+- ["Epe = k · Δl / 2.", "Epe = k · Δl² / 2: alungirea e la pătrat."]
+- ["Pun Δl în centimetri în formulă.", "Pentru joule, Δl trebuie în metri (5 cm = 0,05 m)."]
+- ["Energia potențială o are doar corpul, nu și Pământul.", "Ep gravitațională caracterizează sistemul corp–Pământ, de aceea depinde de poziția față de Pământ."]
+glosar:
+- [energie potențială, "energie a unui sistem datorată poziției sau deformării părților sale"]
+- [energie potențială gravitațională, "Ep = m · g · h: energia datorată poziției față de Pământ"]
+- [energie potențială elastică, "Epe = k · Δl² / 2: energia unui resort deformat"]
+- [nivel zero, "poziția aleasă arbitrar în care energia potențială este considerată zero"]
+- [constantă elastică, "k: mărime care arată cât de „tare” e resortul, în N/m"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul III, lecția III.1.4 „Energia potențială gravitațională. Extindere: Energia potențială elastică” (definițiile, Ep = m · g · h, Epe = k · Δl² / 2, problemele rezolvate)."
+- "[Potential energy](https://en.wikipedia.org/wiki/Potential_energy) (Wikipedia): energia potențială gravitațională și elastică, alegerea nivelului zero."
+- "[Lotru-Ciunget Hydroelectric Power Station](https://en.wikipedia.org/wiki/Lotru-Ciunget_Hydroelectric_Power_Station) (Wikipedia): 510 MW, trei turbine Pelton, cădere de circa 800 m, lucrări 1965–1982."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [energia-cinetica.html, "Lecția anterioară: Energia cinetică"]
+- [energia-mecanica.html, "Lecția următoare: Energia mecanică"]
+intrebari:
+- {id: "fwd-m1", at: gravitationala, sec: gravitationala, t: num, q: "Un corp de 2 kg se află la 5 m față de sol (nivelul zero). Ce energie potențială gravitațională are, în jouli? (g = 10 m/s²)", a: 100, e: "Ep = 2 · 10 · 5 = 100 J."}
+- {id: "fwd-m2", at: gravitationala, sec: gravitationala, t: mcq, q: "Energia potențială gravitațională se măsoară în:", o: ["N", "W", "J", "Pa"], a: 2, e: "Energia se măsoară în joule."}
+- {id: "fwd-m3", at: nivel, sec: nivel, t: tf, q: "Nivelul la care energia potențială gravitațională este zero se alege arbitrar.", a: true, e: "Contează doar diferențele de înălțime, nu alegerea nivelului zero."}
+- {id: "fwd-m4", at: nivel, sec: nivel, t: num, q: "Un raft e la 3 m deasupra podelei, iar nivelul zero este masa, la 1 m deasupra podelei. O carte de 4 kg e pe raft. Ce Ep are, în jouli? (g = 10 m/s²)", a: 80, e: "Față de nivelul zero, h = 3 − 1 = 2 m; Ep = 4 · 10 · 2 = 80 J."}
+- {id: "fwd-m5", at: elastica, sec: elastica, t: num, q: "Un resort cu k = 200 N/m e comprimat cu 0,1 m. Ce energie elastică are, în jouli?", a: 1, e: "Epe = 200 · 0,01 / 2 = 1 J."}
+- {id: "fwd-m6", at: elastica, sec: elastica, t: tf, q: "Dacă alungirea unui resort se dublează, energia lui potențială elastică se dublează.", a: false, e: "Corect: Epe depinde de Δl², deci se împătrește."}
+- {id: "fwd-1", at: final, sec: gravitationala, t: num, q: "Un corp de 0,4 kg are Ep = 40 J față de sol. La ce înălțime se află, în metri? (g = 10 m/s²)", a: 10, e: "h = Ep / (m · g) = 40 / (0,4 · 10) = 10 m."}
+- {id: "fwd-2", at: final, sec: gravitationala, t: num, q: "Un elev de 60 kg urcă 3 m pe scări. Cu cât crește energia lui potențială, în jouli? (g = 10 m/s²)", a: 1800, e: "ΔEp = m · g · Δh = 60 · 10 · 3 = 1 800 J."}
+- {id: "fwd-3", at: final, sec: elastica, t: num, q: "Un resort alungit cu 2 cm are Epe = 40 J. Ce energie are alungit cu 4 cm, în jouli?", a: 160, e: "Δl dublu → Epe de 4 ori mai mare: 4 · 40 = 160 J."}
+- {id: "fwd-4", at: final, sec: nivel, t: tf, q: "Energia potențială gravitațională poate fi negativă dacă nivelul zero e ales deasupra corpului.", a: true, e: "Atunci h − z < 0, deci Ep < 0."}
+- {id: "fwd-5", at: final, sec: gravitationala, t: match, q: "Potrivește tipul de energie cu exemplul.", pairs: [["energie potențială gravitațională", "apa dintr-un lac de acumulare"], ["energie potențială elastică", "arcul întins al arcașului"], ["energie cinetică", "vântul care rotește elicea"]], e: "Apa e sus (poziție), arcul e deformat, vântul se mișcă."}
+- {id: "fwd-6", at: final, sec: elastica, t: num, q: "Un resort cu k = 800 N/m e alungit cu 5 cm. Ce energie potențială elastică are, în jouli?", a: 1, e: "Δl = 0,05 m; Epe = 800 · 0,0025 / 2 = 1 J."}
+- {id: "fwd-7", at: final, sec: gravitationala, t: mcq, q: "Care corp are mai multă energie potențială gravitațională (nivelul zero la sol)?", o: ["1 kg la 10 m", "2 kg la 4 m", "au la fel", "nu se poate ști"], a: 0, e: "Primul: 1 · 10 · 10 = 100 J. Al doilea: 2 · 10 · 4 = 80 J."}
+- {id: "fwd-8", at: final, sec: nivel, t: mcq, q: "Un corp coboară de la 6 m la 2 m. Variația energiei lui potențiale:", o: ["depinde de nivelul zero ales", "nu depinde de nivelul zero ales", "e mereu pozitivă", "e mereu zero"], a: 1, e: "Variația este m · g · Δh, aceeași pentru orice nivel zero."}

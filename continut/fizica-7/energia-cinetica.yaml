@@ -1,0 +1,161 @@
+slug: energia-cinetica
+titlu: "Energia cinetică"
+eticheta: "Fizică · Unitatea 3 · Lecția 3 din 7"
+intrebare: "De ce o mașină care merge cu 130 km/h e de aproape 7 ori mai periculoasă decât una de 50 km/h?"
+intro: "**Energia** este capacitatea unui corp de a efectua lucru mecanic. **Energia cinetică** e energia pe care o are un corp **datorită mișcării** lui: **Ec = m · v² / 2**. Afli de ce viteza contează la pătrat și cum o schimbă lucrul mecanic: **teorema variației energiei cinetice**."
+durata: cam 35 de minute
+descriere: "Energia cinetică pentru clasa a VII-a: Ec = m · v² / 2, joule, transformarea km/h în m/s, teorema variației energiei cinetice, probleme rezolvate cu mașini și frânare, limite de viteză în România."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Două mașini: una mică și lentă, una mare și rapidă; energia cinetică Ec = m · v² / 2">
+  <path d="M20 250 H380" stroke="#fff" stroke-width="4"/>
+  <rect x="30" y="206" width="90" height="34" rx="9" fill="#fff"/><circle cx="52" cy="246" r="10" fill="#fff"/><circle cx="100" cy="246" r="10" fill="#fff"/>
+  <rect x="190" y="180" width="170" height="60" rx="12" fill="#fff"/><circle cx="222" cy="246" r="14" fill="#fff"/><circle cx="330" cy="246" r="14" fill="#fff"/>
+  <g stroke="#e9c46a" stroke-width="4"><path d="M150 205 H180 M140 225 H180"/><path d="M370 205 H395 M375 225 H395"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="75" y="180" font-size="22">50 km/h</text><text x="275" y="150" font-size="22">130 km/h</text><text x="200" y="340" font-size="28">Ec = m · v² / 2</text></g>
+  </svg>
+desen_note:
+  "50 km/h": "Viteza de 50 km/h e limita în localități; energia cinetică a mașinii e mică."
+  "130 km/h": "Viteza de 130 km/h e limita pe autostradă; energia cinetică e de 6,76 ori mai mare decât la 50 km/h, la aceeași masă."
+  "Ec = m · v² / 2": "Energia cinetică crește cu masa și cu pătratul vitezei."
+ghiceste:
+  intrebare: "O mașină își dublează viteza (de la 50 la 100 km/h). Energia ei cinetică:"
+  variante: "a) Se dublează · b) Se triplează · c) Se împătrește"
+  raspuns: |
+    **c)** Energia cinetică depinde de **pătratul vitezei**: Ec = m · v² / 2. Dacă v se dublează, v² se împătrește, deci și **Ec** se împătrește. De aceea frânarea de la viteze mari cere mult mai mult spațiu.
+toc_extra:
+- [viata, romania, În România]
+sectiuni:
+- id: energie
+  titlu: "Ce este energia?"
+  toc: Energia
+  md: |
+    Toate activitățile, de la mersul pe jos la o fabrică, **consumă energie**. În fizică spunem simplu: **energia** este capacitatea unui sistem de a efectua **lucru mecanic**. Se măsoară, ca și lucrul mecanic, în **joule (J)**.
+
+    Cuvântul **energie** vine din grecescul *energheia*, „activitate”. În sensul științific modern a fost folosit pentru prima dată de englezul **Thomas Young**, în **1807**. **Cinetic** vine din grecescul *kinetikos*, „mișcător”.
+
+    :::box Definiție
+    **Energia cinetică** este energia pe care o are un corp **datorită mișcării** lui, față de un sistem de referință. Un corp în repaus are energia cinetică **zero**.
+    :::
+
+    Exemple: apa care curge rotește roata unei mori, vântul rotește elicea unei turbine eoliene. Ambele au energie cinetică.
+
+    [[mini]]
+- id: formula
+  titlu: "Ec = m · v² / 2"
+  toc: Formula
+  md: |
+    :::box Energia cinetică
+    **Ec = m · v² / 2**, în **joule**. Este o mărime **scalară**, mereu **pozitivă** (sau zero) și **depinde de sistemul de referință** ales, deoarece viteza depinde de el.
+    :::
+
+    :::cards
+    **Masă dublă** Ec **se dublează** (direct proporțională cu m).
+    **Viteză dublă** Ec **se împătrește** (depinde de v²).
+    **Viteză triplă** Ec **de 9 ori** mai mare.
+    :::
+
+    **Atenție la unități!** Pentru joule, masa trebuie să fie în **kg** și viteza în **m/s**. Transformare: **km/h → m/s: împarți la 3,6**. Exemplu: 108 km/h = 108 / 3,6 = **30 m/s**.
+
+    :::rezolvat Exemplu rezolvat: mașina de o tonă
+    Ce energie cinetică are o mașină de **1 tonă** care merge cu **108 km/h**?
+    - m = 1 t = **1 000 kg**; v = 108 km/h = **30 m/s**.
+    - Ec = m · v² / 2 = 1 000 · 30² / 2 = 1 000 · 900 / 2.
+    - **Ec = 450 000 J = 450 kJ**.
+    :::
+
+    :::randul Rândul tău: bila
+    O bilă de **2 kg** se rostogolește cu **6 m/s**. Ce energie cinetică are, în jouli?
+    raspuns: 36 | J
+    indiciu: Ec = m · v² / 2, cu v în m/s.
+    rezolvare: Ec = 2 · 6² / 2 = 2 · 36 / 2 = **36 J**.
+    :::
+
+    [[lab viteza]]
+
+    [[mini]]
+- id: teorema
+  titlu: "Lucrul mecanic schimbă energia cinetică"
+  toc: Teorema
+  md: |
+    Când o mașină accelerează, viteza, deci și Ec, crește. Cine a produs variația? **Forțele care efectuează lucru mecanic.**
+
+    :::box Teorema variației energiei cinetice
+    **Variația energiei cinetice a unui corp este egală cu lucrul mecanic total** (al forței rezultante) efectuat asupra lui: **ΔEc = L total**, unde ΔEc = Ec final − Ec inițială.
+    :::
+
+    Dacă L total > 0, corpul **accelerează**. Dacă L total < 0 (frânare), **încetinește**.
+
+    :::rezolvat Exemplu rezolvat: frânarea
+    O mașină de **800 kg** care merge cu **72 km/h** frânează până la oprire pe **40 m**. Cât este forța medie de frânare?
+    - v = 72 km/h = **20 m/s**; Ec inițială = 800 · 20² / 2 = **160 000 J**; Ec finală = 0.
+    - ΔEc = −160 000 J = L al forței de frânare = −F · d (forța se opune deplasării).
+    - F = 160 000 / 40 = **4 000 N**.
+    :::
+
+    :::randul Rândul tău: oprirea
+    O mașină de **1 000 kg** care merge cu **10 m/s** frânează până la oprire pe **25 m**. Cât este forța medie de frânare, în newtoni?
+    raspuns: 2000 | N
+    indiciu: Ec inițială = F · d (în modul), deoarece Ec finală e 0.
+    rezolvare: Ec = 1 000 · 100 / 2 = 50 000 J; F = 50 000 / 25 = **2 000 N**.
+    :::
+
+    [[mini]]
+- id: viata
+  titlu: "Viteza la pătrat în viața de zi cu zi"
+  toc: În viață
+  md: |
+    La aceeași masă, energia cinetică și **spațiul de frânare** (la aceeași forță de frânare, d = Ec / F) cresc cu **pătratul vitezei**. Pentru o mașină de 1 000 kg:
+
+    | Viteza | În m/s | Ec |
+    |---|---|---|
+    | 50 km/h | ≈ 13,9 | ≈ 96 000 J |
+    | 100 km/h | ≈ 27,8 | ≈ 386 000 J |
+    | 130 km/h | ≈ 36,1 | ≈ 652 000 J |
+
+    Raportul dintre 130 și 50 km/h: (130 / 50)² = **6,76**.
+
+    :::ro Limitele de viteză
+    În România, mașinile au voie cu **50 km/h în localități** (limita poate fi coborâtă la 30 km/h sau ridicată la 80 km/h unde drumul e semnalizat) și cu **130 km/h pe autostradă**. Cum energia cinetică (și spațiul de frânare) cresc cu v², la 130 km/h mașina are de **6,76 ori** mai multă energie cinetică decât la 50 km/h.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Energia** este capacitatea de a efectua **lucru mecanic**; se măsoară în **joule (J)**."
+- "**Energia cinetică**: energia datorată **mișcării**; **Ec = m · v² / 2**."
+- "Ec este **scalară**, **pozitivă** sau zero, și **depinde de sistemul de referință**."
+- "Viteza dublă dă **Ec de 4 ori** mai mare; viteza triplă, **de 9 ori**."
+- "**Teorema variației energiei cinetice**: **ΔEc = L total**."
+- "**km/h → m/s**: împarți la 3,6 (108 km/h = 30 m/s)."
+greseli:
+- ["Dacă viteza se dublează, energia cinetică se dublează.", "Ec depinde de v²: la viteză dublă, Ec crește de 4 ori."]
+- ["Energia cinetică poate fi negativă.", "Ec = m · v² / 2 este mereu pozitivă sau zero."]
+- ["Pun viteza în km/h direct în formulă.", "Pentru joule, v trebuie în m/s (km/h ÷ 3,6) și m în kg."]
+- ["Un corp în repaus nu are nicio energie.", "Nu are energie cinetică, dar poate avea alte forme (de exemplu potențială)."]
+glosar:
+- [energie, "capacitatea unui sistem de a efectua lucru mecanic; se măsoară în joule"]
+- [energie cinetică, "energia unui corp datorată mișcării sale: Ec = m · v² / 2"]
+- [sistem de referință, "corpul față de care se măsoară mișcarea; energia cinetică depinde de el"]
+- [teorema variației energiei cinetice, "ΔEc = L total: lucrul forței rezultante este egal cu variația energiei cinetice"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul III, lecția III.1.3 „Energia cinetică” (definiția, Ec = m · v² / 2, teorema variației energiei cinetice, problemele rezolvate)."
+- "[Kinetic energy](https://en.wikipedia.org/wiki/Kinetic_energy) și [Energy](https://en.wikipedia.org/wiki/Energy) (Wikipedia): Ec = m · v² / 2; termenul „energy” folosit în sens modern de Thomas Young în 1807."
+- "[Speed limits in Romania](https://en.wikipedia.org/wiki/Speed_limits_in_Romania) (Wikipedia): 50 km/h în localități, 130 km/h pe autostrăzi pentru autoturisme."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [puterea-randamentul.html, "Lecția anterioară: Puterea mecanică. Randamentul"]
+- [energia-potentiala.html, "Lecția următoare: Energia potențială"]
+intrebari:
+- {id: "fwc-m1", at: energie, sec: energie, t: mcq, q: "Energia reprezintă:", o: ["o forță", "capacitatea unui sistem de a efectua lucru mecanic", "o viteză", "o masă"], a: 1, e: "Energia măsoară capacitatea de a efectua lucru mecanic; se exprimă în joule."}
+- {id: "fwc-m2", at: formula, sec: formula, t: num, q: "Un corp de 4 kg are viteza de 5 m/s. Ce energie cinetică are, în jouli?", a: 50, e: "Ec = 4 · 25 / 2 = 50 J."}
+- {id: "fwc-m3", at: formula, sec: formula, t: num, q: "Viteza unui corp se triplează. De câte ori crește energia lui cinetică?", a: 9, e: "Ec depinde de v²: 3² = 9."}
+- {id: "fwc-m4", at: formula, sec: formula, t: num, q: "Un autobuz merge cu 72 km/h. Cât este viteza în m/s?", a: 20, e: "72 / 3,6 = 20 m/s."}
+- {id: "fwc-m5", at: teorema, sec: teorema, t: num, q: "Forța rezultantă efectuează 500 J asupra unui corp aflat inițial în repaus. Ce energie cinetică are corpul la final, în jouli?", a: 500, e: "ΔEc = L total = 500 J; Ec inițială = 0, deci Ec finală = 500 J."}
+- {id: "fwc-m6", at: viata, sec: viata, t: tf, q: "La aceeași masă, mașina cu viteza de 130 km/h are de 6,76 ori mai multă energie cinetică decât la 50 km/h.", a: true, e: "(130 / 50)² = 2,6² = 6,76."}
+- {id: "fwc-1", at: final, sec: formula, t: num, q: "O minge de 0,1 kg se mișcă cu 20 m/s. Ce energie cinetică are, în jouli?", a: 20, e: "Ec = 0,1 · 400 / 2 = 20 J."}
+- {id: "fwc-2", at: final, sec: formula, t: num, q: "O mașină de 1 500 kg merge cu 20 m/s. Ce energie cinetică are, în jouli?", a: 300000, e: "Ec = 1 500 · 400 / 2 = 300 000 J."}
+- {id: "fwc-3", at: final, sec: formula, t: mcq, q: "Viteza unui corp se dublează. Energia lui cinetică:", o: ["se dublează", "se împătrește", "se înjumătățește", "rămâne la fel"], a: 1, e: "Ec ~ v²."}
+- {id: "fwc-4", at: final, sec: formula, t: tf, q: "Energia cinetică este o mărime vectorială.", a: false, e: "Corect: energia cinetică este o mărime scalară; depinde de mărimea vitezei, nu de direcție și sens."}
+- {id: "fwc-5", at: final, sec: teorema, t: num, q: "Un autoturism de 900 kg merge cu 10 m/s și frânează până la oprire cu o forță de 3 000 N. Pe ce distanță se oprește, în metri?", a: 15, e: "Ec = 900 · 100 / 2 = 45 000 J = F · d → d = 45 000 / 3 000 = 15 m."}
+- {id: "fwc-6", at: final, sec: teorema, t: match, q: "Potrivește noțiunea cu expresia ei.", pairs: [["energia cinetică", "m · v² / 2"], ["lucrul forței rezultante", "variația energiei cinetice"], ["unitatea energiei în SI", "joule (J)"]], e: "Ec = m · v² / 2; ΔEc = L total; energia se măsoară în joule."}
+- {id: "fwc-7", at: final, sec: formula, t: tf, q: "Energia cinetică a unui corp depinde de sistemul de referință ales.", a: true, e: "Viteza depinde de sistemul de referință, deci și Ec."}
+- {id: "fwc-8", at: final, sec: formula, t: num, q: "Un corp de 8 kg are energia cinetică de 1 600 J. Cât este viteza lui, în m/s?", a: 20, e: "1 600 = 8 · v² / 2 = 4 · v², deci v² = 400 și v = 20 m/s."}
