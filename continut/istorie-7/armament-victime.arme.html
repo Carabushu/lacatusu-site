@@ -1,0 +1,36 @@
+<style>#lab-arme .zone{cursor:pointer}#lab-arme .zone:focus:not(:focus-visible){outline:none}#lab-arme.joc .hj{visibility:hidden}#lab-arme .zone.sel>:first-child{stroke:#ffd166;stroke-width:4}#lab-arme .zone.ok>:first-child{stroke:var(--good);stroke-width:4}</style>
+<div class="lab" id="lab-arme">
+<h3>Laborator: armele noi ale Marelui Război</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește arma</button></div>
+<svg viewBox="0 0 360 314" style="max-width:440px;margin:0 auto" role="img" aria-label="Șase arme noi ale Primului Război Mondial, pe care le poți atinge">
+<line x1="96" y1="10" x2="96" y2="304" stroke="currentColor" stroke-width="3"/>
+<g class="zone" data-k="tun"><rect x="4" y="14" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="80" y="41" font-size="18" font-weight="700" text-anchor="end" fill="currentColor">💣</text><circle cx="96" cy="35" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="" x="114" y="41" font-size="16" fill="currentColor">tunul gigant</text></g><g class="zone" data-k="tanc"><rect x="4" y="64" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="80" y="91" font-size="18" font-weight="700" text-anchor="end" fill="currentColor">🛡️</text><circle cx="96" cy="85" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="" x="114" y="91" font-size="16" fill="currentColor">tancul</text></g><g class="zone" data-k="gaz"><rect x="4" y="114" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="80" y="141" font-size="18" font-weight="700" text-anchor="end" fill="currentColor">☁️</text><circle cx="96" cy="135" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="" x="114" y="141" font-size="16" fill="currentColor">gazele toxice</text></g><g class="zone" data-k="avion"><rect x="4" y="164" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="80" y="191" font-size="18" font-weight="700" text-anchor="end" fill="currentColor">✈️</text><circle cx="96" cy="185" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="" x="114" y="191" font-size="16" fill="currentColor">avionul</text></g><g class="zone" data-k="sub"><rect x="4" y="214" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="80" y="241" font-size="18" font-weight="700" text-anchor="end" fill="currentColor">🌊</text><circle cx="96" cy="235" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="" x="114" y="241" font-size="16" fill="currentColor">submarinul</text></g><g class="zone" data-k="mitr"><rect x="4" y="264" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="80" y="291" font-size="18" font-weight="700" text-anchor="end" fill="currentColor">🔫</text><circle cx="96" cy="285" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="" x="114" y="291" font-size="16" fill="currentColor">mitraliera</text></g>
+</svg>
+<div class="out" aria-live="polite">Atinge o armă ca să afli cum a schimbat războiul. În provocare, caută arma potrivită cu descrierea.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Schemă simplificată: manualul cere să știi ce arme noi au apărut și ce rol au avut; detaliile tehnice nu se cer.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-arme'), out = lab.querySelector('.out'), INFO = {"tun": ["💣", "Tunurile de asediu ale firmei Krupp (de 42 cm, cunoscute drept „Big Bertha”) distrugeau forturile. La Namur (1914), tunurile de 42 cm au cucerit trei din cele șase forturi."], "tanc": ["🛡️", "Folosit prima dată de britanici pe Somme, în septembrie 1916. Era lent, se strica des și nu a fost o armă decisivă atunci, dar a răspândit panica printre germani."], "gaz": ["☁️", "Folosite pe scară largă din 1915, la Ypres. Erau interzise de legile internaționale. Au fost înlocuite apoi de măștile de gaze."], "avion": ["✈️", "La început servea la observare; apoi a devenit armă: avioane de vânătoare și bombardiere."], "sub": ["🌊", "Germania l-a folosit pentru războiul submarin; în 1917 a decretat „războiul submarin fără restricții”. Convoaiele și minele l-au limitat."], "mitr": ["🔫", "Pe frontul de apus, mitralierele au făcut atacurile de infanterie extrem de costisitoare: de aceea a fost nevoie de tranșee."]}, Q0 = [{"p": "Care armă a apărut pe frontul de pe <b>Somme</b>, în 1916?", "k": ["tanc"], "e": "Tancul, folosit prima dată de britanici."}, {"p": "Ce armă a distrus forturile de la <b>Namur</b>?", "k": ["tun"], "e": "Tunurile de asediu de 42 cm."}, {"p": "Ce armă a produs <b>războiul submarin fără restricții</b>?", "k": ["sub"], "e": "Submarinul, în 1917."}, {"p": "Ce armă toxică a fost interzisă de legile internaționale, dar folosită totuși?", "k": ["gaz"], "e": "Gazele toxice."}, {"p": "Ce mijloc de luptă a început ca observator, apoi a primit bombe?", "k": ["avion"], "e": "Avionul."}], START = "Atinge o armă ca să afli cum a schimbat războiul. În provocare, caută arma potrivită cu descrierea.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const zones = [...lab.querySelectorAll('.zone')];
+const mark = (k, c) => zones.forEach(z => { if (z.dataset.k === k) z.classList.toggle(c, true); });
+const clear = () => zones.forEach(z => z.classList.remove('ok', 'sel'));
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (!q.all || got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+zones.forEach(z => { z.setAttribute('tabindex', '0'); z.setAttribute('role', 'button'); if (!z.getAttribute('aria-label')) z.setAttribute('aria-label', INFO[z.dataset.k][0]);
+  z.addEventListener('click', () => tap(z)); z.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tap(z); } }); });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

@@ -1,0 +1,154 @@
+slug: marile-aliante
+titlu: "Marile alianțe politico-militare în lume"
+eticheta: "Istorie · Unitatea 1 · Lecția 1 din 3"
+intrebare: "De ce au început marile puteri să-și caute aliați cu ani înainte de un război?"
+intro: "La sfârșitul secolului al XIX-lea, Europa s-a împărțit în două blocuri înarmate: **Tripla Alianță** și **Tripla Înțelegere**. Afli cine a fost în fiecare, cum s-au format și de ce o scânteie a devenit incendiu."
+durata: cam 20 de minute
+descriere: "Marile alianțe politico-militare la 1900 pentru clasa a VII-a: Alianța Celor Trei Împărați, Tripla Alianță (Puterile Centrale), Tripla Înțelegere (Antanta), Antanta Cordială, Bismarck și Delcassé, cronologie 1873–1907."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Două mâini strâng două bannere diferite: la stânga un steag albastru, la dreapta unul portocaliu, cu o stea în mijloc">
+  <path d="M60 330 V90" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  <path d="M340 330 V90" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  <path d="M60 90 H190 V200 H60Z" fill="#0b4f8a" stroke="#fff" stroke-width="4"/>
+  <path d="M340 90 H210 V200 H340Z" fill="#b4530a" stroke="#fff" stroke-width="4"/>
+  <circle cx="125" cy="145" r="20" fill="#ffd166"/><circle cx="275" cy="145" r="20" fill="#ffd166"/>
+  <path d="M200 240 L212 270 L244 273 L220 294 L227 326 L200 310 L173 326 L180 294 L156 273 L188 270Z" fill="#ffd166"/>
+  </svg>
+ghiceste:
+  intrebare: "Care alianță s-a format ca RĂSPUNS la cealaltă?"
+  variante: "a) Tripla Alianță · b) Tripla Înțelegere (Antanta) · c) niciuna, au apărut în același an"
+  raspuns: |
+    **b) Tripla Înțelegere (Antanta).** Tripla Alianță s-a format primul (1882). Antanta a apărut în mai multe etape, drept răspuns la Puterile Centrale, și s-a încheiat abia în 1907.
+sectiuni:
+- id: europa
+  titlu: "Europa în jurul anului 1900"
+  toc: Europa 1900
+  md: |
+    În ultimele decenii ale secolului al XIX-lea, Europa se dezvolta repede. **Revoluția industrială** schimba orașele și fabricile, se adoptau **constituții**, apărea **sistemul parlamentar**, iar **votul universal** se introducea treptat (doar pentru bărbați).
+
+    Dar marile puteri aveau și **interese diferite**: colonii, piețe, teritorii în Balcani. Ca să se simtă în siguranță, ele au început să se unească în **alianțe politico-militare**. Până la urmă, alianțele au dus la două **blocuri militare** care s-au confruntat în **Primul Război Mondial** (1914–1918).
+
+    :::chain
+    - **Interese diferite** ale marilor puteri
+    - **Alianțe** care se strâng în jurul a două puteri
+    - **Blocuri militare** care se înarmează tot mai mult
+    - **Crize diplomatice**, apoi războiul
+    :::
+
+    Constituirea blocurilor a avut consecințe **în interior** (tot mai mulți bani pentru armată, cursa înarmărilor) și **în exterior** (situația internațională s-a înrăutățit, au izbucnit crize diplomatice).
+- id: centrale
+  titlu: "Tripla Alianță (Puterile Centrale)"
+  toc: Tripla Alianță
+  md: |
+    **Alianța Celor Trei Împărați (1873)** a fost prima alianță. A fost semnată de **Alexandru al II-lea** (țarul Rusiei), **Franz Iosif** (împăratul Austro-Ungariei) și **Wilhelm I** (împăratul Germaniei). Avea caracter **defensiv**: dacă un stat atacă, cei trei se înțeleg între ei ce să facă. S-a destrămat, fiindcă Rusia și Austro-Ungaria se certau în **Balcani**.
+
+    Atunci, la inițiativa Germaniei, s-a semnat în **1879** o alianță între **Germania și Austro-Ungaria**, tot defensivă (se ajutau dacă Rusia îi ataca). În **1882** a aderat și **Italia**, nemulțumită de politica colonială a Franței. Așa s-a născut **Tripla Alianță**, numită și **Puterile Centrale**, după locul statelor pe harta Europei.
+
+    :::box Un nume, două nume
+    **Tripla Alianță** = **Puterile Centrale**: Germania, Austro-Ungaria, Italia. În 1914 Italia nu a intrat în război de partea lor.
+    :::
+
+    :::ro Și România era legată de ele
+    În **1883**, regele **Carol I** a semnat în secret un tratat de alianță cu Austro-Ungaria (la care a aderat și Germania), de teama Rusiei țariste. Tratatul nu a fost ratificat de Parlament, fiindcă opinia publică, în care mulți români trăiau în Austro-Ungaria, ar fi condamnat o asemenea alianță. În 1914, România s-a declarat **neutră**.
+    :::
+
+    [[lab formare]]
+- id: antanta
+  titlu: "Tripla Înțelegere (Antanta)"
+  toc: Antanta
+  md: |
+    A doua grupare a apărut **drept răspuns** la Puterile Centrale și a încercat să oprească interesele Germaniei și ale Austro-Ungariei în politica europeană și în cea colonială. S-a format în **trei etape**:
+
+    :::chain
+    - **1892:** convenția militară **Franța – Imperiul Țarist**
+    - **1904:** **Antanta Cordială**, între Marea Britanie și Franța
+    - **1907:** acordul **Marea Britanie – Imperiul Țarist**, care rezolva interesele lor coloniale din Asia: se formează **Tripla Înțelegere** (Antanta)
+    :::
+
+    :::ordine Cum s-au format alianțele
+    intrebare: Pune în ordine cronologică.
+    - Alianța Celor Trei Împărați | Rusia, Austro-Ungaria, Germania. | 1873
+    - Germania și Austro-Ungaria | Alianță defensivă împotriva Rusiei. | 1879
+    - Aderarea Italiei | Apare Tripla Alianță. | 1882
+    - Convenția franco-rusă | Prima etapă a Antantei. | 1892
+    - Antanta Cordială | Marea Britanie și Franța. | 1904
+    - Tripla Înțelegere | Se adaugă acordul anglo-rus. | 1907
+    :::
+
+    :::sortare Alianța fiecărui stat
+    nota: Pentru Italia se ia în considerare anul 1882. Din 1915 ea a intrat în război de partea Antantei.
+    cutii: Tripla Alianță (Puterile Centrale) | Tripla Înțelegere (Antanta)
+    - Germania | 1 | A fost inițiatoarea alianței din 1879.
+    - Austro-Ungaria | 1 | Partenera Germaniei din 1879.
+    - Italia (1882) | 1 | A aderat în 1882, nemulțumită de politica colonială a Franței.
+    - Franța | 2 | A semnat convenția cu Rusia (1892) și Antanta Cordială (1904).
+    - Marea Britanie | 2 | A încheiat Antanta Cordială (1904) și acordul cu Rusia (1907).
+    - Imperiul Țarist | 2 | A semnat cu Franța (1892) și cu Marea Britanie (1907).
+    :::
+
+    :::sci Ce știu istoricii azi
+    „Antanta” nu era o alianță militară strictă, ca Tripla Alianță. **Antanta Cordială** (1904) și acordul din 1907 erau mai ales **înțelegeri** între state, care își rezolvau neînțelegerile coloniale. De aceea mulți istorici le numesc „înțelegere”, nu „alianță”. În 1914, Marea Britanie a hotărât să intre în război abia după ce Germania a invadat Belgia. Pentru test, folosește totuși termenii din manual: *alianțe politico-militare*.
+    :::
+- id: personalitati
+  titlu: "Cine a făcut alianțele"
+  toc: Personalități
+  md: |
+    :::cards
+    **Otto von Bismarck** (1815–1898) om politic german, „cancelarul de fier”. A inițiat Alianța Celor Trei Împărați (1873) și a pus bazele Triplei Alianțe (1879–1882).
+    **Théophile Delcassé** (1852–1923) ministrul francez de Externe (1898–1905), adversar al Germaniei. A încheiat **Antanta Cordială** cu Marea Britanie (1904).
+    :::
+
+    :::rezolvat Exemplu rezolvat (ca la test)
+    **Cerința:** Sursa spune: „Art. I. Înaltele Părți contractante își promit pace și prietenie și nu vor intra în nicio alianță îndreptată împotriva unuia din statele lor. [...] Art. V. [...] se vor consulta în timp util asupra măsurilor militare” (Tripla Alianță, 1882). Menționați un motiv al semnării și un fel de a acționa dacă un stat ar fi atacat.
+    - Alegi din text ce arată **scopul**: „pace și prietenie” între state, fără alianțe împotriva lor.
+    - Alegi ce arată **acțiunea comună**: statele se **consultă** asupra măsurilor militare.
+    - Răspuns: motivul = apărarea păcii între semnatari; acțiunea = **consultare** și cooperare militară.
+    :::
+
+    :::randul Rândul tău: alianțe
+    În ce an s-a încheiat **Antanta Cordială**, între Marea Britanie și Franța?
+    raspuns: 1904
+    indiciu: Se află între convenția franco-rusă (1892) și acordul anglo-rus (1907).
+    rezolvare: **1904**.
+    :::
+
+    :::cards
+    **Știați că?** Împăratul german **Wilhelm al II-lea**, regele britanic **George al V-lea** și țarul **Nicolae al II-lea** erau veri: familiile regale erau înrudite, dar interesele statelor erau opuse.
+    :::
+pe_scurt:
+- "Alianțele au apărut pentru că marile puteri aveau **interese diferite**; au dus la **blocuri militare** și la Primul Război Mondial."
+- "**1873**, Alianța Celor Trei Împărați; **1879**, Germania + Austro-Ungaria; **1882**, aderă **Italia**: **Tripla Alianță** (Puterile Centrale)."
+- "**Tripla Înțelegere** (**Antanta**): **1892** convenția franco-rusă, **1904** Antanta Cordială, **1907** acordul anglo-rus."
+- "Alianțele erau **defensive**: statele se ajutau doar dacă unul era atacat."
+- "**Bismarck** a pus bazele Triplei Alianțe; **Delcassé** a încheiat Antanta Cordială."
+greseli:
+- ["Tripla Alianță și Tripla Înțelegere sunt același lucru.", "Sunt două blocuri opuse: Puterile Centrale (Germania, Austro-Ungaria, Italia) contra Antantei (Franța, Marea Britanie, Imperiul Țarist)."]
+- ["Antanta s-a format dintr-o dată, în 1904.", "S-a format în trei etape: 1892, 1904, 1907."]
+- ["Italia a luptat alături de Puterile Centrale în 1914.", "Italia a fost în Tripla Alianță din 1882, dar în 1914 s-a declarat neutră; în 1915 a intrat în război de partea Antantei."]
+glosar:
+- [alianță politico-militară, "înțelegere între state de a se apăra împreună"]
+- [Puterile Centrale, "Tripla Alianță: Germania, Austro-Ungaria, Italia (și, mai târziu, Imperiul Otoman și Bulgaria)"]
+- [Tripla Înțelegere, "alianța Franței, Marii Britanii și Imperiului Țarist; se numește și Antanta"]
+- [Antanta Cordială, "acordul din 1904 dintre Marea Britanie și Franța"]
+- [alianță defensivă, "alianță în care statele se ajută doar dacă unul este atacat"]
+- [cursa înarmărilor, "întrecerea statelor în a produce tot mai mult armament"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 1, lecția „Marile alianțe politico-militare în lume”."
+- "[Triple Alliance](https://en.wikipedia.org/wiki/Triple_Alliance_%281882%29) (Wikipedia): formarea alianței din 1882."
+- "[Triple Entente](https://en.wikipedia.org/wiki/Triple_Entente) (Wikipedia): etapele Antantei."
+- "[Romania during World War I](https://en.wikipedia.org/wiki/Romania_during_World_War_I) (Wikipedia): tratatul secret din 1883."
+linkuri_subsol:
+- [primul-razboi.html, "Lecția următoare: Primul Război Mondial"]
+intrebari:
+- {id: "h1a-m1", at: europa, sec: europa, t: mcq, q: "De ce s-au unit marile puteri în alianțe?", o: ["aveau interese diferite și voiau să se simtă în siguranță", "voiau să formeze un singur stat", "să introducă votul universal"], a: 0, e: "Interesele diferite (colonii, Balcani) au dus la blocuri militare."}
+- {id: "h1a-m2", at: centrale, sec: centrale, t: tf, q: "Alianța Celor Trei Împărați a fost semnată de Rusia, Austro-Ungaria și Germania.", a: true, e: "A fost prima alianță, în 1873."}
+- {id: "h1a-m3", at: centrale, sec: centrale, t: mcq, q: "Care stat a aderat în 1882 la alianța germano-austro-ungară?", o: ["Italia", "Franța", "Rusia"], a: 0, e: "Așa a apărut Tripla Alianță (Puterile Centrale)."}
+- {id: "h1a-m4", at: antanta, sec: antanta, t: match, q: "Potrivește anul cu etapa Antantei.", pairs: [["1892", "convenția franco-rusă"], ["1904", "Antanta Cordială"], ["1907", "acordul anglo-rus"]], e: "Cele trei etape ale Triplei Înțelegeri."}
+- {id: "h1a-m5", at: personalitati, sec: personalitati, t: mcq, q: "Cine a încheiat Antanta Cordială, ca ministru francez de Externe?", o: ["Théophile Delcassé", "Otto von Bismarck", "Georges Clemenceau"], a: 0, e: "A fost ministru de Externe între 1898 și 1905."}
+- {id: "h1a-1", at: final, sec: centrale, t: mcq, q: "Cum se mai numește Tripla Alianță?", o: ["Puterile Centrale", "Antanta", "Axa", "Liga Națiunilor"], a: 0, e: "Numele vine de la poziția statelor semnatare în centrul Europei."}
+- {id: "h1a-2", at: final, sec: antanta, t: tf, q: "Tripla Înțelegere s-a format în mai multe etape, între 1892 și 1907.", a: true, e: "1892, 1904 și 1907."}
+- {id: "h1a-3", at: final, sec: europa, t: match, q: "Potrivește alianța cu statele ei (la formare).", pairs: [["Tripla Alianță", "Germania, Austro-Ungaria, Italia"], ["Tripla Înțelegere", "Franța, Marea Britanie, Imperiul Țarist"]], e: "Cele două blocuri."}
+- {id: "h1a-4", at: final, sec: centrale, t: mcq, q: "Ce caracter avea Alianța Celor Trei Împărați?", o: ["defensiv", "ofensiv", "pacifist", "asociativ"], a: 0, e: "Statele se înțelegeau între ele dacă erau amenințate."}
+- {id: "h1a-5", at: final, sec: personalitati, t: tf, q: "Otto von Bismarck a fost prim-ministru al Prusiei și a pus bazele Triplei Alianțe.", a: true, e: "Prim-ministru din 1862; inițiator al alianțelor din 1873–1882."}
+- {id: "h1a-6", at: final, sec: europa, t: mcq, q: "Care a fost o consecință a formării blocurilor militare?", o: ["tot mai mulți bani pentru armată și crize diplomatice", "dispariția armatelor", "scăderea cheltuielilor militare", "dezarmarea"], a: 0, e: "Cursa înarmărilor a înrăutățit situația internațională."}
+- {id: "h1a-7", at: final, sec: centrale, t: tf, q: "În 1883, regele Carol I a semnat în secret un tratat de alianță cu Austro-Ungaria.", a: true, e: "Tratatul nu a fost ratificat de Parlament."}

@@ -1,0 +1,36 @@
+<style>#lab-axa-pr .zone{cursor:pointer}#lab-axa-pr .zone:focus:not(:focus-visible){outline:none}#lab-axa-pr.joc .hj{visibility:hidden}#lab-axa-pr .zone.sel>:first-child{stroke:#ffd166;stroke-width:4}#lab-axa-pr .zone.ok>:first-child{stroke:var(--good);stroke-width:4}</style>
+<div class="lab" id="lab-axa-pr">
+<h3>Laborator: Marele Război, an de an</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: anul potrivit</button></div>
+<svg viewBox="0 0 360 264" style="max-width:440px;margin:0 auto" role="img" aria-label="Axa timpului 1914–1918, cu cinci ani pe care îi poți atinge">
+<line x1="96" y1="10" x2="96" y2="254" stroke="currentColor" stroke-width="3"/>
+<g class="zone" data-k="a14"><rect x="4" y="14" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="80" y="41" font-size="18" font-weight="700" text-anchor="end" fill="currentColor">1914</text><circle cx="96" cy="35" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="hj" x="114" y="41" font-size="16" fill="currentColor">Sarajevo; Marna</text></g><g class="zone" data-k="a15"><rect x="4" y="64" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="80" y="91" font-size="18" font-weight="700" text-anchor="end" fill="currentColor">1915</text><circle cx="96" cy="85" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="hj" x="114" y="91" font-size="16" fill="currentColor">Italia; gaze la Ypres</text></g><g class="zone" data-k="a16"><rect x="4" y="114" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="80" y="141" font-size="18" font-weight="700" text-anchor="end" fill="currentColor">1916</text><circle cx="96" cy="135" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="hj" x="114" y="141" font-size="16" fill="currentColor">Verdun; România</text></g><g class="zone" data-k="a17"><rect x="4" y="164" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="80" y="191" font-size="18" font-weight="700" text-anchor="end" fill="currentColor">1917</text><circle cx="96" cy="185" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="hj" x="114" y="191" font-size="16" fill="currentColor">SUA; Rusia iese</text></g><g class="zone" data-k="a18"><rect x="4" y="214" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="80" y="241" font-size="18" font-weight="700" text-anchor="end" fill="currentColor">1918</text><circle cx="96" cy="235" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="hj" x="114" y="241" font-size="16" fill="currentColor">armistițiul</text></g>
+</svg>
+<div class="out" aria-live="polite">Atinge un an ca să vezi ce s-a întâmplat. În provocare, evenimentele se ascund: trebuie să știi anii, ca la test.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Datele sunt cele din manual, completate cu repere din lecție.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-axa-pr'), out = lab.querySelector('.out'), INFO = {"a14": ["1914", "28 iunie: asasinarea arhiducelui Franz Ferdinand la Sarajevo. 28 iulie: Austro-Ungaria declară război Serbiei. Septembrie: bătălia de pe Marna oprește înaintarea germană; războiul de poziție începe. Tannenberg (august–septembrie): victorie germană asupra rușilor."], "a15": ["1915", "Italia intră în război de partea Antantei (mai), Bulgaria de partea Puterilor Centrale (octombrie). La Ypres, germanii folosesc pentru prima oară gaze toxice pe scară largă (22 aprilie)."], "a16": ["1916", "Bătălia de la Verdun (februarie–decembrie) este un război de uzură. România intră în război de partea Antantei (august). Pe Somme apar primele tancuri (septembrie)."], "a17": ["1917", "6 aprilie: SUA intră în război de partea Antantei, după războiul submarin fără restricții. Revoluția bolșevică (octombrie) scoate Rusia din luptă; România luptă la Mărăști, Mărășești, Oituz."], "a18": ["1918", "Martie: pacea de la Brest-Litovsk dintre Rusia și Puterile Centrale. Vara: contraofensiva Aliaților. Bulgaria, Turcia, Austro-Ungaria capitulează, iar la 11 noiembrie Germania semnează armistițiul."]}, Q0 = [{"p": "În ce an a intrat <b>SUA</b> în război?", "k": ["a17"], "e": "1917, la 6 aprilie."}, {"p": "Anul în care <b>Italia</b> a intrat în război de partea Antantei?", "k": ["a15"], "e": "1915."}, {"p": "Anul asasinării lui <b>Franz Ferdinand</b> la Sarajevo?", "k": ["a14"], "e": "28 iunie 1914."}, {"p": "Anul bătăliei de la <b>Verdun</b>?", "k": ["a16"], "e": "1916."}, {"p": "Anul în care <b>România</b> a intrat în război?", "k": ["a16"], "e": "1916, în august."}, {"p": "Anul <b>armistițiului</b> care a încheiat războiul?", "k": ["a18"], "e": "1918, 11 noiembrie."}, {"p": "Anul primei folosiri pe scară largă a <b>gazelor toxice</b>, la Ypres?", "k": ["a15"], "e": "1915."}, {"p": "Anul în care <b>Bulgaria</b> a intrat în război, de partea Puterilor Centrale?", "k": ["a15"], "e": "1915."}], START = "Atinge un an ca să vezi ce s-a întâmplat. În provocare, evenimentele se ascund: trebuie să știi anii, ca la test.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const zones = [...lab.querySelectorAll('.zone')];
+const mark = (k, c) => zones.forEach(z => { if (z.dataset.k === k) z.classList.toggle(c, true); });
+const clear = () => zones.forEach(z => z.classList.remove('ok', 'sel'));
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (!q.all || got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+zones.forEach(z => { z.setAttribute('tabindex', '0'); z.setAttribute('role', 'button'); if (!z.getAttribute('aria-label')) z.setAttribute('aria-label', INFO[z.dataset.k][0]);
+  z.addEventListener('click', () => tap(z)); z.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tap(z); } }); });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

@@ -1,0 +1,155 @@
+slug: primul-razboi
+titlu: "Primul Război Mondial. Evoluția alianțelor. Fronturile de luptă"
+eticheta: "Istorie · Unitatea 1 · Lecția 2 din 3"
+intrebare: "Cum a izbucnit, dintr-un singur foc de armă la Sarajevo, un război care a cuprins aproape toată lumea?"
+intro: "Un asasinat din 28 iunie 1914 a pus în mișcare cele două blocuri militare. Vezi cine a intrat în război și când, unde s-a luptat, ce s-a schimbat de la „războiul-fulger” la tranșee și cum s-a ajuns la armistițiul din 1918."
+durata: cam 25 de minute
+descriere: "Primul Război Mondial pentru clasa a VII-a: cauze, pretextul de la Sarajevo, evoluția alianțelor, fronturile (Vest, Est, Balcani, Italia), bătăliile de pe Marna, Tannenberg și Verdun, armistițiul din 1918."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O hartă schematică a Europei cu două săgeți mari, una albastră și una portocalie, care se ciocnesc în centru, și un mic simbol de foc">
+  <path d="M60 130 Q120 80 200 100 Q280 80 340 140 Q360 220 300 270 Q220 320 140 290 Q50 250 60 130Z" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="4"/>
+  <path d="M90 150 H190" stroke="#fff" stroke-width="16" stroke-linecap="round"/><path d="M190 120 L225 150 L190 180Z" fill="#fff"/>
+  <path d="M310 230 H210" stroke="#ffd166" stroke-width="16" stroke-linecap="round"/><path d="M210 200 L175 230 L210 260Z" fill="#ffd166"/>
+  <circle cx="200" cy="190" r="14" fill="#fff"/><path d="M200 160 L208 182 L230 186 L212 198 L216 220 L200 208 L184 220 L188 198 L170 186 L192 182Z" fill="#ffd166"/>
+  </svg>
+ghiceste:
+  intrebare: "Câte state au ajuns, în cele din urmă, să lupte de o parte sau de alta în Primul Război Mondial?"
+  variante: "a) vreo 6 · b) aproximativ 28 · c) toate statele lumii"
+  raspuns: |
+    **b) aproximativ 28.** Războiul a început între două blocuri, dar s-au alăturat tot mai multe state: Japonia (1914), Italia și Bulgaria (1915), România (1916), SUA (1917) și altele.
+sectiuni:
+- id: izbucnire
+  titlu: "Cauze, pretext și izbucnire"
+  toc: Izbucnirea
+  md: |
+    La începutul secolului XX, în Europa s-au adunat tensiuni: **cursa înarmărilor**, armate tot mai mari, **naționalismul** și rivalitățile pentru **colonii** și piețe. Regimurile erau diferite (militariste, autoritare, liberal-constituționale), dar toate se pregăteau de război, inclusiv prin **propagandă**.
+
+    **Pretextul** a venit pe **28 iunie 1914**: arhiducele **Franz Ferdinand**, moștenitorul tronului Austro-Ungariei, și soția lui au fost asasinați la **Sarajevo** de **Gavrilo Princip**. La o lună, pe **28 iulie 1914**, Austro-Ungaria a declarat război Serbiei și **alianțele au intrat în funcțiune**.
+
+    :::box Cauză sau pretext?
+    **Cauzele** adânci: înarmarea, naționalismul, rivalitățile coloniale și economice. **Pretextul**, motivul care declanșează războiul: asasinatul de la Sarajevo. Fără cauze, un asasinat nu ar fi pus Europa în flăcări.
+    :::
+
+    Unele state au rămas **neutre**: **Italia**, **Danemarca**, **România**. Italia și România au intrat în război mai târziu, de partea Antantei.
+- id: aliante
+  titlu: "Cum s-au schimbat alianțele"
+  toc: Alianțele
+  md: |
+    Războiul a atras **28 de state**. Alianțele s-au modificat pe parcurs, după **interesele naționale** și promisiunile primite:
+
+    :::cards
+    **Antanta** Marea Britanie, Franța, Imperiul Țarist; se adaugă **Japonia** (1914), **Italia** (1915), **România** (1916), **SUA** (1917).
+    **Puterile Centrale** Germania, Austro-Ungaria; se adaugă **Imperiul Otoman** (1914) și **Bulgaria** (1915).
+    :::
+
+    Observă: **Italia** a trecut din Tripla Alianță în tabăra Antantei, iar **Rusia** (Imperiul Țarist) a ieșit din război în 1917–1918.
+
+    :::sortare Cine s-a alăturat cui
+    nota: Danemarca și Spania au rămas neutre tot războiul; Italia și România au fost neutre la început.
+    runda: 10
+    cutii: Antanta | Puterile Centrale | A rămas neutru
+    - Franța | 1 | Din 1892 în alianță cu Rusia.
+    - Marea Britanie | 1 | Principala putere maritimă a Antantei.
+    - Japonia | 1 | A intrat în 1914.
+    - Italia | 1 | Din 1915 de partea Antantei (era în Tripla Alianță înainte).
+    - România | 1 | A intrat în 1916.
+    - SUA | 1 | A intrat în 1917.
+    - Germania | 2 | Conducătoarea Puterilor Centrale.
+    - Austro-Ungaria | 2 | Alături de Germania de la început.
+    - Imperiul Otoman | 2 | A intrat în 1914.
+    - Bulgaria | 2 | A intrat în 1915.
+    - Danemarca | 3 | A rămas neutră tot războiul.
+    - Spania | 3 | A rămas neutră tot războiul.
+    :::
+
+    :::rezolvat Exemplu rezolvat: diagramele alianțelor
+    **Cerința:** Pe baza diagramelor din manual, numește un stat care apare în ambele alianțe.
+    - Cauți un stat care a fost într-un bloc **înainte** și în celălalt **după**.
+    - **Italia**: în Tripla Alianță (până în 1914), apoi de partea Antantei (din 1915).
+    - Răspuns: **Italia** (alt exemplu: România, care a avut tratat cu Puterile Centrale până în 1914 și a intrat de partea Antantei în 1916).
+    :::
+- id: fronturi
+  titlu: "Fronturile de luptă"
+  toc: Fronturile
+  md: |
+    Pe **fronturile principale** s-a luptat tot războiul, între statele conducătoare ale celor două alianțe. **Fronturile secundare** au fost deschise pentru mai puțin timp.
+
+    :::cards
+    **Frontul de Vest** Franța, Marea Britanie și (din 1917) SUA contra Germaniei. **Principal.**
+    **Frontul de Est** Imperiul Țarist și (din 1916) România contra Austro-Ungariei, Germaniei, Imperiului Otoman și Bulgariei. **Principal.**
+    **Balcani** armata sârbă contra celei austro-ungare și bulgare. **Secundar.**
+    **Italia** armata italiană contra celei austro-ungare. **Secundar.**
+    **Orientul Apropiat** armatele otomană și germană contra celei britanice. **Secundar.**
+    :::
+
+    Luptele au avut trei forme: **război ofensiv** (Marna și Tannenberg, 1914), **război de poziții** în **tranșee** (Champagne, 1915) și **război de uzură** (Verdun, 1916). Au apărut **arme noi**: tancuri, aviație, gaze toxice, mitraliere, tunuri uriașe.
+
+    [[lab axa]]
+
+- id: sfarsit
+  titlu: "Spre sfârșitul războiului"
+  toc: Sfârșitul
+  md: |
+    Planul german (**Planul Schlieffen**) voia să învingă repede Franța, apoi Rusia. Nu a mers: la **Marna** (septembrie 1914) înaintarea germană a fost oprită, iar războiul a devenit unul **de poziții**.
+
+    În 1918, **Antanta** avea mai multe resurse, o mai bună coordonare, **tancuri** și trupe americane. Comandantul suprem al forțelor aliate pe Frontul de Vest a fost generalul **Ferdinand Foch**. Contraofensiva din iulie 1918 (a doua bătălie de pe Marna) a respins armata germană. **Rusia** ieșise din război, dar Germania a trebuit totuși să mențină trupe în Est.
+
+    :::chain
+    - **29 septembrie 1918:** capitulează **Bulgaria**
+    - **30 octombrie:** capitulează **Imperiul Otoman**
+    - **3 noiembrie:** capitulează **Austro-Ungaria**
+    - **11 noiembrie:** **Germania** semnează armistițiul, la Rethondes
+    :::
+
+    :::test
+    **Manualul:** „Ca urmare a războiului s-au dezintegrat patru imperii: Țarist, Otoman, German și Austro-Ungar.”
+    ---
+    **Corect.** Acestea sunt imperiile care au dispărut. Nu uita: **Rusia** a ieșit din război înaintea celorlalți (pacea de la Brest-Litovsk, martie 1918).
+    :::
+
+    :::randul Rândul tău: SUA
+    În ce an au intrat Statele Unite în război, de partea Antantei?
+    raspuns: 1917
+    indiciu: Au intrat după ce Germania a decretat războiul submarin fără restricții.
+    rezolvare: În **1917**, la 6 aprilie.
+    :::
+pe_scurt:
+- "Cauze: **cursa înarmărilor**, **naționalismul**, rivalitățile coloniale. **Pretext:** asasinarea lui Franz Ferdinand la **Sarajevo** (**28 iunie 1914**)."
+- "**28 iulie 1914:** Austro-Ungaria declară război Serbiei; războiul atrage **28 de state**."
+- "Antanta primește **Japonia** (1914), **Italia** (1915), **România** (1916), **SUA** (1917). Puterile Centrale: **Imperiul Otoman** (1914), **Bulgaria** (1915)."
+- "Fronturi principale: **Vest** și **Est**; secundare: **Balcani**, **Italia**, **Orientul Apropiat**."
+- "Forme de luptă: **ofensiv** (Marna, Tannenberg), **de poziții** (Champagne), **de uzură** (Verdun)."
+- "Capitulări în 1918: **Bulgaria**, **Turcia**, **Austro-Ungaria**, apoi **Germania (11 noiembrie)**."
+greseli:
+- ["Primul Război Mondial a început cu atacul Germaniei asupra Poloniei.", "Acela e al Doilea Război Mondial (1939). Primul a început în 1914, după asasinatul de la Sarajevo."]
+- ["România a intrat în război în 1914.", "România a rămas neutră în 1914 și a intrat în august 1916, de partea Antantei."]
+- ["Italia a luptat de partea Puterilor Centrale.", "Era în Tripla Alianță, dar în 1915 a intrat în război de partea Antantei."]
+glosar:
+- [pretext, "motivul invocat pentru a începe ceva (aici, asasinatul de la Sarajevo)"]
+- [front, "zona în care se luptă două armate"]
+- [război de poziții, "luptă în tranșee, în care linia frontului se mișcă puțin"]
+- [război de uzură, "luptă lungă, care epuizează resursele inamicului (Verdun)"]
+- [neutru, "stat care nu ia parte la un război"]
+- [armistițiu, "încetarea luptelor, înainte de pacea definitivă"]
+- [capitulare, "încetarea luptei și predarea învinsului"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 1, lecția „Primul Război Mondial. Evoluția alianțelor. Fronturile de luptă”."
+- "[World War I](https://en.wikipedia.org/wiki/World_War_I) (Wikipedia): cronologie, intrarea statelor în război, armistițiul din 11 noiembrie 1918."
+- "[Armistice of 11 November 1918](https://en.wikipedia.org/wiki/Armistice_of_11_November_1918) (Wikipedia): semnat la Compiègne (Rethondes)."
+linkuri_subsol:
+- [marile-aliante.html, "Lecția anterioară: Marile alianțe"]
+- [armament-victime.html, "Studiu de caz: noul armament și victimele lui"]
+intrebari:
+- {id: "h1b-m1", at: izbucnire, sec: izbucnire, t: mcq, q: "Care a fost pretextul izbucnirii războiului?", o: ["asasinarea lui Franz Ferdinand la Sarajevo", "invazia Poloniei", "bombardarea Pearl Harbor"], a: 0, e: "28 iunie 1914."}
+- {id: "h1b-m2", at: izbucnire, sec: izbucnire, t: tf, q: "În 1914, România a intrat în război de partea Antantei.", a: false, e: "Fals: a rămas neutră și a intrat în 1916."}
+- {id: "h1b-m3", at: aliante, sec: aliante, t: match, q: "Potrivește statul cu anul intrării în război.", pairs: [["Japonia", "1914"], ["Italia", "1915"], ["România", "1916"], ["SUA", "1917"]], e: "Toate de partea Antantei."}
+- {id: "h1b-m4", at: fronturi, sec: fronturi, t: mcq, q: "Bătălia de la Verdun (1916) a fost un război:", o: ["de uzură", "de poziții scurt", "ofensiv fulger"], a: 0, e: "O luptă lungă, care a epuizat ambele armate."}
+- {id: "h1b-m5", at: sfarsit, sec: sfarsit, t: tf, q: "Planul Schlieffen prevedea învingerea mai întâi a Franței, apoi a Rusiei.", a: true, e: "Planul a eșuat la Marna."}
+- {id: "h1b-1", at: final, sec: izbucnire, t: mcq, q: "Cine l-a asasinat pe arhiducele Franz Ferdinand?", o: ["Gavrilo Princip", "Gheorghe Brătianu", "Ferdinand Foch", "Woodrow Wilson"], a: 0, e: "La Sarajevo, 28 iunie 1914."}
+- {id: "h1b-2", at: final, sec: aliante, t: mcq, q: "Care stat s-a alăturat Puterilor Centrale în 1915?", o: ["Bulgaria", "Italia", "Japonia", "România"], a: 0, e: "Imperiul Otoman în 1914, Bulgaria în 1915."}
+- {id: "h1b-3", at: final, sec: fronturi, t: tf, q: "Frontul Balcanic a fost un front principal.", a: false, e: "Corect: a fost un front secundar; cele principale erau Vestul și Estul."}
+- {id: "h1b-4", at: final, sec: fronturi, t: match, q: "Potrivește bătălia cu forma de luptă.", pairs: [["Marna", "război ofensiv"], ["Champagne", "război de poziții"], ["Verdun", "război de uzură"]], e: "Marna și Tannenberg (1914) au fost ofensive."}
+- {id: "h1b-5", at: final, sec: sfarsit, t: mcq, q: "Cine a semnat ultimul armistițiul, la 11 noiembrie 1918?", o: ["Germania", "Bulgaria", "Imperiul Otoman", "Austro-Ungaria"], a: 0, e: "Celelalte capitulaseră înaintea ei."}
+- {id: "h1b-6", at: final, sec: sfarsit, t: mcq, q: "Cine a fost comandantul suprem al forțelor aliate pe Frontul de Vest în 1918?", o: ["Ferdinand Foch", "Otto von Bismarck", "Alexandru Averescu", "Georges Clemenceau"], a: 0, e: "A condus și semnarea armistițiului."}
+- {id: "h1b-7", at: final, sec: sfarsit, t: tf, q: "Printre imperiile dezintegrate după război s-a aflat și cel Otoman.", a: true, e: "Țarist, Otoman, German, Austro-Ungar."}
+- {id: "h1b-8", at: final, sec: izbucnire, t: tf, q: "Cursa înarmărilor și naționalismul au fost cauze ale războiului.", a: true, e: "Asasinatul a fost doar pretextul."}
