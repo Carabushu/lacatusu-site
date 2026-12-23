@@ -1,0 +1,96 @@
+slug: lire-campagne
+titlu: "Je lis et je comprends : animaux et campagne"
+eticheta: "Limba franceză · Unitatea 7 · Lecția 8 din 10"
+intrebare: "Poți convinge o mamă care „nu vrea animale în casă” să accepte un animal?"
+intro: "Rubrica *Je lis et je comprends*: două texte: o **discuție despre un animal de companie** (un băiat vrea un câine, mama spune „nu”) și o **fermă pedagogică** unde elevii dintr-un oraș descoperă animalele. Textele sunt scrise de noi, pe aceeași temă."
+durata: cam 20 de minute
+descriere: "Texte despre animale și campanie în franceză, clasa a VII-a: animal de compagnie, ferme pédagogique, vrai faux on ne sait pas, cuvinte-cheie, citire, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🐕</text><text x="290" y="150" font-size="90" text-anchor="middle">🐹</text><text x="110" y="300" font-size="90" text-anchor="middle">🐴</text><text x="290" y="300" font-size="90" text-anchor="middle">🌱</text></svg>
+ghiceste:
+  intrebare: "Ce este „une ferme pédagogique”?"
+  variante: "a) o fermă unde copiii învață despre animale și natură · b) o școală de zbor · c) un magazin"
+  raspuns: |
+    **a) o fermă unde copiii învață despre animale și natură.** *Pédagogique* vine de la *pédagogie* (educație).
+sectiuni:
+- id: texte-a
+  titlu: "Texte A : un animal à la maison"
+  toc: Un animal acasă
+  md: |
+    *— Maman, mon copain a un petit chien. Je peux en avoir un aussi ? demande Tom.*
+    *— Non, répond sa mère. Un chien salit la maison.*
+    *— Alors un chat ? propose sa sœur Lou.*
+    *— Impossible, je suis allergique aux poils de chat.*
+    *— Un poisson rouge, alors ? dit Tom.*
+    *— Peut-être un poisson, répond sa mère en riant. Mais pas un chien !*
+    *Tom adore les animaux. Plus tard, il veut devenir vétérinaire.*
+
+    (Text scris de noi.)
+
+    :::rezolvat Exemplu rezolvat: vrai, faux ou on ne sait pas ?
+    Afirmația: *La mère de Tom est allergique aux poils de chien.*
+    - În text: *allergique aux poils de chat*.
+    - Despre câini nu spune nimic.
+    - Răspuns: **fals**.
+    :::
+
+    :::randul Rândul tău: ce vrea Tom?
+    Ce meserie vrea Tom să aibă mai târziu? Un cuvânt (fără articol).
+    raspuns: vétérinaire
+    indiciu: Îngrijește animalele.
+    rezolvare: **Vétérinaire.**
+    :::
+
+    [[mini]]
+- id: texte-b
+  titlu: "Texte B : la ferme pédagogique"
+  toc: Ferma pedagogică
+  md: |
+    *Pendant une semaine, une classe de collégiens quitte la ville pour la campagne. Les élèves visitent une ferme pédagogique. Ils découvrent des poules, des vaches, des chèvres, des lapins et des moutons. Ils posent beaucoup de questions et aident à nourrir les animaux. La ferme accueille le public le mercredi, le samedi et le dimanche, de 14 h à 17 h.*
+
+    (Text scris de noi.)
+
+    :::test
+    La test scrii ce spune textul: vizita are loc o săptămână; fermă deschisă mercredi, samedi, dimanche.
+    ---
+    Poți observa că „on ne sait pas” e răspunsul când textul nu spune: de exemplu, dacă elevii au dormit la fermă.
+    :::
+
+    [[lab lire]]
+
+    [[mini]]
+pe_scurt:
+- "Citire: **vrai, faux, on ne sait pas**."
+- "**Animal de compagnie**: **un chien, un chat, un poisson rouge**."
+- "**Une ferme pédagogique** = fermă unde înveți despre animale."
+- "**Un vétérinaire** = medic veterinar."
+- "Răspunzi **după text**, nu după părerea ta."
+greseli:
+- ["allergique des poils", "*allergique **aux** poils*"]
+- ["un vétérinaire = un medic de oameni", "*vétérinaire* = pentru animale"]
+- ["on ne sait pas = fals", "*on ne sait pas* = textul nu spune"]
+glosar:
+- ["un animal de compagnie", "un animal de companie"]
+- ["un vétérinaire", "un medic veterinar"]
+- ["une ferme pédagogique", "o fermă pedagogică"]
+- ["allergique", "alergic"]
+- ["salir", "a murdări"]
+- ["un poisson rouge", "un pește auriu"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 7, „Je lis et je comprends”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["liaison.html", "Lecția anterioară: Coin phonétique : la liaison"]
+- ["village-prefere.html", "Lecția următoare: Je m'informe : Le village préféré des Français"]
+intrebari:
+- {"id": "f7h-m1", "at": "texte-a", "sec": "texte-a", "t": "tf", "q": "Mama e alergică la părul de pisică.", "a": true, "e": "Chat."}
+- {"id": "f7h-m2", "at": "texte-a", "sec": "texte-a", "t": "mcq", "q": "Ce animal e „peut-être” acceptat?", "o": ["un poisson", "un chien", "un chat", "un cheval"], "a": 0, "e": "Poisson."}
+- {"id": "f7h-m3", "at": "texte-b", "sec": "texte-b", "t": "mcq", "q": "Câte zile e vizita?", "o": ["o săptămână", "o zi", "două ore", "o lună"], "a": 0, "e": "Semaine."}
+- {"id": "f7h-m4", "at": "texte-b", "sec": "texte-b", "t": "tf", "q": "Ferma e deschisă publicului sâmbăta.", "a": true, "e": "Samedi."}
+- {"id": "f7h-1", "at": "final", "sec": "texte-a", "t": "mcq", "q": "„Un vétérinaire” este:", "o": ["un medic veterinar", "un fermier", "un profesor", "un vânzător"], "a": 0, "e": "Vétérinaire."}
+- {"id": "f7h-2", "at": "final", "sec": "texte-a", "t": "mcq", "q": "„Allergique” înseamnă:", "o": ["alergic", "fericit", "obosit", "supărat"], "a": 0, "e": "Alergic."}
+- {"id": "f7h-3", "at": "final", "sec": "texte-a", "t": "mcq", "q": "Ce propune sora lui Tom?", "o": ["un chat", "un cheval", "un lapin", "un canard"], "a": 0, "e": "Chat."}
+- {"id": "f7h-4", "at": "final", "sec": "texte-b", "t": "mcq", "q": "Ce fac elevii la fermă?", "o": ["pun întrebări și ajută", "dorm", "se joacă pe calculator", "vând produse"], "a": 0, "e": "Questions."}
+- {"id": "f7h-5", "at": "final", "sec": "texte-b", "t": "tf", "q": "Elevii vizitează o fermă pedagogică.", "a": true, "e": "Pédagogique."}
+- {"id": "f7h-6", "at": "final", "sec": "texte-b", "t": "tf", "q": "Textul spune că elevii dorm la fermă.", "a": false, "e": "On ne sait pas."}
+- {"id": "f7h-7", "at": "final", "sec": "texte-b", "t": "mcq", "q": "Ferma e deschisă între:", "o": ["14 h și 17 h", "8 h și 12 h", "20 h și 22 h", "toată ziua"], "a": 0, "e": "14–17."}
+- {"id": "f7h-8", "at": "final", "sec": "texte-a", "t": "tf", "q": "Tom vrea să devină vétérinaire.", "a": true, "e": "Vétérinaire."}

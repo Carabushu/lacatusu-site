@@ -1,0 +1,110 @@
+slug: passe-compose-avoir
+titlu: "Le passé composé avec l'auxiliaire avoir"
+eticheta: "Limba franceză · Unitatea 7 · Lecția 5 din 10"
+intrebare: "Cum spui „am dansat”, „ai ascultat” și „ei au ales” în franceză?"
+intro: "Rubrica *Je m'entraîne en grammaire* (1): **passé composé cu auxiliarul avoir**: *avoir (prezent) + participiul trecut*. Participiile verbelor în **-er** se termină în **-é**, cele în **-ir** în **-i**, iar verbele din grupa a III-a au participii neregulate (*eu, été, fait, dit, pris, mis, lu, bu, vu*)."
+durata: cam 20 de minute
+descriere: "Passé composé cu avoir în franceză, clasa a VII-a: j'ai dansé, tu as fini, participii neregulate eu, été, fait, dit, pris, negație și întrebare, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">⏪</text><text x="290" y="150" font-size="90" text-anchor="middle">🕺</text><text x="110" y="300" font-size="90" text-anchor="middle">📚</text><text x="290" y="300" font-size="90" text-anchor="middle">✅</text></svg>
+ghiceste:
+  intrebare: "Cum spui „Am ascultat muzică”?"
+  variante: "a) J'ai écouté de la musique. · b) Je suis écouté de la musique. · c) J'écouté de la musique."
+  raspuns: |
+    **a) J'ai écouté de la musique.** *Avoir* la prezent + participiul: *j'ai écouté*.
+sectiuni:
+- id: formation
+  titlu: "La formation"
+  toc: Formarea
+  md: |
+    **Passé composé** = **avoir** la prezent + **participiul trecut**.
+
+    | Subiect | avoir | participiu (-er) |
+    |---|---|---|
+    | je | **ai** | dansé |
+    | tu | **as** | écouté |
+    | il / elle | **a** | travaillé |
+    | nous | **avons** | voyagé |
+    | vous | **avez** | fini (-ir: **-i**) |
+    | ils / elles | **ont** | choisi |
+
+    **Participii:** -er → **-é** (*danser → dansé*); -ir → **-i** (*finir → fini*).
+    **Negația:** *Je n'ai pas dansé.* **Întrebarea:** *As-tu dansé ?* / *Est-ce que tu as dansé ?*
+
+    [[lab avoir]]
+
+    [[mini]]
+- id: irreguliers
+  titlu: "Participes irréguliers"
+  toc: Participii neregulate
+  md: |
+    | infinitiv | participiu | exemplu |
+    |---|---|---|
+    | avoir | **eu** | *J'ai eu de la chance.* |
+    | être | **été** | *Il a été gentil.* |
+    | faire | **fait** | *J'ai fait les courses.* |
+    | dire | **dit** | *Elle a dit la vérité.* |
+    | prendre | **pris** | *J'ai pris le bus.* |
+    | mettre | **mis** | *Elle a mis sa robe.* |
+    | lire | **lu** | *Tu as lu ce livre ?* |
+    | boire | **bu** | *Nous avons bu du thé.* |
+    | voir | **vu** | *Ils ont vu un film.* |
+    | pouvoir / vouloir | **pu / voulu** | *Ils ont voulu partir.* |
+
+    :::ordine Cuvinte în ordine: passé composé
+    mod: cuvinte
+    limba: fr
+    - J' / ai / visité / une ferme. || Avoir + participiu. || Am vizitat o fermă.
+    - Nous / n' / avons / pas / dansé. || N' + avoir + pas + participiu. || Noi nu am dansat.
+    - Elle / a / pris / le bus. || Prendre → pris. || Ea a luat autobuzul.
+    :::
+
+    :::rezolvat Exemplu rezolvat: participiul
+    Completează: *Les enfants ont ___ des glaces.* (manger)
+    - Verb în **-er**: participiu în **-é**.
+    - *Manger → mangé*.
+    - Răspuns: *Les enfants ont **mangé** des glaces.*
+    :::
+
+    :::randul Rândul tău: participiul
+    Completează: *Nous avons ___ un bon film.* (voir)
+    raspuns: vu
+    indiciu: Participiu neregulat din tabel.
+    rezolvare: *Nous avons **vu** un bon film.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Passé composé = avoir (prezent) + participiu**."
+- "Participii: **-er → -é**, **-ir → -i**."
+- "Neregulate: **eu, été, fait, dit, pris, mis, lu, bu, vu**."
+- "Negația: **Je n'ai pas dansé**."
+- "Întrebare: **As-tu dansé ?** / **Est-ce que tu as dansé ?**"
+greseli:
+- ["j'ai dansé? (corect)", "*Je n'ai pas dansé*, nu *je n'ai dansé pas*"]
+- ["il a fais", "*il a **fait***"]
+- ["nous avons bois", "*nous avons **bu***"]
+glosar:
+- ["le passé composé", "trecutul compus"]
+- ["un participe passé", "un participiu trecut"]
+- ["un auxiliaire", "un auxiliar"]
+- ["avoir", "a avea"]
+- ["hier", "ieri"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 7, „Je m'entraîne en grammaire : Le passé composé avec l'auxiliaire avoir”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["animaux-ferme.html", "Lecția anterioară: Les animaux de la ferme"]
+- ["verbe-dire.html", "Lecția următoare: Le présent du verbe « dire »"]
+intrebari:
+- {"id": "f7e-m1", "at": "formation", "sec": "formation", "t": "mcq", "q": "„J'___ dansé.”", "o": ["ai", "as", "a", "ont"], "a": 0, "e": "Ai."}
+- {"id": "f7e-m2", "at": "formation", "sec": "formation", "t": "mcq", "q": "Participiul lui „finir”:", "o": ["fini", "finit", "finé", "finis"], "a": 0, "e": "Fini."}
+- {"id": "f7e-m3", "at": "irreguliers", "sec": "irreguliers", "t": "mcq", "q": "Participiul lui „faire”:", "o": ["fait", "fais", "faire", "faisé"], "a": 0, "e": "Fait."}
+- {"id": "f7e-m4", "at": "irreguliers", "sec": "irreguliers", "t": "tf", "q": "Participiul lui „voir” e „vu”.", "a": true, "e": "Vu."}
+- {"id": "f7e-1", "at": "final", "sec": "formation", "t": "mcq", "q": "„Nous ___ voyagé.”", "o": ["avons", "avez", "ont", "ai"], "a": 0, "e": "Avons."}
+- {"id": "f7e-2", "at": "final", "sec": "formation", "t": "mcq", "q": "„Vous ___ fini.”", "o": ["avez", "avons", "ont", "as"], "a": 0, "e": "Avez."}
+- {"id": "f7e-3", "at": "final", "sec": "formation", "t": "mcq", "q": "Participiul lui „choisir”:", "o": ["choisi", "choisé", "choisit", "choisis"], "a": 0, "e": "Choisi."}
+- {"id": "f7e-4", "at": "final", "sec": "irreguliers", "t": "match", "q": "Asociază.", "pairs": [["faire", "fait"], ["dire", "dit"], ["prendre", "pris"], ["boire", "bu"]], "e": "Participii."}
+- {"id": "f7e-5", "at": "final", "sec": "irreguliers", "t": "tf", "q": "„Il a été” e la passé composé.", "a": true, "e": "Été."}
+- {"id": "f7e-6", "at": "final", "sec": "formation", "t": "mcq", "q": "Negația corectă:", "o": ["Je n'ai pas dansé.", "Je ne pas ai dansé.", "Je n'ai dansé pas.", "Je ai pas dansé."], "a": 0, "e": "N'ai pas."}
+- {"id": "f7e-7", "at": "final", "sec": "irreguliers", "t": "mcq", "q": "Participiul lui „mettre”:", "o": ["mis", "mit", "mettu", "mettre"], "a": 0, "e": "Mis."}
+- {"id": "f7e-8", "at": "final", "sec": "formation", "t": "tf", "q": "Participiul verbelor în -er se termină în -é.", "a": true, "e": "-é."}

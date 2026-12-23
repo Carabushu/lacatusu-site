@@ -1,0 +1,85 @@
+slug: liaison
+titlu: "Coin phonétique : la liaison"
+eticheta: "Limba franceză · Unitatea 7 · Lecția 7 din 10"
+intrebare: "De ce în „les arbres” se aude „lez-arbres”, dar în „les livres” nu?"
+intro: "**Coin phonétique**: **legătura** (*la liaison*): când un cuvânt se termină într-o consoană care nu se aude și cuvântul următor începe cu o **vocală** sau cu **h mut**, consoana se pronunță împreună cu vocala: *les arbres* [lez-arbr]."
+durata: cam 20 de minute
+descriere: "La liaison în franceză, clasa a VII-a: les arbres, deux enfants, ils habitent, un bon ami, mon petit ami, consoane /z/ /t/ /n/, pronunție și exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🔊</text><text x="290" y="150" font-size="90" text-anchor="middle">🔗</text><text x="110" y="300" font-size="90" text-anchor="middle">👂</text><text x="290" y="300" font-size="90" text-anchor="middle">🗣️</text></svg>
+ghiceste:
+  intrebare: "Cum se pronunță „les amis”?"
+  variante: "a) lez-ami (cu legătură) · b) le-ami (fără) · c) les-ami cu s final apăsat"
+  raspuns: |
+    **a) lez-ami.** Litera finală **s** se aude ca **/z/** când urmează o vocală.
+sectiuni:
+- id: liaison
+  titlu: "La liaison"
+  toc: Legătura
+  md: |
+    | Consoana | Se aude ca | Exemple |
+    |---|---|---|
+    | **s, x** | **/z/** | *les arbres, deux enfants, ils habitent* |
+    | **t, d** | **/t/** | *mon petit ami, un grand homme* |
+    | **n** | **/n/** | *un avion, un bon ami, on écoute* |
+
+    **Când:** consoana finală (în scris) + **vocală** sau **h mut** la începutul cuvântului următor, în aceeași grupă de sens.
+
+    **Nu faci legătura** înaintea unui **h aspirat** (*les hérissons* nu *lez-hérissons*) și, de obicei, după *et* (*un livre et un stylo*).
+
+    [[lab liaison]]
+
+    [[mini]]
+- id: pratique
+  titlu: "Pratique"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: unde e legătura?
+    În *Nous aimons les animaux* unde se face legătura?
+    - *Nous aimons*: *s* final + vocală **a** → /z/.
+    - *Les animaux*: *s* + vocală → /z/.
+    - Răspuns: **nous_aimons** și **les_animaux**.
+    :::
+
+    :::randul Rândul tău: ce sunet?
+    În *mon petit ami*, ce sunet se aude între *petit* și *ami*? Scrie litera sunetului: **t**, **z** sau **n**.
+    raspuns: t
+    indiciu: *petit* se termină în **t**.
+    rezolvare: **/t/**: *mon peti-t-ami*.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Liaison** = consoană finală + vocală / h mut."
+- "**s, x → /z/**: **les arbres, deux enfants**."
+- "**t, d → /t/**: **un grand homme**."
+- "**n → /n/**: **un bon ami, on écoute**."
+- "**Fără legătură** la **h aspirat**: **les hérissons**."
+greseli:
+- ["les hérissons cu liaison", "*les / hérissons* (h aspirat)"]
+- ["un petit livre cu liaison", "fără legătură: livre începe cu consoană"]
+- ["les amis fără /z/", "*lez-amis*"]
+glosar:
+- ["la liaison", "legătura (între cuvinte)"]
+- ["une voyelle", "o vocală"]
+- ["une consonne", "o consoană"]
+- ["un h muet", "un h mut"]
+- ["un h aspiré", "un h aspirat"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 7, „Coin phonétique : La liaison”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["verbe-dire.html", "Lecția anterioară: Le présent du verbe « dire »"]
+- ["lire-campagne.html", "Lecția următoare: Je lis et je comprends : animaux et campagne"]
+intrebari:
+- {"id": "f7g-m1", "at": "liaison", "sec": "liaison", "t": "mcq", "q": "„Les arbres”: sunetul legăturii:", "o": ["/z/", "/t/", "/n/", "nu există"], "a": 0, "e": "/z/."}
+- {"id": "f7g-m2", "at": "liaison", "sec": "liaison", "t": "mcq", "q": "„Un bon ami”: sunetul legăturii:", "o": ["/n/", "/z/", "/t/", "/r/"], "a": 0, "e": "/n/."}
+- {"id": "f7g-m3", "at": "pratique", "sec": "pratique", "t": "mcq", "q": "„Mon petit ami”: sunetul:", "o": ["/t/", "/z/", "/n/", "/s/"], "a": 0, "e": "/t/."}
+- {"id": "f7g-m4", "at": "pratique", "sec": "pratique", "t": "tf", "q": "Se face legătura înaintea unui h aspirat.", "a": false, "e": "Nu."}
+- {"id": "f7g-1", "at": "final", "sec": "liaison", "t": "mcq", "q": "„Deux enfants”: sunetul:", "o": ["/z/", "/t/", "/n/", "nu există"], "a": 0, "e": "/z/."}
+- {"id": "f7g-2", "at": "final", "sec": "liaison", "t": "mcq", "q": "„Un grand homme”: sunetul:", "o": ["/t/", "/z/", "/n/", "/s/"], "a": 0, "e": "/t/."}
+- {"id": "f7g-3", "at": "final", "sec": "liaison", "t": "mcq", "q": "„Ils habitent”: sunetul:", "o": ["/z/", "/t/", "/n/", "nu există"], "a": 0, "e": "/z/."}
+- {"id": "f7g-4", "at": "final", "sec": "liaison", "t": "match", "q": "Asociază.", "pairs": [["les arbres", "/z/"], ["un petit ami", "/t/"], ["un avion", "/n/"], ["deux enfants", "/z/"]], "e": "Liaison."}
+- {"id": "f7g-5", "at": "final", "sec": "liaison", "t": "tf", "q": "Legătura apare între consoană finală și vocală.", "a": true, "e": "Vocală."}
+- {"id": "f7g-6", "at": "final", "sec": "pratique", "t": "mcq", "q": "Fără legătură:", "o": ["les hérissons", "les amis", "ils habitent", "un bon ami"], "a": 0, "e": "H aspirat."}
+- {"id": "f7g-7", "at": "final", "sec": "pratique", "t": "mcq", "q": "Se face legătura în:", "o": ["les abricots", "les livres", "les plantes", "les chiens"], "a": 0, "e": "Vocală."}
+- {"id": "f7g-8", "at": "final", "sec": "pratique", "t": "tf", "q": "„Les livres” are legătură cu /z/.", "a": false, "e": "Consoană."}

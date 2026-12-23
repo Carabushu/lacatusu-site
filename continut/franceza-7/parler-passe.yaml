@@ -1,0 +1,95 @@
+slug: parler-passe
+titlu: "Raconter un événement au passé"
+eticheta: "Limba franceză · Unitatea 7 · Lecția 2 din 10"
+intrebare: "Cum povestești ce ai făcut ieri, săptămâna trecută sau vara trecută?"
+intro: "Rubrica *Je pratique*: **vorbești despre activități trecute** (*hier, avant-hier, la semaine passée*) și **povestești un eveniment** în ordine (*d'abord, ensuite, puis, après, enfin*). Pui și **întrebări despre o experiență trecută**."
+durata: cam 20 de minute
+descriere: "Povestește la trecut în franceză, clasa a VII-a: hier, avant-hier, la semaine passée, d'abord, ensuite, puis, enfin, întrebări despre vacanță, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">⏪</text><text x="290" y="150" font-size="90" text-anchor="middle">📅</text><text x="110" y="300" font-size="90" text-anchor="middle">🧭</text><text x="290" y="300" font-size="90" text-anchor="middle">💬</text></svg>
+ghiceste:
+  intrebare: "Care expresie arată trecutul?"
+  variante: "a) hier · b) demain · c) ce soir"
+  raspuns: |
+    **a) hier.** *Hier* = ieri; *demain* = mâine; *ce soir* = în seara asta.
+sectiuni:
+- id: temps
+  titlu: "Les marqueurs du passé"
+  toc: Indicatorii
+  md: |
+    | Franceză | Română |
+    |---|---|
+    | **hier** | ieri |
+    | **avant-hier** | alaltăieri |
+    | **ce matin** | azi-dimineață |
+    | **la semaine passée / dernière** | săptămâna trecută |
+    | **l'été dernier** | vara trecută |
+    | **il y a deux jours** | acum două zile |
+
+    **Povestirea în ordine:** *d'abord, ensuite, puis, après, enfin*: *D'abord, j'ai lu la leçon. Ensuite, j'ai écrit les mots clés. Enfin, j'ai compris le sujet.*
+
+    [[lab temps]]
+
+    [[mini]]
+- id: questions
+  titlu: "Poser des questions"
+  toc: Întrebări
+  md: |
+    **Întrebări despre vacanță** (și răspunsuri-model):
+
+    - *Où as-tu passé tes vacances ? — À la mer.*
+    - *Avec qui as-tu voyagé ? — Avec mes parents.*
+    - *Quel temps a-t-il fait ? — Il a fait beau.*
+    - *Combien de temps a duré ton séjour ? — Une semaine.*
+    - *Qu'est-ce que tu as vu ? — J'ai vu un château.*
+
+    :::rezolvat Exemplu rezolvat: care indicator?
+    *___, j'ai vu un bon film à la télé.* (ieri)
+    - Ieri = *hier*.
+    - Propoziția rămâne la trecut: *j'ai vu*.
+    - Răspuns: ***Hier**, j'ai vu un bon film.*
+    :::
+
+    :::randul Rândul tău: cuvântul
+    Completează: *___ , j'ai fini mes devoirs.* (la sfârșit, în sfârșit)
+    raspuns: Enfin / enfin
+    indiciu: Se folosește la sfârșitul unei povestiri.
+    rezolvare: ***Enfin**, j'ai fini mes devoirs.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Indicatori: **hier, avant-hier, la semaine passée, l'été dernier, il y a… jours**."
+- "Povestire: **d'abord, ensuite, puis, après, enfin**."
+- "**Quel temps a-t-il fait ? Il a fait beau.**"
+- "**Combien de temps a duré… ?**"
+- "Trecutul: **j'ai + participiu**."
+greseli:
+- ["hier je vais", "*hier, **j'ai été***"]
+- ["la semaine passé", "*la semaine **passée***"]
+- ["avant-hier = mâine", "*avant-hier* = alaltăieri"]
+glosar:
+- ["hier", "ieri"]
+- ["avant-hier", "alaltăieri"]
+- ["la semaine passée", "săptămâna trecută"]
+- ["il y a", "acum (timp)"]
+- ["durer", "a dura"]
+- ["un séjour", "o ședere"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 7, „Je pratique : Parler des activités au passé”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["vacances-campagne.html", "Lecția anterioară: Je repère : Des vacances à la ferme"]
+- ["a-la-campagne.html", "Lecția următoare: À la campagne"]
+intrebari:
+- {"id": "f7b-m1", "at": "temps", "sec": "temps", "t": "mcq", "q": "„Hier” înseamnă:", "o": ["ieri", "mâine", "azi", "alaltăieri"], "a": 0, "e": "Ieri."}
+- {"id": "f7b-m2", "at": "temps", "sec": "temps", "t": "mcq", "q": "„Avant-hier” înseamnă:", "o": ["alaltăieri", "mâine", "ieri", "poimâine"], "a": 0, "e": "Alaltăieri."}
+- {"id": "f7b-m3", "at": "questions", "sec": "questions", "t": "mcq", "q": "„Combien de temps a duré ton séjour ?” cere:", "o": ["durata", "locul", "persoana", "prețul"], "a": 0, "e": "Durata."}
+- {"id": "f7b-m4", "at": "questions", "sec": "questions", "t": "tf", "q": "„Il a fait beau” descrie vremea.", "a": true, "e": "Vremea."}
+- {"id": "f7b-1", "at": "final", "sec": "temps", "t": "mcq", "q": "„L'été dernier” înseamnă:", "o": ["vara trecută", "vara viitoare", "în vară acum", "toată vara"], "a": 0, "e": "Trecută."}
+- {"id": "f7b-2", "at": "final", "sec": "temps", "t": "mcq", "q": "„Il y a deux jours” înseamnă:", "o": ["acum două zile", "peste două zile", "în două zile", "două zile pe an"], "a": 0, "e": "Acum."}
+- {"id": "f7b-3", "at": "final", "sec": "temps", "t": "mcq", "q": "Prima în povestire:", "o": ["d'abord", "enfin", "puis", "après"], "a": 0, "e": "D'abord."}
+- {"id": "f7b-4", "at": "final", "sec": "temps", "t": "match", "q": "Asociază.", "pairs": [["hier", "ieri"], ["avant-hier", "alaltăieri"], ["la semaine passée", "săptămâna trecută"], ["l'été dernier", "vara trecută"]], "e": "Indicatori."}
+- {"id": "f7b-5", "at": "final", "sec": "temps", "t": "tf", "q": "„Enfin” se pune la sfârșitul povestirii.", "a": true, "e": "Sfârșit."}
+- {"id": "f7b-6", "at": "final", "sec": "questions", "t": "mcq", "q": "Cum întrebi cu cine a călătorit?", "o": ["Avec qui as-tu voyagé ?", "Où as-tu voyagé ?", "Quand as-tu voyagé ?", "Comment as-tu voyagé ?"], "a": 0, "e": "Avec qui."}
+- {"id": "f7b-7", "at": "final", "sec": "questions", "t": "mcq", "q": "„Quel temps a-t-il fait ?” cere:", "o": ["vremea", "ora", "prețul", "numele"], "a": 0, "e": "Temps."}
+- {"id": "f7b-8", "at": "final", "sec": "questions", "t": "tf", "q": "„J'ai vu” e la trecut.", "a": true, "e": "Passé composé."}

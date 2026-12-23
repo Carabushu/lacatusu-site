@@ -1,0 +1,99 @@
+slug: a-la-campagne
+titlu: "À la campagne"
+eticheta: "Limba franceză · Unitatea 7 · Lecția 3 din 10"
+intrebare: "Care e diferența dintre un potager, un verger și un champ?"
+intro: "Rubrica *Je découvre les mots* (1): **la țară**: locuri (*un village, un chemin, un champ, une ferme, un potager, un verger*), **flori** (*un tournesol, une marguerite, un coquelicot*) și **pomi fructiferi** (*un pommier, un cerisier*)."
+durata: cam 20 de minute
+descriere: "La țară în franceză, clasa a VII-a: un village, un champ, un potager, un verger, un tournesol, une marguerite, un pommier, un cerisier, vocabular și exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🌻</text><text x="290" y="150" font-size="90" text-anchor="middle">🍎</text><text x="110" y="300" font-size="90" text-anchor="middle">🏡</text><text x="290" y="300" font-size="90" text-anchor="middle">🌾</text></svg>
+ghiceste:
+  intrebare: "Unde crește un măr, un păr și un prun?"
+  variante: "a) dans un verger · b) dans un potager · c) dans un champ"
+  raspuns: |
+    **a) dans un verger.** *Un verger* = livadă; *un potager* = grădină de legume; *un champ* = câmp.
+sectiuni:
+- id: lieux
+  titlu: "Les lieux"
+  toc: Locurile
+  md: |
+    :::cards
+    **un village** *un petit village au pied d'une colline* (sat)
+    **un chemin** *le chemin qui mène à la ferme* (drum)
+    **un champ** *un champ de céréales* (câmp)
+    **une ferme** *on y élève des animaux* (fermă)
+    **un potager** *on y cultive des légumes* (grădină de legume)
+    **un verger** *des arbres fruitiers* (livadă)
+    :::
+
+    **La țară faci:** *faire du jardinage, élever des animaux, cueillir des fruits, faire des randonnées, aller à la pêche.* **La oraș:** *aller à l'opéra, visiter une exposition, prendre le métro, faire du shopping.*
+
+    [[lab lieux]]
+
+    [[mini]]
+- id: fleurs
+  titlu: "Fleurs et arbres"
+  toc: Flori și pomi
+  md: |
+    :::cards
+    **un tournesol** *tourne autour du soleil* (floarea-soarelui)
+    **une marguerite** *pétales blancs* (margaretă)
+    **un coquelicot** *pousse dans les champs* (mac)
+    **un perce-neige** *pousse sous la neige* (ghiocel)
+    **une tulipe** *fleur en forme de coupe* (lalea)
+    **un iris** *pétales violets* (stânjenel)
+    :::
+
+    **Pomii se formează cu -ier:** *une pomme → un pommier; une poire → un poirier; une prune → un prunier; un abricot → un abricotier; une cerise → un cerisier; une mûre → un mûrier; une fraise → un fraisier.*
+
+    :::rezolvat Exemplu rezolvat: pomul
+    Care e pomul care dă *des poires* ?
+    - Numele fructului: *poire*.
+    - Regula: fruct + **-ier**.
+    - Răspuns: **un poirier**.
+    :::
+
+    :::randul Rândul tău: pomul
+    Care e pomul care dă *des cerises* ? (cu articol)
+    raspuns: un cerisier / cerisier
+    indiciu: *Cerise* + *-ier*.
+    rezolvare: **Un cerisier.**
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Locuri: **un village, un chemin, un champ, une ferme, un potager, un verger**."
+- "**Potager** = legume; **verger** = pomi fructiferi."
+- "Flori: **un tournesol, une marguerite, un coquelicot, une tulipe**."
+- "Pomii: fruct + **-ier**: **pomme → pommier**."
+- "La țară: **faire du jardinage, élever des animaux, cueillir des fruits**."
+greseli:
+- ["un verger de légumes", "*un potager* = legume"]
+- ["un pomier", "*un pommier* (dublu m)"]
+- ["une tournesol", "*un* tournesol"]
+glosar:
+- ["un champ", "un câmp"]
+- ["un potager", "o grădină de legume"]
+- ["un verger", "o livadă"]
+- ["un chemin", "un drum"]
+- ["un tournesol", "floarea-soarelui"]
+- ["un pommier", "un măr (pom)"]
+- ["cueillir", "a culege"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 7, „Je découvre les mots (1) : À la campagne”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["parler-passe.html", "Lecția anterioară: Raconter un événement au passé"]
+- ["animaux-ferme.html", "Lecția următoare: Les animaux de la ferme"]
+intrebari:
+- {"id": "f7c-m1", "at": "lieux", "sec": "lieux", "t": "mcq", "q": "„Un potager” este:", "o": ["o grădină de legume", "o livadă", "un câmp", "un sat"], "a": 0, "e": "Potager."}
+- {"id": "f7c-m2", "at": "lieux", "sec": "lieux", "t": "mcq", "q": "„Un verger” este:", "o": ["o livadă", "o fermă", "un drum", "un câmp"], "a": 0, "e": "Verger."}
+- {"id": "f7c-m3", "at": "fleurs", "sec": "fleurs", "t": "mcq", "q": "Pomul care dă mere:", "o": ["un pommier", "un poirier", "un cerisier", "un prunier"], "a": 0, "e": "Pommier."}
+- {"id": "f7c-m4", "at": "fleurs", "sec": "fleurs", "t": "tf", "q": "Tournesolul se întoarce după soare.", "a": true, "e": "Tourne."}
+- {"id": "f7c-1", "at": "final", "sec": "lieux", "t": "mcq", "q": "„Un champ” este:", "o": ["un câmp", "o casă", "un drum", "un oraș"], "a": 0, "e": "Champ."}
+- {"id": "f7c-2", "at": "final", "sec": "lieux", "t": "mcq", "q": "Ce faci la țară?", "o": ["cueillir des fruits", "aller à l'opéra", "prendre le métro", "faire du shopping"], "a": 0, "e": "Cueillir."}
+- {"id": "f7c-3", "at": "final", "sec": "lieux", "t": "mcq", "q": "Ce faci la oraș?", "o": ["aller à l'opéra", "élever des animaux", "faire du jardinage", "cueillir des fruits"], "a": 0, "e": "Opéra."}
+- {"id": "f7c-4", "at": "final", "sec": "fleurs", "t": "match", "q": "Asociază fructul și pomul.", "pairs": [["une poire", "un poirier"], ["une cerise", "un cerisier"], ["une prune", "un prunier"], ["une fraise", "un fraisier"]], "e": "-ier."}
+- {"id": "f7c-5", "at": "final", "sec": "fleurs", "t": "tf", "q": "Perce-neige crește sub zăpadă.", "a": true, "e": "Perce-neige."}
+- {"id": "f7c-6", "at": "final", "sec": "fleurs", "t": "mcq", "q": "Floare cu petale albe:", "o": ["une marguerite", "un iris", "un coquelicot", "un tournesol"], "a": 0, "e": "Marguerite."}
+- {"id": "f7c-7", "at": "final", "sec": "fleurs", "t": "mcq", "q": "Floare care crește în câmp:", "o": ["un coquelicot", "un iris", "un perce-neige", "une tulipe"], "a": 0, "e": "Coquelicot."}
+- {"id": "f7c-8", "at": "final", "sec": "lieux", "t": "tf", "q": "„Un chemin” e un drum.", "a": true, "e": "Chemin."}
