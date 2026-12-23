@@ -76,6 +76,7 @@ def desen_atingibil(svg, note, slug):
 # ---------- Lecția în pași (pentru telefon) ----------
 PLIAT = re.compile(r'curio|știai|^ce (se )?(știe|știu)\b.*\bazi\b', re.I)  # titlurile de casetă care se pliază singure
 PAS_MAX, PASI_MAX = 7.5, 5  # minute pe pas; câți pași cel mult
+PASI = {}    # slug → [[titlul pasului, minute], ...], pentru misiunea de pe pagina de start
 START = {}   # slug → numele laboratorului mutat imediat după „Tu ce crezi?”
 SPRIJIN = {} # slug → [întrebările lecției]: o casetă pe care se sprijină o întrebare rămâne deschisă
 VIZIBIL = {} # slug → rădăcinile cuvintelor din textul mereu vizibil
@@ -463,6 +464,7 @@ def lesson_page(M, L, lesson_dir, tests_link=None, next_link=None):
         return t[0] if t[0] == 'Încearcă' else ', '.join(t) if len(t) < 3 or len(', '.join(t)) <= 42 else f'{t[0]}, {t[1]} + {len(t) - 2}'
     def pas(i, titlu, minu, corp): return f'<section class="pas{" on" if i == 1 else ""}" data-titlu="{esc(titlu)}" data-min="{max(1, round(minu))}">\n{corp}\n</section>\n\n'
     corp_pasi = ''.join(pas(i, titlu_pas(g_), sum(x[1] for x in g_), g_[0][3] + '\n'.join(x[0] for x in g_)) for i, g_ in enumerate(grupe, 1))
+    PASI[slug] = [[titlu_pas(g_), max(1, round(sum(x[1] for x in g_)))] for g_ in grupe] + [['Fixează', round(final)]]
     durata = sum(max(1, round(sum(x[1] for x in g_))) for g_ in grupe) + round(final)
     p[-1] = corp_pasi
     p = [x.replace('@@DURATA@@', f'{len(grupe) + 1} pași, cam {durata} {"de " if durata >= 20 else ""}minute') for x in p]
@@ -518,10 +520,56 @@ def unitati_index(subjects):
     for dname, M, lessons, unit_of, tests in subjects:
         us = []
         for n, u in sorted(enumerate(M['unitati'], 1), key=lambda x: not x[1].get('sus')):
-            ls = [[s, lessons[s]['titlu']] for s in u.get('lectii', []) if s in lessons]
+            ls = [[s, lessons[s]['titlu'], PASI.get(s, [])] for s in u.get('lectii', []) if s in lessons]
             if ls: us.append({'k': f'{dname}-u{n}', 'e': u.get('eticheta') or f'Unitatea {n}', 't': u['titlu'], 'teste': tests.get(n, 0), 'l': ls})
-        out.append({'m': dname, 'n': M['nume'], 'css': M['clasa_css'], 'u': us})
+        out.append({'m': dname, 'n': M['nume'], 'b': M.get('nume_buton', M['nume']), 'c': str(M['clasa']), 'ct': M['clasa_text'], 'css': M['clasa_css'], 'u': us})
     return 'window.UNITATI = ' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\n'
+
+CHEI = ('nume', 'clasa', 'clasa_text', 'clasa_css', 'culoare', 'profesor', 'descriere', 'unitati')
+ROMANE = {5: 'a V-a', 6: 'a VI-a', 7: 'a VII-a', 8: 'a VIII-a', 9: 'a IX-a', 10: 'a X-a', 11: 'a XI-a', 12: 'a XII-a'}
+def verifica_materie(dname, M):
+    """Fișa unei materii noi trebuie să fie completă: altfel build-ul se oprește și spune ce lipsește."""
+    f = f'continut/{dname}/materie.yaml'
+    lipsa = [k for k in CHEI if not M.get(k)]
+    if lipsa: sys.exit(f'EROARE: {f}: lipsesc cheile {", ".join(lipsa)}')
+    if not re.fullmatch(rf'[a-z]+(-[a-z]+)*-{M["clasa"]}', dname): sys.exit(f'EROARE: folderul {dname} trebuie să se numească <materie>-{M["clasa"]} (litere mici, fără diacritice)')
+    if ROMANE.get(M['clasa'], M['clasa_text']) != M['clasa_text']: sys.exit(f'EROARE: {f}: clasa {M["clasa"]} se scrie „{ROMANE[M["clasa"]]}”, nu „{M["clasa_text"]}”')
+    if not re.fullmatch(r'#[0-9a-fA-F]{6}', str(M['culoare'])): sys.exit(f'EROARE: {f}: culoare trebuie să fie de forma "#0b4f8a", între ghilimele')
+    r_, g_, b_ = (int(M['culoare'][i:i + 2], 16) / 255 for i in (1, 3, 5))
+    lin = lambda c: c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4
+    if 1.05 / (0.2126 * lin(r_) + 0.7152 * lin(g_) + 0.0722 * lin(b_) + 0.05) < 4.5: sys.exit(f'EROARE: {f}: culoarea {M["culoare"]} e prea deschisă, textul alb nu se citește pe ea; alege una mai închisă')
+
+def ordonate(subjects):
+    """Materiile pe clase, în ordinea din cheia `ordine` (fără ea: la urmă, alfabetic)."""
+    return sorted(subjects, key=lambda x: (x[1]['clasa'], x[1].get('ordine', 99), x[1]['nume']))
+
+def si(lista):
+    return ' și '.join([', '.join(lista[:-1]), lista[-1]] if len(lista) > 1 else lista)
+
+def pagina_invata(subjects):
+    """invata-altfel/index.html din continut/pagina-start/invata-altfel.html: o materie sau o clasă nouă apare singură."""
+    S = [x for x in ordonate(subjects) if x[2]]  # doar materiile cu cel puțin o lecție
+    clase = list(dict.fromkeys((x[1]['clasa'], x[1]['clasa_text']) for x in S))
+    sec = ''
+    for c, text in clase:
+        but = ''.join(f'<a href="{d}/index.html" style="background:{M["culoare"]}"><b>{esc(M.get("nume_buton", M["nume"]))}</b><em class="prg" data-m="{d}">{len(ls)} lecții</em></a>\n' for d, M, ls, *_ in S if M['clasa'] == c)
+        sec += f'<section class="clasa" data-clasa="{c}">\n<h2>{f"Clasa {text}" if len(clase) > 1 else f"Alege o materie de clasa {text}"}</h2>\n<div class="materii">\n{but}</div>\n</section>\n'
+    nume = list(dict.fromkeys(M.get('nume_buton', M['nume']).lower() for _, M, *_ in S))
+    t = (SRC / 'pagina-start' / 'invata-altfel.html').read_text()
+    ct = f'clasa {clase[0][1]}' if len(clase) == 1 else 'clasele ' + si([x for _, x in clase])
+    return t.replace('{{CLASE}}', ct).replace('{{MATERII_TEXT}}', si(nume)).replace('{{MATERII}}', sec.strip())
+
+def culori_noi(subjects):
+    """O materie cu `clasa_css` nouă primește singură culorile ei (și pentru tema întunecată), într-un bloc generat la sfârșitul lui style.css."""
+    f = OUT / 'style.css'
+    css = re.sub(r'\n/\* culori generate \*/.*?/\* sfârșit culori generate \*/\n', '', f.read_text(), flags=re.S)
+    noi = {}
+    for _, M, *_ in subjects:
+        k = M['clasa_css']
+        if k == 'bio' or f'body.{k}{{' in css: continue  # bio = culorile implicite din :root
+        assert re.fullmatch('[a-z]+', k), f'clasa_css „{k}”: doar litere mici'
+        noi.setdefault(k, f'body.{k}{{--acc:{M["culoare"]};--acc2:#0b4f8a}}\n@media (prefers-color-scheme:dark){{body.{k}{{--acc:color-mix(in srgb,{M["culoare"]} 45%,#fff)}}}}\n:root[data-theme=light] body.{k}{{--acc:{M["culoare"]}}}\n:root[data-theme=dark] body.{k}{{--acc:color-mix(in srgb,{M["culoare"]} 45%,#fff)}}\n')
+    f.write_text(css + ('\n/* culori generate */\n' + ''.join(noi.values()) + '/* sfârșit culori generate */\n' if noi else ''))
 
 def cautare_index(subjects):
     """invata-altfel/cautare.js: indexul static pentru căutare și progres (lecții: titlu, întrebarea „Tu ce crezi?”, termenii din glosar)."""
@@ -660,6 +708,7 @@ def main():
     bank, ids, alltests, subjects = {}, set(), [], []
     for mdir in sorted(p for p in SRC.iterdir() if (p / 'materie.yaml').exists()):
         M = yaml.safe_load((mdir / 'materie.yaml').read_text())
+        verifica_materie(mdir.name, M)
         AZI[0] = M.get('azi', 'Ce știe știința azi')
         lessons, srcs = {}, {}
         for f in sorted(mdir.glob('*.yaml')):
@@ -702,10 +751,11 @@ def main():
             out = OUT / mdir.name / f'{slug}.html'
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(lesson_page(M, L, mdir, link, nxt))
-            if slug in bank: sys.exit(f'EROARE: slug-ul „{slug}” există deja în {bank[slug]["url"]}. Slug-urile trebuie să fie unice în toate materiile (banca de întrebări e indexată după slug).')
+            if slug in bank: sys.exit(f'EROARE: slug-ul „{slug}” există deja în {bank[slug]["url"]}. Slug-urile trebuie să fie unice în toate materiile și clasele: pune clasa la sfârșit, de ex. „{slug}-{M["clasa"]}”.')
             bank[slug] = {'title': L['titlu'], 'subject': M['nume'], 'url': f'{mdir.name}/{slug}.html', 'q': L.get('intrebari', [])}
             if unit_of.get(slug): bank[slug]['unit'] = f'{mdir.name}-u{unit_of[slug]}'
             print('lecție:', out.relative_to(ROOT))
+        (OUT / mdir.name).mkdir(parents=True, exist_ok=True)  # materie nouă, încă fără lecții
         (OUT / mdir.name / 'index.html').write_text(subject_page(M, lessons, tests, mdir.name))
         subjects.append((mdir.name, M, lessons, unit_of, tests))
         print('materie:', mdir.name)
@@ -714,7 +764,9 @@ def main():
     if HOOK_ERORI:
         sys.exit('EROARE (HOOK_STRICT): „Tu ce crezi?” își dă răspunsul în %d lecții; vezi AVERTISMENT mai sus.' % len(HOOK_ERORI))
     (OUT / 'cautare.js').write_text('/* Generat de tools/build.py. Index pentru căutare și progres. Nu edita direct. */\n' + cautare_index(subjects))
-    (OUT / 'unitati.js').write_text('/* Generat de tools/build.py. Unitățile și lecțiile, pentru planul „Am test”. Nu edita direct. */\n' + unitati_index(subjects))
+    (OUT / 'unitati.js').write_text('/* Generat de tools/build.py. Unitățile și lecțiile, pentru planul „Am test”. Nu edita direct. */\n' + unitati_index(ordonate(subjects)))
+    (OUT / 'index.html').write_text(pagina_invata(subjects))
+    culori_noi(subjects)
     import statistici
     import seo
     seo.ruleaza()  # sitemap.xml, robots.txt, canonical + Open Graph (pentru Google Search Console)

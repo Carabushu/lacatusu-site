@@ -356,6 +356,8 @@ if (pasi.length > 1 && tocEl) {
   const KEY = 'la7-pasi', N = pasi.length;
   const citeste = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
   const tine = k => { try { const s = citeste(); if (k > 1) s[slug] = k; else delete s[slug]; localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} };
+  // un pas terminat azi, pentru misiunea de pe pagina de start (start.js)
+  const azi = () => { try { const d = new Date(), z = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'), a = JSON.parse(localStorage.getItem('la7-azi')) || {}; localStorage.setItem('la7-azi', JSON.stringify({...(a.zi === z ? a : {}), zi: z, pas: slug})); } catch (e) {} };
   const titlu = p => p.dataset.titlu, min = p => +p.dataset.min === 1 ? 'un minut' : p.dataset.min + ' minute';
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
   let k = 1, departe = 1, intoarcere = null;
@@ -369,8 +371,9 @@ if (pasi.length > 1 && tocEl) {
 
   pasi.slice(0, -1).forEach((p, i) => {
     const u = pasi[i + 1], g = document.createElement('div'); g.className = 'pas-gata';
-    g.innerHTML = `<h2>Gata cu pasul ${i + 1} din ${N}</h2><p class="pg-st" aria-live="polite"></p><button type="button"><b>Pasul ${i + 2}: ${esc(titlu(u))} ▸</b><small>cam ${min(u)}</small></button><p class="pg-p">Faci o pauză? Lecția se redeschide de unde ai rămas.</p>`;
-    g.querySelector('button').addEventListener('click', () => mergi(i + 2));
+    g.innerHTML = `<h2>Gata cu pasul ${i + 1} din ${N}</h2><p class="pg-st" aria-live="polite"></p><button type="button"><b>Pasul ${i + 2}: ${esc(titlu(u))} ▸</b><small>cam ${min(u)}</small></button><p class="pg-p"><a href="../index.html">Mă opresc aici azi</a>Lecția se redeschide la pasul ${i + 2}.</p>`;
+    g.querySelector('button').addEventListener('click', () => { azi(); mergi(i + 2); });
+    g.querySelector('.pg-p a').addEventListener('click', () => { azi(); tine(i + 2); });
     p.append(g);
   });
   // ce a răspuns în pasul acesta („Verifică rapid”)
@@ -419,7 +422,7 @@ if (pasi.length > 1 && tocEl) {
     history.replaceState(null, '', a.getAttribute('href'));
   });
   addEventListener('hashchange', () => { uita(); laTinta(tinta(location.hash)); });
-  document.addEventListener('quiz-final', () => tine(1));
+  document.addEventListener('quiz-final', () => { tine(1); azi(); });
 
   document.documentElement.classList.add('in-pasi');
   const t0 = tinta(location.hash), salvat = Math.min(N, citeste()[slug] || 1);

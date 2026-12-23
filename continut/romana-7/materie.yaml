@@ -1,6 +1,8 @@
 nume: Limba și literatura română
 nume_scurt: Limba română   # (opțional) numele scurt din titlurile pentru Google
 clasa: 7
+ordine: 5
+nume_buton: Limba română
 clasa_text: a VII-a
 clasa_css: rom
 culoare: "#1e6b3a"

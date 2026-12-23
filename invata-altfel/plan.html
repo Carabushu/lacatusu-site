@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Am test: plan de recapitulare pe zile, clasa a VII-a | Învață altfel</title>
-<meta name="description" content="Ai un test în curând? Alegi materia, lecțiile și ziua testului, iar recapitularea se împarte pe zile, 10–30 de minute pe zi, cu accent pe ce știi mai puțin. Pentru clasa a VII-a, gratuit, fără cont.">
+<title>Am test: plan de recapitulare pe zile pentru gimnaziu | Învață altfel</title>
+<meta name="description" content="Ai un test în curând? Alegi materia, lecțiile și ziua testului, iar recapitularea se împarte pe zile, 10–30 de minute pe zi, cu accent pe ce știi mai puțin. Pentru gimnaziu, gratuit, fără cont.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
 <link rel="stylesheet" href="style.css">
@@ -51,8 +51,8 @@
 <meta property="og:locale" content="ro_RO">
 <meta property="og:site_name" content="lacatusu.com">
 <meta property="og:url" content="https://lacatusu.com/invata-altfel/plan.html">
-<meta property="og:title" content="Am test: plan de recapitulare pe zile, clasa a VII-a | Învață altfel">
-<meta property="og:description" content="Ai un test în curând? Alegi materia, lecțiile și ziua testului, iar recapitularea se împarte pe zile, 10–30 de minute pe zi, cu accent pe ce știi mai puțin. Pentru clasa a VII-a, gratuit, fără cont.">
+<meta property="og:title" content="Am test: plan de recapitulare pe zile pentru gimnaziu | Învață altfel">
+<meta property="og:description" content="Ai un test în curând? Alegi materia, lecțiile și ziua testului, iar recapitularea se împarte pe zile, 10–30 de minute pe zi, cu accent pe ce știi mai puțin. Pentru gimnaziu, gratuit, fără cont.">
 <!-- /seo -->
 <script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -78,9 +78,13 @@ document.addEventListener('quiz-final', e => { if (laFinal) { const f = laFinal;
 function formular() {
   inIntrebari = false;
   const par = new URLSearchParams(location.search), F = {m: U.find(m => m.m === par.get('m')) || null, min: 20};
+  const clase = [...new Map(U.map(m => [m.c, m.ct]))];
+  let salvata = null; try { salvata = JSON.parse(localStorage.getItem('la7-clasa')); } catch (e) {}
+  F.c = F.m ? F.m.c : clase.some(([c]) => c === String(salvata)) ? String(salvata) : clase[0][0];
   el.innerHTML = `<h1>Ai un test? Fă-ți un plan</h1>
 <p class="sub">Spui ce intră la test și când e. Recapitularea se împarte pe zile, iar lecțiile pe care le știi mai puțin primesc mai mult timp.</p>
-<h2 id="h-m">La ce materie?</h2><div class="al" id="f-m" role="group" aria-labelledby="h-m">${U.map(m => `<button type="button" data-m="${m.m}">${esc(m.n)}</button>`).join('')}</div>
+${clase.length > 1 ? `<h2 id="h-c">În ce clasă ești?</h2><div class="al" id="f-c" role="group" aria-labelledby="h-c">${clase.map(([c, t]) => `<button type="button" data-c="${c}">${esc(t)}</button>`).join('')}</div>` : ''}
+<h2 id="h-m">La ce materie?</h2><div class="al" id="f-m" role="group" aria-labelledby="h-m">${U.map(m => `<button type="button" data-m="${m.m}" data-c="${m.c}">${esc(m.b)}</button>`).join('')}</div>
 <div id="f-u" hidden><h2 id="h-u">Ce intră la test?</h2><div role="group" aria-labelledby="h-u"></div></div>
 <h2 id="h-d">Când e testul?</h2><div class="al" id="f-z" role="group" aria-labelledby="h-d">${[[1, 'Mâine'], [3, 'Peste 3 zile'], [5, 'Peste 5 zile'], [7, 'Peste o săptămână']].map(([n, t]) => `<button type="button" data-n="${n}">${t}</button>`).join('')}</div>
 <input type="date" id="f-d" aria-label="Data testului" min="${P.plus(P.zi(), 1)}" max="${P.plus(P.zi(), 60)}">
@@ -90,6 +94,8 @@ function formular() {
 <p class="src">Planul se păstrează doar pe acest dispozitiv, fără cont. Site-ul nu poate trimite notificări: intră în fiecare zi ca să vezi ce ai de făcut.</p>`;
   const $ = s => el.querySelector(s), er = $('.er'), d = $('#f-d');
   const apasa = (g, f) => g.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', f(b)));
+  const clasa = () => { if ($('#f-c')) apasa($('#f-c'), b => b.dataset.c === F.c); $('#f-m').querySelectorAll('button').forEach(b => { b.hidden = b.dataset.c !== F.c; }); };
+  if ($('#f-c')) $('#f-c').onclick = e => { const b = e.target.closest('button'); if (!b || b.dataset.c === F.c) return; F.c = b.dataset.c; F.m = null; clasa(); materie(); };
   const materie = () => {
     apasa($('#f-m'), b => !!F.m && b.dataset.m === F.m.m);
     culoare(F.m && F.m.css);
@@ -118,7 +124,7 @@ function formular() {
     if (!P.scrie(P.nou(F.m, sl, d.value, F.min))) { er.textContent = 'Browserul nu lasă site-ul să salveze planul. Ieși din modul privat și mai încearcă.'; return; }
     arata(); sus();
   };
-  materie(); zi(); min();
+  clasa(); materie(); zi(); min();
 }
 
 /* ---------- 2. Proba ---------- */

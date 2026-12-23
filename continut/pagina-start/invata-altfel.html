@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Învață altfel – lecții interactive pentru {{CLASE}}</title>
+<meta name="description" content="Lecții de {{MATERII_TEXT}} pentru {{CLASE}}, explicate pe înțeles, după programa școlară, în pași scurți, cu desene interactive, întrebări pe parcurs și repetare la distanță.">
+<meta name="claude:search" content="Pagina principală a proiectului Învață altfel: lecții alternative de {{MATERII_TEXT}} pentru {{CLASE}}. Sus e misiunea de azi (câteva întrebări de repetat și un pas dintr-o lecție), apoi butoanele materiilor.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<!-- Pagină generată de tools/build.py din continut/pagina-start/invata-altfel.html și din fișierele materie.yaml. Nu o edita direct. -->
+<body>
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel</a><nav><a href="exerseaza.html">Exersează</a><a href="plan.html">Am test</a><a href="../index.html">lacatusu.com</a></nav></div></header>
+<main class="wrap start">
+<h1>Învață altfel</h1>
+<div id="misiune" class="misiune"><p class="ms-sus">Materia din manual, în pași scurți</p><p class="ms-t">Alege o materie și începe cu pasul 1. Durează câteva minute.</p></div>
+<p id="legaturi" class="legaturi"><a href="plan.html">Ai un test în curând? Fă-ți un plan</a></p>
+{{MATERII}}
+<div data-indice="toate" data-baza="">
+<form class="cauta" role="search"><label for="cauta-q">Caută în toate materiile</label><input id="cauta-q" type="search" placeholder="de ex. veto, izotop, pârghie" autocomplete="off" enterkeyhint="search"><ul class="rez" hidden aria-live="polite"></ul></form>
+</div>
+<details class="cum" id="cum"><summary>Cum funcționează o lecție</summary>
+<ul>
+<li><b>Tu ce crezi?</b> Fiecare lecție începe cu o întrebare. Ghicești înainte să citești și ții minte mai bine răspunsul.</li>
+<li><b>Laborator.</b> Un desen pe care îl atingi: construiești un atom, muți greutăți pe un balansoar, tragi de vârfurile unui patrulater.</li>
+<li><b>Pași scurți.</b> Lecția e împărțită în pași de câteva minute. Te poți opri după oricare.</li>
+<li><b>Verifică rapid.</b> Câteva întrebări pe parcurs, cu explicație și cu link la paragraful potrivit.</li>
+<li><b>Ce cere testul.</b> Unde manualul e depășit, afli și ce se cere la test, și ce s-a descoperit între timp.</li>
+<li><b>Repetare.</b> Întrebările greșite revin a doua zi, iar cele știute peste 2, 7, 21 și 60 de zile.</li>
+<li><b>Teste cu notă.</b> La sfârșitul unei unități: 10 teste a câte 10 întrebări, ca la școală.</li>
+</ul>
+<p>Progresul rămâne doar pe dispozitivul tău, fără cont.</p>
+</details>
+</main>
+<footer><div class="wrap">Învață altfel · lecții scrise independent după programa școlară și manualele de {{CLASE}}. Nu sunt manuale aprobate de minister și nu au fost încă verificate de profesori de specialitate. · <a href="../index.html">lacatusu.com</a></div></footer>
+<script src="intrebari.js"></script>
+<script src="quiz.js"></script>
+<script src="cautare.js"></script>
+<script src="unitati.js"></script>
+<script src="progres.js"></script>
+<script src="plan.js"></script>
+<script src="start.js"></script>
+</body>
+</html>
