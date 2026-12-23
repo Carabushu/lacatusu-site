@@ -11,6 +11,7 @@
 ## Extragerea lecției (secțiunea 1 din skill)
 
 - **Manual scanat (fără text)**: dacă `pdftotext` dă un fișier gol (PDF-urile de clasa a IV-a sunt imagini), citește paginile direct cu Read (`pages: "1-7"`, maxim 20 pe apel); în container nu există OCR (tesseract).
+- **Matematica a IV-a, lecții pe care le-am învățat (Dec 23)**: dacă slug-ul unei lecții există deja la clasa a VII-a (ex. `organizarea-datelor`), pune `-4` la sfârșit (`organizarea-datelor-4`); numele laboratorului conține slug-ul complet. Laboratoarele de calcul se pot genera dintr-un șablon (Explorează + Provocare cu 6 sarcini, răspunsuri numerice exacte, 2 încercări) și se verifică într-un test Playwright care rezolvă independent fiecare sarcină din textul ei. Băncile de teste se pot genera din Python (calculele cu `eval`, nu de mână); la `match`: minimum 3 perechi, coloana B fără repetări. La un laborator pas cu pas cu paranteze, scoate automat parantezele care au rămas cu un singur număr, altfel elevul rămâne blocat la „( 5 )”.
 
 ## Laboratoare (secțiunea 4 din skill)
 
