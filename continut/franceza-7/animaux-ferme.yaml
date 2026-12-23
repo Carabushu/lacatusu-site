@@ -1,0 +1,94 @@
+slug: animaux-ferme
+titlu: "Les animaux de la ferme"
+eticheta: "Limba franceză · Unitatea 7 · Lecția 4 din 10"
+intrebare: "Ce animal face „cot-cot”, care dă lână și care mănâncă iarbă?"
+intro: "Rubrica *Je découvre les mots* (2): **animalele de la fermă** (*la poule, le coq, la vache, le mouton, le cochon, le cheval, le canard*), **sunetele** lor și **părțile corpului** unei pisici."
+durata: cam 20 de minute
+descriere: "Animalele fermei în franceză, clasa a VII-a: la poule, le coq, la vache, le mouton, le cochon, le cheval, sunete, părțile corpului pisicii, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🐔</text><text x="290" y="150" font-size="90" text-anchor="middle">🐄</text><text x="110" y="300" font-size="90" text-anchor="middle">🐑</text><text x="290" y="300" font-size="90" text-anchor="middle">🐷</text></svg>
+ghiceste:
+  intrebare: "Care animal dă lapte?"
+  variante: "a) la vache · b) la poule · c) le mouton"
+  raspuns: |
+    **a) la vache.** *La poule* dă ouă, *le mouton* dă lână.
+sectiuni:
+- id: animaux
+  titlu: "Les animaux"
+  toc: Animalele
+  md: |
+    :::cards
+    **le chat** *miaule* (pisica)
+    **le chien** *aboie; il garde la maison* (câinele)
+    **le coq** *chante « cocorico »* (cocoșul)
+    **la poule** *fait des œufs* (găina)
+    **le canard** *aime l'eau* (rața)
+    **la vache** *donne du lait* (vaca)
+    **le mouton** *donne de la laine* (oaia)
+    **le cochon** *grogne* (porcul)
+    **le cheval** *vit dans l'écurie; mange de l'herbe* (calul)
+    :::
+
+    *Coqul* e și emblema Franței (*le coq gaulois*).
+
+    [[lab animaux]]
+
+    [[mini]]
+- id: chat
+  titlu: "Le corps du chat"
+  toc: Corpul pisicii
+  md: |
+    **Părțile corpului pisicii:** *les oreilles* (urechile), *les yeux* (ochii), *le museau* (botul), *la truffe* (nasul), *les moustaches* (mustățile), *les pattes* (labele), *les griffes* (ghearele), *les poils* (blana), *la queue* (coada).
+
+    :::rezolvat Exemplu rezolvat: cine face?
+    Care animal face *cot-cot* ?
+    - Sunetul *cot-cot* vine de la găină.
+    - Animalul: *la poule*.
+    - Răspuns: **la poule**.
+    :::
+
+    :::randul Rândul tău: animalul
+    Cine *donne de la laine* ? (cu articol: *le / la …*)
+    raspuns: le mouton / mouton
+    indiciu: Are blană creață.
+    rezolvare: **Le mouton.**
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Animale: **la poule, le coq, la vache, le mouton, le cochon, le cheval, le canard**."
+- "Ce dau: **la poule → œufs; la vache → lait; le mouton → laine**."
+- "Sunete: **le chat miaule, le chien aboie, le coq chante, le cochon grogne**."
+- "Corpul pisicii: **oreilles, yeux, museau, truffe, moustaches, pattes, griffes, queue**."
+- "**Le cheval vit dans l'écurie**."
+greseli:
+- ["le vache", "*la* vache"]
+- ["le canard donne du lait", "*la vache* donne du lait"]
+- ["la mouton", "*le* mouton"]
+glosar:
+- ["une poule", "o găină"]
+- ["un coq", "un cocoș"]
+- ["une vache", "o vacă"]
+- ["un mouton", "o oaie"]
+- ["un cochon", "un porc"]
+- ["un canard", "o rață"]
+- ["un cheval", "un cal"]
+- ["une patte", "o labă"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 7, „Je découvre les mots (2) : Les animaux de la ferme”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["a-la-campagne.html", "Lecția anterioară: À la campagne"]
+- ["passe-compose-avoir.html", "Lecția următoare: Le passé composé avec l'auxiliaire avoir"]
+intrebari:
+- {"id": "f7d-m1", "at": "animaux", "sec": "animaux", "t": "mcq", "q": "Cine dă lână?", "o": ["le mouton", "la vache", "la poule", "le coq"], "a": 0, "e": "Mouton."}
+- {"id": "f7d-m2", "at": "animaux", "sec": "animaux", "t": "mcq", "q": "Cine face cocorico?", "o": ["le coq", "la poule", "le canard", "le cochon"], "a": 0, "e": "Coq."}
+- {"id": "f7d-m3", "at": "chat", "sec": "chat", "t": "mcq", "q": "„Les moustaches” sunt:", "o": ["mustățile", "ghearele", "urechile", "ochii"], "a": 0, "e": "Moustaches."}
+- {"id": "f7d-m4", "at": "chat", "sec": "chat", "t": "tf", "q": "Pisica are „griffes”.", "a": true, "e": "Ghearele."}
+- {"id": "f7d-1", "at": "final", "sec": "animaux", "t": "mcq", "q": "„Le chien aboie” înseamnă:", "o": ["câinele latră", "câinele miaună", "câinele cântă", "câinele mănâncă"], "a": 0, "e": "Aboie."}
+- {"id": "f7d-2", "at": "final", "sec": "animaux", "t": "mcq", "q": "Cine dă ouă?", "o": ["la poule", "la vache", "le mouton", "le cheval"], "a": 0, "e": "Poule."}
+- {"id": "f7d-3", "at": "final", "sec": "animaux", "t": "mcq", "q": "Cine dă lapte?", "o": ["la vache", "le canard", "le coq", "le cochon"], "a": 0, "e": "Vache."}
+- {"id": "f7d-4", "at": "final", "sec": "animaux", "t": "match", "q": "Asociază.", "pairs": [["le chat", "miaule"], ["le chien", "aboie"], ["le cochon", "grogne"], ["le coq", "chante"]], "e": "Sunete."}
+- {"id": "f7d-5", "at": "final", "sec": "animaux", "t": "tf", "q": "Rața dă lapte.", "a": false, "e": "Nu."}
+- {"id": "f7d-6", "at": "final", "sec": "chat", "t": "mcq", "q": "„La queue” este:", "o": ["coada", "laba", "urechea", "botul"], "a": 0, "e": "Queue."}
+- {"id": "f7d-7", "at": "final", "sec": "chat", "t": "mcq", "q": "„Le museau” este:", "o": ["botul", "coada", "ochiul", "blana"], "a": 0, "e": "Museau."}
+- {"id": "f7d-8", "at": "final", "sec": "animaux", "t": "tf", "q": "Calul trăiește în „écurie”.", "a": true, "e": "Écurie."}

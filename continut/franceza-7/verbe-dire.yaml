@@ -1,0 +1,89 @@
+slug: verbe-dire
+titlu: "Le présent du verbe « dire »"
+eticheta: "Limba franceză · Unitatea 7 · Lecția 6 din 10"
+intrebare: "De ce spui „vous dites” dar „nous disons” și „ils disent”?"
+intro: "Rubrica *Je m'entraîne en grammaire* (2): verbul **dire** (a spune) la prezent: *je dis, tu dis, il dit, nous disons, vous dites, ils disent*. Atenție: **vous dites**!"
+durata: cam 20 de minute
+descriere: "Verbul dire la prezent în franceză, clasa a VII-a: je dis, tu dis, il dit, nous disons, vous dites, ils disent, negație, întrebare, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🗣️</text><text x="290" y="150" font-size="90" text-anchor="middle">💬</text><text x="110" y="300" font-size="90" text-anchor="middle">🤫</text><text x="290" y="300" font-size="90" text-anchor="middle">❗</text></svg>
+ghiceste:
+  intrebare: "Cum spui „Voi spuneți adevărul”?"
+  variante: "a) Vous dites la vérité. · b) Vous disez la vérité. · c) Vous disent la vérité."
+  raspuns: |
+    **a) Vous dites la vérité.** La *vous*, *dire* are terminația neregulată **-tes**.
+sectiuni:
+- id: conjugaison
+  titlu: "La conjugaison"
+  toc: Conjugarea
+  md: |
+    | Pronume | dire | Exemplu |
+    |---|---|---|
+    | je | **dis** | *Je dis oui.* |
+    | tu | **dis** | *Tu dis bonjour.* |
+    | il / elle / on | **dit** | *Il dit au revoir.* |
+    | nous | **disons** | *Nous disons la vérité.* |
+    | vous | **dites** | *Vous dites ?* |
+    | ils / elles | **disent** | *Ils disent non.* |
+
+    **Negația:** *Je ne dis pas ça. Tu ne dis rien.* **Întrebarea:** *Dites-vous la vérité ?* / *Est-ce que vous dites la vérité ?*
+
+    **Participiu:** *dit* (*j'ai dit*). Același **-tes** apare și la *vous faites* (faire) și *vous êtes* (être).
+
+    [[lab dire]]
+
+    [[mini]]
+- id: pratique
+  titlu: "Pratique"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: conjugă
+    Completează: *Nous ___ « au revoir » à nos grands-parents.*
+    - Subiectul: *nous*.
+    - *Dire* cu *nous*: *disons*.
+    - Răspuns: *Nous **disons** « au revoir ».*
+    :::
+
+    :::randul Rândul tău: forma
+    Completează: *Vous ne ___ jamais non.*
+    raspuns: dites
+    indiciu: Cu *vous*: terminația -tes.
+    rezolvare: *Vous ne **dites** jamais non.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**dire**: **dis, dis, dit, disons, dites, disent**."
+- "**Vous dites** (nu *disez*)."
+- "Negația: **ne dis pas**; **ne dis rien**."
+- "Participiu: **dit** (*j'ai dit*)."
+- "Același **-tes**: **vous dites, vous faites, vous êtes**."
+greseli:
+- ["vous disez", "*vous **dites***"]
+- ["ils dites", "*ils **disent***"]
+- ["je dit", "*je **dis***"]
+glosar:
+- ["dire", "a spune"]
+- ["je dis", "spun"]
+- ["nous disons", "spunem"]
+- ["vous dites", "spuneți"]
+- ["ils disent", "ei spun"]
+- ["la vérité", "adevărul"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 7, „Je m'entraîne en grammaire : Le présent du verbe dire”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["passe-compose-avoir.html", "Lecția anterioară: Le passé composé avec l'auxiliaire avoir"]
+- ["liaison.html", "Lecția următoare: Coin phonétique : la liaison"]
+intrebari:
+- {"id": "f7f-m1", "at": "conjugaison", "sec": "conjugaison", "t": "mcq", "q": "„Vous ___ la vérité.”", "o": ["dites", "disez", "disons", "disent"], "a": 0, "e": "Dites."}
+- {"id": "f7f-m2", "at": "conjugaison", "sec": "conjugaison", "t": "mcq", "q": "„Il ___ bonjour.”", "o": ["dit", "dis", "disent", "dites"], "a": 0, "e": "Dit."}
+- {"id": "f7f-m3", "at": "pratique", "sec": "pratique", "t": "mcq", "q": "„Nous ___ non.”", "o": ["disons", "dites", "disent", "dis"], "a": 0, "e": "Disons."}
+- {"id": "f7f-m4", "at": "pratique", "sec": "pratique", "t": "tf", "q": "„Ils disent” e forma corectă.", "a": true, "e": "Disent."}
+- {"id": "f7f-1", "at": "final", "sec": "conjugaison", "t": "mcq", "q": "„Je ___ oui.”", "o": ["dis", "dit", "disent", "dites"], "a": 0, "e": "Dis."}
+- {"id": "f7f-2", "at": "final", "sec": "conjugaison", "t": "mcq", "q": "„Tu ___ rien.”", "o": ["dis", "dit", "disons", "disent"], "a": 0, "e": "Dis."}
+- {"id": "f7f-3", "at": "final", "sec": "conjugaison", "t": "mcq", "q": "„Elles ___ non.”", "o": ["disent", "dites", "dit", "dis"], "a": 0, "e": "Disent."}
+- {"id": "f7f-4", "at": "final", "sec": "conjugaison", "t": "match", "q": "Asociază.", "pairs": [["je", "dis"], ["il", "dit"], ["vous", "dites"], ["ils", "disent"]], "e": "Dire."}
+- {"id": "f7f-5", "at": "final", "sec": "conjugaison", "t": "tf", "q": "„Vous disez” e corect.", "a": false, "e": "Dites."}
+- {"id": "f7f-6", "at": "final", "sec": "pratique", "t": "mcq", "q": "Participiul lui dire:", "o": ["dit", "dis", "dire", "dité"], "a": 0, "e": "Dit."}
+- {"id": "f7f-7", "at": "final", "sec": "pratique", "t": "mcq", "q": "Negația corectă:", "o": ["Je ne dis pas ça.", "Je dis ne pas ça.", "Je ne pas dis ça.", "Je dis pas ne ça."], "a": 0, "e": "Ne dis pas."}
+- {"id": "f7f-8", "at": "final", "sec": "pratique", "t": "tf", "q": "„Dire” înseamnă „a spune”.", "a": true, "e": "Dire."}

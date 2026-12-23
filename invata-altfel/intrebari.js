@@ -48937,6 +48937,187 @@ window.BANK = {
   ],
   "unit": "franceza-7-u4"
  },
+ "a-la-campagne": {
+  "title": "À la campagne",
+  "subject": "Limba franceză",
+  "url": "franceza-7/a-la-campagne.html",
+  "q": [
+   {
+    "id": "f7c-m1",
+    "at": "lieux",
+    "sec": "lieux",
+    "t": "mcq",
+    "q": "„Un potager” este:",
+    "o": [
+     "o grădină de legume",
+     "o livadă",
+     "un câmp",
+     "un sat"
+    ],
+    "a": 0,
+    "e": "Potager."
+   },
+   {
+    "id": "f7c-m2",
+    "at": "lieux",
+    "sec": "lieux",
+    "t": "mcq",
+    "q": "„Un verger” este:",
+    "o": [
+     "o livadă",
+     "o fermă",
+     "un drum",
+     "un câmp"
+    ],
+    "a": 0,
+    "e": "Verger."
+   },
+   {
+    "id": "f7c-m3",
+    "at": "fleurs",
+    "sec": "fleurs",
+    "t": "mcq",
+    "q": "Pomul care dă mere:",
+    "o": [
+     "un pommier",
+     "un poirier",
+     "un cerisier",
+     "un prunier"
+    ],
+    "a": 0,
+    "e": "Pommier."
+   },
+   {
+    "id": "f7c-m4",
+    "at": "fleurs",
+    "sec": "fleurs",
+    "t": "tf",
+    "q": "Tournesolul se întoarce după soare.",
+    "a": true,
+    "e": "Tourne."
+   },
+   {
+    "id": "f7c-1",
+    "at": "final",
+    "sec": "lieux",
+    "t": "mcq",
+    "q": "„Un champ” este:",
+    "o": [
+     "un câmp",
+     "o casă",
+     "un drum",
+     "un oraș"
+    ],
+    "a": 0,
+    "e": "Champ."
+   },
+   {
+    "id": "f7c-2",
+    "at": "final",
+    "sec": "lieux",
+    "t": "mcq",
+    "q": "Ce faci la țară?",
+    "o": [
+     "cueillir des fruits",
+     "aller à l'opéra",
+     "prendre le métro",
+     "faire du shopping"
+    ],
+    "a": 0,
+    "e": "Cueillir."
+   },
+   {
+    "id": "f7c-3",
+    "at": "final",
+    "sec": "lieux",
+    "t": "mcq",
+    "q": "Ce faci la oraș?",
+    "o": [
+     "aller à l'opéra",
+     "élever des animaux",
+     "faire du jardinage",
+     "cueillir des fruits"
+    ],
+    "a": 0,
+    "e": "Opéra."
+   },
+   {
+    "id": "f7c-4",
+    "at": "final",
+    "sec": "fleurs",
+    "t": "match",
+    "q": "Asociază fructul și pomul.",
+    "pairs": [
+     [
+      "une poire",
+      "un poirier"
+     ],
+     [
+      "une cerise",
+      "un cerisier"
+     ],
+     [
+      "une prune",
+      "un prunier"
+     ],
+     [
+      "une fraise",
+      "un fraisier"
+     ]
+    ],
+    "e": "-ier."
+   },
+   {
+    "id": "f7c-5",
+    "at": "final",
+    "sec": "fleurs",
+    "t": "tf",
+    "q": "Perce-neige crește sub zăpadă.",
+    "a": true,
+    "e": "Perce-neige."
+   },
+   {
+    "id": "f7c-6",
+    "at": "final",
+    "sec": "fleurs",
+    "t": "mcq",
+    "q": "Floare cu petale albe:",
+    "o": [
+     "une marguerite",
+     "un iris",
+     "un coquelicot",
+     "un tournesol"
+    ],
+    "a": 0,
+    "e": "Marguerite."
+   },
+   {
+    "id": "f7c-7",
+    "at": "final",
+    "sec": "fleurs",
+    "t": "mcq",
+    "q": "Floare care crește în câmp:",
+    "o": [
+     "un coquelicot",
+     "un iris",
+     "un perce-neige",
+     "une tulipe"
+    ],
+    "a": 0,
+    "e": "Coquelicot."
+   },
+   {
+    "id": "f7c-8",
+    "at": "final",
+    "sec": "lieux",
+    "t": "tf",
+    "q": "„Un chemin” e un drum.",
+    "a": true,
+    "e": "Chemin."
+   }
+  ],
+  "unit": "franceza-7-u7"
+ },
  "a-la-cantine": {
   "title": "Je repère : À la cantine",
   "subject": "Limba franceză",
@@ -50216,6 +50397,187 @@ window.BANK = {
    }
   ],
   "unit": "franceza-7-u1"
+ },
+ "animaux-ferme": {
+  "title": "Les animaux de la ferme",
+  "subject": "Limba franceză",
+  "url": "franceza-7/animaux-ferme.html",
+  "q": [
+   {
+    "id": "f7d-m1",
+    "at": "animaux",
+    "sec": "animaux",
+    "t": "mcq",
+    "q": "Cine dă lână?",
+    "o": [
+     "le mouton",
+     "la vache",
+     "la poule",
+     "le coq"
+    ],
+    "a": 0,
+    "e": "Mouton."
+   },
+   {
+    "id": "f7d-m2",
+    "at": "animaux",
+    "sec": "animaux",
+    "t": "mcq",
+    "q": "Cine face cocorico?",
+    "o": [
+     "le coq",
+     "la poule",
+     "le canard",
+     "le cochon"
+    ],
+    "a": 0,
+    "e": "Coq."
+   },
+   {
+    "id": "f7d-m3",
+    "at": "chat",
+    "sec": "chat",
+    "t": "mcq",
+    "q": "„Les moustaches” sunt:",
+    "o": [
+     "mustățile",
+     "ghearele",
+     "urechile",
+     "ochii"
+    ],
+    "a": 0,
+    "e": "Moustaches."
+   },
+   {
+    "id": "f7d-m4",
+    "at": "chat",
+    "sec": "chat",
+    "t": "tf",
+    "q": "Pisica are „griffes”.",
+    "a": true,
+    "e": "Ghearele."
+   },
+   {
+    "id": "f7d-1",
+    "at": "final",
+    "sec": "animaux",
+    "t": "mcq",
+    "q": "„Le chien aboie” înseamnă:",
+    "o": [
+     "câinele latră",
+     "câinele miaună",
+     "câinele cântă",
+     "câinele mănâncă"
+    ],
+    "a": 0,
+    "e": "Aboie."
+   },
+   {
+    "id": "f7d-2",
+    "at": "final",
+    "sec": "animaux",
+    "t": "mcq",
+    "q": "Cine dă ouă?",
+    "o": [
+     "la poule",
+     "la vache",
+     "le mouton",
+     "le cheval"
+    ],
+    "a": 0,
+    "e": "Poule."
+   },
+   {
+    "id": "f7d-3",
+    "at": "final",
+    "sec": "animaux",
+    "t": "mcq",
+    "q": "Cine dă lapte?",
+    "o": [
+     "la vache",
+     "le canard",
+     "le coq",
+     "le cochon"
+    ],
+    "a": 0,
+    "e": "Vache."
+   },
+   {
+    "id": "f7d-4",
+    "at": "final",
+    "sec": "animaux",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "le chat",
+      "miaule"
+     ],
+     [
+      "le chien",
+      "aboie"
+     ],
+     [
+      "le cochon",
+      "grogne"
+     ],
+     [
+      "le coq",
+      "chante"
+     ]
+    ],
+    "e": "Sunete."
+   },
+   {
+    "id": "f7d-5",
+    "at": "final",
+    "sec": "animaux",
+    "t": "tf",
+    "q": "Rața dă lapte.",
+    "a": false,
+    "e": "Nu."
+   },
+   {
+    "id": "f7d-6",
+    "at": "final",
+    "sec": "chat",
+    "t": "mcq",
+    "q": "„La queue” este:",
+    "o": [
+     "coada",
+     "laba",
+     "urechea",
+     "botul"
+    ],
+    "a": 0,
+    "e": "Queue."
+   },
+   {
+    "id": "f7d-7",
+    "at": "final",
+    "sec": "chat",
+    "t": "mcq",
+    "q": "„Le museau” este:",
+    "o": [
+     "botul",
+     "coada",
+     "ochiul",
+     "blana"
+    ],
+    "a": 0,
+    "e": "Museau."
+   },
+   {
+    "id": "f7d-8",
+    "at": "final",
+    "sec": "animaux",
+    "t": "tf",
+    "q": "Calul trăiește în „écurie”.",
+    "a": true,
+    "e": "Écurie."
+   }
+  ],
+  "unit": "franceza-7-u7"
  },
  "animaux-sauvages": {
   "title": "Les animaux sauvages",
@@ -56461,6 +56823,187 @@ window.BANK = {
   ],
   "unit": "franceza-7-u4"
  },
+ "liaison": {
+  "title": "Coin phonétique : la liaison",
+  "subject": "Limba franceză",
+  "url": "franceza-7/liaison.html",
+  "q": [
+   {
+    "id": "f7g-m1",
+    "at": "liaison",
+    "sec": "liaison",
+    "t": "mcq",
+    "q": "„Les arbres”: sunetul legăturii:",
+    "o": [
+     "/z/",
+     "/t/",
+     "/n/",
+     "nu există"
+    ],
+    "a": 0,
+    "e": "/z/."
+   },
+   {
+    "id": "f7g-m2",
+    "at": "liaison",
+    "sec": "liaison",
+    "t": "mcq",
+    "q": "„Un bon ami”: sunetul legăturii:",
+    "o": [
+     "/n/",
+     "/z/",
+     "/t/",
+     "/r/"
+    ],
+    "a": 0,
+    "e": "/n/."
+   },
+   {
+    "id": "f7g-m3",
+    "at": "pratique",
+    "sec": "pratique",
+    "t": "mcq",
+    "q": "„Mon petit ami”: sunetul:",
+    "o": [
+     "/t/",
+     "/z/",
+     "/n/",
+     "/s/"
+    ],
+    "a": 0,
+    "e": "/t/."
+   },
+   {
+    "id": "f7g-m4",
+    "at": "pratique",
+    "sec": "pratique",
+    "t": "tf",
+    "q": "Se face legătura înaintea unui h aspirat.",
+    "a": false,
+    "e": "Nu."
+   },
+   {
+    "id": "f7g-1",
+    "at": "final",
+    "sec": "liaison",
+    "t": "mcq",
+    "q": "„Deux enfants”: sunetul:",
+    "o": [
+     "/z/",
+     "/t/",
+     "/n/",
+     "nu există"
+    ],
+    "a": 0,
+    "e": "/z/."
+   },
+   {
+    "id": "f7g-2",
+    "at": "final",
+    "sec": "liaison",
+    "t": "mcq",
+    "q": "„Un grand homme”: sunetul:",
+    "o": [
+     "/t/",
+     "/z/",
+     "/n/",
+     "/s/"
+    ],
+    "a": 0,
+    "e": "/t/."
+   },
+   {
+    "id": "f7g-3",
+    "at": "final",
+    "sec": "liaison",
+    "t": "mcq",
+    "q": "„Ils habitent”: sunetul:",
+    "o": [
+     "/z/",
+     "/t/",
+     "/n/",
+     "nu există"
+    ],
+    "a": 0,
+    "e": "/z/."
+   },
+   {
+    "id": "f7g-4",
+    "at": "final",
+    "sec": "liaison",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "les arbres",
+      "/z/"
+     ],
+     [
+      "un petit ami",
+      "/t/"
+     ],
+     [
+      "un avion",
+      "/n/"
+     ],
+     [
+      "deux enfants",
+      "/z/"
+     ]
+    ],
+    "e": "Liaison."
+   },
+   {
+    "id": "f7g-5",
+    "at": "final",
+    "sec": "liaison",
+    "t": "tf",
+    "q": "Legătura apare între consoană finală și vocală.",
+    "a": true,
+    "e": "Vocală."
+   },
+   {
+    "id": "f7g-6",
+    "at": "final",
+    "sec": "pratique",
+    "t": "mcq",
+    "q": "Fără legătură:",
+    "o": [
+     "les hérissons",
+     "les amis",
+     "ils habitent",
+     "un bon ami"
+    ],
+    "a": 0,
+    "e": "H aspirat."
+   },
+   {
+    "id": "f7g-7",
+    "at": "final",
+    "sec": "pratique",
+    "t": "mcq",
+    "q": "Se face legătura în:",
+    "o": [
+     "les abricots",
+     "les livres",
+     "les plantes",
+     "les chiens"
+    ],
+    "a": 0,
+    "e": "Vocală."
+   },
+   {
+    "id": "f7g-8",
+    "at": "final",
+    "sec": "pratique",
+    "t": "tf",
+    "q": "„Les livres” are legătură cu /z/.",
+    "a": false,
+    "e": "Consoană."
+   }
+  ],
+  "unit": "franceza-7-u7"
+ },
  "lire-animaux": {
   "title": "Je lis et je comprends : le renard, l'enfant et les animaux en danger",
   "subject": "Limba franceză",
@@ -56637,6 +57180,164 @@ window.BANK = {
    }
   ],
   "unit": "franceza-7-u6"
+ },
+ "lire-campagne": {
+  "title": "Je lis et je comprends : animaux et campagne",
+  "subject": "Limba franceză",
+  "url": "franceza-7/lire-campagne.html",
+  "q": [
+   {
+    "id": "f7h-m1",
+    "at": "texte-a",
+    "sec": "texte-a",
+    "t": "tf",
+    "q": "Mama e alergică la părul de pisică.",
+    "a": true,
+    "e": "Chat."
+   },
+   {
+    "id": "f7h-m2",
+    "at": "texte-a",
+    "sec": "texte-a",
+    "t": "mcq",
+    "q": "Ce animal e „peut-être” acceptat?",
+    "o": [
+     "un poisson",
+     "un chien",
+     "un chat",
+     "un cheval"
+    ],
+    "a": 0,
+    "e": "Poisson."
+   },
+   {
+    "id": "f7h-m3",
+    "at": "texte-b",
+    "sec": "texte-b",
+    "t": "mcq",
+    "q": "Câte zile e vizita?",
+    "o": [
+     "o săptămână",
+     "o zi",
+     "două ore",
+     "o lună"
+    ],
+    "a": 0,
+    "e": "Semaine."
+   },
+   {
+    "id": "f7h-m4",
+    "at": "texte-b",
+    "sec": "texte-b",
+    "t": "tf",
+    "q": "Ferma e deschisă publicului sâmbăta.",
+    "a": true,
+    "e": "Samedi."
+   },
+   {
+    "id": "f7h-1",
+    "at": "final",
+    "sec": "texte-a",
+    "t": "mcq",
+    "q": "„Un vétérinaire” este:",
+    "o": [
+     "un medic veterinar",
+     "un fermier",
+     "un profesor",
+     "un vânzător"
+    ],
+    "a": 0,
+    "e": "Vétérinaire."
+   },
+   {
+    "id": "f7h-2",
+    "at": "final",
+    "sec": "texte-a",
+    "t": "mcq",
+    "q": "„Allergique” înseamnă:",
+    "o": [
+     "alergic",
+     "fericit",
+     "obosit",
+     "supărat"
+    ],
+    "a": 0,
+    "e": "Alergic."
+   },
+   {
+    "id": "f7h-3",
+    "at": "final",
+    "sec": "texte-a",
+    "t": "mcq",
+    "q": "Ce propune sora lui Tom?",
+    "o": [
+     "un chat",
+     "un cheval",
+     "un lapin",
+     "un canard"
+    ],
+    "a": 0,
+    "e": "Chat."
+   },
+   {
+    "id": "f7h-4",
+    "at": "final",
+    "sec": "texte-b",
+    "t": "mcq",
+    "q": "Ce fac elevii la fermă?",
+    "o": [
+     "pun întrebări și ajută",
+     "dorm",
+     "se joacă pe calculator",
+     "vând produse"
+    ],
+    "a": 0,
+    "e": "Questions."
+   },
+   {
+    "id": "f7h-5",
+    "at": "final",
+    "sec": "texte-b",
+    "t": "tf",
+    "q": "Elevii vizitează o fermă pedagogică.",
+    "a": true,
+    "e": "Pédagogique."
+   },
+   {
+    "id": "f7h-6",
+    "at": "final",
+    "sec": "texte-b",
+    "t": "tf",
+    "q": "Textul spune că elevii dorm la fermă.",
+    "a": false,
+    "e": "On ne sait pas."
+   },
+   {
+    "id": "f7h-7",
+    "at": "final",
+    "sec": "texte-b",
+    "t": "mcq",
+    "q": "Ferma e deschisă între:",
+    "o": [
+     "14 h și 17 h",
+     "8 h și 12 h",
+     "20 h și 22 h",
+     "toată ziua"
+    ],
+    "a": 0,
+    "e": "14–17."
+   },
+   {
+    "id": "f7h-8",
+    "at": "final",
+    "sec": "texte-a",
+    "t": "tf",
+    "q": "Tom vrea să devină vétérinaire.",
+    "a": true,
+    "e": "Vétérinaire."
+   }
+  ],
+  "unit": "franceza-7-u7"
  },
  "lire-courses": {
   "title": "Je lis et je comprends : les courses",
@@ -57827,6 +58528,187 @@ window.BANK = {
    }
   ],
   "unit": "franceza-7-u2"
+ },
+ "mes-vacances-a-la-campagne": {
+  "title": "Recapitulare : Mes vacances à la campagne",
+  "subject": "Limba franceză",
+  "url": "franceza-7/mes-vacances-a-la-campagne.html",
+  "q": [
+   {
+    "id": "f7z-m1",
+    "at": "tableau",
+    "sec": "tableau",
+    "t": "mcq",
+    "q": "„J'___ visité.”",
+    "o": [
+     "ai",
+     "as",
+     "a",
+     "ont"
+    ],
+    "a": 0,
+    "e": "Ai."
+   },
+   {
+    "id": "f7z-m2",
+    "at": "tableau",
+    "sec": "tableau",
+    "t": "mcq",
+    "q": "Participiul lui „boire”:",
+    "o": [
+     "bu",
+     "boi",
+     "boire",
+     "boit"
+    ],
+    "a": 0,
+    "e": "Bu."
+   },
+   {
+    "id": "f7z-m3",
+    "at": "controle",
+    "sec": "controle",
+    "t": "mcq",
+    "q": "„Vous ___ la vérité.”",
+    "o": [
+     "dites",
+     "disez",
+     "disons",
+     "disent"
+    ],
+    "a": 0,
+    "e": "Dites."
+   },
+   {
+    "id": "f7z-m4",
+    "at": "controle",
+    "sec": "controle",
+    "t": "tf",
+    "q": "Participiul lui „voir” e „vu”.",
+    "a": true,
+    "e": "Vu."
+   },
+   {
+    "id": "f7z-1",
+    "at": "final",
+    "sec": "tableau",
+    "t": "mcq",
+    "q": "„Nous avons ___ un film.” (voir)",
+    "o": [
+     "vu",
+     "voi",
+     "voyé",
+     "vois"
+    ],
+    "a": 0,
+    "e": "Vu."
+   },
+   {
+    "id": "f7z-2",
+    "at": "final",
+    "sec": "tableau",
+    "t": "mcq",
+    "q": "Pomul cu cireșe:",
+    "o": [
+     "un cerisier",
+     "un pommier",
+     "un poirier",
+     "un prunier"
+    ],
+    "a": 0,
+    "e": "Cerisier."
+   },
+   {
+    "id": "f7z-3",
+    "at": "final",
+    "sec": "tableau",
+    "t": "mcq",
+    "q": "Cine dă lapte?",
+    "o": [
+     "la vache",
+     "le mouton",
+     "la poule",
+     "le coq"
+    ],
+    "a": 0,
+    "e": "Vache."
+   },
+   {
+    "id": "f7z-4",
+    "at": "final",
+    "sec": "tableau",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "faire",
+      "fait"
+     ],
+     [
+      "dire",
+      "dit"
+     ],
+     [
+      "prendre",
+      "pris"
+     ],
+     [
+      "lire",
+      "lu"
+     ]
+    ],
+    "e": "Participii."
+   },
+   {
+    "id": "f7z-5",
+    "at": "final",
+    "sec": "tableau",
+    "t": "tf",
+    "q": "„Les arbres” are legătură cu /z/.",
+    "a": true,
+    "e": "/z/."
+   },
+   {
+    "id": "f7z-6",
+    "at": "final",
+    "sec": "controle",
+    "t": "mcq",
+    "q": "„Hier, j'___ un bon film.”",
+    "o": [
+     "ai vu",
+     "vois",
+     "suis vu",
+     "avais voir"
+    ],
+    "a": 0,
+    "e": "Passé composé."
+   },
+   {
+    "id": "f7z-7",
+    "at": "final",
+    "sec": "controle",
+    "t": "mcq",
+    "q": "Negația corectă:",
+    "o": [
+     "Je n'ai pas dansé.",
+     "Je ne pas ai dansé.",
+     "Je n'ai dansé pas.",
+     "Je ai ne pas dansé."
+    ],
+    "a": 0,
+    "e": "N'ai pas."
+   },
+   {
+    "id": "f7z-8",
+    "at": "final",
+    "sec": "controle",
+    "t": "tf",
+    "q": "Un „potager” e o grădină de legume.",
+    "a": true,
+    "e": "Potager."
+   }
+  ],
+  "unit": "franceza-7-u7"
  },
  "milieux-naturels": {
   "title": "Les milieux naturels",
@@ -59503,6 +60385,368 @@ window.BANK = {
   ],
   "unit": "franceza-7-u4"
  },
+ "parler-passe": {
+  "title": "Raconter un événement au passé",
+  "subject": "Limba franceză",
+  "url": "franceza-7/parler-passe.html",
+  "q": [
+   {
+    "id": "f7b-m1",
+    "at": "temps",
+    "sec": "temps",
+    "t": "mcq",
+    "q": "„Hier” înseamnă:",
+    "o": [
+     "ieri",
+     "mâine",
+     "azi",
+     "alaltăieri"
+    ],
+    "a": 0,
+    "e": "Ieri."
+   },
+   {
+    "id": "f7b-m2",
+    "at": "temps",
+    "sec": "temps",
+    "t": "mcq",
+    "q": "„Avant-hier” înseamnă:",
+    "o": [
+     "alaltăieri",
+     "mâine",
+     "ieri",
+     "poimâine"
+    ],
+    "a": 0,
+    "e": "Alaltăieri."
+   },
+   {
+    "id": "f7b-m3",
+    "at": "questions",
+    "sec": "questions",
+    "t": "mcq",
+    "q": "„Combien de temps a duré ton séjour ?” cere:",
+    "o": [
+     "durata",
+     "locul",
+     "persoana",
+     "prețul"
+    ],
+    "a": 0,
+    "e": "Durata."
+   },
+   {
+    "id": "f7b-m4",
+    "at": "questions",
+    "sec": "questions",
+    "t": "tf",
+    "q": "„Il a fait beau” descrie vremea.",
+    "a": true,
+    "e": "Vremea."
+   },
+   {
+    "id": "f7b-1",
+    "at": "final",
+    "sec": "temps",
+    "t": "mcq",
+    "q": "„L'été dernier” înseamnă:",
+    "o": [
+     "vara trecută",
+     "vara viitoare",
+     "în vară acum",
+     "toată vara"
+    ],
+    "a": 0,
+    "e": "Trecută."
+   },
+   {
+    "id": "f7b-2",
+    "at": "final",
+    "sec": "temps",
+    "t": "mcq",
+    "q": "„Il y a deux jours” înseamnă:",
+    "o": [
+     "acum două zile",
+     "peste două zile",
+     "în două zile",
+     "două zile pe an"
+    ],
+    "a": 0,
+    "e": "Acum."
+   },
+   {
+    "id": "f7b-3",
+    "at": "final",
+    "sec": "temps",
+    "t": "mcq",
+    "q": "Prima în povestire:",
+    "o": [
+     "d'abord",
+     "enfin",
+     "puis",
+     "après"
+    ],
+    "a": 0,
+    "e": "D'abord."
+   },
+   {
+    "id": "f7b-4",
+    "at": "final",
+    "sec": "temps",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "hier",
+      "ieri"
+     ],
+     [
+      "avant-hier",
+      "alaltăieri"
+     ],
+     [
+      "la semaine passée",
+      "săptămâna trecută"
+     ],
+     [
+      "l'été dernier",
+      "vara trecută"
+     ]
+    ],
+    "e": "Indicatori."
+   },
+   {
+    "id": "f7b-5",
+    "at": "final",
+    "sec": "temps",
+    "t": "tf",
+    "q": "„Enfin” se pune la sfârșitul povestirii.",
+    "a": true,
+    "e": "Sfârșit."
+   },
+   {
+    "id": "f7b-6",
+    "at": "final",
+    "sec": "questions",
+    "t": "mcq",
+    "q": "Cum întrebi cu cine a călătorit?",
+    "o": [
+     "Avec qui as-tu voyagé ?",
+     "Où as-tu voyagé ?",
+     "Quand as-tu voyagé ?",
+     "Comment as-tu voyagé ?"
+    ],
+    "a": 0,
+    "e": "Avec qui."
+   },
+   {
+    "id": "f7b-7",
+    "at": "final",
+    "sec": "questions",
+    "t": "mcq",
+    "q": "„Quel temps a-t-il fait ?” cere:",
+    "o": [
+     "vremea",
+     "ora",
+     "prețul",
+     "numele"
+    ],
+    "a": 0,
+    "e": "Temps."
+   },
+   {
+    "id": "f7b-8",
+    "at": "final",
+    "sec": "questions",
+    "t": "tf",
+    "q": "„J'ai vu” e la trecut.",
+    "a": true,
+    "e": "Passé composé."
+   }
+  ],
+  "unit": "franceza-7-u7"
+ },
+ "passe-compose-avoir": {
+  "title": "Le passé composé avec l'auxiliaire avoir",
+  "subject": "Limba franceză",
+  "url": "franceza-7/passe-compose-avoir.html",
+  "q": [
+   {
+    "id": "f7e-m1",
+    "at": "formation",
+    "sec": "formation",
+    "t": "mcq",
+    "q": "„J'___ dansé.”",
+    "o": [
+     "ai",
+     "as",
+     "a",
+     "ont"
+    ],
+    "a": 0,
+    "e": "Ai."
+   },
+   {
+    "id": "f7e-m2",
+    "at": "formation",
+    "sec": "formation",
+    "t": "mcq",
+    "q": "Participiul lui „finir”:",
+    "o": [
+     "fini",
+     "finit",
+     "finé",
+     "finis"
+    ],
+    "a": 0,
+    "e": "Fini."
+   },
+   {
+    "id": "f7e-m3",
+    "at": "irreguliers",
+    "sec": "irreguliers",
+    "t": "mcq",
+    "q": "Participiul lui „faire”:",
+    "o": [
+     "fait",
+     "fais",
+     "faire",
+     "faisé"
+    ],
+    "a": 0,
+    "e": "Fait."
+   },
+   {
+    "id": "f7e-m4",
+    "at": "irreguliers",
+    "sec": "irreguliers",
+    "t": "tf",
+    "q": "Participiul lui „voir” e „vu”.",
+    "a": true,
+    "e": "Vu."
+   },
+   {
+    "id": "f7e-1",
+    "at": "final",
+    "sec": "formation",
+    "t": "mcq",
+    "q": "„Nous ___ voyagé.”",
+    "o": [
+     "avons",
+     "avez",
+     "ont",
+     "ai"
+    ],
+    "a": 0,
+    "e": "Avons."
+   },
+   {
+    "id": "f7e-2",
+    "at": "final",
+    "sec": "formation",
+    "t": "mcq",
+    "q": "„Vous ___ fini.”",
+    "o": [
+     "avez",
+     "avons",
+     "ont",
+     "as"
+    ],
+    "a": 0,
+    "e": "Avez."
+   },
+   {
+    "id": "f7e-3",
+    "at": "final",
+    "sec": "formation",
+    "t": "mcq",
+    "q": "Participiul lui „choisir”:",
+    "o": [
+     "choisi",
+     "choisé",
+     "choisit",
+     "choisis"
+    ],
+    "a": 0,
+    "e": "Choisi."
+   },
+   {
+    "id": "f7e-4",
+    "at": "final",
+    "sec": "irreguliers",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "faire",
+      "fait"
+     ],
+     [
+      "dire",
+      "dit"
+     ],
+     [
+      "prendre",
+      "pris"
+     ],
+     [
+      "boire",
+      "bu"
+     ]
+    ],
+    "e": "Participii."
+   },
+   {
+    "id": "f7e-5",
+    "at": "final",
+    "sec": "irreguliers",
+    "t": "tf",
+    "q": "„Il a été” e la passé composé.",
+    "a": true,
+    "e": "Été."
+   },
+   {
+    "id": "f7e-6",
+    "at": "final",
+    "sec": "formation",
+    "t": "mcq",
+    "q": "Negația corectă:",
+    "o": [
+     "Je n'ai pas dansé.",
+     "Je ne pas ai dansé.",
+     "Je n'ai dansé pas.",
+     "Je ai pas dansé."
+    ],
+    "a": 0,
+    "e": "N'ai pas."
+   },
+   {
+    "id": "f7e-7",
+    "at": "final",
+    "sec": "irreguliers",
+    "t": "mcq",
+    "q": "Participiul lui „mettre”:",
+    "o": [
+     "mis",
+     "mit",
+     "mettu",
+     "mettre"
+    ],
+    "a": 0,
+    "e": "Mis."
+   },
+   {
+    "id": "f7e-8",
+    "at": "final",
+    "sec": "formation",
+    "t": "tf",
+    "q": "Participiul verbelor în -er se termină în -é.",
+    "a": true,
+    "e": "-é."
+   }
+  ],
+  "unit": "franceza-7-u7"
+ },
  "pluriel-noms": {
   "title": "Le pluriel des noms",
   "subject": "Limba franceză",
@@ -60584,6 +61828,187 @@ window.BANK = {
    }
   ],
   "unit": "franceza-7-u2"
+ },
+ "projet-region": {
+  "title": "Projet de groupe : une région en diaporama",
+  "subject": "Limba franceză",
+  "url": "franceza-7/projet-region.html",
+  "q": [
+   {
+    "id": "f7j-m1",
+    "at": "etapes",
+    "sec": "etapes",
+    "t": "mcq",
+    "q": "Primul pas:",
+    "o": [
+     "grupuri de șase",
+     "prezentare",
+     "imagini",
+     "vot"
+    ],
+    "a": 0,
+    "e": "Grupuri."
+   },
+   {
+    "id": "f7j-m2",
+    "at": "etapes",
+    "sec": "etapes",
+    "t": "mcq",
+    "q": "„Un diaporama” este:",
+    "o": [
+     "o prezentare cu diapozitive",
+     "un tablou",
+     "o hartă",
+     "un dicționar"
+    ],
+    "a": 0,
+    "e": "Diaporama."
+   },
+   {
+    "id": "f7j-m3",
+    "at": "infos",
+    "sec": "infos",
+    "t": "mcq",
+    "q": "„La superficie” este:",
+    "o": [
+     "suprafața",
+     "locuitorii",
+     "tradiția",
+     "orașul"
+    ],
+    "a": 0,
+    "e": "Superficie."
+   },
+   {
+    "id": "f7j-m4",
+    "at": "infos",
+    "sec": "infos",
+    "t": "tf",
+    "q": "Franța are 13 regiuni metropolitane.",
+    "a": true,
+    "e": "13."
+   },
+   {
+    "id": "f7j-1",
+    "at": "final",
+    "sec": "etapes",
+    "t": "mcq",
+    "q": "Ultimul pas:",
+    "o": [
+     "prezentarea orală",
+     "alegerea",
+     "imaginile",
+     "documentarea"
+    ],
+    "a": 0,
+    "e": "Orală."
+   },
+   {
+    "id": "f7j-2",
+    "at": "final",
+    "sec": "etapes",
+    "t": "mcq",
+    "q": "Câți elevi într-un grup?",
+    "o": [
+     "șase",
+     "doi",
+     "zece",
+     "unul"
+    ],
+    "a": 0,
+    "e": "Șase."
+   },
+   {
+    "id": "f7j-3",
+    "at": "final",
+    "sec": "infos",
+    "t": "mcq",
+    "q": "„Les habitants” sunt:",
+    "o": [
+     "locuitorii",
+     "tradițiile",
+     "castelele",
+     "drumurile"
+    ],
+    "a": 0,
+    "e": "Habitants."
+   },
+   {
+    "id": "f7j-4",
+    "at": "final",
+    "sec": "infos",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "la superficie",
+      "suprafața"
+     ],
+     [
+      "les habitants",
+      "locuitorii"
+     ],
+     [
+      "une tradition",
+      "o tradiție"
+     ],
+     [
+      "une ville",
+      "un oraș"
+     ]
+    ],
+    "e": "Informații."
+   },
+   {
+    "id": "f7j-5",
+    "at": "final",
+    "sec": "infos",
+    "t": "tf",
+    "q": "Imaginile au nevoie de sursă și licență liberă.",
+    "a": true,
+    "e": "Sursa."
+   },
+   {
+    "id": "f7j-6",
+    "at": "final",
+    "sec": "infos",
+    "t": "mcq",
+    "q": "„Où est-elle située ?” cere:",
+    "o": [
+     "locul",
+     "data",
+     "motivul",
+     "prețul"
+    ],
+    "a": 0,
+    "e": "Locul."
+   },
+   {
+    "id": "f7j-7",
+    "at": "final",
+    "sec": "etapes",
+    "t": "tf",
+    "q": "Prezentarea se termină cu întrebările colegilor.",
+    "a": true,
+    "e": "Répondre."
+   },
+   {
+    "id": "f7j-8",
+    "at": "final",
+    "sec": "infos",
+    "t": "mcq",
+    "q": "„Une région” e de genul:",
+    "o": [
+     "feminin",
+     "masculin",
+     "neutru",
+     "plural"
+    ],
+    "a": 0,
+    "e": "La région."
+   }
+  ],
+  "unit": "franceza-7-u7"
  },
  "projet-specialite": {
   "title": "Projet de groupe : une spécialité",
@@ -62393,6 +63818,187 @@ window.BANK = {
   ],
   "unit": "franceza-7-u8"
  },
+ "vacances-campagne": {
+  "title": "Je repère : Des vacances à la ferme",
+  "subject": "Limba franceză",
+  "url": "franceza-7/vacances-campagne.html",
+  "q": [
+   {
+    "id": "f7a-m1",
+    "at": "alsace",
+    "sec": "alsace",
+    "t": "mcq",
+    "q": "„Le kouglof” e o specialitate din:",
+    "o": [
+     "Alsacia",
+     "Provence",
+     "Bretania",
+     "Normandia"
+    ],
+    "a": 0,
+    "e": "Alsace."
+   },
+   {
+    "id": "f7a-m2",
+    "at": "alsace",
+    "sec": "alsace",
+    "t": "mcq",
+    "q": "„Loger” înseamnă:",
+    "o": [
+     "a fi cazat",
+     "a mânca",
+     "a vizita",
+     "a călători"
+    ],
+    "a": 0,
+    "e": "Loger."
+   },
+   {
+    "id": "f7a-m3",
+    "at": "dialogue",
+    "sec": "dialogue",
+    "t": "tf",
+    "q": "Inès a petrecut vacanța la Marseille.",
+    "a": true,
+    "e": "Marseille."
+   },
+   {
+    "id": "f7a-m4",
+    "at": "dialogue",
+    "sec": "dialogue",
+    "t": "mcq",
+    "q": "Ce a vizitat Hugo?",
+    "o": [
+     "o fermă",
+     "un muzeu",
+     "un castel",
+     "o grotă"
+    ],
+    "a": 0,
+    "e": "Ferme."
+   },
+   {
+    "id": "f7a-1",
+    "at": "final",
+    "sec": "alsace",
+    "t": "mcq",
+    "q": "Cum spui „am vizitat”?",
+    "o": [
+     "j'ai visité",
+     "je visite",
+     "je suis visité",
+     "j'avais visité"
+    ],
+    "a": 0,
+    "e": "Avoir + participiu."
+   },
+   {
+    "id": "f7a-2",
+    "at": "final",
+    "sec": "alsace",
+    "t": "mcq",
+    "q": "„Une ferme” este:",
+    "o": [
+     "o fermă",
+     "o cabană",
+     "o vilă",
+     "un oraș"
+    ],
+    "a": 0,
+    "e": "Ferme."
+   },
+   {
+    "id": "f7a-3",
+    "at": "final",
+    "sec": "alsace",
+    "t": "mcq",
+    "q": "„La choucroute” este:",
+    "o": [
+     "varză murată cu cărnuri",
+     "un desert",
+     "o supă dulce",
+     "un cozonac"
+    ],
+    "a": 0,
+    "e": "Choucroute."
+   },
+   {
+    "id": "f7a-4",
+    "at": "final",
+    "sec": "alsace",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "visiter",
+      "a vizita"
+     ],
+     [
+      "goûter",
+      "a gusta"
+     ],
+     [
+      "loger",
+      "a fi cazat"
+     ],
+     [
+      "admirer",
+      "a admira"
+     ]
+    ],
+    "e": "Verbe."
+   },
+   {
+    "id": "f7a-5",
+    "at": "final",
+    "sec": "dialogue",
+    "t": "tf",
+    "q": "Hugo a logat la hotel.",
+    "a": false,
+    "e": "Chez des amis."
+   },
+   {
+    "id": "f7a-6",
+    "at": "final",
+    "sec": "dialogue",
+    "t": "mcq",
+    "q": "Ce a făcut Inès zilnic?",
+    "o": [
+     "a înotat",
+     "a vizitat muzee",
+     "a mers pe munte",
+     "a gătit"
+    ],
+    "a": 0,
+    "e": "Nagé."
+   },
+   {
+    "id": "f7a-7",
+    "at": "final",
+    "sec": "alsace",
+    "t": "tf",
+    "q": "Kouglof e un cozonac.",
+    "a": true,
+    "e": "Kouglof."
+   },
+   {
+    "id": "f7a-8",
+    "at": "final",
+    "sec": "dialogue",
+    "t": "mcq",
+    "q": "Cum întrebi unde a fost cineva în vacanță?",
+    "o": [
+     "Où as-tu passé tes vacances ?",
+     "Quand es-tu né ?",
+     "Qui es-tu ?",
+     "Combien coûte ?"
+    ],
+    "a": 0,
+    "e": "Où."
+   }
+  ],
+  "unit": "franceza-7-u7"
+ },
  "verbe-boire": {
   "title": "Le présent du verbe « boire »",
   "subject": "Limba franceză",
@@ -62754,6 +64360,187 @@ window.BANK = {
    }
   ],
   "unit": "franceza-7-u1"
+ },
+ "verbe-dire": {
+  "title": "Le présent du verbe « dire »",
+  "subject": "Limba franceză",
+  "url": "franceza-7/verbe-dire.html",
+  "q": [
+   {
+    "id": "f7f-m1",
+    "at": "conjugaison",
+    "sec": "conjugaison",
+    "t": "mcq",
+    "q": "„Vous ___ la vérité.”",
+    "o": [
+     "dites",
+     "disez",
+     "disons",
+     "disent"
+    ],
+    "a": 0,
+    "e": "Dites."
+   },
+   {
+    "id": "f7f-m2",
+    "at": "conjugaison",
+    "sec": "conjugaison",
+    "t": "mcq",
+    "q": "„Il ___ bonjour.”",
+    "o": [
+     "dit",
+     "dis",
+     "disent",
+     "dites"
+    ],
+    "a": 0,
+    "e": "Dit."
+   },
+   {
+    "id": "f7f-m3",
+    "at": "pratique",
+    "sec": "pratique",
+    "t": "mcq",
+    "q": "„Nous ___ non.”",
+    "o": [
+     "disons",
+     "dites",
+     "disent",
+     "dis"
+    ],
+    "a": 0,
+    "e": "Disons."
+   },
+   {
+    "id": "f7f-m4",
+    "at": "pratique",
+    "sec": "pratique",
+    "t": "tf",
+    "q": "„Ils disent” e forma corectă.",
+    "a": true,
+    "e": "Disent."
+   },
+   {
+    "id": "f7f-1",
+    "at": "final",
+    "sec": "conjugaison",
+    "t": "mcq",
+    "q": "„Je ___ oui.”",
+    "o": [
+     "dis",
+     "dit",
+     "disent",
+     "dites"
+    ],
+    "a": 0,
+    "e": "Dis."
+   },
+   {
+    "id": "f7f-2",
+    "at": "final",
+    "sec": "conjugaison",
+    "t": "mcq",
+    "q": "„Tu ___ rien.”",
+    "o": [
+     "dis",
+     "dit",
+     "disons",
+     "disent"
+    ],
+    "a": 0,
+    "e": "Dis."
+   },
+   {
+    "id": "f7f-3",
+    "at": "final",
+    "sec": "conjugaison",
+    "t": "mcq",
+    "q": "„Elles ___ non.”",
+    "o": [
+     "disent",
+     "dites",
+     "dit",
+     "dis"
+    ],
+    "a": 0,
+    "e": "Disent."
+   },
+   {
+    "id": "f7f-4",
+    "at": "final",
+    "sec": "conjugaison",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "je",
+      "dis"
+     ],
+     [
+      "il",
+      "dit"
+     ],
+     [
+      "vous",
+      "dites"
+     ],
+     [
+      "ils",
+      "disent"
+     ]
+    ],
+    "e": "Dire."
+   },
+   {
+    "id": "f7f-5",
+    "at": "final",
+    "sec": "conjugaison",
+    "t": "tf",
+    "q": "„Vous disez” e corect.",
+    "a": false,
+    "e": "Dites."
+   },
+   {
+    "id": "f7f-6",
+    "at": "final",
+    "sec": "pratique",
+    "t": "mcq",
+    "q": "Participiul lui dire:",
+    "o": [
+     "dit",
+     "dis",
+     "dire",
+     "dité"
+    ],
+    "a": 0,
+    "e": "Dit."
+   },
+   {
+    "id": "f7f-7",
+    "at": "final",
+    "sec": "pratique",
+    "t": "mcq",
+    "q": "Negația corectă:",
+    "o": [
+     "Je ne dis pas ça.",
+     "Je dis ne pas ça.",
+     "Je ne pas dis ça.",
+     "Je dis pas ne ça."
+    ],
+    "a": 0,
+    "e": "Ne dis pas."
+   },
+   {
+    "id": "f7f-8",
+    "at": "final",
+    "sec": "pratique",
+    "t": "tf",
+    "q": "„Dire” înseamnă „a spune”.",
+    "a": true,
+    "e": "Dire."
+   }
+  ],
+  "unit": "franceza-7-u7"
  },
  "verbe-mettre": {
   "title": "Le présent du verbe mettre",
@@ -63838,6 +65625,181 @@ window.BANK = {
    }
   ],
   "unit": "franceza-7-u2"
+ },
+ "village-prefere": {
+  "title": "Je m'informe : Le village préféré des Français",
+  "subject": "Limba franceză",
+  "url": "franceza-7/village-prefere.html",
+  "q": [
+   {
+    "id": "f7i-m1",
+    "at": "emission",
+    "sec": "emission",
+    "t": "mcq",
+    "q": "Cine votează?",
+    "o": [
+     "publicul",
+     "prezentatorul",
+     "ministrul",
+     "profesorii"
+    ],
+    "a": 0,
+    "e": "Public."
+   },
+   {
+    "id": "f7i-m2",
+    "at": "emission",
+    "sec": "emission",
+    "t": "mcq",
+    "q": "Pe ce canal e difuzată emisiunea?",
+    "o": [
+     "France 3",
+     "TF1",
+     "Arte",
+     "M6"
+    ],
+    "a": 0,
+    "e": "France 3."
+   },
+   {
+    "id": "f7i-m3",
+    "at": "gagnants",
+    "sec": "gagnants",
+    "t": "mcq",
+    "q": "Câștigătorul din 2022:",
+    "o": [
+     "Bergheim",
+     "Esquelbecq",
+     "Gordes",
+     "Colmar"
+    ],
+    "a": 0,
+    "e": "Bergheim."
+   },
+   {
+    "id": "f7i-m4",
+    "at": "gagnants",
+    "sec": "gagnants",
+    "t": "tf",
+    "q": "Esquelbecq e în Hauts-de-France.",
+    "a": true,
+    "e": "Hauts-de-France."
+   },
+   {
+    "id": "f7i-1",
+    "at": "final",
+    "sec": "emission",
+    "t": "mcq",
+    "q": "„Voter” înseamnă:",
+    "o": [
+     "a vota",
+     "a vedea",
+     "a vinde",
+     "a vizita"
+    ],
+    "a": 0,
+    "e": "Voter."
+   },
+   {
+    "id": "f7i-2",
+    "at": "final",
+    "sec": "emission",
+    "t": "mcq",
+    "q": "Cine prezintă emisiunea?",
+    "o": [
+     "Stéphane Bern",
+     "un ministru",
+     "un actor oarecare",
+     "nimeni"
+    ],
+    "a": 0,
+    "e": "Bern."
+   },
+   {
+    "id": "f7i-3",
+    "at": "final",
+    "sec": "gagnants",
+    "t": "mcq",
+    "q": "„Maisons à colombages”:",
+    "o": [
+     "case cu cadre de lemn",
+     "castele",
+     "colibe",
+     "blocuri"
+    ],
+    "a": 0,
+    "e": "Colombages."
+   },
+   {
+    "id": "f7i-4",
+    "at": "final",
+    "sec": "gagnants",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "Bergheim",
+      "2022"
+     ],
+     [
+      "Esquelbecq",
+      "2023"
+     ],
+     [
+      "Bergheim",
+      "Alsacia"
+     ],
+     [
+      "Esquelbecq",
+      "Hauts-de-France"
+     ]
+    ],
+    "e": "Câștigători."
+   },
+   {
+    "id": "f7i-5",
+    "at": "final",
+    "sec": "emission",
+    "t": "tf",
+    "q": "Fiecare regiune propune un sat.",
+    "a": true,
+    "e": "Un village."
+   },
+   {
+    "id": "f7i-6",
+    "at": "final",
+    "sec": "emission",
+    "t": "tf",
+    "q": "Stéphane Bern decide câștigătorul.",
+    "a": false,
+    "e": "Publicul."
+   },
+   {
+    "id": "f7i-7",
+    "at": "final",
+    "sec": "gagnants",
+    "t": "mcq",
+    "q": "Esquelbecq are în centru:",
+    "o": [
+     "Grand'Place",
+     "un port",
+     "un deșert",
+     "un aeroport"
+    ],
+    "a": 0,
+    "e": "Grand'Place."
+   },
+   {
+    "id": "f7i-8",
+    "at": "final",
+    "sec": "gagnants",
+    "t": "tf",
+    "q": "Bergheim are ziduri medievale păstrate.",
+    "a": true,
+    "e": "Remparts."
+   }
+  ],
+  "unit": "franceza-7-u7"
  },
  "visite-paris": {
   "title": "Je repère : Une sortie à Paris",
@@ -94576,4 +96538,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
