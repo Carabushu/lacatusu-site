@@ -91449,6 +91449,676 @@ window.BANK = {
   ],
   "unit": "matematica-7-u5"
  },
+ "bucegi": {
+  "title": "Textul informativ. Parcul Natural Bucegi",
+  "subject": "Limba și literatura română",
+  "url": "romana-4/bucegi.html",
+  "q": [
+   {
+    "id": "iv6a-m1",
+    "at": "parcul",
+    "sec": "parcul",
+    "t": "mcq",
+    "q": "Unde se află Munții Bucegi?",
+    "o": [
+     "în Delta Dunării, lângă Tulcea",
+     "în Carpații Meridionali",
+     "lângă Marea Neagră, la Constanța",
+     "în Câmpia Română"
+    ],
+    "a": 1,
+    "e": "Deasupra Văii Prahovei, în Carpații Meridionali."
+   },
+   {
+    "id": "iv6a-m2",
+    "at": "parcul",
+    "sec": "parcul",
+    "t": "tf",
+    "q": "Floarea-de-colț este ocrotită de lege.",
+    "a": true,
+    "e": "E monument al naturii; nu se rupe."
+   },
+   {
+    "id": "iv6a-m3",
+    "at": "informativ",
+    "sec": "informativ",
+    "t": "mcq",
+    "q": "Unde găsești de obicei texte informative?",
+    "o": [
+     "în basme cu zâne",
+     "în poezii despre iarnă",
+     "în enciclopedii",
+     "în ghicitori"
+    ],
+    "a": 2,
+    "e": "Enciclopedii, reviste, ziare, manuale."
+   },
+   {
+    "id": "iv6a-m4",
+    "at": "informativ",
+    "sec": "informativ",
+    "t": "tf",
+    "q": "Un fragment informativ are o informație principală și informații secundare.",
+    "a": true,
+    "e": "Principală = cea mai importantă; secundare = detalii."
+   },
+   {
+    "id": "iv6a-m5",
+    "at": "aplic",
+    "sec": "aplic",
+    "t": "mcq",
+    "q": "Cum s-au format stâncile Babele și Sfinxul?",
+    "o": [
+     "prin eroziune",
+     "le-au sculptat oamenii",
+     "dintr-un cutremur",
+     "dintr-un vulcan"
+    ],
+    "a": 0,
+    "e": "Apa și vântul, cu înghețul și dezghețul."
+   },
+   {
+    "id": "iv6a-1",
+    "at": "final",
+    "sec": "informativ",
+    "t": "mcq",
+    "q": "De ce se scrie un text informativ?",
+    "o": [
+     "ca să ne sperie",
+     "ca să ne informeze",
+     "ca să rimeze",
+     "ca să ne facă să râdem"
+    ],
+    "a": 1,
+    "e": "Scopul lui e să informeze."
+   },
+   {
+    "id": "iv6a-2",
+    "at": "final",
+    "sec": "informativ",
+    "t": "tf",
+    "q": "Limbajul textului informativ este clar și precis.",
+    "a": true,
+    "e": "Folosește cifre, nume, date exacte."
+   },
+   {
+    "id": "iv6a-3",
+    "at": "final",
+    "sec": "parcul",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "capra neagră",
+      "fauna"
+     ],
+     [
+      "jnepenii",
+      "flora"
+     ],
+     [
+      "Cascada Urlătoarea",
+      "monument al naturii"
+     ]
+    ],
+    "e": "Animale = faună; plante = floră."
+   },
+   {
+    "id": "iv6a-4",
+    "at": "final",
+    "sec": "aplic",
+    "t": "fill",
+    "q": "Floarea-de-colț se mai numește ___ și are frunze ___.",
+    "a": [
+     "albumeală",
+     "pâsloase"
+    ],
+    "o": [
+     "albumeală",
+     "pâsloase",
+     "ghiocel",
+     "lucioase"
+    ],
+    "e": "Frunze pufoase, ca pâsla."
+   },
+   {
+    "id": "iv6a-5",
+    "at": "final",
+    "sec": "informativ",
+    "t": "mcq",
+    "q": "Ce poate însoți un text informativ, ca să înveți mai ușor?",
+    "o": [
+     "rime și strofe",
+     "dialoguri inventate",
+     "formule magice",
+     "scheme, tabele, hărți"
+    ],
+    "a": 3,
+    "e": "Scheme, tabele, desene, hărți."
+   },
+   {
+    "id": "iv6a-6",
+    "at": "final",
+    "sec": "parcul",
+    "t": "tf",
+    "q": "E bine să hrănim urșii din Bucegi cu resturi de mâncare.",
+    "a": false,
+    "e": "Așa îi obișnuim să coboare în orașe; nu hrănim animalele sălbatice."
+   },
+   {
+    "id": "iv6a-7",
+    "at": "final",
+    "sec": "informativ",
+    "t": "mcq",
+    "q": "Care propoziție este dintr-un text informativ?",
+    "o": [
+     "„A fost odată un munte fermecat…”",
+     "„Cascada Urlătoarea se află lângă Bușteni.”",
+     "„Munte, munte, frate drag…”",
+     "„Hai să zburăm cu un zmeu!”"
+    ],
+    "a": 1,
+    "e": "Dă o informație reală, precisă."
+   }
+  ],
+  "unit": "romana-4-u6"
+ },
+ "buletinul-meteo": {
+  "title": "Ascultăm și comunicăm: sunetele naturii și buletinul meteo",
+  "subject": "Limba și literatura română",
+  "url": "romana-4/buletinul-meteo.html",
+  "q": [
+   {
+    "id": "iv6e-m1",
+    "at": "asculta",
+    "sec": "asculta",
+    "t": "mcq",
+    "q": "Ce înseamnă un mesaj „bruiat”?",
+    "o": [
+     "foarte scurt și grăbit",
+     "perturbat de zgomote",
+     "scris de mână, frumos",
+     "trimis prin poșta obișnuită"
+    ],
+    "a": 1,
+    "e": "Unele cuvinte se aud greu din cauza zgomotului."
+   },
+   {
+    "id": "iv6e-m2",
+    "at": "vremea",
+    "sec": "vremea",
+    "t": "mcq",
+    "q": "Cum este cerul fără niciun nor?",
+    "o": [
+     "acoperit",
+     "parțial noros",
+     "senin",
+     "ploios"
+    ],
+    "a": 2,
+    "e": "Senin = fără nori."
+   },
+   {
+    "id": "iv6e-m3",
+    "at": "vremea",
+    "sec": "vremea",
+    "t": "tf",
+    "q": "Grindina face parte din precipitații.",
+    "a": true,
+    "e": "Ploaia, ninsoarea, lapovița, grindina."
+   },
+   {
+    "id": "iv6e-m4",
+    "at": "sunete",
+    "sec": "sunete",
+    "t": "mcq",
+    "q": "Auzi susur de apă, ciripit și foșnet de frunze. Unde te imaginezi?",
+    "o": [
+     "într-o pădure, lângă un pârâu",
+     "într-un magazin",
+     "într-o sală de sport",
+     "în autobuz"
+    ],
+    "a": 0,
+    "e": "Sunetele naturii te duc în pădure."
+   },
+   {
+    "id": "iv6e-1",
+    "at": "final",
+    "sec": "vremea",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "senin",
+      "cerul"
+     ],
+     [
+      "ninsoare",
+      "precipitațiile"
+     ],
+     [
+      "cu rafale",
+      "vântul"
+     ]
+    ],
+    "e": "Fiecare cuvânt descrie altă parte a vremii."
+   },
+   {
+    "id": "iv6e-2",
+    "at": "final",
+    "sec": "vremea",
+    "t": "fill",
+    "q": "Cea mai mare temperatură dintr-o zi este ___, iar cea mai mică temperatură a nopții este ___.",
+    "a": [
+     "maxima",
+     "minima"
+    ],
+    "o": [
+     "maxima",
+     "minima",
+     "media",
+     "rafala"
+    ],
+    "e": "Maxima zilei, minima nopții."
+   },
+   {
+    "id": "iv6e-3",
+    "at": "final",
+    "sec": "vremea",
+    "t": "mcq",
+    "q": "Pe hartă, ce punct cardinal este în dreapta?",
+    "o": [
+     "nordul",
+     "vestul",
+     "sudul",
+     "estul"
+    ],
+    "a": 3,
+    "e": "Est = dreapta; vest = stânga."
+   },
+   {
+    "id": "iv6e-4",
+    "at": "final",
+    "sec": "asculta",
+    "t": "tf",
+    "q": "Un ascultător atent poate ghici un cuvânt bruiat din restul mesajului.",
+    "a": true,
+    "e": "Folosește contextul."
+   },
+   {
+    "id": "iv6e-5",
+    "at": "final",
+    "sec": "vremea",
+    "t": "mcq",
+    "q": "„Cer acoperit și precipitații sub formă de ploaie.” Ce iei cu tine?",
+    "o": [
+     "ochelarii de soare",
+     "umbrela",
+     "costumul de baie",
+     "sania"
+    ],
+    "a": 1,
+    "e": "Plouă: umbrela."
+   },
+   {
+    "id": "iv6e-6",
+    "at": "final",
+    "sec": "vremea",
+    "t": "tf",
+    "q": "„Parțial noros” înseamnă că norii acoperă tot cerul.",
+    "a": false,
+    "e": "Parțial noros = câțiva nori; tot cerul = acoperit."
+   },
+   {
+    "id": "iv6e-7",
+    "at": "final",
+    "sec": "sunete",
+    "t": "mcq",
+    "q": "Ce întrebare te ajută să-ți imaginezi un loc după sunete?",
+    "o": [
+     "Cât costă?",
+     "Ce oră este?",
+     "Ce vezi? Ce miroși? Ce stare ai?",
+     "Cine a câștigat?"
+    ],
+    "a": 2,
+    "e": "Imaginezi imaginea, mirosul și starea."
+   }
+  ],
+  "unit": "romana-4-u6"
+ },
+ "cartea-postala": {
+  "title": "Cartea poștală",
+  "subject": "Limba și literatura română",
+  "url": "romana-4/cartea-postala.html",
+  "q": [
+   {
+    "id": "iv6d-m1",
+    "at": "parti",
+    "sec": "parti",
+    "t": "mcq",
+    "q": "Ce are obligatoriu textul unei cărți poștale?",
+    "o": [
+     "o poezie",
+     "adresare, încheiere, semnătură",
+     "un desen",
+     "o întrebare"
+    ],
+    "a": 1,
+    "e": "Formula de adresare, formula de încheiere și semnătura."
+   },
+   {
+    "id": "iv6d-m2",
+    "at": "parti",
+    "sec": "parti",
+    "t": "tf",
+    "q": "Textul cărții poștale este scurt.",
+    "a": true,
+    "e": "Ai puțin loc: un salut, câteva impresii."
+   },
+   {
+    "id": "iv6d-m3",
+    "at": "cui",
+    "sec": "cui",
+    "t": "mcq",
+    "q": "Cum semnezi o carte poștală pentru doamna învățătoare?",
+    "o": [
+     "doar cu prenumele",
+     "cu o poreclă",
+     "cu numele întreg",
+     "nu semnezi"
+    ],
+    "a": 2,
+    "e": "Persoanei mai în vârstă: numele întreg."
+   },
+   {
+    "id": "iv6d-m4",
+    "at": "cui",
+    "sec": "cui",
+    "t": "tf",
+    "q": "Prietenilor le scrii apropiat și semnezi cu prenumele.",
+    "a": true,
+    "e": "Ex.: „Pe curând, Monica.”"
+   },
+   {
+    "id": "iv6d-m5",
+    "at": "aplic",
+    "sec": "aplic",
+    "t": "mcq",
+    "q": "Unde se lipește timbrul?",
+    "o": [
+     "sus, în dreapta",
+     "jos, în stânga",
+     "pe imagine",
+     "în mijlocul textului"
+    ],
+    "a": 0,
+    "e": "Sus, în dreapta, deasupra adresei."
+   },
+   {
+    "id": "iv6d-1",
+    "at": "final",
+    "sec": "parti",
+    "t": "fill",
+    "q": "Pe cartea poștală, sus scrii ___ și data, iar în dreapta scrii ___.",
+    "a": [
+     "locul",
+     "destinatarul"
+    ],
+    "o": [
+     "locul",
+     "destinatarul",
+     "poezia",
+     "expeditorul"
+    ],
+    "e": "Locul și data sus; destinatarul și adresa în dreapta."
+   },
+   {
+    "id": "iv6d-2",
+    "at": "final",
+    "sec": "parti",
+    "t": "mcq",
+    "q": "Ce este „Dragă Dana,” într-o carte poștală?",
+    "o": [
+     "formula de încheiere",
+     "semnătura",
+     "formula de adresare",
+     "adresa"
+    ],
+    "a": 2,
+    "e": "Arată cui îi scrii."
+   },
+   {
+    "id": "iv6d-3",
+    "at": "final",
+    "sec": "cui",
+    "t": "match",
+    "q": "Potrivește formula cu persoana căreia îi scrii.",
+    "pairs": [
+     [
+      "Stimată doamnă învățătoare,",
+      "o persoană mai în vârstă"
+     ],
+     [
+      "Dragă Ioana,",
+      "o prietenă"
+     ]
+    ],
+    "e": "Respect, respectiv exprimare apropiată."
+   },
+   {
+    "id": "iv6d-4",
+    "at": "final",
+    "sec": "parti",
+    "t": "tf",
+    "q": "Destinatarul este persoana care trimite cartea poștală.",
+    "a": false,
+    "e": "Destinatarul o **primește**; expeditorul o trimite."
+   },
+   {
+    "id": "iv6d-5",
+    "at": "final",
+    "sec": "aplic",
+    "t": "mcq",
+    "q": "Ce lipsește din: „Bușteni, 15 august. Dragă Dana, Te salut din munți! Pe curând,”?",
+    "o": [
+     "semnătura",
+     "formula de adresare",
+     "data",
+     "locul"
+    ],
+    "a": 0,
+    "e": "Nu știm cine a scris-o."
+   },
+   {
+    "id": "iv6d-6",
+    "at": "final",
+    "sec": "parti",
+    "t": "mcq",
+    "q": "Ce scrii lângă adresa destinatarului, ca scrisoarea să ajungă repede?",
+    "o": [
+     "numărul tău de telefon",
+     "codul poștal",
+     "o glumă",
+     "vremea de afară"
+    ],
+    "a": 1,
+    "e": "Codul poștal arată zona."
+   },
+   {
+    "id": "iv6d-7",
+    "at": "final",
+    "sec": "cui",
+    "t": "tf",
+    "q": "Unei persoane mai în vârstă îi scrii cu o exprimare care arată respect.",
+    "a": true,
+    "e": "Și semnezi cu numele întreg."
+   }
+  ],
+  "unit": "romana-4-u6"
+ },
+ "invatam-cum-sa-invatam": {
+  "title": "Recapitulare: Învățăm cum să învățăm",
+  "subject": "Limba și literatura română",
+  "url": "romana-4/invatam-cum-sa-invatam.html",
+  "q": [
+   {
+    "id": "iv6z-m1",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Care text este nonliterar?",
+    "o": [
+     "Legenda munților",
+     "o poveste cu zâne",
+     "un articol despre râul Mureș",
+     "o poezie despre iarnă"
+    ],
+    "a": 2,
+    "e": "Articolul dă informații reale."
+   },
+   {
+    "id": "iv6z-m2",
+    "at": "legenda",
+    "sec": "legenda",
+    "t": "mcq",
+    "q": "Încotro a pornit Mureșul, în legendă?",
+    "o": [
+     "spre miazănoapte",
+     "spre miazăzi",
+     "spre răsărit",
+     "spre mare"
+    ],
+    "a": 0,
+    "e": "Mureșul spre miazănoapte, Oltul spre miazăzi."
+   },
+   {
+    "id": "iv6z-m3",
+    "at": "legenda",
+    "sec": "legenda",
+    "t": "tf",
+    "q": "În legendă, Oltul era iute și nebunatic.",
+    "a": true,
+    "e": "A apucat-o nebunește la vale."
+   },
+   {
+    "id": "iv6z-m4",
+    "at": "informativ",
+    "sec": "informativ",
+    "t": "mcq",
+    "q": "În ce râu se varsă Mureșul?",
+    "o": [
+     "în Dunăre",
+     "în Olt",
+     "în Prut",
+     "în Tisa"
+    ],
+    "a": 3,
+    "e": "Mureșul se varsă în Tisa, în Ungaria."
+   },
+   {
+    "id": "iv6z-1",
+    "at": "final",
+    "sec": "informativ",
+    "t": "match",
+    "q": "Potrivește râul cu informația.",
+    "pairs": [
+     [
+      "Oltul",
+      "se varsă în Dunăre lângă Turnu Măgurele"
+     ],
+     [
+      "Mureșul",
+      "izvorăște din Munții Hășmașu Mare"
+     ]
+    ],
+    "e": "Date din textul informativ."
+   },
+   {
+    "id": "iv6z-2",
+    "at": "final",
+    "sec": "legenda",
+    "t": "mcq",
+    "q": "Ce s-a întâmplat cu cei doi frați la sfârșitul legendei?",
+    "o": [
+     "s-au întors acasă",
+     "s-au făcut râuri",
+     "l-au găsit pe tatăl lor",
+     "au construit un turn"
+    ],
+    "a": 1,
+    "e": "Amândoi s-au făcut râuri."
+   },
+   {
+    "id": "iv6z-3",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "fill",
+    "q": "Legenda îmbină elementele ___ cu cele ___.",
+    "a": [
+     "reale",
+     "imaginare"
+    ],
+    "o": [
+     "reale",
+     "imaginare",
+     "exacte",
+     "precise"
+    ],
+    "e": "Real + imaginar."
+   },
+   {
+    "id": "iv6z-4",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Textul informativ are scopul de a informa.",
+    "a": true,
+    "e": "Prezintă date reale."
+   },
+   {
+    "id": "iv6z-5",
+    "at": "final",
+    "sec": "informativ",
+    "t": "mcq",
+    "q": "Ce lungime are Oltul?",
+    "o": [
+     "761 km",
+     "22 km",
+     "615 km",
+     "484 km"
+    ],
+    "a": 2,
+    "e": "Oltul are 615 km."
+   },
+   {
+    "id": "iv6z-6",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Ce NU face parte din textul unei cărți poștale?",
+    "o": [
+     "formula de adresare",
+     "semnătura",
+     "formula de încheiere",
+     "grila de evaluare"
+    ],
+    "a": 3,
+    "e": "Grila e pentru evaluarea unui proiect."
+   },
+   {
+    "id": "iv6z-7",
+    "at": "final",
+    "sec": "legenda",
+    "t": "tf",
+    "q": "Legenda Mureșului și a Oltului are un autor cunoscut.",
+    "a": false,
+    "e": "Este o legendă **populară**, anonimă."
+   }
+  ],
+  "unit": "romana-4-u6"
+ },
  "invitatia": {
   "title": "Invitația",
   "subject": "Limba și literatura română",
@@ -91622,6 +92292,187 @@ window.BANK = {
    }
   ],
   "unit": "romana-4-u5"
+ },
+ "legenda-muntilor": {
+  "title": "Legenda. Legenda munților",
+  "subject": "Limba și literatura română",
+  "url": "romana-4/legenda-muntilor.html",
+  "q": [
+   {
+    "id": "iv6c-m1",
+    "at": "povestea",
+    "sec": "povestea",
+    "t": "mcq",
+    "q": "Pe ce stătea Pământul, după legendă?",
+    "o": [
+     "pe un elefant uriaș",
+     "pe spinarea a patru pești",
+     "pe un nor alb, pufos",
+     "pe stâlpi înalți de piatră"
+    ],
+    "a": 1,
+    "e": "Patru pești uriași îl țineau pe spinare."
+   },
+   {
+    "id": "iv6c-m2",
+    "at": "povestea",
+    "sec": "povestea",
+    "t": "tf",
+    "q": "În legendă, Somnorosul conducea noaptea luna și stelele.",
+    "a": true,
+    "e": "Ziua dormea, noaptea conducea luna și stelele."
+   },
+   {
+    "id": "iv6c-m3",
+    "at": "legenda",
+    "sec": "legenda",
+    "t": "mcq",
+    "q": "Ce element din legendă este imaginar?",
+    "o": [
+     "munții",
+     "izvoarele",
+     "cutremurele care zguduie Pământul",
+     "peștii care țin Pământul"
+    ],
+    "a": 3,
+    "e": "Munții, izvoarele și cutremurele sunt reale."
+   },
+   {
+    "id": "iv6c-m4",
+    "at": "legenda",
+    "sec": "legenda",
+    "t": "tf",
+    "q": "Legendele populare sunt anonime.",
+    "a": true,
+    "e": "Nu li se cunoaște autorul."
+   },
+   {
+    "id": "iv6c-m5",
+    "at": "compar",
+    "sec": "compar",
+    "t": "mcq",
+    "q": "Cum este limbajul unei legende?",
+    "o": [
+     "artistic",
+     "clar și exact, cu cifre",
+     "ca într-un dicționar",
+     "ca într-un orar"
+    ],
+    "a": 0,
+    "e": "Ca într-o poveste."
+   },
+   {
+    "id": "iv6c-1",
+    "at": "final",
+    "sec": "legenda",
+    "t": "fill",
+    "q": "Legenda este un text ___ în care elementele reale se îmbină cu cele ___.",
+    "a": [
+     "narativ",
+     "imaginare"
+    ],
+    "o": [
+     "narativ",
+     "imaginare",
+     "informativ",
+     "exacte"
+    ],
+    "e": "Povestește și amestecă realul cu imaginarul."
+   },
+   {
+    "id": "iv6c-2",
+    "at": "final",
+    "sec": "compar",
+    "t": "mcq",
+    "q": "De ce se scrie un text informativ, spre deosebire de o legendă?",
+    "o": [
+     "ca să ne sperie",
+     "ca să rimeze",
+     "ca să ne informeze",
+     "ca să explice imaginar"
+    ],
+    "a": 2,
+    "e": "Informativ = informează, cu date reale."
+   },
+   {
+    "id": "iv6c-3",
+    "at": "final",
+    "sec": "compar",
+    "t": "match",
+    "q": "Potrivește textul cu felul lui.",
+    "pairs": [
+     [
+      "Legenda munților",
+      "text literar"
+     ],
+     [
+      "Parcul Natural Bucegi",
+      "text nonliterar"
+     ]
+    ],
+    "e": "Legenda e literară; textul informativ e nonliterar."
+   },
+   {
+    "id": "iv6c-4",
+    "at": "final",
+    "sec": "povestea",
+    "t": "mcq",
+    "q": "Ce s-a întâmplat când peștii s-au certat?",
+    "o": [
+     "a început să ningă",
+     "Pământul s-a cutremurat și s-au format munții",
+     "a apărut soarele",
+     "peștii au plecat"
+    ],
+    "a": 1,
+    "e": "Unele locuri s-au lăsat, altele s-au ridicat."
+   },
+   {
+    "id": "iv6c-5",
+    "at": "final",
+    "sec": "legenda",
+    "t": "tf",
+    "q": "Legenda explică apariția unor ființe, lucruri sau locuri.",
+    "a": true,
+    "e": "Ex.: cum au apărut munții."
+   },
+   {
+    "id": "iv6c-6",
+    "at": "final",
+    "sec": "povestea",
+    "t": "match",
+    "q": "Potrivește peștele cu direcția.",
+    "pairs": [
+     [
+      "Începătorul",
+      "răsărit"
+     ],
+     [
+      "Ascultătorul",
+      "apus"
+     ],
+     [
+      "Arătătorul",
+      "miazăzi"
+     ],
+     [
+      "Somnorosul",
+      "miazănoapte"
+     ]
+    ],
+    "e": "Fiecare stătea spre altă parte."
+   },
+   {
+    "id": "iv6c-7",
+    "at": "final",
+    "sec": "compar",
+    "t": "tf",
+    "q": "Cine prezintă o legendă populară? Un savant cunoscut.",
+    "a": false,
+    "e": "Un **povestitor anonim, din popor**."
+   }
+  ],
+  "unit": "romana-4-u6"
  },
  "micuta-mayrie": {
   "title": "Cum s-a speriat micuța Mayrie (după Lyman Frank Baum)",
@@ -92135,6 +92986,180 @@ window.BANK = {
    }
   ],
   "unit": "romana-4-u5"
+ },
+ "proiectul-documentare": {
+  "title": "Proiectul de documentare",
+  "subject": "Limba și literatura română",
+  "url": "romana-4/proiectul-documentare.html",
+  "q": [
+   {
+    "id": "iv6b-m1",
+    "at": "intrebari",
+    "sec": "intrebari",
+    "t": "mcq",
+    "q": "Ce înseamnă „a te documenta”?",
+    "o": [
+     "a desena o hartă a orașului",
+     "a căuta informații din mai multe surse",
+     "a pleca într-o vacanță lungă",
+     "a scrie o poezie despre munte"
+    ],
+    "a": 1,
+    "e": "Cauți informații adevărate."
+   },
+   {
+    "id": "iv6b-m2",
+    "at": "intrebari",
+    "sec": "intrebari",
+    "t": "tf",
+    "q": "„Cum vom ști dacă am reușit?” este una dintre întrebările de la începutul proiectului.",
+    "a": true,
+    "e": "Ce? De ce? Cum? Cum vom ști dacă am reușit?"
+   },
+   {
+    "id": "iv6b-m3",
+    "at": "etape",
+    "sec": "etape",
+    "t": "mcq",
+    "q": "Când scrii în jurnalul de vacanță?",
+    "o": [
+     "la fața locului",
+     "înainte să alegi locul",
+     "când împarți rolurile",
+     "niciodată"
+    ],
+    "a": 0,
+    "e": "Etapa 3: informații la fața locului."
+   },
+   {
+    "id": "iv6b-m4",
+    "at": "surse",
+    "sec": "surse",
+    "t": "mcq",
+    "q": "Care este o sursă de informare?",
+    "o": [
+     "bocancii de munte",
+     "lupa cea mare",
+     "binoclul cu lentile",
+     "ghidul turistic"
+    ],
+    "a": 3,
+    "e": "Din ghid afli informații; celelalte sunt echipament."
+   },
+   {
+    "id": "iv6b-m5",
+    "at": "surse",
+    "sec": "surse",
+    "t": "tf",
+    "q": "Grila de evaluare se completează la sfârșitul proiectului.",
+    "a": true,
+    "e": "Dar se gândește de la început."
+   },
+   {
+    "id": "iv6b-1",
+    "at": "final",
+    "sec": "etape",
+    "t": "mcq",
+    "q": "Care este prima etapă a unui proiect de documentare?",
+    "o": [
+     "prezentarea proiectului în fața clasei",
+     "fotografiile făcute la fața locului",
+     "stabilirea strategiei de lucru",
+     "scrierea jurnalului de vacanță"
+    ],
+    "a": 2,
+    "e": "Alegi locul, sursele și rolurile."
+   },
+   {
+    "id": "iv6b-2",
+    "at": "final",
+    "sec": "surse",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "ghidul turistic",
+      "sursă de informare"
+     ],
+     [
+      "bocancii",
+      "echipament"
+     ],
+     [
+      "grila",
+      "evaluare"
+     ]
+    ],
+    "e": "Fiecare are rolul lui în proiect."
+   },
+   {
+    "id": "iv6b-3",
+    "at": "final",
+    "sec": "surse",
+    "t": "fill",
+    "q": "La grila de evaluare bifezi: în totalitate, ___ sau ___.",
+    "a": [
+     "parțial",
+     "deloc"
+    ],
+    "o": [
+     "parțial",
+     "deloc",
+     "mereu",
+     "rapid"
+    ],
+    "e": "Trei variante: în totalitate, parțial, deloc."
+   },
+   {
+    "id": "iv6b-4",
+    "at": "final",
+    "sec": "surse",
+    "t": "tf",
+    "q": "Pe internet, e bine să verifici informația în mai multe locuri.",
+    "a": true,
+    "e": "Nu tot ce e pe internet e adevărat."
+   },
+   {
+    "id": "iv6b-5",
+    "at": "final",
+    "sec": "etape",
+    "t": "mcq",
+    "q": "Ce pui în mapa proiectului?",
+    "o": [
+     "doar bocancii",
+     "informații, imagini, desene",
+     "doar numele colegilor",
+     "nimic, totul e în minte"
+    ],
+    "a": 1,
+    "e": "Informațiile importante, imagini, desene, hărți."
+   },
+   {
+    "id": "iv6b-6",
+    "at": "final",
+    "sec": "intrebari",
+    "t": "mcq",
+    "q": "Cum afli, la final, dacă proiectul a reușit?",
+    "o": [
+     "îl prezinți și e evaluat după o grilă",
+     "îl ascunzi în bancă",
+     "îl arunci",
+     "nu afli niciodată"
+    ],
+    "a": 0,
+    "e": "Celelalte grupuri îl evaluează după grilă."
+   },
+   {
+    "id": "iv6b-7",
+    "at": "final",
+    "sec": "etape",
+    "t": "tf",
+    "q": "Rolurile din grup se împart abia după prezentare.",
+    "a": false,
+    "e": "Se împart la început, în etapa strategiei de lucru."
+   }
+  ],
+  "unit": "romana-4-u6"
  },
  "pronumele-numarul": {
   "title": "Pronumele personal. Numărul pronumelui personal",
@@ -108247,4 +109272,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

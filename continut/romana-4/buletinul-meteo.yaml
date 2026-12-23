@@ -1,0 +1,122 @@
+slug: buletinul-meteo
+titlu: "Ascultăm și comunicăm: sunetele naturii și buletinul meteo"
+eticheta: "Limba română · Unitatea 6 · Lecția 5 din 5"
+intrebare: "Poți înțelege un mesaj chiar dacă unele cuvinte se aud prost?"
+intro: "Asculți un buletin meteo în care unele cuvinte sunt acoperite de zgomot și le ghicești din ce ai înțeles. Înveți cuvintele vremii și cum îți imaginezi un loc doar după sunete."
+durata: cam 20 de minute
+descriere: "Ascultăm și comunicăm, clasa a IV-a: buletinul meteo (cer senin, parțial noros, acoperit, precipitații, temperatura maximă și minimă, vânt), punctele cardinale, mesaje bruiate și sunetele naturii."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un soare, un nor cu ploaie și un radio">
+  <circle cx="120" cy="110" r="45" fill="#ffd166"/><g stroke="#ffd166" stroke-width="8" stroke-linecap="round"><path d="M120 40 v-20 M120 200 v-20 M50 110 h-20 M210 110 h-20 M70 60 l-14 -14 M184 174 l-14 -14 M70 160 l-14 14"/></g>
+  <g fill="#fff"><circle cx="250" cy="140" r="40"/><circle cx="300" cy="125" r="48"/><circle cx="345" cy="150" r="32"/><rect x="220" y="140" width="150" height="45" rx="20"/></g>
+  <g stroke="#2f7fc0" stroke-width="7" stroke-linecap="round"><path d="M250 205 l-8 20 M290 205 l-8 20 M330 205 l-8 20"/></g>
+  <rect x="110" y="250" width="180" height="110" rx="16" fill="#c0392b"/><circle cx="160" cy="305" r="32" fill="#2c3e50"/><circle cx="160" cy="305" r="12" fill="#5d6d7e"/><rect x="210" y="280" width="60" height="12" rx="6" fill="#fff"/><rect x="210" y="305" width="60" height="12" rx="6" fill="#fff"/><path d="M130 250 L250 215" stroke="#2c3e50" stroke-width="5"/></svg>
+ghiceste:
+  intrebare: "La radio se anunță: „Mâine, cer acoperit și precipitații sub formă de ploaie.” Ce iei cu tine la școală?"
+  variante: "a) umbrela · b) ochelarii de soare · c) sania"
+  raspuns: |
+    **a) Umbrela.** **Precipitațiile** sunt apa care cade din nori: ploaie, ninsoare, lapoviță, grindină. „Cer acoperit” înseamnă că norii acoperă tot cerul.
+laborator_start: asculta
+sectiuni:
+- id: asculta
+  titlu: "Ascultă buletinul meteo"
+  toc: Ascultă
+  md: |
+    Uneori, un mesaj ajunge la noi cu **zgomot**: la telefon, la radio, într-o sală plină. Spunem că e **bruiat** (perturbat de zgomote). Un bun ascultător e atent și ghicește cuvintele lipsă din ce a înțeles.
+
+    [[lab asculta]]
+
+    [[mini]]
+- id: vremea
+  titlu: "Cuvintele vremii"
+  toc: Vremea
+  md: |
+    **Buletinul meteo** (prognoza meteo) îți spune cum va fi vremea. Folosește cuvinte speciale:
+
+    :::cards
+    **Cerul** senin (fără nori), parțial noros (cu câțiva nori), acoperit (numai nori).
+    **Precipitațiile** apa care cade din nori: ploaie, ninsoare, lapoviță, grindină.
+    **Temperatura** **maxima zilei** (cea mai mare) și **minima nopții** (cea mai mică), în grade.
+    **Vântul** slab, moderat, tare, cu rafale (izbituri puternice).
+    :::
+
+    Ca să spui **unde** va fi o anumită vreme, folosești punctele cardinale: **nord** (sus pe hartă), **sud** (jos), **est** (dreapta), **vest** (stânga) și **centru**.
+
+    :::sortare Ce descrie fiecare cuvânt?
+    cutii: cerul | precipitațiile | vântul
+    - senin | 1 | Cer fără nori.
+    - parțial noros | 1 | Cer cu câțiva nori.
+    - acoperit | 1 | Cer plin de nori.
+    - ploaie | 2 | Apă care cade din nori.
+    - ninsoare | 2 | Fulgi de zăpadă.
+    - grindină | 2 | Bucăți mici de gheață.
+    - cu rafale | 3 | Vânt care izbește puternic, din când în când.
+    - slab | 3 | Vânt care abia se simte.
+    :::
+
+    :::rezolvat Exemplu rezolvat: completăm un buletin bruiat
+    Textul: *„Astăzi, în sud, vremea va fi ___. Cerul va fi ___, iar vântul va sufla ___.”* Vrem vreme bună de excursie.
+    - Pentru excursie, vremea trebuie să fie **frumoasă**.
+    - Cerul fără nori este **senin**.
+    - Vântul care abia se simte este **slab**. Textul: *„…vremea va fi frumoasă. Cerul va fi senin, iar vântul va sufla slab.”*
+    :::
+
+    :::randul Rândul tău: un singur cuvânt
+    Cum se numesc, cu un singur cuvânt, ploaia, ninsoarea, lapovița și grindina?
+    raspuns: precipitații / precipitatiile / precipitațiile
+    indiciu: Apare des în buletinul meteo: „___ sub formă de ploaie”.
+    rezolvare: **Precipitații**: apa care cade din nori.
+    :::
+
+    [[mini]]
+- id: sunete
+  titlu: "Sunetele naturii"
+  toc: Sunetele
+  md: |
+    Închide ochii și ascultă în jur: ciripit de păsări, foșnet de frunze, susur de izvor, tunet. Doar după sunete îți poți imagina un loc. Pune-ți trei întrebări:
+
+    :::cards
+    **Ce vezi?** *Văd un pârâu care curge printre pietre, într-o pădure.*
+    **Ce miroși?** *Miroase a brad și a pământ ud.*
+    **Ce stare ai?** *Sunt liniștit și bucuros.*
+    :::
+
+    :::ro Prognoza meteo din România
+    În România, prognoza oficială o face **Administrația Națională de Meteorologie** (ANM). Ea anunță și **avertizările** (cod galben, portocaliu, roșu) când vin furtuni, caniculă sau ger.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Un mesaj **bruiat** e perturbat de zgomote; ascultătorul atent ghicește cuvintele din **context**."
+- "Cerul poate fi **senin**, **parțial noros** sau **acoperit**."
+- "**Precipitațiile** sunt ploaia, ninsoarea, lapovița, grindina."
+- "Temperatura: **maxima** zilei și **minima** nopții, în grade."
+- "Punctele cardinale: **nord**, **sud**, **est**, **vest** (și centru)."
+greseli:
+- ["„Cer senin” înseamnă cer plin de nori.", "„Senin” = fără nori; „acoperit” = plin de nori."]
+- ["Precipitațiile sunt doar ploaia.", "Sunt și ninsoarea, lapovița, grindina."]
+- ["Pe hartă, estul e în stânga.", "Estul e în **dreapta**, vestul în stânga."]
+glosar:
+- [buletin meteo, "știre care anunță cum va fi vremea"]
+- [precipitații, "apa care cade din nori: ploaie, ninsoare, lapoviță, grindină"]
+- [bruiat, "perturbat de zgomote, greu de auzit"]
+- [rafală, "suflare puternică și scurtă de vânt"]
+- [senin, "fără nori"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a IV-a (Intuitext, 2021), Unitatea 6, „Ascultăm și comunicăm” (sunete din natură, buletinul meteo bruiat). Buletinul din lecție este inventat de noi."
+- "[Administrația Națională de Meteorologie](https://www.meteoromania.ro/): prognoza și avertizările meteo oficiale din România."
+linkuri_subsol:
+- [cartea-postala.html, "Lecția anterioară: Cartea poștală"]
+- [invatam-cum-sa-invatam.html, "Lecția următoare: Recapitulare, Învățăm cum să învățăm"]
+intrebari:
+- {id: "iv6e-m1", at: asculta, sec: asculta, t: mcq, q: "Ce înseamnă un mesaj „bruiat”?", o: ["foarte scurt și grăbit", "perturbat de zgomote", "scris de mână, frumos", "trimis prin poșta obișnuită"], a: 1, e: "Unele cuvinte se aud greu din cauza zgomotului."}
+- {id: "iv6e-m2", at: vremea, sec: vremea, t: mcq, q: "Cum este cerul fără niciun nor?", o: ["acoperit", "parțial noros", "senin", "ploios"], a: 2, e: "Senin = fără nori."}
+- {id: "iv6e-m3", at: vremea, sec: vremea, t: tf, q: "Grindina face parte din precipitații.", a: true, e: "Ploaia, ninsoarea, lapovița, grindina."}
+- {id: "iv6e-m4", at: sunete, sec: sunete, t: mcq, q: "Auzi susur de apă, ciripit și foșnet de frunze. Unde te imaginezi?", o: ["într-o pădure, lângă un pârâu", "într-un magazin", "într-o sală de sport", "în autobuz"], a: 0, e: "Sunetele naturii te duc în pădure."}
+- {id: "iv6e-1", at: final, sec: vremea, t: match, q: "Potrivește.", pairs: [["senin", "cerul"], ["ninsoare", "precipitațiile"], ["cu rafale", "vântul"]], e: "Fiecare cuvânt descrie altă parte a vremii."}
+- {id: "iv6e-2", at: final, sec: vremea, t: fill, q: "Cea mai mare temperatură dintr-o zi este ___, iar cea mai mică temperatură a nopții este ___.", a: ["maxima", "minima"], o: ["maxima", "minima", "media", "rafala"], e: "Maxima zilei, minima nopții."}
+- {id: "iv6e-3", at: final, sec: vremea, t: mcq, q: "Pe hartă, ce punct cardinal este în dreapta?", o: ["nordul", "vestul", "sudul", "estul"], a: 3, e: "Est = dreapta; vest = stânga."}
+- {id: "iv6e-4", at: final, sec: asculta, t: tf, q: "Un ascultător atent poate ghici un cuvânt bruiat din restul mesajului.", a: true, e: "Folosește contextul."}
+- {id: "iv6e-5", at: final, sec: vremea, t: mcq, q: "„Cer acoperit și precipitații sub formă de ploaie.” Ce iei cu tine?", o: ["ochelarii de soare", "umbrela", "costumul de baie", "sania"], a: 1, e: "Plouă: umbrela."}
+- {id: "iv6e-6", at: final, sec: vremea, t: tf, q: "„Parțial noros” înseamnă că norii acoperă tot cerul.", a: false, e: "Parțial noros = câțiva nori; tot cerul = acoperit."}
+- {id: "iv6e-7", at: final, sec: sunete, t: mcq, q: "Ce întrebare te ajută să-ți imaginezi un loc după sunete?", o: ["Cât costă?", "Ce oră este?", "Ce vezi? Ce miroși? Ce stare ai?", "Cine a câștigat?"], a: 2, e: "Imaginezi imaginea, mirosul și starea."}

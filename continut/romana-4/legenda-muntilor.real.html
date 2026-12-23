@@ -1,0 +1,32 @@
+<style>#lab-iv6c .tw{font:inherit;font-size:18px;line-height:1.45;text-align:left;padding:8px 10px;border-radius:8px;border:2px dashed var(--acc);background:transparent;color:var(--ink);cursor:pointer;display:block;width:100%;margin:8px 0;min-height:48px}#lab-iv6c .tw.cur{background:#ffd166;color:#10131a;border-style:solid}#lab-iv6c .tw.ok{border:2px solid var(--good)}#lab-iv6c .tw.sel{background:var(--acc);color:#fff}#lab-iv6c .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}#lab-iv6c .ctrl button{min-height:48px;font-size:17px}#lab-iv6c .out{font-size:17px}</style><div class="lab" id="lab-iv6c">
+<h3>Laborator: real sau imaginar?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="list"><button class="tw">Pe Pământ sunt munți, dealuri și văi.</button><button class="tw">Pământul e ținut pe spinare de patru pești.</button><button class="tw">Uneori, Pământul se cutremură.</button><button class="tw">Un pește arată soarelui încotro să meargă.</button><button class="tw">Izvoarele hrănesc râurile cu apă.</button><button class="tw">Pământul plutea pe apă ca o scândură.</button><button class="tw">Doi pești se ceartă și se zvârcolesc.</button><button class="tw">Văile sunt locuri mai joase între munți.</button></div><div class="ctrl"></div>
+<div class="out" aria-live="polite">Atinge o propoziție din legendă ca să afli dacă e reală sau imaginară. Apoi încearcă Provocarea.</div>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-iv6c'), out = lab.querySelector('.out'), C = {"r": "real (există cu adevărat)", "i": "imaginar (inventat)"}, T = [["r", "Le vezi în jurul tău."], ["i", "O explicație inventată de oamenii de demult."], ["r", "Cutremurele există."], ["i", "Niciun pește nu conduce soarele."], ["r", "Așa este în realitate."], ["i", "Pământul nu plutește pe apă."], ["i", "Întâmplare inventată."], ["r", "Informație reală."]], START = "Atinge o propoziție din legendă ca să afli dacă e reală sau imaginară. Apoi încearcă Provocarea.";
+const tw = [...lab.querySelectorAll('.tw')], ctrl = lab.querySelector('.ctrl');
+let mode = 'ex', ord = [], i = 0, score = 0, miss = false;
+ctrl.innerHTML = Object.keys(C).map(k => `<button type="button" data-c="${k}">${C[k]}</button>`).join('');
+const say = (k, pre) => { out.innerHTML = (pre || '') + `<b>${tw[k].textContent}</b> → <b>${C[T[k][0]]}</b>. ${T[k][1]}`; };
+const cur = () => ord[i];
+const setCur = () => { tw.forEach((b, k) => b.classList.toggle('cur', mode === 'joc' && k === cur()));
+  if (mode === 'joc' && i < ord.length) { tw[cur()].scrollIntoView({block: 'nearest'}); } };
+tw.forEach((b, k) => b.addEventListener('click', () => { if (mode === 'ex') { tw.forEach(x => x.classList.remove('sel')); b.classList.add('sel'); say(k); } }));
+ctrl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+  if (mode === 'ex') { const ks = tw.map((x, k) => k).filter(k => T[k][0] === b.dataset.c); tw.forEach((x, k) => x.classList.toggle('sel', ks.includes(k)));
+    out.innerHTML = ks.length ? `<b>${C[b.dataset.c]}</b>: ${ks.map(k => tw[k].textContent).join(' · ')}` : `Nu există <b>${C[b.dataset.c]}</b> aici.`; return; }
+  if (i >= ord.length) return;
+  const k = cur();
+  if (T[k][0] === b.dataset.c) { if (!miss) score++; miss = false; tw[k].classList.add('ok'); say(k, '<span style="color:var(--good)">✔ Corect!</span> '); i++;
+    if (i === ord.length) { tw.forEach(x => x.classList.remove('cur')); out.innerHTML += `<br><b>Gata! ${score} din ${ord.length} din prima încercare.</b>`; } else { const m = out.innerHTML; setCur(); out.innerHTML = m + `<br>Acum: <b>${tw[cur()].textContent}</b>`; } }
+  else { miss = true; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${tw[k].textContent}</b> nu se potrivește cu „${C[b.dataset.c]}”. Mai încearcă!`; } }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  i = 0; score = 0; miss = false; tw.forEach(x => x.classList.remove('ok', 'sel', 'cur'));
+  ord = tw.map((x, k) => k).sort(() => Math.random() - .5);
+  if (mode === 'joc') { setCur(); out.innerHTML = `Cel marcat cu galben: <b>${tw[cur()].textContent}</b>. Alege butonul potrivit.`; } else out.innerHTML = START; }));
+}
+</script>

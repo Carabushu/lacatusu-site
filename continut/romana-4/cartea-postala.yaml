@@ -1,0 +1,109 @@
+slug: cartea-postala
+titlu: "Cartea poștală"
+eticheta: "Limba română · Unitatea 6 · Lecția 4 din 5"
+intrebare: "Cum trimiți un salut din vacanță într-un spațiu cât palma?"
+intro: "Afli ce este o **carte poștală**, ce nu are voie să lipsească din textul ei, unde scrii adresa și cum scrii altfel bunicilor și doamnei învățătoare."
+durata: cam 20 de minute
+descriere: "Cartea poștală pentru clasa a IV-a: locul și data, formula de adresare, textul scurt, formula de încheiere și semnătura, destinatarul, adresa, codul poștal și timbrul; cum scrii unei persoane mai în vârstă și unui prieten."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O carte poștală cu munți pe o parte și rânduri scrise pe cealaltă">
+  <rect x="30" y="90" width="340" height="220" rx="8" fill="#fff6d6"/><path d="M200 105 V295" stroke="#c9b98f" stroke-width="3"/>
+  <path d="M55 135 h120 M55 165 h125 M55 195 h110 M55 225 h90 M110 265 h65" stroke="#1e6b3a" stroke-width="7" stroke-linecap="round"/>
+  <rect x="300" y="110" width="50" height="58" fill="#8ec5e8" stroke="#5d6d7e" stroke-width="3" stroke-dasharray="6 4"/><path d="M305 160 l14 -22 l10 12 l8 -8 l10 18z" fill="#6b8f4e"/>
+  <path d="M220 200 h125 M220 230 h125 M220 260 h125" stroke="#9a8a66" stroke-width="3"/><path d="M225 192 h90 M225 222 h70 M225 252 h80" stroke="#c0392b" stroke-width="6" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Primești o carte poștală pe care scrie doar: „Am ajuns bine. Am o cameră mare și teren de tenis.” Ce lipsește?"
+  variante: "a) un desen pe spatele ei · b) culoarea cernelii · c) adresarea, încheierea și semnătura"
+  raspuns: |
+    **c)** Nu știi **cui** i-a scris (formula de adresare, de exemplu *Dragii mei,*), lipsește **încheierea** (*Pe curând!*) și nici nu știi **cine** a scris-o, pentru că nu e **semnată**. Lipsesc și locul și data.
+laborator_start: parti
+sectiuni:
+- id: parti
+  titlu: "Ce are o carte poștală?"
+  toc: Părțile
+  md: |
+    **Cartea poștală** este un carton cu o imagine pe o față și cu loc de scris pe cealaltă, folosit pentru **corespondență** (mesaje trimise prin poștă). Atinge părțile cărții poștale de mai jos:
+
+    [[lab parti]]
+
+    Pe **spatele** cărții poștale, în **stânga**, scrii **textul**. În **dreapta** scrii **destinatarul** (cui îi trimiți), cu **adresa** și **codul poștal**, iar sus, în dreapta, lipești **timbrul**.
+
+    :::cards
+    **Textul este scurt** Ai puțin loc: un salut, una-două impresii.
+    **Are 3 părți obligatorii** **formula de adresare** (*Dragă Dana,*), **formula de încheiere** (*Pe curând,*) și **semnătura**.
+    **Sus scrii** **locul** și **data**: *Bușteni, 15 august*.
+    :::
+
+    [[mini]]
+- id: cui
+  titlu: "Cui îi scrii?"
+  toc: Cui?
+  md: |
+    Ține seama de persoana căreia îi scrii:
+
+    :::cards
+    **Unei persoane mai în vârstă** (doamna învățătoare, un vecin) folosești o exprimare prin care arăți **respectul** și **semnezi cu numele întreg**: *Stimată doamnă învățătoare, … Cu respect, Monica Ionescu.*
+    **Rudelor sau prietenilor** folosești o exprimare **apropiată** și **semnezi cu prenumele**: *Dragă Dana, … Pe curând, Monica.*
+    :::
+
+    [[lab cui]]
+
+    [[mini]]
+- id: aplic
+  titlu: "Aplic: corectez o carte poștală"
+  toc: Aplic
+  md: |
+    :::rezolvat Exemplu rezolvat: completăm cartea poștală a lui Mihai
+    Cartea poștală: *„Am ajuns bine. Am o cameră mare și teren de tenis.”*, trimisă părinților.
+    - Sus adăugăm **locul și data**: *Năvodari, 21 iulie*.
+    - Adăugăm **formula de adresare**: *Dragii mei,*
+    - Adăugăm **formula de încheiere** și **semnătura**: *Vă îmbrățișez, Mihai.* (Prenumele, fiindcă scrie părinților.)
+    - Verificăm adresa: strada, numărul, localitatea, **județul** și **codul poștal**.
+    :::
+
+    :::randul Rândul tău: unde scrii adresa?
+    Pe spatele cărții poștale, în ce parte scrii destinatarul și adresa lui: în stânga sau în dreapta?
+    raspuns: dreapta / în dreapta / partea dreaptă
+    indiciu: În stânga e textul tău.
+    rezolvare: Destinatarul, adresa și codul poștal se scriu în **dreapta**; timbrul se lipește sus, în dreapta.
+    :::
+
+    :::ro Cărți poștale din România
+    Cărțile poștale ilustrate cu peisaje din România (Bucegi, Delta Dunării, mănăstirile din Bucovina) se găsesc la chioșcurile din stațiunile turistice. Le trimiți prin **Poșta Română**, cu timbru.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Cartea poștală** este un carton cu imagine, folosit pentru **corespondență**."
+- "Textul ei este **scurt** și are **formulă de adresare**, **formulă de încheiere** și **semnătură**."
+- "Sus scrii **locul** și **data**; în dreapta, **destinatarul**, adresa și **codul poștal**; sus, în dreapta, **timbrul**."
+- "Unei persoane mai în vârstă îi arăți **respectul** și semnezi cu **numele întreg**."
+- "Rudelor și prietenilor le scrii **apropiat** și semnezi cu **prenumele**."
+greseli:
+- ["Doamnei învățătoare: „Pa, Monica!”", "„Cu respect, Monica Ionescu.” (respect și numele întreg)"]
+- ["Textul cărții poștale e lung, ca o compunere.", "E **scurt**: un salut și câteva impresii."]
+- ["Adresa se scrie în stânga, lângă text.", "Destinatarul și adresa se scriu în **dreapta**."]
+glosar:
+- [carte poștală, "carton cu imagine pe care scrii un mesaj scurt și îl trimiți prin poștă"]
+- [corespondență, "mesaje trimise prin poștă"]
+- [destinatar, "persoana căreia îi este adresată cartea poștală"]
+- [expeditor, "persoana care trimite cartea poștală"]
+- [timbru, "mărcuța lipită pe plic sau pe carte poștală; arată că transportul e plătit"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a IV-a (Intuitext, 2021), Unitatea 6, lecția „Cartea poștală”. Cărțile poștale din lecție sunt inventate de noi."
+linkuri_subsol:
+- [legenda-muntilor.html, "Lecția anterioară: Legenda munților"]
+- [buletinul-meteo.html, "Lecția următoare: Ascultăm și comunicăm"]
+intrebari:
+- {id: "iv6d-m1", at: parti, sec: parti, t: mcq, q: "Ce are obligatoriu textul unei cărți poștale?", o: ["o poezie", "adresare, încheiere, semnătură", "un desen", "o întrebare"], a: 1, e: "Formula de adresare, formula de încheiere și semnătura."}
+- {id: "iv6d-m2", at: parti, sec: parti, t: tf, q: "Textul cărții poștale este scurt.", a: true, e: "Ai puțin loc: un salut, câteva impresii."}
+- {id: "iv6d-m3", at: cui, sec: cui, t: mcq, q: "Cum semnezi o carte poștală pentru doamna învățătoare?", o: ["doar cu prenumele", "cu o poreclă", "cu numele întreg", "nu semnezi"], a: 2, e: "Persoanei mai în vârstă: numele întreg."}
+- {id: "iv6d-m4", at: cui, sec: cui, t: tf, q: "Prietenilor le scrii apropiat și semnezi cu prenumele.", a: true, e: "Ex.: „Pe curând, Monica.”"}
+- {id: "iv6d-m5", at: aplic, sec: aplic, t: mcq, q: "Unde se lipește timbrul?", o: ["sus, în dreapta", "jos, în stânga", "pe imagine", "în mijlocul textului"], a: 0, e: "Sus, în dreapta, deasupra adresei."}
+- {id: "iv6d-1", at: final, sec: parti, t: fill, q: "Pe cartea poștală, sus scrii ___ și data, iar în dreapta scrii ___.", a: ["locul", "destinatarul"], o: ["locul", "destinatarul", "poezia", "expeditorul"], e: "Locul și data sus; destinatarul și adresa în dreapta."}
+- {id: "iv6d-2", at: final, sec: parti, t: mcq, q: "Ce este „Dragă Dana,” într-o carte poștală?", o: ["formula de încheiere", "semnătura", "formula de adresare", "adresa"], a: 2, e: "Arată cui îi scrii."}
+- {id: "iv6d-3", at: final, sec: cui, t: match, q: "Potrivește formula cu persoana căreia îi scrii.", pairs: [["Stimată doamnă învățătoare,", "o persoană mai în vârstă"], ["Dragă Ioana,", "o prietenă"]], e: "Respect, respectiv exprimare apropiată."}
+- {id: "iv6d-4", at: final, sec: parti, t: tf, q: "Destinatarul este persoana care trimite cartea poștală.", a: false, e: "Destinatarul o **primește**; expeditorul o trimite."}
+- {id: "iv6d-5", at: final, sec: aplic, t: mcq, q: "Ce lipsește din: „Bușteni, 15 august. Dragă Dana, Te salut din munți! Pe curând,”?", o: ["semnătura", "formula de adresare", "data", "locul"], a: 0, e: "Nu știm cine a scris-o."}
+- {id: "iv6d-6", at: final, sec: parti, t: mcq, q: "Ce scrii lângă adresa destinatarului, ca scrisoarea să ajungă repede?", o: ["numărul tău de telefon", "codul poștal", "o glumă", "vremea de afară"], a: 1, e: "Codul poștal arată zona."}
+- {id: "iv6d-7", at: final, sec: cui, t: tf, q: "Unei persoane mai în vârstă îi scrii cu o exprimare care arată respect.", a: true, e: "Și semnezi cu numele întreg."}
