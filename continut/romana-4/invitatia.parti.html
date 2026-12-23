@@ -1,0 +1,24 @@
+<style>#lab-iv5f .txt2{font-size:19px;line-height:2.3;background:var(--bg);border-radius:8px;padding:10px 14px;margin:0 0 10px}#lab-iv5f .nw{white-space:nowrap}#lab-iv5f .w{font:inherit;font-size:19px;line-height:1.4;padding:4px 1px;margin:0;border:0;border-bottom:2px dotted transparent;background:transparent;color:var(--ink);cursor:pointer;border-radius:5px;min-height:40px}#lab-iv5f .w.m{border-bottom-color:var(--acc)}#lab-iv5f.joc .w.m{border-bottom-color:transparent}#lab-iv5f .w.sel{background:var(--acc);color:#fff}#lab-iv5f .w.ok{background:var(--good);color:#fff}#lab-iv5f .w.no{background:var(--bad);color:#fff}#lab-iv5f .out{font-size:17px}</style><div class="lab" id="lab-iv5f">
+<h3>Laborator: părțile unei invitații</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="txt2"><button type="button" class="w m" data-i="0">Stimată doamnă Elena Popa,</button><br><button type="button" class="w m" data-i="1">Elevii clasei a IV-a</button> <button type="button" class="w">vă</button> <button type="button" class="w">invită</button> <button type="button" class="w">cu</button> <button type="button" class="w">drag</button> <button type="button" class="w">la</button> <span class="nw"><button type="button" class="w m" data-i="2">serbarea de Crăciun „Dăruim și primim”</button>.</span><br><button type="button" class="w">Serbarea</button> <button type="button" class="w">va</button> <button type="button" class="w">avea</button> <button type="button" class="w">loc</button> <span class="nw"><button type="button" class="w m" data-i="3">vineri, 20 decembrie, la ora 17.00</button>,</span> <span class="nw"><button type="button" class="w m" data-i="4">în sala de festivități a școlii noastre</button>.</span><br><button type="button" class="w m" data-i="5">Vă așteptăm cu colinde, o scenetă și un brad cu daruri!</button></div>
+<div class="out" aria-live="polite">Atinge o parte subliniată ca să afli ce rol are în invitație.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Invitație inventată de noi.</p></div>
+<script>
+{
+const lab = document.getElementById('lab-iv5f'), out = lab.querySelector('.out'), C = {"d": "adresarea (cui îi scriem)", "c": "cine invită", "e": "evenimentul", "t": "data și ora", "l": "locul", "p": "programul"}, T = [["d", "Formula de adresare: aici aflăm cui îi este trimisă invitația."], ["c", "Cine invită: grupul care face invitația."], ["e", "Evenimentul: cum se numește."], ["t", "Data și ora: când are loc."], ["l", "Locul: unde are loc."], ["p", "Programul: ce se va întâmpla (nu apare în orice invitație)."]], TINTA = ["t", "l"], START = "Atinge o parte subliniată ca să afli ce rol are în invitație.", CER = "Provocare: atinge doar informațiile care spun CÂND și UNDE are loc serbarea.";
+const W = [...lab.querySelectorAll('.w')], total = T.filter(t => TINTA.includes(t[0])).length;
+let mode = 'ex', gasite = 0, gresite = 0;
+W.forEach(b => b.addEventListener('click', () => {
+  const k = b.dataset.i;
+  if (mode === 'ex') { W.forEach(x => x.classList.remove('sel')); if (k === undefined) { out.innerHTML = `<b>${b.textContent}</b>: aici nu e nimic de aflat. Caută cuvintele subliniate.`; return; }
+    b.classList.add('sel'); out.innerHTML = `<b>${b.textContent}</b> → <b>${C[T[k][0]]}</b>. ${T[k][1]}`; return; }
+  if (b.classList.contains('ok')) return;
+  if (k !== undefined && TINTA.includes(T[k][0])) { b.classList.add('ok'); gasite++; out.innerHTML = `<span style="color:var(--good)">✔ Da!</span> <b>${b.textContent}</b>: ${T[k][1]} Ai găsit ${gasite} din ${total}.`;
+    if (gasite === total) out.innerHTML += `<br><b>Bravo, le-ai găsit pe toate${gresite ? ` (cu ${gresite} ${gresite === 1 ? 'greșeală' : 'greșeli'} pe drum)` : ', fără nicio greșeală'}!</b>`; }
+  else { gresite++; b.classList.add('no'); setTimeout(() => b.classList.remove('no'), 700); out.innerHTML = `<span style="color:var(--bad)">✘</span> <b>${b.textContent}</b> nu este ce cauți.` + (k !== undefined ? ` Este ${C[T[k][0]]}: ${T[k][1]}` : ' Mai încearcă!'); } }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); lab.classList.toggle('joc', mode === 'joc');
+  gasite = 0; gresite = 0; W.forEach(x => x.classList.remove('ok', 'sel', 'no')); out.innerHTML = mode === 'joc' ? CER + ` (sunt ${total})` : START; }));
+}
+</script>

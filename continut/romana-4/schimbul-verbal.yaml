@@ -1,0 +1,145 @@
+slug: schimbul-verbal
+titlu: "Inițierea, menținerea și încheierea unui schimb verbal. Pronumele personal de politețe"
+eticheta: "Limba română · Unitatea 5 · Lecția 4 din 7"
+intrebare: "Ce cuvinte mici te fac să fii omul pe care toți vecinii îl strigă cu drag?"
+intro: "Citești despre un băiat pe care vecinii îl strigă „Domnul Da, vă rog!”. Afli cum începi, cum ții vie și cum închei o discuție și ce cuvinte folosești ca să arăți respect."
+durata: cam 25 de minute
+descriere: "Inițierea, menținerea și încheierea unui schimb verbal pentru clasa a IV-a: formule de început, de menținere și de încheiere a dialogului, pronumele personal de politețe (dumneavoastră, dumnealui, dânsul), după textul lui Octav Pancu-Iași."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un băiat cu șapcă alergând cu o pâine, iar sus, la balcon, un vecin">
+  <rect x="250" y="40" width="130" height="300" fill="#e9dcc3"/><rect x="262" y="70" width="44" height="50" fill="#8ec5e8"/><rect x="324" y="70" width="44" height="50" fill="#8ec5e8"/><rect x="262" y="160" width="44" height="50" fill="#8ec5e8"/><rect x="250" y="210" width="130" height="10" fill="#7a4a21"/>
+  <circle cx="345" cy="175" r="16" fill="#f2c9a0"/><rect x="333" y="190" width="24" height="22" fill="#5d6d7e"/>
+  <circle cx="130" cy="200" r="30" fill="#f2c9a0"/><path d="M98 192 Q130 160 162 192 Z" fill="#c0392b"/><rect x="150" y="186" width="30" height="8" rx="4" fill="#c0392b"/>
+  <rect x="104" y="232" width="52" height="80" rx="20" fill="#ffd166"/><path d="M118 312 L100 362 M142 312 L165 360" stroke="#c0392b" stroke-width="16" stroke-linecap="round"/>
+  <path d="M156 250 L195 235" stroke="#ffd166" stroke-width="14" stroke-linecap="round"/><ellipse cx="208" cy="230" rx="24" ry="13" fill="#c98b4f"/><path d="M196 226 l6 -6 M206 224 l6 -6 M216 226 l6 -6" stroke="#7a4a21" stroke-width="3"/>
+  <path d="M40 60 h150 a14 14 0 0 1 14 14 v34 a14 14 0 0 1 -14 14 h-110 l-18 18 v-18 h-22 a14 14 0 0 1 -14 -14 v-34 a14 14 0 0 1 14 -14z" fill="#fff"/><path d="M70 92 h110" stroke="#1e6b3a" stroke-width="8" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Un vecin te roagă ceva de la balcon, dar n-ai auzit bine ce a spus. Ce faci ca discuția să continue frumos?"
+  variante: "a) îl rogi să repete: „Puteți repeta, vă rog?” · b) dai din umeri și pleci · c) începi să vorbești despre altceva"
+  raspuns: |
+    **a)** Ceri **repetarea mesajului**, politicos. Așa discuția merge mai departe și vecinul vede că îl asculți. Dacă pleci sau schimbi subiectul, discuția se rupe.
+laborator_start: nu
+sectiuni:
+- id: misu
+  titlu: "Domnul „Da, vă rog!”"
+  toc: Mișu
+  md: |
+    Scriitorul **Octav Pancu-Iași** a scris despre un băiat, **Mișu** (pe numele lui adevărat Mihai), care locuiește într-un bloc cu opt etaje. Iată povestea lui, spusă pe scurt, cu cuvintele noastre.
+
+    De câteva ori pe zi, cineva îl strigă de la balcon: mama, bunica, vecina de la etajul patru, nenea Sandu mecanicul, tanti Matilda. De exemplu:
+
+    — Mișule, fii amabil! Poți să îmi iei și mie o pâine? Abia am venit de la serviciu.
+
+    — Da, vă rog! Sigur! Dau o fugă!
+
+    Iar când vecinul îi mulțumește, Mișu răspunde: *„Cu plăcere!”* De aceea, cei trei prieteni ai lui, **Radu, Costi și Victor**, pe care el îi numește „**mușchetarii**”, îl tachinează: îi spun „domnul *Da, vă rog!*”. Mișu nu se supără. El nu înțelege de ce ar fi greu să alergi până la magazin pentru un vecin. Iar mușchetarii ar vrea să-l audă răspunzând urât, ca de pildă: *„Caută pe altcineva!”*
+
+    :::box Ce dăruiește Mișu? Ce primește?
+    Mișu **dăruiește** politețe (vorbe frumoase), **ajutor** (aleargă la magazin) și **răbdare** (nu se supără pe mușchetari). **Primește** recunoștința vecinilor.
+    :::
+
+    [[mini]]
+- id: formule
+  titlu: "Cum începi, continui și închei o discuție"
+  toc: Formulele
+  md: |
+    O discuție (un **schimb verbal**) are trei momente. Pentru fiecare există **formule** potrivite:
+
+    :::cards
+    **Început (inițiere)** *Fiți amabil!*, *Vă rog frumos!*, *Ce mai faceți?*, *Îmi pare bine că vă văd!*, *Ce surpriză!*
+    **Continuare (menținere)** *Așa, așa…*, *Am înțeles.*, *Da, da…*, *Sigur!*, *Chiar așa?*, *Interesant!*, *Cum adică?*, *Poți să repeți ce ai spus?*
+    **Sfârșit (încheiere)** *Mulțumesc!*, *Cu plăcere!*, *Pe curând!*, *Drum bun!*
+    :::
+
+    Formulele trebuie să fie **potrivite situației**: ții seama cui îi vorbești, ce vrei să obții și unde are loc discuția.
+
+    :::sortare Început, continuare sau sfârșit?
+    cutii: început | continuare | sfârșit
+    - Ce mai faceți? | 1 | Așa pornești o discuție.
+    - Îmi pare bine că vă văd! | 1 | Un salut prietenos, la început.
+    - Fiți amabil! | 1 | Așa începe vecinul rugămintea.
+    - Chiar așa? | 2 | Arăți că asculți și vrei să afli mai mult.
+    - Am înțeles. | 2 | Arăți că ai priceput ce ți s-a spus.
+    - Poți să repeți ce ai spus? | 2 | Ceri o lămurire, ca discuția să continue.
+    - Interesant! | 2 | Îl încurajezi pe celălalt să povestească.
+    - Pe curând! | 3 | Așa îți iei rămas-bun.
+    - Mulțumesc! | 3 | La final, după ce ai primit ajutor.
+    - Drum bun! | 3 | Îi urezi cuiva care pleacă.
+    :::
+
+    [[mini]]
+- id: politete
+  titlu: "Pronumele personale de politețe"
+  toc: Politețea
+  md: |
+    Ca să arăți **respect** față de un adult, nu-i spui *tu* sau *el*, ci folosești **pronumele personale de politețe**:
+
+    | Persoana | Pronume de politețe |
+    |---|---|
+    | cu care vorbești (a II-a) | **dumneavoastră** |
+    | despre care vorbești (a III-a), un bărbat | **dumnealui**, **dânsul** |
+    | despre care vorbești (a III-a), o femeie | **dumneaei**, **dânsa** |
+    | despre care vorbești (a III-a), mai mulți | **dumnealor**, **dânșii**, **dânsele** |
+
+    [[lab politete]]
+
+    [[mini]]
+- id: aplic
+  titlu: "Aplic: un dialog politicos"
+  toc: Aplic
+  md: |
+    :::rezolvat Exemplu rezolvat: Mișu și tanti Matilda
+    Scriem un dialog scurt, cu formule de început, de continuare, de încheiere și un pronume de politețe.
+    - **Început**: — *Bună ziua, tanti Matilda! Ce mai faceți?*
+    - **Continuare**: — *Bine, Mișule. M-ar ajuta o sticlă de lapte.* — *Am înțeles! Dumneavoastră preferați laptele de la magazinul din colț?* — *Chiar așa!*
+    - **Încheiere**: — *Mulțumesc mult, Mișule!* — *Cu plăcere! Pe curând!*
+    :::
+
+    :::randul Rândul tău: un pronume de politețe
+    Completează cu pronumele de politețe pentru persoana cu care vorbești: „Doamnă învățătoare, ___ ne-ați citit o poveste minunată!”
+    raspuns: dumneavoastră
+    indiciu: Vorbești chiar cu doamna învățătoare (persoana a II-a), cu respect.
+    rezolvare: „Doamnă învățătoare, **dumneavoastră** ne-ați citit o poveste minunată!”
+    :::
+
+    :::ro Politețea în română
+    Româna are pronume speciale pentru respect. În engleză, de exemplu, se spune *you* și unui prieten, și unui director. La noi, alegi între *tu* și *dumneavoastră*.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Un schimb verbal (o discuție) are trei momente: **început**, **continuare** și **sfârșit**."
+- "Formule de **început** (inițiere): *Fiți amabil!*, *Ce mai faceți?*, *Îmi pare bine că vă văd!*"
+- "Formule de **menținere**: *Am înțeles*, *Sigur!*, *Chiar așa?*, *Poți să repeți ce ai spus?*"
+- "Formule de **încheiere**: *Mulțumesc!*, *Cu plăcere!*, *Pe curând!*, *Drum bun!*"
+- "**Pronumele de politețe** arată respect: **dumneavoastră**, **dumnealui**, **dumneaei**, **dumnealor** (și *dânsul, dânsa, dânșii, dânsele*)."
+greseli:
+- ["„Pe curând!” e o formulă de început.", "„Pe curând!” e o formulă de **încheiere**."]
+- ["„Tu ne-ați citit o poveste” (către doamna învățătoare).", "„**Dumneavoastră** ne-ați citit o poveste.”"]
+- ["„Dumnealui” e la plural.", "„Dumnealui” e un singur bărbat; pluralul e „dumnealor”."]
+glosar:
+- [schimb verbal, "discuție între două sau mai multe persoane"]
+- [inițiere, "începutul unei discuții"]
+- [menținere, "continuarea unei discuții"]
+- [încheiere, "sfârșitul unei discuții"]
+- [pronume de politețe, "pronume care arată respect: dumneavoastră, dumnealui, dânsa…"]
+- [mușchetar, "aici, poreclă glumeață pentru cei trei prieteni nedespărțiți"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a IV-a (Intuitext, 2021), Unitatea 5, lecția „Inițierea, menținerea și încheierea unui schimb verbal. Pronumele personal de politețe”, cu textul „Recunosc, eu sunt domnul Da, vă rog!”, după Octav Pancu-Iași. Textul e rezumat de noi."
+linkuri_subsol:
+- [pronumele-numarul.html, "Lecția anterioară: Pronumele personal. Numărul"]
+- [pronumele-persoana.html, "Lecția următoare: Persoana pronumelui personal"]
+intrebari:
+- {id: "iv5d-m1", at: misu, sec: misu, t: mcq, q: "De ce îi spun prietenii lui Mișu „domnul Da, vă rog!”?", o: ["pentru că nu vorbește deloc cu nimeni", "pentru că îi ajută politicos pe vecini", "pentru că e foarte sever cu vecinii", "pentru că se ceartă des cu prietenii"], a: 1, e: "Răspunde mereu „Da, vă rog! Dau o fugă!”."}
+- {id: "iv5d-m2", at: misu, sec: misu, t: tf, q: "Mișu se supără când prietenii îl tachinează.", a: false, e: "Nu se supără; așteaptă chiar să-i audă râzând."}
+- {id: "iv5d-m3", at: formule, sec: formule, t: mcq, q: "Care este o formulă de încheiere?", o: ["Ce mai faceți?", "Chiar așa?", "Fiți amabil!", "Pe curând!"], a: 3, e: "„Pe curând!” îți iei rămas-bun."}
+- {id: "iv5d-m4", at: formule, sec: formule, t: tf, q: "„Interesant!” este o formulă de menținere a dialogului.", a: true, e: "Îl încurajezi pe celălalt să continue."}
+- {id: "iv5d-m5", at: politete, sec: politete, t: mcq, q: "Care este un pronume personal de politețe?", o: ["dumnealui", "el", "prietenii", "ei"], a: 0, e: "„Dumnealui” arată respect."}
+- {id: "iv5d-m6", at: aplic, sec: aplic, t: mcq, q: "Ce pronume folosești când îi vorbești respectuos domnului director?", o: ["tu", "dumneavoastră", "dânsul", "el"], a: 1, e: "Persoana cu care vorbești, cu respect: dumneavoastră."}
+- {id: "iv5d-1", at: final, sec: formule, t: match, q: "Potrivește formula cu momentul discuției.", pairs: [["Îmi pare bine că vă văd!", "început"], ["Am înțeles.", "continuare"], ["Drum bun!", "sfârșit"]], e: "Fiecare moment are formulele lui."}
+- {id: "iv5d-2", at: final, sec: formule, t: mcq, q: "Ce faci dacă nu ai înțeles rugămintea cuiva?", o: ["schimbi repede subiectul discuției", "pleci fără un cuvânt", "ceri să repete mesajul", "râzi de el și pleci mai departe"], a: 2, e: "„Poți să repeți?” menține discuția."}
+- {id: "iv5d-3", at: final, sec: politete, t: fill, q: "Despre o doamnă vorbim respectuos folosind pronumele ___ sau ___.", a: ["dumneaei", "dânsa"], o: ["dumneaei", "dânsa", "dumnealui", "tu"], e: "Persoana a III-a, feminin: dumneaei, dânsa."}
+- {id: "iv5d-4", at: final, sec: politete, t: tf, q: "„Dânșii” și „dumnealor” sunt pronume de politețe la plural.", a: true, e: "Arată respect față de mai multe persoane."}
+- {id: "iv5d-5", at: final, sec: formule, t: mcq, q: "Care este o formulă de început a unei discuții?", o: ["Cu plăcere, oricând!", "Sigur, am înțeles!", "Ce mai faceți?", "Pe curând!"], a: 2, e: "Prin „Ce mai faceți?” pornești discuția."}
+- {id: "iv5d-6", at: final, sec: misu, t: mcq, q: "Ce primește Mișu în schimbul ajutorului dat vecinilor?", o: ["bani de buzunar de la toți", "jucării noi", "o medalie de la primărie", "recunoștința lor"], a: 3, e: "Vecinii îi mulțumesc, sunt recunoscători."}
+- {id: "iv5d-7", at: final, sec: formule, t: tf, q: "Formulele dintr-o discuție trebuie potrivite cu persoana și cu situația.", a: true, e: "Ții seama cui îi vorbești, de scop și de împrejurare."}

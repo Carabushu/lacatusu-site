@@ -91449,6 +91449,1426 @@ window.BANK = {
   ],
   "unit": "matematica-7-u5"
  },
+ "invitatia": {
+  "title": "Invitația",
+  "subject": "Limba și literatura română",
+  "url": "romana-4/invitatia.html",
+  "q": [
+   {
+    "id": "iv5f-m1",
+    "at": "ce-este",
+    "sec": "ce-este",
+    "t": "mcq",
+    "q": "Ce este invitația?",
+    "o": [
+     "un text care îndeamnă la un eveniment",
+     "o poveste cu personaje",
+     "o listă de cumpărături",
+     "o poezie despre iarnă"
+    ],
+    "a": 0,
+    "e": "Prin invitație chemi pe cineva la un eveniment."
+   },
+   {
+    "id": "iv5f-m2",
+    "at": "ce-este",
+    "sec": "ce-este",
+    "t": "tf",
+    "q": "Programul evenimentului apare în toate invitațiile.",
+    "a": false,
+    "e": "Programul apare **uneori**; cine invită, evenimentul, data și locul nu lipsesc."
+   },
+   {
+    "id": "iv5f-m3",
+    "at": "lipsa",
+    "sec": "ce-este",
+    "t": "mcq",
+    "q": "„Elevii clasei a IV-a vă invită la serbare, vineri, la ora 17.” Ce lipsește?",
+    "o": [
+     "cine invită",
+     "locul",
+     "ziua",
+     "ora"
+    ],
+    "a": 1,
+    "e": "Nu se spune unde are loc serbarea."
+   },
+   {
+    "id": "iv5f-m4",
+    "at": "plicul",
+    "sec": "plicul",
+    "t": "mcq",
+    "q": "Cine este destinatarul?",
+    "o": [
+     "poștașul",
+     "cel care scrie invitația",
+     "cel care primește invitația",
+     "cel care trimite invitația"
+    ],
+    "a": 2,
+    "e": "Destinatarul primește."
+   },
+   {
+    "id": "iv5f-m5",
+    "at": "plicul",
+    "sec": "plicul",
+    "t": "tf",
+    "q": "Datele destinatarului se scriu pe fața plicului.",
+    "a": true,
+    "e": "Pe spate stau datele expeditorului."
+   },
+   {
+    "id": "iv5f-1",
+    "at": "final",
+    "sec": "ce-este",
+    "t": "fill",
+    "q": "Invitația conține cine invită, denumirea ___, data și ___.",
+    "a": [
+     "evenimentului",
+     "locul"
+    ],
+    "o": [
+     "evenimentului",
+     "locul",
+     "vremea",
+     "prețul"
+    ],
+    "e": "Cine, ce eveniment, când și unde."
+   },
+   {
+    "id": "iv5f-2",
+    "at": "final",
+    "sec": "plicul",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "destinatarul",
+      "primește invitația"
+     ],
+     [
+      "expeditorul",
+      "trimite invitația"
+     ],
+     [
+      "codul poștal",
+      "arată zona adresei"
+     ]
+    ],
+    "e": "Destinatar = primește; expeditor = trimite."
+   },
+   {
+    "id": "iv5f-3",
+    "at": "final",
+    "sec": "plicul",
+    "t": "mcq",
+    "q": "Unde scrii datele expeditorului?",
+    "o": [
+     "pe fața plicului",
+     "pe spatele plicului",
+     "în interiorul invitației",
+     "nicăieri"
+    ],
+    "a": 1,
+    "e": "Pe spatele plicului."
+   },
+   {
+    "id": "iv5f-4",
+    "at": "final",
+    "sec": "ce-este",
+    "t": "tf",
+    "q": "Invitația se scrie îngrijit, de obicei pe hârtie mai groasă.",
+    "a": true,
+    "e": "Arată respect față de invitat."
+   },
+   {
+    "id": "iv5f-5",
+    "at": "final",
+    "sec": "ce-este",
+    "t": "mcq",
+    "q": "Care este un eveniment la care poți trimite o invitație?",
+    "o": [
+     "o zi de naștere",
+     "o temă pentru acasă",
+     "o furtună",
+     "o regulă de gramatică"
+    ],
+    "a": 0,
+    "e": "Zile de naștere, serbări, concursuri, spectacole."
+   },
+   {
+    "id": "iv5f-6",
+    "at": "final",
+    "sec": "plicul",
+    "t": "mcq",
+    "q": "Cum se recomandă să scrii datele pe plic?",
+    "o": [
+     "cu creionul, mărunt",
+     "cu litere de mână înclinate",
+     "cu litere mari de tipar",
+     "doar cu cifre"
+    ],
+    "a": 2,
+    "e": "Ca poștașul să le citească ușor."
+   },
+   {
+    "id": "iv5f-7",
+    "at": "final",
+    "sec": "lipsa",
+    "t": "tf",
+    "q": "„Te invit la ziua mea!” este o invitație completă.",
+    "a": false,
+    "e": "Lipsesc data, ora și locul."
+   }
+  ],
+  "unit": "romana-4-u5"
+ },
+ "micuta-mayrie": {
+  "title": "Cum s-a speriat micuța Mayrie (după Lyman Frank Baum)",
+  "subject": "Limba și literatura română",
+  "url": "romana-4/micuta-mayrie.html",
+  "q": [
+   {
+    "id": "iv5a-m1",
+    "at": "povestea",
+    "sec": "povestea",
+    "t": "mcq",
+    "q": "Ce jucărie i-au cerut copiii lui Crăciun?",
+    "o": [
+     "o leoaică din lemn",
+     "o pisică din lemn",
+     "un iepuraș din lemn",
+     "o căprioară din lemn"
+    ],
+    "a": 1,
+    "e": "„Te rugăm să ne dai pisici!” a spus Mayrie."
+   },
+   {
+    "id": "iv5a-m2",
+    "at": "povestea",
+    "sec": "povestea",
+    "t": "tf",
+    "q": "Băiețelul a primit pisica pentru că era cel mai mic.",
+    "a": true,
+    "e": "Crăciun avea o singură pisică gata și i-a dat-o celui mai mic."
+   },
+   {
+    "id": "iv5a-m3",
+    "at": "hotararea",
+    "sec": "hotararea",
+    "t": "mcq",
+    "q": "Ce a hotărât Crăciun după ce copiii s-au speriat?",
+    "o": [
+     "să facă doar animale blânde",
+     "să nu mai facă jucării",
+     "să facă doar leoaice",
+     "să vândă jucăriile"
+    ],
+    "a": 0,
+    "e": "Veverițe, iepuri, căprioare, mieluței: nimic înfricoșător."
+   },
+   {
+    "id": "iv5a-m4",
+    "at": "ajutoarele",
+    "sec": "ajutoarele",
+    "t": "mcq",
+    "q": "Cine i-a adus lui Crăciun vopsele și pensule?",
+    "o": [
+     "zânele",
+     "Knookșii",
+     "Rylșii",
+     "copiii"
+    ],
+    "a": 2,
+    "e": "Rylșii, cu pensule din vârfuri de iarbă."
+   },
+   {
+    "id": "iv5a-m5",
+    "at": "scriu-corect",
+    "sec": "scriu-corect",
+    "t": "mcq",
+    "q": "Alege cuvântul potrivit: „Un strat de ___ acoperă pământul.”",
+    "o": [
+     "ne-a",
+     "nea",
+     "v-a",
+     "va"
+    ],
+    "a": 1,
+    "e": "Nea = zăpadă, se scrie fără cratimă."
+   },
+   {
+    "id": "iv5a-m6",
+    "at": "scriu-corect",
+    "sec": "scriu-corect",
+    "t": "tf",
+    "q": "În „Fetița va primi jucăria dorită”, cuvântul „va” se scrie fără cratimă.",
+    "a": true,
+    "e": "Arată ce se va întâmpla: o să primească."
+   },
+   {
+    "id": "iv5a-1",
+    "at": "final",
+    "sec": "povestea",
+    "t": "tf",
+    "q": "Șiegra era o căprioară cioplită în lemn.",
+    "a": false,
+    "e": "Șiegra era o **leoaică** cioplită în lemn, cu dinți fioroși."
+   },
+   {
+    "id": "iv5a-2",
+    "at": "final",
+    "sec": "povestea",
+    "t": "mcq",
+    "q": "De ce au fugit copiii din casa lui Crăciun?",
+    "o": [
+     "s-au speriat de leoaică",
+     "s-a făcut întuneric",
+     "i-a certat Crăciun",
+     "i-au chemat părinții"
+    ],
+    "a": 0,
+    "e": "Ochii și dinții leoaicei i-au speriat."
+   },
+   {
+    "id": "iv5a-3",
+    "at": "final",
+    "sec": "ajutoarele",
+    "t": "match",
+    "q": "Potrivește prietenii lui Crăciun cu darurile lor.",
+    "pairs": [
+     [
+      "Knookșii",
+      "lemn neted"
+     ],
+     [
+      "Rylșii",
+      "vopsele și pensule"
+     ],
+     [
+      "Zânele",
+      "o trusă de scule"
+     ]
+    ],
+    "e": "Fiecare l-a ajutat cu altceva."
+   },
+   {
+    "id": "iv5a-4",
+    "at": "final",
+    "sec": "ajutoarele",
+    "t": "mcq",
+    "q": "În ce s-a transformat casa lui Crăciun?",
+    "o": [
+     "într-o școală",
+     "într-un magazin",
+     "într-un atelier",
+     "într-o grădină"
+    ],
+    "a": 2,
+    "e": "Un atelier minunat, plin de jucării."
+   },
+   {
+    "id": "iv5a-5",
+    "at": "final",
+    "sec": "scriu-corect",
+    "t": "fill",
+    "q": "Moșul ___ adus jucării vouă, iar mâine ___ veni din nou.",
+    "a": [
+     "v-a",
+     "va"
+    ],
+    "o": [
+     "v-a",
+     "va",
+     "nea",
+     "ne-a"
+    ],
+    "e": "v-a = a adus vouă; va = ce se va întâmpla."
+   },
+   {
+    "id": "iv5a-6",
+    "at": "final",
+    "sec": "scriu-corect",
+    "t": "mcq",
+    "q": "În care propoziție cuvântul e scris corect?",
+    "o": [
+     "Cadoul nea bucurat.",
+     "Nea acoperă drumul.",
+     "Ne-a acoperă drumul.",
+     "Spiridușul nea ajutat."
+    ],
+    "a": 1,
+    "e": "Nea = zăpadă. „Cadoul ne-a bucurat” și „ne-a ajutat” se scriu cu cratimă."
+   },
+   {
+    "id": "iv5a-7",
+    "at": "final",
+    "sec": "hotararea",
+    "t": "tf",
+    "q": "Crăciun le ducea singur darurile copiilor bolnavi, care nu puteau veni la el.",
+    "a": true,
+    "e": "Ceilalți copii veneau pe potecă până la casa lui."
+   }
+  ],
+  "unit": "romana-4-u5"
+ },
+ "parola-mosului": {
+  "title": "Ascultăm și comunicăm: încurcătura de la Polul Nord",
+  "subject": "Limba și literatura română",
+  "url": "romana-4/parola-mosului.html",
+  "q": [
+   {
+    "id": "iv5g-m1",
+    "at": "asculta",
+    "sec": "asculta",
+    "t": "mcq",
+    "q": "În poveste, cine amestecă lista cu daruri a Moșului?",
+    "o": [
+     "zâna Bițica",
+     "un spiriduș grăbit",
+     "motanul Pufan",
+     "un ren"
+    ],
+    "a": 2,
+    "e": "Motanul s-a plimbat pe tastatură."
+   },
+   {
+    "id": "iv5g-m2",
+    "at": "ordinea",
+    "sec": "ordinea",
+    "t": "tf",
+    "q": "În poveste, zâna a pus parola înainte ca motanul să amestece lista.",
+    "a": false,
+    "e": "Parola a venit **după** încurcătură, ca să nu se mai întâmple."
+   },
+   {
+    "id": "iv5g-m3",
+    "at": "parola",
+    "sec": "parola",
+    "t": "mcq",
+    "q": "„Fiți amabil, puteți să îmi spuneți…” este o formulă de:",
+    "o": [
+     "încheiere a discuției",
+     "solicitare politicoasă",
+     "ceartă între prieteni",
+     "salut la plecare"
+    ],
+    "a": 1,
+    "e": "Ceri ceva, cu respect."
+   },
+   {
+    "id": "iv5g-m4",
+    "at": "ascultator",
+    "sec": "ascultator",
+    "t": "tf",
+    "q": "Un bun ascultător îl privește pe vorbitor și nu îl întrerupe.",
+    "a": true,
+    "e": "Așa arăți că ești atent."
+   },
+   {
+    "id": "iv5g-1",
+    "at": "final",
+    "sec": "ascultator",
+    "t": "mcq",
+    "q": "Ce face un bun partener de dialog când nu înțelege ceva?",
+    "o": [
+     "pleacă",
+     "solicită lămuriri",
+     "râde",
+     "schimbă subiectul"
+    ],
+    "a": 1,
+    "e": "„Cum adică? Poți să repeți?”"
+   },
+   {
+    "id": "iv5g-2",
+    "at": "final",
+    "sec": "ascultator",
+    "t": "tf",
+    "q": "Un bun ascultător vorbește în același timp cu celălalt.",
+    "a": false,
+    "e": "Nu întrerupe și nu vorbește peste vorbitor."
+   },
+   {
+    "id": "iv5g-3",
+    "at": "final",
+    "sec": "parola",
+    "t": "match",
+    "q": "Potrivește formula cu momentul discuției.",
+    "pairs": [
+     [
+      "Fiți amabil!",
+      "început"
+     ],
+     [
+      "Poți să repeți?",
+      "continuare"
+     ],
+     [
+      "Mulțumesc!",
+      "sfârșit"
+     ]
+    ],
+    "e": "Formulele de inițiere, menținere și încheiere."
+   },
+   {
+    "id": "iv5g-4",
+    "at": "final",
+    "sec": "ascultator",
+    "t": "mcq",
+    "q": "Care propoziție arată că îți spui părerea politicos?",
+    "o": [
+     "„Taci, nu știi nimic!”",
+     "„Eu cred că zâna a avut o idee bună.”",
+     "„Asta e o prostie!”",
+     "„Nu mă interesează.”"
+    ],
+    "a": 1,
+    "e": "„Eu cred că…” e o formulă politicoasă."
+   },
+   {
+    "id": "iv5g-5",
+    "at": "final",
+    "sec": "ordinea",
+    "t": "tf",
+    "q": "O poveste bine ascultată se poate povesti în ordinea întâmplărilor.",
+    "a": true,
+    "e": "Început, apoi, la sfârșit."
+   },
+   {
+    "id": "iv5g-6",
+    "at": "final",
+    "sec": "ascultator",
+    "t": "mcq",
+    "q": "Ce NU face un bun ascultător?",
+    "o": [
+     "privește vorbitorul",
+     "aprobă din cap",
+     "cere lămuriri la final",
+     "se joacă pe telefon"
+    ],
+    "a": 3,
+    "e": "Când asculți, ești atent la vorbitor."
+   },
+   {
+    "id": "iv5g-7",
+    "at": "final",
+    "sec": "parola",
+    "t": "fill",
+    "q": "„Pe ___!” și „Drum ___!” sunt formule de încheiere a dialogului.",
+    "a": [
+     "curând",
+     "bun"
+    ],
+    "o": [
+     "curând",
+     "bun",
+     "amabil",
+     "rog"
+    ],
+    "e": "Pe curând! Drum bun!"
+   }
+  ],
+  "unit": "romana-4-u5"
+ },
+ "primim-si-daruim": {
+  "title": "Recapitulare: Primim și dăruim",
+  "subject": "Limba și literatura română",
+  "url": "romana-4/primim-si-daruim.html",
+  "q": [
+   {
+    "id": "iv5z-m1",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Ce pronume este „dânsul”?",
+    "o": [
+     "pronume de persoana I",
+     "pronume de politețe",
+     "pronume la plural",
+     "substantiv"
+    ],
+    "a": 1,
+    "e": "Arată respect față de un bărbat despre care se vorbește."
+   },
+   {
+    "id": "iv5z-m2",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Genul pronumelui personal se vede doar la persoana a III-a.",
+    "a": true,
+    "e": "El, ei (masculin); ea, ele (feminin)."
+   },
+   {
+    "id": "iv5z-m3",
+    "at": "text",
+    "sec": "text",
+    "t": "mcq",
+    "q": "În „Noi venim să ne luăm televizoarele!”, ce persoană are „noi”?",
+    "o": [
+     "persoana a II-a",
+     "persoana a III-a",
+     "persoana I",
+     "nu e pronume"
+    ],
+    "a": 2,
+    "e": "Noi = cei care vorbesc."
+   },
+   {
+    "id": "iv5z-m4",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Ce scrii pe spatele plicului?",
+    "o": [
+     "datele destinatarului",
+     "invitația",
+     "un desen",
+     "datele expeditorului"
+    ],
+    "a": 3,
+    "e": "Expeditorul = cine trimite."
+   },
+   {
+    "id": "iv5z-1",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește pronumele cu persoana.",
+    "pairs": [
+     [
+      "noi",
+      "persoana I"
+     ],
+     [
+      "tu",
+      "persoana a II-a"
+     ],
+     [
+      "dumnealor",
+      "persoana a III-a"
+     ]
+    ],
+    "e": "Dumnealor = despre cine se vorbește, cu respect."
+   },
+   {
+    "id": "iv5z-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Care este o formulă de menținere a dialogului?",
+    "o": [
+     "Drum bun!",
+     "Chiar așa?",
+     "Ce surpriză!",
+     "Mulțumesc!"
+    ],
+    "a": 1,
+    "e": "„Chiar așa?” arată că asculți și vrei să afli mai mult."
+   },
+   {
+    "id": "iv5z-3",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "fill",
+    "q": "Un strat de ___ acoperă satul, iar Moșul ___ adus daruri nouă.",
+    "a": [
+     "nea",
+     "ne-a"
+    ],
+    "o": [
+     "nea",
+     "ne-a",
+     "va",
+     "v-a"
+    ],
+    "e": "nea = zăpadă; ne-a = a adus nouă."
+   },
+   {
+    "id": "iv5z-4",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„Ea a scris invitația.” Ce persoană, număr și gen are „ea”?",
+    "o": [
+     "a III-a, singular, feminin",
+     "I, singular, feminin",
+     "a III-a, plural, feminin",
+     "a II-a, singular, masculin"
+    ],
+    "a": 0,
+    "e": "Despre o fată se vorbește: a III-a, singular, feminin."
+   },
+   {
+    "id": "iv5z-5",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Cu cât persoana e mai în vârstă, cu atât solicitarea e mai politicoasă.",
+    "a": true,
+    "e": "Gradul de politețe crește cu vârsta."
+   },
+   {
+    "id": "iv5z-6",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Ce NU trebuie să lipsească dintr-o invitație?",
+    "o": [
+     "un desen",
+     "o poezie",
+     "data și locul",
+     "lista invitaților"
+    ],
+    "a": 2,
+    "e": "Cine invită, evenimentul, data și locul."
+   },
+   {
+    "id": "iv5z-7",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "„Voi” este pluralul pronumelui „el”.",
+    "a": false,
+    "e": "„Voi” este pluralul lui **tu**; pluralul lui „el” este **ei**."
+   }
+  ],
+  "unit": "romana-4-u5"
+ },
+ "pronumele-numarul": {
+  "title": "Pronumele personal. Numărul pronumelui personal",
+  "subject": "Limba și literatura română",
+  "url": "romana-4/pronumele-numarul.html",
+  "q": [
+   {
+    "id": "iv5c-m1",
+    "at": "inlocuieste",
+    "sec": "inlocuieste",
+    "t": "mcq",
+    "q": "Ce pronume ține locul cuvântului „Tata” în „Tata aprinde focul”?",
+    "o": [
+     "ea",
+     "el",
+     "ei",
+     "noi"
+    ],
+    "a": 1,
+    "e": "Un singur bărbat → el."
+   },
+   {
+    "id": "iv5c-m2",
+    "at": "inlocuieste",
+    "sec": "inlocuieste",
+    "t": "tf",
+    "q": "Pronumele ține locul unui substantiv.",
+    "a": true,
+    "e": "Așa evităm repetarea."
+   },
+   {
+    "id": "iv5c-m3",
+    "at": "numarul",
+    "sec": "numarul",
+    "t": "mcq",
+    "q": "Care pronume este la plural?",
+    "o": [
+     "tu",
+     "ea",
+     "voi",
+     "eu"
+    ],
+    "a": 2,
+    "e": "Voi = mai multe persoane."
+   },
+   {
+    "id": "iv5c-m4",
+    "at": "numarul",
+    "sec": "numarul",
+    "t": "match",
+    "q": "Potrivește singularul cu pluralul.",
+    "pairs": [
+     [
+      "eu",
+      "noi"
+     ],
+     [
+      "tu",
+      "voi"
+     ],
+     [
+      "el",
+      "ei"
+     ],
+     [
+      "ea",
+      "ele"
+     ]
+    ],
+    "e": "Fiecare pronume are o pereche la plural."
+   },
+   {
+    "id": "iv5c-m5",
+    "at": "aplic",
+    "sec": "aplic",
+    "t": "mcq",
+    "q": "„Sora și mătușa pregătesc colăcei.” Cu ce pronume înlocuiești „Sora și mătușa”?",
+    "o": [
+     "ele",
+     "ei",
+     "ea",
+     "voi"
+    ],
+    "a": 0,
+    "e": "Două persoane de gen feminin → ele."
+   },
+   {
+    "id": "iv5c-1",
+    "at": "final",
+    "sec": "inlocuieste",
+    "t": "mcq",
+    "q": "Ce sunt pronumele?",
+    "o": [
+     "cuvinte care arată acțiuni",
+     "cuvinte care arată însușiri",
+     "cuvinte care țin locul substantivelor",
+     "semne de punctuație"
+    ],
+    "a": 2,
+    "e": "Pronumele țin locul unor substantive."
+   },
+   {
+    "id": "iv5c-2",
+    "at": "final",
+    "sec": "numarul",
+    "t": "tf",
+    "q": "„Eu”, „tu”, „el” și „ea” sunt pronume personale la singular.",
+    "a": true,
+    "e": "Fiecare arată o singură persoană."
+   },
+   {
+    "id": "iv5c-3",
+    "at": "final",
+    "sec": "numarul",
+    "t": "fill",
+    "q": "Pronumele „noi” este la numărul ___, iar „tu” este la numărul ___.",
+    "a": [
+     "plural",
+     "singular"
+    ],
+    "o": [
+     "plural",
+     "singular",
+     "feminin"
+    ],
+    "e": "Noi = mai mulți; tu = unul singur."
+   },
+   {
+    "id": "iv5c-4",
+    "at": "final",
+    "sec": "aplic",
+    "t": "mcq",
+    "q": "„Fata și băiatul aduc lemnele.” Ce pronume ține locul cuvintelor „Fata și băiatul”?",
+    "o": [
+     "ele",
+     "ea",
+     "el",
+     "ei"
+    ],
+    "a": 3,
+    "e": "Plural, cu un băiat în grup → ei."
+   },
+   {
+    "id": "iv5c-5",
+    "at": "final",
+    "sec": "numarul",
+    "t": "tf",
+    "q": "„Ele” este un pronume personal la singular.",
+    "a": false,
+    "e": "„Ele” este la **plural** (pluralul lui „ea”)."
+   },
+   {
+    "id": "iv5c-6",
+    "at": "final",
+    "sec": "inlocuieste",
+    "t": "mcq",
+    "q": "În care propoziție este un pronume personal?",
+    "o": [
+     "Mayrie a plâns.",
+     "Ea voia o pisică.",
+     "Leoaica era fioroasă.",
+     "Copiii au fugit."
+    ],
+    "a": 1,
+    "e": "„Ea” ține locul numelui Mayrie."
+   },
+   {
+    "id": "iv5c-7",
+    "at": "final",
+    "sec": "numarul",
+    "t": "match",
+    "q": "Potrivește pronumele cu numărul.",
+    "pairs": [
+     [
+      "voi",
+      "plural"
+     ],
+     [
+      "el",
+      "singular"
+     ]
+    ],
+    "e": "Voi = mai mulți; el = unul."
+   }
+  ],
+  "unit": "romana-4-u5"
+ },
+ "pronumele-persoana": {
+  "title": "Persoana pronumelui personal",
+  "subject": "Limba și literatura română",
+  "url": "romana-4/pronumele-persoana.html",
+  "q": [
+   {
+    "id": "iv5e-m1",
+    "at": "cine",
+    "sec": "cine",
+    "t": "mcq",
+    "q": "Ce arată pronumele de persoana I?",
+    "o": [
+     "cu cine se vorbește",
+     "cine vorbește",
+     "despre cine se vorbește",
+     "un lucru"
+    ],
+    "a": 1,
+    "e": "Eu, noi = cei care vorbesc."
+   },
+   {
+    "id": "iv5e-m2",
+    "at": "cine",
+    "sec": "cine",
+    "t": "tf",
+    "q": "În „Voi ce dăruiți?”, pronumele „voi” este de persoana a II-a.",
+    "a": true,
+    "e": "Voi = cei cu care se vorbește."
+   },
+   {
+    "id": "iv5e-m3",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "La ce persoană pronumele arată și genul?",
+    "o": [
+     "la persoana I",
+     "la persoana a II-a",
+     "la persoana a III-a",
+     "la toate"
+    ],
+    "a": 2,
+    "e": "El, ei (masculin); ea, ele (feminin)."
+   },
+   {
+    "id": "iv5e-m4",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Care cuvânt e tot un pronume personal de persoana I?",
+    "o": [
+     "mie",
+     "lui",
+     "voi",
+     "ea"
+    ],
+    "a": 0,
+    "e": "„Mie” e o formă a lui „eu”."
+   },
+   {
+    "id": "iv5e-m5",
+    "at": "scriu",
+    "sec": "scriu",
+    "t": "mcq",
+    "q": "Care scriere este corectă?",
+    "o": [
+     "Iel a venit.",
+     "El a venit.",
+     "Iele au venit.",
+     "Ieu am venit."
+    ],
+    "a": 1,
+    "e": "Se scrie cu e: el, ele, eu."
+   },
+   {
+    "id": "iv5e-1",
+    "at": "final",
+    "sec": "cine",
+    "t": "match",
+    "q": "Potrivește pronumele cu persoana.",
+    "pairs": [
+     [
+      "eu",
+      "persoana I"
+     ],
+     [
+      "voi",
+      "persoana a II-a"
+     ],
+     [
+      "ele",
+      "persoana a III-a"
+     ]
+    ],
+    "e": "Cine vorbește / cu cine / despre cine."
+   },
+   {
+    "id": "iv5e-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "fill",
+    "q": "Pronumele „ei” este de persoana a III-a, numărul ___, genul ___.",
+    "a": [
+     "plural",
+     "masculin"
+    ],
+    "o": [
+     "plural",
+     "masculin",
+     "singular",
+     "feminin"
+    ],
+    "e": "Ei = mai mulți, masculin."
+   },
+   {
+    "id": "iv5e-3",
+    "at": "final",
+    "sec": "cine",
+    "t": "mcq",
+    "q": "„Ea dăruiește o carte cu povești.” Pronumele „ea” arată:",
+    "o": [
+     "persoana care vorbește",
+     "persoana despre care se vorbește",
+     "persoana cu care se vorbește",
+     "un grup de băieți"
+    ],
+    "a": 1,
+    "e": "Ea = persoana a III-a."
+   },
+   {
+    "id": "iv5e-4",
+    "at": "final",
+    "sec": "scriu",
+    "t": "tf",
+    "q": "Pronumele „eu” se scrie „ieu”, așa cum se aude.",
+    "a": false,
+    "e": "Se scrie **eu**, cu e."
+   },
+   {
+    "id": "iv5e-5",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Care este pluralul pronumelui „tu”?",
+    "o": [
+     "noi",
+     "ei",
+     "voi",
+     "ele"
+    ],
+    "a": 2,
+    "e": "Tu → voi (persoana a II-a)."
+   },
+   {
+    "id": "iv5e-6",
+    "at": "final",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Pronumele personal poate avea mai multe forme pentru aceeași persoană (de exemplu: eu, mie, pe mine).",
+    "a": true,
+    "e": "Toate sunt forme ale pronumelui de persoana I."
+   },
+   {
+    "id": "iv5e-7",
+    "at": "final",
+    "sec": "scriu",
+    "t": "mcq",
+    "q": "„Noi plecăm la munte.” Ce persoană și ce număr are „noi”?",
+    "o": [
+     "a III-a, plural",
+     "I, singular",
+     "a II-a, plural",
+     "I, plural"
+    ],
+    "a": 3,
+    "e": "Cei care vorbesc, mai mulți: persoana I, plural."
+   }
+  ],
+  "unit": "romana-4-u5"
+ },
+ "schimbul-verbal": {
+  "title": "Inițierea, menținerea și încheierea unui schimb verbal. Pronumele personal de politețe",
+  "subject": "Limba și literatura română",
+  "url": "romana-4/schimbul-verbal.html",
+  "q": [
+   {
+    "id": "iv5d-m1",
+    "at": "misu",
+    "sec": "misu",
+    "t": "mcq",
+    "q": "De ce îi spun prietenii lui Mișu „domnul Da, vă rog!”?",
+    "o": [
+     "pentru că nu vorbește deloc cu nimeni",
+     "pentru că îi ajută politicos pe vecini",
+     "pentru că e foarte sever cu vecinii",
+     "pentru că se ceartă des cu prietenii"
+    ],
+    "a": 1,
+    "e": "Răspunde mereu „Da, vă rog! Dau o fugă!”."
+   },
+   {
+    "id": "iv5d-m2",
+    "at": "misu",
+    "sec": "misu",
+    "t": "tf",
+    "q": "Mișu se supără când prietenii îl tachinează.",
+    "a": false,
+    "e": "Nu se supără; așteaptă chiar să-i audă râzând."
+   },
+   {
+    "id": "iv5d-m3",
+    "at": "formule",
+    "sec": "formule",
+    "t": "mcq",
+    "q": "Care este o formulă de încheiere?",
+    "o": [
+     "Ce mai faceți?",
+     "Chiar așa?",
+     "Fiți amabil!",
+     "Pe curând!"
+    ],
+    "a": 3,
+    "e": "„Pe curând!” îți iei rămas-bun."
+   },
+   {
+    "id": "iv5d-m4",
+    "at": "formule",
+    "sec": "formule",
+    "t": "tf",
+    "q": "„Interesant!” este o formulă de menținere a dialogului.",
+    "a": true,
+    "e": "Îl încurajezi pe celălalt să continue."
+   },
+   {
+    "id": "iv5d-m5",
+    "at": "politete",
+    "sec": "politete",
+    "t": "mcq",
+    "q": "Care este un pronume personal de politețe?",
+    "o": [
+     "dumnealui",
+     "el",
+     "prietenii",
+     "ei"
+    ],
+    "a": 0,
+    "e": "„Dumnealui” arată respect."
+   },
+   {
+    "id": "iv5d-m6",
+    "at": "aplic",
+    "sec": "aplic",
+    "t": "mcq",
+    "q": "Ce pronume folosești când îi vorbești respectuos domnului director?",
+    "o": [
+     "tu",
+     "dumneavoastră",
+     "dânsul",
+     "el"
+    ],
+    "a": 1,
+    "e": "Persoana cu care vorbești, cu respect: dumneavoastră."
+   },
+   {
+    "id": "iv5d-1",
+    "at": "final",
+    "sec": "formule",
+    "t": "match",
+    "q": "Potrivește formula cu momentul discuției.",
+    "pairs": [
+     [
+      "Îmi pare bine că vă văd!",
+      "început"
+     ],
+     [
+      "Am înțeles.",
+      "continuare"
+     ],
+     [
+      "Drum bun!",
+      "sfârșit"
+     ]
+    ],
+    "e": "Fiecare moment are formulele lui."
+   },
+   {
+    "id": "iv5d-2",
+    "at": "final",
+    "sec": "formule",
+    "t": "mcq",
+    "q": "Ce faci dacă nu ai înțeles rugămintea cuiva?",
+    "o": [
+     "schimbi repede subiectul discuției",
+     "pleci fără un cuvânt",
+     "ceri să repete mesajul",
+     "râzi de el și pleci mai departe"
+    ],
+    "a": 2,
+    "e": "„Poți să repeți?” menține discuția."
+   },
+   {
+    "id": "iv5d-3",
+    "at": "final",
+    "sec": "politete",
+    "t": "fill",
+    "q": "Despre o doamnă vorbim respectuos folosind pronumele ___ sau ___.",
+    "a": [
+     "dumneaei",
+     "dânsa"
+    ],
+    "o": [
+     "dumneaei",
+     "dânsa",
+     "dumnealui",
+     "tu"
+    ],
+    "e": "Persoana a III-a, feminin: dumneaei, dânsa."
+   },
+   {
+    "id": "iv5d-4",
+    "at": "final",
+    "sec": "politete",
+    "t": "tf",
+    "q": "„Dânșii” și „dumnealor” sunt pronume de politețe la plural.",
+    "a": true,
+    "e": "Arată respect față de mai multe persoane."
+   },
+   {
+    "id": "iv5d-5",
+    "at": "final",
+    "sec": "formule",
+    "t": "mcq",
+    "q": "Care este o formulă de început a unei discuții?",
+    "o": [
+     "Cu plăcere, oricând!",
+     "Sigur, am înțeles!",
+     "Ce mai faceți?",
+     "Pe curând!"
+    ],
+    "a": 2,
+    "e": "Prin „Ce mai faceți?” pornești discuția."
+   },
+   {
+    "id": "iv5d-6",
+    "at": "final",
+    "sec": "misu",
+    "t": "mcq",
+    "q": "Ce primește Mișu în schimbul ajutorului dat vecinilor?",
+    "o": [
+     "bani de buzunar de la toți",
+     "jucării noi",
+     "o medalie de la primărie",
+     "recunoștința lor"
+    ],
+    "a": 3,
+    "e": "Vecinii îi mulțumesc, sunt recunoscători."
+   },
+   {
+    "id": "iv5d-7",
+    "at": "final",
+    "sec": "formule",
+    "t": "tf",
+    "q": "Formulele dintr-o discuție trebuie potrivite cu persoana și cu situația.",
+    "a": true,
+    "e": "Ții seama cui îi vorbești, de scop și de împrejurare."
+   }
+  ],
+  "unit": "romana-4-u5"
+ },
+ "solicitarile": {
+  "title": "Formularea unor solicitări",
+  "subject": "Limba și literatura română",
+  "url": "romana-4/solicitarile.html",
+  "q": [
+   {
+    "id": "iv5b-m1",
+    "at": "cui",
+    "sec": "cui",
+    "t": "mcq",
+    "q": "Cum îi ceri o carte doamnei bibliotecare?",
+    "o": [
+     "„Dă-mi și mie cartea aceea de acolo!”",
+     "„Salut! Ai și pentru mine cartea asta?”",
+     "„Bună ziua! Îmi puteți împrumuta cartea?”",
+     "„Hei, vreau cartea asta!”"
+    ],
+    "a": 2,
+    "e": "Adultului îi spui „Bună ziua”, „puteți”, „vă rog”."
+   },
+   {
+    "id": "iv5b-m2",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "tf",
+    "q": "Cu cât persoana e mai în vârstă, cu atât vorbim mai politicos.",
+    "a": true,
+    "e": "Gradul de politețe crește cu vârsta interlocutorului."
+   },
+   {
+    "id": "iv5b-m3",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "La ce NU trebuie să te gândești când formulezi o solicitare?",
+    "o": [
+     "la culoarea hainelor persoanei",
+     "la vârsta persoanei căreia îi vorbești",
+     "la relația ta cu acea persoană",
+     "la scopul solicitării"
+    ],
+    "a": 0,
+    "e": "Contează relația, vârsta și scopul."
+   },
+   {
+    "id": "iv5b-m4",
+    "at": "scopul",
+    "sec": "scopul",
+    "t": "mcq",
+    "q": "Ce cere cineva care spune „Nu am auzit. Repetă, te rog!”?",
+    "o": [
+     "un obiect de împrumut",
+     "repetarea mesajului",
+     "o informație nouă despre ceva",
+     "sprijin"
+    ],
+    "a": 1,
+    "e": "Vrea să audă din nou ce s-a spus."
+   },
+   {
+    "id": "iv5b-m5",
+    "at": "politicos",
+    "sec": "politicos",
+    "t": "tf",
+    "q": "„Salut, bătrâne!” este o formulă potrivită pentru un domn necunoscut.",
+    "a": false,
+    "e": "Unui necunoscut îi spui „Bună ziua!” și folosești „vă rog”."
+   },
+   {
+    "id": "iv5b-1",
+    "at": "final",
+    "sec": "scopul",
+    "t": "match",
+    "q": "Potrivește solicitarea cu scopul ei.",
+    "pairs": [
+     [
+      "„Aș vrea să știu cât e ceasul.”",
+      "o informație"
+     ],
+     [
+      "„Îmi împrumuți radiera?”",
+      "un obiect"
+     ],
+     [
+      "„Mă ajuți să car cutia?”",
+      "sprijin"
+     ],
+     [
+      "„Poți să repeți?”",
+      "repetarea mesajului"
+     ]
+    ],
+    "e": "Fiecare solicitare are un scop."
+   },
+   {
+    "id": "iv5b-2",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "Ce este o solicitare?",
+    "o": [
+     "o poveste scurtă cu personaje",
+     "o rugăminte prin care ceri ceva",
+     "un salut la plecarea din clasă",
+     "o întrebare fără răspuns"
+    ],
+    "a": 1,
+    "e": "Prin solicitare ceri ceva cuiva."
+   },
+   {
+    "id": "iv5b-3",
+    "at": "final",
+    "sec": "cui",
+    "t": "mcq",
+    "q": "Care formulă e cea mai potrivită pentru un vecin în vârstă?",
+    "o": [
+     "„Fiți amabil, îmi puteți spune cât e ora?”",
+     "„Zi-mi cât e ora!”",
+     "„Salut! Cât e ora?”",
+     "„Hei, cât e ceasul?”"
+    ],
+    "a": 0,
+    "e": "„Fiți amabil”, „puteți”: politețe față de un adult."
+   },
+   {
+    "id": "iv5b-4",
+    "at": "final",
+    "sec": "reguli",
+    "t": "tf",
+    "q": "Cu colegii de aceeași vârstă putem vorbi nepoliticos.",
+    "a": false,
+    "e": "Politețea mai mică nu înseamnă nepoliticos: cu colegii spunem „te rog”, „mulțumesc”."
+   },
+   {
+    "id": "iv5b-5",
+    "at": "final",
+    "sec": "reguli",
+    "t": "fill",
+    "q": "Când formulezi o solicitare, ții seama de ___ cu persoana, de ___ ei și de scop.",
+    "a": [
+     "relația",
+     "vârsta"
+    ],
+    "o": [
+     "relația",
+     "vârsta",
+     "înălțimea",
+     "numele"
+    ],
+    "e": "Relația, vârsta și scopul."
+   },
+   {
+    "id": "iv5b-6",
+    "at": "final",
+    "sec": "scopul",
+    "t": "mcq",
+    "q": "„Vă rog, am nevoie de ajutorul vostru!” cere:",
+    "o": [
+     "un obiect",
+     "o informație",
+     "repetarea mesajului",
+     "sprijin"
+    ],
+    "a": 3,
+    "e": "„Am nevoie de ajutor” = solicitarea sprijinului."
+   },
+   {
+    "id": "iv5b-7",
+    "at": "final",
+    "sec": "politicos",
+    "t": "tf",
+    "q": "„Mulțumesc!” se potrivește la sfârșitul oricărei solicitări, și cu colegii, și cu adulții.",
+    "a": true,
+    "e": "Mulțumim după ce primim ce am cerut."
+   }
+  ],
+  "unit": "romana-4-u5"
+ },
  "accentul": {
   "title": "Utilizarea corectă a accentului",
   "subject": "Limba și literatura română",
@@ -106827,4 +108247,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

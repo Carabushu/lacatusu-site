@@ -1,0 +1,156 @@
+slug: micuta-mayrie
+titlu: "Cum s-a speriat micuța Mayrie (după Lyman Frank Baum)"
+eticheta: "Limba română · Unitatea 5 · Lecția 1 din 7"
+intrebare: "Ai primit vreodată un cadou care te-a speriat în loc să te bucure?"
+intro: "Citești o poveste despre un Moș Crăciun tânăr, care cioplea jucării din lemn. Afli ce a învățat el de la doi copii și cum scrii corect cuvintele care sună la fel: **nea** și **ne-a**, **va** și **v-a**."
+durata: cam 20 de minute
+descriere: "Cum s-a speriat micuța Mayrie, după L. Frank Baum: povestea pe înțeles, ordinea întâmplărilor, ajutoarele lui Moș Crăciun și ortogramele nea / ne-a, va / v-a, pentru clasa a IV-a."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O pisică cioplită în lemn, lângă un cadou și un brad">
+  <path d="M60 330 L120 180 L180 330 Z" fill="#2f8f57"/><path d="M80 260 L120 150 L160 260 Z" fill="#3aa86a"/><rect x="110" y="330" width="20" height="30" fill="#7a4a21"/>
+  <circle cx="120" cy="140" r="12" fill="#ffd166"/>
+  <g fill="#c98b4f" stroke="#7a4a21" stroke-width="4"><ellipse cx="275" cy="290" rx="70" ry="55"/><circle cx="275" cy="200" r="45"/><path d="M240 170 L245 130 L268 160 Z"/><path d="M310 170 L305 130 L282 160 Z"/><path d="M340 300 Q385 280 370 230" fill="none" stroke-width="12" stroke-linecap="round"/></g>
+  <circle cx="260" cy="195" r="6" fill="#3b2410"/><circle cx="290" cy="195" r="6" fill="#3b2410"/><path d="M268 215 Q275 222 282 215" stroke="#3b2410" stroke-width="4" fill="none"/>
+  <rect x="150" y="300" width="70" height="60" rx="6" fill="#e05252"/><rect x="180" y="300" width="10" height="60" fill="#ffd166"/><rect x="150" y="322" width="70" height="10" fill="#ffd166"/>
+  <g fill="#fff" opacity=".8"><circle cx="40" cy="60" r="5"/><circle cx="330" cy="50" r="6"/><circle cx="210" cy="90" r="4"/><circle cx="360" cy="140" r="5"/><circle cx="70" cy="140" r="4"/></g></svg>
+ghiceste:
+  intrebare: "Doi frați vin la Moș Crăciun să-i ceară o pisică din lemn. Moșul are o singură pisică gata și i-o dă băiețelului, care e mai mic. Ce face Moșul pentru fetiță?"
+  variante: "a) îi spune să vină anul viitor · b) îi dă altă jucărie din lemn · c) îi ia pisica înapoi băiatului"
+  raspuns: |
+    **b) Îi dă altă jucărie din lemn:** o leoaică cioplită, cu dinți fioroși. Credea că e „mai drăguță decât o pisică”, dar copiii s-au speriat și au fugit! Citește povestea ca să afli cum s-a terminat.
+sectiuni:
+- id: povestea
+  titlu: "Povestea, pe scurt"
+  toc: Povestea
+  md: |
+    Scriitorul american **Lyman Frank Baum** (cel care a scris și *Vrăjitorul din Oz*) a imaginat cum a fost Moș Crăciun **pe când era tânăr**. Iată o întâmplare din cartea lui, povestită cu cuvintele noastre.
+
+    Era aproape de Crăciun. Cineva a bătut încet la ușa lui Crăciun. Afară stătea o fetiță, **Mayrie**, care își ținea de mână frățiorul. Crăciun i-a poftit înăuntru, i-a pus la masă și le-a dat lapte și prăjituri.
+
+    — Ce vânt v-a adus până la mine? a întrebat el.
+
+    — Te rugăm să ne dai pisici! a spus Mayrie.
+
+    Crăciun cioplea **pisici din lemn** și copiilor le plăceau tare mult. Dar avea doar **una** gata. I-a dat-o băiețelului, fiindcă era mai mic. Mayrie a început să plângă. Atunci Crăciun și-a amintit de **leoaica Șiegra**, cioplită tot în lemn. A scos-o din dulap și i-a dat-o fetiței.
+
+    Când a văzut dinții și ochii fiarei, Mayrie a țipat și a fugit din casă, iar frățiorul după ea! Crăciun a ascuns leoaica, a fugit după ei și i-a liniștit. Apoi, chiar sub ochii lor, a cioplit și a pictat **o pisică nouă** pentru Mayrie.
+
+    :::ordine Pune în ordine întâmplările
+    intrebare: Ce s-a întâmplat mai întâi? Mută cartonașele în ordinea din poveste.
+    - Mayrie și fratele ei bat la ușa lui Crăciun. | Așa începe povestea.
+    - Crăciun îi pune pe copii la masă. | Le dă lapte și prăjituri.
+    - Copiii îi spun lui Crăciun ce jucărie vor. | „Te rugăm să ne dai pisici!”
+    - Băiețelul primește singura pisică gata. | Pentru că era cel mai mic.
+    - Mayrie se supără că nu a primit pisica. | Plânge cu fața în braț.
+    - Copiii fug speriați de chipul leoaicei. | Leoaica avea dinți și ochi fioroși.
+    - Crăciun cioplește o pisică pentru fetiță. | Copiii se uită cum lucrează.
+    - Copiii pornesc spre casa lor. | Fiecare cu jucăria lui.
+    :::
+
+    [[mini]]
+- id: hotararea
+  titlu: "Ce a învățat Crăciun"
+  toc: Hotărârea
+  md: |
+    După plecarea copiilor, Crăciun s-a gândit mult. A hotărât ca de atunci înainte jucăriile lui să fie **numai animale blânde**: veverițe, iepuri, căprioare, mieluței. Nimic înfricoșător pentru copii!
+
+    Chiar în aceeași zi a făcut un iepuraș și un mieluț. Vestea despre jucăriile lui s-a dus departe. Copiii veneau atât de des la el, încât s-a făcut o **potecă** prin câmpie până la poarta lui. Iar copiilor bolnavi, care nu puteau veni, le ducea el darurile.
+
+    :::box Gândește-te
+    Crăciun nu s-a supărat pe Mayrie. A înțeles că un dar trebuie să-l **bucure** pe cel care îl primește, nu doar pe cel care îl dă.
+    :::
+
+    [[mini]]
+- id: ajutoarele
+  titlu: "Prietenii care l-au ajutat"
+  toc: Ajutoarele
+  md: |
+    Crăciun avea prieteni **nemuritori**, care se bucurau de succesul lui și îl ajutau din toată inima:
+
+    | Cine? | Ce i-au adus? | De ce? |
+    |---|---|---|
+    | **Knookșii** | bucăți curate de **lemn neted** | ca să nu i se tocească briceagul |
+    | **Rylșii** | **vopsele** de toate culorile și **pensule** din vârfuri de iarbă | pensulele se tocesc repede |
+    | **Zânele** | o **trusă de scule**: ace, dălți, ciocane, cuie, cuțite | lucrătorul are nevoie de unelte |
+
+    Așa, casa lui Crăciun s-a transformat într-un **atelier** minunat. Cu cât făcea mai multe jucării, cu atât era **mai fericit**: cânta, râdea și fluiera toată ziua. El spunea că e fericit pentru că trăiește în **Valea Râsului**, dar povestea ne lasă să ghicim adevăratul motiv: **bucuria copiilor**.
+
+    :::sortare Cine ce i-a adus lui Crăciun?
+    cutii: Knookșii | Rylșii | Zânele
+    - lemn neted, curățat | 1 | Knookșii alegeau bucățile de lemn.
+    - vopsele colorate | 2 | Rylșii îi aduceau vopsele de toate culorile.
+    - pensule din vârfuri de iarbă | 2 | Tot Rylșii, fiindcă pensulele se tocesc repede.
+    - ace și dălți | 3 | Zânele i-au adus trusa cu scule.
+    - ciocane și cuie | 3 | Tot din trusa dăruită de zâne.
+    - cuțite pentru cioplit | 3 | Tot din trusa de la zâne.
+    :::
+
+    [[mini]]
+- id: scriu-corect
+  titlu: "Scriu corect: nea sau ne-a? va sau v-a?"
+  toc: Scriu corect
+  md: |
+    Unele cuvinte **sună la fel**, dar se scriu diferit și înseamnă altceva. Ca să alegi bine, încearcă un **truc**: înlocuiește cuvântul.
+
+    :::cards
+    **nea** (fără cratimă) = **zăpadă**. *Un strat de nea acoperă câmpul.* → *Un strat de zăpadă…*
+    **ne-a** (cu cratimă) = **nouă** + **a**: *Cadoul ne-a bucurat.* → *Cadoul **a** bucurat pe **noi**.* Înlocuiești cu „ne-au”: *Cadourile ne-au bucurat.*
+    **va** (fără cratimă) arată ce **se va întâmpla**: *Fetița va primi o pisică.* → poți spune *o să primească*.
+    **v-a** (cu cratimă) = **vouă** + **a**: *Moșul v-a adus jucării.* → *Moșul **a** adus jucării **vouă**.*
+    :::
+
+    [[lab ortograme]]
+
+    :::rezolvat Exemplu rezolvat: „Crăciunul ___ adus multă bucurie.” (nouă)
+    Alegem între **nea** și **ne-a**.
+    - Ne întrebăm: e vorba de zăpadă? Nu, e vorba de **nouă**: bucuria a venit la noi.
+    - Încercăm „a adus **nouă**”: *Crăciunul a adus nouă multă bucurie.* Are sens.
+    - Deci scriem cu cratimă: **ne-a** adus.
+    :::
+
+    :::randul Rândul tău: „Spiridușul ___ pregătit o surpriză vouă.”
+    Scrie cuvântul care lipsește: va sau v-a?
+    raspuns: v-a
+    indiciu: Surpriza e pentru **vouă** și s-a întâmplat deja („a pregătit”).
+    rezolvare: „Spiridușul **v-a** pregătit o surpriză” = a pregătit **vouă**. Se scrie cu cratimă.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Povestea e scrisă după **Lyman Frank Baum** și arată cum era Moș Crăciun **tânăr**, când cioplea jucării din lemn."
+- "Mayrie a primit o **leoaică** cioplită și s-a speriat; Crăciun i-a făcut apoi o **pisică**."
+- "Crăciun a hotărât să facă numai **animale blânde**, ca jucăriile să nu-i sperie pe copii."
+- "**Knookșii** i-au adus lemn, **Rylșii** vopsele și pensule, iar **zânele** o trusă de scule."
+- "**nea** = zăpadă; **ne-a** = nouă + a (*ne-a bucurat*)."
+- "**va** = ce se va întâmpla; **v-a** = vouă + a (*v-a adus*)."
+greseli:
+- ["Cadoul nea bucurat.", "Cadoul **ne-a** bucurat (= ne-au bucurat cadourile)."]
+- ["Mâine Moșul v-a veni.", "Mâine Moșul **va** veni (ce se va întâmpla)."]
+- ["Zânele i-au adus lui Crăciun vopselele.", "Vopselele și pensulele erau de la **Rylși**; zânele i-au adus scule."]
+- ["Crăciun s-a supărat pe Mayrie că a fugit.", "Nu s-a supărat: a înțeles că jucăria o speriase și i-a făcut o pisică."]
+glosar:
+- [contrariat, "surprins neplăcut de ceva la care nu se aștepta"]
+- [șovăială, "îndoială, ezitare"]
+- [făurit, "creat, făcut, construit"]
+- [atelier, "loc unde se lucrează cu mâna, cu unelte"]
+- [nemuritor, "care nu moare niciodată"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a IV-a (Intuitext, 2021), Unitatea 5, lecția „Cum s-a speriat micuța Mayrie”, după L. F. Baum. Povestea e rezumată și rescrisă de noi."
+- "[The Life and Adventures of Santa Claus](https://www.gutenberg.org/ebooks/520) (Project Gutenberg, textul original, domeniu public): cartea lui L. Frank Baum din 1902, cu Valea Râsului, Knookșii și Rylșii."
+- "[L. Frank Baum](https://en.wikipedia.org/wiki/L._Frank_Baum) (Wikipedia): autorul cărții Vrăjitorul din Oz."
+linkuri_subsol:
+- [solicitarile.html, "Lecția următoare: Formularea unor solicitări"]
+intrebari:
+- {id: "iv5a-m1", at: povestea, sec: povestea, t: mcq, q: "Ce jucărie i-au cerut copiii lui Crăciun?", o: ["o leoaică din lemn", "o pisică din lemn", "un iepuraș din lemn", "o căprioară din lemn"], a: 1, e: "„Te rugăm să ne dai pisici!” a spus Mayrie."}
+- {id: "iv5a-m2", at: povestea, sec: povestea, t: tf, q: "Băiețelul a primit pisica pentru că era cel mai mic.", a: true, e: "Crăciun avea o singură pisică gata și i-a dat-o celui mai mic."}
+- {id: "iv5a-m3", at: hotararea, sec: hotararea, t: mcq, q: "Ce a hotărât Crăciun după ce copiii s-au speriat?", o: ["să facă doar animale blânde", "să nu mai facă jucării", "să facă doar leoaice", "să vândă jucăriile"], a: 0, e: "Veverițe, iepuri, căprioare, mieluței: nimic înfricoșător."}
+- {id: "iv5a-m4", at: ajutoarele, sec: ajutoarele, t: mcq, q: "Cine i-a adus lui Crăciun vopsele și pensule?", o: ["zânele", "Knookșii", "Rylșii", "copiii"], a: 2, e: "Rylșii, cu pensule din vârfuri de iarbă."}
+- {id: "iv5a-m5", at: scriu-corect, sec: scriu-corect, t: mcq, q: "Alege cuvântul potrivit: „Un strat de ___ acoperă pământul.”", o: ["ne-a", "nea", "v-a", "va"], a: 1, e: "Nea = zăpadă, se scrie fără cratimă."}
+- {id: "iv5a-m6", at: scriu-corect, sec: scriu-corect, t: tf, q: "În „Fetița va primi jucăria dorită”, cuvântul „va” se scrie fără cratimă.", a: true, e: "Arată ce se va întâmpla: o să primească."}
+- {id: "iv5a-1", at: final, sec: povestea, t: tf, q: "Șiegra era o căprioară cioplită în lemn.", a: false, e: "Șiegra era o **leoaică** cioplită în lemn, cu dinți fioroși."}
+- {id: "iv5a-2", at: final, sec: povestea, t: mcq, q: "De ce au fugit copiii din casa lui Crăciun?", o: ["s-au speriat de leoaică", "s-a făcut întuneric", "i-a certat Crăciun", "i-au chemat părinții"], a: 0, e: "Ochii și dinții leoaicei i-au speriat."}
+- {id: "iv5a-3", at: final, sec: ajutoarele, t: match, q: "Potrivește prietenii lui Crăciun cu darurile lor.", pairs: [["Knookșii", "lemn neted"], ["Rylșii", "vopsele și pensule"], ["Zânele", "o trusă de scule"]], e: "Fiecare l-a ajutat cu altceva."}
+- {id: "iv5a-4", at: final, sec: ajutoarele, t: mcq, q: "În ce s-a transformat casa lui Crăciun?", o: ["într-o școală", "într-un magazin", "într-un atelier", "într-o grădină"], a: 2, e: "Un atelier minunat, plin de jucării."}
+- {id: "iv5a-5", at: final, sec: scriu-corect, t: fill, q: "Moșul ___ adus jucării vouă, iar mâine ___ veni din nou.", a: ["v-a", "va"], o: ["v-a", "va", "nea", "ne-a"], e: "v-a = a adus vouă; va = ce se va întâmpla."}
+- {id: "iv5a-6", at: final, sec: scriu-corect, t: mcq, q: "În care propoziție cuvântul e scris corect?", o: ["Cadoul nea bucurat.", "Nea acoperă drumul.", "Ne-a acoperă drumul.", "Spiridușul nea ajutat."], a: 1, e: "Nea = zăpadă. „Cadoul ne-a bucurat” și „ne-a ajutat” se scriu cu cratimă."}
+- {id: "iv5a-7", at: final, sec: hotararea, t: tf, q: "Crăciun le ducea singur darurile copiilor bolnavi, care nu puteau veni la el.", a: true, e: "Ceilalți copii veneau pe potecă până la casa lui."}

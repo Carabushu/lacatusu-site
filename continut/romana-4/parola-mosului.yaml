@@ -1,0 +1,119 @@
+slug: parola-mosului
+titlu: "Ascultăm și comunicăm: încurcătura de la Polul Nord"
+eticheta: "Limba română · Unitatea 5 · Lecția 7 din 7"
+intrebare: "Ce s-ar întâmpla dacă un motan s-ar plimba pe tastatura lui Moș Crăciun?"
+intro: "Asculți o poveste citită cu voce tare, verifici ce ai reținut și descoperi parola secretă a calculatorului lui Moș Crăciun. Afli și cum arată un bun ascultător."
+durata: cam 20 de minute
+descriere: "Ascultăm și comunicăm, clasa a IV-a: o poveste de Crăciun ascultată cu voce tare, ordinea întâmplărilor, parola-formulă de solicitare și regulile unui bun ascultător și partener de dialog."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un motan pe tastatura unui calculator, lângă o căciulă de Moș Crăciun">
+  <rect x="90" y="70" width="220" height="150" rx="10" fill="#2c3e50"/><rect x="104" y="84" width="192" height="122" fill="#8ec5e8"/>
+  <path d="M130 110 h80 M130 135 h120 M130 160 h60 M130 185 h100" stroke="#fff" stroke-width="8" stroke-linecap="round"/><path d="M230 110 l30 50 M260 110 l-30 50" stroke="#e05252" stroke-width="8" stroke-linecap="round"/>
+  <rect x="80" y="250" width="240" height="60" rx="8" fill="#5d6d7e"/><g fill="#d5dbe0"><rect x="92" y="262" width="26" height="16" rx="3"/><rect x="124" y="262" width="26" height="16" rx="3"/><rect x="156" y="262" width="26" height="16" rx="3"/><rect x="188" y="262" width="26" height="16" rx="3"/><rect x="220" y="262" width="26" height="16" rx="3"/><rect x="252" y="262" width="26" height="16" rx="3"/><rect x="284" y="262" width="26" height="16" rx="3"/><rect x="120" y="284" width="160" height="14" rx="3"/></g>
+  <g fill="#e0a030"><ellipse cx="230" cy="262" rx="50" ry="28"/><circle cx="180" cy="240" r="24"/><path d="M162 226 l4 -22 l14 14z M198 226 l-4 -22 l-14 14z"/><path d="M276 262 q30 -10 26 -46" stroke="#e0a030" stroke-width="10" fill="none" stroke-linecap="round"/></g>
+  <circle cx="172" cy="238" r="4" fill="#3b2410"/><circle cx="188" cy="238" r="4" fill="#3b2410"/>
+  <path d="M300 340 l30 -50 l30 50z" fill="#e05252"/><rect x="294" y="336" width="72" height="14" rx="7" fill="#fff"/><circle cx="330" cy="288" r="8" fill="#fff"/></svg>
+ghiceste:
+  intrebare: "Asculți o poveste și auzi un cuvânt pe care nu-l înțelegi. Ce faci?"
+  variante: "a) întrerup imediat și strig: „Ce-i aia?” · b) aștept să termine, apoi cer lămuriri politicos · c) mă gândesc la altceva până se termină"
+  raspuns: |
+    **b)** Un bun ascultător **nu întrerupe**, dar nici nu rămâne cu întrebarea nelămurită: la final **solicită lămuriri**, politicos: *„Puteți să-mi spuneți, vă rog, ce înseamnă…?”*
+laborator_start: nu
+sectiuni:
+- id: asculta
+  titlu: "Ascultă povestea"
+  toc: Ascultă
+  md: |
+    Ascultă cu atenție povestea despre calculatorul lui Moș Crăciun. Dacă dispozitivul tău nu are voce, citește textul.
+
+    [[lab asculta]]
+
+    [[mini]]
+- id: ordinea
+  titlu: "Ce s-a întâmplat mai întâi?"
+  toc: Ordinea
+  md: |
+    :::ordine Pune în ordine întâmplările din poveste
+    intrebare: Mută cartonașele în ordinea în care s-au petrecut lucrurile.
+    - Moșul și zâna Bițica scriu lista cu daruri la calculator. | Așa începe povestea.
+    - Motanul Pufan se plimbă pe tastatură. | Moșul plecase să hrănească renii.
+    - Spiridușii împachetează darurile după lista amestecată. | Nimeni nu observase încurcătura.
+    - Moșul vede încurcătura și o cheamă pe zână. | Copiii din deșert ar fi primit schiuri!
+    - Zâna pune o parolă la calculator. | Ca nimeni să nu mai schimbe lista.
+    :::
+
+    O poveste bine ascultată se poate povesti **în ordine**: ce s-a întâmplat la început, apoi, la sfârșit. Asta te ajută și când scrii.
+
+    [[mini]]
+- id: parola
+  titlu: "Parola secretă"
+  toc: Parola
+  md: |
+    Parola calculatorului e o **formulă de solicitare** pe care o folosim când vrem să arătăm respect. Ai doar câteva litere:
+
+    :::rezolvat Exemplu rezolvat: F _ Ț _ &nbsp; _ M _ _ _ L, &nbsp; P _ _ _ _ _ &nbsp; S _ &nbsp; Î _ _ &nbsp; S _ _ N _ _ _ …
+    Descoperim parola literă cu literă.
+    - Primul cuvânt, F _ Ț _, ca în „___ amabil!”: **FIȚI**.
+    - Al doilea, _ M _ _ _ L: **AMABIL**. Formula de început „Fiți amabil!” o știi din lecția despre discuții.
+    - Urmează P _ _ _ _ _ S _ Î _ _: **PUTEȚI SĂ ÎMI**.
+    - Ultimul, S _ _ N _ _ _: **SPUNEȚI**. Parola: **Fiți amabil, puteți să îmi spuneți…**
+    :::
+
+    :::randul Rândul tău: o parolă nouă
+    Zâna a pus o a doua parolă: o formulă de **încheiere** a dialogului. M _ L Ț _ M _ S C. Scrie cuvântul.
+    raspuns: mulțumesc
+    indiciu: Îl spui după ce cineva te-a ajutat.
+    rezolvare: **MULȚUMESC**: o formulă de încheiere a dialogului.
+    :::
+
+    [[mini]]
+- id: ascultator
+  titlu: "Cum arată un bun ascultător"
+  toc: Ascultătorul
+  md: |
+    Când asculți pe cineva (o poveste, un coleg, la telefon), ești **partener de dialog**. Un bun partener:
+
+    :::cards
+    **Nu întrerupe** îl lasă pe vorbitor să termine.
+    **E atent** la ce spune vorbitorul.
+    **Privește vorbitorul** aprobă din cap și îl încurajează să continue.
+    **Cere lămuriri** când nu înțelege: *Cum adică? Poți să repeți?*
+    **Își spune părerea politicos** *Eu cred că…*
+    :::
+
+    :::ro Telefonul Copilului
+    În România există **116 111**, „Telefonul Copilului”, un număr gratuit unde copiii pot vorbi cu cineva care îi ascultă cu atenție, atunci când au o problemă. Numărul e scris și la începutul manualului tău.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Când asculți o poveste, reții **personajele** și **ordinea** întâmplărilor."
+- "O **formulă de solicitare** arată respect: *Fiți amabil, puteți să îmi spuneți…*"
+- "Un bun ascultător **nu întrerupe** vorbitorul și e **atent** la el."
+- "Când nu înțelegi, **soliciți lămuriri** politicos: *Poți să repeți?*"
+- "Îți spui **părerea** politicos: *Eu cred că…*"
+greseli:
+- ["Când nu înțeleg, întrerup imediat.", "Aștept să termine vorbitorul, apoi cer lămuriri politicos."]
+- ["Un bun ascultător se uită pe geam.", "Un bun ascultător **privește vorbitorul** și îl încurajează."]
+glosar:
+- [parolă, "cuvânt secret care deschide ceva, de exemplu un calculator"]
+- [partener de dialog, "persoana cu care vorbești și pe care o asculți"]
+- [lămurire, "explicație care te ajută să înțelegi"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a IV-a (Intuitext, 2021), Unitatea 5, „Ascultăm și comunicăm” și „Autoevaluare” (Exersăm, corectăm, progresăm). Povestea cu motanul Pufan este scrisă de noi, pe tema din manual."
+- "[Telefonul Copilului 116111 România](https://childhelplineinternational.org/romania-telefonul-copilului-116111-romania/) (Child Helpline International): linia gratuită pentru copii din România."
+linkuri_subsol:
+- [invitatia.html, "Lecția anterioară: Invitația"]
+- [primim-si-daruim.html, "Lecția următoare: Recapitulare, Primim și dăruim"]
+intrebari:
+- {id: "iv5g-m1", at: asculta, sec: asculta, t: mcq, q: "În poveste, cine amestecă lista cu daruri a Moșului?", o: ["zâna Bițica", "un spiriduș grăbit", "motanul Pufan", "un ren"], a: 2, e: "Motanul s-a plimbat pe tastatură."}
+- {id: "iv5g-m2", at: ordinea, sec: ordinea, t: tf, q: "În poveste, zâna a pus parola înainte ca motanul să amestece lista.", a: false, e: "Parola a venit **după** încurcătură, ca să nu se mai întâmple."}
+- {id: "iv5g-m3", at: parola, sec: parola, t: mcq, q: "„Fiți amabil, puteți să îmi spuneți…” este o formulă de:", o: ["încheiere a discuției", "solicitare politicoasă", "ceartă între prieteni", "salut la plecare"], a: 1, e: "Ceri ceva, cu respect."}
+- {id: "iv5g-m4", at: ascultator, sec: ascultator, t: tf, q: "Un bun ascultător îl privește pe vorbitor și nu îl întrerupe.", a: true, e: "Așa arăți că ești atent."}
+- {id: "iv5g-1", at: final, sec: ascultator, t: mcq, q: "Ce face un bun partener de dialog când nu înțelege ceva?", o: ["pleacă", "solicită lămuriri", "râde", "schimbă subiectul"], a: 1, e: "„Cum adică? Poți să repeți?”"}
+- {id: "iv5g-2", at: final, sec: ascultator, t: tf, q: "Un bun ascultător vorbește în același timp cu celălalt.", a: false, e: "Nu întrerupe și nu vorbește peste vorbitor."}
+- {id: "iv5g-3", at: final, sec: parola, t: match, q: "Potrivește formula cu momentul discuției.", pairs: [["Fiți amabil!", "început"], ["Poți să repeți?", "continuare"], ["Mulțumesc!", "sfârșit"]], e: "Formulele de inițiere, menținere și încheiere."}
+- {id: "iv5g-4", at: final, sec: ascultator, t: mcq, q: "Care propoziție arată că îți spui părerea politicos?", o: ["„Taci, nu știi nimic!”", "„Eu cred că zâna a avut o idee bună.”", "„Asta e o prostie!”", "„Nu mă interesează.”"], a: 1, e: "„Eu cred că…” e o formulă politicoasă."}
+- {id: "iv5g-5", at: final, sec: ordinea, t: tf, q: "O poveste bine ascultată se poate povesti în ordinea întâmplărilor.", a: true, e: "Început, apoi, la sfârșit."}
+- {id: "iv5g-6", at: final, sec: ascultator, t: mcq, q: "Ce NU face un bun ascultător?", o: ["privește vorbitorul", "aprobă din cap", "cere lămuriri la final", "se joacă pe telefon"], a: 3, e: "Când asculți, ești atent la vorbitor."}
+- {id: "iv5g-7", at: final, sec: parola, t: fill, q: "„Pe ___!” și „Drum ___!” sunt formule de încheiere a dialogului.", a: ["curând", "bun"], o: ["curând", "bun", "amabil", "rog"], e: "Pe curând! Drum bun!"}

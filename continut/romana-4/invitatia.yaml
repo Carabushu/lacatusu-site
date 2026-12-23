@@ -1,0 +1,131 @@
+slug: invitatia
+titlu: "Invitația"
+eticheta: "Limba română · Unitatea 5 · Lecția 6 din 7"
+intrebare: "Ce scrii pe un plic ca să ajungă exact la cine trebuie?"
+intro: "Afli ce este o invitație, ce informații nu au voie să lipsească din ea și ce date scrii pe fața și pe spatele plicului."
+durata: cam 20 de minute
+descriere: "Invitația pentru clasa a IV-a: ce este, ce conține (cine invită, evenimentul, data, locul, programul), cum se completează plicul (destinatar pe față, expeditor pe spate), cu model și joc."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un plic cu o invitație care iese din el și o inimioară">
+  <rect x="60" y="170" width="280" height="170" rx="10" fill="#fff"/>
+  <rect x="95" y="80" width="210" height="170" rx="8" fill="#fff6d6" stroke="#e0a030" stroke-width="4"/>
+  <path d="M130 120 h140 M130 150 h140 M130 180 h100" stroke="#1e6b3a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M60 180 L200 270 L340 180 V340 H60Z" fill="#f4ecd8"/><path d="M60 340 L170 250 M340 340 L230 250" stroke="#d8c9a6" stroke-width="4"/>
+  <path d="M200 300 c-20 -26 -54 -6 -34 22 l34 30 l34 -30 c20 -28 -14 -48 -34 -22z" fill="#e05252"/>
+  <rect x="285" y="190" width="40" height="46" rx="3" fill="#8ec5e8" stroke="#5d6d7e" stroke-width="3" stroke-dasharray="5 3"/></svg>
+ghiceste:
+  intrebare: "Primești un bilet pe care scrie doar: „Te invităm la serbarea de Crăciun!”. Ce informație importantă lipsește?"
+  variante: "a) culoarea hârtiei · b) câți copii sunt în clasă · c) când și unde are loc serbarea"
+  raspuns: |
+    **c)** Fără **dată**, **oră** și **loc**, invitatul nu știe când și unde să vină! O invitație bună spune și **cine** invită și **la ce** eveniment.
+laborator_start: parti
+sectiuni:
+- id: ce-este
+  titlu: "Ce este o invitație?"
+  toc: Ce este?
+  md: |
+    O **invitație** este un text prin care o persoană este îndemnată să **participe la un eveniment**: o zi de naștere, o serbare școlară, o manifestare culturală sau sportivă.
+
+    Citește invitația de mai jos și atinge părțile subliniate:
+
+    [[lab parti]]
+
+    O invitație **conține**:
+
+    :::cards
+    **Cine invită** persoana sau grupul care face invitația
+    **Evenimentul** denumirea lui: *serbarea de Crăciun „Dăruim și primim”*
+    **Data și locul** ziua, ora și unde are loc
+    **Programul** (uneori) ce se va întâmpla: colinde, scenetă, daruri
+    :::
+
+    Invitația se scrie **îngrijit**, de mână sau la calculator, de obicei pe **hârtie mai groasă**, și se poate decora.
+
+    [[mini]]
+- id: lipsa
+  titlu: "Detectivul de invitații"
+  toc: Ce lipsește?
+  md: |
+    Fiecare invitație de mai jos are o problemă: îi lipsește ceva important. Găsește ce!
+
+    [[lab lipsa]]
+
+    [[mini]]
+- id: plicul
+  titlu: "Plicul: destinatar și expeditor"
+  toc: Plicul
+  md: |
+    Invitația se trimite adesea într-un **plic**. Pe plic sunt două persoane importante:
+
+    :::cards
+    **Destinatarul** cel care **primește** invitația. Datele lui se scriu pe **fața** plicului.
+    **Expeditorul** cel care **trimite** invitația. Datele lui se scriu pe **spatele** plicului.
+    :::
+
+    Pentru fiecare scrii **numele și prenumele** (sau numele grupului) și **adresa completă**: strada, numărul, blocul și apartamentul (dacă e cazul), localitatea, județul, **codul poștal**. Datele se scriu corect și clar, de preferat cu **litere mari de tipar**.
+
+    :::sortare Fața sau spatele plicului?
+    nota: Exemplu inventat: clasa a IV-a trimite o invitație doamnei Elena Popa.
+    cutii: pe față (destinatar) | pe spate (expeditor)
+    - ELENA POPA | 1 | Ea primește invitația: e destinatarul.
+    - STR. CIREȘILOR NR. 3, ORAȘUL SOARELUI | 1 | Adresa unde ajunge invitația.
+    - ELEVII CLASEI A IV-A | 2 | Ei trimit invitația: sunt expeditorul.
+    - ȘCOALA GIMNAZIALĂ NR. 1, SATUL VALEA VERDE | 2 | Adresa celor care trimit.
+    :::
+
+    :::rezolvat Exemplu rezolvat: o invitație completă
+    Scriem o invitație pentru doamna bibliotecară, cu toate părțile.
+    - Formula de adresare: *Stimată doamnă bibliotecară,*
+    - **Cine invită** și **la ce**: *Elevii clasei a IV-a vă invită la serbarea de Crăciun „Dăruim și primim”.*
+    - **Data, ora și locul**: *Serbarea va avea loc vineri, 20 decembrie, la ora 17.00, în sala de festivități a școlii.*
+    - **Programul** (opțional): *Vă așteptăm cu colinde, o scenetă și un brad cu daruri!*
+    :::
+
+    :::randul Rândul tău: unde scrii expeditorul?
+    Pe ce parte a plicului scrii numele și adresa celui care trimite invitația? Scrie un cuvânt: față sau spate.
+    raspuns: spate / pe spate / spatele / spatele plicului
+    indiciu: Cel care trimite este expeditorul.
+    rezolvare: Datele **expeditorului** se scriu pe **spatele** plicului; pe față stau datele destinatarului.
+    :::
+
+    :::ro Codul poștal
+    În România, codul poștal are **6 cifre** și arată exact zona în care ajunge scrisoarea. Îl afli pe site-ul Poștei Române.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Invitația** este un text prin care cineva este îndemnat să participe la un **eveniment**."
+- "Conține: **cine invită**, denumirea **evenimentului**, **data** și **locul** (uneori și programul)."
+- "Se scrie **îngrijit**, de mână sau la calculator, pe hârtie mai groasă."
+- "Pe **fața** plicului scrii datele **destinatarului** (cine primește)."
+- "Pe **spatele** plicului scrii datele **expeditorului** (cine trimite)."
+- "Adresa completă: strada, numărul, localitatea, județul, **codul poștal**; scrii clar, cu litere mari de tipar."
+greseli:
+- ["Destinatarul este cel care trimite plicul.", "Destinatarul **primește** plicul; cel care trimite este **expeditorul**."]
+- ["Invitația nu trebuie să aibă dată.", "Fără **dată**, **oră** și **loc**, invitatul nu știe când și unde să vină."]
+- ["Datele expeditorului se scriu pe fața plicului.", "Se scriu pe **spatele** plicului."]
+glosar:
+- [invitație, "text prin care chemi pe cineva la un eveniment"]
+- [eveniment, "întâmplare importantă: serbare, zi de naștere, concurs"]
+- [destinatar, "persoana care primește scrisoarea sau invitația"]
+- [expeditor, "persoana care trimite scrisoarea sau invitația"]
+- [cod poștal, "număr care arată zona unde ajunge scrisoarea"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a IV-a (Intuitext, 2021), Unitatea 5, lecția „Invitația”. Invitațiile și adresele din lecție sunt inventate de noi."
+- "[Poșta Română: coduri poștale](https://www.posta-romana.ro/): codul poștal din România are 6 cifre."
+linkuri_subsol:
+- [pronumele-persoana.html, "Lecția anterioară: Persoana pronumelui personal"]
+- [parola-mosului.html, "Lecția următoare: Ascultăm și comunicăm"]
+intrebari:
+- {id: "iv5f-m1", at: ce-este, sec: ce-este, t: mcq, q: "Ce este invitația?", o: ["un text care îndeamnă la un eveniment", "o poveste cu personaje", "o listă de cumpărături", "o poezie despre iarnă"], a: 0, e: "Prin invitație chemi pe cineva la un eveniment."}
+- {id: "iv5f-m2", at: ce-este, sec: ce-este, t: tf, q: "Programul evenimentului apare în toate invitațiile.", a: false, e: "Programul apare **uneori**; cine invită, evenimentul, data și locul nu lipsesc."}
+- {id: "iv5f-m3", at: lipsa, sec: ce-este, t: mcq, q: "„Elevii clasei a IV-a vă invită la serbare, vineri, la ora 17.” Ce lipsește?", o: ["cine invită", "locul", "ziua", "ora"], a: 1, e: "Nu se spune unde are loc serbarea."}
+- {id: "iv5f-m4", at: plicul, sec: plicul, t: mcq, q: "Cine este destinatarul?", o: ["poștașul", "cel care scrie invitația", "cel care primește invitația", "cel care trimite invitația"], a: 2, e: "Destinatarul primește."}
+- {id: "iv5f-m5", at: plicul, sec: plicul, t: tf, q: "Datele destinatarului se scriu pe fața plicului.", a: true, e: "Pe spate stau datele expeditorului."}
+- {id: "iv5f-1", at: final, sec: ce-este, t: fill, q: "Invitația conține cine invită, denumirea ___, data și ___.", a: ["evenimentului", "locul"], o: ["evenimentului", "locul", "vremea", "prețul"], e: "Cine, ce eveniment, când și unde."}
+- {id: "iv5f-2", at: final, sec: plicul, t: match, q: "Potrivește.", pairs: [["destinatarul", "primește invitația"], ["expeditorul", "trimite invitația"], ["codul poștal", "arată zona adresei"]], e: "Destinatar = primește; expeditor = trimite."}
+- {id: "iv5f-3", at: final, sec: plicul, t: mcq, q: "Unde scrii datele expeditorului?", o: ["pe fața plicului", "pe spatele plicului", "în interiorul invitației", "nicăieri"], a: 1, e: "Pe spatele plicului."}
+- {id: "iv5f-4", at: final, sec: ce-este, t: tf, q: "Invitația se scrie îngrijit, de obicei pe hârtie mai groasă.", a: true, e: "Arată respect față de invitat."}
+- {id: "iv5f-5", at: final, sec: ce-este, t: mcq, q: "Care este un eveniment la care poți trimite o invitație?", o: ["o zi de naștere", "o temă pentru acasă", "o furtună", "o regulă de gramatică"], a: 0, e: "Zile de naștere, serbări, concursuri, spectacole."}
+- {id: "iv5f-6", at: final, sec: plicul, t: mcq, q: "Cum se recomandă să scrii datele pe plic?", o: ["cu creionul, mărunt", "cu litere de mână înclinate", "cu litere mari de tipar", "doar cu cifre"], a: 2, e: "Ca poștașul să le citească ușor."}
+- {id: "iv5f-7", at: final, sec: lipsa, t: tf, q: "„Te invit la ziua mea!” este o invitație completă.", a: false, e: "Lipsesc data, ora și locul."}
