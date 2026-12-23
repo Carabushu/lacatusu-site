@@ -1,0 +1,116 @@
+slug: experiences-en-cours
+titlu: "Demander et donner des informations sur une expérience en cours"
+eticheta: "Limba franceză · Unitatea 6 · Lecția 2 din 11"
+intrebare: "Cum povestești, în franceză, ce experiență trăiești acum: ce faci, de când și ce simți?"
+intro: "Rubrica *Je pratique*: cum **întrebi și spui informații despre o experiență în curs** (*Depuis quand ?*, *Pourquoi ?*, *Qu'est-ce que cela t'apporte ?*), cum **exprimi ce simți** (agréable / désagréable) și cum înțelegi un anunț de **adopție simbolică** a unui animal."
+durata: cam 20 de minute
+descriere: "Cum vorbești în franceză despre o experiență în curs, clasa a VII-a: depuis quand, pourquoi, qu’est-ce que tu fais, je me sens utile, ça me fait plaisir, cu exerciții și adopția simbolică a unui animal."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🐕</text><text x="290" y="150" font-size="90" text-anchor="middle">🐾</text><text x="110" y="300" font-size="90" text-anchor="middle">🙂</text><text x="290" y="300" font-size="90" text-anchor="middle">🐼</text></svg>
+ghiceste:
+  intrebare: "Cum întrebi „De când faci asta?”"
+  variante: "a) Depuis quand tu fais ça ? · b) Pour quand tu fais ça ? · c) Depuis qui tu fais ça ?"
+  raspuns: |
+    **a) Depuis quand tu fais ça ?** *Depuis* = de când. Răspunsul: *depuis septembre, depuis un an, depuis 2023*.
+sectiuni:
+- id: questions
+  titlu: "Les questions"
+  toc: Întrebările
+  md: |
+    Imaginează-ți că Maya e **voluntară la un adăpost pentru animale** (*un refuge*). Iată interviul, cu cele cinci întrebări de bază:
+
+    | Întrebarea | Un răspuns posibil |
+    |---|---|
+    | *De quelle expérience s'agit-il ?* (Despre ce experiență e vorba?) | *Je suis volontaire dans un refuge pour chiens.* |
+    | *Qu'est-ce que tu fais exactement ?* | *Je nettoie les cages et je promène les chiens.* |
+    | *Depuis quand tu fais ça ?* | *Depuis septembre. / Depuis un an.* |
+    | *Pourquoi tu fais ça ?* | *Parce que j'adore les animaux.* |
+    | *Qu'est-ce que cette expérience t'apporte ?* | *Je me sens utile.* |
+
+    **Atenție:** *depuis* + un moment sau o durată = „de când” (*depuis 2024, depuis deux mois*); *pourquoi* → *parce que* (pentru că).
+
+    [[lab experience]]
+
+    [[mini]]
+- id: sentiments
+  titlu: "Ce que cela t'apporte"
+  toc: Ce îți aduce
+  md: |
+    Ca să spui ce simți, alegi expresii pozitive sau negative:
+
+    :::cards
+    **expérience agréable** *Je me sens utile. J'éprouve de la joie. Ça me fait plaisir ! Ça me plaît ! C'est extraordinaire / fantastique / magnifique.*
+    **expérience désagréable** *Cette expérience ne m'apporte rien. C'est sans intérêt.*
+    :::
+
+    *Ça me fait plaisir* = îmi face plăcere; *Ça me plaît* = îmi place; *je me sens utile* = mă simt util.
+
+    :::rezolvat Exemplu rezolvat: pune întrebarea potrivită
+    Răspunsul este: *Cela fait déjà un an que je m'occupe des animaux.* Care întrebare se potrivește?
+    - Răspunsul spune **de cât timp**: *un an*.
+    - Întrebarea despre timp este *Depuis quand tu fais ça ?*
+    - Deci: ***Depuis quand* tu fais ça ?** (nu *Pourquoi*, care cere un motiv).
+    :::
+
+    :::randul Rândul tău: ce întrebare?
+    Răspunsul este *Parce que j'adore les animaux.* Care e cuvântul interogativ (un singur cuvânt) cu care începe întrebarea?
+    raspuns: pourquoi
+    indiciu: *Parce que* introduce un motiv.
+    rezolvare: Răspunsul cu *parce que* răspunde la ***Pourquoi*** tu fais ça ?
+    :::
+
+    [[mini]]
+- id: adoption
+  titlu: "L'adoption symbolique"
+  toc: Adopția simbolică
+  md: |
+    Un anunț de tip WWF (rescris de noi): **adopția simbolică** înseamnă să **sprijini protejarea unui animal sălbatic** printr-o donație regulată. Nu iei animalul acasă! Primești, de obicei, un **kit**: o jucărie de pluș, un certificat, un poster cu specia și un bon de adopție.
+
+    Cuvinte utile: *parrainer* (a fi „naș/nașă” al unui animal, a-l sprijini), *un don* (o donație), *le braconnage* (braconajul), *protéger* (a proteja), *une espèce* (o specie), *sauvage* (sălbatic).
+
+    Întrebările anunțului: *De quel événement s'agit-il ?* (adopția simbolică) · *En quoi consiste-t-il ?* (donații regulate pentru protejarea animalului) · *Pourquoi l'association l'organise-t-elle ?* (ca să **sensibilizeze** oamenii și să protejeze viața sălbatică).
+
+    :::box Atenție
+    Manualul spune că în Franța poți alege între elefant, tigru, panda, cimpanzeu sau urs polar. Ofertele organizațiilor se schimbă de la an la an, deci verifică pe site-ul lor ce animale sunt disponibile. La test răspunzi după anunțul din manual. Adopția simbolică nu te face proprietarul animalului: banii merg la protejarea speciei și a habitatului ei.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Interviul: **De quelle expérience s'agit-il ?** / **Qu'est-ce que tu fais ?** / **Depuis quand ?** / **Pourquoi ?** / **Qu'est-ce que cela t'apporte ?**"
+- "**Depuis** + moment sau durată = de când (*depuis septembre*, *depuis un an*)."
+- "**Pourquoi** ? → **parce que** (pentru că)."
+- "Experiență plăcută: **je me sens utile, ça me fait plaisir, c'est magnifique**; neplăcută: **ça ne m'apporte rien, c'est sans intérêt**."
+- "Adopția simbolică = **sprijin prin donații** pentru un animal sălbatic (**un kit**, **un certificat**)."
+greseli:
+- ["Pour quoi tu fais ça ?", "***Pourquoi** tu fais ça ?* (un singur cuvânt)"]
+- ["Depuis quand tu as fait ça ?", "*Depuis quand tu **fais** ça ?* (prezent: continuă și azi)"]
+- ["Parce tu aimes.", "*Parce **que** tu aimes.*"]
+- ["Je sens utile.", "*Je **me** sens utile.*"]
+glosar:
+- ["une expérience", "o experiență"]
+- ["un refuge", "un adăpost (pentru animale)"]
+- ["depuis quand", "de când"]
+- ["parce que", "pentru că"]
+- ["je me sens utile", "mă simt util"]
+- ["ça me fait plaisir", "îmi face plăcere"]
+- ["l'adoption symbolique", "adopția simbolică"]
+- ["le braconnage", "braconajul"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 6, „Je pratique : Demander / donner des informations sur des expériences en cours”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+- "[WWF France](https://www.wwf.fr/): organizație care protejează natura și oferă adopții simbolice; ofertele se schimbă, verifică pe site."
+linkuri_subsol:
+- ["au-zoo.html", "Lecția anterioară: Au zoo"]
+- ["animaux-sauvages.html", "Lecția următoare: Les animaux sauvages"]
+intrebari:
+- {"id": "f6b-m1", "at": "questions", "sec": "questions", "t": "mcq", "q": "„___ quand tu fais ça ?” (de când)", "o": ["Pour", "Depuis", "Parce", "Dans"], "a": 1, "e": "Depuis quand = de când."}
+- {"id": "f6b-m2", "at": "questions", "sec": "questions", "t": "mcq", "q": "Răspunsul „Parce que j'adore les animaux” răspunde la:", "o": ["Qui ?", "Pourquoi ?", "Où ?", "Combien ?"], "a": 1, "e": "Parce que = motiv."}
+- {"id": "f6b-m3", "at": "sentiments", "sec": "sentiments", "t": "mcq", "q": "Care expresie spune că experiența e plăcută?", "o": ["C'est sans intérêt.", "Ça me fait plaisir !", "Ça ne m'apporte rien.", "Je n'aime pas."], "a": 1, "e": "Ça me fait plaisir."}
+- {"id": "f6b-m4", "at": "adoption", "sec": "adoption", "t": "tf", "q": "Adopția simbolică înseamnă să iei animalul acasă.", "a": false, "e": "Sprijini animalul prin donații, el rămâne în natură."}
+- {"id": "f6b-1", "at": "final", "sec": "questions", "t": "mcq", "q": "Cum întrebi ce face cineva exact?", "o": ["Qu'est-ce que tu fais exactement ?", "Où tu fais ?", "Qui fait ça ?", "Quand tu es ?"], "a": 0, "e": "Qu'est-ce que tu fais exactement ?"}
+- {"id": "f6b-2", "at": "final", "sec": "questions", "t": "mcq", "q": "„Depuis ___ an.” (de un an)", "o": ["un", "le", "de", "par"], "a": 0, "e": "Depuis un an."}
+- {"id": "f6b-3", "at": "final", "sec": "questions", "t": "match", "q": "Asociază întrebarea cu răspunsul.", "pairs": [["Depuis quand ?", "Depuis un an."], ["Pourquoi ?", "Parce que j'adore ça."], ["Qu'est-ce que tu fais ?", "Je promène les chiens."]], "e": "Întrebare și răspuns."}
+- {"id": "f6b-4", "at": "final", "sec": "sentiments", "t": "mcq", "q": "Cum spui „Mă simt util”?", "o": ["Je me sens utile.", "Je sens utile.", "Je suis sentir utile.", "Moi utile."], "a": 0, "e": "Se sentir: je me sens."}
+- {"id": "f6b-5", "at": "final", "sec": "sentiments", "t": "tf", "q": "„C'est sans intérêt” exprimă o experiență plăcută.", "a": false, "e": "Sans intérêt = fără interes, neplăcută."}
+- {"id": "f6b-6", "at": "final", "sec": "adoption", "t": "mcq", "q": "Ce primești de obicei într-un kit de adopție?", "o": ["un certificat și un poster", "un animal viu", "un bilet de avion", "o mașină"], "a": 0, "e": "Pluș, certificat, poster, bon."}
+- {"id": "f6b-7", "at": "final", "sec": "adoption", "t": "mcq", "q": "„Le braconnage” înseamnă:", "o": ["braconajul", "bucătăria", "balconul", "poluarea"], "a": 0, "e": "Braconajul."}
+- {"id": "f6b-8", "at": "final", "sec": "questions", "t": "tf", "q": "Cu „depuis” vorbești despre ceva care a început în trecut și continuă și acum.", "a": true, "e": "Depuis + prezent: Je fais ça depuis un an."}

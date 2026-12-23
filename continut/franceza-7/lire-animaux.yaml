@@ -1,0 +1,116 @@
+slug: lire-animaux
+titlu: "Je lis et je comprends : le renard, l'enfant et les animaux en danger"
+eticheta: "Limba franceză · Unitatea 6 · Lecția 9 din 11"
+intrebare: "O fetiță și o vulpe: poți fi prieten cu un animal sălbatic? Și ce se întâmplă cu animalele în pericol?"
+intro: "Rubrica *Je lis et je comprends*: două texte despre natură. **A**: filmul *Le Renard et l'Enfant*. **B**: animalele **amenințate cu dispariția**, cauzele și soluțiile. Înveți să **cauți răspunsul în text** (vrai / faux, cine, ce, cum)."
+durata: cam 20 de minute
+descriere: "Lectură în franceză, clasa a VII-a: Le Renard et l’Enfant (film de Luc Jacquet) și animalele în pericol, cauze și soluții, cu întrebări vrai / faux și vocabular."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🦊</text><text x="290" y="150" font-size="90" text-anchor="middle">👧</text><text x="110" y="300" font-size="90" text-anchor="middle">🐯</text><text x="290" y="300" font-size="90" text-anchor="middle">🌍</text></svg>
+ghiceste:
+  intrebare: "Cine a regizat filmul „Le Renard et l’Enfant” (2007)?"
+  variante: "a) Luc Jacquet · b) Luc Besson · c) Michel Ocelot"
+  raspuns: |
+    **a) Luc Jacquet.** Regizorul francez a făcut și documentarul *La Marche de l'empereur* (2005) despre pinguinii imperiali. Filmul cu fetița și vulpea a fost filmat în munții Jura.
+sectiuni:
+- id: texte-a
+  titlu: "Texte A : Le renard et l'enfant"
+  toc: Textul A
+  md: |
+    Un rezumat scris de noi (cu cuvinte simple, ca să te antrenezi):
+
+    *Une petite fille de dix ans vit près d'une forêt. Un matin d'automne, en allant à l'école, elle voit un renard. Elle s'approche pour l'observer, mais l'animal s'enfuit. Fascinée, elle retourne souvent dans la forêt. Au printemps, elle retrouve le renard. Peu à peu, l'animal et la fillette apprennent à se faire confiance.*
+
+    **Cuvinte noi:** *s'approcher* (a se apropia), *s'enfuir* (a fugi), *fasciné(e)* (fascinat), *peu à peu* (încet-încet), *s'apprivoiser* (a se îmblânzi, a deveni mai puțin sălbatic), *se faire confiance* (a avea încredere unul în altul).
+
+    **Despre film:** *Le Renard et l'Enfant* (2007), regizor **Luc Jacquet**; povestea se petrece în munții Jura (est-ul Franței). Tema: legătura dintre om, natură și animal; morala: să iubești un animal nu înseamnă să-l **ai**.
+
+    :::rezolvat Exemplu rezolvat: vrai ou faux ?
+    Afirmația: *La fille voit le renard dans la cour de récréation.*
+    - Caută în text unde vede fetița vulpea: *en allant à l'école*, lângă **pădure**.
+    - Nu e în curtea școlii.
+    - Afirmația e **falsă**. Corect: *Elle voit le renard près de la forêt.*
+    :::
+
+    :::randul Rândul tău: în ce anotimp o regăsește?
+    În ce anotimp (în franceză, un cuvânt) o regăsește fetița pe vulpe?
+    raspuns: printemps / au printemps
+    indiciu: Prima întâlnire a fost toamna; o regăsește în sezonul următor al naturii care se trezește.
+    rezolvare: *Au **printemps*** (primăvara), după toamna primei întâlniri.
+    :::
+
+    [[lab lire]]
+
+    [[mini]]
+- id: texte-b
+  titlu: "Texte B : les animaux en danger"
+  toc: Textul B
+  md: |
+    Al doilea text (scris de noi, după ideea manualului) spune că mulți animale iubite de copii (**tigrul, leul, elefantul, girafa, leopardul, ghepardul, ursul polar, lupul, gorila**) apar pe pungi de cereale sau pe tricouri, dar în natură **sunt în pericol**.
+
+    Cauzele: **l'homme** (omul) prin *la déforestation* (defrișarea), *le braconnage* (braconajul), *l'agriculture intensive* (agricultura intensivă) și *la pollution* (poluarea).
+
+    Soluții propuse: companiile care folosesc imaginea acestor animale ar trebui să **informeze publicul** și să **doneze o parte din bani** pentru protejarea lor.
+
+    :::test
+    Textul manualului spune că, după unii cercetători, în 10–50 de ani toate aceste animale vor dispărea din natură. Pentru test, răspunzi după text.
+    ---
+    Organizația internațională **IUCN** (Lista Roșie) clasifică specii, nu dă „date de dispariție”. Tigrul e clasificat „în pericol” (EN), leul „vulnerabil” (VU), iar lupul gri la nivel mondial „preocupare minimă” (LC). Un termen exact e mai bun decât o previziune: speciile *pot* fi salvate prin protejarea habitatului.
+    :::
+
+    [[mini]]
+- id: questions
+  titlu: "Les questions du manuel (refaites)"
+  toc: Întrebările
+  md: |
+    Cele patru întrebări de după textul B, cu răspunsuri-model:
+
+    | Întrebarea | Răspuns-model |
+    |---|---|
+    | *Quel est le problème dont parle le texte ?* | *Les animaux sauvages sont en danger.* |
+    | *Quels animaux sont menacés ?* | *Le tigre, le lion, l'éléphant, la girafe…* |
+    | *Qui les menace ? Par quelles actions ?* | *L'homme : déforestation, braconnage, pollution.* |
+    | *Quelles solutions proposent les chercheurs ?* | *Informer le public et donner de l'argent pour les protéger.* |
+
+    **Je m'exprime** (80–90 de cuvinte): ești de acord cu animalele în zoo? Plan: *Je pense que…* / *D'une part… d'autre part…* / *Pour finir…*
+
+    [[mini]]
+pe_scurt:
+- "Text A: o **fetiță** și o **vulpe**; **s'apprivoiser** = a se îmblânzi; film de **Luc Jacquet** (2007)."
+- "Text B: animale în pericol: **le tigre, le lion, l'éléphant, la girafe, l'ours polaire**."
+- "Cauze: **la déforestation, le braconnage, l'agriculture intensive, la pollution**."
+- "Soluții: **informer le public**, **donner de l'argent** pentru protecție."
+- "Răspunzi la **vrai / faux** căutând fraza din text."
+greseli:
+- ["La fille voit le renard à l'école.", "*Elle le voit près de la **forêt**.*"]
+- ["Les animaux sont en danger à cause des animaux.", "*À cause de **l'homme**.*"]
+- ["Le tigre est en bonne santé.", "Tigrul e **în pericol** (IUCN: EN)"]
+glosar:
+- ["s'approcher", "a se apropia"]
+- ["s'enfuir", "a fugi"]
+- ["s'apprivoiser", "a se îmblânzi"]
+- ["le braconnage", "braconajul"]
+- ["la déforestation", "defrișarea"]
+- ["menacé(e)", "amenințat"]
+- ["en danger", "în pericol"]
+- ["un chercheur", "un cercetător"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 6, „Je lis et je comprends”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+- "[The Fox and the Child](https://en.wikipedia.org/wiki/The_Fox_and_the_Child) (Wikipedia): film din 2007 regizat de Luc Jacquet, filmat în munții Jura."
+- "[Lista Roșie IUCN](https://www.iucnredlist.org/): clasificarea speciilor (tigru EN, leu VU, lup gri LC)."
+linkuri_subsol:
+- ["elision.html", "Lecția anterioară: Coin phonétique : l'élision"]
+- ["zoo-beauval.html", "Lecția următoare: Je m'informe : le zoo de Beauval"]
+intrebari:
+- {"id": "f6i-m1", "at": "texte-a", "sec": "texte-a", "t": "mcq", "q": "„S'enfuir” înseamnă:", "o": ["a fugi", "a se apropia", "a privi", "a mânca"], "a": 0, "e": "S'enfuir = a fugi."}
+- {"id": "f6i-m2", "at": "texte-a", "sec": "texte-a", "t": "tf", "q": "Fetița își petrece tot mai mult timp în pădure.", "a": true, "e": "Fascinată de vulpe."}
+- {"id": "f6i-m3", "at": "texte-b", "sec": "texte-b", "t": "mcq", "q": "Cine amenință animalele după text?", "o": ["l'homme", "les plantes", "le soleil", "la pluie"], "a": 0, "e": "Omul."}
+- {"id": "f6i-m4", "at": "questions", "sec": "questions", "t": "mcq", "q": "Ce soluție propun cercetătorii?", "o": ["Informer le public et donner de l'argent", "Fermer les zoos", "Chasser plus", "Rien"], "a": 0, "e": "Informare și donații."}
+- {"id": "f6i-1", "at": "final", "sec": "texte-a", "t": "mcq", "q": "„Le Renard et l'Enfant” este:", "o": ["un film", "o carte", "un joc", "o emisiune"], "a": 0, "e": "Film (2007)."}
+- {"id": "f6i-2", "at": "final", "sec": "texte-a", "t": "mcq", "q": "Cine a regizat filmul?", "o": ["Luc Jacquet", "Luc Besson", "Walt Disney", "Michel Ocelot"], "a": 0, "e": "Luc Jacquet."}
+- {"id": "f6i-3", "at": "final", "sec": "texte-a", "t": "mcq", "q": "„S'apprivoiser” înseamnă:", "o": ["a se îmblânzi", "a se speria", "a se ascunde", "a mânca"], "a": 0, "e": "A deveni mai puțin sălbatic."}
+- {"id": "f6i-4", "at": "final", "sec": "texte-a", "t": "tf", "q": "Prima întâlnire cu vulpea are loc vara.", "a": false, "e": "Toamna."}
+- {"id": "f6i-5", "at": "final", "sec": "texte-b", "t": "match", "q": "Asociază cauza cu traducerea.", "pairs": [["la déforestation", "defrișarea"], ["le braconnage", "braconajul"], ["la pollution", "poluarea"]], "e": "Cauze."}
+- {"id": "f6i-6", "at": "final", "sec": "texte-b", "t": "tf", "q": "Leul e clasificat „în pericol” (EN) de IUCN.", "a": false, "e": "Leul: vulnerabil (VU); tigrul: în pericol (EN)."}
+- {"id": "f6i-7", "at": "final", "sec": "texte-b", "t": "mcq", "q": "Care e un animal din lista de text B?", "o": ["le tigre", "le dauphin", "l'écureuil", "le hérisson"], "a": 0, "e": "Tigrul."}
+- {"id": "f6i-8", "at": "final", "sec": "questions", "t": "mcq", "q": "Cu ce expresie îți dai opinia?", "o": ["Je pense que…", "Je mange que…", "Je lis que…", "Je vois que de…"], "a": 0, "e": "Je pense que… = cred că…"}

@@ -1,0 +1,107 @@
+slug: verbe-savoir
+titlu: "Le présent du verbe « savoir »"
+eticheta: "Limba franceză · Unitatea 6 · Lecția 7 din 11"
+intrebare: "„Știu să înot” sau „Pot să înot”? Când spui *je sais* și când *je peux*?"
+intro: "Gramatică: **prezentul verbului *savoir*** (a ști): *je sais, tu sais, il sait, nous savons, vous savez, ils savent*, cu **infinitiv** (*savoir nager*), cu **ce** (*je sais que…*), **negația** și **întrebarea**."
+durata: cam 20 de minute
+descriere: "Prezentul verbului savoir în franceză, clasa a VII-a: je sais, tu sais, il sait, nous savons, vous savez, ils savent, savoir + infinitiv, forma negativă și interogativă, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🧠</text><text x="290" y="150" font-size="90" text-anchor="middle">🏊</text><text x="110" y="300" font-size="90" text-anchor="middle">🎸</text><text x="290" y="300" font-size="90" text-anchor="middle">♟️</text></svg>
+ghiceste:
+  intrebare: "Cum spui „Știu să cânt la chitară”?"
+  variante: "a) Je sais jouer de la guitare. · b) Je sait jouer de la guitare. · c) Je savons jouer de la guitare."
+  raspuns: |
+    **a) Je sais jouer de la guitare.** La *je* și *tu*: *sais*; la *il / elle / on*: *sait*; la *nous*: *savons*; la *vous*: *savez*; la *ils / elles*: *savent*.
+sectiuni:
+- id: conjugaison
+  titlu: "La conjugaison"
+  toc: Conjugarea
+  md: |
+    | Persoana | *savoir* | Exemplu |
+    |---|---|---|
+    | *je* | *sais* | *Je sais jouer aux échecs.* |
+    | *tu* | *sais* | *Tu sais quel temps il fait demain ?* |
+    | *il / elle / on* | *sait* | *Elle sait son métier.* |
+    | *nous* | *savons* | *Nous savons la leçon par cœur.* |
+    | *vous* | *savez* | *Vous savez parler espagnol ?* |
+    | *ils / elles* | *savent* | *Ils savent conduire une moto.* |
+
+    **Întrebare:** *Tu sais nager ?* = *Sais-tu nager ?* = *Est-ce que tu sais nager ?* **Negație:** *Tu **ne** sais **pas** nager.*
+
+    **Savoir + infinitiv** = a ști să (ai învățat): *Je sais nager.* **Savoir que…** = a ști că: *Je sais que tu aimes les animaux.* **Pouvoir** (lecția din U5) = a putea (ai voie / ai posibilitatea).
+
+    :::rezolvat Exemplu rezolvat: pune forma potrivită
+    Completează: *Il est tout petit, il ne ___ pas encore lire.*
+    - Subiectul: *il*. Forma lui *savoir* la *il* este *sait*.
+    - Propoziția e negativă: *il **ne** sait **pas***.
+    - Răspuns: *il ne **sait** pas encore lire* (încă nu știe să citească).
+    :::
+
+    :::randul Rândul tău: savoir
+    Completează: *Nous ___ que vous avez besoin d'aide.*
+    raspuns: savons
+    indiciu: La *nous* verbele din prezent au terminația *-ons*.
+    rezolvare: *Nous **savons** que vous avez besoin d'aide.* (*nous savons*).
+    :::
+
+    [[lab savoir]]
+
+    [[mini]]
+- id: negation
+  titlu: "Savoir ou pouvoir ?"
+  toc: Savoir sau pouvoir?
+  md: |
+    :::cards
+    **savoir** *Je **sais** nager.* = am învățat, știu cum se face.
+    **pouvoir** *Je **peux** nager.* = am voie sau posibilitatea acum (de pildă, piscina e deschisă).
+    :::
+
+    Joc: pune cuvintele în ordine.
+
+    :::ordine Pune cuvintele în ordine
+    mod: cuvinte
+    limba: fr
+    - Tu / ne / sais / pas / nager. || Negația se așază în jurul verbului: *ne … pas*. || Nu știi să înoți.
+    - Nous / savons / la / leçon. || *Nous savons*, apoi complementul. || Știm lecția.
+    - Vous / savez / parler / espagnol ? || *Vous savez* + infinitiv. || Știți să vorbiți spaniolă?
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**savoir**: **sais, sais, sait, savons, savez, savent**."
+- "**savoir + infinitiv** = a ști să: **Je sais nager.**"
+- "**savoir que** = a ști că; **savoir** + lucru învățat: **Il sait son métier.**"
+- "Negația: **ne sais pas**; întrebarea: **Sais-tu… ? / Est-ce que tu sais… ?**"
+- "**savoir** (știu cum) ≠ **pouvoir** (am voie / pot acum)."
+greseli:
+- ["Il sais.", "*Il **sait**.*"]
+- ["Nous sais.", "*Nous **savons**.*"]
+- ["Ils savons.", "*Ils **savent**.*"]
+- ["Je ne sais nager.", "*Je **ne** sais **pas** nager.*"]
+glosar:
+- ["savoir", "a ști"]
+- ["je sais", "știu"]
+- ["savoir nager", "a ști să înoți"]
+- ["savoir que…", "a ști că…"]
+- ["par cœur", "pe de rost"]
+- ["un métier", "o meserie"]
+- ["conduire", "a conduce"]
+- ["les échecs", "șahul"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 6, „Je m'entraîne en grammaire : Le présent du verbe SAVOIR”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["pronom-quoi.html", "Lecția anterioară: Le pronom interrogatif quoi"]
+- ["elision.html", "Lecția următoare: Coin phonétique : l'élision"]
+intrebari:
+- {"id": "f6g-m1", "at": "conjugaison", "sec": "conjugaison", "t": "mcq", "q": "„Il ___ nager.”", "o": ["sais", "sait", "savons", "savent"], "a": 1, "e": "Il sait."}
+- {"id": "f6g-m2", "at": "conjugaison", "sec": "conjugaison", "t": "mcq", "q": "„Nous ___ la leçon.”", "o": ["savons", "savez", "savent", "sait"], "a": 0, "e": "Nous savons."}
+- {"id": "f6g-m3", "at": "conjugaison", "sec": "conjugaison", "t": "mcq", "q": "„Ils ___ conduire.”", "o": ["savent", "savons", "sait", "sais"], "a": 0, "e": "Ils savent."}
+- {"id": "f6g-m4", "at": "negation", "sec": "negation", "t": "mcq", "q": "Care e corectă?", "o": ["Tu ne sais pas nager.", "Tu sais ne pas nager.", "Tu ne sais nager pas.", "Tu pas sais nager."], "a": 0, "e": "Ne sais pas."}
+- {"id": "f6g-1", "at": "final", "sec": "conjugaison", "t": "mcq", "q": "„Vous ___ parler espagnol ?”", "o": ["savez", "savons", "savent", "sait"], "a": 0, "e": "Vous savez."}
+- {"id": "f6g-2", "at": "final", "sec": "conjugaison", "t": "mcq", "q": "„Je ___ jouer aux échecs.”", "o": ["sais", "sait", "savent", "savez"], "a": 0, "e": "Je sais."}
+- {"id": "f6g-3", "at": "final", "sec": "conjugaison", "t": "tf", "q": "„Elle sais son métier” este corect.", "a": false, "e": "Elle sait."}
+- {"id": "f6g-4", "at": "final", "sec": "conjugaison", "t": "match", "q": "Asociază pronumele cu forma.", "pairs": [["je", "sais"], ["nous", "savons"], ["ils", "savent"], ["vous", "savez"]], "e": "Savoir."}
+- {"id": "f6g-5", "at": "final", "sec": "conjugaison", "t": "mcq", "q": "„Il est petit, il ne ___ pas encore lire.”", "o": ["sait", "sais", "savent", "savez"], "a": 0, "e": "Il ne sait pas."}
+- {"id": "f6g-6", "at": "final", "sec": "negation", "t": "mcq", "q": "„Știu să înot” se spune:", "o": ["Je sais nager.", "Je peux nager.", "Je suis nager.", "Je sait nager."], "a": 0, "e": "Je sais nager."}
+- {"id": "f6g-7", "at": "final", "sec": "negation", "t": "tf", "q": "„Savoir” înseamnă a ști că ai învățat ceva; „pouvoir” înseamnă a putea.", "a": true, "e": "Savoir ≠ pouvoir."}
+- {"id": "f6g-8", "at": "final", "sec": "negation", "t": "mcq", "q": "„___-tu nager ?” (întrebare cu inversiune)", "o": ["Sais", "Sait", "Savons", "Savent"], "a": 0, "e": "Sais-tu nager ?"}

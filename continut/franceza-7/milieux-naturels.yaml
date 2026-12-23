@@ -1,0 +1,123 @@
+slug: milieux-naturels
+titlu: "Les milieux naturels"
+eticheta: "Limba franceză · Unitatea 6 · Lecția 4 din 11"
+intrebare: "Unde trăiește fiecare animal: în pădure, în savană, pe banchiză sau în ocean?"
+intro: "Rubrica *Je découvre les mots* (2): **mediile naturale** (*la forêt, le lac, la banquise, l'océan*), **arborii și plantele** (*le chêne, le bouleau, le pin, la fougère, le champignon*) și unde trăiește fiecare animal."
+durata: cam 20 de minute
+descriere: "Mediile naturale în franceză, clasa a VII-a: la forêt, la mer, l’océan, le lac, la rivière, la banquise, le chêne, le bouleau, le pin, la fougère, animale după mediu, cu pronunție și joc de sortare."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🌲</text><text x="290" y="150" font-size="90" text-anchor="middle">🌊</text><text x="110" y="300" font-size="90" text-anchor="middle">🧊</text><text x="290" y="300" font-size="90" text-anchor="middle">🐿️</text></svg>
+ghiceste:
+  intrebare: "Ce e „la banquise”?"
+  variante: "a) un arbore · b) gheața mării, de la poli · c) un fel de pește"
+  raspuns: |
+    **b) gheața mării**, de la poli. Pe *la banquise* trăiesc, de exemplu, *l'ours polaire, le phoque, le morse*.
+sectiuni:
+- id: milieux
+  titlu: "Les milieux"
+  toc: Mediile
+  md: |
+    | Cuvântul | Română | Ce e |
+    |---|---|---|
+    | *la mer / l'océan* | marea / oceanul | **apă sărată** |
+    | *le lac* | lacul | **apă dulce** (aici: ca în manual) |
+    | *la rivière* | râul | **curs de apă** |
+    | *la forêt* | pădurea | teren acoperit de copaci |
+    | *la banquise* | banchiza | **gheață** |
+    | *la savane* | savana | câmpie cu iarbă și puțini copaci |
+    | *la jungle* | jungla | pădure tropicală deasă |
+
+    :::ro Jungla și savana
+    Cuvântul **junglă** a intrat în română din franceză (*jungle*), după DEX; **savană** vine tot din franceză (*savane*). În franceză, ambele sunt feminine: *la jungle, la savane*.
+    :::
+
+    [[lab milieux]]
+
+    [[mini]]
+- id: foret
+  titlu: "Dans la forêt"
+  toc: În pădure
+  md: |
+    În pădure găsești: **arbori** (*le chêne* = stejarul, *le bouleau* = mesteacănul, *le pin* = pinul), **plante** (*la fougère* = feriga, *le champignon* = ciuperca) și animale (*l'écureuil, le renard, le hérisson, le loup*). Părțile unui arbore: *la branche* (ramura), *le tronc* (trunchiul), *la feuille* (frunza), *le gland* (ghinda: fructul stejarului).
+
+    Un text scris de noi: *Samedi, Julie fait une promenade en **forêt**. Elle cueille des **champignons** près d'un **chêne**. Sur une **branche**, un **écureuil** mange des **noisettes**.*
+
+    :::rezolvat Exemplu rezolvat: ce arbore e?
+    *C'est un arbre qui produit des glands.* Care arbore e?
+    - *Un gland* e ghinda, fructul unui arbore bine cunoscut.
+    - Ghinda crește pe stejar.
+    - Răspuns: ***le chêne***.
+    :::
+
+    :::randul Rândul tău: ce e?
+    *C'est un grand arbre toujours vert.* (toujours vert = mereu verde). Care e arborele, între *le chêne, le bouleau, le pin*?
+    raspuns: pin / le pin
+    indiciu: Arborele cu ace care nu-și pierde frunzele iarna.
+    rezolvare: *C'est **le pin*** (rămâne verde tot anul). Stejarul face ghinde, iar mesteacănul are scoarța albă.
+    :::
+
+    [[mini]]
+- id: animaux
+  titlu: "Qui vit où ?"
+  toc: Cine trăiește unde?
+  md: |
+    Sortează animalele în mediul lor natural (în lecție, așa cum le grupează manualul):
+
+    :::sortare Pune fiecare animal în mediul lui
+    cutii: la forêt | la savane | la jungle | l'océan | la banquise
+    - l'écureuil | 1 | Veverița trăiește în pădure și urcă în copaci.
+    - le renard | 1 | Vulpea trăiește și în pădure.
+    - le hérisson | 1 | Ariciul trăiește în păduri și în grădini.
+    - le lion | 2 | Leul trăiește în savană.
+    - la girafe | 2 | Girafa trăiește în savană.
+    - le guépard | 2 | Ghepardul aleargă în savană.
+    - le tigre | 3 | Tigrul trăiește în junglă, după manual: „Dans la jungle il y a des tigres”.
+    - le singe | 3 | Maimuța trăiește în junglă și în pădurile tropicale.
+    - la baleine | 4 | Balena trăiește în ocean.
+    - le dauphin | 4 | Delfinul trăiește în ocean.
+    - le requin | 4 | Rechinul trăiește în ocean.
+    - l'ours polaire | 5 | Ursul polar trăiește pe banchiză.
+    - le phoque | 5 | Foca trăiește pe banchiză.
+    - le morse | 5 | Morsa trăiește pe banchiză.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Medii: **la mer / l'océan** (apă sărată), **le lac, la rivière** (apă dulce), **la forêt, la banquise** (gheață), **la savane, la jungle**."
+- "Arbori: **le chêne** (ghinde), **le bouleau** (scoarță albă), **le pin** (mereu verde)."
+- "Plante: **la fougère**, **le champignon**."
+- "Pădure: **l'écureuil, le renard, le hérisson, le loup**; savană: **le lion, la girafe**."
+- "Banchiză: **l'ours polaire, le phoque, le morse**; ocean: **la baleine, le dauphin, le requin**."
+greseli:
+- ["le banquise", "***la** banquise* (feminin)"]
+- ["un lion vit dans l'océan", "*Le lion vit dans **la savane***"]
+- ["le fougère", "***la** fougère*"]
+- ["les crocodiles vivent sur la banquise", "Crocodilii nu trăiesc pe gheață (fals)"]
+glosar:
+- ["la forêt", "pădurea"]
+- ["la banquise", "banchiza"]
+- ["le chêne", "stejarul"]
+- ["le bouleau", "mesteacănul"]
+- ["le pin", "pinul"]
+- ["la fougère", "feriga"]
+- ["le champignon", "ciuperca"]
+- ["le hérisson", "ariciul"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 6, „Je découvre les mots : Les milieux naturels”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+- "dexonline: [junglă](https://dexonline.ro/definitie/jungl%C4%83), [savană](https://dexonline.ro/definitie/savan%C4%83)."
+linkuri_subsol:
+- ["animaux-sauvages.html", "Lecția anterioară: Les animaux sauvages"]
+- ["pronoms-indefinis.html", "Lecția următoare: Les pronoms indéfinis"]
+intrebari:
+- {"id": "f6d-m1", "at": "milieux", "sec": "milieux", "t": "mcq", "q": "„La banquise” este:", "o": ["gheața mării", "pădurea", "un lac", "un arbore"], "a": 0, "e": "Banchiza."}
+- {"id": "f6d-m2", "at": "milieux", "sec": "milieux", "t": "mcq", "q": "Care mediu e apă sărată?", "o": ["le lac", "la rivière", "l'océan", "la forêt"], "a": 2, "e": "Oceanul."}
+- {"id": "f6d-m3", "at": "foret", "sec": "foret", "t": "mcq", "q": "Arborele care produce ghinde:", "o": ["le pin", "le bouleau", "le chêne", "la fougère"], "a": 2, "e": "Stejarul."}
+- {"id": "f6d-m4", "at": "animaux", "sec": "animaux", "t": "mcq", "q": "Ursul polar trăiește:", "o": ["în savană", "pe banchiză", "în junglă", "în pădure"], "a": 1, "e": "Pe banchiză."}
+- {"id": "f6d-1", "at": "final", "sec": "milieux", "t": "mcq", "q": "„La rivière” înseamnă:", "o": ["râul", "marea", "lacul", "banchiza"], "a": 0, "e": "Râul."}
+- {"id": "f6d-2", "at": "final", "sec": "milieux", "t": "match", "q": "Asociază cuvântul cu tipul.", "pairs": [["la banquise", "gheață"], ["l'océan", "apă sărată"], ["le lac", "apă dulce"], ["la forêt", "copaci"]], "e": "Medii naturale."}
+- {"id": "f6d-3", "at": "final", "sec": "foret", "t": "mcq", "q": "Care e planta (nu arbore)?", "o": ["le chêne", "le pin", "la fougère", "le bouleau"], "a": 2, "e": "Feriga e plantă."}
+- {"id": "f6d-4", "at": "final", "sec": "foret", "t": "tf", "q": "Mesteacănul are scoarța albă.", "a": true, "e": "Le bouleau."}
+- {"id": "f6d-5", "at": "final", "sec": "animaux", "t": "tf", "q": "Crocodilii trăiesc pe banchiză.", "a": false, "e": "Nu: banchiza are gheață."}
+- {"id": "f6d-6", "at": "final", "sec": "animaux", "t": "mcq", "q": "Leul trăiește în:", "o": ["la savane", "la banquise", "l'océan", "la forêt"], "a": 0, "e": "Savana."}
+- {"id": "f6d-7", "at": "final", "sec": "animaux", "t": "mcq", "q": "Care animal trăiește în pădure?", "o": ["le morse", "le dauphin", "le renard", "la baleine"], "a": 2, "e": "Vulpea."}
+- {"id": "f6d-8", "at": "final", "sec": "foret", "t": "mcq", "q": "„Une branche” e:", "o": ["o ramură", "o frunză", "o ciupercă", "o rădăcină"], "a": 0, "e": "Ramura."}

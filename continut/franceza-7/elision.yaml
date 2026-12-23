@@ -1,0 +1,100 @@
+slug: elision
+titlu: "Coin phonétique : l'élision"
+eticheta: "Limba franceză · Unitatea 6 · Lecția 8 din 11"
+intrebare: "De ce scrii *l'hôtel*, dar *le hérisson*? Povestea lui „h” mut și a lui „h” aspirat."
+intro: "**Coin phonétique**: cum „dispare” o vocală când următorul cuvânt începe cu o **vocală** sau cu un **h mut** (*le → l'*, *je → j'*, *de → d'*) și de ce *le hérisson* nu se contractă (h aspirat)."
+durata: cam 20 de minute
+descriere: "Elisiunea în franceză, clasa a VII-a: l’homme, j’habite, d’Hadrien, je m’habille, h muet și h aspiré (le hérisson, la harpe), cu exerciții și pronunție."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🏨</text><text x="290" y="150" font-size="90" text-anchor="middle">🦔</text><text x="110" y="300" font-size="90" text-anchor="middle">🕰️</text><text x="290" y="300" font-size="90" text-anchor="middle">🎼</text></svg>
+ghiceste:
+  intrebare: "Cum scrii „ceasul mare” (l'horloge) în franceză?"
+  variante: "a) le horloge · b) l'horloge · c) la horloge"
+  raspuns: |
+    **b) l'horloge.** *Horloge* începe cu **h mut**, deci se comportă ca o vocală: *la* → *l'*.
+sectiuni:
+- id: regle
+  titlu: "La règle"
+  toc: Regula
+  md: |
+    **Elisiunea** = vocala finală dispare (se scrie apostrof) când cuvântul următor începe cu o **vocală** (*a, e, i, o, u*) sau cu un **h mut**:
+
+    | Cuvântul | Se contractă în | Exemple |
+    |---|---|---|
+    | *le / la* | *l'* | *l'histoire, l'homme, l'école* |
+    | *de* | *d'* | *le sac d'Hadrien* |
+    | *je / ne* | *j' / n'* | *j'habite, je n'habite pas* |
+    | *me / te / se* | *m' / t' / s'* | *je m'habille, tu t'habilles, il s'habille* |
+    | *ce, que, si* (+ il) | *c', qu', s'* | *c'est, qu'il, s'il* |
+
+    **Pronunțare:** cele două cuvinte se leagă într-unul singur: *l'homme* [lɔm], *j'habite* [ʒabit].
+
+    [[lab elision]]
+
+    [[mini]]
+- id: h
+  titlu: "Le « h » muet et le « h » aspiré"
+  toc: H mut și h aspirat
+  md: |
+    În franceză, litera **h** nu se pronunță niciodată, dar poate fi:
+
+    :::cards
+    **h muet** se comportă ca o vocală: *l'hôtel, l'horloge, l'homme, l'histoire, l'humour, l'horaire, l'hôpital*
+    **h aspiré** se comportă ca o consoană: *le hérisson, la harpe, le héros, le hamster, le haricot, le hibou*
+    :::
+
+    Deci: *l'hôtel* dar *le hérisson*, *l'horaire* dar *la harpe*. Nu poți ghici din sunet: se învață pe cuvinte (dicționarul îl marchează cu un semn).
+
+    :::rezolvat Exemplu rezolvat: l' sau le / la?
+    Scrie corect: *___ hôtel* și *___ hérisson*.
+    - *Hôtel*: h mut, deci se comportă ca o vocală → ***l'hôtel***.
+    - *Hérisson*: h aspirat → articolul rămâne întreg: ***le hérisson***.
+    - Dacă ai îndoieli, verifici cuvântul în dicționar.
+    :::
+
+    :::randul Rândul tău: scrie corect
+    Scrie cu articolul definit (singular): *école* (feminin).
+    raspuns: l'école
+    indiciu: *École* începe cu o vocală (é), deci articolul se contractă.
+    rezolvare: ***l'école*** (*la école* nu există).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Elisiunea**: vocala dispare înaintea unei **vocale** sau a unui **h mut**: **l'école, j'habite, d'Hadrien, n'est**."
+- "Se contractă: **le/la → l', de → d', je → j', ne → n', me/te/se → m'/t'/s'**."
+- "**h mut** (ca o vocală): **l'hôtel, l'horloge, l'homme, l'humour**."
+- "**h aspiré** (ca o consoană): **le hérisson, la harpe, le héros, le hamster**."
+- "Cele două cuvinte se pronunță legat: **l'homme** [lɔm]."
+greseli:
+- ["la école", "***l'**école*"]
+- ["le hôtel", "***l'**hôtel*"]
+- ["l'hérisson", "***le** hérisson* (h aspirat)"]
+- ["je habite", "***j'**habite*"]
+glosar:
+- ["l'élision", "elisiunea"]
+- ["un h muet", "h mut"]
+- ["un h aspiré", "h aspirat"]
+- ["une horloge", "un ceas mare"]
+- ["un horaire", "un orar"]
+- ["un hérisson", "un arici"]
+- ["une harpe", "o harpă"]
+- ["l'humour", "umorul"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 6, „Coin phonétique : l'élision devant le « h » muet”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["verbe-savoir.html", "Lecția anterioară: Le présent du verbe savoir"]
+- ["lire-animaux.html", "Lecția următoare: Je lis et je comprends"]
+intrebari:
+- {"id": "f6h-m1", "at": "regle", "sec": "regle", "t": "mcq", "q": "„___ histoire” (articol definit):", "o": ["le", "la", "l'", "les"], "a": 2, "e": "L'histoire."}
+- {"id": "f6h-m2", "at": "regle", "sec": "regle", "t": "mcq", "q": "„Je ___ habite pas ici.”", "o": ["ne", "n'", "pas", "de"], "a": 1, "e": "Je n'habite pas."}
+- {"id": "f6h-m3", "at": "h", "sec": "h", "t": "mcq", "q": "Care cuvânt are h mut?", "o": ["le hérisson", "la harpe", "l'horloge", "le héros"], "a": 2, "e": "L'horloge."}
+- {"id": "f6h-m4", "at": "h", "sec": "h", "t": "mcq", "q": "Care cuvânt are h aspirat?", "o": ["l'hôtel", "l'humour", "l'homme", "le hamster"], "a": 3, "e": "Le hamster."}
+- {"id": "f6h-1", "at": "final", "sec": "regle", "t": "mcq", "q": "„Le sac ___ Hadrien.”", "o": ["de", "d'", "du", "des"], "a": 1, "e": "D'Hadrien."}
+- {"id": "f6h-2", "at": "final", "sec": "regle", "t": "mcq", "q": "„Tu ___ habilles ?” (te)", "o": ["te", "t'", "me", "se"], "a": 1, "e": "Tu t'habilles."}
+- {"id": "f6h-3", "at": "final", "sec": "h", "t": "mcq", "q": "Articolul corect:", "o": ["la hôtel", "le hôtel", "l'hôtel", "les hôtel"], "a": 2, "e": "L'hôtel."}
+- {"id": "f6h-4", "at": "final", "sec": "h", "t": "mcq", "q": "Articolul corect:", "o": ["l'hérisson", "le hérisson", "la hérisson", "lhérisson"], "a": 1, "e": "Le hérisson."}
+- {"id": "f6h-5", "at": "final", "sec": "h", "t": "tf", "q": "„La harpe” se scrie „l'harpe”.", "a": false, "e": "Harpe: h aspirat, deci la harpe."}
+- {"id": "f6h-6", "at": "final", "sec": "regle", "t": "tf", "q": "În „l'homme”, literele se pronunță legat: [lɔm].", "a": true, "e": "Cele două cuvinte se leagă."}
+- {"id": "f6h-7", "at": "final", "sec": "h", "t": "match", "q": "Asociază cuvântul cu articolul corect.", "pairs": [["hôtel", "l'hôtel"], ["hérisson", "le hérisson"], ["horloge", "l'horloge"], ["harpe", "la harpe"]], "e": "H mut sau aspirat."}
+- {"id": "f6h-8", "at": "final", "sec": "regle", "t": "tf", "q": "„Je m'habille” e corect.", "a": true, "e": "Me → m' înaintea lui h mut."}

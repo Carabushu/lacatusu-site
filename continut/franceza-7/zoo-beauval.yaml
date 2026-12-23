@@ -1,0 +1,110 @@
+slug: zoo-beauval
+titlu: "Je m'informe : le parc zoologique de Beauval"
+eticheta: "Limba franceză · Unitatea 6 · Lecția 10 din 11"
+intrebare: "Poți fi „îngrijitor junior” la un zoo? Și de ce sărbătorim animalele pe 4 octombrie?"
+intro: "Rubrica *Je m'informe*: **ZooParc de Beauval** (Franța), activitățile pentru tineri (*Soigneur junior*, animații pedagogice) și **Ziua Mondială a Animalelor** (4 octombrie): cine a inventat-o, de ce în această zi și cum o sărbătorim."
+durata: cam 20 de minute
+descriere: "Parcul zoologic Beauval în franceză, clasa a VII-a: soigneur junior, animations pédagogiques, Journée mondiale des animaux (4 octobre, Saint François d’Assise), cu verificări de fapte actuale."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🦒</text><text x="290" y="150" font-size="90" text-anchor="middle">🧑‍🌾</text><text x="110" y="300" font-size="90" text-anchor="middle">🐼</text><text x="290" y="300" font-size="90" text-anchor="middle">📅</text></svg>
+ghiceste:
+  intrebare: "În ce zi sărbătorim Ziua Mondială a Animalelor?"
+  variante: "a) 4 octombrie · b) 1 iunie · c) 25 decembrie"
+  raspuns: |
+    **a) 4 octombrie**, ziua Sfântului Francisc din Assisi, patronul animalelor.
+sectiuni:
+- id: beauval
+  titlu: "Le ZooParc de Beauval"
+  toc: ZooParc de Beauval
+  md: |
+    Beauval este un zoo din **Saint-Aignan**, în regiunea **Centre-Val de Loire** (Franța). Manualul îl prezintă ca *premier zoo de France* și spune că are **10.000 de animale din 600 de specii** pe peste 40 de hectare. El găzduiește animale rare: *lamantins, koalas, okapis, lions blancs, tigres blancs, kangourous, hippopotames, pandas géants*.
+
+    :::test
+    Manualul: 10.000 de animale, 600 de specii; „primul zoo al Franței”. La test scrii aceste cifre.
+    ---
+    Wikipedia (date din 2020): circa **35.000 de animale** și circa **800 de specii**, pe **40 de hectare**; deschis în 1980 ca parc de păsări, zoo din 1989; un parc foarte vizitat, dar cifrele cresc de la an la an.
+    :::
+
+    **Activități pentru tineri** (după manual):
+    :::cards
+    **des animations pédagogiques** 5 jumătăți de zi cu animatori științifici: afli despre guépards, loups arctiques, reptiles, gorilles, orangs-outans, pandas géants; participi la hrănirea animalelor și la activități manuale.
+    **soigneur junior** copii de 10 la 17 ani, o zi: pregătești și servești mesele animalelor, afli despre meseriile de *soigneur*, *vétérinaire* și despre protecția speciilor.
+    :::
+
+    :::rezolvat Exemplu rezolvat: completează textul
+    Completează: *Les enfants ___ aux repas des animaux.*
+    - Verbul trebuie să fie la plural (*les enfants*).
+    - Manualul spune că ei *participent* la hrănire: *participer à*.
+    - Răspuns: *Les enfants **participent** aux repas des animaux.*
+    :::
+
+    :::randul Rândul tău: cine ajută?
+    Cum se numește în franceză persoana care îngrijește animalele la zoo? (un singur cuvânt, fără articol)
+    raspuns: soigneur / soigneuse
+    indiciu: Programul pentru copii se numește „... junior”.
+    rezolvare: *Un **soigneur*** (feminin *une soigneuse*): îngrijitor de animale.
+    :::
+
+    [[lab beauval]]
+
+    [[mini]]
+- id: journee
+  titlu: "La Journée mondiale des animaux"
+  toc: Ziua animalelor
+  md: |
+    După înregistrarea din manual (transcrisă la final), **4 octombrie** e **Journée mondiale des animaux**: sunt sărbătorite toate speciile, domestice sau sălbatice, și se organizează acțiuni pentru **protejarea lor, bunăstarea și drepturile lor**.
+
+    | Întrebarea | Răspunsul |
+    |---|---|
+    | *Qu'est-ce qu'on célèbre le 4 octobre ?* | *La Journée mondiale des animaux.* |
+    | *Qui est à l'origine de cette journée ?* | *Heinrich Zimmermann, un activiste german pentru drepturile animalelor.* |
+    | *Depuis quand existe-t-elle ?* | *Congresul internațional pentru protecția animalelor, Florența, **1931**: inițiativa a fost adoptată.* |
+    | *Pourquoi le 4 octobre ?* | *E ziua Sfântului Francisc din Assisi, patronul animalelor și al naturii.* |
+    | *Comment la célébrer ?* | *Animații, ateliere, campanii, colecte de fonduri, adopția unui animal.* |
+
+    **Știința azi:** prima manifestare a lui Zimmermann a avut loc la **24 martie 1925**, la Berlin (peste 5.000 de participanți); data de 4 octombrie a fost folosită prima oară în 1929, iar în 1931 propunerea lui a fost adoptată la Florența.
+
+    :::ro Animale protejate la noi
+    În Carpații României trăiesc **ursul brun** și **râsul**, specii protejate de legi europene și românești. Despre ele poți face un pliant frumos la proiectul clasei.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**ZooParc de Beauval**: Saint-Aignan, Centre-Val de Loire; manual: **10.000 animale, 600 specii**; azi ~**35.000 / 800**."
+- "Activități: **animations pédagogiques**, **soigneur junior** (10–17 ani)."
+- "**4 octombrie** = **Journée mondiale des animaux** (ziua Sf. Francisc din Assisi)."
+- "Inițiator: **Heinrich Zimmermann**; adoptată la **Florența, 1931**."
+- "Se sărbătorește prin **animații, ateliere, campanii, donații, adopții simbolice**."
+greseli:
+- ["La Journée mondiale des animaux est en mai.", "*Le **4 octobre***"]
+- ["Zimmermann était un médecin français.", "Era un **activist german**"]
+- ["le 4 octobre pour Saint Nicolas", "Pentru **Sfântul Francisc din Assisi**"]
+glosar:
+- ["un parc zoologique", "un parc zoologic"]
+- ["soigneur junior", "îngrijitor junior"]
+- ["une animation", "o animație (activitate)"]
+- ["le nourrissage", "hrănirea"]
+- ["la protection des espèces", "protecția speciilor"]
+- ["célébrer", "a sărbători"]
+- ["Saint François d'Assise", "Sfântul Francisc din Assisi"]
+- ["un congrès", "un congres"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 6, „Je m'informe : Le parc zoologique de Beauval”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+- "[ZooParc de Beauval](https://en.wikipedia.org/wiki/ZooParc_de_Beauval) (Wikipedia): ~35.000 animale, ~800 specii (2020), 40 ha, deschis 1980."
+- "[World Animal Day](https://en.wikipedia.org/wiki/World_Animal_Day) (Wikipedia): Heinrich Zimmermann, Berlin 24 martie 1925, Florența mai 1931, Sf. Francisc."
+linkuri_subsol:
+- ["lire-animaux.html", "Lecția anterioară: Je lis et je comprends"]
+- ["projet-depliant.html", "Lecția următoare: Projet de classe"]
+intrebari:
+- {"id": "f6j-m1", "at": "beauval", "sec": "beauval", "t": "mcq", "q": "Beauval se află în regiunea:", "o": ["Centre-Val de Loire", "Alsace", "Corse", "Bretagne"], "a": 0, "e": "Centre-Val de Loire."}
+- {"id": "f6j-m2", "at": "beauval", "sec": "beauval", "t": "mcq", "q": "„Soigneur junior” e un program pentru:", "o": ["copii de 10–17 ani", "adulți", "doar pentru bebeluși", "vânători"], "a": 0, "e": "10 la 17 ani."}
+- {"id": "f6j-m3", "at": "journee", "sec": "journee", "t": "mcq", "q": "Ziua Mondială a Animalelor e pe:", "o": ["4 octombrie", "1 iunie", "24 decembrie", "8 martie"], "a": 0, "e": "4 octombrie."}
+- {"id": "f6j-m4", "at": "journee", "sec": "journee", "t": "mcq", "q": "Cine a inițiat ziua?", "o": ["Heinrich Zimmermann", "Louis Pasteur", "Napoléon", "Cyprien"], "a": 0, "e": "Un activist german."}
+- {"id": "f6j-1", "at": "final", "sec": "beauval", "t": "mcq", "q": "Câte hectare are Beauval?", "o": ["40", "4", "400", "4000"], "a": 0, "e": "Circa 40 ha."}
+- {"id": "f6j-2", "at": "final", "sec": "beauval", "t": "tf", "q": "În manual, Beauval are 10.000 de animale din 600 de specii.", "a": true, "e": "Manualul dă aceste cifre (azi mai multe)."}
+- {"id": "f6j-3", "at": "final", "sec": "beauval", "t": "tf", "q": "În „animations pédagogiques”, copiii participă la hrănirea animalelor.", "a": true, "e": "Nourrissage."}
+- {"id": "f6j-4", "at": "final", "sec": "beauval", "t": "mcq", "q": "„Un soigneur” e:", "o": ["un îngrijitor", "un vizitator", "un medic de oameni", "un bilet"], "a": 0, "e": "Îngrijitor de animale."}
+- {"id": "f6j-5", "at": "final", "sec": "journee", "t": "mcq", "q": "De ce 4 octombrie?", "o": ["Ziua Sf. Francisc din Assisi", "Ziua școlii", "Anul Nou", "Ziua veveriței"], "a": 0, "e": "Patronul animalelor."}
+- {"id": "f6j-6", "at": "final", "sec": "journee", "t": "tf", "q": "Ziua a fost adoptată la Florența, în 1931.", "a": true, "e": "Congres internațional."}
+- {"id": "f6j-7", "at": "final", "sec": "journee", "t": "match", "q": "Asociază.", "pairs": [["Zimmermann", "activist german"], ["Florența", "congres, 1931"], ["Sf. Francisc", "patronul animalelor"]], "e": "Istoria zilei."}
+- {"id": "f6j-8", "at": "final", "sec": "journee", "t": "tf", "q": "Ziua se sărbătorește doar cu animale de companie.", "a": false, "e": "Toate speciile: domestice și sălbatice."}

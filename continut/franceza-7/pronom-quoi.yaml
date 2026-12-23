@@ -1,0 +1,104 @@
+slug: pronom-quoi
+titlu: "Le pronom interrogatif « quoi »"
+eticheta: "Limba franceză · Unitatea 6 · Lecția 6 din 11"
+intrebare: "Cum întrebi „La ce te gândești?”, „De ce ai nevoie?” sau „Ce faci mâine?” în franceză?"
+intro: "Gramatică: **pronumele interogativ *quoi*** după o prepoziție (*À quoi penses-tu ? De quoi as-tu besoin ?*), cele trei feluri de a întreba „ce?” (*Qu'est-ce que… ? / Que… ? / … quoi ?*) și răspunsul *rien de spécial*."
+durata: cam 20 de minute
+descriere: "Pronumele interogativ quoi în franceză, clasa a VII-a: à quoi, de quoi, avec quoi, sur quoi, qu’est-ce que, que, tu fais quoi, cu exerciții și întrebări de reformulat."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">❓</text><text x="290" y="150" font-size="90" text-anchor="middle">🤔</text><text x="110" y="300" font-size="90" text-anchor="middle">💬</text><text x="290" y="300" font-size="90" text-anchor="middle">✏️</text></svg>
+ghiceste:
+  intrebare: "Cum întrebi „La ce te gândești?”"
+  variante: "a) Quoi penses-tu ? · b) À quoi penses-tu ? · c) Que à penses-tu ?"
+  raspuns: |
+    **b) À quoi penses-tu ?** După o **prepoziție** (*à, de, avec, sur, par, en*) întrebi cu *quoi*: *À quoi… ? De quoi… ? Avec quoi… ?*
+sectiuni:
+- id: prepositions
+  titlu: "Préposition + quoi"
+  toc: Prepoziție + quoi
+  md: |
+    Verbul decide prepoziția (*penser **à***, *avoir besoin **de***, *compter **sur***, *commencer **par***, *écrire **avec***, *aider **en***); întrebarea păstrează prepoziția și pune *quoi* după ea:
+
+    | Întrebarea | Română |
+    |---|---|
+    | *À **quoi** penses-tu ?* | La ce te gândești? |
+    | *De **quoi** as-tu besoin ?* | De ce ai nevoie? |
+    | *Sur **quoi** comptes-tu ?* | Pe ce te bazezi? |
+    | *Par **quoi** commences-tu ?* | Cu ce începi? |
+    | *Avec **quoi** écris-tu ?* | Cu ce scrii? |
+    | *En **quoi** peut-il t'aider ?* | Cu ce te poate ajuta? |
+
+    :::rezolvat Exemplu rezolvat: găsește întrebarea
+    Răspunsul: *J'ai peur des souris.* Care e întrebarea?
+    - Verbul: *avoir peur **de*** (a-i fi frică de). Prepoziția este ***de***.
+    - Pui *quoi* după ea: *de quoi*.
+    - Răspuns: ***De quoi** as-tu peur ?* (sau *De quoi avez-vous peur ?*)
+    :::
+
+    :::randul Rândul tău: prepoziția
+    Completează: *___ quoi écris-tu ? – J'écris avec un crayon.* (un singur cuvânt, prepoziția)
+    raspuns: avec
+    indiciu: Răspunsul începe cu *avec un crayon*.
+    rezolvare: ***Avec** quoi écris-tu ?* – prepoziția din răspuns se repetă în întrebare.
+    :::
+
+    [[lab quoi]]
+
+    [[mini]]
+- id: trois
+  titlu: "Trois façons de demander « quoi ? »"
+  toc: Trei feluri de a întreba
+  md: |
+    Pentru „Ce faci mâine?” ai trei posibilități:
+
+    :::cards
+    **standard** *Qu'est-ce que tu fais demain ?*
+    **scurt (cu inversiune)** *Que fais-tu demain ?*
+    **familiar (vorbit)** *Tu fais quoi demain ?*
+    :::
+
+    Același lucru: *Que manges-tu ?* = *Tu manges quoi ?* · *Que veux-tu ?* = *Tu veux quoi ?* · *Que lisez-vous ?* = *Vous lisez quoi ?*
+
+    Răspunsuri la „Tu fais quoi ?”: *Je regarde un film.* / *Rien de spécial.* (Nimic special.)
+
+    **Atenție:** în varianta familiară, *quoi* stă la **sfârșit**: *Tu fais quoi ?* La început nu poți folosi *quoi* singur, ci *que* sau *qu'est-ce que*.
+
+    [[mini]]
+pe_scurt:
+- "După o **prepoziție** întrebi cu **quoi**: **à quoi, de quoi, avec quoi, sur quoi, par quoi, en quoi**."
+- "Prepoziția vine de la **verb**: penser **à**, avoir besoin **de**, compter **sur**."
+- "„Ce?”: **Qu'est-ce que tu fais ?** = **Que fais-tu ?** = **Tu fais quoi ?** (familiar)."
+- "**Rien de spécial** = nimic special."
+- "**quoi** nu stă singur la începutul întrebării."
+greseli:
+- ["Quoi penses-tu ?", "***À quoi** penses-tu ?*"]
+- ["Qu'est-ce tu fais ?", "*Qu'est-ce **que** tu fais ?*"]
+- ["De quoi tu as besoin ?", "*De quoi **as-tu** besoin ?* (sau *Tu as besoin de quoi ?* familiar)"]
+- ["Quoi tu fais ?", "*Tu fais **quoi** ?*"]
+glosar:
+- ["quoi", "ce (după prepoziție)"]
+- ["à quoi", "la ce"]
+- ["de quoi", "de ce (ce anume)"]
+- ["avec quoi", "cu ce"]
+- ["Qu'est-ce que… ?", "Ce…?"]
+- ["rien de spécial", "nimic special"]
+- ["avoir besoin de", "a avea nevoie de"]
+- ["compter sur", "a conta pe"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 6, „Je m'entraîne en grammaire : Le pronom interrogatif QUOI”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["pronoms-indefinis.html", "Lecția anterioară: Les pronoms indéfinis"]
+- ["verbe-savoir.html", "Lecția următoare: Le présent du verbe savoir"]
+intrebari:
+- {"id": "f6f-m1", "at": "prepositions", "sec": "prepositions", "t": "mcq", "q": "„___ quoi as-tu besoin ?”", "o": ["De", "À", "Sur", "En"], "a": 0, "e": "Avoir besoin de."}
+- {"id": "f6f-m2", "at": "prepositions", "sec": "prepositions", "t": "mcq", "q": "„___ quoi écris-tu ?” (cu ce)", "o": ["Avec", "Sur", "Par", "De"], "a": 0, "e": "Avec quoi."}
+- {"id": "f6f-m3", "at": "trois", "sec": "trois", "t": "mcq", "q": "Varianta familiară pentru „Que fais-tu ?”", "o": ["Tu fais quoi ?", "Quoi fais-tu ?", "Fais quoi tu ?", "Qu'est-ce fais-tu ?"], "a": 0, "e": "Tu fais quoi ?"}
+- {"id": "f6f-m4", "at": "trois", "sec": "trois", "t": "mcq", "q": "„Rien de spécial” înseamnă:", "o": ["nimic special", "ceva special", "nimeni special", "totul"], "a": 0, "e": "Rien de spécial."}
+- {"id": "f6f-1", "at": "final", "sec": "prepositions", "t": "mcq", "q": "„À ___ penses-tu ?”", "o": ["quoi", "que", "qui", "quel"], "a": 0, "e": "À quoi."}
+- {"id": "f6f-2", "at": "final", "sec": "prepositions", "t": "mcq", "q": "„Sur ___ comptes-tu ?”", "o": ["quoi", "que", "quel", "quand"], "a": 0, "e": "Sur quoi."}
+- {"id": "f6f-3", "at": "final", "sec": "trois", "t": "mcq", "q": "Care e varianta standard?", "o": ["Qu'est-ce que tu fais ?", "Tu fais quoi ?", "Quoi fais-tu ?", "Fais quoi ?"], "a": 0, "e": "Qu'est-ce que."}
+- {"id": "f6f-4", "at": "final", "sec": "trois", "t": "match", "q": "Reformulează familiar.", "pairs": [["Que manges-tu ?", "Tu manges quoi ?"], ["Que veux-tu ?", "Tu veux quoi ?"], ["Que prends-tu ?", "Tu prends quoi ?"]], "e": "Que … ? → … quoi ?"}
+- {"id": "f6f-5", "at": "final", "sec": "prepositions", "t": "tf", "q": "Prepoziția din întrebare depinde de verb.", "a": true, "e": "Penser à, avoir besoin de, compter sur."}
+- {"id": "f6f-6", "at": "final", "sec": "trois", "t": "tf", "q": "„Quoi tu fais ?” e corect.", "a": false, "e": "Corect: Tu fais quoi ?"}
+- {"id": "f6f-7", "at": "final", "sec": "prepositions", "t": "mcq", "q": "Întrebarea la „Je m'intéresse à l'histoire.”", "o": ["À quoi t'intéresses-tu ?", "De quoi t'intéresses-tu ?", "Avec quoi t'intéresses-tu ?", "Quoi t'intéresses ?"], "a": 0, "e": "S'intéresser à."}
+- {"id": "f6f-8", "at": "final", "sec": "prepositions", "t": "mcq", "q": "Întrebarea la „Nous parlons de nos passions.”", "o": ["De quoi parlez-vous ?", "À quoi parlez-vous ?", "Avec quoi parlez-vous ?", "Sur quoi parlez-vous ?"], "a": 0, "e": "Parler de."}

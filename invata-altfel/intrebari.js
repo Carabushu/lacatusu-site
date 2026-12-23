@@ -49312,6 +49312,374 @@ window.BANK = {
   ],
   "unit": "franceza-7-u5"
  },
+ "animaux-sauvages": {
+  "title": "Les animaux sauvages",
+  "subject": "Limba franceză",
+  "url": "franceza-7/animaux-sauvages.html",
+  "q": [
+   {
+    "id": "f6c-m1",
+    "at": "noms",
+    "sec": "noms",
+    "t": "mcq",
+    "q": "„Girafa” în franceză:",
+    "o": [
+     "le girafe",
+     "la girafe",
+     "un girafe",
+     "l'girafe"
+    ],
+    "a": 1,
+    "e": "La girafe (feminin)."
+   },
+   {
+    "id": "f6c-m2",
+    "at": "noms",
+    "sec": "noms",
+    "t": "mcq",
+    "q": "Care animal e „le loup”?",
+    "o": [
+     "lupul",
+     "leul",
+     "vulpea",
+     "ursul"
+    ],
+    "a": 0,
+    "e": "Le loup = lupul."
+   },
+   {
+    "id": "f6c-m3",
+    "at": "corps",
+    "sec": "corps",
+    "t": "mcq",
+    "q": "Cine are „une carapace”?",
+    "o": [
+     "la tortue",
+     "le lion",
+     "le singe",
+     "le renard"
+    ],
+    "a": 0,
+    "e": "Țestoasa."
+   },
+   {
+    "id": "f6c-m4",
+    "at": "superlatifs",
+    "sec": "superlatifs",
+    "t": "mcq",
+    "q": "„Cel mai înalt animal”:",
+    "o": [
+     "le guépard",
+     "la girafe",
+     "le zèbre",
+     "le loup"
+    ],
+    "a": 1,
+    "e": "La girafe."
+   },
+   {
+    "id": "f6c-1",
+    "at": "final",
+    "sec": "noms",
+    "t": "mcq",
+    "q": "„Le singe” este:",
+    "o": [
+     "maimuța",
+     "șarpele",
+     "balena",
+     "veverița"
+    ],
+    "a": 0,
+    "e": "Le singe = maimuța."
+   },
+   {
+    "id": "f6c-2",
+    "at": "final",
+    "sec": "noms",
+    "t": "mcq",
+    "q": "Care cuvânt e feminin?",
+    "o": [
+     "le zèbre",
+     "la baleine",
+     "le dauphin",
+     "le serpent"
+    ],
+    "a": 1,
+    "e": "La baleine."
+   },
+   {
+    "id": "f6c-3",
+    "at": "final",
+    "sec": "corps",
+    "t": "mcq",
+    "q": "Ce au delfinul și balena în loc de picioare?",
+    "o": [
+     "des nageoires",
+     "des plumes",
+     "des cornes",
+     "une trompe"
+    ],
+    "a": 0,
+    "e": "Les nageoires."
+   },
+   {
+    "id": "f6c-4",
+    "at": "final",
+    "sec": "corps",
+    "t": "match",
+    "q": "Asociază animalul cu partea corpului.",
+    "pairs": [
+     [
+      "l'éléphant",
+      "la trompe"
+     ],
+     [
+      "le pélican",
+      "les plumes"
+     ],
+     [
+      "la tortue",
+      "la carapace"
+     ],
+     [
+      "le dauphin",
+      "les nageoires"
+     ]
+    ],
+    "e": "Părțile corpului."
+   },
+   {
+    "id": "f6c-5",
+    "at": "final",
+    "sec": "noms",
+    "t": "tf",
+    "q": "Delfinul este un pește.",
+    "a": false,
+    "e": "Este un mamifer marin."
+   },
+   {
+    "id": "f6c-6",
+    "at": "final",
+    "sec": "superlatifs",
+    "t": "mcq",
+    "q": "„L'animal marin le plus gros” este:",
+    "o": [
+     "le dauphin",
+     "la baleine",
+     "le requin",
+     "le phoque"
+    ],
+    "a": 1,
+    "e": "La baleine."
+   },
+   {
+    "id": "f6c-7",
+    "at": "final",
+    "sec": "superlatifs",
+    "t": "tf",
+    "q": "Ghepardul este cel mai rapid animal terestru.",
+    "a": true,
+    "e": "Le guépard."
+   },
+   {
+    "id": "f6c-8",
+    "at": "final",
+    "sec": "superlatifs",
+    "t": "mcq",
+    "q": "„L'oiseau le plus gros” este:",
+    "o": [
+     "le pélican",
+     "l'autruche",
+     "le singe",
+     "le serpent"
+    ],
+    "a": 1,
+    "e": "Struțul: l'autruche."
+   }
+  ],
+  "unit": "franceza-7-u6"
+ },
+ "au-zoo": {
+  "title": "Je repère : Au zoo",
+  "subject": "Limba franceză",
+  "url": "franceza-7/au-zoo.html",
+  "q": [
+   {
+    "id": "f6a-m1",
+    "at": "invitation",
+    "sec": "invitation",
+    "t": "mcq",
+    "q": "„Ça te dirait ___ aller au zoo ?”",
+    "o": [
+     "de",
+     "d'",
+     "à",
+     "pour"
+    ],
+    "a": 1,
+    "e": "De devine d' înainte de vocală: d'aller."
+   },
+   {
+    "id": "f6a-m2",
+    "at": "invitation",
+    "sec": "invitation",
+    "t": "mcq",
+    "q": "Cum accepți politicos o invitație?",
+    "o": [
+     "Désolé, je ne peux pas.",
+     "Avec plaisir !",
+     "À demain.",
+     "Pas du tout."
+    ],
+    "a": 1,
+    "e": "Avec plaisir = cu plăcere."
+   },
+   {
+    "id": "f6a-m3",
+    "at": "dialogue",
+    "sec": "dialogue",
+    "t": "tf",
+    "q": "Tom merge la zoo o dată pe săptămână.",
+    "a": false,
+    "e": "Merge cam o dată pe lună (une fois par mois)."
+   },
+   {
+    "id": "f6a-m4",
+    "at": "compagnie",
+    "sec": "compagnie",
+    "t": "mcq",
+    "q": "„O broască țestoasă” se spune:",
+    "o": [
+     "un tortue",
+     "une tortue",
+     "une tortu",
+     "un tortu"
+    ],
+    "a": 1,
+    "e": "Tortue e feminin: une tortue."
+   },
+   {
+    "id": "f6a-1",
+    "at": "final",
+    "sec": "invitation",
+    "t": "mcq",
+    "q": "„Ça te dirait d'aller au zoo ?” înseamnă:",
+    "o": [
+     "Mergem la zoo mâine.",
+     "Ți-ar plăcea să mergem la zoo?",
+     "Ai fost la zoo?",
+     "Unde e zoo?"
+    ],
+    "a": 1,
+    "e": "Ça te dirait de… = ți-ar plăcea să…?"
+   },
+   {
+    "id": "f6a-2",
+    "at": "final",
+    "sec": "invitation",
+    "t": "mcq",
+    "q": "Cum spui „Pe mâine!”?",
+    "o": [
+     "À demain !",
+     "À hier !",
+     "Au demain !",
+     "Demain à !"
+    ],
+    "a": 0,
+    "e": "À demain !"
+   },
+   {
+    "id": "f6a-3",
+    "at": "final",
+    "sec": "dialogue",
+    "t": "mcq",
+    "q": "Ce e „un soigneur” într-un zoo?",
+    "o": [
+     "un vizitator",
+     "un îngrijitor de animale",
+     "un bilet",
+     "un medic de oameni"
+    ],
+    "a": 1,
+    "e": "Soigneur = îngrijitor."
+   },
+   {
+    "id": "f6a-4",
+    "at": "final",
+    "sec": "dialogue",
+    "t": "tf",
+    "q": "Felinele sunt animale cu care Tom nu se întâlnește la zoo.",
+    "a": false,
+    "e": "Îi plac felinele: lions, guépards, tigres."
+   },
+   {
+    "id": "f6a-5",
+    "at": "final",
+    "sec": "dialogue",
+    "t": "mcq",
+    "q": "Ce animal de companie are Inès?",
+    "o": [
+     "un chat",
+     "un chien",
+     "un hamster",
+     "une tortue"
+    ],
+    "a": 2,
+    "e": "Un hamster, numit Pépito."
+   },
+   {
+    "id": "f6a-6",
+    "at": "final",
+    "sec": "compagnie",
+    "t": "mcq",
+    "q": "„De două ori pe an” se spune:",
+    "o": [
+     "deux fois par an",
+     "deux ans par fois",
+     "deux fois en an",
+     "fois deux par an"
+    ],
+    "a": 0,
+    "e": "Deux fois par an."
+   },
+   {
+    "id": "f6a-7",
+    "at": "final",
+    "sec": "compagnie",
+    "t": "match",
+    "q": "Asociază frecvența.",
+    "pairs": [
+     [
+      "tous les jours",
+      "în fiecare zi"
+     ],
+     [
+      "rarement",
+      "rar"
+     ],
+     [
+      "jamais",
+      "niciodată"
+     ],
+     [
+      "souvent",
+      "des"
+     ]
+    ],
+    "e": "Adverbe de frecvență."
+   },
+   {
+    "id": "f6a-8",
+    "at": "final",
+    "sec": "compagnie",
+    "t": "tf",
+    "q": "„Je suis un chat” înseamnă „Am o pisică”.",
+    "a": false,
+    "e": "Am = J'ai; „je suis un chat” = „sunt o pisică”."
+   }
+  ],
+  "unit": "franceza-7-u6"
+ },
  "comparer-qualites": {
   "title": "Comparer des qualités : plus, aussi, moins … que",
   "subject": "Limba franceză",
@@ -49875,6 +50243,364 @@ window.BANK = {
    }
   ],
   "unit": "franceza-7-u4"
+ },
+ "elision": {
+  "title": "Coin phonétique : l'élision",
+  "subject": "Limba franceză",
+  "url": "franceza-7/elision.html",
+  "q": [
+   {
+    "id": "f6h-m1",
+    "at": "regle",
+    "sec": "regle",
+    "t": "mcq",
+    "q": "„___ histoire” (articol definit):",
+    "o": [
+     "le",
+     "la",
+     "l'",
+     "les"
+    ],
+    "a": 2,
+    "e": "L'histoire."
+   },
+   {
+    "id": "f6h-m2",
+    "at": "regle",
+    "sec": "regle",
+    "t": "mcq",
+    "q": "„Je ___ habite pas ici.”",
+    "o": [
+     "ne",
+     "n'",
+     "pas",
+     "de"
+    ],
+    "a": 1,
+    "e": "Je n'habite pas."
+   },
+   {
+    "id": "f6h-m3",
+    "at": "h",
+    "sec": "h",
+    "t": "mcq",
+    "q": "Care cuvânt are h mut?",
+    "o": [
+     "le hérisson",
+     "la harpe",
+     "l'horloge",
+     "le héros"
+    ],
+    "a": 2,
+    "e": "L'horloge."
+   },
+   {
+    "id": "f6h-m4",
+    "at": "h",
+    "sec": "h",
+    "t": "mcq",
+    "q": "Care cuvânt are h aspirat?",
+    "o": [
+     "l'hôtel",
+     "l'humour",
+     "l'homme",
+     "le hamster"
+    ],
+    "a": 3,
+    "e": "Le hamster."
+   },
+   {
+    "id": "f6h-1",
+    "at": "final",
+    "sec": "regle",
+    "t": "mcq",
+    "q": "„Le sac ___ Hadrien.”",
+    "o": [
+     "de",
+     "d'",
+     "du",
+     "des"
+    ],
+    "a": 1,
+    "e": "D'Hadrien."
+   },
+   {
+    "id": "f6h-2",
+    "at": "final",
+    "sec": "regle",
+    "t": "mcq",
+    "q": "„Tu ___ habilles ?” (te)",
+    "o": [
+     "te",
+     "t'",
+     "me",
+     "se"
+    ],
+    "a": 1,
+    "e": "Tu t'habilles."
+   },
+   {
+    "id": "f6h-3",
+    "at": "final",
+    "sec": "h",
+    "t": "mcq",
+    "q": "Articolul corect:",
+    "o": [
+     "la hôtel",
+     "le hôtel",
+     "l'hôtel",
+     "les hôtel"
+    ],
+    "a": 2,
+    "e": "L'hôtel."
+   },
+   {
+    "id": "f6h-4",
+    "at": "final",
+    "sec": "h",
+    "t": "mcq",
+    "q": "Articolul corect:",
+    "o": [
+     "l'hérisson",
+     "le hérisson",
+     "la hérisson",
+     "lhérisson"
+    ],
+    "a": 1,
+    "e": "Le hérisson."
+   },
+   {
+    "id": "f6h-5",
+    "at": "final",
+    "sec": "h",
+    "t": "tf",
+    "q": "„La harpe” se scrie „l'harpe”.",
+    "a": false,
+    "e": "Harpe: h aspirat, deci la harpe."
+   },
+   {
+    "id": "f6h-6",
+    "at": "final",
+    "sec": "regle",
+    "t": "tf",
+    "q": "În „l'homme”, literele se pronunță legat: [lɔm].",
+    "a": true,
+    "e": "Cele două cuvinte se leagă."
+   },
+   {
+    "id": "f6h-7",
+    "at": "final",
+    "sec": "h",
+    "t": "match",
+    "q": "Asociază cuvântul cu articolul corect.",
+    "pairs": [
+     [
+      "hôtel",
+      "l'hôtel"
+     ],
+     [
+      "hérisson",
+      "le hérisson"
+     ],
+     [
+      "horloge",
+      "l'horloge"
+     ],
+     [
+      "harpe",
+      "la harpe"
+     ]
+    ],
+    "e": "H mut sau aspirat."
+   },
+   {
+    "id": "f6h-8",
+    "at": "final",
+    "sec": "regle",
+    "t": "tf",
+    "q": "„Je m'habille” e corect.",
+    "a": true,
+    "e": "Me → m' înaintea lui h mut."
+   }
+  ],
+  "unit": "franceza-7-u6"
+ },
+ "experiences-en-cours": {
+  "title": "Demander et donner des informations sur une expérience en cours",
+  "subject": "Limba franceză",
+  "url": "franceza-7/experiences-en-cours.html",
+  "q": [
+   {
+    "id": "f6b-m1",
+    "at": "questions",
+    "sec": "questions",
+    "t": "mcq",
+    "q": "„___ quand tu fais ça ?” (de când)",
+    "o": [
+     "Pour",
+     "Depuis",
+     "Parce",
+     "Dans"
+    ],
+    "a": 1,
+    "e": "Depuis quand = de când."
+   },
+   {
+    "id": "f6b-m2",
+    "at": "questions",
+    "sec": "questions",
+    "t": "mcq",
+    "q": "Răspunsul „Parce que j'adore les animaux” răspunde la:",
+    "o": [
+     "Qui ?",
+     "Pourquoi ?",
+     "Où ?",
+     "Combien ?"
+    ],
+    "a": 1,
+    "e": "Parce que = motiv."
+   },
+   {
+    "id": "f6b-m3",
+    "at": "sentiments",
+    "sec": "sentiments",
+    "t": "mcq",
+    "q": "Care expresie spune că experiența e plăcută?",
+    "o": [
+     "C'est sans intérêt.",
+     "Ça me fait plaisir !",
+     "Ça ne m'apporte rien.",
+     "Je n'aime pas."
+    ],
+    "a": 1,
+    "e": "Ça me fait plaisir."
+   },
+   {
+    "id": "f6b-m4",
+    "at": "adoption",
+    "sec": "adoption",
+    "t": "tf",
+    "q": "Adopția simbolică înseamnă să iei animalul acasă.",
+    "a": false,
+    "e": "Sprijini animalul prin donații, el rămâne în natură."
+   },
+   {
+    "id": "f6b-1",
+    "at": "final",
+    "sec": "questions",
+    "t": "mcq",
+    "q": "Cum întrebi ce face cineva exact?",
+    "o": [
+     "Qu'est-ce que tu fais exactement ?",
+     "Où tu fais ?",
+     "Qui fait ça ?",
+     "Quand tu es ?"
+    ],
+    "a": 0,
+    "e": "Qu'est-ce que tu fais exactement ?"
+   },
+   {
+    "id": "f6b-2",
+    "at": "final",
+    "sec": "questions",
+    "t": "mcq",
+    "q": "„Depuis ___ an.” (de un an)",
+    "o": [
+     "un",
+     "le",
+     "de",
+     "par"
+    ],
+    "a": 0,
+    "e": "Depuis un an."
+   },
+   {
+    "id": "f6b-3",
+    "at": "final",
+    "sec": "questions",
+    "t": "match",
+    "q": "Asociază întrebarea cu răspunsul.",
+    "pairs": [
+     [
+      "Depuis quand ?",
+      "Depuis un an."
+     ],
+     [
+      "Pourquoi ?",
+      "Parce que j'adore ça."
+     ],
+     [
+      "Qu'est-ce que tu fais ?",
+      "Je promène les chiens."
+     ]
+    ],
+    "e": "Întrebare și răspuns."
+   },
+   {
+    "id": "f6b-4",
+    "at": "final",
+    "sec": "sentiments",
+    "t": "mcq",
+    "q": "Cum spui „Mă simt util”?",
+    "o": [
+     "Je me sens utile.",
+     "Je sens utile.",
+     "Je suis sentir utile.",
+     "Moi utile."
+    ],
+    "a": 0,
+    "e": "Se sentir: je me sens."
+   },
+   {
+    "id": "f6b-5",
+    "at": "final",
+    "sec": "sentiments",
+    "t": "tf",
+    "q": "„C'est sans intérêt” exprimă o experiență plăcută.",
+    "a": false,
+    "e": "Sans intérêt = fără interes, neplăcută."
+   },
+   {
+    "id": "f6b-6",
+    "at": "final",
+    "sec": "adoption",
+    "t": "mcq",
+    "q": "Ce primești de obicei într-un kit de adopție?",
+    "o": [
+     "un certificat și un poster",
+     "un animal viu",
+     "un bilet de avion",
+     "o mașină"
+    ],
+    "a": 0,
+    "e": "Pluș, certificat, poster, bon."
+   },
+   {
+    "id": "f6b-7",
+    "at": "final",
+    "sec": "adoption",
+    "t": "mcq",
+    "q": "„Le braconnage” înseamnă:",
+    "o": [
+     "braconajul",
+     "bucătăria",
+     "balconul",
+     "poluarea"
+    ],
+    "a": 0,
+    "e": "Braconajul."
+   },
+   {
+    "id": "f6b-8",
+    "at": "final",
+    "sec": "questions",
+    "t": "tf",
+    "q": "Cu „depuis” vorbești despre ceva care a început în trecut și continuă și acum.",
+    "a": true,
+    "e": "Depuis + prezent: Je fais ça depuis un an."
+   }
+  ],
+  "unit": "franceza-7-u6"
  },
  "exprimer-intention": {
   "title": "Exprimer l'intention, faire des projets d'avenir",
@@ -51392,6 +52118,183 @@ window.BANK = {
   ],
   "unit": "franceza-7-u4"
  },
+ "lire-animaux": {
+  "title": "Je lis et je comprends : le renard, l'enfant et les animaux en danger",
+  "subject": "Limba franceză",
+  "url": "franceza-7/lire-animaux.html",
+  "q": [
+   {
+    "id": "f6i-m1",
+    "at": "texte-a",
+    "sec": "texte-a",
+    "t": "mcq",
+    "q": "„S'enfuir” înseamnă:",
+    "o": [
+     "a fugi",
+     "a se apropia",
+     "a privi",
+     "a mânca"
+    ],
+    "a": 0,
+    "e": "S'enfuir = a fugi."
+   },
+   {
+    "id": "f6i-m2",
+    "at": "texte-a",
+    "sec": "texte-a",
+    "t": "tf",
+    "q": "Fetița își petrece tot mai mult timp în pădure.",
+    "a": true,
+    "e": "Fascinată de vulpe."
+   },
+   {
+    "id": "f6i-m3",
+    "at": "texte-b",
+    "sec": "texte-b",
+    "t": "mcq",
+    "q": "Cine amenință animalele după text?",
+    "o": [
+     "l'homme",
+     "les plantes",
+     "le soleil",
+     "la pluie"
+    ],
+    "a": 0,
+    "e": "Omul."
+   },
+   {
+    "id": "f6i-m4",
+    "at": "questions",
+    "sec": "questions",
+    "t": "mcq",
+    "q": "Ce soluție propun cercetătorii?",
+    "o": [
+     "Informer le public et donner de l'argent",
+     "Fermer les zoos",
+     "Chasser plus",
+     "Rien"
+    ],
+    "a": 0,
+    "e": "Informare și donații."
+   },
+   {
+    "id": "f6i-1",
+    "at": "final",
+    "sec": "texte-a",
+    "t": "mcq",
+    "q": "„Le Renard et l'Enfant” este:",
+    "o": [
+     "un film",
+     "o carte",
+     "un joc",
+     "o emisiune"
+    ],
+    "a": 0,
+    "e": "Film (2007)."
+   },
+   {
+    "id": "f6i-2",
+    "at": "final",
+    "sec": "texte-a",
+    "t": "mcq",
+    "q": "Cine a regizat filmul?",
+    "o": [
+     "Luc Jacquet",
+     "Luc Besson",
+     "Walt Disney",
+     "Michel Ocelot"
+    ],
+    "a": 0,
+    "e": "Luc Jacquet."
+   },
+   {
+    "id": "f6i-3",
+    "at": "final",
+    "sec": "texte-a",
+    "t": "mcq",
+    "q": "„S'apprivoiser” înseamnă:",
+    "o": [
+     "a se îmblânzi",
+     "a se speria",
+     "a se ascunde",
+     "a mânca"
+    ],
+    "a": 0,
+    "e": "A deveni mai puțin sălbatic."
+   },
+   {
+    "id": "f6i-4",
+    "at": "final",
+    "sec": "texte-a",
+    "t": "tf",
+    "q": "Prima întâlnire cu vulpea are loc vara.",
+    "a": false,
+    "e": "Toamna."
+   },
+   {
+    "id": "f6i-5",
+    "at": "final",
+    "sec": "texte-b",
+    "t": "match",
+    "q": "Asociază cauza cu traducerea.",
+    "pairs": [
+     [
+      "la déforestation",
+      "defrișarea"
+     ],
+     [
+      "le braconnage",
+      "braconajul"
+     ],
+     [
+      "la pollution",
+      "poluarea"
+     ]
+    ],
+    "e": "Cauze."
+   },
+   {
+    "id": "f6i-6",
+    "at": "final",
+    "sec": "texte-b",
+    "t": "tf",
+    "q": "Leul e clasificat „în pericol” (EN) de IUCN.",
+    "a": false,
+    "e": "Leul: vulnerabil (VU); tigrul: în pericol (EN)."
+   },
+   {
+    "id": "f6i-7",
+    "at": "final",
+    "sec": "texte-b",
+    "t": "mcq",
+    "q": "Care e un animal din lista de text B?",
+    "o": [
+     "le tigre",
+     "le dauphin",
+     "l'écureuil",
+     "le hérisson"
+    ],
+    "a": 0,
+    "e": "Tigrul."
+   },
+   {
+    "id": "f6i-8",
+    "at": "final",
+    "sec": "questions",
+    "t": "mcq",
+    "q": "Cu ce expresie îți dai opinia?",
+    "o": [
+     "Je pense que…",
+     "Je mange que…",
+     "Je lis que…",
+     "Je vois que de…"
+    ],
+    "a": 0,
+    "e": "Je pense que… = cred că…"
+   }
+  ],
+  "unit": "franceza-7-u6"
+ },
  "lire-la-mode": {
   "title": "Je lis et je comprends : la mode des ados",
   "subject": "Limba franceză",
@@ -51746,6 +52649,193 @@ window.BANK = {
   ],
   "unit": "franceza-7-u5"
  },
+ "milieux-naturels": {
+  "title": "Les milieux naturels",
+  "subject": "Limba franceză",
+  "url": "franceza-7/milieux-naturels.html",
+  "q": [
+   {
+    "id": "f6d-m1",
+    "at": "milieux",
+    "sec": "milieux",
+    "t": "mcq",
+    "q": "„La banquise” este:",
+    "o": [
+     "gheața mării",
+     "pădurea",
+     "un lac",
+     "un arbore"
+    ],
+    "a": 0,
+    "e": "Banchiza."
+   },
+   {
+    "id": "f6d-m2",
+    "at": "milieux",
+    "sec": "milieux",
+    "t": "mcq",
+    "q": "Care mediu e apă sărată?",
+    "o": [
+     "le lac",
+     "la rivière",
+     "l'océan",
+     "la forêt"
+    ],
+    "a": 2,
+    "e": "Oceanul."
+   },
+   {
+    "id": "f6d-m3",
+    "at": "foret",
+    "sec": "foret",
+    "t": "mcq",
+    "q": "Arborele care produce ghinde:",
+    "o": [
+     "le pin",
+     "le bouleau",
+     "le chêne",
+     "la fougère"
+    ],
+    "a": 2,
+    "e": "Stejarul."
+   },
+   {
+    "id": "f6d-m4",
+    "at": "animaux",
+    "sec": "animaux",
+    "t": "mcq",
+    "q": "Ursul polar trăiește:",
+    "o": [
+     "în savană",
+     "pe banchiză",
+     "în junglă",
+     "în pădure"
+    ],
+    "a": 1,
+    "e": "Pe banchiză."
+   },
+   {
+    "id": "f6d-1",
+    "at": "final",
+    "sec": "milieux",
+    "t": "mcq",
+    "q": "„La rivière” înseamnă:",
+    "o": [
+     "râul",
+     "marea",
+     "lacul",
+     "banchiza"
+    ],
+    "a": 0,
+    "e": "Râul."
+   },
+   {
+    "id": "f6d-2",
+    "at": "final",
+    "sec": "milieux",
+    "t": "match",
+    "q": "Asociază cuvântul cu tipul.",
+    "pairs": [
+     [
+      "la banquise",
+      "gheață"
+     ],
+     [
+      "l'océan",
+      "apă sărată"
+     ],
+     [
+      "le lac",
+      "apă dulce"
+     ],
+     [
+      "la forêt",
+      "copaci"
+     ]
+    ],
+    "e": "Medii naturale."
+   },
+   {
+    "id": "f6d-3",
+    "at": "final",
+    "sec": "foret",
+    "t": "mcq",
+    "q": "Care e planta (nu arbore)?",
+    "o": [
+     "le chêne",
+     "le pin",
+     "la fougère",
+     "le bouleau"
+    ],
+    "a": 2,
+    "e": "Feriga e plantă."
+   },
+   {
+    "id": "f6d-4",
+    "at": "final",
+    "sec": "foret",
+    "t": "tf",
+    "q": "Mesteacănul are scoarța albă.",
+    "a": true,
+    "e": "Le bouleau."
+   },
+   {
+    "id": "f6d-5",
+    "at": "final",
+    "sec": "animaux",
+    "t": "tf",
+    "q": "Crocodilii trăiesc pe banchiză.",
+    "a": false,
+    "e": "Nu: banchiza are gheață."
+   },
+   {
+    "id": "f6d-6",
+    "at": "final",
+    "sec": "animaux",
+    "t": "mcq",
+    "q": "Leul trăiește în:",
+    "o": [
+     "la savane",
+     "la banquise",
+     "l'océan",
+     "la forêt"
+    ],
+    "a": 0,
+    "e": "Savana."
+   },
+   {
+    "id": "f6d-7",
+    "at": "final",
+    "sec": "animaux",
+    "t": "mcq",
+    "q": "Care animal trăiește în pădure?",
+    "o": [
+     "le morse",
+     "le dauphin",
+     "le renard",
+     "la baleine"
+    ],
+    "a": 2,
+    "e": "Vulpea."
+   },
+   {
+    "id": "f6d-8",
+    "at": "final",
+    "sec": "foret",
+    "t": "mcq",
+    "q": "„Une branche” e:",
+    "o": [
+     "o ramură",
+     "o frunză",
+     "o ciupercă",
+     "o rădăcină"
+    ],
+    "a": 0,
+    "e": "Ramura."
+   }
+  ],
+  "unit": "franceza-7-u6"
+ },
  "mon-appli-video": {
   "title": "Projet : une vidéo sur mon appli préférée",
   "subject": "Limba franceză",
@@ -51937,6 +53027,189 @@ window.BANK = {
    }
   ],
   "unit": "franceza-7-u5"
+ },
+ "nos-amis-les-animaux": {
+  "title": "Recapitulare : Nos amis, les animaux",
+  "subject": "Limba franceză",
+  "url": "franceza-7/nos-amis-les-animaux.html",
+  "q": [
+   {
+    "id": "f6z-m1",
+    "at": "notions",
+    "sec": "notions",
+    "t": "mcq",
+    "q": "„Tu vois quelqu'un ?” – răspunsul negativ:",
+    "o": [
+     "Non, je ne vois personne.",
+     "Non, je vois rien.",
+     "Non, je ne vois rien.",
+     "Non, je ne vois pas."
+    ],
+    "a": 0,
+    "e": "Quelqu'un → personne."
+   },
+   {
+    "id": "f6z-m2",
+    "at": "notions",
+    "sec": "notions",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "nous",
+      "savons"
+     ],
+     [
+      "ils",
+      "savent"
+     ],
+     [
+      "tu",
+      "sais"
+     ]
+    ],
+    "e": "Savoir."
+   },
+   {
+    "id": "f6z-m3",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Intrusul: le chêne – le pin – le lac – le bouleau",
+    "o": [
+     "le chêne",
+     "le pin",
+     "le lac",
+     "le bouleau"
+    ],
+    "a": 2,
+    "e": "Lacul nu e arbore."
+   },
+   {
+    "id": "f6z-m4",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Întrebarea la „Je compte sur mes amis.”",
+    "o": [
+     "Sur quoi comptes-tu ?",
+     "À quoi comptes-tu ?",
+     "De quoi comptes-tu ?",
+     "Avec quoi comptes-tu ?"
+    ],
+    "a": 0,
+    "e": "Compter sur."
+   },
+   {
+    "id": "f6z-1",
+    "at": "final",
+    "sec": "notions",
+    "t": "mcq",
+    "q": "„___ horloge” (articol)",
+    "o": [
+     "L'",
+     "Le",
+     "La",
+     "Les"
+    ],
+    "a": 0,
+    "e": "L'horloge."
+   },
+   {
+    "id": "f6z-2",
+    "at": "final",
+    "sec": "notions",
+    "t": "mcq",
+    "q": "„Je ne trouve rien ___ intéressant.”",
+    "o": [
+     "d'",
+     "de",
+     "du",
+     "des"
+    ],
+    "a": 0,
+    "e": "Rien d'intéressant."
+   },
+   {
+    "id": "f6z-3",
+    "at": "final",
+    "sec": "notions",
+    "t": "mcq",
+    "q": "„Nous ___ que vous avez besoin d'aide.”",
+    "o": [
+     "savons",
+     "savez",
+     "savent",
+     "sait"
+    ],
+    "a": 0,
+    "e": "Nous savons."
+   },
+   {
+    "id": "f6z-4",
+    "at": "final",
+    "sec": "notions",
+    "t": "mcq",
+    "q": "„Depuis quand ?” cere:",
+    "o": [
+     "durata / momentul",
+     "locul",
+     "motivul",
+     "persoana"
+    ],
+    "a": 0,
+    "e": "De când."
+   },
+   {
+    "id": "f6z-5",
+    "at": "final",
+    "sec": "notions",
+    "t": "mcq",
+    "q": "Animalul cel mai înalt:",
+    "o": [
+     "la girafe",
+     "le lion",
+     "le singe",
+     "le loup"
+    ],
+    "a": 0,
+    "e": "La girafe."
+   },
+   {
+    "id": "f6z-6",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Între 80 și 89 de puncte, manualul spune „Assez bien !”.",
+    "a": true,
+    "e": "Destul de bine."
+   },
+   {
+    "id": "f6z-7",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Jonathan e cel mai bătrân animal acvatic.",
+    "a": false,
+    "e": "Animal terestru."
+   },
+   {
+    "id": "f6z-8",
+    "at": "final",
+    "sec": "notions",
+    "t": "mcq",
+    "q": "Ziua Mondială a Animalelor e pe:",
+    "o": [
+     "4 octombrie",
+     "8 martie",
+     "1 iunie",
+     "31 decembrie"
+    ],
+    "a": 0,
+    "e": "4 octombrie."
+   }
+  ],
+  "unit": "franceza-7-u6"
  },
  "ordinateur-internet": {
   "title": "Je découvre les mots : l'ordinateur et Internet",
@@ -52696,6 +53969,542 @@ window.BANK = {
   ],
   "unit": "franceza-7-u5"
  },
+ "projet-depliant": {
+  "title": "Projet de classe : un dépliant pour le zoo de ta région",
+  "subject": "Limba franceză",
+  "url": "franceza-7/projet-depliant.html",
+  "q": [
+   {
+    "id": "f6k-m1",
+    "at": "etapes",
+    "sec": "etapes",
+    "t": "mcq",
+    "q": "Primul pas al proiectului:",
+    "o": [
+     "Chercher des informations",
+     "Afficher le travail",
+     "Coller les photos",
+     "Décider le format"
+    ],
+    "a": 0,
+    "e": "Căutarea de informații."
+   },
+   {
+    "id": "f6k-m2",
+    "at": "etapes",
+    "sec": "etapes",
+    "t": "mcq",
+    "q": "Ultimul pas:",
+    "o": [
+     "Afficher le travail",
+     "Chercher",
+     "Décider",
+     "Coller"
+    ],
+    "a": 0,
+    "e": "Afișarea."
+   },
+   {
+    "id": "f6k-m3",
+    "at": "animal",
+    "sec": "animal",
+    "t": "mcq",
+    "q": "„Il se nourrit ___ gazelles.”",
+    "o": [
+     "de",
+     "du",
+     "des",
+     "d'une"
+    ],
+    "a": 0,
+    "e": "Se nourrir de + subst."
+   },
+   {
+    "id": "f6k-m4",
+    "at": "internet",
+    "sec": "internet",
+    "t": "tf",
+    "q": "Pentru informații verifici sursa (de ex. IUCN, WWF).",
+    "a": true,
+    "e": "Surse de încredere."
+   },
+   {
+    "id": "f6k-1",
+    "at": "final",
+    "sec": "etapes",
+    "t": "mcq",
+    "q": "„Un dépliant” este:",
+    "o": [
+     "un pliant",
+     "un animal",
+     "un zoo",
+     "un arbore"
+    ],
+    "a": 0,
+    "e": "Pliant."
+   },
+   {
+    "id": "f6k-2",
+    "at": "final",
+    "sec": "etapes",
+    "t": "mcq",
+    "q": "Ce nu pui într-un pliant despre zoo?",
+    "o": [
+     "les horaires",
+     "les animaux",
+     "les activités",
+     "la déclaration d'impôts"
+    ],
+    "a": 3,
+    "e": "Nu are legătură."
+   },
+   {
+    "id": "f6k-3",
+    "at": "final",
+    "sec": "etapes",
+    "t": "mcq",
+    "q": "„Coller des photos” înseamnă:",
+    "o": [
+     "a lipi fotografii",
+     "a șterge fotografii",
+     "a arunca fotografii",
+     "a face fotografii"
+    ],
+    "a": 0,
+    "e": "Coller = a lipi."
+   },
+   {
+    "id": "f6k-4",
+    "at": "final",
+    "sec": "etapes",
+    "t": "tf",
+    "q": "Afișezi lucrarea în clasă la sfârșit.",
+    "a": true,
+    "e": "Ultimul pas."
+   },
+   {
+    "id": "f6k-5",
+    "at": "final",
+    "sec": "animal",
+    "t": "mcq",
+    "q": "„Il mesure…” se folosește pentru:",
+    "o": [
+     "talie",
+     "culoare",
+     "hrană",
+     "habitat"
+    ],
+    "a": 0,
+    "e": "Mărimea."
+   },
+   {
+    "id": "f6k-6",
+    "at": "final",
+    "sec": "animal",
+    "t": "mcq",
+    "q": "Ghepardul trăiește în:",
+    "o": [
+     "la savane",
+     "la banquise",
+     "l'océan",
+     "la forêt"
+    ],
+    "a": 0,
+    "e": "Savană (Africa)."
+   },
+   {
+    "id": "f6k-7",
+    "at": "final",
+    "sec": "animal",
+    "t": "tf",
+    "q": "„Un pelage” înseamnă „blana unui animal”.",
+    "a": true,
+    "e": "Pelaj."
+   },
+   {
+    "id": "f6k-8",
+    "at": "final",
+    "sec": "internet",
+    "t": "mcq",
+    "q": "Cum cauți animalele în pericol?",
+    "o": [
+     "animaux menacés d'extinction",
+     "animaux sans nom",
+     "jeux vidéo",
+     "recettes"
+    ],
+    "a": 0,
+    "e": "Cuvinte-cheie."
+   }
+  ],
+  "unit": "franceza-7-u6"
+ },
+ "pronom-quoi": {
+  "title": "Le pronom interrogatif « quoi »",
+  "subject": "Limba franceză",
+  "url": "franceza-7/pronom-quoi.html",
+  "q": [
+   {
+    "id": "f6f-m1",
+    "at": "prepositions",
+    "sec": "prepositions",
+    "t": "mcq",
+    "q": "„___ quoi as-tu besoin ?”",
+    "o": [
+     "De",
+     "À",
+     "Sur",
+     "En"
+    ],
+    "a": 0,
+    "e": "Avoir besoin de."
+   },
+   {
+    "id": "f6f-m2",
+    "at": "prepositions",
+    "sec": "prepositions",
+    "t": "mcq",
+    "q": "„___ quoi écris-tu ?” (cu ce)",
+    "o": [
+     "Avec",
+     "Sur",
+     "Par",
+     "De"
+    ],
+    "a": 0,
+    "e": "Avec quoi."
+   },
+   {
+    "id": "f6f-m3",
+    "at": "trois",
+    "sec": "trois",
+    "t": "mcq",
+    "q": "Varianta familiară pentru „Que fais-tu ?”",
+    "o": [
+     "Tu fais quoi ?",
+     "Quoi fais-tu ?",
+     "Fais quoi tu ?",
+     "Qu'est-ce fais-tu ?"
+    ],
+    "a": 0,
+    "e": "Tu fais quoi ?"
+   },
+   {
+    "id": "f6f-m4",
+    "at": "trois",
+    "sec": "trois",
+    "t": "mcq",
+    "q": "„Rien de spécial” înseamnă:",
+    "o": [
+     "nimic special",
+     "ceva special",
+     "nimeni special",
+     "totul"
+    ],
+    "a": 0,
+    "e": "Rien de spécial."
+   },
+   {
+    "id": "f6f-1",
+    "at": "final",
+    "sec": "prepositions",
+    "t": "mcq",
+    "q": "„À ___ penses-tu ?”",
+    "o": [
+     "quoi",
+     "que",
+     "qui",
+     "quel"
+    ],
+    "a": 0,
+    "e": "À quoi."
+   },
+   {
+    "id": "f6f-2",
+    "at": "final",
+    "sec": "prepositions",
+    "t": "mcq",
+    "q": "„Sur ___ comptes-tu ?”",
+    "o": [
+     "quoi",
+     "que",
+     "quel",
+     "quand"
+    ],
+    "a": 0,
+    "e": "Sur quoi."
+   },
+   {
+    "id": "f6f-3",
+    "at": "final",
+    "sec": "trois",
+    "t": "mcq",
+    "q": "Care e varianta standard?",
+    "o": [
+     "Qu'est-ce que tu fais ?",
+     "Tu fais quoi ?",
+     "Quoi fais-tu ?",
+     "Fais quoi ?"
+    ],
+    "a": 0,
+    "e": "Qu'est-ce que."
+   },
+   {
+    "id": "f6f-4",
+    "at": "final",
+    "sec": "trois",
+    "t": "match",
+    "q": "Reformulează familiar.",
+    "pairs": [
+     [
+      "Que manges-tu ?",
+      "Tu manges quoi ?"
+     ],
+     [
+      "Que veux-tu ?",
+      "Tu veux quoi ?"
+     ],
+     [
+      "Que prends-tu ?",
+      "Tu prends quoi ?"
+     ]
+    ],
+    "e": "Que … ? → … quoi ?"
+   },
+   {
+    "id": "f6f-5",
+    "at": "final",
+    "sec": "prepositions",
+    "t": "tf",
+    "q": "Prepoziția din întrebare depinde de verb.",
+    "a": true,
+    "e": "Penser à, avoir besoin de, compter sur."
+   },
+   {
+    "id": "f6f-6",
+    "at": "final",
+    "sec": "trois",
+    "t": "tf",
+    "q": "„Quoi tu fais ?” e corect.",
+    "a": false,
+    "e": "Corect: Tu fais quoi ?"
+   },
+   {
+    "id": "f6f-7",
+    "at": "final",
+    "sec": "prepositions",
+    "t": "mcq",
+    "q": "Întrebarea la „Je m'intéresse à l'histoire.”",
+    "o": [
+     "À quoi t'intéresses-tu ?",
+     "De quoi t'intéresses-tu ?",
+     "Avec quoi t'intéresses-tu ?",
+     "Quoi t'intéresses ?"
+    ],
+    "a": 0,
+    "e": "S'intéresser à."
+   },
+   {
+    "id": "f6f-8",
+    "at": "final",
+    "sec": "prepositions",
+    "t": "mcq",
+    "q": "Întrebarea la „Nous parlons de nos passions.”",
+    "o": [
+     "De quoi parlez-vous ?",
+     "À quoi parlez-vous ?",
+     "Avec quoi parlez-vous ?",
+     "Sur quoi parlez-vous ?"
+    ],
+    "a": 0,
+    "e": "Parler de."
+   }
+  ],
+  "unit": "franceza-7-u6"
+ },
+ "pronoms-indefinis": {
+  "title": "Les pronoms indéfinis",
+  "subject": "Limba franceză",
+  "url": "franceza-7/pronoms-indefinis.html",
+  "q": [
+   {
+    "id": "f6e-m1",
+    "at": "formes",
+    "sec": "formes",
+    "t": "mcq",
+    "q": "Negativul lui „quelqu'un”:",
+    "o": [
+     "rien",
+     "personne",
+     "pas",
+     "jamais"
+    ],
+    "a": 1,
+    "e": "Quelqu'un → personne."
+   },
+   {
+    "id": "f6e-m2",
+    "at": "formes",
+    "sec": "formes",
+    "t": "mcq",
+    "q": "Negativul lui „quelque chose”:",
+    "o": [
+     "rien",
+     "personne",
+     "jamais",
+     "pas"
+    ],
+    "a": 0,
+    "e": "Quelque chose → rien."
+   },
+   {
+    "id": "f6e-m3",
+    "at": "formes",
+    "sec": "formes",
+    "t": "mcq",
+    "q": "Care e corectă?",
+    "o": [
+     "Je vois personne.",
+     "Je ne vois personne.",
+     "Je ne vois pas personne.",
+     "Je pas vois personne."
+    ],
+    "a": 1,
+    "e": "Ne + verb + personne."
+   },
+   {
+    "id": "f6e-m4",
+    "at": "exercices",
+    "sec": "exercices",
+    "t": "mcq",
+    "q": "„Rien ___ me plaît.”",
+    "o": [
+     "ne",
+     "n'",
+     "pas",
+     "de"
+    ],
+    "a": 0,
+    "e": "Rien ne me plaît."
+   },
+   {
+    "id": "f6e-1",
+    "at": "final",
+    "sec": "formes",
+    "t": "mcq",
+    "q": "„Quelque chose ___ bon.”",
+    "o": [
+     "de",
+     "du",
+     "d'un",
+     "des"
+    ],
+    "a": 0,
+    "e": "Quelque chose de bon."
+   },
+   {
+    "id": "f6e-2",
+    "at": "final",
+    "sec": "formes",
+    "t": "mcq",
+    "q": "„Il ne trouve rien ___ intéressant.”",
+    "o": [
+     "de",
+     "d'",
+     "du",
+     "des"
+    ],
+    "a": 1,
+    "e": "D' înainte de vocală."
+   },
+   {
+    "id": "f6e-3",
+    "at": "final",
+    "sec": "formes",
+    "t": "mcq",
+    "q": "„Je ne veux ___ acheter.”",
+    "o": [
+     "rien",
+     "personne",
+     "jamais",
+     "quelqu'un"
+    ],
+    "a": 0,
+    "e": "Ne … rien (nimic)."
+   },
+   {
+    "id": "f6e-4",
+    "at": "final",
+    "sec": "formes",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "quelqu'un",
+      "personne"
+     ],
+     [
+      "quelque chose",
+      "rien"
+     ],
+     [
+      "Tu vois quelqu'un ?",
+      "Non, je ne vois personne."
+     ]
+    ],
+    "e": "Pronume nehotărâte."
+   },
+   {
+    "id": "f6e-5",
+    "at": "final",
+    "sec": "exercices",
+    "t": "tf",
+    "q": "„Personne n'a téléphoné” înseamnă „Nimeni n-a telefonat”.",
+    "a": true,
+    "e": "Personne ne … = nimeni."
+   },
+   {
+    "id": "f6e-6",
+    "at": "final",
+    "sec": "formes",
+    "t": "tf",
+    "q": "„Léa est une personne calme”: aici „personne” este un pronume negativ.",
+    "a": false,
+    "e": "Aici e un substantiv: o persoană."
+   },
+   {
+    "id": "f6e-7",
+    "at": "final",
+    "sec": "exercices",
+    "t": "mcq",
+    "q": "„Tu entends quelque chose ?” – „Non, je n'entends ___.”",
+    "o": [
+     "rien",
+     "personne",
+     "pas",
+     "jamais"
+    ],
+    "a": 0,
+    "e": "Rien."
+   },
+   {
+    "id": "f6e-8",
+    "at": "final",
+    "sec": "exercices",
+    "t": "mcq",
+    "q": "„Quelqu'un a besoin d'aide ?” – „Non, ___ n'a besoin d'aide.”",
+    "o": [
+     "personne",
+     "rien",
+     "pas",
+     "ne"
+    ],
+    "a": 0,
+    "e": "Personne."
+   }
+  ],
+  "unit": "franceza-7-u6"
+ },
  "verbe-mettre": {
   "title": "Le présent du verbe mettre",
   "subject": "Limba franceză",
@@ -53050,6 +54859,193 @@ window.BANK = {
   ],
   "unit": "franceza-7-u5"
  },
+ "verbe-savoir": {
+  "title": "Le présent du verbe « savoir »",
+  "subject": "Limba franceză",
+  "url": "franceza-7/verbe-savoir.html",
+  "q": [
+   {
+    "id": "f6g-m1",
+    "at": "conjugaison",
+    "sec": "conjugaison",
+    "t": "mcq",
+    "q": "„Il ___ nager.”",
+    "o": [
+     "sais",
+     "sait",
+     "savons",
+     "savent"
+    ],
+    "a": 1,
+    "e": "Il sait."
+   },
+   {
+    "id": "f6g-m2",
+    "at": "conjugaison",
+    "sec": "conjugaison",
+    "t": "mcq",
+    "q": "„Nous ___ la leçon.”",
+    "o": [
+     "savons",
+     "savez",
+     "savent",
+     "sait"
+    ],
+    "a": 0,
+    "e": "Nous savons."
+   },
+   {
+    "id": "f6g-m3",
+    "at": "conjugaison",
+    "sec": "conjugaison",
+    "t": "mcq",
+    "q": "„Ils ___ conduire.”",
+    "o": [
+     "savent",
+     "savons",
+     "sait",
+     "sais"
+    ],
+    "a": 0,
+    "e": "Ils savent."
+   },
+   {
+    "id": "f6g-m4",
+    "at": "negation",
+    "sec": "negation",
+    "t": "mcq",
+    "q": "Care e corectă?",
+    "o": [
+     "Tu ne sais pas nager.",
+     "Tu sais ne pas nager.",
+     "Tu ne sais nager pas.",
+     "Tu pas sais nager."
+    ],
+    "a": 0,
+    "e": "Ne sais pas."
+   },
+   {
+    "id": "f6g-1",
+    "at": "final",
+    "sec": "conjugaison",
+    "t": "mcq",
+    "q": "„Vous ___ parler espagnol ?”",
+    "o": [
+     "savez",
+     "savons",
+     "savent",
+     "sait"
+    ],
+    "a": 0,
+    "e": "Vous savez."
+   },
+   {
+    "id": "f6g-2",
+    "at": "final",
+    "sec": "conjugaison",
+    "t": "mcq",
+    "q": "„Je ___ jouer aux échecs.”",
+    "o": [
+     "sais",
+     "sait",
+     "savent",
+     "savez"
+    ],
+    "a": 0,
+    "e": "Je sais."
+   },
+   {
+    "id": "f6g-3",
+    "at": "final",
+    "sec": "conjugaison",
+    "t": "tf",
+    "q": "„Elle sais son métier” este corect.",
+    "a": false,
+    "e": "Elle sait."
+   },
+   {
+    "id": "f6g-4",
+    "at": "final",
+    "sec": "conjugaison",
+    "t": "match",
+    "q": "Asociază pronumele cu forma.",
+    "pairs": [
+     [
+      "je",
+      "sais"
+     ],
+     [
+      "nous",
+      "savons"
+     ],
+     [
+      "ils",
+      "savent"
+     ],
+     [
+      "vous",
+      "savez"
+     ]
+    ],
+    "e": "Savoir."
+   },
+   {
+    "id": "f6g-5",
+    "at": "final",
+    "sec": "conjugaison",
+    "t": "mcq",
+    "q": "„Il est petit, il ne ___ pas encore lire.”",
+    "o": [
+     "sait",
+     "sais",
+     "savent",
+     "savez"
+    ],
+    "a": 0,
+    "e": "Il ne sait pas."
+   },
+   {
+    "id": "f6g-6",
+    "at": "final",
+    "sec": "negation",
+    "t": "mcq",
+    "q": "„Știu să înot” se spune:",
+    "o": [
+     "Je sais nager.",
+     "Je peux nager.",
+     "Je suis nager.",
+     "Je sait nager."
+    ],
+    "a": 0,
+    "e": "Je sais nager."
+   },
+   {
+    "id": "f6g-7",
+    "at": "final",
+    "sec": "negation",
+    "t": "tf",
+    "q": "„Savoir” înseamnă a ști că ai învățat ceva; „pouvoir” înseamnă a putea.",
+    "a": true,
+    "e": "Savoir ≠ pouvoir."
+   },
+   {
+    "id": "f6g-8",
+    "at": "final",
+    "sec": "negation",
+    "t": "mcq",
+    "q": "„___-tu nager ?” (întrebare cu inversiune)",
+    "o": [
+     "Sais",
+     "Sait",
+     "Savons",
+     "Savent"
+    ],
+    "a": 0,
+    "e": "Sais-tu nager ?"
+   }
+  ],
+  "unit": "franceza-7-u6"
+ },
  "youtubeurs": {
   "title": "Je m'informe : les youtubeurs préférés des ados français",
   "subject": "Limba franceză",
@@ -53241,6 +55237,177 @@ window.BANK = {
    }
   ],
   "unit": "franceza-7-u5"
+ },
+ "zoo-beauval": {
+  "title": "Je m'informe : le parc zoologique de Beauval",
+  "subject": "Limba franceză",
+  "url": "franceza-7/zoo-beauval.html",
+  "q": [
+   {
+    "id": "f6j-m1",
+    "at": "beauval",
+    "sec": "beauval",
+    "t": "mcq",
+    "q": "Beauval se află în regiunea:",
+    "o": [
+     "Centre-Val de Loire",
+     "Alsace",
+     "Corse",
+     "Bretagne"
+    ],
+    "a": 0,
+    "e": "Centre-Val de Loire."
+   },
+   {
+    "id": "f6j-m2",
+    "at": "beauval",
+    "sec": "beauval",
+    "t": "mcq",
+    "q": "„Soigneur junior” e un program pentru:",
+    "o": [
+     "copii de 10–17 ani",
+     "adulți",
+     "doar pentru bebeluși",
+     "vânători"
+    ],
+    "a": 0,
+    "e": "10 la 17 ani."
+   },
+   {
+    "id": "f6j-m3",
+    "at": "journee",
+    "sec": "journee",
+    "t": "mcq",
+    "q": "Ziua Mondială a Animalelor e pe:",
+    "o": [
+     "4 octombrie",
+     "1 iunie",
+     "24 decembrie",
+     "8 martie"
+    ],
+    "a": 0,
+    "e": "4 octombrie."
+   },
+   {
+    "id": "f6j-m4",
+    "at": "journee",
+    "sec": "journee",
+    "t": "mcq",
+    "q": "Cine a inițiat ziua?",
+    "o": [
+     "Heinrich Zimmermann",
+     "Louis Pasteur",
+     "Napoléon",
+     "Cyprien"
+    ],
+    "a": 0,
+    "e": "Un activist german."
+   },
+   {
+    "id": "f6j-1",
+    "at": "final",
+    "sec": "beauval",
+    "t": "mcq",
+    "q": "Câte hectare are Beauval?",
+    "o": [
+     "40",
+     "4",
+     "400",
+     "4000"
+    ],
+    "a": 0,
+    "e": "Circa 40 ha."
+   },
+   {
+    "id": "f6j-2",
+    "at": "final",
+    "sec": "beauval",
+    "t": "tf",
+    "q": "În manual, Beauval are 10.000 de animale din 600 de specii.",
+    "a": true,
+    "e": "Manualul dă aceste cifre (azi mai multe)."
+   },
+   {
+    "id": "f6j-3",
+    "at": "final",
+    "sec": "beauval",
+    "t": "tf",
+    "q": "În „animations pédagogiques”, copiii participă la hrănirea animalelor.",
+    "a": true,
+    "e": "Nourrissage."
+   },
+   {
+    "id": "f6j-4",
+    "at": "final",
+    "sec": "beauval",
+    "t": "mcq",
+    "q": "„Un soigneur” e:",
+    "o": [
+     "un îngrijitor",
+     "un vizitator",
+     "un medic de oameni",
+     "un bilet"
+    ],
+    "a": 0,
+    "e": "Îngrijitor de animale."
+   },
+   {
+    "id": "f6j-5",
+    "at": "final",
+    "sec": "journee",
+    "t": "mcq",
+    "q": "De ce 4 octombrie?",
+    "o": [
+     "Ziua Sf. Francisc din Assisi",
+     "Ziua școlii",
+     "Anul Nou",
+     "Ziua veveriței"
+    ],
+    "a": 0,
+    "e": "Patronul animalelor."
+   },
+   {
+    "id": "f6j-6",
+    "at": "final",
+    "sec": "journee",
+    "t": "tf",
+    "q": "Ziua a fost adoptată la Florența, în 1931.",
+    "a": true,
+    "e": "Congres internațional."
+   },
+   {
+    "id": "f6j-7",
+    "at": "final",
+    "sec": "journee",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "Zimmermann",
+      "activist german"
+     ],
+     [
+      "Florența",
+      "congres, 1931"
+     ],
+     [
+      "Sf. Francisc",
+      "patronul animalelor"
+     ]
+    ],
+    "e": "Istoria zilei."
+   },
+   {
+    "id": "f6j-8",
+    "at": "final",
+    "sec": "journee",
+    "t": "tf",
+    "q": "Ziua se sărbătorește doar cu animale de companie.",
+    "a": false,
+    "e": "Toate speciile: domestice și sălbatice."
+   }
+  ],
+  "unit": "franceza-7-u6"
  },
  "al-doilea-razboi": {
   "title": "Al Doilea Război Mondial: alianțe militare și fronturile de luptă (1939–1945). România și Al Doilea Război Mondial. Conferința de Pace",
@@ -83073,4 +85240,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
