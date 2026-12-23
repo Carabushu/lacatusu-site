@@ -6,6 +6,8 @@
 const D = window.TESTE_UNITATE, KEY = 'la7-teste', OFICIU = 1;
 const grid = document.getElementById('tgrid'), box = document.getElementById('teste');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// Markdown scurt în întrebări: **îngroșat**, *italic*
+const rt = s => esc(s).replace(/\*\*(.+?)\*\*(?!\*)/g, '<b>$1</b>').replace(/\*(\p{L}[^*]*)\*/gu, '<em>$1</em>');
 const r2 = x => Math.round(x * 100 + 1e-9) / 100;
 const fmt = x => String(r2(x)).replace('.', ',');
 const grade = total => Math.max(1, Math.min(10, Math.floor(r2(total) + 0.5)));
@@ -41,8 +43,8 @@ function qHtml(q, k) {
   if (q.t === 'mcq') body = '<div class="opts">' + q.o.map((x, j) => `<button class="o" data-j="${j}" aria-pressed="false">${LET[j]}. ${esc(x)}</button>`).join('') + '</div>';
   else if (q.t === 'tf') body = '<div class="opts tf"><button class="o" data-j="0" aria-pressed="false">A (adevărat)</button><button class="o" data-j="1" aria-pressed="false">F (fals)</button></div>';
   else if (q.t === 'num') body = `<div class="row"><input type="text" inputmode="decimal" autocomplete="off" aria-label="Răspuns">${q.u ? `<span class="u">${esc(q.u)}</span>` : ''}</div>`;
-  else if (q.t === 'match') body = `<div class="mt"><div class="mh"><span>${esc(q.ha)}</span><span>${esc(q.hb)}</span></div>` + q.left.map((l, j) => `<div class="row"><span>${j + 1}. ${esc(l)}</span><select aria-label="${esc(l)}"><option value="">alege…</option>${q.right.map(r => `<option>${esc(r)}</option>`).join('')}</select></div>`).join('') + '</div>';
-  let text = esc(q.q);
+  else if (q.t === 'match') body = `<div class="mt"><div class="mh"><span>${esc(q.ha)}</span><span>${esc(q.hb)}</span></div>` + q.left.map((l, j) => `<div class="row"><span>${j + 1}. ${rt(l)}</span><select aria-label="${esc(l.replace(/\*/g, ''))}"><option value="">alege…</option>${q.right.map(r => `<option>${esc(r)}</option>`).join('')}</select></div>`).join('') + '</div>';
+  let text = rt(q.q);
   if (q.t === 'fill') {
     const sel = `<select aria-label="spațiu liber"><option value="">…</option>${q.o.map(o => `<option>${esc(o)}</option>`).join('')}</select>`;
     text = text.split('___').join(sel);
@@ -116,7 +118,7 @@ function finish() {
     const L = D.lessons[q.lectie];
     if (r.f < 1 && L) reread.set(q.lectie, L);
     const tag = r.f === 1 ? ['--good', 'Corect'] : r.f > 0 ? ['--acc', 'Parțial'] : ['--bad', 'Greșit'];
-    el.querySelector('.ex').innerHTML = `<b style="color:var(${tag[0]})">${tag[1]} · ${fmt(got)} din ${fmt(it.pts)} p.</b> ${r.f < 1 ? esc(r.note) + ' ' : ''}${esc(q.e)}${L ? ` <a href="${esc(L.url)}#${esc(q.sec)}">Recitește: ${esc(L.title)}</a>.` : ''}`;
+    el.querySelector('.ex').innerHTML = `<b style="color:var(${tag[0]})">${tag[1]} · ${fmt(got)} din ${fmt(it.pts)} p.</b> ${r.f < 1 ? esc(r.note) + ' ' : ''}${rt(q.e)}${L ? ` <a href="${esc(L.url)}#${esc(q.sec)}">Recitește: ${esc(L.title)}</a>.` : ''}`;
   });
   pts = r2(pts);
   const total = r2(pts + OFICIU), nota = grade(total), min = Math.max(1, Math.round((Date.now() - cur.start) / 60000));

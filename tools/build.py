@@ -34,7 +34,7 @@ Teste recapitulative: continut/<materie>-<clasa>/teste-u<N>.yaml (model: continu
 devine invata-altfel/<materie>-<clasa>/teste-u<N>.html: 10 teste a câte 10 întrebări, alese
 determinist din banca unității, notate ca la școală (9 puncte + 1 din oficiu). Motorul: invata-altfel/teste.js.
 """
-import html, json, os, random, re, sys, unicodedata
+import html, html.parser, json, os, random, re, sys, unicodedata
 from pathlib import Path
 import math
 import markdown, yaml
@@ -48,6 +48,28 @@ AZI = ['Ce știe știința azi']  # titlul coloanei a doua din :::test; materie.
 
 def md(text):
     return markdown.markdown(text or '', extensions=['tables', 'attr_list', 'md_in_html'])
+
+class _Text(html.parser.HTMLParser):
+    """Textul pe care îl vede elevul (fără scripturi) și datele jocurilor (data-*, aria-label…)."""
+    def __init__(self): super().__init__(); self.cod = 0; self.gasit = []
+    def nota(self, t):
+        if t and '*' in t: self.gasit.append(re.search(r'.{0,25}\*.{0,25}', t.replace('\n', ' ')).group())
+    def handle_starttag(self, tag, atr):
+        if tag in ('script', 'style'): self.cod += 1
+        for k, v in atr:
+            if k != 'style': self.nota(v)
+    def handle_endtag(self, tag):
+        if tag in ('script', 'style'): self.cod -= 1
+    def handle_data(self, d):
+        if not self.cod: self.nota(d)
+
+def verifica_stelute():
+    """O steluță rămasă în pagină = Markdown nefăcut (ex. ***cuvânt*** tăiat greșit). Build-ul se oprește și spune unde."""
+    rele = []
+    for f in sorted(OUT.glob('*/*.html')):
+        p = _Text(); p.feed(f.read_text())
+        rele += [f'{f.relative_to(OUT)}: …{x}…' for x in p.gasit]
+    if rele: sys.exit(f'EROARE: {len(rele)} steluțe (*) rămase în text; verifică ** și * din YAML (perechi, fără spațiu după prima; la înmulțire scrie × sau ·):\n  ' + '\n  '.join(rele[:30]))
 
 def inline(text):
     h = md(text).strip()
@@ -177,7 +199,7 @@ def blocks(text, lesson_dir, slug, lista=False):
             elif kind == 'cards':
                 cards = []
                 for row in [r for r in body if r.strip()]:
-                    mm = re.match(r'^\*\*(.+?)\*\*\s*(.*)$', row.strip())
+                    mm = re.match(r'^\*\*(.+?)\*\*(?!\*)\s*(.*)$', row.strip())  # (?!\*): la ***titlu*** (îngroșat + italic) nu lasă o steluță
                     cards.append(f'<div><b>{inline(mm.group(1))}</b>{inline(mm.group(2))}</div>' if mm else f'<div>{inline(row)}</div>')
                 out.append('<div class="cards">' + ''.join(cards) + '</div>')
             elif kind == 'chain':
@@ -265,7 +287,7 @@ def ordine_html(title, body, slug):
             assert 3 <= len(chunks) <= 9 and all(chunks), f'{slug}: o propoziție din :::ordine (mod cuvinte) are 3–9 grupuri separate prin " / ": {row}'
             pasi.append([chunks, e, t])
         elif row.startswith('- '):
-            p = [x.strip() for x in row[2:].split('|')]
+            p = [x.strip() for x in re.split(r'\|\|?', row[2:])]  # și „||”, ca la modul cuvinte
             assert p[0], f'{slug}: pas gol în :::ordine: {row}'
             pasi.append([inline(p[0]), inline(p[1]) if len(p) > 1 else '', esc(p[2]) if len(p) > 2 else ''])
         else: raise AssertionError(f'{slug}: rând necunoscut în :::ordine: {row}')
@@ -409,9 +431,9 @@ def carduri_html(puncte):
     """Cartonașe „Testează-te” din „Pe scurt”: fiecare punct cu 1–4 termeni **îngroșați** devine un card; fața = punctul cu termenii ascunși, spatele = punctul întreg (pagina.js le întoarce). Doar fapte din lecție."""
     carduri = []
     for x in puncte:
-        n = len(re.findall(r'\*\*(.+?)\*\*', x))
+        n = len(re.findall(r'\*\*(.+?)\*\*(?!\*)', x))
         if not 1 <= n <= 4: continue
-        fata = re.sub(r'\*\*(.+?)\*\*', '@@GOL@@', x)
+        fata = re.sub(r'\*\*(.+?)\*\*(?!\*)', '@@GOL@@', x)
         fata = inline(fata).replace('@@GOL@@', '<span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>')
         carduri.append(f'<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>{fata}</span><span class="spate" aria-hidden="true"><small>Răspuns</small>{inline(x)}</span></button>\n')
     if len(carduri) < 2: return ''
@@ -438,7 +460,7 @@ def lesson_page(M, L, lesson_dir, tests_link=None, next_link=None):
     p = [HEAD.format(title=esc(f'{L["titlu"]} – {M.get("nume_scurt", M["nume"])} clasa {M["clasa_text"]}, lecție interactivă'), desc=esc(L.get('descriere', L['intro'])), extra=''), GEN,
          f'<body class="{M["clasa_css"]}" data-lesson="{slug}">\n',
          f'<header class="top"><div class="wrap"><a href="index.html">Învață altfel · {esc(M["nume"])} {M["clasa"]}</a><nav><a href="#{secs[0]["id"]}">Lecția</a><a href="#{ID["test"]}">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#{ID["surse"]}">Surse</a></nav></div></header>\n',
-         f'<section class="hero" style="background:{M["culoare"]}"><div class="wrap">\n<div>\n<p style="font-size:15px;margin-bottom:.4em">{esc(L["eticheta"])}</p>\n<h1>{esc(L["intrebare"])}</h1>\n<p>{inline(L["intro"])}</p>\n',
+         f'<section class="hero" style="background:{M["culoare"]}"><div class="wrap">\n<div>\n<p style="font-size:15px;margin-bottom:.4em">{esc(L["eticheta"])}</p>\n<h1>{inline(L["intrebare"])}</h1>\n<p>{inline(L["intro"])}</p>\n',
          f'<div class="meta"><span>@@DURATA@@</span><span>{len(finals)} întrebări de verificare</span><span>după programa și manualul de clasa {esc(M["clasa_text"])}</span></div>\n</div>\n{desen_atingibil(L.get("hero_svg", "").strip(), L.get("desen_note"), slug)}\n</div></section>\n\n',
          '<div class="toc"><div class="scroll">' + ''.join(f'<a href="#{esc(i)}">{esc(t)}</a>' for i, t in toc) + '</div></div>\n\n',
          '<main><div class="wrap">\n<article class="txt">\n\n',
@@ -495,7 +517,7 @@ def subject_page(M, lessons, tests=None, mdir_name=''):
         ls = [lessons[s] for s in u.get('lectii', []) if s in lessons]
         if not ls:
             lucru.append(n); continue
-        items = ''.join(f'<li data-slug="{L["slug"]}"><a href="{L["slug"]}.html"><b>{esc(L["titlu"])}</b></a><br><span style="color:var(--mute)">{esc(L["intrebare"])}</span></li>' for L in ls)
+        items = ''.join(f'<li data-slug="{L["slug"]}"><a href="{L["slug"]}.html"><b>{esc(L["titlu"])}</b></a><br><span style="color:var(--mute)">{inline(L["intrebare"])}</span></li>' for L in ls)
         if n in tests:
             items += f'<li class="tl" data-test="{esc(mdir_name)}-u{n}"><a href="teste-u{n}.html"><b>Teste recapitulative</b></a><br><span style="color:var(--mute)"><span class="tn"></span>{tests[n]} teste a câte 10 întrebări, cu notă, ca la sfârșitul unității</span></li>'
         rows += f'<div class="unit" data-u="{n}"><p class="un">{esc(u.get('eticheta') or f'Unitatea {n}')}</p><h2>{esc(u["titlu"])}</h2><div class="u-prg"></div><ul>{items}</ul></div>'
@@ -771,6 +793,7 @@ def main():
     import seo
     seo.ruleaza()  # sitemap.xml, robots.txt, canonical + Open Graph (pentru Google Search Console)
     statistici.adauga()  # scriptul GoatCounter în toate paginile publicate
+    verifica_stelute()
 
 if __name__ == '__main__':
     main()
