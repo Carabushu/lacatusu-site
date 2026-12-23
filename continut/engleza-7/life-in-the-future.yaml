@@ -1,0 +1,112 @@
+slug: life-in-the-future
+titlu: "Culture: Life in the future"
+eticheta: "Limba engleză · Unitatea 9 · Lecția 14 din 15"
+intrebare: "Cum va arăta viața peste 100 de ani, după un autor imaginar?"
+intro: "**Culture**: *Life in the future – 100 years from today*. Un articol de revistă scris de noi, cu șase paragrafe: *human evolution, food, work, transport, school, entertainment*. Potrivești titlurile cu paragrafele (două titluri sunt în plus), înveți șase cuvinte (*aging, synthetic, innovation, expand, colonise, rockets*) și discuți dacă ești de acord. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Life in the future în engleză, clasa a VII-a: articol despre viața peste 100 de ani, cu titluri, vocabular (aging, synthetic, innovation, colonise, rockets) și discuție."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: globul pământesc"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="130" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M120 140q40-30 60 10t-30 50-40 50M230 100q50 20 40 60t-40 40 10 70" fill="none" stroke="#f0a05a" stroke-width="12" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Credeți că peste 100 de ani vom mânca la fel?"
+  variante: "a) exact la fel · b) mâncarea se va schimba · c) nu vom mânca"
+  raspuns: |
+    **b)** Va exista, probabil, mâncare nouă: de exemplu cultivată în clădiri (*vertical farming*). Dar nimeni nu știe sigur.
+sectiuni:
+- id: articol
+  titlu: "Articolul"
+  toc: Articolul
+  md: |
+    Articolul e **scris de noi**; autorul e imaginar.
+
+    :::cards
+    ***1. People.*** We will probably live longer and healthier lives. Doctors will use machines to help the human body.
+    ***2. Food.*** We will eat more fruit and vegetables. Some farms will grow food inside tall buildings. Scientists will make new foods, for example synthetic meat.
+    ***3. Work.*** Robots will do many dangerous jobs and people will have time for other things.
+    ***4. Travel.*** Transport will be faster. Maybe some people will travel to the Moon or Mars.
+    ***5. School.*** Students will have e-books and will talk to classes in other countries.
+    ***6. Fun.*** With augmented reality we will see virtual objects in the real world.
+    :::
+
+    [[lab articol]]
+
+    [[mini]]
+- id: titluri
+  titlu: "Titluri și cuvinte"
+  toc: Titluri
+  md: |
+    :::rezolvat Exemplu rezolvat: alege titlul
+    *Paragraful 4 (Transport will be faster…)*. Titluri: a) How will we travel? b) Robots at work c) New entertainment.
+    - Despre ce vorbește? Despre **transport**.
+    - Răspuns: ***a) How will we travel?***
+    :::
+
+    :::randul Rândul tău: completează
+    *Not made from natural ingredients* = ___ (adjectiv din text)
+    raspuns: synthetic
+    indiciu: Începe cu s.
+    rezolvare: ***synthetic***
+    :::
+
+    Cuvinte: ***aging*** (îmbătrânire) · ***synthetic*** (artificial) · ***innovation*** (noutate) · ***expand*** (a se extinde) · ***colonise*** (a coloniza) · ***rockets*** (rachete).
+
+    [[mini]]
+- id: opinie
+  titlu: "Ce crezi tu?"
+  toc: Părerea
+  md: |
+    Discută: *How do you think life will be like in 100 years? Do you think people will be happier? Do you agree with the author?* Răspunde cu *I think… because…* .
+
+    :::box Ce se știe azi
+    Articolul e o **predicție**, nu un fapt: nimeni nu poate ști sigur cum va fi viața peste 100 de ani. Unele lucruri există deja: fermele verticale (legume cultivate în clădiri) și realitatea augmentată. Altele (de exemplu cyborgi sau colonii pe Marte) sunt doar idei.
+    :::
+
+    :::ro În România
+    Fermele verticale și serele moderne sunt tot mai discutate și în Europa; multe școli româneşti folosesc deja manuale digitale și clase online.
+    :::
+
+    :::test
+    La test potrivești **titluri cu paragrafe** (două sunt în plus) și **definiții cu cuvinte din text** (*aging, synthetic, innovation, expand, colonise, rockets*).
+    ---
+    Predicțiile despre viitor sunt nesigure: cele de acum 100 de ani nu au prezis internetul sau telefonul mobil.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Articolul are **șase paragrafe**: oameni, mâncare, muncă, transport, școală, distracție."
+- "**aging** = îmbătrânire; **synthetic** = artificial; **innovation** = noutate."
+- "**expand** = a se extinde; **colonise** = a coloniza; **rockets** = rachete."
+- "Titlurile se potrivesc cu **ideea principală** a paragrafului."
+- "**Predicția** nu e un fapt."
+greseli:
+- ["synthetic = sincer", "**synthetic** = artificial"]
+- ["colonize people", "**colonise** a planet"]
+glosar:
+- ["aging", "îmbătrânire"]
+- ["synthetic", "artificial"]
+- ["innovation", "noutate, inovație"]
+- ["expand", "a se extinde"]
+- ["colonise", "a coloniza"]
+- ["rockets", "rachete"]
+- ["vertical farming", "agricultură verticală"]
+- ["augmented reality", "realitate augmentată"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 9. Exemplele și textele sunt scrise de noi."
+- "Despre ferme verticale și realitate augmentată: [Wikipedia, Vertical farming](https://en.wikipedia.org/wiki/Vertical_farming) și [Wikipedia, Augmented reality](https://en.wikipedia.org/wiki/Augmented_reality)."
+linkuri_subsol:
+- [agreeing.html, "Lecția anterioară: Functions: Checking information and agreeing"]
+- [forum-post.html, "Lecția următoare: Writing: A forum post"]
+intrebari:
+- {id: "e9n-m1", at: articol, sec: articol, t: mcq, q: "„Synthetic” înseamnă…", o: ["artificial", "natural", "vechi", "sănătos"], a: 0, e: "Synthetic."}
+- {id: "e9n-m2", at: articol, sec: articol, t: mcq, q: "„Aging” înseamnă…", o: ["îmbătrânire", "tinerețe", "mâncare", "muncă"], a: 0, e: "Aging."}
+- {id: "e9n-m3", at: titluri, sec: titluri, t: mcq, q: "Paragraful despre roboți și locuri de muncă are titlul…", o: ["Working in the future", "Eating habits", "How will we travel?", "School"], a: 0, e: "Muncă."}
+- {id: "e9n-m4", at: titluri, sec: titluri, t: mcq, q: "„Rockets” înseamnă…", o: ["rachete", "roboți", "trenuri", "biciclete"], a: 0, e: "Rockets."}
+- {id: "e9n-m5", at: opinie, sec: opinie, t: mcq, q: "„Colonise” înseamnă…", o: ["a coloniza", "a vizita", "a părăsi", "a vinde"], a: 0, e: "Colonise."}
+- {id: "e9n-m6", at: opinie, sec: opinie, t: mcq, q: "Articolul este…", o: ["o predicție", "un fapt sigur", "o poveste de aventuri", "un test"], a: 0, e: "Predicție."}
+- {id: "e9n-1", at: final, sec: titluri, t: match, q: "Potrivește.", pairs: [["aging", "îmbătrânire"], ["innovation", "noutate"], ["expand", "a se extinde"], ["synthetic", "artificial"]], e: "Cuvinte."}
+- {id: "e9n-2", at: final, sec: opinie, t: tf, q: "Nimeni nu poate ști sigur cum va fi viața peste 100 de ani.", a: true, e: "Da."}
+- {id: "e9n-3", at: final, sec: articol, t: mcq, q: "Școala viitorului are…", o: ["e-books", "doar cărți tipărite", "fără elevi", "fără clase"], a: 0, e: "E-books."}
+- {id: "e9n-4", at: final, sec: articol, t: mcq, q: "Ce vor face roboții?", o: ["vor face muncile periculoase", "vor învăța în locul copiilor", "vor conduce școlile", "vor mânca"], a: 0, e: "Dangerous jobs."}
+- {id: "e9n-5", at: final, sec: titluri, t: tf, q: "La test toate titlurile se folosesc.", a: false, e: "Două titluri sunt în plus."}
+- {id: "e9n-6", at: final, sec: opinie, t: mcq, q: "Cum îți dai părerea?", o: ["I think … because …", "Yes no maybe", "Never ever", "So do I"], a: 0, e: "I think… because."}
+- {id: "e9n-7", at: final, sec: articol, t: mcq, q: "„Innovation” înseamnă…", o: ["o idee sau un produs nou", "o școală veche", "o planetă", "o mașină"], a: 0, e: "Innovation."}

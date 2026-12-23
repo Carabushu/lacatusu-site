@@ -1,0 +1,114 @@
+slug: strange-laws
+titlu: "Culture: Strange laws around the world"
+eticheta: "Limba engleză · Unitatea 10 · Lecția 11 din 13"
+intrebare: "Există o lege care interzice ceva ce pare firesc, undeva în lume?"
+intro: "**Culture**: *Strange laws around the world*. Un blog cu legi ciudate (alegi țara potrivită, ca la un quiz), apoi vocabular din text (*illegal, crime, prison, upside down, own, break the law*). Atenție: multe „legi ciudate” de pe internet sunt exagerate; lecția spune care sunt reale. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Strange laws around the world în engleză, clasa a VII-a: quiz cu legi ciudate (gumă de mestecat în Singapore, pește regal în Regatul Unit), vocabular legal (illegal, crime, prison) și diferența dintre mit și lege reală."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: globul pământesc"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="130" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M120 140q40-30 60 10t-30 50-40 50M230 100q50 20 40 60t-40 40 10 70" fill="none" stroke="#f0a05a" stroke-width="12" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Credeți că în Singapore e interzis să mesteci gumă?"
+  variante: "a) da, e crimă · b) e interzisă vânzarea, nu mestecatul · c) nu există nicio lege"
+  raspuns: |
+    **b)** Vânzarea (și importul) gumei de mestecat e interzisă din 1992, cu excepții pentru gumele medicale; mestecatul în sine nu e infracțiune.
+sectiuni:
+- id: quiz
+  titlu: "Quiz: legi ciudate"
+  toc: Quiz
+  md: |
+    Blogul e **scris de noi**; legile sunt reale și verificate:
+
+    :::cards
+    ***1. Chewing gum.*** In ___, you can't sell chewing gum. (A Singapore · B Spain · C Egypt) → **A**
+    ***2. A dead whale on the beach.*** In ___, a whale or a sturgeon that is found on the coast can belong to the Crown (the king or queen). (A Britain · B Norway · C Brazil) → **A**
+    :::
+
+    [[lab legi]]
+
+    [[mini]]
+- id: vocabular
+  titlu: "Cuvinte legate de lege"
+  toc: Vocabular
+  md: |
+    :::cards
+    ***illegal*** = ilegal, interzis de lege
+    ***a crime*** = o infracțiune
+    ***to break the law*** = a încălca legea
+    ***a prison*** = o închisoare
+    ***upside down*** = cu susul în jos
+    ***to own*** = a deține, a fi proprietar
+    ***a law*** = o lege
+    :::
+
+    :::rezolvat Exemplu rezolvat: potrivește
+    *Something a person does that is not allowed by the government.*
+    - Cuvânt: **crime**.
+    - Răspuns: ***a crime***
+    :::
+
+    :::randul Rândul tău: completează
+    *It is against the law = it is ___.* (ilegal)
+    raspuns: illegal
+    indiciu: Opusul lui *legal*.
+    rezolvare: ***illegal***
+    :::
+
+    [[mini]]
+- id: mituri
+  titlu: "Lege sau mit?"
+  toc: Mit
+  md: |
+    :::box Ce se știe azi
+    Listele cu „legi ciudate” de pe internet conțin multe **mituri** sau legi vechi, care nu se mai aplică. De exemplu, în Singapore e interzisă *vânzarea* gumei de mestecat, nu mestecatul. În Regatul Unit, balenele și sturionii „pești regali” aparțin coroanei după o lege veche; în practică, găsirea lor se anunță autorităților. [Wikipedia, Strange laws](https://en.wikipedia.org/wiki/Strange_laws) · [Wikipedia, Royal fish](https://en.wikipedia.org/wiki/Royal_fish)
+    :::
+
+    :::ro În România
+    Și la noi există legi vechi uitate sau mituri despre legi. Dacă te întrebi dacă ceva e permis, caută legea oficială sau întreabă un adult.
+    :::
+
+    :::test
+    La test: **T/F** după text și **cuvinte**: *illegal, crime, prison, upside down, own, break the law*.
+    ---
+    Nu toate legile din „liste amuzante” sunt reale; verifică înainte să le crezi.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**illegal** = ilegal; **a crime** = infracțiune."
+- "**break the law** = a încălca legea; **prison** = închisoare."
+- "**upside down** = cu susul în jos; **own** = a deține."
+- "Singapore: **sale** of chewing gum banned, nu mestecatul."
+- "Multe „legi ciudate” sunt **mituri**."
+greseli:
+- ["chewing gum is a crime in Singapore", "**selling** gum is banned"]
+- ["break a law = a face o lege", "**break the law** = a încălca legea"]
+glosar:
+- ["illegal", "ilegal"]
+- ["a crime", "o infracțiune"]
+- ["break the law", "a încălca legea"]
+- ["a prison", "o închisoare"]
+- ["upside down", "cu susul în jos"]
+- ["to own", "a deține"]
+- ["a law", "o lege"]
+- ["a myth", "un mit"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 10. Exemplele și textele sunt scrise de noi."
+- "[Wikipedia, Strange laws](https://en.wikipedia.org/wiki/Strange_laws) și [Wikipedia, Royal fish](https://en.wikipedia.org/wiki/Royal_fish): legile ciudate și peștii regali."
+linkuri_subsol:
+- [what-cheers-me-up.html, "Lecția anterioară: Self-esteem: What cheers me up"]
+- [a-set-of-rules.html, "Lecția următoare: Writing: A set of rules"]
+intrebari:
+- {id: "e10k-m1", at: quiz, sec: quiz, t: mcq, q: "„Illegal” înseamnă…", o: ["ilegal", "legal", "vechi", "nou"], a: 0, e: "Illegal."}
+- {id: "e10k-m2", at: quiz, sec: quiz, t: mcq, q: "Ce interzice o lege din Singapore?", o: ["vânzarea gumei de mestecat", "mestecatul oricărui lucru", "mersul pe jos", "schimbul de bani"], a: 0, e: "Selling gum."}
+- {id: "e10k-m3", at: vocabular, sec: vocabular, t: mcq, q: "„A crime” înseamnă…", o: ["o infracțiune", "o glumă", "o carte", "un joc"], a: 0, e: "Crime."}
+- {id: "e10k-m4", at: vocabular, sec: vocabular, t: mcq, q: "„Prison” înseamnă…", o: ["închisoare", "școală", "spital", "magazin"], a: 0, e: "Prison."}
+- {id: "e10k-m5", at: mituri, sec: mituri, t: mcq, q: "Multe „legi ciudate” de pe internet sunt…", o: ["mituri sau legi vechi", "mereu adevărate", "în vigoare azi", "scrise de poliție"], a: 0, e: "Mituri."}
+- {id: "e10k-m6", at: mituri, sec: mituri, t: mcq, q: "Cum afli dacă o lege există?", o: ["cauți legea oficială", "întrebi un prieten", "te bazezi pe o listă virală", "ghicești"], a: 0, e: "Sursă oficială."}
+- {id: "e10k-1", at: final, sec: vocabular, t: match, q: "Potrivește.", pairs: [["illegal", "ilegal"], ["crime", "infracțiune"], ["prison", "închisoare"], ["own", "a deține"]], e: "Cuvinte."}
+- {id: "e10k-2", at: final, sec: quiz, t: tf, q: "În Singapore e interzisă vânzarea de gumă de mestecat.", a: true, e: "Da."}
+- {id: "e10k-3", at: final, sec: vocabular, t: mcq, q: "„Upside down” înseamnă…", o: ["cu susul în jos", "în stânga", "în față", "în afară"], a: 0, e: "Upside down."}
+- {id: "e10k-4", at: final, sec: mituri, t: mcq, q: "„Break the law” înseamnă…", o: ["a încălca legea", "a face o lege", "a ști legea", "a citi legea"], a: 0, e: "Break the law."}
+- {id: "e10k-5", at: final, sec: mituri, t: tf, q: "Toate legile ciudate din liste sunt mereu în vigoare.", a: false, e: "Multe sunt mituri."}
+- {id: "e10k-6", at: final, sec: quiz, t: tf, q: "În Regatul Unit, anumiți pești mari pot fi ai coroanei.", a: true, e: "Royal fish."}
+- {id: "e10k-7", at: final, sec: quiz, t: mcq, q: "„Sturgeon” e…", o: ["un pește (nisetru)", "un pom", "o regină", "o lege"], a: 0, e: "Sturgeon."}

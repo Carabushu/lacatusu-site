@@ -1,0 +1,97 @@
+slug: taxi-driver
+titlu: "Reading: The taxi driver"
+eticheta: "Limba engleză · Unitatea 3 · Lecția 7 din 12"
+intrebare: "Ce lucruri uită oamenii în taxi?"
+intro: "**Reading**: un interviu scris de noi cu *Ioana*, șoferiță de taxi: cum a început, ce pasageri a avut, ce a uitat cineva în mașină și ce îi place mai puțin la meseria ei. Pui întrebările la locul lor și exersezi *present perfect* și *past simple*. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "The taxi driver în engleză, clasa a VII-a: interviu cu o șoferiță de taxi, întrebări la locul lor, present perfect și past simple, vocabular de călătorie."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un balon de vorbire"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="60" y="80" width="200" height="130" rx="22" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M110 210l-10 50 50-40" fill="#fff" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/><rect x="170" y="190" width="170" height="110" rx="22" fill="#b4530a"/><path d="M100 130h120M100 165h80" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Ce a uitat un pasager în taxi?"
+  variante: "a) un rucsac · b) o păsărică · c) o hartă veche"
+  raspuns: |
+    **a)** În interviul din lecție, cineva a uitat un rucsac (și alte lucruri, ca telefoane).
+sectiuni:
+- id: interviu
+  titlu: "Interviul"
+  toc: Interviul
+  md: |
+    Interviu **scris de noi**, personaj inventat:
+
+    :::box The taxi driver
+    ***Q1: When did you start? A: I've been a taxi driver for four years. Before that I was a bus driver. Q2: Have you ever had any famous passengers? A: Yes, I have. Last year a singer got in my taxi. Traffic was terrible and she missed her plane! Q3: Have passengers ever left anything in your taxi? A: Oh yes! People have left phones, umbrellas and rucksacks. Once, a passenger left a guitar. Q4: What's the worst part of your job? A: I've always enjoyed it, but waiting is the worst part.***
+    :::
+
+    [[lab taxi]]
+
+    [[mini]]
+- id: exercitii
+  titlu: "Întrebări"
+  toc: Întrebări
+  md: |
+    :::rezolvat Exemplu rezolvat: răspunde
+    *Why did the singer miss her plane?*
+    - Textul: **traffic was terrible**.
+    - Răspuns: ***Because traffic was terrible.***
+    :::
+
+    :::randul Rândul tău: completează
+    *She was a ___ driver before she became a taxi driver.*
+    raspuns: bus
+    indiciu: Vehiculul.
+    rezolvare: ***bus***
+    :::
+
+    [[mini]]
+- id: cuvinte
+  titlu: "Cuvinte"
+  toc: Cuvinte
+  md: |
+    :::cards
+    ***a passenger*** = un pasager
+    ***traffic*** = trafic
+    ***a taxi driver*** = șofer de taxi
+    ***leave (left)*** = a lăsa / a uita
+    ***the worst part*** = partea cea mai rea
+    ***independent*** = independent
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**passenger** = pasager."
+- "**leave – left** = a uita."
+- "**I've been** (present perfect) pentru perioade până acum."
+- "**Question words**: when, why, what."
+- "**traffic** = trafic."
+greseli:
+- ["She has start driving.", "She has **started** driving."]
+- ["The singer have missed it.", "The singer **has** missed it."]
+glosar:
+- ["a passenger", "un pasager"]
+- ["traffic", "trafic"]
+- ["a taxi driver", "un șofer de taxi"]
+- ["leave / left", "a lăsa / a lăsat"]
+- ["the worst part", "partea cea mai rea"]
+- ["famous", "celebru"]
+- ["an umbrella", "o umbrelă"]
+- ["a plane", "un avion"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 3. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [exploring-differences.html, "Lecția anterioară: Train to exams: Exploring differences"]
+- [present-perfect-vs-past-simple.html, "Lecția următoare: Grammar: Present perfect vs. past simple"]
+intrebari:
+- {id: "e3g-m1", at: interviu, sec: interviu, t: mcq, q: "Cât timp a fost Ioana șoferiță?", o: ["patru ani", "un an", "zece ani", "o lună"], a: 0, e: "Four."}
+- {id: "e3g-m2", at: interviu, sec: interviu, t: mcq, q: "Ce a fost înainte?", o: ["șofer de autobuz", "profesor", "doctor", "pilot"], a: 0, e: "Bus."}
+- {id: "e3g-m3", at: exercitii, sec: exercitii, t: mcq, q: "De ce a pierdut cântăreața avionul?", o: ["trafic", "a dormit", "a uitat biletul", "ploaie"], a: 0, e: "Traffic."}
+- {id: "e3g-m4", at: exercitii, sec: exercitii, t: mcq, q: "Partea cea mai rea a meseriei:", o: ["așteptarea", "pasagerii", "banii", "mașina"], a: 0, e: "Waiting."}
+- {id: "e3g-m5", at: cuvinte, sec: cuvinte, t: mcq, q: "„Passenger” înseamnă…", o: ["pasager", "șofer", "bilet", "drum"], a: 0, e: "Passenger."}
+- {id: "e3g-m6", at: cuvinte, sec: cuvinte, t: mcq, q: "„Traffic” înseamnă…", o: ["trafic", "vitezometru", "zăpadă", "șină"], a: 0, e: "Traffic."}
+- {id: "e3g-1", at: final, sec: cuvinte, t: match, q: "Potrivește.", pairs: [["passenger", "pasager"], ["traffic", "trafic"], ["leave", "a lăsa"], ["independent", "independent"]], e: "Cuvinte."}
+- {id: "e3g-2", at: final, sec: interviu, t: tf, q: "Un pasager a uitat o chitară.", a: true, e: "Da."}
+- {id: "e3g-3", at: final, sec: interviu, t: tf, q: "Ioana nu a avut niciodată pasageri celebri.", a: false, e: "A avut."}
+- {id: "e3g-4", at: final, sec: interviu, t: mcq, q: "„Have passengers ever left anything?” folosește…", o: ["present perfect", "past simple", "will", "imperativ"], a: 0, e: "Present perfect."}
+- {id: "e3g-5", at: final, sec: exercitii, t: mcq, q: "Past simple al lui „leave”:", o: ["left", "leaved", "leaves", "leaving"], a: 0, e: "Left."}
+- {id: "e3g-6", at: final, sec: exercitii, t: tf, q: "„Last year a singer got in” e past simple.", a: true, e: "Da."}
+- {id: "e3g-7", at: final, sec: cuvinte, t: mcq, q: "„Taxi driver” e…", o: ["șofer de taxi", "mecanic", "pilot", "profesor"], a: 0, e: "Driver."}

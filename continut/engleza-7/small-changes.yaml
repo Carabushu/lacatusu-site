@@ -1,0 +1,108 @@
+slug: small-changes
+titlu: "Reading: Small changes, big consequences"
+eticheta: "Limba engleză · Unitatea 8 · Lecția 8 din 12"
+intrebare: "Poate un televizor „oprit” să consume curent?"
+intro: "**Reading**: un pliant cu *6 things you can do to help the environment* (scris de noi): aparate în *standby*, încărcătorul, sacoșe reutilizabile, robinetul, apa la spălatul pe dinți, ce faci cu obiectele vechi. Cum completezi propoziții din text și cum recunoști un *leaflet*. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Small changes, big consequences în engleză, clasa a VII-a: pliant cu 6 sfaturi pentru mediu (standby, charger, reuse bags, taps), cu vocabular și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un bec"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 60a90 90 0 0 1 50 165v40h-100v-40A90 90 0 0 1 200 60z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M160 290h80M170 320h60" stroke="#b4530a" stroke-width="12" stroke-linecap="round"/><path d="M200 140v60" stroke="#f0a05a" stroke-width="12" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Un televizor lăsat pe standby…"
+  variante: "a) nu consumă nimic · b) consumă curent · c) se strică"
+  raspuns: |
+    **b)** Chiar dacă luminița roșie pare puțin, aparatul consumă curent cât timp nu e oprit complet.
+sectiuni:
+- id: sfaturi
+  titlu: "Cele 6 sfaturi"
+  toc: Sfaturile
+  md: |
+    Pliantul de mai jos e scris de noi:
+
+    :::cards
+    **1. Standby.** Don't leave your TV or computer on standby: unless you switch it off completely, it uses electricity.
+    **2. Charger.** When your phone is fully charged, disconnect the charger. Otherwise you waste energy.
+    **3. Bags.** Reuse your shopping bags: you save money and you produce less plastic waste.
+    **4. Teeth.** Don't let the water run when you brush your teeth. Use a cup.
+    **5. Taps.** Make sure none of your taps drip. A dripping tap wastes three or more litres a day.
+    **6. Throw away.** Think before you throw things away: give old things to a charity.
+    :::
+
+    [[lab sfaturi]]
+
+    [[mini]]
+- id: exercitii
+  titlu: "Completează propozițiile"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: completează
+    *A gadget on standby uses ___.*
+    - Din text: continuă să folosească **electricity**.
+    - Răspuns: ***electricity***.
+    :::
+
+    :::randul Rândul tău: completează
+    *When your phone is fully charged you should ___ the charger.* (a deconecta)
+    raspuns: disconnect
+    indiciu: Verbul care înseamnă *a opri conexiunea*.
+    rezolvare: ***disconnect***
+    :::
+
+    Alte propoziții: *Plastic bags are a problem for the environment because… (a lot of energy is needed to produce them and plastic waste is a danger).* *Taps should never… (drip).* *Before you throw something away, ask yourself who might… (use it / need it).*
+
+    [[mini]]
+- id: tu
+  titlu: "Ce faci tu?"
+  toc: Tu
+  md: |
+    Manualul cere să spui care sfaturi le urmezi deja, care ar fi ușor și care greu. Folosește: ***I already…***, ***It would be easy for me to…***, ***It would be difficult for me to…***.
+
+    :::ro În România
+    Poți reutiliza sacoșele (*reusable bags*) și poți duce sticlele și hârtia la reciclat. Unele orașe au coșuri separate (*different bins*).
+    :::
+
+    :::test
+    La test completezi un text sau răspunzi la întrebări despre tipul de text: este un **informative leaflet** (pliant) pentru **toți oamenii** care vor să ajute mediul.
+    ---
+    Aparatele în standby consumă puțin curent comparativ cu cele pornite, dar în total consumul poate fi mare; de aceea e bine să le oprești complet.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Standby** consumă curent: oprește complet aparatele."
+- "Deconectează **încărcătorul** când bateria e plină."
+- "**Reuse** bags; **don't waste water**; **drip** = a picura."
+- "Obiectele vechi: **give them to a charity**."
+- "Textul e un **informative leaflet**."
+greseli:
+- ["I leave on standby always.", "I **never leave** it on standby."]
+- ["a drips tap", "a **dripping** tap"]
+glosar:
+- ["standby", "în așteptare"]
+- ["charger", "încărcător"]
+- ["disconnect", "a deconecta"]
+- ["drip", "a picura"]
+- ["reuse", "a refolosi"]
+- ["plastic waste", "deșeuri de plastic"]
+- ["tap", "robinet"]
+- ["charity", "caritate"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 8. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [different-perspectives.html, "Lecția anterioară: Self-esteem: Different perspectives"]
+- [unless-conditional.html, "Lecția următoare: Grammar: Unless in first conditional"]
+intrebari:
+- {id: "e8h-m1", at: sfaturi, sec: sfaturi, t: mcq, q: "„Standby” înseamnă…", o: ["în așteptare, nu oprit complet", "oprit complet", "stricat", "nou"], a: 0, e: "Standby."}
+- {id: "e8h-m2", at: sfaturi, sec: sfaturi, t: mcq, q: "„Drip” înseamnă…", o: ["a picura", "a curge", "a îngheța", "a arde"], a: 0, e: "Drip."}
+- {id: "e8h-m3", at: exercitii, sec: exercitii, t: mcq, q: "„Disconnect” înseamnă…", o: ["a deconecta", "a conecta", "a încărca", "a arunca"], a: 0, e: "Disconnect."}
+- {id: "e8h-m4", at: exercitii, sec: exercitii, t: mcq, q: "Un aparat pe standby folosește…", o: ["electricitate", "apă", "aer", "nimic"], a: 0, e: "Electricity."}
+- {id: "e8h-m5", at: tu, sec: tu, t: mcq, q: "Pliantul este…", o: ["un informative leaflet", "o poveste", "un SMS", "un jurnal"], a: 0, e: "Leaflet."}
+- {id: "e8h-m6", at: tu, sec: tu, t: mcq, q: "„Charity” înseamnă…", o: ["organizație de caritate", "magazin", "școală", "bancă"], a: 0, e: "Charity."}
+- {id: "e8h-1", at: final, sec: sfaturi, t: match, q: "Potrivește.", pairs: [["standby", "în așteptare"], ["charger", "încărcător"], ["tap", "robinet"], ["bag", "sacoșă"]], e: "Cuvinte."}
+- {id: "e8h-2", at: final, sec: sfaturi, t: tf, q: "Robinetul care picură irosește apă.", a: true, e: "Three or more litres a day."}
+- {id: "e8h-3", at: final, sec: exercitii, t: mcq, q: "Cum economisești apă la spălatul pe dinți?", o: ["oprești apa și folosești un pahar", "lași apa să curgă", "folosești mai multă pastă", "te speli de două ori"], a: 0, e: "Cup."}
+- {id: "e8h-4", at: final, sec: exercitii, t: mcq, q: "De ce sunt sacoșele din plastic o problemă?", o: ["deșeurile din plastic sunt un pericol", "sunt scumpe", "sunt grele", "sunt mari"], a: 0, e: "Plastic waste."}
+- {id: "e8h-5", at: final, sec: tu, t: mcq, q: "„I already…” introduce…", o: ["ce faci deja", "ce vei face", "ce nu poți", "o întrebare"], a: 0, e: "Already."}
+- {id: "e8h-6", at: final, sec: tu, t: tf, q: "Aparatele oprite complet nu mai consumă curent din priză (la standby da).", a: true, e: "Standby uses electricity."}
+- {id: "e8h-7", at: final, sec: sfaturi, t: mcq, q: "„Reuse” înseamnă…", o: ["a refolosi", "a arunca", "a cumpăra", "a vinde"], a: 0, e: "Reuse."}
+- {id: "e8h-8", at: final, sec: sfaturi, t: mcq, q: "„Otherwise” înseamnă…", o: ["altfel", "mereu", "niciodată", "pentru că"], a: 0, e: "Otherwise."}

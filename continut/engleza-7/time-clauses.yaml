@@ -1,0 +1,109 @@
+slug: time-clauses
+titlu: "Grammar: Time clauses with when / as soon as"
+eticheta: "Limba engleză · Unitatea 7 · Lecția 8 din 15"
+intrebare: "„Te sun imediat ce ajung acasă”: de ce nu spui „will” după „as soon as”?"
+intro: "**Grammar**: propoziții de timp cu *when* și *as soon as* pentru viitor: *When we get to school, I'll take you to the nurse. As soon as I think of other examples, I'll tell you.* Regula (prezent după *when / as soon as*, *will* în propoziția principală) și exerciții de completat. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Time clauses with when and as soon as în engleză, clasa a VII-a: când și imediat ce pentru viitor, regula prezentului după when, exerciții ca la test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un ceas"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="120" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M200 200V120M200 200l55 30" stroke="#b4530a" stroke-width="14" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Cum spui „Te sun imediat ce ajung acasă”?"
+  variante: "a) I'll phone you as soon as I get home. · b) I'll phone you as soon as I will get home. · c) I phone you as soon as I'll get home."
+  raspuns: |
+    **a)** După *as soon as* și *when* folosim **prezentul simplu**, chiar dacă vorbim despre viitor.
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    Pentru viitor, după **when** (când) și **as soon as** (imediat ce) folosim **prezentul simplu**; în propoziția principală, **will + verb**:
+
+    :::cards
+    ***When we get to school, I'll take you to the nurse.*** = Când ajungem la școală, te duc la asistentă.
+    ***As soon as I think of other examples, I'll tell you.*** = Imediat ce mă gândesc la alte exemple, îți spun.
+    :::
+
+    Diferența: **when** = un moment în viitor; **as soon as** = *imediat* după un alt moment. Ambele vorbesc despre **viitor**, deși verbul e în prezent (*get*, *think*).
+
+    [[lab clauze]]
+
+    [[mini]]
+- id: exercitii
+  titlu: "Exerciții"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: completează cu verbul potrivit
+    *As soon as I ___ my exam results, I'll phone you.* (a primi)
+    - După *as soon as* → prezent simplu: *get*.
+    - Răspuns: ***get***. (nu *will get*)
+    :::
+
+    :::randul Rândul tău: completează
+    *The party will start as soon as my friend ___ with the music.* (a sosi)
+    raspuns: arrives
+    indiciu: Prezent, a treia persoană (+ -s).
+    rezolvare: ***arrives***
+    :::
+
+    :::sortare Prezent sau will?
+    nota: După when / as soon as: prezent; în rezultat: will.
+    cutii: prezent simplu | will + verb
+    - When I get home | 1 | După when.
+    - I'll check my messages | 2 | Rezultatul.
+    - As soon as I finish reading | 1 | După as soon as.
+    - I'll lend you the book | 2 | Rezultat.
+    - When the game ends | 1 | Prezent.
+    - we'll go and have a pizza | 2 | Rezultat.
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    La test completezi cu verbele din listă (*finish, get, arrive*) sau găsești greșeala: *When I finish reading the book, I lend it to you.* → *When I **finish** reading the book, I **will lend** it to you.* (în română pui viitor în ambele: *când voi termina… îți voi da*).
+
+    :::test
+    Verifică rapid: după *when / as soon as* niciodată *will*.
+    ---
+    *When* poate începe o întrebare (*When will you arrive?*): atunci *will* e corect, pentru că nu e propoziție de timp, ci o întrebare.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**When / as soon as + present simple**."
+- "Propoziția principală: **will + verb**."
+- "**As soon as** = imediat ce."
+- "În română pui viitor în ambele: în engleză prezent după *when*."
+- "**When will you arrive?** (întrebare) are *will*."
+greseli:
+- ["When I will finish, I'll call.", "When I **finish**, I'll call."]
+- ["As soon as I will get home, I phone you.", "As soon as I **get** home, I'll phone you."]
+glosar:
+- ["When we get to school, I'll take you to the nurse", "Când ajungem la școală, te duc la asistentă."]
+- ["As soon as I think of examples, I'll tell you", "Imediat ce mă gândesc la exemple, îți spun."]
+- ["When I get home, I'll check my messages", "Când ajung acasă, îmi verific mesajele."]
+- ["As soon as I get my results, I'll phone you", "Imediat ce primesc rezultatele, te sun."]
+- ["When the game ends, we'll have a pizza", "Când se termină meciul, mâncăm o pizza."]
+- ["When will you arrive", "Când vei ajunge?"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 7. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [first-conditional.html, "Lecția anterioară: Grammar: First conditional"]
+- [when-and-if.html, "Lecția următoare: Vocabulary: when and if"]
+intrebari:
+- {id: "e7h-m1", at: regula, sec: regula, t: mcq, q: "După „as soon as” folosim…", o: ["present simple", "will", "past simple", "-ing"], a: 0, e: "Present."}
+- {id: "e7h-m2", at: regula, sec: regula, t: mcq, q: "„As soon as” înseamnă…", o: ["imediat ce", "cât timp", "în ciuda", "pentru că"], a: 0, e: "As soon as."}
+- {id: "e7h-m3", at: exercitii, sec: exercitii, t: mcq, q: "„When I ___ home, I'll check my messages.”", o: ["get", "will get", "got", "getting"], a: 0, e: "Present."}
+- {id: "e7h-m4", at: exercitii, sec: exercitii, t: mcq, q: "„The game will start as soon as the rain ___.”", o: ["stops", "will stop", "stopped", "stop it"], a: 0, e: "Present."}
+- {id: "e7h-m5", at: test, sec: test, t: mcq, q: "Corectează: „When I finish the book, I lend it to you.”", o: ["I'll lend it", "I lent it", "I lending it", "I will lends it"], a: 0, e: "Will lend."}
+- {id: "e7h-m6", at: test, sec: test, t: tf, q: "După „when” (propoziție de timp, viitor) folosim „will”.", a: false, e: "Prezent."}
+- {id: "e7h-1", at: final, sec: regula, t: match, q: "Potrivește începutul cu sfârșitul.", pairs: [["When we get to school,", "I'll take you to the nurse."], ["As soon as I think of examples,", "I'll tell you."], ["When I get home,", "I'll check my messages."], ["As soon as I arrive,", "I'll call you."]], e: "Time clauses."}
+- {id: "e7h-2", at: final, sec: regula, t: mcq, q: "„When” aici se referă la…", o: ["viitor", "trecut", "prezent", "nimic"], a: 0, e: "Viitor."}
+- {id: "e7h-3", at: final, sec: exercitii, t: mcq, q: "„I'll lend you the book as soon as I ___ reading it.”", o: ["finish", "will finish", "finished", "finishing"], a: 0, e: "Finish."}
+- {id: "e7h-4", at: final, sec: exercitii, t: mcq, q: "„When the game ___, we'll go for a pizza.”", o: ["ends", "will end", "ended", "ending"], a: 0, e: "Ends."}
+- {id: "e7h-5", at: final, sec: test, t: mcq, q: "Care întrebare e corectă?", o: ["When will you arrive?", "When you arrive will?", "When arrive you will?", "When will arrive you?"], a: 0, e: "Întrebare."}
+- {id: "e7h-6", at: final, sec: test, t: tf, q: "„When will you arrive?” e o propoziție de timp.", a: false, e: "E o întrebare."}
+- {id: "e7h-7", at: final, sec: regula, t: mcq, q: "Diferența: as soon as…", o: ["imediat după", "mai târziu", "niciodată", "în loc de"], a: 0, e: "Imediat."}
+- {id: "e7h-8", at: final, sec: exercitii, t: mcq, q: "„I'll phone you ___ I get home.”", o: ["when", "will", "than", "but"], a: 0, e: "When."}

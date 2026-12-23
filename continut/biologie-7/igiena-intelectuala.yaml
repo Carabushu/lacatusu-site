@@ -1,0 +1,130 @@
+slug: igiena-intelectuala
+titlu: "Igiena vieții intelectuale"
+eticheta: "Biologie · Unitatea 2 · Lecția 4 din 5"
+intrebare: "De ce înveți mai bine după o noapte de somn decât după încă o oră de învățat noaptea târziu?"
+intro: "Pentru că sistemul nervos obosește și se poate îmbolnăvi. Afli **ce îl amenință** (factorii de risc), ce înseamnă **oboseala nervoasă** și **surmenajul** și cum le previi."
+durata: cam 20 de minute
+descriere: "Igiena vieții intelectuale pentru clasa a VII-a: factori de risc mecanici, fizici, chimici, biologici și psihici pentru sistemul nervos, oboseală nervoasă, surmenaj, odihnă activă și pasivă."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un cap cu creierul, o lună și o plimbare în aer liber, pentru odihnă">
+  <circle cx="200" cy="170" r="110" fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="4"/>
+  <path d="M150 180 C140 130 190 100 220 120 C260 110 280 160 260 190 C270 220 230 240 210 222 C180 240 140 220 150 180Z" fill="#ffd166"/>
+  <path d="M120 320 C140 300 180 300 200 320 C220 300 260 300 280 320 L280 340 L120 340Z" fill="rgba(255,255,255,.25)" stroke="#fff" stroke-width="3"/>
+  <path d="M330 60 A40 40 0 1 0 360 120 A32 32 0 0 1 330 60Z" fill="#fff"/>
+  <text x="140" y="372" fill="#fff" font-size="17" font-family="Georgia,serif">somn și aer curat</text>
+  </svg>
+ghiceste:
+  intrebare: "Ai învățat intens, în salturi, o săptămână întreagă înainte de teză, dormind puțin. Ce risc apare?"
+  variante: "a) surmenajul intelectual · b) o creștere a numărului de neuroni · c) niciun risc, creierul nu obosește"
+  raspuns: |
+    **a)** Activitatea intelectuală **intensă și în salturi** poate duce la **oboseală nervoasă** și **surmenaj**: scade atenția și puterea de concentrare. Se previne cu somn, efort disciplinat și activități în aer liber.
+sectiuni:
+- id: factori
+  titlu: "Factorii de risc și efectele lor"
+  toc: Factori
+  md: |
+    Sistemul nervos poate fi afectat de mai multe feluri de factori de risc:
+
+    :::cards
+    **Mecanici** lovituri cu obiecte contondente, accidente rutiere. **Efecte:** leziuni ale organelor nervoase, rupturi de nervi, paralizii, boli.
+    **Fizici** radiațiile X. **Efect:** boli grave, de exemplu cancer.
+    **Chimici** alcool, nicotină, cofeină, droguri, exces de medicamente, lipsa vitaminelor PP și B1 (avitaminoze), alimente poluate cu plumb sau arsenic. **Efecte:** stare de ebrietate, tulburări de comportament, de văz și auz, intoxicații, scăderea reflexelor și atenției, tulburări de memorie, oboseală nervoasă, insomnie, delir, pierderea cunoștinței, agitație, violență, stres, dependență psihică și fizică.
+    **Biologici** virusuri, bacterii, protozoare, viermi intestinali, paraziți. **Efecte:** leziuni ale organelor nervoase și boli precum **meningita**, **poliomielita**, **turbarea (rabia)**, **sifilisul**.
+    **Psihici** emoții puternice, conflicte, suprasolicitare psihică. **Efecte:** surmenaj, boli psihice.
+    :::
+
+    :::sortare Ce fel de factor de risc este?
+    nota: Cele cinci tipuri: mecanic, fizic, chimic, biologic, psihic.
+    cutii: Mecanic | Fizic | Chimic | Biologic | Psihic
+    - lovitura cu un obiect contondent | 1 | Factor mecanic: poate leza organele nervoase.
+    - accident rutier | 1 | Factor mecanic.
+    - radiațiile X | 2 | Factor fizic; pot produce boli grave, de exemplu cancer.
+    - alcoolul | 3 | Factor chimic: stare de ebrietate, tulburări de comportament.
+    - nicotina | 3 | Factor chimic.
+    - drogurile | 3 | Factor chimic: dependență psihică și fizică.
+    - alimentele poluate cu plumb | 3 | Factor chimic: intoxicație.
+    - virusul care produce poliomielita | 4 | Factor biologic.
+    - bacteria care produce meningita | 4 | Factor biologic.
+    - suprasolicitarea psihică | 5 | Factor psihic: surmenaj.
+    - conflictele și emoțiile puternice | 5 | Factor psihic.
+    :::
+
+    [[mini]]
+- id: oboseala
+  titlu: "Oboseala nervoasă și surmenajul"
+  toc: Oboseala
+  md: |
+    **Oboseala nervoasă** și **surmenajul intelectual** înseamnă **scăderea puterii de concentrare și a puterii de muncă**. Au drept cauze **activitatea intelectuală intensă și în salturi** și **viața modernă, agitată**.
+
+    **Consecințele:** scade **atenția**, **recepționarea semnalelor din mediu**, **capacitatea de gândire** și **randamentul** activității intelectuale și fizice. În stadii avansate poate apărea **depresia nervoasă**: incapacitatea de a termina munca începută, cu **apatie și tristețe**.
+
+    [[lab somn]]
+
+    **Prevenirea** bolilor sistemului nervos:
+
+    :::cards
+    **Odihnă pasivă** (somn) și **odihnă activă** (plimbări în aer liber, excursii, activități sportive și de agrement).
+    **Disciplinarea efortului intelectual** și respectarea orelor de somn; alternarea **somnului și a stării de veghe**.
+    **Orientare școlară și profesională corectă.**
+    **Nutriție bună** a celulei nervoase: creierul are nevoie de **mult oxigen** și de un **aport constant de glucoză**.
+    **Evitarea** alcoolului, tutunului, drogurilor și a factorilor de risc.
+    :::
+
+    :::test
+    Manualul nu spune câte ore trebuie să dormi. **La test** ții minte rolul somnului ca odihnă pasivă.
+    ---
+    Specialiștii americani (CDC, pe baza recomandărilor Academiei Americane de Medicina Somnului) recomandă **9–12 ore** de somn la 6–12 ani și **8–10 ore** la 13–17 ani, pe zi, inclusiv la somnul de noapte.
+    :::
+
+    :::rezolvat Exemplu rezolvat: cum previi surmenajul?
+    **Cerința:** Un elev are teză în două zile și învață până noaptea târziu, fără pauze. Ce sfaturi i-ai da?
+    - Efortul intelectual în **salturi** și somnul puțin duc la **surmenaj**.
+    - Îi propui **somn la orele potrivite** (odihnă **pasivă**).
+    - Și **pauze cu plimbare în aer liber** (odihnă **activă**), cu învățatul distribuit în zile.
+    :::
+
+    :::randul Rândul tău: plimbarea
+    O plimbare în aer liber între două ore de învățat e un exemplu de odihnă pasivă sau activă?
+    raspuns: activă / odihnă activă / activa
+    indiciu: Te miști, nu doar dormi.
+    rezolvare: **Activă**: plimbările, excursiile și sportul sunt odihnă activă; somnul e odihnă pasivă.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Factori de risc** pentru sistemul nervos: **mecanici** (lovituri, accidente), **fizici** (radiații X), **chimici** (alcool, nicotină, droguri)."
+- "Factori **biologici** (virusuri, bacterii: **meningită**, **poliomielită**, **turbare**, **sifilis**) și **psihici** (emoții, conflicte)."
+- "**Oboseala nervoasă** și **surmenajul** scad **atenția**, capacitatea de **gândire** și randamentul."
+- "Cauze: efort intelectual **intens și în salturi** și viață agitată; în stadii avansate, **depresia nervoasă**."
+- "**Prevenire**: **odihnă pasivă** (**somn**) și **activă** (plimbări, sport)."
+- "Creierul are nevoie de **oxigen** și **glucoză**; se evită **alcoolul, tutunul, drogurile**."
+greseli:
+- ["Odihna activă înseamnă să dormi mai mult.", "Somnul e odihnă pasivă; plimbările în aer liber, excursiile și sportul sunt odihnă activă."]
+- ["Cafeaua și nicotina sunt factori de risc biologici.", "Sunt factori de risc chimici, ca alcoolul și drogurile."]
+- ["Surmenajul apare doar după efort fizic.", "Apare și după activitate intelectuală intensă și în salturi, sau din viață agitată."]
+glosar:
+- [factor de risc, "ceva care poate afecta sănătatea sistemului nervos"]
+- [oboseală nervoasă, "scăderea puterii de concentrare și de muncă"]
+- [surmenaj, "oboseală nervoasă prelungită, cu scăderea atenției și a randamentului"]
+- [odihnă pasivă, "somnul"]
+- [odihnă activă, "plimbări în aer liber, excursii, sport"]
+- [depresie nervoasă, "stadiu avansat: apatie, tristețe, incapacitatea de a termina munca începută"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea II, lecția „Igiena vieții intelectuale”."
+- "[How Much Sleep Do I Need?](https://www.cdc.gov/sleep/about/index.html) (CDC): 9–12 ore la 6–12 ani, 8–10 ore la 13–17 ani."
+linkuri_subsol:
+- [encefalul.html, "Lecția anterioară: Encefalul"]
+- [sistemul-nervos.html, "Lecția următoare: Recapitulare"]
+intrebari:
+- {id: "ii-m1", at: factori, sec: factori, t: mcq, q: "Alcoolul și nicotina sunt factori de risc:", o: ["mecanici", "fizici", "chimici", "biologici"], a: 2, e: "Substanțele chimice: alcool, nicotină, cofeină, droguri."}
+- {id: "ii-m2", at: factori, sec: factori, t: tf, q: "Meningita și poliomielita sunt boli produse de factori biologici.", a: true, e: "Virusuri și bacterii pot lăsa leziuni ale organelor nervoase: meningită, poliomielită, turbare, sifilis."}
+- {id: "ii-m3", at: oboseala, sec: oboseala, t: mcq, q: "Somnul este un exemplu de:", o: ["odihnă pasivă", "odihnă activă", "factor de risc", "efort intelectual"], a: 0, e: "Plimbările și sportul sunt odihnă activă."}
+- {id: "ii-m4", at: oboseala, sec: oboseala, t: tf, q: "Activitatea intelectuală în salturi poate duce la surmenaj.", a: true, e: "Intensă și în salturi, plus viața agitată, sunt cauze ale surmenajului."}
+- {id: "ii-1", at: final, sec: factori, t: mcq, q: "Radiațiile X sunt un factor de risc:", o: ["mecanic", "fizic", "chimic", "psihic"], a: 1, e: "Pot produce boli grave, de exemplu cancer."}
+- {id: "ii-2", at: final, sec: factori, t: match, q: "Potrivește factorul de risc cu tipul lui.", pairs: [["accident rutier", "mecanic"], ["drogurile", "chimic"], ["virusurile", "biologic"], ["conflictele puternice", "psihic"]], e: "Cele cinci tipuri: mecanic, fizic, chimic, biologic, psihic."}
+- {id: "ii-3", at: final, sec: factori, t: tf, q: "Lipsa vitaminelor PP și B1 e un factor de risc chimic.", a: true, e: "Carențele în vitamine (avitaminozele) sunt incluse la factorii chimici."}
+- {id: "ii-4", at: final, sec: oboseala, t: mcq, q: "Consecință a oboselii nervoase:", o: ["creșterea atenției", "scăderea atenției și a capacității de gândire", "mărirea randamentului", "mărirea numărului de neuroni"], a: 1, e: "Scad atenția, recepționarea semnalelor, gândirea și randamentul."}
+- {id: "ii-5", at: final, sec: oboseala, t: mcq, q: "Creierul are nevoie constantă de:", o: ["oxigen și glucoză", "doar lipide", "doar apă", "vitamina D"], a: 0, e: "Activitatea cerebrală normală cere cantități mari de oxigen și aport constant de glucoză."}
+- {id: "ii-6", at: final, sec: oboseala, t: tf, q: "Activitățile în aer liber ajută la prevenirea surmenajului.", a: true, e: "Plimbările, excursiile și sportul sunt odihnă activă."}
+- {id: "ii-7", at: final, sec: oboseala, t: mcq, q: "Depresia nervoasă, la stadiile avansate ale surmenajului, înseamnă:", o: ["apatie și tristețe, cu incapacitatea de a termina munca începută", "creșterea apetitului", "un reflex condiționat", "o infecție a nervilor"], a: 0, e: "E consecința unei oboseli nervoase prelungite."}
+- {id: "ii-8", at: final, sec: factori, t: tf, q: "Paraziții și viermii intestinali pot fi factori de risc biologici.", a: true, e: "Împreună cu virusurile, bacteriile și protozoarele."}

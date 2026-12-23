@@ -1,0 +1,105 @@
+slug: housework
+titlu: "Vocabulary: Housework"
+eticheta: "Limba engleză · Unitatea 1 · Lecția 8 din 15"
+intrebare: "Cine face curat acasă la tine: tu, părinții sau toți împreună?"
+intro: "**Vocabulary**: *housework*: *vacuum the floor, tidy up, do the ironing, do the shopping, set / clear the table, do the washing-up, make the beds, do the cooking, do the washing, load / empty the dishwasher*. Vorbești despre ce *trebuie* și ce *nu trebuie* să faci acasă, cu *have to* și *should*. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Housework în engleză, clasa a VII-a: vacuum the floor, tidy up, do the ironing, set the table, do the washing-up, make the beds, cu have to / don't have to și should."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un creion"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M110 300l20-70 150-150 50 50-150 150z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M130 230l50 50M260 100l50 50" stroke="#f0a05a" stroke-width="10"/></svg>
+ghiceste:
+  intrebare: "Care muncă de acasă faci cel mai des?"
+  variante: "a) pun masa · b) dau cu aspiratorul · c) alta"
+  raspuns: |
+    **a)** Orice răspuns e bun: în lecție vei învăța cum se spune fiecare treabă în engleză.
+sectiuni:
+- id: treburi
+  titlu: "Treburile casei"
+  toc: Treburile
+  md: |
+    :::cards
+    ***vacuum the floor*** = a da cu aspiratorul
+    ***tidy up*** = a face ordine
+    ***do the ironing*** = a călca
+    ***do the shopping*** = a face cumpărături
+    ***set / clear the table*** = a pune / a strânge masa
+    ***do the washing-up*** = a spăla vasele
+    ***make the beds*** = a face paturile
+    ***do the cooking*** = a găti
+    ***do the washing*** = a spăla rufe
+    ***load / empty the dishwasher*** = a încărca / descărca mașina de spălat vase
+    :::
+
+    [[lab treburi]]
+
+    [[mini]]
+- id: vorbire
+  titlu: "Vorbește despre tine"
+  toc: Vorbire
+  md: |
+    Folosește: ***I have to … · I don't have to … · I think that's fair / not fair. · Mothers / fathers should do more because …***
+
+    :::rezolvat Exemplu rezolvat: completează
+    *I have to ___ the table every evening.* (a pune)
+    - Pentru masă: *set the table*.
+    - Răspuns: ***set***
+    :::
+
+    :::randul Rândul tău: completează
+    *My brother ___ to do the washing-up on Sundays.* (trebuie)
+    raspuns: has
+    indiciu: *He* → *has to*.
+    rezolvare: ***has***
+    :::
+
+    [[mini]]
+- id: opinii
+  titlu: "Ce e corect?"
+  toc: Opinii
+  md: |
+    Discută cu un coleg: *I think everyone should do the same amount of work. It's not fair that …* Fii politicos și dă motive.
+
+    :::test
+    La test potrivești **fraze cu imagini** sau completezi cu verbe din listă (*vacuum, tidy, iron, set, clear, wash up*).
+    ---
+    Munca din casă e responsabilitatea tuturor membrilor familiei, nu doar a unuia: de asta discuția *fair / not fair* contează.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**vacuum the floor, tidy up, do the ironing**."
+- "**set / clear the table**; **do the washing-up**."
+- "**make the beds, do the cooking, do the washing**."
+- "**load / empty the dishwasher**."
+- "**I have to … / I don't have to …**"
+greseli:
+- ["do the beds", "**make** the beds"]
+- ["make the washing-up", "**do** the washing-up"]
+glosar:
+- ["vacuum the floor", "a da cu aspiratorul"]
+- ["tidy up", "a face ordine"]
+- ["do the ironing", "a călca"]
+- ["do the shopping", "a face cumpărături"]
+- ["set the table", "a pune masa"]
+- ["clear the table", "a strânge masa"]
+- ["do the washing-up", "a spăla vasele"]
+- ["make the beds", "a face paturile"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 1. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [must-mustnt.html, "Lecția anterioară: Grammar: must, mustn't, don't have to"]
+- [classroom-rules.html, "Lecția următoare: Self-esteem: Classroom rules"]
+intrebari:
+- {id: "e1h-m1", at: treburi, sec: treburi, t: mcq, q: "„Vacuum the floor” înseamnă…", o: ["a da cu aspiratorul", "a mătura cu mătura", "a spăla geamul", "a pune masa"], a: 0, e: "Vacuum."}
+- {id: "e1h-m2", at: treburi, sec: treburi, t: mcq, q: "„Do the ironing” înseamnă…", o: ["a călca", "a gătit", "a spăla", "a mătura"], a: 0, e: "Ironing."}
+- {id: "e1h-m3", at: treburi, sec: treburi, t: mcq, q: "„Set the table” înseamnă…", o: ["a pune masa", "a strânge masa", "a vinde masa", "a mânca"], a: 0, e: "Set."}
+- {id: "e1h-m4", at: treburi, sec: treburi, t: mcq, q: "„Clear the table” înseamnă…", o: ["a strânge masa", "a pune masa", "a picta masa", "a muta masa"], a: 0, e: "Clear."}
+- {id: "e1h-m5", at: vorbire, sec: vorbire, t: mcq, q: "Cu patul spunem…", o: ["make the bed", "do the bed", "set the bed", "clear the bed"], a: 0, e: "Make."}
+- {id: "e1h-m6", at: vorbire, sec: vorbire, t: mcq, q: "Cu vasele spunem…", o: ["do the washing-up", "make the washing-up", "set the washing-up", "tidy the washing-up"], a: 0, e: "Do."}
+- {id: "e1h-1", at: final, sec: treburi, t: match, q: "Potrivește.", pairs: [["tidy up", "a face ordine"], ["do the cooking", "a găti"], ["do the washing", "a spăla rufe"], ["make the beds", "a face paturile"]], e: "Treburi."}
+- {id: "e1h-2", at: final, sec: vorbire, t: tf, q: "„I don't have to” înseamnă „nu e necesar să”.", a: true, e: "Da."}
+- {id: "e1h-3", at: final, sec: opinii, t: mcq, q: "„It's not fair” înseamnă…", o: ["nu e corect", "e frumos", "e simplu", "e rapid"], a: 0, e: "Not fair."}
+- {id: "e1h-4", at: final, sec: opinii, t: mcq, q: "Cum spui „Cred că toți ar trebui să facă la fel”?", o: ["I think everyone should do the same.", "I think everyone shouldn't do.", "I does think.", "Everyone think."], a: 0, e: "Should."}
+- {id: "e1h-5", at: final, sec: opinii, t: tf, q: "Munca din casă e doar a unei persoane.", a: false, e: "E a tuturor."}
+- {id: "e1h-6", at: final, sec: treburi, t: mcq, q: "„Load the dishwasher” înseamnă…", o: ["a încărca mașina de spălat vase", "a goli mașina", "a spăla mașina", "a repara mașina"], a: 0, e: "Load."}
+- {id: "e1h-7", at: final, sec: vorbire, t: mcq, q: "„Do the shopping” înseamnă…", o: ["a face cumpărături", "a găti", "a spăla", "a călca"], a: 0, e: "Shopping."}

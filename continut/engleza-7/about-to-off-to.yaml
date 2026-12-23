@@ -1,0 +1,98 @@
+slug: about-to-off-to
+titlu: "Vocabulary: about to, off to, on the point of"
+eticheta: "Limba engleză · Unitatea 10 · Lecția 4 din 13"
+intrebare: "Ce înseamnă „I'm off to Spain” și „He's about to attack me”?"
+intro: "**Vocabulary**: *phrases to talk about the future*: *be about to + verb* (imediat), *be off to + loc* (pe cale să plece la), *be on the point of + -ing* (pe punctul de a). Alegi forma potrivită și le folosești pentru viitorul foarte apropiat și pentru planuri de călătorie. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "about to, off to, on the point of în engleză, clasa a VII-a: viitorul foarte apropiat, planuri de călătorie, cu exerciții de alegere."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un om în mișcare"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="230" cy="90" r="30" fill="#b4530a"/><path d="M220 130l-30 80 60 40M190 210l-60 20M220 140l60 30M250 250l20 70" stroke="#b4530a" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Care e mai aproape în timp: „I'm about to leave” sau „I'll leave next year”?"
+  variante: "a) about to · b) next year · c) amândouă la fel"
+  raspuns: |
+    **a)** *About to* = imediat, în câteva clipe.
+sectiuni:
+- id: forme
+  titlu: "Trei expresii"
+  toc: Expresiile
+  md: |
+    :::cards
+    ***be about to + verb*** = pe cale să (imediat): *The film is about to start.*
+    ***be off to + loc*** = a pleca la: *I'm off to Spain on Tuesday.*
+    ***be on the point of + -ing*** = pe punctul de a: *She's on the point of crying.*
+    :::
+
+    [[lab expresii]]
+
+    [[mini]]
+- id: exercitii
+  titlu: "Alege forma"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: alege
+    *Careful! You're ___ hit your head.* (about to / off to)
+    - Urmează imediat o acțiune, cu verb → **about to**.
+    - Răspuns: ***about to***
+    :::
+
+    :::randul Rândul tău: completează
+    *We're ___ to France on holiday next month.* (off / about)
+    raspuns: off
+    indiciu: Plecare la un loc.
+    rezolvare: ***off***
+    :::
+
+    Alte exemple: *Jennifer looks as if she's about to start laughing.* · *They're off to the supermarket.* · *We're on the point of winning the match!*
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    :::test
+    La test alegi între *about to*, *off to* și *on the point of* (după structură: **verb**, **loc**, **-ing**).
+    ---
+    Cele trei expresii spun mai mult decât *going to*: ele arată cât de aproape e acțiunea.
+    :::
+
+    Reține: *on the point of* se urmează de **-ing**: *on the point of leaving*.
+
+    [[mini]]
+pe_scurt:
+- "**be about to + verb** = imediat."
+- "**be off to + loc** = a pleca la."
+- "**be on the point of + -ing** = pe punctul de a."
+- "Toate arată un **viitor foarte apropiat**."
+- "**off to** poate fi urmat de substantiv."
+greseli:
+- ["I'm about leaving.", "I'm about **to leave**."]
+- ["on the point of leave", "on the point of **leaving**"]
+glosar:
+- ["be about to", "pe cale să"]
+- ["be off to", "a pleca la"]
+- ["be on the point of", "pe punctul de a"]
+- ["immediately", "imediat"]
+- ["the very near future", "viitorul foarte apropiat"]
+- ["start laughing", "a începe să râdă"]
+- ["hit your head", "a te lovi la cap"]
+- ["on holiday", "în vacanță"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 10. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [future-forms-2.html, "Lecția anterioară: Grammar: Future forms (2)"]
+- [silver-linings.html, "Lecția următoare: Speaking: Silver Linings"]
+intrebari:
+- {id: "e10d-m1", at: forme, sec: forme, t: mcq, q: "„I'm off to Spain.” înseamnă…", o: ["plec în Spania", "am fost în Spania", "nu merg în Spania", "Spania e departe"], a: 0, e: "Off to."}
+- {id: "e10d-m2", at: forme, sec: forme, t: mcq, q: "„About to” se urmează de…", o: ["verb la infinitiv", "-ing", "substantiv", "adjectiv"], a: 0, e: "About to + verb."}
+- {id: "e10d-m3", at: forme, sec: forme, t: mcq, q: "„On the point of” se urmează de…", o: ["-ing", "infinitiv cu to", "substantiv", "nimic"], a: 0, e: "-ing."}
+- {id: "e10d-m4", at: forme, sec: forme, t: mcq, q: "„The film is about to start.” înseamnă…", o: ["va începe imediat", "a început", "nu începe", "începe mâine"], a: 0, e: "Imediat."}
+- {id: "e10d-m5", at: exercitii, sec: exercitii, t: mcq, q: "„Careful! You're ___ hit your head.”", o: ["about to", "off to", "on the point to", "going the"], a: 0, e: "About to."}
+- {id: "e10d-m6", at: exercitii, sec: exercitii, t: mcq, q: "„They're ___ to France on holiday.”", o: ["off", "about", "on", "point"], a: 0, e: "Off to."}
+- {id: "e10d-1", at: final, sec: forme, t: match, q: "Potrivește.", pairs: [["about to", "+ verb"], ["off to", "+ loc"], ["on the point of", "+ -ing"], ["going to", "plan"]], e: "Structuri."}
+- {id: "e10d-2", at: final, sec: forme, t: tf, q: "Toate trei exprimă un viitor foarte apropiat.", a: true, e: "Da."}
+- {id: "e10d-3", at: final, sec: test, t: mcq, q: "„We're on the point of ___ the match.” (win)", o: ["winning", "win", "to win", "won"], a: 0, e: "-ing."}
+- {id: "e10d-4", at: final, sec: test, t: mcq, q: "„She is about to ___.” (cry)", o: ["cry", "crying", "cries", "cried"], a: 0, e: "Verb."}
+- {id: "e10d-5", at: final, sec: exercitii, t: tf, q: "„I'm off to the shop” = plec la magazin.", a: true, e: "Da."}
+- {id: "e10d-6", at: final, sec: exercitii, t: mcq, q: "Care e corectă?", o: ["I'm off to school.", "I'm off go school.", "I'm off school to.", "I'm to off school."], a: 0, e: "Off to."}
+- {id: "e10d-7", at: final, sec: test, t: mcq, q: "„Looks as if she's about to ___.” (laugh)", o: ["laugh", "laughing", "laughed", "laughs"], a: 0, e: "Verb."}

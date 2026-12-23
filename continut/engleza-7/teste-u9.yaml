@@ -1,0 +1,81 @@
+# Teste recapitulative, Limba engleză 7, Unitatea 9: News from the future. Prefix id: ren9- (nu se schimbă).
+unitate: 9
+timp: 30
+nr_teste: 10
+intrebari:
+- {"id": "ren9-a01", "t": "mcq", "lectie": "future-news", "sec": "ziar", "q": "„Hologram” este…", "o": ["o imagine 3D", "un telefon", "o mașină", "un avion"], "a": 0, "e": "Hologram = imagine 3D."}
+- {"id": "ren9-a02", "t": "mcq", "lectie": "future-news", "sec": "ziar", "q": "„Journey” înseamnă…", "o": ["călătorie", "bilet", "oraș", "tren"], "a": 0, "e": "Journey."}
+- {"id": "ren9-a03", "t": "mcq", "lectie": "future-news", "sec": "corect", "q": "Antrenorul spune că vor antrena…", "o": ["și mai mult", "mai puțin", "deloc", "doar sâmbătă"], "a": 0, "e": "Even harder."}
+- {"id": "ren9-a04", "t": "mcq", "lectie": "better-future", "sec": "viitor", "q": "„No one is sick” înseamnă…", "o": ["Nimeni nu e bolnav.", "Toți sunt bolnavi.", "Unul e bolnav.", "Medicii lipsesc."], "a": 0, "e": "No one = nimeni."}
+- {"id": "ren9-a05", "t": "mcq", "lectie": "better-future", "sec": "parere", "q": "Care propoziție e corectă?", "o": ["I agree.", "I am agree.", "I agrees.", "I agreeing."], "a": 0, "e": "I agree."}
+- {"id": "ren9-a06", "t": "mcq", "lectie": "better-future", "sec": "parere", "q": "„I don't think that robots replacing people is a good thing” exprimă…", "o": ["o părere negativă", "o întrebare", "un ordin", "un plan"], "a": 0, "e": "Părere."}
+- {"id": "ren9-a07", "t": "mcq", "lectie": "future-forms", "sec": "test", "q": "„___ you doing anything on Friday?”", "o": ["Are", "Do", "Will", "Is"], "a": 0, "e": "Aranjament: Are you doing."}
+- {"id": "ren9-a08", "t": "mcq", "lectie": "future-forms", "sec": "test", "q": "„The restaurant ___ at 9 pm.” (orar)", "o": ["closes", "is closing at all", "will closing", "close"], "a": 0, "e": "Closes."}
+- {"id": "ren9-a09", "t": "mcq", "lectie": "future-forms", "sec": "sortare", "q": "„They're having a party on Tuesday.” este…", "o": ["aranjament", "predicție", "orar", "trecut"], "a": 0, "e": "Aranjament."}
+- {"id": "ren9-a10", "t": "mcq", "lectie": "future-time-words", "sec": "folosire", "q": "„I think robots will clean our houses ___.”", "o": ["in the near future", "yesterday", "last year", "ago"], "a": 0, "e": "Predicție."}
+- {"id": "ren9-a11", "t": "mcq", "lectie": "future-time-words", "sec": "folosire", "q": "„___ two weeks' time” se completează cu…", "o": ["In", "At", "On", "By day"], "a": 0, "e": "In."}
+- {"id": "ren9-a12", "t": "mcq", "lectie": "future-time-words", "sec": "folosire", "q": "Azi e luni. „The day after tomorrow” e…", "o": ["miercuri", "marți", "joi", "duminică"], "a": 0, "e": "Miercuri."}
+- {"id": "ren9-a13", "t": "mcq", "lectie": "personal-goals", "sec": "cum", "q": "Completează: „I'm going ___ study.”", "o": ["to", "for", "at", "of"], "a": 0, "e": "Going to."}
+- {"id": "ren9-a14", "t": "mcq", "lectie": "personal-goals", "sec": "sentimente", "q": "Un scop precis este…", "o": ["mai ușor de urmat", "mai greu de urmat", "inutil", "periculos"], "a": 0, "e": "Precis."}
+- {"id": "ren9-a15", "t": "mcq", "lectie": "personal-goals", "sec": "cum", "q": "Cum spui „Nu am de gând să stau târziu”?", "o": ["I'm not going to stay up late.", "I don't going stay.", "I not going stay.", "I am no going."], "a": 0, "e": "Not going to."}
+- {"id": "ren9-a16", "t": "mcq", "lectie": "party-chat", "sec": "chat", "q": "Băuturile vin…", "o": ["poimâine", "ieri", "acum", "mâine dimineață"], "a": 0, "e": "The day after tomorrow."}
+- {"id": "ren9-a17", "t": "mcq", "lectie": "party-chat", "sec": "cine", "q": "Cine coordonează planul?", "o": ["Sara", "Dan", "Tom", "Maya"], "a": 0, "e": "Sara."}
+- {"id": "ren9-a18", "t": "mcq", "lectie": "party-chat", "sec": "etichete", "q": "Pentru o propoziție pozitivă tag-ul este…", "o": ["negativ", "pozitiv", "absent", "mereu will"], "a": 0, "e": "Pozitiv → negativ."}
+- {"id": "ren9-a19", "t": "mcq", "lectie": "question-tags", "sec": "exercitii", "q": "„You've met Liam, ___?”", "o": ["haven't you", "don't you", "didn't you", "aren't you"], "a": 0, "e": "Have."}
+- {"id": "ren9-a20", "t": "mcq", "lectie": "question-tags", "sec": "exercitii", "q": "„He's Jamie's brother, ___?”", "o": ["isn't he", "doesn't he", "hasn't he", "is he"], "a": 0, "e": "Be."}
+- {"id": "ren9-a21", "t": "mcq", "lectie": "question-tags", "sec": "intonatie", "q": "Intonația urcătoare arată…", "o": ["o întrebare reală", "un ordin", "o glumă", "un plural"], "a": 0, "e": "Urcătoare = întrebare."}
+- {"id": "ren9-a22", "t": "mcq", "lectie": "so-nor-neither", "sec": "test", "q": "„I like pizza” — „___ do I.”", "o": ["So", "Nor", "Neither", "Not"], "a": 0, "e": "So."}
+- {"id": "ren9-a23", "t": "mcq", "lectie": "so-nor-neither", "sec": "test", "q": "„I never lie.” (negativ) — „___ do I.”", "o": ["Neither", "So", "Also", "Too"], "a": 0, "e": "Never = negativ."}
+- {"id": "ren9-a24", "t": "mcq", "lectie": "so-nor-neither", "sec": "test", "q": "Colocvial pentru „nici eu”:", "o": ["Me neither", "Me so", "So me", "Nor me do"], "a": 0, "e": "Me neither."}
+- {"id": "ren9-a25", "t": "mcq", "lectie": "arranging-a-party", "sec": "vorbire", "q": "„You should get permission first, ___?”", "o": ["shouldn't you", "should you", "don't you", "will you"], "a": 0, "e": "Should → shouldn't."}
+- {"id": "ren9-a26", "t": "mcq", "lectie": "arranging-a-party", "sec": "vorbire", "q": "„Organise food and drinks” înseamnă…", "o": ["organizezi mâncarea și băuturile", "arunci mâncarea", "cumperi un poster", "dansezi"], "a": 0, "e": "Organise."}
+- {"id": "ren9-a27", "t": "mcq", "lectie": "arranging-a-party", "sec": "verbe", "q": "„Guest” înseamnă…", "o": ["invitat", "gazdă", "tort", "poster"], "a": 0, "e": "Guest."}
+- {"id": "ren9-a28", "t": "mcq", "lectie": "invitation", "sec": "test", "q": "Ce nu pui pe un blog public?", "o": ["date personale", "o poză cu desene", "titlul", "o propoziție"], "a": 0, "e": "Fără date personale."}
+- {"id": "ren9-a29", "t": "mcq", "lectie": "invitation", "sec": "test", "q": "Cum închei invitația?", "o": ["RSVP", "Goodbye forever", "See you yesterday", "Stop"], "a": 0, "e": "RSVP."}
+- {"id": "ren9-a30", "t": "mcq", "lectie": "invitation", "sec": "blog", "q": "„Please don't bring pets” înseamnă…", "o": ["te rog nu aduce animale", "adu animale", "animalele plătesc", "animalele dansează"], "a": 0, "e": "Don't bring."}
+- {"id": "ren9-a31", "t": "mcq", "lectie": "weekend-plans", "sec": "expresii", "q": "Când spui „Thank goodness”?", "o": ["când ești ușurat", "când ești trist", "când pleci", "când ceri ceva"], "a": 0, "e": "Ușurare."}
+- {"id": "ren9-a32", "t": "mcq", "lectie": "weekend-plans", "sec": "ordine", "q": "Cine propune picnicul?", "o": ["Ada", "Ben", "Cora", "Dan"], "a": 0, "e": "Ada."}
+- {"id": "ren9-a33", "t": "mcq", "lectie": "weekend-plans", "sec": "expresii", "q": "„In other words,…” introduce…", "o": ["o reformulare", "o întrebare", "un ordin", "o glumă"], "a": 0, "e": "Reformulare."}
+- {"id": "ren9-a34", "t": "mcq", "lectie": "phrases-with-about", "sec": "tu", "q": "Cum spui „Mă trezesc pe la 7”?", "o": ["I get up at about 7.", "I get up about to 7.", "I get about up 7.", "I about get up 7."], "a": 0, "e": "About 7."}
+- {"id": "ren9-b01", "t": "tf", "lectie": "future-news", "sec": "ziar", "q": "Fanii din zece orașe vor vedea o hologramă.", "a": true, "e": "3D hologram."}
+- {"id": "ren9-b02", "t": "tf", "lectie": "better-future", "sec": "viitor", "q": "Un viitor cu aer mai curat e o idee pozitivă.", "a": true, "e": "Da."}
+- {"id": "ren9-b03", "t": "tf", "lectie": "future-forms", "sec": "reguli", "q": "Prezentul simplu poate vorbi despre viitor.", "a": true, "e": "Pentru orare."}
+- {"id": "ren9-b04", "t": "tf", "lectie": "future-time-words", "sec": "expresii", "q": "„The week after next” înseamnă săptămâna viitoare.", "a": false, "e": "E peste două săptămâni."}
+- {"id": "ren9-b05", "t": "tf", "lectie": "personal-goals", "sec": "cum", "q": "„I'm going to start as soon as I get home” e un plan.", "a": true, "e": "Plan."}
+- {"id": "ren9-b06", "t": "tf", "lectie": "party-chat", "sec": "cine", "q": "Maya se ocupă de mâncare și băuturi.", "a": true, "e": "Food."}
+- {"id": "ren9-b07", "t": "tf", "lectie": "question-tags", "sec": "regula", "q": "Cu present simple folosim don't / doesn't în tag.", "a": true, "e": "Da."}
+- {"id": "ren9-b08", "t": "tf", "lectie": "so-nor-neither", "sec": "regula", "q": "După neither folosim și not.", "a": false, "e": "Neither include negația."}
+- {"id": "ren9-b09", "t": "tf", "lectie": "arranging-a-party", "sec": "verbe", "q": "„Draw up a guest list” înseamnă a face lista de invitați.", "a": true, "e": "Da."}
+- {"id": "ren9-b10", "t": "tf", "lectie": "invitation", "sec": "structura", "q": "Invitația trebuie să spună data, ora și locul.", "a": true, "e": "Da."}
+- {"id": "ren9-b11", "t": "tf", "lectie": "weekend-plans", "sec": "poveste", "q": "Toți prietenii pot veni la picnic.", "a": false, "e": "Nu pot."}
+- {"id": "ren9-b12", "t": "tf", "lectie": "phrases-with-about", "sec": "exercitii", "q": "„I've forgotten about the party” = am uitat de petrecere.", "a": true, "e": "Da."}
+- {"id": "ren9-b13", "t": "tf", "lectie": "agreeing", "sec": "acord", "q": "„I didn't want to spoil it. — So did I.” e corect.", "a": false, "e": "Trebuie Neither did I."}
+- {"id": "ren9-b14", "t": "tf", "lectie": "life-in-the-future", "sec": "opinie", "q": "Nimeni nu poate ști sigur cum va fi viața peste 100 de ani.", "a": true, "e": "Da."}
+- {"id": "ren9-b15", "t": "tf", "lectie": "forum-post", "sec": "pasi", "q": "Răspunsul pe forum are 80–100 de cuvinte.", "a": true, "e": "Da."}
+- {"id": "ren9-b16", "t": "tf", "lectie": "news-from-the-future", "sec": "tabel", "q": "După un negativ folosim tag pozitiv.", "a": true, "e": "Da."}
+- {"id": "ren9-b17", "t": "tf", "lectie": "future-news", "sec": "corect", "q": "Biletele vor costa mai mult decât un bilet de autobuz.", "a": false, "e": "Less than a bus ticket."}
+- {"id": "ren9-b18", "t": "tf", "lectie": "better-future", "sec": "parere", "q": "La valori trebuie să dai un singur răspuns corect.", "a": false, "e": "Contează motivele."}
+- {"id": "ren9-c01", "t": "fill", "lectie": "future-forms", "sec": "reguli", "q": "The match ___ at 3 pm (orar). I ___ going to start training (plan). Robots ___ clean the house (predicție).", "a": ["starts", "am", "will"], "o": ["starts", "am", "will", "is starting", "won't"], "e": "Forme."}
+- {"id": "ren9-c02", "t": "fill", "lectie": "future-time-words", "sec": "expresii", "q": "Poimâine = the day ___ tomorrow. Peste doi ani = two years ___ now. În curând = before too ___.", "a": ["after", "from", "long"], "o": ["after", "from", "long", "next", "later"], "e": "Timp."}
+- {"id": "ren9-c03", "t": "fill", "lectie": "question-tags", "sec": "regula", "q": "She sings, ___ she? You won't say, ___ you? He can swim, ___ he?", "a": ["doesn't", "will", "can't"], "o": ["doesn't", "will", "can't", "does", "won't"], "e": "Tag-uri."}
+- {"id": "ren9-c04", "t": "fill", "lectie": "so-nor-neither", "sec": "regula", "q": "I love it. — So ___ I. I can't go. — ___ can I. I didn't see it. — Neither ___ I.", "a": ["do", "Nor", "did"], "o": ["do", "Nor", "did", "does", "So"], "e": "Acord."}
+- {"id": "ren9-c05", "t": "fill", "lectie": "arranging-a-party", "sec": "verbe", "q": "We ___ out the invitations. They ___ a DJ. We ___ up a guest list.", "a": ["send", "hire", "draw"], "o": ["send", "hire", "draw", "get", "make"], "e": "Petrecere."}
+- {"id": "ren9-c06", "t": "fill", "lectie": "phrases-with-about", "sec": "expresii", "q": "See you at ___ eleven. I'm ___ to leave. Sorry ___ that.", "a": ["about", "about", "about"], "o": ["about", "to", "of", "for", "on"], "e": "About."}
+- {"id": "ren9-c07", "t": "fill", "lectie": "weekend-plans", "sec": "expresii", "q": "___ goodness! That's a ___! ___ you!", "a": ["Thank", "shame", "Lucky"], "o": ["Thank", "shame", "Lucky", "Please", "Sorry"], "e": "Expresii."}
+- {"id": "ren9-c08", "t": "fill", "lectie": "forum-post", "sec": "expresii", "q": "I ___ with you. I ___ with you more. I'm not so ___ about that.", "a": ["agree", "couldn't agree", "sure"], "o": ["agree", "couldn't agree", "sure", "disagree", "am"], "e": "Forum."}
+- {"id": "ren9-d01", "t": "match", "lectie": "future-news", "sec": "ziar", "q": "Potrivește rubrica.", "coloane": ["Cuvânt", "Sens"], "pairs": [["Sky Train", "travel"], ["hologram singer", "entertainment"], ["robot referee", "sport"], ["self-cleaning T-shirt", "science and technology"]], "e": "Rubrici."}
+- {"id": "ren9-d02", "t": "match", "lectie": "future-forms", "sec": "reguli", "q": "Potrivește.", "coloane": ["Cuvânt", "Sens"], "pairs": [["will", "predicție"], ["be going to", "plan"], ["prezent continuu", "aranjament"], ["prezent simplu", "orar"]], "e": "Reguli."}
+- {"id": "ren9-d03", "t": "match", "lectie": "personal-goals", "sec": "scopuri", "q": "Potrivește.", "coloane": ["Cuvânt", "Sens"], "pairs": [["today", "azi"], ["this week", "săptămâna asta"], ["this year", "anul acesta"], ["in my lifetime", "în viața mea"]], "e": "Perioade."}
+- {"id": "ren9-d04", "t": "match", "lectie": "question-tags", "sec": "regula", "q": "Potrivește începutul cu tag-ul.", "coloane": ["Cuvânt", "Sens"], "pairs": [["You're doing it,", "aren't you?"], ["He can swim,", "can't he?"], ["It rained,", "didn't it?"], ["They have left,", "haven't they?"]], "e": "Tag-uri."}
+- {"id": "ren9-d05", "t": "match", "lectie": "arranging-a-party", "sec": "verbe", "q": "Potrivește verbul cu substantivul.", "coloane": ["Cuvânt", "Sens"], "pairs": [["draw up", "a guest list"], ["send out", "invitations"], ["hire", "a DJ"], ["get", "permission"]], "e": "Verbe."}
+- {"id": "ren9-d06", "t": "match", "lectie": "weekend-plans", "sec": "expresii", "q": "Potrivește.", "coloane": ["Cuvânt", "Sens"], "pairs": [["Thank goodness.", "Slavă Domnului."], ["What do you reckon?", "Ce părere ai?"], ["In other words,", "Cu alte cuvinte,"], ["That's a shame.", "Ce păcat."]], "e": "Expresii."}
+- {"id": "ren9-d07", "t": "match", "lectie": "agreeing", "sec": "acord", "q": "Potrivește.", "coloane": ["Cuvânt", "Sens"], "pairs": [["I can't wait.", "Nor can I."], ["I'm happy.", "So am I."], ["I checked it.", "So did I."], ["I didn't go.", "Neither did I."]], "e": "Acord."}
+- {"id": "ren9-d08", "t": "match", "lectie": "forum-post", "sec": "expresii", "q": "Potrivește.", "coloane": ["Cuvânt", "Sens"], "pairs": [["I agree with you.", "acord"], ["I disagree.", "dezacord"], ["Absolutely.", "acord total"], ["No way.", "dezacord puternic"]], "e": "Expresii."}
+- {"id": "ren9-e01", "t": "mcq", "aplicatie": true, "lectie": "future-news", "sec": "corect", "q": "Meciul de sâmbătă începe la…", "o": ["3 pm", "3 am", "9 pm", "12"], "a": 0, "e": "3 pm."}
+- {"id": "ren9-e02", "t": "mcq", "aplicatie": true, "lectie": "future-forms", "sec": "test", "q": "„Look! It ___ rain.” (nori negri)", "o": ["is going to", "goes", "went", "is"], "a": 0, "e": "Dovadă: is going to."}
+- {"id": "ren9-e03", "t": "mcq", "aplicatie": true, "lectie": "question-tags", "sec": "exercitii", "q": "„That meal was delicious, ___?”", "o": ["wasn't it", "was it", "didn't it", "isn't it"], "a": 0, "e": "Was."}
+- {"id": "ren9-e04", "t": "mcq", "aplicatie": true, "lectie": "weekend-plans", "sec": "poveste", "q": "Ben spune „Nor can I” după „I can't wait”: ce exprimă?", "o": ["acord", "refuz", "întrebare", "dorință de plecare"], "a": 0, "e": "Acord negativ."}
+- {"id": "ren9-e05", "t": "mcq", "aplicatie": true, "lectie": "agreeing", "sec": "joc", "q": "„Tonight I'm going to study, and so ___ my friend.”", "o": ["is", "does", "did", "has"], "a": 0, "e": "Is."}
+- {"id": "ren9-e06", "t": "mcq", "aplicatie": true, "lectie": "life-in-the-future", "sec": "articol", "q": "Școala viitorului are…", "o": ["e-books", "doar cărți tipărite", "fără elevi", "fără clase"], "a": 0, "e": "E-books."}
+- {"id": "ren9-e07", "t": "mcq", "aplicatie": true, "lectie": "forum-post", "sec": "pasi", "q": "Răspunsul are…", "o": ["două paragrafe", "zece paragrafe", "un cuvânt", "nici unul"], "a": 0, "e": "Două."}
+- {"id": "ren9-e08", "t": "mcq", "aplicatie": true, "lectie": "news-from-the-future", "sec": "test", "q": "„The week after next” e…", "o": ["peste două săptămâni", "săptămâna viitoare", "anul viitor", "poimâine"], "a": 0, "e": "Two weeks."}

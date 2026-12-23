@@ -1,0 +1,29 @@
+<div class="lab" id="lab-metode">
+<h3>Laborator: cum se înmulțește fiecare?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="chips" style="display:flex;flex-wrap:wrap;gap:8px;margin:10px 0"><button class="chip" data-k="tulpini">Tulpini subterane</button><button class="chip" data-k="butasire">Butășire</button><button class="chip" data-k="altoire">Altoire</button><button class="chip" data-k="marcotaj">Marcotaj</button><button class="chip" data-k="spori">Spori</button><button class="chip" data-k="inmugurire">Înmugurire</button><button class="chip" data-k="diviziune">Diviziune celulară</button></div>
+<div class="out" aria-live="polite" style="min-height:4.5em">Atinge o metodă de înmulțire asexuată.</div>
+<div class="ctl-joc" style="display:none;margin-top:8px"><button class="nxt">Altă întrebare</button></div>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-metode'), out = lab.querySelector('.out');
+const T = {"tulpini": ["Tulpini subterane", "Rizomi (căpșun), bulbi (ceapă), tuberculi (cartof): din ele cresc plante noi.", "Un cartof pus în pământ face lăstari și o plantă nouă. Ce metodă e?"], "butasire": ["Butășire", "Un fragment de rădăcină, tulpină sau frunză (butaș) face o plantă nouă; așa se înmulțesc mușcata sau begonia.", "Un fragment de frunză de begonie înrădăcinat dă o plantă nouă."], "altoire": ["Altoire", "Un fragment de plantă (altoi) se îmbină cu o plantă fixată în pământ (portaltoi); fructe mai bune sau plante mai rezistente.", "Un pom se îmbină cu altul ca să dea fructe mai bune și să reziste la boli."], "marcotaj": ["Marcotaj", "Un lăstar se înrădăcinează fără să fie desprins de planta-mamă (vița-de-vie).", "Lăstarul viței-de-vie prinde rădăcini fără să fie tăiat de planta-mamă."], "spori": ["Spori", "Celule speciale care dau un organism nou: la alge, ciuperci (sub pălărie), mușchi (în capsulă), ferigi (în sori).", "Sub frunza ferigii apar sori cu sporangi."], "inmugurire": ["Înmugurire", "O celulă face o umflătură (mugur) care crește: drojdia de bere.", "La drojdie, o celulă formează un mugur care crește și devine celulă nouă."], "diviziune": ["Diviziune celulară", "O celulă se împarte în două celule-fiice; la bacterii, la fiecare 20 de minute în condiții favorabile.", "O bacterie se împarte în două la fiecare 20 de minute."]};
+const chips = lab.querySelectorAll('.chip');
+let joc = false, tgt = null, ok = 0, tot = 0, first = true;
+chips.forEach(c => c.style.cssText = 'min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid var(--acc);background:#fff;color:var(--acc);font:inherit;cursor:pointer');
+const mark = k => chips.forEach(c => { const on = c.dataset.k === k; c.style.background = on ? 'var(--acc)' : '#fff'; c.style.color = on ? '#fff' : 'var(--acc)'; });
+const show = k => { out.innerHTML = '<b>' + T[k][0] + '.</b> ' + T[k][1]; mark(k); };
+const ask = () => { const ks = Object.keys(T); tgt = ks[Math.floor(Math.random() * ks.length)]; first = true; mark(null);
+  out.innerHTML = '<b>Întrebarea ' + (tot + 1) + ':</b> ' + T[tgt][2]; };
+chips.forEach(c => c.addEventListener('click', () => { const k = c.dataset.k; if (!joc) return show(k);
+  if (!tgt) return;
+  if (k === tgt) { if (first) ok++; tot++; out.innerHTML = '<span style="color:var(--good)">✔ Corect!</span> ' + T[k][1] + ' <i>(' + ok + ' din ' + tot + ' din prima încercare)</i>'; mark(k); tgt = null; }
+  else { first = false; out.innerHTML = '<span style="color:var(--bad)">✘ Nu, „' + T[k][0].toLowerCase() + '” nu se potrivește.</span> Mai încearcă.'; } }));
+lab.querySelector('.nxt').addEventListener('click', ask);
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+ lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); joc = b.dataset.m === 'joc';
+ lab.querySelector('.ctl-joc').style.display = joc ? 'block' : 'none';
+ if (joc) { ok = 0; tot = 0; ask(); } else { mark(null); out.textContent = "Atinge o metodă de înmulțire asexuată."; } }));
+}
+</script>

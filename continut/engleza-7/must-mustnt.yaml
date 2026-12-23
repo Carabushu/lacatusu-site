@@ -1,0 +1,107 @@
+slug: must-mustnt
+titlu: "Grammar: must, mustn't, don't have to"
+eticheta: "Limba engleză · Unitatea 1 · Lecția 7 din 15"
+intrebare: "„Nu trebuie să vii” și „Nu ai voie să vii”: aceeași frază în engleză?"
+intro: "**Grammar**: *must / mustn't* și diferența dintre *mustn't* și *don't have to*. *Must* = e obligatoriu; *mustn't* = e interzis; *don't have to* = nu e necesar. Potrivești propoziții cu situații (*You mustn't go swimming here: there are sharks.*). Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "must, mustn't și don't have to în engleză, clasa a VII-a: obligație, interdicție și lipsa necesității, cu exerciții, sortare și greșeli frecvente."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o bifă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="130" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M130 205l50 50 100-110" stroke="#b4530a" stroke-width="22" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "„You mustn't go in” și „You don't have to go in” spun același lucru?"
+  variante: "a) da · b) nu: unul interzice, altul nu cere · c) niciunul nu e corect"
+  raspuns: |
+    **b)** *Mustn't* = interzis; *don't have to* = nu e nevoie, dar poți dacă vrei.
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    :::cards
+    ***You must switch it off at night.*** = trebuie (obligatoriu).
+    ***You mustn't tell your teachers.*** = nu ai voie (interzis).
+    ***You don't have to do anything.*** = nu e necesar (poți, dar nu e nevoie).
+    :::
+
+    *Must* și *mustn't* sunt la fel pentru toate persoanele (*he must*, nu *he musts*) și au după ele verb fără *to*.
+
+    [[lab must]]
+
+    [[mini]]
+- id: sortare
+  titlu: "Joc: must, mustn't sau don't have to?"
+  toc: Joc
+  md: |
+    :::sortare Ce fel de regulă?
+    nota: Citește situația și alege.
+    cutii: must | mustn't | don't have to
+    - Wear a seat belt in the car. | 1 | Obligatoriu.
+    - Run across the road. | 2 | Interzis.
+    - Bring a pen (you can borrow one). | 3 | Nu e necesar.
+    - Switch off your phone in the exam. | 1 | Obligatoriu.
+    - Swim here: there are sharks. | 2 | Interzis.
+    - Come with me if you don't want to. | 3 | Nu e necesar.
+    :::
+
+    :::rezolvat Exemplu rezolvat: alege
+    *There are sharks, so you ___ go swimming.*
+    - Pericol → **interzis**.
+    - Răspuns: ***mustn't***
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    :::randul Rândul tău: completează
+    *I'm so thirsty. — Stop! You ___ drink that! It's dirty water.*
+    raspuns: mustn't
+    indiciu: E periculos.
+    rezolvare: ***mustn't***
+    :::
+
+    :::test
+    La test completezi dialoguri cu *must, mustn't, don't have to*. Dacă propoziția e „poți dacă vrei” → *don't have to*; dacă e „interzis” → *mustn't*; dacă e „obligatoriu” → *must*.
+    ---
+    *Must* e o obligație pusă de vorbitor; pentru reguli externe se folosește uneori *have to*, dar la test le tratăm la fel.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**must** = obligatoriu."
+- "**mustn't** = interzis."
+- "**don't have to** = nu e necesar."
+- "Fără **-s** la persoana a III-a."
+- "După **must / mustn't**: verb fără **to**."
+greseli:
+- ["You don't must go.", "You **mustn't** go. / You **don't have to** go."]
+- ["You mustn't to go.", "You **mustn't go**."]
+glosar:
+- ["You must wear a seat belt", "Trebuie să porți centura."]
+- ["You mustn't run across the road", "Nu ai voie să traversezi în fugă."]
+- ["You don't have to come", "Nu trebuie să vii."]
+- ["There are sharks", "Sunt rechini."]
+- ["It's dirty water", "E apă murdară."]
+- ["Stop", "Stai!"]
+- ["a rule", "o regulă"]
+- ["Be careful", "Fii atent!"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 1. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [robot-reviews-2066.html, "Lecția anterioară: Reading: Robots in 2066"]
+- [housework.html, "Lecția următoare: Vocabulary: Housework"]
+intrebari:
+- {id: "e1g-m1", at: regula, sec: regula, t: mcq, q: "„You ___ tell your teachers!” (interzis)", o: ["mustn't", "don't have to", "must", "have to"], a: 0, e: "Mustn't."}
+- {id: "e1g-m2", at: regula, sec: regula, t: mcq, q: "„You ___ switch it off at night.” (obligatoriu)", o: ["must", "mustn't", "don't have to", "shouldn't"], a: 0, e: "Must."}
+- {id: "e1g-m3", at: regula, sec: regula, t: mcq, q: "„You ___ come.” (nu e necesar)", o: ["don't have to", "mustn't", "must", "can't"], a: 0, e: "Nu e necesar."}
+- {id: "e1g-m4", at: regula, sec: regula, t: mcq, q: "Care e corectă?", o: ["He must go.", "He musts go.", "He must goes.", "He must to go."], a: 0, e: "Must go."}
+- {id: "e1g-m5", at: sortare, sec: sortare, t: mcq, q: "„Run across the road.” (periculos)", o: ["mustn't", "must", "don't have to", "should"], a: 0, e: "Mustn't."}
+- {id: "e1g-m6", at: sortare, sec: sortare, t: mcq, q: "„Wear a seat belt.” (regulă)", o: ["must", "mustn't", "don't have to", "can't"], a: 0, e: "Must."}
+- {id: "e1g-1", at: final, sec: regula, t: match, q: "Potrivește.", pairs: [["must", "obligatoriu"], ["mustn't", "interzis"], ["don't have to", "nu e necesar"], ["should", "sfat"]], e: "Sensuri."}
+- {id: "e1g-2", at: final, sec: regula, t: tf, q: "„You mustn't come” = „You don't have to come”.", a: false, e: "Sensuri diferite."}
+- {id: "e1g-3", at: final, sec: test, t: mcq, q: "„A: I don't want to go to the park. B: No problem. You ___ come.”", o: ["don't have to", "mustn't", "must", "can't"], a: 0, e: "Nu e necesar."}
+- {id: "e1g-4", at: final, sec: test, t: mcq, q: "„Stop! You ___ drink that!” (periculos)", o: ["mustn't", "don't have to", "must", "should"], a: 0, e: "Mustn't."}
+- {id: "e1g-5", at: final, sec: test, t: tf, q: "După mustn't urmează verb fără to.", a: true, e: "Da."}
+- {id: "e1g-6", at: final, sec: sortare, t: mcq, q: "„Switch off your phone in the exam.” (regulă)", o: ["must", "mustn't", "don't have to", "shouldn't"], a: 0, e: "Must."}
+- {id: "e1g-7", at: final, sec: regula, t: mcq, q: "„She ___ go to the dentist.” (e foarte necesar)", o: ["must", "mustn't", "doesn't have", "don't have"], a: 0, e: "Must."}

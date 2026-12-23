@@ -1,0 +1,100 @@
+slug: phrases-with-about
+titlu: "WordWise: Phrases with about"
+eticheta: "Limba engleză · Unitatea 9 · Lecția 12 din 15"
+intrebare: "De ce „about” apare în „about eleven”, „sorry about that” și „about to go”?"
+intro: "**WordWise**: expresii cu *about*: *about eleven* (aproximativ), *forgotten about* (a uita de), *sorry about that* (scuze pentru asta), *about to* (pe cale să), *What about you?* (Dar tu?). Completezi propoziții, potrivești întrebări și răspunsuri și vorbești despre tine. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Phrases with about în engleză, clasa a VII-a: about eleven, forgotten about, sorry about that, about to, What about you?, cu exerciții și potriviri."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un bec"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 60a90 90 0 0 1 50 165v40h-100v-40A90 90 0 0 1 200 60z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M160 290h80M170 320h60" stroke="#b4530a" stroke-width="12" stroke-linecap="round"/><path d="M200 140v60" stroke="#f0a05a" stroke-width="12" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "„I'm about to leave.” Pleci acum sau peste o oră?"
+  variante: "a) acum, imediat · b) peste o oră · c) deja ai plecat"
+  raspuns: |
+    **a)** *Be about to* = pe cale să, în curând, imediat.
+sectiuni:
+- id: expresii
+  titlu: "Cinci expresii cu about"
+  toc: Expresii
+  md: |
+    :::cards
+    ***about eleven*** = pe la unsprezece (aproximativ)
+    ***forgotten about…*** = am uitat de…
+    ***Sorry about that.*** = Îmi pare rău pentru asta.
+    ***I'm about to go.*** = Sunt pe cale să plec.
+    ***What about you?*** = Dar tu?
+    :::
+
+    [[lab about]]
+
+    [[mini]]
+- id: exercitii
+  titlu: "Completează"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: completează
+    *See you at ___ eleven.*
+    - Ora e aproximativă.
+    - Răspuns: ***about*** eleven.
+    :::
+
+    :::randul Rândul tău: completează
+    *Oh, I've ___ about the meeting!* (am uitat)
+    raspuns: forgotten
+    indiciu: Participiul lui *forget*.
+    rezolvare: ***forgotten***
+    :::
+
+    Potrivire: *How tall is Jack?* – *About 1 metre 65.* · *You haven't tidied up!* – *Oh, sorry about that.* · *Has your sister left school?* – *Yes, she's about to go to university.*
+
+    [[mini]]
+- id: tu
+  titlu: "Despre tine"
+  toc: Tu
+  md: |
+    Completează pentru tine: ***I usually get up at about …*** · ***Once, I forgot about …*** · ***I've got a friend who is about to …***.
+
+    :::test
+    La test completezi propoziții cu o expresie dată (*sorry about | about eleven | about you | forgotten about | about to*) și potrivești întrebări cu răspunsuri.
+    ---
+    *About* are multe sensuri: „aproximativ” (*about 20 people*), „despre” (*a book about space*), „pe cale să” (*about to*). Contextul decide.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**about eleven** = pe la unsprezece."
+- "**forgotten about** = am uitat de."
+- "**sorry about that** = scuze pentru asta."
+- "**be about to** = pe cale să."
+- "**What about you?** = Dar tu?"
+greseli:
+- ["I'm about go.", "I'm about **to** go."]
+- ["Sorry for about that.", "Sorry **about that**."]
+glosar:
+- ["about eleven", "pe la unsprezece"]
+- ["forgotten about", "am uitat de"]
+- ["sorry about that", "îmi pare rău pentru asta"]
+- ["about to", "pe cale să"]
+- ["What about you", "Dar tu?"]
+- ["How about…", "Ce zici de…?"]
+- ["about 1 metre 65", "aproximativ 1,65 m"]
+- ["tidy up", "a face ordine"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 9. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [weekend-plans.html, "Lecția anterioară: Photostory: Weekend plans"]
+- [agreeing.html, "Lecția următoare: Functions: Checking information and agreeing"]
+intrebari:
+- {id: "e9l-m1", at: expresii, sec: expresii, t: mcq, q: "„about eleven” înseamnă…", o: ["pe la 11", "exact 11", "11 oameni", "despre 11"], a: 0, e: "Aprox."}
+- {id: "e9l-m2", at: expresii, sec: expresii, t: mcq, q: "„Be about to” înseamnă…", o: ["pe cale să", "a vorbi despre", "a uita", "a aduce"], a: 0, e: "About to."}
+- {id: "e9l-m3", at: expresii, sec: expresii, t: mcq, q: "„Sorry about that.” se spune când…", o: ["ceri scuze", "te bucuri", "pleci", "întrebi"], a: 0, e: "Scuze."}
+- {id: "e9l-m4", at: expresii, sec: expresii, t: mcq, q: "„What about you?” înseamnă…", o: ["Dar tu?", "Cine ești?", "Unde ești?", "Cum te cheamă?"], a: 0, e: "Dar tu?"}
+- {id: "e9l-m5", at: exercitii, sec: exercitii, t: mcq, q: "„You haven't tidied up!” — ___", o: ["Oh, sorry about that.", "About eleven.", "Yes, she is.", "About 1.65 m."], a: 0, e: "Scuze."}
+- {id: "e9l-m6", at: exercitii, sec: exercitii, t: mcq, q: "„How tall is Jack?” — ___", o: ["About 1 metre 65.", "Sorry about that.", "Yes, it's not bad.", "I forgot."], a: 0, e: "Aprox."}
+- {id: "e9l-1", at: final, sec: exercitii, t: match, q: "Potrivește.", pairs: [["How tall is Jack?", "About 1.65 m."], ["You haven't tidied up!", "Sorry about that."], ["Why weren't you at the party?", "I forgot about it."], ["I love this music. What about you?", "Yes, it's not bad."]], e: "Potriviri."}
+- {id: "e9l-2", at: final, sec: exercitii, t: tf, q: "„I've forgotten about the party” = am uitat de petrecere.", a: true, e: "Da."}
+- {id: "e9l-3", at: final, sec: tu, t: mcq, q: "Cum spui „Mă trezesc pe la 7”?", o: ["I get up at about 7.", "I get up about to 7.", "I get about up 7.", "I about get up 7."], a: 0, e: "About 7."}
+- {id: "e9l-4", at: final, sec: tu, t: mcq, q: "„She's about to go to university.”", o: ["pleacă în curând la universitate", "a terminat universitatea", "nu vrea universitatea", "a uitat de universitate"], a: 0, e: "About to."}
+- {id: "e9l-5", at: final, sec: tu, t: tf, q: "„About” poate însemna „aproximativ”.", a: true, e: "Da."}
+- {id: "e9l-6", at: final, sec: expresii, t: mcq, q: "Care e corectă?", o: ["I'm about to leave.", "I'm about leave.", "I'm about leaving to.", "I'm to about leave."], a: 0, e: "About to + verb."}
+- {id: "e9l-7", at: final, sec: tu, t: mcq, q: "„A book about space” — „about” = …", o: ["despre", "pe la", "pe cale să", "de la"], a: 0, e: "Despre."}

@@ -1,0 +1,96 @@
+slug: non-stop-traveller
+titlu: "Reading: The non-stop traveller"
+eticheta: "Limba engleză · Unitatea 3 · Lecția 1 din 12"
+intrebare: "Se poate călători prin lume fără să fii bogat?"
+intro: "**Reading**: un blog despre o călătoare imaginară, *Nora*, care muncește în locurile prin care trece. Afli cum a ajuns să călătorească non-stop și exersezi *present perfect* în context. Textul e scris de noi, cu personaje inventate. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "The non-stop traveller în engleză, clasa a VII-a: un blog de călătorie, present perfect în context, vocabular de călătorie și întrebări de corectat."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un glob"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="130" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M120 140q40-30 60 10t-30 50-40 50M230 100q50 20 40 60t-40 40 10 70" fill="none" stroke="#f0a05a" stroke-width="12" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Cum poate cineva să călătorească mult fără mulți bani?"
+  variante: "a) primește bani de la prieteni · b) muncește în locurile unde ajunge · c) nu mănâncă deloc"
+  raspuns: |
+    **b)** În blogul din lecție, Nora lucrează câteva luni într-un loc, apoi pleacă mai departe.
+sectiuni:
+- id: blog
+  titlu: "Blogul"
+  toc: Blogul
+  md: |
+    Text **scris de noi**, cu un personaj inventat:
+
+    :::box Nora's travel blog: The non-stop traveller
+    ***Hello, readers! I've decided to write about Nora, a traveller I've just met. Until she was 28, she had a small shop in her home town. Then she made a big decision: she sold the shop and bought a rucksack. She hasn't got rich parents and she hasn't got a high-paying job. She's learned how to travel cheaply. She stays in a place for a few months and works in cafés or hotels. Then she moves on. She prefers trains and buses, but she's flown when it was necessary. She's visited more than twenty countries and she's slept on a boat, in tents and in a lighthouse! She's also started a blog to tell people how she does it. I think you should read it.***
+    :::
+
+    [[lab blog]]
+
+    [[mini]]
+- id: corecteaza
+  titlu: "Corectează"
+  toc: Corectează
+  md: |
+    :::rezolvat Exemplu rezolvat: corectează
+    *Nora got her money from rich parents.* (greșit)
+    - În text: **she hasn't got rich parents**; banii vin din muncă.
+    - Corectat: ***Nora earns money by working in the places she visits.***
+    :::
+
+    :::randul Rândul tău: completează
+    *Nora has visited more than ___ countries.*
+    raspuns: twenty / 20
+    indiciu: Cifra din text.
+    rezolvare: ***twenty***
+    :::
+
+    [[mini]]
+- id: cuvinte
+  titlu: "Cuvinte"
+  toc: Cuvinte
+  md: |
+    :::cards
+    ***rucksack*** = rucsac
+    ***move on*** = a pleca mai departe
+    ***earn money*** = a câștiga bani
+    ***cheaply*** = ieftin
+    ***decision*** = decizie
+    ***necessary*** = necesar
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**present perfect** = experiențe până acum, fără data exactă."
+- "**move on** = a pleca mai departe; **earn money** = a câștiga bani."
+- "Nora **muncește** în locurile prin care trece."
+- "**She hasn't got** = nu are (rude bogate)."
+- "**Travel** nu trebuie să fie scump."
+greseli:
+- ["She have visited twenty countries.", "She **has** visited twenty countries."]
+- ["She earn money.", "She **earns** money."]
+glosar:
+- ["a rucksack", "un rucsac"]
+- ["move on", "a pleca mai departe"]
+- ["earn money", "a câștiga bani"]
+- ["cheaply", "ieftin"]
+- ["a decision", "o decizie"]
+- ["a lighthouse", "un far"]
+- ["a blog", "un blog"]
+- ["necessary", "necesar"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 3. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [travel-broadens-the-mind.html, "Lecția următoare: Values: Travel broadens the mind"]
+intrebari:
+- {id: "e3a-m1", at: blog, sec: blog, t: mcq, q: "Ce a făcut Nora cu magazinul?", o: ["l-a vândut", "l-a ținut", "l-a spart", "l-a dat prietenilor"], a: 0, e: "Sold."}
+- {id: "e3a-m2", at: blog, sec: blog, t: mcq, q: "Cum se mută Nora de obicei?", o: ["cu trenul sau autobuzul", "doar cu elicopterul", "doar pe jos", "cu metroul"], a: 0, e: "Trains/buses."}
+- {id: "e3a-m3", at: corecteaza, sec: corecteaza, t: mcq, q: "De unde are Nora bani?", o: ["din muncă", "de la părinți bogați", "de la guvern", "din loterie"], a: 0, e: "Work."}
+- {id: "e3a-m4", at: corecteaza, sec: corecteaza, t: mcq, q: "Câte țări a vizitat?", o: ["peste douăzeci", "una", "trei", "sută"], a: 0, e: "Twenty."}
+- {id: "e3a-m5", at: cuvinte, sec: cuvinte, t: mcq, q: "„Rucksack” înseamnă…", o: ["rucsac", "bilet", "hartă", "pașaport"], a: 0, e: "Rucksack."}
+- {id: "e3a-m6", at: cuvinte, sec: cuvinte, t: mcq, q: "„Move on” înseamnă…", o: ["a pleca mai departe", "a rămâne", "a dormi", "a mânca"], a: 0, e: "Move on."}
+- {id: "e3a-1", at: final, sec: cuvinte, t: match, q: "Potrivește.", pairs: [["rucksack", "rucsac"], ["decision", "decizie"], ["cheaply", "ieftin"], ["earn", "a câștiga"]], e: "Cuvinte."}
+- {id: "e3a-2", at: final, sec: blog, t: tf, q: "Nora a dormit într-un far.", a: true, e: "Lighthouse."}
+- {id: "e3a-3", at: final, sec: blog, t: tf, q: "Nora are părinți bogați.", a: false, e: "Nu are."}
+- {id: "e3a-4", at: final, sec: blog, t: mcq, q: "„She's visited” e…", o: ["present perfect", "past simple", "future", "imperativ"], a: 0, e: "Has visited."}
+- {id: "e3a-5", at: final, sec: corecteaza, t: tf, q: "Nora lucrează în cafenele sau hoteluri.", a: true, e: "Da."}
+- {id: "e3a-6", at: final, sec: blog, t: mcq, q: "Ce face Nora ca să explice altora?", o: ["a pornit un blog", "a scris o carte", "a făcut un film", "nimic"], a: 0, e: "Blog."}
+- {id: "e3a-7", at: final, sec: cuvinte, t: mcq, q: "„Necessary” înseamnă…", o: ["necesar", "inutil", "periculos", "scump"], a: 0, e: "Necessary."}

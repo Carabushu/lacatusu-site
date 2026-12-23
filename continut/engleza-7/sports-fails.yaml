@@ -1,0 +1,107 @@
+slug: sports-fails
+titlu: "Reading: Your favourite sports fails"
+eticheta: "Limba engleză · Unitatea 2 · Lecția 6 din 11"
+intrebare: "Ce s-a întâmplat când mingea a lovit pasărea la tenis?"
+intro: "**Reading**: trei povești amuzante din sport, *Sports fails*, scrise de noi: o minge care lovește o pasăre, o fată lovită de o minge și un ciclist care sărbătorește prea devreme. Răspunzi la întrebări și observi *past continuous* și *past simple*. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Sports fails în engleză, clasa a VII-a: trei povești amuzante din sport (tenis, fotbal american, ciclism), past continuous și past simple în context, cu întrebări de înțelegere."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o carte deschisă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M60 290q70-30 140 0 70-30 140 0V120q-70-30-140 0-70-30-140 0z" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M200 120v170" stroke="#b4530a" stroke-width="8"/><path d="M95 170h70M95 205h70M235 170h70M235 205h70" stroke="#f0a05a" stroke-width="8" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "De ce e amuzant când un sportiv sărbătorește înainte de finiș?"
+  variante: "a) pentru că a câștigat · b) pentru că ar putea pierde · c) nu e amuzant"
+  raspuns: |
+    **b)** Sărbătoritul prea devreme poate costa victoria: ca în povestea ciclistului.
+sectiuni:
+- id: povesti
+  titlu: "Trei povești"
+  toc: Poveștile
+  md: |
+    Poveștile sunt **scrise de noi** (inspirate din întâmplări obișnuite, nu citate dintr-o sursă).
+
+    :::cards
+    ***1. The bird.*** *Two players were playing tennis in a big match when a bird flew past. The ball hit the bird and it fell to the ground. The players stopped and one of them picked it up. Suddenly the bird flew away again and everybody laughed.*
+    ***2. The ball.*** *A girl was watching a football match at the side of the ground. She was looking the other way when the ball hit her. She fell down. Everyone was worried but she stood up and laughed.*
+    ***3. The cyclist.*** *A cyclist was winning a race. While he was still cycling, he put his arms in the air to celebrate. Two seconds later he lost control and fell off. Another cyclist passed him and he came second.*
+    :::
+
+    [[lab fails]]
+
+    [[mini]]
+- id: intrebari
+  titlu: "Răspunde"
+  toc: Întrebări
+  md: |
+    :::rezolvat Exemplu rezolvat: răspunde
+    *Why didn't the girl see the ball coming?*
+    - Textul: **she was looking the other way**.
+    - Răspuns: ***Because she was looking the other way.***
+    :::
+
+    :::randul Rândul tău: completează
+    *The cyclist ___ control of the bike.* (past simple: a pierdut)
+    raspuns: lost
+    indiciu: Trecutul lui *lose*.
+    rezolvare: ***lost***
+    :::
+
+    Alte întrebări: *Why does the first story end in laughter?* (pasărea a zburat mai departe) · *Why did the cyclist come second?* (a căzut și altcineva l-a depășit).
+
+    [[mini]]
+- id: cuvinte
+  titlu: "Cuvinte"
+  toc: Cuvinte
+  md: |
+    :::cards
+    ***a bird*** = o pasăre
+    ***fell to the ground*** = a căzut la pământ
+    ***worried*** = îngrijorat
+    ***celebrate*** = a sărbători
+    ***lose control*** = a pierde controlul
+    ***pass*** = a depăși
+    :::
+
+    :::test
+    La test: potrivești poveștile cu imaginile, răspunzi *why* și *what*, observi *was/were + -ing* (acțiunea lungă) și *past simple* (acțiunea scurtă).
+    ---
+    Sărbătoritul prea devreme se numește uneori „a face o gafă”; în sport e și un risc de accident: terminarea cursei contează.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**was / were + -ing** = acțiunea lungă; **past simple** = acțiunea scurtă."
+- "**celebrate** = a sărbători; **lose control** = a pierde controlul."
+- "**fell off** = a căzut (de pe bicicletă)."
+- "**pass** = a depăși."
+- "**while + continuu**, **when + simplu**."
+greseli:
+- ["The ball was hitting her.", "The ball **hit** her."]
+- ["He losed control.", "He **lost** control."]
+glosar:
+- ["a bird", "o pasăre"]
+- ["fell to the ground", "a căzut la pământ"]
+- ["worried", "îngrijorat"]
+- ["celebrate", "a sărbători"]
+- ["lose control", "a pierde controlul"]
+- ["pass", "a depăși"]
+- ["a race", "o cursă"]
+- ["a match", "un meci"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 2. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [feelings-about-sports.html, "Lecția anterioară: Functions: Talking about feelings"]
+- [sequencing.html, "Lecția următoare: Train to exams: Sequencing"]
+intrebari:
+- {id: "e2f-m1", at: povesti, sec: povesti, t: mcq, q: "Ce a lovit mingea în prima poveste?", o: ["o pasăre", "un copac", "un arbitru", "un câine"], a: 0, e: "Bird."}
+- {id: "e2f-m2", at: povesti, sec: povesti, t: mcq, q: "Ce făcea ciclistul când a căzut?", o: ["sărbătorea cu brațele în aer", "bea apă", "se oprise", "își lega pantofii"], a: 0, e: "Celebrating."}
+- {id: "e2f-m3", at: intrebari, sec: intrebari, t: mcq, q: "De ce nu a văzut fata mingea?", o: ["se uita în altă parte", "dormea", "era orbită", "nu era acolo"], a: 0, e: "Other way."}
+- {id: "e2f-m4", at: intrebari, sec: intrebari, t: mcq, q: "Pe ce loc a ajuns ciclistul?", o: ["al doilea", "primul", "al treilea", "nu a terminat"], a: 0, e: "Second."}
+- {id: "e2f-m5", at: cuvinte, sec: cuvinte, t: mcq, q: "„Celebrate” înseamnă…", o: ["a sărbători", "a pierde", "a cădea", "a ajuta"], a: 0, e: "Celebrate."}
+- {id: "e2f-m6", at: cuvinte, sec: cuvinte, t: mcq, q: "„Lose control” înseamnă…", o: ["a pierde controlul", "a câștiga", "a opri", "a cânta"], a: 0, e: "Lose control."}
+- {id: "e2f-1", at: final, sec: povesti, t: match, q: "Potrivește.", pairs: [["fell off", "a căzut (de pe)"], ["pass", "a depăși"], ["worried", "îngrijorat"], ["bird", "pasăre"]], e: "Cuvinte."}
+- {id: "e2f-2", at: final, sec: povesti, t: tf, q: "Pasărea nu a mai zburat.", a: false, e: "A zburat."}
+- {id: "e2f-3", at: final, sec: intrebari, t: mcq, q: "„While he was cycling, he put his arms up” — acțiunea lungă e…", o: ["was cycling", "put", "arms", "up"], a: 0, e: "Continuu."}
+- {id: "e2f-4", at: final, sec: intrebari, t: mcq, q: "Care e past simple?", o: ["lost", "was cycling", "were playing", "was winning"], a: 0, e: "Lost."}
+- {id: "e2f-5", at: final, sec: cuvinte, t: tf, q: "„While” se folosește de obicei cu past continuous.", a: true, e: "Da."}
+- {id: "e2f-6", at: final, sec: cuvinte, t: mcq, q: "„Everyone was worried” înseamnă…", o: ["toți erau îngrijorați", "toți râdeau", "toți plecau", "toți dormeau"], a: 0, e: "Worried."}
+- {id: "e2f-7", at: final, sec: povesti, t: mcq, q: "Cine a ajutat-o pe fată după ce a căzut?", o: ["un jucător a verificat dacă e bine", "nimeni", "arbitrul a plecat", "a plecat singură"], a: 0, e: "Hugged."}

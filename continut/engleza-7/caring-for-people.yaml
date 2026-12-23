@@ -1,0 +1,103 @@
+slug: caring-for-people
+titlu: "Values: Caring for people and the environment"
+eticheta: "Limba engleză · Unitatea 1 · Lecția 2 din 15"
+intrebare: "Ce înseamnă să-ți pese: de oameni, de mediu, de muncă și de felul în care arăți?"
+intro: "**Values**: *Caring for people and the environment*. Potrivești patru feluri de a-ți păsa (*caring about the environment, the quality of your work, your appearance, other people*) cu propoziții, apoi răspunzi la întrebări despre un inventator. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Caring for people and the environment în engleză, clasa a VII-a: patru feluri de a-ți păsa (mediu, calitatea muncii, aspect, ceilalți), propoziții și întrebări."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o inimă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 320C70 230 70 110 140 90c40-12 60 14 60 40 0-26 20-52 60-40 70 20 70 140-60 230z" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M110 200h50l20-40 30 80 20-40h60" stroke="#f0a05a" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Când oferi cuiva jacheta ta, îți pasă de…"
+  variante: "a) mediu · b) alți oameni · c) aspectul tău"
+  raspuns: |
+    **b)** Îți pasă de alții (*caring about other people*).
+sectiuni:
+- id: valori
+  titlu: "Patru feluri"
+  toc: Valori
+  md: |
+    :::sortare Ce fel de grijă e?
+    nota: Alege cutia potrivită.
+    cutii: mediul | calitatea muncii | aspectul | alți oameni
+    - The water in many rivers is not clean. | 1 | Mediu.
+    - I need to check my homework again. | 2 | Calitatea muncii.
+    - I need to wash my hair. | 3 | Aspect.
+    - Are you cold? I can give you my jumper. | 4 | Alți oameni.
+    - Please switch off the radio, I'm doing my homework. | 4 | Respect pentru altul.
+    - I always turn off the tap. | 1 | Mediu.
+    - I want my project to be perfect. | 2 | Calitatea muncii.
+    - My shoes are dirty. | 3 | Aspect.
+    :::
+
+    [[lab grija]]
+
+    [[mini]]
+- id: intrebari
+  titlu: "Întrebări despre un inventator"
+  toc: Întrebări
+  md: |
+    :::rezolvat Exemplu rezolvat: la ce se potrivește?
+    *Does he care about the environment? Yes, because DryBath helps to save water.*
+    - Economisește apă → grijă pentru **mediu**.
+    - Răspuns: ***Yes, he cares about the environment.***
+    :::
+
+    :::randul Rândul tău: completează
+    *She gives her jumper to a friend: she ___ about other people.* (cares / care)
+    raspuns: cares
+    indiciu: Ea (persoana a III-a).
+    rezolvare: ***cares***
+    :::
+
+    [[mini]]
+- id: tu
+  titlu: "Tu ce faci?"
+  toc: Tu
+  md: |
+    Scrie o propoziție pentru fiecare fel de grijă: *I care about the environment because I recycle paper. I care about my work because I check my answers.*
+
+    :::test
+    La test potrivești **propoziții cu valori** și răspunzi la întrebări de tipul *Does he care about …?*
+    ---
+    A-ți păsa de tine (aspect, odihnă) nu e egoism: e și el o valoare, alături de grija pentru ceilalți.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**care about** + substantiv."
+- "Patru feluri: **environment, quality of your work, appearance, other people**."
+- "**He cares** (persoana a III-a, cu -s)."
+- "**Yes, because …** explică de ce."
+- "Grija pentru tine e **și ea o valoare**."
+greseli:
+- ["He care about the water.", "He **cares** about the water."]
+- ["care for about", "care **about**"]
+glosar:
+- ["care about", "a-ți păsa de"]
+- ["the environment", "mediul"]
+- ["appearance", "aspect"]
+- ["the quality of your work", "calitatea muncii"]
+- ["other people", "alți oameni"]
+- ["recycle", "a recicla"]
+- ["a jumper", "un pulover"]
+- ["switch off", "a stinge/opri"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 1. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [dry-bath-inventor.html, "Lecția anterioară: Reading: A young inventor"]
+- [have-to.html, "Lecția următoare: Grammar: have to / don't have to"]
+intrebari:
+- {id: "e1b-m1", at: valori, sec: valori, t: mcq, q: "„Caring about the environment” înseamnă…", o: ["îți pasă de mediu", "îți place cartea", "ești supărat", "mergi pe jos"], a: 0, e: "Environment."}
+- {id: "e1b-m2", at: valori, sec: valori, t: mcq, q: "„Appearance” înseamnă…", o: ["aspect", "ajutor", "mediu", "muncă"], a: 0, e: "Appearance."}
+- {id: "e1b-m3", at: intrebari, sec: intrebari, t: mcq, q: "„Are you cold? I can give you my jumper.” arată grijă pentru…", o: ["alți oameni", "mediu", "muncă", "aspect"], a: 0, e: "Other people."}
+- {id: "e1b-m4", at: intrebari, sec: intrebari, t: mcq, q: "„She cares about her work” înseamnă…", o: ["îi pasă de muncă", "nu-i pasă", "e obosită", "a plecat"], a: 0, e: "Work."}
+- {id: "e1b-m5", at: tu, sec: tu, t: mcq, q: "Completează: „He ___ about the environment.”", o: ["cares", "care", "caring", "cared not"], a: 0, e: "Cares."}
+- {id: "e1b-m6", at: tu, sec: tu, t: mcq, q: "Ce faci când îți pasă de mediu?", o: ["reciclezi", "arunci peste tot", "lași apa deschisă", "tai copacii"], a: 0, e: "Recycle."}
+- {id: "e1b-1", at: final, sec: valori, t: match, q: "Potrivește.", pairs: [["environment", "mediu"], ["appearance", "aspect"], ["quality", "calitate"], ["care about", "a-ți păsa de"]], e: "Cuvinte."}
+- {id: "e1b-2", at: final, sec: valori, t: tf, q: "Să-ți pese de aspectul tău e și el o valoare.", a: true, e: "Da."}
+- {id: "e1b-3", at: final, sec: intrebari, t: mcq, q: "„Does he care about other people?”", o: ["Yes, he does.", "Yes, he do.", "Yes, he is.", "No, he not."], a: 0, e: "Does."}
+- {id: "e1b-4", at: final, sec: intrebari, t: mcq, q: "Cum răspunzi: „Does she care about the environment?” (da)", o: ["Yes, she does.", "Yes, she cares.", "Yes, she is.", "Yes, she has."], a: 0, e: "Does."}
+- {id: "e1b-5", at: final, sec: tu, t: tf, q: "„I care about my work” înseamnă că îți pasă de calitatea muncii.", a: true, e: "Da."}
+- {id: "e1b-6", at: final, sec: valori, t: mcq, q: "„Switch off the radio, please” arată grijă pentru…", o: ["alt om", "mediu", "aspect", "muncă"], a: 0, e: "Respect."}
+- {id: "e1b-7", at: final, sec: tu, t: mcq, q: "„Environment” înseamnă…", o: ["mediu", "educație", "examen", "mașină"], a: 0, e: "Environment."}

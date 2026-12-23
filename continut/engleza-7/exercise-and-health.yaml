@@ -1,0 +1,103 @@
+slug: exercise-and-health
+titlu: "Values: Exercise and health"
+eticheta: "Limba engleză · Unitatea 7 · Lecția 2 din 15"
+intrebare: "De ce spunem „ar trebui să faci mișcare”, dar nu „trebuie să faci sport”?"
+intro: "**Rubrica Values**: sănătate și mișcare. Cum dai importanță sănătății pe o scară de la 1 la 5 și cum formulezi păreri cu *should, It's OK to…, You don't have to…, It's a good idea to…, A wonderful thing to do is…*. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Exercise and health, engleză clasa a VII-a: păreri despre sănătate și mișcare cu should, don't have to, it's a good idea to, pe o scară de la 1 la 5."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o inimă cu un puls"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 320C70 230 70 110 140 90c40-12 60 14 60 40 0-26 20-52 60-40 70 20 70 140-60 230z" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M110 200h50l20-40 30 80 20-40h60" stroke="#f0a05a" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Care propoziție spune că nu e obligatoriu să faci sport?"
+  variante: "a) You must do sport. · b) You don't have to do sport to be healthy. · c) You can't do sport."
+  raspuns: |
+    **b)** *Don't have to* = nu e obligatoriu. Diferă de *mustn't* (interzis).
+sectiuni:
+- id: pareri
+  titlu: "Cum spui ce crezi"
+  toc: Păreri
+  md: |
+    Manualul cere să dai o notă de la **1** (nu dă importanță sănătății) la **5** (dă mare importanță). Învață structurile care apar:
+
+    :::cards
+    ***You should do regular exercise.*** = Ar trebui să faci mișcare regulat.
+    ***It's OK to…*** = E în regulă să…
+    ***A wonderful thing to do is go for long walks.*** = Un lucru minunat e să faci plimbări lungi.
+    ***You don't have to do sport to be healthy.*** = Nu trebuie neapărat să faci sport.
+    ***It's a good idea to use the stairs.*** = E o idee bună să urci pe scări.
+    ***You should eat fewer sweets.*** = Ar trebui să mănânci mai puține dulciuri.
+    :::
+
+    [[lab sanatate]]
+
+    [[mini]]
+- id: nota
+  titlu: "Dă o notă propozițiilor"
+  toc: Nota
+  md: |
+    Propozițiile care dau **importanță mare** sănătății primesc 4–5: *You should do regular exercise.*, *It's a good idea to…*, *You should eat fewer sweets.* Cele care o ignoră primesc 1–2: *It's OK to spend a lot of time sitting in front of the TV.* Nu există un singur răspuns corect la părerea ta, dar trebuie să poți **explica**: *I think… because…*.
+
+    :::rezolvat Exemplu rezolvat: ce notă?
+    *It's a good idea to use the stairs and not the lift.*
+    - Fraza încurajează mișcarea → importanță mare pentru sănătate.
+    - Notă: ***5***. Motiv: *because exercise keeps us healthy*.
+    :::
+
+    :::randul Rândul tău: completează
+    *You ___ eat fewer sweets and more fruit.* (ar trebui)
+    raspuns: should
+    indiciu: Cuvântul care dă un sfat.
+    rezolvare: ***should***
+    :::
+
+    [[mini]]
+- id: grup
+  titlu: "Discuție în grup"
+  toc: Discuția
+  md: |
+    Manualul cere, în grup, să alegeți o notă comună și să scrieți o propoziție nouă. Folosește: ***We think… / We decided… / We gave it a… because…***.
+
+    *Fewer* se folosește cu numărabile (*fewer sweets*), *less* cu nenumărabile (*less sugar*).
+
+    :::ro Sănătatea ta
+    Câte ore de mișcare faci pe săptămână? Poți spune: *I walk to school every day. I should do more exercise.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Nota **1–5** arată cât de mult contează sănătatea într-o propoziție."
+- "**should** + verb = sfat; **don't have to** = nu e obligatoriu."
+- "**It's OK to…**, **It's a good idea to…**, **A wonderful thing to do is…**."
+- "**Fewer** + numărabile, **less** + nenumărabile."
+- "Explici cu **because**."
+greseli:
+- ["You must not do sport to be healthy.", "You **don't have to** do sport to be healthy."]
+- ["You should to eat fruit.", "You should **eat** fruit."]
+- ["less sweets", "**fewer** sweets"]
+glosar:
+- ["You should do regular exercise", "Ar trebui să faci mișcare regulat."]
+- ["It's OK to relax sometimes", "E în regulă să te relaxezi uneori."]
+- ["Go for long walks in the fresh air", "Fă plimbări lungi în aer curat."]
+- ["You don't have to do sport to be healthy", "Nu trebuie să faci sport ca să fii sănătos."]
+- ["It's a good idea to use the stairs", "E o idee bună să urci pe scări."]
+- ["You should eat fewer sweets", "Ar trebui să mănânci mai puține dulciuri."]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 7. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [future-bodies.html, "Lecția anterioară: Reading: Changing bodies"]
+- [will-wont.html, "Lecția următoare: Grammar: will / won't for predictions"]
+intrebari:
+- {id: "e7b-m1", at: pareri, sec: pareri, t: mcq, q: "„You don't have to…” înseamnă…", o: ["nu e obligatoriu să…", "e interzis să…", "trebuie să…", "poți să…"], a: 0, e: "Don't have to = nu e nevoie."}
+- {id: "e7b-m2", at: pareri, sec: pareri, t: mcq, q: "După „should” verbul vine…", o: ["la forma de bază", "cu to", "cu -ing", "cu -s"], a: 0, e: "Should + verb simplu."}
+- {id: "e7b-m3", at: nota, sec: nota, t: mcq, q: "Care propoziție dă mare importanță sănătății?", o: ["You should do regular exercise.", "It's OK to sit all day.", "Health doesn't matter.", "I never walk."], a: 0, e: "Importanță mare."}
+- {id: "e7b-m4", at: nota, sec: nota, t: tf, q: "„Fewer” se folosește cu substantive numărabile.", a: true, e: "Fewer sweets."}
+- {id: "e7b-m5", at: grup, sec: grup, t: mcq, q: "„___ sugar” (nenumărabil)", o: ["less", "fewer", "few", "many"], a: 0, e: "Less sugar."}
+- {id: "e7b-m6", at: grup, sec: grup, t: mcq, q: "Cum spui „am hotărât”?", o: ["We decided", "We decide to", "We deciding", "We decides"], a: 0, e: "Trecut."}
+- {id: "e7b-1", at: final, sec: pareri, t: match, q: "Potrivește.", pairs: [["It's a good idea to…", "e o idee bună să…"], ["You should…", "ar trebui să…"], ["It's OK to…", "e în regulă să…"], ["You don't have to…", "nu e obligatoriu să…"]], e: "Structuri."}
+- {id: "e7b-2", at: final, sec: pareri, t: tf, q: "„Mustn't” și „don't have to” înseamnă același lucru.", a: false, e: "Mustn't = interzis."}
+- {id: "e7b-3", at: final, sec: nota, t: mcq, q: "„Go for a walk” înseamnă…", o: ["a face o plimbare", "a merge la școală", "a alerga", "a călători"], a: 0, e: "Go for a walk."}
+- {id: "e7b-4", at: final, sec: nota, t: mcq, q: "Ce notă dai: „It's OK to spend all day in front of the TV”?", o: ["1–2", "5", "nu se poate", "10"], a: 0, e: "Ignoră sănătatea."}
+- {id: "e7b-5", at: final, sec: grup, t: mcq, q: "Explici o părere cu…", o: ["because", "but", "or", "so as"], a: 0, e: "Because = deoarece."}
+- {id: "e7b-6", at: final, sec: grup, t: tf, q: "Poți spune „I think… because…” pentru a-ți justifica nota.", a: true, e: "Da."}
+- {id: "e7b-7", at: final, sec: pareri, t: mcq, q: "„Regular exercise” înseamnă…", o: ["mișcare regulată", "mișcare rară", "somn", "mâncare"], a: 0, e: "Regular."}
+- {id: "e7b-8", at: final, sec: pareri, t: mcq, q: "„A wonderful thing to do” = …", o: ["un lucru minunat de făcut", "de neuitat", "de evitat", "cel mai rău"], a: 0, e: "Wonderful = minunat."}

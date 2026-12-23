@@ -1,0 +1,25 @@
+<div class="lab" id="lab-somn">
+<h3>Laborator: cât somn îți trebuie?</h3>
+<div class="grid">
+<svg viewBox="0 0 320 200" role="img" aria-label="O bară pentru orele de somn dintr-o zi, cu zona recomandată pentru un elev de 13–17 ani">
+<rect x="20" y="70" width="280" height="40" rx="8" fill="#dfe2e8"/>
+<rect class="rec" x="108" y="70" width="80" height="40" fill="#bfe8cc"/>
+<rect class="val" x="20" y="70" width="140" height="40" rx="8" fill="#5a2d91" style="transition:width .3s"/>
+<text x="20" y="140" font-size="13" fill="#555c6b">0 h</text><text x="285" y="140" font-size="13" fill="#555c6b" text-anchor="end">12 h</text>
+<text x="148" y="140" font-size="13" fill="#2a7a4a" text-anchor="middle">8–10 h</text>
+<text class="nr" x="160" y="50" font-size="22" font-weight="bold" fill="#10131a" text-anchor="middle">7 ore</text>
+</svg>
+<div>
+<label style="display:block;font-size:15px">Câte ore dormi, în medie, pe noapte? <input type="range" min="4" max="12" step="1" value="7" style="width:100%;accent-color:var(--acc)"></label>
+<div class="out" aria-live="polite" style="margin-top:8px"></div>
+</div>
+</div>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-somn'), r = lab.querySelector('input'), out = lab.querySelector('.out'), val = lab.querySelector('.val'), nr = lab.querySelector('.nr');
+const upd = () => { const h = +r.value; val.setAttribute('width', 280 * h / 12); nr.textContent = h + (h === 1 ? ' oră' : ' ore');
+ out.innerHTML = h < 8 ? '<b>Prea puțin.</b> Pentru 13–17 ani sunt recomandate 8–10 ore pe zi. Oboseala nervoasă scade atenția și puterea de gândire.' : h <= 10 ? '<b>În intervalul recomandat.</b> Somnul e „odihna pasivă” care previne surmenajul.' : '<b>Mai mult decât de obicei.</b> Dacă ai nevoie des de mult mai mult somn, merită să vorbești cu un medic.'; };
+r.addEventListener('input', upd); upd();
+}
+</script>

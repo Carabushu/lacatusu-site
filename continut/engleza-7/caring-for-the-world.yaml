@@ -1,0 +1,102 @@
+slug: caring-for-the-world
+titlu: "Values: Caring for the world"
+eticheta: "Limba engleză · Unitatea 8 · Lecția 2 din 12"
+intrebare: "Poți schimba lumea doar prin ce faci tu în fiecare zi?"
+intro: "**Rubrica Values**: valorile legate de mediu (*responsibility, future generations, protect endangered species, change our behaviour*) și cum îți spui părerea: *I think number … is an important value. I agree that… Politicians / People / Everybody should…*. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Caring for the world, engleză clasa a VII-a: valori despre mediu, responsabilitate, generații viitoare, cum îți exprimi părerea cu should și If we don't…"
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: globul pământesc"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="130" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M120 140q40-30 60 10t-30 50-40 50M230 100q50 20 40 60t-40 40 10 70" fill="none" stroke="#f0a05a" stroke-width="12" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Ce cuvânt se potrivește: „We have a ___ towards future generations.”"
+  variante: "a) responsibility · b) holiday · c) problem"
+  raspuns: |
+    **a)** *Responsibility* = responsabilitate. Prima valoare din listă.
+sectiuni:
+- id: valori
+  titlu: "Valorile din listă"
+  toc: Valorile
+  md: |
+    :::cards
+    ***We have responsibilities towards future generations.*** = Avem responsabilități față de generațiile viitoare.
+    ***Our behaviour can make a difference.*** = Comportamentul nostru poate schimba ceva.
+    ***Humans have a responsibility to protect endangered species.*** = Oamenii au responsabilitatea să protejeze speciile pe cale de dispariție.
+    ***We must change our behaviour towards our planet.*** = Trebuie să ne schimbăm comportamentul față de planetă.
+    ***All people have a right to live in peace.*** = Toți oamenii au dreptul de a trăi în pace.
+    ***People have a right to express their opinions freely.*** = Oamenii au dreptul să-și exprime liber părerile.
+    :::
+
+    În articolul „Hot topic” sunt legate de mediu: **1, 4, 5, 6**.
+
+    [[lab valori]]
+
+    [[mini]]
+- id: parere
+  titlu: "Cum îți spui părerea"
+  toc: Părerea
+  md: |
+    Modele din manual: ***I think number … is an important value. It says … and I agree that … . Do you agree?*** — ***Yes. If we don't …, then future generations will / won't … .*** — ***Politicians / People / Everybody should …*** — ***I think it's good that …***
+
+    :::rezolvat Exemplu rezolvat: formulează o părere
+    *Value 5: protect endangered species.*
+    - Spune ce crezi: *I think it's an important value.*
+    - Adaugă o consecință cu first conditional: *If we don't protect them, they'll disappear.*
+    - Răspuns: ***I think it's important. If we don't protect them, they will disappear.***
+    :::
+
+    :::randul Rândul tău: completează
+    *If we don't recycle, the planet ___ suffer.*
+    raspuns: will
+    indiciu: First conditional: if + prezent, … + verb.
+    rezolvare: ***will***
+    :::
+
+    [[mini]]
+- id: actiuni
+  titlu: "Ce pot face oamenii"
+  toc: Acțiuni
+  md: |
+    ***Politicians should make stricter laws.*** ***People should recycle.*** ***Everybody should save energy.*** *Should* + verb la forma de bază.
+
+    :::ro Ce poți face tu
+    Poți spune în engleză: *I walk to school. I switch off the lights. I recycle paper and plastic.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Responsibility** towards **future generations**; **our behaviour can make a difference**."
+- "**Politicians / People / Everybody should…**"
+- "Părere: **I think… I agree that…**"
+- "**If we don't…, future generations will / won't…**"
+- "Valorile 1, 4, 5, 6 sunt legate de articolul despre mediu."
+greseli:
+- ["We should to protect.", "We should **protect**."]
+- ["If we won't recycle, it will suffer.", "If we **don't** recycle, it **will** suffer."]
+glosar:
+- ["responsibility", "responsabilitate"]
+- ["future generations", "generațiile viitoare"]
+- ["behaviour", "comportament"]
+- ["make a difference", "a schimba ceva"]
+- ["protect", "a proteja"]
+- ["Politicians should make stricter laws", "Politicienii ar trebui să facă legi mai stricte."]
+- ["I think it's good that…", "Cred că e bine că…"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 8. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [hot-topic.html, "Lecția anterioară: Reading: Hot topic, the environment"]
+- [may-might-could.html, "Lecția următoare: Grammar: may, might, could"]
+intrebari:
+- {id: "e8b-m1", at: valori, sec: valori, t: mcq, q: "„Future generations” înseamnă…", o: ["generațiile viitoare", "prietenii noștri", "părinții noștri", "profesorii"], a: 0, e: "Future."}
+- {id: "e8b-m2", at: valori, sec: valori, t: mcq, q: "„Responsibility” înseamnă…", o: ["responsabilitate", "dreptate", "distracție", "dovadă"], a: 0, e: "Responsibility."}
+- {id: "e8b-m3", at: parere, sec: parere, t: mcq, q: "„I agree” înseamnă…", o: ["sunt de acord", "nu sunt de acord", "nu știu", "vreau"], a: 0, e: "Agree."}
+- {id: "e8b-m4", at: parere, sec: parere, t: mcq, q: "După „should” verbul vine…", o: ["la forma de bază", "cu to", "cu -ing", "cu -s"], a: 0, e: "Should + verb."}
+- {id: "e8b-m5", at: actiuni, sec: actiuni, t: mcq, q: "Cine ar trebui să facă legi mai stricte?", o: ["politicienii", "copiii", "animalele", "vecinii"], a: 0, e: "Politicians."}
+- {id: "e8b-m6", at: actiuni, sec: actiuni, t: tf, q: "„Everybody should save energy” e un sfat.", a: true, e: "Should."}
+- {id: "e8b-1", at: final, sec: valori, t: match, q: "Potrivește.", pairs: [["responsibility", "responsabilitate"], ["behaviour", "comportament"], ["future generations", "generații viitoare"], ["right", "drept"]], e: "Valori."}
+- {id: "e8b-2", at: final, sec: valori, t: mcq, q: "Valoarea „Our behaviour can make a difference” înseamnă că…", o: ["ce facem contează", "nu contează", "doar guvernele contează", "nimic nu se schimbă"], a: 0, e: "Make a difference."}
+- {id: "e8b-3", at: final, sec: parere, t: mcq, q: "„Do you agree?” cere…", o: ["acordul tău", "permisiunea", "banii", "timpul"], a: 0, e: "Agree."}
+- {id: "e8b-4", at: final, sec: parere, t: mcq, q: "Completează: „If we don't protect them, they ___ disappear.”", o: ["will", "would", "are", "do"], a: 0, e: "Will."}
+- {id: "e8b-5", at: final, sec: actiuni, t: mcq, q: "„Stricter laws” înseamnă…", o: ["legi mai stricte", "legi vechi", "legi noi", "nu există legi"], a: 0, e: "Stricter."}
+- {id: "e8b-6", at: final, sec: actiuni, t: tf, q: "„Politicians should do something” înseamnă „politicienii ar trebui să facă ceva”.", a: true, e: "Should."}
+- {id: "e8b-7", at: final, sec: valori, t: mcq, q: "Care valoare e legată de mediu?", o: ["We must change our behaviour towards our planet.", "People have a right to vote.", "All people can drive.", "Sport is good."], a: 0, e: "Planet."}
+- {id: "e8b-8", at: final, sec: parere, t: mcq, q: "„I think it's good that…” introduce…", o: ["o părere", "o întrebare", "o ordine", "un salut"], a: 0, e: "Părere."}

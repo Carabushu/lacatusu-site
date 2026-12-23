@@ -1,0 +1,114 @@
+slug: crazy-things
+titlu: "Reading: Crazy things parents say"
+eticheta: "Limba engleză · Unitatea 7 · Lecția 6 din 15"
+intrebare: "Ai auzit vreodată „o să-ți iasă ochi pătrați de la televizor”?"
+intro: "**Reading**: lucruri „nebunești” pe care le spun părinții copiilor, într-un chat scris de noi: *If you watch TV all the time, you'll get square eyes.* Ce e adevărat și ce e mit, cuvinte noi și exerciții ca la test. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Crazy things that parents say, engleză clasa a VII-a: chatul cu replicile părinților, mituri despre ochi, carrots, TV, cu vocabular și exerciții ca la test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: două baloane de dialog"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="60" y="80" width="200" height="130" rx="22" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M110 210l-10 50 50-40" fill="#fff" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/><rect x="170" y="190" width="170" height="110" rx="22" fill="#b4530a"/><path d="M100 130h120M100 165h80" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Ce se întâmplă dacă mănânci mulți morcovi?"
+  variante: "a) vezi în întuneric · b) nimic special, sunt sănătoși · c) devii portocaliu"
+  raspuns: |
+    **b)** Morcovii sunt buni pentru ochi (vitamina A), dar nu te fac să vezi în întuneric: e un **mit** răspândit în timpul războiului.
+sectiuni:
+- id: chat
+  titlu: "Chatul"
+  toc: Chatul
+  md: |
+    Chatul de mai jos e scris de noi, cu aceeași idee ca în manual:
+
+    **Maya:** *When we were noisy, my dad said: 'If I have to come over there, you won't be happy to see me!'*
+    **Alex:** *My mum always said: 'If you watch TV all the time, you'll get square eyes.'*
+    **Zara:** *And mine said: 'If you sit too close to the TV, you'll go blind.' Another one: 'If you eat all your carrots, you'll see in the dark.'*
+    **Mike:** *When I made a face, my mum said: 'If you go on making that face, the wind will change and your face will stay like that forever!'*
+
+    :::cards
+    ***square eyes*** = ochi pătrați
+    ***go blind*** = a orbi
+    ***make a noise*** = a face zgomot
+    ***make a face*** = a face grimase
+    ***carrot*** = morcov
+    ***see in the dark*** = a vedea în întuneric
+    :::
+
+    [[lab chat]]
+
+    [[mini]]
+- id: mituri
+  titlu: "Ce e adevărat?"
+  toc: Mituri
+  md: |
+    Toate aceste replici au aceeași structură: **If + prezent, will + verb**. Dar ce spune știința?
+
+    :::test
+    La test întrebările cer ce spun personajele: cine vorbește despre ochi (Pete, Susie), cine despre grimase (Mike), cine despre zgomot (Arlene).
+    ---
+    **TV** nu strică ochii (poate obosi privirea), **morcovii** nu dau vedere de noapte, iar **grimasele** nu rămân pe față. Sunt expresii „amuzante” ca să te facă să asculți.
+    :::
+
+    :::rezolvat Exemplu rezolvat: cine vorbește?
+    *Who talks about a vegetable?*
+    - Caută *carrots* în chat.
+    - Răspuns: ***Zara***.
+    :::
+
+    :::randul Rândul tău: completează
+    *If you watch TV all the time, you'll get square ___.*
+    raspuns: eyes
+    indiciu: Ce părți ale corpului se tem?
+    rezolvare: ***eyes***
+    :::
+
+    [[mini]]
+- id: voi
+  titlu: "Și la tine?"
+  toc: Tu
+  md: |
+    Manualul întreabă: *Do you know any more 'crazy' things that adults say to children?* Poți scrie în caiet: *If you don't eat your vegetables, you won't grow.* sau *If you go out without a coat, you'll catch a cold.*
+
+    :::ro Din România
+    Și la noi se spune „o să răcești dacă ieși cu părul ud” sau „dacă nu mănânci supa, nu crești mare”. În engleză: *If you go out with wet hair, you'll catch a cold.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**If + present simple, will + verb**: *If you watch TV all the time, you'll get square eyes.*"
+- "**make a noise, make a face** = a face zgomot, a face grimase."
+- "**Mituri**: TV, morcovii, grimasele nu fac ce se spune."
+- "**Square eyes** = ochi pătrați."
+- "La test: cine spune ce?"
+greseli:
+- ["If you will watch TV, you'll get square eyes.", "If you **watch** TV, you'll get square eyes."]
+- ["You see in the dark carrots.", "If you eat **carrots**, you'll see in the dark."]
+glosar:
+- ["square eyes", "ochi pătrați"]
+- ["go blind", "a orbi"]
+- ["make a noise", "a face zgomot"]
+- ["make a face", "a face grimase"]
+- ["carrot", "morcov"]
+- ["see in the dark", "a vedea în întuneric"]
+- ["If you watch TV all the time, you'll get square eyes", "Dacă te uiți mereu la TV, vei avea ochi pătrați."]
+- ["If you eat carrots, you'll see in the dark", "Dacă mănânci morcovi, vei vedea în întuneric."]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 7. Exemplele și textele sunt scrise de noi."
+- "[AAO: Five vision myths](https://www.aao.org/eye-health/tips-prevention/five-vision-myths): TV, citit și morcovii și vederea."
+linkuri_subsol:
+- [getting-help.html, "Lecția anterioară: Self-esteem: Getting help"]
+- [first-conditional.html, "Lecția următoare: Grammar: First conditional"]
+intrebari:
+- {id: "e7f-m1", at: chat, sec: chat, t: mcq, q: "„Make a noise” înseamnă…", o: ["a face zgomot", "a face o grimasă", "a cânta", "a tăcea"], a: 0, e: "Noise."}
+- {id: "e7f-m2", at: chat, sec: chat, t: mcq, q: "„Square eyes” înseamnă…", o: ["ochi pătrați", "ochi mari", "ochi albaștri", "ochelari"], a: 0, e: "Square = pătrat."}
+- {id: "e7f-m3", at: mituri, sec: mituri, t: mcq, q: "Cine vorbește despre morcovi?", o: ["Zara", "Alex", "Maya", "Mike"], a: 0, e: "Zara."}
+- {id: "e7f-m4", at: mituri, sec: mituri, t: tf, q: "Morcovii te fac să vezi în întuneric.", a: false, e: "Mit."}
+- {id: "e7f-m5", at: voi, sec: voi, t: mcq, q: "Structura: „If you ___, you'll …”", o: ["go out", "will go out", "going out", "went out will"], a: 0, e: "If + present."}
+- {id: "e7f-m6", at: voi, sec: voi, t: tf, q: "„If you eat all your carrots, you'll see in the dark” e o replică de părinte.", a: true, e: "Da."}
+- {id: "e7f-1", at: final, sec: chat, t: match, q: "Potrivește.", pairs: [["carrot", "morcov"], ["go blind", "a orbi"], ["make a face", "a face grimase"], ["square", "pătrat"]], e: "Cuvinte."}
+- {id: "e7f-2", at: final, sec: chat, t: mcq, q: "Cine a vorbit despre zgomot?", o: ["Maya", "Zara", "Alex", "Mike"], a: 0, e: "Maya."}
+- {id: "e7f-3", at: final, sec: mituri, t: mcq, q: "După „if” în aceste propoziții folosim…", o: ["present simple", "will", "past", "present perfect"], a: 0, e: "If + present."}
+- {id: "e7f-4", at: final, sec: mituri, t: mcq, q: "Ce adevăr spune „Ce se știe azi”?", o: ["TV nu strică ochii", "TV face ochii pătrați", "TV dă vedere de noapte", "TV vindecă"], a: 0, e: "TV nu strică ochii."}
+- {id: "e7f-5", at: final, sec: voi, t: mcq, q: "Cum continui: „If you go out with wet hair, you ___ a cold.”", o: ["'ll catch", "catch will", "will catching", "caught"], a: 0, e: "Will catch."}
+- {id: "e7f-6", at: final, sec: voi, t: tf, q: "„Will” se folosește în partea cu if.", a: false, e: "If + present; will în rezultat."}
+- {id: "e7f-7", at: final, sec: chat, t: mcq, q: "„Go on making a face” = …", o: ["a continua să faci grimase", "a opri", "a merge", "a pleca"], a: 0, e: "Go on = a continua."}
+- {id: "e7f-8", at: final, sec: mituri, t: mcq, q: "Mike a vorbit despre…", o: ["grimase", "zgomot", "carrots", "TV"], a: 0, e: "Face."}

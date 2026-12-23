@@ -1,0 +1,111 @@
+slug: arranging-a-party
+titlu: "Vocabulary: Arranging a party"
+eticheta: "Limba engleză · Unitatea 9 · Lecția 9 din 15"
+intrebare: "Ce trebuie făcut înainte de o petrecere, și în ce ordine?"
+intro: "**Vocabulary**: *Arranging a party*. Potrivești verbele cu substantivele ca să faci lista „to do”: *send out invitations, organise food and drinks, get permission, hire a DJ, draw up a guest list, decorate the room*. Spui în ce ordine ar trebui făcute lucrurile, cu *should* și un question tag. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Arranging a party în engleză, clasa a VII-a: send out invitations, hire a DJ, draw up a guest list, get permission, decorate the room, cu verbe și substantive potrivite."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un creion"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M110 300l20-70 150-150 50 50-150 150z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M130 230l50 50M260 100l50 50" stroke="#f0a05a" stroke-width="10"/></svg>
+ghiceste:
+  intrebare: "Care e primul lucru de făcut când vrei o petrecere la școală?"
+  variante: "a) decorezi sala · b) ceri permisiunea · c) alegi muzica"
+  raspuns: |
+    **b)** Fără permisiune nu poți folosi sala. De aceea „get permission” e de obicei primul punct de pe listă.
+sectiuni:
+- id: verbe
+  titlu: "Verbe + substantive"
+  toc: Verbele
+  md: |
+    :::cards
+    ***send out invitations*** = trimiți invitațiile
+    ***organise food and drinks*** = organizezi mâncarea și băuturile
+    ***get permission*** = obții permisiunea
+    ***hire a DJ*** = angajezi un DJ
+    ***draw up a guest list*** = faci lista de invitați
+    ***decorate the room*** = decorezi camera
+    :::
+
+    Lista „to do”: ***Get permission for the party.*** ***Draw up a guest list.*** ***Send out invitations.*** ***Hire a DJ.*** ***Organise food and drinks.*** ***Decorate the room.***
+
+    [[lab petrecere]]
+
+    [[mini]]
+- id: ordine
+  titlu: "Joc: în ce ordine?"
+  toc: Ordinea
+  md: |
+    :::ordine Pregătim petrecerea
+    limba: en
+    intrebare: Pune pașii pregătirii în ordine logică.
+    - Get permission for the party. | Fără permisiune nu poți începe.
+    - Draw up a guest list. | Afli câți oameni vin.
+    - Send out invitations. | Invitații pentru cei de pe listă.
+    - Hire a DJ and order food. | Cu cifra aproximativă a invitaților.
+    - Decorate the room. | În ultima zi, înainte de petrecere.
+    :::
+
+    :::rezolvat Exemplu rezolvat: potrivește
+    *decorate* + ?
+    - Ce decorezi la o petrecere? O cameră.
+    - Răspuns: ***decorate the room***
+    :::
+
+    [[mini]]
+- id: vorbire
+  titlu: "Spune ce ar trebui să faci"
+  toc: Vorbire
+  md: |
+    Pentru a propune ordinea: ***You should get permission first, shouldn't you?*** · ***We should hire the DJ before we send out the invitations, shouldn't we?***
+
+    :::randul Rândul tău: completează
+    *We need to ___ the guest list.* (a face; verb cu *up*: draw ___)
+    raspuns: draw up
+    indiciu: Verbul frazal pentru *a întocmi o listă*.
+    rezolvare: ***draw up***
+    :::
+
+    :::test
+    La test potrivești **verbele cu substantivele**: *send out | invitations*, *get | permission*, *hire | a DJ*, *draw up | a guest list*, *decorate | the room*, *organise | food and drinks*.
+    ---
+    Ordinea exactă a pașilor nu e fixă; la o petrecere reală, unele lucruri se fac în același timp.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**send out** invitations; **draw up** a guest list."
+- "**get** permission; **hire** a DJ; **decorate** the room."
+- "**organise** food and drinks."
+- "Ordinea: **permission → guest list → invitations → DJ and food → decorate**."
+- "Sugestie: **We should … , shouldn't we?**"
+greseli:
+- ["make a guest list up (fără sens)", "**draw up** a guest list"]
+- ["hire permission", "**get** permission"]
+glosar:
+- ["send out invitations", "a trimite invitațiile"]
+- ["draw up a guest list", "a face lista de invitați"]
+- ["get permission", "a obține permisiunea"]
+- ["hire a DJ", "a angaja un DJ"]
+- ["decorate the room", "a decora camera"]
+- ["organise food and drinks", "a organiza mâncarea și băuturile"]
+- ["a guest", "un invitat"]
+- ["a to-do list", "o listă de lucruri de făcut"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 9. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [so-nor-neither.html, "Lecția anterioară: Grammar: So, nor, neither for agreeing"]
+- [invitation.html, "Lecția următoare: Writing: An invitation"]
+intrebari:
+- {id: "e9i-m1", at: verbe, sec: verbe, t: mcq, q: "„Send out” se potrivește cu…", o: ["invitations", "permission", "a DJ", "the room"], a: 0, e: "Send out invitations."}
+- {id: "e9i-m2", at: verbe, sec: verbe, t: mcq, q: "„Hire” se potrivește cu…", o: ["a DJ", "permission", "a list", "an invitation"], a: 0, e: "Hire a DJ."}
+- {id: "e9i-m3", at: verbe, sec: verbe, t: mcq, q: "„Decorate” se potrivește cu…", o: ["the room", "food", "a list", "permission"], a: 0, e: "Decorate the room."}
+- {id: "e9i-m4", at: verbe, sec: verbe, t: mcq, q: "„Get” se potrivește cu…", o: ["permission", "a DJ", "a room", "a guest list"], a: 0, e: "Get permission."}
+- {id: "e9i-m5", at: ordine, sec: ordine, t: mcq, q: "Primul pas logic:", o: ["get permission", "decorate the room", "send out invitations", "hire a DJ"], a: 0, e: "Permisiunea."}
+- {id: "e9i-m6", at: ordine, sec: ordine, t: mcq, q: "Decorezi camera…", o: ["în ultima zi", "înainte de permisiune", "după petrecere", "niciodată"], a: 0, e: "La final."}
+- {id: "e9i-1", at: final, sec: verbe, t: match, q: "Potrivește verbul cu substantivul.", pairs: [["draw up", "a guest list"], ["send out", "invitations"], ["hire", "a DJ"], ["get", "permission"]], e: "Verbe."}
+- {id: "e9i-2", at: final, sec: vorbire, t: mcq, q: "„You should get permission first, ___?”", o: ["shouldn't you", "should you", "don't you", "will you"], a: 0, e: "Should → shouldn't."}
+- {id: "e9i-3", at: final, sec: verbe, t: tf, q: "„Draw up a guest list” înseamnă a face lista de invitați.", a: true, e: "Da."}
+- {id: "e9i-4", at: final, sec: ordine, t: tf, q: "Decorezi sala înainte să ai permisiunea.", a: false, e: "Permisiunea e prima."}
+- {id: "e9i-5", at: final, sec: vorbire, t: mcq, q: "„Organise food and drinks” înseamnă…", o: ["organizezi mâncarea și băuturile", "arunci mâncarea", "cumperi un poster", "dansezi"], a: 0, e: "Organise."}
+- {id: "e9i-6", at: final, sec: verbe, t: mcq, q: "„Guest” înseamnă…", o: ["invitat", "gazdă", "tort", "poster"], a: 0, e: "Guest."}
+- {id: "e9i-7", at: final, sec: ordine, t: mcq, q: "Cine se ocupă de muzică?", o: ["DJ-ul", "invitații", "directorul", "arbitrul"], a: 0, e: "DJ."}

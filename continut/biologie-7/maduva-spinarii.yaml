@@ -1,0 +1,172 @@
+slug: maduva-spinarii
+titlu: "Măduva spinării. Nervii"
+eticheta: "Biologie · Unitatea 2 · Lecția 2 din 5"
+intrebare: "De ce îți tragi mâna de pe o plită fierbinte înainte să apuci să gândești?"
+intro: "Pentru că ordinul pleacă din **măduva spinării**, nu din creier. Afli cum e făcută măduva, ce sunt **nervii** și cum funcționează un **reflex**, de la stimul până la răspuns."
+durata: cam 25 de minute
+descriere: "Măduva spinării și nervii pentru clasa a VII-a: substanță cenușie și albă, nervi senzitivi, motori și micști, nervul spinal, arcul reflex, reflexe monosinaptice și polisinaptice."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Coloana vertebrală cu măduva spinării, din care pornesc nervi spinali, și o mână care se retrage de la flacără">
+  <g fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="3"><rect x="110" y="40" width="40" height="320" rx="16"/></g>
+  <rect x="124" y="46" width="12" height="308" rx="6" fill="#ffd166"/>
+  <g stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"><path d="M136 100 L200 90 L260 70"/><path d="M136 150 L210 150 L280 160"/><path d="M136 200 L200 215 L270 250"/><path d="M136 260 L200 280 L240 330"/></g>
+  <circle cx="270" cy="66" r="7" fill="#fff"/><circle cx="284" cy="160" r="7" fill="#fff"/>
+  <text x="165" y="32" fill="#fff" font-size="17" font-family="Georgia,serif">măduva spinării</text>
+  <text x="262" y="204" fill="#fff" font-size="17" font-family="Georgia,serif">nerv spinal</text>
+  <text x="30" y="380" fill="#fff" font-size="17" font-family="Georgia,serif">coloana vertebrală</text>
+  </svg>
+desen_note:
+  "măduva spinării": "Organ nervos în canalul vertebral, de formă cilindrică; face funcția reflexă (substanța cenușie) și de conducere (substanța albă)."
+  "nerv spinal": "Nerv mixt, format din unirea rădăcinii posterioare (senzitivă) cu cea anterioară (motorie). De la măduvă pornesc 31 de perechi."
+  "coloana vertebrală": "Oasele vertebre își suprapun orificiile și formează canalul vertebral, în care stă măduva spinării."
+ghiceste:
+  intrebare: "Atingi o plită fierbinte și mâna se retrage instant. Cine a dat comanda de retragere?"
+  variante: "a) cortexul cerebral, după ce ai gândit · b) măduva spinării, printr-un reflex · c) inima"
+  raspuns: |
+    **b)** Reflexul de **retragere** se închide în **măduva spinării**: mâna se mișcă cu câteva milisecunde înainte ca semnalul să ajungă la creier. Creierul află abia după aceea.
+sectiuni:
+- id: maduva
+  titlu: "Alcătuirea măduvei spinării"
+  toc: Măduva
+  md: |
+    **Măduva spinării** e un organ nervos în formă de **cilindru**, situat în **canalul vertebral** (format din orificiile vertebrelor). Are protecție osoasă (coloana vertebrală) și protecție din **meninge** (țesuturi conjunctive).
+
+    În **secțiune transversală** vezi două substanțe:
+
+    :::cards
+    **Substanța cenușie** în interior, în forma literei **H**, cu **corpii neuronilor**. În centru, un **canal cu lichid cefalorahidian** (L.C.R., hrănește și protejează). Brațele H = **coarne**: **posterioare** (neuroni senzitivi și de asociație), **anterioare** (neuroni motori), **laterale** (neuroni vegetativi, pentru organele interne).
+    **Substanța albă** la exterior, formată din **prelungirile neuronilor**, în **cordoane** cu fascicule **ascendente** (urcă informații spre encefal) și **descendente** (coboară comenzi).
+    :::
+
+    [[lab sectiune]]
+
+    [[mini]]
+- id: nervi
+  titlu: "Nervii"
+  toc: Nervi
+  md: |
+    Un **nerv** e făcut din mai multe **fibre nervoase** (axoni și dendrite), **țesut conjunctiv** (în exterior și între mănunchiuri de fibre) și **vase de sânge**.
+
+    După fibrele pe care le conțin, nervii sunt:
+
+    :::cards
+    **Senzitivi** doar fibre senzitive: duc impulsul de la receptori spre centrii nervoși.
+    **Motori** doar fibre motorii: duc impulsul de la centrii nervoși spre mușchi.
+    **Micști** și fibre senzitive, și motorii. **Cei mai mulți** nervi din corp sunt micști.
+    :::
+
+    De la măduvă pornesc **31 de perechi de nervi spinali**, **micști**, simetrici. Ei inervează tot corpul, **mai puțin capul și gâtul**, care sunt inervate de **nervii cranieni**.
+
+    Un **nerv spinal** are **două rădăcini** (posterioară și anterioară), un **trunchi** și **ramuri**:
+
+    :::cards
+    **Rădăcina posterioară (dorsală)** **senzitivă**, cu **ganglion spinal** (neuroni senzitivi). Duce informații de la piele și mușchi spre măduvă.
+    **Rădăcina anterioară (ventrală)** **motorie**: duce comenzi spre mușchi sau glande.
+    **Trunchiul** **mixt**, din unirea celor două rădăcini; după un scurt traseu iese din coloană și se împarte în ramuri: **ramura dorsală** (mușchii și pielea spatelui și cefei) și **ramura ventrală** (partea anterolaterală a trunchiului și membrele).
+    :::
+
+    :::sortare Senzitiv, motor sau mixt?
+    nota: Întreabă-te ce fel de fibre are: doar spre centru, doar de la centru sau ambele.
+    cutii: Senzitiv | Motor | Mixt
+    - rădăcina posterioară | 1 | Duce informații spre măduvă.
+    - rădăcina anterioară | 2 | Duce comenzi spre mușchi sau glande.
+    - trunchiul nervului spinal | 3 | Rezultă din unirea celor două rădăcini.
+    - nervul spinal | 3 | Cei 31 de nervi spinali sunt micști.
+    - nerv care conține doar fibre senzitive | 1 | Duce impulsul de la receptori la centri.
+    - nerv care conține doar fibre motorii | 2 | Duce impulsul de la centri la mușchi.
+    :::
+
+    [[mini]]
+- id: reflex
+  titlu: "Funcția reflexă"
+  toc: Reflex
+  md: |
+    Măduva îndeplinește **două funcții**: **reflexă** (substanța cenușie) și de **conducere** (substanța albă, prin fasciculele ascendente și descendente).
+
+    **Reflexul** (actul reflex) e **răspunsul organismului la un stimul**. Baza lui anatomică e **arcul reflex**, cu **cinci componente**:
+
+    :::ordine Arcul reflex
+    intrebare: Pune în ordine componentele arcului reflex, de la stimul la răspuns.
+    - Receptorul | Structură specializată care transformă informația stimulului în impuls nervos.
+    - Calea aferentă (senzitivă) | Fibrele care duc informația spre centrul nervos.
+    - Centrul nervos | În substanța cenușie; prelucrează informația și elaborează comenzi.
+    - Calea eferentă (motorie) | Fibrele care duc comenzile spre efector.
+    - Efectorul | Mușchiul (răspuns motor) sau glanda (răspuns secretor).
+    :::
+
+    Reflexele medulare (spinale) sunt **somatice** (receptori în piele sau mușchi, efectori **mușchii striați**) sau **vegetative** (centrii în **coarnele laterale**, receptori în organele interne, efectori glande sau **mușchi netezi**, ori **miocard**).
+
+    :::cards
+    **Monosinaptic** o **singură sinapsă**, între doi neuroni (senzitiv și motor). Exemple: reflexul **rotulian** (extinderea gambei, ajută la echilibru) și **ahilian**.
+    **Polisinaptic** mai multe sinapse, **cel puțin trei neuroni** (senzitiv, unul sau mai mulți de asociație, motor). Exemplu: reflexul de **apărare (retragere)** la înțepătură sau obiect fierbinte.
+    **Vegetativ** exemple: pupilodilatator, cardioaccelerator, sudoral (transpirație), vasoconstrictor și vasodilatator, de ridicare a firelor de păr, de micțiune și de defecație.
+    :::
+
+    :::rezolvat Exemplu rezolvat: cine e cine în reflexul rotulian
+    **Cerința:** Medicul lovește ușor tendonul de sub rotulă și gamba se întinde. Identifică receptorul, centrul nervos și efectorul.
+    - Stimulul: lovitura ușoară; **receptorii** sunt în **tendon și mușchi** (reflex somatic).
+    - **Centrul nervos** e în **măduva spinării**, în substanța cenușie (reflex monosinaptic: doi neuroni).
+    - **Efectorul** e **mușchiul coapsei**, iar răspunsul e **întinderea gambei**.
+    :::
+
+    :::randul Rândul tău: câte sinapse?
+    Reflexul rotulian are o singură sinapsă între neuronul senzitiv și cel motor. Ce fel de reflex e el, după numărul de sinapse?
+    raspuns: monosinaptic / reflex monosinaptic
+    indiciu: Mono = unul.
+    rezolvare: **Monosinaptic**: o singură sinapsă, doi neuroni.
+    :::
+
+    [[mini]]
+- id: practic
+  titlu: "Lucrare practică: reflexele rotulian și ahilian"
+  toc: Practic
+  md: |
+    **Rotulian.** Un elev stă pe scaun cu un picior peste celălalt. Cu un **ciocănel** lovești ușor sub rotulă, pe **tendonul mușchiului coapsei**. Gamba se ridică repede: e o **extensie** (reflex monosinaptic, cu doi neuroni). Reflexul arată că **măduva spinării** funcționează bine.
+
+    **Ahilian.** Lovești cu ciocănelul **tendonul lui Ahile** și piciorul se întinde repede (extensie). Și acesta e monosinaptic și arată **integritatea măduvei**.
+pe_scurt:
+- "**Măduva spinării** e în **canalul vertebral**; funcții: **reflexă** (substanța cenușie) și de **conducere** (substanța albă)."
+- "**Substanța cenușie** are forma de **H**, cu corpii neuronilor, **coarne** (posterioare, anterioare, laterale) și **canal cu L.C.R.**."
+- "**Substanța albă** are cordoane cu fascicule **ascendente** și **descendente**."
+- "**Nervi**: **senzitivi**, **motori**, **micști** (cei mai mulți). **31 de perechi** de **nervi spinali** micști; capul și gâtul au **nervi cranieni**."
+- "**Nerv spinal**: **rădăcină posterioară** (senzitivă, cu **ganglion spinal**), **rădăcină anterioară** (motorie), **trunchi** mixt."
+- "**Arcul reflex**: **receptor**, **cale aferentă**, **centru nervos**, **cale eferentă**."
+- "Ultima componentă a arcului reflex e **efectorul** (mușchi sau glandă)."
+- "**Monosinaptic** (rotulian, ahilian: 2 neuroni) și **polisinaptic** (retragere: cel puțin 3 neuroni)."
+- "**Reflexe vegetative**: centrii în **coarnele laterale**, efectori glande, mușchi netezi și miocard."
+greseli:
+- ["Substanța albă din măduvă conține corpii neuronilor.", "Corpii neuronilor sunt în substanța cenușie; substanța albă are prelungirile lor."]
+- ["Rădăcina posterioară a nervului spinal e motorie.", "Posterioara (dorsală) e senzitivă; anterioara (ventrală) e motorie."]
+- ["Nervii spinali inervează și capul.", "Capul și gâtul sunt inervate de nervii cranieni; cei spinali inervează restul corpului."]
+- ["Reflexul rotulian are trei neuroni.", "E monosinaptic: doar doi neuroni (senzitiv și motor), cu o singură sinapsă."]
+glosar:
+- [măduva spinării, "organ nervos în canalul vertebral, cu funcții reflexă și de conducere"]
+- [meninge, "țesuturi conjunctive care protejează măduva și encefalul"]
+- [lichid cefalorahidian, "lichid din canalul măduvei, cu rol de hrănire și protecție (L.C.R.)"]
+- [coarne, "brațele literei H a substanței cenușii"]
+- [nerv, "organ format din fibre nervoase, țesut conjunctiv și vase de sânge"]
+- [nerv mixt, "nerv cu fibre senzitive și fibre motorii"]
+- [reflex, "răspunsul organismului la un stimul"]
+- [arc reflex, "baza anatomică a reflexului: receptor, cale aferentă, centru nervos, cale eferentă, efector"]
+- [receptor, "structură care transformă informația stimulului în impuls nervos"]
+- [efector, "structură care dă răspunsul: mușchi sau glandă"]
+surse:
+- "Manualul de biologie pentru clasa a VII-a, Unitatea II, lecția „Măduva spinării. Nervii” și lucrarea practică despre reflexele rotulian și ahilian."
+linkuri_subsol:
+- [neuronul.html, "Lecția anterioară: Sistemul nervos la om. Neuronul"]
+- [encefalul.html, "Lecția următoare: Encefalul"]
+intrebari:
+- {id: "md-m1", at: maduva, sec: maduva, t: mcq, q: "Substanța cenușie din măduvă are forma literei:", o: ["H", "O", "Y", "S"], a: 0, e: "Brațele H se numesc coarne."}
+- {id: "md-m2", at: maduva, sec: maduva, t: match, q: "Potrivește coarnele cu neuronii lor.", pairs: [["coarne posterioare", "neuroni senzitivi și de asociație"], ["coarne anterioare", "neuroni motori"], ["coarne laterale", "neuroni vegetativi"]], e: "Fiecare tip de corn are alt tip de neuroni."}
+- {id: "md-m3", at: nervi, sec: nervi, t: mcq, q: "Cei mai mulți nervi din corpul uman sunt:", o: ["senzitivi", "motori", "micști", "cranieni"], a: 2, e: "Au și fibre senzitive, și motorii."}
+- {id: "md-m4", at: nervi, sec: nervi, t: tf, q: "Rădăcina anterioară (ventrală) a nervului spinal este senzitivă.", a: false, e: "Rădăcina anterioară e motorie; cea posterioară e senzitivă."}
+- {id: "md-m5", at: reflex, sec: reflex, t: mcq, q: "Centrul nervos al reflexelor medulare se află în:", o: ["substanța albă", "substanța cenușie", "meninge", "nervii spinali"], a: 1, e: "Funcția reflexă e îndeplinită de substanța cenușie."}
+- {id: "md-m6", at: reflex, sec: reflex, t: tf, q: "Reflexul de retragere la un obiect fierbinte este polisinaptic.", a: true, e: "Are cel puțin trei neuroni: senzitiv, de asociație, motor."}
+- {id: "md-1", at: final, sec: maduva, t: mcq, q: "Fasciculele ascendente din substanța albă conduc:", o: ["comenzi spre mușchi", "informații de la măduvă spre encefal", "lichid cefalorahidian", "doar impulsuri vegetative"], a: 1, e: "Ascendente = urcă informații spre encefal; descendente = coboară comenzi."}
+- {id: "md-2", at: final, sec: nervi, t: num, q: "Câte perechi de nervi spinali pornesc de la măduva spinării?", a: 31, e: "31 de perechi de nervi spinali, micști."}
+- {id: "md-3", at: final, sec: nervi, t: tf, q: "Capul și gâtul sunt inervate de nervii spinali.", a: false, e: "De nervii cranieni; cei spinali inervează restul corpului."}
+- {id: "md-4", at: final, sec: nervi, t: match, q: "Potrivește partea nervului spinal cu rolul ei.", pairs: [["rădăcina posterioară", "senzitivă, cu ganglion spinal"], ["rădăcina anterioară", "motorie"], ["trunchiul", "mixt"]], e: "Cele două rădăcini se unesc în trunchiul mixt."}
+- {id: "md-5", at: final, sec: reflex, t: mcq, q: "Componenta arcului reflex care dă răspunsul motor sau secretor este:", o: ["receptorul", "calea aferentă", "centrul nervos", "efectorul"], a: 3, e: "Efectorul: mușchi sau glandă."}
+- {id: "md-6", at: final, sec: reflex, t: mcq, q: "Reflexul rotulian este:", o: ["polisinaptic", "monosinaptic", "vegetativ", "condiționat"], a: 1, e: "Are o singură sinapsă, între neuronul senzitiv și cel motor."}
+- {id: "md-7", at: final, sec: reflex, t: tf, q: "Reflexele vegetative au centrii în coarnele laterale ale măduvei.", a: true, e: "Receptorii sunt în organele interne; efectorii sunt glande sau mușchi netezi, ori miocardul."}
+- {id: "md-8", at: final, sec: reflex, t: mcq, q: "Care dintre acestea este un reflex vegetativ medular?", o: ["reflexul rotulian", "reflexul ahilian", "reflexul de micțiune", "reflexul de retragere"], a: 2, e: "Micțiunea (și defecația) sunt reflexe vegetative; celelalte sunt somatice."}

@@ -1,0 +1,108 @@
+slug: energy-verbs
+titlu: "Vocabulary: Verbs to talk about energy"
+eticheta: "Limba engleză · Unitatea 8 · Lecția 10 din 12"
+intrebare: "Care e diferența dintre „reuse”, „recycle” și „throw away”?"
+intro: "**Vocabulary**: verbele energiei și ale reciclării: *reuse, throw away, recycle, waste, charge, disconnect, save, leave on standby*, cu definiții în engleză, ca la test. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Verbs to talk about energy în engleză, clasa a VII-a: reuse, throw away, recycle, waste, charge, disconnect, save, leave on standby, cu definiții și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un bec"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 60a90 90 0 0 1 50 165v40h-100v-40A90 90 0 0 1 200 60z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M160 290h80M170 320h60" stroke="#b4530a" stroke-width="12" stroke-linecap="round"/><path d="M200 140v60" stroke="#f0a05a" stroke-width="12" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Ce faci cu o sticlă goală pe care o folosești din nou?"
+  variante: "a) o reciclezi · b) o refolosești · c) o arunci"
+  raspuns: |
+    **b)** *Reuse* = a folosi din nou, în aceeași formă. *Recycle* = a prelucra ca să faci altceva din material.
+sectiuni:
+- id: verbe
+  titlu: "Cele opt verbe"
+  toc: Verbele
+  md: |
+    :::cards
+    ***reuse*** = a refolosi (a folosi din nou)
+    ***throw away*** = a arunca
+    ***recycle*** = a recicla (a trata deșeurile ca să faci materiale noi)
+    ***waste*** = a irosi (a folosi prea mult sau greșit)
+    ***charge*** = a încărca (o baterie)
+    ***disconnect*** = a deconecta
+    ***save*** = a economisi
+    ***leave on standby*** = a lăsa în așteptare
+    :::
+
+    [[lab energie]]
+
+    [[mini]]
+- id: exercitii
+  titlu: "Definiții și exerciții"
+  toc: Exerciții
+  md: |
+    Definiții în engleză (ca la test):
+    - *to recycle*: **to collect and treat rubbish to produce useful materials.**
+    - *to charge*: **to fill up an empty battery again.**
+    - *to waste*: **to use too much of something or use it incorrectly.**
+    - *to disconnect*: **to stop the connection between an appliance and the power source.**
+
+    :::rezolvat Exemplu rezolvat: ce verb?
+    *Is it OK if I ___ my mobile phone in your room?* (a încărca)
+    - Încărcăm o baterie → *charge*.
+    - Răspuns: ***charge***.
+    :::
+
+    :::randul Rândul tău: ce verb?
+    *Don't ___ water. You shouldn't stay in the shower more than four minutes!*
+    raspuns: waste
+    indiciu: A irosi.
+    rezolvare: ***waste***
+    :::
+
+    [[mini]]
+- id: discutie
+  titlu: "Discută"
+  toc: Discuție
+  md: |
+    *Do you waste a lot of energy? What could you do to save energy? What things do you reuse? What things do you recycle? Is there enough recycling where you live?* Răspunde: *I could switch off the lights. I reuse plastic bags. We recycle paper.*
+
+    :::test
+    La test completezi propoziții cu verbul potrivit din listă: *charge, waste, throw away, melt, standby*. Verifică timpul și forma.
+    ---
+    *Standby* e substantiv/adverb: *leave it on standby*.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**reuse** = a refolosi; **recycle** = a prelucra; **throw away** = a arunca."
+- "**waste** = a irosi; **save** = a economisi."
+- "**charge** = a încărca; **disconnect** = a deconecta."
+- "**Leave on standby** = a lăsa în așteptare."
+- "Definițiile în engleză se învață pentru test."
+greseli:
+- ["recycle a bag again (refolosești)", "**reuse** a bag"]
+- ["leave in standby", "leave **on** standby"]
+glosar:
+- ["reuse", "a refolosi"]
+- ["throw away", "a arunca"]
+- ["recycle", "a recicla"]
+- ["waste", "a irosi"]
+- ["charge", "a încărca"]
+- ["disconnect", "a deconecta"]
+- ["save", "a economisi"]
+- ["leave on standby", "a lăsa în așteptare"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 8. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [unless-conditional.html, "Lecția anterioară: Grammar: Unless in first conditional"]
+- [before-its-too-late.html, "Lecția următoare: Culture: Stop! Before it's too late"]
+intrebari:
+- {id: "e8j-m1", at: verbe, sec: verbe, t: mcq, q: "„Reuse” înseamnă…", o: ["a refolosi", "a arunca", "a încărca", "a economisi"], a: 0, e: "Reuse."}
+- {id: "e8j-m2", at: verbe, sec: verbe, t: mcq, q: "„Charge” înseamnă…", o: ["a încărca", "a deconecta", "a arunca", "a ști"], a: 0, e: "Charge."}
+- {id: "e8j-m3", at: exercitii, sec: exercitii, t: mcq, q: "„To waste” înseamnă…", o: ["a irosi", "a economisi", "a aduna", "a vinde"], a: 0, e: "Waste."}
+- {id: "e8j-m4", at: exercitii, sec: exercitii, t: mcq, q: "Definiția „to fill up an empty battery again”:", o: ["to charge", "to waste", "to throw away", "to save"], a: 0, e: "Charge."}
+- {id: "e8j-m5", at: discutie, sec: discutie, t: mcq, q: "Cum spui „Reciclăm hârtia”?", o: ["We recycle paper.", "We recycling paper.", "We recycled paper tomorrow.", "Recycle we paper."], a: 0, e: "Recycle."}
+- {id: "e8j-m6", at: discutie, sec: discutie, t: mcq, q: "„Save energy” înseamnă…", o: ["a economisi energie", "a irosi energie", "a cumpăra energie", "a produce energie"], a: 0, e: "Save."}
+- {id: "e8j-1", at: final, sec: verbe, t: match, q: "Potrivește.", pairs: [["reuse", "a refolosi"], ["disconnect", "a deconecta"], ["waste", "a irosi"], ["save", "a economisi"]], e: "Verbe."}
+- {id: "e8j-2", at: final, sec: verbe, t: mcq, q: "„Leave on standby” = …", o: ["a lăsa în așteptare", "a opri", "a arunca", "a cumpăra"], a: 0, e: "Standby."}
+- {id: "e8j-3", at: final, sec: exercitii, t: mcq, q: "„They've recorded a new CD. They ___ it next week.” alege altceva: „Don't ___ water.”", o: ["waste", "charge", "melt", "float"], a: 0, e: "Waste."}
+- {id: "e8j-4", at: final, sec: verbe, t: tf, q: "„Recycle” și „reuse” înseamnă același lucru.", a: false, e: "Nu."}
+- {id: "e8j-5", at: final, sec: exercitii, t: mcq, q: "Definiția „to get rid of something”:", o: ["to throw away", "to reuse", "to charge", "to save"], a: 0, e: "Throw away."}
+- {id: "e8j-6", at: final, sec: discutie, t: mcq, q: "Ce poți economisi?", o: ["energie", "timp, apă, bani și energie", "doar bani", "nimic"], a: 1, e: "Multe lucruri."}
+- {id: "e8j-7", at: final, sec: exercitii, t: tf, q: "„Disconnect” înseamnă a opri conexiunea cu sursa de curent.", a: true, e: "Da."}
+- {id: "e8j-8", at: final, sec: discutie, t: mcq, q: "Completează: „I always ___ my phone at night.”", o: ["charge", "waste", "recycle", "melt"], a: 0, e: "Charge."}

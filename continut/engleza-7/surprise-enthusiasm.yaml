@@ -1,0 +1,110 @@
+slug: surprise-enthusiasm
+titlu: "Functions: Surprise and enthusiasm"
+eticheta: "Limba engleză · Unitatea 8 · Lecția 6 din 12"
+intrebare: "Ce spui când prietenul tău îți zice că pleacă în California?"
+intro: "**Rubrica Functions**: cum arăți surpriză și entuziasm (*What a brilliant idea! That sounds wonderful! How exciting! Wow! Oh, really? Incredible!*) și cum duci un dialog: reacționezi și pui o întrebare. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Expressing surprise and enthusiasm în engleză, clasa a VII-a: what a brilliant idea, how exciting, wow, oh really, that sounds wonderful, cu dialoguri și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o stea"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 50l45 95 105 12-78 70 22 103-94-54-94 54 22-103-78-70 105-12z" fill="#f0a05a" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Prietenul îți spune că a cunoscut un actor celebru. Ce spui?"
+  variante: "a) Wow! How exciting! · b) Whatever. · c) I don't care."
+  raspuns: |
+    **a)** *Wow! How exciting!* arată entuziasm; apoi poți pune o întrebare.
+sectiuni:
+- id: expresii
+  titlu: "Expresiile"
+  toc: Expresii
+  md: |
+    :::cards
+    ***What a brilliant idea!*** = Ce idee genială!
+    ***That sounds wonderful!*** = Sună minunat!
+    ***How exciting!*** = Ce palpitant!
+    ***That's amazing!*** = E uimitor!
+    ***Wow!*** = Uau!
+    ***Oh, really?*** = A, serios?
+    ***Incredible! / Cool! / Fascinating!*** = Incredibil! / Grozav! / Fascinant!
+    :::
+
+    [[lab entuziasm]]
+
+    [[mini]]
+- id: dialog
+  titlu: "Dialogul"
+  toc: Dialogul
+  md: |
+    Un dialog scris de noi:
+
+    *A: I'm going to Paris this summer.* — *B: Wow! That sounds exciting. How long are you going to stay there?* — *A: Three weeks.* — *B: How exciting! What are you going to do there?* — *A: I'm going to visit my uncle.* — *B: Oh, really? Cool!*
+
+    :::rezolvat Exemplu rezolvat: pune în ordine
+    *A: I'm going to meet a famous singer. B: ___ ! Where are you going to meet her?* Ce expresie alegi?
+    - Veste surprinzătoare, bucurie → *Wow!*
+    - Răspuns: ***Wow!*** Apoi *Where are you going to meet her?*
+    :::
+
+    :::randul Rândul tău: completează
+    *What a brilliant ___!* (idee)
+    raspuns: idea
+    indiciu: Un cuvânt care începe cu *i*.
+    rezolvare: ***idea***
+    :::
+
+    [[mini]]
+- id: practica
+  titlu: "Practică"
+  toc: Practică
+  md: |
+    Joacă în perechi: A spune ceva surprinzător (*I'm going to see an alien!*), B reacționează cu o expresie și pune o întrebare (*Wow! Where?*). Idei: *go to the moon, meet a famous actor, stay up all night, only eat white food*.
+
+    :::sortare Entuziasm sau nu?
+    nota: Alege cutia.
+    cutii: arată entuziasm | nu arată entuziasm
+    - How exciting! | 1 | Entuziasm.
+    - That sounds wonderful! | 1 | Entuziasm.
+    - Wow! | 1 | Uimire.
+    - Whatever. | 2 | Nu-mi pasă.
+    - I don't care. | 2 | Nu-mi pasă.
+    - That's boring. | 2 | Plictis.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**How exciting! / That sounds wonderful! / What a brilliant idea! / Wow!**"
+- "**Oh, really?** arată surpriză."
+- "Reacționezi și pui o **întrebare**."
+- "**Cool! / Incredible! / Fascinating!**"
+- "*Whatever* nu arată entuziasm."
+greseli:
+- ["What brilliant idea!", "What a **brilliant idea**!"]
+- ["That sounds like wonderful.", "That sounds **wonderful**."]
+glosar:
+- ["What a brilliant idea", "Ce idee genială!"]
+- ["That sounds wonderful", "Sună minunat!"]
+- ["How exciting", "Ce palpitant!"]
+- ["That's amazing", "E uimitor!"]
+- ["Wow", "Uau!"]
+- ["Oh, really", "A, serios?"]
+- ["Incredible", "Incredibil!"]
+- ["Cool", "Grozav!"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 8. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [incredible-edible.html, "Lecția anterioară: Listening: Incredible Edible"]
+- [different-perspectives.html, "Lecția următoare: Self-esteem: Different perspectives"]
+intrebari:
+- {id: "e8f-m1", at: expresii, sec: expresii, t: mcq, q: "„How exciting!” arată…", o: ["entuziasm", "tristețe", "supărare", "plictis"], a: 0, e: "Excitement."}
+- {id: "e8f-m2", at: expresii, sec: expresii, t: mcq, q: "„Oh, really?” arată…", o: ["surpriză", "plictis", "furie", "teamă"], a: 0, e: "Surprise."}
+- {id: "e8f-m3", at: dialog, sec: dialog, t: mcq, q: "După „I'm going to California.” spui…", o: ["Wow! How exciting!", "Whatever.", "No.", "I know."], a: 0, e: "Entuziasm."}
+- {id: "e8f-m4", at: dialog, sec: dialog, t: mcq, q: "Ce faci după reacție?", o: ["pui o întrebare", "taci", "pleci", "mulțumești"], a: 0, e: "Întrebare."}
+- {id: "e8f-m5", at: practica, sec: practica, t: mcq, q: "Care NU arată entuziasm?", o: ["Whatever.", "Cool!", "Wow!", "How exciting!"], a: 0, e: "Whatever."}
+- {id: "e8f-m6", at: practica, sec: practica, t: mcq, q: "„What a brilliant idea!” = …", o: ["Ce idee genială!", "Ce idee proastă!", "Ce brilliant!", "Ce idee mică!"], a: 0, e: "Brilliant."}
+- {id: "e8f-1", at: final, sec: expresii, t: match, q: "Potrivește.", pairs: [["Wow!", "uau"], ["That's amazing!", "e uimitor"], ["Oh, really?", "a, serios?"], ["Cool!", "grozav"]], e: "Fraze."}
+- {id: "e8f-2", at: final, sec: expresii, t: tf, q: "„That sounds wonderful!” arată entuziasm.", a: true, e: "Da."}
+- {id: "e8f-3", at: final, sec: dialog, t: mcq, q: "„___ sounds exciting!”", o: ["That", "This one", "Those", "These"], a: 0, e: "That sounds exciting."}
+- {id: "e8f-4", at: final, sec: dialog, t: mcq, q: "Cum continui dialogul după „Wow!”?", o: ["How long are you going to stay?", "I don't care.", "Good night.", "See you."], a: 0, e: "Întrebare."}
+- {id: "e8f-5", at: final, sec: practica, t: mcq, q: "Completează: „What a ___ idea!”", o: ["brilliant", "brilliantly", "a brilliant", "brilliants"], a: 0, e: "Brilliant."}
+- {id: "e8f-6", at: final, sec: practica, t: tf, q: "Cu „What a …!” folosim „a” înainte de substantiv singular.", a: true, e: "What a brilliant idea."}
+- {id: "e8f-7", at: final, sec: expresii, t: mcq, q: "„Incredible!” = …", o: ["incredibil", "incredibilă mereu", "nu cred", "nu știu"], a: 0, e: "Incredible."}
+- {id: "e8f-8", at: final, sec: expresii, t: mcq, q: "„How exciting!” e urmată de…", o: ["o întrebare", "un salut", "o ofertă", "un număr"], a: 0, e: "Întrebare."}

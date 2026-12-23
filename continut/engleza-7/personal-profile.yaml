@@ -1,0 +1,107 @@
+slug: personal-profile
+titlu: "Writing: A personal profile"
+eticheta: "Limba engleză · Unitatea 3 · Lecția 12 din 12"
+intrebare: "Cum te prezinți într-un blog în 80 de cuvinte?"
+intro: "**Writing**: *A personal profile*. Citești profilul unui om inventat, *Alex*, observi trei paragrafe (*când și unde s-a născut, ce face, ce vrea în viitor*) și folosești *in* cu an, oraș, lună, țară. Apoi îți scrii profilul în aproximativ 80 de cuvinte (fără date personale reale). Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "A personal profile în engleză, clasa a VII-a: model de profil pentru blog, trei paragrafe, prepoziția in, plan de scriere de 80 de cuvinte, fără date personale."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un creion"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M110 300l20-70 150-150 50 50-150 150z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M130 230l50 50M260 100l50 50" stroke="#f0a05a" stroke-width="10"/></svg>
+ghiceste:
+  intrebare: "Ce intră într-un profil personal?"
+  variante: "a) când și unde te-ai născut, ce faci, ce vrei · b) parola ta · c) adresa ta exactă"
+  raspuns: |
+    **a)** Faptele de bază, ce faci și planurile. Date private, nu.
+sectiuni:
+- id: model
+  titlu: "Modelul"
+  toc: Modelul
+  md: |
+    Profil **scris de noi**, personaj inventat:
+
+    :::box Hi, I'm Alex
+    ***(1) I was born in Italy in 1990, in a town called Siena, but now I live and work in Peru. I moved there in 2018. (2) I'm a teacher and I worked at a school in Rome for a few years. But in 2018 I decided to teach in small villages because I heard that they needed teachers. I travel from village to village by bus and sometimes by boat. (3) I want to stay because there's a lot of work to do. I hope I can teach people to love reading. I've learned a lot of Spanish and it was a real challenge!***
+    :::
+
+    [[lab profil]]
+
+    [[mini]]
+- id: structura
+  titlu: "Structura"
+  toc: Structura
+  md: |
+    :::cards
+    ***Paragraph 1*** = unde și când te-ai născut, unde locuiești acum.
+    ***Paragraph 2*** = ce faci și cum.
+    ***Paragraph 3*** = de ce, ce speri pentru viitor.
+    ***in + an*** = in 1990 · ***in + oraș*** = in Rome · ***in + lună*** = in July · ***in + țară*** = in Peru
+    :::
+
+    :::rezolvat Exemplu rezolvat: completează
+    *I was born ___ Siena ___ 1990.*
+    - Oraș: **in**; an: **in**.
+    - Răspuns: ***in / in***
+    :::
+
+    :::randul Rândul tău: completează
+    *We are getting married ___ July.*
+    raspuns: in
+    indiciu: Luna.
+    rezolvare: ***in***
+    :::
+
+    [[mini]]
+- id: scrie
+  titlu: "Scrie tu"
+  toc: Scrie
+  md: |
+    Scrie **„My personal profile”** în ~80 de cuvinte. Gândește-te la: când te-ai născut (doar anul), ce faci, ce îți place, ce vrei să faci în viitor. **Nu pune** adresa, școala exactă sau numele complet.
+
+    :::ordine Cum scrii profilul
+    limba: en
+    intrebare: Pune pașii în ordine.
+    - Choose the facts. | Alegi faptele.
+    - Write paragraph 1. | Născut și locuit.
+    - Write paragraph 2. | Ce faci.
+    - Write paragraph 3. | Planuri.
+    - Check your spelling. | Verificare.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**3 paragrafe**: născut, ce faci, planuri."
+- "**in** + an / lună / oraș / țară."
+- "**~80 de cuvinte**."
+- "**Fără date personale** reale."
+- "**I was born in … / I live in … / I want to …**"
+greseli:
+- ["I was born at 1990.", "I was born **in** 1990."]
+- ["He work in Peru.", "He **works** in Peru."]
+glosar:
+- ["I was born in …", "M-am născut în …"]
+- ["I live in …", "Locuiesc în …"]
+- ["I work as a teacher", "Lucrez ca profesor."]
+- ["I want to …", "Vreau să …"]
+- ["a challenge", "o provocare"]
+- ["a village", "un sat"]
+- ["in the future", "în viitor"]
+- ["a profile", "un profil"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 3. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [hard-journeys.html, "Lecția anterioară: Culture: Hard journeys for schoolchildren"]
+- [travellers-tales.html, "Lecția următoare: Recapitulare: Travellers' tales"]
+intrebari:
+- {id: "e3l-m1", at: model, sec: model, t: mcq, q: "Unde s-a născut Alex?", o: ["în Italia", "în Peru", "în Spania", "în Germania"], a: 0, e: "Italy."}
+- {id: "e3l-m2", at: model, sec: model, t: mcq, q: "Cu ce călătorește Alex?", o: ["autobuz și barcă", "avion", "metrou", "mașină"], a: 0, e: "Bus."}
+- {id: "e3l-m3", at: structura, sec: structura, t: mcq, q: "Paragraful 3 e despre…", o: ["planuri", "naștere", "locuință", "vacanță"], a: 0, e: "Plans."}
+- {id: "e3l-m4", at: structura, sec: structura, t: mcq, q: "„in” se folosește cu…", o: ["an", "ora exactă", "aceeași zi", "ieri"], a: 0, e: "In."}
+- {id: "e3l-m5", at: scrie, sec: scrie, t: mcq, q: "Cât ar trebui să fie profilul?", o: ["~80 de cuvinte", "5", "1000", "2"], a: 0, e: "80."}
+- {id: "e3l-m6", at: scrie, sec: scrie, t: mcq, q: "Ce NU pui în profil?", o: ["adresa", "anul nașterii", "ce îți place", "planuri"], a: 0, e: "Adresa."}
+- {id: "e3l-1", at: final, sec: structura, t: match, q: "Potrivește.", pairs: [["in 1990", "an"], ["in July", "lună"], ["in Rome", "oraș"], ["in Peru", "țară"]], e: "In."}
+- {id: "e3l-2", at: final, sec: structura, t: tf, q: "Profilul are trei paragrafe.", a: true, e: "Da."}
+- {id: "e3l-3", at: final, sec: scrie, t: tf, q: "Pui în profil numele complet.", a: false, e: "Nu."}
+- {id: "e3l-4", at: final, sec: model, t: mcq, q: "„I worked at a school in Rome” e…", o: ["past simple", "present perfect", "future", "continuu"], a: 0, e: "Past simple."}
+- {id: "e3l-5", at: final, sec: model, t: mcq, q: "„I've learned a lot of Spanish” e…", o: ["present perfect", "past simple", "future", "imperativ"], a: 0, e: "Present perfect."}
+- {id: "e3l-6", at: final, sec: model, t: tf, q: "Alex vrea să plece curând.", a: false, e: "Vrea să rămână."}
+- {id: "e3l-7", at: final, sec: structura, t: mcq, q: "„I was born ___ 1990.”", o: ["in", "at", "on", "of"], a: 0, e: "In."}

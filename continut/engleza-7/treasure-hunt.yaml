@@ -1,0 +1,112 @@
+slug: treasure-hunt
+titlu: "Photostory: The treasure hunt"
+eticheta: "Limba engleză · Unitatea 1 · Lecția 10 din 15"
+intrebare: "Un GPS, un cufăr și doi prieteni care nu vor să-și împartă comoara: ce se întâmplă?"
+intro: "**Photostory**: o poveste în imagini, *The treasure hunt*, scrisă de noi cu alte personaje (*Dan, Ioana, Tom, Sara*): Dan și Ioana au găsit o cutie în parc, în timp ce Tom și Sara fac o vânătoare de comori cu GPS. Înveți cinci *phrases for fluency*: *no chance, … and stuff, Never mind, Absolutely, So…?, … such good fun*. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "The treasure hunt photostory în engleză, clasa a VII-a: poveste cu vânătoare de comori GPS, expresii (no chance, and stuff, Never mind, Absolutely, such good fun) și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: baloane de conversație"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="60" y="80" width="200" height="130" rx="22" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M110 210l-10 50 50-40" fill="#fff" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/><rect x="170" y="190" width="170" height="110" rx="22" fill="#b4530a"/><path d="M100 130h120M100 165h80" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Ce spui când un prieten te invită și tu nu poți veni?"
+  variante: "a) Sorry, no chance. · b) Absolutely! · c) Such good fun!"
+  raspuns: |
+    **a)** *No chance* = nu se poate. Se spune politicos, cu *sorry*.
+sectiuni:
+- id: poveste
+  titlu: "Povestea"
+  toc: Povestea
+  md: |
+    Povestea e **inventată de noi**.
+
+    :::cards
+    ***Dan*** Come to my house after school, Ioana!
+    ***Ioana*** Sorry, no chance. I have things to do.
+    ***Dan*** Like what?
+    ***Ioana*** Homework and stuff. And I promised to help my dad.
+    ***Dan*** OK. Never mind.
+    ***Ioana*** Look, Dan! I've found a box in the bushes!
+    ***Dan*** Is it a treasure? 'Ladies and gentlemen, two lucky children have found the treasure!'
+    ***Tom*** Hi, you two! What are you doing? Is it a GPS treasure hunt?
+    ***Sara*** Absolutely! It's such good fun. Can we keep looking?
+    :::
+
+    [[lab comoara]]
+
+    [[mini]]
+- id: expresii
+  titlu: "Phrases for fluency"
+  toc: Expresii
+  md: |
+    :::cards
+    ***no chance*** = nici gând, nu se poate
+    ***… and stuff*** = și alte chestii
+    ***Never mind.*** = Nu contează.
+    ***Absolutely!*** = Absolut!
+    ***So, … ?*** = Deci, … ?
+    ***… such good fun*** = atât de distractiv
+    :::
+
+    :::rezolvat Exemplu rezolvat: completează
+    *A: Do you want to come? B: ___ chance, I'm busy.*
+    - Refuz ferm → *no*.
+    - Răspuns: ***No***
+    :::
+
+    :::randul Rândul tău: completează
+    *A: Sorry I can't join you. B: ___ mind. Maybe next time.*
+    raspuns: Never
+    indiciu: *Never mind.*
+    rezolvare: ***Never***
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    :::test
+    La test completezi dialoguri cu expresiile și răspunzi la întrebări despre poveste (de ce nu poate Ioana veni la Dan? ce e o vânătoare de comori cu GPS?).
+    ---
+    Geocaching e un joc real: oamenii caută, cu GPS, cutii ascunse de alți jucători; cutia conține de obicei un carnețel și mici obiecte. [Wikipedia, Geocaching](https://en.wikipedia.org/wiki/Geocaching)
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**no chance** = nici gând."
+- "**… and stuff** = și alte chestii."
+- "**Never mind.** = Nu contează."
+- "**Absolutely!** = Absolut!"
+- "**… such good fun** = atât de distractiv."
+greseli:
+- ["Sorry, no chances.", "Sorry, **no chance**."]
+- ["Never mind it.", "**Never mind.**"]
+glosar:
+- ["no chance", "nici gând"]
+- ["… and stuff", "și alte chestii"]
+- ["Never mind", "Nu contează."]
+- ["Absolutely", "Absolut!"]
+- ["So, …", "Deci, …?"]
+- ["such good fun", "atât de distractiv"]
+- ["a treasure hunt", "o vânătoare de comori"]
+- ["a box", "o cutie"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 1. Exemplele și textele sunt scrise de noi."
+- "Despre geocaching: [Wikipedia, Geocaching](https://en.wikipedia.org/wiki/Geocaching)."
+linkuri_subsol:
+- [classroom-rules.html, "Lecția anterioară: Self-esteem: Classroom rules"]
+- [expressions-with-like.html, "Lecția următoare: WordWise: Expressions with like"]
+intrebari:
+- {id: "e1j-m1", at: poveste, sec: poveste, t: mcq, q: "De ce nu vine Ioana la Dan?", o: ["are treburi", "e bolnavă", "a plecat", "nu vrea cadou"], a: 0, e: "Things to do."}
+- {id: "e1j-m2", at: poveste, sec: poveste, t: mcq, q: "Ce găsesc Dan și Ioana?", o: ["o cutie", "o hartă", "un telefon", "un câine"], a: 0, e: "Box."}
+- {id: "e1j-m3", at: expresii, sec: expresii, t: mcq, q: "„No chance” înseamnă…", o: ["nici gând", "da, sigur", "poate", "mai târziu"], a: 0, e: "No chance."}
+- {id: "e1j-m4", at: expresii, sec: expresii, t: mcq, q: "„Never mind” înseamnă…", o: ["nu contează", "mă supăr", "vino", "plec"], a: 0, e: "Never mind."}
+- {id: "e1j-m5", at: expresii, sec: expresii, t: mcq, q: "„Absolutely!” înseamnă…", o: ["absolut!", "niciodată", "poate", "mai târziu"], a: 0, e: "Absolutely."}
+- {id: "e1j-m6", at: expresii, sec: expresii, t: mcq, q: "„… such good fun” înseamnă…", o: ["atât de distractiv", "atât de scump", "atât de mic", "atât de greu"], a: 0, e: "Fun."}
+- {id: "e1j-1", at: final, sec: expresii, t: match, q: "Potrivește.", pairs: [["no chance", "nici gând"], ["never mind", "nu contează"], ["absolutely", "absolut"], ["and stuff", "și alte chestii"]], e: "Expresii."}
+- {id: "e1j-2", at: final, sec: poveste, t: tf, q: "Tom și Sara fac o vânătoare de comori cu GPS.", a: true, e: "Da."}
+- {id: "e1j-3", at: final, sec: test, t: mcq, q: "Ce e geocachingul?", o: ["un joc cu GPS și cutii ascunse", "un sport cu mingea", "o școală", "o mașină"], a: 0, e: "Geocaching."}
+- {id: "e1j-4", at: final, sec: test, t: mcq, q: "„GPS” e folosit ca să…", o: ["găsești un loc", "speli vase", "dormi", "cânți"], a: 0, e: "GPS."}
+- {id: "e1j-5", at: final, sec: expresii, t: tf, q: "„So, …?” introduce o întrebare.", a: true, e: "Da."}
+- {id: "e1j-6", at: final, sec: poveste, t: mcq, q: "Ce spune Sara despre joc?", o: ["It's such good fun.", "It's boring.", "It's too big.", "It's over."], a: 0, e: "Fun."}
+- {id: "e1j-7", at: final, sec: expresii, t: mcq, q: "Cum refuzi politicos?", o: ["Sorry, no chance.", "Never.", "Go away.", "No way, bye."], a: 0, e: "Politicos."}

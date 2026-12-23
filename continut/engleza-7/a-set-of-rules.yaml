@@ -1,0 +1,114 @@
+slug: a-set-of-rules
+titlu: "Writing: A set of rules"
+eticheta: "Limba engleză · Unitatea 10 · Lecția 12 din 13"
+intrebare: "Cum scrii niște reguli „serioase” cu zâmbetul pe buze?"
+intro: "**Writing**: *A set of rules*. Citești regulile unei fete pentru weekendul acasă (scrise de noi, jucăuș), înveți *will* și *can't* pentru reguli și cum arăți că nu ești 100% serios. Apoi scrii propriul set de reguli (aproximativ 100 de cuvinte, cu titlu). Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "A set of rules în engleză, clasa a VII-a: reguli jucăușe pentru weekend, will și can't, cum arăți umor, plan de scriere pentru un set de reguli de 100 de cuvinte."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un creion"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M110 300l20-70 150-150 50 50-150 150z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M130 230l50 50M260 100l50 50" stroke="#f0a05a" stroke-width="10"/></svg>
+ghiceste:
+  intrebare: "O regulă de familie poate fi și amuzantă?"
+  variante: "a) niciodată · b) da, dacă nu e răutăcioasă · c) doar scrisă cu roșu"
+  raspuns: |
+    **b)** Poți scrie reguli cu umor, dar fără să rănești pe nimeni.
+sectiuni:
+- id: model
+  titlu: "Modelul"
+  toc: Modelul
+  md: |
+    Modelul e **scris de noi**.
+
+    :::box Rules for the weekend at home – by Ana (the boss!)
+    ***1. After school on Friday, Mum and Dad will not talk about school or teachers. 2. Between seven o'clock on Friday and nine o'clock on Sunday, no one will ask me about homework. 3. No noise before ten on Saturday: it's my morning for sleeping. 4. For breakfast on Sunday I can eat anything I want. (Even ice cream!) 5. My brother can't use my computer. (Well, only if he brings biscuits.) 6. I'll tidy my room on Sunday evening, but before then: keep out! 7. And lastly, no one can be boring about rules 1–6.***
+    :::
+
+    [[lab reguli]]
+
+    [[mini]]
+- id: structura
+  titlu: "Structura"
+  toc: Structura
+  md: |
+    :::cards
+    ***No one will + verb*** = nimeni nu va…
+    ***I can + verb*** = pot…
+    ***He / She can't + verb*** = nu are voie să…
+    ***Between … and …*** = între … și …
+    ***(Well, only if …)*** = ironie, glumă
+    :::
+
+    :::ordine Ordinea scrierii
+    limba: en
+    intrebare: Pune pașii pentru a scrie setul de reguli.
+    - Choose a set of rules to write about. | Alegi tema.
+    - Make notes about what you want to include. | Notezi ideile.
+    - Write the rules (about 100 words). | Scrii.
+    - Give your rules a title. | Titlu.
+    - Add a drawing if you want. | Opțional.
+    :::
+
+    :::rezolvat Exemplu rezolvat: reformulează
+    *Spune că nimeni nu te va întreba despre teme.*
+    - Structură: **No one will + verb**.
+    - Răspuns: ***No one will ask me about homework.***
+    :::
+
+    [[mini]]
+- id: scrie
+  titlu: "Scrie tu"
+  toc: Scrie
+  md: |
+    Alege: reguli pentru weekend, vacanță, ieșiri în familie, călătorii sau ce vrei. Scrie circa 100 de cuvinte, dă un titlu, fii jucăuș, dar **nu răutăcios**.
+
+    :::randul Rândul tău: completează
+    *No one ___ ask me about homework.* (will / can't)
+    raspuns: will
+    indiciu: *Nimeni nu va.*
+    rezolvare: ***will***
+    :::
+
+    :::test
+    La test scrii un set de reguli (cca. 100 de cuvinte, cu titlu), cu *will* și *can't*, fără răutate.
+    ---
+    Reguli reale de casă sunt discutate de toată familia; setul din lecție e un exercițiu de scris.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**No one will + verb** = nimeni nu va."
+- "**I can / He can't** pentru permisiuni."
+- "**Between … and …** pentru ore."
+- "**100 de cuvinte** + **titlu**."
+- "Fii jucăuș, dar **nu răutăcios**."
+greseli:
+- ["no one won't ask me", "**no one will ask me**"]
+- ["He can't to use", "He **can't use**"]
+glosar:
+- ["a set of rules", "un set de reguli"]
+- ["No one will…", "Nimeni nu va…"]
+- ["can't", "nu are voie"]
+- ["between … and …", "între … și …"]
+- ["keep out", "nu intra"]
+- ["tidy my room", "a face ordine în cameră"]
+- ["the boss", "șeful"]
+- ["lastly", "în sfârșit"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 10. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [strange-laws.html, "Lecția anterioară: Culture: Strange laws around the world"]
+- [short-story.html, "Lecția următoare: Writing: A short story"]
+intrebari:
+- {id: "e10l-m1", at: model, sec: model, t: mcq, q: "„No one will ask me” înseamnă…", o: ["nimeni nu mă va întreba", "toți mă vor întreba", "am întrebat", "nu întreb"], a: 0, e: "No one will."}
+- {id: "e10l-m2", at: model, sec: model, t: mcq, q: "„Keep out!” înseamnă…", o: ["nu intra", "intră", "stai", "ieși afară"], a: 0, e: "Keep out."}
+- {id: "e10l-m3", at: structura, sec: structura, t: mcq, q: "„She can't use my computer” înseamnă…", o: ["nu are voie", "poate", "trebuie", "vrea"], a: 0, e: "Can't."}
+- {id: "e10l-m4", at: structura, sec: structura, t: mcq, q: "„Between 7 and 9” arată…", o: ["un interval de timp", "un loc", "o persoană", "un preț"], a: 0, e: "Interval."}
+- {id: "e10l-m5", at: scrie, sec: scrie, t: mcq, q: "Setul de reguli are cam…", o: ["100 de cuvinte", "10 cuvinte", "1000 de cuvinte", "2 cuvinte"], a: 0, e: "100."}
+- {id: "e10l-m6", at: scrie, sec: scrie, t: mcq, q: "Reguli jucăușe sunt…", o: ["fără răutate", "care rănesc", "plictisitoare", "secrete"], a: 0, e: "Fără răutate."}
+- {id: "e10l-1", at: final, sec: model, t: match, q: "Potrivește.", pairs: [["keep out", "nu intra"], ["rules", "reguli"], ["tidy", "a face ordine"], ["boss", "șef"]], e: "Cuvinte."}
+- {id: "e10l-2", at: final, sec: model, t: tf, q: "Setul de reguli poate avea umor.", a: true, e: "Da."}
+- {id: "e10l-3", at: final, sec: structura, t: mcq, q: "Cum arăți glumă?", o: ["(Well, only if …)", "Never.", "Stop!", "No."], a: 0, e: "Ironie."}
+- {id: "e10l-4", at: final, sec: structura, t: mcq, q: "Care e corectă?", o: ["No one will ask me.", "No one won't ask me.", "No one asks will me.", "No ones will ask."], a: 0, e: "No one will."}
+- {id: "e10l-5", at: final, sec: scrie, t: tf, q: "Pui un titlu setului de reguli.", a: true, e: "Da."}
+- {id: "e10l-6", at: final, sec: scrie, t: mcq, q: "Poți adăuga…", o: ["desene", "un test", "un contract", "o arhivă"], a: 0, e: "Drawing."}
+- {id: "e10l-7", at: final, sec: model, t: mcq, q: "„Tidy my room” înseamnă…", o: ["a face ordine în cameră", "a sparge camera", "a vinde camera", "a picta pereții"], a: 0, e: "Tidy."}

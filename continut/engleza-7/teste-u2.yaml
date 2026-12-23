@@ -1,0 +1,81 @@
+# Teste recapitulative, Limba engleză 7, Unitatea 2: Sporting moments. Prefix id: ren2- (nu se schimbă).
+unitate: 2
+timp: 30
+nr_teste: 10
+intrebari:
+- {"id": "ren2-a01", "t": "mcq", "lectie": "never-give-up", "sec": "corecteaza", "q": "„Keep going” înseamnă…", "o": ["a continua", "a pleca", "a dormi", "a striga"], "a": 0, "e": "Keep going."}
+- {"id": "ren2-a02", "t": "mcq", "lectie": "never-give-up", "sec": "azi", "q": "Manualul spune că K2 e în…", "o": ["Nepal (greșit)", "Pakistan", "China", "Anglia"], "a": 0, "e": "Manualul greșește."}
+- {"id": "ren2-a03", "t": "mcq", "lectie": "never-give-up", "sec": "povesti", "q": "Fredrik Ericsson a murit în…", "o": ["2010", "2020", "1992", "1908"], "a": 0, "e": "2010."}
+- {"id": "ren2-a04", "t": "mcq", "lectie": "trying-winning-losing", "sec": "parere", "q": "„I agree because Derek kept going.” e…", "o": ["o părere cu motiv", "o întrebare", "un ordin", "un nume"], "a": 0, "e": "Părere."}
+- {"id": "ren2-a05", "t": "mcq", "lectie": "trying-winning-losing", "sec": "parere", "q": "„It's important to …” exprimă…", "o": ["importanță", "trecut", "distanță", "culoare"], "a": 0, "e": "Important."}
+- {"id": "ren2-a06", "t": "mcq", "lectie": "trying-winning-losing", "sec": "idei", "q": "„Finish” înseamnă…", "o": ["a termina", "a începe", "a rata", "a pierde"], "a": 0, "e": "Finish."}
+- {"id": "ren2-a07", "t": "mcq", "lectie": "past-continuous", "sec": "test", "q": "Răspuns scurt: „Was it raining?” (da)", "o": ["Yes, it was.", "Yes, it were.", "Yes, it did.", "Yes, it is."], "a": 0, "e": "Was."}
+- {"id": "ren2-a08", "t": "mcq", "lectie": "past-continuous", "sec": "test", "q": "Care e corectă?", "o": ["We were waiting.", "We was waiting.", "We are waited.", "We waiting."], "a": 0, "e": "Were."}
+- {"id": "ren2-a09", "t": "mcq", "lectie": "past-continuous", "sec": "exercitii", "q": "„What ___ you doing yesterday at 5?”", "o": ["were", "was", "are", "do"], "a": 0, "e": "Were."}
+- {"id": "ren2-a10", "t": "mcq", "lectie": "sports-and-verbs", "sec": "tu", "q": "Care sport e din Olimpiada de iarnă?", "o": ["snowboarding", "golf", "rugby", "volleyball"], "a": 0, "e": "Snowboarding."}
+- {"id": "ren2-a11", "t": "mcq", "lectie": "sports-and-verbs", "sec": "tu", "q": "Persoana care se scufundă:", "o": ["a diver", "a golfer", "a sailor", "a gymnast"], "a": 0, "e": "Diver."}
+- {"id": "ren2-a12", "t": "mcq", "lectie": "sports-and-verbs", "sec": "cuvinte", "q": "„Windsurfing” înseamnă…", "o": ["windsurfing", "schi", "golf", "rugby"], "a": 0, "e": "Windsurfing."}
+- {"id": "ren2-a13", "t": "mcq", "lectie": "feelings-about-sports", "sec": "lista", "q": "Un sport greu, dar palpitant:", "o": ["surfing", "nu face nimic", "e doar ușor", "nu există"], "a": 0, "e": "Surfing."}
+- {"id": "ren2-a14", "t": "mcq", "lectie": "feelings-about-sports", "sec": "lista", "q": "Cum răspunzi la „How do you feel about swimming?”", "o": ["I love it because it's fun.", "It is Tuesday.", "Yes the.", "Two."], "a": 0, "e": "Răspuns."}
+- {"id": "ren2-a15", "t": "mcq", "lectie": "feelings-about-sports", "sec": "expresii", "q": "Opusul lui „fun”:", "o": ["boring", "exciting", "great", "good"], "a": 0, "e": "Boring."}
+- {"id": "ren2-a16", "t": "mcq", "lectie": "sports-fails", "sec": "intrebari", "q": "„While he was cycling, he put his arms up” — acțiunea lungă e…", "o": ["was cycling", "put", "arms", "up"], "a": 0, "e": "Continuu."}
+- {"id": "ren2-a17", "t": "mcq", "lectie": "sports-fails", "sec": "intrebari", "q": "Care e past simple?", "o": ["lost", "was cycling", "were playing", "was winning"], "a": 0, "e": "Lost."}
+- {"id": "ren2-a18", "t": "mcq", "lectie": "sports-fails", "sec": "cuvinte", "q": "„Everyone was worried” înseamnă…", "o": ["toți erau îngrijorați", "toți râdeau", "toți plecau", "toți dormeau"], "a": 0, "e": "Worried."}
+- {"id": "ren2-a19", "t": "mcq", "lectie": "sequencing", "sec": "test", "q": "Ordinea corectă:", "o": ["wake up – go to school – have lunch – come home", "come home – wake up – go to school", "have lunch – wake up – come home", "go to school – come home – wake up"], "a": 0, "e": "Zi."}
+- {"id": "ren2-a20", "t": "mcq", "lectie": "sequencing", "sec": "test", "q": "Ordinea corectă:", "o": ["yesterday – today – tomorrow – next week", "tomorrow – yesterday – today", "next week – today – yesterday", "today – yesterday – next week"], "a": 0, "e": "Timp."}
+- {"id": "ren2-a21", "t": "mcq", "lectie": "sequencing", "sec": "liste", "q": "„Teenager” înseamnă…", "o": ["adolescent", "bebeluș", "bătrân", "copil mic"], "a": 0, "e": "Teenager."}
+- {"id": "ren2-a22", "t": "mcq", "lectie": "past-continuous-vs-simple", "sec": "test", "q": "„The electricity ___ while we were watching.”", "o": ["went off", "was going off", "goes", "going"], "a": 0, "e": "Went."}
+- {"id": "ren2-a23", "t": "mcq", "lectie": "past-continuous-vs-simple", "sec": "test", "q": "„Marco ___ breakfast when he had a great idea.”", "o": ["was having", "had", "has", "have"], "a": 0, "e": "Continuu."}
+- {"id": "ren2-a24", "t": "mcq", "lectie": "past-continuous-vs-simple", "sec": "test", "q": "„They were walking when they ___ a strange bird.”", "o": ["saw", "were seeing", "see", "seeing"], "a": 0, "e": "Saw."}
+- {"id": "ren2-a25", "t": "mcq", "lectie": "adverbs-of-sequence", "sec": "test", "q": "„At first, he was happy. ___ two seconds he lost control.”", "o": ["After", "Before", "Never", "Finally"], "a": 0, "e": "After."}
+- {"id": "ren2-a26", "t": "mcq", "lectie": "adverbs-of-sequence", "sec": "test", "q": "„___, he fell off the bike.”", "o": ["Finally", "At first", "Never", "Before"], "a": 0, "e": "Finally."}
+- {"id": "ren2-a27", "t": "mcq", "lectie": "adverbs-of-sequence", "sec": "cuvinte", "q": "Care exprimă o succesiune?", "o": ["then", "and not", "but", "or"], "a": 0, "e": "Then."}
+- {"id": "ren2-a28", "t": "mcq", "lectie": "olympic-moments", "sec": "cuvinte", "q": "„Take place” înseamnă…", "o": ["a avea loc", "a lua loc", "a cădea", "a strica"], "a": 0, "e": "Take place."}
+- {"id": "ren2-a29", "t": "mcq", "lectie": "olympic-moments", "sec": "cuvinte", "q": "„Marathon” are…", "o": ["42,2 km", "10 km", "100 m", "1 km"], "a": 0, "e": "42.2."}
+- {"id": "ren2-a30", "t": "mcq", "lectie": "olympic-moments", "sec": "momente", "q": "De ce era Mexico City special?", "o": ["aer rarefiat", "avea mare", "era în deșert", "avea zăpadă"], "a": 0, "e": "Thin air."}
+- {"id": "ren2-a31", "t": "mcq", "lectie": "sporting-event-article", "sec": "model", "q": "„The hall was full” înseamnă…", "o": ["sala era plină", "sala era goală", "sala era mică", "sala era închisă"], "a": 0, "e": "Full."}
+- {"id": "ren2-a32", "t": "mcq", "lectie": "sporting-event-article", "sec": "model", "q": "„Excited” înseamnă…", "o": ["entuziasmat", "plictisit", "obosit", "trist"], "a": 0, "e": "Excited."}
+- {"id": "ren2-a33", "t": "mcq", "lectie": "sporting-event-article", "sec": "scrie", "q": "„Autograph” înseamnă…", "o": ["autograf", "fotografie", "bilet", "steag"], "a": 0, "e": "Autograph."}
+- {"id": "ren2-a34", "t": "mcq", "lectie": "sporting-moments", "sec": "test", "q": "„I love ___. I've got a small boat.” (verb din test)", "o": ["sailing", "skiing", "volleyball", "golf"], "a": 0, "e": "Sailing."}
+- {"id": "ren2-b01", "t": "tf", "lectie": "never-give-up", "sec": "povesti", "q": "Derek Redmond a abandonat fără să mai încerce.", "a": false, "e": "A continuat."}
+- {"id": "ren2-b02", "t": "tf", "lectie": "trying-winning-losing", "sec": "idei", "q": "„You fail” înseamnă că ai eșuat.", "a": true, "e": "Fail."}
+- {"id": "ren2-b03", "t": "tf", "lectie": "past-continuous", "sec": "regula", "q": "Past continuous arată o acțiune în desfășurare în trecut.", "a": true, "e": "Da."}
+- {"id": "ren2-b04", "t": "tf", "lectie": "sports-and-verbs", "sec": "verbe", "q": "Cu sporturile terminate în -ing folosim go.", "a": true, "e": "Da."}
+- {"id": "ren2-b05", "t": "tf", "lectie": "feelings-about-sports", "sec": "lista", "q": "✓ înseamnă un comentariu pozitiv.", "a": true, "e": "Da."}
+- {"id": "ren2-b06", "t": "tf", "lectie": "sports-fails", "sec": "povesti", "q": "Pasărea nu a mai zburat.", "a": false, "e": "A zburat."}
+- {"id": "ren2-b07", "t": "tf", "lectie": "sequencing", "sec": "liste", "q": "Yesterday vine după tomorrow.", "a": false, "e": "Yesterday e înainte."}
+- {"id": "ren2-b08", "t": "tf", "lectie": "past-continuous-vs-simple", "sec": "regula", "q": "Two actions at the same time pot folosi while + două continue.", "a": true, "e": "Da."}
+- {"id": "ren2-b09", "t": "tf", "lectie": "adverbs-of-sequence", "sec": "cuvinte", "q": "Finally e la începutul unei povești.", "a": false, "e": "La final."}
+- {"id": "ren2-b10", "t": "tf", "lectie": "olympic-moments", "sec": "momente", "q": "Bikila a alergat cu pantofi.", "a": false, "e": "Desculț."}
+- {"id": "ren2-b11", "t": "tf", "lectie": "sporting-event-article", "sec": "structura", "q": "Articolul are trei paragrafe.", "a": true, "e": "Da."}
+- {"id": "ren2-b12", "t": "tf", "lectie": "sporting-moments", "sec": "tabel", "q": "Past continuous arată o acțiune în desfășurare.", "a": true, "e": "Da."}
+- {"id": "ren2-b13", "t": "tf", "lectie": "never-give-up", "sec": "azi", "q": "Gerlinde a urcat pe K2 în 2011, la a șaptea expediție.", "a": true, "e": "Da."}
+- {"id": "ren2-b14", "t": "tf", "lectie": "trying-winning-losing", "sec": "discutie", "q": "Orice continuare e bună, chiar dacă te doare foarte tare.", "a": false, "e": "Îngrijirea contează."}
+- {"id": "ren2-b15", "t": "tf", "lectie": "past-continuous", "sec": "test", "q": "Cu verbul know se folosește de obicei past continuous.", "a": false, "e": "Verb de stare."}
+- {"id": "ren2-b16", "t": "tf", "lectie": "sports-and-verbs", "sec": "tu", "q": "Judo folosește do.", "a": true, "e": "Excepție."}
+- {"id": "ren2-b17", "t": "tf", "lectie": "feelings-about-sports", "sec": "dialog", "q": "„I am boring” înseamnă „sunt plictisit”.", "a": false, "e": "Bored."}
+- {"id": "ren2-b18", "t": "tf", "lectie": "sports-fails", "sec": "cuvinte", "q": "„While” se folosește de obicei cu past continuous.", "a": true, "e": "Da."}
+- {"id": "ren2-c01", "t": "fill", "lectie": "past-continuous", "sec": "regula", "q": "I ___ cooking when you phoned. They ___ playing. ___ it raining?", "a": ["was", "were", "Was"], "o": ["was", "were", "Was", "Were", "am"], "e": "Continuu."}
+- {"id": "ren2-c02", "t": "fill", "lectie": "sports-and-verbs", "sec": "verbe", "q": "We ___ skiing in winter. I ___ gymnastics twice a week. They ___ rugby.", "a": ["go", "do", "play"], "o": ["go", "do", "play", "make", "have"], "e": "Sporturi."}
+- {"id": "ren2-c03", "t": "fill", "lectie": "past-continuous-vs-simple", "sec": "regula", "q": "I was writing an email ___ my phone rang. ___ I was writing, she phoned. We ___ a bird while we were walking.", "a": ["when", "While", "saw"], "o": ["when", "While", "saw", "was seeing", "then"], "e": "When/while."}
+- {"id": "ren2-c04", "t": "fill", "lectie": "adverbs-of-sequence", "sec": "cuvinte", "q": "___ first, I was nervous. ___ the race began. ___, I won.", "a": ["At", "Then", "Finally"], "o": ["At", "Then", "Finally", "In", "Before"], "e": "Secvență."}
+- {"id": "ren2-c05", "t": "fill", "lectie": "feelings-about-sports", "sec": "expresii", "q": "How do you ___ about sports? I don't like running ___ it's boring. ___ about you?", "a": ["feel", "because", "What"], "o": ["feel", "because", "What", "think", "but"], "e": "Sentimente."}
+- {"id": "ren2-c06", "t": "fill", "lectie": "sports-fails", "sec": "cuvinte", "q": "The cyclist ___ control (a pierdut). The ball ___ the bird. Everyone was ___ (îngrijorat).", "a": ["lost", "hit", "worried"], "o": ["lost", "hit", "worried", "loses", "hits"], "e": "Fails."}
+- {"id": "ren2-c07", "t": "fill", "lectie": "olympic-moments", "sec": "cuvinte", "q": "The prize for third place is a ___ medal. A 42.2 km race is a ___. People who watch a race are ___.", "a": ["bronze", "marathon", "spectators"], "o": ["bronze", "marathon", "spectators", "silver", "athletes"], "e": "Olimpic."}
+- {"id": "ren2-c08", "t": "fill", "lectie": "sequencing", "sec": "liste", "q": "___, afternoon, evening, night. Baby, child, teenager, ___. Kick-off, first half, ___, second half.", "a": ["morning", "adult", "half-time"], "o": ["morning", "adult", "half-time", "Monday", "coach"], "e": "Ordine."}
+- {"id": "ren2-d01", "t": "match", "lectie": "never-give-up", "sec": "povesti", "q": "Potrivește.", "coloane": ["Cuvânt", "Sens"], "pairs": [["injury", "accidentare"], ["crowd", "mulțime"], ["track", "pistă"], ["give up", "a renunța"]], "e": "Cuvinte."}
+- {"id": "ren2-d02", "t": "match", "lectie": "trying-winning-losing", "sec": "idei", "q": "Potrivește.", "coloane": ["Cuvânt", "Sens"], "pairs": [["try", "a încerca"], ["win", "a câștiga"], ["lose", "a pierde"], ["finish", "a termina"]], "e": "Cuvinte."}
+- {"id": "ren2-d03", "t": "match", "lectie": "feelings-about-sports", "sec": "expresii", "q": "Potrivește.", "coloane": ["Cuvânt", "Sens"], "pairs": [["fun", "distractiv"], ["dangerous", "periculos"], ["difficult", "greu"], ["boring", "plictisitor"]], "e": "Adjective."}
+- {"id": "ren2-d04", "t": "match", "lectie": "sports-fails", "sec": "povesti", "q": "Potrivește.", "coloane": ["Cuvânt", "Sens"], "pairs": [["fell off", "a căzut (de pe)"], ["pass", "a depăși"], ["worried", "îngrijorat"], ["bird", "pasăre"]], "e": "Cuvinte."}
+- {"id": "ren2-d05", "t": "match", "lectie": "sequencing", "sec": "liste", "q": "Potrivește.", "coloane": ["Cuvânt", "Sens"], "pairs": [["baby", "sugar"], ["child", "copil"], ["teenager", "adolescent"], ["adult", "adult"]], "e": "Vârste."}
+- {"id": "ren2-d06", "t": "match", "lectie": "past-continuous-vs-simple", "sec": "regula", "q": "Potrivește.", "coloane": ["Cuvânt", "Sens"], "pairs": [["was watching", "lungă"], ["rang", "scurtă"], ["while", "+ continuu"], ["when", "+ simplu"]], "e": "Reguli."}
+- {"id": "ren2-d07", "t": "match", "lectie": "adverbs-of-sequence", "sec": "cuvinte", "q": "Potrivește.", "coloane": ["Cuvânt", "Sens"], "pairs": [["at first", "la început"], ["then", "apoi"], ["finally", "în sfârșit"], ["after", "după"]], "e": "Adverbe."}
+- {"id": "ren2-d08", "t": "match", "lectie": "olympic-moments", "sec": "momente", "q": "Potrivește.", "coloane": ["Cuvânt", "Sens"], "pairs": [["1908", "Londra"], ["1960", "Roma"], ["1968", "Mexico City"], ["2004", "Atena"]], "e": "Orașe."}
+- {"id": "ren2-e01", "t": "mcq", "aplicatie": true, "lectie": "never-give-up", "sec": "corecteaza", "q": "Derek și tatăl lui au trecut linia de finiș…", "o": ["împreună", "separat", "niciodată", "a doua zi"], "a": 0, "e": "Together."}
+- {"id": "ren2-e02", "t": "mcq", "aplicatie": true, "lectie": "trying-winning-losing", "sec": "idei", "q": "„Fail” înseamnă…", "o": ["a eșua", "a reuși", "a juca", "a sări"], "a": 0, "e": "Fail."}
+- {"id": "ren2-e03", "t": "mcq", "aplicatie": true, "lectie": "past-continuous", "sec": "regula", "q": "„The sun was shining” înseamnă…", "o": ["soarele strălucea", "soarele a apus", "soarele va străluci", "soarele e rotund"], "a": 0, "e": "Shining."}
+- {"id": "ren2-e04", "t": "mcq", "aplicatie": true, "lectie": "sports-and-verbs", "sec": "verbe", "q": "„___ athletics”", "o": ["do", "play", "go", "make"], "a": 0, "e": "Do."}
+- {"id": "ren2-e05", "t": "mcq", "aplicatie": true, "lectie": "feelings-about-sports", "sec": "lista", "q": "Nu trebuie să-ți placă un sport ca să…", "o": ["îl respecți", "îl joci", "îl iubești", "îl cumperi"], "a": 0, "e": "Respect."}
+- {"id": "ren2-e06", "t": "mcq", "aplicatie": true, "lectie": "sports-fails", "sec": "povesti", "q": "Cine a ajutat-o pe fată după ce a căzut?", "o": ["un jucător a verificat dacă e bine", "nimeni", "arbitrul a plecat", "a plecat singură"], "a": 0, "e": "Hugged."}
+- {"id": "ren2-e07", "t": "mcq", "aplicatie": true, "lectie": "sequencing", "sec": "test", "q": "Cuvinte pentru ordine:", "o": ["first, then, after, finally", "red, blue, green", "big, small", "up, down"], "a": 0, "e": "Secvență."}
+- {"id": "ren2-e08", "t": "mcq", "aplicatie": true, "lectie": "past-continuous-vs-simple", "sec": "regula", "q": "Care e corectă?", "o": ["I was reading when she called.", "I read when she was calling.", "I reading when she call.", "I am reading when she called."], "a": 0, "e": "Corectă."}

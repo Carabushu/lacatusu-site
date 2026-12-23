@@ -1,0 +1,107 @@
+slug: hard-journeys
+titlu: "Culture: Hard journeys for schoolchildren"
+eticheta: "Limba engleză · Unitatea 3 · Lecția 11 din 12"
+intrebare: "Cum ajung copiii la școală când drumul e foarte greu?"
+intro: "**Culture**: *Hard journeys for schoolchildren*. Copii din locuri diferite (Alaska, Indonezia, Brazilia, India) fac drumuri grele până la școală. Textul e scris de noi. Manualul are însă cifre și locuri greșite: vezi caseta „Ce se știe azi”. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Hard journeys for schoolchildren în engleză, clasa a VII-a: drumuri grele spre școală (Alaska, Indonezia, Brazilia, India), vocabular (tracks, tiny, on time) și ce se știe azi."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un glob"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="130" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M120 140q40-30 60 10t-30 50-40 50M230 100q50 20 40 60t-40 40 10 70" fill="none" stroke="#f0a05a" stroke-width="12" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Cum ajung unii copii la școală?"
+  variante: "a) cu autobuzul mereu · b) pe măgar, cu barca sau pe jos pe șine · c) nu merg la școală"
+  raspuns: |
+    **b)** În multe locuri drumul e lung și greu, dar copiii merg totuși la școală.
+sectiuni:
+- id: texte
+  titlu: "Patru drumuri"
+  toc: Drumurile
+  md: |
+    Text **scris de noi**:
+
+    :::cards
+    ***Alaska.*** *Children of the Iñupiat community go to school in very cold weather. In winter it is dark when they come home.*
+    ***Indonesia.*** *Some children cross a river by boat to reach school. Then they walk for kilometres. When it rains heavily they sometimes miss lessons.*
+    ***Brazil.*** *Every morning, an eight-year-old boy rides a donkey with his friends for over an hour through a dry region. Their school is in a tiny village.*
+    ***India.*** *In one part of Kolkata, children walk along railway tracks to get to school. It is dangerous, but they want a better future.*
+    :::
+
+    [[lab drumuri]]
+
+    [[mini]]
+- id: cuvinte
+  titlu: "Cuvinte"
+  toc: Cuvinte
+  md: |
+    :::cards
+    ***tracks*** = șine
+    ***tiny*** = foarte mic
+    ***journey*** = călătorie
+    ***village*** = sat
+    ***on time*** = la timp
+    ***neighbours*** = vecini
+    :::
+
+    :::rezolvat Exemplu rezolvat: potrivește
+    *the things that trains move on*
+    - Pe ele merg trenurile: **tracks**.
+    - Răspuns: ***tracks***
+    :::
+
+    :::randul Rândul tău: completează
+    *very, very small = ___*
+    raspuns: tiny
+    indiciu: Începe cu t.
+    rezolvare: ***tiny***
+    :::
+
+    [[mini]]
+- id: azi
+  titlu: "Ce se știe azi"
+  toc: Azi
+  md: |
+    :::test
+    Manualul spune că râul din Indonezia poate avea 15 km lățime, că Chetla Road e în Delhi și că „Alipur” e o stație din Delhi.
+    ---
+    **Ce se știe:** râul Ciliwung (Jakarta) are 119 km lungime și circa 25 m lățime în oraș, deci „15 km lățime” nu e potrivit. Chetla e un cartier din **Kolkata** (Bengalul de Vest), nu din Delhi. [Ciliwung](https://en.wikipedia.org/wiki/Ciliwung) · [Chetla](https://en.wikipedia.org/wiki/Chetla)
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**tracks** = șine; **tiny** = foarte mic."
+- "**journey** = călătorie."
+- "**on time** = la timp."
+- "**Alaska, Indonezia, Brazilia, India**: patru drumuri grele."
+- "**Chetla** e în **Kolkata**, nu în Delhi."
+greseli:
+- ["Chetla is in Delhi.", "Chetla is in **Kolkata**."]
+- ["The tracks is dangerous.", "The tracks **are** dangerous."]
+glosar:
+- ["tracks", "șine"]
+- ["tiny", "foarte mic"]
+- ["a journey", "o călătorie"]
+- ["a village", "un sat"]
+- ["on time", "la timp"]
+- ["neighbours", "vecini"]
+- ["a donkey", "un măgar"]
+- ["a river", "un râu"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 3. Exemplele și textele sunt scrise de noi."
+- "[Ciliwung](https://en.wikipedia.org/wiki/Ciliwung) (119 km, ~25 m lățime în Jakarta); [Chetla](https://en.wikipedia.org/wiki/Chetla) (Kolkata, Bengalul de Vest)."
+linkuri_subsol:
+- [making-suggestions.html, "Lecția anterioară: Functions: Making suggestions"]
+- [personal-profile.html, "Lecția următoare: Writing: A personal profile"]
+intrebari:
+- {id: "e3k-m1", at: texte, sec: texte, t: mcq, q: "Ce fac copiii din Alaska?", o: ["merg la școală pe vreme foarte rece", "merg cu barca", "merg cu trenul", "nu merg"], a: 0, e: "Cold."}
+- {id: "e3k-m2", at: texte, sec: texte, t: mcq, q: "Cum ajunge un copil în Brazilia la școală?", o: ["pe un măgar", "cu avionul", "cu metroul", "cu tramvaiul"], a: 0, e: "Donkey."}
+- {id: "e3k-m3", at: cuvinte, sec: cuvinte, t: mcq, q: "„Tracks” înseamnă…", o: ["șine", "pistă", "case", "vecini"], a: 0, e: "Tracks."}
+- {id: "e3k-m4", at: cuvinte, sec: cuvinte, t: mcq, q: "„Tiny” înseamnă…", o: ["foarte mic", "foarte mare", "vechi", "rapid"], a: 0, e: "Tiny."}
+- {id: "e3k-m5", at: azi, sec: azi, t: mcq, q: "Unde e Chetla?", o: ["în Kolkata", "în Delhi", "în Mumbai", "în Chennai"], a: 0, e: "Kolkata."}
+- {id: "e3k-m6", at: azi, sec: azi, t: mcq, q: "Lungimea Ciliwung:", o: ["119 km", "15 km", "2 km", "5000 km"], a: 0, e: "119."}
+- {id: "e3k-1", at: final, sec: cuvinte, t: match, q: "Potrivește.", pairs: [["tracks", "șine"], ["tiny", "foarte mic"], ["village", "sat"], ["neighbours", "vecini"]], e: "Cuvinte."}
+- {id: "e3k-2", at: final, sec: texte, t: tf, q: "Copiii din India merg pe șine.", a: true, e: "Da."}
+- {id: "e3k-3", at: final, sec: azi, t: tf, q: "Chetla e în Delhi.", a: false, e: "Kolkata."}
+- {id: "e3k-4", at: final, sec: texte, t: mcq, q: "De ce merg copiii totuși la școală?", o: ["vor un viitor mai bun", "sunt forțați", "e distractiv", "nu au altceva"], a: 0, e: "Better future."}
+- {id: "e3k-5", at: final, sec: cuvinte, t: mcq, q: "„On time” înseamnă…", o: ["la timp", "târziu", "devreme foarte", "niciodată"], a: 0, e: "On time."}
+- {id: "e3k-6", at: final, sec: azi, t: tf, q: "Ciliwung are 15 km lățime.", a: false, e: "Nu."}
+- {id: "e3k-7", at: final, sec: texte, t: mcq, q: "Brazilia: școala e într-un…", o: ["sat foarte mic", "oraș mare", "port", "aeroport"], a: 0, e: "Tiny."}

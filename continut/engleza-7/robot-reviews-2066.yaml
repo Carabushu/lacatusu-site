@@ -1,0 +1,106 @@
+slug: robot-reviews-2066
+titlu: "Reading: Robots in 2066"
+eticheta: "Limba engleză · Unitatea 1 · Lecția 6 din 15"
+intrebare: "Ai cumpăra un robot care te trezește, te spală pe dinți și îți face ghiozdanul?"
+intro: "**Reading**: două recenzii de pe un site din anul 2066, scrise de noi: robotul *Home Helper*, care face totul dimineața, și patul zburător *Fly Bed*. Răspunzi la întrebări și observi *don't have to*, *must* și *mustn't*. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Robots in 2066 în engleză, clasa a VII-a: recenzii pentru un robot casnic și un pat zburător, cu don't have to, must, mustn't, vocabular și întrebări."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un telefon"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="130" y="50" width="140" height="300" rx="24" fill="#fff" stroke="#b4530a" stroke-width="12"/><circle cx="200" cy="315" r="14" fill="#b4530a"/><path d="M160 110h80M160 150h80M160 190h50" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Ce ți-ar plăcea ca un robot să facă în locul tău?"
+  variante: "a) să-mi facă patul · b) să-mi facă temele · c) nimic"
+  raspuns: |
+    **a)** Nu există răspuns greșit, dar *temele* le faci singur: discutăm în lecție ce e bine să faci tu.
+sectiuni:
+- id: recenzii
+  titlu: "Recenziile"
+  toc: Recenziile
+  md: |
+    Recenziile sunt **scrise de noi** și sunt pur imaginare.
+
+    :::cards
+    ***Home Helper (review).*** I bought Home Helper two weeks ago. I don't have to do anything in the morning. It wakes me up with a song and makes my bed. It packs my school bag. But be careful! You mustn't use it on rainy days: it gets angry and turns the shower to cold.
+    ***Fly Bed (review).*** You only have to type the name of a city and the bed flies you there. You don't have to get up early and you don't have to pay for a ticket. But you mustn't tell your teachers! And you must switch it off at night: it likes to travel in the dark.
+    :::
+
+    [[lab recenzii]]
+
+    [[mini]]
+- id: intrebari
+  titlu: "Răspunde"
+  toc: Întrebări
+  md: |
+    :::rezolvat Exemplu rezolvat: răspunde
+    *What mustn't you do when you use Home Helper?*
+    - În recenzie: *You mustn't use it on rainy days.*
+    - Răspuns: ***You mustn't use it on rainy days.***
+    :::
+
+    :::randul Rândul tău: completează
+    *You must switch Fly Bed ___ at night.* (stinge)
+    raspuns: off
+    indiciu: *Switch … off.*
+    rezolvare: ***off***
+    :::
+
+    Alte întrebări: *What does Home Helper do first in the morning?* (wakes you up with a song) · *Why mustn't you tell your teachers about Fly Bed?* (they would take it away – în imaginația noastră).
+
+    [[mini]]
+- id: cuvinte
+  titlu: "Cuvinte"
+  toc: Cuvinte
+  md: |
+    :::cards
+    ***a review*** = o recenzie
+    ***wake up*** = a trezi
+    ***pack a bag*** = a face bagajul
+    ***get angry*** = a se supăra
+    ***switch off*** = a opri
+    ***careful*** = atent
+    :::
+
+    :::test
+    La test răspunzi la întrebări despre un text de tip recenzie și completezi cu *don't have to / must / mustn't*.
+    ---
+    Roboții din textul nostru sunt inventați. Deși roboții casnici există (aspiratoare, roboți de bucătărie), nu fac toate acestea.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**review** = recenzie; **pack a bag** = a face bagajul."
+- "**You don't have to…** = nu e necesar."
+- "**You mustn't…** = e interzis."
+- "**You must…** = e obligatoriu."
+- "**switch off** = a opri un aparat."
+greseli:
+- ["You mustn't to use it.", "You **mustn't use** it."]
+- ["switch it of", "switch it **off**"]
+glosar:
+- ["a review", "o recenzie"]
+- ["wake up", "a trezi"]
+- ["pack a bag", "a face bagajul"]
+- ["get angry", "a se supăra"]
+- ["switch off", "a opri"]
+- ["You mustn't…", "Nu ai voie să…"]
+- ["You must…", "Trebuie să…"]
+- ["You don't have to…", "Nu trebuie să…"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 1. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [should-shouldnt.html, "Lecția anterioară: Grammar: should / shouldn't"]
+- [must-mustnt.html, "Lecția următoare: Grammar: must, mustn't, don't have to"]
+intrebari:
+- {id: "e1f-m1", at: recenzii, sec: recenzii, t: mcq, q: "Ce face Home Helper dimineața?", o: ["te trezește cu o melodie", "conduce mașina", "gătește prânzul", "scrie temele"], a: 0, e: "Song."}
+- {id: "e1f-m2", at: recenzii, sec: recenzii, t: mcq, q: "Ce face Fly Bed?", o: ["te duce într-un oraș", "spală vasele", "curăță casa", "face poze"], a: 0, e: "Flies."}
+- {id: "e1f-m3", at: intrebari, sec: intrebari, t: mcq, q: "Când nu folosești Home Helper?", o: ["când plouă", "când e soare", "seara", "dimineața"], a: 0, e: "Rainy."}
+- {id: "e1f-m4", at: intrebari, sec: intrebari, t: mcq, q: "Ce trebuie să faci cu Fly Bed noaptea?", o: ["îl oprești", "îl lași pornit", "îl vinzi", "îl speli"], a: 0, e: "Switch off."}
+- {id: "e1f-m5", at: cuvinte, sec: cuvinte, t: mcq, q: "„A review” înseamnă…", o: ["o recenzie", "un robot", "un pat", "un test"], a: 0, e: "Review."}
+- {id: "e1f-m6", at: cuvinte, sec: cuvinte, t: mcq, q: "„Switch off” înseamnă…", o: ["a opri", "a porni", "a vinde", "a cumpăra"], a: 0, e: "Switch off."}
+- {id: "e1f-1", at: final, sec: recenzii, t: match, q: "Potrivește.", pairs: [["wake up", "a trezi"], ["pack", "a împacheta"], ["careful", "atent"], ["angry", "supărat"]], e: "Cuvinte."}
+- {id: "e1f-2", at: final, sec: intrebari, t: tf, q: "Home Helper se folosește în zilele ploioase.", a: false, e: "Mustn't."}
+- {id: "e1f-3", at: final, sec: recenzii, t: mcq, q: "„You don't have to do anything” înseamnă…", o: ["nu e necesar", "e interzis", "e obligatoriu", "e periculos"], a: 0, e: "Nu e necesar."}
+- {id: "e1f-4", at: final, sec: recenzii, t: mcq, q: "„You mustn't tell your teachers” înseamnă…", o: ["e interzis să spui", "trebuie să spui", "nu e necesar", "poți spune"], a: 0, e: "Mustn't."}
+- {id: "e1f-5", at: final, sec: cuvinte, t: tf, q: "Roboții din recenzii sunt inventați.", a: true, e: "Da."}
+- {id: "e1f-6", at: final, sec: cuvinte, t: mcq, q: "„Get angry” înseamnă…", o: ["a se supăra", "a se bucura", "a dormi", "a pleca"], a: 0, e: "Angry."}
+- {id: "e1f-7", at: final, sec: intrebari, t: mcq, q: "„You must switch it off” înseamnă…", o: ["trebuie să-l oprești", "nu trebuie", "poți să-l oprești", "nu-l opri"], a: 0, e: "Must."}

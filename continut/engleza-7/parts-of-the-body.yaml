@@ -1,0 +1,117 @@
+slug: parts-of-the-body
+titlu: "Vocabulary: Parts of the body"
+eticheta: "Limba engleză · Unitatea 7 · Lecția 4 din 15"
+intrebare: "Ce spui la doctor când te doare ceva?"
+intro: "**Vocabulary**: părțile corpului din manual (*ankle, back, elbow, knees, neck, shoulder, stomach, throat*) și cuvintele cu *-ache* (*headache, toothache, earache, stomach ache, backache*), plus cum spui unde te doare (*My ankle hurts. I've got a headache.*). Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Parts of the body, engleză clasa a VII-a: ankle, back, elbow, knees, neck, shoulder, stomach, throat, -ache și cum spui că te doare ceva."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o siluetă umană"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="90" r="36" fill="#b4530a"/><path d="M200 130v110M200 160l-70 50M200 160l70 50M200 240l-50 90M200 240l50 90" stroke="#b4530a" stroke-width="16" fill="none" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Cum spui „mă doare capul”?"
+  variante: "a) I have a headache. · b) I have headache the. · c) My head ache."
+  raspuns: |
+    **a)** *I've got a headache* sau *My head hurts*. Cu *-ache* folosim *a* (*a headache*), dar *backache* și *toothache* se pot folosi și fără.
+sectiuni:
+- id: cuvinte
+  titlu: "Cuvintele din manual"
+  toc: Cuvinte
+  md: |
+    :::cards
+    ***ankle*** = gleznă
+    ***back*** = spate
+    ***elbow*** = cot
+    ***knee*** = genunchi (*knees*)
+    ***neck*** = gât (exterior)
+    ***shoulder*** = umăr
+    ***stomach*** = stomac, burtă
+    ***throat*** = gât (interior)
+    :::
+
+    Atenție: **neck** = gâtul din afară; **throat** = gâtul din interior (*a sore throat*).
+
+    [[lab corpul]]
+
+    [[mini]]
+- id: ache
+  titlu: "Cuvinte cu -ache"
+  toc: Ache
+  md: |
+    **-ache** = durere: ***headache*** (cap), ***toothache*** (dinte), ***earache*** (ureche), ***stomach ache*** (stomac), ***backache*** (spate). Două moduri de a spune:
+
+    | Cu *hurt* | Cu *have got* |
+    |---|---|
+    | *My shoulder hurts.* | *I've got a headache.* |
+    | *Does it hurt?* | *He's got toothache.* |
+
+    :::rezolvat Exemplu rezolvat: ce spui?
+    Te doare spatele. Cum spui în două feluri?
+    - Cu *hurt*: *My back hurts.*
+    - Cu *-ache*: *I've got backache.*
+    - Răspuns: ***My back hurts. / I've got backache.***
+    :::
+
+    :::randul Rândul tău: ce cuvânt?
+    *I've got a ___.* (durere de dinți, un cuvânt)
+    raspuns: toothache
+    indiciu: tooth + ache.
+    rezolvare: ***toothache***
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    La test completezi propoziții cu cuvinte din listă: *neck, ankle, back, stomach ache*:
+
+    *He fell off his bike and sprained his **ankle**. Now he can't walk.* — *I've got a **stomach ache**. I think it was something I ate.* — *I always sleep on my **back**.*
+
+    :::test
+    *Sprain* = a scrânti (*to sprain an ankle* = a-ți scrânti glezna). *Sore throat* = durere în gât.
+    ---
+    Cuvintele din corp apar și în expresii: *to keep your fingers crossed*, *to put your foot down*. Le recunoști ușor dacă știi partea corpului.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Corp: **ankle, back, elbow, knees, neck, shoulder, stomach, throat**."
+- "**-ache**: *headache, toothache, earache, stomach ache, backache*."
+- "Doare: **My … hurts.** / **I've got a …ache.**"
+- "**Neck** (exterior) ≠ **throat** (interior)."
+- "**Sprain** = a scrânti."
+greseli:
+- ["My head hurt. (acum)", "My head **hurts**."]
+- ["I have a stomach hurt.", "I have a **stomach ache**."]
+- ["a sore neck of the throat", "a sore **throat**"]
+glosar:
+- ["ankle", "gleznă"]
+- ["back", "spate"]
+- ["elbow", "cot"]
+- ["knee", "genunchi"]
+- ["neck", "gât (exterior)"]
+- ["shoulder", "umăr"]
+- ["stomach", "stomac"]
+- ["throat", "gât (interior)"]
+- ["headache", "durere de cap"]
+- ["toothache", "durere de dinți"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 7. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [will-wont.html, "Lecția anterioară: Grammar: will / won't for predictions"]
+- [getting-help.html, "Lecția următoare: Self-esteem: Getting help"]
+intrebari:
+- {id: "e7d-m1", at: cuvinte, sec: cuvinte, t: mcq, q: "„Elbow” înseamnă…", o: ["cot", "umăr", "genunchi", "gleznă"], a: 0, e: "Elbow."}
+- {id: "e7d-m2", at: cuvinte, sec: cuvinte, t: mcq, q: "„Throat” înseamnă…", o: ["gât (interior)", "spate", "stomac", "genunchi"], a: 0, e: "Throat."}
+- {id: "e7d-m3", at: ache, sec: ache, t: mcq, q: "„Toothache” înseamnă…", o: ["durere de dinți", "durere de cap", "durere de ureche", "durere de spate"], a: 0, e: "Tooth = dinte."}
+- {id: "e7d-m4", at: ache, sec: ache, t: mcq, q: "Cum spui „mă doare umărul”?", o: ["My shoulder hurts.", "My shoulder ache.", "I hurt shoulder.", "Shoulder hurts me."], a: 0, e: "My … hurts."}
+- {id: "e7d-m5", at: test, sec: test, t: mcq, q: "„He sprained his ___.”", o: ["ankle", "stomach ache", "toothache", "hair"], a: 0, e: "Sprained his ankle."}
+- {id: "e7d-m6", at: test, sec: test, t: mcq, q: "„I've got a ___. I think it was something I ate.”", o: ["stomach ache", "shoulder", "knee", "elbow"], a: 0, e: "Stomach ache."}
+- {id: "e7d-1", at: final, sec: cuvinte, t: match, q: "Potrivește.", pairs: [["ankle", "gleznă"], ["neck", "gât (exterior)"], ["shoulder", "umăr"], ["knees", "genunchi"]], e: "Corp."}
+- {id: "e7d-2", at: final, sec: cuvinte, t: mcq, q: "„Back” înseamnă…", o: ["spate", "piept", "picior", "deget"], a: 0, e: "Back."}
+- {id: "e7d-3", at: final, sec: ache, t: mcq, q: "Cuvântul pentru durere de cap:", o: ["headache", "toothache", "earache", "backache"], a: 0, e: "Headache."}
+- {id: "e7d-4", at: final, sec: ache, t: tf, q: "„Does it hurt?” înseamnă „Te doare?”.", a: true, e: "Hurt = a durea."}
+- {id: "e7d-5", at: final, sec: ache, t: mcq, q: "„Earache” este durere de…", o: ["ureche", "ochi", "mână", "picior"], a: 0, e: "Ear."}
+- {id: "e7d-6", at: final, sec: test, t: mcq, q: "„Sprain” înseamnă…", o: ["a scrânti", "a tăia", "a fura", "a lovi"], a: 0, e: "Sprain."}
+- {id: "e7d-7", at: final, sec: test, t: tf, q: "„Neck” și „throat” sunt același lucru.", a: false, e: "Neck = exterior; throat = interior."}
+- {id: "e7d-8", at: final, sec: test, t: mcq, q: "„I always sleep on my ___.”", o: ["back", "knee", "elbow", "throat"], a: 0, e: "Sleep on my back."}
