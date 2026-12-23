@@ -1,0 +1,24 @@
+<div class="lab" id="lab-f6a">
+<h3>Laborator: la zoo</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge o expresie</button><button data-m="joc" aria-pressed="false">Provocare: completează</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge o expresie: o vezi, o auzi și afli ce înseamnă.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f6a'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["Ça te dirait d'aller au zoo ?", "Ți-ar plăcea să mergem la zoo?", "Invitație politicoasă."], ["Avec plaisir !", "Cu plăcere!", "Accepți invitația."], ["D'accord !", "De acord!", ""], ["Désolé(e), je ne peux pas.", "Îmi pare rău, nu pot.", "Refuz politicos."], ["On se retrouve devant l'entrée.", "Ne întâlnim la intrare.", ""], ["À demain !", "Pe mâine!", ""], ["une fois par mois", "o dată pe lună", ""], ["assez souvent", "destul de des", ""], ["le vivarium", "vivariul", "Aici stau reptilele."], ["un félin", "o felină", "Leul, tigrul, ghepardul."], ["un soigneur", "un îngrijitor de animale", ""], ["un animal de compagnie", "un animal de companie", ""]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "Prietenul tău te întreabă: „Ça te dirait d'aller au zoo ?”. Accepți. Ce spui?", "o": ["Avec plaisir !", "Désolé, je ne peux pas.", "À hier !", "Jamais."], "a": 0, "e": "Avec plaisir = cu plăcere.", "spune": null}, {"q": "„O dată pe săptămână” =", "o": ["une fois par semaine", "un jour par fois", "une fois en semaine", "par semaine un"], "a": 0, "e": "Une fois par semaine.", "spune": null}, {"q": "Cum spui „Ne întâlnim la intrare”?", "o": ["On se retrouve devant l'entrée.", "On se perd à l'entrée.", "On est entrée.", "On se retrouve derrière."], "a": 0, "e": "Se retrouver = a se reîntâlni, a se vedea.", "spune": null}, {"q": "Unde stau șerpii și țestoasele la zoo?", "o": ["au vivarium", "au parking", "à la boutique", "au restaurant"], "a": 0, "e": "Le vivarium.", "spune": null}, {"q": "Care e o felină?", "o": ["le guépard", "le singe", "la tortue", "le serpent"], "a": 0, "e": "Le guépard e un félin.", "spune": null}, {"q": "„Rarement” înseamnă:", "o": ["rar", "des", "niciodată", "mâine"], "a": 0, "e": "Rarement = rar.", "spune": null}, {"q": "Cine pregătește mesele animalelor?", "o": ["le soigneur", "le visiteur", "le guide", "le chauffeur"], "a": 0, "e": "Le soigneur.", "spune": null}, {"q": "Cum refuzi politicos?", "o": ["Désolé(e), je ne peux pas.", "Avec plaisir !", "D'accord !", "À bientôt !"], "a": 0, "e": "Désolé(e), je ne peux pas.", "spune": null}, {"q": "„J'___ un hamster.”", "o": ["ai", "suis", "es", "a"], "a": 0, "e": "Avoir pentru animale: j'ai.", "spune": null}, {"q": "„Deux ___ par an.”", "o": ["fois", "foie", "fous", "fait"], "a": 0, "e": "Deux fois par an.", "spune": null}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})});
+}
+</script>

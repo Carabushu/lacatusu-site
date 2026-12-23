@@ -1,0 +1,102 @@
+slug: pronoms-indefinis
+titlu: "Les pronoms indéfinis"
+eticheta: "Limba franceză · Unitatea 6 · Lecția 5 din 11"
+intrebare: "Cum răspunzi „Nu, nu văd pe nimeni” și „Nu, nu fac nimic” în franceză?"
+intro: "Gramatică: **pronumele nehotărâte** *quelqu'un / personne* (cineva / nimeni) și *quelque chose / rien* (ceva / nimic), cu **negația** *ne … personne*, *ne … rien* și cu *de* + adjectiv (*quelque chose de bon*)."
+durata: cam 20 de minute
+descriere: "Pronumele nehotărâte în franceză, clasa a VII-a: quelqu’un, personne, quelque chose, rien, ne … personne, ne … rien, quelque chose de bon, cu exerciții și joc de ordonare a cuvintelor."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🙋</text><text x="290" y="150" font-size="90" text-anchor="middle">🤷</text><text x="110" y="300" font-size="90" text-anchor="middle">📦</text><text x="290" y="300" font-size="90" text-anchor="middle">🚫</text></svg>
+ghiceste:
+  intrebare: "Cum răspunzi negativ la „Tu vois quelqu'un ?”"
+  variante: "a) Non, je ne vois personne. · b) Non, je ne vois rien. · c) Non, je vois personne pas."
+  raspuns: |
+    **a) Non, je ne vois personne.** *Quelqu'un* → *personne*; *quelque chose* → *rien*. Negația are două părți: *ne* înaintea verbului și *personne / rien* după el.
+sectiuni:
+- id: formes
+  titlu: "Quelqu'un, personne, quelque chose, rien"
+  toc: Formele
+  md: |
+    | Întrebare (afirmativ) | Răspuns negativ |
+    |---|---|
+    | *Tu connais **quelqu'un** ?* (pe cineva) | *Non, je ne connais **personne**.* (pe nimeni) |
+    | *Tu vois **quelque chose** ?* (ceva) | *Non, je ne vois **rien**.* (nimic) |
+    | *Tu veux acheter **quelque chose** ?* | *Non, je ne veux **rien** acheter.* |
+
+    **Regula:** *ne* stă înaintea verbului, iar *personne / rien* vine după el (*Je **ne** vois **personne***). Dacă verbul are un infinitiv, *rien* stă înaintea lui: *Je ne veux **rien** acheter.*
+
+    **Ca subiect**, cuvintele vin primele, cu *ne* înaintea verbului: *Personne **ne** connaît la vérité.* / *Rien **ne** me plaît.* / *Quelqu'un a téléphoné ? – Non, personne **n'**a téléphoné.*
+
+    **Cu adjectiv:** *quelqu'un **de** sérieux* (cineva serios), *quelque chose **de** bon* (ceva bun), *personne **de** connu* (nimeni cunoscut), *rien **d'**intéressant* (nimic interesant). Adjectivul rămâne la **masculin**.
+
+    **Atenție:** *personne* ca pronume înseamnă „nimeni” (*Il ne voit personne*), dar *une personne* (nume feminin) înseamnă „o persoană”: *Léa est une personne calme.*
+
+    [[lab indefinis]]
+
+    [[mini]]
+- id: exercices
+  titlu: "Réponds négativement"
+  toc: Exersează
+  md: |
+    :::rezolvat Exemplu rezolvat: răspunde negativ
+    Întrebarea: *Vous attendez quelqu'un ?* Răspunde negativ.
+    - *Quelqu'un* (o persoană) → negativul e ***personne***.
+    - Păstrezi verbul: *vous attendez* → *nous attendons* (răspunzi cu *je* sau *nous*).
+    - Pui *ne* înaintea verbului și *personne* după: *Non, je **n'**attends **personne**.*
+    :::
+
+    :::randul Rândul tău: personne sau rien?
+    Completează: *Tu regardes quelque chose ? – Non, je ne regarde ___.*
+    raspuns: rien
+    indiciu: *Quelque chose* (un lucru) → negativul este cuvântul pentru „nimic”.
+    rezolvare: *Non, je ne regarde **rien**.* (*Quelque chose* → *rien*.)
+    :::
+
+    Joc: pune cuvintele în ordine (negația are o ordine fixă).
+
+    :::ordine Pune cuvintele în ordine
+    mod: cuvinte
+    limba: fr
+    - Je / ne / vois / personne. || *Ne* înaintea verbului, *personne* după el. || Nu văd pe nimeni.
+    - Il / ne / dit / rien. || *Rien* vine după verb. || El nu spune nimic.
+    - Personne / ne / répond. || Ca subiect, *personne* e primul. || Nimeni nu răspunde.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**quelqu'un** (cineva) → **personne** (nimeni); **quelque chose** (ceva) → **rien** (nimic)."
+- "Negația: **ne** + verb + **personne / rien**: *Je ne vois personne.*"
+- "Ca subiect: **Personne ne** + verb, **Rien ne** + verb."
+- "Cu adjectiv: **quelque chose de bon**, **personne de connu**, **rien d'intéressant** (adjectiv la masculin)."
+- "**une personne** (nume) = o persoană; **personne** (pronume negativ) = nimeni."
+greseli:
+- ["Je vois personne.", "*Je **ne** vois personne.*"]
+- ["Je ne vois pas personne.", "*Je ne vois personne.* (fără *pas*)"]
+- ["quelque chose intéressante", "*quelque chose **d'**intéressant*"]
+- ["Rien est intéressant.", "***Rien n'**est intéressant.*"]
+glosar:
+- ["quelqu'un", "cineva"]
+- ["personne", "nimeni"]
+- ["quelque chose", "ceva"]
+- ["rien", "nimic"]
+- ["une personne", "o persoană"]
+- ["ne … personne", "nu … pe nimeni"]
+- ["ne … rien", "nu … nimic"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 6, „Je m'entraîne en grammaire : Les pronoms indéfinis”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["milieux-naturels.html", "Lecția anterioară: Les milieux naturels"]
+- ["pronom-quoi.html", "Lecția următoare: Le pronom interrogatif quoi"]
+intrebari:
+- {"id": "f6e-m1", "at": "formes", "sec": "formes", "t": "mcq", "q": "Negativul lui „quelqu'un”:", "o": ["rien", "personne", "pas", "jamais"], "a": 1, "e": "Quelqu'un → personne."}
+- {"id": "f6e-m2", "at": "formes", "sec": "formes", "t": "mcq", "q": "Negativul lui „quelque chose”:", "o": ["rien", "personne", "jamais", "pas"], "a": 0, "e": "Quelque chose → rien."}
+- {"id": "f6e-m3", "at": "formes", "sec": "formes", "t": "mcq", "q": "Care e corectă?", "o": ["Je vois personne.", "Je ne vois personne.", "Je ne vois pas personne.", "Je pas vois personne."], "a": 1, "e": "Ne + verb + personne."}
+- {"id": "f6e-m4", "at": "exercices", "sec": "exercices", "t": "mcq", "q": "„Rien ___ me plaît.”", "o": ["ne", "n'", "pas", "de"], "a": 0, "e": "Rien ne me plaît."}
+- {"id": "f6e-1", "at": "final", "sec": "formes", "t": "mcq", "q": "„Quelque chose ___ bon.”", "o": ["de", "du", "d'un", "des"], "a": 0, "e": "Quelque chose de bon."}
+- {"id": "f6e-2", "at": "final", "sec": "formes", "t": "mcq", "q": "„Il ne trouve rien ___ intéressant.”", "o": ["de", "d'", "du", "des"], "a": 1, "e": "D' înainte de vocală."}
+- {"id": "f6e-3", "at": "final", "sec": "formes", "t": "mcq", "q": "„Je ne veux ___ acheter.”", "o": ["rien", "personne", "jamais", "quelqu'un"], "a": 0, "e": "Ne … rien (nimic)."}
+- {"id": "f6e-4", "at": "final", "sec": "formes", "t": "match", "q": "Asociază.", "pairs": [["quelqu'un", "personne"], ["quelque chose", "rien"], ["Tu vois quelqu'un ?", "Non, je ne vois personne."]], "e": "Pronume nehotărâte."}
+- {"id": "f6e-5", "at": "final", "sec": "exercices", "t": "tf", "q": "„Personne n'a téléphoné” înseamnă „Nimeni n-a telefonat”.", "a": true, "e": "Personne ne … = nimeni."}
+- {"id": "f6e-6", "at": "final", "sec": "formes", "t": "tf", "q": "„Léa est une personne calme”: aici „personne” este un pronume negativ.", "a": false, "e": "Aici e un substantiv: o persoană."}
+- {"id": "f6e-7", "at": "final", "sec": "exercices", "t": "mcq", "q": "„Tu entends quelque chose ?” – „Non, je n'entends ___.”", "o": ["rien", "personne", "pas", "jamais"], "a": 0, "e": "Rien."}
+- {"id": "f6e-8", "at": "final", "sec": "exercices", "t": "mcq", "q": "„Quelqu'un a besoin d'aide ?” – „Non, ___ n'a besoin d'aide.”", "o": ["personne", "rien", "pas", "ne"], "a": 0, "e": "Personne."}

@@ -1,0 +1,114 @@
+slug: nos-amis-les-animaux
+titlu: "Recapitulare : Nos amis, les animaux"
+eticheta: "Limba franceză · Unitatea 6 · Recapitulare"
+intrebare: "Ești gata de test? Toată unitatea „Nos amis, les animaux” pe o pagină"
+intro: "Tot ce ai învățat în unitate, adunat: **invitația și frecvența**, **experiențele în curs**, **animalele și mediile naturale**, **pronumele nehotărâte** și **quoi**, verbul **savoir** și **elisiunea**. Vezi cum arată testul din manual și exersează pe teste cu notă."
+durata: cam 30 de minute
+descriere: "Recapitulare franceză clasa a VII-a, unitatea 6 Nos amis, les animaux: animale și medii naturale, quelqu’un / personne / rien, quoi, verbul savoir, elisiunea, structura testului Je vérifie mes savoir-faire și teste cu notă."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🐯</text><text x="290" y="150" font-size="90" text-anchor="middle">🌲</text><text x="110" y="300" font-size="90" text-anchor="middle">🐢</text><text x="290" y="300" font-size="90" text-anchor="middle">📋</text></svg>
+ghiceste:
+  intrebare: "Câte puncte are testul „Je vérifie mes savoir-faire” din unitatea 6?"
+  variante: "a) 10 · b) 50 · c) 100"
+  raspuns: |
+    **c) 100 de puncte**, în 6 exerciții. Între 90 și 100: *Bravo, bon travail !*; între 80 și 89: *Assez bien !*; sub 80: *Tu dois améliorer ton travail.*
+sectiuni:
+- id: notions
+  titlu: "Tout ce qu'il faut savoir"
+  toc: Noțiunile
+  md: |
+    | Tema | Ce trebuie să știi | Lecția |
+    |---|---|---|
+    | Invitația | *Ça te dirait d'aller… ? Avec plaisir ! une fois par mois, souvent, rarement* | [Au zoo](au-zoo.html) |
+    | Experiențe | *Depuis quand ? Pourquoi ? parce que ; je me sens utile ; ça me fait plaisir* | [Expériences en cours](experiences-en-cours.html) |
+    | Animale | *le lion, la girafe, le guépard, le dauphin, la baleine ; les plumes, la trompe, les nageoires* | [Animaux sauvages](animaux-sauvages.html) |
+    | Medii | *la forêt, la banquise, l'océan, le lac ; le chêne, le pin, le bouleau* | [Milieux naturels](milieux-naturels.html) |
+    | Pronume nehotărâte | *quelqu'un → personne ; quelque chose → rien ; ne … personne / rien* | [Pronoms indéfinis](pronoms-indefinis.html) |
+    | Quoi | *à quoi, de quoi, avec quoi, sur quoi ; Tu fais quoi ?* | [Quoi](pronom-quoi.html) |
+    | Savoir | *sais, sais, sait, savons, savez, savent* | [Savoir](verbe-savoir.html) |
+    | Elisiune | *l'école, j'habite, d'Hadrien ; l'hôtel dar le hérisson* | [Élision](elision.html) |
+    | Lectură, cultură | *s'apprivoiser, la déforestation, Beauval, 4 octobre, dépliant* | [Je lis](lire-animaux.html), [Beauval](zoo-beauval.html), [Projet](projet-depliant.html) |
+
+    [[lab recapitulare]]
+
+    [[mini]]
+- id: test
+  titlu: "Le test du manuel : Je vérifie mes savoir-faire"
+  toc: Testul
+  md: |
+    Testul de la sfârșitul unității are **6 exerciții** și **100 de puncte**:
+
+    :::chain
+    - **Lectură** (20 p): un text despre un animal (în manual, o țestoasă bătrână) cu 5 întrebări.
+    - **Animale sălbatice** (20 p): completezi un text cu 5 animale (*lion, girafe, éléphant, zèbre, singes*).
+    - **Medii naturale** (10 p): găsești intrusul din fiecare grup (*la rivière* între arbori).
+    - **Pronume nehotărâte** (20 p): răspunzi negativ (*quelque chose → rien*, *quelqu'un → personne*).
+    - **Quoi** (20 p): asociezi întrebările cu răspunsurile (*À quoi penses-tu ? – Aux vacances.*).
+    - **Savoir** (10 p): completezi cu forma potrivită (*il ne sait pas*).
+    :::
+
+    :::rezolvat Exemplu rezolvat (cu alte exemple decât în manual)
+    Câteva exerciții ca la recapitulare, rezolvate pe rând.
+    - **Intrusul:** *le chêne – le pin – la fougère – la mer* → ***la mer*** (celelalte trei sunt plante).
+    - **Negativ:** *Tu cherches quelqu'un ?* → *Non, je ne cherche **personne**.*
+    - **Quoi:** *Je pense à mes vacances.* → ***À quoi** penses-tu ?*
+    - **Savoir:** *Elles ___ conduire.* → ***savent***.
+    :::
+
+    :::randul Rândul tău: savoir
+    Completează: *Elles ___ nager.* (a ști)
+    raspuns: savent
+    indiciu: La *ils / elles* terminația este *-ent* (nu se aude).
+    rezolvare: *Elles **savent** nager.* (*ils / elles savent*).
+    :::
+
+    :::test
+    Manualul spune la testul său că **Jonathan**, o țestoasă terestră din Sainte-Hélène, este animalul terestru cel mai bătrân și a împlinit **190 de ani** (născut în 1832). La test scrii exact datele din text.
+    ---
+    Jonathan e o țestoasă gigantică din Seychelles; vârsta lui e o **estimare** (născut cam în 1832), iar în 2026 are cam **193 de ani**; e recunoscut de Guinness ca cel mai bătrân animal terestru în viață.
+    :::
+
+    :::ro Cuvinte venite din franceză
+    Multe cuvinte din unitate au intrat în română din franceză, după DEX: **girafă** (*girafe*), **zebră** (*zèbre*), **savană** (*savane*), **vivariu**. Folosește-le ca „punți” când înveți.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Invitația: **Ça te dirait d'aller… ?** / **une fois par mois**. Experiențe: **Depuis quand ? Pourquoi ? parce que**."
+- "Animale: **le lion, la girafe, le guépard, la baleine**; mediu: **la forêt, la banquise, l'océan**."
+- "Negația: **ne … personne**, **ne … rien**; cu adjectiv: **quelque chose de bon**."
+- "Întrebările cu prepoziție: **À quoi ? De quoi ? Avec quoi ?**; familiar: **Tu fais quoi ?**"
+- "**savoir**: **sais, sais, sait, savons, savez, savent**. Elisiune: **l'école, j'habite, l'hôtel, dar le hérisson**."
+- "Textele: vulpea și copila (**Luc Jacquet**), animale în pericol, **Beauval**, **4 octombrie**, pliant."
+greseli:
+- ["Je vois personne.", "*Je **ne** vois personne.*"]
+- ["Quoi penses-tu ?", "***À quoi** penses-tu ?*"]
+- ["Il sais nager.", "*Il **sait** nager.*"]
+- ["le hôtel", "***l'**hôtel*"]
+- ["la hérisson", "***le** hérisson*"]
+glosar:
+- ["Je vérifie mes savoir-faire", "Îmi verific ce știu să fac (testul unității)"]
+- ["Bravo, bon travail !", "Bravo, ai lucrat bine!"]
+- ["Assez bien", "Destul de bine"]
+- ["Tu dois améliorer ton travail", "Trebuie să-ți îmbunătățești munca"]
+- ["un intrus", "un intrus"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 6, „Je vérifie mes savoir-faire”. Exemplele, dialogurile și textele din lecție sunt scrise independent. Soluțiile sunt la pagina 136."
+- "[Jonathan](https://en.wikipedia.org/wiki/Jonathan_(tortoise)) (Wikipedia): țestoasă gigantică din Seychelles, Sfânta Elena, născută cam în 1832; cel mai bătrân animal terestru în viață cunoscut."
+- "dexonline: [girafă](https://dexonline.ro/definitie/girafă), [zebră](https://dexonline.ro/definitie/zebră), [vivariu](https://dexonline.ro/definitie/vivariu)."
+linkuri_subsol:
+- ["projet-depliant.html", "Lecția anterioară: Projet de classe"]
+- ["teste-u6.html", "Teste recapitulative cu notă"]
+intrebari:
+- {"id": "f6z-m1", "at": "notions", "sec": "notions", "t": "mcq", "q": "„Tu vois quelqu'un ?” – răspunsul negativ:", "o": ["Non, je ne vois personne.", "Non, je vois rien.", "Non, je ne vois rien.", "Non, je ne vois pas."], "a": 0, "e": "Quelqu'un → personne."}
+- {"id": "f6z-m2", "at": "notions", "sec": "notions", "t": "match", "q": "Potrivește.", "pairs": [["nous", "savons"], ["ils", "savent"], ["tu", "sais"]], "e": "Savoir."}
+- {"id": "f6z-m3", "at": "test", "sec": "test", "t": "mcq", "q": "Intrusul: le chêne – le pin – le lac – le bouleau", "o": ["le chêne", "le pin", "le lac", "le bouleau"], "a": 2, "e": "Lacul nu e arbore."}
+- {"id": "f6z-m4", "at": "test", "sec": "test", "t": "mcq", "q": "Întrebarea la „Je compte sur mes amis.”", "o": ["Sur quoi comptes-tu ?", "À quoi comptes-tu ?", "De quoi comptes-tu ?", "Avec quoi comptes-tu ?"], "a": 0, "e": "Compter sur."}
+- {"id": "f6z-1", "at": "final", "sec": "notions", "t": "mcq", "q": "„___ horloge” (articol)", "o": ["L'", "Le", "La", "Les"], "a": 0, "e": "L'horloge."}
+- {"id": "f6z-2", "at": "final", "sec": "notions", "t": "mcq", "q": "„Je ne trouve rien ___ intéressant.”", "o": ["d'", "de", "du", "des"], "a": 0, "e": "Rien d'intéressant."}
+- {"id": "f6z-3", "at": "final", "sec": "notions", "t": "mcq", "q": "„Nous ___ que vous avez besoin d'aide.”", "o": ["savons", "savez", "savent", "sait"], "a": 0, "e": "Nous savons."}
+- {"id": "f6z-4", "at": "final", "sec": "notions", "t": "mcq", "q": "„Depuis quand ?” cere:", "o": ["durata / momentul", "locul", "motivul", "persoana"], "a": 0, "e": "De când."}
+- {"id": "f6z-5", "at": "final", "sec": "notions", "t": "mcq", "q": "Animalul cel mai înalt:", "o": ["la girafe", "le lion", "le singe", "le loup"], "a": 0, "e": "La girafe."}
+- {"id": "f6z-6", "at": "final", "sec": "test", "t": "tf", "q": "Între 80 și 89 de puncte, manualul spune „Assez bien !”.", "a": true, "e": "Destul de bine."}
+- {"id": "f6z-7", "at": "final", "sec": "test", "t": "tf", "q": "Jonathan e cel mai bătrân animal acvatic.", "a": false, "e": "Animal terestru."}
+- {"id": "f6z-8", "at": "final", "sec": "notions", "t": "mcq", "q": "Ziua Mondială a Animalelor e pe:", "o": ["4 octombrie", "8 martie", "1 iunie", "31 decembrie"], "a": 0, "e": "4 octombrie."}

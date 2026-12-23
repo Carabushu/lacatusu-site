@@ -1,0 +1,113 @@
+slug: projet-depliant
+titlu: "Projet de classe : un dépliant pour le zoo de ta région"
+eticheta: "Limba franceză · Unitatea 6 · Lecția 11 din 11"
+intrebare: "Cum faci un pliant care să te facă să vrei să mergi la zoo?"
+intro: "**Proiectul clasei** și **Portofoliul** (pagina 6): creezi un **pliant** (*dépliant*) pentru parcul zoologic din regiunea ta, cauți informații pe Internet și îți descrii **animalul preferat** (talie, ochi, particularități, habitat, hrană, pericole)."
+durata: cam 20 de minute
+descriere: "Proiect de franceză, clasa a VII-a: un dépliant publicitaire pentru un parc zoologic, pașii proiectului, descrierea animalului preferat (taille, yeux, habitat, nourriture, dangers), cu model."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">📰</text><text x="290" y="150" font-size="90" text-anchor="middle">🔍</text><text x="110" y="300" font-size="90" text-anchor="middle">🦓</text><text x="290" y="300" font-size="90" text-anchor="middle">✂️</text></svg>
+ghiceste:
+  intrebare: "Ce e „un dépliant”?"
+  variante: "a) un pliant, un prospect · b) un joc · c) un animal"
+  raspuns: |
+    **a) un pliant** (o foaie îndoită cu informații, ca un prospect de reclamă).
+sectiuni:
+- id: etapes
+  titlu: "Les étapes du projet"
+  toc: Pașii proiectului
+  md: |
+    Ca la proiectul din manual (cu cuvintele noastre), cinci pași, **în această ordine**:
+
+    :::ordine Pune în ordine: pașii proiectului
+    intrebare: Care e ordinea pașilor pentru pliant?
+    - Vous cherchez des informations sur le parc zoologique de votre région. || Fără informații, nu poți scrie nimic.
+    - Vous décidez ensemble de la taille et du format du dépliant. || Înainte de a scrie, știi cât loc ai.
+    - Vous insérez les informations : animaux, espèces protégées, animations, horaires. || Pui în pliant ce ai găsit.
+    - Vous collez des photos de vos animaux préférés. || Fotografiile ilustrează textul.
+    - Vous affichez votre travail dans la classe. || La sfârșit îți arăți lucrarea.
+    :::
+
+    :::rezolvat Exemplu rezolvat: ce pui în pliant?
+    Alege ce **nu** are loc într-un pliant despre zoo: *horaires d'ouverture, animaux, rapport d'impôts, activités*.
+    - Pliantul spune ce poți vedea (*animaux*), ce poți face (*activités*) și când e deschis (*horaires*).
+    - *Rapport d'impôts* (declarație de impozit) nu are legătură.
+    - Intrusul: ***rapport d'impôts***.
+    :::
+
+    :::randul Rândul tău: cum se numește?
+    Completează: *En classe, on crée un ___ publicitaire pour promouvoir le zoo.* (pliantul)
+    raspuns: dépliant / depliant
+    indiciu: Cuvântul din titlul lecției.
+    rezolvare: *un **dépliant** publicitaire*.
+    :::
+
+    [[lab depliant]]
+
+    [[mini]]
+- id: animal
+  titlu: "Mon animal préféré"
+  toc: Animalul meu preferat
+  md: |
+    Pentru **Mon portfolio, page 6** descrii animalul tău preferat: *taille* (mărime), *yeux* (ochi), *particularités*, *où il vit*, *de quoi il se nourrit*, *dangers* (dacă e protejat). Model scris de noi:
+
+    *Mon animal préféré, c'est le guépard. C'est un grand félin au pelage jaune avec des taches noires. Il a de longues pattes et il est très rapide. Il vit en Afrique, dans la savane. Il mange des gazelles et d'autres petits animaux. C'est un animal vulnérable : on détruit son habitat.*
+
+    Cuvinte utile: *un pelage* (blana), *des taches* (pete), *rapide*, *de longues pattes*, *vivre*, *se nourrir de*, *mener une vie*.
+
+    :::cards
+    **taille** *Il est grand / petit / énorme. Il mesure…*
+    **yeux** *Il a de grands yeux noirs.*
+    **habitat** *Il vit dans la forêt / la savane / l'océan.*
+    **nourriture** *Il mange… / Il se nourrit de…*
+    **danger** *Il est protégé / menacé par le braconnage.*
+    :::
+
+    [[mini]]
+- id: internet
+  titlu: "J'explore Internet"
+  toc: Căutare pe Internet
+  md: |
+    Tema din manual: caută pe Internet **animalele amenințate**, din ce regiuni ale lumii sunt și ce **măsuri de protecție** există; spune ce animale protejate sunt și **în țara ta**.
+
+    **Sfaturi** pentru căutare: scrie în browser *animaux menacés d'extinction*; verifică informațiile pe site-uri de încredere (IUCN, WWF, enciclopedii); notează sursa. În România sunt protejate, de exemplu, **ursul brun**, **râsul** și **zimbrul** (la rezervații), dar verifică pe site-urile oficiale ale parcurilor și ale ministerului.
+
+    [[mini]]
+pe_scurt:
+- "**Un dépliant** = un pliant; conține **animaux, espèces protégées, animations, horaires**."
+- "Pașii: **chercher des informations → décider la taille → insérer les informations → coller des photos → afficher**."
+- "Descrii animalul: **taille, yeux, habitat, nourriture, dangers**."
+- "Căutare: **animaux menacés**; verifici sursa (IUCN, WWF)."
+- "**se nourrir de** = a se hrăni cu."
+greseli:
+- ["un dépliant gratuit (invariable)", "*des dépliants*"]
+- ["Il se nourrit des herbe.", "*Il se nourrit **d'**herbe.* / *de gazelles*"]
+- ["Je colle les photos avant de chercher.", "*Cherche d'abord* des informations"]
+glosar:
+- ["un dépliant", "un pliant"]
+- ["un parc zoologique", "un parc zoologic"]
+- ["une espèce protégée", "o specie protejată"]
+- ["les horaires", "orarul"]
+- ["coller", "a lipi"]
+- ["afficher", "a afișa"]
+- ["se nourrir de", "a se hrăni cu"]
+- ["un pelage", "blana (a animalului)"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 6, „Projet de classe, J'explore Internet, Mon portfolio du français, page 6”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+- "[Lista Roșie IUCN](https://www.iucnredlist.org/): guépard (Acinonyx jubatus), clasificat vulnerabil."
+linkuri_subsol:
+- ["zoo-beauval.html", "Lecția anterioară: Je m'informe"]
+- ["nos-amis-les-animaux.html", "Recapitulare: Nos amis, les animaux"]
+intrebari:
+- {"id": "f6k-m1", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "Primul pas al proiectului:", "o": ["Chercher des informations", "Afficher le travail", "Coller les photos", "Décider le format"], "a": 0, "e": "Căutarea de informații."}
+- {"id": "f6k-m2", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "Ultimul pas:", "o": ["Afficher le travail", "Chercher", "Décider", "Coller"], "a": 0, "e": "Afișarea."}
+- {"id": "f6k-m3", "at": "animal", "sec": "animal", "t": "mcq", "q": "„Il se nourrit ___ gazelles.”", "o": ["de", "du", "des", "d'une"], "a": 0, "e": "Se nourrir de + subst."}
+- {"id": "f6k-m4", "at": "internet", "sec": "internet", "t": "tf", "q": "Pentru informații verifici sursa (de ex. IUCN, WWF).", "a": true, "e": "Surse de încredere."}
+- {"id": "f6k-1", "at": "final", "sec": "etapes", "t": "mcq", "q": "„Un dépliant” este:", "o": ["un pliant", "un animal", "un zoo", "un arbore"], "a": 0, "e": "Pliant."}
+- {"id": "f6k-2", "at": "final", "sec": "etapes", "t": "mcq", "q": "Ce nu pui într-un pliant despre zoo?", "o": ["les horaires", "les animaux", "les activités", "la déclaration d'impôts"], "a": 3, "e": "Nu are legătură."}
+- {"id": "f6k-3", "at": "final", "sec": "etapes", "t": "mcq", "q": "„Coller des photos” înseamnă:", "o": ["a lipi fotografii", "a șterge fotografii", "a arunca fotografii", "a face fotografii"], "a": 0, "e": "Coller = a lipi."}
+- {"id": "f6k-4", "at": "final", "sec": "etapes", "t": "tf", "q": "Afișezi lucrarea în clasă la sfârșit.", "a": true, "e": "Ultimul pas."}
+- {"id": "f6k-5", "at": "final", "sec": "animal", "t": "mcq", "q": "„Il mesure…” se folosește pentru:", "o": ["talie", "culoare", "hrană", "habitat"], "a": 0, "e": "Mărimea."}
+- {"id": "f6k-6", "at": "final", "sec": "animal", "t": "mcq", "q": "Ghepardul trăiește în:", "o": ["la savane", "la banquise", "l'océan", "la forêt"], "a": 0, "e": "Savană (Africa)."}
+- {"id": "f6k-7", "at": "final", "sec": "animal", "t": "tf", "q": "„Un pelage” înseamnă „blana unui animal”.", "a": true, "e": "Pelaj."}
+- {"id": "f6k-8", "at": "final", "sec": "internet", "t": "mcq", "q": "Cum cauți animalele în pericol?", "o": ["animaux menacés d'extinction", "animaux sans nom", "jeux vidéo", "recettes"], "a": 0, "e": "Cuvinte-cheie."}

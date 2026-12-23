@@ -1,0 +1,124 @@
+slug: au-zoo
+titlu: "Je repère : Au zoo"
+eticheta: "Limba franceză · Unitatea 6 · Lecția 1 din 11"
+intrebare: "Cum inviți un prieten la zoo, și cum răspunzi la invitație?"
+intro: "Prima lecție a unității: o **invitație la zoo**, cât de des mergi (*une fois par mois*), ce faci acolo (vivariul, felinele, soigneur junior) și **animalele de companie**. Ca la rubrica *Je repère* din manual, înțelegi un dialog și răspunzi la întrebări."
+durata: cam 20 de minute
+descriere: "Invitația la zoo în franceză, clasa a VII-a: ça te dirait d’aller au zoo, une fois par mois, le vivarium, les félins, un animal de compagnie, cu dialog, vrai / faux și exerciții cu pronunție."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🦁</text><text x="290" y="150" font-size="90" text-anchor="middle">🐢</text><text x="110" y="300" font-size="90" text-anchor="middle">🐱</text><text x="290" y="300" font-size="90" text-anchor="middle">🦒</text></svg>
+ghiceste:
+  intrebare: "Cum spui „o dată pe lună” în franceză?"
+  variante: "a) une fois par mois · b) un mois par fois · c) fois une mois"
+  raspuns: |
+    **a) une fois par mois.** Același tipar: *une fois par semaine* (o dată pe săptămână), *deux fois par an* (de două ori pe an). Cuvântul *fois* = „dată, oară”.
+sectiuni:
+- id: invitation
+  titlu: "Inviter et répondre"
+  toc: Invitația
+  md: |
+    Ca să inviți pe cineva la zoo (sau oriunde) folosești o întrebare politicoasă:
+
+    :::cards
+    **Ça te dirait d'aller au zoo ?** Ți-ar plăcea să mergem la zoo? (cu *vous*: *Ça vous dirait… ?*)
+    **Tu veux venir au zoo avec moi ?** Vrei să vii cu mine la zoo?
+    **Avec plaisir !** Cu plăcere! (acceptă)
+    **D'accord !** De acord!
+    **Désolé(e), je ne peux pas.** Îmi pare rău, nu pot. (refuză politicos)
+    :::
+
+    Apoi vă înțelegeți asupra locului și a orei: *On se retrouve devant l'entrée à deux heures ?* (Ne întâlnim la intrare la două?) / *À demain !* (Pe mâine!) / *À bientôt !* (Pe curând!).
+
+    [[lab zoo]]
+
+    [[mini]]
+- id: dialogue
+  titlu: "Un dialogue au zoo"
+  toc: Dialogul
+  md: |
+    Un dialog scris de noi (nu cel din manual), pe aceeași temă. Ascultă-l atingând fiecare replică:
+
+    - *Inès : Dis, Tom, ça te dirait d'aller au zoo samedi après-midi ?*
+    - *Tom : Au zoo ? Avec plaisir ! J'y vais assez souvent, environ une fois par mois.*
+    - *Inès : Ah bon ? Qu'est-ce que tu fais là-bas ?*
+    - *Tom : Je suis soigneur junior. Je prépare les repas des animaux et j'apprends à les protéger.*
+    - *Inès : C'est génial ! Quels sont tes animaux préférés ?*
+    - *Tom : J'aime beaucoup le vivarium, avec les serpents et les tortues, et aussi les félins, parce qu'ils sont très agiles.*
+    - *Inès : Moi, j'ai un hamster à la maison. Il s'appelle Pépito.*
+    - *Tom : Alors, c'est entendu : à samedi, devant l'entrée !*
+
+    Ce înseamnă cuvintele noi: **le soigneur / la soigneuse** = îngrijitorul de animale; **le vivarium** = locul unde sunt ținute reptile și alte animale mici (broaște, șopârle); **les félins** = felinele (leul, tigrul, ghepardul, leopardul); **agile** = agil, sprinten.
+
+    :::rezolvat Exemplu rezolvat: vrai ou faux ?
+    Afirmația: *Tom va rarement la zoo.* Este adevărată sau falsă?
+    - Caută în text cât de des merge Tom: *assez souvent, environ une fois par mois*.
+    - *Assez souvent* = „destul de des”, deci **nu** rar.
+    - Afirmația e **falsă**. Corect: *Tom va la zoo destul de des, cam o dată pe lună.*
+    :::
+
+    :::randul Rândul tău: ce animal are Inès?
+    Citește din nou dialogul. Ce animal de companie are Inès acasă? Răspunde cu un cuvânt în franceză.
+    raspuns: hamster / un hamster
+    indiciu: Caută propoziția *J'ai … à la maison*; numele lui e Pépito.
+    rezolvare: Inès are *un **hamster*** (*Moi, j'ai un hamster à la maison*).
+    :::
+
+    [[mini]]
+- id: compagnie
+  titlu: "Les animaux de compagnie"
+  toc: Animalele de companie
+  md: |
+    La întrebarea *Tu as un animal de compagnie ?* (Ai un animal de companie?) răspunzi: *Oui, j'ai un chat. Il s'appelle Moustache.* sau *Non, je n'ai pas d'animal.*
+
+    | Animalul | Cuvântul | Animalul | Cuvântul |
+    |---|---|---|---|
+    | câine | *un chien* | pisică | *un chat* |
+    | hamster | *un hamster* | iepure | *un lapin* |
+    | broască țestoasă | *une tortue* | pește | *un poisson rouge* |
+    | papagal mic | *une perruche* | șarpe | *un serpent* |
+
+    **Cât de des?** *tous les jours* (în fiecare zi), *une fois par semaine*, *une fois par mois*, *deux fois par an*, *souvent* (des), *assez souvent* (destul de des), *rarement* (rar), *jamais* (niciodată).
+
+    :::ro Cuvântul „vivariu”
+    Româna are și ea cuvântul **vivariu** (loc cu animale mici vii, unde se studiază viața lor). Potrivit DEX, vine din franceză (*vivarium*) și din latină. Un cuvânt pe care îl recunoști imediat.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Invitația: **Ça te dirait d'aller… ?** Răspunsuri: **Avec plaisir ! / D'accord !**; refuz politicos: **Désolé(e), je ne peux pas.**"
+- "Frecvența: **une fois par mois / par semaine**, **souvent**, **rarement**."
+- "La zoo: **le vivarium** (reptile), **les félins**, **le soigneur** (îngrijitor)."
+- "Animal de companie: **un chien, un chat, un hamster, une tortue**."
+- "Te întâlnești: **On se retrouve devant l'entrée ? À demain !**"
+greseli:
+- ["une fois à mois", "*une fois **par** mois*"]
+- ["Je suis un chat.", "*J'**ai** un chat.*"]
+- ["un tortue", "***une** tortue* (feminin)"]
+- ["Ça te dirait aller au zoo ?", "*Ça te dirait **d'**aller au zoo ?*"]
+glosar:
+- ["Ça te dirait de… ?", "Ți-ar plăcea să…?"]
+- ["une fois par mois", "o dată pe lună"]
+- ["un animal de compagnie", "un animal de companie"]
+- ["le vivarium", "vivariul (reptile și animale mici)"]
+- ["un félin", "o felină"]
+- ["le soigneur", "îngrijitorul de animale"]
+- ["assez souvent", "destul de des"]
+- ["On se retrouve", "ne întâlnim"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 6, „Je repère”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+- "[vivariu](https://dexonline.ro/definitie/vivariu) (dexonline, DEX ’09): din franceză și latină."
+linkuri_subsol:
+- ["experiences-en-cours.html", "Lecția următoare: Demander et donner des informations"]
+intrebari:
+- {"id": "f6a-m1", "at": "invitation", "sec": "invitation", "t": "mcq", "q": "„Ça te dirait ___ aller au zoo ?”", "o": ["de", "d'", "à", "pour"], "a": 1, "e": "De devine d' înainte de vocală: d'aller."}
+- {"id": "f6a-m2", "at": "invitation", "sec": "invitation", "t": "mcq", "q": "Cum accepți politicos o invitație?", "o": ["Désolé, je ne peux pas.", "Avec plaisir !", "À demain.", "Pas du tout."], "a": 1, "e": "Avec plaisir = cu plăcere."}
+- {"id": "f6a-m3", "at": "dialogue", "sec": "dialogue", "t": "tf", "q": "Tom merge la zoo o dată pe săptămână.", "a": false, "e": "Merge cam o dată pe lună (une fois par mois)."}
+- {"id": "f6a-m4", "at": "compagnie", "sec": "compagnie", "t": "mcq", "q": "„O broască țestoasă” se spune:", "o": ["un tortue", "une tortue", "une tortu", "un tortu"], "a": 1, "e": "Tortue e feminin: une tortue."}
+- {"id": "f6a-1", "at": "final", "sec": "invitation", "t": "mcq", "q": "„Ça te dirait d'aller au zoo ?” înseamnă:", "o": ["Mergem la zoo mâine.", "Ți-ar plăcea să mergem la zoo?", "Ai fost la zoo?", "Unde e zoo?"], "a": 1, "e": "Ça te dirait de… = ți-ar plăcea să…?"}
+- {"id": "f6a-2", "at": "final", "sec": "invitation", "t": "mcq", "q": "Cum spui „Pe mâine!”?", "o": ["À demain !", "À hier !", "Au demain !", "Demain à !"], "a": 0, "e": "À demain !"}
+- {"id": "f6a-3", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Ce e „un soigneur” într-un zoo?", "o": ["un vizitator", "un îngrijitor de animale", "un bilet", "un medic de oameni"], "a": 1, "e": "Soigneur = îngrijitor."}
+- {"id": "f6a-4", "at": "final", "sec": "dialogue", "t": "tf", "q": "Felinele sunt animale cu care Tom nu se întâlnește la zoo.", "a": false, "e": "Îi plac felinele: lions, guépards, tigres."}
+- {"id": "f6a-5", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Ce animal de companie are Inès?", "o": ["un chat", "un chien", "un hamster", "une tortue"], "a": 2, "e": "Un hamster, numit Pépito."}
+- {"id": "f6a-6", "at": "final", "sec": "compagnie", "t": "mcq", "q": "„De două ori pe an” se spune:", "o": ["deux fois par an", "deux ans par fois", "deux fois en an", "fois deux par an"], "a": 0, "e": "Deux fois par an."}
+- {"id": "f6a-7", "at": "final", "sec": "compagnie", "t": "match", "q": "Asociază frecvența.", "pairs": [["tous les jours", "în fiecare zi"], ["rarement", "rar"], ["jamais", "niciodată"], ["souvent", "des"]], "e": "Adverbe de frecvență."}
+- {"id": "f6a-8", "at": "final", "sec": "compagnie", "t": "tf", "q": "„Je suis un chat” înseamnă „Am o pisică”.", "a": false, "e": "Am = J'ai; „je suis un chat” = „sunt o pisică”."}

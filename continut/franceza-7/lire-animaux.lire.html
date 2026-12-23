@@ -1,0 +1,24 @@
+<div class="lab" id="lab-f6i">
+<h3>Laborator: cuvintele textului</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: înțelegi textul?</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge un cuvânt din text: îl auzi și afli ce înseamnă.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f6i'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["s'approcher", "a se apropia", ""], ["s'enfuir", "a fugi", ""], ["fasciné(e)", "fascinat", ""], ["peu à peu", "încet-încet", ""], ["s'apprivoiser", "a se îmblânzi", ""], ["menacé(e)", "amenințat", ""], ["la déforestation", "defrișarea", ""], ["le braconnage", "braconajul", ""], ["la pollution", "poluarea", ""], ["en danger", "în pericol", ""]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "Prima întâlnire cu vulpea e în:", "o": ["automne", "été", "printemps", "hiver"], "a": 0, "e": "En automne.", "spune": null}, {"q": "Fetița are:", "o": ["dix ans", "trois ans", "quinze ans", "vingt ans"], "a": 0, "e": "Dix ans.", "spune": null}, {"q": "„S'enfuir”:", "o": ["a fugi", "a mânca", "a dormi", "a cânta"], "a": 0, "e": "A fugi.", "spune": null}, {"q": "Cine e cauza principală a pericolului?", "o": ["l'homme", "le vent", "la pluie", "le renard"], "a": 0, "e": "Omul.", "spune": null}, {"q": "„La déforestation”:", "o": ["defrișarea", "poluarea", "braconajul", "agricultura"], "a": 0, "e": "Defrișarea.", "spune": null}, {"q": "„Le braconnage”:", "o": ["braconajul", "poluarea", "vânătoarea sportivă", "agricultura"], "a": 0, "e": "Braconajul.", "spune": null}, {"q": "„Peu à peu”:", "o": ["încet-încet", "repede", "mâine", "acum"], "a": 0, "e": "Peu à peu.", "spune": null}, {"q": "Tema filmului:", "o": ["legătura om-natură-animal", "războiul", "sportul", "mâncarea"], "a": 0, "e": "Legătura om-natură.", "spune": null}, {"q": "Soluție din text B:", "o": ["informer le public", "chasser", "pêcher", "construire"], "a": 0, "e": "Informare.", "spune": null}, {"q": "Care e un animal în pericol?", "o": ["le tigre", "le chat", "le chien", "le hamster"], "a": 0, "e": "Tigrul.", "spune": null}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})});
+}
+</script>
