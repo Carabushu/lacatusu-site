@@ -17,8 +17,8 @@ hero_svg: |
   <text x="236" y="342" fill="#fff" font-size="17" font-family="Georgia,serif">noapte</text>
   </svg>
 desen_note:
-  "zi": "Partea activă a ritmului circadian: veghea, cu temperatura corpului și pulsul mai ridicate."
-  "noapte": "Somnul face parte din bioritmul circadian: alternanța somn–veghe, în 24 de ore."
+  "zi": "Partea activă a ciclului zilnic: veghea, cu temperatura corpului și pulsul mai ridicate."
+  "noapte": "Somnul alternează cu veghea, într-un ritm care se repetă zilnic."
 ghiceste:
   intrebare: "Un ceas biologic are exact 24 de ore. Cum se numește acest ritm?"
   variante: "a) circadian · b) lunar · c) anual"

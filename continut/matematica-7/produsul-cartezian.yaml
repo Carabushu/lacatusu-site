@@ -9,11 +9,11 @@ hero_svg: |
   <svg viewBox="0 0 400 400" role="img" aria-label="Un tabel cu 2 rânduri și 3 coloane în care fiecare celulă este o pereche ordonată formată dintr-un element din A și unul din B">
   <g fill="rgba(255,255,255,.15)" stroke="#fff" stroke-width="4"><rect x="40" y="80" width="320" height="160" rx="10"/><path d="M40 160H360M147 80V240M253 80V240" fill="none"/></g>
   <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24" text-anchor="middle"><text x="93" y="127">(1, m)</text><text x="200" y="127">(2, m)</text><text x="307" y="127">(3, m)</text><text x="93" y="207">(1, n)</text><text x="200" y="207">(2, n)</text><text x="307" y="207">(3, n)</text></g>
-  <g font-family="Literata,Georgia,serif" fill="#ffd166" font-weight="700" text-anchor="middle"><text x="200" y="300" font-size="28">A × B</text><text x="200" y="350" font-size="26">3 · 2 = 6 perechi</text></g>
+  <g font-family="Literata,Georgia,serif" fill="#ffd166" font-weight="700" text-anchor="middle"><text x="200" y="300" font-size="28">A × B</text><text x="200" y="350" font-size="26">3 · 2 = ?</text></g>
   </svg>
 desen_note:
   "A × B": "Produsul cartezian: mulțimea tuturor perechilor ordonate (a, b) cu a din A și b din B."
-  "3 · 2 = 6 perechi": "Numărul de perechi este produsul numerelor de elemente: card(A × B) = card A · card B."
+  "3 · 2 = ?": "Numărul de perechi se calculează din numărul de elemente ale celor două mulțimi."
   "(1, m)": "O pereche ordonată: primul element e din A, al doilea din B."
 ghiceste:
   intrebare: "Un meniu are 3 feluri principale și 2 deserturi. Câte meniuri diferite (un fel principal și un desert) poți alcătui?"

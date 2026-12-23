@@ -2,7 +2,7 @@ slug: translatie
 titlu: "Echilibrul de translație"
 eticheta: "Fizică · Unitatea 4 · Lecția 1 din 6"
 intrebare: "De ce o mașină poate merge cu 90 km/h fără ca vreo forță să o „împingă” în plus?"
-intro: "Un corp poate fi în **echilibru** și când stă pe loc, și când merge drept, cu viteză constantă. Afli ce înseamnă **echilibrul de translație**, cum arată condiția **R = 0** și cum verifici dacă două sau trei forțe se anulează."
+intro: "Un corp poate fi în **echilibru** și când stă pe loc, și când merge drept, cu viteză constantă. Afli ce înseamnă **echilibrul de translație**, care e condiția echilibrului și cum verifici dacă două sau trei forțe se anulează."
 durata: cam 25 de minute
 descriere: "Echilibrul de translație pentru clasa a VII-a: mișcarea de translație, solidul rigid, condiția de echilibru R = 0, echilibrul sub acțiunea a două forțe și a trei forțe, probleme rezolvate cu frecare și cu forțe la 120 de grade."
 hero_svg: |
@@ -13,13 +13,13 @@ hero_svg: |
   <path d="M200 200 L88 265"/><path d="M71 275 l15.5 -25.2 l14 24.2z" stroke-width="2"/>
   </g>
   <circle cx="200" cy="200" r="18" fill="none" stroke="#fff" stroke-width="6"/>
-  <g font-family="Literata,Georgia,serif" fill="#fff" font-size="24" font-weight="700" text-anchor="middle"><text x="232" y="96">F₁</text><text x="330" y="238">F₂</text><text x="70" y="238">F₃</text><text x="200" y="350">R = 0</text></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-size="24" font-weight="700" text-anchor="middle"><text x="232" y="96">F₁</text><text x="330" y="238">F₂</text><text x="70" y="238">F₃</text><text x="200" y="350">R = ?</text></g>
   </svg>
 desen_note:
   "F₁": "Trei forțe care se echilibrează: rezultanta a două dintre ele e egală și opusă celei de-a treia."
   "F₂": "Trei forțe care se echilibrează: rezultanta a două dintre ele e egală și opusă celei de-a treia."
   "F₃": "Trei forțe care se echilibrează: rezultanta a două dintre ele e egală și opusă celei de-a treia."
-  "R = 0": "Rezultanta nulă înseamnă echilibru de translație: corpul rămâne în repaus sau merge rectiliniu uniform."
+  "R = ?": "Condiția de echilibru de translație: afli în lecție ce valoare are rezultanta."
 ghiceste:
   intrebare: "Un vagon de metrou merge în linie dreaptă cu viteza constantă de 60 km/h. Ce poți spune despre forțele care acționează asupra lui?"
   variante: "a) Forța de tracțiune e mai mare decât frecarea, altfel s-ar opri · b) Forțele se anulează: rezultanta lor este zero · c) Asupra lui nu acționează nicio forță"

@@ -34,8 +34,9 @@ Teste recapitulative: continut/<materie>-<clasa>/teste-u<N>.yaml (model: continu
 devine invata-altfel/<materie>-<clasa>/teste-u<N>.html: 10 teste a câte 10 întrebări, alese
 determinist din banca unității, notate ca la școală (9 puncte + 1 din oficiu). Motorul: invata-altfel/teste.js.
 """
-import html, json, random, re, sys
+import html, json, os, random, re, sys, unicodedata
 from pathlib import Path
+HOOK_ERORI = []
 import markdown, yaml
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -246,6 +247,41 @@ HEAD = '''<!DOCTYPE html>
 '''
 GEN = '<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->\n'
 
+def _norm_hook(t):
+    """Text simplu pentru comparat: fără etichete HTML, diacritice, majuscule și punctuație."""
+    t = re.sub(r'<[^>]+>', ' ', t or '')
+    t = unicodedata.normalize('NFD', t.lower()).encode('ascii', 'ignore').decode()
+    return ' ' + re.sub(r'\s+', ' ', re.sub(r'[^a-z0-9,. ]|[,.](?!\d)', ' ', t)) + ' '
+
+def hook_fara_raspuns(L, slug):
+    """Avertisment: „Tu ce crezi?” nu trebuie să-și dea singur răspunsul. Înainte de întrebare omul vede titlul, întrebarea din hero, intro,
+    textele din desen (și explicațiile lor, la atingere). Dacă varianta corectă apare cuvânt cu cuvânt acolo, sau o cifră din ea
+    apare în desen și nu în întrebare, build-ul scrie AVERTISMENT (cu HOOK_STRICT=1 se oprește). Verificarea e euristică: citește și tu textul."""
+    g = L['ghiceste']
+    opts = re.split(r'\s+·\s+', g['variante'].strip())
+    ok = re.match(r'^\W*(?:<[^>]+>)*\W*([a-e])\)', g['raspuns'].strip())
+    corecta = [re.sub(r'^[a-e]\)\s*', '', o) for o in opts if ok and o.startswith(ok.group(1) + ')')]
+    if not corecta:
+        return []
+    svg = L.get('hero_svg') or ''
+    desen = ' '.join(re.findall(r'<text[^>]*>(.*?)</text>', svg, re.S) + re.findall(r'aria-label="([^"]*)"', svg) + [str(v) for v in (L.get('desen_note') or {}).values()])
+    vazut = _norm_hook(' '.join([L.get('titlu', ''), L.get('intrebare', ''), L.get('intro', ''), desen]))
+    c = _norm_hook(corecta[0]).strip()
+    probleme = []
+    def _teme(t):
+        return {w[:5] for w in _norm_hook(t).split() if len(w) >= 4}
+    teme_vazut = _teme(' '.join([L.get('titlu', ''), L.get('intrebare', ''), L.get('intro', ''), desen]))
+    gresite = [re.sub(r'^[a-e]\)\s*', '', o) for o in opts if not (ok and o.startswith(ok.group(1) + ')'))]
+    # dacă și variantele greșite se văd (listă de vocabular, toate cele trei tipuri numite), nu e un răspuns dat în avans
+    toate_vizibile = all(_teme(o) & teme_vazut for o in gresite)
+    if len(c) >= 5 and f' {c} ' in vazut and not toate_vizibile:
+        probleme.append(f'varianta corectă „{corecta[0]}” apare întocmai înainte de întrebare')
+    intrebare = _norm_hook(g['intrebare'])
+    for n in set(re.findall(r'\d+[.,]?\d*', c)):
+        if len(n) >= 2 and f' {n} ' in _norm_hook(desen) and f' {n} ' not in intrebare:
+            probleme.append(f'cifra {n} din varianta corectă se vede în desen')
+    return [f'AVERTISMENT hook {slug}: {p}' for p in probleme]
+
 def ghiceste_html(g, slug):
     """„Tu ce crezi?”: variantele devin butoane (pagina.js); răspunsul corect e litera de la începutul lui raspuns.
     Fără JavaScript rămâne caseta care se deschide cu „Vezi răspunsul”."""
@@ -280,6 +316,10 @@ def lesson_page(M, L, lesson_dir, tests_link=None, next_link=None):
         toc += [(x[1], x[2]) for x in L.get('toc_extra', []) if x[0] == s['id']]
     toc += [('pescurt', 'Pe scurt'), ('greseli', 'Greșeli frecvente'), ('test', 'Verifică-te')]
     g = L['ghiceste']
+    for _w in hook_fara_raspuns(L, slug):
+        print(_w)
+        if os.environ.get('HOOK_STRICT'):
+            HOOK_ERORI.append(_w)
     p = [HEAD.format(title=esc(f'{L["titlu"]} – {M.get("nume_scurt", M["nume"])} clasa {M["clasa_text"]}, lecție interactivă'), desc=esc(L.get('descriere', L['intro'])), extra=''), GEN,
          f'<body class="{M["clasa_css"]}" data-lesson="{slug}">\n',
          f'<header class="top"><div class="wrap"><a href="index.html">Învață altfel · {esc(M["nume"])} {M["clasa"]}</a><nav><a href="#{secs[0]["id"]}">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>\n',
@@ -523,6 +563,8 @@ def main():
         print('materie:', mdir.name)
     (OUT / 'intrebari.js').write_text('/* Generat de tools/build.py din fișierele YAML din continut. Nu edita direct.\n   Id-urile întrebărilor nu se schimbă niciodată: de ele depinde repetarea salvată pe dispozitivele elevilor. */\nwindow.BANK = ' + json.dumps(bank, ensure_ascii=False, indent=1) + ';\nwindow.TESTE = ' + json.dumps(alltests, ensure_ascii=False) + ';\n')
     print('intrebari.js:', len(ids), 'întrebări')
+    if HOOK_ERORI:
+        sys.exit('EROARE (HOOK_STRICT): „Tu ce crezi?” își dă răspunsul în %d lecții; vezi AVERTISMENT mai sus.' % len(HOOK_ERORI))
     (OUT / 'cautare.js').write_text('/* Generat de tools/build.py. Index pentru căutare și progres. Nu edita direct. */\n' + cautare_index(subjects))
     import statistici
     import seo

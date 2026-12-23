@@ -1,12 +1,12 @@
 slug: music-of-ireland
 titlu: "Culture: The music of Ireland"
 eticheta: "Limba engleză · Unitatea 6 · Lecția 9 din 13"
-intrebare: "De ce are harpa un loc pe monedele irlandeze de euro?"
-intro: "**Rubrica Culture**: muzica Irlandei. Tradiția orală, bardii, harpa ca simbol național, instrumentele de la un *céilí* (*fiddle, bodhrán, Uilleann pipes, tin whistle*), cu textul rescris de noi, vocabularul din manual și o comparație cu instrumentele din România. Atinge cuvintele în italic ca să le auzi."
+intrebare: "De ce are un instrument muzical un loc pe monedele irlandeze de euro?"
+intro: "**Rubrica Culture**: muzica Irlandei. Tradiția orală, bardii, un instrument ca simbol național, instrumentele de la un *céilí* (*fiddle, bodhrán, Uilleann pipes, tin whistle*), cu textul rescris de noi, vocabularul din manual și o comparație cu instrumentele din România. Atinge cuvintele în italic ca să le auzi."
 durata: cam 30 de minute
 descriere: "The music of Ireland în engleză, clasa a VII-a: harpa, bardii, tradiția orală, céilí, fiddle, bodhrán, Uilleann pipes, tin whistle, cu vocabular și comparație cu România."
 hero_svg: |
-  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o harpă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M110 330V100Q110 60 170 60q50 0 60 40l-30 230" fill="none" stroke="#b4530a" stroke-width="14" stroke-linejoin="round"/><path d="M170 80v200M190 100v200M210 120v190M230 140v190" stroke="#f0a05a" stroke-width="6"/><path d="M110 330h130" stroke="#b4530a" stroke-width="14"/></svg>
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un instrument cu coarde"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M110 330V100Q110 60 170 60q50 0 60 40l-30 230" fill="none" stroke="#b4530a" stroke-width="14" stroke-linejoin="round"/><path d="M170 80v200M190 100v200M210 120v190M230 140v190" stroke="#f0a05a" stroke-width="6"/><path d="M110 330h130" stroke="#b4530a" stroke-width="14"/></svg>
 ghiceste:
   intrebare: "Ce instrument apare pe monedele irlandeze de euro?"
   variante: "a) vioara · b) harpa · c) cimpoiul"
