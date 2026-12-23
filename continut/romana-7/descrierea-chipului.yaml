@@ -1,0 +1,116 @@
+slug: descrierea-chipului
+titlu: "Textul descriptiv oral: descrierea unui chip"
+eticheta: "Limba română · Unitatea 3 · Lecția 11 din 19"
+intrebare: "Cum descrii un chip așa încât colegii să ghicească de cine vorbești?"
+intro: "O **descriere** îi arată cuiva un obiect, o ființă sau un peisaj, fără ca el să-l vadă. Afli cum deosebești **descrierea obiectivă** de cea **subiectivă**, cum faci o **schemă** (element, proprietăți) și cum **citești emoțiile pe chip**."
+durata: cam 25 de minute
+descriere: "Textul descriptiv oral în clasa a VII-a: descrierea obiectivă și subiectivă, schema subiect – elemente – proprietăți, descrierea chipului și a emoțiilor, figuri de stil în portret (Eminescu, Coșbuc)."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un chip desenat simplu, cu săgeți către ochi, nas și gură">
+  <ellipse cx="200" cy="200" rx="90" ry="115" fill="#fff"/>
+  <circle cx="165" cy="175" r="12" fill="#1e6b3a"/><circle cx="235" cy="175" r="12" fill="#1e6b3a"/>
+  <path d="M200 185 V225 H215" fill="none" stroke="#1e6b3a" stroke-width="6" stroke-linecap="round"/>
+  <path d="M165 265 Q200 290 235 265" fill="none" stroke="#1e6b3a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M60 150 H105 M340 170 H295 M70 285 H130" stroke="#ffd166" stroke-width="7" stroke-linecap="round"/>
+  </svg>
+ghiceste:
+  intrebare: "Care dintre propoziții este o descriere subiectivă?"
+  variante: "a) Ana are ochii căprui și părul șaten. · b) Ochii Anei sunt două lacuri adânci în care te pierzi. · c) Ana are 1,60 m."
+  raspuns: |
+    **b)** O descriere **subiectivă** conține impresii personale și figuri de stil (aici o metaforă). Celelalte sunt descrieri **obiective**: informații reale, fără figuri.
+sectiuni:
+- id: felurile
+  titlu: "Descrierea obiectivă și subiectivă"
+  toc: Felurile
+  md: |
+    **Descrierea** prezintă caracteristicile unui obiect, ale unei ființe sau ale unui peisaj, ca destinatarul să-și facă o imagine despre ele.
+
+    :::cards
+    **Obiectivă**: informații **conforme cu realitatea**; limbaj neutru, vocabular specializat, **fără figuri de stil**; se face la **persoana a III-a**.
+    **Subiectivă**: conține **impresii personale**, sentimente și emoții; limbajul are **figuri de stil**; mai ales la **persoana I**, dar și a III-a sau a II-a.
+    :::
+
+    **Cum construiești o descriere:** numești mai întâi subiectul descris, apoi indici **elementele componente** și **proprietățile** lor, la final **impresia generală**.
+
+    **Schema unui chip:** *subiectul* = chipul; *elemente* = ochi, nas, gură, frunte, păr; *proprietăți*: ochi (visători, cu gene lungi), sprâncene (arcuite), buze (…), păr (…).
+
+    [[mini]]
+- id: chipul
+  titlu: "Chipul și emoțiile"
+  toc: Chipul
+  md: |
+    Când descrii **emoțiile de pe un chip**, urmărești: ținuta capului, colțurile gurii (ridicate sau coborâte), gura (închisă sau deschisă), ochii (cât de deschiși), sprâncenele, obrajii, cutele de pe frunte și felul în care sunt ținute mâinile.
+
+    :::cards
+    **Bucuria**: colțurile gurii ridicate, obraji ridicați, ochi luminoși.
+    **Tristețea**: colțurile gurii coborâte, privire în jos, sprâncene apropiate.
+    **Frica**: ochi larg deschiși, gura întredeschisă, sprâncene ridicate.
+    **Surpriza**: sprâncene sus, gura deschisă.
+    :::
+
+    **Figuri de stil în portrete (Eminescu, Coșbuc):**
+
+    - „*Ea se uită… Păru-i galben, / Fața ei lucesc în lună, / Iar în ochii ei albaștri / Toate basmele s-adună.*” (Eminescu, *Crăiasa din povești*): epitete cromatice și o metaforă („toate basmele s-adună” în ochi).
+    - „*Pe umeri pletele-i curg râu – / Mlădie ca un spic de grâu…*” (Coșbuc, *Numai una*): o **metaforă** (pletele „curg râu”) și o **comparație** („ca un spic de grâu”).
+
+    [[lab descriere]]
+
+    :::rezolvat Exemplu rezolvat: schema unei descrieri
+    Descrie obiectiv chipul unui băiat cu ochi visători, gene lungi, sprâncene arcuite.
+    - **Subiectul**: chipul băiatului.
+    - **Elemente**: ochi, gene, sprâncene.
+    - **Proprietăți**: ochi *visători*, gene *lungi*, sprâncene *arcuite*.
+    - Frază obiectivă (persoana a III-a, fără figuri): „Băiatul are ochi visători, gene lungi și sprâncene arcuite.”
+    - Ca să o faci subiectivă, adaugi o impresie și o figură: „Privirea lui visătoare te poartă ca un vis.”
+    :::
+
+    :::randul Rândul tău: persoana
+    La ce persoană se face de obicei descrierea obiectivă?
+    raspuns: persoana a III-a / a treia / a III-a
+    indiciu: Cel care descrie nu vorbește despre sine.
+    rezolvare: Descrierea obiectivă se face la **persoana a III-a**.
+    :::
+
+    :::ro Pygmalion și My Fair Lady
+    Mitul lui **Pygmalion** (sculptorul care se îndrăgostește de propria statuie, Galateea) a inspirat **piesa lui George Bernard Shaw** și musicalul *My Fair Lady* (1956), din care s-a făcut filmul din 1964, cu **Audrey Hepburn**. În film, profesorul Higgins o transformă pe Eliza, florăreasa, într-o doamnă.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Descrierea** prezintă un obiect, o ființă sau un peisaj: se numește **subiectul**, apoi **elementele** și **proprietățile**, la final **impresia generală**."
+- "**Obiectivă**: informații reale, limbaj neutru, **persoana a III-a**, **fără** figuri de stil."
+- "**Subiectivă**: impresii și emoții, cu **figuri de stil**, mai ales la **persoana I**."
+- "Emoțiile de pe chip se citesc din **colțurile gurii**, **ochi**, **sprâncene**, **cute**, **mâini**."
+- "Portretul poate folosi **epitete cromatice**, **metafore** și **comparații** (Eminescu, Coșbuc)."
+- "O schemă bună: **subiect → elemente → proprietăți**."
+greseli:
+- ["Descrierea obiectivă conține figuri de stil.", "Are limbaj **neutru**, fără figuri."]
+- ["Descrierea subiectivă se face doar la persoana a III-a.", "Mai ales la **persoana I**, dar și a III-a sau a II-a."]
+- ["Impresia generală se scrie la început.", "Se precizează la **final**, după elemente și proprietăți."]
+- ["Emoția se vede doar din gură.", "Și din **ochi**, **sprâncene**, **obraji**, **mâini**."]
+glosar:
+- [descriere, "text care prezintă un obiect, o ființă sau un peisaj"]
+- [descriere obiectivă, "descriere cu informații reale, fără figuri de stil"]
+- [descriere subiectivă, "descriere cu impresii personale și figuri de stil"]
+- [portret, "descriere a unei persoane"]
+- [mimică, "mișcările feței care arată emoții"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea III, Lecția 11 (Repere și aplicații)."
+- "Mihai Eminescu, *Crăiasa din povești*; George Coșbuc, *Numai una* (domeniu public)."
+- "George Bernard Shaw, *Pygmalion*; *My Fair Lady* (musical 1956, film 1964): [Wikipedia](https://en.wikipedia.org/wiki/My_Fair_Lady)."
+linkuri_subsol:
+- [atitudini-comunicative.html, "Lecția anterioară: Atitudini comunicative"]
+- [substantivul.html, "Lecția următoare: Substantivul"]
+intrebari:
+- {id: "ro3k-m1", at: felurile, sec: felurile, t: mcq, q: "Descrierea obiectivă se face, de obicei, la:", o: ["persoana a III-a", "persoana I", "persoana a II-a", "vocativ"], a: 0, e: "Fără impresii personale."}
+- {id: "ro3k-m2", at: felurile, sec: felurile, t: tf, q: "În descrierea subiectivă pot apărea figuri de stil.", a: true, e: "Exprimă impresii și emoții."}
+- {id: "ro3k-m3", at: chipul, sec: chipul, t: mcq, q: "„Pletele-i curg râu” este o:", o: ["metaforă", "enumerație", "comparație", "inversiune"], a: 0, e: "Pletele sunt asemănate cu un râu."}
+- {id: "ro3k-m4", at: chipul, sec: chipul, t: mcq, q: "Colțurile gurii ridicate și obrajii ridicați arată:", o: ["bucurie", "tristețe", "frică", "furie"], a: 0, e: "Este expresia bucuriei."}
+- {id: "ro3k-m5", at: chipul, sec: chipul, t: tf, q: "Mitul lui Pygmalion e legat de un sculptor care se îndrăgostește de propria statuie.", a: true, e: "Statuia e Galateea."}
+- {id: "ro3k-1", at: final, sec: felurile, t: match, q: "Potrivește tipul de descriere cu o trăsătură.", pairs: [["obiectivă", "limbaj neutru, fără figuri de stil"], ["subiectivă", "impresii personale și figuri de stil"], ["schema descrierii", "subiect, elemente, proprietăți"]], e: "Tipuri de descriere și etapele ei."}
+- {id: "ro3k-2", at: final, sec: felurile, t: mcq, q: "Care propoziție este obiectivă?", o: ["Ana are ochii căprui și părul șaten.", "Ochii ei sunt două lacuri adânci.", "Privirea ei mă topește ca soarele.", "Fața ei e o poveste frumoasă."], a: 0, e: "Informații reale, fără figuri de stil."}
+- {id: "ro3k-3", at: final, sec: chipul, t: tf, q: "Epitetele din „Păru-i galben… ochii ei albaștri” sunt cromatice.", a: true, e: "Arată culori."}
+- {id: "ro3k-4", at: final, sec: felurile, t: mcq, q: "Impresia generală a descrierii se pune:", o: ["la final", "la început, înainte de subiect", "doar în titlu", "niciodată"], a: 0, e: "După elemente și proprietăți."}
+- {id: "ro3k-5", at: final, sec: chipul, t: mcq, q: "Care este o metaforă din portretul lui Eminescu?", o: ["„toate basmele s-adună” în ochii ei", "„ochii ei albaștri”", "„Păru-i galben”", "„Fața ei lucesc în lună”"], a: 0, e: "Basmele nu stau, de fapt, în ochi."}
+- {id: "ro3k-6", at: final, sec: chipul, t: tf, q: "Când descrii emoțiile, urmărești și poziția mâinilor.", a: true, e: "Împreună cu ochii, sprâncenele, gura."}
+- {id: "ro3k-7", at: final, sec: felurile, t: mcq, q: "Primul pas într-o descriere este:", o: ["să numești subiectul descris", "să dai impresia generală", "să scrii o concluzie", "să pui o întrebare"], a: 0, e: "Apoi elementele și proprietățile."}

@@ -1,0 +1,109 @@
+slug: dorul-si-iubirea
+titlu: "Dorul și iubirea în tradițiile românești"
+eticheta: "Limba română · Unitatea 3 · Lecția 9 din 19"
+intrebare: "De ce nu poți traduce exact cuvântul „dor” în alte limbi?"
+intro: "**Dorul** este un sentiment pe care românii l-au pus în cântece, în mituri și în obiceiuri. Afli ce este **doina**, cine este **Zburătorul**, cum se sărbătorește **Dragobetele** și cum se deosebește de **Ziua îndrăgostiților**."
+durata: cam 25 de minute
+descriere: "Tradiții și obiceiuri legate de sentimente în clasa a VII-a: dorul, doina (UNESCO 2009), mitul Zburătorului, Dragobetele, Ziua îndrăgostiților; definițiile mitului, ritualului și doinei."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O inimă cu aripi deasupra unei flori de câmp">
+  <path d="M200 290 C90 210 90 130 148 124 C176 121 194 138 200 158 C206 138 224 121 252 124 C310 130 310 210 200 290Z" fill="#fff"/>
+  <path d="M110 170 q-60 -30 -70 -90 q70 10 90 60Z" fill="#fff" opacity=".7"/><path d="M290 170 q60 -30 70 -90 q-70 10 -90 60Z" fill="#fff" opacity=".7"/>
+  <path d="M200 290 V350" stroke="#ffd166" stroke-width="8" stroke-linecap="round"/><circle cx="200" cy="350" r="12" fill="#ffd166"/>
+  </svg>
+ghiceste:
+  intrebare: "Care este sentimentul cel mai des cântat în doină, după George Enescu?"
+  variante: "a) bucuria · b) dorul · c) mânia"
+  raspuns: |
+    **b)** **Dorul**. George Enescu îl considera o „caracteristică originală a cântecelor românești”.
+sectiuni:
+- id: dorul
+  titlu: "Dorul și doina"
+  toc: Dorul
+  md: |
+    **Dorul** este un sentiment complex: dorința puternică de a revedea pe cineva sau ceva drag, un amestec de **bucurie, tristețe și suferință**. Cuvântul vine din latina populară, de la *dolus* („durere”), dar în română și-a schimbat sensul. În **Ziua dorului**, sărbătorită în România din **2015**, pe **13 mai**, te poți întreba: când ți-a fost dor de cineva ultima dată?
+
+    **Doina** este opera lirică a folclorului românesc în care se exprimă sentimente: **dor**, dragoste, revoltă. Ea pornește de la un sentiment personal, dar ajunge **un dialog al omului cu întreaga lume**. Ca melodie, doina are **scară unitonală și ritm liber**. În 2009 a fost inclusă de **UNESCO** în lista **Patrimoniului Cultural Imaterial al Umanității**.
+
+    În versurile populare strânse de Vasile Alecsandri, dorul vorbește chiar cu omul: „*Coborând din deal în vale / Mi-a ieșit doru-n cărare. / Doru prinde-a mă-ntreba: / Doru-mi-i de cineva?*” În altă strofă, doina e o prietenă: „*Doina zic, doina suspin, / Tot cu doina mă mai țin.*”
+
+    [[mini]]
+- id: mituri
+  titlu: "Mitul, ritualul și obiceiurile iubirii"
+  toc: Mituri și obiceiuri
+  md: |
+    :::cards
+    **Mitul** este o povestire fabuloasă despre originea lumii, a fenomenelor, despre zei și eroi. Mircea Eliade spune că plasează întâmplările într-un timp al **„începuturilor”**.
+    **Ritualul** este un ceremonial cu reguli, într-un cadru solemn, la momente importante (naștere, căsătorie, moarte) sau la schimbarea anotimpului. Se însoțește de cântece (ex. plugușorul, orațiile de nuntă).
+    **Doina** este opera lirică a folclorului în care se exprimă sentimente.
+    :::
+
+    **Zburătorul** este un mit al iubirii. Este o ființă fantastică, uneori imaginată ca **șarpe cu aripi**, **flacără** sau **zmeu**, care apare noaptea, intră în casă prin horn, prin gaura cheii sau prin crăpături și se face un flăcău frumos. Fetele „lovite” de el slăbesc și se îmbolnăvesc de **„lipitură”**; erau vindecate de babe prin **descântece**. Mitul e amintit prima dată de **Dimitrie Cantemir** în *Descrierea Moldovei*, apoi de **Ion Heliade Rădulescu** în balada *Zburătorul*; Eminescu l-a folosit în *Călin (file din poveste)* și în *Luceafărul*.
+
+    **Dragobetele** (24 februarie) este un obicei românesc: protector al iubirii, ca **Eros** la greci. Simbolizează renașterea naturii primăvara, când păsările își găsesc perechea. Fetele și băieții merg la pădure să adune flori, iar la prânz joacă **„zburătoritul”**: fetele fug, iar băieții aleargă să le prindă.
+
+    **Ziua îndrăgostiților** (**14 februarie**, Sfântul Valentin) este un obicei **împrumutat din Occident**. Vine din zona anglo-saxonă, unde 14 februarie se numea „ziua căsătoriei păsărilor”; de la 1800 oamenii și-au trimis felicitări cu mesaje de dragoste.
+
+    În ultimii ani au apărut **zile dedicate emoțiilor**: Ziua internațională a fericirii (20 martie, din 2012), a respectului (18 septembrie, din 2008), a amabilității (13 noiembrie, din 1998), a toleranței (16 noiembrie, din 1995).
+
+    [[lab traditii]]
+
+    :::rezolvat Exemplu rezolvat: sentimentul dintr-o doină
+    „Doină, doină, cântic dulce! / Când te-aud nu m-aș mai duce.” Ce relație se stabilește între om și doină?
+    - Omul îi spune doinei „cântic dulce”: o **apreciază**.
+    - „Nu m-aș mai duce” arată că ea îl **reține**, îi face bine.
+    - Alte versuri: „Doina zic, doina suspin”: doina îl **însoțește** în tot ce simte.
+    - Concluzie: doina este un **prieten sufletesc** al omului; sentimentul dominant este **dorul**, amestec de bucurie și tristețe.
+    :::
+
+    :::randul Rândul tău: termenul
+    Cum se numește opera lirică a folclorului românesc în care dorul este cuvânt-cheie?
+    raspuns: doina / doină
+    indiciu: A intrat în 2009 în Patrimoniul UNESCO.
+    rezolvare: **Doina**, expresie a unui sentiment individual cu valoare general umană.
+    :::
+
+    :::ro Doina, la UNESCO
+    În **2009**, **doina** a fost înscrisă de UNESCO pe lista patrimoniului cultural imaterial, cu România ca țară care a propus-o. Faptul arată că un cântec românesc despre dor interesează lumea întreagă.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Dorul** = dorința de a revedea pe cineva drag, amestec de **bucurie, tristețe, suferință**; cuvânt venit din latinescul *dolus* („durere”)."
+- "**Doina** = opera lirică a folclorului, cu **dor**, dragoste, revoltă; în 2009 a intrat în patrimoniul **UNESCO**."
+- "**Mitul** = povestire fabuloasă; **ritualul** = ceremonial cu reguli la momente importante."
+- "**Zburătorul** = mit al iubirii (fete bolnave de **lipitură**, vindecate cu **descântece**); amintit de **Cantemir**, **Heliade Rădulescu**, **Eminescu**."
+- "**Dragobetele** (24 februarie) = obicei românesc; **Ziua îndrăgostiților** (14 februarie) = obicei din Occident."
+- "**Ziua dorului**: 13 mai (din 2015)."
+greseli:
+- ["Dragobetele și Sfântul Valentin sunt aceeași sărbătoare.", "Dragobetele (24 feb.) e românesc; Valentine’s Day (14 feb.) vine din Occident."]
+- ["Doina este un text epic.", "Este **lirică**: exprimă sentimente."]
+- ["Dorul înseamnă doar tristețe.", "Este un amestec de **bucurie, tristețe și suferință**."]
+- ["Zburătorul este un animal obișnuit.", "Este o ființă fantastică, mit al iubirii."]
+glosar:
+- [dor, "sentiment complex: dorința de a revedea pe cineva drag, cu bucurie și tristețe"]
+- [doină, "opera lirică a folclorului românesc în care se exprimă sentimente"]
+- [mit, "povestire fabuloasă despre origini, zei și eroi"]
+- [ritual, "ceremonial cu reguli, la momente importante"]
+- [descântec, "formulă rostită popular ca să vindece sau să alunge răul"]
+- [Zburătorul, "ființă fantastică a mitologiei românești, legată de iubire"]
+- [Dragobete, "protector al iubirii în tradiția românească, sărbătorit pe 24 februarie"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea III, Lecția 9 (Repere și aplicații)."
+- "UNESCO, [Doina](https://ich.unesco.org/en/RL/doina-00192): înscrisă în 2009 pe lista reprezentativă a patrimoniului cultural imaterial; Vasile Alecsandri, *Poezii populare ale românilor* (domeniu public)."
+linkuri_subsol:
+- [iarna-cartarescu.html, "Lecția anterioară: „Iarna” de Mircea Cărtărescu"]
+- [atitudini-comunicative.html, "Lecția următoare: Atitudini comunicative"]
+intrebari:
+- {id: "ro3i-m1", at: dorul, sec: dorul, t: mcq, q: "Cuvântul „dor” vine din latinescul:", o: ["dolus", "dormire", "amor", "dolor"], a: 0, e: "Dolus = durere."}
+- {id: "ro3i-m2", at: dorul, sec: dorul, t: tf, q: "Doina a fost inclusă de UNESCO în patrimoniul imaterial în 2009.", a: true, e: "Pe lista reprezentativă."}
+- {id: "ro3i-m3", at: mituri, sec: mituri, t: mcq, q: "Cine amintește prima dată mitul Zburătorului în Descrierea Moldovei?", o: ["Dimitrie Cantemir", "Ion Heliade Rădulescu", "Mihai Eminescu", "Ion Creangă"], a: 0, e: "Heliade Rădulescu i-a făcut balada."}
+- {id: "ro3i-m4", at: mituri, sec: mituri, t: mcq, q: "Dragobetele se sărbătorește pe:", o: ["24 februarie", "14 februarie", "13 mai", "1 martie"], a: 0, e: "14 februarie e Ziua îndrăgostiților."}
+- {id: "ro3i-m5", at: mituri, sec: mituri, t: tf, q: "Ritualul este un ceremonial cu reguli, la momente importante ale vieții.", a: true, e: "De exemplu nunta, plugușorul."}
+- {id: "ro3i-1", at: final, sec: mituri, t: match, q: "Potrivește noțiunea cu explicația.", pairs: [["mit", "povestire fabuloasă despre zei și eroi"], ["ritual", "ceremonial cu reguli, la momente importante"], ["doină", "operă lirică a folclorului, cu dor"]], e: "Definiții din manual."}
+- {id: "ro3i-2", at: final, sec: mituri, t: mcq, q: "Cum se numește jocul de Dragobete în care fetele fug și băieții le prind?", o: ["zburătoritul", "mijoarca", "baba-oarba", "ascunselea"], a: 0, e: "Se joacă la prânz."}
+- {id: "ro3i-3", at: final, sec: mituri, t: tf, q: "Ziua îndrăgostiților este un obicei împrumutat din culturile occidentale.", a: true, e: "Vine din zona anglo-saxonă."}
+- {id: "ro3i-4", at: final, sec: dorul, t: mcq, q: "George Enescu considera dorul:", o: ["o caracteristică originală a cântecelor românești", "o boală", "un sentiment străin", "o muzică de dans"], a: 0, e: "Dorul e cel mai des cântat în doină."}
+- {id: "ro3i-5", at: final, sec: mituri, t: mcq, q: "Fetele „lovite” de Zburător se îmbolnăvesc de:", o: ["lipitură", "febră", "dor de mare", "frică de lup"], a: 0, e: "Erau vindecate cu descântece."}
+- {id: "ro3i-6", at: final, sec: mituri, t: mcq, q: "Cine este protectorul iubirii în tradiția greacă, comparat cu Dragobetele?", o: ["Eros", "Zeus", "Apolo", "Hades"], a: 0, e: "Eros e zeul iubirii."}
+- {id: "ro3i-7", at: final, sec: dorul, t: tf, q: "Doina are ritm strict și mereu aceeași scară melodică.", a: false, e: "Are scară unitonală și ritm liber."}

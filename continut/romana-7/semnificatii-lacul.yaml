@@ -1,0 +1,137 @@
+slug: semnificatii-lacul
+titlu: "Semnificațiile poeziei „Lacul”: simbolurile din peisaj"
+eticheta: "Limba română · Unitatea 3 · Lecția 4 din 19"
+intrebare: "De ce își dă Eminescu întâlnirea de dragoste tocmai pe un lac, într-o barcă, sub lună?"
+intro: "Într-o poezie, un lucru poate însemna **mai mult decât pare**. Descoperi ce **simbolizează** lacul, nufărul, barca și luna și cum se leagă ele de **dragoste** și de **timp**."
+durata: cam 25 de minute
+descriere: "Semnificațiile poeziei Lacul de Eminescu în clasa a VII-a: simbolul lacului, nufărului, bărcii (luntrea lui Caron) și al lunii, planul terestru și celest, plus Brâncuși la Târgu Jiu."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Luna se oglindește într-un lac, cu o barcă și un nufăr">
+  <circle cx="200" cy="90" r="46" fill="#fff"/>
+  <path d="M40 200 H360" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="200" cy="290" rx="44" ry="14" fill="#fff" opacity=".5"/>
+  <path d="M120 250 H280 L255 285 H145Z" fill="#ffd166"/>
+  <g fill="#fff" opacity=".35"><rect x="60" y="205" width="280" height="150" rx="40"/></g>
+  <circle cx="320" cy="320" r="14" fill="#ffd166"/>
+  </svg>
+ghiceste:
+  intrebare: "Ce crezi că înseamnă, în poezie, faptul că luna se schimbă mereu (crește, scade, dispare, reapare)?"
+  variante: "a) doar că nopțile sunt lungi · b) transformarea și trecerea timpului, adică viață, moarte și renaștere · c) că poetul nu vrea să vadă luna"
+  raspuns: |
+    **b)** Fazele lunii au fost mereu văzute ca simbol al **transformării** și al **trecerii timpului**: dispare, reapare, crește din nou.
+sectiuni:
+- id: peisajul
+  titlu: "Cercurile protectoare și lacul-oglindă"
+  toc: Peisajul
+  md: |
+    De ce alege tânărul un loc **izolat** ca să se gândească la dragoste? Pentru că dragostea, ca orice sentiment puternic, are nevoie de un loc ferit de ochii lumii. Natura îi face un adăpost din mai multe **cercuri** care îl înconjoară:
+
+    - **codrul** din jur („lacul codrilor”);
+    - **malurile și trestiile**, prin care ar trebui să apară iubita;
+    - **lacul** însuși, cu barca la mijloc.
+
+    **Lacul** are un luciu ca o **oglindă**: în el se văd cerul și luna. Așa se leagă **planul terestru** (pământul, apa, barca) de **planul ceresc** (luna, lumina). Dacă te uiți pe verticală, de jos în sus, vezi nufărul, apa, barca, luna: de la pământ la cer. Lacul simbolizează un spațiu liniștit, închis, unde se întâlnesc lumea de jos și cea de sus.
+
+    **Nufărul** (floarea de pe apă) simbolizează **puritatea**, **frumusețea**, **armonia** și **renașterea**: crește curat din apa liniștită.
+
+    :::sortare Ce simbolizează fiecare element?
+    cutii: Lacul | Nufărul | Barca | Luna
+    nota: Un element poate avea mai multe sensuri; aici ai câte unul, cel din lecție.
+    - oglindă între cer și pământ | 1 | Luciul apei reflectă cerul și luna, deci unește planul terestru de cel ceresc.
+    - spațiu izolat, ferit de lume | 1 | Lacul din codru e un loc retras, potrivit pentru dragoste.
+    - puritate | 2 | Floarea crește curată din apa liniștită.
+    - frumusețe și armonie | 2 | Nufărul e floarea frumoasă de pe apă.
+    - renaștere | 2 | Floarea se deschide din nou în fiecare vară.
+    - spațiu mic și ocrotitor al îndrăgostiților | 3 | E singurul loc al întâlnirii imaginate.
+    - luntrea lui Caron, trecerea între lumi | 3 | Luntrea duce sufletele morților în lumea lui Hades.
+    - lumină primită de la soare | 4 | Luna nu are lumină proprie, doar reflectă lumina soarelui.
+    - transformare: dispare și reapare în faze | 4 | Fazele lunii simbolizează schimbarea.
+    - trecerea de la viață la moarte și înapoi | 4 | După Chevalier și Gheerbrant, luna e simbolul acestei treceri.
+    :::
+
+    [[mini]]
+- id: barca
+  titlu: "Barca și luna"
+  toc: Barca și luna
+  md: |
+    **Barca** este, pentru cei doi îndrăgostiți, un **spațiu mic și ocrotitor**, ca o casă pe apă, unde pot fi singuri. Mai departe, luntrea poate însemna și **trecerea**: în mitologia greacă, luntrea lui **Caron** duce sufletele morților dintre lumea celor vii și lumea lui **Hades**, stăpânul împărăției subterane.
+
+    **Luna** nu are lumină proprie: reflectă lumina soarelui. Își schimbă forma în faze, **dispare** trei nopți pe lună și **reapare**, strălucind tot mai tare. De aceea (după *Dicționarul de simboluri* al lui Chevalier și Gheerbrant) luna simbolizează **transformarea** și **trecerea de la viață la moarte și înapoi**. Așa cum luna reapare, iubirea îl face pe om să **învingă moartea**, să se transforme și să se **eternizeze**.
+
+    **Titlul** poeziei, văzut așa, nu mai e doar numele unui loc: lacul întunecat sub lumina lunii amintește de un început, de **apa primordială** din care s-a născut lumea, iar tânărul visează la o **iubire care începe**.
+
+    [[mini]]
+- id: brancusi
+  titlu: "Iubirea la Brâncuși"
+  toc: Brâncuși
+  md: |
+    Iubirea ca învingere a timpului apare și în artă. La **Târgu Jiu**, **Constantin Brâncuși** a creat un ansamblu inaugurat în **1938**, numit **Calea eroilor**: o alee care leagă trei lucrări mari.
+
+    :::cards
+    **Masa tăcerii**: o masă rotundă din piatră, cu **12 scaune** în formă de clepsidră. Cele 12 scaune pot fi legate de cele **12 luni** și de trecerea ciclică a timpului.
+    **Poarta sărutului**: îndrăgostiții se unesc într-un sărut; poarta sugerează iubirea care poate **învinge timpul** și limitele morții.
+    **Coloana infinită**: șirul de module care urcă fără sfârșit; sugerează **omul care se eternizează** prin șirul urmașilor.
+    :::
+
+    [[lab semnificatii]]
+
+    :::rezolvat Exemplu rezolvat: simbolul bărcii
+    Ce semnificații poate avea barca din poezia „Lacul”?
+    - În poezie, barca este singurul loc al **întâlnirii imaginate**: un spațiu mic, intim.
+    - Înconjurată de apă, ea e un **adăpost** pentru cei doi îndrăgostiți.
+    - Mai departe, luntrea amintește de **luntrea lui Caron**, care trece sufletele dintr-o lume în alta.
+    - Deci barca = **spațiu al iubirii** și, în plan simbolic, **trecere** între lumi.
+    :::
+
+    :::randul Rândul tău: mitologie
+    Cine conduce, în mitologia greacă, luntrea care leagă lumea celor vii de lumea lui Hades?
+    raspuns: Caron / Charon
+    indiciu: E barcagiul morților, pomenit chiar în lecție.
+    rezolvare: **Caron** (Charon) conduce luntrea care trece sufletele în lumea de dincolo.
+    :::
+
+    :::ro Calea eroilor, la noi acasă
+    Ansamblul lui Brâncuși de la **Târgu Jiu**, județul Gorj, a fost inaugurat pe **27 octombrie 1938** și poate fi vizitat și azi. *Coloana infinită* are peste 29 de metri înălțime.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Tânărul se află într-un loc **izolat**, înconjurat de trei **cercuri protectoare**: **codrul**, **trestiile** și **lacul**."
+- "**Lacul** = oglindă între **planul terestru** și **planul ceresc**; **nufărul** = puritate, frumusețe, armonie, **renaștere**."
+- "**Barca** = spațiu ocrotitor al iubirii; **luntrea lui Caron** = trecerea între lumea vie și cea a morților."
+- "**Luna** = **transformare** și trecere de la viață la moarte și înapoi (are faze)."
+- "Iubirea poate **învinge timpul**: ideea apare și la **Brâncuși** (*Poarta sărutului*)."
+- "**Masa tăcerii** = 12 scaune (12 luni); **Coloana infinită** = șirul urmașilor."
+greseli:
+- ["Luna are lumină proprie.", "Luna **reflectă** lumina soarelui."]
+- ["Simbolul înseamnă același lucru în orice poezie.", "Un simbol se interpretează după **context** și după cultură."]
+- ["Barca din „Lacul” e doar un obiect de vâslit.", "Este și **spațiu al iubirii** și, simbolic, **trecere**."]
+- ["Masa tăcerii are 10 scaune.", "Are **12** scaune."]
+glosar:
+- [simbol, "lucru care înseamnă mai mult decât pare, de exemplu luna pentru transformare"]
+- [plan terestru, "partea pământească a peisajului"]
+- [plan ceresc, "partea de sus a peisajului, cerul și luna"]
+- [luntre, "barcă mică, de lemn"]
+- [Caron, "barcagiul care, în mitologia greacă, trece sufletele morților"]
+- [Hades, "stăpânul împărăției subterane a morților, în mitologia greacă"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea III, Lecția 4."
+- "Jean Chevalier, Alain Gheerbrant, *Dicționar de simboluri*, citat în manual, articolul despre lună."
+- "Ansamblul Brâncuși de la Târgu Jiu: [Wikipedia](https://en.wikipedia.org/wiki/Sculptural_Ensemble_of_Constantin_Br%C3%A2ncu%C8%99i_at_T%C3%A2rgu_Jiu) (inaugurat la 27 octombrie 1938; Masa tăcerii are 12 scaune)."
+- "Mihai Eminescu, *Lacul* (domeniu public)."
+linkuri_subsol:
+- [figuri-de-stil.html, "Lecția anterioară: Limbajul figurat"]
+- [am-legat.html, "Lecția următoare: Textul liric modern: „Am legat…”"]
+intrebari:
+- {id: "ro3d-m1", at: peisajul, sec: peisajul, t: mcq, q: "Ce simbolizează luciul lacului, în care se văd cerul și luna?", o: ["o legătură între planul terestru și cel ceresc", "o furtună", "un obstacol", "o fântână"], a: 0, e: "Lacul-oglindă unește pământul cu cerul."}
+- {id: "ro3d-m2", at: peisajul, sec: peisajul, t: tf, q: "Nufărul simbolizează puritatea și renașterea.", a: true, e: "Crește curat din apa liniștită."}
+- {id: "ro3d-m3", at: barca, sec: barca, t: mcq, q: "Cine conduce luntrea care duce sufletele în lumea lui Hades?", o: ["Caron", "Zeus", "Eros", "Apolo"], a: 0, e: "Luntrea lui Caron leagă lumea vie de lumea morților."}
+- {id: "ro3d-m4", at: barca, sec: barca, t: mcq, q: "Faptul că luna dispare și reapare simbolizează:", o: ["transformarea și trecerea de la viață la moarte și înapoi", "o stricăciune", "un joc", "somnul"], a: 0, e: "Fazele lunii sunt un simbol al transformării."}
+- {id: "ro3d-m5", at: brancusi, sec: brancusi, t: mcq, q: "Câte scaune are Masa tăcerii a lui Brâncuși?", o: ["12", "10", "7", "4"], a: 0, e: "Cele 12 scaune pot fi legate de cele 12 luni."}
+- {id: "ro3d-1", at: final, sec: brancusi, t: match, q: "Potrivește lucrarea lui Brâncuși cu semnificația.", pairs: [["Masa tăcerii", "mișcarea ciclică a timpului, în 12 luni"], ["Poarta sărutului", "iubirea care poate învinge timpul"], ["Coloana infinită", "eternizarea omului prin șirul urmașilor"]], e: "Cele trei lucrări sunt pe Calea eroilor, la Târgu Jiu."}
+- {id: "ro3d-2", at: final, sec: peisajul, t: tf, q: "Tânărul alege un loc izolat pentru că dragostea are nevoie de adăpost, departe de lume.", a: true, e: "Natura îi face cercuri protectoare."}
+- {id: "ro3d-3", at: final, sec: barca, t: mcq, q: "Luna reflectă lumina:", o: ["soarelui", "lacului", "stelelor", "nufărului"], a: 0, e: "Luna nu are lumină proprie."}
+- {id: "ro3d-4", at: final, sec: barca, t: tf, q: "Barca din poezie poate fi și simbol al trecerii dintr-o lume în alta.", a: true, e: "Prin analogie cu luntrea lui Caron."}
+- {id: "ro3d-5", at: final, sec: brancusi, t: mcq, q: "Când a fost inaugurat ansamblul lui Brâncuși de la Târgu Jiu?", o: ["1938", "1876", "1950", "1889"], a: 0, e: "La 27 octombrie 1938."}
+- {id: "ro3d-6", at: final, sec: peisajul, t: mcq, q: "Care dintre aceste sensuri se potrivește nufărului din poezie?", o: ["puritate", "furie", "foame", "război"], a: 0, e: "Puritate, frumusețe, armonie, renaștere."}
+- {id: "ro3d-7", at: final, sec: peisajul, t: mcq, q: "Care NU este un „cerc protector” al îndrăgostiților?", o: ["un oraș mare", "codrul", "trestiile", "lacul"], a: 0, e: "Cercurile sunt create de natură: codrul, trestiile, lacul."}

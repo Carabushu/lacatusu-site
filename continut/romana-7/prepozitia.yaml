@@ -1,0 +1,114 @@
+slug: prepozitia
+titlu: "Prepoziția și locuțiunea prepozițională"
+eticheta: "Limba română · Unitatea 3 · Lecția 13 din 19"
+intrebare: "Spui „mulțumită ajutorului tău” sau „mulțumită ajutorul tău”? Ce „comandă” cazul?"
+intro: "Prepozițiile sunt cuvinte mici (**cu, de, în, la, pe**) care **leagă** cuvintele între ele și **cer un anumit caz**. Afli felurile lor, ce sunt **locuțiunile prepoziționale** și cum recunoști cazul **acuzativ**, **genitiv** sau **dativ** după prepoziție."
+durata: cam 30 de minute
+descriere: "Prepoziția în clasa a VII-a: simple și compuse, cu sens și numai de legătură, locuțiunea prepozițională, regimul cazual (acuzativ, genitiv, dativ) și greșeli frecvente ca „ca și”."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un pod care leagă două maluri, cu cuvinte pe cele două maluri">
+  <path d="M20 250 H120 V330 H20Z M280 250 H380 V330 H280Z" fill="#fff" opacity=".85"/>
+  <path d="M110 240 Q200 150 290 240" fill="none" stroke="#ffd166" stroke-width="14" stroke-linecap="round"/>
+  <path d="M110 240 H290" stroke="#fff" stroke-width="6"/>
+  <g stroke="#fff" stroke-width="5"><path d="M150 240 V205 M200 240 V190 M250 240 V205"/></g>
+  </svg>
+ghiceste:
+  intrebare: "Ce caz cere prepoziția „contra”?"
+  variante: "a) acuzativ · b) genitiv · c) dativ"
+  raspuns: |
+    **b)** **Genitiv**: *contra violenței*, *asupra satelor*. Prepozițiile care cer genitivul sunt *asupra, contra* și cele provenite din adverbe prin articulare (*deasupra, înaintea*).
+sectiuni:
+- id: felurile
+  titlu: "Felurile prepozițiilor"
+  toc: Felurile
+  md: |
+    **Prepoziția** este partea de vorbire **neflexibilă** care **leagă** un atribut, un complement sau un circumstanțial de cuvântul determinat. Ea nu își schimbă forma.
+
+    :::cards
+    **Simple**: un singur cuvânt (*cu, de, în, la, lângă, pe, sub, spre*).
+    **Compuse**: două sau mai multe cuvinte (*de la, de pe, de pe la, de pe lângă, despre, înspre*).
+    **Cu sens**: au un înțeles (*sub, lângă, spre, în*).
+    **Numai de legătură**: nu au sens (*de, la, a*).
+    :::
+
+    Aceeași prepoziție poate avea sens într-un context și nu în altul: *Stă **pe** scaun* (sens: deasupra), dar *Îl aștept **pe** Alex* („pe” e doar legătură, nu arată loc).
+
+    **Locuțiunea prepozițională** este un grup unitar de cuvinte care se poartă ca o prepoziție: *față de, în loc de, în afara, cât despre, de-a lungul, în mijlocul, de jur împrejurul*. Nu o confunda cu grupurile care conțin **adverbe** cu funcție proprie (*aproape de, departe de, alături de*) sau cu îmbinările libere care permit un adjectiv între ele (*cu scopul mărturisit*, *din punct de vedere economic*).
+
+    [[mini]]
+- id: cazul
+  titlu: "Prepoziția și cazul cerut"
+  toc: Cazul
+  md: |
+    În română, prepoziția „**cere**” un anumit caz substantivului de după ea:
+
+    :::cards
+    **Acuzativ**: majoritatea (*către, cu, din, de, după, în, la, pe, prin*) și locuțiunile care se termină cu o prepoziție de acuzativ (*față de, în loc de, în afară de, în decurs de*).
+    **Genitiv**: *asupra, contra* și cele din adverbe articulate (*deasupra, dedesubtul, înaintea, înăuntrul*); locuțiuni ca *în fața, în spatele, în mijlocul, în urma, în jurul, în preajma*.
+    **Dativ**: *datorită, mulțumită* (din participii), *grație* (din substantiv).
+    :::
+
+    **Atenție:** *asemenea, aidoma, așijderea, conform, contrar, potrivit* sunt **adverbe**, nu prepoziții.
+
+    Când sunt mai multe substantive la **genitiv** cerute de o prepoziție de genitiv, **articolul genitival se repetă**: „*Ninsoarea s-a abătut asupra satelor, **a** orașelor, **a** câmpiilor.*” Așa deosebești genitivul de dativ.
+
+    **Greșeli frecvente:** *mulțumită ajutorului, a încurajării…* (nu „ajutorul”); „pe știri” → **la** știri; „s-a limitat în a răsfoi” → s-a limitat **la** a răsfoi; „pe tema prieteniei” → **cu tema** *prieteniei*, sau **despre** prietenie; „trăiesc după o zi pe alta” → **de pe o zi pe alta**. Evită **„ca și”** în loc de „ca” (*L-am ajutat ca și coleg*): spune *L-am ajutat în calitate de coleg* sau *Ca prieten, sunt săritor*. „Ca și” e permis doar la comparativul de egalitate: *Sunt la fel de înalt ca și Dan*.
+
+    [[lab prepozitii]]
+
+    :::rezolvat Exemplu rezolvat: cazul cerut
+    Ce caz cer prepoziția și locuțiunea prepozițională din „Ne-am plimbat **de-a lungul** străzilor, **înaintea** mașinilor”?
+    - *de-a lungul* este locuțiune prepozițională; după ea, „străzilor” e la **genitiv**.
+    - *înaintea* vine din adverbul *înainte* articulat: cere tot **genitivul**.
+    - Concluzie: ambele cer **genitivul**.
+    :::
+
+    :::randul Rândul tău: cazul prepoziției
+    Ce caz cere prepoziția „datorită”, ca în „datorită ajutorului primit”?
+    raspuns: dativ
+    indiciu: Provine din participiul verbului „a datora”; alături de „mulțumită” și „grație”.
+    rezolvare: **Dativ**: *datorită, mulțumită, grație* cer dativul.
+    :::
+
+    :::ro Limba greșită de la televizor
+    Sfatul din manual: timp de o săptămână, notează trei greșeli de felul „ca și” pe care le auzi la televizor sau la radio. Un exemplu des auzit: „A venit ca și invitat” în loc de „A venit ca invitat”.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Prepoziția** = parte de vorbire **neflexibilă**, care **leagă** un atribut, complement sau circumstanțial de cuvântul determinat."
+- "**Simple** (*cu, de, în, la*) și **compuse** (*de la, de pe, despre*); unele au **sens** (*sub, lângă*), altele sunt **doar de legătură** (*de, la, a*)."
+- "**Locuțiunea prepozițională** = grup unitar (*față de, în loc de, în afara, de-a lungul*)."
+- "**Acuzativ**: majoritatea; **genitiv**: *asupra, contra, deasupra, în fața, în jurul*; **dativ**: *datorită, mulțumită, grație*."
+- "*Asemenea, aidoma, conform, contrar, potrivit* sunt **adverbe**, nu prepoziții."
+- "Evită **„ca și”** în loc de „ca”; permis doar la comparativul de egalitate."
+greseli:
+- ["„Conform” este prepoziție.", "Este **adverb**."]
+- ["„Mulțumită ajutorul”.", "Corect: **mulțumită ajutorului** (dativ)."]
+- ["„Ca și invitat”.", "Corect: „**ca invitat**” sau „în calitate de invitat”."]
+- ["„Am aflat pe știri.”", "Corect: „am aflat **la** știri”."]
+glosar:
+- [prepoziție, "parte de vorbire neflexibilă care leagă cuvintele între ele"]
+- [locuțiune prepozițională, "grup unitar de cuvinte care se poartă ca o prepoziție"]
+- [regim cazual, "cazul cerut de prepoziție substantivului următor"]
+- [articol genitival, "articolul din genitiv: a, al, ale, ai (Casa a trei prieteni)"]
+- [acuzativ, "caz care, între altele, e cerut de majoritatea prepozițiilor"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea III, Lecția 13 (Repere și aplicații)."
+- "*Dicționarul ortografic, ortoepic și morfologic al limbii române* (DOOM) și *Gramatica limbii române* (Academia Română) pentru regimul cazual."
+linkuri_subsol:
+- [substantivul.html, "Lecția anterioară: Substantivul"]
+- [combinatii-substantiv.html, "Lecția următoare: Posibilități combinatorii ale substantivului"]
+intrebari:
+- {id: "ro3m-m1", at: felurile, sec: felurile, t: mcq, q: "„De pe lângă” este o prepoziție:", o: ["compusă", "simplă", "adverbială", "interjecție"], a: 0, e: "Are mai mulți termeni."}
+- {id: "ro3m-m2", at: felurile, sec: felurile, t: tf, q: "„Față de” este o locuțiune prepozițională.", a: true, e: "Grup unitar care se poartă ca o prepoziție."}
+- {id: "ro3m-m3", at: cazul, sec: cazul, t: mcq, q: "Prepoziția „grație” cere:", o: ["dativ", "acuzativ", "genitiv", "vocativ"], a: 0, e: "Datorită, mulțumită, grație."}
+- {id: "ro3m-m4", at: cazul, sec: cazul, t: mcq, q: "Care este corect?", o: ["Am aflat la știri despre accident.", "Am aflat pe știri despre accident.", "Am aflat în știri despre accident.", "Am aflat de știri despre accident."], a: 0, e: "Se aude la radio sau la televizor."}
+- {id: "ro3m-m5", at: cazul, sec: cazul, t: tf, q: "„Conform” este prepoziție.", a: false, e: "Este adverb."}
+- {id: "ro3m-1", at: final, sec: cazul, t: match, q: "Potrivește prepoziția cu cazul cerut.", pairs: [["contra", "genitiv"], ["datorită", "dativ"], ["pe", "acuzativ"]], e: "Majoritatea cer acuzativul."}
+- {id: "ro3m-2", at: final, sec: felurile, t: mcq, q: "În „Îl aștept pe Alex”, prepoziția „pe” este:", o: ["fără sens, doar legătură", "de loc", "de timp", "adverb"], a: 0, e: "Nu arată un loc."}
+- {id: "ro3m-3", at: final, sec: cazul, t: tf, q: "Când mai multe substantive la genitiv sunt cerute de o prepoziție de genitiv, articolul genitival se repetă.", a: true, e: "Asupra satelor, a orașelor, a câmpiilor."}
+- {id: "ro3m-4", at: final, sec: cazul, t: mcq, q: "Care construcție cu „ca și” este permisă?", o: ["Sunt la fel de înalt ca și Dan.", "L-am ajutat ca și coleg.", "Ca și prieten, sunt săritor.", "A venit ca și invitat."], a: 0, e: "La comparativul de egalitate."}
+- {id: "ro3m-5", at: final, sec: felurile, t: mcq, q: "Care NU este locuțiune prepozițională?", o: ["aproape de (aproape = adverb cu funcție proprie)", "față de", "în loc de", "de-a lungul"], a: 0, e: "Grupurile cu adverb care are funcție proprie nu sunt locuțiuni."}
+- {id: "ro3m-6", at: final, sec: cazul, t: mcq, q: "„În fața magazinului” cere cazul:", o: ["genitiv", "acuzativ", "dativ", "nominativ"], a: 0, e: "„Magazinului” este genitiv."}
+- {id: "ro3m-7", at: final, sec: felurile, t: tf, q: "Prepoziția este parte de vorbire flexibilă.", a: false, e: "Este neflexibilă: nu își schimbă forma."}

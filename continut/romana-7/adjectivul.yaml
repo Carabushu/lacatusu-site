@@ -1,0 +1,140 @@
+slug: adjectivul
+titlu: "Adjectivul: felurile, gradele de comparație, locuțiunea adjectivală"
+eticheta: "Limba română · Unitatea 3 · Lecția 15 din 19"
+intrebare: "Cum spui că o emoție e „mai puternică” sau „cea mai puternică”? Ce se întâmplă cu adjectivul?"
+intro: "**Adjectivul** arată cum este un obiect. Afli cum se **acordă**, câte **forme** are, cum se formează **gradele de comparație** (pozitiv, comparativ, superlativ) și ce este o **locuțiune adjectivală**."
+durata: cam 35 de minute
+descriere: "Adjectivul în clasa a VII-a: propriu-zis și provenit din participiu, gerunziu, adverb; variabil și invariabil (4, 3, 2 forme), acord, gradele de comparație, mijloace expresive ale superlativului absolut, formare și locuțiunea adjectivală."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei turnuri de înălțimi diferite: pozitiv, comparativ, superlativ">
+  <rect x="70" y="230" width="60" height="100" fill="#fff"/><rect x="170" y="180" width="60" height="150" fill="#fff" opacity=".85"/><rect x="270" y="110" width="60" height="220" fill="#ffd166"/>
+  <path d="M50 330 H350" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+  </svg>
+ghiceste:
+  intrebare: "Care expresie este un superlativ relativ?"
+  variante: "a) foarte înalt · b) cel mai înalt · c) la fel de înalt"
+  raspuns: |
+    **b)** „**Cel mai înalt**” compară cu un grup (*dintre toți*): este **superlativ relativ**. „Foarte înalt” este superlativ **absolut**, iar „la fel de înalt” este comparativ de egalitate.
+sectiuni:
+- id: felurile
+  titlu: "Felurile adjectivelor"
+  toc: Felurile
+  md: |
+    **Adjectivul** este partea de vorbire **flexibilă** care arată **însușirea** unui obiect, în sens larg. Determină un **substantiv** sau un **pronume** (sau un numeral cu valoare pronominală).
+
+    **După origine:**
+
+    :::cards
+    **Propriu-zise**: *emoție **puternică***.
+    **Provenite din participiu**: *rochie **cumpărată***.
+    **Provenite din gerunziu**: *lumânare **fumegândă***.
+    **Provenite din adverb**: *oameni **bine*** (*Dan este un băiat bine*).
+    :::
+
+    **Variabile** (își schimbă forma) sau **invariabile** (nu: *bordo, ditamai*). Cele variabile pot avea:
+
+    - **4 forme**: *bun, bună, buni, bune*;
+    - **3 forme**: *grijuliu, grijulie, grijulii*;
+    - **2 forme**: *limpede, limpezi*.
+
+    Adjectivul se **acordă** în **gen, număr și caz** cu substantivul determinat: *rochia roșie, rochii roșii*.
+
+    **Formare:** prin **derivare cu sufixe** (*amărui, băiețesc, darnic*) și **prefixe** (*nedemn, subacvatic*) și prin **compunere** (*roșu-închis, galben-pai, cumsecade, atotștiutor*).
+
+    **Locul** adjectivului: de obicei **după** substantiv; când stă **înainte**, preia articolul hotărât: *Bunul tată mă ocrotește*. Poziția dinainte poate sublinia o emoție: „*Dă suflet albelor albine*”.
+
+    [[mini]]
+- id: grade
+  titlu: "Gradele de comparație"
+  toc: Gradele
+  md: |
+    | Grad | Cum se formează | Exemplu |
+    |---|---|---|
+    | **pozitiv** | forma simplă | *bun* |
+    | **comparativ de egalitate** | *tot atât de, la fel de, tot așa de, deopotrivă de* | *la fel de bun* |
+    | **comparativ de superioritate** | *mai* | *mai bun* |
+    | **comparativ de inferioritate** | *mai puțin* | *mai puțin bun* |
+    | **superlativ relativ de superioritate** | *cel, cea, cei, cele + mai* | *cel mai bun* |
+    | **superlativ relativ de inferioritate** | *cel + mai puțin* | *cel mai puțin bun* |
+    | **superlativ absolut de superioritate** | *foarte, tare, prea* | *foarte bun* |
+    | **superlativ absolut de inferioritate** | *foarte puțin, tare puțin* | *foarte puțin bun* |
+
+    **Superlativul absolut** poate fi redat și expresiv prin: adverbe cu *de* (*grozav de, nemaipomenit de*), verbe la supin după adjectiv (*frumoasă de speriat*), grupuri (*din cale-afară de, peste măsură de*), adjectiv + *de* + adjectiv (*putred de bogat*), adverbe din substantive (*singur cuc, sănătos tun, frumoasă foc*), *ce / cât* în exclamații (*Ce frumoasă rochie!*), **repetiție** (*dulce, dulce*), prelungire de vocale (*buuun*), silabisire (*fru-moa-să*) și **prefixe** (*ultraparfumat, arhiplin*).
+
+    **Fără grade** sunt adjectivele care sunt deja comparative sau superlative în latină (*superior, maxim, anterior, suprem*), cele cu însușire negradabilă (*viu, complet, veșnic, unic*) și cele a căror semnificație nu permite comparația (*acvatic, biologic*).
+
+    [[lab grade]]
+
+    :::rezolvat Exemplu rezolvat: analiza unui adjectiv
+    Analizează adjectivul **pozitivă** din „o atitudine pozitivă”.
+    - **Fel**: adjectiv propriu-zis, **variabil**, cu **patru forme** (pozitiv, pozitivă, pozitivi, pozitive).
+    - **Acord**: se acordă în gen, număr și caz cu *atitudine*: feminin, singular, acuzativ.
+    - **Grad**: pozitiv.
+    :::
+
+    :::randul Rândul tău: gradul
+    Ce grad de comparație are „cea mai bună”, ca în „cea mai bună soluție”?
+    raspuns: superlativ relativ / superlativ relativ de superioritate
+    indiciu: Are „cea mai” și compară cu un grup.
+    rezolvare: **Superlativ relativ de superioritate**: *cea mai* + adjectiv.
+    :::
+
+    [[mini]]
+- id: locutiunea
+  titlu: "Locuțiunea adjectivală"
+  toc: Locuțiunea
+  md: |
+    **Locuțiunea adjectivală** este un grup unitar de cuvinte, **sinonim cu un adjectiv**, care se poartă în propoziție ca un adjectiv. Poate avea și **grade de comparație**.
+
+    - *fată **de treabă*** = harnică, de încredere;
+    - *om **cu nasul pe sus*** = mândru;
+    - *prieten **de nădejde*** = demn de încredere;
+    - *foarte de treabă* (cu grad), *tare la locul lor*.
+
+    :::box Rețeta bucuriei
+    Manualul dă o „rețetă a bucuriei”: atitudine pozitivă, respect, timp pentru apropiați, talente dezvoltate, un scop în viață. Adjectivele din ea (*însorită, mărunte, gustoasă, respectuos, amabil, înnăscute*) sunt un bun exercițiu de analiză.
+    :::
+
+    :::ro Trei fete și o vacanță
+    Proverbul „*Nu sări peste cal!*” (adică nu exagera) și expresia *a fi cu nasul pe sus* arată cât de mult folosim în română **locuțiuni** cu sens figurat.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Adjectivul** = parte de vorbire **flexibilă**, arată **însușirea**; determină un **substantiv** sau pronume."
+- "**Propriu-zise** sau din **participiu**, **gerunziu**, **adverb**; **variabile** (4, 3 sau 2 forme) și **invariabile**."
+- "Se **acordă** în **gen, număr și caz** cu substantivul determinat."
+- "**Grade**: **pozitiv**, **comparativ** (egalitate, superioritate, inferioritate), **superlativ relativ** (*cel mai*), **superlativ absolut** (*foarte*)."
+- "**Fără grade**: *superior, maxim, viu, unic, acvatic*."
+- "**Locuțiunea adjectivală** = grup unitar, sinonim cu un adjectiv (*de treabă*)."
+greseli:
+- ["„Cel mai bun” este superlativ absolut.", "Este **superlativ relativ**."]
+- ["Adjectivul nu are loc înaintea substantivului.", "Poate sta și **înainte**, preluând articolul."]
+- ["Toate adjectivele au grade de comparație.", "Nu au: *superior, unic, acvatic*."]
+- ["Adjectivul este invariabil.", "Majoritatea sunt **variabile**."]
+glosar:
+- [adjectiv, "partea de vorbire flexibilă care arată însușirea unui obiect"]
+- [grad de comparație, "forma adjectivului: pozitiv, comparativ sau superlativ"]
+- [superlativ relativ, "grad care compară cu un grup, de ex. cel mai bun"]
+- [superlativ absolut, "grad la care însușirea e foarte mare, de ex. foarte bun"]
+- [locuțiune adjectivală, "grup unitar de cuvinte, sinonim cu un adjectiv"]
+- [acord, "potrivirea adjectivului cu substantivul în gen, număr și caz"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea III, Lecția 15 (Repere și aplicații)."
+- "Constanța Buzea, *Mim fără lumină* (citat în manual); exemplele sunt create pentru exercițiu."
+linkuri_subsol:
+- [combinatii-substantiv.html, "Lecția anterioară: Posibilități combinatorii ale substantivului"]
+- [combinatii-adjectiv.html, "Lecția următoare: Posibilități combinatorii ale adjectivului"]
+intrebari:
+- {id: "ro3o-m1", at: felurile, sec: felurile, t: mcq, q: "Câte forme flexionare are adjectivul „grijuliu”?", o: ["3", "4", "2", "1"], a: 0, e: "Grijuliu, grijulie, grijulii."}
+- {id: "ro3o-m2", at: felurile, sec: felurile, t: tf, q: "Adjectivul se acordă în gen, număr și caz cu substantivul determinat.", a: true, e: "Rochia roșie, rochii roșii."}
+- {id: "ro3o-m3", at: grade, sec: grade, t: mcq, q: "„Mai puțin bun” este:", o: ["comparativ de inferioritate", "comparativ de superioritate", "superlativ relativ", "pozitiv"], a: 0, e: "Se formează cu „mai puțin”."}
+- {id: "ro3o-m4", at: grade, sec: grade, t: mcq, q: "„Foarte frumoasă” este:", o: ["superlativ absolut", "superlativ relativ", "comparativ", "pozitiv"], a: 0, e: "Cu adverbul „foarte”."}
+- {id: "ro3o-m5", at: locutiunea, sec: locutiunea, t: tf, q: "„De treabă” este o locuțiune adjectivală.", a: true, e: "Sinonim cu „harnic, cumsecade”."}
+- {id: "ro3o-1", at: final, sec: grade, t: match, q: "Potrivește exemplul cu gradul.", pairs: [["la fel de înalt", "comparativ de egalitate"], ["cel mai înalt", "superlativ relativ"], ["foarte înalt", "superlativ absolut"]], e: "Trei grade des întâlnite."}
+- {id: "ro3o-2", at: final, sec: grade, t: mcq, q: "„Frumoasă foc” exprimă:", o: ["superlativ absolut expresiv", "comparativ", "pozitiv", "superlativ relativ"], a: 0, e: "Adverb din substantiv: sănătos tun, singur cuc."}
+- {id: "ro3o-3", at: final, sec: felurile, t: mcq, q: "„Lumânare fumegândă”: adjectivul provine din:", o: ["gerunziu", "participiu", "adverb", "substantiv"], a: 0, e: "Fumegând → fumegândă."}
+- {id: "ro3o-4", at: final, sec: grade, t: tf, q: "Adjectivul „unic” are grade de comparație.", a: false, e: "Însușirea este negradabilă."}
+- {id: "ro3o-5", at: final, sec: felurile, t: mcq, q: "Care adjectiv este invariabil?", o: ["bordo", "bun", "limpede", "grijuliu"], a: 0, e: "Nu își schimbă forma."}
+- {id: "ro3o-6", at: final, sec: felurile, t: mcq, q: "Când adjectivul stă înaintea substantivului, preia de obicei:", o: ["articolul hotărât", "articolul nehotărât", "o prepoziție", "o rimă"], a: 0, e: "Bunul tată."}
+- {id: "ro3o-7", at: final, sec: grade, t: tf, q: "Repetiția adjectivului („dulce, dulce”) poate exprima superlativul absolut.", a: true, e: "Mijloc expresiv."}
