@@ -1,0 +1,199 @@
+slug: probleme-ecuatii
+titlu: "Probleme care se rezolvă cu ecuații sau sisteme de ecuații liniare"
+eticheta: "Matematică · Unitatea 2 · Lecția 4 din 4"
+intrebare: "Cum transformi o poveste cu bani, vârste sau amestecuri într-o ecuație?"
+intro: "Aici ecuațiile devin utile: **notezi necunoscutele**, **traduci enunțul în ecuații**, rezolvi și **verifici în poveste**. Exersezi pe procente, prețuri, amestecuri și întrebările de tip „este posibil?”, ca la test."
+durata: cam 50 de minute
+descriere: "Probleme rezolvate cu ecuații și sisteme de ecuații liniare, clasa a VII-a: etapele rezolvării, procente, prețuri, amestecuri, concentrații, probleme „este posibil?”, comparație între ecuație și sistem, verificarea soluției."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un enunț transformat în ecuație: 3 caiete și 2 pixuri costă 19 lei devine 3x + 2y = 19">
+  <rect x="30" y="50" width="340" height="80" rx="16" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="3"/>
+  <path d="M200 140 V190" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/><path d="M180 175 L200 195 L220 175" fill="none" stroke="#ffd166" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="30" y="210" width="340" height="80" rx="16" fill="rgba(255,209,102,.4)" stroke="#fff" stroke-width="3"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="22" text-anchor="middle"><text x="200" y="85">3 caiete și 2 pixuri</text><text x="200" y="115">costă 19 lei</text><text x="200" y="262" font-size="36">3x + 2y = 19</text><text x="200" y="350" font-size="26" fill="#ffd166">x = 5 lei, y = 2 lei</text></g>
+  </svg>
+desen_note:
+  "3 caiete și 2 pixuri": "Datele problemei, scrise cu cuvinte."
+  "costă 19 lei": "Suma totală plătită: 19 lei."
+  "3x + 2y = 19": "Ecuația în care x este prețul unui caiet și y prețul unui pix."
+  "x = 5 lei, y = 2 lei": "Prețurile care verifică și a doua ecuație a sistemului: un caiet 5 lei, un pix 2 lei."
+ghiceste:
+  intrebare: "Un obiect s-a ieftinit cu 20% și acum costă 80 de lei. Cât costa înainte?"
+  variante: "a) 96 lei · b) 100 lei · c) 64 lei"
+  raspuns: |
+    **b) 100 lei.** Notezi cu x prețul vechi. Prețul nou e x − 20% · x = 80% · x = 80, deci x = 80 : 0,8 = 100. Un truc frecvent: 20% din 80 nu e reducerea, pentru că procentul se aplică la prețul **vechi**.
+toc_extra:
+- [probleme, romania, În România]
+sectiuni:
+- id: strategie
+  titlu: "Etapele rezolvării unei probleme"
+  toc: Etapele
+  md: |
+    Într-o problemă, relațiile dintre ce știi și ce cauți se scriu ca **ecuații**. Rezolvarea merge pe un drum fix:
+
+    :::chain
+    - Identifici **datele** și **cerința**;
+    - **notezi necunoscutele** cu litere și precizezi mulțimea lor;
+    - scrii **modelul matematic**: ecuația sau sistemul;
+    - **rezolvi** modelul;
+    - **interpretezi** rezultatul și formulezi răspunsul;
+    - **verifici** în enunțul problemei.
+    :::
+
+    Încearcă ordinea:
+
+    :::ordine Etapele rezolvării
+    intrebare: Pune etapele rezolvării unei probleme în ordine.
+    - Citești problema și scrii ce se dă și ce se cere | Datele cunoscute și mărimile necunoscute.
+    - Notezi necunoscutele cu litere | Precizezi și mulțimea în care iau valori (de exemplu numere naturale).
+    - Scrii relațiile din enunț ca ecuație sau sistem | Acesta este modelul matematic al problemei.
+    - Rezolvi ecuația sau sistemul | Aici folosești regulile din lecțiile 2 și 3.
+    - Interpretezi rezultatul și formulezi răspunsul | Verifici că soluția are sens (de exemplu nu poate fi o vârstă negativă).
+    - Verifici soluția în enunțul problemei | Nu doar în ecuație: în povestea din enunț.
+    :::
+
+    Prima etapă grea e **traducerea**. Exersează-o:
+
+    [[lab traducere]]
+
+    [[mini]]
+- id: procente
+  titlu: "Probleme cu procente și părți dintr-un întreg"
+  toc: Procente
+  md: |
+    Notezi cu **x** cât are întregul, apoi scrii fiecare parte ca produs: **p% · x** (sau fracție · x).
+
+    Exemplu: un elev citește 30% dintr-o carte într-o zi, apoi 40% din ce a rămas a doua zi, iar apoi mai sunt 126 de pagini. Câte pagini are cartea?
+    - x = numărul paginilor; ziua 1: 0,3x; rămân 0,7x;
+    - ziua 2: 40% din 0,7x = 0,28x;
+    - rămân x − 0,3x − 0,28x = 0,42x = 126 ⇒ **x = 300 de pagini**.
+
+    Verificare: 30% din 300 = 90, rămân 210; 40% din 210 = 84; 300 − 90 − 84 = 126.
+
+    **Atenție:** procentul se calculează din **cantitatea de la care pornește**, nu din rezultat.
+
+    [[mini]]
+- id: sistem
+  titlu: "Probleme cu două necunoscute: prețuri și numere"
+  toc: Prețuri
+  md: |
+    Când problema are **două mărimi necunoscute** și **două informații**, scrii un sistem.
+
+    3 caiete și 2 pixuri costă 19 lei; 2 caiete și 4 pixuri costă 18 lei. Urmărește cum se transformă povestea într-un sistem:
+
+    [[lab sistem]]
+
+    Altul: la o expoziție sunt 40 de biciclete și triciclete, cu 110 roți în total. Dacă b = numărul bicicletelor și t = al triciclurilor: **b + t = 40** și **2b + 3t = 110**. Din prima, b = 40 − t; în a doua: 80 − 2t + 3t = 110 ⇒ t = 30, deci b = 10. **10 biciclete și 30 de triciclete.**
+
+    [[mini]]
+- id: amestec
+  titlu: "Amestecuri și concentrații"
+  toc: Amestecuri
+  md: |
+    **Concentrația** amestecului este media ponderată a concentrațiilor componentelor:
+
+    **c · (x + y) = c₁ · x + c₂ · y**
+
+    Problemă: cu o soluție de 10% și una de 40% vrei 30 de litri de soluție de 20%. Câți litri iei din fiecare?
+    - x = litri de 10%, y = litri de 40%: **x + y = 30**;
+    - substanța dizolvată: 0,1x + 0,4y = 0,2 · 30 = 6, adică x + 4y = 60;
+    - scazi prima ecuație: 3y = 30 ⇒ y = 10, apoi x = 20.
+
+    Răspuns: **20 l de soluție de 10% și 10 l de soluție de 40%**. Verificare: 2 + 4 = 6 și 6 : 30 = 20%.
+
+    [[mini]]
+- id: comparatie
+  titlu: "O ecuație sau un sistem? Și „este posibil?”"
+  toc: Ecuație sau sistem
+  md: |
+    Aceeași problemă se rezolvă adesea în **două feluri**. Într-o clasă sunt 25 de elevi, iar fetele sunt cu 3 mai multe decât băieții.
+
+    :::cards
+    **Cu o ecuație** x = băieții, atunci fetele sunt x + 3: x + (x + 3) = 25 ⇒ 2x = 22 ⇒ x = 11.
+    **Cu un sistem** f + b = 25 și f − b = 3. Aduni: 2f = 28 ⇒ f = 14, apoi b = 11.
+    :::
+
+    Același răspuns: **11 băieți și 14 fete**. Ecuația e mai scurtă când o necunoscută se exprimă ușor prin cealaltă; sistemul e mai natural când enunțul dă două relații separate.
+
+    La test apar și întrebări „**este posibil** ca…? Justifică”. Exemplu: este posibil să fie 15 fete? Dacă f = 15, din f − b = 3 ar rezulta b = 12 și total 27, nu 25. Deci **nu**. Verifici ipoteza în **ambele** relații.
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: procente
+    Un elev citește 30% dintr-o carte în prima zi și 40% din ce a rămas în a doua zi; au mai rămas 126 de pagini. Câte pagini are cartea?
+    - Notezi cu x numărul paginilor. În prima zi citește 0,3x, deci rămân 0,7x.
+    - În a doua zi citește 40% din 0,7x, adică 0,28x.
+    - Au rămas x − 0,3x − 0,28x = 0,42x pagini, deci 0,42x = 126.
+    - x = 126 : 0,42 = 300. **Cartea are 300 de pagini.**
+    :::
+
+    :::randul Rândul tău: scumpirea
+    O carte se scumpește cu 20% și ajunge să coste 60 de lei. Cât costa înainte de scumpire?
+    raspuns: 50 | lei
+    indiciu: Dacă prețul vechi e x, cel nou este x + 20% · x = 1,2x.
+    rezolvare: 1,2x = 60 ⇒ x = 60 : 1,2 = **50 lei**. Verificare: 20% din 50 = 10 și 50 + 10 = 60.
+    :::
+
+    :::box Exemplu rezolvat: vârste
+    Tatăl are 36 de ani, fiul 6 ani. Peste câți ani vârsta tatălui va fi de 3 ori vârsta fiului?
+
+    **Rezolvare.** Peste x ani: 36 + x = 3(6 + x) ⇔ 36 + x = 18 + 3x ⇔ 18 = 2x ⇔ x = 9. Verificare: 45 = 3 · 15.
+    :::
+
+    :::box Sfaturi pentru test
+    - Scrie la început **ce înseamnă fiecare literă**: „x = prețul unui caiet (lei)”.
+    - Verifică dacă rezultatul are sens: număr de persoane întreg și pozitiv, preț pozitiv.
+    - La „este posibil?” **testezi** valoarea dată în toate relațiile din enunț.
+    - Scrie **răspunsul** cu unitatea de măsură.
+    :::
+
+    :::ro Prima Olimpiadă Internațională de Matematică
+    Prima **Olimpiadă Internațională de Matematică (IMO)** a avut loc în **1959**, în **România**, la **Brașov și București**, cu șapte țări participante. Problemele ei se rezolvă tot prin ecuații, doar că mai ingenioase.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Etapele**: date și cerință, **notarea necunoscutelor**, **modelul** (ecuație sau sistem), rezolvare, interpretare, **verificare**."
+- "Pentru **procente**: p% din x se scrie **p/100 · x**; procentul se aplică la cantitatea de la care pornești."
+- "Cu **două necunoscute și două informații**, scrii un **sistem** și îl rezolvi prin **substituție** sau **reducere**."
+- "**Concentrația**: c · (x + y) = c₁ · x + c₂ · y, cu x + y = cantitatea totală."
+- "La **„este posibil?”** verifici valoarea dată în **toate** relațiile din problemă."
+greseli:
+- ["Prețul vechi e prețul nou plus 20% din prețul nou.", "Procentul se aplică la **prețul vechi**: nou = 1,2 · vechi."]
+- ["Nu verific soluția, ajunge că am rezolvat ecuația.", "Verifici în **enunț**; poți obține un număr de elevi negativ sau nenatural."]
+- ["Pentru amestec, adun concentrațiile.", "Concentrația e **media ponderată**, nu suma."]
+- ["Răspunsul e doar x = 5.", "Răspunsul este o propoziție, cu unitatea: „un caiet costă 5 lei”."]
+glosar:
+- [model matematic, "ecuația sau sistemul care descrie problema"]
+- [necunoscută, "litera care ține locul valorii pe care o cauți"]
+- [procent, "o sutime din întreg: p% = p/100"]
+- [concentrație, "partea de substanță dizolvată din amestecul întreg"]
+- [soluție, "valoarea sau perechea care verifică ecuația sau sistemul"]
+- [verificare, "înlocuirea rezultatului în enunțul problemei"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 2, Lecția 4 „Probleme care se rezolvă cu ajutorul ecuațiilor sau al sistemelor de ecuații liniare”."
+- "[List of International Mathematical Olympiads](https://en.wikipedia.org/wiki/List_of_International_Mathematical_Olympiads) (Wikipedia): prima ediție, 1959, Brașov și București, șapte țări."
+linkuri_subsol:
+- [sisteme-ecuatii.html, "Lecția anterioară: Sisteme de două ecuații liniare"]
+- [ecuatii-sisteme.html, "Recapitulare: Ecuații și sisteme de ecuații liniare"]
+intrebari:
+- {id: "m2d-m1", at: strategie, sec: strategie, t: mcq, q: "Care este una dintre primele etape în rezolvarea unei probleme?", o: ["verificarea", "notarea necunoscutelor", "formularea răspunsului", "calculul final"], a: 1, e: "După ce înțelegi datele și cerința, notezi necunoscutele cu litere."}
+- {id: "m2d-m2", at: strategie, sec: strategie, t: tf, q: "Verificarea se face doar în ecuația scrisă, nu și în enunțul problemei.", a: false, e: "Verifici în **enunț**: ecuația poate fi scrisă greșit."}
+- {id: "m2d-m3", at: procente, sec: procente, t: num, q: "Cât este 25% din 480?", a: 120, e: "480 : 4 = 120."}
+- {id: "m2d-m4", at: procente, sec: procente, t: num, q: "Un obiect scumpit cu 10% costă 77 de lei. Cât costa înainte?", a: 70, e: "1,1 · x = 77, deci x = 70."}
+- {id: "m2d-m5", at: sistem, sec: sistem, t: num, q: "b + t = 12 și 2b + 3t = 30 (b biciclete, t triciclete). Cât este t?", a: 6, e: "Din a doua scazi dublul primei: t = 30 − 24 = 6."}
+- {id: "m2d-m6", at: amestec, sec: amestec, t: mcq, q: "Amesteci 10 l de soluție de 20% cu 10 l de soluție de 40%. Concentrația amestecului este:", o: ["60%", "30%", "20%", "40%"], a: 1, e: "(0,2 · 10 + 0,4 · 10) : 20 = 6 : 20 = 30%."}
+- {id: "m2d-m7", at: comparatie, sec: comparatie, t: num, q: "În clasă sunt 24 de elevi, fetele cu 4 mai multe decât băieții. Câți băieți sunt?", a: 10, e: "x + (x + 4) = 24 ⇒ x = 10."}
+- {id: "m2d-m8", at: comparatie, sec: comparatie, t: tf, q: "Dacă f + b = 25 și f − b = 3, este posibil ca f = 15.", a: false, e: "f = 15 dă b = 12 din a doua, dar atunci f + b = 27 ≠ 25."}
+- {id: "m2d-m9", at: probleme, sec: probleme, t: num, q: "Tatăl are 40 de ani, fiul 10. Peste câți ani vârsta tatălui va fi dublul vârstei fiului?", a: 20, e: "40 + x = 2(10 + x) ⇒ 20 = x."}
+- {id: "m2d-1", at: final, sec: strategie, t: mcq, q: "Care dintre variante este ordinea corectă a etapelor?", o: ["rezolvare, notarea necunoscutelor, verificare", "notarea necunoscutelor, modelul, rezolvare, verificare", "verificare, rezolvare, model", "model, notare, răspuns"], a: 1, e: "Notezi necunoscutele, scrii modelul, rezolvi, interpretezi și verifici."}
+- {id: "m2d-2", at: final, sec: procente, t: num, q: "Un număr mărit cu 20% dă 54. Care este numărul?", a: 45, e: "1,2x = 54 ⇒ x = 45."}
+- {id: "m2d-3", at: final, sec: sistem, t: num, q: "Suma a două numere este 30, iar diferența lor este 6. Care este numărul mai mare?", a: 18, e: "x + y = 30, x − y = 6 ⇒ 2x = 36 ⇒ x = 18."}
+- {id: "m2d-4", at: final, sec: sistem, t: num, q: "2 pâini și 3 covrigi costă 11 lei; 1 pâine și 1 covrig costă 4 lei. Cât costă un covrig?", a: 3, e: "2x + 3y = 11 și x + y = 4: 2x + 2y = 8, deci y = 3."}
+- {id: "m2d-5", at: final, sec: amestec, t: num, q: "Câți litri de soluție de 10% trebuie amestecați cu 10 l de soluție de 30% ca să obții soluție de 20%?", a: 10, e: "0,1x + 0,3 · 10 = 0,2(x + 10) ⇒ 0,1x + 3 = 0,2x + 2 ⇒ x = 10."}
+- {id: "m2d-6", at: final, sec: comparatie, t: tf, q: "Soluția unei probleme poate fi un număr negativ de elevi.", a: false, e: "Verifici rezultatul în context: un număr de persoane e natural."}
+- {id: "m2d-7", at: final, sec: probleme, t: mcq, q: "Un tricou costă x lei, iar o pereche de pantaloni de 3 ori mai mult. Împreună costă 120 lei. Ecuația este:", o: ["x + 3x = 120", "3x = 120", "x + 3 = 120", "x · 3x = 120"], a: 0, e: "4x = 120, deci tricoul costă 30 lei."}
+- {id: "m2d-8", at: final, sec: probleme, t: num, q: "O sumă de bani: din ea cheltui 40%, apoi mai cheltui 30 de lei și rămân 90 de lei. Câți lei au fost la început?", a: 200, e: "x − 0,4x − 30 = 90 ⇒ 0,6x = 120 ⇒ x = 200."}

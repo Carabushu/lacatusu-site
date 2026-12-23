@@ -60299,6 +60299,612 @@ window.BANK = {
   ],
   "unit": "matematica-7-u4"
  },
+ "ecuatii-gradul-1": {
+  "title": "Ecuații de forma ax + b = 0. Mulțimea soluțiilor. Ecuații echivalente",
+  "subject": "Matematică",
+  "url": "matematica-7/ecuatii-gradul-1.html",
+  "q": [
+   {
+    "id": "m2b-m1",
+    "at": "ecuatia",
+    "sec": "ecuatia",
+    "t": "mcq",
+    "q": "În ecuația 5x − 3 = 0, termenul liber este:",
+    "o": [
+     "5",
+     "−3",
+     "3",
+     "x"
+    ],
+    "a": 1,
+    "e": "Ecuația ax + b = 0 are b = −3: acesta e termenul liber. Coeficientul lui x este 5."
+   },
+   {
+    "id": "m2b-m2",
+    "at": "ecuatia",
+    "sec": "ecuatia",
+    "t": "tf",
+    "q": "Numărul 2 este soluție a ecuației 3x − 6 = 0.",
+    "a": true,
+    "e": "3 · 2 − 6 = 0, adevărat."
+   },
+   {
+    "id": "m2b-m3",
+    "at": "algoritm",
+    "sec": "algoritm",
+    "t": "num",
+    "q": "Care este soluția ecuației 4x − 20 = 0?",
+    "a": 5,
+    "e": "4x = 20, deci x = 5."
+   },
+   {
+    "id": "m2b-m4",
+    "at": "echivalente",
+    "sec": "echivalente",
+    "t": "tf",
+    "q": "Ecuațiile 2x = 6 și 5x = 10 (x ∈ ℝ) sunt echivalente.",
+    "a": false,
+    "e": "Prima are S = {3}, a doua S = {2}: soluțiile diferă."
+   },
+   {
+    "id": "m2b-m5",
+    "at": "reductibile",
+    "sec": "reductibile",
+    "t": "num",
+    "q": "Care este soluția ecuației 2(x + 4) = 14?",
+    "a": 3,
+    "e": "2x + 8 = 14 ⇒ 2x = 6 ⇒ x = 3."
+   },
+   {
+    "id": "m2b-m6",
+    "at": "cazuri",
+    "sec": "cazuri",
+    "t": "mcq",
+    "q": "Ecuația 4x + 1 = 4x + 5 are mulțimea soluțiilor:",
+    "o": [
+     "S = {1}",
+     "S = ℝ",
+     "S = ∅",
+     "S = {4}"
+    ],
+    "a": 2,
+    "e": "Se reduce la 1 = 5, fals: nu are soluții."
+   },
+   {
+    "id": "m2b-m7",
+    "at": "cazuri",
+    "sec": "cazuri",
+    "t": "mcq",
+    "q": "Ecuația 3(x + 1) = 3x + 3 are mulțimea soluțiilor:",
+    "o": [
+     "S = ∅",
+     "S = {0}",
+     "S = {1}",
+     "S = ℝ"
+    ],
+    "a": 3,
+    "e": "Se reduce la 3x + 3 = 3x + 3, adevărat pentru orice x."
+   },
+   {
+    "id": "m2b-m8",
+    "at": "estimare",
+    "sec": "estimare",
+    "t": "mcq",
+    "q": "Soluția ecuației 3x = 89 este aproximativ:",
+    "o": [
+     "3",
+     "30",
+     "300",
+     "9"
+    ],
+    "a": 1,
+    "e": "89 ≈ 90, iar 90 : 3 = 30."
+   },
+   {
+    "id": "m2b-m9",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Care este soluția ecuației 3x + 4 = x + 10?",
+    "a": 3,
+    "e": "2x = 6, deci x = 3."
+   },
+   {
+    "id": "m2b-1",
+    "at": "final",
+    "sec": "algoritm",
+    "t": "num",
+    "q": "Care este soluția ecuației 7x + 21 = 0?",
+    "a": -3,
+    "e": "7x = −21, deci x = −3."
+   },
+   {
+    "id": "m2b-2",
+    "at": "final",
+    "sec": "ecuatia",
+    "t": "tf",
+    "q": "Ecuația 2x − 1 = 0 are soluție în mulțimea ℤ.",
+    "a": false,
+    "e": "Soluția este 1/2, care nu este număr întreg: în ℤ, S = ∅."
+   },
+   {
+    "id": "m2b-3",
+    "at": "final",
+    "sec": "ecuatia",
+    "t": "mcq",
+    "q": "Care dintre numerele {−2, −1, 0, 1} este soluție a ecuației 3x + 3 = 0?",
+    "o": [
+     "−2",
+     "−1",
+     "0",
+     "1"
+    ],
+    "a": 1,
+    "e": "3 · (−1) + 3 = 0."
+   },
+   {
+    "id": "m2b-4",
+    "at": "final",
+    "sec": "reductibile",
+    "t": "num",
+    "q": "Rezolvă ecuația 2(x − 3) = 10. Care este x?",
+    "a": 8,
+    "e": "2x − 6 = 10 ⇒ 2x = 16 ⇒ x = 8."
+   },
+   {
+    "id": "m2b-5",
+    "at": "final",
+    "sec": "reductibile",
+    "t": "num",
+    "q": "Care este soluția ecuației x/2 + x/3 = 5?",
+    "a": 6,
+    "e": "Înmulțești cu 6: 3x + 2x = 30 ⇒ 5x = 30 ⇒ x = 6."
+   },
+   {
+    "id": "m2b-6",
+    "at": "final",
+    "sec": "cazuri",
+    "t": "tf",
+    "q": "Ecuația 2x + 3 = 2x + 3 are mulțimea soluțiilor S = ℝ.",
+    "a": true,
+    "e": "Cei doi membri sunt identici: egalitatea e adevărată pentru orice x."
+   },
+   {
+    "id": "m2b-7",
+    "at": "final",
+    "sec": "reductibile",
+    "t": "mcq",
+    "q": "Mulțimea soluțiilor ecuației (x − 1)(x + 2) = 0, cu x ∈ ℝ, este:",
+    "o": [
+     "{1}",
+     "{−2}",
+     "{−2, 1}",
+     "{2, −1}"
+    ],
+    "a": 2,
+    "e": "Produsul e 0 când x − 1 = 0 sau x + 2 = 0, adică x = 1 sau x = −2."
+   },
+   {
+    "id": "m2b-8",
+    "at": "final",
+    "sec": "echivalente",
+    "t": "match",
+    "q": "Potrivește ecuația cu soluția ei (x ∈ ℝ).",
+    "pairs": [
+     [
+      "x + 5 = 8",
+      "3"
+     ],
+     [
+      "2x = 10",
+      "5"
+     ],
+     [
+      "x − 4 = 0",
+      "4"
+     ],
+     [
+      "3x + 6 = 0",
+      "−2"
+     ]
+    ],
+    "e": "x = 3; x = 5; x = 4; 3x = −6 ⇒ x = −2."
+   }
+  ],
+  "unit": "matematica-7-u2"
+ },
+ "ecuatii-sisteme": {
+  "title": "Recapitulare: Ecuații și sisteme de ecuații liniare",
+  "subject": "Matematică",
+  "url": "matematica-7/ecuatii-sisteme.html",
+  "q": [
+   {
+    "id": "m2z-m1",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "Care este soluția ecuației 3x − 12 = 0?",
+    "a": 4,
+    "e": "3x = 12, deci x = 4."
+   },
+   {
+    "id": "m2z-m2",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Un sistem de două ecuații liniare cu două necunoscute poate avea exact două soluții.",
+    "a": false,
+    "e": "Are o soluție, niciuna sau o infinitate."
+   },
+   {
+    "id": "m2z-m3",
+    "at": "laborator",
+    "sec": "laborator",
+    "t": "mcq",
+    "q": "Ecuația 2x + 1 = 2x + 3 are mulțimea soluțiilor:",
+    "o": [
+     "{1}",
+     "ℝ",
+     "∅",
+     "{0}"
+    ],
+    "a": 2,
+    "e": "Se reduce la 1 = 3, fals."
+   },
+   {
+    "id": "m2z-m4",
+    "at": "laborator",
+    "sec": "laborator",
+    "t": "num",
+    "q": "Dacă a + b = 4, cât este 5a + 5b?",
+    "a": 20,
+    "e": "Înmulțești ambii membri cu 5."
+   },
+   {
+    "id": "m2z-m5",
+    "at": "testul",
+    "sec": "testul",
+    "t": "mcq",
+    "q": "Perechea (2, 1) este soluție a sistemului:",
+    "o": [
+     "x + y = 3 și x − y = 1",
+     "x + y = 4 și x − y = 1",
+     "x + y = 3 și x − y = 2",
+     "x + y = 2 și x − y = 1"
+    ],
+    "a": 0,
+    "e": "2 + 1 = 3 și 2 − 1 = 1."
+   },
+   {
+    "id": "m2z-m6",
+    "at": "testul",
+    "sec": "testul",
+    "t": "tf",
+    "q": "La test, o problemă cu sistem se verifică înlocuind soluția în ambele ecuații.",
+    "a": true,
+    "e": "Altfel nu poți fi sigur că perechea e soluție a sistemului."
+   },
+   {
+    "id": "m2z-m7",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Suma a două numere este 20, iar diferența lor 4. Care e numărul mai mare?",
+    "a": 12,
+    "e": "2x = 24, deci x = 12."
+   },
+   {
+    "id": "m2z-m8",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Rezolvă 4x − 5 = x + 7. Care este x?",
+    "a": 4,
+    "e": "3x = 12 ⇒ x = 4."
+   },
+   {
+    "id": "m2z-1",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Care egalitate este echivalentă cu a = b?",
+    "o": [
+     "a + 2 = b",
+     "a − 5 = b − 5",
+     "a · 0 = b",
+     "a + b = 0"
+    ],
+    "a": 1,
+    "e": "Scazi 5 din ambii membri."
+   },
+   {
+    "id": "m2z-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Egalitatea a + 25 = 7 este o identitate.",
+    "a": false,
+    "e": "Nu e adevărată pentru orice valoare a lui a."
+   },
+   {
+    "id": "m2z-3",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "Care este soluția ecuației 5x + 15 = 0?",
+    "a": -3,
+    "e": "5x = −15, deci x = −3."
+   },
+   {
+    "id": "m2z-4",
+    "at": "final",
+    "sec": "laborator",
+    "t": "tf",
+    "q": "Ecuația 4(x + 1) = 4x + 4 are mulțimea soluțiilor S = ℝ.",
+    "a": true,
+    "e": "Desfaci paranteza: egalitate adevărată pentru orice x."
+   },
+   {
+    "id": "m2z-5",
+    "at": "final",
+    "sec": "laborator",
+    "t": "num",
+    "q": "Rezolvă sistemul x + y = 11 și x − y = 3. Cât este x?",
+    "a": 7,
+    "e": "2x = 14, deci x = 7."
+   },
+   {
+    "id": "m2z-6",
+    "at": "final",
+    "sec": "testul",
+    "t": "mcq",
+    "q": "Cum se scrie corect soluția sistemului x + y = 5, x − y = 1?",
+    "o": [
+     "x = 3",
+     "S = {(3, 2)}",
+     "S = {3, 2}",
+     "y = 2"
+    ],
+    "a": 1,
+    "e": "Soluția este o pereche ordonată (x, y)."
+   },
+   {
+    "id": "m2z-7",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Un obiect de 50 de lei se scumpește cu 20%. Cât costă după scumpire?",
+    "a": 60,
+    "e": "20% din 50 este 10, deci 60 lei."
+   },
+   {
+    "id": "m2z-8",
+    "at": "final",
+    "sec": "probleme",
+    "t": "match",
+    "q": "Potrivește ecuația cu soluția ei.",
+    "pairs": [
+     [
+      "2x − 4 = 0",
+      "2"
+     ],
+     [
+      "x + 3 = 1",
+      "−2"
+     ],
+     [
+      "3x = 12",
+      "4"
+     ],
+     [
+      "x − 5 = 0",
+      "5"
+     ]
+    ],
+    "e": "x = 2; x = −2; x = 4; x = 5."
+   }
+  ],
+  "unit": "matematica-7-u2"
+ },
+ "egalitati": {
+  "title": "Transformarea unei egalități într-o egalitate echivalentă. Identități",
+  "subject": "Matematică",
+  "url": "matematica-7/egalitati.html",
+  "q": [
+   {
+    "id": "m2a-m1",
+    "at": "egalitate",
+    "sec": "egalitate",
+    "t": "tf",
+    "q": "Dacă x = y și y = z, atunci x = z. Aceasta este proprietatea de simetrie.",
+    "a": false,
+    "e": "Este **tranzitivitatea**. Simetria spune: dacă x = y, atunci y = x."
+   },
+   {
+    "id": "m2a-m2",
+    "at": "egalitate",
+    "sec": "egalitate",
+    "t": "mcq",
+    "q": "În egalitatea 2 + 5 = 9 − 2, membrul drept este:",
+    "o": [
+     "2 + 5",
+     "9 − 2",
+     "7",
+     "9"
+    ],
+    "a": 1,
+    "e": "Membrul drept este expresia din dreapta semnului egal: 9 − 2."
+   },
+   {
+    "id": "m2a-m3",
+    "at": "echivalente",
+    "sec": "echivalente",
+    "t": "mcq",
+    "q": "Egalitatea a = b este echivalentă cu:",
+    "o": [
+     "a + 4 = b",
+     "a − 3 = b − 3",
+     "a · 0 = b",
+     "a + 1 = b − 1"
+    ],
+    "a": 1,
+    "e": "Scazi același număr, 3, din ambii membri."
+   },
+   {
+    "id": "m2a-m4",
+    "at": "echivalente",
+    "sec": "echivalente",
+    "t": "tf",
+    "q": "Dacă înmulțești ambii membri ai unei egalități cu 0, obții o egalitate echivalentă cu prima.",
+    "a": false,
+    "e": "Corect: nu. Se înmulțește cu un număr **nenul**; cu 0 obții 0 = 0 indiferent de egalitatea de pornire."
+   },
+   {
+    "id": "m2a-m5",
+    "at": "membru",
+    "sec": "membru",
+    "t": "num",
+    "q": "Dacă a + b = 7 și a − b = 3, cât este 2a?",
+    "a": 10,
+    "e": "Aduni egalitățile: 2a = 7 + 3 = 10."
+   },
+   {
+    "id": "m2a-m6",
+    "at": "identitati",
+    "sec": "identitati",
+    "t": "tf",
+    "q": "Egalitatea a + 25 = 7 este o identitate.",
+    "a": false,
+    "e": "Pentru a = 4 obții 29 = 7, fals; o identitate ar trebui să fie adevărată pentru orice valoare."
+   },
+   {
+    "id": "m2a-m7",
+    "at": "identitati",
+    "sec": "identitati",
+    "t": "mcq",
+    "q": "Care dintre egalități este o identitate (x ∈ ℝ)?",
+    "o": [
+     "x + 1 = 2",
+     "x + x = 2x",
+     "x = x + 1",
+     "x · x = 2x"
+    ],
+    "a": 1,
+    "e": "x + x = 2x este adevărată pentru orice x."
+   },
+   {
+    "id": "m2a-m8",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Dacă 2x + 2y = 18, cât este x + y?",
+    "a": 9,
+    "e": "Împarți ambii membri la 2: x + y = 9."
+   },
+   {
+    "id": "m2a-1",
+    "at": "final",
+    "sec": "egalitate",
+    "t": "tf",
+    "q": "Relația de egalitate pe ℝ este reflexivă, simetrică și tranzitivă.",
+    "a": true,
+    "e": "Aceste trei proprietăți sunt cele ale relației de egalitate."
+   },
+   {
+    "id": "m2a-2",
+    "at": "final",
+    "sec": "echivalente",
+    "t": "mcq",
+    "q": "Din a = b NU se poate obține întotdeauna:",
+    "o": [
+     "a + 5 = b + 5",
+     "3a = 3b",
+     "a : 2 = b : 2",
+     "a : 0 = b : 0"
+    ],
+    "a": 3,
+    "e": "Împărțirea la 0 nu este definită."
+   },
+   {
+    "id": "m2a-3",
+    "at": "final",
+    "sec": "membru",
+    "t": "num",
+    "q": "Dacă a + b = 12 și b + c = 8, cât este a − c?",
+    "a": 4,
+    "e": "Scazi membru cu membru: (a + b) − (b + c) = 12 − 8, adică a − c = 4."
+   },
+   {
+    "id": "m2a-4",
+    "at": "final",
+    "sec": "membru",
+    "t": "num",
+    "q": "Dacă x + y = 6 și z + t = 5, cât este (x + y) · (z + t)?",
+    "a": 30,
+    "e": "Înmulțești egalitățile membru cu membru: 6 · 5 = 30."
+   },
+   {
+    "id": "m2a-5",
+    "at": "final",
+    "sec": "identitati",
+    "t": "tf",
+    "q": "Egalitatea a · (b + c) = a · b + a · c este adevărată pentru orice numere reale a, b, c.",
+    "a": true,
+    "e": "Este distributivitatea înmulțirii față de adunare, deci o identitate."
+   },
+   {
+    "id": "m2a-6",
+    "at": "final",
+    "sec": "identitati",
+    "t": "mcq",
+    "q": "Egalitatea x + 4 = 9, cu x ∈ ℝ, este:",
+    "o": [
+     "o identitate",
+     "adevărată doar pentru x = 5",
+     "falsă pentru orice x",
+     "adevărată pentru orice x"
+    ],
+    "a": 1,
+    "e": "x + 4 = 9 ⇔ x = 5."
+   },
+   {
+    "id": "m2a-7",
+    "at": "final",
+    "sec": "probleme",
+    "t": "match",
+    "q": "Potrivește operația cu egalitatea echivalentă obținută din a = b.",
+    "pairs": [
+     [
+      "adunarea lui 5",
+      "a + 5 = b + 5"
+     ],
+     [
+      "scăderea lui 2",
+      "a − 2 = b − 2"
+     ],
+     [
+      "înmulțirea cu 3",
+      "3a = 3b"
+     ],
+     [
+      "împărțirea la 4",
+      "a : 4 = b : 4"
+     ]
+    ],
+    "e": "Aplici aceeași operație în ambii membri."
+   },
+   {
+    "id": "m2a-8",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Dacă 0,1x − 0,2y = 0 și y = 5, cât este x?",
+    "a": 10,
+    "e": "0,1x = 0,2 · 5 = 1, deci x = 10."
+   }
+  ],
+  "unit": "matematica-7-u2"
+ },
  "linia-mijlocie": {
   "title": "Aplicații ale paralelogramului în geometria triunghiului. Linia mijlocie în triunghi, centrul de greutate al unui triunghi",
   "subject": "Matematică",
@@ -62102,6 +62708,191 @@ window.BANK = {
   ],
   "unit": "matematica-7-u5"
  },
+ "probleme-ecuatii": {
+  "title": "Probleme care se rezolvă cu ecuații sau sisteme de ecuații liniare",
+  "subject": "Matematică",
+  "url": "matematica-7/probleme-ecuatii.html",
+  "q": [
+   {
+    "id": "m2d-m1",
+    "at": "strategie",
+    "sec": "strategie",
+    "t": "mcq",
+    "q": "Care este una dintre primele etape în rezolvarea unei probleme?",
+    "o": [
+     "verificarea",
+     "notarea necunoscutelor",
+     "formularea răspunsului",
+     "calculul final"
+    ],
+    "a": 1,
+    "e": "După ce înțelegi datele și cerința, notezi necunoscutele cu litere."
+   },
+   {
+    "id": "m2d-m2",
+    "at": "strategie",
+    "sec": "strategie",
+    "t": "tf",
+    "q": "Verificarea se face doar în ecuația scrisă, nu și în enunțul problemei.",
+    "a": false,
+    "e": "Verifici în **enunț**: ecuația poate fi scrisă greșit."
+   },
+   {
+    "id": "m2d-m3",
+    "at": "procente",
+    "sec": "procente",
+    "t": "num",
+    "q": "Cât este 25% din 480?",
+    "a": 120,
+    "e": "480 : 4 = 120."
+   },
+   {
+    "id": "m2d-m4",
+    "at": "procente",
+    "sec": "procente",
+    "t": "num",
+    "q": "Un obiect scumpit cu 10% costă 77 de lei. Cât costa înainte?",
+    "a": 70,
+    "e": "1,1 · x = 77, deci x = 70."
+   },
+   {
+    "id": "m2d-m5",
+    "at": "sistem",
+    "sec": "sistem",
+    "t": "num",
+    "q": "b + t = 12 și 2b + 3t = 30 (b biciclete, t triciclete). Cât este t?",
+    "a": 6,
+    "e": "Din a doua scazi dublul primei: t = 30 − 24 = 6."
+   },
+   {
+    "id": "m2d-m6",
+    "at": "amestec",
+    "sec": "amestec",
+    "t": "mcq",
+    "q": "Amesteci 10 l de soluție de 20% cu 10 l de soluție de 40%. Concentrația amestecului este:",
+    "o": [
+     "60%",
+     "30%",
+     "20%",
+     "40%"
+    ],
+    "a": 1,
+    "e": "(0,2 · 10 + 0,4 · 10) : 20 = 6 : 20 = 30%."
+   },
+   {
+    "id": "m2d-m7",
+    "at": "comparatie",
+    "sec": "comparatie",
+    "t": "num",
+    "q": "În clasă sunt 24 de elevi, fetele cu 4 mai multe decât băieții. Câți băieți sunt?",
+    "a": 10,
+    "e": "x + (x + 4) = 24 ⇒ x = 10."
+   },
+   {
+    "id": "m2d-m8",
+    "at": "comparatie",
+    "sec": "comparatie",
+    "t": "tf",
+    "q": "Dacă f + b = 25 și f − b = 3, este posibil ca f = 15.",
+    "a": false,
+    "e": "f = 15 dă b = 12 din a doua, dar atunci f + b = 27 ≠ 25."
+   },
+   {
+    "id": "m2d-m9",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Tatăl are 40 de ani, fiul 10. Peste câți ani vârsta tatălui va fi dublul vârstei fiului?",
+    "a": 20,
+    "e": "40 + x = 2(10 + x) ⇒ 20 = x."
+   },
+   {
+    "id": "m2d-1",
+    "at": "final",
+    "sec": "strategie",
+    "t": "mcq",
+    "q": "Care dintre variante este ordinea corectă a etapelor?",
+    "o": [
+     "rezolvare, notarea necunoscutelor, verificare",
+     "notarea necunoscutelor, modelul, rezolvare, verificare",
+     "verificare, rezolvare, model",
+     "model, notare, răspuns"
+    ],
+    "a": 1,
+    "e": "Notezi necunoscutele, scrii modelul, rezolvi, interpretezi și verifici."
+   },
+   {
+    "id": "m2d-2",
+    "at": "final",
+    "sec": "procente",
+    "t": "num",
+    "q": "Un număr mărit cu 20% dă 54. Care este numărul?",
+    "a": 45,
+    "e": "1,2x = 54 ⇒ x = 45."
+   },
+   {
+    "id": "m2d-3",
+    "at": "final",
+    "sec": "sistem",
+    "t": "num",
+    "q": "Suma a două numere este 30, iar diferența lor este 6. Care este numărul mai mare?",
+    "a": 18,
+    "e": "x + y = 30, x − y = 6 ⇒ 2x = 36 ⇒ x = 18."
+   },
+   {
+    "id": "m2d-4",
+    "at": "final",
+    "sec": "sistem",
+    "t": "num",
+    "q": "2 pâini și 3 covrigi costă 11 lei; 1 pâine și 1 covrig costă 4 lei. Cât costă un covrig?",
+    "a": 3,
+    "e": "2x + 3y = 11 și x + y = 4: 2x + 2y = 8, deci y = 3."
+   },
+   {
+    "id": "m2d-5",
+    "at": "final",
+    "sec": "amestec",
+    "t": "num",
+    "q": "Câți litri de soluție de 10% trebuie amestecați cu 10 l de soluție de 30% ca să obții soluție de 20%?",
+    "a": 10,
+    "e": "0,1x + 0,3 · 10 = 0,2(x + 10) ⇒ 0,1x + 3 = 0,2x + 2 ⇒ x = 10."
+   },
+   {
+    "id": "m2d-6",
+    "at": "final",
+    "sec": "comparatie",
+    "t": "tf",
+    "q": "Soluția unei probleme poate fi un număr negativ de elevi.",
+    "a": false,
+    "e": "Verifici rezultatul în context: un număr de persoane e natural."
+   },
+   {
+    "id": "m2d-7",
+    "at": "final",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "Un tricou costă x lei, iar o pereche de pantaloni de 3 ori mai mult. Împreună costă 120 lei. Ecuația este:",
+    "o": [
+     "x + 3x = 120",
+     "3x = 120",
+     "x + 3 = 120",
+     "x · 3x = 120"
+    ],
+    "a": 0,
+    "e": "4x = 120, deci tricoul costă 30 lei."
+   },
+   {
+    "id": "m2d-8",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "O sumă de bani: din ea cheltui 40%, apoi mai cheltui 30 de lei și rămân 90 de lei. Câți lei au fost la început?",
+    "a": 200,
+    "e": "x − 0,4x − 30 = 90 ⇒ 0,6x = 120 ⇒ x = 200."
+   }
+  ],
+  "unit": "matematica-7-u2"
+ },
  "produsul-cartezian": {
   "title": "Produsul cartezian a două mulțimi nevide",
   "subject": "Matematică",
@@ -63220,6 +64011,195 @@ window.BANK = {
    }
   ],
   "unit": "matematica-7-u3"
+ },
+ "sisteme-ecuatii": {
+  "title": "Sisteme de două ecuații liniare cu două necunoscute",
+  "subject": "Matematică",
+  "url": "matematica-7/sisteme-ecuatii.html",
+  "q": [
+   {
+    "id": "m2c-m1",
+    "at": "ecuatia2",
+    "sec": "ecuatia2",
+    "t": "tf",
+    "q": "Perechea (1, 2) este soluție a ecuației x + 2y − 5 = 0.",
+    "a": true,
+    "e": "1 + 2 · 2 − 5 = 0, adevărat."
+   },
+   {
+    "id": "m2c-m2",
+    "at": "ecuatia2",
+    "sec": "ecuatia2",
+    "t": "mcq",
+    "q": "O ecuație liniară cu două necunoscute are:",
+    "o": [
+     "o singură soluție",
+     "două soluții",
+     "o infinitate de soluții",
+     "nicio soluție"
+    ],
+    "a": 2,
+    "e": "Pentru orice x poți găsi un y potrivit."
+   },
+   {
+    "id": "m2c-m3",
+    "at": "sistem",
+    "sec": "sistem",
+    "t": "tf",
+    "q": "Perechea (2, 3) este soluție a sistemului x + y = 5 și x − y = 1.",
+    "a": false,
+    "e": "2 + 3 = 5, dar 2 − 3 = −1 ≠ 1: nu verifică a doua ecuație."
+   },
+   {
+    "id": "m2c-m4",
+    "at": "substitutie",
+    "sec": "substitutie",
+    "t": "num",
+    "q": "Din x + y = 7 afli y = 7 − x. Înlocuind în 2x − y = 5 obții 3x − 7 = 5. Cât este x?",
+    "a": 4,
+    "e": "3x = 12, deci x = 4."
+   },
+   {
+    "id": "m2c-m5",
+    "at": "reducere",
+    "sec": "reducere",
+    "t": "num",
+    "q": "Sistemul x + y = 10 și x − y = 4. Adunând ecuațiile obții 2x = 14. Cât este y?",
+    "a": 3,
+    "e": "x = 7, deci y = 10 − 7 = 3."
+   },
+   {
+    "id": "m2c-m6",
+    "at": "cate",
+    "sec": "cate",
+    "t": "mcq",
+    "q": "Sistemul x + y = 2 și x + y = 5 are:",
+    "o": [
+     "o soluție",
+     "nicio soluție",
+     "o infinitate de soluții",
+     "două soluții"
+    ],
+    "a": 1,
+    "e": "x + y nu poate fi și 2, și 5: S = ∅."
+   },
+   {
+    "id": "m2c-m7",
+    "at": "cate",
+    "sec": "cate",
+    "t": "tf",
+    "q": "Sistemul x + y = 3 și 2x + 2y = 6 are o infinitate de soluții.",
+    "a": true,
+    "e": "A doua ecuație este prima înmulțită cu 2: sistemul se reduce la x + y = 3."
+   },
+   {
+    "id": "m2c-m8",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Rezolvă sistemul x + y = 12 și x − y = 2. Cât este x?",
+    "a": 7,
+    "e": "2x = 14, deci x = 7."
+   },
+   {
+    "id": "m2c-1",
+    "at": "final",
+    "sec": "sistem",
+    "t": "mcq",
+    "q": "Care pereche este soluția sistemului x + y = 8 și x − y = 2?",
+    "o": [
+     "(5, 3)",
+     "(3, 5)",
+     "(4, 4)",
+     "(6, 2)"
+    ],
+    "a": 0,
+    "e": "5 + 3 = 8 și 5 − 3 = 2."
+   },
+   {
+    "id": "m2c-2",
+    "at": "final",
+    "sec": "sistem",
+    "t": "tf",
+    "q": "Mulțimea soluțiilor unui sistem este reuniunea mulțimilor soluțiilor celor două ecuații.",
+    "a": false,
+    "e": "Este **intersecția**: soluția trebuie să verifice ambele ecuații."
+   },
+   {
+    "id": "m2c-3",
+    "at": "final",
+    "sec": "reducere",
+    "t": "num",
+    "q": "Rezolvă sistemul 2x + y = 11 și x − y = 1. Cât este x?",
+    "a": 4,
+    "e": "Adunând: 3x = 12, deci x = 4 (și y = 3)."
+   },
+   {
+    "id": "m2c-4",
+    "at": "final",
+    "sec": "substitutie",
+    "t": "num",
+    "q": "Rezolvă sistemul y = 2x și x + y = 12. Cât este y?",
+    "a": 8,
+    "e": "x + 2x = 12 ⇒ x = 4, deci y = 8."
+   },
+   {
+    "id": "m2c-5",
+    "at": "final",
+    "sec": "cate",
+    "t": "mcq",
+    "q": "Sistemul x − y = 1 și 2x − 2y = 5 are:",
+    "o": [
+     "o soluție",
+     "nicio soluție",
+     "o infinitate de soluții",
+     "exact două soluții"
+    ],
+    "a": 1,
+    "e": "Prima, înmulțită cu 2, dă 2x − 2y = 2, nu 5: contradicție."
+   },
+   {
+    "id": "m2c-6",
+    "at": "final",
+    "sec": "cate",
+    "t": "tf",
+    "q": "Un sistem de două ecuații liniare cu două necunoscute poate avea exact două soluții.",
+    "a": false,
+    "e": "Poate avea una, niciuna sau o infinitate."
+   },
+   {
+    "id": "m2c-7",
+    "at": "final",
+    "sec": "substitutie",
+    "t": "match",
+    "q": "Potrivește metoda cu pasul ei caracteristic.",
+    "pairs": [
+     [
+      "substituție",
+      "înlocuiești o necunoscută cu o expresie"
+     ],
+     [
+      "reducere",
+      "faci coeficienții unei necunoscute opuși"
+     ],
+     [
+      "verificare",
+      "înlocuiești soluția în ambele ecuații"
+     ]
+    ],
+    "e": "Cele două metode duc la aceeași soluție; verificarea prinde greșelile."
+   },
+   {
+    "id": "m2c-8",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Rezolvă sistemul x + 2y = 8 și 3x − y = 3. Cât este x + y?",
+    "a": 5,
+    "e": "x = 2, y = 3 (din x = 8 − 2y), deci x + y = 5."
+   }
+  ],
+  "unit": "matematica-7-u2"
  },
  "tangente": {
   "title": "Tangente la cerc",
@@ -80085,4 +81065,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
