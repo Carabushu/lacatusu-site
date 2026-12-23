@@ -1,0 +1,102 @@
+slug: africa-recapitulare
+titlu: "Recapitulare: Africa, populație, state și studii de caz"
+eticheta: "Geografie · Unitatea 2 · Recapitulare finală"
+intrebare: "Poți să recunoști un stat african doar după trei indicii?"
+intro: "Aici strângi tot ce ai învățat despre harta politică, populația, orașele și problemele Africii, plus cele patru studii de caz, exersezi pe hartă și vezi cum arată testul de la sfârșitul unității."
+durata: cam 20 de minute
+descriere: "Recapitulare geografie clasa a VII-a, Africa: harta politică, populația, orașele, problemele, Sahara, Egipt, R.D. Congo, Africa de Sud; hartă interactivă și model de test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei cartonașe cu semne de întrebare lângă conturul Africii">
+  <path d="M100 165L81 169L74 166L59 155L54 144L46 138L40 132L43 110L43 98L44 81L57 63L71 55L74 42L90 27L106 31L120 24L157 21L163 23L160 37L181 43L198 52L209 40L242 50L265 48L268 56L272 81L279 104L288 119L305 133L312 142L340 135L325 168L291 200L285 216L289 233L294 255L290 262L267 277L270 297L257 316L237 337L202 345L194 331L180 307L178 289L166 269L175 238L168 216L152 191L157 170L141 169L131 159L100 165Z" fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="#ffd166" stroke="#fff" stroke-width="2"><rect x="40" y="250" width="70" height="90" rx="8"/><rect x="300" y="40" width="70" height="90" rx="8"/><rect x="310" y="260" width="70" height="90" rx="8"/></g>
+  <g fill="#4a5a12" font-size="40" font-weight="bold" text-anchor="middle"><text x="75" y="310">?</text><text x="335" y="100">?</text><text x="345" y="320">?</text></g>
+  </svg>
+ghiceste:
+  intrebare: "Un stat african are capitala la peste 2 000 m altitudine și n-a fost niciodată colonie. Care e?"
+  variante: "a) Kenya · b) Etiopia · c) Egipt"
+  raspuns: |
+    **b) Etiopia.** Capitala ei, Addis Abeba, e pe Podișul Etiopiei, la peste 2 000 m. Etiopia a fost ocupată de Italia doar câțiva ani (1936–1941), dar n-a fost colonie. Găsește-o pe harta de mai jos.
+laborator_start: harta
+sectiuni:
+- id: harta
+  titlu: "Exersează pe hartă"
+  toc: Pe hartă
+  md: |
+    [[lab harta]]
+
+    [[mini]]
+- id: notiuni
+  titlu: "Tabelul noțiunilor"
+  toc: Noțiuni
+  md: |
+    | Lecția | Ce trebuie să știi | Termeni |
+    |---|---|---|
+    | [Harta politică](africa-harta-politica.html) | 54 de state; independența, mai ales după 1960; cinci regiuni; cele mai mari și mai mici state; forme de guvernământ | **decolonizare**, **enclavă**, Uniunea Africană, Sudanul de Sud (2011) |
+    | [Populația](africa-populatia.html) | creștere rapidă, populație tânără, majoritar rurală, repartiție neuniformă; popoare, limbi, religii | **natalitate**, **mortalitate**, **bilanț natural**, berberi, bantu, pigmei |
+    | [Orașele](africa-orasele.html) | urbanizare rapidă; Cairo, Lagos, Kinshasa; megalopolisul din Golful Guineei | **metropolă**, **megalopolis**, cartiere sărace |
+    | [Problemele Africii](africa-probleme.html) | sărăcie, foamete, lipsa apei, boli (malarie), conflicte, deșertificare | **subdezvoltare**, **insecuritate alimentară** |
+    | [Sahara](sahara.html) | cel mai tipic deșert cald; oaze; berberi; resurse; Sahelul | **erg**, **hamadă**, **ued**, **șot**, **deșertificare** |
+    | [Egipt](egipt.html) | „un dar al Nilului”; Qattara, Sinai; Cairo, Alexandria, Giza; Canalul Suez | **lac de acumulare** (Nasser), copți |
+    | [R.D. Congo](rd-congo.html) | Depresiunea Congo, Ruwenzori, fluviul Congo, pădurea ecuatorială; Kinshasa; resurse, dar sărăcie | **debit**, okapi, bonobo, cobalt |
+    | [Africa de Sud](africa-de-sud.html) | Capul Acelor, Karoo, Drakensberg; trei capitale; 12 limbi oficiale; minerit | **apartheid**, **veld**, formă perforată |
+
+    Recorduri de știut: cel mai **populat** stat, **Nigeria**; cel mai **întins**, **Algeria**; cel mai **nou**, **Sudanul de Sud**; cea mai mare metropolă, **Cairo**; singurul stat cu **trei capitale**, **Africa de Sud**.
+
+    [[mini]]
+- id: evaluare
+  titlu: "Cum arată testul"
+  toc: Testul
+  md: |
+    Testul din manual are cinci subiecte: **alegere** (un singur răspuns corect), **completare**, **harta** (numești statele și capitalele marcate cu litere), **„scrie litera de pe hartă”** pentru o descriere și **„scrie numele”** (recorduri).
+
+    :::rezolvat Exemplu rezolvat: un subiect cu harta
+    Pe o hartă a Africii, un stat din sud e marcat cu litera E. În interiorul lui se vede un stat mic, înconjurat complet. Ce stat e marcat cu E și care sunt capitalele lui?
+    - Un stat care înconjoară complet alt stat are **formă perforată**; statul mic e o **enclavă**.
+    - În sudul Africii, enclava e **Lesotho**, iar statul care o înconjoară e **Africa de Sud**.
+    - Africa de Sud are trei capitale: **Pretoria** (administrativă), **Cape Town** (legislativă) și **Bloemfontein** (juridică).
+    :::
+
+    :::randul Rândul tău: un record
+    Care este cel mai populat stat al Africii?
+    raspuns: Nigeria
+    indiciu: Se află în Africa de Vest, la Golful Guineei; are orașul Lagos.
+    rezolvare: **Nigeria**, cu peste 200 de milioane de locuitori.
+    :::
+
+    Acum încearcă [testele recapitulative ale unității](teste-u2.html): 10 teste, cu notă, din toată unitatea.
+
+    [[mini]]
+pe_scurt:
+- "Africa are **54 de state**; cele mai multe au devenit independente după **1960**; cel mai nou e **Sudanul de Sud** (2011)."
+- "Cel mai întins stat: **Algeria**; cel mai populat: **Nigeria**; enclava **Lesotho** e în Africa de Sud."
+- "Populația crește repede (**natalitate** mare), e tânără și mai ales **rurală**; în nord **berberi** și arabi, la sud de Sahara bantu și alte popoare."
+- "Probleme: **sărăcie**, foamete, lipsa apei, malarie, conflicte, **deșertificare** (Sahel)."
+- "Studii de caz: **Egipt** (Nilul, Cairo), **R.D. Congo** (fluviul Congo, Kinshasa), **Africa de Sud** (trei capitale, minerit)."
+greseli:
+- ["Etiopia a fost colonie italiană multă vreme.", "Etiopia n-a fost colonie; a fost ocupată de Italia doar între 1936 și 1941."]
+- ["Cel mai populat stat african este Egiptul.", "Cel mai populat e Nigeria; Egiptul e al treilea."]
+- ["Majoritatea africanilor trăiesc în orașe.", "Majoritatea trăiesc încă la sate."]
+glosar:
+- [enclavă, "stat sau teritoriu aflat în întregime în interiorul altui stat"]
+- [decolonizare, "obținerea independenței de către fostele colonii"]
+- [bilanț natural, "diferența dintre numărul nașterilor și al decesurilor"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 2, Recapitulare și autoevaluare, Test secvențial."
+- "Faptele din această pagină vin din lecțiile unității; sursele lor sunt trecute acolo."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [africa-de-sud.html, "Lecția anterioară: Africa de Sud (studiu de caz)"]
+- [teste-u2.html, "Testele recapitulative ale unității"]
+intrebari:
+- {id: "afr-m1", at: harta, sec: harta, t: mcq, q: "În ce regiune a Africii se află Egiptul?", o: ["Africa de Est", "Africa de Nord", "Africa Centrală"], a: 1, e: "Egiptul e în nord-estul Africii de Nord."}
+- {id: "afr-m2", at: notiuni, sec: notiuni, t: tf, q: "Cele mai multe state africane și-au obținut independența în secolul al XX-lea.", a: true, e: "Mai ales în jurul anului 1960."}
+- {id: "afr-m3", at: notiuni, sec: notiuni, t: mcq, q: "Care este cel mai întins stat al Africii?", o: ["R.D. Congo", "Sudan", "Algeria"], a: 2, e: "Algeria; R.D. Congo e a doua."}
+- {id: "afr-m4", at: evaluare, sec: evaluare, t: tf, q: "Lesotho este o enclavă în Africa de Sud.", a: true, e: "Lesotho e înconjurat complet de Africa de Sud."}
+- {id: "afr-1", at: final, sec: notiuni, t: mcq, q: "Care este un aspect demografic specific Africii?", o: ["ponderea mare a vârstnicilor", "repartiția uniformă a populației", "predominarea populației rurale", "migrația spre deșert"], a: 2, e: "Cei mai mulți africani trăiesc încă la sate, iar populația e foarte tânără."}
+- {id: "afr-2", at: final, sec: notiuni, t: match, q: "Potrivește statul cu capitala lui.", pairs: [["R.D. Congo", "Kinshasa"], ["Egipt", "Cairo"], ["Kenya", "Nairobi"], ["Etiopia", "Addis Abeba"]], e: "Capitale cerute la test."}
+- {id: "afr-3", at: final, sec: notiuni, t: mcq, q: "Unde trăiesc mai ales popoarele berbero-arabe?", o: ["în Africa de Nord", "în Africa Centrală", "în Africa de Sud", "în Africa de Est"], a: 0, e: "La nord de Sahara și în Sahara; la sud de Sahara trăiesc alte popoare."}
+- {id: "afr-4", at: final, sec: notiuni, t: tf, q: "Tuaregii sunt un popor nomad din Sahara.", a: true, e: "Sunt berberi nomazi."}
+- {id: "afr-5", at: final, sec: notiuni, t: fill, q: "Pigmeii trăiesc în pădurile din Africa ___, iar Alexandria este al doilea mare oraș din ___.", a: ["Centrală", "Egipt"], o: ["Centrală", "de Nord", "Egipt", "Africa de Sud"], e: "Pigmeii: pădurea ecuatorială; Alexandria: portul Egiptului."}
+- {id: "afr-6", at: final, sec: notiuni, t: mcq, q: "Care e una dintre marile probleme ale populației Africii?", o: ["pădurile prea întinse", "apa potabilă insuficientă", "bilanțul natural negativ al populației", "prea mulți vârstnici"], a: 1, e: "Lipsa apei potabile, alături de sărăcie, foamete și boli."}
+- {id: "afr-7", at: final, sec: evaluare, t: num, q: "În ce an și-a proclamat independența Sudanul de Sud, cel mai nou stat african?", a: 2011, e: "În 2011, cu capitala Juba."}
+- {id: "afr-8", at: final, sec: notiuni, t: tf, q: "La sud de Sahara, majoritatea africanilor sunt creștini.", a: true, e: "Creștinismul predomină la sud de Sahara; islamul, în nord."}

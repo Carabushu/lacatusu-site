@@ -1,0 +1,46 @@
+<div class="lab" id="lab-egipt">
+<h3>Laborator: Egiptul, „un dar al Nilului”</h3>
+<p style="margin:0 0 6px">Mută cursorul: deșerturile Egiptului, apoi Nilul, apoi orașele. Atinge o regiune ca să afli ce este.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată; limitele deșerturilor și ale Peninsulei Sinai sunt aproximative (după <a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public). Nilul e desenat mai gros.</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const INFO = {
+  'desertul-libiei': '<b>Deșertul Libiei</b> (de Vest): hamade, erguri și depresiuni sub nivelul mării, ca <b>Qattara</b> (−133 m), cu oaze (Siwa).',
+  'desertul-arabic': '<b>Deșertul de Est</b> (Arabic): mai stâncos, cu un lanț de munți spre Marea Roșie.',
+  'desertul-nubiei': '<b>Deșertul Nubiei</b>, spre granița de sud, cu Sudanul.',
+  sinai: '<b>Peninsula Sinai</b>: partea Egiptului aflată în Asia. Aici e cel mai înalt munte, <b>Sfânta Ecaterina</b> (2 637 m).',
+  nil: '<b>Nilul</b>: cel mai lung fluviu al lumii; trece prin Egipt de la sud la nord, fără niciun afluent. Valea și delta lui sunt regiunile agricole ale țării.',
+  'delta-nilului': '<b>Delta Nilului</b>: pământ fertil, irigat; aici și pe vale trăiesc aproape 90% dintre egipteni.',
+  nasser: '<b>Lacul Nasser</b>: lac de acumulare, în spatele barajului de la Assuan; dă energie electrică și apă pentru irigații.',
+  'canalul-suez': '<b>Canalul Suez</b> leagă Marea Mediterană (Port Said) de Marea Roșie (Suez); are unul dintre cele mai mari trafice de mărfuri din lume.',
+  tara: '<b>Egipt</b>: fâșia de la Marea Mediterană are climă mediteraneană; restul e deșert.',
+  libia: '<b>Libia</b>, vecinul de la vest.', sudan: '<b>Sudan</b>, vecinul de la sud.',
+};
+const base = { tara: 'med', 'desertul-libiei': 'des', 'desertul-arabic': 'des2', 'desertul-nubiei': 'des3', sinai: 'sin', 'delta-nilului': 'agr', nil: 'apa', nasser: 'apa', 'canalul-suez': 'apa', libia: 'vec', sudan: 'vec' };
+const K = o => ({ ...base, ...o });
+harta(document.getElementById('lab-egipt'), {
+  date: '../harti/egipt.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta Egiptului',
+  culori: { med: ['#8fbf6a', 'litoral mediteranean'], des: ['#f0c84a', 'Deșertul Libiei'], des2: ['#e0a95b', 'Deșertul de Est'], des3: ['#d9b56c', 'Deșertul Nubiei'], sin: ['#c99a52', 'Peninsula Sinai (Asia)'], agr: ['#2e7d32', 'Delta Nilului'], apa: ['#2f6db5', 'Nilul, lacul Nasser, Canalul Suez'], vec: ['#ddd6c6', 'state vecine'] },
+  cadre: [
+    { an: 'Deșerturile', era: 'azi', c: K({}), puncte: [[27.3, 29.6, 'Qattara −133 m'], [33.95, 28.51, 'Sf. Ecaterina']],
+      text: 'Egiptul e aproape tot un <b>podiș deșertic</b> (o parte din Sahara), tăiat în două de valea Nilului: la vest <b>Deșertul Libiei</b>, la est <b>Deșertul de Est</b> și, spre sud, <b>Deșertul Nubiei</b>. Clima e <b>tropical-aridă</b>; doar țărmul de nord e mediteranean.' },
+    { an: 'Nilul', era: 'azi', c: K({}), puncte: [[32.9, 24.09, 'Assuan']],
+      text: '<b>Nilul</b> ocupă doar 4% din țară, dar valea și delta lui hrănesc Egiptul: apă pentru <b>irigații</b>, <b>energie</b> (barajul de la Assuan și lacul Nasser) și <b>navigație</b>.' },
+    { an: 'Orașele', era: 'azi', c: K({}), puncte: [[31.24, 30.04, 'Cairo'], [29.92, 31.2, 'Alexandria'], [32.3, 31.26, 'Port Said'], [32.55, 29.97, 'Suez']],
+      text: '<b>Cairo</b>, capitala, e cel mai mare oraș al Africii. <b>Alexandria</b> e cel mai cunoscut port. De-a lungul <b>Canalului Suez</b> sunt Port Said, Ismailia și Suez.' },
+  ],
+  info: (id) => INFO[id] || null,
+  provocari: [
+    { cadru: 1, q: 'Atinge fluviul fără de care Egiptul ar fi doar deșert.', ok: ['nil'], e: 'Nilul.' },
+    { cadru: 1, q: 'Atinge lacul de acumulare din spatele barajului de la Assuan.', ok: ['nasser'], e: 'Lacul Nasser.' },
+    { cadru: 0, q: 'Atinge partea Egiptului care se află în Asia.', ok: ['sinai'], e: 'Peninsula Sinai.' },
+    { cadru: 0, q: 'Atinge deșertul în care se află depresiunea Qattara și oaza Siwa.', ok: ['desertul-libiei'], e: 'Deșertul Libiei (de Vest).' },
+    { cadru: 2, q: 'Atinge canalul care leagă Marea Mediterană de Marea Roșie.', ok: ['canalul-suez'], e: 'Canalul Suez.' },
+    { cadru: 2, q: 'Atinge regiunea în care trăiesc, împreună cu valea Nilului, aproape 90% dintre egipteni.', ok: ['delta-nilului'], e: 'Delta Nilului.' },
+  ],
+});
+</script>

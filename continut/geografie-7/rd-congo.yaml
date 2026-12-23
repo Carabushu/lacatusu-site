@@ -1,0 +1,162 @@
+slug: rd-congo
+titlu: "Studiu de caz: Republica Democratică Congo"
+eticheta: "Geografie · Unitatea 2 · Studiu de caz"
+intrebare: "Cum poate o țară plină de cupru, cobalt și diamante să fie una dintre cele mai sărace din lume?"
+intro: "Afli cum arată inima pădurii ecuatoriale africane, ce fluviu uriaș o străbate, cine trăiește aici și de ce bogățiile nu ajung la oameni."
+durata: cam 20 de minute
+descriere: "Republica Democratică Congo – studiu de caz, geografie clasa a VII-a: Depresiunea Congo, Ruwenzori, Nyiragongo, fluviul Congo, pădurea ecuatorială, okapi, bonobo, populația, Kinshasa, resurse și sărăcie."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Pădure ecuatorială deasă, cu un fluviu lat care curge printre copaci">
+  <path d="M0 250 Q100 230 200 260 T400 250 V330 Q300 310 200 330 T0 320Z" fill="#7ecbff" opacity=".85"/>
+  <g fill="#7ed957"><circle cx="40" cy="170" r="45"/><circle cx="110" cy="150" r="50"/><circle cx="190" cy="165" r="45"/><circle cx="270" cy="145" r="52"/><circle cx="350" cy="165" r="45"/></g>
+  <g fill="#3b7a2a"><circle cx="70" cy="200" r="35"/><circle cx="150" cy="205" r="38"/><circle cx="230" cy="200" r="36"/><circle cx="320" cy="205" r="38"/></g>
+  <path d="M0 80 H400" stroke="#ffd166" stroke-width="3" stroke-dasharray="10 8"/>
+  <text x="200" y="70" fill="#fff" font-size="18" text-anchor="middle">Ecuator</text>
+  <text x="200" y="300" fill="#fff" font-size="18" text-anchor="middle">Congo</text>
+  <text x="200" y="380" fill="#fff" font-size="18" text-anchor="middle">pădure ecuatorială</text>
+  </svg>
+desen_note:
+  "Ecuator": "Ecuatorul trece prin R.D. Congo, de aceea țara se întinde de-o parte și de alta a lui și are climă ecuatorială în centru."
+  "Congo": "Fluviul Congo, al doilea ca lungime din Africa, cu un bazin uriaș, al doilea de pe Glob după Amazon."
+  "pădure ecuatorială": "Acoperă cam două treimi din țară; aici trăiesc okapi, bonobo și gorile."
+ghiceste:
+  intrebare: "Fluviul Congo e cu vreo 2 000 km mai scurt decât Nilul. Câtă apă crezi că duce, față de Nil?"
+  variante: "a) de două ori mai puțină · b) cam la fel · c) de circa 15 ori mai multă"
+  raspuns: |
+    **c) De circa 15 ori mai multă.** Congo strânge apa ploilor din toată pădurea ecuatorială, unde plouă aproape zilnic, tot anul. Nilul trece prin deșert, unde pierde apă și nu primește nimic.
+laborator_start: harta
+sectiuni:
+- id: natura
+  titlu: "Inima Africii"
+  toc: Natura
+  md: |
+    [[lab harta]]
+
+    **Republica Democratică Congo** (până în 1997, **Zair**) e în **Africa Centrală**, de-o parte și de alta a **Ecuatorului**. Are doar **37 km** de țărm la Oceanul Atlantic și e **a doua țară din Africa ca suprafață**, după Algeria.
+
+    :::cards
+    **Relief** o **depresiune** imensă, mărginită de **podișuri** (Shaba, Kasai), cu **munți** la est: **Ruwenzori** („Munții Lunii”, vârful **Margherita**, 5 109 m, cel mai înalt din țară) și **Virunga**, munți vulcanici cu vulcani activi (**Nyiragongo**); la vest, o mică câmpie litorală.
+    **Climă** **ecuatorială** în centru, **subecuatorială** în podișurile din sud și **etajată** în munții din est: de la cald la poale până la zăpezi veșnice peste 5 000 m.
+    :::
+
+    [[mini]]
+- id: ape
+  titlu: "Fluviul și pădurea"
+  toc: Fluviul
+  md: |
+    **Fluviul Congo**, cu afluentul principal **Kasai**, e:
+
+    - **al doilea ca lungime** din Africa (după Nil);
+    - cu **bazinul** al doilea de pe Glob, după Amazon;
+    - **primul din Africa ca debit** (al doilea pe Glob, după Amazon): duce de circa 15 ori mai multă apă decât Nilul, pentru că adună ploile din toată pădurea ecuatorială;
+    - cu un **potențial hidroenergetic** uriaș, mai ales la cataractele **Inga**.
+
+    La est sunt **lacurile de rift** (Tanganyika, Kivu, Albert, Edward).
+
+    **Pădurea ecuatorială** acoperă **două treimi** din țară. Aici trăiesc **okapi** („girafa pădurii”), **bonobo** (maimuțe care trăiesc în sălbăticie doar în R.D. Congo) și **gorila de munte**, ocrotite în parcuri naționale (**Ituri**, **Salonga**, **Virunga**). În podișurile din sud sunt **savane** și **păduri-galerii** (de-a lungul râurilor).
+
+    :::test
+    **Manualul** spune că pădurea ecuatorială a R.D. Congo reprezintă **60% din pădurile ecuatoriale ale Terrei**.
+    ---
+    Cea mai mare pădure ecuatorială e cea a **Amazonului**. Pădurea din bazinul fluviului Congo e **a doua** din lume, iar R.D. Congo are cam **60% din pădurea bazinului Congo**, nu din toate pădurile ecuatoriale ale Terrei.
+    :::
+
+    :::ro În România: Dunărea, față de Congo
+    **Dunărea** duce la vărsare, în medie, cam 6 500 m³ de apă pe secundă. Fluviul Congo duce peste **41 000 m³/s**: de peste 6 ori mai mult decât cel mai mare fluviu al Europei Centrale.
+    :::
+
+    [[mini]]
+- id: oameni
+  titlu: "Peste 100 de milioane de oameni"
+  toc: Oamenii
+  md: |
+    R.D. Congo are **102,55 milioane** de locuitori (locul **4 în Africa**), iar populația crește foarte repede: în **2050** ar putea trece de **200 de milioane**. Cei mai mulți sunt **tineri**, iar **54%** trăiesc la sat.
+
+    Densitatea medie e mică (cam **45 loc./km²**), pentru că țara e uriașă și pădurea e greu de locuit. Dar în vest, între **Kinshasa** și **Boma**, pe cursul inferior al fluviului, trece de **200 loc./km²**.
+
+    Țara e una dintre cele mai **diverse** din Africa: peste **250 de grupuri etnice** (bantu, pigmei, niloți…), peste **200 de limbi** (swahili, lingala, kongo…), iar limba oficială e **franceza**, folosită în școli și administrație. Circa **95%** sunt **creștini**.
+
+    :::sortare Diversitatea R.D. Congo
+    cutii: popoare | limbi | religii
+    - lunda | 1 | Popor din grupul bantu.
+    - pigmeii | 1 | Popor de vânători din pădurea ecuatorială.
+    - niloții | 1 | Popoare din nord-est.
+    - swahili | 2 | Limbă bantu vorbită în est.
+    - lingala | 2 | Limbă bantu vorbită la Kinshasa.
+    - franceza | 2 | Limba oficială.
+    - catolici | 3 | Cei mai mulți creștini.
+    - protestanți | 3 | Creștini.
+    - musulmani | 3 | Circa 2%.
+    :::
+
+    Deși cei mai mulți trăiesc la sat, țara are **șase orașe cu peste un milion de locuitori**. Cel mai mare e **Kinshasa**, capitala, centrul economic, financiar și cultural.
+
+    :::rezolvat Exemplu rezolvat: de ce densitatea e mică?
+    R.D. Congo are cam 100 de milioane de locuitori pe cam 2 300 000 km². Ce densitate medie are?
+    - Densitatea = locuitori : suprafață.
+    - 100 000 000 : 2 300 000 ≈ **43 loc./km²** (manualul dă 45).
+    - Comparație: România are cam 80 loc./km². R.D. Congo are mulți oameni, dar e și uriașă, iar pădurea deasă e aproape nelocuită; oamenii se strâng pe fluviu și în orașe.
+    :::
+
+    [[mini]]
+- id: economia
+  titlu: "Bogată în resurse, săracă în bani"
+  toc: Economia
+  md: |
+    R.D. Congo are **resurse** uriașe: **cobalt**, **cupru**, **coltan** (folosit în telefoane), **diamante**, **aur**, păduri întinse și cel mai mare potențial hidroenergetic care se poate amenaja de pe Glob. Totuși, e **una dintre cele mai sărace țări ale lumii**: din cauza **conflictelor** permanente (și, recent, a pandemiei), economia e foarte slabă. Circa o treime din oameni trăiesc la limita supraviețuirii, amenințați de **foamete**.
+
+    :::cards
+    **Industria** mai ales **mineritul**; energia electrică nu ajunge: doar **17%** dintre congolezi au acces la electricitate.
+    **Agricultura** cu unelte simple: **manioc**, porumb (pentru hrană), **cacao**, **cafea**, banane (pentru export).
+    **Serviciile** puțin dezvoltate: lipsesc drumurile, liniile de telefon, școlile în multe sate.
+    :::
+
+    :::randul Rândul tău: cine are curent electric?
+    Din 100 de congolezi, doar 17 au acces la electricitate. Într-un oraș de 1 000 de oameni cu aceeași proporție, câți oameni **nu** au curent?
+    raspuns: 830 | oameni
+    indiciu: Dacă 17 din 100 au curent, câți din 100 nu au? Apoi înmulțește cu 10.
+    rezolvare: 100 − 17 = 83 din 100 nu au curent; 83 × 10 = **830** de oameni din 1 000.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "R.D. Congo (fostul **Zair**) e în Africa Centrală, pe **Ecuator**; a doua țară din Africa ca suprafață; doar 37 km de țărm."
+- "Relief: o **depresiune** imensă, podișuri (Shaba) și munți la est: **Ruwenzori** (Margherita, 5 109 m), vulcani activi (**Nyiragongo**)."
+- "Climă **ecuatorială** în centru, subecuatorială în sud, etajată în munți."
+- "Fluviul **Congo** (afluent **Kasai**): primul din Africa ca **debit**, potențial hidroenergetic uriaș (Inga)."
+- "**Pădurea ecuatorială** acoperă două treimi din țară: okapi, **bonobo**, gorile, în parcuri naționale (Virunga)."
+- "Peste 100 de milioane de oameni, foarte diverși; capitala **Kinshasa**; resurse bogate (**cobalt**, cupru), dar sărăcie mare."
+greseli:
+- ["R.D. Congo e cea mai mare țară din Africa.", "E a doua, după Algeria."]
+- ["Fluviul Congo e cel mai lung din Africa.", "E al doilea ca lungime, dar primul ca debit; cel mai lung e Nilul."]
+- ["O țară cu multe resurse e neapărat bogată.", "R.D. Congo are multe resurse, dar conflictele o țin printre cele mai sărace țări."]
+glosar:
+- [debit, "cantitatea de apă care trece printr-un loc al unui râu într-o secundă"]
+- [potențial hidroenergetic, "energia electrică pe care o poate da apa unui râu"]
+- [cataractă, "porțiune a unui râu cu căderi de apă și repezișuri"]
+- [pădure-galerie, "fâșie de pădure de-a lungul unui râu, în savană"]
+- [coltan, "minereu din care se scot metale folosite în telefoane și calculatoare"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 2, Studiu de caz: Republica Democratică Congo."
+- "[Congo River](https://en.wikipedia.org/wiki/Congo_River) (Wikipedia): debit mediu circa 41 000 m³/s."
+- "[Danube](https://en.wikipedia.org/wiki/Danube) (Wikipedia): debit mediu la vărsare circa 6 500 m³/s."
+- "[Congo Basin](https://www.worldwildlife.org/places/congo-basin) (WWF): a doua pădure tropicală a lumii, după Amazon."
+- "[Congolian rainforests](https://en.wikipedia.org/wiki/Congolian_rainforests) (Wikipedia): circa 60% din pădurea bazinului Congo e în R.D. Congo."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [egipt.html, "Lecția anterioară: Egipt (studiu de caz)"]
+- [africa-de-sud.html, "Lecția următoare: Africa de Sud (studiu de caz)"]
+intrebari:
+- {id: "afc-m1", at: natura, sec: natura, t: mcq, q: "Cum se numea R.D. Congo până în 1997?", o: ["Zair", "Zambia", "Gabon"], a: 0, e: "Republica Zair."}
+- {id: "afc-m2", at: natura, sec: natura, t: tf, q: "Cel mai înalt vârf al R.D. Congo, Margherita, se află în Munții Ruwenzori.", a: true, e: "Are 5 109 m."}
+- {id: "afc-m3", at: ape, sec: ape, t: mcq, q: "Care este principalul afluent al fluviului Congo?", o: ["Ubangi", "Kasai", "Zambezi"], a: 1, e: "Kasai; Ubangi e tot afluent, dar mai mic."}
+- {id: "afc-m4", at: oameni, sec: oameni, t: tf, q: "Limba oficială a R.D. Congo este franceza.", a: true, e: "E folosită în școli, administrație și relații internaționale."}
+- {id: "afc-m5", at: economia, sec: economia, t: mcq, q: "Ce activitate predomină în industria R.D. Congo?", o: ["mineritul", "construcția de mașini", "industria textilă"], a: 0, e: "Cobalt, cupru, coltan, diamante, aur."}
+- {id: "afc-1", at: final, sec: natura, t: mcq, q: "Ce loc ocupă R.D. Congo în Africa după suprafață?", o: ["primul", "al doilea", "al treilea", "al cincilea"], a: 1, e: "E a doua, după Algeria."}
+- {id: "afc-2", at: final, sec: ape, t: tf, q: "Fluviul Congo are cel mai mare debit din Africa.", a: true, e: "E primul din Africa și al doilea de pe Glob ca debit, după Amazon."}
+- {id: "afc-3", at: final, sec: ape, t: match, q: "Potrivește animalul cu descrierea.", pairs: [["okapi", "„girafa pădurii”"], ["bonobo", "maimuță care trăiește liberă doar în R.D. Congo"], ["gorila de munte", "poate trece de 200 kg"]], e: "Animale ocrotite în parcurile naționale."}
+- {id: "afc-4", at: final, sec: natura, t: mcq, q: "Ce climă are partea centrală a țării?", o: ["subecuatorială", "tropical-aridă", "ecuatorială", "mediteraneană"], a: 2, e: "Ecuatorul trece prin țară; în sud e subecuatorială, în munți etajată."}
+- {id: "afc-5", at: final, sec: economia, t: num, q: "Câți congolezi din 100 au acces la electricitate?", a: 17, e: "Doar 17%: energia nu ajunge, deși fluviul Congo are un potențial uriaș."}
+- {id: "afc-6", at: final, sec: oameni, t: fill, q: "Capitala R.D. Congo este ___, iar Nyiragongo este un ___ activ.", a: ["Kinshasa", "vulcan"], o: ["Kinshasa", "Lubumbashi", "vulcan", "lac"], e: "Kinshasa e cel mai mare oraș; Nyiragongo e în munții Virunga."}
+- {id: "afc-7", at: final, sec: oameni, t: tf, q: "Densitatea medie a populației R.D. Congo este foarte mare, peste 200 loc./km² în toată țara.", a: false, e: "Fals: media e cam 45 loc./km²; peste 200 doar în vest, între Kinshasa și Boma."}
+- {id: "afc-8", at: final, sec: economia, t: mcq, q: "De ce e R.D. Congo una dintre cele mai sărace țări, deși are multe resurse?", o: ["nu are deloc resurse", "din cauza conflictelor permanente", "are prea puțini locuitori", "e acoperită de deșert"], a: 1, e: "Conflictele interne țin economia slabă și oamenii în sărăcie."}

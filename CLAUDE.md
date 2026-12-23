@@ -133,6 +133,8 @@ python3 tools/build.py
 
 ## Hărți animate în laboratoare (istorie, geografie)
 
+- Geografie (Dec 23): Africa politică și fizică, Egipt, R.D. Congo, Africa de Sud (`invata-altfel/harti/africa-*.json`, `egipt.json`, `rd-congo.json`, `africa-de-sud.json`), cadre tematice cu `cursor: 'Ce arată harta'`; datele statelor în `invata-altfel/africa.js`. Detalii în `docs/skill/materie-noua.md`.
+
 - Motorul comun `invata-altfel/harta.js` (`harta(lab, cfg)`): hartă SVG cu cadre pe ani (cursor, ▶, ◀/▶|), culori și legendă pe cadru, săgeți, puncte, linii, etichete, „atinge o țară” (Explorează) și provocări „atinge pe hartă”. Instrucțiunile sunt în capul fișierului. Harta se încarcă abia când laboratorul ajunge pe ecran.
 - Hărțile sunt JSON-uri în `invata-altfel/harti/` (piese = regiuni, `b` = granițele pe „ere”), făcute cu `python3 tools/harti.py` (rulat de mână, nu de build; are nevoie de `pip install shapely`). Nu edita JSON-urile de mână: schimbă `tools/harti.py` și rulează-l.
 - Surse: Natural Earth (domeniu public) pentru granițele de azi, județe, landuri, râuri; historical-basemaps (A. Ourednik, GPL-3.0) pentru granițele din 1930 și 1938. Sursa și „hartă simplificată / aproximativ” se scriu sub fiecare hartă.

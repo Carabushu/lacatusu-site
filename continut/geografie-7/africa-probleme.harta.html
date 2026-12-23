@@ -1,0 +1,37 @@
+<div class="lab" id="lab-af-prob">
+<h3>Laborator: bogății și probleme</h3>
+<p style="margin:0 0 6px">Mută cursorul: unde sunt marile bogății ale subsolului, apoi câteva „puncte fierbinți” cu conflicte. Atinge o țară.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public). Doar câteva exemple, din manual; lista nu e completă.</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+import { colorat, fisa } from '../africa.js';
+const AF = colorat('af', 'disp');
+const X = (o) => ({ ...AF, ...o });
+const RES = {
+  'republica-democratica-congo': 'coltan (din care se scot niobiul și tantalul din telefoane), cobalt, cupru, diamante, aur',
+  rwanda: 'coltan', botswana: 'diamante', angola: 'diamante și petrol', zimbabwe: 'diamante', 'africa-de-sud': 'aur (cel mai mare zăcământ din lume), diamante, platină',
+  nigeria: 'petrol', libia: 'petrol', algeria: 'petrol și gaze naturale',
+};
+const CONF = { 'burkina-faso': 'atacuri asupra izvoarelor și instalațiilor de apă', 'republica-democratica-congo': 'conflicte îndelungate în est', etiopia: 'războaie interne, cu peste 100 000 de morți în 2023 (după manual)', mozambic: 'conflict în nord', 'sudanul-de-sud': 'război civil după independență', sudan: 'război început în 2023' };
+harta(document.getElementById('lab-af-prob'), {
+  date: '../harti/africa-politica.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta resurselor și conflictelor din Africa',
+  culori: { af: ['#e3d8b8', 'state'], disp: ['#e3d8b8', 'Sahara Occidentală (disputată)', '#efe6c8'], res: ['#2f6db5', 'resurse importante'], conf: ['#c1121f', 'conflicte recente'] },
+  cadre: [
+    { an: 'Bogăția subsolului', era: 'azi', c: X(Object.fromEntries(Object.keys(RES).map(i => [i, 'res']))),
+      text: 'Africa are resurse naturale bogate: <b>coltan</b> (R.D. Congo, Rwanda), <b>diamante</b> (Botswana, R.D. Congo, Angola, Zimbabwe), <b>aur</b> (Africa de Sud), <b>petrol</b> (Nigeria, Libia, Algeria). Cele mai multe se vând pe piața mondială.' },
+    { an: 'Puncte fierbinți', era: 'azi', c: X(Object.fromEntries(Object.keys(CONF).map(i => [i, 'conf']))),
+      text: 'În multe state au loc <b>conflicte</b> interne sau între state, cu milioane de victime. Câteva exemple: Burkina Faso, R.D. Congo, Etiopia, Mozambic, Sudanul de Sud, Sudan.' },
+  ],
+  info: (id, k) => { const t = k === 0 ? RES[id] : CONF[id]; return t ? fisa(id, (k === 0 ? 'Resurse: ' : 'Problemă: ') + t + '.') : fisa(id); },
+  provocari: [
+    { cadru: 0, q: 'Atinge țara cu cele mai mari rezerve de coltan, mineralul din care se scot metalele din telefoane.', ok: ['republica-democratica-congo'], e: 'R.D. Congo.' },
+    { cadru: 0, q: 'Atinge țara cu cel mai mare zăcământ de aur din lume.', ok: ['africa-de-sud'], e: 'Africa de Sud.' },
+    { cadru: 0, q: 'Atinge un mare producător de diamante din sudul Africii, vecin cu Africa de Sud.', ok: ['botswana', 'zimbabwe'], e: 'Botswana sau Zimbabwe.' },
+    { cadru: 1, q: 'Atinge țara din Africa de Vest în care au fost atacate izvoarele și instalațiile de apă.', ok: ['burkina-faso'], e: 'Burkina Faso: în 2023, circa 800 000 de oameni au rămas fără apă potabilă.' },
+  ],
+});
+</script>

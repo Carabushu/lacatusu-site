@@ -1,0 +1,138 @@
+slug: sahara
+titlu: "Studiu de caz: Sahara"
+eticheta: "Geografie · Unitatea 2 · Studiu de caz"
+intrebare: "Cum arăta Sahara pe vremea oamenilor care au pictat girafe pe stâncile ei?"
+intro: "Afli cum arată cel mai tipic deșert cald al lumii, cum trăiesc oamenii în el, ce bogății ascunde și de ce Sahelul, de la marginea lui, e amenințat de deșert."
+durata: cam 20 de minute
+descriere: "Deșertul Sahara – studiu de caz, geografie clasa a VII-a: relief (erguri, hamade, Tibesti), climă tropical-aridă, ueduri, șoturi, oaze, berberi, caravane, resurse, Sahelul și deșertificarea."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O stâncă pe care e pictată o girafă, lângă o dună de nisip">
+  <path d="M30 330 Q60 160 200 150 Q330 150 360 330Z" fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="3"/>
+  <g fill="#ffd166"><path d="M150 290 L156 250 L150 210 L168 160 L178 162 L166 212 L200 214 L214 252 L208 290 L200 290 L202 256 L170 256 L162 290Z"/><circle cx="174" cy="156" r="8"/></g>
+  <path d="M0 360 Q120 300 240 345 T400 340 V400 H0Z" fill="rgba(255,209,102,.45)"/>
+  <text x="290" y="200" fill="#fff" font-size="18" text-anchor="middle">pictură</text>
+  <text x="80" y="390" fill="#fff" font-size="18" text-anchor="middle">dună</text>
+  </svg>
+desen_note:
+  "pictură": "Pe stâncile din Sahara (de exemplu la Tassili n'Ajjer, în Algeria) s-au găsit picturi vechi de mii de ani cu girafe, elefanți și vite: atunci Sahara era verde."
+  "dună": "Dunele de nisip mișcătoare formează câmpuri întinse, numite erguri; pot ajunge la 500 m înălțime."
+ghiceste:
+  intrebare: "Dacă lași deoparte valea Nilului, câți oameni crezi că trăiesc în întreaga Sahara, care e cât Statele Unite?"
+  variante: "a) aproape nimeni, câteva mii · b) câteva milioane · c) peste 100 de milioane"
+  raspuns: |
+    **b) Câteva milioane.** Densitatea e sub 1 locuitor pe km², iar zone uriașe sunt complet nelocuite. Oamenii trăiesc doar unde găsesc apă: în oaze și unde iarba rară permite pășunatul.
+laborator_start: harta
+sectiuni:
+- id: natura
+  titlu: "Cel mai tipic deșert cald"
+  toc: Natura
+  md: |
+    [[lab harta]]
+
+    **Sahara** ocupă jumătatea nordică a Africii și e **cel mai tipic deșert cald** al lumii. Iată de ce:
+
+    :::cards
+    **Relief** un podiș cu **erguri** (dune) și **hamade** (platouri de piatră), întrerupt de munți vulcanici „insulari”: **Tibesti** (vârful **Emi Koussi**, 3 415 m, cel mai înalt din Sahara) și **Hoggar**.
+    **Climă** **tropicală aridă**: sub 150 mm de ploaie pe an, zile fierbinți și nopți reci.
+    **Ape** fără râuri permanente (afară de Nil); **ueduri** (cel mai mare, **Dra'a**, peste 1 000 km) și **șoturi** (cel mai mare, **El Djerid**, în Tunisia); unde apa subterană iese la suprafață apar **oazele**.
+    **Viață** plante foarte rare, cu tulpini și frunze mici, acoperite cu ceară, și rădăcini foarte lungi; animale puține: **dromaderul**, scorpionii.
+    :::
+
+    :::sortare Ce găsești în Sahara?
+    cutii: relief | ape | viețuitoare
+    - erg | 1 | Câmp de dune de nisip.
+    - hamadă | 1 | Platou acoperit cu pietre.
+    - Munții Tibesti | 1 | Munți vulcanici, cu vârful Emi Koussi.
+    - ued | 2 | Vale seacă, cu apă doar după ploi.
+    - șot | 2 | Lac sărat care seacă.
+    - oază | 2 | Loc cu apă subterană la suprafață.
+    - dromaderul | 3 | Animalul cel mai bine adaptat la deșert.
+    - scorpionul | 3 | Trăiește sub pietre, ferit de soare.
+    - palmierul curmal | 3 | Cultivat în oaze.
+    :::
+
+    [[mini]]
+- id: oameni
+  titlu: "Oameni, locuri, activități"
+  toc: Oamenii
+  md: |
+    Fără valea Nilului, în Sahara trăiesc doar **câteva milioane** de oameni, cu o densitate **sub 1 locuitor pe km²**. Cei mai mulți sunt **berberi**. Unde iarba rară permite pășunatul sau unde există apă sigură, trăiesc grupuri mici de păstori **nomazi**. **Comunități sedentare** (care stau pe loc) există doar în **oaze**, unde irigațiile permit culturi: mei, orz, grâu, legume, **curmali**, rodii.
+
+    **Dromaderul**, perfect adaptat la deșert, a fost secole la rând singurul „mijloc de transport” al triburilor arabo-berbere. Azi, **caravanele** și excursiile de tip safari pentru turiști au devenit o ocupație importantă.
+
+    Sahara e un spațiu al **contrastelor**: e foarte **fragmentată politic** (o împart multe state), are **resurse** în subsol (petrol, gaze, uraniu, fier, fosfați), dar nu are o rețea bună de drumuri și căi ferate: distanțele sunt uriașe, nisipul acoperă drumurile, apa și oamenii lipsesc.
+
+    :::rezolvat Exemplu rezolvat: densitatea în Sahara
+    Să presupunem că într-o regiune a Saharei de 900 000 km² trăiesc 450 000 de oameni. Care e densitatea?
+    - Densitatea = numărul de locuitori : suprafața.
+    - 450 000 : 900 000 = 0,5.
+    - Densitatea e de **0,5 locuitori pe km²**, adică un om la 2 km².
+    :::
+
+    :::randul Rândul tău: cel mai înalt vârf din Sahara
+    Vârful Emi Koussi are 3 415 m, iar vârful Moldoveanu 2 544 m. Cu câți metri e mai înalt Emi Koussi?
+    raspuns: 871 | m
+    indiciu: Scade înălțimea mai mică din cea mai mare.
+    rezolvare: 3 415 − 2 544 = **871 m**.
+    :::
+
+    [[mini]]
+- id: sahel
+  titlu: "Sahelul și deșertificarea"
+  toc: Sahelul
+  md: |
+    Sahara n-a fost mereu deșert. Pe stâncile ei (de exemplu la **Tassili n'Ajjer**, în Algeria) s-au găsit **picturi** vechi de mii de ani cu girafe, elefanți și vite. Atunci aici erau vegetație bogată, râuri și lacuri. Treptat, deșertul a cuprins regiunea, iar **deșertificarea** s-a accentuat în ultimele secole: în ultimul secol, suprafața Saharei a crescut cu circa **10%**.
+
+    :::test
+    **Manualul** spune că vegetația bogată a existat „cu milioane de ani în urmă” și că deșertificarea a început acum circa 10 000 de ani.
+    ---
+    Cercetătorii au arătat că Sahara a fost **verde** și mult mai aproape de noi: între circa **11 000 și 5 000 de ani în urmă**, când oamenii o locuiau și pictau animale pe stânci. Apoi clima s-a uscat și a apărut deșertul de azi.
+    :::
+
+    La sudul Saharei se află **Sahelul**, o zonă **semiaridă**, de trecere de la deșert la savană, destul de **populată**. Sahelul e azi una dintre cele mai **sărace** regiuni ale lumii, cu conflicte armate și probleme legate de drepturile omului. Ca să oprească înaintarea deșertului, statele Africii au pornit în 2007 proiectul **„Marele Zid Verde”**: o fâșie de copaci și terenuri refăcute de-a lungul Sahelului.
+
+    :::ro În România: dune de nisip
+    Și România are dune de nisip, mult mai mici: la **Hanu Conachi** (județul Galați) e o rezervație naturală cu dune, pe care cresc plante de nisip.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Sahara** e cel mai tipic deșert cald: podiș cu **erguri** și **hamade**, munți vulcanici (**Tibesti**, Emi Koussi 3 415 m)."
+- "Climă **tropicală aridă**, fără râuri permanente: **ueduri**, **șoturi** și **oaze**."
+- "Plante rare, cu frunze mici și rădăcini lungi; animale: **dromaderul**, scorpionii."
+- "Câteva milioane de oameni, mai ales **berberi**; densitate sub 1 loc./km²; sedentari doar în **oaze**."
+- "Resurse: **petrol**, gaze, uraniu, fier; puține drumuri; teritoriu fragmentat politic."
+- "La sud, **Sahelul** (zonă semiaridă, săracă) e amenințat de **deșertificare**."
+greseli:
+- ["În Sahara nu trăiește nimeni.", "Trăiesc câteva milioane de oameni, nomazi sau în oaze."]
+- ["Sahelul e partea cea mai uscată a Saharei.", "Sahelul e zona semiaridă de la sudul Saharei, trecerea spre savană."]
+- ["Sahara a fost mereu deșert.", "Acum câteva mii de ani a fost verde, cu lacuri și animale de savană."]
+glosar:
+- [deșertificare, "transformarea unei regiuni în deșert, din cauza secetei și a omului"]
+- [Sahel, "zona semiaridă de la sudul Saharei, între deșert și savană"]
+- [sedentar, "care locuiește mereu în același loc"]
+- [caravană, "șir de cămile cu mărfuri și oameni care traversează deșertul"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 2, Studiu de caz: Sahara."
+- "[African humid period](https://en.wikipedia.org/wiki/African_humid_period) (Wikipedia): Sahara verde acum circa 14 500–5 000 de ani."
+- "[Tassili n'Ajjer](https://whc.unesco.org/en/list/179/) (UNESCO): picturi rupestre cu animale."
+- "[The Sahara Desert has grown 10 percent since 1920](https://www.nationalgeographic.com/science/article/sahara-desert-expanding-10-percent-climate-change) (National Geographic, 2018)."
+- "[Great Green Wall](https://www.unccd.int/our-work/ggwi) (Convenția ONU pentru combaterea deșertificării): proiect lansat în 2007."
+- "[Dunele de nisip de la Hanu Conachi](https://ro.wikipedia.org/wiki/Dunele_de_nisip_de_la_Hanu_Conachi) (Wikipedia): rezervație naturală, județul Galați."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [africa-probleme.html, "Lecția anterioară: Problemele Africii"]
+- [egipt.html, "Lecția următoare: Egipt (studiu de caz)"]
+intrebari:
+- {id: "af9-m1", at: natura, sec: natura, t: mcq, q: "Ce climă are Sahara?", o: ["tropicală aridă", "ecuatorială umedă", "mediteraneană"], a: 0, e: "Sub 150 mm de ploaie pe an, zile fierbinți și nopți reci."}
+- {id: "af9-m2", at: natura, sec: natura, t: tf, q: "Cel mai înalt vârf din Sahara, Emi Koussi, se află în Munții Tibesti.", a: true, e: "Are 3 415 m."}
+- {id: "af9-m3", at: oameni, sec: oameni, t: mcq, q: "Unde trăiesc comunitățile sedentare din Sahara?", o: ["pe dune", "pe hamade", "în oaze"], a: 2, e: "Doar în oaze apa permite agricultura."}
+- {id: "af9-m4", at: oameni, sec: oameni, t: tf, q: "Sahara are o rețea densă de căi ferate.", a: false, e: "Fals: distanțele, nisipul și lipsa apei fac drumurile greu de construit."}
+- {id: "af9-m5", at: sahel, sec: sahel, t: mcq, q: "Ce este Sahelul?", o: ["un lanț de munți vulcanici din Sahara", "zona semiaridă de la sudul Saharei", "un fluviu"], a: 1, e: "Face trecerea de la deșert la savană."}
+- {id: "af9-1", at: final, sec: natura, t: match, q: "Potrivește elementul din Sahara cu exemplul.", pairs: [["cel mai mare ued", "Dra'a"], ["cel mai mare șot", "El Djerid"], ["cel mai înalt vârf", "Emi Koussi"]], e: "Recordurile Saharei."}
+- {id: "af9-2", at: final, sec: oameni, t: mcq, q: "Ce popor trăiește mai ales în Sahara?", o: ["bantu", "berberii", "pigmeii", "boșimanii"], a: 1, e: "Majoritatea locuitorilor Saharei sunt berberi; tuaregii sunt berberi nomazi."}
+- {id: "af9-3", at: final, sec: natura, t: tf, q: "Plantele din Sahara au frunze mari și rădăcini scurte.", a: false, e: "Fals: au frunze mici, acoperite cu ceară, și rădăcini foarte lungi, ca să ajungă la apă și să piardă puțină."}
+- {id: "af9-4", at: final, sec: oameni, t: mcq, q: "Ce resursă se găsește în subsolul Saharei?", o: ["petrol", "cărbune de pădure", "lemn", "turbă"], a: 0, e: "Petrol și gaze naturale (Libia, Algeria), uraniu (Niger), fier (Mauritania)."}
+- {id: "af9-5", at: final, sec: sahel, t: fill, q: "Transformarea unei regiuni în deșert se numește ___; zona semiaridă de la sudul Saharei se numește ___.", a: ["deșertificare", "Sahel"], o: ["deșertificare", "eroziune", "Sahel", "Magreb"], e: "Sahelul e amenințat de deșertificare."}
+- {id: "af9-6", at: final, sec: oameni, t: tf, q: "Dromaderul e animalul cel mai bine adaptat la viața în deșert și a fost folosit pentru caravane.", a: true, e: "Poate rezista mult fără apă și merge ușor pe nisip."}
+- {id: "af9-7", at: final, sec: oameni, t: num, q: "O regiune din Sahara are 600 000 km² și 300 000 de locuitori. Câți km² revin, în medie, unui singur locuitor?", a: 2, e: "600 000 : 300 000 = 2 km² pentru fiecare om; densitatea e de doar 0,5 locuitori pe km²."}

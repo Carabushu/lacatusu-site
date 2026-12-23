@@ -1,0 +1,167 @@
+slug: egipt
+titlu: "Studiu de caz: Egipt"
+eticheta: "Geografie · Unitatea 2 · Studiu de caz"
+intrebare: "Cum poate o țară care e aproape toată deșert să hrănească peste 110 milioane de oameni?"
+intro: "Afli cum arată Egiptul, de ce i se spune „un dar al Nilului”, unde trăiesc egiptenii și din ce trăiesc."
+durata: cam 20 de minute
+descriere: "Egipt – studiu de caz, geografie clasa a VII-a: Deșertul Libiei, Qattara, Sinai, Nilul, lacul Nasser, Cairo, Alexandria, Giza, Canalul Suez, populația și economia."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O piramidă în deșert, lângă un fluviu cu maluri verzi">
+  <path d="M0 300 Q140 260 260 300 T400 290 V400 H0Z" fill="rgba(255,209,102,.35)"/>
+  <path d="M90 270 L180 130 L270 270Z" fill="#ffd166" stroke="#fff" stroke-width="3"/>
+  <path d="M180 130 L270 270 L215 270Z" fill="rgba(0,0,0,.12)"/>
+  <path d="M330 0 C300 120 360 200 320 300 S300 380 320 400" fill="none" stroke="#7ecbff" stroke-width="16"/>
+  <path d="M308 0 C278 120 338 200 298 300 S278 380 298 400" fill="none" stroke="#7ed957" stroke-width="7"/>
+  <path d="M352 0 C322 120 382 200 342 300 S322 380 342 400" fill="none" stroke="#7ed957" stroke-width="7"/>
+  <text x="250" y="60" fill="#fff" font-size="18" text-anchor="middle">Nil</text>
+  <text x="110" y="360" fill="#fff" font-size="18" text-anchor="middle">deșert</text>
+  <text x="180" y="300" fill="#fff" font-size="18" text-anchor="middle">Giza</text>
+  </svg>
+desen_note:
+  "Nil": "Cel mai lung fluviu al Terrei; străbate Egiptul de la sud la nord, fără niciun afluent. Malurile lui irigate sunt verzi."
+  "deșert": "Aproape tot Egiptul e un podiș deșertic, parte din Sahara de Est."
+  "Giza": "Oraș lângă Cairo, unde se află Marile Piramide, singura dintre cele șapte minuni ale lumii antice păstrată până azi, și Sfinxul."
+ghiceste:
+  intrebare: "Ce parte din egipteni crezi că trăiesc pe valea și în delta Nilului, deși ele ocupă doar 4% din țară?"
+  variante: "a) circa 90% · b) circa 50% · c) circa 25%"
+  raspuns: |
+    **a) Circa 90%.** Aproape toți egiptenii stau pe fâșia verde din jurul Nilului, unde densitatea trece de 1 500 de locuitori pe km². Restul țării e deșert, aproape gol.
+laborator_start: harta
+sectiuni:
+- id: natura
+  titlu: "Un deșert tăiat de un fluviu"
+  toc: Natura
+  md: |
+    [[lab harta]]
+
+    **Egiptul** se află în nord-estul Africii și ocupă și **Peninsula Sinai**, care ține de Asia. Are ieșire la **Marea Mediterană** și la **Marea Roșie**.
+
+    :::cards
+    **Relief** un podiș deșertic (o parte din Sahara de Est), împărțit de valea Nilului. La vest: **Deșertul Libiei**, cu hamade, erguri și depresiuni sub nivelul mării (**Qattara**, −133 m, cu oaze). La est: **Deșertul de Est** (Arabic), stâncos, cu munți spre Marea Roșie, și **Deșertul Nubiei**, spre sud.
+    **Vârful** cele mai mari înălțimi sunt în Sinai: **Muntele Sfânta Ecaterina** (2 637 m).
+    **Climă** **tropical-aridă** (deșertică) aproape peste tot; doar țărmul de nord are climă **mediteraneană**.
+    **Vegetație** săracă, cu plante adaptate la uscăciune; în nord, plante mediteraneene.
+    :::
+
+    :::sortare Unde se află?
+    cutii: lângă Nil | pe Canalul Suez | departe de Nil
+    - Cairo | 1 | Capitala, pe malul drept al Nilului, înainte de deltă.
+    - Giza | 1 | Lângă Cairo, cu piramidele.
+    - Assuan | 1 | Barajul de pe Nil, cu lacul Nasser.
+    - Port Said | 2 | La intrarea canalului din Marea Mediterană.
+    - Ismailia | 2 | La mijlocul canalului.
+    - Suez | 2 | La ieșirea canalului în Marea Roșie.
+    - oaza Siwa | 3 | În Deșertul Libiei.
+    - depresiunea Qattara | 3 | În Deșertul Libiei, sub nivelul mării.
+    - Muntele Sfânta Ecaterina | 3 | În Peninsula Sinai.
+    :::
+
+    [[mini]]
+- id: nilul
+  titlu: "„Un dar al Nilului”"
+  toc: Nilul
+  md: |
+    **Nilul** (în arabă *Bahr el-Nil*) e cel mai lung fluviu al Terrei. Trece prin Egipt de la sud la nord **fără niciun afluent**: toată apa vine de departe, din Africa de Est. Deși **valea și delta Nilului** ocupă doar **4%** din țară, ele sunt singurele regiuni agricole. Apa fluviului e folosită pentru:
+
+    - **irigații** (fără ele, în Egipt nu se poate face agricultură);
+    - **energie electrică**: barajul de la **Assuan** a format în spatele lui **lacul Nasser**, un lac de acumulare (mai mult de 80% din el e în Egipt);
+    - **navigație**.
+
+    Acum aproape 2 500 de ani, istoricul grec **Herodot** spunea că Egiptul e **„un dar al Nilului”**. Avea dreptate: fără fluviu, țara ar fi doar deșert. Nilul aduce apă și, înainte de baraj, aducea în fiecare an mâl fertil pe câmpuri.
+
+    :::rezolvat Exemplu rezolvat: cât de aglomerată e valea Nilului?
+    Egiptul are cam 1 000 000 km² și cam 112 milioane de locuitori. Valea și delta ocupă 4% din suprafață și adăpostesc 90% din oameni. Ce densitate are, aproximativ, valea cu delta?
+    - Suprafața văii cu delta: 4% din 1 000 000 km² = **40 000 km²**.
+    - Oamenii de acolo: 90% din 112 milioane ≈ **100 de milioane** (rotunjit).
+    - Densitatea = locuitori : suprafață = 100 000 000 : 40 000 = **2 500 loc./km²**.
+    Asta e de peste 20 de ori media țării (cam 113 loc./km²) și se potrivește cu ce spune manualul: peste 1 500 loc./km².
+    :::
+
+    [[mini]]
+- id: oameni
+  titlu: "Egiptenii și orașele lor"
+  toc: Oamenii
+  md: |
+    Egiptul e a **treia țară din Africa după populație** (112,87 milioane), iar numărul locuitorilor continuă să crească. Doar cam **14%** din țară e locuită, dar se construiesc așezări noi în deșert. Cei mai mulți oameni trăiesc la **sat** (doar 44% la oraș). Populația e foarte **omogenă**: peste 99% sunt **egipteni**, vorbesc **arabă** și sunt mai ales **musulmani**; există și o minoritate creștină, **copții**. În Sinai trăiesc **beduini**.
+
+    Orașele sunt puține și mici, cu două excepții (singurele cu peste un milion de locuitori):
+
+    :::cards
+    **Cairo** capitala, **cea mai mare metropolă a Africii**, pe malul drept al Nilului; „orașul celor 1 000 de minarete”, cu una dintre cele mai vechi universități din lume (**Al-Azhar**).
+    **Alexandria** cel mai cunoscut port; aici au fost **Farul**, una dintre cele șapte minuni ale lumii antice, și marea **Bibliotecă** a Antichității.
+    **Giza** lângă Cairo: **Marile Piramide** (singura minune antică păstrată) și **Sfinxul**, statuia cu trup de leu și cap de om.
+    **Port Said, Ismailia, Suez** orașele de pe **Canalul Suez**.
+    :::
+
+    [[mini]]
+- id: economia
+  titlu: "Din ce trăiesc egiptenii"
+  toc: Economia
+  md: |
+    Egiptul are **gaze naturale**, **petrol** și **sare** și e una dintre țările mai dezvoltate ale Africii. Totuși, de peste zece ani, schimbările politice și atentatele i-au slăbit economia, iar nivelul de trai e încă **scăzut**.
+
+    :::cards
+    **Industria** metalurgie, **textile** și confecții, medicamente, chimicale, mașini, electrocasnice; mare producător de **ciment**.
+    **Agricultura** doar cu **irigații**; pentru export: **bumbac**, legume, curmale, citrice, orez. Cerealele nu ajung pentru toată țara.
+    **Transporturile** drumurile și căile ferate sunt mai ales în valea Nilului; foarte important e **Canalul Suez**, care leagă Marea Mediterană de Marea Roșie.
+    **Turismul** foarte dezvoltat: piramide, temple, plajele Mării Roșii.
+    :::
+
+    :::test
+    **Manualul** spune că Canalul Suez are **161 km** și că e cel mai lung canal maritim, cu cel mai mare trafic de mărfuri de pe Glob.
+    ---
+    La deschidere (1869), canalul avea circa 164 km. După lărgiri și canale noi, Autoritatea Canalului Suez dă azi o lungime de circa **193 km**.
+    :::
+
+    :::randul Rândul tău: de la cel mai jos la cel mai înalt
+    Depresiunea Qattara coboară la −133 m, iar Muntele Sfânta Ecaterina are 2 637 m. Câți metri sunt între punctul cel mai jos și cel mai înalt dintre ele?
+    raspuns: 2 770 | m
+    indiciu: De la −133 m urci întâi 133 m până la nivelul mării, apoi încă 2 637 m.
+    rezolvare: 133 + 2 637 = **2 770 m**.
+    :::
+
+    :::ro În România: o altă deltă
+    Și România are o deltă mare: **Delta Dunării**, înscrisă din 1991 în patrimoniul mondial UNESCO. Spre deosebire de Delta Nilului, plină de câmpuri și sate, Delta Dunării e mai ales o zonă de bălți, stuf și păsări, ocrotită ca rezervație a biosferei.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Egiptul e în nord-estul Africii și ocupă și **Peninsula Sinai** (Asia); iese la Mediterană și la Marea Roșie."
+- "Relief: podiș deșertic tăiat de Nil: **Deșertul Libiei** (cu **Qattara**, −133 m), Deșertul de Est și al Nubiei; vârf: **Sfânta Ecaterina** (2 637 m)."
+- "Climă **tropical-aridă**; doar țărmul de nord e mediteranean."
+- "**Nilul** trece fără afluenți; valea și delta (4% din țară) dau irigații, energie (**Assuan**, lacul **Nasser**) și navigație."
+- "Circa **90%** din egipteni trăiesc pe valea și în delta Nilului; capitala **Cairo** e cea mai mare metropolă a Africii."
+- "Economie: gaze, petrol, **bumbac**, ciment, turism și **Canalul Suez**."
+greseli:
+- ["Nilul are mulți afluenți în Egipt.", "În Egipt Nilul nu primește niciun afluent."]
+- ["Egiptenii sunt răspândiți egal pe tot teritoriul.", "Circa 90% trăiesc pe valea și în delta Nilului, pe doar 4% din țară."]
+- ["Lacul Nasser e un lac natural.", "E un lac de acumulare, format în spatele barajului de la Assuan."]
+glosar:
+- [lac de acumulare, "lac făcut de om în spatele unui baraj"]
+- [irigație, "aducerea apei pe câmpuri prin canale sau conducte"]
+- [depresiune, "formă de relief mai joasă decât ținuturile din jur"]
+- [copți, "creștinii din Egipt"]
+- [beduin, "arab nomad din deșert"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 2, Studiu de caz: Egipt."
+- "[Suez Canal](https://en.wikipedia.org/wiki/Suez_Canal) (Wikipedia): 164 km la deschidere, circa 193 km azi."
+- "[Herodotus on Egypt, „the gift of the river”](https://en.wikipedia.org/wiki/Herodotus) (Wikipedia)."
+- "[Danube Delta](https://whc.unesco.org/en/list/588/) (UNESCO, patrimoniu mondial din 1991)."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [sahara.html, "Lecția anterioară: Sahara (studiu de caz)"]
+- [rd-congo.html, "Lecția următoare: R.D. Congo (studiu de caz)"]
+intrebari:
+- {id: "afe-m1", at: natura, sec: natura, t: mcq, q: "În ce parte a Egiptului se află cel mai înalt vârf, Muntele Sfânta Ecaterina?", o: ["în Deșertul Libiei", "în Delta Nilului", "în Peninsula Sinai"], a: 2, e: "Sfânta Ecaterina (2 637 m) e în Sinai, partea asiatică a Egiptului."}
+- {id: "afe-m2", at: natura, sec: natura, t: tf, q: "Depresiunea Qattara coboară sub nivelul mării.", a: true, e: "Ajunge la −133 m, în Deșertul Libiei."}
+- {id: "afe-m3", at: nilul, sec: nilul, t: mcq, q: "Ce lac s-a format în spatele barajului de la Assuan?", o: ["lacul Victoria", "lacul Nasser", "lacul Ciad"], a: 1, e: "Lacul Nasser e un lac de acumulare."}
+- {id: "afe-m4", at: oameni, sec: oameni, t: tf, q: "Cairo este cea mai mare metropolă a Africii.", a: true, e: "Capitala Egiptului e cel mai mare oraș al continentului."}
+- {id: "afe-m5", at: economia, sec: economia, t: mcq, q: "Ce cultură agricolă exportă Egiptul?", o: ["cafea", "cacao", "bumbac"], a: 2, e: "Bumbacul, alături de legume, curmale, citrice și orez."}
+- {id: "afe-1", at: final, sec: natura, t: mcq, q: "Ce climă are cea mai mare parte a Egiptului?", o: ["tropical-aridă", "mediteraneană", "ecuatorială", "subecuatorială"], a: 0, e: "Clima mediteraneană e doar pe țărmul de nord."}
+- {id: "afe-2", at: final, sec: nilul, t: tf, q: "În Egipt, Nilul primește mulți afluenți.", a: false, e: "Fals: Nilul străbate Egiptul fără niciun afluent."}
+- {id: "afe-3", at: final, sec: oameni, t: match, q: "Potrivește orașul cu ce îl face cunoscut.", pairs: [["Cairo", "capitala, cu universitatea Al-Azhar"], ["Alexandria", "cel mai cunoscut port, cu vechiul Far"], ["Giza", "Marile Piramide și Sfinxul"], ["Port Said", "intrarea în Canalul Suez"]], e: "Cele mai cunoscute orașe ale Egiptului."}
+- {id: "afe-4", at: final, sec: nilul, t: fill, q: "Herodot spunea că Egiptul e „un dar al ___”; în spatele barajului de la Assuan se află lacul ___.", a: ["Nilului", "Nasser"], o: ["Nilului", "Deșertului", "Nasser", "Victoria"], e: "Fără Nil, Egiptul ar fi doar deșert."}
+- {id: "afe-5", at: final, sec: nilul, t: num, q: "Ce procent din teritoriul Egiptului ocupă valea și delta Nilului?", a: 4, e: "Doar 4%, dar aici trăiesc circa 90% din egipteni."}
+- {id: "afe-6", at: final, sec: oameni, t: mcq, q: "Cum se numesc creștinii din Egipt?", o: ["copții", "beduinii", "berberii", "tuaregii"], a: 0, e: "Copții sunt minoritatea creștină; majoritatea egiptenilor sunt musulmani."}
+- {id: "afe-7", at: final, sec: economia, t: tf, q: "Canalul Suez leagă Marea Mediterană de Marea Roșie.", a: true, e: "Între Port Said și Suez."}
+- {id: "afe-8", at: final, sec: natura, t: mcq, q: "Ce deșert se află la vest de Nil?", o: ["Deșertul de Est", "Deșertul Libiei", "Deșertul Nubiei", "Deșertul Namib"], a: 1, e: "Deșertul Libiei, cu depresiunea Qattara și oaza Siwa."}

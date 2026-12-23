@@ -1,0 +1,100 @@
+slug: africa-cadrul-natural
+titlu: "Recapitulare: Africa, cadrul natural"
+eticheta: "Geografie · Unitatea 2 · Recapitulare (lecțiile 1–3)"
+intrebare: "Poți desena Africa din memorie, cu munții, deșerturile și fluviile ei?"
+intro: "Aici strângi tot ce ai învățat despre poziția, relieful, apele, clima și viețuitoarele Africii, exersezi pe hartă și vezi cum arată un subiect de test."
+durata: cam 20 de minute
+descriere: "Recapitulare geografie clasa a VII-a, Africa, cadrul natural: poziție, relief, fluvii, lacuri, climă, zone biogeografice; hartă interactivă și model de test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Conturul Africii, cu un munte, un soare și un val de apă">
+  <path d="M100 165L81 169L74 166L59 155L54 144L46 138L48 135L40 132L40 128L42 129L46 128L42 128L37 122L43 110L43 98L39 95L44 81L57 63L71 55L74 42L90 27L94 30L106 31L120 24L157 21L163 23L160 37L181 43L183 47L198 52L202 50L203 44L209 40L242 50L251 46L265 48L268 56L265 64L257 54L257 56L272 81L271 85L276 89L279 104L284 107L288 119L305 133L301 137L312 142L340 135L340 142L325 168L291 200L287 209L285 216L288 220L289 233L293 236L294 255L290 262L267 277L270 297L258 304L257 316L237 337L202 345L195 342L194 331L180 307L178 289L166 269L166 259L175 238L168 216L172 215L168 214L152 191L158 187L155 186L157 170L151 166L141 169L138 163L131 159L105 167L100 165Z" fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M245 215 L262 185 L279 215Z" fill="#fff"/><path d="M256 196 L262 185 L268 196Z" fill="#8ecae6"/>
+  <circle cx="130" cy="80" r="20" fill="#ffd166"/>
+  <path d="M175 40 C185 80 190 110 200 130" fill="none" stroke="#8ecae6" stroke-width="6"/>
+  <text x="300" y="235" fill="#fff" font-size="17">5 895 m</text>
+  </svg>
+desen_note:
+  "5 895 m": "Altitudinea vulcanului Kilimanjaro, cel mai înalt munte al Africii."
+ghiceste:
+  intrebare: "Care dintre aceste trei elemente nu se află în Africa?"
+  variante: "a) Podișul Etiopiei · b) Lacul Tanganyika · c) Munții Himalaya"
+  raspuns: |
+    **c) Munții Himalaya** sunt în Asia. Podișul Etiopiei e cel mai înalt podiș al Africii, iar Tanganyika e cel mai adânc lac al ei. Verifică-te pe harta de mai jos.
+laborator_start: harta
+sectiuni:
+- id: harta
+  titlu: "Exersează pe hartă"
+  toc: Pe hartă
+  md: |
+    [[lab harta]]
+
+    [[mini]]
+- id: notiuni
+  titlu: "Tabelul noțiunilor"
+  toc: Noțiuni
+  md: |
+    | Lecția | Ce trebuie să știi | Termeni |
+    |---|---|---|
+    | [Poziția geografică](africa-pozitia.html) | al doilea continent, în toate cele 4 emisfere, simetric față de Ecuator; puncte extreme; ape, strâmtori; insule | **simetrie latitudinală**, Gibraltar, Bab el-Mandeb, Canalul Suez, Madagascar (insulă continentală) |
+    | [Relieful](africa-relieful.html) | podișuri dominante; munți vulcanici, de încrețire, din mișcări pe verticală; deșerturi; riftul | **scut**, **Gondwana**, **erg**, **hamadă**, **oază**, **rift**; Kilimanjaro 5 895 m |
+    | [Hidrografia, clima, biogeografia](africa-ape-clima.html) | fluvii spre 3 direcții; lacuri tectonice; climele simetrice; zonele de vegetație | **areic**, **endoreic**, **ued**, **șot**, **alizee**, **calm ecuatorial**, **savană** |
+
+    Trei recorduri de știut: **Nilul**, cel mai lung fluviu; **Congo**, cel mai mare bazin și debit; **Tanganyika**, cel mai adânc și cel mai vechi lac. Cea mai întinsă insulă: **Madagascar**. Cei mai înalți munți: **Kilimanjaro**.
+
+    [[mini]]
+- id: evaluare
+  titlu: "Cum arată testul"
+  toc: Testul
+  md: |
+    Testul din manual are patru subiecte: **alegere** (un singur răspuns corect), **completare**, **harta** (numești unități de relief, fluvii, tipuri de climă marcate cu litere și cifre) și **„scrie numele”** (recorduri).
+
+    :::rezolvat Exemplu rezolvat: un subiect cu harta
+    Pe o hartă e marcat cu cifra 1 un fluviu care izvorăște lângă Ecuator, curge spre nord prin deșert și se varsă în Marea Mediterană. Numește fluviul și formațiunea vegetală din regiunea de unde își adună apele.
+    - Fluviul care curge **de la sud la nord** și ajunge în **Marea Mediterană** e **Nilul**.
+    - Își adună apele din jurul **lacului Victoria** și din Podișul Etiopiei, regiuni ploioase, aproape de Ecuator.
+    - Acolo, clima ecuatorială și subecuatorială dă **pădurea ecuatorială** și **savana**. Răspuns: **Nilul**; **savana** (și pădurea ecuatorială).
+    :::
+
+    :::randul Rândul tău: un record
+    Cum se numește deșertul din sudul Africii format pe țărmul Atlanticului, din cauza curentului rece al Benguelei?
+    raspuns: Namib / Deșertul Namib
+    indiciu: Nu e Kalahari, care e în interior, într-o depresiune.
+    rezolvare: **Deșertul Namib**.
+    :::
+
+    Exersează cu [testele recapitulative ale unității](teste-u2.html) (cu notă), după ce termini și lecțiile despre populație și state.
+
+    [[mini]]
+pe_scurt:
+- "Africa: al doilea continent, în toate cele 4 emisfere, cu **simetrie latitudinală** față de **Ecuator**."
+- "Relief: **podișuri** dominante (cel mai înalt, al **Etiopiei**), depresiuni (Congo, Ciad, Niger), munți puțini."
+- "Munți **vulcanici** (Kilimanjaro, Kenya, Camerun), de **încrețire** (Atlas, Capului) și Munții Scorpiei; **Marele Rift**."
+- "Ape: **Nil** (cel mai lung), **Congo** (cel mai mare bazin), lacuri **tectonice**; regiuni **areice** și **endoreice**."
+- "Clime simetrice: **ecuatorială**, **subecuatorială**, tropicală **aridă**, mediteraneană; zone: pădure, **savană**, deșert."
+greseli:
+- ["Nilul are cel mai mare bazin din Africa.", "Nilul e cel mai lung; cel mai mare bazin și debit le are Congo."]
+- ["Munții Atlas sunt vulcanici.", "Atlas și Munții Capului sunt de încrețire; vulcanici sunt Kilimanjaro, Kenya, Camerun."]
+- ["Clima subecuatorială are ploi tot anul.", "Are un anotimp ploios și unul secetos."]
+glosar:
+- [simetrie latitudinală, "așezarea Africii aproape la fel de o parte și de alta a Ecuatorului"]
+- [rift, "șanț lung format prin ruperea scoarței"]
+- [regiune endoreică, "regiune ale cărei râuri nu ajung la ocean"]
+- [savană, "zonă cu ierburi înalte și arbori rari, cu un anotimp ploios și unul secetos"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 2, Recapitulare și autoevaluare (lecțiile 1–3)."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [africa-ape-clima.html, "Lecția anterioară: Hidrografia, clima și biogeografia"]
+- [africa-harta-politica.html, "Lecția următoare: Harta politică"]
+intrebari:
+- {id: "af4-m1", at: harta, sec: harta, t: mcq, q: "Unde se află cei mai mulți vulcani ai Africii?", o: ["în Munții Atlas", "de-a lungul Marelui Rift", "în Depresiunea Congo"], a: 1, e: "Kilimanjaro, Kenya, Nyiragongo sunt în zona riftului."}
+- {id: "af4-m2", at: notiuni, sec: notiuni, t: tf, q: "Madagascar este cea mai întinsă insulă a Africii.", a: true, e: "Și a patra insulă a lumii."}
+- {id: "af4-m3", at: notiuni, sec: notiuni, t: mcq, q: "Cel mai vechi și cel mai adânc lac african este:", o: ["Victoria", "Ciad", "Tanganyika"], a: 2, e: "Tanganyika are 1 470 m adâncime."}
+- {id: "af4-m4", at: evaluare, sec: evaluare, t: mcq, q: "Ce fluviu curge de la sud la nord și se varsă în Marea Mediterană?", o: ["Nil", "Congo", "Niger"], a: 0, e: "Nilul."}
+- {id: "af4-1", at: final, sec: notiuni, t: mcq, q: "Câmpia Somaliei se află în zona litorală mărginită de:", o: ["Marea Mediterană", "Marea Roșie", "Oceanul Atlantic", "Oceanul Indian"], a: 3, e: "Peninsula Somalia e la Oceanul Indian."}
+- {id: "af4-2", at: final, sec: notiuni, t: fill, q: "Africa se separă de Europa prin Strâmtoarea ___, iar aproape tot teritoriul ei este în zona de climă ___.", a: ["Gibraltar", "caldă"], o: ["Gibraltar", "Bab el-Mandeb", "caldă", "temperată"], e: "Gibraltar desparte Africa de Europa; Africa e aproape toată între tropice."}
+- {id: "af4-3", at: final, sec: harta, t: mcq, q: "Ce fluviu formează o deltă interioară cu mult înainte de vărsare și se varsă în Golful Guineei?", o: ["Zambezi", "Niger", "Orange", "Nil"], a: 1, e: "Nigerul face delta interioară în marginea Saharei."}
+- {id: "af4-4", at: final, sec: notiuni, t: tf, q: "În Africa s-au format prin vulcanism Munții Capului.", a: false, e: "Fals: Munții Capului sunt de încrețire; vulcanici sunt Kilimanjaro, Kenya, Camerun."}
+- {id: "af4-5", at: final, sec: notiuni, t: match, q: "Potrivește recordul cu elementul.", pairs: [["cel mai lung fluviu", "Nil"], ["cei mai înalți munți", "Kilimanjaro"], ["cea mai întinsă insulă", "Madagascar"], ["cel mai întins lac", "Victoria"]], e: "Recordurile Africii, cerute des la test."}
+- {id: "af4-6", at: final, sec: harta, t: mcq, q: "Ce formațiune vegetală e specifică regiunilor cu climă subecuatorială?", o: ["pădurea ecuatorială", "savana", "vegetația mediteraneană", "tundra"], a: 1, e: "Savana, cu ierburi înalte și arbori rari."}
+- {id: "af4-7", at: final, sec: notiuni, t: tf, q: "Cea mai importantă paralelă care traversează Africa este Ecuatorul.", a: true, e: "De aici simetria latitudinală a continentului."}

@@ -1,0 +1,124 @@
+slug: africa-probleme
+titlu: "Studiu de caz: problemele Africii în lumea contemporană"
+eticheta: "Geografie · Unitatea 2 · Studiu de caz"
+intrebare: "Cum poate un continent cu aur, diamante și petrol să aibă cele mai sărace țări ale lumii?"
+intro: "Afli de ce apa e o problemă pentru sute de milioane de africani, cum se leagă bogăția subsolului de sărăcie și ce urmări au conflictele și bolile."
+durata: cam 20 de minute
+descriere: "Problemele Africii – studiu de caz, geografie clasa a VII-a: lipsa apei potabile, resurse bogate și sărăcie (coltan, diamante, aur), conflicte, malaria, educația."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un diamant strălucitor deasupra și un castron gol dedesubt">
+  <path d="M140 90 H260 L300 140 L200 250 L100 140Z" fill="rgba(142,202,230,.85)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M100 140 H300 M140 90 L170 140 L200 250 L230 140 L260 90" fill="none" stroke="#fff" stroke-width="2"/>
+  <path d="M120 300 H280 Q270 360 200 360 Q130 360 120 300Z" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="3"/>
+  <text x="320" y="90" fill="#fff" font-size="18" text-anchor="middle">diamante</text>
+  <text x="320" y="340" fill="#fff" font-size="18" text-anchor="middle">foamete</text>
+  </svg>
+desen_note:
+  "diamante": "Botswana, R.D. Congo, Angola și Zimbabwe sunt printre marii producători de diamante ai lumii."
+  "foamete": "Sute de milioane de africani sunt afectați de foamete și de malnutriție, deși continentul are resurse bogate."
+ghiceste:
+  intrebare: "În telefonul tău sunt câteva micrograme dintr-un metal scos dintr-un mineral care vine mai ales din Africa Centrală. Care e mineralul?"
+  variante: "a) cuarțul din nisip · b) coltanul · c) bauxita"
+  raspuns: |
+    **b) Coltanul**, din care se scot **niobiul** și **tantalul**, folosite în telefoane și în alte aparate electronice. Mare parte din el vine din **R.D. Congo** și **Rwanda**, unde se extrage adesea în condiții foarte grele.
+laborator_start: harta
+sectiuni:
+- id: apa
+  titlu: "Resurse de apă insuficiente"
+  toc: Apa
+  md: |
+    [[lab harta]]
+
+    Africa are **18%** din oamenii lumii, dar doar cam **9%** din apa dulce. Apa de suprafață e repartizată inegal, iar cea subterană e adesea la mare adâncime. Mai mult de **o treime** din africani nu au acces la **apă potabilă**, mai ales cei de la sate. În medie, **femeile și copiii** de la sate merg cam **6 km** până la o sursă de apă.
+
+    De ce contează: apa murdară răspândește **bolile**, iar timpul pierdut cu căratul apei înseamnă mai puțină școală și mai puțină muncă. Lipsa apei afectează și **agricultura**, cel mai important sector economic al multor țări africane.
+
+    :::rezolvat Exemplu rezolvat: drumul până la apă
+    Un copil merge 6 km până la fântână și 6 km înapoi, cu 4 km pe oră. Cât timp petrece pe drum într-o zi?
+    - Distanța totală: 6 km + 6 km = 12 km.
+    - Timpul = distanța : viteza = 12 : 4 = 3 ore.
+    - Copilul pierde **3 ore pe zi** doar ca să aducă apă.
+    :::
+
+    :::randul Rândul tău: într-o săptămână
+    Dacă merge după apă în fiecare zi, 3 ore pe zi, câte ore petrece pe drum într-o săptămână?
+    raspuns: 21 | ore
+    indiciu: O săptămână are 7 zile.
+    rezolvare: 3 ore × 7 zile = **21 de ore**, aproape o zi întreagă.
+    :::
+
+    [[mini]]
+- id: resurse
+  titlu: "Bogăție și sărăcie"
+  toc: Resursele
+  md: |
+    Africa are **resurse naturale din abundență**:
+
+    :::cards
+    **Coltan** din el se scot **niobiul** și **tantalul** din telefoane și calculatoare; mai ales în **R.D. Congo** și **Rwanda**.
+    **Diamante** **Botswana**, R.D. Congo, Angola, Zimbabwe.
+    **Aur** **Africa de Sud** are cel mai mare zăcământ de aur din lume.
+    **Petrol și gaze** Nigeria, Libia, Algeria, Egipt.
+    :::
+
+    Și totuși, Africa rămâne **continentul cu cele mai sărace țări ale lumii**. De ce? Mineralele se extrag adesea în **condiții foarte grele** și se vând pe **piața mondială**, iar banii nu ajung la oamenii obișnuiți. Sute de milioane de africani suferă de **foamete** și **malnutriție**, nu au medic și nu pot merge la școală; în unele sate, „clasa” e sub cerul liber.
+
+    Fără **educație**, oamenii găsesc greu un loc de muncă bine plătit, iar țara are puțini medici, ingineri și profesori: așa se adâncește **sărăcia**.
+
+    [[mini]]
+- id: conflicte
+  titlu: "Conflicte și boli"
+  toc: Conflicte și boli
+  md: |
+    În multe state africane au loc **conflicte** interne sau între state, cu milioane de victime. Câteva „puncte fierbinți”: Burkina Faso, R.D. Congo, Etiopia, Mozambic, Sudanul de Sud, Sudan. În **Burkina Faso**, atacurile asupra izvoarelor și instalațiilor de apă au lăsat, în 2023, circa **800 000** de oameni fără apă potabilă, jumătate dintre ei copii.
+
+    Conflictele, **sărăcia** și sistemul medical slab duc la răspândirea **bolilor infecțioase** și la o mortalitate mare, mai ales a copiilor. **Malaria**, o boală transmisă de țânțari, care **poate fi prevenită și tratată**, ucide în fiecare an sute de mii de oameni; aproape **95%** dintre aceste decese sunt în Africa.
+
+    :::chain
+    - **Sărăcie** și lipsa apei curate.
+    - **Conflicte** pentru pământ, apă și resurse, uneori între grupuri etnice diferite.
+    - Oamenii fug, școlile și spitalele se închid.
+    - Se răspândesc **bolile** și **foametea**, iar sărăcia crește.
+    :::
+
+    :::ro În România: o boală învinsă
+    Și în România a existat **malarie**, mai ales în zonele cu bălți și mlaștini. După campanii împotriva țânțarilor și de tratament, Organizația Mondială a Sănătății a declarat România **fără malarie** în **1967**. Exemplul arată că boala poate fi învinsă.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Africa are 18% din oameni și doar circa 9% din apa dulce: peste o treime din africani nu au **apă potabilă**."
+- "Africa are resurse bogate: **coltan** (R.D. Congo), **diamante** (Botswana), **aur** (Africa de Sud), petrol."
+- "Totuși, are cele mai **sărace** țări ale lumii: resursele se vând pe piața mondială, iar oamenii trăiesc în **sărăcie**."
+- "Lipsa **educației** adâncește sărăcia."
+- "**Conflictele** și sărăcia favorizează **bolile**; **malaria** ucide sute de mii de oameni pe an."
+greseli:
+- ["Africa e săracă pentru că nu are resurse naturale.", "Africa are resurse bogate; problema e că banii din ele nu ajung la populație, iar conflictele și lipsa educației țin țările în sărăcie."]
+- ["Malaria nu poate fi tratată.", "Malaria poate fi prevenită și tratată; oamenii mor din cauza sărăciei și a lipsei de medici."]
+glosar:
+- [apă potabilă, "apă curată, bună de băut"]
+- [coltan, "mineral din care se scot niobiul și tantalul, folosite în electronice"]
+- [malnutriție, "hrană prea puțină sau prea săracă pentru o creștere sănătoasă"]
+- [malarie, "boală gravă transmisă de țânțari, frecventă în regiunile calde"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 2, Studiu de caz: Problemele Africii în lumea contemporană."
+- "[Malaria](https://www.who.int/news-room/fact-sheets/detail/malaria) (Organizația Mondială a Sănătății): boală care poate fi prevenită și tratată; cele mai multe decese, în Africa."
+- "[About 95 per cent of these deaths were concentrated in Africa](https://allafrica.com/stories/202412170299.html) (AllAfrica, după Raportul mondial privind malaria 2024)."
+- "[Countries and territories certified malaria-free by WHO](https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who) (OMS): România, 1967."
+- "[Coltan](https://en.wikipedia.org/wiki/Coltan) (Wikipedia): niobiu și tantal, R.D. Congo și Rwanda."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [africa-orasele.html, "Lecția anterioară: Marile orașe"]
+- [sahara.html, "Lecția următoare: Sahara (studiu de caz)"]
+intrebari:
+- {id: "af8-m1", at: apa, sec: apa, t: tf, q: "Mai mult de o treime din africani nu au acces la apă potabilă.", a: true, e: "Mai ales cei de la sate."}
+- {id: "af8-m2", at: apa, sec: apa, t: mcq, q: "Cine merge de obicei după apă în satele africane?", o: ["femeile și copiii", "doar bărbații", "camioanele-cisternă"], a: 0, e: "În medie, ei merg cam 6 km până la o sursă de apă."}
+- {id: "af8-m3", at: resurse, sec: resurse, t: match, q: "Potrivește resursa cu țara.", pairs: [["coltan", "R.D. Congo"], ["aur", "Africa de Sud"], ["diamante", "Botswana"]], e: "Câteva bogății ale Africii."}
+- {id: "af8-m4", at: conflicte, sec: conflicte, t: mcq, q: "Cum se transmite malaria?", o: ["prin apa de mare", "prin țânțari", "prin aer, ca gripa"], a: 1, e: "Malaria e transmisă de țânțari."}
+- {id: "af8-1", at: final, sec: apa, t: mcq, q: "Una dintre marile probleme ale populației Africii este:", o: ["exploatările de petrol din Deșertul Sahara", "resursele insuficiente de apă potabilă", "suprafața prea mare a pădurilor", "bilanțul natural negativ"], a: 1, e: "Mai mult de o treime din africani nu au apă potabilă; bilanțul natural e, dimpotrivă, foarte mare."}
+- {id: "af8-2", at: final, sec: resurse, t: tf, q: "Africa este continentul cu cele mai sărace țări ale lumii, deși are resurse naturale bogate.", a: true, e: "Banii din resurse nu ajung la populație, iar conflictele și lipsa educației întrețin sărăcia."}
+- {id: "af8-3", at: final, sec: resurse, t: mcq, q: "Din ce mineral se scot niobiul și tantalul folosite în telefoane?", o: ["bauxita", "coltanul", "cuprul", "minereul de fier"], a: 1, e: "Coltanul, extras mai ales în R.D. Congo și Rwanda."}
+- {id: "af8-4", at: final, sec: resurse, t: mcq, q: "Ce țară deține cel mai mare zăcământ de aur din lume?", o: ["Republica Centrafricană", "Egipt", "Africa de Sud", "Kenya"], a: 2, e: "Africa de Sud."}
+- {id: "af8-5", at: final, sec: resurse, t: tf, q: "Lipsa educației școlare ajută la scăderea sărăciei.", a: false, e: "Fals: lipsa educației adâncește sărăcia, pentru că oamenii găsesc greu locuri de muncă bine plătite."}
+- {id: "af8-6", at: final, sec: conflicte, t: fill, q: "Malaria este o boală care poate fi ___ și tratată; aproape 95% dintre decesele cauzate de ea sunt în ___.", a: ["prevenită", "Africa"], o: ["prevenită", "moștenită", "Africa", "Europa"], e: "Boala poate fi prevenită (plase, medicamente) și tratată."}
+- {id: "af8-7", at: final, sec: conflicte, t: mcq, q: "Ce urmare au conflictele din multe state africane?", o: ["răspândirea bolilor și a foametei", "creșterea rapidă a numărului de școli", "scăderea sărăciei", "mai multă apă potabilă"], a: 0, e: "Conflictele închid școli și spitale, alungă oamenii și adâncesc sărăcia."}

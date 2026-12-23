@@ -1,0 +1,33 @@
+<div class="lab" id="lab-af-rec1">
+<h3>Laborator: recapitulează pe hartă</h3>
+<p style="margin:0 0 6px">În „Explorează” atinge orice regiune, fluviu sau lac. În „Provocare pe hartă” găsești singur 10 elemente, ca la test.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată, contururi aproximative (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public).</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const REL = { sahara: 'des', kalahari: 'des', namib: 'des', 'depresiunea-congo': 'dep', 'podisul-etiopiei': 'pod', 'podisul-shaba': 'pod', 'podisul-angola': 'pod',
+  'muntii-atlas': 'mt', 'muntii-scorpiei': 'mt', hoggar: 'mt', tibesti: 'mt', riftul: 'rift', sahel: 'u', 'peninsula-somalia': 'u', uscat: 'u' };
+const APE = ['victoria', 'tanganyika', 'malawi', 'ciad', 'turkana', 'albert', 'kivu', 'volta-lac', 'nasser', 'kariba', 'nil', 'congo', 'niger', 'zambezi', 'orange', 'limpopo', 'senegal', 'okavango', 'volta'];
+const c = { ...REL }; APE.forEach(i => c[i] = 'apa');
+harta(document.getElementById('lab-af-rec1'), {
+  date: '../harti/africa-fizica.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta fizică a Africii',
+  culori: { u: ['#e8dcae', 'podișuri joase'], pod: ['#c99a52', 'podiș înalt'], mt: ['#7b4a22', 'munți'], dep: ['#7fb069', 'depresiune'], des: ['#f0c84a', 'deșert'], rift: ['#c1121f', 'Marele Rift'], apa: ['#2f6db5', 'fluvii și lacuri'] },
+  cadre: [{ an: 'Harta fizică a Africii', era: 'azi', c, puncte: [[37.35, -3.07, 'Kilimanjaro'], [25.86, -17.92, 'Cascada Victoria']], text: 'Toate elementele din lecțiile 1–3. Atinge-le ca să-ți amintești ce sunt.' }],
+  start: 'Atinge o regiune, un fluviu sau un lac.',
+  provocari: [
+    { cadru: 0, q: 'Atinge cel mai mare deșert cald al lumii.', ok: ['sahara'] },
+    { cadru: 0, q: 'Atinge munții de încrețire din nord-vest.', ok: ['muntii-atlas'] },
+    { cadru: 0, q: 'Atinge podișul cu 3 000–3 500 m altitudine medie.', ok: ['podisul-etiopiei'] },
+    { cadru: 0, q: 'Atinge depresiunea acoperită de pădure ecuatorială.', ok: ['depresiunea-congo'] },
+    { cadru: 0, q: 'Atinge deșertul din sudul Africii, aflat într-o depresiune.', ok: ['kalahari'] },
+    { cadru: 0, q: 'Atinge fluviul care curge de la sud spre nord și se varsă în Marea Mediterană.', ok: ['nil'] },
+    { cadru: 0, q: 'Atinge fluviul care formează o deltă interioară înainte de vărsare și se varsă în Golful Guineei.', ok: ['niger'] },
+    { cadru: 0, q: 'Atinge fluviul cu Cascada Victoria.', ok: ['zambezi'] },
+    { cadru: 0, q: 'Atinge cel mai adânc lac al Africii.', ok: ['tanganyika'] },
+    { cadru: 0, q: 'Atinge lacul care poartă același nume cu țara în care se află cea mai mare parte din el, într-o regiune endoreică.', ok: ['ciad'], e: 'Lacul Ciad, în Ciad (și la granița cu Niger, Nigeria și Camerun).' },
+  ],
+});
+</script>

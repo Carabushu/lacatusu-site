@@ -1,0 +1,188 @@
+slug: africa-relieful
+titlu: "Relieful Africii. Marele Rift African"
+eticheta: "Geografie · Unitatea 2 · Lecția 2"
+intrebare: "Se poate rupe un continent în două? În estul Africii, pământul chiar se desface, încet, chiar acum."
+intro: "Afli de ce Africa arată ca un podiș uriaș, ce munți are și cum s-au format, ce sunt ergurile, hamadele și oazele și ce se întâmplă de-a lungul Marelui Rift."
+durata: cam 25 de minute
+descriere: "Relieful Africii – geografie clasa a VII-a: podișuri, depresiuni, munți (Atlas, Capului, Scorpiei, Kilimanjaro), deșerturi (Sahara, Kalahari, Namib), erguri, hamade, oaze și Marele Rift African."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Secțiune prin scoarță: două blocuri de uscat care se îndepărtează, cu o vale adâncă și un lac între ele">
+  <path d="M20 170 H150 L178 250 H222 L250 170 H380 V340 H20Z" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M182 230 H218 L222 250 H178Z" fill="#8ecae6"/>
+  <path d="M150 170 L178 250 M250 170 L222 250" stroke="#ffd166" stroke-width="5"/>
+  <g fill="#ffd166"><path d="M95 120 L55 120 L55 108 L30 126 L55 144 L55 132 L95 132Z"/><path d="M305 120 L345 120 L345 108 L370 126 L345 144 L345 132 L305 132Z"/></g>
+  <text x="85" y="300" fill="#fff" font-size="17" text-anchor="middle">Placa Africană</text>
+  <text x="315" y="300" fill="#fff" font-size="17" text-anchor="middle">Placa Somaliei</text>
+  <text x="200" y="215" fill="#fff" font-size="17" text-anchor="middle">lac</text>
+  <text x="200" y="370" fill="#fff" font-size="17" text-anchor="middle">rift</text>
+  </svg>
+desen_note:
+  "Placa Africană": "Cea mai mare parte a continentului. De ea se îndepărtează, încet, Placa Somaliei."
+  "Placa Somaliei": "O placă nouă, formată prin ruperea scoarței în estul Africii."
+  "lac": "În șanțul riftului s-au format lacuri tectonice lungi și foarte adânci, ca Tanganyika și Malawi."
+  "rift": "Ruptura scoarței: un șanț tectonic lung de mii de kilometri, Marele Rift African."
+ghiceste:
+  intrebare: "Kilimanjaro, cel mai înalt munte al Africii, e un munte singuratic, cu vârful acoperit de zăpadă, chiar lângă Ecuator. Cum crezi că s-a format?"
+  variante: "a) prin încrețirea scoarței, ca Munții Carpați · b) prin erupții vulcanice · c) a rămas după ce vântul a ros podișul din jur"
+  raspuns: |
+    **b) Prin erupții vulcanice.** Kilimanjaro e un vulcan uriaș, format când scoarța s-a rupt de-a lungul Marelui Rift și magma a ieșit la suprafață. Munții de încrețire din Africa sunt doar Atlas și Munții Capului.
+laborator_start: harta
+sectiuni:
+- id: podis
+  titlu: "Un continent-podiș"
+  toc: Podișurile
+  md: |
+    [[lab harta]]
+
+    Africa este cea mai mare bucată rămasă din **Gondwana**, un continent uriaș din sudul Globului, care s-a rupt demult în mai multe bucăți (America de Sud, Australia, Antarctica, India, Africa). Aproape tot teritoriul (**96%**) e un **scut** străvechi, din roci cristaline dure. De aceea relieful are câteva trăsături clare:
+
+    - **masivitate** și o **aparentă monotonie** (pare la fel peste tot);
+    - **podișurile** domină: acoperă cea mai mare parte a uscatului;
+    - **vulcanism**, unii vulcani fiind activi și azi;
+    - totuși, o **diversitate** de forme: scutul s-a rupt în blocuri, unele ridicate, altele coborâte.
+
+    :::cards
+    **Podișuri** cea mai mare parte a Africii: **Sahara**, **Shaba**, **Angolei**, iar cel mai înalt, **Podișul Etiopiei** (Abisiniei), cu 3 000–3 500 m altitudine medie.
+    **Depresiuni** regiuni joase în interiorul podișurilor: **Congo**, **Ciad**, **Niger**.
+    **Câmpii** puține, înguste, pe lângă țărmuri (de exemplu **Câmpia Somaliei**, la Oceanul Indian).
+    :::
+
+    [[mini]]
+- id: munti
+  titlu: "Munții și vulcanii"
+  toc: Munții
+  md: |
+    Munții ocupă **suprafețe mici** și s-au format în moduri diferite:
+
+    | Cum s-au format | Munții | Unde |
+    |---|---|---|
+    | prin **vulcanism**, de-a lungul riftului | **Kilimanjaro** (5 895 m, cel mai înalt din Africa), **Kenya**, **Camerun** | est și vest |
+    | vulcani „insulari” în mijlocul podișului | **Hoggar** (Ahaggar), **Tibesti** | Sahara |
+    | prin **încrețirea** scoarței | **Atlas**, **Munții Capului** | nord-vest, extremul sud |
+    | prin **mișcări pe verticală** ale scoarței | **Munții Scorpiei** (Drakensberg) | sud-est |
+
+    Unii vulcani sunt **activi** și azi: **Nyiragongo**, **Nyamuragira**, **Meru**.
+
+    :::sortare Cum s-au format munții Africii?
+    cutii: vulcanism | încrețire | mișcări pe verticală
+    - Kilimanjaro | 1 | Vulcan, cel mai înalt munte al Africii.
+    - Muntele Kenya | 1 | Vulcan stins lângă Ecuator.
+    - Muntele Camerun | 1 | Vulcan activ în vestul Africii.
+    - Munții Hoggar | 1 | Munte „insular” vulcanic în Sahara.
+    - Munții Tibesti | 1 | Munți vulcanici în Sahara.
+    - Nyiragongo | 1 | Vulcan activ din estul R.D. Congo.
+    - Munții Atlas | 2 | Munți de încrețire în nord-vest.
+    - Munții Capului | 2 | Munți de încrețire în extremul sud.
+    - Munții Scorpiei | 3 | Ridicați prin mișcări pe verticală ale scoarței.
+    :::
+
+    :::ro În România: de peste două ori mai înalt decât Moldoveanu
+    Cel mai înalt vârf din România, **Moldoveanu**, are 2 544 m. **Kilimanjaro** (5 895 m) e de peste **două ori** mai înalt. Deși e lângă Ecuator, vârful lui are ghețari, fiindcă temperatura scade cu altitudinea.
+    :::
+
+    [[mini]]
+- id: desert
+  titlu: "Deșerturile"
+  toc: Deșerturile
+  md: |
+    **Deșerturile** sunt o trăsătură a reliefului african. Cel mai întins e **Sahara**, simbolul Africii, care ocupă podișul cu același nume. Alte deșerturi: **Kalahari** (într-o depresiune din sud) și **Namib** (pe țărmul Atlanticului, în sud-vest).
+
+    :::test
+    **Manualul** spune că Sahara este „cel mai mare deșert de pe Terra”.
+    ---
+    Geografii numesc **deșert** orice regiune în care plouă foarte puțin, fie caldă, fie rece. După această definiție, cel mai mare deșert e **Antarctica**, iar Sahara e **cel mai mare deșert cald**. La test, scrie ce cere manualul.
+    :::
+
+    În Sahara, podișul are câteva forme specifice:
+
+    :::cards
+    **Erg** câmp de dune de nisip mișcătoare, care pot ajunge la 500 m înălțime.
+    **Hamadă** platou stâncos acoperit cu pietre colțuroase; vântul a luat nisipul fin.
+    **Oază** loc în care apa subterană iese la suprafață; acolo cresc plante și trăiesc oameni (Siwa, Farafra).
+    **Munți insulari** munți vulcanici izolați în mijlocul podișului: **Hoggar**, **Tibesti**.
+    :::
+
+    De ce e deșert chiar pe țărmul oceanului, în **Namib**? Pe lângă țărm trece **curentul rece al Benguelei**. Aerul de deasupra lui e rece și nu formează nori de ploaie.
+
+    [[mini]]
+- id: rift
+  titlu: "Marele Rift African"
+  toc: Riftul
+  md: |
+    Acum circa **25 de milioane de ani**, împinsă de **magma** de dedesubt, **Placa Africană** a început să se rupă. Așa s-a format **Marele Rift African**, cel mai mare sistem de rupturi din scoarța Terrei: un **șanț tectonic** lung de mii de kilometri, de la **Marea Roșie** (Triunghiul Afar, unde vulcanii sunt cei mai activi) până spre cursul inferior al fluviului **Zambezi**.
+
+    :::chain
+    - Magma împinge scoarța de jos și o **fracturează**.
+    - Între crăpături, un bloc de scoarță **coboară**: apare un șanț lung (riftul).
+    - Prin crăpături iese magma: se formează **vulcani** (Kilimanjaro, Kenya).
+    - În șanț se adună apa: **lacuri tectonice** lungi și adânci (Tanganyika, Malawi).
+    :::
+
+    Ruptura continuă: **Placa Somaliei**, nou formată, se îndepărtează de restul Africii. Specialiștii cred că, peste zeci de milioane de ani, în locul riftului va apărea un **ocean nou**.
+
+    :::test
+    **Manualul** spune că Placa Somaliei se îndepărtează cu circa **2,5 cm pe an** și că oceanul nou va apărea peste circa 50 de milioane de ani.
+    ---
+    Măsurătorile cu GPS din ultimii ani arată o viteză mai mică, de **câțiva milimetri pe an** (sub 1 cm), iar ruperea completă ar dura **zeci de milioane de ani**. Ideea rămâne aceeași: Africa de Est se desparte, încet, de restul continentului.
+    :::
+
+    :::rezolvat Exemplu rezolvat: cât se lărgește riftul?
+    Dacă Placa Somaliei s-ar îndepărta cu 2,5 cm pe an (cifra din manual), cu câți kilometri s-ar lărgi riftul în 1 milion de ani?
+    - Înmulțești viteza cu timpul: 2,5 cm × 1 000 000 = 2 500 000 cm.
+    - Transformi: 100 cm = 1 m, deci 2 500 000 cm = 25 000 m.
+    - 1 000 m = 1 km, deci riftul s-ar lărgi cu **25 km**.
+    :::
+
+    :::randul Rândul tău: cu măsurătorile de azi
+    Măsurătorile de azi dau o viteză de aproximativ 8 mm pe an. Cu câți metri se lărgește riftul în 10 000 de ani?
+    raspuns: 80 | m
+    indiciu: Înmulțește milimetrii cu numărul de ani, apoi împarte la 1 000 (1 m = 1 000 mm).
+    rezolvare: 8 mm × 10 000 = 80 000 mm = **80 m**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Africa e cel mai mare fragment din vechiul continent **Gondwana**; are un **scut** de roci dure."
+- "Relieful: **masivitate**, aparentă monotonie, dominat de **podișuri**; cel mai înalt, Podișul **Etiopiei**."
+- "Munți **vulcanici**: Kilimanjaro (5 895 m, cel mai înalt), Kenya, Camerun; de **încrețire**: Atlas și Capului; Munții **Scorpiei**, din mișcări pe verticală."
+- "Depresiuni: **Congo**, **Ciad**, **Niger**; câmpii puține, pe lângă țărmuri."
+- "Deșerturi: **Sahara** (cel mai mare deșert cald), Kalahari, Namib; în Sahara: **erguri**, **hamade**, oaze."
+- "**Marele Rift African**: un șanț tectonic cu vulcani și **lacuri tectonice**, de la Marea Roșie spre Zambezi."
+greseli:
+- ["Kilimanjaro s-a format prin încrețirea scoarței.", "Kilimanjaro e un vulcan; munții de încrețire din Africa sunt Atlas și Munții Capului."]
+- ["Ergul și hamada sunt același lucru.", "Ergul e un câmp de dune de nisip; hamada e un platou stâncos, acoperit cu pietre."]
+- ["Africa are mult relief muntos.", "Munții ocupă suprafețe mici; domină podișurile."]
+- ["Riftul s-a oprit demult.", "Riftul e activ și azi: are vulcani activi și cutremure, iar Placa Somaliei se îndepărtează în continuare."]
+glosar:
+- [Gondwana, "vechiul continent din sudul Globului din care s-a desprins Africa"]
+- [scut, "bloc foarte vechi al scoarței, din roci cristaline dure"]
+- [depresiune, "regiune mai joasă decât terenurile din jur"]
+- [erg, "câmp de dune de nisip mișcătoare, în deșert"]
+- [hamadă, "platou stâncos din deșert, acoperit cu pietre colțuroase"]
+- [oază, "loc din deșert unde apa subterană iese la suprafață și permite viața"]
+- [rift, "șanț lung format prin ruperea scoarței terestre"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 2, Lecția 2."
+- "[East African Rift](https://en.wikipedia.org/wiki/East_African_Rift) (Wikipedia): ruptura plăcii, viteza de câțiva milimetri pe an, zeci de milioane de ani."
+- "[Kilimanjaro](https://www.britannica.com/place/Kilimanjaro) (Britannica): vulcan, 5 895 m."
+- "[Desert](https://www.britannica.com/science/desert) (Britannica): Antarctica, cel mai mare deșert; Sahara, cel mai mare deșert cald."
+- "[Vârful Moldoveanu](https://ro.wikipedia.org/wiki/V%C3%A2rful_Moldoveanu) (Wikipedia): 2 544 m."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [africa-pozitia.html, "Lecția anterioară: Poziția geografică"]
+- [africa-ape-clima.html, "Lecția următoare: Hidrografia, clima și biogeografia"]
+intrebari:
+- {id: "af2-m1", at: podis, sec: podis, t: mcq, q: "Ce formă de relief ocupă cea mai mare parte a Africii?", o: ["munții înalți", "câmpiile", "podișurile"], a: 2, e: "Africa e un continent-podiș, pe un scut vechi de roci dure."}
+- {id: "af2-m2", at: podis, sec: podis, t: mcq, q: "Care este cel mai înalt podiș al Africii?", o: ["Podișul Etiopiei (Abisiniei)", "Podișul Shaba (Katanga)", "Podișul Angolei"], a: 0, e: "Are 3 000–3 500 m altitudine medie."}
+- {id: "af2-m3", at: munti, sec: munti, t: tf, q: "Munții Atlas s-au format prin vulcanism.", a: false, e: "Fals: Atlas sunt munți de încrețire, ca Munții Capului."}
+- {id: "af2-m4", at: munti, sec: munti, t: num, q: "Kilimanjaro are 5 895 m, iar vârful Moldoveanu 2 544 m. Cu câți metri e mai înalt Kilimanjaro?", a: 3351, e: "5 895 − 2 544 = 3 351 m."}
+- {id: "af2-m5", at: desert, sec: desert, t: match, q: "Potrivește forma din deșert cu descrierea.", pairs: [["erg", "câmp de dune de nisip"], ["hamadă", "platou stâncos cu pietre"], ["oază", "apă subterană la suprafață, cu viață"]], e: "Toate trei sunt specifice Saharei."}
+- {id: "af2-m6", at: rift, sec: rift, t: tf, q: "În șanțul Marelui Rift s-au format lacuri tectonice lungi și adânci.", a: true, e: "De exemplu Tanganyika și Malawi."}
+- {id: "af2-1", at: final, sec: munti, t: mcq, q: "Ce munți din Africa s-au format prin vulcanism?", o: ["Atlas", "Kilimanjaro", "Munții Capului", "Munții Scorpiei"], a: 1, e: "Kilimanjaro e un vulcan; Atlas și Capului sunt de încrețire, Scorpiei din mișcări pe verticală."}
+- {id: "af2-2", at: final, sec: munti, t: mcq, q: "Care sunt munții de pe teritoriul Africii formați prin încrețirea scoarței?", o: ["Hoggar și Atlas", "Kenya și Kilimanjaro", "Atlas și Capului", "Capului și Kenya"], a: 2, e: "Atlas (nord-vest) și Munții Capului (extremul sud)."}
+- {id: "af2-3", at: final, sec: desert, t: mcq, q: "Cum se numesc platourile stâncoase acoperite cu pietre din Sahara?", o: ["erguri", "oaze", "ueduri", "hamade"], a: 3, e: "Hamadele; ergurile sunt câmpuri de dune."}
+- {id: "af2-4", at: final, sec: rift, t: tf, q: "Marele Rift African se întinde de la Marea Roșie până spre fluviul Zambezi.", a: true, e: "E un șanț tectonic lung de mii de kilometri, cu vulcani și lacuri."}
+- {id: "af2-5", at: final, sec: desert, t: mcq, q: "De ce e deșert pe țărmul Atlanticului, în Namib?", o: ["din cauza curentului rece al Benguelei", "pentru că e lângă Ecuator", "pentru că bat musonii", "pentru că e la mare altitudine"], a: 0, e: "Aerul de deasupra curentului rece nu formează nori de ploaie."}
+- {id: "af2-6", at: final, sec: podis, t: match, q: "Potrivește unitatea de relief cu tipul ei.", pairs: [["Shaba", "podiș"], ["Congo", "depresiune"], ["Somaliei", "câmpie"], ["Scorpiei", "munți"]], e: "Podișurile domină, depresiunile sunt între ele, câmpiile sunt pe lângă țărm."}
+- {id: "af2-7", at: final, sec: rift, t: tf, q: "Activitatea vulcanică din zona Marelui Rift s-a încheiat de mult.", a: false, e: "Fals: există vulcani activi, de exemplu Nyiragongo și Nyamuragira."}
+- {id: "af2-8", at: final, sec: podis, t: mcq, q: "Din ce vechi continent face parte Africa?", o: ["Laurasia", "Eurasia", "Gondwana", "Atlantida"], a: 2, e: "Africa e cel mai mare fragment din Gondwana, continentul din sudul Globului."}

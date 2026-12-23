@@ -1,0 +1,44 @@
+<div class="lab" id="lab-sud">
+<h3>Laborator: Africa de Sud pe hartă</h3>
+<p style="margin:0 0 6px">Mută cursorul: relieful, apele, apoi orașele și cele trei capitale. Atinge o regiune ca să afli ce este.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată; limitele podișului Karoo, ale Munților Scorpiei și ale Kalahariului sunt aproximative (după <a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public).</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const INFO = {
+  tara: '<b>Africa de Sud</b>: două treimi din țară sunt un podiș înalt; are ieșire la Oceanul Atlantic și la Oceanul Indian.',
+  'muntii-scorpiei': '<b>Munții Scorpiei</b> (Drakensberg, „Muntele Dragonului”): cel mai înalt vârf al țării, <b>Mafadi</b>.',
+  karoo: '<b>Podișul Karoo</b>: podiș înalt, cu climă uscată, mai ales în vest.',
+  kalahari: '<b>Deșertul Kalahari</b>: depresiune deșertică la nord, spre Botswana.',
+  orange: '<b>Orange</b>: cel mai mare fluviu al țării; folosit pentru irigații și energie electrică.',
+  vaal: '<b>Vaal</b>: afluent al fluviului Orange.',
+  limpopo: '<b>Limpopo</b> („Fluviul Elefanților”), la granița de nord.',
+  lesotho: '<b>Lesotho</b>: stat aflat în întregime în interiorul Africii de Sud. De aceea Africa de Sud are formă „perforată”.',
+  eswatini: '<b>Eswatini</b>, stat vecin, la est.', botswana: '<b>Botswana</b>, stat vecin, la nord.', namibia: '<b>Namibia</b>, stat vecin, la nord-vest.', zimbabwe: '<b>Zimbabwe</b>, stat vecin, la nord.', mozambic: '<b>Mozambic</b>, stat vecin, la nord-est.',
+};
+const base = { tara: 'pod', karoo: 'kar', kalahari: 'des', 'muntii-scorpiei': 'mun', orange: 'apa', vaal: 'apa', limpopo: 'apa', lesotho: 'les', botswana: 'vec', eswatini: 'vec', mozambic: 'vec', namibia: 'vec', zimbabwe: 'vec' };
+harta(document.getElementById('lab-sud'), {
+  date: '../harti/africa-de-sud.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta Africii de Sud',
+  culori: { pod: ['#c9d98a', 'podiș înalt și câmpii'], kar: ['#e0b36b', 'Podișul Karoo'], des: ['#f0c84a', 'Kalahari'], mun: ['#8d6e63', 'Munții Scorpiei'], apa: ['#2f6db5', 'fluvii'], les: ['#b4530a', 'Lesotho'], vec: ['#ddd6c6', 'state vecine'] },
+  cadre: [
+    { an: 'Relieful', era: 'azi', c: base, puncte: [[20.0, -34.83, 'Capul Acelor'], [29.2, -29.2, 'Mafadi']],
+      text: 'Cea mai mare parte e un <b>podiș înalt</b> (ca <b>Karoo</b>), despărțit de câmpiile de pe țărm prin <b>munți</b>: Munții Capului și <b>Munții Scorpiei</b> (Drakensberg). Spre nord urmează Deșertul <b>Kalahari</b>. La sud e <b>Capul Acelor</b>, punctul extrem sudic al Africii.' },
+    { an: 'Apele și clima', era: 'azi', c: base,
+      text: 'Râurile sunt puține: <b>Orange</b> (cu afluentul Vaal) și <b>Limpopo</b>. Ploile vin dinspre Oceanul Indian și scad spre vest; țărmul de vest e foarte uscat din cauza curentului rece al <b>Benguelei</b>. Sud-vestul (Regiunea Capului) are climă <b>mediteraneană</b>.' },
+    { an: 'Orașele', era: 'azi', c: base, puncte: [[28.19, -25.75, 'Pretoria'], [18.42, -33.92, 'Cape Town'], [26.21, -29.12, 'Bloemfontein'], [28.05, -26.2, 'Johannesburg'], [31.03, -29.86, 'Durban']],
+      text: 'Trei capitale: <b>Pretoria</b> (administrativă), <b>Cape Town</b> (legislativă), <b>Bloemfontein</b> (juridică). <b>Johannesburg</b> e cel mai mare oraș și centrul economic. Oamenii trăiesc mai ales în jumătatea de est și pe coasta de sud și sud-est.' },
+  ],
+  info: (id) => INFO[id] || null,
+  provocari: [
+    { cadru: 0, q: 'Atinge statul „înfășurat” de Africa de Sud.', ok: ['lesotho'], e: 'Lesotho.' },
+    { cadru: 0, q: 'Atinge munții cu cel mai înalt vârf al țării.', ok: ['muntii-scorpiei'], e: 'Munții Scorpiei (Drakensberg).' },
+    { cadru: 0, q: 'Atinge podișul înalt și uscat din sud-vest.', ok: ['karoo'], e: 'Podișul Karoo.' },
+    { cadru: 1, q: 'Atinge cel mai mare fluviu al Africii de Sud.', ok: ['orange'], e: 'Orange.' },
+    { cadru: 1, q: 'Atinge „Fluviul Elefanților”.', ok: ['limpopo'], e: 'Limpopo.' },
+    { cadru: 0, q: 'Atinge deșertul de la nord.', ok: ['kalahari'], e: 'Kalahari.' },
+  ],
+});
+</script>

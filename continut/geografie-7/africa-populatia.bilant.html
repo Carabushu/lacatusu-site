@@ -1,0 +1,62 @@
+<div class="lab" id="lab-af-bil">
+<h3>Laborator: de ce crește populația Africii</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<p style="margin:6px 0">Mută cursorul pe ani. Bara verde arată câți copii se nasc la 1 000 de locuitori într-un an (natalitatea), bara roșie câți oameni mor (mortalitatea). Diferența dintre ele este bilanțul natural.</p>
+<svg viewBox="0 0 400 300" style="width:100%;max-width:520px;display:block;margin:0 auto" role="img" aria-label="Două bare: natalitatea și mortalitatea în Africa, în anul ales" data-svg>
+<line x1="60" y1="260" x2="390" y2="260" stroke="#555" stroke-width="2"/>
+<rect x="90" width="90" fill="#2e7d32" data-n/><rect x="230" width="90" fill="#c1121f" data-m/>
+<rect x="230" width="90" fill="#f2c14e" opacity=".85" data-b/>
+<text x="135" y="290" text-anchor="middle" font-size="17">născuți</text><text x="275" y="290" text-anchor="middle" font-size="17">decedați</text>
+<text x="135" text-anchor="middle" font-size="18" font-weight="700" data-tn></text><text x="275" text-anchor="middle" font-size="18" font-weight="700" data-tm></text>
+<text x="330" text-anchor="start" font-size="16" font-weight="700" fill="#7a5a00" data-tb></text>
+</svg>
+<label style="display:block">Anul: <b data-an></b><input type="range" min="0" max="4" value="0" step="1" data-r style="width:100%;accent-color:var(--acc)"></label>
+<div aria-live="polite" data-txt style="margin:6px 0"></div>
+<div class="out" aria-live="polite" data-out></div>
+<p class="src" style="margin-bottom:0">Date (la 1 000 de locuitori): ONU, Departamentul pentru Afaceri Economice și Sociale, Divizia de Populație, citate de manual.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-af-bil');
+const D = [[1950, 48.1, 26.6], [2000, 38.4, 13.0], [2010, 36.8, 10.1], [2020, 32.9, 8.4], [2023, 31.7, 8.0]];
+const PON = { 1950: '9%', 2000: '13,3%', 2010: '15,1%', 2020: '17,4%', 2023: 'circa 18%' };
+const f = x => x.toFixed(1).replace('.', ',');
+const Y = v => 260 - v * 4.2;
+const $ = s => lab.querySelector(s), r = $('[data-r]');
+function arata() {
+  const [an, n, m] = D[+r.value], b = n - m;
+  $('[data-an]').textContent = an;
+  $('[data-n]').setAttribute('y', Y(n)); $('[data-n]').setAttribute('height', 260 - Y(n));
+  $('[data-m]').setAttribute('y', Y(m)); $('[data-m]').setAttribute('height', 260 - Y(m));
+  $('[data-b]').setAttribute('y', Y(n)); $('[data-b]').setAttribute('height', Y(m) - Y(n));
+  $('[data-tn]').setAttribute('y', Y(n) - 8); $('[data-tn]').textContent = f(n) + '‰';
+  $('[data-tm]').setAttribute('y', Y(m) - 8); $('[data-tm]').textContent = f(m) + '‰';
+  const tb = $('[data-tb]'); tb.setAttribute('y', (Y(n) + Y(m)) / 2 + 6); tb.textContent = '+' + f(b);
+  $('[data-txt]').innerHTML = `În ${an}: bilanțul natural = ${f(n)} − ${f(m)} = <b>${f(b)}‰</b> (galben). Africa avea <b>${PON[an]}</b> din populația lumii.` +
+    (an === 1950 ? ' Mortalitatea era încă mare (boli, lipsa medicilor).' : an === 2023 ? ' Mortalitatea a scăzut de peste 3 ori față de 1950, iar natalitatea a rămas mare: de aceea populația crește repede.' : '');
+}
+const PR = [
+  { q: 'În care an a fost cel mai mare bilanțul natural?', o: ['1950', '2010', '2023'], a: 1, e: '2010: 36,8 − 10,1 = 26,7‰.' },
+  { q: 'Ce s-a schimbat cel mai mult între 1950 și 2023?', o: ['mortalitatea a scăzut foarte mult', 'natalitatea a crescut foarte mult', 'nimic'], a: 0, e: 'Mortalitatea a scăzut de la 26,6‰ la 8‰ (medicamente, vaccinuri, apă mai curată).' },
+  { q: 'Cât a fost bilanțul natural în 2023?', o: ['39,7‰', '23,7‰', '8,0‰'], a: 1, e: '31,7 − 8,0 = 23,7‰.' },
+];
+let k = 0, scor = 0, gres = false;
+const out = $('[data-out]');
+function intreb() {
+  if (k >= PR.length) { out.innerHTML = `<b>Gata: ${scor} din ${PR.length} din prima încercare.</b> <button data-iar>Încă o dată</button>`; out.querySelector('[data-iar]').onclick = () => { k = 0; scor = 0; intreb(); }; return; }
+  gres = false; const P = PR[k];
+  const ord = P.o.map((t, i) => i).sort(() => Math.random() - .5);
+  out.innerHTML = `<b>Întrebarea ${k + 1} din ${PR.length}:</b> ${P.q}<br>` + ord.map(i => `<button data-i="${i}" style="margin:4px 6px 0 0">${P.o[i]}</button>`).join('');
+  out.querySelectorAll('[data-i]').forEach(b => b.onclick = () => {
+    if (+b.dataset.i === P.a) { if (!gres) scor++; out.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${P.e} <button data-u>Mai departe</button>`; out.querySelector('[data-u]').onclick = () => { k++; intreb(); }; }
+    else { gres = true; b.disabled = true; b.textContent = '✘ ' + b.textContent; }
+  });
+}
+r.addEventListener('input', arata);
+lab.querySelectorAll('.tabs button').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('.tabs button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (b.dataset.m === 'pr') { k = 0; scor = 0; intreb(); } else out.innerHTML = '';
+}));
+arata();
+}
+</script>

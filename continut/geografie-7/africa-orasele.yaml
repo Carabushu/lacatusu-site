@@ -1,0 +1,139 @@
+slug: africa-orasele
+titlu: "Africa: marile orașe"
+eticheta: "Geografie · Unitatea 2 · Lecția 6"
+intrebare: "Cum ar fi să trăiești într-un oraș cu mai mulți locuitori decât toată România?"
+intro: "Afli cât de repede cresc orașele Africii, care sunt cele mai mari, unde se formează regiuni urbane uriașe și ce probleme aduce creșterea lor rapidă."
+durata: cam 20 de minute
+descriere: "Marile orașe ale Africii – geografie clasa a VII-a: urbanizare, orașe milionare, Cairo, Lagos, Kinshasa, Luanda, Nairobi, Addis Abeba, megalopolisuri, mahalale (Kibera)."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Siluetă de oraș: clădiri înalte în centru și case mici, înghesuite, la margine">
+  <g fill="rgba(255,255,255,.85)">
+  <rect x="150" y="110" width="40" height="190"/><rect x="195" y="70" width="34" height="230"/><rect x="234" y="130" width="44" height="170"/><rect x="110" y="160" width="36" height="140"/>
+  </g>
+  <g fill="rgba(255,209,102,.75)">
+  <rect x="20" y="262" width="26" height="38"/><rect x="48" y="270" width="22" height="30"/><rect x="72" y="258" width="28" height="42"/><rect x="290" y="266" width="24" height="34"/><rect x="316" y="256" width="30" height="44"/><rect x="348" y="270" width="26" height="30"/>
+  </g>
+  <rect x="0" y="300" width="400" height="6" fill="#fff"/>
+  <text x="212" y="345" fill="#fff" font-size="18" text-anchor="middle">centru</text>
+  <text x="60" y="240" fill="#fff" font-size="18" text-anchor="middle">mahala</text>
+  </svg>
+desen_note:
+  "centru": "Centrul marilor orașe africane are clădiri înalte, bănci, magazine și sediile unor companii internaționale."
+  "mahala": "La marginea orașelor cresc cartiere sărace, fără apă curentă și canalizare, numite mahalale."
+ghiceste:
+  intrebare: "Care este cel mai mare oraș al Africii?"
+  variante: "a) Cairo · b) Lagos · c) Johannesburg"
+  raspuns: |
+    **a) Cairo**, capitala Egiptului, cu peste 20 de milioane de locuitori în zona lui urbană. E și cel mai mare oraș al lumii arabe. Lagos (Nigeria) e al doilea, iar Johannesburg e mult mai mic.
+laborator_start: harta
+sectiuni:
+- id: urbanizare
+  titlu: "Orașe care cresc cel mai repede"
+  toc: Urbanizarea
+  md: |
+    [[lab harta]]
+
+    Africa are cel mai mic **grad de urbanizare** dintre continente: doar cam **46%** din oameni trăiesc în orașe. Cele mai multe orașe au sub 500 000 de locuitori. Dar orașele Africii **cresc cel mai repede** din lume: apar orașe noi, iar cele vechi devin uriașe. Specialiștii estimează că în **2050** cam **60%** dintre africani vor trăi la oraș.
+
+    | Orașe cu… | 2000 | 2010 | 2020 | 2030 (estimare) |
+    |---|---|---|---|---|
+    | peste 10 milioane de locuitori | 1 | 2 | 3 | 5 |
+    | 5–10 milioane | 2 | 2 | 6 | 13 |
+    | 1–5 milioane | 37 | 42 | 59 | 81 |
+
+    :::rezolvat Exemplu rezolvat: orașele milionare
+    Câte orașe cu peste un milion de locuitori avea Africa în anul 2000?
+    - Un oraș „milionar” are peste 1 milion de locuitori, deci aduni toate cele trei rânduri.
+    - 1 (peste 10 mil.) + 2 (5–10 mil.) + 37 (1–5 mil.).
+    - Total: **40** de orașe milionare.
+    :::
+
+    :::randul Rândul tău: în 2030
+    Folosind tabelul, câte orașe milionare va avea Africa în 2030, după estimări?
+    raspuns: 99
+    indiciu: Adună cele trei numere din coloana 2030.
+    rezolvare: 5 + 13 + 81 = **99** de orașe.
+    :::
+
+    [[mini]]
+- id: mari
+  titlu: "Cele mai mari orașe"
+  toc: Orașele
+  md: |
+    :::cards
+    **Cairo** capitala **Egiptului**, cel mai mare oraș al Africii și al lumii arabe (peste 20 de milioane de locuitori).
+    **Lagos** cel mai mare oraș al **Nigeriei**, cea mai populată țară africană (capitala Nigeriei e Abuja).
+    **Kinshasa** capitala **R.D. Congo**, pe malul stâng al fluviului Congo.
+    **Dar es Salaam** principalul centru economic și port al **Tanzaniei**.
+    **Addis Abeba** capitala **Etiopiei**, cel mai vechi stat suveran al Africii, la 2 355 m altitudine.
+    **Nairobi** capitala **Kenyei**, „capitala safari”, înconjurată de un parc național.
+    :::
+
+    :::test
+    **Manualul** spune: Cairo are peste 20 de milioane de locuitori, iar **Kinshasa** și **Lagos** au peste 10 milioane.
+    ---
+    În **2025**, ONU a publicat cifre noi, calculate cu o metodă nouă: **Cairo** circa 25,6 milioane, **Lagos** 12,8, **Luanda** (Angola) 11,4 și **Kinshasa** 10,9 milioane. La test scrie ce cere manualul: Cairo, Kinshasa, Lagos.
+    :::
+
+    Lângă unele orașe se formează **megalopolisuri**: zone urbane imense, cu orașe lipite unele de altele. În Africa sunt două: **Delta Nilului** și coridorul de pe țărmul Golfului Guineei, de la **Abidjan** (Côte d'Ivoire) la **Lagos**, lung de aproape 1 000 km, unde urbanizarea e cea mai rapidă din lume.
+
+    :::ro În România: București și Cairo
+    **Bucureștiul**, cel mai mare oraș al României, are cam 1,7 milioane de locuitori. **Cairo** are de peste 10 ori mai mulți, mai mulți oameni decât toată România (circa 19 milioane).
+    :::
+
+    [[mini]]
+- id: mahalale
+  titlu: "Mahalalele"
+  toc: Mahalalele
+  md: |
+    Orașele atrag oamenii de la sate cu speranța unor **locuri de muncă**, a unei vieți mai bune și a **școlii**. Dar când vin foarte mulți, foarte repede, orașele se întind la margini cu **cartiere sărace**, construite din ce se găsește, fără apă curentă, canalizare sau curent. Se numesc **mahalale** (sau ghetouri).
+
+    În Africa de la sud de Sahara, **peste jumătate** din locuitorii orașelor trăiesc în astfel de cartiere, care contrastează puternic cu centrele moderne. Unele dintre cele mai mari: **Kibera** (Nairobi), **Manshiyat Nasser** (Cairo, numită „orașul gunoiului”, pentru că acolo trăiesc mulți colectori de gunoi) și **Khayelitsha** (Cape Town).
+
+    De ce sunt periculoase: lipsa apei curate și a canalizării răspândește **bolile**, iar sărăcia și aglomerația aduc **violență** și **criminalitate**.
+
+    :::chain
+    - La sate sunt puține locuri de muncă și școli.
+    - Mulți oameni se mută la oraș (**migrație** sat → oraș).
+    - Orașul nu poate construi atât de repede case, străzi și rețele de apă.
+    - La margine apar **mahalale**, cu boli și sărăcie.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Africa are cel mai mic **grad de urbanizare** (circa 46%), dar orașele ei cresc **cel mai repede** din lume."
+- "Cel mai mare oraș: **Cairo** (Egipt); alte orașe uriașe: **Lagos** (Nigeria), **Kinshasa** (R.D. Congo)."
+- "Numărul orașelor **milionare** crește continuu (40 în 2000, circa 99 estimate pentru 2030)."
+- "Megalopolisuri în formare: **Delta Nilului** și coridorul **Abidjan–Lagos**."
+- "Migrația de la sat la oraș creează **mahalale** sărace la marginea orașelor (Kibera, Nairobi)."
+greseli:
+- ["Lagos este capitala Nigeriei.", "Lagos e cel mai mare oraș al Nigeriei; capitala e Abuja."]
+- ["Majoritatea africanilor trăiesc în orașe mari.", "Mai puțin de jumătate trăiesc la oraș, iar cele mai multe orașe au sub 500 000 de locuitori."]
+- ["Mahalalele sunt cartierele vechi din centrul orașelor.", "Mahalalele sunt cartiere sărace, la marginea orașelor."]
+glosar:
+- [urbanizare, "creșterea numărului și a mărimii orașelor și a populației care trăiește în ele"]
+- [oraș milionar, "oraș cu peste un milion de locuitori"]
+- [megalopolis, "regiune urbană uriașă, formată din orașe mari lipite între ele"]
+- [mahala, "cartier sărac la marginea unui oraș, fără apă curentă și canalizare"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 2, Lecția 6 (date ONU, DESA)."
+- "[World Urbanization Prospects 2025](https://www.un.org/sustainabledevelopment/blog/2025/11/press-release-wup2025) (ONU): datele noi despre orașe."
+- "[The 15 most populous cities in Africa](https://www.the-star.co.ke/news/infographics/2026-01-21-the-15-most-populous-cities-in-africa) (The Star, Kenya, 2026, după ONU 2025): Cairo 25,6, Lagos 12,8, Luanda 11,4, Kinshasa 10,9 milioane."
+- "[Kibera](https://en.wikipedia.org/wiki/Kibera) (Wikipedia): una dintre cele mai mari mahalale ale Africii."
+- "[București](https://ro.wikipedia.org/wiki/Bucure%C8%99ti) (Wikipedia): circa 1,7 milioane de locuitori."
+linkuri_subsol:
+- [africa-populatia.html, "Lecția anterioară: Populația Africii"]
+- [africa-probleme.html, "Lecția următoare: Problemele Africii (studiu de caz)"]
+intrebari:
+- {id: "af7-m1", at: urbanizare, sec: urbanizare, t: tf, q: "Africa are cel mai mic grad de urbanizare dintre continente.", a: true, e: "Doar cam 46% din africani trăiesc la oraș."}
+- {id: "af7-m2", at: urbanizare, sec: urbanizare, t: num, q: "În 2020, Africa avea 3 orașe cu peste 10 milioane de locuitori, 6 cu 5–10 milioane și 59 cu 1–5 milioane. Câte orașe milionare avea?", a: 68, e: "3 + 6 + 59 = 68."}
+- {id: "af7-m3", at: mari, sec: mari, t: mcq, q: "Kinshasa este capitala statului:", o: ["Angola", "R.D. Congo", "Republica Congo"], a: 1, e: "Kinshasa e capitala R.D. Congo, pe malul stâng al fluviului Congo; vecina Republica Congo are capitala Brazzaville."}
+- {id: "af7-m4", at: mari, sec: mari, t: mcq, q: "Ce oraș african e numit „capitala safari”?", o: ["Nairobi", "Cairo", "Dar es Salaam"], a: 0, e: "Nairobi, capitala Kenyei, e înconjurat de un parc național."}
+- {id: "af7-m5", at: mahalale, sec: mahalale, t: tf, q: "Mahalalele sunt cartiere sărace de la marginea marilor orașe.", a: true, e: "De exemplu Kibera, în Nairobi."}
+- {id: "af7-1", at: final, sec: mari, t: mcq, q: "Care este cel mai populat oraș al Africii?", o: ["Lagos", "Kinshasa", "Cairo", "Johannesburg"], a: 2, e: "Cairo, capitala Egiptului."}
+- {id: "af7-2", at: final, sec: mari, t: fill, q: "Orașele africane cu peste 10 milioane de locuitori din manual sunt Cairo, Kinshasa și ___, iar capitala Etiopiei este ___.", a: ["Lagos", "Addis Abeba"], o: ["Lagos", "Nairobi", "Addis Abeba", "Dodoma"], e: "Lagos e în Nigeria; Addis Abeba e la 2 355 m altitudine."}
+- {id: "af7-3", at: final, sec: urbanizare, t: tf, q: "Orașele Africii cresc mai repede decât ale oricărui alt continent.", a: true, e: "Africa are cea mai rapidă creștere urbană din lume."}
+- {id: "af7-4", at: final, sec: mahalale, t: mcq, q: "De ce apar mahalalele la marginea orașelor africane?", o: ["mulți oameni vin de la sat mai repede decât se pot construi case și rețele", "bogații se mută la marginea orașului", "orașele au prea puțini locuitori", "e interzis să construiești în centru"], a: 0, e: "Migrația rapidă de la sat la oraș creează cartiere sărace, fără apă și canalizare."}
+- {id: "af7-5", at: final, sec: mari, t: match, q: "Potrivește orașul cu țara lui.", pairs: [["Cairo", "Egipt"], ["Lagos", "Nigeria"], ["Nairobi", "Kenya"], ["Dar es Salaam", "Tanzania"]], e: "Marile orașe ale Africii."}
+- {id: "af7-6", at: final, sec: mari, t: mcq, q: "Unde se formează un megalopolis african?", o: ["pe valea fluviului Congo, între Kisangani și Kinshasa", "pe coasta Golfului Guineei, între Abidjan și Lagos", "în Podișul Etiopiei", "în Insula Madagascar"], a: 1, e: "Coridorul Abidjan–Lagos, lung de aproape 1 000 km; celălalt e Delta Nilului."}
+- {id: "af7-7", at: final, sec: mahalale, t: tf, q: "Mahalalele sunt considerate focare de boli pentru că nu au apă curată și canalizare.", a: true, e: "Lipsa apei curate și a canalizării răspândește bolile."}

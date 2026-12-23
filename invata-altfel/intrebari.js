@@ -76996,6 +76996,2376 @@ window.BANK = {
   ],
   "unit": "franceza-7-u6"
  },
+ "africa-ape-clima": {
+  "title": "Africa: hidrografia, clima și biogeografia",
+  "subject": "Geografie",
+  "url": "geografie-7/africa-ape-clima.html",
+  "q": [
+   {
+    "id": "af3-m1",
+    "at": "fluvii",
+    "sec": "fluvii",
+    "t": "match",
+    "q": "Potrivește termenul cu explicația.",
+    "pairs": [
+     [
+      "ued",
+      "vale seacă aproape tot anul"
+     ],
+     [
+      "șot",
+      "lac sărat care seacă des"
+     ],
+     [
+      "regiune areică",
+      "fără râuri la suprafață"
+     ]
+    ],
+    "e": "Sunt specifice regiunilor uscate ale Africii."
+   },
+   {
+    "id": "af3-m2",
+    "at": "fluvii",
+    "sec": "fluvii",
+    "t": "mcq",
+    "q": "Ce fluviu african are cel mai întins bazin hidrografic?",
+    "o": [
+     "Nil",
+     "Niger",
+     "Congo"
+    ],
+    "a": 2,
+    "e": "Congo; Nilul e cel mai lung."
+   },
+   {
+    "id": "af3-m3",
+    "at": "fluvii",
+    "sec": "lacuri",
+    "t": "tf",
+    "q": "Cele mai multe lacuri naturale ale Africii sunt de origine tectonică.",
+    "a": true,
+    "e": "Sunt în șanțul Marelui Rift: Tanganyika, Malawi, Albert, Kivu."
+   },
+   {
+    "id": "af3-m4",
+    "at": "fluvii",
+    "sec": "lacuri",
+    "t": "mcq",
+    "q": "Lacul Nasser este un lac:",
+    "o": [
+     "tectonic",
+     "de acumulare",
+     "sărat (șot)"
+    ],
+    "a": 1,
+    "e": "E construit de om pe Nil, în spatele barajului de la Assuan."
+   },
+   {
+    "id": "af3-m5",
+    "at": "clima",
+    "sec": "clima",
+    "t": "mcq",
+    "q": "În ce climă e cald tot anul, plouă peste 2 000 mm și nu bat vânturi?",
+    "o": [
+     "ecuatorială",
+     "subecuatorială",
+     "mediteraneană"
+    ],
+    "a": 0,
+    "e": "La Ecuator e calm ecuatorial."
+   },
+   {
+    "id": "af3-m6",
+    "at": "bio",
+    "sec": "bio",
+    "t": "tf",
+    "q": "Baobabul este un arbore specific savanei.",
+    "a": true,
+    "e": "Savana are ierburi înalte, cu acacii și baobabi."
+   },
+   {
+    "id": "af3-1",
+    "at": "final",
+    "sec": "fluvii",
+    "t": "mcq",
+    "q": "Victoria, cea mai cunoscută cascadă din Africa, este pe fluviul:",
+    "o": [
+     "Congo",
+     "Nil",
+     "Zambezi",
+     "Limpopo"
+    ],
+    "a": 2,
+    "e": "Cascada Victoria e pe Zambezi."
+   },
+   {
+    "id": "af3-2",
+    "at": "final",
+    "sec": "lacuri",
+    "t": "mcq",
+    "q": "Ce lac african s-a micșorat foarte mult în ultimele decenii?",
+    "o": [
+     "Victoria",
+     "Ciad",
+     "Tanganyika",
+     "Albert"
+    ],
+    "a": 1,
+    "e": "Lacul Ciad: evaporare, mai puțină apă din râuri, irigații."
+   },
+   {
+    "id": "af3-3",
+    "at": "final",
+    "sec": "clima",
+    "t": "mcq",
+    "q": "Înaintarea și retragerea calmului ecuatorial dau două anotimpuri în regiunile cu clima:",
+    "o": [
+     "ecuatorială",
+     "mediteraneană",
+     "subecuatorială",
+     "tropicală aridă"
+    ],
+    "a": 2,
+    "e": "Vara e anotimpul ploios, iarna cel secetos, când bat alizeele."
+   },
+   {
+    "id": "af3-4",
+    "at": "final",
+    "sec": "bio",
+    "t": "mcq",
+    "q": "Ce arbore este specific savanelor africane?",
+    "o": [
+     "stejarul de plută",
+     "baobabul",
+     "bradul",
+     "mahonul"
+    ],
+    "a": 1,
+    "e": "Baobabul și acacia sunt arborii savanei; stejarul de plută e mediteranean."
+   },
+   {
+    "id": "af3-5",
+    "at": "final",
+    "sec": "lacuri",
+    "t": "fill",
+    "q": "Prezența apelor subterane în deșert determină apariția ___. Cel mai adânc lac al Africii este ___.",
+    "a": [
+     "oazelor",
+     "Tanganyika"
+    ],
+    "o": [
+     "oazelor",
+     "uedurilor",
+     "Tanganyika",
+     "Victoria"
+    ],
+    "e": "Oazele apar unde apa subterană iese la suprafață; Tanganyika are 1 470 m."
+   },
+   {
+    "id": "af3-6",
+    "at": "final",
+    "sec": "bio",
+    "t": "tf",
+    "q": "Pădurea ecuatorială este veșnic verde pentru că acolo e cald și plouă tot anul.",
+    "a": true,
+    "e": "Plantele cresc fără pauză, fără anotimp rece sau secetos."
+   },
+   {
+    "id": "af3-7",
+    "at": "final",
+    "sec": "clima",
+    "t": "match",
+    "q": "Potrivește clima cu caracteristica ei.",
+    "pairs": [
+     [
+      "ecuatorială",
+      "peste 2 000 mm de ploaie, fără vânturi"
+     ],
+     [
+      "tropicală aridă",
+      "sub 150 mm de ploaie, alizee uscate"
+     ],
+     [
+      "mediteraneană",
+      "vara secetoasă, iarna ploioasă"
+     ],
+     [
+      "montană",
+      "se schimbă cu altitudinea"
+     ]
+    ],
+    "e": "Climele se succed de la Ecuator spre tropice; munții au climă etajată."
+   },
+   {
+    "id": "af3-8",
+    "at": "final",
+    "sec": "fluvii",
+    "t": "tf",
+    "q": "Toate fluviile Africii sunt navigabile pe tot cursul lor.",
+    "a": false,
+    "e": "Fals: cele mai multe au praguri și cascade, deci sunt navigabile doar pe porțiuni."
+   }
+  ],
+  "unit": "geografie-7-u2"
+ },
+ "africa-cadrul-natural": {
+  "title": "Recapitulare: Africa, cadrul natural",
+  "subject": "Geografie",
+  "url": "geografie-7/africa-cadrul-natural.html",
+  "q": [
+   {
+    "id": "af4-m1",
+    "at": "harta",
+    "sec": "harta",
+    "t": "mcq",
+    "q": "Unde se află cei mai mulți vulcani ai Africii?",
+    "o": [
+     "în Munții Atlas",
+     "de-a lungul Marelui Rift",
+     "în Depresiunea Congo"
+    ],
+    "a": 1,
+    "e": "Kilimanjaro, Kenya, Nyiragongo sunt în zona riftului."
+   },
+   {
+    "id": "af4-m2",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Madagascar este cea mai întinsă insulă a Africii.",
+    "a": true,
+    "e": "Și a patra insulă a lumii."
+   },
+   {
+    "id": "af4-m3",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Cel mai vechi și cel mai adânc lac african este:",
+    "o": [
+     "Victoria",
+     "Ciad",
+     "Tanganyika"
+    ],
+    "a": 2,
+    "e": "Tanganyika are 1 470 m adâncime."
+   },
+   {
+    "id": "af4-m4",
+    "at": "evaluare",
+    "sec": "evaluare",
+    "t": "mcq",
+    "q": "Ce fluviu curge de la sud la nord și se varsă în Marea Mediterană?",
+    "o": [
+     "Nil",
+     "Congo",
+     "Niger"
+    ],
+    "a": 0,
+    "e": "Nilul."
+   },
+   {
+    "id": "af4-1",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Câmpia Somaliei se află în zona litorală mărginită de:",
+    "o": [
+     "Marea Mediterană",
+     "Marea Roșie",
+     "Oceanul Atlantic",
+     "Oceanul Indian"
+    ],
+    "a": 3,
+    "e": "Peninsula Somalia e la Oceanul Indian."
+   },
+   {
+    "id": "af4-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "fill",
+    "q": "Africa se separă de Europa prin Strâmtoarea ___, iar aproape tot teritoriul ei este în zona de climă ___.",
+    "a": [
+     "Gibraltar",
+     "caldă"
+    ],
+    "o": [
+     "Gibraltar",
+     "Bab el-Mandeb",
+     "caldă",
+     "temperată"
+    ],
+    "e": "Gibraltar desparte Africa de Europa; Africa e aproape toată între tropice."
+   },
+   {
+    "id": "af4-3",
+    "at": "final",
+    "sec": "harta",
+    "t": "mcq",
+    "q": "Ce fluviu formează o deltă interioară cu mult înainte de vărsare și se varsă în Golful Guineei?",
+    "o": [
+     "Zambezi",
+     "Niger",
+     "Orange",
+     "Nil"
+    ],
+    "a": 1,
+    "e": "Nigerul face delta interioară în marginea Saharei."
+   },
+   {
+    "id": "af4-4",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "În Africa s-au format prin vulcanism Munții Capului.",
+    "a": false,
+    "e": "Fals: Munții Capului sunt de încrețire; vulcanici sunt Kilimanjaro, Kenya, Camerun."
+   },
+   {
+    "id": "af4-5",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește recordul cu elementul.",
+    "pairs": [
+     [
+      "cel mai lung fluviu",
+      "Nil"
+     ],
+     [
+      "cei mai înalți munți",
+      "Kilimanjaro"
+     ],
+     [
+      "cea mai întinsă insulă",
+      "Madagascar"
+     ],
+     [
+      "cel mai întins lac",
+      "Victoria"
+     ]
+    ],
+    "e": "Recordurile Africii, cerute des la test."
+   },
+   {
+    "id": "af4-6",
+    "at": "final",
+    "sec": "harta",
+    "t": "mcq",
+    "q": "Ce formațiune vegetală e specifică regiunilor cu climă subecuatorială?",
+    "o": [
+     "pădurea ecuatorială",
+     "savana",
+     "vegetația mediteraneană",
+     "tundra"
+    ],
+    "a": 1,
+    "e": "Savana, cu ierburi înalte și arbori rari."
+   },
+   {
+    "id": "af4-7",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Cea mai importantă paralelă care traversează Africa este Ecuatorul.",
+    "a": true,
+    "e": "De aici simetria latitudinală a continentului."
+   }
+  ],
+  "unit": "geografie-7-u2"
+ },
+ "africa-de-sud": {
+  "title": "Studiu de caz: Africa de Sud",
+  "subject": "Geografie",
+  "url": "geografie-7/africa-de-sud.html",
+  "q": [
+   {
+    "id": "afs-m1",
+    "at": "natura",
+    "sec": "natura",
+    "t": "mcq",
+    "q": "Ce stat este înconjurat complet de Africa de Sud?",
+    "o": [
+     "Botswana",
+     "Lesotho",
+     "Namibia"
+    ],
+    "a": 1,
+    "e": "De aceea Africa de Sud are formă perforată."
+   },
+   {
+    "id": "afs-m2",
+    "at": "natura",
+    "sec": "natura",
+    "t": "tf",
+    "q": "Capul Acelor este punctul extrem sudic al Africii.",
+    "a": true,
+    "e": "Se află în Africa de Sud."
+   },
+   {
+    "id": "afs-m3",
+    "at": "clima",
+    "sec": "clima",
+    "t": "mcq",
+    "q": "Ce curent oceanic rece face mai uscată coasta de vest a Africii de Sud?",
+    "o": [
+     "curentul Benguelei",
+     "curentul Golfului",
+     "curentul Canarelor"
+    ],
+    "a": 0,
+    "e": "Curentul Benguelei, din Oceanul Atlantic."
+   },
+   {
+    "id": "afs-m4",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Africa de Sud are o singură limbă oficială, engleza.",
+    "a": false,
+    "e": "Fals: are 12 limbi oficiale, printre care isiZulu, afrikaans, engleza și limbajul semnelor."
+   },
+   {
+    "id": "afs-m5",
+    "at": "economia",
+    "sec": "economia",
+    "t": "mcq",
+    "q": "În ce domeniu este Africa de Sud lider mondial?",
+    "o": [
+     "pescuit",
+     "minerit",
+     "cultura cafelei"
+    ],
+    "a": 1,
+    "e": "Aur, diamante, platină, uraniu, cărbune, fier."
+   },
+   {
+    "id": "afs-1",
+    "at": "final",
+    "sec": "oameni",
+    "t": "match",
+    "q": "Potrivește capitala cu rolul ei.",
+    "pairs": [
+     [
+      "Pretoria",
+      "capitala administrativă"
+     ],
+     [
+      "Cape Town",
+      "capitala legislativă"
+     ],
+     [
+      "Bloemfontein",
+      "capitala juridică"
+     ]
+    ],
+    "e": "Africa de Sud are trei capitale."
+   },
+   {
+    "id": "afs-2",
+    "at": "final",
+    "sec": "natura",
+    "t": "mcq",
+    "q": "Cum se mai numesc Munții Scorpiei?",
+    "o": [
+     "Atlas",
+     "Ruwenzori",
+     "Kilimanjaro",
+     "Drakensberg"
+    ],
+    "a": 3,
+    "e": "Drakensberg, „Muntele Dragonului”, cu vârful Mafadi."
+   },
+   {
+    "id": "afs-3",
+    "at": "final",
+    "sec": "clima",
+    "t": "tf",
+    "q": "În Africa de Sud, ploile cresc de la est spre vest.",
+    "a": false,
+    "e": "Fals: ploile vin dinspre Oceanul Indian și scad spre vest."
+   },
+   {
+    "id": "afs-4",
+    "at": "final",
+    "sec": "clima",
+    "t": "fill",
+    "q": "Cel mai mare fluviu al Africii de Sud este ___, iar savana cu ierburi înalte se numește ___.",
+    "a": [
+     "Orange",
+     "veld"
+    ],
+    "o": [
+     "Orange",
+     "Congo",
+     "veld",
+     "Sahel"
+    ],
+    "e": "Orange e folosit pentru irigații și energie."
+   },
+   {
+    "id": "afs-5",
+    "at": "final",
+    "sec": "oameni",
+    "t": "num",
+    "q": "Câte limbi oficiale are Africa de Sud?",
+    "a": 12,
+    "e": "Din 2023, și limbajul semnelor e limbă oficială."
+   },
+   {
+    "id": "afs-6",
+    "at": "final",
+    "sec": "oameni",
+    "t": "mcq",
+    "q": "Ce a fost apartheidul?",
+    "o": [
+     "o politică de separare a raselor",
+     "un război pentru independență",
+     "o reformă a agriculturii",
+     "o migrație a populației"
+    ],
+    "a": 0,
+    "e": "Între 1948 și 1994, negrii erau lipsiți de multe drepturi."
+   },
+   {
+    "id": "afs-7",
+    "at": "final",
+    "sec": "oameni",
+    "t": "mcq",
+    "q": "Care este cel mai mare oraș și centrul economic al Africii de Sud?",
+    "o": [
+     "Pretoria",
+     "Bloemfontein",
+     "Johannesburg",
+     "Durban"
+    ],
+    "a": 2,
+    "e": "Johannesburg nu e capitală, dar e cel mai mare oraș."
+   },
+   {
+    "id": "afs-8",
+    "at": "final",
+    "sec": "natura",
+    "t": "tf",
+    "q": "Africa de Sud are ieșire atât la Oceanul Atlantic, cât și la Oceanul Indian.",
+    "a": true,
+    "e": "E singurul stat cu ieșire la ambele oceane care mărginesc Africa."
+   }
+  ],
+  "unit": "geografie-7-u2"
+ },
+ "africa-harta-politica": {
+  "title": "Africa: harta politică",
+  "subject": "Geografie",
+  "url": "geografie-7/africa-harta-politica.html",
+  "q": [
+   {
+    "id": "af5-m1",
+    "at": "independenta",
+    "sec": "independenta",
+    "t": "mcq",
+    "q": "Câte state africane erau independente în 1945?",
+    "o": [
+     "4",
+     "17",
+     "54"
+    ],
+    "a": 0,
+    "e": "Africa de Sud, Egipt, Etiopia și Liberia."
+   },
+   {
+    "id": "af5-m2",
+    "at": "independenta",
+    "sec": "independenta",
+    "t": "tf",
+    "q": "Sudanul de Sud a devenit independent în 2011.",
+    "a": true,
+    "e": "E cel mai nou stat al Africii și al lumii."
+   },
+   {
+    "id": "af5-m3",
+    "at": "diferente",
+    "sec": "diferente",
+    "t": "mcq",
+    "q": "Ce stat african este o enclavă?",
+    "o": [
+     "Eswatini",
+     "Lesotho",
+     "Gambia"
+    ],
+    "a": 1,
+    "e": "Lesotho e în întregime în interiorul Africii de Sud."
+   },
+   {
+    "id": "af5-m4",
+    "at": "diferente",
+    "sec": "diferente",
+    "t": "match",
+    "q": "Potrivește statul cu recordul.",
+    "pairs": [
+     [
+      "Algeria",
+      "cel mai întins"
+     ],
+     [
+      "Nigeria",
+      "cel mai populat"
+     ],
+     [
+      "Seychelles",
+      "cel mai mic"
+     ]
+    ],
+    "e": "Recordurile hărții politice."
+   },
+   {
+    "id": "af5-m5",
+    "at": "regiuni",
+    "sec": "regiuni",
+    "t": "mcq",
+    "q": "În câte regiuni sunt grupate statele Africii?",
+    "o": [
+     "trei",
+     "patru",
+     "cinci"
+    ],
+    "a": 2,
+    "e": "Nord, Vest, Centrală, Est și Sud."
+   },
+   {
+    "id": "af5-1",
+    "at": "final",
+    "sec": "independenta",
+    "t": "mcq",
+    "q": "Majoritatea statelor africane și-au obținut independența în secolul:",
+    "o": [
+     "XVIII",
+     "XIX",
+     "XX",
+     "XXI"
+    ],
+    "a": 2,
+    "e": "După 1945, mai ales în anii 1960."
+   },
+   {
+    "id": "af5-2",
+    "at": "final",
+    "sec": "diferente",
+    "t": "mcq",
+    "q": "Dacă vizitezi acest stat, vei auzi oamenii vorbind despre rege:",
+    "o": [
+     "Maroc",
+     "Algeria",
+     "Egipt",
+     "Mozambic"
+    ],
+    "a": 0,
+    "e": "Marocul e o monarhie, ca Lesotho și Eswatini."
+   },
+   {
+    "id": "af5-3",
+    "at": "final",
+    "sec": "diferente",
+    "t": "tf",
+    "q": "Egiptul este un stat transcontinental, cu Peninsula Sinai în Asia.",
+    "a": true,
+    "e": "Cam 6% din teritoriul lui e în Asia."
+   },
+   {
+    "id": "af5-4",
+    "at": "final",
+    "sec": "regiuni",
+    "t": "match",
+    "q": "Potrivește statul cu regiunea Africii în care se află.",
+    "pairs": [
+     [
+      "Camerun",
+      "Africa Centrală"
+     ],
+     [
+      "Libia",
+      "Africa de Nord"
+     ],
+     [
+      "Malawi",
+      "Africa de Sud"
+     ],
+     [
+      "Mali",
+      "Africa de Vest"
+     ]
+    ],
+    "e": "Gruparea după regiunile Uniunii Africane."
+   },
+   {
+    "id": "af5-5",
+    "at": "final",
+    "sec": "diferente",
+    "t": "mcq",
+    "q": "Care este cel mai întins stat al Africii?",
+    "o": [
+     "Algeria",
+     "R.D. Congo",
+     "Sudan",
+     "Libia"
+    ],
+    "a": 0,
+    "e": "Algeria, cu peste 2,38 milioane km²; R.D. Congo e a doua."
+   },
+   {
+    "id": "af5-6",
+    "at": "final",
+    "sec": "independenta",
+    "t": "fill",
+    "q": "Cel mai nou stat african este ___, iar fostul Swaziland se numește azi ___.",
+    "a": [
+     "Sudanul de Sud",
+     "Eswatini"
+    ],
+    "o": [
+     "Sudanul de Sud",
+     "Eritreea",
+     "Eswatini",
+     "Lesotho"
+    ],
+    "e": "Sudanul de Sud (2011); Swaziland a revenit în 2018 la numele Eswatini."
+   },
+   {
+    "id": "af5-7",
+    "at": "final",
+    "sec": "diferente",
+    "t": "tf",
+    "q": "Africa de Sud este singurul stat african cu ieșire atât la Oceanul Atlantic, cât și la Oceanul Indian.",
+    "a": true,
+    "e": "Țărmul ei trece de la un ocean la altul, pe la Capul Acelor."
+   },
+   {
+    "id": "af5-8",
+    "at": "final",
+    "sec": "regiuni",
+    "t": "num",
+    "q": "Câte state are azi Africa?",
+    "a": 54,
+    "e": "54 de state, cele mai multe dintre continente."
+   }
+  ],
+  "unit": "geografie-7-u2"
+ },
+ "africa-orasele": {
+  "title": "Africa: marile orașe",
+  "subject": "Geografie",
+  "url": "geografie-7/africa-orasele.html",
+  "q": [
+   {
+    "id": "af7-m1",
+    "at": "urbanizare",
+    "sec": "urbanizare",
+    "t": "tf",
+    "q": "Africa are cel mai mic grad de urbanizare dintre continente.",
+    "a": true,
+    "e": "Doar cam 46% din africani trăiesc la oraș."
+   },
+   {
+    "id": "af7-m2",
+    "at": "urbanizare",
+    "sec": "urbanizare",
+    "t": "num",
+    "q": "În 2020, Africa avea 3 orașe cu peste 10 milioane de locuitori, 6 cu 5–10 milioane și 59 cu 1–5 milioane. Câte orașe milionare avea?",
+    "a": 68,
+    "e": "3 + 6 + 59 = 68."
+   },
+   {
+    "id": "af7-m3",
+    "at": "mari",
+    "sec": "mari",
+    "t": "mcq",
+    "q": "Kinshasa este capitala statului:",
+    "o": [
+     "Angola",
+     "R.D. Congo",
+     "Republica Congo"
+    ],
+    "a": 1,
+    "e": "Kinshasa e capitala R.D. Congo, pe malul stâng al fluviului Congo; vecina Republica Congo are capitala Brazzaville."
+   },
+   {
+    "id": "af7-m4",
+    "at": "mari",
+    "sec": "mari",
+    "t": "mcq",
+    "q": "Ce oraș african e numit „capitala safari”?",
+    "o": [
+     "Nairobi",
+     "Cairo",
+     "Dar es Salaam"
+    ],
+    "a": 0,
+    "e": "Nairobi, capitala Kenyei, e înconjurat de un parc național."
+   },
+   {
+    "id": "af7-m5",
+    "at": "mahalale",
+    "sec": "mahalale",
+    "t": "tf",
+    "q": "Mahalalele sunt cartiere sărace de la marginea marilor orașe.",
+    "a": true,
+    "e": "De exemplu Kibera, în Nairobi."
+   },
+   {
+    "id": "af7-1",
+    "at": "final",
+    "sec": "mari",
+    "t": "mcq",
+    "q": "Care este cel mai populat oraș al Africii?",
+    "o": [
+     "Lagos",
+     "Kinshasa",
+     "Cairo",
+     "Johannesburg"
+    ],
+    "a": 2,
+    "e": "Cairo, capitala Egiptului."
+   },
+   {
+    "id": "af7-2",
+    "at": "final",
+    "sec": "mari",
+    "t": "fill",
+    "q": "Orașele africane cu peste 10 milioane de locuitori din manual sunt Cairo, Kinshasa și ___, iar capitala Etiopiei este ___.",
+    "a": [
+     "Lagos",
+     "Addis Abeba"
+    ],
+    "o": [
+     "Lagos",
+     "Nairobi",
+     "Addis Abeba",
+     "Dodoma"
+    ],
+    "e": "Lagos e în Nigeria; Addis Abeba e la 2 355 m altitudine."
+   },
+   {
+    "id": "af7-3",
+    "at": "final",
+    "sec": "urbanizare",
+    "t": "tf",
+    "q": "Orașele Africii cresc mai repede decât ale oricărui alt continent.",
+    "a": true,
+    "e": "Africa are cea mai rapidă creștere urbană din lume."
+   },
+   {
+    "id": "af7-4",
+    "at": "final",
+    "sec": "mahalale",
+    "t": "mcq",
+    "q": "De ce apar mahalalele la marginea orașelor africane?",
+    "o": [
+     "mulți oameni vin de la sat mai repede decât se pot construi case și rețele",
+     "bogații se mută la marginea orașului",
+     "orașele au prea puțini locuitori",
+     "e interzis să construiești în centru"
+    ],
+    "a": 0,
+    "e": "Migrația rapidă de la sat la oraș creează cartiere sărace, fără apă și canalizare."
+   },
+   {
+    "id": "af7-5",
+    "at": "final",
+    "sec": "mari",
+    "t": "match",
+    "q": "Potrivește orașul cu țara lui.",
+    "pairs": [
+     [
+      "Cairo",
+      "Egipt"
+     ],
+     [
+      "Lagos",
+      "Nigeria"
+     ],
+     [
+      "Nairobi",
+      "Kenya"
+     ],
+     [
+      "Dar es Salaam",
+      "Tanzania"
+     ]
+    ],
+    "e": "Marile orașe ale Africii."
+   },
+   {
+    "id": "af7-6",
+    "at": "final",
+    "sec": "mari",
+    "t": "mcq",
+    "q": "Unde se formează un megalopolis african?",
+    "o": [
+     "pe valea fluviului Congo, între Kisangani și Kinshasa",
+     "pe coasta Golfului Guineei, între Abidjan și Lagos",
+     "în Podișul Etiopiei",
+     "în Insula Madagascar"
+    ],
+    "a": 1,
+    "e": "Coridorul Abidjan–Lagos, lung de aproape 1 000 km; celălalt e Delta Nilului."
+   },
+   {
+    "id": "af7-7",
+    "at": "final",
+    "sec": "mahalale",
+    "t": "tf",
+    "q": "Mahalalele sunt considerate focare de boli pentru că nu au apă curată și canalizare.",
+    "a": true,
+    "e": "Lipsa apei curate și a canalizării răspândește bolile."
+   }
+  ],
+  "unit": "geografie-7-u2"
+ },
+ "africa-populatia": {
+  "title": "Africa: specificul demografic",
+  "subject": "Geografie",
+  "url": "geografie-7/africa-populatia.html",
+  "q": [
+   {
+    "id": "af6-m1",
+    "at": "crestere",
+    "sec": "crestere",
+    "t": "mcq",
+    "q": "Ce loc ocupă Africa în lume după numărul de locuitori?",
+    "o": [
+     "primul",
+     "al doilea",
+     "al cincilea"
+    ],
+    "a": 1,
+    "e": "Locul 2, după Asia."
+   },
+   {
+    "id": "af6-m2",
+    "at": "crestere",
+    "sec": "crestere",
+    "t": "num",
+    "q": "Într-un an, natalitatea e 36,8‰ și mortalitatea 10,1‰. Cât e bilanțul natural, rotunjit la un număr întreg (în ‰)?",
+    "a": 27,
+    "e": "36,8 − 10,1 = 26,7‰, aproape 27‰."
+   },
+   {
+    "id": "af6-m3",
+    "at": "repartitie",
+    "sec": "repartitie",
+    "t": "tf",
+    "q": "Densități foarte mari ale populației se întâlnesc în lungul văii Nilului.",
+    "a": true,
+    "e": "Apa și pământul fertil au atras oamenii de mii de ani."
+   },
+   {
+    "id": "af6-m4",
+    "at": "repartitie",
+    "sec": "repartitie",
+    "t": "mcq",
+    "q": "Unde trăiește majoritatea africanilor?",
+    "o": [
+     "la sate",
+     "în orașe cu peste un milion de locuitori",
+     "în deșert"
+    ],
+    "a": 0,
+    "e": "Circa 54% din populație e rurală."
+   },
+   {
+    "id": "af6-m5",
+    "at": "popoare",
+    "sec": "popoare",
+    "t": "match",
+    "q": "Potrivește poporul cu locul în care trăiește.",
+    "pairs": [
+     [
+      "tuaregii",
+      "Sahara"
+     ],
+     [
+      "pigmeii",
+      "pădurile Africii Centrale"
+     ],
+     [
+      "boșimanii",
+      "Kalahari, în sud"
+     ]
+    ],
+    "e": "Diversitatea umană a Africii."
+   },
+   {
+    "id": "af6-1",
+    "at": "final",
+    "sec": "crestere",
+    "t": "mcq",
+    "q": "Ce aspect demografic este specific Africii?",
+    "o": [
+     "migrarea populației spre interiorul continentului",
+     "repartiția uniformă a populației",
+     "ponderea ridicată a populației vârstnice",
+     "predominarea populației rurale"
+    ],
+    "a": 3,
+    "e": "Majoritatea africanilor trăiesc la sate; populația e tânără și repartizată neuniform."
+   },
+   {
+    "id": "af6-2",
+    "at": "final",
+    "sec": "crestere",
+    "t": "tf",
+    "q": "Bilanțul natural al Africii este mult mai mare decât media lumii.",
+    "a": true,
+    "e": "E de aproape 2,5 ori mai mare."
+   },
+   {
+    "id": "af6-3",
+    "at": "final",
+    "sec": "popoare",
+    "t": "mcq",
+    "q": "Populația berbero-arabă este predominantă în:",
+    "o": [
+     "Africa Centrală",
+     "Africa de Est",
+     "Africa de Nord",
+     "Africa de Sud"
+    ],
+    "a": 2,
+    "e": "Arabii și berberii trăiesc în Africa de Nord."
+   },
+   {
+    "id": "af6-4",
+    "at": "final",
+    "sec": "popoare",
+    "t": "mcq",
+    "q": "După religie, majoritatea africanilor din statele de la sud de Sahara sunt:",
+    "o": [
+     "budiști",
+     "creștini",
+     "musulmani",
+     "hinduși"
+    ],
+    "a": 1,
+    "e": "La sud de Sahara domină creștinismul; în nord, islamul."
+   },
+   {
+    "id": "af6-5",
+    "at": "final",
+    "sec": "popoare",
+    "t": "fill",
+    "q": "Tuaregii sunt un popor ___ din Sahara, iar grupul etnic al pigmeilor trăiește în pădurile din Africa ___.",
+    "a": [
+     "nomad",
+     "Centrală"
+    ],
+    "o": [
+     "nomad",
+     "sedentar",
+     "Centrală",
+     "de Nord"
+    ],
+    "e": "Tuaregii se mută cu turmele; pigmeii trăiesc în pădurea ecuatorială."
+   },
+   {
+    "id": "af6-6",
+    "at": "final",
+    "sec": "repartitie",
+    "t": "mcq",
+    "q": "De ce sunt aproape nelocuite deșerturile Africii?",
+    "o": [
+     "din cauza frigului",
+     "pentru că lipsește apa",
+     "pentru că sunt prea înalte",
+     "pentru că plouă tot timpul"
+    ],
+    "a": 1,
+    "e": "Fără apă nu se poate cultiva și trăi; oamenii se adună în oaze și pe văile râurilor."
+   },
+   {
+    "id": "af6-7",
+    "at": "final",
+    "sec": "crestere",
+    "t": "tf",
+    "q": "Populația Africii a crescut repede după 1950 mai ales pentru că a scăzut mortalitatea.",
+    "a": true,
+    "e": "Mortalitatea a scăzut de la 26,6‰ la 8‰, iar natalitatea a rămas mare."
+   }
+  ],
+  "unit": "geografie-7-u2"
+ },
+ "africa-pozitia": {
+  "title": "Africa: poziția geografică. Simetria latitudinală",
+  "subject": "Geografie",
+  "url": "geografie-7/africa-pozitia.html",
+  "q": [
+   {
+    "id": "af1-m1",
+    "at": "emisfere",
+    "sec": "emisfere",
+    "t": "mcq",
+    "q": "Ce continent este mai mare decât Africa?",
+    "o": [
+     "Europa",
+     "Asia",
+     "America de Sud"
+    ],
+    "a": 1,
+    "e": "Africa este al doilea continent ca mărime, după Asia."
+   },
+   {
+    "id": "af1-m2",
+    "at": "emisfere",
+    "sec": "emisfere",
+    "t": "tf",
+    "q": "Simetria latitudinală a Africii înseamnă că partea de nord și cea de sud au aceeași formă.",
+    "a": false,
+    "e": "Fals: simetria e a poziției față de Ecuator; nordul e mult mai lat decât sudul."
+   },
+   {
+    "id": "af1-m3",
+    "at": "extreme",
+    "sec": "extreme",
+    "t": "match",
+    "q": "Potrivește punctul extrem cu direcția.",
+    "pairs": [
+     [
+      "Ras ben Sakka",
+      "nord"
+     ],
+     [
+      "Capul Acelor",
+      "sud"
+     ],
+     [
+      "Capul Verde",
+      "vest"
+     ],
+     [
+      "Ras Hafun",
+      "est"
+     ]
+    ],
+    "e": "Ras ben Sakka e în Tunisia, Capul Acelor în Africa de Sud, Capul Verde în Senegal, Ras Hafun în Somalia."
+   },
+   {
+    "id": "af1-m4",
+    "at": "tarmuri",
+    "sec": "tarmuri",
+    "t": "mcq",
+    "q": "Ce strâmtoare desparte Africa de Europa?",
+    "o": [
+     "Gibraltar",
+     "Bab el-Mandeb",
+     "Bosfor"
+    ],
+    "a": 0,
+    "e": "Strâmtoarea Gibraltar, lată de cel puțin 14 km."
+   },
+   {
+    "id": "af1-m5",
+    "at": "tarmuri",
+    "sec": "tarmuri",
+    "t": "tf",
+    "q": "Țărmul Africii este mai lung decât al Europei, pentru că Africa este mai mare.",
+    "a": false,
+    "e": "Fals: țărmul Africii (28 000 km) e mai scurt, pentru că e puțin crestat."
+   },
+   {
+    "id": "af1-m6",
+    "at": "insule",
+    "sec": "insule",
+    "t": "mcq",
+    "q": "Cum s-a format Insula Madagascar?",
+    "o": [
+     "prin erupțiile vulcanice de pe fundul oceanului",
+     "prin acumularea coralilor",
+     "prin desprinderea din continent"
+    ],
+    "a": 2,
+    "e": "Madagascar e o insulă continentală, desprinsă din Africa acum circa 100 de milioane de ani."
+   },
+   {
+    "id": "af1-1",
+    "at": "final",
+    "sec": "emisfere",
+    "t": "mcq",
+    "q": "Care este cea mai importantă paralelă care traversează Africa?",
+    "o": [
+     "Tropicul Racului",
+     "Ecuatorul",
+     "Cercul Polar de Nord",
+     "Tropicul Capricornului"
+    ],
+    "a": 1,
+    "e": "Ecuatorul trece aproape prin mijlocul Africii; de aici simetria latitudinală."
+   },
+   {
+    "id": "af1-2",
+    "at": "final",
+    "sec": "emisfere",
+    "t": "tf",
+    "q": "Uscatul african (fără insule) se află în toate cele patru emisfere ale Globului.",
+    "a": true,
+    "e": "Ecuatorul și meridianul 0 trec amândouă peste Africa."
+   },
+   {
+    "id": "af1-3",
+    "at": "final",
+    "sec": "emisfere",
+    "t": "mcq",
+    "q": "Ce consecință are așezarea Africii de o parte și de alta a Ecuatorului?",
+    "o": [
+     "tipurile de climă se repetă la nord și la sud",
+     "Africa are cele mai multe insule",
+     "Africa are țărmuri foarte crestate",
+     "Africa nu are deșerturi"
+    ],
+    "a": 0,
+    "e": "Simetria latitudinală face ca zonele de climă și de vegetație să se succeadă aproape la fel în cele două emisfere."
+   },
+   {
+    "id": "af1-4",
+    "at": "final",
+    "sec": "tarmuri",
+    "t": "match",
+    "q": "Potrivește apa cu partea Africii pe care o mărginește.",
+    "pairs": [
+     [
+      "Oceanul Atlantic",
+      "vest"
+     ],
+     [
+      "Oceanul Indian",
+      "est"
+     ],
+     [
+      "Marea Mediterană",
+      "nord"
+     ],
+     [
+      "Marea Roșie",
+      "nord-est"
+     ]
+    ],
+    "e": "Africa e mărginită în întregime de ape."
+   },
+   {
+    "id": "af1-5",
+    "at": "final",
+    "sec": "tarmuri",
+    "t": "mcq",
+    "q": "Ce desparte Africa de Asia?",
+    "o": [
+     "Strâmtoarea Gibraltar, Marea Mediterană și Marea Alboran",
+     "Canalul Mozambic",
+     "Marea Roșie, Canalul Suez și Bab el-Mandeb",
+     "Golful Guineei"
+    ],
+    "a": 2,
+    "e": "Canalul Suez (1869) a tăiat istmul care lega cele două continente; Bab el-Mandeb leagă Marea Roșie de Oceanul Indian."
+   },
+   {
+    "id": "af1-6",
+    "at": "final",
+    "sec": "insule",
+    "t": "tf",
+    "q": "Africa este continentul cu cele mai puține insule.",
+    "a": true,
+    "e": "Cele mai multe insule africane sunt mici și grupate în arhipelaguri; excepția e Madagascar."
+   },
+   {
+    "id": "af1-7",
+    "at": "final",
+    "sec": "tarmuri",
+    "t": "mcq",
+    "q": "Cum se mai numește Peninsula Somalia?",
+    "o": [
+     "Capul Bunei Speranțe",
+     "Cornul Africii",
+     "Coasta de Fildeș",
+     "Golful Guineei"
+    ],
+    "a": 1,
+    "e": "Peninsula Somalia, din estul Africii, e numită „Cornul Africii” după forma ei."
+   },
+   {
+    "id": "af1-8",
+    "at": "final",
+    "sec": "extreme",
+    "t": "num",
+    "q": "Punctul extrem nordic al Africii e la 37° lat. N, iar cel sudic la 35° lat. S (rotunjit). Pe câte grade de latitudine se întinde Africa?",
+    "a": 72,
+    "e": "Punctele sunt de o parte și de alta a Ecuatorului, deci aduni: 37 + 35 = 72 de grade."
+   }
+  ],
+  "unit": "geografie-7-u2"
+ },
+ "africa-probleme": {
+  "title": "Studiu de caz: problemele Africii în lumea contemporană",
+  "subject": "Geografie",
+  "url": "geografie-7/africa-probleme.html",
+  "q": [
+   {
+    "id": "af8-m1",
+    "at": "apa",
+    "sec": "apa",
+    "t": "tf",
+    "q": "Mai mult de o treime din africani nu au acces la apă potabilă.",
+    "a": true,
+    "e": "Mai ales cei de la sate."
+   },
+   {
+    "id": "af8-m2",
+    "at": "apa",
+    "sec": "apa",
+    "t": "mcq",
+    "q": "Cine merge de obicei după apă în satele africane?",
+    "o": [
+     "femeile și copiii",
+     "doar bărbații",
+     "camioanele-cisternă"
+    ],
+    "a": 0,
+    "e": "În medie, ei merg cam 6 km până la o sursă de apă."
+   },
+   {
+    "id": "af8-m3",
+    "at": "resurse",
+    "sec": "resurse",
+    "t": "match",
+    "q": "Potrivește resursa cu țara.",
+    "pairs": [
+     [
+      "coltan",
+      "R.D. Congo"
+     ],
+     [
+      "aur",
+      "Africa de Sud"
+     ],
+     [
+      "diamante",
+      "Botswana"
+     ]
+    ],
+    "e": "Câteva bogății ale Africii."
+   },
+   {
+    "id": "af8-m4",
+    "at": "conflicte",
+    "sec": "conflicte",
+    "t": "mcq",
+    "q": "Cum se transmite malaria?",
+    "o": [
+     "prin apa de mare",
+     "prin țânțari",
+     "prin aer, ca gripa"
+    ],
+    "a": 1,
+    "e": "Malaria e transmisă de țânțari."
+   },
+   {
+    "id": "af8-1",
+    "at": "final",
+    "sec": "apa",
+    "t": "mcq",
+    "q": "Una dintre marile probleme ale populației Africii este:",
+    "o": [
+     "exploatările de petrol din Deșertul Sahara",
+     "resursele insuficiente de apă potabilă",
+     "suprafața prea mare a pădurilor",
+     "bilanțul natural negativ"
+    ],
+    "a": 1,
+    "e": "Mai mult de o treime din africani nu au apă potabilă; bilanțul natural e, dimpotrivă, foarte mare."
+   },
+   {
+    "id": "af8-2",
+    "at": "final",
+    "sec": "resurse",
+    "t": "tf",
+    "q": "Africa este continentul cu cele mai sărace țări ale lumii, deși are resurse naturale bogate.",
+    "a": true,
+    "e": "Banii din resurse nu ajung la populație, iar conflictele și lipsa educației întrețin sărăcia."
+   },
+   {
+    "id": "af8-3",
+    "at": "final",
+    "sec": "resurse",
+    "t": "mcq",
+    "q": "Din ce mineral se scot niobiul și tantalul folosite în telefoane?",
+    "o": [
+     "bauxita",
+     "coltanul",
+     "cuprul",
+     "minereul de fier"
+    ],
+    "a": 1,
+    "e": "Coltanul, extras mai ales în R.D. Congo și Rwanda."
+   },
+   {
+    "id": "af8-4",
+    "at": "final",
+    "sec": "resurse",
+    "t": "mcq",
+    "q": "Ce țară deține cel mai mare zăcământ de aur din lume?",
+    "o": [
+     "Republica Centrafricană",
+     "Egipt",
+     "Africa de Sud",
+     "Kenya"
+    ],
+    "a": 2,
+    "e": "Africa de Sud."
+   },
+   {
+    "id": "af8-5",
+    "at": "final",
+    "sec": "resurse",
+    "t": "tf",
+    "q": "Lipsa educației școlare ajută la scăderea sărăciei.",
+    "a": false,
+    "e": "Fals: lipsa educației adâncește sărăcia, pentru că oamenii găsesc greu locuri de muncă bine plătite."
+   },
+   {
+    "id": "af8-6",
+    "at": "final",
+    "sec": "conflicte",
+    "t": "fill",
+    "q": "Malaria este o boală care poate fi ___ și tratată; aproape 95% dintre decesele cauzate de ea sunt în ___.",
+    "a": [
+     "prevenită",
+     "Africa"
+    ],
+    "o": [
+     "prevenită",
+     "moștenită",
+     "Africa",
+     "Europa"
+    ],
+    "e": "Boala poate fi prevenită (plase, medicamente) și tratată."
+   },
+   {
+    "id": "af8-7",
+    "at": "final",
+    "sec": "conflicte",
+    "t": "mcq",
+    "q": "Ce urmare au conflictele din multe state africane?",
+    "o": [
+     "răspândirea bolilor și a foametei",
+     "creșterea rapidă a numărului de școli",
+     "scăderea sărăciei",
+     "mai multă apă potabilă"
+    ],
+    "a": 0,
+    "e": "Conflictele închid școli și spitale, alungă oamenii și adâncesc sărăcia."
+   }
+  ],
+  "unit": "geografie-7-u2"
+ },
+ "africa-recapitulare": {
+  "title": "Recapitulare: Africa, populație, state și studii de caz",
+  "subject": "Geografie",
+  "url": "geografie-7/africa-recapitulare.html",
+  "q": [
+   {
+    "id": "afr-m1",
+    "at": "harta",
+    "sec": "harta",
+    "t": "mcq",
+    "q": "În ce regiune a Africii se află Egiptul?",
+    "o": [
+     "Africa de Est",
+     "Africa de Nord",
+     "Africa Centrală"
+    ],
+    "a": 1,
+    "e": "Egiptul e în nord-estul Africii de Nord."
+   },
+   {
+    "id": "afr-m2",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Cele mai multe state africane și-au obținut independența în secolul al XX-lea.",
+    "a": true,
+    "e": "Mai ales în jurul anului 1960."
+   },
+   {
+    "id": "afr-m3",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Care este cel mai întins stat al Africii?",
+    "o": [
+     "R.D. Congo",
+     "Sudan",
+     "Algeria"
+    ],
+    "a": 2,
+    "e": "Algeria; R.D. Congo e a doua."
+   },
+   {
+    "id": "afr-m4",
+    "at": "evaluare",
+    "sec": "evaluare",
+    "t": "tf",
+    "q": "Lesotho este o enclavă în Africa de Sud.",
+    "a": true,
+    "e": "Lesotho e înconjurat complet de Africa de Sud."
+   },
+   {
+    "id": "afr-1",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Care este un aspect demografic specific Africii?",
+    "o": [
+     "ponderea mare a vârstnicilor",
+     "repartiția uniformă a populației",
+     "predominarea populației rurale",
+     "migrația spre deșert"
+    ],
+    "a": 2,
+    "e": "Cei mai mulți africani trăiesc încă la sate, iar populația e foarte tânără."
+   },
+   {
+    "id": "afr-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește statul cu capitala lui.",
+    "pairs": [
+     [
+      "R.D. Congo",
+      "Kinshasa"
+     ],
+     [
+      "Egipt",
+      "Cairo"
+     ],
+     [
+      "Kenya",
+      "Nairobi"
+     ],
+     [
+      "Etiopia",
+      "Addis Abeba"
+     ]
+    ],
+    "e": "Capitale cerute la test."
+   },
+   {
+    "id": "afr-3",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Unde trăiesc mai ales popoarele berbero-arabe?",
+    "o": [
+     "în Africa de Nord",
+     "în Africa Centrală",
+     "în Africa de Sud",
+     "în Africa de Est"
+    ],
+    "a": 0,
+    "e": "La nord de Sahara și în Sahara; la sud de Sahara trăiesc alte popoare."
+   },
+   {
+    "id": "afr-4",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Tuaregii sunt un popor nomad din Sahara.",
+    "a": true,
+    "e": "Sunt berberi nomazi."
+   },
+   {
+    "id": "afr-5",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "fill",
+    "q": "Pigmeii trăiesc în pădurile din Africa ___, iar Alexandria este al doilea mare oraș din ___.",
+    "a": [
+     "Centrală",
+     "Egipt"
+    ],
+    "o": [
+     "Centrală",
+     "de Nord",
+     "Egipt",
+     "Africa de Sud"
+    ],
+    "e": "Pigmeii: pădurea ecuatorială; Alexandria: portul Egiptului."
+   },
+   {
+    "id": "afr-6",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Care e una dintre marile probleme ale populației Africii?",
+    "o": [
+     "pădurile prea întinse",
+     "apa potabilă insuficientă",
+     "bilanțul natural negativ al populației",
+     "prea mulți vârstnici"
+    ],
+    "a": 1,
+    "e": "Lipsa apei potabile, alături de sărăcie, foamete și boli."
+   },
+   {
+    "id": "afr-7",
+    "at": "final",
+    "sec": "evaluare",
+    "t": "num",
+    "q": "În ce an și-a proclamat independența Sudanul de Sud, cel mai nou stat african?",
+    "a": 2011,
+    "e": "În 2011, cu capitala Juba."
+   },
+   {
+    "id": "afr-8",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "La sud de Sahara, majoritatea africanilor sunt creștini.",
+    "a": true,
+    "e": "Creștinismul predomină la sud de Sahara; islamul, în nord."
+   }
+  ],
+  "unit": "geografie-7-u2"
+ },
+ "africa-relieful": {
+  "title": "Relieful Africii. Marele Rift African",
+  "subject": "Geografie",
+  "url": "geografie-7/africa-relieful.html",
+  "q": [
+   {
+    "id": "af2-m1",
+    "at": "podis",
+    "sec": "podis",
+    "t": "mcq",
+    "q": "Ce formă de relief ocupă cea mai mare parte a Africii?",
+    "o": [
+     "munții înalți",
+     "câmpiile",
+     "podișurile"
+    ],
+    "a": 2,
+    "e": "Africa e un continent-podiș, pe un scut vechi de roci dure."
+   },
+   {
+    "id": "af2-m2",
+    "at": "podis",
+    "sec": "podis",
+    "t": "mcq",
+    "q": "Care este cel mai înalt podiș al Africii?",
+    "o": [
+     "Podișul Etiopiei (Abisiniei)",
+     "Podișul Shaba (Katanga)",
+     "Podișul Angolei"
+    ],
+    "a": 0,
+    "e": "Are 3 000–3 500 m altitudine medie."
+   },
+   {
+    "id": "af2-m3",
+    "at": "munti",
+    "sec": "munti",
+    "t": "tf",
+    "q": "Munții Atlas s-au format prin vulcanism.",
+    "a": false,
+    "e": "Fals: Atlas sunt munți de încrețire, ca Munții Capului."
+   },
+   {
+    "id": "af2-m4",
+    "at": "munti",
+    "sec": "munti",
+    "t": "num",
+    "q": "Kilimanjaro are 5 895 m, iar vârful Moldoveanu 2 544 m. Cu câți metri e mai înalt Kilimanjaro?",
+    "a": 3351,
+    "e": "5 895 − 2 544 = 3 351 m."
+   },
+   {
+    "id": "af2-m5",
+    "at": "desert",
+    "sec": "desert",
+    "t": "match",
+    "q": "Potrivește forma din deșert cu descrierea.",
+    "pairs": [
+     [
+      "erg",
+      "câmp de dune de nisip"
+     ],
+     [
+      "hamadă",
+      "platou stâncos cu pietre"
+     ],
+     [
+      "oază",
+      "apă subterană la suprafață, cu viață"
+     ]
+    ],
+    "e": "Toate trei sunt specifice Saharei."
+   },
+   {
+    "id": "af2-m6",
+    "at": "rift",
+    "sec": "rift",
+    "t": "tf",
+    "q": "În șanțul Marelui Rift s-au format lacuri tectonice lungi și adânci.",
+    "a": true,
+    "e": "De exemplu Tanganyika și Malawi."
+   },
+   {
+    "id": "af2-1",
+    "at": "final",
+    "sec": "munti",
+    "t": "mcq",
+    "q": "Ce munți din Africa s-au format prin vulcanism?",
+    "o": [
+     "Atlas",
+     "Kilimanjaro",
+     "Munții Capului",
+     "Munții Scorpiei"
+    ],
+    "a": 1,
+    "e": "Kilimanjaro e un vulcan; Atlas și Capului sunt de încrețire, Scorpiei din mișcări pe verticală."
+   },
+   {
+    "id": "af2-2",
+    "at": "final",
+    "sec": "munti",
+    "t": "mcq",
+    "q": "Care sunt munții de pe teritoriul Africii formați prin încrețirea scoarței?",
+    "o": [
+     "Hoggar și Atlas",
+     "Kenya și Kilimanjaro",
+     "Atlas și Capului",
+     "Capului și Kenya"
+    ],
+    "a": 2,
+    "e": "Atlas (nord-vest) și Munții Capului (extremul sud)."
+   },
+   {
+    "id": "af2-3",
+    "at": "final",
+    "sec": "desert",
+    "t": "mcq",
+    "q": "Cum se numesc platourile stâncoase acoperite cu pietre din Sahara?",
+    "o": [
+     "erguri",
+     "oaze",
+     "ueduri",
+     "hamade"
+    ],
+    "a": 3,
+    "e": "Hamadele; ergurile sunt câmpuri de dune."
+   },
+   {
+    "id": "af2-4",
+    "at": "final",
+    "sec": "rift",
+    "t": "tf",
+    "q": "Marele Rift African se întinde de la Marea Roșie până spre fluviul Zambezi.",
+    "a": true,
+    "e": "E un șanț tectonic lung de mii de kilometri, cu vulcani și lacuri."
+   },
+   {
+    "id": "af2-5",
+    "at": "final",
+    "sec": "desert",
+    "t": "mcq",
+    "q": "De ce e deșert pe țărmul Atlanticului, în Namib?",
+    "o": [
+     "din cauza curentului rece al Benguelei",
+     "pentru că e lângă Ecuator",
+     "pentru că bat musonii",
+     "pentru că e la mare altitudine"
+    ],
+    "a": 0,
+    "e": "Aerul de deasupra curentului rece nu formează nori de ploaie."
+   },
+   {
+    "id": "af2-6",
+    "at": "final",
+    "sec": "podis",
+    "t": "match",
+    "q": "Potrivește unitatea de relief cu tipul ei.",
+    "pairs": [
+     [
+      "Shaba",
+      "podiș"
+     ],
+     [
+      "Congo",
+      "depresiune"
+     ],
+     [
+      "Somaliei",
+      "câmpie"
+     ],
+     [
+      "Scorpiei",
+      "munți"
+     ]
+    ],
+    "e": "Podișurile domină, depresiunile sunt între ele, câmpiile sunt pe lângă țărm."
+   },
+   {
+    "id": "af2-7",
+    "at": "final",
+    "sec": "rift",
+    "t": "tf",
+    "q": "Activitatea vulcanică din zona Marelui Rift s-a încheiat de mult.",
+    "a": false,
+    "e": "Fals: există vulcani activi, de exemplu Nyiragongo și Nyamuragira."
+   },
+   {
+    "id": "af2-8",
+    "at": "final",
+    "sec": "podis",
+    "t": "mcq",
+    "q": "Din ce vechi continent face parte Africa?",
+    "o": [
+     "Laurasia",
+     "Eurasia",
+     "Gondwana",
+     "Atlantida"
+    ],
+    "a": 2,
+    "e": "Africa e cel mai mare fragment din Gondwana, continentul din sudul Globului."
+   }
+  ],
+  "unit": "geografie-7-u2"
+ },
+ "egipt": {
+  "title": "Studiu de caz: Egipt",
+  "subject": "Geografie",
+  "url": "geografie-7/egipt.html",
+  "q": [
+   {
+    "id": "afe-m1",
+    "at": "natura",
+    "sec": "natura",
+    "t": "mcq",
+    "q": "În ce parte a Egiptului se află cel mai înalt vârf, Muntele Sfânta Ecaterina?",
+    "o": [
+     "în Deșertul Libiei",
+     "în Delta Nilului",
+     "în Peninsula Sinai"
+    ],
+    "a": 2,
+    "e": "Sfânta Ecaterina (2 637 m) e în Sinai, partea asiatică a Egiptului."
+   },
+   {
+    "id": "afe-m2",
+    "at": "natura",
+    "sec": "natura",
+    "t": "tf",
+    "q": "Depresiunea Qattara coboară sub nivelul mării.",
+    "a": true,
+    "e": "Ajunge la −133 m, în Deșertul Libiei."
+   },
+   {
+    "id": "afe-m3",
+    "at": "nilul",
+    "sec": "nilul",
+    "t": "mcq",
+    "q": "Ce lac s-a format în spatele barajului de la Assuan?",
+    "o": [
+     "lacul Victoria",
+     "lacul Nasser",
+     "lacul Ciad"
+    ],
+    "a": 1,
+    "e": "Lacul Nasser e un lac de acumulare."
+   },
+   {
+    "id": "afe-m4",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Cairo este cea mai mare metropolă a Africii.",
+    "a": true,
+    "e": "Capitala Egiptului e cel mai mare oraș al continentului."
+   },
+   {
+    "id": "afe-m5",
+    "at": "economia",
+    "sec": "economia",
+    "t": "mcq",
+    "q": "Ce cultură agricolă exportă Egiptul?",
+    "o": [
+     "cafea",
+     "cacao",
+     "bumbac"
+    ],
+    "a": 2,
+    "e": "Bumbacul, alături de legume, curmale, citrice și orez."
+   },
+   {
+    "id": "afe-1",
+    "at": "final",
+    "sec": "natura",
+    "t": "mcq",
+    "q": "Ce climă are cea mai mare parte a Egiptului?",
+    "o": [
+     "tropical-aridă",
+     "mediteraneană",
+     "ecuatorială",
+     "subecuatorială"
+    ],
+    "a": 0,
+    "e": "Clima mediteraneană e doar pe țărmul de nord."
+   },
+   {
+    "id": "afe-2",
+    "at": "final",
+    "sec": "nilul",
+    "t": "tf",
+    "q": "În Egipt, Nilul primește mulți afluenți.",
+    "a": false,
+    "e": "Fals: Nilul străbate Egiptul fără niciun afluent."
+   },
+   {
+    "id": "afe-3",
+    "at": "final",
+    "sec": "oameni",
+    "t": "match",
+    "q": "Potrivește orașul cu ce îl face cunoscut.",
+    "pairs": [
+     [
+      "Cairo",
+      "capitala, cu universitatea Al-Azhar"
+     ],
+     [
+      "Alexandria",
+      "cel mai cunoscut port, cu vechiul Far"
+     ],
+     [
+      "Giza",
+      "Marile Piramide și Sfinxul"
+     ],
+     [
+      "Port Said",
+      "intrarea în Canalul Suez"
+     ]
+    ],
+    "e": "Cele mai cunoscute orașe ale Egiptului."
+   },
+   {
+    "id": "afe-4",
+    "at": "final",
+    "sec": "nilul",
+    "t": "fill",
+    "q": "Herodot spunea că Egiptul e „un dar al ___”; în spatele barajului de la Assuan se află lacul ___.",
+    "a": [
+     "Nilului",
+     "Nasser"
+    ],
+    "o": [
+     "Nilului",
+     "Deșertului",
+     "Nasser",
+     "Victoria"
+    ],
+    "e": "Fără Nil, Egiptul ar fi doar deșert."
+   },
+   {
+    "id": "afe-5",
+    "at": "final",
+    "sec": "nilul",
+    "t": "num",
+    "q": "Ce procent din teritoriul Egiptului ocupă valea și delta Nilului?",
+    "a": 4,
+    "e": "Doar 4%, dar aici trăiesc circa 90% din egipteni."
+   },
+   {
+    "id": "afe-6",
+    "at": "final",
+    "sec": "oameni",
+    "t": "mcq",
+    "q": "Cum se numesc creștinii din Egipt?",
+    "o": [
+     "copții",
+     "beduinii",
+     "berberii",
+     "tuaregii"
+    ],
+    "a": 0,
+    "e": "Copții sunt minoritatea creștină; majoritatea egiptenilor sunt musulmani."
+   },
+   {
+    "id": "afe-7",
+    "at": "final",
+    "sec": "economia",
+    "t": "tf",
+    "q": "Canalul Suez leagă Marea Mediterană de Marea Roșie.",
+    "a": true,
+    "e": "Între Port Said și Suez."
+   },
+   {
+    "id": "afe-8",
+    "at": "final",
+    "sec": "natura",
+    "t": "mcq",
+    "q": "Ce deșert se află la vest de Nil?",
+    "o": [
+     "Deșertul de Est",
+     "Deșertul Libiei",
+     "Deșertul Nubiei",
+     "Deșertul Namib"
+    ],
+    "a": 1,
+    "e": "Deșertul Libiei, cu depresiunea Qattara și oaza Siwa."
+   }
+  ],
+  "unit": "geografie-7-u2"
+ },
+ "rd-congo": {
+  "title": "Studiu de caz: Republica Democratică Congo",
+  "subject": "Geografie",
+  "url": "geografie-7/rd-congo.html",
+  "q": [
+   {
+    "id": "afc-m1",
+    "at": "natura",
+    "sec": "natura",
+    "t": "mcq",
+    "q": "Cum se numea R.D. Congo până în 1997?",
+    "o": [
+     "Zair",
+     "Zambia",
+     "Gabon"
+    ],
+    "a": 0,
+    "e": "Republica Zair."
+   },
+   {
+    "id": "afc-m2",
+    "at": "natura",
+    "sec": "natura",
+    "t": "tf",
+    "q": "Cel mai înalt vârf al R.D. Congo, Margherita, se află în Munții Ruwenzori.",
+    "a": true,
+    "e": "Are 5 109 m."
+   },
+   {
+    "id": "afc-m3",
+    "at": "ape",
+    "sec": "ape",
+    "t": "mcq",
+    "q": "Care este principalul afluent al fluviului Congo?",
+    "o": [
+     "Ubangi",
+     "Kasai",
+     "Zambezi"
+    ],
+    "a": 1,
+    "e": "Kasai; Ubangi e tot afluent, dar mai mic."
+   },
+   {
+    "id": "afc-m4",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Limba oficială a R.D. Congo este franceza.",
+    "a": true,
+    "e": "E folosită în școli, administrație și relații internaționale."
+   },
+   {
+    "id": "afc-m5",
+    "at": "economia",
+    "sec": "economia",
+    "t": "mcq",
+    "q": "Ce activitate predomină în industria R.D. Congo?",
+    "o": [
+     "mineritul",
+     "construcția de mașini",
+     "industria textilă"
+    ],
+    "a": 0,
+    "e": "Cobalt, cupru, coltan, diamante, aur."
+   },
+   {
+    "id": "afc-1",
+    "at": "final",
+    "sec": "natura",
+    "t": "mcq",
+    "q": "Ce loc ocupă R.D. Congo în Africa după suprafață?",
+    "o": [
+     "primul",
+     "al doilea",
+     "al treilea",
+     "al cincilea"
+    ],
+    "a": 1,
+    "e": "E a doua, după Algeria."
+   },
+   {
+    "id": "afc-2",
+    "at": "final",
+    "sec": "ape",
+    "t": "tf",
+    "q": "Fluviul Congo are cel mai mare debit din Africa.",
+    "a": true,
+    "e": "E primul din Africa și al doilea de pe Glob ca debit, după Amazon."
+   },
+   {
+    "id": "afc-3",
+    "at": "final",
+    "sec": "ape",
+    "t": "match",
+    "q": "Potrivește animalul cu descrierea.",
+    "pairs": [
+     [
+      "okapi",
+      "„girafa pădurii”"
+     ],
+     [
+      "bonobo",
+      "maimuță care trăiește liberă doar în R.D. Congo"
+     ],
+     [
+      "gorila de munte",
+      "poate trece de 200 kg"
+     ]
+    ],
+    "e": "Animale ocrotite în parcurile naționale."
+   },
+   {
+    "id": "afc-4",
+    "at": "final",
+    "sec": "natura",
+    "t": "mcq",
+    "q": "Ce climă are partea centrală a țării?",
+    "o": [
+     "subecuatorială",
+     "tropical-aridă",
+     "ecuatorială",
+     "mediteraneană"
+    ],
+    "a": 2,
+    "e": "Ecuatorul trece prin țară; în sud e subecuatorială, în munți etajată."
+   },
+   {
+    "id": "afc-5",
+    "at": "final",
+    "sec": "economia",
+    "t": "num",
+    "q": "Câți congolezi din 100 au acces la electricitate?",
+    "a": 17,
+    "e": "Doar 17%: energia nu ajunge, deși fluviul Congo are un potențial uriaș."
+   },
+   {
+    "id": "afc-6",
+    "at": "final",
+    "sec": "oameni",
+    "t": "fill",
+    "q": "Capitala R.D. Congo este ___, iar Nyiragongo este un ___ activ.",
+    "a": [
+     "Kinshasa",
+     "vulcan"
+    ],
+    "o": [
+     "Kinshasa",
+     "Lubumbashi",
+     "vulcan",
+     "lac"
+    ],
+    "e": "Kinshasa e cel mai mare oraș; Nyiragongo e în munții Virunga."
+   },
+   {
+    "id": "afc-7",
+    "at": "final",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Densitatea medie a populației R.D. Congo este foarte mare, peste 200 loc./km² în toată țara.",
+    "a": false,
+    "e": "Fals: media e cam 45 loc./km²; peste 200 doar în vest, între Kinshasa și Boma."
+   },
+   {
+    "id": "afc-8",
+    "at": "final",
+    "sec": "economia",
+    "t": "mcq",
+    "q": "De ce e R.D. Congo una dintre cele mai sărace țări, deși are multe resurse?",
+    "o": [
+     "nu are deloc resurse",
+     "din cauza conflictelor permanente",
+     "are prea puțini locuitori",
+     "e acoperită de deșert"
+    ],
+    "a": 1,
+    "e": "Conflictele interne țin economia slabă și oamenii în sărăcie."
+   }
+  ],
+  "unit": "geografie-7-u2"
+ },
+ "sahara": {
+  "title": "Studiu de caz: Sahara",
+  "subject": "Geografie",
+  "url": "geografie-7/sahara.html",
+  "q": [
+   {
+    "id": "af9-m1",
+    "at": "natura",
+    "sec": "natura",
+    "t": "mcq",
+    "q": "Ce climă are Sahara?",
+    "o": [
+     "tropicală aridă",
+     "ecuatorială umedă",
+     "mediteraneană"
+    ],
+    "a": 0,
+    "e": "Sub 150 mm de ploaie pe an, zile fierbinți și nopți reci."
+   },
+   {
+    "id": "af9-m2",
+    "at": "natura",
+    "sec": "natura",
+    "t": "tf",
+    "q": "Cel mai înalt vârf din Sahara, Emi Koussi, se află în Munții Tibesti.",
+    "a": true,
+    "e": "Are 3 415 m."
+   },
+   {
+    "id": "af9-m3",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "mcq",
+    "q": "Unde trăiesc comunitățile sedentare din Sahara?",
+    "o": [
+     "pe dune",
+     "pe hamade",
+     "în oaze"
+    ],
+    "a": 2,
+    "e": "Doar în oaze apa permite agricultura."
+   },
+   {
+    "id": "af9-m4",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Sahara are o rețea densă de căi ferate.",
+    "a": false,
+    "e": "Fals: distanțele, nisipul și lipsa apei fac drumurile greu de construit."
+   },
+   {
+    "id": "af9-m5",
+    "at": "sahel",
+    "sec": "sahel",
+    "t": "mcq",
+    "q": "Ce este Sahelul?",
+    "o": [
+     "un lanț de munți vulcanici din Sahara",
+     "zona semiaridă de la sudul Saharei",
+     "un fluviu"
+    ],
+    "a": 1,
+    "e": "Face trecerea de la deșert la savană."
+   },
+   {
+    "id": "af9-1",
+    "at": "final",
+    "sec": "natura",
+    "t": "match",
+    "q": "Potrivește elementul din Sahara cu exemplul.",
+    "pairs": [
+     [
+      "cel mai mare ued",
+      "Dra'a"
+     ],
+     [
+      "cel mai mare șot",
+      "El Djerid"
+     ],
+     [
+      "cel mai înalt vârf",
+      "Emi Koussi"
+     ]
+    ],
+    "e": "Recordurile Saharei."
+   },
+   {
+    "id": "af9-2",
+    "at": "final",
+    "sec": "oameni",
+    "t": "mcq",
+    "q": "Ce popor trăiește mai ales în Sahara?",
+    "o": [
+     "bantu",
+     "berberii",
+     "pigmeii",
+     "boșimanii"
+    ],
+    "a": 1,
+    "e": "Majoritatea locuitorilor Saharei sunt berberi; tuaregii sunt berberi nomazi."
+   },
+   {
+    "id": "af9-3",
+    "at": "final",
+    "sec": "natura",
+    "t": "tf",
+    "q": "Plantele din Sahara au frunze mari și rădăcini scurte.",
+    "a": false,
+    "e": "Fals: au frunze mici, acoperite cu ceară, și rădăcini foarte lungi, ca să ajungă la apă și să piardă puțină."
+   },
+   {
+    "id": "af9-4",
+    "at": "final",
+    "sec": "oameni",
+    "t": "mcq",
+    "q": "Ce resursă se găsește în subsolul Saharei?",
+    "o": [
+     "petrol",
+     "cărbune de pădure",
+     "lemn",
+     "turbă"
+    ],
+    "a": 0,
+    "e": "Petrol și gaze naturale (Libia, Algeria), uraniu (Niger), fier (Mauritania)."
+   },
+   {
+    "id": "af9-5",
+    "at": "final",
+    "sec": "sahel",
+    "t": "fill",
+    "q": "Transformarea unei regiuni în deșert se numește ___; zona semiaridă de la sudul Saharei se numește ___.",
+    "a": [
+     "deșertificare",
+     "Sahel"
+    ],
+    "o": [
+     "deșertificare",
+     "eroziune",
+     "Sahel",
+     "Magreb"
+    ],
+    "e": "Sahelul e amenințat de deșertificare."
+   },
+   {
+    "id": "af9-6",
+    "at": "final",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Dromaderul e animalul cel mai bine adaptat la viața în deșert și a fost folosit pentru caravane.",
+    "a": true,
+    "e": "Poate rezista mult fără apă și merge ușor pe nisip."
+   },
+   {
+    "id": "af9-7",
+    "at": "final",
+    "sec": "oameni",
+    "t": "num",
+    "q": "O regiune din Sahara are 600 000 km² și 300 000 de locuitori. Câți km² revin, în medie, unui singur locuitor?",
+    "a": 2,
+    "e": "600 000 : 300 000 = 2 km² pentru fiecare om; densitatea e de doar 0,5 locuitori pe km²."
+   }
+  ],
+  "unit": "geografie-7-u2"
+ },
  "al-doilea-razboi": {
   "title": "Al Doilea Război Mondial: alianțe militare și fronturile de luptă (1939–1945). România și Al Doilea Război Mondial. Conferința de Pace",
   "subject": "Istorie",
@@ -110506,4 +112876,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Geografie 7, unitatea 2: Africa. Caracterizare geografică", "url": "geografie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

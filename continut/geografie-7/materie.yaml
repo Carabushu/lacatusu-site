@@ -1,0 +1,20 @@
+nume: Geografie
+clasa: 7
+clasa_text: a VII-a
+ordine: 9
+clasa_css: geo
+culoare: "#4a5a12"
+profesor: geografie
+descriere: Continentele lumii (Asia, Africa, cele două Americi, Australia, Oceania și Antarctica), cu relieful, apele, clima, oamenii și orașele lor, plus problemele mediului.
+manual: /mnt/project-files/Geografie_7
+unitati:
+  - titlu: Asia. Caracterizare geografică
+    lectii: []
+  - titlu: Africa. Caracterizare geografică
+    lectii: [africa-pozitia, africa-relieful, africa-ape-clima, africa-cadrul-natural, africa-harta-politica, africa-populatia, africa-orasele, africa-probleme, sahara, egipt, rd-congo, africa-de-sud, africa-recapitulare]
+  - titlu: America de Nord și America de Sud. Caracterizare geografică
+    lectii: []
+  - titlu: Australia și Oceania. Antarctica. Caracterizare geografică
+    lectii: []
+  - titlu: Elemente de geografia mediului înconjurător
+    lectii: []
