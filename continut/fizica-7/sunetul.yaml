@@ -1,0 +1,122 @@
+slug: sunetul
+titlu: "Sunetul"
+eticheta: "Fizică · Unitatea 6 · Lecția 4 din 9"
+intrebare: "De ce nu se aude nimic în spațiul cosmic, deși acolo se petrec explozii uriașe?"
+intro: "Auzi vocea unui prieten pentru că vibrațiile lui ajung până la urechile tale printr-un **mediu**, aerul. Afli ce este **acustica**, ce sunt **undele sonore**, de ce sunt **longitudinale**, ce sunt **compresiile** și **rarefierile** și de ce sunetul **nu se propagă în vid**."
+durata: cam 25 de minute
+descriere: "Sunetul pentru clasa a VII-a: acustică, vibrație, unde sonore longitudinale, compresii și rarefieri, diapazon, sunetul nu se propagă în vid, experimentul cu soneria sub clopot."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un diapazon vibrează și trimite spre dreapta arce concentrice, unde sonore">
+  <rect x="60" y="250" width="26" height="110" rx="6" fill="#fff"/><rect x="40" y="110" width="18" height="150" rx="8" fill="#fff"/><rect x="88" y="110" width="18" height="150" rx="8" fill="#fff"/>
+  <g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M150 140 Q175 200 150 260"/><path d="M200 110 Q240 200 200 290"/><path d="M250 80 Q305 200 250 320"/><path d="M300 50 Q370 200 300 350"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700"><text x="20" y="60" font-size="26">Sunetul</text><text x="40" y="385" font-size="18">diapazon</text></g>
+  </svg>
+desen_note:
+  "diapazon": "Dispozitiv de laborator care, lovit cu un ciocan special, vibrează și produce unde sonore."
+ghiceste:
+  intrebare: "Un astronaut lovește cu o cheie o navă spațială, în afara navei, în vid. Un alt astronaut, în vid, la 5 m, fără radio. Ce aude?"
+  variante: "a) Un bubuit puternic · b) Un zgomot slab · c) Nimic"
+  raspuns: |
+    **c)** În vid nu există particule care să transmită vibrația, deci **sunetul nu se propagă**. Astronauții vorbesc între ei prin **radio** (unde electromagnetice, care merg și prin vid), sau prin atingere, când cască lovește cască.
+sectiuni:
+- id: acustica
+  titlu: "Acustica și sursele sonore"
+  toc: Acustica
+  md: |
+    **Acustica** este partea fizicii care studiază **producerea, propagarea, percepția** și **proprietățile undelor sonore** în gaze, lichide și solide. Lumina o percepi cu ochii, sunetul cu urechile.
+
+    :::box Experiment: ce vibrează?
+    1. Lovește un **diapazon** cu un ciocan de cauciuc și atinge-i brațele cu degetul: **simți vibrația**.
+    2. Lovește un diapazon și apropie de el un al doilea, de aceeași înălțime: și acesta începe să vibreze.
+    3. Întinde un fir elastic între mâini și trage-l cu un deget: firul vibrează și se aude un sunet.
+    4. Pune mâna pe difuzorul unui radio dat tare: **membrana vibrează**.
+    Concluzia: orice **sunet** are la origine un corp care **vibrează**.
+    :::
+
+    :::box Definiții
+    **Vibrația** este mișcarea rapidă, repetată, periodică, de o parte și de alta a poziției de echilibru a unui corp sau a particulelor unui mediu.
+    **Sunetul** este **senzația auditivă** produsă de undele sonore.
+    :::
+
+    [[mini]]
+- id: unde
+  titlu: "Undele sonore"
+  toc: Unde
+  md: |
+    Brațele unui diapazon, dacă vibrează, împing aerul din jur: particulele din apropiere se **apropie** (zonă deasă = **compresie**), apoi se **depărtează** (zonă rară = **rarefiere**). Aceste zone se succed și se propagă din aproape în aproape.
+
+    :::cards
+    **Compresia** zonă în care particulele aerului sunt mai apropiate; presiunea e mai mare.
+    **Rarefierea** zonă în care particulele aerului sunt mai depărtate; presiunea e mai mică.
+    **Unda sonoră** variație continuă a presiunii aerului, care se propagă; este o undă mecanică **longitudinală**.
+    :::
+
+    [[lab diapazon]]
+
+    :::box Sunetul și mediul
+    Undele sonore au nevoie de un **mediu elastic** (gaz, lichid sau solid). **Nu se propagă prin vid.** De aceea exploziile de pe Soare nu se aud pe Pământ.
+    :::
+
+    [[mini]]
+- id: aplicatii
+  titlu: "Soneria sub clopot"
+  toc: Aplicații
+  md: |
+    :::rezolvat Exemplu rezolvat: ceasul sub clopot
+    Un ceas deșteptător sună sub un clopot de sticlă și se aude alarma. Dintr-un clopot din care s-a scos aerul pornești alt ceas. Ce se întâmplă? Explică.
+    - Soneria vibrează în ambele cazuri: sursa sonoră există.
+    - Fără aer, nu mai există **particule** care să preia vibrația și s-o transmită din aproape în aproape.
+    - Concluzie: sunetul **nu se aude**, deși ceasul sună: fără mediu, nu există undă sonoră care să ajungă la tine.
+    :::
+
+    :::randul Rândul tău: pe Lună
+    Pe Pământ, o persoană strigă într-o prăpastie și ecoul se aude. Pe Lună strigătul n-ar putea fi auzit, deoarece Luna nu are ... (un singur cuvânt: ce lipsește?)
+    raspuns: atmosferă / atmosfera / aer
+    indiciu: Sunetul are nevoie de un mediu material care să transmită vibrația.
+    rezolvare: Luna nu are **atmosferă** (aer), deci nu există un mediu care să propage undele sonore.
+    :::
+
+    [[lab clopot]]
+
+    [[mini]]
+pe_scurt:
+- "**Acustica** studiază producerea, propagarea și percepția **undelor sonore**."
+- "Orice sunet are la origine o **sursă care vibrează** (diapazon, coardă, membrană)."
+- "**Sunetul** = senzația auditivă produsă de undele sonore."
+- "Undele sonore sunt **longitudinale**: în aer se formează **compresii** și **rarefieri**."
+- "Sunetul are nevoie de un **mediu elastic** și **nu se propagă în vid**."
+greseli:
+- ["Sunetul se aude și în vid.", "Fără mediu (vid) sunetul nu se propagă; exploziile solare nu se aud."]
+- ["Undele sonore sunt transversale.", "Undele sonore din aer sunt longitudinale (compresii și rarefieri)."]
+- ["Aerul se deplasează de la sursă la ureche.", "Particulele oscilează pe loc; se transmite unda."]
+- ["Sunetul și vibrația sunt același lucru.", "Vibrația e mișcarea sursei; sunetul e senzația produsă de unda sonoră."]
+glosar:
+- [acustică, "partea fizicii care studiază sunetul"]
+- [sunet, "senzația auditivă produsă de undele sonore"]
+- [vibrație, "mișcare rapidă, repetată, de o parte și de alta a poziției de echilibru"]
+- [undă sonoră, "undă mecanică longitudinală, variație a presiunii mediului"]
+- [compresie, "zonă în care particulele mediului sunt mai apropiate"]
+- [rarefiere, "zonă în care particulele mediului sunt mai depărtate"]
+- [diapazon, "dispozitiv care vibrează și produce un sunet de înălțime fixă"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul VI, lecția „Producerea și percepția sunetelor”, secțiunea „Sunetul” (acustică, sunet, vibrație, experimente, unde sonore)."
+- "[Sound](https://en.wikipedia.org/wiki/Sound) și [Acoustics](https://en.wikipedia.org/wiki/Acoustics) (Wikipedia): sunetul ca undă mecanică longitudinală, compresii și rarefieri, nevoia unui mediu."
+- "Desenele și laboratoarele sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [valuri.html, "Lecția anterioară: Valuri"]
+- [producerea-sunetelor.html, "Lecția următoare: Producerea sunetelor"]
+intrebari:
+- {id: "fyn-m1", at: acustica, sec: acustica, t: mcq, q: "Acustica este partea fizicii care studiază:", o: ["lumina", "sunetul", "căldura", "forțele"], a: 1, e: "Producerea, propagarea, percepția și proprietățile undelor sonore."}
+- {id: "fyn-m2", at: acustica, sec: acustica, t: tf, q: "Orice sunet are la origine un corp care vibrează.", a: true, e: "Diapazon, coardă, membrana difuzorului: toate vibrează."}
+- {id: "fyn-m3", at: unde, sec: unde, t: mcq, q: "Undele sonore din aer sunt:", o: ["transversale", "longitudinale", "electromagnetice", "seismice de suprafață"], a: 1, e: "Compresii și rarefieri pe direcția de propagare."}
+- {id: "fyn-m4", at: unde, sec: unde, t: tf, q: "Sunetul se propagă prin vid.", a: false, e: "Corect: sunetul nu se propagă prin vid, are nevoie de un mediu elastic."}
+- {id: "fyn-m5", at: aplicatii, sec: aplicatii, t: mcq, q: "Un ceas deșteptător sună sub un clopot din care s-a scos aerul. Ce auzi?", o: ["sunet puternic", "sunet foarte slab sau nimic", "doar ecou", "un sunet mai înalt"], a: 1, e: "Fără aer nu există mediu care să transmită vibrația."}
+- {id: "fyn-m6", at: aplicatii, sec: aplicatii, t: tf, q: "Exploziile de pe Soare se aud pe Pământ.", a: false, e: "Corect: între Soare și Pământ e aproape vid, deci nu se aud."}
+- {id: "fyn-1", at: final, sec: acustica, t: mcq, q: "Sunetul este:", o: ["o culoare", "senzația auditivă produsă de undele sonore", "o forță", "o mărime electrică"], a: 1, e: "Definiția din manual."}
+- {id: "fyn-2", at: final, sec: acustica, t: match, q: "Potrivește sursa sonoră cu ceea ce vibrează.", pairs: [["diapazonul", "brațele lui"], ["radioul", "membrana difuzorului"], ["chitara", "coarda"]], e: "În fiecare caz sunetul apare când ceva vibrează."}
+- {id: "fyn-3", at: final, sec: unde, t: tf, q: "O compresie este o zonă în care particulele aerului sunt mai apropiate.", a: true, e: "Rarefierea este zona în care sunt mai depărtate."}
+- {id: "fyn-4", at: final, sec: unde, t: mcq, q: "Într-o undă sonoră, particulele de aer:", o: ["se deplasează de la sursă la ureche", "oscilează pe direcția de propagare", "oscilează perpendicular pe propagare", "stau nemișcate"], a: 1, e: "Undă longitudinală: oscilația are direcția propagării."}
+- {id: "fyn-5", at: final, sec: unde, t: tf, q: "Undele sonore au nevoie de un mediu elastic ca să se propage.", a: true, e: "Gaz, lichid sau solid; nu și vid."}
+- {id: "fyn-6", at: final, sec: aplicatii, t: mcq, q: "Strigătul unei persoane pe Lună nu s-ar auzi deoarece:", o: ["Luna nu are atmosferă", "gravitația Lunii e mică", "temperatura e scăzută", "e noapte"], a: 0, e: "Fără atmosferă nu există mediu pentru propagarea sunetului."}
+- {id: "fyn-7", at: final, sec: aplicatii, t: tf, q: "Sunetul se propagă prin solide și prin lichide, nu doar prin aer.", a: true, e: "Orice mediu elastic transmite sunetul."}
+- {id: "fyn-8", at: final, sec: acustica, t: tf, q: "Vibrația este o mișcare periodică de o parte și de alta a poziției de echilibru.", a: true, e: "Aceasta este definiția vibrației."}

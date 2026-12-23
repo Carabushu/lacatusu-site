@@ -40360,6 +40360,376 @@ window.BANK = {
   ],
   "unit": "engleza-7-u7"
  },
+ "calitatile-sunetului": {
+  "title": "Calitățile sunetului",
+  "subject": "Fizică",
+  "url": "fizica-7/calitatile-sunetului.html",
+  "q": [
+   {
+    "id": "fyq-m1",
+    "at": "instrumente",
+    "sec": "instrumente",
+    "t": "mcq",
+    "q": "Vioara este un instrument:",
+    "o": [
+     "de percuție",
+     "de suflat",
+     "cu coarde frecate",
+     "electric"
+    ],
+    "a": 2,
+    "e": "Coarde frecate cu arcușul."
+   },
+   {
+    "id": "fyq-m2",
+    "at": "instrumente",
+    "sec": "instrumente",
+    "t": "tf",
+    "q": "Toba este un instrument de percuție.",
+    "a": true,
+    "e": "Membrana ei e lovită."
+   },
+   {
+    "id": "fyq-m3",
+    "at": "calitati",
+    "sec": "calitati",
+    "t": "mcq",
+    "q": "Înălțimea unui sunet depinde de:",
+    "o": [
+     "frecvență",
+     "durată",
+     "amplitudine",
+     "timbru"
+    ],
+    "a": 0,
+    "e": "Mărimea fizică asociată înălțimii este frecvența."
+   },
+   {
+    "id": "fyq-m4",
+    "at": "calitati",
+    "sec": "calitati",
+    "t": "tf",
+    "q": "Tăria unui sunet se măsoară în decibeli.",
+    "a": true,
+    "e": "Nivelul de intensitate sonoră, în dB."
+   },
+   {
+    "id": "fyq-m5",
+    "at": "calitati",
+    "sec": "calitati",
+    "t": "mcq",
+    "q": "Calitatea care îți permite să deosebești două instrumente care cântă aceeași notă este:",
+    "o": [
+     "timbrul",
+     "durata",
+     "înălțimea",
+     "tăria"
+    ],
+    "a": 0,
+    "e": "Timbrul."
+   },
+   {
+    "id": "fyq-m6",
+    "at": "calitati",
+    "sec": "calitati",
+    "t": "num",
+    "q": "Pornești de la o notă cu frecvența de 100 Hz. Care e frecvența, în hertzi, a notei cu o octavă mai sus (frecvență dublă)?",
+    "a": 200,
+    "e": "O octavă mai sus: frecvența de 2 ori mai mare: 200 Hz."
+   },
+   {
+    "id": "fyq-1",
+    "at": "final",
+    "sec": "instrumente",
+    "t": "match",
+    "q": "Potrivește instrumentul cu categoria lui.",
+    "pairs": [
+     [
+      "toba",
+      "percuție"
+     ],
+     [
+      "naiul",
+      "suflat"
+     ],
+     [
+      "chitara",
+      "coarde"
+     ]
+    ],
+    "e": "Fiecare produce sunetul altfel."
+   },
+   {
+    "id": "fyq-2",
+    "at": "final",
+    "sec": "instrumente",
+    "t": "tf",
+    "q": "Pianul este, după manual, un instrument cu coarde lovite.",
+    "a": true,
+    "e": "Coardele lui sunt lovite de ciocănele."
+   },
+   {
+    "id": "fyq-3",
+    "at": "final",
+    "sec": "instrumente",
+    "t": "tf",
+    "q": "Tulnicul e un instrument de percuție.",
+    "a": false,
+    "e": "Corect: tulnicul e un instrument de suflat, tradițional."
+   },
+   {
+    "id": "fyq-4",
+    "at": "final",
+    "sec": "calitati",
+    "t": "mcq",
+    "q": "Care dintre următoarele note are frecvența cea mai mare?",
+    "o": [
+     "Do (261,6 Hz)",
+     "Mi (329,6 Hz)",
+     "La (440 Hz)",
+     "Si (493,9 Hz)"
+    ],
+    "a": 3,
+    "e": "Si, 493,9 Hz."
+   },
+   {
+    "id": "fyq-5",
+    "at": "final",
+    "sec": "calitati",
+    "t": "tf",
+    "q": "Sunetele ascuțite sunt sunete înalte, cu frecvență mare.",
+    "a": true,
+    "e": "Sunetele grave au frecvență mică."
+   },
+   {
+    "id": "fyq-6",
+    "at": "final",
+    "sec": "calitati",
+    "t": "mcq",
+    "q": "Durata unui sunet se calculează:",
+    "o": [
+     "din momentul impactului până la dispariția ultimei vibrații percepute",
+     "din momentul în care îl auzi până pleci",
+     "după frecvență",
+     "după culoare"
+    ],
+    "a": 0,
+    "e": "Aceasta e definiția din manual."
+   },
+   {
+    "id": "fyq-7",
+    "at": "final",
+    "sec": "calitati",
+    "t": "match",
+    "q": "Potrivește calitatea sunetului cu mărimea fizică asociată.",
+    "pairs": [
+     [
+      "înălțimea",
+      "frecvența"
+     ],
+     [
+      "tăria",
+      "nivelul de intensitate sonoră"
+     ],
+     [
+      "timbrul",
+      "forma undei, dată de sursă"
+     ]
+    ],
+    "e": "Durata nu are mărime separată în această lecție."
+   },
+   {
+    "id": "fyq-8",
+    "at": "final",
+    "sec": "calitati",
+    "t": "num",
+    "q": "O notă are frecvența de 330 Hz. O notă cu o octavă mai sus are frecvența dublă. Care este ea, în hertzi?",
+    "a": 660,
+    "e": "330 · 2 = 660 Hz."
+   }
+  ],
+  "unit": "fizica-7-u6"
+ },
+ "caracteristicile-sunetului": {
+  "title": "Caracteristicile undei sonore",
+  "subject": "Fizică",
+  "url": "fizica-7/caracteristicile-sunetului.html",
+  "q": [
+   {
+    "id": "fyc-m1",
+    "at": "amplitudine",
+    "sec": "amplitudine",
+    "t": "mcq",
+    "q": "Tăria unui sunet depinde de:",
+    "o": [
+     "frecvență",
+     "amplitudinea undei",
+     "lungimea de undă",
+     "temperatura sursei"
+    ],
+    "a": 1,
+    "e": "Amplitudine mai mare = sunet mai tare."
+   },
+   {
+    "id": "fyc-m2",
+    "at": "amplitudine",
+    "sec": "amplitudine",
+    "t": "tf",
+    "q": "Nivelul de intensitate sonoră se măsoară în decibeli.",
+    "a": true,
+    "e": "Unitatea este decibelul (dB)."
+   },
+   {
+    "id": "fyc-m3",
+    "at": "viteza",
+    "sec": "viteza",
+    "t": "num",
+    "q": "Un fulger cade la 1 020 m. După câte secunde auzi tunetul? (c = 340 m/s)",
+    "a": 3,
+    "e": "t = d / c = 1 020 / 340 = 3 s."
+   },
+   {
+    "id": "fyc-m4",
+    "at": "viteza",
+    "sec": "viteza",
+    "t": "mcq",
+    "q": "Sunetul se propagă cel mai repede în:",
+    "o": [
+     "aer",
+     "apă",
+     "oțel",
+     "vid"
+    ],
+    "a": 2,
+    "e": "În oțel: aproximativ 5 960 m/s."
+   },
+   {
+    "id": "fyc-m5",
+    "at": "frecventa",
+    "sec": "frecventa",
+    "t": "num",
+    "q": "O undă sonoră are frecvența de 170 Hz în aer (c = 340 m/s). Care este lungimea de undă, în metri?",
+    "a": 2,
+    "e": "λ = c / ν = 340 / 170 = 2 m."
+   },
+   {
+    "id": "fyc-m6",
+    "at": "frecventa",
+    "sec": "frecventa",
+    "t": "tf",
+    "q": "Urechea omului aude în general sunete cu frecvența între 20 Hz și 20 kHz.",
+    "a": true,
+    "e": "Sub 20 Hz sunt infrasunete, peste 20 kHz ultrasunete."
+   },
+   {
+    "id": "fyc-m7",
+    "at": "aplicatii",
+    "sec": "aplicatii",
+    "t": "tf",
+    "q": "Ecograful și sonarul folosesc ultrasunete.",
+    "a": true,
+    "e": "Folosesc ecoul ultrasunetelor."
+   },
+   {
+    "id": "fyc-1",
+    "at": "final",
+    "sec": "amplitudine",
+    "t": "tf",
+    "q": "Un sunet produs de o sursă cu amplitudine mai mare este mai tare.",
+    "a": true,
+    "e": "Amplitudinea determină tăria."
+   },
+   {
+    "id": "fyc-2",
+    "at": "final",
+    "sec": "viteza",
+    "t": "mcq",
+    "q": "Viteza sunetului în aer la 15 °C este aproximativ:",
+    "o": [
+     "34 m/s",
+     "340 m/s",
+     "3 400 m/s",
+     "300 000 km/s"
+    ],
+    "a": 1,
+    "e": "Cam 340 m/s."
+   },
+   {
+    "id": "fyc-3",
+    "at": "final",
+    "sec": "viteza",
+    "t": "num",
+    "q": "Un sunet merge prin apă cu 1 500 m/s. Ce distanță parcurge în 2 s, în metri?",
+    "a": 3000,
+    "e": "d = c · t = 1 500 · 2 = 3 000 m."
+   },
+   {
+    "id": "fyc-4",
+    "at": "final",
+    "sec": "viteza",
+    "t": "tf",
+    "q": "Viteza sunetului în aer crește când crește temperatura.",
+    "a": true,
+    "e": "331 m/s la 0 °C, 340 m/s la 15 °C, 366 m/s la 100 °C."
+   },
+   {
+    "id": "fyc-5",
+    "at": "final",
+    "sec": "frecventa",
+    "t": "match",
+    "q": "Potrivește domeniul cu frecvențele lui.",
+    "pairs": [
+     [
+      "infrasunete",
+      "sub 20 Hz"
+     ],
+     [
+      "sunete audibile",
+      "20 Hz – 20 kHz"
+     ],
+     [
+      "ultrasunete",
+      "peste 20 kHz"
+     ]
+    ],
+    "e": "Urechea umană aude doar sunetele."
+   },
+   {
+    "id": "fyc-6",
+    "at": "final",
+    "sec": "frecventa",
+    "t": "num",
+    "q": "Un sunet are frecvența de 500 Hz și se propagă cu 340 m/s. Cât este perioada, în milisecunde?",
+    "a": 2,
+    "e": "T = 1 / 500 s = 0,002 s = 2 ms."
+   },
+   {
+    "id": "fyc-7",
+    "at": "final",
+    "sec": "frecventa",
+    "t": "tf",
+    "q": "Dacă frecvența unui sunet crește, lungimea de undă din același mediu scade.",
+    "a": true,
+    "e": "λ = c / ν."
+   },
+   {
+    "id": "fyc-8",
+    "at": "final",
+    "sec": "aplicatii",
+    "t": "mcq",
+    "q": "Câte semnale pe minut emiți ca să ceri ajutor, după codul internațional pe munte?",
+    "o": [
+     "3",
+     "6",
+     "9",
+     "12"
+    ],
+    "a": 1,
+    "e": "6 pe minut, apoi un minut pauză; răspunsul: 3 pe minut."
+   }
+  ],
+  "unit": "fizica-7-u6"
+ },
  "centrul-greutate": {
   "title": "Centrul de greutate",
   "subject": "Fizică",
@@ -40850,6 +41220,183 @@ window.BANK = {
    }
   ],
   "unit": "fizica-7-u4"
+ },
+ "ecoul": {
+  "title": "Propagarea sunetelor. Ecoul",
+  "subject": "Fizică",
+  "url": "fizica-7/ecoul.html",
+  "q": [
+   {
+    "id": "fye-m1",
+    "at": "reflexia",
+    "sec": "reflexia",
+    "t": "tf",
+    "q": "La reflexia undei, unghiul de incidență este egal cu unghiul de reflexie.",
+    "a": true,
+    "e": "i = r."
+   },
+   {
+    "id": "fye-m2",
+    "at": "reflexia",
+    "sec": "reflexia",
+    "t": "mcq",
+    "q": "Reflexia este:",
+    "o": [
+     "întoarcerea undei în mediul din care a plecat",
+     "trecerea undei în alt mediu",
+     "dispariția undei",
+     "mărirea frecvenței"
+    ],
+    "a": 0,
+    "e": "Fenomenul apare la suprafața de separare dintre două medii."
+   },
+   {
+    "id": "fye-m3",
+    "at": "ecou",
+    "sec": "ecou",
+    "t": "mcq",
+    "q": "Ecoul se aude când sunetul reflectat se întoarce după:",
+    "o": [
+     "mai puțin de 0,1 s",
+     "mai mult de 0,1 s",
+     "exact 1 s",
+     "oricând"
+    ],
+    "a": 1,
+    "e": "t > 0,1 s."
+   },
+   {
+    "id": "fye-m4",
+    "at": "ecou",
+    "sec": "ecou",
+    "t": "num",
+    "q": "Un ecou se aude după 1 s. La ce distanță e obstacolul, în metri? (c = 340 m/s)",
+    "a": 170,
+    "e": "d = c · t / 2 = 340 · 1 / 2 = 170 m."
+   },
+   {
+    "id": "fye-m5",
+    "at": "aplicatii",
+    "sec": "aplicatii",
+    "t": "mcq",
+    "q": "Aparatul care măsoară adâncimea mării cu ultrasunete este:",
+    "o": [
+     "termometrul",
+     "sonarul",
+     "barometrul",
+     "dinamometrul"
+    ],
+    "a": 1,
+    "e": "Sonarul."
+   },
+   {
+    "id": "fye-m6",
+    "at": "aplicatii",
+    "sec": "aplicatii",
+    "t": "tf",
+    "q": "Liliacul se orientează noaptea prin ecolocație.",
+    "a": true,
+    "e": "Emite ultrasunete și ascultă ecoul."
+   },
+   {
+    "id": "fye-1",
+    "at": "final",
+    "sec": "ecou",
+    "t": "tf",
+    "q": "Reverberația apare când timpul de întoarcere al sunetului este mai mic de 0,1 s.",
+    "a": true,
+    "e": "Sunetul reflectat se amestecă cu cel inițial."
+   },
+   {
+    "id": "fye-2",
+    "at": "final",
+    "sec": "ecou",
+    "t": "match",
+    "q": "Potrivește fenomenul cu condiția lui.",
+    "pairs": [
+     [
+      "ecou",
+      "t > 0,1 s"
+     ],
+     [
+      "reverberație",
+      "t < 0,1 s"
+     ],
+     [
+      "distanța minimă pentru ecou în aer",
+      "17 m"
+     ]
+    ],
+    "e": "17 m = 340 · 0,1 / 2."
+   },
+   {
+    "id": "fye-3",
+    "at": "final",
+    "sec": "ecou",
+    "t": "num",
+    "q": "Care este distanța minimă, în metri, pentru care auzi ecoul în aer? (c = 340 m/s, t = 0,1 s)",
+    "a": 17,
+    "e": "d = c · t / 2 = 340 · 0,1 / 2 = 17 m."
+   },
+   {
+    "id": "fye-4",
+    "at": "final",
+    "sec": "ecou",
+    "t": "mcq",
+    "q": "De ce se aude ecoul mai încet decât sunetul inițial?",
+    "o": [
+     "o parte din energie e absorbită de obstacol",
+     "sunetul se răcește",
+     "frecvența scade",
+     "viteza crește"
+    ],
+    "a": 0,
+    "e": "Obstacolul absoarbe o parte din energia undei."
+   },
+   {
+    "id": "fye-5",
+    "at": "final",
+    "sec": "aplicatii",
+    "t": "num",
+    "q": "Ecoul unui sonar se întoarce după 2 s. Viteza sunetului în apă e 1 500 m/s. Care este adâncimea, în metri?",
+    "a": 1500,
+    "e": "Drumul dus-întors: 1 500 · 2 = 3 000 m; adâncimea: 1 500 m."
+   },
+   {
+    "id": "fye-6",
+    "at": "final",
+    "sec": "aplicatii",
+    "t": "tf",
+    "q": "Ecograful folosește ultrasunete pentru a scana țesuturile.",
+    "a": true,
+    "e": "Ecoul ultrasunetelor ajută la determinarea poziției structurilor."
+   },
+   {
+    "id": "fye-7",
+    "at": "final",
+    "sec": "reflexia",
+    "t": "tf",
+    "q": "Unda incidentă, normala și unda reflectată sunt în același plan.",
+    "a": true,
+    "e": "Prima lege a reflexiei."
+   },
+   {
+    "id": "fye-8",
+    "at": "final",
+    "sec": "aplicatii",
+    "t": "mcq",
+    "q": "Care animal folosește ecolocația?",
+    "o": [
+     "delfinul",
+     "vaca",
+     "calul",
+     "găina"
+    ],
+    "a": 0,
+    "e": "Delfinii și liliecii."
+   }
+  ],
+  "unit": "fizica-7-u6"
  },
  "legea-arhimede": {
   "title": "Legea lui Arhimede. Aplicații",
@@ -41590,6 +42137,195 @@ window.BANK = {
   ],
   "unit": "fizica-7-u4"
  },
+ "perceptia-sunetelor": {
+  "title": "Percepția sunetelor",
+  "subject": "Fizică",
+  "url": "fizica-7/perceptia-sunetelor.html",
+  "q": [
+   {
+    "id": "fyr-m1",
+    "at": "urechea",
+    "sec": "urechea",
+    "t": "mcq",
+    "q": "Din aparatul de transmisie fac parte:",
+    "o": [
+     "urechea externă și urechea medie",
+     "doar cohlea",
+     "doar urechea internă",
+     "doar pavilionul"
+    ],
+    "a": 0,
+    "e": "Aparat de percepție: cohlea."
+   },
+   {
+    "id": "fyr-m2",
+    "at": "urechea",
+    "sec": "urechea",
+    "t": "tf",
+    "q": "Omul aude în general sunete cu frecvența între 20 Hz și 20 000 Hz.",
+    "a": true,
+    "e": "Sub 20 Hz: infrasunete; peste 20 kHz: ultrasunete."
+   },
+   {
+    "id": "fyr-m3",
+    "at": "intensitate",
+    "sec": "intensitate",
+    "t": "mcq",
+    "q": "Unitatea nivelului de intensitate sonoră este:",
+    "o": [
+     "hertzul",
+     "decibelul",
+     "metrul",
+     "newtonul"
+    ],
+    "a": 1,
+    "e": "Decibelul (dB)."
+   },
+   {
+    "id": "fyr-m4",
+    "at": "intensitate",
+    "sec": "intensitate",
+    "t": "mcq",
+    "q": "Pragul durerii este de aproximativ:",
+    "o": [
+     "20 dB",
+     "60 dB",
+     "120 dB",
+     "180 dB"
+    ],
+    "a": 2,
+    "e": "Aproximativ 120 dB."
+   },
+   {
+    "id": "fyr-m5",
+    "at": "protectie",
+    "sec": "protectie",
+    "t": "tf",
+    "q": "Dacă dublezi distanța față de sursa sonoră, intensitatea scade la jumătate.",
+    "a": false,
+    "e": "Corect: scade la un sfert (invers proporțională cu pătratul distanței)."
+   },
+   {
+    "id": "fyr-m6",
+    "at": "protectie",
+    "sec": "protectie",
+    "t": "mcq",
+    "q": "Regula 60/60 spune să asculți muzica în căști:",
+    "o": [
+     "la 60% volum, maximum 60 de minute pe zi",
+     "la 100% volum, 60 de minute",
+     "la 60% volum, 6 ore",
+     "fără limită"
+    ],
+    "a": 0,
+    "e": "60% din volum, cel mult 60 de minute pe zi."
+   },
+   {
+    "id": "fyr-1",
+    "at": "final",
+    "sec": "urechea",
+    "t": "mcq",
+    "q": "Membrana care vibrează prima sub acțiunea undelor sonore este:",
+    "o": [
+     "timpanul",
+     "cohlea",
+     "retina",
+     "iris"
+    ],
+    "a": 0,
+    "e": "Timpanul separă urechea externă de cea medie."
+   },
+   {
+    "id": "fyr-2",
+    "at": "final",
+    "sec": "urechea",
+    "t": "match",
+    "q": "Potrivește partea urechii cu rolul ei.",
+    "pairs": [
+     [
+      "pavilionul",
+      "adună sunetul"
+     ],
+     [
+      "timpanul",
+      "vibrează sub acțiunea sunetului"
+     ],
+     [
+      "cohlea",
+      "transformă vibrația în impuls nervos"
+     ]
+    ],
+    "e": "Fiecare parte are un rol în drumul sunetului."
+   },
+   {
+    "id": "fyr-3",
+    "at": "final",
+    "sec": "urechea",
+    "t": "tf",
+    "q": "Cohlea face parte din urechea medie.",
+    "a": false,
+    "e": "Corect: cohlea face parte din urechea internă."
+   },
+   {
+    "id": "fyr-4",
+    "at": "final",
+    "sec": "intensitate",
+    "t": "tf",
+    "q": "O conversație normală are aproximativ 60 dB.",
+    "a": true,
+    "e": "Șoapta are 20 dB, traficul unui oraș 70 dB."
+   },
+   {
+    "id": "fyr-5",
+    "at": "final",
+    "sec": "intensitate",
+    "t": "mcq",
+    "q": "Sunetele foarte puternice și de lungă durată provoacă:",
+    "o": [
+     "poluare sonoră",
+     "ecou",
+     "reverberație",
+     "rezonanță în vid"
+    ],
+    "a": 0,
+    "e": "Poluarea sonoră poate duce la stres, oboseală și afectarea auzului."
+   },
+   {
+    "id": "fyr-6",
+    "at": "final",
+    "sec": "protectie",
+    "t": "num",
+    "q": "Te îndepărtezi de o boxă de la 1 m la 3 m. De câte ori scade intensitatea sonoră?",
+    "a": 9,
+    "e": "Distanța crește de 3 ori, intensitatea scade de 3² = 9 ori."
+   },
+   {
+    "id": "fyr-7",
+    "at": "final",
+    "sec": "protectie",
+    "t": "tf",
+    "q": "Dopurile și căștile de protecție ajută la protejarea auzului în zgomot puternic.",
+    "a": true,
+    "e": "Sunt o metodă de protecție recomandată."
+   },
+   {
+    "id": "fyr-8",
+    "at": "final",
+    "sec": "intensitate",
+    "t": "mcq",
+    "q": "Expunerea îndelungată la sunete puternice poate provoca:",
+    "o": [
+     "accelerarea ritmului cardiac și stres",
+     "creșterea înălțimii",
+     "îmbunătățirea vederii",
+     "nimic"
+    ],
+    "a": 0,
+    "e": "Poluarea sonoră afectează și inima, și starea de spirit."
+   }
+  ],
+  "unit": "fizica-7-u6"
+ },
  "presiunea-atmosferica": {
   "title": "Presiunea atmosferică",
   "subject": "Fizică",
@@ -41978,6 +42714,189 @@ window.BANK = {
   ],
   "unit": "fizica-7-u5"
  },
+ "producerea-sunetelor": {
+  "title": "Producerea sunetelor",
+  "subject": "Fizică",
+  "url": "fizica-7/producerea-sunetelor.html",
+  "q": [
+   {
+    "id": "fyp-m1",
+    "at": "surse",
+    "sec": "surse",
+    "t": "mcq",
+    "q": "Fenomenul care stă la baza producerii sunetelor este:",
+    "o": [
+     "reflexia",
+     "vibrația unei surse sonore",
+     "încălzirea",
+     "refracția"
+    ],
+    "a": 1,
+    "e": "Vibrația sursei sonore."
+   },
+   {
+    "id": "fyp-m2",
+    "at": "surse",
+    "sec": "surse",
+    "t": "tf",
+    "q": "Undele sonore sunt longitudinale.",
+    "a": true,
+    "e": "Oscilațiile mediului au direcția propagării."
+   },
+   {
+    "id": "fyp-m3",
+    "at": "voce",
+    "sec": "voce",
+    "t": "mcq",
+    "q": "Corzile vocale se află în:",
+    "o": [
+     "stomac",
+     "laringe",
+     "ureche",
+     "plămân"
+    ],
+    "a": 1,
+    "e": "Laringele, în gât."
+   },
+   {
+    "id": "fyp-m4",
+    "at": "voce",
+    "sec": "voce",
+    "t": "num",
+    "q": "Frecvența corzilor vocale ale unui copil este 300 Hz. Câte oscilații fac într-o secundă?",
+    "a": 300,
+    "e": "ν = 300 Hz = 300 oscilații pe secundă."
+   },
+   {
+    "id": "fyp-m5",
+    "at": "chladni",
+    "sec": "chladni",
+    "t": "mcq",
+    "q": "Cine a publicat în 1787 metoda de a vedea sunetul cu nisip pe o placă?",
+    "o": [
+     "Hans Jenny",
+     "Ernst Chladni",
+     "Torricelli",
+     "Pascal"
+    ],
+    "a": 1,
+    "e": "Ernst Chladni (figurile lui Chladni)."
+   },
+   {
+    "id": "fyp-m6",
+    "at": "chladni",
+    "sec": "chladni",
+    "t": "tf",
+    "q": "Cimatica studiază figurile formate de materie sub influența vibrațiilor sonore.",
+    "a": true,
+    "e": "Termenul a fost folosit de Hans Jenny în 1967."
+   },
+   {
+    "id": "fyp-1",
+    "at": "final",
+    "sec": "surse",
+    "t": "match",
+    "q": "Potrivește sursa sonoră cu ceea ce vibrează.",
+    "pairs": [
+     [
+      "fluierul",
+      "coloana de aer"
+     ],
+     [
+      "difuzorul",
+      "membrana"
+     ],
+     [
+      "vocea umană",
+      "corzile vocale"
+     ]
+    ],
+    "e": "Fiecare sursă are propria piesă vibrantă."
+   },
+   {
+    "id": "fyp-2",
+    "at": "final",
+    "sec": "surse",
+    "t": "tf",
+    "q": "Undele sonore se manifestă prin variații ale presiunii aerului.",
+    "a": true,
+    "e": "Compresii (presiune mai mare) și rarefieri (presiune mai mică)."
+   },
+   {
+    "id": "fyp-3",
+    "at": "final",
+    "sec": "voce",
+    "t": "mcq",
+    "q": "Frecvența medie a vocii unui bărbat, după manual, este de aproximativ:",
+    "o": [
+     "125 Hz",
+     "210 Hz",
+     "300 Hz",
+     "1 000 Hz"
+    ],
+    "a": 0,
+    "e": "Femei ~210 Hz, copii ~300 Hz."
+   },
+   {
+    "id": "fyp-4",
+    "at": "final",
+    "sec": "voce",
+    "t": "tf",
+    "q": "Frecvența vocii depinde și de lungimea și grosimea corzilor vocale.",
+    "a": true,
+    "e": "Și de viteza aerului expirat."
+   },
+   {
+    "id": "fyp-5",
+    "at": "final",
+    "sec": "voce",
+    "t": "num",
+    "q": "Corzile vocale vibrează cu 125 Hz. Câte oscilații fac în 4 s?",
+    "a": 500,
+    "e": "N = ν · t = 125 · 4 = 500."
+   },
+   {
+    "id": "fyp-6",
+    "at": "final",
+    "sec": "voce",
+    "t": "mcq",
+    "q": "Cea mai frecventă afecțiune a corzilor vocale este:",
+    "o": [
+     "laringita",
+     "otita",
+     "conjunctivita",
+     "gripa"
+    ],
+    "a": 0,
+    "e": "Inflamarea lor schimbă vocea sau o face să dispară."
+   },
+   {
+    "id": "fyp-7",
+    "at": "final",
+    "sec": "chladni",
+    "t": "tf",
+    "q": "Figurile lui Chladni arată că sunetul poate aranja particulele de nisip sau sare.",
+    "a": true,
+    "e": "Particulele se adună în zonele în care placa nu vibrează."
+   },
+   {
+    "id": "fyp-8",
+    "at": "final",
+    "sec": "chladni",
+    "t": "mcq",
+    "q": "Hans Jenny a numit studiul acestor figuri:",
+    "o": [
+     "acustică",
+     "cimatică",
+     "seismologie",
+     "optică"
+    ],
+    "a": 1,
+    "e": "Cimatica, în 1967."
+   }
+  ],
+  "unit": "fizica-7-u6"
+ },
  "scripetele": {
   "title": "Scripetele",
   "subject": "Fizică",
@@ -42285,6 +43204,189 @@ window.BANK = {
   ],
   "unit": "fizica-7-u5"
  },
+ "sunetul": {
+  "title": "Sunetul",
+  "subject": "Fizică",
+  "url": "fizica-7/sunetul.html",
+  "q": [
+   {
+    "id": "fyn-m1",
+    "at": "acustica",
+    "sec": "acustica",
+    "t": "mcq",
+    "q": "Acustica este partea fizicii care studiază:",
+    "o": [
+     "lumina",
+     "sunetul",
+     "căldura",
+     "forțele"
+    ],
+    "a": 1,
+    "e": "Producerea, propagarea, percepția și proprietățile undelor sonore."
+   },
+   {
+    "id": "fyn-m2",
+    "at": "acustica",
+    "sec": "acustica",
+    "t": "tf",
+    "q": "Orice sunet are la origine un corp care vibrează.",
+    "a": true,
+    "e": "Diapazon, coardă, membrana difuzorului: toate vibrează."
+   },
+   {
+    "id": "fyn-m3",
+    "at": "unde",
+    "sec": "unde",
+    "t": "mcq",
+    "q": "Undele sonore din aer sunt:",
+    "o": [
+     "transversale",
+     "longitudinale",
+     "electromagnetice",
+     "seismice de suprafață"
+    ],
+    "a": 1,
+    "e": "Compresii și rarefieri pe direcția de propagare."
+   },
+   {
+    "id": "fyn-m4",
+    "at": "unde",
+    "sec": "unde",
+    "t": "tf",
+    "q": "Sunetul se propagă prin vid.",
+    "a": false,
+    "e": "Corect: sunetul nu se propagă prin vid, are nevoie de un mediu elastic."
+   },
+   {
+    "id": "fyn-m5",
+    "at": "aplicatii",
+    "sec": "aplicatii",
+    "t": "mcq",
+    "q": "Un ceas deșteptător sună sub un clopot din care s-a scos aerul. Ce auzi?",
+    "o": [
+     "sunet puternic",
+     "sunet foarte slab sau nimic",
+     "doar ecou",
+     "un sunet mai înalt"
+    ],
+    "a": 1,
+    "e": "Fără aer nu există mediu care să transmită vibrația."
+   },
+   {
+    "id": "fyn-m6",
+    "at": "aplicatii",
+    "sec": "aplicatii",
+    "t": "tf",
+    "q": "Exploziile de pe Soare se aud pe Pământ.",
+    "a": false,
+    "e": "Corect: între Soare și Pământ e aproape vid, deci nu se aud."
+   },
+   {
+    "id": "fyn-1",
+    "at": "final",
+    "sec": "acustica",
+    "t": "mcq",
+    "q": "Sunetul este:",
+    "o": [
+     "o culoare",
+     "senzația auditivă produsă de undele sonore",
+     "o forță",
+     "o mărime electrică"
+    ],
+    "a": 1,
+    "e": "Definiția din manual."
+   },
+   {
+    "id": "fyn-2",
+    "at": "final",
+    "sec": "acustica",
+    "t": "match",
+    "q": "Potrivește sursa sonoră cu ceea ce vibrează.",
+    "pairs": [
+     [
+      "diapazonul",
+      "brațele lui"
+     ],
+     [
+      "radioul",
+      "membrana difuzorului"
+     ],
+     [
+      "chitara",
+      "coarda"
+     ]
+    ],
+    "e": "În fiecare caz sunetul apare când ceva vibrează."
+   },
+   {
+    "id": "fyn-3",
+    "at": "final",
+    "sec": "unde",
+    "t": "tf",
+    "q": "O compresie este o zonă în care particulele aerului sunt mai apropiate.",
+    "a": true,
+    "e": "Rarefierea este zona în care sunt mai depărtate."
+   },
+   {
+    "id": "fyn-4",
+    "at": "final",
+    "sec": "unde",
+    "t": "mcq",
+    "q": "Într-o undă sonoră, particulele de aer:",
+    "o": [
+     "se deplasează de la sursă la ureche",
+     "oscilează pe direcția de propagare",
+     "oscilează perpendicular pe propagare",
+     "stau nemișcate"
+    ],
+    "a": 1,
+    "e": "Undă longitudinală: oscilația are direcția propagării."
+   },
+   {
+    "id": "fyn-5",
+    "at": "final",
+    "sec": "unde",
+    "t": "tf",
+    "q": "Undele sonore au nevoie de un mediu elastic ca să se propage.",
+    "a": true,
+    "e": "Gaz, lichid sau solid; nu și vid."
+   },
+   {
+    "id": "fyn-6",
+    "at": "final",
+    "sec": "aplicatii",
+    "t": "mcq",
+    "q": "Strigătul unei persoane pe Lună nu s-ar auzi deoarece:",
+    "o": [
+     "Luna nu are atmosferă",
+     "gravitația Lunii e mică",
+     "temperatura e scăzută",
+     "e noapte"
+    ],
+    "a": 0,
+    "e": "Fără atmosferă nu există mediu pentru propagarea sunetului."
+   },
+   {
+    "id": "fyn-7",
+    "at": "final",
+    "sec": "aplicatii",
+    "t": "tf",
+    "q": "Sunetul se propagă prin solide și prin lichide, nu doar prin aer.",
+    "a": true,
+    "e": "Orice mediu elastic transmite sunetul."
+   },
+   {
+    "id": "fyn-8",
+    "at": "final",
+    "sec": "acustica",
+    "t": "tf",
+    "q": "Vibrația este o mișcare periodică de o parte și de alta a poziției de echilibru.",
+    "a": true,
+    "e": "Aceasta este definiția vibrației."
+   }
+  ],
+  "unit": "fizica-7-u6"
+ },
  "translatie": {
   "title": "Echilibrul de translație",
   "subject": "Fizică",
@@ -42489,6 +43591,727 @@ window.BANK = {
    }
   ],
   "unit": "fizica-7-u4"
+ },
+ "unde-mecanice": {
+  "title": "Unde mecanice",
+  "subject": "Fizică",
+  "url": "fizica-7/unde-mecanice.html",
+  "q": [
+   {
+    "id": "fyu-m1",
+    "at": "unda",
+    "sec": "unda",
+    "t": "tf",
+    "q": "O undă mecanică transportă energie, nu substanță.",
+    "a": true,
+    "e": "Particulele mediului oscilează în jurul poziției lor; doar perturbația (energia) se propagă."
+   },
+   {
+    "id": "fyu-m2",
+    "at": "unda",
+    "sec": "unda",
+    "t": "mcq",
+    "q": "Undele mecanice NU se pot propaga:",
+    "o": [
+     "în aer",
+     "în apă",
+     "în vid",
+     "într-un solid"
+    ],
+    "a": 2,
+    "e": "Au nevoie de un mediu material elastic."
+   },
+   {
+    "id": "fyu-m3",
+    "at": "marimi",
+    "sec": "marimi",
+    "t": "mcq",
+    "q": "Unitatea de măsură a frecvenței este:",
+    "o": [
+     "metrul",
+     "secunda",
+     "hertzul",
+     "newtonul"
+    ],
+    "a": 2,
+    "e": "1 Hz = 1 / s: o oscilație pe secundă."
+   },
+   {
+    "id": "fyu-m4",
+    "at": "marimi",
+    "sec": "marimi",
+    "t": "num",
+    "q": "Perioada unei unde este 0,25 s. Care este frecvența ei, în hertzi?",
+    "a": 4,
+    "e": "ν = 1 / T = 1 / 0,25 = 4 Hz."
+   },
+   {
+    "id": "fyu-m5",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "La unda longitudinală, particulele oscilează perpendicular pe direcția de propagare.",
+    "a": false,
+    "e": "Corect: la unda longitudinală oscilația are aceeași direcție cu propagarea; perpendicular înseamnă transversală."
+   },
+   {
+    "id": "fyu-m6",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Care este o undă longitudinală?",
+    "o": [
+     "unda de pe coarda unei chitare",
+     "unda sonoră din aer",
+     "unda S a unui cutremur",
+     "o frânghie scuturată în sus și în jos"
+    ],
+    "a": 1,
+    "e": "Sunetul din aer: compresii și rarefieri pe direcția de propagare."
+   },
+   {
+    "id": "fyu-1",
+    "at": "final",
+    "sec": "unda",
+    "t": "mcq",
+    "q": "Unda mecanică este:",
+    "o": [
+     "mișcarea unui corp în lungul unei drepte",
+     "propagarea unei perturbații într-un mediu elastic, cu viteză finită",
+     "transportul substanței dintr-un loc în altul",
+     "o undă care merge doar prin vid"
+    ],
+    "a": 1,
+    "e": "Aceasta este definiția din manual."
+   },
+   {
+    "id": "fyu-2",
+    "at": "final",
+    "sec": "unda",
+    "t": "tf",
+    "q": "Într-un mediu elastic, forțele elastice dintre particule fac ca mișcarea unei particule să fie transmisă vecinelor.",
+    "a": true,
+    "e": "Așa se propagă unda din aproape în aproape."
+   },
+   {
+    "id": "fyu-3",
+    "at": "final",
+    "sec": "marimi",
+    "t": "num",
+    "q": "O geamandură urcă și coboară de 30 de ori în 15 s. Care este frecvența undei, în hertzi?",
+    "a": 2,
+    "e": "ν = 30 / 15 = 2 Hz (iar T = 0,5 s)."
+   },
+   {
+    "id": "fyu-4",
+    "at": "final",
+    "sec": "marimi",
+    "t": "match",
+    "q": "Potrivește mărimea cu unitatea ei de măsură în SI.",
+    "pairs": [
+     [
+      "amplitudinea",
+      "metrul"
+     ],
+     [
+      "perioada",
+      "secunda"
+     ],
+     [
+      "frecvența",
+      "hertzul"
+     ]
+    ],
+    "e": "A se măsoară în m, T în s, ν în Hz."
+   },
+   {
+    "id": "fyu-5",
+    "at": "final",
+    "sec": "marimi",
+    "t": "tf",
+    "q": "Dacă perioada unei unde crește, frecvența ei scade.",
+    "a": true,
+    "e": "ν = 1 / T: sunt mărimi invers proporționale."
+   },
+   {
+    "id": "fyu-6",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Unda de pe coarda unui instrument muzical este:",
+    "o": [
+     "longitudinală",
+     "transversală",
+     "seismică",
+     "sonoră în vid"
+    ],
+    "a": 1,
+    "e": "Coarda oscilează perpendicular pe lungimea ei."
+   },
+   {
+    "id": "fyu-7",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "Undele transversale se propagă în interiorul lichidelor și al gazelor.",
+    "a": false,
+    "e": "Corect: se propagă în solide (în lichide și gaze, în interior, merg doar unde longitudinale)."
+   },
+   {
+    "id": "fyu-8",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Care este o sursă de oscilații mecanice?",
+    "o": [
+     "un cutremur",
+     "o lanternă",
+     "o pilă electrică",
+     "un magnet"
+    ],
+    "a": 0,
+    "e": "Mișcarea plăcilor tectonice produce unde seismice."
+   }
+  ],
+  "unit": "fizica-7-u6"
+ },
+ "unde-seismice": {
+  "title": "Unde seismice",
+  "subject": "Fizică",
+  "url": "fizica-7/unde-seismice.html",
+  "q": [
+   {
+    "id": "fys-m1",
+    "at": "cutremurul",
+    "sec": "cutremurul",
+    "t": "mcq",
+    "q": "Punctul din interiorul Pământului, sursa oscilațiilor seismice, se numește:",
+    "o": [
+     "epicentru",
+     "hipocentru",
+     "seismogramă",
+     "magnitudine"
+    ],
+    "a": 1,
+    "e": "Hipocentrul (focarul); epicentrul e la suprafață, deasupra lui."
+   },
+   {
+    "id": "fys-m2",
+    "at": "cutremurul",
+    "sec": "cutremurul",
+    "t": "tf",
+    "q": "Aparatul care înregistrează cutremurele se numește seismograf.",
+    "a": true,
+    "e": "Graficul lui se numește seismogramă."
+   },
+   {
+    "id": "fys-m3",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Primele unde ajunse la seismograf sunt:",
+    "o": [
+     "undele Love",
+     "undele Rayleigh",
+     "undele S",
+     "undele P"
+    ],
+    "a": 3,
+    "e": "P = primare, cele mai rapide."
+   },
+   {
+    "id": "fys-m4",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "Undele S sunt unde transversale.",
+    "a": true,
+    "e": "Undele P sunt longitudinale, undele S transversale."
+   },
+   {
+    "id": "fys-m5",
+    "at": "scari",
+    "sec": "scari",
+    "t": "match",
+    "q": "Potrivește scara cu ce măsoară.",
+    "pairs": [
+     [
+      "scara Richter",
+      "magnitudinea"
+     ],
+     [
+      "scara Mercalli",
+      "intensitatea"
+     ],
+     [
+      "scara Mercalli (numere)",
+      "cifre romane I – XII"
+     ]
+    ],
+    "e": "Richter: energia; Mercalli și MSK: efectele."
+   },
+   {
+    "id": "fys-m6",
+    "at": "calcul",
+    "sec": "calcul",
+    "t": "num",
+    "q": "O undă seismică merge 300 km cu viteza de 5 km/s. În cât timp ajunge, în secunde?",
+    "a": 60,
+    "e": "t = d / v = 300 / 5 = 60 s."
+   },
+   {
+    "id": "fys-1",
+    "at": "final",
+    "sec": "cutremurul",
+    "t": "mcq",
+    "q": "Epicentrul unui cutremur este:",
+    "o": [
+     "punctul din interiorul Pământului, sursa undelor",
+     "punctul de la suprafață, pe verticala hipocentrului",
+     "aparatul care înregistrează cutremurul",
+     "scara intensității"
+    ],
+    "a": 1,
+    "e": "Epi = deasupra hipocentrului."
+   },
+   {
+    "id": "fys-2",
+    "at": "final",
+    "sec": "cutremurul",
+    "t": "tf",
+    "q": "Cutremurele se produc de obicei din cauza mișcării plăcilor tectonice.",
+    "a": true,
+    "e": "Mișcarea plăcilor eliberează energie sub formă de unde seismice."
+   },
+   {
+    "id": "fys-3",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "Undele de volum sunt mai lente decât cele de suprafață.",
+    "a": false,
+    "e": "Corect: undele de volum (P și S) sunt mai rapide decât cele de suprafață."
+   },
+   {
+    "id": "fys-4",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "match",
+    "q": "Asociază tipul de undă cu descrierea.",
+    "pairs": [
+     [
+      "unda P",
+      "longitudinală, cea mai rapidă"
+     ],
+     [
+      "unda S",
+      "transversală, mai lentă decât P"
+     ],
+     [
+      "unda Love",
+      "de suprafață, mișcă solul stânga-dreapta"
+     ]
+    ],
+    "e": "P și S sunt de volum; Love și Rayleigh sunt de suprafață."
+   },
+   {
+    "id": "fys-5",
+    "at": "final",
+    "sec": "scari",
+    "t": "mcq",
+    "q": "Scara care descrie efectele unui cutremur într-un loc, cu cifre romane de la I la XII, este:",
+    "o": [
+     "scara Richter",
+     "scara Mercalli",
+     "scara Celsius",
+     "scara hertzilor"
+    ],
+    "a": 1,
+    "e": "Mercalli (înlocuită din 1964 de scara MSK)."
+   },
+   {
+    "id": "fys-6",
+    "at": "final",
+    "sec": "scari",
+    "t": "tf",
+    "q": "Magnitudinea unui cutremur depinde de locul în care o măsori, ca intensitatea.",
+    "a": false,
+    "e": "Corect: magnitudinea caracterizează energia din focar și are o singură valoare; intensitatea depinde de loc."
+   },
+   {
+    "id": "fys-7",
+    "at": "final",
+    "sec": "calcul",
+    "t": "num",
+    "q": "Focarul e la 60 km adâncime, iar un oraș e la 80 km de epicentru. Care este distanța hipocentru – oraș, în kilometri?",
+    "a": 100,
+    "e": "d = √(60² + 80²) = √10 000 = 100 km."
+   },
+   {
+    "id": "fys-8",
+    "at": "final",
+    "sec": "calcul",
+    "t": "num",
+    "q": "Unda S ajunge după 40 s la un loc aflat la 200 km de hipocentru. Care e viteza ei, în km/s?",
+    "a": 5,
+    "e": "v = d / t = 200 / 40 = 5 km/s."
+   }
+  ],
+  "unit": "fizica-7-u6"
+ },
+ "unde-sunet-recap": {
+  "title": "Recapitulare: Unde mecanice și sunetul",
+  "subject": "Fizică",
+  "url": "fizica-7/unde-sunet-recap.html",
+  "q": [
+   {
+    "id": "fyz-m1",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Undele mecanice transportă energie, nu substanță.",
+    "a": true,
+    "e": "Particulele oscilează pe loc."
+   },
+   {
+    "id": "fyz-m2",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Primele unde seismice ajunse la seismograf sunt:",
+    "o": [
+     "Love",
+     "Rayleigh",
+     "S",
+     "P"
+    ],
+    "a": 3,
+    "e": "P = primare."
+   },
+   {
+    "id": "fyz-m3",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "Un sunet are frecvența de 100 Hz. Care e perioada lui, în milisecunde?",
+    "a": 10,
+    "e": "T = 1 / 100 s = 0,01 s = 10 ms."
+   },
+   {
+    "id": "fyz-m4",
+    "at": "test",
+    "sec": "test",
+    "t": "num",
+    "q": "Un ecou se aude după 2 s. La ce distanță e obstacolul, în metri? (c = 340 m/s)",
+    "a": 340,
+    "e": "d = c · t / 2 = 340 · 2 / 2 = 340 m."
+   },
+   {
+    "id": "fyz-m5",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Distanța minimă pentru ecou în aer este de aproximativ:",
+    "o": [
+     "1,7 m",
+     "17 m",
+     "170 m",
+     "1 700 m"
+    ],
+    "a": 1,
+    "e": "d = 340 · 0,1 / 2 = 17 m."
+   },
+   {
+    "id": "fyz-m6",
+    "at": "teste",
+    "sec": "teste",
+    "t": "tf",
+    "q": "Testele recapitulative au 1 punct din oficiu.",
+    "a": true,
+    "e": "9 puncte din întrebări și 1 din oficiu."
+   },
+   {
+    "id": "fyz-1",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Care este o undă longitudinală?",
+    "o": [
+     "unda S",
+     "unda sonoră în aer",
+     "unda dintr-o frânghie scuturată în sus și în jos",
+     "unda de pe coardă"
+    ],
+    "a": 1,
+    "e": "Sunetul din aer are compresii și rarefieri."
+   },
+   {
+    "id": "fyz-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Magnitudinea unui cutremur are aceeași valoare indiferent de locul în care o măsori.",
+    "a": true,
+    "e": "Intensitatea, în schimb, depinde de loc."
+   },
+   {
+    "id": "fyz-3",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Sunetul se propagă mai repede în apă decât în aer.",
+    "a": true,
+    "e": "Aproximativ 1 500 m/s față de 340 m/s."
+   },
+   {
+    "id": "fyz-4",
+    "at": "final",
+    "sec": "test",
+    "t": "num",
+    "q": "Un sunet de 850 Hz se propagă în aer cu 340 m/s. Cât este lungimea de undă, în centimetri?",
+    "a": 40,
+    "e": "λ = 340 / 850 = 0,4 m = 40 cm."
+   },
+   {
+    "id": "fyz-5",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Dacă obstacolul e la 5 m, auzi un ecou clar în aer.",
+    "a": false,
+    "e": "Corect: la 5 m, t = 2 · 5 / 340 ≈ 0,03 s < 0,1 s: reverberație."
+   },
+   {
+    "id": "fyz-6",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește calitatea sunetului cu mărimea fizică asociată.",
+    "pairs": [
+     [
+      "înălțimea",
+      "frecvența"
+     ],
+     [
+      "tăria",
+      "nivelul de intensitate sonoră"
+     ],
+     [
+      "timbrul",
+      "forma undei"
+     ]
+    ],
+    "e": "Durata e timpul în care se aude sunetul."
+   },
+   {
+    "id": "fyz-7",
+    "at": "final",
+    "sec": "test",
+    "t": "num",
+    "q": "Un sunet merge prin apă cu 1 500 m/s. Ce distanță parcurge în 4 s, în metri?",
+    "a": 6000,
+    "e": "d = c · t = 1 500 · 4 = 6 000 m."
+   },
+   {
+    "id": "fyz-8",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Mareea este produsă în special de:",
+    "o": [
+     "vânt",
+     "atracția Lunii și a Soarelui",
+     "cutremure",
+     "ploaie"
+    ],
+    "a": 1,
+    "e": "Atracția gravitațională exercitată de Lună și de Soare."
+   }
+  ],
+  "unit": "fizica-7-u6"
+ },
+ "valuri": {
+  "title": "Valuri",
+  "subject": "Fizică",
+  "url": "fizica-7/valuri.html",
+  "q": [
+   {
+    "id": "fyv-m1",
+    "at": "valuri",
+    "sec": "valuri",
+    "t": "tf",
+    "q": "Particulele de apă dintr-un val înaintează odată cu valul, de la larg până la mal.",
+    "a": false,
+    "e": "Corect: particulele oscilează în jurul poziției lor; doar energia se propagă."
+   },
+   {
+    "id": "fyv-m2",
+    "at": "valuri",
+    "sec": "valuri",
+    "t": "mcq",
+    "q": "Valurile pot fi produse de:",
+    "o": [
+     "vânt",
+     "mișcarea unei ambarcațiuni",
+     "cutremure",
+     "toate acestea"
+    ],
+    "a": 3,
+    "e": "Manualul enumeră vântul, ambarcațiunile, variația presiunii atmosferice și cutremurele."
+   },
+   {
+    "id": "fyv-m3",
+    "at": "maree",
+    "sec": "maree",
+    "t": "mcq",
+    "q": "Mareea este produsă în special de:",
+    "o": [
+     "vânt",
+     "atracția gravitațională a Lunii și a Soarelui",
+     "cutremure",
+     "ploaie"
+    ],
+    "a": 1,
+    "e": "Efecte combinate, în special atracția Lunii și a Soarelui."
+   },
+   {
+    "id": "fyv-m4",
+    "at": "maree",
+    "sec": "maree",
+    "t": "tf",
+    "q": "Mareea este o variație periodică a nivelului mărilor și oceanelor.",
+    "a": true,
+    "e": "Variația e periodică, zilnică."
+   },
+   {
+    "id": "fyv-m5",
+    "at": "tsunami",
+    "sec": "tsunami",
+    "t": "mcq",
+    "q": "Cuvântul „tsunami” înseamnă în japoneză:",
+    "o": [
+     "val de port",
+     "cutremur",
+     "vânt puternic",
+     "sunet"
+    ],
+    "a": 0,
+    "e": "tsu = port, nami = val."
+   },
+   {
+    "id": "fyv-m6",
+    "at": "tsunami",
+    "sec": "tsunami",
+    "t": "tf",
+    "q": "Un tsunami se propagă doar la suprafața apei, ca un val obișnuit.",
+    "a": false,
+    "e": "Corect: tsunamiul se propagă în toată masa apei."
+   },
+   {
+    "id": "fyv-1",
+    "at": "final",
+    "sec": "valuri",
+    "t": "tf",
+    "q": "Apa este un mediu elastic în care mișcarea unei particule se transmite vecinelor.",
+    "a": true,
+    "e": "Așa se propagă din aproape în aproape valul."
+   },
+   {
+    "id": "fyv-2",
+    "at": "final",
+    "sec": "valuri",
+    "t": "mcq",
+    "q": "Într-un val, particulele de apă:",
+    "o": [
+     "se mută la mal",
+     "oscilează în jurul poziției lor",
+     "stau nemișcate",
+     "se transformă în abur"
+    ],
+    "a": 1,
+    "e": "Valul transportă energie, nu apă."
+   },
+   {
+    "id": "fyv-3",
+    "at": "final",
+    "sec": "maree",
+    "t": "match",
+    "q": "Potrivește fenomenul cu cauza principală.",
+    "pairs": [
+     [
+      "valul",
+      "vântul"
+     ],
+     [
+      "mareea",
+      "atracția Lunii și a Soarelui"
+     ],
+     [
+      "tsunamiul",
+      "un cutremur subacvatic"
+     ]
+    ],
+    "e": "Fiecare fenomen are altă cauză."
+   },
+   {
+    "id": "fyv-4",
+    "at": "final",
+    "sec": "tsunami",
+    "t": "mcq",
+    "q": "Un tsunami poate fi produs de:",
+    "o": [
+     "un cutremur subacvatic puternic",
+     "o erupție vulcanică subacvatică",
+     "căderea unui meteorit în apă",
+     "oricare dintre acestea"
+    ],
+    "a": 3,
+    "e": "Manualul enumeră toate aceste cauze."
+   },
+   {
+    "id": "fyv-5",
+    "at": "final",
+    "sec": "tsunami",
+    "t": "tf",
+    "q": "Aproape de țărm, amplitudinea unui tsunami crește.",
+    "a": true,
+    "e": "Apa devine mai puțin adâncă: unda încetinește și devine mai înaltă."
+   },
+   {
+    "id": "fyv-6",
+    "at": "final",
+    "sec": "tsunami",
+    "t": "tf",
+    "q": "În larg, un tsunami are amplitudinea de sute de metri.",
+    "a": false,
+    "e": "Corect: în larg amplitudinea este mică (sub 1 m); crește aproape de țărm."
+   },
+   {
+    "id": "fyv-7",
+    "at": "final",
+    "sec": "tsunami",
+    "t": "num",
+    "q": "Într-o mare adâncă de 1 000 m, viteza unei unde de tsunami este v = √(g · d), cu g = 10 N/kg. Cât este v, în m/s?",
+    "a": 100,
+    "e": "v = √(10 · 1 000) = √10 000 = 100 m/s (360 km/h)."
+   },
+   {
+    "id": "fyv-8",
+    "at": "final",
+    "sec": "valuri",
+    "t": "mcq",
+    "q": "Unda circulară care apare când lași o picătură să cadă într-un vas cu apă se propagă:",
+    "o": [
+     "spre marginea vasului",
+     "doar în jos",
+     "doar în sus",
+     "nu se propagă"
+    ],
+    "a": 0,
+    "e": "Perturbația produce unde circulare care se propagă spre margine."
+   }
+  ],
+  "unit": "fizica-7-u6"
  },
  "a-chacun-son-style": {
   "title": "Recapitulare : À chacun son style",
@@ -63261,4 +65084,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

@@ -1,0 +1,148 @@
+slug: perceptia-sunetelor
+titlu: "Percepția sunetelor"
+eticheta: "Fizică · Unitatea 6 · Lecția 7 din 9"
+intrebare: "De ce un concert prea tare îți poate strica auzul pentru toată viața?"
+intro: "Urechea e un aparat care transformă **vibrațiile aerului** în impulsuri nervoase. Afli cum e împărțit **sistemul auditiv** (aparat de transmisie și aparat de percepție), cât de tare e prea tare (**decibeli**) și cum îți protejezi auzul."
+durata: cam 25 de minute
+descriere: "Percepția sunetelor pentru clasa a VII-a: sistemul auditiv, aparatul de transmisie și de percepție, drumul sunetului, nivelul de intensitate sonoră în decibeli, poluarea sonoră, protecția auzului, regula 60/60."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O ureche stilizată: undele sonore intră prin pavilion, ajung la timpan și apoi în cohlee, de unde pleacă nervul auditiv">
+  <path d="M170 90 Q95 90 95 170 Q95 250 150 270 Q175 280 175 320" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+  <path d="M130 150 Q130 120 160 125 Q185 130 180 165 Q175 200 150 215" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".7"/>
+  <g fill="none" stroke="#ffd166" stroke-width="5" stroke-linecap="round"><path d="M30 130 Q55 170 30 210"/><path d="M60 110 Q95 170 60 230"/></g>
+  <circle cx="260" cy="180" r="30" fill="none" stroke="#fff" stroke-width="7"/><path d="M290 180 Q340 180 370 150" fill="none" stroke="#fff" stroke-width="7"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700"><text x="20" y="60" font-size="26">Percepția sunetelor</text><text x="225" y="245" font-size="18">cohlee</text><text x="265" y="130" font-size="18">nerv auditiv</text></g>
+  </svg>
+desen_note:
+  "cohlee": "Partea urechii interne în care vibrațiile sunt transformate în impulsuri nervoase."
+  "nerv auditiv": "Duce impulsurile nervoase de la cohlee la creier."
+ghiceste:
+  intrebare: "Dublezi distanța dintre tine și o boxă. Cât din intensitatea sunetului mai ajunge la tine?"
+  variante: "a) Jumătate · b) Un sfert · c) La fel"
+  raspuns: |
+    **b)** Intensitatea sonoră e **invers proporțională cu pătratul distanței** față de sursă: dacă dublezi distanța, scade la **un sfert**. Cel mai simplu mod să-ți protejezi auzul este să te îndepărtezi de sursa sonoră.
+sectiuni:
+- id: urechea
+  titlu: "Sistemul auditiv"
+  toc: Urechea
+  md: |
+    Oamenii aud, în general, sub formă de sunete, undele mecanice cu frecvența între **20 și 20 000 Hz**. Sunetul este perceput prin **ureche**.
+
+    :::box Cum împarte manualul urechea
+    **Aparat de transmisie** (transportă vibrația): **urechea externă** și **urechea medie**.
+    **Aparat de percepție** (transformă vibrația în semnal nervos): **cohlea**, din urechea internă.
+    :::
+
+    :::cards
+    **Urechea externă** pavilionul și canalul auditiv extern, până la **timpan**.
+    **Urechea medie** ciocanul, nicovala, scărița și trompa lui Eustachio.
+    **Urechea internă** cohlea, canalele semicirculare, nervul auditiv.
+    :::
+
+    :::ordine Drumul sunetului prin ureche
+    intrebare: Pune în ordine drumul vibrației, de la aer la creier.
+    - Pavilionul adună unda sonoră | Urechea externă.
+    - Unda trece prin canalul auditiv extern | Spre timpan.
+    - Timpanul vibrează | Membrana dintre urechea externă și cea medie.
+    - Ciocanul, nicovala și scărița transmit vibrația | Urechea medie.
+    - Cohlea transformă vibrația în impulsuri nervoase | Urechea internă.
+    - Nervul auditiv duce impulsurile la creier | Aria auditivă din lobul temporal.
+    :::
+
+    [[lab urechea]]
+
+    [[mini]]
+- id: intensitate
+  titlu: "Decibeli: cât de tare e prea tare"
+  toc: Decibeli
+  md: |
+    Nivelul de intensitate sonoră se măsoară în **decibeli (dB)**. Câteva repere:
+
+    | Nivel (dB) | Sursa |
+    |---|---|
+    | 0 | pragul auzului |
+    | 20 | șoaptă |
+    | 60 | conversație normală |
+    | 70 | traficul unui oraș |
+    | 80 | fabrică medie |
+    | 90 | metrou |
+    | 110 | formație rock cu amplificatoare |
+    | 120 | pickamer; **pragul durerii** |
+    | 140 | decolarea unui avion |
+    | 180 | lansarea unei rachete |
+
+    Manualul avertizează: expunerea la sunete de peste **90 dB** poate afecta auzul, iar sunetele foarte puternice și de lungă durată provoacă **poluare sonoră**, cu efecte ca accelerarea ritmului cardiac, creșterea presiunii arteriale, oboseală, nervozitate și stres.
+
+    :::sci Ce știe știința azi
+    Specialiștii (NIOSH, institutul american pentru sănătate în muncă) recomandă să nu depășești **85 dB, în medie, opt ore pe zi**; la fiecare **3 dB** în plus, timpul sigur se înjumătățește. Deci auzul se poate strica și la valori sub cele din manual, dacă expunerea e lungă.
+    :::
+
+    [[mini]]
+- id: protectie
+  titlu: "Cum îți protejezi auzul"
+  toc: Protecție
+  md: |
+    :::cards
+    **1. Păstrează distanța** intensitatea e invers proporțională cu **pătratul distanței** față de sursă: dublezi distanța → intensitatea scade la **un sfert**.
+    **2. Protejează-ți urechile** folosește dopuri sau căști de protecție în zgomot puternic.
+    **3. Regula 60/60** la căști, nu asculta la mai mult de **60%** din volum, mai mult de **60 de minute** pe zi.
+    :::
+
+    :::rezolvat Exemplu rezolvat: distanța față de boxă
+    La **2 m** de o boxă intensitatea sonoră este I. Cât devine la **6 m**?
+    - Distanța e de 6 / 2 = **3 ori** mai mare.
+    - Intensitatea scade cu pătratul raportului: 3² = 9.
+    - La 6 m intensitatea e de **9 ori mai mică** decât la 2 m.
+    :::
+
+    :::randul Rândul tău: de patru ori mai departe
+    Te îndepărtezi de o sursă sonoră de la **1 m** la **4 m**. De câte ori scade intensitatea sonoră?
+    raspuns: 16
+    indiciu: Intensitatea scade cu pătratul raportului distanțelor.
+    rezolvare: Raportul distanțelor e 4, iar 4² = **16**: intensitatea scade de 16 ori.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Omul aude unde mecanice cu frecvența între **20 Hz și 20 kHz**."
+- "**Aparatul de transmisie**: urechea **externă** și **medie**; **aparatul de percepție**: **cohlea** (urechea internă)."
+- "Drumul sunetului: pavilion → canal → **timpan** → ciocan, nicovală, scăriță → **cohlee** → **nerv auditiv** → creier."
+- "Nivelul de intensitate se măsoară în **decibeli (dB)**; **pragul durerii** ≈ **120 dB**; peste **90 dB** auzul poate fi afectat."
+- "Protecție: **distanța** (intensitatea scade cu **pătratul distanței**), **dopuri sau căști**, **regula 60/60**."
+greseli:
+- ["Timpanul e în urechea internă.", "Timpanul separă urechea externă de cea medie."]
+- ["Dublezi distanța și intensitatea scade la jumătate.", "Scade la un sfert (invers proporțională cu pătratul distanței)."]
+- ["Căștile la volum maxim nu fac rău dacă ascult puțin.", "Regula 60/60: cel mult 60% din volum și 60 de minute pe zi."]
+- ["Cohlea e în urechea medie.", "Cohlea face parte din urechea internă."]
+glosar:
+- [sistem auditiv, "ansamblul de organe cu care auzi: urechea externă, medie și internă"]
+- [aparat de transmisie, "urechea externă și urechea medie"]
+- [aparat de percepție, "cohlea, din urechea internă"]
+- [timpan, "membrană care vibrează sub acțiunea undelor sonore"]
+- [cohlee, "parte a urechii interne în care vibrația devine impuls nervos"]
+- [poluare sonoră, "zgomot puternic și de lungă durată, dăunător sănătății"]
+- [decibel, "unitatea nivelului de intensitate sonoră"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul VI, lecția „Percepția sunetelor” (sistemul auditiv, nivelul de intensitate sonoră, protecția auzului, regula 60/60)."
+- "[Noise-Induced Hearing Loss](https://www.cdc.gov/niosh/noise/about/noise.html) (CDC / NIOSH): limita de 85 dBA medie pe 8 ore, înjumătățirea timpului la fiecare 3 dBA."
+- "[Ear](https://en.wikipedia.org/wiki/Ear) (Wikipedia): părțile urechii și rolul lor; legătură cu lecția „Urechea” de la biologie."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [caracteristicile-sunetului.html, "Lecția anterioară: Caracteristicile undei sonore"]
+- [ecoul.html, "Lecția următoare: Propagarea sunetelor. Ecoul"]
+- ["../biologie-7/urechea.html", "Legătură: Urechea (biologie)"]
+intrebari:
+- {id: "fyr-m1", at: urechea, sec: urechea, t: mcq, q: "Din aparatul de transmisie fac parte:", o: ["urechea externă și urechea medie", "doar cohlea", "doar urechea internă", "doar pavilionul"], a: 0, e: "Aparat de percepție: cohlea."}
+- {id: "fyr-m2", at: urechea, sec: urechea, t: tf, q: "Omul aude în general sunete cu frecvența între 20 Hz și 20 000 Hz.", a: true, e: "Sub 20 Hz: infrasunete; peste 20 kHz: ultrasunete."}
+- {id: "fyr-m3", at: intensitate, sec: intensitate, t: mcq, q: "Unitatea nivelului de intensitate sonoră este:", o: ["hertzul", "decibelul", "metrul", "newtonul"], a: 1, e: "Decibelul (dB)."}
+- {id: "fyr-m4", at: intensitate, sec: intensitate, t: mcq, q: "Pragul durerii este de aproximativ:", o: ["20 dB", "60 dB", "120 dB", "180 dB"], a: 2, e: "Aproximativ 120 dB."}
+- {id: "fyr-m5", at: protectie, sec: protectie, t: tf, q: "Dacă dublezi distanța față de sursa sonoră, intensitatea scade la jumătate.", a: false, e: "Corect: scade la un sfert (invers proporțională cu pătratul distanței)."}
+- {id: "fyr-m6", at: protectie, sec: protectie, t: mcq, q: "Regula 60/60 spune să asculți muzica în căști:", o: ["la 60% volum, maximum 60 de minute pe zi", "la 100% volum, 60 de minute", "la 60% volum, 6 ore", "fără limită"], a: 0, e: "60% din volum, cel mult 60 de minute pe zi."}
+- {id: "fyr-1", at: final, sec: urechea, t: mcq, q: "Membrana care vibrează prima sub acțiunea undelor sonore este:", o: ["timpanul", "cohlea", "retina", "iris"], a: 0, e: "Timpanul separă urechea externă de cea medie."}
+- {id: "fyr-2", at: final, sec: urechea, t: match, q: "Potrivește partea urechii cu rolul ei.", pairs: [["pavilionul", "adună sunetul"], ["timpanul", "vibrează sub acțiunea sunetului"], ["cohlea", "transformă vibrația în impuls nervos"]], e: "Fiecare parte are un rol în drumul sunetului."}
+- {id: "fyr-3", at: final, sec: urechea, t: tf, q: "Cohlea face parte din urechea medie.", a: false, e: "Corect: cohlea face parte din urechea internă."}
+- {id: "fyr-4", at: final, sec: intensitate, t: tf, q: "O conversație normală are aproximativ 60 dB.", a: true, e: "Șoapta are 20 dB, traficul unui oraș 70 dB."}
+- {id: "fyr-5", at: final, sec: intensitate, t: mcq, q: "Sunetele foarte puternice și de lungă durată provoacă:", o: ["poluare sonoră", "ecou", "reverberație", "rezonanță în vid"], a: 0, e: "Poluarea sonoră poate duce la stres, oboseală și afectarea auzului."}
+- {id: "fyr-6", at: final, sec: protectie, t: num, q: "Te îndepărtezi de o boxă de la 1 m la 3 m. De câte ori scade intensitatea sonoră?", a: 9, e: "Distanța crește de 3 ori, intensitatea scade de 3² = 9 ori."}
+- {id: "fyr-7", at: final, sec: protectie, t: tf, q: "Dopurile și căștile de protecție ajută la protejarea auzului în zgomot puternic.", a: true, e: "Sunt o metodă de protecție recomandată."}
+- {id: "fyr-8", at: final, sec: intensitate, t: mcq, q: "Expunerea îndelungată la sunete puternice poate provoca:", o: ["accelerarea ritmului cardiac și stres", "creșterea înălțimii", "îmbunătățirea vederii", "nimic"], a: 0, e: "Poluarea sonoră afectează și inima, și starea de spirit."}
