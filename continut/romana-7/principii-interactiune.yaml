@@ -1,0 +1,108 @@
+"slug": "principii-interactiune"
+"titlu": "Principii de interacțiune în comunicare"
+"eticheta": "Limba română · Unitatea 1 · Lecția 8 din 18"
+"intrebare": "Ce înseamnă să fii un bun partener de discuție: să spui mult, să spui adevărul sau să fii politicos?"
+"intro": "Înveți cele **două principii** care fac o conversație bună: **cooperarea** (patru reguli) și **politețea** (pozitivă sau negativă), cu replici ca la test."
+"durata": "cam 25 de minute"
+"descriere": "Principiile interacțiunii în comunicare pentru clasa a VII-a: principiul cooperării (informație suficientă, adevărată, relevantă, clară) și principiul politeții (politețe pozitivă și negativă), exemple de replici."
+"hero_svg": |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Două baloane de vorbire">
+  <rect x="40" y="70" width="230" height="130" rx="26" fill="#fff"/><path d="M90 200 L80 250 L140 200Z" fill="#fff"/><rect x="140" y="220" width="220" height="120" rx="26" fill="#ffd166"/><path d="M310 340 L330 385 L270 340Z" fill="#ffd166"/><g stroke="#1e6b3a" stroke-width="8" stroke-linecap="round"><path d="M75 110 H235 M75 150 H195"/><path d="M175 262 H325 M175 300 H285"/></g>
+  </svg>
+"ghiceste":
+  "intrebare": "Întrebi: „Cât e ceasul?” Ți se răspunde: „Ieri a plouat toată ziua.” Ce regulă de conversație s-a încălcat?"
+  "variante": "a) informația nu e relevantă · b) informația e adevărată · c) informația e suficientă"
+  "raspuns": |
+    **a)** Răspunsul **nu e relevant**: nu are legătură cu întrebarea. E una dintre cele patru reguli ale **principiului cooperării**.
+"sectiuni":
+- "id": "cooperare"
+  "titlu": "Principiul cooperării"
+  "toc": "Cooperarea"
+  "md": |
+    Pentru ca un dialog să meargă bine, interlocutorii **cooperează**: fiecare contribuie la conversație, în funcție de scopul ei. Principiul cooperării cere patru reguli:
+
+    :::cards
+    **Suficientă** informația e **suficientă**: nici mai mult, nici mai puțin decât trebuie.
+    **Adevărată** nu minți și nu folosești informații neverificate.
+    **Relevantă** nu te abați de la scopul conversației.
+    **Clară** intervenția e **clară**, **logică**, fără ambiguități.
+    :::
+
+    :::rezolvat Exemplu rezolvat: ce regulă se încalcă?
+    — Câte ore are un zbor Cluj–București?
+    — Sunt multe zboruri pe zi, avioanele sunt mari, iar aeroporturile aglomerate…
+    - Întrebarea cere **un număr**; răspunsul nu îl dă.
+    - Informația nu e **relevantă**, iar întrebarea rămâne fără răspuns.
+    Regula încălcată: **relevanța**.
+    :::
+
+    :::randul Rândul tău: ce regulă se încalcă?
+    — Ce temă avem la română? — Ieri a plouat toată ziua. Ce regulă a cooperării se încalcă?
+    raspuns: relevanța / relevanță / informația relevantă
+    indiciu: Răspunsul are legătură cu întrebarea?
+    rezolvare: Răspunsul nu are legătură cu tema: se încalcă regula **relevanței**.
+    :::
+
+    [[mini]]
+- "id": "politete"
+  "titlu": "Principiul politeții"
+  "toc": "Politețea"
+  "md": |
+    Principiul **politeții** are două forme:
+
+    | Forma | Ce face | Exemple |
+    |---|---|---|
+    | **politețea pozitivă** | pune în prim-plan **interlocutorul**: complimente, solidaritate, interes, optimism, empatie; folosește **prenumele** și persoana a II-a singular | „Întotdeauna ai fost mai priceput la…”, „Sunt sigur că te vei descurca…” |
+    | **politețea negativă** | păstrează **distanța** și **rezerva**: scuze, regret | „Aș veni, dar, din păcate…”, „Domnule director, vă rog să îmi permiteți…”, „Vă rămân dator…” |
+
+    [[lab clasifica]]
+
+    :::sci Cum alegi forma
+    Cu un prieten folosești mai ales politețea **pozitivă**. Cu un adult necunoscut sau cu un director, politețea **negativă** (cu formule de rezervă). Alegerea depinde de **situația de comunicare**.
+    :::
+
+    [[mini]]
+"pe_scurt":
+- "Două principii: **cooperarea** și **politețea**."
+- "Cooperarea are **patru reguli**: informație **suficientă**, **adevărată**, **relevantă**, **clară**."
+- "**Politețea pozitivă**: apropiere (complimente, solidaritate, prenume, persoana a II-a singular)."
+- "**Politețea negativă**: **distanță**, scuze, regret (*Aș veni, dar…*; *vă rog să îmi permiteți…*)."
+- "Forma de politețe depinde de **situația de comunicare**."
+"greseli":
+- - "Politețea negativă înseamnă lipsă de politețe."
+  - "Înseamnă politețe prin distanță, scuze și rezervă."
+- - "Cooperarea înseamnă să spui cât mai mult."
+  - "Informația trebuie să fie suficientă: nici mai mult, nici mai puțin."
+- - "Un răspuns neadevărat e doar nepoliticos."
+  - "Încalcă regula cooperării: informația trebuie să fie adevărată."
+"glosar":
+- - "cooperare"
+  - "contribuția fiecărui interlocutor la conversație"
+- - "relevant"
+  - "care are legătură cu subiectul"
+- - "politețe pozitivă"
+  - "politețe prin apropiere și complimente"
+- - "politețe negativă"
+  - "politețe prin distanță, scuze și rezervă"
+- - "interlocutor"
+  - "persoana cu care vorbești"
+"surse":
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea I, Lecția 8 (Repere și aplicații)."
+"linkuri_subsol":
+- - "contacte-culturale.html"
+  - "Lecția anterioară: Contacte culturale"
+- - "fraza.html"
+  - "Lecția următoare: Fraza. Norme de punctuație"
+"intrebari":
+- {"id": "ro1h-m1", "at": "cooperare", "sec": "cooperare", "t": "mcq", "q": "Câte reguli are principiul cooperării?", "o": ["patru", "două", "șapte", "una"], "a": 0, "e": "Suficientă, adevărată, relevantă, clară."}
+- {"id": "ro1h-m2", "at": "cooperare", "sec": "cooperare", "t": "tf", "q": "Informația oferită într-un dialog trebuie să fie adevărată.", "a": true, "e": "Una dintre reguli."}
+- {"id": "ro1h-m3", "at": "cooperare", "sec": "cooperare", "t": "mcq", "q": "Un răspuns care nu are legătură cu întrebarea încalcă regula:", "o": ["relevanței", "adevărului", "suficienței", "clarității"], "a": 0, "e": "Nu e relevant."}
+- {"id": "ro1h-m4", "at": "politete", "sec": "politete", "t": "mcq", "q": "„Sunt sigură că te vei descurca” este exemplu de:", "o": ["politețe pozitivă", "politețe negativă", "cooperare", "pleonasm"], "a": 0, "e": "Optimism față de interlocutor."}
+- {"id": "ro1h-m5", "at": "politete", "sec": "politete", "t": "tf", "q": "„Aș veni, dar, din păcate…” folosește politețea negativă.", "a": true, "e": "Scuze și regret."}
+- {"id": "ro1h-1", "at": "final", "sec": "cooperare", "t": "mcq", "q": "Ce înseamnă regula „informație suficientă”?", "o": ["nici mai mult, nici mai puțin decât trebuie", "cât mai multe detalii", "un singur cuvânt", "nicio informație"], "a": 0, "e": "Cât e necesar."}
+- {"id": "ro1h-2", "at": "final", "sec": "cooperare", "t": "tf", "q": "Un răspuns ambiguu respectă regula clarității.", "a": false, "e": "Intervențiile trebuie să fie clare, fără ambiguități."}
+- {"id": "ro1h-3", "at": "final", "sec": "politete", "t": "match", "q": "Potrivește replica cu principiul.", "pairs": [["Ești mereu atât de ajutor, Ana!", "politețe pozitivă"], ["Domnule director, vă rog să-mi permiteți…", "politețe negativă"], ["— Cât e ceasul? — Ieri a plouat.", "încalcă relevanța"]], "e": "Compliment = pozitivă; formulă de rezervă = negativă; răspuns fără legătură = relevanță."}
+- {"id": "ro1h-4", "at": "final", "sec": "politete", "t": "mcq", "q": "Care formă de politețe folosește verbe precum „a se scuza” și „a regreta”?", "o": ["negativă", "pozitivă", "nicio formă", "ambele identic"], "a": 0, "e": "Scuzele țin de politețea negativă."}
+- {"id": "ro1h-5", "at": "final", "sec": "politete", "t": "tf", "q": "Politețea pozitivă poate folosi prenumele interlocutorului.", "a": true, "e": "Prenumele și persoana a II-a singular apropie."}
+- {"id": "ro1h-6", "at": "final", "sec": "politete", "t": "mcq", "q": "Ce depinde alegerea formei de politețe?", "o": ["situația de comunicare", "culoarea textului", "lungimea cuvintelor", "anotimpul"], "a": 0, "e": "Cu cine vorbești și unde."}
+- {"id": "ro1h-7", "at": "final", "sec": "cooperare", "t": "mcq", "q": "Dacă spui o informație neverificată, încalci regula:", "o": ["adevărului", "relevanței", "politeții", "titlului"], "a": 0, "e": "Informația trebuie să fie adevărată."}

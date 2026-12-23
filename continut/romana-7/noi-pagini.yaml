@@ -1,0 +1,110 @@
+"slug": "noi-pagini"
+"titlu": "Noi pagini – alte idei"
+"eticheta": "Limba română · Unitatea 1 · Lecția 6 din 18"
+"intrebare": "Cum te simți în drum spre un loc nou, când ți-e dor de casă? Ce spune Creangă despre prima lui călătorie la școală?"
+"intro": "Citești **alt fel de călătorie**: cea a lui **Nică**, din *Amintiri din copilărie* de **Ion Creangă**, plecat de acasă la școală. Compari cu povestea puiului de urs și vezi cum un scriitor face să râzi și să simți, în același timp, dorul de casă."
+"durata": "cam 25 de minute"
+"descriere": "Amintiri din copilărie de Ion Creangă, pentru clasa a VII-a: plecarea lui Nică la Socola, narator la persoana I, comparații, dor de casă, umor, limbaj popular; comparație cu Cum e lumea; o epidemie de holeră și norme în vremea lui Kiseleff."
+"hero_svg": |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O hartă cu un drum">
+  <path d="M60 120 L150 90 L250 120 L340 90 V300 L250 330 L150 300 L60 330Z" fill="#fff"/><path d="M150 90 V300 M250 120 V330" stroke="#1e6b3a" stroke-width="5"/><path d="M90 250 Q160 160 240 230 T320 160" fill="none" stroke="#ffd166" stroke-width="9" stroke-dasharray="14 12" stroke-linecap="round"/>
+  </svg>
+"ghiceste":
+  "intrebare": "Un copil pornește spre un loc nou și îi e dor de casă. Ce poate face un scriitor ca să nu fie doar trist?"
+  "variante": "a) să nu mai scrie nimic · b) să adauge umor, glume și comparații · c) să facă totul serios"
+  "raspuns": |
+    **b)** Creangă își povestește plecarea cu **umor**: exagerări, comparații, glume ale țăranilor. Dorul de casă rămâne, dar textul te face și să zâmbești.
+"sectiuni":
+- "id": "creanga"
+  "titlu": "Plecarea lui Nică"
+  "toc": "Nică"
+  "md": |
+    **Ion Creangă** (1837–1889) și-a scris *Amintirile din copilărie* între **1881 și 1888**; ele au apărut mai întâi în revista *Convorbiri literare*. În fragmentul din manual, **Nică** pleacă din satul **Humulești** (azi parte din Târgu-Neamț) la școala teologică de la **Socola**, în toamna lui **1855**, la stăruința mamei.
+
+    Observă:
+
+    - **Naratorul** povestește la **persoana I**: este chiar Nică, adică un **personaj implicat**.
+    - Alte personaje: **Zaharia**, tovarășul de drum, și **moș Luca Moșneagu**, căruțașul (harabagiul).
+    - Prima **comparație** arată cât de greu îi vine copilului să plece: nu se dă scos „ca ursul din bârlog, țăranul de la munte strămutat la câmp și pruncul dezlipit de la sânul mamei sale”.
+    - **Umorul**: „de la Neamț până la Iași e câtu-i de la Iași până la Neamț, nici mai mult, nici mai puțin”.
+    - **Dorul de casă**: despărțirea „cu ochii înecați în lacrimi”.
+    - Limbajul e **popular** (*harbuji, șleah, lăieși*); notele de subsol explică cuvintele vechi sau regionale.
+
+    :::sci Ursul din bârlog: două povești
+    Manualul te cheamă să compari *Cum e lumea* cu textul lui Creangă. La Veronica D. Niculescu, puiul **fuge** de lângă mama lui. La Creangă, ursul nu se lasă ușor **scos** din bârlog. Același animal, două situații opuse: unul vrea să plece, altul rămâne.
+    :::
+
+    [[lab clasifica]]
+
+    [[mini]]
+- "id": "calatoria"
+  "titlu": "Călătoria: bucurie și greutate"
+  "toc": "Călătoria"
+  "md": |
+    Manualul observă că **nu orice călătorie e doar bucurie**: departe de casă pot veni **teama**, **melancolia**, **dorul de casă**. Moș Luca enumeră chiar neajunsurile vieții de la câmpie: apa rea, lemnele puține, căldura și țânțarii.
+
+    Țăranii sunt prezentați ca **glumeți**: îl iau peste picior (*șfichiuiau*) pe călătorul obosit. Povestea mai amintește de o epidemie de **holeră**: un citat din vremea guvernatorului **Pavel Kiseleff** (1829–1834) cerea ca locuințele să fie **fumegate** cu fum de ardei.
+
+    :::rezolvat Exemplu rezolvat: persoana naratorului
+    „Ne adunăm în ogradă și sărutăm mâna părinților.” La ce persoană povestește naratorul?
+    - Verbele *adunăm* și *sărutăm* au terminația **-m**: persoana **I, plural**.
+    - Naratorul spune „noi”: participă la întâmplare.
+    - Deci este un **narator personaj** (Nică, împreună cu Zaharia).
+    :::
+
+    :::randul Rândul tău: persoana naratorului
+    „Mă dam dus din Humulești.” La ce persoană povestește naratorul din fragmentul lui Creangă?
+    raspuns: persoana I / persoana întâi / I
+    indiciu: Cuvântul „mă” arată cine vorbește.
+    rezolvare: „Mă dam dus” e la **persoana I**: naratorul povestește despre el însuși.
+    :::
+
+    :::ro Humuleștii lui Creangă
+    Satul **Humulești** e astăzi parte din orașul **Târgu-Neamț**, județul Neamț; acolo există Casa memorială „Ion Creangă”.
+    :::
+
+    [[mini]]
+"pe_scurt":
+- "*Amintiri din copilărie* de **Ion Creangă** a fost scrisă în **1881–1888** și publicată în *Convorbiri literare*."
+- "Naratorul este **Nică**, la **persoana I**: **narator personaj**."
+- "Alte personaje: **Zaharia** și **moș Luca** (harabagiul)."
+- "Procedee: **comparații**, **exagerări**, **umor**, **limbaj popular**."
+- "O călătorie poate aduce **bucurie** și **dor de casă**."
+"greseli":
+- - "Creangă scrie în limba literară de azi."
+  - "Folosește limbaj popular, cu cuvinte regionale."
+- - "Naratorul e o voce anonimă."
+  - "Naratorul e personaj implicat: Nică, la persoana I."
+- - "Textul e doar trist."
+  - "Are umor și glume alături de dorul de casă."
+"glosar":
+- - "harabagiu"
+  - "căruțaș plătit să transporte oameni sau mărfuri"
+- - "Socola"
+  - "mănăstire din Iași, cu școală teologică"
+- - "poștă"
+  - "vechea unitate de distanță, de aproximativ 20 km"
+- - "limbaj popular"
+  - "limbaj răspândit în popor, cunoscut de toți vorbitorii"
+"surse":
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea I, Lecția 6 („Noi pagini – alte idei”, text auxiliar, discutarea textului)."
+- "[Amintiri din copilărie (Wikipedia)](https://ro.wikipedia.org/wiki/Amintirile_din_copil%C4%83rie): datele scrierii și apariția în *Convorbiri literare*."
+- "Ion Creangă (1837–1889) este autor din domeniul public; citatele din lecție sunt scurte."
+"linkuri_subsol":
+- - "textul-nonliterar.html"
+  - "Lecția anterioară: Textul nonliterar. Anunțul"
+- - "contacte-culturale.html"
+  - "Lecția următoare: Contacte culturale"
+"intrebari":
+- {"id": "ro1f-m1", "at": "creanga", "sec": "creanga", "t": "mcq", "q": "Cine povestește în fragmentul din Creangă?", "o": ["Nică, la persoana I", "o voce anonimă, la persoana a III-a", "moș Luca", "autorul, din afara textului"], "a": 0, "e": "Naratorul e personaj implicat."}
+- {"id": "ro1f-m2", "at": "creanga", "sec": "creanga", "t": "tf", "q": "Fragmentul îl arată pe Nică plecând la școala de la Socola.", "a": true, "e": "Toamna lui 1855."}
+- {"id": "ro1f-m3", "at": "creanga", "sec": "creanga", "t": "mcq", "q": "Cine îl duce cu căruța pe Nică?", "o": ["moș Luca Moșneagu", "Zaharia", "mama", "Kiseleff"], "a": 0, "e": "Moș Luca este harabagiul."}
+- {"id": "ro1f-m4", "at": "calatoria", "sec": "calatoria", "t": "mcq", "q": "Ce poate aduce o călătorie, pe lângă bucurie?", "o": ["dor de casă", "nimic", "doar bani", "doar liniște"], "a": 0, "e": "Îndepărtarea de casă aduce uneori melancolie."}
+- {"id": "ro1f-m5", "at": "calatoria", "sec": "calatoria", "t": "tf", "q": "Moș Luca vorbește despre neajunsurile vieții de la câmpie.", "a": true, "e": "Apa rea, țânțarii, căldura."}
+- {"id": "ro1f-1", "at": "final", "sec": "creanga", "t": "mcq", "q": "În ce revistă a apărut întâi Amintiri din copilărie?", "o": ["Convorbiri literare", "Cutezătorii", "Albina", "Luceafărul"], "a": 0, "e": "Revistă literară din Iași."}
+- {"id": "ro1f-2", "at": "final", "sec": "creanga", "t": "tf", "q": "Creangă folosește doar cuvinte literare, fără cuvinte populare.", "a": false, "e": "Textul are limbaj popular, explicat în note."}
+- {"id": "ro1f-3", "at": "final", "sec": "creanga", "t": "match", "q": "Potrivește personajul cu rolul.", "pairs": [["Nică", "narator, copilul care pleacă la școală"], ["moș Luca", "căruțașul"], ["Zaharia", "tovarășul de drum"]], "e": "Personajele din fragment."}
+- {"id": "ro1f-4", "at": "final", "sec": "creanga", "t": "mcq", "q": "Ce arată prima comparație din fragment?", "o": ["cât de greu îi vine copilului să plece", "cât de bogat e satul", "cât de lung e drumul", "cât de bine cântă păsările"], "a": 0, "e": "Ursul nu iese ușor din bârlog."}
+- {"id": "ro1f-5", "at": "final", "sec": "calatoria", "t": "tf", "q": "O călătorie aduce numai bucurie.", "a": false, "e": "Poate aduce și teamă, melancolie, dor."}
+- {"id": "ro1f-6", "at": "final", "sec": "calatoria", "t": "mcq", "q": "Kiseleff a fost în vremea epidemiei de holeră:", "o": ["guvernator al principatelor", "un țăran", "un copil", "un scriitor"], "a": 0, "e": "Pavel Kiseleff a condus principatele în 1829–1834."}
+- {"id": "ro1f-7", "at": "final", "sec": "calatoria", "t": "mcq", "q": "Umorul din „e câtu-i de la Iași până la Neamț, nici mai mult, nici mai puțin” vine din:", "o": ["un adevăr evident, spus ca o mare descoperire", "o comparație cu un animal", "o enumerație", "o interjecție"], "a": 0, "e": "Exagerare comică a evidenței."}

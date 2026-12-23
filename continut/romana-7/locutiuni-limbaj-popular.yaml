@@ -1,0 +1,106 @@
+"slug": "locutiuni-limbaj-popular"
+"titlu": "Îmbinări libere de cuvinte și locuțiuni. Termeni științifici. Limbaj popular"
+"eticheta": "Limba română · Unitatea 1 · Lecția 15 din 18"
+"intrebare": "„A se linge pe bot” înseamnă ce zice, de fapt? Și cum diferă un cuvânt din Ardeal de unul din Banat?"
+"intro": "Deosebești **locuțiunea** de **îmbinarea liberă**, recunoști **termenii științifici** și afli ce înseamnă **limbaj popular** și **variație regională** a limbii."
+"durata": "cam 25 de minute"
+"descriere": "Locuțiuni și îmbinări libere de cuvinte pentru clasa a VII-a: locuțiune, valoare morfologică, termeni științifici (citoplasmă, ecuație, incizie), limbaj popular, variație regională (laibăr, blagă), pronunții regionale."
+"hero_svg": |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un glob pământesc">
+  <circle cx="200" cy="200" r="130" fill="#fff"/><path d="M90 150 Q150 120 200 160 T310 140 M80 230 Q160 190 220 240 T320 230" fill="none" stroke="#1e6b3a" stroke-width="9"/><path d="M60 360 L340 360" stroke="#ffd166" stroke-width="10" stroke-linecap="round"/>
+  </svg>
+"ghiceste":
+  "intrebare": "„A ține minte” înseamnă „a-și aminti”. Ce este?"
+  "variante": "a) îmbinare liberă · b) locuțiune verbală · c) termen științific"
+  "raspuns": |
+    **b)** Cuvintele *ține* și *minte* își pierd sensul inițial și formează un **grup stabil**, cu sens unitar: **locuțiune** (aici, verbală).
+"sectiuni":
+- "id": "locutiuni"
+  "titlu": "Locuțiuni și îmbinări libere"
+  "toc": "Locuțiuni"
+  "md": |
+    :::cards
+    **Locuțiunea** grup **stabil** de cuvinte, cu **sens unitar**; termenii își pierd sensul inițial. Are **valoarea morfologică** a cuvântului cu care e sinonimă: *pe furiș* = adverb, *a se linge pe bot* = verb.
+    **Îmbinarea liberă** grup în care fiecare cuvânt își **păstrează sensul** și funcția sintactică. Poate deveni locuțiune: *aurul negru* („petrol”).
+    :::
+
+    [[lab clasifica]]
+
+    :::rezolvat Exemplu rezolvat: locuțiune sau îmbinare liberă?
+    „**Ține minte** lecția!” – „**Ține** mingea în **mână**.”
+    - *Ține minte* înseamnă „își amintește, memorează”: cuvintele își pierd sensul inițial și formează un tot: **locuțiune verbală** (a ține minte).
+    - *Ține mingea în mână*: fiecare cuvânt își păstrează sensul: **îmbinare liberă**.
+    :::
+
+    :::randul Rândul tău: valoarea morfologică
+    Ce valoare morfologică are locuțiunea „pe furiș” (sinonimă cu „pe ascuns”)?
+    raspuns: adverb / locuțiune adverbială
+    indiciu: Spune cum se petrece o acțiune.
+    rezolvare: *Pe furiș* are valoarea unui **adverb** (locuțiune adverbială).
+    :::
+
+    [[mini]]
+- "id": "stiintific-popular"
+  "titlu": "Termeni științifici și limbaj popular"
+  "toc": "Popular"
+  "md": |
+    **Termenii științifici** sunt cuvinte din **domenii științifice**: *sit* (arheologie), *citoplasmă* (biologie), *densimetru* (fizică), *substantiv* (lingvistică), *ecuație* (matematică), *incizie* (medicină).
+
+    **Limbajul popular** este răspândit pe tot teritoriul țării, cunoscut de toți vorbitorii, **fără a fi literar**: *lănțug* („lănțișor”), *a umbla lela* („a umbla fără rost”). În sens larg include și limbajul urban nonstandard.
+
+    **Variația regională** apare prin:
+
+    - **pronunții**: *șinși* („cinci”);
+    - **forme gramaticale**: *o făcut* („a făcut”);
+    - **construcții**: *ei s-a dus* („ei s-au dus”);
+    - **cuvinte din anumite zone**: *laibăr* („vestă”) în **Ardeal**, *blagă* („bogăție”) în **Banat**.
+
+    :::ro Dicționare online
+    În caz de ezitare, poți verifica cuvintele pe site-ul oficial al limbii române, **DOOM3** (www.doom.lingv.ro) sau în **DEX**.
+    :::
+
+    [[mini]]
+"pe_scurt":
+- "**Locuțiune** = grup stabil de cuvinte, cu sens unitar, cu valoarea morfologică a unui cuvânt (*pe furiș* = adverb)."
+- "**Îmbinare liberă** = cuvinte care își păstrează sensul și funcția; poate deveni locuțiune."
+- "**Termeni științifici**: *citoplasmă, ecuație, incizie, densimetru, sit, substantiv*."
+- "**Limbaj popular** = răspândit, cunoscut de toți, nonliterar (*lănțug*)."
+- "**Variație regională**: pronunții, forme, construcții și cuvinte specifice (*laibăr* – Ardeal, *blagă* – Banat)."
+"greseli":
+- - "Locuțiunea păstrează sensul fiecărui cuvânt."
+  - "Termenii își pierd sensul și formează un tot."
+- - "Limbajul popular e „greșit”."
+  - "Este nonliterar, dar valid; trebuie folosit potrivit situației."
+- - "Termenii științifici apar doar în cărți de specialitate."
+  - "Îi folosești și la școală: ecuație, substantiv, citoplasmă."
+"glosar":
+- - "locuțiune"
+  - "grup stabil de cuvinte, cu sens unitar"
+- - "îmbinare liberă"
+  - "grup de cuvinte care își păstrează sensul"
+- - "termen științific"
+  - "cuvânt dintr-un domeniu științific"
+- - "limbaj popular"
+  - "limbaj răspândit în popor, nonliterar"
+- - "variație regională"
+  - "diferențe de limbă de la o zonă la alta"
+"surse":
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea I, Lecția 15 (Repere și aplicații)."
+"linkuri_subsol":
+- - "categorii-semantice.html"
+  - "Lecția anterioară: Categoriile semantice"
+- - "accentul.html"
+  - "Lecția următoare: Utilizarea corectă a accentului"
+"intrebari":
+- {"id": "ro1o-m1", "at": "locutiuni", "sec": "locutiuni", "t": "mcq", "q": "„A se linge pe bot” este:", "o": ["locuțiune verbală", "îmbinare liberă", "termen științific", "abreviere"], "a": 0, "e": "Sens unitar, termeni care își pierd sensul."}
+- {"id": "ro1o-m2", "at": "locutiuni", "sec": "locutiuni", "t": "tf", "q": "Locuțiunea are valoarea morfologică a cuvântului cu care e sinonimă.", "a": true, "e": "Pe furiș = adverb."}
+- {"id": "ro1o-m3", "at": "locutiuni", "sec": "locutiuni", "t": "mcq", "q": "„Aurul negru” (petrol) este:", "o": ["îmbinare liberă cu tendința de a deveni locuțiune", "termen științific", "pleonasm", "abreviere"], "a": 0, "e": "Exemplul din manual."}
+- {"id": "ro1o-m4", "at": "stiintific-popular", "sec": "stiintific-popular", "t": "mcq", "q": "„Citoplasmă” este termen din domeniul:", "o": ["biologiei", "matematicii", "fizicii", "lingvisticii"], "a": 0, "e": "Biologie."}
+- {"id": "ro1o-m5", "at": "stiintific-popular", "sec": "stiintific-popular", "t": "tf", "q": "„Laibăr” este un cuvânt regional din Ardeal.", "a": true, "e": "Înseamnă „vestă”."}
+- {"id": "ro1o-1", "at": "final", "sec": "locutiuni", "t": "mcq", "q": "Ce este o îmbinare liberă?", "o": ["grup în care cuvintele își păstrează sensul", "grup stabil cu sens unitar", "o prescurtare", "un termen științific"], "a": 0, "e": "Fiecare cuvânt își păstrează funcția."}
+- {"id": "ro1o-2", "at": "final", "sec": "locutiuni", "t": "mcq", "q": "„Pe neașteptate” este locuțiune:", "o": ["adverbială", "verbală", "prepozițională", "conjuncțională"], "a": 0, "e": "Sinonimă cu un adverb."}
+- {"id": "ro1o-3", "at": "final", "sec": "locutiuni", "t": "tf", "q": "Termenii unei locuțiuni își păstrează sensul inițial.", "a": false, "e": "Își pierd sensul și formează un tot."}
+- {"id": "ro1o-4", "at": "final", "sec": "stiintific-popular", "t": "match", "q": "Potrivește termenul cu domeniul.", "pairs": [["ecuație", "matematică"], ["incizie", "medicină"], ["densimetru", "fizică"]], "e": "Termeni științifici."}
+- {"id": "ro1o-5", "at": "final", "sec": "stiintific-popular", "t": "mcq", "q": "„Șinși” pentru „cinci” este o:", "o": ["pronunție regională", "abreviere", "locuțiune", "pleonasm"], "a": 0, "e": "Variație regională."}
+- {"id": "ro1o-6", "at": "final", "sec": "stiintific-popular", "t": "tf", "q": "Limbajul popular poate include și limbaj urban nonstandard.", "a": true, "e": "În sens larg."}
+- {"id": "ro1o-7", "at": "final", "sec": "stiintific-popular", "t": "mcq", "q": "„Blagă” (bogăție) este cuvânt specific:", "o": ["Banatului", "Dobrogei", "Maramureșului", "Olteniei"], "a": 0, "e": "Exemplul din manual."}

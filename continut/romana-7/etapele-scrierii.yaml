@@ -1,0 +1,110 @@
+"slug": "etapele-scrierii"
+"titlu": "Etapele scrierii. Organizarea unui text în funcție de situația de comunicare"
+"eticheta": "Limba română · Unitatea 1 · Lecția 17 din 18"
+"intrebare": "Cum scrii o recenzie la o carte sau la un film, ca cititorii să vrea să le descopere și ei?"
+"intro": "Parcurgi cele **cinci etape ale scrierii** și înveți să organizezi o **recenzie** sau o **prezentare** de film sau de blog: **introducere, cuprins, încheiere**."
+"durata": "cam 30 de minute"
+"descriere": "Etapele scrierii pentru clasa a VII-a: pregătirea, ciorna, revizuirea, editarea, publicarea; recenzia de carte, prezentarea unui film sau a unui blog, structura (introducere, cuprins, încheiere), recenzie video."
+"hero_svg": |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O pană de scris">
+  <path d="M300 40 Q380 120 240 260 L120 340 L160 220 Q250 100 300 40Z" fill="#fff"/><path d="M120 340 L90 380" stroke="#ffd166" stroke-width="10" stroke-linecap="round"/><path d="M180 250 Q230 150 290 90" stroke="#1e6b3a" stroke-width="5" fill="none"/>
+  </svg>
+"ghiceste":
+  "intrebare": "În ce etapă a scrierii adaugi exemple și detalii și verifici dacă ideile se leagă logic?"
+  "variante": "a) pregătirea · b) revizuirea · c) publicarea"
+  "raspuns": |
+    **b)** În **revizuire** adaugi exemple, verifici logica ideilor, refaci topica, verifici timpurile și sensul cuvintelor, elimini repetițiile și pleonasmele. Editarea vine după.
+"sectiuni":
+- "id": "etapele"
+  "titlu": "Cele cinci etape"
+  "toc": "Etapele"
+  "md": |
+    :::chain
+    - **1. Pregătirea**: te pregătești pentru redactare (ce vrei să spui și cui).
+    - **2. Ciorna**: scrii prima variantă.
+    - **3. Revizuirea**: **adaugi** exemple și detalii; verifici **claritatea** ideilor și logica (cauză–efect); **refaci topica**; verifici **timpurile verbale**, **sensul cuvintelor**, **repetițiile și pleonasmele**; **înlocuiești** cuvinte cu sinonime; verifici cuvintele de legătură.
+    - **4. Editarea**: așezi **titlul centrat**, rescrii textul cu atenție la **imagini, subtitluri, paragrafe**, verifici **ortografia** și **punctuația**.
+    - **5. Publicarea**: citești textul în fața unui auditoriu sau îl **publici** într-o revistă sau pe un blog.
+    :::
+
+    [[lab clasifica]]
+
+    [[mini]]
+- "id": "recenzia"
+  "titlu": "Recenzia și prezentarea"
+  "toc": "Recenzia"
+  "md": |
+    **Recenzia** este un text **nonliterar** care prezintă o operă literară sau științifică, cu **comentarii și aprecieri critice**. **Prezentarea unui film sau a unui blog** se adresează publicului larg și are, la fel, comentarii și aprecieri.
+
+    Structura ei:
+
+    :::cards
+    **Introducere** informații **generale**: autorul (sau regizorul), ce a mai scris, ce teme abordează, cum a fost primit, când a apărut, editura, traducătorul.
+    **Cuprins** un **rezumat** sau ideile principale, **fără a dezvălui deznodământul**; legătura cu alte creații ale aceluiași autor; **punctele forte** și **minusurile**; **aprecieri personale** (ce ți-a plăcut, ce emoții ți-a dat).
+    **Încheiere** o **concluzie** (impresia generală) și o **recomandare** către public (pozitivă, negativă sau nuanțată).
+    :::
+
+    O recenzie poate fi și **înregistrare video**; atunci contează **decorul**, **mimica**, **gesturile**, **recuzita** (cartea, afișul filmului).
+
+    :::rezolvat Exemplu rezolvat: unde se pune informația?
+    „Cartea a apărut în 1999 la o editură din București.”
+    - Este o informație **generală** despre carte (când și unde a apărut).
+    - Locul ei: **introducerea**.
+    :::
+
+    :::randul Rândul tău: unde?
+    Într-o recenzie, unde se pune recomandarea către public?
+    raspuns: încheiere / în încheiere
+    indiciu: Este ultima parte.
+    rezolvare: Recomandarea se pune în **încheiere**.
+    :::
+
+    :::sci Spoilerele
+    Manualul sfătuiește să **nu dezvălui** punctul culminant sau finalul: să nu strici plăcerea descoperirii cititorilor.
+    :::
+
+    [[mini]]
+"pe_scurt":
+- "Cinci etape: **pregătire, ciornă, revizuire, editare, publicare**."
+- "**Revizuirea**: detalii, logică, topică, timpuri verbale, sinonime, fără repetiții și pleonasme."
+- "**Editarea**: titlu centrat, imagini, subtitluri, paragrafe, **ortografie** și **punctuație**."
+- "**Recenzia**: text **nonliterar** cu **aprecieri critice**: **introducere, cuprins, încheiere**."
+- "Nu **dezvălui finalul**; în încheiere dai **concluzia** și **recomandarea**."
+"greseli":
+- - "Prima variantă e și cea finală."
+  - "După ciornă urmează revizuirea și editarea."
+- - "Recenzia povestește tot filmul, inclusiv finalul."
+  - "Nu dezvălui punctul culminant sau deznodământul."
+- - "Editarea înseamnă să adaugi idei noi."
+  - "Revizuirea adaugă idei; editarea așază textul și verifică ortografia."
+"glosar":
+- - "ciornă"
+  - "prima variantă a unui text"
+- - "revizuire"
+  - "etapa în care îmbunătățești conținutul textului"
+- - "editare"
+  - "etapa de așezare în pagină și de verificare a ortografiei"
+- - "recenzie"
+  - "text care prezintă o carte sau un film, cu aprecieri critice"
+- - "topică"
+  - "ordinea cuvintelor în propoziție"
+"surse":
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea I, Lecția 17 (Repere)."
+"linkuri_subsol":
+- - "accentul.html"
+  - "Lecția anterioară: Utilizarea corectă a accentului"
+- - "stilul.html"
+  - "Lecția următoare: Stilul"
+"intrebari":
+- {"id": "ro1q-m1", "at": "etapele", "sec": "etapele", "t": "mcq", "q": "Câte etape are scrierea?", "o": ["cinci", "trei", "șapte", "două"], "a": 0, "e": "Pregătire, ciornă, revizuire, editare, publicare."}
+- {"id": "ro1q-m2", "at": "etapele", "sec": "etapele", "t": "tf", "q": "Ortografia și punctuația se verifică la editare.", "a": true, "e": "Etapa a patra."}
+- {"id": "ro1q-m3", "at": "etapele", "sec": "etapele", "t": "mcq", "q": "Citirea textului în fața unui auditoriu este:", "o": ["publicarea", "ciorna", "revizuirea", "pregătirea"], "a": 0, "e": "Etapa a cincea."}
+- {"id": "ro1q-m4", "at": "recenzia", "sec": "recenzia", "t": "mcq", "q": "Ce NU spui într-o recenzie, ca să nu strici plăcerea cititorului?", "o": ["finalul", "titlul", "autorul", "anul apariției"], "a": 0, "e": "Nu dezvălui deznodământul."}
+- {"id": "ro1q-m5", "at": "recenzia", "sec": "recenzia", "t": "tf", "q": "Recenzia este un text nonliterar.", "a": true, "e": "Prezintă o operă, cu aprecieri critice."}
+- {"id": "ro1q-1", "at": "final", "sec": "etapele", "t": "mcq", "q": "Cum se numește prima variantă a textului?", "o": ["ciornă", "editare", "publicare", "recenzie"], "a": 0, "e": "Etapa a doua."}
+- {"id": "ro1q-2", "at": "final", "sec": "etapele", "t": "tf", "q": "La revizuire poți înlocui unele cuvinte cu sinonime.", "a": true, "e": "Pentru varietate."}
+- {"id": "ro1q-3", "at": "final", "sec": "etapele", "t": "match", "q": "Potrivește acțiunea cu etapa.", "pairs": [["adaug exemple și detalii", "revizuire"], ["așez titlul centrat", "editare"], ["public pe un blog", "publicare"]], "e": "Trei etape diferite."}
+- {"id": "ro1q-4", "at": "final", "sec": "recenzia", "t": "mcq", "q": "În ce parte a recenziei apare rezumatul?", "o": ["în cuprins", "în încheiere", "în titlu", "în dedicație"], "a": 0, "e": "Cuprinsul conține rezumatul și aprecierile."}
+- {"id": "ro1q-5", "at": "final", "sec": "recenzia", "t": "mcq", "q": "În încheiere apar:", "o": ["concluzia și recomandarea", "rezumatul detaliat", "doar titlul", "doar autorul"], "a": 0, "e": "Impresia generală și recomandarea."}
+- {"id": "ro1q-6", "at": "final", "sec": "recenzia", "t": "tf", "q": "În introducere se pun informații despre autor și despre apariția cărții.", "a": true, "e": "Autorul, editura, anul."}
+- {"id": "ro1q-7", "at": "final", "sec": "recenzia", "t": "mcq", "q": "Într-o recenzie video, ce contează?", "o": ["mimica și gesturile", "doar culoarea hainelor", "lungimea cuvintelor", "numărul paginilor"], "a": 0, "e": "Decor, mimică, gesturi, recuzită."}

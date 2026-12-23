@@ -1,0 +1,30 @@
+<style>#lab-ro1n .tw{font:inherit;font-size:17px;min-height:44px;line-height:1.45;text-align:left;padding:4px 8px;margin:6px 0;display:block;width:100%;border-radius:6px;border:2px dashed var(--acc);background:transparent;color:var(--ink);cursor:pointer}#lab-ro1n .tw.cur{background:#ffd166;color:#10131a;border-style:solid}#lab-ro1n .tw.ok{border:2px solid var(--good)}#lab-ro1n .tw.sel{background:var(--acc);color:#fff}#lab-ro1n .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}</style><div class="lab" id="lab-ro1n">
+<h3>Laborator: ce relație este?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: ce relație este?</button></div>
+<div class="list"><button class="tw">curajos – viteaz</button><button class="tw">înalt – scund</button><button class="tw">mare (adj.) – mare (substantiv)</button><button class="tw">temporal – temporar</button><button class="tw">a se bucura – a se întrista</button><button class="tw">a revela – a releva</button><button class="tw">vie (adj.) – vie (viță-de-vie, substantiv)</button></div><div class="ctrl"></div>
+<div class="out" aria-live="polite">Atinge o pereche ca să vezi ce relație are.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Perechile sunt alese de noi, după manual.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-ro1n'), out = lab.querySelector('.out'), C = {"sn": "sinonime", "an": "antonime", "om": "omonime", "pa": "paronime"}, T = [["sn", "Sens asemănător."], ["an", "Sens opus."], ["om", "Aceeași formă, alt sens."], ["pa", "Asemănătoare ca formă, sensuri diferite."], ["an", "Sens opus."], ["pa", "Paronime."], ["om", "Aceeași formă, sensuri complet diferite."]], START = "Atinge o pereche ca să vezi ce relație are.";
+const tw = [...lab.querySelectorAll('.tw')], ctrl = lab.querySelector('.ctrl');
+let mode = 'ex', i = 0, score = 0, miss = false;
+ctrl.innerHTML = Object.keys(C).map(k => `<button data-c="${k}">${C[k]}</button>`).join('');
+const say = (k, pre) => { const t = T[k]; out.innerHTML = (pre || '') + `<b>${tw[k].textContent}</b> → <b>${C[t[0]]}</b>. ${t[1]}`; };
+const setCur = () => { tw.forEach((b, k) => b.classList.toggle('cur', mode === 'joc' && k === i));
+  if (mode === 'joc' && i < tw.length) { tw[i].scrollIntoView({block: 'nearest'}); out.innerHTML = `Marcat cu galben: <b>${tw[i].textContent}</b>. Alege de pe butoane.`; } };
+tw.forEach((b, k) => b.addEventListener('click', () => { if (mode === 'ex') { tw.forEach(x => x.classList.remove('sel')); b.classList.add('sel'); say(k); } }));
+ctrl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+  if (mode === 'ex') { const ks = tw.map((x, k) => k).filter(k => T[k][0] === b.dataset.c); tw.forEach((x, k) => x.classList.toggle('sel', ks.includes(k)));
+    out.innerHTML = ks.length ? `<b>${C[b.dataset.c]}</b>: ${ks.map(k => tw[k].textContent).join(' · ')}` : `Nu există <b>${C[b.dataset.c]}</b> aici.`; return; }
+  if (i >= tw.length) return;
+  if (T[i][0] === b.dataset.c) { if (!miss) score++; miss = false; tw[i].classList.add('ok'); say(i, '<span style="color:var(--good)">✔ Corect.</span> '); i++;
+    if (i === tw.length) { tw.forEach(x => x.classList.remove('cur')); out.innerHTML += `<br><b>Gata: ${score} din ${tw.length} din prima încercare.</b>`; } else { const msg = out.innerHTML; setCur(); out.innerHTML = msg + `<br>Următorul: <b>${tw[i].textContent}</b>.`; } }
+  else { miss = true; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${tw[i].textContent}</b> nu este „${C[b.dataset.c]}”. Mai încearcă.`; } }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  i = 0; score = 0; miss = false; tw.forEach(x => x.classList.remove('ok', 'sel', 'cur'));
+  if (mode === 'joc') setCur(); else out.innerHTML = START; }));
+}
+</script>
