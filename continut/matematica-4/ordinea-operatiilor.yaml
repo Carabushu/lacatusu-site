@@ -1,0 +1,232 @@
+slug: ordinea-operatiilor
+titlu: Ordinea efectuării operațiilor
+eticheta: Matematică · Unitatea 7 · Lecția 1 din 4
+intrebare: Ce faci mai întâi când un calcul are mai multe semne?
+intro: Înveți ce operații se fac primele și în ce ordine le rezolvi, ca să nu te încurci într-un calcul lung.
+durata: cam 20 de minute
+descriere: 'Ordinea efectuării operațiilor pentru clasa a IV-a: operații de ordinul I și II, calcule fără paranteze, exemple rezolvate, laborator și exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei grupe de bile pe tablă">
+  <g transform="translate(0,106)"><rect x="34" y="54" width="101" height="80" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="56" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="86" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="56" cy="108" r="11" fill="#ffd166"/>
+  <rect x="147" y="54" width="101" height="80" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="169" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="199" cy="78" r="11" fill="#ffd166"/>
+  <rect x="260" y="54" width="101" height="80" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="282" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="312" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="282" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="312" cy="108" r="11" fill="#ffd166"/></g>
+  </svg>
+ghiceste:
+  intrebare: Cât face 2 + 3 × 4?
+  variante: a) 24 · b) 20 · c) 14
+  raspuns: |
+    **c)** **14**. Mai întâi faci înmulțirea: 3 × 4 = 12. Apoi aduni: 2 + 12 = 14.
+laborator_start: nu
+sectiuni:
+- id: ordine
+  titlu: Operații de ordinul I și II
+  toc: Ordinea
+  md: |
+    Un calcul poate avea mai multe semne. Ca să obținem toți același rezultat, avem o **regulă**.
+
+    :::cards
+    **Ordinul I** *adunarea și scăderea*
+    **Ordinul II** *înmulțirea și împărțirea*
+    :::
+
+    Regula: **fără paranteze**, faci întâi operațiile de **ordinul II**. Apoi faci operațiile de **ordinul I**.
+
+    Exemplu: 8 + 2 × 5
+
+    1. Întâi înmulțirea: 2 × 5 = 10.
+    2. Apoi adunarea: 8 + 10 = 18.
+
+    [[lab ordine]]
+
+    [[mini]]
+- id: calc
+  titlu: 'Aceeași treaptă: de la stânga la dreapta'
+  toc: Calculăm
+  md: |
+    Dacă în calcul sunt **mai multe operații de același ordin**, le faci **în ordinea în care sunt scrise**, de la stânga la dreapta.
+
+    Exemplu: 24 : 6 × 2
+
+    1. Împărțirea e prima scrisă: 24 : 6 = 4.
+    2. Apoi înmulțirea: 4 × 2 = 8.
+
+    Alt exemplu: 20 − 3 × 4 + 8 : 2
+
+    1. Înmulțirea: 3 × 4 = 12.
+    2. Împărțirea: 8 : 2 = 4.
+    3. Rămâne 20 − 12 + 4. Scăderea e prima: 20 − 12 = 8.
+    4. Apoi adunarea: 8 + 4 = 12.
+
+    Scrie fiecare calcul pe un rând nou și **copiază semnele** care rămân.
+
+    [[mini]]
+- id: aplic
+  titlu: Aplic
+  toc: Aplic
+  md: |
+    :::rezolvat Exemplu rezolvat: calcul cu patru operații
+    Calculează 36 : 4 + 6 × 5 − 12.
+    - Împărțirea: 36 : 4 = 9.
+    - Înmulțirea: 6 × 5 = 30.
+    - Rămâne 9 + 30 − 12.
+    - Adunarea: 9 + 30 = 39.
+    - Scăderea: 39 − 12 = **27**.
+    :::
+
+    :::randul Rândul tău: calcul fără paranteze
+    Calculează 40 − 6 × 5 + 12 : 4.
+    raspuns: 13
+    indiciu: Întâi înmulțirea și împărțirea, apoi scăderea și adunarea, de la stânga la dreapta.
+    rezolvare: 6 × 5 = 30 și 12 : 4 = 3. Rămâne 40 − 30 + 3 = 10 + 3 = **13**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- Adunarea și scăderea sunt operații de **ordinul I**.
+- Înmulțirea și împărțirea sunt operații de **ordinul II**.
+- Fără paranteze, faci întâi operațiile de **ordinul II**, apoi pe cele de **ordinul I**.
+- Operațiile de același ordin se fac **de la stânga la dreapta**.
+greseli:
+- - 2 + 3 × 4 = 5 × 4 = 20
+  - 'Întâi **înmulțirea**: 3 × 4 = 12, apoi 2 + 12 = **14**.'
+- - '24 : 6 × 2 = 24 : 12 = 2'
+  - 'Același ordin: **de la stânga la dreapta**. 24 : 6 = 4, apoi 4 × 2 = **8**.'
+- - Pierd un număr când scriu calculul pe rândul următor.
+  - Copiază cu atenție **tot ce nu ai calculat încă**.
+glosar:
+- - operație
+  - 'un calcul: adunare, scădere, înmulțire sau împărțire'
+- - operație de ordinul I
+  - adunarea sau scăderea
+- - operație de ordinul II
+  - înmulțirea sau împărțirea
+- - rezultat
+  - numărul care se obține după calcul
+surse:
+- Manualul de matematică pentru clasa a IV-a (Intuitext, 2021), Unitatea 7, lecția „Ordinea efectuării operațiilor”. Exemplele și problemele sunt scrise de noi.
+linkuri_subsol:
+- - parantezele.html
+  - 'Lecția următoare: Folosirea parantezelor rotunde și pătrate'
+intrebari:
+- id: miv7a-m1
+  at: ordine
+  sec: ordine
+  t: mcq
+  q: Ce operații se fac întâi într-un calcul fără paranteze?
+  o:
+  - adunarea și scăderea
+  - înmulțirea și împărțirea
+  - operațiile cu numere mari
+  - operațiile scrise primele
+  a: 1
+  e: Operațiile de ordinul II se fac înaintea celor de ordinul I.
+- id: miv7a-m2
+  at: ordine
+  sec: ordine
+  t: tf
+  q: La 8 + 2 × 5 faci întâi adunarea.
+  a: false
+  e: Întâi 2 × 5 = 10, apoi 8 + 10 = 18.
+- id: miv7a-m3
+  at: ordine
+  sec: ordine
+  t: num
+  q: Calculează 8 + 2 × 5.
+  a: 18
+  e: 2 × 5 = 10, apoi 8 + 10 = 18.
+- id: miv7a-m4
+  at: calc
+  sec: calc
+  t: mcq
+  q: 'În 24 : 6 × 2 cele două operații au același ordin. Cum le faci?'
+  o:
+  - de la dreapta la stânga
+  - înmulțirea întâi, oricum
+  - de la stânga la dreapta
+  - în orice ordine
+  a: 2
+  e: '24 : 6 = 4 și 4 × 2 = 8. Altă ordine dă alt rezultat.'
+- id: miv7a-m5
+  at: aplic
+  sec: aplic
+  t: num
+  q: Calculează 30 − 4 × 5.
+  a: 10
+  e: 4 × 5 = 20 și 30 − 20 = 10.
+- id: miv7a-1
+  at: final
+  sec: ordine
+  t: mcq
+  q: 'Care calcul se face primul în 7 + 6 : 3?'
+  o:
+  - '6 : 3'
+  - 7 + 6
+  - 7 + 3
+  - niciunul în mod special
+  a: 0
+  e: Împărțirea e de ordinul II, deci se face înaintea adunării.
+- id: miv7a-2
+  at: final
+  sec: calc
+  t: tf
+  q: 10 − 2 × 3 = 24.
+  a: false
+  e: 2 × 3 = 6 și 10 − 6 = 4. Nu scazi întâi 2 din 10.
+- id: miv7a-3
+  at: final
+  sec: ordine
+  t: fill
+  q: Înmulțirea și împărțirea sunt operații de ordinul ___, iar adunarea și scăderea de ordinul ___.
+  a:
+  - al II-lea
+  - I
+  o:
+  - I
+  - al II-lea
+  - al III-lea
+  e: Ordinul II se face înaintea ordinului I.
+- id: miv7a-4
+  at: final
+  sec: calc
+  t: num
+  q: 'Calculează 36 : 4 + 6 × 5 − 12.'
+  a: 27
+  e: 9 + 30 − 12 = 27.
+- id: miv7a-5
+  at: final
+  sec: calc
+  t: match
+  q: Potrivește fiecare calcul cu rezultatul lui.
+  pairs:
+  - - 2 + 3 × 4
+    - '14'
+  - - '20 − 12 : 4'
+    - '17'
+  - - 9 × 2 − 6
+    - '12'
+  - - '18 : 3 + 5'
+    - '11'
+  e: Întâi înmulțirea sau împărțirea, apoi adunarea sau scăderea.
+- id: miv7a-6
+  at: final
+  sec: calc
+  t: num
+  q: 'Calculează 100 − 20 : 5 × 2.'
+  a: 92
+  e: '20 : 5 = 4, apoi 4 × 2 = 8, iar 100 − 8 = 92.'
+- id: miv7a-7
+  at: final
+  sec: aplic
+  t: num
+  q: Ana cumpără 3 caiete de câte 4 lei și un pix de 5 lei. Plătește cu 20 de lei. Câți lei primește rest? (20 − 3 × 4 − 5)
+  a: 3
+  e: 3 × 4 = 12, apoi 20 − 12 − 5 = 3 lei.

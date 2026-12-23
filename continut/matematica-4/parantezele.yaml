@@ -1,0 +1,211 @@
+slug: parantezele
+titlu: Folosirea parantezelor rotunde și pătrate
+eticheta: Matematică · Unitatea 7 · Lecția 2 din 4
+intrebare: Cum poți schimba ordinea calculelor?
+intro: Înveți ce înseamnă parantezele rotunde și pătrate și cum le folosești într-un calcul.
+durata: cam 20 de minute
+descriere: 'Parantezele rotunde și pătrate pentru clasa a IV-a: ce se calculează întâi, cum se rezolvă un calcul cu două feluri de paranteze, exemple rezolvate și laborator.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Două paranteze mari care închid grupuri de bile">
+  <g fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"><path d="M110 70 Q60 200 110 330"/><path d="M290 70 Q340 200 290 330"/></g><g fill="#ffd166"><circle cx="160" cy="150" r="20"/><circle cx="240" cy="150" r="20"/><rect x="150" y="230" width="100" height="22" rx="8"/></g>
+  </svg>
+ghiceste:
+  intrebare: Cât face ( 2 + 3 ) × 4?
+  variante: a) 20 · b) 14 · c) 9
+  raspuns: |
+    **a)** **20**. Parantezele cer să faci întâi adunarea: 2 + 3 = 5. Apoi 5 × 4 = 20.
+laborator_start: nu
+sectiuni:
+- id: rotunde
+  titlu: Parantezele rotunde
+  toc: Rotunde
+  md: |
+    **Parantezele rotunde** ( ) închid o parte din calcul. Ele spun: **calculează asta prima**.
+
+    Compară:
+
+    - 2 + 3 × 4 = 2 + 12 = 14
+    - ( 2 + 3 ) × 4 = 5 × 4 = 20
+
+    Aceleași numere, dar parantezele au schimbat rezultatul.
+
+    În paranteză respecți aceeași regulă: întâi ordinul II, apoi ordinul I. Abia după ce paranteza e un singur număr, continui cu restul calculului.
+
+    [[lab paranteze]]
+
+    [[mini]]
+- id: patrate
+  titlu: Parantezele pătrate
+  toc: Pătrate
+  md: |
+    Uneori ai o paranteză **în interiorul altei paranteze**. Atunci folosești două feluri: cele **rotunde** ( ), mici, și cele **pătrate** [ ], mari.
+
+    Regula: **întâi calculezi parantezele rotunde**. Apoi cele pătrate devin rotunde și le calculezi pe ele. La sfârșit faci ce a rămas în afară.
+
+    Exemplu: [ 3 × ( 24 + 12 ) + 9 ] : 9
+
+    1. Paranteza rotundă: 24 + 12 = 36.
+    2. În paranteza pătrată: 3 × 36 = 108. Apoi 108 + 9 = 117.
+    3. La final: 117 : 9 = **13**.
+
+    [[mini]]
+- id: aplic
+  titlu: Aplic
+  toc: Aplic
+  md: |
+    :::rezolvat Exemplu rezolvat: paranteze rotunde și pătrate
+    Calculează [ 5 × ( 8 − 2 ) + 10 ] : 8.
+    - Paranteza rotundă: 8 − 2 = 6.
+    - În paranteza pătrată: 5 × 6 = 30.
+    - Apoi 30 + 10 = 40.
+    - La final: 40 : 8 = **5**.
+    :::
+
+    :::randul Rândul tău: paranteze
+    Calculează [ 40 − ( 9 + 3 ) × 2 ] : 4.
+    raspuns: 4
+    indiciu: Întâi paranteza rotundă ( 9 + 3 ). Apoi înmulțirea, apoi scăderea în paranteza pătrată.
+    rezolvare: 9 + 3 = 12, apoi 12 × 2 = 24. În paranteza pătrată: 40 − 24 = 16. La final 16 : 4 = **4**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- Ce e în **paranteze rotunde** se calculează primul.
+- Dacă sunt și **paranteze pătrate**, întâi cele rotunde, apoi cele pătrate.
+- În interiorul unei paranteze respecți **ordinea operațiilor**.
+- 'Parantezele pot **schimba rezultatul**: 2 + 3 × 4 = 14, dar ( 2 + 3 ) × 4 = 20.'
+greseli:
+- - ( 2 + 3 ) × 4 = 2 + 12 = 14
+  - 'Paranteza se calculează prima: 2 + 3 = 5, apoi 5 × 4 = **20**.'
+- - Calculez întâi parantezele pătrate.
+  - Întâi **rotundele** (cele mici), apoi cele **pătrate**.
+- - Uit să copiez ce e în afara parantezei.
+  - După fiecare pas, **rescrie tot calculul** rămas.
+glosar:
+- - paranteză rotundă
+  - semnul ( ) care închide ce se calculează întâi
+- - paranteză pătrată
+  - semnul [ ] care închide un calcul cu paranteze rotunde în interior
+- - ordinea operațiilor
+  - regula care spune ce se calculează primul
+surse:
+- Manualul de matematică pentru clasa a IV-a (Intuitext, 2021), Unitatea 7, lecția „Folosirea parantezelor rotunde și pătrate”. Exemplele și problemele sunt scrise de noi.
+linkuri_subsol:
+- - ordinea-operatiilor.html
+  - 'Lecția anterioară: Ordinea efectuării operațiilor'
+- - metoda-comparatiei.html
+  - 'Lecția următoare: Probleme care se rezolvă prin metoda comparației'
+intrebari:
+- id: miv7b-m1
+  at: rotunde
+  sec: rotunde
+  t: mcq
+  q: Ce faci întâi într-un calcul cu paranteze rotunde?
+  o:
+  - faci înmulțirile din afara parantezei
+  - faci adunările de la început
+  - scazi ultimul număr
+  - calculezi ce e în paranteză
+  a: 3
+  e: Parantezele rotunde se calculează primele.
+- id: miv7b-m2
+  at: rotunde
+  sec: rotunde
+  t: tf
+  q: ( 2 + 3 ) × 4 = 14.
+  a: false
+  e: 2 + 3 = 5 și 5 × 4 = 20. 14 este rezultatul lui 2 + 3 × 4.
+- id: miv7b-m3
+  at: rotunde
+  sec: rotunde
+  t: num
+  q: 'Calculează ( 7 + 5 ) : 4.'
+  a: 3
+  e: '7 + 5 = 12 și 12 : 4 = 3.'
+- id: miv7b-m4
+  at: patrate
+  sec: patrate
+  t: mcq
+  q: Care paranteze se calculează înaintea celorlalte?
+  o:
+  - cele pătrate, mari
+  - cele scrise ultimele
+  - cele rotunde, mici
+  - nu contează
+  a: 2
+  e: Parantezele rotunde sunt în interiorul celor pătrate.
+- id: miv7b-m5
+  at: aplic
+  sec: aplic
+  t: num
+  q: 'Calculează [ 2 × ( 3 + 4 ) + 1 ] : 5.'
+  a: 3
+  e: '3 + 4 = 7, 2 × 7 = 14, 14 + 1 = 15, apoi 15 : 5 = 3.'
+- id: miv7b-1
+  at: final
+  sec: rotunde
+  t: mcq
+  q: Cum arată ( 6 + 4 ) × 3 după primul pas?
+  o:
+  - 10 × 3
+  - 6 + 12
+  - 6 + 4 + 3
+  - 24 × 3
+  a: 0
+  e: 'Paranteza se transformă în rezultatul ei: 6 + 4 = 10.'
+- id: miv7b-2
+  at: final
+  sec: patrate
+  t: tf
+  q: Parantezele pătrate se folosesc când în interior există paranteze rotunde.
+  a: true
+  e: Așa nu confunzi parantezele între ele.
+- id: miv7b-3
+  at: final
+  sec: patrate
+  t: fill
+  q: Mai întâi calculezi parantezele ___, apoi parantezele ___.
+  a:
+  - rotunde
+  - pătrate
+  o:
+  - rotunde
+  - pătrate
+  - mari
+  e: Cele rotunde sunt în interiorul celor pătrate.
+- id: miv7b-4
+  at: final
+  sec: rotunde
+  t: num
+  q: Calculează 40 − ( 9 + 3 ) × 2.
+  a: 16
+  e: 9 + 3 = 12, 12 × 2 = 24, iar 40 − 24 = 16.
+- id: miv7b-5
+  at: final
+  sec: rotunde
+  t: match
+  q: Potrivește fiecare calcul cu rezultatul lui.
+  pairs:
+  - - ( 2 + 3 ) × 4
+    - '20'
+  - - 2 + 3 × 4
+    - '14'
+  - - '( 20 − 8 ) : 3'
+    - '4'
+  - - '20 − 8 : 2'
+    - '16'
+  e: Parantezele schimbă ordinea calculelor.
+- id: miv7b-6
+  at: final
+  sec: patrate
+  t: num
+  q: 'Calculează [ 3 × ( 24 + 12 ) + 9 ] : 9.'
+  a: 13
+  e: '24 + 12 = 36, 3 × 36 = 108, 108 + 9 = 117, 117 : 9 = 13.'
+- id: miv7b-7
+  at: final
+  sec: aplic
+  t: num
+  q: 'Mihai are 5 pachete cu câte 6 bomboane și 4 pachete cu câte 3 bomboane. Împarte toate bomboanele egal la 6 prieteni. Câte primește fiecare? ( 5 × 6 + 4 × 3 ) : 6'
+  a: 7
+  e: '30 + 12 = 42 și 42 : 6 = 7 bomboane.'

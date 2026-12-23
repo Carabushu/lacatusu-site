@@ -1,0 +1,203 @@
+slug: operatii-si-metode-4
+titlu: 'Recapitulare: operații, paranteze și metode'
+eticheta: Matematică · Unitatea 7 · Recapitulare
+intrebare: Cum rezolvi un calcul lung fără să te încurci?
+intro: 'Adunăm ce ai învățat: ordinea operațiilor, parantezele, metoda comparației și mersul invers.'
+durata: cam 20 de minute
+descriere: 'Recapitulare pentru clasa a IV-a: ordinea operațiilor, parantezele rotunde și pătrate, metoda comparației și metoda mersului invers, cu laborator, exemple și exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Două paranteze mari care închid grupuri de bile">
+  <g fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"><path d="M110 70 Q60 200 110 330"/><path d="M290 70 Q340 200 290 330"/></g><g fill="#ffd166"><circle cx="160" cy="150" r="20"/><circle cx="240" cy="150" r="20"/><rect x="150" y="230" width="100" height="22" rx="8"/></g>
+  </svg>
+ghiceste:
+  intrebare: Ce calculezi primul în 5 + ( 8 − 2 ) × 3?
+  variante: a) 5 + 8 · b) 2 × 3 · c) 8 − 2
+  raspuns: |
+    **c)** **8 − 2**. Ce e în paranteză se face primul: 8 − 2 = 6. Apoi 6 × 3 = 18 și 5 + 18 = 23.
+laborator_start: nu
+sectiuni:
+- id: reguli
+  titlu: Ce trebuie să știi
+  toc: Reguli
+  md: |
+    :::cards
+    **Ordinea** *întâi × și :, apoi + și −*
+    **Paranteze** *întâi cele rotunde, apoi cele pătrate*
+    **Comparația** *două cumpărături: scazi și împarți*
+    **Mers invers** *de la rezultat spre început, cu operații inverse*
+    :::
+
+    Același ordin: **de la stânga la dreapta**.
+
+    [[mini]]
+- id: exersam
+  titlu: Alegem metoda potrivită
+  toc: Exersăm
+  md: |
+    - Un calcul cu **mai multe semne**: ordinea operațiilor și parantezele.
+    - **Două cumpărături** la aceleași prețuri: **comparația**.
+    - Cunoști **rezultatul** și pașii care au dus la el: **mersul invers**.
+
+    [[lab misiune]]
+
+    [[mini]]
+- id: aplic
+  titlu: Aplic
+  toc: Aplic
+  md: |
+    :::rezolvat Exemplu rezolvat: calcul cu toate regulile
+    Calculează 60 − [ 5 × ( 8 − 2 ) + 10 ] : 8.
+    - Paranteza rotundă: 8 − 2 = 6.
+    - În paranteza pătrată: 5 × 6 = 30, apoi 30 + 10 = 40.
+    - Împărțirea: 40 : 8 = 5.
+    - Scăderea: 60 − 5 = **55**.
+    :::
+
+    :::randul Rândul tău: mers invers
+    Mă gândesc la un număr. Îl înmulțesc cu 5, adun 3, împart la 6 și obțin 8. Care este numărul?
+    raspuns: 9
+    indiciu: Pornește de la 8: desfă împărțirea la 6, apoi adunarea cu 3, apoi înmulțirea cu 5.
+    rezolvare: 8 × 6 = 48. Apoi 48 − 3 = 45. Apoi 45 : 5 = **9**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- 'Fără paranteze: întâi **înmulțirea și împărțirea**, apoi **adunarea și scăderea**.'
+- '**Parantezele rotunde** se calculează înaintea celor **pătrate**.'
+- '**Comparația**: scazi cele două sume și împarți la diferența de obiecte.'
+- '**Mersul invers**: pornești de la rezultat și folosești **operațiile inverse**.'
+greseli:
+- - 2 + 3 × 4 = 20
+  - 'Întâi înmulțirea: 2 + 12 = **14**.'
+- - Scad cele două sume și nu împart.
+  - Împarți diferența de bani la **diferența de obiecte**.
+- - La mersul invers merg în ordinea din enunț.
+  - Merg de la **ultimul pas spre primul**.
+glosar:
+- - ordinea operațiilor
+  - regula care spune ce se calculează primul
+- - operație inversă
+  - operația care desface o altă operație
+- - comparație
+  - a pune două cumpărături alături ca să vezi ce diferă
+surse:
+- Manualul de matematică pentru clasa a IV-a (Intuitext, 2021), Unitatea 7, lecția „Recapitulare”. Exemplele și problemele sunt scrise de noi.
+linkuri_subsol:
+- - metoda-mersului-invers.html
+  - 'Lecția anterioară: Metoda mersului invers'
+- - ../matematica-4/teste-u7.html
+  - Testele recapitulative ale unității
+intrebari:
+- id: miv7z-m1
+  at: reguli
+  sec: reguli
+  t: tf
+  q: Parantezele rotunde se calculează înaintea înmulțirii din afara lor.
+  a: true
+  e: Paranteza spune ce se face primul.
+- id: miv7z-m2
+  at: reguli
+  sec: reguli
+  t: num
+  q: Calculează 50 − ( 6 + 4 ) × 3.
+  a: 20
+  e: 6 + 4 = 10, 10 × 3 = 30, 50 − 30 = 20.
+- id: miv7z-m3
+  at: exersam
+  sec: exersam
+  t: mcq
+  q: Ce metodă folosești dacă ai două cumpărături la aceleași prețuri?
+  o:
+  - mersul invers
+  - comparația
+  - metoda grafică
+  - estimarea
+  a: 1
+  e: Compari cele două cumpărături.
+- id: miv7z-m4
+  at: exersam
+  sec: exersam
+  t: mcq
+  q: Știi rezultatul final și pașii care au dus la el. Ce metodă alegi?
+  o:
+  - comparația
+  - ordinea operațiilor
+  - mersul invers
+  - tabelul
+  a: 2
+  e: Pornești de la rezultat.
+- id: miv7z-m5
+  at: aplic
+  sec: aplic
+  t: num
+  q: Un număr înmulțit cu 2, plus 5, dă 17. Care e numărul?
+  a: 6
+  e: '17 − 5 = 12 și 12 : 2 = 6.'
+- id: miv7z-1
+  at: final
+  sec: reguli
+  t: mcq
+  q: În ce ordine calculezi 6 + 2 × ( 9 − 5 )?
+  o:
+  - paranteza, înmulțirea, adunarea
+  - adunarea, paranteza, înmulțirea
+  - înmulțirea, adunarea, paranteza
+  - paranteza, adunarea, înmulțirea
+  a: 0
+  e: Paranteza prima, apoi ordinul II, apoi ordinul I.
+- id: miv7z-2
+  at: final
+  sec: exersam
+  t: tf
+  q: Operația inversă a scăderii este adunarea.
+  a: true
+  e: Ce ai scăzut desfaci adunând.
+- id: miv7z-3
+  at: final
+  sec: exersam
+  t: fill
+  q: Metoda ___ pornește de la rezultat, iar metoda ___ compară două cumpărături.
+  a:
+  - mersului invers
+  - comparației
+  o:
+  - mersului invers
+  - comparației
+  - grafică
+  e: Fiecare metodă are rolul ei.
+- id: miv7z-4
+  at: final
+  sec: reguli
+  t: num
+  q: 'Calculează [ 2 × ( 15 + 5 ) + 8 ] : 6.'
+  a: 8
+  e: '15 + 5 = 20, 2 × 20 = 40, 40 + 8 = 48, 48 : 6 = 8.'
+- id: miv7z-5
+  at: final
+  sec: reguli
+  t: match
+  q: Potrivește fiecare calcul cu rezultatul lui.
+  pairs:
+  - - ( 2 + 3 ) × 4
+    - '20'
+  - - 2 + 3 × 4
+    - '14'
+  - - '24 : 4 + 2'
+    - '8'
+  - - '24 : ( 4 + 2 )'
+    - '4'
+  e: Parantezele schimbă ordinea.
+- id: miv7z-6
+  at: final
+  sec: exersam
+  t: num
+  q: Un număr înmulțit cu 3, din care scazi 5, dă 22. Care e numărul?
+  a: 9
+  e: '22 + 5 = 27 și 27 : 3 = 9.'
+- id: miv7z-7
+  at: final
+  sec: aplic
+  t: num
+  q: 3 caiete și 1 creion costă 15 lei. 3 caiete și 3 creioane costă 21 de lei. Cât costă un caiet, în lei?
+  a: 4
+  e: 2 creioane costă 6 lei, deci un creion 3 lei. 3 caiete costă 15 − 3 = 12 lei, deci un caiet 4 lei.
