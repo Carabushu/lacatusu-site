@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transformarea unei egalități într-o egalitate echivalentă. Identități – Matematică clasa a VII-a, lecție interactivă</title>
+<meta name="description" content="Egalități echivalente și identități în matematică, clasa a VII-a: proprietățile relației de egalitate, ce operații păstrează o egalitate, adunarea și scăderea egalităților membru cu membru, identități, exemple rezolvate pas cu pas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/matematica-7/egalitati.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/matematica-7/egalitati.html">
+<meta property="og:title" content="Transformarea unei egalități într-o egalitate echivalentă. Identități – Matematică clasa a VII-a, lecție interactivă">
+<meta property="og:description" content="Egalități echivalente și identități în matematică, clasa a VII-a: proprietățile relației de egalitate, ce operații păstrează o egalitate, adunarea și scăderea egalităților membru cu membru, identități, exemple rezolvate pas cu pas.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="egalitati">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#egalitate">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 2 · Lecția 1 din 4</p>
+<h1>De ce poți face același lucru pe ambele talere ale unei balanțe fără s-o dezechilibrezi?</h1>
+<p>Egalitatea e ca o balanță în echilibru: orice <strong>adaugi, scazi, înmulțești sau împarți</strong> în <strong>ambii membri</strong> o păstrează. Pe regula asta se bazează toate ecuațiile din unitate. Afli și ce e o <strong>identitate</strong>.</p>
+<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="group" aria-label="O balanță în echilibru: a + 3 pe un taler, b + 3 pe celălalt, cu egalitatea a = b deasupra">
+<path d="M200 120 V330 M150 330 H250" stroke="#fff" stroke-width="8" stroke-linecap="round" fill="none"/>
+<path d="M60 120 H340" stroke="#ffd166" stroke-width="10" stroke-linecap="round"/>
+<circle cx="200" cy="120" r="12" fill="#fff"/>
+<path d="M60 120 L30 220 H130 Z M340 120 L310 220 H410 Z" fill="none" stroke="#fff" stroke-width="3" transform="translate(0 0)"/>
+<path d="M30 220 H130 L80 250 Z" fill="rgba(255,255,255,.3)"/>
+<path d="M270 220 H370 L320 250 Z" fill="rgba(255,255,255,.3)"/>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="26" text-anchor="middle"><text x="80" y="204" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="a + 3" data-dd="Membrul stâng al egalității, după adunarea lui 3 la a.">a + 3</text><text x="320" y="204" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="b + 3" data-dd="Membrul drept al egalității, după adunarea lui 3 la b.">b + 3</text><text x="200" y="60" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="a = b" data-dd="Egalitatea de pornire: cele două expresii au aceeași valoare.">a = b</text><text x="200" y="380" fill="#ffd166" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="a + 3 = b + 3" data-dd="Egalitatea obținută prin adunarea aceluiași număr în ambii membri: este echivalentă cu a = b.">a + 3 = b + 3</text></g>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#egalitate">Egalitatea</a><a href="#echivalente">Echivalente</a><a href="#membru">Membru cu membru</a><a href="#identitati">Identități</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Știi că a + b = 8 și a − b = 2. Cât este 2a (dublul lui a)?</p>
+<div class="ghici" data-ok="b">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>6</span></button><button type="button" data-k="b"><span class="k">b</span><span>10</span></button><button type="button" data-k="c"><span class="k">c</span><span>16</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>b) 10.</strong> Aduni cele două egalități, membru cu membru: (a + b) + (a − b) = 8 + 2, adică 2a = 10. Exact asta înveți acum: egalitățile se pot aduna membru cu membru.</p>
+</details>
+</div>
+
+<h2 id="egalitate">Ce este o egalitate?</h2>
+<p>O <strong>egalitate</strong> este un enunț cu semnul <strong>=</strong> între două expresii matematice care au aceeași valoare. Expresia din stânga este <strong>membrul stâng</strong>, cea din dreapta este <strong>membrul drept</strong>. Enunțul poate fi adevărat (2 + 8 = 13 − 3) sau fals (2 + 8 = 13).</p>
+<p>Relația de egalitate pe mulțimea numerelor reale are trei proprietăți:</p>
+<div class="cards"><div><b>Reflexivitatea</b>x = x, pentru orice număr real x.</div><div><b>Simetria</b>Dacă x = y, atunci y = x.</div><div><b>Tranzitivitatea</b>Dacă x = y și y = z, atunci x = z.</div></div>
+<p>Uneori un termen este o literă (a, b, x, y), adică un număr real necunoscut sau oarecare, numită <strong>variabilă</strong>. Dacă nu se spune altceva, variabila ia valori în mulțimea <strong>ℝ</strong>.</p>
+<div class="mini" data-at="egalitate"></div>
+
+
+<h2 id="echivalente">Egalități echivalente</h2>
+<p>Pe o balanță în echilibru, dacă pui același obiect pe ambele talere, ea rămâne în echilibru; la fel dacă iei de pe ambele talere același obiect. Matematic: dacă <strong>a = b</strong>, atunci <strong>a + x = b + x</strong>, și invers. Spunem că cele două egalități sunt <strong>echivalente</strong> și scriem <strong>a = b ⇔ a + x = b + x</strong> (semnul ⇔ se citește „echivalent”).</p>
+<div class="box"><h3>Ce poți face într-o egalitate (și rămâne echivalentă)</h3><ul>
+<li><strong>adaugi sau scazi</strong> același număr real în ambii membri;</li>
+<li><strong>înmulțești sau împarți</strong> ambii membri cu același număr real <strong>nenul</strong>;</li>
+<li><strong>ridici la o putere</strong> (cu exponent întreg nenul) ambii membri, dacă sunt numere pozitive;</li>
+<li><strong>extragi rădăcina pătrată</strong> din ambii membri, dacă sunt numere nenegative.</li>
+</ul></div>
+<p>Pe scurt, în formule:</p>
+<table>
+<thead>
+<tr>
+<th>Regula</th>
+<th>Condiția</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a = b ⇔ a + x = b + x</td>
+<td>x ∈ ℝ</td>
+</tr>
+<tr>
+<td>a = b ⇔ a − x = b − x</td>
+<td>x ∈ ℝ</td>
+</tr>
+<tr>
+<td>a = b ⇔ a · x = b · x</td>
+<td>x ∈ ℝ, x ≠ 0</td>
+</tr>
+<tr>
+<td>a = b ⇔ a : x = b : x</td>
+<td>x ∈ ℝ, x ≠ 0</td>
+</tr>
+</tbody>
+</table>
+<p>Vezi regula în mișcare:</p>
+<div class="lab pasi" id="anim-egalit-bala">
+<h3>Animație: balanța care rămâne în echilibru</h3>
+<svg viewBox="0 0 400 286" role="img" aria-label="Egalitatea a = b, pe care se aplică aceeași operație în ambii membri" font-family="Georgia,serif">
+<text data-p="l0" x="200" y="44" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">a = b</text>
+<text data-p="l1" x="200" y="90" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">a + 5 = b + 5</text>
+<text data-p="l2" x="200" y="136" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">a + 5 − 3 = b + 5 − 3</text>
+<text data-p="l3" x="200" y="182" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">3 · (a + 2) = 3 · (b + 2)</text>
+<text data-p="l4" x="200" y="228" text-anchor="middle" font-size="21" font-weight="700" fill="var(--acc)">Aceeași operație în ambii membri</text>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+Pasi.porneste(document.getElementById('anim-egalit-bala'), {
+  start: {"l0": {"o": 0}, "l1": {"o": 0}, "l2": {"o": 0}, "l3": {"o": 0}, "l4": {"o": 0}},
+  pasi: [{"titlu": "Un început: a = b", "text": "Ai o egalitate adevărată: membrul stâng este egal cu membrul drept, ca două talere de balanță în echilibru.", "fa": {"l0": {"o": 1}}}, {"titlu": "Adaugi același număr", "text": "Adaugi <b>5<\/b> în <b>ambii<\/b> membri: obții <b>a + 5 = b + 5<\/b>, tot o egalitate adevărată și <b>echivalentă<\/b> cu prima.", "fa": {"l1": {"o": 1}}}, {"titlu": "Scazi același număr", "text": "Scazi <b>3<\/b> din ambii membri: <b>a + 5 − 3 = b + 5 − 3<\/b>. Balanța rămâne în echilibru.", "fa": {"l2": {"o": 1}}}, {"titlu": "Înmulțești cu un număr nenul", "text": "Înmulțești ambii membri ai egalității a + 2 = b + 2 cu <b>3<\/b> (un număr diferit de 0): egalitatea se păstrează. La împărțire, numărul trebuie să fie și el nenul.", "fa": {"l3": {"o": 1}}}, {"titlu": "Regula", "text": "Orice operație (adunare, scădere, înmulțire cu un număr nenul, împărțire la un număr nenul) făcută <b>în ambii membri<\/b> dă o egalitate echivalentă.", "fa": {"l4": {"o": 1}}}]
+});
+</script>
+
+
+<div class="mini" data-at="echivalente"></div>
+
+
+<h2 id="membru">Adunarea și înmulțirea egalităților, membru cu membru</h2>
+<p>Două egalități adevărate se pot <strong>aduna</strong>, <strong>scădea</strong> sau <strong>înmulți</strong>, membru cu membru. Dacă <strong>a = b</strong> și <strong>c = d</strong>, atunci:</p>
+<div class="cards"><div><b>Adunare</b>a + c = b + d</div><div><b>Scădere</b>a − c = b − d</div><div><b>Înmulțire</b>a · c = b · d</div><div><b>Împărțire</b>a : c = b : d, dacă c, d ≠ 0</div></div>
+<p>Exemplu: știi că x + y = 35 și u − v = −25. Adunând egalitățile obții x + y + u − v = 35 + (−25) = 10.</p>
+<ol class="chain"><li>Ai două egalități adevărate;</li><li>le aduni (sau le scazi) membru cu membru;</li><li>obții o egalitate nouă, adevărată, din care se vede mai ușor ce cauți.</li></ol>
+
+<div class="mini" data-at="membru"></div>
+
+
+<h2 id="identitati">Identități</h2>
+<p>O <strong>identitate</strong> este o egalitate cu variabile care este adevărată pentru <strong>orice</strong> valoare a variabilelor din mulțimea dată. De exemplu:</p>
+<ul>
+<li><strong>a · (b + c) = a · b + a · c</strong> pentru orice numere reale a, b, c;</li>
+<li><strong>√(a · b) = √a · √b</strong> pentru orice numere reale nenegative a, b.</li>
+</ul>
+<p>Un enunț ca <strong>a + 25 = 7</strong> nu este identitate: pentru a = 4 obții 29 = 7, fals. Ca să arăți că o egalitate este identitate, calculezi separat fiecare membru și ajungi la aceeași expresie (se folosește tranzitivitatea).</p>
+<p>Încearcă-te:</p>
+<div class="lab" id="lab-egali-iden">
+<h3>Laborator: identitate sau nu?</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="qg" role="group" aria-label="identitate sau nu?"></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Identitate = egalitate adevărată pentru orice valoare a variabilelor din mulțimea dată.</p>
+</div>
+<style>
+#lab-egali-iden .qg{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+#lab-egali-iden .qg button{min-height:48px;padding:8px 12px;font-size:1rem;border-radius:12px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;text-align:center}
+#lab-egali-iden .qg button[aria-pressed="true"]{border-color:var(--acc);background:rgba(15,110,120,.14);font-weight:700}
+#lab-egali-iden .qo{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+#lab-egali-iden .qo button{min-height:44px;padding:6px 12px;border-radius:10px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;font-size:1rem}
+#lab-egali-iden .out{margin-top:8px}
+</style>
+<script>
+{
+const lab = document.getElementById('lab-egali-iden'), grid = lab.querySelector('.qg'), out = lab.querySelector('.out');
+const IT = [["a · (b + c) = a · b + a · c", "<b>Identitate.<\/b> Distributivitatea înmulțirii față de adunare e adevărată pentru orice numere reale a, b, c."], ["2x + 3x = 5x", "<b>Identitate.<\/b> Reduci termenii asemenea: 2x + 3x = 5x pentru orice x."], ["(x + 1)² = x² + 2x + 1", "<b>Identitate.<\/b> E formula pătratului unei sume, adevărată pentru orice x."], ["x + 4 = 9", "<b>Nu e identitate.<\/b> E adevărată doar pentru x = 5 (de exemplu, pentru x = 1 obții 5 = 9, fals)."], ["a + 25 = 7", "<b>Nu e identitate.<\/b> Pentru a = 4 obții 29 = 7, fals (de fapt nu e adevărată pentru niciun a natural)."], ["(x + 1)² = x² + 1", "<b>Nu e identitate.<\/b> Pentru x = 1: 4 = 2, fals. Lipsește termenul 2x."], ["2(x − 1) = 2x − 2", "<b>Identitate.<\/b> Desfaci paranteza și obții exact membrul drept."], ["x · 0 = 0", "<b>Identitate.<\/b> Orice număr înmulțit cu 0 dă 0."]];
+const Q = [["Egalitatea <b>3(x + 2) = 3x + 6<\/b> este:", ["identitate", "adevărată doar pentru x = 2", "falsă pentru orice x"], 0, "Desfaci paranteza: 3x + 6 = 3x + 6, adevărat pentru orice x."], ["Egalitatea <b>x + 7 = 12<\/b> este:", ["identitate", "adevărată doar pentru x = 5", "adevărată pentru orice x"], 1, "x + 7 = 12 ⇔ x = 5; pentru alte valori ale lui x e falsă."], ["Egalitatea <b>(a + b)² = a² + b²<\/b> este:", ["identitate", "falsă pentru a = b = 1", "adevărată pentru orice a, b"], 1, "Pentru a = b = 1: 4 = 2, fals. Lipsește 2ab."], ["Egalitatea <b>x + x = 2x<\/b> este:", ["o identitate", "o ecuație cu soluția 0", "falsă pentru x > 0"], 0, "Adevărată pentru orice număr real x."], ["Egalitatea <b>n + 1 = n + 2<\/b> (n număr natural) este:", ["identitate", "adevărată doar pentru n = 1", "falsă pentru orice n"], 2, "Scăzând n din ambii membri: 1 = 2, fals. Nu are nicio soluție."], ["Egalitatea <b>5x − 5 = 5(x − 1)<\/b> este:", ["identitate", "adevărată doar pentru x = 1", "falsă pentru orice x"], 0, "Desfaci paranteza: 5x − 5 = 5x − 5."]];
+const HINT = "Atinge un element și citește explicația.";
+function esc(s){return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function explora(sel) {
+  grid.innerHTML = IT.map((x, i) => `<button data-i="${i}" aria-pressed="${i === sel}">${esc(x[0])}</button>`).join('');
+  grid.querySelectorAll('[data-i]').forEach(b => b.addEventListener('click', () => { const i = +b.dataset.i; explora(i); out.innerHTML = `<b>${esc(IT[i][0])}</b><br>${IT[i][1]}`; grid.querySelector(`[data-i="${i}"]`).focus(); }));
+  if (sel < 0) out.textContent = HINT;
+}
+let ord = [], k = 0, ok = 0, prima = true;
+function intreaba() {
+  grid.innerHTML = '';
+  if (k >= ord.length) { out.innerHTML = `<b>Gata: ${ok} din ${ord.length} din prima încercare.</b> Apasă din nou „Provocare” pentru altă rundă.`; return; }
+  const q = Q[ord[k]];
+  out.innerHTML = `<b>${k + 1} din ${ord.length}:</b> ${q[0]}<div class="qo">${q[1].map((o, i) => `<button data-a="${i}">${o}</button>`).join('')}</div><div class="fb" style="margin-top:8px"></div>`;
+  out.querySelectorAll('[data-a]').forEach(b => b.addEventListener('click', () => {
+    const fb = out.querySelector('.fb');
+    if (+b.dataset.a === q[2]) {
+      if (prima) ok++; prima = true; out.querySelectorAll('[data-a]').forEach(x => x.disabled = true);
+      fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q[3]} <button class="nxt" style="min-height:44px;margin-left:6px">${k + 1 < ord.length ? 'Următoarea ▸' : 'Vezi scorul ▸'}</button>`;
+      fb.querySelector('.nxt').addEventListener('click', () => { k++; intreaba(); }); fb.querySelector('.nxt').focus();
+    } else { prima = false; b.disabled = true; fb.innerHTML = '<span style="color:var(--bad)">✘ Nu încă.</span> Încearcă altă variantă.'; }
+  }));
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (b.dataset.m === 'joc') { ord = Q.map((x, i) => i).sort(() => Math.random() - .5).slice(0, 6); k = 0; ok = 0; prima = true; intreaba(); } else explora(-1);
+}));
+explora(-1);
+}
+</script>
+
+
+<div class="mini" data-at="identitati"></div>
+
+
+<h2 id="probleme">Probleme ca la test</h2>
+<div class="box rez"><h3>Exemplu rezolvat: egalități adunate și scăzute</h3><p>Numerele reale a, b, c verifică a + 2b = 11 și b − 3c = −4. Determină a + 3b − 3c și a + 6c.</p><ol class="rez-pasi"><li>Aduni cele două egalități membru cu membru: (a + 2b) + (b − 3c) = 11 + (−4), adică <strong>a + 3b − 3c = 7</strong>.</li><li>Pentru a + 6c: înmulțești a doua egalitate cu 2 și obții 2b − 6c = −8.</li><li>Scazi membru cu membru din prima egalitate: (a + 2b) − (2b − 6c) = 11 − (−8), adică a + 6c = 19.</li><li>Răspuns: <strong>a + 3b − 3c = 7</strong> și <strong>a + 6c = 19</strong>.</li></ol></div>
+
+<div class="box randul" data-ok="7" data-tip="num"><h3>Rândul tău: aflăm x</h3><p>Numerele reale x și y verifică 3x + 3y = 30 și x − y = 4. Cât este x?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Împarte prima egalitate la 3, apoi adună membru cu membru.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>3x + 3y = 30 ⇒ x + y = 10. Adunând cu x − y = 4 obții 2x = 14, deci <strong>x = 7</strong> (și y = 3).</p><p><b>Răspuns: 7</b></p></details></div>
+
+<div class="box"><h3>Exemplu: arată că e identitate</h3><p>Arată că egalitatea <strong>2(n + 3) − n = n + 6</strong> este o identitate, pentru n număr natural.</p>
+<p><strong>Rezolvare.</strong> Calculezi membrul stâng: 2(n + 3) − n = 2n + 6 − n = n + 6. Obții exact membrul drept, pentru orice n, deci egalitatea este o identitate.</p></div>
+
+<div class="box"><h3>Istoria matematicii: de unde vine semnul =</h3><p>Semnul <strong>=</strong> a fost folosit prima dată într-o carte tipărită în <strong>1557</strong>, în <em>The Whetstone of Witte</em>, de matematicianul galez <strong>Robert Recorde</strong>. Ca să nu scrie mereu „este egal cu”, a desenat două linii paralele de aceeași lungime, „pentru că nu pot exista două lucruri mai egale”.</p></div>
+
+<div class="box"><h3>Sfaturi pentru test</h3><ul>
+<li>Când faci o operație, o faci în <strong>ambii</strong> membri, nu doar într-unul.</li>
+<li><strong>Nu împărți și nu înmulți cu 0.</strong> Cu 0 pierzi informația: orice egalitate devine 0 = 0.</li>
+<li>La „arată că e identitate” calculezi fiecare membru până ajungi la aceeași expresie.</li>
+<li>La o egalitate cu necunoscute, notează-ți ce vrei să afli: o combinație ca a + b + c sau o necunoscută.</li>
+</ul></div>
+
+<div class="box ro" id="romania"><h3>Spiru Haret, matematician și ministru</h3><p><strong>Spiru Haret</strong> (1851–1912) a susținut la <strong>Sorbona</strong>, în Paris, la <strong>18 ianuarie 1878</strong>, o teză de doctorat despre invariabilitatea axelor mari ale orbitelor planetelor, un subiect cu mult calcul algebric. Mai târziu a lucrat la reforma învățământului din România.</p></div>
+
+<div class="mini" data-at="probleme"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Egalitatea</strong>: două expresii cu același semn =; are proprietățile <strong>reflexivitate</strong>, <strong>simetrie</strong>, <strong>tranzitivitate</strong>.</li>
+<li><strong>Egalități echivalente</strong>: adunând, scăzând, înmulțind sau împărțind (cu număr <strong>nenul</strong>) ambii membri cu același număr.</li>
+<li>Egalitățile se pot <strong>aduna</strong>, <strong>scădea</strong>, <strong>înmulți</strong> (și împărți, dacă numitorii sunt nenuli) <strong>membru cu membru</strong>.</li>
+<li><strong>Identitatea</strong> este adevărată pentru <strong>orice</strong> valoare a variabilelor, de exemplu a(b + c) = ab + ac.</li>
+<li>Nu poți <strong>împărți</strong> sau <strong>înmulți</strong> ambii membri cu <strong>0</strong> și să păstrezi echivalența.</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: două expresii cu același semn =; are proprietățile <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Egalitatea</strong>: două expresii cu același semn =; are proprietățile <strong>reflexivitate</strong>, <strong>simetrie</strong>, <strong>tranzitivitate</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: adunând, scăzând, înmulțind sau împărțind (cu număr <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>) ambii membri cu același număr.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Egalități echivalente</strong>: adunând, scăzând, înmulțind sau împărțind (cu număr <strong>nenul</strong>) ambii membri cu același număr.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Egalitățile se pot <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> (și împărți, dacă numitorii sunt nenuli) <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Egalitățile se pot <strong>aduna</strong>, <strong>scădea</strong>, <strong>înmulți</strong> (și împărți, dacă numitorii sunt nenuli) <strong>membru cu membru</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> este adevărată pentru <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> valoare a variabilelor, de exemplu a(b + c) = ab + ac.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Identitatea</strong> este adevărată pentru <strong>orice</strong> valoare a variabilelor, de exemplu a(b + c) = ab + ac.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Nu poți <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> sau <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> ambii membri cu <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> și să păstrezi echivalența.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Nu poți <strong>împărți</strong> sau <strong>înmulți</strong> ambii membri cu <strong>0</strong> și să păstrezi echivalența.</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Adaug 5 doar în membrul stâng.”</s> <strong>Operația se face în <strong>ambii</strong> membri, altfel egalitatea nu se păstrează.</strong></li>
+<li><s>„Împart ambii membri la 0.”</s> <strong>Împărțirea la 0 nu se poate; <strong>înmulțirea cu 0</strong> nu păstrează echivalența.</strong></li>
+<li><s>„a + 25 = 7 este identitate.”</s> <strong>Identitatea trebuie să fie adevărată pentru <strong>orice</strong> valoare; aici nu e adevărată pentru niciun număr natural.</strong></li>
+<li><s>„Dacă x² = y², atunci x = y.”</s> <strong>Pentru numere <strong>pozitive</strong> da; în general x² = y² ⇒ |x| = |y| (x = y sau x = −y).</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u2.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 2).</p>
+
+<a class="urm" href="ecuatii-gradul-1.html"><small>Lecția următoare</small><b>Ecuații de forma ax + b = 0. Mulțimea soluțiilor. Ecuații echivalente →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 2, Lecția 1 „Transformarea unei egalități într-o egalitate echivalentă. Identități”.</li>
+<li><a href="https://en.wikipedia.org/wiki/Robert_Recorde">Robert Recorde</a> (Wikipedia): semnul = în The Whetstone of Witte, Londra, 1557.</li>
+<li><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Haret/">Spiru Haret</a> (MacTutor, University of St Andrews): teza susținută la Sorbona la 18 ianuarie 1878.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>egalitate</dt><dd>enunț cu semnul = între două expresii care au aceeași valoare</dd>
+<dt>membrul stâng</dt><dd>expresia din stânga semnului egal</dd>
+<dt>membrul drept</dt><dd>expresia din dreapta semnului egal</dd>
+<dt>egalități echivalente</dt><dd>egalități care au aceeași valoare de adevăr în toate cazurile, una se obține din cealaltă</dd>
+<dt>identitate</dt><dd>egalitate adevărată pentru orice valoare a variabilelor</dd>
+<dt>variabilă</dt><dd>literă care ține locul unui număr real</dd>
+<dt>reflexivitate</dt><dd>orice număr real este egal cu el însuși</dd>
+<dt>simetrie</dt><dd>dacă x = y, atunci y = x</dd>
+<dt>tranzitivitate</dt><dd>dacă x = y și y = z, atunci x = z</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="ecuatii-gradul-1.html">Lecția următoare: Ecuații de forma ax + b = 0</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<div class="lab pasi" id="anim-ecuati-pasi">
+<h3>Animație: rezolvarea unei ecuații cu paranteze</h3>
+<svg viewBox="0 0 400 332" role="img" aria-label="Ecuația 3(x − 2) + 5 = x + 9 rezolvată în pași" font-family="Georgia,serif">
+<text data-p="l0" x="200" y="44" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">3(x − 2) + 5 = x + 9</text>
+<text data-p="l1" x="200" y="90" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">3x − 6 + 5 = x + 9</text>
+<text data-p="l2" x="200" y="136" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">3x − 1 = x + 9</text>
+<text data-p="l3" x="200" y="182" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">3x − x = 9 + 1</text>
+<text data-p="l4" x="200" y="228" text-anchor="middle" font-size="21" font-weight="700" fill="var(--acc)">2x = 10  ⇒  x = 5</text>
+<text data-p="l5" x="200" y="274" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">Verificare: 3·3 + 5 = 14 = 5 + 9</text>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+Pasi.porneste(document.getElementById('anim-ecuati-pasi'), {
+  start: {"l0": {"o": 0}, "l1": {"o": 0}, "l2": {"o": 0}, "l3": {"o": 0}, "l4": {"o": 0}, "l5": {"o": 0}},
+  pasi: [{"titlu": "Ecuația", "text": "Ai de rezolvat <b>3(x − 2) + 5 = x + 9<\/b>. Nu e în forma ax + b = 0, dar se poate reduce la ea.", "fa": {"l0": {"o": 1}}}, {"titlu": "Desfaci paranteza", "text": "Folosești distributivitatea: 3(x − 2) = 3x − 6. Ecuația devine <b>3x − 6 + 5 = x + 9<\/b>.", "fa": {"l1": {"o": 1}}}, {"titlu": "Reduci termenii", "text": "−6 + 5 = −1, deci <b>3x − 1 = x + 9<\/b>.", "fa": {"l2": {"o": 1}}}, {"titlu": "Separi necunoscuta", "text": "Treci termenii cu x în stânga (x scade din ambii membri) și numerele în dreapta (+1 în ambii membri): <b>3x − x = 9 + 1<\/b>.", "fa": {"l3": {"o": 1}}}, {"titlu": "Afli soluția", "text": "2x = 10, deci <b>x = 5<\/b> și S = {5}.", "fa": {"l4": {"o": 1}}}, {"titlu": "Verifici", "text": "Înlocuiești x = 5 în ecuația inițială: 3(5 − 2) + 5 = 14 și 5 + 9 = 14. Egalitate adevărată.", "fa": {"l5": {"o": 1}}}]
+});
+</script>

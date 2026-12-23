@@ -1,0 +1,197 @@
+slug: egalitati
+titlu: "Transformarea unei egalități într-o egalitate echivalentă. Identități"
+eticheta: "Matematică · Unitatea 2 · Lecția 1 din 4"
+intrebare: "De ce poți face același lucru pe ambele talere ale unei balanțe fără s-o dezechilibrezi?"
+intro: "Egalitatea e ca o balanță în echilibru: orice **adaugi, scazi, înmulțești sau împarți** în **ambii membri** o păstrează. Pe regula asta se bazează toate ecuațiile din unitate. Afli și ce e o **identitate**."
+durata: cam 30 de minute
+descriere: "Egalități echivalente și identități în matematică, clasa a VII-a: proprietățile relației de egalitate, ce operații păstrează o egalitate, adunarea și scăderea egalităților membru cu membru, identități, exemple rezolvate pas cu pas."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O balanță în echilibru: a + 3 pe un taler, b + 3 pe celălalt, cu egalitatea a = b deasupra">
+  <path d="M200 120 V330 M150 330 H250" stroke="#fff" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path d="M60 120 H340" stroke="#ffd166" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="200" cy="120" r="12" fill="#fff"/>
+  <path d="M60 120 L30 220 H130 Z M340 120 L310 220 H410 Z" fill="none" stroke="#fff" stroke-width="3" transform="translate(0 0)"/>
+  <path d="M30 220 H130 L80 250 Z" fill="rgba(255,255,255,.3)"/>
+  <path d="M270 220 H370 L320 250 Z" fill="rgba(255,255,255,.3)"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="26" text-anchor="middle"><text x="80" y="204">a + 3</text><text x="320" y="204">b + 3</text><text x="200" y="60">a = b</text><text x="200" y="380" fill="#ffd166">a + 3 = b + 3</text></g>
+  </svg>
+desen_note:
+  "a + 3": "Membrul stâng al egalității, după adunarea lui 3 la a."
+  "b + 3": "Membrul drept al egalității, după adunarea lui 3 la b."
+  "a = b": "Egalitatea de pornire: cele două expresii au aceeași valoare."
+  "a + 3 = b + 3": "Egalitatea obținută prin adunarea aceluiași număr în ambii membri: este echivalentă cu a = b."
+ghiceste:
+  intrebare: "Știi că a + b = 8 și a − b = 2. Cât este 2a (dublul lui a)?"
+  variante: "a) 6 · b) 10 · c) 16"
+  raspuns: |
+    **b) 10.** Aduni cele două egalități, membru cu membru: (a + b) + (a − b) = 8 + 2, adică 2a = 10. Exact asta înveți acum: egalitățile se pot aduna membru cu membru.
+toc_extra:
+- [probleme, romania, În România]
+sectiuni:
+- id: egalitate
+  titlu: "Ce este o egalitate?"
+  toc: Egalitatea
+  md: |
+    O **egalitate** este un enunț cu semnul **=** între două expresii matematice care au aceeași valoare. Expresia din stânga este **membrul stâng**, cea din dreapta este **membrul drept**. Enunțul poate fi adevărat (2 + 8 = 13 − 3) sau fals (2 + 8 = 13).
+
+    Relația de egalitate pe mulțimea numerelor reale are trei proprietăți:
+
+    :::cards
+    **Reflexivitatea** x = x, pentru orice număr real x.
+    **Simetria** Dacă x = y, atunci y = x.
+    **Tranzitivitatea** Dacă x = y și y = z, atunci x = z.
+    :::
+
+    Uneori un termen este o literă (a, b, x, y), adică un număr real necunoscut sau oarecare, numită **variabilă**. Dacă nu se spune altceva, variabila ia valori în mulțimea **ℝ**.
+
+    [[mini]]
+- id: echivalente
+  titlu: "Egalități echivalente"
+  toc: Echivalente
+  md: |
+    Pe o balanță în echilibru, dacă pui același obiect pe ambele talere, ea rămâne în echilibru; la fel dacă iei de pe ambele talere același obiect. Matematic: dacă **a = b**, atunci **a + x = b + x**, și invers. Spunem că cele două egalități sunt **echivalente** și scriem **a = b ⇔ a + x = b + x** (semnul ⇔ se citește „echivalent”).
+
+    :::box Ce poți face într-o egalitate (și rămâne echivalentă)
+    - **adaugi sau scazi** același număr real în ambii membri;
+    - **înmulțești sau împarți** ambii membri cu același număr real **nenul**;
+    - **ridici la o putere** (cu exponent întreg nenul) ambii membri, dacă sunt numere pozitive;
+    - **extragi rădăcina pătrată** din ambii membri, dacă sunt numere nenegative.
+    :::
+
+    Pe scurt, în formule:
+
+    | Regula | Condiția |
+    |---|---|
+    | a = b ⇔ a + x = b + x | x ∈ ℝ |
+    | a = b ⇔ a − x = b − x | x ∈ ℝ |
+    | a = b ⇔ a · x = b · x | x ∈ ℝ, x ≠ 0 |
+    | a = b ⇔ a : x = b : x | x ∈ ℝ, x ≠ 0 |
+
+    Vezi regula în mișcare:
+
+    [[lab balanta]]
+
+    [[mini]]
+- id: membru
+  titlu: "Adunarea și înmulțirea egalităților, membru cu membru"
+  toc: Membru cu membru
+  md: |
+    Două egalități adevărate se pot **aduna**, **scădea** sau **înmulți**, membru cu membru. Dacă **a = b** și **c = d**, atunci:
+
+    :::cards
+    **Adunare** a + c = b + d
+    **Scădere** a − c = b − d
+    **Înmulțire** a · c = b · d
+    **Împărțire** a : c = b : d, dacă c, d ≠ 0
+    :::
+
+    Exemplu: știi că x + y = 35 și u − v = −25. Adunând egalitățile obții x + y + u − v = 35 + (−25) = 10.
+
+    :::chain
+    - Ai două egalități adevărate;
+    - le aduni (sau le scazi) membru cu membru;
+    - obții o egalitate nouă, adevărată, din care se vede mai ușor ce cauți.
+    :::
+
+    [[mini]]
+- id: identitati
+  titlu: "Identități"
+  toc: Identități
+  md: |
+    O **identitate** este o egalitate cu variabile care este adevărată pentru **orice** valoare a variabilelor din mulțimea dată. De exemplu:
+
+    - **a · (b + c) = a · b + a · c** pentru orice numere reale a, b, c;
+    - **√(a · b) = √a · √b** pentru orice numere reale nenegative a, b.
+
+    Un enunț ca **a + 25 = 7** nu este identitate: pentru a = 4 obții 29 = 7, fals. Ca să arăți că o egalitate este identitate, calculezi separat fiecare membru și ajungi la aceeași expresie (se folosește tranzitivitatea).
+
+    Încearcă-te:
+
+    [[lab identitati]]
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: egalități adunate și scăzute
+    Numerele reale a, b, c verifică a + 2b = 11 și b − 3c = −4. Determină a + 3b − 3c și a + 6c.
+    - Aduni cele două egalități membru cu membru: (a + 2b) + (b − 3c) = 11 + (−4), adică **a + 3b − 3c = 7**.
+    - Pentru a + 6c: înmulțești a doua egalitate cu 2 și obții 2b − 6c = −8.
+    - Scazi membru cu membru din prima egalitate: (a + 2b) − (2b − 6c) = 11 − (−8), adică a + 6c = 19.
+    - Răspuns: **a + 3b − 3c = 7** și **a + 6c = 19**.
+    :::
+
+    :::randul Rândul tău: aflăm x
+    Numerele reale x și y verifică 3x + 3y = 30 și x − y = 4. Cât este x?
+    raspuns: 7
+    indiciu: Împarte prima egalitate la 3, apoi adună membru cu membru.
+    rezolvare: 3x + 3y = 30 ⇒ x + y = 10. Adunând cu x − y = 4 obții 2x = 14, deci **x = 7** (și y = 3).
+    :::
+
+    :::box Exemplu: arată că e identitate
+    Arată că egalitatea **2(n + 3) − n = n + 6** este o identitate, pentru n număr natural.
+
+    **Rezolvare.** Calculezi membrul stâng: 2(n + 3) − n = 2n + 6 − n = n + 6. Obții exact membrul drept, pentru orice n, deci egalitatea este o identitate.
+    :::
+
+    :::box Istoria matematicii: de unde vine semnul =
+    Semnul **=** a fost folosit prima dată într-o carte tipărită în **1557**, în *The Whetstone of Witte*, de matematicianul galez **Robert Recorde**. Ca să nu scrie mereu „este egal cu”, a desenat două linii paralele de aceeași lungime, „pentru că nu pot exista două lucruri mai egale”.
+    :::
+
+    :::box Sfaturi pentru test
+    - Când faci o operație, o faci în **ambii** membri, nu doar într-unul.
+    - **Nu împărți și nu înmulți cu 0.** Cu 0 pierzi informația: orice egalitate devine 0 = 0.
+    - La „arată că e identitate” calculezi fiecare membru până ajungi la aceeași expresie.
+    - La o egalitate cu necunoscute, notează-ți ce vrei să afli: o combinație ca a + b + c sau o necunoscută.
+    :::
+
+    :::ro Spiru Haret, matematician și ministru
+    **Spiru Haret** (1851–1912) a susținut la **Sorbona**, în Paris, la **18 ianuarie 1878**, o teză de doctorat despre invariabilitatea axelor mari ale orbitelor planetelor, un subiect cu mult calcul algebric. Mai târziu a lucrat la reforma învățământului din România.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Egalitatea**: două expresii cu același semn =; are proprietățile **reflexivitate**, **simetrie**, **tranzitivitate**."
+- "**Egalități echivalente**: adunând, scăzând, înmulțind sau împărțind (cu număr **nenul**) ambii membri cu același număr."
+- "Egalitățile se pot **aduna**, **scădea**, **înmulți** (și împărți, dacă numitorii sunt nenuli) **membru cu membru**."
+- "**Identitatea** este adevărată pentru **orice** valoare a variabilelor, de exemplu a(b + c) = ab + ac."
+- "Nu poți **împărți** sau **înmulți** ambii membri cu **0** și să păstrezi echivalența."
+greseli:
+- ["Adaug 5 doar în membrul stâng.", "Operația se face în **ambii** membri, altfel egalitatea nu se păstrează."]
+- ["Împart ambii membri la 0.", "Împărțirea la 0 nu se poate; **înmulțirea cu 0** nu păstrează echivalența."]
+- ["a + 25 = 7 este identitate.", "Identitatea trebuie să fie adevărată pentru **orice** valoare; aici nu e adevărată pentru niciun număr natural."]
+- ["Dacă x² = y², atunci x = y.", "Pentru numere **pozitive** da; în general x² = y² ⇒ |x| = |y| (x = y sau x = −y)."]
+glosar:
+- [egalitate, "enunț cu semnul = între două expresii care au aceeași valoare"]
+- [membrul stâng, "expresia din stânga semnului egal"]
+- [membrul drept, "expresia din dreapta semnului egal"]
+- [egalități echivalente, "egalități care au aceeași valoare de adevăr în toate cazurile, una se obține din cealaltă"]
+- [identitate, "egalitate adevărată pentru orice valoare a variabilelor"]
+- [variabilă, "literă care ține locul unui număr real"]
+- [reflexivitate, "orice număr real este egal cu el însuși"]
+- [simetrie, "dacă x = y, atunci y = x"]
+- [tranzitivitate, "dacă x = y și y = z, atunci x = z"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 2, Lecția 1 „Transformarea unei egalități într-o egalitate echivalentă. Identități”."
+- "[Robert Recorde](https://en.wikipedia.org/wiki/Robert_Recorde) (Wikipedia): semnul = în The Whetstone of Witte, Londra, 1557."
+- "[Spiru Haret](https://mathshistory.st-andrews.ac.uk/Biographies/Haret/) (MacTutor, University of St Andrews): teza susținută la Sorbona la 18 ianuarie 1878."
+linkuri_subsol:
+- [ecuatii-gradul-1.html, "Lecția următoare: Ecuații de forma ax + b = 0"]
+intrebari:
+- {id: "m2a-m1", at: egalitate, sec: egalitate, t: tf, q: "Dacă x = y și y = z, atunci x = z. Aceasta este proprietatea de simetrie.", a: false, e: "Este **tranzitivitatea**. Simetria spune: dacă x = y, atunci y = x."}
+- {id: "m2a-m2", at: egalitate, sec: egalitate, t: mcq, q: "În egalitatea 2 + 5 = 9 − 2, membrul drept este:", o: ["2 + 5", "9 − 2", "7", "9"], a: 1, e: "Membrul drept este expresia din dreapta semnului egal: 9 − 2."}
+- {id: "m2a-m3", at: echivalente, sec: echivalente, t: mcq, q: "Egalitatea a = b este echivalentă cu:", o: ["a + 4 = b", "a − 3 = b − 3", "a · 0 = b", "a + 1 = b − 1"], a: 1, e: "Scazi același număr, 3, din ambii membri."}
+- {id: "m2a-m4", at: echivalente, sec: echivalente, t: tf, q: "Dacă înmulțești ambii membri ai unei egalități cu 0, obții o egalitate echivalentă cu prima.", a: false, e: "Corect: nu. Se înmulțește cu un număr **nenul**; cu 0 obții 0 = 0 indiferent de egalitatea de pornire."}
+- {id: "m2a-m5", at: membru, sec: membru, t: num, q: "Dacă a + b = 7 și a − b = 3, cât este 2a?", a: 10, e: "Aduni egalitățile: 2a = 7 + 3 = 10."}
+- {id: "m2a-m6", at: identitati, sec: identitati, t: tf, q: "Egalitatea a + 25 = 7 este o identitate.", a: false, e: "Pentru a = 4 obții 29 = 7, fals; o identitate ar trebui să fie adevărată pentru orice valoare."}
+- {id: "m2a-m7", at: identitati, sec: identitati, t: mcq, q: "Care dintre egalități este o identitate (x ∈ ℝ)?", o: ["x + 1 = 2", "x + x = 2x", "x = x + 1", "x · x = 2x"], a: 1, e: "x + x = 2x este adevărată pentru orice x."}
+- {id: "m2a-m8", at: probleme, sec: probleme, t: num, q: "Dacă 2x + 2y = 18, cât este x + y?", a: 9, e: "Împarți ambii membri la 2: x + y = 9."}
+- {id: "m2a-1", at: final, sec: egalitate, t: tf, q: "Relația de egalitate pe ℝ este reflexivă, simetrică și tranzitivă.", a: true, e: "Aceste trei proprietăți sunt cele ale relației de egalitate."}
+- {id: "m2a-2", at: final, sec: echivalente, t: mcq, q: "Din a = b NU se poate obține întotdeauna:", o: ["a + 5 = b + 5", "3a = 3b", "a : 2 = b : 2", "a : 0 = b : 0"], a: 3, e: "Împărțirea la 0 nu este definită."}
+- {id: "m2a-3", at: final, sec: membru, t: num, q: "Dacă a + b = 12 și b + c = 8, cât este a − c?", a: 4, e: "Scazi membru cu membru: (a + b) − (b + c) = 12 − 8, adică a − c = 4."}
+- {id: "m2a-4", at: final, sec: membru, t: num, q: "Dacă x + y = 6 și z + t = 5, cât este (x + y) · (z + t)?", a: 30, e: "Înmulțești egalitățile membru cu membru: 6 · 5 = 30."}
+- {id: "m2a-5", at: final, sec: identitati, t: tf, q: "Egalitatea a · (b + c) = a · b + a · c este adevărată pentru orice numere reale a, b, c.", a: true, e: "Este distributivitatea înmulțirii față de adunare, deci o identitate."}
+- {id: "m2a-6", at: final, sec: identitati, t: mcq, q: "Egalitatea x + 4 = 9, cu x ∈ ℝ, este:", o: ["o identitate", "adevărată doar pentru x = 5", "falsă pentru orice x", "adevărată pentru orice x"], a: 1, e: "x + 4 = 9 ⇔ x = 5."}
+- {id: "m2a-7", at: final, sec: probleme, t: match, q: "Potrivește operația cu egalitatea echivalentă obținută din a = b.", pairs: [["adunarea lui 5", "a + 5 = b + 5"], ["scăderea lui 2", "a − 2 = b − 2"], ["înmulțirea cu 3", "3a = 3b"], ["împărțirea la 4", "a : 4 = b : 4"]], e: "Aplici aceeași operație în ambii membri."}
+- {id: "m2a-8", at: final, sec: probleme, t: num, q: "Dacă 0,1x − 0,2y = 0 și y = 5, cât este x?", a: 10, e: "0,1x = 0,2 · 5 = 1, deci x = 10."}

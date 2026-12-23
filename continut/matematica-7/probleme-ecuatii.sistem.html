@@ -1,0 +1,19 @@
+<div class="lab pasi" id="anim-proble-sist">
+<h3>Animație: de la poveste la sistem</h3>
+<svg viewBox="0 0 400 332" role="img" aria-label="Problema cu caiete și pixuri rezolvată cu un sistem" font-family="Georgia,serif">
+<text data-p="l0" x="200" y="44" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">x = prețul unui caiet, y = prețul unui pix</text>
+<text data-p="l1" x="200" y="90" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">3x + 2y = 19</text>
+<text data-p="l2" x="200" y="136" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">2x + 4y = 18</text>
+<text data-p="l3" x="200" y="182" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">−6x − 4y = −38</text>
+<text data-p="l4" x="200" y="228" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">−4x = −20  ⇒  x = 5</text>
+<text data-p="l5" x="200" y="274" text-anchor="middle" font-size="21" font-weight="700" fill="var(--acc)">y = 2,  S = {(5, 2)}</text>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+Pasi.porneste(document.getElementById('anim-proble-sist'), {
+  start: {"l0": {"o": 0}, "l1": {"o": 0}, "l2": {"o": 0}, "l3": {"o": 0}, "l4": {"o": 0}, "l5": {"o": 0}},
+  pasi: [{"titlu": "Notezi necunoscutele", "text": "Fie <b>x<\/b> lei prețul unui caiet și <b>y<\/b> lei prețul unui pix.", "fa": {"l0": {"o": 1}}}, {"titlu": "Scrii relațiile", "text": "„3 caiete și 2 pixuri costă 19 lei” ⇒ <b>3x + 2y = 19<\/b>; „2 caiete și 4 pixuri costă 18 lei” ⇒ <b>2x + 4y = 18<\/b>.", "fa": {"l1": {"o": 1}, "l2": {"o": 1}}}, {"titlu": "Pregătești reducerea", "text": "Înmulțești prima ecuație cu −2: <b>−6x − 4y = −38<\/b> (coeficientul lui y devine −4, opus lui 4).", "fa": {"l3": {"o": 1}}}, {"titlu": "Rezolvi", "text": "Aduni cu a doua ecuație: −4x = −20, deci <b>x = 5<\/b>.", "fa": {"l4": {"o": 1}}}, {"titlu": "Afli y și răspunzi", "text": "Din 2 · 5 + 4y = 18 ⇒ y = 2. Un caiet costă <b>5 lei<\/b>, un pix <b>2 lei<\/b>. Verifici: 15 + 4 = 19 și 10 + 8 = 18.", "fa": {"l5": {"o": 1}}}]
+});
+</script>

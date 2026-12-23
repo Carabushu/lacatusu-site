@@ -1,0 +1,48 @@
+<div class="lab" id="lab-ec-cur">
+<h3>Laborator: ecuația ax + b = 0, cu cursoare</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<div class="ctrl" style="display:grid;gap:8px;margin:8px 0">
+<label>a = <b class="va">2</b> <input type="range" class="ra" min="-5" max="5" step="1" value="2" style="width:100%"></label>
+<label>b = <b class="vb">−6</b> <input type="range" class="rb" min="-12" max="12" step="1" value="-6" style="width:100%"></label>
+</div>
+<svg viewBox="0 0 400 110" role="img" aria-label="Axa numerelor de la −10 la 10 pe care apare soluția ecuației" style="max-width:560px;margin:0 auto;display:block"></svg>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Ecuația ax + b = 0. Pentru a ≠ 0 are o singură soluție; pentru a = 0 vezi ce se întâmplă.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-ec-cur'), ra = lab.querySelector('.ra'), rb = lab.querySelector('.rb'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const mn = s => String(s).replace('-', '−');
+const gcd = (x, y) => y ? gcd(y, x % y) : Math.abs(x);
+function fr(n, d) { if (d < 0) { n = -n; d = -d; } const g = gcd(n, d) || 1; n /= g; d /= g; return d === 1 ? mn(n) : mn(n) + '/' + d + ' (≈ ' + (Math.round(n / d * 100) / 100).toString().replace('.', ',').replace('-', '−') + ')'; }
+const CH = [
+  ['Alege a și b astfel încât soluția să fie <b>3</b>.', (a, b) => a !== 0 && -b === 3 * a, 'De exemplu a = 2, b = −6: 2x − 6 = 0 ⇒ x = 3. Regula: b = −3a.'],
+  ['Alege a și b astfel încât soluția să fie <b>−2</b>.', (a, b) => a !== 0 && -b === -2 * a, 'De exemplu a = 3, b = 6: 3x + 6 = 0 ⇒ x = −2.'],
+  ['Alege a și b astfel încât soluția să fie <b>0</b>.', (a, b) => a !== 0 && b === 0, 'Dacă b = 0 (și a ≠ 0), ax = 0 ⇒ x = 0.'],
+  ['Alege a și b astfel încât ecuația să <b>nu aibă nicio soluție</b>.', (a, b) => a === 0 && b !== 0, 'Cu a = 0 și b ≠ 0 obții 0 · x = −b, fals pentru orice x: S = ∅.'],
+  ['Alege a și b astfel încât <b>orice număr real</b> să fie soluție.', (a, b) => a === 0 && b === 0, 'Cu a = 0 și b = 0: 0 · x = 0, adevărat pentru orice x: S = ℝ.']
+];
+let mode = 'ex', ci = 0;
+function draw() {
+  const a = +ra.value, b = +rb.value;
+  lab.querySelector('.va').textContent = mn(a); lab.querySelector('.vb').textContent = mn(b);
+  const eq = (a === 0 ? '0 · x' : (a === 1 ? 'x' : a === -1 ? '−x' : mn(a) + 'x')) + (b < 0 ? ' − ' + (-b) : ' + ' + b) + ' = 0';
+  let t = `<b>${eq}</b><br>`;
+  let g = '<line x1="20" y1="60" x2="380" y2="60" stroke="currentColor" stroke-width="3"/>';
+  for (let i = -10; i <= 10; i += 5) g += `<line x1="${200 + i * 18}" y1="52" x2="${200 + i * 18}" y2="68" stroke="currentColor" stroke-width="2"/><text x="${200 + i * 18}" y="92" font-size="16" text-anchor="middle" fill="currentColor">${mn(i)}</text>`;
+  if (a !== 0) {
+    const x = -b / a; t += `x = −b : a = ${fr(-b, a)}, deci <b>S = {${fr(-b, a).split(' ')[0]}}</b>.`;
+    if (Math.abs(x) <= 10) g += `<circle cx="${200 + x * 18}" cy="60" r="9" fill="var(--acc)" stroke="#fff" stroke-width="2"/>`;
+    else t += ' (în afara axei desenate)';
+  } else if (b === 0) { t += '0 · x = 0 e adevărat pentru orice x: <b>S = ℝ</b>.'; g += '<line x1="20" y1="60" x2="380" y2="60" stroke="var(--acc)" stroke-width="8" opacity=".6"/>'; }
+  else t += `0 · x = ${mn(-b)} nu e adevărat pentru niciun x: <b>S = ∅</b>.`;
+  svg.innerHTML = g;
+  if (mode === 'pr') { const ch = CH[ci % CH.length]; t = `<b>Provocarea ${ci + 1}:</b> ${ch[0]}<br>` + t; if (ch[1](a, b)) t += `<br><span style="color:var(--good)">✔ Reușit!</span> ${ch[2]} <button data-nx>Altă provocare</button>`; }
+  out.innerHTML = t;
+  const nb = out.querySelector('[data-nx]'); if (nb) nb.onclick = () => { ci++; ra.value = 2; rb.value = -6; draw(); };
+}
+ra.addEventListener('input', draw); rb.addEventListener('input', draw);
+lab.querySelectorAll('[data-m]').forEach(bt => bt.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === bt)); mode = bt.dataset.m; ci = 0; draw(); }));
+draw();
+}
+</script>

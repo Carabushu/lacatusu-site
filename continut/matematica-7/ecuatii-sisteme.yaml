@@ -1,0 +1,143 @@
+slug: ecuatii-sisteme
+titlu: "Recapitulare: Ecuații și sisteme de ecuații liniare"
+eticheta: "Matematică · Unitatea 2 · Recapitulare"
+intrebare: "Ești gata de testul despre ecuații și sisteme?"
+intro: "Toată unitatea pe o pagină: **egalități**, **ecuații cu o necunoscută**, **sisteme** și **probleme**. Începi cu un tabel, apoi un laborator de recapitulare, iar la final găsești **10 teste cu notă**, ca la școală."
+durata: cam 30 de minute
+descriere: "Recapitulare pentru unitatea Ecuații și sisteme de ecuații liniare, matematică clasa a VII-a: tabelul noțiunilor, laborator de recapitulare, cum arată testul, probleme rezolvate pas cu pas, legătura spre testele recapitulative cu notă."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei formule: ax + b = 0, un sistem cu două ecuații și o egalitate echivalentă">
+  <rect x="40" y="40" width="320" height="80" rx="16" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="3"/>
+  <rect x="40" y="150" width="320" height="100" rx="16" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="3"/>
+  <rect x="40" y="280" width="320" height="80" rx="16" fill="rgba(255,209,102,.35)" stroke="#fff" stroke-width="3"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="30" text-anchor="middle"><text x="200" y="92">ax + b = 0</text><text x="200" y="190">x + y = 5</text><text x="200" y="240">2x − y = 4</text><text x="200" y="332">S = {(3, 2)}</text></g>
+  </svg>
+desen_note:
+  "ax + b = 0": "Ecuația de gradul I cu o necunoscută; pentru a ≠ 0 soluția este x = −b/a."
+  "x + y = 5": "Prima ecuație a unui sistem."
+  "2x − y = 4": "A doua ecuație a sistemului."
+  "S = {(3, 2)}": "Soluția sistemului: perechea (3, 2) verifică ambele ecuații."
+ghiceste:
+  intrebare: "Ecuația 3x + 6 = 3(x + 2) are mulțimea soluțiilor:"
+  variante: "a) S = {−2} · b) S = ∅ · c) S = ℝ"
+  raspuns: |
+    **c) S = ℝ.** Desfaci paranteza: 3x + 6 = 3x + 6, adevărat pentru orice x. Dacă ai ezitat, recitește secțiunea „Noțiuni” și joacă în laborator.
+sectiuni:
+- id: notiuni
+  titlu: "Tot ce trebuie să știi, într-un tabel"
+  toc: Noțiuni
+  md: |
+    | Noțiunea | Ce reții | Lecția |
+    |---|---|---|
+    | **Egalități echivalente** | adunare, scădere, înmulțire sau împărțire (cu număr **nenul**) în ambii membri | [L1](egalitati.html) |
+    | **Egalități membru cu membru** | se pot aduna, scădea, înmulți | [L1](egalitati.html) |
+    | **Identitate** | egalitate adevărată pentru **orice** valoare a variabilelor | [L1](egalitati.html) |
+    | **Ecuația ax + b = 0** | a ≠ 0: x = −b/a, S = {−b/a} | [L2](ecuatii-gradul-1.html) |
+    | **Cazul a = 0** | b = 0: S = ℝ; b ≠ 0: S = ∅ | [L2](ecuatii-gradul-1.html) |
+    | **Ecuații echivalente** | aceeași mulțime, aceleași soluții | [L2](ecuatii-gradul-1.html) |
+    | **Ecuație cu două necunoscute** | ax + by + c = 0, infinitate de soluții (perechi) | [L3](sisteme-ecuatii.html) |
+    | **Sistem** | soluție = pereche care verifică **ambele** ecuații | [L3](sisteme-ecuatii.html) |
+    | **Substituție / reducere** | exprimi și înlocuiești / faci coeficienții opuși și aduni | [L3](sisteme-ecuatii.html) |
+    | **Probleme** | notezi necunoscutele, modelul, rezolvi, interpretezi, verifici | [L4](probleme-ecuatii.html) |
+
+    **Reține:** un sistem are o soluție, nicio soluție (S = ∅) sau o infinitate. Soluția cu o pereche se scrie S = {(x, y)}.
+
+    [[mini]]
+- id: laborator
+  titlu: "Laborator de recapitulare"
+  toc: Laborator
+  md: |
+    Atinge termenii ca să-ți amintești ideile, apoi apasă „Provocare”.
+
+    [[lab recapitulare]]
+
+    [[mini]]
+- id: testul
+  titlu: "Cum arată testul"
+  toc: Testul
+  md: |
+    Testul din manual are probleme cu variante de răspuns (A, B, C, D) și probleme de rezolvat. Cele mai des întâlnite:
+
+    :::cards
+    **Alegere** „Soluția ecuației 2x − 6 = 0 este …”, „Perechea … este soluție a ecuației …”.
+    **Adevărat sau fals** „5 este soluție a ecuației …?”, „Perechea (1, 2) verifică sistemul …?”.
+    **Asociere** Ecuațiile din coloana A cu soluțiile din coloana B.
+    **Rezolvare** O ecuație cu paranteze sau fracții, un sistem prin substituție sau reducere.
+    **Problemă** Un enunț (prețuri, procente, numere, vârste) transformat în ecuație sau sistem, cu verificare.
+    :::
+
+    Gata? Dă un [test recapitulativ cu notă](teste-u2.html): 10 teste diferite, a câte 10 întrebări.
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: un sistem dintr-o problemă
+    La o florărie, 2 lalele și 3 narcise costă 13 lei, iar 3 lalele și 2 narcise costă 12 lei. Cât costă o lalea?
+    - Fie x prețul unei lalele și y prețul unei narcise (lei): **2x + 3y = 13** și **3x + 2y = 12**.
+    - Înmulțești prima ecuație cu 3 și a doua cu 2: 6x + 9y = 39 și 6x + 4y = 24.
+    - Scazi: 5y = 15, deci **y = 3**; din 2x + 9 = 13 ⇒ **x = 2**.
+    - O lalea costă **2 lei**, o narcisă 3 lei. Verifici: 6 + 6 = 12 și 4 + 9 = 13.
+    :::
+
+    :::randul Rândul tău: ecuație simplă
+    Rezolvă în ℝ ecuația 2x − 3 = 7 − 3x. Care este soluția?
+    raspuns: 2
+    indiciu: Treci termenii cu x în stânga și numerele în dreapta.
+    rezolvare: 2x + 3x = 7 + 3 ⇒ 5x = 10 ⇒ **x = 2**. Verificare: 4 − 3 = 1 și 7 − 6 = 1.
+    :::
+
+    :::box Sfaturi pentru test
+    - La ecuații, verifică soluția în ecuația de la început.
+    - La sisteme, scrie soluția ca **pereche** și verifică în ambele ecuații.
+    - La probleme, definește literele și scrie răspunsul cu unitatea.
+    - Verifică dacă soluția are sens (elevi, prețuri: numere pozitive, de multe ori întregi).
+    :::
+
+    :::box Istoria matematicii: de unde vine „algebră”
+    Cuvântul **algebră** vine din titlul unei cărți scrise la Bagdad în jurul anului **820** de matematicianul **Al-Khwarizmi**. Cuvântul *al-jabr* înseamnă „restaurare” și se referă la mutarea unui termen scăzut în celălalt membru al ecuației. În Europa, cuvântul a ajuns prin traducerea latină din **1145**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Egalitatea** se păstrează dacă faci aceeași operație în **ambii** membri (cu număr **nenul** la înmulțire și împărțire)."
+- "**Ecuația ax + b = 0** (a ≠ 0): **x = −b/a**; dacă a = 0, **S = ℝ** (b = 0) sau **S = ∅** (b ≠ 0)."
+- "**Sistemul**: soluția e o **pereche** care verifică **ambele** ecuații; se rezolvă prin **substituție** sau **reducere**."
+- "Un sistem liniar are **o soluție**, **nicio soluție** sau **o infinitate**."
+- "La **probleme**: notezi necunoscutele, scrii **modelul**, rezolvi și **verifici** în enunț."
+greseli:
+- ["Soluția sistemului e un număr.", "E o **pereche**: S = {(x, y)}."]
+- ["În ecuație, termenul liber trece fără să schimbe semnul.", "Trece cu **semn schimbat**."]
+- ["Înmulțesc cu 0 ca să elimin termenii.", "Nu se înmulțește cu 0; pierzi echivalența."]
+- ["Dacă obțin 0 = 5, ecuația are soluția 0.", "Egalitatea falsă înseamnă **S = ∅**."]
+glosar:
+- [ecuație, "egalitate cu o necunoscută"]
+- [sistem de ecuații, "două ecuații verificate în același timp"]
+- [identitate, "egalitate adevărată pentru orice valoare"]
+- [soluție, "valoare sau pereche care verifică ecuația sau sistemul"]
+- [mulțimea soluțiilor, "mulțimea S a tuturor soluțiilor"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 2 „Ecuații și sisteme de ecuații liniare”, lecțiile 1–4 și „Recapitulare și evaluare”."
+- "[Al-Jabr](https://en.wikipedia.org/wiki/Al-Jabr) (Wikipedia): cartea lui Al-Khwarizmi, de unde provine cuvântul „algebră”."
+- "Sursele verificate pentru fiecare lecție sunt trecute în paginile lecțiilor."
+linkuri_subsol:
+- [probleme-ecuatii.html, "Lecția anterioară: Probleme cu ecuații și sisteme"]
+- [teste-u2.html, "Testele recapitulative ale unității"]
+intrebari:
+- {id: "m2z-m1", at: notiuni, sec: notiuni, t: num, q: "Care este soluția ecuației 3x − 12 = 0?", a: 4, e: "3x = 12, deci x = 4."}
+- {id: "m2z-m2", at: notiuni, sec: notiuni, t: tf, q: "Un sistem de două ecuații liniare cu două necunoscute poate avea exact două soluții.", a: false, e: "Are o soluție, niciuna sau o infinitate."}
+- {id: "m2z-m3", at: laborator, sec: laborator, t: mcq, q: "Ecuația 2x + 1 = 2x + 3 are mulțimea soluțiilor:", o: ["{1}", "ℝ", "∅", "{0}"], a: 2, e: "Se reduce la 1 = 3, fals."}
+- {id: "m2z-m4", at: laborator, sec: laborator, t: num, q: "Dacă a + b = 4, cât este 5a + 5b?", a: 20, e: "Înmulțești ambii membri cu 5."}
+- {id: "m2z-m5", at: testul, sec: testul, t: mcq, q: "Perechea (2, 1) este soluție a sistemului:", o: ["x + y = 3 și x − y = 1", "x + y = 4 și x − y = 1", "x + y = 3 și x − y = 2", "x + y = 2 și x − y = 1"], a: 0, e: "2 + 1 = 3 și 2 − 1 = 1."}
+- {id: "m2z-m6", at: testul, sec: testul, t: tf, q: "La test, o problemă cu sistem se verifică înlocuind soluția în ambele ecuații.", a: true, e: "Altfel nu poți fi sigur că perechea e soluție a sistemului."}
+- {id: "m2z-m7", at: probleme, sec: probleme, t: num, q: "Suma a două numere este 20, iar diferența lor 4. Care e numărul mai mare?", a: 12, e: "2x = 24, deci x = 12."}
+- {id: "m2z-m8", at: probleme, sec: probleme, t: num, q: "Rezolvă 4x − 5 = x + 7. Care este x?", a: 4, e: "3x = 12 ⇒ x = 4."}
+- {id: "m2z-1", at: final, sec: notiuni, t: mcq, q: "Care egalitate este echivalentă cu a = b?", o: ["a + 2 = b", "a − 5 = b − 5", "a · 0 = b", "a + b = 0"], a: 1, e: "Scazi 5 din ambii membri."}
+- {id: "m2z-2", at: final, sec: notiuni, t: tf, q: "Egalitatea a + 25 = 7 este o identitate.", a: false, e: "Nu e adevărată pentru orice valoare a lui a."}
+- {id: "m2z-3", at: final, sec: notiuni, t: num, q: "Care este soluția ecuației 5x + 15 = 0?", a: -3, e: "5x = −15, deci x = −3."}
+- {id: "m2z-4", at: final, sec: laborator, t: tf, q: "Ecuația 4(x + 1) = 4x + 4 are mulțimea soluțiilor S = ℝ.", a: true, e: "Desfaci paranteza: egalitate adevărată pentru orice x."}
+- {id: "m2z-5", at: final, sec: laborator, t: num, q: "Rezolvă sistemul x + y = 11 și x − y = 3. Cât este x?", a: 7, e: "2x = 14, deci x = 7."}
+- {id: "m2z-6", at: final, sec: testul, t: mcq, q: "Cum se scrie corect soluția sistemului x + y = 5, x − y = 1?", o: ["x = 3", "S = {(3, 2)}", "S = {3, 2}", "y = 2"], a: 1, e: "Soluția este o pereche ordonată (x, y)."}
+- {id: "m2z-7", at: final, sec: probleme, t: num, q: "Un obiect de 50 de lei se scumpește cu 20%. Cât costă după scumpire?", a: 60, e: "20% din 50 este 10, deci 60 lei."}
+- {id: "m2z-8", at: final, sec: probleme, t: match, q: "Potrivește ecuația cu soluția ei.", pairs: [["2x − 4 = 0", "2"], ["x + 3 = 1", "−2"], ["3x = 12", "4"], ["x − 5 = 0", "5"]], e: "x = 2; x = −2; x = 4; x = 5."}

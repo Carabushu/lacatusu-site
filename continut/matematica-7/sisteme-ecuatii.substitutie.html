@@ -1,0 +1,19 @@
+<div class="lab pasi" id="anim-sistem-subs">
+<h3>Animație: metoda substituției</h3>
+<svg viewBox="0 0 400 332" role="img" aria-label="Sistemul x + 2y = 8 și 3x − y = 3 rezolvat prin substituție" font-family="Georgia,serif">
+<text data-p="l0" x="200" y="44" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">x + 2y = 8   și   3x − y = 3</text>
+<text data-p="l1" x="200" y="90" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">x = 8 − 2y</text>
+<text data-p="l2" x="200" y="136" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">3(8 − 2y) − y = 3</text>
+<text data-p="l3" x="200" y="182" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">24 − 7y = 3  ⇒  y = 3</text>
+<text data-p="l4" x="200" y="228" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">x = 8 − 2 · 3 = 2</text>
+<text data-p="l5" x="200" y="274" text-anchor="middle" font-size="21" font-weight="700" fill="var(--acc)">S = {(2, 3)}</text>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+Pasi.porneste(document.getElementById('anim-sistem-subs'), {
+  start: {"l0": {"o": 0}, "l1": {"o": 0}, "l2": {"o": 0}, "l3": {"o": 0}, "l4": {"o": 0}, "l5": {"o": 0}},
+  pasi: [{"titlu": "Sistemul", "text": "Ai două ecuații cu două necunoscute: <b>x + 2y = 8<\/b> și <b>3x − y = 3<\/b>.", "fa": {"l0": {"o": 1}}}, {"titlu": "Exprimi o necunoscută", "text": "Din prima ecuație (x are coeficientul 1) scoți <b>x = 8 − 2y<\/b>.", "fa": {"l1": {"o": 1}}}, {"titlu": "Substitui", "text": "În a doua ecuație înlocuiești x cu 8 − 2y și obții o ecuație cu o singură necunoscută: <b>3(8 − 2y) − y = 3<\/b>.", "fa": {"l2": {"o": 1}}}, {"titlu": "Rezolvi", "text": "24 − 6y − y = 3, adică 24 − 7y = 3, deci −7y = −21 și <b>y = 3<\/b>.", "fa": {"l3": {"o": 1}}}, {"titlu": "Afli cealaltă necunoscută", "text": "Înlocuiești y = 3 în x = 8 − 2y: <b>x = 8 − 6 = 2<\/b>.", "fa": {"l4": {"o": 1}}}, {"titlu": "Soluția", "text": "Soluția este perechea <b>(2, 3)<\/b>: S = {(2, 3)}. Verifici: 2 + 6 = 8 și 6 − 3 = 3.", "fa": {"l5": {"o": 1}}}]
+});
+</script>
