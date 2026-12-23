@@ -491,9 +491,161 @@ def harta_africa_de_sud():
     harta_tara('africa-de-sud', 'ZAF', (15.5, 33.5), (-35.2, -21.8), extra)
 
 
+# ---------------- America de Nord și America de Sud (geografie, clasa a VII-a, U3) ----------------
+# Nume românesc și zona: N = America de Nord, C = America Centrală continentală, I = America Centrală insulară, S = America de Sud.
+AMERICA = {
+    'CAN': ('Canada', 'N'), 'USA': ('SUA', 'N'), 'MEX': ('Mexic', 'N'),
+    'GTM': ('Guatemala', 'C'), 'BLZ': ('Belize', 'C'), 'HND': ('Honduras', 'C'), 'SLV': ('El Salvador', 'C'),
+    'NIC': ('Nicaragua', 'C'), 'CRI': ('Costa Rica', 'C'), 'PAN': ('Panama', 'C'),
+    'CUB': ('Cuba', 'I'), 'HTI': ('Haiti', 'I'), 'DOM': ('Republica Dominicană', 'I'), 'JAM': ('Jamaica', 'I'),
+    'BHS': ('Bahamas', 'I'), 'ATG': ('Antigua și Barbuda', 'I'), 'BRB': ('Barbados', 'I'), 'DMA': ('Dominica', 'I'),
+    'GRD': ('Grenada', 'I'), 'KNA': ('Saint Kitts și Nevis', 'I'), 'LCA': ('Saint Lucia', 'I'),
+    'VCT': ('Saint Vincent și Grenadine', 'I'), 'TTO': ('Trinidad și Tobago', 'I'),
+    'COL': ('Columbia', 'S'), 'VEN': ('Venezuela', 'S'), 'GUY': ('Guyana', 'S'), 'SUR': ('Surinam', 'S'),
+    'ECU': ('Ecuador', 'S'), 'PER': ('Peru', 'S'), 'BRA': ('Brazilia', 'S'), 'BOL': ('Bolivia', 'S'),
+    'PRY': ('Paraguay', 'S'), 'CHL': ('Chile', 'S'), 'ARG': ('Argentina', 'S'), 'URY': ('Uruguay', 'S'),
+}
+TERITORII = {'GRL': ('Groenlanda (teritoriu autonom, Danemarca)', 'groenlanda'), 'PRI': ('Puerto Rico (teritoriu al SUA)', 'puerto-rico'),
+             'FLK': ('Insulele Falkland (Malvine, teritoriu britanic)', 'falkland')}
+INSULE_MICI_AM = ('ATG', 'BRB', 'DMA', 'GRD', 'KNA', 'LCA', 'VCT')
+LON_AM, LAT_AM = (-168, -34), (-56.5, 84)
+
+
+def id_am(a3):
+    return id_af(AMERICA[a3][0])
+
+
+def stat_am(a3):
+    geo = ne(a3)
+    if a3 in INSULE_MICI_AM:
+        geo = unary_union([geo, geo.convex_hull.buffer(0.55)])
+    if a3 == 'USA':  # Alaska și Hawaii la scară: păstrăm doar ce e în cadru, fără Hawaii
+        geo = geo.intersection(box(-170, 24, -60, 74))
+    if a3 == 'CHL':
+        geo = geo.intersection(box(-80, -56.5, -60, -17))
+    return geo
+
+
+def uscat_am():
+    return unary_union([stat_am(a3) for a3 in AMERICA] + [ne(t) for t in TERITORII])
+
+
+def rau_am(*nume, gros=0.3, bbox=None):
+    r = [shape(f['geometry']) for f in F('rauri50') if f['properties'].get('name') in nume]
+    if bbox:
+        r = [x.intersection(box(*bbox)) for x in r]
+    r = [x for x in r if not x.is_empty]
+    assert r, nume
+    return unary_union(r).buffer(gros, quad_segs=2)
+
+
+def harta_america_politica():
+    H = Harta('america-politica', LON_AM, LAT_AM, 25, w=600, tol=0.08)
+    for a3 in AMERICA:
+        H.piesa(id_am(a3), AMERICA[a3][0], stat_am(a3))
+    for a3, (nume, i) in TERITORII.items():
+        geo = ne(a3)
+        if a3 == 'PRI': geo = unary_union([geo, geo.convex_hull.buffer(0.45)])
+        H.piesa(i, nume, geo)
+    H.era('azi', [[i] for i in H.p])
+    H.scrie()
+
+
+def harta_america_fizica():
+    H = Harta('america-fizica', LON_AM, LAT_AM, 25, w=600, tol=0.08)
+    H.piesa('uscat', 'America', uscat_am())
+    reg = [('muntii-stancosi', 'Munții Stâncoși', 'ROCKY MOUNTAINS'), ('muntii-alaska', 'Munții Alaska', 'ALASKA RANGE'),
+           ('muntii-coastei', 'Munții Coastei', 'COAST MOUNTAINS'), ('muntii-cascadelor', 'Munții Cascadelor', 'CASCADE RANGE'),
+           ('sierra-nevada', 'Sierra Nevada', 'SIERRA NEVADA'), ('sierra-madre-vest', 'Sierra Madre de Vest', 'SIERRA MADRE OCCIDENTAL'),
+           ('sierra-madre-est', 'Sierra Madre de Est', 'SIERRA MADRE ORIENTAL'), ('muntii-apalasi', 'Munții Apalași', 'APPALACHIAN MTS.'),
+           ('anzii', 'Munții Anzi', 'ANDES'),
+           ('podisul-colorado', 'Podișul Colorado', 'COLORADO PLATEAU'), ('podisul-columbia', 'Podișul Columbia', 'COLUMBIA PLAT.'),
+           ('podisul-marelui-bazin', 'Podișul Marelui Bazin', 'GREAT BASIN'), ('podisul-mexican', 'Podișul Mexican', 'ALTI-PLANICIE MEXICANA'),
+           ('podisul-labrador', 'Podișul Labrador (Scutul Canadian)', 'CANADIAN SHIELD'),
+           ('altiplano', 'Altiplano', 'ALTIPLANO'), ('podisul-guyanelor', 'Podișul Guyanelor', 'GUIANA SHIELD'),
+           ('podisul-brazilian', 'Podișul Brazilian', 'BRAZILIAN HIGHLANDS'), ('podisul-patagoniei', 'Podișul Patagoniei', 'PATAGONIA'),
+           ('preriile', 'Podișul Preriilor (Marile Câmpii)', 'GREAT PLAINS'), ('campia-mississippi', 'Câmpia Mississippi', 'CENTRAL LOWLAND'),
+           ('campia-amazonului', 'Câmpia Amazonului', 'AMAZON BASIN'), ('campia-orinoco', 'Câmpia Orinoco (Llanos)', 'LLANOS'),
+           ('campia-la-plata', 'Câmpia La Plata (Pampas)', 'PAMPAS'), ('campia-chaco', 'Câmpia Gran Chaco', 'GRAN CHACO'),
+           ('desertul-atacama', 'Deșertul Atacama', 'DESIERTO DE ATACAMA'), ('desertul-sonora', 'Deșertul Sonora', 'SONORAN DESERT')]
+    for i, nume, n in reg:
+        H.piesa(i, nume, regiune(n))
+    for i, nume, n in [('superior', 'Lacul Superior', 'Lake Superior'), ('michigan', 'Lacul Michigan', 'Lake Michigan'),
+                       ('huron', 'Lacul Huron', 'Lake Huron'), ('erie', 'Lacul Erie', 'Lake Erie'), ('ontario', 'Lacul Ontario', 'Lake Ontario'),
+                       ('titicaca', 'Lacul Titicaca', 'Lago Titicaca'), ('ursilor', 'Lacul Urșilor', 'Great Bear Lake'),
+                       ('sclavilor', 'Lacul Sclavilor', 'Great Slave Lake'), ('marele-lac-sarat', 'Marele Lac Sărat', 'Great Salt Lake')]:
+        H.piesa(i, nume, lac(n).buffer(0.2))
+    am = (-170, -57, -34, 75)
+    for i, nume, ns, bb in [('amazon', 'Fluviul Amazon', ('Amazonas', 'Marañón', 'Ucayali'), None),
+                            ('mississippi', 'Fluviul Mississippi', ('Mississippi',), None), ('missouri', 'Râul Missouri', ('Missouri',), None),
+                            ('parana', 'Fluviul Paraná', ('Paraná',), None), ('mackenzie', 'Fluviul Mackenzie', ('Mackenzie',), None),
+                            ('yukon', 'Fluviul Yukon', ('Yukon',), None), ('sao-francisco', 'Fluviul São Francisco', ('São  Francisco',), None),
+                            ('sf-laurentiu', 'Fluviul Sfântul Laurențiu', ('St. Lawrence',), None),
+                            ('rio-grande', 'Fluviul Rio Grande', ('Rio Grande',), (-110, 24, -96, 38)),
+                            ('colorado', 'Fluviul Colorado', ('Colorado',), (-118, 30, -104, 42)),
+                            ('orinoco', 'Fluviul Orinoco', ('Orinoco',), None), ('columbia', 'Fluviul Columbia', ('Columbia',), (-126, 42, -112, 54))]:
+        H.piesa(i, nume, rau_am(*ns, bbox=bb or am, gros=0.35).intersection(uscat_am().buffer(0.3)))
+    H.era('azi', [])
+    H.scrie()
+
+
+def harta_stat_am(nume, a3, lon, lat, extra, vecini=True):
+    H = Harta(nume, lon, lat, (lat[0] + lat[1]) / 2, w=600, tol=0.03)
+    tinta = stat_am(a3)
+    H.piesa('tara', AMERICA[a3][0], tinta)
+    zona = box(lon[0], lat[0], lon[1], lat[1])
+    if vecini:
+        for b3 in AMERICA:
+            if b3 != a3 and stat_am(b3).intersects(zona):
+                H.piesa(id_am(b3), AMERICA[b3][0], stat_am(b3))
+    for i, n, geo in extra(tinta):
+        H.piesa(i, n, geo)
+    H.era('azi', [[i] for i in H.p if i == 'tara' or i in [id_am(a) for a in AMERICA]])
+    H.scrie()
+
+
+def harta_sua():
+    def extra(t):
+        return [('muntii-apalasi', 'Munții Apalași', regiune('APPALACHIAN MTS.').intersection(t)),
+                ('muntii-stancosi', 'Munții Stâncoși', regiune('ROCKY MOUNTAINS').intersection(t)),
+                ('sierra-nevada', 'Sierra Nevada', regiune('SIERRA NEVADA').intersection(t)),
+                ('muntii-cascadelor', 'Munții Cascadelor', regiune('CASCADE RANGE').intersection(t)),
+                ('preriile', 'Marile Câmpii (preriile)', regiune('GREAT PLAINS').intersection(t)),
+                ('campia-mississippi', 'Câmpia Mississippi', regiune('CENTRAL LOWLAND').intersection(t)),
+                ('podisul-colorado', 'Podișul Colorado', regiune('COLORADO PLATEAU').intersection(t)),
+                ('podisul-marelui-bazin', 'Podișul Marelui Bazin', regiune('GREAT BASIN').intersection(t)),
+                ('desertul-sonora', 'Deșertul Sonora', regiune('SONORAN DESERT').intersection(t)),
+                ('superior', 'Lacul Superior', lac('Lake Superior').buffer(0.1)), ('michigan', 'Lacul Michigan', lac('Lake Michigan').buffer(0.1)),
+                ('huron', 'Lacul Huron', lac('Lake Huron').buffer(0.1)), ('erie', 'Lacul Erie', lac('Lake Erie').buffer(0.1)),
+                ('ontario', 'Lacul Ontario', lac('Lake Ontario').buffer(0.1)),
+                ('mississippi', 'Fluviul Mississippi', rau_am('Mississippi', gros=0.2).intersection(t)),
+                ('missouri', 'Râul Missouri', rau_am('Missouri', gros=0.2).intersection(t)),
+                ('colorado', 'Fluviul Colorado', rau_am('Colorado', bbox=(-118, 30, -104, 42), gros=0.2)),
+                ('columbia', 'Fluviul Columbia', rau_am('Columbia', bbox=(-126, 42, -112, 54), gros=0.2).intersection(t))]
+    harta_stat_am('sua', 'USA', (-126, -66), (24, 50.5), extra)
+
+
+def harta_brazilia():
+    def extra(t):
+        return [('campia-amazonului', 'Câmpia Amazonului', regiune('AMAZON BASIN').intersection(t)),
+                ('podisul-guyanelor', 'Podișul Guyanelor', regiune('GUIANA SHIELD').intersection(t)),
+                ('podisul-brazilian', 'Podișul Brazilian', regiune('BRAZILIAN HIGHLANDS').intersection(t)),
+                ('mato-grosso', 'Podișul Mato Grosso', regiune('PLANALTO DO MATO GROSSO').intersection(t)),
+                ('caatinga', 'Caatinga', regiune('CAATINGAS').intersection(t)),
+                ('pantanal', 'Pantanal', regiune('PANTANAL').intersection(t)),
+                ('serra-do-mar', 'Serra do Mar', regiune('Serra do Mar').intersection(t)),
+                ('amazon', 'Fluviul Amazon', rau_am('Amazonas', gros=0.22).intersection(t)),
+                ('sao-francisco', 'Fluviul São Francisco', rau_am('São  Francisco', gros=0.18).intersection(t)),
+                ('parana', 'Fluviul Paraná', rau_am('Paraná', gros=0.18).intersection(t)),
+                ('tocantins', 'Râul Tocantins', rau_am('Tocantins', gros=0.15).intersection(t)),
+                ('madeira', 'Râul Madeira', rau_am('Madeira', gros=0.15).intersection(t))]
+    harta_stat_am('brazilia', 'BRA', (-74.5, -33.5), (-34, 5.8), extra)
+
+
 if __name__ == '__main__':
     toate = {'1933': harta_1933_1939, 'regimuri': harta_regimuri, 'razboi': harta_razboi, 'rece': harta_razboiul_rece,
              'ue': harta_ue, 'africa': lambda: (harta_africa_politica(), harta_africa_fizica()),
-             'egipt': harta_egipt, 'congo': harta_congo, 'sud': harta_africa_de_sud}
+             'egipt': harta_egipt, 'congo': harta_congo, 'sud': harta_africa_de_sud,
+             'america': lambda: (harta_america_politica(), harta_america_fizica()), 'sua': harta_sua, 'brazilia': harta_brazilia}
     for k in (sys.argv[1:] or toate):
         toate[k]()

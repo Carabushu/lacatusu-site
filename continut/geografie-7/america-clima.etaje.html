@@ -1,0 +1,76 @@
+<div class="lab" id="lab-am-etaje">
+<h3>Laborator: urcă în Anzi, de la poale la vârf</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<p class="et-sus" style="margin:6px 0">Atinge un etaj al muntelui ca să afli ce temperatură și ce fel de climă are.</p>
+<svg class="et-svg" viewBox="0 0 360 330" role="group" aria-label="Munte cu cinci etaje climatice, de la poale la vârf" style="width:100%;max-width:440px;display:block;margin:0 auto"></svg>
+<div class="et-text" aria-live="polite" style="margin:8px 0;min-height:70px"></div>
+<div class="et-pr" style="display:none"></div>
+<p class="src" style="margin-bottom:0">Valorile sunt aproximative și diferă după munte; modelul e simplificat.</p>
+</div>
+<script>
+{
+  const lab = document.getElementById('lab-am-etaje');
+  const svg = lab.querySelector('.et-svg'), txt = lab.querySelector('.et-text'), pr = lab.querySelector('.et-pr'), sus = lab.querySelector('.et-sus');
+  const NS = 'http://www.w3.org/2000/svg';
+  const E = [
+    { id: 'zap', n: 'zăpezi permanente', alt: 'peste ~4 500 m', c: '#eef3f8', t: 'Cel mai rece etaj: zăpezile permanente s-au transformat în mase întinse de gheață.' },
+    { id: 'hel', n: 'tierra helada', alt: '~3 000–4 500 m', c: '#b9c9d8', t: 'Temperaturi medii anuale foarte scăzute, ierni lungi și veri foarte răcoroase.' },
+    { id: 'fri', n: 'tierra fría', alt: '~2 000–3 000 m', c: '#8fb98f', t: 'Temperaturile medii anuale sunt de 10–15 °C.' },
+    { id: 'tem', n: 'tierra templada', alt: '~1 000–2 000 m', c: '#c9d97a', t: 'Temperaturile medii anuale nu depășesc 18 °C.' },
+    { id: 'cal', n: 'tierra caliente', alt: 'sub ~1 000 m', c: '#e8a35a', t: 'Temperaturi medii anuale ridicate (25–28 °C) și precipitații bogate (peste 2 000 mm pe an).' },
+  ];
+  const y0 = 30, h = 54, W = 160, cx = 180;
+  const el = (t, a, p) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; };
+  const hw = y => (y - y0) / (5 * h) * W;
+  let sel = null, mode = 'ex', gr = {};
+  E.forEach((e, i) => {
+    const ya = y0 + i * h, yb = ya + h;
+    const g = el('g', { tabindex: 0, role: 'button', 'aria-label': e.n, style: 'cursor:pointer' }, svg);
+    const pts = [[cx - hw(ya), ya], [cx + hw(ya), ya], [cx + hw(yb), yb], [cx - hw(yb), yb]].map(p => p.join(',')).join(' ');
+    el('polygon', { points: pts, fill: e.c, stroke: '#4a5a12', 'stroke-width': 2, class: 'et-poly' }, g);
+    const t = el('text', { x: cx, y: yb - 18, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: '#222' }, g); t.textContent = e.n;
+    gr[e.id] = g;
+    const go = () => { if (mode === 'ex') arata(e); else raspunde(e); };
+    g.addEventListener('click', go);
+    g.addEventListener('keydown', ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); go(); } });
+  });
+  const alt = el('text', { x: 6, y: 322, 'font-size': 15, fill: '#555' }, svg); alt.textContent = 'poalele (nivelul mării)';
+  const va = el('text', { x: 6, y: 24, 'font-size': 15, fill: '#555' }, svg); va.textContent = 'vârful';
+  function arata(e) {
+    sel = e;
+    E.forEach(x => gr[x.id].firstChild.setAttribute('stroke-width', x === e ? 5 : 2));
+    txt.innerHTML = `<b>${e.n}</b> (${e.alt}): ${e.t}`;
+  }
+  // Provocare
+  const Q = [
+    { q: 'Care etaj are temperaturi medii de 25–28 °C și peste 2 000 mm de precipitații?', ok: 'cal' },
+    { q: 'La care etaj au zăpezile permanente forma unor mase întinse de gheață?', ok: 'zap' },
+    { q: 'Care etaj are temperaturi medii anuale de 10–15 °C?', ok: 'fri' },
+    { q: 'La care etaj temperaturile medii anuale nu depășesc 18 °C?', ok: 'tem' },
+    { q: 'La care etaj sunt ierni lungi și veri foarte răcoroase, cu temperaturi foarte scăzute?', ok: 'hel' },
+  ];
+  let ord = [], qi = 0, scor = 0, gres = false;
+  const amesteca = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
+  function pornestePr() { ord = amesteca(Q); qi = 0; scor = 0; gres = false; intreaba(); }
+  function intreaba() {
+    if (qi >= ord.length) { pr.innerHTML = `<p><b>Gata!</b> Ai nimerit din prima ${scor} din ${ord.length}.</p><p><button class="et-again">Încă o dată</button></p>`; pr.querySelector('.et-again').onclick = pornestePr; return; }
+    pr.innerHTML = `<p><b>${qi + 1}/${ord.length}.</b> ${ord[qi].q}</p><p class="et-fb" aria-live="polite"></p>`;
+  }
+  function raspunde(e) {
+    if (qi >= ord.length) return;
+    const fb = pr.querySelector('.et-fb');
+    if (e.id === ord[qi].ok) {
+      if (!gres) scor++;
+      fb.textContent = 'Corect! ' + e.n + ': ' + e.t;
+      qi++; gres = false;
+      setTimeout(intreaba, 1800);
+    } else { gres = true; fb.textContent = 'Nu e acesta. Mai încearcă.'; }
+  }
+  lab.querySelectorAll('.mod button').forEach(b => b.addEventListener('click', () => {
+    mode = b.dataset.m;
+    lab.querySelectorAll('.mod button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    if (mode === 'pr') { sus.textContent = 'Atinge etajul potrivit descrierii.'; txt.style.display = 'none'; pr.style.display = ''; pornestePr(); }
+    else { sus.textContent = 'Atinge un etaj al muntelui ca să afli ce temperatură și ce fel de climă are.'; txt.style.display = ''; pr.style.display = 'none'; }
+  }));
+}
+</script>

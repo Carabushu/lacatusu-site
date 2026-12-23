@@ -1,0 +1,105 @@
+slug: america-recapitulare
+titlu: "Recapitulare: America de Nord și America de Sud"
+eticheta: "Geografie · Unitatea 3 · Recapitulare finală"
+intrebare: "Poți să recunoști un stat american doar după capitala lui?"
+intro: "Aici strângi tot ce ai învățat despre poziția, relieful, apele, clima, statele, oamenii, orașele și economia Americii, plus cele două studii de caz, exersezi pe hartă și vezi cum arată testul de la sfârșitul unității."
+durata: cam 20 de minute
+descriere: "Recapitulare geografie clasa a VII-a, America de Nord și America de Sud: relief, ape, climă, state, populație, orașe, SUA, Brazilia; hartă interactivă și model de test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei cartonașe cu semne de întrebare lângă conturul simplificat al Americii">
+  <path d="M130 40L190 30L230 60L215 110L190 150L215 190L200 220L240 260L220 330L190 380L170 330L165 270L120 210L90 150L100 90Z" fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="#ffd166" stroke="#fff" stroke-width="2"><rect x="270" y="60" width="70" height="90" rx="8"/><rect x="290" y="170" width="70" height="90" rx="8"/><rect x="40" y="280" width="70" height="90" rx="8"/></g>
+  <g fill="#4a5a12" font-size="40" font-weight="bold" text-anchor="middle"><text x="305" y="120">?</text><text x="325" y="230">?</text><text x="75" y="340">?</text></g>
+  </svg>
+ghiceste:
+  intrebare: "Care stat american are capitala la peste 3 500 m altitudine, aproape cea mai sus din lume?"
+  variante: "a) Mexic · b) Bolivia · c) Brazilia"
+  raspuns: |
+    **b) Bolivia.** La La Paz, pe Altiplano, aerul e rarefiat: orașul stă la circa 3 600 m. Capitala constituțională e Sucre, dar guvernul stă la La Paz. Găsește țara pe harta de mai jos.
+laborator_start: harta
+sectiuni:
+- id: harta
+  titlu: "Exersează pe hartă"
+  toc: Pe hartă
+  md: |
+    [[lab harta]]
+
+    [[mini]]
+- id: notiuni
+  titlu: "Tabelul noțiunilor"
+  toc: Noțiuni
+  md: |
+    | Lecția | Ce trebuie să știi | Termeni |
+    |---|---|---|
+    | [Poziția](america-pozitia.html) | emisfere, extreme, mări, golfuri, strâmtori, istmul | **istm**, Panama, Groenlanda, Marea Caraibilor |
+    | [Relieful](america-relieful.html) | Cordilierii și Anzii, podișuri, câmpii, glaciațiune | **cordilieri**, Anzii, Aconcagua, Denali |
+    | [Hidrografia](america-hidrografia.html) | Amazon, Mississippi, Sf. Laurențiu, lacuri | **debit**, Marile Lacuri, Titicaca |
+    | [Clima](america-clima.html) | zone climatice, etajarea din Anzi, biogeografie | **etajare**, preerie, selvas, pampas |
+    | [Harta politică](america-harta-politica.html) | 35 de state, trei zone, state fără ieșire la mare | **America Latină**, Canada, SUA, Mexic |
+    | [Diversitatea umană](america-diversitate.html) | amerindieni, metiși, mulatri, imigranți, limbi și religii | **metis**, **mulatru**, inuiți |
+    | [Orașele](america-orase.html) | urbanizare mare, megalopoluri, favelas | **Boswash**, **Chipitts**, **Sansan** |
+    | [Economia](america-economia.html) | diferențe de dezvoltare, agricultură, transport, turism | **Panamericana**, Canalul Panama |
+    | [SUA](statele-unite.html) | relief, climă, populație, orașe, economie | New York, Washington, Yellowstone |
+    | [Brazilia](brazilia.html) | câmpia Amazonului, portugheza, orașe, economie | São Paulo, Brasília, **favelas** |
+
+    Recorduri de știut: cel mai **întins** stat, **Canada**; cel mai **populat**, **SUA**; cel mai înalt vârf din America de Sud, **Aconcagua**; cel mai lung sistem fluvial al Americii, **Amazonul**; cel mai înalt lac navigabil, **Titicaca**.
+
+    [[mini]]
+- id: evaluare
+  titlu: "Cum arată testul"
+  toc: Testul
+  md: |
+    Testul din manual are subiecte de **alegere**, **completare**, **adevărat/fals**, **asociere** (state și capitale) și **harta** (numești elemente marcate cu litere).
+
+    :::rezolvat Exemplu rezolvat: un subiect cu harta
+    Pe o hartă a Americii de Sud, un stat de pe coasta Pacificului e foarte alungit pe direcția nord–sud, între munți și ocean. Care e el și care e capitala lui?
+    - Statul alungit între **Anzi** și **Oceanul Pacific** e **Chile**.
+    - Munții de la est sunt **Anzii**, de aceea țara e atât de îngustă.
+    - Capitala Chile e **Santiago**.
+    :::
+
+    :::randul Rândul tău: o capitală
+    Care este capitala Argentinei?
+    raspuns: Buenos Aires
+    indiciu: E un oraș-port mare, la gura fluviului La Plata.
+    rezolvare: **Buenos Aires**.
+    :::
+
+    Acum încearcă [testele recapitulative ale unității](teste-u3.html): 10 teste, cu notă, din toată unitatea.
+
+    [[mini]]
+pe_scurt:
+- "America are **35 de state**: **3** în America de Nord, **12** în America de Sud și **20** în America Centrală."
+- "Cel mai întins stat: **Canada**; cel mai populat: **SUA**; cel mai întins din America de Sud: **Brazilia**."
+- "Relief: **Cordilierii** și **Anzii** la vest, **Câmpia Amazonului** în America de Sud, **Marile Câmpii** în America de Nord."
+- "**Amazonul** are cel mai mare debit; **Marile Lacuri** sunt legate de Atlantic prin **fluviul Sfântul Laurențiu**."
+- "Limbi: **engleza** și **franceza** în nord, **spaniola** și **portugheza** în **America Latină**."
+- "Studii de caz: **SUA** (Washington, New York) și **Brazilia** (Brasília, São Paulo)."
+greseli:
+- ["Capitala Braziliei este Rio de Janeiro.", "Capitala e Brasília; Rio a fost capitală până în 1960."]
+- ["Cel mai înalt vârf din America de Nord este Aconcagua.", "Aconcagua e în America de Sud; în nord e Denali."]
+- ["America Latină cuprinde și Canada.", "America Latină: Mexic, America Centrală și America de Sud, nu Canada și SUA."]
+glosar:
+- [istm, "fâșie îngustă de uscat între două mări, care leagă două continente"]
+- [America Latină, "statele din Mexic până în sudul Americii, unde se vorbesc limbi de origine latină"]
+- [megalopolis, "regiune urbană uriașă, formată din orașe unite între ele"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 3, Recapitulare și autoevaluare, Test secvențial."
+- "Faptele din această pagină vin din lecțiile unității; sursele lor sunt trecute acolo."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [brazilia.html, "Lecția anterioară: Brazilia (studiu de caz)"]
+- [teste-u3.html, "Testele recapitulative ale unității"]
+intrebari:
+- {id: "gre-m1", at: harta, sec: harta, t: mcq, q: "Care e capitala Canadei?", o: ["Toronto", "Ottawa", "Montréal"], a: 1, e: "Ottawa; Toronto e cel mai mare oraș."}
+- {id: "gre-m2", at: notiuni, sec: notiuni, t: tf, q: "Cel mai întins stat american este Canada.", a: true, e: "Aproape 10 milioane km²."}
+- {id: "gre-m3", at: notiuni, sec: notiuni, t: mcq, q: "Care este cel mai populat stat al Americii?", o: ["Brazilia", "Mexic", "SUA"], a: 2, e: "SUA, cu peste 330 de milioane."}
+- {id: "gre-m4", at: evaluare, sec: evaluare, t: tf, q: "Chile e un stat alungit între Anzi și Pacific.", a: true, e: "Aceasta îi dă forma îngustă."}
+- {id: "gre-1", at: final, sec: notiuni, t: mcq, q: "Care e cel mai înalt vârf al Americii de Sud?", o: ["Denali", "Chimborazo", "Cotopaxi", "Aconcagua"], a: 3, e: "Aconcagua, în Anzi, în Argentina."}
+- {id: "gre-2", at: final, sec: notiuni, t: match, q: "Potrivește statul cu capitala lui.", pairs: [["Argentina", "Buenos Aires"], ["Canada", "Ottawa"], ["SUA", "Washington"], ["Venezuela", "Caracas"]], e: "Capitale cerute la test."}
+- {id: "gre-3", at: final, sec: notiuni, t: mcq, q: "Ce fluviu leagă Marile Lacuri de Oceanul Atlantic?", o: ["Mississippi", "Sfântul Laurențiu", "Colorado", "Amazon"], a: 1, e: "Fluviul Sfântul Laurențiu."}
+- {id: "gre-4", at: final, sec: notiuni, t: tf, q: "Lacul Titicaca e cel mai înalt lac navigabil din lume.", a: true, e: "Se află la circa 3 800 m, în Anzi."}
+- {id: "gre-5", at: final, sec: notiuni, t: fill, q: "Brazilia a fost colonie ___, iar în Mexic se vorbește limba ___.", a: ["portugheză", "spaniolă"], o: ["portugheză", "engleză", "spaniolă", "franceză"], e: "Portugheza doar în Brazilia."}
+- {id: "gre-6", at: final, sec: notiuni, t: mcq, q: "Din ce fac parte New York și Washington?", o: ["din Chipitts", "din Sansan", "din Boswash", "din megalopolisul brazilian"], a: 2, e: "Boswash: Boston–Washington."}
+- {id: "gre-7", at: final, sec: evaluare, t: num, q: "Câte state are America de Sud?", a: 12, e: "Sunt 12 state."}
+- {id: "gre-8", at: final, sec: notiuni, t: tf, q: "Nicaragua e un stat din America Centrală.", a: true, e: "Se află pe istm."}

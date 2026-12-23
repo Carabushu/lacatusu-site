@@ -1,0 +1,164 @@
+slug: america-pozitia
+titlu: "America de Nord și America de Sud: poziția geografică"
+eticheta: "Geografie · Unitatea 3 · Lecția 1"
+intrebare: "Cum arată un uscat pe care îl numești „America”, deși harta îți arată de fapt două continente?"
+intro: "Afli unde se află cele două Americi pe Glob, ce linii imaginare le străbat, care le sunt punctele extreme, cum se leagă între ele și ce deosebește țărmurile lor."
+durata: cam 25 de minute
+descriere: "Poziția geografică a Americii de Nord și a Americii de Sud – geografie clasa a VII-a: emisfere, paralele, puncte extreme, America Centrală, strâmtorile Bering și Drake, țărmuri și Groenlanda."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Două triunghiuri mari, unul în nord și unul în sud, legate de o fâșie îngustă">
+  <path d="M60 50L270 50L320 85L250 190L215 235L165 210L110 150Z" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M215 235L240 262L228 270L205 245Z" fill="#ffd166" stroke="#fff" stroke-width="2"/>
+  <path d="M225 268L330 282L305 345L275 385L262 310Z" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <text x="130" y="125" fill="#fff" font-size="24" font-weight="700">Nord</text>
+  <text x="262" y="335" fill="#fff" font-size="24" font-weight="700">Sud</text>
+  <text x="352" y="40" fill="#fff" font-size="22" font-weight="700">N</text>
+  </svg>
+ghiceste:
+  intrebare: "Împreună cu insulele din jur, uscatul american ocupă o parte din uscatul Terrei. Cât de mare e această parte?"
+  variante: "a) cam o zecime · b) puțin peste un sfert · c) aproape jumătate"
+  raspuns: |
+    **b) Puțin peste un sfert.** Cele două Americi, cu insulele lor, ocupă peste 28% din uscatul Terrei. America de Nord are 24,2 milioane km² (al treilea continent), iar America de Sud 17,8 milioane km² (al patrulea).
+laborator_start: harta
+sectiuni:
+- id: emisfere
+  titlu: "Două continente, un singur bloc"
+  toc: Poziția
+  md: |
+    [[lab harta]]
+
+    Denumirea **America** vine de la navigatorul italian **Amerigo Vespucci**. Uscatul american pare unitat, dar are **două mase continentale**: **America de Nord** și **America de Sud**, legate prin **America Centrală**.
+
+    Cum sunt așezate pe Glob:
+
+    :::cards
+    **Longitudinal** se află în întregime în **emisfera vestică** (manualul le consideră astfel).
+    **Latitudinal** se întind în **ambele emisfere**: America de Nord aproape toată în emisfera nordică, America de Sud mai ales în cea sudică, cu o parte la nord de Ecuator.
+    **Paralele**: America de Nord e traversată de **Cercul Polar de Nord** și de **Tropicul Racului**; America de Sud, de **Ecuator** și de **Tropicul Capricornului**.
+    :::
+
+    Uscatul american se desfășoară **în lungul meridianelor**, de la **Oceanul Arctic** până în apropiere de **Antarctica**. Consecința: pe o distanță mare de la nord la sud întâlnești **toate zonele de climă** (rece, temperată, caldă).
+
+    [[mini]]
+- id: extreme
+  titlu: "Punctele extreme"
+  toc: Punctele extreme
+  md: |
+    **America de Nord** (după manual):
+
+    | Punctul extrem | Coordonate |
+    |---|---|
+    | **Nord**: Capul Zenith | 72°00′ lat. N |
+    | **Sud**: Istmul Tehuantepec | 15°59′ lat. N |
+    | **Vest**: Capul Prince of Wales | 168°05′ long. V |
+    | **Est**: Capul Saint Charles | 55°37′ long. V |
+
+    **America de Sud**:
+
+    | Punctul extrem | Coordonate |
+    |---|---|
+    | **Nord**: Capul Gallinas | 12°27′ lat. N |
+    | **Sud**: Capul Froward | 53°53′ lat. S |
+    | **Vest**: Capul Pariñas | 81°19′ long. V |
+    | **Est**: Capul Branco (Ponta do Seixas) | 34°47′ long. V |
+
+    :::rezolvat Exemplu rezolvat: pe câte grade de latitudine se întinde America de Sud?
+    Punctul nordic e la 12°27′ lat. N, iar cel sudic la 53°53′ lat. S.
+    - Punctele sunt în **emisfere diferite**, deci **aduni** latitudinile.
+    - Aduni gradele: 12° + 53° = 65°. Aduni minutele: 27′ + 53′ = 80′.
+    - 80′ = 1°20′ (un grad are 60′), deci totalul este 65° + 1°20′ = **66°20′**.
+    :::
+
+    :::randul Rândul tău: America de Nord
+    Punctul nordic al Americii de Nord e la 72°00′ lat. N, iar cel sudic (Istmul Tehuantepec) la 15°59′ lat. N. Pe câte grade de latitudine se întinde continentul? Scrie rezultatul rotunjit la grade întregi.
+    raspuns: 56 | °
+    indiciu: Punctele sunt în aceeași emisferă, deci scazi.
+    rezolvare: 72°00′ − 15°59′ = 56°01′, adică aproape **56°**.
+    :::
+
+    :::sci Ce știe știința azi: cel mai nordic punct
+    Punctul „extrem” depinde de ce numeri ca parte a continentului. Dacă socotești și **insulele**, cel mai nordic punct al Americii de Nord e **Capul Columbia**, pe insula Ellesmere (Canada), la peste 83° lat. N. Valorile din manual sunt pentru uscatul continental. La test scrii valorile din manual.
+    :::
+
+    [[mini]]
+- id: istm
+  titlu: "America Centrală, puntea dintre continente"
+  toc: America Centrală
+  md: |
+    **America Centrală** este puntea de legătură dintre cele două continente. Are două părți:
+
+    - o **fâșie îngustă de uscat (istm)**, lungă de peste **2 500 km**, de la **Istmul Tehuantepec** până la **Istmul Panama**;
+    - **numeroase insule**, în **Mediterana Americană**, formată din **Golful Mexic** și **Marea Caraibilor**.
+
+    Insulele sunt în două arhipelaguri:
+
+    :::cards
+    **Antilele Mari** insule mari, de origine mai ales continentală: **Cuba** (cea mai mare), **Hispaniola**, Jamaica, Puerto Rico.
+    **Antilele Mici** insule mai mici, cu unele vulcanice, de exemplu **Guadelupa** și **Martinica**.
+    :::
+
+    Atenție: limitele **fizico-geografice** nu coincid cu cele **politice**. Partea sudică a Mexicului (Yucatán, Chiapas) se află, fizic, în America Centrală istmică, dar statul Mexic aparține politic Americii de Nord.
+
+    [[mini]]
+- id: tarmuri
+  titlu: "Ape, strâmtori și țărmuri"
+  toc: Țărmurile
+  md: |
+    Cele două continente sunt mărginite de **Oceanul Pacific** (la vest), **Oceanul Atlantic** (la est) și **Oceanul Arctic** (la nord). Apele celor două oceane se întâlnesc în **Strâmtoarea Drake**, care desparte America de Sud de **Antarctica**. **Strâmtoarea Bering** desparte America de Nord de **Asia**.
+
+    Cele două continente au aspect **triunghiular** (largi la nord, înguste la sud), dar **țărmurile** diferă:
+
+    :::cards
+    **America de Nord** țărmuri **adânc crestate**: multe golfuri (Hudson, Mexic, California), peninsule (Alaska, Labrador, Florida, Yucatán), capuri și numeroase insule.
+    **America de Sud** țărmuri **mai puțin crestate**; extremitatea sudică are fiorduri și insule, cu **Strâmtoarea Magellan** și **Țara de Foc**.
+    :::
+
+    **Groenlanda**, cea mai mare insulă de pe Glob (aproape 2,2 milioane km²), aparține politic **Danemarcei**, dar fizico-geografic face parte din **America de Nord**. Insula e despărțită de continent prin Strâmtoarea Davis și Golful Baffin.
+
+    :::ro În România: Groenlanda și un explorator român
+    Între cercetătorii Groenlandei se numără și românul **Constantin Dumbravă**, care a organizat o expediție acolo în anii **1927–1928**. Populația insulei e mică, cam cât a unui oraș românesc de mărime medie, deși suprafața ei e uriașă.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Uscatul american are două continente, **America de Nord** (24,2 mil. km²) și **America de Sud** (17,8 mil. km²), legate prin **America Centrală**."
+- "Se află în **emisfera vestică** și în **ambele** emisfere nordică și sudică; se desfășoară pe **meridiane**, de la Oceanul Arctic aproape de Antarctica."
+- "America Centrală are un **istm** (Tehuantepec–Panama, peste 2 500 km) și arhipelagurile **Antilele Mari** și **Antilele Mici**."
+- "**Strâmtoarea Bering** o desparte pe America de Nord de Asia; **Strâmtoarea Drake**, pe America de Sud de Antarctica."
+- "Țărmurile Americii de Nord sunt **adânc crestate**, cele ale Americii de Sud **mai puțin crestate**."
+- "**Groenlanda** aparține politic Danemarcei, dar geografic Americii de Nord."
+greseli:
+- ["America e un singur continent.", "Sunt două continente, America de Nord și America de Sud, legate prin America Centrală."]
+- ["Groenlanda face parte din Europa, fiindcă aparține Danemarcei.", "Ca poziție fizico-geografică, Groenlanda aparține Americii de Nord."]
+- ["Strâmtoarea Drake desparte America de Nord de Asia.", "Asta face Strâmtoarea Bering; Drake desparte America de Sud de Antarctica."]
+- ["Mexicul are o poziție politică și una fizică identice în America Centrală.", "Politic e în America de Nord; fizic, sudul lui e în America Centrală istmică."]
+glosar:
+- [istm, "fâșie îngustă de uscat care leagă două uscaturi mai mari"]
+- [strâmtoare, "fâșie îngustă de apă care leagă două mări sau oceane și desparte două uscaturi"]
+- [Antilele Mari, "arhipelagul insulelor mari din Marea Caraibilor: Cuba, Hispaniola, Jamaica, Puerto Rico"]
+- [Antilele Mici, "arhipelagul insulelor mai mici din estul Mării Caraibilor"]
+- [Mediterana Americană, "spațiul format din Golful Mexic și Marea Caraibilor"]
+- [punct extrem, "locul cel mai nordic, sudic, vestic sau estic al unui continent"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 3, Lecția 1."
+- "[Americas](https://www.britannica.com/place/Americas) (Britannica): America de Nord și de Sud, cu America Centrală."
+- "[Drake Passage](https://en.wikipedia.org/wiki/Drake_Passage) (Wikipedia): strâmtoarea dintre America de Sud și Antarctica."
+- "[Cape Columbia](https://en.wikipedia.org/wiki/Cape_Columbia) (Wikipedia): cel mai nordic punct al Canadei, insula Ellesmere."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [america-relieful.html, "Lecția următoare: Relieful Americii"]
+intrebari:
+- {"id": "g1a-m1", "at": "emisfere", "sec": "emisfere", "t": "mcq", "q": "Ce leagă America de Nord de America de Sud?", "o": ["Strâmtoarea Bering", "Strâmtoarea Drake", "America Centrală"], "a": 2, "e": "America Centrală, cu un istm și numeroase insule, e puntea dintre ele."}
+- {id: "g1a-m2", at: emisfere, sec: emisfere, t: tf, q: "Uscatul american se află în întregime în emisfera nordică.", a: false, e: "Fals: America de Sud e în mare parte în emisfera sudică; uscatul american se întinde în ambele emisfere latitudinale."}
+- {id: "g1a-m3", at: extreme, sec: extreme, t: match, q: "Potrivește capul cu punctul extrem al Americii de Sud.", pairs: [["Capul Gallinas", "nord"], ["Capul Froward", "sud"], ["Capul Pariñas", "vest"], ["Capul Branco", "est"]], e: "Gallinas e în Columbia, Froward în Chile, Pariñas în Peru, Branco în Brazilia."}
+- {"id": "g1a-m4", "at": "istm", "sec": "istm", "t": "mcq", "q": "Din ce sunt formate Antilele Mari?", "o": ["insule mari, mai ales continentale", "insule vulcanice foarte mici, grupate în arhipelaguri", "atoli coraligeni din Oceanul Pacific"], "a": 0, "e": "Cuba și Hispaniola sunt cele mai mari insule dintre ele."}
+- {id: "g1a-m5", at: tarmuri, sec: tarmuri, t: tf, q: "Țărmurile Americii de Sud sunt mai crestate decât cele ale Americii de Nord.", a: false, e: "Fals: America de Nord are țărmurile adânc crestate."}
+- {"id": "g1a-m6", "at": "tarmuri", "sec": "tarmuri", "t": "mcq", "q": "Care strâmtoare desparte America de Nord de Asia?", "o": ["Bering", "Drake", "Magellan"], "a": 0, "e": "Strâmtoarea Bering; Drake desparte America de Sud de Antarctica."}
+- {"id": "g1a-1", "at": "final", "sec": "emisfere", "t": "mcq", "q": "Ce loc ocupă America de Nord între continente, după suprafață?", "o": ["primul", "al treilea", "al doilea", "al patrulea"], "a": 1, "e": "Are 24,2 mil. km², după Asia și Africa."}
+- {id: "g1a-2", at: final, sec: emisfere, t: tf, q: "Uscatul american se desfășoară pe lungimea meridianelor, de la Oceanul Arctic până lângă Antarctica.", a: true, e: "De aceea întâlnești multe zone de climă."}
+- {"id": "g1a-3", "at": "final", "sec": "extreme", "t": "mcq", "q": "Cum se numește punctul extrem sudic al Americii de Sud, după manual?", "o": ["Capul Branco", "Capul Froward", "Capul Gallinas", "Capul Pariñas"], "a": 1, "e": "Capul Froward, la 53°53′ lat. S, în Chile."}
+- {id: "g1a-4", at: final, sec: extreme, t: num, q: "Capul Pariñas e la 81° long. V, iar Capul Branco la 35° long. V (rotunjit). Pe câte grade de longitudine se întinde America de Sud?", a: 46, e: "Sunt în aceeași emisferă, deci scazi: 81 − 35 = 46 de grade."}
+- {id: "g1a-5", at: final, sec: istm, t: fill, q: "Istmul dintre Tehuantepec și Panama are peste ___ km, iar Marea Caraibilor formează împreună cu Golful Mexic ___ Americană.", a: ["2 500", "Mediterana"], o: ["2 500", "1 000", "Mediterana", "Marea"], e: "Istmul are peste 2 500 km; Golful Mexic și Marea Caraibilor formează Mediterana Americană."}
+- {"id": "g1a-6", "at": "final", "sec": "tarmuri", "t": "mcq", "q": "Cărui continent aparține Groenlanda, ca poziție geografică?", "o": ["Europei, pentru că aparține Danemarcei", "Asiei", "Americii de Sud", "Americii de Nord"], "a": 3, "e": "Aparține Americii de Nord; politic, e teritoriu autonom al Danemarcei."}
+- {id: "g1a-7", at: final, sec: tarmuri, t: match, q: "Potrivește strâmtoarea cu uscaturile pe care le desparte.", pairs: [["Strâmtoarea Bering", "America de Nord și Asia"], ["Strâmtoarea Drake", "America de Sud și Antarctica"]], e: "Bering e în nord, Drake în sud."}
+- {id: "g1a-8", at: final, sec: tarmuri, t: tf, q: "Strâmtoarea Drake separă America de Sud de Africa.", a: false, e: "Fals: o separă de Antarctica."}

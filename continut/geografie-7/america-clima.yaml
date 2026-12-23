@@ -1,0 +1,187 @@
+slug: america-clima
+titlu: "Diferențieri climatice și biogeografice în America"
+eticheta: "Geografie · Unitatea 3 · Lecția 4"
+intrebare: "Cum pot exista pe același uscat deșertul cel mai uscat și pădurea tropicală cea mai mare?"
+intro: "Afli ce factori fac clima Americii diferită de la un loc la altul, cum se schimbă clima în munți, ce tipuri de climă și ce zone de vegetație întâlnești."
+durata: cam 30 de minute
+descriere: "Clima și zonele biogeografice ale Americii – geografie clasa a VII-a: factorii climatei, etajarea din Anzi, tipuri de climă, tundră, prerie, pampas, selvas, deșerturi, Galápagos."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un deșert cu un cactus în stânga și o pădure deasă în dreapta">
+  <circle cx="320" cy="70" r="34" fill="#ffd166"/>
+  <path d="M0 330C60 300 120 320 200 305L200 400L0 400Z" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="3"/>
+  <path d="M200 305C260 290 330 320 400 300L400 400L200 400Z" fill="rgba(60,120,60,.55)" stroke="#fff" stroke-width="3"/>
+  <path d="M70 310V230M70 270H40V240M70 255H100V225" stroke="#fff" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <g fill="#fff"><path d="M250 300L270 230L290 300Z M300 300L325 210L350 300Z M345 300L362 245L380 300Z"/></g>
+  <text x="30" y="380" fill="#fff" font-size="22" font-weight="700">deșert</text>
+  <text x="270" y="380" fill="#fff" font-size="22" font-weight="700">pădure</text>
+  </svg>
+ghiceste:
+  intrebare: "Un oraș andin e chiar pe Ecuator, dar la peste 2 800 m altitudine. Ce temperatură medie anuală crezi că are?"
+  variante: "a) cam 27 °C, ca pe țărm · b) cam 14 °C · c) sub 0 °C, ca la poli"
+  raspuns: |
+    **b) Cam 14 °C.** Pe măsură ce urci, aerul se răcește, deci altitudinea poate „anula” căldura Ecuatorului. Așa apare **etajarea climatică** din Anzi, pe care o explorezi în laborator.
+laborator_start: etaje
+sectiuni:
+- id: factori
+  titlu: "Ce face clima diferită"
+  toc: Factorii
+  md: |
+    Uscatul american se întinde din zona arctică până în cea antarctică, deci are **toate zonele de climă** (caldă, temperată, rece). Dar succesiunea lor e modificată de factori:
+
+    :::cards
+    **Dispunerea reliefului**: munții merg pe direcția nord–sud, deci aerul rece din nord ajunge iarna departe spre sud (până spre Golful Mexic sau Podișul Brazilian), iar lanțurile din vest **opresc aerul umed** venit dinspre Pacific să intre în interior.
+    **Altitudinea**: la peste 5 000 m apar **etaje climatice**.
+    **Curenții oceanici**: cei **reci** creează deșerturi chiar lângă țărm (**Atacama**, cel mai arid deșert din lume); cei **calzi** încălzesc coastele.
+    **Poziția față de ocean** și **forma continentului** schimbă umiditatea.
+    :::
+
+    Un exemplu: pe coasta de est a Americii de Nord, în dreptul Labradorului, temperaturile medii sunt cu aproape **10 °C mai scăzute** decât pe coasta de vest a Europei, la aceeași latitudine. Motivul: **curentul rece al Labradorului** în America, față de apele calde ale Atlanticului de Nord pe lângă Europa.
+
+    :::rezolvat Exemplu rezolvat: cât de mare e diferența de temperatură?
+    O stație meteo de la 68° lat. N are temperatura medie anuală de −9 °C, iar una de la 1° lat. S are 27 °C. Care e diferența dintre temperaturile medii?
+    - Una e **negativă**, deci diferența se obține **adunând** valorile absolute.
+    - 9 + 27 = **36 °C**.
+    - Cauza principală: **latitudinea** (la nord de Cercul Polar, soarele e jos pe cer).
+    :::
+
+    :::randul Rândul tău: două stații
+    O stație la 55° lat. S are 6 °C, iar una la 32° lat. N are 20 °C. Cu câte grade Celsius e mai caldă a doua stație?
+    raspuns: 14 | °C
+    indiciu: Ambele temperaturi sunt pozitive, deci scazi.
+    rezolvare: 20 − 6 = **14 °C**.
+    :::
+
+    [[mini]]
+- id: etaje
+  titlu: "Etajele climatice din Anzi"
+  toc: Etajele
+  md: |
+    [[lab etaje]]
+
+    În munții înalți din zona intertropicală, clima se schimbă **pe verticală**: cu cât urci, cu atât e mai frig. Locuitorii Anzilor le numesc cu nume spaniole (valorile sunt aproximative):
+
+    :::cards
+    **tierra caliente** la poalele munților: **25–28 °C**, ploi bogate (peste 2 000 mm pe an).
+    **tierra templada** temperaturi medii care **nu depășesc 18 °C**.
+    **tierra fría** **10–15 °C** în medie.
+    **tierra helada** temperaturi foarte scăzute, ierni lungi, veri foarte răcoroase.
+    **zăpezile permanente** cel mai rece etaj: zăpada devine mase întinse de gheață.
+    :::
+
+    :::curios Pentru curioși: cu cât scade temperatura la urcare
+    Regula generală: aproximativ **6 °C la fiecare 1 000 m**. De aceea un oraș de la Ecuator, la 2 800 m, nu e fierbinte.
+    :::
+
+    [[mini]]
+- id: tipuri
+  titlu: "Tipurile de climă din cele două Americi"
+  toc: Tipurile de climă
+  md: |
+    - **America de Nord**: zone **rece** și **subpolară** (nord, Alaska), **temperată** (mare parte), **subtropicală** (sud-est), **tropicală** (Mexic de sud, Antile); **aridă și semiaridă** în vest, în spatele munților.
+    - **America de Sud**: **ecuatorială** (Amazonia), **tropicală** și **subecuatorială** (cea mai mare parte, cu un anotimp umed și unul uscat), **aridă** (Atacama, Patagonia), **temperată** doar în sud.
+
+    **Asemănări**: ambele au climă variată, influențată de munții din vest și de curenții oceanici. **Deosebiri**: America de Nord are mari întinderi **reci și temperate**, America de Sud e în mare parte în zona **caldă**.
+
+    Recorduri climatice americane:
+
+    - **Valea Morții** (Death Valley, SUA): cea mai ridicată temperatură pe termen lung, 48,9 °C la umbră timp de 43 de zile consecutive în vara lui 1913.
+    - **Atacama**: cel mai arid deșert din lume.
+    - **Paradise** (Muntele Rainier, SUA): iarna 1971–1972, peste 28 m de zăpadă într-un sezon.
+
+    :::sci Ce știe știința azi: „400 de ani fără ploaie”
+    Manualul spune că în Atacama prima ploaie a căzut după 400 de ani, în 1971. E o poveste repetată des, dar nu o măsurătoare: stațiile meteo nu există de atât timp. Sigur e că în unele părți ale Atacamei **nu plouă ani la rând**. Pentru zăpada de la Paradise, manualul dă 31 m, iar serviciul parcurilor naționale din SUA dă cam 28,5 m. La test scrii ce cere manualul.
+    :::
+
+    [[mini]]
+- id: biogeografie
+  titlu: "Zonele biogeografice"
+  toc: Vegetația
+  md: |
+    Pe uscatul american găsești **toate zonele biogeografice** ale Terrei. Ele depind de **climă** și de **relief**:
+
+    :::cards
+    **Tundra** în nordul Americii de Nord și pe coasta Groenlandei: mușchi, licheni, arbuști pitici (mesteceni, sălcii).
+    **Pădurea de conifere** la sud de tundră, de la Pacific la Atlantic: tsuga, bradul Douglas.
+    **Pădurea de foioase** pe versanții Munților Apalași.
+    **Stepa**: **prerie** în America de Nord (azi mult transformată în terenuri agricole) și **pampas** în câmpiile sud-americane.
+    **Deșert și semideșert**: temperat (Marele Bazin, Patagonia) și tropical (Sonora, Mojave, Atacama), cu cactuși, yucca, agave.
+    **Vegetația subtropicală**: păduri veșnic verzi (Florida), tufișuri **chaparral** (California) și **matorral** (Chile central).
+    **Savana**: **llanos** (Câmpia Orinoco), **campos** (Podișul Brazilian), **caatinga** (nord-est).
+    **Pădurea ecuatorială**: **selvas**, cea mai mare în Câmpia Amazonului.
+    **Vegetația montană**: etajată, în Cordilieri și Anzi.
+    :::
+
+    :::sortare Ce vegetație găsești acolo?
+    cutii: Pădure ecuatorială | Savană | Stepă | Deșert sau semideșert | Tundră
+    - Câmpia Amazonului | 1 | Selvasul, cea mai întinsă pădure ecuatorială.
+    - Câmpia Orinoco | 2 | Savana numită llanos.
+    - Podișul Brazilian | 2 | Savana numită campos.
+    - Nord-estul Braziliei | 2 | Savana uscată numită caatinga.
+    - Marile Câmpii din SUA | 3 | Vegetația ierboasă numită prerie.
+    - Câmpiile din Argentina | 3 | Stepa numită pampas.
+    - Deșertul Atacama | 4 | Deșert tropical, pe coasta vestică.
+    - Deșertul Sonora | 4 | Deșert cu cactuși uriași.
+    - Podișul Patagoniei | 4 | Semideșert temperat.
+    - Nordul Canadei | 5 | Mușchi, licheni și arbuști pitici.
+    :::
+
+    :::ro În România: un loc cu prerie și altul cu tundră
+    În România nu există tundră sau prerie, dar o zonă asemănătoare cu stepa (iarbă deasă, fără copaci) o găsești în **Bărăgan** și în **Dobrogea**. Etajarea vegetației din Anzi seamănă cu cea din **Carpați**: pădure jos, pajiști alpine sus.
+    :::
+
+    [[mini]]
+- id: fauna
+  titlu: "Animale și plante de neuitat"
+  toc: Fauna
+  md: |
+    **Fauna** depinde de zonă: în tundră trăiesc **ursul polar**, **boul moscat**, **vulpea polară**; în prerie, **bizonii**; în selvas, jaguari, maimuțe, păsări tropicale; în Anzi, **lama** și **condorul**. În pădurile de conifere din vestul SUA cresc **arbori giganți** (sequoia), cum e **Generalul Sherman**, cu o înălțime de aproximativ 83 m.
+
+    **Insulele Galápagos**, chiar pe Ecuator, în Pacific, la circa 2 000 km de coasta Americii de Sud, au **țestoase uriașe**, iguane marine și multe păsări diferite de la o insulă la alta. Acolo a observat **Charles Darwin** diferențe care l-au ajutat să formuleze teoria evoluției speciilor.
+
+    [[mini]]
+pe_scurt:
+- "Uscatul american are **toate zonele de climă** și **toate zonele biogeografice**; clima e modificată de **relief**, **altitudine**, **curenți oceanici**."
+- "**Munții** opresc aerul umed din Pacific; în Atacama, un **curent rece** formează deșertul; Labradorul e rece din cauza unui curent rece."
+- "În Anzi: **tierra caliente**, **templada**, **fría**, **helada**, zăpezi permanente (**etajare climatică**)."
+- "America de Nord: climă **rece**, **temperată**, **aridă** în vest; America de Sud: **ecuatorială** și **tropicală** în cea mai mare parte."
+- "Vegetația: **tundră**, **conifere**, **prerie** / **pampas**, **savană** (llanos, campos, caatinga), **selvas**, **deșert**."
+- "**Galápagos** l-au inspirat pe **Charles Darwin** pentru teoria evoluției."
+greseli:
+- ["Cu cât urci mai sus, cu atât e mai cald.", "Temperatura scade cu altitudinea, în medie cam 6 °C la fiecare 1 000 m."]
+- ["Pampas e vegetația din America de Nord.", "Pampas e stepa din America de Sud; în America de Nord se numește prerie."]
+- ["Atacama e deșert pentru că e în interiorul continentului.", "E lângă țărm, dar un curent rece și munții opresc ploile."]
+- ["Selvasul e o savană.", "Selvasul e pădurea ecuatorială din Amazonia."]
+glosar:
+- [etajare climatică, "schimbarea climei pe verticală, în munții înalți, cu altitudinea"]
+- [curent oceanic, "masă de apă care se deplasează în ocean, caldă sau rece"]
+- [tundră, "zonă rece, fără copaci, cu mușchi, licheni și arbuști pitici"]
+- [prerie, "vegetația ierboasă (stepa) din America de Nord"]
+- [pampas, "vegetația ierboasă (stepa) din câmpiile sud-americane"]
+- [selvas, "pădurea ecuatorială din Câmpia Amazonului"]
+- [savană, "zonă cu iarbă înaltă și copaci rari, în climă tropicală"]
+- [chaparral, "tufișuri veșnic verzi din Peninsula California"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 3, Lecția 4."
+- "[Atacama Desert](https://en.wikipedia.org/wiki/Atacama_Desert) (Wikipedia): cel mai arid deșert nepolar; unele zone fără ploaie ani la rând."
+- "[Death Valley](https://en.wikipedia.org/wiki/Death_Valley) (Wikipedia): temperaturi record, 1913."
+- "[Paradise, Mount Rainier](https://www.nps.gov/mora/index.htm) (National Park Service): zăpada din iarna 1971–1972."
+- "[Galápagos Islands](https://www.britannica.com/place/Galapagos-Islands) (Britannica): arhipelag, Darwin, evoluție."
+linkuri_subsol:
+- [america-hidrografia.html, "Lecția anterioară: Hidrografia Americii"]
+- [america-harta-politica.html, "Lecția următoare: Harta politică"]
+intrebari:
+- {"id": "g4a-m1", "at": "factori", "sec": "factori", "t": "mcq", "q": "Ce factor face ca în Atacama să fie deșert, deși e lângă ocean?", "o": ["un curent oceanic rece", "o pădure foarte deasă pe coastă", "o calotă glaciară foarte întinsă"], "a": 0, "e": "Curentul rece (plus munții din est) reduce ploile."}
+- {id: "g4a-m2", at: factori, sec: factori, t: tf, q: "Lanțurile muntoase din vestul Americii de Nord opresc aerul umed venit din Pacific.", a: true, e: "Interiorul continentului primește mai puțină umezeală."}
+- {"id": "g4a-m3", "at": "etaje", "sec": "etaje", "t": "mcq", "q": "Cum se numește etajul cu temperaturi de 25–28 °C la poalele Anzilor?", "o": ["tierra caliente", "tierra helada, la peste 4 700 m", "tierra fría, între 2 000 și 3 000 m"], "a": 0, "e": "Tierra caliente, cu ploi bogate."}
+- {id: "g4a-m4", at: tipuri, sec: tipuri, t: tf, q: "America de Sud e în mare parte în zona caldă.", a: true, e: "Are clima ecuatorială, tropicală și subecuatorială pe cele mai mari suprafețe."}
+- {"id": "g4a-m5", "at": "biogeografie", "sec": "biogeografie", "t": "mcq", "q": "Cum se numește stepa din America de Nord?", "o": ["pampas", "prerie", "selvas"], "a": 1, "e": "Pampas e stepa sud-americană."}
+- {id: "g4a-m6", at: biogeografie, sec: biogeografie, t: match, q: "Potrivește tipul de savană cu zona.", pairs: [["llanos", "Câmpia Orinoco"], ["campos", "Podișul Brazilian"], ["caatinga", "nord-estul Braziliei"]], e: "Sunt trei aspecte ale savanei sud-americane."}
+- {"id": "g4a-m7", "at": "fauna", "sec": "fauna", "t": "mcq", "q": "Care arhipelag l-a inspirat pe Darwin?", "o": ["Antilele, din Marea Caraibilor", "Galápagos", "Aleutine, din nordul Pacificului"], "a": 1, "e": "Galápagos, în Pacific, pe Ecuator."}
+- {"id": "g4a-1", "at": "final", "sec": "factori", "t": "mcq", "q": "De ce pătrunde iarna aerul rece până spre Golful Mexic?", "o": ["pentru că munții merg pe direcția est–vest", "pentru că munții din vest au înălțimi mici", "pentru că lipsesc curenții oceanici", "pentru că munții merg pe direcția nord–sud"], "a": 3, "e": "Nu există lanțuri est–vest care să-l oprească."}
+- {"id": "g4a-2", "at": "final", "sec": "factori", "t": "mcq", "q": "De ce e clima din Labrador mai rece decât pe coasta Europei, la aceeași latitudine?", "o": ["din cauza unui curent oceanic rece", "pentru că e mai aproape de Ecuator", "din cauza deșerturilor", "pentru că are mai mulți vulcani"], "a": 0, "e": "Curentul rece al Labradorului, în contrast cu apele calde ale Atlanticului de Nord."}
+- {id: "g4a-3", at: final, sec: etaje, t: match, q: "Potrivește etajul climatic cu descrierea.", pairs: [["tierra caliente", "25–28 °C, peste 2 000 mm ploaie"], ["tierra fría", "10–15 °C în medie"], ["zăpezi permanente", "gheață pe mari întinderi"]], e: "Etajele se succed cu altitudinea."}
+- {id: "g4a-4", at: final, sec: etaje, t: num, q: "Temperatura scade cu aproximativ 6 °C la fiecare 1 000 m. Cu câte grade e mai rece la 3 000 m decât la nivelul mării?", a: 18, e: "3 × 6 = 18 °C."}
+- {id: "g4a-5", at: final, sec: tipuri, t: tf, q: "Deșertul Atacama e un deșert aflat în vestul Anzilor, lângă Pacific.", a: true, e: "E considerat cel mai arid deșert din lume."}
+- {id: "g4a-6", at: final, sec: biogeografie, t: fill, q: "Pădurea ecuatorială din Amazonia se numește ___, iar tufișurile din California se numesc ___.", a: ["selvas", "chaparral"], o: ["selvas", "pampas", "chaparral", "matorral"], e: "Matorral e tufișul din Chile central."}
+- {"id": "g4a-7", "at": "final", "sec": "biogeografie", "t": "mcq", "q": "Unde apare pădurea de foioase americană?", "o": ["în nordul extrem al Groenlandei", "în Câmpia Amazonului, la ecuator", "pe versanții Munților Apalași", "în deșertul Sonora, din vest"], "a": 2, "e": "Pe versanții Apalașilor și în regiunile din jur."}
+- {"id": "g4a-8", "at": "final", "sec": "fauna", "t": "mcq", "q": "Ce observații a făcut Darwin în Galápagos?", "o": ["dovezi că insulele sunt toate vulcanice", "măsurători zilnice ale temperaturii apei", "diferențe între animale de la o insulă la alta", "hărți detaliate ale țărmurilor"], "a": 2, "e": "Țestoase, iguane și păsări diferite pe fiecare insulă."}

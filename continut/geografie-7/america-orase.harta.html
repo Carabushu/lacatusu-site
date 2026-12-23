@@ -1,0 +1,36 @@
+<div class="lab" id="lab-am-oras">
+<h3>Laborator: marile orașe și megalopolisurile</h3>
+<p style="margin:0 0 6px">Mută cursorul și vezi megaorașele și megalopolisurile. Atinge o țară ca să afli cum se numește.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public). Pozițiile orașelor sunt aproximative.</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+import { colorat, fisa } from '../america.js';
+const AM = colorat('am', 'am');
+const O = { ny: [-74, 40.7], la: [-118.2, 34.05], mx: [-99.1, 19.4], sp: [-46.6, -23.55], rj: [-43.2, -22.9], ba: [-58.4, -34.6], bh: [-43.9, -19.9], bo: [-71.1, 42.4], ph: [-75.2, 40], wa: [-77, 38.9], ch: [-87.6, 41.9], de: [-83, 42.3], to: [-79.4, 43.65], pi: [-80, 40.4], sf: [-122.4, 37.8], sd: [-117.2, 32.7] };
+const P = (...k) => k.map(x => O[x]);
+harta(document.getElementById('lab-am-oras'), {
+  date: '../harti/america-politica.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta marilor orașe americane',
+  culori: { am: ['#d9c58b', 'uscatul american'] },
+  cadre: [
+    { an: 'Megaorașele', era: 'azi', c: AM, puncte: [[...O.mx, 'Mexico City'], [...O.sp, 'São Paulo'], [...O.ny, 'New York'], [...O.ba, 'Buenos Aires'], [...O.rj, 'Rio de Janeiro'], [...O.la, 'Los Angeles']],
+      text: 'Orașele cu peste 10 milioane de locuitori (cu aglomerația lor): <b>Mexico City</b>, <b>São Paulo</b>, <b>New York</b>, <b>Buenos Aires</b>, <b>Rio de Janeiro</b>, <b>Los Angeles</b>.' },
+    { an: 'Megalopolisurile', era: 'azi', c: AM, linii: [[P('bo', 'ny', 'ph', 'wa'), '#c1121f'], [P('ch', 'de', 'to', 'pi'), '#0b4f8a'], [P('sf', 'la', 'sd'), '#6a3d9a'], [P('sp', 'rj', 'bh'), '#2e8b57']],
+      etichete: [[-71, 45.5, 'Boswash'], [-88, 46, 'Chipitts'], [-126, 35, 'San-San'], [-52, -17, 'Brazilian']],
+      text: '<b>Boswash</b> (Boston–Washington), <b>Chipitts</b> (Chicago–Pittsburgh), <b>San-San</b> (San Francisco–San Diego) și megalopolisul <b>Brazilian</b> (São Paulo–Rio de Janeiro–Belo Horizonte).' },
+    { an: 'Pe litoralul atlantic', era: 'azi', c: AM, puncte: [[...O.bo, 'Boston'], [...O.ny, 'New York'], [...O.rj, 'Rio'], [...O.sp, 'São Paulo'], [...O.ba, 'Buenos Aires']],
+      text: 'Cele mai multe metropole sunt pe <b>litoralul atlantic</b>: porturile legate de Europa au crescut mai repede.' },
+  ],
+  info: (id) => fisa(id),
+  provocari: [
+    { cadru: 0, q: 'Atinge țara în care se află Mexico City.', ok: ['mexic'], e: 'Mexic.' },
+    { cadru: 0, q: 'Atinge țara în care se află São Paulo.', ok: ['brazilia'], e: 'Brazilia.' },
+    { cadru: 0, q: 'Atinge țara în care se află Buenos Aires.', ok: ['argentina'], e: 'Argentina.' },
+    { cadru: 1, q: 'Atinge țara în care se află cea mai mare parte din megalopolisul Boswash.', ok: ['sua'], e: 'SUA.' },
+    { cadru: 1, q: 'Atinge țara care are alături de SUA un oraș al megalopolisului Chipitts (Toronto).', ok: ['canada'], e: 'Canada: Toronto face parte din Chipitts.' },
+  ],
+});
+</script>

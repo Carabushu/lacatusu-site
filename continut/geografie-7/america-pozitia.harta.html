@@ -1,0 +1,41 @@
+<div class="lab" id="lab-am-poz">
+<h3>Laborator: unde se află America pe Glob</h3>
+<p style="margin:0 0 6px">Mută cursorul și urmărește liniile imaginare, punctele extreme și apele. Atinge o țară ca să afli cum se numește.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public). Insulele foarte mici sunt desenate mai mari, ca să le poți atinge.</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+import { colorat, fisa } from '../america.js';
+const AM = colorat('am', 'am');
+const L = a => a.map(([p, q, c, d]) => [[p, q], c, d]);
+const lat = (y, c, d) => [[-168, y], [-34, y], c, d];
+harta(document.getElementById('lab-am-poz'), {
+  date: '../harti/america-politica.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta Americii',
+  culori: { am: ['#d9c58b', 'uscatul american'] },
+  cadre: [
+    { an: 'Două continente', era: 'azi', c: AM, text: 'Uscatul american are <b>America de Nord</b> (sus), <b>America de Sud</b> (jos) și, între ele, <b>America Centrală</b>. Apele care le mărginesc: <b>Oceanul Pacific</b> (vest), <b>Oceanul Atlantic</b> (est) și <b>Oceanul Arctic</b> (nord).',
+      etichete: [[-150, 20, 'Oc. Pacific'], [-45, 30, 'Oc. Atlantic'], [-120, 78, 'Oc. Arctic']] },
+    { an: 'Paralelele', era: 'azi', c: AM, linii: L([lat(66.56, '#0b4f8a', '10 8'), lat(23.44, '#b4530a', '10 8'), lat(0, '#c1121f'), lat(-23.44, '#b4530a', '10 8')]),
+      text: '<b>Ecuatorul</b> (roșu) trece prin America de Sud. <b>Tropicul Racului</b> (nord) taie America de Nord, la sud, iar <b>Tropicul Capricornului</b> (sud) taie America de Sud. <b>Cercul Polar de Nord</b> (albastru) trece prin nordul Americii de Nord.',
+      etichete: [[-150, 69, 'Cercul Polar'], [-150, 26, 'Tropicul Racului'], [-150, 2.5, 'Ecuator'], [-150, -21, 'Tropicul Capricornului']] },
+    { an: 'Punctele extreme', era: 'azi', c: AM, puncte: [[-168.1, 65.6, 'V: Prince of Wales'], [-55.6, 52.2, 'E: Saint Charles'], [-95.2, 16.0, 'S: Tehuantepec'], [-71.7, 12.45, 'N: Gallinas'], [-72.3, -53.9, 'S: Froward'], [-81.3, -4.7, 'V: Pariñas'], [-34.8, -7.15, 'E: Branco']],
+      text: 'Extremele Americii de Nord: vest <b>Prince of Wales</b>, est <b>Saint Charles</b>, sud <b>Istmul Tehuantepec</b>. Extremele Americii de Sud: nord <b>Gallinas</b>, sud <b>Froward</b>, vest <b>Pariñas</b>, est <b>Branco</b>.' },
+    { an: 'America Centrală', era: 'azi', c: AM, puncte: [[-95.2, 16.0, 'Tehuantepec'], [-79.9, 8.9, 'Istmul Panama'], [-79.5, 21.5, 'Antilele Mari'], [-61, 14.5, 'Antilele Mici']],
+      text: '<b>America Centrală</b>: un istm îngust (de la Tehuantepec la Panama) și insule. <b>Antilele Mari</b> (Cuba, Hispaniola, Jamaica, Puerto Rico) și <b>Antilele Mici</b> înconjoară Marea Caraibilor.' },
+    { an: 'Strâmtori', era: 'azi', c: AM, puncte: [[-168.5, 65.8, 'Str. Bering'], [-64, -58.6, 'Str. Drake'], [-70.5, -53.6, 'Str. Magellan']],
+      text: '<b>Strâmtoarea Bering</b> desparte America de Nord de Asia. <b>Strâmtoarea Drake</b> desparte America de Sud de Antarctica; între Țara de Foc și continent e <b>Strâmtoarea Magellan</b>.' },
+  ],
+  info: (id) => fisa(id),
+  provocari: [
+    { cadru: 0, q: 'Atinge cea mai mare insulă de pe Glob, care aparține geografic Americii de Nord.', ok: ['groenlanda'], e: 'Groenlanda, aproape 2,2 milioane km².' },
+    { cadru: 1, q: 'Atinge un stat sud-american traversat de Ecuator.', ok: ['ecuador', 'columbia', 'brazilia'], e: 'Ecuatorul trece prin Ecuador, Columbia și Brazilia.' },
+    { cadru: 2, q: 'Atinge statul în care se află Capul Froward, punctul extrem sudic al Americii de Sud.', ok: ['chile'], e: 'Capul Froward e în Chile.' },
+    { cadru: 2, q: 'Atinge statul în care se află Capul Pariñas, punctul extrem vestic al Americii de Sud.', ok: ['peru'], e: 'Capul Pariñas e în Peru.' },
+    { cadru: 3, q: 'Atinge cea mai mare insulă din Antilele Mari.', ok: ['cuba'], e: 'Cuba.' },
+    { cadru: 3, q: 'Atinge statul din America Centrală istmică de la capătul sudic al istmului.', ok: ['panama'], e: 'Istmul Panama e în statul Panama.' },
+  ],
+});
+</script>

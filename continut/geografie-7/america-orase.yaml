@@ -1,0 +1,154 @@
+slug: america-orase
+titlu: "Forme de aglomerare urbană în America"
+eticheta: "Geografie · Unitatea 3 · Lecția 7"
+intrebare: "Cum arată un oraș care a crescut atât de repede, încât lângă zgârie-nori apar cartiere fără apă curentă?"
+intro: "Afli cum arată orașele americane, de ce ele sunt printre cele mai numeroase din lume, ce sunt metropolele, ariile metropolitane și megalopolisurile și ce sunt favelele."
+durata: cam 25 de minute
+descriere: "Aglomerările urbane din America – geografie clasa a VII-a: orașe tablă de șah, zgârie-nori, metropole, megaorașe, arii metropolitane, megalopolisuri (Boswash, Chipitts, San-San) și favelas."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Siluetă de zgârie-nori și, în fața lor, rânduri de case mici și strânse">
+  <g fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="3"><rect x="40" y="110" width="50" height="190"/><rect x="100" y="60" width="60" height="240"/><rect x="170" y="140" width="45" height="160"/><rect x="225" y="90" width="55" height="210"/><rect x="290" y="150" width="60" height="150"/></g>
+  <g fill="#ffd166" stroke="#fff" stroke-width="2"><rect x="30" y="300" width="40" height="30"/><rect x="75" y="310" width="40" height="30"/><rect x="120" y="300" width="40" height="30"/><rect x="165" y="315" width="40" height="30"/><rect x="215" y="300" width="40" height="30"/><rect x="262" y="312" width="40" height="30"/><rect x="310" y="300" width="40" height="30"/></g>
+  <text x="30" y="385" fill="#fff" font-size="20" font-weight="700">două fețe ale aceluiași oraș</text>
+  </svg>
+ghiceste:
+  intrebare: "Ce parte din populația Americii trăiește în orașe?"
+  variante: "a) cam jumătate · b) mai mult de 4 din 5 oameni · c) cam un sfert"
+  raspuns: |
+    **b) Mai mult de 4 din 5.** În America de Nord, 83% dintre oameni trăiesc la oraș, iar în America Centrală și de Sud, 81%. E cel mai mare grad de urbanizare de pe Glob.
+laborator_start: harta
+sectiuni:
+- id: fizionomie
+  titlu: "Cum arată orașele americane"
+  toc: Fizionomia
+  md: |
+    [[lab harta]]
+
+    Rețeaua de orașe a fost creată de **coloniști europeni**, deci orașele sunt în general **noi**. Imensitatea teritoriului, varietatea condițiilor naturale și industrializarea au dus la orașe foarte diferite.
+
+    :::cards
+    **Orașe „tablă de șah”** (rectangulare): construite pe terenuri orizontale, au străzi paralele și perpendiculare, care se taie în unghiuri drepte. Avantaj: orientare ușoară. Dezavantaj: trafic aglomerat pe străzile principale.
+    **Zgârie-nori**: supraaglomerarea a dus la clădiri foarte înalte, ordonate după rețeaua stradală. Modelul a fost preluat de multe metropole din lume. Avantaj: folosești bine terenul scump; dezavantaj: umbră și aglomerație.
+    :::
+
+    :::curios Pentru curioși: primul zgârie-nori
+    Se spune că **Chicago** a avut prima clădire-gigant cu structură de oțel (Home Insurance Building, 1885).
+    :::
+
+    [[mini]]
+- id: urbanizare
+  titlu: "Urbanizarea și marile orașe"
+  toc: Urbanizarea
+  md: |
+    Americile au **cel mai mare grad de urbanizare** de pe Glob: **83%** din populația Americii de Nord și **81%** din cea a Americii Centrale și de Sud trăiesc în orașe. Creșterea demografică și migrația oamenilor de la sat la oraș au făcut să apară **metropole** (orașe cu peste **1 milion** de locuitori); cele cu peste **10 milioane** sunt **megaorașe**.
+
+    Exemple: **Mexico City** (peste 22 milioane în aglomerație, al doilea oraș american după **São Paulo**), **New York**, **Los Angeles**, **Buenos Aires** (peste 15 milioane; locuitorii se numesc **porteños**, „oamenii din port”) și **Rio de Janeiro**. În America Centrală sunt puține metropole, cu sub 5 milioane de locuitori.
+
+    **De ce sunt mai multe megaorașe în America de Sud?** O explicație: în America de Nord, întinderi mari sunt reci sau muntoase și puțin locuite, iar populația e răspândită în foarte multe orașe de mărime medie. În America de Sud, oamenii s-au adunat în câteva mari orașe de pe litoral. Cele mai multe metropole din ambele continente sunt pe **litoralul atlantic**: porturile coloniale, legate de Europa, au crescut primele.
+
+    Metropolele au o influență mare în jur (atrag forță de muncă, mărfuri). Așa apar **arii metropolitane**, de pildă în jurul **Bostonului**: orașele și satele din jur se dezvoltă odată cu metropola, iar diferențele față de ea scad.
+
+    [[mini]]
+- id: megalopolis
+  titlu: "Megalopolisurile"
+  toc: Megalopolis
+  md: |
+    Urbanizarea continuă să aducă orașele tot mai aproape, până când formează structuri uriașe, **megalopolisuri**:
+
+    :::cards
+    **Boswash**: între **Boston** și **Washington** (cu New York, Philadelphia, Baltimore), pe litoralul atlantic al SUA; cel mai vechi megalopolis din lume.
+    **Chipitts** (al Marilor Lacuri): **Chicago**, **Detroit**, **Toronto**, **Cleveland**, **Pittsburgh**; SUA și Canada.
+    **San-San** (californian): între **San Francisco**, **Los Angeles** și **San Diego**, pe litoralul pacific.
+    **Brazilian**: în jurul orașelor **São Paulo**, **Rio de Janeiro** și **Belo Horizonte**.
+    **Marele Buenos Aires**: în curs de formare, în jurul capitalei Argentinei.
+    :::
+
+    Boswash are cam 139 000 km² (puțin peste jumătate din suprafața României) și circa 60 de milioane de locuitori (de aproape trei ori populația României).
+
+    :::sortare În ce megalopolis se află orașul?
+    cutii: Boswash | Chipitts | San-San | Brazilian
+    - Boston | 1 | Capătul nordic al Boswash.
+    - New York | 1 | Cea mai populată metropolă din Boswash.
+    - Philadelphia | 1 | Între New York și Washington.
+    - Washington | 1 | Capitala SUA, capătul sudic.
+    - Chicago | 2 | Mare centru industrial, pe Lacul Michigan.
+    - Detroit | 2 | Oraș industrial din Marile Lacuri.
+    - Toronto | 2 | Cel mai mare oraș canadian din Chipitts.
+    - Pittsburgh | 2 | Oraș din partea de est a Chipitts.
+    - San Francisco | 3 | Capătul nordic al San-San.
+    - Los Angeles | 3 | A doua metropolă a SUA.
+    - San Diego | 3 | Capătul sudic al San-San.
+    - São Paulo | 4 | Cel mai mare oraș din America.
+    - Rio de Janeiro | 4 | Fostă capitală a Braziliei.
+    - Belo Horizonte | 4 | Al treilea pol al „triunghiului economic”.
+    :::
+
+    :::rezolvat Exemplu rezolvat: densitatea megalopolisului Boswash
+    Boswash are circa 60 de milioane de locuitori pe 139 000 km². Care e densitatea medie, rotunjită la zeci?
+    - Densitatea = populația : suprafața.
+    - 60 000 000 : 139 000 ≈ 431,7.
+    - Rotunjit la zeci: **430 loc./km²**.
+    :::
+
+    :::randul Rândul tău: un oraș dens
+    Un oraș are 1 200 000 de locuitori pe 300 km². Care e densitatea medie?
+    raspuns: 4000 | loc./km²
+    indiciu: Împarte populația la suprafață.
+    rezolvare: 1 200 000 : 300 = **4 000 loc./km²**.
+    :::
+
+    [[mini]]
+- id: favelas
+  titlu: "Cartierele sărăciei"
+  toc: Favelele
+  md: |
+    Creșterea populației din secolul XX a dus, la marginea metropolelor, la **mahalale** („cartierele sărăciei”). În Brazilia se numesc **favelas** (Rocinha, din Rio de Janeiro, e una dintre cele mai mari), iar în Venezuela, Peru, Chile sau Salvador, **barrios** sau **barriadas**. Locuințele n-au deseori electricitate, canalizare sau apă curentă. Sărăcia, lipsa locurilor de muncă și a școlilor fac ca aici violența și abandonul școlar să fie mai frecvente: de aceea oamenii și statele caută soluții (școli, drumuri, apă, locuri de muncă).
+
+    Contrastul dintre cartierele moderne și cele sărace e o problemă a multor orașe din America Latină.
+
+    [[mini]]
+pe_scurt:
+- "Orașele sunt **noi**, create de coloniști; cele nord-americane sunt **„tablă de șah”** și au **zgârie-nori**."
+- "America are cel mai mare grad de **urbanizare** de pe Glob: **83%** (Nord) și **81%** (Centrală și Sud)."
+- "**Metropola** are peste 1 milion de locuitori; megaorașele depășesc 10 milioane (**Mexico City**, **São Paulo**, **Buenos Aires**)."
+- "În jurul metropolelor apar **arii metropolitane**, apoi **megalopolisuri**: **Boswash**, **Chipitts**, **San-San**, **Brazilian**."
+- "Majoritatea metropolelor sunt pe **litoralul atlantic**."
+- "La marginea marilor orașe apar **favelas** (Brazilia) și **barrios** (Venezuela, Peru)."
+greseli:
+- ["Megalopolisul Brazilian cuprinde orașul San Diego.", "Cuprinde São Paulo, Rio de Janeiro și Belo Horizonte; San Diego e în San-San."]
+- ["Americile au un grad redus de urbanizare.", "Au cel mai mare grad de urbanizare de pe Glob."]
+- ["Metropola e orice oraș mare.", "Metropola are peste 1 milion de locuitori; la peste 10 milioane e megaoraș."]
+- ["Favelas sunt cartiere elegante din Rio.", "Sunt mahalale, cartiere sărace, la marginea marilor orașe."]
+glosar:
+- [urbanizare, "creșterea numărului și a ponderii orașelor și a locuitorilor lor"]
+- [metropolă, "oraș mare, cu peste 1 milion de locuitori"]
+- [aria metropolitană, "metropola și așezările din jur, dezvoltate odată cu ea"]
+- [megalopolis, "structură urbană uriașă, formată din mai multe metropole apropiate"]
+- [zgârie-nori, "clădire foarte înaltă"]
+- [favelas, "mahalale din Brazilia"]
+- [oraș tablă de șah, "oraș cu străzi care se taie în unghiuri drepte"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 3, Lecția 7."
+- "[Megalopolis](https://en.wikipedia.org/wiki/Megalopolis_(city_type)) (Wikipedia): termenul și exemplele."
+- "[Northeast megalopolis](https://en.wikipedia.org/wiki/Northeast_megalopolis) (Wikipedia): Boswash, Boston–Washington."
+- "[World Urbanization Prospects](https://population.un.org/wup/) (ONU): populațiile marilor orașe, valori aproximative."
+- "[Home Insurance Building](https://en.wikipedia.org/wiki/Home_Insurance_Building) (Wikipedia): Chicago, 1885."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [america-diversitate.html, "Lecția anterioară: Diversitatea umană"]
+- [america-economia.html, "Lecția următoare: Diferențieri economice"]
+intrebari:
+- {"id": "g7a-m1", "at": "fizionomie", "sec": "fizionomie", "t": "mcq", "q": "Cum sunt numite orașele cu străzi care se taie în unghiuri drepte?", "o": ["orașe tablă de șah", "orașe-satelit, lângă orașele mari", "orașe lineare, de-a lungul unui drum"], "a": 0, "e": "Rețeaua geometrică seamănă cu o tablă de șah."}
+- {id: "g7a-m2", at: fizionomie, sec: fizionomie, t: tf, q: "Orașele americane sunt în general foarte vechi, create în antichitate.", a: false, e: "Fals: majoritatea au fost create de coloniști europeni."}
+- {"id": "g7a-m3", "at": "urbanizare", "sec": "urbanizare", "t": "mcq", "q": "Cum se numește un oraș cu peste 1 milion de locuitori?", "o": ["metropolă", "megalopolis", "mahala"], "a": 0, "e": "Megalopolisul e o structură formată din mai multe metropole."}
+- {id: "g7a-m4", at: urbanizare, sec: urbanizare, t: tf, q: "Cele mai multe metropole americane sunt pe litoralul atlantic.", a: true, e: "Porturile coloniale legate de Europa au crescut primele."}
+- {"id": "g7a-m5", "at": "megalopolis", "sec": "megalopolis", "t": "mcq", "q": "Între ce orașe se desfășoară Boswash?", "o": ["San Francisco și San Diego", "Boston și Washington", "Chicago și Pittsburgh"], "a": 1, "e": "Numele vine din Boston + Washington."}
+- {"id": "g7a-m6", "at": "favelas", "sec": "favelas", "t": "mcq", "q": "Cum se numesc mahalalele din Brazilia?", "o": ["barrios", "favelas", "barriadas"], "a": 1, "e": "Barrios și barriadas se folosesc în Venezuela, Peru, Chile."}
+- {"id": "g7a-1", "at": "final", "sec": "urbanizare", "t": "mcq", "q": "Care e gradul de urbanizare al Americii față de restul lumii?", "o": ["cel mai mic de pe Glob", "egal cu al Africii, deci foarte mic", "egal cu al Asiei, la mijloc", "cel mai mare de pe Glob"], "a": 3, "e": "83% în America de Nord, 81% în America Centrală și de Sud."}
+- {id: "g7a-2", at: final, sec: urbanizare, t: fill, q: "Cel mai mare oraș din America de Sud, cu peste 20 de milioane, este ___, iar capitala Argentinei e ___.", a: ["São Paulo", "Buenos Aires"], o: ["São Paulo", "Rio de Janeiro", "Buenos Aires", "Lima"], e: "Locuitorii Buenos Aires-ului se numesc porteños."}
+- {id: "g7a-3", at: final, sec: megalopolis, t: match, q: "Potrivește orașul cu megalopolisul.", pairs: [["New York", "Boswash"], ["Chicago", "Chipitts"], ["Los Angeles", "San-San"], ["Rio de Janeiro", "Brazilian"]], e: "Cele patru megalopolisuri din manual."}
+- {id: "g7a-4", at: final, sec: megalopolis, t: tf, q: "Boswash e cel mai vechi megalopolis din lume și se află pe litoralul pacific.", a: false, e: "Fals: e pe litoralul atlantic al SUA."}
+- {"id": "g7a-5", "at": "final", "sec": "megalopolis", "t": "mcq", "q": "Cum se numește megalopolisul în curs de formare din Argentina?", "o": ["Marele Buenos Aires", "San-San, pe coasta pacifică", "Chipitts, în jurul Marilor Lacuri", "Boswash, pe coasta atlantică"], "a": 0, "e": "În jurul capitalei Argentinei."}
+- {id: "g7a-6", at: final, sec: megalopolis, t: num, q: "Un oraș are 900 000 de locuitori pe 300 km². Care e densitatea medie, în loc./km²?", a: 3000, e: "900 000 : 300 = 3 000."}
+- {"id": "g7a-7", "at": "final", "sec": "favelas", "t": "mcq", "q": "Ce lipsește adesea locuințelor din favelas?", "o": ["acoperișul, mereu din tablă", "ușile, mereu lipsă", "electricitatea, canalizarea și apa curentă", "ferestrele, mereu lipsă"], "a": 2, "e": "De aceea condițiile de viață sunt grele."}
+- {id: "g7a-8", at: final, sec: urbanizare, t: tf, q: "Ariile metropolitane apar când localitățile din jurul unei metropole se dezvoltă odată cu ea.", a: true, e: "Exemplu: aria din jurul Bostonului."}

@@ -1,0 +1,146 @@
+slug: brazilia
+titlu: "Studiu de caz: Brazilia"
+eticheta: "Geografie · Unitatea 3 · Studiu de caz"
+intrebare: "Cum arată o țară în care Ecuatorul și un tropic trec amândouă prin același teritoriu, iar capitala a fost construită de la zero?"
+intro: "Descoperi fișa de identitate a Braziliei: relieful, clima, apele, vegetația, oamenii, orașele și economia, cu o hartă pe care o explorezi."
+durata: cam 30 de minute
+descriere: "Brazilia – studiu de caz, geografie clasa a VII-a: relief, climă, Amazon, selvas, populație, São Paulo, Rio de Janeiro, Brasília, favelas, economie."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Conturul simplificat al Braziliei, cu o linie roșie la Ecuator și una punctată la Tropicul Capricornului">
+  <path d="M110 50L190 40L250 80L330 120L350 190L300 250L270 330L220 370L190 320L150 260L100 220L60 150L80 90Z" fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M30 95H370" stroke="#ffd166" stroke-width="4"/>
+  <path d="M30 285H370" stroke="#ffd166" stroke-width="4" stroke-dasharray="12 8"/>
+  <text x="40" y="85" fill="#fff" font-size="20" font-weight="700">Ecuator</text>
+  <text x="40" y="275" fill="#fff" font-size="20" font-weight="700">Tropic</text>
+  </svg>
+ghiceste:
+  intrebare: "În ce limbă oficială se vorbește în Brazilia, cea mai mare țară a Americii de Sud?"
+  variante: "a) spaniolă, ca în restul Americii de Sud · b) engleză · c) portugheză"
+  raspuns: |
+    **c) Portugheză.** Brazilia a fost colonie portugheză, singura din America, de aceea e și azi cea mai mare țară vorbitoare de portugheză din lume.
+laborator_start: harta
+sectiuni:
+- id: natural
+  titlu: "Fișa de identitate și cadrul natural"
+  toc: Cadrul natural
+  md: |
+    [[lab harta]]
+
+    :::cards
+    **Suprafață**: 8 514 877 km² (locul 5 în lume, locul 3 în America)
+    **Populație**: 216 milioane (estimare ONU 2023, după manual)
+    **Capitala**: Brasília
+    **Guvernare**: republică prezidențială
+    **Moneda**: realul
+    :::
+
+    Brazilia e în partea central-estică a Americii de Sud, cu o deschidere foarte largă la **Atlantic**. Are granițe cu aproape toate celelalte state sud-americane, **mai puțin Chile și Ecuador**.
+
+    **Relieful**: altitudini în general mici (aproape două treimi sub 300 m). O câmpie întinsă, **Câmpia Amazonului**, înconjurată de podișuri: **Podișul Guyanelor** (la nord), **Podișul Brazilian** (la sud) și **Podișul Mato Grosso**. Spre est și sud-est sunt lanțuri numite **serra** (de exemplu **Serra do Mar**).
+
+    **Clima**: țara e traversată de **Ecuator** și de **Tropicul Capricornului**; clima e **caldă**: **ecuatorială** în Amazonia, **subecuatorială** și **tropicală** (cu un anotimp ploios și unul uscat) în cea mai mare parte, **temperată** doar în extremitatea sudică.
+
+    **Apele**: **Amazonul** și afluenții săi, **São Francisco**, **Paraná**, **Tocantins**; multe sunt navigabile și au potențial hidroenergetic.
+
+    **Vegetația**: **pădurea ecuatorială** (selvas), **savane** cu aspecte diferite (campos în Mato Grosso, caatinga în nord-est). Există parcuri naționale mari, ca Amazonia și Araguaia.
+
+    :::sci Ce știe știința azi: cifre actualizate
+    Manualul dă o populație de 216 milioane (estimare) și Pico da Neblina cu 3 014 m. Recensământul din **2022** a numărat **203,1 milioane** de locuitori, iar măsurătorile mai noi dau Pico da Neblina cam **2 995 m**. La test folosește valorile din manual.
+    :::
+
+    :::rezolvat Exemplu rezolvat: densitatea medie a Braziliei
+    Conform recensământului din 2022, Brazilia are 203,1 milioane de locuitori pe 8,51 milioane km². Care e densitatea medie, rotunjită la întreg?
+    - Densitatea = populația : suprafața.
+    - 203,1 : 8,51 ≈ 23,9.
+    - Rotunjit: **24 loc./km²**, deci mică, deși țara e populată: teritoriul e uriaș și Amazonia e aproape nelocuită.
+    :::
+
+    :::randul Rândul tău: populația urbană
+    Aproximativ 87% dintre brazilieni trăiesc în orașe. Dacă țara are 200 de milioane de locuitori, câte milioane trăiesc în orașe?
+    raspuns: 174 | milioane
+    indiciu: Calculezi 87% din 200 de milioane.
+    rezolvare: 200 × 0,87 = **174 de milioane**.
+    :::
+
+    [[mini]]
+- id: oameni
+  titlu: "Oamenii și orașele"
+  toc: Oamenii
+  md: |
+    Brazilia e **cea mai populată țară din America de Sud**. A fost colonie **portugheză**: au venit portughezi, apoi africani aduși ca sclavi, mai târziu italieni, spanioli, germani și asiatici. Rezultatul e un **mozaic** etnic: albi, mulatri, metiși, negri, plus amerindieni (peste 300 de triburi, circa 0,83% din populație, mai ales în pădurea amazoniană). **Limba oficială** e **portugheza** (se vorbesc peste 250 de limbi). Majoritatea sunt creștini, mai ales **catolici**: Brazilia are cel mai mare număr de catolici din lume. Are și cea mai mare populație de origine italiană din afara Italiei și cea mai mare populație japoneză din afara Japoniei.
+
+    Peste **87%** din populație trăiește în orașe. **São Paulo** e cel mai mare oraș al Americii de Sud (peste 20 de milioane în aglomerație), centru industrial, financiar și piață mondială a cafelei. **Rio de Janeiro** (circa 13,7 milioane în aglomerație) e celebru pentru Carnaval, statuia lui Iisus de pe Corcovado și plaje (Copacabana, Ipanema). **Belo Horizonte** completează „triunghiul economic”, **megalopolisul brazilian**.
+
+    **Brasília**, actuala capitală, e un oraș **nou**, construit în secolul XX în interiorul Podișului Brazilian, pe malul unui lac artificial (Paranoá), ca să aducă oameni și activități într-o regiune mai puțin populată. Rio a fost capitală până în 1960.
+
+    Contrastul: lângă centrele moderne sunt **favelas**, cartiere sărace suprapopulate.
+
+    :::sortare Ce oraș brazilian e descris?
+    cutii: São Paulo | Rio de Janeiro | Brasília
+    - cel mai mare oraș din America de Sud | 1 | Peste 20 de milioane în aglomerație.
+    - piață mondială a cafelei | 1 | Centru financiar și industrial.
+    - Carnavalul și plaja Copacabana | 2 | Oraș turistic celebru.
+    - statuia lui Iisus de pe Corcovado | 2 | Simbol al orașului.
+    - capitala actuală | 3 | Construită în secolul XX, în interior.
+    - oraș nou, lângă lacul Paranoá | 3 | Lac antropic.
+    - fostă capitală, până în 1960 | 2 | Rio a fost capitala până atunci.
+    :::
+
+    [[mini]]
+- id: economie
+  titlu: "Economia"
+  toc: Economia
+  md: |
+    Brazilia are **resurse naturale enorme**: minereu de fier, mangan, nichel, bauxită, petrol, păduri. Este cea mai mare putere economică a **Americii Latine**. E mare producător și exportator mondial de minereu de fier, lemn, zahăr, cacao și **soia (locul 1 în lume)**, producător important de porumb, bumbac și carne. Serviciile se modernizează: drumuri, căi ferate, porturi și turism.
+
+    **Cascadele Iguaçu** (la granița cu Argentina) sunt simbolul natural al Americii de Sud; sunt mai înalte decât Niagara și au două căderi principale, „Căderea Potcoavei” (Argentina) și „Gura Diavolului” (Brazilia).
+
+    :::ro În România: și noi cultivăm soia
+    Și România cultivă soia, dar pe suprafețe mult mai mici. În schimb avem, ca Brazilia, resurse variate: petrol și gaze, sare (Salina Turda) și păduri întinse în Carpați.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Brazilia: **8,5 mil. km²**, **republică prezidențială**, capitala **Brasília**, moneda **real**."
+- "Relief: **Câmpia Amazonului** și podișuri (**Guyanelor**, **Brazilian**, **Mato Grosso**); lanțuri „serra” spre est."
+- "Climă **caldă**: ecuatorială, subecuatorială, tropicală; vegetație: **selvas**, **savane** (campos, caatinga)."
+- "Limba oficială **portugheza**; populație de **mozaic etnic**; peste **87%** urbană; **favelas**."
+- "**São Paulo**, **Rio de Janeiro**, **Belo Horizonte** formează megalopolisul brazilian; capitala **Brasília** e un oraș nou."
+- "Mare putere economică a Americii Latine; **soia** (locul 1 mondial), minereu de fier, zahăr."
+greseli:
+- ["Capitala Braziliei e Rio de Janeiro.", "Capitala e Brasília; Rio a fost capitală până în 1960."]
+- ["În Brazilia se vorbește spaniola.", "Limba oficială e portugheza."]
+- ["Brazilia are granițe cu toate statele sud-americane.", "Nu are granițe cu Chile și Ecuador."]
+- ["Brazilia are o densitate mare a populației.", "Are o densitate medie mică, de circa 24 loc./km²."]
+glosar:
+- [serra, "lanț muntos, în portugheză"]
+- [caatinga, "savană uscată din nord-estul Braziliei"]
+- [campos, "savană din Podișul Brazilian și Mato Grosso"]
+- [mulatru, "persoană născută din părinți albi și negri"]
+- [favelas, "mahalale din marile orașe braziliene"]
+- [real, "moneda Braziliei"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 3, Studiu de caz: Brazilia."
+- "[Censo 2022](https://agenciadenoticias.ibge.gov.br/en/agencia-news/37245-between-2010-and-2022-brazilian-population-grows-6-5-reaches-203-1-million.html) (IBGE): populația Braziliei, 203,1 milioane."
+- "[Pico da Neblina](https://en.wikipedia.org/wiki/Pico_da_Neblina) (Wikipedia): cel mai înalt vârf, aproximativ 2 995 m."
+- "[Brasília](https://www.britannica.com/place/Brasilia) (Britannica): capitală construită în anii 1950–1960."
+- "[Iguazú Falls](https://en.wikipedia.org/wiki/Iguazu_Falls) (Wikipedia): cascade la granița Brazilia–Argentina."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [statele-unite.html, "Studiul de caz anterior: Statele Unite"]
+- [america-recapitulare.html, "Recapitularea unității"]
+intrebari:
+- {"id": "gbr-m1", "at": "natural", "sec": "natural", "t": "mcq", "q": "Cu ce state sud-americane NU se învecinează Brazilia?", "o": ["Chile și Ecuador", "Argentina și Uruguay", "Peru și Bolivia"], "a": 0, "e": "Cu toate celelalte are graniță."}
+- {id: "gbr-m2", at: natural, sec: natural, t: tf, q: "Câmpia Amazonului e înconjurată de podișuri în Brazilia.", a: true, e: "Guyanelor, Brazilian, Mato Grosso."}
+- {"id": "gbr-m3", "at": "natural", "sec": "natural", "t": "mcq", "q": "Cum se numește savana uscată din nord-estul Braziliei?", "o": ["pampas, din Argentina", "caatinga", "prerie, din America de Nord"], "a": 1, "e": "Campos e savana din Mato Grosso."}
+- {"id": "gbr-m4", "at": "oameni", "sec": "oameni", "t": "mcq", "q": "Care e cel mai mare oraș din America de Sud?", "o": ["Rio de Janeiro", "São Paulo", "Brasília"], "a": 1, "e": "Peste 20 de milioane în aglomerație."}
+- {id: "gbr-m5", at: oameni, sec: oameni, t: tf, q: "Capitala Braziliei e Rio de Janeiro.", a: false, e: "E Brasília, din 1960."}
+- {"id": "gbr-m6", "at": "economie", "sec": "economie", "t": "mcq", "q": "La ce produs ocupă Brazilia locul 1 în lume?", "o": ["soia", "cafea de munte", "lână"], "a": 0, "e": "Soia."}
+- {"id": "gbr-1", "at": "final", "sec": "natural", "t": "mcq", "q": "Ce formă de relief ocupă o mare parte din nordul Braziliei?", "o": ["Câmpia Amazonului", "Podișul Patagoniei", "Munții Anzi", "Altiplano"], "a": 0, "e": "Câmpia Amazonului, cu selvasul."}
+- {id: "gbr-2", at: final, sec: natural, t: fill, q: "Brazilia e traversată de Ecuator și de Tropicul ___; în Amazonia clima e ___.", a: ["Capricornului", "ecuatorială"], o: ["Capricornului", "Racului", "ecuatorială", "temperată"], e: "Climă caldă în cea mai mare parte."}
+- {id: "gbr-3", at: final, sec: natural, t: num, q: "O țară are 100 de milioane de locuitori pe 5 milioane km². Care e densitatea medie, în loc./km²?", a: 20, e: "100 : 5 = 20."}
+- {"id": "gbr-4", "at": "final", "sec": "oameni", "t": "mcq", "q": "Ce limbă oficială are Brazilia?", "o": ["spaniola, ca în restul Americii de Sud", "engleza, ca în Guyana", "portugheza", "franceza, ca în Guyana Franceză"], "a": 2, "e": "A fost colonie portugheză."}
+- {id: "gbr-5", at: final, sec: oameni, t: match, q: "Potrivește orașul cu descrierea.", pairs: [["São Paulo", "cel mai mare oraș, piață a cafelei"], ["Rio de Janeiro", "Carnaval și Corcovado"], ["Brasília", "capitala, oraș nou"]], e: "Cele trei orașe mari din manual."}
+- {id: "gbr-6", at: final, sec: oameni, t: tf, q: "Brazilia are cel mai mare număr de catolici din lume.", a: true, e: "Majoritatea brazilienilor sunt creștini catolici."}
+- {"id": "gbr-7", "at": "final", "sec": "economie", "t": "mcq", "q": "Cum se numesc mahalalele din Brazilia?", "o": ["barrios", "barriadas", "favelas", "salare"], "a": 2, "e": "Barrios și barriadas sunt în alte țări."}
+- {id: "gbr-8", at: final, sec: economie, t: tf, q: "Brazilia e cea mai mare putere economică a Americii Latine.", a: true, e: "Cu enorme resurse naturale."}
