@@ -1,0 +1,143 @@
+# Banca testelor recapitulative pentru Istorie 7, Unitatea 1 (Lumea la sfârșitul sec. XIX și începutul sec. XX). Model: continut/MODEL-teste.yaml
+# Id-urile (prefix ri1-, ca să nu se ciocnească cu r1-/rc1- de la biologie și chimie) nu se schimbă niciodată.
+# Tipurile urmează testul „Evaluare 1” din manual (alegere, ordine cronologică, sursă, situație-problemă), rescrise.
+unitate: 1
+timp: 30
+nr_teste: 10
+intrebari:
+
+# ---------- I. Alege varianta corectă (mcq) ----------
+- {id: ri1-a01, t: mcq, lectie: marile-aliante, sec: europa, q: "O trăsătură definitorie a relațiilor internaționale de la sfârșitul secolului al XIX-lea a fost:", o: ["formarea alianțelor politico-militare", "dispariția armatelor", "desființarea granițelor", "unirea Europei într-un singur stat"], a: 0, e: "Ele au dus la două blocuri militare."}
+- {id: ri1-a02, t: mcq, lectie: marile-aliante, sec: centrale, q: "Alianța Celor Trei Împărați (1873) a avut un caracter:", o: ["defensiv", "ofensiv", "pacifist", "colonial"], a: 0, e: "Statele se înțelegeau dacă erau amenințate."}
+- {id: ri1-a03, t: mcq, lectie: marile-aliante, sec: centrale, q: "Care stat a aderat în 1882 la alianța dintre Germania și Austro-Ungaria?", o: ["Italia", "Franța", "Rusia", "Marea Britanie"], a: 0, e: "Așa a apărut Tripla Alianță."}
+- {id: ri1-a04, t: mcq, lectie: marile-aliante, sec: antanta, q: "Antanta Cordială (1904) a fost încheiată între:", o: ["Marea Britanie și Franța", "Franța și Rusia", "Germania și Italia", "Rusia și Marea Britanie"], a: 0, e: "Rusia s-a alăturat în 1907."}
+- {id: ri1-a05, t: mcq, lectie: marile-aliante, sec: personalitati, q: "Cine a pus bazele Triplei Alianțe?", o: ["Otto von Bismarck", "Théophile Delcassé", "Georges Clemenceau", "Woodrow Wilson"], a: 0, e: "Delcassé a încheiat Antanta Cordială."}
+- {id: ri1-a06, t: mcq, lectie: primul-razboi, sec: izbucnire, q: "Pretextul izbucnirii Primului Război Mondial a fost:", o: ["asasinarea moștenitorului Austro-Ungariei la Sarajevo", "bombardarea portului Pearl Harbor", "ocuparea Cehiei", "Pactul Ribbentrop-Molotov"], a: 0, e: "La 28 iunie 1914."}
+- {id: ri1-a07, t: mcq, lectie: primul-razboi, sec: aliante, q: "Care stat s-a alăturat Puterilor Centrale în anul 1915?", o: ["Bulgaria", "România", "Italia", "SUA"], a: 0, e: "Imperiul Otoman în 1914."}
+- {id: ri1-a08, t: mcq, lectie: primul-razboi, sec: fronturi, q: "Care dintre aceste fronturi a fost principal?", o: ["frontul de Vest", "frontul balcanic", "frontul din Italia", "Orientul Apropiat"], a: 0, e: "Celelalte au fost secundare."}
+- {id: ri1-a09, t: mcq, lectie: primul-razboi, sec: fronturi, q: "Bătălia de la Verdun (1916) a fost un război:", o: ["de uzură", "ofensiv de scurtă durată", "naval", "aerian"], a: 0, e: "Marna și Tannenberg au fost ofensive."}
+- {id: ri1-a10, t: mcq, lectie: primul-razboi, sec: sfarsit, q: "Germania a semnat armistițiul la:", o: ["11 noiembrie 1918", "28 iunie 1914", "1 septembrie 1939", "18 ianuarie 1919"], a: 0, e: "Ultima dintre Puterile Centrale."}
+- {id: ri1-a11, t: mcq, lectie: armament-victime, sec: arme, q: "Tancurile au fost folosite pentru prima dată pe frontul de la:", o: ["Somme", "Marna", "Tannenberg", "Mărășești"], a: 0, e: "În septembrie 1916, de britanici."}
+- {id: ri1-a12, t: mcq, lectie: armament-victime, sec: arme, q: "„Războiul submarin fără restricții” a fost decretat de:", o: ["Germania", "Franța", "Marea Britanie", "Italia"], a: 0, e: "În 1917, cu aproape 150 de submarine."}
+- {id: ri1-a13, t: mcq, lectie: armament-victime, sec: victime, q: "Care țară a avut cele mai multe victime (9,1 milioane), după tabel?", o: ["Rusia", "Franța", "Germania", "Marea Britanie"], a: 0, e: "A mobilizat 12 milioane."}
+- {id: ri1-a14, t: mcq, lectie: viata-in-transee, sec: transee, q: "Cum erau scrisorile soldaților de pe front?", o: ["cenzurate", "interzise", "livrate rapid și neschimbate", "scrise de generali"], a: 0, e: "Ca să nu afle cei de acasă calvarul."}
+- {id: ri1-a15, t: mcq, lectie: viata-in-transee, sec: acasa, q: "Care a fost cea mai amplă activitate a femeilor în război?", o: ["îngrijirea răniților, ca infirmiere", "comanda armatei", "conducerea guvernelor", "construirea de tancuri"], a: 0, e: "Pe câmpul de luptă sau în spatele frontului."}
+- {id: ri1-a16, t: mcq, lectie: romania-primul-razboi, sec: neutralitate, q: "Ce a hotărât Consiliul de Coroană de la Sinaia în august 1914?", o: ["neutralitatea", "războiul alături de Germania", "războiul alături de Antanta", "mobilizarea generală"], a: 0, e: "România a intrat în război abia în 1916."}
+- {id: ri1-a17, t: mcq, lectie: romania-primul-razboi, sec: razboi, q: "Capitala României a fost ocupată la:", o: ["6 decembrie 1916", "3 august 1914", "1 decembrie 1918", "7 mai 1918"], a: 0, e: "Guvernul s-a mutat la Iași."}
+- {id: ri1-a18, t: mcq, lectie: romania-primul-razboi, sec: victorii, q: "Cine a condus Armata a II-a la Mărăști?", o: ["Alexandru Averescu", "Henri Berthelot", "Ion I. C. Brătianu", "Ferdinand Foch"], a: 0, e: "Berthelot a condus Misiunea Militară Franceză."}
+- {id: ri1-a19, t: mcq, lectie: tratatele-de-pace, sec: conferinta, q: "Conferința de Pace a început la Paris la:", o: ["18 ianuarie 1919", "11 noiembrie 1918", "28 iunie 1919", "4 iunie 1920"], a: 0, e: "În 1919–1920."}
+- {id: ri1-a20, t: mcq, lectie: tratatele-de-pace, sec: tratate, q: "Tratatul de la Saint-Germain a fost semnat cu:", o: ["Austria", "Germania", "Ungaria", "Bulgaria"], a: 0, e: "10 septembrie 1919."}
+- {id: ri1-a21, t: mcq, lectie: tratatele-de-pace, sec: harta, q: "Organizația creată după război pentru menținerea păcii a fost:", o: ["Societatea Națiunilor", "Axa", "Antanta", "Pactul Tripartit"], a: 0, e: "SUA au refuzat să intre în ea."}
+- {id: ri1-a22, t: mcq, lectie: tratatele-de-pace, sec: romania-pace, q: "Cine a condus delegația României la Conferința de Pace?", o: ["Ion I. C. Brătianu", "Regina Maria", "Alexandru Averescu", "Carol I"], a: 0, e: "Regina Maria a făcut campanie pentru România Mare."}
+
+# ---------- II. Adevărat / Fals (tf) ----------
+- {id: ri1-b01, t: tf, lectie: marile-aliante, sec: antanta, q: "Antanta s-a format într-un singur an, 1907.", a: false, e: "Corect: s-a format în etape: 1892, 1904, 1907."}
+- {id: ri1-b02, t: tf, lectie: marile-aliante, sec: centrale, q: "Tripla Alianță se mai numește Puterile Centrale.", a: true, e: "Germania, Austro-Ungaria, Italia."}
+- {id: ri1-b03, t: tf, lectie: marile-aliante, sec: europa, q: "Formarea blocurilor militare a dus la scăderea cheltuielilor pentru armată.", a: false, e: "Corect: fondurile pentru armată au crescut (cursa înarmărilor)."}
+- {id: ri1-b04, t: tf, lectie: marile-aliante, sec: centrale, q: "În 1883, România a semnat în secret un tratat cu Puterile Centrale.", a: true, e: "Tratatul nu a fost ratificat de Parlament."}
+- {id: ri1-b05, t: tf, lectie: primul-razboi, sec: izbucnire, q: "România a intrat în război în 1914.", a: false, e: "Corect: a rămas neutră în 1914 și a intrat în 1916."}
+- {id: ri1-b06, t: tf, lectie: primul-razboi, sec: aliante, q: "Italia a trecut din Tripla Alianță în tabăra Antantei.", a: true, e: "În 1915."}
+- {id: ri1-b07, t: tf, lectie: primul-razboi, sec: sfarsit, q: "Bulgaria a capitulat înaintea Germaniei.", a: true, e: "Pe 29 septembrie 1918; Germania pe 11 noiembrie."}
+- {id: ri1-b08, t: tf, lectie: primul-razboi, sec: fronturi, q: "Frontul din Italia a fost un front principal.", a: false, e: "Corect: a fost un front secundar."}
+- {id: ri1-b09, t: tf, lectie: armament-victime, sec: arme, q: "Gazele toxice erau permise de legile internaționale.", a: false, e: "Corect: erau interzise, dar au fost folosite."}
+- {id: ri1-b10, t: tf, lectie: armament-victime, sec: arme, q: "Primele tancuri au fost o armă decisivă pe Somme.", a: false, e: "Corect: erau lente și se defectau, deci nu au fost decisive."}
+- {id: ri1-b11, t: tf, lectie: armament-victime, sec: victime, q: "În Puterile Centrale, Germania a avut cele mai mari pierderi, după tabelul din manual.", a: true, e: "7,1 milioane, față de 7 milioane la Austro-Ungaria."}
+- {id: ri1-b12, t: tf, lectie: viata-in-transee, sec: transee, q: "Mulți soldați din tranșee se îmbolnăveau din cauza lipsei de igienă și a paraziților.", a: true, e: "Boli fizice și psihice."}
+- {id: ri1-b13, t: tf, lectie: viata-in-transee, sec: acasa, q: "Femeile nu au avut niciun rol în economia de război.", a: false, e: "Corect: au lucrat în fabrici, spitale și gospodării."}
+- {id: ri1-b14, t: tf, lectie: romania-primul-razboi, sec: victorii, q: "Bătăliile de la Mărăști, Mărășești și Oituz au avut loc în vara anului 1917.", a: true, e: "Iulie–septembrie 1917."}
+- {id: ri1-b15, t: tf, lectie: tratatele-de-pace, sec: conferinta, q: "Statele învinse au fost invitate la negocierile de pace.", a: false, e: "Corect: nu au fost invitate."}
+- {id: ri1-b16, t: tf, lectie: tratatele-de-pace, sec: tratate, q: "Tratatul de la Trianon a fost semnat cu Ungaria.", a: true, e: "La 4 iunie 1920."}
+
+# ---------- III. Completează (fill) ----------
+- {id: ri1-c01, t: fill, lectie: marile-aliante, sec: antanta, q: "Antanta Cordială (1904) a fost încheiată între Franța și ___, iar în ___ s-a format Tripla Înțelegere.", a: [Marea Britanie, "1907"], o: [Marea Britanie, "1907", Germania, "1882"], e: "Cele două etape finale ale Antantei."}
+- {id: ri1-c02, t: fill, lectie: marile-aliante, sec: centrale, q: "Alianța Celor Trei Împărați a fost semnată în ___ de Rusia, Austro-Ungaria și ___.", a: ["1873", Germania], o: ["1873", Germania, "1914", Franța], e: "Prima alianță."}
+- {id: ri1-c03, t: fill, lectie: primul-razboi, sec: izbucnire, q: "Arhiducele ___ a fost asasinat la ___ la 28 iunie 1914.", a: [Franz Ferdinand, Sarajevo], o: [Franz Ferdinand, Sarajevo, Gavrilo Princip, Belgrad], e: "Ucigașul a fost Gavrilo Princip."}
+- {id: ri1-c04, t: fill, lectie: primul-razboi, sec: fronturi, q: "Bătălia de la ___ (1916) a fost un război de ___.", a: [Verdun, uzură], o: [Verdun, uzură, Marna, poziții], e: "La Marna, războiul a fost ofensiv."}
+- {id: ri1-c05, t: fill, lectie: armament-victime, sec: arme, q: "În 1917, Germania a decretat războiul ___ fără restricții, iar în aprilie au intrat în război ___.", a: [submarin, SUA], o: [submarin, SUA, aerian, Japonia], e: "6 aprilie 1917."}
+- {id: ri1-c06, t: fill, lectie: viata-in-transee, sec: transee, q: "Scrisorile soldaților erau ___ , iar cei care fugeau de pe front erau ___.", a: [cenzurate, dezertori], o: [cenzurate, dezertori, premiate, infirmieri], e: "Dezertarea era pedepsită de tribunalul militar."}
+- {id: ri1-c07, t: fill, lectie: romania-primul-razboi, sec: razboi, q: "România a intrat în război în ___ de partea ___, iar guvernul s-a retras la Iași.", a: ["1916", Antantei], o: ["1916", Antantei, "1914", Puterilor Centrale], e: "A intrat în august 1916."}
+- {id: ri1-c08, t: fill, lectie: tratatele-de-pace, sec: tratate, q: "Tratatul de la Versailles a fost semnat cu ___ în ___ 1919.", a: [Germania, iunie], o: [Germania, iunie, Austria, septembrie], e: "28 iunie 1919."}
+
+# ---------- IV. Asociere (match) ----------
+- {id: ri1-d01, t: match, lectie: marile-aliante, sec: antanta, q: "Asociază anul cu etapa alianței.", coloane: [Anul, Etapa], pairs: [["1873", Alianța Celor Trei Împărați], ["1882", Tripla Alianță], ["1904", Antanta Cordială], ["1907", Tripla Înțelegere]], extra: [Pactul Tripartit], e: "Pactul Tripartit este din 1940."}
+- {id: ri1-d02, t: match, lectie: primul-razboi, sec: aliante, q: "Asociază statul cu anul intrării lui în război.", coloane: [Statul, Anul], pairs: [[Japonia, "1914"], [Italia, "1915"], [România, "1916"], [SUA, "1917"]], extra: ["1920"], e: "Toate de partea Antantei."}
+- {id: ri1-d03, t: match, lectie: primul-razboi, sec: fronturi, q: "Asociază bătălia cu forma de luptă.", coloane: [Bătălia, Forma], pairs: [[Marna, război ofensiv], [Champagne, război de poziții], [Verdun, război de uzură]], extra: [război naval], e: "Marna: ofensivă; Champagne: tranșee; Verdun: uzură."}
+- {id: ri1-d04, t: match, lectie: armament-victime, sec: industrie, q: "Asociază anul cu inovația.", coloane: [Anul, Inovația], pairs: [["1891", prima centrală electrică], ["1897", razele X în medicină], ["1900", primul zeppelin], ["1908", mașina electrică de spălat]], extra: [telefonul], e: "Cronologia din studiul de caz."}
+- {id: ri1-d05, t: match, lectie: viata-in-transee, sec: transee, q: "Asociază termenul cu explicația.", coloane: [Termenul, Explicația], pairs: [[tranșee, șanț adânc al soldaților], [cenzură, controlul scrisorilor], [dezertare, fuga din armată], [frontul de acasă, efortul celor rămași acasă]], extra: [armistițiu], e: "Termenii din studiul de caz."}
+- {id: ri1-d06, t: match, lectie: romania-primul-razboi, sec: victorii, q: "Asociază personalitatea cu fapta ei.", coloane: [Personalitatea, Fapta], pairs: [[Alexandru Averescu, a condus Armata a II-a la Mărăști], [Henri Berthelot, a condus Misiunea Militară Franceză], [Regina Maria, „mama răniților”], [Carol I, tratatul secret din 1883]], extra: [a semnat Tratatul de la Versailles], e: "Tratatul cu Germania a fost semnat de delegațiile învingătorilor."}
+- {id: ri1-d07, t: match, lectie: tratatele-de-pace, sec: tratate, q: "Asociază tratatul cu statul.", coloane: [Tratatul, Statul], pairs: [[Versailles, Germania], [Saint-Germain, Austria], [Neuilly, Bulgaria], [Trianon, Ungaria]], extra: [Franța], e: "Sèvres a fost semnat cu Imperiul Otoman."}
+- {id: ri1-d08, t: match, lectie: tratatele-de-pace, sec: conferinta, q: "Asociază personalitatea cu statul ei.", coloane: [Personalitatea, Statul], pairs: [[Woodrow Wilson, SUA], [Georges Clemenceau, Franța], [David Lloyd George, Marea Britanie], [Vittorio Orlando, Italia]], extra: [Germania], e: "Cei patru mari de la Conferință."}
+
+# ---------- V. Aplicații ----------
+- id: ri1-e01
+  t: num
+  aplicatie: true
+  lectie: marile-aliante
+  sec: antanta
+  q: "Tripla Alianță s-a format în 1882, iar Tripla Înțelegere s-a încheiat în 1907. Câți ani au trecut între aceste două momente?"
+  a: 25
+  u: ani
+  e: "1907 − 1882 = 25 de ani."
+- id: ri1-e02
+  t: num
+  aplicatie: true
+  lectie: primul-razboi
+  sec: izbucnire
+  q: "Franz Ferdinand a fost asasinat la 28 iunie 1914, iar Austro-Ungaria a declarat război Serbiei la 28 iulie. Câte luni au trecut?"
+  a: 1
+  u: lună
+  e: "28 iunie → 28 iulie: o lună."
+- id: ri1-e03
+  t: num
+  aplicatie: true
+  lectie: primul-razboi
+  sec: aliante
+  q: "Din cele 28 de state implicate în război, 4 au fost Germania, Austro-Ungaria, Imperiul Otoman și Bulgaria (Puterile Centrale). Câte state au fost în afara acestui grup?"
+  a: 24
+  u: state
+  e: "28 − 4 = 24 de state."
+- id: ri1-e04
+  t: num
+  aplicatie: true
+  lectie: armament-victime
+  sec: victime
+  q: "Rusia a mobilizat 12 milioane de soldați, iar Germania 11 milioane. Cu câte milioane mai mulți a mobilizat Rusia?"
+  a: 1
+  u: milion
+  e: "12 − 11 = 1 milion."
+- id: ri1-e05
+  t: num
+  aplicatie: true
+  lectie: armament-victime
+  sec: arme
+  q: "La Namur, tunurile de 21 cm au tras 6 763 de salve, iar cele de 42 cm au tras 126. Cu câte salve au tras mai mult tunurile de 21 cm?"
+  a: 6637
+  u: salve
+  e: "6 763 − 126 = 6 637."
+- id: ri1-e06
+  t: num
+  aplicatie: true
+  lectie: romania-primul-razboi
+  sec: razboi
+  q: "România a intrat în război în 1916, iar Marea Unire a fost în 1918. Câți ani au trecut între aceste evenimente?"
+  a: 2
+  u: ani
+  e: "1918 − 1916 = 2 ani."
+- id: ri1-e07
+  t: num
+  aplicatie: true
+  lectie: romania-primul-razboi
+  sec: neutralitate
+  q: "Tratatul secret cu Puterile Centrale a fost semnat în 1883, iar România a intrat în război de partea Antantei în 1916. Câți ani au trecut?"
+  a: 33
+  u: ani
+  e: "1916 − 1883 = 33 de ani."
+- id: ri1-e08
+  t: num
+  aplicatie: true
+  lectie: tratatele-de-pace
+  sec: tratate
+  q: "Tratatul de la Versailles a fost semnat în 1919, iar cel de la Trianon în 1920. Câte luni au trecut între ele (28 iunie 1919 – 4 iunie 1920), rotunjit la cel mai apropiat număr întreg?"
+  a: 11
+  u: luni
+  e: "Aproape 11 luni (de la 28 iunie până la 4 iunie anul următor)."

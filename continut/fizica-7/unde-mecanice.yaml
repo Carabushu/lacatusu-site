@@ -1,0 +1,163 @@
+slug: unde-mecanice
+titlu: "Unde mecanice"
+eticheta: "Fizică · Unitatea 6 · Lecția 1 din 9"
+intrebare: "Cum ajunge o veste de la un capăt la altul al unui stadion, fără ca vreun om să alerge?"
+intro: "La „valul” de pe stadion nimeni nu aleargă în jurul arenei: fiecare om doar se ridică și se așază, iar mișcarea trece mai departe. Așa se comportă și o **undă mecanică**: transportă **energie**, nu substanță. Afli ce este un **mediu elastic**, ce înseamnă **amplitudine**, **perioadă** și **frecvență** și cum deosebești undele **transversale** de cele **longitudinale**."
+durata: cam 30 de minute
+descriere: "Unde mecanice pentru clasa a VII-a: oscilație, mediu elastic, amplitudine, perioadă, frecvență (hertzi), unde transversale și longitudinale, exemple, laborator cu o undă prin particule."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O undă care trece printr-un șir de particule; amplitudinea A e înălțimea maximă a unei particule față de poziția de echilibru">
+  <line x1="20" y1="200" x2="380" y2="200" stroke="#fff" stroke-width="2" stroke-dasharray="8 6" opacity=".7"/>
+  <path d="M20 200 Q65 90 110 200 T200 200 T290 200 T380 200" fill="none" stroke="#fff" stroke-width="5"/>
+  <g fill="#fff"><circle cx="20" cy="200" r="7"/><circle cx="65" cy="145" r="7"/><circle cx="110" cy="200" r="7"/><circle cx="155" cy="255" r="7"/><circle cx="200" cy="200" r="7"/><circle cx="245" cy="145" r="7"/><circle cx="290" cy="200" r="7"/><circle cx="335" cy="255" r="7"/><circle cx="380" cy="200" r="7"/></g>
+  <path d="M245 200 V150" stroke="#ffd166" stroke-width="4"/><path d="M20 330 H300" stroke="#fff" stroke-width="4"/><path d="M290 322 L306 330 L290 338Z" fill="#fff"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="270" y="130" font-size="24" fill="#ffd166">A</text><text x="160" y="375" font-size="22">direcția undei</text></g>
+  </svg>
+desen_note:
+  "A": "Amplitudinea: deplasarea maximă a unei particule față de poziția ei de echilibru, în metri."
+  "direcția undei": "Direcția în care se propagă unda. Particulele nu merg cu ea, ci oscilează pe loc."
+ghiceste:
+  intrebare: "Arunci o piatră într-un lac, iar o frunză plutește lângă locul unde a căzut. Ce face frunza când trece peste ea o undă?"
+  variante: "a) Pleacă spre mal, dusă de undă · b) Se ridică și coboară aproape pe loc · c) Se scufundă"
+  raspuns: |
+    **b)** Unda **nu duce apa** cu ea. Particulele de apă oscilează în jurul poziției lor și își transmit mișcarea vecinelor; frunza urcă și coboară aproape pe loc. Unda transportă **energie**, nu substanță.
+sectiuni:
+- id: unda
+  titlu: "Ce este o undă mecanică"
+  toc: Unda
+  md: |
+    Corpurile care **oscilează** se mișcă înainte și înapoi între două puncte: geamandura pe ocean, copilul în leagăn, coarda unei chitare. O oscilație poate fi transmisă din aproape în aproape și atunci se formează o **undă**.
+
+    Un **mediu elastic** este format din particule foarte mici (atomi, molecule), între care se exercită **forțe elastice**. Dacă una începe să oscileze, mișcarea trece la vecine. Mediul poate fi solid, lichid sau gazos.
+
+    :::box Definiții
+    **Perturbația** = scoaterea unei particule din starea de echilibru.
+    **Unda mecanică** = propagarea unei perturbații într-un mediu elastic, cu **viteză finită**.
+    :::
+
+    :::chain
+    - O particulă a mediului este scoasă din echilibru și începe să oscileze (**perturbația**).
+    - Forțele elastice o leagă de vecine, deci și ele încep să oscileze, cu puțină întârziere.
+    - Mișcarea trece **din aproape în aproape**: aceasta este unda.
+    - Fiecare particulă revine în jurul poziției ei: s-a transmis **energie**, nu substanță.
+    :::
+
+    :::box Ce trebuie reținut
+    Undele mecanice **transferă energie** prin substanță, fără o mișcare de ansamblu a substanței. Au nevoie de un **mediu material elastic**: nu se propagă în vid (lumina și undele radio sunt alt fel de unde și merg și prin vid).
+    :::
+
+    :::box Experiment: resortul lung
+    Fixează un capăt al unui resort lung. Trage-l **în lungul lui** și dă-i drumul: spirele se mișcă pe aceeași direcție cu unda. Apoi scutură-l **într-o parte**: spirele se mișcă perpendicular pe direcția undei.
+    :::
+
+    [[lab unda]]
+
+    [[mini]]
+- id: marimi
+  titlu: "Amplitudine, perioadă, frecvență"
+  toc: Mărimi
+  md: |
+    :::cards
+    **Amplitudinea A** deplasarea maximă a particulelor față de poziția de echilibru; [A] = m.
+    **Perioada T** intervalul de timp în care are loc o oscilație completă; [T] = s.
+    **Frecvența ν** numărul de oscilații din unitatea de timp; ν = 1 / T; [ν] = 1 / s = **Hz** (hertz).
+    :::
+
+    Perioada și frecvența sunt **inverse una alteia**: dacă o oscilație durează 0,5 s, într-o secundă au loc 2. Un hertz înseamnă o oscilație pe secundă.
+
+    :::rezolvat Exemplu rezolvat: plută pe apă
+    O plută urcă și coboară de **20 de ori în 10 s** când trece o undă. Care sunt perioada și frecvența?
+    - O oscilație completă = o urcare și o coborâre. Timpul pentru una: T = 10 s / 20 = **0,5 s**.
+    - Frecvența: ν = 1 / T = 1 / 0,5 s = **2 Hz**.
+    - Verificare: 20 de oscilații în 10 s înseamnă 20 / 10 = 2 oscilații pe secundă. ✓
+    :::
+
+    :::randul Rândul tău: frecvența
+    Capătul unei corzi oscilează de **50 de ori în 10 s**. Care este frecvența undei, în hertzi?
+    raspuns: 5 | Hz
+    indiciu: Frecvența este numărul de oscilații împărțit la timp.
+    rezolvare: ν = 50 / 10 s = **5 Hz** (iar perioada T = 1 / 5 = 0,2 s).
+    :::
+
+    [[mini]]
+- id: tipuri
+  titlu: "Unde transversale și longitudinale"
+  toc: Tipuri
+  md: |
+    Undele se clasifică după **direcția în care oscilează particulele**, comparată cu direcția în care se propagă unda.
+
+    | | Unda **longitudinală** | Unda **transversală** |
+    |---|---|---|
+    | Direcția oscilației | **aceeași** cu direcția de propagare | **perpendiculară** pe direcția de propagare |
+    | Cum arată | compresii și dilatări ale mediului | creste și văi |
+    | Unde se propagă | în **toate** mediile elastice | în **solide** |
+    | Exemple | undele sonore, unda P a cutremurelor | unda de pe coarda unui instrument, unda S |
+
+    :::sortare Longitudinală sau transversală?
+    nota: Gândește-te în ce direcție oscilează particulele față de direcția în care înaintează unda.
+    cutii: undă longitudinală | undă transversală
+    - sunetul din aer | 1 | Aerul se comprimă și se rărește pe direcția de propagare.
+    - unda P a unui cutremur | 1 | Particulele oscilează înainte și înapoi, ca o râmă.
+    - unda S a unui cutremur | 2 | Mișcare de forfecare, perpendiculară pe direcția undei.
+    - coarda de chitară ciupită | 2 | Coarda oscilează perpendicular pe lungimea ei.
+    - resort împins și tras în lungul lui | 1 | Spirele se apropie și se depărtează pe direcția resortului.
+    - frânghie scuturată în sus și în jos | 2 | Mâna mișcă frânghia perpendicular pe direcția ei.
+    :::
+
+    :::test
+    Manualul spune că undele transversale „se propagă în mediile solide”, iar cele longitudinale „în toate”.
+    ---
+    Asta e o regulă bună pentru test: lichidele și gazele nu au forțe elastice care să opună rezistență „forfecării”, deci în interiorul lor se propagă doar unde longitudinale. Atenție însă: **valurile** de la suprafața apei nu sunt nici pur transversale, nici pur longitudinale (le vezi în lecția despre valuri).
+    :::
+
+    **Surse de oscilații mecanice**, cum le enumeră manualul:
+    - plăcile tectonice ale scoarței terestre: **cutremurele**;
+    - vântul care suflă peste apele stătătoare: **valurile**;
+    - atracția gravitațională a Lunii și a Soarelui: **mareele**;
+    - tuburile sonore ale instrumentelor (nai, fluier, trompetă);
+    - corzile elastice puse în vibrație (vioară, ghitară) și corzile vocale.
+
+    [[mini]]
+pe_scurt:
+- "**Unda mecanică** = propagarea unei perturbații într-un **mediu elastic**, cu viteză finită; transportă **energie**, nu substanță."
+- "Nu se propagă în **vid**: are nevoie de un mediu (solid, lichid sau gaz)."
+- "**Amplitudinea** A (m), **perioada** T (s) și **frecvența** ν = 1 / T (Hz) caracterizează unda."
+- "Undă **longitudinală**: oscilația are **aceeași direcție** cu propagarea (sunetul)."
+- "Undă **transversală**: oscilația este **perpendiculară** pe propagare (coarda); se propagă în solide."
+greseli:
+- ["Unda duce particulele mediului de la sursă la capăt.", "Particulele oscilează pe loc; se transmite doar energia."]
+- ["Frecvența se măsoară în secunde.", "Frecvența se măsoară în hertzi (Hz), iar perioada în secunde."]
+- ["Unda longitudinală oscilează perpendicular pe propagare.", "Longitudinală = pe aceeași direcție; perpendicular = transversală."]
+- ["Undele mecanice se propagă și prin vid.", "Au nevoie de un mediu elastic. Lumina e alt tip de undă."]
+glosar:
+- [undă mecanică, "propagarea unei perturbații într-un mediu elastic, cu viteză finită"]
+- [mediu elastic, "mediu din particule între care se exercită forțe elastice"]
+- [perturbație, "scoaterea unei particule din starea de echilibru"]
+- [amplitudine, "deplasarea maximă a particulelor față de poziția de echilibru"]
+- [perioadă, "timpul unei oscilații complete, în secunde"]
+- [frecvență, "numărul de oscilații pe secundă, în hertzi"]
+- [hertz, "unitatea de frecvență: 1 Hz = o oscilație pe secundă"]
+- [undă longitudinală, "undă la care oscilația are direcția propagării"]
+- [undă transversală, "undă la care oscilația e perpendiculară pe propagare"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul VI, introducerea capitolului și „Reține” despre mărimile undei și tipurile de unde."
+- "[Mechanical wave](https://en.wikipedia.org/wiki/Mechanical_wave) și [Longitudinal wave](https://en.wikipedia.org/wiki/Longitudinal_wave) (Wikipedia): definiții, unde transversale și longitudinale, propagarea în solide, lichide și gaze."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [unde-seismice.html, "Lecția următoare: Unde seismice"]
+- [echilibrul-corpurilor.html, "Legătură: oscilațiile unui sistem în echilibru (Echilibrul corpurilor)"]
+intrebari:
+- {id: "fyu-m1", at: unda, sec: unda, t: tf, q: "O undă mecanică transportă energie, nu substanță.", a: true, e: "Particulele mediului oscilează în jurul poziției lor; doar perturbația (energia) se propagă."}
+- {id: "fyu-m2", at: unda, sec: unda, t: mcq, q: "Undele mecanice NU se pot propaga:", o: ["în aer", "în apă", "în vid", "într-un solid"], a: 2, e: "Au nevoie de un mediu material elastic."}
+- {id: "fyu-m3", at: marimi, sec: marimi, t: mcq, q: "Unitatea de măsură a frecvenței este:", o: ["metrul", "secunda", "hertzul", "newtonul"], a: 2, e: "1 Hz = 1 / s: o oscilație pe secundă."}
+- {id: "fyu-m4", at: marimi, sec: marimi, t: num, q: "Perioada unei unde este 0,25 s. Care este frecvența ei, în hertzi?", a: 4, e: "ν = 1 / T = 1 / 0,25 = 4 Hz."}
+- {id: "fyu-m5", at: tipuri, sec: tipuri, t: tf, q: "La unda longitudinală, particulele oscilează perpendicular pe direcția de propagare.", a: false, e: "Corect: la unda longitudinală oscilația are aceeași direcție cu propagarea; perpendicular înseamnă transversală."}
+- {id: "fyu-m6", at: tipuri, sec: tipuri, t: mcq, q: "Care este o undă longitudinală?", o: ["unda de pe coarda unei chitare", "unda sonoră din aer", "unda S a unui cutremur", "o frânghie scuturată în sus și în jos"], a: 1, e: "Sunetul din aer: compresii și rarefieri pe direcția de propagare."}
+- {id: "fyu-1", at: final, sec: unda, t: mcq, q: "Unda mecanică este:", o: ["mișcarea unui corp în lungul unei drepte", "propagarea unei perturbații într-un mediu elastic, cu viteză finită", "transportul substanței dintr-un loc în altul", "o undă care merge doar prin vid"], a: 1, e: "Aceasta este definiția din manual."}
+- {id: "fyu-2", at: final, sec: unda, t: tf, q: "Într-un mediu elastic, forțele elastice dintre particule fac ca mișcarea unei particule să fie transmisă vecinelor.", a: true, e: "Așa se propagă unda din aproape în aproape."}
+- {id: "fyu-3", at: final, sec: marimi, t: num, q: "O geamandură urcă și coboară de 30 de ori în 15 s. Care este frecvența undei, în hertzi?", a: 2, e: "ν = 30 / 15 = 2 Hz (iar T = 0,5 s)."}
+- {id: "fyu-4", at: final, sec: marimi, t: match, q: "Potrivește mărimea cu unitatea ei de măsură în SI.", pairs: [["amplitudinea", "metrul"], ["perioada", "secunda"], ["frecvența", "hertzul"]], e: "A se măsoară în m, T în s, ν în Hz."}
+- {id: "fyu-5", at: final, sec: marimi, t: tf, q: "Dacă perioada unei unde crește, frecvența ei scade.", a: true, e: "ν = 1 / T: sunt mărimi invers proporționale."}
+- {id: "fyu-6", at: final, sec: tipuri, t: mcq, q: "Unda de pe coarda unui instrument muzical este:", o: ["longitudinală", "transversală", "seismică", "sonoră în vid"], a: 1, e: "Coarda oscilează perpendicular pe lungimea ei."}
+- {id: "fyu-7", at: final, sec: tipuri, t: tf, q: "Undele transversale se propagă în interiorul lichidelor și al gazelor.", a: false, e: "Corect: se propagă în solide (în lichide și gaze, în interior, merg doar unde longitudinale)."}
+- {id: "fyu-8", at: final, sec: tipuri, t: mcq, q: "Care este o sursă de oscilații mecanice?", o: ["un cutremur", "o lanternă", "o pilă electrică", "un magnet"], a: 0, e: "Mișcarea plăcilor tectonice produce unde seismice."}

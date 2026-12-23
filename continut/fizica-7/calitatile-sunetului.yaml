@@ -1,0 +1,140 @@
+slug: calitatile-sunetului
+titlu: "Calitățile sunetului"
+eticheta: "Fizică · Unitatea 6 · Lecția 9 din 9"
+intrebare: "De ce o vioară și un nai care cântă aceeași notă nu sună la fel?"
+intro: "Sunetul muzical are patru calități: **înălțimea** (frecvența), **tăria** (amplitudinea), **durata** și **timbrul**. Afli cum se leagă fiecare de o mărime fizică, cum se împart **instrumentele muzicale** și de ce timbrul te lasă să recunoști vocea mamei dintr-o mie."
+durata: cam 30 de minute
+descriere: "Calitățile sunetului pentru clasa a VII-a: înălțime (frecvență), tărie (decibeli), durată, timbru; instrumente muzicale de percuție, suflat și coarde; gama Do cu frecvențe; tulnicul."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Claviatură de pian cu opt clape albe și două unde: una joasă, una înaltă">
+  <g fill="#fff"><rect x="40" y="250" width="40" height="110" rx="4"/><rect x="84" y="250" width="40" height="110" rx="4"/><rect x="128" y="250" width="40" height="110" rx="4"/><rect x="172" y="250" width="40" height="110" rx="4"/><rect x="216" y="250" width="40" height="110" rx="4"/><rect x="260" y="250" width="40" height="110" rx="4"/><rect x="304" y="250" width="40" height="110" rx="4"/></g>
+  <g fill="#3c1f63"><rect x="68" y="250" width="26" height="68" rx="3"/><rect x="112" y="250" width="26" height="68" rx="3"/><rect x="200" y="250" width="26" height="68" rx="3"/><rect x="244" y="250" width="26" height="68" rx="3"/><rect x="288" y="250" width="26" height="68" rx="3"/></g>
+  <path d="M20 120 Q50 60 80 120 T140 120 T200 120" fill="none" stroke="#fff" stroke-width="5"/><path d="M220 120 Q235 60 250 120 T280 120 T310 120 T340 120 T370 120" fill="none" stroke="#ffd166" stroke-width="5"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700"><text x="20" y="200" font-size="22">grav</text><text x="260" y="200" font-size="22" fill="#ffd166">înalt</text><text x="20" y="40" font-size="26">Calitățile sunetului</text></g>
+  </svg>
+desen_note:
+  "grav": "Sunet cu frecvență mică (joasă): are oscilații rare."
+  "înalt": "Sunet cu frecvență mare (ascuțită): are oscilații dese."
+ghiceste:
+  intrebare: "Un pian și o chitară cântă aceeași notă, la aceeași tărie și timp de aceeași durată. Cum le deosebești?"
+  variante: "a) După frecvență · b) După timbru · c) Nu le poți deosebi"
+  raspuns: |
+    **b)** Le deosebești după **timbru**: caracteristica prin care se deosebesc sunetele de aceeași înălțime, durată și tărie, în funcție de sursa sonoră. Frecvența (înălțimea) e aceeași.
+sectiuni:
+- id: instrumente
+  titlu: "Instrumente muzicale"
+  toc: Instrumente
+  md: |
+    Dispozitivele făcute ca să producă sunete muzicale sunt **instrumente muzicale**. După felul în care produc sunetul, sunt de trei feluri:
+
+    :::cards
+    **De percuție** tobe, cinele, tam-tam.
+    **De suflat** fluier, bucium, tulnic, nai, trompetă, clarinet, saxofon.
+    **Cu coarde** ciupite (chitară, mandolină, harpă), lovite (pian, țambal) și frecate cu arcuș (vioară, violoncel, contrabas).
+    :::
+
+    :::test
+    Manualul pune clarinetul și saxofonul la instrumentele de suflat „din alamă”, alături de trompetă.
+    ---
+    La test scrii ce spune manualul. Clasificarea obișnuită în muzică: **trompeta** e din **alamă**, iar **clarinetul** și **saxofonul** sunt de obicei grupate la instrumentele de suflat **din lemn** (cu stuf), chiar dacă saxofonul se face din metal. Aici contează ideea de bază: sunetul se produce prin vibrația aerului din instrument.
+    :::
+
+    :::sortare Cum produce sunetul?
+    nota: Gândește-te ce vibrează: membrana (percuție), coloana de aer (suflat) sau coarda.
+    cutii: percuție | suflat | coarde
+    - tobă | 1 | O membrană lovită.
+    - cinele | 1 | Discuri metalice lovite.
+    - tam-tam | 1 | Disc metalic mare, lovit.
+    - fluier | 2 | Vibrează coloana de aer.
+    - nai | 2 | Mai multe tuburi, suflate pe rând.
+    - tulnic | 2 | Instrument tradițional de suflat, folosit de păstori pentru semnale.
+    - trompetă | 2 | Suflat, din alamă.
+    - chitară | 3 | Coarde ciupite.
+    - pian | 3 | Coarde lovite.
+    - vioară | 3 | Coarde frecate cu arcușul.
+    - harpă | 3 | Coarde ciupite.
+    :::
+
+    :::ro Tulnicul și legenda Babei Vrâncioaia
+    **Tulnicul** și **buciumul** sunt instrumente tradiționale de suflat, folosite de păstorii din munți pentru semnalizare. Legenda povestește că, după înfrângerea de la Războieni, **Ștefan cel Mare** s-a retras în Munții Vrancei, unde **Baba Vrâncioaia** și-a chemat cei șapte fii cu tulnicul și cu cornul, iar cetele de voinici l-au însoțit spre victorie. E o **legendă**, nu un fapt istoric dovedit.
+    :::
+
+    [[mini]]
+- id: calitati
+  titlu: "Cele patru calități ale sunetului"
+  toc: Calități
+  md: |
+    :::cards
+    **Înălțimea (tonul)** cât de **înalt** (ascuțit) sau **grav** (jos) e sunetul; mărimea fizică: **frecvența** (Hz).
+    **Tăria** cât de **puternic** sau **slab** e sunetul; mărimea fizică: **nivelul de intensitate sonoră** (dB), legat de amplitudine.
+    **Durata** timpul de la lovire până la dispariția ultimei vibrații auzite.
+    **Timbrul (culoarea sunetului)** ce deosebește două sunete de aceeași înălțime, durată și tărie, după sursa sonoră.
+    :::
+
+    Fiecare notă are frecvența ei:
+
+    | Nota | Do | Re | Mi | Fa | Sol | La | Si | Do′ |
+    |---|---|---|---|---|---|---|---|---|
+    | Frecvența (Hz) | 261,6 | 293,7 | 329,6 | 349,2 | 392 | 440 | 493,9 | 523,2 |
+
+    Pe partitură, diferite **tării** și **durate** se scriu cu semne speciale. Observă că Do′ are frecvența de **două ori** mai mare decât Do.
+
+    :::rezolvat Exemplu rezolvat: octava
+    Nota Do are **261,6 Hz**, iar Do′ are **523,2 Hz**. De câte ori e mai mare frecvența, și ce se întâmplă cu lungimea de undă în aer?
+    - Raportul frecvențelor: 523,2 / 261,6 = **2**.
+    - λ = c / ν: dacă ν se dublează, λ se **înjumătățește**.
+    - Concluzie: Do′ e cu o octavă mai sus, are frecvența de 2 ori mai mare și lungimea de undă de 2 ori mai mică.
+    :::
+
+    :::randul Rândul tău: o octavă mai sus
+    O notă are frecvența **220 Hz**. O notă cu o octavă mai sus are frecvența dublă. Ce frecvență are, în hertzi?
+    raspuns: 440 | Hz
+    indiciu: O octavă înseamnă frecvența înmulțită cu 2.
+    rezolvare: 220 · 2 = **440 Hz** (este nota La).
+    :::
+
+    [[lab clapa]]
+
+    [[mini]]
+pe_scurt:
+- "Instrumentele muzicale: de **percuție**, de **suflat**, **cu coarde** (ciupite, lovite, frecate)."
+- "**Înălțimea** (tonul) ↔ **frecvența** (Hz): sunete **înalte** sau **grave**."
+- "**Tăria** ↔ **nivelul de intensitate sonoră** (dB), legat de amplitudine."
+- "**Durata**: de la lovire până la dispariția ultimei vibrații auzite."
+- "**Timbrul**: deosebește sunete de aceeași înălțime, durată și tărie, după sursă."
+greseli:
+- ["Sunetul înalt e un sunet tare.", "Înalt = frecvență mare; tare = amplitudine mare."]
+- ["Timbrul depinde de frecvență.", "Timbrul rămâne diferit chiar la aceeași frecvență: ține de sursă."]
+- ["Pianul e instrument de percuție.", "După manual, pianul e cu coarde lovite."]
+- ["Nota Do′ are aceeași frecvență ca Do.", "Do′ are frecvența dublă (523,2 Hz față de 261,6 Hz)."]
+glosar:
+- [instrument muzical, "dispozitiv făcut ca să producă sunete muzicale"]
+- [ton, "înălțimea unui sunet, legată de frecvență"]
+- [timbru, "calitatea care deosebește sunete de aceeași înălțime, durată și tărie"]
+- [durată, "timpul în care se aude sunetul"]
+- [tărie, "cât de puternic e un sunet, legată de amplitudine"]
+- [octavă, "intervalul dintre două note ale căror frecvențe sunt în raportul 2 la 1"]
+- [tulnic, "instrument tradițional de suflat din lemn, folosit de păstori"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul VI, lecția „Caracteristici ale sunetului” (instrumente, calitățile sunetului, tabelul frecvențelor notelor, informații interdisciplinare)."
+- "[Musical instrument classification](https://en.wikipedia.org/wiki/Musical_instrument_classification), [Clarinet](https://en.wikipedia.org/wiki/Clarinet) și [Saxophone](https://en.wikipedia.org/wiki/Saxophone) (Wikipedia): clasificări; clarinetul și saxofonul ca instrumente de suflat „din lemn” (woodwind)."
+- "[Timbre](https://en.wikipedia.org/wiki/Timbre) și [Octave](https://en.wikipedia.org/wiki/Octave) (Wikipedia): timbrul, octava (raport 2:1 între frecvențe)."
+- "Desenele și laboratorul sunt făcute special pentru această pagină; sunetele din laborator sunt produse de dispozitivul tău."
+linkuri_subsol:
+- [ecoul.html, "Lecția anterioară: Propagarea sunetelor. Ecoul"]
+- [unde-sunet-recap.html, "Recapitularea unității: Unde mecanice și sunetul"]
+intrebari:
+- {id: "fyq-m1", at: instrumente, sec: instrumente, t: mcq, q: "Vioara este un instrument:", o: ["de percuție", "de suflat", "cu coarde frecate", "electric"], a: 2, e: "Coarde frecate cu arcușul."}
+- {id: "fyq-m2", at: instrumente, sec: instrumente, t: tf, q: "Toba este un instrument de percuție.", a: true, e: "Membrana ei e lovită."}
+- {id: "fyq-m3", at: calitati, sec: calitati, t: mcq, q: "Înălțimea unui sunet depinde de:", o: ["frecvență", "durată", "amplitudine", "timbru"], a: 0, e: "Mărimea fizică asociată înălțimii este frecvența."}
+- {id: "fyq-m4", at: calitati, sec: calitati, t: tf, q: "Tăria unui sunet se măsoară în decibeli.", a: true, e: "Nivelul de intensitate sonoră, în dB."}
+- {id: "fyq-m5", at: calitati, sec: calitati, t: mcq, q: "Calitatea care îți permite să deosebești două instrumente care cântă aceeași notă este:", o: ["timbrul", "durata", "înălțimea", "tăria"], a: 0, e: "Timbrul."}
+- {id: "fyq-m6", at: calitati, sec: calitati, t: num, q: "Pornești de la o notă cu frecvența de 100 Hz. Care e frecvența, în hertzi, a notei cu o octavă mai sus (frecvență dublă)?", a: 200, e: "O octavă mai sus: frecvența de 2 ori mai mare: 200 Hz."}
+- {id: "fyq-1", at: final, sec: instrumente, t: match, q: "Potrivește instrumentul cu categoria lui.", pairs: [["toba", "percuție"], ["naiul", "suflat"], ["chitara", "coarde"]], e: "Fiecare produce sunetul altfel."}
+- {id: "fyq-2", at: final, sec: instrumente, t: tf, q: "Pianul este, după manual, un instrument cu coarde lovite.", a: true, e: "Coardele lui sunt lovite de ciocănele."}
+- {id: "fyq-3", at: final, sec: instrumente, t: tf, q: "Tulnicul e un instrument de percuție.", a: false, e: "Corect: tulnicul e un instrument de suflat, tradițional."}
+- {id: "fyq-4", at: final, sec: calitati, t: mcq, q: "Care dintre următoarele note are frecvența cea mai mare?", o: ["Do (261,6 Hz)", "Mi (329,6 Hz)", "La (440 Hz)", "Si (493,9 Hz)"], a: 3, e: "Si, 493,9 Hz."}
+- {id: "fyq-5", at: final, sec: calitati, t: tf, q: "Sunetele ascuțite sunt sunete înalte, cu frecvență mare.", a: true, e: "Sunetele grave au frecvență mică."}
+- {id: "fyq-6", at: final, sec: calitati, t: mcq, q: "Durata unui sunet se calculează:", o: ["din momentul impactului până la dispariția ultimei vibrații percepute", "din momentul în care îl auzi până pleci", "după frecvență", "după culoare"], a: 0, e: "Aceasta e definiția din manual."}
+- {id: "fyq-7", at: final, sec: calitati, t: match, q: "Potrivește calitatea sunetului cu mărimea fizică asociată.", pairs: [["înălțimea", "frecvența"], ["tăria", "nivelul de intensitate sonoră"], ["timbrul", "forma undei, dată de sursă"]], e: "Durata nu are mărime separată în această lecție."}
+- {id: "fyq-8", at: final, sec: calitati, t: num, q: "O notă are frecvența de 330 Hz. O notă cu o octavă mai sus are frecvența dublă. Care este ea, în hertzi?", a: 660, e: "330 · 2 = 660 Hz."}

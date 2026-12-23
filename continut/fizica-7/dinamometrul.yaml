@@ -1,0 +1,131 @@
+slug: dinamometrul
+titlu: "Măsurarea forțelor. Dinamometrul"
+eticheta: "Fizică · Unitatea 2 · Lecția 6 din 10"
+intrebare: "De ce e mai greu să urnești un dulap decât să-l împingi după ce a pornit?"
+intro: "Forțele se măsoară cu **dinamometrul**. Faci pe pagină investigația clasică: tragi un corp cu dinamometrul și afli diferența dintre **frecarea statică** (cea care te ține pe loc) și **frecarea la alunecare**, citind graficul."
+durata: cam 25 de minute
+descriere: "Dinamometrul și măsurarea forțelor la fizică, clasa a VII-a: frecarea statică și frecarea la alunecare, forța de frecare statică maximă, graficul frecării, factorii de care depinde frecarea, coeficienți de frecare."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un dinamometru cu resort, ac indicator și scară gradată, tras de o forță">
+  <g stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none">
+  <rect x="150" y="70" width="100" height="200" rx="14"/><path d="M200 270 V330"/><circle cx="200" cy="345" r="12"/>
+  <path d="M200 90 V250" stroke-dasharray="4 6"/>
+  <path d="M160 130 H185 M160 170 H185 M160 210 H185 M160 250 H185"/>
+  </g>
+  <rect x="190" y="188" width="46" height="8" fill="#fff"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700"><text x="260" y="196" font-size="22">ac</text><text x="40" y="136" font-size="22">0</text><text x="40" y="216" font-size="22">N</text></g>
+  </svg>
+desen_note:
+  "ac": "Acul indicator arată pe scara gradată forța cu care tragi de cârlig; înainte de măsurare trebuie să fie la zero."
+ghiceste:
+  intrebare: "Tragi de un dulap cu un dinamometru. Indicația crește până la 40 N, apoi dulapul pornește și indicația scade la 35 N. De ce?"
+  variante: "a) Dinamometrul s-a stricat · b) Frecarea statică maximă este puțin mai mare decât frecarea la alunecare · c) Dulapul s-a făcut mai ușor"
+  raspuns: |
+    **b)** Ca să urnești un corp trebuie să învingi **frecarea statică maximă**; după ce corpul alunecă, frecarea scade puțin la valoarea **frecării la alunecare**. De aceea ai nevoie de o forță mai mică ca să-l menții în mișcare.
+sectiuni:
+- id: dinamometru
+  titlu: "Dinamometrul"
+  toc: Dinamometrul
+  md: |
+    **Dinamometrul** măsoară forțe. Are un **resort**, un **ac indicator** și o **scară gradată** (în newtoni).
+
+    :::chain
+    - Verifici că acul indicator este în dreptul diviziunii **zero**.
+    - Tragi de **cârlig** cu forța pe care vrei s-o măsori.
+    - Citești diviziunea în dreptul căreia se oprește acul: aceea este mărimea forței.
+    :::
+
+    Dinamometrul poate măsura **greutatea** unui corp atârnat de cârlig, sau o **forță de tracțiune** exercitată orizontal.
+
+    [[mini]]
+- id: investigatie
+  titlu: "Investigație: studiul frecării cu dinamometrul"
+  toc: Investigația
+  md: |
+    Pui pe o masă orizontală un corp cu un inel, îl legi de dinamometru și tragi orizontal.
+
+    Dacă corpul rămâne în repaus sau merge cu viteză constantă, rezultanta este zero: **F_tracțiune = Ff** (în modul). Deci dinamometrul indică chiar **forța de frecare**.
+
+    :::chain
+    - Tragi **încet**: corpul rămâne în repaus; între corp și masă apare **frecarea statică**, egală cu tracțiunea.
+    - Mărești tracțiunea: frecarea statică crește și ea, până la o valoare maximă, **Ffs max**.
+    - Peste ea corpul pornește; acum acționează **frecarea la alunecare**, puțin mai mică.
+    :::
+
+    Încearcă: trage de corp și urmărește graficul.
+
+    [[lab grafic]]
+
+    [[mini]]
+- id: concluzii
+  titlu: "Concluziile investigației"
+  toc: Concluzii
+  md: |
+    :::box Ce se observă experimental
+    - **Frecarea statică** depinde de forța exterioară aplicată și are o valoare **maximă**.
+    - **Ffs max** este, de regulă, puțin mai mare decât frecarea la alunecare.
+    - Ambele **cresc** când crește **forța de apăsare** (de exemplu, pui mase pe corp).
+    - Ambele depind de **natura și prelucrarea suprafețelor** aflate în contact.
+    :::
+
+    :::sci Pentru curioși
+    Frecarea statică maximă se calculează cu **Ffs max = μs · N**, unde **μs** este coeficientul de frecare statică. De obicei **μ < μs**: de aceea e nevoie de o forță mai mare ca să urnești un obiect greu decât ca să-l ții în mișcare.
+
+    | Suprafețe | μs (static) | μ (la alunecare) |
+    |---|---|---|
+    | Oțel pe oțel | 0,74 | 0,57 |
+    | Gheață pe gheață | 0,10 | 0,03 |
+    | Metal pe lemn | 0,5 | 0,3 |
+    | Pneu pe zăpadă | 0,30 | 0,20 |
+    :::
+
+    :::rezolvat Exemplu rezolvat: forța care urnește
+    Un corp de **20 kg** stă pe o suprafață orizontală cu **μs = 0,5** și **μ = 0,4** (g = 10 N/kg). De la ce forță orizontală pornește corpul și cât indică dinamometrul în mișcare uniformă?
+    - N = G = m · g = 20 · 10 = **200 N**.
+    - Pornește peste Ffs max = μs · N = 0,5 · 200 = **100 N**.
+    - În mișcare uniformă, tracțiunea este egală cu Ff = μ · N = 0,4 · 200 = **80 N**.
+    :::
+
+    :::randul Rândul tău: forța care urnește
+    Un corp de **10 kg** are **μs = 0,6** pe o masă orizontală (g = 10 N/kg). Cât este forța de frecare statică maximă?
+    raspuns: 60 | N
+    indiciu: Ffs max = μs · N, cu N = m · g.
+    rezolvare: N = 100 N; Ffs max = 0,6 · 100 = **60 N**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Dinamometrul** măsoară forțele; înainte de măsurare, acul trebuie să fie la **zero**."
+- "În repaus sau mișcare uniformă, dinamometrul orizontal indică chiar **forța de frecare** (F_tracțiune = Ff)."
+- "**Ffs max = μs · N** este mai mare decât **Ff = μ · N** (frecarea la alunecare)."
+- "Frecarea depinde de **starea de repaus sau mișcare**, de **forța de apăsare** și de **natura suprafețelor**."
+greseli:
+- ["Frecarea statică are mereu aceeași valoare.", "Crește odată cu forța aplicată, până la valoarea maximă."]
+- ["Frecarea depinde de aria suprafeței de contact.", "Depinde de forța de apăsare și de natura suprafețelor."]
+- ["Ca să mențin corpul în mișcare am nevoie de aceeași forță ca la pornire.", "Frecarea la alunecare e puțin mai mică decât Ffs max."]
+glosar:
+- [dinamometru, "instrument pentru măsurarea forțelor, cu resort, ac indicator și scară gradată"]
+- [frecare statică, "frecarea dintre două corpuri aflate în repaus unul față de celălalt"]
+- [frecare la alunecare, "frecarea dintre două corpuri care se mișcă unul față de celălalt"]
+- [forță de tracțiune, "forța cu care tragi de un corp"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul II, lecția „Măsurarea forțelor. Dinamometrul” (investigația și tabelul coeficienților de frecare)."
+- "Valorile din laborator sunt inventate pentru exemplu; desenele sunt făcute special pentru această pagină."
+linkuri_subsol:
+- [exemple-forte.html, "Lecția anterioară: Exemple de forțe"]
+- [forte-multiple.html, "Lecția următoare: Mișcarea unui corp sub acțiunea mai multor forțe"]
+intrebari:
+- {id: "fvf-m1", at: dinamometru, sec: dinamometru, t: mcq, q: "Înainte de măsurare, acul dinamometrului trebuie să fie:", o: ["la maxim", "la zero", "oriunde", "la jumătate"], a: 1, e: "În dreptul diviziunii zero."}
+- {id: "fvf-m2", at: dinamometru, sec: dinamometru, t: tf, q: "Dinamometrul poate măsura și greutatea unui corp atârnat.", a: true, e: "Greutatea este o forță."}
+- {id: "fvf-m3", at: investigatie, sec: investigatie, t: mcq, q: "Un corp este tras uniform și dinamometrul indică 3 N. Forța de frecare este:", o: ["1,5 N", "3 N", "6 N", "0 N"], a: 1, e: "Mișcare uniformă: tracțiunea egală cu frecarea."}
+- {id: "fvf-m4", at: investigatie, sec: investigatie, t: tf, q: "Cât timp corpul rămâne în repaus, frecarea statică este egală cu tracțiunea.", a: true, e: "R = 0 pe orizontală."}
+- {id: "fvf-m5", at: concluzii, sec: concluzii, t: mcq, q: "Frecarea statică maximă este, în general:", o: ["mai mică decât cea la alunecare", "puțin mai mare decât cea la alunecare", "zero", "egală cu greutatea"], a: 1, e: "μ < μs."}
+- {id: "fvf-m6", at: concluzii, sec: concluzii, t: num, q: "Un corp are N = 50 N și μs = 0,8. Ffs max, în N, este:", a: 40, e: "0,8 · 50 = 40 N."}
+- {id: "fvf-1", at: final, sec: concluzii, t: tf, q: "Frecarea la alunecare crește când crește forța de apăsare.", a: true, e: "Ff = μ · N."}
+- {id: "fvf-2", at: final, sec: concluzii, t: mcq, q: "Care NU influențează frecarea?", o: ["natura suprafețelor", "forța de apăsare", "starea de repaus sau mișcare", "culoarea corpului"], a: 3, e: "Culoarea nu contează."}
+- {id: "fvf-3", at: final, sec: investigatie, t: num, q: "Un dinamometru orizontal indică 12 N în timp ce trage uniform un corp. Cât este frecarea, în N?", a: 12, e: "R = 0."}
+- {id: "fvf-4", at: final, sec: concluzii, t: num, q: "Un corp de 5 kg are μ = 0,3 (g = 10 N/kg). Cât este Ff la alunecare, în N?", a: 15, e: "N = 50; Ff = 15 N."}
+- {id: "fvf-5", at: final, sec: concluzii, t: match, q: "Potrivește frecarea cu situația.", pairs: [["frecare statică", "corpul rămâne în repaus"], ["frecare la alunecare", "corpul alunecă"]], e: "Statică: repaus; la alunecare: mișcare relativă."}
+- {id: "fvf-6", at: final, sec: concluzii, t: tf, q: "Pe gheață, μ este mai mic decât pe oțel.", a: true, e: "Gheață pe gheață: 0,03; oțel pe oțel: 0,57."}
+- {id: "fvf-7", at: final, sec: dinamometru, t: mcq, q: "Instrumentul pentru măsurarea forței este:", o: ["termometrul", "dinamometrul", "cronometrul", "rigla"], a: 1, e: "Dinamometrul."}
+- {id: "fvf-8", at: final, sec: investigatie, t: tf, q: "În repaus, dacă mărești tracțiunea, frecarea statică crește (până la valoarea ei maximă).", a: true, e: "Se opune mereu forței aplicate, până la Ffs max."}

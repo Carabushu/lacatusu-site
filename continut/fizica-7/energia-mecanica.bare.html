@@ -1,0 +1,52 @@
+<div class="lab" id="lab-bare">
+<h3>Laborator: energia mecanică = Ec + Ep</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div data-v="ex"><svg viewBox="0 0 400 260" role="img" aria-label="O minge cu masă, înălțime și viteză reglabile; o bară cu două culori arată energia potențială și cea cinetică"><g data-d font-family="Georgia,serif"></g></svg>
+<label style="display:block;font-size:15px">Masa m: <b data-o="m"></b><input type="range" min="1" max="10" step="1" value="2" data-g="m" style="width:100%;accent-color:var(--acc)"></label><label style="display:block;font-size:15px">Înălțimea h: <b data-o="h"></b><input type="range" min="0" max="20" step="1" value="10" data-g="h" style="width:100%;accent-color:var(--acc)"></label><label style="display:block;font-size:15px">Viteza v: <b data-o="v"></b><input type="range" min="0" max="20" step="1" value="5" data-g="v" style="width:100%;accent-color:var(--acc)"></label>
+<div class="out" aria-live="polite"></div></div>
+<div data-v="joc" style="display:none"><p data-q style="font-weight:700"></p><div data-opts class="tabs" style="flex-direction:column;align-items:stretch"></div><div data-res aria-live="polite"></div></div>
+<p class="src" style="margin-bottom:0">Nivelul zero al energiei potențiale este la h = 0. Desen făcut pentru această pagină.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-bare'), g = lab.querySelector('[data-d]'), out = lab.querySelector('.out');
+const U = {"m": "kg", "h": "m", "v": "m/s"};
+const f = (x, d = 0) => { const s = (+x).toFixed(d).replace('.', ','); const [a, b] = s.split(','); return a.replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0') + (b ? ',' + b : ''); };
+const V = {};
+function draw() {
+  lab.querySelectorAll('[data-g]').forEach(i => { V[i.dataset.g] = +i.value; lab.querySelector('[data-o="' + i.dataset.g + '"]').textContent = f(i.value, i.step && i.step.includes('.') ? 1 : 0) + ' ' + U[i.dataset.g]; });
+  let s = '', o = '';
+  const Ep = V.m * 10 * V.h, Ec = V.m * V.v * V.v / 2, E = Ep + Ec, M = 4000;
+  s += `<line x1="10" y1="140" x2="130" y2="140" stroke="currentColor" stroke-width="3"/>`;
+  s += `<circle cx="70" cy="${140 - V.h * 5.5 - 12}" r="12" fill="#c1121f"/>`;
+  s += `<text x="150" y="60" font-size="16" fill="currentColor">h = ${V.h} m, v = ${V.v} m/s</text>`;
+  s += `<rect x="20" y="170" width="360" height="30" fill="none" stroke="currentColor"/>`;
+  s += `<rect x="20" y="170" width="${360 * Ep / M}" height="30" fill="#0b4f8a"/><rect x="${20 + 360 * Ep / M}" y="170" width="${360 * Ec / M}" height="30" fill="#c1121f"/>`;
+  s += `<text x="20" y="226" font-size="16" font-weight="700" fill="#0b4f8a">Ep = ${f(Ep)} J</text><text x="150" y="226" font-size="16" font-weight="700" fill="#c1121f">Ec = ${f(Ec)} J</text><text x="20" y="250" font-size="16" font-weight="700" fill="currentColor">E = ${f(E)} J</text>`;
+  o = `E = Ep + Ec = ${f(Ep)} + ${f(Ec)} = <b>${f(E)} J</b>.`;
+  g.innerHTML = s; out.innerHTML = o;
+}
+lab.querySelectorAll('[data-g]').forEach(i => i.addEventListener('input', draw));
+const Q = [["m = 2 kg, h = 10 m, v = 0. Energia mecanică este:", ["20 J", "100 J", "200 J", "0 J"], 2, "Ep = 2 · 10 · 10 = 200 J, Ec = 0, deci E = 200 J."], ["m = 1 kg la nivelul zero (h = 0), v = 10 m/s. Energia mecanică este:", ["10 J", "50 J", "100 J", "0 J"], 1, "Ec = 1 · 100 / 2 = 50 J, Ep = 0."], ["Un corp aflat în repaus la nivelul zero are energia mecanică:", ["maximă", "pozitivă", "zero", "negativă"], 2, "Ec = 0 și Ep = 0."], ["Ep = 60 J și Ec = 25 J. Energia mecanică este:", ["35 J", "85 J", "60 J", "1 500 J"], 1, "E = Ep + Ec = 85 J."]];
+let qi = 0, sc = 0;
+function ask() {
+  const q = lab.querySelector('[data-q]'), op = lab.querySelector('[data-opts]'), res = lab.querySelector('[data-res]');
+  if (qi >= Q.length) { q.textContent = 'Gata! Scor: ' + sc + ' din ' + Q.length + '.'; op.innerHTML = ''; res.innerHTML = '<button data-again>Încă o dată</button>'; res.querySelector('button').onclick = () => { qi = 0; sc = 0; ask(); }; return; }
+  const c = Q[qi]; q.textContent = c[0]; res.innerHTML = '';
+  op.innerHTML = c[1].map((t, i) => '<button data-i="' + i + '">' + t + '</button>').join('');
+  op.querySelectorAll('button').forEach(b => b.onclick = () => {
+    const ok = +b.dataset.i === c[2]; if (ok) sc++;
+    op.querySelectorAll('button').forEach(x => x.disabled = true);
+    res.innerHTML = (ok ? '<span style="color:var(--good)">✔ Corect.</span> ' : '<span style="color:var(--bad)">✘ Nu chiar.</span> ') + c[3] + ' <button data-next>Mai departe</button>';
+    res.querySelector('[data-next]').onclick = () => { qi++; ask(); };
+  });
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const j = b.dataset.m === 'joc';
+  lab.querySelector('[data-v="ex"]').style.display = j ? 'none' : ''; lab.querySelector('[data-v="joc"]').style.display = j ? '' : 'none';
+  if (j) { qi = 0; sc = 0; ask(); }
+}));
+draw();
+}
+</script>

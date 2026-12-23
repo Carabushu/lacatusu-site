@@ -1,0 +1,38 @@
+<div class="lab" id="lab-perechi">
+<h3>Laborator: găsește reacțiunea</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="tabs" data-k="c" style="flex-wrap:wrap"></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Principiul acțiunii și reacțiunii: forțele din pereche sunt egale, opuse și apar simultan pe corpuri diferite.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-perechi'), out = lab.querySelector('.out'), box = lab.querySelector('[data-k="c"]');
+const D = [{"n": "Copilul și geamantanul", "t": "Dacă copilul trage geamantanul cu F₁, geamantanul trage copilul cu F₂ = −F₁: aceeași mărime și direcție, sens opus, <b>aplicate pe corpuri diferite</b>.", "q": "Copilul acționează asupra geamantanului cu forța F₁. Care este reacțiunea?", "o": ["forța cu care geamantanul acționează asupra copilului", "forța cu care Pământul atrage geamantanul", "frecarea dintre geamantan și sol"], "a": 0}, {"n": "Cartea pe masă", "t": "Cartea apasă pe masă cu <b>forța de apăsare</b>; reacțiunea ei este <b>normala</b>, forța cu care masa acționează asupra cărții.", "q": "Reacțiunea forței de apăsare pe care o carte o exercită asupra mesei este:", "o": ["greutatea cărții", "normala", "frecarea", "tensiunea"], "a": 1}, {"n": "Greutatea și reacțiunea ei", "t": "Pământul atrage corpul cu greutatea G; corpul atrage Pământul cu −G, aplicată în centrul Pământului.", "q": "Reacțiunea greutății unui corp este forța cu care:", "o": ["masa susține corpul", "corpul acționează asupra Pământului", "aerul apasă corpul", "corpul apasă pe suport"], "a": 1}, {"n": "Două dinamometre", "t": "Dacă legi două dinamometre identice și tragi de unul, ambele indică aceeași valoare: acțiunea și reacțiunea sunt egale.", "q": "Legi două dinamometre identice și tragi de unul. Al doilea va indica:", "o": ["o valoare mai mică", "aceeași valoare", "zero", "o valoare mai mare"], "a": 1}, {"n": "Racheta", "t": "Racheta împinge gazele în jos (acțiune); gazele împing racheta în sus (reacțiune). De aceea merge și în vid, fără aer pe care să se sprijine.", "q": "Racheta aruncă gaze în jos. Reacțiunea este forța cu care:", "o": ["aerul împinge racheta", "gazele împing racheta în sus", "Pământul atrage racheta", "racheta atrage Pământul"], "a": 1}, {"n": "Săritura", "t": "Când sari, tălpile împing podeaua în jos (acțiune), iar podeaua te împinge în sus (reacțiune). Forțele sunt egale, dar efectele diferă: tu ești cel mic.", "q": "Când sari de pe loc, podeaua acționează asupra ta cu o forță:", "o": ["mai mică decât cea cu care o apeși", "egală cu cea cu care o apeși", "mai mare decât cea cu care o apeși", "nu există nicio forță"], "a": 1}];
+let mode = 'ex', Q = [], qi = 0, ok = 0, sel = -1;
+const sh = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
+function ex() {
+  box.innerHTML = D.map((d, i) => `<button data-i="${i}" aria-pressed="${sel === i}">${d.n}</button>`).join('');
+  box.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { sel = +b.dataset.i; ex(); out.innerHTML = `<b>${D[sel].n}</b>: ${D[sel].t}`; });
+}
+function ask() {
+  if (qi >= Q.length) { box.innerHTML = ''; out.innerHTML = `<b>Gata!</b> Scor: ${ok} din ${Q.length}. <button data-again>Încă o dată</button>`; out.querySelector('[data-again]').onclick = start; return; }
+  const d = Q[qi], idx = sh(d.o.map((x, i) => i));
+  out.innerHTML = `<b>Întrebarea ${qi + 1} din ${Q.length}.</b> ${d.q}`;
+  box.innerHTML = idx.map(i => `<button data-o="${i}">${d.o[i]}</button>`).join('');
+  box.querySelectorAll('[data-o]').forEach(b => b.onclick = () => {
+    const good = +b.dataset.o === d.a; if (good) ok++;
+    box.innerHTML = '<button data-next>Următoarea ▸</button>';
+    out.innerHTML = (good ? '<span style="color:var(--good)">✔ Corect.</span> ' : `<span style="color:var(--bad)">✘ Nu chiar. Răspuns: ${d.o[d.a]}.</span> `) + d.t;
+    box.querySelector('[data-next]').onclick = () => { qi++; ask(); };
+  });
+}
+function start() { Q = sh(D.filter(d => d.q)).slice(0, 6); qi = 0; ok = 0; ask(); }
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; sel = -1;
+  if (mode === 'joc') start(); else { out.textContent = 'Atinge o situație ca să vezi perechea acțiune–reacțiune.'; ex(); }
+}));
+out.textContent = 'Atinge o situație ca să vezi perechea acțiune–reacțiune.'; ex();
+}
+</script>

@@ -1,0 +1,44 @@
+<div class="lab" id="lab-sania">
+<h3>Laborator: doi câini trag o sanie</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: echilibrează sania</button></div>
+<svg viewBox="0 0 400 190" role="img" aria-label="O sanie trasă de doi câini cu forțe de mărimi și sensuri reglabile; săgeata punctată este rezultanta"></svg>
+<label style="display:block">Forța câinelui 1, <span style="color:#2a9d8f"><b>F₁</b></span>: <b data-v="a"></b><input type="range" min="-100" max="100" step="10" value="60" data-s="a" style="width:100%"></label>
+<label style="display:block">Forța câinelui 2, <span style="color:#e9a03b"><b>F₂</b></span>: <b data-v="b"></b><input type="range" min="-100" max="100" step="10" value="40" data-s="b" style="width:100%"></label>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Valorile pozitive înseamnă trasul spre dreapta, cele negative spre stânga. Sania are masa de 20 kg; frecarea se neglijează. Accelerația a = R / m este „pentru curioși” (nu se cere la test).</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-sania'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const sa = lab.querySelector('[data-s="a"]'), sb = lab.querySelector('[data-s="b"]');
+const f1 = n => String(Math.round(n * 100) / 100).replace('.', ',');
+let mode = 'ex', wins = 0, T = null;
+const PUZ = [{a: 60, w: 'F₂'}, {a: -80, w: 'F₂'}, {a: 30, w: 'F₂'}, {a: -50, w: 'F₂'}];
+function arr(x1, x2, y, c, t) {
+  if (x1 === x2) return '';
+  const d = Math.sign(x2 - x1), h = 11;
+  return `<line x1="${x1}" y1="${y}" x2="${x2 - d * h}" y2="${y}" stroke="${c}" stroke-width="5" stroke-linecap="round"/><path d="M${x2} ${y} L${x2 - d * h} ${y - 7} L${x2 - d * h} ${y + 7}Z" fill="${c}"/><text x="${x2 + d * 14}" y="${y - 10}" font-size="18" font-weight="700" fill="${c}" text-anchor="middle">${t}</text>`;
+}
+function draw() {
+  const a = +sa.value, b = +sb.value, R = a + b;
+  lab.querySelector('[data-v="a"]').textContent = a + ' N'; lab.querySelector('[data-v="b"]').textContent = b + ' N';
+  let g = `<rect x="0" y="130" width="400" height="6" fill="#9aa0a6"/><rect x="150" y="90" width="100" height="40" rx="6" fill="#d4a24c" stroke="#7a5a2b" stroke-width="2"/>`;
+  g += arr(200, 200 + a * 1.4, 70, '#2a9d8f', 'F₁') + arr(200, 200 + b * 1.4, 50, '#e9a03b', 'F₂');
+  if (R !== 0) g += `<line x1="200" y1="165" x2="${200 + R * 1.4}" y2="165" stroke="currentColor" stroke-width="4" stroke-dasharray="7 5"/><text x="${200 + R * 0.7}" y="158" font-size="18" font-weight="700" text-anchor="middle" fill="currentColor">R</text>`;
+  svg.innerHTML = g;
+  const sens = R > 0 ? 'spre dreapta' : 'spre stânga';
+  if (mode === 'ex') out.innerHTML = R === 0 ? `R = F₁ + F₂ = ${a} + (${b}) = <b>0</b>: forțele se anulează, sania rămâne în repaus sau își păstrează viteza.` : `R = F₁ + F₂ = ${a} + (${b}) = <b>${R} N</b>, ${sens}. Sania accelerează cu a = R / m = <b>${f1(Math.abs(R) / 20)} m/s²</b> ${sens}. Un singur câine care trage cu R ar face același lucru.`;
+  else {
+    const ok = R === 0;
+    out.innerHTML = `<b>Provocarea ${wins + 1}:</b> F₁ = <b>${T.a} N</b> este fixă. Alege F₂ astfel încât sania să nu-și schimbe starea de mișcare (R = 0).<br>R = ${R} N. ` + (ok ? `<span style="color:var(--good)">✔ Reușit: F₂ = −F₁, aceeași mărime, sens opus.</span> <button data-n>Altă încercare</button>` : '');
+    const nb = out.querySelector('[data-n]'); if (nb) nb.onclick = () => { wins++; T = PUZ[wins % 4]; sa.value = T.a; sb.value = 0; draw(); };
+  }
+}
+[sa, sb].forEach(s => s.addEventListener('input', () => { if (mode === 'joc') sa.value = T.a; draw(); }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(y => y.setAttribute('aria-pressed', y === b));
+  mode = b.dataset.m; wins = 0; T = PUZ[0]; if (mode === 'joc') { sa.value = T.a; sb.value = 0; } draw();
+}));
+draw();
+}
+</script>

@@ -40360,6 +40360,559 @@ window.BANK = {
   ],
   "unit": "engleza-7-u7"
  },
+ "actiune-reactiune": {
+  "title": "Principiul acțiunii și al reacțiunii",
+  "subject": "Fizică",
+  "url": "fizica-7/actiune-reactiune.html",
+  "q": [
+   {
+    "id": "fvd-m1",
+    "at": "pereche",
+    "sec": "pereche",
+    "t": "mcq",
+    "q": "Acțiunea și reacțiunea au:",
+    "o": [
+     "aceeași mărime și sens",
+     "aceeași mărime și sensuri opuse",
+     "mărimi diferite",
+     "sens perpendicular"
+    ],
+    "a": 1,
+    "e": "Aceeași direcție și mărime, sensuri contrare."
+   },
+   {
+    "id": "fvd-m2",
+    "at": "pereche",
+    "sec": "pereche",
+    "t": "tf",
+    "q": "Acțiunea și reacțiunea apar simultan.",
+    "a": true,
+    "e": "Apar și dispar în același moment."
+   },
+   {
+    "id": "fvd-m3",
+    "at": "enunt",
+    "sec": "enunt",
+    "t": "tf",
+    "q": "Acțiunea și reacțiunea acționează asupra aceluiași corp.",
+    "a": false,
+    "e": "Acționează asupra corpurilor diferite."
+   },
+   {
+    "id": "fvd-m4",
+    "at": "enunt",
+    "sec": "enunt",
+    "t": "mcq",
+    "q": "Relația matematică a principiului este:",
+    "o": [
+     "F₁ = F₂",
+     "F₁ = −F₂",
+     "F₁ + F₂ = 1",
+     "F₁ = 2F₂"
+    ],
+    "a": 1,
+    "e": "F₁ = −F₂ (vectori)."
+   },
+   {
+    "id": "fvd-m5",
+    "at": "exemple",
+    "sec": "exemple",
+    "t": "mcq",
+    "q": "Reacțiunea forței de apăsare este:",
+    "o": [
+     "greutatea",
+     "normala",
+     "frecarea",
+     "tensiunea"
+    ],
+    "a": 1,
+    "e": "Normala."
+   },
+   {
+    "id": "fvd-m6",
+    "at": "exemple",
+    "sec": "exemple",
+    "t": "tf",
+    "q": "Reacțiunea greutății este aplicată în centrul Pământului.",
+    "a": true,
+    "e": "Corpul atrage Pământul cu −G."
+   },
+   {
+    "id": "fvd-1",
+    "at": "final",
+    "sec": "enunt",
+    "t": "mcq",
+    "q": "Cine a formulat principiile mecanicii?",
+    "o": [
+     "Pascal",
+     "Newton",
+     "Arhimede",
+     "Torricelli"
+    ],
+    "a": 1,
+    "e": "Isaac Newton."
+   },
+   {
+    "id": "fvd-2",
+    "at": "final",
+    "sec": "pereche",
+    "t": "tf",
+    "q": "O forță de acțiune poate exista fără reacțiune.",
+    "a": false,
+    "e": "Forțele apar întotdeauna în pereche."
+   },
+   {
+    "id": "fvd-3",
+    "at": "final",
+    "sec": "enunt",
+    "t": "tf",
+    "q": "Legând două dinamometre identice, ambele indică aceeași valoare.",
+    "a": true,
+    "e": "Acțiunea și reacțiunea sunt egale."
+   },
+   {
+    "id": "fvd-4",
+    "at": "final",
+    "sec": "exemple",
+    "t": "num",
+    "q": "Un corp de 8 kg este atras de Pământ (g = 10 N/kg). Cu ce forță, în N, atrage corpul Pământul?",
+    "a": 80,
+    "e": "G = 80 N; reacțiunea are aceeași mărime."
+   },
+   {
+    "id": "fvd-5",
+    "at": "final",
+    "sec": "exemple",
+    "t": "match",
+    "q": "Potrivește acțiunea cu reacțiunea ei.",
+    "pairs": [
+     [
+      "Pământul atrage corpul",
+      "corpul atrage Pământul"
+     ],
+     [
+      "corpul apasă pe masă",
+      "masa acționează asupra corpului"
+     ],
+     [
+      "tălpile împing podeaua",
+      "podeaua împinge tălpile"
+     ]
+    ],
+    "e": "Fiecare reacțiune acționează pe celălalt corp."
+   },
+   {
+    "id": "fvd-6",
+    "at": "final",
+    "sec": "enunt",
+    "t": "mcq",
+    "q": "Cartea de pe masă este în echilibru pentru că:",
+    "o": [
+     "greutatea și normala acționează asupra ei și se anulează",
+     "acțiunea și reacțiunea se anulează",
+     "nu are inerție",
+     "masa o atrage"
+    ],
+    "a": 0,
+    "e": "Ambele forțe acționează asupra cărții."
+   },
+   {
+    "id": "fvd-7",
+    "at": "final",
+    "sec": "enunt",
+    "t": "tf",
+    "q": "O rachetă poate merge și în vid.",
+    "a": true,
+    "e": "Împinge gazele, iar gazele o împing."
+   },
+   {
+    "id": "fvd-8",
+    "at": "final",
+    "sec": "pereche",
+    "t": "mcq",
+    "q": "Într-o ciocnire dintre un camion și o mașină, forțele de contact sunt:",
+    "o": [
+     "mai mari asupra camionului",
+     "mai mari asupra mașinii",
+     "egale",
+     "zero"
+    ],
+    "a": 2,
+    "e": "Acțiune și reacțiune egale."
+   }
+  ],
+  "unit": "fizica-7-u2"
+ },
+ "calitatile-sunetului": {
+  "title": "Calitățile sunetului",
+  "subject": "Fizică",
+  "url": "fizica-7/calitatile-sunetului.html",
+  "q": [
+   {
+    "id": "fyq-m1",
+    "at": "instrumente",
+    "sec": "instrumente",
+    "t": "mcq",
+    "q": "Vioara este un instrument:",
+    "o": [
+     "de percuție",
+     "de suflat",
+     "cu coarde frecate",
+     "electric"
+    ],
+    "a": 2,
+    "e": "Coarde frecate cu arcușul."
+   },
+   {
+    "id": "fyq-m2",
+    "at": "instrumente",
+    "sec": "instrumente",
+    "t": "tf",
+    "q": "Toba este un instrument de percuție.",
+    "a": true,
+    "e": "Membrana ei e lovită."
+   },
+   {
+    "id": "fyq-m3",
+    "at": "calitati",
+    "sec": "calitati",
+    "t": "mcq",
+    "q": "Înălțimea unui sunet depinde de:",
+    "o": [
+     "frecvență",
+     "durată",
+     "amplitudine",
+     "timbru"
+    ],
+    "a": 0,
+    "e": "Mărimea fizică asociată înălțimii este frecvența."
+   },
+   {
+    "id": "fyq-m4",
+    "at": "calitati",
+    "sec": "calitati",
+    "t": "tf",
+    "q": "Tăria unui sunet se măsoară în decibeli.",
+    "a": true,
+    "e": "Nivelul de intensitate sonoră, în dB."
+   },
+   {
+    "id": "fyq-m5",
+    "at": "calitati",
+    "sec": "calitati",
+    "t": "mcq",
+    "q": "Calitatea care îți permite să deosebești două instrumente care cântă aceeași notă este:",
+    "o": [
+     "timbrul",
+     "durata",
+     "înălțimea",
+     "tăria"
+    ],
+    "a": 0,
+    "e": "Timbrul."
+   },
+   {
+    "id": "fyq-m6",
+    "at": "calitati",
+    "sec": "calitati",
+    "t": "num",
+    "q": "Pornești de la o notă cu frecvența de 100 Hz. Care e frecvența, în hertzi, a notei cu o octavă mai sus (frecvență dublă)?",
+    "a": 200,
+    "e": "O octavă mai sus: frecvența de 2 ori mai mare: 200 Hz."
+   },
+   {
+    "id": "fyq-1",
+    "at": "final",
+    "sec": "instrumente",
+    "t": "match",
+    "q": "Potrivește instrumentul cu categoria lui.",
+    "pairs": [
+     [
+      "toba",
+      "percuție"
+     ],
+     [
+      "naiul",
+      "suflat"
+     ],
+     [
+      "chitara",
+      "coarde"
+     ]
+    ],
+    "e": "Fiecare produce sunetul altfel."
+   },
+   {
+    "id": "fyq-2",
+    "at": "final",
+    "sec": "instrumente",
+    "t": "tf",
+    "q": "Pianul este, după manual, un instrument cu coarde lovite.",
+    "a": true,
+    "e": "Coardele lui sunt lovite de ciocănele."
+   },
+   {
+    "id": "fyq-3",
+    "at": "final",
+    "sec": "instrumente",
+    "t": "tf",
+    "q": "Tulnicul e un instrument de percuție.",
+    "a": false,
+    "e": "Corect: tulnicul e un instrument de suflat, tradițional."
+   },
+   {
+    "id": "fyq-4",
+    "at": "final",
+    "sec": "calitati",
+    "t": "mcq",
+    "q": "Care dintre următoarele note are frecvența cea mai mare?",
+    "o": [
+     "Do (261,6 Hz)",
+     "Mi (329,6 Hz)",
+     "La (440 Hz)",
+     "Si (493,9 Hz)"
+    ],
+    "a": 3,
+    "e": "Si, 493,9 Hz."
+   },
+   {
+    "id": "fyq-5",
+    "at": "final",
+    "sec": "calitati",
+    "t": "tf",
+    "q": "Sunetele ascuțite sunt sunete înalte, cu frecvență mare.",
+    "a": true,
+    "e": "Sunetele grave au frecvență mică."
+   },
+   {
+    "id": "fyq-6",
+    "at": "final",
+    "sec": "calitati",
+    "t": "mcq",
+    "q": "Durata unui sunet se calculează:",
+    "o": [
+     "din momentul impactului până la dispariția ultimei vibrații percepute",
+     "din momentul în care îl auzi până pleci",
+     "după frecvență",
+     "după culoare"
+    ],
+    "a": 0,
+    "e": "Aceasta e definiția din manual."
+   },
+   {
+    "id": "fyq-7",
+    "at": "final",
+    "sec": "calitati",
+    "t": "match",
+    "q": "Potrivește calitatea sunetului cu mărimea fizică asociată.",
+    "pairs": [
+     [
+      "înălțimea",
+      "frecvența"
+     ],
+     [
+      "tăria",
+      "nivelul de intensitate sonoră"
+     ],
+     [
+      "timbrul",
+      "forma undei, dată de sursă"
+     ]
+    ],
+    "e": "Durata nu are mărime separată în această lecție."
+   },
+   {
+    "id": "fyq-8",
+    "at": "final",
+    "sec": "calitati",
+    "t": "num",
+    "q": "O notă are frecvența de 330 Hz. O notă cu o octavă mai sus are frecvența dublă. Care este ea, în hertzi?",
+    "a": 660,
+    "e": "330 · 2 = 660 Hz."
+   }
+  ],
+  "unit": "fizica-7-u6"
+ },
+ "caracteristicile-sunetului": {
+  "title": "Caracteristicile undei sonore",
+  "subject": "Fizică",
+  "url": "fizica-7/caracteristicile-sunetului.html",
+  "q": [
+   {
+    "id": "fyc-m1",
+    "at": "amplitudine",
+    "sec": "amplitudine",
+    "t": "mcq",
+    "q": "Tăria unui sunet depinde de:",
+    "o": [
+     "frecvență",
+     "amplitudinea undei",
+     "lungimea de undă",
+     "temperatura sursei"
+    ],
+    "a": 1,
+    "e": "Amplitudine mai mare = sunet mai tare."
+   },
+   {
+    "id": "fyc-m2",
+    "at": "amplitudine",
+    "sec": "amplitudine",
+    "t": "tf",
+    "q": "Nivelul de intensitate sonoră se măsoară în decibeli.",
+    "a": true,
+    "e": "Unitatea este decibelul (dB)."
+   },
+   {
+    "id": "fyc-m3",
+    "at": "viteza",
+    "sec": "viteza",
+    "t": "num",
+    "q": "Un fulger cade la 1 020 m. După câte secunde auzi tunetul? (c = 340 m/s)",
+    "a": 3,
+    "e": "t = d / c = 1 020 / 340 = 3 s."
+   },
+   {
+    "id": "fyc-m4",
+    "at": "viteza",
+    "sec": "viteza",
+    "t": "mcq",
+    "q": "Sunetul se propagă cel mai repede în:",
+    "o": [
+     "aer",
+     "apă",
+     "oțel",
+     "vid"
+    ],
+    "a": 2,
+    "e": "În oțel: aproximativ 5 960 m/s."
+   },
+   {
+    "id": "fyc-m5",
+    "at": "frecventa",
+    "sec": "frecventa",
+    "t": "num",
+    "q": "O undă sonoră are frecvența de 170 Hz în aer (c = 340 m/s). Care este lungimea de undă, în metri?",
+    "a": 2,
+    "e": "λ = c / ν = 340 / 170 = 2 m."
+   },
+   {
+    "id": "fyc-m6",
+    "at": "frecventa",
+    "sec": "frecventa",
+    "t": "tf",
+    "q": "Urechea omului aude în general sunete cu frecvența între 20 Hz și 20 kHz.",
+    "a": true,
+    "e": "Sub 20 Hz sunt infrasunete, peste 20 kHz ultrasunete."
+   },
+   {
+    "id": "fyc-m7",
+    "at": "aplicatii",
+    "sec": "aplicatii",
+    "t": "tf",
+    "q": "Ecograful și sonarul folosesc ultrasunete.",
+    "a": true,
+    "e": "Folosesc ecoul ultrasunetelor."
+   },
+   {
+    "id": "fyc-1",
+    "at": "final",
+    "sec": "amplitudine",
+    "t": "tf",
+    "q": "Un sunet produs de o sursă cu amplitudine mai mare este mai tare.",
+    "a": true,
+    "e": "Amplitudinea determină tăria."
+   },
+   {
+    "id": "fyc-2",
+    "at": "final",
+    "sec": "viteza",
+    "t": "mcq",
+    "q": "Viteza sunetului în aer la 15 °C este aproximativ:",
+    "o": [
+     "34 m/s",
+     "340 m/s",
+     "3 400 m/s",
+     "300 000 km/s"
+    ],
+    "a": 1,
+    "e": "Cam 340 m/s."
+   },
+   {
+    "id": "fyc-3",
+    "at": "final",
+    "sec": "viteza",
+    "t": "num",
+    "q": "Un sunet merge prin apă cu 1 500 m/s. Ce distanță parcurge în 2 s, în metri?",
+    "a": 3000,
+    "e": "d = c · t = 1 500 · 2 = 3 000 m."
+   },
+   {
+    "id": "fyc-4",
+    "at": "final",
+    "sec": "viteza",
+    "t": "tf",
+    "q": "Viteza sunetului în aer crește când crește temperatura.",
+    "a": true,
+    "e": "331 m/s la 0 °C, 340 m/s la 15 °C, 366 m/s la 100 °C."
+   },
+   {
+    "id": "fyc-5",
+    "at": "final",
+    "sec": "frecventa",
+    "t": "match",
+    "q": "Potrivește domeniul cu frecvențele lui.",
+    "pairs": [
+     [
+      "infrasunete",
+      "sub 20 Hz"
+     ],
+     [
+      "sunete audibile",
+      "20 Hz – 20 kHz"
+     ],
+     [
+      "ultrasunete",
+      "peste 20 kHz"
+     ]
+    ],
+    "e": "Urechea umană aude doar sunetele."
+   },
+   {
+    "id": "fyc-6",
+    "at": "final",
+    "sec": "frecventa",
+    "t": "num",
+    "q": "Un sunet are frecvența de 500 Hz și se propagă cu 340 m/s. Cât este perioada, în milisecunde?",
+    "a": 2,
+    "e": "T = 1 / 500 s = 0,002 s = 2 ms."
+   },
+   {
+    "id": "fyc-7",
+    "at": "final",
+    "sec": "frecventa",
+    "t": "tf",
+    "q": "Dacă frecvența unui sunet crește, lungimea de undă din același mediu scade.",
+    "a": true,
+    "e": "λ = c / ν."
+   },
+   {
+    "id": "fyc-8",
+    "at": "final",
+    "sec": "aplicatii",
+    "t": "mcq",
+    "q": "Câte semnale pe minut emiți ca să ceri ajutor, după codul internațional pe munte?",
+    "o": [
+     "3",
+     "6",
+     "9",
+     "12"
+    ],
+    "a": 1,
+    "e": "6 pe minut, apoi un minut pauză; răspunsul: 3 pe minut."
+   }
+  ],
+  "unit": "fizica-7-u6"
+ },
  "centrul-greutate": {
   "title": "Centrul de greutate",
   "subject": "Fizică",
@@ -40531,6 +41084,867 @@ window.BANK = {
    }
   ],
   "unit": "fizica-7-u4"
+ },
+ "compunerea-fortelor": {
+  "title": "Compunerea forțelor. Regula paralelogramului",
+  "subject": "Fizică",
+  "url": "fizica-7/compunerea-fortelor.html",
+  "q": [
+   {
+    "id": "fvh-m1",
+    "at": "compunere",
+    "sec": "compunere",
+    "t": "mcq",
+    "q": "A compune două forțe înseamnă a afla:",
+    "o": [
+     "diferența mărimilor",
+     "rezultanta lor",
+     "masa",
+     "frecarea"
+    ],
+    "a": 1,
+    "e": "Rezultanta."
+   },
+   {
+    "id": "fvh-m2",
+    "at": "compunere",
+    "sec": "compunere",
+    "t": "tf",
+    "q": "Relația R = F₁ + F₂ (vectorială) este o adunare de numere.",
+    "a": false,
+    "e": "Este o construcție geometrică."
+   },
+   {
+    "id": "fvh-m3",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Rezultanta este:",
+    "o": [
+     "latura paralelogramului",
+     "diagonala care pleacă din punctul de aplicație",
+     "orice diagonală",
+     "înălțimea"
+    ],
+    "a": 1,
+    "e": "Diagonala din O."
+   },
+   {
+    "id": "fvh-m4",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Mărimea rezultantei se măsoară cu:",
+    "o": [
+     "raportorul",
+     "rigla",
+     "dinamometrul",
+     "compasul"
+    ],
+    "a": 1,
+    "e": "Lungimea diagonalei, cu rigla, apoi la scară."
+   },
+   {
+    "id": "fvh-m5",
+    "at": "unghi",
+    "sec": "unghi",
+    "t": "mcq",
+    "q": "Rezultanta a două forțe este maximă când unghiul dintre ele este:",
+    "o": [
+     "0°",
+     "90°",
+     "120°",
+     "180°"
+    ],
+    "a": 0,
+    "e": "Se adună mărimile."
+   },
+   {
+    "id": "fvh-m6",
+    "at": "unghi",
+    "sec": "unghi",
+    "t": "num",
+    "q": "Forțe de 12 N și 20 N, sensuri opuse, aceeași direcție. Rezultanta (N):",
+    "a": 8,
+    "e": "20 − 12 = 8 N."
+   },
+   {
+    "id": "fvh-1",
+    "at": "final",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Metoda cu compasul pentru paralelogram este:",
+    "o": [
+     "a laturilor egale",
+     "a diagonalelor",
+     "a unghiurilor",
+     "a scării"
+    ],
+    "a": 0,
+    "e": "Arce de cerc cu razele egale cu forțele."
+   },
+   {
+    "id": "fvh-2",
+    "at": "final",
+    "sec": "unghi",
+    "t": "num",
+    "q": "Forțele de 3 N și 4 N sunt perpendiculare. Rezultanta (N):",
+    "a": 5,
+    "e": "√(9 + 16) = 5 N."
+   },
+   {
+    "id": "fvh-3",
+    "at": "final",
+    "sec": "unghi",
+    "t": "tf",
+    "q": "Rezultanta minimă a două forțe se obține la α = 180°.",
+    "a": true,
+    "e": "R = |F₁ − F₂|."
+   },
+   {
+    "id": "fvh-4",
+    "at": "final",
+    "sec": "unghi",
+    "t": "num",
+    "q": "Forțele F₁ = F₂ = 10 N au unghiul de 180° între ele. Rezultanta (N):",
+    "a": 0,
+    "e": "Se anulează."
+   },
+   {
+    "id": "fvh-5",
+    "at": "final",
+    "sec": "regula",
+    "t": "tf",
+    "q": "Regula paralelogramului se aplică oricăror două mărimi vectoriale de același fel.",
+    "a": true,
+    "e": "De exemplu și vitezelor."
+   },
+   {
+    "id": "fvh-6",
+    "at": "final",
+    "sec": "unghi",
+    "t": "mcq",
+    "q": "Forțe de 5 N și 12 N, perpendiculare. Rezultanta:",
+    "o": [
+     "7 N",
+     "13 N",
+     "17 N",
+     "60 N"
+    ],
+    "a": 1,
+    "e": "√(25 + 144) = 13."
+   },
+   {
+    "id": "fvh-7",
+    "at": "final",
+    "sec": "compunere",
+    "t": "match",
+    "q": "Potrivește noțiunea cu descrierea.",
+    "pairs": [
+     [
+      "compunerea forțelor",
+      "aflarea rezultantei"
+     ],
+     [
+      "forțe concurente",
+      "au același punct de aplicație"
+     ],
+     [
+      "regula paralelogramului",
+      "construcția rezultantei a două forțe"
+     ]
+    ],
+    "e": "Noțiunile lecției."
+   },
+   {
+    "id": "fvh-8",
+    "at": "final",
+    "sec": "unghi",
+    "t": "mcq",
+    "q": "Cu cât unghiul dintre două forțe date crește de la 0° la 180°, rezultanta:",
+    "o": [
+     "crește",
+     "scade",
+     "rămâne constantă",
+     "devine nulă mereu"
+    ],
+    "a": 1,
+    "e": "Scade de la F₁ + F₂ la |F₁ − F₂|."
+   }
+  ],
+  "unit": "fizica-7-u2"
+ },
+ "concepte-modele-recap": {
+  "title": "Recapitulare: Concepte și modele matematice",
+  "subject": "Fizică",
+  "url": "fizica-7/concepte-modele-recap.html",
+  "q": [
+   {
+    "id": "fu6-m1",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește noțiunea cu descrierea.",
+    "pairs": [
+     [
+      "mărime scalară",
+      "valoare numerică + unitate"
+     ],
+     [
+      "mărime vectorială",
+      "are și direcție și sens"
+     ],
+     [
+      "sin α",
+      "cateta opusă / ipotenuza"
+     ],
+     [
+      "x mediu ± Δx mediu",
+      "rezultatul unei măsurători"
+     ]
+    ],
+    "e": "Cele patru idei principale ale unității."
+   },
+   {
+    "id": "fu6-m2",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Forța și viteza sunt mărimi vectoriale.",
+    "a": true,
+    "e": "Împreună cu accelerația, sunt cele trei mărimi vectoriale din clasa a VII-a."
+   },
+   {
+    "id": "fu6-m3",
+    "at": "test",
+    "sec": "test",
+    "t": "num",
+    "q": "O rampă de 20 m face cu orizontala 30°. Cât este înălțimea capătului de sus, în m?",
+    "a": 10,
+    "e": "h = 20 · sin 30° = 10 m."
+   },
+   {
+    "id": "fu6-m4",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Doi vectori de câte 10 N, pe aceeași dreaptă, cu sensuri contrare, sunt:",
+    "o": [
+     "egali",
+     "opuși",
+     "perpendiculari",
+     "scalari"
+    ],
+    "a": 1,
+    "e": "Vectori opuși."
+   },
+   {
+    "id": "fu6-m5",
+    "at": "teste",
+    "sec": "teste",
+    "t": "tf",
+    "q": "Testele recapitulative ale unității dau 1 punct din oficiu, ca la școală.",
+    "a": true,
+    "e": "9 puncte pentru întrebări și 1 punct din oficiu."
+   },
+   {
+    "id": "fu6-1",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Care dintre aceste mărimi este vectorială?",
+    "o": [
+     "masa",
+     "densitatea",
+     "forța",
+     "volumul"
+    ],
+    "a": 2,
+    "e": "Forța are punct de aplicație, direcție, sens și mărime."
+   },
+   {
+    "id": "fu6-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Cu ce instrument se măsoară forța?",
+    "o": [
+     "cântarul",
+     "dinamometrul",
+     "cronometrul",
+     "termometrul"
+    ],
+    "a": 1,
+    "e": "Dinamometrul."
+   },
+   {
+    "id": "fu6-3",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Cos 60° = sin 30°.",
+    "a": true,
+    "e": "cos x° = sin (90° − x°)."
+   },
+   {
+    "id": "fu6-4",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Ultima etapă a unui experiment este:",
+    "o": [
+     "tema",
+     "tabelul de date",
+     "sursele de erori",
+     "materialele"
+    ],
+    "a": 2,
+    "e": "Sursele de erori încheie referatul."
+   },
+   {
+    "id": "fu6-5",
+    "at": "final",
+    "sec": "test",
+    "t": "num",
+    "q": "Catetele unui triunghi dreptunghic sunt 6 cm și 8 cm. Cât măsoară ipotenuza, în cm?",
+    "a": 10,
+    "e": "6² + 8² = 36 + 64 = 100, deci 10 cm."
+   },
+   {
+    "id": "fu6-6",
+    "at": "final",
+    "sec": "test",
+    "t": "num",
+    "q": "Scara este 5 N pentru 1 cm. Ce lungime are săgeata pentru 45 N, în cm?",
+    "a": 9,
+    "e": "45 / 5 = 9 cm."
+   },
+   {
+    "id": "fu6-7",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Temperatura de −10 °C este o mărime vectorială.",
+    "a": false,
+    "e": "Corect: este scalară."
+   },
+   {
+    "id": "fu6-8",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Dilatarea este un fenomen fizic.",
+    "a": true,
+    "e": "Corpurile își măresc dimensiunile când se încălzesc."
+   }
+  ],
+  "unit": "fizica-7-u1"
+ },
+ "conservarea-energiei": {
+  "title": "Conservarea energiei mecanice",
+  "subject": "Fizică",
+  "url": "fizica-7/conservarea-energiei.html",
+  "q": [
+   {
+    "id": "fwf-m1",
+    "at": "legea",
+    "sec": "legea",
+    "t": "mcq",
+    "q": "Într-un sistem izolat, fără frecări, energia mecanică totală:",
+    "o": [
+     "crește",
+     "scade",
+     "este constantă",
+     "este mereu zero"
+    ],
+    "a": 2,
+    "e": "E = Ec + Ep = const."
+   },
+   {
+    "id": "fwf-m2",
+    "at": "legea",
+    "sec": "legea",
+    "t": "tf",
+    "q": "În căderea liberă, energia cinetică a corpului scade pe măsură ce el cade.",
+    "a": false,
+    "e": "Corect: Ec crește (viteza crește), iar Ep scade; suma e constantă."
+   },
+   {
+    "id": "fwf-m3",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Un corp cade liber de la 20 m. Cu ce viteză ajunge la sol, în m/s? (g = 10 m/s²)",
+    "a": 20,
+    "e": "v = √(2 · 10 · 20) = √400 = 20 m/s."
+   },
+   {
+    "id": "fwf-m4",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "O minge e aruncată vertical în sus cu 10 m/s. Până la ce înălțime urcă, în metri? (g = 10 m/s², fără frecare)",
+    "a": 5,
+    "e": "h = v₀² / (2g) = 100 / 20 = 5 m."
+   },
+   {
+    "id": "fwf-m5",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "Viteza unui corp care coboară fără frecare de la înălțimea h, din repaus, depinde de:",
+    "o": [
+     "masa lui și h",
+     "doar h (și g)",
+     "doar masa",
+     "forma traseului"
+    ],
+    "a": 1,
+    "e": "v = √(2gh): masa se simplifică; forma traseului nu contează, fără frecare."
+   },
+   {
+    "id": "fwf-m6",
+    "at": "frecare",
+    "sec": "frecare",
+    "t": "tf",
+    "q": "Dacă există frecări, energia totală (mecanică + termică) se conservă, dar cea mecanică scade.",
+    "a": true,
+    "e": "O parte din energia mecanică devine energie termică."
+   },
+   {
+    "id": "fwf-1",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "O sanie pornește din repaus din vârful unei pante de 45 m și alunecă fără frecare. Cu ce viteză ajunge jos, în m/s? (g = 10 m/s²)",
+    "a": 30,
+    "e": "v = √(2 · 10 · 45) = 30 m/s."
+   },
+   {
+    "id": "fwf-2",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Un con cade din vârful unui copac înalt de 80 m. Cu ce viteză ajunge la sol, în m/s, fără frecarea cu aerul? (g = 10 m/s²)",
+    "a": 40,
+    "e": "v = √(2 · 10 · 80) = √1 600 = 40 m/s."
+   },
+   {
+    "id": "fwf-3",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "O minge e aruncată vertical în sus cu 20 m/s. La ce înălțime, în metri, energia ei cinetică este egală cu energia potențială? (g = 10 m/s²)",
+    "a": 10,
+    "e": "E = m · v₀² / 2. La Ec = Ep, Ep = E / 2: m · g · h = m · v₀² / 4 → h = 400 / 40 = 10 m."
+   },
+   {
+    "id": "fwf-4",
+    "at": "final",
+    "sec": "legea",
+    "t": "mcq",
+    "q": "Ce se întâmplă cu energia mecanică a unei mingi care se rostogolește pe orizontală până se oprește?",
+    "o": [
+     "dispare complet",
+     "se transformă în energie termică",
+     "devine energie potențială",
+     "crește"
+    ],
+    "a": 1,
+    "e": "Frecarea transformă energia cinetică în energie termică."
+   },
+   {
+    "id": "fwf-5",
+    "at": "final",
+    "sec": "legea",
+    "t": "match",
+    "q": "Potrivește momentul de pe tobogan cu starea energiei.",
+    "pairs": [
+     [
+      "în vârf, pornind din repaus",
+      "Ep maximă, Ec zero"
+     ],
+     [
+      "la baza pantei",
+      "Ep zero, Ec maximă"
+     ],
+     [
+      "la mijlocul înălțimii",
+      "Ec și Ep egale"
+     ]
+    ],
+    "e": "Fără frecare: sus tot Ep, jos tot Ec, la mijloc jumătate-jumătate."
+   },
+   {
+    "id": "fwf-6",
+    "at": "final",
+    "sec": "legea",
+    "t": "tf",
+    "q": "Legea conservării energiei mecanice se aplică și în prezența frecărilor, fără nicio modificare.",
+    "a": false,
+    "e": "Corect: legea se aplică într-un sistem izolat, fără frecări; cu frecări, energia mecanică scade."
+   },
+   {
+    "id": "fwf-7",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Un trenuleț de 350 kg pornește din repaus de la 125 m și ajunge, fără frecare, la baza unei pante (nivelul zero). Care e viteza lui acolo, în m/s? (g = 10 m/s²)",
+    "a": 50,
+    "e": "v = √(2 · 10 · 125) = √2 500 = 50 m/s."
+   },
+   {
+    "id": "fwf-8",
+    "at": "final",
+    "sec": "legea",
+    "t": "mcq",
+    "q": "Într-un sistem izolat, un corp urcă: ce se întâmplă cu energiile lui?",
+    "o": [
+     "Ec crește, Ep scade",
+     "Ec scade, Ep crește",
+     "ambele cresc",
+     "ambele scad"
+    ],
+    "a": 1,
+    "e": "Suma E rămâne constantă: ce pierde Ec câștigă Ep."
+   }
+  ],
+  "unit": "fizica-7-u3"
+ },
+ "conversia-energiei": {
+  "title": "Metode de conversie a energiei mecanice (extindere)",
+  "subject": "Fizică",
+  "url": "fizica-7/conversia-energiei.html",
+  "q": [
+   {
+    "id": "fwg-m1",
+    "at": "tobogan",
+    "sec": "tobogan",
+    "t": "mcq",
+    "q": "Pe un tobogan, când trenulețul coboară (fără frecare):",
+    "o": [
+     "Ep crește, Ec scade",
+     "Ep scade, Ec crește",
+     "ambele cresc",
+     "ambele scad"
+    ],
+    "a": 1,
+    "e": "Pierde energie potențială și capătă viteză."
+   },
+   {
+    "id": "fwg-m2",
+    "at": "tobogan",
+    "sec": "tobogan",
+    "t": "tf",
+    "q": "Pe un tobogan fără frecări, suma Ec + Ep rămâne constantă.",
+    "a": true,
+    "e": "Energia mecanică se conservă."
+   },
+   {
+    "id": "fwg-m3",
+    "at": "hidro",
+    "sec": "hidro",
+    "t": "mcq",
+    "q": "Într-o hidrocentrală, turbina e pusă în mișcare de:",
+    "o": [
+     "vânt",
+     "apa care cade din lac",
+     "curentul electric",
+     "Soare"
+    ],
+    "a": 1,
+    "e": "Energia apei (potențială, apoi cinetică) rotește turbina."
+   },
+   {
+    "id": "fwg-m4",
+    "at": "alimente",
+    "sec": "alimente",
+    "t": "num",
+    "q": "Un aliment furnizează 100 kcal. Câți kJ înseamnă, dacă 1 kcal ≈ 4,2 kJ?",
+    "a": 420,
+    "e": "100 · 4,2 = 420 kJ."
+   },
+   {
+    "id": "fwg-m5",
+    "at": "alimente",
+    "sec": "alimente",
+    "t": "tf",
+    "q": "Aproximativ jumătate din energia din hrană e folosită pentru procesele esențiale ale organismului (respirație, circulație, temperatură).",
+    "a": true,
+    "e": "Restul poate fi transformat de mușchi în lucru mecanic."
+   },
+   {
+    "id": "fwg-1",
+    "at": "final",
+    "sec": "alimente",
+    "t": "num",
+    "q": "Bananele au 277 kJ la 100 g. Câți kJ furnizează 200 g de banane?",
+    "a": 554,
+    "e": "200 g = 2 · 100 g, deci 2 · 277 = 554 kJ."
+   },
+   {
+    "id": "fwg-2",
+    "at": "final",
+    "sec": "alimente",
+    "t": "num",
+    "q": "Un aliment furnizează 840 kJ. Câte kcal sunt, dacă 1 kcal ≈ 4,2 kJ?",
+    "a": 200,
+    "e": "840 / 4,2 = 200 kcal."
+   },
+   {
+    "id": "fwg-3",
+    "at": "final",
+    "sec": "alimente",
+    "t": "tf",
+    "q": "Caloria este energia necesară ca să încălzești 1 g de apă cu 1 °C.",
+    "a": true,
+    "e": "Aceasta este definiția caloriei din manual; 1 cal ≈ 4,2 J."
+   },
+   {
+    "id": "fwg-4",
+    "at": "final",
+    "sec": "hidro",
+    "t": "mcq",
+    "q": "Care e ordinea corectă a energiilor într-o hidrocentrală?",
+    "o": [
+     "electrică → cinetică → potențială",
+     "potențială → cinetică → electrică",
+     "cinetică → electrică → potențială",
+     "potențială → electrică → cinetică"
+    ],
+    "a": 1,
+    "e": "Apa de sus (Ep) coboară (Ec), rotește turbina și generatorul dă energie electrică."
+   },
+   {
+    "id": "fwg-5",
+    "at": "final",
+    "sec": "hidro",
+    "t": "match",
+    "q": "Potrivește dispozitivul cu transformarea de energie.",
+    "pairs": [
+     [
+      "toboganul fără frecări",
+      "energie potențială ↔ energie cinetică"
+     ],
+     [
+      "motorul cu ardere",
+      "energie chimică → termică → mecanică"
+     ],
+     [
+      "motorul electric",
+      "energie electrică → mecanică"
+     ]
+    ],
+    "e": "Fiecare dispozitiv transformă energia dintr-o formă în alta."
+   },
+   {
+    "id": "fwg-6",
+    "at": "final",
+    "sec": "alimente",
+    "t": "num",
+    "q": "Pâinea are 1 000 kJ la 100 g. Câte grame de pâine furnizează 500 kJ?",
+    "a": 50,
+    "e": "500 kJ este jumătate din 1 000 kJ, deci 50 g."
+   },
+   {
+    "id": "fwg-7",
+    "at": "final",
+    "sec": "tobogan",
+    "t": "mcq",
+    "q": "Cine compensează frecările mici ale unui tobogan de parc?",
+    "o": [
+     "un motor",
+     "greutatea trenului",
+     "gravitația",
+     "vântul"
+    ],
+    "a": 0,
+    "e": "Un motor adaugă energia pierdută prin frecări."
+   },
+   {
+    "id": "fwg-8",
+    "at": "final",
+    "sec": "alimente",
+    "t": "tf",
+    "q": "Cifra de 10 000 kJ pe zi este orientativă și diferă după vârstă, sex și activitate.",
+    "a": true,
+    "e": "Necesarul de energie nu e același pentru toți."
+   }
+  ],
+  "unit": "fizica-7-u3"
+ },
+ "dinamometrul": {
+  "title": "Măsurarea forțelor. Dinamometrul",
+  "subject": "Fizică",
+  "url": "fizica-7/dinamometrul.html",
+  "q": [
+   {
+    "id": "fvf-m1",
+    "at": "dinamometru",
+    "sec": "dinamometru",
+    "t": "mcq",
+    "q": "Înainte de măsurare, acul dinamometrului trebuie să fie:",
+    "o": [
+     "la maxim",
+     "la zero",
+     "oriunde",
+     "la jumătate"
+    ],
+    "a": 1,
+    "e": "În dreptul diviziunii zero."
+   },
+   {
+    "id": "fvf-m2",
+    "at": "dinamometru",
+    "sec": "dinamometru",
+    "t": "tf",
+    "q": "Dinamometrul poate măsura și greutatea unui corp atârnat.",
+    "a": true,
+    "e": "Greutatea este o forță."
+   },
+   {
+    "id": "fvf-m3",
+    "at": "investigatie",
+    "sec": "investigatie",
+    "t": "mcq",
+    "q": "Un corp este tras uniform și dinamometrul indică 3 N. Forța de frecare este:",
+    "o": [
+     "1,5 N",
+     "3 N",
+     "6 N",
+     "0 N"
+    ],
+    "a": 1,
+    "e": "Mișcare uniformă: tracțiunea egală cu frecarea."
+   },
+   {
+    "id": "fvf-m4",
+    "at": "investigatie",
+    "sec": "investigatie",
+    "t": "tf",
+    "q": "Cât timp corpul rămâne în repaus, frecarea statică este egală cu tracțiunea.",
+    "a": true,
+    "e": "R = 0 pe orizontală."
+   },
+   {
+    "id": "fvf-m5",
+    "at": "concluzii",
+    "sec": "concluzii",
+    "t": "mcq",
+    "q": "Frecarea statică maximă este, în general:",
+    "o": [
+     "mai mică decât cea la alunecare",
+     "puțin mai mare decât cea la alunecare",
+     "zero",
+     "egală cu greutatea"
+    ],
+    "a": 1,
+    "e": "μ < μs."
+   },
+   {
+    "id": "fvf-m6",
+    "at": "concluzii",
+    "sec": "concluzii",
+    "t": "num",
+    "q": "Un corp are N = 50 N și μs = 0,8. Ffs max, în N, este:",
+    "a": 40,
+    "e": "0,8 · 50 = 40 N."
+   },
+   {
+    "id": "fvf-1",
+    "at": "final",
+    "sec": "concluzii",
+    "t": "tf",
+    "q": "Frecarea la alunecare crește când crește forța de apăsare.",
+    "a": true,
+    "e": "Ff = μ · N."
+   },
+   {
+    "id": "fvf-2",
+    "at": "final",
+    "sec": "concluzii",
+    "t": "mcq",
+    "q": "Care NU influențează frecarea?",
+    "o": [
+     "natura suprafețelor",
+     "forța de apăsare",
+     "starea de repaus sau mișcare",
+     "culoarea corpului"
+    ],
+    "a": 3,
+    "e": "Culoarea nu contează."
+   },
+   {
+    "id": "fvf-3",
+    "at": "final",
+    "sec": "investigatie",
+    "t": "num",
+    "q": "Un dinamometru orizontal indică 12 N în timp ce trage uniform un corp. Cât este frecarea, în N?",
+    "a": 12,
+    "e": "R = 0."
+   },
+   {
+    "id": "fvf-4",
+    "at": "final",
+    "sec": "concluzii",
+    "t": "num",
+    "q": "Un corp de 5 kg are μ = 0,3 (g = 10 N/kg). Cât este Ff la alunecare, în N?",
+    "a": 15,
+    "e": "N = 50; Ff = 15 N."
+   },
+   {
+    "id": "fvf-5",
+    "at": "final",
+    "sec": "concluzii",
+    "t": "match",
+    "q": "Potrivește frecarea cu situația.",
+    "pairs": [
+     [
+      "frecare statică",
+      "corpul rămâne în repaus"
+     ],
+     [
+      "frecare la alunecare",
+      "corpul alunecă"
+     ]
+    ],
+    "e": "Statică: repaus; la alunecare: mișcare relativă."
+   },
+   {
+    "id": "fvf-6",
+    "at": "final",
+    "sec": "concluzii",
+    "t": "tf",
+    "q": "Pe gheață, μ este mai mic decât pe oțel.",
+    "a": true,
+    "e": "Gheață pe gheață: 0,03; oțel pe oțel: 0,57."
+   },
+   {
+    "id": "fvf-7",
+    "at": "final",
+    "sec": "dinamometru",
+    "t": "mcq",
+    "q": "Instrumentul pentru măsurarea forței este:",
+    "o": [
+     "termometrul",
+     "dinamometrul",
+     "cronometrul",
+     "rigla"
+    ],
+    "a": 1,
+    "e": "Dinamometrul."
+   },
+   {
+    "id": "fvf-8",
+    "at": "final",
+    "sec": "investigatie",
+    "t": "tf",
+    "q": "În repaus, dacă mărești tracțiunea, frecarea statică crește (până la valoarea ei maximă).",
+    "a": true,
+    "e": "Se opune mereu forței aplicate, până la Ffs max."
+   }
+  ],
+  "unit": "fizica-7-u2"
  },
  "echilibru-energie": {
   "title": "Echilibrul corpurilor și energia potențială",
@@ -40850,6 +42264,1946 @@ window.BANK = {
    }
   ],
   "unit": "fizica-7-u4"
+ },
+ "ecoul": {
+  "title": "Propagarea sunetelor. Ecoul",
+  "subject": "Fizică",
+  "url": "fizica-7/ecoul.html",
+  "q": [
+   {
+    "id": "fye-m1",
+    "at": "reflexia",
+    "sec": "reflexia",
+    "t": "tf",
+    "q": "La reflexia undei, unghiul de incidență este egal cu unghiul de reflexie.",
+    "a": true,
+    "e": "i = r."
+   },
+   {
+    "id": "fye-m2",
+    "at": "reflexia",
+    "sec": "reflexia",
+    "t": "mcq",
+    "q": "Reflexia este:",
+    "o": [
+     "întoarcerea undei în mediul din care a plecat",
+     "trecerea undei în alt mediu",
+     "dispariția undei",
+     "mărirea frecvenței"
+    ],
+    "a": 0,
+    "e": "Fenomenul apare la suprafața de separare dintre două medii."
+   },
+   {
+    "id": "fye-m3",
+    "at": "ecou",
+    "sec": "ecou",
+    "t": "mcq",
+    "q": "Ecoul se aude când sunetul reflectat se întoarce după:",
+    "o": [
+     "mai puțin de 0,1 s",
+     "mai mult de 0,1 s",
+     "exact 1 s",
+     "oricând"
+    ],
+    "a": 1,
+    "e": "t > 0,1 s."
+   },
+   {
+    "id": "fye-m4",
+    "at": "ecou",
+    "sec": "ecou",
+    "t": "num",
+    "q": "Un ecou se aude după 1 s. La ce distanță e obstacolul, în metri? (c = 340 m/s)",
+    "a": 170,
+    "e": "d = c · t / 2 = 340 · 1 / 2 = 170 m."
+   },
+   {
+    "id": "fye-m5",
+    "at": "aplicatii",
+    "sec": "aplicatii",
+    "t": "mcq",
+    "q": "Aparatul care măsoară adâncimea mării cu ultrasunete este:",
+    "o": [
+     "termometrul",
+     "sonarul",
+     "barometrul",
+     "dinamometrul"
+    ],
+    "a": 1,
+    "e": "Sonarul."
+   },
+   {
+    "id": "fye-m6",
+    "at": "aplicatii",
+    "sec": "aplicatii",
+    "t": "tf",
+    "q": "Liliacul se orientează noaptea prin ecolocație.",
+    "a": true,
+    "e": "Emite ultrasunete și ascultă ecoul."
+   },
+   {
+    "id": "fye-1",
+    "at": "final",
+    "sec": "ecou",
+    "t": "tf",
+    "q": "Reverberația apare când timpul de întoarcere al sunetului este mai mic de 0,1 s.",
+    "a": true,
+    "e": "Sunetul reflectat se amestecă cu cel inițial."
+   },
+   {
+    "id": "fye-2",
+    "at": "final",
+    "sec": "ecou",
+    "t": "match",
+    "q": "Potrivește fenomenul cu condiția lui.",
+    "pairs": [
+     [
+      "ecou",
+      "t > 0,1 s"
+     ],
+     [
+      "reverberație",
+      "t < 0,1 s"
+     ],
+     [
+      "distanța minimă pentru ecou în aer",
+      "17 m"
+     ]
+    ],
+    "e": "17 m = 340 · 0,1 / 2."
+   },
+   {
+    "id": "fye-3",
+    "at": "final",
+    "sec": "ecou",
+    "t": "num",
+    "q": "Care este distanța minimă, în metri, pentru care auzi ecoul în aer? (c = 340 m/s, t = 0,1 s)",
+    "a": 17,
+    "e": "d = c · t / 2 = 340 · 0,1 / 2 = 17 m."
+   },
+   {
+    "id": "fye-4",
+    "at": "final",
+    "sec": "ecou",
+    "t": "mcq",
+    "q": "De ce se aude ecoul mai încet decât sunetul inițial?",
+    "o": [
+     "o parte din energie e absorbită de obstacol",
+     "sunetul se răcește",
+     "frecvența scade",
+     "viteza crește"
+    ],
+    "a": 0,
+    "e": "Obstacolul absoarbe o parte din energia undei."
+   },
+   {
+    "id": "fye-5",
+    "at": "final",
+    "sec": "aplicatii",
+    "t": "num",
+    "q": "Ecoul unui sonar se întoarce după 2 s. Viteza sunetului în apă e 1 500 m/s. Care este adâncimea, în metri?",
+    "a": 1500,
+    "e": "Drumul dus-întors: 1 500 · 2 = 3 000 m; adâncimea: 1 500 m."
+   },
+   {
+    "id": "fye-6",
+    "at": "final",
+    "sec": "aplicatii",
+    "t": "tf",
+    "q": "Ecograful folosește ultrasunete pentru a scana țesuturile.",
+    "a": true,
+    "e": "Ecoul ultrasunetelor ajută la determinarea poziției structurilor."
+   },
+   {
+    "id": "fye-7",
+    "at": "final",
+    "sec": "reflexia",
+    "t": "tf",
+    "q": "Unda incidentă, normala și unda reflectată sunt în același plan.",
+    "a": true,
+    "e": "Prima lege a reflexiei."
+   },
+   {
+    "id": "fye-8",
+    "at": "final",
+    "sec": "aplicatii",
+    "t": "mcq",
+    "q": "Care animal folosește ecolocația?",
+    "o": [
+     "delfinul",
+     "vaca",
+     "calul",
+     "găina"
+    ],
+    "a": 0,
+    "e": "Delfinii și liliecii."
+   }
+  ],
+  "unit": "fizica-7-u6"
+ },
+ "energia-cinetica": {
+  "title": "Energia cinetică",
+  "subject": "Fizică",
+  "url": "fizica-7/energia-cinetica.html",
+  "q": [
+   {
+    "id": "fwc-m1",
+    "at": "energie",
+    "sec": "energie",
+    "t": "mcq",
+    "q": "Energia reprezintă:",
+    "o": [
+     "o forță",
+     "capacitatea unui sistem de a efectua lucru mecanic",
+     "o viteză",
+     "o masă"
+    ],
+    "a": 1,
+    "e": "Energia măsoară capacitatea de a efectua lucru mecanic; se exprimă în joule."
+   },
+   {
+    "id": "fwc-m2",
+    "at": "formula",
+    "sec": "formula",
+    "t": "num",
+    "q": "Un corp de 4 kg are viteza de 5 m/s. Ce energie cinetică are, în jouli?",
+    "a": 50,
+    "e": "Ec = 4 · 25 / 2 = 50 J."
+   },
+   {
+    "id": "fwc-m3",
+    "at": "formula",
+    "sec": "formula",
+    "t": "num",
+    "q": "Viteza unui corp se triplează. De câte ori crește energia lui cinetică?",
+    "a": 9,
+    "e": "Ec depinde de v²: 3² = 9."
+   },
+   {
+    "id": "fwc-m4",
+    "at": "formula",
+    "sec": "formula",
+    "t": "num",
+    "q": "Un autobuz merge cu 72 km/h. Cât este viteza în m/s?",
+    "a": 20,
+    "e": "72 / 3,6 = 20 m/s."
+   },
+   {
+    "id": "fwc-m5",
+    "at": "teorema",
+    "sec": "teorema",
+    "t": "num",
+    "q": "Forța rezultantă efectuează 500 J asupra unui corp aflat inițial în repaus. Ce energie cinetică are corpul la final, în jouli?",
+    "a": 500,
+    "e": "ΔEc = L total = 500 J; Ec inițială = 0, deci Ec finală = 500 J."
+   },
+   {
+    "id": "fwc-m6",
+    "at": "viata",
+    "sec": "viata",
+    "t": "tf",
+    "q": "La aceeași masă, mașina cu viteza de 130 km/h are de 6,76 ori mai multă energie cinetică decât la 50 km/h.",
+    "a": true,
+    "e": "(130 / 50)² = 2,6² = 6,76."
+   },
+   {
+    "id": "fwc-1",
+    "at": "final",
+    "sec": "formula",
+    "t": "num",
+    "q": "O minge de 0,1 kg se mișcă cu 20 m/s. Ce energie cinetică are, în jouli?",
+    "a": 20,
+    "e": "Ec = 0,1 · 400 / 2 = 20 J."
+   },
+   {
+    "id": "fwc-2",
+    "at": "final",
+    "sec": "formula",
+    "t": "num",
+    "q": "O mașină de 1 500 kg merge cu 20 m/s. Ce energie cinetică are, în jouli?",
+    "a": 300000,
+    "e": "Ec = 1 500 · 400 / 2 = 300 000 J."
+   },
+   {
+    "id": "fwc-3",
+    "at": "final",
+    "sec": "formula",
+    "t": "mcq",
+    "q": "Viteza unui corp se dublează. Energia lui cinetică:",
+    "o": [
+     "se dublează",
+     "se împătrește",
+     "se înjumătățește",
+     "rămâne la fel"
+    ],
+    "a": 1,
+    "e": "Ec ~ v²."
+   },
+   {
+    "id": "fwc-4",
+    "at": "final",
+    "sec": "formula",
+    "t": "tf",
+    "q": "Energia cinetică este o mărime vectorială.",
+    "a": false,
+    "e": "Corect: energia cinetică este o mărime scalară; depinde de mărimea vitezei, nu de direcție și sens."
+   },
+   {
+    "id": "fwc-5",
+    "at": "final",
+    "sec": "teorema",
+    "t": "num",
+    "q": "Un autoturism de 900 kg merge cu 10 m/s și frânează până la oprire cu o forță de 3 000 N. Pe ce distanță se oprește, în metri?",
+    "a": 15,
+    "e": "Ec = 900 · 100 / 2 = 45 000 J = F · d → d = 45 000 / 3 000 = 15 m."
+   },
+   {
+    "id": "fwc-6",
+    "at": "final",
+    "sec": "teorema",
+    "t": "match",
+    "q": "Potrivește noțiunea cu expresia ei.",
+    "pairs": [
+     [
+      "energia cinetică",
+      "m · v² / 2"
+     ],
+     [
+      "lucrul forței rezultante",
+      "variația energiei cinetice"
+     ],
+     [
+      "unitatea energiei în SI",
+      "joule (J)"
+     ]
+    ],
+    "e": "Ec = m · v² / 2; ΔEc = L total; energia se măsoară în joule."
+   },
+   {
+    "id": "fwc-7",
+    "at": "final",
+    "sec": "formula",
+    "t": "tf",
+    "q": "Energia cinetică a unui corp depinde de sistemul de referință ales.",
+    "a": true,
+    "e": "Viteza depinde de sistemul de referință, deci și Ec."
+   },
+   {
+    "id": "fwc-8",
+    "at": "final",
+    "sec": "formula",
+    "t": "num",
+    "q": "Un corp de 8 kg are energia cinetică de 1 600 J. Cât este viteza lui, în m/s?",
+    "a": 20,
+    "e": "1 600 = 8 · v² / 2 = 4 · v², deci v² = 400 și v = 20 m/s."
+   }
+  ],
+  "unit": "fizica-7-u3"
+ },
+ "energia-mecanica": {
+  "title": "Energia mecanică",
+  "subject": "Fizică",
+  "url": "fizica-7/energia-mecanica.html",
+  "q": [
+   {
+    "id": "fwe-m1",
+    "at": "forme",
+    "sec": "forme",
+    "t": "mcq",
+    "q": "Energia pe care o au combustibilii (petrolul, cărbunele) se numește:",
+    "o": [
+     "cinetică",
+     "chimică",
+     "electrică",
+     "elastică"
+    ],
+    "a": 1,
+    "e": "Prin ardere, energia chimică se transformă în energie termică."
+   },
+   {
+    "id": "fwe-m2",
+    "at": "forme",
+    "sec": "forme",
+    "t": "tf",
+    "q": "Energia poate fi creată sau distrusă, la fel ca banii.",
+    "a": false,
+    "e": "Corect: energia nu se creează și nu se distruge; doar se transformă sau se transferă."
+   },
+   {
+    "id": "fwe-m3",
+    "at": "suma",
+    "sec": "suma",
+    "t": "num",
+    "q": "Ec = 50 J și Ep = 30 J. Cât este energia mecanică, în jouli?",
+    "a": 80,
+    "e": "E = Ec + Ep = 80 J."
+   },
+   {
+    "id": "fwe-m4",
+    "at": "suma",
+    "sec": "suma",
+    "t": "num",
+    "q": "Un corp de 1 kg se află la 4 m față de sol și are viteza 6 m/s. Ce energie mecanică are, în jouli? (g = 10 m/s²)",
+    "a": 58,
+    "e": "Ep = 1 · 10 · 4 = 40 J; Ec = 1 · 36 / 2 = 18 J; E = 58 J."
+   },
+   {
+    "id": "fwe-m5",
+    "at": "suma",
+    "sec": "suma",
+    "t": "mcq",
+    "q": "Energia mecanică a unui corp aflat în repaus la nivelul zero este:",
+    "o": [
+     "maximă",
+     "negativă",
+     "zero",
+     "infinită"
+    ],
+    "a": 2,
+    "e": "Ec = 0 și Ep = 0."
+   },
+   {
+    "id": "fwe-1",
+    "at": "final",
+    "sec": "suma",
+    "t": "num",
+    "q": "O minge de 1 kg se află la 20 m deasupra solului și are viteza de 10 m/s. Ce energie mecanică are, în jouli? (g = 10 m/s²)",
+    "a": 250,
+    "e": "Ep = 1 · 10 · 20 = 200 J; Ec = 1 · 100 / 2 = 50 J; E = 250 J."
+   },
+   {
+    "id": "fwe-2",
+    "at": "final",
+    "sec": "suma",
+    "t": "num",
+    "q": "Un corp de 2 kg se află la 2 m față de sol și are viteza de 3 m/s. Energia lui mecanică este de câți jouli? (g = 10 m/s²)",
+    "a": 49,
+    "e": "Ep = 2 · 10 · 2 = 40 J; Ec = 2 · 9 / 2 = 9 J; E = 49 J."
+   },
+   {
+    "id": "fwe-3",
+    "at": "final",
+    "sec": "suma",
+    "t": "mcq",
+    "q": "Energia mecanică totală se definește ca:",
+    "o": [
+     "Ec − Ep",
+     "Ec + Ep",
+     "Ec · Ep",
+     "Ec / Ep"
+    ],
+    "a": 1,
+    "e": "E = Ec + Ep."
+   },
+   {
+    "id": "fwe-4",
+    "at": "final",
+    "sec": "suma",
+    "t": "tf",
+    "q": "Un corp aflat în repaus la nivelul solului (nivel zero) are energia mecanică zero.",
+    "a": true,
+    "e": "Nu are nici energie cinetică, nici energie potențială față de acel nivel."
+   },
+   {
+    "id": "fwe-5",
+    "at": "final",
+    "sec": "forme",
+    "t": "match",
+    "q": "Potrivește forma de energie cu exemplul.",
+    "pairs": [
+     [
+      "energie chimică",
+      "benzina din rezervor"
+     ],
+     [
+      "energie electrică",
+      "curentul care pune în funcțiune un motor"
+     ],
+     [
+      "energie nucleară",
+      "energia stocată în nucleele atomilor din stele"
+     ]
+    ],
+    "e": "Combustibilii au energie chimică; motorul electric are nevoie de energie electrică; nucleele atomilor stochează energie nucleară."
+   },
+   {
+    "id": "fwe-6",
+    "at": "final",
+    "sec": "suma",
+    "t": "num",
+    "q": "Energia mecanică a unui corp este 250 J, iar energia cinetică este 90 J. Cât este energia potențială, în jouli?",
+    "a": 160,
+    "e": "Ep = E − Ec = 250 − 90 = 160 J."
+   },
+   {
+    "id": "fwe-7",
+    "at": "final",
+    "sec": "forme",
+    "t": "mcq",
+    "q": "Care dintre următoarele NU este o formă de energie mecanică?",
+    "o": [
+     "energia cinetică",
+     "energia potențială gravitațională",
+     "energia potențială elastică",
+     "energia chimică"
+    ],
+    "a": 3,
+    "e": "Energia mecanică cuprinde cinetica și cele două forme de potențială."
+   },
+   {
+    "id": "fwe-8",
+    "at": "final",
+    "sec": "suma",
+    "t": "tf",
+    "q": "Energia cinetică și energia potențială se măsoară în aceeași unitate, jouli.",
+    "a": true,
+    "e": "Amândouă sunt energii, de aceea se pot aduna în E = Ec + Ep."
+   }
+  ],
+  "unit": "fizica-7-u3"
+ },
+ "energia-potentiala": {
+  "title": "Energia potențială gravitațională. Energia potențială elastică",
+  "subject": "Fizică",
+  "url": "fizica-7/energia-potentiala.html",
+  "q": [
+   {
+    "id": "fwd-m1",
+    "at": "gravitationala",
+    "sec": "gravitationala",
+    "t": "num",
+    "q": "Un corp de 2 kg se află la 5 m față de sol (nivelul zero). Ce energie potențială gravitațională are, în jouli? (g = 10 m/s²)",
+    "a": 100,
+    "e": "Ep = 2 · 10 · 5 = 100 J."
+   },
+   {
+    "id": "fwd-m2",
+    "at": "gravitationala",
+    "sec": "gravitationala",
+    "t": "mcq",
+    "q": "Energia potențială gravitațională se măsoară în:",
+    "o": [
+     "N",
+     "W",
+     "J",
+     "Pa"
+    ],
+    "a": 2,
+    "e": "Energia se măsoară în joule."
+   },
+   {
+    "id": "fwd-m3",
+    "at": "nivel",
+    "sec": "nivel",
+    "t": "tf",
+    "q": "Nivelul la care energia potențială gravitațională este zero se alege arbitrar.",
+    "a": true,
+    "e": "Contează doar diferențele de înălțime, nu alegerea nivelului zero."
+   },
+   {
+    "id": "fwd-m4",
+    "at": "nivel",
+    "sec": "nivel",
+    "t": "num",
+    "q": "Un raft e la 3 m deasupra podelei, iar nivelul zero este masa, la 1 m deasupra podelei. O carte de 4 kg e pe raft. Ce Ep are, în jouli? (g = 10 m/s²)",
+    "a": 80,
+    "e": "Față de nivelul zero, h = 3 − 1 = 2 m; Ep = 4 · 10 · 2 = 80 J."
+   },
+   {
+    "id": "fwd-m5",
+    "at": "elastica",
+    "sec": "elastica",
+    "t": "num",
+    "q": "Un resort cu k = 200 N/m e comprimat cu 0,1 m. Ce energie elastică are, în jouli?",
+    "a": 1,
+    "e": "Epe = 200 · 0,01 / 2 = 1 J."
+   },
+   {
+    "id": "fwd-m6",
+    "at": "elastica",
+    "sec": "elastica",
+    "t": "tf",
+    "q": "Dacă alungirea unui resort se dublează, energia lui potențială elastică se dublează.",
+    "a": false,
+    "e": "Corect: Epe depinde de Δl², deci se împătrește."
+   },
+   {
+    "id": "fwd-1",
+    "at": "final",
+    "sec": "gravitationala",
+    "t": "num",
+    "q": "Un corp de 0,4 kg are Ep = 40 J față de sol. La ce înălțime se află, în metri? (g = 10 m/s²)",
+    "a": 10,
+    "e": "h = Ep / (m · g) = 40 / (0,4 · 10) = 10 m."
+   },
+   {
+    "id": "fwd-2",
+    "at": "final",
+    "sec": "gravitationala",
+    "t": "num",
+    "q": "Un elev de 60 kg urcă 3 m pe scări. Cu cât crește energia lui potențială, în jouli? (g = 10 m/s²)",
+    "a": 1800,
+    "e": "ΔEp = m · g · Δh = 60 · 10 · 3 = 1 800 J."
+   },
+   {
+    "id": "fwd-3",
+    "at": "final",
+    "sec": "elastica",
+    "t": "num",
+    "q": "Un resort alungit cu 2 cm are Epe = 40 J. Ce energie are alungit cu 4 cm, în jouli?",
+    "a": 160,
+    "e": "Δl dublu → Epe de 4 ori mai mare: 4 · 40 = 160 J."
+   },
+   {
+    "id": "fwd-4",
+    "at": "final",
+    "sec": "nivel",
+    "t": "tf",
+    "q": "Energia potențială gravitațională poate fi negativă dacă nivelul zero e ales deasupra corpului.",
+    "a": true,
+    "e": "Atunci h − z < 0, deci Ep < 0."
+   },
+   {
+    "id": "fwd-5",
+    "at": "final",
+    "sec": "gravitationala",
+    "t": "match",
+    "q": "Potrivește tipul de energie cu exemplul.",
+    "pairs": [
+     [
+      "energie potențială gravitațională",
+      "apa dintr-un lac de acumulare"
+     ],
+     [
+      "energie potențială elastică",
+      "arcul întins al arcașului"
+     ],
+     [
+      "energie cinetică",
+      "vântul care rotește elicea"
+     ]
+    ],
+    "e": "Apa e sus (poziție), arcul e deformat, vântul se mișcă."
+   },
+   {
+    "id": "fwd-6",
+    "at": "final",
+    "sec": "elastica",
+    "t": "num",
+    "q": "Un resort cu k = 800 N/m e alungit cu 5 cm. Ce energie potențială elastică are, în jouli?",
+    "a": 1,
+    "e": "Δl = 0,05 m; Epe = 800 · 0,0025 / 2 = 1 J."
+   },
+   {
+    "id": "fwd-7",
+    "at": "final",
+    "sec": "gravitationala",
+    "t": "mcq",
+    "q": "Care corp are mai multă energie potențială gravitațională (nivelul zero la sol)?",
+    "o": [
+     "1 kg la 10 m",
+     "2 kg la 4 m",
+     "au la fel",
+     "nu se poate ști"
+    ],
+    "a": 0,
+    "e": "Primul: 1 · 10 · 10 = 100 J. Al doilea: 2 · 10 · 4 = 80 J."
+   },
+   {
+    "id": "fwd-8",
+    "at": "final",
+    "sec": "nivel",
+    "t": "mcq",
+    "q": "Un corp coboară de la 6 m la 2 m. Variația energiei lui potențiale:",
+    "o": [
+     "depinde de nivelul zero ales",
+     "nu depinde de nivelul zero ales",
+     "e mereu pozitivă",
+     "e mereu zero"
+    ],
+    "a": 1,
+    "e": "Variația este m · g · Δh, aceeași pentru orice nivel zero."
+   }
+  ],
+  "unit": "fizica-7-u3"
+ },
+ "etapele-experimentului": {
+  "title": "Etapele realizării unui experiment",
+  "subject": "Fizică",
+  "url": "fizica-7/etapele-experimentului.html",
+  "q": [
+   {
+    "id": "fu2-m1",
+    "at": "etape",
+    "sec": "etape",
+    "t": "mcq",
+    "q": "Care etapă a experimentului vine imediat după „materialele necesare”?",
+    "o": [
+     "concluziile",
+     "teoria și schița",
+     "tabelul de date",
+     "sursele de erori"
+    ],
+    "a": 1,
+    "e": "Ordinea: temă, materiale, teorie și schiță, mod de lucru, tabel, rezultat, concluzii, surse de erori."
+   },
+   {
+    "id": "fu2-m2",
+    "at": "etape",
+    "sec": "etape",
+    "t": "tf",
+    "q": "Sursele de erori se prezintă la sfârșitul referatului.",
+    "a": true,
+    "e": "Sursele de erori sunt ultima etapă."
+   },
+   {
+    "id": "fu2-m3",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "num",
+    "q": "Un elev măsoară un creion și obține 14,0 cm; 14,2 cm; 13,8 cm. Care este media, în cm?",
+    "a": 14,
+    "e": "(14,0 + 14,2 + 13,8) / 3 = 42 / 3 = 14 cm."
+   },
+   {
+    "id": "fu2-m4",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Eroarea unei măsurători se calculează cu relația:",
+    "o": [
+     "Δx = x + x mediu",
+     "Δx = |x − x mediu|",
+     "Δx = x · x mediu",
+     "Δx = x / x mediu"
+    ],
+    "a": 1,
+    "e": "Eroarea este diferența dintre valoare și medie, fără semn."
+   },
+   {
+    "id": "fu2-m5",
+    "at": "erori",
+    "sec": "erori",
+    "t": "mcq",
+    "q": "Care dintre acestea este o sursă de erori la măsurarea timpului cu cronometrul?",
+    "o": [
+     "culoarea cronometrului",
+     "întârzierea cu care apeși butonul",
+     "forma mesei",
+     "numele elevului"
+    ],
+    "a": 1,
+    "e": "Reacția omului la pornirea și oprirea cronometrului adaugă o eroare."
+   },
+   {
+    "id": "fu2-m6",
+    "at": "erori",
+    "sec": "erori",
+    "t": "tf",
+    "q": "Măsurând de mai multe ori, poți reduce efectul erorilor.",
+    "a": true,
+    "e": "Media a mai multor măsurători este mai sigură decât o singură măsurătoare."
+   },
+   {
+    "id": "fu2-1",
+    "at": "final",
+    "sec": "etape",
+    "t": "mcq",
+    "q": "Etapa în care descrii ce faci, pas cu pas, se numește:",
+    "o": [
+     "tema",
+     "modul de lucru",
+     "concluziile",
+     "rezultatul"
+    ],
+    "a": 1,
+    "e": "Modul de lucru spune cum se desfășoară experimentul."
+   },
+   {
+    "id": "fu2-2",
+    "at": "final",
+    "sec": "etape",
+    "t": "tf",
+    "q": "Tabelul de date experimentale se completează înaintea modului de lucru.",
+    "a": false,
+    "e": "Corect: întâi modul de lucru, apoi tabelul în care notezi datele măsurate."
+   },
+   {
+    "id": "fu2-3",
+    "at": "final",
+    "sec": "tabel",
+    "t": "num",
+    "q": "Ai măsurat o durată de patru ori: 10,2 s; 10,4 s; 9,8 s; 9,6 s. Cât este media, în secunde?",
+    "a": 10,
+    "e": "(10,2 + 10,4 + 9,8 + 9,6) / 4 = 40 / 4 = 10 s."
+   },
+   {
+    "id": "fu2-4",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Rezultatul unei măsurători se scrie sub forma:",
+    "o": [
+     "x = x mediu · Δx mediu",
+     "x = x mediu ± Δx mediu",
+     "x = Δx mediu",
+     "x = x mediu / Δx mediu"
+    ],
+    "a": 1,
+    "e": "Se dă media, urmată de eroarea medie."
+   },
+   {
+    "id": "fu2-5",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Media a 5 măsurători este 17,5 cm, iar erorile lor sunt 0,1; 0,1; 0; 0,2; 0,2 cm. Care este media erorilor?",
+    "o": [
+     "0,06 cm",
+     "0,12 cm",
+     "0,6 cm",
+     "1,2 cm"
+    ],
+    "a": 1,
+    "e": "(0,1 + 0,1 + 0 + 0,2 + 0,2) / 5 = 0,6 / 5 = 0,12 cm."
+   },
+   {
+    "id": "fu2-6",
+    "at": "final",
+    "sec": "erori",
+    "t": "mcq",
+    "q": "Cum reduci erorile de măsurare?",
+    "o": [
+     "măsori o singură dată",
+     "măsori de mai multe ori și faci media",
+     "alegi cea mai mică valoare",
+     "nu notezi nimic"
+    ],
+    "a": 1,
+    "e": "Media mai multor măsurători e mai apropiată de valoarea adevărată."
+   },
+   {
+    "id": "fu2-7",
+    "at": "final",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Potrivește noțiunea cu relația ei.",
+    "pairs": [
+     [
+      "media",
+      "suma valorilor / n"
+     ],
+     [
+      "eroarea unei măsurători",
+      "|x − x mediu|"
+     ],
+     [
+      "rezultatul",
+      "x mediu ± Δx mediu"
+     ]
+    ],
+    "e": "Cele trei relații din rezumatul lecției."
+   }
+  ],
+  "unit": "fizica-7-u1"
+ },
+ "exemple-forte": {
+  "title": "Exemple de forțe: greutatea, normala, frecarea, tensiunea, forța elastică",
+  "subject": "Fizică",
+  "url": "fizica-7/exemple-forte.html",
+  "q": [
+   {
+    "id": "fve-m1",
+    "at": "greutatea",
+    "sec": "greutatea",
+    "t": "num",
+    "q": "Greutatea unui corp cu masa de 12 kg (g = 10 N/kg), în N, este:",
+    "a": 120,
+    "e": "G = 12 · 10 = 120 N."
+   },
+   {
+    "id": "fve-m2",
+    "at": "greutatea",
+    "sec": "greutatea",
+    "t": "mcq",
+    "q": "Greutatea este îndreptată:",
+    "o": [
+     "în sus",
+     "în jos, spre centrul Pământului",
+     "orizontal",
+     "oblic"
+    ],
+    "a": 1,
+    "e": "Spre centrul Pământului."
+   },
+   {
+    "id": "fve-m3",
+    "at": "normala",
+    "sec": "normala",
+    "t": "tf",
+    "q": "Normala este perpendiculară pe suprafața de contact.",
+    "a": true,
+    "e": "De aceea se numește normală."
+   },
+   {
+    "id": "fve-m4",
+    "at": "normala",
+    "sec": "normala",
+    "t": "mcq",
+    "q": "Reacțiunea forței de apăsare este:",
+    "o": [
+     "greutatea",
+     "normala",
+     "frecarea",
+     "tensiunea"
+    ],
+    "a": 1,
+    "e": "N = −F_apăsare."
+   },
+   {
+    "id": "fve-m5",
+    "at": "frecarea",
+    "sec": "frecarea",
+    "t": "mcq",
+    "q": "Frecarea la alunecare are sensul:",
+    "o": [
+     "al vitezei",
+     "contrar vitezei",
+     "perpendicular pe suprafață",
+     "în jos"
+    ],
+    "a": 1,
+    "e": "Se opune alunecării."
+   },
+   {
+    "id": "fve-m6",
+    "at": "frecarea",
+    "sec": "frecarea",
+    "t": "num",
+    "q": "Un corp de 20 kg alunecă pe o suprafață orizontală cu μ = 0,25 (g = 10 N/kg). Forța de frecare, în N:",
+    "a": 50,
+    "e": "N = 200 N; Ff = 0,25 · 200 = 50 N."
+   },
+   {
+    "id": "fve-m7",
+    "at": "tensiunea",
+    "sec": "tensiunea",
+    "t": "tf",
+    "q": "Într-un fir ideal, tensiunea are aceeași valoare în orice punct al firului.",
+    "a": true,
+    "e": "Fir fără masă și inextensibil."
+   },
+   {
+    "id": "fve-m8",
+    "at": "elastica",
+    "sec": "elastica",
+    "t": "num",
+    "q": "Un resort cu k = 100 N/m este alungit cu 0,1 m. Forța elastică, în N:",
+    "a": 10,
+    "e": "Fe = 100 · 0,1 = 10 N."
+   },
+   {
+    "id": "fve-1",
+    "at": "final",
+    "sec": "greutatea",
+    "t": "mcq",
+    "q": "Unitatea constantei elastice k este:",
+    "o": [
+     "N",
+     "N/m",
+     "m/N",
+     "kg"
+    ],
+    "a": 1,
+    "e": "k = Fe / Δℓ, în N/m."
+   },
+   {
+    "id": "fve-2",
+    "at": "final",
+    "sec": "normala",
+    "t": "tf",
+    "q": "Pe o suprafață orizontală, dacă nu acționează alte forțe verticale, N = G.",
+    "a": true,
+    "e": "Greutatea este echilibrată de normală."
+   },
+   {
+    "id": "fve-3",
+    "at": "final",
+    "sec": "frecarea",
+    "t": "mcq",
+    "q": "Coeficientul de frecare la alunecare:",
+    "o": [
+     "se măsoară în N",
+     "se măsoară în kg",
+     "nu are unitate de măsură",
+     "se măsoară în m"
+    ],
+    "a": 2,
+    "e": "Este raportul a două forțe: adimensional."
+   },
+   {
+    "id": "fve-4",
+    "at": "final",
+    "sec": "frecarea",
+    "t": "num",
+    "q": "O piatră de 18 kg alunecă pe gheață cu μ = 0,1 (g = 10 N/kg). Forța de frecare, în N:",
+    "a": 18,
+    "e": "N = 180 N; Ff = 18 N."
+   },
+   {
+    "id": "fve-5",
+    "at": "final",
+    "sec": "elastica",
+    "t": "num",
+    "q": "Un resort are ℓ₀ = 10 cm și k = 50 N/m. Când are 14 cm, forța elastică (în N) este:",
+    "a": 2,
+    "e": "Δℓ = 0,04 m; Fe = 2 N."
+   },
+   {
+    "id": "fve-6",
+    "at": "final",
+    "sec": "tensiunea",
+    "t": "mcq",
+    "q": "Sensul tensiunii la capătul unui fir este:",
+    "o": [
+     "spre exteriorul firului",
+     "spre interiorul firului",
+     "perpendicular pe fir",
+     "în jos"
+    ],
+    "a": 1,
+    "e": "Spre interiorul firului."
+   },
+   {
+    "id": "fve-7",
+    "at": "final",
+    "sec": "frecarea",
+    "t": "match",
+    "q": "Potrivește forța cu formula ei.",
+    "pairs": [
+     [
+      "greutatea",
+      "G = m · g"
+     ],
+     [
+      "frecarea la alunecare",
+      "Ff = μ · N"
+     ],
+     [
+      "forța elastică",
+      "Fe = k · Δℓ"
+     ]
+    ],
+    "e": "Cele trei formule ale lecției."
+   },
+   {
+    "id": "fve-8",
+    "at": "final",
+    "sec": "greutatea",
+    "t": "tf",
+    "q": "Valoarea lui g la poli este puțin mai mare decât la Ecuator.",
+    "a": true,
+    "e": "9,83 m/s² la poli, 9,78 m/s² la Ecuator."
+   }
+  ],
+  "unit": "fizica-7-u2"
+ },
+ "forta-interactiune": {
+  "title": "Forța, măsură a interacțiunii. Forțe de contact și de acțiune la distanță",
+  "subject": "Fizică",
+  "url": "fizica-7/forta-interactiune.html",
+  "q": [
+   {
+    "id": "fvb-m1",
+    "at": "forta",
+    "sec": "forta",
+    "t": "mcq",
+    "q": "Unitatea de măsură a forței în SI este:",
+    "o": [
+     "kg",
+     "newtonul",
+     "metrul",
+     "joule"
+    ],
+    "a": 1,
+    "e": "Newtonul (N)."
+   },
+   {
+    "id": "fvb-m2",
+    "at": "forta",
+    "sec": "forta",
+    "t": "mcq",
+    "q": "Cu ce instrument se măsoară forța?",
+    "o": [
+     "balanța",
+     "termometrul",
+     "dinamometrul",
+     "rigla"
+    ],
+    "a": 2,
+    "e": "Dinamometrul."
+   },
+   {
+    "id": "fvb-m3",
+    "at": "vector",
+    "sec": "vector",
+    "t": "tf",
+    "q": "Forța este o mărime vectorială.",
+    "a": true,
+    "e": "Are punct de aplicație, direcție, sens și mărime."
+   },
+   {
+    "id": "fvb-m4",
+    "at": "vector",
+    "sec": "vector",
+    "t": "num",
+    "q": "O forță de 90 N este reprezentată la scara 1 cm = 30 N. Cât de lungă este săgeata, în cm?",
+    "a": 3,
+    "e": "90 : 30 = 3 cm."
+   },
+   {
+    "id": "fvb-m5",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Care este o forță de acțiune la distanță?",
+    "o": [
+     "frecarea",
+     "tensiunea în fir",
+     "greutatea",
+     "forța cu care împingi o ușă"
+    ],
+    "a": 2,
+    "e": "Greutatea acționează prin câmp gravitațional."
+   },
+   {
+    "id": "fvb-m6",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "Forța de frecare este o forță de contact.",
+    "a": true,
+    "e": "Apare între corpuri care se ating."
+   },
+   {
+    "id": "fvb-1",
+    "at": "final",
+    "sec": "vector",
+    "t": "mcq",
+    "q": "Care dintre acestea NU este o caracteristică a forței?",
+    "o": [
+     "punctul de aplicație",
+     "direcția",
+     "culoarea",
+     "mărimea"
+    ],
+    "a": 2,
+    "e": "Cele patru caracteristici: punct de aplicație, direcție, sens, mărime."
+   },
+   {
+    "id": "fvb-2",
+    "at": "final",
+    "sec": "forta",
+    "t": "tf",
+    "q": "Forța este o măsură a interacțiunii dintre corpuri.",
+    "a": true,
+    "e": "Definiția din manual."
+   },
+   {
+    "id": "fvb-3",
+    "at": "final",
+    "sec": "vector",
+    "t": "num",
+    "q": "Forța de 250 N se desenează la scara 1 cm = 50 N. Câți cm are săgeata?",
+    "a": 5,
+    "e": "250 : 50 = 5 cm."
+   },
+   {
+    "id": "fvb-4",
+    "at": "final",
+    "sec": "vector",
+    "t": "mcq",
+    "q": "Două forțe au aceeași mărime și aceeași direcție, dar sensuri opuse. Ce caracteristică diferă?",
+    "o": [
+     "mărimea",
+     "sensul",
+     "unitatea",
+     "scara"
+    ],
+    "a": 1,
+    "e": "Sensul."
+   },
+   {
+    "id": "fvb-5",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "match",
+    "q": "Potrivește forța cu tipul ei.",
+    "pairs": [
+     [
+      "greutatea",
+      "la distanță"
+     ],
+     [
+      "forța cu care împingi un cărucior",
+      "de contact"
+     ],
+     [
+      "frecarea",
+      "de contact"
+     ]
+    ],
+    "e": "Greutatea acționează prin câmp gravitațional; celelalte, prin contact."
+   },
+   {
+    "id": "fvb-6",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "Interacțiunii dintre un copil și geamantanul pe care îl trage îi corespunde o forță de acțiune la distanță.",
+    "a": false,
+    "e": "Copilul și geamantanul se ating: forță de contact."
+   },
+   {
+    "id": "fvb-7",
+    "at": "final",
+    "sec": "vector",
+    "t": "mcq",
+    "q": "Cu ce se notează forța?",
+    "o": [
+     "m",
+     "F",
+     "v",
+     "N"
+    ],
+    "a": 1,
+    "e": "Cu F; N este unitatea ei."
+   },
+   {
+    "id": "fvb-8",
+    "at": "final",
+    "sec": "forta",
+    "t": "num",
+    "q": "Un corp de 300 g are greutatea de aproximativ câți newtoni (g = 10 N/kg)?",
+    "a": 3,
+    "e": "m = 0,3 kg; G = 0,3 · 10 = 3 N."
+   }
+  ],
+  "unit": "fizica-7-u2"
+ },
+ "forte-multiple": {
+  "title": "Mișcarea unui corp sub acțiunea mai multor forțe",
+  "subject": "Fizică",
+  "url": "fizica-7/forte-multiple.html",
+  "q": [
+   {
+    "id": "fvg-m1",
+    "at": "sistem",
+    "sec": "sistem",
+    "t": "tf",
+    "q": "Forțele concurente au același punct de aplicație.",
+    "a": true,
+    "e": "Definiția forțelor concurente."
+   },
+   {
+    "id": "fvg-m2",
+    "at": "sistem",
+    "sec": "sistem",
+    "t": "mcq",
+    "q": "Totalitatea forțelor care acționează simultan asupra unui corp se numește:",
+    "o": [
+     "rezultantă",
+     "sistem de forțe",
+     "interacțiune",
+     "inerție"
+    ],
+    "a": 1,
+    "e": "Sistem de forțe."
+   },
+   {
+    "id": "fvg-m3",
+    "at": "rezultanta",
+    "sec": "rezultanta",
+    "t": "mcq",
+    "q": "Rezultanta este forța care:",
+    "o": [
+     "anulează toate forțele",
+     "produce singură aceleași efecte ca sistemul",
+     "e cea mai mare din sistem",
+     "e cea mai mică din sistem"
+    ],
+    "a": 1,
+    "e": "Definiția rezultantei."
+   },
+   {
+    "id": "fvg-m4",
+    "at": "rezultanta",
+    "sec": "rezultanta",
+    "t": "num",
+    "q": "Două forțe de 30 N și 50 N au același sens și aceeași direcție. Rezultanta (N):",
+    "a": 80,
+    "e": "30 + 50 = 80 N."
+   },
+   {
+    "id": "fvg-m5",
+    "at": "acceleratie",
+    "sec": "acceleratie",
+    "t": "tf",
+    "q": "La aceeași forță, un corp cu masă mai mică se accelerează mai tare.",
+    "a": true,
+    "e": "Accelerația e invers proporțională cu masa."
+   },
+   {
+    "id": "fvg-m6",
+    "at": "acceleratie",
+    "sec": "acceleratie",
+    "t": "num",
+    "q": "O forță rezultantă de 40 N acționează asupra unui corp de 8 kg. Accelerația (m/s²) este:",
+    "a": 5,
+    "e": "a = 40 / 8 = 5 m/s²."
+   },
+   {
+    "id": "fvg-1",
+    "at": "final",
+    "sec": "sistem",
+    "t": "mcq",
+    "q": "Forțele concurente sunt forțele care:",
+    "o": [
+     "au aceeași mărime",
+     "au același punct de aplicație",
+     "au același sens",
+     "sunt perpendiculare"
+    ],
+    "a": 1,
+    "e": "Același punct de aplicație."
+   },
+   {
+    "id": "fvg-2",
+    "at": "final",
+    "sec": "rezultanta",
+    "t": "tf",
+    "q": "Un sistem de forțe poate fi înlocuit cu rezultanta lui, fără să se schimbe efectul.",
+    "a": true,
+    "e": "Așa e definită rezultanta."
+   },
+   {
+    "id": "fvg-3",
+    "at": "final",
+    "sec": "rezultanta",
+    "t": "num",
+    "q": "Forțele de 12 N și 12 N au sensuri opuse, pe aceeași dreaptă. Rezultanta (N):",
+    "a": 0,
+    "e": "Se anulează."
+   },
+   {
+    "id": "fvg-4",
+    "at": "final",
+    "sec": "acceleratie",
+    "t": "mcq",
+    "q": "Direcția și sensul accelerației coincid cu ale:",
+    "o": [
+     "vitezei inițiale",
+     "forței rezultante",
+     "greutății",
+     "frecării"
+    ],
+    "a": 1,
+    "e": "Cu ale forței."
+   },
+   {
+    "id": "fvg-5",
+    "at": "final",
+    "sec": "rezultanta",
+    "t": "match",
+    "q": "Potrivește situația cu rezultanta.",
+    "pairs": [
+     [
+      "F₁ = 10 N și F₂ = 10 N, același sens",
+      "20 N"
+     ],
+     [
+      "F₁ = 10 N și F₂ = 10 N, sensuri opuse",
+      "0 N"
+     ],
+     [
+      "F₁ = 15 N și F₂ = 5 N, sensuri opuse",
+      "10 N"
+     ]
+    ],
+    "e": "La aceeași dreaptă, se adună sau se scad."
+   },
+   {
+    "id": "fvg-6",
+    "at": "final",
+    "sec": "rezultanta",
+    "t": "tf",
+    "q": "Efectele rezultantei pot fi și statice, și dinamice.",
+    "a": true,
+    "e": "Ca la orice forță."
+   },
+   {
+    "id": "fvg-7",
+    "at": "final",
+    "sec": "acceleratie",
+    "t": "num",
+    "q": "Rezultanta este 60 N, iar masa 12 kg. Accelerația (m/s²):",
+    "a": 5,
+    "e": "60 / 12 = 5."
+   },
+   {
+    "id": "fvg-8",
+    "at": "final",
+    "sec": "sistem",
+    "t": "tf",
+    "q": "Un corp asupra căruia acționează mai multe forțe se mișcă întotdeauna accelerat.",
+    "a": false,
+    "e": "Dacă rezultanta este zero, nu."
+   }
+  ],
+  "unit": "fizica-7-u2"
+ },
+ "functii-trigonometrice": {
+  "title": "Triunghiul dreptunghic și funcțiile trigonometrice",
+  "subject": "Fizică",
+  "url": "fizica-7/functii-trigonometrice.html",
+  "q": [
+   {
+    "id": "fu3-m1",
+    "at": "definitii",
+    "sec": "definitii",
+    "t": "mcq",
+    "q": "Sinusul unui unghi ascuțit al unui triunghi dreptunghic este raportul dintre:",
+    "o": [
+     "cateta alăturată și ipotenuză",
+     "cateta opusă și ipotenuză",
+     "cateta opusă și cateta alăturată",
+     "ipotenuză și cateta opusă"
+    ],
+    "a": 1,
+    "e": "sin α = cateta opusă / ipotenuza."
+   },
+   {
+    "id": "fu3-m2",
+    "at": "definitii",
+    "sec": "definitii",
+    "t": "tf",
+    "q": "Valoarea lui sin 30° este aceeași în orice triunghi dreptunghic care are un unghi de 30°.",
+    "a": true,
+    "e": "Funcțiile trigonometrice depind doar de unghi."
+   },
+   {
+    "id": "fu3-m3",
+    "at": "relatii",
+    "sec": "relatii",
+    "t": "mcq",
+    "q": "Formula fundamentală a trigonometriei este:",
+    "o": [
+     "sin α + cos α = 1",
+     "(sin α)² + (cos α)² = 1",
+     "sin α · cos α = 1",
+     "sin α = cos α"
+    ],
+    "a": 1,
+    "e": "Suma pătratelor sinusului și cosinusului este 1."
+   },
+   {
+    "id": "fu3-m4",
+    "at": "relatii",
+    "sec": "relatii",
+    "t": "num",
+    "q": "Cât este cos 40° dacă sin 50° ≈ 0,766? Scrie răspunsul înmulțit cu 1000.",
+    "a": 766,
+    "e": "cos 40° = sin (90° − 40°) = sin 50° ≈ 0,766."
+   },
+   {
+    "id": "fu3-m5",
+    "at": "calcul",
+    "sec": "calcul",
+    "t": "num",
+    "q": "Un triunghi dreptunghic are un unghi de 30° și ipotenuza de 20 cm. Cât măsoară cateta opusă, în cm?",
+    "a": 10,
+    "e": "cateta opusă = 20 · sin 30° = 20 · 0,5 = 10 cm."
+   },
+   {
+    "id": "fu3-m6",
+    "at": "calcul",
+    "sec": "calcul",
+    "t": "num",
+    "q": "Un băț de 2 m are umbra de 4 m. Alături, un stâlp are umbra de 30 m, în același moment. Ce înălțime are stâlpul, în m?",
+    "a": 15,
+    "e": "tg α = 2 / 4 = 0,5; h = 30 · 0,5 = 15 m."
+   },
+   {
+    "id": "fu3-1",
+    "at": "final",
+    "sec": "definitii",
+    "t": "match",
+    "q": "Potrivește funcția cu relația ei.",
+    "pairs": [
+     [
+      "sin α",
+      "cateta opusă / ipotenuza"
+     ],
+     [
+      "cos α",
+      "cateta alăturată / ipotenuza"
+     ],
+     [
+      "tg α",
+      "cateta opusă / cateta alăturată"
+     ],
+     [
+      "ctg α",
+      "cateta alăturată / cateta opusă"
+     ]
+    ],
+    "e": "Cele patru definiții din manual."
+   },
+   {
+    "id": "fu3-2",
+    "at": "final",
+    "sec": "definitii",
+    "t": "tf",
+    "q": "Dacă dublezi toate laturile unui triunghi dreptunghic, sin α se dublează.",
+    "a": false,
+    "e": "Corect: sin α rămâne același, pentru că depinde doar de unghi."
+   },
+   {
+    "id": "fu3-3",
+    "at": "final",
+    "sec": "relatii",
+    "t": "tf",
+    "q": "Teorema lui Pitagora spune că (cateta opusă)² + (cateta alăturată)² = (ipotenuza)².",
+    "a": true,
+    "e": "Suma pătratelor catetelor este egală cu pătratul ipotenuzei."
+   },
+   {
+    "id": "fu3-4",
+    "at": "final",
+    "sec": "relatii",
+    "t": "mcq",
+    "q": "Egalitatea cos x° = sin (90° − x°) înseamnă că:",
+    "o": [
+     "cos 20° = sin 70°",
+     "cos 20° = sin 20°",
+     "cos 20° = sin 110°",
+     "cos 20° = tg 70°"
+    ],
+    "a": 0,
+    "e": "90° − 20° = 70°."
+   },
+   {
+    "id": "fu3-5",
+    "at": "final",
+    "sec": "calcul",
+    "t": "num",
+    "q": "Un triunghi dreptunghic are catetele de 3 cm și 4 cm. Cât măsoară ipotenuza, în cm?",
+    "a": 5,
+    "e": "3² + 4² = 9 + 16 = 25, deci ipotenuza este 5 cm."
+   },
+   {
+    "id": "fu3-6",
+    "at": "final",
+    "sec": "calcul",
+    "t": "num",
+    "q": "Într-un triunghi dreptunghic, α = 30°, iar cateta opusă = 5 cm. Cât măsoară ipotenuza, în cm?",
+    "a": 10,
+    "e": "ipotenuza = 5 / sin 30° = 5 / 0,5 = 10 cm."
+   },
+   {
+    "id": "fu3-7",
+    "at": "final",
+    "sec": "calcul",
+    "t": "mcq",
+    "q": "Pentru a afla cateta alăturată unghiului α când cunoști ipotenuza, folosești:",
+    "o": [
+     "sinusul",
+     "cosinusul",
+     "doar tangenta",
+     "nimic, nu se poate"
+    ],
+    "a": 1,
+    "e": "cos α = cateta alăturată / ipotenuza, deci cateta alăturată = ipotenuza · cos α."
+   },
+   {
+    "id": "fu3-8",
+    "at": "final",
+    "sec": "definitii",
+    "t": "mcq",
+    "q": "Cum se numește latura opusă unghiului drept?",
+    "o": [
+     "catetă",
+     "ipotenuză",
+     "înălțime",
+     "mediană"
+    ],
+    "a": 1,
+    "e": "Ipotenuza este latura opusă unghiului drept."
+   }
+  ],
+  "unit": "fizica-7-u1"
+ },
+ "interactiunea": {
+  "title": "Interacțiunea. Efectele interacțiunii",
+  "subject": "Fizică",
+  "url": "fizica-7/interactiunea.html",
+  "q": [
+   {
+    "id": "fva-m1",
+    "at": "interactiune",
+    "sec": "interactiune",
+    "t": "tf",
+    "q": "Dacă o mână acționează asupra unui perete, și peretele acționează asupra mâinii.",
+    "a": true,
+    "e": "Interacțiunea este acțiune reciprocă între două corpuri."
+   },
+   {
+    "id": "fva-m2",
+    "at": "interactiune",
+    "sec": "interactiune",
+    "t": "mcq",
+    "q": "Interacțiunea dintre piciorul unui fotbalist și minge este:",
+    "o": [
+     "la distanță",
+     "prin contact",
+     "gravitațională",
+     "magnetică"
+    ],
+    "a": 1,
+    "e": "Piciorul și mingea se ating."
+   },
+   {
+    "id": "fva-m3",
+    "at": "campuri",
+    "sec": "campuri",
+    "t": "mcq",
+    "q": "Un magnet atrage un cui de la 2 cm. Interacțiunea se realizează prin:",
+    "o": [
+     "câmp magnetic",
+     "câmp gravitațional",
+     "contact",
+     "frecare"
+    ],
+    "a": 0,
+    "e": "Magnetul interacționează la distanță prin câmpul magnetic."
+   },
+   {
+    "id": "fva-m4",
+    "at": "campuri",
+    "sec": "campuri",
+    "t": "match",
+    "q": "Potrivește câmpul cu exemplul.",
+    "pairs": [
+     [
+      "gravitațional",
+      "căderea unui măr"
+     ],
+     [
+      "magnetic",
+      "magnet și cui"
+     ],
+     [
+      "electric",
+      "balon frecat și hârtie"
+     ]
+    ],
+    "e": "Fiecare câmp produce interacțiuni la distanță."
+   },
+   {
+    "id": "fva-m5",
+    "at": "efecte",
+    "sec": "efecte",
+    "t": "tf",
+    "q": "Plastilina strivită care rămâne turtită s-a deformat plastic.",
+    "a": true,
+    "e": "Nu a revenit la forma inițială: deformare plastică."
+   },
+   {
+    "id": "fva-m6",
+    "at": "efecte",
+    "sec": "efecte",
+    "t": "mcq",
+    "q": "Efectul dinamic al interacțiunii este:",
+    "o": [
+     "deformarea corpului",
+     "schimbarea stării de mișcare",
+     "schimbarea culorii",
+     "încălzirea corpului"
+    ],
+    "a": 1,
+    "e": "Efectele dinamice schimbă viteza sau traiectoria."
+   },
+   {
+    "id": "fva-m7",
+    "at": "diagrama",
+    "sec": "diagrama",
+    "t": "mcq",
+    "q": "În diagrama obiect-interacțiuni, interacțiunea la distanță se reprezintă printr-o:",
+    "o": [
+     "linie continuă",
+     "linie punctată",
+     "săgeată dublă",
+     "linie ondulată"
+    ],
+    "a": 1,
+    "e": "Contactul: linie continuă; la distanță: linie punctată."
+   },
+   {
+    "id": "fva-1",
+    "at": "final",
+    "sec": "interactiune",
+    "t": "mcq",
+    "q": "Interacțiunea este:",
+    "o": [
+     "acțiunea unui corp asupra altuia",
+     "acțiunea reciprocă dintre două corpuri",
+     "mișcarea unui corp",
+     "o deformare"
+    ],
+    "a": 1,
+    "e": "Definiția din manual."
+   },
+   {
+    "id": "fva-2",
+    "at": "final",
+    "sec": "campuri",
+    "t": "tf",
+    "q": "Interacțiunea dintre Pământ și un corp aflat în aer este o interacțiune prin contact.",
+    "a": false,
+    "e": "Este la distanță, prin câmp gravitațional."
+   },
+   {
+    "id": "fva-3",
+    "at": "final",
+    "sec": "efecte",
+    "t": "mcq",
+    "q": "O minge de tenis lovită cu racheta pornește cu viteză mare și se deformează puțin, apoi revine. Efectele sunt:",
+    "o": [
+     "numai statice",
+     "numai dinamice",
+     "dinamic (viteza) și static elastic",
+     "dinamic și static plastic"
+    ],
+    "a": 2,
+    "e": "Viteza se schimbă (dinamic); deformarea e elastică, pentru că mingea revine."
+   },
+   {
+    "id": "fva-4",
+    "at": "final",
+    "sec": "efecte",
+    "t": "tf",
+    "q": "O tablă de metal lovită cu ciocanul, care rămâne cu o adâncitură, s-a deformat elastic.",
+    "a": false,
+    "e": "Adâncitura rămâne: deformare plastică."
+   },
+   {
+    "id": "fva-5",
+    "at": "final",
+    "sec": "campuri",
+    "t": "match",
+    "q": "Potrivește tipul de interacțiune cu exemplul.",
+    "pairs": [
+     [
+      "prin contact",
+      "mâna care împinge un cărucior"
+     ],
+     [
+      "la distanță",
+      "Pământul care atrage un măr"
+     ]
+    ],
+    "e": "Contact: corpurile se ating; la distanță: acționează câmpul."
+   },
+   {
+    "id": "fva-6",
+    "at": "final",
+    "sec": "diagrama",
+    "t": "num",
+    "q": "Un copil stă pe un scaun și ține o minge în mână. Câte interacțiuni la distanță are mingea?",
+    "a": 1,
+    "e": "Numai cu Pământul (gravitațional). Cu mâna și cu aerul are contact."
+   },
+   {
+    "id": "fva-7",
+    "at": "final",
+    "sec": "diagrama",
+    "t": "mcq",
+    "q": "O carte stă pe o masă. Cu câte corpuri interacționează cartea (masa, Pământul)?",
+    "o": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "a": 1,
+    "e": "Cu masa (contact) și cu Pământul (la distanță), dacă neglijăm aerul."
+   },
+   {
+    "id": "fva-8",
+    "at": "final",
+    "sec": "efecte",
+    "t": "mcq",
+    "q": "Resortul apăsat care revine la lungimea inițială se deformează:",
+    "o": [
+     "plastic",
+     "elastic",
+     "dinamic",
+     "la distanță"
+    ],
+    "a": 1,
+    "e": "Revine: deformare elastică."
+   }
+  ],
+  "unit": "fizica-7-u2"
+ },
+ "interactiuni-recap": {
+  "title": "Recapitulare: Interacțiuni",
+  "subject": "Fizică",
+  "url": "fizica-7/interactiuni-recap.html",
+  "q": [
+   {
+    "id": "fvz-m1",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește noțiunea cu relația ei.",
+    "pairs": [
+     [
+      "greutatea",
+      "G = m · g"
+     ],
+     [
+      "frecarea la alunecare",
+      "Ff = μ · N"
+     ],
+     [
+      "forța elastică",
+      "Fe = k · Δℓ"
+     ],
+     [
+      "greutatea tangențială",
+      "Gt = G · sin α"
+     ]
+    ],
+    "e": "Cele patru formule."
+   },
+   {
+    "id": "fvz-m2",
+    "at": "test",
+    "sec": "test",
+    "t": "num",
+    "q": "Un corp de 100 g pe un plan lung de 5 m și înalt de 3 m. Gt, în N (g = 10 N/kg):",
+    "a": 0.6,
+    "e": "G = 1 N; Gt = 1 · 3 / 5 = 0,6 N."
+   },
+   {
+    "id": "fvz-m3",
+    "at": "teste",
+    "sec": "teste",
+    "t": "tf",
+    "q": "Testele recapitulative ale unității dau 1 punct din oficiu.",
+    "a": true,
+    "e": "9 puncte pentru întrebări, 1 din oficiu."
+   },
+   {
+    "id": "fvz-1",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Acțiunea și reacțiunea:",
+    "o": [
+     "acționează pe același corp",
+     "au sensuri opuse și acționează pe corpuri diferite",
+     "au mărimi diferite",
+     "apar la momente diferite"
+    ],
+    "a": 1,
+    "e": "F₁ = −F₂, pe corpuri diferite."
+   },
+   {
+    "id": "fvz-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "O forță de 100 N face 60° cu orizontala (cos 60° = 0,5). Componenta orizontală (N):",
+    "a": 50,
+    "e": "Fx = F · cos α."
+   },
+   {
+    "id": "fvz-3",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Rezultanta a două forțe perpendiculare de 6 N și 8 N este:",
+    "o": [
+     "14 N",
+     "2 N",
+     "10 N",
+     "48 N"
+    ],
+    "a": 2,
+    "e": "√(36 + 64) = 10 N."
+   },
+   {
+    "id": "fvz-4",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Un corp asupra căruia rezultanta forțelor este zero poate fi în mișcare.",
+    "a": true,
+    "e": "Rectilinie uniformă."
+   },
+   {
+    "id": "fvz-5",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Frecarea statică maximă față de frecarea la alunecare este, în general:",
+    "o": [
+     "mai mică",
+     "puțin mai mare",
+     "zero",
+     "egală cu greutatea"
+    ],
+    "a": 1,
+    "e": "μs > μ."
+   },
+   {
+    "id": "fvz-6",
+    "at": "final",
+    "sec": "test",
+    "t": "num",
+    "q": "Un corp de 10 kg pe un plan cu sin α = 0,6. Gt (N, g = 10 N/kg):",
+    "a": 60,
+    "e": "G = 100 N; Gt = 60 N."
+   },
+   {
+    "id": "fvz-7",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Greutatea unui corp acționează la distanță, prin câmpul gravitațional.",
+    "a": true,
+    "e": "Greutatea este forță la distanță."
+   },
+   {
+    "id": "fvz-8",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Normala este reacțiunea:",
+    "o": [
+     "greutății",
+     "forței de apăsare",
+     "frecării",
+     "tensiunii"
+    ],
+    "a": 1,
+    "e": "N = −F_apăsare."
+   }
+  ],
+  "unit": "fizica-7-u2"
  },
  "legea-arhimede": {
   "title": "Legea lui Arhimede. Aplicații",
@@ -41216,6 +44570,929 @@ window.BANK = {
    }
   ],
   "unit": "fizica-7-u5"
+ },
+ "lucru-energie-recap": {
+  "title": "Recapitulare: Lucrul mecanic. Energie",
+  "subject": "Fizică",
+  "url": "fizica-7/lucru-energie-recap.html",
+  "q": [
+   {
+    "id": "fwz-m1",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Energia mecanică totală este:",
+    "o": [
+     "Ec − Ep",
+     "Ec + Ep",
+     "Ec · Ep",
+     "Ec / Ep"
+    ],
+    "a": 1,
+    "e": "E = Ec + Ep."
+   },
+   {
+    "id": "fwz-m2",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Puterea mecanică se măsoară în:",
+    "o": [
+     "joule",
+     "newton",
+     "watt",
+     "pascal"
+    ],
+    "a": 2,
+    "e": "1 W = 1 J / 1 s."
+   },
+   {
+    "id": "fwz-m3",
+    "at": "test",
+    "sec": "test",
+    "t": "num",
+    "q": "O forță de 60 N își deplasează punctul de aplicație cu 15 m pe direcția forței, în 30 s. Ce putere medie are, în wați?",
+    "a": 30,
+    "e": "L = 60 · 15 = 900 J; P = 900 / 30 = 30 W."
+   },
+   {
+    "id": "fwz-m4",
+    "at": "test",
+    "sec": "test",
+    "t": "tf",
+    "q": "Randamentul mecanic este supraunitar deoarece Lu > Lc.",
+    "a": false,
+    "e": "Corect: randamentul este subunitar, Lu ≤ Lc."
+   },
+   {
+    "id": "fwz-m5",
+    "at": "teste",
+    "sec": "teste",
+    "t": "mcq",
+    "q": "Câte puncte primești din oficiu la testul recapitulativ?",
+    "o": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "a": 1,
+    "e": "9 puncte din itemi + 1 punct din oficiu."
+   },
+   {
+    "id": "fwz-1",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Care mărime se măsoară în kWh?",
+    "o": [
+     "puterea",
+     "forța",
+     "lucrul mecanic (energia)",
+     "randamentul"
+    ],
+    "a": 2,
+    "e": "kWh = putere × timp, adică lucru mecanic."
+   },
+   {
+    "id": "fwz-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "Ce energie cinetică are un corp de 6 kg care se mișcă cu 10 m/s, în jouli?",
+    "a": 300,
+    "e": "Ec = 6 · 100 / 2 = 300 J."
+   },
+   {
+    "id": "fwz-3",
+    "at": "final",
+    "sec": "test",
+    "t": "num",
+    "q": "O săgeată e aruncată vertical în sus cu 20 m/s. La ce înălțime Ec = Ep, în metri? (g = 10 m/s²)",
+    "a": 10,
+    "e": "h = v₀² / (4g) = 400 / 40 = 10 m."
+   },
+   {
+    "id": "fwz-4",
+    "at": "final",
+    "sec": "test",
+    "t": "num",
+    "q": "Ridici uniform o găleată de 15 kg pe un turn de 12 m. Ce lucru mecanic efectuezi, în jouli? (g = 10 m/s²)",
+    "a": 1800,
+    "e": "L = m · g · h = 15 · 10 · 12 = 1 800 J."
+   },
+   {
+    "id": "fwz-5",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește mărimea cu formula.",
+    "pairs": [
+     [
+      "energia cinetică",
+      "m · v² / 2"
+     ],
+     [
+      "energia potențială gravitațională",
+      "m · g · h"
+     ],
+     [
+      "puterea",
+      "L / Δt"
+     ]
+    ],
+    "e": "Ec = m · v² / 2; Ep = m · g · h; P = L / Δt."
+   },
+   {
+    "id": "fwz-6",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Cu frecări, energia mecanică totală a unui sistem scade, dar energia totală (inclusiv cea termică) se conservă.",
+    "a": true,
+    "e": "O parte din energia mecanică se transformă în căldură."
+   },
+   {
+    "id": "fwz-7",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Un corp coboară liber de la 20 m. Viteza la sol (g = 10 m/s², fără frecare) este:",
+    "o": [
+     "10 m/s",
+     "20 m/s",
+     "40 m/s",
+     "200 m/s"
+    ],
+    "a": 1,
+    "e": "v = √(2 · 10 · 20) = 20 m/s."
+   }
+  ],
+  "unit": "fizica-7-u3"
+ },
+ "lucrul-mecanic": {
+  "title": "Lucrul mecanic efectuat de forțe constante. Unitatea de măsură",
+  "subject": "Fizică",
+  "url": "fizica-7/lucrul-mecanic.html",
+  "q": [
+   {
+    "id": "fwa-m1",
+    "at": "ideea",
+    "sec": "ideea",
+    "t": "tf",
+    "q": "Un elev care ține un ghiozdan nemișcat în spate efectuează lucru mecanic.",
+    "a": false,
+    "e": "Punctul de aplicație al forței nu se deplasează: L = 0."
+   },
+   {
+    "id": "fwa-m2",
+    "at": "formula",
+    "sec": "formula",
+    "t": "num",
+    "q": "O forță constantă de 50 N, paralelă cu deplasarea, mută un corp pe 4 m. Ce lucru mecanic efectuează, în jouli?",
+    "a": 200,
+    "e": "L = F · d = 50 · 4 = 200 J."
+   },
+   {
+    "id": "fwa-m3",
+    "at": "formula",
+    "sec": "formula",
+    "t": "mcq",
+    "q": "Un joule este egal cu:",
+    "o": [
+     "1 N · m",
+     "1 N / m",
+     "1 kg · m",
+     "1 N · s"
+    ],
+    "a": 0,
+    "e": "L = F · d, deci [L] = N · m = J."
+   },
+   {
+    "id": "fwa-m4",
+    "at": "unghi",
+    "sec": "unghi",
+    "t": "num",
+    "q": "O forță de 40 N face un unghi de 60° cu deplasarea de 5 m. Cât este lucrul mecanic, în jouli? (cos 60° = 0,5)",
+    "a": 100,
+    "e": "L = 40 · 5 · 0,5 = 100 J."
+   },
+   {
+    "id": "fwa-m5",
+    "at": "unghi",
+    "sec": "unghi",
+    "t": "mcq",
+    "q": "Forța de frecare la alunecare efectuează un lucru mecanic:",
+    "o": [
+     "pozitiv",
+     "negativ",
+     "nul",
+     "dublu față de forța motoare"
+    ],
+    "a": 1,
+    "e": "Frecarea se opune deplasării (α = 180°, cos = −1), deci lucrul ei este rezistent."
+   },
+   {
+    "id": "fwa-m6",
+    "at": "variabile",
+    "sec": "variabile",
+    "t": "tf",
+    "q": "Când un corp se deplasează pe orizontală, greutatea lui efectuează un lucru mecanic nul.",
+    "a": true,
+    "e": "Greutatea e verticală, deplasarea orizontală: α = 90°, cos 90° = 0."
+   },
+   {
+    "id": "fwa-m7",
+    "at": "variabile",
+    "sec": "variabile",
+    "t": "num",
+    "q": "Un corp de 3 kg cade de la 5 m înălțime. Cât este lucrul greutății, în jouli? (g = 10 m/s²)",
+    "a": 150,
+    "e": "L = m · g · h = 3 · 10 · 5 = 150 J."
+   },
+   {
+    "id": "fwa-1",
+    "at": "final",
+    "sec": "unghi",
+    "t": "mcq",
+    "q": "O forță perpendiculară pe direcția deplasării efectuează:",
+    "o": [
+     "lucru motor",
+     "lucru rezistent",
+     "lucru nul",
+     "lucru egal cu F · d"
+    ],
+    "a": 2,
+    "e": "cos 90° = 0, deci L = 0."
+   },
+   {
+    "id": "fwa-2",
+    "at": "final",
+    "sec": "unghi",
+    "t": "num",
+    "q": "O forță de 100 N face 60° cu deplasarea de 20 m. Ce lucru mecanic efectuează, în jouli? (cos 60° = 0,5)",
+    "a": 1000,
+    "e": "L = 100 · 20 · 0,5 = 1 000 J."
+   },
+   {
+    "id": "fwa-3",
+    "at": "final",
+    "sec": "formula",
+    "t": "num",
+    "q": "Sub acțiunea unei forțe de 400 N, paralelă cu deplasarea, s-a efectuat un lucru mecanic de 1 600 J. Care a fost deplasarea, în metri?",
+    "a": 4,
+    "e": "d = L / F = 1 600 / 400 = 4 m."
+   },
+   {
+    "id": "fwa-4",
+    "at": "final",
+    "sec": "unghi",
+    "t": "match",
+    "q": "Potrivește forța cu tipul de lucru mecanic.",
+    "pairs": [
+     [
+      "greutatea unei mingi care cade",
+      "lucru motor (L > 0)"
+     ],
+     [
+      "frecarea la alunecare",
+      "lucru rezistent (L < 0)"
+     ],
+     [
+      "normala pe o masă, la deplasare orizontală",
+      "lucru nul (L = 0)"
+     ]
+    ],
+    "e": "Greutatea cade în sensul deplasării (motor); frecarea se opune deplasării (rezistent); normala e perpendiculară pe deplasare (nul)."
+   },
+   {
+    "id": "fwa-5",
+    "at": "final",
+    "sec": "formula",
+    "t": "num",
+    "q": "Un cal trage o trăsură cu o forță orizontală de 400 N, uniform, cu viteza de 0,5 m/s, timp de 1 000 s. Ce lucru mecanic efectuează calul, în jouli?",
+    "a": 200000,
+    "e": "d = v · t = 0,5 · 1 000 = 500 m; L = F · d = 400 · 500 = 200 000 J."
+   },
+   {
+    "id": "fwa-6",
+    "at": "final",
+    "sec": "unghi",
+    "t": "num",
+    "q": "Un tractor trage un buștean cu 2 000 N, sub 60° față de sol, pe 30 m. Ce lucru efectuează forța de tracțiune, în jouli? (cos 60° = 0,5)",
+    "a": 30000,
+    "e": "L = 2 000 · 30 · 0,5 = 30 000 J."
+   },
+   {
+    "id": "fwa-7",
+    "at": "final",
+    "sec": "formula",
+    "t": "tf",
+    "q": "Lucrul mecanic este o mărime fizică vectorială.",
+    "a": false,
+    "e": "Corect: lucrul mecanic este o mărime scalară (are valoare și semn, nu direcție)."
+   },
+   {
+    "id": "fwa-8",
+    "at": "final",
+    "sec": "unghi",
+    "t": "mcq",
+    "q": "O forță face un unghi de 120° cu deplasarea. Lucrul ei mecanic este:",
+    "o": [
+     "pozitiv",
+     "negativ",
+     "nul",
+     "nu se poate calcula"
+    ],
+    "a": 1,
+    "e": "cos 120° < 0, deci L < 0: lucru rezistent."
+   }
+  ],
+  "unit": "fizica-7-u3"
+ },
+ "marimi-fenomene": {
+  "title": "Mărimi și fenomene fizice",
+  "subject": "Fizică",
+  "url": "fizica-7/marimi-fenomene.html",
+  "q": [
+   {
+    "id": "fu1-m1",
+    "at": "marimi",
+    "sec": "marimi",
+    "t": "mcq",
+    "q": "Unitatea de măsură în SI pentru masă este:",
+    "o": [
+     "gramul",
+     "kilogramul",
+     "newtonul",
+     "litrul"
+    ],
+    "a": 1,
+    "e": "În SI, masa se măsoară în kilograme (kg)."
+   },
+   {
+    "id": "fu1-m2",
+    "at": "marimi",
+    "sec": "marimi",
+    "t": "mcq",
+    "q": "Cu ce instrument se măsoară forța?",
+    "o": [
+     "cântarul",
+     "termometrul",
+     "dinamometrul",
+     "cronometrul"
+    ],
+    "a": 2,
+    "e": "Dinamometrul măsoară forța, în newtoni."
+   },
+   {
+    "id": "fu1-m3",
+    "at": "fenomene",
+    "sec": "fenomene",
+    "t": "tf",
+    "q": "Dilatarea este un fenomen fizic.",
+    "a": true,
+    "e": "Dilatarea este fenomenul în care un corp își mărește dimensiunile când se încălzește."
+   },
+   {
+    "id": "fu1-m4",
+    "at": "fenomene",
+    "sec": "fenomene",
+    "t": "mcq",
+    "q": "Care dintre următoarele este o mărime fizică?",
+    "o": [
+     "reflexia",
+     "încălzirea",
+     "viteza",
+     "electrizarea"
+    ],
+    "a": 2,
+    "e": "Viteza se măsoară și are unitate de măsură. Celelalte sunt fenomene."
+   },
+   {
+    "id": "fu1-m5",
+    "at": "etape",
+    "sec": "etape",
+    "t": "mcq",
+    "q": "Care etapă a studiului unui fenomen cere să găsești mărimea care îi măsoară intensitatea?",
+    "o": [
+     "identificarea",
+     "stabilirea mărimii fizice caracteristice",
+     "explicarea",
+     "enunțarea efectelor"
+    ],
+    "a": 1,
+    "e": "După explicare, stabilești mărimea fizică care măsoară intensitatea fenomenului."
+   },
+   {
+    "id": "fu1-m6",
+    "at": "etape",
+    "sec": "etape",
+    "t": "tf",
+    "q": "În 1864, România a adoptat sistemul metric.",
+    "a": true,
+    "e": "Sistemul metric a fost adoptat în 1864, pe vremea lui Cuza."
+   },
+   {
+    "id": "fu1-m7",
+    "at": "exersare",
+    "sec": "exersare",
+    "t": "match",
+    "q": "Potrivește cuvântul cu felul lui.",
+    "pairs": [
+     [
+      "încălzirea",
+      "fenomen"
+     ],
+     [
+      "densitatea",
+      "mărime"
+     ],
+     [
+      "secunda",
+      "unitate de măsură"
+     ],
+     [
+      "rigla",
+      "aparat de măsură"
+     ]
+    ],
+    "e": "Fenomenul se petrece, mărimea se măsoară, unitatea spune în ce, aparatul măsoară."
+   },
+   {
+    "id": "fu1-1",
+    "at": "final",
+    "sec": "marimi",
+    "t": "mcq",
+    "q": "Unitatea de măsură în SI pentru forță este:",
+    "o": [
+     "kilogramul",
+     "newtonul",
+     "metrul",
+     "secunda"
+    ],
+    "a": 1,
+    "e": "Forța se măsoară în newtoni (N)."
+   },
+   {
+    "id": "fu1-2",
+    "at": "final",
+    "sec": "marimi",
+    "t": "match",
+    "q": "Potrivește mărimea cu instrumentul ei.",
+    "pairs": [
+     [
+      "lungimea",
+      "rigla"
+     ],
+     [
+      "masa",
+      "cântarul"
+     ],
+     [
+      "timpul",
+      "cronometrul"
+     ],
+     [
+      "forța",
+      "dinamometrul"
+     ]
+    ],
+    "e": "Fiecare mărime are instrumentul ei de măsură."
+   },
+   {
+    "id": "fu1-3",
+    "at": "final",
+    "sec": "marimi",
+    "t": "tf",
+    "q": "Densitatea se măsoară în kg/m³.",
+    "a": true,
+    "e": "Densitatea este masa pe unitatea de volum: ρ = m / V, deci kg/m³ în SI."
+   },
+   {
+    "id": "fu1-4",
+    "at": "final",
+    "sec": "fenomene",
+    "t": "mcq",
+    "q": "Care dintre aceste fenomene este un fenomen termic?",
+    "o": [
+     "umbra",
+     "contracția",
+     "electrizarea",
+     "refracția"
+    ],
+    "a": 1,
+    "e": "Încălzirea, răcirea, dilatarea și contracția sunt fenomene termice."
+   },
+   {
+    "id": "fu1-5",
+    "at": "final",
+    "sec": "fenomene",
+    "t": "tf",
+    "q": "Viteza este un fenomen fizic.",
+    "a": false,
+    "e": "Viteza este o mărime fizică. Fenomenul este mișcarea."
+   },
+   {
+    "id": "fu1-6",
+    "at": "final",
+    "sec": "etape",
+    "t": "mcq",
+    "q": "Care este prima etapă în studiul unui fenomen?",
+    "o": [
+     "explicarea lui",
+     "identificarea lui",
+     "măsurarea intensității",
+     "enumerarea efectelor"
+    ],
+    "a": 1,
+    "e": "Mai întâi identifici fenomenul, apoi stabilești condițiile în care apare."
+   },
+   {
+    "id": "fu1-7",
+    "at": "final",
+    "sec": "etape",
+    "t": "mcq",
+    "q": "Umbra unui creion apare numai dacă există:",
+    "o": [
+     "o sursă de lumină, un corp opac și un ecran",
+     "doar o sursă de lumină",
+     "doar un corp opac",
+     "un corp transparent"
+    ],
+    "a": 0,
+    "e": "Fără sursă, fără corp opac sau fără ecran nu vezi umbra."
+   },
+   {
+    "id": "fu1-8",
+    "at": "final",
+    "sec": "exersare",
+    "t": "tf",
+    "q": "Kilogramul este un aparat de măsură.",
+    "a": false,
+    "e": "Kilogramul este o unitate de măsură; aparatul este cântarul."
+   }
+  ],
+  "unit": "fizica-7-u1"
+ },
+ "marimi-scalare": {
+  "title": "Mărimi fizice scalare",
+  "subject": "Fizică",
+  "url": "fizica-7/marimi-scalare.html",
+  "q": [
+   {
+    "id": "fu4-m1",
+    "at": "scalare",
+    "sec": "scalare",
+    "t": "mcq",
+    "q": "Care dintre aceste mărimi este scalară?",
+    "o": [
+     "forța",
+     "viteza",
+     "masa",
+     "accelerația"
+    ],
+    "a": 2,
+    "e": "Masa se descrie complet prin valoare și unitate."
+   },
+   {
+    "id": "fu4-m2",
+    "at": "scalare",
+    "sec": "scalare",
+    "t": "tf",
+    "q": "Temperatura de −5 °C este o mărime vectorială, pentru că are semn.",
+    "a": false,
+    "e": "Corect: temperatura este scalară; semnul minus nu e direcție."
+   },
+   {
+    "id": "fu4-m3",
+    "at": "notare",
+    "sec": "notare",
+    "t": "mcq",
+    "q": "Care este notarea corectă a duratei de 20 de secunde?",
+    "o": [
+     "Δt = 20",
+     "Δt = s",
+     "Δt = 20 s",
+     "20 = Δt"
+    ],
+    "a": 2,
+    "e": "simbol = valoare numerică + unitate de măsură."
+   },
+   {
+    "id": "fu4-m4",
+    "at": "notare",
+    "sec": "notare",
+    "t": "tf",
+    "q": "O valoare fără unitate de măsură este o valoare completă a mărimii.",
+    "a": false,
+    "e": "Corect: numărul nu spune nimic fără unitate."
+   },
+   {
+    "id": "fu4-m5",
+    "at": "calcule",
+    "sec": "calcule",
+    "t": "num",
+    "q": "Cântărești pachete de 4 kg, 6 kg și 5 kg. Care este masa totală, în kg?",
+    "a": 15,
+    "e": "4 + 6 + 5 = 15 kg."
+   },
+   {
+    "id": "fu4-m6",
+    "at": "calcule",
+    "sec": "calcule",
+    "t": "num",
+    "q": "Temperatura crește de la −10 °C la 15 °C. Cu câte grade a crescut?",
+    "a": 25,
+    "e": "15 − (−10) = 25 °C."
+   },
+   {
+    "id": "fu4-1",
+    "at": "final",
+    "sec": "scalare",
+    "t": "match",
+    "q": "Potrivește mărimea cu un exemplu de valoare.",
+    "pairs": [
+     [
+      "masa",
+      "80 kg"
+     ],
+     [
+      "durata",
+      "20 s"
+     ],
+     [
+      "volumul",
+      "2 l"
+     ],
+     [
+      "temperatura",
+      "−5 °C"
+     ]
+    ],
+    "e": "Fiecare mărime se scrie cu valoare și unitate."
+   },
+   {
+    "id": "fu4-2",
+    "at": "final",
+    "sec": "scalare",
+    "t": "mcq",
+    "q": "Mărimile scalare sunt complet caracterizate de:",
+    "o": [
+     "direcție și sens",
+     "valoarea numerică și unitatea de măsură",
+     "punct de aplicație",
+     "aparat de măsură"
+    ],
+    "a": 1,
+    "e": "Definiția mărimilor scalare."
+   },
+   {
+    "id": "fu4-3",
+    "at": "final",
+    "sec": "scalare",
+    "t": "tf",
+    "q": "Densitatea este o mărime scalară.",
+    "a": true,
+    "e": "Se descrie prin valoare și unitate (kg/m³)."
+   },
+   {
+    "id": "fu4-4",
+    "at": "final",
+    "sec": "notare",
+    "t": "mcq",
+    "q": "Din notarea m = 80 kg, valoarea numerică este:",
+    "o": [
+     "m",
+     "80",
+     "kg",
+     "80 kg"
+    ],
+    "a": 1,
+    "e": "80 este valoarea numerică, kg unitatea, m simbolul."
+   },
+   {
+    "id": "fu4-5",
+    "at": "final",
+    "sec": "calcule",
+    "t": "num",
+    "q": "Recordul de căldură al României este 44,5 °C, iar cel de frig −38,5 °C. Care este diferența, în °C?",
+    "a": 83,
+    "e": "44,5 + 38,5 = 83 °C."
+   },
+   {
+    "id": "fu4-6",
+    "at": "final",
+    "sec": "calcule",
+    "t": "tf",
+    "q": "Masele a două corpuri se adună ca simple numere (cu aceeași unitate).",
+    "a": true,
+    "e": "Mărimile scalare de același fel se adună algebric."
+   },
+   {
+    "id": "fu4-7",
+    "at": "final",
+    "sec": "scalare",
+    "t": "mcq",
+    "q": "Care este un exemplu de mărime scalară din lecție?",
+    "o": [
+     "greutatea",
+     "durata",
+     "viteza",
+     "forța"
+    ],
+    "a": 1,
+    "e": "Durata (timpul) este scalară. Greutatea, viteza și forța sunt vectoriale."
+   }
+  ],
+  "unit": "fizica-7-u1"
+ },
+ "marimi-vectoriale": {
+  "title": "Mărimi fizice vectoriale",
+  "subject": "Fizică",
+  "url": "fizica-7/marimi-vectoriale.html",
+  "q": [
+   {
+    "id": "fu5-m1",
+    "at": "vectori",
+    "sec": "vectori",
+    "t": "mcq",
+    "q": "Care dintre următoarele NU este o caracteristică a unei mărimi vectoriale?",
+    "o": [
+     "punctul de aplicație",
+     "direcția",
+     "sensul",
+     "aparatul de măsură"
+    ],
+    "a": 3,
+    "e": "Cele patru caracteristici: punct de aplicație, direcție, sens și mărime."
+   },
+   {
+    "id": "fu5-m2",
+    "at": "vectori",
+    "sec": "vectori",
+    "t": "tf",
+    "q": "Viteza este o mărime vectorială.",
+    "a": true,
+    "e": "Are direcție și sens, nu doar valoare."
+   },
+   {
+    "id": "fu5-m3",
+    "at": "reprezentare",
+    "sec": "reprezentare",
+    "t": "num",
+    "q": "La scara 5 N pentru 1 cm, ce lungime are săgeata pentru o forță de 30 N, în cm?",
+    "a": 6,
+    "e": "30 / 5 = 6 cm."
+   },
+   {
+    "id": "fu5-m4",
+    "at": "reprezentare",
+    "sec": "reprezentare",
+    "t": "mcq",
+    "q": "Doi vectori cu aceeași direcție și mărime, dar sensuri contrare, sunt:",
+    "o": [
+     "egali",
+     "opuși",
+     "perpendiculari",
+     "paraleli și egali"
+    ],
+    "a": 1,
+    "e": "Aceeași direcție și mărime, sensuri contrare = vectori opuși."
+   },
+   {
+    "id": "fu5-m5",
+    "at": "exersare",
+    "sec": "exersare",
+    "t": "tf",
+    "q": "Densitatea este o mărime vectorială.",
+    "a": false,
+    "e": "Corect: densitatea este scalară."
+   },
+   {
+    "id": "fu5-m6",
+    "at": "exersare",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "Mărimile vectoriale din manual sunt:",
+    "o": [
+     "masa, timpul, volumul",
+     "viteza, accelerația, forța",
+     "densitatea, temperatura, aria",
+     "lungimea, masa, forța"
+    ],
+    "a": 1,
+    "e": "Viteza, accelerația și forța."
+   },
+   {
+    "id": "fu5-1",
+    "at": "final",
+    "sec": "vectori",
+    "t": "mcq",
+    "q": "Cum se reprezintă un vector?",
+    "o": [
+     "printr-un punct",
+     "printr-un segment de dreaptă orientat",
+     "printr-un cerc",
+     "printr-un tabel"
+    ],
+    "a": 1,
+    "e": "Printr-o săgeată (segment orientat)."
+   },
+   {
+    "id": "fu5-2",
+    "at": "final",
+    "sec": "vectori",
+    "t": "match",
+    "q": "Potrivește caracteristica cu ce descrie.",
+    "pairs": [
+     [
+      "punct de aplicație",
+      "locul în care acționează forța"
+     ],
+     [
+      "direcție",
+      "dreapta pe care acționează"
+     ],
+     [
+      "sens",
+      "încotro, pe acea dreaptă"
+     ],
+     [
+      "mărime (modul)",
+      "cât de mare este"
+     ]
+    ],
+    "e": "Cele patru caracteristici ale unui vector."
+   },
+   {
+    "id": "fu5-3",
+    "at": "final",
+    "sec": "reprezentare",
+    "t": "tf",
+    "q": "Două forțe de 10 N, cu aceeași direcție și același sens, sunt vectori egali.",
+    "a": true,
+    "e": "Aceeași orientare și aceeași mărime."
+   },
+   {
+    "id": "fu5-4",
+    "at": "final",
+    "sec": "reprezentare",
+    "t": "tf",
+    "q": "Două forțe de 10 N, cu direcții perpendiculare, sunt vectori egali.",
+    "a": false,
+    "e": "Corect: au mărimi egale, dar direcții diferite, deci nu sunt egali."
+   },
+   {
+    "id": "fu5-5",
+    "at": "final",
+    "sec": "reprezentare",
+    "t": "mcq",
+    "q": "Notația F fără săgeată (F = 20 N) se folosește pentru:",
+    "o": [
+     "tot vectorul forță",
+     "doar mărimea forței",
+     "doar direcția forței",
+     "doar sensul forței"
+    ],
+    "a": 1,
+    "e": "F fără săgeată e doar mărimea."
+   },
+   {
+    "id": "fu5-6",
+    "at": "final",
+    "sec": "reprezentare",
+    "t": "num",
+    "q": "Scara este 2 N pentru 1 cm. Câți newtoni reprezintă o săgeată de 9 cm?",
+    "a": 18,
+    "e": "9 · 2 = 18 N."
+   },
+   {
+    "id": "fu5-7",
+    "at": "final",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "Mobilul 1 are viteza de 72 km/h, direcția nord-sud, sensul spre nord. Mobilul 2 are 20 m/s, aceeași direcție, același sens. Vitezele lor sunt:",
+    "o": [
+     "egale, pentru că 72 km/h = 20 m/s",
+     "diferite, pentru că unitățile diferă",
+     "opuse",
+     "imposibil de comparat"
+    ],
+    "a": 0,
+    "e": "72 km/h = 72 / 3,6 = 20 m/s, cu aceeași orientare: vectori egali."
+   },
+   {
+    "id": "fu5-8",
+    "at": "final",
+    "sec": "exersare",
+    "t": "tf",
+    "q": "Viteza vântului se descrie complet doar prin valoarea ei numerică.",
+    "a": false,
+    "e": "Corect: contează și direcția (de unde bate)."
+   }
+  ],
+  "unit": "fizica-7-u1"
  },
  "momentul-fortei": {
   "title": "Momentul forței. Unitate de măsură. Echilibrul de rotație",
@@ -41589,6 +45866,381 @@ window.BANK = {
    }
   ],
   "unit": "fizica-7-u4"
+ },
+ "perceptia-sunetelor": {
+  "title": "Percepția sunetelor",
+  "subject": "Fizică",
+  "url": "fizica-7/perceptia-sunetelor.html",
+  "q": [
+   {
+    "id": "fyr-m1",
+    "at": "urechea",
+    "sec": "urechea",
+    "t": "mcq",
+    "q": "Din aparatul de transmisie fac parte:",
+    "o": [
+     "urechea externă și urechea medie",
+     "doar cohlea",
+     "doar urechea internă",
+     "doar pavilionul"
+    ],
+    "a": 0,
+    "e": "Aparat de percepție: cohlea."
+   },
+   {
+    "id": "fyr-m2",
+    "at": "urechea",
+    "sec": "urechea",
+    "t": "tf",
+    "q": "Omul aude în general sunete cu frecvența între 20 Hz și 20 000 Hz.",
+    "a": true,
+    "e": "Sub 20 Hz: infrasunete; peste 20 kHz: ultrasunete."
+   },
+   {
+    "id": "fyr-m3",
+    "at": "intensitate",
+    "sec": "intensitate",
+    "t": "mcq",
+    "q": "Unitatea nivelului de intensitate sonoră este:",
+    "o": [
+     "hertzul",
+     "decibelul",
+     "metrul",
+     "newtonul"
+    ],
+    "a": 1,
+    "e": "Decibelul (dB)."
+   },
+   {
+    "id": "fyr-m4",
+    "at": "intensitate",
+    "sec": "intensitate",
+    "t": "mcq",
+    "q": "Pragul durerii este de aproximativ:",
+    "o": [
+     "20 dB",
+     "60 dB",
+     "120 dB",
+     "180 dB"
+    ],
+    "a": 2,
+    "e": "Aproximativ 120 dB."
+   },
+   {
+    "id": "fyr-m5",
+    "at": "protectie",
+    "sec": "protectie",
+    "t": "tf",
+    "q": "Dacă dublezi distanța față de sursa sonoră, intensitatea scade la jumătate.",
+    "a": false,
+    "e": "Corect: scade la un sfert (invers proporțională cu pătratul distanței)."
+   },
+   {
+    "id": "fyr-m6",
+    "at": "protectie",
+    "sec": "protectie",
+    "t": "mcq",
+    "q": "Regula 60/60 spune să asculți muzica în căști:",
+    "o": [
+     "la 60% volum, maximum 60 de minute pe zi",
+     "la 100% volum, 60 de minute",
+     "la 60% volum, 6 ore",
+     "fără limită"
+    ],
+    "a": 0,
+    "e": "60% din volum, cel mult 60 de minute pe zi."
+   },
+   {
+    "id": "fyr-1",
+    "at": "final",
+    "sec": "urechea",
+    "t": "mcq",
+    "q": "Membrana care vibrează prima sub acțiunea undelor sonore este:",
+    "o": [
+     "timpanul",
+     "cohlea",
+     "retina",
+     "iris"
+    ],
+    "a": 0,
+    "e": "Timpanul separă urechea externă de cea medie."
+   },
+   {
+    "id": "fyr-2",
+    "at": "final",
+    "sec": "urechea",
+    "t": "match",
+    "q": "Potrivește partea urechii cu rolul ei.",
+    "pairs": [
+     [
+      "pavilionul",
+      "adună sunetul"
+     ],
+     [
+      "timpanul",
+      "vibrează sub acțiunea sunetului"
+     ],
+     [
+      "cohlea",
+      "transformă vibrația în impuls nervos"
+     ]
+    ],
+    "e": "Fiecare parte are un rol în drumul sunetului."
+   },
+   {
+    "id": "fyr-3",
+    "at": "final",
+    "sec": "urechea",
+    "t": "tf",
+    "q": "Cohlea face parte din urechea medie.",
+    "a": false,
+    "e": "Corect: cohlea face parte din urechea internă."
+   },
+   {
+    "id": "fyr-4",
+    "at": "final",
+    "sec": "intensitate",
+    "t": "tf",
+    "q": "O conversație normală are aproximativ 60 dB.",
+    "a": true,
+    "e": "Șoapta are 20 dB, traficul unui oraș 70 dB."
+   },
+   {
+    "id": "fyr-5",
+    "at": "final",
+    "sec": "intensitate",
+    "t": "mcq",
+    "q": "Sunetele foarte puternice și de lungă durată provoacă:",
+    "o": [
+     "poluare sonoră",
+     "ecou",
+     "reverberație",
+     "rezonanță în vid"
+    ],
+    "a": 0,
+    "e": "Poluarea sonoră poate duce la stres, oboseală și afectarea auzului."
+   },
+   {
+    "id": "fyr-6",
+    "at": "final",
+    "sec": "protectie",
+    "t": "num",
+    "q": "Te îndepărtezi de o boxă de la 1 m la 3 m. De câte ori scade intensitatea sonoră?",
+    "a": 9,
+    "e": "Distanța crește de 3 ori, intensitatea scade de 3² = 9 ori."
+   },
+   {
+    "id": "fyr-7",
+    "at": "final",
+    "sec": "protectie",
+    "t": "tf",
+    "q": "Dopurile și căștile de protecție ajută la protejarea auzului în zgomot puternic.",
+    "a": true,
+    "e": "Sunt o metodă de protecție recomandată."
+   },
+   {
+    "id": "fyr-8",
+    "at": "final",
+    "sec": "intensitate",
+    "t": "mcq",
+    "q": "Expunerea îndelungată la sunete puternice poate provoca:",
+    "o": [
+     "accelerarea ritmului cardiac și stres",
+     "creșterea înălțimii",
+     "îmbunătățirea vederii",
+     "nimic"
+    ],
+    "a": 0,
+    "e": "Poluarea sonoră afectează și inima, și starea de spirit."
+   }
+  ],
+  "unit": "fizica-7-u6"
+ },
+ "plan-inclinat": {
+  "title": "Mișcarea pe planul înclinat. Descompunerea unei forțe după două direcții perpendiculare",
+  "subject": "Fizică",
+  "url": "fizica-7/plan-inclinat.html",
+  "q": [
+   {
+    "id": "fvj-m1",
+    "at": "descompunere",
+    "sec": "descompunere",
+    "t": "mcq",
+    "q": "Componenta orizontală a unei forțe F care face unghiul α cu orizontala este:",
+    "o": [
+     "F · sin α",
+     "F · cos α",
+     "F · tg α",
+     "F / cos α"
+    ],
+    "a": 1,
+    "e": "Fx = F · cos α."
+   },
+   {
+    "id": "fvj-m2",
+    "at": "descompunere",
+    "sec": "descompunere",
+    "t": "num",
+    "q": "F = 200 N, α = 60° (sin 60° ≈ 0,87; cos 60° = 0,5). Fx (N):",
+    "a": 100,
+    "e": "200 · 0,5 = 100 N."
+   },
+   {
+    "id": "fvj-m3",
+    "at": "plan",
+    "sec": "plan",
+    "t": "mcq",
+    "q": "Componenta greutății care apasă corpul pe planul înclinat este:",
+    "o": [
+     "Gt",
+     "Gn",
+     "G",
+     "Ff"
+    ],
+    "a": 1,
+    "e": "Greutatea normală, Gn."
+   },
+   {
+    "id": "fvj-m4",
+    "at": "plan",
+    "sec": "plan",
+    "t": "num",
+    "q": "Un corp de 10 kg pe un plan cu sin α = 0,5 (g = 10 N/kg). Gt (N):",
+    "a": 50,
+    "e": "G = 100 N; Gt = 50 N."
+   },
+   {
+    "id": "fvj-m5",
+    "at": "plan",
+    "sec": "plan",
+    "t": "tf",
+    "q": "Pe un plan orizontal (α = 0) greutatea tangențială este zero.",
+    "a": true,
+    "e": "sin 0 = 0."
+   },
+   {
+    "id": "fvj-m6",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Gt = 200 N și Ff = 98 N pe plan. Rezultanta (N):",
+    "a": 102,
+    "e": "200 − 98 = 102 N."
+   },
+   {
+    "id": "fvj-m7",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "tf",
+    "q": "Perpendicular pe plan, rezultanta forțelor care acționează asupra corpului care coboară este zero.",
+    "a": true,
+    "e": "Gn și N se anulează."
+   },
+   {
+    "id": "fvj-1",
+    "at": "final",
+    "sec": "plan",
+    "t": "mcq",
+    "q": "Care componentă determină mișcarea saniei pe pârtie?",
+    "o": [
+     "Gn",
+     "Gt",
+     "N",
+     "Fe"
+    ],
+    "a": 1,
+    "e": "Greutatea tangențială."
+   },
+   {
+    "id": "fvj-2",
+    "at": "final",
+    "sec": "plan",
+    "t": "mcq",
+    "q": "Gt, în funcție de înălțimea H și lungimea L a planului, este:",
+    "o": [
+     "G · L / H",
+     "G · H / L",
+     "G · H · L",
+     "G / L"
+    ],
+    "a": 1,
+    "e": "sin α = H / L."
+   },
+   {
+    "id": "fvj-3",
+    "at": "final",
+    "sec": "plan",
+    "t": "tf",
+    "q": "Normala pe planul înclinat este egală cu Gn.",
+    "a": true,
+    "e": "Este reacțiunea apăsării."
+   },
+   {
+    "id": "fvj-4",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Un corp de 40 kg pe un plan cu sin α = 0,6; fără frecare (g = 10 N/kg). Gt (N):",
+    "a": 240,
+    "e": "G = 400 N; Gt = 240 N."
+   },
+   {
+    "id": "fvj-5",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Un corp de 40 kg pe un plan cu cos α = 0,8. Cât este normala (N)?",
+    "a": 320,
+    "e": "N = Gn = 400 · 0,8 = 320 N."
+   },
+   {
+    "id": "fvj-6",
+    "at": "final",
+    "sec": "descompunere",
+    "t": "tf",
+    "q": "Componentele Fx și Fy ale unei forțe sunt perpendiculare între ele.",
+    "a": true,
+    "e": "Descompunerea se face după două direcții perpendiculare."
+   },
+   {
+    "id": "fvj-7",
+    "at": "final",
+    "sec": "plan",
+    "t": "match",
+    "q": "Potrivește mărimea cu formula.",
+    "pairs": [
+     [
+      "Gt",
+      "G · sin α"
+     ],
+     [
+      "Gn",
+      "G · cos α"
+     ],
+     [
+      "Ff",
+      "μ · N"
+     ]
+    ],
+    "e": "Cele trei formule ale planului înclinat."
+   },
+   {
+    "id": "fvj-8",
+    "at": "final",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "La coborârea pe un plan, frecarea are sensul:",
+    "o": [
+     "în jos pe plan",
+     "în sus pe plan, contrar mișcării",
+     "perpendicular pe plan",
+     "vertical în jos"
+    ],
+    "a": 1,
+    "e": "Contrar vitezei."
+   }
+  ],
+  "unit": "fizica-7-u2"
  },
  "presiunea-atmosferica": {
   "title": "Presiunea atmosferică",
@@ -41978,6 +46630,714 @@ window.BANK = {
   ],
   "unit": "fizica-7-u5"
  },
+ "principiul-inertiei": {
+  "title": "Principiul inerției",
+  "subject": "Fizică",
+  "url": "fizica-7/principiul-inertiei.html",
+  "q": [
+   {
+    "id": "fvc-m1",
+    "at": "inertia",
+    "sec": "inertia",
+    "t": "tf",
+    "q": "Inerția este proprietatea corpurilor de a-și păstra starea de repaus sau de mișcare.",
+    "a": true,
+    "e": "Definiția inerției."
+   },
+   {
+    "id": "fvc-m2",
+    "at": "inertia",
+    "sec": "inertia",
+    "t": "mcq",
+    "q": "Tragi brusc de o carte pe care stă o monedă. Moneda rămâne pe loc din cauza:",
+    "o": [
+     "frecării",
+     "inerției",
+     "greutății",
+     "magnetismului"
+    ],
+    "a": 1,
+    "e": "Moneda își păstrează starea de repaus."
+   },
+   {
+    "id": "fvc-m3",
+    "at": "principiu",
+    "sec": "principiu",
+    "t": "mcq",
+    "q": "Principiul inerției a fost formulat de:",
+    "o": [
+     "Arhimede",
+     "Galilei",
+     "Newton",
+     "Pascal"
+    ],
+    "a": 2,
+    "e": "Newton, în 1687."
+   },
+   {
+    "id": "fvc-m4",
+    "at": "principiu",
+    "sec": "principiu",
+    "t": "tf",
+    "q": "Un corp asupra căruia nu acționează alte corpuri își păstrează viteza constantă.",
+    "a": true,
+    "e": "Mișcare rectilinie uniformă."
+   },
+   {
+    "id": "fvc-m5",
+    "at": "masa",
+    "sec": "masa",
+    "t": "mcq",
+    "q": "Masa este o măsură a:",
+    "o": [
+     "greutății",
+     "inerției",
+     "vitezei",
+     "forței"
+    ],
+    "a": 1,
+    "e": "Masa măsoară inerția."
+   },
+   {
+    "id": "fvc-m6",
+    "at": "masa",
+    "sec": "masa",
+    "t": "mcq",
+    "q": "Ce instrument măsoară masa unui corp?",
+    "o": [
+     "dinamometrul",
+     "cântarul (balanța)",
+     "termometrul",
+     "cronometrul"
+    ],
+    "a": 1,
+    "e": "Balanța se echilibrează cu mase marcate."
+   },
+   {
+    "id": "fvc-1",
+    "at": "final",
+    "sec": "principiu",
+    "t": "mcq",
+    "q": "Un corp care se mișcă rectiliniu uniform, fără interacțiuni:",
+    "o": [
+     "încetinește",
+     "accelerează",
+     "își păstrează viteza",
+     "se oprește"
+    ],
+    "a": 2,
+    "e": "Principiul inerției."
+   },
+   {
+    "id": "fvc-2",
+    "at": "final",
+    "sec": "inertia",
+    "t": "tf",
+    "q": "Când autobuzul frânează brusc, călătorii se înclină înainte din cauza inerției.",
+    "a": true,
+    "e": "Corpul își păstrează viteza."
+   },
+   {
+    "id": "fvc-3",
+    "at": "final",
+    "sec": "masa",
+    "t": "mcq",
+    "q": "Care corp are inerția cea mai mare?",
+    "o": [
+     "o minge de 0,4 kg",
+     "un bolovan de 20 kg",
+     "o carte de 1 kg",
+     "un pix de 10 g"
+    ],
+    "a": 1,
+    "e": "Masa cea mai mare, 20 kg."
+   },
+   {
+    "id": "fvc-4",
+    "at": "final",
+    "sec": "principiu",
+    "t": "tf",
+    "q": "O mișcare cu viteză constantă pe o dreaptă are nevoie de o forță rezultantă care o menține.",
+    "a": false,
+    "e": "Nu: rezultanta este zero."
+   },
+   {
+    "id": "fvc-5",
+    "at": "final",
+    "sec": "masa",
+    "t": "match",
+    "q": "Potrivește mărimea cu unitatea.",
+    "pairs": [
+     [
+      "masa",
+      "kg"
+     ],
+     [
+      "forța",
+      "N"
+     ],
+     [
+      "viteza",
+      "m/s"
+     ]
+    ],
+    "e": "Unitățile din SI."
+   },
+   {
+    "id": "fvc-6",
+    "at": "final",
+    "sec": "principiu",
+    "t": "num",
+    "q": "Un corp fără interacțiuni se mișcă cu 6 m/s. Ce viteză are după 10 secunde, în m/s?",
+    "a": 6,
+    "e": "Viteza rămâne constantă."
+   },
+   {
+    "id": "fvc-7",
+    "at": "final",
+    "sec": "masa",
+    "t": "tf",
+    "q": "Masa este o mărime fizică fundamentală.",
+    "a": true,
+    "e": "Iar kilogramul este o unitate fundamentală."
+   },
+   {
+    "id": "fvc-8",
+    "at": "final",
+    "sec": "inertia",
+    "t": "mcq",
+    "q": "Mașinile nu se pot opri brusc pentru că:",
+    "o": [
+     "nu au frâne",
+     "au inerție",
+     "nu au masă",
+     "nu au greutate"
+    ],
+    "a": 1,
+    "e": "Își păstrează starea de mișcare."
+   }
+  ],
+  "unit": "fizica-7-u2"
+ },
+ "producerea-sunetelor": {
+  "title": "Producerea sunetelor",
+  "subject": "Fizică",
+  "url": "fizica-7/producerea-sunetelor.html",
+  "q": [
+   {
+    "id": "fyp-m1",
+    "at": "surse",
+    "sec": "surse",
+    "t": "mcq",
+    "q": "Fenomenul care stă la baza producerii sunetelor este:",
+    "o": [
+     "reflexia",
+     "vibrația unei surse sonore",
+     "încălzirea",
+     "refracția"
+    ],
+    "a": 1,
+    "e": "Vibrația sursei sonore."
+   },
+   {
+    "id": "fyp-m2",
+    "at": "surse",
+    "sec": "surse",
+    "t": "tf",
+    "q": "Undele sonore sunt longitudinale.",
+    "a": true,
+    "e": "Oscilațiile mediului au direcția propagării."
+   },
+   {
+    "id": "fyp-m3",
+    "at": "voce",
+    "sec": "voce",
+    "t": "mcq",
+    "q": "Corzile vocale se află în:",
+    "o": [
+     "stomac",
+     "laringe",
+     "ureche",
+     "plămân"
+    ],
+    "a": 1,
+    "e": "Laringele, în gât."
+   },
+   {
+    "id": "fyp-m4",
+    "at": "voce",
+    "sec": "voce",
+    "t": "num",
+    "q": "Frecvența corzilor vocale ale unui copil este 300 Hz. Câte oscilații fac într-o secundă?",
+    "a": 300,
+    "e": "ν = 300 Hz = 300 oscilații pe secundă."
+   },
+   {
+    "id": "fyp-m5",
+    "at": "chladni",
+    "sec": "chladni",
+    "t": "mcq",
+    "q": "Cine a publicat în 1787 metoda de a vedea sunetul cu nisip pe o placă?",
+    "o": [
+     "Hans Jenny",
+     "Ernst Chladni",
+     "Torricelli",
+     "Pascal"
+    ],
+    "a": 1,
+    "e": "Ernst Chladni (figurile lui Chladni)."
+   },
+   {
+    "id": "fyp-m6",
+    "at": "chladni",
+    "sec": "chladni",
+    "t": "tf",
+    "q": "Cimatica studiază figurile formate de materie sub influența vibrațiilor sonore.",
+    "a": true,
+    "e": "Termenul a fost folosit de Hans Jenny în 1967."
+   },
+   {
+    "id": "fyp-1",
+    "at": "final",
+    "sec": "surse",
+    "t": "match",
+    "q": "Potrivește sursa sonoră cu ceea ce vibrează.",
+    "pairs": [
+     [
+      "fluierul",
+      "coloana de aer"
+     ],
+     [
+      "difuzorul",
+      "membrana"
+     ],
+     [
+      "vocea umană",
+      "corzile vocale"
+     ]
+    ],
+    "e": "Fiecare sursă are propria piesă vibrantă."
+   },
+   {
+    "id": "fyp-2",
+    "at": "final",
+    "sec": "surse",
+    "t": "tf",
+    "q": "Undele sonore se manifestă prin variații ale presiunii aerului.",
+    "a": true,
+    "e": "Compresii (presiune mai mare) și rarefieri (presiune mai mică)."
+   },
+   {
+    "id": "fyp-3",
+    "at": "final",
+    "sec": "voce",
+    "t": "mcq",
+    "q": "Frecvența medie a vocii unui bărbat, după manual, este de aproximativ:",
+    "o": [
+     "125 Hz",
+     "210 Hz",
+     "300 Hz",
+     "1 000 Hz"
+    ],
+    "a": 0,
+    "e": "Femei ~210 Hz, copii ~300 Hz."
+   },
+   {
+    "id": "fyp-4",
+    "at": "final",
+    "sec": "voce",
+    "t": "tf",
+    "q": "Frecvența vocii depinde și de lungimea și grosimea corzilor vocale.",
+    "a": true,
+    "e": "Și de viteza aerului expirat."
+   },
+   {
+    "id": "fyp-5",
+    "at": "final",
+    "sec": "voce",
+    "t": "num",
+    "q": "Corzile vocale vibrează cu 125 Hz. Câte oscilații fac în 4 s?",
+    "a": 500,
+    "e": "N = ν · t = 125 · 4 = 500."
+   },
+   {
+    "id": "fyp-6",
+    "at": "final",
+    "sec": "voce",
+    "t": "mcq",
+    "q": "Cea mai frecventă afecțiune a corzilor vocale este:",
+    "o": [
+     "laringita",
+     "otita",
+     "conjunctivita",
+     "gripa"
+    ],
+    "a": 0,
+    "e": "Inflamarea lor schimbă vocea sau o face să dispară."
+   },
+   {
+    "id": "fyp-7",
+    "at": "final",
+    "sec": "chladni",
+    "t": "tf",
+    "q": "Figurile lui Chladni arată că sunetul poate aranja particulele de nisip sau sare.",
+    "a": true,
+    "e": "Particulele se adună în zonele în care placa nu vibrează."
+   },
+   {
+    "id": "fyp-8",
+    "at": "final",
+    "sec": "chladni",
+    "t": "mcq",
+    "q": "Hans Jenny a numit studiul acestor figuri:",
+    "o": [
+     "acustică",
+     "cimatică",
+     "seismologie",
+     "optică"
+    ],
+    "a": 1,
+    "e": "Cimatica, în 1967."
+   }
+  ],
+  "unit": "fizica-7-u6"
+ },
+ "puterea-randamentul": {
+  "title": "Puterea mecanică. Unități de măsură ale puterii. Randamentul",
+  "subject": "Fizică",
+  "url": "fizica-7/puterea-randamentul.html",
+  "q": [
+   {
+    "id": "fwb-m1",
+    "at": "putere",
+    "sec": "putere",
+    "t": "mcq",
+    "q": "Puterea mecanică arată:",
+    "o": [
+     "cât lucru mecanic s-a făcut",
+     "cât lucru mecanic se face în unitatea de timp",
+     "cât de mare e forța",
+     "cât de lungă e deplasarea"
+    ],
+    "a": 1,
+    "e": "P = L / Δt."
+   },
+   {
+    "id": "fwb-m2",
+    "at": "putere",
+    "sec": "putere",
+    "t": "num",
+    "q": "Un motor efectuează 6 000 J în 30 s. Ce putere are, în wați?",
+    "a": 200,
+    "e": "P = 6 000 / 30 = 200 W."
+   },
+   {
+    "id": "fwb-m3",
+    "at": "putere",
+    "sec": "putere",
+    "t": "tf",
+    "q": "Kilowatt-ora este o unitate de putere.",
+    "a": false,
+    "e": "Corect: kilowatt-ora măsoară lucru mecanic (energie); 1 kWh = 3,6 MJ."
+   },
+   {
+    "id": "fwb-m4",
+    "at": "fv",
+    "sec": "fv",
+    "t": "num",
+    "q": "O forță constantă de 300 N mișcă uniform un corp cu 4 m/s, pe direcția forței. Ce putere are, în wați?",
+    "a": 1200,
+    "e": "P = F · v = 300 · 4 = 1 200 W."
+   },
+   {
+    "id": "fwb-m5",
+    "at": "randament",
+    "sec": "randament",
+    "t": "tf",
+    "q": "Randamentul mecanic poate fi mai mare decât 1.",
+    "a": false,
+    "e": "Lucrul util nu poate depăși lucrul consumat: η ≤ 1."
+   },
+   {
+    "id": "fwb-m6",
+    "at": "randament",
+    "sec": "randament",
+    "t": "num",
+    "q": "Un mecanism are Lu = 360 J și Lc = 450 J. Ce randament are, în procente?",
+    "a": 80,
+    "e": "η = 360 / 450 = 0,8 = 80 %."
+   },
+   {
+    "id": "fwb-m7",
+    "at": "kwh",
+    "sec": "kwh",
+    "t": "num",
+    "q": "Un aparat de 2 kW funcționează 3 ore. Câte kWh consumă?",
+    "a": 6,
+    "e": "E = P · t = 2 · 3 = 6 kWh."
+   },
+   {
+    "id": "fwb-1",
+    "at": "final",
+    "sec": "putere",
+    "t": "num",
+    "q": "O macara ridică uniform 400 kg la 15 m în 30 s. Ce putere are, în wați? (g = 10 m/s²)",
+    "a": 2000,
+    "e": "L = m · g · h = 400 · 10 · 15 = 60 000 J; P = 60 000 / 30 = 2 000 W."
+   },
+   {
+    "id": "fwb-2",
+    "at": "final",
+    "sec": "fv",
+    "t": "num",
+    "q": "O mașină merge uniform cu 90 km/h (25 m/s), cu forța de tracțiune de 1 600 N. Ce putere dezvoltă motorul, în kilowați?",
+    "a": 40,
+    "e": "P = F · v = 1 600 · 25 = 40 000 W = 40 kW."
+   },
+   {
+    "id": "fwb-3",
+    "at": "final",
+    "sec": "putere",
+    "t": "num",
+    "q": "Un motor de 2 000 W trebuie să efectueze un lucru mecanic de 30 000 J. În cât timp, în secunde?",
+    "a": 15,
+    "e": "Δt = L / P = 30 000 / 2 000 = 15 s."
+   },
+   {
+    "id": "fwb-4",
+    "at": "final",
+    "sec": "randament",
+    "t": "mcq",
+    "q": "Randamentul mecanic se exprimă astfel:",
+    "o": [
+     "η = Lc / Lu",
+     "η = Lu / Lc",
+     "η = Lu · Lc",
+     "η = Lu − Lc"
+    ],
+    "a": 1,
+    "e": "Randamentul este raportul dintre ce obții (Lu) și ce consumi (Lc)."
+   },
+   {
+    "id": "fwb-5",
+    "at": "final",
+    "sec": "putere",
+    "t": "match",
+    "q": "Potrivește mărimea cu unitatea de măsură.",
+    "pairs": [
+     [
+      "lucrul mecanic",
+      "joule (J)"
+     ],
+     [
+      "puterea mecanică",
+      "watt (W)"
+     ],
+     [
+      "randamentul mecanic",
+      "nu are unitate de măsură"
+     ]
+    ],
+    "e": "L se măsoară în J, P în W = J/s, iar η este un raport de lucruri mecanice, deci adimensional."
+   },
+   {
+    "id": "fwb-6",
+    "at": "final",
+    "sec": "putere",
+    "t": "tf",
+    "q": "1 kWh este egal cu 3 600 000 J.",
+    "a": true,
+    "e": "1 kWh = 1 000 W · 3 600 s = 3 600 000 J."
+   },
+   {
+    "id": "fwb-7",
+    "at": "final",
+    "sec": "randament",
+    "t": "num",
+    "q": "O macara ridică o greutate de 4 000 N la 10 m, iar forța de tracțiune a motorului face lucrul consumat de 50 000 J. Ce randament are, în procente?",
+    "a": 80,
+    "e": "Lu = 4 000 · 10 = 40 000 J; η = 40 000 / 50 000 = 0,8 = 80 %."
+   },
+   {
+    "id": "fwb-8",
+    "at": "final",
+    "sec": "putere",
+    "t": "mcq",
+    "q": "Două motoare efectuează același lucru mecanic. Motorul care îl efectuează într-un timp mai scurt are:",
+    "o": [
+     "putere mai mică",
+     "putere mai mare",
+     "aceeași putere",
+     "randament mai mare, obligatoriu"
+    ],
+    "a": 1,
+    "e": "P = L / Δt: același L, Δt mai mic înseamnă P mai mare."
+   }
+  ],
+  "unit": "fizica-7-u3"
+ },
+ "regula-poligonului": {
+  "title": "Extindere: regula poligonului pentru compunerea mai multor vectori",
+  "subject": "Fizică",
+  "url": "fizica-7/regula-poligonului.html",
+  "q": [
+   {
+    "id": "fvi-m1",
+    "at": "poligon",
+    "sec": "poligon",
+    "t": "mcq",
+    "q": "La regula poligonului, forțele se așază:",
+    "o": [
+     "din același punct",
+     "una după alta",
+     "paralel",
+     "perpendicular"
+    ],
+    "a": 1,
+    "e": "Originea fiecăreia în vârful precedentei."
+   },
+   {
+    "id": "fvi-m2",
+    "at": "poligon",
+    "sec": "poligon",
+    "t": "tf",
+    "q": "Rezultanta unește originea primei forțe cu vârful ultimei.",
+    "a": true,
+    "e": "Închide poligonul."
+   },
+   {
+    "id": "fvi-m3",
+    "at": "cazuri",
+    "sec": "cazuri",
+    "t": "num",
+    "q": "Forțele de 3 N și 5 N, același sens și aceeași direcție. Rezultanta (N):",
+    "a": 8,
+    "e": "3 + 5 = 8 N."
+   },
+   {
+    "id": "fvi-m4",
+    "at": "cazuri",
+    "sec": "cazuri",
+    "t": "num",
+    "q": "Forțele de 3 N și 5 N, aceeași direcție, sensuri contrare. Rezultanta (N):",
+    "a": 2,
+    "e": "5 − 3 = 2 N."
+   },
+   {
+    "id": "fvi-m5",
+    "at": "cazuri",
+    "sec": "cazuri",
+    "t": "tf",
+    "q": "Două forțe cu același modul și sensuri contrare, pe aceeași dreaptă, au rezultanta nulă.",
+    "a": true,
+    "e": "R = 0."
+   },
+   {
+    "id": "fvi-1",
+    "at": "final",
+    "sec": "poligon",
+    "t": "mcq",
+    "q": "Regula poligonului se folosește pentru:",
+    "o": [
+     "două forțe perpendiculare doar",
+     "mai multe forțe",
+     "doar masa",
+     "doar greutatea"
+    ],
+    "a": 1,
+    "e": "Compunerea mai multor vectori."
+   },
+   {
+    "id": "fvi-2",
+    "at": "final",
+    "sec": "cazuri",
+    "t": "num",
+    "q": "8 N spre Est, 20 N spre Vest, pe aceeași dreaptă. Rezultanta (N):",
+    "a": 12,
+    "e": "20 − 8 = 12 N, spre Vest."
+   },
+   {
+    "id": "fvi-3",
+    "at": "final",
+    "sec": "cazuri",
+    "t": "mcq",
+    "q": "Rezultanta este nulă. Corpul:",
+    "o": [
+     "se oprește mereu",
+     "accelerează",
+     "rămâne în repaus sau merge rectiliniu uniform",
+     "se rotește mereu"
+    ],
+    "a": 2,
+    "e": "Își păstrează starea de mișcare."
+   },
+   {
+    "id": "fvi-4",
+    "at": "final",
+    "sec": "poligon",
+    "t": "tf",
+    "q": "Pentru două forțe, regula poligonului dă aceeași rezultantă ca regula paralelogramului.",
+    "a": true,
+    "e": "Este un caz particular."
+   },
+   {
+    "id": "fvi-5",
+    "at": "final",
+    "sec": "cazuri",
+    "t": "match",
+    "q": "Potrivește cazul cu rezultanta.",
+    "pairs": [
+     [
+      "același sens, 4 N și 6 N",
+      "10 N"
+     ],
+     [
+      "sensuri opuse, 4 N și 6 N",
+      "2 N"
+     ],
+     [
+      "sensuri opuse, 5 N și 5 N",
+      "0 N"
+     ]
+    ],
+    "e": "Pe aceeași dreaptă."
+   },
+   {
+    "id": "fvi-6",
+    "at": "final",
+    "sec": "cazuri",
+    "t": "num",
+    "q": "10 N spre Nord, 6 N spre Sud și 4 N spre Sud. Rezultanta (N):",
+    "a": 0,
+    "e": "10 − 10 = 0."
+   },
+   {
+    "id": "fvi-7",
+    "at": "final",
+    "sec": "poligon",
+    "t": "tf",
+    "q": "Dacă poligonul forțelor se închide singur (ultima forță se termină în originea primei), rezultanta este zero.",
+    "a": true,
+    "e": "Echilibru."
+   },
+   {
+    "id": "fvi-8",
+    "at": "final",
+    "sec": "cazuri",
+    "t": "mcq",
+    "q": "Rezultanta a două forțe pe aceeași dreaptă, în sensuri contrare, are sensul:",
+    "o": [
+     "forței mai mici",
+     "forței mai mari",
+     "perpendicular",
+     "niciunul"
+    ],
+    "a": 1,
+    "e": "Al forței mai mari."
+   }
+  ],
+  "unit": "fizica-7-u2"
+ },
  "scripetele": {
   "title": "Scripetele",
   "subject": "Fizică",
@@ -42285,6 +47645,189 @@ window.BANK = {
   ],
   "unit": "fizica-7-u5"
  },
+ "sunetul": {
+  "title": "Sunetul",
+  "subject": "Fizică",
+  "url": "fizica-7/sunetul.html",
+  "q": [
+   {
+    "id": "fyn-m1",
+    "at": "acustica",
+    "sec": "acustica",
+    "t": "mcq",
+    "q": "Acustica este partea fizicii care studiază:",
+    "o": [
+     "lumina",
+     "sunetul",
+     "căldura",
+     "forțele"
+    ],
+    "a": 1,
+    "e": "Producerea, propagarea, percepția și proprietățile undelor sonore."
+   },
+   {
+    "id": "fyn-m2",
+    "at": "acustica",
+    "sec": "acustica",
+    "t": "tf",
+    "q": "Orice sunet are la origine un corp care vibrează.",
+    "a": true,
+    "e": "Diapazon, coardă, membrana difuzorului: toate vibrează."
+   },
+   {
+    "id": "fyn-m3",
+    "at": "unde",
+    "sec": "unde",
+    "t": "mcq",
+    "q": "Undele sonore din aer sunt:",
+    "o": [
+     "transversale",
+     "longitudinale",
+     "electromagnetice",
+     "seismice de suprafață"
+    ],
+    "a": 1,
+    "e": "Compresii și rarefieri pe direcția de propagare."
+   },
+   {
+    "id": "fyn-m4",
+    "at": "unde",
+    "sec": "unde",
+    "t": "tf",
+    "q": "Sunetul se propagă prin vid.",
+    "a": false,
+    "e": "Corect: sunetul nu se propagă prin vid, are nevoie de un mediu elastic."
+   },
+   {
+    "id": "fyn-m5",
+    "at": "aplicatii",
+    "sec": "aplicatii",
+    "t": "mcq",
+    "q": "Un ceas deșteptător sună sub un clopot din care s-a scos aerul. Ce auzi?",
+    "o": [
+     "sunet puternic",
+     "sunet foarte slab sau nimic",
+     "doar ecou",
+     "un sunet mai înalt"
+    ],
+    "a": 1,
+    "e": "Fără aer nu există mediu care să transmită vibrația."
+   },
+   {
+    "id": "fyn-m6",
+    "at": "aplicatii",
+    "sec": "aplicatii",
+    "t": "tf",
+    "q": "Exploziile de pe Soare se aud pe Pământ.",
+    "a": false,
+    "e": "Corect: între Soare și Pământ e aproape vid, deci nu se aud."
+   },
+   {
+    "id": "fyn-1",
+    "at": "final",
+    "sec": "acustica",
+    "t": "mcq",
+    "q": "Sunetul este:",
+    "o": [
+     "o culoare",
+     "senzația auditivă produsă de undele sonore",
+     "o forță",
+     "o mărime electrică"
+    ],
+    "a": 1,
+    "e": "Definiția din manual."
+   },
+   {
+    "id": "fyn-2",
+    "at": "final",
+    "sec": "acustica",
+    "t": "match",
+    "q": "Potrivește sursa sonoră cu ceea ce vibrează.",
+    "pairs": [
+     [
+      "diapazonul",
+      "brațele lui"
+     ],
+     [
+      "radioul",
+      "membrana difuzorului"
+     ],
+     [
+      "chitara",
+      "coarda"
+     ]
+    ],
+    "e": "În fiecare caz sunetul apare când ceva vibrează."
+   },
+   {
+    "id": "fyn-3",
+    "at": "final",
+    "sec": "unde",
+    "t": "tf",
+    "q": "O compresie este o zonă în care particulele aerului sunt mai apropiate.",
+    "a": true,
+    "e": "Rarefierea este zona în care sunt mai depărtate."
+   },
+   {
+    "id": "fyn-4",
+    "at": "final",
+    "sec": "unde",
+    "t": "mcq",
+    "q": "Într-o undă sonoră, particulele de aer:",
+    "o": [
+     "se deplasează de la sursă la ureche",
+     "oscilează pe direcția de propagare",
+     "oscilează perpendicular pe propagare",
+     "stau nemișcate"
+    ],
+    "a": 1,
+    "e": "Undă longitudinală: oscilația are direcția propagării."
+   },
+   {
+    "id": "fyn-5",
+    "at": "final",
+    "sec": "unde",
+    "t": "tf",
+    "q": "Undele sonore au nevoie de un mediu elastic ca să se propage.",
+    "a": true,
+    "e": "Gaz, lichid sau solid; nu și vid."
+   },
+   {
+    "id": "fyn-6",
+    "at": "final",
+    "sec": "aplicatii",
+    "t": "mcq",
+    "q": "Strigătul unei persoane pe Lună nu s-ar auzi deoarece:",
+    "o": [
+     "Luna nu are atmosferă",
+     "gravitația Lunii e mică",
+     "temperatura e scăzută",
+     "e noapte"
+    ],
+    "a": 0,
+    "e": "Fără atmosferă nu există mediu pentru propagarea sunetului."
+   },
+   {
+    "id": "fyn-7",
+    "at": "final",
+    "sec": "aplicatii",
+    "t": "tf",
+    "q": "Sunetul se propagă prin solide și prin lichide, nu doar prin aer.",
+    "a": true,
+    "e": "Orice mediu elastic transmite sunetul."
+   },
+   {
+    "id": "fyn-8",
+    "at": "final",
+    "sec": "acustica",
+    "t": "tf",
+    "q": "Vibrația este o mișcare periodică de o parte și de alta a poziției de echilibru.",
+    "a": true,
+    "e": "Aceasta este definiția vibrației."
+   }
+  ],
+  "unit": "fizica-7-u6"
+ },
  "translatie": {
   "title": "Echilibrul de translație",
   "subject": "Fizică",
@@ -42489,6 +48032,727 @@ window.BANK = {
    }
   ],
   "unit": "fizica-7-u4"
+ },
+ "unde-mecanice": {
+  "title": "Unde mecanice",
+  "subject": "Fizică",
+  "url": "fizica-7/unde-mecanice.html",
+  "q": [
+   {
+    "id": "fyu-m1",
+    "at": "unda",
+    "sec": "unda",
+    "t": "tf",
+    "q": "O undă mecanică transportă energie, nu substanță.",
+    "a": true,
+    "e": "Particulele mediului oscilează în jurul poziției lor; doar perturbația (energia) se propagă."
+   },
+   {
+    "id": "fyu-m2",
+    "at": "unda",
+    "sec": "unda",
+    "t": "mcq",
+    "q": "Undele mecanice NU se pot propaga:",
+    "o": [
+     "în aer",
+     "în apă",
+     "în vid",
+     "într-un solid"
+    ],
+    "a": 2,
+    "e": "Au nevoie de un mediu material elastic."
+   },
+   {
+    "id": "fyu-m3",
+    "at": "marimi",
+    "sec": "marimi",
+    "t": "mcq",
+    "q": "Unitatea de măsură a frecvenței este:",
+    "o": [
+     "metrul",
+     "secunda",
+     "hertzul",
+     "newtonul"
+    ],
+    "a": 2,
+    "e": "1 Hz = 1 / s: o oscilație pe secundă."
+   },
+   {
+    "id": "fyu-m4",
+    "at": "marimi",
+    "sec": "marimi",
+    "t": "num",
+    "q": "Perioada unei unde este 0,25 s. Care este frecvența ei, în hertzi?",
+    "a": 4,
+    "e": "ν = 1 / T = 1 / 0,25 = 4 Hz."
+   },
+   {
+    "id": "fyu-m5",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "La unda longitudinală, particulele oscilează perpendicular pe direcția de propagare.",
+    "a": false,
+    "e": "Corect: la unda longitudinală oscilația are aceeași direcție cu propagarea; perpendicular înseamnă transversală."
+   },
+   {
+    "id": "fyu-m6",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Care este o undă longitudinală?",
+    "o": [
+     "unda de pe coarda unei chitare",
+     "unda sonoră din aer",
+     "unda S a unui cutremur",
+     "o frânghie scuturată în sus și în jos"
+    ],
+    "a": 1,
+    "e": "Sunetul din aer: compresii și rarefieri pe direcția de propagare."
+   },
+   {
+    "id": "fyu-1",
+    "at": "final",
+    "sec": "unda",
+    "t": "mcq",
+    "q": "Unda mecanică este:",
+    "o": [
+     "mișcarea unui corp în lungul unei drepte",
+     "propagarea unei perturbații într-un mediu elastic, cu viteză finită",
+     "transportul substanței dintr-un loc în altul",
+     "o undă care merge doar prin vid"
+    ],
+    "a": 1,
+    "e": "Aceasta este definiția din manual."
+   },
+   {
+    "id": "fyu-2",
+    "at": "final",
+    "sec": "unda",
+    "t": "tf",
+    "q": "Într-un mediu elastic, forțele elastice dintre particule fac ca mișcarea unei particule să fie transmisă vecinelor.",
+    "a": true,
+    "e": "Așa se propagă unda din aproape în aproape."
+   },
+   {
+    "id": "fyu-3",
+    "at": "final",
+    "sec": "marimi",
+    "t": "num",
+    "q": "O geamandură urcă și coboară de 30 de ori în 15 s. Care este frecvența undei, în hertzi?",
+    "a": 2,
+    "e": "ν = 30 / 15 = 2 Hz (iar T = 0,5 s)."
+   },
+   {
+    "id": "fyu-4",
+    "at": "final",
+    "sec": "marimi",
+    "t": "match",
+    "q": "Potrivește mărimea cu unitatea ei de măsură în SI.",
+    "pairs": [
+     [
+      "amplitudinea",
+      "metrul"
+     ],
+     [
+      "perioada",
+      "secunda"
+     ],
+     [
+      "frecvența",
+      "hertzul"
+     ]
+    ],
+    "e": "A se măsoară în m, T în s, ν în Hz."
+   },
+   {
+    "id": "fyu-5",
+    "at": "final",
+    "sec": "marimi",
+    "t": "tf",
+    "q": "Dacă perioada unei unde crește, frecvența ei scade.",
+    "a": true,
+    "e": "ν = 1 / T: sunt mărimi invers proporționale."
+   },
+   {
+    "id": "fyu-6",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Unda de pe coarda unui instrument muzical este:",
+    "o": [
+     "longitudinală",
+     "transversală",
+     "seismică",
+     "sonoră în vid"
+    ],
+    "a": 1,
+    "e": "Coarda oscilează perpendicular pe lungimea ei."
+   },
+   {
+    "id": "fyu-7",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "Undele transversale se propagă în interiorul lichidelor și al gazelor.",
+    "a": false,
+    "e": "Corect: se propagă în solide (în lichide și gaze, în interior, merg doar unde longitudinale)."
+   },
+   {
+    "id": "fyu-8",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Care este o sursă de oscilații mecanice?",
+    "o": [
+     "un cutremur",
+     "o lanternă",
+     "o pilă electrică",
+     "un magnet"
+    ],
+    "a": 0,
+    "e": "Mișcarea plăcilor tectonice produce unde seismice."
+   }
+  ],
+  "unit": "fizica-7-u6"
+ },
+ "unde-seismice": {
+  "title": "Unde seismice",
+  "subject": "Fizică",
+  "url": "fizica-7/unde-seismice.html",
+  "q": [
+   {
+    "id": "fys-m1",
+    "at": "cutremurul",
+    "sec": "cutremurul",
+    "t": "mcq",
+    "q": "Punctul din interiorul Pământului, sursa oscilațiilor seismice, se numește:",
+    "o": [
+     "epicentru",
+     "hipocentru",
+     "seismogramă",
+     "magnitudine"
+    ],
+    "a": 1,
+    "e": "Hipocentrul (focarul); epicentrul e la suprafață, deasupra lui."
+   },
+   {
+    "id": "fys-m2",
+    "at": "cutremurul",
+    "sec": "cutremurul",
+    "t": "tf",
+    "q": "Aparatul care înregistrează cutremurele se numește seismograf.",
+    "a": true,
+    "e": "Graficul lui se numește seismogramă."
+   },
+   {
+    "id": "fys-m3",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Primele unde ajunse la seismograf sunt:",
+    "o": [
+     "undele Love",
+     "undele Rayleigh",
+     "undele S",
+     "undele P"
+    ],
+    "a": 3,
+    "e": "P = primare, cele mai rapide."
+   },
+   {
+    "id": "fys-m4",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "Undele S sunt unde transversale.",
+    "a": true,
+    "e": "Undele P sunt longitudinale, undele S transversale."
+   },
+   {
+    "id": "fys-m5",
+    "at": "scari",
+    "sec": "scari",
+    "t": "match",
+    "q": "Potrivește scara cu ce măsoară.",
+    "pairs": [
+     [
+      "scara Richter",
+      "magnitudinea"
+     ],
+     [
+      "scara Mercalli",
+      "intensitatea"
+     ],
+     [
+      "scara Mercalli (numere)",
+      "cifre romane I – XII"
+     ]
+    ],
+    "e": "Richter: energia; Mercalli și MSK: efectele."
+   },
+   {
+    "id": "fys-m6",
+    "at": "calcul",
+    "sec": "calcul",
+    "t": "num",
+    "q": "O undă seismică merge 300 km cu viteza de 5 km/s. În cât timp ajunge, în secunde?",
+    "a": 60,
+    "e": "t = d / v = 300 / 5 = 60 s."
+   },
+   {
+    "id": "fys-1",
+    "at": "final",
+    "sec": "cutremurul",
+    "t": "mcq",
+    "q": "Epicentrul unui cutremur este:",
+    "o": [
+     "punctul din interiorul Pământului, sursa undelor",
+     "punctul de la suprafață, pe verticala hipocentrului",
+     "aparatul care înregistrează cutremurul",
+     "scara intensității"
+    ],
+    "a": 1,
+    "e": "Epi = deasupra hipocentrului."
+   },
+   {
+    "id": "fys-2",
+    "at": "final",
+    "sec": "cutremurul",
+    "t": "tf",
+    "q": "Cutremurele se produc de obicei din cauza mișcării plăcilor tectonice.",
+    "a": true,
+    "e": "Mișcarea plăcilor eliberează energie sub formă de unde seismice."
+   },
+   {
+    "id": "fys-3",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "Undele de volum sunt mai lente decât cele de suprafață.",
+    "a": false,
+    "e": "Corect: undele de volum (P și S) sunt mai rapide decât cele de suprafață."
+   },
+   {
+    "id": "fys-4",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "match",
+    "q": "Asociază tipul de undă cu descrierea.",
+    "pairs": [
+     [
+      "unda P",
+      "longitudinală, cea mai rapidă"
+     ],
+     [
+      "unda S",
+      "transversală, mai lentă decât P"
+     ],
+     [
+      "unda Love",
+      "de suprafață, mișcă solul stânga-dreapta"
+     ]
+    ],
+    "e": "P și S sunt de volum; Love și Rayleigh sunt de suprafață."
+   },
+   {
+    "id": "fys-5",
+    "at": "final",
+    "sec": "scari",
+    "t": "mcq",
+    "q": "Scara care descrie efectele unui cutremur într-un loc, cu cifre romane de la I la XII, este:",
+    "o": [
+     "scara Richter",
+     "scara Mercalli",
+     "scara Celsius",
+     "scara hertzilor"
+    ],
+    "a": 1,
+    "e": "Mercalli (înlocuită din 1964 de scara MSK)."
+   },
+   {
+    "id": "fys-6",
+    "at": "final",
+    "sec": "scari",
+    "t": "tf",
+    "q": "Magnitudinea unui cutremur depinde de locul în care o măsori, ca intensitatea.",
+    "a": false,
+    "e": "Corect: magnitudinea caracterizează energia din focar și are o singură valoare; intensitatea depinde de loc."
+   },
+   {
+    "id": "fys-7",
+    "at": "final",
+    "sec": "calcul",
+    "t": "num",
+    "q": "Focarul e la 60 km adâncime, iar un oraș e la 80 km de epicentru. Care este distanța hipocentru – oraș, în kilometri?",
+    "a": 100,
+    "e": "d = √(60² + 80²) = √10 000 = 100 km."
+   },
+   {
+    "id": "fys-8",
+    "at": "final",
+    "sec": "calcul",
+    "t": "num",
+    "q": "Unda S ajunge după 40 s la un loc aflat la 200 km de hipocentru. Care e viteza ei, în km/s?",
+    "a": 5,
+    "e": "v = d / t = 200 / 40 = 5 km/s."
+   }
+  ],
+  "unit": "fizica-7-u6"
+ },
+ "unde-sunet-recap": {
+  "title": "Recapitulare: Unde mecanice și sunetul",
+  "subject": "Fizică",
+  "url": "fizica-7/unde-sunet-recap.html",
+  "q": [
+   {
+    "id": "fyz-m1",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Undele mecanice transportă energie, nu substanță.",
+    "a": true,
+    "e": "Particulele oscilează pe loc."
+   },
+   {
+    "id": "fyz-m2",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Primele unde seismice ajunse la seismograf sunt:",
+    "o": [
+     "Love",
+     "Rayleigh",
+     "S",
+     "P"
+    ],
+    "a": 3,
+    "e": "P = primare."
+   },
+   {
+    "id": "fyz-m3",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "Un sunet are frecvența de 100 Hz. Care e perioada lui, în milisecunde?",
+    "a": 10,
+    "e": "T = 1 / 100 s = 0,01 s = 10 ms."
+   },
+   {
+    "id": "fyz-m4",
+    "at": "test",
+    "sec": "test",
+    "t": "num",
+    "q": "Un ecou se aude după 2 s. La ce distanță e obstacolul, în metri? (c = 340 m/s)",
+    "a": 340,
+    "e": "d = c · t / 2 = 340 · 2 / 2 = 340 m."
+   },
+   {
+    "id": "fyz-m5",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Distanța minimă pentru ecou în aer este de aproximativ:",
+    "o": [
+     "1,7 m",
+     "17 m",
+     "170 m",
+     "1 700 m"
+    ],
+    "a": 1,
+    "e": "d = 340 · 0,1 / 2 = 17 m."
+   },
+   {
+    "id": "fyz-m6",
+    "at": "teste",
+    "sec": "teste",
+    "t": "tf",
+    "q": "Testele recapitulative au 1 punct din oficiu.",
+    "a": true,
+    "e": "9 puncte din întrebări și 1 din oficiu."
+   },
+   {
+    "id": "fyz-1",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Care este o undă longitudinală?",
+    "o": [
+     "unda S",
+     "unda sonoră în aer",
+     "unda dintr-o frânghie scuturată în sus și în jos",
+     "unda de pe coardă"
+    ],
+    "a": 1,
+    "e": "Sunetul din aer are compresii și rarefieri."
+   },
+   {
+    "id": "fyz-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Magnitudinea unui cutremur are aceeași valoare indiferent de locul în care o măsori.",
+    "a": true,
+    "e": "Intensitatea, în schimb, depinde de loc."
+   },
+   {
+    "id": "fyz-3",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Sunetul se propagă mai repede în apă decât în aer.",
+    "a": true,
+    "e": "Aproximativ 1 500 m/s față de 340 m/s."
+   },
+   {
+    "id": "fyz-4",
+    "at": "final",
+    "sec": "test",
+    "t": "num",
+    "q": "Un sunet de 850 Hz se propagă în aer cu 340 m/s. Cât este lungimea de undă, în centimetri?",
+    "a": 40,
+    "e": "λ = 340 / 850 = 0,4 m = 40 cm."
+   },
+   {
+    "id": "fyz-5",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Dacă obstacolul e la 5 m, auzi un ecou clar în aer.",
+    "a": false,
+    "e": "Corect: la 5 m, t = 2 · 5 / 340 ≈ 0,03 s < 0,1 s: reverberație."
+   },
+   {
+    "id": "fyz-6",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește calitatea sunetului cu mărimea fizică asociată.",
+    "pairs": [
+     [
+      "înălțimea",
+      "frecvența"
+     ],
+     [
+      "tăria",
+      "nivelul de intensitate sonoră"
+     ],
+     [
+      "timbrul",
+      "forma undei"
+     ]
+    ],
+    "e": "Durata e timpul în care se aude sunetul."
+   },
+   {
+    "id": "fyz-7",
+    "at": "final",
+    "sec": "test",
+    "t": "num",
+    "q": "Un sunet merge prin apă cu 1 500 m/s. Ce distanță parcurge în 4 s, în metri?",
+    "a": 6000,
+    "e": "d = c · t = 1 500 · 4 = 6 000 m."
+   },
+   {
+    "id": "fyz-8",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Mareea este produsă în special de:",
+    "o": [
+     "vânt",
+     "atracția Lunii și a Soarelui",
+     "cutremure",
+     "ploaie"
+    ],
+    "a": 1,
+    "e": "Atracția gravitațională exercitată de Lună și de Soare."
+   }
+  ],
+  "unit": "fizica-7-u6"
+ },
+ "valuri": {
+  "title": "Valuri",
+  "subject": "Fizică",
+  "url": "fizica-7/valuri.html",
+  "q": [
+   {
+    "id": "fyv-m1",
+    "at": "valuri",
+    "sec": "valuri",
+    "t": "tf",
+    "q": "Particulele de apă dintr-un val înaintează odată cu valul, de la larg până la mal.",
+    "a": false,
+    "e": "Corect: particulele oscilează în jurul poziției lor; doar energia se propagă."
+   },
+   {
+    "id": "fyv-m2",
+    "at": "valuri",
+    "sec": "valuri",
+    "t": "mcq",
+    "q": "Valurile pot fi produse de:",
+    "o": [
+     "vânt",
+     "mișcarea unei ambarcațiuni",
+     "cutremure",
+     "toate acestea"
+    ],
+    "a": 3,
+    "e": "Manualul enumeră vântul, ambarcațiunile, variația presiunii atmosferice și cutremurele."
+   },
+   {
+    "id": "fyv-m3",
+    "at": "maree",
+    "sec": "maree",
+    "t": "mcq",
+    "q": "Mareea este produsă în special de:",
+    "o": [
+     "vânt",
+     "atracția gravitațională a Lunii și a Soarelui",
+     "cutremure",
+     "ploaie"
+    ],
+    "a": 1,
+    "e": "Efecte combinate, în special atracția Lunii și a Soarelui."
+   },
+   {
+    "id": "fyv-m4",
+    "at": "maree",
+    "sec": "maree",
+    "t": "tf",
+    "q": "Mareea este o variație periodică a nivelului mărilor și oceanelor.",
+    "a": true,
+    "e": "Variația e periodică, zilnică."
+   },
+   {
+    "id": "fyv-m5",
+    "at": "tsunami",
+    "sec": "tsunami",
+    "t": "mcq",
+    "q": "Cuvântul „tsunami” înseamnă în japoneză:",
+    "o": [
+     "val de port",
+     "cutremur",
+     "vânt puternic",
+     "sunet"
+    ],
+    "a": 0,
+    "e": "tsu = port, nami = val."
+   },
+   {
+    "id": "fyv-m6",
+    "at": "tsunami",
+    "sec": "tsunami",
+    "t": "tf",
+    "q": "Un tsunami se propagă doar la suprafața apei, ca un val obișnuit.",
+    "a": false,
+    "e": "Corect: tsunamiul se propagă în toată masa apei."
+   },
+   {
+    "id": "fyv-1",
+    "at": "final",
+    "sec": "valuri",
+    "t": "tf",
+    "q": "Apa este un mediu elastic în care mișcarea unei particule se transmite vecinelor.",
+    "a": true,
+    "e": "Așa se propagă din aproape în aproape valul."
+   },
+   {
+    "id": "fyv-2",
+    "at": "final",
+    "sec": "valuri",
+    "t": "mcq",
+    "q": "Într-un val, particulele de apă:",
+    "o": [
+     "se mută la mal",
+     "oscilează în jurul poziției lor",
+     "stau nemișcate",
+     "se transformă în abur"
+    ],
+    "a": 1,
+    "e": "Valul transportă energie, nu apă."
+   },
+   {
+    "id": "fyv-3",
+    "at": "final",
+    "sec": "maree",
+    "t": "match",
+    "q": "Potrivește fenomenul cu cauza principală.",
+    "pairs": [
+     [
+      "valul",
+      "vântul"
+     ],
+     [
+      "mareea",
+      "atracția Lunii și a Soarelui"
+     ],
+     [
+      "tsunamiul",
+      "un cutremur subacvatic"
+     ]
+    ],
+    "e": "Fiecare fenomen are altă cauză."
+   },
+   {
+    "id": "fyv-4",
+    "at": "final",
+    "sec": "tsunami",
+    "t": "mcq",
+    "q": "Un tsunami poate fi produs de:",
+    "o": [
+     "un cutremur subacvatic puternic",
+     "o erupție vulcanică subacvatică",
+     "căderea unui meteorit în apă",
+     "oricare dintre acestea"
+    ],
+    "a": 3,
+    "e": "Manualul enumeră toate aceste cauze."
+   },
+   {
+    "id": "fyv-5",
+    "at": "final",
+    "sec": "tsunami",
+    "t": "tf",
+    "q": "Aproape de țărm, amplitudinea unui tsunami crește.",
+    "a": true,
+    "e": "Apa devine mai puțin adâncă: unda încetinește și devine mai înaltă."
+   },
+   {
+    "id": "fyv-6",
+    "at": "final",
+    "sec": "tsunami",
+    "t": "tf",
+    "q": "În larg, un tsunami are amplitudinea de sute de metri.",
+    "a": false,
+    "e": "Corect: în larg amplitudinea este mică (sub 1 m); crește aproape de țărm."
+   },
+   {
+    "id": "fyv-7",
+    "at": "final",
+    "sec": "tsunami",
+    "t": "num",
+    "q": "Într-o mare adâncă de 1 000 m, viteza unei unde de tsunami este v = √(g · d), cu g = 10 N/kg. Cât este v, în m/s?",
+    "a": 100,
+    "e": "v = √(10 · 1 000) = √10 000 = 100 m/s (360 km/h)."
+   },
+   {
+    "id": "fyv-8",
+    "at": "final",
+    "sec": "valuri",
+    "t": "mcq",
+    "q": "Unda circulară care apare când lași o picătură să cadă într-un vas cu apă se propagă:",
+    "o": [
+     "spre marginea vasului",
+     "doar în jos",
+     "doar în sus",
+     "nu se propagă"
+    ],
+    "a": 0,
+    "e": "Perturbația produce unde circulare care se propagă spre margine."
+   }
+  ],
+  "unit": "fizica-7-u6"
  },
  "a-chacun-son-style": {
   "title": "Recapitulare : À chacun son style",
@@ -47202,6 +53466,172 @@ window.BANK = {
   ],
   "unit": "istorie-7-u3"
  },
+ "armament-victime": {
+  "title": "Revoluția industrială și războiul. Noul armament și victimele lui",
+  "subject": "Istorie",
+  "url": "istorie-7/armament-victime.html",
+  "q": [
+   {
+    "id": "h1c-m1",
+    "at": "industrie",
+    "sec": "industrie",
+    "t": "mcq",
+    "q": "Ce a produs „cursa înarmărilor”?",
+    "o": [
+     "întrecerea statelor în a produce armament",
+     "pacea între state",
+     "schimburi culturale"
+    ],
+    "a": 0,
+    "e": "Blocurile militare au orientat industria spre arme."
+   },
+   {
+    "id": "h1c-m2",
+    "at": "industrie",
+    "sec": "industrie",
+    "t": "tf",
+    "q": "Progresele chimiei au făcut posibile atât îngrășămintele, cât și gazele toxice.",
+    "a": true,
+    "e": "Aceeași știință, două folosiri."
+   },
+   {
+    "id": "h1c-m3",
+    "at": "arme",
+    "sec": "arme",
+    "t": "mcq",
+    "q": "Tancurile de pe Somme (1916):",
+    "o": [
+     "nu au fost o armă decisivă",
+     "au câștigat războiul",
+     "erau rapide"
+    ],
+    "a": 0,
+    "e": "Erau lente și se defectau des."
+   },
+   {
+    "id": "h1c-m4",
+    "at": "arme",
+    "sec": "arme",
+    "t": "tf",
+    "q": "În 1917, Germania a decretat războiul submarin fără restricții.",
+    "a": true,
+    "e": "Cu aproape 150 de submarine."
+   },
+   {
+    "id": "h1c-m5",
+    "at": "victime",
+    "sec": "victime",
+    "t": "mcq",
+    "q": "Care țară din Antanta a avut cele mai mari pierderi, după tabel?",
+    "o": [
+     "Rusia",
+     "Franța",
+     "Marea Britanie"
+    ],
+    "a": 0,
+    "e": "9,1 milioane de victime."
+   },
+   {
+    "id": "h1c-1",
+    "at": "final",
+    "sec": "industrie",
+    "t": "match",
+    "q": "Potrivește anul cu inovația.",
+    "pairs": [
+     [
+      "1891",
+      "prima centrală electrică"
+     ],
+     [
+      "1897",
+      "razele X în medicină"
+     ],
+     [
+      "1900",
+      "primul zeppelin"
+     ],
+     [
+      "1908",
+      "mașina electrică de spălat"
+     ]
+    ],
+    "e": "Cronologia din manual."
+   },
+   {
+    "id": "h1c-2",
+    "at": "final",
+    "sec": "arme",
+    "t": "mcq",
+    "q": "Cum se numea tunul german de asediu folosit la Namur?",
+    "o": [
+     "Big Bertha",
+     "Zeppelin",
+     "Enigma",
+     "Katiușa"
+    ],
+    "a": 0,
+    "e": "Produs de uzinele Krupp, de 42 cm."
+   },
+   {
+    "id": "h1c-3",
+    "at": "final",
+    "sec": "arme",
+    "t": "tf",
+    "q": "Gazele toxice erau permise de legile internaționale.",
+    "a": false,
+    "e": "Corect: erau interzise, dar au fost folosite."
+   },
+   {
+    "id": "h1c-4",
+    "at": "final",
+    "sec": "arme",
+    "t": "mcq",
+    "q": "Cum au răspuns Aliații războiului submarin?",
+    "o": [
+     "cu convoaie și baraje de mine",
+     "cu tancuri",
+     "cu zeppeline",
+     "cu gaze"
+    ],
+    "a": 0,
+    "e": "Și, după aprilie 1917, cu flota americană."
+   },
+   {
+    "id": "h1c-5",
+    "at": "final",
+    "sec": "victime",
+    "t": "mcq",
+    "q": "Care țară din Puterile Centrale a avut cele mai multe victime, după tabel?",
+    "o": [
+     "Germania",
+     "Austro-Ungaria",
+     "Italia",
+     "Bulgaria"
+    ],
+    "a": 0,
+    "e": "7,1 milioane, față de 7 milioane la Austro-Ungaria."
+   },
+   {
+    "id": "h1c-6",
+    "at": "final",
+    "sec": "victime",
+    "t": "tf",
+    "q": "Franța a pierdut (victime) mai mulți soldați decât Marea Britanie, după tabel.",
+    "a": true,
+    "e": "6,1 milioane față de 3,1 milioane."
+   },
+   {
+    "id": "h1c-7",
+    "at": "final",
+    "sec": "victime",
+    "t": "tf",
+    "q": "Austro-Ungaria a mobilizat 7,8 milioane de soldați, după tabelul din manual.",
+    "a": true,
+    "e": "Iar victimele au fost 7 milioane."
+   }
+  ],
+  "unit": "istorie-7-u1"
+ },
  "arme-distrugere": {
   "title": "Studiu de caz: Noile mijloace de distrugere în masă",
   "subject": "Istorie",
@@ -48955,6 +55385,177 @@ window.BANK = {
   ],
   "unit": "istorie-7-u4"
  },
+ "marile-aliante": {
+  "title": "Marile alianțe politico-militare în lume",
+  "subject": "Istorie",
+  "url": "istorie-7/marile-aliante.html",
+  "q": [
+   {
+    "id": "h1a-m1",
+    "at": "europa",
+    "sec": "europa",
+    "t": "mcq",
+    "q": "De ce s-au unit marile puteri în alianțe?",
+    "o": [
+     "aveau interese diferite și voiau să se simtă în siguranță",
+     "voiau să formeze un singur stat",
+     "să introducă votul universal"
+    ],
+    "a": 0,
+    "e": "Interesele diferite (colonii, Balcani) au dus la blocuri militare."
+   },
+   {
+    "id": "h1a-m2",
+    "at": "centrale",
+    "sec": "centrale",
+    "t": "tf",
+    "q": "Alianța Celor Trei Împărați a fost semnată de Rusia, Austro-Ungaria și Germania.",
+    "a": true,
+    "e": "A fost prima alianță, în 1873."
+   },
+   {
+    "id": "h1a-m3",
+    "at": "centrale",
+    "sec": "centrale",
+    "t": "mcq",
+    "q": "Care stat a aderat în 1882 la alianța germano-austro-ungară?",
+    "o": [
+     "Italia",
+     "Franța",
+     "Rusia"
+    ],
+    "a": 0,
+    "e": "Așa a apărut Tripla Alianță (Puterile Centrale)."
+   },
+   {
+    "id": "h1a-m4",
+    "at": "antanta",
+    "sec": "antanta",
+    "t": "match",
+    "q": "Potrivește anul cu etapa Antantei.",
+    "pairs": [
+     [
+      "1892",
+      "convenția franco-rusă"
+     ],
+     [
+      "1904",
+      "Antanta Cordială"
+     ],
+     [
+      "1907",
+      "acordul anglo-rus"
+     ]
+    ],
+    "e": "Cele trei etape ale Triplei Înțelegeri."
+   },
+   {
+    "id": "h1a-m5",
+    "at": "personalitati",
+    "sec": "personalitati",
+    "t": "mcq",
+    "q": "Cine a încheiat Antanta Cordială, ca ministru francez de Externe?",
+    "o": [
+     "Théophile Delcassé",
+     "Otto von Bismarck",
+     "Georges Clemenceau"
+    ],
+    "a": 0,
+    "e": "A fost ministru de Externe între 1898 și 1905."
+   },
+   {
+    "id": "h1a-1",
+    "at": "final",
+    "sec": "centrale",
+    "t": "mcq",
+    "q": "Cum se mai numește Tripla Alianță?",
+    "o": [
+     "Puterile Centrale",
+     "Antanta",
+     "Axa",
+     "Liga Națiunilor"
+    ],
+    "a": 0,
+    "e": "Numele vine de la poziția statelor semnatare în centrul Europei."
+   },
+   {
+    "id": "h1a-2",
+    "at": "final",
+    "sec": "antanta",
+    "t": "tf",
+    "q": "Tripla Înțelegere s-a format în mai multe etape, între 1892 și 1907.",
+    "a": true,
+    "e": "1892, 1904 și 1907."
+   },
+   {
+    "id": "h1a-3",
+    "at": "final",
+    "sec": "europa",
+    "t": "match",
+    "q": "Potrivește alianța cu statele ei (la formare).",
+    "pairs": [
+     [
+      "Tripla Alianță",
+      "Germania, Austro-Ungaria, Italia"
+     ],
+     [
+      "Tripla Înțelegere",
+      "Franța, Marea Britanie, Imperiul Țarist"
+     ]
+    ],
+    "e": "Cele două blocuri."
+   },
+   {
+    "id": "h1a-4",
+    "at": "final",
+    "sec": "centrale",
+    "t": "mcq",
+    "q": "Ce caracter avea Alianța Celor Trei Împărați?",
+    "o": [
+     "defensiv",
+     "ofensiv",
+     "pacifist",
+     "asociativ"
+    ],
+    "a": 0,
+    "e": "Statele se înțelegeau între ele dacă erau amenințate."
+   },
+   {
+    "id": "h1a-5",
+    "at": "final",
+    "sec": "personalitati",
+    "t": "tf",
+    "q": "Otto von Bismarck a fost prim-ministru al Prusiei și a pus bazele Triplei Alianțe.",
+    "a": true,
+    "e": "Prim-ministru din 1862; inițiator al alianțelor din 1873–1882."
+   },
+   {
+    "id": "h1a-6",
+    "at": "final",
+    "sec": "europa",
+    "t": "mcq",
+    "q": "Care a fost o consecință a formării blocurilor militare?",
+    "o": [
+     "tot mai mulți bani pentru armată și crize diplomatice",
+     "dispariția armatelor",
+     "scăderea cheltuielilor militare",
+     "dezarmarea"
+    ],
+    "a": 0,
+    "e": "Cursa înarmărilor a înrăutățit situația internațională."
+   },
+   {
+    "id": "h1a-7",
+    "at": "final",
+    "sec": "centrale",
+    "t": "tf",
+    "q": "În 1883, regele Carol I a semnat în secret un tratat de alianță cu Austro-Ungaria.",
+    "a": true,
+    "e": "Tratatul nu a fost ratificat de Parlament."
+   }
+  ],
+  "unit": "istorie-7-u1"
+ },
  "migratiile": {
   "title": "Studiu de caz: Migrații în lumea contemporană",
   "subject": "Istorie",
@@ -49125,6 +55726,195 @@ window.BANK = {
    }
   ],
   "unit": "istorie-7-u4"
+ },
+ "primul-razboi": {
+  "title": "Primul Război Mondial. Evoluția alianțelor. Fronturile de luptă",
+  "subject": "Istorie",
+  "url": "istorie-7/primul-razboi.html",
+  "q": [
+   {
+    "id": "h1b-m1",
+    "at": "izbucnire",
+    "sec": "izbucnire",
+    "t": "mcq",
+    "q": "Care a fost pretextul izbucnirii războiului?",
+    "o": [
+     "asasinarea lui Franz Ferdinand la Sarajevo",
+     "invazia Poloniei",
+     "bombardarea Pearl Harbor"
+    ],
+    "a": 0,
+    "e": "28 iunie 1914."
+   },
+   {
+    "id": "h1b-m2",
+    "at": "izbucnire",
+    "sec": "izbucnire",
+    "t": "tf",
+    "q": "În 1914, România a intrat în război de partea Antantei.",
+    "a": false,
+    "e": "Fals: a rămas neutră și a intrat în 1916."
+   },
+   {
+    "id": "h1b-m3",
+    "at": "aliante",
+    "sec": "aliante",
+    "t": "match",
+    "q": "Potrivește statul cu anul intrării în război.",
+    "pairs": [
+     [
+      "Japonia",
+      "1914"
+     ],
+     [
+      "Italia",
+      "1915"
+     ],
+     [
+      "România",
+      "1916"
+     ],
+     [
+      "SUA",
+      "1917"
+     ]
+    ],
+    "e": "Toate de partea Antantei."
+   },
+   {
+    "id": "h1b-m4",
+    "at": "fronturi",
+    "sec": "fronturi",
+    "t": "mcq",
+    "q": "Bătălia de la Verdun (1916) a fost un război:",
+    "o": [
+     "de uzură",
+     "de poziții scurt",
+     "ofensiv fulger"
+    ],
+    "a": 0,
+    "e": "O luptă lungă, care a epuizat ambele armate."
+   },
+   {
+    "id": "h1b-m5",
+    "at": "sfarsit",
+    "sec": "sfarsit",
+    "t": "tf",
+    "q": "Planul Schlieffen prevedea învingerea mai întâi a Franței, apoi a Rusiei.",
+    "a": true,
+    "e": "Planul a eșuat la Marna."
+   },
+   {
+    "id": "h1b-1",
+    "at": "final",
+    "sec": "izbucnire",
+    "t": "mcq",
+    "q": "Cine l-a asasinat pe arhiducele Franz Ferdinand?",
+    "o": [
+     "Gavrilo Princip",
+     "Gheorghe Brătianu",
+     "Ferdinand Foch",
+     "Woodrow Wilson"
+    ],
+    "a": 0,
+    "e": "La Sarajevo, 28 iunie 1914."
+   },
+   {
+    "id": "h1b-2",
+    "at": "final",
+    "sec": "aliante",
+    "t": "mcq",
+    "q": "Care stat s-a alăturat Puterilor Centrale în 1915?",
+    "o": [
+     "Bulgaria",
+     "Italia",
+     "Japonia",
+     "România"
+    ],
+    "a": 0,
+    "e": "Imperiul Otoman în 1914, Bulgaria în 1915."
+   },
+   {
+    "id": "h1b-3",
+    "at": "final",
+    "sec": "fronturi",
+    "t": "tf",
+    "q": "Frontul Balcanic a fost un front principal.",
+    "a": false,
+    "e": "Corect: a fost un front secundar; cele principale erau Vestul și Estul."
+   },
+   {
+    "id": "h1b-4",
+    "at": "final",
+    "sec": "fronturi",
+    "t": "match",
+    "q": "Potrivește bătălia cu forma de luptă.",
+    "pairs": [
+     [
+      "Marna",
+      "război ofensiv"
+     ],
+     [
+      "Champagne",
+      "război de poziții"
+     ],
+     [
+      "Verdun",
+      "război de uzură"
+     ]
+    ],
+    "e": "Marna și Tannenberg (1914) au fost ofensive."
+   },
+   {
+    "id": "h1b-5",
+    "at": "final",
+    "sec": "sfarsit",
+    "t": "mcq",
+    "q": "Cine a semnat ultimul armistițiul, la 11 noiembrie 1918?",
+    "o": [
+     "Germania",
+     "Bulgaria",
+     "Imperiul Otoman",
+     "Austro-Ungaria"
+    ],
+    "a": 0,
+    "e": "Celelalte capitulaseră înaintea ei."
+   },
+   {
+    "id": "h1b-6",
+    "at": "final",
+    "sec": "sfarsit",
+    "t": "mcq",
+    "q": "Cine a fost comandantul suprem al forțelor aliate pe Frontul de Vest în 1918?",
+    "o": [
+     "Ferdinand Foch",
+     "Otto von Bismarck",
+     "Alexandru Averescu",
+     "Georges Clemenceau"
+    ],
+    "a": 0,
+    "e": "A condus și semnarea armistițiului."
+   },
+   {
+    "id": "h1b-7",
+    "at": "final",
+    "sec": "sfarsit",
+    "t": "tf",
+    "q": "Printre imperiile dezintegrate după război s-a aflat și cel Otoman.",
+    "a": true,
+    "e": "Țarist, Otoman, German, Austro-Ungar."
+   },
+   {
+    "id": "h1b-8",
+    "at": "final",
+    "sec": "izbucnire",
+    "t": "tf",
+    "q": "Cursa înarmărilor și naționalismul au fost cauze ale războiului.",
+    "a": true,
+    "e": "Asasinatul a fost doar pretextul."
+   }
+  ],
+  "unit": "istorie-7-u1"
  },
  "protestul-tinerilor": {
   "title": "Studiu de caz: Protestul tinerei generații",
@@ -49502,6 +56292,182 @@ window.BANK = {
    }
   ],
   "unit": "istorie-7-u4"
+ },
+ "recapitulare-u1": {
+  "title": "Recapitulare: Lumea la sfârșitul secolului al XIX-lea și începutul secolului XX",
+  "subject": "Istorie",
+  "url": "istorie-7/recapitulare-u1.html",
+  "q": [
+   {
+    "id": "h1z-m1",
+    "at": "axa",
+    "sec": "axa",
+    "t": "mcq",
+    "q": "Care este ordinea corectă?",
+    "o": [
+     "Tripla Alianță → Antanta Cordială → Versailles",
+     "Versailles → Antanta Cordială → Tripla Alianță",
+     "Antanta Cordială → Versailles → Tripla Alianță"
+    ],
+    "a": 0,
+    "e": "1882 → 1904 → 1919."
+   },
+   {
+    "id": "h1z-m2",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește personalitatea cu lecția în care ai întâlnit-o.",
+    "pairs": [
+     [
+      "Otto von Bismarck",
+      "marile alianțe"
+     ],
+     [
+      "Ferdinand Foch",
+      "Primul Război Mondial"
+     ],
+     [
+      "Alexandru Averescu",
+      "România în război"
+     ],
+     [
+      "Georges Clemenceau",
+      "tratatele de pace"
+     ]
+    ],
+    "e": "Câte o personalitate din fiecare lecție."
+   },
+   {
+    "id": "h1z-m3",
+    "at": "romania",
+    "sec": "romania",
+    "t": "tf",
+    "q": "România a intrat în război în 1916, de partea Antantei.",
+    "a": true,
+    "e": "În august 1916."
+   },
+   {
+    "id": "h1z-m4",
+    "at": "testul",
+    "sec": "testul",
+    "t": "mcq",
+    "q": "Ce cere subiectul III din testul „Evaluare 1”?",
+    "o": [
+     "hașurarea pe hartă a celor două alianțe",
+     "o poezie",
+     "un calcul",
+     "o problemă de fizică"
+    ],
+    "a": 0,
+    "e": "Hartă mută a Europei, cu două culori."
+   },
+   {
+    "id": "h1z-1",
+    "at": "final",
+    "sec": "axa",
+    "t": "match",
+    "q": "Potrivește anul cu evenimentul.",
+    "pairs": [
+     [
+      "1882",
+      "Tripla Alianță"
+     ],
+     [
+      "1907",
+      "formarea Antantei"
+     ],
+     [
+      "1914",
+      "începutul războiului"
+     ],
+     [
+      "1919",
+      "Tratatul de la Versailles"
+     ]
+    ],
+    "e": "Anii de pe axa unității."
+   },
+   {
+    "id": "h1z-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Ce înseamnă „front”?",
+    "o": [
+     "zona în care se luptă două armate",
+     "un tip de armă",
+     "un tratat",
+     "o alianță"
+    ],
+    "a": 0,
+    "e": "Fronturi principale: Vest și Est."
+   },
+   {
+    "id": "h1z-3",
+    "at": "final",
+    "sec": "romania",
+    "t": "tf",
+    "q": "Bătăliile de la Mărăști, Mărășești și Oituz au avut loc în vara anului 1917.",
+    "a": true,
+    "e": "Au oprit ofensiva Puterilor Centrale."
+   },
+   {
+    "id": "h1z-4",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Ce eveniment a fost pretextul izbucnirii războiului?",
+    "o": [
+     "asasinatul de la Sarajevo",
+     "invazia Poloniei",
+     "Marea Criză",
+     "Pactul Ribbentrop-Molotov"
+    ],
+    "a": 0,
+    "e": "28 iunie 1914."
+   },
+   {
+    "id": "h1z-5",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Tratatul de la Trianon a fost semnat cu Ungaria.",
+    "a": true,
+    "e": "4 iunie 1920."
+   },
+   {
+    "id": "h1z-6",
+    "at": "final",
+    "sec": "romania",
+    "t": "mcq",
+    "q": "Ce hotărâre a luat România în august 1914?",
+    "o": [
+     "neutralitatea",
+     "alianța cu Antanta",
+     "alianța cu Germania",
+     "mobilizarea generală"
+    ],
+    "a": 0,
+    "e": "La Consiliul de Coroană de la Sinaia."
+   },
+   {
+    "id": "h1z-7",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Cine a condus Conferința de Pace de la Paris ca președinte?",
+    "o": [
+     "Georges Clemenceau",
+     "Woodrow Wilson",
+     "Otto von Bismarck",
+     "Ferdinand Foch"
+    ],
+    "a": 0,
+    "e": "Prim-ministrul Franței, „Tigrul”."
+   }
+  ],
+  "unit": "istorie-7-u1"
  },
  "recapitulare-u2": {
   "title": "Recapitulare: Perioada interbelică, o lume în schimbare",
@@ -50399,6 +57365,181 @@ window.BANK = {
   ],
   "unit": "istorie-7-u3"
  },
+ "romania-primul-razboi": {
+  "title": "România și Primul Război Mondial",
+  "subject": "Istorie",
+  "url": "istorie-7/romania-primul-razboi.html",
+  "q": [
+   {
+    "id": "h1e-m1",
+    "at": "neutralitate",
+    "sec": "neutralitate",
+    "t": "mcq",
+    "q": "Ce a hotărât Consiliul de Coroană de la Sinaia, în august 1914?",
+    "o": [
+     "neutralitatea României",
+     "intrarea în război",
+     "alianța cu Germania"
+    ],
+    "a": 0,
+    "e": "Ambele tabere i-au făcut apoi presiuni."
+   },
+   {
+    "id": "h1e-m2",
+    "at": "neutralitate",
+    "sec": "neutralitate",
+    "t": "tf",
+    "q": "Tratatul din 1883 cu Puterile Centrale fusese ratificat de Parlament.",
+    "a": false,
+    "e": "Corect: era secret și neratificat."
+   },
+   {
+    "id": "h1e-m3",
+    "at": "razboi",
+    "sec": "razboi",
+    "t": "mcq",
+    "q": "Unde s-a retras guvernul după ocuparea Bucureștiului?",
+    "o": [
+     "la Iași",
+     "la Sibiu",
+     "la Constanța"
+    ],
+    "a": 0,
+    "e": "6 decembrie 1916."
+   },
+   {
+    "id": "h1e-m4",
+    "at": "victorii",
+    "sec": "victorii",
+    "t": "mcq",
+    "q": "Ce misiune militară a ajutat reorganizarea armatei române?",
+    "o": [
+     "Misiunea Militară Franceză",
+     "cea britanică",
+     "cea germană"
+    ],
+    "a": 0,
+    "e": "Condusă de generalul Henri Berthelot."
+   },
+   {
+    "id": "h1e-m5",
+    "at": "pace",
+    "sec": "pace",
+    "t": "tf",
+    "q": "Regele Ferdinand a refuzat să ratifice pacea de la București.",
+    "a": true,
+    "e": "Armata a reintrat în război în noiembrie 1918."
+   },
+   {
+    "id": "h1e-1",
+    "at": "final",
+    "sec": "razboi",
+    "t": "mcq",
+    "q": "În ce lună a anului 1916 a intrat România în război?",
+    "o": [
+     "august",
+     "ianuarie",
+     "iunie",
+     "noiembrie"
+    ],
+    "a": 0,
+    "e": "27/28 august 1916."
+   },
+   {
+    "id": "h1e-2",
+    "at": "final",
+    "sec": "victorii",
+    "t": "match",
+    "q": "Potrivește personalitatea cu fapta ei.",
+    "pairs": [
+     [
+      "Alexandru Averescu",
+      "a condus Armata a II-a la Mărăști"
+     ],
+     [
+      "Henri Berthelot",
+      "a condus Misiunea Militară Franceză"
+     ],
+     [
+      "Constantin Christescu",
+      "a refăcut linia de apărare la Mărășești"
+     ],
+     [
+      "Regina Maria",
+      "numită „mama răniților”"
+     ]
+    ],
+    "extra": [
+     "Georges Clemenceau"
+    ],
+    "e": "Clemenceau a fost prim-ministrul Franței."
+   },
+   {
+    "id": "h1e-3",
+    "at": "final",
+    "sec": "victorii",
+    "t": "mcq",
+    "q": "În ce anotimp al anului 1917 au avut loc bătăliile de la Mărăști, Mărășești și Oituz?",
+    "o": [
+     "vara",
+     "iarna",
+     "primăvara",
+     "toamna târziu"
+    ],
+    "a": 0,
+    "e": "Iulie–septembrie 1917."
+   },
+   {
+    "id": "h1e-4",
+    "at": "final",
+    "sec": "pace",
+    "t": "mcq",
+    "q": "Ce a determinat reintrarea României în război în noiembrie 1918?",
+    "o": [
+     "ofensiva Antantei pe toate fronturile",
+     "alianța cu Germania",
+     "ieșirea Rusiei din război",
+     "pacea de la București"
+    ],
+    "a": 0,
+    "e": "După refuzul regelui de a ratifica pacea."
+   },
+   {
+    "id": "h1e-5",
+    "at": "final",
+    "sec": "pace",
+    "t": "tf",
+    "q": "Basarabia, Bucovina și Transilvania s-au unit cu România în 1918.",
+    "a": true,
+    "e": "Prin adunări, după destrămarea imperiilor vecine."
+   },
+   {
+    "id": "h1e-6",
+    "at": "final",
+    "sec": "neutralitate",
+    "t": "tf",
+    "q": "România a rămas neutră în 1914.",
+    "a": true,
+    "e": "Consiliul de Coroană, Sinaia."
+   },
+   {
+    "id": "h1e-7",
+    "at": "final",
+    "sec": "razboi",
+    "t": "mcq",
+    "q": "Ce oraș a fost ocupat la 6 decembrie 1916?",
+    "o": [
+     "București",
+     "Iași",
+     "Cluj",
+     "Chișinău"
+    ],
+    "a": 0,
+    "e": "Familia regală și guvernul s-au mutat la Iași."
+   }
+  ],
+  "unit": "istorie-7-u1"
+ },
  "sua": {
   "title": "Studiu de caz: Un model democratic – SUA",
   "subject": "Istorie",
@@ -50749,6 +57890,204 @@ window.BANK = {
    }
   ],
   "unit": "istorie-7-u4"
+ },
+ "tratatele-de-pace": {
+  "title": "Tratatele de pace. Noua hartă a Europei",
+  "subject": "Istorie",
+  "url": "istorie-7/tratatele-de-pace.html",
+  "q": [
+   {
+    "id": "h1f-m1",
+    "at": "conferinta",
+    "sec": "conferinta",
+    "t": "mcq",
+    "q": "Unde s-a desfășurat Conferința de Pace din 1919–1920?",
+    "o": [
+     "la Paris",
+     "la Geneva",
+     "la Berlin"
+    ],
+    "a": 0,
+    "e": "A început la 18 ianuarie 1919."
+   },
+   {
+    "id": "h1f-m2",
+    "at": "conferinta",
+    "sec": "conferinta",
+    "t": "tf",
+    "q": "Statele învinse au fost invitate să negocieze tratatele.",
+    "a": false,
+    "e": "Corect: nu au fost invitate la negocieri."
+   },
+   {
+    "id": "h1f-m3",
+    "at": "tratate",
+    "sec": "tratate",
+    "t": "match",
+    "q": "Potrivește tratatul cu statul învins.",
+    "pairs": [
+     [
+      "Versailles",
+      "Germania"
+     ],
+     [
+      "Saint-Germain",
+      "Austria"
+     ],
+     [
+      "Trianon",
+      "Ungaria"
+     ],
+     [
+      "Neuilly",
+      "Bulgaria"
+     ]
+    ],
+    "e": "Plus Sèvres cu Imperiul Otoman."
+   },
+   {
+    "id": "h1f-m4",
+    "at": "harta",
+    "sec": "harta",
+    "t": "mcq",
+    "q": "Care organizație a fost creată pentru menținerea păcii?",
+    "o": [
+     "Societatea Națiunilor",
+     "NATO",
+     "Axa"
+    ],
+    "a": 0,
+    "e": "Creată după Primul Război Mondial."
+   },
+   {
+    "id": "h1f-m5",
+    "at": "romania-pace",
+    "sec": "romania-pace",
+    "t": "mcq",
+    "q": "Cine a condus delegația României la Conferința de Pace?",
+    "o": [
+     "Ion I. C. Brătianu",
+     "Alexandru Averescu",
+     "Carol I"
+    ],
+    "a": 0,
+    "e": "Președintele Partidului Național Liberal."
+   },
+   {
+    "id": "h1f-1",
+    "at": "final",
+    "sec": "tratate",
+    "t": "mcq",
+    "q": "Cu ce stat s-a semnat tratatul de la Trianon?",
+    "o": [
+     "Ungaria",
+     "Austria",
+     "Bulgaria",
+     "Germania"
+    ],
+    "a": 0,
+    "e": "Pe 4 iunie 1920."
+   },
+   {
+    "id": "h1f-2",
+    "at": "final",
+    "sec": "tratate",
+    "t": "tf",
+    "q": "Tratatul de la Versailles a fost semnat la 28 iunie 1919.",
+    "a": true,
+    "e": "În Sala Oglinzilor."
+   },
+   {
+    "id": "h1f-3",
+    "at": "final",
+    "sec": "conferinta",
+    "t": "match",
+    "q": "Potrivește personalitatea cu statul ei.",
+    "pairs": [
+     [
+      "Wilson",
+      "SUA"
+     ],
+     [
+      "Clemenceau",
+      "Franța"
+     ],
+     [
+      "Lloyd George",
+      "Marea Britanie"
+     ],
+     [
+      "Orlando",
+      "Italia"
+     ]
+    ],
+    "e": "Cei „patru mari” de la Conferință."
+   },
+   {
+    "id": "h1f-4",
+    "at": "final",
+    "sec": "conferinta",
+    "t": "mcq",
+    "q": "Care a fost un principiu propus de Wilson?",
+    "o": [
+     "dreptul popoarelor la autodeterminare",
+     "diplomația secretă",
+     "cursa înarmărilor",
+     "alianțe militare ascunse"
+    ],
+    "a": 0,
+    "e": "Și dezarmarea, libertatea mărilor, Liga Națiunilor."
+   },
+   {
+    "id": "h1f-5",
+    "at": "final",
+    "sec": "harta",
+    "t": "tf",
+    "q": "SUA au devenit prima putere mondială după Primul Război Mondial.",
+    "a": true,
+    "e": "Dar nu au intrat în Societatea Națiunilor."
+   },
+   {
+    "id": "h1f-6",
+    "at": "final",
+    "sec": "harta",
+    "t": "mcq",
+    "q": "Câte imperii s-au destrămat în urma războiului?",
+    "o": [
+     "patru",
+     "două",
+     "unul",
+     "șapte"
+    ],
+    "a": 0,
+    "e": "Țarist, Otoman, German, Austro-Ungar."
+   },
+   {
+    "id": "h1f-7",
+    "at": "final",
+    "sec": "tratate",
+    "t": "mcq",
+    "q": "Câți soldați putea avea Germania, după Tratatul de la Versailles?",
+    "o": [
+     "100 000",
+     "1 milion",
+     "10 000",
+     "fără limită"
+    ],
+    "a": 0,
+    "e": "Armata a fost redusă mult."
+   },
+   {
+    "id": "h1f-8",
+    "at": "final",
+    "sec": "conferinta",
+    "t": "tf",
+    "q": "Conferința de Pace a început la 18 ianuarie 1919.",
+    "a": true,
+    "e": "La Paris."
+   }
+  ],
+  "unit": "istorie-7-u1"
  },
  "uniunea-europeana": {
   "title": "Uniunea Europeană: principii de organizare și funcționare",
@@ -51318,6 +58657,173 @@ window.BANK = {
    }
   ],
   "unit": "istorie-7-u3"
+ },
+ "viata-in-transee": {
+  "title": "Viața în tranșee și frontul de acasă",
+  "subject": "Istorie",
+  "url": "istorie-7/viata-in-transee.html",
+  "q": [
+   {
+    "id": "h1d-m1",
+    "at": "transee",
+    "sec": "transee",
+    "t": "mcq",
+    "q": "Cu ce a fost înlocuit „războiul-fulger”?",
+    "o": [
+     "războiul de poziții, în tranșee",
+     "războiul naval",
+     "războiul aerian"
+    ],
+    "a": 0,
+    "e": "După primul an de lupte."
+   },
+   {
+    "id": "h1d-m2",
+    "at": "transee",
+    "sec": "transee",
+    "t": "tf",
+    "q": "Scrisorile soldaților erau cenzurate.",
+    "a": true,
+    "e": "Ca să nu afle cei de acasă calvarul."
+   },
+   {
+    "id": "h1d-m3",
+    "at": "transee",
+    "sec": "transee",
+    "t": "mcq",
+    "q": "Ce risca un soldat care dezerta?",
+    "o": [
+     "tribunalul militar",
+     "o medalie",
+     "o promovare"
+    ],
+    "a": 0,
+    "e": "Totuși unii preferau lagărul de prizonieri."
+   },
+   {
+    "id": "h1d-m4",
+    "at": "acasa",
+    "sec": "acasa",
+    "t": "mcq",
+    "q": "Ce a fost „cea mai amplă activitate” a femeilor în război?",
+    "o": [
+     "îngrijirea răniților, ca infirmiere",
+     "conducerea armatei",
+     "scrierea legilor"
+    ],
+    "a": 0,
+    "e": "Pe câmpul de luptă sau în spatele frontului."
+   },
+   {
+    "id": "h1d-m5",
+    "at": "acasa",
+    "sec": "acasa",
+    "t": "tf",
+    "q": "În 1918, în Franța, un sfert din forța de muncă era formată din femei.",
+    "a": true,
+    "e": "Informație din manual."
+   },
+   {
+    "id": "h1d-1",
+    "at": "final",
+    "sec": "transee",
+    "t": "mcq",
+    "q": "Care NU era un pericol din tranșee?",
+    "o": [
+     "avalanșele",
+     "gazele toxice",
+     "boli și paraziți",
+     "bombardamentele"
+    ],
+    "a": 0,
+    "e": "Celelalte trei erau cotidiene în tranșee."
+   },
+   {
+    "id": "h1d-2",
+    "at": "final",
+    "sec": "transee",
+    "t": "match",
+    "q": "Potrivește termenul cu explicația.",
+    "pairs": [
+     [
+      "tranșee",
+      "șanț adânc în care stăteau soldații"
+     ],
+     [
+      "cenzură",
+      "controlul scrisorilor"
+     ],
+     [
+      "dezertare",
+      "părăsirea armatei fără permisiune"
+     ]
+    ],
+    "e": "Termenii din studiul de caz."
+   },
+   {
+    "id": "h1d-3",
+    "at": "final",
+    "sec": "acasa",
+    "t": "mcq",
+    "q": "Ce a întărit activitatea femeilor în război?",
+    "o": [
+     "lupta pentru emancipare și drepturi civile",
+     "dorința de a se retrage din muncă",
+     "regimurile totalitare"
+    ],
+    "a": 0,
+    "e": "Au dovedit că pot fi egale cu bărbații."
+   },
+   {
+    "id": "h1d-4",
+    "at": "final",
+    "sec": "acasa",
+    "t": "tf",
+    "q": "Femeile au înlocuit bărbații în fabricile care produceau materiale pentru război.",
+    "a": true,
+    "e": "Și au condus gospodării, spitale și cantine."
+   },
+   {
+    "id": "h1d-5",
+    "at": "final",
+    "sec": "transee",
+    "t": "tf",
+    "q": "Soldații din tranșee nu aveau voie să scrie acasă.",
+    "a": false,
+    "e": "Corect: scriau milioane de scrisori, doar că erau cenzurate."
+   },
+   {
+    "id": "h1d-6",
+    "at": "final",
+    "sec": "acasa",
+    "t": "mcq",
+    "q": "În ce an au primit femeile peste 30 de ani din Marea Britanie dreptul de vot?",
+    "o": [
+     "1918",
+     "1900",
+     "1946",
+     "1929"
+    ],
+    "a": 0,
+    "e": "Imediat după război. În România, vot limitat în 1929."
+   },
+   {
+    "id": "h1d-7",
+    "at": "final",
+    "sec": "transee",
+    "t": "mcq",
+    "q": "Ce boli provocau lipsa igienei și paraziții în tranșee?",
+    "o": [
+     "boli fizice și psihice",
+     "doar răceală",
+     "nicio boală",
+     "doar alergii"
+    ],
+    "a": 0,
+    "e": "Hrana proastă, noroiul, umezeala: toate duceau la îmbolnăviri."
+   }
+  ],
+  "unit": "istorie-7-u1"
  },
  "asemanarea": {
   "title": "Recapitulare: Asemănarea triunghiurilor",
@@ -65283,4 +72789,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

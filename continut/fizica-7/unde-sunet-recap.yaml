@@ -1,0 +1,128 @@
+slug: unde-sunet-recap
+titlu: "Recapitulare: Unde mecanice și sunetul"
+eticheta: "Fizică · Unitatea 6 · Recapitulare"
+intrebare: "Ești gata de testul despre unde, cutremure și sunet?"
+intro: "Toată unitatea pe o singură pagină: **undele mecanice**, **undele seismice**, **valurile**, **sunetul** cu **producerea**, **caracteristicile**, **percepția**, **ecoul** și **calitățile** lui. La final găsești **10 teste cu notă**, ca la școală."
+durata: cam 25 de minute
+descriere: "Recapitulare pentru unitatea Unde mecanice și sunetul, fizică clasa a VII-a: tabelul noțiunilor și formulelor, exemple de test rezolvate, probleme cu viteza sunetului, lungimea de undă și ecoul, legătura spre testele recapitulative."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Formulele unității: ν = 1 / T, λ = c · T, d = c · t și d = c · t / 2">
+  <path d="M20 110 Q60 40 100 110 T180 110 T260 110 T340 110" fill="none" stroke="#fff" stroke-width="5"/>
+  <g fill="none" stroke="#ffd166" stroke-width="5" stroke-linecap="round"><path d="M290 250 Q320 290 290 330"/><path d="M330 235 Q370 290 330 345"/></g>
+  <rect x="40" y="260" width="22" height="80" rx="6" fill="#fff"/><rect x="75" y="260" width="22" height="80" rx="6" fill="#fff"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="110" y="190" font-size="26">ν = 1 / T</text><text x="290" y="190" font-size="26">λ = c · T</text><text x="200" y="385" font-size="22">Unde și sunet</text></g>
+  </svg>
+desen_note:
+  "ν = 1 / T": "Frecvența este inversul perioadei: o oscilație pe secundă = 1 Hz."
+  "λ = c · T": "Lungimea de undă este viteza undei ori perioada (sau c / ν)."
+ghiceste:
+  intrebare: "Care dintre aceste afirmații este FALSĂ?"
+  variante: "a) Undele sonore se propagă prin vid · b) Undele P ajung primele la seismograf · c) Ecoul se aude dacă t > 0,1 s"
+  raspuns: |
+    **a)** Undele sonore **nu** se propagă prin vid: au nevoie de un mediu elastic. Celelalte două afirmații sunt adevărate. Dacă ai ezitat, recitește tabelul de mai jos.
+sectiuni:
+- id: notiuni
+  titlu: "Tot ce trebuie să știi, într-un tabel"
+  toc: Noțiuni
+  md: |
+    | Noțiunea | Ce trebuie să știi | Lecția |
+    |---|---|---|
+    | **Unda mecanică** | propagarea unei perturbații într-un mediu elastic; transportă energie, nu substanță; nu merge prin vid | [Unde mecanice](unde-mecanice.html) |
+    | **Mărimile undei** | amplitudine A (m), perioadă T (s), frecvență ν = 1 / T (Hz); longitudinale / transversale | [Unde mecanice](unde-mecanice.html) |
+    | **Unde seismice** | hipocentru, epicentru; P (longitudinale, primele), S (transversale), Love, Rayleigh; magnitudine (Richter) vs intensitate (Mercalli, MSK); t = d / v | [Unde seismice](unde-seismice.html) |
+    | **Valuri** | produse de vânt, ambarcațiuni, cutremure; mareea (Lună, Soare); tsunami = val seismic prin toată masa apei | [Valuri](valuri.html) |
+    | **Sunetul** | senzație auditivă produsă de unde sonore longitudinale; compresii și rarefieri; nu se propagă în vid | [Sunetul](sunetul.html) |
+    | **Producerea sunetului** | vibrația sursei (coardă, membrană, coloană de aer, corzi vocale); voce: ~125 Hz, ~210 Hz, ~300 Hz | [Producerea sunetelor](producerea-sunetelor.html) |
+    | **Caracteristici** | amplitudine → tărie (dB); c ≈ 340 m/s în aer; 20 Hz – 20 kHz; λ = c · T = c / ν | [Caracteristicile undei sonore](caracteristicile-sunetului.html) |
+    | **Percepția** | aparat de transmisie (urechea externă și medie), aparat de percepție (cohlea); 120 dB = pragul durerii; regula 60/60 | [Percepția sunetelor](perceptia-sunetelor.html) |
+    | **Ecoul** | reflexie, i = r; ecou t > 0,1 s (d ≥ 17 m); reverberație t < 0,1 s; d = c · t / 2; sonar, ecograf | [Ecoul](ecoul.html) |
+    | **Calitățile sunetului** | înălțime (frecvență), tărie (dB), durată, timbru | [Calitățile sunetului](calitatile-sunetului.html) |
+
+    [[lab potriveste]]
+
+    [[mini]]
+- id: test
+  titlu: "Cum arată testul din manual"
+  toc: Testul
+  md: |
+    Testul de la sfârșitul unității durează **50 de minute**, cu **1 punct din oficiu**: completarea elementelor unui cutremur pe un desen, desenarea undelor transversală și longitudinală, calcul de distanță minimă pentru ecou și lungimi de undă pentru frecvențele auzite de oameni și animale. Iată cerințe de același tip, rezolvate:
+
+    :::box Exemplu rezolvat: trei cerințe de test
+    **1. Completează:** „… este punctul de pe suprafața Pământului situat deasupra hipocentrului.” → **epicentrul**.
+
+    **2. Care e distanța minimă până la un perete ca să auzi ecoul?** (c = 340 m/s, t = 0,1 s) → d = c · t / 2 = 340 · 0,1 / 2 = **17 m**.
+
+    **3. Calculează lungimea de undă a unui sunet de 1 700 Hz în aer** (c = 340 m/s) → λ = c / ν = 340 / 1 700 = **0,2 m = 20 cm**.
+    :::
+
+    :::rezolvat Exemplu rezolvat: problemă combinată
+    Un elev stă la **510 m** de o stâncă și bate din palme. Cât timp trece până aude ecoul și va auzi un ecou sau o reverberație? (c = 340 m/s)
+    - Drumul dus-întors: 2 · 510 = 1 020 m.
+    - Timpul: t = d / c = 1 020 / 340 = **3 s**.
+    - Cum 3 s este mult mai mare decât 0,1 s, elevul aude un **ecou** clar.
+    - Dacă sunetul ar fi pornit de un fulger la aceeași distanță, tunetul ar ajunge după: 510 / 340 = **1,5 s**.
+    :::
+
+    :::randul Rândul tău: lungimea de undă în apă
+    Un sunet are frecvența de **500 Hz** și se propagă în apă cu **1 500 m/s**. Care este lungimea de undă, în metri?
+    raspuns: 3 | m
+    indiciu: λ = c / ν.
+    rezolvare: λ = 1 500 / 500 = **3 m**.
+    :::
+
+    [[mini]]
+- id: teste
+  titlu: "Testele recapitulative"
+  toc: Teste
+  md: |
+    Ai pregătite **[10 teste recapitulative cu notă](teste-u6.html)**, a câte 10 întrebări, ca la școală:
+
+    :::cards
+    **I. Alegere** 4 întrebări cu 4 variante (0,75 p fiecare)
+    **II. Adevărat / fals** 3 afirmații (0,5 p fiecare)
+    **III. Completare** un text cu spații libere (1,5 p)
+    **IV. Asociere** două coloane de potrivit (1,5 p)
+    **V. Aplicație** o problemă cu calcul (1,5 p)
+    :::
+
+    Primești **1 punct din oficiu**, nota de la 1 la 10 și explicația fiecărui răspuns, cu link la paragraful pe care trebuie să-l recitești.
+
+    [[mini]]
+pe_scurt:
+- "**Unda mecanică** transportă **energie**, nu substanță; nu merge prin **vid**; **ν = 1 / T** (Hz)."
+- "**Seisme**: hipocentru (în interior), epicentru (la suprafață); undele **P** vin primele; **magnitudine** ≠ **intensitate**."
+- "**Tsunami** = val seismic prin toată masa apei; **mareea** vine din atracția **Lunii** și a **Soarelui**."
+- "**Sunetul** = undă longitudinală produsă de o sursă care **vibrează**; ~**340 m/s** în aer; audibil între **20 Hz** și **20 kHz**; **λ = c / ν**."
+- "**Ecou** dacă **t > 0,1 s** (d ≥ **17 m**); **d = c · t / 2**; calitățile sunetului: **înălțime**, **tărie**, **durată**, **timbru**."
+greseli:
+- ["Sunetul se propagă și prin vid.", "Are nevoie de un mediu elastic."]
+- ["Epicentrul e în interiorul Pământului.", "Epicentrul e la suprafață; hipocentrul e în interior."]
+- ["Distanța până la obstacol la ecou e c · t.", "Drumul e dus-întors: d = c · t / 2."]
+- ["Frecvența mare = sunet tare.", "Frecvența mare = sunet înalt; tăria vine din amplitudine."]
+glosar:
+- [undă mecanică, "propagarea unei perturbații într-un mediu elastic"]
+- [frecvență, "ν = 1 / T, în hertzi"]
+- [lungime de undă, "λ = c · T = c / ν"]
+- [ecou, "sunet reflectat, auzit separat, când t > 0,1 s"]
+- [timbru, "calitatea care deosebește sunete de aceeași înălțime, durată și tărie"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul VI „Unde mecanice. Sunetul” (Rezumat, activități de evaluare, testul de evaluare)."
+- "Faptele suplimentare și sursele lor sunt în fiecare lecție a unității."
+linkuri_subsol:
+- [calitatile-sunetului.html, "Lecția anterioară: Calitățile sunetului"]
+- [teste-u6.html, "Testele recapitulative ale unității 6"]
+intrebari:
+- {id: "fyz-m1", at: notiuni, sec: notiuni, t: tf, q: "Undele mecanice transportă energie, nu substanță.", a: true, e: "Particulele oscilează pe loc."}
+- {id: "fyz-m2", at: notiuni, sec: notiuni, t: mcq, q: "Primele unde seismice ajunse la seismograf sunt:", o: ["Love", "Rayleigh", "S", "P"], a: 3, e: "P = primare."}
+- {id: "fyz-m3", at: notiuni, sec: notiuni, t: num, q: "Un sunet are frecvența de 100 Hz. Care e perioada lui, în milisecunde?", a: 10, e: "T = 1 / 100 s = 0,01 s = 10 ms."}
+- {id: "fyz-m4", at: test, sec: test, t: num, q: "Un ecou se aude după 2 s. La ce distanță e obstacolul, în metri? (c = 340 m/s)", a: 340, e: "d = c · t / 2 = 340 · 2 / 2 = 340 m."}
+- {id: "fyz-m5", at: test, sec: test, t: mcq, q: "Distanța minimă pentru ecou în aer este de aproximativ:", o: ["1,7 m", "17 m", "170 m", "1 700 m"], a: 1, e: "d = 340 · 0,1 / 2 = 17 m."}
+- {id: "fyz-m6", at: teste, sec: teste, t: tf, q: "Testele recapitulative au 1 punct din oficiu.", a: true, e: "9 puncte din întrebări și 1 din oficiu."}
+- {id: "fyz-1", at: final, sec: notiuni, t: mcq, q: "Care este o undă longitudinală?", o: ["unda S", "unda sonoră în aer", "unda dintr-o frânghie scuturată în sus și în jos", "unda de pe coardă"], a: 1, e: "Sunetul din aer are compresii și rarefieri."}
+- {id: "fyz-2", at: final, sec: notiuni, t: tf, q: "Magnitudinea unui cutremur are aceeași valoare indiferent de locul în care o măsori.", a: true, e: "Intensitatea, în schimb, depinde de loc."}
+- {id: "fyz-3", at: final, sec: notiuni, t: tf, q: "Sunetul se propagă mai repede în apă decât în aer.", a: true, e: "Aproximativ 1 500 m/s față de 340 m/s."}
+- {id: "fyz-4", at: final, sec: test, t: num, q: "Un sunet de 850 Hz se propagă în aer cu 340 m/s. Cât este lungimea de undă, în centimetri?", a: 40, e: "λ = 340 / 850 = 0,4 m = 40 cm."}
+- {id: "fyz-5", at: final, sec: test, t: tf, q: "Dacă obstacolul e la 5 m, auzi un ecou clar în aer.", a: false, e: "Corect: la 5 m, t = 2 · 5 / 340 ≈ 0,03 s < 0,1 s: reverberație."}
+- {id: "fyz-6", at: final, sec: notiuni, t: match, q: "Potrivește calitatea sunetului cu mărimea fizică asociată.", pairs: [["înălțimea", "frecvența"], ["tăria", "nivelul de intensitate sonoră"], ["timbrul", "forma undei"]], e: "Durata e timpul în care se aude sunetul."}
+- {id: "fyz-7", at: final, sec: test, t: num, q: "Un sunet merge prin apă cu 1 500 m/s. Ce distanță parcurge în 4 s, în metri?", a: 6000, e: "d = c · t = 1 500 · 4 = 6 000 m."}
+- {id: "fyz-8", at: final, sec: notiuni, t: mcq, q: "Mareea este produsă în special de:", o: ["vânt", "atracția Lunii și a Soarelui", "cutremure", "ploaie"], a: 1, e: "Atracția gravitațională exercitată de Lună și de Soare."}

@@ -1,0 +1,73 @@
+<div class="lab" id="lab-clapa">
+<h3>Laborator: gama Do și calitățile sunetului</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: ce calitate?</button></div>
+<div data-k="ex">
+<div class="tabs" id="cl-note" style="flex-wrap:wrap"></div>
+<div class="tabs"><button data-w="sine" aria-pressed="true">timbru: sinus</button><button data-w="square" aria-pressed="false">timbru: pătrat</button><button data-w="sawtooth" aria-pressed="false">timbru: dinte de fierăstrău</button></div>
+<label style="display:block">Tăria: <input type="range" id="cl-v" min="5" max="100" value="40"></label>
+<label style="display:block">Durata: <input type="range" id="cl-d" min="2" max="30" value="8"></label>
+<svg viewBox="0 0 400 110" role="img" aria-label="Forma undei sonore pentru nota aleasă și timbrul ales">
+<path id="cl-w" d="" fill="none" stroke="var(--acc)" stroke-width="3"/>
+</svg>
+<div class="out" id="cl-o" aria-live="polite">Atinge o notă. Dacă nu se aude nimic, dispozitivul nu permite sunetul din pagină; tot vezi frecvența și unda.</div></div>
+<div data-k="joc" hidden><div class="out" id="cl-q"></div><div class="tabs" id="cl-b" style="flex-wrap:wrap"></div><div class="out" id="cl-r2" aria-live="polite"></div></div>
+<p class="src" style="margin-bottom:0">Frecvențele notelor sunt cele din lecție (Do = 261,6 Hz … Do = 523,2 Hz). Sunetul e produs chiar de dispozitivul tău, fără internet. Desenul arată doar câteva oscilații.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-clapa'), $ = id => document.getElementById(id);
+const N = [['Do', 261.6], ['Re', 293.7], ['Mi', 329.6], ['Fa', 349.2], ['Sol', 392], ['La', 440], ['Si', 493.9], ['Do', 523.2]];
+let wave = 'sine', cur = 5, ctx = null;
+const fmt = x => String(+x.toFixed(1)).replace('.', ',');
+$('cl-note').innerHTML = N.map((n, i) => `<button data-n="${i}" aria-pressed="${i === cur}">${n[0]}${i === 7 ? '′' : ''}</button>`).join('');
+function draw() {
+  const f = N[cur][1], cyc = f / 80, A = 12 + 40 * (+$('cl-v').value) / 100; let d = '';
+  for (let x = 10; x <= 390; x += 2) {
+    const p = 2 * Math.PI * cyc * (x - 10) / 380; let y = Math.sin(p);
+    if (wave === 'square') y = Math.sign(y) * 0.8; if (wave === 'sawtooth') y = 2 * ((p / (2 * Math.PI)) % 1) - 1;
+    d += (x === 10 ? 'M' : ' L') + x + ' ' + (55 - A * y).toFixed(1);
+  }
+  $('cl-w').setAttribute('d', d);
+}
+function play(i) {
+  try {
+    ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
+    const o = ctx.createOscillator(), g = ctx.createGain(), dur = +$('cl-d').value / 10, vol = (+$('cl-v').value / 100) * 0.35;
+    o.type = wave; o.frequency.value = N[i][1]; g.gain.setValueAtTime(vol, ctx.currentTime); g.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + dur);
+    o.connect(g); g.connect(ctx.destination); o.start(); o.stop(ctx.currentTime + dur + 0.05);
+  } catch (e) {}
+}
+function ex() {
+  const [nm, f] = N[cur]; draw();
+  $('cl-note').querySelectorAll('[data-n]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.n === cur));
+  $('cl-o').innerHTML = `<b>${nm}</b>: ν = <b>${fmt(f)} Hz</b> → <b>înălțimea</b>. Tăria = amplitudinea (în desen). Durata = cât ține sunetul (${(+$('cl-d').value / 10).toFixed(1).replace('.', ',')} s). <b>Timbrul</b> = forma undei (aceeași notă, alt „glas”).`;
+}
+$('cl-note').querySelectorAll('[data-n]').forEach(b => b.onclick = () => { cur = +b.dataset.n; play(cur); ex(); });
+lab.querySelectorAll('[data-w]').forEach(b => b.onclick = () => { wave = b.dataset.w; lab.querySelectorAll('[data-w]').forEach(x => x.setAttribute('aria-pressed', x === b)); play(cur); ex(); });
+['cl-v', 'cl-d'].forEach(id => $(id).addEventListener('input', ex)); ex();
+const Q = [
+  ['Aceeași notă cântată la vioară și la nai are alt sunet.', 'timbrul', 'Timbrul deosebește sunete de aceeași înălțime, durată și tărie, după sursa sonoră.'],
+  ['Nota Sol e mai înaltă decât nota Fa.', 'înălțimea', 'Înălțimea se leagă de frecvență: Sol 392 Hz > Fa 349,2 Hz.'],
+  ['Un sunet la fortissimo (foarte tare), altul la pianissimo (foarte încet).', 'tăria', 'Tăria se leagă de amplitudine și se măsoară în decibeli.'],
+  ['Un sunet scurt (o optime), altul lung (o doime).', 'durata', 'Durata e timpul de la lovire până la dispariția ultimei vibrații auzite.'],
+  ['Recunoști vocea mamei și o deosebești de a altei femei, deși cântați aceeași notă la fel de tare.', 'timbrul', 'Timbrul diferă de la sursă la sursă.'],
+  ['Notele gamei Do cresc de la 261,6 Hz la 523,2 Hz.', 'înălțimea', 'Frecvența mai mare = sunet mai înalt.']
+];
+const sh = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
+let order = [], qi = 0, ok = 0, miss = false;
+function ask() {
+  if (qi >= order.length) { $('cl-q').textContent = ''; $('cl-b').innerHTML = ''; $('cl-r2').innerHTML = `<span style="color:var(--good)">✔ Gata: ${ok} din ${order.length} din prima încercare.</span> <button id="cl-again">Încă o dată</button>`; $('cl-again').onclick = begin; return; }
+  miss = false; const q = order[qi]; $('cl-q').innerHTML = `<b>${qi + 1}/${order.length}.</b> ${q[0]} Ce calitate a sunetului e în joc?`; $('cl-r2').textContent = '';
+  $('cl-b').innerHTML = ['înălțimea', 'tăria', 'durata', 'timbrul'].map(v => `<button data-v="${v}">${v}</button>`).join('');
+  $('cl-b').querySelectorAll('button').forEach(b => b.onclick = () => {
+    if (b.dataset.v === q[1]) { if (!miss) ok++; $('cl-r2').innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q[2]} <button id="cl-nx">Următoarea ▸</button>`; $('cl-b').innerHTML = ''; $('cl-nx').onclick = () => { qi++; ask(); }; }
+    else { miss = true; b.disabled = true; $('cl-r2').innerHTML = '<span style="color:var(--bad)">✘ Nu. Mai încearcă.</span>'; }
+  });
+}
+function begin() { order = sh(Q); qi = 0; ok = 0; ask(); }
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const j = b.dataset.m === 'joc'; lab.querySelector('[data-k="ex"]').hidden = j; lab.querySelector('[data-k="joc"]').hidden = !j; if (j) begin();
+}));
+}
+</script>

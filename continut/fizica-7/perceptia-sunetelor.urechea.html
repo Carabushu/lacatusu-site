@@ -1,0 +1,44 @@
+<div class="lab" id="lab-urechea">
+<h3>Laborator: urechea, de la pavilion la creier</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="tabs" data-k="chips" style="flex-wrap:wrap"></div>
+<div class="out" aria-live="polite"></div>
+<div data-k="q" hidden></div>
+<p class="src" style="margin-bottom:0">Atinge o parte a urechii, apoi încearcă Provocarea. Detalii în lecția de biologie „Urechea”.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-urechea'), out = lab.querySelector('.out'), chips = lab.querySelector('[data-k="chips"]'), qa = lab.querySelector('[data-k="q"]');
+const I = [["Pavilionul", "urechea externă; adună undele sonore și le îndreaptă spre canalul auditiv."], ["Canalul auditiv extern", "urechea externă; conduce sunetul până la timpan."], ["Timpanul", "membrană subțire, între urechea externă și cea medie; <b>vibrează</b> sub acțiunea undelor sonore."], ["Ciocanul, nicovala, scărița", "urechea medie; trei oscioare care transmit vibrația timpanului spre urechea internă."], ["Trompa lui Eustachio", "urechea medie; leagă urechea de gât și egalizează presiunea de o parte și de alta a timpanului."], ["Cohlea", "urechea internă; aici vibrațiile sunt transformate în impulsuri nervoase (organul Corti)."], ["Nervul auditiv", "duce impulsurile de la cohlee la creier, la aria auditivă din lobul temporal."], ["Canalele semicirculare", "urechea internă; nu ascultă, ci țin echilibrul."]];
+const Q = [["Ce parte a urechii vibrează prima sub acțiunea undelor sonore?", ["cohlea", "timpanul", "scărița", "nervul auditiv"], 1, "Timpanul e membrana care vibrează primul."], ["Care sunt oscioarele urechii medii?", ["ciocan, nicovală, scăriță", "pavilion, timpan, cohlee", "canal, trompă, nerv", "iris, cristalin, retină"], 0, "Ciocanul, nicovala și scărița."], ["Unde se transformă vibrațiile în impulsuri nervoase?", ["în pavilion", "în cohlee", "în timpan", "în trompa lui Eustachio"], 1, "În cohlee (organul Corti)."], ["Ce face trompa lui Eustachio?", ["egalizează presiunea de o parte și de alta a timpanului", "transformă sunetul în impuls nervos", "ține echilibrul", "adună sunetul"], 0, "Leagă urechea medie de gât."], ["Pe ce cale ajunge informația auditivă la creier?", ["prin nervul auditiv", "prin trompa lui Eustachio", "prin pavilion", "prin timpan"], 0, "Nervul auditiv duce impulsurile spre lobul temporal."], ["Care parte a urechii ține echilibrul?", ["timpanul", "canalele semicirculare", "pavilionul", "ciocanul"], 1, "Canalele semicirculare (și vestibulul) țin echilibrul."]];
+let mode = 'ex', sel = -1, order = [], qi = 0, ok = 0, answered = false;
+const sh = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
+function ex() {
+  qa.hidden = false; qa.hidden = true; chips.hidden = false;
+  chips.innerHTML = I.map((p, i) => `<button data-i="${i}" aria-pressed="${sel === i}">${p[0]}</button>`).join('');
+  chips.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { sel = +b.dataset.i; ex(); out.innerHTML = `<b>${I[sel][0]}</b>: ${I[sel][1]}`; });
+}
+function quiz() {
+  chips.hidden = true; qa.hidden = false;
+  if (qi >= order.length) {
+    qa.innerHTML = ''; out.innerHTML = `<span style="color:var(--good)">✔ Gata! ${ok} din ${order.length} din prima încercare.</span> <button data-again>Încă o dată</button>`;
+    out.querySelector('[data-again]').onclick = start; return;
+  }
+  const q = Q[order[qi]]; answered = false; let missed = false;
+  const idx = sh(q[1].map((_, i) => i));
+  qa.innerHTML = `<p><b>${qi + 1}/${order.length}.</b> ${q[0]}</p><div class="tabs" style="flex-wrap:wrap">${idx.map(i => `<button data-o="${i}">${q[1][i]}</button>`).join('')}</div>`;
+  out.textContent = 'Alege răspunsul.';
+  qa.querySelectorAll('[data-o]').forEach(b => b.onclick = () => {
+    if (answered) return;
+    if (+b.dataset.o === q[2]) { answered = true; if (!missed) ok++; b.style.borderColor = 'var(--good)'; out.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q[3]} <button data-next>Următoarea ▸</button>`; out.querySelector('[data-next]').onclick = () => { qi++; quiz(); }; }
+    else { missed = true; b.disabled = true; out.innerHTML = `<span style="color:var(--bad)">✘ Nu. Mai încearcă.</span>`; }
+  });
+}
+function start() { order = sh(Q.map((_, i) => i)).slice(0, 6); qi = 0; ok = 0; quiz(); }
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; if (mode === 'joc') start(); else { qa.hidden = true; out.textContent = 'Atinge un element ca să afli despre el.'; ex(); }
+}));
+out.textContent = 'Atinge un element ca să afli despre el.'; ex();
+}
+</script>

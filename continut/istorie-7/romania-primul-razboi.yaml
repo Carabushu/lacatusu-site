@@ -1,0 +1,135 @@
+slug: romania-primul-razboi
+titlu: "România și Primul Război Mondial"
+eticheta: "Istorie · Unitatea 1 · Studiu de caz 3 din 3"
+intrebare: "De ce a așteptat România doi ani ca să intre în război, și cum a ajuns din înfrângere la Marea Unire?"
+intro: "Neutralitate, alianța cu Antanta, înfrângeri grele, victoriile din vara lui 1917 și întregirea țării în 1918. Parcurge drumul României prin Marele Război, cu bătăliile de la Mărăști, Mărășești și Oituz."
+durata: cam 25 de minute
+descriere: "România în Primul Război Mondial pentru clasa a VII-a: neutralitatea, intrarea în război în 1916, Mărăști, Mărășești, Oituz, regina Maria, Averescu, pacea de la București și Marea Unire din 1918."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Conturul schematic al României cu trei puncte pe arcul Carpaților, unde sunt bătăliile de la Mărăști, Mărășești și Oituz">
+  <path d="M70 220 Q60 160 110 130 Q160 90 230 100 Q310 100 340 150 Q350 200 310 230 Q250 270 200 265 Q140 280 100 270 Q70 260 70 220Z" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="5"/>
+  <path d="M100 160 Q170 130 240 170 Q290 200 280 250" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round"/>
+  <circle cx="255" cy="140" r="9" fill="#ffd166"/><circle cx="285" cy="175" r="9" fill="#ffd166"/><circle cx="275" cy="215" r="9" fill="#ffd166"/>
+  <path d="M155 345 L162 365 L184 368 L168 380 L172 400 L155 390 L138 400 L142 380 L126 368 L148 365Z" fill="#ffd166" transform="translate(50 -50) scale(.8)"/>
+  </svg>
+ghiceste:
+  intrebare: "De ce a ales România neutralitatea în august 1914, deși avea un tratat secret cu Puterile Centrale?"
+  variante: "a) pentru că tratatul nu fusese ratificat de Parlament și opinia publică îl respingea · b) pentru că nu avea armată · c) pentru că Germania i-a cerut asta"
+  raspuns: |
+    **a)** Tratatul din 1883 era **secret** și nu fusese **ratificat de Parlament**; o alianță cu un imperiu care avea în componență mulți români (Austro-Ungaria) ar fi fost condamnată de opinia publică. De aceea, **Consiliul de Coroană de la Sinaia** (august 1914) a hotărât neutralitatea.
+sectiuni:
+- id: neutralitate
+  titlu: "Neutralitatea (1914–1916)"
+  toc: Neutralitatea
+  md: |
+    În **1883**, regele **Carol I** a încheiat în secret un **tratat de alianță cu Puterile Centrale**, de teama expansiunii **Rusiei țariste**. Tratatul avea clauza **casus foederis** (obligația de a ajuta în caz de atac), dar nu a fost **ratificat de Parlament**.
+
+    Când a izbucnit războiul, **Consiliul de Coroană de la Sinaia** a hotărât, în august 1914, ca România să rămână **neutră**. Ambele tabere au început să-i facă **promisiuni și presiuni**, ca să intre de partea lor. România avea și un țel național: **Transilvania**, aflată în Austro-Ungaria.
+
+    :::cards
+    **1914** Consiliul de Coroană: neutralitate
+    **1915–1916** negocieri cu ambele tabere
+    **17 august 1916** convenția politică și militară cu Antanta
+    :::
+- id: razboi
+  titlu: "Intrarea în război și înfrângerile din 1916"
+  toc: 1916
+  md: |
+    Greutățile de pe frontul Antantei au dus la un **ultimatum** către România. Deși armata nu era pregătită, România a semnat în **august 1916** tratatul de alianță și **convenția militară** cu Antanta și a intrat în război (**27/28 august**). La început, armata a avut **victorii tactice în Transilvania**, dar trupe de elită austro-ungare și germane le-au oprit.
+
+    În toamna lui 1916, armata română a suferit **înfrângeri grele**: **trei sferturi din țară** și **capitala** au fost ocupate (**6 decembrie 1916**, București). **Familia regală și guvernul** s-au retras la **Iași**.
+
+    :::sci Ce știu istoricii azi
+    Printre înfrângerile din 1916 a fost și **Turtucaia** (septembrie), cucerită de bulgari și germani, cu mulți soldați români prizonieri. Planul de război (Ipoteza Z) pornise de la ideea de a ataca în Transilvania și a apăra Dunărea cu forțe mici: în practică, frontul a trebuit să fie reorganizat în mers.
+    :::
+
+    :::ordine Drumul României în război
+    intrebare: Pune în ordine cronologică.
+    - Consiliul de Coroană de la Sinaia hotărăște neutralitatea | Prima reacție la izbucnirea războiului. | 1914
+    - România semnează convenția cu Antanta și intră în război | Alături de Antanta, pentru Transilvania. | 1916
+    - Victoriile de la Mărăști, Mărășești și Oituz | Armata reorganizată oprește ofensiva Puterilor Centrale. | 1917
+    - Pacea separată de la București | Impusă după ieșirea Rusiei din război. | 1918
+    :::
+
+    [[lab drum]]
+- id: victorii
+  titlu: "Mărăști, Mărășești, Oituz (1917)"
+  toc: 1917
+  md: |
+    În iarna lui 1916–1917, armata a fost **reorganizată și instruită**, cu un sprijin substanțial din partea **Misiunii Militare Franceze**, condusă de generalul **Henri Berthelot**.
+
+    În **vara anului 1917**, armata română a oprit ofensiva Puterilor Centrale în trei bătălii:
+
+    :::cards
+    **Mărăști** (22 iulie – 1 august) ofensiva Armatei a II-a, condusă de generalul **Alexandru Averescu**, a respins trupele inamice.
+    **Mărășești** (6 august – 3 septembrie) apărarea în fața atacurilor germane; pe aici „nu se trece”. Generalul **Constantin Christescu** a refăcut linia de apărare.
+    **Oituz** (din 8 august) apărarea trecătorilor din Carpați Orientali.
+    :::
+
+    Pe frontul românesc, victoriile au oprit planul Puterilor Centrale de a scoate România din război. Dar **revoluția rusă** din 1917 a slăbit frontul și a oprit ofensiva românească: rușii au ieșit din război, iar România a rămas singură.
+
+    :::rezolvat Exemplu rezolvat: sursele despre Mărăști și Mărășești
+    **Cerința:** Din sursa lui Averescu („Inamicul fuge peste tot [...] Seara, primesc ordinul de la Marele Cartier General că se suspendă operațiunile ofensivei, din cauză că trupele ruse din Bucovina au făcut defecțiuni”) menționează o informație despre bătălia de la Mărăști și o cauză a opririi ofensivei.
+    - **Informație:** inamicul a fugit, abandonând o poziție puternic întărită.
+    - **Cauza opririi:** trupele **ruse** din Bucovina au făcut **defecțiuni**, ceea ce a dus la suspendarea ofensivei românești.
+    :::
+
+    :::randul Rândul tău: victoriile
+    Cum se numește bătălia din vara lui 1917 în care armata română, condusă de Averescu, a trecut la ofensivă? (un singur cuvânt)
+    raspuns: Mărăști
+    indiciu: Începe cu M și e cea mai la nord dintre cele trei.
+    rezolvare: Bătălia de la **Mărăști**.
+    :::
+- id: pace
+  titlu: "Pacea, reintrarea în luptă și Marea Unire (1918)"
+  toc: 1918
+  md: |
+    După ieșirea Rusiei din război (încheierea păcii de la **Brest-Litovsk**, martie 1918) și după **armistițiul de la Focșani** (decembrie 1917), guvernul român a fost forțat să semneze **pacea separată de la București** (**7 mai 1918**). Regele **Ferdinand** a refuzat să o ratifice, iar în noiembrie 1918, după ofensiva Antantei pe toate fronturile, armata română a **reintrat în război** (**10/11 noiembrie**).
+
+    Prăbușirea imperiilor vecine a făcut posibile adunările prin care s-au unit cu România **Basarabia**, **Bucovina** și **Transilvania** (1918): s-a încheiat constituirea **statului național unitar**.
+
+    :::ro Regina Maria, „mama răniților”
+    **Maria** (1875–1938), nepoata reginei Victoria, a fost regină a României din 1914. Era numită „**mama răniților**” și „regina-soldat”: a stat alături de răniți pe frontul din Moldova. A susținut intrarea în război de partea Antantei și, în 1919, a cerut la **Conferința de Pace de la Paris** recunoașterea României Mari. (Atenție: manualul dă anul căsătoriei cu Ferdinand ca 1892; în realitate nunta a fost în **ianuarie 1893**.)
+    :::
+
+    :::cards
+    **Peste 250 000** de civili români au murit din cauza războiului și a tifosului (după manual).
+    **Circa 50 000** de transilvăneni au murit în armata austro-ungară (după manual).
+    :::
+pe_scurt:
+- "**1883**: tratat secret cu Puterile Centrale (**Carol I**), neratificat. **1914**: **neutralitate** (Consiliul de Coroană de la Sinaia)."
+- "**August 1916**: România intră în război de partea **Antantei**; **6 decembrie 1916**: **București** ocupat; guvernul la **Iași**."
+- "**1917**: victoriile de la **Mărăști**, **Mărășești**, **Oituz**; sprijinul **Misiunii Militare Franceze** (**Berthelot**)."
+- "**Mai 1918**: **pacea de la București** (neratificată); **noiembrie 1918**: reintrarea în război."
+- "**1918**: unirea **Basarabiei**, **Bucovinei** și **Transilvaniei** cu România."
+greseli:
+- ["România a intrat în război în 1914, de partea Puterilor Centrale.", "A rămas neutră în 1914 și a intrat în august 1916, de partea Antantei."]
+- ["Bătăliile de la Mărăști, Mărășești și Oituz au avut loc în 1916.", "Au avut loc în vara anului 1917."]
+- ["Regele Ferdinand a ratificat pacea de la București.", "A refuzat s-o ratifice, iar în noiembrie 1918 armata a reintrat în război."]
+glosar:
+- [neutralitate, "starea unui stat care nu ia parte la un război"]
+- [casus foederis, "clauză prin care un stat promite să-și ajute aliatul, dacă e atacat"]
+- [Consiliul de Coroană, "ședință a regelui cu liderii politici pentru decizii de stat"]
+- [ultimatum, "cerere finală, cu amenințare, cu termen scurt"]
+- [pace separată, "pace încheiată de un stat fără aliații lui"]
+- [Marea Unire, "unirea din 1918 a Basarabiei, Bucovinei și Transilvaniei cu România"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 1, studiul de caz „România și Primul Război Mondial”."
+- "[Romanian Campaign (1917)](https://en.wikipedia.org/wiki/Romanian_Campaign_%281917%29) (Wikipedia): Mărăști (22 iulie – 1 august), Mărășești (6 august – 3 septembrie), Oituz (din 8 august), comandanții."
+- "[Ferdinand I of Romania](https://en.wikipedia.org/wiki/Ferdinand_I_of_Romania) (Wikipedia): căsătoria cu Maria, 10 ianuarie 1893; refuzul de a ratifica pacea din 1918."
+linkuri_subsol:
+- [viata-in-transee.html, "Studiu de caz anterior: viața în tranșee"]
+- [tratatele-de-pace.html, "Lecția următoare: Tratatele de pace"]
+intrebari:
+- {id: "h1e-m1", at: neutralitate, sec: neutralitate, t: mcq, q: "Ce a hotărât Consiliul de Coroană de la Sinaia, în august 1914?", o: ["neutralitatea României", "intrarea în război", "alianța cu Germania"], a: 0, e: "Ambele tabere i-au făcut apoi presiuni."}
+- {id: "h1e-m2", at: neutralitate, sec: neutralitate, t: tf, q: "Tratatul din 1883 cu Puterile Centrale fusese ratificat de Parlament.", a: false, e: "Corect: era secret și neratificat."}
+- {id: "h1e-m3", at: razboi, sec: razboi, t: mcq, q: "Unde s-a retras guvernul după ocuparea Bucureștiului?", o: ["la Iași", "la Sibiu", "la Constanța"], a: 0, e: "6 decembrie 1916."}
+- {id: "h1e-m4", at: victorii, sec: victorii, t: mcq, q: "Ce misiune militară a ajutat reorganizarea armatei române?", o: ["Misiunea Militară Franceză", "cea britanică", "cea germană"], a: 0, e: "Condusă de generalul Henri Berthelot."}
+- {id: "h1e-m5", at: pace, sec: pace, t: tf, q: "Regele Ferdinand a refuzat să ratifice pacea de la București.", a: true, e: "Armata a reintrat în război în noiembrie 1918."}
+- {id: "h1e-1", at: final, sec: razboi, t: mcq, q: "În ce lună a anului 1916 a intrat România în război?", o: ["august", "ianuarie", "iunie", "noiembrie"], a: 0, e: "27/28 august 1916."}
+- {id: "h1e-2", at: final, sec: victorii, t: match, q: "Potrivește personalitatea cu fapta ei.", pairs: [["Alexandru Averescu", "a condus Armata a II-a la Mărăști"], ["Henri Berthelot", "a condus Misiunea Militară Franceză"], ["Constantin Christescu", "a refăcut linia de apărare la Mărășești"], ["Regina Maria", "numită „mama răniților”"]], extra: ["Georges Clemenceau"], e: "Clemenceau a fost prim-ministrul Franței."}
+- {id: "h1e-3", at: final, sec: victorii, t: mcq, q: "În ce anotimp al anului 1917 au avut loc bătăliile de la Mărăști, Mărășești și Oituz?", o: ["vara", "iarna", "primăvara", "toamna târziu"], a: 0, e: "Iulie–septembrie 1917."}
+- {id: "h1e-4", at: final, sec: pace, t: mcq, q: "Ce a determinat reintrarea României în război în noiembrie 1918?", o: ["ofensiva Antantei pe toate fronturile", "alianța cu Germania", "ieșirea Rusiei din război", "pacea de la București"], a: 0, e: "După refuzul regelui de a ratifica pacea."}
+- {id: "h1e-5", at: final, sec: pace, t: tf, q: "Basarabia, Bucovina și Transilvania s-au unit cu România în 1918.", a: true, e: "Prin adunări, după destrămarea imperiilor vecine."}
+- {id: "h1e-6", at: final, sec: neutralitate, t: tf, q: "România a rămas neutră în 1914.", a: true, e: "Consiliul de Coroană, Sinaia."}
+- {id: "h1e-7", at: final, sec: razboi, t: mcq, q: "Ce oraș a fost ocupat la 6 decembrie 1916?", o: ["București", "Iași", "Cluj", "Chișinău"], a: 0, e: "Familia regală și guvernul s-au mutat la Iași."}

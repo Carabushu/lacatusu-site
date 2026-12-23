@@ -1,0 +1,46 @@
+<div class="lab" id="lab-grafic">
+<h3>Laborator: trage cu dinamometrul și desenează graficul frecării</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: forța de pornire</button></div>
+<svg viewBox="0 0 400 300" role="img" aria-label="Graficul forței de frecare în funcție de forța de tracțiune; un punct marchează situația curentă"></svg>
+<label style="display:block">Masa corpului: <b data-v="m"></b><input type="range" min="1" max="4" step="1" value="2" data-s="m" style="width:100%"></label>
+<label style="display:block">Forța de tracțiune indicată de dinamometru: <b data-v="F"></b><input type="range" min="0" max="25" step="0.5" value="4" data-s="F" style="width:100%"></label>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Model simplificat, cu valori inventate pentru exemplu: μs = 0,5 (frecare statică), μ = 0,4 (la alunecare), g = 10 N/kg. În realitate valorile depind de suprafețe.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-grafic'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const sm = lab.querySelector('[data-s="m"]'), sF = lab.querySelector('[data-s="F"]');
+const MUS = 0.5, MU = 0.4, X0 = 44, Y0 = 262, SX = 14, SY = 14;
+const f1 = n => String(Math.round(n * 100) / 100).replace('.', ',');
+let mode = 'ex', wins = 0, T = null;
+function draw() {
+  const m = +sm.value, F = +sF.value, N = m * 10, fmax = MUS * N, dyn = MU * N, move = F > fmax, Ff = move ? dyn : F;
+  lab.querySelector('[data-v="m"]').textContent = m + ' kg'; lab.querySelector('[data-v="F"]').textContent = f1(F) + ' N';
+  let g = `<line x1="${X0}" y1="${Y0}" x2="390" y2="${Y0}" stroke="currentColor"/><line x1="${X0}" y1="${Y0}" x2="${X0}" y2="10" stroke="currentColor"/>`;
+  for (let v = 0; v <= 25; v += 5) g += `<text x="${X0 + v * SX}" y="${Y0 + 18}" font-size="16" text-anchor="middle" fill="currentColor">${v}</text>`;
+  for (let v = 0; v <= 16; v += 4) g += `<text x="${X0 - 6}" y="${Y0 - v * SY + 4}" font-size="16" text-anchor="end" fill="currentColor">${v}</text>`;
+  g += `<text x="390" y="${Y0 - 6}" font-size="17" text-anchor="end" fill="currentColor">F tracțiune (N)</text><text x="${X0 + 6}" y="22" font-size="17" fill="currentColor">Ff (N)</text>`;
+  g += `<polyline points="${X0},${Y0} ${X0 + fmax * SX},${Y0 - fmax * SY} ${X0 + fmax * SX},${Y0 - dyn * SY} 390,${Y0 - dyn * SY}" fill="none" stroke="#5a2d91" stroke-width="3"/>`;
+  g += `<circle cx="${X0 + F * SX}" cy="${Y0 - Ff * SY}" r="7" fill="#c1121f"/>`;
+  svg.innerHTML = g;
+  if (mode === 'ex') out.innerHTML = move ? `Corpul se mișcă: frecarea la alunecare Ff = μ · N = <b>${f1(dyn)} N</b>, mai mică decât frecarea statică maximă (${f1(fmax)} N).` : `Corpul rămâne în repaus: frecarea statică este egală cu tracțiunea, Ff = <b>${f1(F)} N</b>. Frecarea statică maximă este <b>${f1(fmax)} N</b>; peste ea corpul pornește.`;
+}
+function ask() {
+  const m = [1, 2, 3, 4, 2][wins % 5]; sm.value = m; sF.value = 0; draw();
+  T = MUS * m * 10;
+  out.innerHTML = `<b>Provocarea ${wins + 1}:</b> corpul are <b>${m} kg</b>. Mărește tracțiunea până pornește. Cât este forța de frecare statică maximă, în N? <input type="text" inputmode="decimal" aria-label="răspuns în newtoni" style="width:5em"> N <button data-ok>Verifică</button><div data-r></div>`;
+  out.querySelector('[data-ok]').onclick = () => {
+    const v = parseFloat(out.querySelector('input').value.replace(',', '.')), r = out.querySelector('[data-r]');
+    if (Math.abs(v - T) < 0.01) { r.innerHTML = `<span style="color:var(--good)">✔ Corect: Ffs max = μs · N = ${f1(T)} N.</span> <button data-n>Alt corp</button>`; r.querySelector('[data-n]').onclick = () => { wins++; ask(); }; }
+    else r.innerHTML = '<span style="color:var(--bad)">✘ Caută pe grafic unde linia urcă și apoi coboară brusc.</span>';
+  };
+}
+[sm, sF].forEach(s => s.addEventListener('input', () => { if (mode === 'ex') draw(); else draw(); }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(y => y.setAttribute('aria-pressed', y === b));
+  mode = b.dataset.m; wins = 0; if (mode === 'joc') ask(); else draw();
+}));
+draw();
+}
+</script>

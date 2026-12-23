@@ -1,0 +1,136 @@
+slug: recapitulare-u1
+titlu: "Recapitulare: Lumea la sfârșitul secolului al XIX-lea și începutul secolului XX"
+eticheta: "Istorie · Unitatea 1 · Recapitulare"
+intrebare: "Poți povesti în cinci minute drumul de la Alianța Celor Trei Împărați la Tratatul de la Versailles?"
+intro: "Aici strângi tot ce ai învățat în unitate: anii importanți, termenii, personalitățile, ce a însemnat războiul pentru România. Apoi vezi cum arată testul de evaluare din manual și exersezi cu testele recapitulative cu notă."
+durata: cam 20 de minute
+descriere: "Recapitulare pentru Unitatea 1 de istorie, clasa a VII-a: cronologie 1873–1920, alianțe, Primul Război Mondial, România în război, tratatele de pace, cum arată testul de evaluare și teste recapitulative cu notă."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O axă a timpului de la 1873 la 1920, cu o stea la început, o cască la mijloc și un document cu sigiliu la final">
+  <path d="M30 200 H370" stroke="#fff" stroke-width="5"/>
+  <g fill="#ffd166"><circle cx="50" cy="200" r="10"/><circle cx="350" cy="200" r="10"/><circle cx="170" cy="200" r="8"/><circle cx="260" cy="200" r="8"/></g>
+  <text x="50" y="240" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">1873</text>
+  <text x="170" y="240" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">1914</text>
+  <text x="260" y="240" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">1918</text>
+  <text x="350" y="275" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">1920</text>
+  <path d="M50 150 L56 134 L72 132 L60 122 L64 106 L50 116 L36 106 L40 122 L28 132 L44 134Z" fill="#fff"/>
+  <path d="M140 160 Q140 115 170 115 Q200 115 200 160Z" fill="#fff"/><path d="M132 160 H208" stroke="#fff" stroke-width="6"/>
+  <path d="M320 170 V125 H380 V170Z" fill="#fff"/><circle cx="350" cy="148" r="10" fill="#ffd166"/>
+  </svg>
+desen_note:
+  "1873": "Alianța Celor Trei Împărați, prima alianță dintre marile puteri."
+  "1914": "Începutul Primului Război Mondial, după asasinatul de la Sarajevo."
+  "1918": "Capitularea Germaniei (11 noiembrie) și Marea Unire."
+  "1920": "Tratatele de la Trianon și Sèvres, ultimele semnate la Paris."
+ghiceste:
+  intrebare: "Care dintre aceste evenimente s-a petrecut **primul**?"
+  variante: "a) Antanta Cordială · b) Tripla Alianță · c) Tratatul de la Versailles"
+  raspuns: |
+    **b) Tripla Alianță (1882).** Apoi Antanta Cordială (1904) și Versailles (1919). Exersează anii pe axa de mai jos.
+sectiuni:
+- id: axa
+  titlu: "Anii de știut"
+  toc: Axa timpului
+  md: |
+    [[lab axa]]
+
+    Trei idei leagă toată unitatea:
+
+    :::chain
+    - **Alianțele** au împărțit Europa în două blocuri militare: **Puterile Centrale** și **Antanta**.
+    - **Asasinatul de la Sarajevo** (1914) a declanșat un război mondial, cu arme noi și milioane de victime.
+    - **Tratatele de pace** (1919–1920) au schimbat harta Europei, dar nu au adus o pace de durată.
+    :::
+- id: notiuni
+  titlu: "Tabelul noțiunilor"
+  toc: Noțiuni
+  md: |
+    | Lecția | Ce trebuie să știi | Termeni și nume |
+    |---|---|---|
+    | [Marile alianțe](marile-aliante.html) | cum s-au format cele două blocuri | **Tripla Alianță (Puterile Centrale)**, **Tripla Înțelegere (Antanta)**, Antanta Cordială, **cursa înarmărilor**; Bismarck, Delcassé |
+    | [Primul Război Mondial](primul-razboi.html) | cauze, pretext, alianțe, fronturi | **Sarajevo**, 28 iunie 1914, **fronturi principale și secundare**, **război de poziții**, **de uzură**, Marna, Verdun, armistițiul; Foch |
+    | [Armamentul și victimele](armament-victime.html) | arme noi, pierderi | **tanc**, **gaze toxice**, **submarin**, avion, Big Bertha, **război submarin fără restricții** |
+    | [Viața în tranșee](viata-in-transee.html) | soldații și frontul de acasă | **tranșee**, **cenzură**, **dezertare**, **frontul de acasă**, **emancipare** |
+    | [România în război](romania-primul-razboi.html) | neutralitate, intrare, Marea Unire | **neutralitate**, **1916**, Mărăști, Mărășești, Oituz; Averescu, Regina Maria |
+    | [Tratatele de pace](tratatele-de-pace.html) | Conferința, tratate, harta nouă | **Versailles**, **Saint-Germain**, **Neuilly**, **Trianon**, **Sèvres**, **Societatea Națiunilor**; Wilson, Clemenceau, Brătianu |
+- id: romania
+  titlu: "România, 1883–1920"
+  toc: România
+  md: |
+    | Anul | Ce s-a întâmplat |
+    |---|---|
+    | 1883 | Tratat secret de alianță cu **Puterile Centrale** (Carol I), neratificat |
+    | 1914 | **3 august**: Consiliul de Coroană hotărăște **neutralitatea** |
+    | 1916 | **august**: alianța cu **Antanta**, intrarea în război; **6 decembrie**: București ocupat, mutarea la **Iași** |
+    | 1917 | **Mărăști**, **Mărășești**, **Oituz**; Misiunea Militară Franceză |
+    | 1918 | **7 mai**: pacea de la București; **10/11 noiembrie**: reintrarea în război; **unirea** Basarabiei, Bucovinei, Transilvaniei |
+    | 1919 | Conferința de Pace: delegația lui **Brătianu**; Regina Maria la Paris |
+- id: testul
+  titlu: "Cum arată testul din manual"
+  toc: Testul
+  md: |
+    Testul „Evaluare 1” din manual are șase subiecte, plus **10 puncte din oficiu**: **I.** două întrebări cu variante de răspuns (despre alianțe); **II.** patru fapte de pus în **ordine cronologică**; **III.** o **hartă mută** a Europei, cu cele două alianțe hașurate în două culori; **IV.** o **sursă** despre Conferința de Pace (atitudinea lui Wilson, Franța, Marea Britanie, Italia); **V.** o **situație-problemă** (cursa înarmărilor a fost consecința alianțelor?); **VI.** un text scurt cu termenii *tranșee, război, femei, fabrici, spitale*. O a doua pagină cere analiza a două afișe din epocă.
+
+    :::rezolvat Exemplu rezolvat: ordinea cronologică (subiectul II)
+    **Cerința:** Ordonează: a) aderarea Italiei la Tripla Alianță; b) aderarea Italiei la Antanta; c) România își declară neutralitatea; d) asasinarea prințului moștenitor al Austro-Ungariei.
+    - a) **1882**, b) **1915**, c) **august 1914**, d) **28 iunie 1914**.
+    - Ordinea: **a → d → c → b**.
+    :::
+
+    :::randul Rândul tău: ordinea
+    Care eveniment e primul în ordine cronologică: **Antanta Cordială (1904)**, **Tripla Alianță (1882)** sau **tratatul de la Versailles (1919)**? (scrie tratatul sau anul)
+    raspuns: 1882 / Tripla Alianță
+    indiciu: E cel mai vechi dintre cele trei.
+    rezolvare: **Tripla Alianță, 1882**.
+    :::
+
+    :::box Exemplu rezolvat: situația-problemă (subiectul V)
+    **Afirmația:** „Cursa înarmărilor a fost o consecință a formării celor două alianțe politico-militare.”
+
+    **Pro:** 1) Alianțele au făcut ca statele să-și întărească armatele, alocând fonduri tot mai mari înarmării. 2) Fiecare bloc se simțea amenințat de celălalt, așa că ambele au produs armament.
+
+    **Contra (nuanțare):** cursa înarmărilor a început și din rivalitățile coloniale și economice, nu doar din alianțe.
+
+    **Concluzie:** în mare parte da: alianțele au accelerat înarmarea, dar nu au fost singura cauză.
+    :::
+
+    :::box Ce spui la sursele din imagini (subiectul VII)
+    La un **afiș** sau o **caricatură** răspunzi la: **ce tip de sursă** e (imagine/caricatură), **când** a fost făcută, **la ce eveniment** se referă, dacă e **veridică** (o caricatură arată opinia autorului, nu reflectă întotdeauna realitatea) și dacă e **suficientă** (nu, fiindcă ai nevoie de mai multe surse).
+    :::
+
+    Când ești gata, exersează cu cele **10 teste cu notă** din [Teste recapitulative](teste-u1.html).
+pe_scurt:
+- "**1873** Alianța Celor Trei Împărați · **1879** Germania + Austro-Ungaria · **1882** **Tripla Alianță** · **1892**–**1904**–**1907** Antanta."
+- "**28 iunie 1914**: Sarajevo; **28 iulie 1914**: Austro-Ungaria declară război Serbiei. **1915** Italia; **1916** România; **1917** SUA."
+- "Arme noi: **tancuri**, **gaze**, **submarine**, **avioane**, **tunuri**; viața în **tranșee**; femeile pe **frontul de acasă**."
+- "**11 noiembrie 1918**: armistițiul. Tratate: **Versailles**, **Saint-Germain**, **Neuilly**, **Trianon**, **Sèvres**."
+- "România: **neutralitate 1914**, **război 1916**, **Mărăști, Mărășești, Oituz 1917**, **Marea Unire 1918**."
+greseli:
+- ["Primul Război Mondial a început în 1939.", "A început în 1914; în 1939 a început al Doilea Război Mondial."]
+- ["România a intrat în război de partea Puterilor Centrale.", "De partea Antantei, în august 1916."]
+- ["Tripla Alianță și Antanta s-au format în același an.", "Tripla Alianță în 1882; Antanta, în etape, între 1892 și 1907."]
+glosar:
+- [Puterile Centrale, "Tripla Alianță: Germania, Austro-Ungaria, Italia"]
+- [Antanta, "Tripla Înțelegere: Franța, Marea Britanie, Imperiul Țarist"]
+- [tranșee, "șanțuri în care se adăposteau soldații"]
+- [armistițiu, "încetarea luptelor înainte de pace"]
+- [Societatea Națiunilor, "organizație pentru păstrarea păcii, creată după război"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 1: cronologiile lecțiilor și testul „Evaluare 1” (structura subiectelor)."
+- "Faptele verificate în afara manualului sunt trecute, cu sursele lor, la fiecare lecție din unitate."
+linkuri_subsol:
+- [tratatele-de-pace.html, "Lecția anterioară: Tratatele de pace"]
+- [teste-u1.html, "Teste recapitulative cu notă"]
+- [viata-cotidiana.html, "Unitatea următoare: Perioada interbelică"]
+intrebari:
+- {id: "h1z-m1", at: axa, sec: axa, t: mcq, q: "Care este ordinea corectă?", o: ["Tripla Alianță → Antanta Cordială → Versailles", "Versailles → Antanta Cordială → Tripla Alianță", "Antanta Cordială → Versailles → Tripla Alianță"], a: 0, e: "1882 → 1904 → 1919."}
+- {id: "h1z-m2", at: notiuni, sec: notiuni, t: match, q: "Potrivește personalitatea cu lecția în care ai întâlnit-o.", pairs: [["Otto von Bismarck", "marile alianțe"], ["Ferdinand Foch", "Primul Război Mondial"], ["Alexandru Averescu", "România în război"], ["Georges Clemenceau", "tratatele de pace"]], e: "Câte o personalitate din fiecare lecție."}
+- {id: "h1z-m3", at: romania, sec: romania, t: tf, q: "România a intrat în război în 1916, de partea Antantei.", a: true, e: "În august 1916."}
+- {id: "h1z-m4", at: testul, sec: testul, t: mcq, q: "Ce cere subiectul III din testul „Evaluare 1”?", o: ["hașurarea pe hartă a celor două alianțe", "o poezie", "un calcul", "o problemă de fizică"], a: 0, e: "Hartă mută a Europei, cu două culori."}
+- {id: "h1z-1", at: final, sec: axa, t: match, q: "Potrivește anul cu evenimentul.", pairs: [["1882", "Tripla Alianță"], ["1907", "formarea Antantei"], ["1914", "începutul războiului"], ["1919", "Tratatul de la Versailles"]], e: "Anii de pe axa unității."}
+- {id: "h1z-2", at: final, sec: notiuni, t: mcq, q: "Ce înseamnă „front”?", o: ["zona în care se luptă două armate", "un tip de armă", "un tratat", "o alianță"], a: 0, e: "Fronturi principale: Vest și Est."}
+- {id: "h1z-3", at: final, sec: romania, t: tf, q: "Bătăliile de la Mărăști, Mărășești și Oituz au avut loc în vara anului 1917.", a: true, e: "Au oprit ofensiva Puterilor Centrale."}
+- {id: "h1z-4", at: final, sec: notiuni, t: mcq, q: "Ce eveniment a fost pretextul izbucnirii războiului?", o: ["asasinatul de la Sarajevo", "invazia Poloniei", "Marea Criză", "Pactul Ribbentrop-Molotov"], a: 0, e: "28 iunie 1914."}
+- {id: "h1z-5", at: final, sec: notiuni, t: tf, q: "Tratatul de la Trianon a fost semnat cu Ungaria.", a: true, e: "4 iunie 1920."}
+- {id: "h1z-6", at: final, sec: romania, t: mcq, q: "Ce hotărâre a luat România în august 1914?", o: ["neutralitatea", "alianța cu Antanta", "alianța cu Germania", "mobilizarea generală"], a: 0, e: "La Consiliul de Coroană de la Sinaia."}
+- {id: "h1z-7", at: final, sec: notiuni, t: mcq, q: "Cine a condus Conferința de Pace de la Paris ca președinte?", o: ["Georges Clemenceau", "Woodrow Wilson", "Otto von Bismarck", "Ferdinand Foch"], a: 0, e: "Prim-ministrul Franței, „Tigrul”."}

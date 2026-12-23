@@ -1,0 +1,137 @@
+slug: ecoul
+titlu: "Propagarea sunetelor. Ecoul"
+eticheta: "Fizică · Unitatea 6 · Lecția 8 din 9"
+intrebare: "Cum „văd” liliecii și delfinii în întuneric, folosind doar sunete?"
+intro: "Strigi spre un munte și, după puțin timp, vocea ta se întoarce. Afli de ce: **reflexia sunetului**. Deosebești **ecoul** de **reverberație** (pragul de **0,1 s**), calculezi distanțe cu ecoul și vezi cum îl folosesc **sonarul**, **ecograful** și **liliecii**."
+durata: cam 30 de minute
+descriere: "Propagarea sunetelor și ecoul pentru clasa a VII-a: reflexia undelor sonore, legile reflexiei, ecou și reverberație, pragul de 0,1 s, distanța minimă pentru ecou, sonar, ecograf, ecolocație."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un om strigă spre un munte; undele sonore pleacă spre munte și se întorc ca ecou">
+  <path d="M230 330 L300 120 L330 170 L360 90 L400 330Z" fill="#fff" opacity=".4"/>
+  <circle cx="60" cy="250" r="16" fill="#fff"/><path d="M60 266 V320 M40 290 H80" stroke="#fff" stroke-width="6"/>
+  <g fill="none" stroke="#ffd166" stroke-width="5" stroke-linecap="round"><path d="M100 220 Q125 250 100 280"/><path d="M135 200 Q170 250 135 300"/></g>
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"><path d="M215 220 Q190 250 215 280"/><path d="M185 200 Q150 250 185 300"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700"><text x="20" y="60" font-size="26">Ecoul</text><text x="100" y="365" font-size="18">t &gt; 0,1 s</text></g>
+  </svg>
+desen_note:
+  "t > 0,1 s": "Dacă sunetul reflectat se întoarce după mai mult de 0,1 s, urechea îl aude separat de sunetul inițial: este ecou."
+ghiceste:
+  intrebare: "Strigi într-o sală goală, mică, și nu auzi un ecou clar, ci „un strigăt care ține mai mult”. De ce?"
+  variante: "a) Pentru că peretele e prea aproape și sunetul reflectat se amestecă cu cel inițial · b) Pentru că sala e prea caldă · c) Pentru că ai strigat prea încet"
+  raspuns: |
+    **a)** Dacă peretele e foarte aproape, sunetul reflectat se întoarce în mai puțin de **0,1 s** și urechea nu-l mai poate separa de sunetul inițial: apare **reverberația**, adică un sunet care „durează” mai mult.
+sectiuni:
+- id: reflexia
+  titlu: "Reflexia sunetului"
+  toc: Reflexia
+  md: |
+    Anul trecut ai învățat că lumina se **reflectă** și se **refractă** la suprafața de separare dintre două medii. Același lucru se întâmplă și cu undele sonore.
+
+    :::box Reflexia undelor
+    **Reflexia** este fenomenul de **întoarcere a undei** în mediul din care a plecat, atunci când întâlnește o suprafață de separare între două medii diferite.
+    **Legile reflexiei:**
+    1. Unda incidentă, **normala** la suprafața de separare, în punctul de incidență, și unda reflectată sunt **în același plan**.
+    2. **Unghiul de incidență este egal cu unghiul de reflexie: i = r.**
+    :::
+
+    [[mini]]
+- id: ecou
+  titlu: "Ecou și reverberație"
+  toc: Ecou
+  md: |
+    Reflexia sunetului se observă în natură ca **ecou** și ca **reverberație**.
+
+    :::cards
+    **Ecoul** sunetul reflectat se aude **separat**, după sunetul inițial. Apare când obstacolul e **departe** (un munte) și intervalul dintre sunete e **mai mare de 0,1 s**. Ecoul se aude mai încet, pentru că o parte din energie e absorbită de obstacol.
+    **Reverberația** apare când obstacolul e **aproape** (o încăpere goală): timpul de întoarcere e **mai mic de 0,1 s**, iar sunetul reflectat nu se mai deosebește de cel inițial; sunetul pare că **durează mai mult**. E rezultatul mai multor reflexii, pe toți pereții.
+    :::
+
+    :::box Reține
+    **Ecou: t > 0,1 s.** **Reverberație: t < 0,1 s.** Ecoul este o singură reflectare; reverberația este suprapunerea mai multor ecouri foarte rapide.
+    :::
+
+    :::rezolvat Exemplu rezolvat: distanța minimă pentru ecou
+    La ce distanță minimă de un perete trebuie să stai ca să auzi ecoul? (c = 340 m/s; urechea separă două sunete dacă între ele trec cel puțin 0,1 s)
+    - Sunetul trebuie să facă drumul dus-întors în cel puțin t = 0,1 s: drumul total = c · t = 340 · 0,1 = **34 m**.
+    - Drumul dus-întors e de două ori distanța: d = 34 / 2 = **17 m**.
+    - Deci ecoul se aude de la **17 m** în sus. Mai aproape, apare reverberația.
+    :::
+
+    :::randul Rândul tău: ecoul unui munte
+    Strigi spre un munte și auzi ecoul după **0,6 s**. La ce distanță, în metri, se află muntele? (c = 340 m/s)
+    raspuns: 102 | m
+    indiciu: Sunetul parcurge distanța de două ori (dus și întors).
+    rezolvare: Drumul dus-întors: 340 · 0,6 = 204 m. Distanța: 204 / 2 = **102 m**.
+    :::
+
+    [[lab perete]]
+
+    [[mini]]
+- id: aplicatii
+  titlu: "Aplicații ale reflexiei: sonar, ecograf, ecolocație"
+  toc: Aplicații
+  md: |
+    **Ecoul ultrasunetelor** se folosește pentru a afla poziția unor obiecte, măsurând **timpul** în care unda reflectată se întoarce la sursă.
+
+    :::cards
+    **Sonarul** pe nave: măsoară adâncimea apei sau găsește o epavă sub apă.
+    **Ecograful** în medicină: scanează țesuturile cu ultrasunete.
+    **Ecolocația** liliacul și delfinul își găsesc hrana și ocolesc obstacolele cu ecou.
+    :::
+
+    :::rezolvat Exemplu rezolvat: adâncimea mării cu sonarul
+    Un sonar trimite un ultrasunet, iar ecoul de pe fund se întoarce după **0,4 s**. Cât este adâncimea, dacă viteza sunetului în apă este **1 500 m/s**?
+    - Drumul dus-întors: s = c · t = 1 500 · 0,4 = **600 m**.
+    - Adâncimea e jumătate din drum: h = 600 / 2 = **300 m**.
+    :::
+
+    :::sortare Cum se numesc aplicațiile?
+    nota: Gândește-te dacă e vorba de un aparat sau de o ființă vie.
+    cutii: aparat făcut de om | animal
+    - sonar | 1 | Aparat pe nave, care măsoară adâncimea cu ultrasunete.
+    - ecograf | 1 | Aparat medical care scanează țesuturile.
+    - liliac | 2 | Folosește ecolocația ca să zboare noaptea și să-și găsească prada.
+    - delfin | 2 | Folosește ecolocația în apă.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Reflexia**: unda se întoarce în mediul din care a plecat; **i = r**; unda incidentă, normala și unda reflectată sunt în **același plan**."
+- "**Ecou**: sunetul reflectat se aude separat, dacă **t > 0,1 s**."
+- "**Reverberația**: obstacol aproape, **t < 0,1 s**, sunet care pare mai lung."
+- "Distanța minimă pentru ecou în aer: **17 m**; la ecou, **d = c · t / 2**."
+- "Aplicații: **sonar**, **ecograf**, **ecolocație** (liliac, delfin)."
+greseli:
+- ["Ecoul se aude oricând sunetul se reflectă.", "Doar dacă sunetul reflectat se întoarce după mai mult de 0,1 s."]
+- ["Distanța până la obstacol e c · t.", "Sunetul face drumul dus-întors: d = c · t / 2."]
+- ["Reverberația apare în spații deschise.", "Apare în încăperi, unde obstacolul e aproape."]
+- ["Unghiul de reflexie e mai mare decât cel de incidență.", "i = r."]
+glosar:
+- [reflexie, "întoarcerea undei în mediul din care provine, la o suprafață de separare"]
+- [ecou, "sunet reflectat care se aude separat, după mai mult de 0,1 s"]
+- [reverberație, "sunet reflectat care se amestecă cu cel inițial, după mai puțin de 0,1 s"]
+- [sonar, "aparat care măsoară distanțe sub apă cu ajutorul ultrasunetelor"]
+- [ecograf, "aparat medical care scanează organismul cu ultrasunete"]
+- [ecolocație, "orientarea unui animal după ecoul sunetelor emise de el"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul VI, lecția „Propagarea sunetelor. Ecoul” (reflexia, legile reflexiei, ecou și reverberație, aplicații) și testul de evaluare (distanța minimă pentru ecou)."
+- "[Echo](https://en.wikipedia.org/wiki/Echo), [Sonar](https://en.wikipedia.org/wiki/Sonar) și [Animal echolocation](https://en.wikipedia.org/wiki/Animal_echolocation) (Wikipedia): ecoul, sonarul, ecolocația liliecilor și a delfinilor."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice; pragul de 0,1 s e valoarea din manual."
+linkuri_subsol:
+- [perceptia-sunetelor.html, "Lecția anterioară: Percepția sunetelor"]
+- [calitatile-sunetului.html, "Lecția următoare: Calitățile sunetului"]
+intrebari:
+- {id: "fye-m1", at: reflexia, sec: reflexia, t: tf, q: "La reflexia undei, unghiul de incidență este egal cu unghiul de reflexie.", a: true, e: "i = r."}
+- {id: "fye-m2", at: reflexia, sec: reflexia, t: mcq, q: "Reflexia este:", o: ["întoarcerea undei în mediul din care a plecat", "trecerea undei în alt mediu", "dispariția undei", "mărirea frecvenței"], a: 0, e: "Fenomenul apare la suprafața de separare dintre două medii."}
+- {id: "fye-m3", at: ecou, sec: ecou, t: mcq, q: "Ecoul se aude când sunetul reflectat se întoarce după:", o: ["mai puțin de 0,1 s", "mai mult de 0,1 s", "exact 1 s", "oricând"], a: 1, e: "t > 0,1 s."}
+- {id: "fye-m4", at: ecou, sec: ecou, t: num, q: "Un ecou se aude după 1 s. La ce distanță e obstacolul, în metri? (c = 340 m/s)", a: 170, e: "d = c · t / 2 = 340 · 1 / 2 = 170 m."}
+- {id: "fye-m5", at: aplicatii, sec: aplicatii, t: mcq, q: "Aparatul care măsoară adâncimea mării cu ultrasunete este:", o: ["termometrul", "sonarul", "barometrul", "dinamometrul"], a: 1, e: "Sonarul."}
+- {id: "fye-m6", at: aplicatii, sec: aplicatii, t: tf, q: "Liliacul se orientează noaptea prin ecolocație.", a: true, e: "Emite ultrasunete și ascultă ecoul."}
+- {id: "fye-1", at: final, sec: ecou, t: tf, q: "Reverberația apare când timpul de întoarcere al sunetului este mai mic de 0,1 s.", a: true, e: "Sunetul reflectat se amestecă cu cel inițial."}
+- {id: "fye-2", at: final, sec: ecou, t: match, q: "Potrivește fenomenul cu condiția lui.", pairs: [["ecou", "t > 0,1 s"], ["reverberație", "t < 0,1 s"], ["distanța minimă pentru ecou în aer", "17 m"]], e: "17 m = 340 · 0,1 / 2."}
+- {id: "fye-3", at: final, sec: ecou, t: num, q: "Care este distanța minimă, în metri, pentru care auzi ecoul în aer? (c = 340 m/s, t = 0,1 s)", a: 17, e: "d = c · t / 2 = 340 · 0,1 / 2 = 17 m."}
+- {id: "fye-4", at: final, sec: ecou, t: mcq, q: "De ce se aude ecoul mai încet decât sunetul inițial?", o: ["o parte din energie e absorbită de obstacol", "sunetul se răcește", "frecvența scade", "viteza crește"], a: 0, e: "Obstacolul absoarbe o parte din energia undei."}
+- {id: "fye-5", at: final, sec: aplicatii, t: num, q: "Ecoul unui sonar se întoarce după 2 s. Viteza sunetului în apă e 1 500 m/s. Care este adâncimea, în metri?", a: 1500, e: "Drumul dus-întors: 1 500 · 2 = 3 000 m; adâncimea: 1 500 m."}
+- {id: "fye-6", at: final, sec: aplicatii, t: tf, q: "Ecograful folosește ultrasunete pentru a scana țesuturile.", a: true, e: "Ecoul ultrasunetelor ajută la determinarea poziției structurilor."}
+- {id: "fye-7", at: final, sec: reflexia, t: tf, q: "Unda incidentă, normala și unda reflectată sunt în același plan.", a: true, e: "Prima lege a reflexiei."}
+- {id: "fye-8", at: final, sec: aplicatii, t: mcq, q: "Care animal folosește ecolocația?", o: ["delfinul", "vaca", "calul", "găina"], a: 0, e: "Delfinii și liliecii."}

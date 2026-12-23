@@ -1,0 +1,53 @@
+<div class="lab" id="lab-viteza">
+<h3>Laborator: energia cinetică a unei mașini</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div data-v="ex"><svg viewBox="0 0 400 230" role="img" aria-label="O mașină cu masă și viteză reglabile; o bară arată energia ei cinetică"><g data-d font-family="Georgia,serif"></g></svg>
+<label style="display:block;font-size:15px">Masa mașinii: <b data-o="m"></b><input type="range" min="500" max="2000" step="100" value="1000" data-g="m" style="width:100%;accent-color:var(--acc)"></label><label style="display:block;font-size:15px">Viteza v: <b data-o="v"></b><input type="range" min="0" max="40" step="1" value="10" data-g="v" style="width:100%;accent-color:var(--acc)"></label>
+<div class="out" aria-live="polite"></div></div>
+<div data-v="joc" style="display:none"><p data-q style="font-weight:700"></p><div data-opts class="tabs" style="flex-direction:column;align-items:stretch"></div><div data-res aria-live="polite"></div></div>
+<p class="src" style="margin-bottom:0">Mașina e doar un exemplu de corp în mișcare. Desen făcut pentru această pagină.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-viteza'), g = lab.querySelector('[data-d]'), out = lab.querySelector('.out');
+const U = {"m": "kg", "v": "m/s"};
+const f = (x, d = 0) => { const s = (+x).toFixed(d).replace('.', ','); const [a, b] = s.split(','); return a.replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0') + (b ? ',' + b : ''); };
+const V = {};
+function draw() {
+  lab.querySelectorAll('[data-g]').forEach(i => { V[i.dataset.g] = +i.value; lab.querySelector('[data-o="' + i.dataset.g + '"]').textContent = f(i.value, i.step && i.step.includes('.') ? 1 : 0) + ' ' + U[i.dataset.g]; });
+  let s = '', o = '';
+  const E = V.m * V.v * V.v / 2, Em = 2000 * 1600 / 2;
+  s += `<line x1="10" y1="120" x2="390" y2="120" stroke="currentColor" stroke-width="3"/>`;
+  const x = 20 + V.v * 4;
+  s += `<rect x="${x}" y="82" width="70" height="30" rx="8" fill="#c1121f"/><circle cx="${x + 15}" cy="116" r="9" fill="#333"/><circle cx="${x + 55}" cy="116" r="9" fill="#333"/>`;
+  s += `<text x="${x + 35}" y="103" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">${f(V.m)} kg</text>`;
+  s += `<text x="20" y="50" font-size="16" font-weight="700" fill="currentColor">v = ${V.v} m/s = ${f(V.v * 3.6, 1)} km/h</text>`;
+  s += `<rect x="20" y="160" width="360" height="26" fill="none" stroke="currentColor"/><rect x="20" y="160" width="${360 * E / Em}" height="26" fill="#c1121f"/>`;
+  s += `<text x="20" y="214" font-size="16" fill="currentColor">energia cinetică: ${f(E / 1000, 1)} kJ</text>`;
+  o = `Ec = m · v² / 2 = <b>${f(E)} J</b>. Dublezi viteza: Ec crește de <b>4 ori</b>; dublezi masa: de <b>2 ori</b>.`;
+  g.innerHTML = s; out.innerHTML = o;
+}
+lab.querySelectorAll('[data-g]').forEach(i => i.addEventListener('input', draw));
+const Q = [["Viteza unui corp se dublează. Energia lui cinetică devine:", ["de 2 ori mai mare", "de 4 ori mai mare", "de 8 ori mai mare", "aceeași"], 1, "Ec depinde de v²: 2² = 4."], ["Masa unui corp se dublează, viteza rămâne la fel. Energia cinetică devine:", ["de 2 ori mai mare", "de 4 ori mai mare", "aceeași", "de 2 ori mai mică"], 0, "Ec este direct proporțională cu masa."], ["O mașină de 1 000 kg merge cu 20 m/s. Energia ei cinetică este:", ["20 000 J", "200 000 J", "400 000 J", "2 000 J"], 1, "Ec = 1 000 · 400 / 2 = 200 000 J."], ["Care are mai multă energie cinetică: un camion de 5 000 kg la 10 m/s sau o mașină de 1 000 kg la 25 m/s?", ["camionul", "mașina", "la fel", "nu se poate ști"], 1, "Camion: 5 000 · 100 / 2 = 250 000 J. Mașina: 1 000 · 625 / 2 = 312 500 J."]];
+let qi = 0, sc = 0;
+function ask() {
+  const q = lab.querySelector('[data-q]'), op = lab.querySelector('[data-opts]'), res = lab.querySelector('[data-res]');
+  if (qi >= Q.length) { q.textContent = 'Gata! Scor: ' + sc + ' din ' + Q.length + '.'; op.innerHTML = ''; res.innerHTML = '<button data-again>Încă o dată</button>'; res.querySelector('button').onclick = () => { qi = 0; sc = 0; ask(); }; return; }
+  const c = Q[qi]; q.textContent = c[0]; res.innerHTML = '';
+  op.innerHTML = c[1].map((t, i) => '<button data-i="' + i + '">' + t + '</button>').join('');
+  op.querySelectorAll('button').forEach(b => b.onclick = () => {
+    const ok = +b.dataset.i === c[2]; if (ok) sc++;
+    op.querySelectorAll('button').forEach(x => x.disabled = true);
+    res.innerHTML = (ok ? '<span style="color:var(--good)">✔ Corect.</span> ' : '<span style="color:var(--bad)">✘ Nu chiar.</span> ') + c[3] + ' <button data-next>Mai departe</button>';
+    res.querySelector('[data-next]').onclick = () => { qi++; ask(); };
+  });
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const j = b.dataset.m === 'joc';
+  lab.querySelector('[data-v="ex"]').style.display = j ? 'none' : ''; lab.querySelector('[data-v="joc"]').style.display = j ? '' : 'none';
+  if (j) { qi = 0; sc = 0; ask(); }
+}));
+draw();
+}
+</script>

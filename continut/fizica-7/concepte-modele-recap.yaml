@@ -1,0 +1,122 @@
+slug: concepte-modele-recap
+titlu: "Recapitulare: Concepte și modele matematice"
+eticheta: "Fizică · Unitatea 1 · Recapitulare"
+intrebare: "Ești gata de testul despre mărimi, experimente, trigonometrie și vectori?"
+intro: "Toată unitatea pe o pagină: mărimile și fenomenele, etapele unui experiment, funcțiile trigonometrice, mărimile scalare și cele vectoriale. La final găsești **10 teste cu notă**, ca la școală."
+durata: cam 20 de minute
+descriere: "Recapitulare pentru unitatea Concepte și modele matematice de studiu în fizică, clasa a VII-a: tabelul noțiunilor, exemplu de test rezolvat, probleme combinate, legătura spre testele recapitulative."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Simbolurile unității: o săgeată vector, un triunghi dreptunghic și formula sin α">
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="200" y="90" font-size="34">Scalar sau vector?</text><text x="290" y="355" font-size="30">sin α</text></g>
+  <path d="M40 200 H190" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M220 200 l-34 -22 v44z" fill="#fff"/>
+  <polygon points="240,330 340,330 340,230" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+  </svg>
+desen_note:
+  "sin α": "Sinusul unui unghi: cateta opusă împărțită la ipotenuză."
+ghiceste:
+  intrebare: "Care dintre aceste afirmații este FALSĂ?"
+  variante: "a) Temperatura este o mărime scalară · b) Forța este o mărime vectorială · c) sin α depinde de lungimea ipotenuzei"
+  raspuns: |
+    **c)** Sinusul depinde **doar de unghi**: în orice triunghi dreptunghic cu același unghi, raportul cateta opusă / ipotenuză este același. Celelalte două afirmații sunt adevărate. Dacă ai ezitat, recitește tabelul de mai jos.
+sectiuni:
+- id: notiuni
+  titlu: "Tot ce trebuie să știi, într-un tabel"
+  toc: Noțiuni
+  md: |
+    | Noțiunea | Ce trebuie să știi | Lecția |
+    |---|---|---|
+    | **Mărime fizică** | simbol, unitate SI, instrument, formulă, orientare (unde contează): m – kg, t – s, F – N (dinamometru), ρ = m / V | [Mărimi și fenomene](marimi-fenomene.html) |
+    | **Fenomen fizic** | mișcarea, încălzirea, dilatarea, electrizarea, reflexia; etapele: identificare, condiții, explicație, mărimea, efecte | [Mărimi și fenomene](marimi-fenomene.html) |
+    | **Experiment** | temă, materiale, teorie și schiță, mod de lucru, tabel de date, rezultat, concluzii, surse de erori; x = x mediu ± Δx mediu | [Experimentul](etapele-experimentului.html) |
+    | **Trigonometrie** | sin = opusă / ipotenuză, cos = alăturată / ipotenuză, tg = opusă / alăturată; (sin α)² + (cos α)² = 1; Pitagora | [Triunghiul dreptunghic](functii-trigonometrice.html) |
+    | **Mărime scalară** | valoare numerică + unitate (masa, timpul, volumul, densitatea, temperatura) | [Scalare](marimi-scalare.html) |
+    | **Mărime vectorială** | punct de aplicație, direcție, sens, mărime (viteza, accelerația, forța); vectori egali și opuși | [Vectoriale](marimi-vectoriale.html) |
+
+    Potrivește noțiunile cu descrierile lor:
+
+    [[lab potriveste]]
+
+    [[mini]]
+- id: test
+  titlu: "Cum arată testul din manual"
+  toc: Testul
+  md: |
+    Testul de evaluare de la sfârșitul unității are **9 întrebări cu alegere** (a, b, c, d), câte **1 punct** fiecare, plus **1 punct din oficiu**. Se cere să recunoști mărimi scalare și vectoriale, să citești caracteristicile unei forțe dintr-un desen și să compari doi vectori. Iată trei întrebări de același tip:
+
+    :::box Exemplu rezolvat: trei întrebări de test
+    **1. O mărime fizică scalară se caracterizează prin:** a) direcție b) sens c) punct de aplicație d) valoare numerică și unitate.
+    → **d)** Mărimile scalare au doar valoare și unitate.
+
+    **2. Forțele F₁ = 10 N spre dreapta și F₂ = 10 N spre stânga, pe aceeași dreaptă, sunt:** a) egale b) opuse c) perpendiculare d) diferite ca mărime.
+    → **b)** Aceeași direcție și mărime, sensuri contrare: vectori opuși.
+
+    **3. Care dintre următoarele este mărime vectorială?** a) masa b) temperatura c) accelerația d) densitatea.
+    → **c)** Accelerația are direcție și sens.
+    :::
+
+    :::rezolvat Exemplu rezolvat: problemă combinată
+    O rampă de **8 m** lungime face cu orizontala un unghi de **30°**. La ce înălțime ajunge capătul ei de sus? Cu ce scară trebuie desenată o săgeată de 4 cm pentru o forță de 20 N?
+    - Rampa este ipotenuza, înălțimea este cateta opusă: **sin 30° = h / 8**.
+    - h = 8 · sin 30° = 8 · 0,5 = **4 m**.
+    - Scara: 20 N pentru 4 cm → 20 / 4 = **5 N pentru 1 cm**.
+    :::
+
+    :::randul Rândul tău: rampa
+    O rampă de **10 m** face cu orizontala un unghi de **30°**. Câți metri înalt este capătul ei de sus?
+    raspuns: 5 | m
+    indiciu: Înălțimea este cateta opusă unghiului; sin 30° = 0,5.
+    rezolvare: h = 10 · sin 30° = 10 · 0,5 = **5 m**.
+    :::
+
+    [[mini]]
+- id: teste
+  titlu: "Testele recapitulative"
+  toc: Teste
+  md: |
+    Ai pregătite **[10 teste recapitulative cu notă](teste-u1.html)**, a câte 10 întrebări, ca la școală:
+
+    :::cards
+    **I. Alegere** 4 întrebări cu 4 variante (0,75 p fiecare)
+    **II. Adevărat / fals** 3 afirmații (0,5 p fiecare)
+    **III. Completare** un text cu spații libere (1,5 p)
+    **IV. Asociere** două coloane de potrivit (1,5 p)
+    **V. Aplicație** o problemă cu calcul (1,5 p)
+    :::
+
+    Primești **1 punct din oficiu**, nota de la 1 la 10 și explicația fiecărui răspuns, cu link la paragraful pe care trebuie să-l recitești.
+
+    [[mini]]
+pe_scurt:
+- "O **mărime fizică** se măsoară; are **simbol, unitate SI, instrument**; **fenomenul** se studiază în etape: identificare, condiții, explicație, mărime, efecte."
+- "**Experimentul**: temă, materiale, teorie și schiță, mod de lucru, **tabel de date**, rezultat, concluzii, **surse de erori**."
+- "**sin α** = opusă / ipotenuză, **cos α** = alăturată / ipotenuză, **tg α** = opusă / alăturată; **(sin α)² + (cos α)² = 1**."
+- "**Mărimile scalare** au doar valoare și unitate; **mărimile vectoriale** (viteza, accelerația, forța) au și **punct de aplicație, direcție, sens**."
+- "Doi **vectori egali**: aceeași orientare și mărime; **vectori opuși**: aceeași direcție și mărime, sensuri contrare."
+greseli:
+- ["Temperatura negativă e vectorială.", "Temperatura e scalară; semnul minus nu e direcție."]
+- ["Sinusul unui unghi crește dacă mărești triunghiul.", "Sinusul depinde doar de unghi."]
+- ["Dilatarea e o mărime fizică.", "Dilatarea e un fenomen; viteza, masa, forța sunt mărimi."]
+glosar:
+- [mărime scalară, "mărime descrisă complet de valoare și unitate"]
+- [mărime vectorială, "mărime care mai are punct de aplicație, direcție și sens"]
+- [formula fundamentală a trigonometriei, "(sin α)² + (cos α)² = 1"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul I „Concepte și modele matematice de studiu în fizică” (Rezumat, Activități de evaluare, Test de evaluare)."
+- "Faptele suplimentare și sursele lor sunt în fiecare lecție a unității."
+linkuri_subsol:
+- [marimi-vectoriale.html, "Lecția anterioară: Mărimi fizice vectoriale"]
+- [teste-u1.html, "Testele recapitulative ale unității"]
+intrebari:
+- {id: "fu6-m1", at: notiuni, sec: notiuni, t: match, q: "Potrivește noțiunea cu descrierea.", pairs: [["mărime scalară", "valoare numerică + unitate"], ["mărime vectorială", "are și direcție și sens"], ["sin α", "cateta opusă / ipotenuza"], ["x mediu ± Δx mediu", "rezultatul unei măsurători"]], e: "Cele patru idei principale ale unității."}
+- {id: "fu6-m2", at: notiuni, sec: notiuni, t: tf, q: "Forța și viteza sunt mărimi vectoriale.", a: true, e: "Împreună cu accelerația, sunt cele trei mărimi vectoriale din clasa a VII-a."}
+- {id: "fu6-m3", at: test, sec: test, t: num, q: "O rampă de 20 m face cu orizontala 30°. Cât este înălțimea capătului de sus, în m?", a: 10, e: "h = 20 · sin 30° = 10 m."}
+- {id: "fu6-m4", at: test, sec: test, t: mcq, q: "Doi vectori de câte 10 N, pe aceeași dreaptă, cu sensuri contrare, sunt:", o: ["egali", "opuși", "perpendiculari", "scalari"], a: 1, e: "Vectori opuși."}
+- {id: "fu6-m5", at: teste, sec: teste, t: tf, q: "Testele recapitulative ale unității dau 1 punct din oficiu, ca la școală.", a: true, e: "9 puncte pentru întrebări și 1 punct din oficiu."}
+- {id: "fu6-1", at: final, sec: notiuni, t: mcq, q: "Care dintre aceste mărimi este vectorială?", o: ["masa", "densitatea", "forța", "volumul"], a: 2, e: "Forța are punct de aplicație, direcție, sens și mărime."}
+- {id: "fu6-2", at: final, sec: notiuni, t: mcq, q: "Cu ce instrument se măsoară forța?", o: ["cântarul", "dinamometrul", "cronometrul", "termometrul"], a: 1, e: "Dinamometrul."}
+- {id: "fu6-3", at: final, sec: notiuni, t: tf, q: "Cos 60° = sin 30°.", a: true, e: "cos x° = sin (90° − x°)."}
+- {id: "fu6-4", at: final, sec: notiuni, t: mcq, q: "Ultima etapă a unui experiment este:", o: ["tema", "tabelul de date", "sursele de erori", "materialele"], a: 2, e: "Sursele de erori încheie referatul."}
+- {id: "fu6-5", at: final, sec: test, t: num, q: "Catetele unui triunghi dreptunghic sunt 6 cm și 8 cm. Cât măsoară ipotenuza, în cm?", a: 10, e: "6² + 8² = 36 + 64 = 100, deci 10 cm."}
+- {id: "fu6-6", at: final, sec: test, t: num, q: "Scara este 5 N pentru 1 cm. Ce lungime are săgeata pentru 45 N, în cm?", a: 9, e: "45 / 5 = 9 cm."}
+- {id: "fu6-7", at: final, sec: notiuni, t: tf, q: "Temperatura de −10 °C este o mărime vectorială.", a: false, e: "Corect: este scalară."}
+- {id: "fu6-8", at: final, sec: notiuni, t: tf, q: "Dilatarea este un fenomen fizic.", a: true, e: "Corpurile își măresc dimensiunile când se încălzesc."}

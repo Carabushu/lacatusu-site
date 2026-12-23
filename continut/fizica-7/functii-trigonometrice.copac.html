@@ -1,0 +1,37 @@
+<div class="lab pasi" id="anim-copac">
+<h3>Animație: înălțimea unui copac din umbra lui</h3>
+<svg viewBox="0 0 400 290" role="img" aria-label="Un băț de 1 m cu umbra de 1,6 m și un copac cu umbra de 8 m; razele Soarelui au aceeași înclinare">
+<g id="cp-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Schemă la scară: 30 px = 1 m. Numerele sunt alese de noi; razele Soarelui se consideră paralele.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('cp-desen'), u = Pasi.unelte(g), Y = 250;
+u.el('line', {x1: 5, y1: Y, x2: 395, y2: Y, stroke: 'currentColor', 'stroke-width': 2});
+u.el('line', {x1: 20, y1: Y, x2: 20, y2: Y - 30, stroke: '#7a5a2b', 'stroke-width': 5, 'stroke-linecap': 'round'});
+u.el('rect', {x: 105, y: Y - 150, width: 10, height: 150, fill: '#7a5a2b'});
+u.el('circle', {cx: 110, cy: Y - 160, r: 34, fill: '#2a8a3e'});
+u.el('line', {x1: 20, y1: Y + 8, x2: 68, y2: Y + 8, stroke: '#0b4f8a', 'stroke-width': 4, 'data-p': 'u1'});
+u.el('text', {x: 44, y: Y + 30, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: '#0b4f8a', 'data-p': 'u1'}, '1,6 m');
+u.el('text', {x: 8, y: Y - 40, 'font-size': 16, 'font-weight': 700, fill: '#7a5a2b', 'data-p': 'u1'}, '1 m');
+u.el('line', {x1: 110, y1: Y + 8, x2: 350, y2: Y + 8, stroke: '#0b4f8a', 'stroke-width': 4, 'data-p': 'u2'});
+u.el('text', {x: 230, y: Y + 30, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: '#0b4f8a', 'data-p': 'u2'}, '8 m');
+u.el('line', {x1: 20, y1: Y - 30, x2: 68, y2: Y, stroke: '#e9a03b', 'stroke-width': 3, 'stroke-dasharray': '6 4', 'data-p': 'r1'});
+u.el('text', {x: 76, y: Y - 6, 'font-size': 20, 'font-weight': 700, fill: '#c1121f', 'data-p': 'r1'}, 'α');
+u.el('line', {x1: 110, y1: Y - 150, x2: 350, y2: Y, stroke: '#e9a03b', 'stroke-width': 3, 'stroke-dasharray': '6 4', 'data-p': 'r2'});
+u.el('text', {x: 325, y: Y - 8, 'font-size': 20, 'font-weight': 700, fill: '#c1121f', 'data-p': 'r2'}, 'α');
+u.el('text', {x: 150, y: 40, 'font-size': 16, 'font-weight': 700, fill: 'currentColor', 'data-p': 'f'}, 'tg α = 1 / 1,6 = 0,625');
+u.el('text', {x: 150, y: 66, 'font-size': 16, 'font-weight': 700, fill: '#2a8a3e', 'data-p': 'h'}, 'h = 8 · 0,625 = 5 m');
+Pasi.porneste(document.getElementById('anim-copac'), {
+  start: {u1: {o: 0}, u2: {o: 0}, r1: {o: 0}, r2: {o: 0}, f: {o: 0}, h: {o: 0}},
+  pasi: [
+    { titlu: 'Bățul și umbra lui', text: 'Un băț de <b>1 m</b>, înfipt vertical, are umbra de <b>1,6 m</b>.', fa: {u1: {o: 1}} },
+    { titlu: 'Raza de Soare', text: 'Raza care trece pe lângă vârful bățului formează cu solul unghiul <b>α</b>. Bățul, umbra și raza alcătuiesc un <b>triunghi dreptunghic</b>.', fa: {r1: {o: 1}} },
+    { titlu: 'Același unghi, copac mare', text: 'Razele Soarelui sunt paralele, deci și pentru copac unghiul este <b>același α</b>. Umbra copacului măsoară <b>8 m</b>.', fa: {u2: {o: 1}, r2: {o: 1, d: 300}} },
+    { titlu: 'Tangenta nu depinde de mărime', text: 'La bastonaș: <b>tg α = 1 / 1,6 = 0,625</b>. Același α dă aceeași tangentă și la copac: <b>h = 8 · 0,625 = 5 m</b>.', fa: {f: {o: 1}, h: {o: 1, d: 500}} },
+  ]
+});
+}
+</script>

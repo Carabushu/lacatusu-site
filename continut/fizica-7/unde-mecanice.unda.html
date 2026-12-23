@@ -1,0 +1,65 @@
+<div class="lab" id="lab-unda">
+<h3>Laborator: o undă prin lanțul de particule</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: ce fel de undă?</button></div>
+<div data-k="ex">
+<div class="tabs"><button data-t="tr" aria-pressed="true">Undă transversală</button><button data-t="lo" aria-pressed="false">Undă longitudinală</button></div>
+<svg viewBox="0 0 400 190" role="img" aria-label="Un șir de particule prin care trece o undă; o particulă roșie arată că fiecare particulă doar oscilează în jurul poziției ei">
+<line x1="10" y1="95" x2="390" y2="95" stroke="currentColor" opacity=".25" stroke-dasharray="4 4"/>
+<g id="un-p"></g>
+<path d="M20 175 H340" stroke="#c1121f" stroke-width="3"/><path d="M332 168 L346 175 L332 182Z" fill="#c1121f"/>
+<text x="352" y="181" font-size="16" fill="#c1121f" font-weight="700">unda</text>
+</svg>
+<label style="display:block">Amplitudinea: <input type="range" id="un-a" min="4" max="30" value="18"></label>
+<label style="display:block">Frecvența: <input type="range" id="un-f" min="3" max="20" value="8"></label>
+<div class="out" aria-live="polite" id="un-out"></div>
+</div>
+<div data-k="joc" hidden><div class="out" id="un-q"></div><div class="tabs" id="un-b" style="flex-wrap:wrap"></div><div class="out" id="un-r" aria-live="polite"></div></div>
+<p class="src" style="margin-bottom:0">Schemă făcută pentru această pagină. Particula roșie rămâne mereu pe loc, în jurul poziției ei: pe tot drumul se transmite doar energia, nu substanța.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-unda'), G = document.getElementById('un-p'), NS = 'http://www.w3.org/2000/svg';
+const N = 36, X0 = i => 14 + i * 10.4, RED = 13;
+let type = 'tr', t = 0, vis = true, last = performance.now();
+const dots = [];
+for (let i = 0; i < N; i++) { const c = document.createElementNS(NS, 'circle'); c.setAttribute('r', i === RED ? 6 : 4.2); c.setAttribute('fill', i === RED ? '#c1121f' : 'var(--acc)'); G.appendChild(c); dots.push(c); }
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const A = () => +document.getElementById('un-a').value, F = () => +document.getElementById('un-f').value / 10;
+function draw() {
+  const a = A(), w = 2 * Math.PI * F(), k = 0.42;
+  dots.forEach((c, i) => {
+    const s = Math.sin(k * i - w * t);
+    if (type === 'tr') { c.setAttribute('cx', X0(i)); c.setAttribute('cy', 95 - a * 2.4 * s * 0.6 * 1); }
+    else { c.setAttribute('cx', X0(i) + a * 0.5 * s); c.setAttribute('cy', 95 + (i % 2 ? 9 : -9) * 0.0 + (i === RED ? 0 : 0)); }
+  });
+}
+function info() {
+  const f = F(), T = 1 / f;
+  document.getElementById('un-out').innerHTML = `Frecvența ν = ${String(f).replace('.', ',')} Hz, deci perioada T = 1 / ν = <b>${String(+(T.toFixed(2))).replace('.', ',')} s</b>. Amplitudinea e deplasarea maximă față de poziția de echilibru. ` + (type === 'tr' ? 'La unda <b>transversală</b> particulele se mișcă <b>perpendicular</b> pe direcția undei.' : 'La unda <b>longitudinală</b> particulele se mișcă <b>pe aceeași direcție</b> cu unda: apar zone dese (compresii) și rare (rarefieri).');
+}
+function loop(now) { const dt = Math.min(0.05, (now - last) / 1000); last = now; if (vis && !reduce) { t += dt; draw(); } requestAnimationFrame(loop); }
+new IntersectionObserver(e => { vis = e[0].isIntersecting; }, {threshold: 0.05}).observe(lab);
+lab.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { type = b.dataset.t; lab.querySelectorAll('[data-t]').forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); info(); });
+['un-a', 'un-f'].forEach(id => document.getElementById(id).addEventListener('input', () => { draw(); info(); }));
+draw(); info(); requestAnimationFrame(loop);
+// Provocare
+const Q = [['Undele sonore din aer', 'lo'], ['Unda care aleargă pe o coardă de chitară ciupită', 'tr'], ['Unda P a unui cutremur', 'lo'], ['Unda S a unui cutremur', 'tr'], ['Unda dintr-un resort lung, împins și tras în lungul lui', 'lo'], ['Unda dintr-o frânghie scuturată în sus și în jos', 'tr']];
+let order = [], qi = 0, ok = 0, miss = false;
+const sh = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
+function ask() {
+  const r = document.getElementById('un-r'), q = document.getElementById('un-q'), b = document.getElementById('un-b');
+  if (qi >= order.length) { q.textContent = ''; b.innerHTML = ''; r.innerHTML = `<span style="color:var(--good)">✔ Gata: ${ok} din ${order.length} din prima încercare.</span> <button id="un-again">Încă o dată</button>`; document.getElementById('un-again').onclick = begin; return; }
+  miss = false; q.innerHTML = `<b>${qi + 1}/${order.length}.</b> ${order[qi][0]}: ce fel de undă mecanică este?`; r.textContent = '';
+  b.innerHTML = '<button data-v="tr">transversală</button><button data-v="lo">longitudinală</button>';
+  b.querySelectorAll('button').forEach(x => x.onclick = () => {
+    if (x.dataset.v === order[qi][1]) { if (!miss) ok++; r.innerHTML = '<span style="color:var(--good)">✔ Corect.</span> ' + (order[qi][1] === 'lo' ? 'Particulele oscilează pe direcția de propagare.' : 'Particulele oscilează perpendicular pe direcția de propagare.') + ' <button id="un-nx">Următoarea ▸</button>'; b.innerHTML = ''; document.getElementById('un-nx').onclick = () => { qi++; ask(); }; }
+    else { miss = true; r.innerHTML = '<span style="color:var(--bad)">✘ Încearcă și cealaltă variantă.</span>'; x.disabled = true; }
+  });
+}
+function begin() { order = sh(Q); qi = 0; ok = 0; ask(); }
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const j = b.dataset.m === 'joc'; lab.querySelector('[data-k="ex"]').hidden = j; lab.querySelector('[data-k="joc"]').hidden = !j; if (j) begin();
+}));
+}
+</script>

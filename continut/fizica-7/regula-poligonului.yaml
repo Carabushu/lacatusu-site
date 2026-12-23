@@ -1,0 +1,105 @@
+slug: regula-poligonului
+titlu: "Extindere: regula poligonului pentru compunerea mai multor vectori"
+eticheta: "Fizică · Unitatea 2 · Lecția 9 din 10"
+intrebare: "Cum compui cinci forțe fără să construiești patru paralelograme?"
+intro: "Când sunt mai multe forțe, e mai simplu să le așezi **una după alta**. Afli **regula poligonului** și două cazuri speciale: forțele pe aceeași dreaptă, în același sens sau în sensuri opuse."
+durata: cam 20 de minute
+descriere: "Regula poligonului la fizică, clasa a VII-a: compunerea mai multor forțe, rezultanta ca latură de închidere, forțe cu aceeași direcție, același sens sau sensuri contrare, rezultanta nulă."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei forțe așezate una după alta și rezultanta care închide poligonul">
+  <g stroke="#fff" stroke-width="6" stroke-linecap="round" fill="#fff">
+  <path d="M70 300 L170 300"/><path d="M200 300 l-30 -14 v28z" stroke-width="2"/>
+  <path d="M170 300 L230 190"/><path d="M240 170 l-28 8 l24 14z" stroke-width="2"/>
+  <path d="M230 190 L320 190"/><path d="M345 190 l-30 -14 v28z" stroke-width="2"/>
+  <path d="M70 300 L332 190" stroke="#e9c46a" stroke-dasharray="4 10"/>
+  </g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-size="24" font-weight="700" text-anchor="middle"><text x="120" y="335">F₁</text><text x="190" y="225">F₂</text><text x="285" y="170">F₃</text><text x="190" y="270" fill="#e9c46a">R</text></g>
+  </svg>
+desen_note:
+  "F₁": "Prima forță: de la ea începe poligonul."
+  "F₂": "A doua forță are originea în vârful lui F₁."
+  "F₃": "A treia forță are originea în vârful lui F₂."
+  "R": "Rezultanta unește originea primei forțe cu vârful ultimei și închide poligonul."
+ghiceste:
+  intrebare: "Cinci forțe acționează într-un punct: 8 N spre Est, 10 N spre Nord, 20 N spre Vest, 6 N spre Sud și 4 N spre Sud. Cât crezi că e rezultanta?"
+  variante: "a) 48 N · b) 12 N · c) 0 N"
+  raspuns: |
+    **b)** Pe direcția Nord–Sud, 10 N spre Nord se anulează cu 6 + 4 = 10 N spre Sud. Pe direcția Est–Vest rămân 20 − 8 = 12 N spre Vest. Rezultanta este **12 N, spre Vest**. Regula poligonului îți arată asta desenând forțele una după alta.
+sectiuni:
+- id: poligon
+  titlu: "Regula poligonului"
+  toc: Regula
+  md: |
+    Rezultanta a două forțe se poate obține și așezând forțele **una după alta**: în vârful primei forțe pui originea celei de-a doua. Rezultatul este același ca la regula paralelogramului. Pentru două forțe, asta este un caz particular al **regulii poligonului**, folosită când compui **mai multe** forțe.
+
+    :::box Regula poligonului
+    Suma vectorială a mai multor vectori așezați unul după altul este vectorul care unește **originea primului** cu **vârful ultimului**, cu sensul spre vârful ultimului.
+    :::
+
+    :::chain
+    - Desenezi prima forță, la scară.
+    - În vârful ei pui originea celei de-a doua; apoi în vârful celei de-a doua originea celei de-a treia și tot așa.
+    - Rezultanta este forța care **închide poligonul**: de la originea primei la vârful ultimei.
+    :::
+
+    Încearcă: adaugă pe rând forțele din problema de la început.
+
+    [[lab poligon]]
+
+    [[mini]]
+- id: cazuri
+  titlu: "Forțe pe aceeași dreaptă"
+  toc: Aceeași dreaptă
+  md: |
+    :::cards
+    **Aceeași direcție, același sens** (de ex. 3 N și 5 N): rezultanta are aceeași direcție și sens, iar mărimea **R = F₁ + F₂** = 8 N.
+    **Aceeași direcție, sensuri contrare** (3 N și 5 N): rezultanta are sensul forței mai mari, iar mărimea **R = |F₁ − F₂|** = 2 N.
+    **Aceeași direcție, același modul, sensuri contrare**: **R = 0**. Corpul nu-și schimbă starea de mișcare: rămâne în repaus sau își păstrează viteza constantă.
+    :::
+
+    :::rezolvat Exemplu rezolvat: cinci forțe
+    Asupra unui punct acționează: F₁ = 8 N spre Est, F₂ = 10 N spre Nord, F₃ = 20 N spre Vest, F₄ = 6 N spre Sud, F₅ = 4 N spre Sud. Află rezultanta.
+    - **Est–Vest**: 8 N spre Est și 20 N spre Vest → 20 − 8 = **12 N spre Vest**.
+    - **Nord–Sud**: 10 N spre Nord și 6 + 4 = 10 N spre Sud → 10 − 10 = **0**.
+    - Rămâne doar componenta Est–Vest: **R = 12 N, spre Vest**.
+    :::
+
+    :::randul Rândul tău: pe aceeași dreaptă
+    Forțele de **15 N** (spre dreapta), **9 N** (spre stânga) și **2 N** (spre stânga) acționează pe aceeași dreaptă asupra unui corp. Cât este rezultanta?
+    raspuns: 4 | N
+    indiciu: Adună separat forțele din fiecare sens, apoi scade.
+    rezolvare: Spre stânga: 9 + 2 = 11 N. R = 15 − 11 = **4 N**, spre dreapta.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Regula poligonului**: forțele se așază **una după alta**; rezultanta unește **originea primei cu vârful ultimei**."
+- "Pentru două forțe pe aceeași dreaptă, același sens: **R = F₁ + F₂**."
+- "Sensuri contrare: **R = |F₁ − F₂|**, cu sensul forței mai mari."
+- "Forțe egale și opuse: **R = 0**; corpul rămâne în repaus sau merge **rectiliniu uniform**."
+greseli:
+- ["Rezultanta este mereu mai mare decât fiecare forță.", "La sensuri contrare, rezultanta e mai mică (poate fi zero)."]
+- ["La regula poligonului desenez forțele din același punct.", "Se așază una după alta: originea fiecăreia în vârful precedentei."]
+glosar:
+- [regula poligonului, "metoda de compunere a mai multor forțe, așezate una după alta"]
+- [rezultantă, "forța care închide poligonul și produce același efect ca sistemul"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul II, lecția „Extindere: regula poligonului pentru compunerea mai multor vectori” și Activitățile de evaluare (problema cu forțele spre Est, Nord, Vest, Sud)."
+- "Desenul și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [compunerea-fortelor.html, "Lecția anterioară: Compunerea forțelor. Regula paralelogramului"]
+- [plan-inclinat.html, "Lecția următoare: Mișcarea pe planul înclinat"]
+intrebari:
+- {id: "fvi-m1", at: poligon, sec: poligon, t: mcq, q: "La regula poligonului, forțele se așază:", o: ["din același punct", "una după alta", "paralel", "perpendicular"], a: 1, e: "Originea fiecăreia în vârful precedentei."}
+- {id: "fvi-m2", at: poligon, sec: poligon, t: tf, q: "Rezultanta unește originea primei forțe cu vârful ultimei.", a: true, e: "Închide poligonul."}
+- {id: "fvi-m3", at: cazuri, sec: cazuri, t: num, q: "Forțele de 3 N și 5 N, același sens și aceeași direcție. Rezultanta (N):", a: 8, e: "3 + 5 = 8 N."}
+- {id: "fvi-m4", at: cazuri, sec: cazuri, t: num, q: "Forțele de 3 N și 5 N, aceeași direcție, sensuri contrare. Rezultanta (N):", a: 2, e: "5 − 3 = 2 N."}
+- {id: "fvi-m5", at: cazuri, sec: cazuri, t: tf, q: "Două forțe cu același modul și sensuri contrare, pe aceeași dreaptă, au rezultanta nulă.", a: true, e: "R = 0."}
+- {id: "fvi-1", at: final, sec: poligon, t: mcq, q: "Regula poligonului se folosește pentru:", o: ["două forțe perpendiculare doar", "mai multe forțe", "doar masa", "doar greutatea"], a: 1, e: "Compunerea mai multor vectori."}
+- {id: "fvi-2", at: final, sec: cazuri, t: num, q: "8 N spre Est, 20 N spre Vest, pe aceeași dreaptă. Rezultanta (N):", a: 12, e: "20 − 8 = 12 N, spre Vest."}
+- {id: "fvi-3", at: final, sec: cazuri, t: mcq, q: "Rezultanta este nulă. Corpul:", o: ["se oprește mereu", "accelerează", "rămâne în repaus sau merge rectiliniu uniform", "se rotește mereu"], a: 2, e: "Își păstrează starea de mișcare."}
+- {id: "fvi-4", at: final, sec: poligon, t: tf, q: "Pentru două forțe, regula poligonului dă aceeași rezultantă ca regula paralelogramului.", a: true, e: "Este un caz particular."}
+- {id: "fvi-5", at: final, sec: cazuri, t: match, q: "Potrivește cazul cu rezultanta.", pairs: [["același sens, 4 N și 6 N", "10 N"], ["sensuri opuse, 4 N și 6 N", "2 N"], ["sensuri opuse, 5 N și 5 N", "0 N"]], e: "Pe aceeași dreaptă."}
+- {id: "fvi-6", at: final, sec: cazuri, t: num, q: "10 N spre Nord, 6 N spre Sud și 4 N spre Sud. Rezultanta (N):", a: 0, e: "10 − 10 = 0."}
+- {id: "fvi-7", at: final, sec: poligon, t: tf, q: "Dacă poligonul forțelor se închide singur (ultima forță se termină în originea primei), rezultanta este zero.", a: true, e: "Echilibru."}
+- {id: "fvi-8", at: final, sec: cazuri, t: mcq, q: "Rezultanta a două forțe pe aceeași dreaptă, în sensuri contrare, are sensul:", o: ["forței mai mici", "forței mai mari", "perpendicular", "niciunul"], a: 1, e: "Al forței mai mari."}

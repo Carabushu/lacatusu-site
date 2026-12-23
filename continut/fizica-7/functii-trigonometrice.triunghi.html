@@ -1,0 +1,51 @@
+<div class="lab" id="lab-tri">
+<h3>Laborator: sin, cos și tg depind doar de unghi</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: află cateta</button></div>
+<svg viewBox="0 0 400 300" role="img" aria-label="Un triunghi dreptunghic cu unghiul α, cateta opusă, cateta alăturată și ipotenuza"></svg>
+<div class="ctrl" data-k="sl" style="display:grid;gap:8px"><label>Unghiul α: <b data-v="a"></b>° <input type="range" min="10" max="80" value="30" data-s="a" style="width:100%"></label><label>Ipotenuza: <b data-v="h"></b> cm <input type="range" min="4" max="12" value="8" data-s="h" style="width:100%"></label></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Desenul e la scară (20 px = 1 cm). Mișcă ipotenuza: laturile se schimbă, dar sin, cos și tg rămân aceleași.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-tri'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), sl = lab.querySelector('[data-k="sl"]');
+const f = (x, n) => x.toFixed(n).replace('.', ','), rad = d => d * Math.PI / 180;
+let mode = 'ex', a = 30, h = 8, q = null;
+function tri(a, h, lab2) {
+  const S = 20, w = h * Math.cos(rad(a)) * S, hh = h * Math.sin(rad(a)) * S, x0 = 40, y0 = 270;
+  const A = [x0, y0], B = [x0 + w, y0], C = [x0 + w, y0 - hh];
+  let s = `<polygon points="${A} ${B} ${C}" fill="#b794e633" stroke="#5a2d91" stroke-width="3"/>`;
+  s += `<path d="M${B[0] - 14} ${B[1]} v-14 h14" fill="none" stroke="#5a2d91" stroke-width="2"/>`;
+  s += `<path d="M${x0 + 38} ${y0} A38 38 0 0 0 ${x0 + 38 * Math.cos(rad(a))} ${y0 - 38 * Math.sin(rad(a))}" fill="none" stroke="#c1121f" stroke-width="3"/><text x="${x0 + 46}" y="${y0 - 8}" font-size="18" font-weight="700" fill="#c1121f">α</text>`;
+  s += `<text x="${(A[0] + B[0]) / 2}" y="${y0 + 22}" text-anchor="middle" font-size="16" fill="#2a8a3e" font-weight="700">cateta alăturată</text>`;
+  s += `<text x="${B[0] + 6}" y="${(B[1] + C[1]) / 2}" font-size="16" fill="#d4730a" font-weight="700">${lab2 || 'cateta opusă'}</text>`;
+  s += `<text x="${(A[0] + C[0]) / 2 - 8}" y="${(A[1] + C[1]) / 2 - 8}" text-anchor="end" font-size="16" fill="#5a2d91" font-weight="700">ipotenuza</text>`;
+  svg.innerHTML = s;
+}
+function ex() {
+  tri(a, h);
+  const s = Math.sin(rad(a)), c = Math.cos(rad(a)), t = Math.tan(rad(a));
+  out.innerHTML = `α = ${a}°, ipotenuza = ${h} cm → cateta opusă = ${f(h * s, 2)} cm, cateta alăturată = ${f(h * c, 2)} cm<br><b>sin α = ${f(s, 3)}</b> · <b>cos α = ${f(c, 3)}</b> · <b>tg α = ${f(t, 3)}</b><br><span style="color:var(--mute)">(sin α)² + (cos α)² = ${f(s * s + c * c, 3)}</span>`;
+}
+function newQ() {
+  const A = [20, 30, 37, 45, 53, 60], H = [10, 20, 50], aa = A[Math.floor(Math.random() * A.length)], hh = H[Math.floor(Math.random() * H.length)];
+  const s = Math.sin(rad(aa)), c = Math.cos(rad(aa));
+  const ans = Math.round(hh * s * 10) / 10; q = f(ans, 1);
+  const opts = [...new Set([f(ans, 1), f(Math.round(hh * c * 10) / 10, 1), f(Math.round(hh / s * 10) / 10, 1), f(Math.round(hh * (1 - s) * 10) / 10, 1)])].sort(() => Math.random() - .5);
+  tri(aa, 8, 'cateta opusă = ?');
+  out.innerHTML = `Ipotenuza are <b>${hh} cm</b> și α = <b>${aa}°</b> (sin α = ${f(s, 3)}, cos α = ${f(c, 3)}). Cât măsoară <b>cateta opusă</b>? (Desenul nu e la scară.)<div class="tabs">${opts.map(o => `<button data-o="${o}">${o} cm</button>`).join('')}</div><div class="r"></div>`;
+  out.querySelectorAll('[data-o]').forEach(b => b.onclick = () => {
+    const ok = b.dataset.o === q;
+    out.querySelector('.r').innerHTML = ok ? `<span style="color:var(--good)">✔ Corect! cateta opusă = ipotenuza · sin α = ${hh} · ${f(s, 3)} ≈ ${q} cm.</span> <button data-n>Altă problemă</button>` : `<span style="color:var(--bad)">✘ Încearcă din nou: sin α = cateta opusă / ipotenuza.</span>`;
+    const n = out.querySelector('[data-n]'); if (n) n.onclick = newQ;
+  });
+}
+sl.querySelectorAll('[data-s]').forEach(i => i.addEventListener('input', () => { a = +sl.querySelector('[data-s="a"]').value; h = +sl.querySelector('[data-s="h"]').value; sl.querySelector('[data-v="a"]').textContent = a; sl.querySelector('[data-v="h"]').textContent = h; if (mode === 'ex') ex(); }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; sl.style.display = mode === 'ex' ? 'grid' : 'none';
+  if (mode === 'joc') newQ(); else ex();
+}));
+sl.querySelector('[data-v="a"]').textContent = a; sl.querySelector('[data-v="h"]').textContent = h; ex();
+}
+</script>

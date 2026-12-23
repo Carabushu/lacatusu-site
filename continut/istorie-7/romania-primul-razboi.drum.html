@@ -1,0 +1,24 @@
+<div class="lab pasi" id="anim-ro-drum">
+<h3>Animație: drumul României prin Marele Război</h3>
+<svg viewBox="0 0 400 364" role="img" aria-label="Șapte casete care apar pe rând, de la tratatul secret din 1883 până la întregirea din 1918">
+<g font-family="Georgia,serif"><g data-p="b0"><rect x="6" y="10" width="388" height="42" rx="10" fill="#5b4636"/><text x="18" y="37" font-size="17" font-weight="700" fill="#fff">1883</text><text x="86" y="37" font-size="16" fill="#fff">tratat secret cu Puterile Centrale</text></g><g data-p="b1"><rect x="6" y="60" width="388" height="42" rx="10" fill="#5b4636"/><text x="18" y="87" font-size="17" font-weight="700" fill="#fff">1914</text><text x="86" y="87" font-size="16" fill="#fff">neutralitate</text></g><g data-p="b2"><rect x="6" y="110" width="388" height="42" rx="10" fill="#b4530a"/><text x="18" y="137" font-size="17" font-weight="700" fill="#fff">1916</text><text x="86" y="137" font-size="16" fill="#fff">intră în război, alături de Antanta</text></g><g data-p="b3"><rect x="6" y="160" width="388" height="42" rx="10" fill="#a4161a"/><text x="18" y="187" font-size="17" font-weight="700" fill="#fff">1916</text><text x="86" y="187" font-size="16" fill="#fff">București ocupat, guvernul la Iași</text></g><g data-p="b4"><rect x="6" y="210" width="388" height="42" rx="10" fill="#0b4f8a"/><text x="18" y="237" font-size="17" font-weight="700" fill="#fff">1917</text><text x="86" y="237" font-size="16" fill="#fff">Mărăști, Mărășești, Oituz</text></g><g data-p="b5"><rect x="6" y="260" width="388" height="42" rx="10" fill="#a4161a"/><text x="18" y="287" font-size="17" font-weight="700" fill="#fff">1918</text><text x="86" y="287" font-size="16" fill="#fff">pacea de la București, apoi reintrarea</text></g><g data-p="b6"><rect x="6" y="310" width="388" height="42" rx="10" fill="#0b4f8a"/><text x="18" y="337" font-size="17" font-weight="700" fill="#fff">1918</text><text x="86" y="337" font-size="16" fill="#fff">Basarabia, Bucovina, Transilvania</text></g></g>
+</svg>
+<p class="src" style="margin-bottom:0">Schemă simplificată, cu datele de la lecție.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+Pasi.porneste(document.getElementById('anim-ro-drum'), {
+  start: {b0: {o: .18}, b1: {o: .18}, b2: {o: .18}, b3: {o: .18}, b4: {o: .18}, b5: {o: .18}, b6: {o: .18}},
+  pasi: [
+    { titlu: "1883", text: "Regele Carol I semnează în secret un tratat de alianță cu Austro-Ungaria (și Germania). Nu a fost ratificat de Parlament, de teama opiniei publice.", fa: {b0: {o: 1}} },
+    { titlu: "1914 – neutralitatea", text: "Consiliul de Coroană de la Sinaia (3 august) hotărăște ca România să rămână neutră. Ambele tabere îi fac promisiuni.", fa: {b1: {o: 1}} },
+    { titlu: "August 1916", text: "România semnează tratatul și convenția militară cu Antanta (17 august) și intră în război (27/28 august), pentru Transilvania.", fa: {b2: {o: 1}} },
+    { titlu: "Decembrie 1916", text: "Înfrângeri grele: trei sferturi din țară și capitala sunt ocupate (6 decembrie). Familia regală și guvernul se mută la Iași.", fa: {b3: {o: 1}} },
+    { titlu: "Vara 1917", text: "Armata reorganizată, cu ajutorul Misiunii Militare Franceze (gen. Berthelot), oprește ofensiva Puterilor Centrale.", fa: {b4: {o: 1}} },
+    { titlu: "1918", text: "După ieșirea Rusiei din război, România semnează o pace separată (mai). Regele Ferdinand refuză s-o ratifice, iar la 10/11 noiembrie armata reintră în luptă.", fa: {b5: {o: 1}} },
+    { titlu: "1918 – Marea Unire", text: "Destrămarea imperiilor vecine face posibile adunările prin care cele trei provincii se unesc cu România.", fa: {b6: {o: 1}} }
+  ]
+});
+}
+</script>

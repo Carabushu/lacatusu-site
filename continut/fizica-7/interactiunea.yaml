@@ -1,0 +1,162 @@
+slug: interactiunea
+titlu: "Interacțiunea. Efectele interacțiunii"
+eticheta: "Fizică · Unitatea 2 · Lecția 1 din 10"
+intrebare: "De ce te atrage Pământul chiar și când nu-l atingi?"
+intro: "Două corpuri nu se „împing” niciodată într-un singur sens: ele **interacționează**. Afli ce este o **interacțiune**, cum poate fi **prin contact** sau **la distanță** și ce efecte are: **statice** (deformări) și **dinamice** (schimbarea mișcării)."
+durata: cam 20 de minute
+descriere: "Interacțiunea și efectele ei la fizică, clasa a VII-a: interacțiune prin contact și la distanță, câmp gravitațional, magnetic și electric, efecte statice și dinamice, deformare elastică și plastică, diagrama obiect-interacțiuni."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Două corpuri care se atrag și se resping reciproc, cu două săgeți opuse">
+  <g stroke="#fff" stroke-width="6" stroke-linecap="round" fill="#fff">
+  <circle cx="110" cy="200" r="55" fill="none"/><circle cx="290" cy="200" r="55" fill="none"/>
+  <path d="M170 180 H230"/><path d="M230 180 l-18 -11 v22z" stroke-width="2"/>
+  <path d="M230 222 H170"/><path d="M170 222 l18 -11 v22z" stroke-width="2"/>
+  </g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-size="24" font-weight="700" text-anchor="middle"><text x="110" y="208">A</text><text x="290" y="208">B</text><text x="200" y="330">interacțiune</text></g>
+  </svg>
+desen_note:
+  "interacțiune": "Interacțiunea este acțiunea reciprocă dintre două corpuri: A acționează asupra lui B, iar B acționează asupra lui A."
+ghiceste:
+  intrebare: "Împingi un perete cu mâna. Ce se întâmplă?"
+  variante: "a) Numai mâna acționează asupra peretelui · b) Mâna acționează asupra peretelui, iar peretele acționează asupra mâinii · c) Peretele nu face nimic, pentru că nu se mișcă"
+  raspuns: |
+    **b)** Interacțiunea este **reciprocă**: dacă mâna acționează asupra peretelui, peretele acționează asupra mâinii. De aceea simți peretele și te poți sprijini de el. Peretele nu se mișcă pentru că e prea greu de urnit, nu pentru că „nu face nimic”.
+sectiuni:
+- id: interactiune
+  titlu: "Ce este interacțiunea"
+  toc: Interacțiunea
+  md: |
+    Când sportivul sare cu prăjina, el apasă pe prăjină și o îndoaie, iar prăjina îl aruncă în sus. Fiecare corp acționează asupra celuilalt.
+
+    :::box Definiție
+    **Interacțiunea** este **acțiunea reciprocă** dintre două corpuri.
+    :::
+
+    Interacțiunea se poate realiza în două feluri:
+
+    :::cards
+    **Prin contact** corpurile se ating direct: piciorul și mingea, mâna și peretele, roata și drumul.
+    **La distanță** corpurile nu se ating și acționează unul asupra altuia prin intermediul unui **câmp**: tinerii care sar în apă sunt atrași de Pământ chiar înainte să atingă apa.
+    :::
+
+    [[mini]]
+- id: campuri
+  titlu: "Interacțiuni la distanță: câmpurile"
+  toc: Câmpuri
+  md: |
+    Interacțiunile la distanță se fac prin câmpuri. Cunoști trei:
+
+    :::cards
+    **Câmpul gravitațional** al Pământului: te atrage spre centrul lui. Datorită lui cade orice obiect scăpat din mână.
+    **Câmpul magnetic**: un magnet atrage un cui sau alt magnet fără să-l atingă.
+    **Câmpul electric**: un balon frecat de păr atrage bucățele de hârtie, chiar de la câțiva milimetri (electrizare prin influență, din clasa a VI-a).
+    :::
+
+    :::sortare Contact sau la distanță?
+    nota: Gândește-te dacă cele două corpuri se ating sau nu.
+    cutii: prin contact | la distanță, prin câmp
+    - piciorul și mingea | 1 | Se ating în momentul loviturii.
+    - mâna și peretele | 1 | Palma atinge peretele.
+    - roata bicicletei și șoseaua | 1 | Cauciucul atinge asfaltul.
+    - Pământul și Luna | 2 | Se atrag prin câmp gravitațional, de la sute de mii de kilometri.
+    - magnetul și cuiul | 2 | Cuiul este atras fără contact, prin câmp magnetic.
+    - balonul frecat și hârtia | 2 | Hârtia este atrasă prin câmp electric.
+    - săritorul în apă și Pământul | 2 | Pământul îl atrage prin câmp gravitațional.
+    - tacul și bila de snooker | 1 | Tacul lovește bila: contact.
+    :::
+
+    [[lab situatii]]
+
+    [[mini]]
+- id: efecte
+  titlu: "Efectele interacțiunii"
+  toc: Efecte
+  md: |
+    Ce se vede când două corpuri interacționează? Fenomenele care apar se numesc **efectele interacțiunii**:
+
+    :::cards
+    **Efecte dinamice** corpul își **schimbă starea de mișcare**: viteza crește sau scade, sau se schimbă traiectoria (bilele de snooker după lovitură). Ele apar împreună cu o **accelerație**.
+    **Efecte statice** corpul se **deformează**. Deformarea este **elastică** dacă, după încetarea interacțiunii, corpul revine la forma inițială (resortul, mingea de tenis), și **plastică** dacă nu mai revine (plastilina, o tablă lovită).
+    :::
+
+    :::chain
+    - Două corpuri interacționează.
+    - Apar **efecte dinamice** (se schimbă mișcarea) și/sau **efecte statice** (apar deformări).
+    - Deformarea este **elastică** (corpul revine) sau **plastică** (corpul rămâne deformat).
+    :::
+
+    Poți avea ambele efecte deodată: mingea lovită se deformează puțin (efect static) și pornește (efect dinamic).
+
+    :::ro Perfectul 10 pe paralele
+    La Jocurile Olimpice de la Montreal, pe **18 iulie 1976**, gimnasta **Nadia Comăneci** a primit prima notă **10,00** din istoria gimnasticii olimpice, la **paralele asimetrice**. Tabela de marcaj avea loc pentru trei cifre, deci a afișat **1,00**. Fiecare mișcare e o interacțiune prin contact: mâinile ei apasă pe bară, bara se îndoaie ușor (efect static, elastic) și o aruncă în sus (efect dinamic).
+    :::
+
+    [[mini]]
+- id: diagrama
+  titlu: "Diagrama obiect-interacțiuni"
+  toc: Diagrama
+  md: |
+    Ca să nu uiți nicio interacțiune, folosești o **diagramă obiect-interacțiuni**, în trei etape:
+
+    :::chain
+    - Desenezi corpurile sistemului, cu **corpul studiat în centru**.
+    - Unești corpul studiat cu fiecare corp cu care interacționează: **linie continuă** pentru contact, **linie punctată** pentru interacțiune la distanță.
+    - Scrii concluziile: cu cine interacționează corpul și cum.
+    :::
+
+    :::rezolvat Exemplu rezolvat: ghiozdanul pe scaun
+    Un ghiozdan stă pe un scaun și îl ții cu mâna de curea. Realizează diagrama obiect-interacțiuni pentru **ghiozdan**.
+    - Corpuri: ghiozdanul (în centru), scaunul, mâna ta, planeta Pământ.
+    - Ghiozdan – scaun: ating, **linie continuă**. Ghiozdan – mână: contact, **linie continuă**.
+    - Ghiozdan – Pământ: nu se ating, **linie punctată** (câmp gravitațional).
+    - Concluzie: ghiozdanul are **2 interacțiuni de contact** (scaun, mână) și **1 interacțiune la distanță** (Pământ).
+    :::
+
+    :::randul Rândul tău: lampa din tavan
+    O lampă atârnă de un cablu fixat în tavan. Câte interacțiuni la distanță are lampa?
+    raspuns: 1
+    indiciu: Contactul este doar cu cablul. Ce corp o mai atrage fără să o atingă?
+    rezolvare: Lampa interacționează prin contact cu cablul, iar la distanță doar cu **Pământul** (câmp gravitațional): **1** interacțiune la distanță.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Interacțiunea** este acțiunea reciprocă dintre două corpuri."
+- "Poate fi **prin contact** sau **la distanță**, prin câmpuri (**gravitațional, magnetic, electric**)."
+- "**Efectele dinamice** schimbă starea de mișcare (viteza, traiectoria)."
+- "**Efectele statice** sunt deformările: **elastică** (revine) sau **plastică** (nu revine)."
+- "Diagrama obiect-interacțiuni: **linie continuă** pentru contact, **linie punctată** pentru distanță."
+greseli:
+- ["Peretele nu acționează asupra mâinii, pentru că nu se mișcă.", "Interacțiunea este reciprocă: peretele acționează asupra mâinii exact așa cum mâna acționează asupra peretelui."]
+- ["Interacțiunea are loc doar când corpurile se ating.", "Există și interacțiuni la distanță, prin câmpuri (gravitațional, magnetic, electric)."]
+- ["Dacă un corp se deformează, nu s-a schimbat nimic.", "Deformarea este un efect static al interacțiunii."]
+- ["Orice deformare este elastică.", "Elastică e doar deformarea în care corpul revine la forma inițială; altfel e plastică."]
+glosar:
+- [interacțiune, "acțiunea reciprocă dintre două corpuri"]
+- [câmp, "„mediul” prin care corpurile interacționează la distanță: gravitațional, magnetic sau electric"]
+- [efect dinamic, "schimbarea stării de mișcare a unui corp (a vitezei sau a traiectoriei)"]
+- [efect static, "deformarea unui corp"]
+- [deformare elastică, "deformare după care corpul revine la forma inițială"]
+- [deformare plastică, "deformare după care corpul rămâne deformat"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul II, lecția „Interacțiunea. Efectele interacțiunii” (definiții, tipuri de interacțiuni, diagrama obiect-interacțiuni)."
+- "[Perfect 10 (gymnastics)](https://en.wikipedia.org/wiki/Perfect_10_(gymnastics)) (Wikipedia): prima notă 10,00 olimpică, 18 iulie 1976, paralele asimetrice, scorul afișat 1,00."
+- "Desenul și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [forta-interactiune.html, "Lecția următoare: Forța, măsură a interacțiunii"]
+intrebari:
+- {id: "fva-m1", at: interactiune, sec: interactiune, t: tf, q: "Dacă o mână acționează asupra unui perete, și peretele acționează asupra mâinii.", a: true, e: "Interacțiunea este acțiune reciprocă între două corpuri."}
+- {id: "fva-m2", at: interactiune, sec: interactiune, t: mcq, q: "Interacțiunea dintre piciorul unui fotbalist și minge este:", o: ["la distanță", "prin contact", "gravitațională", "magnetică"], a: 1, e: "Piciorul și mingea se ating."}
+- {id: "fva-m3", at: campuri, sec: campuri, t: mcq, q: "Un magnet atrage un cui de la 2 cm. Interacțiunea se realizează prin:", o: ["câmp magnetic", "câmp gravitațional", "contact", "frecare"], a: 0, e: "Magnetul interacționează la distanță prin câmpul magnetic."}
+- {id: "fva-m4", at: campuri, sec: campuri, t: match, q: "Potrivește câmpul cu exemplul.", pairs: [["gravitațional", "căderea unui măr"], ["magnetic", "magnet și cui"], ["electric", "balon frecat și hârtie"]], e: "Fiecare câmp produce interacțiuni la distanță."}
+- {id: "fva-m5", at: efecte, sec: efecte, t: tf, q: "Plastilina strivită care rămâne turtită s-a deformat plastic.", a: true, e: "Nu a revenit la forma inițială: deformare plastică."}
+- {id: "fva-m6", at: efecte, sec: efecte, t: mcq, q: "Efectul dinamic al interacțiunii este:", o: ["deformarea corpului", "schimbarea stării de mișcare", "schimbarea culorii", "încălzirea corpului"], a: 1, e: "Efectele dinamice schimbă viteza sau traiectoria."}
+- {id: "fva-m7", at: diagrama, sec: diagrama, t: mcq, q: "În diagrama obiect-interacțiuni, interacțiunea la distanță se reprezintă printr-o:", o: ["linie continuă", "linie punctată", "săgeată dublă", "linie ondulată"], a: 1, e: "Contactul: linie continuă; la distanță: linie punctată."}
+- {id: "fva-1", at: final, sec: interactiune, t: mcq, q: "Interacțiunea este:", o: ["acțiunea unui corp asupra altuia", "acțiunea reciprocă dintre două corpuri", "mișcarea unui corp", "o deformare"], a: 1, e: "Definiția din manual."}
+- {id: "fva-2", at: final, sec: campuri, t: tf, q: "Interacțiunea dintre Pământ și un corp aflat în aer este o interacțiune prin contact.", a: false, e: "Este la distanță, prin câmp gravitațional."}
+- {id: "fva-3", at: final, sec: efecte, t: mcq, q: "O minge de tenis lovită cu racheta pornește cu viteză mare și se deformează puțin, apoi revine. Efectele sunt:", o: ["numai statice", "numai dinamice", "dinamic (viteza) și static elastic", "dinamic și static plastic"], a: 2, e: "Viteza se schimbă (dinamic); deformarea e elastică, pentru că mingea revine."}
+- {id: "fva-4", at: final, sec: efecte, t: tf, q: "O tablă de metal lovită cu ciocanul, care rămâne cu o adâncitură, s-a deformat elastic.", a: false, e: "Adâncitura rămâne: deformare plastică."}
+- {id: "fva-5", at: final, sec: campuri, t: match, q: "Potrivește tipul de interacțiune cu exemplul.", pairs: [["prin contact", "mâna care împinge un cărucior"], ["la distanță", "Pământul care atrage un măr"]], e: "Contact: corpurile se ating; la distanță: acționează câmpul."}
+- {id: "fva-6", at: final, sec: diagrama, t: num, q: "Un copil stă pe un scaun și ține o minge în mână. Câte interacțiuni la distanță are mingea?", a: 1, e: "Numai cu Pământul (gravitațional). Cu mâna și cu aerul are contact."}
+- {id: "fva-7", at: final, sec: diagrama, t: mcq, q: "O carte stă pe o masă. Cu câte corpuri interacționează cartea (masa, Pământul)?", o: ["1", "2", "3", "4"], a: 1, e: "Cu masa (contact) și cu Pământul (la distanță), dacă neglijăm aerul."}
+- {id: "fva-8", at: final, sec: efecte, t: mcq, q: "Resortul apăsat care revine la lungimea inițială se deformează:", o: ["plastic", "elastic", "dinamic", "la distanță"], a: 1, e: "Revine: deformare elastică."}

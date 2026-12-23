@@ -1,0 +1,129 @@
+slug: compunerea-fortelor
+titlu: "Compunerea forțelor. Regula paralelogramului"
+eticheta: "Fizică · Unitatea 2 · Lecția 8 din 10"
+intrebare: "Cum afli forța unică echivalentă cu două forțe care trag în direcții diferite?"
+intro: "Două forțe aplicate în același punct se pot **compune** într-una singură, **rezultanta**. Afli **regula paralelogramului**, o construiești cu riglă și raportor și vezi cum depinde rezultanta de **unghiul** dintre forțe."
+durata: cam 30 de minute
+descriere: "Compunerea forțelor și regula paralelogramului la fizică, clasa a VII-a: construcția rezultantei cu rigla, raportorul și compasul, formula R = √(F₁² + F₂² + 2F₁F₂cos α), rezultanta maximă și minimă."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Paralelogramul format cu două forțe F1 și F2, cu diagonala R">
+  <g stroke="#fff" stroke-width="6" stroke-linecap="round" fill="#fff">
+  <path d="M80 300 L230 300" /><path d="M262 300 l-34 -16 v32z" stroke-width="2"/>
+  <path d="M80 300 L150 160" /><path d="M165 130 l-30 14 l26 14z" stroke-width="2"/>
+  <path d="M230 300 L300 160 L150 160" fill="none" stroke-dasharray="4 10" stroke-width="3"/>
+  <path d="M80 300 L296 168" stroke="#e9c46a"/><path d="M322 150 l-32 5 l16 24z" stroke-width="2" fill="#e9c46a"/>
+  </g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-size="26" font-weight="700" text-anchor="middle"><text x="180" y="340">F₁</text><text x="95" y="210">F₂</text><text x="250" y="215" fill="#e9c46a">R</text></g>
+  </svg>
+desen_note:
+  "F₁": "Una dintre cele două forțe concurente; se desenează la scară, din punctul de aplicație."
+  "F₂": "A doua forță; împreună cu F₁ formează două laturi ale paralelogramului."
+  "R": "Rezultanta este diagonala paralelogramului care pleacă din punctul de aplicație."
+ghiceste:
+  intrebare: "Două forțe de 30 N și 40 N acționează asupra unui corp, perpendicular una pe alta. Rezultanta este:"
+  variante: "a) 70 N · b) 10 N · c) 50 N"
+  raspuns: |
+    **c)** Forțele nu sunt pe aceeași dreaptă, deci nu se adună simplu. Diagonala paralelogramului (aici un dreptunghi) are 50 N, ca ipotenuza unui triunghi dreptunghic cu catetele de 30 și 40. Vei vedea cum se construiește.
+sectiuni:
+- id: compunere
+  titlu: "Ce înseamnă a compune forțe"
+  toc: Compunerea
+  md: |
+    **A compune forțele** înseamnă a determina **rezultanta** sistemului, adică a face **suma vectorială** a forțelor. Pentru două forțe concurente se folosește o construcție geometrică: **regula paralelogramului**.
+
+    :::box Reține
+    Relația **R = F₁ + F₂** este o **construcție geometrică**, nu o adunare de numere. Nu o confunda cu suma algebrică.
+    :::
+
+    [[mini]]
+- id: regula
+  titlu: "Regula paralelogramului, pas cu pas"
+  toc: Regula
+  md: |
+    :::chain
+    - Alegi o **scară** (de exemplu, 1 cm = 200 N).
+    - Desenezi forțele cu **același punct de aplicație** O, cu direcțiile corecte (cu raportorul) și lungimile la scară (cu rigla).
+    - Construiești **paralelogramul** OABC care are forțele ca laturi.
+    - **Rezultanta** R este diagonala care pleacă din O.
+    :::
+
+    Paralelogramul se poate construi în două moduri: cu **linii paralele** sau cu **compasul** (metoda laturilor egale, mai precisă: arce de cerc cu razele egale cu forțele). Mărimea rezultantei se măsoară cu rigla, iar direcția cu raportorul. Valorile obținute sunt **aproximative**, ca la orice măsurătoare.
+
+    [[lab constructie]]
+
+    :::box Ce scrii în caiet
+    1. Construcția rezultantei cu regula paralelogramului.
+    2. Relația vectorială **R = F₁ + F₂**.
+    3. Mărimea (modulul) rezultantei, de exemplu **R = 50 N**.
+    4. Unghiul pe care îl face rezultanta cu una dintre forțe (direcția ei).
+    :::
+
+    Regula paralelogramului se aplică oricăror două **mărimi vectoriale de același fel** (forțe, viteze etc.).
+
+    [[mini]]
+- id: unghi
+  titlu: "Cum depinde rezultanta de unghi"
+  toc: Unghiul
+  md: |
+    Două forțe de mărimi constante, dar cu unghiul **α** dintre ele diferit, dau rezultante diferite. Mărimea rezultantei este
+    **R = √(F₁² + F₂² + 2·F₁·F₂·cos α)** (formula din „pentru curioși”).
+
+    :::cards
+    **α = 0°** (același sens): **R = F₁ + F₂**, valoarea **maximă**.
+    **0° < α < 180°**: rezultanta scade pe măsură ce unghiul crește.
+    **α = 180°** (sensuri opuse): **R = |F₁ − F₂|**, valoarea **minimă**.
+    :::
+
+    Dacă F₁ = F₂ și sunt opuse, **R = 0**: corpul își păstrează starea de mișcare.
+
+    [[lab paralelogram]]
+
+    :::rezolvat Exemplu rezolvat: unghiul de 60°
+    Două forțe de **30 N** și **40 N** fac între ele **60°**. Calculează rezultanta (cos 60° = 0,5).
+    - R² = 30² + 40² + 2 · 30 · 40 · cos 60° = 900 + 1 600 + 1 200 = **3 700**.
+    - R = √3 700 ≈ **60,8 N**, deci aproximativ **61 N**.
+    - Construcția la scară dă o valoare apropiată, de aproximativ 60 N.
+    :::
+
+    :::randul Rândul tău: forțe perpendiculare
+    Două forțe de **6 N** și **8 N** sunt perpendiculare. Cât este rezultanta?
+    raspuns: 10 | N
+    indiciu: La 90° cos α = 0, deci R = √(F₁² + F₂²).
+    rezolvare: R = √(36 + 64) = √100 = **10 N**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Compunerea forțelor** = aflarea **rezultantei**, adică **suma vectorială**."
+- "**Regula paralelogramului**: rezultanta este **diagonala** paralelogramului construit pe cele două forțe, cu origine comună."
+- "**R = F₁ + F₂** este o **construcție geometrică**, nu o adunare de numere."
+- "R este **maximă** la α = **0°** (F₁ + F₂) și **minimă** la α = **180°** (|F₁ − F₂|)."
+greseli:
+- ["R = F₁ + F₂ înseamnă că adun numerele.", "Relația este vectorială: contează direcția și sensul."]
+- ["Rezultanta a două forțe are mereu mărimea sumei lor.", "Doar când sunt pe aceeași dreaptă, în același sens."]
+- ["Rezultanta e diagonala care nu pleacă din punctul de aplicație.", "E diagonala care pleacă din punctul de aplicație O."]
+glosar:
+- [compunerea forțelor, "determinarea rezultantei unui sistem de forțe"]
+- [regula paralelogramului, "construcția rezultantei a două forțe concurente ca diagonală a paralelogramului"]
+- [suma vectorială, "rezultanta obținută prin construcție geometrică, nu prin adunarea numerelor"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul II, lecția „Compunerea forțelor. Regula paralelogramului” (construcția, formula din „pentru curioși”, activitățile)."
+- "Desenele și laboratoarele sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [forte-multiple.html, "Lecția anterioară: Mișcarea unui corp sub acțiunea mai multor forțe"]
+- [regula-poligonului.html, "Lecția următoare: Regula poligonului"]
+intrebari:
+- {id: "fvh-m1", at: compunere, sec: compunere, t: mcq, q: "A compune două forțe înseamnă a afla:", o: ["diferența mărimilor", "rezultanta lor", "masa", "frecarea"], a: 1, e: "Rezultanta."}
+- {id: "fvh-m2", at: compunere, sec: compunere, t: tf, q: "Relația R = F₁ + F₂ (vectorială) este o adunare de numere.", a: false, e: "Este o construcție geometrică."}
+- {id: "fvh-m3", at: regula, sec: regula, t: mcq, q: "Rezultanta este:", o: ["latura paralelogramului", "diagonala care pleacă din punctul de aplicație", "orice diagonală", "înălțimea"], a: 1, e: "Diagonala din O."}
+- {id: "fvh-m4", at: regula, sec: regula, t: mcq, q: "Mărimea rezultantei se măsoară cu:", o: ["raportorul", "rigla", "dinamometrul", "compasul"], a: 1, e: "Lungimea diagonalei, cu rigla, apoi la scară."}
+- {id: "fvh-m5", at: unghi, sec: unghi, t: mcq, q: "Rezultanta a două forțe este maximă când unghiul dintre ele este:", o: ["0°", "90°", "120°", "180°"], a: 0, e: "Se adună mărimile."}
+- {id: "fvh-m6", at: unghi, sec: unghi, t: num, q: "Forțe de 12 N și 20 N, sensuri opuse, aceeași direcție. Rezultanta (N):", a: 8, e: "20 − 12 = 8 N."}
+- {id: "fvh-1", at: final, sec: regula, t: mcq, q: "Metoda cu compasul pentru paralelogram este:", o: ["a laturilor egale", "a diagonalelor", "a unghiurilor", "a scării"], a: 0, e: "Arce de cerc cu razele egale cu forțele."}
+- {id: "fvh-2", at: final, sec: unghi, t: num, q: "Forțele de 3 N și 4 N sunt perpendiculare. Rezultanta (N):", a: 5, e: "√(9 + 16) = 5 N."}
+- {id: "fvh-3", at: final, sec: unghi, t: tf, q: "Rezultanta minimă a două forțe se obține la α = 180°.", a: true, e: "R = |F₁ − F₂|."}
+- {id: "fvh-4", at: final, sec: unghi, t: num, q: "Forțele F₁ = F₂ = 10 N au unghiul de 180° între ele. Rezultanta (N):", a: 0, e: "Se anulează."}
+- {id: "fvh-5", at: final, sec: regula, t: tf, q: "Regula paralelogramului se aplică oricăror două mărimi vectoriale de același fel.", a: true, e: "De exemplu și vitezelor."}
+- {id: "fvh-6", at: final, sec: unghi, t: mcq, q: "Forțe de 5 N și 12 N, perpendiculare. Rezultanta:", o: ["7 N", "13 N", "17 N", "60 N"], a: 1, e: "√(25 + 144) = 13."}
+- {id: "fvh-7", at: final, sec: compunere, t: match, q: "Potrivește noțiunea cu descrierea.", pairs: [["compunerea forțelor", "aflarea rezultantei"], ["forțe concurente", "au același punct de aplicație"], ["regula paralelogramului", "construcția rezultantei a două forțe"]], e: "Noțiunile lecției."}
+- {id: "fvh-8", at: final, sec: unghi, t: mcq, q: "Cu cât unghiul dintre două forțe date crește de la 0° la 180°, rezultanta:", o: ["crește", "scade", "rămâne constantă", "devine nulă mereu"], a: 1, e: "Scade de la F₁ + F₂ la |F₁ − F₂|."}
