@@ -165,5 +165,8 @@ Lecțiile de referință: `continut/biologie-7/gustul.yaml` și `continut/chimie
 
 ## Verificare înainte de push
 
+- **Tipuri de întrebare** (cheia `t`): în lecții doar `mcq`, `tf`, `num`, `match`, `fill` (`fill` = propoziție cu `___`, câte un meniu la fiecare, `a` = lista răspunsurilor în ordine, `o` = variantele). `tools/build.py` oprește build-ul pentru alt tip sau pentru `fill` cu număr greșit de `___`. Un tip nou se adaugă mai întâi în `quiz.js` (`html` + `grade`) și în `teste.js`, apoi în build.
+- **Test de randare**: `tools/test_intrebari.js` deschide toate lecțiile în Chromium și răspunde la toate întrebările (vezi capul fișierului). Rulează-l după orice schimbare în `quiz.js`, la un tip nou de întrebare sau la un lot mare de lecții; țintă „FĂRĂ PROBLEME”.
+
 - `node --check` pe fiecare script; test în jsdom sau Chrome headless (`google-chrome --headless=new --screenshot`) servind folderul cu `python3 -m http.server`: zero erori în consolă, mini-întrebările și laboratorul răspund, aspect bun la 390 px și 1000 px lățime.
 - Adaugă slug-ul lecției la unitatea ei în `materie.yaml` (cuprinsul se regenerează) și actualizează „Disponibil acum” în `invata-altfel/index.html`.
