@@ -1,0 +1,19 @@
+<div class="lab pasi" id="anim-sistem-redu">
+<h3>Animație: metoda reducerii</h3>
+<svg viewBox="0 0 400 332" role="img" aria-label="Sistemul 2x + 3y = 13 și 3x − 2y = 0 rezolvat prin reducere" font-family="Georgia,serif">
+<text data-p="l0" x="200" y="44" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">2x + 3y = 13   |·2</text>
+<text data-p="l1" x="200" y="90" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">3x − 2y = 0    |·3</text>
+<text data-p="l2" x="200" y="136" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">4x + 6y = 26</text>
+<text data-p="l3" x="200" y="182" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">9x − 6y = 0</text>
+<text data-p="l4" x="200" y="228" text-anchor="middle" font-size="21" font-weight="700" fill="currentColor">13x = 26  ⇒  x = 2</text>
+<text data-p="l5" x="200" y="274" text-anchor="middle" font-size="21" font-weight="700" fill="var(--acc)">y = 3,  S = {(2, 3)}</text>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+Pasi.porneste(document.getElementById('anim-sistem-redu'), {
+  start: {"l0": {"o": 0}, "l1": {"o": 0}, "l2": {"o": 0}, "l3": {"o": 0}, "l4": {"o": 0}, "l5": {"o": 0}},
+  pasi: [{"titlu": "Sistemul", "text": "Ai <b>2x + 3y = 13<\/b> și <b>3x − 2y = 0<\/b>. Vrei ca coeficienții lui y să devină opuși.", "fa": {"l0": {"o": 1}, "l1": {"o": 1}}}, {"titlu": "Amplifici ecuațiile", "text": "Prima ecuație o înmulțești cu 2, a doua cu 3: coeficienții lui y devin <b>6<\/b> și <b>−6<\/b>.", "fa": {"l2": {"o": 1}, "l3": {"o": 1}}}, {"titlu": "Aduni membru cu membru", "text": "4x + 9x = 26 + 0, adică <b>13x = 26<\/b>. Necunoscuta y a „dispărut”.", "fa": {"l4": {"o": 1}}}, {"titlu": "Afli x și y", "text": "x = 2. Înlocuiești în prima ecuație: 4 + 3y = 13, deci y = 3. Soluția: <b>S = {(2, 3)}<\/b>.", "fa": {"l5": {"o": 1}}}]
+});
+</script>

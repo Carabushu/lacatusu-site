@@ -1,0 +1,42 @@
+<div class="lab pasi" id="anim-dp">
+<h3>Animație: de unde vine formula distanței</h3>
+<svg viewBox="0 0 400 300" role="img" aria-label="Punctele A(2, 1) și B(5, 5), punctul C(5, 1) și triunghiul dreptunghic ACB cu catetele 3 și 4 și ipotenuza 5">
+<g id="dp-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('dp-desen'), u = Pasi.unelte(g);
+const S = 40, OX = 60, OY = 250, px = x => OX + S * x, py = y => OY - S * y;
+const ln = (x1, y1, x2, y2, at = {}) => u.el('line', Object.assign({x1, y1, x2, y2, stroke: 'currentColor', 'stroke-width': 2.5}, at));
+const tx = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 16, fill: 'currentColor', 'text-anchor': 'middle'}, at), t);
+for (let i = 1; i <= 8; i++) ln(px(i), 20, px(i), 262, {'stroke-opacity': .12, 'stroke-width': 1});
+for (let j = 1; j <= 5; j++) ln(40, py(j), 390, py(j), {'stroke-opacity': .12, 'stroke-width': 1});
+ln(40, OY, 392, OY); ln(OX, 262, OX, 12);
+u.el('path', {d: `M392 ${OY} l-9 -5 v10z M${OX} 10 l-5 9 h10z`, fill: 'currentColor'});
+for (let i = 1; i <= 8; i++) tx(px(i), OY + 20, i);
+for (let j = 1; j <= 5; j++) tx(OX - 8, py(j) + 5, j, {'text-anchor': 'end'});
+const A = [px(2), py(1)], B = [px(5), py(5)], C = [px(5), py(1)];
+u.el('polygon', {points: `${A} ${C} ${B}`, fill: '#0f6e78', 'fill-opacity': .15, 'data-p': 'tri'});
+ln(A[0], A[1], B[0], B[1], {stroke: '#c1121f', 'stroke-width': 4, 'data-p': 'ab'});
+ln(A[0], A[1], C[0], C[1], {stroke: '#0b4f8a', 'stroke-width': 4, 'data-p': 'ac'});
+ln(C[0], C[1], B[0], B[1], {stroke: '#d4730a', 'stroke-width': 4, 'data-p': 'bc'});
+u.el('path', {d: `M${C[0] - 12} ${C[1]} v-12 h12`, fill: 'none', stroke: '#c1121f', 'stroke-width': 2, 'data-p': 'tri'});
+[[A, 'A(2, 1)', -8, 22], [B, 'B(5, 5)', 0, -14]].forEach(([P, t, dx, dy]) => { u.el('circle', {cx: P[0], cy: P[1], r: 7, fill: '#c1121f'}); tx(P[0] + dx + (t[0] === 'A' ? -24 : 30), P[1] + dy, t, {'font-weight': 700}); });
+u.el('circle', {cx: C[0], cy: C[1], r: 6, fill: 'currentColor', 'data-p': 'c'}); tx(C[0] + 24, C[1] + 22, 'C(5, 1)', {'font-weight': 700, 'data-p': 'c'});
+tx((A[0] + C[0]) / 2, C[1] + 28, 'AC = 5 − 2 = 3', {fill: '#0b4f8a', 'font-weight': 700, 'data-p': 'ac'});
+tx(C[0] + 52, (B[1] + C[1]) / 2, 'BC = 4', {fill: '#d4730a', 'font-weight': 700, 'data-p': 'bc'});
+tx(A[0] + 20, (A[1] + B[1]) / 2 - 20, 'AB = 5', {fill: '#c1121f', 'font-weight': 700, 'data-p': 'fin', 'text-anchor': 'start'});
+Pasi.porneste(document.getElementById('anim-dp'), {
+  start: {tri: {o: 0}, ac: {o: 0}, bc: {o: 0}, c: {o: 0}, fin: {o: 0}},
+  pasi: [
+    { titlu: 'Problema', text: 'Vrei lungimea segmentului <b>AB</b>, cu <b>A(2, 1)</b> și <b>B(5, 5)</b>. Segmentul nu e nici orizontal, nici vertical.' },
+    { titlu: 'Punctul ajutător C', text: 'Duci prin A paralela la Ox și prin B paralela la Oy; se taie în <b>C(5, 1)</b>. Triunghiul <b>ACB</b> este dreptunghic în C.', fa: {c: {o: 1}, tri: {o: 1}} },
+    { titlu: 'Catetele', text: '<b>AC</b> = diferența absciselor = 5 − 2 = <b>3</b>. <b>BC</b> = diferența ordonatelor = 5 − 1 = <b>4</b>.', fa: {ac: {o: 1}, bc: {o: 1}} },
+    { titlu: 'Pitagora', text: 'AB² = AC² + BC² = 3² + 4² = 25, deci <b>AB = 5</b>. Fără desen: AB = √((5 − 2)² + (5 − 1)²).', fa: {ab: {o: 1}, fin: {o: 1}} },
+  ]
+});
+}
+</script>

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Produsul cartezian a două mulțimi nevide – Matematică clasa a VII-a, lecție interactivă</title>
+<meta name="description" content="Produsul cartezian pentru clasa a VII-a: perechea ordonată, egalitatea a două perechi, A × B și B × A, cardinalul produsului cartezian (card A · card B), exemple și probleme rezolvate pas cu pas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/matematica-7/produsul-cartezian.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/matematica-7/produsul-cartezian.html">
+<meta property="og:title" content="Produsul cartezian a două mulțimi nevide – Matematică clasa a VII-a, lecție interactivă">
+<meta property="og:description" content="Produsul cartezian pentru clasa a VII-a: perechea ordonată, egalitatea a două perechi, A × B și B × A, cardinalul produsului cartezian (card A · card B), exemple și probleme rezolvate pas cu pas.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="produsul-cartezian">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#pereche">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 3 · Lecția 1, partea 1 din 3</p>
+<h1>Câte perechi diferite poți obține aruncând două zaruri?</h1>
+<p>Afli ce este o <strong>pereche ordonată</strong>, când sunt două perechi <strong>egale</strong>, ce este <strong>produsul cartezian A × B</strong> și cum calculezi repede câte elemente are: <strong>card(A × B) = m · n</strong>.</p>
+<div class="meta"><span>cam 25 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="group" aria-label="Un tabel cu 2 rânduri și 3 coloane în care fiecare celulă este o pereche ordonată formată dintr-un element din A și unul din B">
+<g fill="rgba(255,255,255,.15)" stroke="#fff" stroke-width="4"><rect x="40" y="80" width="320" height="160" rx="10"/><path d="M40 160H360M147 80V240M253 80V240" fill="none"/></g>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24" text-anchor="middle"><text x="93" y="127" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="(1, m)" data-dd="O pereche ordonată: primul element e din A, al doilea din B.">(1, m)</text><text x="200" y="127">(2, m)</text><text x="307" y="127">(3, m)</text><text x="93" y="207">(1, n)</text><text x="200" y="207">(2, n)</text><text x="307" y="207">(3, n)</text></g>
+<g font-family="Literata,Georgia,serif" fill="#ffd166" font-weight="700" text-anchor="middle"><text x="200" y="300" font-size="28" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="A × B" data-dd="Produsul cartezian: mulțimea tuturor perechilor ordonate (a, b) cu a din A și b din B.">A × B</text><text x="200" y="350" font-size="26" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="3 · 2 = 6 perechi" data-dd="Numărul de perechi este produsul numerelor de elemente: card(A × B) = card A · card B.">3 · 2 = 6 perechi</text></g>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#pereche">Perechea ordonată</a><a href="#produs">A × B</a><a href="#card">Cardinalul</a><a href="#probleme">Probleme</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Un meniu are 3 feluri principale și 2 deserturi. Câte meniuri diferite (un fel principal și un desert) poți alcătui?</p>
+<div class="ghici" data-ok="b">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>5</span></button><button type="button" data-k="b"><span class="k">b</span><span>6</span></button><button type="button" data-k="c"><span class="k">c</span><span>9</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>b) 6.</strong> Fiecare fel principal se combină cu fiecare dintre cele 2 deserturi: 3 · 2 = <strong>6</strong> perechi. Matematicienii spun că ai calculat numărul de elemente al unui <strong>produs cartezian</strong>.</p>
+</details>
+</div>
+
+<h2 id="pereche">Perechea ordonată</h2>
+<p>Vlad aruncă un zar galben și unul roșu. Rezultatul e o pereche de numere: (cât a dat zarul galben, cât a dat cel roșu). Perechea (2, 5) nu înseamnă același lucru cu (5, 2): într-un caz galbenul a dat 2, în celălalt, 5.</p>
+<div class="box"><h3>Pereche ordonată</h3><p>Fiind date două mulțimi nevide A și B, <strong>(a, b)</strong> este o <strong>pereche ordonată</strong> cu <strong>primul element din A</strong> și <strong>al doilea element din B</strong>. <strong>Ordinea contează.</strong></p></div>
+
+<div class="box"><h3>Când sunt egale două perechi?</h3><p><strong>(a, b) = (c, d)</strong> dacă și numai dacă <strong>a = c</strong> și <strong>b = d</strong>.</p>
+<p>Dacă a ≠ b, atunci (a, b) ≠ (b, a).</p></div>
+
+<div class="box rez"><h3>Exemplu rezolvat: perechi egale</h3><p>Află numerele reale x și y, știind că (x, 5) = (–2, 5) și (3, y) = (3, 0,5).</p><ol class="rez-pasi"><li>Perechile sunt egale când elementele de pe aceleași poziții sunt egale.</li><li>Din (x, 5) = (–2, 5) rezultă <strong>x = –2</strong>.</li><li>Din (3, y) = (3, 0,5) rezultă <strong>y = 0,5</strong>.</li></ol></div>
+
+<div class="mini" data-at="pereche"></div>
+
+
+<h2 id="produs">Produsul cartezian A × B</h2>
+<div class="box"><h3>Definiția</h3><p><strong>Produsul cartezian</strong> al mulțimilor A și B este mulțimea tuturor perechilor ordonate (a, b) cu <strong>a ∈ A</strong> și <strong>b ∈ B</strong>:</p>
+<p><strong>A × B = {(a, b) | a ∈ A și b ∈ B}</strong></p></div>
+<p>Cum îl scrii fără să uiți nimic? Iei pe rând fiecare element din A și îl asociezi cu <strong>toate</strong> elementele din B.</p>
+<p>Exemplu: A = {1, 2} și B = {0, 3}.
+- A × B = {(1, 0), (1, 3), (2, 0), (2, 3)}
+- B × A = {(0, 1), (0, 2), (3, 1), (3, 2)}</p>
+<p>Observă că <strong>A × B ≠ B × A</strong> (dacă A ≠ B): perechile din B × A au primul element din B. Mulțimile au totuși același număr de elemente.</p>
+<div class="lab" id="lab-pc">
+<h3>Laborator: construiește A × B</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Alege ce elemente intră în A și în B. Perechile sunt ordonate: (2, m) nu este același lucru cu (m, 2).</p>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const rad = d => d * Math.PI / 180;
+const dot = (p, c = 'currentColor', rr = 6) => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr}" fill="${c}"/>`;
+const line = (P, Q, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" ${o}/>`;
+const NM = 'font-size="18" font-weight="700" fill="currentColor"';
+function svgPos(svg, e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+function dragger(svg, getPts, onMove) {
+  let act = -1;
+  svg.addEventListener('pointerdown', e => { const q = svgPos(svg, e); let best = -1, bd = 34; getPts().forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; onMove(act, svgPos(svg, e)); });
+  const up = () => { act = -1; };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { ans = String(ans); const o = shuffle([ans, ...wrong.map(String).filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const pick = a => a[R(a.length)];
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const fr = (a, b) => { const g = gcd(a, b); return `${a / g}/${b / g}`; };
+const sq = (P, a, b, s = 14) => {
+  const u = [a[0] - P[0], a[1] - P[1]], v = [b[0] - P[0], b[1] - P[1]], lu = Math.hypot(...u), lv = Math.hypot(...v);
+  const p1 = [P[0] + u[0] / lu * s, P[1] + u[1] / lu * s], p2 = [P[0] + v[0] / lv * s, P[1] + v[1] / lv * s], p3 = [p1[0] + v[0] / lv * s, p1[1] + v[1] / lv * s];
+  return `<path d="M${p1[0]} ${p1[1]} L${p3[0]} ${p3[1]} L${p2[0]} ${p2[1]}" fill="none" stroke="#c1121f" stroke-width="2"/>`;
+};
+
+const lab = document.getElementById('lab-pc'), out = lab.querySelector('.out');
+const ri = (a, b) => a + R(b - a + 1);
+const NA = [1, 2, 3, 4], NB = ['m', 'n', 'p'];
+let A = [1, 2], B = ['m', 'n'], mode = 'ex';
+const chip = (k, v, on) => `<button data-k="${k}" data-v="${v}" aria-pressed="${on}" style="min-width:44px;min-height:44px">${v}</button>`;
+function show() {
+  const AB = [], BA = [];
+  A.forEach(a => B.forEach(b => { AB.push(`(${a}, ${b})`); BA.push(`(${b}, ${a})`); }));
+  out.innerHTML = `<p><b>A</b> = {…} alege: <span class="tabs" style="display:inline-flex">${NA.map(v => chip('A', v, A.includes(v))).join('')}</span></p><p><b>B</b> = {…} alege: <span class="tabs" style="display:inline-flex">${NB.map(v => chip('B', v, B.includes(v))).join('')}</span></p>` +
+    (A.length && B.length ? `<p>A × B = {${AB.join(', ')}}</p><p>B × A = {${BA.join(', ')}}</p><p>card A = <b>${A.length}</b>, card B = <b>${B.length}</b>, card(A × B) = ${A.length} · ${B.length} = <b>${A.length * B.length}</b>. A × B ≠ B × A: perechile se scriu în altă ordine.</p>` : '<p>Alege cel puțin un element în fiecare mulțime.</p>');
+  out.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { const k = b.dataset.k, v = k === 'A' ? +b.dataset.v : b.dataset.v, S = k === 'A' ? A : B; const i = S.indexOf(v); if (i >= 0) S.splice(i, 1); else S.push(v); S.sort(); show(); });
+}
+function gen(i) {
+  const t = i % 3, m = ri(2, 6), n = ri(2, 6);
+  if (t === 0) { const o = opts(m * n, [m + n, m * n + 1, m * m, 2 * m * n]); return {q: `card A = ${m}, card B = ${n}. Cât este card(A × B)?`, ...o, e: `card(A × B) = ${m} · ${n} = ${m * n}.`}; }
+  if (t === 1) { const x = ri(1, 5), y = ri(1, 5); const ans = `(${y}, ${x})`; const o = opts(`${x === y ? 'da' : 'nu'}`, ['da', 'nu']); return {q: `Perechile (${x}, ${y}) și (${y}, ${x}) sunt egale?`, o: ['da', 'nu'], a: x === y ? 0 : 1, e: x === y ? 'Cele două perechi sunt identice, fiindcă numerele sunt egale.' : 'Perechile ordonate sunt egale doar dacă au aceleași elemente pe aceleași poziții: aici nu.'}; }
+  const a = ri(1, 3), b = ri(1, 3); return {q: `A = {${Array.from({length: a + 1}, (_, k) => k + 1).join(', ')}} și B = {m, n${b > 1 ? ', p' : ''}}. Câte elemente are B × A?`, ...opts((a + 1) * (b > 1 ? 3 : 2), [(a + 1) + (b > 1 ? 3 : 2), a + 1, 6 + a, 12]), e: 'card(B × A) = card B · card A.'};
+}
+modes(lab, m => { mode = m; if (m === 'ex') show(); else quizRunner(out, gen); });
+show();
+}
+</script>
+
+
+<div class="box"><h3>Știai că?</h3><p>Cuvântul „cartezian” vine de la <strong>René Descartes</strong> (1596–1650), care a publicat în 1637, în <strong>La Géométrie</strong>, ideea de a lega geometria de numere. Sistemul de axe pe care îl vei folosi în lecția următoare se numește tot „cartezian”.</p></div>
+
+<div class="mini" data-at="produs"></div>
+
+
+<h2 id="card">Câte elemente are A × B</h2>
+<div class="box"><h3>Cardinalul produsului cartezian</h3><p>Dacă mulțimile A și B au un număr finit de elemente, <strong>card A = m</strong> și <strong>card B = n</strong>, atunci:</p>
+<p><strong>card(A × B) = m · n</strong>, și tot <strong>card(B × A) = n · m</strong>.</p></div>
+<p>De ce? Fiecare dintre cele <strong>m</strong> elemente din A formează perechi cu toate cele <strong>n</strong> elemente din B: m rânduri a câte n perechi, ca într-un tabel.</p>
+<p>Cazuri particulare: card(A × A) = (card A)². Dacă A = {1, 3, 5}, atunci A × A are 3 · 3 = 9 perechi.</p>
+<div class="mini" data-at="card"></div>
+
+
+<h2 id="probleme">Probleme ca la test</h2>
+<div class="box rez"><h3>Exemplu rezolvat: A × B, B × A și cardinalele</h3><p>Fie A = {2, 4} și B = {0, 5, 7}. Determină A × B, B × A și numărul elementelor lor.</p><ol class="rez-pasi"><li>Asociezi fiecare element din A cu toate din B: <strong>A × B = {(2, 0), (2, 5), (2, 7), (4, 0), (4, 5), (4, 7)}</strong>.</li><li>Inversezi ordinea în fiecare pereche: <strong>B × A = {(0, 2), (0, 4), (5, 2), (5, 4), (7, 2), (7, 4)}</strong>.</li><li>card A = 2, card B = 3, deci <strong>card(A × B) = card(B × A) = 2 · 3 = 6</strong>.</li></ol></div>
+
+<div class="box randul" data-ok="42" data-tip="num"><h3>Rândul tău: câte perechi</h3><p>Mulțimea A are 7 elemente, iar mulțimea B are 6 elemente. Câte elemente are A × B?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Înmulțești numărul de elemente al lui A cu cel al lui B.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>card(A × B) = 7 · 6 = <strong>42</strong>.</p><p><b>Răspuns: 42</b></p></details></div>
+
+<div class="box"><h3>Sfaturi pentru test</h3><ul>
+<li>Scrie <strong>toate</strong> perechile, pe rând, începând cu primul element din A; apoi numără-le și verifică cu m · n.</li>
+<li>Verifică prima componentă: în A × B ea vine din A, în B × A vine din B.</li>
+<li>La „alege varianta corectă” pentru card(A × B), <strong>înmulțești</strong>, nu aduni.</li>
+</ul></div>
+
+<div class="mini" data-at="probleme"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Perechea ordonată</strong> (a, b): contează ordinea; <strong>(a, b) = (c, d)</strong> când <strong>a = c</strong> și <strong>b = d</strong>.</li>
+<li><strong>Produsul cartezian</strong> <strong>A × B</strong> = mulțimea perechilor (a, b) cu <strong>a ∈ A</strong> și <strong>b ∈ B</strong>.</li>
+<li>Dacă A ≠ B, atunci <strong>A × B ≠ B × A</strong>.</li>
+<li><strong>card(A × B) = m · n</strong>, unde m = card A și n = card B.</li>
+<li><strong>card(A × A) = m²</strong>.</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> (a, b): contează ordinea; <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> când <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> și <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Perechea ordonată</strong> (a, b): contează ordinea; <strong>(a, b) = (c, d)</strong> când <strong>a = c</strong> și <strong>b = d</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> = mulțimea perechilor (a, b) cu <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> și <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Produsul cartezian</strong> <strong>A × B</strong> = mulțimea perechilor (a, b) cu <strong>a ∈ A</strong> și <strong>b ∈ B</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Dacă A ≠ B, atunci <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Dacă A ≠ B, atunci <strong>A × B ≠ B × A</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, unde m = card A și n = card B.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>card(A × B) = m · n</strong>, unde m = card A și n = card B.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>card(A × A) = m²</strong>.</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„card(A × B) = card A + card B.”</s> <strong>Se <strong>înmulțesc</strong>: card(A × B) = card A · card B.</strong></li>
+<li><s>„A × B = B × A, pentru că au aceleași elemente.”</s> <strong>Perechile sunt <strong>ordonate</strong>: (a, b) ≠ (b, a) dacă a ≠ b, deci A × B ≠ B × A.</strong></li>
+<li><s>„Pun în A × B doar perechile (a, a).”</s> <strong>Se formează <strong>toate</strong> perechile (a, b) cu a ∈ A și b ∈ B.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u3.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 3).</p>
+
+<a class="urm" href="sistem-axe.html"><small>Lecția următoare</small><b>Sistemul de axe ortogonale. Reprezentarea punctelor →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 3, Lecția 1, „Produsul cartezian a două mulțimi nevide”.</li>
+<li><a href="https://en.wikipedia.org/wiki/La_G%C3%A9om%C3%A9trie">La Géométrie</a> (Wikipedia): publicată în 1637 ca anexă la Discours de la méthode; sistemul de coordonate modern s-a conturat mai târziu, prin lucrările lui van Schooten și ale altora.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>pereche ordonată</dt><dd>două elemente scrise într-o ordine fixată, (a, b)</dd>
+<dt>produs cartezian</dt><dd>mulțimea tuturor perechilor ordonate (a, b), cu a din A și b din B</dd>
+<dt>cardinal</dt><dd>numărul de elemente al unei mulțimi finite (card A)</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="sistem-axe.html">Lecția următoare: Sistemul de axe ortogonale</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>

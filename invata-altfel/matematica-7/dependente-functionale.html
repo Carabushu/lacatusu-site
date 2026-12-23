@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dependențe funcționale: tabel, diagramă, grafic – Matematică clasa a VII-a, lecție interactivă</title>
+<meta name="description" content="Dependența funcțională pentru clasa a VII-a: definiție (fiecărui element din A i se asociază un unic element din B), legea de corespondență a → b, reprezentarea prin tabel, diagramă și grafic, exemple cu prețuri și viteze, probleme rezolvate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/matematica-7/dependente-functionale.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/matematica-7/dependente-functionale.html">
+<meta property="og:title" content="Dependențe funcționale: tabel, diagramă, grafic – Matematică clasa a VII-a, lecție interactivă">
+<meta property="og:description" content="Dependența funcțională pentru clasa a VII-a: definiție (fiecărui element din A i se asociază un unic element din B), legea de corespondență a → b, reprezentarea prin tabel, diagramă și grafic, exemple cu prețuri și viteze, probleme rezolvate.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="dependente-functionale">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#definitie">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 3 · Lecția 2, partea 1 din 2</p>
+<h1>Când spunem că un număr „depinde” de altul, ce înseamnă exact în matematică?</h1>
+<p>Afli ce este o <strong>dependență funcțională</strong> de la o mulțime A la o mulțime B și cum o reprezinți în trei feluri: printr-un <strong>tabel</strong>, printr-o <strong>diagramă cu săgeți</strong> și printr-un <strong>grafic</strong>.</p>
+<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="group" aria-label="Două mulțimi A și B desenate ca ovale, cu trei săgeți care leagă fiecare element din A de un singur element din B">
+<g fill="rgba(255,255,255,.14)" stroke="#fff" stroke-width="4"><ellipse cx="95" cy="190" rx="62" ry="120"/><ellipse cx="305" cy="190" rx="62" ry="120"/></g>
+<g stroke="#ffd166" stroke-width="5" stroke-linecap="round"><path d="M115 120L285 120M115 190L285 150M115 260L285 260"/></g>
+<g fill="#fff"><circle cx="115" cy="120" r="7"/><circle cx="115" cy="190" r="7"/><circle cx="115" cy="260" r="7"/><circle cx="285" cy="120" r="7"/><circle cx="285" cy="150" r="7"/><circle cx="285" cy="260" r="7"/></g>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle"><text x="95" y="50" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="A" data-dd="Mulțimea de plecare: fiecare element al ei are o săgeată.">A</text><text x="305" y="50" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="B" data-dd="Mulțimea de sosire: aici ajung săgețile.">B</text></g>
+<text x="200" y="360" font-family="Literata,Georgia,serif" fill="#ffd166" font-weight="700" font-size="26" text-anchor="middle" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="a → b, un singur b" data-dd="Regula a → b: fiecărui element a din A i se asociază un unic element b din B.">a → b, un singur b</text>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#definitie">Definiția</a><a href="#reprezentari">Reprezentări</a><a href="#probleme">Probleme</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Un biciclist merge cu 10 km pe oră. Ce spune legea „timp → distanță” despre timpul de 2 ore?</p>
+<div class="ghici" data-ok="b">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>i se asociază mai multe distanțe</span></button><button type="button" data-k="b"><span class="k">b</span><span>i se asociază exact o distanță, 20 km</span></button><button type="button" data-k="c"><span class="k">c</span><span>nu i se asociază nimic</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>b)</strong> Pentru fiecare timp există <strong>exact o</strong> distanță: y = 10x. Pentru x = 2 ore, y = <strong>20 km</strong>. Asta e o <strong>dependență funcțională</strong>: fiecărui element de plecare i se asociază <strong>unul singur</strong> de sosire.</p>
+</details>
+</div>
+
+<h2 id="definitie">Ce este o dependență funcțională</h2>
+<p>Un sportiv aleargă în fiecare zi cu 5 km mai mult decât numărul zilei: ziua 1 → 6 km, ziua 2 → 7 km, ziua 3 → 8 km. Fiecărei zile îi corespunde <strong>un singur</strong> număr de kilometri.</p>
+<div class="box"><h3>Dependență funcțională</h3><p>Fie A și B două mulțimi nevide. Există o <strong>dependență funcțională de la A la B</strong> dacă <strong>oricărui element din A i se asociază un unic element din B</strong>.</p>
+<p>Regula se numește <strong>lege de corespondență</strong> (relație funcțională) și se notează <strong>a → b</strong>.</p></div>
+<p>O regulă a → b este dependență funcțională dacă:
+- <strong>fiecărui</strong> a ∈ A i se asociază un element b ∈ B (niciun element din A nu rămâne fără săgeată);
+- dacă a → b și a → c, atunci <strong>b = c</strong> (din a pornește <strong>o singură</strong> săgeată).</p>
+<p>Nu contează dacă două elemente din A ajung în <strong>același</strong> element din B; contează doar ca din fiecare element din A să pornească <strong>exact o</strong> săgeată.</p>
+<div class="box rez"><h3>Exemplu rezolvat: este sau nu dependență funcțională?</h3><p>Fie A = {1, 2, 3} și B = {4, 5, 6}. Regula R: 1 → 4, 2 → 5, 2 → 6, 3 → 6. Este R o dependență funcțională?</p><ol class="rez-pasi"><li>Verifici fiecare element din A: 1 are o săgeată, 3 are o săgeată.</li><li>Elementul 2 are <strong>două</strong> săgeți (spre 5 și spre 6).</li><li>Deci lui 2 nu i se asociază un <strong>unic</strong> element: <strong>nu</strong> este dependență funcțională.</li></ol></div>
+
+<div class="mini" data-at="definitie"></div>
+
+
+<h2 id="reprezentari">Tabel, diagramă, grafic</h2>
+<p>Aceeași dependență funcțională se poate arăta în trei feluri.</p>
+<div class="cards"><div><b>Tabel</b>pe un rând scrii elementele din A, pe celălalt valorile asociate din B.</div><div><b>Diagramă</b>două ovale (A și B) cu <strong>săgeți</strong> de la a la b.</div><div><b>Grafic</b>punctele (a, b) într-un sistem de axe ortogonale.</div></div>
+<p>Exemplu: un kilogram de mere costă 2 lei. Notezi masa cu x (kg) și suma cu y (lei): <strong>y = 2x</strong>, pentru x ∈ {1, 2, 3, 5}.</p>
+<table>
+<thead>
+<tr>
+<th>Masa x (kg)</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Suma y (lei)</td>
+<td>2</td>
+<td>4</td>
+<td>6</td>
+<td>10</td>
+</tr>
+</tbody>
+</table>
+<p>Diagrama are săgețile 1 → 2, 2 → 4, 3 → 6, 5 → 10, iar graficul are punctele <strong>(1, 2), (2, 4), (3, 6), (5, 10)</strong>: perechile (x, y) din tabel.</p>
+<p>Alege o regulă și vezi cum se schimbă tabelul și graficul:</p>
+<div class="lab" id="lab-dep">
+<h3>Laborator: reguli, tabele și grafice</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 300" role="img" aria-label="Trei reprezentări ale aceleiași dependențe funcționale: tabel, diagramă cu săgeți și grafic" style="max-width:560px;margin:0 auto;touch-action:none"></svg>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">La Explorează alegi o regulă și vezi tabelul și graficul. La Provocare decizi dacă desenul cu săgeți este o dependență funcțională.</p>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const rad = d => d * Math.PI / 180;
+const dot = (p, c = 'currentColor', rr = 6) => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr}" fill="${c}"/>`;
+const line = (P, Q, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" ${o}/>`;
+const NM = 'font-size="18" font-weight="700" fill="currentColor"';
+function svgPos(svg, e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+function dragger(svg, getPts, onMove) {
+  let act = -1;
+  svg.addEventListener('pointerdown', e => { const q = svgPos(svg, e); let best = -1, bd = 34; getPts().forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; onMove(act, svgPos(svg, e)); });
+  const up = () => { act = -1; };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { ans = String(ans); const o = shuffle([ans, ...wrong.map(String).filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const pick = a => a[R(a.length)];
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const fr = (a, b) => { const g = gcd(a, b); return `${a / g}/${b / g}`; };
+const sq = (P, a, b, s = 14) => {
+  const u = [a[0] - P[0], a[1] - P[1]], v = [b[0] - P[0], b[1] - P[1]], lu = Math.hypot(...u), lv = Math.hypot(...v);
+  const p1 = [P[0] + u[0] / lu * s, P[1] + u[1] / lu * s], p2 = [P[0] + v[0] / lv * s, P[1] + v[1] / lv * s], p3 = [p1[0] + v[0] / lv * s, p1[1] + v[1] / lv * s];
+  return `<path d="M${p1[0]} ${p1[1]} L${p3[0]} ${p3[1]} L${p2[0]} ${p2[1]}" fill="none" stroke="#c1121f" stroke-width="2"/>`;
+};
+
+
+const S = 34, OX = 200, OY = 150;
+const px = x => OX + S * x, py = y => OY - S * y;
+const sn = n => String(n).replace('-', '–');
+const pt = (x, y) => `(${sn(x)}, ${sn(y)})`;
+function plane() {
+  let g = '';
+  for (let i = -5; i <= 5; i++) g += `<line x1="${px(i)}" y1="0" x2="${px(i)}" y2="300" stroke="currentColor" stroke-opacity=".13"/>`;
+  for (let j = -4; j <= 4; j++) g += `<line x1="0" y1="${py(j)}" x2="400" y2="${py(j)}" stroke="currentColor" stroke-opacity=".13"/>`;
+  g += `<line x1="4" y1="${OY}" x2="394" y2="${OY}" stroke="currentColor" stroke-width="2.5"/><line x1="${OX}" y1="296" x2="${OX}" y2="6" stroke="currentColor" stroke-width="2.5"/>`;
+  g += `<path d="M394 ${OY} l-9 -5 v10z M${OX} 4 l-5 9 h10z" fill="currentColor"/>`;
+  for (let i = -5; i <= 5; i++) if (i) g += T(px(i), OY + 18, sn(i), 'font-size="16" text-anchor="middle" fill="currentColor"');
+  for (let j = -4; j <= 4; j++) if (j) g += T(OX - 7, py(j) + 5, sn(j), 'font-size="16" text-anchor="end" fill="currentColor"');
+  g += T(OX - 7, OY + 18, 'O', 'font-size="16" text-anchor="end" font-weight="700" fill="currentColor"');
+  g += T(386, OY - 8, 'x', 'font-size="16" font-weight="700" font-style="italic" fill="currentColor"') + T(OX + 10, 18, 'y', 'font-size="16" font-weight="700" font-style="italic" fill="currentColor"');
+  return g;
+}
+const P = (x, y, c = '#c1121f', r = 7) => `<circle cx="${px(x)}" cy="${py(y)}" r="${r}" fill="${c}"/>`;
+const L = (a, b, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${px(a[0])}" y1="${py(a[1])}" x2="${px(b[0])}" y2="${py(b[1])}" ${o}/>`;
+const snap = (svg, e) => { const q = svgPos(svg, e); return [Math.max(-5, Math.min(5, Math.round((q[0] - OX) / S))), Math.max(-4, Math.min(4, Math.round((OY - q[1]) / S)))]; };
+const ri = (a, b) => a + R(b - a + 1);
+
+const lab = document.getElementById('lab-dep'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+
+const RULES = [['y = x + 1', x => x + 1], ['y = 2x', x => 2 * x], ['y = x − 2', x => x - 2], ['y = 3 − x', x => 3 - x]];
+let ri_ = 0, mode = 'ex';
+function diag(A, B, pairs, cls) {
+  const ya = i => 50 + i * 40, yb = j => 50 + j * 40;
+  let g = '';
+  pairs.forEach(([a, b]) => { const i = A.indexOf(a), j = B.indexOf(b); g += `<line x1="115" y1="${ya(i)}" x2="285" y2="${yb(j)}" stroke="#c1121f" stroke-width="2.5"/>`; });
+  g += `<ellipse cx="80" cy="${50 + (A.length - 1) * 20}" rx="52" ry="${A.length * 22 + 8}" fill="none" stroke="#0b4f8a" stroke-width="2.5"/><ellipse cx="320" cy="${50 + (B.length - 1) * 20}" rx="52" ry="${B.length * 22 + 8}" fill="none" stroke="#d4730a" stroke-width="2.5"/>`;
+  A.forEach((a, i) => g += T(80, ya(i) + 6, sn(a), 'font-size="18" text-anchor="middle" font-weight="700" fill="currentColor"') + `<circle cx="115" cy="${ya(i)}" r="4" fill="#0b4f8a"/>`);
+  B.forEach((b, j) => g += T(320, yb(j) + 6, sn(b), 'font-size="18" text-anchor="middle" font-weight="700" fill="currentColor"') + `<circle cx="285" cy="${yb(j)}" r="4" fill="#d4730a"/>`);
+  g += T(80, 18, 'A', NM + ' text-anchor="middle" fill="#0b4f8a"') + T(320, 18, 'B', NM + ' text-anchor="middle" fill="#d4730a"');
+  svg.innerHTML = g;
+}
+function showRule() {
+  const [nm, f] = RULES[ri_], X = [-1, 0, 1, 2, 3], pts = X.map(x => [x, f(x)]);
+  let g = plane();
+  pts.forEach(([x, y]) => { if (Math.abs(y) <= 4) g += P(x, y, '#c1121f', 7); });
+  svg.innerHTML = g;
+  const rows = k => '<tr>' + k.map(c => `<td style="padding:4px 10px;border:1px solid var(--line,#ccc);text-align:center">${sn(c)}</td>`).join('') + '</tr>';
+  out.innerHTML = `<div class="tabs">${RULES.map((r, i) => `<button data-r="${i}" aria-pressed="${i === ri_}">${r[0]}</button>`).join('')}</div><div style="overflow-x:auto"><table style="border-collapse:collapse;margin:6px 0"><tr><th style="padding:4px 10px">x</th>${X.map(x => `<td style="padding:4px 10px;border:1px solid var(--line,#ccc);text-align:center"><b>${sn(x)}</b></td>`).join('')}</tr><tr><th style="padding:4px 10px">y</th>${pts.map(p => `<td style="padding:4px 10px;border:1px solid var(--line,#ccc);text-align:center">${sn(p[1])}</td>`).join('')}</tr></table></div>Regula <b>${nm}</b>: fiecărui x îi corespunde <b>un singur</b> y. Pe grafic apar doar punctele cu y între –4 și 4.`;
+  out.querySelectorAll('[data-r]').forEach(b => b.onclick = () => { ri_ = +b.dataset.r; showRule(); });
+}
+const BANK = [
+  [[1, 2, 3], [4, 5, 6], [[1, 4], [2, 5], [3, 6]], true, 'Fiecare element din A are exact o săgeată.'],
+  [[1, 2, 3], [4, 5, 6], [[1, 4], [2, 5], [2, 6], [3, 6]], false, 'Din 2 pornesc două săgeți (spre 5 și spre 6): lui 2 nu i se asociază un element unic.'],
+  [[1, 2, 3], [7, 8], [[1, 7], [2, 7], [3, 8]], true, 'Faptul că două elemente ajung în același loc nu strică nimic: fiecare din A are exact o săgeată.'],
+  [[0, 1, 2], [1, 2, 3], [[0, 1], [1, 2]], false, 'Elementul 2 din A nu are nicio săgeată: fiecărui element din A trebuie să i se asocieze ceva.'],
+  [[1, 2, 3], [2, 4, 6], [[1, 2], [2, 4], [3, 6]], true, 'Este regula y = 2x: fiecare x are un singur y.'],
+  [[1, 2], [3, 4, 5], [[1, 3], [1, 4], [2, 5]], false, 'Din 1 pornesc două săgeți.'],
+  [[-1, 0, 1], [0, 1], [[-1, 1], [0, 0], [1, 1]], true, 'Este regula y = x², dar și fără ea e clar: fiecare element din A are exact o săgeată.'],
+  [[1, 2, 3, 4], [1, 2], [[1, 1], [2, 1], [3, 2]], false, 'Elementul 4 din A rămâne fără săgeată.']
+];
+let order = [];
+function gen(i) {
+  if (!order.length) order = shuffle([...BANK.keys()]);
+  const [A, B, pr, ok, ex] = BANK[order.pop()];
+  return {A, B, pr, q: 'Este desenul o dependență funcțională de la A la B?', o: ['Da', 'Nu'], a: ok ? 0 : 1, e: ex};
+}
+modes(lab, m => { mode = m; if (m === 'ex') showRule(); else quizRunner(out, gen, it => diag(it.A, it.B, it.pr)); });
+showRule();
+
+}
+</script>
+
+
+<div class="mini" data-at="reprezentari"></div>
+
+
+<h2 id="probleme">Probleme ca la test</h2>
+<div class="box rez"><h3>Exemplu rezolvat: tabel, diagramă și grafic</h3><p>Regula x → y, de la A = {0, 1, 2, 3} la B = {–1, 2, 5, 8, 11}, este dată prin y = 3x − 1. Reprezint-o.</p><ol class="rez-pasi"><li>Calculezi: x = 0 ⇒ y = –1; x = 1 ⇒ y = 2; x = 2 ⇒ y = 5; x = 3 ⇒ y = 8.</li><li><strong>Tabel</strong>: x: 0, 1, 2, 3 și y: –1, 2, 5, 8.</li><li><strong>Diagramă</strong>: 0 → –1, 1 → 2, 2 → 5, 3 → 8 (11 din B nu primește săgeată: nu e nevoie, doar elementele din A trebuie să aibă săgeată).</li><li><strong>Grafic</strong>: punctele (0, –1), (1, 2), (2, 5), (3, 8).</li></ol></div>
+
+<div class="box randul" data-ok="360" data-tip="num"><h3>Rândul tău: o regulă</h3><p>Un autoturism merge cu viteza constantă de 80 km pe oră, deci distanța este y = 80x (x = timpul în ore). Câți kilometri parcurge în 4,5 ore?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><span class="r-u">km</span><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Înlocuiește x cu 4,5 în y = 80x.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>y = 80 · 4,5 = <strong>360 km</strong>.</p><p><b>Răspuns: 360 km</b></p></details></div>
+
+<div class="box"><h3>Exemplu rezolvat: alegerea regulii</h3><p>Completează tabelul pentru un pachet de 4 lei pe bucată: bucăți 1, 2, 5, 9 → sume 4, 8, 20, 36 (y = 4x).</p>
+<p><strong>Rezolvare.</strong> Fiecare sumă se obține înmulțind numărul de bucăți cu 4: 4 · 1 = 4, 4 · 2 = 8, 4 · 5 = 20, 4 · 9 = 36.</p></div>
+
+<div class="box"><h3>Sfaturi pentru test</h3><ul>
+<li>La „este dependență funcțională?” verifică <strong>fiecare</strong> element din A: să aibă <strong>exact o</strong> săgeată.</li>
+<li>Două săgeți care ajung în același element din B sunt permise; două săgeți care <strong>pornesc</strong> din același element din A nu sunt.</li>
+<li>Din tabel scrii perechile (x, y) și obții punctele graficului.</li>
+</ul></div>
+
+<div class="mini" data-at="probleme"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Dependență funcțională</strong> de la A la B: <strong>fiecărui</strong> element din A i se asociază <strong>un unic</strong> element din B (a → b).</li>
+<li>Nu e dependență funcțională dacă un element din A are <strong>două</strong> săgeți sau <strong>nicio</strong> săgeată.</li>
+<li>Se poate reprezenta printr-un <strong>tabel</strong>, o <strong>diagramă</strong> (săgeți) sau un <strong>grafic</strong> (puncte (x, y)).</li>
+<li>Regula poate fi o formulă: <strong>y = 2x</strong>, <strong>y = x + 1</strong> etc.</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> de la A la B: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> element din A i se asociază <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> element din B (a → b).</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Dependență funcțională</strong> de la A la B: <strong>fiecărui</strong> element din A i se asociază <strong>un unic</strong> element din B (a → b).</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Nu e dependență funcțională dacă un element din A are <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> săgeți sau <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> săgeată.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Nu e dependență funcțională dacă un element din A are <strong>două</strong> săgeți sau <strong>nicio</strong> săgeată.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Se poate reprezenta printr-un <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, o <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> (săgeți) sau un <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> (puncte (x, y)).</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Se poate reprezenta printr-un <strong>tabel</strong>, o <strong>diagramă</strong> (săgeți) sau un <strong>grafic</strong> (puncte (x, y)).</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Regula poate fi o formulă: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> etc.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Regula poate fi o formulă: <strong>y = 2x</strong>, <strong>y = x + 1</strong> etc.</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Dacă două elemente din A ajung în același element din B, regula nu e dependență funcțională.”</s> <strong>E în regulă: contează doar ca din <strong>fiecare</strong> element din A să plece <strong>o singură</strong> săgeată.</strong></li>
+<li><s>„Un element din A poate rămâne fără săgeată.”</s> <strong><strong>Fiecărui</strong> element din A i se asociază un element din B.</strong></li>
+<li><s>„Punctele graficului sunt (y, x).”</s> <strong>Sunt (x, y): întâi elementul din A, apoi cel asociat din B.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u3.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 3).</p>
+
+<a class="urm" href="diagrame-frecvente.html"><small>Lecția următoare</small><b>Diagrame, frecvență și poligonul frecvențelor →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 3, Lecția 2, „Reprezentarea și interpretarea unor dependențe funcționale prin tabele, diagrame și grafice”.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>dependență funcțională</dt><dd>regulă prin care fiecărui element din A i se asociază un unic element din B</dd>
+<dt>lege de corespondență</dt><dd>regula a → b care leagă un element din A de elementul asociat din B</dd>
+<dt>diagramă</dt><dd>desen cu două mulțimi și săgeți de la elementele lui A la ale lui B</dd>
+<dt>grafic</dt><dd>reprezentarea perechilor (x, y) ca puncte într-un sistem de axe</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="distanta-puncte.html">Lecția anterioară: Distanța dintre două puncte</a> · <a href="diagrame-frecvente.html">Lecția următoare: Diagrame și poligonul frecvențelor</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sistemul de axe ortogonale. Reprezentarea punctelor – Matematică clasa a VII-a, lecție interactivă</title>
+<meta name="description" content="Sistemul de axe ortogonale (reperul cartezian) pentru clasa a VII-a: axa absciselor Ox, axa ordonatelor Oy, originea, coordonatele unui punct, abscisa și ordonata, reprezentarea perechilor de numere reale, puncte pe axe, exemple rezolvate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/matematica-7/sistem-axe.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/matematica-7/sistem-axe.html">
+<meta property="og:title" content="Sistemul de axe ortogonale. Reprezentarea punctelor – Matematică clasa a VII-a, lecție interactivă">
+<meta property="og:description" content="Sistemul de axe ortogonale (reperul cartezian) pentru clasa a VII-a: axa absciselor Ox, axa ordonatelor Oy, originea, coordonatele unui punct, abscisa și ordonata, reprezentarea perechilor de numere reale, puncte pe axe, exemple rezolvate.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="sistem-axe">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#reper">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 3 · Lecția 1, partea 2 din 3</p>
+<h1>Cum spui exact unde se află un punct, fără să-l arăți cu degetul?</h1>
+<p>Descoperi cum <strong>două axe perpendiculare</strong> transformă orice punct din plan într-o <strong>pereche de numere</strong>, <strong>(abscisă, ordonată)</strong>, și invers, cum reprezinți o pereche ca punct. Afli și când un punct e pe <strong>Ox</strong>, pe <strong>Oy</strong> sau chiar în <strong>origine</strong>.</p>
+<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="group" aria-label="Un sistem de axe xOy cu un punct M, cu proiecțiile lui pe axe marcate a pe Ox și b pe Oy">
+<g stroke="#fff" stroke-width="4" fill="none"><path d="M50 300H360M100 360V40"/><path d="M360 300l-12-7v14zM100 40l-7 12h14z" fill="#fff"/></g>
+<path d="M250 300V130H100" stroke="#ffd166" stroke-width="4" stroke-dasharray="9 7" fill="none"/>
+<circle cx="250" cy="130" r="10" fill="#ffd166"/><circle cx="250" cy="300" r="7" fill="#fff"/><circle cx="100" cy="130" r="7" fill="#fff"/>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24"><text x="262" y="118" fill="#ffd166" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="M(a, b)" data-dd="Punctul M de abscisă a și ordonată b. Se scrie M(a, b).">M(a, b)</text><text x="244" y="340" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="a" data-dd="Abscisa: coordonata proiecției punctului pe axa Ox.">a</text><text x="64" y="138" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="b" data-dd="Ordonata: coordonata proiecției punctului pe axa Oy.">b</text><text x="72" y="326" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="O" data-dd="Originea sistemului, punctul în care se taie axele: O(0, 0).">O</text><text x="340" y="282" font-style="italic">x</text><text x="112" y="62" font-style="italic">y</text></g>
+<text x="200" y="390" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24" text-anchor="middle" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="abscisa a, ordonata b" data-dd="Prima coordonată se numește abscisă, a doua ordonată.">abscisa a, ordonata b</text>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#reper">Reperul</a><a href="#coordonate">Coordonate</a><a href="#axe">Pe axe</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>În jocul „Bătălia navală”, o lovitură se cheamă „C4”: o literă (coloana) și un număr (rândul). Dacă ai schimba ordinea și ai spune „4C”, ar fi aceeași poziție?</p>
+<div class="ghici" data-ok="b">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>da, e aceeași poziție</span></button><button type="button" data-k="b"><span class="k">b</span><span>nu, ordinea contează</span></button><button type="button" data-k="c"><span class="k">c</span><span>depinde de jucător</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>b) nu, ordinea contează.</strong> Ca în „Bătălia navală”, poziția unui punct din plan se dă printr-o <strong>pereche ordonată</strong>: întâi coloana (abscisa), apoi rândul (ordonata).</p>
+</details>
+</div>
+
+<h2 id="reper">Axe și reper cartezian</h2>
+<p>Pe o dreaptă pe care ai fixat o origine, un sens și o unitate de măsură, fiecărui număr real îi corespunde un punct. Pentru <strong>plan</strong> ai nevoie de două astfel de drepte.</p>
+<div class="box"><h3>Sistem de axe ortogonale</h3><p>O dreaptă cu <strong>origine, sens și unitate</strong> este o <strong>axă a numerelor</strong>.</p>
+<p><strong>Două axe perpendiculare, cu aceeași origine și aceeași unitate</strong>, formează un <strong>sistem de axe ortogonale</strong> (sau <strong>reper cartezian</strong>).</p></div>
+
+<div class="cards"><div><b>Ox</b>axa orizontală, <strong>axa absciselor</strong>.</div><div><b>Oy</b>axa verticală, <strong>axa ordonatelor</strong>.</div><div><b>O</b>originea comună; sistemul se notează <strong>xOy</strong>.</div><div><b>Drepte orizontale / verticale</b>Ox și toate paralelele la ea sunt orizontale; Oy și paralelele la ea sunt verticale.</div></div>
+
+<div class="mini" data-at="reper"></div>
+
+
+<h2 id="coordonate">Coordonatele unui punct</h2>
+<div class="box"><h3>Perechea din punct și punctul din pereche</h3><p><strong>Din pereche în punct.</strong> Perechea (a, b) se reprezintă prin punctul M aflat la intersecția <strong>dreptei verticale</strong> prin a (de pe Ox) cu <strong>dreapta orizontală</strong> prin b (de pe Oy).</p>
+<p><strong>Din punct în pereche.</strong> Lui M îi asociezi (a, b), unde <strong>a</strong> este coordonata proiecției lui M pe Ox, iar <strong>b</strong> cea a proiecției pe Oy.</p></div>
+<p>Numerele a și b sunt <strong>coordonatele carteziene</strong> ale lui M: <strong>a = abscisa</strong>, <strong>b = ordonata</strong>. Scrii <strong>M(a, b)</strong> sau M(x<sub>M</sub>, y<sub>M</sub>).</p>
+<p>Urmărește construcția lui M(3, 2) pas cu pas:</p>
+<div class="lab pasi" id="anim-ax">
+<h3>Animație: cum găsești punctul M(3, 2)</h3>
+<svg viewBox="0 0 400 300" role="img" aria-label="În sistemul xOy se duc o verticală prin 3 de pe Ox și o orizontală prin 2 de pe Oy; unde se taie, apare punctul M(3, 2)">
+<g id="ax-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('ax-desen'), u = Pasi.unelte(g);
+const S = 40, OX = 100, OY = 230, px = x => OX + S * x, py = y => OY - S * y;
+const ln = (x1, y1, x2, y2, at = {}) => u.el('line', Object.assign({x1, y1, x2, y2, stroke: 'currentColor', 'stroke-width': 2.5}, at));
+const tx = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 16, fill: 'currentColor', 'text-anchor': 'middle'}, at), t);
+for (let i = 1; i <= 7; i++) ln(px(i), 20, px(i), 250, {'stroke-opacity': .12, 'stroke-width': 1});
+for (let j = 1; j <= 5; j++) ln(60, py(j), 390, py(j), {'stroke-opacity': .12, 'stroke-width': 1});
+ln(60, OY, 392, OY); ln(OX, 252, OX, 12);
+u.el('path', {d: `M392 ${OY} l-9 -5 v10z M${OX} 10 l-5 9 h10z`, fill: 'currentColor'});
+for (let i = 1; i <= 7; i++) tx(px(i), OY + 20, i);
+for (let j = 1; j <= 5; j++) tx(OX - 12, py(j) + 5, j, {'text-anchor': 'end'});
+tx(OX - 12, OY + 20, 'O', {'text-anchor': 'end', 'font-weight': 700}); tx(384, OY - 8, 'x', {'font-style': 'italic', 'font-weight': 700}); tx(OX + 12, 22, 'y', {'font-style': 'italic', 'font-weight': 700});
+u.el('circle', {cx: px(3), cy: OY, r: 7, fill: '#0b4f8a', 'data-p': 'a1'});
+ln(px(3), OY, px(3), py(2), {stroke: '#0b4f8a', 'stroke-width': 3, 'stroke-dasharray': '7 5', 'data-p': 'v'});
+u.el('circle', {cx: OX, cy: py(2), r: 7, fill: '#d4730a', 'data-p': 'b1'});
+ln(OX, py(2), px(3), py(2), {stroke: '#d4730a', 'stroke-width': 3, 'stroke-dasharray': '7 5', 'data-p': 'h'});
+u.el('circle', {cx: px(3), cy: py(2), r: 9, fill: '#c1121f', 'data-p': 'M'});
+tx(px(3) + 40, py(2) - 12, 'M(3, 2)', {'font-weight': 700, fill: '#c1121f', 'data-p': 'M'});
+tx(px(3), OY + 40, 'abscisa 3', {fill: '#0b4f8a', 'font-weight': 700, 'data-p': 'a1'});
+tx(OX - 12, py(2) - 14, 'ordonata 2', {fill: '#d4730a', 'font-weight': 700, 'text-anchor': 'start', 'data-p': 'b1'});
+Pasi.porneste(document.getElementById('anim-ax'), {
+  start: {a1: {o: 0}, v: {o: 0}, b1: {o: 0}, h: {o: 0}, M: {o: 0}},
+  pasi: [
+    { titlu: 'Sistemul xOy', text: 'Ai axa <b>Ox</b> (orizontală) și axa <b>Oy</b> (verticală), perpendiculare în <b>O</b>, cu aceeași unitate. Vrei să reprezinți perechea <b>(3, 2)</b>.' },
+    { titlu: 'Abscisa', text: 'Marchezi <b>3</b> pe axa Ox și duci prin el <b>dreapta verticală</b>, paralelă cu Oy.', fa: {a1: {o: 1}, v: {o: 1}} },
+    { titlu: 'Ordonata', text: 'Marchezi <b>2</b> pe axa Oy și duci prin el <b>dreapta orizontală</b>, paralelă cu Ox.', fa: {b1: {o: 1}, h: {o: 1}} },
+    { titlu: 'Intersecția', text: 'Cele două drepte se taie într-un singur punct: <b>M(3, 2)</b>. Numărul 3 este abscisa lui M, numărul 2 este ordonata.', fa: {M: {o: 1}} },
+  ]
+});
+}
+</script>
+
+<p>Cum reprezinți un punct, pe scurt:
+1. Pornești din originea O, mergi pe <strong>Ox</strong> până la abscisă (dreapta dacă e pozitivă, stânga dacă e negativă).
+2. De acolo mergi <strong>pe verticală</strong> atâtea unități cât arată ordonata (în sus dacă e pozitivă, în jos dacă e negativă).</p>
+<p>Încearcă tu: pune punctul oriunde și citește coordonatele.</p>
+<div class="lab" id="lab-punct">
+<h3>Laborator: coordonatele unui punct</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 300" role="img" aria-label="Un sistem de axe ortogonale pe care atingi un nod al caroiajului ca să pui punctul M și să vezi abscisa și ordonata lui" style="max-width:560px;margin:0 auto;touch-action:none"></svg>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Atinge sau trage pe caroiaj: punctul se mută pe cel mai apropiat nod. Mărimile sunt întregi, ca să se citească ușor.</p>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const rad = d => d * Math.PI / 180;
+const dot = (p, c = 'currentColor', rr = 6) => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr}" fill="${c}"/>`;
+const line = (P, Q, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" ${o}/>`;
+const NM = 'font-size="18" font-weight="700" fill="currentColor"';
+function svgPos(svg, e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+function dragger(svg, getPts, onMove) {
+  let act = -1;
+  svg.addEventListener('pointerdown', e => { const q = svgPos(svg, e); let best = -1, bd = 34; getPts().forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; onMove(act, svgPos(svg, e)); });
+  const up = () => { act = -1; };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { ans = String(ans); const o = shuffle([ans, ...wrong.map(String).filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const pick = a => a[R(a.length)];
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const fr = (a, b) => { const g = gcd(a, b); return `${a / g}/${b / g}`; };
+const sq = (P, a, b, s = 14) => {
+  const u = [a[0] - P[0], a[1] - P[1]], v = [b[0] - P[0], b[1] - P[1]], lu = Math.hypot(...u), lv = Math.hypot(...v);
+  const p1 = [P[0] + u[0] / lu * s, P[1] + u[1] / lu * s], p2 = [P[0] + v[0] / lv * s, P[1] + v[1] / lv * s], p3 = [p1[0] + v[0] / lv * s, p1[1] + v[1] / lv * s];
+  return `<path d="M${p1[0]} ${p1[1]} L${p3[0]} ${p3[1]} L${p2[0]} ${p2[1]}" fill="none" stroke="#c1121f" stroke-width="2"/>`;
+};
+
+
+const S = 34, OX = 200, OY = 150;
+const px = x => OX + S * x, py = y => OY - S * y;
+const sn = n => String(n).replace('-', '–');
+const pt = (x, y) => `(${sn(x)}, ${sn(y)})`;
+function plane() {
+  let g = '';
+  for (let i = -5; i <= 5; i++) g += `<line x1="${px(i)}" y1="0" x2="${px(i)}" y2="300" stroke="currentColor" stroke-opacity=".13"/>`;
+  for (let j = -4; j <= 4; j++) g += `<line x1="0" y1="${py(j)}" x2="400" y2="${py(j)}" stroke="currentColor" stroke-opacity=".13"/>`;
+  g += `<line x1="4" y1="${OY}" x2="394" y2="${OY}" stroke="currentColor" stroke-width="2.5"/><line x1="${OX}" y1="296" x2="${OX}" y2="6" stroke="currentColor" stroke-width="2.5"/>`;
+  g += `<path d="M394 ${OY} l-9 -5 v10z M${OX} 4 l-5 9 h10z" fill="currentColor"/>`;
+  for (let i = -5; i <= 5; i++) if (i) g += T(px(i), OY + 18, sn(i), 'font-size="16" text-anchor="middle" fill="currentColor"');
+  for (let j = -4; j <= 4; j++) if (j) g += T(OX - 7, py(j) + 5, sn(j), 'font-size="16" text-anchor="end" fill="currentColor"');
+  g += T(OX - 7, OY + 18, 'O', 'font-size="16" text-anchor="end" font-weight="700" fill="currentColor"');
+  g += T(386, OY - 8, 'x', 'font-size="16" font-weight="700" font-style="italic" fill="currentColor"') + T(OX + 10, 18, 'y', 'font-size="16" font-weight="700" font-style="italic" fill="currentColor"');
+  return g;
+}
+const P = (x, y, c = '#c1121f', r = 7) => `<circle cx="${px(x)}" cy="${py(y)}" r="${r}" fill="${c}"/>`;
+const L = (a, b, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${px(a[0])}" y1="${py(a[1])}" x2="${px(b[0])}" y2="${py(b[1])}" ${o}/>`;
+const snap = (svg, e) => { const q = svgPos(svg, e); return [Math.max(-5, Math.min(5, Math.round((q[0] - OX) / S))), Math.max(-4, Math.min(4, Math.round((OY - q[1]) / S)))]; };
+const ri = (a, b) => a + R(b - a + 1);
+
+const lab = document.getElementById('lab-punct'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+
+let M = [3, 2], mode = 'ex';
+function draw(extra) {
+  let g = plane();
+  if (mode === 'ex') {
+    g += L([M[0], 0], M, 'stroke="#0b4f8a" stroke-width="3" stroke-dasharray="6 5"') + L([0, M[1]], M, 'stroke="#d4730a" stroke-width="3" stroke-dasharray="6 5"');
+    g += P(M[0], 0, '#0b4f8a', 6) + P(0, M[1], '#d4730a', 6) + P(M[0], M[1]);
+    g += T(px(M[0]) + 10, py(M[1]) - 10, 'M', NM + ' fill="#c1121f"');
+  } else if (extra) g += P(extra[0], extra[1]) + T(px(extra[0]) + 10, py(extra[1]) - 10, 'M', NM + ' fill="#c1121f"');
+  svg.innerHTML = g;
+}
+function show() {
+  const [a, b] = M;
+  let w = 'M se află în plan, nu pe o axă.';
+  if (a === 0 && b === 0) w = 'M este chiar <b>originea</b> O(0, 0).'; else if (b === 0) w = 'Ordonata este 0, deci M se află <b>pe axa Ox</b>.'; else if (a === 0) w = 'Abscisa este 0, deci M se află <b>pe axa Oy</b>.';
+  out.innerHTML = `M${pt(a, b)}: abscisa <b style="color:#0b4f8a">${sn(a)}</b> (proiecția pe Ox), ordonata <b style="color:#d4730a">${sn(b)}</b> (proiecția pe Oy).<br>${w}`;
+  draw();
+}
+svg.addEventListener('pointerdown', e => { if (mode !== 'ex') return; M = snap(svg, e); show(); e.preventDefault(); svg.setPointerCapture(e.pointerId); });
+svg.addEventListener('pointermove', e => { if (mode !== 'ex' || !(e.buttons & 1)) return; const q = snap(svg, e); if (q[0] !== M[0] || q[1] !== M[1]) { M = q; show(); } });
+function gen(i) {
+  const t = i % 4;
+  if (t === 0 || t === 1) {
+    let a = ri(-4, 4), b = ri(-3, 3); if (t === 1) { if (R(2)) a = 0; else b = 0; } if (!a && !b) a = 2;
+    const ans = pt(a, b), w = [pt(b, a), pt(-a, b), pt(a, -b), pt(-a, -b), pt(a + 1, b)];
+    const o = opts(ans, w);
+    return {X: [a, b], q: 'Care sunt coordonatele punctului M din desen?', ...o, e: `Citești întâi abscisa (pe Ox), apoi ordonata (pe Oy): M${ans}.`};
+  }
+  if (t === 2) {
+    const a = ri(-4, 4), ax = R(2), pts = ax ? pt(a || 3, 0) : pt(0, ri(-3, 3) || 2);
+    const o = opts(ax ? 'pe axa Ox' : 'pe axa Oy', ['pe axa Ox', 'pe axa Oy', 'în origine', 'nu se poate ști']);
+    return {q: `Punctul ${pts.replace('(', 'N(')} se află:`, ...o, e: ax ? 'Ordonata este 0, deci punctul e pe Ox.' : 'Abscisa este 0, deci punctul e pe Oy.'};
+  }
+  const a = ri(1, 4), b = ri(1, 3), A = a, B = -b;
+  const o = opts(sn(B), [sn(A), sn(-A), sn(b), '0']);
+  return {q: `Punctul P(${sn(A)}, ${sn(B)}): care este <b>ordonata</b> lui?`, ...o, e: `În perechea (abscisă, ordonată) ordonata este al doilea număr: ${sn(B)}.`};
+}
+modes(lab, m => { mode = m; if (m === 'ex') show(); else quizRunner(out, gen, it => draw(it.X)); });
+show();
+
+}
+</script>
+
+
+<div class="mini" data-at="coordonate"></div>
+
+
+<h2 id="axe">Puncte pe axe și originea</h2>
+<div class="cards"><div><b>Originea</b>O are ambele coordonate 0: <strong>O(0, 0)</strong>.</div><div><b>Pe Ox</b>M(a, 0): <strong>ordonata este 0</strong>. Dacă M ∈ Ox, atunci y<sub>M</sub> = 0.</div><div><b>Pe Oy</b>M(0, b): <strong>abscisa este 0</strong>. Dacă M ∈ Oy, atunci x<sub>M</sub> = 0.</div></div>
+<p>De ce? Punctul M(a, 0) are ordonata 0: dreapta orizontală prin 0 de pe Oy este chiar axa Ox, deci M e punctul de coordonată a pe Ox. La fel, M(0, b) e punctul de coordonată b de pe Oy.</p>
+<p>Atenție: <strong>(a, b) ≠ (b, a)</strong> dacă a ≠ b. De exemplu, A(2, 5) și B(5, 2) sunt puncte diferite.</p>
+<div class="mini" data-at="axe"></div>
+
+
+<h2 id="probleme">Probleme ca la test</h2>
+<div class="box rez"><h3>Exemplu rezolvat: puncte pe axe</h3><p>Punctul M(2m − 6, m + 1) se află pe axa Oy. Află m și coordonatele lui M.</p><ol class="rez-pasi"><li>Pe axa Oy, abscisa este 0: 2m − 6 = 0.</li><li>2m = 6, deci <strong>m = 3</strong>.</li><li>Ordonata: m + 1 = 4. Deci <strong>M(0, 4)</strong>.</li></ol></div>
+
+<div class="box randul" data-ok="4" data-tip="num"><h3>Rândul tău: un punct pe axa Ox</h3><p>Punctul P(3, 2a − 8) se află pe axa Ox. Cât este a?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Pe Ox ordonata este 0.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>2a − 8 = 0, deci 2a = 8 și <strong>a = 4</strong>.</p><p><b>Răspuns: 4</b></p></details></div>
+
+<div class="box"><h3>Exemplu rezolvat: reprezentarea punctelor</h3><p>Reprezintă punctele A(2, 4), B(–1, 3), C(–3, –2), D(4, –4), E(3, 0) și F(0, –3).</p>
+<p><strong>Rezolvare.</strong> Pentru fiecare punct: (1) pornești din O pe axa Ox până la abscisă; (2) mergi pe verticală cât arată ordonata. A: 2 la dreapta, 4 în sus. B: 1 la stânga, 3 în sus. C: 3 la stânga, 2 în jos. D: 4 la dreapta, 4 în jos. E(3, 0) e pe Ox, în dreapta lui O; F(0, –3) e pe Oy, sub O.</p></div>
+
+<div class="box ro" id="romania"><h3>Coordonatele din hărțile României</h3><p>Hărțile topografice și cadastrul României folosesc un sistem de coordonate plane numit <strong>Stereo 70</strong>, construit cu o proiecție stereografică centrată în jurul punctului de latitudine 46° N și longitudine 25° E, în centrul țării. Un loc din țară se dă și acolo printr-o pereche de numere, măsurate în metri.</p></div>
+
+<div class="box"><h3>Sfaturi pentru test</h3><ul>
+<li>Scrie întotdeauna <strong>(abscisa, ordonata)</strong>: întâi x, apoi y.</li>
+<li>Un punct pe axa <strong>Ox</strong> are <strong>y = 0</strong>; pe axa <strong>Oy</strong> are <strong>x = 0</strong>.</li>
+<li>Desenează caroiajul cu aceeași unitate pe ambele axe.</li>
+</ul></div>
+
+<div class="mini" data-at="probleme"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li>Un <strong>sistem de axe ortogonale</strong> (reper cartezian) = două axe <strong>perpendiculare</strong>, cu <strong>aceeași origine</strong> și <strong>aceeași unitate</strong>.</li>
+<li>Axa orizontală <strong>Ox</strong> este axa <strong>absciselor</strong>, axa verticală <strong>Oy</strong> este axa <strong>ordonatelor</strong>.</li>
+<li>Punctul <strong>M(a, b)</strong> are <strong>abscisa a</strong> și <strong>ordonata b</strong>; ordinea contează.</li>
+<li><strong>Origine</strong>: O(0, 0). <strong>Pe Ox</strong>: ordonata este 0. <strong>Pe Oy</strong>: abscisa este 0.</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Un <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> (reper cartezian) = două axe <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, cu <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> și <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Un <strong>sistem de axe ortogonale</strong> (reper cartezian) = două axe <strong>perpendiculare</strong>, cu <strong>aceeași origine</strong> și <strong>aceeași unitate</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Axa orizontală <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> este axa <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, axa verticală <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> este axa <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Axa orizontală <strong>Ox</strong> este axa <strong>absciselor</strong>, axa verticală <strong>Oy</strong> este axa <strong>ordonatelor</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Punctul <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> are <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> și <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>; ordinea contează.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Punctul <strong>M(a, b)</strong> are <strong>abscisa a</strong> și <strong>ordonata b</strong>; ordinea contează.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: O(0, 0). <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: ordonata este 0. <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: abscisa este 0.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Origine</strong>: O(0, 0). <strong>Pe Ox</strong>: ordonata este 0. <strong>Pe Oy</strong>: abscisa este 0.</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Scriu coordonatele în ordinea (ordonată, abscisă).”</s> <strong>Întâi <strong>abscisa</strong> (pe Ox), apoi <strong>ordonata</strong> (pe Oy): (x, y).</strong></li>
+<li><s>„Punctul (0, 4) e pe axa Ox.”</s> <strong>Abscisa 0 înseamnă că punctul e pe <strong>Oy</strong>.</strong></li>
+<li><s>„Pot alege unități diferite pe cele două axe.”</s> <strong>Reperul cartezian are aceeași unitate pe ambele axe.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u3.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 3).</p>
+
+<a class="urm" href="distanta-puncte.html"><small>Lecția următoare</small><b>Distanța dintre două puncte. Mijlocul și simetricul →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 3, Lecția 1, „Sistem de axe ortogonale în plan”.</li>
+<li><a href="https://epsg.io/3844">EPSG:3844, Pulkovo 1942(58) / Stereo 70</a>: proiecție stereografică oblică centrată la 46° N, 25° E, folosită pentru cadastru și hărți topografice în România.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>sistem de axe ortogonale</dt><dd>două axe perpendiculare cu aceeași origine și aceeași unitate (reper cartezian)</dd>
+<dt>abscisă</dt><dd>prima coordonată a unui punct, citită pe Ox</dd>
+<dt>ordonată</dt><dd>a doua coordonată a unui punct, citită pe Oy</dd>
+<dt>origine</dt><dd>punctul O(0, 0) în care se taie axele</dd>
+<dt>coordonate carteziene</dt><dd>perechea (abscisă, ordonată) care dă poziția unui punct</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="produsul-cartezian.html">Lecția anterioară: Produsul cartezian</a> · <a href="distanta-puncte.html">Lecția următoare: Distanța dintre două puncte</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>

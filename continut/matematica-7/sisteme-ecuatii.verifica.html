@@ -1,0 +1,64 @@
+<div class="lab" id="lab-sis-ver">
+<h3>Laborator: verifică o pereche (x, y)</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<div class="sis-ex">
+<p style="margin:6px 0">Sistemul: <b>x + y = 5</b> și <b>2x − y = 4</b>. Mută cursoarele până când perechea verifică amândouă ecuațiile.</p>
+<div class="ctrl" style="display:grid;gap:8px;margin:8px 0">
+<label>x = <b class="vx">0</b> <input type="range" class="rx" min="-2" max="8" step="1" value="0" style="width:100%"></label>
+<label>y = <b class="vy">0</b> <input type="range" class="ry" min="-2" max="8" step="1" value="0" style="width:100%"></label>
+</div>
+<svg viewBox="0 0 400 300" role="img" aria-label="Două drepte, graficele ecuațiilor, și punctul (x, y) care se mișcă; soluția sistemului este punctul în care dreptele se taie" style="max-width:420px;margin:0 auto;display:block;touch-action:none"></svg>
+</div>
+<div class="sis-pr" hidden></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Dreptele din desen (nu se cer în clasa a VII-a) arată de ce o pereche verifică amândouă ecuațiile doar într-un punct.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-sis-ver'), rx = lab.querySelector('.rx'), ry = lab.querySelector('.ry'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), ex = lab.querySelector('.sis-ex'), pr = lab.querySelector('.sis-pr');
+const mn = s => String(s).replace('-', '−');
+const X0 = 60, Y0 = 250, U = 28; // x din -2 la 8, y din -2 la 8
+const P = (x, y) => [X0 + (x + 2) * U - 2 * U + 0, Y0 - (y + 2) * U + 2 * U];
+function draw() {
+  const x = +rx.value, y = +ry.value;
+  lab.querySelector('.vx').textContent = mn(x); lab.querySelector('.vy').textContent = mn(y);
+  const px = (v) => 30 + (v + 2) * 34, py = (v) => 270 - (v + 2) * 26;
+  let g = '<g stroke="currentColor" stroke-opacity=".15">';
+  for (let i = -2; i <= 8; i++) g += `<line x1="${px(i)}" y1="${py(-2)}" x2="${px(i)}" y2="${py(8)}"/><line x1="${px(-2)}" y1="${py(i)}" x2="${px(8)}" y2="${py(i)}"/>`;
+  g += '</g>';
+  g += `<line x1="${px(-2)}" y1="${py(0)}" x2="${px(8)}" y2="${py(0)}" stroke="currentColor" stroke-width="2"/><line x1="${px(0)}" y1="${py(-2)}" x2="${px(0)}" y2="${py(8)}" stroke="currentColor" stroke-width="2"/>`;
+  g += `<line x1="${px(-2)}" y1="${py(7)}" x2="${px(7)}" y2="${py(-2)}" stroke="#c1121f" stroke-width="3.5"/>`; // y = 5 - x
+  g += `<line x1="${px(0)}" y1="${py(-4)}" x2="${px(6)}" y2="${py(8)}" stroke="#0b4f8a" stroke-width="3.5" clip-path="url(#cl)"/>`;
+  g += `<text x="${px(-1.7)}" y="${py(7.4)}" font-size="16" font-weight="700" fill="#c1121f">x + y = 5</text><text x="${px(3.6)}" y="${py(7.7)}" font-size="16" font-weight="700" fill="#0b4f8a">2x − y = 4</text>`;
+  g += `<circle cx="${px(x)}" cy="${py(y)}" r="9" fill="var(--acc)" stroke="#fff" stroke-width="2.5"/>`;
+  svg.innerHTML = '<defs><clipPath id="cl"><rect x="' + px(-2) + '" y="' + py(8) + '" width="' + (px(8) - px(-2)) + '" height="' + (py(-2) - py(8)) + '"/></clipPath></defs>' + g;
+  const e1 = x + y, e2 = 2 * x - y;
+  const c = ok => ok ? '<span style="color:var(--good)">✔ adevărat</span>' : '<span style="color:var(--bad)">✘ fals</span>';
+  out.innerHTML = `Perechea (${mn(x)}, ${mn(y)}):<br>x + y = ${mn(x)} + ${y < 0 ? '(' + mn(y) + ')' : y} = <b>${mn(e1)}</b>; trebuie 5: ${c(e1 === 5)}<br>2x − y = ${mn(2 * x)} − ${y < 0 ? '(' + mn(y) + ')' : y} = <b>${mn(e2)}</b>; trebuie 4: ${c(e2 === 4)}<br>` + (e1 === 5 && e2 === 4 ? '<b>Este soluția sistemului: S = {(3, 2)}.</b>' : e1 === 5 || e2 === 4 ? 'Verifică o singură ecuație: nu este soluția sistemului.' : 'Nu verifică niciuna dintre ecuații.');
+}
+rx.addEventListener('input', draw); ry.addEventListener('input', draw);
+const QS = [
+  ['x + y = 10 și x − y = 2', ['(5, 5)', '(6, 4)', '(7, 3)', '(4, 6)'], 1, '6 + 4 = 10 și 6 − 4 = 2.'],
+  ['2x + y = 9 și x − y = 0', ['(3, 3)', '(4, 1)', '(2, 5)', '(9, 0)'], 0, '2 · 3 + 3 = 9 și 3 − 3 = 0.'],
+  ['x + 2y = 7 și 3x − y = 0', ['(7, 0)', '(3, 2)', '(1, 3)', '(0, 0)'], 2, '1 + 6 = 7 și 3 − 3 = 0.'],
+  ['3x − y = 7 și x + y = 5', ['(2, 3)', '(3, 2)', '(4, 1)', '(1, 4)'], 1, '9 − 2 = 7 și 3 + 2 = 5.']
+];
+let k = 0, ok = 0, prima = true;
+function intreaba() {
+  if (k >= QS.length) { pr.innerHTML = `<b>Gata: ${ok} din ${QS.length} din prima încercare.</b> Apasă din nou „Provocare” ca să repeți.`; return; }
+  const q = QS[k];
+  pr.innerHTML = `<b>${k + 1} din ${QS.length}:</b> Care pereche este soluția sistemului <b>${q[0]}</b>?<div class="tabs" style="margin-top:8px">${q[1].map((o, i) => `<button data-a="${i}">${o}</button>`).join('')}</div><div class="fb" style="margin-top:8px"></div>`;
+  pr.querySelectorAll('[data-a]').forEach(b => b.addEventListener('click', () => {
+    const fb = pr.querySelector('.fb');
+    if (+b.dataset.a === q[2]) { if (prima) ok++; prima = true; pr.querySelectorAll('[data-a]').forEach(x => x.disabled = true); fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q[3]} <button class="nxt" style="min-height:44px">${k + 1 < QS.length ? 'Următoarea ▸' : 'Vezi scorul ▸'}</button>`; fb.querySelector('.nxt').addEventListener('click', () => { k++; intreaba(); }); }
+    else { prima = false; b.disabled = true; fb.innerHTML = '<span style="color:var(--bad)">✘ Nu încă.</span> Verifică perechea în <b>amândouă</b> ecuațiile.'; }
+  }));
+}
+lab.querySelectorAll('[data-m]').forEach(bt => bt.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === bt));
+  const p = bt.dataset.m === 'pr'; ex.hidden = p; pr.hidden = !p;
+  if (p) { k = 0; ok = 0; prima = true; out.innerHTML = ''; intreaba(); } else draw();
+}));
+draw();
+}
+</script>

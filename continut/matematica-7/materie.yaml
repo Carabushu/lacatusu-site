@@ -11,7 +11,9 @@ unitati:
   - titlu: Mulțimea numerelor reale
     lectii: [radacina-patrata, multimea-reale, reguli-radicali, adunarea-scaderea-reale, inmultirea-impartirea-reale, puterea-intreaga, rationalizarea, media-ponderata-geometrica, ecuatia-x2-a, numere-reale]
   - titlu: Ecuații și sisteme de ecuații liniare
+    lectii: [egalitati, ecuatii-gradul-1, sisteme-ecuatii, probleme-ecuatii, ecuatii-sisteme]
   - titlu: Elemente de organizare a datelor
+    lectii: [produsul-cartezian, sistem-axe, distanta-puncte, dependente-functionale, diagrame-frecvente, organizarea-datelor]
   - titlu: Patrulaterul
     lectii: [patrulaterul-convex, paralelogramul, linia-mijlocie, dreptunghiul, rombul, patratul, trapezul, perimetre-arii, patrulaterul]
   - titlu: Cercul

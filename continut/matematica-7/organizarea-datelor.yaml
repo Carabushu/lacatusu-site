@@ -1,0 +1,124 @@
+slug: organizarea-datelor
+titlu: "Recapitulare: Organizarea datelor"
+eticheta: "Matematică · Unitatea 3 · Recapitulare"
+intrebare: "Poți rezolva tot testul de la finalul unității 3, fără manual?"
+intro: "Aici strângi tot ce ai învățat în unitate: **produsul cartezian**, **sistemul de axe**, **distanța, mijlocul și simetricul**, **dependențele funcționale** și **diagramele**. Apoi încerci testele recapitulative, cu notă."
+durata: cam 40 de minute
+descriere: "Recapitulare pentru unitatea Elemente de organizare a datelor, matematică clasa a VII-a: produs cartezian, sistem de axe ortogonale, distanța dintre două puncte, mijlocul unui segment, dependențe funcționale, diagrame și frecvențe, cu exemple rezolvate și teste recapitulative."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un sistem de axe cu trei puncte unite într-un triunghi și, alături, trei bare de diagramă">
+  <g stroke="#fff" stroke-width="3" fill="none" opacity=".7"><path d="M40 300H230M70 340V70"/></g>
+  <path d="M100 270L190 270L145 150Z" fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+  <g fill="#ffd166"><circle cx="100" cy="270" r="8"/><circle cx="190" cy="270" r="8"/><circle cx="145" cy="150" r="8"/></g>
+  <g fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="3"><rect x="260" y="230" width="30" height="70"/><rect x="300" y="170" width="30" height="130"/><rect x="340" y="200" width="30" height="100"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24" text-anchor="middle"><text x="150" y="60" fill="#ffd166">Unitatea 3</text><text x="200" y="372">Organizarea datelor</text></g>
+  </svg>
+desen_note:
+  "Unitatea 3": "Unitatea cuprinde două lecții: produsul cartezian cu reperul cartezian și dependențele funcționale cu diagramele."
+ghiceste:
+  intrebare: "Care dintre afirmații este adevărată pentru orice mulțimi nevide finite A și B?"
+  variante: "a) A × B = B × A · b) card(A × B) = card(B × A) · c) card(A × B) = card A + card B"
+  raspuns: |
+    **b)** card(A × B) = card A · card B = card(B × A). Dar A × B și B × A **nu** sunt în general egale (perechile sunt ordonate), iar cardinalul se **înmulțește**, nu se adună.
+toc_extra: []
+sectiuni:
+- id: tabel
+  titlu: "Tot ce trebuie să știi"
+  toc: Tabelul noțiunilor
+  md: |
+    :::cards
+    **Perechea ordonată** (a, b) = (c, d) ⇔ a = c și b = d.
+    **Produsul cartezian** A × B = {(a, b) | a ∈ A, b ∈ B}; card(A × B) = card A · card B.
+    **Reperul cartezian** Ox (abscisele), Oy (ordonatele); M(a, b); pe Ox ordonata e 0, pe Oy abscisa e 0.
+    **Distanța** AB = √((x<sub>B</sub> − x<sub>A</sub>)² + (y<sub>B</sub> − y<sub>A</sub>)²).
+    **Mijlocul** M((x<sub>A</sub> + x<sub>B</sub>) : 2, (y<sub>A</sub> + y<sub>B</sub>) : 2); simetricul: x<sub>A′</sub> = 2x<sub>M</sub> − x<sub>A</sub>.
+    **Dependența funcțională** din fiecare element din A pornește exact o săgeată; tabel, diagramă, grafic.
+    **Date** frecvența, bare, cerc (100%), poligonul frecvențelor, media.
+    :::
+
+    [[mini]]
+- id: sortare
+  titlu: "Ce formulă pentru ce?"
+  toc: Sortare
+  md: |
+    :::sortare Din ce lecție vine?
+    nota: La test, recunoașterea lecției te ajută să alegi repede formula potrivită.
+    cutii: Produsul cartezian | Reperul și distanța | Dependențe și date
+    - card(A × B) = m · n | 1 | Cardinalul produsului se obține prin înmulțire.
+    - (a, b) = (c, d) ⇒ a = c și b = d | 1 | Egalitatea perechilor ordonate.
+    - A × B ≠ B × A | 1 | Ordinea elementelor într-o pereche contează.
+    - AB² = (x<sub>B</sub> − x<sub>A</sub>)² + (y<sub>B</sub> − y<sub>A</sub>)² | 2 | Teorema lui Pitagora în reper.
+    - x<sub>M</sub> = (x<sub>A</sub> + x<sub>B</sub>) : 2 | 2 | Mijlocul unui segment.
+    - punctul M(a, 0) este pe axa Ox | 2 | Un punct pe Ox are ordonata 0.
+    - fiecărui element din A i se asociază unul singur din B | 3 | Definiția dependenței funcționale.
+    - frecvența = de câte ori apare o valoare | 3 | Noțiune din organizarea datelor.
+    - suma felilor este 100% | 3 | Diagrama circulară reprezintă un întreg.
+    - poligonul frecvențelor | 3 | Unește punctele (valoare, frecvență).
+    :::
+
+    [[lab atelier]]
+
+    [[mini]]
+- id: test
+  titlu: "Cum arată testul"
+  toc: Testul
+  md: |
+    Testul de la finalul unității are exerciții cu **alegere** (egalitatea perechilor, cardinalul produsului), **completare** (coordonatele unui punct, un tabel de preț, un procent dintr-o diagramă), **adevărat/fals** pe un grafic și **probleme** cu rezolvare completă: A × B și B × A, puncte în reper, distanțe, o distanță dată.
+
+    :::rezolvat Exemplu rezolvat: un capăt necunoscut
+    Fie A(x, 1) și B(0, 4). Află x pentru care AB = 5.
+    - AB² = (0 − x)² + (4 − 1)² = x² + 9.
+    - Din AB = 5 obții x² + 9 = 25, deci x² = 16.
+    - Rezultă **x = 4** sau **x = –4** (ambele convin).
+    :::
+
+    :::randul Rândul tău: un tabel de frecvențe
+    Într-o clasă, 7 elevi fac baschet, 10 fotbal, 5 handbal și 3 volei; ceilalți 5 nu fac niciun sport. Câți elevi are clasa?
+    raspuns: 30
+    indiciu: Adună toate grupurile, inclusiv elevii fără sport.
+    rezolvare: 7 + 10 + 5 + 3 + 5 = **30** de elevi.
+    :::
+
+    Treci acum la testele cu notă, 10 variante a câte 10 întrebări:
+
+    :::box Testele recapitulative
+    **[Teste recapitulative, unitatea 3](teste-u3.html)**: 10 teste a câte 10 întrebări, cu notă de la 1 la 10.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**(a, b) = (c, d)** ⇔ **a = c** și **b = d**; **card(A × B) = card A · card B**."
+- "**M(a, b)**: abscisa a pe **Ox**, ordonata b pe **Oy**; pe Ox ordonata este 0, pe Oy abscisa este 0."
+- "**AB = √((x<sub>B</sub> − x<sub>A</sub>)² + (y<sub>B</sub> − y<sub>A</sub>)²)**; mijlocul = **media** coordonatelor."
+- "**Dependență funcțională**: din **fiecare** element din A pornește **o singură** săgeată."
+- "**Diagrama circulară** (100%) pentru procente, **barele** pentru comparații, **poligonul frecvențelor** pentru frecvențe."
+greseli:
+- ["card(A × B) = card A + card B.", "Cardinalul se obține **înmulțind**."]
+- ["Mijlocul are coordonatele diferențelor.", "Mijlocul are coordonatele **mediilor** coordonatelor capetelor."]
+- ["Din orice element din A pot porni mai multe săgeți.", "Într-o dependență funcțională, din fiecare element din A pornește **exact o** săgeată."]
+glosar:
+- [produs cartezian, "mulțimea tuturor perechilor ordonate cu primul element din A și al doilea din B"]
+- [reper cartezian, "două axe perpendiculare cu aceeași origine și aceeași unitate"]
+- [frecvență, "numărul care arată de câte ori apare o valoare"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 3, „Recapitulare și evaluare”."
+linkuri_subsol:
+- [diagrame-frecvente.html, "Lecția anterioară: Diagrame și poligonul frecvențelor"]
+- [teste-u3.html, "Teste recapitulative: unitatea 3"]
+intrebari:
+- {id: "m3z-m1", at: tabel, sec: tabel, t: num, q: "card A = 4 și card B = 6. Cât este card(A × B)?", a: 24, e: "4 · 6 = 24."}
+- {id: "m3z-m2", at: tabel, sec: tabel, t: mcq, q: "Punctul P(0, 7) se află:", o: ["pe Ox", "pe Oy", "în origine", "nu se știe"], a: 1, e: "Abscisa 0 ⇒ pe Oy."}
+- {id: "m3z-m3", at: tabel, sec: tabel, t: num, q: "A(2, 0) și B(2, 9). Cât este AB?", a: 9, e: "Segment vertical: 9 − 0 = 9."}
+- {id: "m3z-m4", at: sortare, sec: sortare, t: tf, q: "Frecvența unei valori este numărul de apariții ale acelei valori.", a: true, e: "Aceasta este definiția frecvenței."}
+- {id: "m3z-m5", at: sortare, sec: sortare, t: num, q: "Mijlocul lui AB, cu A(0, 0) și B(8, 6), are abscisa:", a: 4, e: "(0 + 8) : 2 = 4."}
+- {id: "m3z-m6", at: sortare, sec: sortare, t: tf, q: "Într-o dependență funcțională, pot exista două săgeți care pornesc din același element din A.", a: false, e: "Fiecărui element din A i se asociază un unic element din B."}
+- {id: "m3z-m7", at: test, sec: test, t: num, q: "Dacă x² + 9 = 25 și x > 0, cât este x?", a: 4, e: "x² = 16, x = 4."}
+- {id: "m3z-m8", at: test, sec: test, t: num, q: "Într-o clasă sunt 12 + 9 + 4 + 5 elevi și încă 2 fără sport. Câți elevi are clasa?", a: 32, e: "12 + 9 + 4 + 5 + 2 = 32."}
+- {id: "m3z-1", at: final, sec: tabel, t: num, q: "A = {1, 2, 3} și B = {0, 5}. Câte elemente are B × A?", a: 6, e: "2 · 3 = 6."}
+- {id: "m3z-2", at: final, sec: tabel, t: mcq, q: "Dacă (x, 5) = (–2, 5), atunci x este:", o: ["5", "–2", "3", "–5"], a: 1, e: "Elementele de pe aceleași poziții sunt egale."}
+- {id: "m3z-3", at: final, sec: tabel, t: num, q: "A(–3, 1) și B(3, 9). Cât este AB?", a: 10, e: "√(6² + 8²) = 10."}
+- {id: "m3z-4", at: final, sec: tabel, t: mcq, q: "Simetricul lui A(1, 1) față de M(2, 3) este:", o: ["(3, 5)", "(1, 3)", "(0, –1)", "(–3, –5)"], a: 0, e: "(2 · 2 − 1, 2 · 3 − 1) = (3, 5)."}
+- {id: "m3z-5", at: final, sec: sortare, t: tf, q: "Regula 1 → a, 1 → b de la A = {1} la B = {a, b} este dependență funcțională.", a: false, e: "Lui 1 i se asociază două elemente."}
+- {id: "m3z-6", at: final, sec: sortare, t: num, q: "În diagrama circulară a 500 de elevi, 24% aleg înotul. Câți elevi sunt?", a: 120, e: "24% din 500 = 120."}
+- {id: "m3z-7", at: final, sec: test, t: num, q: "A(x, 2) și B(0, 6), cu x > 0. Pentru ce x avem AB = 5?", a: 3, e: "x² + 16 = 25 ⇒ x = 3."}
+- {id: "m3z-8", at: final, sec: test, t: match, q: "Potrivește.", pairs: [["card(A × B)", "card A · card B"], ["mijlocul lui AB", "media coordonatelor"], ["frecvența", "numărul de apariții"], ["diagrama circulară", "suma 100%"]], e: "Noțiunile de bază ale unității."}
