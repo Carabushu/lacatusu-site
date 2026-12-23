@@ -1,0 +1,96 @@
+slug: verbe-vouloir
+titlu: "Le présent du verbe « vouloir »"
+eticheta: "Limba franceză · Unitatea 3 · Lecția 6 din 10"
+intrebare: "Cum spui „vreau să merg la patinoar” și „ei vor să cânte”?"
+intro: "Rubrica *Je m'entraîne en grammaire* (2): verbul **vouloir** (a vrea) la prezent: *je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent*. După el vine **infinitivul**."
+durata: cam 20 de minute
+descriere: "Verbul vouloir la prezent în franceză, clasa a VII-a: je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent, negație, întrebare, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🙋</text><text x="290" y="150" font-size="90" text-anchor="middle">⛸️</text><text x="110" y="300" font-size="90" text-anchor="middle">🎁</text><text x="290" y="300" font-size="90" text-anchor="middle">🎉</text></svg>
+ghiceste:
+  intrebare: "Cum spui „Noi vrem să mergem la cinema”?"
+  variante: "a) Nous voulons aller au cinéma. · b) Nous veulent aller au cinéma. · c) Nous voulez aller au cinéma."
+  raspuns: |
+    **a) Nous voulons aller au cinéma.** Cu *nous*: *voulons*; cu *vous*: *voulez*; cu *ils*: *veulent*.
+sectiuni:
+- id: conjugaison
+  titlu: "La conjugaison"
+  toc: Conjugarea
+  md: |
+    | Pronume | vouloir | Exemplu |
+    |---|---|---|
+    | je | **veux** | *Je veux ranger mes affaires.* |
+    | tu | **veux** | *Tu veux arriver à temps ?* |
+    | il / elle / on | **veut** | *Il veut aller au cinéma.* |
+    | nous | **voulons** | *Nous voulons faire du ski.* |
+    | vous | **voulez** | *Vous voulez déjeuner ici ?* |
+    | ils / elles | **veulent** | *Ils veulent lire ce roman.* |
+
+    **Negația:** *Tu ne veux pas faire du ski.* **Întrebarea:** *Veux-tu… ?* / *Est-ce que tu veux… ?*
+
+    **Mai politicos:** *Je voudrais…* (aș vrea…).
+
+    :::ordine Cuvinte în ordine: vouloir + infinitiv
+    mod: cuvinte
+    limba: fr
+    - Nous / voulons / faire / une fête. || Vouloir + infinitiv. || Vrem să facem o petrecere.
+    - Tu / veux / venir / avec nous. || Veux. || Vrei să vii cu noi.
+    - Ils / ne / veulent / pas / partir. || Ne … pas. || Ei nu vor să plece.
+    :::
+
+    [[lab vouloir]]
+
+    [[mini]]
+- id: pratique
+  titlu: "Pratique"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: completează
+    *— Vous ___ nous accompagner ? — Oui, nous ___ bien.*
+    - Prima: *vous* → *voulez*.
+    - A doua: *nous* → *voulons*.
+    - Răspuns: ***voulez***, ***voulons***.
+    :::
+
+    :::randul Rândul tău: forma
+    Completează: *Mes amis ___ chanter à la fête.*
+    raspuns: veulent
+    indiciu: *Mes amis* = *ils*.
+    rezolvare: *Mes amis **veulent** chanter à la fête.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**vouloir**: **veux, veux, veut, voulons, voulez, veulent**."
+- "După **vouloir**: **infinitiv**: *Je veux partir*."
+- "Negația: **ne veux pas**."
+- "Politicos: **Je voudrais…**"
+- "**Ils veulent** (nu *voulent*)."
+greseli:
+- ["il veux", "*il **veut***"]
+- ["ils voulent", "*ils **veulent***"]
+- ["je veux partis", "*je veux **partir***"]
+glosar:
+- ["vouloir", "a vrea"]
+- ["je veux", "vreau"]
+- ["nous voulons", "vrem"]
+- ["ils veulent", "ei vor"]
+- ["je voudrais", "aș vrea"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 3, „Je m'entraîne en grammaire : Le présent du verbe vouloir”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["nombres-60-100.html", "Lecția anterioară: Les nombres de 60 à 100"]
+- ["pronom-cod.html", "Lecția următoare: Le pronom complément d'objet direct"]
+intrebari:
+- {"id": "f3f-m1", "at": "conjugaison", "sec": "conjugaison", "t": "mcq", "q": "„Il ___ aller au cinéma.”", "o": ["veut", "veux", "voulons", "veulent"], "a": 0, "e": "Veut."}
+- {"id": "f3f-m2", "at": "conjugaison", "sec": "conjugaison", "t": "mcq", "q": "„Nous ___ faire du ski.”", "o": ["voulons", "voulez", "veulent", "veut"], "a": 0, "e": "Voulons."}
+- {"id": "f3f-m3", "at": "pratique", "sec": "pratique", "t": "mcq", "q": "„Ils ___ chanter.”", "o": ["veulent", "voulent", "veut", "voulez"], "a": 0, "e": "Veulent."}
+- {"id": "f3f-m4", "at": "pratique", "sec": "pratique", "t": "tf", "q": "După „vouloir” verbul e la infinitiv.", "a": true, "e": "Infinitiv."}
+- {"id": "f3f-1", "at": "final", "sec": "conjugaison", "t": "mcq", "q": "„Je ___ ranger.”", "o": ["veux", "veut", "voulez", "veulent"], "a": 0, "e": "Veux."}
+- {"id": "f3f-2", "at": "final", "sec": "conjugaison", "t": "mcq", "q": "„Vous ___ déjeuner ici ?”", "o": ["voulez", "voulons", "veulent", "veut"], "a": 0, "e": "Voulez."}
+- {"id": "f3f-3", "at": "final", "sec": "conjugaison", "t": "mcq", "q": "„Tu ___ venir ?”", "o": ["veux", "veut", "voulez", "veulent"], "a": 0, "e": "Veux."}
+- {"id": "f3f-4", "at": "final", "sec": "conjugaison", "t": "match", "q": "Asociază.", "pairs": [["je", "veux"], ["il", "veut"], ["nous", "voulons"], ["ils", "veulent"]], "e": "Vouloir."}
+- {"id": "f3f-5", "at": "final", "sec": "conjugaison", "t": "tf", "q": "„Ils voulent” e forma corectă.", "a": false, "e": "Veulent."}
+- {"id": "f3f-6", "at": "final", "sec": "pratique", "t": "mcq", "q": "Negația corectă:", "o": ["Tu ne veux pas venir.", "Tu veux ne pas venir.", "Tu ne pas veux venir.", "Tu veux pas ne venir."], "a": 0, "e": "Ne … pas."}
+- {"id": "f3f-7", "at": "final", "sec": "pratique", "t": "mcq", "q": "„Je voudrais” înseamnă:", "o": ["aș vrea", "vreau", "voi vrea", "am vrut"], "a": 0, "e": "Politicos."}
+- {"id": "f3f-8", "at": "final", "sec": "pratique", "t": "tf", "q": "„Veux-tu venir ?” e o întrebare.", "a": true, "e": "Inversiune."}
