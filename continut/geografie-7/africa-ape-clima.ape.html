@@ -34,6 +34,7 @@ const k = o => ({ ...base, ...o });
 const S = (ids, cheie) => Object.fromEntries(ids.map(i => [i, cheie]));
 harta(document.getElementById('lab-af-ape'), {
   date: '../harti/africa-fizica.json',
+  cursor: 'Ce arată harta',
   titlu: 'Harta apelor Africii',
   culori: { u: ['#e8dcae', 'uscat'], apa: ['#9cc3e6', 'alte ape'], med: ['#c1121f', 'spre Marea Mediterană'], atl: ['#0b4f8a', 'spre Oceanul Atlantic'], ind: ['#7b2d91', 'spre Oceanul Indian'], int: ['#b4530a', 'fără ieșire la mare'], tec: ['#1565c0', 'lac tectonic'], ant: ['#2e7d32', 'lac de acumulare'] },
   cadre: [

@@ -24,6 +24,7 @@ const base = { tara: 'pod', 'depresiunea-congo': 'dep', 'podisul-shaba': 'sha', 
 VEC.forEach(v => base[v] = 'vec');
 harta(document.getElementById('lab-congo'), {
   date: '../harti/rd-congo.json',
+  cursor: 'Ce arată harta',
   titlu: 'Harta Republicii Democratice Congo',
   culori: { dep: ['#2e7d32', 'Depresiunea Congo (pădure ecuatorială)'], pod: ['#c9d98a', 'podișuri'], sha: ['#d9a648', 'Podișul Shaba'], mun: ['#8d6e63', 'munții din est'], apa: ['#2f6db5', 'fluvii și lacuri'], vec: ['#ddd6c6', 'state vecine'] },
   cadre: [

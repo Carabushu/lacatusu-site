@@ -127,7 +127,7 @@ linkuri_subsol:
 intrebari:
 - {id: "af7-m1", at: urbanizare, sec: urbanizare, t: tf, q: "Africa are cel mai mic grad de urbanizare dintre continente.", a: true, e: "Doar cam 46% din africani trăiesc la oraș."}
 - {id: "af7-m2", at: urbanizare, sec: urbanizare, t: num, q: "În 2020, Africa avea 3 orașe cu peste 10 milioane de locuitori, 6 cu 5–10 milioane și 59 cu 1–5 milioane. Câte orașe milionare avea?", a: 68, e: "3 + 6 + 59 = 68."}
-- {id: "af7-m3", at: mari, sec: mari, t: mcq, q: "Kinshasa este capitala statului:", o: ["Angola", "R.D. Congo", "Nigeria"], a: 1, e: "Kinshasa e pe malul stâng al fluviului Congo."}
+- {id: "af7-m3", at: mari, sec: mari, t: mcq, q: "Kinshasa este capitala statului:", o: ["Angola", "R.D. Congo", "Republica Congo"], a: 1, e: "Kinshasa e capitala R.D. Congo, pe malul stâng al fluviului Congo; vecina Republica Congo are capitala Brazzaville."}
 - {id: "af7-m4", at: mari, sec: mari, t: mcq, q: "Ce oraș african e numit „capitala safari”?", o: ["Nairobi", "Cairo", "Dar es Salaam"], a: 0, e: "Nairobi, capitala Kenyei, e înconjurat de un parc național."}
 - {id: "af7-m5", at: mahalale, sec: mahalale, t: tf, q: "Mahalalele sunt cartiere sărace de la marginea marilor orașe.", a: true, e: "De exemplu Kibera, în Nairobi."}
 - {id: "af7-1", at: final, sec: mari, t: mcq, q: "Care este cel mai populat oraș al Africii?", o: ["Lagos", "Kinshasa", "Cairo", "Johannesburg"], a: 2, e: "Cairo, capitala Egiptului."}
@@ -135,5 +135,5 @@ intrebari:
 - {id: "af7-3", at: final, sec: urbanizare, t: tf, q: "Orașele Africii cresc mai repede decât ale oricărui alt continent.", a: true, e: "Africa are cea mai rapidă creștere urbană din lume."}
 - {id: "af7-4", at: final, sec: mahalale, t: mcq, q: "De ce apar mahalalele la marginea orașelor africane?", o: ["mulți oameni vin de la sat mai repede decât se pot construi case și rețele", "bogații se mută la marginea orașului", "orașele au prea puțini locuitori", "e interzis să construiești în centru"], a: 0, e: "Migrația rapidă de la sat la oraș creează cartiere sărace, fără apă și canalizare."}
 - {id: "af7-5", at: final, sec: mari, t: match, q: "Potrivește orașul cu țara lui.", pairs: [["Cairo", "Egipt"], ["Lagos", "Nigeria"], ["Nairobi", "Kenya"], ["Dar es Salaam", "Tanzania"]], e: "Marile orașe ale Africii."}
-- {id: "af7-6", at: final, sec: mari, t: mcq, q: "Unde se formează un megalopolis african?", o: ["în Deșertul Sahara", "pe coasta Golfului Guineei, între Abidjan și Lagos", "în Podișul Etiopiei", "în Insula Madagascar"], a: 1, e: "Coridorul Abidjan–Lagos, lung de aproape 1 000 km; celălalt e Delta Nilului."}
+- {id: "af7-6", at: final, sec: mari, t: mcq, q: "Unde se formează un megalopolis african?", o: ["pe valea fluviului Congo, între Kisangani și Kinshasa", "pe coasta Golfului Guineei, între Abidjan și Lagos", "în Podișul Etiopiei", "în Insula Madagascar"], a: 1, e: "Coridorul Abidjan–Lagos, lung de aproape 1 000 km; celălalt e Delta Nilului."}
 - {id: "af7-7", at: final, sec: mahalale, t: tf, q: "Mahalalele sunt considerate focare de boli pentru că nu au apă curată și canalizare.", a: true, e: "Lipsa apei curate și a canalizării răspândește bolile."}

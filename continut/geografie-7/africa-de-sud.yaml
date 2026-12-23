@@ -1,0 +1,142 @@
+slug: africa-de-sud
+titlu: "Studiu de caz: Africa de Sud"
+eticheta: "Geografie · Unitatea 2 · Studiu de caz"
+intrebare: "De ce, deși e la peste 13 000 km de noi, Africa de Sud are iarna exact aceeași oră ca România?"
+intro: "Afli cum arată capătul de sud al Africii, cine trăiește aici, câte limbi oficiale are și de ce economia ei e cea mai dezvoltată de pe continent."
+durata: cam 20 de minute
+descriere: "Africa de Sud – studiu de caz, geografie clasa a VII-a: Capul Acelor, Podișul Karoo, Munții Scorpiei (Drakensberg), Kalahari, fluviul Orange, veld, populația, limbile, apartheidul, orașele și economia."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Vârful de sud al Africii, între două oceane">
+  <path d="M60 20 L340 20 L330 130 L290 230 L230 300 L160 320 L110 300 L80 200 L70 100Z" fill="#ffd166" stroke="#fff" stroke-width="3"/>
+  <path d="M150 315 L165 345 L175 318" fill="#ffd166" stroke="#fff" stroke-width="3"/>
+  <circle cx="165" cy="345" r="6" fill="#fff"/>
+  <text x="40" y="250" fill="#fff" font-size="18" text-anchor="middle">Atlantic</text>
+  <text x="350" y="300" fill="#fff" font-size="18" text-anchor="middle">Indian</text>
+  <text x="200" y="385" fill="#fff" font-size="18" text-anchor="middle">Capul Acelor</text>
+  </svg>
+desen_note:
+  "Atlantic": "Oceanul Atlantic scaldă țărmul de vest, unde curentul rece al Benguelei face clima foarte uscată."
+  "Indian": "Oceanul Indian scaldă țărmul de est; de aici vin ploile, care scad spre vest."
+  "Capul Acelor": "Punctul extrem sudic al Africii (Capul Agulhas), în Africa de Sud."
+ghiceste:
+  intrebare: "Câte capitale crezi că are Africa de Sud?"
+  variante: "a) trei · b) două · c) una"
+  raspuns: |
+    **a) Trei.** Pretoria e capitala administrativă (guvernul), Cape Town capitala legislativă (parlamentul), iar Bloemfontein capitala juridică (curtea supremă). E un caz unic în Africa.
+laborator_start: harta
+sectiuni:
+- id: natura
+  titlu: "La capătul de sud al Africii"
+  toc: Natura
+  md: |
+    [[lab harta]]
+
+    **Africa de Sud** se află în sudul continentului. Aici e **Capul Acelor** (Agulhas), **punctul extrem sudic** al Africii, și e singurul stat cu ieșire la **ambele oceane** care mărginesc Africa: **Atlanticul** și **Indianul**. Are o **formă perforată**: teritoriul ei „înfășoară” complet statul **Lesotho**.
+
+    **Relieful**: două treimi din țară sunt un **podiș înalt** (de exemplu **Podișul Karoo**). El e despărțit de câmpiile de pe țărm de **munți**: **Munții Capului** și **Munții Scorpiei** (Drakensberg, „Muntele Dragonului”), cu vârful **Mafadi** (3 475 m în manual; măsurătorile din 2002 dau circa 3 450 m). Spre nord, podișul trece într-o depresiune deșertică, **Deșertul Kalahari**.
+
+    [[mini]]
+- id: clima
+  titlu: "Clima, apele, natura"
+  toc: Clima
+  md: |
+    Clima e **tropicală**, dar foarte diferită de la est la vest. Ploile vin cu vânturile de pe **Oceanul Indian** și **scad spre vest**. Pe coasta de vest, curentul rece al **Benguelei** face clima și mai uscată. Sud-vestul (Regiunea Capului) are climă **mediteraneană**.
+
+    **Apele** sunt puține: **Orange** (cel mai mare fluviu al țării, folosit pentru **irigații** și **energie**) și **Limpopo** („Fluviul Elefanților”).
+
+    **Natura** e variată: **savane** cu ierburi înalte (**veld**), tufișuri și ierburi rare în semideșert și deșert, păduri și vegetație mediteraneană. Multe animale (antilopa bontebok, zebra de munte) sunt ocrotite în **rezervații și parcuri naționale**.
+
+    :::ro În România: aceeași oră, iarna
+    Africa de Sud folosește ora **UTC+2**, ca România iarna. De aceea, deși e la peste 13 000 km, iarna ceasurile arată la fel în București și la Pretoria: țările sunt aproape pe aceleași **meridiane**, nu pe aceleași paralele. Vara, România trece la ora de vară (UTC+3) și e cu o oră înainte, pentru că Africa de Sud nu schimbă ora.
+    :::
+
+    [[mini]]
+- id: oameni
+  titlu: "Națiunea curcubeului"
+  toc: Oamenii
+  md: |
+    Africa de Sud are **62 de milioane** de locuitori (a **șasea** țară din Africa), iar populația crește: are mulți copii și primește mulți **imigranți** (cei mai mulți din Africa, circa 5% din populație). Oamenii trăiesc mai ales în **estul** țării și pe coasta de sud și sud-est. Peste două treimi (**68%**) locuiesc la **oraș**.
+
+    E o țară **multiculturală**: **negri** (bantu, boșimani, hotentoți), **albi** (urmași ai coloniștilor europeni), **asiatici** și **metiși**. Are **12 limbi oficiale** (printre ele isiZulu, isiXhosa, afrikaans, engleza; din 2023, și **limbajul semnelor**). Cei mai mulți sunt **creștini**.
+
+    Între **1948** și începutul anilor 1990, țara a avut **apartheid**: o politică de **separare a raselor**, în care negrii, deși majoritari, nu aveau multe drepturi (nici măcar pe acela de a circula liber). Apartheidul s-a încheiat cu primele **alegeri libere pentru toți**, în **1994**, când **Nelson Mandela** a devenit președinte.
+
+    :::randul Rândul tău: cât a durat apartheidul?
+    Politica de apartheid a început oficial în 1948 și s-a încheiat cu alegerile libere din 1994. Câți ani a durat?
+    raspuns: 46 | ani
+    indiciu: Scade anul de început din anul de sfârșit.
+    rezolvare: 1994 − 1948 = **46 de ani**.
+    :::
+
+    **Orașele**: cinci mari zone metropolitane: **Johannesburg** (cel mai mare, centrul economic și financiar), **Cape Town**, **Durban**, **Pretoria** și Port Elizabeth. E singurul stat african cu **trei capitale**: **Pretoria** (administrativă), **Cape Town** (legislativă) și **Bloemfontein** (juridică).
+
+    [[mini]]
+- id: economia
+  titlu: "Cea mai dezvoltată economie a Africii"
+  toc: Economia
+  md: |
+    Africa de Sud are **cea mai dezvoltată și diversificată economie** din Africa. E lider mondial în **minerit**: **aur**, **diamante**, uraniu, cărbune, fier și **platină**.
+
+    :::sortare Din ce trăiește Africa de Sud?
+    cutii: minerit | industrie | agricultură
+    - aur | 1 | Unul dintre marii producători ai lumii.
+    - diamante | 1 | Extrase din mine adânci.
+    - platină | 1 | Metal rar, folosit și la mașini.
+    - autovehicule | 2 | Fabrici moderne de mașini.
+    - electronice | 2 | Industrie cu tehnologie nouă.
+    - programe și telecomunicații | 2 | Industria tehnologiei informației.
+    - viță-de-vie | 3 | În Regiunea Capului, cu climă mediteraneană.
+    - citrice | 3 | Portocale și lămâi pentru export.
+    - oi și capre | 3 | Crescute pe podișuri.
+    :::
+
+    **Serviciile** sunt motorul economiei: țara are cea mai mare rețea de **drumuri și căi ferate** din Africa și e **prima destinație turistică** a continentului.
+
+    :::rezolvat Exemplu rezolvat: densitatea Africii de Sud
+    Africa de Sud are cam 62 de milioane de locuitori pe cam 1 220 000 km². Ce densitate medie are?
+    - Densitatea = locuitori : suprafață.
+    - 62 000 000 : 1 220 000 ≈ **51 loc./km²** (manualul dă 51,8).
+    - E mai mare decât în R.D. Congo (cam 45), dar mai mică decât în România (cam 80). Oamenii se strâng în est și în orașe; vestul uscat e aproape gol.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Africa de Sud are **Capul Acelor**, punctul extrem sudic al Africii, și iese la **ambele oceane**; înconjoară statul **Lesotho**."
+- "Relief: **podiș înalt** (**Karoo**), munți (**Munții Scorpiei**, vârful Mafadi), Deșertul **Kalahari** la nord."
+- "Climă tropicală, mai uscată spre vest (curentul **Benguelei**); sud-vestul e **mediteranean**; fluvii: **Orange**, Limpopo; savana se numește **veld**."
+- "62 de milioane de locuitori, țară **multiculturală**, cu **12 limbi oficiale**; **apartheid** între 1948 și 1994."
+- "**Trei capitale**: **Pretoria**, **Cape Town**, **Bloemfontein**; cel mai mare oraș: **Johannesburg**."
+- "Cea mai dezvoltată economie a Africii: **minerit** (aur, diamante, platină), industrie modernă, turism."
+greseli:
+- ["Capitala Africii de Sud este Johannesburg.", "Johannesburg e cel mai mare oraș; capitalele sunt Pretoria, Cape Town și Bloemfontein."]
+- ["Lesotho este o provincie a Africii de Sud.", "Lesotho e stat independent, aflat în întregime în interiorul Africii de Sud."]
+- ["Fiind în emisfera sudică, Africa de Sud e într-alt fus orar decât România.", "Fusul orar depinde de meridian: iarna, ora e aceeași."]
+glosar:
+- [apartheid, "politică de separare a raselor, în Africa de Sud, între 1948 și 1994"]
+- [veld, "savana cu ierburi înalte din podișurile Africii de Sud"]
+- [formă perforată, "formă a unui stat care înconjoară complet un alt stat"]
+- [metis, "om cu părinți sau strămoși de rase diferite"]
+- [fus orar, "zonă de pe Glob cu aceeași oră oficială"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 2, Studiu de caz: Africa de Sud."
+- "[Mafadi](https://en.wikipedia.org/wiki/Mafadi) (Wikipedia): 3 450 m, după măsurătorile din 2002."
+- "[The End of Apartheid](https://history.state.gov/milestones/1989-1992/apartheid) (Departamentul de Stat al SUA) și [1994 in South Africa](https://en.wikipedia.org/wiki/1994_in_South_Africa) (Wikipedia): primele alegeri libere, 27 aprilie 1994."
+- "[South African Standard Time](https://en.wikipedia.org/wiki/South_African_Standard_Time) (Wikipedia): UTC+2, fără oră de vară."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [rd-congo.html, "Lecția anterioară: R.D. Congo (studiu de caz)"]
+- [africa-recapitulare.html, "Lecția următoare: Recapitulare Africa"]
+intrebari:
+- {id: "afs-m1", at: natura, sec: natura, t: mcq, q: "Ce stat este înconjurat complet de Africa de Sud?", o: ["Botswana", "Lesotho", "Namibia"], a: 1, e: "De aceea Africa de Sud are formă perforată."}
+- {id: "afs-m2", at: natura, sec: natura, t: tf, q: "Capul Acelor este punctul extrem sudic al Africii.", a: true, e: "Se află în Africa de Sud."}
+- {id: "afs-m3", at: clima, sec: clima, t: mcq, q: "Ce curent oceanic rece face mai uscată coasta de vest a Africii de Sud?", o: ["curentul Benguelei", "curentul Golfului", "curentul Canarelor"], a: 0, e: "Curentul Benguelei, din Oceanul Atlantic."}
+- {id: "afs-m4", at: oameni, sec: oameni, t: tf, q: "Africa de Sud are o singură limbă oficială, engleza.", a: false, e: "Fals: are 12 limbi oficiale, printre care isiZulu, afrikaans, engleza și limbajul semnelor."}
+- {id: "afs-m5", at: economia, sec: economia, t: mcq, q: "În ce domeniu este Africa de Sud lider mondial?", o: ["pescuit", "minerit", "cultura cafelei"], a: 1, e: "Aur, diamante, platină, uraniu, cărbune, fier."}
+- {id: "afs-1", at: final, sec: oameni, t: match, q: "Potrivește capitala cu rolul ei.", pairs: [["Pretoria", "capitala administrativă"], ["Cape Town", "capitala legislativă"], ["Bloemfontein", "capitala juridică"]], e: "Africa de Sud are trei capitale."}
+- {id: "afs-2", at: final, sec: natura, t: mcq, q: "Cum se mai numesc Munții Scorpiei?", o: ["Atlas", "Ruwenzori", "Kilimanjaro", "Drakensberg"], a: 3, e: "Drakensberg, „Muntele Dragonului”, cu vârful Mafadi."}
+- {id: "afs-3", at: final, sec: clima, t: tf, q: "În Africa de Sud, ploile cresc de la est spre vest.", a: false, e: "Fals: ploile vin dinspre Oceanul Indian și scad spre vest."}
+- {id: "afs-4", at: final, sec: clima, t: fill, q: "Cel mai mare fluviu al Africii de Sud este ___, iar savana cu ierburi înalte se numește ___.", a: ["Orange", "veld"], o: ["Orange", "Congo", "veld", "Sahel"], e: "Orange e folosit pentru irigații și energie."}
+- {id: "afs-5", at: final, sec: oameni, t: num, q: "Câte limbi oficiale are Africa de Sud?", a: 12, e: "Din 2023, și limbajul semnelor e limbă oficială."}
+- {id: "afs-6", at: final, sec: oameni, t: mcq, q: "Ce a fost apartheidul?", o: ["o politică de separare a raselor", "un război pentru independență", "o reformă a agriculturii", "o migrație a populației"], a: 0, e: "Între 1948 și 1994, negrii erau lipsiți de multe drepturi."}
+- {id: "afs-7", at: final, sec: oameni, t: mcq, q: "Care este cel mai mare oraș și centrul economic al Africii de Sud?", o: ["Pretoria", "Bloemfontein", "Johannesburg", "Durban"], a: 2, e: "Johannesburg nu e capitală, dar e cel mai mare oraș."}
+- {id: "afs-8", at: final, sec: natura, t: tf, q: "Africa de Sud are ieșire atât la Oceanul Atlantic, cât și la Oceanul Indian.", a: true, e: "E singurul stat cu ieșire la ambele oceane care mărginesc Africa."}

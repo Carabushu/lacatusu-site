@@ -77374,6 +77374,186 @@ window.BANK = {
   ],
   "unit": "geografie-7-u2"
  },
+ "africa-de-sud": {
+  "title": "Studiu de caz: Africa de Sud",
+  "subject": "Geografie",
+  "url": "geografie-7/africa-de-sud.html",
+  "q": [
+   {
+    "id": "afs-m1",
+    "at": "natura",
+    "sec": "natura",
+    "t": "mcq",
+    "q": "Ce stat este înconjurat complet de Africa de Sud?",
+    "o": [
+     "Botswana",
+     "Lesotho",
+     "Namibia"
+    ],
+    "a": 1,
+    "e": "De aceea Africa de Sud are formă perforată."
+   },
+   {
+    "id": "afs-m2",
+    "at": "natura",
+    "sec": "natura",
+    "t": "tf",
+    "q": "Capul Acelor este punctul extrem sudic al Africii.",
+    "a": true,
+    "e": "Se află în Africa de Sud."
+   },
+   {
+    "id": "afs-m3",
+    "at": "clima",
+    "sec": "clima",
+    "t": "mcq",
+    "q": "Ce curent oceanic rece face mai uscată coasta de vest a Africii de Sud?",
+    "o": [
+     "curentul Benguelei",
+     "curentul Golfului",
+     "curentul Canarelor"
+    ],
+    "a": 0,
+    "e": "Curentul Benguelei, din Oceanul Atlantic."
+   },
+   {
+    "id": "afs-m4",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Africa de Sud are o singură limbă oficială, engleza.",
+    "a": false,
+    "e": "Fals: are 12 limbi oficiale, printre care isiZulu, afrikaans, engleza și limbajul semnelor."
+   },
+   {
+    "id": "afs-m5",
+    "at": "economia",
+    "sec": "economia",
+    "t": "mcq",
+    "q": "În ce domeniu este Africa de Sud lider mondial?",
+    "o": [
+     "pescuit",
+     "minerit",
+     "cultura cafelei"
+    ],
+    "a": 1,
+    "e": "Aur, diamante, platină, uraniu, cărbune, fier."
+   },
+   {
+    "id": "afs-1",
+    "at": "final",
+    "sec": "oameni",
+    "t": "match",
+    "q": "Potrivește capitala cu rolul ei.",
+    "pairs": [
+     [
+      "Pretoria",
+      "capitala administrativă"
+     ],
+     [
+      "Cape Town",
+      "capitala legislativă"
+     ],
+     [
+      "Bloemfontein",
+      "capitala juridică"
+     ]
+    ],
+    "e": "Africa de Sud are trei capitale."
+   },
+   {
+    "id": "afs-2",
+    "at": "final",
+    "sec": "natura",
+    "t": "mcq",
+    "q": "Cum se mai numesc Munții Scorpiei?",
+    "o": [
+     "Atlas",
+     "Ruwenzori",
+     "Kilimanjaro",
+     "Drakensberg"
+    ],
+    "a": 3,
+    "e": "Drakensberg, „Muntele Dragonului”, cu vârful Mafadi."
+   },
+   {
+    "id": "afs-3",
+    "at": "final",
+    "sec": "clima",
+    "t": "tf",
+    "q": "În Africa de Sud, ploile cresc de la est spre vest.",
+    "a": false,
+    "e": "Fals: ploile vin dinspre Oceanul Indian și scad spre vest."
+   },
+   {
+    "id": "afs-4",
+    "at": "final",
+    "sec": "clima",
+    "t": "fill",
+    "q": "Cel mai mare fluviu al Africii de Sud este ___, iar savana cu ierburi înalte se numește ___.",
+    "a": [
+     "Orange",
+     "veld"
+    ],
+    "o": [
+     "Orange",
+     "Congo",
+     "veld",
+     "Sahel"
+    ],
+    "e": "Orange e folosit pentru irigații și energie."
+   },
+   {
+    "id": "afs-5",
+    "at": "final",
+    "sec": "oameni",
+    "t": "num",
+    "q": "Câte limbi oficiale are Africa de Sud?",
+    "a": 12,
+    "e": "Din 2023, și limbajul semnelor e limbă oficială."
+   },
+   {
+    "id": "afs-6",
+    "at": "final",
+    "sec": "oameni",
+    "t": "mcq",
+    "q": "Ce a fost apartheidul?",
+    "o": [
+     "o politică de separare a raselor",
+     "un război pentru independență",
+     "o reformă a agriculturii",
+     "o migrație a populației"
+    ],
+    "a": 0,
+    "e": "Între 1948 și 1994, negrii erau lipsiți de multe drepturi."
+   },
+   {
+    "id": "afs-7",
+    "at": "final",
+    "sec": "oameni",
+    "t": "mcq",
+    "q": "Care este cel mai mare oraș și centrul economic al Africii de Sud?",
+    "o": [
+     "Pretoria",
+     "Bloemfontein",
+     "Johannesburg",
+     "Durban"
+    ],
+    "a": 2,
+    "e": "Johannesburg nu e capitală, dar e cel mai mare oraș."
+   },
+   {
+    "id": "afs-8",
+    "at": "final",
+    "sec": "natura",
+    "t": "tf",
+    "q": "Africa de Sud are ieșire atât la Oceanul Atlantic, cât și la Oceanul Indian.",
+    "a": true,
+    "e": "E singurul stat cu ieșire la ambele oceane care mărginesc Africa."
+   }
+  ],
+  "unit": "geografie-7-u2"
+ },
  "africa-harta-politica": {
   "title": "Africa: harta politică",
   "subject": "Geografie",
@@ -77474,12 +77654,12 @@ window.BANK = {
     "t": "mcq",
     "q": "Dacă vizitezi acest stat, vei auzi oamenii vorbind despre rege:",
     "o": [
+     "Maroc",
      "Algeria",
      "Egipt",
-     "Maroc",
      "Mozambic"
     ],
-    "a": 2,
+    "a": 0,
     "e": "Marocul e o monarhie, ca Lesotho și Eswatini."
    },
    {
@@ -77524,12 +77704,12 @@ window.BANK = {
     "t": "mcq",
     "q": "Care este cel mai întins stat al Africii?",
     "o": [
+     "Algeria",
      "R.D. Congo",
      "Sudan",
-     "Algeria",
      "Libia"
     ],
-    "a": 2,
+    "a": 0,
     "e": "Algeria, cu peste 2,38 milioane km²; R.D. Congo e a doua."
    },
    {
@@ -77603,10 +77783,10 @@ window.BANK = {
     "o": [
      "Angola",
      "R.D. Congo",
-     "Nigeria"
+     "Republica Congo"
     ],
     "a": 1,
-    "e": "Kinshasa e pe malul stâng al fluviului Congo."
+    "e": "Kinshasa e capitala R.D. Congo, pe malul stâng al fluviului Congo; vecina Republica Congo are capitala Brazzaville."
    },
    {
     "id": "af7-m4",
@@ -77721,7 +77901,7 @@ window.BANK = {
     "t": "mcq",
     "q": "Unde se formează un megalopolis african?",
     "o": [
-     "în Deșertul Sahara",
+     "pe valea fluviului Congo, între Kisangani și Kinshasa",
      "pe coasta Golfului Guineei, între Abidjan și Lagos",
      "în Podișul Etiopiei",
      "în Insula Madagascar"
@@ -77974,11 +78154,11 @@ window.BANK = {
     "t": "mcq",
     "q": "Ce strâmtoare desparte Africa de Europa?",
     "o": [
-     "Bab el-Mandeb",
      "Gibraltar",
+     "Bab el-Mandeb",
      "Bosfor"
     ],
-    "a": 1,
+    "a": 0,
     "e": "Strâmtoarea Gibraltar, lată de cel puțin 14 km."
    },
    {
@@ -77997,7 +78177,7 @@ window.BANK = {
     "t": "mcq",
     "q": "Cum s-a format Insula Madagascar?",
     "o": [
-     "prin erupții vulcanice",
+     "prin erupțiile vulcanice de pe fundul oceanului",
      "prin acumularea coralilor",
      "prin desprinderea din continent"
     ],
@@ -78076,9 +78256,9 @@ window.BANK = {
     "t": "mcq",
     "q": "Ce desparte Africa de Asia?",
     "o": [
-     "Strâmtoarea Gibraltar și Marea Mediterană",
+     "Strâmtoarea Gibraltar, Marea Mediterană și Marea Alboran",
      "Canalul Mozambic",
-     "Marea Roșie, Canalul Suez și Strâmtoarea Bab el-Mandeb",
+     "Marea Roșie, Canalul Suez și Bab el-Mandeb",
      "Golful Guineei"
     ],
     "a": 2,
@@ -78191,7 +78371,7 @@ window.BANK = {
     "t": "mcq",
     "q": "Una dintre marile probleme ale populației Africii este:",
     "o": [
-     "exploatarea petrolului din Sahara",
+     "exploatările de petrol din Deșertul Sahara",
      "resursele insuficiente de apă potabilă",
      "suprafața prea mare a pădurilor",
      "bilanțul natural negativ"
@@ -78218,7 +78398,7 @@ window.BANK = {
      "bauxita",
      "coltanul",
      "cuprul",
-     "uraniul"
+     "minereul de fier"
     ],
     "a": 1,
     "e": "Coltanul, extras mai ales în R.D. Congo și Rwanda."
@@ -78230,7 +78410,7 @@ window.BANK = {
     "t": "mcq",
     "q": "Ce țară deține cel mai mare zăcământ de aur din lume?",
     "o": [
-     "Nigeria",
+     "Republica Centrafricană",
      "Egipt",
      "Africa de Sud",
      "Kenya"
@@ -78273,12 +78453,182 @@ window.BANK = {
     "q": "Ce urmare au conflictele din multe state africane?",
     "o": [
      "răspândirea bolilor și a foametei",
-     "creșterea numărului de școli",
+     "creșterea rapidă a numărului de școli",
      "scăderea sărăciei",
      "mai multă apă potabilă"
     ],
     "a": 0,
     "e": "Conflictele închid școli și spitale, alungă oamenii și adâncesc sărăcia."
+   }
+  ],
+  "unit": "geografie-7-u2"
+ },
+ "africa-recapitulare": {
+  "title": "Recapitulare: Africa, populație, state și studii de caz",
+  "subject": "Geografie",
+  "url": "geografie-7/africa-recapitulare.html",
+  "q": [
+   {
+    "id": "afr-m1",
+    "at": "harta",
+    "sec": "harta",
+    "t": "mcq",
+    "q": "În ce regiune a Africii se află Egiptul?",
+    "o": [
+     "Africa de Est",
+     "Africa de Nord",
+     "Africa Centrală"
+    ],
+    "a": 1,
+    "e": "Egiptul e în nord-estul Africii de Nord."
+   },
+   {
+    "id": "afr-m2",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Cele mai multe state africane și-au obținut independența în secolul al XX-lea.",
+    "a": true,
+    "e": "Mai ales în jurul anului 1960."
+   },
+   {
+    "id": "afr-m3",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Care este cel mai întins stat al Africii?",
+    "o": [
+     "R.D. Congo",
+     "Sudan",
+     "Algeria"
+    ],
+    "a": 2,
+    "e": "Algeria; R.D. Congo e a doua."
+   },
+   {
+    "id": "afr-m4",
+    "at": "evaluare",
+    "sec": "evaluare",
+    "t": "tf",
+    "q": "Lesotho este o enclavă în Africa de Sud.",
+    "a": true,
+    "e": "Lesotho e înconjurat complet de Africa de Sud."
+   },
+   {
+    "id": "afr-1",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Care este un aspect demografic specific Africii?",
+    "o": [
+     "ponderea mare a vârstnicilor",
+     "repartiția uniformă a populației",
+     "predominarea populației rurale",
+     "migrația spre deșert"
+    ],
+    "a": 2,
+    "e": "Cei mai mulți africani trăiesc încă la sate, iar populația e foarte tânără."
+   },
+   {
+    "id": "afr-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește statul cu capitala lui.",
+    "pairs": [
+     [
+      "R.D. Congo",
+      "Kinshasa"
+     ],
+     [
+      "Egipt",
+      "Cairo"
+     ],
+     [
+      "Kenya",
+      "Nairobi"
+     ],
+     [
+      "Etiopia",
+      "Addis Abeba"
+     ]
+    ],
+    "e": "Capitale cerute la test."
+   },
+   {
+    "id": "afr-3",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Unde trăiesc mai ales popoarele berbero-arabe?",
+    "o": [
+     "în Africa de Nord",
+     "în Africa Centrală",
+     "în Africa de Sud",
+     "în Africa de Est"
+    ],
+    "a": 0,
+    "e": "La nord de Sahara și în Sahara; la sud de Sahara trăiesc alte popoare."
+   },
+   {
+    "id": "afr-4",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Tuaregii sunt un popor nomad din Sahara.",
+    "a": true,
+    "e": "Sunt berberi nomazi."
+   },
+   {
+    "id": "afr-5",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "fill",
+    "q": "Pigmeii trăiesc în pădurile din Africa ___, iar Alexandria este al doilea mare oraș din ___.",
+    "a": [
+     "Centrală",
+     "Egipt"
+    ],
+    "o": [
+     "Centrală",
+     "de Nord",
+     "Egipt",
+     "Africa de Sud"
+    ],
+    "e": "Pigmeii: pădurea ecuatorială; Alexandria: portul Egiptului."
+   },
+   {
+    "id": "afr-6",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Care e una dintre marile probleme ale populației Africii?",
+    "o": [
+     "pădurile prea întinse",
+     "apa potabilă insuficientă",
+     "bilanțul natural negativ al populației",
+     "prea mulți vârstnici"
+    ],
+    "a": 1,
+    "e": "Lipsa apei potabile, alături de sărăcie, foamete și boli."
+   },
+   {
+    "id": "afr-7",
+    "at": "final",
+    "sec": "evaluare",
+    "t": "num",
+    "q": "În ce an și-a proclamat independența Sudanul de Sud, cel mai nou stat african?",
+    "a": 2011,
+    "e": "În 2011, cu capitala Juba."
+   },
+   {
+    "id": "afr-8",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "La sud de Sahara, majoritatea africanilor sunt creștini.",
+    "a": true,
+    "e": "Creștinismul predomină la sud de Sahara; islamul, în nord."
    }
   ],
   "unit": "geografie-7-u2"
@@ -78295,7 +78645,7 @@ window.BANK = {
     "t": "mcq",
     "q": "Ce formă de relief ocupă cea mai mare parte a Africii?",
     "o": [
-     "munții",
+     "munții înalți",
      "câmpiile",
      "podișurile"
     ],
@@ -78310,7 +78660,7 @@ window.BANK = {
     "q": "Care este cel mai înalt podiș al Africii?",
     "o": [
      "Podișul Etiopiei (Abisiniei)",
-     "Podișul Sahara",
+     "Podișul Shaba (Katanga)",
      "Podișul Angolei"
     ],
     "a": 0,
@@ -78559,12 +78909,12 @@ window.BANK = {
     "t": "mcq",
     "q": "Ce climă are cea mai mare parte a Egiptului?",
     "o": [
+     "tropical-aridă",
      "mediteraneană",
      "ecuatorială",
-     "tropical-aridă",
      "subecuatorială"
     ],
-    "a": 2,
+    "a": 0,
     "e": "Clima mediteraneană e doar pe țărmul de nord."
    },
    {
@@ -78661,11 +79011,11 @@ window.BANK = {
     "q": "Ce deșert se află la vest de Nil?",
     "o": [
      "Deșertul de Est",
-     "Deșertul Nubiei",
      "Deșertul Libiei",
+     "Deșertul Nubiei",
      "Deșertul Namib"
     ],
-    "a": 2,
+    "a": 1,
     "e": "Deșertul Libiei, cu depresiunea Qattara și oaza Siwa."
    }
   ],
@@ -78864,7 +79214,7 @@ window.BANK = {
     "q": "Ce climă are Sahara?",
     "o": [
      "tropicală aridă",
-     "ecuatorială",
+     "ecuatorială umedă",
      "mediteraneană"
     ],
     "a": 0,
@@ -78887,10 +79237,10 @@ window.BANK = {
     "q": "Unde trăiesc comunitățile sedentare din Sahara?",
     "o": [
      "pe dune",
-     "în oaze",
-     "pe hamade"
+     "pe hamade",
+     "în oaze"
     ],
-    "a": 1,
+    "a": 2,
     "e": "Doar în oaze apa permite agricultura."
    },
    {
@@ -78909,7 +79259,7 @@ window.BANK = {
     "t": "mcq",
     "q": "Ce este Sahelul?",
     "o": [
-     "un munte din Sahara",
+     "un lanț de munți vulcanici din Sahara",
      "zona semiaridă de la sudul Saharei",
      "un fluviu"
     ],
@@ -112526,4 +112876,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Geografie 7, unitatea 2: Africa. Caracterizare geografică", "url": "geografie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

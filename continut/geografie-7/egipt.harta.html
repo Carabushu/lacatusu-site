@@ -22,10 +22,11 @@ const base = { tara: 'med', 'desertul-libiei': 'des', 'desertul-arabic': 'des2',
 const K = o => ({ ...base, ...o });
 harta(document.getElementById('lab-egipt'), {
   date: '../harti/egipt.json',
+  cursor: 'Ce arată harta',
   titlu: 'Harta Egiptului',
   culori: { med: ['#8fbf6a', 'litoral mediteranean'], des: ['#f0c84a', 'Deșertul Libiei'], des2: ['#e0a95b', 'Deșertul de Est'], des3: ['#d9b56c', 'Deșertul Nubiei'], sin: ['#c99a52', 'Peninsula Sinai (Asia)'], agr: ['#2e7d32', 'Delta Nilului'], apa: ['#2f6db5', 'Nilul, lacul Nasser, Canalul Suez'], vec: ['#ddd6c6', 'state vecine'] },
   cadre: [
-    { an: 'Deșerturile', era: 'azi', c: K({}), puncte: [[27.3, 29.6, 'Qattara −133 m'], [25.52, 29.2, 'oaza Siwa'], [33.95, 28.51, 'Sf. Ecaterina']],
+    { an: 'Deșerturile', era: 'azi', c: K({}), puncte: [[27.3, 29.6, 'Qattara −133 m'], [33.95, 28.51, 'Sf. Ecaterina']],
       text: 'Egiptul e aproape tot un <b>podiș deșertic</b> (o parte din Sahara), tăiat în două de valea Nilului: la vest <b>Deșertul Libiei</b>, la est <b>Deșertul de Est</b> și, spre sud, <b>Deșertul Nubiei</b>. Clima e <b>tropical-aridă</b>; doar țărmul de nord e mediteranean.' },
     { an: 'Nilul', era: 'azi', c: K({}), puncte: [[32.9, 24.09, 'Assuan']],
       text: '<b>Nilul</b> ocupă doar 4% din țară, dar valea și delta lui hrănesc Egiptul: apă pentru <b>irigații</b>, <b>energie</b> (barajul de la Assuan și lacul Nasser) și <b>navigație</b>.' },

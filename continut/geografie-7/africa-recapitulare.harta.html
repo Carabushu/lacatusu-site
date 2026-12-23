@@ -1,0 +1,44 @@
+<div class="lab" id="lab-af-rec2">
+<h3>Laborator: recapitulează pe harta politică</h3>
+<p style="margin:0 0 6px">În „Explorează” atinge orice stat: afli capitala și regiunea. În „Provocare pe hartă” găsești singur 10 state, ca la subiectele cu harta din test.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată, contururi aproximative (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public).</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+import { STATE, REGIUNI, fisa } from '../africa.js';
+const reg = {}; for (const id in STATE) reg[id] = 'r' + STATE[id][2]; reg['sahara-occidentala'] = 'disp';
+const caz = { ...Object.fromEntries(Object.keys(STATE).map(i => [i, 'alt'])), egipt: 'caz', 'republica-democratica-congo': 'caz', 'africa-de-sud': 'caz', 'sahara-occidentala': 'alt' };
+const NOTE = {
+  egipt: 'Studiu de caz: „un dar al Nilului”, a treia țară din Africa ca populație.',
+  'republica-democratica-congo': 'Studiu de caz: a doua țară ca suprafață; fluviul Congo, pădurea ecuatorială.',
+  'africa-de-sud': 'Studiu de caz: trei capitale, cea mai dezvoltată economie a Africii.',
+  nigeria: 'Cel mai populat stat al Africii.', algeria: 'Cel mai întins stat al Africii.', etiopia: 'Capitala Addis Abeba e la peste 2 000 m altitudine.',
+  'sudanul-de-sud': 'Cel mai nou stat al Africii (2011).', lesotho: 'Enclavă în Africa de Sud; monarhie.', maroc: 'Monarhie.', eswatini: 'Monarhie.',
+};
+harta(document.getElementById('lab-af-rec2'), {
+  date: '../harti/africa-politica.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta politică a Africii',
+  culori: { rN: ['#c1121f', REGIUNI.N], rV: ['#e09f3e', REGIUNI.V], rC: ['#2e7d32', REGIUNI.C], rE: ['#2f6db5', REGIUNI.E], rS: ['#7b2d91', REGIUNI.S],
+    disp: ['#d9c58b', 'Sahara Occidentală (disputată)', '#efe6c8'], caz: ['#b4530a', 'studiile de caz'], alt: ['#e3d8b8', 'alte state'] },
+  cadre: [
+    { an: 'Regiunile', era: 'azi', c: reg, text: 'Cele cinci regiuni ale Africii. Atinge un stat ca să-ți amintești capitala.' },
+    { an: 'Studiile de caz', era: 'azi', c: caz, text: 'Cele trei state studiate: <b>Egipt</b>, <b>R.D. Congo</b> și <b>Africa de Sud</b>.' },
+  ],
+  start: 'Atinge un stat.',
+  info: (id) => fisa(id, NOTE[id]),
+  provocari: [
+    { cadru: 1, q: 'Atinge statul despre care Herodot spunea că e „un dar al Nilului”.', ok: ['egipt'] },
+    { cadru: 1, q: 'Atinge statul cu trei capitale.', ok: ['africa-de-sud'] },
+    { cadru: 1, q: 'Atinge statul cu capitala Kinshasa.', ok: ['republica-democratica-congo'] },
+    { cadru: 0, q: 'Atinge statul cu capitala Addis Abeba, la peste 2 000 m altitudine.', ok: ['etiopia'] },
+    { cadru: 0, q: 'Atinge cel mai populat stat al Africii.', ok: ['nigeria'] },
+    { cadru: 0, q: 'Atinge cel mai nou stat al Africii (2011).', ok: ['sudanul-de-sud'] },
+    { cadru: 0, q: 'Atinge enclava din Africa de Sud.', ok: ['lesotho'] },
+    { cadru: 0, q: 'Atinge statul cu capitala Nairobi.', ok: ['kenya'] },
+    { cadru: 0, q: 'Atinge un stat din Africa de Nord unde se vorbește despre rege.', ok: ['maroc'], e: 'Marocul e monarhie.' },
+    { cadru: 0, q: 'Atinge cel mai întins stat al Africii.', ok: ['algeria'] },
+  ],
+});
+</script>

@@ -70,6 +70,7 @@ const APE = ['victoria', 'tanganyika', 'malawi', 'ciad', 'turkana', 'albert', 'k
 const c = { ...REL }; APE.forEach(i => c[i] = 'apa');
 harta(document.getElementById('lab-af-rec1'), {
   date: '../harti/africa-fizica.json',
+  cursor: 'Ce arată harta',
   titlu: 'Harta fizică a Africii',
   culori: { u: ['#e8dcae', 'podișuri joase'], pod: ['#c99a52', 'podiș înalt'], mt: ['#7b4a22', 'munți'], dep: ['#7fb069', 'depresiune'], des: ['#f0c84a', 'deșert'], rift: ['#c1121f', 'Marele Rift'], apa: ['#2f6db5', 'fluvii și lacuri'] },
   cadre: [{ an: 'Harta fizică a Africii', era: 'azi', c, puncte: [[37.35, -3.07, 'Kilimanjaro'], [25.86, -17.92, 'Cascada Victoria']], text: 'Toate elementele din lecțiile 1–3. Atinge-le ca să-ți amintești ce sunt.' }],
@@ -172,6 +173,7 @@ harta(document.getElementById('lab-af-rec1'), {
 <h2 id="test">Verifică-te</h2>
 <p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
 <div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u2.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 2).</p>
 
 <a class="urm" href="africa-harta-politica.html"><small>Lecția următoare</small><b>Africa: harta politică →</b></a>
 

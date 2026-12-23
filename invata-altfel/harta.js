@@ -13,6 +13,7 @@
 //     info: (id, cadru) => 'html' | null,                // ce afli când atingi o piesă (Explorează)
 //     provocari: [{ cadru: 3, q: 'Atinge ...', ok: ['austria'], e: 'explicație' }],
 //     titlu: 'Harta Africii',                            // opțional: începutul textului citit de cititoarele de ecran (implicit „Harta Europei”)
+//     cursor: 'Ce arată harta',                         // opțional: eticheta cursorului de cadre (implicit „Anii”)
 //   });
 //   </script>
 //
@@ -47,7 +48,7 @@ export async function harta(lab, cfg) {
 <div class="h-an" aria-live="polite" style="font-weight:700;font-size:20px;margin:6px 0 2px"></div>
 <div class="h-svg" style="position:relative;max-width:640px;margin:0 auto"><p class="incarc" style="text-align:center;padding:60px 0;color:var(--mute)">Se încarcă harta…</p></div>
 <div data-ctl style="${n > 1 ? '' : 'display:none'}">
-<label style="display:block;font-size:15px">Anii: <input type="range" min="0" max="${n - 1}" value="0" step="1" data-t style="width:100%;accent-color:var(--acc)"></label>
+<label style="display:block;font-size:15px">${cfg.cursor || 'Anii'}: <input type="range" min="0" max="${n - 1}" value="0" step="1" data-t style="width:100%;accent-color:var(--acc)"></label>
 <p style="margin:4px 0"><button data-prev aria-label="Cadrul anterior">◀</button> <button data-play>▶ Pornește</button> <button data-next aria-label="Cadrul următor">▶|</button></p>
 </div>
 <div class="h-leg" style="display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin:6px 0"></div>
@@ -111,7 +112,7 @@ export async function harta(lab, cfg) {
     (C.puncte || []).forEach(([a, b, t]) => {
       const [x, y] = xy(a, b);
       el('circle', { cx: x, cy: y, r: 6, fill: '#ffd166', stroke: '#222', 'stroke-width': 2 }, G.pct);
-      const dr = x > D.w * 0.78;
+      const dr = x > D.w * 0.78 || x + 9 + String(t).length * fs(15) * 0.6 > D.w; // eticheta trece pe stânga dacă ar ieși din hartă
       const tx = el('text', { x: dr ? x - 9 : x + 9, y: y + 5, 'font-size': fs(15), 'font-weight': 700, class: 'h-halo', 'text-anchor': dr ? 'end' : 'start' }, G.pct); tx.textContent = t;
     });
     (C.etichete || cfg.etichete || []).forEach(([a, b, t]) => {

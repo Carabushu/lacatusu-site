@@ -172,8 +172,8 @@ linkuri_subsol:
 - [africa-pozitia.html, "Lecția anterioară: Poziția geografică"]
 - [africa-ape-clima.html, "Lecția următoare: Hidrografia, clima și biogeografia"]
 intrebari:
-- {id: "af2-m1", at: podis, sec: podis, t: mcq, q: "Ce formă de relief ocupă cea mai mare parte a Africii?", o: ["munții", "câmpiile", "podișurile"], a: 2, e: "Africa e un continent-podiș, pe un scut vechi de roci dure."}
-- {id: "af2-m2", at: podis, sec: podis, t: mcq, q: "Care este cel mai înalt podiș al Africii?", o: ["Podișul Etiopiei (Abisiniei)", "Podișul Sahara", "Podișul Angolei"], a: 0, e: "Are 3 000–3 500 m altitudine medie."}
+- {id: "af2-m1", at: podis, sec: podis, t: mcq, q: "Ce formă de relief ocupă cea mai mare parte a Africii?", o: ["munții înalți", "câmpiile", "podișurile"], a: 2, e: "Africa e un continent-podiș, pe un scut vechi de roci dure."}
+- {id: "af2-m2", at: podis, sec: podis, t: mcq, q: "Care este cel mai înalt podiș al Africii?", o: ["Podișul Etiopiei (Abisiniei)", "Podișul Shaba (Katanga)", "Podișul Angolei"], a: 0, e: "Are 3 000–3 500 m altitudine medie."}
 - {id: "af2-m3", at: munti, sec: munti, t: tf, q: "Munții Atlas s-au format prin vulcanism.", a: false, e: "Fals: Atlas sunt munți de încrețire, ca Munții Capului."}
 - {id: "af2-m4", at: munti, sec: munti, t: num, q: "Kilimanjaro are 5 895 m, iar vârful Moldoveanu 2 544 m. Cu câți metri e mai înalt Kilimanjaro?", a: 3351, e: "5 895 − 2 544 = 3 351 m."}
 - {id: "af2-m5", at: desert, sec: desert, t: match, q: "Potrivește forma din deșert cu descrierea.", pairs: [["erg", "câmp de dune de nisip"], ["hamadă", "platou stâncos cu pietre"], ["oază", "apă subterană la suprafață, cu viață"]], e: "Toate trei sunt specifice Saharei."}

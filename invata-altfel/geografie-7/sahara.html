@@ -72,6 +72,7 @@ const SAHEL = ['senegal', 'mauritania', 'mali', 'burkina-faso', 'niger', 'nigeri
 const S = (ids, k) => Object.fromEntries(ids.map(i => [i, k]));
 harta(document.getElementById('lab-sahara'), {
   date: '../harti/africa-politica.json',
+  cursor: 'Ce arată harta',
   titlu: 'Harta Saharei și a Sahelului',
   culori: { af: ['#e3d8b8', 'alte state'], disp: ['#e3d8b8', 'Sahara Occidentală (disputată)', '#efe6c8'], des: ['#f0c84a', 'state cu teritoriu în Sahara'], sahel: ['#b4530a', 'state cu teritoriu în Sahel'] },
   cadre: [
@@ -166,6 +167,7 @@ harta(document.getElementById('lab-sahara'), {
 <h2 id="test">Verifică-te</h2>
 <p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
 <div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u2.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 2).</p>
 
 <a class="urm" href="egipt.html"><small>Lecția următoare</small><b>Studiu de caz: Egipt →</b></a>
 

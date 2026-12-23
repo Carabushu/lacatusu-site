@@ -124,11 +124,11 @@ linkuri_subsol:
 - [africa-probleme.html, "Lecția anterioară: Problemele Africii"]
 - [egipt.html, "Lecția următoare: Egipt (studiu de caz)"]
 intrebari:
-- {id: "af9-m1", at: natura, sec: natura, t: mcq, q: "Ce climă are Sahara?", o: ["tropicală aridă", "ecuatorială", "mediteraneană"], a: 0, e: "Sub 150 mm de ploaie pe an, zile fierbinți și nopți reci."}
+- {id: "af9-m1", at: natura, sec: natura, t: mcq, q: "Ce climă are Sahara?", o: ["tropicală aridă", "ecuatorială umedă", "mediteraneană"], a: 0, e: "Sub 150 mm de ploaie pe an, zile fierbinți și nopți reci."}
 - {id: "af9-m2", at: natura, sec: natura, t: tf, q: "Cel mai înalt vârf din Sahara, Emi Koussi, se află în Munții Tibesti.", a: true, e: "Are 3 415 m."}
-- {id: "af9-m3", at: oameni, sec: oameni, t: mcq, q: "Unde trăiesc comunitățile sedentare din Sahara?", o: ["pe dune", "în oaze", "pe hamade"], a: 1, e: "Doar în oaze apa permite agricultura."}
+- {id: "af9-m3", at: oameni, sec: oameni, t: mcq, q: "Unde trăiesc comunitățile sedentare din Sahara?", o: ["pe dune", "pe hamade", "în oaze"], a: 2, e: "Doar în oaze apa permite agricultura."}
 - {id: "af9-m4", at: oameni, sec: oameni, t: tf, q: "Sahara are o rețea densă de căi ferate.", a: false, e: "Fals: distanțele, nisipul și lipsa apei fac drumurile greu de construit."}
-- {id: "af9-m5", at: sahel, sec: sahel, t: mcq, q: "Ce este Sahelul?", o: ["un munte din Sahara", "zona semiaridă de la sudul Saharei", "un fluviu"], a: 1, e: "Face trecerea de la deșert la savană."}
+- {id: "af9-m5", at: sahel, sec: sahel, t: mcq, q: "Ce este Sahelul?", o: ["un lanț de munți vulcanici din Sahara", "zona semiaridă de la sudul Saharei", "un fluviu"], a: 1, e: "Face trecerea de la deșert la savană."}
 - {id: "af9-1", at: final, sec: natura, t: match, q: "Potrivește elementul din Sahara cu exemplul.", pairs: [["cel mai mare ued", "Dra'a"], ["cel mai mare șot", "El Djerid"], ["cel mai înalt vârf", "Emi Koussi"]], e: "Recordurile Saharei."}
 - {id: "af9-2", at: final, sec: oameni, t: mcq, q: "Ce popor trăiește mai ales în Sahara?", o: ["bantu", "berberii", "pigmeii", "boșimanii"], a: 1, e: "Majoritatea locuitorilor Saharei sunt berberi; tuaregii sunt berberi nomazi."}
 - {id: "af9-3", at: final, sec: natura, t: tf, q: "Plantele din Sahara au frunze mari și rădăcini scurte.", a: false, e: "Fals: au frunze mici, acoperite cu ceară, și rădăcini foarte lungi, ca să ajungă la apă și să piardă puțină."}

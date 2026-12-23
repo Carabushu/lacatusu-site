@@ -14,6 +14,7 @@ const SAHEL = ['senegal', 'mauritania', 'mali', 'burkina-faso', 'niger', 'nigeri
 const S = (ids, k) => Object.fromEntries(ids.map(i => [i, k]));
 harta(document.getElementById('lab-sahara'), {
   date: '../harti/africa-politica.json',
+  cursor: 'Ce arată harta',
   titlu: 'Harta Saharei și a Sahelului',
   culori: { af: ['#e3d8b8', 'alte state'], disp: ['#e3d8b8', 'Sahara Occidentală (disputată)', '#efe6c8'], des: ['#f0c84a', 'state cu teritoriu în Sahara'], sahel: ['#b4530a', 'state cu teritoriu în Sahel'] },
   cadre: [
