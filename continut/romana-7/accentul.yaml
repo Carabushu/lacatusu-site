@@ -1,0 +1,111 @@
+"slug": "accentul"
+"titlu": "Utilizarea corectă a accentului"
+"eticheta": "Limba română · Unitatea 1 · Lecția 16 din 18"
+"intrebare": "„Acele” poate însemna două lucruri, după silaba pe care o accentuezi. Cum știi care?"
+"intro": "Înveți ce este **accentul**, de ce în română e **liber**, pe ce silabe poate cădea și cum verifici în **DOOM3**."
+"durata": "cam 20 de minute"
+"descriere": "Accentul în limba română pentru clasa a VII-a: accent liber, poziții (ultima, penultima, antepenultima silabă), omografe diferențiate prin accent (acele), accent secundar, DOOM3 și sublinierea vocalei accentuate."
+"hero_svg": |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Litere mari și mici">
+  <text x="50" y="190" font-size="130" font-weight="800" font-family="Georgia,serif" fill="#fff">Ab</text><text x="190" y="320" font-size="130" font-weight="800" font-family="Georgia,serif" fill="#ffd166">că</text>
+  </svg>
+"ghiceste":
+  "intrebare": "Accentul în limba română poate cădea…"
+  "variante": "a) mereu pe prima silabă · b) mereu pe penultima silabă · c) pe silabe diferite, la cuvinte diferite"
+  "raspuns": |
+    **c)** În română accentul este **liber**: poate cădea pe ultima, penultima, antepenultima silabă etc., în funcție de cuvânt.
+"sectiuni":
+- "id": "accent"
+  "titlu": "Ce este accentul"
+  "toc": "Accentul"
+  "md": |
+    **Accentul** este pronunțarea **mai intensă** a unei silabe dintr-un cuvânt. În scris **nu se notează** cu semn special; se notează doar în lucrări de specialitate. În **DOOM3** (Dicționarul ortografic, ortoepic și morfologic al limbii române), accentul se notează **subliniind vocala** din silaba accentuată.
+
+    În limba română accentul este **liber**: poate cădea pe:
+
+    :::cards
+    **ultima silabă** fe-li-**NAR**
+    **penultima silabă** a-ler-gă-**TU**-ră
+    **antepenultima silabă** fu-**RI**-e
+    **a patra silabă de la sfârșit** că-**LU**-gă-ri-ță
+    :::
+
+    Manualul adaugă o posibilitate și pentru **a cincea silabă dinspre sfârșit**, la cuvinte lungi.
+
+    Unele cuvinte au și un **accent secundar**, mai slab: *aerodinamic*, *autocamion*.
+
+    [[lab clasifica]]
+
+    [[mini]]
+- "id": "omografe"
+  "titlu": "Omografe și verificarea în dicționar"
+  "toc": "Omografe"
+  "md": |
+    Există cuvinte **scrise la fel**, dar **accentuate diferit**: accentul deosebește sensul (**omografe**). Exemplu clasic: **ÁCELE** (pluralul lui *ac*) și **acÉle** (pronumele *acele lucruri*).
+
+    Când ezitați, consultați **DOOM3**, lucrarea normativă care arată cum se pronunță și cum se scriu corect cuvintele; o găsești și online, la **www.doom.lingv.ro**.
+
+    :::rezolvat Exemplu rezolvat: accentul în cuvinte polisilabice
+    Pe ce silabă cade accentul în *furie* (fu-ri-e)?
+    - Numeri silabele de la sfârșit: **e** (1), **ri** (2), **fu** (3).
+    - Accentul cade pe **ri**: a **doua** silabă de la început, **antepenultima**.
+    - Cuvântul se pronunță fu-**RI**-e.
+    :::
+
+    :::randul Rândul tău: poziția accentului
+    Pe ce silabă cade accentul în cuvântul „felinar” (fe-li-nar)?
+    raspuns: ultima / ultima silabă
+    indiciu: Silaba accentuată e „nar”.
+    rezolvare: Accentul cade pe **ultima** silabă: fe-li-**NAR**.
+    :::
+
+    :::ro DOOM3 online
+    Ediția a III-a a dicționarului (DOOM3) este lucrarea normativă a limbii române; site-ul **doom.lingv.ro** o pune la dispoziția oricui.
+    :::
+
+    [[mini]]
+"pe_scurt":
+- "**Accentul** = pronunțarea mai intensă a unei silabe; nu se notează cu semn special în scris."
+- "În română este **liber**: ultima, penultima, antepenultima silabă etc."
+- "**Omografele** se scriu la fel, dar se accentuează diferit: *acele*."
+- "Unele cuvinte lungi au și **accent secundar** (*aerodinamic*)."
+- "Verifici în **DOOM3** (doom.lingv.ro): accentul se notează subliniind vocala."
+"greseli":
+- - "Accentul cade mereu pe penultima silabă."
+  - "E liber: poate cădea pe mai multe silabe, în funcție de cuvânt."
+- - "Accentul se scrie mereu cu semn."
+  - "Se notează cu semn doar în lucrările de specialitate."
+- - "Orice cuvânt are un singur accent."
+  - "Cuvintele lungi pot avea și accent secundar."
+"glosar":
+- - "accent"
+  - "pronunțarea mai intensă a unei silabe"
+- - "accent liber"
+  - "accent care poate cădea pe silabe diferite"
+- - "omograf"
+  - "cuvânt scris la fel ca altul, dar pronunțat altfel"
+- - "DOOM3"
+  - "dicționarul normativ al limbii române (ortografic, ortoepic, morfologic)"
+- - "silabă"
+  - "grup de sunete rostite dintr-o suflare"
+"surse":
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea I, Lecția 16 (Repere)."
+- "[DOOM3 online](https://www.doom.lingv.ro/): notarea accentului și normele limbii."
+"linkuri_subsol":
+- - "locutiuni-limbaj-popular.html"
+  - "Lecția anterioară: Locuțiuni, termeni științifici, limbaj popular"
+- - "etapele-scrierii.html"
+  - "Lecția următoare: Etapele scrierii"
+"intrebari":
+- {"id": "ro1p-m1", "at": "accent", "sec": "accent", "t": "mcq", "q": "Cum se notează accentul în DOOM3?", "o": ["subliniind vocala din silaba accentuată", "cu un steag", "cu un punct", "nu se notează"], "a": 0, "e": "Așa e convenția."}
+- {"id": "ro1p-m2", "at": "accent", "sec": "accent", "t": "tf", "q": "Accentul în limba română este liber.", "a": true, "e": "Poate cădea pe silabe diferite."}
+- {"id": "ro1p-m3", "at": "accent", "sec": "accent", "t": "mcq", "q": "Pe ce silabă cade accentul în „felinar”?", "o": ["ultima", "prima", "antepenultima", "a patra"], "a": 0, "e": "Fe-li-NAR."}
+- {"id": "ro1p-m4", "at": "omografe", "sec": "omografe", "t": "mcq", "q": "Ce sunt omografele?", "o": ["cuvinte scrise la fel, accentuate diferit", "cuvinte cu sens opus", "cuvinte cu sens apropiat", "cuvinte pronunțate la fel"], "a": 0, "e": "Accentul deosebește sensul."}
+- {"id": "ro1p-m5", "at": "omografe", "sec": "omografe", "t": "tf", "q": "În caz de ezitare, se consultă DOOM3.", "a": true, "e": "Lucrarea normativă a limbii."}
+- {"id": "ro1p-1", "at": "final", "sec": "accent", "t": "mcq", "q": "Accentul reprezintă:", "o": ["pronunțarea mai intensă a unei silabe", "scrierea cu majusculă", "sfârșitul propoziției", "un semn de punctuație"], "a": 0, "e": "Definiția din manual."}
+- {"id": "ro1p-2", "at": "final", "sec": "accent", "t": "tf", "q": "Accentul se notează cu semn special în orice text.", "a": false, "e": "Doar în lucrările de specialitate."}
+- {"id": "ro1p-3", "at": "final", "sec": "accent", "t": "match", "q": "Potrivește cuvântul cu silaba accentuată.", "pairs": [["felinar", "ultima"], ["alergătură", "penultima"], ["furie", "antepenultima"]], "e": "Accent liber."}
+- {"id": "ro1p-4", "at": "final", "sec": "accent", "t": "mcq", "q": "Ce este accentul secundar?", "o": ["un accent mai slab, la cuvinte lungi", "un accent greșit", "un semn de punctuație", "un tip de silabă"], "a": 0, "e": "De exemplu, la aerodinamic."}
+- {"id": "ro1p-5", "at": "final", "sec": "omografe", "t": "mcq", "q": "„Acele” are sensuri diferite după:", "o": ["accent", "culoare", "lungime", "semn de punctuație"], "a": 0, "e": "Acele = ace / acele lucruri."}
+- {"id": "ro1p-6", "at": "final", "sec": "omografe", "t": "tf", "q": "Accentul poate schimba sensul unui cuvânt.", "a": true, "e": "La omografe."}
+- {"id": "ro1p-7", "at": "final", "sec": "omografe", "t": "mcq", "q": "Unde poți consulta normele de accentuare?", "o": ["în DOOM3", "într-un atlas", "într-un calendar", "într-un orar"], "a": 0, "e": "DOOM3, inclusiv online."}

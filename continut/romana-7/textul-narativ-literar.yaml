@@ -1,0 +1,112 @@
+"slug": "textul-narativ-literar"
+"titlu": "Textul narativ literar în proză"
+"eticheta": "Limba română · Unitatea 1 · Lecția 1 din 18"
+"intrebare": "Un pui de urs stă în cușcă și se uită la un fluture. Ce face dintr-o scenă obișnuită o poveste?"
+"intro": "Înveți ce este **textul narativ literar**: întâmplări imaginare, într-un **timp** și într-un **spațiu**, spuse de un **narator**. Exersezi pe povestirea *Cum e lumea* de Veronica D. Niculescu: o împarți în **secvențe** și îi urmărești drumul."
+"durata": "cam 25 de minute"
+"descriere": "Textul narativ literar în proză pentru clasa a VII-a: acțiune, timp, spațiu, personaje, narator, secvențe narative, cuvinte-cheie, harta locurilor; povestirea „Cum e lumea” de Veronica D. Niculescu."
+"hero_svg": |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un pui de urs în spatele gratiilor">
+  <circle cx="130" cy="120" r="35" fill="#fff"/><circle cx="270" cy="120" r="35" fill="#fff"/><circle cx="200" cy="200" r="105" fill="#fff"/><circle cx="165" cy="185" r="12" fill="#1e6b3a"/><circle cx="235" cy="185" r="12" fill="#1e6b3a"/><ellipse cx="200" cy="230" rx="30" ry="22" fill="#ffd166"/><path d="M60 80 V340 M110 80 V340 M290 80 V340 M340 80 V340" stroke="#ffd166" stroke-width="7" opacity=".7"/>
+  </svg>
+"ghiceste":
+  "intrebare": "Ce face dintr-un text o povestire literară?"
+  "variante": "a) Doar că are personaje · b) Întâmplări imaginare, într-un timp și într-un spațiu, spuse de un narator · c) Că e scris în versuri"
+  "raspuns": |
+    **b)** Textul narativ literar spune **întâmplări imaginare**, așezate într-o ordine logică, într-un **timp** și într-un **spațiu**, de către un **narator**. Personajele sunt doar o parte din el, iar versurile țin de textul liric.
+"sectiuni":
+- "id": "ce-este"
+  "titlu": "Ce este textul narativ literar"
+  "toc": "Ce este"
+  "md": |
+    Textul **narativ literar** prezintă **întâmplări imaginare**, care se desfășoară în **timp** și în **spațiu**, într-o **ordine logică**. Autorul le dă unui **narator**, iar ele se petrec cu **personaje**.
+
+    :::cards
+    **Acțiunea** șirul întâmplărilor: ce se petrece, una după alta.
+    **Timpul** când se petrece: dimineața, vara, într-o zi.
+    **Spațiul** unde se petrece: grădina zoologică, malul lacului, orașul.
+    **Personajele** cine participă: oameni, animale sau chiar obiecte.
+    :::
+
+    Povestirea se împarte în **secvențe narative**: bucăți mici, fiecare cu o idee. Ca să le găsești, citești atent și scrii pentru fiecare un **cuvânt-cheie**.
+
+    [[lab clasifica]]
+
+    [[mini]]
+- "id": "cum-e-lumea"
+  "titlu": "Cum e lumea: drumul unui pui de urs"
+  "toc": "Cum e lumea"
+  "md": |
+    În povestirea *Cum e lumea* (Veronica D. Niculescu, născută în 1968), **Bianca**, un pui de urs de la **Zoo Sibiu**, își petrece zilele în cușcă. Un fluture care se așază dincolo de gratii îi trezește dorința de **libertate**. Într-o dimineață, puiul fuge și ajunge în oraș, unde o fată, **Mara**, îl salvează.
+
+    Manualul îți cere să împarți textul în **zece secvențe** și să desenezi o **hartă a locurilor** prin care trece Bianca. Locurile menționate sunt: *cămăruța*, *Direcția Generală de Pașapoarte*, *malul lacului*, *Parcul Sub Arini*, *piațeta din centru*, *tribunalul* și *zoo*.
+
+    :::rezolvat Exemplu rezolvat: găsește secvențele
+    Cum împarți un text în secvențe și ce cuvânt-cheie alegi?
+    - Citești o dată tot textul, ca să înțelegi ce se petrece.
+    - Cauți locurile în care **se schimbă ceva**: locul, timpul sau personajul.
+    - La fiecare schimbare începi o secvență nouă.
+    - Alegi pentru fiecare secvență **un cuvânt-cheie**: *cușcă*, *fluture*, *fugă*, *oraș*, *salvare*.
+    Cuvintele-cheie, citite la rând, îți spun povestea pe scurt.
+    :::
+
+    :::randul Rândul tău: tipul textului
+    Un text spune întâmplările imaginare ale unui pui de urs, relatate de un narator. Alege numele corect al textului: *narativ literar* sau *narativ nonliterar*?
+    raspuns: narativ literar
+    indiciu: Întâmplările sunt imaginare sau reale?
+    rezolvare: Întâmplările sunt **imaginare**, deci textul este **narativ literar**. Un text narativ nonliterar ar povesti fapte reale, de exemplu un articol de ziar.
+    :::
+
+    :::ro Prima grădină zoologică din România
+    Manualul menționează că prima grădină zoologică din România a fost deschisă în **1929**, la **Sibiu**, în pădurea **Dumbrava**. De aici vine locul în care începe povestea Biancăi.
+    :::
+
+    :::sci Ce cere testul și ce spun specialiștii azi
+    Textul din manual are un **narator** care știe tot, iar întâmplarea e imaginară. Nu confunda **autorul** (Veronica D. Niculescu, o persoană reală) cu **naratorul** (vocea care povestește). Lecția următoare te învață să le deosebești.
+    :::
+
+    [[mini]]
+"pe_scurt":
+- "Textul **narativ literar** = **întâmplări imaginare**, într-un **timp** și un **spațiu**, într-o ordine **logică**."
+- "Elementele lui: **acțiunea**, **timpul**, **spațiul**, **personajele**, **naratorul**."
+- "Povestirea se împarte în **secvențe narative**; fiecare are un **cuvânt-cheie**."
+- "*Cum e lumea* (Veronica D. Niculescu) urmărește drumul puiului de urs **Bianca** de la zoo în oraș."
+- "Textul **nonliterar** vorbește despre **realitate**, nu despre întâmplări imaginare."
+"greseli":
+- - "Autorul și naratorul sunt același lucru."
+  - "Autorul e persoana reală; naratorul e vocea imaginată care povestește."
+- - "Orice text care povestește e literar."
+  - "Un articol de ziar povestește fapte reale: e nonliterar."
+- - "Secvențele sunt capitole numerotate de autor."
+  - "Secvențele le descoperi tu: fiecare are o idee proprie."
+"glosar":
+- - "secvență narativă"
+  - "bucată dintr-o povestire, cu o idee proprie"
+- - "narator"
+  - "vocea care povestește întâmplările"
+- - "acțiune"
+  - "șirul întâmplărilor dintr-un text"
+- - "personaj"
+  - "ființa sau lucrul care participă la acțiune"
+- - "cuvânt-cheie"
+  - "cuvântul care rezumă o secvență"
+"surse":
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea I, Lecția 1 („Textul narativ literar în proză”, Repere și text de bază)."
+- "Textul *Cum e lumea* de Veronica D. Niculescu e citat doar prin rezumat și prin locurile numite; textul întreg e în manual."
+"linkuri_subsol":
+- - "legarea-secventelor.html"
+  - "Lecția următoare: Legarea secvențelor narative"
+"intrebari":
+- {"id": "ro1a-m1", "at": "ce-este", "sec": "ce-este", "t": "mcq", "q": "Ce arată un text narativ literar?", "o": ["întâmplări imaginare, într-un timp și un spațiu", "fapte reale despre o instituție", "doar sentimentele poetului", "instrucțiuni pentru o activitate"], "a": 0, "e": "Textul narativ literar spune întâmplări imaginare."}
+- {"id": "ro1a-m2", "at": "ce-este", "sec": "ce-este", "t": "tf", "q": "Spațiul unei povestiri arată unde se petrec întâmplările.", "a": true, "e": "Spațiul este locul acțiunii."}
+- {"id": "ro1a-m3", "at": "cum-e-lumea", "sec": "cum-e-lumea", "t": "mcq", "q": "Cum se numește bucata mică dintr-o povestire, cu o idee proprie?", "o": ["secvență narativă", "strofă", "didascalie", "titlu"], "a": 0, "e": "Povestirea se împarte în secvențe."}
+- {"id": "ro1a-m4", "at": "cum-e-lumea", "sec": "cum-e-lumea", "t": "tf", "q": "Mara este puiul de urs din povestire.", "a": false, "e": "Puiul de urs este Bianca; Mara este fata care îl salvează."}
+- {"id": "ro1a-m5", "at": "cum-e-lumea", "sec": "cum-e-lumea", "t": "mcq", "q": "Unde începe povestea Biancăi?", "o": ["la grădina zoologică din Sibiu", "la gară", "într-o bibliotecă", "pe malul mării"], "a": 0, "e": "Bianca trăiește în cușcă, la Zoo Sibiu."}
+- {"id": "ro1a-1", "at": "final", "sec": "ce-este", "t": "mcq", "q": "Care este un element al textului narativ literar?", "o": ["personajele", "rima", "strofa", "refrenul"], "a": 0, "e": "Rima și strofa țin de poezie."}
+- {"id": "ro1a-2", "at": "final", "sec": "ce-este", "t": "tf", "q": "Textul narativ literar relatează întâmplări reale, verificabile.", "a": false, "e": "Întâmplările lui sunt imaginare."}
+- {"id": "ro1a-3", "at": "final", "sec": "ce-este", "t": "mcq", "q": "Ce înseamnă „ordine logică” în text narativ?", "o": ["întâmplările se leagă firesc, cu cauze și efecte", "toate se petrec în aceeași secundă", "nu contează ordinea", "sunt scrise alfabetic"], "a": 0, "e": "Întâmplările se înlănțuie logic."}
+- {"id": "ro1a-4", "at": "final", "sec": "ce-este", "t": "match", "q": "Potrivește elementul cu ce arată.", "pairs": [["acțiunea", "ce se petrece"], ["spațiul", "unde se petrece"], ["timpul", "când se petrece"]], "e": "Trei repere ale oricărei povestiri."}
+- {"id": "ro1a-5", "at": "final", "sec": "cum-e-lumea", "t": "mcq", "q": "Ce îl face pe Bianca să dorească libertatea?", "o": ["un fluture dincolo de gratii", "o ploaie", "un telefon", "o prăjitură"], "a": 0, "e": "Fluturele îi trezește dorința de a pleca."}
+- {"id": "ro1a-6", "at": "final", "sec": "cum-e-lumea", "t": "mcq", "q": "Ce locuri apar pe harta drumului Biancăi?", "o": ["zoo, lacul, Parcul Sub Arini, piațeta, tribunalul", "doar plaja", "Polul Nord", "o școală de dans"], "a": 0, "e": "Sunt locuri din oraș, numite în manual."}
+- {"id": "ro1a-7", "at": "final", "sec": "cum-e-lumea", "t": "tf", "q": "Un cuvânt-cheie rezumă o secvență narativă.", "a": true, "e": "Cuvintele-cheie, citite la rând, redau povestea pe scurt."}
+- {"id": "ro1a-8", "at": "final", "sec": "cum-e-lumea", "t": "mcq", "q": "Cum se numește un text care povestește fapte reale, de exemplu un articol de ziar?", "o": ["text nonliterar", "text narativ literar", "text liric", "text dramatic"], "a": 0, "e": "Nonliterar = despre realitate."}

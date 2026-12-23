@@ -1,0 +1,111 @@
+"slug": "compunerea"
+"titlu": "Compunerea. Familia lexicală"
+"eticheta": "Limba română · Unitatea 1 · Lecția 12 din 18"
+"intrebare": "„După-amiază”, „pierde-vară”, „ONU”: sunt cuvinte noi făcute prin unire. Cum se unesc și ce familie formează?"
+"intro": "Descoperi **compunerea** (prin **alăturare**, **subordonare**, **abreviere**), **elementele savante** (*bio-, geo-, tele-*), **abrevierile** și **familia lexicală**."
+"durata": "cam 30 de minute"
+"descriere": "Compunerea pentru clasa a VII-a: alăturare, subordonare, abreviere, cuvinte compuse (pierde-vară, coate-goale), elemente savante de compunere (auto-, bio-, geo-, hidro-, micro-, tele-, zoo-), abrevieri cu și fără punct, familia lexicală."
+"hero_svg": |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Două cuvinte unite">
+  <g font-family="Georgia,serif" font-weight="800"><rect x="40" y="90" width="150" height="80" rx="14" fill="#fff"/><rect x="210" y="90" width="150" height="80" rx="14" fill="#ffd166"/><rect x="40" y="220" width="320" height="80" rx="14" fill="#fff" opacity=".85"/></g><path d="M190 130 H210" stroke="#1e6b3a" stroke-width="8"/>
+  </svg>
+"ghiceste":
+  "intrebare": "„Pierde-vară” unește un verb cu un substantiv, iar unul depinde de celălalt. Cum se numește procedeul?"
+  "variante": "a) alăturare · b) subordonare · c) abreviere"
+  "raspuns": |
+    **b)** În **subordonare**, unul dintre termeni depinde de celălalt (*pierde-vară*, *coate-goale*). La **alăturare**, termenii nu depind unul de altul (*câine-lup*). Abrevierea e scurtarea (*ONU*).
+"sectiuni":
+- "id": "procedee"
+  "titlu": "Procedeele de compunere"
+  "toc": "Procedee"
+  "md": |
+    **Compunerea** formează cuvinte noi **unind sau alăturând doi sau mai mulți termeni diferiți**; de cele mai multe ori, termenii își pierd sensul din afara compusului.
+
+    :::cards
+    **Alăturare** termenii **nu depind** unul de altul: *câine-lup, despre, după-amiază, anglo-român, Cluj-Napoca*.
+    **Subordonare** unul **depinde** de celălalt: *coate-goale, capră-neagră, rea-voință, pierde-vară, Sighetu Marmației*.
+    **Abreviere** (prescurtare): *H.G., C.F.R., ONU*.
+    :::
+
+    Compusele pot fi **substantive, verbe, adjective, pronume, numerale, adverbe, prepoziții, conjuncții** (*bunăvoință, a binecuvânta, cuminte, dumneavoastră, unsprezece, numai, de pe lângă, ca să*).
+
+    **Elemente savante** de compunere (din greacă și latină, folosite internațional): **auto-** (de la sine), **bio-** (viață), **geo-** (pământ), **hidro-** (apă), **macro-** (mare), **micro-** (mic), **poli-** (mai mulți), **pseudo-** (fals), **tele-** (departe), **zoo-** (animale).
+
+    :::sci Cratima nu hotărăște tipul
+    Prezența sau absența **cratimei** nu e un criteriu pentru clasificarea compusului: *despre* (alăturare) și *binevoitor* (subordonare) se scriu într-un cuvânt. În caz de ezitare, consulți **DOOM3**.
+    :::
+
+    [[lab clasifica]]
+
+    [[mini]]
+- "id": "abrevieri"
+  "titlu": "Abrevieri și familia lexicală"
+  "toc": "Abrevieri"
+  "md": |
+    **Abrevierea** se poate face cu **inițiale** (ONU), cu **inițiale și fragmente** (TAROM), cu **fragmente de cuvinte** (Petrom) sau cu **fragmente și cuvinte** (Romgaz). Conform **DOOM3**, e preferată scrierea **fără puncte**. Atenție: nu toate abrevierile sunt cuvinte compuse; *dr., art., ian.* sunt simple **prescurtări**.
+
+    **Familia lexicală** cuprinde toate cuvintele formate de la un cuvânt de bază prin **derivare**, **compunere** și prin **trecerea dintr-o clasă gramaticală în alta**.
+
+    :::rezolvat Exemplu rezolvat: familia lexicală a lui „alb”
+    Scrie șase cuvinte din familia lui *alb*:
+    - derivate cu sufix: *albeață, albicios, albui, albuș, albitură*;
+    - derivat verbal: *a albi*.
+    Toate pornesc de la **aceeași rădăcină**, *alb-*, și au legătură de sens cu culoarea albă.
+    :::
+
+    :::randul Rândul tău: ce procedeu?
+    „Pierde-vară” este un cuvânt compus prin…
+    raspuns: subordonare
+    indiciu: Un termen depinde de celălalt: pierde ce? vara.
+    rezolvare: Procedeul este **subordonarea**.
+    :::
+
+    :::ro Cuvinte românești abreviate
+    Multe cuvinte din limba română sunt abrevieri: **TAROM** (Transporturile Aeriene Române), **Petrom** („petrol” și „românesc”) și **Romgaz**, denumirea unei companii care furnizează gaze naturale.
+    :::
+
+    [[mini]]
+"pe_scurt":
+- "**Compunerea** = formarea de cuvinte noi prin unirea unor termeni."
+- "Procedee: **alăturare**, **subordonare**, **abreviere**."
+- "**Elemente savante**: auto-, bio-, geo-, hidro-, macro-, micro-, poli-, pseudo-, tele-, zoo-."
+- "Abrevierile se scriu, după **DOOM3**, de preferat **fără puncte** (ONU)."
+- "**Familia lexicală** = cuvintele de la același cuvânt de bază prin derivare, compunere și trecere dintr-o clasă în alta."
+"greseli":
+- - "Cuvintele cu cratimă sunt mereu compuse prin subordonare."
+  - "Cratima nu hotărăște tipul de compunere."
+- - "Orice abreviere este cuvânt compus."
+  - "Dr., art., ian. sunt simple prescurtări."
+- - "Familia lexicală cuprinde doar derivate."
+  - "Cuprinde și compuse și cuvinte trecute în altă clasă."
+"glosar":
+- - "compunere"
+  - "formare de cuvinte noi prin unirea unor termeni"
+- - "alăturare"
+  - "compunere în care termenii nu depind unul de altul"
+- - "subordonare"
+  - "compunere în care un termen depinde de altul"
+- - "abreviere"
+  - "prescurtarea unui cuvânt sau a unei expresii"
+- - "familie lexicală"
+  - "totalitatea cuvintelor formate de la un cuvânt de bază"
+"surse":
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea I, Lecțiile 11–12 (Repere și aplicații)."
+"linkuri_subsol":
+- - "derivarea.html"
+  - "Lecția anterioară: Derivarea"
+- - "pleonasmul.html"
+  - "Lecția următoare: Pleonasmul"
+"intrebari":
+- {"id": "ro1l-m1", "at": "procedee", "sec": "procedee", "t": "mcq", "q": "„Câine-lup” este compus prin:", "o": ["alăturare", "subordonare", "abreviere", "derivare"], "a": 0, "e": "Termenii nu depind unul de altul."}
+- {"id": "ro1l-m2", "at": "procedee", "sec": "procedee", "t": "tf", "q": "ONU este o abreviere cu inițiale.", "a": true, "e": "Organizația Națiunilor Unite."}
+- {"id": "ro1l-m3", "at": "procedee", "sec": "procedee", "t": "mcq", "q": "Ce înseamnă elementul „tele-”?", "o": ["departe", "apă", "pământ", "viață"], "a": 0, "e": "Departe, la distanță."}
+- {"id": "ro1l-m4", "at": "abrevieri", "sec": "abrevieri", "t": "mcq", "q": "Conform DOOM3, abrevierile cu inițiale se scriu de preferat:", "o": ["fără puncte", "cu puncte între litere", "cu cratimă", "cu majuscule și puncte"], "a": 0, "e": "ONU, nu O.N.U."}
+- {"id": "ro1l-m5", "at": "abrevieri", "sec": "abrevieri", "t": "tf", "q": "„Dr.” este un cuvânt compus prin abreviere.", "a": false, "e": "Este o simplă prescurtare."}
+- {"id": "ro1l-1", "at": "final", "sec": "procedee", "t": "mcq", "q": "Care este un compus prin subordonare?", "o": ["coate-goale", "după-amiază", "despre", "Cluj-Napoca"], "a": 0, "e": "Un termen depinde de celălalt."}
+- {"id": "ro1l-2", "at": "final", "sec": "procedee", "t": "mcq", "q": "Elementul „bio-” înseamnă:", "o": ["viață", "mare", "mai mulți", "fals"], "a": 0, "e": "Bio = referitor la viață."}
+- {"id": "ro1l-3", "at": "final", "sec": "procedee", "t": "tf", "q": "Prezența cratimei hotărăște tipul compunerii.", "a": false, "e": "Nu e un criteriu."}
+- {"id": "ro1l-4", "at": "final", "sec": "procedee", "t": "match", "q": "Potrivește elementul savant cu sensul.", "pairs": [["geo-", "pământ"], ["hidro-", "apă"], ["zoo-", "animale"]], "e": "Elemente savante de compunere."}
+- {"id": "ro1l-5", "at": "final", "sec": "abrevieri", "t": "mcq", "q": "Petrom provine din:", "o": ["fragmente de cuvinte (petrol, românesc)", "inițiale", "un cuvânt întreg", "o literă"], "a": 0, "e": "Fragmente de cuvinte."}
+- {"id": "ro1l-6", "at": "final", "sec": "abrevieri", "t": "tf", "q": "Familia lexicală include și cuvintele compuse.", "a": true, "e": "Alături de derivate și de cuvinte trecute în altă clasă."}
+- {"id": "ro1l-7", "at": "final", "sec": "abrevieri", "t": "mcq", "q": "Care dintre acestea NU este un compus?", "o": ["art. (articol)", "pierde-vară", "despre", "ca să"], "a": 0, "e": "Art. e doar prescurtare."}

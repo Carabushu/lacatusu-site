@@ -1,0 +1,128 @@
+"slug": "calatorie-in-necunoscut"
+"titlu": "Recapitulare: Călătorie în necunoscut"
+"eticheta": "Limba română · Unitatea 1 · Recapitulare"
+"intrebare": "Un băiat citește despre poli și visează să plece departe. Câte dintre lecțiile unității poți recunoaște într-o singură scenă?"
+"intro": "Recapitulezi toată **unitatea 1**: textul narativ literar, naratorul, textul nonliterar, fraza, conjuncția, derivarea, compunerea, pleonasmul, categoriile semantice, accentul, etapele scrierii și stilul. Vezi cum arată **evaluarea** din manual și exersezi cu **testele recapitulative**."
+"durata": "cam 35 de minute"
+"descriere": "Recapitularea unității 1 de limba română, clasa a VII-a, Călătorie în necunoscut: text narativ, narator, text nonliterar, anunț, fraza, conjuncția, derivarea, compunerea, pleonasmul, paronime, locuțiuni, accent, etapele scrierii, stil; model de evaluare și teste."
+"hero_svg": |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O hartă cu un drum">
+  <path d="M60 120 L150 90 L250 120 L340 90 V300 L250 330 L150 300 L60 330Z" fill="#fff"/><path d="M150 90 V300 M250 120 V330" stroke="#1e6b3a" stroke-width="5"/><path d="M90 250 Q160 160 240 230 T320 160" fill="none" stroke="#ffd166" stroke-width="9" stroke-dasharray="14 12" stroke-linecap="round"/>
+  </svg>
+"ghiceste":
+  "intrebare": "Un copil citește despre expediții la poli și visează să plece departe. Ce fel de text e povestea lui?"
+  "variante": "a) text narativ literar · b) anunț · c) interviu"
+  "raspuns": |
+    **a)** E un **text narativ literar**: întâmplări imaginare, cu personaje și narator. Povestea lui Petruș din manual este un fragment dintr-un roman despre ursul polar Fram.
+"sectiuni":
+- "id": "notiuni"
+  "titlu": "Tot ce trebuie să știi"
+  "toc": "Noțiunile"
+  "md": |
+    | Tema | Noțiunile | Lecția |
+    |---|---|---|
+    | Textul narativ literar | întâmplări imaginare; acțiune, timp, spațiu, personaje, narator; secvențe | [Lecția 1](textul-narativ-literar.html) |
+    | Legarea secvențelor | înlănțuire (cronologic) și alternanță (două fire în paralel) | [Lecția 2](legarea-secventelor.html) |
+    | Narator, personaje, autor, enumerație | narator anonim (pers. a III-a) sau personaj (pers. I); personaje principale, secundare, episodice, figuranți, colective; enumerația | [Lecția 3](naratorul-autorul.html) |
+    | Semnificațiile textului | interpretare susținută cu text; fluturele, gratiile, fuga | [Lecția 4](semnificatiile-textului.html) |
+    | Text nonliterar și anunț | continuu/discontinuu; anunț: Ce? Cum? Unde? Când? | [Lecția 5](textul-nonliterar.html) |
+    | Creangă | Amintiri din copilărie; narator personaj, comparații, umor, limbaj popular | [Lecția 6](noi-pagini.html) |
+    | Contacte culturale | cultură, obicei, tradiție, patrimoniu; religios/laic | [Lecția 7](contacte-culturale.html) |
+    | Interacțiune | cooperare (4 reguli), politețe pozitivă/negativă | [Lecția 8](principii-interactiune.html) |
+    | Fraza | coordonare prin joncțiune și juxtapunere; principale/secundare; punct-și-virgulă | [Lecția 9](fraza.html) |
+    | Conjuncția | copulative, disjunctive, adversative, concluzive; virgula | [Lecția 10](conjunctia.html) |
+    | Derivarea | prefix, sufix, rădăcină; parasintetice; serii derivative | [Lecția 11](derivarea.html) |
+    | Compunerea | alăturare, subordonare, abreviere; familia lexicală | [Lecția 12](compunerea.html) |
+    | Pleonasmul | lexical, gramatical, lexico-gramatical; acceptabile | [Lecția 13](pleonasmul.html) |
+    | Categorii semantice | sinonime, antonime, omonime, polisemie, paronime | [Lecția 14](categorii-semantice.html) |
+    | Locuțiuni și limbaj | locuțiune, îmbinare liberă, termeni științifici, limbaj popular | [Lecția 15](locutiuni-limbaj-popular.html) |
+    | Accentul | liber; ultima, penultima, antepenultima silabă; DOOM3 | [Lecția 16](accentul.html) |
+    | Etapele scrierii | pregătire, ciornă, revizuire, editare, publicare; recenzia | [Lecția 17](etapele-scrierii.html) |
+    | Stilul | calități generale și particulare | [Lecția 18](stilul.html) |
+
+    [[lab clasifica]]
+
+    [[mini]]
+- "id": "evaluarea"
+  "titlu": "Cum arată evaluarea"
+  "toc": "Evaluarea"
+  "md": |
+    Evaluarea din manual are **două părți** și **10 puncte din oficiu**:
+
+    :::cards
+    **A. 60 de puncte** zece cerințe a câte 6 puncte, pe un fragment narativ.
+    **B. 30 de puncte** o **recenzie** de 100–150 de cuvinte despre textul *Cum e lumea*.
+    **Din oficiu** 10 puncte.
+    :::
+
+    Cerințele din partea A cer, de exemplu: **două diminutive**; felul în care s-au format **două cuvinte**; **șase cuvinte din familia lexicală** a unui cuvânt; **delimitarea unei fraze** în propoziții, cu raporturile dintre ele și **valoarea morfologică** a unui cuvânt; un **enunț cu o locuțiune**; **repere spațiale și temporale**; **tipul de narator** cu un exemplu; o **caracteristică a locului**, o **trăsătură a personajului** și o **interpretare** a unui enunț în 30–50 de cuvinte.
+
+    În recenzie ai grijă la: **conținut** adecvat, **informații despre autor**, **subiectul pe scurt**, **ortografie și punctuație**, **aspectul** textului.
+
+    :::rezolvat Exemplu rezolvat: analiza unei fraze
+    „Ana ajunsese la bunici de două zile, dar deja se simțea acolo de o veșnicie.” (propoziție inventată, în stilul din manual)
+    - **Predicate:** *ajunsese*, *se simțea*: **2 propoziții**.
+    - **Împărțire:** Ana ajunsese la bunici de două zile,**1** / dar deja se simțea acolo de o veșnicie.**2**
+    - **Relația:** **coordonare prin joncțiune**; *dar* este conjuncție **coordonatoare adversativă**.
+    - Cuvântul *deja* este adverb **de timp**.
+    :::
+
+    :::randul Rândul tău: tipul conjuncției
+    În fraza de mai sus, ce fel de conjuncție este „dar”?
+    raspuns: adversativă / coordonatoare adversativă / conjuncție adversativă
+    indiciu: Exprimă opoziția.
+    rezolvare: *Dar* exprimă **opoziția**: conjuncție coordonatoare **adversativă**.
+    :::
+
+    :::ro Fram, ursul polar
+    Recapitularea manualului pornește de la romanul *Fram, ursul polar* de **Cezar Petrescu** (scriitor român, secolul XX), în care băiatul **Petruș** citește despre expediții polare.
+    :::
+
+    **Exersează acum:** [Teste recapitulative, Unitatea 1](teste-u1.html): 10 teste a câte 10 întrebări, cu notă de la 1 la 10.
+
+    [[mini]]
+"pe_scurt":
+- "Textul **narativ literar**: acțiune, timp, spațiu, personaje, **narator** (anonim sau personaj), **secvențe**."
+- "**Înlănțuire** și **alternanță**; **enumerația**; semnificații susținute cu text."
+- "Textul **nonliterar**: continuu/discontinuu; **anunțul**: Ce? Cum? Unde? Când?"
+- "Limba: **fraza** (joncțiune, juxtapunere), **conjuncția**, **derivarea**, **compunerea**, **pleonasmul**, **paronimele**, **locuțiunile**, **accentul**."
+- "Redactare: **cinci etape**, **recenzia** (introducere, cuprins, încheiere) și **stilul**."
+"greseli":
+- - "Evaluarea are un singur tip de cerință."
+  - "Are 10 cerințe pe un text narativ și o recenzie de scris."
+- - "Recenzia e un rezumat complet, cu finalul."
+  - "Nu dezvălui finalul; adaugi aprecieri personale."
+- - "Nu contează cum arată textul scris."
+  - "Aspectul, ortografia și punctuația contează."
+"glosar":
+- - "evaluare"
+  - "test care verifică ce ai învățat"
+- - "recenzie"
+  - "text despre o carte sau un film, cu aprecieri"
+- - "narator"
+  - "vocea care povestește"
+- - "joncțiune"
+  - "legare cu un conector"
+- - "paronim"
+  - "cuvânt asemănător ca formă, cu alt sens"
+"surse":
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea I, Recapitulare și Evaluare."
+- "Textul din manual (Cezar Petrescu, Fram, ursul polar) este citat doar prin titlu; fragmentele lungi nu sunt copiate."
+"linkuri_subsol":
+- - "stilul.html"
+  - "Lecția anterioară: Stilul"
+- - "teste-u1.html"
+  - "Teste recapitulative, Unitatea 1"
+"intrebari":
+- {"id": "ro1z-m1", "at": "notiuni", "sec": "notiuni", "t": "mcq", "q": "Care este un element al textului narativ literar?", "o": ["naratorul", "didascalia", "strofa", "refrenul"], "a": 0, "e": "Narator, personaje, acțiune, timp, spațiu."}
+- {"id": "ro1z-m2", "at": "notiuni", "sec": "notiuni", "t": "tf", "q": "Alternanța înseamnă două fire narative povestite în paralel.", "a": true, "e": "Lecția 2."}
+- {"id": "ro1z-m3", "at": "notiuni", "sec": "notiuni", "t": "mcq", "q": "Care calitate a stilului cere exprimare firească?", "o": ["naturalețea", "concizia", "armonia", "originalitatea"], "a": 0, "e": "Lecția 18."}
+- {"id": "ro1z-m4", "at": "evaluarea", "sec": "evaluarea", "t": "mcq", "q": "Câte puncte are partea B a evaluării (recenzia)?", "o": ["30", "60", "10", "100"], "a": 0, "e": "60 + 30 + 10 din oficiu."}
+- {"id": "ro1z-m5", "at": "evaluarea", "sec": "evaluarea", "t": "tf", "q": "Evaluarea dă 10 puncte din oficiu.", "a": true, "e": "Se adaugă la 90 de puncte."}
+- {"id": "ro1z-1", "at": "final", "sec": "notiuni", "t": "mcq", "q": "Fraza are:", "o": ["două sau mai multe propoziții", "o singură propoziție", "doar substantive", "doar verbe"], "a": 0, "e": "Enunț complex."}
+- {"id": "ro1z-2", "at": "final", "sec": "notiuni", "t": "match", "q": "Potrivește noțiunea cu lecția.", "pairs": [["Ce? Cum? Unde? Când?", "anunțul"], ["ex-președinte", "prefix cu cratimă"], ["cobor jos", "pleonasm lexical"]], "e": "Reperele lecțiilor 5, 11 și 13."}
+- {"id": "ro1z-3", "at": "final", "sec": "notiuni", "t": "tf", "q": "Pleonasmul „dar însă” e lexico-gramatical.", "a": true, "e": "Lecția 13."}
+- {"id": "ro1z-4", "at": "final", "sec": "notiuni", "t": "mcq", "q": "„Temporal – temporar” sunt:", "o": ["paronime", "antonime", "omonime", "sinonime"], "a": 0, "e": "Lecția 14."}
+- {"id": "ro1z-5", "at": "final", "sec": "evaluarea", "t": "mcq", "q": "În recenzie, ce NU trebuie să dezvălui?", "o": ["finalul", "autorul", "titlul", "data apariției"], "a": 0, "e": "Spoilerul strică plăcerea descoperirii."}
+- {"id": "ro1z-6", "at": "final", "sec": "evaluarea", "t": "tf", "q": "Recenzia cere informații despre autor.", "a": true, "e": "Lecția 17 și evaluarea."}
+- {"id": "ro1z-7", "at": "final", "sec": "evaluarea", "t": "mcq", "q": "Valoarea morfologică a unei locuțiuni este cea:", "o": ["a cuvântului sinonim cu ea", "a unei prepoziții mereu", "a unui substantiv mereu", "nu are valoare"], "a": 0, "e": "Pe furiș = adverb."}
