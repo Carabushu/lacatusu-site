@@ -1,0 +1,257 @@
+slug: literature-the-double
+titlu: 'Reading: a story about a double'
+eticheta: Limba engleză · Literature · Lecția 1 din 6
+intrebare: Ce face cineva când se întâlnește cu propriul dublu?
+intro: '**Literature, extrasul 1** (în manual: *How I Met Myself*). Aici citești o poveste scrisă de noi, pe aceeași temă: **cineva își întâlnește dublul**. Întrebări de înțelegere, vocabular și past simple / continuous. Atinge cuvintele în italic ca să le auzi.'
+durata: cam 35 de minute
+descriere: 'O poveste cu mister în engleză, clasa a VII-a: întâlnirea cu propriul dublu, vocabular, past simple și past continuous, întrebări de înțelegere.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un fulg de nea"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 70v260M85 135l230 130M85 265l230-130" stroke="#b4530a" stroke-width="12" stroke-linecap="round"/><circle cx="200" cy="200" r="22" fill="#f0a05a"/></svg>
+ghiceste:
+  intrebare: Despre ce e povestea?
+  variante: a) un dublu misterios · b) un meci · c) o rețetă
+  raspuns: '**a)** E un mister: naratoarea întâlnește pe cineva care îi seamănă perfect.'
+sectiuni:
+- id: poveste
+  titlu: 'Povestea: The Girl in the Snow'
+  toc: Povestea
+  md: |
+    O povestire scrisă de noi, pe aceeași temă ca extrasul din manual: **cineva își întâlnește dublul**.
+
+    :::box The girl in the snow (scrisă de noi)
+    ***It was a cold Friday in February. I was walking home from the library through the narrow streets of the old town. It was snowing and the lamps were just coming on. Suddenly a girl came out of a doorway and almost knocked me over. “Sorry!” she said in a small voice, and she hurried away. I looked at her coat. It was red with a yellow button, exactly like mine. When she turned the corner, her face was under the lamp. It was my face! I put my hand in my pocket. My key ring wasn’t there. Where had she gone, and who was she?***
+    :::
+
+    [[lab dublu]]
+
+    [[mini]]
+- id: intrebari
+  titlu: Întrebări despre text
+  toc: Întrebări
+  md: |
+    :::rezolvat Exemplu rezolvat: răspunde pe baza textului
+    *What was the weather like?*
+    - Cauți cuvintele despre vreme: *cold*, *snowing*.
+    - Răspunzi cu o propoziție completă.
+    - Răspuns: ***It was cold and it was snowing.***
+    :::
+
+    :::randul Rândul tău: completează
+    *She hurried away. ___ she say anything?* Completează cu un cuvânt (auxiliar la past simple).
+    raspuns: Did
+    indiciu: Întrebare la past simple: Did + subiect + verb la forma de bază.
+    rezolvare: ***Did***: *Did she say anything? Yes, she said “Sorry!”*
+    :::
+
+    :::ordine Ce s-a întâmplat
+    limba: en
+    intrebare: Pune evenimentele în ordine.
+    - I walked home from the library. | Începutul. | primul
+    - It started to snow. | Vremea. | al doilea
+    - A girl came out of a doorway and almost knocked me over. | Întâlnirea. | al treilea
+    - The girl said sorry and hurried away. | Reacția. | al patrulea
+    - I saw her face under the lamp. | Descoperirea. | al cincilea
+    - I looked for my key ring and it wasn’t there. | Finalul. | al șaselea
+    :::
+
+    Discută în perechi: Ce crezi că a descoperit naratoarea? Cine e fata?
+
+    [[mini]]
+- id: cuvinte
+  titlu: Vocabular și timpurile
+  toc: Cuvinte
+  md: |
+    :::cards
+    ***narrow*** = îngust
+    ***doorway*** = prag, intrare
+    ***pavement*** = trotuar
+    ***to knock over*** = a răsturna
+    ***to hurry*** = a se grăbi
+    ***a key ring*** = un breloc cu chei
+    :::
+
+    În poveste vezi **past continuous** (*I was walking, it was snowing*: ce se desfășura) și **past simple** (*a girl came out, I looked*: evenimente scurte).
+
+    [[mini]]
+pe_scurt:
+- '**Past continuous** = ce se desfășura (*it was snowing*); **past simple** = evenimente (*she came out*).'
+- '**Narrator la persoana I** (*I walked*).'
+- '**Vocabular**: *narrow, doorway, pavement, knock over, hurry, key ring*.'
+- '**Răspunsuri complete** la întrebări de înțelegere.'
+- '**Mister**: un detaliu lipsește (breloc-ul).'
+greseli:
+- - I was walk home.
+  - I was **walking** home.
+- - She hurry away.
+  - She **hurried** away.
+- - Did she said sorry?
+  - Did she **say** sorry?
+glosar:
+- - narrow
+  - îngust
+- - doorway
+  - prag, intrare
+- - pavement
+  - trotuar
+- - knock over
+  - a răsturna
+- - hurry
+  - a se grăbi
+- - key ring
+  - breloc
+- - double
+  - dublu, sosie
+- - mystery
+  - mister
+surse:
+- 'Manualul de limba engleză pentru clasa a VII-a, „Literature”, extrasul 1 (How I Met Myself). Textul manualului nu e reprodus: povestea e scrisă de noi, pe aceeași temă.'
+linkuri_subsol:
+- - invitation-childrens-day.html
+  - 'Lecția anterioară: Writing: An invitation'
+- - literature-mystery-article.html
+  - 'Lecția următoare: Writing: Explaining a mystery'
+intrebari:
+- id: el1-m1
+  at: poveste
+  sec: poveste
+  t: mcq
+  q: „It was snowing” este la…
+  o:
+  - past continuous
+  - past simple
+  - present
+  - future
+  a: 0
+  e: Was + -ing.
+- id: el1-m2
+  at: poveste
+  sec: poveste
+  t: mcq
+  q: „She knocked me over.” înseamnă…
+  o:
+  - m-a dat jos (m-a răsturnat)
+  - m-a salutat
+  - m-a întrebat
+  - m-a urmărit
+  a: 0
+  e: Knock over = a răsturna.
+- id: el1-m3
+  at: poveste
+  sec: poveste
+  t: mcq
+  q: Ce a observat naratoarea la fată?
+  o:
+  - avea paltonul ei roșu și fața ei
+  - avea un câine
+  - purta o rochie albastră
+  - vorbea română
+  a: 0
+  e: Un dublu.
+- id: el1-m4
+  at: intrebari
+  sec: intrebari
+  t: mcq
+  q: Despre ce este povestea?
+  o:
+  - despre cineva care se întâlnește cu propriul dublu
+  - despre un meci
+  - despre un tren
+  - despre o rețetă
+  a: 0
+  e: 'Mister: un dublu.'
+- id: el1-m5
+  at: cuvinte
+  sec: cuvinte
+  t: mcq
+  q: „A key ring” este…
+  o:
+  - un breloc cu chei
+  - un inel de aur
+  - o cheie mare
+  - o ușă
+  a: 0
+  e: Key ring = breloc.
+- id: el1-m6
+  at: cuvinte
+  sec: cuvinte
+  t: mcq
+  q: „Narrow” descrie străzile care sunt…
+  o:
+  - înguste
+  - largi
+  - noi
+  - murdare
+  a: 0
+  e: Narrow = îngust.
+- id: el1-1
+  at: final
+  sec: cuvinte
+  t: match
+  q: Potrivește.
+  pairs:
+  - - doorway
+    - prag, intrare
+  - - pavement
+    - trotuar
+  - - to hurry
+    - a se grăbi
+  - - lamp
+    - lampă, felinar
+  e: Vocabular.
+- id: el1-2
+  at: final
+  sec: poveste
+  t: mcq
+  q: Ce făcea naratoarea când s-a întâmplat totul?
+  o:
+  - mergea acasă de la bibliotecă
+  - se uita la un film
+  - dormea
+  - juca fotbal
+  a: 0
+  e: Walking home from the library.
+- id: el1-3
+  at: final
+  sec: poveste
+  t: mcq
+  q: Cum a reacționat fata?
+  o:
+  - a spus „Sorry!” și s-a grăbit
+  - a început să strige
+  - a chemat poliția
+  - a căzut
+  a: 0
+  e: A spus sorry.
+- id: el1-4
+  at: final
+  sec: poveste
+  t: mcq
+  q: Care e problema din final?
+  o:
+  - naratoarea nu mai are breloc-ul
+  - fata s-a pierdut
+  - ninge prea tare
+  - cartea e grea
+  a: 0
+  e: 'Cheile lipsesc: mister.'
+- id: el1-5
+  at: final
+  sec: poveste
+  t: tf
+  q: Povestea e narată la persoana I („I”).
+  a: true
+  e: I was walking.
+- id: el1-6
+  at: final
+  sec: poveste
+  t: tf
+  q: Fata purta o haină galbenă.
+  a: false
+  e: Roșie, cu un nasture galben.
+- id: el1-7
+  at: final
+  sec: intrebari
+  t: tf
+  q: Povestea e scrisă la past simple și past continuous.
+  a: true
+  e: Was walking, came, looked.

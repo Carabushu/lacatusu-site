@@ -29,3 +29,16 @@ unitati:
     lectii: [future-news, better-future, future-forms, future-time-words, personal-goals, party-chat, question-tags, so-nor-neither, arranging-a-party, invitation, weekend-plans, phrases-with-about, agreeing, life-in-the-future, forum-post, news-from-the-future]
   - titlu: Unit 10 · Always look on the bright side
     lectii: [bright-side-blog, new-perspective, future-forms-2, about-to-off-to, silver-linings, future-continuous, quotations-for-worriers, feelings-about-the-future, cheering-someone-up, what-cheers-me-up, strange-laws, a-set-of-rules, short-story, always-look-on-the-bright-side]
+  - titlu: Welcome · Revision
+    eticheta: Welcome (recapitulare de început)
+    sus: true
+    lectii: [welcome-getting-to-know-you, welcome-experiences, welcome-eating-and-drinking, welcome-past-events, welcome]
+  - titlu: Festivals
+    eticheta: Festivals (sărbători)
+    lectii: [festival-new-year, new-year-letter, festival-mothers-day, mothers-day-interview, festival-childrens-day, invitation-childrens-day]
+  - titlu: Literature
+    eticheta: Literature (literatură)
+    lectii: [literature-the-double, literature-mystery-article, literature-the-notebook, literature-how-things-are-done, literature-river-expedition, literature-biography]
+  - titlu: Irregular verbs
+    eticheta: Irregular verbs (anexă)
+    lectii: [irregular-verbs]

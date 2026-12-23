@@ -1,0 +1,279 @@
+slug: new-year-letter
+titlu: 'Writing: A letter to a pen pal'
+eticheta: Limba engleză · Festivals · Lecția 2 din 6
+intrebare: Cum scrii o scrisoare prietenoasă despre cum ai sărbătorit Anul Nou?
+intro: '**Festivals, writing 1**: o *letter to a pen pal*. Cele **șase părți** ale unei scrisori, fraze utile, un model scris de noi și planul pentru scrisoarea ta de **120 de cuvinte**. Atinge cuvintele în italic ca să le auzi.'
+durata: cam 35 de minute
+descriere: 'Cum scrii o scrisoare către un prieten de corespondență în engleză, clasa a VII-a: părțile scrisorii, fraze utile, hotărâri de Anul Nou și model.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o scrisoare"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="60" y="80" width="200" height="130" rx="22" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M110 210l-10 50 50-40" fill="#fff" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/><rect x="170" y="190" width="170" height="110" rx="22" fill="#b4530a"/><path d="M100 130h120M100 165h80" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: Care e salutul corect într-o scrisoare prietenoasă?
+  variante: a) Dear Kate, · b) Hello you, · c) Love,
+  raspuns: '**a)** *Dear Kate,* e salutul de început; *Love,* este formula de încheiere.'
+sectiuni:
+- id: parti
+  titlu: Părțile unei scrisori
+  toc: Părți
+  md: |
+    O scrisoare către un prieten (informală) are mereu aceleași părți:
+
+    :::ordine Scrisoarea, de sus în jos
+    limba: en
+    intrebare: Pune părțile scrisorii în ordine.
+    - 12 Garden Road, Cluj, Romania | Adresa expeditorului, sus. | adresă
+    - 2nd January, 2026 | Data. | dată
+    - Dear Alex, | Salutul de început. | salut
+    - Thank you for your letter. I’m writing to tell you about my New Year. | Corpul scrisorii. | corp
+    - Love, | Formula de încheiere. | încheiere
+    - Ana | Semnătura. | semnătură
+    :::
+
+    :::cards
+    ***sender’s address*** = adresa expeditorului
+    ***date*** = data
+    ***opening greeting*** = *Dear Alex,*
+    ***body*** = corpul scrisorii
+    ***closing greeting*** = *Love, / Best wishes,*
+    ***signature*** = semnătura
+    :::
+
+    [[mini]]
+- id: fraze
+  titlu: Fraze utile și modelul nostru
+  toc: Fraze
+  md: |
+    :::box Scrisoare (scrisă de noi)
+    ***Dear Alex, How are you? Thank you for your letter. I’m writing to tell you about my New Year. My family and I went to the town square. There was music, and we watched the fireworks. It was cold, but we had a great time! My resolutions are to learn the guitar, read more books and be kind to my little brother. What about you? How did you celebrate? Write soon! Love, Ana***
+    :::
+
+    :::cards
+    ***How are you?*** = Ce mai faci?
+    ***Thank you for your letter.*** = Îți mulțumesc pentru scrisoare.
+    ***I’m writing to tell you about …*** = Îți scriu ca să-ți povestesc despre…
+    ***My resolutions are to …*** = Hotărârile mele sunt să…
+    ***What about you?*** = Dar tu?
+    ***Write soon!*** = Scrie-mi curând!
+    :::
+
+    :::rezolvat Exemplu rezolvat: o hotărâre
+    Scrie o hotărâre cu *make friends*.
+    - Modelul: *My resolution is to + verb.*
+    - Verbul după *to* rămâne la forma de bază: *make*.
+    - Răspuns: ***My resolution is to make more friends.***
+    :::
+
+    :::randul Rândul tău: completează
+    *My resolution is to ___ more books.* (a citi)
+    raspuns: read
+    indiciu: După *to* verbul nu se schimbă.
+    rezolvare: ***read***: *My resolution is to read more books.*
+    :::
+
+    [[lab scrisoare]]
+
+    [[mini]]
+- id: plan
+  titlu: Scrii scrisoarea ta
+  toc: Scrie
+  md: |
+    Scrie o scrisoare de cam **120 de cuvinte** unui prieten care te-a întrebat cum ai sărbătorit Anul Nou. Notează întâi ideile:
+
+    1. Cum ai petrecut (unde, cu cine, ce ai făcut, cum te-ai simțit).
+    2. Care sunt hotărârile tale.
+    3. Ce vrei să afli de la prietenul tău (la final).
+
+    Apoi scrie scrisoarea cu toate părțile: adresă, dată, salut, corp, încheiere, semnătură. Folosește **past simple** pentru ce ai făcut (*we went, we watched*) și *to + verb* pentru hotărâri.
+
+    :::box Verifică înainte să predai
+    Ai toate cele șase părți? Ai folosit past simple pentru petrecere? Ai pus o întrebare la final? Ai cam 120 de cuvinte?
+    :::
+
+    [[mini]]
+pe_scurt:
+- 'O scrisoare are: **adresă, dată, salut, corp, încheiere, semnătură**.'
+- '**Dear + nume,** la început; **Love, / Best wishes,** la sfârșit.'
+- '**I’m writing to tell you about…** introduce subiectul.'
+- '**My resolutions are to + verb** (forma de bază).'
+- 'Pune o **întrebare** la final: *What about you?*'
+greseli:
+- - My resolution is to making friends.
+  - My resolution is to **make** friends.
+- - Dear Kate. How are you
+  - Dear Kate**,** How are you**?**
+- - Last night I go to the square.
+  - Last night I **went** to the square.
+glosar:
+- - pen pal
+  - prieten de corespondență
+- - sender’s address
+  - adresa expeditorului
+- - opening greeting
+  - salut de început
+- - closing greeting
+  - formulă de încheiere
+- - signature
+  - semnătură
+- - resolution
+  - hotărâre
+- - Write soon!
+  - Scrie-mi curând!
+- - What about you?
+  - Dar tu?
+surse:
+- 'Manualul de limba engleză pentru clasa a VII-a, „Festivals”, Writing: A letter to a pen pal. Scrisoarea-model este scrisă de noi.'
+linkuri_subsol:
+- - festival-new-year.html
+  - 'Lecția anterioară: Happy New Year!'
+- - festival-mothers-day.html
+  - 'Lecția următoare: Mother’s Day'
+intrebari:
+- id: ef2-m1
+  at: parti
+  sec: parti
+  t: mcq
+  q: Unde se scrie adresa expeditorului într-o scrisoare?
+  o:
+  - sus, în dreapta
+  - jos, în stânga
+  - în mijloc
+  - pe plic doar
+  a: 0
+  e: 'Sender’s address: colțul de sus.'
+- id: ef2-m2
+  at: parti
+  sec: parti
+  t: mcq
+  q: Care e formula de încheiere?
+  o:
+  - Love, Marcia
+  - Dear Kate
+  - 56 Rosemount Road
+  - 2nd January
+  a: 0
+  e: 'Closing greeting: Love, Best wishes…'
+- id: ef2-m3
+  at: fraze
+  sec: fraze
+  t: mcq
+  q: „I’m writing to tell you about…” se folosește…
+  o:
+  - la începutul scrisorii, ca să spui scopul
+  - la sfârșit
+  - doar în emailuri formale
+  - în dialog
+  a: 0
+  e: Introduce subiectul.
+- id: ef2-m4
+  at: fraze
+  sec: fraze
+  t: mcq
+  q: „My resolution is to learn the violin.” După „to” verbul este la…
+  o:
+  - forma de bază
+  - -ing
+  - trecut
+  - persoana a III-a
+  a: 0
+  e: To + infinitiv.
+- id: ef2-m5
+  at: plan
+  sec: plan
+  t: mcq
+  q: Câte cuvinte are scrisoarea cerută în manual?
+  o:
+  - cam 120
+  - cam 20
+  - cam 500
+  - cam 1000
+  a: 0
+  e: About 120 words.
+- id: ef2-m6
+  at: plan
+  sec: plan
+  t: mcq
+  q: Ce faci înainte să scrii?
+  o:
+  - notezi idei
+  - tipărești scrisoarea
+  - trimiți scrisoarea
+  - iei o notă
+  a: 0
+  e: Planul ajută.
+- id: ef2-1
+  at: final
+  sec: parti
+  t: match
+  q: Potrivește.
+  pairs:
+  - - sender’s address
+    - adresa expeditorului
+  - - opening greeting
+    - salutul de început
+  - - body
+    - corpul scrisorii
+  - - closing greeting
+    - formula de încheiere
+  e: Părțile scrisorii.
+- id: ef2-2
+  at: final
+  sec: parti
+  t: mcq
+  q: Care e salutul de început?
+  o:
+  - Dear Kate,
+  - Love,
+  - 2nd January, 2025
+  - Marcia
+  a: 0
+  e: Dear + nume.
+- id: ef2-3
+  at: final
+  sec: fraze
+  t: mcq
+  q: Care propoziție e corectă?
+  o:
+  - I really miss you a lot.
+  - I really miss you very lot.
+  - I miss really lot.
+  - I really lot miss you.
+  a: 0
+  e: A lot = mult.
+- id: ef2-4
+  at: final
+  sec: fraze
+  t: mcq
+  q: „Write soon!” înseamnă…
+  o:
+  - Scrie-mi curând!
+  - Scrie încet!
+  - Nu scrie!
+  - Scrie scurt!
+  a: 0
+  e: Soon = curând.
+- id: ef2-5
+  at: final
+  sec: fraze
+  t: mcq
+  q: „I wish you a magical new year” este…
+  o:
+  - o urare
+  - o întrebare
+  - o poruncă
+  - o refuzare
+  a: 0
+  e: Closing wish.
+- id: ef2-6
+  at: final
+  sec: plan
+  t: tf
+  q: Într-o scrisoare către un prieten folosești un ton prietenos.
+  a: true
+  e: Informal letter.
+- id: ef2-7
+  at: final
+  sec: plan
+  t: tf
+  q: Hotărârile (resolutions) sunt despre trecut.
+  a: false
+  e: Resolutions = planuri de viitor.

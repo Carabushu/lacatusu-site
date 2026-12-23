@@ -1,0 +1,317 @@
+slug: welcome-getting-to-know-you
+titlu: 'A Getting to know you: introducing yourself'
+eticheta: Limba engleză · Welcome · Lecția 1 din 5
+intrebare: Cum te prezinți, cum întrebi și cum vorbești despre vreme și familie în engleză?
+intro: '**Welcome, partea A**: *introducing yourself* (o scrisoare către un prieten de corespondență), *asking questions* (present simple și continuous), *the weather* și *families*. Atinge cuvintele în italic ca să le auzi.'
+durata: cam 35 de minute
+descriere: 'Welcome A în engleză, clasa a VII-a: cum te prezinți, întrebări cu What do you do? și What are you doing?, vremea și membrii familiei, cu exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un balon de vorbire"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="60" y="80" width="200" height="130" rx="22" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M110 210l-10 50 50-40" fill="#fff" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/><rect x="170" y="190" width="170" height="110" rx="22" fill="#b4530a"/><path d="M100 130h120M100 165h80" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: „What are you doing?” Cum o traduci?
+  variante: a) Ce meserie ai? · b) Ce faci acum? · c) De unde ești?
+  raspuns: '**b)** *What are you doing?* întreabă ce faci **acum**. Pentru ocupație se spune *What do you do?*.'
+sectiuni:
+- id: scrisoare
+  titlu: Te prezinți unui prieten
+  toc: Scrisoarea
+  md: |
+    Primul lucru într-o limbă nouă e să te prezinți. Iată o scrisoare scrisă de noi, ca modelul din manual: o elevă îi scrie unui prieten de corespondență (*pen pal*).
+
+    :::box Scrisoare (scrisă de noi)
+    ***Hi Tom, my name’s Ana and I’d like to be your pen pal. I’m 13 years old and I live in a flat in Cluj with my parents and my little sister. She’s OK, but she can be annoying sometimes. I go to a big school. I like maths, but we always get a lot of homework. I like listening to music and playing volleyball. I hate waking up early at the weekend! So tell me about you. What’s life like in your town? Do you like your school? What’s the weather like? Have you got a big family? Please write back. Best, Ana***
+    :::
+
+    :::cards
+    ***My name’s …*** = Mă numesc…
+    ***I’d like to be your pen pal.*** = Aș vrea să fiu prietenul tău de corespondență.
+    ***I live in …*** = Locuiesc în…
+    ***I go to … School.*** = Merg la școala…
+    ***I like / love / hate + -ing*** = Îmi place / ador / nu suport…
+    ***Please write back.*** = Te rog, scrie-mi înapoi.
+    :::
+
+    Dacă vrei să te prezinți cu alte cuvinte, folosește aceleași tipare, cu informațiile tale (nume, vârstă, oraș, familie, ce îți place și ce nu).
+
+    [[lab scrisoare]]
+
+    [[mini]]
+- id: intrebari
+  titlu: Întrebări și răspunsuri
+  toc: Întrebări
+  md: |
+    Aceleași cuvinte, două timpuri. **Present simple** spune ce faci **în general** (*What do you do?*, *I’m a student.*). **Present continuous** spune ce faci **acum** (*What are you doing?*, *I’m watching TV.*).
+
+    :::cards
+    ***What do you do?*** = Ce meserie / ocupație ai? – ***I’m a student.***
+    ***What are you doing?*** = Ce faci acum? – ***I’m watching TV.***
+    ***What do you like doing?*** = Ce îți place să faci? – ***I love playing tennis.***
+    ***Do you like studying English?*** = Îți place să înveți engleză? – ***Yes, it’s great.***
+    ***Where are you from?*** = De unde ești? – ***I’m from Italy.***
+    ***Are you 14?*** = Ai 14 ani? – ***No, I’m 13.***
+    :::
+
+    :::sortare Present simple sau continuous?
+    nota: Obicei sau fapt = present simple. Se întâmplă chiar acum = present continuous.
+    cutii: present simple (în general) | present continuous (acum)
+    - What do you do? | 1 | Ocupație, deci în general.
+    - I go to school by bus. | 1 | Obicei zilnic.
+    - She likes tennis. | 1 | Fapt, gust.
+    - What are you doing? | 2 | Chiar acum.
+    - I’m writing an email. | 2 | Acțiune în desfășurare.
+    - They’re playing football now. | 2 | Now = acum.
+    :::
+
+    :::rezolvat Exemplu rezolvat: alege timpul
+    *Look! It ___ now.* (rain)
+    - *Look!* și *now* arată că se întâmplă **acum**, deci **present continuous**.
+    - Forma: *is* + *raining*.
+    - Răspuns: ***It is raining.***
+    :::
+
+    :::randul Rândul tău: completează
+    *She ___ to school by bus every day.* (go) Scrie un singur cuvânt, forma corectă.
+    raspuns: goes
+    indiciu: *Every day* arată un obicei, deci present simple. La *she* verbul primește -es (*go* → *goes*).
+    rezolvare: ***goes***: *She goes to school by bus every day.*
+    :::
+
+    [[mini]]
+- id: vreme
+  titlu: Vremea
+  toc: Vremea
+  md: |
+    :::cards
+    ***sunny*** = însorit
+    ***cloudy*** = înnorat
+    ***windy*** = cu vânt
+    ***foggy*** = cu ceață
+    ***rainy / wet*** = ploios, umed
+    ***dry*** = uscat
+    ***humid*** = umed (aer încărcat de umezeală)
+    ***warm / hot*** = cald / foarte cald
+    ***cold / freezing*** = frig / foarte frig
+    :::
+
+    Întrebi despre vreme așa: ***What’s the weather like in London?*** Răspunzi: ***It’s cloudy and cold.*** Spui ce-ți place: ***I love sunny weather. I hate freezing weather.***
+
+    :::box Dialog (scris de noi)
+    ***A: What’s the weather like in Rome today? B: It’s hot and sunny. A: Lucky you! It’s cold and wet here.***
+    :::
+
+    [[mini]]
+- id: familie
+  titlu: Familia
+  toc: Familia
+  md: |
+    Rudele vin în perechi: ***mother and father***, ***brother and sister***, ***aunt and uncle***, ***grandma and grandpa***, ***husband and wife***, ***cousin and cousin***.
+
+    :::cards
+    ***mother*** = mamă
+    ***father*** = tată
+    ***brother / sister*** = frate / soră
+    ***aunt / uncle*** = mătușă / unchi
+    ***grandma / grandpa*** = bunică / bunic
+    ***cousin*** = văr / verișoară
+    :::
+
+    Întreabă: ***Have you got any cousins?*** Răspunde: ***Yes, I’ve got two cousins.*** / ***No, I haven’t.*** Despre alte persoane: ***What’s your uncle’s name?*** – ***His name’s Paul.***
+
+    [[mini]]
+pe_scurt:
+- '**I’d like to be your pen pal** = aș vrea să fiu prietenul tău de corespondență.'
+- '**What do you do?** = ocupația; **What are you doing?** = acum.'
+- '**Present simple** = obiceiuri; **present continuous** (be + -ing) = acum.'
+- '**Vremea**: *sunny, cloudy, windy, foggy, freezing*; întrebi *What’s the weather like?*'
+- '**Familia**: *aunt – uncle, husband – wife, cousin*.'
+greseli:
+- - What do you do? – I’m watching TV.
+  - What do you do? – **I’m a student.** (What are you doing? – I’m watching TV.)
+- - I am go to school every day.
+  - I **go** to school every day.
+- - Do you like studying English? – Yes, I like.
+  - Yes, **I do.**
+glosar:
+- - pen pal
+  - prieten de corespondență
+- - What do you do
+  - Ce meserie ai?
+- - What are you doing
+  - Ce faci acum?
+- - sunny
+  - însorit
+- - freezing
+  - foarte frig
+- - foggy
+  - cu ceață
+- - aunt
+  - mătușă
+- - cousin
+  - văr / verișoară
+surse:
+- Manualul de limba engleză pentru clasa a VII-a, „Welcome”, partea A. Scrisoarea și dialogurile sunt scrise de noi.
+linkuri_subsol:
+- - welcome-experiences.html
+  - 'Lecția următoare: B Experiences'
+intrebari:
+- id: ewa-m1
+  at: scrisoare
+  sec: scrisoare
+  t: mcq
+  q: „I’d like to be your pen pal” înseamnă…
+  o:
+  - aș vrea să fiu prietenul tău de corespondență
+  - aș vrea să te sun
+  - aș vrea să te vizitez
+  - aș vrea să te ajut
+  a: 0
+  e: Pen pal = prieten de corespondență.
+- id: ewa-m2
+  at: scrisoare
+  sec: scrisoare
+  t: mcq
+  q: „I hate waking up early.” Ce simte vorbitorul?
+  o:
+  - nu-i place deloc să se trezească devreme
+  - îi place să se trezească devreme
+  - se trezește târziu
+  - nu poate dormi
+  a: 0
+  e: Hate = a urî, a nu suporta.
+- id: ewa-m3
+  at: intrebari
+  sec: intrebari
+  t: mcq
+  q: „What do you do?” întreabă despre…
+  o:
+  - ce meserie / ocupație ai
+  - ce faci chiar acum
+  - unde ești
+  - ce vrei
+  a: 0
+  e: What do you do? = Ce faci în viață? (ocupația).
+- id: ewa-m4
+  at: intrebari
+  sec: intrebari
+  t: mcq
+  q: „What are you doing?” se referă la…
+  o:
+  - ce faci chiar acum
+  - ce faci de obicei
+  - ce ți-a plăcut
+  - ce vei face
+  a: 0
+  e: Present continuous = acțiune în desfășurare.
+- id: ewa-m5
+  at: vreme
+  sec: vreme
+  t: mcq
+  q: „Freezing” înseamnă…
+  o:
+  - îngrozitor de frig
+  - foarte cald
+  - cețos
+  - însorit
+  a: 0
+  e: Freezing = foarte frig, înghețat.
+- id: ewa-m6
+  at: familie
+  sec: familie
+  t: mcq
+  q: Perechea lui „aunt” este…
+  o:
+  - uncle
+  - cousin
+  - grandpa
+  - husband
+  a: 0
+  e: Aunt (mătușă) – uncle (unchi).
+- id: ewa-1
+  at: final
+  sec: scrisoare
+  t: match
+  q: Potrivește.
+  pairs:
+  - - I love
+    - Ador
+  - - I like
+    - Îmi place
+  - - I don’t mind
+    - Nu mă deranjează
+  - - I hate
+    - Nu suport
+  e: Verbe de plăcere.
+- id: ewa-2
+  at: final
+  sec: intrebari
+  t: mcq
+  q: „___ you like studying English?” (întrebare cu răspuns Yes/No)
+  o:
+  - Do
+  - Does
+  - Are
+  - Is
+  a: 0
+  e: 'Present simple cu you: Do you…?'
+- id: ewa-3
+  at: final
+  sec: intrebari
+  t: mcq
+  q: „Where ___ you from?”
+  o:
+  - are
+  - do
+  - does
+  - is
+  a: 0
+  e: Where are you from? – verbul to be.
+- id: ewa-4
+  at: final
+  sec: intrebari
+  t: mcq
+  q: '„Are you 14?” – răspuns scurt corect, dacă ai 13 ani:'
+  o:
+  - No, I’m 13.
+  - No, I don’t.
+  - Yes, I do.
+  - No, I amn’t.
+  a: 0
+  e: Răspuns cu to be, plus informația corectă.
+- id: ewa-5
+  at: final
+  sec: vreme
+  t: mcq
+  q: Care cuvânt NU descrie vremea?
+  o:
+  - cousin
+  - windy
+  - foggy
+  - humid
+  a: 0
+  e: Cousin e o rudă; celelalte sunt de la vreme.
+- id: ewa-6
+  at: final
+  sec: familie
+  t: mcq
+  q: „Husband and ___”
+  o:
+  - wife
+  - aunt
+  - cousin
+  - grandma
+  a: 0
+  e: Husband (soț) and wife (soție).
+- id: ewa-7
+  at: final
+  sec: intrebari
+  t: tf
+  q: „I’m watching TV” e present continuous.
+  a: true
+  e: 'Be + verb-ing: acțiune în desfășurare.'
+- id: ewa-8
+  at: final
+  sec: familie
+  t: tf
+  q: „Cousin” se folosește doar pentru băieți.
+  a: false
+  e: Cousin = văr / verișoară, pentru ambele.

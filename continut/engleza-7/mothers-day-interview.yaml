@@ -1,0 +1,255 @@
+slug: mothers-day-interview
+titlu: 'Writing: An interview'
+eticheta: Limba engleză · Festivals · Lecția 4 din 6
+intrebare: Ce întrebări pui mamei tale la un interviu de Ziua Mamei?
+intro: '**Festivals, writing 2**: *an interview*. Cuvintele-întrebare, o listă de **șase întrebări**, cum planifici o **petrecere surpriză** și cum faci un **afiș**. Atinge cuvintele în italic ca să le auzi.'
+durata: cam 35 de minute
+descriere: 'Cum pregătești un interviu în engleză, clasa a VII-a: întrebări cu what, when, where, why, who, how, un afiș și o petrecere surpriză de Ziua Mamei.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o persoană"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="130" r="50" fill="#f0a05a" stroke="#b4530a" stroke-width="10"/><path d="M90 320c0-80 50-120 110-120s110 40 110 120z" fill="#fff" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: Care întrebare cere un loc?
+  variante: a) Where is the party? · b) When is the party? · c) Why is the party?
+  raspuns: '**a)** *Where* = unde.'
+sectiuni:
+- id: intrebari
+  titlu: Întrebări pentru un interviu
+  toc: Întrebări
+  md: |
+    Un **interviu** e o conversație în care pui întrebări și notezi răspunsurile. Pentru mama ta pregătește **șase întrebări** cu cuvinte-întrebare (*what, when, where, why, who, how*):
+
+    :::cards
+    ***What would you like for Mother’s Day?*** = Ce ți-ai dori de Ziua Mamei?
+    ***Where would you like to go?*** = Unde ți-ar plăcea să mergi?
+    ***Who do you like spending time with?*** = Cu cine îți place să petreci timp?
+    ***When was your best Mother’s Day?*** = Când a fost cea mai frumoasă Zi a Mamei?
+    ***Why do you like flowers?*** = De ce îți plac florile?
+    ***How do you feel on this day?*** = Cum te simți în ziua asta?
+    :::
+
+    :::rezolvat Exemplu rezolvat: formulează întrebarea
+    Vrei să afli **ce cadou** își dorește mama.
+    - Cuvântul-întrebare: **What**.
+    - Modelul: *What would you like …?*
+    - Răspuns: ***What would you like for Mother’s Day?***
+    :::
+
+    :::randul Rândul tău: completează
+    *___ would you like to go for a walk?* (întrebi despre loc) Scrie cuvântul-întrebare.
+    raspuns: where
+    indiciu: Întrebi despre un loc.
+    rezolvare: ***Where***: *Where would you like to go for a walk?*
+    :::
+
+    [[lab interviu]]
+
+    [[mini]]
+- id: afis
+  titlu: Petrecerea surpriză și afișul
+  toc: Petrecere
+  md: |
+    Planifică o petrecere surpriză pentru mame, în grup:
+
+    :::cards
+    ***Step 1: decide*** = locul, cum le convingi să vină fără să strici surpriza, ce cadouri sau flori oferi
+    ***Step 2: design a poster*** = afișul pentru colegi: **cine** (pentru cine e), **când**, **ce ajutor** îți trebuie
+    :::
+
+    :::box Afiș (scris de noi)
+    ***SURPRISE PARTY for our mums! When: Sunday, 3 pm. Where: the school hall. We need help with: balloons, music and cake. Please don’t tell the mums!***
+    :::
+
+    [[mini]]
+- id: plan
+  titlu: Cercetare
+  toc: Cercetare
+  md: |
+    Pentru a afla mai multe, caută în grup:
+
+    - **când** a fost sărbătorită prima dată ziua mamei (**1908**, pe baza lecției anterioare);
+    - dacă în România ziua a fost mereu în **prima duminică din mai** (legea e din 2009; înainte, mulți o legau de 8 Martie);
+    - dacă există o **Zi a Tatălui** (da, în România: a doua duminică din mai).
+
+    [[mini]]
+pe_scurt:
+- '**Cuvinte-întrebare**: what, when, where, why, who, how.'
+- '**What would you like …?** = o întrebare politicoasă despre dorințe.'
+- Un interviu are întrebări **deschise** și răspunsuri notate.
+- '**Afișul** spune: pentru cine, când, ce ajutor.'
+- '**Surprise party**: loc, convingere fără să strici surpriza, cadouri.'
+greseli:
+- - What you would like?
+  - What **would you** like?
+- - When is the party? (la întrebarea despre loc)
+  - '**Where** is the party?'
+- - A poster with 300 words.
+  - 'Un afiș: **scurt și clar**.'
+glosar:
+- - interview
+  - interviu
+- - question word
+  - cuvânt-întrebare
+- - surprise
+  - surpriză
+- - poster
+  - afiș
+- - party
+  - petrecere
+- - present
+  - cadou
+- - flowers
+  - flori
+- - help
+  - ajutor
+surse:
+- Manualul de limba engleză pentru clasa a VII-a, „Festivals”, Mother’s Day, Writing. Întrebările și afișul sunt scrise de noi.
+linkuri_subsol:
+- - festival-mothers-day.html
+  - 'Lecția anterioară: Mother’s Day'
+- - festival-childrens-day.html
+  - 'Lecția următoare: Around the World on Children’s Day'
+intrebari:
+- id: ef4-m1
+  at: intrebari
+  sec: intrebari
+  t: mcq
+  q: Care e o întrebare corectă?
+  o:
+  - What would you like for Mother’s Day?
+  - What you would like for Mother’s Day?
+  - What would like you?
+  - What like you would?
+  a: 0
+  e: What would you like…?
+- id: ef4-m2
+  at: intrebari
+  sec: intrebari
+  t: mcq
+  q: „Where is the party?” întreabă…
+  o:
+  - locul
+  - ora
+  - motivul
+  - persoana
+  a: 0
+  e: Where = unde.
+- id: ef4-m3
+  at: intrebari
+  sec: intrebari
+  t: mcq
+  q: „Why do you like flowers?” cere…
+  o:
+  - un motiv
+  - o oră
+  - un loc
+  - un număr
+  a: 0
+  e: Why = de ce.
+- id: ef4-m4
+  at: afis
+  sec: afis
+  t: mcq
+  q: Ce NU trebuie să apară neapărat pe afiș?
+  o:
+  - numele unui cântăreț preferat
+  - pentru cine e petrecerea
+  - când are loc
+  - cu ce ai nevoie de ajutor
+  a: 0
+  e: Afișul spune cine, când, ce ajutor.
+- id: ef4-m5
+  at: afis
+  sec: afis
+  t: mcq
+  q: Un afiș trebuie să fie…
+  o:
+  - clar și atrăgător
+  - foarte lung
+  - scris mărunt
+  - fără titlu
+  a: 0
+  e: Scurt și vizibil.
+- id: ef4-m6
+  at: plan
+  sec: plan
+  t: mcq
+  q: O surpriză înseamnă…
+  o:
+  - ceva neașteptat
+  - o întâlnire
+  - o regulă
+  - un test
+  a: 0
+  e: A surprise party.
+- id: ef4-1
+  at: final
+  sec: intrebari
+  t: match
+  q: Potrivește.
+  pairs:
+  - - When
+    - când
+  - - Where
+    - unde
+  - - Why
+    - de ce
+  - - Who
+    - cine
+  e: Cuvinte întrebare.
+- id: ef4-2
+  at: final
+  sec: intrebari
+  t: mcq
+  q: Care întrebare cere o persoană?
+  o:
+  - Who helps you at home?
+  - Where is your home?
+  - When do you sleep?
+  - Why are you tired?
+  a: 0
+  e: Who = cine.
+- id: ef4-3
+  at: final
+  sec: intrebari
+  t: mcq
+  q: „What do you like doing with your mum?” este…
+  o:
+  - o întrebare pentru interviu
+  - un răspuns
+  - o poruncă
+  - o urare
+  a: 0
+  e: Întrebare deschisă.
+- id: ef4-4
+  at: final
+  sec: afis
+  t: mcq
+  q: Care poate fi o invitație la petrecerea surpriză?
+  o:
+  - Come to the school hall on Sunday at 3 pm. Don’t tell the mums!
+  - The mums know everything.
+  - We went home yesterday.
+  - I like pizza.
+  a: 0
+  e: Include locul, ora, cererea.
+- id: ef4-5
+  at: final
+  sec: plan
+  t: tf
+  q: La un interviu pui întrebări deschise și notezi răspunsurile.
+  a: true
+  e: Interviu = întrebări și răspunsuri.
+- id: ef4-6
+  at: final
+  sec: plan
+  t: tf
+  q: Într-un interviu răspunzi singur la propriile întrebări.
+  a: false
+  e: Întrebi pe altcineva.
+- id: ef4-7
+  at: final
+  sec: plan
+  t: tf
+  q: Pentru o petrecere surpriză decizi locul, cum convingi mamele să vină și ce cadouri oferi.
+  a: true
+  e: Cei trei pași din plan.

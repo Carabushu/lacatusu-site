@@ -1,0 +1,300 @@
+slug: welcome-experiences
+titlu: 'B Experiences: meeting people and losing things'
+eticheta: Limba engleză · Welcome · Lecția 2 din 5
+intrebare: De ce spunem „I saw” și nu „I seed”, și cum povestești ce ți s’a întâmplat?
+intro: '**Welcome, partea B**: *meeting people* (dialog la past simple), *irregular past simple verbs* (*think – thought, drink – drank, wear – wore, see – saw…*), *losing things* (o poveste) și *furniture*. Atinge cuvintele în italic ca să le auzi.'
+durata: cam 35 de minute
+descriere: 'Welcome B în engleză, clasa a VII-a: verbe neregulate la past simple, dialog cu Did you…?, povestea unui lucru pierdut și vocabularul mobilei, cu exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un ceas"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="120" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M200 200V120M200 200l55 35" stroke="#b4530a" stroke-width="12" stroke-linecap="round"/><circle cx="200" cy="200" r="10" fill="#b4530a"/></svg>
+ghiceste:
+  intrebare: Trecutul lui „see” este…
+  variante: a) seed · b) saw · c) seen
+  raspuns: '**b)** *See – saw – seen.* *Seen* se folosește la present perfect (*I have seen*), nu la past simple.'
+sectiuni:
+- id: verbe
+  titlu: Verbe neregulate la trecut
+  toc: Verbe
+  md: |
+    La past simple, verbele **regulate** primesc **-ed** (*play – played*). Cele **neregulate** își schimbă forma și trebuie învățate. Iată cele din manual.
+
+    :::cards
+    ***think – thought*** = a gândi
+    ***drink – drank*** = a bea
+    ***wear – wore*** = a purta (haine)
+    ***see – saw*** = a vedea
+    ***lose – lost*** = a pierde
+    ***hear – heard*** = a auzi
+    ***buy – bought*** = a cumpăra
+    ***eat – ate*** = a mânca
+    ***make – made*** = a face
+    ***run – ran*** = a alerga
+    ***win – won*** = a câștiga
+    ***read – read*** = a citi (se scrie la fel, se pronunță /red/)
+    ***ride – rode*** = a merge (pe bicicletă, cal)
+    ***meet – met*** = a întâlni
+    :::
+
+    :::rezolvat Exemplu rezolvat: trecutul unui verb
+    *Yesterday I ___ a funny film.* (see)
+    - *Yesterday* arată trecutul.
+    - *See* e neregulat: *see – saw*.
+    - Răspuns: ***I saw a funny film.***
+    :::
+
+    :::randul Rândul tău: completează
+    *Last week we ___ a new bike.* (buy) Scrie forma de trecut.
+    raspuns: bought
+    indiciu: *Buy* e neregulat: *buy – bought*.
+    rezolvare: ***bought***: *Last week we bought a new bike.*
+    :::
+
+    [[lab trecut]]
+
+    [[mini]]
+- id: dialog
+  titlu: Dialog la past simple
+  toc: Dialog
+  md: |
+    Un dialog scris de noi, în care apar toate tipurile de propoziții la **past simple**:
+
+    :::ordine Dialogul amestecat
+    limba: en
+    intrebare: Pune replicile în ordine ca să iasă un dialog.
+    - Who’s your favourite singer? | Începe cu o întrebare. | prima replică
+    - Oh, Lena Rey. I met her last summer. | Răspunsul. | a doua
+    - Really! Where? | Surprindere. | a treia
+    - We were on holiday in Spain. We saw her in a café. | Locul. | a patra
+    - Did you say anything to her? | Întrebare la past simple. | a cincea
+    - Yes, I did. I asked her for an autograph. | Răspuns scurt. | a șasea
+    :::
+
+    :::cards
+    ***I met her.*** = propoziție afirmativă (past simple)
+    ***I didn’t have any paper.*** = negativă: *didn’t* + verb la forma de bază
+    ***Did you say anything?*** = întrebare: *Did* + subiect + verb la forma de bază
+    ***Yes, I did. / No, I didn’t.*** = răspunsuri scurte
+    :::
+
+    :::box Și tu poți
+    Alege un cântăreț sau un actor și schimbă numele, locul și detaliile din dialog. Așa exersezi fără să înveți pe de rost.
+    :::
+
+    [[mini]]
+- id: povestire
+  titlu: Lucruri pierdute și mobilă
+  toc: Povestire
+  md: |
+    O poveste scrisă de noi, în stilul lecției: despre un lucru pierdut.
+
+    :::box Povestea lui Dan
+    ***Two years ago my family moved to a new flat. We put everything into a van: the sofa, the desks, the wardrobe and the curtains. But when the men opened the van in front of our new building, my favourite lamp wasn’t there! We looked everywhere and we felt sad. Three days later a neighbour called us. The lamp was in his van. It was a happy ending!***
+    :::
+
+    :::cards
+    ***an armchair*** = un fotoliu
+    ***a sofa*** = o canapea
+    ***a wardrobe*** = un șifonier
+    ***a desk*** = un birou
+    ***a carpet*** = un covor
+    ***curtains*** = perdele, draperii
+    ***a lamp*** = o lampă
+    ***a mirror*** = o oglindă
+    :::
+
+    Expresii de timp: ***ten years ago*** (acum zece ani), ***last year*** (anul trecut), ***about two months ago***. Despre un lucru pierdut: *When did it happen? Where did you lose it? How did you feel? Did you find it?*
+
+    [[mini]]
+pe_scurt:
+- '**Past simple regulat**: verb + **-ed**; **neregulat**: forma a doua din listă (*see – saw*).'
+- '**Negativ**: **didn’t** + forma de bază (*I didn’t see*).'
+- '**Întrebare**: **Did** + subiect + forma de bază (*Did you see?*).'
+- '**Răspuns scurt**: *Yes, I did. / No, I didn’t.*'
+- '**ago** = acum (*ten years ago*).'
+greseli:
+- - Did you saw him?
+  - Did you **see** him?
+- - I didn’t went there.
+  - I didn’t **go** there.
+- - She buyed a book.
+  - She **bought** a book.
+glosar:
+- - think – thought
+  - a gândi
+- - drink – drank
+  - a bea
+- - see – saw
+  - a vedea
+- - lose – lost
+  - a pierde
+- - buy – bought
+  - a cumpăra
+- - meet – met
+  - a întâlni
+- - ago
+  - acum (timp trecut)
+- - a wardrobe
+  - un șifonier
+surse:
+- Manualul de limba engleză pentru clasa a VII-a, „Welcome”, partea B. Dialogul și povestea sunt scrise de noi.
+- '[Cambridge Dictionary: Irregular verbs](https://dictionary.cambridge.org/grammar/british-grammar/irregular-verbs) (forme verificate).'
+linkuri_subsol:
+- - welcome-getting-to-know-you.html
+  - 'Lecția anterioară: A Getting to know you'
+- - welcome-eating-and-drinking.html
+  - 'Lecția următoare: C Eating and drinking'
+intrebari:
+- id: ewb-m1
+  at: verbe
+  sec: verbe
+  t: mcq
+  q: Trecutul lui „see” este…
+  o:
+  - saw
+  - seen
+  - seed
+  - sawed
+  a: 0
+  e: See – saw – seen.
+- id: ewb-m2
+  at: verbe
+  sec: verbe
+  t: mcq
+  q: Trecutul lui „think” este…
+  o:
+  - thought
+  - thinked
+  - thunk
+  - thoughted
+  a: 0
+  e: Think – thought.
+- id: ewb-m3
+  at: dialog
+  sec: dialog
+  t: mcq
+  q: '„Did you say anything to him?” – răspuns scurt afirmativ:'
+  o:
+  - Yes, I did.
+  - Yes, I said.
+  - Yes, I do.
+  - Yes, I was.
+  a: 0
+  e: 'Răspunsul scurt repetă auxiliarul: did.'
+- id: ewb-m4
+  at: dialog
+  sec: dialog
+  t: mcq
+  q: „I didn’t have any paper.” este o propoziție…
+  o:
+  - negativă, la past simple
+  - afirmativă, la present
+  - o întrebare
+  - la viitor
+  a: 0
+  e: Didn’t + verb la forma de bază.
+- id: ewb-m5
+  at: povestire
+  sec: povestire
+  t: mcq
+  q: „A wardrobe” este…
+  o:
+  - un șifonier
+  - o canapea
+  - o perdea
+  - un birou
+  a: 0
+  e: Wardrobe = șifonier.
+- id: ewb-m6
+  at: povestire
+  sec: povestire
+  t: mcq
+  q: Cu „ago” spui…
+  o:
+  - cât timp a trecut de atunci
+  - ce se va întâmpla
+  - ce se întâmplă acum
+  - de câte ori
+  a: 0
+  e: Ten years ago = acum zece ani.
+- id: ewb-1
+  at: final
+  sec: verbe
+  t: match
+  q: Potrivește forma de bază cu trecutul.
+  pairs:
+  - - buy
+    - bought
+  - - drink
+    - drank
+  - - wear
+    - wore
+  - - win
+    - won
+  e: Verbe neregulate.
+- id: ewb-2
+  at: final
+  sec: verbe
+  t: mcq
+  q: Care trecut e corect?
+  o:
+  - I ate a pizza.
+  - I eated a pizza.
+  - I eaten a pizza.
+  - I eat a pizza yesterday.
+  a: 0
+  e: Eat – ate – eaten.
+- id: ewb-3
+  at: final
+  sec: verbe
+  t: mcq
+  q: „Read” la trecut se scrie la fel, dar se pronunță…
+  o:
+  - /red/
+  - /riːd/
+  - /reid/
+  - /rɪd/
+  a: 0
+  e: Read /riːd/ – read /red/.
+- id: ewb-4
+  at: final
+  sec: dialog
+  t: mcq
+  q: 'Întrebare corectă la trecut:'
+  o:
+  - Did you meet him?
+  - Did you met him?
+  - Do you met him?
+  - Were you meet him?
+  a: 0
+  e: 'Did + forma de bază: meet.'
+- id: ewb-5
+  at: final
+  sec: dialog
+  t: mcq
+  q: 'Negativ corect:'
+  o:
+  - She didn’t see the film.
+  - She didn’t saw the film.
+  - She not saw the film.
+  - She doesn’t saw the film.
+  a: 0
+  e: Didn’t + see.
+- id: ewb-6
+  at: final
+  sec: povestire
+  t: mcq
+  q: Care obiect NU e mobilă?
+  o:
+  - a lorry
+  - a sofa
+  - a desk
+  - an armchair
+  a: 0
+  e: Lorry = camion.
+- id: ewb-7
+  at: final
+  sec: dialog
+  t: tf
+  q: După „did” verbul rămâne la forma de bază.
+  a: true
+  e: 'Did you go? (nu: did you went).'

@@ -1,0 +1,286 @@
+slug: welcome-past-events
+titlu: 'D Past events: places and activities'
+eticheta: Limba engleză · Welcome · Lecția 4 din 5
+intrebare: Cum povestești ce ai făcut în weekend și când folosești at, on, in?
+intro: '**Welcome, partea D**: *places and activities* (un email despre un weekend), *adverbs / expressions of time* (*ago, last year, yesterday evening…*) și *prepositions* de timp și de loc. Atinge cuvintele în italic ca să le auzi.'
+durata: cam 35 de minute
+descriere: 'Welcome D în engleză, clasa a VII-a: past simple, expresii de timp (ago, last night), prepoziții at, on, in și un email despre un weekend, cu exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o casă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M80 200L200 90l120 110v120H80z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><rect x="170" y="230" width="60" height="90" fill="#f0a05a" stroke="#b4530a" stroke-width="8"/><rect x="105" y="210" width="45" height="40" fill="#f0a05a" stroke="#b4530a" stroke-width="6"/></svg>
+ghiceste:
+  intrebare: Care prepoziție merge cu ora? „We have lessons ___ ten o’clock.”
+  variante: a) in · b) on · c) at
+  raspuns: '**c)** *At* + oră (*at ten o’clock*). *On* se folosește cu zile, *in* cu luni și ani.'
+sectiuni:
+- id: timp
+  titlu: Ce s-a întâmplat și când
+  toc: Timp
+  md: |
+    La past simple spui **ce s-a întâmplat** și **când**. Expresiile de timp te ajută:
+
+    :::cards
+    ***ago*** = acum (*ten years ago*)
+    ***last year / last week / last night*** = anul / săptămâna / noaptea trecută
+    ***yesterday evening*** = ieri seară
+    ***today*** = azi
+    ***early this morning*** = azi dimineață devreme
+    :::
+
+    :::rezolvat Exemplu rezolvat: povestește ce ai făcut
+    Scrie o propoziție despre sâmbăta trecută, cu *go* și *park*.
+    - Folosește expresia de timp: *last Saturday*.
+    - *Go* devine *went* (neregulat).
+    - Răspuns: ***I went to the park last Saturday.***
+    :::
+
+    :::randul Rândul tău: completează
+    *Last night we ___ a film.* (watch) Scrie forma corectă a verbului.
+    raspuns: watched
+    indiciu: *Watch* e regulat: se adaugă **-ed**.
+    rezolvare: ***watched***: *Last night we watched a film.*
+    :::
+
+    [[lab timp]]
+
+    [[mini]]
+- id: email
+  titlu: Un email despre un weekend
+  toc: Email
+  md: |
+    Un email scris de noi, ca modelul din manual:
+
+    :::box Email
+    ***Hi Maria, my weekend was great! Our town had its yearly festival. On Saturday morning there was an opening ceremony. In the afternoon there were games for kids and in the evening a local band played in the square. On Sunday there was a charity run of about five kilometres, and I ran in it! The weather was warm and sunny. See you tomorrow! Dan***
+    :::
+
+    :::cards
+    ***an opening ceremony*** = o ceremonie de deschidere
+    ***a charity run*** = o alergare caritabilă
+    ***a local band*** = o trupă locală
+    ***a street party*** = o petrecere pe stradă
+    ***the main shopping area*** = zona comercială principală
+    :::
+
+    Observă: *There was* (un singur lucru) și *there were* (mai multe): *there was a ceremony*, *there were games*.
+
+    [[mini]]
+- id: prepozitii
+  titlu: Prepoziții de timp și de loc
+  toc: Prepoziții
+  md: |
+    :::cards
+    ***at ten o’clock*** = la ora zece (**at** + oră)
+    ***on Saturday*** = sâmbătă (**on** + zi)
+    ***in June / in 2024*** = în iunie / în 2024 (**in** + lună, an)
+    ***in the park*** = în parc (loc)
+    ***at the station*** = la gară
+    ***next to the school*** = lângă școală
+    ***on foot*** = pe jos
+    ***full of people*** = plin de oameni
+    :::
+
+    :::sortare At, on sau in?
+    nota: At = oră, on = zi, in = lună, an, anotimp.
+    cutii: at | on | in
+    - ten o’clock | 1
+    - midnight | 1
+    - Monday | 2 | Zi a săptămânii.
+    - my birthday | 2 | Zi specială: on my birthday.
+    - July | 3
+    - 2020 | 3
+    - the evening | 3
+    :::
+
+    [[mini]]
+pe_scurt:
+- '**Past simple** = ce s-a întâmplat; **expresii de timp**: *ago, last week, yesterday evening*.'
+- '**at** + oră; **on** + zi; **in** + lună, an.'
+- '**There was** + un lucru; **there were** + mai multe.'
+- '**next to** = lângă; **on foot** = pe jos; **full of** = plin de.'
+- '**Întrebare**: *Where did you go?* (după did, forma de bază).'
+greseli:
+- - I went there before two years.
+  - I went there two years **ago**.
+- - We have lessons in ten o’clock.
+  - We have lessons **at** ten o’clock.
+- - Where did you went?
+  - Where did you **go**?
+glosar:
+- - ago
+  - acum (în urmă)
+- - last night
+  - noaptea trecută
+- - at
+  - la (oră, loc)
+- - 'on'
+  - pe, sâmbătă (zi)
+- - in
+  - în (lună, an)
+- - a charity run
+  - alergare caritabilă
+- - on foot
+  - pe jos
+- - next to
+  - lângă
+surse:
+- Manualul de limba engleză pentru clasa a VII-a, „Welcome”, partea D. Emailul este scris de noi.
+linkuri_subsol:
+- - welcome-eating-and-drinking.html
+  - 'Lecția anterioară: C Eating and drinking'
+- - welcome.html
+  - 'Lecția următoare: Recapitulare Welcome'
+intrebari:
+- id: ewd-m1
+  at: timp
+  sec: timp
+  t: mcq
+  q: „Last night” înseamnă…
+  o:
+  - noaptea trecută
+  - mâine seară
+  - în fiecare noapte
+  - acum
+  a: 0
+  e: Last = trecut(ă).
+- id: ewd-m2
+  at: timp
+  sec: timp
+  t: mcq
+  q: Care propoziție e la past simple?
+  o:
+  - We went to the park.
+  - We go to the park.
+  - We are going to the park.
+  - We have to go to the park.
+  a: 0
+  e: Went = trecutul lui go.
+- id: ewd-m3
+  at: prepozitii
+  sec: prepozitii
+  t: mcq
+  q: „We have lessons ___ ten o’clock.”
+  o:
+  - at
+  - 'on'
+  - in
+  - of
+  a: 0
+  e: At + oră.
+- id: ewd-m4
+  at: prepozitii
+  sec: prepozitii
+  t: mcq
+  q: „My birthday is ___ June.”
+  o:
+  - in
+  - 'on'
+  - at
+  - to
+  a: 0
+  e: In + lună.
+- id: ewd-m5
+  at: email
+  sec: email
+  t: mcq
+  q: Cuvântul „gala” din text înseamnă…
+  o:
+  - o petrecere cu sport și alte evenimente
+  - o școală
+  - un magazin
+  - un tren
+  a: 0
+  e: Gala = sărbătoare cu program.
+- id: ewd-m6
+  at: email
+  sec: email
+  t: mcq
+  q: „A charity run” este…
+  o:
+  - o alergare caritabilă
+  - un meci de fotbal
+  - o cursă de mașini
+  - o cină
+  a: 0
+  e: Charity = caritate.
+- id: ewd-1
+  at: final
+  sec: timp
+  t: match
+  q: Potrivește.
+  pairs:
+  - - yesterday evening
+    - ieri seară
+  - - last week
+    - săptămâna trecută
+  - - ten years ago
+    - acum zece ani
+  - - early this morning
+    - azi dimineață devreme
+  e: Expresii de timp.
+- id: ewd-2
+  at: final
+  sec: prepozitii
+  t: mcq
+  q: „I go to school ___ foot.” (pe jos)
+  o:
+  - 'on'
+  - at
+  - in
+  - by
+  a: 0
+  e: On foot = pe jos.
+- id: ewd-3
+  at: final
+  sec: prepozitii
+  t: mcq
+  q: „The room was full ___ people.”
+  o:
+  - of
+  - with
+  - to
+  - in
+  a: 0
+  e: Full of.
+- id: ewd-4
+  at: final
+  sec: prepozitii
+  t: mcq
+  q: „See you ___ Saturday!”
+  o:
+  - 'on'
+  - at
+  - in
+  - by
+  a: 0
+  e: On + zi.
+- id: ewd-5
+  at: final
+  sec: prepozitii
+  t: mcq
+  q: „She sat ___ me at the restaurant.” (lângă)
+  o:
+  - next to
+  - between
+  - under
+  - through
+  a: 0
+  e: Next to = lângă.
+- id: ewd-6
+  at: final
+  sec: timp
+  t: mcq
+  q: Care propoziție e corectă?
+  o:
+  - Where did you go last weekend?
+  - Where did you went last weekend?
+  - Where you went last weekend?
+  - Where do you went last weekend?
+  a: 0
+  e: Did + go.
+- id: ewd-7
+  at: final
+  sec: email
+  t: tf
+  q: „At six o’clock there was a football match.” e la past simple.
+  a: true
+  e: Was = trecutul lui there is.

@@ -1,0 +1,262 @@
+slug: literature-biography
+titlu: 'Writing: A short biography'
+eticheta: Limba engleză · Literature · Lecția 6 din 6
+intrebare: Cum scrii o biografie scurtă despre cineva după care e numit un loc din România?
+intro: '**Literature, writing 3**: *a short biography*. Cele **patru părți** ale unei biografii, un model scris de noi despre **Henri Coandă** (aeroportul din Otopeni) și cum scrii una de **100–120 de cuvinte**. Atinge cuvintele în italic ca să le auzi.'
+durata: cam 35 de minute
+descriere: 'Cum scrii o biografie scurtă în engleză, clasa a VII-a: introducere, copilărie, realizări, concluzie; model Henri Coandă, past simple și exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o persoană"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="130" r="50" fill="#f0a05a" stroke="#b4530a" stroke-width="10"/><path d="M90 320c0-80 50-120 110-120s110 40 110 120z" fill="#fff" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: La ce timp se scrie o biografie?
+  variante: a) past simple · b) future · c) present continuous
+  raspuns: '**a)** Biografia povestește viața unei persoane, deci folosește **past simple**.'
+sectiuni:
+- id: structura
+  titlu: Cele patru părți
+  toc: Structura
+  md: |
+    O **biografie scurtă** are patru părți:
+
+    :::ordine Părțile unei biografii
+    limba: en
+    intrebare: Pune părțile biografiei în ordine.
+    - Introduction: who the person is | Prezinți persoana și legătura cu un loc. | introducere
+    - Early life: birth, studies | Unde și când s-a născut. | copilăria
+    - Main achievements | Ce a realizat. | realizări
+    - Conclusion: why the person is remembered | De ce e amintit. | concluzie
+    :::
+
+    :::cards
+    ***was born in …*** = s-a născut în…
+    ***studied …*** = a studiat…
+    ***built / invented / discovered*** = a construit / inventat / descoperit
+    ***is named after …*** = poartă numele…
+    ***honour*** = a cinsti
+    :::
+
+    [[mini]]
+- id: coanda
+  titlu: 'Model: Henri Coandă'
+  toc: Modelul
+  md: |
+    :::box Henri Coandă (scris de noi)
+    ***Bucharest’s main airport is named after Henri Coandă, a Romanian engineer. He was born in Bucharest on 7 June 1886 and later studied engineering. In 1910 he built an aeroplane that was shown at the second International Aeronautic Salon in Paris. He also discovered what we now call the Coandă effect, which describes how a stream of fluid can follow a curved surface. He died in Bucharest in 1972. The airport was named in his honour because of his important role in the history of aviation.***
+    :::
+
+    :::rezolvat Exemplu rezolvat: în ce paragraf?
+    *He was born in Bucharest on 7 June 1886.* Cărei părți îi aparține?
+    - Spune **când și unde** s-a născut.
+    - E o informație despre începutul vieții.
+    - Răspuns: ***Early life***
+    :::
+
+    :::randul Rândul tău: completează
+    *Henri Coandă ___ in Bucharest in 1972.* (a muri) Scrie forma de past simple.
+    raspuns: died
+    indiciu: Verb regulat: *die* + *d*.
+    rezolvare: ***died***: *He died in Bucharest in 1972.*
+    :::
+
+    [[lab biografie]]
+
+    [[mini]]
+- id: scriere
+  titlu: Scrie biografia ta
+  toc: Scrie
+  md: |
+    Alege **ceva din România** care poartă numele unei persoane celebre (o stradă, un aeroport, o piață, un festival). Notează ce faci:
+
+    1. Caută date despre viața persoanei.
+    2. Decide ce e **important** pentru biografie.
+    3. Scrie **100–120 de cuvinte**, cu cele patru părți, la **past simple**, și spune clar **de ce** locul poartă numele ei.
+
+    [[mini]]
+pe_scurt:
+- '**Biografie**: introducere, copilărie, realizări, concluzie.'
+- '**Past simple**: *was born, studied, built, died*.'
+- '**is named after** = poartă numele lui.'
+- '**Henri Coandă**: n. 1886 București, †1972 București; aeroportul din Otopeni îi poartă numele.'
+- Explică **de ce** locul poartă numele persoanei.
+greseli:
+- - He was born at 1886.
+  - He was born **in** 1886.
+- - He builded a plane.
+  - He **built** a plane.
+- - The airport is named of him.
+  - The airport is named **after** him.
+glosar:
+- - biography
+  - biografie
+- - was born
+  - s-a născut
+- - achievement
+  - realizare
+- - named after
+  - numit după
+- - in his honour
+  - în cinstea lui
+- - engineer
+  - inginer
+- - conclusion
+  - concluzie
+- - airport
+  - aeroport
+surse:
+- 'Manualul de limba engleză pentru clasa a VII-a, „Literature”, Writing: A short biography. Biografia-model este scrisă de noi.'
+- '[Wikipedia: Henri Coandă](https://en.wikipedia.org/wiki/Henri_Coand%C4%83): născut 7 iunie 1886 București, mort 25 noiembrie 1972 București; Coandă-1910 prezentat la salonul de la Paris; efectul Coandă.'
+linkuri_subsol:
+- - literature-river-expedition.html
+  - 'Lecția anterioară: Reading: a river expedition'
+- - irregular-verbs.html
+  - 'Lecția următoare: Irregular verbs'
+intrebari:
+- id: el6-m1
+  at: structura
+  sec: structura
+  t: mcq
+  q: O biografie scurtă începe cu…
+  o:
+  - prezentarea persoanei
+  - cu concluzia
+  - cu o glumă
+  - cu o listă
+  a: 0
+  e: Introduction.
+- id: el6-m2
+  at: structura
+  sec: structura
+  t: mcq
+  q: Paragraful „Early life” spune…
+  o:
+  - când și unde s-a născut persoana
+  - ce a făcut la sfârșit
+  - ce nu a făcut
+  - ce vrei tu
+  a: 0
+  e: Born in…
+- id: el6-m3
+  at: structura
+  sec: structura
+  t: mcq
+  q: Biografia se scrie la…
+  o:
+  - past simple
+  - future
+  - present continuous
+  - imperativ
+  a: 0
+  e: Past simple.
+- id: el6-m4
+  at: coanda
+  sec: coanda
+  t: mcq
+  q: Henri Coandă s-a născut în…
+  o:
+  - București
+  - Paris
+  - Londra
+  - Roma
+  a: 0
+  e: Bucharest.
+- id: el6-m5
+  at: coanda
+  sec: coanda
+  t: mcq
+  q: Aeroportul din Otopeni poartă numele lui…
+  o:
+  - Henri Coandă
+  - George Enescu
+  - Mihai Eminescu
+  - Nicolae Iorga
+  a: 0
+  e: Aeroportul Henri Coandă.
+- id: el6-m6
+  at: coanda
+  sec: coanda
+  t: mcq
+  q: Coandă a murit în anul…
+  o:
+  - '1972'
+  - '1886'
+  - '1910'
+  - '1934'
+  a: 0
+  e: '1972.'
+- id: el6-1
+  at: final
+  sec: structura
+  t: match
+  q: Potrivește.
+  pairs:
+  - - Introduction
+    - cine e persoana
+  - - Early life
+    - copilăria și studiile
+  - - Main achievements
+    - realizările principale
+  - - Conclusion
+    - importanța persoanei
+  e: Părțile unei biografii.
+- id: el6-2
+  at: final
+  sec: structura
+  t: mcq
+  q: Care propoziție e potrivită pentru „Early life”?
+  o:
+  - He was born in 1886 in Bucharest.
+  - He is a famous engineer today.
+  - He will build a plane.
+  - I like planes.
+  a: 0
+  e: Born in…
+- id: el6-3
+  at: final
+  sec: structura
+  t: mcq
+  q: „Named after” înseamnă…
+  o:
+  - numit după
+  - numit înainte
+  - numit de
+  - numit cu
+  a: 0
+  e: The airport is named after him.
+- id: el6-4
+  at: final
+  sec: coanda
+  t: mcq
+  q: Coandă a prezentat un avion la Paris în…
+  o:
+  - '1910'
+  - '1886'
+  - '1972'
+  - '2004'
+  a: 0
+  e: Coandă-1910, salonul aeronautic de la Paris.
+- id: el6-5
+  at: final
+  sec: coanda
+  t: mcq
+  q: Efectul Coandă este un fenomen din…
+  o:
+  - dinamica fluidelor
+  - muzică
+  - istorie
+  - biologie
+  a: 0
+  e: Fluid dynamics.
+- id: el6-6
+  at: final
+  sec: structura
+  t: tf
+  q: În biografie spui de ce locul poartă numele persoanei.
+  a: true
+  e: Make clear why.
+- id: el6-7
+  at: final
+  sec: structura
+  t: tf
+  q: O biografie scurtă are 100–120 de cuvinte în manual.
+  a: true
+  e: Word count.

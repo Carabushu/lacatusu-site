@@ -1,0 +1,241 @@
+slug: welcome
+titlu: 'Welcome: recapitulare'
+eticheta: Limba engleză · Welcome · Recapitulare
+intrebare: 'Ce mai știi din clasa a VI-a: prezentare, past simple, some / any, at / on / in?'
+intro: 'Recapitularea unității **Welcome**: *getting to know you*, *experiences*, *eating and drinking*, *past events*. Verifici tot ce ai repetat în patru părți și te pregătești pentru Unitatea 1.'
+durata: cam 35 de minute
+descriere: 'Recapitulare Welcome în engleză, clasa a VII-a: present simple și continuous, past simple, some și any, prepoziții at, on, in, cu exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o stea"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 70l35 75 82 10-60 57 16 82-73-41-73 41 16-82-60-57 82-10z" fill="#f0a05a" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: Care e întrebarea corectă la trecut?
+  variante: a) Did you went? · b) Did you go? · c) Do you went?
+  raspuns: '**b)** După *did* verbul rămâne la forma de bază: *Did you go?*'
+sectiuni:
+- id: recap
+  titlu: Ce ai repetat în Welcome
+  toc: Recapitulare
+  md: |
+    :::cards
+    ***A Getting to know you*** = te prezinți, întrebi (*What do you do? / What are you doing?*), vremea, familia
+    ***B Experiences*** = past simple neregulat (*saw, bought, met*), *Did you…?*, mobila
+    ***C Eating and drinking*** = *some / any*, la magazin, rest (*change*)
+    ***D Past events*** = expresii de timp (*ago, last week*), *at / on / in*, *there was / were*
+    :::
+
+    :::rezolvat Exemplu rezolvat: întrebarea la trecut
+    Transformă în întrebare: *You met a famous person on holiday.*
+    - Pentru past simple întrebarea începe cu **Did** + subiect.
+    - Verbul revine la forma de bază: *met* → *meet*.
+    - Răspuns: ***Did you meet a famous person on holiday?***
+    :::
+
+    :::randul Rândul tău: completează
+    *Did she ___ the film last night?* (see) Scrie forma corectă a verbului.
+    raspuns: see
+    indiciu: După *did*, verbul rămâne la forma de bază.
+    rezolvare: ***see***: *Did she see the film last night?*
+    :::
+
+    [[lab recap]]
+
+    [[mini]]
+pe_scurt:
+- '**Present simple** = obiceiuri; **present continuous** = acum.'
+- '**Past simple**: *saw, bought, met*; întrebare cu **Did** + forma de bază.'
+- '**some** (afirmativ) / **any** (negativ, întrebări).'
+- '**at** + oră, **on** + zi, **in** + lună, an.'
+- '**ago**, **last week**, **yesterday** arată trecutul.'
+greseli:
+- - Did you saw it?
+  - Did you **see** it?
+- - I haven’t some money.
+  - I haven’t **any** money.
+- - We have lessons on ten o’clock.
+  - We have lessons **at** ten o’clock.
+glosar:
+- - Welcome
+  - recapitulare de început
+- - pen pal
+  - prieten de corespondență
+- - change
+  - rest (bani)
+- - ago
+  - acum (în urmă)
+- - freezing
+  - foarte frig
+- - cousin
+  - văr / verișoară
+- - next to
+  - lângă
+- - on foot
+  - pe jos
+surse:
+- Manualul de limba engleză pentru clasa a VII-a, „Welcome”. Exemplele sunt scrise de noi.
+linkuri_subsol:
+- - welcome-past-events.html
+  - 'Lecția anterioară: D Past events'
+- - dry-bath-inventor.html
+  - 'Lecția următoare: Unit 1, The easy life'
+intrebari:
+- id: ewz-m1
+  at: recap
+  sec: recap
+  t: mcq
+  q: Present continuous se formează cu…
+  o:
+  - be + verb-ing
+  - do + verb
+  - have + participiu
+  - will + verb
+  a: 0
+  e: I’m watching, she’s reading.
+- id: ewz-m2
+  at: recap
+  sec: recap
+  t: mcq
+  q: Trecutul lui „run” este…
+  o:
+  - ran
+  - runned
+  - run-ed
+  - running
+  a: 0
+  e: Run – ran – run.
+- id: ewz-m3
+  at: recap
+  sec: recap
+  t: mcq
+  q: După „did” verbul este la…
+  o:
+  - forma de bază
+  - trecut
+  - -ing
+  - persoana a III-a
+  a: 0
+  e: Did you go? (nu went).
+- id: ewz-m4
+  at: recap
+  sec: recap
+  t: mcq
+  q: Care expresie arată timpul trecut?
+  o:
+  - two years ago
+  - next week
+  - tomorrow
+  - at the moment
+  a: 0
+  e: Ago = în urmă.
+- id: ewz-m5
+  at: recap
+  sec: recap
+  t: mcq
+  q: „There aren’t ___ olives.”
+  o:
+  - any
+  - some
+  - a
+  - an
+  a: 0
+  e: 'Negativ: any.'
+- id: ewz-m6
+  at: recap
+  sec: recap
+  t: mcq
+  q: „My birthday is ___ Monday.”
+  o:
+  - 'on'
+  - at
+  - in
+  - by
+  a: 0
+  e: On + zi.
+- id: ewz-1
+  at: final
+  sec: recap
+  t: match
+  q: Potrivește.
+  pairs:
+  - - What do you do?
+    - I’m a student.
+  - - What are you doing?
+    - I’m watching TV.
+  - - Where are you from?
+    - I’m from Italy.
+  - - Are you 14?
+    - No, I’m 13.
+  e: Recapitulare.
+- id: ewz-2
+  at: final
+  sec: recap
+  t: mcq
+  q: Care propoziție e corectă?
+  o:
+  - I saw her last week.
+  - I seen her last week.
+  - I see her last week.
+  - I did saw her last week.
+  a: 0
+  e: Saw = trecutul lui see.
+- id: ewz-3
+  at: final
+  sec: recap
+  t: mcq
+  q: „Did you ___ him yesterday?”
+  o:
+  - meet
+  - met
+  - meeting
+  - meets
+  a: 0
+  e: Did + forma de bază.
+- id: ewz-4
+  at: final
+  sec: recap
+  t: mcq
+  q: „How much is that?” cere…
+  o:
+  - prețul
+  - vârsta
+  - ora
+  - locul
+  a: 0
+  e: How much = cât costă.
+- id: ewz-5
+  at: final
+  sec: recap
+  t: mcq
+  q: „I’d like ___ cheese, please.”
+  o:
+  - some
+  - any
+  - an
+  - many
+  a: 0
+  e: 'Cerere: some.'
+- id: ewz-6
+  at: final
+  sec: recap
+  t: mcq
+  q: „We go home ___ foot.”
+  o:
+  - 'on'
+  - at
+  - in
+  - to
+  a: 0
+  e: On foot.
+- id: ewz-7
+  at: final
+  sec: recap
+  t: tf
+  q: Cuvântul „freezing” descrie vremea.
+  a: true
+  e: Freezing = foarte frig.
+- id: ewz-8
+  at: final
+  sec: recap
+  t: tf
+  q: „Cousin” înseamnă „unchi”.
+  a: false
+  e: Cousin = văr, verișoară.

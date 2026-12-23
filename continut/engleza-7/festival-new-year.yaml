@@ -1,0 +1,295 @@
+slug: festival-new-year
+titlu: 'Reading: Happy New Year!'
+eticheta: Limba engleză · Festivals · Lecția 1 din 6
+intrebare: De ce mănâncă spaniolii 12 struguri la miezul nopții?
+intro: '**Festivals, textul 1**: *Happy New Year!* Despre începuturile sărbătorii (Babilon, Roma, calendarul iulian), obiceiuri din Anglia, Scoția, SUA, Japonia, Danemarca și Spania și **vocabularul** textului. Atinge cuvintele în italic ca să le auzi.'
+durata: cam 35 de minute
+descriere: 'Happy New Year în engleză, clasa a VII-a: obiceiuri de Anul Nou din lume, istoria sărbătorii, vocabular (ancient, smash, count down) și exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o stea"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 70l35 75 82 10-60 57 16 82-73-41-73 41 16-82-60-57 82-10z" fill="#f0a05a" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: Câte bătăi de clopot sună în Japonia de Anul Nou?
+  variante: a) 12 · b) 108 · c) 1000
+  raspuns: '**b)** Clopotele templelor sună de **108** ori, pentru noroc.'
+sectiuni:
+- id: istorie
+  titlu: De unde vin obiceiurile
+  toc: Istorie
+  md: |
+    Mai multe țări sărbătoresc **1 ianuarie**, o zi liberă în multe state, când oamenii se strâng laolaltă, lasă trecutul în urmă și speră la noroc, sănătate și fericire. Mulți își fac și **hotărâri pentru anul nou** (*resolutions*).
+
+    Obiceiurile sunt vechi:
+
+    - **Babilonienii**, acum peste 4000 de ani, începeau anul în **martie**, când semănau. Festivalul *Akitu* ținea 11 zile.
+    - **Romanii** îl cinsteau pe **Ianus** (*Janus*), zeul porților și începuturilor.
+    - **Iulius Caesar** a introdus **calendarul iulian**, în care anul începe la **1 ianuarie**.
+
+    :::test
+    Manualul spune că Iulius Caesar a introdus noul calendar în „46 AD”. La test scrii ce cere manualul.
+    ---
+    Calendarul iulian a fost propus în **46 î.Hr.** și a intrat în vigoare la **1 ianuarie 45 î.Hr.** („AD” e după Hristos; Caesar a trăit înainte). Nu e greșeala ta dacă ai citit „46 AD”: e o greșeală din manual.
+    :::
+
+    :::cards
+    ***ancient*** = străvechi
+    ***crop*** = cultură agricolă (grâu, porumb…)
+    ***resolution*** = hotărâre de Anul Nou
+    ***a new beginning*** = un nou început
+    :::
+
+    [[mini]]
+- id: traditii
+  titlu: Obiceiuri din lume
+  toc: Obiceiuri
+  md: |
+    Iată câteva obiceiuri, scrise cu cuvintele noastre:
+
+    :::cards
+    ***England*** = lume strânsă pe malul Tamisei; vizita „norocoasă” a primului oaspete după miezul nopții (tradiția spune că ar trebui să fie un bărbat brunet)
+    ***Scotland (Stonehaven)*** = la Hogmanay se învârt mingi de foc ca să alunge spiritele rele
+    ***USA (New York)*** = lumea numără ultimele 10 secunde, apoi cade globul din Times Square
+    ***Japan*** = clopotele templelor sună de 108 ori; casa se curăță și se împodobește cu ramuri de pin și bambus
+    ***Denmark*** = se sparg farfurii la ușile prietenilor, iar la miezul nopții se sare de pe scaune
+    ***Spain*** = 12 struguri, câte unul la fiecare bătaie a ceasului
+    :::
+
+    :::sortare Cine face ce?
+    nota: Potrivește obiceiul cu țara (sau regiunea).
+    cutii: Spain | Japan | Scotland | Denmark
+    - eat 12 grapes at midnight | 1 | Un strugure la fiecare bătaie a ceasului.
+    - ring temple bells 108 times | 2 | Clopotele templelor.
+    - swing fireballs | 3 | Hogmanay, la Stonehaven.
+    - smash plates at friends’ doors | 4 | Un semn de noroc.
+    :::
+
+    :::ro La noi, la Anul Nou
+    În România se umblă cu **Plugușorul** (urări, în ajun) și cu **Sorcova** (de 1 ianuarie), iar în unele zone mascații dansează cu **capra** și **ursul**. Toate aduc urări de belșug.
+    :::
+
+    [[lab anulnou]]
+
+    [[mini]]
+- id: cuvinte
+  titlu: Vocabular și fusuri orare
+  toc: Cuvinte
+  md: |
+    :::cards
+    ***ancient*** = străvechi
+    ***smash*** = a sparge zgomotos
+    ***count down*** = a număra invers
+    ***gather*** = a se aduna
+    ***ward off*** = a ține departe (răul)
+    ***crop*** = cultură agricolă
+    ***swing*** = a legăna, a învârti
+    :::
+
+    :::rezolvat Exemplu rezolvat: alege cuvântul
+    *At midnight people ___ the last ten seconds.* (count down / smash)
+    - Contează ce fac oamenii cu secundele: le **numără invers**.
+    - *Smash* înseamnă a sparge, nu se potrivește.
+    - Răspuns: ***count down***
+    :::
+
+    :::randul Rândul tău: completează
+    *In Scotland people swing fireballs to ___ off evil spirits.* Scrie cuvântul care lipsește (a ține departe).
+    raspuns: ward
+    indiciu: Expresia e *ward off*.
+    rezolvare: ***ward***: *to ward off evil spirits*.
+    :::
+
+    :::test
+    Manualul spune că oamenii de pe „Howard Island” sunt ultimii care întâmpină Anul Nou.
+    ---
+    Insula se numește **Howland** și este **nelocuită**. Ultimele locuri locuite care ajung la 1 ianuarie sunt, de exemplu, în **Samoa Americană** (zona UTC−11). Primii sunt în **Kiribati** (insula Kiritimati, UTC+14).
+    :::
+
+    [[mini]]
+pe_scurt:
+- '**New Year’s resolutions** = hotărâri pentru anul care vine.'
+- '**Calendarul iulian** (46 î.Hr., în vigoare 45 î.Hr.) fixează anul la **1 ianuarie**.'
+- '**Spania** = 12 struguri; **Japonia** = 108 bătăi; **Scoția** = mingi de foc.'
+- '**Danemarca** = farfurii sparte și sărit de pe scaune.'
+- '**count down**, **smash**, **gather**, **ward off**, **crop**, **ancient**.'
+greseli:
+- - Julius Caesar introduced the calendar in 46 AD.
+  - Julius Caesar proposed it in **46 BC**.
+- - People in Spain eat grapes for 12 days.
+  - They eat **12 grapes** at midnight.
+- - Howard Island is the last populated place.
+  - '**Howland** Island is uninhabited.'
+glosar:
+- - New Year’s resolution
+  - hotărâre de Anul Nou
+- - ancient
+  - străvechi
+- - crop
+  - cultură agricolă
+- - gather
+  - a se aduna
+- - smash
+  - a sparge zgomotos
+- - count down
+  - a număra invers
+- - swing
+  - a învârti
+- - ward off
+  - a ține departe
+surse:
+- Manualul de limba engleză pentru clasa a VII-a, „Festivals”, Happy New Year! Textul și exemplele sunt rescrise.
+- '[Wikipedia: Julian calendar](https://en.wikipedia.org/wiki/Julian_calendar): propus în 46 î.Hr., în vigoare la 1 ianuarie 45 î.Hr.'
+- '[History.com: New Year’s Day](https://www.history.com/this-day-in-history/new-years-day): Babilon, Akitu, Roma.'
+linkuri_subsol:
+- - always-look-on-the-bright-side.html
+  - 'Lecția anterioară: Unit 10, recapitulare'
+- - new-year-letter.html
+  - 'Lecția următoare: Writing: A letter to a pen pal'
+intrebari:
+- id: ef1-m1
+  at: istorie
+  sec: istorie
+  t: mcq
+  q: Cine sărbătorea Anul Nou în martie, la începutul plantatului?
+  o:
+  - babilonienii
+  - romanii din timpul lui Caesar
+  - japonezii
+  - spaniolii
+  a: 0
+  e: Babilonienii, la festivalul Akitu.
+- id: ef1-m2
+  at: istorie
+  sec: istorie
+  t: mcq
+  q: Calendarul iulian a fixat începutul anului pe…
+  o:
+  - 1 ianuarie
+  - 1 martie
+  - 1 iunie
+  - 21 decembrie
+  a: 0
+  e: Julius Caesar, calendarul iulian.
+- id: ef1-m3
+  at: traditii
+  sec: traditii
+  t: mcq
+  q: În Spania, la miezul nopții, oamenii mănâncă…
+  o:
+  - douăsprezece struguri
+  - douăsprezece nuci
+  - o lămâie
+  - un măr
+  a: 0
+  e: Câte un strugure la fiecare bătaie a ceasului.
+- id: ef1-m4
+  at: traditii
+  sec: traditii
+  t: mcq
+  q: Clopotele templelor din Japonia sună de…
+  o:
+  - 108 ori
+  - 12 ori
+  - 24 de ori
+  - 1000 de ori
+  a: 0
+  e: 108 de bătăi.
+- id: ef1-m5
+  at: cuvinte
+  sec: cuvinte
+  t: mcq
+  q: „To smash” înseamnă…
+  o:
+  - a sparge zgomotos în bucăți mici
+  - a număra înapoi
+  - a strânge laolaltă
+  - a lega
+  a: 0
+  e: Smash = a sparge.
+- id: ef1-m6
+  at: cuvinte
+  sec: cuvinte
+  t: mcq
+  q: „To count down” înseamnă…
+  o:
+  - a număra invers până la zero
+  - a număra banii
+  - a merge în jos
+  - a scrie o listă
+  a: 0
+  e: Countdown înainte de miezul nopții.
+- id: ef1-1
+  at: final
+  sec: traditii
+  t: match
+  q: Potrivește țara cu obiceiul.
+  pairs:
+  - - Spain
+    - 12 grapes
+  - - Denmark
+    - smashing plates
+  - - Scotland
+    - swinging fireballs
+  - - Japan
+    - 108 bell rings
+  e: Obiceiuri.
+- id: ef1-2
+  at: final
+  sec: istorie
+  t: mcq
+  q: Anul în care a început calendarul iulian (propus de Caesar) este…
+  o:
+  - 46 î.Hr. (în vigoare din 45 î.Hr.)
+  - 46 d.Hr.
+  - 1582 d.Hr.
+  - 1 d.Hr.
+  a: 0
+  e: Manualul scrie „46 AD”, dar corect e î.Hr.
+- id: ef1-3
+  at: final
+  sec: istorie
+  t: mcq
+  q: „A resolution” este…
+  o:
+  - un plan de schimbare în bine
+  - o petrecere
+  - un foc de artificii
+  - un cadou
+  a: 0
+  e: New Year’s resolution = promisiune pentru anul nou.
+- id: ef1-4
+  at: final
+  sec: traditii
+  t: mcq
+  q: În Times Square, la miezul nopții…
+  o:
+  - cade un glob luminos
+  - sună clopotele de 108 ori
+  - se sparg farfurii
+  - se mănâncă struguri
+  a: 0
+  e: Big ball drop, New York.
+- id: ef1-5
+  at: final
+  sec: cuvinte
+  t: mcq
+  q: „Ancient” înseamnă…
+  o:
+  - străvechi
+  - modern
+  - nou
+  - mic
+  a: 0
+  e: Ancient Romans = romanii antici.
+- id: ef1-6
+  at: final
+  sec: traditii
+  t: tf
+  q: În Danemarca oamenii sar de pe scaune la miezul nopții.
+  a: true
+  e: Jumping into the new year.
+- id: ef1-7
+  at: final
+  sec: azi
+  t: tf
+  q: Howland Island (la care se referă manualul) este locuită.
+  a: false
+  e: Howland este nelocuită; ultimii oameni sunt în zone ca Samoa Americană.

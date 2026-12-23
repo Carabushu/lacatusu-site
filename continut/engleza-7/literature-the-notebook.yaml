@@ -1,0 +1,265 @@
+slug: literature-the-notebook
+titlu: 'Reading: a story about a magic notebook'
+eticheta: Limba engleză · Literature · Lecția 3 din 6
+intrebare: Ce se întâmplă când o hartă mentală îți trimite un mesaj?
+intro: '**Literature, extrasul 2** (în manual: *The Mind Map*). Aici citești o poveste scrisă de noi despre un **caiet misterios**, plus ce e o **hartă mentală** (*mind map*) și colocațiile cu *make*. Atinge cuvintele în italic ca să le auzi.'
+durata: cam 35 de minute
+descriere: 'O poveste în engleză, clasa a VII-a: caiet misterios și hartă mentală, colocații cu make, vocabular și întrebări de înțelegere.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un caiet"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 110c-40-30-90-30-130-10v200c40-20 90-20 130 10z" fill="#fff" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/><path d="M200 110c40-30 90-30 130-10v200c-40-20-90-20-130 10z" fill="#f0a05a" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/><path d="M95 150h70M95 185h70M235 150h70M235 185h70" stroke="#b4530a" stroke-width="8" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: Ce pui în mijlocul unei hărți mentale?
+  variante: a) ideea principală · b) semnătura · c) un număr
+  raspuns: '**a)** În centru stă **ideea principală**; pe ramuri pui cuvinte legate de ea.'
+sectiuni:
+- id: harta
+  titlu: Ce e o hartă mentală
+  toc: Harta
+  md: |
+    O **hartă mentală** (*mind map*) pune în **centru** o idee, iar în jur, pe **ramuri**, cuvinte sau idei legate de ea. Se folosește pentru **planul unui eseu**, pentru învățat vocabular sau pentru idei înainte de scris.
+
+    Exemplu cu verbul *make*: în centru *make*, iar ramurile: *make friends, make sense, make a cake, make time, make a noise*.
+
+    :::cards
+    ***make friends*** = a-ți face prieteni
+    ***make sense*** = a avea sens
+    ***make a cake*** = a face o prăjitură
+    ***make time*** = a-ți face timp
+    ***make a noise*** = a face zgomot
+    :::
+
+    :::rezolvat Exemplu rezolvat: completează harta
+    Harta are în centru *make*. Alege cuvântul care se potrivește: *Can you ___ time for me?* (make / do)
+    - Colocația corectă în engleză: *make time*.
+    - *Do time* nu există cu sensul de „a-ți face timp”.
+    - Răspuns: ***make***
+    :::
+
+    :::randul Rândul tău: completează
+    *It’s noisy. Please don’t ___ a noise.* Scrie verbul.
+    raspuns: make
+    indiciu: *a noise* se spune cu *make*.
+    rezolvare: ***make***: *Please don’t make a noise.*
+    :::
+
+    [[lab harta]]
+
+    [[mini]]
+- id: poveste
+  titlu: 'Povestea: The Old Notebook'
+  toc: Povestea
+  md: |
+    O poveste scrisă de noi, pe aceeași temă ca extrasul din manual (**hartă mentală și obiect misterios**):
+
+    :::box The old notebook (scrisă de noi)
+    ***Maya was sitting in her room with a notebook her grandfather gave her. She had a history project about the old well in his village. In the middle of a page she drew a circle and wrote WELL. She drew five more circles around it, but she couldn’t think what to write in them. She went to make a cup of tea. When she came back, three words were in the empty circles: COME BACK SOON. Her hand shook. She didn’t write them. “Who wrote this?” she whispered. Then she closed the notebook and phoned her grandfather.***
+    :::
+
+    :::sortare Adevărat sau fals?
+    nota: Decide pe baza poveștii.
+    cutii: True | False
+    - Maya had a history project. | 1
+    - Maya wrote the words herself. | 2 | Cuvintele au apărut singure.
+    - The notebook was a gift from her grandfather. | 1
+    - Maya phoned her teacher at the end. | 2 | Și-a sunat bunicul.
+    :::
+
+    Discută în perechi: Cine a scris mesajul? Ce crezi că se întâmplă mai departe?
+
+    [[mini]]
+- id: cuvinte
+  titlu: Vocabular
+  toc: Cuvinte
+  md: |
+    :::cards
+    ***a notebook*** = un caiet
+    ***a circle*** = un cerc
+    ***a project*** = un proiect
+    ***a well*** = o fântână
+    ***empty*** = gol
+    ***to whisper*** = a șopti
+    :::
+
+    [[mini]]
+pe_scurt:
+- '**Mind map**: ideea principală în centru, idei legate pe ramuri.'
+- '**make** + friends, sense, a cake, time, a noise.'
+- '**Past simple** pentru evenimente (*she drew, she came back*).'
+- '**Mister**: cuvinte care apar singure pe pagină.'
+- '**Vocabular**: *notebook, circle, well, empty, whisper*.'
+greseli:
+- - Please don’t do a noise.
+  - Please don’t **make** a noise.
+- - She drawed a circle.
+  - She **drew** a circle.
+- - It doesn’t make a sense.
+  - It doesn’t make **sense** (fără „a”).
+glosar:
+- - mind map
+  - hartă mentală
+- - notebook
+  - caiet
+- - circle
+  - cerc
+- - empty
+  - gol
+- - whisper
+  - a șopti
+- - make sense
+  - a avea sens
+- - make time
+  - a-ți face timp
+- - make a noise
+  - a face zgomot
+surse:
+- 'Manualul de limba engleză pentru clasa a VII-a, „Literature”, extrasul 2 (The Mind Map). Textul manualului nu e reprodus: povestea e scrisă de noi.'
+linkuri_subsol:
+- - literature-mystery-article.html
+  - 'Lecția anterioară: Writing: Explaining a mystery'
+- - literature-how-things-are-done.html
+  - 'Lecția următoare: Writing: Explaining how things are done'
+intrebari:
+- id: el3-m1
+  at: harta
+  sec: harta
+  t: mcq
+  q: O hartă mentală (mind map) are în mijloc…
+  o:
+  - ideea principală
+  - o poză
+  - un tabel
+  - o semnătură
+  a: 0
+  e: Central idea.
+- id: el3-m2
+  at: harta
+  sec: harta
+  t: mcq
+  q: Ramurile unei hărți mentale conțin…
+  o:
+  - idei sau cuvinte legate de tema din centru
+  - doar numere
+  - doar desene
+  - nimic
+  a: 0
+  e: Branches.
+- id: el3-m3
+  at: harta
+  sec: harta
+  t: mcq
+  q: Folosești o hartă mentală pentru…
+  o:
+  - a-ți planifica un eseu sau a învăța vocabular
+  - a gătit
+  - a alerga
+  - a număra
+  a: 0
+  e: Planning.
+- id: el3-m4
+  at: poveste
+  sec: poveste
+  t: mcq
+  q: În poveste, cine îi dă lui Maya blocnotesul?
+  o:
+  - bunicul ei
+  - profesoara
+  - o prietenă
+  - vânzătorul
+  a: 0
+  e: Grandpa.
+- id: el3-m5
+  at: poveste
+  sec: poveste
+  t: mcq
+  q: Cuvintele care apar singure pe pagină sunt…
+  o:
+  - Come back to the well
+  - Go to school
+  - Buy bread
+  - Call mum
+  a: 0
+  e: Mesajul.
+- id: el3-m6
+  at: cuvinte
+  sec: cuvinte
+  t: mcq
+  q: „A notebook” înseamnă…
+  o:
+  - un caiet
+  - un calculator
+  - o carte
+  - un stilou
+  a: 0
+  e: Notebook = caiet.
+- id: el3-1
+  at: final
+  sec: harta
+  t: match
+  q: Potrivește colocațiile cu make.
+  pairs:
+  - - make friends
+    - a-și face prieteni
+  - - make a cake
+    - a face o prăjitură
+  - - make a noise
+    - a face zgomot
+  - - make sense
+    - a avea sens
+  e: Make.
+- id: el3-2
+  at: final
+  sec: harta
+  t: mcq
+  q: Care e o colocație cu „make”?
+  o:
+  - make time
+  - do time
+  - take sense
+  - have a noise
+  a: 0
+  e: Make time = a-ți face timp.
+- id: el3-3
+  at: final
+  sec: poveste
+  t: mcq
+  q: Maya a desenat harta ca să…
+  o:
+  - își planifice un eseu
+  - joace un joc
+  - scrie o scrisoare
+  - facă o prăjitură
+  a: 0
+  e: Homework.
+- id: el3-4
+  at: final
+  sec: poveste
+  t: mcq
+  q: Mesajul apare…
+  o:
+  - pe pagină, în cercuri goale ale hărții
+  - pe telefon
+  - la televizor
+  - pe ușă
+  a: 0
+  e: În notebook.
+- id: el3-5
+  at: final
+  sec: poveste
+  t: tf
+  q: Maya nu știe cine a scris mesajul.
+  a: true
+  e: Mister.
+- id: el3-6
+  at: final
+  sec: poveste
+  t: tf
+  q: Maya a ignorat mesajul.
+  a: false
+  e: A mers să vadă.
+- id: el3-7
+  at: final
+  sec: harta
+  t: tf
+  q: O hartă mentală se citește doar de sus în jos.
+  a: false
+  e: Se citește din centru spre exterior.

@@ -1,0 +1,251 @@
+slug: literature-river-expedition
+titlu: 'Reading: a river expedition'
+eticheta: Limba engleză · Literature · Lecția 5 din 6
+intrebare: Ce sunet misterios aude un grup de exploratori pe un râu, noaptea?
+intro: '**Literature, extrasul 3** (în manual: *The Lost World*). Aici citești o poveste scrisă de noi despre **sunete misterioase pe un râu din pădure**, vocabular și câteva fapte despre romanul original al lui Arthur Conan Doyle. Atinge cuvintele în italic ca să le auzi.'
+durata: cam 35 de minute
+descriere: 'O poveste cu expediție în engleză, clasa a VII-a: sunete pe un râu din pădure, vocabular (dawn, anchor, motionless) și romanul The Lost World.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un explorator"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="130" r="50" fill="#f0a05a" stroke="#b4530a" stroke-width="10"/><path d="M90 320c0-80 50-120 110-120s110 40 110 120z" fill="#fff" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: Cine a scris romanul „The Lost World”?
+  variante: a) Arthur Conan Doyle · b) Charles Dickens · c) Mark Twain
+  raspuns: '**a)** *Arthur Conan Doyle* (1912), creatorul lui Sherlock Holmes.'
+sectiuni:
+- id: poveste
+  titlu: 'Povestea: The Night River'
+  toc: Povestea
+  md: |
+    O poveste scrisă de noi, pe aceeași temă ca extrasul din manual (**o expediție pe un râu, sunete misterioase**), dar cu un final diferit:
+
+    :::box The night river (scrisă de noi)
+    ***On the third day of our journey down the river, we heard a deep, rhythmic sound in the air. It came and went all morning. Our guide, Rosa, stood motionless, listening intently. We gazed into the dark forest. “What is it?” I asked. “Wait,” she said. By the afternoon, the sound was louder and from many directions: low, then high, in a kind of question and answer. That night we tied the canoes with heavy stones as anchors in the middle of the stream. Nobody slept well. At dawn the sound started again, and Rosa smiled. “Listen,” she said. “These are howler monkeys. They shout to each other at dawn. It’s only the forest saying good morning.”***
+    :::
+
+    [[lab rau]]
+
+    [[mini]]
+- id: cuvinte
+  titlu: Vocabular și întrebări
+  toc: Cuvinte
+  md: |
+    :::cards
+    ***dawn*** = zori
+    ***motionless*** = nemișcat
+    ***to gaze*** = a privi lung
+    ***intently*** = cu atenție
+    ***an anchor*** = o ancoră
+    ***clumsily*** = stângaci
+    :::
+
+    :::rezolvat Exemplu rezolvat: de ce?
+    *Why did the sound change from one moment to another?*
+    - În text: *low, then high, in a kind of question and answer*.
+    - Explicația: sunetul vine de la mai multe animale care se răspund.
+    - Răspuns: ***Because many monkeys were calling to each other.***
+    :::
+
+    :::randul Rândul tău: completează
+    *Rosa listened ___ to the sound.* (cu atenție) Scrie cuvântul.
+    raspuns: intently
+    indiciu: Adverb: *intently* = cu atenție.
+    rezolvare: ***intently***: *listened intently*.
+    :::
+
+    [[mini]]
+- id: azi
+  titlu: Romanul original
+  toc: Romanul
+  md: |
+    **The Lost World** (1912) este un roman de aventuri scris de **Arthur Conan Doyle**, același autor care a creat personajul Sherlock Holmes. Un profesor și un grup de exploratori călătoresc pe fluviul Amazon spre un platou unde ar trăi animale preistorice. Cartea e din domeniul public.
+
+    :::test
+    Manualul folosește un extras (adaptat) în care localnicii sunt prezentați ca amenințători, fiindcă bat din tobe. La test răspunzi cum cere textul.
+    ---
+    Romanul a fost scris în 1912, cu priviri despre alte popoare pe care azi nu le mai acceptăm. Tobele pot fi pur și simplu un mijloc de comunicare, nu o amenințare. De aceea povestea noastră are o explicație naturală.
+    :::
+
+    [[mini]]
+pe_scurt:
+- '**The Lost World** (1912): roman de **Arthur Conan Doyle**.'
+- '**dawn** = zori, **anchor** = ancoră, **motionless** = nemișcat.'
+- '**Past simple + past continuous** pentru povestire.'
+- '**Misterul** capătă o explicație naturală (maimuțe urlătoare).'
+- '**Adverbe**: *intently, clumsily, quietly*.'
+greseli:
+- - She stood motion.
+  - She stood **motionless**.
+- - We gazed in the forest.
+  - We gazed **into** the forest.
+- - The sound came at dawns.
+  - The sound came at **dawn**.
+glosar:
+- - dawn
+  - zori
+- - motionless
+  - nemișcat
+- - gaze
+  - a privi lung
+- - intently
+  - cu atenție
+- - anchor
+  - ancoră
+- - clumsily
+  - stângaci
+- - stream
+  - curs de apă
+- - guide
+  - ghid
+surse:
+- 'Manualul de limba engleză pentru clasa a VII-a, „Literature”, extrasul 3 (The Lost World). Textul adaptat al manualului nu e reprodus: povestea e scrisă de noi.'
+- '[Wikipedia: The Lost World (Arthur Conan Doyle novel)](https://en.wikipedia.org/wiki/The_Lost_World_(Arthur_Conan_Doyle_novel)): roman din 1912, Professor Challenger.'
+linkuri_subsol:
+- - literature-how-things-are-done.html
+  - 'Lecția anterioară: Writing: Explaining how things are done'
+- - literature-biography.html
+  - 'Lecția următoare: Writing: A short biography'
+intrebari:
+- id: el5-m1
+  at: poveste
+  sec: poveste
+  t: mcq
+  q: Ce aud călătorii în a treia zi?
+  o:
+  - un sunet adânc și ritmic
+  - muzică
+  - o sirenă
+  - ploaie
+  a: 0
+  e: Boom boom.
+- id: el5-m2
+  at: poveste
+  sec: poveste
+  t: mcq
+  q: Cine le explică sunetul?
+  o:
+  - ghida Rosa
+  - profesorul
+  - fotograful
+  - cuiva de pe mal
+  a: 0
+  e: Rosa.
+- id: el5-m3
+  at: poveste
+  sec: poveste
+  t: mcq
+  q: Sunetul vine, de fapt, de la…
+  o:
+  - maimuțe urlătoare
+  - tobe de război
+  - un motor
+  - un tren
+  a: 0
+  e: Howler monkeys.
+- id: el5-m4
+  at: cuvinte
+  sec: cuvinte
+  t: mcq
+  q: „Dawn” înseamnă…
+  o:
+  - zori
+  - seară
+  - miezul nopții
+  - amiază
+  a: 0
+  e: Dawn = zori.
+- id: el5-m5
+  at: cuvinte
+  sec: cuvinte
+  t: mcq
+  q: „Motionless” înseamnă…
+  o:
+  - nemișcat
+  - rapid
+  - vesel
+  - zgomotos
+  a: 0
+  e: Motionless.
+- id: el5-m6
+  at: cuvinte
+  sec: cuvinte
+  t: mcq
+  q: „An anchor” este…
+  o:
+  - o ancoră
+  - o barcă
+  - un lac
+  - un pește
+  a: 0
+  e: Anchor.
+- id: el5-1
+  at: final
+  sec: cuvinte
+  t: match
+  q: Potrivește.
+  pairs:
+  - - dawn
+    - zori
+  - - anchor
+    - ancoră
+  - - gazing
+    - privind lung
+  - - clumsily
+    - stângaci
+  e: Vocabular.
+- id: el5-2
+  at: final
+  sec: poveste
+  t: mcq
+  q: De ce se sperie echipa la început?
+  o:
+  - nu știe ce e sunetul
+  - văd un tigru
+  - pierd harta
+  - le e foame
+  a: 0
+  e: Nu știu ce este.
+- id: el5-3
+  at: final
+  sec: poveste
+  t: mcq
+  q: Cum schimbă Rosa starea echipei?
+  o:
+  - explică sunetul și toți se liniștesc
+  - pleacă
+  - strigă
+  - dă ordin
+  a: 0
+  e: Explicația liniștește.
+- id: el5-4
+  at: final
+  sec: poveste
+  t: mcq
+  q: Sunetul se aude cel mai tare…
+  o:
+  - dimineața devreme și seara
+  - la amiază
+  - niciodată
+  - doar iarna
+  a: 0
+  e: La zori și la apus.
+- id: el5-5
+  at: final
+  sec: poveste
+  t: tf
+  q: Echipa a stat toată noaptea în barca ancorată.
+  a: true
+  e: S-au ancorat în mijlocul râului.
+- id: el5-6
+  at: final
+  sec: poveste
+  t: tf
+  q: În povestea noastră, localnicii sunt periculoși.
+  a: false
+  e: Povestea se termină cu o explicație naturală.
+- id: el5-7
+  at: final
+  sec: azi
+  t: tf
+  q: Romanul „The Lost World” a fost scris de Arthur Conan Doyle.
+  a: true
+  e: '1912.'
