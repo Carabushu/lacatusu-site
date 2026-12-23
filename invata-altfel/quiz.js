@@ -38,7 +38,14 @@ function html(item, k) {
     const rights = shuffle(q.pairs.map(p => p[1]));
     body = q.pairs.map(p => `<div class="row"><span>${esc(p[0])}</span><select aria-label="${esc(p[0])}"><option value="">alege…</option>${rights.map(r => `<option>${esc(r)}</option>`).join('')}</select></div>`).join('') + `<button class="btn" data-match>Verifică</button>`;
   }
-  return `<div class="q" data-k="${k}"><p class="qt">${item.n ? item.n + '. ' : ''}${esc(q.q)}</p>${body}<div class="ex"></div></div>`;
+  let text = esc(q.q);
+  if (q.t === 'fill') {
+    const opts = shuffle(q.o);
+    const sel = `<select aria-label="spațiu liber"><option value="">…</option>${opts.map(o => `<option>${esc(o)}</option>`).join('')}</select>`;
+    text = text.split('___').join(sel);
+    body = '<div class="row"><button class="btn" data-fill>Verifică</button></div>';
+  }
+  return `<div class="q" data-k="${k}"><p class="qt">${item.n ? item.n + '. ' : ''}${text}</p>${body}<div class="ex"></div></div>`;
 }
 
 /* Verifică răspunsul dat prin butonul b în caseta box; întoarce {ok, note} sau null (nimic de verificat încă) */
@@ -54,6 +61,13 @@ function grade(box, it, b) {
     const v = parseFloat(box.querySelector('input').value);
     if (isNaN(v)) return null;
     ok = v === q.a; if (!ok) note = `Răspunsul corect este ${q.a}.`;
+  } else if (b.hasAttribute('data-fill')) {
+    const sel = [...box.querySelectorAll('.qt select')];
+    if (sel.some(x => !x.value)) return null;
+    let g = 0;
+    q.a.forEach((a, j) => { const okj = sel[j].value === a; if (okj) g++; sel[j].style.borderColor = okj ? 'var(--good)' : 'var(--bad)'; });
+    ok = g === q.a.length;
+    if (!ok) note = `Corect: ${q.a.join(', ')}.`;
   } else if (b.hasAttribute('data-match')) {
     const sel = [...box.querySelectorAll('select')];
     let g = 0;
