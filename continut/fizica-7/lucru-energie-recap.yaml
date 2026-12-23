@@ -1,0 +1,127 @@
+slug: lucru-energie-recap
+titlu: "Recapitulare: Lucrul mecanic. Energie"
+eticheta: "Fizică · Unitatea 3 · Recapitulare"
+intrebare: "Ești gata de testul despre lucru mecanic, putere și energie?"
+intro: "Toată unitatea pe o pagină: **lucrul mecanic**, **puterea** și **randamentul**, **energia cinetică**, **energia potențială**, **energia mecanică** și **conservarea ei**. La final găsești **10 teste cu notă**, ca la școală."
+durata: cam 25 de minute
+descriere: "Recapitulare pentru unitatea Lucrul mecanic. Energie, fizică clasa a VII-a: tabelul formulelor, exemplu de test rezolvat cu lucru mecanic, putere și conservarea energiei, legătura spre testele recapitulative."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Formulele unității: L = F · d · cos α, P = L / Δt, Ec = m · v² / 2, Ep = m · g · h">
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="200" y="90" font-size="24">L = F · d · cos α</text><text x="200" y="160" font-size="24">P = L / Δt</text><text x="200" y="230" font-size="24">Ec = m · v² / 2</text><text x="200" y="300" font-size="24">Ep = m · g · h</text><text x="200" y="370" font-size="22">E = Ec + Ep = const.</text></g>
+  </svg>
+desen_note:
+  "L = F · d · cos α": "Lucrul mecanic al unei forțe constante."
+  "P = L / Δt": "Puterea medie: lucrul pe unitatea de timp."
+  "Ec = m · v² / 2": "Energia cinetică."
+  "Ep = m · g · h": "Energia potențială gravitațională, față de un nivel zero."
+  "E = Ec + Ep = const.": "Energia mecanică; se conservă într-un sistem izolat, fără frecări."
+ghiceste:
+  intrebare: "O mașină își triplează viteza. Energia ei cinetică devine:"
+  variante: "a) De 3 ori mai mare · b) De 6 ori mai mare · c) De 9 ori mai mare"
+  raspuns: |
+    **c)** Ec = m · v² / 2 depinde de v². Viteza de 3 ori mai mare înseamnă energie cinetică de 3² = **9** ori mai mare.
+toc_extra: []
+sectiuni:
+- id: notiuni
+  titlu: "Tot ce trebuie să știi, într-un tabel"
+  toc: Noțiuni
+  md: |
+    | Noțiunea | Ce trebuie să știi | Lecția |
+    |---|---|---|
+    | **Lucrul mecanic** | L = F · d · cos α, în **J**; motor (α < 90°), rezistent (α > 90°), nul (α = 90° sau d = 0). Lucru total = suma cu semn | [Lucrul mecanic](lucrul-mecanic.html) |
+    | **Puterea** | P = L / Δt, în **W**; P = F · v; 1 CP ≈ 736 W; 1 kWh = 3,6 MJ | [Puterea. Randamentul](puterea-randamentul.html) |
+    | **Randamentul** | η = Lu / Lc ≤ 1, fără unitate, în % | [Puterea. Randamentul](puterea-randamentul.html) |
+    | **Energia cinetică** | Ec = m · v² / 2; ΔEc = L total (teoremă) | [Energia cinetică](energia-cinetica.html) |
+    | **Energia potențială** | Ep = m · g · h (nivel zero ales); Epe = k · Δl² / 2 | [Energia potențială](energia-potentiala.html) |
+    | **Energia mecanică** | E = Ec + Ep | [Energia mecanică](energia-mecanica.html) |
+    | **Conservarea energiei** | E inițială = E finală (sistem izolat, fără frecări); cu frecări, energia mecanică scade | [Conservarea](conservarea-energiei.html) |
+    | **Conversii** | Ep ↔ Ec (tobogan); chimică → termică → mecanică; 1 cal ≈ 4,2 J | [Conversia energiei](conversia-energiei.html) |
+
+    [[lab potriveste]]
+
+    [[mini]]
+- id: test
+  titlu: "Cum arată testul (exemplu rezolvat)"
+  toc: Testul
+  md: |
+    Testul din manual are **9 puncte** (itemi de câte 1 p) plus **1 punct din oficiu**: alegere multiplă, completări, tabel și probleme. Iată trei probleme-tip, cu numere noi.
+
+    :::rezolvat Exemplu rezolvat: Ec = Ep
+    O săgeată e aruncată vertical în sus cu **20 m/s**. La ce înălțime energia cinetică este egală cu energia potențială? (g = 10 m/s², fără frecare)
+    - Energia mecanică se conservă: **E = m · v₀² / 2** (la pornire, nivelul zero).
+    - Când **Ec = Ep**, atunci Ep = E / 2, deci m · g · h = m · v₀² / 4.
+    - **h = v₀² / (4 · g)** = 400 / 40 = **10 m**.
+    :::
+
+    :::rezolvat Exemplu rezolvat: găleata urcată
+    Ridici uniform o găleată cu **15 L** de apă (15 kg, ρ = 1 kg/L) pe un turn de **12 m**. Ce lucru mecanic efectuezi? (g = 10 m/s²)
+    - Forța de tracțiune e egală cu greutatea: F = m · g = 15 · 10 = **150 N**.
+    - L = F · h = 150 · 12 = **1 800 J**.
+    :::
+
+    :::randul Rândul tău: lansarea în jos
+    Un corp de **300 g** (0,3 kg), cu energia cinetică de **5 J**, este lansat în jos de la **10 m** înălțime. Ce energie cinetică are la impactul cu solul, în jouli? (g = 10 m/s²)
+    raspuns: 35 | J
+    indiciu: E inițială = E finală; Ep inițială = m · g · h.
+    rezolvare: Ep = 0,3 · 10 · 10 = 30 J; la sol Ec = 5 + 30 = **35 J**.
+    :::
+
+    :::box Ce completezi într-un tabel de test
+    Pentru fiecare linie ai trei date și două necunoscute. De exemplu F = 60 N, d = 15 m, Δt = 30 s: **L = F · d = 900 J**, **P = L / Δt = 30 W**.
+    :::
+
+    [[mini]]
+- id: teste
+  titlu: "Testele recapitulative"
+  toc: Teste
+  md: |
+    Ai pregătite **[10 teste recapitulative cu notă](teste-u3.html)**, a câte 10 întrebări, ca la școală:
+
+    :::cards
+    **I. Alegere** 4 întrebări cu 4 variante (0,75 p fiecare)
+    **II. Adevărat / fals** 3 afirmații (0,5 p fiecare)
+    **III. Completare** un text cu spații libere (1,5 p)
+    **IV. Asociere** două coloane de potrivit (1,5 p)
+    **V. Aplicație** o problemă cu calcul (1,5 p)
+    :::
+
+    Primești **1 punct din oficiu**, nota de la 1 la 10 și explicația fiecărui răspuns, cu link la paragraful pe care trebuie să-l recitești.
+
+    [[mini]]
+pe_scurt:
+- "**L = F · d · cos α** (J); **P = L / Δt** (W); **P = F · v**; **η = Lu / Lc ≤ 1**."
+- "**Ec = m · v² / 2**; **ΔEc = L total**; viteză dublă → **Ec ×4**."
+- "**Ep = m · g · h** (nivel zero ales); **Epe = k · Δl² / 2**."
+- "**E = Ec + Ep**; fără frecări: **E inițială = E finală**."
+- "Cu frecări, energia mecanică devine **energie termică**; energia totală se conservă."
+- "Unități: **joule (J)** pentru lucru și energie, **watt (W)** pentru putere; **1 kWh = 3,6 MJ**; **1 cal ≈ 4,2 J**."
+greseli:
+- ["Ținând un obiect nemișcat faci lucru mecanic.", "Fără deplasare, L = 0."]
+- ["Ec se dublează când viteza se dublează.", "Ec depinde de v²: de 4 ori mai mare."]
+- ["Randamentul poate depăși 1.", "Randamentul mecanic este subunitar (η ≤ 1)."]
+- ["Energia mecanică se conservă mereu.", "Doar fără frecări, într-un sistem izolat."]
+glosar:
+- [lucru mecanic, "mărime scalară, L = F · d · cos α, în joule"]
+- [putere mecanică, "lucrul mecanic efectuat în unitatea de timp, în wați"]
+- [energie mecanică, "suma dintre energia cinetică și energia potențială"]
+- [conservarea energiei mecanice, "E inițială = E finală în sistem izolat, fără frecări"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul III, rezumatul, activitățile de autoevaluare și testul de evaluare (structura și tipurile de itemi)."
+- "Lecțiile de fizică din această unitate, de pe acest site."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [conversia-energiei.html, "Lecția anterioară: Metode de conversie a energiei"]
+- [teste-u3.html, "Testele recapitulative ale unității"]
+intrebari:
+- {id: "fwz-m1", at: notiuni, sec: notiuni, t: mcq, q: "Energia mecanică totală este:", o: ["Ec − Ep", "Ec + Ep", "Ec · Ep", "Ec / Ep"], a: 1, e: "E = Ec + Ep."}
+- {id: "fwz-m2", at: notiuni, sec: notiuni, t: mcq, q: "Puterea mecanică se măsoară în:", o: ["joule", "newton", "watt", "pascal"], a: 2, e: "1 W = 1 J / 1 s."}
+- {id: "fwz-m3", at: test, sec: test, t: num, q: "O forță de 60 N își deplasează punctul de aplicație cu 15 m pe direcția forței, în 30 s. Ce putere medie are, în wați?", a: 30, e: "L = 60 · 15 = 900 J; P = 900 / 30 = 30 W."}
+- {id: "fwz-m4", at: test, sec: test, t: tf, q: "Randamentul mecanic este supraunitar deoarece Lu > Lc.", a: false, e: "Corect: randamentul este subunitar, Lu ≤ Lc."}
+- {id: "fwz-m5", at: teste, sec: teste, t: mcq, q: "Câte puncte primești din oficiu la testul recapitulativ?", o: ["0", "1", "2", "3"], a: 1, e: "9 puncte din itemi + 1 punct din oficiu."}
+- {id: "fwz-1", at: final, sec: notiuni, t: mcq, q: "Care mărime se măsoară în kWh?", o: ["puterea", "forța", "lucrul mecanic (energia)", "randamentul"], a: 2, e: "kWh = putere × timp, adică lucru mecanic."}
+- {id: "fwz-2", at: final, sec: notiuni, t: num, q: "Ce energie cinetică are un corp de 6 kg care se mișcă cu 10 m/s, în jouli?", a: 300, e: "Ec = 6 · 100 / 2 = 300 J."}
+- {id: "fwz-3", at: final, sec: test, t: num, q: "O săgeată e aruncată vertical în sus cu 20 m/s. La ce înălțime Ec = Ep, în metri? (g = 10 m/s²)", a: 10, e: "h = v₀² / (4g) = 400 / 40 = 10 m."}
+- {id: "fwz-4", at: final, sec: test, t: num, q: "Ridici uniform o găleată de 15 kg pe un turn de 12 m. Ce lucru mecanic efectuezi, în jouli? (g = 10 m/s²)", a: 1800, e: "L = m · g · h = 15 · 10 · 12 = 1 800 J."}
+- {id: "fwz-5", at: final, sec: notiuni, t: match, q: "Potrivește mărimea cu formula.", pairs: [["energia cinetică", "m · v² / 2"], ["energia potențială gravitațională", "m · g · h"], ["puterea", "L / Δt"]], e: "Ec = m · v² / 2; Ep = m · g · h; P = L / Δt."}
+- {id: "fwz-6", at: final, sec: notiuni, t: tf, q: "Cu frecări, energia mecanică totală a unui sistem scade, dar energia totală (inclusiv cea termică) se conservă.", a: true, e: "O parte din energia mecanică se transformă în căldură."}
+- {id: "fwz-7", at: final, sec: notiuni, t: mcq, q: "Un corp coboară liber de la 20 m. Viteza la sol (g = 10 m/s², fără frecare) este:", o: ["10 m/s", "20 m/s", "40 m/s", "200 m/s"], a: 1, e: "v = √(2 · 10 · 20) = 20 m/s."}

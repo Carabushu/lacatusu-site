@@ -1,0 +1,147 @@
+slug: conversia-energiei
+titlu: "Metode de conversie a energiei mecanice (extindere)"
+eticheta: "Fizică · Unitatea 3 · Lecția 7 din 7"
+intrebare: "Cum ajunge energia apei dintr-un lac de munte până la prizele din casă?"
+intro: "Energia se **transformă** de la o formă la alta: în parcul de distracții, într-o hidrocentrală, în corpul tău după o masă. Vezi lanțul transformărilor și afli cum transformi **calorii în jouli**."
+durata: cam 30 de minute
+descriere: "Conversia energiei pentru clasa a VII-a: toboganul din parcul de distracții, hidrocentrala Vidraru, energia din alimente, calorii și kilojouli, necesarul zilnic de energie."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Lanțul transformărilor energiei într-o hidrocentrală: energie potențială, cinetică, electrică">
+  <path d="M20 360 H380" stroke="#fff" stroke-width="3"/>
+  <path d="M20 80 H110 L170 330 H210" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M20 80 V30 H110" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="6 6"/>
+  <circle cx="260" cy="320" r="32" fill="none" stroke="#e9c46a" stroke-width="6"/><path d="M260 288 V352 M228 320 H292" stroke="#e9c46a" stroke-width="5"/>
+  <path d="M292 320 H380" stroke="#e9c46a" stroke-width="5"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="70" y="120" font-size="20">Ep</text><text x="140" y="240" font-size="20">Ec</text><text x="260" y="270" font-size="20">turbină</text><text x="340" y="300" font-size="20">curent</text></g>
+  </svg>
+desen_note:
+  "Ep": "Sus, apa din lac are energie potențială gravitațională."
+  "Ec": "Pe conductă, apa coboară și energia potențială devine energie cinetică."
+  "turbină": "Apa învârte turbina: energia cinetică devine energie cinetică de rotație."
+  "curent": "Generatorul transformă mișcarea turbinei în energie electrică."
+ghiceste:
+  intrebare: "Într-un tren de tobogan, în punctul cel mai înalt energia potențială e maximă. Ce se întâmplă imediat după ce trenul începe să coboare?"
+  variante: "a) Energia dispare treptat · b) Energia potențială se transformă în energie cinetică · c) Energia cinetică se transformă în energie chimică"
+  raspuns: |
+    **b)** Pe măsură ce coboară, trenul **pierde energie potențială** și **câștigă energie cinetică**: capătă viteză. Suma Ec + Ep rămâne (aproape) constantă, iar un motor compensează frecările mici.
+toc_extra:
+- [hidro, romania, În România]
+sectiuni:
+- id: tobogan
+  titlu: "Toboganul din parcul de distracții"
+  toc: Tobogan
+  md: |
+    Într-un parc de distracții, trenulețul este ridicat cu un lanț până sus, apoi cade sub acțiunea **greutății**. Frecările sunt foarte mici și compensate de un motor.
+
+    :::cards
+    **Sus** energie potențială **maximă**, energie cinetică mică.
+    **Cobori** Ep **scade**, Ec **crește**: capeți viteză.
+    **Urci pe altă pantă** Ec **scade**, Ep **crește** la loc.
+    :::
+
+    Conversiile repetate **Ep ↔ Ec** fac atracția să funcționeze, iar **suma Ec + Ep rămâne constantă** în orice moment (cât timp frecările sunt neglijabile).
+
+    [[mini]]
+- id: hidro
+  titlu: "Hidrocentrala: lanțul transformărilor"
+  toc: Hidrocentrala
+  md: |
+    Într-o hidrocentrală, energia se transformă în mai multe etape. Încearcă să pui etapele în ordinea corectă:
+
+    :::ordine Drumul energiei într-o hidrocentrală
+    intrebare: Pune în ordine drumul energiei de la lac până la priză.
+    - Apa din lacul de acumulare, aflată sus față de turbine | Energie potențială gravitațională.
+    - Apa curge în jos prin conductă și capătă viteză | Ep se transformă în Ec.
+    - Apa lovește paletele turbinei | Energia cinetică a apei se transferă turbinei.
+    - Turbina se rotește rapid | Energie cinetică de rotație.
+    - Generatorul produce curent electric | Mișcarea devine energie electrică.
+    - Curentul ajunge în rețea și la consumatori | Energia electrică e folosită.
+    :::
+
+    :::ro Vidraru
+    La **Vidraru**, pe Argeș, barajul înalt de **166 m** (terminat în **1966**, lucrările au început în 1960) închide lacul Vidraru. Hidrocentrala are **4 turbine Francis** de câte **55 MW**, în total **220 MW**. Exact lanțul din exercițiu: energia potențială a apei din lac → energia cinetică a apei în conducte → rotația turbinelor → energie electrică.
+    :::
+
+    [[mini]]
+- id: alimente
+  titlu: "Alimentele și energia"
+  toc: Alimente
+  md: |
+    Pe pachetul de biscuiți sau pe ciocolată scrie energia în **kJ** și în **kcal** pentru 100 g. Corpul tău transformă energia **chimică** din hrană în energie pentru mușchi, căldură corporală și organe.
+
+    :::box Calorie și joule
+    **1 cal ≈ 4,2 J**, deci **1 kcal ≈ 4,2 kJ**. Caloria este energia necesară ca să încălzești **1 g de apă cu 1 °C**.
+    :::
+
+    Manualul spune că necesarul zilnic al unui tânăr de 14 ani este de circa **10 000 kJ**, iar **aproximativ jumătate** din energia primită se folosește pentru procesele esențiale (respirație, circulație, temperatura corpului); restul merge la mușchi, ca lucru mecanic.
+
+    | Aliment | kJ la 100 g | Aliment | kJ la 100 g |
+    |---|---|---|---|
+    | **unt** | 3 000 | pâine | 1 000 |
+    | cașcaval | 1 189 | ou | 718 |
+    | măr | 310 | banană | 277 |
+    | cartofi fierți | 330 | lapte | 281 |
+    | paste făinoase | 240 | înghețată | 170 |
+
+    :::rezolvat Exemplu rezolvat: batonul de musli
+    Un baton de **40 g** de musli are **375 kJ** la 100 g. Câți kJ și câte kcal furnizează?
+    - 40 g = 0,4 · 100 g, deci energia = 0,4 · 375 = **150 kJ**.
+    - În kcal: 150 / 4,2 ≈ **36 kcal**.
+    :::
+
+    :::randul Rândul tău: cartofii
+    Mănânci **200 g** de cartofi fierți, cu **330 kJ** la 100 g. Câți kJ furnizează?
+    raspuns: 660 | kJ
+    indiciu: 200 g = 2 · 100 g.
+    rezolvare: 2 · 330 = **660 kJ**.
+    :::
+
+    :::test Cifre care nu se potrivesc în manual
+    Manualul dă pentru o cutie cu bomboane de ciocolată „2 837 kJ sau 573 kcal”. Cu 1 kcal ≈ 4,2 kJ, 573 kcal înseamnă **2 407 kJ** (sau 2 397 kJ cu 4,184), iar 2 837 kJ înseamnă circa **675 kcal**. Cele două cifre nu coincid; probabil e o greșeală de tipar. La test folosește relația 1 cal ≈ 4,2 J.
+    :::
+
+    :::sci Necesarul de energie nu e același pentru toți
+    Cifra de 10 000 kJ pe zi e orientativă. Necesarul real depinde de vârstă, de sex, de înălțime și de cât te miști; sportivii pot avea nevoie de mult mai mult. Pentru o alimentație echilibrată contează nu doar energia, ci și ce conține hrana.
+    :::
+
+    [[lab alimente]]
+
+    [[mini]]
+pe_scurt:
+- "**Conversia energiei**: în tobogan **Ep ↔ Ec**; în hidrocentrală **Ep → Ec → rotație → energie electrică**."
+- "Fără frecări, **Ec + Ep = constantă** pe tot traseul toboganului."
+- "**1 cal ≈ 4,2 J**; **1 kcal ≈ 4,2 kJ**; caloria încălzește **1 g de apă cu 1 °C**."
+- "Valoarea energetică a alimentelor se dă la **100 g**, în **kJ** și **kcal**."
+- "Necesarul zilnic al unui tânăr de 14 ani: circa **10 000 kJ** (orientativ); aprox. **jumătate** merge la funcțiile vitale."
+greseli:
+- ["1 kcal = 1 kJ.", "1 kcal ≈ 4,2 kJ: o kilocalorie e de 4,2 ori mai mare decât un kilojoule."]
+- ["Energia musculară vine din aer, nu din hrană.", "Energia din hrană e energie chimică, transformată de corp în energie pentru mușchi și căldură."]
+- ["În tobogan energia dispare când trenul urcă.", "Ec se transformă în Ep; suma rămâne constantă, fără frecări."]
+glosar:
+- [conversia energiei, "transformarea energiei dintr-o formă în alta"]
+- [caloria, "energia necesară ca să încălzești 1 g de apă cu 1 °C; 1 cal ≈ 4,2 J"]
+- [hidrocentrală, "centrală electrică în care energia apei care cade pune în mișcare turbine"]
+- [turbină, "mașină cu palete care se rotește sub acțiunea apei, a aburului sau a vântului"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul III, lecția III.1.7 „Extindere: Metode de conversie a energiei mecanice” (toboganul, aspecte interdisciplinare: alimentele și energia, tabelul aportului energetic, relația 1 cal ≈ 4,2 J)."
+- "[Calorie](https://en.wikipedia.org/wiki/Calorie) (Wikipedia): caloria termochimică are 4,184 J; kilocaloria alimentară."
+- "[Vidraru Dam](https://en.wikipedia.org/wiki/Vidraru_Dam) (Wikipedia): baraj de 166 m, finalizat în 1966, 4 turbine Francis de 55 MW, 220 MW în total."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [conservarea-energiei.html, "Lecția anterioară: Conservarea energiei mecanice"]
+- [lucru-energie-recap.html, "Lecția următoare: Recapitulare, Lucrul mecanic. Energie"]
+- [../biologie-7/muschii.html, "Biologie: Mușchii"]
+intrebari:
+- {id: "fwg-m1", at: tobogan, sec: tobogan, t: mcq, q: "Pe un tobogan, când trenulețul coboară (fără frecare):", o: ["Ep crește, Ec scade", "Ep scade, Ec crește", "ambele cresc", "ambele scad"], a: 1, e: "Pierde energie potențială și capătă viteză."}
+- {id: "fwg-m2", at: tobogan, sec: tobogan, t: tf, q: "Pe un tobogan fără frecări, suma Ec + Ep rămâne constantă.", a: true, e: "Energia mecanică se conservă."}
+- {id: "fwg-m3", at: hidro, sec: hidro, t: mcq, q: "Într-o hidrocentrală, turbina e pusă în mișcare de:", o: ["vânt", "apa care cade din lac", "curentul electric", "Soare"], a: 1, e: "Energia apei (potențială, apoi cinetică) rotește turbina."}
+- {id: "fwg-m4", at: alimente, sec: alimente, t: num, q: "Un aliment furnizează 100 kcal. Câți kJ înseamnă, dacă 1 kcal ≈ 4,2 kJ?", a: 420, e: "100 · 4,2 = 420 kJ."}
+- {id: "fwg-m5", at: alimente, sec: alimente, t: tf, q: "Aproximativ jumătate din energia din hrană e folosită pentru procesele esențiale ale organismului (respirație, circulație, temperatură).", a: true, e: "Restul poate fi transformat de mușchi în lucru mecanic."}
+- {id: "fwg-1", at: final, sec: alimente, t: num, q: "Bananele au 277 kJ la 100 g. Câți kJ furnizează 200 g de banane?", a: 554, e: "200 g = 2 · 100 g, deci 2 · 277 = 554 kJ."}
+- {id: "fwg-2", at: final, sec: alimente, t: num, q: "Un aliment furnizează 840 kJ. Câte kcal sunt, dacă 1 kcal ≈ 4,2 kJ?", a: 200, e: "840 / 4,2 = 200 kcal."}
+- {id: "fwg-3", at: final, sec: alimente, t: tf, q: "Caloria este energia necesară ca să încălzești 1 g de apă cu 1 °C.", a: true, e: "Aceasta este definiția caloriei din manual; 1 cal ≈ 4,2 J."}
+- {id: "fwg-4", at: final, sec: hidro, t: mcq, q: "Care e ordinea corectă a energiilor într-o hidrocentrală?", o: ["electrică → cinetică → potențială", "potențială → cinetică → electrică", "cinetică → electrică → potențială", "potențială → electrică → cinetică"], a: 1, e: "Apa de sus (Ep) coboară (Ec), rotește turbina și generatorul dă energie electrică."}
+- {id: "fwg-5", at: final, sec: hidro, t: match, q: "Potrivește dispozitivul cu transformarea de energie.", pairs: [["toboganul fără frecări", "energie potențială ↔ energie cinetică"], ["motorul cu ardere", "energie chimică → termică → mecanică"], ["motorul electric", "energie electrică → mecanică"]], e: "Fiecare dispozitiv transformă energia dintr-o formă în alta."}
+- {id: "fwg-6", at: final, sec: alimente, t: num, q: "Pâinea are 1 000 kJ la 100 g. Câte grame de pâine furnizează 500 kJ?", a: 50, e: "500 kJ este jumătate din 1 000 kJ, deci 50 g."}
+- {id: "fwg-7", at: final, sec: tobogan, t: mcq, q: "Cine compensează frecările mici ale unui tobogan de parc?", o: ["un motor", "greutatea trenului", "gravitația", "vântul"], a: 0, e: "Un motor adaugă energia pierdută prin frecări."}
+- {id: "fwg-8", at: final, sec: alimente, t: tf, q: "Cifra de 10 000 kJ pe zi este orientativă și diferă după vârstă, sex și activitate.", a: true, e: "Necesarul de energie nu e același pentru toți."}
