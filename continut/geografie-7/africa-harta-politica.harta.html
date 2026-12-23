@@ -1,0 +1,58 @@
+<div class="lab" id="lab-af-pol">
+<h3>Laborator: cum s-a format harta politică a Africii</h3>
+<p style="margin:0 0 6px">Mută cursorul pe ani și urmărește cum devin independente statele africane. La final vezi regiunile Africii. Atinge un stat ca să afli capitala și anul independenței.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Granițele de azi, simplificate (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public); în trecut, unele granițe erau altele. Anii independenței: <a href="https://www.britannica.com/topic/decolonization">Britannica</a> și Wikipedia.</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+import { STATE, REGIUNI } from '../africa.js';
+const ANI = [1945, 1956, 1960, 1965, 1975, 1993, 2011];
+const TXT = {
+  1945: 'În 1945, doar <b>4 state</b> erau independente: <b>Africa de Sud</b>, <b>Egipt</b>, <b>Etiopia</b> și <b>Liberia</b>. Restul Africii era împărțit în <b>colonii</b> ale marilor puteri europene.',
+  1956: 'Încep independențele în nord: <b>Libia</b> (1951), <b>Sudan</b>, <b>Maroc</b>, <b>Tunisia</b> (1956).',
+  1960: '<b>„Anul Africii”</b>: în 1960 devin independente 17 state, între care Nigeria, R.D. Congo, Camerun, Senegal și Madagascar.',
+  1965: 'Până în 1965 se adaugă Algeria, Kenya, Tanzania, Uganda, Zambia, Malawi și altele.',
+  1975: 'Coloniile portugheze devin independente în 1975: <b>Angola</b>, <b>Mozambic</b>, Capul Verde, São Tomé și Príncipe.',
+  1993: 'Ultimele: <b>Zimbabwe</b> (1980), <b>Namibia</b> (1990), <b>Eritreea</b> (1993, desprinsă din Etiopia).',
+  2011: 'Cel mai nou stat din Africa și din lume: <b>Sudanul de Sud</b> (2011), desprins din Sudan după un lung război civil. Azi Africa are <b>54 de state</b>, mai multe decât orice alt continent.',
+};
+function c(an) {
+  const o = {};
+  for (const id in STATE) { const a = STATE[id][3]; if (a <= an) o[id] = a > ANI[ANI.indexOf(an) - 1] ? 'nou' : 'ind'; else o[id] = 'col'; }
+  if (an < 1993) o.eritreea = an < 1956 ? 'col' : 'ind';
+  if (an < 2011) o['sudanul-de-sud'] = o.sudan;
+  o['sahara-occidentala'] = an >= 1975 ? 'disp' : 'col';
+  return o;
+}
+const reg = {}; for (const id in STATE) reg[id] = 'r' + STATE[id][2]; reg['sahara-occidentala'] = 'disp';
+const mari = { algeria: 'mare', 'republica-democratica-congo': 'mare', sudan: 'mare', libia: 'mare', gambia: 'mic', eswatini: 'mic', djibouti: 'mic', burundi: 'mic', seychelles: 'mic', 'sao-tome-si-principe': 'mic', mauritius: 'mic', comore: 'mic' };
+harta(document.getElementById('lab-af-pol'), {
+  date: '../harti/africa-politica.json',
+  titlu: 'Harta politică a Africii',
+  culori: { col: ['#cfc6b0', 'colonie'], ind: ['#2f6db5', 'independent'], nou: ['#f2c14e', 'devine independent acum'], disp: ['#d9c58b', 'Sahara Occidentală (disputată)', '#efe6c8'],
+    rN: ['#c1121f', REGIUNI.N], rV: ['#e09f3e', REGIUNI.V], rC: ['#2e7d32', REGIUNI.C], rE: ['#2f6db5', REGIUNI.E], rS: ['#7b2d91', REGIUNI.S],
+    mare: ['#c1121f', 'cele mai mari state'], mic: ['#2f6db5', 'cele mai mici state'] },
+  cadre: [
+    ...ANI.map(an => ({ an: String(an), era: 'azi', c: c(an), text: TXT[an] })),
+    { an: 'Regiunile Africii', era: 'azi', c: reg, text: 'Statele s-au unit în 2002 în <b>Uniunea Africană</b> și se grupează în <b>cinci regiuni</b>: de Nord, de Vest, Centrală, de Est și de Sud.' },
+    { an: 'Cele mai mari și cele mai mici', era: 'azi', c: mari, text: 'Cele mai întinse: <b>Algeria</b> (cea mai mare), R.D. Congo, Sudan, Libia. Cele mai mici: pe continent <b>Gambia</b>, pe insule <b>Seychelles</b>.' },
+  ],
+  info: (id) => {
+    if (id === 'sahara-occidentala') return '<b>Sahara Occidentală</b>: fostă colonie spaniolă, teritoriu disputat, controlat în cea mai mare parte de Maroc.';
+    if (id === 'europa' || id === 'asia') return null;
+    const s = STATE[id]; if (!s) return null;
+    const ind = s[3] === 0 ? 'n-a fost niciodată colonie (a fost ocupată de Italia în 1936–1941)' : s[3] < 1945 ? `independentă din ${s[3]}` : `independent din ${s[3]}`;
+    return `<b>${s[0]}</b>: capitala ${s[1]}; ${ind}; ${REGIUNI[s[2]]}.`;
+  },
+  provocari: [
+    { cadru: 6, q: 'Atinge cel mai nou stat din Africa.', ok: ['sudanul-de-sud'], e: 'Sudanul de Sud, 2011, capitala Juba.' },
+    { cadru: 8, q: 'Atinge cel mai întins stat al Africii.', ok: ['algeria'], e: 'Algeria, peste 2,38 milioane km².' },
+    { cadru: 6, q: 'Atinge statul aflat în întregime în interiorul Africii de Sud (o enclavă).', ok: ['lesotho'], e: 'Lesotho, o monarhie.' },
+    { cadru: 6, q: 'Atinge statul cel mai populat al Africii.', ok: ['nigeria'], e: 'Nigeria.' },
+    { cadru: 7, q: 'Atinge un stat din Africa de Vest.', ok: Object.keys(STATE).filter(i => STATE[i][2] === 'V'), e: 'Corect.' },
+    { cadru: 6, q: 'Atinge o monarhie din nordul Africii.', ok: ['maroc'], e: 'Marocul; celelalte două monarhii sunt Lesotho și Eswatini.' },
+    { cadru: 0, q: 'Atinge statul din Africa de Vest care era independent în 1945.', ok: ['liberia'], e: 'Liberia, independentă din 1847.' },
+  ],
+});
+</script>

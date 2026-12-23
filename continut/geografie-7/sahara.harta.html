@@ -1,0 +1,33 @@
+<div class="lab" id="lab-sahara">
+<h3>Laborator: Sahara și Sahelul pe hartă</h3>
+<p style="margin:0 0 6px">Mută cursorul: statele prin care trece Sahara, bogățiile ei, apoi Sahelul. Atinge o țară.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public). Limitele Saharei și ale Sahelului nu urmează granițele: o țară poate fi doar în parte în deșert.</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+import { colorat, fisa } from '../africa.js';
+const AF = colorat('af', 'disp');
+const X = (o) => ({ ...AF, ...o });
+const SAH = ['maroc', 'algeria', 'tunisia', 'libia', 'egipt', 'sudan', 'ciad', 'niger', 'mali', 'mauritania', 'sahara-occidentala'];
+const SAHEL = ['senegal', 'mauritania', 'mali', 'burkina-faso', 'niger', 'nigeria', 'ciad', 'sudan', 'eritreea', 'gambia', 'camerun'];
+const S = (ids, k) => Object.fromEntries(ids.map(i => [i, k]));
+harta(document.getElementById('lab-sahara'), {
+  date: '../harti/africa-politica.json',
+  titlu: 'Harta Saharei și a Sahelului',
+  culori: { af: ['#e3d8b8', 'alte state'], disp: ['#e3d8b8', 'Sahara Occidentală (disputată)', '#efe6c8'], des: ['#f0c84a', 'state cu teritoriu în Sahara'], sahel: ['#b4530a', 'state cu teritoriu în Sahel'] },
+  cadre: [
+    { an: 'Statele Saharei', era: 'azi', c: X(S(SAH, 'des')), text: 'Sahara ocupă jumătatea nordică a Africii și e împărțită între multe state: un teritoriu foarte <b>fragmentat politic</b>.' },
+    { an: 'Bogățiile Saharei', era: 'azi', c: X(S(SAH, 'des')), puncte: [[17, 28.5, 'petrol'], [5.5, 30, 'petrol, gaze'], [8, 18, 'uraniu'], [-12.5, 22.7, 'fier'], [-8, 32.5, 'fosfați']],
+      text: 'Subsolul are <b>petrol</b> și <b>gaze naturale</b> (Libia, Algeria), <b>uraniu</b> (Niger), <b>minereu de fier</b> (Mauritania), <b>fosfați</b> (Maroc). Lipsesc însă drumurile și căile ferate.' },
+    { an: 'Sahelul', era: 'azi', c: X(S(SAHEL, 'sahel')), text: '<b>Sahelul</b> e fâșia semiaridă de la sudul Saharei, trecerea spre savană. E destul de populat, dar e una dintre cele mai sărace regiuni ale lumii și e amenințat de <b>deșertificare</b>.' },
+  ],
+  info: (id) => fisa(id),
+  provocari: [
+    { cadru: 0, q: 'Atinge cel mai mare stat prin care trece Sahara (și cel mai mare al Africii).', ok: ['algeria'], e: 'Algeria.' },
+    { cadru: 1, q: 'Atinge statul din Sahara care are mult uraniu în subsol.', ok: ['niger'], e: 'Nigerul.' },
+    { cadru: 2, q: 'Atinge o țară care are o parte din teritoriu în Sahel.', ok: SAHEL, e: 'Sahelul trece prin mai multe țări, de la Senegal la Sudan și Eritreea.' },
+    { cadru: 0, q: 'Atinge statul cu Deșertul Libiei și cu oaza Siwa, la est de Libia.', ok: ['egipt'], e: 'Egiptul.' },
+  ],
+});
+</script>

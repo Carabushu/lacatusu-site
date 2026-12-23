@@ -1,0 +1,47 @@
+<div class="lab" id="lab-congo">
+<h3>Laborator: R.D. Congo pe hartă</h3>
+<p style="margin:0 0 6px">Mută cursorul: relieful, apele, apoi orașele. Atinge o regiune sau un râu ca să afli ce este.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată; limitele depresiunii și ale podișurilor sunt aproximative (după <a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public).</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const INFO = {
+  'depresiunea-congo': '<b>Depresiunea Congo</b>: o câmpie joasă și uriașă, acoperită de pădure ecuatorială, prin care curge fluviul Congo.',
+  'podisul-shaba': '<b>Podișul Shaba</b> (Katanga), în sud: aici sunt minele de cupru și cobalt; climă subecuatorială, cu savane.',
+  'muntii-mitumba': '<b>Munții din est</b>, de-a lungul riftului: Ruwenzori (Munții Lunii) și vulcanii Virunga.',
+  congo: '<b>Fluviul Congo</b>: al doilea ca lungime din Africa și primul ca debit; bazinul lui e al doilea de pe Glob, după Amazon.',
+  kasai: '<b>Kasai</b>: principalul afluent al fluviului Congo.',
+  ubangi: '<b>Ubangi</b>: afluent al fluviului Congo, la granița de nord.',
+  tanganyika: '<b>Lacul Tanganyika</b>: lac de rift, lung și foarte adânc, la granița de est.',
+  kivu: '<b>Lacul Kivu</b>: lac de rift, lângă vulcanul Nyiragongo.',
+  albert: '<b>Lacul Albert</b>: lac de rift în nord-est.',
+  edward: '<b>Lacul Edward</b>: lac de rift, lângă Munții Ruwenzori și parcul Virunga.',
+  tara: '<b>R.D. Congo</b>: a doua țară din Africa ca suprafață, după Algeria.',
+};
+const VEC = ['burundi','camerun','republica-centrafricana','republica-congo','guineea-ecuatoriala','gabon','rwanda','sudanul-de-sud','tanzania','uganda','angola','zambia'];
+const base = { tara: 'pod', 'depresiunea-congo': 'dep', 'podisul-shaba': 'sha', 'muntii-mitumba': 'mun', tanganyika: 'apa', kivu: 'apa', albert: 'apa', edward: 'apa', congo: 'apa', kasai: 'apa', ubangi: 'apa' };
+VEC.forEach(v => base[v] = 'vec');
+harta(document.getElementById('lab-congo'), {
+  date: '../harti/rd-congo.json',
+  titlu: 'Harta Republicii Democratice Congo',
+  culori: { dep: ['#2e7d32', 'Depresiunea Congo (pădure ecuatorială)'], pod: ['#c9d98a', 'podișuri'], sha: ['#d9a648', 'Podișul Shaba'], mun: ['#8d6e63', 'munții din est'], apa: ['#2f6db5', 'fluvii și lacuri'], vec: ['#ddd6c6', 'state vecine'] },
+  cadre: [
+    { an: 'Relieful', era: 'azi', c: base, puncte: [[29.87, 0.39, 'Ruwenzori 5 109 m'], [29.25, -1.52, 'Nyiragongo']],
+      text: 'În centru, o <b>depresiune</b> imensă, înconjurată de <b>podișuri</b> (Shaba, Kasai) și, la est, de <b>munți</b>: Ruwenzori (vârful <b>Margherita</b>, 5 109 m) și vulcanii <b>Virunga</b>, unii activi (Nyiragongo). La vest, o mică câmpie la ocean (doar 37 km de țărm).' },
+    { an: 'Apele', era: 'azi', c: base, puncte: [[13.6, -5.5, 'Inga']],
+      text: '<b>Fluviul Congo</b>, cu afluenții <b>Kasai</b> și <b>Ubangi</b>, adună apele din toată depresiunea. Pe cursul inferior, la cataractele <b>Inga</b>, se poate produce multă energie electrică. La est sunt <b>lacurile de rift</b>.' },
+    { an: 'Orașele', era: 'azi', c: base, puncte: [[15.31, -4.32, 'Kinshasa'], [27.48, -11.66, 'Lubumbashi'], [25.19, 0.52, 'Kisangani'], [23.6, -6.13, 'Mbuji-Mayi'], [29.22, -1.68, 'Goma']],
+      text: '<b>Kinshasa</b>, capitala, e cel mai mare oraș și centrul economic al țării. Cea mai mare densitate e în vest, între Kinshasa și Boma. <b>Lubumbashi</b> e orașul minelor din Shaba.' },
+  ],
+  info: (id) => INFO[id] || null,
+  provocari: [
+    { cadru: 1, q: 'Atinge fluviul care curge prin mijlocul țării.', ok: ['congo'], e: 'Fluviul Congo.' },
+    { cadru: 1, q: 'Atinge principalul afluent al fluviului Congo.', ok: ['kasai'], e: 'Kasai.' },
+    { cadru: 0, q: 'Atinge câmpia joasă acoperită de pădure ecuatorială.', ok: ['depresiunea-congo'], e: 'Depresiunea Congo.' },
+    { cadru: 0, q: 'Atinge podișul cu minele de cupru și cobalt.', ok: ['podisul-shaba'], e: 'Podișul Shaba (Katanga).' },
+    { cadru: 1, q: 'Atinge cel mai lung lac de rift de la granița de est.', ok: ['tanganyika'], e: 'Lacul Tanganyika.' },
+    { cadru: 0, q: 'Atinge munții în care se află vulcanii activi.', ok: ['muntii-mitumba'], e: 'Munții din est (cu Virunga și Ruwenzori).' },
+  ],
+});
+</script>

@@ -1,0 +1,187 @@
+slug: africa-pozitia
+titlu: "Africa: poziția geografică. Simetria latitudinală"
+eticheta: "Geografie · Unitatea 2 · Lecția 1"
+intrebare: "Pe ce continent poți străbate 8 000 de kilometri de la nord la sud și să găsești la capătul drumului un peisaj aproape la fel cu cel de la plecare?"
+intro: "Afli unde se află Africa pe Glob, ce linii imaginare o străbat, care îi sunt punctele extreme, ce ape o mărginesc și de ce geografii spun că e „simetrică”."
+durata: cam 25 de minute
+descriere: "Poziția geografică a Africii – geografie clasa a VII-a: emisfere, Ecuator, tropice, simetrie latitudinală, puncte extreme, strâmtorile Gibraltar și Bab el-Mandeb, Canalul Suez, țărmuri și insule (Madagascar)."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Conturul Africii, cu o săgeată de la nord la sud și una de la vest la est">
+  <path d="M100 165L81 169L74 166L59 155L54 144L46 138L48 135L40 132L40 128L42 129L46 128L42 128L37 122L43 110L43 98L39 95L44 81L57 63L71 55L74 42L90 27L94 30L106 31L120 24L157 21L163 23L160 37L181 43L183 47L198 52L202 50L203 44L209 40L242 50L251 46L265 48L268 56L265 64L257 54L257 56L272 81L271 85L276 89L279 104L284 107L288 119L305 133L301 137L312 142L340 135L340 142L325 168L291 200L287 209L285 216L288 220L289 233L293 236L294 255L290 262L267 277L270 297L258 304L257 316L237 337L202 345L195 342L194 331L180 307L178 289L166 269L166 259L175 238L168 216L172 215L168 214L152 191L158 187L155 186L157 170L151 166L141 169L138 163L131 159L105 167L100 165Z" fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M331 243L336 257L335 260L333 258L331 271L322 300L314 303L309 302L306 298L305 288L310 278L308 267L310 261L321 258L323 255L325 254L325 250L329 248L331 243Z" fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="3"/>
+  <g stroke="#ffd166" stroke-width="4" fill="#ffd166">
+  <path d="M190 30 V330"/><path d="M182 42 L190 26 L198 42Z M182 318 L190 334 L198 318Z"/>
+  <path d="M45 118 H330" /><path d="M58 110 L42 118 L58 126Z M318 110 L334 118 L318 126Z"/>
+  </g>
+  <text x="200" y="250" fill="#fff" font-size="18" font-weight="700">8 012 km</text>
+  <text x="244" y="100" fill="#fff" font-size="18" font-weight="700">7 400 km</text>
+  <text x="352" y="40" fill="#fff" font-size="20" font-weight="700">N</text>
+  </svg>
+desen_note:
+  "8 012 km": "Distanța de la punctul extrem nordic (Ras ben Sakka) la cel sudic (Capul Acelor)."
+  "7 400 km": "Distanța de la punctul extrem vestic (Capul Verde) la cel estic (Ras Hafun). Cele două distanțe sunt aproape egale: Africa e un bloc masiv."
+ghiceste:
+  intrebare: "Globul e împărțit de Ecuator în emisfera nordică și cea sudică, iar de meridianul 0 în emisfera estică și cea vestică. În câte dintre aceste patru emisfere se întinde uscatul Africii?"
+  variante: "a) doar în două · b) în trei · c) în toate patru"
+  raspuns: |
+    **c) În toate patru.** Ecuatorul trece aproape prin mijlocul Africii, iar meridianul 0 (Greenwich) îi taie partea de vest. Africa e singurul continent care, fără insule, se întinde în toate cele patru emisfere. Verifică pe harta din laborator.
+laborator_start: harta
+sectiuni:
+- id: emisfere
+  titlu: "Un continent în patru emisfere"
+  toc: Emisferele
+  md: |
+    [[lab harta]]
+
+    **Africa** este **al doilea continent ca mărime**, după Asia: are aproximativ **30 de milioane de km²**, cam o cincime din uscatul Terrei. Arată ca un **bloc masiv**, puțin fragmentat.
+
+    Ce linii imaginare o traversează:
+
+    :::cards
+    **Ecuatorul** trece aproape prin mijlocul continentului, așa că Africa are o parte în emisfera nordică și una în cea sudică.
+    **Tropicele** Tropicul Racului (nord) și Tropicul Capricornului (sud) trec amândouă peste Africa. Cam **75%** din uscat e între ele.
+    **Meridianul 0** (Greenwich) taie vestul Africii, deci o parte e în emisfera vestică, iar cea mai mare parte în cea estică.
+    :::
+
+    Africa este **singurul continent așezat relativ simetric față de Ecuator**. Geografii numesc asta **simetrie latitudinală**. Atenție: simetria vine din **poziția** uscatului (de o parte și de alta a Ecuatorului), nu din formă. Partea nordică e mult mai lată decât cea sudică.
+
+    De ce contează: la aceeași distanță de Ecuator, la nord și la sud, găsești aceleași **tipuri de climă**, aceleași plante și aceleași animale. Asta e cea mai importantă **consecință** a simetriei (o vei vedea în lecția despre climă).
+
+    [[mini]]
+- id: extreme
+  titlu: "Punctele extreme"
+  toc: Punctele extreme
+  md: |
+    | Punctul extrem | Unde este | Coordonata |
+    |---|---|---|
+    | **Nord**: Ras ben Sakka | Tunisia | 37°21′ lat. N |
+    | **Sud**: Capul Acelor (Agulhas) | Africa de Sud | 34°51′ lat. S |
+    | **Vest**: Capul Verde | Senegal | 17°32′ long. V |
+    | **Est**: Ras Hafun | Somalia | 51°27′ long. E |
+
+    Deși pe hartă pare alungită, Africa are distanțe aproape egale: **8 012 km** de la nord la sud și **7 400 km** de la vest la est.
+
+    :::curios Pentru curioși: Capul Bunei Speranțe
+    **Capul Bunei Speranțe** nu e punctul cel mai sudic (acela e Capul Acelor), dar a rămas cel mai cunoscut reper al sudului Africii. Navigatorul portughez **Bartolomeu Diaz** l-a atins în **1488**, iar **Vasco da Gama** l-a ocolit în 1497, pe drumul spre India. Multă vreme s-a crezut că punctul cel mai nordic e Capul Blanc; măsurătorile moderne au arătat că e Ras ben Sakka, puțin mai la vest, tot în Tunisia.
+    :::
+
+    :::rezolvat Exemplu rezolvat: pe câte grade de latitudine se întinde Africa?
+    Punctul nordic e la 37°21′ lat. N, iar cel sudic la 34°51′ lat. S.
+    - Punctele sunt în **emisfere diferite** (unul la nord, altul la sud de Ecuator), deci **aduni** latitudinile.
+    - Aduni gradele și minutele: 37° + 34° = 71°, iar 21′ + 51′ = 72′.
+    - 72′ = 1° 12′ (un grad are 60′), deci totalul este 71° + 1° 12′ = **72°12′**.
+    :::
+
+    :::randul Rândul tău: pe câte grade de longitudine?
+    Capul Verde e la 17°32′ long. V, iar Ras Hafun la 51°27′ long. E. Pe câte grade de longitudine se întinde Africa? Scrie rezultatul rotunjit la grade întregi.
+    raspuns: 69 | °
+    indiciu: Punctele sunt de o parte și de alta a meridianului 0, deci aduni. Apoi transformi minutele.
+    rezolvare: 17°32′ + 51°27′ = 68°59′, adică aproape **69°**.
+    :::
+
+    [[mini]]
+- id: tarmuri
+  titlu: "Ape, strâmtori și țărmuri"
+  toc: Țărmurile
+  md: |
+    Spre deosebire de Asia, Africa e **mărginită în întregime de ape**:
+
+    - la vest, **Oceanul Atlantic** (cu marele **Golf al Guineei**);
+    - la est, **Oceanul Indian**;
+    - la nord, **Marea Mediterană**;
+    - la nord-est, **Marea Roșie**.
+
+    :::cards
+    **Strâmtoarea Gibraltar** desparte Africa de **Europa**; are cel puțin **14 km** lățime.
+    **Strâmtoarea Bab el-Mandeb** leagă Marea Roșie de Oceanul Indian și desparte Africa de **Asia** (cel puțin 26,5 km).
+    **Canalul Suez** a tăiat, în **1869**, istmul Suez, fâșia de nisip care lega Africa de Asia. Corăbiile spre India nu mai ocolesc Africa.
+    :::
+
+    **Țărmurile** sunt **puțin crestate** (puțin sinuoase) și monotone: cele mai multe sunt **joase și nisipoase**, cu delte (Nil, Niger), lagune și păduri de **mangrove**. De aceea țărmul Africii are doar **28 000 km**, mai puțin decât al Europei (32 000 km), deși Africa e de trei ori mai mare. Câteva „articulații” mari: **Golful Guineei** și **Peninsula Somalia**, numită și **„Cornul Africii”**.
+
+    [[mini]]
+- id: insule
+  titlu: "Insulele Africii"
+  toc: Insulele
+  md: |
+    Africa e **continentul cu cele mai puține insule**, cele mai multe mici și grupate în arhipelaguri. Excepția este **Madagascar**, **a patra insulă a lumii** ca mărime (aproape 590 000 km²), la circa 400 km de coasta de sud-est, de care o desparte **Canalul Mozambic**.
+
+    După origine, insulele sunt:
+
+    :::cards
+    **Continentale** (tectonice) bucăți desprinse din continent: **Madagascar** (s-a desprins acum circa 100 de milioane de ani).
+    **Vulcanice** formate de vulcani, mai ales în Oceanul Atlantic: **Canare**, **Capul Verde**.
+    **Coraligene** (atoli) formate de corali crescuți pe vârfuri de vulcani scufundați, în apele calde, mai ales în Oceanul Indian (o parte din **Seychelles**).
+    :::
+
+    :::sortare În ce ocean sunt aceste insule?
+    cutii: Oceanul Atlantic | Oceanul Indian | nu sunt africane
+    - Insulele Canare | 1 | Arhipelag vulcanic în fața Marocului (aparține Spaniei).
+    - Capul Verde | 1 | Arhipelag vulcanic în vestul Africii, stat independent.
+    - São Tomé și Príncipe | 1 | Insule vulcanice în Golful Guineei.
+    - Madeira | 1 | Arhipelag vulcanic în Atlantic, aparține Portugaliei.
+    - Madagascar | 2 | Cea mai mare insulă africană, desprinsă din continent.
+    - Comore | 2 | Arhipelag între Madagascar și continent.
+    - Mauritius | 2 | Insulă vulcanică la est de Madagascar.
+    - Réunion | 2 | Insulă vulcanică, lângă Mauritius (aparține Franței).
+    - Seychelles | 2 | Arhipelag cu insule granitice și coraligene.
+    - Zanzibar | 2 | Insulă în fața coastei Tanzaniei.
+    - Borneo | 3 | Insulă din Asia de Sud-Est.
+    - Hainan | 3 | Insulă a Chinei.
+    - Sahalin | 3 | Insulă a Rusiei, în Oceanul Pacific.
+    :::
+
+    :::ro În România: aceeași oră ca la Cape Town
+    În sezonul rece, România folosește ora Europei de Est (**UTC+2**), la fel ca **Africa de Sud**, deși Cape Town e la peste 13 000 km de București. Motivul: cele două țări sunt aproape pe aceleași **meridiane** (longitudini), iar fusul orar depinde de longitudine, nu de latitudine. Vara, România trece la ora de vară (UTC+3), iar Africa de Sud nu.
+    :::
+
+    :::curios Pentru curioși: cel mai înalt munte din Atlantic
+    Pe insula **Tenerife** (Insulele Canare) e vulcanul **Teide**, cu 3 715 m deasupra mării. Dacă îl măsori de pe fundul oceanului, are peste 7 000 m în plus, deci e cel mai înalt munte din Oceanul Atlantic.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Africa este **al doilea continent** ca mărime (circa **30 mil. km²**), după Asia."
+- "Este traversată de **Ecuator**, de cele două **tropice** și de **meridianul 0**, deci se întinde în **toate cele patru emisfere**."
+- "Este așezată relativ simetric față de Ecuator (**simetrie latitudinală**), de aceea tipurile de **climă** se repetă la nord și la sud."
+- "Puncte extreme: **Ras ben Sakka** (N), **Capul Acelor** (S), **Capul Verde** (V), **Ras Hafun** (E)."
+- "Strâmtoarea **Gibraltar** o desparte de Europa, strâmtoarea **Bab el-Mandeb** și **Canalul Suez** de Asia."
+- "Țărmuri **puțin crestate**; puține insule, cea mai mare fiind **Madagascar** (insulă continentală)."
+greseli:
+- ["Africa e simetrică pentru că are aceeași formă la nord și la sud de Ecuator.", "Simetria e a poziției (de o parte și de alta a Ecuatorului); forma nu e simetrică, nordul e mult mai lat."]
+- ["Capul Bunei Speranțe e punctul cel mai sudic al Africii.", "Punctul cel mai sudic e Capul Acelor (Agulhas); Capul Bunei Speranțe e doar cel mai cunoscut reper."]
+- ["Africa e legată de Asia prin istmul Suez.", "Istmul a fost tăiat de Canalul Suez în 1869; azi Africa e înconjurată în întregime de ape."]
+- ["Madagascar e o insulă vulcanică.", "Madagascar e o insulă continentală, desprinsă din Africa."]
+glosar:
+- [simetrie latitudinală, "așezarea Africii aproape la fel de o parte și de alta a Ecuatorului"]
+- [emisferă, "jumătate din Glob, delimitată de Ecuator sau de meridianul 0"]
+- [punct extrem, "locul cel mai nordic, sudic, vestic sau estic al unui continent"]
+- [strâmtoare, "fâșie îngustă de apă care leagă două mări și desparte două uscaturi"]
+- [istm, "fâșie îngustă de uscat care leagă două uscaturi"]
+- [insulă continentală, "insulă desprinsă dintr-un continent"]
+- [atol, "insulă coraligenă în formă de inel, crescută pe un vulcan scufundat"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 2, Lecția 1."
+- "[Africa](https://www.britannica.com/place/Africa) (Britannica): suprafața, punctele extreme, țărmul puțin crestat."
+- "[Madagascar](https://en.wikipedia.org/wiki/Madagascar) (Wikipedia): a patra insulă a lumii, circa 587 000 km²."
+- "[Teide](https://en.wikipedia.org/wiki/Teide) (Wikipedia): 3 715 m deasupra mării, peste 7 500 m de la fundul oceanului."
+- "[Bartolomeu Dias](https://www.britannica.com/biography/Bartolomeu-Dias) (Britannica): a ocolit sudul Africii în 1488."
+- "[Time in South Africa](https://en.wikipedia.org/wiki/Time_in_South_Africa) (Wikipedia): ora Africii de Sud, UTC+2, fără oră de vară."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [africa-relieful.html, "Lecția următoare: Relieful Africii"]
+intrebari:
+- {id: "af1-m1", at: emisfere, sec: emisfere, t: mcq, q: "Ce continent este mai mare decât Africa?", o: ["Europa", "Asia", "America de Sud"], a: 1, e: "Africa este al doilea continent ca mărime, după Asia."}
+- {id: "af1-m2", at: emisfere, sec: emisfere, t: tf, q: "Simetria latitudinală a Africii înseamnă că partea de nord și cea de sud au aceeași formă.", a: false, e: "Fals: simetria e a poziției față de Ecuator; nordul e mult mai lat decât sudul."}
+- {id: "af1-m3", at: extreme, sec: extreme, t: match, q: "Potrivește punctul extrem cu direcția.", pairs: [["Ras ben Sakka", "nord"], ["Capul Acelor", "sud"], ["Capul Verde", "vest"], ["Ras Hafun", "est"]], e: "Ras ben Sakka e în Tunisia, Capul Acelor în Africa de Sud, Capul Verde în Senegal, Ras Hafun în Somalia."}
+- {id: "af1-m4", at: tarmuri, sec: tarmuri, t: mcq, q: "Ce strâmtoare desparte Africa de Europa?", o: ["Bab el-Mandeb", "Gibraltar", "Bosfor"], a: 1, e: "Strâmtoarea Gibraltar, lată de cel puțin 14 km."}
+- {id: "af1-m5", at: tarmuri, sec: tarmuri, t: tf, q: "Țărmul Africii este mai lung decât al Europei, pentru că Africa este mai mare.", a: false, e: "Fals: țărmul Africii (28 000 km) e mai scurt, pentru că e puțin crestat."}
+- {id: "af1-m6", at: insule, sec: insule, t: mcq, q: "Cum s-a format Insula Madagascar?", o: ["prin erupții vulcanice", "prin acumularea coralilor", "prin desprinderea din continent"], a: 2, e: "Madagascar e o insulă continentală, desprinsă din Africa acum circa 100 de milioane de ani."}
+- {id: "af1-1", at: final, sec: emisfere, t: mcq, q: "Care este cea mai importantă paralelă care traversează Africa?", o: ["Tropicul Racului", "Ecuatorul", "Cercul Polar de Nord", "Tropicul Capricornului"], a: 1, e: "Ecuatorul trece aproape prin mijlocul Africii; de aici simetria latitudinală."}
+- {id: "af1-2", at: final, sec: emisfere, t: tf, q: "Uscatul african (fără insule) se află în toate cele patru emisfere ale Globului.", a: true, e: "Ecuatorul și meridianul 0 trec amândouă peste Africa."}
+- {id: "af1-3", at: final, sec: emisfere, t: mcq, q: "Ce consecință are așezarea Africii de o parte și de alta a Ecuatorului?", o: ["tipurile de climă se repetă la nord și la sud", "Africa are cele mai multe insule", "Africa are țărmuri foarte crestate", "Africa nu are deșerturi"], a: 0, e: "Simetria latitudinală face ca zonele de climă și de vegetație să se succeadă aproape la fel în cele două emisfere."}
+- {id: "af1-4", at: final, sec: tarmuri, t: match, q: "Potrivește apa cu partea Africii pe care o mărginește.", pairs: [["Oceanul Atlantic", "vest"], ["Oceanul Indian", "est"], ["Marea Mediterană", "nord"], ["Marea Roșie", "nord-est"]], e: "Africa e mărginită în întregime de ape."}
+- {id: "af1-5", at: final, sec: tarmuri, t: mcq, q: "Ce desparte Africa de Asia?", o: ["Strâmtoarea Gibraltar și Marea Mediterană", "Canalul Mozambic", "Marea Roșie, Canalul Suez și Strâmtoarea Bab el-Mandeb", "Golful Guineei"], a: 2, e: "Canalul Suez (1869) a tăiat istmul care lega cele două continente; Bab el-Mandeb leagă Marea Roșie de Oceanul Indian."}
+- {id: "af1-6", at: final, sec: insule, t: tf, q: "Africa este continentul cu cele mai puține insule.", a: true, e: "Cele mai multe insule africane sunt mici și grupate în arhipelaguri; excepția e Madagascar."}
+- {id: "af1-7", at: final, sec: tarmuri, t: mcq, q: "Cum se mai numește Peninsula Somalia?", o: ["Capul Bunei Speranțe", "Cornul Africii", "Coasta de Fildeș", "Golful Guineei"], a: 1, e: "Peninsula Somalia, din estul Africii, e numită „Cornul Africii” după forma ei."}
+- {id: "af1-8", at: final, sec: extreme, t: num, q: "Punctul extrem nordic al Africii e la 37° lat. N, iar cel sudic la 35° lat. S (rotunjit). Pe câte grade de latitudine se întinde Africa?", a: 72, e: "Punctele sunt de o parte și de alta a Ecuatorului, deci aduni: 37 + 35 = 72 de grade."}

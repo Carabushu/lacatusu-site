@@ -1,0 +1,163 @@
+slug: africa-harta-politica
+titlu: "Africa: harta politică"
+eticheta: "Geografie · Unitatea 2 · Lecția 4"
+intrebare: "De ce granițele multor țări africane sunt linii perfect drepte, trase parcă cu rigla?"
+intro: "Afli cum s-a schimbat harta politică a Africii de la colonii la statele de azi, care sunt cele mai mari și cele mai mici state, ce poziții neobișnuite au unele dintre ele și în ce regiuni se grupează."
+durata: cam 25 de minute
+descriere: "Harta politică a Africii – geografie clasa a VII-a: colonizare și independență, Sudanul de Sud, cele mai mari și mai mici state, Lesotho enclavă, Egipt transcontinental, monarhii, Uniunea Africană și cele cinci regiuni."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O bucată de hartă cu granițe drepte și o riglă așezată peste ea">
+  <rect x="40" y="60" width="320" height="280" rx="10" fill="rgba(255,255,255,.15)" stroke="#fff" stroke-width="3"/>
+  <path d="M40 170 H220 V60 M220 170 V340 M220 250 H360 M120 170 L120 340" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="10 6"/>
+  <g transform="rotate(-28 210 230)"><rect x="90" y="215" width="240" height="34" rx="4" fill="#ffd166"/>
+  <path d="M110 215 v12 M130 215 v8 M150 215 v12 M170 215 v8 M190 215 v12 M210 215 v8 M230 215 v12 M250 215 v8 M270 215 v12 M290 215 v8 M310 215 v12" stroke="#5a4a12" stroke-width="2"/></g>
+  <text x="80" y="120" fill="#fff" font-size="18">colonie</text>
+  <text x="250" y="120" fill="#fff" font-size="18">colonie</text>
+  <text x="290" y="310" fill="#fff" font-size="18" text-anchor="middle">graniță</text>
+  </svg>
+desen_note:
+  "colonie": "Teritoriu stăpânit și condus de o țară străină. Până la mijlocul secolului al XX-lea, aproape toată Africa era împărțită în colonii europene."
+  "graniță": "Multe granițe au fost trasate de puterile coloniale după interesele lor, uneori drept, pe hartă, fără să țină seama de popoarele care trăiau acolo."
+ghiceste:
+  intrebare: "Africa este continentul cu cele mai multe state. Câte state independente are azi?"
+  variante: "a) 27 · b) 54 · c) 112"
+  raspuns: |
+    **b) 54 de state.** Cele mai multe și-au câștigat independența după 1945, iar cel mai nou, Sudanul de Sud, abia în 2011. Urmărește cum au apărut, an cu an, în laborator.
+laborator_start: harta
+sectiuni:
+- id: independenta
+  titlu: "De la colonii la state independente"
+  toc: Independența
+  md: |
+    [[lab harta]]
+
+    Primele state organizate din Africa au apărut pe **valea Nilului**, acum peste 5 000 de ani: din unirea Egiptului de Sus cu Egiptul de Jos s-a născut **Egiptul antic**. De-a lungul timpului, harta s-a schimbat de multe ori.
+
+    :::chain
+    - **Colonizarea:** în epoca modernă, marile puteri europene (Marea Britanie, Franța, Portugalia, Belgia, Germania, Italia, Spania) și-au împărțit aproape toată Africa în **colonii**, după interesele lor. Multe granițe au fost trase drept, pe hartă.
+    - **1945:** doar **patru** state erau independente: **Africa de Sud**, **Egipt**, **Etiopia** și **Liberia**.
+    - **Decolonizarea:** după al Doilea Război Mondial, sistemul colonial s-a prăbușit, iar majoritatea statelor și-au câștigat **independența** (17 numai în 1960, „Anul Africii”).
+    - **2011:** după un lung război civil, sudul Sudanului devine independent: **Sudanul de Sud**, cel mai nou stat al Africii și al lumii (capitala Juba).
+    :::
+
+    După independență, multe state și-au reluat **numele vechi**, de dinainte de colonizare. **Swaziland** a rămas cel mai mult cu numele din perioada colonială; în **2018** a revenit la numele original: **Eswatini**.
+
+    :::curios Pentru curioși: capitale mutate
+    Unele state și-au mutat capitala, de obicei într-un oraș mai central: **Côte d'Ivoire** la **Yamoussoukro** (1983), **Nigeria** la **Abuja** (1991), **Tanzania** la **Dodoma**. Cel mai recent, în ianuarie **2026**, **Guineea Ecuatorială** și-a mutat capitala de pe insula Bioko (Malabo) pe continent, la **Ciudad de la Paz**.
+    :::
+
+    :::randul Rândul tău: cel mai nou stat
+    Care este capitala celui mai nou stat din Africa, independent din 2011?
+    raspuns: Juba
+    indiciu: Statul este Sudanul de Sud.
+    rezolvare: **Juba**, capitala Sudanului de Sud.
+    :::
+
+    [[mini]]
+- id: diferente
+  titlu: "State foarte diferite"
+  toc: Diferențe
+  md: |
+    Azi, harta politică a Africii are **54 de state**: **3 monarhii** (**Maroc**, **Lesotho**, **Eswatini**), restul **republici**. Statele diferă mult ca poziție, întindere și populație.
+
+    :::cards
+    **Stat transcontinental** **Egiptul**: cam 6% din teritoriu (Peninsula Sinai) e în Asia.
+    **Enclavă** **Lesotho** e în întregime în interiorul altui stat, Africa de Sud.
+    **Ieșire la două oceane** **Africa de Sud**, singurul stat cu țărm și la Atlantic, și la Oceanul Indian.
+    **Fără ieșire la mare** multe state din interior (Mali, Niger, Ciad, Uganda, Zambia) depind de vecini pentru porturi.
+    :::
+
+    | Cele mai mari state | km² | Cele mai mici state | km² |
+    |---|---|---|---|
+    | **Algeria** | 2 381 741 | Gambia (cel mai mic pe continent) | 11 295 |
+    | R.D. Congo | 2 344 858 | Eswatini | 17 364 |
+    | Sudan | 1 861 484 | Djibouti | 23 200 |
+    | Libia | 1 759 540 | **Seychelles** (cel mai mic, insular) | 455 |
+
+    **Algeria** e cel mai întins stat al Africii (al 10-lea din lume), iar **Nigeria** e cel mai **populat**.
+
+    :::rezolvat Exemplu rezolvat: Algeria și România
+    România are aproximativ 238 400 km². De câte ori e mai mare Algeria (2 381 741 km²)?
+    - Împarți suprafața Algeriei la suprafața României: 2 381 741 : 238 400.
+    - Rotunjești: 2 384 000 : 238 400 = 10.
+    - Algeria e de aproximativ **10 ori** mai mare decât România.
+    :::
+
+    [[mini]]
+- id: regiuni
+  titlu: "Regiunile Africii"
+  toc: Regiunile
+  md: |
+    În **2002**, toate statele Africii s-au asociat în **Uniunea Africană** (UA), după modelul Uniunii Europene. După poziție și legături economice, statele sunt grupate în **cinci regiuni**: **Africa de Nord**, **Africa de Vest**, **Africa Centrală**, **Africa de Est** și **Africa de Sud** (Africa Australă).
+
+    :::sortare În ce regiune este statul?
+    cutii: Africa de Nord | Africa de Vest | Africa Centrală | Africa de Est | Africa de Sud
+    runda: 12
+    - Libia | 1 | Între Egipt și Tunisia, la Marea Mediterană.
+    - Egipt | 1 | Pe valea Nilului, la Mediterana și Marea Roșie.
+    - Maroc | 1 | În nord-vest, lângă Strâmtoarea Gibraltar.
+    - Mali | 2 | În interiorul Africii de Vest, pe fluviul Niger.
+    - Nigeria | 2 | Cel mai populat stat, la Golful Guineei.
+    - Senegal | 2 | Are punctul extrem vestic, Capul Verde.
+    - Camerun | 3 | La Golful Guineei, cu vulcanul Camerun.
+    - R.D. Congo | 3 | Al doilea stat ca întindere, pe fluviul Congo.
+    - Gabon | 3 | Traversat de Ecuator, la Atlantic.
+    - Kenya | 4 | Traversată de Ecuator, cu capitala Nairobi.
+    - Somalia | 4 | În Peninsula Somalia, „Cornul Africii”.
+    - Etiopia | 4 | Pe cel mai înalt podiș al Africii.
+    - Malawi | 5 | Pe malul lacului Malawi, în sud-est.
+    - Angola | 5 | La Atlantic, la sud de R.D. Congo.
+    - Zambia | 5 | Pe fluviul Zambezi.
+    :::
+
+    Câteva teritorii au un statut deosebit: **Sahara Occidentală**, fostă colonie spaniolă, e un teritoriu disputat, controlat în cea mai mare parte de Maroc; **Somaliland**, în nordul Somaliei, s-a declarat stat, dar nu e recunoscut internațional.
+
+    :::ro În România: Algeria cât zece Românii
+    **Algeria** e de aproape **10 ori** mai mare decât România, iar **Gambia** e de peste 20 de ori mai mică. Ca populație, **Nigeria** are de peste 10 ori mai mulți locuitori decât România.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Până la mijlocul secolului XX, Africa era împărțită în **colonii** ale puterilor europene; în 1945 erau doar **4** state independente."
+- "Cele mai multe state au devenit independente după **1945**; cel mai nou e **Sudanul de Sud** (2011)."
+- "Africa are **54 de state**, cele mai multe dintre continente; 3 **monarhii**: Maroc, Lesotho, Eswatini."
+- "Cel mai întins stat: **Algeria**; cel mai populat: **Nigeria**; cel mai mic: **Seychelles** (insular), Gambia (pe continent)."
+- "**Egiptul** e stat transcontinental; **Lesotho** e enclavă în Africa de Sud."
+- "Statele formează **Uniunea Africană** (2002) și se grupează în **cinci regiuni**."
+greseli:
+- ["Cele mai multe state africane au devenit independente în secolul al XIX-lea.", "Cele mai multe au devenit independente după 1945, în secolul al XX-lea."]
+- ["Cel mai întins stat al Africii este R.D. Congo.", "Algeria e cel mai întins; R.D. Congo e al doilea."]
+- ["Africa de Sud e o enclavă.", "Lesotho e enclava, aflată în interiorul Africii de Sud."]
+glosar:
+- [colonie, "teritoriu stăpânit și condus de un stat străin"]
+- [decolonizare, "procesul prin care coloniile devin state independente"]
+- [enclavă, "stat aflat în întregime în interiorul altui stat"]
+- [stat transcontinental, "stat cu teritoriu pe două continente"]
+- [monarhie, "stat condus de un rege sau o regină"]
+- [Uniunea Africană, "organizația tuturor statelor Africii, creată în 2002"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 2, Lecția 4."
+- "[South Sudan](https://www.britannica.com/place/South-Sudan) (Britannica): independent în 2011, capitala Juba."
+- "[Year of Africa](https://en.wikipedia.org/wiki/Year_of_Africa) (Wikipedia): 17 state independente în 1960."
+- "[Eswatini](https://www.britannica.com/place/Eswatini) (Britannica): numele schimbat în 2018."
+- "[Equatorial Guinea relocates capital](https://www.africanews.com/2026/01/05/equatorial-guinea-relocates-capital/) (Africanews, ianuarie 2026): capitala mutată la Ciudad de la Paz."
+- "[Abuja](https://en.wikipedia.org/wiki/Abuja) și [Yamoussoukro](https://en.wikipedia.org/wiki/Yamoussoukro) (Wikipedia): anii în care au devenit capitale."
+- "[African Union](https://au.int/en/member_states/countryprofiles2) (Uniunea Africană): statele membre și regiunile."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [africa-cadrul-natural.html, "Lecția anterioară: Recapitulare, cadrul natural"]
+- [africa-populatia.html, "Lecția următoare: Populația Africii"]
+intrebari:
+- {id: "af5-m1", at: independenta, sec: independenta, t: mcq, q: "Câte state africane erau independente în 1945?", o: ["4", "17", "54"], a: 0, e: "Africa de Sud, Egipt, Etiopia și Liberia."}
+- {id: "af5-m2", at: independenta, sec: independenta, t: tf, q: "Sudanul de Sud a devenit independent în 2011.", a: true, e: "E cel mai nou stat al Africii și al lumii."}
+- {id: "af5-m3", at: diferente, sec: diferente, t: mcq, q: "Ce stat african este o enclavă?", o: ["Eswatini", "Lesotho", "Gambia"], a: 1, e: "Lesotho e în întregime în interiorul Africii de Sud."}
+- {id: "af5-m4", at: diferente, sec: diferente, t: match, q: "Potrivește statul cu recordul.", pairs: [["Algeria", "cel mai întins"], ["Nigeria", "cel mai populat"], ["Seychelles", "cel mai mic"]], e: "Recordurile hărții politice."}
+- {id: "af5-m5", at: regiuni, sec: regiuni, t: mcq, q: "În câte regiuni sunt grupate statele Africii?", o: ["trei", "patru", "cinci"], a: 2, e: "Nord, Vest, Centrală, Est și Sud."}
+- {id: "af5-1", at: final, sec: independenta, t: mcq, q: "Majoritatea statelor africane și-au obținut independența în secolul:", o: ["XVIII", "XIX", "XX", "XXI"], a: 2, e: "După 1945, mai ales în anii 1960."}
+- {id: "af5-2", at: final, sec: diferente, t: mcq, q: "Dacă vizitezi acest stat, vei auzi oamenii vorbind despre rege:", o: ["Algeria", "Egipt", "Maroc", "Mozambic"], a: 2, e: "Marocul e o monarhie, ca Lesotho și Eswatini."}
+- {id: "af5-3", at: final, sec: diferente, t: tf, q: "Egiptul este un stat transcontinental, cu Peninsula Sinai în Asia.", a: true, e: "Cam 6% din teritoriul lui e în Asia."}
+- {id: "af5-4", at: final, sec: regiuni, t: match, q: "Potrivește statul cu regiunea Africii în care se află.", pairs: [["Camerun", "Africa Centrală"], ["Libia", "Africa de Nord"], ["Malawi", "Africa de Sud"], ["Mali", "Africa de Vest"]], e: "Gruparea după regiunile Uniunii Africane."}
+- {id: "af5-5", at: final, sec: diferente, t: mcq, q: "Care este cel mai întins stat al Africii?", o: ["R.D. Congo", "Sudan", "Algeria", "Libia"], a: 2, e: "Algeria, cu peste 2,38 milioane km²; R.D. Congo e a doua."}
+- {id: "af5-6", at: final, sec: independenta, t: fill, q: "Cel mai nou stat african este ___, iar fostul Swaziland se numește azi ___.", a: ["Sudanul de Sud", "Eswatini"], o: ["Sudanul de Sud", "Eritreea", "Eswatini", "Lesotho"], e: "Sudanul de Sud (2011); Swaziland a revenit în 2018 la numele Eswatini."}
+- {id: "af5-7", at: final, sec: diferente, t: tf, q: "Africa de Sud este singurul stat african cu ieșire atât la Oceanul Atlantic, cât și la Oceanul Indian.", a: true, e: "Țărmul ei trece de la un ocean la altul, pe la Capul Acelor."}
+- {id: "af5-8", at: final, sec: regiuni, t: num, q: "Câte state are azi Africa?", a: 54, e: "54 de state, cele mai multe dintre continente."}

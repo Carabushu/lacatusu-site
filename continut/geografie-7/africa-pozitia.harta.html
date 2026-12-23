@@ -1,0 +1,40 @@
+<div class="lab" id="lab-af-poz">
+<h3>Laborator: unde se află Africa pe Glob</h3>
+<p style="margin:0 0 6px">Mută cursorul (sau apasă ▶) și urmărește liniile importante care trec peste Africa. Atinge o țară ca să afli cum se numește.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public). Insulele foarte mici sunt desenate mai mari, ca să le poți atinge.</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+import { colorat, fisa } from '../africa.js';
+const AF = colorat('af', 'disp');
+const ec = [[[-26, 0], [60, 0], '#c1121f']], tr = [[[-26, 23.44], [60, 23.44], '#b4530a', '10 8'], [[-26, -23.44], [60, -23.44], '#b4530a', '10 8']];
+const gr = [[[0, 38.5], [0, -36], '#0b4f8a']];
+const L = a => a.map(([p, q, c, d]) => [[p, q], c, d]);
+harta(document.getElementById('lab-af-poz'), {
+  date: '../harti/africa-politica.json',
+  titlu: 'Harta Africii',
+  culori: { af: ['#d9c58b', 'uscatul african'], disp: ['#d9c58b', 'Sahara Occidentală (teritoriu disputat)', '#efe6c8'] },
+  cadre: [
+    { an: 'Africa pe hartă', era: 'azi', c: AF, text: 'Africa e un bloc de uscat masiv, cu țărmuri puțin crestate. E mărginită de <b>Oceanul Atlantic</b> (vest), <b>Oceanul Indian</b> (est), <b>Marea Mediterană</b> (nord) și <b>Marea Roșie</b> (nord-est).',
+      etichete: [[-15, 8, 'Oc. Atlantic'], [50, -3, 'Oc. Indian'], [16, 35.5, 'Marea Mediterană'], [39, 19, 'M. Roșie']] },
+    { an: 'Ecuatorul și meridianul 0', era: 'azi', c: AF, linii: L([...ec, ...gr]), text: '<b>Ecuatorul</b> (roșu) împarte Africa în două părți, nordică și sudică. <b>Meridianul 0</b> (Greenwich, albastru) trece prin vestul continentului. Deci uscatul african se află în <b>toate cele patru emisfere</b>: nordică, sudică, estică și vestică.',
+      etichete: [[-14, 1.5, 'Ecuator'], [3, 30, 'meridianul 0']] },
+    { an: 'Cele două tropice', era: 'azi', c: AF, linii: L([...ec, ...tr]), text: 'Africa e traversată și de <b>Tropicul Racului</b> (nord) și de <b>Tropicul Capricornului</b> (sud). Cam <b>75%</b> din uscatul ei e între cele două tropice, iar Ecuatorul trece aproape prin mijloc: de aici <b>simetria latitudinală</b>.',
+      etichete: [[-14, 25, 'Tropicul Racului'], [-12, -21.5, 'Tropicul Capricornului']] },
+    { an: 'Punctele extreme', era: 'azi', c: AF, puncte: [[9.75, 37.35, 'N: Ras ben Sakka'], [20.0, -34.83, 'S: Capul Acelor'], [-17.53, 14.73, 'V: Capul Verde'], [51.27, 10.43, 'E: Ras Hafun']],
+      text: 'Nord: <b>Ras ben Sakka</b> (Tunisia). Sud: <b>Capul Acelor</b> (Agulhas, Africa de Sud). Vest: <b>Capul Verde</b> (Senegal). Est: <b>Ras Hafun</b> (Somalia). De la nord la sud sunt cam 8 000 km, de la vest la est cam 7 400 km.' },
+    { an: 'Strâmtori și canal', era: 'azi', c: AF, puncte: [[-5.6, 35.95, 'Str. Gibraltar'], [43.4, 12.6, 'Str. Bab el-Mandeb'], [32.4, 30.6, 'Canalul Suez']],
+      text: '<b>Strâmtoarea Gibraltar</b> (cel puțin 14 km lățime) desparte Africa de Europa. <b>Strâmtoarea Bab el-Mandeb</b> (cel puțin 26,5 km) leagă Marea Roșie de Oceanul Indian și desparte Africa de Asia. <b>Canalul Suez</b> (1869) a tăiat istmul Suez, care lega Africa de Asia.' },
+  ],
+  info: (id) => fisa(id),
+  provocari: [
+    { cadru: 3, q: 'Atinge statul în care se află punctul extrem sudic al Africii.', ok: ['africa-de-sud'], e: 'Capul Acelor (Agulhas) e în Africa de Sud.' },
+    { cadru: 3, q: 'Atinge statul în care se află punctul extrem nordic (Ras ben Sakka).', ok: ['tunisia'], e: 'Ras ben Sakka e în Tunisia.' },
+    { cadru: 3, q: 'Atinge statul cu punctul extrem estic, Ras Hafun, în „Cornul Africii”.', ok: ['somalia'], e: 'Ras Hafun e în Somalia, în Peninsula Somalia.' },
+    { cadru: 0, q: 'Atinge cea mai mare insulă a Africii.', ok: ['madagascar'], e: 'Madagascar, a patra insulă a lumii ca mărime.' },
+    { cadru: 4, q: 'Atinge statul african care are și un teritoriu în Asia (Peninsula Sinai).', ok: ['egipt'], e: 'Egiptul este un stat transcontinental.' },
+    { cadru: 1, q: 'Atinge un stat traversat de Ecuator (linia roșie).', ok: ['gabon', 'republica-congo', 'republica-democratica-congo', 'uganda', 'kenya', 'somalia', 'sao-tome-si-principe'], e: 'Ecuatorul trece prin Gabon, Republica Congo, R.D. Congo, Uganda, Kenya și Somalia (și pe la São Tomé).' },
+  ],
+});
+</script>

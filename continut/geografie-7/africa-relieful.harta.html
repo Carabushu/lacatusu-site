@@ -1,0 +1,58 @@
+<div class="lab" id="lab-af-rel">
+<h3>Laborator: harta reliefului Africii</h3>
+<p style="margin:0 0 6px">Mută cursorul și vezi, pe rând, podișurile, munții, depresiunile, deșerturile și Marele Rift. Atinge o regiune colorată ca să afli ce este.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată; contururile regiunilor sunt aproximative (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public).</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const INFO = {
+  sahara: '<b>Podișul Sahara</b>, acoperit de cel mai mare deșert cald al lumii, Deșertul Sahara.',
+  'podisul-etiopiei': '<b>Podișul Etiopiei (Abisiniei)</b>: cel mai înalt podiș al Africii, cu 3 000–3 500 m altitudine medie.',
+  'podisul-shaba': '<b>Podișul Shaba (Katanga)</b>, în sudul R.D. Congo.',
+  'podisul-angola': '<b>Podișul Angolei</b>, în vestul Africii de Sud.',
+  'depresiunea-congo': '<b>Depresiunea Congo</b>: o regiune joasă, înconjurată de podișuri, străbătută de fluviul Congo.',
+  'muntii-atlas': '<b>Munții Atlas</b>: munți de încrețire, în nord-vestul Africii.',
+  'muntii-scorpiei': '<b>Munții Scorpiei (Drakensberg)</b>: s-au format prin mișcări pe verticală ale scoarței, în sud-est.',
+  hoggar: '<b>Munții Hoggar (Ahaggar)</b>: munte „insular” de origine vulcanică, în mijlocul Saharei.',
+  tibesti: '<b>Munții Tibesti</b>: munți vulcanici în Sahara; vârful Emi Koussi are 3 415 m, cel mai înalt din Sahara.',
+  riftul: '<b>Marele Rift African</b>: un imens șanț tectonic, cu vulcani și lacuri, de la Marea Roșie până spre fluviul Zambezi.',
+  kalahari: '<b>Deșertul Kalahari</b>, într-o depresiune din sudul Africii.',
+  namib: '<b>Deșertul Namib</b>, pe țărmul Atlanticului, uscat din cauza curentului rece al Benguelei.',
+  sahel: '<b>Sahelul</b>: fâșia semiaridă de la sudul Saharei.',
+  'peninsula-somalia': '<b>Peninsula Somalia</b>, „Cornul Africii”.',
+  uscat: 'Restul uscatului african: mai ales podișuri joase.',
+};
+const P = (...ids) => Object.fromEntries(ids.map(i => [i, i]));
+const base = {};
+['uscat', 'sahara', 'sahel', 'kalahari', 'namib', 'depresiunea-congo', 'podisul-etiopiei', 'podisul-shaba', 'podisul-angola', 'muntii-atlas', 'muntii-scorpiei', 'hoggar', 'tibesti', 'peninsula-somalia', 'riftul'].forEach(i => base[i] = 'u');
+['victoria', 'tanganyika', 'malawi', 'ciad', 'turkana', 'albert', 'kivu', 'volta-lac', 'nasser', 'kariba', 'nil', 'congo', 'niger', 'zambezi', 'orange', 'limpopo', 'senegal', 'okavango', 'volta'].forEach(i => base[i] = 'apa');
+const k = (o) => ({ ...base, ...o });
+harta(document.getElementById('lab-af-rel'), {
+  date: '../harti/africa-fizica.json',
+  titlu: 'Harta reliefului Africii',
+  culori: { u: ['#e8dcae', 'podișuri joase'], pod: ['#c99a52', 'podiș înalt'], mt: ['#7b4a22', 'munți'], dep: ['#7fb069', 'depresiune'], des: ['#f0c84a', 'deșert'], rift: ['#c1121f', 'Marele Rift'], apa: ['#6fa8dc', 'ape'] },
+  cadre: [
+    { an: 'Podișurile', era: 'azi', c: k({ sahara: 'pod', hoggar: 'pod', tibesti: 'pod', 'podisul-etiopiei': 'pod', 'podisul-shaba': 'pod', 'podisul-angola': 'pod' }),
+      text: 'Cea mai mare parte a Africii e un <b>podiș</b>. Cele mai înalte: <b>Podișul Etiopiei</b> (3 000–3 500 m). Altele: <b>Sahara</b>, <b>Shaba</b>, <b>Angolei</b>.' },
+    { an: 'Munții', era: 'azi', c: k({ 'muntii-atlas': 'mt', 'muntii-scorpiei': 'mt', hoggar: 'mt', tibesti: 'mt' }),
+      puncte: [[37.35, -3.07, 'Kilimanjaro 5 895 m'], [37.3, 0.15, 'Kenya'], [9.17, 4.2, 'Camerun'], [19.5, -33.6, 'M. Capului']],
+      text: 'Munții ocupă puțin loc. <b>Vulcanici</b>: Kilimanjaro (cel mai înalt, 5 895 m), Kenya, Camerun, Hoggar, Tibesti. <b>De încrețire</b>: Atlas și Munții Capului. <b>Din mișcări pe verticală</b>: Munții Scorpiei.' },
+    { an: 'Depresiunile', era: 'azi', c: k({ 'depresiunea-congo': 'dep', kalahari: 'dep' }), puncte: [[17, 14, 'Dep. Ciad'], [3, 16.5, 'Dep. Niger']],
+      text: 'Între podișuri sunt <b>depresiuni</b> (regiuni joase): <b>Congo</b>, <b>Ciad</b>, <b>Niger</b> și depresiunea în care se află Kalahari.' },
+    { an: 'Deșerturile', era: 'azi', c: k({ sahara: 'des', hoggar: 'des', tibesti: 'des', kalahari: 'des', namib: 'des' }),
+      text: 'Deșerturile sunt o trăsătură a Africii: <b>Sahara</b> (cel mai mare deșert cald al lumii), <b>Kalahari</b> și <b>Namib</b>.' },
+    { an: 'Marele Rift', era: 'azi', c: k({ riftul: 'rift' }), puncte: [[41.5, 12.5, 'Triunghiul Afar']],
+      text: '<b>Marele Rift African</b>: o ruptură uriașă a scoarței, de la Marea Roșie până spre Zambezi, cu vulcani și un șir de lacuri adânci.' },
+  ],
+  info: (id, i, nm) => INFO[id] || (nm ? `<b>${nm}</b>` : null),
+  provocari: [
+    { cadru: 0, q: 'Atinge cel mai înalt podiș al Africii.', ok: ['podisul-etiopiei'], e: 'Podișul Etiopiei (Abisiniei).' },
+    { cadru: 1, q: 'Atinge munții de încrețire din nord-vestul Africii.', ok: ['muntii-atlas'], e: 'Munții Atlas.' },
+    { cadru: 1, q: 'Atinge munții din sud-est formați prin mișcări pe verticală ale scoarței.', ok: ['muntii-scorpiei'], e: 'Munții Scorpiei (Drakensberg).' },
+    { cadru: 2, q: 'Atinge depresiunea străbătută de fluviul Congo.', ok: ['depresiunea-congo'], e: 'Depresiunea Congo.' },
+    { cadru: 3, q: 'Atinge deșertul de pe țărmul Atlanticului, din sud-vest.', ok: ['namib'], e: 'Deșertul Namib, uscat din cauza curentului rece al Benguelei.' },
+    { cadru: 4, q: 'Atinge Marele Rift African.', ok: ['riftul'], e: 'Riftul se vede ca un șanț lung în estul Africii.' },
+  ],
+});
+</script>

@@ -1,0 +1,144 @@
+slug: africa-populatia
+titlu: "Africa: specificul demografic"
+eticheta: "Geografie · Unitatea 2 · Lecția 5"
+intrebare: "De ce poartă tuaregii din Sahara haine lungi și turbane groase, deși acolo e foarte cald?"
+intro: "Afli câți oameni trăiesc în Africa, de ce populația ei crește atât de repede, unde trăiesc cei mai mulți africani și cât de diferite sunt popoarele, limbile și religiile lor."
+durata: cam 25 de minute
+descriere: "Populația Africii – geografie clasa a VII-a: creșterea populației, natalitate, mortalitate, bilanț natural, populație tânără, repartiția populației, berberi, tuaregi, bantu, pigmei, boșimani, limbi și religii."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un om îmbrăcat într-o haină lungă, cu turban, lângă o dună, sub un soare puternic">
+  <circle cx="320" cy="80" r="36" fill="#ffd166"/>
+  <path d="M0 330 Q100 280 200 320 T400 310 V400 H0Z" fill="rgba(255,209,102,.35)"/>
+  <path d="M170 110 Q200 90 230 110 L232 150 Q200 165 168 150Z" fill="#2f6db5"/>
+  <rect x="182" y="130" width="36" height="14" rx="4" fill="#e8c9a0"/>
+  <path d="M160 160 Q200 150 240 160 L262 340 H138Z" fill="#f1f1f1"/>
+  <text x="90" y="118" fill="#fff" font-size="18" text-anchor="middle">turban</text>
+  <text x="320" y="250" fill="#fff" font-size="18" text-anchor="middle">haină largă</text>
+  </svg>
+desen_note:
+  "turban": "Tuaregii își acoperă capul, nasul și gura cu un turban din bumbac: îi apără de soare și de nisipul purtat de vânt."
+  "haină largă": "Hainele largi, lungi și deschise la culoare reflectă soarele și lasă aerul să circule, așa că te țin mai răcoros."
+ghiceste:
+  intrebare: "În 1950, africanii erau cam 9% din oamenii lumii. Ce crezi că se va întâmpla până în 2050, după estimările ONU?"
+  variante: "a) ponderea lor va scădea sub 5% · b) va rămâne cam aceeași · c) va ajunge la circa un sfert din populația lumii"
+  raspuns: |
+    **c) Va ajunge la circa un sfert** (aproape 26%, după ONU). Africa are cea mai rapidă creștere a populației dintre continente: se nasc mulți copii, iar mortalitatea a scăzut mult. Vezi de ce în laborator.
+laborator_start: bilant
+sectiuni:
+- id: crestere
+  titlu: "O populație care crește repede"
+  toc: Creșterea
+  md: |
+    [[lab bilant]]
+
+    Până la începutul secolului XX, Africa a fost **slab populată**: multe **epidemii** și, mai ales, **comerțul cu sclavi** (secolele XVII–XVIII), când milioane de africani au fost duși cu forța în America. După **1950**, odată cu **decolonizarea**, a început o creștere foarte rapidă. Azi Africa are peste **1,5 miliarde** de locuitori (1,46 miliarde în 2023, cifra din manual) și e pe **locul 2** în lume, după Asia.
+
+    :::cards
+    **Natalitate** câți copii se nasc într-un an la 1 000 de locuitori (‰). În Africa e foarte mare.
+    **Mortalitate** câți oameni mor într-un an la 1 000 de locuitori. A scăzut mult datorită medicamentelor, vaccinurilor și apei mai curate.
+    **Bilanț natural** natalitatea minus mortalitatea. În Africa e de aproape **2,5 ori** mai mare decât media lumii.
+    :::
+
+    Pentru că se nasc mulți copii, Africa are o **pondere mare a populației tinere**: e cel mai „tânăr” continent.
+
+    :::rezolvat Exemplu rezolvat: bilanțul natural
+    În 2023, natalitatea în Africa a fost 31,7‰, iar mortalitatea 8,0‰. Cât a fost bilanțul natural?
+    - Bilanțul natural = natalitatea − mortalitatea.
+    - 31,7‰ − 8,0‰ = **23,7‰**.
+    - Adică la fiecare 1 000 de locuitori, populația a crescut într-un an cu aproape 24 de oameni (fără migrație).
+    :::
+
+    :::randul Rândul tău: Africa și Europa
+    În 2020, Africa avea 17,35% din populația lumii, iar Europa 9,52%. Cu câte procente era mai mare ponderea Africii?
+    raspuns: 7,83 | %
+    indiciu: Scade cele două procente.
+    rezolvare: 17,35 − 9,52 = **7,83** procente.
+    :::
+
+    :::ro În România: bilanț negativ
+    În România, de peste 30 de ani, **mor mai mulți oameni decât se nasc**: bilanțul natural e **negativ**, iar populația scade. În Africa e invers: bilanțul natural e mare și pozitiv.
+    :::
+
+    [[mini]]
+- id: repartitie
+  titlu: "Unde trăiesc africanii"
+  toc: Repartiția
+  md: |
+    Populația e **repartizată foarte neuniform**. Densitatea medie e de circa 50 de locuitori pe km², dar diferențele sunt uriașe:
+
+    - **foarte populate**: **valea și delta Nilului** (apă pentru irigații, pământ fertil, orașe vechi), coasta **Golfului Guineei**, regiunea Marilor Lacuri din est, sud-estul Africii de Sud;
+    - **aproape nelocuite**: **deșerturile** (Sahara, Kalahari, Namib), unde lipsește apa, și o parte din **pădurea ecuatorială**, deasă și umedă.
+
+    Cauzele: **clima** și **apa** (oamenii trăiesc unde au apă și pot cultiva), **relieful**, dar și istoria și economia.
+
+    Cei mai mulți africani trăiesc **la sate** (circa **54%** populație rurală). Cele **10 state** cu peste 40 de milioane de locuitori adună cam 45% din populație; cele mai populate sunt **Nigeria**, **Etiopia** și **Egipt**.
+
+    [[mini]]
+- id: popoare
+  titlu: "Popoare, limbi și religii"
+  toc: Diversitatea
+  md: |
+    Africa are o **diversitate umană** uriașă: peste **3 000 de grupuri etnice** și în jur de **2 000 de limbi**.
+
+    :::cards
+    **Africa de Nord** **arabii** și **berberii**, urmașii locuitorilor de dinaintea arabilor. Cei mai cunoscuți berberi sunt **tuaregii**, popor **nomad** din Sahara, care locuiesc în corturi (ușor de mutat). Poartă **haine largi**, lungi și deschise la culoare, care reflectă soarele și lasă aerul să circule, și un **turban** de bumbac care le apără fața de soare și de nisip.
+    **La sud de Sahara** o populație foarte diversă: **sudanezi**, **bantu** (în Africa Centrală și de Sud), **pigmei** în pădurile Africii Centrale, **hotentoți** și **boșimani** în sud.
+    **Pigmeii** oameni scunzi (140–150 cm), adaptați la viața în pădurea deasă; triburile aka, baka, mbuti.
+    **Boșimanii** își spun „san”; sunt unul dintre cele mai vechi popoare ale lumii și trăiesc în Kalahari.
+    :::
+
+    Cele mai vorbite limbi sunt **araba**, **franceza** și **swahili**, apoi hausa, yoruba, igbo, berbera, portugheza. Franceza, engleza și portugheza au rămas din perioada colonială. Ca religie, în nord domină **islamul**, iar la sud de Sahara majoritatea sunt **creștini**, alături de credințe tradiționale.
+
+    :::sortare Unde trăiesc aceste popoare?
+    cutii: Africa de Nord și Sahara | pădurile Africii Centrale | sudul Africii
+    - arabii | 1 | Au venit din Peninsula Arabică începând cu Evul Mediu.
+    - berberii | 1 | Urmașii locuitorilor dinaintea arabilor; trăiesc și în Munții Atlas.
+    - tuaregii | 1 | Berberi nomazi din Sahara.
+    - pigmeii aka | 2 | Trib de pigmei din pădurea ecuatorială.
+    - pigmeii baka | 2 | Trib de pigmei din pădurea ecuatorială.
+    - pigmeii mbuti | 2 | Trib de pigmei din pădurea Ituri (R.D. Congo).
+    - boșimanii (san) | 3 | Popor străvechi din zona Kalahari.
+    - hotentoții | 3 | Popor din sud-vestul Africii.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Africa are peste **1,5 miliarde** de locuitori și e pe **locul 2** în lume, după Asia; populația crește foarte repede."
+- "**Natalitatea** e mare, **mortalitatea** a scăzut mult, deci **bilanțul natural** e foarte ridicat."
+- "Africa are o pondere mare a populației **tinere**; majoritatea trăiește la **sate** (circa 54%)."
+- "Repartiție **neuniformă**: dens în valea **Nilului**, la Golful Guineei; aproape gol în **deșerturi**."
+- "Nord: **arabi** și **berberi** (tuaregi); la sud de Sahara: bantu, **pigmei**, hotentoți, **boșimani**."
+- "Mii de etnii și limbi; **islamul** domină în nord, **creștinismul** la sud de Sahara."
+greseli:
+- ["Populația Africii crește pentru că natalitatea a crescut mult după 1950.", "Natalitatea a scăzut puțin; populația crește pentru că mortalitatea a scăzut foarte mult."]
+- ["Cei mai mulți africani trăiesc în orașe.", "Majoritatea (circa 54%) trăiește la sate."]
+- ["Pigmeii trăiesc în deșert.", "Pigmeii trăiesc în pădurile ecuatoriale ale Africii Centrale; în deșert trăiesc tuaregii."]
+glosar:
+- [natalitate, "numărul de copii născuți într-un an la 1 000 de locuitori"]
+- [mortalitate, "numărul de oameni decedați într-un an la 1 000 de locuitori"]
+- [bilanț natural, "diferența dintre natalitate și mortalitate"]
+- [densitatea populației, "numărul de locuitori pe un km²"]
+- [nomad, "care se mută dintr-un loc în altul, fără o casă stabilă"]
+- [grup etnic, "grup de oameni cu aceeași origine, limbă și tradiții"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 2, Lecția 5 (date ONU, DESA, Divizia de Populație)."
+- "[As Africa's population crosses 1.5 billion](https://www.uneca.org/stories/%28blog%29-as-africa%E2%80%99s-population-crosses-1.5-billion%2C-the-demographic-window-is-opening-getting) (Comisia Economică a ONU pentru Africa, 2024): Africa a trecut de 1,5 miliarde."
+- "[5 facts about Africa's population growth](https://www.pewresearch.org/short-reads/2026/05/19/5-facts-about-africas-population-growth/) (Pew Research Center, 2026)."
+- "[Demographics of Romania](https://en.wikipedia.org/wiki/Demographics_of_Romania) (Wikipedia): bilanț natural negativ din 1992."
+- "[San people](https://www.britannica.com/topic/San) (Britannica) și [Tuareg](https://www.britannica.com/topic/Tuareg) (Britannica)."
+linkuri_subsol:
+- [africa-harta-politica.html, "Lecția anterioară: Harta politică"]
+- [africa-orasele.html, "Lecția următoare: Marile orașe"]
+intrebari:
+- {id: "af6-m1", at: crestere, sec: crestere, t: mcq, q: "Ce loc ocupă Africa în lume după numărul de locuitori?", o: ["primul", "al doilea", "al cincilea"], a: 1, e: "Locul 2, după Asia."}
+- {id: "af6-m2", at: crestere, sec: crestere, t: num, q: "Într-un an, natalitatea e 36,8‰ și mortalitatea 10,1‰. Cât e bilanțul natural, rotunjit la un număr întreg (în ‰)?", a: 27, e: "36,8 − 10,1 = 26,7‰, aproape 27‰."}
+- {id: "af6-m3", at: repartitie, sec: repartitie, t: tf, q: "Densități foarte mari ale populației se întâlnesc în lungul văii Nilului.", a: true, e: "Apa și pământul fertil au atras oamenii de mii de ani."}
+- {id: "af6-m4", at: repartitie, sec: repartitie, t: mcq, q: "Unde trăiește majoritatea africanilor?", o: ["la sate", "în orașe cu peste un milion de locuitori", "în deșert"], a: 0, e: "Circa 54% din populație e rurală."}
+- {id: "af6-m5", at: popoare, sec: popoare, t: match, q: "Potrivește poporul cu locul în care trăiește.", pairs: [["tuaregii", "Sahara"], ["pigmeii", "pădurile Africii Centrale"], ["boșimanii", "Kalahari, în sud"]], e: "Diversitatea umană a Africii."}
+- {id: "af6-1", at: final, sec: crestere, t: mcq, q: "Ce aspect demografic este specific Africii?", o: ["migrarea populației spre interiorul continentului", "repartiția uniformă a populației", "ponderea ridicată a populației vârstnice", "predominarea populației rurale"], a: 3, e: "Majoritatea africanilor trăiesc la sate; populația e tânără și repartizată neuniform."}
+- {id: "af6-2", at: final, sec: crestere, t: tf, q: "Bilanțul natural al Africii este mult mai mare decât media lumii.", a: true, e: "E de aproape 2,5 ori mai mare."}
+- {id: "af6-3", at: final, sec: popoare, t: mcq, q: "Populația berbero-arabă este predominantă în:", o: ["Africa Centrală", "Africa de Est", "Africa de Nord", "Africa de Sud"], a: 2, e: "Arabii și berberii trăiesc în Africa de Nord."}
+- {id: "af6-4", at: final, sec: popoare, t: mcq, q: "După religie, majoritatea africanilor din statele de la sud de Sahara sunt:", o: ["budiști", "creștini", "musulmani", "hinduși"], a: 1, e: "La sud de Sahara domină creștinismul; în nord, islamul."}
+- {id: "af6-5", at: final, sec: popoare, t: fill, q: "Tuaregii sunt un popor ___ din Sahara, iar grupul etnic al pigmeilor trăiește în pădurile din Africa ___.", a: ["nomad", "Centrală"], o: ["nomad", "sedentar", "Centrală", "de Nord"], e: "Tuaregii se mută cu turmele; pigmeii trăiesc în pădurea ecuatorială."}
+- {id: "af6-6", at: final, sec: repartitie, t: mcq, q: "De ce sunt aproape nelocuite deșerturile Africii?", o: ["din cauza frigului", "pentru că lipsește apa", "pentru că sunt prea înalte", "pentru că plouă tot timpul"], a: 1, e: "Fără apă nu se poate cultiva și trăi; oamenii se adună în oaze și pe văile râurilor."}
+- {id: "af6-7", at: final, sec: crestere, t: tf, q: "Populația Africii a crescut repede după 1950 mai ales pentru că a scăzut mortalitatea.", a: true, e: "Mortalitatea a scăzut de la 26,6‰ la 8‰, iar natalitatea a rămas mare."}

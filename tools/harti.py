@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Hărțile din laboratoarele de istorie (invata-altfel/harti/*.json).
+"""Hărțile din laboratoarele de istorie și geografie (invata-altfel/harti/*.json).
 
 Nu rulează la fiecare build: se rulează o singură dată, când se schimbă o hartă.
     pip install shapely
@@ -30,6 +30,10 @@ SURSE = {
     'rauri': NE + 'ne_10m_rivers_lake_centerlines.geojson',
     'w1930': HB + 'world_1930.geojson',
     'w1938': HB + 'world_1938.geojson',
+    'regiuni': NE + 'ne_50m_geography_regions_polys.geojson',
+    'regiuni10': NE + 'ne_10m_geography_regions_polys.geojson',
+    'lacuri': NE + 'ne_50m_lakes.geojson',
+    'rauri50': NE + 'ne_50m_rivers_lake_centerlines.geojson',
 }
 
 
@@ -323,9 +327,173 @@ def harta_ue():
     H.scrie()
 
 
+# ---------------- Africa (geografie, clasa a VII-a) ----------------
+# Nume, capitală și regiunea Uniunii Africane (N, V, C, E, S) pentru fiecare stat.
+AFRICA = {
+    'DZA': ('Algeria', 'N'), 'EGY': ('Egipt', 'N'), 'LBY': ('Libia', 'N'), 'MAR': ('Maroc', 'N'), 'TUN': ('Tunisia', 'N'),
+    'MRT': ('Mauritania', 'N'),
+    'BEN': ('Benin', 'V'), 'BFA': ('Burkina Faso', 'V'), 'CPV': ('Capul Verde', 'V'), 'CIV': ("Côte d'Ivoire", 'V'),
+    'GMB': ('Gambia', 'V'), 'GHA': ('Ghana', 'V'), 'GIN': ('Guineea', 'V'), 'GNB': ('Guineea-Bissau', 'V'),
+    'LBR': ('Liberia', 'V'), 'MLI': ('Mali', 'V'), 'NER': ('Niger', 'V'), 'NGA': ('Nigeria', 'V'), 'SEN': ('Senegal', 'V'),
+    'SLE': ('Sierra Leone', 'V'), 'TGO': ('Togo', 'V'),
+    'BDI': ('Burundi', 'C'), 'CMR': ('Camerun', 'C'), 'CAF': ('Republica Centrafricană', 'C'), 'TCD': ('Ciad', 'C'),
+    'COG': ('Republica Congo', 'C'), 'COD': ('Republica Democratică Congo', 'C'), 'GNQ': ('Guineea Ecuatorială', 'C'),
+    'GAB': ('Gabon', 'C'), 'STP': ('São Tomé și Príncipe', 'C'),
+    'COM': ('Comore', 'E'), 'DJI': ('Djibouti', 'E'), 'ERI': ('Eritreea', 'E'), 'ETH': ('Etiopia', 'E'), 'KEN': ('Kenya', 'E'),
+    'MDG': ('Madagascar', 'E'), 'MUS': ('Mauritius', 'E'), 'RWA': ('Rwanda', 'E'), 'SYC': ('Seychelles', 'E'),
+    'SOM': ('Somalia', 'E'), 'SDS': ('Sudanul de Sud', 'E'), 'SDN': ('Sudan', 'E'), 'TZA': ('Tanzania', 'E'), 'UGA': ('Uganda', 'E'),
+    'AGO': ('Angola', 'S'), 'BWA': ('Botswana', 'S'), 'SWZ': ('Eswatini', 'S'), 'LSO': ('Lesotho', 'S'), 'MWI': ('Malawi', 'S'),
+    'MOZ': ('Mozambic', 'S'), 'NAM': ('Namibia', 'S'), 'ZAF': ('Africa de Sud', 'S'), 'ZMB': ('Zambia', 'S'),
+    'ZWE': ('Zimbabwe', 'S'),
+}
+INSULE_MICI = ('CPV', 'STP', 'COM', 'MUS', 'SYC')
+
+
+def id_af(nume):
+    import unicodedata
+    t = unicodedata.normalize('NFKD', slug(nume).replace("'", ''))
+    return ''.join(c for c in t if not unicodedata.combining(c))
+
+
+def stat_african(a3):
+    geo = ne(a3, 'SOL') if a3 == 'SOM' else ne(a3)
+    if a3 in INSULE_MICI:  # insulele mici se măresc, ca să se poată atinge
+        geo = unary_union([geo, geo.convex_hull.buffer(0.45)])
+    return geo
+
+
+def africa_uscat():
+    return unary_union([stat_african(a3) for a3, v in AFRICA.items() if v] + [ne('SAH')])
+
+
+def regiune(nume):
+    r = [g(f) for f in F('regiuni') if f['properties']['NAME'] == nume]
+    r = r or [g(f) for f in F('regiuni10') if f['properties']['NAME'] == nume]
+    assert r, nume
+    return unary_union(r)
+
+
+def lac(nume):
+    r = [g(f) for f in F('lacuri') if f['properties'].get('name') == nume]
+    assert r, nume
+    return unary_union(r)
+
+
+def rau(*nume, gros=0.3):
+    r = [shape(f['geometry']) for f in F('rauri50') if f['properties'].get('name') in nume]
+    assert r, nume
+    return unary_union(r).buffer(gros, quad_segs=2)
+
+
+def context(H):
+    """Uscatul din jur (Europa, Asia), doar ca să se vadă strâmtorile."""
+    eu = ('ESP', 'PRT', 'FRA', 'ITA', 'GRC', 'TUR', 'CYP', 'CYN', 'MLT', 'ALB', 'MKD', 'BGR', 'MNE', 'BIH', 'HRV', 'SVN', 'CHE', 'AUT')
+    asia = ('SAU', 'YEM', 'OMN', 'ARE', 'QAT', 'ISR', 'PSX', 'JOR', 'LBN', 'SYR', 'IRQ', 'KWT', 'IRN', 'BHR')
+    H.piesa('europa', 'Europa (nu face parte din Africa)', ne(*eu))
+    H.piesa('asia', 'Asia (nu face parte din Africa)', ne(*asia))
+
+
+def harta_africa_politica():
+    H = Harta('africa-politica', (-26, 60), (-36, 38.5), 0, w=600, tol=0.04)
+    context(H)
+    for a3, v in AFRICA.items():
+        if v: H.piesa(id_af(v[0]), v[0], stat_african(a3))
+    H.piesa('sahara-occidentala', 'Sahara Occidentală (teritoriu disputat)', ne('SAH'))
+    st = [[i] for i in H.p if i not in ('europa', 'asia')]
+    H.era('azi', st)
+    H.scrie()
+
+
+def harta_africa_fizica():
+    H = Harta('africa-fizica', (-26, 60), (-36, 38.5), 0, w=600, tol=0.04)
+    context(H)
+    H.piesa('uscat', 'Africa', africa_uscat())
+    reg = [('sahara', 'Deșertul Sahara', 'SAHARA'), ('sahel', 'Sahelul', 'SAHEL'),
+           ('kalahari', 'Deșertul Kalahari', 'KALAHARI DESERT'), ('namib', 'Deșertul Namib', 'NAMIB DESERT'),
+           ('depresiunea-congo', 'Depresiunea Congo', 'CONGO BASIN'), ('podisul-etiopiei', 'Podișul Etiopiei (Abisiniei)', 'ETHIOPIAN HIGHLANDS'),
+           ('podisul-shaba', 'Podișul Shaba (Katanga)', 'KATANGA PLATEAU'), ('podisul-angola', 'Podișul Angolei (Bié)', 'Bié Plateau'),
+           ('muntii-atlas', 'Munții Atlas', 'ATLAS MOUNTAINS'), ('muntii-scorpiei', 'Munții Scorpiei (Drakensberg)', 'DRAKENSBERG'),
+           ('hoggar', 'Munții Hoggar (Ahaggar)', 'AHAGGAR MTS.'), ('tibesti', 'Munții Tibesti', 'TIBESTI MTS.'),
+           ('peninsula-somalia', 'Peninsula Somalia („Cornul Africii”)', 'SOMALI PENINSULA')]
+    for i, nume, ne_n in reg:
+        H.piesa(i, nume, regiune(ne_n))
+    H.piesa('riftul', 'Marele Rift African', regiune('GREAT RIFT VALLEY'))
+    for i, nume, ne_n in [('victoria', 'Lacul Victoria', 'Lake Victoria'), ('tanganyika', 'Lacul Tanganyika', 'Lake Tanganyika'),
+                          ('malawi', 'Lacul Malawi', 'Lake Malawi'), ('ciad', 'Lacul Ciad', 'Lake Chad'), ('turkana', 'Lacul Turkana', 'Lake Turkana'),
+                          ('albert', 'Lacul Albert', 'Lake Albert'), ('kivu', 'Lacul Kivu', 'Lake Kivu'), ('volta-lac', 'Lacul Volta (de acumulare)', 'Lake Volta'),
+                          ('nasser', 'Lacul Nasser (de acumulare)', 'Lake Nasser'), ('kariba', 'Lacul Kariba (de acumulare)', 'Lake Kariba')]:
+        H.piesa(i, nume, lac(ne_n).buffer(0.12))
+    for i, nume, ns in [('nil', 'Fluviul Nil', ('Nile', 'Victoria Nile', 'Albert Nile', 'Bahr el Jebel', 'El Bahr el Abyad', 'Rosetta Branch', 'Damietta Branch')),
+                        ('congo', 'Fluviul Congo', ('Congo', 'Lualaba')), ('niger', 'Fluviul Niger', ('Niger',)),
+                        ('zambezi', 'Fluviul Zambezi', ('Zambezi',)), ('orange', 'Fluviul Orange', ('Orange',)),
+                        ('limpopo', 'Fluviul Limpopo', ('Limpopo',)), ('senegal', 'Fluviul Senegal', ('Sénégal', 'Bafing')),
+                        ('okavango', 'Râul Okavango', ('Okavango', 'Cubango')), ('volta', 'Fluviul Volta', ('Volta', 'Mouhoun'))]:
+        H.piesa(i, nume, rau(*ns).intersection(africa_uscat().buffer(0.2)))
+    H.era('azi', [])
+    H.scrie()
+
+
+def harta_tara(nume, a3, lon, lat, extra):
+    """Hartă mărită a unui stat (studiile de caz): statul, vecinii, apoi piesele din `extra`."""
+    H = Harta(nume, lon, lat, (lat[0] + lat[1]) / 2, w=600, tol=0.02)
+    tinta = stat_african(a3)
+    H.piesa('tara', AFRICA[a3][0], tinta)
+    zona = box(lon[0], lat[0], lon[1], lat[1])
+    for b3, v in AFRICA.items():
+        if v and b3 != a3 and stat_african(b3).intersects(zona):
+            H.piesa(id_af(v[0]), v[0], stat_african(b3))
+    if ne('SAH').intersects(zona): H.piesa('sahara-occidentala', 'Sahara Occidentală', ne('SAH'))
+    for i, n, geo in extra(tinta):
+        H.piesa(i, n, geo)
+    H.era('azi', [[i] for i in H.p if i in ('tara',) or i in [id_af(v[0]) for v in AFRICA.values() if v]])
+    H.scrie()
+
+
+def harta_egipt():
+    def extra(t):
+        nil = linemerge(unary_union([shape(f['geometry']) for f in F('rauri50') if f['properties'].get('name') == 'Nile']))
+        ls = max(nil.geoms, key=lambda x: x.length) if hasattr(nil, 'geoms') else nil
+        pts = sorted(ls.coords, key=lambda c: c[1])
+        pts = [c for c in pts if c[1] < 30.1] + [(31.25, 30.15), (31.1, 33)]
+        vest = Polygon([(20, 20)] + [(c[0], c[1]) for c in pts] + [(20, 33)]).buffer(0)
+        sinai = t.intersection(Polygon([(32.33, 31.35), (35.0, 31.6), (35.0, 27.6), (34.25, 27.7), (32.55, 29.95), (32.3, 30.6)]))
+        return [('sinai', 'Peninsula Sinai (Asia)', sinai),
+                ('desertul-libiei', 'Deșertul Libiei (de Vest)', t.intersection(vest).difference(box(0, 29.9, 40, 40))),
+                ('desertul-arabic', 'Deșertul de Est (Arabic)', t.difference(vest).difference(sinai.buffer(0.05)).difference(box(0, 29.9, 40, 40)).difference(box(0, 0, 40, 22.6))),
+                ('desertul-nubiei', 'Deșertul Nubiei', t.difference(vest).intersection(box(0, 0, 40, 22.6)).union(regiune('NUBIAN DESERT').intersection(box(30, 19, 40, 23)))),
+                ('delta-nilului', 'Delta Nilului', regiune('Nile Delta')),
+                ('nasser', 'Lacul Nasser', lac('Lake Nasser').buffer(0.06)),
+                ('nil', 'Fluviul Nil', rau('Nile', 'Rosetta Branch', 'Damietta Branch', gros=0.13)),
+                ('canalul-suez', 'Canalul Suez', rau('Suez Canal', gros=0.1))]
+    harta_tara('egipt', 'EGY', (23.5, 37.5), (21.0, 32.2), extra)
+
+
+def harta_congo():
+    def extra(t):
+        return [('depresiunea-congo', 'Depresiunea Congo', regiune('CONGO BASIN').intersection(t)),
+                ('podisul-shaba', 'Podișul Shaba (Katanga)', regiune('KATANGA PLATEAU').intersection(t)),
+                ('muntii-mitumba', 'Munții Mitumba', regiune('MITUMBA MTS.').intersection(t)),
+                ('tanganyika', 'Lacul Tanganyika', lac('Lake Tanganyika').buffer(0.05)),
+                ('kivu', 'Lacul Kivu', lac('Lake Kivu').buffer(0.05)), ('albert', 'Lacul Albert', lac('Lake Albert').buffer(0.05)),
+                ('edward', 'Lacul Edward', lac('Lake Edward').buffer(0.05)),
+                ('congo', 'Fluviul Congo', rau('Congo', 'Lualaba', gros=0.14)), ('kasai', 'Râul Kasai', rau('Kasai', gros=0.11)),
+                ('ubangi', 'Râul Ubangi', rau('Ubangi', gros=0.11))]
+    harta_tara('rd-congo', 'COD', (11.0, 32.0), (-14.0, 6.0), extra)
+
+
+def harta_africa_de_sud():
+    def extra(t):
+        return [('muntii-scorpiei', 'Munții Scorpiei (Drakensberg)', regiune('DRAKENSBERG').intersection(t).difference(ne('LSO').buffer(0.03))),
+                ('kalahari', 'Deșertul Kalahari', regiune('KALAHARI DESERT').intersection(box(16, -29, 29, -17))),
+                ('karoo', 'Podișul Karoo', unary_union([regiune('Great Karroo'), regiune('Northern Karroo')]).intersection(t)),
+                ('orange', 'Fluviul Orange', rau('Orange', gros=0.11)), ('vaal', 'Râul Vaal', rau('Vaal', gros=0.09)),
+                ('limpopo', 'Fluviul Limpopo', rau('Limpopo', gros=0.11))]
+    harta_tara('africa-de-sud', 'ZAF', (15.5, 33.5), (-35.2, -21.8), extra)
+
+
 if __name__ == '__main__':
-    harta_1933_1939()
-    harta_regimuri()
-    harta_razboi()
-    harta_razboiul_rece()
-    harta_ue()
+    toate = {'1933': harta_1933_1939, 'regimuri': harta_regimuri, 'razboi': harta_razboi, 'rece': harta_razboiul_rece,
+             'ue': harta_ue, 'africa': lambda: (harta_africa_politica(), harta_africa_fizica()),
+             'egipt': harta_egipt, 'congo': harta_congo, 'sud': harta_africa_de_sud}
+    for k in (sys.argv[1:] or toate):
+        toate[k]()

@@ -12,6 +12,7 @@
 //               sageti: [[lon1, lat1, lon2, lat2]], puncte: [[lon, lat, 'Stalingrad']], etichete: [[lon, lat, 'Germania']] }],
 //     info: (id, cadru) => 'html' | null,                // ce afli când atingi o piesă (Explorează)
 //     provocari: [{ cadru: 3, q: 'Atinge ...', ok: ['austria'], e: 'explicație' }],
+//     titlu: 'Harta Africii',                            // opțional: începutul textului citit de cititoarele de ecran (implicit „Harta Europei”)
 //   });
 //   </script>
 //
@@ -117,7 +118,7 @@ export async function harta(lab, cfg) {
       const [x, y] = xy(a, b);
       const tx = el('text', { x, y, 'font-size': fs(13), 'text-anchor': 'middle', class: 'h-halo', fill: '#333' }, G.et); tx.textContent = t;
     });
-    svg.setAttribute('aria-label', `Harta Europei, ${C.an}. ${(C.text || '').replace(/<[^>]+>/g, '')}`);
+    svg.setAttribute('aria-label', `${cfg.titlu || 'Harta Europei'}, ${C.an}. ${(C.text || '').replace(/<[^>]+>/g, '')}`);
   }
 
   function stop() { clearInterval(timer); timer = null; bPlay.textContent = '▶ Pornește'; }

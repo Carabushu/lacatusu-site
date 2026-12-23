@@ -1,0 +1,57 @@
+<div class="lab" id="lab-af-ape">
+<h3>Laborator: fluviile și lacurile Africii</h3>
+<p style="margin:0 0 6px">Mută cursorul: fluviile spre Mediterana, spre Atlantic, spre Oceanul Indian, apoi lacurile. Atinge un fluviu sau un lac.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată, râurile sunt desenate mai groase (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public). Lungimile: Africa's River Basin Organisation, citate de manual.</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const INFO = {
+  nil: '<b>Nilul</b> (6 650 km): cel mai lung fluviu al Africii și al lumii; curge de la sud spre nord și se varsă în Marea Mediterană printr-o deltă.',
+  congo: '<b>Congo</b> (4 700 km): cel mai mare bazin hidrografic și cel mai mult apă din Africa; traversează de două ori Ecuatorul; se varsă în Atlantic.',
+  niger: '<b>Nigerul</b> (4 200 km): izvorăște la 240 km de Atlantic, o ia spre Sahara, face o deltă interioară, apoi se varsă în Golful Guineei printr-o deltă uriașă.',
+  zambezi: '<b>Zambezi</b> (2 650 km): are Cascada Victoria; se varsă în Oceanul Indian.',
+  orange: '<b>Orange</b> (2 300 km): se varsă în Atlantic, în sud.',
+  limpopo: '<b>Limpopo</b> (1 750 km): se varsă în Oceanul Indian.',
+  senegal: '<b>Senegal</b> (1 800 km): se varsă în Atlantic.',
+  volta: '<b>Volta</b> (1 610 km): se varsă în Golful Guineei; pe el e lacul de acumulare Volta.',
+  okavango: '<b>Okavango</b> (1 100 km): nu ajunge la mare; se pierde în Delta Okavango, cea mai mare deltă interioară de pe Glob, la marginea Deșertului Kalahari.',
+  victoria: '<b>Lacul Victoria</b>: cel mai întins lac al Africii (68 800 km²).',
+  tanganyika: '<b>Lacul Tanganyika</b>: cel mai adânc (1 470 m) și cel mai vechi lac al Africii, lac tectonic în Marele Rift.',
+  malawi: '<b>Lacul Malawi</b>: lac tectonic adânc (706 m), în Marele Rift.',
+  ciad: '<b>Lacul Ciad</b>: într-o regiune endoreică; s-a micșorat foarte mult în ultimele decenii.',
+  nasser: '<b>Lacul Nasser</b>: lac de acumulare pe Nil, în spatele barajului de la Assuan.',
+  kariba: '<b>Lacul Kariba</b>: lac de acumulare pe Zambezi.',
+  'volta-lac': '<b>Lacul Volta</b>: lac de acumulare pe fluviul Volta.',
+  turkana: '<b>Lacul Turkana</b>: lac sărat în Marele Rift.', albert: '<b>Lacul Albert</b>: lac tectonic în Marele Rift.', kivu: '<b>Lacul Kivu</b>: lac tectonic adânc (480 m).',
+};
+const LAC = ['victoria', 'tanganyika', 'malawi', 'ciad', 'turkana', 'albert', 'kivu', 'volta-lac', 'nasser', 'kariba'];
+const RAU = ['nil', 'congo', 'niger', 'zambezi', 'orange', 'limpopo', 'senegal', 'okavango', 'volta'];
+const base = { uscat: 'u' };
+['sahara', 'sahel', 'kalahari', 'namib', 'depresiunea-congo', 'podisul-etiopiei', 'podisul-shaba', 'podisul-angola', 'muntii-atlas', 'muntii-scorpiei', 'hoggar', 'tibesti', 'peninsula-somalia', 'riftul'].forEach(i => base[i] = 'u');
+[...LAC, ...RAU].forEach(i => base[i] = 'apa');
+const k = o => ({ ...base, ...o });
+const S = (ids, cheie) => Object.fromEntries(ids.map(i => [i, cheie]));
+harta(document.getElementById('lab-af-ape'), {
+  date: '../harti/africa-fizica.json',
+  titlu: 'Harta apelor Africii',
+  culori: { u: ['#e8dcae', 'uscat'], apa: ['#9cc3e6', 'alte ape'], med: ['#c1121f', 'spre Marea Mediterană'], atl: ['#0b4f8a', 'spre Oceanul Atlantic'], ind: ['#7b2d91', 'spre Oceanul Indian'], int: ['#b4530a', 'fără ieșire la mare'], tec: ['#1565c0', 'lac tectonic'], ant: ['#2e7d32', 'lac de acumulare'] },
+  cadre: [
+    { an: 'Spre Marea Mediterană', era: 'azi', c: k(S(['nil'], 'med')), text: 'Un singur fluviu mare: <b>Nilul</b>, cel mai lung din Africa (6 650 km). Curge de la sud spre nord.' },
+    { an: 'Spre Oceanul Atlantic', era: 'azi', c: k(S(['congo', 'niger', 'senegal', 'volta', 'orange'], 'atl')), text: '<b>Congo</b>, <b>Niger</b>, <b>Senegal</b>, <b>Volta</b>, <b>Orange</b>. Congo are cel mai mare bazin și cel mai mare debit din Africa.' },
+    { an: 'Spre Oceanul Indian', era: 'azi', c: k(S(['zambezi', 'limpopo'], 'ind')), puncte: [[25.86, -17.92, 'Cascada Victoria']], text: '<b>Zambezi</b> (cu <b>Cascada Victoria</b>) și <b>Limpopo</b>. Spre Marea Roșie curg doar râuri scurte și temporare.' },
+    { an: 'Fără ieșire la mare', era: 'azi', c: k({ okavango: 'int', ciad: 'int' }), text: 'În regiunile <b>endoreice</b>, apele nu ajung la ocean: <b>Okavango</b> se pierde în mlaștinile din Kalahari, iar râurile din jurul lacului <b>Ciad</b> se varsă în lac.' },
+    { an: 'Lacurile', era: 'azi', c: k({ ...S(['victoria', 'tanganyika', 'malawi', 'turkana', 'albert', 'kivu'], 'tec'), ...S(['nasser', 'kariba', 'volta-lac'], 'ant') }), text: 'Lacurile naturale sunt mai ales <b>tectonice</b>, în lungul Marelui Rift (Tanganyika, Malawi, Albert, Kivu). Pe fluvii s-au construit <b>lacuri de acumulare</b>: Nasser, Volta, Kariba.' },
+  ],
+  info: (id, i, nm) => INFO[id] || (id === 'uscat' || base[id] === 'u' ? null : null),
+  start: 'Atinge un fluviu sau un lac.',
+  provocari: [
+    { cadru: 0, q: 'Atinge cel mai lung fluviu al Africii.', ok: ['nil'], e: 'Nilul, 6 650 km.' },
+    { cadru: 1, q: 'Atinge fluviul cu cel mai mare bazin hidrografic, care traversează de două ori Ecuatorul.', ok: ['congo'], e: 'Fluviul Congo.' },
+    { cadru: 2, q: 'Atinge fluviul pe care se află Cascada Victoria.', ok: ['zambezi'], e: 'Zambezi.' },
+    { cadru: 3, q: 'Atinge râul care formează cea mai mare deltă interioară de pe Glob.', ok: ['okavango'], e: 'Okavango, în nord-vestul Kalahari.' },
+    { cadru: 4, q: 'Atinge cel mai adânc și cel mai vechi lac al Africii.', ok: ['tanganyika'], e: 'Tanganyika, 1 470 m.' },
+    { cadru: 4, q: 'Atinge cel mai întins lac al Africii.', ok: ['victoria'], e: 'Lacul Victoria, 68 800 km².' },
+  ],
+});
+</script>

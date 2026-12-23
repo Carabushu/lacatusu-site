@@ -1,0 +1,38 @@
+<div class="lab" id="lab-af-oras">
+<h3>Laborator: marile orașe ale Africii</h3>
+<p style="margin:0 0 6px">Mută cursorul: cele mai mari orașe, alte orașe de milioane, apoi regiunile urbane uriașe în formare. În „Provocare” atinge țara în care se află orașul.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public). Populațiile: ONU, World Urbanization Prospects 2025.</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+import { colorat, fisa } from '../africa.js';
+const AF = colorat('af', 'disp');
+const X = (o) => ({ ...AF, ...o });
+harta(document.getElementById('lab-af-oras'), {
+  date: '../harti/africa-politica.json',
+  titlu: 'Harta marilor orașe ale Africii',
+  culori: { af: ['#e3d8b8', 'state'], disp: ['#e3d8b8', 'Sahara Occidentală (disputată)', '#efe6c8'], tara: ['#e09f3e', 'țara orașului'] },
+  cadre: [
+    { an: 'Cele mai mari orașe', era: 'azi', c: X({ egipt: 'tara', nigeria: 'tara', 'republica-democratica-congo': 'tara', angola: 'tara' }),
+      puncte: [[31.24, 30.04, 'Cairo'], [3.38, 6.52, 'Lagos'], [15.31, -4.32, 'Kinshasa'], [13.23, -8.84, 'Luanda']],
+      text: '<b>Cairo</b> (Egipt) e cel mai mare oraș al Africii și al lumii arabe. <b>Lagos</b> (Nigeria) și <b>Kinshasa</b> (R.D. Congo) au și ele peste 10 milioane de locuitori, iar după datele ONU din 2025 și <b>Luanda</b> (Angola).' },
+    { an: 'Alte orașe de milioane', era: 'azi', c: AF,
+      puncte: [[39.28, -6.79, 'Dar es Salaam'], [28.05, -26.2, 'Johannesburg'], [32.53, 15.5, 'Khartoum'], [-4.01, 5.32, 'Abidjan'], [38.75, 9.03, 'Addis Abeba'], [36.82, -1.29, 'Nairobi'], [29.92, 31.2, 'Alexandria']],
+      text: 'Orașe cu peste 5 milioane de locuitori: <b>Dar es Salaam</b> (centrul economic al Tanzaniei), <b>Johannesburg</b>, <b>Khartoum</b>, <b>Abidjan</b>, <b>Addis Abeba</b> (capitală la 2 355 m altitudine), <b>Nairobi</b> („capitala safari”), <b>Alexandria</b>.' },
+    { an: 'Megalopolisuri în formare', era: 'azi', c: X({ egipt: 'tara', 'cote-divoire': 'tara', ghana: 'tara', togo: 'tara', benin: 'tara', nigeria: 'tara' }),
+      linii: [[[[-4.01, 5.32], [0.19, 5.6], [1.22, 6.13], [2.42, 6.37], [3.38, 6.52]], '#c1121f']],
+      puncte: [[-4.01, 5.32, 'Abidjan'], [3.38, 6.52, 'Lagos'], [31.24, 30.04, 'Delta Nilului']],
+      text: 'Două regiuni urbane uriașe: <b>Delta Nilului</b> (Cairo, Alexandria) și coridorul de pe țărmul Golfului Guineei, lung de aproape 1 000 km, de la <b>Abidjan</b> la <b>Lagos</b>, unde orașele cresc cel mai repede din lume.' },
+  ],
+  info: (id) => fisa(id),
+  provocari: [
+    { cadru: 0, q: 'Atinge țara în care se află Cairo, cel mai mare oraș al Africii.', ok: ['egipt'], e: 'Egipt.' },
+    { cadru: 0, q: 'Atinge țara în care se află Lagos.', ok: ['nigeria'], e: 'Nigeria; Lagos e cel mai mare oraș al celei mai populate țări africane.' },
+    { cadru: 0, q: 'Atinge țara a cărei capitală, Kinshasa, e pe malul stâng al fluviului Congo.', ok: ['republica-democratica-congo'], e: 'R.D. Congo.' },
+    { cadru: 1, q: 'Atinge țara cu „capitala safari”, Nairobi.', ok: ['kenya'], e: 'Kenya.' },
+    { cadru: 1, q: 'Atinge țara a cărei capitală, Addis Abeba, e la peste 2 000 m altitudine.', ok: ['etiopia'], e: 'Etiopia, cel mai vechi stat suveran al Africii.' },
+    { cadru: 1, q: 'Atinge țara al cărei centru economic e Dar es Salaam.', ok: ['tanzania'], e: 'Tanzania; capitala e Dodoma.' },
+  ],
+});
+</script>

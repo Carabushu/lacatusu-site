@@ -1,0 +1,199 @@
+slug: africa-ape-clima
+titlu: "Africa: hidrografia, clima și biogeografia"
+eticheta: "Geografie · Unitatea 2 · Lecția 3"
+intrebare: "Cum poate cel mai lung fluviu al lumii să străbată cel mai mare deșert cald fără să sece?"
+intro: "Afli ce fluvii și lacuri are Africa, de ce unele râuri nu ajung niciodată la mare, ce tipuri de climă are continentul și ce plante și animale trăiesc în fiecare zonă."
+durata: cam 30 de minute
+descriere: "Hidrografia, clima și biogeografia Africii – geografie clasa a VII-a: Nil, Congo, Niger, Zambezi, lacuri tectonice, ueduri, șoturi, regiuni endoreice, tipurile de climă, savana, pădurea ecuatorială, deșertul."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un fluviu care curge printr-un deșert cu dune, cu o fâșie verde pe maluri">
+  <path d="M0 260 Q60 220 120 250 T240 245 T400 250 V400 H0Z" fill="rgba(255,209,102,.35)"/>
+  <path d="M0 200 Q80 170 150 205 T300 195 T400 200" fill="none" stroke="rgba(255,209,102,.6)" stroke-width="3"/>
+  <path d="M170 0 C150 90 240 140 200 220 C170 290 230 340 210 400" fill="none" stroke="#2e7d32" stroke-width="44" opacity=".8"/>
+  <path d="M170 0 C150 90 240 140 200 220 C170 290 230 340 210 400" fill="none" stroke="#8ecae6" stroke-width="14"/>
+  <circle cx="330" cy="70" r="34" fill="#ffd166"/>
+  <text x="52" y="330" fill="#fff" font-size="18">deșert</text>
+  <text x="250" y="120" fill="#fff" font-size="18">fluviu</text>
+  </svg>
+desen_note:
+  "deșert": "Regiune foarte uscată, unde plouă mai puțin de 150 mm pe an. Sahara e cel mai mare deșert cald."
+  "fluviu": "Nilul își adună apele din regiunile ploioase de lângă Ecuator și din Podișul Etiopiei, apoi trece prin deșert spre Marea Mediterană."
+ghiceste:
+  intrebare: "Pleci de la Ecuator spre nord și treci, pe rând, prin pădure, savană, semideșert și deșert. Ce găsești dacă pleci de la Ecuator spre sud?"
+  variante: "a) doar pădure ecuatorială, până la capătul continentului · b) ghețari și tundră · c) cam aceleași zone, în aceeași ordine"
+  raspuns: |
+    **c) Cam aceleași zone, în aceeași ordine.** Africa e așezată aproape simetric față de Ecuator, așa că zonele de climă și de vegetație se repetă la nord și la sud. Doar întinderea lor diferă, pentru că partea de nord e mult mai lată. Încearcă în laborator.
+laborator_start: clima
+sectiuni:
+- id: fluvii
+  titlu: "Fluviile Africii"
+  toc: Fluviile
+  md: |
+    Africa e un continent al **contrastelor**: are fluvii uriașe, dar și regiuni întinse fără ape curgătoare.
+
+    :::cards
+    **Regiune areică** fără râuri la suprafață (cam 9 milioane km², mai ales în Sahara).
+    **Regiune endoreică** râurile nu ajung la ocean, ci se varsă într-un lac sau se pierd într-o mlaștină (Ciad, Kalahari).
+    **Ued** vale seacă aproape tot anul, cu apă doar după ploile rare.
+    **Șot** lac sărat care seacă des și lasă în urmă cruste de sare (cel mai mare: **El Djerid**, în Tunisia).
+    :::
+
+    Regiunile areice și endoreice ocupă aproape **jumătate** din Africa. Restul apelor curg spre trei direcții: **Marea Mediterană**, **Oceanul Atlantic** și **Oceanul Indian**.
+
+    [[lab ape]]
+
+    | Fluviul | Lungimea (km) | Bazinul (km²) | Se varsă în |
+    |---|---|---|---|
+    | **Nil** | 6 650 | 3 038 100 | Marea Mediterană |
+    | **Congo** | 4 700 | 3 699 100 | Oceanul Atlantic |
+    | **Niger** | 4 200 | 2 113 350 | Oceanul Atlantic (Golful Guineei) |
+    | **Zambezi** | 2 650 | 1 400 000 | Oceanul Indian |
+    | **Orange** | 2 300 | 850 000 | Oceanul Atlantic |
+
+    Ce observi: **Nilul** e cel mai lung, dar **Congo** are cel mai mare bazin și cel mai mult apă (traversează de două ori Ecuatorul, prin regiuni foarte ploioase). Cele mai multe fluvii sunt **navigabile doar pe porțiuni**, pentru că au praguri și cascade, ca **Cascada Victoria** de pe Zambezi (108 m înălțime și 1 700 m lățime).
+
+    **Nigerul** izvorăște la doar 240 km de Atlantic, dar o ia spre Sahara, unde se desparte în brațe și formează o **deltă interioară**, apoi se întoarce și se varsă în Golful Guineei. Cea mai mare deltă interioară de pe Glob e a râului **Okavango**, care se pierde în mlaștinile de la marginea Deșertului Kalahari.
+
+    :::rezolvat Exemplu rezolvat: compară fluviile
+    Cu câți kilometri este mai lung Nilul decât fluviul Congo?
+    - Iei lungimile din tabel: Nil 6 650 km, Congo 4 700 km.
+    - Scazi: 6 650 − 4 700 = **1 950 km**.
+    - Deci Nilul e cu aproape 2 000 km mai lung, deși Congo are mult mai multă apă.
+    :::
+
+    [[mini]]
+
+    ### Lacurile și apele subterane {#lacuri}
+
+    Africa are **puține lacuri**. Cele naturale sunt mai ales **tectonice**, în șanțul Marelui Rift: **Victoria** (cel mai întins, 68 800 km²), **Tanganyika**, **Malawi**, **Albert**, **Kivu**. Sunt și lacuri **sărate** (șoturile din Sahara, lacul vulcanic Assal) și **lacuri de acumulare**, construite de om pe fluvii: **Nasser** (pe Nil, la Assuan), **Volta**, **Kariba** (pe Zambezi).
+
+    | Lacul | Suprafața (km²) | Adâncimea maximă (m) |
+    |---|---|---|
+    | Victoria | 68 800 | 84 |
+    | Tanganyika | 32 900 | **1 470** |
+    | Malawi | 29 600 | 706 |
+    | Kivu | 2 700 | 480 |
+
+    **Tanganyika** e cel mai **vechi** și cel mai **adânc** lac al Africii și cel mai mare rezervor de apă dulce al ei.
+
+    **Lacul Ciad**, într-o depresiune endoreică, s-a micșorat foarte mult în ultimele decenii: evaporare puternică, mai puțină apă adusă de râuri și multă apă luată pentru irigații.
+
+    În subsol există mari rezerve de **ape subterane** (freatice). Acolo unde ies la suprafață, în Sahara, apar **oazele**. Pe vârfurile foarte înalte (peste 5 000 m) există și mici **ghețari**.
+
+    :::randul Rândul tău: lacuri adânci
+    Cu câți metri este mai adânc lacul Tanganyika (1 470 m) decât lacul Malawi (706 m)?
+    raspuns: 764 | m
+    indiciu: Scade adâncimea mai mică din cea mai mare.
+    rezolvare: 1 470 − 706 = **764 m**.
+    :::
+
+    :::ro În România: Dunărea și Nilul
+    **Dunărea**, cel mai mare fluviu care trece prin România, are aproape 2 860 km. **Nilul** e de peste două ori mai lung. Și Dunărea se termină într-o deltă, ca Nilul.
+    :::
+
+    [[mini]]
+- id: clima
+  titlu: "Clima Africii"
+  toc: Clima
+  md: |
+    Africa e aproape în întregime în **zona caldă**, între cele două tropice, și are cele mai ridicate temperaturi medii lunare dintre continente. Clima ei depinde de câțiva **factori**:
+
+    - **poziția geografică** (de o parte și de alta a Ecuatorului);
+    - **masivitatea** teritoriului (ploile de la ocean nu ajung în interior);
+    - **lipsa unor lanțuri muntoase lungi**;
+    - **circulația aerului**: la Ecuator e **calm ecuatorial** (nu bat vânturi), iar spre tropice bat **alizeele**, vânturi calde și uscate;
+    - **curenții oceanici**: cei reci (Benguela, Canare) usucă țărmurile.
+
+    Tipurile de climă, de la Ecuator spre tropice (aproape la fel în ambele emisfere):
+
+    | Clima | Cum e | Ploi pe an |
+    |---|---|---|
+    | **ecuatorială** | cald tot anul (în jur de 25 °C), nu bat vânturi | peste 2 000 mm |
+    | **subecuatorială** | două anotimpuri: **ploios** (vara) și **secetos** (iarna, când bat alizeele) | mai multe vara |
+    | **tropicală semiaridă** | secete lungi și dese | 150–300 mm |
+    | **tropicală aridă** (deșertică) | diferențe mari între zi și noapte, alizee uscate | sub 150 mm |
+    | **mediteraneană** (doar în extremul nord și extremul sud) | vara caldă și secetoasă, iarna blândă și ploioasă | |
+    | **montană (etajată)** | se schimbă cu altitudinea | |
+
+    De ce sunt **două anotimpuri** în clima subecuatorială? Vara, zona fără vânturi și cu ploi de la Ecuator „înaintează” spre tropic și aduce ploi. Iarna se retrage și bat alizeele uscate.
+
+    [[lab clima]]
+
+    :::curios Pentru curioși: ciclonii din Madagascar
+    Coasta de est a Insulei Madagascar primește ploi bogate de la vânturile din Oceanul Indian, iar sud-vestul ei e mult mai uscat. Tot în estul Africii lovesc des **ciclonii**: furtuni uriașe cu vânt în spirală și ploi torențiale.
+    :::
+
+    [[mini]]
+- id: bio
+  titlu: "Plante și animale"
+  toc: Viețuitoarele
+  md: |
+    Fiecărui tip de climă îi corespunde o **zonă biogeografică**, cu plantele și animalele ei. Și zonele se așază **relativ simetric** față de Ecuator, dar au întinderi diferite.
+
+    :::cards
+    **Pădurea ecuatorială** deasă, **veșnic verde** (plouă și e cald tot anul), cu mai multe etaje: gorila, cimpanzeul, okapi.
+    **Savana** ierburi înalte cu acacii și **baobabi**, întreruptă de **păduri-galerie** pe lângă râuri: leul, girafa, zebra, elefantul african, antilopa gnu.
+    **Semideșertul** ierburi rare și scunde, arbuști țepoși, adaptați la secetă.
+    **Deșertul** vegetație foarte săracă: tufișuri spinoase sau cu frunze mici și groase; dromaderul, scorpionii.
+    **Zona mediteraneană** în nordul și sudul extrem: stejar de plută, măslin.
+    :::
+
+    :::ordine Drumul spre nord
+    intrebare: Pleci de la Ecuator spre Marea Mediterană. Pune zonele în ordinea în care le întâlnești.
+    - pădurea ecuatorială | Cald și ploios tot anul.
+    - savana | Un anotimp ploios și unul secetos.
+    - semideșertul (Sahelul) | Secete lungi, ierburi rare.
+    - deșertul (Sahara) | Sub 150 mm de ploaie pe an.
+    - vegetația mediteraneană | Iarnă ploioasă, vară secetoasă.
+    :::
+
+    **Savana africană** e cea mai bogată în animale mari de pe Glob. Specialiștii trag semnale de alarmă: populațiile de **lei** și de **elefanți** au scăzut mult, iar locurile în care trăiesc s-au micșorat. Cauza principală este **omul** (vânătoarea ilegală, extinderea satelor și a culturilor).
+
+    [[mini]]
+pe_scurt:
+- "Africa are mari **regiuni areice** și **endoreice** (aproape jumătate din suprafață), cu **ueduri** și **șoturi**."
+- "Fluvii: **Nilul** (cel mai lung), **Congo** (cel mai mare bazin și debit), Niger, Zambezi (Cascada **Victoria**)."
+- "Lacurile naturale sunt mai ales **tectonice**, în Marele Rift; **Tanganyika** e cel mai adânc și vechi, **Victoria** cel mai întins."
+- "Factori ai climei: **poziția**, masivitatea, **circulația aerului** (calm ecuatorial, alizee), **curenții oceanici**."
+- "Climele se succed **simetric** față de Ecuator: **ecuatorială**, **subecuatorială**, tropicală semiaridă, tropicală **aridă**, mediteraneană."
+- "Zone biogeografice: **pădurea ecuatorială**, **savana**, semideșertul, **deșertul**, zona mediteraneană."
+greseli:
+- ["Congo e cel mai lung fluviu al Africii.", "Cel mai lung e Nilul (6 650 km); Congo are cel mai mare bazin și cel mai mare debit."]
+- ["Ued și șot înseamnă același lucru.", "Uedul e o vale seacă; șotul e un lac sărat care seacă."]
+- ["În clima subecuatorială plouă tot anul.", "Are un anotimp ploios (vara) și unul secetos (iarna, când bat alizeele)."]
+- ["Pădurea ecuatorială își pierde frunzele iarna.", "E veșnic verde: plouă și e cald tot anul."]
+glosar:
+- [regiune areică, "regiune fără ape curgătoare la suprafață"]
+- [regiune endoreică, "regiune ale cărei râuri nu ajung la ocean"]
+- [ued, "vale seacă din deșert, cu apă doar după ploile rare"]
+- [șot, "lac sărat din deșert, care seacă des"]
+- [deltă interioară, "loc unde un râu se desface în brațe departe de mare"]
+- [calm ecuatorial, "zona de lângă Ecuator în care nu bat vânturi"]
+- [alizee, "vânturi calde și uscate care bat dinspre tropice spre Ecuator"]
+- [savană, "zonă cu ierburi înalte și arbori rari, cu un anotimp ploios și unul secetos"]
+- [pădure-galerie, "fâșie de pădure de-a lungul unui râu, în savană"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 2, Lecția 3."
+- "[Victoria Falls](https://www.britannica.com/place/Victoria-Falls-waterfall-Africa) (Britannica): înălțimea (108 m) și lățimea (1 700 m) cascadei."
+- "[Lake Tanganyika](https://www.britannica.com/place/Lake-Tanganyika) (Britannica): 1 470 m adâncime, al doilea lac ca adâncime de pe Glob."
+- "[Lake Chad](https://en.wikipedia.org/wiki/Lake_Chad) (Wikipedia): micșorarea lacului din anii 1960."
+- "[Danube](https://www.britannica.com/place/Danube-River) (Britannica): lungimea Dunării, circa 2 850 km."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [africa-relieful.html, "Lecția anterioară: Relieful Africii"]
+- [africa-cadrul-natural.html, "Lecția următoare: Recapitulare, cadrul natural"]
+intrebari:
+- {id: "af3-m1", at: fluvii, sec: fluvii, t: match, q: "Potrivește termenul cu explicația.", pairs: [["ued", "vale seacă aproape tot anul"], ["șot", "lac sărat care seacă des"], ["regiune areică", "fără râuri la suprafață"]], e: "Sunt specifice regiunilor uscate ale Africii."}
+- {id: "af3-m2", at: fluvii, sec: fluvii, t: mcq, q: "Ce fluviu african are cel mai întins bazin hidrografic?", o: ["Nil", "Niger", "Congo"], a: 2, e: "Congo; Nilul e cel mai lung."}
+- {id: "af3-m3", at: fluvii, sec: lacuri, t: tf, q: "Cele mai multe lacuri naturale ale Africii sunt de origine tectonică.", a: true, e: "Sunt în șanțul Marelui Rift: Tanganyika, Malawi, Albert, Kivu."}
+- {id: "af3-m4", at: fluvii, sec: lacuri, t: mcq, q: "Lacul Nasser este un lac:", o: ["tectonic", "de acumulare", "sărat (șot)"], a: 1, e: "E construit de om pe Nil, în spatele barajului de la Assuan."}
+- {id: "af3-m5", at: clima, sec: clima, t: mcq, q: "În ce climă e cald tot anul, plouă peste 2 000 mm și nu bat vânturi?", o: ["ecuatorială", "subecuatorială", "mediteraneană"], a: 0, e: "La Ecuator e calm ecuatorial."}
+- {id: "af3-m6", at: bio, sec: bio, t: tf, q: "Baobabul este un arbore specific savanei.", a: true, e: "Savana are ierburi înalte, cu acacii și baobabi."}
+- {id: "af3-1", at: final, sec: fluvii, t: mcq, q: "Victoria, cea mai cunoscută cascadă din Africa, este pe fluviul:", o: ["Congo", "Nil", "Zambezi", "Limpopo"], a: 2, e: "Cascada Victoria e pe Zambezi."}
+- {id: "af3-2", at: final, sec: lacuri, t: mcq, q: "Ce lac african s-a micșorat foarte mult în ultimele decenii?", o: ["Victoria", "Ciad", "Tanganyika", "Albert"], a: 1, e: "Lacul Ciad: evaporare, mai puțină apă din râuri, irigații."}
+- {id: "af3-3", at: final, sec: clima, t: mcq, q: "Înaintarea și retragerea calmului ecuatorial dau două anotimpuri în regiunile cu clima:", o: ["ecuatorială", "mediteraneană", "subecuatorială", "tropicală aridă"], a: 2, e: "Vara e anotimpul ploios, iarna cel secetos, când bat alizeele."}
+- {id: "af3-4", at: final, sec: bio, t: mcq, q: "Ce arbore este specific savanelor africane?", o: ["stejarul de plută", "baobabul", "bradul", "mahonul"], a: 1, e: "Baobabul și acacia sunt arborii savanei; stejarul de plută e mediteranean."}
+- {id: "af3-5", at: final, sec: lacuri, t: fill, q: "Prezența apelor subterane în deșert determină apariția ___. Cel mai adânc lac al Africii este ___.", a: ["oazelor", "Tanganyika"], o: ["oazelor", "uedurilor", "Tanganyika", "Victoria"], e: "Oazele apar unde apa subterană iese la suprafață; Tanganyika are 1 470 m."}
+- {id: "af3-6", at: final, sec: bio, t: tf, q: "Pădurea ecuatorială este veșnic verde pentru că acolo e cald și plouă tot anul.", a: true, e: "Plantele cresc fără pauză, fără anotimp rece sau secetos."}
+- {id: "af3-7", at: final, sec: clima, t: match, q: "Potrivește clima cu caracteristica ei.", pairs: [["ecuatorială", "peste 2 000 mm de ploaie, fără vânturi"], ["tropicală aridă", "sub 150 mm de ploaie, alizee uscate"], ["mediteraneană", "vara secetoasă, iarna ploioasă"], ["montană", "se schimbă cu altitudinea"]], e: "Climele se succed de la Ecuator spre tropice; munții au climă etajată."}
+- {id: "af3-8", at: final, sec: fluvii, t: tf, q: "Toate fluviile Africii sunt navigabile pe tot cursul lor.", a: false, e: "Fals: cele mai multe au praguri și cascade, deci sunt navigabile doar pe porțiuni."}

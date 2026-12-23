@@ -1,0 +1,78 @@
+<div class="lab" id="lab-af-clima">
+<h3>Laborator: călătorie de la nord la sud</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<p style="margin:6px 0">Trage cursorul și „călătorește” prin Africa, de la Marea Mediterană până la Capul Acelor. Urmărește cum se schimbă clima, plantele și animalele.</p>
+<div style="display:flex;gap:12px;align-items:flex-start;flex-wrap:wrap">
+<svg viewBox="0 0 200 440" style="width:150px;flex:none" role="img" aria-label="Benzile de climă ale Africii, de la nord la sud, cu un marcaj care arată latitudinea aleasă">
+<g data-benzi></g>
+<line x1="10" x2="190" y1="0" y2="0" stroke="#c1121f" stroke-width="3" data-ec/>
+<text x="100" y="0" text-anchor="middle" font-size="16" font-weight="700" fill="#c1121f" data-ect>Ecuator</text>
+<g data-mk><path d="M0 0 L16 -10 L16 10Z" fill="#222"/></g>
+</svg>
+<div style="flex:1;min-width:190px" aria-live="polite" data-fisa></div>
+</div>
+<label style="display:block;margin-top:6px">Latitudinea: <b data-lat></b><input type="range" min="-35" max="37" value="37" step="1" data-r style="width:100%;accent-color:var(--acc)"></label>
+<div class="out" aria-live="polite" data-out></div>
+<p class="src" style="margin-bottom:0">Model simplificat: limitele dintre zone sunt aproximative și se schimbă și de la vest la est. Regiunile muntoase înalte (Podișul Etiopiei, Kilimanjaro) au climă etajată, după altitudine.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-af-clima');
+const Z = [
+  { n: 'mediteraneană', d: 31, s: -32, c: '#8fbf6a', p: 'cam 400–800 mm/an', a: 'vara caldă și secetoasă, iarna blândă și ploioasă', v: 'vegetație mediteraneană: stejar de plută, măslin, tufișuri veșnic verzi', f: 'animale mici: broaște țestoase, păsări' },
+  { n: 'tropicală aridă (deșertică)', d: 18, s: -20, c: '#f0c84a', p: 'sub 150 mm/an, foarte neregulat', a: 'cald tot anul, diferențe mari între zi și noapte, bat alizeele uscate', v: 'vegetație foarte rară, cu frunze mici și rădăcini lungi', f: 'dromaderul, scorpionii, vulpea deșertului' },
+  { n: 'tropicală semiaridă (semideșertică)', d: 13, s: -15, c: '#e0a95b', p: '150–300 mm/an', a: 'cald tot anul, secete lungi și dese', v: 'ierburi rare și scunde, arbuști țepoși', f: 'antilope, șacali' },
+  { n: 'subecuatorială (savane)', d: 5, s: -5, c: '#c4d36a', p: 'ploi multe vara, aproape deloc iarna', a: 'cald tot anul, două anotimpuri: unul ploios (vara) și unul secetos (iarna, când bat alizeele)', v: 'savana: ierburi înalte, cu acacii și baobabi', f: 'leul, girafa, zebra, elefantul african, antilopa gnu' },
+  { n: 'ecuatorială', d: -99, s: -99, c: '#2e7d32', p: 'peste 2 000 mm/an', a: 'cald tot anul (în jur de 25 °C), plouă aproape zilnic, nu bat vânturi (calm ecuatorial)', v: 'pădurea ecuatorială, veșnic verde, cu mai multe etaje', f: 'gorila, cimpanzeul, okapi' },
+];
+function zona(lat) {
+  if (lat >= 0) return Z.find(z => lat > z.d) || Z[4];
+  return Z.find(z => lat < z.s) || Z[4];
+}
+const y = lat => 20 + (37 - lat) * 400 / 72;
+const g = lab.querySelector('[data-benzi]');
+for (let lat = 37; lat > -35; lat -= 0.5) {
+  const r = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+  r.setAttribute('x', 30); r.setAttribute('width', 140); r.setAttribute('y', y(lat)); r.setAttribute('height', 400 / 144 + 0.6);
+  r.setAttribute('fill', zona(lat - 0.25).c); g.appendChild(r);
+}
+lab.querySelector('[data-ec]').setAttribute('y1', y(0)); lab.querySelector('[data-ec]').setAttribute('y2', y(0));
+lab.querySelector('[data-ect]').setAttribute('y', y(0) - 6);
+const r = lab.querySelector('[data-r]'), mk = lab.querySelector('[data-mk]'), out = lab.querySelector('[data-out]');
+const PR = [
+  { q: 'Du-te într-un loc unde nu bat vânturi și plouă aproape zilnic.', ok: z => z === Z[4] },
+  { q: 'Du-te în emisfera sudică, într-un loc cu un anotimp ploios și unul secetos.', ok: (z, l) => z === Z[3] && l < 0 },
+  { q: 'Du-te în emisfera nordică, unde trăiește dromaderul.', ok: (z, l) => z === Z[1] && l > 0 },
+  { q: 'Du-te în extremul sud, unde iarna e blândă și ploioasă.', ok: (z, l) => z === Z[0] && l < 0 },
+];
+let mod = 'ex', k = 0, scor = 0, gres = false;
+function arata() {
+  const lat = +r.value, z = zona(lat);
+  lab.querySelector('[data-lat]').textContent = lat === 0 ? ' 0° (Ecuatorul)' : ` ${Math.abs(lat)}° ${lat > 0 ? 'nord' : 'sud'}`;
+  mk.setAttribute('transform', `translate(172 ${y(lat)})`);
+  lab.querySelector('[data-fisa]').innerHTML = `<p style="margin:0 0 4px;font-size:19px"><b>Clima ${z.n}</b></p>
+<p style="margin:2px 0"><b>Ploi:</b> ${z.p}</p><p style="margin:2px 0"><b>Cum e:</b> ${z.a}</p>
+<p style="margin:2px 0"><b>Plante:</b> ${z.v}</p><p style="margin:2px 0"><b>Animale:</b> ${z.f}</p>`;
+}
+function intreb(msg) {
+  if (k >= PR.length) { out.innerHTML = `<b>Gata: ${scor} din ${PR.length} din prima încercare.</b> <button data-iar>Încă o dată</button>`;
+    out.querySelector('[data-iar]').onclick = () => { k = 0; scor = 0; intreb(); }; return; }
+  if (!msg) gres = false;
+  out.innerHTML = (msg || '') + `<b>Misiunea ${k + 1} din ${PR.length}:</b> ${PR[k].q} <button data-v>Verifică</button>`;
+  out.querySelector('[data-v]').onclick = () => {
+    const lat = +r.value, z = zona(lat);
+    if (PR[k].ok(z, lat)) {
+      if (!gres) scor++;
+      out.innerHTML = `<span style="color:var(--good)">✔ Corect: clima ${z.n}.</span> <button data-u>Mai departe</button>`;
+      out.querySelector('[data-u]').onclick = () => { k++; intreb(); };
+    } else { gres = true; intreb(`<span style="color:var(--bad)">✘ Aici clima e ${z.n}. Mai încearcă.</span><br>`); }
+  };
+}
+r.addEventListener('input', arata);
+lab.querySelectorAll('.tabs button').forEach(b => b.addEventListener('click', () => {
+  mod = b.dataset.m; lab.querySelectorAll('.tabs button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (mod === 'pr') { k = 0; scor = 0; intreb(); } else out.innerHTML = '';
+}));
+arata();
+}
+</script>
