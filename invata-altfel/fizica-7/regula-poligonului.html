@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Extindere: regula poligonului pentru compunerea mai multor vectori – Fizică clasa a VII-a, lecție interactivă</title>
+<meta name="description" content="Regula poligonului la fizică, clasa a VII-a: compunerea mai multor forțe, rezultanta ca latură de închidere, forțe cu aceeași direcție, același sens sau sensuri contrare, rezultanta nulă.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/fizica-7/regula-poligonului.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/fizica-7/regula-poligonului.html">
+<meta property="og:title" content="Extindere: regula poligonului pentru compunerea mai multor vectori – Fizică clasa a VII-a, lecție interactivă">
+<meta property="og:description" content="Regula poligonului la fizică, clasa a VII-a: compunerea mai multor forțe, rezultanta ca latură de închidere, forțe cu aceeași direcție, același sens sau sensuri contrare, rezultanta nulă.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="fiz" data-lesson="regula-poligonului">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Fizică 7</a><nav><a href="#poligon">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#5a2d91"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Fizică · Unitatea 2 · Lecția 9 din 10</p>
+<h1>Cum compui cinci forțe fără să construiești patru paralelograme?</h1>
+<p>Când sunt mai multe forțe, e mai simplu să le așezi <strong>una după alta</strong>. Afli <strong>regula poligonului</strong> și două cazuri speciale: forțele pe aceeași dreaptă, în același sens sau în sensuri opuse.</p>
+<div class="meta"><span>cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="group" aria-label="Trei forțe așezate una după alta și rezultanta care închide poligonul">
+<g stroke="#fff" stroke-width="6" stroke-linecap="round" fill="#fff">
+<path d="M70 300 L170 300"/><path d="M200 300 l-30 -14 v28z" stroke-width="2"/>
+<path d="M170 300 L230 190"/><path d="M240 170 l-28 8 l24 14z" stroke-width="2"/>
+<path d="M230 190 L320 190"/><path d="M345 190 l-30 -14 v28z" stroke-width="2"/>
+<path d="M70 300 L332 190" stroke="#e9c46a" stroke-dasharray="4 10"/>
+</g>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-size="24" font-weight="700" text-anchor="middle"><text x="120" y="335" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="F₁" data-dd="Prima forță: de la ea începe poligonul.">F₁</text><text x="190" y="225" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="F₂" data-dd="A doua forță are originea în vârful lui F₁.">F₂</text><text x="285" y="170" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="F₃" data-dd="A treia forță are originea în vârful lui F₂.">F₃</text><text x="190" y="270" fill="#e9c46a" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="R" data-dd="Rezultanta unește originea primei forțe cu vârful ultimei și închide poligonul.">R</text></g>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#poligon">Regula</a><a href="#cazuri">Aceeași dreaptă</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Cinci forțe acționează într-un punct: 8 N spre Est, 10 N spre Nord, 20 N spre Vest, 6 N spre Sud și 4 N spre Sud. Cât crezi că e rezultanta?</p>
+<div class="ghici" data-ok="b">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>48 N</span></button><button type="button" data-k="b"><span class="k">b</span><span>12 N</span></button><button type="button" data-k="c"><span class="k">c</span><span>0 N</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>b)</strong> Pe direcția Nord–Sud, 10 N spre Nord se anulează cu 6 + 4 = 10 N spre Sud. Pe direcția Est–Vest rămân 20 − 8 = 12 N spre Vest. Rezultanta este <strong>12 N, spre Vest</strong>. Regula poligonului îți arată asta desenând forțele una după alta.</p>
+</details>
+</div>
+
+<h2 id="poligon">Regula poligonului</h2>
+<p>Rezultanta a două forțe se poate obține și așezând forțele <strong>una după alta</strong>: în vârful primei forțe pui originea celei de-a doua. Rezultatul este același ca la regula paralelogramului. Pentru două forțe, asta este un caz particular al <strong>regulii poligonului</strong>, folosită când compui <strong>mai multe</strong> forțe.</p>
+<div class="box"><h3>Regula poligonului</h3><p>Suma vectorială a mai multor vectori așezați unul după altul este vectorul care unește <strong>originea primului</strong> cu <strong>vârful ultimului</strong>, cu sensul spre vârful ultimului.</p></div>
+
+<ol class="chain"><li>Desenezi prima forță, la scară.</li><li>În vârful ei pui originea celei de-a doua; apoi în vârful celei de-a doua originea celei de-a treia și tot așa.</li><li>Rezultanta este forța care <strong>închide poligonul</strong>: de la originea primei la vârful ultimei.</li></ol>
+<p>Încearcă: adaugă pe rând forțele din problema de la început.</p>
+<div class="lab" id="lab-poligon">
+<h3>Laborator: forțele una după alta</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: află rezultanta</button></div>
+<svg viewBox="0 0 400 300" role="img" aria-label="Forțele așezate una după alta, formând un poligon deschis; rezultanta unește începutul primei forțe cu vârful ultimei"></svg>
+<div class="tabs" data-k="t" style="flex-wrap:wrap"></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Pătrățel = 2 N. Forțele din Explorează sunt cele din problema din manual: F₁ = 8 N spre Est, F₂ = 10 N spre Nord, F₃ = 20 N spre Vest, F₄ = 6 N spre Sud, F₅ = 4 N spre Sud. Bifează-le ca să le adaugi în poligon.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-poligon'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), tabs = lab.querySelector('[data-k="t"]');
+const COL = ['#2a9d8f', '#e9a03b', '#5a2d91', '#d4730a', '#0b4f8a'], U = 15;
+const BASE = [[8, 0], [0, 10], [-20, 0], [0, -6], [0, -4]];
+const PUZ = [[[3, 0], [0, 4]], [[5, 0], [-5, 0]], [[6, 0], [2, 0], [-4, 0]], [[0, 6], [8, 0]], [[4, 0], [0, 3], [0, 3]]];
+let mode = 'ex', on = [true, true, false, false, false], V = BASE, wins = 0, ans = 0;
+const f1 = n => String(Math.round(n * 10) / 10).replace('.', ',');
+function arr(x1, y1, x2, y2, c, w, dash) {
+  const L = Math.hypot(x2 - x1, y2 - y1); if (L < 3) return '';
+  const ux = (x2 - x1) / L, uy = (y2 - y1) / L, h = 10, bx = x2 - ux * h, by = y2 - uy * h;
+  return `<line x1="${x1}" y1="${y1}" x2="${bx}" y2="${by}" stroke="${c}" stroke-width="${w}" ${dash ? 'stroke-dasharray="7 5"' : ''} stroke-linecap="round"/><path d="M${x2} ${y2} L${bx - uy * 6} ${by + ux * 6} L${bx + uy * 6} ${by - ux * 6}Z" fill="${c}"/>`;
+}
+function draw() {
+  const list = V.map((v, i) => ({v, i})).filter(o => mode === 'joc' || on[o.i]);
+  let x = 0, y = 0, pts = [[0, 0]];
+  list.forEach(o => { x += o.v[0]; y += o.v[1]; pts.push([x, y]); });
+  const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]), mnx = Math.min(...xs), mxx = Math.max(...xs), mny = Math.min(...ys), mxy = Math.max(...ys);
+  const sc = Math.min(U, 340 / Math.max(1, (mxx - mnx)) , 240 / Math.max(1, (mxy - mny))), ox = 200 - (mnx + mxx) / 2 * sc, oy = 150 + (mny + mxy) / 2 * sc;
+  const P = pts.map(p => [ox + p[0] * sc, oy - p[1] * sc]);
+  let g = '';
+  list.forEach((o, k) => g += arr(P[k][0], P[k][1], P[k + 1][0], P[k + 1][1], COL[o.i], 4, false) + `<text x="${(P[k][0] + P[k + 1][0]) / 2 + 12}" y="${(P[k][1] + P[k + 1][1]) / 2 - 8}" font-size="16" font-weight="700" fill="${COL[o.i]}">${mode === 'ex' ? 'F' + '₁₂₃₄₅'[o.i] : ''}</text>`);
+  if (list.length && (Math.abs(x) + Math.abs(y) > 0)) g += arr(P[0][0], P[0][1], P[list.length][0], P[list.length][1], '#c1121f', 5, true) + `<text x="${(P[0][0] + P[list.length][0]) / 2 - 12}" y="${(P[0][1] + P[list.length][1]) / 2 + 20}" font-size="18" font-weight="700" fill="#c1121f">R</text>`;
+  g += `<circle cx="${P[0][0]}" cy="${P[0][1]}" r="5" fill="currentColor"/>`;
+  svg.innerHTML = g;
+  const R = Math.hypot(x, y);
+  if (mode === 'ex') {
+    const dir = (Math.abs(x) < 1e-9 && Math.abs(y) < 1e-9) ? '' : (Math.abs(y) < 1e-9 ? (x > 0 ? ', spre Est' : ', spre Vest') : Math.abs(x) < 1e-9 ? (y > 0 ? ', spre Nord' : ', spre Sud') : '');
+    out.innerHTML = list.length ? `Poligonul are ${list.length} ${list.length === 1 ? 'forță' : 'forțe'}. Rezultanta unește originea primei forțe cu vârful ultimei: <b>R = ${f1(R)} N${dir}</b>${R === 0 ? ' (poligonul se închide: echilibru)' : ''}.` : 'Bifează cel puțin o forță.';
+  }
+}
+function boxes() {
+  tabs.innerHTML = BASE.map((v, i) => `<button data-i="${i}" aria-pressed="${on[i]}" style="border-color:${COL[i]}">F${'₁₂₃₄₅'[i]}</button>`).join('');
+  tabs.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { on[+b.dataset.i] = !on[+b.dataset.i]; boxes(); draw(); });
+}
+function ask() {
+  V = PUZ[wins % PUZ.length]; ans = Math.hypot(V.reduce((s, v) => s + v[0], 0), V.reduce((s, v) => s + v[1], 0)); tabs.innerHTML = ''; draw();
+  const desc = V.map(v => v[0] > 0 ? v[0] + ' N spre Est' : v[0] < 0 ? -v[0] + ' N spre Vest' : v[1] > 0 ? v[1] + ' N spre Nord' : -v[1] + ' N spre Sud').join('; ');
+  out.innerHTML = `<b>Provocarea ${wins + 1}:</b> forțele sunt ${desc}. Cât este mărimea rezultantei?<br><input type="text" inputmode="decimal" aria-label="răspuns în newtoni" style="width:5em"> N <button data-ok>Verifică</button><div data-r></div>`;
+  out.querySelector('[data-ok]').onclick = () => {
+    const v = parseFloat(out.querySelector('input').value.replace(',', '.')), r = out.querySelector('[data-r]');
+    if (Math.abs(v - ans) < 0.01) { r.innerHTML = `<span style="color:var(--good)">✔ Corect: R = ${f1(ans)} N.</span> <button data-n>Altă problemă</button>`; r.querySelector('[data-n]').onclick = () => { wins++; ask(); }; }
+    else r.innerHTML = '<span style="color:var(--bad)">✘ Mai încearcă: privește poligonul; unde se termină ultima forță față de început?</span>';
+  };
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(y => y.setAttribute('aria-pressed', y === b));
+  mode = b.dataset.m; wins = 0;
+  if (mode === 'joc') ask(); else { V = BASE; on = [true, true, false, false, false]; boxes(); draw(); }
+}));
+boxes(); draw();
+}
+</script>
+
+
+<div class="mini" data-at="poligon"></div>
+
+
+<h2 id="cazuri">Forțe pe aceeași dreaptă</h2>
+<div class="cards"><div><b>Aceeași direcție, același sens</b>(de ex. 3 N și 5 N): rezultanta are aceeași direcție și sens, iar mărimea <strong>R = F₁ + F₂</strong> = 8 N.</div><div><b>Aceeași direcție, sensuri contrare</b>(3 N și 5 N): rezultanta are sensul forței mai mari, iar mărimea <strong>R = |F₁ − F₂|</strong> = 2 N.</div><div><b>Aceeași direcție, același modul, sensuri contrare</b>: <strong>R = 0</strong>. Corpul nu-și schimbă starea de mișcare: rămâne în repaus sau își păstrează viteza constantă.</div></div>
+
+<div class="box rez"><h3>Exemplu rezolvat: cinci forțe</h3><p>Asupra unui punct acționează: F₁ = 8 N spre Est, F₂ = 10 N spre Nord, F₃ = 20 N spre Vest, F₄ = 6 N spre Sud, F₅ = 4 N spre Sud. Află rezultanta.</p><ol class="rez-pasi"><li><strong>Est–Vest</strong>: 8 N spre Est și 20 N spre Vest → 20 − 8 = <strong>12 N spre Vest</strong>.</li><li><strong>Nord–Sud</strong>: 10 N spre Nord și 6 + 4 = 10 N spre Sud → 10 − 10 = <strong>0</strong>.</li><li>Rămâne doar componenta Est–Vest: <strong>R = 12 N, spre Vest</strong>.</li></ol></div>
+
+<div class="box randul" data-ok="4" data-tip="num"><h3>Rândul tău: pe aceeași dreaptă</h3><p>Forțele de <strong>15 N</strong> (spre dreapta), <strong>9 N</strong> (spre stânga) și <strong>2 N</strong> (spre stânga) acționează pe aceeași dreaptă asupra unui corp. Cât este rezultanta?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><span class="r-u">N</span><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Adună separat forțele din fiecare sens, apoi scade.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>Spre stânga: 9 + 2 = 11 N. R = 15 − 11 = <strong>4 N</strong>, spre dreapta.</p><p><b>Răspuns: 4 N</b></p></details></div>
+
+<div class="mini" data-at="cazuri"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Regula poligonului</strong>: forțele se așază <strong>una după alta</strong>; rezultanta unește <strong>originea primei cu vârful ultimei</strong>.</li>
+<li>Pentru două forțe pe aceeași dreaptă, același sens: <strong>R = F₁ + F₂</strong>.</li>
+<li>Sensuri contrare: <strong>R = |F₁ − F₂|</strong>, cu sensul forței mai mari.</li>
+<li>Forțe egale și opuse: <strong>R = 0</strong>; corpul rămâne în repaus sau merge <strong>rectiliniu uniform</strong>.</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: forțele se așază <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>; rezultanta unește <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Regula poligonului</strong>: forțele se așază <strong>una după alta</strong>; rezultanta unește <strong>originea primei cu vârful ultimei</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Pentru două forțe pe aceeași dreaptă, același sens: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Pentru două forțe pe aceeași dreaptă, același sens: <strong>R = F₁ + F₂</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Sensuri contrare: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, cu sensul forței mai mari.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Sensuri contrare: <strong>R = |F₁ − F₂|</strong>, cu sensul forței mai mari.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Forțe egale și opuse: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>; corpul rămâne în repaus sau merge <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Forțe egale și opuse: <strong>R = 0</strong>; corpul rămâne în repaus sau merge <strong>rectiliniu uniform</strong>.</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Rezultanta este mereu mai mare decât fiecare forță.”</s> <strong>La sensuri contrare, rezultanta e mai mică (poate fi zero).</strong></li>
+<li><s>„La regula poligonului desenez forțele din același punct.”</s> <strong>Se așază una după alta: originea fiecăreia în vârful precedentei.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u2.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 2).</p>
+
+<a class="urm" href="plan-inclinat.html"><small>Lecția următoare</small><b>Mișcarea pe planul înclinat. Descompunerea unei forțe după două direcții perpendiculare →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de fizică pentru clasa a VII-a, Capitolul II, lecția „Extindere: regula poligonului pentru compunerea mai multor vectori” și Activitățile de evaluare (problema cu forțele spre Est, Nord, Vest, Sud).</li>
+<li>Desenul și laboratorul sunt făcute special pentru această pagină și sunt schematice.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>regula poligonului</dt><dd>metoda de compunere a mai multor forțe, așezate una după alta</dd>
+<dt>rezultantă</dt><dd>forța care închide poligonul și produce același efect ca sistemul</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de fizică</a> · <a href="../index.html">Învață altfel</a> · <a href="compunerea-fortelor.html">Lecția anterioară: Compunerea forțelor. Regula paralelogramului</a> · <a href="plan-inclinat.html">Lecția următoare: Mișcarea pe planul înclinat</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>

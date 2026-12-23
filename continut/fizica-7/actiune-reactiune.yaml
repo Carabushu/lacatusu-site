@@ -1,0 +1,121 @@
+slug: actiune-reactiune
+titlu: "Principiul acțiunii și al reacțiunii"
+eticheta: "Fizică · Unitatea 2 · Lecția 4 din 10"
+intrebare: "Dacă împingi un perete, de ce simți că și el te împinge?"
+intro: "Forțele apar mereu **în pereche**. Afli **principiul acțiunii și reacțiunii** (al treilea principiu al lui Newton), de ce **acțiunea** și **reacțiunea** nu se anulează și cum merge o rachetă prin spațiul fără aer."
+durata: cam 20 de minute
+descriere: "Principiul acțiunii și reacțiunii la fizică, clasa a VII-a: perechea de forțe F₁ = −F₂, acțiune și reacțiune pe corpuri diferite, experimentul cu două dinamometre, exemple: greutate, rachetă, săritură."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Două corpuri care își aplică reciproc forțele F1 și F2, egale și opuse">
+  <g stroke="#fff" stroke-width="6" stroke-linecap="round" fill="#fff">
+  <rect x="60" y="170" width="90" height="70" rx="8" fill="none"/><rect x="250" y="170" width="90" height="70" rx="8" fill="none"/>
+  <path d="M150 190 H215"/><path d="M245 190 l-30 -14 v28z" stroke-width="2"/>
+  <path d="M250 222 H185"/><path d="M155 222 l30 -14 v28z" stroke-width="2"/>
+  </g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="105" y="212" font-size="28">A</text><text x="295" y="212" font-size="28">B</text><text x="200" y="160" font-size="26">F₁ = −F₂</text></g>
+  </svg>
+desen_note:
+  "F₁ = −F₂": "Forța cu care A acționează asupra lui B este egală în mărime și de sens opus față de forța cu care B acționează asupra lui A."
+ghiceste:
+  intrebare: "Un camion greu se ciocnește de un autoturism mic. Care dintre ele primește forța mai mare de la celălalt?"
+  variante: "a) Autoturismul, pentru că e mai mic · b) Camionul, pentru că e mai greu · c) Amândouă primesc forțe egale"
+  raspuns: |
+    **c)** În orice interacțiune, forțele sunt **egale în mărime** și au **sensuri opuse**. Doar că aceeași forță produce o **accelerație mai mare** la autoturism, pentru că masa lui e mai mică. De aceea efectele sunt diferite, deși forțele sunt egale.
+sectiuni:
+- id: pereche
+  titlu: "Forțele apar în pereche"
+  toc: Perechea
+  md: |
+    Când copilul trage de geamantan cu forța **F₁**, geamantanul trage de copil cu forța **F₂**. Observăm că:
+
+    :::cards
+    **Aceeași direcție** și **aceeași mărime**, dar **sensuri contrare**.
+    **Simultane** apar și dispar în același moment.
+    **Pe corpuri diferite** F₁ acționează asupra geamantanului, F₂ asupra copilului.
+    :::
+
+    Cele două forțe se numesc **acțiune** și **reacțiune**. Poți alege oricare ca „acțiune”: e corect și invers.
+
+    [[mini]]
+- id: enunt
+  titlu: "Enunțul principiului"
+  toc: Enunțul
+  md: |
+    :::box Principiul acțiunii și reacțiunii (principiul III al lui Newton)
+    Dacă un corp acționează asupra altui corp cu o forță, numită **acțiune**, al doilea corp acționează asupra primului cu o forță **egală în modul și de sens opus**, numită **reacțiune**: **F₁ = −F₂**.
+    :::
+
+    **Experimentul cu două dinamometre.** Leagi cârligele a două dinamometre ușoare și identice, așezate pe o masă orizontală, și tragi de unul. Amândouă arată **aceeași valoare**: forța cu care al doilea trage de primul este egală cu forța cu care primul trage de al doilea.
+
+    :::sci De ce nu se anulează?
+    Acțiunea și reacțiunea sunt egale și opuse, dar **nu se anulează**, pentru că acționează pe **corpuri diferite**. Două forțe se pot anula doar dacă acționează asupra aceluiași corp. Cartea de pe masă este în echilibru pentru că **greutatea** și **normala** acționează amândouă asupra cărții, nu pentru că sunt acțiune și reacțiune.
+    :::
+
+    :::ro Rachetele și românul Hermann Oberth
+    Racheta funcționează după acest principiu: împinge gazele în jos, iar gazele o împing în sus, deci nu are nevoie de aer. Unul dintre fondatorii astronauticii, **Hermann Oberth**, s-a născut în **1894** la **Sibiu** (Hermannstadt) și a publicat în **1923** cartea *Die Rakete zu den Planetenräumen* („Racheta spre spațiile planetare”).
+    :::
+
+    [[lab perechi]]
+
+    [[mini]]
+- id: exemple
+  titlu: "Exemple de perechi acțiune–reacțiune"
+  toc: Exemple
+  md: |
+    :::cards
+    **Greutatea** G (Pământul atrage corpul) are reacțiunea **−G**: corpul atrage Pământul, cu forța aplicată în centrul Pământului.
+    **Apăsarea** corpul apasă pe suport cu **F_apăsare**; reacțiunea este **normala N**, forța cu care suportul acționează asupra corpului.
+    **Săritura** tălpile împing podeaua, podeaua te împinge pe tine.
+    **Înotul** mâinile împing apa înapoi, apa te împinge înainte.
+    :::
+
+    :::rezolvat Exemplu rezolvat: perechea greutate–reacțiune
+    Un corp de **5 kg** este atras de Pământ (g = 10 N/kg). Cât este forța cu care corpul atrage Pământul?
+    - Greutatea corpului: G = m · g = 5 · 10 = **50 N**.
+    - Reacțiunea greutății are **aceeași mărime**: −G, deci tot **50 N**.
+    - Sensul este opus: de la corp spre centrul Pământului, față de G.
+    :::
+
+    :::randul Rândul tău: reacțiunea
+    O forță de apăsare de **30 N** acționează asupra unui suport. Cât este mărimea normalei?
+    raspuns: 30 | N
+    indiciu: Normala este reacțiunea forței de apăsare.
+    rezolvare: Reacțiunea are aceeași mărime: **30 N**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Forțele apar în **pereche**: **acțiune** și **reacțiune**, **simultane**, egale ca mărime și direcție, de **sensuri opuse**."
+- "**F₁ = −F₂**: acționează pe **corpuri diferite**, de aceea nu se anulează."
+- "Reacțiunea greutății este **−G** (aplicată în centrul Pământului); reacțiunea apăsării este **normala**."
+- "Experimentul cu **două dinamometre** legate: ambele indică aceeași valoare."
+greseli:
+- ["Acțiunea și reacțiunea se anulează între ele.", "Acționează pe corpuri diferite, deci nu se pot anula."]
+- ["Corpul mai greu primește o forță mai mare în ciocnire.", "Forțele sunt egale; accelerațiile diferă din cauza maselor."]
+- ["Reacțiunea apare după acțiune.", "Cele două forțe apar simultan."]
+glosar:
+- [acțiune, "forța cu care un corp acționează asupra altuia"]
+- [reacțiune, "forța egală și de sens opus cu care al doilea corp acționează asupra primului"]
+- [normală, "forța cu care suportul acționează asupra corpului, perpendiculară pe suprafață"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul II, lecția „Principiul acțiunii și al reacțiunii”."
+- "[Hermann Oberth](https://en.wikipedia.org/wiki/Hermann_Oberth) (Wikipedia): născut în 1894 la Sibiu; *Die Rakete zu den Planetenräumen*, 1923."
+- "Desenul și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [principiul-inertiei.html, "Lecția anterioară: Principiul inerției"]
+- [exemple-forte.html, "Lecția următoare: Exemple de forțe"]
+intrebari:
+- {id: "fvd-m1", at: pereche, sec: pereche, t: mcq, q: "Acțiunea și reacțiunea au:", o: ["aceeași mărime și sens", "aceeași mărime și sensuri opuse", "mărimi diferite", "sens perpendicular"], a: 1, e: "Aceeași direcție și mărime, sensuri contrare."}
+- {id: "fvd-m2", at: pereche, sec: pereche, t: tf, q: "Acțiunea și reacțiunea apar simultan.", a: true, e: "Apar și dispar în același moment."}
+- {id: "fvd-m3", at: enunt, sec: enunt, t: tf, q: "Acțiunea și reacțiunea acționează asupra aceluiași corp.", a: false, e: "Acționează asupra corpurilor diferite."}
+- {id: "fvd-m4", at: enunt, sec: enunt, t: mcq, q: "Relația matematică a principiului este:", o: ["F₁ = F₂", "F₁ = −F₂", "F₁ + F₂ = 1", "F₁ = 2F₂"], a: 1, e: "F₁ = −F₂ (vectori)."}
+- {id: "fvd-m5", at: exemple, sec: exemple, t: mcq, q: "Reacțiunea forței de apăsare este:", o: ["greutatea", "normala", "frecarea", "tensiunea"], a: 1, e: "Normala."}
+- {id: "fvd-m6", at: exemple, sec: exemple, t: tf, q: "Reacțiunea greutății este aplicată în centrul Pământului.", a: true, e: "Corpul atrage Pământul cu −G."}
+- {id: "fvd-1", at: final, sec: enunt, t: mcq, q: "Cine a formulat principiile mecanicii?", o: ["Pascal", "Newton", "Arhimede", "Torricelli"], a: 1, e: "Isaac Newton."}
+- {id: "fvd-2", at: final, sec: pereche, t: tf, q: "O forță de acțiune poate exista fără reacțiune.", a: false, e: "Forțele apar întotdeauna în pereche."}
+- {id: "fvd-3", at: final, sec: enunt, t: tf, q: "Legând două dinamometre identice, ambele indică aceeași valoare.", a: true, e: "Acțiunea și reacțiunea sunt egale."}
+- {id: "fvd-4", at: final, sec: exemple, t: num, q: "Un corp de 8 kg este atras de Pământ (g = 10 N/kg). Cu ce forță, în N, atrage corpul Pământul?", a: 80, e: "G = 80 N; reacțiunea are aceeași mărime."}
+- {id: "fvd-5", at: final, sec: exemple, t: match, q: "Potrivește acțiunea cu reacțiunea ei.", pairs: [["Pământul atrage corpul", "corpul atrage Pământul"], ["corpul apasă pe masă", "masa acționează asupra corpului"], ["tălpile împing podeaua", "podeaua împinge tălpile"]], e: "Fiecare reacțiune acționează pe celălalt corp."}
+- {id: "fvd-6", at: final, sec: enunt, t: mcq, q: "Cartea de pe masă este în echilibru pentru că:", o: ["greutatea și normala acționează asupra ei și se anulează", "acțiunea și reacțiunea se anulează", "nu are inerție", "masa o atrage"], a: 0, e: "Ambele forțe acționează asupra cărții."}
+- {id: "fvd-7", at: final, sec: enunt, t: tf, q: "O rachetă poate merge și în vid.", a: true, e: "Împinge gazele, iar gazele o împing."}
+- {id: "fvd-8", at: final, sec: pereche, t: mcq, q: "Într-o ciocnire dintre un camion și o mașină, forțele de contact sunt:", o: ["mai mari asupra camionului", "mai mari asupra mașinii", "egale", "zero"], a: 2, e: "Acțiune și reacțiune egale."}

@@ -9,6 +9,7 @@ manual: E:\AI_Work\Manuale_Alternative\Input\Fizica_7 (pe calculatorul lui Cipri
 unitati:
   - titlu: Concepte și modele matematice de studiu în fizică
   - titlu: Interacțiuni
+    lectii: [interactiunea, forta-interactiune, principiul-inertiei, actiune-reactiune, exemple-forte, dinamometrul, forte-multiple, compunerea-fortelor, regula-poligonului, plan-inclinat, interactiuni-recap]
   - titlu: Lucrul mecanic. Energie
   - titlu: Echilibrul corpurilor
     lectii: [translatie, momentul-fortei, parghia, scripetele, centrul-greutate, echilibru-energie, echilibrul-corpurilor]

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mișcarea unui corp sub acțiunea mai multor forțe – Fizică clasa a VII-a, lecție interactivă</title>
+<meta name="description" content="Mișcarea unui corp sub acțiunea mai multor forțe la fizică, clasa a VII-a: sistem de forțe, forțe concurente, rezultanta, efectul rezultantei, legătura cu accelerația F = m·a.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/fizica-7/forte-multiple.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/fizica-7/forte-multiple.html">
+<meta property="og:title" content="Mișcarea unui corp sub acțiunea mai multor forțe – Fizică clasa a VII-a, lecție interactivă">
+<meta property="og:description" content="Mișcarea unui corp sub acțiunea mai multor forțe la fizică, clasa a VII-a: sistem de forțe, forțe concurente, rezultanta, efectul rezultantei, legătura cu accelerația F = m·a.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="fiz" data-lesson="forte-multiple">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Fizică 7</a><nav><a href="#sistem">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#5a2d91"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Fizică · Unitatea 2 · Lecția 7 din 10</p>
+<h1>Poate un singur câine să înlocuiască doi câini care trag o sanie?</h1>
+<p>De obicei asupra unui corp acționează mai multe forțe deodată. Afli ce este un <strong>sistem de forțe</strong>, ce sunt forțele <strong>concurente</strong> și cum le înlocuiești cu o singură forță: <strong>rezultanta</strong>.</p>
+<div class="meta"><span>cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="group" aria-label="Trei forțe care pleacă din același punct și rezultanta lor">
+<g stroke="#fff" stroke-width="6" stroke-linecap="round" fill="#fff">
+<circle cx="160" cy="220" r="8"/>
+<path d="M160 220 L260 120"/><path d="M270 110 l-30 6 l24 24z" stroke-width="2"/>
+<path d="M160 220 H300"/><path d="M320 220 l-30 -14 v28z" stroke-width="2"/>
+<path d="M160 220 L240 300" stroke-dasharray="2 12"/>
+</g>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-size="26" font-weight="700" text-anchor="middle"><text x="285" y="110" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="F₁" data-dd="Una dintre forțele sistemului; toate forțele concurente au același punct de aplicație.">F₁</text><text x="330" y="262" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="F₂" data-dd="A doua forță a sistemului; împreună cu F₁ poate fi înlocuită de rezultanta R.">F₂</text><text x="200" y="360" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="R = rezultanta" data-dd="Rezultanta produce singură același efect ca toate forțele sistemului.">R = rezultanta</text></g>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#sistem">Sistemul</a><a href="#rezultanta">Rezultanta</a><a href="#acceleratie">Accelerația</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Doi câini trag aceeași sanie, unul cu 60 N, celălalt cu 40 N, amândoi înainte, pe aceeași dreaptă. Un singur câine ar produce același efect dacă ar trage cu:</p>
+<div class="ghici" data-ok="c">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>40 N</span></button><button type="button" data-k="b"><span class="k">b</span><span>50 N</span></button><button type="button" data-k="c"><span class="k">c</span><span>100 N</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>c)</strong> Forțele au aceeași direcție și același sens, deci se <strong>adună</strong>: 60 + 40 = <strong>100 N</strong>. Forța unică care produce același efect se numește <strong>rezultantă</strong>.</p>
+</details>
+</div>
+
+<h2 id="sistem">Sistemul de forțe</h2>
+<p>Sania din figură are doi câini înhămați: asupra ei acționează mai multe forțe în același timp.</p>
+<div class="box"><h3>Reține</h3><ol>
+<li>Totalitatea forțelor care acționează <strong>simultan</strong> asupra unui corp formează un <strong>sistem de forțe</strong>.</li>
+<li>Forțele formează un sistem de <strong>forțe concurente</strong> atunci când au <strong>același punct de aplicație</strong>.</li>
+</ol></div>
+
+<div class="mini" data-at="sistem"></div>
+
+
+<h2 id="rezultanta">Rezultanta</h2>
+<p>Efectul unui sistem de forțe poate fi produs și de <strong>o singură forță</strong>. Doi câini care trag o sanie pot fi înlocuiți cu un singur câine, care produce aceeași schimbare a stării de mișcare.</p>
+<div class="box"><h3>Definiție</h3><p><strong>Rezultanta</strong> unui sistem de forțe este forța care, acționând asupra aceluiași corp, produce <strong>aceleași efecte</strong> ca întregul sistem de forțe.</p></div>
+
+<div class="box"><h3>Concluzie</h3><p>Mișcarea unui corp sub acțiunea mai multor forțe se produce <strong>ca și cum</strong> asupra lui ar acționa o singură forță, egală cu <strong>rezultanta</strong> sistemului.</p></div>
+<p>Efectele rezultantei sunt cele ale oricărei forțe: <strong>statice</strong> (deformări) și <strong>dinamice</strong> (schimbarea stării de mișcare).</p>
+<div class="lab" id="lab-sania">
+<h3>Laborator: doi câini trag o sanie</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: echilibrează sania</button></div>
+<svg viewBox="0 0 400 190" role="img" aria-label="O sanie trasă de doi câini cu forțe de mărimi și sensuri reglabile; săgeata punctată este rezultanta"></svg>
+<label style="display:block">Forța câinelui 1, <span style="color:#2a9d8f"><b>F₁</b></span>: <b data-v="a"></b><input type="range" min="-100" max="100" step="10" value="60" data-s="a" style="width:100%"></label>
+<label style="display:block">Forța câinelui 2, <span style="color:#e9a03b"><b>F₂</b></span>: <b data-v="b"></b><input type="range" min="-100" max="100" step="10" value="40" data-s="b" style="width:100%"></label>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Valorile pozitive înseamnă trasul spre dreapta, cele negative spre stânga. Sania are masa de 20 kg; frecarea se neglijează. Accelerația a = R / m este „pentru curioși” (nu se cere la test).</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-sania'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const sa = lab.querySelector('[data-s="a"]'), sb = lab.querySelector('[data-s="b"]');
+const f1 = n => String(Math.round(n * 100) / 100).replace('.', ',');
+let mode = 'ex', wins = 0, T = null;
+const PUZ = [{a: 60, w: 'F₂'}, {a: -80, w: 'F₂'}, {a: 30, w: 'F₂'}, {a: -50, w: 'F₂'}];
+function arr(x1, x2, y, c, t) {
+  if (x1 === x2) return '';
+  const d = Math.sign(x2 - x1), h = 11;
+  return `<line x1="${x1}" y1="${y}" x2="${x2 - d * h}" y2="${y}" stroke="${c}" stroke-width="5" stroke-linecap="round"/><path d="M${x2} ${y} L${x2 - d * h} ${y - 7} L${x2 - d * h} ${y + 7}Z" fill="${c}"/><text x="${x2 + d * 14}" y="${y - 10}" font-size="18" font-weight="700" fill="${c}" text-anchor="middle">${t}</text>`;
+}
+function draw() {
+  const a = +sa.value, b = +sb.value, R = a + b;
+  lab.querySelector('[data-v="a"]').textContent = a + ' N'; lab.querySelector('[data-v="b"]').textContent = b + ' N';
+  let g = `<rect x="0" y="130" width="400" height="6" fill="#9aa0a6"/><rect x="150" y="90" width="100" height="40" rx="6" fill="#d4a24c" stroke="#7a5a2b" stroke-width="2"/>`;
+  g += arr(200, 200 + a * 1.4, 70, '#2a9d8f', 'F₁') + arr(200, 200 + b * 1.4, 50, '#e9a03b', 'F₂');
+  if (R !== 0) g += `<line x1="200" y1="165" x2="${200 + R * 1.4}" y2="165" stroke="currentColor" stroke-width="4" stroke-dasharray="7 5"/><text x="${200 + R * 0.7}" y="158" font-size="18" font-weight="700" text-anchor="middle" fill="currentColor">R</text>`;
+  svg.innerHTML = g;
+  const sens = R > 0 ? 'spre dreapta' : 'spre stânga';
+  if (mode === 'ex') out.innerHTML = R === 0 ? `R = F₁ + F₂ = ${a} + (${b}) = <b>0</b>: forțele se anulează, sania rămâne în repaus sau își păstrează viteza.` : `R = F₁ + F₂ = ${a} + (${b}) = <b>${R} N</b>, ${sens}. Sania accelerează cu a = R / m = <b>${f1(Math.abs(R) / 20)} m/s²</b> ${sens}. Un singur câine care trage cu R ar face același lucru.`;
+  else {
+    const ok = R === 0;
+    out.innerHTML = `<b>Provocarea ${wins + 1}:</b> F₁ = <b>${T.a} N</b> este fixă. Alege F₂ astfel încât sania să nu-și schimbe starea de mișcare (R = 0).<br>R = ${R} N. ` + (ok ? `<span style="color:var(--good)">✔ Reușit: F₂ = −F₁, aceeași mărime, sens opus.</span> <button data-n>Altă încercare</button>` : '');
+    const nb = out.querySelector('[data-n]'); if (nb) nb.onclick = () => { wins++; T = PUZ[wins % 4]; sa.value = T.a; sb.value = 0; draw(); };
+  }
+}
+[sa, sb].forEach(s => s.addEventListener('input', () => { if (mode === 'joc') sa.value = T.a; draw(); }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(y => y.setAttribute('aria-pressed', y === b));
+  mode = b.dataset.m; wins = 0; T = PUZ[0]; if (mode === 'joc') { sa.value = T.a; sb.value = 0; } draw();
+}));
+draw();
+}
+</script>
+
+
+<div class="mini" data-at="rezultanta"></div>
+
+
+<h2 id="acceleratie">Pentru curioși: rezultanta și accelerația</h2>
+<p>O forță care acționează asupra unui corp îi poate imprima o <strong>accelerație</strong>: viteza lui se schimbă. Experimental se constată că:</p>
+<div class="cards"><div><b>Aceeași forță</b>pe două corpuri cu mase diferite: accelerația e mai mare la cel cu masă mai mică (invers proporțională cu masa).</div><div><b>Forțe diferite</b>pe același corp: accelerația e mai mare la forța mai mare (direct proporțională cu forța).</div><div><b>Direcția și sensul</b>accelerației coincid cu ale forței.</div></div>
+<p>Toate se rezumă în <strong>a = F / m</strong>, adică <strong>F = m · a</strong>, cu a în m/s². Când acționează mai multe forțe, F este chiar <strong>rezultanta</strong>.</p>
+<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>Acest paragraf este marcat „pentru curioși” în manual: nu se cere la test, dar te ajută să înțelegi de ce rezultanta contează.</p></div><div><h3>Ce știe știința azi</h3><p>Principiul fundamental al dinamicii (<strong>F = m · a</strong>) se învață pe larg în clasa a IX-a.</p></div></div>
+
+<div class="box rez"><h3>Exemplu rezolvat: sania și doi câini</h3><p>Doi câini trag o sanie de <strong>20 kg</strong>, pe aceeași dreaptă, în același sens, cu <strong>60 N</strong> și <strong>40 N</strong>. Frecarea se neglijează. Cât este rezultanta și cu ce accelerație pornește sania?</p><ol class="rez-pasi"><li>Forțele au același sens: R = F₁ + F₂ = 60 + 40 = <strong>100 N</strong>.</li><li>Accelerația: a = R / m = 100 / 20 = <strong>5 m/s²</strong>.</li><li>Același efect l-ar produce un singur câine care trage cu 100 N.</li></ol></div>
+
+<div class="box randul" data-ok="30" data-tip="num"><h3>Rândul tău: forțe în sensuri opuse</h3><p>Doi copii trag de o ladă în sensuri opuse, cu <strong>80 N</strong> și <strong>50 N</strong>. Cât este rezultanta?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><span class="r-u">N</span><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Forțele pe aceeași dreaptă, în sensuri opuse, se scad.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>R = 80 − 50 = <strong>30 N</strong>, în sensul forței mai mari.</p><p><b>Răspuns: 30 N</b></p></details></div>
+
+<div class="mini" data-at="acceleratie"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Sistem de forțe</strong>: toate forțele care acționează simultan asupra unui corp.</li>
+<li><strong>Forțe concurente</strong>: au <strong>același punct de aplicație</strong>.</li>
+<li><strong>Rezultanta</strong> este forța care produce <strong>singură aceleași efecte</strong> ca sistemul de forțe.</li>
+<li>Mișcarea corpului se produce ca și cum ar acționa <strong>doar rezultanta</strong>.</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: toate forțele care acționează simultan asupra unui corp.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Sistem de forțe</strong>: toate forțele care acționează simultan asupra unui corp.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: au <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Forțe concurente</strong>: au <strong>același punct de aplicație</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> este forța care produce <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> ca sistemul de forțe.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Rezultanta</strong> este forța care produce <strong>singură aceleași efecte</strong> ca sistemul de forțe.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Mișcarea corpului se produce ca și cum ar acționa <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Mișcarea corpului se produce ca și cum ar acționa <strong>doar rezultanta</strong>.</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Rezultanta este întotdeauna suma numerelor.”</s> <strong>Forțele sunt vectori: contează direcția și sensul.</strong></li>
+<li><s>„Dacă asupra unui corp acționează forțe, el se mișcă accelerat.”</s> <strong>Dacă rezultanta e zero, corpul își păstrează starea de mișcare.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u2.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 2).</p>
+
+<a class="urm" href="compunerea-fortelor.html"><small>Lecția următoare</small><b>Compunerea forțelor. Regula paralelogramului →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de fizică pentru clasa a VII-a, Capitolul II, lecția „Mișcarea unui corp sub acțiunea mai multor forțe”.</li>
+<li>Desenul și laboratorul sunt făcute special pentru această pagină și sunt schematice.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>sistem de forțe</dt><dd>totalitatea forțelor care acționează simultan asupra unui corp</dd>
+<dt>forțe concurente</dt><dd>forțe cu același punct de aplicație</dd>
+<dt>rezultantă</dt><dd>forța care produce singură același efect ca sistemul de forțe</dd>
+<dt>accelerație</dt><dd>mărimea care arată cât de repede se schimbă viteza</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de fizică</a> · <a href="../index.html">Învață altfel</a> · <a href="dinamometrul.html">Lecția anterioară: Măsurarea forțelor. Dinamometrul</a> · <a href="compunerea-fortelor.html">Lecția următoare: Compunerea forțelor. Regula paralelogramului</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>

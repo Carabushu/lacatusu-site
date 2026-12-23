@@ -1,0 +1,55 @@
+<div class="lab" id="lab-cutia">
+<h3>Laborator: forțele care acționează asupra unei lăzi</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: calculează forțele</button></div>
+<svg viewBox="0 0 400 230" role="img" aria-label="O ladă pe o suprafață orizontală, cu săgeți pentru greutate, normală, frecare și forța de tracțiune"></svg>
+<div data-ctl>
+<label style="display:block">Masa lăzii: <b data-v="m"></b><input type="range" min="1" max="20" step="1" value="10" data-s="m" style="width:100%"></label>
+<label style="display:block">Coeficientul de frecare μ: <b data-v="u"></b><input type="range" min="0.1" max="0.5" step="0.1" value="0.3" data-s="u" style="width:100%"></label>
+<label style="display:block">Forța de tracțiune (orizontală): <b data-v="F"></b><input type="range" min="0" max="100" step="5" value="20" data-s="F" style="width:100%"></label>
+</div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Model simplificat, cu g = 10 N/kg. Pentru frecarea statică maximă am luat 1,25 · μ · N (puțin mai mare decât frecarea la alunecare, ca în experimente). Săgețile nu sunt la scară.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-cutia'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), ctl = lab.querySelector('[data-ctl]');
+const S = {m: lab.querySelector('[data-s="m"]'), u: lab.querySelector('[data-s="u"]'), F: lab.querySelector('[data-s="F"]')};
+const f1 = n => String(Math.round(n * 100) / 100).replace('.', ',');
+let mode = 'ex', T = null, wins = 0;
+const calc = () => { const m = +S.m.value, u = +S.u.value, F = +S.F.value, G = m * 10, N = G, fmax = 1.25 * u * N, dyn = u * N, move = F > fmax; return {m, u, F, G, N, fmax, dyn, move, Ff: move ? dyn : F, R: move ? F - dyn : 0}; };
+function arrow(x1, y1, x2, y2, c, t, tx, ty, anchor) {
+  const L = Math.hypot(x2 - x1, y2 - y1); if (L < 3) return '';
+  const ux = (x2 - x1) / L, uy = (y2 - y1) / L, h = 11, bx = x2 - ux * h, by = y2 - uy * h;
+  return `<line x1="${x1}" y1="${y1}" x2="${bx}" y2="${by}" stroke="${c}" stroke-width="4" stroke-linecap="round"/><path d="M${x2} ${y2} L${bx - uy * 6} ${by + ux * 6} L${bx + uy * 6} ${by - ux * 6}Z" fill="${c}"/><text x="${tx}" y="${ty}" font-size="16" font-weight="700" fill="${c}" text-anchor="${anchor || 'middle'}">${t}</text>`;
+}
+function draw() {
+  const c = calc();
+  lab.querySelector('[data-v="m"]').textContent = c.m + ' kg'; lab.querySelector('[data-v="u"]').textContent = f1(c.u); lab.querySelector('[data-v="F"]').textContent = c.F + ' N';
+  const w = 70 + c.m * 2, x0 = 200 - w / 2, y0 = 150 - w * 0.55;
+  let g = `<rect x="0" y="150" width="400" height="8" fill="#9aa0a6"/><rect x="${x0}" y="${y0}" width="${w}" height="${150 - y0}" rx="4" fill="#d4a24c" stroke="#7a5a2b" stroke-width="2"/>`;
+  const cy = (y0 + 150) / 2, k = 0.9;
+  g += arrow(200, cy, 200, Math.min(cy + 30 + c.G * 0.25, 222), '#c1121f', 'G', 214, Math.min(cy + 30 + c.G * 0.25, 222) + 4, 'start');
+  g += arrow(200, cy, 200, Math.max(cy - 30 - c.N * 0.25, 14), '#2a8a3e', 'N', 214, Math.max(cy - 30 - c.N * 0.25, 14) + 12, 'start');
+  if (c.F > 0) g += arrow(x0 + w, cy, x0 + w + 20 + c.F * 1.2, cy, '#5a2d91', 'F', x0 + w + 20 + c.F * 1.2 + 14, cy - 8);
+  if (c.Ff > 0) g += arrow(x0, cy + 14, x0 - 20 - c.Ff * 1.2, cy + 14, '#d4730a', 'Ff', x0 - 20 - c.Ff * 1.2 - 4, cy + 4);
+  svg.innerHTML = g;
+  if (mode === 'ex') out.innerHTML = `G = m · g = <b>${f1(c.G)} N</b>; normala N = G = <b>${f1(c.N)} N</b> (suprafață orizontală).<br>` + (c.move ? `Lada alunecă: Ff = μ · N = <b>${f1(c.dyn)} N</b>. Rezultanta pe orizontală: R = F − Ff = <b>${f1(c.R)} N</b>, deci lada accelerează.` : `Lada stă pe loc: frecarea statică este egală cu tracțiunea, Ff = <b>${f1(c.F)} N</b>. Ca să pornească, trebuie F > ${f1(c.fmax)} N.`);
+}
+function ask() {
+  const m = [4, 6, 8, 10, 12, 5][wins % 6], u = [0.2, 0.3, 0.4, 0.5, 0.25, 0.4][wins % 6];
+  T = {m, u, ans: u * m * 10}; S.m.value = m; S.u.value = Math.round(u * 10) / 10; S.F.value = 100; draw();
+  out.innerHTML = `<b>Provocarea ${wins + 1}:</b> o ladă de <b>${m} kg</b>, μ = <b>${f1(u)}</b>, este trasă cu 100 N și alunecă. Cât este forța de frecare la alunecare, în N? (g = 10 N/kg)<br><input type="text" inputmode="decimal" aria-label="răspuns în newtoni" style="width:6em"> N <button data-ok>Verifică</button><div data-r></div>`;
+  out.querySelector('[data-ok]').onclick = () => {
+    const v = parseFloat(out.querySelector('input').value.replace(',', '.')), r = out.querySelector('[data-r]');
+    if (Math.abs(v - T.ans) < 0.01) { r.innerHTML = `<span style="color:var(--good)">✔ Corect: Ff = μ · m · g = ${f1(T.ans)} N.</span> <button data-n>Altă ladă</button>`; r.querySelector('[data-n]').onclick = () => { wins++; ask(); }; }
+    else r.innerHTML = '<span style="color:var(--bad)">✘ Mai încearcă: Ff = μ · N, iar N = m · g.</span>';
+  };
+}
+Object.values(S).forEach(s => s.addEventListener('input', () => { if (mode === 'ex') draw(); }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(y => y.setAttribute('aria-pressed', y === b));
+  mode = b.dataset.m; wins = 0; if (mode === 'joc') ask(); else draw();
+}));
+draw();
+}
+</script>

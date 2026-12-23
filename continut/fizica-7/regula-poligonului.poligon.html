@@ -1,0 +1,61 @@
+<div class="lab" id="lab-poligon">
+<h3>Laborator: forțele una după alta</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: află rezultanta</button></div>
+<svg viewBox="0 0 400 300" role="img" aria-label="Forțele așezate una după alta, formând un poligon deschis; rezultanta unește începutul primei forțe cu vârful ultimei"></svg>
+<div class="tabs" data-k="t" style="flex-wrap:wrap"></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Pătrățel = 2 N. Forțele din Explorează sunt cele din problema din manual: F₁ = 8 N spre Est, F₂ = 10 N spre Nord, F₃ = 20 N spre Vest, F₄ = 6 N spre Sud, F₅ = 4 N spre Sud. Bifează-le ca să le adaugi în poligon.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-poligon'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), tabs = lab.querySelector('[data-k="t"]');
+const COL = ['#2a9d8f', '#e9a03b', '#5a2d91', '#d4730a', '#0b4f8a'], U = 15;
+const BASE = [[8, 0], [0, 10], [-20, 0], [0, -6], [0, -4]];
+const PUZ = [[[3, 0], [0, 4]], [[5, 0], [-5, 0]], [[6, 0], [2, 0], [-4, 0]], [[0, 6], [8, 0]], [[4, 0], [0, 3], [0, 3]]];
+let mode = 'ex', on = [true, true, false, false, false], V = BASE, wins = 0, ans = 0;
+const f1 = n => String(Math.round(n * 10) / 10).replace('.', ',');
+function arr(x1, y1, x2, y2, c, w, dash) {
+  const L = Math.hypot(x2 - x1, y2 - y1); if (L < 3) return '';
+  const ux = (x2 - x1) / L, uy = (y2 - y1) / L, h = 10, bx = x2 - ux * h, by = y2 - uy * h;
+  return `<line x1="${x1}" y1="${y1}" x2="${bx}" y2="${by}" stroke="${c}" stroke-width="${w}" ${dash ? 'stroke-dasharray="7 5"' : ''} stroke-linecap="round"/><path d="M${x2} ${y2} L${bx - uy * 6} ${by + ux * 6} L${bx + uy * 6} ${by - ux * 6}Z" fill="${c}"/>`;
+}
+function draw() {
+  const list = V.map((v, i) => ({v, i})).filter(o => mode === 'joc' || on[o.i]);
+  let x = 0, y = 0, pts = [[0, 0]];
+  list.forEach(o => { x += o.v[0]; y += o.v[1]; pts.push([x, y]); });
+  const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]), mnx = Math.min(...xs), mxx = Math.max(...xs), mny = Math.min(...ys), mxy = Math.max(...ys);
+  const sc = Math.min(U, 340 / Math.max(1, (mxx - mnx)) , 240 / Math.max(1, (mxy - mny))), ox = 200 - (mnx + mxx) / 2 * sc, oy = 150 + (mny + mxy) / 2 * sc;
+  const P = pts.map(p => [ox + p[0] * sc, oy - p[1] * sc]);
+  let g = '';
+  list.forEach((o, k) => g += arr(P[k][0], P[k][1], P[k + 1][0], P[k + 1][1], COL[o.i], 4, false) + `<text x="${(P[k][0] + P[k + 1][0]) / 2 + 12}" y="${(P[k][1] + P[k + 1][1]) / 2 - 8}" font-size="16" font-weight="700" fill="${COL[o.i]}">${mode === 'ex' ? 'F' + '₁₂₃₄₅'[o.i] : ''}</text>`);
+  if (list.length && (Math.abs(x) + Math.abs(y) > 0)) g += arr(P[0][0], P[0][1], P[list.length][0], P[list.length][1], '#c1121f', 5, true) + `<text x="${(P[0][0] + P[list.length][0]) / 2 - 12}" y="${(P[0][1] + P[list.length][1]) / 2 + 20}" font-size="18" font-weight="700" fill="#c1121f">R</text>`;
+  g += `<circle cx="${P[0][0]}" cy="${P[0][1]}" r="5" fill="currentColor"/>`;
+  svg.innerHTML = g;
+  const R = Math.hypot(x, y);
+  if (mode === 'ex') {
+    const dir = (Math.abs(x) < 1e-9 && Math.abs(y) < 1e-9) ? '' : (Math.abs(y) < 1e-9 ? (x > 0 ? ', spre Est' : ', spre Vest') : Math.abs(x) < 1e-9 ? (y > 0 ? ', spre Nord' : ', spre Sud') : '');
+    out.innerHTML = list.length ? `Poligonul are ${list.length} ${list.length === 1 ? 'forță' : 'forțe'}. Rezultanta unește originea primei forțe cu vârful ultimei: <b>R = ${f1(R)} N${dir}</b>${R === 0 ? ' (poligonul se închide: echilibru)' : ''}.` : 'Bifează cel puțin o forță.';
+  }
+}
+function boxes() {
+  tabs.innerHTML = BASE.map((v, i) => `<button data-i="${i}" aria-pressed="${on[i]}" style="border-color:${COL[i]}">F${'₁₂₃₄₅'[i]}</button>`).join('');
+  tabs.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { on[+b.dataset.i] = !on[+b.dataset.i]; boxes(); draw(); });
+}
+function ask() {
+  V = PUZ[wins % PUZ.length]; ans = Math.hypot(V.reduce((s, v) => s + v[0], 0), V.reduce((s, v) => s + v[1], 0)); tabs.innerHTML = ''; draw();
+  const desc = V.map(v => v[0] > 0 ? v[0] + ' N spre Est' : v[0] < 0 ? -v[0] + ' N spre Vest' : v[1] > 0 ? v[1] + ' N spre Nord' : -v[1] + ' N spre Sud').join('; ');
+  out.innerHTML = `<b>Provocarea ${wins + 1}:</b> forțele sunt ${desc}. Cât este mărimea rezultantei?<br><input type="text" inputmode="decimal" aria-label="răspuns în newtoni" style="width:5em"> N <button data-ok>Verifică</button><div data-r></div>`;
+  out.querySelector('[data-ok]').onclick = () => {
+    const v = parseFloat(out.querySelector('input').value.replace(',', '.')), r = out.querySelector('[data-r]');
+    if (Math.abs(v - ans) < 0.01) { r.innerHTML = `<span style="color:var(--good)">✔ Corect: R = ${f1(ans)} N.</span> <button data-n>Altă problemă</button>`; r.querySelector('[data-n]').onclick = () => { wins++; ask(); }; }
+    else r.innerHTML = '<span style="color:var(--bad)">✘ Mai încearcă: privește poligonul; unde se termină ultima forță față de început?</span>';
+  };
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(y => y.setAttribute('aria-pressed', y === b));
+  mode = b.dataset.m; wins = 0;
+  if (mode === 'joc') ask(); else { V = BASE; on = [true, true, false, false, false]; boxes(); draw(); }
+}));
+boxes(); draw();
+}
+</script>

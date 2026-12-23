@@ -1,0 +1,34 @@
+<div class="lab pasi" id="anim-constructie">
+<h3>Animație: construiești paralelogramul</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Construcția rezultantei a două forțe perpendiculare, de 30 N și 40 N, cu regula paralelogramului">
+<g id="pc-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Schemă la scară: 10 N = 15 px (1 cm pe caiet ar putea reprezenta 10 N).</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const u = Pasi.unelte(document.getElementById('pc-desen'));
+const O = [90, 220], A = [180, 220], C = [90, 100], B = [180, 100];
+u.el('circle', {cx: O[0], cy: O[1], r: 5, fill: 'currentColor'});
+u.sageata(O[0], O[1], A[0], A[1], {c: '#2a9d8f', p: 'f1', w: 4});
+u.sageata(O[0], O[1], C[0], C[1], {c: '#e9a03b', p: 'f2', w: 4});
+u.el('text', {x: 135, y: 245, 'font-size': 18, 'font-weight': 700, fill: '#2a9d8f', 'text-anchor': 'middle', 'data-p': 'f1'}, 'F₁ = 30 N');
+u.el('text', {x: 80, y: 165, 'font-size': 17, 'font-weight': 700, fill: '#e9a03b', 'text-anchor': 'end', 'data-p': 'f2'}, 'F₂ = 40 N');
+u.el('line', {x1: C[0], y1: C[1], x2: B[0], y2: B[1], stroke: 'currentColor', 'stroke-dasharray': '6 5', 'stroke-width': 2, 'data-p': 'par'});
+u.el('line', {x1: A[0], y1: A[1], x2: B[0], y2: B[1], stroke: 'currentColor', 'stroke-dasharray': '6 5', 'stroke-width': 2, 'data-p': 'par'});
+u.sageata(O[0], O[1], B[0], B[1], {c: '#c1121f', p: 'r', w: 5});
+u.el('text', {x: 192, y: 165, 'font-size': 20, 'font-weight': 700, fill: '#c1121f', 'data-p': 'r'}, 'R = 50 N');
+u.el('text', {x: 215, y: 60, 'font-size': 17, fill: 'currentColor', 'data-p': 'fin'}, 'R = F₁ + F₂ (vectorial)');
+u.el('text', {x: 215, y: 90, 'font-size': 17, fill: 'currentColor', 'data-p': 'fin'}, 'R = √(30² + 40²) = 50 N');
+Pasi.porneste(document.getElementById('anim-constructie'), {
+  start: {f1: {o: 0}, f2: {o: 0}, par: {o: 0}, r: {o: 0}, fin: {o: 0}},
+  pasi: [
+    {titlu: 'Forțele', text: 'Alegi o scară și desenezi cele două forțe cu <b>același punct de aplicație</b> O: F₁ = 30 N (orizontală) și F₂ = 40 N (verticală), perpendiculare.', fa: {f1: {o: 1}, f2: {o: 1, d: 300}}},
+    {titlu: 'Paralelogramul', text: 'Din vârful lui F₁ duci o paralelă la F₂, iar din vârful lui F₂ o paralelă la F₁. Ele se întâlnesc în B: obții paralelogramul (aici dreptunghi).', fa: {par: {o: 1}}},
+    {titlu: 'Diagonala', text: 'Rezultanta este <b>diagonala care pleacă din O</b>. Măsori cu rigla: 150 px înseamnă 50 N, deci <b>R = 50 N</b>.', fa: {r: {o: 1}}},
+    {titlu: 'Relația', text: 'Scrii relația vectorială <b>R = F₁ + F₂</b> (e o construcție geometrică, nu o adunare de numere). Aici, la 90°, mărimea iese și din teorema lui Pitagora.', fa: {fin: {o: 1}}},
+  ]
+});
+}
+</script>

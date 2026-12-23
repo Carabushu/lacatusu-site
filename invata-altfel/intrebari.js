@@ -40360,6 +40360,189 @@ window.BANK = {
   ],
   "unit": "engleza-7-u7"
  },
+ "actiune-reactiune": {
+  "title": "Principiul acțiunii și al reacțiunii",
+  "subject": "Fizică",
+  "url": "fizica-7/actiune-reactiune.html",
+  "q": [
+   {
+    "id": "fvd-m1",
+    "at": "pereche",
+    "sec": "pereche",
+    "t": "mcq",
+    "q": "Acțiunea și reacțiunea au:",
+    "o": [
+     "aceeași mărime și sens",
+     "aceeași mărime și sensuri opuse",
+     "mărimi diferite",
+     "sens perpendicular"
+    ],
+    "a": 1,
+    "e": "Aceeași direcție și mărime, sensuri contrare."
+   },
+   {
+    "id": "fvd-m2",
+    "at": "pereche",
+    "sec": "pereche",
+    "t": "tf",
+    "q": "Acțiunea și reacțiunea apar simultan.",
+    "a": true,
+    "e": "Apar și dispar în același moment."
+   },
+   {
+    "id": "fvd-m3",
+    "at": "enunt",
+    "sec": "enunt",
+    "t": "tf",
+    "q": "Acțiunea și reacțiunea acționează asupra aceluiași corp.",
+    "a": false,
+    "e": "Acționează asupra corpurilor diferite."
+   },
+   {
+    "id": "fvd-m4",
+    "at": "enunt",
+    "sec": "enunt",
+    "t": "mcq",
+    "q": "Relația matematică a principiului este:",
+    "o": [
+     "F₁ = F₂",
+     "F₁ = −F₂",
+     "F₁ + F₂ = 1",
+     "F₁ = 2F₂"
+    ],
+    "a": 1,
+    "e": "F₁ = −F₂ (vectori)."
+   },
+   {
+    "id": "fvd-m5",
+    "at": "exemple",
+    "sec": "exemple",
+    "t": "mcq",
+    "q": "Reacțiunea forței de apăsare este:",
+    "o": [
+     "greutatea",
+     "normala",
+     "frecarea",
+     "tensiunea"
+    ],
+    "a": 1,
+    "e": "Normala."
+   },
+   {
+    "id": "fvd-m6",
+    "at": "exemple",
+    "sec": "exemple",
+    "t": "tf",
+    "q": "Reacțiunea greutății este aplicată în centrul Pământului.",
+    "a": true,
+    "e": "Corpul atrage Pământul cu −G."
+   },
+   {
+    "id": "fvd-1",
+    "at": "final",
+    "sec": "enunt",
+    "t": "mcq",
+    "q": "Cine a formulat principiile mecanicii?",
+    "o": [
+     "Pascal",
+     "Newton",
+     "Arhimede",
+     "Torricelli"
+    ],
+    "a": 1,
+    "e": "Isaac Newton."
+   },
+   {
+    "id": "fvd-2",
+    "at": "final",
+    "sec": "pereche",
+    "t": "tf",
+    "q": "O forță de acțiune poate exista fără reacțiune.",
+    "a": false,
+    "e": "Forțele apar întotdeauna în pereche."
+   },
+   {
+    "id": "fvd-3",
+    "at": "final",
+    "sec": "enunt",
+    "t": "tf",
+    "q": "Legând două dinamometre identice, ambele indică aceeași valoare.",
+    "a": true,
+    "e": "Acțiunea și reacțiunea sunt egale."
+   },
+   {
+    "id": "fvd-4",
+    "at": "final",
+    "sec": "exemple",
+    "t": "num",
+    "q": "Un corp de 8 kg este atras de Pământ (g = 10 N/kg). Cu ce forță, în N, atrage corpul Pământul?",
+    "a": 80,
+    "e": "G = 80 N; reacțiunea are aceeași mărime."
+   },
+   {
+    "id": "fvd-5",
+    "at": "final",
+    "sec": "exemple",
+    "t": "match",
+    "q": "Potrivește acțiunea cu reacțiunea ei.",
+    "pairs": [
+     [
+      "Pământul atrage corpul",
+      "corpul atrage Pământul"
+     ],
+     [
+      "corpul apasă pe masă",
+      "masa acționează asupra corpului"
+     ],
+     [
+      "tălpile împing podeaua",
+      "podeaua împinge tălpile"
+     ]
+    ],
+    "e": "Fiecare reacțiune acționează pe celălalt corp."
+   },
+   {
+    "id": "fvd-6",
+    "at": "final",
+    "sec": "enunt",
+    "t": "mcq",
+    "q": "Cartea de pe masă este în echilibru pentru că:",
+    "o": [
+     "greutatea și normala acționează asupra ei și se anulează",
+     "acțiunea și reacțiunea se anulează",
+     "nu are inerție",
+     "masa o atrage"
+    ],
+    "a": 0,
+    "e": "Ambele forțe acționează asupra cărții."
+   },
+   {
+    "id": "fvd-7",
+    "at": "final",
+    "sec": "enunt",
+    "t": "tf",
+    "q": "O rachetă poate merge și în vid.",
+    "a": true,
+    "e": "Împinge gazele, iar gazele o împing."
+   },
+   {
+    "id": "fvd-8",
+    "at": "final",
+    "sec": "pereche",
+    "t": "mcq",
+    "q": "Într-o ciocnire dintre un camion și o mașină, forțele de contact sunt:",
+    "o": [
+     "mai mari asupra camionului",
+     "mai mari asupra mașinii",
+     "egale",
+     "zero"
+    ],
+    "a": 2,
+    "e": "Acțiune și reacțiune egale."
+   }
+  ],
+  "unit": "fizica-7-u2"
+ },
  "centrul-greutate": {
   "title": "Centrul de greutate",
   "subject": "Fizică",
@@ -40531,6 +40714,368 @@ window.BANK = {
    }
   ],
   "unit": "fizica-7-u4"
+ },
+ "compunerea-fortelor": {
+  "title": "Compunerea forțelor. Regula paralelogramului",
+  "subject": "Fizică",
+  "url": "fizica-7/compunerea-fortelor.html",
+  "q": [
+   {
+    "id": "fvh-m1",
+    "at": "compunere",
+    "sec": "compunere",
+    "t": "mcq",
+    "q": "A compune două forțe înseamnă a afla:",
+    "o": [
+     "diferența mărimilor",
+     "rezultanta lor",
+     "masa",
+     "frecarea"
+    ],
+    "a": 1,
+    "e": "Rezultanta."
+   },
+   {
+    "id": "fvh-m2",
+    "at": "compunere",
+    "sec": "compunere",
+    "t": "tf",
+    "q": "Relația R = F₁ + F₂ (vectorială) este o adunare de numere.",
+    "a": false,
+    "e": "Este o construcție geometrică."
+   },
+   {
+    "id": "fvh-m3",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Rezultanta este:",
+    "o": [
+     "latura paralelogramului",
+     "diagonala care pleacă din punctul de aplicație",
+     "orice diagonală",
+     "înălțimea"
+    ],
+    "a": 1,
+    "e": "Diagonala din O."
+   },
+   {
+    "id": "fvh-m4",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Mărimea rezultantei se măsoară cu:",
+    "o": [
+     "raportorul",
+     "rigla",
+     "dinamometrul",
+     "compasul"
+    ],
+    "a": 1,
+    "e": "Lungimea diagonalei, cu rigla, apoi la scară."
+   },
+   {
+    "id": "fvh-m5",
+    "at": "unghi",
+    "sec": "unghi",
+    "t": "mcq",
+    "q": "Rezultanta a două forțe este maximă când unghiul dintre ele este:",
+    "o": [
+     "0°",
+     "90°",
+     "120°",
+     "180°"
+    ],
+    "a": 0,
+    "e": "Se adună mărimile."
+   },
+   {
+    "id": "fvh-m6",
+    "at": "unghi",
+    "sec": "unghi",
+    "t": "num",
+    "q": "Forțe de 12 N și 20 N, sensuri opuse, aceeași direcție. Rezultanta (N):",
+    "a": 8,
+    "e": "20 − 12 = 8 N."
+   },
+   {
+    "id": "fvh-1",
+    "at": "final",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Metoda cu compasul pentru paralelogram este:",
+    "o": [
+     "a laturilor egale",
+     "a diagonalelor",
+     "a unghiurilor",
+     "a scării"
+    ],
+    "a": 0,
+    "e": "Arce de cerc cu razele egale cu forțele."
+   },
+   {
+    "id": "fvh-2",
+    "at": "final",
+    "sec": "unghi",
+    "t": "num",
+    "q": "Forțele de 3 N și 4 N sunt perpendiculare. Rezultanta (N):",
+    "a": 5,
+    "e": "√(9 + 16) = 5 N."
+   },
+   {
+    "id": "fvh-3",
+    "at": "final",
+    "sec": "unghi",
+    "t": "tf",
+    "q": "Rezultanta minimă a două forțe se obține la α = 180°.",
+    "a": true,
+    "e": "R = |F₁ − F₂|."
+   },
+   {
+    "id": "fvh-4",
+    "at": "final",
+    "sec": "unghi",
+    "t": "num",
+    "q": "Forțele F₁ = F₂ = 10 N au unghiul de 180° între ele. Rezultanta (N):",
+    "a": 0,
+    "e": "Se anulează."
+   },
+   {
+    "id": "fvh-5",
+    "at": "final",
+    "sec": "regula",
+    "t": "tf",
+    "q": "Regula paralelogramului se aplică oricăror două mărimi vectoriale de același fel.",
+    "a": true,
+    "e": "De exemplu și vitezelor."
+   },
+   {
+    "id": "fvh-6",
+    "at": "final",
+    "sec": "unghi",
+    "t": "mcq",
+    "q": "Forțe de 5 N și 12 N, perpendiculare. Rezultanta:",
+    "o": [
+     "7 N",
+     "13 N",
+     "17 N",
+     "60 N"
+    ],
+    "a": 1,
+    "e": "√(25 + 144) = 13."
+   },
+   {
+    "id": "fvh-7",
+    "at": "final",
+    "sec": "compunere",
+    "t": "match",
+    "q": "Potrivește noțiunea cu descrierea.",
+    "pairs": [
+     [
+      "compunerea forțelor",
+      "aflarea rezultantei"
+     ],
+     [
+      "forțe concurente",
+      "au același punct de aplicație"
+     ],
+     [
+      "regula paralelogramului",
+      "construcția rezultantei a două forțe"
+     ]
+    ],
+    "e": "Noțiunile lecției."
+   },
+   {
+    "id": "fvh-8",
+    "at": "final",
+    "sec": "unghi",
+    "t": "mcq",
+    "q": "Cu cât unghiul dintre două forțe date crește de la 0° la 180°, rezultanta:",
+    "o": [
+     "crește",
+     "scade",
+     "rămâne constantă",
+     "devine nulă mereu"
+    ],
+    "a": 1,
+    "e": "Scade de la F₁ + F₂ la |F₁ − F₂|."
+   }
+  ],
+  "unit": "fizica-7-u2"
+ },
+ "dinamometrul": {
+  "title": "Măsurarea forțelor. Dinamometrul",
+  "subject": "Fizică",
+  "url": "fizica-7/dinamometrul.html",
+  "q": [
+   {
+    "id": "fvf-m1",
+    "at": "dinamometru",
+    "sec": "dinamometru",
+    "t": "mcq",
+    "q": "Înainte de măsurare, acul dinamometrului trebuie să fie:",
+    "o": [
+     "la maxim",
+     "la zero",
+     "oriunde",
+     "la jumătate"
+    ],
+    "a": 1,
+    "e": "În dreptul diviziunii zero."
+   },
+   {
+    "id": "fvf-m2",
+    "at": "dinamometru",
+    "sec": "dinamometru",
+    "t": "tf",
+    "q": "Dinamometrul poate măsura și greutatea unui corp atârnat.",
+    "a": true,
+    "e": "Greutatea este o forță."
+   },
+   {
+    "id": "fvf-m3",
+    "at": "investigatie",
+    "sec": "investigatie",
+    "t": "mcq",
+    "q": "Un corp este tras uniform și dinamometrul indică 3 N. Forța de frecare este:",
+    "o": [
+     "1,5 N",
+     "3 N",
+     "6 N",
+     "0 N"
+    ],
+    "a": 1,
+    "e": "Mișcare uniformă: tracțiunea egală cu frecarea."
+   },
+   {
+    "id": "fvf-m4",
+    "at": "investigatie",
+    "sec": "investigatie",
+    "t": "tf",
+    "q": "Cât timp corpul rămâne în repaus, frecarea statică este egală cu tracțiunea.",
+    "a": true,
+    "e": "R = 0 pe orizontală."
+   },
+   {
+    "id": "fvf-m5",
+    "at": "concluzii",
+    "sec": "concluzii",
+    "t": "mcq",
+    "q": "Frecarea statică maximă este, în general:",
+    "o": [
+     "mai mică decât cea la alunecare",
+     "puțin mai mare decât cea la alunecare",
+     "zero",
+     "egală cu greutatea"
+    ],
+    "a": 1,
+    "e": "μ < μs."
+   },
+   {
+    "id": "fvf-m6",
+    "at": "concluzii",
+    "sec": "concluzii",
+    "t": "num",
+    "q": "Un corp are N = 50 N și μs = 0,8. Ffs max, în N, este:",
+    "a": 40,
+    "e": "0,8 · 50 = 40 N."
+   },
+   {
+    "id": "fvf-1",
+    "at": "final",
+    "sec": "concluzii",
+    "t": "tf",
+    "q": "Frecarea la alunecare crește când crește forța de apăsare.",
+    "a": true,
+    "e": "Ff = μ · N."
+   },
+   {
+    "id": "fvf-2",
+    "at": "final",
+    "sec": "concluzii",
+    "t": "mcq",
+    "q": "Care NU influențează frecarea?",
+    "o": [
+     "natura suprafețelor",
+     "forța de apăsare",
+     "starea de repaus sau mișcare",
+     "culoarea corpului"
+    ],
+    "a": 3,
+    "e": "Culoarea nu contează."
+   },
+   {
+    "id": "fvf-3",
+    "at": "final",
+    "sec": "investigatie",
+    "t": "num",
+    "q": "Un dinamometru orizontal indică 12 N în timp ce trage uniform un corp. Cât este frecarea, în N?",
+    "a": 12,
+    "e": "R = 0."
+   },
+   {
+    "id": "fvf-4",
+    "at": "final",
+    "sec": "concluzii",
+    "t": "num",
+    "q": "Un corp de 5 kg are μ = 0,3 (g = 10 N/kg). Cât este Ff la alunecare, în N?",
+    "a": 15,
+    "e": "N = 50; Ff = 15 N."
+   },
+   {
+    "id": "fvf-5",
+    "at": "final",
+    "sec": "concluzii",
+    "t": "match",
+    "q": "Potrivește frecarea cu situația.",
+    "pairs": [
+     [
+      "frecare statică",
+      "corpul rămâne în repaus"
+     ],
+     [
+      "frecare la alunecare",
+      "corpul alunecă"
+     ]
+    ],
+    "e": "Statică: repaus; la alunecare: mișcare relativă."
+   },
+   {
+    "id": "fvf-6",
+    "at": "final",
+    "sec": "concluzii",
+    "t": "tf",
+    "q": "Pe gheață, μ este mai mic decât pe oțel.",
+    "a": true,
+    "e": "Gheață pe gheață: 0,03; oțel pe oțel: 0,57."
+   },
+   {
+    "id": "fvf-7",
+    "at": "final",
+    "sec": "dinamometru",
+    "t": "mcq",
+    "q": "Instrumentul pentru măsurarea forței este:",
+    "o": [
+     "termometrul",
+     "dinamometrul",
+     "cronometrul",
+     "rigla"
+    ],
+    "a": 1,
+    "e": "Dinamometrul."
+   },
+   {
+    "id": "fvf-8",
+    "at": "final",
+    "sec": "investigatie",
+    "t": "tf",
+    "q": "În repaus, dacă mărești tracțiunea, frecarea statică crește (până la valoarea ei maximă).",
+    "a": true,
+    "e": "Se opune mereu forței aplicate, până la Ffs max."
+   }
+  ],
+  "unit": "fizica-7-u2"
  },
  "echilibru-energie": {
   "title": "Echilibrul corpurilor și energia potențială",
@@ -40850,6 +41395,922 @@ window.BANK = {
    }
   ],
   "unit": "fizica-7-u4"
+ },
+ "exemple-forte": {
+  "title": "Exemple de forțe: greutatea, normala, frecarea, tensiunea, forța elastică",
+  "subject": "Fizică",
+  "url": "fizica-7/exemple-forte.html",
+  "q": [
+   {
+    "id": "fve-m1",
+    "at": "greutatea",
+    "sec": "greutatea",
+    "t": "num",
+    "q": "Greutatea unui corp cu masa de 12 kg (g = 10 N/kg), în N, este:",
+    "a": 120,
+    "e": "G = 12 · 10 = 120 N."
+   },
+   {
+    "id": "fve-m2",
+    "at": "greutatea",
+    "sec": "greutatea",
+    "t": "mcq",
+    "q": "Greutatea este îndreptată:",
+    "o": [
+     "în sus",
+     "în jos, spre centrul Pământului",
+     "orizontal",
+     "oblic"
+    ],
+    "a": 1,
+    "e": "Spre centrul Pământului."
+   },
+   {
+    "id": "fve-m3",
+    "at": "normala",
+    "sec": "normala",
+    "t": "tf",
+    "q": "Normala este perpendiculară pe suprafața de contact.",
+    "a": true,
+    "e": "De aceea se numește normală."
+   },
+   {
+    "id": "fve-m4",
+    "at": "normala",
+    "sec": "normala",
+    "t": "mcq",
+    "q": "Reacțiunea forței de apăsare este:",
+    "o": [
+     "greutatea",
+     "normala",
+     "frecarea",
+     "tensiunea"
+    ],
+    "a": 1,
+    "e": "N = −F_apăsare."
+   },
+   {
+    "id": "fve-m5",
+    "at": "frecarea",
+    "sec": "frecarea",
+    "t": "mcq",
+    "q": "Frecarea la alunecare are sensul:",
+    "o": [
+     "al vitezei",
+     "contrar vitezei",
+     "perpendicular pe suprafață",
+     "în jos"
+    ],
+    "a": 1,
+    "e": "Se opune alunecării."
+   },
+   {
+    "id": "fve-m6",
+    "at": "frecarea",
+    "sec": "frecarea",
+    "t": "num",
+    "q": "Un corp de 20 kg alunecă pe o suprafață orizontală cu μ = 0,25 (g = 10 N/kg). Forța de frecare, în N:",
+    "a": 50,
+    "e": "N = 200 N; Ff = 0,25 · 200 = 50 N."
+   },
+   {
+    "id": "fve-m7",
+    "at": "tensiunea",
+    "sec": "tensiunea",
+    "t": "tf",
+    "q": "Într-un fir ideal, tensiunea are aceeași valoare în orice punct al firului.",
+    "a": true,
+    "e": "Fir fără masă și inextensibil."
+   },
+   {
+    "id": "fve-m8",
+    "at": "elastica",
+    "sec": "elastica",
+    "t": "num",
+    "q": "Un resort cu k = 100 N/m este alungit cu 0,1 m. Forța elastică, în N:",
+    "a": 10,
+    "e": "Fe = 100 · 0,1 = 10 N."
+   },
+   {
+    "id": "fve-1",
+    "at": "final",
+    "sec": "greutatea",
+    "t": "mcq",
+    "q": "Unitatea constantei elastice k este:",
+    "o": [
+     "N",
+     "N/m",
+     "m/N",
+     "kg"
+    ],
+    "a": 1,
+    "e": "k = Fe / Δℓ, în N/m."
+   },
+   {
+    "id": "fve-2",
+    "at": "final",
+    "sec": "normala",
+    "t": "tf",
+    "q": "Pe o suprafață orizontală, dacă nu acționează alte forțe verticale, N = G.",
+    "a": true,
+    "e": "Greutatea este echilibrată de normală."
+   },
+   {
+    "id": "fve-3",
+    "at": "final",
+    "sec": "frecarea",
+    "t": "mcq",
+    "q": "Coeficientul de frecare la alunecare:",
+    "o": [
+     "se măsoară în N",
+     "se măsoară în kg",
+     "nu are unitate de măsură",
+     "se măsoară în m"
+    ],
+    "a": 2,
+    "e": "Este raportul a două forțe: adimensional."
+   },
+   {
+    "id": "fve-4",
+    "at": "final",
+    "sec": "frecarea",
+    "t": "num",
+    "q": "O piatră de 18 kg alunecă pe gheață cu μ = 0,1 (g = 10 N/kg). Forța de frecare, în N:",
+    "a": 18,
+    "e": "N = 180 N; Ff = 18 N."
+   },
+   {
+    "id": "fve-5",
+    "at": "final",
+    "sec": "elastica",
+    "t": "num",
+    "q": "Un resort are ℓ₀ = 10 cm și k = 50 N/m. Când are 14 cm, forța elastică (în N) este:",
+    "a": 2,
+    "e": "Δℓ = 0,04 m; Fe = 2 N."
+   },
+   {
+    "id": "fve-6",
+    "at": "final",
+    "sec": "tensiunea",
+    "t": "mcq",
+    "q": "Sensul tensiunii la capătul unui fir este:",
+    "o": [
+     "spre exteriorul firului",
+     "spre interiorul firului",
+     "perpendicular pe fir",
+     "în jos"
+    ],
+    "a": 1,
+    "e": "Spre interiorul firului."
+   },
+   {
+    "id": "fve-7",
+    "at": "final",
+    "sec": "frecarea",
+    "t": "match",
+    "q": "Potrivește forța cu formula ei.",
+    "pairs": [
+     [
+      "greutatea",
+      "G = m · g"
+     ],
+     [
+      "frecarea la alunecare",
+      "Ff = μ · N"
+     ],
+     [
+      "forța elastică",
+      "Fe = k · Δℓ"
+     ]
+    ],
+    "e": "Cele trei formule ale lecției."
+   },
+   {
+    "id": "fve-8",
+    "at": "final",
+    "sec": "greutatea",
+    "t": "tf",
+    "q": "Valoarea lui g la poli este puțin mai mare decât la Ecuator.",
+    "a": true,
+    "e": "9,83 m/s² la poli, 9,78 m/s² la Ecuator."
+   }
+  ],
+  "unit": "fizica-7-u2"
+ },
+ "forta-interactiune": {
+  "title": "Forța, măsură a interacțiunii. Forțe de contact și de acțiune la distanță",
+  "subject": "Fizică",
+  "url": "fizica-7/forta-interactiune.html",
+  "q": [
+   {
+    "id": "fvb-m1",
+    "at": "forta",
+    "sec": "forta",
+    "t": "mcq",
+    "q": "Unitatea de măsură a forței în SI este:",
+    "o": [
+     "kg",
+     "newtonul",
+     "metrul",
+     "joule"
+    ],
+    "a": 1,
+    "e": "Newtonul (N)."
+   },
+   {
+    "id": "fvb-m2",
+    "at": "forta",
+    "sec": "forta",
+    "t": "mcq",
+    "q": "Cu ce instrument se măsoară forța?",
+    "o": [
+     "balanța",
+     "termometrul",
+     "dinamometrul",
+     "rigla"
+    ],
+    "a": 2,
+    "e": "Dinamometrul."
+   },
+   {
+    "id": "fvb-m3",
+    "at": "vector",
+    "sec": "vector",
+    "t": "tf",
+    "q": "Forța este o mărime vectorială.",
+    "a": true,
+    "e": "Are punct de aplicație, direcție, sens și mărime."
+   },
+   {
+    "id": "fvb-m4",
+    "at": "vector",
+    "sec": "vector",
+    "t": "num",
+    "q": "O forță de 90 N este reprezentată la scara 1 cm = 30 N. Cât de lungă este săgeata, în cm?",
+    "a": 3,
+    "e": "90 : 30 = 3 cm."
+   },
+   {
+    "id": "fvb-m5",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Care este o forță de acțiune la distanță?",
+    "o": [
+     "frecarea",
+     "tensiunea în fir",
+     "greutatea",
+     "forța cu care împingi o ușă"
+    ],
+    "a": 2,
+    "e": "Greutatea acționează prin câmp gravitațional."
+   },
+   {
+    "id": "fvb-m6",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "Forța de frecare este o forță de contact.",
+    "a": true,
+    "e": "Apare între corpuri care se ating."
+   },
+   {
+    "id": "fvb-1",
+    "at": "final",
+    "sec": "vector",
+    "t": "mcq",
+    "q": "Care dintre acestea NU este o caracteristică a forței?",
+    "o": [
+     "punctul de aplicație",
+     "direcția",
+     "culoarea",
+     "mărimea"
+    ],
+    "a": 2,
+    "e": "Cele patru caracteristici: punct de aplicație, direcție, sens, mărime."
+   },
+   {
+    "id": "fvb-2",
+    "at": "final",
+    "sec": "forta",
+    "t": "tf",
+    "q": "Forța este o măsură a interacțiunii dintre corpuri.",
+    "a": true,
+    "e": "Definiția din manual."
+   },
+   {
+    "id": "fvb-3",
+    "at": "final",
+    "sec": "vector",
+    "t": "num",
+    "q": "Forța de 250 N se desenează la scara 1 cm = 50 N. Câți cm are săgeata?",
+    "a": 5,
+    "e": "250 : 50 = 5 cm."
+   },
+   {
+    "id": "fvb-4",
+    "at": "final",
+    "sec": "vector",
+    "t": "mcq",
+    "q": "Două forțe au aceeași mărime și aceeași direcție, dar sensuri opuse. Ce caracteristică diferă?",
+    "o": [
+     "mărimea",
+     "sensul",
+     "unitatea",
+     "scara"
+    ],
+    "a": 1,
+    "e": "Sensul."
+   },
+   {
+    "id": "fvb-5",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "match",
+    "q": "Potrivește forța cu tipul ei.",
+    "pairs": [
+     [
+      "greutatea",
+      "la distanță"
+     ],
+     [
+      "forța cu care împingi un cărucior",
+      "de contact"
+     ],
+     [
+      "frecarea",
+      "de contact"
+     ]
+    ],
+    "e": "Greutatea acționează prin câmp gravitațional; celelalte, prin contact."
+   },
+   {
+    "id": "fvb-6",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "Interacțiunii dintre un copil și geamantanul pe care îl trage îi corespunde o forță de acțiune la distanță.",
+    "a": false,
+    "e": "Copilul și geamantanul se ating: forță de contact."
+   },
+   {
+    "id": "fvb-7",
+    "at": "final",
+    "sec": "vector",
+    "t": "mcq",
+    "q": "Cu ce se notează forța?",
+    "o": [
+     "m",
+     "F",
+     "v",
+     "N"
+    ],
+    "a": 1,
+    "e": "Cu F; N este unitatea ei."
+   },
+   {
+    "id": "fvb-8",
+    "at": "final",
+    "sec": "forta",
+    "t": "num",
+    "q": "Un corp de 300 g are greutatea de aproximativ câți newtoni (g = 10 N/kg)?",
+    "a": 3,
+    "e": "m = 0,3 kg; G = 0,3 · 10 = 3 N."
+   }
+  ],
+  "unit": "fizica-7-u2"
+ },
+ "forte-multiple": {
+  "title": "Mișcarea unui corp sub acțiunea mai multor forțe",
+  "subject": "Fizică",
+  "url": "fizica-7/forte-multiple.html",
+  "q": [
+   {
+    "id": "fvg-m1",
+    "at": "sistem",
+    "sec": "sistem",
+    "t": "tf",
+    "q": "Forțele concurente au același punct de aplicație.",
+    "a": true,
+    "e": "Definiția forțelor concurente."
+   },
+   {
+    "id": "fvg-m2",
+    "at": "sistem",
+    "sec": "sistem",
+    "t": "mcq",
+    "q": "Totalitatea forțelor care acționează simultan asupra unui corp se numește:",
+    "o": [
+     "rezultantă",
+     "sistem de forțe",
+     "interacțiune",
+     "inerție"
+    ],
+    "a": 1,
+    "e": "Sistem de forțe."
+   },
+   {
+    "id": "fvg-m3",
+    "at": "rezultanta",
+    "sec": "rezultanta",
+    "t": "mcq",
+    "q": "Rezultanta este forța care:",
+    "o": [
+     "anulează toate forțele",
+     "produce singură aceleași efecte ca sistemul",
+     "e cea mai mare din sistem",
+     "e cea mai mică din sistem"
+    ],
+    "a": 1,
+    "e": "Definiția rezultantei."
+   },
+   {
+    "id": "fvg-m4",
+    "at": "rezultanta",
+    "sec": "rezultanta",
+    "t": "num",
+    "q": "Două forțe de 30 N și 50 N au același sens și aceeași direcție. Rezultanta (N):",
+    "a": 80,
+    "e": "30 + 50 = 80 N."
+   },
+   {
+    "id": "fvg-m5",
+    "at": "acceleratie",
+    "sec": "acceleratie",
+    "t": "tf",
+    "q": "La aceeași forță, un corp cu masă mai mică se accelerează mai tare.",
+    "a": true,
+    "e": "Accelerația e invers proporțională cu masa."
+   },
+   {
+    "id": "fvg-m6",
+    "at": "acceleratie",
+    "sec": "acceleratie",
+    "t": "num",
+    "q": "O forță rezultantă de 40 N acționează asupra unui corp de 8 kg. Accelerația (m/s²) este:",
+    "a": 5,
+    "e": "a = 40 / 8 = 5 m/s²."
+   },
+   {
+    "id": "fvg-1",
+    "at": "final",
+    "sec": "sistem",
+    "t": "mcq",
+    "q": "Forțele concurente sunt forțele care:",
+    "o": [
+     "au aceeași mărime",
+     "au același punct de aplicație",
+     "au același sens",
+     "sunt perpendiculare"
+    ],
+    "a": 1,
+    "e": "Același punct de aplicație."
+   },
+   {
+    "id": "fvg-2",
+    "at": "final",
+    "sec": "rezultanta",
+    "t": "tf",
+    "q": "Un sistem de forțe poate fi înlocuit cu rezultanta lui, fără să se schimbe efectul.",
+    "a": true,
+    "e": "Așa e definită rezultanta."
+   },
+   {
+    "id": "fvg-3",
+    "at": "final",
+    "sec": "rezultanta",
+    "t": "num",
+    "q": "Forțele de 12 N și 12 N au sensuri opuse, pe aceeași dreaptă. Rezultanta (N):",
+    "a": 0,
+    "e": "Se anulează."
+   },
+   {
+    "id": "fvg-4",
+    "at": "final",
+    "sec": "acceleratie",
+    "t": "mcq",
+    "q": "Direcția și sensul accelerației coincid cu ale:",
+    "o": [
+     "vitezei inițiale",
+     "forței rezultante",
+     "greutății",
+     "frecării"
+    ],
+    "a": 1,
+    "e": "Cu ale forței."
+   },
+   {
+    "id": "fvg-5",
+    "at": "final",
+    "sec": "rezultanta",
+    "t": "match",
+    "q": "Potrivește situația cu rezultanta.",
+    "pairs": [
+     [
+      "F₁ = 10 N și F₂ = 10 N, același sens",
+      "20 N"
+     ],
+     [
+      "F₁ = 10 N și F₂ = 10 N, sensuri opuse",
+      "0 N"
+     ],
+     [
+      "F₁ = 15 N și F₂ = 5 N, sensuri opuse",
+      "10 N"
+     ]
+    ],
+    "e": "La aceeași dreaptă, se adună sau se scad."
+   },
+   {
+    "id": "fvg-6",
+    "at": "final",
+    "sec": "rezultanta",
+    "t": "tf",
+    "q": "Efectele rezultantei pot fi și statice, și dinamice.",
+    "a": true,
+    "e": "Ca la orice forță."
+   },
+   {
+    "id": "fvg-7",
+    "at": "final",
+    "sec": "acceleratie",
+    "t": "num",
+    "q": "Rezultanta este 60 N, iar masa 12 kg. Accelerația (m/s²):",
+    "a": 5,
+    "e": "60 / 12 = 5."
+   },
+   {
+    "id": "fvg-8",
+    "at": "final",
+    "sec": "sistem",
+    "t": "tf",
+    "q": "Un corp asupra căruia acționează mai multe forțe se mișcă întotdeauna accelerat.",
+    "a": false,
+    "e": "Dacă rezultanta este zero, nu."
+   }
+  ],
+  "unit": "fizica-7-u2"
+ },
+ "interactiunea": {
+  "title": "Interacțiunea. Efectele interacțiunii",
+  "subject": "Fizică",
+  "url": "fizica-7/interactiunea.html",
+  "q": [
+   {
+    "id": "fva-m1",
+    "at": "interactiune",
+    "sec": "interactiune",
+    "t": "tf",
+    "q": "Dacă o mână acționează asupra unui perete, și peretele acționează asupra mâinii.",
+    "a": true,
+    "e": "Interacțiunea este acțiune reciprocă între două corpuri."
+   },
+   {
+    "id": "fva-m2",
+    "at": "interactiune",
+    "sec": "interactiune",
+    "t": "mcq",
+    "q": "Interacțiunea dintre piciorul unui fotbalist și minge este:",
+    "o": [
+     "la distanță",
+     "prin contact",
+     "gravitațională",
+     "magnetică"
+    ],
+    "a": 1,
+    "e": "Piciorul și mingea se ating."
+   },
+   {
+    "id": "fva-m3",
+    "at": "campuri",
+    "sec": "campuri",
+    "t": "mcq",
+    "q": "Un magnet atrage un cui de la 2 cm. Interacțiunea se realizează prin:",
+    "o": [
+     "câmp magnetic",
+     "câmp gravitațional",
+     "contact",
+     "frecare"
+    ],
+    "a": 0,
+    "e": "Magnetul interacționează la distanță prin câmpul magnetic."
+   },
+   {
+    "id": "fva-m4",
+    "at": "campuri",
+    "sec": "campuri",
+    "t": "match",
+    "q": "Potrivește câmpul cu exemplul.",
+    "pairs": [
+     [
+      "gravitațional",
+      "căderea unui măr"
+     ],
+     [
+      "magnetic",
+      "magnet și cui"
+     ],
+     [
+      "electric",
+      "balon frecat și hârtie"
+     ]
+    ],
+    "e": "Fiecare câmp produce interacțiuni la distanță."
+   },
+   {
+    "id": "fva-m5",
+    "at": "efecte",
+    "sec": "efecte",
+    "t": "tf",
+    "q": "Plastilina strivită care rămâne turtită s-a deformat plastic.",
+    "a": true,
+    "e": "Nu a revenit la forma inițială: deformare plastică."
+   },
+   {
+    "id": "fva-m6",
+    "at": "efecte",
+    "sec": "efecte",
+    "t": "mcq",
+    "q": "Efectul dinamic al interacțiunii este:",
+    "o": [
+     "deformarea corpului",
+     "schimbarea stării de mișcare",
+     "schimbarea culorii",
+     "încălzirea corpului"
+    ],
+    "a": 1,
+    "e": "Efectele dinamice schimbă viteza sau traiectoria."
+   },
+   {
+    "id": "fva-m7",
+    "at": "diagrama",
+    "sec": "diagrama",
+    "t": "mcq",
+    "q": "În diagrama obiect-interacțiuni, interacțiunea la distanță se reprezintă printr-o:",
+    "o": [
+     "linie continuă",
+     "linie punctată",
+     "săgeată dublă",
+     "linie ondulată"
+    ],
+    "a": 1,
+    "e": "Contactul: linie continuă; la distanță: linie punctată."
+   },
+   {
+    "id": "fva-1",
+    "at": "final",
+    "sec": "interactiune",
+    "t": "mcq",
+    "q": "Interacțiunea este:",
+    "o": [
+     "acțiunea unui corp asupra altuia",
+     "acțiunea reciprocă dintre două corpuri",
+     "mișcarea unui corp",
+     "o deformare"
+    ],
+    "a": 1,
+    "e": "Definiția din manual."
+   },
+   {
+    "id": "fva-2",
+    "at": "final",
+    "sec": "campuri",
+    "t": "tf",
+    "q": "Interacțiunea dintre Pământ și un corp aflat în aer este o interacțiune prin contact.",
+    "a": false,
+    "e": "Este la distanță, prin câmp gravitațional."
+   },
+   {
+    "id": "fva-3",
+    "at": "final",
+    "sec": "efecte",
+    "t": "mcq",
+    "q": "O minge de tenis lovită cu racheta pornește cu viteză mare și se deformează puțin, apoi revine. Efectele sunt:",
+    "o": [
+     "numai statice",
+     "numai dinamice",
+     "dinamic (viteza) și static elastic",
+     "dinamic și static plastic"
+    ],
+    "a": 2,
+    "e": "Viteza se schimbă (dinamic); deformarea e elastică, pentru că mingea revine."
+   },
+   {
+    "id": "fva-4",
+    "at": "final",
+    "sec": "efecte",
+    "t": "tf",
+    "q": "O tablă de metal lovită cu ciocanul, care rămâne cu o adâncitură, s-a deformat elastic.",
+    "a": false,
+    "e": "Adâncitura rămâne: deformare plastică."
+   },
+   {
+    "id": "fva-5",
+    "at": "final",
+    "sec": "campuri",
+    "t": "match",
+    "q": "Potrivește tipul de interacțiune cu exemplul.",
+    "pairs": [
+     [
+      "prin contact",
+      "mâna care împinge un cărucior"
+     ],
+     [
+      "la distanță",
+      "Pământul care atrage un măr"
+     ]
+    ],
+    "e": "Contact: corpurile se ating; la distanță: acționează câmpul."
+   },
+   {
+    "id": "fva-6",
+    "at": "final",
+    "sec": "diagrama",
+    "t": "num",
+    "q": "Un copil stă pe un scaun și ține o minge în mână. Câte interacțiuni la distanță are mingea?",
+    "a": 1,
+    "e": "Numai cu Pământul (gravitațional). Cu mâna și cu aerul are contact."
+   },
+   {
+    "id": "fva-7",
+    "at": "final",
+    "sec": "diagrama",
+    "t": "mcq",
+    "q": "O carte stă pe o masă. Cu câte corpuri interacționează cartea (masa, Pământul)?",
+    "o": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "a": 1,
+    "e": "Cu masa (contact) și cu Pământul (la distanță), dacă neglijăm aerul."
+   },
+   {
+    "id": "fva-8",
+    "at": "final",
+    "sec": "efecte",
+    "t": "mcq",
+    "q": "Resortul apăsat care revine la lungimea inițială se deformează:",
+    "o": [
+     "plastic",
+     "elastic",
+     "dinamic",
+     "la distanță"
+    ],
+    "a": 1,
+    "e": "Revine: deformare elastică."
+   }
+  ],
+  "unit": "fizica-7-u2"
+ },
+ "interactiuni-recap": {
+  "title": "Recapitulare: Interacțiuni",
+  "subject": "Fizică",
+  "url": "fizica-7/interactiuni-recap.html",
+  "q": [
+   {
+    "id": "fvz-m1",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește noțiunea cu relația ei.",
+    "pairs": [
+     [
+      "greutatea",
+      "G = m · g"
+     ],
+     [
+      "frecarea la alunecare",
+      "Ff = μ · N"
+     ],
+     [
+      "forța elastică",
+      "Fe = k · Δℓ"
+     ],
+     [
+      "greutatea tangențială",
+      "Gt = G · sin α"
+     ]
+    ],
+    "e": "Cele patru formule."
+   },
+   {
+    "id": "fvz-m2",
+    "at": "test",
+    "sec": "test",
+    "t": "num",
+    "q": "Un corp de 100 g pe un plan lung de 5 m și înalt de 3 m. Gt, în N (g = 10 N/kg):",
+    "a": 0.6,
+    "e": "G = 1 N; Gt = 1 · 3 / 5 = 0,6 N."
+   },
+   {
+    "id": "fvz-m3",
+    "at": "teste",
+    "sec": "teste",
+    "t": "tf",
+    "q": "Testele recapitulative ale unității dau 1 punct din oficiu.",
+    "a": true,
+    "e": "9 puncte pentru întrebări, 1 din oficiu."
+   },
+   {
+    "id": "fvz-1",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Acțiunea și reacțiunea:",
+    "o": [
+     "acționează pe același corp",
+     "au sensuri opuse și acționează pe corpuri diferite",
+     "au mărimi diferite",
+     "apar la momente diferite"
+    ],
+    "a": 1,
+    "e": "F₁ = −F₂, pe corpuri diferite."
+   },
+   {
+    "id": "fvz-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "O forță de 100 N face 60° cu orizontala (cos 60° = 0,5). Componenta orizontală (N):",
+    "a": 50,
+    "e": "Fx = F · cos α."
+   },
+   {
+    "id": "fvz-3",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Rezultanta a două forțe perpendiculare de 6 N și 8 N este:",
+    "o": [
+     "14 N",
+     "2 N",
+     "10 N",
+     "48 N"
+    ],
+    "a": 2,
+    "e": "√(36 + 64) = 10 N."
+   },
+   {
+    "id": "fvz-4",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Un corp asupra căruia rezultanta forțelor este zero poate fi în mișcare.",
+    "a": true,
+    "e": "Rectilinie uniformă."
+   },
+   {
+    "id": "fvz-5",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Frecarea statică maximă față de frecarea la alunecare este, în general:",
+    "o": [
+     "mai mică",
+     "puțin mai mare",
+     "zero",
+     "egală cu greutatea"
+    ],
+    "a": 1,
+    "e": "μs > μ."
+   },
+   {
+    "id": "fvz-6",
+    "at": "final",
+    "sec": "test",
+    "t": "num",
+    "q": "Un corp de 10 kg pe un plan cu sin α = 0,6. Gt (N, g = 10 N/kg):",
+    "a": 60,
+    "e": "G = 100 N; Gt = 60 N."
+   },
+   {
+    "id": "fvz-7",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Greutatea unui corp acționează la distanță, prin câmpul gravitațional.",
+    "a": true,
+    "e": "Greutatea este forță la distanță."
+   },
+   {
+    "id": "fvz-8",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Normala este reacțiunea:",
+    "o": [
+     "greutății",
+     "forței de apăsare",
+     "frecării",
+     "tensiunii"
+    ],
+    "a": 1,
+    "e": "N = −F_apăsare."
+   }
+  ],
+  "unit": "fizica-7-u2"
  },
  "legea-arhimede": {
   "title": "Legea lui Arhimede. Aplicații",
@@ -41590,6 +43051,192 @@ window.BANK = {
   ],
   "unit": "fizica-7-u4"
  },
+ "plan-inclinat": {
+  "title": "Mișcarea pe planul înclinat. Descompunerea unei forțe după două direcții perpendiculare",
+  "subject": "Fizică",
+  "url": "fizica-7/plan-inclinat.html",
+  "q": [
+   {
+    "id": "fvj-m1",
+    "at": "descompunere",
+    "sec": "descompunere",
+    "t": "mcq",
+    "q": "Componenta orizontală a unei forțe F care face unghiul α cu orizontala este:",
+    "o": [
+     "F · sin α",
+     "F · cos α",
+     "F · tg α",
+     "F / cos α"
+    ],
+    "a": 1,
+    "e": "Fx = F · cos α."
+   },
+   {
+    "id": "fvj-m2",
+    "at": "descompunere",
+    "sec": "descompunere",
+    "t": "num",
+    "q": "F = 200 N, α = 60° (sin 60° ≈ 0,87; cos 60° = 0,5). Fx (N):",
+    "a": 100,
+    "e": "200 · 0,5 = 100 N."
+   },
+   {
+    "id": "fvj-m3",
+    "at": "plan",
+    "sec": "plan",
+    "t": "mcq",
+    "q": "Componenta greutății care apasă corpul pe planul înclinat este:",
+    "o": [
+     "Gt",
+     "Gn",
+     "G",
+     "Ff"
+    ],
+    "a": 1,
+    "e": "Greutatea normală, Gn."
+   },
+   {
+    "id": "fvj-m4",
+    "at": "plan",
+    "sec": "plan",
+    "t": "num",
+    "q": "Un corp de 10 kg pe un plan cu sin α = 0,5 (g = 10 N/kg). Gt (N):",
+    "a": 50,
+    "e": "G = 100 N; Gt = 50 N."
+   },
+   {
+    "id": "fvj-m5",
+    "at": "plan",
+    "sec": "plan",
+    "t": "tf",
+    "q": "Pe un plan orizontal (α = 0) greutatea tangențială este zero.",
+    "a": true,
+    "e": "sin 0 = 0."
+   },
+   {
+    "id": "fvj-m6",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Gt = 200 N și Ff = 98 N pe plan. Rezultanta (N):",
+    "a": 102,
+    "e": "200 − 98 = 102 N."
+   },
+   {
+    "id": "fvj-m7",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "tf",
+    "q": "Perpendicular pe plan, rezultanta forțelor care acționează asupra corpului care coboară este zero.",
+    "a": true,
+    "e": "Gn și N se anulează."
+   },
+   {
+    "id": "fvj-1",
+    "at": "final",
+    "sec": "plan",
+    "t": "mcq",
+    "q": "Care componentă determină mișcarea saniei pe pârtie?",
+    "o": [
+     "Gn",
+     "Gt",
+     "N",
+     "Fe"
+    ],
+    "a": 1,
+    "e": "Greutatea tangențială."
+   },
+   {
+    "id": "fvj-2",
+    "at": "final",
+    "sec": "plan",
+    "t": "mcq",
+    "q": "Gt, în funcție de înălțimea H și lungimea L a planului, este:",
+    "o": [
+     "G · L / H",
+     "G · H / L",
+     "G · H · L",
+     "G / L"
+    ],
+    "a": 1,
+    "e": "sin α = H / L."
+   },
+   {
+    "id": "fvj-3",
+    "at": "final",
+    "sec": "plan",
+    "t": "tf",
+    "q": "Normala pe planul înclinat este egală cu Gn.",
+    "a": true,
+    "e": "Este reacțiunea apăsării."
+   },
+   {
+    "id": "fvj-4",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Un corp de 40 kg pe un plan cu sin α = 0,6; fără frecare (g = 10 N/kg). Gt (N):",
+    "a": 240,
+    "e": "G = 400 N; Gt = 240 N."
+   },
+   {
+    "id": "fvj-5",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Un corp de 40 kg pe un plan cu cos α = 0,8. Cât este normala (N)?",
+    "a": 320,
+    "e": "N = Gn = 400 · 0,8 = 320 N."
+   },
+   {
+    "id": "fvj-6",
+    "at": "final",
+    "sec": "descompunere",
+    "t": "tf",
+    "q": "Componentele Fx și Fy ale unei forțe sunt perpendiculare între ele.",
+    "a": true,
+    "e": "Descompunerea se face după două direcții perpendiculare."
+   },
+   {
+    "id": "fvj-7",
+    "at": "final",
+    "sec": "plan",
+    "t": "match",
+    "q": "Potrivește mărimea cu formula.",
+    "pairs": [
+     [
+      "Gt",
+      "G · sin α"
+     ],
+     [
+      "Gn",
+      "G · cos α"
+     ],
+     [
+      "Ff",
+      "μ · N"
+     ]
+    ],
+    "e": "Cele trei formule ale planului înclinat."
+   },
+   {
+    "id": "fvj-8",
+    "at": "final",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "La coborârea pe un plan, frecarea are sensul:",
+    "o": [
+     "în jos pe plan",
+     "în sus pe plan, contrar mișcării",
+     "perpendicular pe plan",
+     "vertical în jos"
+    ],
+    "a": 1,
+    "e": "Contrar vitezei."
+   }
+  ],
+  "unit": "fizica-7-u2"
+ },
  "presiunea-atmosferica": {
   "title": "Presiunea atmosferică",
   "subject": "Fizică",
@@ -41977,6 +43624,357 @@ window.BANK = {
    }
   ],
   "unit": "fizica-7-u5"
+ },
+ "principiul-inertiei": {
+  "title": "Principiul inerției",
+  "subject": "Fizică",
+  "url": "fizica-7/principiul-inertiei.html",
+  "q": [
+   {
+    "id": "fvc-m1",
+    "at": "inertia",
+    "sec": "inertia",
+    "t": "tf",
+    "q": "Inerția este proprietatea corpurilor de a-și păstra starea de repaus sau de mișcare.",
+    "a": true,
+    "e": "Definiția inerției."
+   },
+   {
+    "id": "fvc-m2",
+    "at": "inertia",
+    "sec": "inertia",
+    "t": "mcq",
+    "q": "Tragi brusc de o carte pe care stă o monedă. Moneda rămâne pe loc din cauza:",
+    "o": [
+     "frecării",
+     "inerției",
+     "greutății",
+     "magnetismului"
+    ],
+    "a": 1,
+    "e": "Moneda își păstrează starea de repaus."
+   },
+   {
+    "id": "fvc-m3",
+    "at": "principiu",
+    "sec": "principiu",
+    "t": "mcq",
+    "q": "Principiul inerției a fost formulat de:",
+    "o": [
+     "Arhimede",
+     "Galilei",
+     "Newton",
+     "Pascal"
+    ],
+    "a": 2,
+    "e": "Newton, în 1687."
+   },
+   {
+    "id": "fvc-m4",
+    "at": "principiu",
+    "sec": "principiu",
+    "t": "tf",
+    "q": "Un corp asupra căruia nu acționează alte corpuri își păstrează viteza constantă.",
+    "a": true,
+    "e": "Mișcare rectilinie uniformă."
+   },
+   {
+    "id": "fvc-m5",
+    "at": "masa",
+    "sec": "masa",
+    "t": "mcq",
+    "q": "Masa este o măsură a:",
+    "o": [
+     "greutății",
+     "inerției",
+     "vitezei",
+     "forței"
+    ],
+    "a": 1,
+    "e": "Masa măsoară inerția."
+   },
+   {
+    "id": "fvc-m6",
+    "at": "masa",
+    "sec": "masa",
+    "t": "mcq",
+    "q": "Ce instrument măsoară masa unui corp?",
+    "o": [
+     "dinamometrul",
+     "cântarul (balanța)",
+     "termometrul",
+     "cronometrul"
+    ],
+    "a": 1,
+    "e": "Balanța se echilibrează cu mase marcate."
+   },
+   {
+    "id": "fvc-1",
+    "at": "final",
+    "sec": "principiu",
+    "t": "mcq",
+    "q": "Un corp care se mișcă rectiliniu uniform, fără interacțiuni:",
+    "o": [
+     "încetinește",
+     "accelerează",
+     "își păstrează viteza",
+     "se oprește"
+    ],
+    "a": 2,
+    "e": "Principiul inerției."
+   },
+   {
+    "id": "fvc-2",
+    "at": "final",
+    "sec": "inertia",
+    "t": "tf",
+    "q": "Când autobuzul frânează brusc, călătorii se înclină înainte din cauza inerției.",
+    "a": true,
+    "e": "Corpul își păstrează viteza."
+   },
+   {
+    "id": "fvc-3",
+    "at": "final",
+    "sec": "masa",
+    "t": "mcq",
+    "q": "Care corp are inerția cea mai mare?",
+    "o": [
+     "o minge de 0,4 kg",
+     "un bolovan de 20 kg",
+     "o carte de 1 kg",
+     "un pix de 10 g"
+    ],
+    "a": 1,
+    "e": "Masa cea mai mare, 20 kg."
+   },
+   {
+    "id": "fvc-4",
+    "at": "final",
+    "sec": "principiu",
+    "t": "tf",
+    "q": "O mișcare cu viteză constantă pe o dreaptă are nevoie de o forță rezultantă care o menține.",
+    "a": false,
+    "e": "Nu: rezultanta este zero."
+   },
+   {
+    "id": "fvc-5",
+    "at": "final",
+    "sec": "masa",
+    "t": "match",
+    "q": "Potrivește mărimea cu unitatea.",
+    "pairs": [
+     [
+      "masa",
+      "kg"
+     ],
+     [
+      "forța",
+      "N"
+     ],
+     [
+      "viteza",
+      "m/s"
+     ]
+    ],
+    "e": "Unitățile din SI."
+   },
+   {
+    "id": "fvc-6",
+    "at": "final",
+    "sec": "principiu",
+    "t": "num",
+    "q": "Un corp fără interacțiuni se mișcă cu 6 m/s. Ce viteză are după 10 secunde, în m/s?",
+    "a": 6,
+    "e": "Viteza rămâne constantă."
+   },
+   {
+    "id": "fvc-7",
+    "at": "final",
+    "sec": "masa",
+    "t": "tf",
+    "q": "Masa este o mărime fizică fundamentală.",
+    "a": true,
+    "e": "Iar kilogramul este o unitate fundamentală."
+   },
+   {
+    "id": "fvc-8",
+    "at": "final",
+    "sec": "inertia",
+    "t": "mcq",
+    "q": "Mașinile nu se pot opri brusc pentru că:",
+    "o": [
+     "nu au frâne",
+     "au inerție",
+     "nu au masă",
+     "nu au greutate"
+    ],
+    "a": 1,
+    "e": "Își păstrează starea de mișcare."
+   }
+  ],
+  "unit": "fizica-7-u2"
+ },
+ "regula-poligonului": {
+  "title": "Extindere: regula poligonului pentru compunerea mai multor vectori",
+  "subject": "Fizică",
+  "url": "fizica-7/regula-poligonului.html",
+  "q": [
+   {
+    "id": "fvi-m1",
+    "at": "poligon",
+    "sec": "poligon",
+    "t": "mcq",
+    "q": "La regula poligonului, forțele se așază:",
+    "o": [
+     "din același punct",
+     "una după alta",
+     "paralel",
+     "perpendicular"
+    ],
+    "a": 1,
+    "e": "Originea fiecăreia în vârful precedentei."
+   },
+   {
+    "id": "fvi-m2",
+    "at": "poligon",
+    "sec": "poligon",
+    "t": "tf",
+    "q": "Rezultanta unește originea primei forțe cu vârful ultimei.",
+    "a": true,
+    "e": "Închide poligonul."
+   },
+   {
+    "id": "fvi-m3",
+    "at": "cazuri",
+    "sec": "cazuri",
+    "t": "num",
+    "q": "Forțele de 3 N și 5 N, același sens și aceeași direcție. Rezultanta (N):",
+    "a": 8,
+    "e": "3 + 5 = 8 N."
+   },
+   {
+    "id": "fvi-m4",
+    "at": "cazuri",
+    "sec": "cazuri",
+    "t": "num",
+    "q": "Forțele de 3 N și 5 N, aceeași direcție, sensuri contrare. Rezultanta (N):",
+    "a": 2,
+    "e": "5 − 3 = 2 N."
+   },
+   {
+    "id": "fvi-m5",
+    "at": "cazuri",
+    "sec": "cazuri",
+    "t": "tf",
+    "q": "Două forțe cu același modul și sensuri contrare, pe aceeași dreaptă, au rezultanta nulă.",
+    "a": true,
+    "e": "R = 0."
+   },
+   {
+    "id": "fvi-1",
+    "at": "final",
+    "sec": "poligon",
+    "t": "mcq",
+    "q": "Regula poligonului se folosește pentru:",
+    "o": [
+     "două forțe perpendiculare doar",
+     "mai multe forțe",
+     "doar masa",
+     "doar greutatea"
+    ],
+    "a": 1,
+    "e": "Compunerea mai multor vectori."
+   },
+   {
+    "id": "fvi-2",
+    "at": "final",
+    "sec": "cazuri",
+    "t": "num",
+    "q": "8 N spre Est, 20 N spre Vest, pe aceeași dreaptă. Rezultanta (N):",
+    "a": 12,
+    "e": "20 − 8 = 12 N, spre Vest."
+   },
+   {
+    "id": "fvi-3",
+    "at": "final",
+    "sec": "cazuri",
+    "t": "mcq",
+    "q": "Rezultanta este nulă. Corpul:",
+    "o": [
+     "se oprește mereu",
+     "accelerează",
+     "rămâne în repaus sau merge rectiliniu uniform",
+     "se rotește mereu"
+    ],
+    "a": 2,
+    "e": "Își păstrează starea de mișcare."
+   },
+   {
+    "id": "fvi-4",
+    "at": "final",
+    "sec": "poligon",
+    "t": "tf",
+    "q": "Pentru două forțe, regula poligonului dă aceeași rezultantă ca regula paralelogramului.",
+    "a": true,
+    "e": "Este un caz particular."
+   },
+   {
+    "id": "fvi-5",
+    "at": "final",
+    "sec": "cazuri",
+    "t": "match",
+    "q": "Potrivește cazul cu rezultanta.",
+    "pairs": [
+     [
+      "același sens, 4 N și 6 N",
+      "10 N"
+     ],
+     [
+      "sensuri opuse, 4 N și 6 N",
+      "2 N"
+     ],
+     [
+      "sensuri opuse, 5 N și 5 N",
+      "0 N"
+     ]
+    ],
+    "e": "Pe aceeași dreaptă."
+   },
+   {
+    "id": "fvi-6",
+    "at": "final",
+    "sec": "cazuri",
+    "t": "num",
+    "q": "10 N spre Nord, 6 N spre Sud și 4 N spre Sud. Rezultanta (N):",
+    "a": 0,
+    "e": "10 − 10 = 0."
+   },
+   {
+    "id": "fvi-7",
+    "at": "final",
+    "sec": "poligon",
+    "t": "tf",
+    "q": "Dacă poligonul forțelor se închide singur (ultima forță se termină în originea primei), rezultanta este zero.",
+    "a": true,
+    "e": "Echilibru."
+   },
+   {
+    "id": "fvi-8",
+    "at": "final",
+    "sec": "cazuri",
+    "t": "mcq",
+    "q": "Rezultanta a două forțe pe aceeași dreaptă, în sensuri contrare, are sensul:",
+    "o": [
+     "forței mai mici",
+     "forței mai mari",
+     "perpendicular",
+     "niciunul"
+    ],
+    "a": 1,
+    "e": "Al forței mai mari."
+   }
+  ],
+  "unit": "fizica-7-u2"
  },
  "scripetele": {
   "title": "Scripetele",
@@ -63261,4 +65259,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
