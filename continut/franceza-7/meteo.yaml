@@ -1,0 +1,89 @@
+slug: meteo
+titlu: "Je révise : la météo"
+eticheta: "Limba franceză · Mise en route · Lecția 7 din 11"
+intrebare: "Cum spui ce vreme e: soare, ploaie, vânt, ninsoare, furtună?"
+intro: "*Je révise le vocabulaire*: **vremea** (*la météo*): *il fait beau, il pleut, il neige, il y a du vent, des nuages, des orages*, și temperaturile."
+durata: cam 20 de minute
+descriere: "Vremea în franceză, clasa a VII-a, recapitulare: la météo, il fait beau, il pleut, il neige, il y a du vent, des nuages, des orages, les températures, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">☀️</text><text x="290" y="150" font-size="90" text-anchor="middle">🌧️</text><text x="110" y="300" font-size="90" text-anchor="middle">❄️</text><text x="290" y="300" font-size="90" text-anchor="middle">🌪️</text></svg>
+ghiceste:
+  intrebare: "Cum spui „Plouă”?"
+  variante: "a) Il pleut. · b) Il fait pleut. · c) Il y a pleuvoir."
+  raspuns: |
+    **a) Il pleut.** *Pleuvoir* are doar forma impersonală: *il pleut*.
+sectiuni:
+- id: temps
+  titlu: "Quel temps fait-il ?"
+  toc: Ce vreme e?
+  md: |
+    | Cu **il fait…** | Cu alt verb |
+    |---|---|
+    | **il fait beau** (frumos) | **il pleut** (plouă) |
+    | **il fait chaud** (cald) | **il neige** (ninge) |
+    | **il fait froid** (frig) | **le vent souffle** (bate vântul) |
+    | **il fait mauvais** (vreme urâtă) | **il gèle** (îngheață) |
+    | **il fait 26 degrés** | **il y a du vent / du brouillard** |
+    | | **il y a des nuages / des orages** |
+
+    [[lab meteo]]
+
+    [[mini]]
+- id: bulletin
+  titlu: "Le bulletin météo"
+  toc: Buletinul meteo
+  md: |
+    Un buletin scris de noi: *Aujourd'hui, il fait beau au sud, les températures montent à 26 degrés. Au nord, les températures baissent : il y a des nuages, il fait froid et il pleut. Le vent souffle fort à l'ouest. À la montagne, il neige. À l'est, il y a des orages.*
+
+    **Puncte cardinale:** *le nord, le sud, l'est, l'ouest.* **Temperaturi:** *les températures montent / baissent.*
+
+    :::rezolvat Exemplu rezolvat: ce verb?
+    *En hiver, à la montagne, il ___.* (a ninge)
+    - Ninsoarea = *neiger*.
+    - Impersonal: *il neige*.
+    - Răspuns: *En hiver, à la montagne, il **neige**.*
+    :::
+
+    :::randul Rândul tău: ce vreme?
+    Completează: *Il fait ___ en été.* (cald)
+    raspuns: chaud
+    indiciu: Vara e …
+    rezolvare: *Il fait **chaud** en été.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Il fait beau / chaud / froid / mauvais**."
+- "**Il pleut, il neige, il gèle**."
+- "**Il y a du vent, du brouillard, des nuages, des orages**."
+- "Puncte cardinale: **le nord, le sud, l'est, l'ouest**."
+- "Temperaturi: **montent / baissent**."
+greseli:
+- ["Il fait pleut", "***Il pleut***"]
+- ["Il a du vent", "***Il y a** du vent*"]
+- ["il fait neige", "***il neige***"]
+glosar:
+- ["la météo", "meteo"]
+- ["un nuage", "un nor"]
+- ["un orage", "o furtună"]
+- ["le brouillard", "ceața"]
+- ["le vent", "vântul"]
+- ["geler", "a îngheța"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, „Mise en route”, Je révise le vocabulaire : La météo. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["college-ville.html", "Lecția anterioară: Je révise : les lieux du collège et la ville"]
+- ["articles-adjectifs.html", "Lecția următoare: Je révise : les articles et l'adjectif qualificatif"]
+intrebari:
+- {"id": "f0g-m1", "at": "temps", "sec": "temps", "t": "mcq", "q": "„Il pleut” înseamnă:", "o": ["plouă", "ninge", "bate vântul", "e cald"], "a": 0, "e": "Il pleut."}
+- {"id": "f0g-m2", "at": "temps", "sec": "temps", "t": "mcq", "q": "„Il fait froid” înseamnă:", "o": ["e frig", "e cald", "e frumos", "e ceață"], "a": 0, "e": "Froid."}
+- {"id": "f0g-m3", "at": "bulletin", "sec": "bulletin", "t": "mcq", "q": "„L'ouest” este:", "o": ["vestul", "estul", "nordul", "sudul"], "a": 0, "e": "Ouest."}
+- {"id": "f0g-m4", "at": "bulletin", "sec": "bulletin", "t": "tf", "q": "„Les températures baissent” înseamnă că scade temperatura.", "a": true, "e": "Baissent."}
+- {"id": "f0g-1", "at": "final", "sec": "temps", "t": "mcq", "q": "Cum spui „Ninge”?", "o": ["Il neige.", "Il fait neige.", "Il y a neiger.", "Il neigent."], "a": 0, "e": "Il neige."}
+- {"id": "f0g-2", "at": "final", "sec": "temps", "t": "mcq", "q": "„Il y a des nuages” înseamnă:", "o": ["sunt nori", "plouă", "ninge", "e soare"], "a": 0, "e": "Nuages."}
+- {"id": "f0g-3", "at": "final", "sec": "temps", "t": "match", "q": "Asociază.", "pairs": [["le nord", "nordul"], ["le sud", "sudul"], ["l'est", "estul"], ["l'ouest", "vestul"]], "e": "Puncte cardinale."}
+- {"id": "f0g-4", "at": "final", "sec": "temps", "t": "tf", "q": "„Il fait pleut” e corect.", "a": false, "e": "Il pleut."}
+- {"id": "f0g-5", "at": "final", "sec": "temps", "t": "mcq", "q": "„Le brouillard” este:", "o": ["ceața", "furtuna", "vântul", "gheața"], "a": 0, "e": "Brouillard."}
+- {"id": "f0g-6", "at": "final", "sec": "bulletin", "t": "mcq", "q": "Care frază e despre vânt?", "o": ["Le vent souffle fort.", "Il fait beau.", "Il gèle.", "Il neige."], "a": 0, "e": "Souffle."}
+- {"id": "f0g-7", "at": "final", "sec": "bulletin", "t": "mcq", "q": "„Un orage” este:", "o": ["o furtună", "un nor", "o ceață", "o ploaie fină"], "a": 0, "e": "Orage."}
+- {"id": "f0g-8", "at": "final", "sec": "bulletin", "t": "tf", "q": "Temperaturile pot monta sau baissent.", "a": true, "e": "Monter / baisser."}

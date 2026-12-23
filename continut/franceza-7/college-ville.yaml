@@ -1,0 +1,95 @@
+slug: college-ville
+titlu: "Je révise : les lieux du collège et la ville"
+eticheta: "Limba franceză · Mise en route · Lecția 6 din 11"
+intrebare: "Unde faci sport, unde împrumuți cărți și ce găsești în orașul tău?"
+intro: "*Je révise le vocabulaire*: **locurile din școală** (*la cantine, le gymnase, la bibliothèque, le laboratoire*) și **orașul** (*un quartier, un centre commercial, un cinéma, un stade, des musées*)."
+durata: cam 20 de minute
+descriere: "Locurile din școală și din oraș în franceză, clasa a VII-a, recapitulare: la cantine, le gymnase, la bibliothèque, le quartier, le centre commercial, le stade, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🏫</text><text x="290" y="150" font-size="90" text-anchor="middle">📚</text><text x="110" y="300" font-size="90" text-anchor="middle">🏙️</text><text x="290" y="300" font-size="90" text-anchor="middle">🏟️</text></svg>
+ghiceste:
+  intrebare: "Unde împrumuți cărți la școală?"
+  variante: "a) à la bibliothèque · b) à la cantine · c) au gymnase"
+  raspuns: |
+    **a) à la bibliothèque.** *La cantine* = cantina; *le gymnase* = sala de sport.
+sectiuni:
+- id: college
+  titlu: "Les lieux du collège"
+  toc: Locurile din școală
+  md: |
+    | Unde? | Ce faci |
+    |---|---|
+    | **à la cantine** | iei prânzul |
+    | **au gymnase / sur le terrain de sport** | faci sport |
+    | **à la bibliothèque (au CDI)** | împrumuți cărți |
+    | **au laboratoire** | faci experimente |
+    | **dans la cour** | te joci în pauză |
+    | **en salle d'informatique** | lucrezi la calculator |
+
+    [[lab college]]
+
+    [[mini]]
+- id: ville
+  titlu: "La ville"
+  toc: Orașul
+  md: |
+    Un text scris de noi: *J'aime ma ville parce qu'il y a beaucoup d'espaces verts, des musées intéressants et des bâtiments anciens. Mon quartier est très animé. Dans la rue principale il y a de petits commerces, une pharmacie et un cinéma. Au bout de la rue, il y a un grand centre commercial. Il y a aussi un stade et un club de tennis près de chez moi.*
+
+    :::cards
+    **un quartier** cartier
+    **un centre commercial** mall
+    **un commissariat de police** secție de poliție
+    **des espaces verts** spații verzi
+    **de petits commerces** magazine mici
+    :::
+
+    :::rezolvat Exemplu rezolvat: unde?
+    Vrei să faci o analiză la fizică. Unde mergi?
+    - Experimente = *laboratoire*.
+    - „La” sau „le”? *Laboratoire* e masculin: *au laboratoire*.
+    - Răspuns: ***au laboratoire***.
+    :::
+
+    :::randul Rândul tău: unde?
+    Completează: *Pour emprunter des livres, je vais à la ___.*
+    raspuns: bibliothèque
+    indiciu: Locul cu cărți împrumutate.
+    rezolvare: *Je vais à la **bibliothèque**.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Școală: **la cantine, le gymnase, la bibliothèque, le laboratoire, la cour**."
+- "Oraș: **un quartier, un centre commercial, des espaces verts, un commissariat**."
+- "**Au** (masculin), **à la** (feminin)."
+- "Magazine: **de petits commerces**."
+- "Descriere: **J'aime ma ville parce qu'il y a…**"
+greseli:
+- ["à la laboratoire", "*au laboratoire*"]
+- ["de petits commerces (fără de)", "*de petits commerces*"]
+- ["au bibliothèque", "*à la bibliothèque*"]
+glosar:
+- ["la cantine", "cantina"]
+- ["un gymnase", "sală de sport"]
+- ["la cour", "curtea"]
+- ["un quartier", "un cartier"]
+- ["un commerce", "un magazin"]
+- ["un bâtiment", "o clădire"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, „Mise en route”, Je révise le vocabulaire : Les lieux du collège / La ville. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["corps-sante.html", "Lecția anterioară: Je révise : le corps humain et la santé"]
+- ["meteo.html", "Lecția următoare: Je révise : la météo"]
+intrebari:
+- {"id": "f0f-m1", "at": "college", "sec": "college", "t": "mcq", "q": "Unde iei prânzul la școală?", "o": ["à la cantine", "au gymnase", "au laboratoire", "à la bibliothèque"], "a": 0, "e": "Cantine."}
+- {"id": "f0f-m2", "at": "college", "sec": "college", "t": "mcq", "q": "Unde faci sport?", "o": ["au gymnase", "à la cantine", "à la bibliothèque", "en classe"], "a": 0, "e": "Gymnase."}
+- {"id": "f0f-m3", "at": "ville", "sec": "ville", "t": "mcq", "q": "„Un quartier” este:", "o": ["un cartier", "o stradă", "un parc", "o piață"], "a": 0, "e": "Quartier."}
+- {"id": "f0f-m4", "at": "ville", "sec": "ville", "t": "tf", "q": "„Des espaces verts” înseamnă spații verzi.", "a": true, "e": "Espaces verts."}
+- {"id": "f0f-1", "at": "final", "sec": "college", "t": "mcq", "q": "Unde faci experimente?", "o": ["au laboratoire", "à la cantine", "au gymnase", "dans la cour"], "a": 0, "e": "Laboratoire."}
+- {"id": "f0f-2", "at": "final", "sec": "college", "t": "mcq", "q": "„La cour” este:", "o": ["curtea", "scara", "poarta", "clasa"], "a": 0, "e": "Cour."}
+- {"id": "f0f-3", "at": "final", "sec": "college", "t": "match", "q": "Asociază.", "pairs": [["la cantine", "iei prânzul"], ["le gymnase", "faci sport"], ["la bibliothèque", "împrumuți cărți"], ["le laboratoire", "faci experimente"]], "e": "Locuri."}
+- {"id": "f0f-4", "at": "final", "sec": "college", "t": "tf", "q": "„À la laboratoire” e corect.", "a": false, "e": "Au laboratoire."}
+- {"id": "f0f-5", "at": "final", "sec": "ville", "t": "mcq", "q": "„Un commissariat de police” este:", "o": ["o secție de poliție", "o farmacie", "o școală", "un hotel"], "a": 0, "e": "Commissariat."}
+- {"id": "f0f-6", "at": "final", "sec": "ville", "t": "mcq", "q": "„Un centre commercial” este:", "o": ["un mall", "un parc", "un muzeu", "o gară"], "a": 0, "e": "Centre commercial."}
+- {"id": "f0f-7", "at": "final", "sec": "ville", "t": "mcq", "q": "„Des bâtiments anciens” sunt:", "o": ["clădiri vechi", "clădiri noi", "străzi lungi", "pieți mari"], "a": 0, "e": "Anciens."}
+- {"id": "f0f-8", "at": "final", "sec": "ville", "t": "tf", "q": "„De petits commerces” înseamnă magazine mici.", "a": true, "e": "Petits commerces."}
