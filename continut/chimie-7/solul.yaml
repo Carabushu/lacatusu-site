@@ -2,7 +2,7 @@ slug: solul
 titlu: "Solul – amestec eterogen"
 eticheta: "Chimie · Unitatea 2 · Lecția 2 din 5"
 intrebare: "De ce o mână de pământ nu seamănă niciodată cu alta?"
-intro: "Solul pare simplu, dar e un **amestec eterogen** de substanțe **minerale**, **organice**, **apă** și **aer**. Afli ce e **humusul** și de ce e cea mai valoroasă componentă."
+intro: "Solul pare simplu, dar e un **amestec eterogen** de substanțe **minerale**, **organice**, **apă** și **aer**. Afli care dintre componente contează cel mai mult pentru plante."
 durata: cam 20 de minute
 descriere: "Solul, amestec eterogen, chimie clasa a VII-a: componentele solului, substanțe minerale, humusul, apa și aerul din sol, joc de sortare."
 hero_svg: |
@@ -14,7 +14,7 @@ hero_svg: |
   <text x="200" y="340" text-anchor="middle" font-family="Literata,Georgia,serif" fill="#fff" font-size="18">solul = amestec eterogen</text>
   </svg>
 desen_note:
-  "humus": "Humusul e format din resturi vegetale și animale descompuse; e componenta cea mai valoroasă a solului."
+  "humus": "Humusul e format din resturi vegetale și animale descompuse."
   "substanțe minerale": "Substanțe anorganice, solide: calcar, cuarț, caolin, feldspați, sare gemă, gips și minerale cu fier sau alte metale."
   "apă și aer": "Apa din sol conține săruri, substanțe organice și gaze dizolvate; aerul și dioxidul de carbon dau oxigen rădăcinilor."
 ghiceste:

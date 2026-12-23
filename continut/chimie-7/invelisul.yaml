@@ -2,7 +2,7 @@ slug: invelisul
 titlu: "Învelișul de electroni. Configurații electronice"
 eticheta: "Chimie · Unitatea 3 · Lecția 3 din 4"
 intrebare: "De ce aleargă toți pe culoarul din interior?"
-intro: "Pentru că e drumul cel mai scurt. Electronii fac la fel: stau cât mai aproape de nucleu, pe **straturi**. Afli câți electroni încap pe fiecare strat, cum scrii **configurația electronică** și ce înseamnă **dublet** și **octet**."
+intro: "Pentru că e drumul cel mai scurt. Electronii fac la fel: stau cât mai aproape de nucleu. Afli cum se așază în jurul lui, cum scrii **configurația electronică** și ce înseamnă **dublet** și **octet**."
 durata: cam 25 de minute
 descriere: "Învelișul de electroni pentru clasa a VII-a: straturile K, L, M, N, formula 2n², configurația electronică a primelor 20 de elemente, electronul distinctiv, dublet și octet."
 hero_svg: |
@@ -15,11 +15,11 @@ hero_svg: |
   <circle cx="200" cy="92" r="8"/><circle cx="276" cy="124" r="8"/><circle cx="308" cy="200" r="8"/><circle cx="276" cy="276" r="8"/><circle cx="200" cy="308" r="8"/><circle cx="124" cy="276" r="8"/><circle cx="92" cy="200" r="8"/><circle cx="124" cy="124" r="8"/>
   </g>
   <circle cx="200" cy="46" r="10" fill="#e85d04" stroke="#fff" stroke-width="2"/>
-  <g fill="#fff" font-family="Literata,Georgia,serif" font-size="16"><text x="10" y="28">₁₁Na · sodiu</text><text x="246" y="60">K 2 · L 8 · M 1</text><text x="220" y="390" font-size="14">nu la scară</text></g>
+  <g fill="#fff" font-family="Literata,Georgia,serif" font-size="16"><text x="10" y="28">₁₁Na · sodiu</text><text x="246" y="60">K · L · M</text><text x="220" y="390" font-size="14">nu la scară</text></g>
   </svg>
 desen_note:
   "+11": "Nucleul are 11 protoni (Z = 11), deci sarcina +11. Atrage cei 11 electroni din înveliș."
-  "K 2 · L 8 · M 1": "Configurația electronică: 2 electroni pe stratul K, 8 pe L și 1 pe M. Un strat primește cel mult 2n² electroni."
+  "K · L · M": "Cele trei straturi ale atomului de sodiu, începând de la nucleu spre exterior."
 ghiceste:
   intrebare: "Atomul de sodiu are 11 electroni. Cum crezi că stau ei în jurul nucleului?"
   variante: "a) Toți 11 la aceeași distanță de nucleu · b) Pe straturi: 2 aproape de nucleu, 8 mai departe, 1 și mai departe · c) Cum se nimerește, de fiecare dată altfel"

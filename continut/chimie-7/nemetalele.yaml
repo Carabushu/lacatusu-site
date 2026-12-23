@@ -2,7 +2,7 @@ slug: nemetalele
 titlu: "Nemetale. Formarea ionilor negativi"
 eticheta: "Chimie · Unitatea 4 · Lecția 2 din 8"
 intrebare: "Unde se duc electronii pe care îi aruncă metalele?"
-intro: "Îi prind atomii **nemetalelor**. Clorul, oxigenul, sulful au ultimul strat aproape plin și acceptă electroni ca să ajungă la octet. Devin **ioni negativi**."
+intro: "Îi prind atomii **nemetalelor**. Clorul, oxigenul, sulful au ultimul strat aproape plin. Afli ce fac ca să ajungă la octet și ce ioni devin."
 durata: cam 25 de minute
 descriere: "Formarea ionilor negativi pentru clasa a VII-a: ionizarea atomului de clor, ionul Cl⁻, sarcina negativă, specii izoelectronice, caracter electronegativ, nemetale."
 hero_svg: |
@@ -23,10 +23,10 @@ desen_note:
   "e⁻": "Atomul de clor acceptă un electron pe ultimul strat."
   "Cl + e⁻ → Cl⁻": "Ionul negativ se formează prin acceptare de electroni: Cl⁻ are 18 electroni și 17 protoni și e izoelectronic cu argonul."
 ghiceste:
-  intrebare: "Atomul de clor (Z = 17) are K 2, L 8, M 7. Gazul nobil cel mai apropiat este argonul (Z = 18): K 2, L 8, M 8. Ce face clorul?"
-  variante: "a) Cedează 7 electroni · b) Acceptă 1 electron · c) Rămâne cum e, fiindcă 7 e aproape de 8"
+  intrebare: "Atomul de sulf (Z = 16) are K 2, L 8, M 6. Gazul nobil cel mai apropiat este argonul (Z = 18): K 2, L 8, M 8. Ce face sulful?"
+  variante: "a) Cedează 6 electroni · b) Acceptă 2 electroni · c) Rămâne cum e, fiindcă 6 e aproape de 8"
   raspuns: |
-    **b)** Un singur electron îi lipsește clorului ca să aibă octet. Îl acceptă și devine **Cl⁻**: 17 protoni, 18 electroni, deci o sarcină negativă. Ar fi mult mai greu să cedeze 7 electroni.
+    **b)** Îi lipsesc sulfului doi electroni ca să aibă octet. Îi acceptă și devine **S²⁻**: 16 protoni, 18 electroni, deci sarcina 2−. Ar fi mult mai greu să cedeze 6 electroni.
 toc_extra:
 - [ionizare, romania, În România]
 sectiuni:

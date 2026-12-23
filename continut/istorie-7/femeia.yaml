@@ -20,7 +20,7 @@ hero_svg: |
   <text x="285" y="350" fill="#fff" font-size="22" font-family="Georgia,serif">VOT</text>
   </svg>
 desen_note:
-  "VOT": "Dreptul de vot: Noua Zeelandă 1893 (prima), Finlanda 1906, Marea Britanie 1918, SUA 1920, Turcia 1934, România 1938 (în practică 1946)."
+  "VOT": "Dreptul de vot: Finlanda 1906, Marea Britanie 1918, SUA 1920, Turcia 1934, România 1938 (în practică 1946)."
 ghiceste:
   intrebare: "În care dintre aceste țări au votat femeile **primele**, la alegeri pentru parlament?"
   variante: "a) Franța · b) Noua Zeelandă · c) SUA"
