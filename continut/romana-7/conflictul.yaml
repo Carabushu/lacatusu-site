@@ -1,0 +1,129 @@
+slug: conflictul
+titlu: "Conflictul. Complexitatea personajului"
+eticheta: "Limba română · Unitatea 2 · Lecția 4 din 15"
+intrebare: "De ce e mai greu să te lupți cu tine însuți decât cu un sat întreg?"
+intro: "Fără conflict, povestea nu are ce să arate. Înveți **conflictul exterior** și **conflictul interior**, apoi cum deosebești un **personaj simplu** de unul **complex**, folosind trăsăturile bune și rele ale părintelui Trandafir."
+durata: cam 25 de minute
+descriere: "Conflictul exterior și interior, personajul simplu și complex în clasa a VII-a, cu exemple din nuvela Popa Tanda de Ioan Slavici și o notă despre zodii și temperamente."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Doi oameni care trag de o frânghie, iar deasupra un om cu doi nori de gânduri">
+  <path d="M60 330 H340" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="110" cy="250" r="26" fill="#fff"/><rect x="88" y="278" width="44" height="52" rx="14" fill="#fff"/>
+  <circle cx="290" cy="250" r="26" fill="#ffd166"/><rect x="268" y="278" width="44" height="52" rx="14" fill="#ffd166"/>
+  <path d="M135 300 H265" stroke="#10131a" stroke-width="7"/>
+  <circle cx="200" cy="90" r="24" fill="#fff"/><circle cx="150" cy="60" r="26" fill="#fff" opacity=".7"/><circle cx="250" cy="60" r="26" fill="#ffd166" opacity=".9"/></svg>
+ghiceste:
+  intrebare: "Un elev vrea să iasă la tablă, dar se teme să nu greșească. Ce conflict este?"
+  variante: "a) exterior · b) interior · c) nu e conflict"
+  raspuns: |
+    **b)** Lupta se dă **în el**, între dorință și teamă: **conflict interior**. Conflictul exterior apare între două personaje sau între personaj și societate.
+sectiuni:
+- id: conflict
+  titlu: "Conflictul exterior și interior"
+  toc: Conflict
+  md: |
+    **Conflictul** dintr-un text epic este o **ciocnire** între două sau mai multe personaje sau o **tensiune** între atitudini, concepții sau trăiri ale aceluiași personaj.
+
+    :::cards
+    **Conflict exterior** Între **două personaje** sau între **personaj și societate**.
+    **Conflict interior** Un **zbucium** în sufletul unui personaj: pendulează între stări, sentimente, emoții sau gânduri.
+    :::
+
+    În *Popa Tanda* sunt mai multe conflicte:
+
+    :::cards
+    **Cu protopopul** Părintele spune drept în față, fără ocolișuri, și se ceartă cu protopopul; de aceea e mutat din Butucani la Sărăceni.
+    **Cu sătenii** Preotul vrea să-i facă harnici; ei nu se schimbă, se supără, îl pârăsc la episcopie și îl ocărăsc.
+    **Cu sine** Noaptea, în fața familiei bolnave și a sărăciei, nu găsește nicio ieșire; apoi în biserică plânge și cere ajutor.
+    :::
+
+    :::rezolvat Exemplu rezolvat: ce fel de conflict este?
+    „Un băiat vrea să-i spună prietenului adevărul, dar se teme să nu-l supere și se tot răzgândește.” (scris de noi)
+    - Cine se ciocnește cu cine? Nu doi oameni, ci **două gânduri ale aceluiași băiat**.
+    - Nu e o ceartă cu altcineva, ci un zbucium în sufletul lui.
+    - Deci este **conflict interior**.
+    :::
+
+    :::randul Rândul tău: ce fel de conflict este?
+    „Doi elevi se ceartă pentru ultimul loc din bancă.” (scris de noi) Ce fel de conflict este?
+    raspuns: exterior / conflict exterior
+    indiciu: Se ciocnesc două persoane sau un om cu sine însuși?
+    rezolvare: Se ceartă **două personaje**: conflict **exterior**.
+    :::
+
+    [[lab conflict]]
+
+    [[mini]]
+- id: simplu-complex
+  titlu: "Personaj simplu, personaj complex"
+  toc: Personaje
+  md: |
+    După felul în care evoluează într-un text, personajele sunt:
+
+    :::cards
+    **Simple** Nu se schimbă pe parcurs, rămân **egale cu sine**. Se pot asocia cu **imaginile bidimensionale** (plate, ca un desen).
+    **Complexe** **Evoluează**, își schimbă trăsăturile și sunt **surprinzătoare**. Se pot asocia cu **imaginile tridimensionale**, care au profunzime.
+    :::
+
+    **Popa Tanda** este un personaj **complex**: e bun și aspru, își schimbă metoda după ce eșuează, face gesturi neașteptate (ia plugul și lucrează singur, face leasă și le vinde la târg). Are **trăsături pozitive** (harnic, perseverent, bun la suflet, sincer) și **negative** (aspru la judecată, batjocoritor, supărăcios când nu e ascultat).
+
+    **Sătenii** din Sărăceni sunt, la început, un **personaj colectiv** destul de simplu: leneși, neîncrezători. Pe parcurs, unii se schimbă și îl ajută pe preot.
+
+    :::sci Ce știe știința azi: personaje „plate” și „rotunde”
+    Ideea vine de la scriitorul englez **E.M. Forster**, din cartea *Aspects of the Novel* (1927), care vorbește de **personaje plate** și **personaje rotunde**. Un personaj rotund e unul care te poate surprinde în chip convingător. Manualul spune „simplu” și „complex”: e aceeași idee.
+    :::
+
+    [[mini]]
+- id: lentile
+  titlu: "Cum privim un personaj: zodii și temperamente"
+  toc: Lentile
+  md: |
+    Manualul propune un joc: privești personajul prin „lentile” diferite: **zodii**, **temperamente** (coleric, sangvinic, flegmatic, melancolic) și **tipuri de lider**. Poți face asta ca joc de argumentare: alegi un semn, un temperament sau un tip de lider și îl **susții cu exemple din text**.
+
+    :::test
+    **Ce cere testul (după manual).** Dacă ți se cere, alege o „lentilă” și susține-ți alegerea cu **fapte și vorbe din text**. De exemplu, preotul poate părea **coleric** (direct, hotărât, lipsit de tact) sau un **antrenor** (îndeamnă la efort).
+    ---
+    **Ce știe știința azi.** **Zodiile** nu au bază științifică: studiile n-au găsit legătură între semnul zodiacal și felul de a fi. Cele **patru temperamente** sunt o idee veche, din Antichitate (Hipocrate, Galen); psihologii de azi descriu personalitatea cu alte trăsături, de exemplu **cele cinci mari trăsături** (Big Five). Ca joc literar sunt bune; ca „adevăr despre oameni”, nu.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Conflictul** este o ciocnire între personaje sau o tensiune în sufletul unui personaj."
+- "**Conflictul exterior**: între personaje sau personaj–societate; **conflictul interior**: zbucium, pendulare între stări."
+- "În *Popa Tanda*: conflict cu **protopopul**, cu **sătenii** și **interior** (disperarea din biserică)."
+- "**Personajul simplu** nu se schimbă (bidimensional); **personajul complex** evoluează și surprinde (tridimensional)."
+- "Părintele Trandafir este **complex**: are trăsături **pozitive** și **negative**."
+- "**Zodiile** nu au bază științifică; **temperamentele** sunt o clasificare veche."
+greseli:
+- ["Conflictul interior e o ceartă între două personaje.", "Conflictul interior e un **zbucium în sufletul** aceluiași personaj."]
+- ["Un personaj complex are doar calități.", "Are **și calități, și defecte**, și se poate schimba."]
+- ["Personajul simplu e un personaj mic, secundar.", "Simplu înseamnă că **nu se schimbă** pe parcursul textului."]
+- ["Zodia ne spune sigur cum e un om.", "Nu există dovezi științifice pentru asta."]
+glosar:
+- [conflict, "ciocnire între personaje sau tensiune în sufletul unui personaj"]
+- [conflict exterior, "conflict între personaje sau între personaj și societate"]
+- [conflict interior, "zbucium în sufletul unui personaj"]
+- [personaj simplu, "personaj care nu se schimbă pe parcursul textului"]
+- [personaj complex, "personaj care evoluează și surprinde"]
+- [personaj colectiv, "grup de oameni care acționează ca un singur personaj, de exemplu sătenii"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea II, Lecția 4 (Repere, Aplicații)."
+- "Ioan Slavici, *Popa Tanda* (1875), domeniu public."
+- "[E.M. Forster, Aspects of the Novel (1927), Project Gutenberg](https://gutenberg.org/ebooks/70492): personaje plate și rotunde."
+- "[Astrology and science, Wikipedia](https://en.wikipedia.org/wiki/Astrology_and_science): lipsa dovezilor științifice pentru astrologie. [Psychology Today: astrologia și personalitatea](https://www.psychologytoday.com/ie/blog/unique-like-everybody-else/202206/the-final-word-on-astrology-and-personality)."
+linkuri_subsol:
+- [personajul.html, "Lecția anterioară: Personajul. Mijloacele de caracterizare"]
+- [semnificatiile-textului.html, "Lecția următoare: Semnificațiile textului"]
+intrebari:
+- {id: "ro2d-m1", at: conflict, sec: conflict, t: mcq, q: "Conflictul dintre părintele Trandafir și sătenii din Sărăceni este:", o: ["exterior", "interior", "inexistent", "simbolic"], a: 0, e: "Se ciocnesc preotul și un grup de oameni."}
+- {id: "ro2d-m2", at: conflict, sec: conflict, t: tf, q: "Disperarea preotului din biserică ilustrează un conflict interior.", a: true, e: "Zbuciumul e în sufletul lui."}
+- {id: "ro2d-m3", at: simplu-complex, sec: simplu-complex, t: mcq, q: "Personajul complex este asociat cu imaginile:", o: ["tridimensionale", "bidimensionale", "alb-negru", "mici"], a: 0, e: "Are profunzime, evoluează."}
+- {id: "ro2d-m4", at: simplu-complex, sec: simplu-complex, t: tf, q: "Un personaj simplu își schimbă trăsăturile pe parcurs.", a: false, e: "Personajul simplu rămâne egal cu sine."}
+- {id: "ro2d-m5", at: lentile, sec: lentile, t: tf, q: "Zodia unui om îi arată sigur trăsăturile, conform științei.", a: false, e: "Nu există dovezi științifice pentru astrologie."}
+- {id: "ro2d-1", at: final, sec: conflict, t: match, q: "Potrivește situația cu felul conflictului.", pairs: [["sătenii îl pârăsc pe preot la episcopie", "conflict exterior"], ["preotul plânge singur în biserică", "conflict interior"], ["preotul e mutat după o ceartă cu protopopul", "conflict exterior"]], e: "Exterior = ciocnire între persoane; interior = în sufletul unuia."}
+- {id: "ro2d-2", at: final, sec: conflict, t: mcq, q: "Ce este conflictul într-un text epic?", o: ["o ciocnire sau o tensiune", "un dialog liniștit", "o descriere a locului", "titlul textului"], a: 0, e: "Poate fi între personaje sau în sufletul unuia."}
+- {id: "ro2d-3", at: final, sec: simplu-complex, t: mcq, q: "Care trăsătură negativă are părintele Trandafir?", o: ["e aspru la judecată", "e leneș", "e fricos", "e zgârcit"], a: 0, e: "„Cam aspru la judecată”, spune naratorul."}
+- {id: "ro2d-4", at: final, sec: simplu-complex, t: tf, q: "Popa Tanda este un personaj complex.", a: true, e: "Evoluează, are calități și defecte, surprinde."}
+- {id: "ro2d-5", at: final, sec: simplu-complex, t: mcq, q: "Personajele plate și rotunde au fost descrise de:", o: ["E.M. Forster", "Ioan Slavici", "Hipocrate", "Caragiale"], a: 0, e: "În Aspects of the Novel (1927)."}
+- {id: "ro2d-6", at: final, sec: lentile, t: mcq, q: "Cele patru temperamente (coleric, sangvinic, flegmatic, melancolic) sunt:", o: ["o clasificare veche, din Antichitate", "o descoperire de azi", "o lege a fizicii", "trăsăturile zodiilor"], a: 0, e: "Vin din ideile lui Hipocrate și Galen."}
+- {id: "ro2d-7", at: final, sec: conflict, t: mcq, q: "„Era lucru greu, de care nu cuteza a se prinde.” Ce fel de conflict arată?", o: ["interior", "exterior", "între două țări", "nu arată conflict"], a: 0, e: "Părintele ezită, între dorință și teamă."}

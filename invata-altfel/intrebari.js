@@ -63889,6 +63889,181 @@ window.BANK = {
   ],
   "unit": "romana-7-u5"
  },
+ "aproape-de-ceilalti": {
+  "title": "Recapitulare: Aproape de ceilalți",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/aproape-de-ceilalti.html",
+  "q": [
+   {
+    "id": "ro2z-m1",
+    "at": "notiuni",
+    "sec": "noțiuni",
+    "t": "mcq",
+    "q": "Care este momentul de maximă tensiune al unei narațiuni?",
+    "o": [
+     "punctul culminant",
+     "situația inițială",
+     "deznodământul",
+     "elementul declanșator"
+    ],
+    "a": 0,
+    "e": "De la el povestea se îndreaptă spre rezolvare."
+   },
+   {
+    "id": "ro2z-m2",
+    "at": "notiuni",
+    "sec": "noțiuni",
+    "t": "mcq",
+    "q": "„Aș pleca” este la modul:",
+    "o": [
+     "condițional‑optativ",
+     "conjunctiv",
+     "imperativ",
+     "indicativ"
+    ],
+    "a": 0,
+    "e": "A avea + infinitiv."
+   },
+   {
+    "id": "ro2z-m3",
+    "at": "notiuni",
+    "sec": "noțiuni",
+    "t": "tf",
+    "q": "Gerunziul, supinul, infinitivul și participiul sunt forme verbale nepersonale.",
+    "a": true,
+    "e": "Nu au persoană și număr."
+   },
+   {
+    "id": "ro2z-m4",
+    "at": "proiect",
+    "sec": "proiect",
+    "t": "tf",
+    "q": "Posterul proiectului trebuie să evite stereotipurile.",
+    "a": true,
+    "e": "Fiecare om e diferit."
+   },
+   {
+    "id": "ro2z-m5",
+    "at": "evaluare",
+    "sec": "evaluare",
+    "t": "mcq",
+    "q": "Câte puncte se acordă din oficiu la evaluare?",
+    "o": [
+     "10",
+     "6",
+     "30",
+     "60"
+    ],
+    "a": 0,
+    "e": "60 + 30 + 10 = 100."
+   },
+   {
+    "id": "ro2z-1",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește noțiunea cu exemplul.",
+    "pairs": [
+     [
+      "circumstanțial de scop",
+      "pentru a ajuta"
+     ],
+     [
+      "circumstanțial de cauză",
+      "de bucurie"
+     ],
+     [
+      "supin",
+      "de făcut"
+     ],
+     [
+      "gerunziu",
+      "mergând"
+     ]
+    ],
+    "e": "Noțiuni din lecțiile 11–14."
+   },
+   {
+    "id": "ro2z-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Care verb este copulativ?",
+    "o": [
+     "a deveni",
+     "a citi",
+     "a merge",
+     "a scrie"
+    ],
+    "a": 0,
+    "e": "A deveni cere mereu un nume predicativ."
+   },
+   {
+    "id": "ro2z-3",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Personajul complex evoluează și surprinde.",
+    "a": true,
+    "e": "Personajul simplu rămâne egal cu sine."
+   },
+   {
+    "id": "ro2z-4",
+    "at": "final",
+    "sec": "proiect",
+    "t": "mcq",
+    "q": "Câte săptămâni ia proiectul de grup?",
+    "o": [
+     "trei",
+     "una",
+     "zece",
+     "două zile"
+    ],
+    "a": 0,
+    "e": "Săptămâna I, II și III."
+   },
+   {
+    "id": "ro2z-5",
+    "at": "final",
+    "sec": "evaluare",
+    "t": "mcq",
+    "q": "Câte cuvinte trebuie să aibă, cel puțin, caracterizarea de la evaluare?",
+    "o": [
+     "200",
+     "20",
+     "2000",
+     "50"
+    ],
+    "a": 0,
+    "e": "Subiectul B are 30 de puncte."
+   },
+   {
+    "id": "ro2z-6",
+    "at": "final",
+    "sec": "evaluare",
+    "t": "tf",
+    "q": "Evaluarea are două părți: A (60 de puncte) și B (30 de puncte).",
+    "a": true,
+    "e": "Plus 10 puncte din oficiu."
+   },
+   {
+    "id": "ro2z-7",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Care este participiul verbului „a vorbi”?",
+    "o": [
+     "vorbit",
+     "vorbat",
+     "vorbind",
+     "de vorbit"
+    ],
+    "a": 0,
+    "e": "Conjugarea a IV‑a: -it."
+   }
+  ],
+  "unit": "romana-7-u2"
+ },
  "arta-spectacolului": {
   "title": "Arta spectacolului. Personajul dramatic",
   "subject": "Limba și literatura română",
@@ -64406,6 +64581,177 @@ window.BANK = {
   ],
   "unit": "romana-7-u4"
  },
+ "caracterizarea-personajului": {
+  "title": "Caracterizarea personajului",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/caracterizarea-personajului.html",
+  "q": [
+   {
+    "id": "ro2o-m1",
+    "at": "structura",
+    "sec": "structura",
+    "t": "mcq",
+    "q": "Unde apar numele și porecla personajului?",
+    "o": [
+     "în introducere",
+     "în concluzie",
+     "doar în titlu",
+     "nicăieri"
+    ],
+    "a": 0,
+    "e": "Introducerea dă identitatea și statutul."
+   },
+   {
+    "id": "ro2o-m2",
+    "at": "structura",
+    "sec": "structura",
+    "t": "tf",
+    "q": "Părerea ta despre personaj se scrie în concluzie.",
+    "a": true,
+    "e": "Împreună cu valorile personajului."
+   },
+   {
+    "id": "ro2o-m3",
+    "at": "pasii",
+    "sec": "pasii",
+    "t": "mcq",
+    "q": "Ce urmează după ciornă?",
+    "o": [
+     "revizia",
+     "planul",
+     "introducerea",
+     "recitirea inițială"
+    ],
+    "a": 0,
+    "e": "Planul vine înainte de ciornă."
+   },
+   {
+    "id": "ro2o-m4",
+    "at": "pasii",
+    "sec": "pasii",
+    "t": "tf",
+    "q": "Citatele din text se pun între ghilimele.",
+    "a": true,
+    "e": "Altfel pare că ideea e a ta."
+   },
+   {
+    "id": "ro2o-m5",
+    "at": "grila",
+    "sec": "grila",
+    "t": "mcq",
+    "q": "La test, caracterizarea cere cel puțin:",
+    "o": [
+     "200 de cuvinte",
+     "50 de cuvinte",
+     "5 rânduri",
+     "o frază"
+    ],
+    "a": 0,
+    "e": "Textul de la subiectul B."
+   },
+   {
+    "id": "ro2o-1",
+    "at": "final",
+    "sec": "structura",
+    "t": "mcq",
+    "q": "Care NU face parte dintr-o caracterizare?",
+    "o": [
+     "rezumatul tuturor capitolelor",
+     "trăsături morale",
+     "comparația cu alt personaj",
+     "concluzia"
+    ],
+    "a": 0,
+    "e": "Caracterizarea nu povestește toată acțiunea."
+   },
+   {
+    "id": "ro2o-2",
+    "at": "final",
+    "sec": "structura",
+    "t": "tf",
+    "q": "O trăsătură morală se justifică prin exemple din text.",
+    "a": true,
+    "e": "Altfel e doar o afirmație."
+   },
+   {
+    "id": "ro2o-3",
+    "at": "final",
+    "sec": "structura",
+    "t": "mcq",
+    "q": "Care este un mijloc indirect de caracterizare?",
+    "o": [
+     "faptele personajului",
+     "cuvintele naratorului „este harnic”",
+     "autocaracterizarea",
+     "părerea unui alt personaj"
+    ],
+    "a": 0,
+    "e": "Faptele sugerează trăsăturile."
+   },
+   {
+    "id": "ro2o-4",
+    "at": "final",
+    "sec": "pasii",
+    "t": "mcq",
+    "q": "Care este primul pas recomandat?",
+    "o": [
+     "recitirea exercițiilor despre personaj",
+     "scrierea variantei finale",
+     "revizia",
+     "concluzia"
+    ],
+    "a": 0,
+    "e": "Te ajută cu exemplele."
+   },
+   {
+    "id": "ro2o-5",
+    "at": "final",
+    "sec": "pasii",
+    "t": "tf",
+    "q": "Planul se poate schimba cu un coleg pentru sugestii.",
+    "a": true,
+    "e": "Un cititor din afară ajută."
+   },
+   {
+    "id": "ro2o-6",
+    "at": "final",
+    "sec": "structura",
+    "t": "match",
+    "q": "Potrivește paragraful cu conținutul lui.",
+    "pairs": [
+     [
+      "introducere",
+      "identitate și loc în operă"
+     ],
+     [
+      "trăsături morale",
+      "fapte, vorbe și citate"
+     ],
+     [
+      "concluzie",
+      "valorile și părerea ta"
+     ]
+    ],
+    "e": "Fiecare paragraf are o idee."
+   },
+   {
+    "id": "ro2o-7",
+    "at": "final",
+    "sec": "grila",
+    "t": "mcq",
+    "q": "Între criteriile grilei NU se află:",
+    "o": [
+     "copierea textului din manual",
+     "structura clară",
+     "legătura logică între idei",
+     "punctul de vedere față de valori"
+    ],
+    "a": 0,
+    "e": "Textul se scrie cu cuvintele tale."
+   }
+  ],
+  "unit": "romana-7-u2"
+ },
  "cererea": {
   "title": "Tipare textuale de structurare a ideilor. Cererea",
   "subject": "Limba și literatura română",
@@ -64763,6 +65109,186 @@ window.BANK = {
   ],
   "unit": "romana-7-u4"
  },
+ "circumstantialul-de-scop": {
+  "title": "Circumstanțialul de scop",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/circumstantialul-de-scop.html",
+  "q": [
+   {
+    "id": "ro2n-m1",
+    "at": "scop",
+    "sec": "scop",
+    "t": "mcq",
+    "q": "Circumstanțialul de scop răspunde la:",
+    "o": [
+     "în ce scop?",
+     "din ce cauză?",
+     "când?",
+     "unde?"
+    ],
+    "a": 0,
+    "e": "Și: cu ce scop?"
+   },
+   {
+    "id": "ro2n-m2",
+    "at": "scop",
+    "sec": "scop",
+    "t": "mcq",
+    "q": "„Au plecat la cules mere.” „La cules mere” este exprimat prin:",
+    "o": [
+     "supin",
+     "gerunziu",
+     "participiu",
+     "adverb"
+    ],
+    "a": 0,
+    "e": "La + participiu: supin."
+   },
+   {
+    "id": "ro2n-m3",
+    "at": "scop",
+    "sec": "scop",
+    "t": "tf",
+    "q": "„Pentru a reuși, a făcut eforturi mari.” Virgula e corectă.",
+    "a": true,
+    "e": "Circumstanțialul stă înaintea verbului, deci se desparte."
+   },
+   {
+    "id": "ro2n-m4",
+    "at": "cauza-scop",
+    "sec": "cauza-scop",
+    "t": "mcq",
+    "q": "Care enunț are circumstanțial de scop?",
+    "o": [
+     "A plecat să cumpere pâine.",
+     "A plâns de bucurie.",
+     "A tăcut din rușine.",
+     "A râs de glumă."
+    ],
+    "a": 0,
+    "e": "„Să cumpere pâine” = scopul plecării."
+   },
+   {
+    "id": "ro2n-m5",
+    "at": "cauza-scop",
+    "sec": "cauza-scop",
+    "t": "tf",
+    "q": "Cauza arată ce a provocat acțiunea.",
+    "a": true,
+    "e": "Scopul arată ce urmărești."
+   },
+   {
+    "id": "ro2n-1",
+    "at": "final",
+    "sec": "scop",
+    "t": "match",
+    "q": "Potrivește exemplul cu felul circumstanțialului.",
+    "pairs": [
+     [
+      "A plecat pentru a cumpăra pâine.",
+      "scop"
+     ],
+     [
+      "A plâns de bucurie.",
+      "cauză"
+     ],
+     [
+      "A cântat cu bucurie.",
+      "mod"
+     ]
+    ],
+    "e": "Întreabă: în ce scop? din ce cauză? cum?"
+   },
+   {
+    "id": "ro2n-2",
+    "at": "final",
+    "sec": "scop",
+    "t": "mcq",
+    "q": "Cu ce se poate exprima circumstanțialul de scop?",
+    "o": [
+     "infinitiv cu prepoziție",
+     "doar adjectiv",
+     "doar adverb de loc",
+     "doar un nume propriu"
+    ],
+    "a": 0,
+    "e": "Și substantiv cu prepoziție, și supin."
+   },
+   {
+    "id": "ro2n-3",
+    "at": "final",
+    "sec": "scop",
+    "t": "tf",
+    "q": "Circumstanțialul de scop este un subordonat obligatoriu.",
+    "a": false,
+    "e": "Este facultativ."
+   },
+   {
+    "id": "ro2n-4",
+    "at": "final",
+    "sec": "scop",
+    "t": "fill",
+    "q": "Circumstanțialul de scop răspunde la „în ce ___?” și, dacă stă înaintea verbului, se desparte prin ___.",
+    "a": [
+     "scop",
+     "virgulă"
+    ],
+    "o": [
+     "scop",
+     "virgulă",
+     "cauză",
+     "punct"
+    ],
+    "e": "Pentru a reuși, a muncit."
+   },
+   {
+    "id": "ro2n-5",
+    "at": "final",
+    "sec": "cauza-scop",
+    "t": "mcq",
+    "q": "„S‑a supărat pentru o vorbă” arată:",
+    "o": [
+     "cauza",
+     "scopul",
+     "locul",
+     "timpul"
+    ],
+    "a": 0,
+    "e": "Vorba a provocat supărarea."
+   },
+   {
+    "id": "ro2n-6",
+    "at": "final",
+    "sec": "cauza-scop",
+    "t": "mcq",
+    "q": "„L‑a sunat pentru a‑i spune o vorbă” arată:",
+    "o": [
+     "scopul",
+     "cauza",
+     "locul",
+     "modul"
+    ],
+    "a": 0,
+    "e": "Ce urmărea prin telefon."
+   },
+   {
+    "id": "ro2n-7",
+    "at": "final",
+    "sec": "scop",
+    "t": "mcq",
+    "q": "„Lucrează pentru a ajuta comunitatea.” „Pentru a ajuta” este:",
+    "o": [
+     "circumstanțial de scop",
+     "complement direct",
+     "subiect",
+     "atribut"
+    ],
+    "a": 0,
+    "e": "Infinitiv cu prepoziție, în ce scop lucrează."
+   }
+  ],
+  "unit": "romana-7-u2"
+ },
  "combinatii-pronume": {
   "title": "Posibilități combinatorii ale pronumelui și ale adjectivului pronominal",
   "subject": "Limba și literatura română",
@@ -64939,6 +65465,177 @@ window.BANK = {
    }
   ],
   "unit": "romana-7-u4"
+ },
+ "conflictul": {
+  "title": "Conflictul. Complexitatea personajului",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/conflictul.html",
+  "q": [
+   {
+    "id": "ro2d-m1",
+    "at": "conflict",
+    "sec": "conflict",
+    "t": "mcq",
+    "q": "Conflictul dintre părintele Trandafir și sătenii din Sărăceni este:",
+    "o": [
+     "exterior",
+     "interior",
+     "inexistent",
+     "simbolic"
+    ],
+    "a": 0,
+    "e": "Se ciocnesc preotul și un grup de oameni."
+   },
+   {
+    "id": "ro2d-m2",
+    "at": "conflict",
+    "sec": "conflict",
+    "t": "tf",
+    "q": "Disperarea preotului din biserică ilustrează un conflict interior.",
+    "a": true,
+    "e": "Zbuciumul e în sufletul lui."
+   },
+   {
+    "id": "ro2d-m3",
+    "at": "simplu-complex",
+    "sec": "simplu-complex",
+    "t": "mcq",
+    "q": "Personajul complex este asociat cu imaginile:",
+    "o": [
+     "tridimensionale",
+     "bidimensionale",
+     "alb-negru",
+     "mici"
+    ],
+    "a": 0,
+    "e": "Are profunzime, evoluează."
+   },
+   {
+    "id": "ro2d-m4",
+    "at": "simplu-complex",
+    "sec": "simplu-complex",
+    "t": "tf",
+    "q": "Un personaj simplu își schimbă trăsăturile pe parcurs.",
+    "a": false,
+    "e": "Personajul simplu rămâne egal cu sine."
+   },
+   {
+    "id": "ro2d-m5",
+    "at": "lentile",
+    "sec": "lentile",
+    "t": "tf",
+    "q": "Zodia unui om îi arată sigur trăsăturile, conform științei.",
+    "a": false,
+    "e": "Nu există dovezi științifice pentru astrologie."
+   },
+   {
+    "id": "ro2d-1",
+    "at": "final",
+    "sec": "conflict",
+    "t": "match",
+    "q": "Potrivește situația cu felul conflictului.",
+    "pairs": [
+     [
+      "sătenii îl pârăsc pe preot la episcopie",
+      "conflict exterior"
+     ],
+     [
+      "preotul plânge singur în biserică",
+      "conflict interior"
+     ],
+     [
+      "preotul e mutat după o ceartă cu protopopul",
+      "conflict exterior"
+     ]
+    ],
+    "e": "Exterior = ciocnire între persoane; interior = în sufletul unuia."
+   },
+   {
+    "id": "ro2d-2",
+    "at": "final",
+    "sec": "conflict",
+    "t": "mcq",
+    "q": "Ce este conflictul într-un text epic?",
+    "o": [
+     "o ciocnire sau o tensiune",
+     "un dialog liniștit",
+     "o descriere a locului",
+     "titlul textului"
+    ],
+    "a": 0,
+    "e": "Poate fi între personaje sau în sufletul unuia."
+   },
+   {
+    "id": "ro2d-3",
+    "at": "final",
+    "sec": "simplu-complex",
+    "t": "mcq",
+    "q": "Care trăsătură negativă are părintele Trandafir?",
+    "o": [
+     "e aspru la judecată",
+     "e leneș",
+     "e fricos",
+     "e zgârcit"
+    ],
+    "a": 0,
+    "e": "„Cam aspru la judecată”, spune naratorul."
+   },
+   {
+    "id": "ro2d-4",
+    "at": "final",
+    "sec": "simplu-complex",
+    "t": "tf",
+    "q": "Popa Tanda este un personaj complex.",
+    "a": true,
+    "e": "Evoluează, are calități și defecte, surprinde."
+   },
+   {
+    "id": "ro2d-5",
+    "at": "final",
+    "sec": "simplu-complex",
+    "t": "mcq",
+    "q": "Personajele plate și rotunde au fost descrise de:",
+    "o": [
+     "E.M. Forster",
+     "Ioan Slavici",
+     "Hipocrate",
+     "Caragiale"
+    ],
+    "a": 0,
+    "e": "În Aspects of the Novel (1927)."
+   },
+   {
+    "id": "ro2d-6",
+    "at": "final",
+    "sec": "lentile",
+    "t": "mcq",
+    "q": "Cele patru temperamente (coleric, sangvinic, flegmatic, melancolic) sunt:",
+    "o": [
+     "o clasificare veche, din Antichitate",
+     "o descoperire de azi",
+     "o lege a fizicii",
+     "trăsăturile zodiilor"
+    ],
+    "a": 0,
+    "e": "Vin din ideile lui Hipocrate și Galen."
+   },
+   {
+    "id": "ro2d-7",
+    "at": "final",
+    "sec": "conflict",
+    "t": "mcq",
+    "q": "„Era lucru greu, de care nu cuteza a se prinde.” Ce fel de conflict arată?",
+    "o": [
+     "interior",
+     "exterior",
+     "între două țări",
+     "nu arată conflict"
+    ],
+    "a": 0,
+    "e": "Părintele ezită, între dorință și teamă."
+   }
+  ],
+  "unit": "romana-7-u2"
  },
  "cu-noroc-fara-noroc": {
   "title": "Recapitulare: Cu noroc, fără noroc",
@@ -65494,6 +66191,533 @@ window.BANK = {
   ],
   "unit": "romana-7-u4"
  },
+ "fapte-opinii": {
+  "title": "Fapte și opinii. Textul explicativ",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/fapte-opinii.html",
+  "q": [
+   {
+    "id": "ro2h-m1",
+    "at": "fapte",
+    "sec": "fapte",
+    "t": "mcq",
+    "q": "Care enunț este un fapt?",
+    "o": [
+     "Azi au fost 8 grade Celsius.",
+     "Vremea e plăcută.",
+     "Satul e frumos.",
+     "E cea mai bună carte."
+    ],
+    "a": 0,
+    "e": "Se poate măsura cu termometrul."
+   },
+   {
+    "id": "ro2h-m2",
+    "at": "fapte",
+    "sec": "fapte",
+    "t": "tf",
+    "q": "Opinia poate fi dovedită ca un fapt.",
+    "a": false,
+    "e": "Opinia e o părere personală."
+   },
+   {
+    "id": "ro2h-m3",
+    "at": "fapte",
+    "sec": "fapte",
+    "t": "mcq",
+    "q": "Care cuvânt aparține de obicei exprimării unei opinii?",
+    "o": [
+     "a considera",
+     "a înregistra",
+     "document",
+     "raport"
+    ],
+    "a": 0,
+    "e": "Celelalte sunt legate de fapte."
+   },
+   {
+    "id": "ro2h-m4",
+    "at": "explicativ",
+    "sec": "explicativ",
+    "t": "mcq",
+    "q": "Modelul „Pentru că…” răspunde la întrebarea:",
+    "o": [
+     "De ce?",
+     "Cum?",
+     "Cine?",
+     "Unde?"
+    ],
+    "a": 0,
+    "e": "De ce? Pentru că…"
+   },
+   {
+    "id": "ro2h-m5",
+    "at": "explicativ",
+    "sec": "explicativ",
+    "t": "tf",
+    "q": "Un text explicativ poate conține și fapte, și opinii.",
+    "a": true,
+    "e": "Explicația poate avea ambele."
+   },
+   {
+    "id": "ro2h-1",
+    "at": "final",
+    "sec": "fapte",
+    "t": "match",
+    "q": "Potrivește enunțul cu ce exprimă.",
+    "pairs": [
+     [
+      "Pământul are un singur satelit natural, Luna.",
+      "fapt"
+     ],
+     [
+      "Ciocolata e cel mai bun desert.",
+      "opinie"
+     ],
+     [
+      "Nuvela a apărut în 1875.",
+      "fapt"
+     ]
+    ],
+    "e": "Faptele se verifică; opiniile sunt păreri."
+   },
+   {
+    "id": "ro2h-2",
+    "at": "final",
+    "sec": "fapte",
+    "t": "tf",
+    "q": "Faptele prezintă certitudini.",
+    "a": true,
+    "e": "Se pot observa, măsura, dovedi."
+   },
+   {
+    "id": "ro2h-3",
+    "at": "final",
+    "sec": "fapte",
+    "t": "mcq",
+    "q": "Care adverb poate semnala o opinie?",
+    "o": [
+     "niciodată",
+     "ieri",
+     "acolo",
+     "mâine"
+    ],
+    "a": 0,
+    "e": "„Niciodată” și „întotdeauna” exprimă judecăți generale."
+   },
+   {
+    "id": "ro2h-4",
+    "at": "final",
+    "sec": "explicativ",
+    "t": "mcq",
+    "q": "Care este prima parte a unui text explicativ?",
+    "o": [
+     "precizarea temei",
+     "concluzia",
+     "evaluarea",
+     "explicația"
+    ],
+    "a": 0,
+    "e": "Mai întâi spui despre ce e vorba."
+   },
+   {
+    "id": "ro2h-5",
+    "at": "final",
+    "sec": "explicativ",
+    "t": "tf",
+    "q": "Modelul „Cum? Astfel…” este unul dintre modelele explicației.",
+    "a": true,
+    "e": "Celălalt este „De ce? Pentru că…”."
+   },
+   {
+    "id": "ro2h-6",
+    "at": "final",
+    "sec": "fapte",
+    "t": "mcq",
+    "q": "Cu ce intenție folosește cineva mai ales opinii?",
+    "o": [
+     "să convingă",
+     "să măsoare",
+     "să înregistreze",
+     "să dovedească un fapt"
+    ],
+    "a": 0,
+    "e": "Opiniile vor să convingă."
+   },
+   {
+    "id": "ro2h-7",
+    "at": "final",
+    "sec": "explicativ",
+    "t": "mcq",
+    "q": "Cum se formulează ultima parte a explicației?",
+    "o": [
+     "ca o concluzie sau o evaluare",
+     "ca o întrebare",
+     "ca titlu",
+     "ca o replică"
+    ],
+    "a": 0,
+    "e": "Se încheie cu o concluzie."
+   }
+  ],
+  "unit": "romana-7-u2"
+ },
+ "gerunziul-supinul": {
+  "title": "Forme verbale nepersonale: gerunziul și supinul",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/gerunziul-supinul.html",
+  "q": [
+   {
+    "id": "ro2l-m1",
+    "at": "gerunziul",
+    "sec": "gerunziul",
+    "t": "mcq",
+    "q": "Care este gerunziul verbului „a fugi”?",
+    "o": [
+     "fugind",
+     "fugând",
+     "fugit",
+     "de fugit"
+    ],
+    "a": 0,
+    "e": "Conjugarea a IV‑a: -ind."
+   },
+   {
+    "id": "ro2l-m2",
+    "at": "gerunziul",
+    "sec": "gerunziul",
+    "t": "tf",
+    "q": "„Trecând prin parc, a văzut‑o pe Maria” conține un gerunziu cu funcție de circumstanțial de timp.",
+    "a": true,
+    "e": "Arată când a văzut‑o."
+   },
+   {
+    "id": "ro2l-m3",
+    "at": "gerunziul",
+    "sec": "gerunziul",
+    "t": "mcq",
+    "q": "Forma negativă a gerunziului „auzind” este:",
+    "o": [
+     "neauzind",
+     "nu auzind",
+     "deauzind",
+     "auzind‑ne"
+    ],
+    "a": 0,
+    "e": "Prefixul ne‑."
+   },
+   {
+    "id": "ro2l-m4",
+    "at": "supinul",
+    "sec": "supinul",
+    "t": "mcq",
+    "q": "Supinul este alcătuit din:",
+    "o": [
+     "prepoziție + participiu",
+     "prepoziție + infinitiv",
+     "auxiliar + participiu",
+     "să + infinitiv"
+    ],
+    "a": 0,
+    "e": "De terminat, la făcut, pentru auzit."
+   },
+   {
+    "id": "ro2l-m5",
+    "at": "supinul",
+    "sec": "supinul",
+    "t": "tf",
+    "q": "„De neînțeles” este forma negativă a supinului.",
+    "a": true,
+    "e": "Se neagă cu ne‑ la participiu."
+   },
+   {
+    "id": "ro2l-1",
+    "at": "final",
+    "sec": "gerunziul",
+    "t": "match",
+    "q": "Potrivește forma cu felul ei.",
+    "pairs": [
+     [
+      "mergând",
+      "gerunziu"
+     ],
+     [
+      "de făcut",
+      "supin"
+     ],
+     [
+      "a pleca",
+      "infinitiv"
+     ],
+     [
+      "citit",
+      "participiu"
+     ]
+    ],
+    "e": "Cele patru forme nepersonale."
+   },
+   {
+    "id": "ro2l-2",
+    "at": "final",
+    "sec": "gerunziul",
+    "t": "mcq",
+    "q": "În „Cântă atingând clapele”, „atingând” este:",
+    "o": [
+     "circumstanțial de mod",
+     "subiect",
+     "atribut verbal",
+     "nume predicativ"
+    ],
+    "a": 0,
+    "e": "Arată cum cântă."
+   },
+   {
+    "id": "ro2l-3",
+    "at": "final",
+    "sec": "supinul",
+    "t": "mcq",
+    "q": "În „Am terminat de scris”, „de scris” este:",
+    "o": [
+     "complement direct",
+     "subiect",
+     "atribut verbal",
+     "nume predicativ"
+    ],
+    "a": 0,
+    "e": "Răspunde la „ce am terminat?”."
+   },
+   {
+    "id": "ro2l-4",
+    "at": "final",
+    "sec": "supinul",
+    "t": "tf",
+    "q": "Supinul poate fi subiect: „De spus e ușor”.",
+    "a": true,
+    "e": "Da, de spus este subiect."
+   },
+   {
+    "id": "ro2l-5",
+    "at": "final",
+    "sec": "gerunziul",
+    "t": "fill",
+    "q": "Gerunziul are sufixele ___ și ___.",
+    "a": [
+     "-ând",
+     "-ind"
+    ],
+    "o": [
+     "-ând",
+     "-ind",
+     "-at",
+     "-it"
+    ],
+    "e": "Mergând, muncind."
+   },
+   {
+    "id": "ro2l-6",
+    "at": "final",
+    "sec": "gerunziul",
+    "t": "tf",
+    "q": "Gerunziul poate primi clitice: „văzându‑mă”.",
+    "a": true,
+    "e": "Clitice pronominale după verb."
+   },
+   {
+    "id": "ro2l-7",
+    "at": "final",
+    "sec": "supinul",
+    "t": "mcq",
+    "q": "Care prepoziție NU poate intra în alcătuirea supinului?",
+    "o": [
+     "fără",
+     "de",
+     "la",
+     "pentru"
+    ],
+    "a": 0,
+    "e": "De, din, după, la, pentru etc."
+   }
+  ],
+  "unit": "romana-7-u2"
+ },
+ "infinitiv-participiu": {
+  "title": "Forme verbale nepersonale: infinitivul și participiul",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/infinitiv-participiu.html",
+  "q": [
+   {
+    "id": "ro2k-m1",
+    "at": "infinitiv",
+    "sec": "infinitiv",
+    "t": "mcq",
+    "q": "Care este infinitivul verbului „am văzut”?",
+    "o": [
+     "a vedea",
+     "văzut",
+     "văzând",
+     "a văzi"
+    ],
+    "a": 0,
+    "e": "A vedea (conjugarea a II‑a) este forma din dicționar."
+   },
+   {
+    "id": "ro2k-m2",
+    "at": "infinitiv",
+    "sec": "infinitiv",
+    "t": "mcq",
+    "q": "În „A visa este minunat”, „a visa” este:",
+    "o": [
+     "subiect",
+     "predicat",
+     "nume predicativ",
+     "atribut"
+    ],
+    "a": 0,
+    "e": "Răspunde la „ce este minunat?”."
+   },
+   {
+    "id": "ro2k-m3",
+    "at": "infinitiv",
+    "sec": "infinitiv",
+    "t": "tf",
+    "q": "Infinitivul are mereu prepoziția „a” în față.",
+    "a": false,
+    "e": "Poate lipsi: Pot rezolva."
+   },
+   {
+    "id": "ro2k-m4",
+    "at": "participiu",
+    "sec": "participiu",
+    "t": "mcq",
+    "q": "Participiul verbului „a merge” este:",
+    "o": [
+     "mers",
+     "mersat",
+     "mersit",
+     "mersut"
+    ],
+    "a": 0,
+    "e": "Sufixul -s, conjugarea a III‑a."
+   },
+   {
+    "id": "ro2k-m5",
+    "at": "participiu",
+    "sec": "participiu",
+    "t": "tf",
+    "q": "„Cartea citită” conține un adjectiv provenit din participiu.",
+    "a": true,
+    "e": "Are funcția de atribut adjectival."
+   },
+   {
+    "id": "ro2k-1",
+    "at": "final",
+    "sec": "infinitiv",
+    "t": "match",
+    "q": "Potrivește verbul cu conjugarea.",
+    "pairs": [
+     [
+      "a lucra",
+      "I"
+     ],
+     [
+      "a vedea",
+      "a II‑a"
+     ],
+     [
+      "a vorbi",
+      "a IV‑a"
+     ],
+     [
+      "a hotărî",
+      "a V‑a"
+     ]
+    ],
+    "e": "Se vede după terminația infinitivului."
+   },
+   {
+    "id": "ro2k-2",
+    "at": "final",
+    "sec": "infinitiv",
+    "t": "mcq",
+    "q": "În „teama de a vorbi în public”, „a vorbi” este:",
+    "o": [
+     "atribut verbal",
+     "subiect",
+     "complement direct",
+     "nume predicativ"
+    ],
+    "a": 0,
+    "e": "Determină substantivul „teama”."
+   },
+   {
+    "id": "ro2k-3",
+    "at": "final",
+    "sec": "participiu",
+    "t": "mcq",
+    "q": "Care sufix aparține conjugării a IV‑a, la participiu?",
+    "o": [
+     "-it",
+     "-at",
+     "-ât",
+     "-s"
+    ],
+    "a": 0,
+    "e": "Citit, vorbit."
+   },
+   {
+    "id": "ro2k-4",
+    "at": "final",
+    "sec": "participiu",
+    "t": "fill",
+    "q": "Participiul verbului „a cânta” este ___, cu sufixul ___.",
+    "a": [
+     "cântat",
+     "-at"
+    ],
+    "o": [
+     "cântat",
+     "-at",
+     "cântit",
+     "-it"
+    ],
+    "e": "Conjugarea I: -at."
+   },
+   {
+    "id": "ro2k-5",
+    "at": "final",
+    "sec": "participiu",
+    "t": "tf",
+    "q": "Participiul intră în compunerea perfectului compus.",
+    "a": true,
+    "e": "Am + participiu."
+   },
+   {
+    "id": "ro2k-6",
+    "at": "final",
+    "sec": "participiu",
+    "t": "mcq",
+    "q": "Forma negativă a adjectivului „citit” este:",
+    "o": [
+     "necitit",
+     "nu citit",
+     "decitit",
+     "recitit"
+    ],
+    "a": 0,
+    "e": "Prefixul ne-."
+   },
+   {
+    "id": "ro2k-7",
+    "at": "final",
+    "sec": "infinitiv",
+    "t": "tf",
+    "q": "Infinitivul și participiul sunt moduri personale.",
+    "a": false,
+    "e": "Sunt forme verbale nepersonale."
+   }
+  ],
+  "unit": "romana-7-u2"
+ },
  "interjectia": {
   "title": "Interjecția. Onomatopeele. Interjecția predicativă",
   "subject": "Limba și literatura română",
@@ -65848,6 +67072,174 @@ window.BANK = {
   ],
   "unit": "romana-7-u5"
  },
+ "limba-tarilor-vecine": {
+  "title": "Despre limba și cultura țărilor vecine",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/limba-tarilor-vecine.html",
+  "q": [
+   {
+    "id": "ro2g-m1",
+    "at": "vecinii",
+    "sec": "vecinii",
+    "t": "mcq",
+    "q": "Cu câte țări se învecinează România?",
+    "o": [
+     "cinci",
+     "trei",
+     "patru",
+     "șase"
+    ],
+    "a": 0,
+    "e": "Ucraina, Moldova, Bulgaria, Serbia, Ungaria."
+   },
+   {
+    "id": "ro2g-m2",
+    "at": "vecinii",
+    "sec": "vecinii",
+    "t": "mcq",
+    "q": "„Pernă” vine din limba:",
+    "o": [
+     "sârbă",
+     "bulgară",
+     "ucraineană",
+     "turcă"
+    ],
+    "a": 0,
+    "e": "Din sârbă (perina)."
+   },
+   {
+    "id": "ro2g-m3",
+    "at": "minoritati",
+    "sec": "minoritati",
+    "t": "tf",
+    "q": "Româna din Republica Moldova diferă de cea standard mai ales prin vocabular și pronunție.",
+    "a": true,
+    "e": "Diferențele sunt mici; oamenii se înțeleg."
+   },
+   {
+    "id": "ro2g-m4",
+    "at": "aisberg",
+    "sec": "aisberg",
+    "t": "mcq",
+    "q": "Care element ține de cultura de adâncime?",
+    "o": [
+     "valorile",
+     "mâncarea",
+     "drapelul",
+     "sărbătorile"
+    ],
+    "a": 0,
+    "e": "Valorile se descoperă greu, sub „apă”."
+   },
+   {
+    "id": "ro2g-m5",
+    "at": "aisberg",
+    "sec": "aisberg",
+    "t": "tf",
+    "q": "Cultura de suprafață este cea vizibilă imediat.",
+    "a": true,
+    "e": "Mâncare, sărbători, drapel, vestimentație."
+   },
+   {
+    "id": "ro2g-1",
+    "at": "final",
+    "sec": "vecinii",
+    "t": "match",
+    "q": "Potrivește cuvântul cu limba din care a venit.",
+    "pairs": [
+     [
+      "borcan",
+      "bulgară"
+     ],
+     [
+      "polonic",
+      "ucraineană"
+     ],
+     [
+      "pernă",
+      "sârbă"
+     ]
+    ],
+    "extra": [
+     "franceză"
+    ],
+    "e": "După DEX."
+   },
+   {
+    "id": "ro2g-2",
+    "at": "final",
+    "sec": "vecinii",
+    "t": "tf",
+    "q": "Cuvântul „pahar” este atestat din maghiară și din sârbă.",
+    "a": true,
+    "e": "Din magh. pohár, sb. pehar."
+   },
+   {
+    "id": "ro2g-3",
+    "at": "final",
+    "sec": "minoritati",
+    "t": "mcq",
+    "q": "Limba oficială din Republica Moldova este:",
+    "o": [
+     "româna",
+     "rusa",
+     "ucraineana",
+     "găgăuza"
+    ],
+    "a": 0,
+    "e": "Româna; rusa, ucraineana și găgăuza sunt limbi minoritare cu statut."
+   },
+   {
+    "id": "ro2g-4",
+    "at": "final",
+    "sec": "minoritati",
+    "t": "mcq",
+    "q": "Când a votat Parlamentul de la Chișinău legea limbii române (după sursele noastre)?",
+    "o": [
+     "16 martie 2023",
+     "13 martie 2023",
+     "1 martie 2020",
+     "22 martie 2023"
+    ],
+    "a": 0,
+    "e": "Promulgarea a fost pe 22 martie 2023; manualul dă 13 martie."
+   },
+   {
+    "id": "ro2g-5",
+    "at": "final",
+    "sec": "aisberg",
+    "t": "mcq",
+    "q": "Cum se numește modelul în care cultura are o parte vizibilă și una ascunsă?",
+    "o": [
+     "aisbergul cultural",
+     "piramida alimentară",
+     "diamantul valorilor",
+     "axa timpului"
+    ],
+    "a": 0,
+    "e": "Suprafață și adâncime."
+   },
+   {
+    "id": "ro2g-6",
+    "at": "final",
+    "sec": "aisberg",
+    "t": "tf",
+    "q": "Stilul de comunicare și manierele sunt cultură de suprafață.",
+    "a": false,
+    "e": "Sunt cultură de adâncime."
+   },
+   {
+    "id": "ro2g-7",
+    "at": "final",
+    "sec": "minoritati",
+    "t": "tf",
+    "q": "În țările vecine nu există minorități naționale.",
+    "a": false,
+    "e": "În fiecare există minorități, cu limba lor maternă recunoscută adesea ca oficială."
+   }
+  ],
+  "unit": "romana-7-u2"
+ },
  "lumea-de-pe-scena": {
   "title": "Recapitulare: Lumea de pe scenă",
   "subject": "Limba și literatura română",
@@ -66024,6 +67416,205 @@ window.BANK = {
    }
   ],
   "unit": "romana-7-u5"
+ },
+ "modurile-timpurile": {
+  "title": "Modurile și timpurile verbului",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/modurile-timpurile.html",
+  "q": [
+   {
+    "id": "ro2j-m1",
+    "at": "moduri",
+    "sec": "moduri",
+    "t": "mcq",
+    "q": "Care mod arată un ordin sau un sfat?",
+    "o": [
+     "imperativul",
+     "indicativul",
+     "conjunctivul",
+     "condițional‑optativul"
+    ],
+    "a": 0,
+    "e": "Imperativul: ordin, îndemn, rugăminte."
+   },
+   {
+    "id": "ro2j-m2",
+    "at": "moduri",
+    "sec": "moduri",
+    "t": "tf",
+    "q": "Condițional‑optativul arată o acțiune sigură, reală.",
+    "a": false,
+    "e": "Arată o acțiune posibilă sau dorită, care depinde de o condiție."
+   },
+   {
+    "id": "ro2j-m3",
+    "at": "indicativ",
+    "sec": "indicativ",
+    "t": "mcq",
+    "q": "„Am cântat” este la:",
+    "o": [
+     "perfect compus",
+     "imperfect",
+     "viitor",
+     "perfect simplu"
+    ],
+    "a": 0,
+    "e": "A avea + participiu."
+   },
+   {
+    "id": "ro2j-m4",
+    "at": "indicativ",
+    "sec": "indicativ",
+    "t": "mcq",
+    "q": "Care timp arată o acțiune terminată înaintea altei acțiuni trecute?",
+    "o": [
+     "mai‑mult‑ca‑perfect",
+     "prezent",
+     "imperfect",
+     "viitor standard"
+    ],
+    "a": 0,
+    "e": "Ex.: cântasem."
+   },
+   {
+    "id": "ro2j-m5",
+    "at": "imperativ",
+    "sec": "imperativ",
+    "t": "tf",
+    "q": "Imperativul are forme doar pentru persoana a II‑a.",
+    "a": true,
+    "e": "Singular și plural."
+   },
+   {
+    "id": "ro2j-m6",
+    "at": "conjunctiv-conditional",
+    "sec": "conjunctiv-conditional",
+    "t": "mcq",
+    "q": "Care este marca modului conjunctiv?",
+    "o": [
+     "conjuncția „să”",
+     "auxiliarul „aș”",
+     "sufixul -ând",
+     "prepoziția „de”"
+    ],
+    "a": 0,
+    "e": "Să vin, să faci…"
+   },
+   {
+    "id": "ro2j-1",
+    "at": "final",
+    "sec": "moduri",
+    "t": "match",
+    "q": "Potrivește exemplul cu modul.",
+    "pairs": [
+     [
+      "Ei au plecat în excursie.",
+      "indicativ"
+     ],
+     [
+      "Plecați mai repede!",
+      "imperativ"
+     ],
+     [
+      "Vreau să plec.",
+      "conjunctiv"
+     ],
+     [
+      "Aș pleca la munte.",
+      "condițional‑optativ"
+     ]
+    ],
+    "e": "Fiecare mod are un sens."
+   },
+   {
+    "id": "ro2j-2",
+    "at": "final",
+    "sec": "indicativ",
+    "t": "mcq",
+    "q": "„Voi fi venit” este:",
+    "o": [
+     "viitor anterior",
+     "viitor standard",
+     "perfect compus",
+     "conjunctiv perfect"
+    ],
+    "a": 0,
+    "e": "A vrea + a fi + participiu."
+   },
+   {
+    "id": "ro2j-3",
+    "at": "final",
+    "sec": "indicativ",
+    "t": "tf",
+    "q": "Perfectul simplu se folosește azi doar regional, în vorbire.",
+    "a": true,
+    "e": "Oltenia, Banat, Crișana."
+   },
+   {
+    "id": "ro2j-4",
+    "at": "final",
+    "sec": "imperativ",
+    "t": "mcq",
+    "q": "Forma negativă a imperativului la persoana a II‑a singular este:",
+    "o": [
+     "nu + infinitiv",
+     "nu + imperativ",
+     "nu + participiu",
+     "nu + gerunziu"
+    ],
+    "a": 0,
+    "e": "Nu veni!"
+   },
+   {
+    "id": "ro2j-5",
+    "at": "final",
+    "sec": "conjunctiv-conditional",
+    "t": "mcq",
+    "q": "„Să fi venit” este:",
+    "o": [
+     "conjunctiv perfect",
+     "conjunctiv prezent",
+     "condițional perfect",
+     "viitor anterior"
+    ],
+    "a": 0,
+    "e": "Să + a fi + participiu."
+   },
+   {
+    "id": "ro2j-6",
+    "at": "final",
+    "sec": "conjunctiv-conditional",
+    "t": "fill",
+    "q": "„Aș veni” este la modul ___, timpul ___.",
+    "a": [
+     "condițional‑optativ",
+     "prezent"
+    ],
+    "o": [
+     "condițional‑optativ",
+     "prezent",
+     "conjunctiv",
+     "perfect"
+    ],
+    "e": "A avea + infinitiv."
+   },
+   {
+    "id": "ro2j-7",
+    "at": "final",
+    "sec": "indicativ",
+    "t": "mcq",
+    "q": "Care este singurul mod cu forme pentru toate timpurile?",
+    "o": [
+     "indicativul",
+     "imperativul",
+     "conjunctivul",
+     "condițional‑optativul"
+    ],
+    "a": 0,
+    "e": "Prezent, trecut, viitor."
+   }
+  ],
+  "unit": "romana-7-u2"
  },
  "narativ-oral": {
   "title": "Structura textului narativ oral",
@@ -66550,6 +68141,357 @@ window.BANK = {
    }
   ],
   "unit": "romana-7-u5"
+ },
+ "personajul": {
+  "title": "Personajul. Mijloacele de caracterizare. Repetiția",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/personajul.html",
+  "q": [
+   {
+    "id": "ro2c-m1",
+    "at": "mijloace",
+    "sec": "mijloace",
+    "t": "mcq",
+    "q": "Care este un mijloc direct de caracterizare?",
+    "o": [
+     "cuvintele naratorului despre personaj",
+     "faptele personajului",
+     "numele personajului",
+     "felul în care vorbește"
+    ],
+    "a": 0,
+    "e": "Direct = trăsătura e numită; indirect = rezultă din fapte, nume, vorbe."
+   },
+   {
+    "id": "ro2c-m2",
+    "at": "mijloace",
+    "sec": "mijloace",
+    "t": "tf",
+    "q": "Caracterizarea prin fapte este directă.",
+    "a": false,
+    "e": "Faptele sugerează trăsături: caracterizare indirectă."
+   },
+   {
+    "id": "ro2c-m3",
+    "at": "nume",
+    "sec": "nume",
+    "t": "mcq",
+    "q": "Porecla „Popa Tanda” vine de la expresia:",
+    "o": [
+     "a umbla tanda",
+     "a bate toba",
+     "a face tămbălău",
+     "a umbla cu capul gol"
+    ],
+    "a": 0,
+    "e": "A umbla tanda = a umbla fără rost."
+   },
+   {
+    "id": "ro2c-m4",
+    "at": "repetitia",
+    "sec": "repetitia",
+    "t": "mcq",
+    "q": "Ce figură de stil este reluarea replicii „Popa e omul dracului!”?",
+    "o": [
+     "repetiția",
+     "comparația",
+     "epitetul",
+     "personificarea"
+    ],
+    "a": 0,
+    "e": "Se reia același enunț, ca să sublinieze neîncrederea sătenilor."
+   },
+   {
+    "id": "ro2c-m5",
+    "at": "repetitia",
+    "sec": "repetitia",
+    "t": "tf",
+    "q": "„Ca și capra în grădina cu curechi” este o comparație.",
+    "a": true,
+    "e": "Apropie preotul de o capră, prin „ca”."
+   },
+   {
+    "id": "ro2c-1",
+    "at": "final",
+    "sec": "mijloace",
+    "t": "match",
+    "q": "Potrivește fragmentul cu felul caracterizării.",
+    "pairs": [
+     [
+      "„Este om bun”",
+      "direct, de narator"
+     ],
+     [
+      "„Popa e omul dracului!”",
+      "direct, de alte personaje"
+     ],
+     [
+      "își repară singur casa",
+      "indirect, din fapte"
+     ]
+    ],
+    "e": "Cine numește trăsătura contează."
+   },
+   {
+    "id": "ro2c-2",
+    "at": "final",
+    "sec": "mijloace",
+    "t": "mcq",
+    "q": "Autocaracterizarea apare când:",
+    "o": [
+     "personajul își spune singur trăsăturile",
+     "naratorul descrie personajul",
+     "alt personaj îl judecă",
+     "cititorul deduce trăsătura"
+    ],
+    "a": 0,
+    "e": "Personajul vorbește despre sine."
+   },
+   {
+    "id": "ro2c-3",
+    "at": "final",
+    "sec": "mijloace",
+    "t": "mcq",
+    "q": "Replica „Așteptați! Dacă nu veniți voi la mine, mă duc eu la voi!” arată că preotul este:",
+    "o": [
+     "hotărât",
+     "leneș",
+     "timid",
+     "nepăsător"
+    ],
+    "a": 0,
+    "e": "Caracterizare indirectă, din vorbe."
+   },
+   {
+    "id": "ro2c-4",
+    "at": "final",
+    "sec": "repetitia",
+    "t": "tf",
+    "q": "Repetiția este o figură de stil.",
+    "a": true,
+    "e": "Reia cuvinte sau enunțuri pentru a întări o idee."
+   },
+   {
+    "id": "ro2c-5",
+    "at": "final",
+    "sec": "repetitia",
+    "t": "mcq",
+    "q": "Ce arată schimbarea replicii „omul dracului” în „omul lui Dumnezeu”?",
+    "o": [
+     "schimbarea părerii sătenilor",
+     "că preotul s-a mutat",
+     "că a murit",
+     "că a primit un premiu"
+    ],
+    "a": 0,
+    "e": "Sătenii îl apreciază acum."
+   },
+   {
+    "id": "ro2c-6",
+    "at": "final",
+    "sec": "nume",
+    "t": "tf",
+    "q": "Numele unui personaj poate fi un mijloc indirect de caracterizare.",
+    "a": true,
+    "e": "Poate sugera o trăsătură (Trandafir, Tanda)."
+   },
+   {
+    "id": "ro2c-7",
+    "at": "final",
+    "sec": "repetitia",
+    "t": "mcq",
+    "q": "Care epitet revine des când e vorba de părintele Trandafir?",
+    "o": [
+     "harnic",
+     "leneș",
+     "zgârcit",
+     "fricos"
+    ],
+    "a": 0,
+    "e": "Harnic și grijitor; verde, vesel și harnic."
+   }
+  ],
+  "unit": "romana-7-u2"
+ },
+ "posibilitati-combinatorii": {
+  "title": "Posibilități combinatorii ale verbului. Circumstanțialul de cauză",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/posibilitati-combinatorii.html",
+  "q": [
+   {
+    "id": "ro2m-m1",
+    "at": "combinatii",
+    "sec": "combinatii",
+    "t": "mcq",
+    "q": "Verbul unui predicat nominal este:",
+    "o": [
+     "copulativ",
+     "auxiliar",
+     "predicativ",
+     "locuțiune"
+    ],
+    "a": 0,
+    "e": "Verb copulativ + nume predicativ."
+   },
+   {
+    "id": "ro2m-m2",
+    "at": "combinatii",
+    "sec": "combinatii",
+    "t": "mcq",
+    "q": "În „A apelat la voluntari”, „la voluntari” este:",
+    "o": [
+     "complement prepozițional",
+     "complement direct",
+     "circumstanțial de loc",
+     "subiect"
+    ],
+    "a": 0,
+    "e": "Apelează la cineva: prepoziția e obligatorie."
+   },
+   {
+    "id": "ro2m-m3",
+    "at": "cauza",
+    "sec": "cauza",
+    "t": "mcq",
+    "q": "Circumstanțialul de cauză răspunde la întrebarea:",
+    "o": [
+     "din ce cauză?",
+     "unde?",
+     "cum?",
+     "când?"
+    ],
+    "a": 0,
+    "e": "Și: din ce pricină?"
+   },
+   {
+    "id": "ro2m-m4",
+    "at": "cauza",
+    "sec": "cauza",
+    "t": "tf",
+    "q": "Circumstanțialul de cauză este un subordonat facultativ.",
+    "a": true,
+    "e": "Poate fi scos fără să strice sensul."
+   },
+   {
+    "id": "ro2m-m5",
+    "at": "cauza",
+    "sec": "cauza",
+    "t": "mcq",
+    "q": "„Nevăzând groapa, a alunecat.” „Nevăzând groapa” este:",
+    "o": [
+     "circumstanțial de cauză",
+     "subiect",
+     "predicat",
+     "atribut"
+    ],
+    "a": 0,
+    "e": "Gerunziu care arată cauza; se desparte prin virgulă."
+   },
+   {
+    "id": "ro2m-1",
+    "at": "final",
+    "sec": "combinatii",
+    "t": "match",
+    "q": "Potrivește exemplul cu partea de propoziție.",
+    "pairs": [
+     [
+      "A intrat în biserică.",
+      "circumstanțial de loc"
+     ],
+     [
+      "Vine sâmbăta viitoare.",
+      "circumstanțial de timp"
+     ],
+     [
+      "Ajută cu prietenie.",
+      "circumstanțial de mod"
+     ]
+    ],
+    "e": "Loc: unde? Timp: când? Mod: cum?"
+   },
+   {
+    "id": "ro2m-2",
+    "at": "final",
+    "sec": "combinatii",
+    "t": "tf",
+    "q": "Subiectul unei propoziții poate fi neexprimat.",
+    "a": true,
+    "e": "Ex.: Am citit cartea. (eu)"
+   },
+   {
+    "id": "ro2m-3",
+    "at": "final",
+    "sec": "combinatii",
+    "t": "mcq",
+    "q": "Care este complement indirect?",
+    "o": [
+     "sătenilor în „li s‑a adresat sătenilor”",
+     "film în „am văzut un film”",
+     "voluntari în „a apelat la voluntari”",
+     "acasă în „a plecat acasă”"
+    ],
+    "a": 0,
+    "e": "Complementul în dativ."
+   },
+   {
+    "id": "ro2m-4",
+    "at": "final",
+    "sec": "cauza",
+    "t": "mcq",
+    "q": "Care prepoziție NU introduce de obicei circumstanțialul de cauză?",
+    "o": [
+     "între",
+     "de",
+     "din",
+     "pentru"
+    ],
+    "a": 0,
+    "e": "De, din, pentru, după."
+   },
+   {
+    "id": "ro2m-5",
+    "at": "final",
+    "sec": "cauza",
+    "t": "tf",
+    "q": "„De invidios, nu l‑a felicitat.” Circumstanțialul de cauză este desfăcut prin virgulă.",
+    "a": true,
+    "e": "Stă înaintea verbului și e adjectiv cu prepoziție."
+   },
+   {
+    "id": "ro2m-6",
+    "at": "final",
+    "sec": "cauza",
+    "t": "fill",
+    "q": "Circumstanțialul de cauză răspunde la „din ce ___?” și este un subordonat ___.",
+    "a": [
+     "cauză",
+     "facultativ"
+    ],
+    "o": [
+     "cauză",
+     "facultativ",
+     "scop",
+     "obligatoriu"
+    ],
+    "e": "Poate lipsi."
+   },
+   {
+    "id": "ro2m-7",
+    "at": "final",
+    "sec": "cauza",
+    "t": "mcq",
+    "q": "În „S‑au înfuriat de atâta ocară”, „de atâta ocară” este:",
+    "o": [
+     "circumstanțial de cauză",
+     "circumstanțial de scop",
+     "complement direct",
+     "subiect"
+    ],
+    "a": 0,
+    "e": "Din ce cauză s‑au înfuriat?"
+   }
+  ],
+  "unit": "romana-7-u2"
  },
  "pronumele-demonstrativ": {
   "title": "Pronumele și adjectivul pronominal demonstrativ",
@@ -68492,6 +70434,351 @@ window.BANK = {
   ],
   "unit": "romana-7-u4"
  },
+ "semnificatiile-textului": {
+  "title": "Semnificațiile textului",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/semnificatiile-textului.html",
+  "q": [
+   {
+    "id": "ro2e-m1",
+    "at": "replici",
+    "sec": "replici",
+    "t": "mcq",
+    "q": "Ce arată replica „omul lui Dumnezeu”?",
+    "o": [
+     "respect față de preot",
+     "mânie",
+     "teamă",
+     "ironie"
+    ],
+    "a": 0,
+    "e": "Satul s-a schimbat și îl apreciază."
+   },
+   {
+    "id": "ro2e-m2",
+    "at": "replici",
+    "sec": "replici",
+    "t": "tf",
+    "q": "„Popa e omul dracului!” apare la începutul nuvelei, înainte de orice faptă a preotului.",
+    "a": false,
+    "e": "Apare după ce preotul începe să lucreze: casa, straturile, câmpul."
+   },
+   {
+    "id": "ro2e-m3",
+    "at": "proverbe",
+    "sec": "proverbe",
+    "t": "tf",
+    "q": "Pentru nuvelă există un singur motto corect.",
+    "a": false,
+    "e": "Alegi și argumentezi."
+   },
+   {
+    "id": "ro2e-m4",
+    "at": "final",
+    "sec": "final",
+    "t": "mcq",
+    "q": "Ce poate arăta scena finală, cu trei generații?",
+    "o": [
+     "rodul muncii preotului",
+     "plecarea din sat",
+     "o ceartă",
+     "o pedeapsă"
+    ],
+    "a": 0,
+    "e": "Familia și satul schimbat sunt rezultatul muncii lui."
+   },
+   {
+    "id": "ro2e-m5",
+    "at": "final",
+    "sec": "final",
+    "t": "mcq",
+    "q": "Parabola fiului risipitor vorbește mai ales despre:",
+    "o": [
+     "greșeală, căință și iertare",
+     "bogăție",
+     "război",
+     "meserii"
+    ],
+    "a": 0,
+    "e": "Fiul greșește, se întoarce, e primit."
+   },
+   {
+    "id": "ro2e-1",
+    "at": "final",
+    "sec": "replici",
+    "t": "mcq",
+    "q": "Ce arată schimbarea dintre cele două replici?",
+    "o": [
+     "schimbarea părerii sătenilor",
+     "schimbarea preotului în rău",
+     "sosirea unui nou preot",
+     "o pedeapsă"
+    ],
+    "a": 0,
+    "e": "De la neîncredere la respect."
+   },
+   {
+    "id": "ro2e-2",
+    "at": "final",
+    "sec": "final",
+    "t": "tf",
+    "q": "Părintele citește parabola fiului risipitor în prima predică.",
+    "a": true,
+    "e": "Evanghelia fiului risipitor, în prima duminică."
+   },
+   {
+    "id": "ro2e-3",
+    "at": "final",
+    "sec": "final",
+    "t": "mcq",
+    "q": "Morala nuvelei, în cuvintele noastre, este:",
+    "o": [
+     "schimbarea vine din exemplu, răbdare și muncă",
+     "banii rezolvă orice",
+     "sătenii sunt vinovați de tot",
+     "preoții nu trebuie să muncească"
+    ],
+    "a": 0,
+    "e": "Faptele conving mai bine decât vorbele."
+   },
+   {
+    "id": "ro2e-4",
+    "at": "final",
+    "sec": "proverbe",
+    "t": "mcq",
+    "q": "Din ce text sunt proverbele din această lecție?",
+    "o": [
+     "Popa Tanda",
+     "Două loturi",
+     "Visul unei nopți de vară",
+     "Povestea ceasului cu inimă"
+    ],
+    "a": 0,
+    "e": "Sunt din nuvela lui Slavici."
+   },
+   {
+    "id": "ro2e-5",
+    "at": "final",
+    "sec": "proverbe",
+    "t": "tf",
+    "q": "Un motto trebuie să fie justificat cu exemple din text.",
+    "a": true,
+    "e": "Altfel e doar o părere."
+   },
+   {
+    "id": "ro2e-6",
+    "at": "final",
+    "sec": "final",
+    "t": "match",
+    "q": "Potrivește personajul cu rolul din parabolă (o interpretare posibilă).",
+    "pairs": [
+     [
+      "părintele Trandafir",
+      "tatăl care primește"
+     ],
+     [
+      "sătenii care se schimbă",
+      "fiul care se întoarce"
+     ]
+    ],
+    "extra": [
+     "episcopul"
+    ],
+    "e": "Preotul îi primește cu răbdare pe cei care se schimbă."
+   },
+   {
+    "id": "ro2e-7",
+    "at": "final",
+    "sec": "replici",
+    "t": "mcq",
+    "q": "Ce învață cititorul din drumul părintelui Trandafir?",
+    "o": [
+     "Faptele pot schimba oamenii mai mult decât ocările",
+     "Sfaturile sunt mereu de ajuns",
+     "Satul nu se schimbă niciodată",
+     "Munca nu are rost"
+    ],
+    "a": 0,
+    "e": "De aceea metoda lui s-a schimbat în capitolul II."
+   }
+  ],
+  "unit": "romana-7-u2"
+ },
+ "societatea-sil": {
+  "title": "Noi pagini – alte idei: societatea secretă SIL",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/societatea-sil.html",
+  "q": [
+   {
+    "id": "ro2f-m1",
+    "at": "textul",
+    "sec": "textul",
+    "t": "mcq",
+    "q": "Cine povestește în fragmentul din Inocenții?",
+    "o": [
+     "Ana, una dintre nepoate",
+     "mama‑mare",
+     "vecina cea rea",
+     "un narator care nu apare"
+    ],
+    "a": 0,
+    "e": "Ana povestește la persoana I."
+   },
+   {
+    "id": "ro2f-m2",
+    "at": "textul",
+    "sec": "textul",
+    "t": "tf",
+    "q": "Naratorul este și personaj implicat în întâmplări.",
+    "a": true,
+    "e": "Ana face parte din SIL."
+   },
+   {
+    "id": "ro2f-m3",
+    "at": "sil",
+    "sec": "sil",
+    "t": "mcq",
+    "q": "Care este una dintre virtuțile SIL?",
+    "o": [
+     "curajul",
+     "lenea",
+     "răzbunarea",
+     "zgârcenia"
+    ],
+    "a": 0,
+    "e": "Cumpătare, curaj, prudență, dreptate."
+   },
+   {
+    "id": "ro2f-m4",
+    "at": "sil",
+    "sec": "sil",
+    "t": "mcq",
+    "q": "SIL înseamnă:",
+    "o": [
+     "Societatea (de) Îndreptat Lumea",
+     "Societatea Isteților Lăudăroși",
+     "Societatea Inventatorilor Liberi",
+     "Societatea Înțelepților Lumii"
+    ],
+    "a": 0,
+    "e": "Scopul final este îndreptarea lumii."
+   },
+   {
+    "id": "ro2f-m5",
+    "at": "sfat",
+    "sec": "sfat",
+    "t": "tf",
+    "q": "Mama‑mare le spune copiilor să înceapă îndreptarea lumii cu ei înșiși.",
+    "a": true,
+    "e": "„Cu voi trebuie să începeți!”"
+   },
+   {
+    "id": "ro2f-1",
+    "at": "final",
+    "sec": "sil",
+    "t": "match",
+    "q": "Potrivește: scop sau virtute?",
+    "pairs": [
+     [
+      "bună învățătură",
+      "scop"
+     ],
+     [
+      "prudență",
+      "virtute"
+     ],
+     [
+      "îndreptarea lumii",
+      "scop"
+     ],
+     [
+      "dreptate",
+      "virtute"
+     ]
+    ],
+    "e": "Scopurile sunt patru; la fel și virtuțile."
+   },
+   {
+    "id": "ro2f-2",
+    "at": "final",
+    "sec": "textul",
+    "t": "mcq",
+    "q": "Câți membri are SIL în casa copiilor?",
+    "o": [
+     "cinci",
+     "doi",
+     "doisprezece",
+     "patru"
+    ],
+    "a": 0,
+    "e": "Mama‑mare și patru nepoți."
+   },
+   {
+    "id": "ro2f-3",
+    "at": "final",
+    "sec": "textul",
+    "t": "mcq",
+    "q": "Cine este modelul copiilor din SIL?",
+    "o": [
+     "mama‑mare",
+     "vecina cea rea",
+     "hingherul",
+     "Miticuț"
+    ],
+    "a": 0,
+    "e": "Ea le transmite valori."
+   },
+   {
+    "id": "ro2f-4",
+    "at": "final",
+    "sec": "textul",
+    "t": "tf",
+    "q": "Copiii își propun să-i facă rău vecinei cele rele.",
+    "a": false,
+    "e": "Mama‑mare le arată că nu e demn de un membru SIL să facă rău cuiva."
+   },
+   {
+    "id": "ro2f-5",
+    "at": "final",
+    "sec": "textul",
+    "t": "mcq",
+    "q": "Ce nume le dau copiii câinelui?",
+    "o": [
+     "Miticuț",
+     "Wolf",
+     "Lupu",
+     "Grivei"
+    ],
+    "a": 0,
+    "e": "Vecina îi spune însă Wolf."
+   },
+   {
+    "id": "ro2f-6",
+    "at": "final",
+    "sec": "sfat",
+    "t": "mcq",
+    "q": "Ce înseamnă sfatul „Cu voi trebuie să începeți!”?",
+    "o": [
+     "schimbarea începe cu propriile fapte",
+     "alții trebuie să se schimbe",
+     "copiii nu pot face nimic",
+     "lumea e prea strâmbă"
+    ],
+    "a": 0,
+    "e": "Fiecare are de lucrat la sine."
+   },
+   {
+    "id": "ro2f-7",
+    "at": "final",
+    "sec": "sil",
+    "t": "tf",
+    "q": "Scopurile SIL sunt valabile doar pentru copilărie.",
+    "a": false,
+    "e": "„Toate scopurile sunt pe viață.”"
+   }
+  ],
+  "unit": "romana-7-u2"
+ },
  "spatiul-timpul": {
   "title": "Spațiul, timpul, acțiunea în „Două loturi”",
   "subject": "Limba și literatura română",
@@ -68833,6 +71120,192 @@ window.BANK = {
    }
   ],
   "unit": "romana-7-u5"
+ },
+ "structura-narativ": {
+  "title": "Structura textului narativ",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/structura-narativ.html",
+  "q": [
+   {
+    "id": "ro2b-m1",
+    "at": "epicul",
+    "sec": "epicul",
+    "t": "mcq",
+    "q": "Care este o specie epică în versuri?",
+    "o": [
+     "balada",
+     "nuvela",
+     "romanul",
+     "schița"
+    ],
+    "a": 0,
+    "e": "Balada e în versuri; celelalte sunt în proză."
+   },
+   {
+    "id": "ro2b-m2",
+    "at": "epicul",
+    "sec": "epicul",
+    "t": "tf",
+    "q": "Iliada și Odiseea sunt exemple de epopee.",
+    "a": true,
+    "e": "Sunt poeme epice de mari dimensiuni, în versuri."
+   },
+   {
+    "id": "ro2b-m3",
+    "at": "momentele",
+    "sec": "momentele",
+    "t": "mcq",
+    "q": "Momentul de maximă tensiune este:",
+    "o": [
+     "punctul culminant",
+     "situația inițială",
+     "deznodământul",
+     "situația finală"
+    ],
+    "a": 0,
+    "e": "De la el povestea se îndreaptă spre rezolvare."
+   },
+   {
+    "id": "ro2b-m4",
+    "at": "momentele",
+    "sec": "momentele",
+    "t": "mcq",
+    "q": "Cum se numește și elementul declanșator?",
+    "o": [
+     "intrigă",
+     "expozițiune",
+     "epilog",
+     "încheiere"
+    ],
+    "a": 0,
+    "e": "Intriga pune povestea în mișcare."
+   },
+   {
+    "id": "ro2b-m5",
+    "at": "popa-tanda",
+    "sec": "popa-tanda",
+    "t": "tf",
+    "q": "Descrierea satului apare simetric, la începutul și la sfârșitul nuvelei.",
+    "a": true,
+    "e": "Așa se vede schimbarea satului."
+   },
+   {
+    "id": "ro2b-m6",
+    "at": "descriere-dialog",
+    "sec": "descriere-dialog",
+    "t": "mcq",
+    "q": "Descrierea într-un text epic funcționează ca:",
+    "o": [
+     "o pauză în acțiune",
+     "o replică",
+     "un titlu",
+     "un deznodământ"
+    ],
+    "a": 0,
+    "e": "Oprește acțiunea ca să arate cadrul, personajele sau atmosfera."
+   },
+   {
+    "id": "ro2b-1",
+    "at": "final",
+    "sec": "epicul",
+    "t": "match",
+    "q": "Potrivește specia cu felul ei.",
+    "pairs": [
+     [
+      "balada",
+      "în versuri"
+     ],
+     [
+      "nuvela",
+      "în proză"
+     ],
+     [
+      "epopeea",
+      "poem epic de mari dimensiuni"
+     ]
+    ],
+    "e": "Balada și epopeea sunt în versuri; nuvela e în proză."
+   },
+   {
+    "id": "ro2b-2",
+    "at": "final",
+    "sec": "momentele",
+    "t": "mcq",
+    "q": "Cum se numește momentul în care problema poveștii se rezolvă?",
+    "o": [
+     "deznodământ",
+     "intrigă",
+     "expozițiune",
+     "punct culminant"
+    ],
+    "a": 0,
+    "e": "Se mai numește rezolvare."
+   },
+   {
+    "id": "ro2b-3",
+    "at": "final",
+    "sec": "momentele",
+    "t": "tf",
+    "q": "Evenimentele unui text epic sunt legate prin relația cauză–efect.",
+    "a": true,
+    "e": "Fiecare întâmplare o provoacă pe următoarea."
+   },
+   {
+    "id": "ro2b-4",
+    "at": "final",
+    "sec": "descriere-dialog",
+    "t": "mcq",
+    "q": "Ce arată dialogul într-un text epic?",
+    "o": [
+     "relațiile și atitudinile personajelor",
+     "doar locul acțiunii",
+     "doar timpul acțiunii",
+     "titlul textului"
+    ],
+    "a": 0,
+    "e": "Din replici afli cum gândesc și cum se raportează personajele."
+   },
+   {
+    "id": "ro2b-5",
+    "at": "final",
+    "sec": "popa-tanda",
+    "t": "mcq",
+    "q": "Cum începe nuvela Popa Tanda?",
+    "o": [
+     "cu personajul, nu cu descrierea locului",
+     "cu o descriere a satului",
+     "cu un dialog",
+     "cu finalul"
+    ],
+    "a": 0,
+    "e": "Primele rânduri sunt despre dascălul Pintilie și fiul lui."
+   },
+   {
+    "id": "ro2b-6",
+    "at": "final",
+    "sec": "popa-tanda",
+    "t": "tf",
+    "q": "În Popa Tanda există un singur personaj: preotul.",
+    "a": false,
+    "e": "Există și sătenii, preoteasa, protopopul, episcopul."
+   },
+   {
+    "id": "ro2b-7",
+    "at": "final",
+    "sec": "momentele",
+    "t": "mcq",
+    "q": "O narațiune cu mai multe episoade are:",
+    "o": [
+     "o problemă, un scop și mai multe evenimente",
+     "o singură replică",
+     "doar descriere",
+     "doar un deznodământ"
+    ],
+    "a": 0,
+    "e": "Episoadele se leagă între ele."
+   }
+  ],
+  "unit": "romana-7-u2"
  },
  "textul-dialogat": {
   "title": "Textul dialogat. Tracul comunicativ",
@@ -69176,6 +71649,186 @@ window.BANK = {
   ],
   "unit": "romana-7-u5"
  },
+ "textul-narativ": {
+  "title": "Textul narativ literar",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/textul-narativ.html",
+  "q": [
+   {
+    "id": "ro2a-m1",
+    "at": "autorul",
+    "sec": "autorul",
+    "t": "tf",
+    "q": "Popa Tanda a apărut în volumul de debut al lui Slavici, Novele din popor (1881).",
+    "a": true,
+    "e": "Nuvela a apărut mai întâi în Convorbiri literare (1875), apoi în Novele din popor."
+   },
+   {
+    "id": "ro2a-m2",
+    "at": "textul-narativ",
+    "sec": "textul-narativ",
+    "t": "mcq",
+    "q": "Care pasaj este o descriere?",
+    "o": [
+     "„Neted ca masa și vârtos ca sâmburele de cireșă.”",
+     "„Părintele Trandafir fu trimis la Sărăceni.”",
+     "„Așteptați! grăi el.”",
+     "„Popa porni la colindă.”"
+    ],
+    "a": 0,
+    "e": "Arată cum arată drumul; celelalte spun ce face cineva sau redau vorbe."
+   },
+   {
+    "id": "ro2a-m3",
+    "at": "textul-narativ",
+    "sec": "textul-narativ",
+    "t": "tf",
+    "q": "Naratorul și autorul sunt întotdeauna același lucru.",
+    "a": false,
+    "e": "Autorul scrie opera, iar naratorul este vocea care povestește în text."
+   },
+   {
+    "id": "ro2a-m4",
+    "at": "povestea",
+    "sec": "povestea",
+    "t": "mcq",
+    "q": "Cum îl numesc sătenii pe preot la sfârșitul nuvelei?",
+    "o": [
+     "omul lui Dumnezeu",
+     "omul dracului",
+     "Popa Tanda",
+     "dascălul Pintilie"
+    ],
+    "a": 0,
+    "e": "Replica finală: „Ține‑l, Doamne, la mulți ani, că este omul lui Dumnezeu!”"
+   },
+   {
+    "id": "ro2a-m5",
+    "at": "valori",
+    "sec": "valori",
+    "t": "mcq",
+    "q": "Care valoare se vede din faptul că părintele nu renunță după eșecuri?",
+    "o": [
+     "perseverența",
+     "altruismul",
+     "autocontrolul",
+     "cooperarea"
+    ],
+    "a": 0,
+    "e": "Perseverența: muncește mai departe, chiar dacă sfaturile nu au funcționat."
+   },
+   {
+    "id": "ro2a-1",
+    "at": "final",
+    "sec": "autorul",
+    "t": "mcq",
+    "q": "În ce an a apărut Popa Tanda în Convorbiri literare?",
+    "o": [
+     "1875",
+     "1873",
+     "1881",
+     "1848"
+    ],
+    "a": 0,
+    "e": "Scrisă în 1873, citită la Junimea în 1874, publicată în 1875."
+   },
+   {
+    "id": "ro2a-2",
+    "at": "final",
+    "sec": "textul-narativ",
+    "t": "match",
+    "q": "Potrivește pasajul cu felul lui.",
+    "pairs": [
+     [
+      "Părintele repară acoperișul.",
+      "narațiune"
+     ],
+     [
+      "Un acoperiș din paie amestecate cu fân.",
+      "descriere"
+     ],
+     [
+      "— Auzi tu, preoteasă!",
+      "dialog"
+     ]
+    ],
+    "e": "Acțiunea e narațiune, înfățișarea e descriere, replica e dialog."
+   },
+   {
+    "id": "ro2a-3",
+    "at": "final",
+    "sec": "textul-narativ",
+    "t": "mcq",
+    "q": "Cine este personajul principal din Popa Tanda?",
+    "o": [
+     "părintele Trandafir",
+     "dascălul Pintilie",
+     "protopopul",
+     "Marcu"
+    ],
+    "a": 0,
+    "e": "Pe el îl urmărim în toată nuvela."
+   },
+   {
+    "id": "ro2a-4",
+    "at": "final",
+    "sec": "autorul",
+    "t": "tf",
+    "q": "Popa Tanda este o operă lirică, în versuri.",
+    "a": false,
+    "e": "Este o nuvelă, adică operă epică în proză."
+   },
+   {
+    "id": "ro2a-5",
+    "at": "final",
+    "sec": "povestea",
+    "t": "mcq",
+    "q": "Ce schimbare face părintele în capitolul II?",
+    "o": [
+     "începe să lucreze el însuși, ca exemplu",
+     "pleacă din sat",
+     "renunță la preoție",
+     "dă în judecată pe săteni"
+    ],
+    "a": 0,
+    "e": "Își repară casa, face grădină, ia pământul în lucru."
+   },
+   {
+    "id": "ro2a-6",
+    "at": "final",
+    "sec": "povestea",
+    "t": "tf",
+    "q": "Înainte să-și schimbe metoda, părintele încearcă sfaturi, batjocură și ocări.",
+    "a": true,
+    "e": "Capitolul I: cele trei încercări eșuează și duc la numele „Popa Tanda”."
+   },
+   {
+    "id": "ro2a-7",
+    "at": "final",
+    "sec": "valori",
+    "t": "mcq",
+    "q": "„Ține‑l, Doamne, la mulți ani, că este omul lui Dumnezeu!” arată:",
+    "o": [
+     "schimbarea părerii sătenilor",
+     "furia sătenilor",
+     "un sfat al protopopului",
+     "o rugăciune a preotului"
+    ],
+    "a": 0,
+    "e": "La început: „omul dracului”; la sfârșit, respect."
+   },
+   {
+    "id": "ro2a-8",
+    "at": "final",
+    "sec": "valori",
+    "t": "tf",
+    "q": "Un personaj bun nu poate avea defecte.",
+    "a": false,
+    "e": "Părintele e și aspru, și batjocoritor; personajele pot fi complexe."
+   }
+  ],
+  "unit": "romana-7-u2"
+ },
  "textul-oral": {
   "title": "Strategii de concepere și de înțelegere a textului oral",
   "subject": "Limba și literatura română",
@@ -69346,6 +71999,186 @@ window.BANK = {
    }
   ],
   "unit": "romana-7-u4"
+ },
+ "verbul": {
+  "title": "Verbul. Tipuri de verbe. Locuțiunea verbală",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/verbul.html",
+  "q": [
+   {
+    "id": "ro2i-m1",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Care verb este auxiliar în „am citit”?",
+    "o": [
+     "am",
+     "citit",
+     "niciunul",
+     "ambele"
+    ],
+    "a": 0,
+    "e": "„Am” ajută la formarea perfectului compus."
+   },
+   {
+    "id": "ro2i-m2",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "Verbul copulativ formează singur predicatul.",
+    "a": false,
+    "e": "Cere nume predicativ."
+   },
+   {
+    "id": "ro2i-m3",
+    "at": "copulative",
+    "sec": "copulative",
+    "t": "mcq",
+    "q": "Care verb este întotdeauna copulativ?",
+    "o": [
+     "a deveni",
+     "a citi",
+     "a merge",
+     "a scrie"
+    ],
+    "a": 0,
+    "e": "A deveni cere mereu nume predicativ."
+   },
+   {
+    "id": "ro2i-m4",
+    "at": "copulative",
+    "sec": "copulative",
+    "t": "mcq",
+    "q": "În „Amicii lui au ieșit ingineri”, „au ieșit” este:",
+    "o": [
+     "copulativ",
+     "auxiliar",
+     "predicativ",
+     "locuțiune"
+    ],
+    "a": 0,
+    "e": "A ieși = a deveni."
+   },
+   {
+    "id": "ro2i-m5",
+    "at": "locutiunea",
+    "sec": "locutiunea",
+    "t": "mcq",
+    "q": "Un sinonim pentru „a lua parte” este:",
+    "o": [
+     "a participa",
+     "a pleca",
+     "a râde",
+     "a pierde"
+    ],
+    "a": 0,
+    "e": "Locuțiune verbală."
+   },
+   {
+    "id": "ro2i-1",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "match",
+    "q": "Potrivește verbul „a fi” cu rolul lui.",
+    "pairs": [
+     [
+      "Sunt curajos.",
+      "copulativ"
+     ],
+     [
+      "Pe masă sunt trei pere.",
+      "predicativ"
+     ],
+     [
+      "Aș fi plâns.",
+      "auxiliar"
+     ]
+    ],
+    "e": "Același verb, trei roluri."
+   },
+   {
+    "id": "ro2i-2",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Care verb ajută la formarea viitorului standard (voi lucra)?",
+    "o": [
+     "a vrea",
+     "a avea",
+     "a fi",
+     "a deveni"
+    ],
+    "a": 0,
+    "e": "A vrea + infinitiv."
+   },
+   {
+    "id": "ro2i-3",
+    "at": "final",
+    "sec": "copulative",
+    "t": "tf",
+    "q": "„Ea face supă” are verb copulativ.",
+    "a": false,
+    "e": "„A face” e predicativ aici."
+   },
+   {
+    "id": "ro2i-4",
+    "at": "final",
+    "sec": "copulative",
+    "t": "mcq",
+    "q": "„Ei păreau veseli.” Predicatul este:",
+    "o": [
+     "nominal",
+     "verbal",
+     "auxiliar",
+     "locuțiune"
+    ],
+    "a": 0,
+    "e": "Păreau (copulativ) + veseli (nume predicativ)."
+   },
+   {
+    "id": "ro2i-5",
+    "at": "final",
+    "sec": "copulative",
+    "t": "fill",
+    "q": "A rămâne este verb ___ când înseamnă „a‑și păstra însușirile”; formează un predicat ___.",
+    "a": [
+     "copulativ",
+     "nominal"
+    ],
+    "o": [
+     "copulativ",
+     "nominal",
+     "verbal",
+     "predicativ"
+    ],
+    "e": "Verb copulativ + nume predicativ = predicat nominal."
+   },
+   {
+    "id": "ro2i-6",
+    "at": "final",
+    "sec": "locutiunea",
+    "t": "tf",
+    "q": "Locuțiunea verbală poate fi determinată de atribute.",
+    "a": false,
+    "e": "Nu poate; substantivele din ea sunt nearticulate."
+   },
+   {
+    "id": "ro2i-7",
+    "at": "final",
+    "sec": "locutiunea",
+    "t": "mcq",
+    "q": "„A‑și bate joc” este:",
+    "o": [
+     "locuțiune verbală",
+     "verb auxiliar",
+     "verb copulativ",
+     "substantiv"
+    ],
+    "a": 0,
+    "e": "Grup unitar, sinonim cu a ironiza."
+   }
+  ],
+  "unit": "romana-7-u2"
  },
  "visul-noptii": {
   "title": "Noi pagini, alte idei: „Visul unei nopți de vară” de William Shakespeare",
@@ -69525,4 +72358,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

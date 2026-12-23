@@ -1,0 +1,132 @@
+slug: infinitiv-participiu
+titlu: "Forme verbale nepersonale: infinitivul și participiul"
+eticheta: "Limba română · Unitatea 2 · Lecția 11 din 15"
+intrebare: "Cum se numește forma cu care verbul stă în dicționar, fără persoană și fără număr?"
+intro: "Unele forme ale verbului **nu au persoană, număr și mod**: sunt formele **nepersonale**. Prima pereche pe care o înveți este **infinitivul** (*a citi*) și **participiul** (*citit*). Vezi ce funcții au în propoziție și cum se recunosc **sufixele** lor."
+durata: cam 30 de minute
+descriere: "Infinitivul și participiul în clasa a VII-a: forme verbale nepersonale, conjugările, sufixele participiului, funcții sintactice, adjectivul provenit din participiu."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O carte deschisă și o carte închisă, una lângă alta">
+  <path d="M30 280 L110 300 L190 280 V150 L110 170 L30 150Z" fill="#fff"/><path d="M110 170 V300" stroke="#1e6b3a" stroke-width="5"/>
+  <rect x="230" y="160" width="130" height="130" rx="10" fill="#ffd166"/><rect x="230" y="160" width="20" height="130" fill="#1e6b3a"/>
+  <path d="M275 205 H335 M275 235 H320" stroke="#10131a" stroke-width="8" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Care este infinitivul verbului din „Ea a mâncat”?"
+  variante: "a) a mânca · b) mâncat · c) mâncând"
+  raspuns: |
+    **a)** **A mânca** este **infinitivul**: forma din dicționar. *Mâncat* este participiul, iar *mâncând* este gerunziul.
+sectiuni:
+- id: infinitiv
+  titlu: "Infinitivul"
+  toc: Infinitiv
+  md: |
+    **Infinitivul** denumește o acțiune sau o stare și este **forma din dicționar** a verbului. Poate apărea **cu prepoziția a** (*A ajuta este o dovadă de generozitate.*) sau **fără ea** (*Pot rezolva exercițiile.*).
+
+    **Conjugările** după terminație:
+
+    | Conjugarea | Exemplu |
+    |---|---|
+    | I | a lucra |
+    | a II‑a | a vedea |
+    | a III‑a | a râde |
+    | a IV‑a | a vorbi |
+    | a V‑a | a hotărî |
+
+    **Funcții sintactice** ale infinitivului:
+
+    :::cards
+    **subiect** *A visa este minunat.*
+    **nume predicativ** *Pasiunea lui este de a explora.*
+    **complement direct** *Pot învăța din greșeli.*
+    **complement prepozițional** *Se gândește la a da un mesaj.*
+    **atribut verbal** *teama de a vorbi în public*
+    :::
+
+    :::rezolvat Exemplu rezolvat: funcția infinitivului
+    „Dorința mea este de a învăța.” (scrisă de noi) Ce funcție are „a învăța”?
+    - Verbul „este” e copulativ, deci frazei îi trebuie un nume predicativ.
+    - „De a învăța” spune ce este dorința mea.
+    - Deci „a învăța” este **nume predicativ**.
+    :::
+
+    :::randul Rândul tău: ce funcție are?
+    „A citi este o plăcere.” (scrisă de noi) Ce funcție are „a citi”?
+    raspuns: subiect
+    indiciu: Cine este o plăcere? Verbul răspunde la „cine?”.
+    rezolvare: „A citi” răspunde la întrebarea „ce este o plăcere?”: este **subiect**.
+    :::
+
+    [[mini]]
+- id: participiu
+  titlu: "Participiul"
+  toc: Participiu
+  md: |
+    **Participiul** arată o acțiune **terminată**, suferită sau îndeplinită de o ființă sau de un lucru. Ca **formă nepersonală**, intră în **timpurile și modurile compuse**, după un auxiliar: perfect compus (*am vorbit*), viitor anterior (*voi fi vorbit*), conjunctiv perfect (*să fi vorbit*), condițional perfect (*aș fi vorbit*).
+
+    **Sufixele participiului**, după conjugare:
+
+    :::cards
+    **-at** conjugarea I: *cântat, lucrat*
+    **-ut** conjugarea a II‑a (*văzut, plăcut*) și unele din a III‑a (*trecut, făcut*)
+    **-s** unele din a III‑a: *mers, rămas*
+    **-t** puține din a III‑a: *copt, rupt*
+    **-it** conjugarea a IV‑a: *citit, vorbit*
+    **-ât** conjugarea a V‑a: *doborât, pârât*
+    :::
+
+    Când participiul apare **singur**, lângă un substantiv, devine **adjectiv provenit din participiu** și are funcția de **atribut adjectival** (*cartea citită*) sau **nume predicativ** (*Amintirile sunt plăcute.*). Negativul adjectivului se face cu **ne‑**: *neaflat, nedormit*; între ne‑ și participiu poate intra **mai**: *nemaiauzit, nemaivăzut*.
+
+    :::rezolvat Exemplu rezolvat: participiul unui verb
+    Care este participiul verbului „a lucra”?
+    - „A lucra” e din **conjugarea I** (terminația -a).
+    - Conjugarea I are sufixul **-at**.
+    - Rădăcina *lucr-* + **-at** = **lucrat**.
+    :::
+
+    :::randul Rândul tău: participiul
+    Care este participiul verbului „a vorbi”?
+    raspuns: vorbit
+    indiciu: „A vorbi” e din conjugarea a IV‑a, cu sufixul -it.
+    rezolvare: *vorb-* + **-it** = **vorbit**.
+    :::
+
+    [[lab nepersonale]]
+
+    [[mini]]
+pe_scurt:
+- "**Infinitivul** = forma din dicționar a verbului (**a citi**); poate avea sau nu **prepoziția a**."
+- "Cele **cinci conjugări** se recunosc după terminația infinitivului (a lucra, a vedea, a râde, a vorbi, a hotărî)."
+- "Funcțiile infinitivului: **subiect**, **nume predicativ**, **complement direct**, **complement prepozițional**, **atribut verbal**."
+- "**Participiul** arată o acțiune terminată și intră în **timpurile și modurile compuse** (*am vorbit*, *aș fi vorbit*)."
+- "Sufixele participiului: **-at, -ut, -s, -t, -it, -ât**."
+- "Singur, participiul devine **adjectiv provenit din participiu**; negativul se face cu **ne‑**."
+greseli:
+- ["Infinitivul are mereu prepoziția „a”.", "Poate lipsi: *Pot rezolva*."]
+- ["Participiul „mers” are sufixul -it.", "Are sufixul **-s** (conjugarea a III‑a)."]
+- ["Adjectivul din participiu nu se poate nega.", "Se neagă cu **ne‑**: *nefăcut*."]
+- ["Infinitivul este un mod personal.", "Este o formă **nepersonală**: nu are persoană și număr."]
+glosar:
+- [infinitiv, "forma din dicționar a verbului, fără persoană și număr"]
+- [participiu, "formă nepersonală a verbului care arată o acțiune terminată"]
+- [formă nepersonală, "formă a verbului fără persoană, număr și mod"]
+- [conjugare, "grupa de verbe cu aceeași terminație a infinitivului"]
+- [adjectiv provenit din participiu, "participiu folosit ca adjectiv: cartea citită"]
+- [atribut verbal, "atribut exprimat printr-un verb la o formă nepersonală"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea II, Lecția 11 (Infinitivul, Participiul)."
+linkuri_subsol:
+- [modurile-timpurile.html, "Lecția anterioară: Modurile și timpurile verbului"]
+- [gerunziul-supinul.html, "Lecția următoare: Gerunziul și supinul"]
+intrebari:
+- {id: "ro2k-m1", at: infinitiv, sec: infinitiv, t: mcq, q: "Care este infinitivul verbului „am văzut”?", o: ["a vedea", "văzut", "văzând", "a văzi"], a: 0, e: "A vedea (conjugarea a II‑a) este forma din dicționar."}
+- {id: "ro2k-m2", at: infinitiv, sec: infinitiv, t: mcq, q: "În „A visa este minunat”, „a visa” este:", o: ["subiect", "predicat", "nume predicativ", "atribut"], a: 0, e: "Răspunde la „ce este minunat?”."}
+- {id: "ro2k-m3", at: infinitiv, sec: infinitiv, t: tf, q: "Infinitivul are mereu prepoziția „a” în față.", a: false, e: "Poate lipsi: Pot rezolva."}
+- {id: "ro2k-m4", at: participiu, sec: participiu, t: mcq, q: "Participiul verbului „a merge” este:", o: ["mers", "mersat", "mersit", "mersut"], a: 0, e: "Sufixul -s, conjugarea a III‑a."}
+- {id: "ro2k-m5", at: participiu, sec: participiu, t: tf, q: "„Cartea citită” conține un adjectiv provenit din participiu.", a: true, e: "Are funcția de atribut adjectival."}
+- {id: "ro2k-1", at: final, sec: infinitiv, t: match, q: "Potrivește verbul cu conjugarea.", pairs: [["a lucra", "I"], ["a vedea", "a II‑a"], ["a vorbi", "a IV‑a"], ["a hotărî", "a V‑a"]], e: "Se vede după terminația infinitivului."}
+- {id: "ro2k-2", at: final, sec: infinitiv, t: mcq, q: "În „teama de a vorbi în public”, „a vorbi” este:", o: ["atribut verbal", "subiect", "complement direct", "nume predicativ"], a: 0, e: "Determină substantivul „teama”."}
+- {id: "ro2k-3", at: final, sec: participiu, t: mcq, q: "Care sufix aparține conjugării a IV‑a, la participiu?", o: ["-it", "-at", "-ât", "-s"], a: 0, e: "Citit, vorbit."}
+- {id: "ro2k-4", at: final, sec: participiu, t: fill, q: "Participiul verbului „a cânta” este ___, cu sufixul ___.", a: [cântat, "-at"], o: [cântat, "-at", cântit, "-it"], e: "Conjugarea I: -at."}
+- {id: "ro2k-5", at: final, sec: participiu, t: tf, q: "Participiul intră în compunerea perfectului compus.", a: true, e: "Am + participiu."}
+- {id: "ro2k-6", at: final, sec: participiu, t: mcq, q: "Forma negativă a adjectivului „citit” este:", o: ["necitit", "nu citit", "decitit", "recitit"], a: 0, e: "Prefixul ne-."}
+- {id: "ro2k-7", at: final, sec: infinitiv, t: tf, q: "Infinitivul și participiul sunt moduri personale.", a: false, e: "Sunt forme verbale nepersonale."}

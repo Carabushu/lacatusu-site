@@ -1,0 +1,30 @@
+<style>#lab-r2k .txt2{font-size:17px;line-height:2.5;background:var(--bg);border-radius:8px;padding:10px 14px;margin:0 0 10px}#lab-r2k .tw{font:inherit;font-size:17px;min-height:38px;line-height:1.45;text-align:left;padding:4px 6px;margin:0 1px;border-radius:6px;border:2px dashed var(--acc);background:transparent;color:var(--ink);cursor:pointer}#lab-r2k .tw.cur{background:#ffd166;color:#10131a;border-style:solid}#lab-r2k .tw.ok{border:2px solid var(--good);background:transparent}#lab-r2k .tw.sel{background:var(--acc);color:#fff}#lab-r2k .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}</style><div class="lab" id="lab-r2k">
+<h3>Laborator: infinitiv sau participiu?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: alege forma</button></div>
+<p class="txt2"><button class="tw">A cânta</button> este o plăcere. Am <button class="tw">cântat</button> în cor.</p><p class="txt2">Cartea <button class="tw">citită</button> e pe masă. Poți <button class="tw">veni</button> la noi.</p><p class="txt2">Ar fi <button class="tw">mers</button> la teatru. Mâncarea <button class="tw">gătită</button> e bună.</p><p class="txt2">Dorința de <button class="tw">a reuși</button> e mare. Vom fi <button class="tw">plecat</button> până atunci.</p><div class="ctrl"></div>
+<div class="out" aria-live="polite">Atinge un verb încadrat ca să afli ce formă este.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">La participiu, contează dacă apare după un auxiliar (timp compus) sau singur, lângă un substantiv.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-r2k'), out = lab.querySelector('.out'), C = {"inf": "infinitiv", "pc": "participiu în timp compus", "pa": "adjectiv provenit din participiu"}, T = [["inf", "Infinitiv cu „a”: subiectul propoziției."], ["pc", "Participiu în perfectul compus: am + cântat."], ["pa", "Adjectiv provenit din participiu: atribut adjectival."], ["inf", "Infinitiv fără „a”, după „poți”."], ["pc", "Participiu în condițional perfect: aș fi + mers."], ["pa", "Adjectiv provenit din participiu: atribut."], ["inf", "Infinitiv: atribut verbal."], ["pc", "Participiu în viitorul anterior: vom fi + plecat."]], START = "Atinge un verb încadrat ca să afli ce formă este.";
+const tw = [...lab.querySelectorAll('.tw')], ctrl = lab.querySelector('.ctrl');
+let mode = 'ex', i = 0, score = 0, miss = false;
+ctrl.innerHTML = Object.keys(C).map(k => `<button data-c="${k}">${C[k]}</button>`).join('');
+const say = (k, pre) => { const t = T[k]; out.innerHTML = (pre || '') + `<b>${tw[k].textContent}</b> → <b>${C[t[0]]}</b>. ${t[1]}`; };
+const setCur = () => { tw.forEach((b, k) => b.classList.toggle('cur', mode === 'joc' && k === i));
+  if (mode === 'joc' && i < tw.length) { tw[i].scrollIntoView({block: 'nearest'}); out.innerHTML = `Marcat cu galben: <b>${tw[i].textContent}</b>. Ce este? Alege de pe butoane.`; } };
+tw.forEach((b, k) => b.addEventListener('click', () => { if (mode === 'ex') { tw.forEach(x => x.classList.remove('sel')); b.classList.add('sel'); say(k); } }));
+ctrl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+  if (mode === 'ex') { const ks = tw.map((x, k) => k).filter(k => T[k][0] === b.dataset.c); tw.forEach((x, k) => x.classList.toggle('sel', ks.includes(k)));
+    out.innerHTML = ks.length ? `<b>${C[b.dataset.c]}</b>: ${ks.map(k => tw[k].textContent).join(' · ')}` : `Nu există <b>${C[b.dataset.c]}</b> aici.`; return; }
+  if (i >= tw.length) return;
+  if (T[i][0] === b.dataset.c) { if (!miss) score++; miss = false; tw[i].classList.add('ok'); say(i, '<span style="color:var(--good)">✔ Corect.</span> '); i++;
+    if (i === tw.length) { tw.forEach(x => x.classList.remove('cur')); out.innerHTML += `<br><b>Gata: ${score} din ${tw.length} din prima încercare.</b>`; } else { const msg = out.innerHTML; setCur(); out.innerHTML = msg + `<br>Următorul: <b>${tw[i].textContent}</b>.`; } }
+  else { miss = true; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${tw[i].textContent}</b> nu este „${C[b.dataset.c]}”. Mai încearcă.`; } }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  i = 0; score = 0; miss = false; tw.forEach(x => x.classList.remove('ok', 'sel', 'cur'));
+  if (mode === 'joc') setCur(); else out.innerHTML = START; }));
+}
+</script>

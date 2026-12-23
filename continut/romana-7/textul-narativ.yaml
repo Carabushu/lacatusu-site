@@ -1,0 +1,132 @@
+slug: textul-narativ
+titlu: "Textul narativ literar"
+eticheta: "Limba română · Unitatea 2 · Lecția 1 din 15"
+intrebare: "Cum poate un singur om să schimbe un sat întreg, fără bani și fără puteri?"
+intro: "Citești nuvela **Popa Tanda** de Ioan Slavici, povestea unui preot care vrea să-și ridice oamenii din sărăcie. Înveți ce face un **text narativ literar**: cine povestește (**naratorul**), ce se spune (**narațiune**, **descriere**, **dialog**) și ce **valori** descoperi în poveste."
+durata: cam 25 de minute
+descriere: "Textul narativ literar în clasa a VII-a: nuvela Popa Tanda de Ioan Slavici, narator, narațiune, descriere, dialog, personaje și valorile din text (diamantul valorilor)."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un sat sărac pe o vale, cu o bisericuță în vârf și soarele răsărind">
+  <circle cx="300" cy="90" r="42" fill="#ffd166"/>
+  <path d="M0 300 Q120 220 220 270 T400 240 V400 H0Z" fill="#fff" opacity=".9"/>
+  <path d="M0 340 Q150 290 400 330 V400 H0Z" fill="#cfe8d6"/>
+  <g fill="#1e6b3a"><rect x="60" y="250" width="50" height="40"/><path d="M52 252 L85 222 L118 252Z"/><rect x="150" y="262" width="44" height="34"/><path d="M144 264 L172 238 L200 264Z"/></g>
+  <g fill="#10131a"><rect x="268" y="206" width="44" height="58"/><path d="M262 208 L290 176 L318 208Z"/><rect x="287" y="150" width="6" height="28"/><rect x="278" y="158" width="24" height="6"/></g></svg>
+ghiceste:
+  intrebare: "Care parte dintr-un text narativ spune ce se întâmplă, pe rând?"
+  variante: "a) descrierea · b) narațiunea · c) dialogul"
+  raspuns: |
+    **b)** **Narațiunea** înșiră întâmplările în ordine (acțiunea). Descrierea arată locuri, oameni sau atmosfera, iar dialogul redă vorbele personajelor.
+sectiuni:
+- id: autorul
+  titlu: "Autorul și nuvela"
+  toc: Autorul
+  md: |
+    **Ioan Slavici** (1848–1925) a fost prozator, dramaturg și jurnalist. În nuvelele și romanele lui apare viața satului transilvănean într-o vreme de mari schimbări, iar el pune accent pe **valori morale** de bază. A scris **Popa Tanda** în 1873, a citit-o în 1874 la societatea **Junimea**, iar în iunie 1875 a apărut în revista *Convorbiri literare*. Mai târziu a intrat în primul lui volum, *Novele din popor* (1881).
+
+    **Nuvela** este o operă epică în proză, de întindere medie, cu o acțiune mai strânsă decât la roman. **Popa Tanda** are trei capitole numerotate (I, II, III) și un singur personaj principal: părintele **Trandafir**.
+
+    :::ro Un scriitor din Transilvania
+    Slavici s-a născut în satul **Șiria**, din județul Arad, și a trăit mult timp în Transilvania, deci știa bine viața satului pe care îl pune în nuvele. *Popa Tanda* e despre un sat inventat, **Sărăceni**; un sat real cu același nume nu e automat satul lui Slavici.
+    :::
+
+    [[mini]]
+- id: textul-narativ
+  titlu: "Cum e făcut un text narativ"
+  toc: Text narativ
+  md: |
+    Un **text narativ literar** (**text epic**) povestește întâmplări, într-o succesiune logică, desfășurate în timp. Cine povestește este **naratorul**. El nu e același lucru cu autorul: autorul a scris textul, iar naratorul este „vocea” care îți spune povestea. În *Popa Tanda*, naratorul vorbește ca un om din popor, cald și puțin ironic: „Pe părintele Trandafir să‑l țină Dumnezeu!”.
+
+    Într-un text narativ se împletesc trei feluri de pasaje:
+
+    :::cards
+    **Narațiunea** spune **ce se întâmplă** și în ce ordine: „Părintele Trandafir fu trimis de la Butucani la Sărăceni.”
+    **Descrierea** arată **cum arată** un loc, un om sau un lucru: „Neted ca masa și vârtos ca sâmburele de cireșă” (drumul spre sat).
+    **Dialogul** redă **vorbele** personajelor: „Așteptați! grăi el. Dacă nu veniți voi la mine, mă duc eu la voi!”
+    :::
+
+    Povestea are și **personaje**: cele care fac acțiunea. Părintele Trandafir este **personajul principal**; sătenii, preoteasa, protopopul sunt personaje secundare.
+
+    [[lab clasifica]]
+
+    :::rezolvat Exemplu rezolvat: ce fel de pasaj este?
+    Stabilește felul pasajului: „Părintele luă plugul Marcului și arară locul din dosul casei.” (frază scrisă de noi, în stilul nuvelei)
+    - Întreabă-te: spune **ce face** cineva sau **cum arată** ceva? Aici spune ce face părintele.
+    - Sunt cuvinte rostite de un personaj, între ghilimele sau după liniuță de dialog? Nu.
+    - Verbele arată acțiuni, una după alta (*luă*, *arară*), deci avem **narațiune**.
+    :::
+
+    :::randul Rândul tău: narațiune, descriere sau dialog?
+    „Casa popii avea pereți albi, ferestre întregi și un acoperiș nou.” (frază scrisă de noi) Ce fel de pasaj este?
+    raspuns: descriere / descrierea
+    indiciu: Spune ce se întâmplă sau cum arată casa?
+    rezolvare: Enumeră însușiri ale casei (albi, întregi, nou), fără acțiune: este **descriere**.
+    :::
+
+    [[mini]]
+- id: povestea
+  titlu: "Povestea în trei capitole"
+  toc: Povestea
+  md: |
+    :::chain
+    - **Capitolul I.** Preotul Trandafir, om bun, muncitor și **spunând tot drept în față**, e mutat la **Sărăceni**, un sat sărac. Vrea să-i facă pe oameni harnici: le ține predici, apoi le dă sfaturi, apoi îi **batjocorește** și îi **ocărăște**. Sătenii nu se schimbă și îl numesc **Popa Tanda**.
+    - Disperat, cu familie săracă și bolnavă, părintele intră în biserică, plânge și strigă: „**Puternice Doamne! Ajută‑mă!**”
+    - **Capitolul II.** Schimbă metoda: **lucrează el însuși**. Își repară casa, face gard, straturi, sădește păpușoi, ia în lucru pământurile din țarină, face leasă pe care le vinde la târg. Sătenii îl privesc și zic: „**Popa e omul dracului!**”
+    - **Capitolul III.** Mult mai târziu, drumul spre Sărăceni e neted, satul are grădini, școală și primărie. Părintele, bătrân, se joacă pe laiță cu nepoții, iar un sătean spune: „**Ține‑l, Doamne, la mulți ani, că este omul lui Dumnezeu!**”
+    :::
+
+    Observă ce s-a schimbat: la început sătenii îl socot „omul dracului”, la sfârșit „omul lui Dumnezeu”. Povestea arată cum o schimbare vine mai ușor prin **exemplul** cuiva decât prin vorbe.
+
+    [[mini]]
+- id: valori
+  titlu: "Valorile din text"
+  toc: Valori
+  md: |
+    O **valoare** este un lucru la care ții și după care îți conduci faptele. Manualul îți cere să alegi șase valori pentru **diamantul valorilor** tale, dintre cele enumerate (de exemplu: **altruism**, **autocontrol**, **compasiune**, **cooperare**, **corectitudine**, **curaj**, **onestitate**, **perseverență**, **respect**, **responsabilitate**).
+
+    Părintele Trandafir, de pildă, arată **perseverență** (nu renunță după încercări eșuate), **responsabilitate** (își asumă grija de familie și de sat) și **onestitate** (spune drept în față, chiar când supără). Alți oameni pot avea altă listă de valori, iar asta e în regulă, cât timp îi respecți pe ceilalți.
+
+    :::sci Atenție: valoare nu înseamnă „calitate perfectă”
+    Părintele Trandafir are și **defecte**: e aspru la judecată și își bate joc de oameni. Despre un personaj poți spune ce valori are, dar și ce greșește. Asta îl face mai credibil, nu mai slab.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Ioan Slavici** (1848–1925) a scris **Popa Tanda** în 1873, publicată în *Convorbiri literare* în 1875."
+- "**Textul narativ** (epic) povestește întâmplări; cine povestește este **naratorul**."
+- "Pasajele sunt de trei feluri: **narațiune** (ce se întâmplă), **descriere** (cum arată), **dialog** (vorbele personajelor)."
+- "Personajul principal este **părintele Trandafir**; ceilalți sunt personaje secundare."
+- "Nuvela are trei capitole: sfaturile și ocările, **munca prin exemplu**, satul schimbat."
+- "**Valorile** (perseverență, responsabilitate, onestitate) se găsesc în fapte, nu doar în vorbe."
+greseli:
+- ["Naratorul e același lucru cu autorul.", "Autorul scrie; **naratorul** e vocea care povestește în text."]
+- ["Dialogul e orice pasaj în care apar personaje.", "Dialogul redă **vorbele** personajelor; când povestești ce fac, e narațiune."]
+- ["Descrierea spune ce se întâmplă.", "Descrierea arată **cum este** ceva; ce se întâmplă ține de narațiune."]
+- ["Părintele Trandafir are doar calități.", "Are și defecte (aspru, batjocoritor); personajele reale sunt complexe."]
+glosar:
+- [nuvelă, "operă epică în proză, de întindere medie, cu o acțiune strânsă"]
+- [narator, "vocea care povestește întâmplările într-un text epic"]
+- [narațiune, "partea textului care spune ce se întâmplă, în ordine"]
+- [descriere, "partea textului care arată cum este un loc, un om sau un lucru"]
+- [dialog, "vorbele schimbate între personaje, redate în text"]
+- [valoare, "lucru la care ții și după care îți conduci faptele"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea II, Lecția 1 (Text de bază, Impresii după prima lectură)."
+- "Ioan Slavici, *Popa Tanda* (1875), domeniu public; fragmentele citate sunt scurte."
+- "[Ioan Slavici, Wikipedia](https://ro.wikipedia.org/wiki/Ioan_Slavici): date biografice (născut în Șiria, județul Arad)."
+linkuri_subsol:
+- [structura-narativ.html, "Lecția următoare: Structura textului narativ"]
+intrebari:
+- {id: "ro2a-m1", at: autorul, sec: autorul, t: tf, q: "Popa Tanda a apărut în volumul de debut al lui Slavici, Novele din popor (1881).", a: true, e: "Nuvela a apărut mai întâi în Convorbiri literare (1875), apoi în Novele din popor."}
+- {id: "ro2a-m2", at: textul-narativ, sec: textul-narativ, t: mcq, q: "Care pasaj este o descriere?", o: ["„Neted ca masa și vârtos ca sâmburele de cireșă.”", "„Părintele Trandafir fu trimis la Sărăceni.”", "„Așteptați! grăi el.”", "„Popa porni la colindă.”"], a: 0, e: "Arată cum arată drumul; celelalte spun ce face cineva sau redau vorbe."}
+- {id: "ro2a-m3", at: textul-narativ, sec: textul-narativ, t: tf, q: "Naratorul și autorul sunt întotdeauna același lucru.", a: false, e: "Autorul scrie opera, iar naratorul este vocea care povestește în text."}
+- {id: "ro2a-m4", at: povestea, sec: povestea, t: mcq, q: "Cum îl numesc sătenii pe preot la sfârșitul nuvelei?", o: ["omul lui Dumnezeu", "omul dracului", "Popa Tanda", "dascălul Pintilie"], a: 0, e: "Replica finală: „Ține‑l, Doamne, la mulți ani, că este omul lui Dumnezeu!”"}
+- {id: "ro2a-m5", at: valori, sec: valori, t: mcq, q: "Care valoare se vede din faptul că părintele nu renunță după eșecuri?", o: ["perseverența", "altruismul", "autocontrolul", "cooperarea"], a: 0, e: "Perseverența: muncește mai departe, chiar dacă sfaturile nu au funcționat."}
+- {id: "ro2a-1", at: final, sec: autorul, t: mcq, q: "În ce an a apărut Popa Tanda în Convorbiri literare?", o: ["1875", "1873", "1881", "1848"], a: 0, e: "Scrisă în 1873, citită la Junimea în 1874, publicată în 1875."}
+- {id: "ro2a-2", at: final, sec: textul-narativ, t: match, q: "Potrivește pasajul cu felul lui.", pairs: [["Părintele repară acoperișul.", "narațiune"], ["Un acoperiș din paie amestecate cu fân.", "descriere"], ["— Auzi tu, preoteasă!", "dialog"]], e: "Acțiunea e narațiune, înfățișarea e descriere, replica e dialog."}
+- {id: "ro2a-3", at: final, sec: textul-narativ, t: mcq, q: "Cine este personajul principal din Popa Tanda?", o: ["părintele Trandafir", "dascălul Pintilie", "protopopul", "Marcu"], a: 0, e: "Pe el îl urmărim în toată nuvela."}
+- {id: "ro2a-4", at: final, sec: autorul, t: tf, q: "Popa Tanda este o operă lirică, în versuri.", a: false, e: "Este o nuvelă, adică operă epică în proză."}
+- {id: "ro2a-5", at: final, sec: povestea, t: mcq, q: "Ce schimbare face părintele în capitolul II?", o: ["începe să lucreze el însuși, ca exemplu", "pleacă din sat", "renunță la preoție", "dă în judecată pe săteni"], a: 0, e: "Își repară casa, face grădină, ia pământul în lucru."}
+- {id: "ro2a-6", at: final, sec: povestea, t: tf, q: "Înainte să-și schimbe metoda, părintele încearcă sfaturi, batjocură și ocări.", a: true, e: "Capitolul I: cele trei încercări eșuează și duc la numele „Popa Tanda”."}
+- {id: "ro2a-7", at: final, sec: valori, t: mcq, q: "„Ține‑l, Doamne, la mulți ani, că este omul lui Dumnezeu!” arată:", o: ["schimbarea părerii sătenilor", "furia sătenilor", "un sfat al protopopului", "o rugăciune a preotului"], a: 0, e: "La început: „omul dracului”; la sfârșit, respect."}
+- {id: "ro2a-8", at: final, sec: valori, t: tf, q: "Un personaj bun nu poate avea defecte.", a: false, e: "Părintele e și aspru, și batjocoritor; personajele pot fi complexe."}
