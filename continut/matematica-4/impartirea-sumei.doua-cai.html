@@ -1,0 +1,49 @@
+<style>#lab-m5b .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;align-items:center}#lab-m5b button,#lab-m5b input[type=text]{min-height:48px;font-size:18px}#lab-m5b .ctrl button[aria-pressed=true]{background:var(--acc);color:#fff}
+#lab-m5b .out{font-size:18px;line-height:1.5;margin:10px 0}#lab-m5b .eq{font-size:24px;font-weight:700;margin:8px 0}
+#lab-m5b .grp{display:inline-flex;flex-wrap:wrap;gap:4px;max-width:150px;padding:6px;border:2px solid var(--acc);border-radius:10px;margin:4px;background:var(--soft)}
+#lab-m5b .dot{width:20px;height:20px;border-radius:50%;background:#e8a317;display:inline-block}#lab-m5b .dot.r{background:#c1121f}
+#lab-m5b .boxes{display:flex;flex-wrap:wrap;margin:8px 0}#lab-m5b .ans{width:90px;text-align:center;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+#lab-m5b .task{font-size:20px;margin:10px 0}#lab-m5b pre{font:18px/1.4 ui-monospace,Consolas,monospace;background:var(--soft);padding:10px;border-radius:8px;overflow-x:auto;white-space:pre}
+#lab-m5b ol{padding-left:22px}#lab-m5b li{margin:6px 0}#lab-m5b input[type=range]{width:100%;min-height:36px}#lab-m5b .num{font-weight:700}
+</style><div class="lab" id="lab-m5b">
+<h3>Laborator: două căi spre același rezultat</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="ex"><div class="ctrl" id="u2p"></div><div class="eq" id="u2e"></div><div id="u2s"></div><div class="out" aria-live="polite">Alege un exercițiu și compară procedeele. Apoi încearcă Provocarea.</div></div>
+<div class="pv" hidden><div class="task" aria-live="polite"></div><div class="ansbox"></div><div class="fb" aria-live="polite"></div><button type="button" class="again" hidden>Din nou</button></div>
+</div>
+<script>
+{
+
+const lab=document.getElementById('lab-m5b'), out=lab.querySelector('.out'), exs=lab.querySelector('.ex'), pv=lab.querySelector('.pv'), task=lab.querySelector('.task'), ansBox=lab.querySelector('.ansbox'), fb=lab.querySelector('.fb');
+const ri=(a,b)=>a+Math.floor(Math.random()*(b-a+1)), pick=a=>a[Math.floor(Math.random()*a.length)], fmt=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');
+let cur=null, tries=0, score=0, done=0, N=6, first=true;
+function setMode(m){lab.querySelectorAll('[data-m]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.m===m));exs.hidden=m!=='ex';pv.hidden=m!=='joc';if(m==='joc'){score=0;done=0;next();}}
+lab.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.m)));
+function next(){ if(done>=N){task.innerHTML='';ansBox.hidden=true;fb.innerHTML='<b>Gata! '+score+' din '+N+' din prima încercare.</b> Apasă „Din nou” ca să încerci alte exerciții.';lab.querySelector('.again').hidden=false;return;}
+ cur=GEN();tries=0;task.innerHTML=(done+1)+'/'+N+'. '+cur.q;ansBox.hidden=false;lab.querySelector('.again').hidden=true;
+ ansBox.innerHTML=(cur.l||LABELS).map((l,i)=>'<label>'+l+' <input class="ans" type="text" inputmode="numeric" autocomplete="off"></label> ').join('')+'<button type="button" class="chk">Verifică</button>';
+ fb.innerHTML='';const ins=ansBox.querySelectorAll('input');ins[0].focus({preventScroll:true});
+ const chk=()=>{const v=[...ins].map(i=>parseInt(i.value.replace(/\s/g,''),10));if(v.some(isNaN)){fb.innerHTML='Scrie numerele în căsuțe.';return;}
+  const ok=v.every((x,i)=>x===cur.a[i]);
+  if(ok){if(tries===0)score++;done++;fb.innerHTML='<span style="color:var(--good)">✔ Corect!</span> '+cur.e+' <button type="button" class="nx">Următorul ▸</button>';ansBox.hidden=true;fb.querySelector('.nx').addEventListener('click',next);}
+  else{tries++;if(tries<2){fb.innerHTML='<span style="color:var(--bad)">✘ Nu încă.</span> '+cur.h;}else{done++;fb.innerHTML='<span style="color:var(--bad)">✘</span> Răspunsul era <b>'+cur.a.join(' și ')+'</b>. '+cur.e+' <button type="button" class="nx">Următorul ▸</button>';ansBox.hidden=true;fb.querySelector('.nx').addEventListener('click',next);}}};
+ ansBox.querySelector('.chk').addEventListener('click',chk);ins.forEach(i=>i.addEventListener('keydown',e=>{if(e.key==='Enter')chk();}));}
+lab.querySelector('.again').addEventListener('click',()=>{score=0;done=0;next();});
+const LABELS=["Rezultat:"];
+
+function GEN(){const c=ri(3,9),x=ri(3,14),y=ri(2,x),m=Math.random()<.5; const a=x*c,b=y*c; return m?{q:'Calculează <b>('+a+' + '+b+') : '+c+'</b>',a:[x+y],h:'Poți împărți fiecare termen la '+c+' și apoi aduna câturile.',e:'('+a+' + '+b+') : '+c+' = '+a+' : '+c+' + '+b+' : '+c+' = '+x+' + '+y+' = '+(x+y)+'.'}:{q:'Calculează <b>('+a+' − '+b+') : '+c+'</b>',a:[x-y],h:'Împarte fiecare termen la '+c+', apoi scade câturile.',e:'('+a+' − '+b+') : '+c+' = '+x+' − '+y+' = '+(x-y)+'.'};}
+
+
+const P=[[16,20,4,'+'],[64,24,8,'−'],[35,42,7,'+'],[56,32,8,'−']];let pi=0;
+const pp=lab.querySelector('#u2p'), ee=lab.querySelector('#u2e'), ss=lab.querySelector('#u2s');
+function show(){const [a,b,c,s]=P[pi];const x=a/c,y=b/c,t=s==='+'?a+b:a-b,r=s==='+'?x+y:x-y;
+ pp.innerHTML=P.map((p,i)=>'<button type="button" data-i="'+i+'" aria-pressed="'+(i===pi)+'">('+p[0]+' '+p[3]+' '+p[1]+') : '+p[2]+'</button>').join('');
+ pp.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{pi=+b.dataset.i;show();}));
+ ee.textContent='('+a+' '+s+' '+b+') : '+c+' = '+r;
+ ss.innerHTML='<ol><li><b>Procedeul 1:</b> împart fiecare termen: '+a+' : '+c+' '+s+' '+b+' : '+c+' = '+x+' '+s+' '+y+' = '+r+'.</li><li><b>Procedeul 2:</b> fac întâi paranteza: '+a+' '+s+' '+b+' = '+t+', apoi '+t+' : '+c+' = '+r+'.</li></ol><p>Ambele dau <b>'+r+'</b>.</p>';
+ out.innerHTML='Alege un exercițiu și vezi cele două procedee.';}
+show();
+
+
+}
+</script>

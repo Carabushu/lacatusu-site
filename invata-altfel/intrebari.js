@@ -82579,6 +82579,1240 @@ window.BANK = {
   ],
   "unit": "istorie-7-u1"
  },
+ "impartirea-10-100-1000": {
+  "title": "Împărțirea la 10, 100, 1 000",
+  "subject": "Matematică",
+  "url": "matematica-4/impartirea-10-100-1000.html",
+  "q": [
+   {
+    "id": "miv5f-m1",
+    "at": "regula",
+    "sec": "regula",
+    "t": "num",
+    "q": "Calculează 240 : 10.",
+    "a": 24,
+    "e": "Ștergi un zero: 24."
+   },
+   {
+    "id": "miv5f-m2",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Câte zerouri ștergi când împarți la 1 000 ?",
+    "o": [
+     "unul",
+     "două",
+     "patru",
+     "trei"
+    ],
+    "a": 3,
+    "e": "1 000 are trei zerouri."
+   },
+   {
+    "id": "miv5f-m3",
+    "at": "proba",
+    "sec": "proba",
+    "t": "num",
+    "q": "Calculează 6 700 : 100.",
+    "a": 67,
+    "e": "Ștergi două zerouri."
+   },
+   {
+    "id": "miv5f-m4",
+    "at": "proba",
+    "sec": "proba",
+    "t": "tf",
+    "q": "Dacă 3 400 : 100 = 34, atunci 34 × 100 = 3 400.",
+    "a": true,
+    "e": "Proba înmulțirii dă deîmpărțitul."
+   },
+   {
+    "id": "miv5f-m5",
+    "at": "aplic",
+    "sec": "aplic",
+    "t": "num",
+    "q": "Calculează 32 000 : 1 000.",
+    "a": 32,
+    "e": "Ștergi trei zerouri."
+   },
+   {
+    "id": "miv5f-1",
+    "at": "final",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Care este rezultatul împărțirii 15 600 : 100 ?",
+    "o": [
+     "1 560",
+     "15 6",
+     "156",
+     "16"
+    ],
+    "a": 2,
+    "e": "Ștergi două zerouri: 156."
+   },
+   {
+    "id": "miv5f-2",
+    "at": "final",
+    "sec": "regula",
+    "t": "tf",
+    "q": "Pentru a împărți la 10 un număr terminat cu zerouri, ștergi un zero.",
+    "a": true,
+    "e": "10 are un zero, deci ștergi un zero."
+   },
+   {
+    "id": "miv5f-3",
+    "at": "final",
+    "sec": "proba",
+    "t": "fill",
+    "q": "Când împarți la 1 000 ștergi ___ zerouri, iar când înmulțești la 1 000 ___ trei zerouri.",
+    "a": [
+     "trei",
+     "adaugi"
+    ],
+    "o": [
+     "trei",
+     "adaugi",
+     "două"
+    ],
+    "e": "La împărțire ștergi, la înmulțire adaugi."
+   },
+   {
+    "id": "miv5f-4",
+    "at": "final",
+    "sec": "regula",
+    "t": "num",
+    "q": "Calculează 340 000 : 10.",
+    "a": 34000,
+    "e": "Ștergi un zero: 34 000."
+   },
+   {
+    "id": "miv5f-5",
+    "at": "final",
+    "sec": "regula",
+    "t": "match",
+    "q": "Potrivește fiecare împărțire cu câtul ei.",
+    "pairs": [
+     [
+      "5 000 : 1 000",
+      "5"
+     ],
+     [
+      "93 000 : 100",
+      "930"
+     ],
+     [
+      "500 000 : 10",
+      "50 000"
+     ],
+     [
+      "250 000 : 1 000",
+      "250"
+     ]
+    ],
+    "e": "Ștergi atâtea zerouri câte are împărțitorul."
+   },
+   {
+    "id": "miv5f-6",
+    "at": "final",
+    "sec": "proba",
+    "t": "num",
+    "q": "Dacă un număr a este 24 000 și b este de 100 de ori mai mic decât a, cât este b?",
+    "a": 240,
+    "e": "24 000 : 100 = 240."
+   },
+   {
+    "id": "miv5f-7",
+    "at": "final",
+    "sec": "aplic",
+    "t": "num",
+    "q": "Pentru 100 de metri de beteală s-a plătit 300 de lei. Câți lei costă un metru?",
+    "a": 3,
+    "e": "300 : 100 = 3 lei."
+   }
+  ],
+  "unit": "matematica-4-u5"
+ },
+ "impartirea-cu-rest": {
+  "title": "Împărțirea cu rest. Proba împărțirii cu rest",
+  "subject": "Matematică",
+  "url": "matematica-4/impartirea-cu-rest.html",
+  "q": [
+   {
+    "id": "miv5c-m1",
+    "at": "rest",
+    "sec": "rest",
+    "t": "mcq",
+    "q": "9 : 2 = 4, rest 1. Ce este numărul 1?",
+    "o": [
+     "câtul",
+     "restul",
+     "deîmpărțitul",
+     "împărțitorul"
+    ],
+    "a": 1,
+    "e": "Ce rămâne după împărțire se numește rest."
+   },
+   {
+    "id": "miv5c-m2",
+    "at": "rest",
+    "sec": "rest",
+    "t": "num",
+    "q": "Calculează restul împărțirii 11 : 3.",
+    "a": 2,
+    "e": "3 × 3 = 9, iar 11 − 9 = 2."
+   },
+   {
+    "id": "miv5c-m3",
+    "at": "proba",
+    "sec": "proba",
+    "t": "tf",
+    "q": "La o împărțire la 6, restul poate fi 6.",
+    "a": false,
+    "e": "Restul este mai mic decât împărțitorul: poate fi 0, 1, 2, 3, 4 sau 5."
+   },
+   {
+    "id": "miv5c-m4",
+    "at": "proba",
+    "sec": "proba",
+    "t": "mcq",
+    "q": "Care este proba pentru 7 : 2 = 3, rest 1?",
+    "o": [
+     "2 × 3 + 1 = 7",
+     "2 × 3 = 7",
+     "3 × 1 + 2 = 7",
+     "2 + 3 + 1 = 7"
+    ],
+    "a": 0,
+    "e": "Împărțitor × cât + rest = deîmpărțit."
+   },
+   {
+    "id": "miv5c-m5",
+    "at": "aplic",
+    "sec": "aplic",
+    "t": "num",
+    "q": "Care este câtul împărțirii 29 : 4?",
+    "a": 7,
+    "e": "4 × 7 = 28 și 29 − 28 = 1."
+   },
+   {
+    "id": "miv5c-1",
+    "at": "final",
+    "sec": "rest",
+    "t": "mcq",
+    "q": "Care este restul împărțirii 38 : 7 ?",
+    "o": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "a": 2,
+    "e": "7 × 5 = 35 și 38 − 35 = 3."
+   },
+   {
+    "id": "miv5c-2",
+    "at": "final",
+    "sec": "proba",
+    "t": "tf",
+    "q": "La orice împărțire la 5 restul poate fi 0, 1, 2, 3 sau 4.",
+    "a": true,
+    "e": "Restul este mai mic decât 5."
+   },
+   {
+    "id": "miv5c-3",
+    "at": "final",
+    "sec": "proba",
+    "t": "fill",
+    "q": "Proba unei împărțiri cu rest: deîmpărțit = ___ × cât + ___.",
+    "a": [
+     "împărțitor",
+     "rest"
+    ],
+    "o": [
+     "împărțitor",
+     "rest",
+     "deîmpărțit"
+    ],
+    "e": "d = î × c + r."
+   },
+   {
+    "id": "miv5c-4",
+    "at": "final",
+    "sec": "aplic",
+    "t": "num",
+    "q": "Rareș are 9 mingi și le așază câte 2 în fiecare cutie. Câte mingi rămân fără cutie?",
+    "a": 1,
+    "e": "9 = 2 × 4 + 1, deci rămâne 1 minge."
+   },
+   {
+    "id": "miv5c-5",
+    "at": "final",
+    "sec": "rest",
+    "t": "match",
+    "q": "Potrivește fiecare împărțire cu restul ei.",
+    "pairs": [
+     [
+      "8 : 3",
+      "2"
+     ],
+     [
+      "7 : 4",
+      "3"
+     ],
+     [
+      "9 : 5",
+      "4"
+     ],
+     [
+      "11 : 6",
+      "5"
+     ]
+    ],
+    "e": "8 = 3 × 2 + 2; 7 = 4 × 1 + 3; 9 = 5 × 1 + 4; 11 = 6 × 1 + 5."
+   },
+   {
+    "id": "miv5c-6",
+    "at": "final",
+    "sec": "proba",
+    "t": "mcq",
+    "q": "Care egalitate arată proba împărțirii 25 : 3 = 8, rest 1?",
+    "o": [
+     "25 = 3 × 8 − 1",
+     "25 = 3 × 8 + 1",
+     "25 = 3 + 8 + 1",
+     "25 = 8 × 1 + 3"
+    ],
+    "a": 1,
+    "e": "Împărțitor × cât + rest = 25."
+   },
+   {
+    "id": "miv5c-7",
+    "at": "final",
+    "sec": "aplic",
+    "t": "num",
+    "q": "Câte globulețe rămân dacă 26 de globulețe se împart egal la 6 copii?",
+    "a": 2,
+    "e": "6 × 4 = 24 și 26 − 24 = 2."
+   }
+  ],
+  "unit": "matematica-4-u5"
+ },
+ "impartirea-doua-cifre": {
+  "title": "Împărțirea unui număr natural la un număr de două cifre",
+  "subject": "Matematică",
+  "url": "matematica-4/impartirea-doua-cifre.html",
+  "q": [
+   {
+    "id": "miv5e-m1",
+    "at": "alege",
+    "sec": "alege",
+    "t": "num",
+    "q": "Calculează 420 : 35.",
+    "a": 12,
+    "e": "42 : 35 = 1, apoi 70 : 35 = 2. Câtul 12."
+   },
+   {
+    "id": "miv5e-m2",
+    "at": "alege",
+    "sec": "alege",
+    "t": "mcq",
+    "q": "La 420 : 35, ce număr iei la primul pas?",
+    "o": [
+     "4",
+     "20",
+     "42",
+     "35"
+    ],
+    "a": 2,
+    "e": "35 are două cifre, deci iei primele două cifre: 42."
+   },
+   {
+    "id": "miv5e-m3",
+    "at": "verif",
+    "sec": "verif",
+    "t": "tf",
+    "q": "Dacă restul este mai mare decât împărțitorul, ai ales o cifră prea mică.",
+    "a": true,
+    "e": "Mărești cifra câtului."
+   },
+   {
+    "id": "miv5e-m4",
+    "at": "verif",
+    "sec": "verif",
+    "t": "num",
+    "q": "Care este restul împărțirii 530 : 25 ?",
+    "a": 5,
+    "e": "530 = 25 × 21 + 5."
+   },
+   {
+    "id": "miv5e-m5",
+    "at": "aplic",
+    "sec": "aplic",
+    "t": "num",
+    "q": "Calculează 756 : 18.",
+    "a": 42,
+    "e": "75 : 18 = 4, apoi 36 : 18 = 2."
+   },
+   {
+    "id": "miv5e-1",
+    "at": "final",
+    "sec": "alege",
+    "t": "mcq",
+    "q": "Care este câtul împărțirii 3 648 : 12 ?",
+    "o": [
+     "304",
+     "34",
+     "340",
+     "403"
+    ],
+    "a": 0,
+    "e": "36 : 12 = 3; 4 : 12 = 0; 48 : 12 = 4. Câtul 304."
+   },
+   {
+    "id": "miv5e-2",
+    "at": "final",
+    "sec": "verif",
+    "t": "tf",
+    "q": "La 530 : 25 câtul este 21, iar restul este 5.",
+    "a": true,
+    "e": "25 × 21 = 525 și 530 − 525 = 5."
+   },
+   {
+    "id": "miv5e-3",
+    "at": "final",
+    "sec": "verif",
+    "t": "fill",
+    "q": "Dacă la un pas restul este mai mare decât împărțitorul, cifra câtului era prea ___ și trebuie ___ .",
+    "a": [
+     "mică",
+     "mărită"
+    ],
+    "o": [
+     "mică",
+     "mărită",
+     "mare"
+    ],
+    "e": "Restul trebuie să fie mai mic decât împărțitorul."
+   },
+   {
+    "id": "miv5e-4",
+    "at": "final",
+    "sec": "alege",
+    "t": "num",
+    "q": "Calculează 1 625 : 25.",
+    "a": 65,
+    "e": "162 : 25 = 6 (rest 12), apoi 125 : 25 = 5. Câtul 65."
+   },
+   {
+    "id": "miv5e-5",
+    "at": "final",
+    "sec": "alege",
+    "t": "match",
+    "q": "Potrivește fiecare împărțire cu câtul ei.",
+    "pairs": [
+     [
+      "144 : 12",
+      "12"
+     ],
+     [
+      "672 : 16",
+      "42"
+     ],
+     [
+      "225 : 75",
+      "3"
+     ],
+     [
+      "880 : 20",
+      "44"
+     ]
+    ],
+    "e": "144 : 12 = 12; 672 : 16 = 42; 225 : 75 = 3; 880 : 20 = 44."
+   },
+   {
+    "id": "miv5e-6",
+    "at": "final",
+    "sec": "verif",
+    "t": "num",
+    "q": "Care este câtul împărțirii 249 : 11 ?",
+    "a": 22,
+    "e": "11 × 22 = 242, rest 7."
+   },
+   {
+    "id": "miv5e-7",
+    "at": "final",
+    "sec": "aplic",
+    "t": "num",
+    "q": "Într-un depozit s-au ambalat 3 648 de portocale în plase de câte 12. Câte plase s-au obținut?",
+    "a": 304,
+    "e": "3 648 : 12 = 304."
+   }
+  ],
+  "unit": "matematica-4-u5"
+ },
+ "impartirea-numerelor": {
+  "title": "Recapitulare: împărțirea numerelor naturale",
+  "subject": "Matematică",
+  "url": "matematica-4/impartirea-numerelor.html",
+  "q": [
+   {
+    "id": "miv5z-m1",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "num",
+    "q": "Calculează 6 000 : 100.",
+    "a": 60,
+    "e": "Ștergi două zerouri."
+   },
+   {
+    "id": "miv5z-m2",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "tf",
+    "q": "La o împărțire la 7 restul poate fi 7.",
+    "a": false,
+    "e": "Restul este mai mic decât împărțitorul."
+   },
+   {
+    "id": "miv5z-m3",
+    "at": "evaluare",
+    "sec": "evaluare",
+    "t": "mcq",
+    "q": "Care exercițiu are câtul 12 ?",
+    "o": [
+     "420 : 42",
+     "420 : 35",
+     "420 : 30",
+     "420 : 21"
+    ],
+    "a": 1,
+    "e": "35 × 12 = 420."
+   },
+   {
+    "id": "miv5z-m4",
+    "at": "evaluare",
+    "sec": "evaluare",
+    "t": "num",
+    "q": "Află a: 7 × a = 2 268.",
+    "a": 324,
+    "e": "a = 2 268 : 7 = 324."
+   },
+   {
+    "id": "miv5z-m5",
+    "at": "aplic",
+    "sec": "aplic",
+    "t": "num",
+    "q": "Calculează (84 − 36) : 6.",
+    "a": 8,
+    "e": "84 : 6 − 36 : 6 = 14 − 6 = 8."
+   },
+   {
+    "id": "miv5z-1",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "Care este proba împărțirii 38 : 6 = 6, rest 2 ?",
+    "o": [
+     "6 × 6 + 2 = 38",
+     "6 × 6 = 38",
+     "6 + 6 + 2 = 38",
+     "6 × 2 + 6 = 38"
+    ],
+    "a": 0,
+    "e": "d = î × c + r."
+   },
+   {
+    "id": "miv5z-2",
+    "at": "final",
+    "sec": "reguli",
+    "t": "tf",
+    "q": "Un număr împărțit la 1 rămâne la fel.",
+    "a": true,
+    "e": "n : 1 = n."
+   },
+   {
+    "id": "miv5z-3",
+    "at": "final",
+    "sec": "reguli",
+    "t": "fill",
+    "q": "La orice împărțire cu rest, restul este mai ___ decât ___ .",
+    "a": [
+     "mic",
+     "împărțitorul"
+    ],
+    "o": [
+     "mic",
+     "împărțitorul",
+     "câtul",
+     "mare"
+    ],
+    "e": "r < î."
+   },
+   {
+    "id": "miv5z-4",
+    "at": "final",
+    "sec": "evaluare",
+    "t": "num",
+    "q": "Calculează 3 483 : 9.",
+    "a": 387,
+    "e": "3 483 : 9 = 387."
+   },
+   {
+    "id": "miv5z-5",
+    "at": "final",
+    "sec": "reguli",
+    "t": "match",
+    "q": "Potrivește operația cu regula.",
+    "pairs": [
+     [
+      "(a + b) : c",
+      "a : c + b : c"
+     ],
+     [
+      "n : n",
+      "1"
+     ],
+     [
+      "d : î = c",
+      "d = î × c"
+     ],
+     [
+      "10, 100, 1 000",
+      "ștergi zerouri"
+     ]
+    ],
+    "e": "Fiecare operație are o regulă a ei."
+   },
+   {
+    "id": "miv5z-6",
+    "at": "final",
+    "sec": "evaluare",
+    "t": "num",
+    "q": "Care este restul împărțirii 651 : 10 ?",
+    "a": 1,
+    "e": "651 = 10 × 65 + 1."
+   },
+   {
+    "id": "miv5z-7",
+    "at": "final",
+    "sec": "aplic",
+    "t": "num",
+    "q": "Mama a cumpărat 98 de mere. A dat câte 2 mere fiecăruia dintre cei 4 membri ai familiei, iar restul le-a împărțit egal la 45 de copii. Câte mere a primit fiecare copil?",
+    "a": 2,
+    "e": "98 − 4 × 2 = 90; 90 : 45 = 2."
+   }
+  ],
+  "unit": "matematica-4-u5"
+ },
+ "impartirea-o-cifra": {
+  "title": "Împărțirea unui număr natural la un număr de o cifră",
+  "subject": "Matematică",
+  "url": "matematica-4/impartirea-o-cifra.html",
+  "q": [
+   {
+    "id": "miv5d-m1",
+    "at": "pasi",
+    "sec": "pasi",
+    "t": "num",
+    "q": "Calculează 84 : 2.",
+    "a": 42,
+    "e": "8 : 2 = 4, apoi 4 : 2 = 2. Câtul este 42."
+   },
+   {
+    "id": "miv5d-m2",
+    "at": "pasi",
+    "sec": "pasi",
+    "t": "mcq",
+    "q": "Care este primul pas la 127 : 5 ?",
+    "o": [
+     "împarți 7 la 5",
+     "înmulțești 127 cu 5",
+     "aduni 1, 2 și 7",
+     "împarți 12 la 5"
+    ],
+    "a": 3,
+    "e": "5 nu se cuprinde în 1, deci iei 12 și împarți 12 : 5 = 2."
+   },
+   {
+    "id": "miv5d-m3",
+    "at": "zero",
+    "sec": "zero",
+    "t": "tf",
+    "q": "La 2 412 : 4 câtul are trei cifre.",
+    "a": true,
+    "e": "Câtul este 603."
+   },
+   {
+    "id": "miv5d-m4",
+    "at": "zero",
+    "sec": "zero",
+    "t": "num",
+    "q": "Calculează 4 020 : 4.",
+    "a": 1005,
+    "e": "4 : 4 = 1; 0 și 2 nu se cuprind (0 la cât); 20 : 4 = 5. Câtul 1 005."
+   },
+   {
+    "id": "miv5d-m5",
+    "at": "aplic",
+    "sec": "aplic",
+    "t": "num",
+    "q": "Calculează 1 275 : 5.",
+    "a": 255,
+    "e": "12 : 5 = 2 r 2; 27 : 5 = 5 r 2; 25 : 5 = 5. Câtul 255."
+   },
+   {
+    "id": "miv5d-1",
+    "at": "final",
+    "sec": "pasi",
+    "t": "mcq",
+    "q": "Care este câtul împărțirii 648 : 2 ?",
+    "o": [
+     "234",
+     "324",
+     "423",
+     "342"
+    ],
+    "a": 1,
+    "e": "6 : 2 = 3; 4 : 2 = 2; 8 : 2 = 4. Câtul 324."
+   },
+   {
+    "id": "miv5d-2",
+    "at": "final",
+    "sec": "pasi",
+    "t": "tf",
+    "q": "În împărțirea în scris, începi cu ultima cifră a deîmpărțitului.",
+    "a": false,
+    "e": "Începi cu prima cifră (sau primele cifre), de la stânga la dreapta."
+   },
+   {
+    "id": "miv5d-3",
+    "at": "final",
+    "sec": "pasi",
+    "t": "fill",
+    "q": "La fiecare pas al împărțirii în scris împarți, ___, scazi și apoi ___ o cifră.",
+    "a": [
+     "înmulțești",
+     "cobori"
+    ],
+    "o": [
+     "înmulțești",
+     "cobori",
+     "aduni"
+    ],
+    "e": "Cei patru pași: împarți, înmulțești, scazi, cobori."
+   },
+   {
+    "id": "miv5d-4",
+    "at": "final",
+    "sec": "zero",
+    "t": "num",
+    "q": "Calculează 3 693 : 3.",
+    "a": 1231,
+    "e": "36 : 3 = 12 (3 : 3 = 1, 6 : 3 = 2), apoi 9 : 3 = 3 și 3 : 3 = 1. Câtul 1 231."
+   },
+   {
+    "id": "miv5d-5",
+    "at": "final",
+    "sec": "aplic",
+    "t": "match",
+    "q": "Potrivește fiecare împărțire cu câtul ei.",
+    "pairs": [
+     [
+      "56 : 2",
+      "28"
+     ],
+     [
+      "96 : 4",
+      "24"
+     ],
+     [
+      "285 : 5",
+      "57"
+     ],
+     [
+      "446 : 2",
+      "223"
+     ]
+    ],
+    "e": "56 : 2 = 28; 96 : 4 = 24; 285 : 5 = 57; 446 : 2 = 223."
+   },
+   {
+    "id": "miv5d-6",
+    "at": "final",
+    "sec": "aplic",
+    "t": "num",
+    "q": "Care este restul împărțirii 13 456 : 5 ?",
+    "a": 1,
+    "e": "Câtul este 2 691 și 2 691 × 5 = 13 455, deci restul este 1."
+   },
+   {
+    "id": "miv5d-7",
+    "at": "final",
+    "sec": "aplic",
+    "t": "num",
+    "q": "La o tipografie, 2 472 de cărți se împachetează câte 4 într-un pachet. Câte pachete se obțin?",
+    "a": 618,
+    "e": "2 472 : 4 = 618."
+   }
+  ],
+  "unit": "matematica-4-u5"
+ },
+ "impartirea-sumei": {
+  "title": "Împărțirea unei sume sau a unei diferențe la un număr",
+  "subject": "Matematică",
+  "url": "matematica-4/impartirea-sumei.html",
+  "q": [
+   {
+    "id": "miv5b-m1",
+    "at": "doua",
+    "sec": "doua",
+    "t": "num",
+    "q": "Calculează (24 + 18) : 6.",
+    "a": 7,
+    "e": "24 : 6 + 18 : 6 = 4 + 3 = 7. Sau 42 : 6 = 7."
+   },
+   {
+    "id": "miv5b-m2",
+    "at": "doua",
+    "sec": "doua",
+    "t": "tf",
+    "q": "(40 + 16) : 8 = 40 : 8 + 16 : 8",
+    "a": true,
+    "e": "Împarți fiecare termen la 8 și aduni câturile: 5 + 2 = 7."
+   },
+   {
+    "id": "miv5b-m3",
+    "at": "diferenta",
+    "sec": "diferenta",
+    "t": "mcq",
+    "q": "Care egalitate este corectă?",
+    "o": [
+     "(30 − 12) : 6 = 30 : 6 + 12 : 6",
+     "(30 − 12) : 6 = 30 − 12 : 6",
+     "(30 − 12) : 6 = 30 : 6 − 12 : 6",
+     "(30 − 12) : 6 = 30 : 6 − 12"
+    ],
+    "a": 2,
+    "e": "Împarți fiecare termen la 6 și scazi câturile: 5 − 2 = 3."
+   },
+   {
+    "id": "miv5b-m4",
+    "at": "diferenta",
+    "sec": "diferenta",
+    "t": "num",
+    "q": "Calculează (72 − 24) : 8.",
+    "a": 6,
+    "e": "72 : 8 − 24 : 8 = 9 − 3 = 6."
+   },
+   {
+    "id": "miv5b-m5",
+    "at": "aplic",
+    "sec": "aplic",
+    "t": "num",
+    "q": "Calculează (35 + 28) : 7.",
+    "a": 9,
+    "e": "35 : 7 + 28 : 7 = 5 + 4 = 9. Sau 63 : 7 = 9."
+   },
+   {
+    "id": "miv5b-1",
+    "at": "final",
+    "sec": "doua",
+    "t": "mcq",
+    "q": "Care este rezultatul lui (45 + 27) : 9 ?",
+    "o": [
+     "8",
+     "9",
+     "14",
+     "72"
+    ],
+    "a": 0,
+    "e": "45 : 9 + 27 : 9 = 5 + 3 = 8. Sau 72 : 9 = 8."
+   },
+   {
+    "id": "miv5b-2",
+    "at": "final",
+    "sec": "doua",
+    "t": "tf",
+    "q": "Rezultatul lui (a + b) : c nu depinde de procedeul ales.",
+    "a": true,
+    "e": "Ambele procedee dau același număr."
+   },
+   {
+    "id": "miv5b-3",
+    "at": "final",
+    "sec": "diferenta",
+    "t": "fill",
+    "q": "Pentru (a − b) : c împart fiecare termen la c și apoi ___ câturile; pentru (a + b) : c le ___.",
+    "a": [
+     "scad",
+     "adun"
+    ],
+    "o": [
+     "scad",
+     "adun",
+     "înmulțesc"
+    ],
+    "e": "Diferența dă scădere de câturi, suma dă adunare."
+   },
+   {
+    "id": "miv5b-4",
+    "at": "final",
+    "sec": "diferenta",
+    "t": "num",
+    "q": "Calculează (81 − 27) : 9.",
+    "a": 6,
+    "e": "81 : 9 − 27 : 9 = 9 − 3 = 6."
+   },
+   {
+    "id": "miv5b-5",
+    "at": "final",
+    "sec": "diferenta",
+    "t": "mcq",
+    "q": "De ce nu poți calcula (11 + 4) : 3 împărțind fiecare termen?",
+    "o": [
+     "4 este prea mic",
+     "3 este număr impar",
+     "suma este număr par",
+     "11 nu se împarte exact la 3"
+    ],
+    "a": 3,
+    "e": "Împărțirea 11 : 3 are rest. Calculezi întâi suma: 15 : 3 = 5."
+   },
+   {
+    "id": "miv5b-6",
+    "at": "final",
+    "sec": "doua",
+    "t": "num",
+    "q": "Calculează (21 + 14 + 35) : 7.",
+    "a": 10,
+    "e": "3 + 2 + 5 = 10. Sau 70 : 7 = 10."
+   },
+   {
+    "id": "miv5b-7",
+    "at": "final",
+    "sec": "aplic",
+    "t": "num",
+    "q": "Ilinca a decupat 48 de steluțe roșii, iar Pavel 40 de steluțe galbene. Le așază câte 8 într-o cutie. De câte cutii au nevoie?",
+    "a": 11,
+    "e": "(48 + 40) : 8 = 88 : 8 = 11."
+   }
+  ],
+  "unit": "matematica-4-u5"
+ },
+ "necunoscut-impartire": {
+  "title": "Aflarea unui număr necunoscut dintr-o operație de înmulțire sau de împărțire",
+  "subject": "Matematică",
+  "url": "matematica-4/necunoscut-impartire.html",
+  "q": [
+   {
+    "id": "miv5g-m1",
+    "at": "factor",
+    "sec": "factor",
+    "t": "num",
+    "q": "Află a: 8 × a = 72.",
+    "a": 9,
+    "e": "a = 72 : 8 = 9."
+   },
+   {
+    "id": "miv5g-m2",
+    "at": "factor",
+    "sec": "factor",
+    "t": "mcq",
+    "q": "Cum afli factorul necunoscut?",
+    "o": [
+     "împarți produsul la factorul cunoscut",
+     "aduni cei doi factori",
+     "scazi factorul din produs",
+     "înmulțești produsul cu factorul"
+    ],
+    "a": 0,
+    "e": "f = p : factorul cunoscut."
+   },
+   {
+    "id": "miv5g-m3",
+    "at": "deimp",
+    "sec": "deimp",
+    "t": "num",
+    "q": "Află x: x : 5 = 9.",
+    "a": 45,
+    "e": "x = 5 × 9 = 45."
+   },
+   {
+    "id": "miv5g-m4",
+    "at": "deimp",
+    "sec": "deimp",
+    "t": "num",
+    "q": "Află x: 56 : x = 8.",
+    "a": 7,
+    "e": "x = 56 : 8 = 7."
+   },
+   {
+    "id": "miv5g-m5",
+    "at": "rest",
+    "sec": "rest",
+    "t": "num",
+    "q": "Un număr, împărțit la 6, dă câtul 12 și restul 1. Care este numărul?",
+    "a": 73,
+    "e": "6 × 12 + 1 = 73."
+   },
+   {
+    "id": "miv5g-1",
+    "at": "final",
+    "sec": "factor",
+    "t": "mcq",
+    "q": "Cum afli deîmpărțitul când știi împărțitorul și câtul?",
+    "o": [
+     "împarți câtul la împărțitor",
+     "aduni împărțitorul și câtul",
+     "scazi câtul din împărțitor",
+     "înmulțești împărțitorul cu câtul"
+    ],
+    "a": 3,
+    "e": "d = î × c."
+   },
+   {
+    "id": "miv5g-2",
+    "at": "final",
+    "sec": "deimp",
+    "t": "tf",
+    "q": "Dacă 24 : x = 6, atunci x = 4.",
+    "a": true,
+    "e": "x = 24 : 6 = 4."
+   },
+   {
+    "id": "miv5g-3",
+    "at": "final",
+    "sec": "deimp",
+    "t": "fill",
+    "q": "Deîmpărțitul se află ___ împărțitorul cu câtul, iar împărțitorul se află ___ deîmpărțitul la cât.",
+    "a": [
+     "înmulțind",
+     "împărțind"
+    ],
+    "o": [
+     "înmulțind",
+     "împărțind",
+     "adunând"
+    ],
+    "e": "d = î × c și î = d : c."
+   },
+   {
+    "id": "miv5g-4",
+    "at": "final",
+    "sec": "factor",
+    "t": "num",
+    "q": "Află b: b × 6 = 1 272.",
+    "a": 212,
+    "e": "b = 1 272 : 6 = 212."
+   },
+   {
+    "id": "miv5g-5",
+    "at": "final",
+    "sec": "deimp",
+    "t": "match",
+    "q": "Potrivește fiecare egalitate cu numărul necunoscut.",
+    "pairs": [
+     [
+      "c : 25 = 31",
+      "775"
+     ],
+     [
+      "344 : e = 4",
+      "86"
+     ],
+     [
+      "m : 123 = 4",
+      "492"
+     ],
+     [
+      "1 450 : n = 25",
+      "58"
+     ]
+    ],
+    "e": "c = 25 × 31 = 775; e = 344 : 4 = 86; m = 123 × 4 = 492; n = 1 450 : 25 = 58."
+   },
+   {
+    "id": "miv5g-6",
+    "at": "final",
+    "sec": "rest",
+    "t": "num",
+    "q": "Un număr, împărțit la 25, dă câtul 356 și restul 3. Care este numărul?",
+    "a": 8903,
+    "e": "25 × 356 + 3 = 8 900 + 3 = 8 903."
+   },
+   {
+    "id": "miv5g-7",
+    "at": "final",
+    "sec": "aplic",
+    "t": "num",
+    "q": "Emil are 10 portocale, adică de 5 ori mai multe decât Dana. Câte portocale are Dana?",
+    "a": 2,
+    "e": "5 × x = 10, deci x = 10 : 5 = 2."
+   }
+  ],
+  "unit": "matematica-4-u5"
+ },
+ "operatia-de-impartire": {
+  "title": "Operația de împărțire. Cazuri speciale de împărțire",
+  "subject": "Matematică",
+  "url": "matematica-4/operatia-de-impartire.html",
+  "q": [
+   {
+    "id": "miv5a-m1",
+    "at": "feluri",
+    "sec": "feluri",
+    "t": "mcq",
+    "q": "Ai 24 de nuci și le pui câte 6 într-o pungă. Câte pungi obții?",
+    "o": [
+     "6 pungi",
+     "4 pungi",
+     "18 pungi",
+     "30 pungi"
+    ],
+    "a": 1,
+    "e": "24 : 6 = 4, adică 4 pungi."
+   },
+   {
+    "id": "miv5a-m2",
+    "at": "feluri",
+    "sec": "feluri",
+    "t": "mcq",
+    "q": "În 20 : 4 = 5, ce este numărul 5?",
+    "o": [
+     "deîmpărțitul",
+     "împărțitorul",
+     "câtul",
+     "restul"
+    ],
+    "a": 2,
+    "e": "Rezultatul împărțirii se numește cât."
+   },
+   {
+    "id": "miv5a-m3",
+    "at": "speciale",
+    "sec": "speciale",
+    "t": "tf",
+    "q": "12 : 12 = 1",
+    "a": true,
+    "e": "Un număr împărțit la el însuși dă 1."
+   },
+   {
+    "id": "miv5a-m4",
+    "at": "speciale",
+    "sec": "speciale",
+    "t": "num",
+    "q": "Calculează 0 : 47.",
+    "a": 0,
+    "e": "Zero împărțit la un număr diferit de zero dă 0."
+   },
+   {
+    "id": "miv5a-m5",
+    "at": "aplic",
+    "sec": "aplic",
+    "t": "num",
+    "q": "Află dublul câtului numerelor 30 și 5.",
+    "a": 12,
+    "e": "30 : 5 = 6, iar 6 × 2 = 12."
+   },
+   {
+    "id": "miv5a-1",
+    "at": "final",
+    "sec": "feluri",
+    "t": "mcq",
+    "q": "În 15 : 3 = 5, numărul 3 se numește:",
+    "o": [
+     "împărțitor",
+     "deîmpărțit",
+     "cât",
+     "produs"
+    ],
+    "a": 0,
+    "e": "Numărul la care împarți este împărțitorul."
+   },
+   {
+    "id": "miv5a-2",
+    "at": "final",
+    "sec": "speciale",
+    "t": "tf",
+    "q": "Se poate împărți un număr la 0.",
+    "a": false,
+    "e": "La 0 nu se poate împărți: nu există cât care înmulțit cu 0 să dea numărul."
+   },
+   {
+    "id": "miv5a-3",
+    "at": "final",
+    "sec": "feluri",
+    "t": "fill",
+    "q": "În împărțirea 20 : 4 = 5, numărul 20 este ___, iar numărul 5 este ___.",
+    "a": [
+     "deîmpărțit",
+     "cât"
+    ],
+    "o": [
+     "deîmpărțit",
+     "împărțitor",
+     "cât"
+    ],
+    "e": "20 se împarte (deîmpărțit), iar 5 este rezultatul (cât)."
+   },
+   {
+    "id": "miv5a-4",
+    "at": "final",
+    "sec": "speciale",
+    "t": "num",
+    "q": "Calculează 0 : 17.",
+    "a": 0,
+    "e": "0 : 17 = 0."
+   },
+   {
+    "id": "miv5a-5",
+    "at": "final",
+    "sec": "speciale",
+    "t": "match",
+    "q": "Potrivește fiecare împărțire cu rezultatul ei.",
+    "pairs": [
+     [
+      "8 : 8",
+      "1"
+     ],
+     [
+      "8 : 1",
+      "8"
+     ],
+     [
+      "0 : 8",
+      "0"
+     ]
+    ],
+    "e": "n : n = 1, n : 1 = n, 0 : n = 0."
+   },
+   {
+    "id": "miv5a-6",
+    "at": "final",
+    "sec": "feluri",
+    "t": "mcq",
+    "q": "18 kg de mere se pun în 3 lăzi egale. Câte kilograme sunt într-o ladă?",
+    "o": [
+     "15 kg",
+     "21 kg",
+     "54 kg",
+     "6 kg"
+    ],
+    "a": 3,
+    "e": "18 : 3 = 6 (împărțire în părți egale)."
+   },
+   {
+    "id": "miv5a-7",
+    "at": "final",
+    "sec": "aplic",
+    "t": "num",
+    "q": "Ștefan are 36 de globulețe. Pe 12 le dă surorii, iar restul le împarte egal la 4 colegi. Câte globulețe primește fiecare coleg?",
+    "a": 6,
+    "e": "36 − 12 = 24, iar 24 : 4 = 6."
+   }
+  ],
+  "unit": "matematica-4-u5"
+ },
  "adunarea-scaderea-reale": {
   "title": "Adunarea și scăderea numerelor reale",
   "subject": "Matematică",
@@ -109272,4 +110506,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

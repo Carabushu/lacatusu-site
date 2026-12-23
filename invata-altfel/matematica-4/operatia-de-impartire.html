@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Operația de împărțire. Cazuri speciale de împărțire – Matematică clasa a IV-a, lecție interactivă</title>
+<meta name="description" content="Operația de împărțire pentru clasa a IV-a: împărțirea prin cuprindere și în părți egale, deîmpărțit, împărțitor, cât, cazuri speciale (n : n, n : 1, 0 : n), joc și exerciții.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/matematica-4/operatia-de-impartire.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/matematica-4/operatia-de-impartire.html">
+<meta property="og:title" content="Operația de împărțire. Cazuri speciale de împărțire – Matematică clasa a IV-a, lecție interactivă">
+<meta property="og:description" content="Operația de împărțire pentru clasa a IV-a: împărțirea prin cuprindere și în părți egale, deîmpărțit, împărțitor, cât, cazuri speciale (n : n, n : 1, 0 : n), joc și exerciții.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="operatia-de-impartire">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 4</a><nav><a href="#feluri">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 5 · Lecția 1 din 7</p>
+<h1>Câte cutii îți trebuie pentru 12 coronițe de Crăciun?</h1>
+<p>Afli cum împarți în două feluri, cum se numesc numerele dintr-o împărțire și ce se întâmplă în cazurile speciale cu 0 și cu 1.</p>
+<div class="meta"><span>3 pași, cam 17 minute</span><span>7 întrebări de verificare</span><span>după programa și manualul de clasa a IV-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Douăsprezece coronițe, grupate în patru cutii">
+<g transform="translate(0,31)"><rect x="34" y="54" width="101" height="80" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+<circle cx="56" cy="78" r="11" fill="#ffd166"/>
+<circle cx="86" cy="78" r="11" fill="#ffd166"/>
+<circle cx="56" cy="108" r="11" fill="#ffd166"/>
+<rect x="147" y="54" width="101" height="80" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+<circle cx="169" cy="78" r="11" fill="#ffd166"/>
+<circle cx="199" cy="78" r="11" fill="#ffd166"/>
+<circle cx="169" cy="108" r="11" fill="#ffd166"/>
+<rect x="260" y="54" width="101" height="80" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+<circle cx="282" cy="78" r="11" fill="#ffd166"/>
+<circle cx="312" cy="78" r="11" fill="#ffd166"/>
+<circle cx="282" cy="108" r="11" fill="#ffd166"/>
+<rect x="34" y="204" width="101" height="80" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+<circle cx="56" cy="228" r="11" fill="#ffd166"/>
+<circle cx="86" cy="228" r="11" fill="#ffd166"/>
+<circle cx="56" cy="258" r="11" fill="#ffd166"/></g>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#feluri">Două feluri</a><a href="#speciale">Cazuri speciale</a><a href="#aplic">Aplic</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<section class="pas on" data-titlu="Încearcă" data-min="5">
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Cât este 7 : 0 ?</p>
+<div class="ghici" data-ok="c">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>7</span></button><button type="button" data-k="b"><span class="k">b</span><span>0</span></button><button type="button" data-k="c"><span class="k">c</span><span>nu se poate efectua</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>c)</strong> <strong>Nu poți împărți la 0.</strong> Niciun număr înmulțit cu 0 nu dă 7, așa că 7 : 0 nu are rezultat. Vei afla de ce în lecție.</p>
+</details>
+</div>
+
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<style>#lab-m5a .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;align-items:center}#lab-m5a button,#lab-m5a input[type=text]{min-height:48px;font-size:18px}#lab-m5a .ctrl button[aria-pressed=true]{background:var(--acc);color:#fff}
+#lab-m5a .out{font-size:18px;line-height:1.5;margin:10px 0}#lab-m5a .eq{font-size:24px;font-weight:700;margin:8px 0}
+#lab-m5a .grp{display:inline-flex;flex-wrap:wrap;gap:4px;max-width:150px;padding:6px;border:2px solid var(--acc);border-radius:10px;margin:4px;background:var(--soft)}
+#lab-m5a .dot{width:20px;height:20px;border-radius:50%;background:#e8a317;display:inline-block}#lab-m5a .dot.r{background:#c1121f}
+#lab-m5a .boxes{display:flex;flex-wrap:wrap;margin:8px 0}#lab-m5a .ans{width:90px;text-align:center;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+#lab-m5a .task{font-size:20px;margin:10px 0}#lab-m5a pre{font:18px/1.4 ui-monospace,Consolas,monospace;background:var(--soft);padding:10px;border-radius:8px;overflow-x:auto;white-space:pre}
+#lab-m5a ol{padding-left:22px}#lab-m5a li{margin:6px 0}#lab-m5a input[type=range]{width:100%;min-height:36px}#lab-m5a .num{font-weight:700}
+</style><div class="lab" id="lab-m5a">
+<h3>Laborator: grupe și cutii</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="ex"><div class="ctrl"><label>Câte obiecte? <b class="num" id="u1n">12</b> <input type="range" min="2" max="24" value="12" id="u1r" aria-label="Numărul de obiecte"></label></div>
+<div class="ctrl" id="u1m"><button type="button" data-k="cup" aria-pressed="true">Câte grupe se fac?</button><button type="button" data-k="par" aria-pressed="false">Împart în părți egale</button></div>
+<div class="ctrl" id="u1d"></div><div class="eq" id="u1e"></div><div class="boxes" id="u1b"></div>
+<div class="ctrl"><b>Cazuri speciale:</b> <button type="button" data-s="a">n : n</button><button type="button" data-s="b">n : 1</button><button type="button" data-s="c">0 : n</button><button type="button" data-s="d">n : 0</button></div><div class="out" aria-live="polite">Trage cursorul și alege cum împarți. Apoi încearcă Provocarea.</div></div>
+<div class="pv" hidden><div class="task" aria-live="polite"></div><div class="ansbox"></div><div class="fb" aria-live="polite"></div><button type="button" class="again" hidden>Din nou</button></div>
+</div>
+<script>
+{
+
+const lab=document.getElementById('lab-m5a'), out=lab.querySelector('.out'), exs=lab.querySelector('.ex'), pv=lab.querySelector('.pv'), task=lab.querySelector('.task'), ansBox=lab.querySelector('.ansbox'), fb=lab.querySelector('.fb');
+const ri=(a,b)=>a+Math.floor(Math.random()*(b-a+1)), pick=a=>a[Math.floor(Math.random()*a.length)], fmt=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');
+let cur=null, tries=0, score=0, done=0, N=6, first=true;
+function setMode(m){lab.querySelectorAll('[data-m]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.m===m));exs.hidden=m!=='ex';pv.hidden=m!=='joc';if(m==='joc'){score=0;done=0;next();}}
+lab.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.m)));
+function next(){ if(done>=N){task.innerHTML='';ansBox.hidden=true;fb.innerHTML='<b>Gata! '+score+' din '+N+' din prima încercare.</b> Apasă „Din nou” ca să încerci alte exerciții.';lab.querySelector('.again').hidden=false;return;}
+ cur=GEN();tries=0;task.innerHTML=(done+1)+'/'+N+'. '+cur.q;ansBox.hidden=false;lab.querySelector('.again').hidden=true;
+ ansBox.innerHTML=(cur.l||LABELS).map((l,i)=>'<label>'+l+' <input class="ans" type="text" inputmode="numeric" autocomplete="off"></label> ').join('')+'<button type="button" class="chk">Verifică</button>';
+ fb.innerHTML='';const ins=ansBox.querySelectorAll('input');ins[0].focus({preventScroll:true});
+ const chk=()=>{const v=[...ins].map(i=>parseInt(i.value.replace(/\s/g,''),10));if(v.some(isNaN)){fb.innerHTML='Scrie numerele în căsuțe.';return;}
+  const ok=v.every((x,i)=>x===cur.a[i]);
+  if(ok){if(tries===0)score++;done++;fb.innerHTML='<span style="color:var(--good)">✔ Corect!</span> '+cur.e+' <button type="button" class="nx">Următorul ▸</button>';ansBox.hidden=true;fb.querySelector('.nx').addEventListener('click',next);}
+  else{tries++;if(tries<2){fb.innerHTML='<span style="color:var(--bad)">✘ Nu încă.</span> '+cur.h;}else{done++;fb.innerHTML='<span style="color:var(--bad)">✘</span> Răspunsul era <b>'+cur.a.join(' și ')+'</b>. '+cur.e+' <button type="button" class="nx">Următorul ▸</button>';ansBox.hidden=true;fb.querySelector('.nx').addEventListener('click',next);}}};
+ ansBox.querySelector('.chk').addEventListener('click',chk);ins.forEach(i=>i.addEventListener('keydown',e=>{if(e.key==='Enter')chk();}));}
+lab.querySelector('.again').addEventListener('click',()=>{score=0;done=0;next();});
+const LABELS=["Răspuns:"];
+
+function GEN(){const d=ri(2,9),k=ri(2,9),m=Math.random()<.5,n=d*k; return m?{q:'Alexia are <b>'+n+'</b> de stickere și le pune câte <b>'+d+'</b> într-un plic. Câte plicuri are nevoie?',a:[k],h:'Câte grupe de '+d+' încap în '+n+'? Împarte '+n+' : '+d+'.',e:n+' : '+d+' = '+k+' plicuri (împărțire prin cuprindere).'}:{q:'<b>'+n+'</b> de bomboane se împart în mod egal în <b>'+d+'</b> pungi. Câte bomboane sunt într-o pungă?',a:[k],h:'Împarte '+n+' : '+d+'.',e:n+' : '+d+' = '+k+' bomboane într-o pungă (împărțire în părți egale).'};}
+
+
+let kind='cup', dv=3;
+const nEl=lab.querySelector('#u1n'), rng=lab.querySelector('#u1r'), dEl=lab.querySelector('#u1d'), eq=lab.querySelector('#u1e'), bx=lab.querySelector('#u1b');
+function divs(n){const r=[];for(let i=1;i<=n;i++)if(n%i===0)r.push(i);return r;}
+function draw(){const n=+rng.value;nEl.textContent=n;const D=divs(n);if(!D.includes(dv))dv=D.includes(3)?3:D[Math.min(1,D.length-1)];
+ dEl.innerHTML=(kind==='cup'?'Câte într-o grupă: ':'Câte cutii: ')+D.map(x=>'<button type="button" data-d="'+x+'" aria-pressed="'+(x===dv)+'">'+x+'</button>').join('');
+ dEl.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{dv=+b.dataset.d;draw();}));
+ const q=n/dv, groups=kind==='cup'?q:dv, per=kind==='cup'?dv:q;
+ bx.innerHTML=Array.from({length:groups},()=>'<span class="grp">'+'<i class="dot"></i>'.repeat(per)+'</span>').join('');
+ eq.textContent=n+' : '+dv+' = '+q;
+ out.innerHTML=kind==='cup'?'Pun câte <b>'+dv+'</b> într-o grupă și obțin <b>'+q+'</b> grupe: <b>împărțire prin cuprindere</b>.':'Împart cele <b>'+n+'</b> în <b>'+dv+'</b> cutii egale și în fiecare cad <b>'+q+'</b>: <b>împărțire în părți egale</b>.';}
+rng.addEventListener('input',draw);
+lab.querySelectorAll('#u1m button').forEach(b=>b.addEventListener('click',()=>{kind=b.dataset.k;lab.querySelectorAll('#u1m button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw();}));
+lab.querySelectorAll('[data-s]').forEach(b=>b.addEventListener('click',()=>{const t={a:'Un număr împărțit la el însuși dă <b>1</b>: 3 : 3 = 1.',b:'Un număr împărțit la 1 rămâne la fel: 3 : 1 = 3.',c:'Zero împărțit la un număr diferit de zero dă <b>0</b>: 0 : 3 = 0.',d:'<b>Nu poți împărți la 0.</b> 3 : 0 nu are sens.'};out.innerHTML=t[b.dataset.s];}));
+draw();
+
+
+}
+</script>
+
+
+
+<h2 id="feluri">Împărțim în două feluri</h2>
+<p>Ai <strong>12 coronițe</strong> pentru colegii mai mici. Cum le împarți?</p>
+<p class="lab-inapoi"><a href="#incearca">Laborator: grupe și cutii</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
+<p><strong>Prin cuprindere:</strong> pui câte 3 coronițe în fiecare cutie și vezi câte cutii obții. Scrii <strong>12 : 3 = 4</strong> (cutii).</p>
+<p><strong>În părți egale:</strong> ai 2 cutii și pui în fiecare același număr de coronițe. Scrii <strong>12 : 2 = 6</strong> (coronițe într-o cutie).</p>
+<p>Numerele dintr-o împărțire au nume:</p>
+<div class="cards"><div><b>deîmpărțit</b><em>Numărul care se împarte: în 12 : 3 = 4 este 12.</em></div><div><b>împărțitor</b><em>Numărul la care împarți: în 12 : 3 = 4 este 3.</em></div><div><b>cât</b><em>Rezultatul împărțirii: în 12 : 3 = 4 este 4.</em></div></div>
+
+<div class="mini" data-at="feluri"></div>
+
+
+</section>
+
+<section class="pas" data-titlu="Cazuri speciale, Aplic" data-min="5">
+<h2 id="speciale">Cazuri speciale</h2>
+<p>Patru reguli te ajută să calculezi repede:</p>
+<table>
+<thead>
+<tr>
+<th>Regula</th>
+<th>Exemplu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Un număr împărțit la el însuși dă <strong>1</strong></td>
+<td>3 : 3 = 1</td>
+</tr>
+<tr>
+<td>Un număr împărțit la <strong>1</strong> rămâne la fel</td>
+<td>3 : 1 = 3</td>
+</tr>
+<tr>
+<td><strong>0</strong> împărțit la un număr diferit de 0 dă <strong>0</strong></td>
+<td>0 : 3 = 0</td>
+</tr>
+<tr>
+<td>La <strong>0</strong> nu se poate împărți</td>
+<td>3 : 0 nu are sens</td>
+</tr>
+</tbody>
+</table>
+<p>De ce nu merge 3 : 0? Verifici o împărțire prin înmulțire: dacă 3 : 0 ar avea cât, atunci cât × 0 ar trebui să dea 3. Dar orice număr înmulțit cu 0 dă 0. Deci nu există un astfel de cât.</p>
+<div class="mini" data-at="speciale"></div>
+
+
+<h2 id="aplic">Aplic</h2>
+<div class="box rez"><h3>Exemplu rezolvat: dublul câtului numerelor 45 și 9</h3><p>Află numărul de două ori mai mare decât câtul numerelor 45 și 9.</p><ol class="rez-pasi"><li>Întâi aflăm câtul: 45 : 9 = 5.</li><li>„De două ori mai mare” înseamnă că înmulțim cu 2.</li><li>Rezultatul: 5 × 2 = <strong>10</strong>.</li></ol></div>
+
+<div class="box randul" data-ok="24" data-tip="num"><h3>Rândul tău: triplul câtului</h3><p>Află numărul de trei ori mai mare decât câtul numerelor 56 și 7.</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Calculează întâi câtul 56 : 7, apoi înmulțește cu 3.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>56 : 7 = 8, iar 8 × 3 = <strong>24</strong>.</p><p><b>Răspuns: 24</b></p></details></div>
+
+<div class="mini" data-at="aplic"></div>
+
+
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li>Împărțirea are <strong>deîmpărțit</strong>, <strong>împărțitor</strong> și <strong>cât</strong>: 12 : 3 = 4.</li>
+<li>Poți împărți <strong>prin cuprindere</strong> (câte grupe se fac) sau <strong>în părți egale</strong> (cât ajunge fiecăruia).</li>
+<li>Un număr împărțit la <strong>el însuși</strong> dă <strong>1</strong>, iar la <strong>1</strong> rămâne la fel.</li>
+<li><strong>0</strong> împărțit la un număr diferit de 0 dă <strong>0</strong>.</li>
+<li><strong>Nu se poate</strong> împărți la <strong>0</strong>.</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Împărțirea are <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> și <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: 12 : 3 = 4.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Împărțirea are <strong>deîmpărțit</strong>, <strong>împărțitor</strong> și <strong>cât</strong>: 12 : 3 = 4.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Poți împărți <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> (câte grupe se fac) sau <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> (cât ajunge fiecăruia).</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Poți împărți <strong>prin cuprindere</strong> (câte grupe se fac) sau <strong>în părți egale</strong> (cât ajunge fiecăruia).</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Un număr împărțit la <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> dă <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, iar la <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> rămâne la fel.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Un număr împărțit la <strong>el însuși</strong> dă <strong>1</strong>, iar la <strong>1</strong> rămâne la fel.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> împărțit la un număr diferit de 0 dă <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>0</strong> împărțit la un număr diferit de 0 dă <strong>0</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> împărți la <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Nu se poate</strong> împărți la <strong>0</strong>.</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„3 : 0 = 3”</s> <strong>La 0 nu se poate împărți: 3 : 0 <strong>nu are rezultat</strong>.</strong></li>
+<li><s>„0 : 5 = 5”</s> <strong>0 : 5 = <strong>0</strong>: dacă n-ai nimic, nu ai ce împărți.</strong></li>
+<li><s>„Câtul este numărul la care împarți.”</s> <strong>Câtul este <strong>rezultatul</strong>; numărul la care împarți se numește <strong>împărțitor</strong>.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u5.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 5).</p>
+
+<a class="urm" href="impartirea-sumei.html"><small>Lecția următoare</small><b>Împărțirea unei sume sau a unei diferențe la un număr →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a IV-a (Intuitext, 2021), Unitatea 5, lecția „Operația de împărțire. Cazuri speciale de împărțire”. Exemplele și problemele sunt scrise de noi.</li>
+</ul>
+</section>
+</article>
+
+<aside>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
+<dl class="gl">
+<dt>deîmpărțit</dt><dd>numărul care se împarte</dd>
+<dt>împărțitor</dt><dd>numărul la care se împarte</dd>
+<dt>cât</dt><dd>rezultatul unei împărțiri</dd>
+<dt>împărțire prin cuprindere</dt><dd>împărțire în care afli câte grupe de aceeași mărime se pot face</dd>
+<dt>împărțire în părți egale</dt><dd>împărțire în care afli câte obiecte are fiecare dintre părțile egale</dd>
+</dl></details>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a IV-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de învățământ primar.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="impartirea-sumei.html">Lecția următoare: Împărțirea unei sume sau a unei diferențe la un număr</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>

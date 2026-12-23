@@ -1,0 +1,235 @@
+slug: operatia-de-impartire
+titlu: Operația de împărțire. Cazuri speciale de împărțire
+eticheta: Matematică · Unitatea 5 · Lecția 1 din 7
+intrebare: Câte cutii îți trebuie pentru 12 coronițe de Crăciun?
+intro: Afli cum împarți în două feluri, cum se numesc numerele dintr-o împărțire și ce se întâmplă în cazurile speciale cu 0 și cu 1.
+durata: cam 20 de minute
+descriere: 'Operația de împărțire pentru clasa a IV-a: împărțirea prin cuprindere și în părți egale, deîmpărțit, împărțitor, cât, cazuri speciale (n : n, n : 1, 0 : n), joc și exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Douăsprezece coronițe, grupate în patru cutii">
+  <g transform="translate(0,31)"><rect x="34" y="54" width="101" height="80" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="56" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="86" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="56" cy="108" r="11" fill="#ffd166"/>
+  <rect x="147" y="54" width="101" height="80" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="169" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="199" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="169" cy="108" r="11" fill="#ffd166"/>
+  <rect x="260" y="54" width="101" height="80" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="282" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="312" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="282" cy="108" r="11" fill="#ffd166"/>
+  <rect x="34" y="204" width="101" height="80" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="56" cy="228" r="11" fill="#ffd166"/>
+  <circle cx="86" cy="228" r="11" fill="#ffd166"/>
+  <circle cx="56" cy="258" r="11" fill="#ffd166"/></g>
+  </svg>
+ghiceste:
+  intrebare: 'Cât este 7 : 0 ?'
+  variante: a) 7 · b) 0 · c) nu se poate efectua
+  raspuns: |
+    **c)** **Nu poți împărți la 0.** Niciun număr înmulțit cu 0 nu dă 7, așa că 7 : 0 nu are rezultat. Vei afla de ce în lecție.
+laborator_start: grupe
+sectiuni:
+- id: feluri
+  titlu: Împărțim în două feluri
+  toc: Două feluri
+  md: |
+    Ai **12 coronițe** pentru colegii mai mici. Cum le împarți?
+
+    [[lab grupe]]
+
+    **Prin cuprindere:** pui câte 3 coronițe în fiecare cutie și vezi câte cutii obții. Scrii **12 : 3 = 4** (cutii).
+
+    **În părți egale:** ai 2 cutii și pui în fiecare același număr de coronițe. Scrii **12 : 2 = 6** (coronițe într-o cutie).
+
+    Numerele dintr-o împărțire au nume:
+
+    :::cards
+    **deîmpărțit** *Numărul care se împarte: în 12 : 3 = 4 este 12.*
+    **împărțitor** *Numărul la care împarți: în 12 : 3 = 4 este 3.*
+    **cât** *Rezultatul împărțirii: în 12 : 3 = 4 este 4.*
+    :::
+
+    [[mini]]
+- id: speciale
+  titlu: Cazuri speciale
+  toc: Cazuri speciale
+  md: |
+    Patru reguli te ajută să calculezi repede:
+
+    | Regula | Exemplu |
+    |---|---|
+    | Un număr împărțit la el însuși dă **1** | 3 : 3 = 1 |
+    | Un număr împărțit la **1** rămâne la fel | 3 : 1 = 3 |
+    | **0** împărțit la un număr diferit de 0 dă **0** | 0 : 3 = 0 |
+    | La **0** nu se poate împărți | 3 : 0 nu are sens |
+
+    De ce nu merge 3 : 0? Verifici o împărțire prin înmulțire: dacă 3 : 0 ar avea cât, atunci cât × 0 ar trebui să dea 3. Dar orice număr înmulțit cu 0 dă 0. Deci nu există un astfel de cât.
+
+    [[mini]]
+- id: aplic
+  titlu: Aplic
+  toc: Aplic
+  md: |
+    :::rezolvat Exemplu rezolvat: dublul câtului numerelor 45 și 9
+    Află numărul de două ori mai mare decât câtul numerelor 45 și 9.
+    - Întâi aflăm câtul: 45 : 9 = 5.
+    - „De două ori mai mare” înseamnă că înmulțim cu 2.
+    - Rezultatul: 5 × 2 = **10**.
+    :::
+
+    :::randul Rândul tău: triplul câtului
+    Află numărul de trei ori mai mare decât câtul numerelor 56 și 7.
+    raspuns: 24
+    indiciu: Calculează întâi câtul 56 : 7, apoi înmulțește cu 3.
+    rezolvare: 56 : 7 = 8, iar 8 × 3 = **24**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- 'Împărțirea are **deîmpărțit**, **împărțitor** și **cât**: 12 : 3 = 4.'
+- Poți împărți **prin cuprindere** (câte grupe se fac) sau **în părți egale** (cât ajunge fiecăruia).
+- Un număr împărțit la **el însuși** dă **1**, iar la **1** rămâne la fel.
+- '**0** împărțit la un număr diferit de 0 dă **0**.'
+- '**Nu se poate** împărți la **0**.'
+greseli:
+- - '3 : 0 = 3'
+  - 'La 0 nu se poate împărți: 3 : 0 **nu are rezultat**.'
+- - '0 : 5 = 5'
+  - '0 : 5 = **0**: dacă n-ai nimic, nu ai ce împărți.'
+- - Câtul este numărul la care împarți.
+  - Câtul este **rezultatul**; numărul la care împarți se numește **împărțitor**.
+glosar:
+- - deîmpărțit
+  - numărul care se împarte
+- - împărțitor
+  - numărul la care se împarte
+- - cât
+  - rezultatul unei împărțiri
+- - împărțire prin cuprindere
+  - împărțire în care afli câte grupe de aceeași mărime se pot face
+- - împărțire în părți egale
+  - împărțire în care afli câte obiecte are fiecare dintre părțile egale
+surse:
+- Manualul de matematică pentru clasa a IV-a (Intuitext, 2021), Unitatea 5, lecția „Operația de împărțire. Cazuri speciale de împărțire”. Exemplele și problemele sunt scrise de noi.
+linkuri_subsol:
+- - impartirea-sumei.html
+  - 'Lecția următoare: Împărțirea unei sume sau a unei diferențe la un număr'
+intrebari:
+- id: miv5a-m1
+  at: feluri
+  sec: feluri
+  t: mcq
+  q: Ai 24 de nuci și le pui câte 6 într-o pungă. Câte pungi obții?
+  o:
+  - 6 pungi
+  - 4 pungi
+  - 18 pungi
+  - 30 pungi
+  a: 1
+  e: '24 : 6 = 4, adică 4 pungi.'
+- id: miv5a-m2
+  at: feluri
+  sec: feluri
+  t: mcq
+  q: 'În 20 : 4 = 5, ce este numărul 5?'
+  o:
+  - deîmpărțitul
+  - împărțitorul
+  - câtul
+  - restul
+  a: 2
+  e: Rezultatul împărțirii se numește cât.
+- id: miv5a-m3
+  at: speciale
+  sec: speciale
+  t: tf
+  q: '12 : 12 = 1'
+  a: true
+  e: Un număr împărțit la el însuși dă 1.
+- id: miv5a-m4
+  at: speciale
+  sec: speciale
+  t: num
+  q: 'Calculează 0 : 47.'
+  a: 0
+  e: Zero împărțit la un număr diferit de zero dă 0.
+- id: miv5a-m5
+  at: aplic
+  sec: aplic
+  t: num
+  q: Află dublul câtului numerelor 30 și 5.
+  a: 12
+  e: '30 : 5 = 6, iar 6 × 2 = 12.'
+- id: miv5a-1
+  at: final
+  sec: feluri
+  t: mcq
+  q: 'În 15 : 3 = 5, numărul 3 se numește:'
+  o:
+  - împărțitor
+  - deîmpărțit
+  - cât
+  - produs
+  a: 0
+  e: Numărul la care împarți este împărțitorul.
+- id: miv5a-2
+  at: final
+  sec: speciale
+  t: tf
+  q: Se poate împărți un număr la 0.
+  a: false
+  e: 'La 0 nu se poate împărți: nu există cât care înmulțit cu 0 să dea numărul.'
+- id: miv5a-3
+  at: final
+  sec: feluri
+  t: fill
+  q: 'În împărțirea 20 : 4 = 5, numărul 20 este ___, iar numărul 5 este ___.'
+  a:
+  - deîmpărțit
+  - cât
+  o:
+  - deîmpărțit
+  - împărțitor
+  - cât
+  e: 20 se împarte (deîmpărțit), iar 5 este rezultatul (cât).
+- id: miv5a-4
+  at: final
+  sec: speciale
+  t: num
+  q: 'Calculează 0 : 17.'
+  a: 0
+  e: '0 : 17 = 0.'
+- id: miv5a-5
+  at: final
+  sec: speciale
+  t: match
+  q: Potrivește fiecare împărțire cu rezultatul ei.
+  pairs:
+  - - '8 : 8'
+    - '1'
+  - - '8 : 1'
+    - '8'
+  - - '0 : 8'
+    - '0'
+  e: 'n : n = 1, n : 1 = n, 0 : n = 0.'
+- id: miv5a-6
+  at: final
+  sec: feluri
+  t: mcq
+  q: 18 kg de mere se pun în 3 lăzi egale. Câte kilograme sunt într-o ladă?
+  o:
+  - 15 kg
+  - 21 kg
+  - 54 kg
+  - 6 kg
+  a: 3
+  e: '18 : 3 = 6 (împărțire în părți egale).'
+- id: miv5a-7
+  at: final
+  sec: aplic
+  t: num
+  q: Ștefan are 36 de globulețe. Pe 12 le dă surorii, iar restul le împarte egal la 4 colegi. Câte globulețe primește fiecare coleg?
+  a: 6
+  e: '36 − 12 = 24, iar 24 : 4 = 6.'

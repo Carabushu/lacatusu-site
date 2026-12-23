@@ -1,0 +1,237 @@
+slug: impartirea-o-cifra
+titlu: Împărțirea unui număr natural la un număr de o cifră
+eticheta: Matematică · Unitatea 5 · Lecția 4 din 7
+intrebare: Cum împarți un număr mare fără să te încurci?
+intro: Înveți să împarți în scris, cifră cu cifră, un număr mare la un număr de o cifră și să verifici cu proba.
+durata: cam 20 de minute
+descriere: 'Împărțirea unui număr natural la un număr de o cifră pentru clasa a IV-a: algoritmul în scris pas cu pas, cifra 0 în cât, proba prin înmulțire, exerciții rezolvate și probleme.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Patru pachete de cărți, fiecare cu același număr de cărți">
+  <g transform="translate(0,16)"><rect x="34" y="54" width="101" height="110" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="56" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="86" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="56" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="86" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="56" cy="138" r="11" fill="#ffd166"/>
+  <circle cx="86" cy="138" r="11" fill="#ffd166"/>
+  <rect x="147" y="54" width="101" height="110" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="169" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="199" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="169" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="199" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="169" cy="138" r="11" fill="#ffd166"/>
+  <circle cx="199" cy="138" r="11" fill="#ffd166"/>
+  <rect x="260" y="54" width="101" height="110" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="282" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="312" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="282" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="312" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="282" cy="138" r="11" fill="#ffd166"/>
+  <circle cx="312" cy="138" r="11" fill="#ffd166"/>
+  <rect x="34" y="204" width="101" height="110" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="56" cy="228" r="11" fill="#ffd166"/>
+  <circle cx="86" cy="228" r="11" fill="#ffd166"/>
+  <circle cx="56" cy="258" r="11" fill="#ffd166"/>
+  <circle cx="86" cy="258" r="11" fill="#ffd166"/>
+  <circle cx="56" cy="288" r="11" fill="#ffd166"/>
+  <circle cx="86" cy="288" r="11" fill="#ffd166"/></g>
+  </svg>
+ghiceste:
+  intrebare: 'Câte cifre are câtul împărțirii 2 472 : 4 ?'
+  variante: a) două cifre · b) trei cifre · c) patru cifre
+  raspuns: |
+    **b)** Câtul are **trei cifre**: 2 472 : 4 = 618. Vei vedea cum îl afli, cifră cu cifră.
+laborator_start: pasi
+sectiuni:
+- id: pasi
+  titlu: Cifră cu cifră
+  toc: Pas cu pas
+  md: |
+    Împarți în scris, de la **stânga la dreapta**, cifră cu cifră. Încearcă întâi singur cu 127 : 5.
+
+    [[lab pasi]]
+
+    La fiecare pas faci patru mici lucruri:
+
+    :::chain
+    **Împarți** primele cifre la împărțitor și scrii cifra câtului.
+    **Înmulțești** cifra câtului cu împărțitorul.
+    **Scazi** rezultatul din numărul pe care l-ai împărțit.
+    **Cobori** următoarea cifră și o iei de la capăt.
+    :::
+
+    La 127 : 5: 5 se cuprinde de 2 ori în 12 (2 × 5 = 10, rest 2). Cobori 7 → 27. 5 se cuprinde de 5 ori în 27 (5 × 5 = 25, rest 2). Rezultat: **25, rest 2**.
+
+    [[mini]]
+- id: zero
+  titlu: Când nu se cuprinde
+  toc: Cifra 0
+  md: |
+    Uneori împărțitorul **nu se cuprinde** în numărul pe care l-ai obținut. Atunci scrii **0** la cât și cobori următoarea cifră.
+
+    Exemplu: **2 412 : 4**.
+
+    - 24 : 4 = 6 → scrii 6.
+    - Cobori 1. 4 nu se cuprinde în 1 → scrii **0** la cât.
+    - Cobori 2: avem 12. 12 : 4 = 3 → scrii 3.
+    - Câtul este **603**.
+
+    Verifici cu proba: **603 × 4 = 2 412**. Dacă împărțirea are rest, proba este: cât × împărțitor + rest = deîmpărțit.
+
+    [[mini]]
+- id: aplic
+  titlu: Aplic
+  toc: Aplic
+  md: |
+    :::rezolvat Exemplu rezolvat: 1 296 : 6
+    Împarte în scris 1 296 la 6 și verifică.
+    - 12 : 6 = 2. Scriem 2 la cât. 2 × 6 = 12, 12 − 12 = 0.
+    - Coborâm 9: 9 : 6 = 1, rest 3. Scriem 1 la cât.
+    - Coborâm 6: avem 36. 36 : 6 = 6. Scriem 6 la cât.
+    - Câtul este **216**. Proba: 216 × 6 = 1 296.
+    :::
+
+    :::randul Rândul tău: 3 654 : 6
+    Calculează în scris câtul 3 654 : 6.
+    raspuns: 609
+    indiciu: Atenție: după 36 : 6 = 6, cifra 5 nu se cuprinde în 6; scrie 0 la cât.
+    rezolvare: 36 : 6 = 6; cobor 5: 6 nu se cuprinde în 5, scriu 0; cobor 4: 54 : 6 = 9. Câtul este **609**. Proba: 609 × 6 = 3 654.
+    :::
+
+    [[mini]]
+pe_scurt:
+- Împărțești în scris **de la stânga la dreapta**, cifră cu cifră.
+- 'Pașii: **împarți**, **înmulțești**, **scazi**, **cobori** următoarea cifră.'
+- Dacă împărțitorul **nu se cuprinde**, scrii **0** la cât.
+- 'Câtul se verifică prin **proba înmulțirii**: cât × împărțitor (+ rest) = deîmpărțit.'
+- Restul este mereu **mai mic** decât împărțitorul.
+greseli:
+- - '2 412 : 4 = 63'
+  - 'Ai uitat un 0: după ce cobori cifra 1, scrii 0 la cât. **603**.'
+- - Uit să cobor următoarea cifră.
+  - După scădere **cobori** cifra următoare și continui.
+- - Restul poate fi egal cu împărțitorul.
+  - Restul este **mai mic** decât împărțitorul; altfel mai încape încă o dată.
+glosar:
+- - împărțire în scris
+  - calcul făcut cifră cu cifră, de la stânga la dreapta
+- - a coborî o cifră
+  - a lipi următoarea cifră a deîmpărțitului lângă rest
+- - proba înmulțirii
+  - 'verificare: cât × împărțitor (+ rest) = deîmpărțit'
+surse:
+- Manualul de matematică pentru clasa a IV-a (Intuitext, 2021), Unitatea 5, lecția „Împărțirea unui număr natural la un număr de o cifră”. Exemplele și problemele sunt scrise de noi.
+linkuri_subsol:
+- - impartirea-cu-rest.html
+  - 'Lecția anterioară: Împărțirea cu rest'
+- - impartirea-doua-cifre.html
+  - 'Lecția următoare: Împărțirea la un număr de două cifre'
+intrebari:
+- id: miv5d-m1
+  at: pasi
+  sec: pasi
+  t: num
+  q: 'Calculează 84 : 2.'
+  a: 42
+  e: '8 : 2 = 4, apoi 4 : 2 = 2. Câtul este 42.'
+- id: miv5d-m2
+  at: pasi
+  sec: pasi
+  t: mcq
+  q: 'Care este primul pas la 127 : 5 ?'
+  o:
+  - împarți 7 la 5
+  - înmulțești 127 cu 5
+  - aduni 1, 2 și 7
+  - împarți 12 la 5
+  a: 3
+  e: '5 nu se cuprinde în 1, deci iei 12 și împarți 12 : 5 = 2.'
+- id: miv5d-m3
+  at: zero
+  sec: zero
+  t: tf
+  q: 'La 2 412 : 4 câtul are trei cifre.'
+  a: true
+  e: Câtul este 603.
+- id: miv5d-m4
+  at: zero
+  sec: zero
+  t: num
+  q: 'Calculează 4 020 : 4.'
+  a: 1005
+  e: '4 : 4 = 1; 0 și 2 nu se cuprind (0 la cât); 20 : 4 = 5. Câtul 1 005.'
+- id: miv5d-m5
+  at: aplic
+  sec: aplic
+  t: num
+  q: 'Calculează 1 275 : 5.'
+  a: 255
+  e: '12 : 5 = 2 r 2; 27 : 5 = 5 r 2; 25 : 5 = 5. Câtul 255.'
+- id: miv5d-1
+  at: final
+  sec: pasi
+  t: mcq
+  q: 'Care este câtul împărțirii 648 : 2 ?'
+  o:
+  - '234'
+  - '324'
+  - '423'
+  - '342'
+  a: 1
+  e: '6 : 2 = 3; 4 : 2 = 2; 8 : 2 = 4. Câtul 324.'
+- id: miv5d-2
+  at: final
+  sec: pasi
+  t: tf
+  q: În împărțirea în scris, începi cu ultima cifră a deîmpărțitului.
+  a: false
+  e: Începi cu prima cifră (sau primele cifre), de la stânga la dreapta.
+- id: miv5d-3
+  at: final
+  sec: pasi
+  t: fill
+  q: La fiecare pas al împărțirii în scris împarți, ___, scazi și apoi ___ o cifră.
+  a:
+  - înmulțești
+  - cobori
+  o:
+  - înmulțești
+  - cobori
+  - aduni
+  e: 'Cei patru pași: împarți, înmulțești, scazi, cobori.'
+- id: miv5d-4
+  at: final
+  sec: zero
+  t: num
+  q: 'Calculează 3 693 : 3.'
+  a: 1231
+  e: '36 : 3 = 12 (3 : 3 = 1, 6 : 3 = 2), apoi 9 : 3 = 3 și 3 : 3 = 1. Câtul 1 231.'
+- id: miv5d-5
+  at: final
+  sec: aplic
+  t: match
+  q: Potrivește fiecare împărțire cu câtul ei.
+  pairs:
+  - - '56 : 2'
+    - '28'
+  - - '96 : 4'
+    - '24'
+  - - '285 : 5'
+    - '57'
+  - - '446 : 2'
+    - '223'
+  e: '56 : 2 = 28; 96 : 4 = 24; 285 : 5 = 57; 446 : 2 = 223.'
+- id: miv5d-6
+  at: final
+  sec: aplic
+  t: num
+  q: 'Care este restul împărțirii 13 456 : 5 ?'
+  a: 1
+  e: Câtul este 2 691 și 2 691 × 5 = 13 455, deci restul este 1.
+- id: miv5d-7
+  at: final
+  sec: aplic
+  t: num
+  q: La o tipografie, 2 472 de cărți se împachetează câte 4 într-un pachet. Câte pachete se obțin?
+  a: 618
+  e: '2 472 : 4 = 618.'

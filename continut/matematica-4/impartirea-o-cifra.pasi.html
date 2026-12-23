@@ -1,0 +1,60 @@
+<style>#lab-m5d .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;align-items:center}#lab-m5d button,#lab-m5d input[type=text]{min-height:48px;font-size:18px}#lab-m5d .ctrl button[aria-pressed=true]{background:var(--acc);color:#fff}
+#lab-m5d .out{font-size:18px;line-height:1.5;margin:10px 0}#lab-m5d .eq{font-size:24px;font-weight:700;margin:8px 0}
+#lab-m5d .grp{display:inline-flex;flex-wrap:wrap;gap:4px;max-width:150px;padding:6px;border:2px solid var(--acc);border-radius:10px;margin:4px;background:var(--soft)}
+#lab-m5d .dot{width:20px;height:20px;border-radius:50%;background:#e8a317;display:inline-block}#lab-m5d .dot.r{background:#c1121f}
+#lab-m5d .boxes{display:flex;flex-wrap:wrap;margin:8px 0}#lab-m5d .ans{width:90px;text-align:center;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+#lab-m5d .task{font-size:20px;margin:10px 0}#lab-m5d pre{font:18px/1.4 ui-monospace,Consolas,monospace;background:var(--soft);padding:10px;border-radius:8px;overflow-x:auto;white-space:pre}
+#lab-m5d ol{padding-left:22px}#lab-m5d li{margin:6px 0}#lab-m5d input[type=range]{width:100%;min-height:36px}#lab-m5d .num{font-weight:700}
+</style><div class="lab" id="lab-m5d">
+<h3>Laborator: împărțirea în scris, pas cu pas</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="ex"><div class="ctrl" id="u4p"></div><div id="u4l"></div><div class="ctrl" id="u4s"></div><div class="out" aria-live="polite">Alege un exercițiu și apasă „Pasul următor”.</div></div>
+<div class="pv" hidden><div class="task" aria-live="polite"></div><div class="ansbox"></div><div class="fb" aria-live="polite"></div><button type="button" class="again" hidden>Din nou</button></div>
+</div>
+<script>
+{
+
+const lab=document.getElementById('lab-m5d'), out=lab.querySelector('.out'), exs=lab.querySelector('.ex'), pv=lab.querySelector('.pv'), task=lab.querySelector('.task'), ansBox=lab.querySelector('.ansbox'), fb=lab.querySelector('.fb');
+const ri=(a,b)=>a+Math.floor(Math.random()*(b-a+1)), pick=a=>a[Math.floor(Math.random()*a.length)], fmt=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');
+let cur=null, tries=0, score=0, done=0, N=6, first=true;
+function setMode(m){lab.querySelectorAll('[data-m]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.m===m));exs.hidden=m!=='ex';pv.hidden=m!=='joc';if(m==='joc'){score=0;done=0;next();}}
+lab.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.m)));
+function next(){ if(done>=N){task.innerHTML='';ansBox.hidden=true;fb.innerHTML='<b>Gata! '+score+' din '+N+' din prima încercare.</b> Apasă „Din nou” ca să încerci alte exerciții.';lab.querySelector('.again').hidden=false;return;}
+ cur=GEN();tries=0;task.innerHTML=(done+1)+'/'+N+'. '+cur.q;ansBox.hidden=false;lab.querySelector('.again').hidden=true;
+ ansBox.innerHTML=(cur.l||LABELS).map((l,i)=>'<label>'+l+' <input class="ans" type="text" inputmode="numeric" autocomplete="off"></label> ').join('')+'<button type="button" class="chk">Verifică</button>';
+ fb.innerHTML='';const ins=ansBox.querySelectorAll('input');ins[0].focus({preventScroll:true});
+ const chk=()=>{const v=[...ins].map(i=>parseInt(i.value.replace(/\s/g,''),10));if(v.some(isNaN)){fb.innerHTML='Scrie numerele în căsuțe.';return;}
+  const ok=v.every((x,i)=>x===cur.a[i]);
+  if(ok){if(tries===0)score++;done++;fb.innerHTML='<span style="color:var(--good)">✔ Corect!</span> '+cur.e+' <button type="button" class="nx">Următorul ▸</button>';ansBox.hidden=true;fb.querySelector('.nx').addEventListener('click',next);}
+  else{tries++;if(tries<2){fb.innerHTML='<span style="color:var(--bad)">✘ Nu încă.</span> '+cur.h;}else{done++;fb.innerHTML='<span style="color:var(--bad)">✘</span> Răspunsul era <b>'+cur.a.join(' și ')+'</b>. '+cur.e+' <button type="button" class="nx">Următorul ▸</button>';ansBox.hidden=true;fb.querySelector('.nx').addEventListener('click',next);}}};
+ ansBox.querySelector('.chk').addEventListener('click',chk);ins.forEach(i=>i.addEventListener('keydown',e=>{if(e.key==='Enter')chk();}));}
+lab.querySelector('.again').addEventListener('click',()=>{score=0;done=0;next();});
+const LABELS=["Cât:", "Rest:"];
+
+function GEN(){const d=ri(2,9),c=ri(12,999),r=pick([0,0,ri(0,d-1)]),n=d*c+r; return {q:'Calculează în scris: <b>'+fmt(n)+' : '+d+'</b>. Scrie câtul și restul (0 dacă se împarte exact).',a:[c,r],h:'Împarte cifră cu cifră. Probă: cât × '+d+' + rest = '+fmt(n)+'.',e:fmt(n)+' : '+d+' = '+c+', rest '+r+'. Proba: '+c+' × '+d+' + '+r+' = '+fmt(n)+'.'};}
+
+const PRE=[[84,2],[127,5],[2472,4],[13456,5]];const RND=()=>{const d=ri(2,9);return [d*ri(20,900)+ri(0,d-1),d];};
+
+function steps(n,d){const s=String(n);let i=0,cur=0,q='',st=[],first=true;
+ while(i<s.length){cur=cur*10+ +s[i];i++;if(cur>=d)break;}
+ while(true){const c=Math.floor(cur/d),p=c*d,r=cur-p;q+=c;
+  const intro=first?'Luăm primele cifre, până când avem un număr cel puțin cât '+d+': <b>'+fmt(cur)+'</b>.':'Coborâm cifra următoare: avem <b>'+fmt(cur)+'</b>.';
+  st.push({q:q,t:intro+' '+(c===0?d+' nu se cuprinde în '+fmt(cur)+': scriem 0 la cât.':d+' se cuprinde în '+fmt(cur)+' de <b>'+c+'</b> ori. Scriem '+c+' la cât. '+c+' × '+d+' = '+fmt(p)+'. '+fmt(cur)+' − '+fmt(p)+' = <b>'+r+'</b>.'),r:r});
+  first=false;if(i<s.length){cur=r*10+ +s[i];i++;}else break;}
+ return st;}
+let SN=PRE[0][0],SD=PRE[0][1],si=0,ST=[];
+const sp=lab.querySelector('#u4p'), sl=lab.querySelector('#u4l'), sh=lab.querySelector('#u4s');
+function init(){ST=steps(SN,SD);si=0;rd();}
+function rd(){sp.innerHTML=PRE.map((p,i)=>'<button type="button" data-i="'+i+'" aria-pressed="'+(p[0]===SN&&p[1]===SD)+'">'+fmt(p[0])+' : '+p[1]+'</button>').join('')+'<button type="button" data-r="1">Alt exercițiu</button>';
+ sp.querySelectorAll('[data-i]').forEach(b=>b.addEventListener('click',()=>{SN=PRE[+b.dataset.i][0];SD=PRE[+b.dataset.i][1];init();}));
+ sp.querySelector('[data-r]').addEventListener('click',()=>{const g=RND();SN=g[0];SD=g[1];init();});
+ const last=si>=ST.length;const shown=ST.slice(0,si);const fq=ST[ST.length-1].q.replace(/^0+(?=\d)/,'');
+ sl.innerHTML='<div class="eq">'+fmt(SN)+' : '+SD+' = '+(si?ST[si-1].q.replace(/^0+(?=\d)/,''):'…')+(last?'<small> rest '+ST[ST.length-1].r+'</small>':'')+'</div><ol>'+shown.map(x=>'<li>'+x.t+'</li>').join('')+'</ol>';
+ sh.innerHTML=last?'':'<button type="button" class="nxt">Pasul următor ▸</button> <button type="button" class="all">Arată tot</button>';
+ if(!last){sh.querySelector('.nxt').addEventListener('click',()=>{si++;rd();});sh.querySelector('.all').addEventListener('click',()=>{si=ST.length;rd();});}
+ out.innerHTML=last?'<b>Gata!</b> Cât '+fq+', rest '+ST[ST.length-1].r+'. Proba: '+fq+' × '+SD+' + '+ST[ST.length-1].r+' = '+fmt(SN)+'.':'Apasă „Pasul următor” și urmărește cifră cu cifră.';}
+init();
+
+
+}
+</script>

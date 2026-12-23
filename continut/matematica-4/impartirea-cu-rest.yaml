@@ -1,0 +1,230 @@
+slug: impartirea-cu-rest
+titlu: Împărțirea cu rest. Proba împărțirii cu rest
+eticheta: Matematică · Unitatea 5 · Lecția 3 din 7
+intrebare: Ce faci cu jucăria care nu se potrivește în nicio cutie?
+intro: Afli ce este restul unei împărțiri, cum se scrie o împărțire cu rest și cum o verifici cu proba.
+durata: cam 20 de minute
+descriere: 'Împărțirea cu rest pentru clasa a IV-a: câtul și restul, regula restul mai mic decât împărțitorul, proba împărțirii cu rest d = î × c + r, exerciții rezolvate și joc.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Șapte jucării așezate în două cutii, iar una rămâne afară">
+  <g transform="translate(0,106)"><rect x="34" y="54" width="101" height="80" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="56" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="86" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="56" cy="108" r="11" fill="#ffd166"/>
+  <rect x="147" y="54" width="101" height="80" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="169" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="199" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="169" cy="108" r="11" fill="#ffd166"/>
+  <rect x="260" y="54" width="101" height="80" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="282" cy="78" r="11" fill="#ffd166"/></g>
+  </svg>
+ghiceste:
+  intrebare: 'Împărțim 17 : 5. Care sunt câtul și restul?'
+  variante: a) cât 2, rest 7 · b) cât 3, rest 5 · c) cât 3, rest 2
+  raspuns: |
+    **c)** **cât 3, rest 2**. Verifici: 5 × 3 + 2 = 17. Restul trebuie să fie mai mic decât împărțitorul 5, deci restul 7 sau 5 nu poate fi.
+laborator_start: cutii
+sectiuni:
+- id: rest
+  titlu: Rămâne ceva
+  toc: Restul
+  md: |
+    Ai **7 jucării** și le așezi egal în **2 cutii**. În fiecare cutie intră 3, iar una rămâne pe afară.
+
+    [[lab cutii]]
+
+    Scrii: **7 : 2 = 3, rest 1**. Este o **împărțire cu rest**.
+
+    :::cards
+    **cât** *Câte jucării intră în fiecare cutie: 3.*
+    **rest** *Jucăriile care nu mai ajung: 1.*
+    :::
+
+    Restul este **mereu mai mic** decât împărțitorul. Dacă ai rămas cu 2 jucării și ai 2 cutii, mai poți pune câte una în fiecare cutie: restul nu e încă gata.
+
+    [[mini]]
+- id: proba
+  titlu: Proba împărțirii
+  toc: Proba
+  md: |
+    Cum te asiguri că ai împărțit corect? Faci **proba**:
+
+    :::box Proba împărțirii cu rest
+    **deîmpărțit = împărțitor × cât + rest**, adică **d = î × c + r**, iar **r < î**.
+    :::
+
+    La 7 : 2 = 3, rest 1: **2 × 3 + 1 = 7**. Dacă dă deîmpărțitul, ai calculat bine.
+
+    Poți scrie și așa: 25 = 3 × 8 + 1, deoarece 25 : 3 = 8, rest 1.
+
+    Un șir de împărțiri la 5 are resturile 0, 1, 2, 3 sau 4. Restul 5 nu există: ar mai intra încă un 5 în cât.
+
+    [[mini]]
+- id: aplic
+  titlu: Aplic
+  toc: Aplic
+  md: |
+    :::rezolvat Exemplu rezolvat: 38 : 6
+    Împarte 38 la 6 și verifică prin probă.
+    - Caut cel mai mare număr din tabla lui 6 care nu depășește 38: 6 × 6 = 36.
+    - Câtul este 6. Restul: 38 − 36 = 2.
+    - Verific: 6 × 6 + 2 = 38. Restul 2 este mai mic decât 6.
+    - Rezultat: **38 : 6 = 6, rest 2**.
+    :::
+
+    :::randul Rândul tău: 47 : 9
+    Împarte 47 la 9. Care este restul?
+    raspuns: 2
+    indiciu: Caută în tabla lui 9 cel mai mare număr care nu depășește 47.
+    rezolvare: 9 × 5 = 45, iar 47 − 45 = **2**. Proba: 9 × 5 + 2 = 47.
+    :::
+
+    [[mini]]
+pe_scurt:
+- 'La o împărțire cu rest scrii **câtul** și **restul**: 7 : 2 = 3, rest 1.'
+- '**Restul** este mereu **mai mic decât împărțitorul**.'
+- 'Proba: **d = î × c + r**.'
+- Dacă restul este **0**, împărțirea este **exactă**.
+- Câtul este cel mai mare număr din tabla împărțitorului care **nu depășește** deîmpărțitul.
+greseli:
+- - '17 : 5 = 2, rest 7'
+  - 'Restul 7 e mai mare decât 5. Mai încape un 5: **17 : 5 = 3, rest 2**.'
+- - 'Proba: 5 × 3 = 17'
+  - 'Nu uita restul: 5 × 3 **+ 2** = 17.'
+- - 'La 29 : 4 restul poate fi 4'
+  - 'Restul este **mai mic** decât 4: 0, 1, 2 sau 3. Aici: 29 : 4 = 7, rest 1.'
+glosar:
+- - rest
+  - ce mai rămâne după împărțire, mai mic decât împărțitorul
+- - împărțire exactă
+  - împărțire cu restul 0
+- - probă
+  - calcul prin care verifici o împărțire
+- - tabla înmulțirii
+  - 'șirul produselor unui număr: 6, 12, 18, 24…'
+surse:
+- Manualul de matematică pentru clasa a IV-a (Intuitext, 2021), Unitatea 5, lecția „Împărțirea cu rest. Proba împărțirii cu rest”. Exemplele și problemele sunt scrise de noi.
+linkuri_subsol:
+- - impartirea-sumei.html
+  - 'Lecția anterioară: Împărțirea unei sume sau a unei diferențe la un număr'
+- - impartirea-o-cifra.html
+  - 'Lecția următoare: Împărțirea la un număr de o cifră'
+intrebari:
+- id: miv5c-m1
+  at: rest
+  sec: rest
+  t: mcq
+  q: '9 : 2 = 4, rest 1. Ce este numărul 1?'
+  o:
+  - câtul
+  - restul
+  - deîmpărțitul
+  - împărțitorul
+  a: 1
+  e: Ce rămâne după împărțire se numește rest.
+- id: miv5c-m2
+  at: rest
+  sec: rest
+  t: num
+  q: 'Calculează restul împărțirii 11 : 3.'
+  a: 2
+  e: 3 × 3 = 9, iar 11 − 9 = 2.
+- id: miv5c-m3
+  at: proba
+  sec: proba
+  t: tf
+  q: La o împărțire la 6, restul poate fi 6.
+  a: false
+  e: 'Restul este mai mic decât împărțitorul: poate fi 0, 1, 2, 3, 4 sau 5.'
+- id: miv5c-m4
+  at: proba
+  sec: proba
+  t: mcq
+  q: 'Care este proba pentru 7 : 2 = 3, rest 1?'
+  o:
+  - 2 × 3 + 1 = 7
+  - 2 × 3 = 7
+  - 3 × 1 + 2 = 7
+  - 2 + 3 + 1 = 7
+  a: 0
+  e: Împărțitor × cât + rest = deîmpărțit.
+- id: miv5c-m5
+  at: aplic
+  sec: aplic
+  t: num
+  q: 'Care este câtul împărțirii 29 : 4?'
+  a: 7
+  e: 4 × 7 = 28 și 29 − 28 = 1.
+- id: miv5c-1
+  at: final
+  sec: rest
+  t: mcq
+  q: 'Care este restul împărțirii 38 : 7 ?'
+  o:
+  - '5'
+  - '6'
+  - '3'
+  - '4'
+  a: 2
+  e: 7 × 5 = 35 și 38 − 35 = 3.
+- id: miv5c-2
+  at: final
+  sec: proba
+  t: tf
+  q: La orice împărțire la 5 restul poate fi 0, 1, 2, 3 sau 4.
+  a: true
+  e: Restul este mai mic decât 5.
+- id: miv5c-3
+  at: final
+  sec: proba
+  t: fill
+  q: 'Proba unei împărțiri cu rest: deîmpărțit = ___ × cât + ___.'
+  a:
+  - împărțitor
+  - rest
+  o:
+  - împărțitor
+  - rest
+  - deîmpărțit
+  e: d = î × c + r.
+- id: miv5c-4
+  at: final
+  sec: aplic
+  t: num
+  q: Rareș are 9 mingi și le așază câte 2 în fiecare cutie. Câte mingi rămân fără cutie?
+  a: 1
+  e: 9 = 2 × 4 + 1, deci rămâne 1 minge.
+- id: miv5c-5
+  at: final
+  sec: rest
+  t: match
+  q: Potrivește fiecare împărțire cu restul ei.
+  pairs:
+  - - '8 : 3'
+    - '2'
+  - - '7 : 4'
+    - '3'
+  - - '9 : 5'
+    - '4'
+  - - '11 : 6'
+    - '5'
+  e: 8 = 3 × 2 + 2; 7 = 4 × 1 + 3; 9 = 5 × 1 + 4; 11 = 6 × 1 + 5.
+- id: miv5c-6
+  at: final
+  sec: proba
+  t: mcq
+  q: 'Care egalitate arată proba împărțirii 25 : 3 = 8, rest 1?'
+  o:
+  - 25 = 3 × 8 − 1
+  - 25 = 3 × 8 + 1
+  - 25 = 3 + 8 + 1
+  - 25 = 8 × 1 + 3
+  a: 1
+  e: Împărțitor × cât + rest = 25.
+- id: miv5c-7
+  at: final
+  sec: aplic
+  t: num
+  q: Câte globulețe rămân dacă 26 de globulețe se împart egal la 6 copii?
+  a: 2
+  e: 6 × 4 = 24 și 26 − 24 = 2.
