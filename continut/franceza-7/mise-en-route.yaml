@@ -1,0 +1,89 @@
+slug: mise-en-route
+titlu: "Recapitulare : Mise en route"
+eticheta: "Limba franceză · Mise en route · Recapitulare"
+intrebare: "Poți să te prezinți, să-ți descrii casa și să conjugi verbele de bază?"
+intro: "Recapitulare pentru *Mise en route*, după rubrica *Je vérifie mes savoir-faire*: **vocabular**, **comunicare** și **gramatică** (posesive, demonstrative, verbe din toate grupele)."
+durata: cam 20 de minute
+descriere: "Recapitulare franceză, clasa a VII-a, Mise en route: prezentare, familie, casă, portret, corp, oraș, vreme, articole, posesive, demonstrative, verbe la prezent, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🎒</text><text x="290" y="150" font-size="90" text-anchor="middle">✅</text><text x="110" y="300" font-size="90" text-anchor="middle">📝</text><text x="290" y="300" font-size="90" text-anchor="middle">🇫🇷</text></svg>
+ghiceste:
+  intrebare: "Cum spui „Aceste mașini”?"
+  variante: "a) ces voitures · b) cette voitures · c) cet voitures"
+  raspuns: |
+    **a) ces voitures.** *Ces* e pentru plural.
+sectiuni:
+- id: tableau
+  titlu: "Le tableau"
+  toc: Tabelul
+  md: |
+    | Tema | Ce trebuie să știi | Lecția |
+    |---|---|---|
+    | Prezentare | *Je m'appelle…, j'ai … ans* | [Se présenter](se-presenter.html) |
+    | Familie | *oncle, tante, cousin(e)* | [La famille](presenter-famille.html) |
+    | Casă | *salon, cuisine, à côté de* | [La maison](decrire-maison.html) |
+    | Portret | *cheveux blonds, yeux verts* | [Le portrait](portrait-physique.html) |
+    | Corp | *J'ai mal au ventre* | [Le corps](corps-sante.html) |
+    | Școală și oraș | *cantine, gymnase, quartier* | [Collège et ville](college-ville.html) |
+    | Vreme | *il pleut, il neige* | [La météo](meteo.html) |
+    | Articole, adjective | *un / le, grande, belle* | [Articles](articles-adjectifs.html) |
+    | Posesive, demonstrative | *mon, ma, ce, cet* | [Possessifs](possessifs-demonstratifs.html) |
+    | Verbe | *vais, ai, suis, fais* | [Présent](present-verbes.html) |
+
+    [[lab recap]]
+
+    [[mini]]
+- id: controle
+  titlu: "Je vérifie mes savoir-faire"
+  toc: Verifică-te
+  md: |
+    Proba din manual: alegi cuvântul potrivit (vocabular), răspunzi la întrebări (comunicare) și alegi forma corectă (gramatică: *ce / cet / cette*, *mon / ma / mes*, verbe).
+
+    :::rezolvat Exemplu rezolvat: ce formă?
+    *Elle ___ un bouquet de fleurs.* (choisir, la *elle*)
+    - Grupa a II-a, la *il / elle*: *-it*.
+    - Răspuns: *Elle **choisit** un bouquet de fleurs.*
+    :::
+
+    :::randul Rândul tău: ce formă?
+    Completează: *Je ___ avec toi à l'école.* (*venir*, la *je*)
+    raspuns: viens
+    indiciu: *Venir* la *je*: ...
+    rezolvare: *Je **viens** avec toi à l'école.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**J'ai 13 ans**, **Je m'appelle…**"
+- "**mon amie**, **cet arbre**, **cette maison**, **ces voitures**."
+- "Grupa I: **-e, -es, -e, -ons, -ez, -ent**; grupa a II-a: **-is, -it, -issons**."
+- "**vais, ai, suis, fais** (je); **vont, ont, sont, font** (ils)."
+- "**J'ai mal au dos / aux dents**; **il pleut, il neige**."
+greseli:
+- ["ma amie", "***mon** amie*"]
+- ["vous faisez", "*vous **faites***"]
+- ["Je suis 13 ans", "***J'ai** 13 ans*"]
+glosar:
+- ["se présenter", "a se prezenta"]
+- ["un adjectif possessif", "un adjectiv posesiv"]
+- ["un adjectif démonstratif", "un adjectiv demonstrativ"]
+- ["le présent", "prezentul"]
+- ["un groupe", "o grupă"]
+- ["la météo", "meteo"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, „Mise en route”, Je vérifie mes savoir-faire. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["present-verbes.html", "Lecția anterioară: Je révise : le présent des verbes (trois groupes)"]
+intrebari:
+- {"id": "f0z-m1", "at": "tableau", "sec": "tableau", "t": "mcq", "q": "„___ arbre” (acest)", "o": ["Cet", "Ce", "Cette", "Ces"], "a": 0, "e": "Cet."}
+- {"id": "f0z-m2", "at": "tableau", "sec": "tableau", "t": "mcq", "q": "„Nous ___ à la plage.” (aller)", "o": ["allons", "allez", "vont", "vais"], "a": 0, "e": "Allons."}
+- {"id": "f0z-m3", "at": "controle", "sec": "controle", "t": "mcq", "q": "„Elle ___ un croissant.” (choisir)", "o": ["choisit", "choisis", "choisissons", "choisissent"], "a": 0, "e": "Choisit."}
+- {"id": "f0z-m4", "at": "controle", "sec": "controle", "t": "tf", "q": "„Je viens” e forma corectă la „je”.", "a": true, "e": "Viens."}
+- {"id": "f0z-1", "at": "final", "sec": "tableau", "t": "mcq", "q": "Cum spui „Am 13 ani”?", "o": ["J'ai 13 ans.", "Je suis 13 ans.", "Je fais 13 ans.", "Je vais 13 ans."], "a": 0, "e": "Avoir."}
+- {"id": "f0z-2", "at": "final", "sec": "tableau", "t": "mcq", "q": "„J'ai mal ___ dents.”", "o": ["aux", "au", "à la", "à l'"], "a": 0, "e": "Aux."}
+- {"id": "f0z-3", "at": "final", "sec": "tableau", "t": "mcq", "q": "„Il ___ ” (a ninge)", "o": ["neige", "fait neige", "y a neiger", "neigent"], "a": 0, "e": "Il neige."}
+- {"id": "f0z-4", "at": "final", "sec": "tableau", "t": "match", "q": "Asociază.", "pairs": [["mon", "al meu"], ["cette", "această"], ["ces", "aceste"], ["leur", "al lor"]], "e": "Cuvinte."}
+- {"id": "f0z-5", "at": "final", "sec": "tableau", "t": "tf", "q": "„Ma amie” e corect.", "a": false, "e": "Mon amie."}
+- {"id": "f0z-6", "at": "final", "sec": "controle", "t": "mcq", "q": "„Vous ___ du sport.” (faire)", "o": ["faites", "faisez", "faisons", "font"], "a": 0, "e": "Faites."}
+- {"id": "f0z-7", "at": "final", "sec": "controle", "t": "mcq", "q": "„Tes amis ___ un beau jardin.” (avoir)", "o": ["ont", "sont", "vont", "a"], "a": 0, "e": "Ont."}
+- {"id": "f0z-8", "at": "final", "sec": "controle", "t": "tf", "q": "Femininul lui „gentil” e „gentille”.", "a": true, "e": "Gentille."}

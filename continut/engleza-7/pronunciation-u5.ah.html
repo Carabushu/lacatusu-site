@@ -1,0 +1,21 @@
+<div class="lab" id="lab-pronunciation-u5">
+<h3>Laborator: Sunetul scurt /ʌ/</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: întoarce cartonașele</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div data-mod="ex"><div class="carti" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px"></div><div class="out" aria-live="polite">Atinge un cartonaș: vezi sensul și auzi cuvântul.</div></div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../engleza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-pronunciation-u5');
+const W = [["sun", "soare", "/sʌn/"], ["run", "a alerga", "/rʌn/"], ["love", "a iubi", "/lʌv/"], ["money", "bani", "/ˈmʌni/"], ["young", "tânăr", "/jʌŋ/"], ["cousin", "văr", "/ˈkʌzn/"], ["Monday", "luni", "/ˈmʌndeɪ/"], ["London", "Londra", "/ˈlʌndən/"], ["come", "a veni", "/kʌm/"], ["mother", "mamă", "/ˈmʌðər/"], ["one", "unu", "/wʌn/: sunet /ʌ/, deși se scrie o"], ["lunch", "prânz", "/lʌntʃ/"]];
+const Q0 = [{"q": "Cuvântul <i lang=\"en\">sun</i> are sunetul /ʌ/?", "o": ["Da", "Nu"], "a": 0, "e": "sun: are /ʌ/.", "spune": "sun"}, {"q": "Cuvântul <i lang=\"en\">run</i> are sunetul /ʌ/?", "o": ["Da", "Nu"], "a": 0, "e": "run: are /ʌ/.", "spune": "run"}, {"q": "Cuvântul <i lang=\"en\">love</i> are sunetul /ʌ/?", "o": ["Da", "Nu"], "a": 0, "e": "love: are /ʌ/.", "spune": "love"}, {"q": "Cuvântul <i lang=\"en\">money</i> are sunetul /ʌ/?", "o": ["Da", "Nu"], "a": 0, "e": "money: are /ʌ/.", "spune": "money"}, {"q": "Cuvântul <i lang=\"en\">young</i> are sunetul /ʌ/?", "o": ["Da", "Nu"], "a": 0, "e": "young: are /ʌ/.", "spune": "young"}, {"q": "Cuvântul <i lang=\"en\">cousin</i> are sunetul /ʌ/?", "o": ["Da", "Nu"], "a": 0, "e": "cousin: are /ʌ/.", "spune": "cousin"}, {"q": "Cuvântul <i lang=\"en\">Monday</i> are sunetul /ʌ/?", "o": ["Da", "Nu"], "a": 0, "e": "Monday: are /ʌ/.", "spune": "Monday"}, {"q": "Cuvântul <i lang=\"en\">London</i> are sunetul /ʌ/?", "o": ["Da", "Nu"], "a": 0, "e": "London: are /ʌ/.", "spune": "London"}, {"q": "Cuvântul <i lang=\"en\">come</i> are sunetul /ʌ/?", "o": ["Da", "Nu"], "a": 0, "e": "come: are /ʌ/.", "spune": "come"}, {"q": "Cuvântul <i lang=\"en\">one</i> are sunetul /ʌ/?", "o": ["Da", "Nu"], "a": 0, "e": "one: are /ʌ/.", "spune": "one"}, {"q": "Cuvântul <i lang=\"en\">dog</i> are sunetul /ʌ/?", "o": ["Da", "Nu"], "a": 1, "e": "dog: nu are /ʌ/.", "spune": "dog"}, {"q": "Cuvântul <i lang=\"en\">hot</i> are sunetul /ʌ/?", "o": ["Da", "Nu"], "a": 1, "e": "hot: nu are /ʌ/.", "spune": "hot"}, {"q": "Cuvântul <i lang=\"en\">book</i> are sunetul /ʌ/?", "o": ["Da", "Nu"], "a": 1, "e": "book: nu are /ʌ/.", "spune": "book"}, {"q": "Cuvântul <i lang=\"en\">bed</i> are sunetul /ʌ/?", "o": ["Da", "Nu"], "a": 1, "e": "bed: nu are /ʌ/.", "spune": "bed"}, {"q": "Cuvântul <i lang=\"en\">cat</i> are sunetul /ʌ/?", "o": ["Da", "Nu"], "a": 1, "e": "cat: nu are /ʌ/.", "spune": "cat"}, {"q": "Cuvântul <i lang=\"en\">stop</i> are sunetul /ʌ/?", "o": ["Da", "Nu"], "a": 1, "e": "stop: nu are /ʌ/.", "spune": "stop"}];
+const carti = lab.querySelector('.carti'), out = lab.querySelector('.out');
+carti.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false" style="min-height:56px" lang="en">${EN.esc(w[0])}</button>`).join('');
+carti.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k], intors = b.getAttribute('aria-pressed') !== 'true';
+  b.setAttribute('aria-pressed', intors); b.textContent = intors ? w[1] : w[0]; if (intors) b.removeAttribute('lang'); else b.setAttribute('lang', 'en');
+  EN.spune(w[0]); out.innerHTML = `<i>${EN.esc(w[0])}</i> = <b>${EN.esc(w[1])}</b>${w[2] ? '. ' + w[2] : ''}`; });
+const Q = Q0.map(q => { const o = EN.amesteca(q.o.map((t, i) => [t, i === q.a])); return {q: q.q, o: o.map(x => x[0]), a: o.findIndex(x => x[1]), e: q.e, spune: q.spune}; });
+EN.moduri(lab, {joc: () => EN.provocare(lab.querySelector('.joc'), Q, {n: Math.min(10, Q.length)})});
+}
+</script>

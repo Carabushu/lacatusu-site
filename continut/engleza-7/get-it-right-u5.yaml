@@ -1,0 +1,90 @@
+slug: get-it-right-u5
+titlu: "Get it right: any în întrebări și negații"
+eticheta: "Limba engleză · Unitatea 5 · Get it right"
+intrebare: "Ce greșeală fac des elevii la any în întrebări și negații?"
+intro: "**Get it right!**: în **întrebări** și **negații** folosim **any**, nu rămânem fără el: *Do you have any questions?*, *There aren’t any discos*. În propozițiile afirmative folosim *some* sau nimic. Atinge propozițiile corecte ca să le auzi."
+durata: cam 20 de minute
+descriere: "Greșeli frecvente cu any în engleză, clasa a VII-a: any în întrebări și negații, some în propoziții afirmative, fără articol, exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o bifă și o cruce"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M90 210l45 45 80-110" fill="none" stroke="#2a7d3a" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><path d="M250 150l60 60M310 150l-60 60" stroke="#b4230a" stroke-width="22" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Care e corectă?"
+  variante: "a) Do you have questions? · b) Do you have any questions?"
+  raspuns: |
+    **b)** În întrebări folosim *any* înaintea substantivului.
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    :::cards
+    ***Do you have any questions?*** = **întrebare** → **any**.
+    ***There aren’t any discos here.*** = **negație** → **any**.
+    ***I have some friends in London.*** = **afirmativ** → **some**.
+    ***I like dogs.*** = vorbim **în general**: nu pui nimic înainte de plural.
+    :::
+
+    Regula scurtă: *any* în întrebări și negații, *some* în afirmații (cu excepția ofertelor: *Would you like some tea?*).
+
+    [[lab any-gir]]
+
+    [[mini]]
+- id: exercitii
+  titlu: "Exerciții"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: any sau some?
+    Completează: *There are ___ books on the table.*
+    - Propoziția e **afirmativă**.
+    - Cu substantiv plural la afirmativ folosim **some**.
+    - Răspuns: ***some***.
+    :::
+
+    :::randul Rândul tău: any sau some?
+    Completează: *She didn’t take ___ photos.*
+    raspuns: any
+    indiciu: Propoziția e negativă (*didn’t*).
+    rezolvare: ***any***: negație → *any*.
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    :::test
+    La test alegi între *any* și *some* (sau nimic). Uită-te la tipul propoziției: întrebare / negație → *any*; afirmație → *some*.
+    ---
+    *Any* poate apărea și în afirmații cu sens de „oricare”: *Take any book you like.* Aici ne ținem de regula întrebare / negație.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "În **întrebări** folosim **any**: *Do you have any questions?*"
+- "În **negații** folosim **any**: *There aren’t any discos.*"
+- "În **afirmații** folosim **some**: *I have some friends.*"
+- "În general, la plural, nu pui nimic: *I like dogs.*"
+greseli:
+- ["Do you have questions?", "Do you have **any** questions?"]
+- ["I haven’t got money.", "I haven’t got **any** money."]
+glosar:
+- ["any", "niște, deloc (întrebări și negații)"]
+- ["some", "niște (afirmații)"]
+- ["întrebare", "propoziție care cere un răspuns"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 5 (rubrica Get it right). Exemplele sunt scrise de noi. Transcrierile fonetice urmează Cambridge Dictionary și Oxford Learner's Dictionaries."
+intrebari:
+- {"id": "eq5-m1", "at": "regula", "sec": "regula", "t": "mcq", "q": "„Do you have ___ brothers?”", "o": ["any", "some", "a", "an"], "a": 0, "e": "Întrebare."}
+- {"id": "eq5-m2", "at": "regula", "sec": "regula", "t": "mcq", "q": "„I haven’t got ___ money.”", "o": ["any", "some", "a", "an"], "a": 0, "e": "Negație."}
+- {"id": "eq5-m3", "at": "exercitii", "sec": "exercitii", "t": "mcq", "q": "„There are ___ apples in the bag.”", "o": ["some", "any", "a", "an"], "a": 0, "e": "Afirmativ."}
+- {"id": "eq5-m4", "at": "exercitii", "sec": "exercitii", "t": "mcq", "q": "„Is there ___ milk in the fridge?”", "o": ["any", "some", "a", "many"], "a": 0, "e": "Întrebare."}
+- {"id": "eq5-m5", "at": "test", "sec": "test", "t": "tf", "q": "În negații folosim some.", "a": false, "e": "Folosim any."}
+- {"id": "eq5-m6", "at": "test", "sec": "test", "t": "tf", "q": "„I like dogs.” nu are articol.", "a": true, "e": "În general, plural."}
+- {"id": "eq5-1", "at": "final", "sec": "regula", "t": "mcq", "q": "„She didn’t take ___ notice of it.”", "o": ["any", "some", "a", "the"], "a": 0, "e": "Negație."}
+- {"id": "eq5-2", "at": "final", "sec": "regula", "t": "match", "q": "Potrivește.", "pairs": [["întrebare", "any"], ["negație", "any"], ["afirmație", "some"], ["în general (plural)", "fără articol"]], "e": "Reguli."}
+- {"id": "eq5-3", "at": "final", "sec": "regula", "t": "tf", "q": "„Do you have questions?” e corectă.", "a": false, "e": "Do you have any questions?"}
+- {"id": "eq5-4", "at": "final", "sec": "exercitii", "t": "mcq", "q": "„I don’t have ___ homework today.”", "o": ["any", "some", "a", "an"], "a": 0, "e": "Negație."}
+- {"id": "eq5-5", "at": "final", "sec": "exercitii", "t": "mcq", "q": "„We need ___ time to finish.”", "o": ["some", "any", "a", "an"], "a": 0, "e": "Afirmativ."}
+- {"id": "eq5-6", "at": "final", "sec": "test", "t": "mcq", "q": "Care e corectă?", "o": ["There aren’t any discos.", "There aren’t discos.", "There aren’t some discos.", "There not any discos."], "a": 0, "e": "Any."}
+- {"id": "eq5-7", "at": "final", "sec": "test", "t": "mcq", "q": "„Would you like ___ tea?” (ofertă)", "o": ["some", "any", "a", "an"], "a": 0, "e": "În oferte folosim some."}
+- {"id": "eq5-8", "at": "final", "sec": "exercitii", "t": "tf", "q": "În întrebări folosim de obicei any.", "a": true, "e": "Da."}

@@ -1,0 +1,96 @@
+slug: possessifs-demonstratifs
+titlu: "Je révise : adjectifs possessifs et démonstratifs"
+eticheta: "Limba franceză · Mise en route · Lecția 9 din 11"
+intrebare: "Cum spui „al meu / al tău” și „acest / această” în franceză?"
+intro: "*Je révise la grammaire*: **adjectivele posesive** (*mon, ma, mes, ton, ta, tes, son, sa, ses, notre, votre, leur*) și **adjectivele demonstrative** (*ce, cet, cette, ces*)."
+durata: cam 20 de minute
+descriere: "Adjectivele posesive și demonstrative în franceză, clasa a VII-a, recapitulare: mon, ma, mes, notre, leur, ce, cet, cette, ces, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">👉</text><text x="290" y="150" font-size="90" text-anchor="middle">🙋</text><text x="110" y="300" font-size="90" text-anchor="middle">📦</text><text x="290" y="300" font-size="90" text-anchor="middle">🔍</text></svg>
+ghiceste:
+  intrebare: "Care e corect: „mon amie” sau „ma amie”?"
+  variante: "a) mon amie · b) ma amie · c) mes amie"
+  raspuns: |
+    **a) mon amie.** Înaintea unei vocale, la feminin singular se folosește *mon / ton / son*.
+sectiuni:
+- id: possessifs
+  titlu: "Les adjectifs possessifs"
+  toc: Posesivele
+  md: |
+    | | masc. sg. | fem. sg. | plural |
+    |---|---|---|---|
+    | **je** | **mon** vélo | **ma** voiture | **mes** livres |
+    | **tu** | **ton** | **ta** | **tes** |
+    | **il / elle** | **son** | **sa** | **ses** |
+    | **nous** | **notre** | **notre** | **nos** |
+    | **vous** | **votre** | **votre** | **vos** |
+    | **ils / elles** | **leur** | **leur** | **leurs** |
+
+    *Elle prend **ses** rollers et va au parc avec **ses** copines. Où travaillent **vos** parents ? **Leur** maison est au bout de la rue.*
+
+    **Capcană:** posesivul se acordă cu lucrul **posedat**, nu cu posesorul: *son frère* (fratele lui / ei).
+
+    [[lab possessifs]]
+
+    [[mini]]
+- id: demonstratifs
+  titlu: "Les adjectifs démonstratifs"
+  toc: Demonstrativele
+  md: |
+    | | |
+    |---|---|
+    | **ce** + masculin (consoană) | **ce** livre |
+    | **cet** + masculin (vocală / h mut) | **cet** arbre, **cet** album |
+    | **cette** + feminin | **cette** maison |
+    | **ces** + plural | **ces** voitures |
+
+    :::rezolvat Exemplu rezolvat: ce sau cet?
+    *___ album est neuf.*
+    - *Album* e masculin și începe cu vocală.
+    - Forma: *cet*.
+    - Răspuns: ***Cet** album est neuf.*
+    :::
+
+    :::randul Rândul tău: ce, cet, cette sau ces?
+    Completează: *___ école est grande.*
+    raspuns: Cette / cette
+    indiciu: *École* e feminin.
+    rezolvare: ***Cette** école est grande.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**mon / ma / mes**, **ton / ta / tes**, **son / sa / ses**."
+- "**notre / nos**, **votre / vos**, **leur / leurs**."
+- "Înaintea vocalei, feminin: **mon amie**."
+- "**ce, cet, cette, ces**."
+- "Posesivul se acordă cu lucrul **posedat**."
+greseli:
+- ["ma amie", "***mon** amie*"]
+- ["ce arbre", "***cet** arbre*"]
+- ["leur maisons", "***leurs** maisons*"]
+glosar:
+- ["mon / ma / mes", "al meu / a mea / ai mei"]
+- ["son / sa / ses", "al lui, al ei"]
+- ["notre / nos", "al nostru"]
+- ["leur / leurs", "al lor"]
+- ["ce / cet / cette", "acest / această"]
+- ["ces", "acești / aceste"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, „Mise en route”, Je révise la grammaire : Adjectifs possessifs et démonstratifs. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["articles-adjectifs.html", "Lecția anterioară: Je révise : les articles et l'adjectif qualificatif"]
+- ["present-verbes.html", "Lecția următoare: Je révise : le présent des verbes (trois groupes)"]
+intrebari:
+- {"id": "f0i-m1", "at": "possessifs", "sec": "possessifs", "t": "mcq", "q": "„___ nouveau vélo” (al meu)", "o": ["Mon", "Ma", "Mes", "Ta"], "a": 0, "e": "Mon."}
+- {"id": "f0i-m2", "at": "possessifs", "sec": "possessifs", "t": "mcq", "q": "„___ parents” (ai voștri)", "o": ["Vos", "Votre", "Vot", "Leurs"], "a": 0, "e": "Vos."}
+- {"id": "f0i-m3", "at": "demonstratifs", "sec": "demonstratifs", "t": "mcq", "q": "„___ arbre”", "o": ["Cet", "Ce", "Cette", "Ces"], "a": 0, "e": "Cet."}
+- {"id": "f0i-m4", "at": "demonstratifs", "sec": "demonstratifs", "t": "tf", "q": "„Ces” se folosește la plural.", "a": true, "e": "Ces."}
+- {"id": "f0i-1", "at": "final", "sec": "possessifs", "t": "mcq", "q": "„Tu me présentes ___ amie ?”", "o": ["ton", "ta", "tes", "te"], "a": 0, "e": "Ton amie."}
+- {"id": "f0i-2", "at": "final", "sec": "possessifs", "t": "mcq", "q": "„Ils invitent ___ copains.” (al lor)", "o": ["leurs", "leur", "ses", "leurs copains"], "a": 0, "e": "Leurs."}
+- {"id": "f0i-3", "at": "final", "sec": "possessifs", "t": "match", "q": "Asociază.", "pairs": [["mon", "al meu (m.)"], ["ma", "a mea (f.)"], ["mes", "ai mei / ale mele"], ["notre", "al nostru / a noastră"]], "e": "Posesive."}
+- {"id": "f0i-4", "at": "final", "sec": "possessifs", "t": "tf", "q": "Se spune „ma amie”.", "a": false, "e": "Mon amie."}
+- {"id": "f0i-5", "at": "final", "sec": "demonstratifs", "t": "mcq", "q": "„___ maison” (această)", "o": ["Cette", "Ce", "Cet", "Ces"], "a": 0, "e": "Cette."}
+- {"id": "f0i-6", "at": "final", "sec": "demonstratifs", "t": "mcq", "q": "„___ collège” (acest)", "o": ["Ce", "Cet", "Cette", "Ces"], "a": 0, "e": "Ce."}
+- {"id": "f0i-7", "at": "final", "sec": "demonstratifs", "t": "mcq", "q": "„___ voisins” (acești)", "o": ["Ces", "Ce", "Cet", "Cette"], "a": 0, "e": "Ces."}
+- {"id": "f0i-8", "at": "final", "sec": "demonstratifs", "t": "tf", "q": "„Cet” se folosește înaintea unei vocale (la masculin).", "a": true, "e": "Cet."}

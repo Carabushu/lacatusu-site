@@ -1,0 +1,21 @@
+<div class="lab" id="lab-get-it-right-u4">
+<h3>Laborator: for sau since</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: întoarce cartonașele</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div data-mod="ex"><div class="carti" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px"></div><div class="out" aria-live="polite">Atinge un cartonaș: vezi propoziția corectă și de ce.</div></div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../engleza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-get-it-right-u4');
+const W = [["I have known her for three months.", "O cunosc de trei luni.", "for + durată: present perfect"], ["She has played the guitar since 2020.", "Cântă la chitară din 2020.", "since + moment de start"], ["How long have you lived here?", "De cât timp locuiești aici?", "How long + present perfect"], ["They have been friends since they were ten.", "Sunt prieteni de când aveau zece ani.", "since + propoziție în trecut"]];
+const Q0 = [{"q": "„I ___ Ana for two years.”", "o": ["have known", "know", "am knowing", "knew"], "a": 0, "e": "For.", "spune": "„I have known Ana for two years.”"}, {"q": "„She ___ here since March.”", "o": ["has lived", "lives", "is living", "lived"], "a": 0, "e": "Since.", "spune": "„She has lived here since March.”"}, {"q": "„___ long have you lived here?”", "o": ["How", "What", "When", "Which"], "a": 0, "e": "How long.", "spune": "„How long have you lived here?”"}, {"q": "„I have waited ___ an hour.”", "o": ["for", "since", "ago", "from"], "a": 0, "e": "Durată.", "spune": "„I have waited for an hour.”"}, {"q": "„She has worked here ___ 2019.”", "o": ["since", "for", "ago", "in"], "a": 0, "e": "Moment.", "spune": "„She has worked here since 2019.”"}, {"q": "„We ___ friends since we were ten.”", "o": ["have been", "are", "were", "be"], "a": 0, "e": "Present perfect.", "spune": "„We have been friends since we were ten.”"}];
+const carti = lab.querySelector('.carti'), out = lab.querySelector('.out');
+carti.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false" style="min-height:56px" lang="en">${EN.esc(w[0])}</button>`).join('');
+carti.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k], intors = b.getAttribute('aria-pressed') !== 'true';
+  b.setAttribute('aria-pressed', intors); b.textContent = intors ? w[1] : w[0]; if (intors) b.removeAttribute('lang'); else b.setAttribute('lang', 'en');
+  EN.spune(w[0]); out.innerHTML = `<i>${EN.esc(w[0])}</i> = <b>${EN.esc(w[1])}</b>${w[2] ? '. ' + w[2] : ''}`; });
+const Q = Q0.map(q => { const o = EN.amesteca(q.o.map((t, i) => [t, i === q.a])); return {q: q.q, o: o.map(x => x[0]), a: o.findIndex(x => x[1]), e: q.e, spune: q.spune}; });
+EN.moduri(lab, {joc: () => EN.provocare(lab.querySelector('.joc'), Q, {n: Math.min(10, Q.length)})});
+}
+</script>

@@ -1,0 +1,92 @@
+slug: corps-sante
+titlu: "Je révise : le corps humain et la santé"
+eticheta: "Limba franceză · Mise en route · Lecția 5 din 11"
+intrebare: "Cum numești părțile corpului și cum spui doctorului ce te doare?"
+intro: "*Je révise le vocabulaire*: **corpul uman și sănătatea**: părțile corpului, *J'ai mal à…*, febra, răceala și vizita la medic."
+durata: cam 20 de minute
+descriere: "Corpul uman și sănătatea în franceză, clasa a VII-a, recapitulare: la tête, le cou, le ventre, j'ai mal à, j'ai de la fièvre, enrhumé, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🧍</text><text x="290" y="150" font-size="90" text-anchor="middle">🤒</text><text x="110" y="300" font-size="90" text-anchor="middle">👃</text><text x="290" y="300" font-size="90" text-anchor="middle">🦶</text></svg>
+ghiceste:
+  intrebare: "Cum spui „Mă doare burta”?"
+  variante: "a) J'ai mal au ventre. · b) Je mal le ventre. · c) Je suis mal ventre."
+  raspuns: |
+    **a) J'ai mal au ventre.** Durerea: *avoir mal à + articol contractat* (*au, à la, aux*).
+sectiuni:
+- id: corps
+  titlu: "Les parties du corps"
+  toc: Părțile corpului
+  md: |
+    | Franceză | Română |
+    |---|---|
+    | **la tête, le cou, l'épaule** | capul, gâtul, umărul |
+    | **le bras, la main, le doigt** | brațul, mâna, degetul |
+    | **le ventre, le dos, la poitrine** | burta, spatele, pieptul |
+    | **la jambe, le pied** | piciorul (de la șold), laba piciorului |
+    | **l'œil (les yeux), l'oreille, le nez, la bouche** | ochiul, urechea, nasul, gura |
+    | **la langue, la gorge, la joue** | limba, gâtlejul, obrazul |
+
+    *Simțurile:* *On sent les odeurs avec **le nez**. On entend avec **les oreilles**. On voit avec **les yeux**.*
+
+    [[lab corps]]
+
+    [[mini]]
+- id: maladie
+  titlu: "J'ai mal…"
+  toc: Mă doare…
+  md: |
+    **Durerea:** *J'ai mal à la tête. J'ai mal au ventre. J'ai mal aux dents. J'ai mal à la gorge. J'ai mal aux pieds.*
+
+    **La medic:** *Je suis enrhumé(e). J'ai de la fièvre. Je tousse. — Le médecin dit : « Tirez la langue ! »*
+
+    **Politețea:** nu arăți cu degetul spre oameni (*Il est impoli de montrer les gens du doigt*).
+
+    :::rezolvat Exemplu rezolvat: ce articol?
+    *J'ai mal ___ dos.* (spatele, masculin)
+    - *à + le = au*.
+    - Răspuns: *J'ai mal **au** dos.*
+    :::
+
+    :::randul Rândul tău: ce articol?
+    Completează: *J'ai mal ___ dents.* (pluralul)
+    raspuns: aux
+    indiciu: *à + les*.
+    rezolvare: *J'ai mal **aux** dents.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Corp: **tête, cou, épaule, bras, main, doigt, ventre, dos, jambe, pied**."
+- "Simțuri: **nez (miros), yeux (văz), oreilles (auz), langue (gust)**."
+- "Durere: **J'ai mal à la tête / au ventre / aux dents**."
+- "Boală: **enrhumé, la fièvre, tousser**."
+- "**à + le = au**, **à + les = aux**."
+greseli:
+- ["J'ai mal à le dos", "*J'ai mal **au** dos*"]
+- ["Je mal à la tête", "***J'ai** mal à la tête*"]
+- ["avoir mal les pieds", "*avoir mal **aux** pieds*"]
+glosar:
+- ["le cou", "gâtul"]
+- ["le ventre", "burta"]
+- ["le dos", "spatele"]
+- ["la gorge", "gâtlejul"]
+- ["la fièvre", "febra"]
+- ["enrhumé", "răcit"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, „Mise en route”, Je révise le vocabulaire : Le corps humain et la santé. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["portrait-physique.html", "Lecția anterioară: Je révise : le portrait physique"]
+- ["college-ville.html", "Lecția următoare: Je révise : les lieux du collège et la ville"]
+intrebari:
+- {"id": "f0e-m1", "at": "corps", "sec": "corps", "t": "mcq", "q": "Cu ce simți mirosurile?", "o": ["avec le nez", "avec les yeux", "avec la main", "avec le pied"], "a": 0, "e": "Nez."}
+- {"id": "f0e-m2", "at": "corps", "sec": "corps", "t": "mcq", "q": "„Le dos” este:", "o": ["spatele", "burta", "gâtul", "mâna"], "a": 0, "e": "Dos."}
+- {"id": "f0e-m3", "at": "maladie", "sec": "maladie", "t": "mcq", "q": "„J'ai de la fièvre” înseamnă:", "o": ["am febră", "am foame", "am sete", "am frig"], "a": 0, "e": "Fièvre."}
+- {"id": "f0e-m4", "at": "maladie", "sec": "maladie", "t": "tf", "q": "„J'ai mal aux pieds” e corect.", "a": true, "e": "Aux."}
+- {"id": "f0e-1", "at": "final", "sec": "corps", "t": "mcq", "q": "„Le cou” este:", "o": ["gâtul", "capul", "umărul", "obrazul"], "a": 0, "e": "Cou."}
+- {"id": "f0e-2", "at": "final", "sec": "corps", "t": "mcq", "q": "Cu ce auzi?", "o": ["avec les oreilles", "avec la bouche", "avec le nez", "avec le bras"], "a": 0, "e": "Oreilles."}
+- {"id": "f0e-3", "at": "final", "sec": "corps", "t": "match", "q": "Asociază.", "pairs": [["la tête", "capul"], ["le bras", "brațul"], ["la jambe", "piciorul"], ["le doigt", "degetul"]], "e": "Corp."}
+- {"id": "f0e-4", "at": "final", "sec": "corps", "t": "tf", "q": "„Le ventre” este spatele.", "a": false, "e": "Burta."}
+- {"id": "f0e-5", "at": "final", "sec": "maladie", "t": "mcq", "q": "Cum spui „Mă doare gâtlejul”?", "o": ["J'ai mal à la gorge.", "J'ai mal au gorge.", "J'ai mal aux gorge.", "Je mal gorge."], "a": 0, "e": "À la."}
+- {"id": "f0e-6", "at": "final", "sec": "maladie", "t": "mcq", "q": "„Enrhumé” înseamnă:", "o": ["răcit", "obosit", "vesel", "flămând"], "a": 0, "e": "Enrhumé."}
+- {"id": "f0e-7", "at": "final", "sec": "maladie", "t": "mcq", "q": "Ce spune medicul?", "o": ["Tirez la langue !", "Fermez la lumière !", "Mangez le livre !", "Chantez fort !"], "a": 0, "e": "Langue."}
+- {"id": "f0e-8", "at": "final", "sec": "maladie", "t": "tf", "q": "Cu „mal” se folosește verbul „avoir”.", "a": true, "e": "J'ai mal."}

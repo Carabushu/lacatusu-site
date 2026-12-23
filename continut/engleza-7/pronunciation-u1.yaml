@@ -1,0 +1,96 @@
+slug: pronunciation-u1
+titlu: "Pronunciation: sunetele /ʊ/ și /uː/"
+eticheta: "Limba engleză · Unitatea 1 · Pronunție"
+intrebare: "De ce „book” și „moon” au același „oo”, dar se pronunță diferit?"
+intro: "**Pronunciation**: sunetul scurt **/ʊ/** (*book, look, good*) și sunetul lung **/uː/** (*moon, boots, school*). Atinge cuvintele în italic ca să le auzi și compară-le."
+durata: cam 20 de minute
+descriere: "Pronunția sunetelor /ʊ/ și /uː/ în engleză, clasa a VII-a: book, look, good față de moon, boots, school; perechi de cuvinte și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un balon de vorbire"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M90 130h220a30 30 0 0 1 30 30v80a30 30 0 0 1-30 30H220l-50 50v-50H90a30 30 0 0 1-30-30v-80a30 30 0 0 1 30-30z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M110 200h30M160 180v40M200 165v70M240 180v40M280 200h20" stroke="#b4530a" stroke-width="14" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Care dintre cuvinte are sunetul LUNG /uː/?"
+  variante: "a) book · b) moon · c) foot"
+  raspuns: |
+    **b)** *moon* se pronunță /muːn/ cu sunet lung. *Book* și *foot* au sunetul scurt /ʊ/.
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    :::cards
+    ***book, look, good, foot, cook*** = sunet **scurt** /ʊ/ (buzele puțin rotunjite, repede).
+    ***moon, boots, school, food, room*** = sunet **lung** /uː/ (buzele rotunjite, sunetul se prelungește).
+    ***blue, true, new*** = tot /uː/, deși nu se scriu cu *oo*.
+    ***could, would, should*** = sunet **scurt** /ʊ/, deși se scriu cu *ou*.
+    :::
+
+    Ortografia nu te ajută: *oo* poate fi și scurt (*book*), și lung (*moon*). Învață cuvintele **în perechi**. Câteva perechi care diferă doar prin acest sunet: *full* /fʊl/ și *fool* /fuːl/, *pull* /pʊl/ și *pool* /puːl/. Durata contează: sunetul /uː/ ține aproximativ cât două bătăi, /ʊ/ doar una.
+
+    [[lab sunete]]
+
+    [[mini]]
+- id: exercitii
+  titlu: "Exerciții"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: scurt sau lung?
+    În lista *foot, school, wood, blue*, câte cuvinte au sunetul **scurt** /ʊ/?
+    - *foot* /fʊt/ → scurt.
+    - *school* /skuːl/ → lung.
+    - *wood* /wʊd/ → scurt (*oo* scurt, ca în *good*).
+    - *blue* /bluː/ → lung.
+    - Răspuns: **2** cuvinte (*foot, wood*).
+    :::
+
+    :::randul Rândul tău: numără
+    În lista *boots, cook, room, good, soon, full*, câte cuvinte au sunetul **scurt** /ʊ/?
+    raspuns: 3
+    indiciu: Sunt scurte *cook*, *good* și încă un cuvânt: ce înseamnă *full*, plin sau o prostie (*fool*)?
+    rezolvare: Scurte: ***cook, good, full***. Lungi: *boots, room, soon*. Deci **3**.
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    :::test
+    La test auzi sau citești cuvinte și hotărăști care au **sunetul scurt /ʊ/** și care **sunetul lung /uː/**; uneori îți cer să le grupezi.
+    ---
+    Regula e mai nesigură decât pare: la unele cuvinte vorbitorii pronunță diferit (*roof*, *room*, *food* au variante). Pentru test, ține-te de pronunția din dicționar.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**/ʊ/** e **scurt**: *book, look, good, foot, cook*."
+- "**/uː/** e **lung**: *moon, boots, school, food, room*."
+- "**oo** poate fi și **scurt**, și **lung**: învață cuvintele pe perechi."
+- "*could, would, should* au sunetul **scurt** /ʊ/."
+- "*blue, true, new* au sunetul **lung** /uː/."
+greseli:
+- ["Pronunți *book* ca *boot*.", "*Book* are sunetul **scurt** /bʊk/."]
+- ["Pronunți *food* scurt, ca *foot*.", "*Food* are sunetul **lung** /fuːd/."]
+glosar:
+- ["book", "carte, pronunțat /bʊk/"]
+- ["moon", "lună, pronunțat /muːn/"]
+- ["foot", "picior"]
+- ["boots", "cizme"]
+- ["school", "școală"]
+- ["look", "a se uita"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 1 (rubrica Pronunciation). Exemplele sunt scrise de noi. Transcrierile fonetice urmează Cambridge Dictionary și Oxford Learner's Dictionaries."
+intrebari:
+- {"id": "ep1-m1", "at": "regula", "sec": "regula", "t": "mcq", "q": "„moon” are sunetul…", "o": ["lung /uː/", "scurt /ʊ/", "/ʌ/", "/e/"], "a": 0, "e": "Moon /muːn/."}
+- {"id": "ep1-m2", "at": "regula", "sec": "regula", "t": "mcq", "q": "Care are sunetul scurt /ʊ/?", "o": ["book", "boots", "school", "food"], "a": 0, "e": "Book /bʊk/."}
+- {"id": "ep1-m3", "at": "exercitii", "sec": "exercitii", "t": "mcq", "q": "Care cuvânt NU are sunetul scurt?", "o": ["good", "foot", "look", "moon"], "a": 3, "e": "Moon are sunetul lung."}
+- {"id": "ep1-m4", "at": "exercitii", "sec": "exercitii", "t": "mcq", "q": "„could” se pronunță cu…", "o": ["/ʊ/ scurt", "/uː/ lung", "/aʊ/", "/oʊ/"], "a": 0, "e": "Could /kʊd/."}
+- {"id": "ep1-m5", "at": "test", "sec": "test", "t": "tf", "q": "Doar cuvintele cu „oo” pot avea sunetul /uː/.", "a": false, "e": "Și blue, true, new au /uː/."}
+- {"id": "ep1-m6", "at": "test", "sec": "test", "t": "mcq", "q": "Perechea „full – fool” diferă prin…", "o": ["durata sunetului", "accent", "litera f", "nimic"], "a": 0, "e": "Scurt /ʊ/ față de lung /uː/."}
+- {"id": "ep1-1", "at": "final", "sec": "regula", "t": "mcq", "q": "Sunetul din „good” este…", "o": ["scurt /ʊ/", "lung /uː/", "/ɑː/", "/ɪ/"], "a": 0, "e": "Good /ɡʊd/."}
+- {"id": "ep1-2", "at": "final", "sec": "regula", "t": "match", "q": "Potrivește cuvântul cu sunetul.", "pairs": [["book", "scurt /ʊ/"], ["moon", "lung /uː/"], ["blue", "lung /uː/ (ue)"], ["foot", "scurt /ʊ/ (picior)"]], "e": "Cele două grupe."}
+- {"id": "ep1-3", "at": "final", "sec": "regula", "t": "tf", "q": "„boots” are sunetul lung /uː/.", "a": true, "e": "Boots /buːts/."}
+- {"id": "ep1-4", "at": "final", "sec": "exercitii", "t": "mcq", "q": "Care cuvânt are sunetul lung?", "o": ["food", "look", "cook", "good"], "a": 0, "e": "Food /fuːd/."}
+- {"id": "ep1-5", "at": "final", "sec": "exercitii", "t": "tf", "q": "„could” are sunetul lung /uː/.", "a": false, "e": "Could /kʊd/: scurt."}
+- {"id": "ep1-6", "at": "final", "sec": "test", "t": "mcq", "q": "Care pereche diferă doar prin /ʊ/ – /uː/?", "o": ["full – fool", "book – back", "cat – cut", "bed – bad"], "a": 0, "e": "Full /fʊl/, fool /fuːl/."}
+- {"id": "ep1-7", "at": "final", "sec": "test", "t": "mcq", "q": "Cum recunoști sunetul unui cuvânt cu „oo”?", "o": ["din dicționar, învățând perechi", "mereu lung", "mereu scurt", "după prima literă"], "a": 0, "e": "Ortografia nu hotărăște."}
+- {"id": "ep1-8", "at": "final", "sec": "exercitii", "t": "mcq", "q": "„school” se pronunță…", "o": ["/skuːl/", "/skʊl/", "/skɒl/", "/skɔːl/"], "a": 0, "e": "Lung /uː/."}

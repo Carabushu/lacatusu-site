@@ -1,0 +1,92 @@
+slug: pronunciation-u2
+titlu: "Pronunciation: was și were (forme slabe și puternice)"
+eticheta: "Limba engleză · Unitatea 2 · Pronunție"
+intrebare: "De ce „was” nu sună mereu la fel?"
+intro: "**Pronunciation**: *was* și *were* au o formă **slabă** (*was* /wəz/, *were* /wə/) în mijlocul propoziției și una **puternică** (*was* /wɒz/, *were* /wɜː/) când sunt accentuate, de exemplu în răspunsuri scurte. Atinge propozițiile ca să le auzi."
+durata: cam 20 de minute
+descriere: "Pronunția lui was și were în engleză, clasa a VII-a: forma slabă /wəz/, /wə/ și forma puternică /wɒz/, /wɜː/, răspunsuri scurte și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un balon de vorbire"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M90 130h220a30 30 0 0 1 30 30v80a30 30 0 0 1-30 30H220l-50 50v-50H90a30 30 0 0 1-30-30v-80a30 30 0 0 1 30-30z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M110 200h30M160 180v40M200 165v70M240 180v40M280 200h20" stroke="#b4530a" stroke-width="14" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "În „Yes, she was.” cuvântul „was” se pronunță…"
+  variante: "a) slab, /wəz/ · b) puternic, /wɒz/ · c) nu se aude"
+  raspuns: |
+    **b)** La sfârșitul răspunsului scurt *was* e accentuat: /wɒz/.
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    :::cards
+    ***She was shopping.*** = *was* e **slab**, /wəz/ (sunet scurt /ə/).
+    ***They were learning to surf.*** = *were* e **slab**, /wə/.
+    ***Yes, she was.*** = *was* e **puternic**, /wɒz/ (la final, în răspuns scurt).
+    ***Yes, they were.*** = *were* e **puternic**, /wɜː/.
+    ***wasn’t, weren’t*** = se pronunță **întregi**: /ˈwɒznt/, /wɜːnt/.
+    :::
+
+    Sunetul /ə/ e un sunet foarte scurt și relaxat; cu el vorbim repede, fără să apăsăm cuvintele mici. Cuvintele pe care le vrei auzite (răspunsul *Yes, she was.*) se accentuează, deci își păstrează forma întreagă.
+
+    [[lab slab]]
+
+    [[mini]]
+- id: exercitii
+  titlu: "Exerciții"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: slab sau puternic?
+    În răspunsul *Yes, she was.*, cum se pronunță *was*?
+    - Cuvântul stă la **sfârșitul** răspunsului scurt.
+    - Acolo e **accentuat**.
+    - Un cuvânt accentuat își păstrează forma întreagă: /wɒz/.
+    - Răspuns: **puternic**.
+    :::
+
+    :::randul Rândul tău: slab sau puternic?
+    În propoziția *She was shopping for socks.*, cum se pronunță *was*: slab sau puternic?
+    raspuns: slab / slabă
+    indiciu: Cuvântul e în mijlocul propoziției, înaintea verbului shopping.
+    rezolvare: ***Slab***, /wəz/: nu e accentuat.
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    :::test
+    La test poți primi un dialog de repetat. Ține minte: în propoziții obișnuite *was* și *were* sunt **slabe**; în răspunsuri scurte la final sunt **puternice**.
+    ---
+    Formele slabe nu sunt „pronunție greșită”: așa vorbesc nativii în fiecare zi. Dacă pronunți toate cuvintele mici „la fel de apăsat”, vorbirea sună nenatural.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "În mijlocul propoziției: *was* /wəz/, *were* /wə/ (**slabe**)."
+- "În răspunsuri scurte, la final: *was* /wɒz/, *were* /wɜː/ (**puternice**)."
+- "Sunetul **/ə/** e scurt și relaxat."
+- "*wasn’t* și *weren’t* se pronunță **întregi**."
+greseli:
+- ["Pronunți *was* cu /ɒ/ în orice propoziție.", "În mijlocul propoziției *was* e **slab**: /wəz/."]
+- ["Pronunți *Yes, she was* cu *was* slab.", "La final, *was* e **puternic**: /wɒz/."]
+glosar:
+- ["sunet slab", "sunet scurt și relaxat, /ə/"]
+- ["formă puternică", "forma întreagă a cuvântului, când e accentuat"]
+- ["was", "/wəz/ slab, /wɒz/ puternic"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 2 (rubrica Pronunciation). Exemplele sunt scrise de noi. Transcrierile fonetice urmează Cambridge Dictionary și Oxford Learner's Dictionaries."
+intrebari:
+- {"id": "ep2-m1", "at": "regula", "sec": "regula", "t": "mcq", "q": "În „She was shopping.”, „was” e…", "o": ["slab /wəz/", "puternic /wɒz/", "mut", "/weɪz/"], "a": 0, "e": "Slab."}
+- {"id": "ep2-m2", "at": "regula", "sec": "regula", "t": "mcq", "q": "Sunetul /ə/ este…", "o": ["foarte scurt și relaxat", "lung", "puternic", "mut"], "a": 0, "e": "Se numește schwa."}
+- {"id": "ep2-m3", "at": "exercitii", "sec": "exercitii", "t": "mcq", "q": "În „Yes, they were.”, „were” e…", "o": ["puternic /wɜː/", "slab /wə/", "mut", "/wɪə/"], "a": 0, "e": "La final e accentuat."}
+- {"id": "ep2-m4", "at": "exercitii", "sec": "exercitii", "t": "tf", "q": "Răspunsul scurt „Yes, I was.” are „was” slab.", "a": false, "e": "E puternic."}
+- {"id": "ep2-m5", "at": "test", "sec": "test", "t": "mcq", "q": "Care se pronunță întreg mereu?", "o": ["weren’t", "was (în mijloc)", "were (în mijloc)", "and"], "a": 0, "e": "Weren’t /wɜːnt/."}
+- {"id": "ep2-m6", "at": "test", "sec": "test", "t": "tf", "q": "Formele slabe sunt pronunție greșită.", "a": false, "e": "Așa vorbesc nativii."}
+- {"id": "ep2-1", "at": "final", "sec": "regula", "t": "mcq", "q": "Forma slabă a lui „were” este…", "o": ["/wə/", "/wɜː/", "/wɒz/", "/weə/"], "a": 0, "e": "Slab: /wə/."}
+- {"id": "ep2-2", "at": "final", "sec": "regula", "t": "match", "q": "Potrivește.", "pairs": [["was, slab", "/wəz/"], ["was, puternic", "/wɒz/"], ["were, slab", "/wə/"], ["were, puternic", "/wɜː/"]], "e": "Cele patru forme."}
+- {"id": "ep2-3", "at": "final", "sec": "regula", "t": "tf", "q": "„weren’t” se pronunță /wɜːnt/.", "a": true, "e": "Întreg."}
+- {"id": "ep2-4", "at": "final", "sec": "exercitii", "t": "mcq", "q": "„He was running.” → „was” e…", "o": ["slab", "puternic", "mut", "lung"], "a": 0, "e": "În mijloc: slab."}
+- {"id": "ep2-5", "at": "final", "sec": "exercitii", "t": "tf", "q": "La final de răspuns scurt, „were” e slab.", "a": false, "e": "Puternic /wɜː/."}
+- {"id": "ep2-6", "at": "final", "sec": "test", "t": "mcq", "q": "De ce există forme slabe?", "o": ["vorbim repede, fără să apăsăm cuvintele mici", "e o greșeală", "doar la cântece", "doar la întrebări"], "a": 0, "e": "Ritmul vorbirii."}
+- {"id": "ep2-7", "at": "final", "sec": "test", "t": "mcq", "q": "Sunetul /ɒ/ apare în…", "o": ["was (puternic)", "were (slab)", "weren’t", "tired"], "a": 0, "e": "/wɒz/."}
+- {"id": "ep2-8", "at": "final", "sec": "exercitii", "t": "mcq", "q": "„Were they doing homework? No, they were.” Al doilea „were” e…", "o": ["puternic", "slab", "mut", "întrebare"], "a": 0, "e": "La final."}
