@@ -1,0 +1,111 @@
+"slug": "conjunctia"
+"titlu": "Conjuncția"
+"eticheta": "Limba română · Unitatea 1 · Lecția 10 din 18"
+"intrebare": "„Sau vii, sau pleci.” Cum își dau seama cuvinte mici ca „sau”, „dar”, „deci” ce fel de legătură fac?"
+"intro": "Recunoști **conjuncția**, felurile ei (**copulativă, disjunctivă, adversativă, concluzivă**) și regulile de **virgulă** din jurul ei."
+"durata": "cam 30 de minute"
+"descriere": "Conjuncția pentru clasa a VII-a: conjuncții simple și compuse, coordonatoare (copulative, disjunctive, adversative, concluzive), subordonatoare (că, să, dacă), virgula cu dar, iar, însă, deci, sau, ori."
+"hero_svg": |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Verigi legate">
+  <g fill="none" stroke="#fff" stroke-width="22"><rect x="40" y="150" width="130" height="80" rx="40"/><rect x="140" y="170" width="130" height="80" rx="40" stroke="#ffd166"/><rect x="240" y="150" width="120" height="80" rx="40"/></g>
+  </svg>
+"ghiceste":
+  "intrebare": "Care propoziție conține o conjuncție adversativă?"
+  "variante": "a) Vine și el. · b) Te-am căutat, însă nu te-am găsit. · c) Sau pleci, sau rămâi."
+  "raspuns": |
+    **b)** *Însă* exprimă **opoziția**, deci e **adversativă**. *Și* e copulativă, iar perechea *sau… sau* e disjunctivă.
+"sectiuni":
+- "id": "felurile"
+  "titlu": "Conjuncția și felurile ei"
+  "toc": "Felurile"
+  "md": |
+    **Conjuncția** este partea de vorbire **neflexibilă** care **leagă**, în propoziție, două părți de propoziție **de același fel**, iar în frază, două propoziții de același fel sau diferite.
+
+    După **alcătuire**:
+
+    - **simple**: *ci, dar, fie, iar, însă, ori, sau, și*;
+    - **compuse**: *ca să*.
+
+    **Conjuncțiile coordonatoare** leagă elemente **de același fel**:
+
+    | Felul | Ce exprimă | Exemple |
+    |---|---|---|
+    | **copulative** | asocierea | **și, nici** |
+    | **disjunctive** | excluderea sau alternativa | **sau, ori, fie, ba** |
+    | **adversative** | opoziția | **dar, iar, ci, însă, or** |
+    | **concluzive** | o concluzie | **deci** |
+
+    Alte conjuncții **nu sunt coordonatoare**: ele leagă propoziții **diferite** ca fel (*că, să, dacă, fiindcă, deși, încât*).
+
+    [[lab clasifica]]
+
+    [[mini]]
+- "id": "virgula"
+  "titlu": "Conjuncția și virgula"
+  "toc": "Virgula"
+  "md": |
+    :::cards
+    **Adversative** înainte de ele se pune **mereu virgulă**: Te-am căutat**,** însă nu te-am găsit.
+    **Însă în mijlocul propoziției** nu se izolează: Colegul tău a sosit, al meu **însă** întârzie.
+    **Disjunctive în pereche** al doilea termen e precedat de **virgulă**: Sau vii**,** sau pleci.
+    **Deci** în interiorul propoziției **nu** se desparte prin virgulă: Am început **deci** lecția.
+    :::
+
+    :::rezolvat Exemplu rezolvat: felul conjuncției
+    „Vrei ceai, ori vrei cafea?”
+    - *Ori* exprimă o **alternativă**: conjuncție **disjunctivă**.
+    - Perechea *ori… ori* cere virgulă înainte de al doilea termen.
+    :::
+
+    :::randul Rândul tău: felul conjuncției
+    „Am învățat toată seara, deci sunt pregătită.” Ce fel de conjuncție este „deci”?
+    raspuns: concluzivă / conjuncție concluzivă
+    indiciu: Propoziția a doua arată concluzia.
+    rezolvare: *Deci* arată o concluzie: conjuncție **concluzivă**.
+    :::
+
+    [[mini]]
+"pe_scurt":
+- "**Conjuncția** = parte de vorbire **neflexibilă** care **leagă** părți de propoziție sau propoziții."
+- "Simple: **și, dar, sau, ci, iar, însă, ori**; compuse: **ca să**."
+- "**Coordonatoare**: **copulative** (și, nici), **disjunctive** (sau, ori, fie, ba), **adversative** (dar, iar, ci, însă, or), **concluzive** (deci)."
+- "Înainte de **adversative** se pune **virgulă**; **însă** în mijlocul propoziției nu se izolează."
+- "**Deci** în interiorul propoziției nu se desparte prin virgulă."
+"greseli":
+- - "„Deci” se desparte mereu prin virgulă."
+  - "În interiorul propoziției nu se desparte: „Am început deci lecția.”"
+- - "„Dar” exprimă alternativa."
+  - "„Dar” exprimă opoziția (adversativă)."
+- - "Conjuncția flexionează."
+  - "Conjuncția e neflexibilă."
+"glosar":
+- - "conjuncție"
+  - "cuvânt neflexibil care leagă propoziții sau părți de propoziție"
+- - "copulativ"
+  - "care exprimă asocierea (și, nici)"
+- - "disjunctiv"
+  - "care exprimă alternativa (sau, ori)"
+- - "adversativ"
+  - "care exprimă opoziția (dar, iar, ci, însă)"
+- - "concluziv"
+  - "care arată o concluzie (deci)"
+"surse":
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea I, Lecția 10 (Repere și aplicații)."
+"linkuri_subsol":
+- - "fraza.html"
+  - "Lecția anterioară: Fraza. Norme de punctuație"
+- - "derivarea.html"
+  - "Lecția următoare: Derivarea"
+"intrebari":
+- {"id": "ro1j-m1", "at": "felurile", "sec": "felurile", "t": "mcq", "q": "„Sau” este conjuncție:", "o": ["disjunctivă", "adversativă", "concluzivă", "copulativă"], "a": 0, "e": "Exprimă alternativa."}
+- {"id": "ro1j-m2", "at": "felurile", "sec": "felurile", "t": "tf", "q": "Conjuncția este o parte de vorbire neflexibilă.", "a": true, "e": "Nu își schimbă forma."}
+- {"id": "ro1j-m3", "at": "felurile", "sec": "felurile", "t": "mcq", "q": "Care este conjuncție copulativă?", "o": ["și", "dar", "sau", "deci"], "a": 0, "e": "Și exprimă asocierea."}
+- {"id": "ro1j-m4", "at": "virgula", "sec": "virgula", "t": "mcq", "q": "Unde se pune virgulă?", "o": ["înainte de dar", "după „deci”, în interiorul propoziției", "între subiect și predicat", "între prepoziție și substantiv"], "a": 0, "e": "Înainte de adversative."}
+- {"id": "ro1j-m5", "at": "virgula", "sec": "virgula", "t": "tf", "q": "„Însă” în mijlocul propoziției se izolează prin virgule.", "a": false, "e": "Nu se izolează."}
+- {"id": "ro1j-1", "at": "final", "sec": "felurile", "t": "mcq", "q": "Ce fel de conjuncție este „ci”?", "o": ["adversativă", "copulativă", "disjunctivă", "concluzivă"], "a": 0, "e": "Exprimă opoziția."}
+- {"id": "ro1j-2", "at": "final", "sec": "felurile", "t": "tf", "q": "„Ca să” este o conjuncție compusă.", "a": true, "e": "E alcătuită din doi termeni."}
+- {"id": "ro1j-3", "at": "final", "sec": "felurile", "t": "match", "q": "Potrivește conjuncția cu felul ei.", "pairs": [["nici", "copulativă"], ["fie", "disjunctivă"], ["deci", "concluzivă"]], "e": "Trei fel de conjuncții coordonatoare."}
+- {"id": "ro1j-4", "at": "final", "sec": "felurile", "t": "mcq", "q": "Care NU este conjuncție coordonatoare?", "o": ["fiindcă", "și", "sau", "dar"], "a": 0, "e": "Fiindcă leagă propoziții diferite ca fel."}
+- {"id": "ro1j-5", "at": "final", "sec": "virgula", "t": "mcq", "q": "Care e corect?", "o": ["Sau vii, sau pleci.", "Sau vii sau, pleci.", "Sau, vii sau pleci.", "Sau vii sau pleci,"], "a": 0, "e": "Al doilea termen din pereche e precedat de virgulă."}
+- {"id": "ro1j-6", "at": "final", "sec": "virgula", "t": "tf", "q": "Înainte de „dar” se pune totdeauna virgulă.", "a": true, "e": "Regulă pentru conjuncțiile adversative."}
+- {"id": "ro1j-7", "at": "final", "sec": "virgula", "t": "mcq", "q": "„Am început deci lecția.” Ce fel de conjuncție e „deci”?", "o": ["concluzivă", "copulativă", "adversativă", "disjunctivă"], "a": 0, "e": "Arată concluzia; nu se desparte prin virgulă aici."}

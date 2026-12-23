@@ -1,0 +1,105 @@
+"slug": "contacte-culturale"
+"titlu": "Contacte culturale"
+"eticheta": "Limba română · Unitatea 1 · Lecția 7 din 18"
+"intrebare": "De ce găsești aceeași sărbătoare, puțin schimbată, în sate și țări diferite?"
+"intro": "Înveți ce sunt **cultura**, **obiceiurile**, **tradițiile** și **contactele culturale**, și cum se deosebesc obiceiurile **religioase** de cele **laice**. Exemplele vin din Sibiu și Timișoara, orașe-capitale europene ale culturii."
+"durata": "cam 25 de minute"
+"descriere": "Contactele culturale pentru clasa a VII-a: cultura, obiceiurile religioase și laice, tradiția, patrimoniul cultural, interculturalitatea; Sibiu (2007) și Timișoara (2023), capitale europene ale culturii; sașii din județul Sibiu."
+"hero_svg": |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un glob cu un drum">
+  <circle cx="200" cy="200" r="130" fill="#fff"/><path d="M90 150 Q150 120 200 160 T310 140 M80 230 Q160 190 220 240 T320 230" fill="none" stroke="#1e6b3a" stroke-width="9"/><path d="M60 360 L340 360" stroke="#ffd166" stroke-width="10" stroke-linecap="round"/>
+  </svg>
+"ghiceste":
+  "intrebare": "Ce cuvânt desemnează păstrarea conștientă a obiceiurilor în societățile moderne?"
+  "variante": "a) tradiție · b) modă · c) invenție"
+  "raspuns": |
+    **a)** **Tradiția** înseamnă păstrarea și conservarea **conștientă** a obiceiurilor. Cuvântul vine din franceză, iar în latină *traditio* înseamnă „transmitere mai departe”.
+"sectiuni":
+- "id": "cultura"
+  "titlu": "Cultură, obiceiuri, tradiții"
+  "toc": "Cultura"
+  "md": |
+    **Cultura** cuprinde **practicile, credințele, valorile, simbolurile și tradițiile**, felurile de a trăi și de a înțelege lumea ale grupurilor naționale, etnice și religioase.
+
+    :::cards
+    **Obiceiurile** evenimente și practici **repetate periodic**, transmise din generație în generație. Sunt **religioase** sau **laice**. Originea lor nu poate fi localizată în timp.
+    **Tradiția** păstrarea **conștientă** a obiceiurilor în societatea modernă. Se adresează și **publicului din afara comunității**.
+    **Patrimoniul cultural** totalitatea obiceiurilor unei comunități; îi dă identitatea culturală distinctă.
+    :::
+
+    Obiceiurile unei comunități pot dispărea dacă nu sunt păstrate ca **tradiții** conștiente.
+
+    [[lab clasifica]]
+
+    [[mini]]
+- "id": "contacte"
+  "titlu": "Contactele culturale"
+  "toc": "Contacte"
+  "md": |
+    Comunitățile etnice **învecinate** se influențează: unele obiceiuri au fost **preluate**, altele **îmbogățite**. De aceea, multe obiceiuri se regăsesc la alte comunități, sub **forme diferite**. Un exemplu din manual: în județul **Sibiu** trăiesc și comunități de **sași**, cu propriile tradiții, care se intersectează cu cele ale populației majoritare.
+
+    **Interculturalitatea** înseamnă tocmai această întâlnire între culturi, în care fiecare rămâne el însuși, dar învață de la ceilalți.
+
+    :::rezolvat Exemplu rezolvat: obicei sau tradiție?
+    Într-un sat, oamenii colindă în fiecare an, fără să se gândească de ce: e un obicei. Într-un oraș, o asociație organizează un festival de colinde pentru turiști: e o tradiție.
+    - **Obicei**: se petrece firesc, în comunitatea care l-a creat.
+    - **Tradiție**: se păstrează **conștient** și are **public**, inclusiv din afara comunității.
+    :::
+
+    :::randul Rândul tău: un termen
+    Păstrarea conștientă a obiceiurilor, adresată și celor din afara comunității, se numește…
+    raspuns: tradiție
+    indiciu: Cuvântul vine din latinescul „traditio”.
+    rezolvare: Se numește **tradiție**.
+    :::
+
+    :::ro Capitale europene ale culturii
+    Din competiția „Capitale europene ale culturii” (lansată în 1985) au făcut parte și orașe din România: **Sibiu** în **2007** și **Timișoara** în **2023**.
+    :::
+
+    [[mini]]
+"pe_scurt":
+- "**Cultura** = practici, credințe, valori, simboluri, tradiții ale unui grup."
+- "**Obiceiurile** se repetă periodic, se transmit între generații; sunt **religioase** sau **laice**."
+- "**Tradiția** = păstrarea **conștientă** a obiceiurilor; cuvântul vine din latinescul *traditio*."
+- "Comunitățile învecinate **preiau** sau **îmbogățesc** obiceiuri; apar **contacte culturale**."
+- "Sibiu (2007) și Timișoara (2023) au fost **capitale europene ale culturii**."
+"greseli":
+- - "Obiceiul și tradiția sunt același lucru."
+  - "Tradiția presupune păstrarea conștientă și un public."
+- - "Toate obiceiurile sunt religioase."
+  - "Unele sunt laice."
+- - "O comunitate își păstrează obiceiurile fără contact cu alții."
+  - "Contactele culturale preiau sau îmbogățesc obiceiurile."
+"glosar":
+- - "cultură"
+  - "practici, credințe, valori și tradiții ale unui grup"
+- - "obicei"
+  - "practică repetată periodic, transmisă din generație în generație"
+- - "tradiție"
+  - "păstrarea conștientă a obiceiurilor"
+- - "patrimoniu cultural"
+  - "totalitatea obiceiurilor și valorilor unei comunități"
+- - "interculturalitate"
+  - "întâlnirea și schimbul între culturi"
+"surse":
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea I, Lecția 7 (Repere)."
+- "[Capitală Europeană a Culturii (Wikipedia)](https://ro.wikipedia.org/wiki/Capital%C4%83_European%C4%83_a_Culturii): lista orașelor, inclusiv Sibiu (2007) și Timișoara (2023)."
+"linkuri_subsol":
+- - "noi-pagini.html"
+  - "Lecția anterioară: Noi pagini – alte idei"
+- - "principii-interactiune.html"
+  - "Lecția următoare: Principii de interacțiune"
+"intrebari":
+- {"id": "ro1g-m1", "at": "cultura", "sec": "cultura", "t": "mcq", "q": "Obiceiurile pot fi:", "o": ["religioase și laice", "doar religioase", "doar militare", "doar sportive"], "a": 0, "e": "Manualul le împarte în religioase și laice."}
+- {"id": "ro1g-m2", "at": "cultura", "sec": "cultura", "t": "tf", "q": "Tradiția presupune păstrarea conștientă a obiceiurilor.", "a": true, "e": "Obiceiul poate funcționa firesc; tradiția e conștientă."}
+- {"id": "ro1g-m3", "at": "cultura", "sec": "cultura", "t": "mcq", "q": "Totalitatea obiceiurilor unei comunități formează:", "o": ["patrimoniul cultural", "o strofă", "un dialog", "o frază"], "a": 0, "e": "Îi dă identitatea culturală."}
+- {"id": "ro1g-m4", "at": "contacte", "sec": "contacte", "t": "mcq", "q": "Contactele dintre comunități învecinate pot duce la:", "o": ["preluarea sau îmbogățirea obiceiurilor", "dispariția oricărui obicei", "o limbă nouă mereu", "închiderea granițelor"], "a": 0, "e": "Preluare sau îmbogățire."}
+- {"id": "ro1g-m5", "at": "contacte", "sec": "contacte", "t": "tf", "q": "Sibiu a fost capitală europeană a culturii în 2007.", "a": true, "e": "Timișoara, în 2023."}
+- {"id": "ro1g-1", "at": "final", "sec": "cultura", "t": "mcq", "q": "Ce înseamnă cuvântul latin „traditio”?", "o": ["transmitere mai departe", "compoziție", "uitare", "plecare"], "a": 0, "e": "De aici vine „tradiție”."}
+- {"id": "ro1g-2", "at": "final", "sec": "cultura", "t": "tf", "q": "Originea obiceiurilor se poate stabili exact.", "a": false, "e": "Manualul spune că originea e imposibil de localizat în timp."}
+- {"id": "ro1g-3", "at": "final", "sec": "cultura", "t": "match", "q": "Potrivește noțiunea cu explicația.", "pairs": [["obicei", "practică repetată periodic"], ["tradiție", "păstrare conștientă a obiceiurilor"], ["cultură", "ansamblul de practici, credințe, valori"]], "e": "Trei noțiuni apropiate."}
+- {"id": "ro1g-4", "at": "final", "sec": "contacte", "t": "mcq", "q": "Ce comunitate etnică din județul Sibiu e menționată în manual?", "o": ["sașii", "vikingii", "șerpașii", "berberii"], "a": 0, "e": "Sașii."}
+- {"id": "ro1g-5", "at": "final", "sec": "contacte", "t": "tf", "q": "Multe obiceiuri se regăsesc la mai multe comunități, sub forme diferite.", "a": true, "e": "Din cauza contactelor culturale."}
+- {"id": "ro1g-6", "at": "final", "sec": "contacte", "t": "mcq", "q": "Care oraș românesc a fost capitală europeană a culturii în 2023?", "o": ["Timișoara", "Brașov", "Galați", "Suceava"], "a": 0, "e": "Timișoara."}
+- {"id": "ro1g-7", "at": "final", "sec": "contacte", "t": "mcq", "q": "Interculturalitatea înseamnă:", "o": ["întâlnirea și schimbul între culturi", "izolarea unei culturi", "uitarea limbii", "un tip de dans"], "a": 0, "e": "Fiecare cultură învață de la altele."}

@@ -1,0 +1,30 @@
+<style>#lab-ro1a .tw{font:inherit;font-size:17px;min-height:44px;line-height:1.45;text-align:left;padding:4px 8px;margin:6px 0;display:block;width:100%;border-radius:6px;border:2px dashed var(--acc);background:transparent;color:var(--ink);cursor:pointer}#lab-ro1a .tw.cur{background:#ffd166;color:#10131a;border-style:solid}#lab-ro1a .tw.ok{border:2px solid var(--good)}#lab-ro1a .tw.sel{background:var(--acc);color:#fff}#lab-ro1a .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}</style><div class="lab" id="lab-ro1a">
+<h3>Laborator: literar sau nonliterar?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: literar sau nonliterar?</button></div>
+<div class="list"><button class="tw">Puiul de urs ațipise lângă gard, când o albină i-a gâdilat nasul. S-a ridicat și a pornit după ea.</button><button class="tw">Grădina zoologică este deschisă zilnic, între 9 și 18. Biletul costă 20 de lei.</button><button class="tw">Ana a deschis fereastra, iar vântul i-a risipit foile. A alergat după ele până în parc.</button><button class="tw">Pe 12 mai, orchestra școlii cântă în sala festivă. Intrarea este liberă.</button><button class="tw">Într-o dimineață, un fluture s-a oprit pe gardul cuștii și l-a făcut pe urs să viseze la libertate.</button><button class="tw">Ca să ajungi la gară, ia autobuzul 4 și coboară la a treia stație.</button></div><div class="ctrl"></div>
+<div class="out" aria-live="polite">Atinge un text ca să afli ce fel de text este.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Textele sunt scrise de noi, pentru exercițiu.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-ro1a'), out = lab.querySelector('.out'), C = {"nl": "narativ literar", "nn": "text nonliterar"}, T = [["nl", "Întâmplări imaginare, cu un personaj: narativ literar."], ["nn", "Informații despre realitate, fără narator imaginar: nonliterar."], ["nl", "Acțiune, personaj și loc imaginat: narativ literar."], ["nn", "Anunț cu informații reale: nonliterar."], ["nl", "Povestire cu personaj imaginar: narativ literar."], ["nn", "Indicație practică despre realitate: nonliterar."]], START = "Atinge un text ca să afli ce fel de text este.";
+const tw = [...lab.querySelectorAll('.tw')], ctrl = lab.querySelector('.ctrl');
+let mode = 'ex', i = 0, score = 0, miss = false;
+ctrl.innerHTML = Object.keys(C).map(k => `<button data-c="${k}">${C[k]}</button>`).join('');
+const say = (k, pre) => { const t = T[k]; out.innerHTML = (pre || '') + `<b>${tw[k].textContent}</b> → <b>${C[t[0]]}</b>. ${t[1]}`; };
+const setCur = () => { tw.forEach((b, k) => b.classList.toggle('cur', mode === 'joc' && k === i));
+  if (mode === 'joc' && i < tw.length) { tw[i].scrollIntoView({block: 'nearest'}); out.innerHTML = `Marcat cu galben: <b>${tw[i].textContent}</b>. Alege de pe butoane.`; } };
+tw.forEach((b, k) => b.addEventListener('click', () => { if (mode === 'ex') { tw.forEach(x => x.classList.remove('sel')); b.classList.add('sel'); say(k); } }));
+ctrl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+  if (mode === 'ex') { const ks = tw.map((x, k) => k).filter(k => T[k][0] === b.dataset.c); tw.forEach((x, k) => x.classList.toggle('sel', ks.includes(k)));
+    out.innerHTML = ks.length ? `<b>${C[b.dataset.c]}</b>: ${ks.map(k => tw[k].textContent).join(' · ')}` : `Nu există <b>${C[b.dataset.c]}</b> aici.`; return; }
+  if (i >= tw.length) return;
+  if (T[i][0] === b.dataset.c) { if (!miss) score++; miss = false; tw[i].classList.add('ok'); say(i, '<span style="color:var(--good)">✔ Corect.</span> '); i++;
+    if (i === tw.length) { tw.forEach(x => x.classList.remove('cur')); out.innerHTML += `<br><b>Gata: ${score} din ${tw.length} din prima încercare.</b>`; } else { const msg = out.innerHTML; setCur(); out.innerHTML = msg + `<br>Următorul: <b>${tw[i].textContent}</b>.`; } }
+  else { miss = true; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${tw[i].textContent}</b> nu este „${C[b.dataset.c]}”. Mai încearcă.`; } }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  i = 0; score = 0; miss = false; tw.forEach(x => x.classList.remove('ok', 'sel', 'cur'));
+  if (mode === 'joc') setCur(); else out.innerHTML = START; }));
+}
+</script>

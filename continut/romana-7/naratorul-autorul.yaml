@@ -1,0 +1,114 @@
+"slug": "naratorul-autorul"
+"titlu": "Naratorul, personajele, autorul. Enumerația"
+"eticheta": "Limba română · Unitatea 1 · Lecția 3 din 18"
+"intrebare": "Cine povestește o poveste: scriitorul sau altcineva? Și cum arată o înșiruire care îți face imaginația să zboare?"
+"intro": "Deosebești **autorul** (persoană reală) de **narator** (vocea imaginată), recunoști felurile de **personaje** și învingi o figură de stil: **enumerația**."
+"durata": "cam 30 de minute"
+"descriere": "Naratorul, personajele și autorul în textul narativ literar pentru clasa a VII-a: narator anonim și narator personaj, persoana I și a III-a, personaj principal, secundar, episodic, figurant, colectiv, enumerația ca figură de stil."
+"hero_svg": |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Două baloane de vorbire">
+  <rect x="40" y="70" width="230" height="130" rx="26" fill="#fff"/><path d="M90 200 L80 250 L140 200Z" fill="#fff"/><rect x="140" y="220" width="220" height="120" rx="26" fill="#ffd166"/><path d="M310 340 L330 385 L270 340Z" fill="#ffd166"/><g stroke="#1e6b3a" stroke-width="8" stroke-linecap="round"><path d="M75 110 H235 M75 150 H195"/><path d="M175 262 H325 M175 300 H285"/></g>
+  </svg>
+"ghiceste":
+  "intrebare": "„Eu am deschis ușa și am văzut puiul de urs.” Cine povestește?"
+  "variante": "a) un narator care participă la acțiune · b) un narator anonim, care știe tot · c) autorul real"
+  "raspuns": |
+    **a)** Persoana I („am deschis”) arată un **narator personaj**, implicat în acțiune. Naratorul care povestește la **persoana a III-a**, din afară, e o **voce anonimă**. Iar autorul nu povestește direct: el imaginează naratorul.
+"sectiuni":
+- "id": "narator"
+  "titlu": "Naratorul, personajele, autorul"
+  "toc": "Narator"
+  "md": |
+    :::cards
+    **Naratorul** vocea care relatează povestirea. E **imaginat de autor**.
+    **Personajele** ființe, animale sau obiecte din acțiune.
+    **Autorul** persoana **reală**, cu identitate concretă (Veronica D. Niculescu).
+    :::
+
+    **Naratorul** poate fi:
+
+    - o **voce anonimă**, care povestește la **persoana a III-a**, privind din afară, de obicei știind totul despre întâmplări și personaje;
+    - un **personaj implicat** în acțiune: povestește la **persoana I**;
+    - un **martor**, personaj care nu e implicat în acțiune.
+
+    **Personajele** pot fi **principale**, **secundare**, **episodice** sau **figuranți**, după importanța lor în acțiune. Un grup care acționează ca unul singur este un **personaj colectiv** (de exemplu, mulțimea din clădirea Direcției de Pașapoarte).
+
+    Lumea povestirii (naratorul, personajele, întâmplările) aparține **autorului**, dar e **imaginată**: seamănă mai mult sau mai puțin cu realitatea.
+
+    [[lab clasifica]]
+
+    [[mini]]
+- "id": "enumeratia"
+  "titlu": "Enumerația"
+  "toc": "Enumerația"
+  "md": |
+    **Enumerația** este figura de stil care înșiră **mai mulți termeni de același fel** (substantive, adjective, verbe). Se folosește pentru a **atrage atenția**, a **accentua o idee** sau a **detalia o imagine**. Termenii se despart prin **virgulă**; uneori sunt așezați la distanță unul de altul. Poate fi combinată cu alte figuri de stil.
+
+    În povestire, îngrijitoarea aruncă mâncare *maimuțelor, porcului spinos și păunilor*: o enumerație de substantive, despărțite prin virgulă, care arată cât de aglomerat și variat e zoo-ul.
+
+    :::rezolvat Exemplu rezolvat: găsește enumerația
+    „Pe masă erau pere, mere, struguri și nuci.” Ce termeni se înșiră și ce semn îi desparte?
+    - Termenii: *pere, mere, struguri, nuci*: toate sunt **substantive** (același fel).
+    - Primii trei sunt despărțiți prin **virgulă**; între ultimii doi stă conjuncția **și**.
+    - Efect: arată **belșugul** mesei.
+    :::
+
+    :::randul Rândul tău: câți termeni?
+    „În geantă are caiete, cărți, pixuri și un penar.” Câți termeni are enumerația?
+    raspuns: 4
+    indiciu: Numără substantivele despărțite prin virgulă și prin „și”.
+    rezolvare: *Caiete, cărți, pixuri, penar*: **4** termeni.
+    :::
+
+    :::ro Veronica D. Niculescu
+    Autoarea povestirii *Cum e lumea*, **Veronica D. Niculescu**, e născută în 1968; manualul îți cere să cauți ce alte cărți a scris și să alegi titlul care ți se pare cel mai atractiv.
+    :::
+
+    [[mini]]
+"pe_scurt":
+- "**Naratorul** = vocea care povestește, **imaginată** de autor; **autorul** = persoana **reală**."
+- "Narator **anonim**: persoana a **III-a**, din afară. Narator **personaj**: persoana **I**."
+- "Personaje: **principale, secundare, episodice, figuranți**; **colectiv** = un grup care acționează ca unul."
+- "**Enumerația** = înșiruirea unor termeni **de același fel**, despărțiți prin **virgulă**."
+- "Rolul ei: atrage atenția, **accentuează** o idee sau **detaliază** o imagine."
+"greseli":
+- - "Autorul povestește întâmplările direct."
+  - "Autorul imaginează un narator; acesta povestește."
+- - "Orice narator povestește la persoana I."
+  - "Naratorul anonim povestește la persoana a III-a."
+- - "Între termenii unei enumerații nu se pune niciun semn."
+  - "Se despart prin virgulă (ultimii doi pot fi legați prin „și”)."
+"glosar":
+- - "narator"
+  - "vocea imaginată care povestește"
+- - "autor"
+  - "scriitorul real al textului"
+- - "personaj colectiv"
+  - "grup de personaje care acționează ca unul singur"
+- - "personaj episodic"
+  - "personaj care apare în puține secvențe"
+- - "figurant"
+  - "personaj fără rol important în acțiune"
+- - "enumerație"
+  - "figură de stil: înșiruire de termeni de același fel"
+"surse":
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea I, Lecția 3 (Repere și aplicații)."
+- "Informații despre Veronica D. Niculescu: născută în 1968, după manual."
+"linkuri_subsol":
+- - "legarea-secventelor.html"
+  - "Lecția anterioară: Legarea secvențelor narative"
+- - "semnificatiile-textului.html"
+  - "Lecția următoare: Semnificațiile textului"
+"intrebari":
+- {"id": "ro1c-m1", "at": "narator", "sec": "narator", "t": "mcq", "q": "Ce persoană folosește un narator care participă la acțiune?", "o": ["persoana I", "persoana a III-a", "persoana a II-a, plural", "nicio persoană"], "a": 0, "e": "Naratorul personaj povestește la persoana I."}
+- {"id": "ro1c-m2", "at": "narator", "sec": "narator", "t": "tf", "q": "Autorul și naratorul sunt același lucru.", "a": false, "e": "Autorul e real; naratorul e imaginat."}
+- {"id": "ro1c-m3", "at": "narator", "sec": "narator", "t": "mcq", "q": "Un grup de personaje care acționează ca unul singur este:", "o": ["personaj colectiv", "personaj principal", "narator", "figurant izolat"], "a": 0, "e": "Personaj colectiv."}
+- {"id": "ro1c-m4", "at": "enumeratia", "sec": "enumeratia", "t": "mcq", "q": "Ce semn despărțe termenii unei enumerații?", "o": ["virgula", "semnul întrebării", "punctele de suspensie", "ghilimelele"], "a": 0, "e": "Virgula."}
+- {"id": "ro1c-m5", "at": "enumeratia", "sec": "enumeratia", "t": "tf", "q": "Enumerația înșiră termeni de același fel.", "a": true, "e": "De exemplu, trei substantive."}
+- {"id": "ro1c-1", "at": "final", "sec": "narator", "t": "mcq", "q": "Naratorul anonim povestește la:", "o": ["persoana a III-a", "persoana I", "persoana a II-a", "imperativ"], "a": 0, "e": "Privește din afară."}
+- {"id": "ro1c-2", "at": "final", "sec": "narator", "t": "tf", "q": "Naratorul este imaginat de autor.", "a": true, "e": "Naratorul aparține lumii ficționale."}
+- {"id": "ro1c-3", "at": "final", "sec": "narator", "t": "match", "q": "Potrivește termenul cu explicația.", "pairs": [["autor", "persoană reală"], ["narator", "vocea care povestește"], ["figurant", "personaj fără rol important"]], "e": "Trei noțiuni de deosebit."}
+- {"id": "ro1c-4", "at": "final", "sec": "narator", "t": "mcq", "q": "Cum se numește un personaj care nu e implicat în acțiune, dar o povestește?", "o": ["martor", "figurant", "personaj principal", "autor"], "a": 0, "e": "Naratorul poate fi martor."}
+- {"id": "ro1c-5", "at": "final", "sec": "enumeratia", "t": "mcq", "q": "Care este o enumerație?", "o": ["maimuțe, păuni, porci spinoși", "un munte de cărți", "mai alb ca neaua", "cum ploua!"], "a": 0, "e": "Termeni de același fel, despărțiți prin virgulă."}
+- {"id": "ro1c-6", "at": "final", "sec": "enumeratia", "t": "tf", "q": "Enumerația poate detalia o imagine.", "a": true, "e": "Aceasta e unul dintre rolurile ei."}
+- {"id": "ro1c-7", "at": "final", "sec": "enumeratia", "t": "mcq", "q": "În „Au sosit Ana, Dan, Ioana și Radu” sunt:", "o": ["patru termeni în enumerație", "doi termeni", "o comparație", "o personificare"], "a": 0, "e": "Patru substantive proprii."}

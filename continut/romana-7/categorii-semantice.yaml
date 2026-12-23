@@ -1,0 +1,103 @@
+"slug": "categorii-semantice"
+"titlu": "Categoriile semantice (actualizare). Confuziile paronimice"
+"eticheta": "Limba română · Unitatea 1 · Lecția 14 din 18"
+"intrebare": "„Mare” înseamnă mereu același lucru? Și ce faci când confunzi „temporal” cu „temporar”?"
+"intro": "Recapitulezi **sinonimele, antonimele, sensul propriu și figurat, omonimele, cuvintele polisemantice** și înveți să eviți **confuziile paronimice**."
+"durata": "cam 30 de minute"
+"descriere": "Categorii semantice pentru clasa a VII-a: sinonime, antonime, sens propriu și figurat, omonime (omofone, omografe), cuvinte polisemantice, paronime (temporal–temporar, oral–orar, a revela–a releva), confuzia paronimică."
+"hero_svg": |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O lupă peste cuvinte">
+  <circle cx="170" cy="170" r="95" fill="none" stroke="#fff" stroke-width="22"/><path d="M240 240 L340 340" stroke="#ffd166" stroke-width="30" stroke-linecap="round"/><path d="M125 160 H215 M125 195 H185" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+  </svg>
+"ghiceste":
+  "intrebare": "„Mare” din „un fluture mare” și „mare” din „vara merg la mare” sunt…"
+  "variante": "a) sinonime · b) omonime · c) antonime"
+  "raspuns": |
+    **b)** Au aceeași **formă**, dar **sensuri complet diferite** (mărime / întindere de apă): **omonime**.
+"sectiuni":
+- "id": "categorii"
+  "titlu": "Categoriile semantice"
+  "toc": "Categorii"
+  "md": |
+    :::cards
+    **Sinonime** formă diferită, **sens asemănător sau identic**.
+    **Antonime** formă diferită, **sens opus**.
+    **Omonime** aceeași **formă**, sensuri **diferite**: *mare* (mare / marea). **Omofone** = se pronunță la fel; **omografe** = se scriu la fel.
+    **Polisemantice** un cuvânt cu **mai multe sensuri legate între ele**.
+    :::
+
+    **Sensul propriu** e cel obișnuit, cunoscut de toți: **de bază** (*umeri largi* = ai omului) sau **secundar** (*sacou cu umeri prea largi*). **Sensul figurat** are valoare **expresivă**: *a reușit sprijinindu-se pe umerii altora*.
+
+    [[lab clasifica]]
+
+    [[mini]]
+- "id": "paronime"
+  "titlu": "Paronimele și confuzia paronimică"
+  "toc": "Paronimele"
+  "md": |
+    **Paronimele** sunt cuvinte **asemănătoare ca formă**, dar cu **înțeles diferit**: *temporal* („care se referă la timp”) – *temporar* („pentru o perioadă”), *oral* („rostit”) – *orar* („program pe ore”). Se deosebesc printr-un sunet, cel mult două, uneori prin ordinea sunetelor (*a revela / a releva*).
+
+    **Confuzia paronimică** este greșeala de a folosi un cuvânt în locul paronimului lui.
+
+    :::rezolvat Exemplu rezolvat: alege paronimul potrivit
+    „Am avut o problemă ___ cu internetul, dar acum merge.” (*temporală* / *temporară*)
+    - „Problemă pentru o perioadă” → ***temporară***.
+    - *Temporal* se referă la **timp** (*adverb temporal*, *expresie temporală*).
+    :::
+
+    :::randul Rândul tău: paronimul potrivit
+    Care cuvânt se potrivește: „Examenul va avea loc într-o probă ___ (oral / orar)”?
+    raspuns: oral
+    indiciu: Care cuvânt înseamnă „rostit”?
+    rezolvare: Proba este **orală** (rostită). *Orar* e programul pe ore.
+    :::
+
+    :::ro Atlas și atlaz
+    Perechea **atlas / atlaz** apare în recapitularea manualului: *atlas* e o colecție de hărți, iar *atlazul* e o țesătură lucioasă, de mătase.
+    :::
+
+    [[mini]]
+"pe_scurt":
+- "**Sinonime** = sens asemănător; **antonime** = sens opus."
+- "**Omonime** = aceeași formă, sensuri diferite; **omofone** (pronunție), **omografe** (scriere)."
+- "**Sens propriu** (obișnuit; de bază sau secundar) și **sens figurat** (expresiv)."
+- "**Cuvânt polisemantic** = are mai multe sensuri legate între ele."
+- "**Paronime**: temporal–temporar, oral–orar, a revela–a releva; **confuzie paronimică** = folosirea unui cuvânt în locul paronimului."
+"greseli":
+- - "Omonimele au sensuri apropiate."
+  - "Sensurile omonimelor sunt complet diferite; la polisemantice, sunt legate."
+- - "„Temporal” și „temporar” sunt sinonime."
+  - "Sunt paronime: sensuri diferite."
+- - "Sensul figurat e greșit."
+  - "Are valoare expresivă și e corect în context potrivit."
+"glosar":
+- - "sinonim"
+  - "cuvânt cu sens asemănător sau identic"
+- - "antonim"
+  - "cuvânt cu sens opus"
+- - "omonim"
+  - "cuvânt cu aceeași formă, dar cu alt sens"
+- - "polisemantic"
+  - "cu mai multe sensuri legate între ele"
+- - "paronim"
+  - "cuvânt asemănător ca formă, dar cu alt înțeles"
+"surse":
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea I, Lecția 14 (Repere și aplicații)."
+"linkuri_subsol":
+- - "pleonasmul.html"
+  - "Lecția anterioară: Pleonasmul"
+- - "locutiuni-limbaj-popular.html"
+  - "Lecția următoare: Locuțiuni, termeni științifici, limbaj popular"
+"intrebari":
+- {"id": "ro1n-m1", "at": "categorii", "sec": "categorii", "t": "mcq", "q": "Care sunt antonime?", "o": ["înalt – scund", "curajos – viteaz", "mare – mare", "oral – orar"], "a": 0, "e": "Sens opus."}
+- {"id": "ro1n-m2", "at": "categorii", "sec": "categorii", "t": "tf", "q": "Omonimele au aceeași formă și sensuri complet diferite.", "a": true, "e": "De exemplu, mare (adj.) și mare (substantiv)."}
+- {"id": "ro1n-m3", "at": "categorii", "sec": "categorii", "t": "mcq", "q": "„A reușit sprijinindu-se pe umerii altora” folosește sensul:", "o": ["figurat", "propriu de bază", "propriu secundar", "de dicționar"], "a": 0, "e": "Expresiv, nu literal."}
+- {"id": "ro1n-m4", "at": "paronime", "sec": "paronime", "t": "mcq", "q": "„Temporar” înseamnă:", "o": ["pentru o perioadă de timp", "care se referă la timp", "rostit", "program pe ore"], "a": 0, "e": "Temporal ≠ temporar."}
+- {"id": "ro1n-m5", "at": "paronime", "sec": "paronime", "t": "tf", "q": "Paronimele se deosebesc prin cel mult un sunet sau două.", "a": true, "e": "Uneori prin ordinea sunetelor."}
+- {"id": "ro1n-1", "at": "final", "sec": "categorii", "t": "mcq", "q": "Cuvintele care se scriu la fel se numesc:", "o": ["omografe", "omofone", "antonime", "sinonime"], "a": 0, "e": "Omofone = pronunțate la fel."}
+- {"id": "ro1n-2", "at": "final", "sec": "categorii", "t": "mcq", "q": "Un cuvânt cu mai multe sensuri legate între ele este:", "o": ["polisemantic", "omonim", "paronim", "antonim"], "a": 0, "e": "Sensurile se leagă."}
+- {"id": "ro1n-3", "at": "final", "sec": "categorii", "t": "tf", "q": "„Bucuros” și „fericit” sunt, în general, sinonime.", "a": true, "e": "Au sens apropiat."}
+- {"id": "ro1n-4", "at": "final", "sec": "categorii", "t": "match", "q": "Potrivește perechea cu relația.", "pairs": [["iute – lent", "antonime"], ["curajos – viteaz", "sinonime"], ["temporal – temporar", "paronime"]], "e": "Trei relații."}
+- {"id": "ro1n-5", "at": "final", "sec": "paronime", "t": "mcq", "q": "„Orar” înseamnă:", "o": ["program stabilit pe ore", "rostit", "pentru o perioadă", "de la oraș"], "a": 0, "e": "Oral ≠ orar."}
+- {"id": "ro1n-6", "at": "final", "sec": "paronime", "t": "tf", "q": "Confuzia paronimică înseamnă a folosi un cuvânt în locul paronimului lui.", "a": true, "e": "Definiția din manual."}
+- {"id": "ro1n-7", "at": "final", "sec": "paronime", "t": "mcq", "q": "Care e o pereche de paronime?", "o": ["a revela – a releva", "mare – mare", "frumos – urât", "vorbă – cuvânt"], "a": 0, "e": "Aproape identice, cu sensuri diferite."}
