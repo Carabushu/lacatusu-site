@@ -1,0 +1,95 @@
+slug: pronunciation-u5
+titlu: "Pronunciation: sunetul scurt /ʌ/"
+eticheta: "Limba engleză · Unitatea 5 · Pronunție"
+intrebare: "De ce „love” și „move” nu rimează?"
+intro: "**Pronunciation**: sunetul scurt **/ʌ/** din *sun, run, love, money, young*. Se scrie cu **u**, **o** sau **ou**. Atinge cuvintele ca să le auzi."
+durata: cam 20 de minute
+descriere: "Sunetul scurt /ʌ/ în engleză, clasa a VII-a: sun, run, love, money, young, cousin, Monday; ortografie și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un balon de vorbire"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M90 130h220a30 30 0 0 1 30 30v80a30 30 0 0 1-30 30H220l-50 50v-50H90a30 30 0 0 1-30-30v-80a30 30 0 0 1 30-30z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M110 200h30M160 180v40M200 165v70M240 180v40M280 200h20" stroke="#b4530a" stroke-width="14" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Care cuvânt are sunetul /ʌ/?"
+  variante: "a) hot · b) sun · c) bed"
+  raspuns: |
+    **b)** *Sun* se pronunță /sʌn/. *Hot* are /ɒ/, iar *bed* are /e/.
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    :::cards
+    ***sun, run, lunch, jump*** = /ʌ/ scris cu **u**.
+    ***love, money, Monday, London, come, mother, one*** = /ʌ/ scris cu **o**.
+    ***young, cousin, country*** = /ʌ/ scris cu **ou**.
+    :::
+
+    Sunetul /ʌ/ e scurt, cu gura deschisă pe jumătate și limba relaxată; seamănă cu un „â” scurt. Nu e același cu /ɒ/ din *hot* sau /ʊ/ din *book*. Ortografia nu e sigură: *love* are /ʌ/, dar *move* are /uː/. De aceea învață cuvintele cu auzul, nu doar cu litera.
+
+    [[lab ah]]
+
+    [[mini]]
+- id: exercitii
+  titlu: "Exerciții"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: numără sunetele /ʌ/
+    Câte cuvinte cu sunetul /ʌ/ are propoziția *My cousin loves the sun.*?
+    - *cousin* /ˈkʌzn/ → are /ʌ/.
+    - *loves* /lʌvz/ → are /ʌ/.
+    - *sun* /sʌn/ → are /ʌ/.
+    - *My* și *the* nu au /ʌ/.
+    - Răspuns: **3**.
+    :::
+
+    :::randul Rândul tău: numără sunetele /ʌ/
+    Câte cuvinte cu sunetul /ʌ/ are propoziția *Mum, come and have some lunch.*?
+    raspuns: 4
+    indiciu: Verifică *Mum, come, some, lunch*; *and* și *have* au alt sunet (/æ/).
+    rezolvare: Au /ʌ/: ***Mum, come, some, lunch***. Deci **4**.
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    :::test
+    La test primești o poezie sau o listă și trebuie să **găsești cuvintele cu /ʌ/**. Caută literele **u**, **o**, **ou** și verifică cu auzul.
+    ---
+    Atenție la cuvinte-capcană: *move* și *do* au /uː/, iar *hot* și *stop* au /ɒ/, deși conțin tot litera *o*.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**/ʌ/** e un sunet **scurt**: *sun, run, lunch*."
+- "Se scrie cu **u**: *sun, run, jump*."
+- "Se scrie cu **o**: *love, money, Monday, London, one*."
+- "Se scrie cu **ou**: *young, cousin, country*."
+- "Ortografia nu e sigură: *love* are /ʌ/, *move* are /uː/."
+greseli:
+- ["Pronunți *love* ca *move*.", "*Love* are /ʌ/: /lʌv/."]
+- ["Pronunți *money* cu /ɒ/ (*mo-*).", "*Money* are /ʌ/: /ˈmʌni/."]
+glosar:
+- ["sun", "soare, /sʌn/"]
+- ["money", "bani, /ˈmʌni/"]
+- ["cousin", "văr sau verișoară, /ˈkʌzn/"]
+- ["young", "tânăr, /jʌŋ/"]
+- ["love", "a iubi, /lʌv/"]
+- ["lunch", "prânz"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 5 (rubrica Pronunciation). Exemplele sunt scrise de noi. Transcrierile fonetice urmează Cambridge Dictionary și Oxford Learner's Dictionaries."
+intrebari:
+- {"id": "ep5-m1", "at": "regula", "sec": "regula", "t": "mcq", "q": "„sun” are sunetul…", "o": ["/ʌ/", "/ʊ/", "/uː/", "/ɒ/"], "a": 0, "e": "/sʌn/."}
+- {"id": "ep5-m2", "at": "regula", "sec": "regula", "t": "mcq", "q": "Care cuvânt are /ʌ/?", "o": ["money", "move", "hot", "book"], "a": 0, "e": "Money /ˈmʌni/."}
+- {"id": "ep5-m3", "at": "exercitii", "sec": "exercitii", "t": "mcq", "q": "„cousin” se scrie cu ou, dar sună…", "o": ["/ˈkʌzn/", "/ˈkaʊzn/", "/ˈkuːzn/", "/ˈkɒzn/"], "a": 0, "e": "Ou scris, /ʌ/ pronunțat."}
+- {"id": "ep5-m4", "at": "exercitii", "sec": "exercitii", "t": "tf", "q": "„one” are sunetul /ʌ/.", "a": true, "e": "/wʌn/."}
+- {"id": "ep5-m5", "at": "test", "sec": "test", "t": "mcq", "q": "Care cuvânt NU are /ʌ/?", "o": ["hot", "run", "love", "young"], "a": 0, "e": "Hot /hɒt/."}
+- {"id": "ep5-m6", "at": "test", "sec": "test", "t": "tf", "q": "Litera o se pronunță mereu /ɒ/.", "a": false, "e": "Love, money, Monday au /ʌ/."}
+- {"id": "ep5-1", "at": "final", "sec": "regula", "t": "mcq", "q": "Sunetul /ʌ/ este…", "o": ["scurt", "lung", "diftong", "mut"], "a": 0, "e": "Scurt."}
+- {"id": "ep5-2", "at": "final", "sec": "regula", "t": "match", "q": "Potrivește.", "pairs": [["sun", "scris cu u"], ["love", "scris cu o"], ["young", "scris cu ou"], ["hot", "nu are /ʌ/"]], "e": "Ortografii."}
+- {"id": "ep5-3", "at": "final", "sec": "regula", "t": "tf", "q": "„Monday” are sunetul /ʌ/.", "a": true, "e": "/ˈmʌndeɪ/."}
+- {"id": "ep5-4", "at": "final", "sec": "exercitii", "t": "mcq", "q": "„My cousin loves the sun.” Câte cuvinte cu /ʌ/?", "o": ["3", "2", "4", "1"], "a": 0, "e": "cousin, loves, sun."}
+- {"id": "ep5-5", "at": "final", "sec": "exercitii", "t": "mcq", "q": "Care cuvânt are /ʌ/?", "o": ["London", "cat", "dog", "bed"], "a": 0, "e": "London /ˈlʌndən/."}
+- {"id": "ep5-6", "at": "final", "sec": "test", "t": "tf", "q": "„move” rimează cu „love”.", "a": false, "e": "Move are /uː/."}
+- {"id": "ep5-7", "at": "final", "sec": "test", "t": "mcq", "q": "Cum verifici un cuvânt cu o?", "o": ["cu auzul și dicționarul", "mereu /ɒ/", "mereu /ʌ/", "nu se poate"], "a": 0, "e": "Ortografia nu hotărăște."}
+- {"id": "ep5-8", "at": "final", "sec": "exercitii", "t": "mcq", "q": "Care cuvânt NU are /ʌ/?", "o": ["stop", "money", "come", "lunch"], "a": 0, "e": "Stop /stɒp/."}

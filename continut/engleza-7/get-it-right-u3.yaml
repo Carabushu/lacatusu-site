@@ -1,0 +1,90 @@
+slug: get-it-right-u3
+titlu: "Get it right: present perfect și past simple"
+eticheta: "Limba engleză · Unitatea 3 · Get it right"
+intrebare: "Ce greșeală fac des elevii la present perfect și past simple?"
+intro: "**Get it right!**: *present perfect* pentru experiențe fără moment precis (*I have met*), *past simple* când spui **când** (*last year, in 2019*). Atinge propozițiile corecte ca să le auzi."
+durata: cam 20 de minute
+descriere: "Greșeli frecvente cu present perfect și past simple în engleză, clasa a VII-a: experiențe fără moment precis, last year, ago, ever, exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o bifă și o cruce"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M90 210l45 45 80-110" fill="none" stroke="#2a7d3a" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><path d="M250 150l60 60M310 150l-60 60" stroke="#b4230a" stroke-width="22" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Care e corectă?"
+  variante: "a) I have met a famous actor last year. · b) I met a famous actor last year."
+  raspuns: |
+    **b)** Cu *last year* (moment precis) folosim past simple.
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    :::cards
+    ***I have met a lot of famous actors.*** = experiență, **fără moment precis**: present perfect.
+    ***Last year I met a famous actor.*** = *last year* → **past simple**.
+    ***She has visited Rome three times.*** = câte ori până acum: present perfect.
+    ***We went to Paris in 2019.*** = un an precis → **past simple**.
+    :::
+
+    Cu **ago, last year, yesterday, in 2019, when** folosim past simple. Cu **ever, never, already, yet, so far** folosim present perfect.
+
+    [[lab experienta]]
+
+    [[mini]]
+- id: exercitii
+  titlu: "Exerciții"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: completează
+    Completează: *Two years ago I ___ (visit) Rome.*
+    - *Two years ago* e un **moment precis** din trecut.
+    - Cu moment precis folosim **past simple**.
+    - Răspuns: ***visited***.
+    :::
+
+    :::randul Rândul tău: completează
+    Completează: *I ___ (meet) a famous singer yesterday.*
+    raspuns: met
+    indiciu: *Yesterday* e un moment precis. *Meet* e verb neregulat.
+    rezolvare: ***met***: past simple, cu *yesterday*.
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    :::test
+    La test alegi între *have / has + participiu* și forma de past simple. Caută cuvintele-indicii: *ago, last, yesterday, in 2019* → past simple; *ever, never, already, yet* → present perfect.
+    ---
+    Dacă nu spui când, dar contează rezultatul sau experiența de până acum, present perfect. Dacă contează momentul, past simple.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Present perfect**: experiențe, **fără moment precis**."
+- "**Past simple**: cu **moment precis** (*ago, last year, in 2019*)."
+- "*Ever, never, already, yet* → present perfect."
+- "Nu pune present perfect cu *last year* sau *yesterday*."
+greseli:
+- ["I have met a famous actor last year.", "I **met** a famous actor last year."]
+- ["I met a lot of famous people in my life.", "I **have met** a lot of famous people in my life."]
+glosar:
+- ["present perfect", "have / has + participiu, experiență până acum"]
+- ["past simple", "acțiune încheiată, la un moment precis"]
+- ["ago", "în urmă cu"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 3 (rubrica Get it right). Exemplele sunt scrise de noi. Transcrierile fonetice urmează Cambridge Dictionary și Oxford Learner's Dictionaries."
+intrebari:
+- {"id": "eq3-m1", "at": "regula", "sec": "regula", "t": "mcq", "q": "„I ___ many countries in my life.”", "o": ["have visited", "visited", "was visiting", "visit"], "a": 0, "e": "Fără moment precis."}
+- {"id": "eq3-m2", "at": "regula", "sec": "regula", "t": "mcq", "q": "„I ___ Rome two years ago.”", "o": ["visited", "have visited", "visit", "was visit"], "a": 0, "e": "Ago → past simple."}
+- {"id": "eq3-m3", "at": "exercitii", "sec": "exercitii", "t": "mcq", "q": "„He ___ to Australia last year.”", "o": ["went", "has been", "has gone", "goes"], "a": 0, "e": "Last year → past simple."}
+- {"id": "eq3-m4", "at": "exercitii", "sec": "exercitii", "t": "mcq", "q": "„___ you ever eaten sushi?”", "o": ["Have", "Did", "Do", "Are"], "a": 0, "e": "Ever → present perfect."}
+- {"id": "eq3-m5", "at": "test", "sec": "test", "t": "tf", "q": "Cu „yesterday” folosim present perfect.", "a": false, "e": "Past simple."}
+- {"id": "eq3-m6", "at": "test", "sec": "test", "t": "tf", "q": "Cu „never” folosim present perfect.", "a": true, "e": "Da."}
+- {"id": "eq3-1", "at": "final", "sec": "regula", "t": "mcq", "q": "„They ___ in London in 2015.”", "o": ["lived", "have lived", "live", "were live"], "a": 0, "e": "An precis."}
+- {"id": "eq3-2", "at": "final", "sec": "regula", "t": "match", "q": "Potrivește.", "pairs": [["ago", "past simple"], ["ever", "present perfect"], ["last year", "past simple"], ["already", "present perfect"]], "e": "Indicii."}
+- {"id": "eq3-3", "at": "final", "sec": "regula", "t": "tf", "q": "„I have seen her yesterday.” e corectă.", "a": false, "e": "I saw her yesterday."}
+- {"id": "eq3-4", "at": "final", "sec": "exercitii", "t": "mcq", "q": "„She ___ never ___ snow.”", "o": ["has / seen", "did / see", "was / seen", "is / seeing"], "a": 0, "e": "Has never seen."}
+- {"id": "eq3-5", "at": "final", "sec": "exercitii", "t": "mcq", "q": "„We ___ to Paris in 2019.”", "o": ["went", "have been", "have gone", "go"], "a": 0, "e": "An precis."}
+- {"id": "eq3-6", "at": "final", "sec": "test", "t": "mcq", "q": "Care e corectă?", "o": ["I met her last week.", "I have met her last week.", "I meet her last week.", "I was meet her last week."], "a": 0, "e": "Last week."}
+- {"id": "eq3-7", "at": "final", "sec": "test", "t": "mcq", "q": "„Have you ___ been to Spain?”", "o": ["ever", "yesterday", "ago", "last"], "a": 0, "e": "Ever."}
+- {"id": "eq3-8", "at": "final", "sec": "exercitii", "t": "tf", "q": "Present perfect = experiență până acum.", "a": true, "e": "Da."}

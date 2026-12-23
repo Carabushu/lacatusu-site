@@ -1,0 +1,96 @@
+slug: present-verbes
+titlu: "Je révise : le présent des verbes (trois groupes)"
+eticheta: "Limba franceză · Mise en route · Lecția 10 din 11"
+intrebare: "Cum conjugi la prezent verbele în -er, verbele în -ir și verbele neregulate?"
+intro: "*Je révise la grammaire*: **prezentul verbelor** din cele trei grupe: grupa I (*-er*), grupa a II-a (*-ir, -issons*) și grupa a III-a (*aller, avoir, être, faire* și alte neregulate)."
+durata: cam 20 de minute
+descriere: "Prezentul verbelor în franceză, clasa a VII-a, recapitulare: grupa I -er, grupa a II-a finir choisir, grupa a III-a aller avoir être faire, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🔤</text><text x="290" y="150" font-size="90" text-anchor="middle">🔁</text><text x="110" y="300" font-size="90" text-anchor="middle">🏃</text><text x="290" y="300" font-size="90" text-anchor="middle">🧠</text></svg>
+ghiceste:
+  intrebare: "Cum spui „Noi mâncăm”?"
+  variante: "a) Nous mangeons. · b) Nous mangons. · c) Nous mangent."
+  raspuns: |
+    **a) Nous mangeons.** La verbele în *-ger* se păstrează *e* înaintea lui *-ons*, ca să se pronunțe *j*.
+sectiuni:
+- id: groupes
+  titlu: "Les trois groupes"
+  toc: Cele trei grupe
+  md: |
+    | Grupa | Terminații | Exemplu |
+    |---|---|---|
+    | **I** (-er) | -e, -es, -e, -ons, -ez, -ent | *écouter*: j'écoute, tu écoutes, il écoute, nous écoutons, vous écoutez, ils écoutent |
+    | **II** (-ir, -issons) | -is, -is, -it, -issons, -issez, -issent | *choisir*: je choisis, tu choisis, il choisit, nous choisissons, vous choisissez, ils choisissent |
+    | **III** (neregulate) | se învață pe de rost | *aller, avoir, être, faire, partir, venir, prendre, lire, écrire* |
+
+    **Particularități grupa I:** *manger → nous mangeons*; *étudier → nous étudions*; *voyager → ils voyagent*.
+
+    [[lab verbes]]
+
+    [[mini]]
+- id: irreguliers
+  titlu: "Verbes du IIIe groupe"
+  toc: Grupa a III-a
+  md: |
+    | | aller | avoir | être | faire |
+    |---|---|---|---|---|
+    | je | vais | ai | suis | fais |
+    | tu | vas | as | es | fais |
+    | il / elle | va | a | est | fait |
+    | nous | allons | avons | sommes | faisons |
+    | vous | allez | avez | êtes | faites |
+    | ils / elles | vont | ont | sont | font |
+
+    *Nous sommes en vacances à la mer. Il fait très beau. Nous allons à la plage chaque matin. Mes parents font du vélo et je fais de la voile.*
+
+    Alte neregulate: *partir (il part, ils partent), venir (je viens, vous venez), prendre (ils prennent), lire (vous lisez), écrire (tu écris, ils écrivent).*
+
+    :::rezolvat Exemplu rezolvat: ce formă?
+    *Vous ___ des crêpes.* (manger)
+    - Verb în *-er*, la *vous*: terminația *-ez*.
+    - Răspuns: *Vous **mangez** des crêpes.*
+    :::
+
+    :::randul Rândul tău: ce formă?
+    Completează: *Tu ___ les animaux de la ferme.* (*nourrir*, grupa a II-a, la *tu*)
+    raspuns: nourris
+    indiciu: Grupa a II-a la *tu*: *-is*.
+    rezolvare: *Tu **nourris** les animaux.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Grupa I: **-e, -es, -e, -ons, -ez, -ent**."
+- "Grupa a II-a: **-is, -is, -it, -issons, -issez, -issent**."
+- "**aller**: **vais, vas, va, allons, allez, vont**."
+- "**avoir / être / faire**: **ai… / suis… / fais…**"
+- "**nous mangeons**, **nous étudions**."
+greseli:
+- ["vous faisez", "*vous **faites***"]
+- ["ils vont (ils vas)", "*ils **vont***"]
+- ["je choisi", "*je **choisis***"]
+glosar:
+- ["un verbe", "un verb"]
+- ["un groupe", "o grupă"]
+- ["une terminaison", "o terminație"]
+- ["aller", "a merge"]
+- ["faire", "a face"]
+- ["choisir", "a alege"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, „Mise en route”, Je révise la grammaire : Le présent des verbes. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["possessifs-demonstratifs.html", "Lecția anterioară: Je révise : adjectifs possessifs et démonstratifs"]
+- ["mise-en-route.html", "Lecția următoare: Recapitulare : Mise en route"]
+intrebari:
+- {"id": "f0j-m1", "at": "groupes", "sec": "groupes", "t": "mcq", "q": "„Tu ___ la radio.” (écouter)", "o": ["écoutes", "écoute", "écoutons", "écoutez"], "a": 0, "e": "Écoutes."}
+- {"id": "f0j-m2", "at": "groupes", "sec": "groupes", "t": "mcq", "q": "„Je ___ un croissant.” (choisir)", "o": ["choisis", "choisi", "choisit", "choisissons"], "a": 0, "e": "Choisis."}
+- {"id": "f0j-m3", "at": "irreguliers", "sec": "irreguliers", "t": "mcq", "q": "„Nous ___ à la mer.” (aller)", "o": ["allons", "allez", "vont", "vais"], "a": 0, "e": "Allons."}
+- {"id": "f0j-m4", "at": "irreguliers", "sec": "irreguliers", "t": "tf", "q": "„Vous faites” e forma corectă.", "a": true, "e": "Faites."}
+- {"id": "f0j-1", "at": "final", "sec": "groupes", "t": "mcq", "q": "„Nous ___ du pain.” (manger)", "o": ["mangeons", "mangons", "mangez", "mangent"], "a": 0, "e": "Mangeons."}
+- {"id": "f0j-2", "at": "final", "sec": "groupes", "t": "mcq", "q": "„Elle ___ quand elle parle.” (rougir)", "o": ["rougit", "rougis", "rougissons", "rougissent"], "a": 0, "e": "Rougit."}
+- {"id": "f0j-3", "at": "final", "sec": "groupes", "t": "match", "q": "Asociază.", "pairs": [["je", "écoute"], ["tu", "écoutes"], ["nous", "écoutons"], ["ils", "écoutent"]], "e": "Grupa I."}
+- {"id": "f0j-4", "at": "final", "sec": "groupes", "t": "tf", "q": "„Ils applaudissent” e grupa a II-a.", "a": true, "e": "Applaudir."}
+- {"id": "f0j-5", "at": "final", "sec": "irreguliers", "t": "mcq", "q": "„Elles ___ treize ans.” (avoir)", "o": ["ont", "a", "avons", "as"], "a": 0, "e": "Ont."}
+- {"id": "f0j-6", "at": "final", "sec": "irreguliers", "t": "mcq", "q": "„Il ___ très beau.” (faire)", "o": ["fait", "fais", "font", "faites"], "a": 0, "e": "Fait."}
+- {"id": "f0j-7", "at": "final", "sec": "irreguliers", "t": "mcq", "q": "„Ils ___ italiens.” (être)", "o": ["sont", "est", "êtes", "sommes"], "a": 0, "e": "Sont."}
+- {"id": "f0j-8", "at": "final", "sec": "irreguliers", "t": "tf", "q": "„Ils vas” e corect.", "a": false, "e": "Ils vont."}
