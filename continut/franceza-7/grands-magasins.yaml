@@ -61,6 +61,13 @@ sectiuni:
     | *le style décontracté* | simplu, comod, modern | *T-shirt uni, jean, baskets, sac à bandoulière* |
     | *le style Y2K* | moda anilor 2000 (*Y2K* = anul 2000) | *jean taille basse, top court, mini-jupe, lunettes de soleil fumées* |
 
+    :::randul Rândul tău: Y2K
+    Stilul *Y2K* e moda unui an. Care? (scrie anul)
+    raspuns: 2000
+    indiciu: Citește rândul *le style Y2K* din tabel.
+    rezolvare: *Y2K* = anul **2000**: jeans cu talie joasă, top scurt, mini-jupă.
+    :::
+
     [[lab styles]]
 
     [[mini]]
